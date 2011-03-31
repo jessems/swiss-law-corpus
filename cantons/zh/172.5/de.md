@@ -1,140 +1,164 @@
 ---
 jurisdiction: "ZH"
 number: "172.5"
-title: "Verordnung über die zivile Kriegsorganisation des Kantons"
+title: "Verordnung über die strategische Führung und den Einsatz der kantonalen Führungsorganisation"
 lang: "de"
-version: "2006-05-01"
-source: "https://zh.odat.ch/cc/172.5-053.html"
+version: "2011-04-01"
+source: "https://zh.odat.ch/cc/172.5-072.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21703"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die zivile Kriegsorganisation des Kantons
+Verordnung über die strategische Führung und den Einsatz der kantonalen Führungsorganisation (KFOV)
 
-(vom 16. Juli 1970)[^1]
+(vom 22. Dezember 2010)[^1][^2]
 
-###### § 1
+Der Regierungsrat,
 
-<sup>1</sup> Für die Sicherstellung der Funktionen der zivilen Behörden, der Leitung der nachbarlichen und regionalen Hilfe und der wirksamen Zusammenarbeit mit der Armee bei kriegerischen Ereignissen oder Katastrophen wird im Sinne der Gesamtverteidigung eine zivile kantonale Kriegsorganisation geschaffen.
+gestützt auf § 28 des Bevölkerungsschutzgesetzes (BSG) vom 4. Februar 2008[^3],
 
-<sup>2</sup> Dieser Organisation obliegt ferner im Frieden die Vorbereitung der regionalen Hilfe und der Zusammenarbeit mit der Armee sowie bei kriegerischen Ereignissen und bei Katastrophen, soweit die ordentlichen Behörden dazu nicht mehr in der Lage sind, auch der Vollzug der dem Kanton vom Bund durch Delegation übertragenen Aufgaben.
+beschliesst:
 
-###### § 2
+# A. Allgemeines
 
-<sup>1</sup> Die zivile Kriegsorganisation besteht aus:
+###### § 1 Gegenstand
 
-- a. [^2] dem Führungsorgan des Kantons (Regierungsrat mit zivilem kantonalem Führungsstab),
-- b. [^2] den Führungsorganen der Bezirke (Statthalter mit zivilen Bezirksführungsstäben),
-- c. [^2] den Führungsorganen der Gemeinden (Gemeindevorsteherschaften mit zivilen Gemeindeführungsstäben),
-- d. [^3] dem Führungsorgan des Flughafens (Direktor des Amtes für Luftverkehr mit zivilem Flughafenführungsstab),
-- e. [^4] den zivilen Hilfsmitteln.
+Diese Verordnung regelt
 
-<sup>2</sup> Der Stabschef und die Dienstchefs des zivilen kantonalen Führungsstabs sowie die Stabschefs der zivilen Bezirksführungsstäbe und des zivilen Flughafenführungsstabs werden durch den Regierungsrat, die übrigen Mitglieder dieser Stäbe durch die Sicherheitsdirektion[^5] ernannt. Die Mitglieder der zivilen Gemeindeführungsstäbe sind durch die Gemeindevorsteherschaften zu bezeichnen.[^3]
+- a. die Organisation und den Betrieb der Kantonalen Führungsorganisation (KFO),
+- b. die Ausbildung und Vorbereitung für die Bewältigung von ausserordentlichen Lagen,
+- c. das Aufgebot der KFO,
+- d. die Information.
 
-###### § 3
+###### § 2 KFO – a. Einsatz
 
-<sup>1</sup> Die zivile Kriegsorganisation stützt sich auf die Bezirkseinteilung.
+Neben dem Einsatz in ausserordentlichen Lagen dient die KFO
 
-<sup>2</sup> Erfordern besondere Verhältnisse oder taktische Bedürfnisse eine andere Einteilung, so kann der Regierungsrat[^2] im Einvernehmen mit den zuständigen Stellen des Territorialdienstes und der Bezirke entsprechende Anordnungen treffen.
+- a. für Einsätze im Rahmen des Bevölkerungsschutzes bei bewaffneten Konflikten,
+- b. zur Bewältigung von Ereignissen anderer Lagen.
 
-###### § 4[^2]
+###### § 3 b. Fachstab
 
-<sup>1</sup> Der zivile kantonale Führungsstab untersteht dem Regierungsrat.
+<sup>1</sup> Ständige Mitglieder des Fachstabs der KFO sind die Chefinnen oder die Chefs bzw. die von ihnen bezeichneten Stellvertreterinnen oder Stellvertreter folgender Verwaltungseinheiten:
 
-<sup>2</sup> Als Dienstchefs gehören dem zivilen kantonalen Führungsstab an:
+- a. der Kantonspolizei,
+- b. des Amtes für Militär und Zivilschutz,
+- c. der Kantonalen Feuerwehr,
+- d. des Amtes für Abfall, Wasser, Energie und Luft,
+- e. des Kantonsärztlichen Dienstes,
+- f. der Kommunikationsabteilung des Regierungsrates.
 
-- a. der Kommandant der Kantonspolizei,
-- b. der Kantonsarzt,
-- c. der Kantonsingenieur,
-- d. der Vorsteher des Amtes für Zivilschutz,
-- e. der Chef der Zentralstelle für Kriegswirtschaft.
+<sup>2</sup> Der Regierungsrat kann bei der Bewältigung von ausserordentlichen Lagen weitere Mitglieder beiziehen.
 
-<sup>3</sup> Im Weiteren bestimmt der Regierungsrat die Aufgaben, den Umfang und die Organisation des Stabes.
+<sup>3</sup> Der Fachstab kann zusätzliche Fachleute beiziehen.
 
-###### § 5[^3]
+###### § 4 c. Führungsunterstützung
 
-<sup>1</sup> Die zivilen Bezirksführungsstäbe sowie der zivile Flughafenführungsstab bestehen aus einem Chef des Stabes, dem Kader und dem Personal.
+<sup>1</sup> Die Kantonspolizei stellt die personellen Mittel sowie die technische und räumliche Infrastruktur zur Verfügung. Sie ist insbesondere für die zeitgerechte Journalführung, Visualisierung, Lagedarstellung und Dokumentation verantwortlich.
 
-<sup>2</sup> Die zivilen Bezirksführungsstäbe stehen unter der Leitung des zuständigen Statthalters, der zivile Flughafenführungsstab unter der Leitung des Direktors des Amtes für Luftverkehr.
+<sup>2</sup> Sie kann die Führungsorganisation der Kantonalen Zivilschutzorganisation beiziehen.
 
-<sup>3</sup> Der Regierungsrat erlässt die näheren Weisungen über Organisation und Aufgaben dieser zivilen Führungsstäbe.
+# B. Vorsorge für ausserordentliche Lagen
 
-###### § 6[^2]
+###### § 5 Sicherheitsdirektion
 
-Die Gemeinden bestellen einen Führungsstab als Hilfsorgan der Gemeindevorsteherschaft. Der Ortschef gehört dem zivilen Gemeindeführungsstab von Amtes wegen an.
+Die Vorsteherin oder der Vorsteher der Sicherheitsdirektion
 
-###### § 7
+- a. lässt sich in regelmässigen Abständen durch die Kommandantin oder den Kommandanten der Kantonspolizei über den Vorbereitungsstand der KFO orientieren und informiert bei Bedarf den Regierungsrat,
+- b. schafft die organisatorischen Voraussetzungen dafür, dass der Regierungsrat oder ein Ausschuss jederzeit die strategische Führung in ausserordentlichen Lagen wahrnehmen kann,
+- c. informiert den Regierungsrat über bevorstehende ausserordentliche Lagen,
+- d. stellt dem Regierungsrat Antrag zur strategischen Führung, insbesondere zur Einsetzung eines Regierungsausschusses, zum Einsatz des Fachstabes sowie zur Information und Kommunikation.
 
-<sup>1</sup> In Friedenszeiten sind dem zivilen kantonalen Führungsstab für die Vorbereitungsarbeiten die zivilen Bezirksführungsstäbe und der zivile Flughafenführungsstab unterstellt.[^3]
+###### § 6 Fachstab
 
-<sup>2</sup> Im Kriegsfall oder bei Katastrophen sind dem Führungsorgan des Kantons unterstellt:[^2]
+<sup>1</sup> Der Fachstab und seine Mitglieder beurteilen regelmässig die Lage. Sie sorgen für die notwendigen Vorbereitungsmassnahmen zur Bewältigung von möglichen ausserordentlichen Lagen.
 
-- a. [^3] die Führungsorgane der Bezirke und das Flughafenführungsorgan,
-- b. der Zivilschutz,
-- c. die Kantonspolizei,
-- d. die Kriegswirtschaft mit ihren Transportmitteln,
-- e. die Spitäler, die geschützten Operationsstellen und die Notspitäler,
-- f. der Kantonale Strassenunterhaltsdienst,
-- g. die kantonalen Kriegsvorräte an Verbandsstoffen und Arzneimitteln,
-- h. [^6]
-- i. ein Informations- und Pressedienst,
-- k. je nach Bedarf und Lage weitere personelle und materielle Mittel und allenfalls zur Verfügung gestellte militärische Hilfsmittel.
+<sup>2</sup> Die Vorbereitungsmassnahmen umfassen insbesondere
 
-<sup>3</sup> Der Einsatz der zivilen Kriegsorganisation erfolgt:
+- a. die Ausbildung,
+- b. die Festlegung von Führungs- und Arbeitsprozessen,
+- c. die Bereitstellung der notwendigen Infrastruktur.
 
-- a. auf Anordnung des Regierungsrates,
-- b. ohne besondere Anordnung, wenn der Regierungsrat als Gesamtbehörde nicht mehr handlungsfähig sein sollte.
+<sup>3</sup> Die Direktionen stellen den Mitgliedern des Fachstabes die zur Aufgabenerfüllung notwendigen Mittel zur Verfügung.
 
-###### § 8
+<sup>4</sup> Droht eine ausserordentliche Lage, kann jedes Mitglied des Fachstabes bei der Kommandantin oder dem Kommandanten der Kantonspolizei die Einberufung der KFO beantragen.
 
-Den Führungsorganen der Bezirke sind im Kriegsfall oder bei Katastrophen unterstellt:[^2]
+<sup>5</sup> Die Mitglieder des Fachstabes orientieren ihre politischen Vorgesetzten.
 
-- a. [^2] die Führungsorgane der Gemeinden mit ihren Mitteln, b.–d.[^6]
-- e. je nach Lage und Bedarf andere zivile personelle und materielle Mittel und allenfalls zur Verfügung gestellte militärische Hilfsmittel.
+###### § 7 Ausbildung
 
-###### § 9
+<sup>1</sup> Die Kantonspolizei
 
-<sup>1</sup> . . .[^6]
+- a. leitet die Ausbildung der Mitglieder der KFO,
+- b. koordiniert die Ausbildung der Partnerorganisationen des Bevölkerungsschutzes im Bereich der Bewältigung von ausserordentlichen Lagen,
+- c. unterstützt die Gemeinden bei der Ausbildung ihrer Führungsorgane.
 
-<sup>2</sup> Für die zivilen Bezirksführungsstäbe[^2] und für die zivilen Gemeindeführungsstäbe[^2] haben die Gemeinden bei Bedarf die nötigen Mitarbeiter nach den Weisungen des Regierungsrates[^2] zur Verfügung zu stellen.
+<sup>2</sup> Die Mitglieder des Fachstabes unterstützen sie dabei.
 
-###### § 10
+# C. Bewältigung von ausserordentlichen Lagen
 
-<sup>1</sup> Die Kontrollführung über den zivilen kantonalen Führungsstab, über die zivilen Bezirksführungsstäbe und über den zivilen Flughafenführungsstab obliegt der Koordinationsstelle für Gesamtverteidigung.[^3]
+###### § 8 Aufgebot der KFO
 
-<sup>2</sup> Die zivilen Führungsstäbe und deren Personal werden rekrutiert aus:
+<sup>1</sup> Die Kommandantin oder der Kommandant der Kantonspolizei beruft die KFO ein. Sie oder er informiert die Vorsteherin oder den Vorsteher der Sicherheitsdirektion über Aufgebot und Tätigkeit der KFO.
 
-- a. [^2] Personen, die weder militär- noch schutzdienstpflichtig sind, soweit das Bundesrecht nicht Ausnahmen zulässt,
-- b. [^2] militärdienstpflichtigen Personen, die über eine Aktivdienstdispensation verfügen,
-- c. [^2] schutzdienstpflichtigen Personen, die von der Schutzdienstpflicht befreit sind,
-- d. Freiwilligen.
+<sup>2</sup> Die Vorsteherin oder der Vorsteher der Sicherheitsdirektion informiert den Regierungsrat.
 
-###### § 11
+###### § 9 Aufgaben des Regierungsrates – a. Allgemeines
 
-<sup>1</sup> Für den zivilen kantonalen Führungsstab, die zivilen Bezirksführungsstäbe und den zivilen Flughafenführungsstab sind Schutzräume zu erstellen.[^3]
+<sup>1</sup> Im Rahmen seiner Aufgaben gemäss § 10 BSG[^3] entscheidet der Regierungsrat insbesondere über
 
-<sup>2</sup> Die Planung dieser Anlagen obliegt der Koordinationsstelle für Gesamtverteidigung.[^2]
+- a. Anträge des Fachstabes,
+- b. zusätzliche Aufträge an die Leitung der KFO.
 
-###### § 12[^3]
+<sup>2</sup> Er kann ereignisbezogen einen Ausschuss einsetzen. Diesem gehören die Regierungspräsidentin oder der Regierungspräsident, die Vorsteherin oder der Vorsteher der Sicherheitsdirektion und ein weiteres Regierungsmitglied an.
 
-Die Verbindungen zwischen dem zivilen kantonalen Führungsstab, den zivilen Bezirksführungsstäben, dem zivilen Flughafenführungsstab und den zivilen Gemeindeführungsstäben sind durch Telefon sicherzustellen und soweit als möglich durch Funk zu überlagern.
+###### § 10 b. Verkehr mit ausserkantonalen Behörden
 
-###### § 13[^3]
+<sup>1</sup> Der Regierungsrat entscheidet über Unterstützungsbegehren des Bundes, anderer Kantone und des benachbarten Auslands. Er koordiniert gemeinsame Einsätze mit ausserkantonalen Behörden.
 
-Die Kosten der für die zivile Kriegsorganisation des Kantons, der Bezirke und des Flughafens notwendigen Bauten und Materialanschaffungen sind in den Voranschlag und in die Rechnung der Sicherheitsdirektion[^5], Koordinationsstelle für Gesamtverteidigung, aufzunehmen.
+<sup>2</sup> Ausserkantonale Unterstützungskräfte sind der KFO zur Zusammenarbeit zugewiesen.
 
-###### § 14[^2]
+###### § 11 c. Informationsführung
 
-Die zivile Kriegsorganisation ist in Friedenszeiten vorzubereiten und stets nachzuführen. Die Koordination obliegt der Koordinationsstelle für Gesamtverteidigung.
+Der Regierungsrat setzt bei der Informationsführung die eigene Kommunikationsabteilung und die Kantonspolizei ein.
 
-###### § 15
+###### § 12 Aufgaben der Staatskanzlei und der Generalsekretärenkonferenz
 
-Diese Verordnung tritt am Tage nach ihrer Veröffentlichung im Amtsblatt in Kraft.
+<sup>1</sup> Die Staatskanzlei berät und unterstützt den Regierungsrat bei der Wahrnehmung der strategischen Führung.
 
-[^1]: OS 43, 561 und GS I, 310.
-[^2]: Fassung gemäss RRB vom 15. Dezember 1982 (OS 48, 631).
-[^3]: Fassung gemäss RRB vom 20. Dezember 1989 (OS 51, 1).
-[^4]: Eingefügt durch RRB vom 20. Dezember 1989 (OS 51, 1).
-[^5]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^6]: Aufgehoben durch RRB vom 15. Dezember 1982 (OS 48, 631).
+<sup>2</sup> Der Regierungsrat kann als zusätzliche Unterstützung die Generalsekretärenkonferenz beiziehen.
+
+###### § 13 Handeln bei Gefahr
+
+Ist rechtzeitiges Handeln des Regierungsrates nicht möglich, trifft an dessen Stelle die Kommandantin oder der Kommandant der Kantonspolizei die erforderlichen Massnahmen. Sie oder er informiert den Regierungsrat unverzüglich.
+
+###### § 14 Aufgaben des Fachstabs
+
+<sup>1</sup> Der Fachstab
+
+- a. beobachtet und beurteilt die Lage und analysiert die Bedrohung,
+- b. trifft Sofortmassnahmen,
+- c. erarbeitet Massnahmenpläne für mögliche Situationen,
+- d. beantragt dem Regierungsrat die strategischen Massnahmen,
+- e. gibt fachlich erforderliche Empfehlungen zuhanden Dritter ab.
+
+<sup>2</sup> Der Regierungsrat kann ihm im Einzelfall weitere Aufgaben zur selbstständigen Erledigung übertragen.
+
+###### § 15 Einsatzleitung in Zürich und Winterthur
+
+Besteht bei einer ausserordentlichen Lage in den Städten Zürich oder Winterthur ein über deren Gebiet hinausreichendes Schadensrisiko, entscheidet der Regierungsrat, ob die Gesamtleitung der Einsätze auch in den Städten beim Kanton liegt.
+
+# D. Andere Lagen
+
+###### § 16
+
+<sup>1</sup> Die Gemeinden melden der Kantonspolizei ihre Führungsorgane.
+
+<sup>2</sup> Schliessen sich mehrere Gemeinden zu einem Sicherheitsverbund zusammen, bilden sie eine gemeinsame Führungsorganisation.
+
+<sup>3</sup> Unterstützt die Kantonspolizei eine Gemeinde bei der Bewältigung eines Ereignisses, übernimmt sie die Gesamtleitung.
+
+[^1]: OS 66, 249; Begründung siehe ABl 2011, 93.
+[^2]: Inkrafttreten: 1. April 2011.
+[^3]: LS 520.
