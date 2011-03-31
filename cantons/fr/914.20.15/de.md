@@ -3,22 +3,19 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/26949/de"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/26951/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "pdf"
 ---
 
 914.20.15
 Verordnung
-vom 31. März 2009
+vom 29. März 2011
 
 über die Prämien der Sanima und die Höchstbeträge des
 Schätzungswerts der versicherten Tiergattungen für die
-jährliche Versicherungsperiode 1)
-1) Gemäss der Verordnung vom 20.4.2010 (ASF 2010_052) werden die Prämien
-
-für die Versicherungsperiode 2010/11 auf dem gleichen Stand belassen.
+jährliche Versicherungsperiode
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 26 Abs. 6, 27 und 31 Abs. 2 des Gesetzes vom 13.
@@ -28,7 +25,7 @@ Gesetz über die Nutztierversicherung (NTVV);
 gestützt auf die interkantonale Übereinkunft vom 13. September 1943 über
 den Viehhandel (Viehhandelskonkordat);
 gestützt auf die Stellungnahme der Verwaltungskommission der
-Nutztierversicherungsanstalt (Sanima) vom 18. Februar 2009;
+Nutztierversicherungsanstalt (Sanima) vom 16. Februar 2011;
 auf Antrag der Direktion der Institutionen und der Land- und
 Forstwirtschaft,
 
@@ -37,9 +34,10 @@ Art. 1
 
 Prämien für die verschiedenen Tiergattungen (Art. 26 Abs. 6
 NTVG)
-Die jährlichen Versicherungsprämien werden wie folgt festgesetzt:
-Fr./Tier
+1 Unter Vorbehalt von Absatz 2 dieses Artikels werden die jährlichen
+Versicherungsprämien wie folgt festgesetzt:
 a) Rindviehgattung
+Fr./Tier
 – Tiere bis 4 Monate
 4.50
 – Tiere von 4 Monaten bis 2 Jahren
@@ -49,12 +47,13 @@ a) Rindviehgattung
 b) Pferdegattung
 – alle Tiere
 2.–
+c) Schweinegattung
+– Mutterschweine (einschliesslich Saugferkel)
+2.–
 1
 
 Prämien der Sanima – V
 
-c) Schweinegattung
-– Mutterschweine (einschliesslich Saugferkel)
 – abgesetzte Ferkel (9–25 kg)
 – alle anderen Schweine
 d) Ziegen- und Schafgattung
@@ -64,12 +63,10 @@ e) Geflügel
 – Junghennen, Junghähne und Küken
 (ohne Mastpoulets)
 – Legehennen, Zuchthennen und –hähne
-(Lege und Mastlinien)
+(Lege- und Mastlinien)
 – Mastpoulets jeden Alters
 
 914.20.15
-
-2.–
 –.60
 –.80
 1.80
@@ -85,12 +82,22 @@ f) Fische aus Fischzuchten
 Fr./Volk
 
 g) Bienen
+2 Die Mindestprämie beträgt jedoch:
 
 2.20
+Fr.
 
+a) für Personen, die ausschliesslich Bienen halten
+b) für die übrigen Tierhalterinnen und -halter
 Art. 2
+
+15.–
+25.–
+
 Prämien der Viehhändler (Art. 27 NTVG)
+
 1 Die Viehhändler bezahlen für ihre Handelstätigkeit folgende Prämien:
+
 a) Grundgebühr
 Fr.
 – für den Handel mit Pferden, Maultieren, Eseln
@@ -108,14 +115,16 @@ oder jeden umgesetzten Esel
 – für jedes umgesetzte Stück Kleinvieh (Kälber
 unter 3 Monaten, Schafe, Ziegen, Zuchtund Mastschweine)
 –.40
-– für jedes umgesetzte Ferkel oder Faselschwein
-–.20
-
 2
 
 Prämien der Sanima – V
 
+–
+
+für jedes umgesetzte Ferkel oder Faselschwein
+
 914.20.15
+–.20
 
 2 Der Betrag dieser Prämien wird von der Direktion der Institutionen und
 
@@ -160,7 +169,7 @@ Truthühner
 1 000.–
 35.–
 50.–
-Fr./Kolonie
+Fr./Volk
 
 h) Bienen
 
@@ -168,17 +177,18 @@ h) Bienen
 Fr./kg
 
 i) Fische aus Fischzuchten
+Art. 5
 
 5.–
 
-Art. 5
 Aufhebung bisherigen Rechts
-Die Verordnung vom 1. Mai 2007 über die Prämien der Sanima und die
+
+Die Verordnung vom 31. März 2009 über die Prämien der Sanima und die
 Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die
 jährliche Versicherungsperiode (SGF 914.20.15) wird aufgehoben.
 Art. 6
 Inkrafttreten
-Diese Verordnung tritt am 1. April 2009 in Kraft.
+Diese Verordnung tritt am 1. April 2011 in Kraft.
 
 3
 
