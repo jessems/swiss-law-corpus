@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "810.1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/88206/de"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/88210/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17866"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Gesundheitsfürsorge
 
 2004.
 
-2/2010
+2/2011
 
 1
 
@@ -115,7 +115,7 @@ in Kraft gesetzt auf den 1. Januar 2000.
 
 2
 
-2/2010
+2/2011
 
 Gesundheitsgesetz
 
@@ -166,7 +166,7 @@ Mitwirkung
 
 2008.
 
-2/2010
+2/2011
 
 3
 
@@ -225,7 +225,7 @@ die selbständige und unselbständige Berufsausübung einer Bewilligung.
 
 4
 
-2/2010
+2/2011
 
 Gesundheitsgesetz
 
@@ -275,7 +275,7 @@ Berufsausübung
 
 2008.
 
-2/2010
+2/2011
 
 5
 
@@ -327,11 +327,11 @@ nach Bundesrecht.
 
 2008.
 
-2) 312.1
+2) vom 30. Juni 1970 / 5. November 1991; aufgehoben; jetzt SR 312.0.
 
 6
 
-2/2010
+2/2011
 
 Gesundheitsgesetz
 
@@ -384,7 +384,7 @@ Notfalldienst
 
 2008.
 
-2/2010
+2/2011
 
 7
 
@@ -441,7 +441,7 @@ zu Täuschungen Anlass geben, in Verkehr zu bringen.
 
 8
 
-2/2010
+2/2011
 
 810.1
 
@@ -483,7 +483,7 @@ in Kraft gesetzt auf den 1. Januar 2000.
 
 2) SR 832.10
 
-2/2010
+2/2011
 
 9
 
@@ -533,7 +533,7 @@ in Kraft gesetzt auf den 1. Januar 2000.
 
 10
 
-2/2010
+2/2011
 
 Gesundheitsgesetz
 
@@ -567,6 +567,10 @@ Diese überprüft den Einweisungsentscheid.
 Andere wesentliche Beschränkungen der persönlichen Freiheit, insbesondere des Briefverkehrs, der Urlaubsgewährung oder von Aussenkontakten
 dürfen gegen den Willen des Patienten nur angeordnet werden, wenn sie
 durch das therapeutische Ziel gerechtfertigt und notwendig sind.
+§ 33e 1)
+Physischer Zwang ist nur zulässig zur Durchführung einer Behandlung
+nach § 33c oder wenn dessen Anwendung unerlässlich ist, um eine unmittelbare und schwere Gefährdung des Lebens oder der Gesundheit des
+Patienten oder Dritter abzuwenden.
 
 810.1
 
@@ -577,18 +581,18 @@ Zwangsbehandlung
 
 Andere Freiheitsbeschränkungen
 
+Physischer
+Zwang
+
 1) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
 2) SR 210
 3) SR 311.0
 
-2/2010
+2/2011
 
 11
 
 810.1
-
-Physischer
-Zwang
 
 Zuständigkeit
 
@@ -597,17 +601,15 @@ Psychiatrie
 
 Aufgaben
 
+Palliative Care
+
 Gesundheitsgesetz
 
-§ 33e 1)
-Physischer Zwang ist nur zulässig zur Durchführung einer Behandlung
-nach § 33c oder wenn dessen Anwendung unerlässlich ist, um eine unmittelbare und schwere Gefährdung des Lebens oder der Gesundheit des
-Patienten oder Dritter abzuwenden.
-§ 33f 2)
+§ 33f 1)
 Der Regierungsrat erlässt die Ausführungsbestimmungen über die Rechte
 und Pflichten der Patienten in Einrichtungen des Kantons und insbesondere des Verbunds der kantonalen Krankenanstalten. Er kann Vorschriften
 über Patientenrechte auch für andere öffentliche, öffentlich subventionierte oder private Einrichtungen des Gesundheitswesens anwendbar erklären.
-§ 33g 1)
+§ 33g 2)
 1
 Der Regierungsrat wählt eine Fachkommission Psychiatrie. Er regelt deren Organisation und das Verfahren.
 2
@@ -615,7 +617,7 @@ Die Fachkommission ist administrativ dem Departement unterstellt. Sie
 ist fachlich unabhängig und nicht weisungsgebunden.
 3
 Der Regierungsrat legt fest, in welchen Fällen der Beizug der Fachkommission obligatorisch ist.
-§ 33h 1)
+§ 33h 2)
 1
 Die Fachkommission begutachtet ärztliche Berichte im Rahmen der
 Einweisung, der jährlichen Überprüfung und der Entlassung von zwangsweise eingewiesenen Patienten.
@@ -626,28 +628,39 @@ Anordnungen und Massnahmen, die gegen den Willen der Patienten getroffen werden.
 Sie erstattet den nach den einschlägigen Bestimmungen in diesen Verfahren zuständigen Behörden Bericht und stellt Antrag.
 4
 Sie kann im Auftrag des Departementes auch in weiteren Fällen zur Begutachtung von ärztlichen Berichten und Massnahmen beigezogen werden.
+§ 33i 3)
+1
+Unheilbar kranke und sterbende Menschen haben Anrecht auf
+angemessene Behandlung und Betreuung mittels medizinischer,
+pflegerischer und begleitender Palliativmassnahmen, wenn eine kurative
+Behandlung als aussichtslos erscheint.
 
-1) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
-2) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten (811.31),
+1) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten (811.31),
 
 in Kraft gesetzt auf den 1. Januar 2000.
 
+2) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
+3) Fassung gemäss G vom 25. März 2009, in Kraft gesetzt auf den 1. April 2011.
+
 12
 
-2/2010
+2/2011
 
 Gesundheitsgesetz
 
-§ 33i 1)
-Unheilbar kranke und sterbende Menschen sollen mittels medizinischer
-und pflegerischer Palliativmassnahmen angemessen behandelt und betreut
-werden. Ihnen soll eine würdevolle Sterbebegleitung zukommen und ein
-würdevolles Abschiednehmen ermöglicht werden.
-§ 33k 2)
+810.1
+
+Den Angehörigen und den Bezugspersonen wird eine würdevolle
+Sterbebegleitung und ein würdevolles Abschiednehmen von der
+verstorbenen Person ermöglicht.
+
+2
+
+§ 33k 1)
 Eine Patientenverfügung ist zu beachten. Sie ist unbeachtlich, wenn sie
 gegen geltendes Recht verstösst oder Anhaltspunkte dafür bestehen, dass
 der Patient in der Zwischenzeit seinen Willen geändert hat.
-§ 33l 2)
+§ 33l 1)
 Bei tödlich erkrankten, nicht urteilsfähigen Patienten ohne Patientenverfügung können die Ärzte die Behandlung einschränken oder einstellen,
 wenn
 1. das Grundleiden mit aussichtsloser Prognose einen irreversiblen
@@ -661,27 +674,26 @@ den Willen der gesetzlichen Vertretung eingeschränkt oder eingestellt
 werden.
 1
 
-810.1
-
-Palliative Care
-
 Patientenverfügung
 
 Verzicht auf
 lebensverlängernde
 Massnahmen
 
-V. Obduktionen und Transplantationen 2)
-§ 34 2)
+V. Obduktionen und Transplantationen 1)
+§ 34 1)
 1
 Eine Obduktion darf vorgenommen werden, wenn die verstorbene Person dazu eingewilligt hat.
+2
+Liegt keine entsprechende Erklärung vor, darf eine Obduktion nur mit
+Einwilligung der Bezugspersonen erfolgen. War die verstorbene Person
+unmündig oder entmündigt, ist die Einwilligung der gesetzlichen Vertretung erforderlich.
 
 Obduktion
 
-1) Fassung gemäss G vom 11. Mai 2005, in Kraft gesetzt auf den 1. Januar 2006.
-2) Fassung gemäss G vom 21. Oktober 2009, in Kraft gesetzt auf den 1. Juni 2010.
+1) Fassung gemäss G vom 21. Oktober 2009, in Kraft gesetzt auf den 1. Juni 2010.
 
-2/2010
+2/2011
 
 13
 
@@ -689,13 +701,9 @@ Obduktion
 
 Gesundheitsgesetz
 
-Liegt keine entsprechende Erklärung vor, darf eine Obduktion nur mit
-Einwilligung der Bezugspersonen erfolgen. War die verstorbene Person
-unmündig oder entmündigt, ist die Einwilligung der gesetzlichen Vertretung erforderlich.
 3
 Vorbehalten bleibt die Anordnung einer Obduktion durch die Strafverfolgungsbehörden oder durch das zuständige Departement beim
 Verdacht auf eine Krankheit, die eine Gefahr für die öffentliche Gesundheit darstellt.
-2
 
 Transplantationen
 
@@ -714,6 +722,8 @@ Ort
 
 Art
 
+Kosten
+
 § 36
 Die Gemeinden sorgen für die Organisation des Friedhof- und Bestattungswesens.
 § 37
@@ -728,25 +738,24 @@ die Kosten des Rücktransportes in seine Wohnsitzgemeinde auf, wird er in
 jener Gemeinde bestattet, in welcher der Tod eingetreten oder der Leichnam gefunden worden ist.
 § 38
 Feuerbestattung erfolgt, sofern der Wille des Verstorbenen nicht entgegensteht oder nicht die nächsten Angehörigen Erdbestattung verlangen.
+§ 39
+1
+In der Wohnsitzgemeinde sind beide Arten der Bestattung unentgeltlich.
 1) Fassung gemäss G vom 21. Oktober 2009, in Kraft gesetzt auf den 1. Juni 2010.
 2) SR 810.21
 
 14
 
-2/2010
-
-810.1
+2/2011
 
 Gesundheitsgesetz
 
-§ 39
-1
-In der Wohnsitzgemeinde sind beide Arten der Bestattung unentgeltlich.
-2
+810.1
+
 Wird der Verstorbene auswärts bestattet, hat die Wohnsitzgemeinde jene
 Kosten zu übernehmen, die bei Bestattung auf einem Friedhof der Gemeinde entstanden wären.
 
-Kosten
+2
 
 VII. Staatsbeiträge
 § 40 1)
@@ -769,18 +778,24 @@ Wer vorsätzlich oder fahrlässig gegen Vorschriften dieses Gesetzes oder
 gegen Vollzugsbestimmungen verstösst, wird mit Busse bestraft.
 § 43
 Die Entscheide von Strafbehörden, die zu diesem Gesetz oder zur Gesundheitsgesetzgebung des Bundes ergehen, sind dem Departement zuzustellen.
+§ 44
+Verstossen Heilmittel, die zur Abgabe an Dritte bestimmt sind, oder Werbeunterlagen für Heilmittel gegen eidgenössische oder kantonale Vorschriften, können sie durch das Departement entschädigungslos eingezogen werden.
+
+1
 
 Strafbares
 Verhalten
 
 Mitteilungspflicht
 
+Einziehung
+
 1) Fassung gemäss G vom 21. Oktober 2009, in Kraft gesetzt auf den 1. Juni 2010.
 2) Fassung gemäss G vom 21. November 2007, in Kraft gesetzt auf den 1. April
 
 2008.
 
-2/2010
+2/2011
 
 15
 
@@ -788,16 +803,11 @@ Mitteilungspflicht
 
 Gesundheitsgesetz
 
-Einziehung
-
-1
+Das Departement ist befugt, die erforderlichen Kontrollen durchzuführen.
+2
 
 Rechtsmittel
 
-§ 44
-Verstossen Heilmittel, die zur Abgabe an Dritte bestimmt sind, oder Werbeunterlagen für Heilmittel gegen eidgenössische oder kantonale Vorschriften, können sie durch das Departement entschädigungslos eingezogen werden.
-2
-Das Departement ist befugt, die erforderlichen Kontrollen durchzuführen.
 § 45
 1)1 ...
 2)2 Gegen Freiheitsbeschränkungen im Sinn der §§ 33c, 33d oder 33e
@@ -823,4 +833,4 @@ rechtspflege vom 18. August 1993, wieder eingefügt durch G vom 26. Juni
 
 16
 
-2/2010
+2/2011
