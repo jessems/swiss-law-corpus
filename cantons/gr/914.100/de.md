@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "914.100"
 title: "Veterinärverordnung"
 lang: "de"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/51665/de"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/51666/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9786"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ halten.
 2
 Im Gesuch ist anzugeben, wo die Praxis geführt werden soll (Praxisadresse).
 
-1.01.2009
+1.07.2011
 
 1
 
@@ -126,7 +126,7 @@ Absolvierung der vorgeschriebenen Ausbildung beizulegen.
 Art. 11
 Erlaubt ist neben der Erhebung des Vorberichts insbesondere:
 1. die äussere Beurteilung des Tieres (adspektorische Untersuchung);
-1.01.2009
+1.07.2011
 
 Veterinärverordnung (VetV)
 2.
@@ -143,6 +143,7 @@ Verboten sind insbesondere alle Untersuchungen an zu besamenden und Untersagte
 nicht zu besamenden Tieren im Sinne einer umfassenden, eigenständigen Tätigkeiten
 Untersuchung der Geschlechtsorgane oder die Vornahme von therapeutischen Massnahmen an den Geschlechtsorganen oder das Stellen wissenschaftlicher Diagnosen wie Eierstockbefunde.
 Art. 13
+1
 Die Bewilligungsinhaberin oder der Bewilligungsinhaber hat über die Buchführung
 übertragenen oder abgegebenen Dosen Buch zu führen. Festzuhalten sind:
 1. Datum des Bezugs;
@@ -156,7 +157,6 @@ vorhanden, andere Kennzeichen);
 Tieres;
 2
 Die Unterlagen sind während mindestens dreier Jahre aufzubewahren.
-1
 
 4.
 
@@ -186,7 +186,7 @@ Das Amt umschreibt den Prüfungsinhalt.
 
 Prüfungsinhalt
 
-1.01.2009
+1.07.2011
 
 3
 
@@ -253,20 +253,19 @@ anordnen.
 4
 Bezüglich der Prüfung gelten im Übrigen die Artikel 15 ff. sinngemäss.
 
-1.01.2009
+1.07.2011
 
 Veterinärverordnung (VetV)
 
 914.100
 
 Art. 23
+1
 Das Gesuch ist zusammen mit dem Nachweis über eine erfolgreich ab- 3. Inhaber von
 Zoo- und Imkergeschlossene anerkannte Ausbildung dem Amt einzureichen.
 fachgeschäften
 2
 Im Übrigen gilt Artikel 22 sinngemäss.
-1
-
 Art. 24
 Arzneimittel sind unzugänglich für Dritte und entsprechend den Lage- Aufbewahrung
 von Arzneimitteln
@@ -280,6 +279,9 @@ einer Detailhandelsbewilligung sein.
 2
 Ist keine zuständige Person bezeichnet, ist jede Person für die Lagerung
 und Buchführung zuständig, welche im Besitze einer Detailhandelsbewilligung ist.
+Art. 25a 1)
+Der Einsatz von Medikamenten mittels Blasrohr oder anderer Narko- Fernapplikation
+sewaffen darf nur zu Diagnosezwecken erfolgen. Über allfällige Ausnahmen entscheidet der zuständige Tierarzt in Absprache mit dem Amt.
 
 IV.
 
@@ -297,17 +299,22 @@ Die regionalen Sammelstellen dienen der Deponierung von Tierkörpern Regionale
 (einschliesslich Wild) bis zu einem Gewicht von 70 Kilo sowie von tieri- Sammelstellen
 1. Zweck
 schen Abfällen aus Schlacht- und Metzgereibetrieben oder aus Privatschlachtungen.
-Art. 28
-Die Standortgemeinde regelt in Übereinkunft mit den angeschlossenen 2. Organisation
-Gemeinden die Öffnungszeiten der regionalen Sammelstelle. Sie bezeichnet die für die Annahme, Lagerung, Bereitstellung zum Verlad und Wartung der Sammelstelle zuständige Institution oder Person.
 
-1.01.2009
+1) Fassung gemäss RB vom 22. Februar 2011; am 1. April 2011 in Kraft getreten
+
+1.07.2011
 
 5
 
 914.100
 
+2. Organisation
+
 Veterinärverordnung (VetV)
+
+Art. 28
+Die Standortgemeinde regelt in Übereinkunft mit den angeschlossenen
+Gemeinden die Öffnungszeiten der regionalen Sammelstelle. Sie bezeichnet die für die Annahme, Lagerung, Bereitstellung zum Verlad und Wartung der Sammelstelle zuständige Institution oder Person.
 
 Transport zur
 Sammelstelle
@@ -349,39 +356,36 @@ Art. 33
 Die Überwachung der Entsorgung tierischer Nebenprodukte obliegt dem
 Amt. Es kann in Bezug auf die kommunalen und regionalen Sammelstellen sowie den Sammeldienst fachtechnische Weisungen erlassen.
 
-V.
-Fähigkeitsüberprüfung bei
-Enthornung und
-Kastration
-1. Meldung durch
-den Bestandestierarzt
-
 6
+
+1.07.2011
+
+Veterinärverordnung (VetV)
+
+V.
+
+914.100
 
 Tierschutz
 
 Art. 34
 1
-Die Anmeldung durch den Bestandestierarzt darf erst erfolgen, wenn die
-Tierhalterin oder der Tierhalter die Enthornung oder die Kastration an jeweils mindestens fünf Fällen unter Aufsicht des Bestandestierarztes geübt
+Die Anmeldung durch den Bestandestierarzt darf erst erfolgen, wenn die Fähigkeitsüberbei
+Tierhalterin oder der Tierhalter die Enthornung oder die Kastration an je- prüfung
+Enthornung und
+weils mindestens fünf Fällen unter Aufsicht des Bestandestierarztes geübt Kastration
+1. Meldung durch
 hat.
-2
-Der Bestandestierarzt bestätigt mit seiner Anmeldung, dass die Tierhalterin oder der Tierhalter über die notwendigen praktischen Fähigkeiten verfügt, die Eingriffe tierschutzkonform durchzuführen.
-
-1.01.2009
-
-Veterinärverordnung (VetV)
-
-914.100
-
+den Bestandes2
+Der Bestandestierarzt bestätigt mit seiner Anmeldung, dass die Tierhalte- tierarzt
+rin oder der Tierhalter über die notwendigen praktischen Fähigkeiten verfügt, die Eingriffe tierschutzkonform durchzuführen.
 Art. 35
+1
 Die Prüfgebühren von 300 Franken sind mit der Anmeldung zu entrich- 2. Prüfgebühren
 ten.
 2
 Solange die Gebühren nicht entrichtet sind, gilt die Anmeldung nicht als
 vollständig.
-1
-
 Art. 36
 Die Tierhalterin oder der Tierhalter hat die praktischen Fähigkeiten durch 3. Überprüfung
 einen Eingriff an einem Tier seines Bestandes im Beisein eines Vertreters
@@ -406,28 +410,29 @@ Art. 39
 Zur Prüfung betreffend den Einsatz von Hilfsmittel und Geräte an Hunden Hilfsmittel und
 Geräte an Hunden
 wird zugelassen, wer die vom Amt festgesetzte Gebühr entrichtet hat.
-Art. 40
-Zuständig zur Bestätigung der Gleichwertigkeit einer Ausbildung im Bestätigung im
-der
-Sinne von Artikel 196 litera c der Tierschutzverordnung ist das Amt für Bereich
-Fischereiberufe
-Jagd und Fischerei.
 
-VI.
-
-Viehhandel
-
-Art. 41
-Die Viehhandelskontrollen für das aufgelaufene Jahr sind bis zum 31. Ja- Viehhandelskontrolle
-nuar des Folgejahres dem Amt einzureichen.
-
-1.01.2009
+1.07.2011
 
 7
 
 914.100
 
+Bestätigung im
+Bereich der
+Fischereiberufe
+
 Veterinärverordnung (VetV)
+
+Art. 40
+Zuständig zur Bestätigung der Gleichwertigkeit einer Ausbildung im
+Sinne von Artikel 196 litera c der Tierschutzverordnung ist das Amt für
+Jagd und Fischerei.
+
+VI.
+Viehhandelskontrolle
+
+Art. 41
+Die Viehhandelskontrollen für das aufgelaufene Jahr sind bis zum 31. Januar des Folgejahres dem Amt einzureichen.
 
 VII.
 Überwachung des
@@ -439,12 +444,16 @@ Nachkontrollen
 Beiträge an die
 Schlachttieruntersuchung
 
+8
+
+Viehhandel
+
 Gebühren und Finanzierung
 
 Art. 42
 Im Rahmen des Tierverkehrs mit dem Ausland werden für die amtstierärztlichen Aufwendungen zur Gesundheitsüberwachung folgende Gebühren erhoben:
-Fr. 60.00
 1. Erstellung Zeugnis (z.B. TRACES-Zeugnis):
+Fr. 60.00
 2. Tierärztliche Kontrolltätigkeit pro Stunde:
 Fr. 140.00
 3. Laborkosten pro Tier:
@@ -477,35 +486,31 @@ Art. 44
 Aus dem Tierseuchenfonds werden jährlich Beiträge zur Finanzierung der
 Schlachttieruntersuchung entrichtet.
 
-VIII. Schlussbestimmungen
-Aufhebung
-bisherigen Rechts
+1.07.2011
 
+Veterinärverordnung (VetV)
+
+914.100
+
+VIII. Schlussbestimmungen
 Art. 45
+Aufhebung
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
+bisherigen Rechts
 a) Reglement über die Organisation des Sammeldienstes zur Entsorgung
 tierischer Abfälle und den Betrieb der regionalen Sammelstellen vom
 15. Dezember 1998 1);
 b) Gebührenordnung für den Vollzug der Bundesgesetzgebung über den
 Tierschutz vom 22. August 1983 2).
-1) BR 914.460
-2) BR 497.200
-
-8
-
-1.01.2009
-
-Veterinärverordnung (VetV)
-
 Art. 46
-Diese Verordnung tritt mit dem Veterinärgesetz in Kraft 1).
-
-914.100
+Diese Verordnung tritt mit dem Veterinärgesetz in Kraft 3).
 
 Inkrafttreten
 
-1) Mit RB vom 11. November 2008 auf den 1. Dezember 2008 in Kraft gesetzt.
+1) BR 914.460
+2) BR 497.200
+3) Mit RB vom 11. November 2008 auf den 1. Dezember 2008 in Kraft gesetzt.
 
-1.01.2009
+1.07.2011
 
 9
