@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.111"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2006-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.111/versions/755/show_as_json"
+version: "2011-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.111/versions/1038/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/971"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Krankenversicher
 
 (V EG KVG)
 
-Vom 20.03.1996 (Stand 01.01.2006)
+Vom 20.03.1996 (Stand 01.04.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -31,25 +31,13 @@ beschliesst:
 
 <sup>2</sup> Für sie wird die Wahl des Versicherers eingeschränkt. Der Kantonale Sozialdienst schliesst für diese Personen einen Vertrag mit einem Krankenversicherer ab.
 
-# 2. Spitalliste
+# 2. … \*
 
-###### § 2 Kategorien
+###### § 2 \* …
 
-<sup>1</sup> Die Spitalliste enthält folgende Kategorien:
+###### § 3 \* …
 
-- a) Anstalten oder deren Abteilungen, die der stationären Behandlung akuter Krankheiten dienen;
-- b) Anstalten oder deren Abteilungen, die der stationären Durchführung von Massnahmen der medizinischen Rehabilitation dienen;
-- c) Anstalten, Einrichtungen oder ihre Abteilungen, die der Pflege und medizinischen Betreuung sowie der Rehabilitation von Langzeitpatientinnen und -patienten dienen (Pflegeheimliste).
-
-###### § 3 Aufnahmevoraussetzungen
-
-<sup>1</sup> Die in § 2 genannten Anstalten, Einrichtungen oder ihre Abteilungen werden auf die Spitalliste aufgenommen, wenn sie die Bedingungen von Art. 39 Abs. 1 lit. a–d des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^3] erfüllen und Bestandteil der kantonalen Spital- oder Altersheimkonzeption sind.
-
-###### § 4 Zuständigkeit und Verfahren
-
-<sup>1</sup> Der Regierungsrat entscheidet auf Gesuch über die Aufnahme auf der Spitalliste.
-
-<sup>2</sup> Die Spitalliste und deren Änderungen sind im Amtsblatt mit Rechtsmittelbelehrung zu publizieren.
+###### § 4 \* …
 
 # 3. Ausserkantonale Hospitalisation
 
@@ -102,7 +90,7 @@ beschliesst:
 
 ###### § 10 Anspruchsberechtigung
 
-<sup>1</sup> § 14 EG KVG gilt sinngemäss auch für Ausländerinnen und Ausländer gemäss Art. 1 Abs. 2 lit. a der Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^4], die im Jahr der Prämienverbilligung während der Dauer ihres bewilligten Aufenthaltes im Kanton Aargau wohnhaft sind.
+<sup>1</sup> § 14 EG KVG gilt sinngemäss auch für Ausländerinnen und Ausländer gemäss Art. 1 Abs. 2 lit. a der Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^3], die im Jahr der Prämienverbilligung während der Dauer ihres bewilligten Aufenthaltes im Kanton Aargau wohnhaft sind.
 
 <sup>2</sup> Für die Fristen zur Geltendmachung der Prämienverbilligung gelten § 17 Abs. 1 und 2 EG KVG respektive § 15 dieser Verordnung sinngemäss.
 
@@ -172,28 +160,28 @@ beschliesst:
 
 ###### § 17 Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung zum Sozialhilfegesetz (Sozialhilfeverordnung) vom 18. April 1983[^5] wird wie folgt geändert:
+<sup>1</sup> Die Verordnung zum Sozialhilfegesetz (Sozialhilfeverordnung) vom 18. April 1983[^4] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>2</sup> Die Verordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen vom 2. Juni 1980[^6] wird wie folgt geändert:
+<sup>2</sup> Die Verordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen vom 2. Juni 1980[^5] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
 ###### § 17a \* Besitzstand für Bezügerinnen und Bezüger von Ergänzungsleistungen
 
-<sup>1</sup> Personen, die wegen der Änderung vom 18. März 1994 von Art. 3 Abs. 4 Bst. d des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^7] ihren Anspruch auf Ergänzungsleistungen verloren haben, erhalten für das Jahr 1996 eine Prämienverbilligung von Amtes wegen im Umfang der bezogenen Ergänzungsleistung.
+<sup>1</sup> Personen, die wegen der Änderung vom 18. März 1994 von Art. 3 Abs. 4 Bst. d des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^6] ihren Anspruch auf Ergänzungsleistungen verloren haben, erhalten für das Jahr 1996 eine Prämienverbilligung von Amtes wegen im Umfang der bezogenen Ergänzungsleistung.
 
 ###### § 18 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
-- a) die Verordnung über die kantonalen Vollzugsmassnahmen zum revidierten Bundesgesetz über die Kranken- und Unfallversicherung vom 7. Dezember 1967[^8];
-- b) die Verordnung über den Rahmentarif für ärztliche Leistungen vom 8. September 1986[^9];
-- c) die Verordnung über den Rahmentarif für zahnärztliche Leistungen (Zahnarzttarif) vom 17. Mai 1995[^10];
-- d) der Hebammentarif vom 4. Februar 1980[^11];
-- e) die Verordnung über die Beiträge an die ausserkantonale Hospitalisierung vom 29. September 1986[^12];
-- f) § 5 Abs. 5 der Verordnung über die Drogenhilfe[^13].
+- a) die Verordnung über die kantonalen Vollzugsmassnahmen zum revidierten Bundesgesetz über die Kranken- und Unfallversicherung vom 7. Dezember 1967[^7];
+- b) die Verordnung über den Rahmentarif für ärztliche Leistungen vom 8. September 1986[^8];
+- c) die Verordnung über den Rahmentarif für zahnärztliche Leistungen (Zahnarzttarif) vom 17. Mai 1995[^9];
+- d) der Hebammentarif vom 4. Februar 1980[^10];
+- e) die Verordnung über die Beiträge an die ausserkantonale Hospitalisierung vom 29. September 1986[^11];
+- f) § 5 Abs. 5 der Verordnung über die Drogenhilfe[^12].
 
 ###### § 19 Publikation und Inkrafttreten
 
@@ -232,12 +220,20 @@ Gut
 | 11.01.2006 | 01.01.2006 | § 10d | eingefügt | 2006 S. 13 |
 | 11.01.2006 | 01.01.2006 | § 10e | eingefügt | 2006 S. 13 |
 | 11.01.2006 | 01.01.2006 | § 12 | totalrevidiert | 2006 S. 13 |
+| 09.03.2011 | 01.04.2011 | Titel 2. | aufgehoben | 2011/2-04 |
+| 09.03.2011 | 01.04.2011 | § 2 | aufgehoben | 2011/2-04 |
+| 09.03.2011 | 01.04.2011 | § 3 | aufgehoben | 2011/2-04 |
+| 09.03.2011 | 01.04.2011 | § 4 | aufgehoben | 2011/2-04 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.03.1996 | 01.05.1996 | Erstfassung | 1996 S. 69 |
+| Titel 2. | 09.03.2011 | 01.04.2011 | aufgehoben | 2011/2-04 |
+| § 2 | 09.03.2011 | 01.04.2011 | aufgehoben | 2011/2-04 |
+| § 3 | 09.03.2011 | 01.04.2011 | aufgehoben | 2011/2-04 |
+| § 4 | 09.03.2011 | 01.04.2011 | aufgehoben | 2011/2-04 |
 | § 6 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 445 |
 | § 6 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 445 |
 | § 7 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 445 |
@@ -253,14 +249,13 @@ Gut
 
 [^1]: SAR 837.100
 [^2]: AS 1991 1166; aufgehoben (AS 1999 2318)
-[^3]: SR 832.10
-[^4]: SR 832.102
-[^5]: AGS Bd. 11 S. 29; aufgehoben (AGS 2006 S. 216)
-[^6]: SAR 320.111
-[^7]: AS 1965 537; aufgehoben (AS 2007 6055); AS 1995 1364
-[^8]: AGS Bd. 6 S. 709; Bd. 7 S. 689; Bd. 9 S. 80; Bd. 10 S. 609; Bd. 12 S. 103; Bd. 14 S. 103
-[^9]: AGS Bd. 12 S. 85
-[^10]: AGS 1995 S. 62
-[^11]: AGS Bd. 10 S. 118
-[^12]: AGS Bd. 12 S. 87
-[^13]: AGS Bd. 14 S. 637; aufgehoben (AGS 2009 S. 419)
+[^3]: SR 832.102
+[^4]: AGS Bd. 11 S. 29; aufgehoben (AGS 2006 S. 216)
+[^5]: SAR 320.111
+[^6]: AS 1965 537; aufgehoben (AS 2007 6055); AS 1995 1364
+[^7]: AGS Bd. 6 S. 709; Bd. 7 S. 689; Bd. 9 S. 80; Bd. 10 S. 609; Bd. 12 S. 103; Bd. 14 S. 103
+[^8]: AGS Bd. 12 S. 85
+[^9]: AGS 1995 S. 62
+[^10]: AGS Bd. 10 S. 118
+[^11]: AGS Bd. 12 S. 87
+[^12]: AGS Bd. 14 S. 637; aufgehoben (AGS 2009 S. 419)
