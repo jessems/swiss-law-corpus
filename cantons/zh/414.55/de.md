@@ -1,59 +1,63 @@
 ---
 jurisdiction: "ZH"
 number: "414.55"
-title: "Reglement über den Studiengang für Lehrpersonen berufskundlicher Bildung an Berufsfachschulen am ZHSF"
+title: "Reglement über den Studiengang «Berufskundliche Bildung an Berufsfachschulen» an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2006-10-01"
-source: "https://zh.odat.ch/cc/414.55-056.html"
+version: "2011-04-01"
+source: "https://zh.odat.ch/cc/414.55-072.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23413"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Reglement über den Studiengang für Lehrpersonen berufskundlicher Bildung an Berufsfachschulen am ZHSF
+Reglement über den Studiengang «Berufskundliche Bildung an Berufsfachschulen» an der Pädagogischen Hochschule Zürich
 
-(vom 21. August 2006)[^1]
+(vom 14. Dezember 2010)[^1][^2]
 
-Die Schulleitung der Pädagogischen Hochschule beschliesst:
+Der Fachhochschulrat,
+
+gestützt auf § 10 Abs. 3 lit. c des Fachhochschulgesetzes vom 2. April 2007[^3],
+
+beschliesst:
 
 # A. Allgemeine Bestimmungen
 
-###### § 1 Titel
+###### § 1 Lehrdiplom
 
-Der Titel diplomierte Berufsfachschullehrerin oder diplomierter Berufsfachschullehrer wird vom Zürcher Hochschulinstitut für Schulpädagogik und Fachdidaktik (ZHSF) und der Pädagogischen Hochschule Zürich (PHZH) verliehen und bescheinigt den erfolgreichen Abschluss einer eidgenössisch anerkannten pädagogisch-didaktischen Grundausbildung auf Fachhochschulstufe für die Lehrtätigkeit berufskundlicher Bildung an Berufsfachschulen.
+Das Lehrdiplom für den berufskundlichen Unterricht an Berufsfachschulen wird von der Pädagogischen Hochschule Zürich (PHZH) verliehen. Es bestätigt den Abschluss des Bildungsgangs gemäss Art. 46 Abs. 2 der eidgenössischen Berufsbildungsverordnung (BBV)[^4].
 
 ###### § 2 Trägerschaft
 
-Das ZHSF der Pädagogischen Hochschule Zürich, der Universität Zürich und der ETH Zürich sowie die PHZH sind Träger des Studiengangs zur Ausbildung von Berufsfachlehrpersonen auf der Sekundarstufe II.
+Die PHZH ist Trägerin des Studiengangs «Berufskundliche Bildung an Berufsfachschulen».
 
-###### § 3 Zielsetzung
+###### § 3 ZHSF
 
-Der Studiengang ist eine berufsbegleitende Ausbildung mit dem Zweck, die Studierenden für den Unterricht an Berufsfachschulen zu qualifizieren. Durch die Verbindung von Theorie und Praxis wird gemäss Rahmenlehrplan für Berufsbildungsverantwortliche des Bundesamtes für Berufsbildung und Technologie (BBT) eine berufspädagogische Handlungskompetenz erworben.
+Das Zürcher Hochschulinstitut für Schulpädagogik und Fachdidaktik (ZHSF), getragen von der PHZH, der Universität und der Eidgenössischen Technischen Hochschule, ist für die Kooperation und die Koordination in der Aus- und Weiterbildung von Lehrerinnen und Lehrern für die Sekundarstufe II zuständig.
 
-###### § 4 Gebühren
+###### § 4 Zielsetzung
 
-Die Studiengebühren richten sich nach der Verordnung über die Studiengebühren an der Zürcher Fachhochschule[^2].
+Der Studiengang ist eine berufsbegleitende Ausbildung mit dem Zweck, die Studierenden für den Unterricht an Berufsfachschulen zu qualifizieren. Durch die Verbindung von Theorie und Praxis wird gemäss Rahmenlehrplan für Berufsbildungsverantwortliche des BBT eine berufspädagogische Handlungskompetenz erworben.
 
-###### § 5 Kompetenzbereich
+###### § 5 Gebühren
 
-Das Diplom als Berufsfachschullehrerin oder Berufsfachschullehrer qualifiziert für das Unterrichten in berufskundlicher Bildung an Berufsfachschulen.
+Die Studiengebühren richten sich nach der Verordnung über die Studiengebühren an der Zürcher Fachhochschule[^5].
 
 # B. Zulassungsbedingungen
 
-###### § 6 Fachliche Voraussetzungen
+###### § 6 Voraussetzungen
 
-Für die Zulassung zum Studium müssen folgende Voraussetzungen kumulativ erfüllt sein:
+<sup>1</sup> Für die Zulassung zum Studium müssen folgende Voraussetzungen kumulativ erfüllt sein:
 
-- entsprechender Abschluss der höheren Berufsbildung oder einer Hochschule (Berufsbildungsverordnung[^3] Art. 46 Abs. 2 lit. a),
-- Betriebstätigkeit oder Berufserfahrung von mindestens sechs Monaten.
+- a. entsprechender Abschluss der höheren Berufsbildung oder einer Hochschule (Bachelor- oder Masterdiplom, gleichwertige altrechtliche Diplome),
+- b. Betriebstätigkeit oder Berufserfahrung von mindestens sechs Monaten.
+
+<sup>2</sup> Über die Zulassung aufgrund gleichwertiger Abschlüsse entscheidet die Aufnahmekommission.
 
 ###### § 7 Allgemeinbildung
 
-<sup>1</sup> Falls auf Grund der Vorbildung Voraussetzungen im Bereich Allgemeinbildung fehlen, können Ergänzungsleistungen verlangt werden.
+<sup>1</sup> Falls aufgrund der Vorbildung Voraussetzungen im Bereich Allgemeinbildung fehlen, legt die Aufnahmekommission Ergänzungsleistungen fest.
 
-<sup>2</sup> Für die Festlegung und Überprüfung der Ergänzungsleistungen ist die Aufnahmekommission der PHZH zuständig. Die Studienleiterin oder der Studienleiter wird bei den Entscheiden der Aufnahmekommission einbezogen.
-
-<sup>3</sup> Ein Studienbeginn ist erst möglich, wenn die Ergänzungsleistungen erfolgreich abgelegt worden sind.
+<sup>2</sup> Ein Studienbeginn ist erst möglich, wenn die Ergänzungsleistungen erfolgreich abgelegt worden sind.
 
 ###### § 8 Unterrichtserfahrung
 
@@ -61,179 +65,148 @@ Die Studierenden müssen sich vor Studienbeginn darüber ausweisen, dass sie min
 
 ###### § 9 Anerkennung ausländischer Ausweise
 
-Über die Anerkennung ausländischer Ausweise der Vorbildung entscheidet die Aufnahmekommission der PHZH in Zusammenarbeit mit der Studienleitung.
+Über die Anerkennung ausländischer Ausweise der Vorbildung entscheidet die Aufnahmekommission.
 
 # C. Studiengang
 
-###### § 10 Umfang und Dauer des Studiums
+###### § 10 Grundlagen
 
-<sup>1</sup> Die Ausbildung zur eidgenössisch diplomierten Lehrperson berufskundlicher Bildung umfasst 60 Kreditpunkte nach dem European Credit Transfer- und Akkumulationssystem. Voraussetzung für den Erwerb von Kreditpunkten ist das Erbringen von als genügend bewerteten Leistungsnachweisen. Ein Kreditpunkt entspricht einer studentischen Arbeitsleistung von 30 Stunden.
+Die Leitung des Prorektorats Ausbildung erlässt einen Studienplan, Prüfungsanforderungen und folgende Richtlinien:
 
-<sup>2</sup> Die Kreditpunkte können bis höchstens sechs Jahre nach dem Ende desjenigen Semesters, in dem sie erworben wurden, für den Abschluss verwendet werden. Eine Verlängerung ist nur in begründeten Fällen möglich und muss von der Studienleitung bewilligt werden.
+- a. Richtlinie zur berufspraktischen Ausbildung (Unterrichtspraktikum) BK,
+- b. Richtlinie zur Eignungsbeurteilung BK,
+- c. Richtlinie zum ausserschulischen Praktikum BK.
 
 ###### § 11 Immatrikulation
 
-Studierende, die nach dem vorliegenden Reglement studieren, müssen an der PHZH immatrikuliert sein. Die Zulassungsbedingungen richten sich nach §§ 6 ff.
+Studierende, die nach diesem Reglement studieren, müssen an der PHZH immatrikuliert sein.
 
-###### § 12 Ausbildungsbereiche
+###### § 12 Umfang und Dauer des Studiums
 
-<sup>1</sup> Die Ausbildung besteht aus den Bereichen Erziehungswissenschaften und Berufspädagogik, Fachdidaktik und Berufspraxis. Die Anteile der Bereiche richten sich nach der Struktur- und Stundentafel Berufsbildung des ZHSF und den Vorgaben des Rahmenlehrplans für Berufsbildungsverantwortliche des BBT.
+<sup>1</sup> Die berufspädagogische Ausbildung zur diplomierten Lehrperson berufskundlicher Bildung umfasst 60 Kreditpunkte nach dem Europäischen Kreditpunktetransfer- und Akkumulierungssystem (European Credit Transfer-and Accumulationsystem, ECTS). Voraussetzung für den Erwerb von Kreditpunkten ist das Erbringen von als genügend bewerteten Leistungsnachweisen. Ein Kreditpunkt entspricht einer studentischen Arbeitsleistung von 30 Stunden.
 
-<sup>2</sup> Im Rahmen der Berufspraxis sind zwei Unterrichtspraktika zu absolvieren. Diese gelten als Module.
+<sup>2</sup> Die Kreditpunkte können bis höchstens sechs Jahre nach dem Ende desjenigen Semesters, in dem sie erworben wurden, für den Abschluss verwendet werden. Eine Verlängerung ist nur in begründeten Fällen möglich und bedarf der Bewilligung der Prorektorin oder des Prorektors Ausbildung.
 
-<sup>3</sup> Einzelheiten zu den Unterrichtspraktika werden in den Richtlinien zum Unterrichtspraktikum geregelt, die vom ZHSF erlassen werden.
+###### § 13 Ausbildungsbereiche
 
-###### § 13 Portfolio
+<sup>1</sup> Die Ausbildung besteht aus den Bereichen Erziehungswissenschaften und Berufspädagogik, Fachdidaktik und Berufspraxis und richtet sich nach den Vorgaben des Rahmenlehrplans für Berufsbildungsverantwortliche des BBT.
+
+<sup>2</sup> Im Rahmen der Berufspraxis sind zwei Unterrichtspraktika zu absolvieren. Diese gelten als Module. Einzelheiten werden in der Richtlinie zur berufspraktischen Ausbildung BK (Unterrichtspraktikum) geregelt.
+
+###### § 14 Portfolio
 
 Die Studierenden führen studienbegleitend ein Portfolio. Dies ist eine Sammlung von Arbeiten, mit der Aspekte des Lernprozesses sowie Fortschritte im Leistungsstand dokumentiert werden.
 
-###### § 14 Eignungsbeurteilung
+###### § 15 Eignungsbeurteilung
 
-<sup>1</sup> Vor Studienbeginn findet eine Eignungsbeurteilung statt. Diese besteht aus einer persönlichen Standortbestimmung und einem Assessment.
+<sup>1</sup> Die Eignungsbeurteilung besteht aus einer persönlichen Standortbestimmung und einem Assessment.
 
-<sup>2</sup> Treten Zweifel an der beruflichen Eignung auf, wird eine erweiterte Eignungsbeurteilung eingeleitet, die insbesondere im Rahmen der berufspraktischen Ausbildung stattfindet.
+<sup>2</sup> Sie findet vor Studienbeginn statt. Sind die zur Verfügung stehenden Assessmenttermine alle belegt, kann die Eignungsbeurteilung bis Ende des 1. Semesters nachgeholt werden.
 
-<sup>3</sup> Wird bei einer Studentin oder einem Studenten bei der erweiterten Eignungsbeurteilung festgestellt, dass sie oder er sich für den Lehrberuf nicht eignet, stellt die Prorektorin oder der Prorektor Ausbildung der PHZH der Schulleitung einen Antrag auf Ausschluss vom weiteren Studium. Die entsprechende Verfügung kann mit Rekurs an die Rekurskommission der Zürcher Hochschulen angefochten werden.
+<sup>3</sup> Wird im Assessment keine genügende Beurteilung erreicht, ist die Eignungsabklärung noch nicht abgeschlossen und wird während des Studiums weitergeführt.
 
-<sup>4</sup> Für das Verfahren der Eignungsbeurteilung erlässt das ZHSF Richtlinien.
+<sup>4</sup> Treten während des Studiums Zweifel an der beruflichen Eignung auf, wird eine erweiterte Eignungsbeurteilung eingeleitet. Wird bei einer oder einem Studierenden bei der erweiterten Eignungsbeurteilung festgestellt, dass sie oder er sich für den Lehrberuf nicht eignet, stellt die Prorektorin oder der Prorektor Ausbildung der Hochschulleitung Antrag auf Ausschluss vom weiteren Studium. Der entsprechende Beschluss kann mit Rekurs an die Rekurskommission der Zürcher Hochschulen angefochten werden.
 
-###### § 15 Studienordnung
+<sup>5</sup> Das Verfahren der Eignungsbeurteilung ist in der Richtlinie zur Eignungsbeurteilung BK geregelt.
 
-Das ZHSF erlässt eine Studienordnung in Kooperation mit den Partnerhochschulen.
+# D. Module und Kreditpunkte
 
-# D. Vorschriften über Module und Kreditpunkte
+###### § 16 Verhältnis zu anderen Rechtserlassen
 
-###### § 16 Leistungsnachweise
+Soweit dieser Abschnitt keine besonderen Vorschriften enthält, gelten der Abschnitt «Grundlegende Bestimmungen» der Richtlinie zu den Leistungsnachweisen an der PHZH sowie der Abschnitt «Allgemeines zum Prüfungsverfahren» der Richtlinie zu den Prüfungsmodalitäten an der PHZH in ihrer jeweils aktuellen Fassung.
 
-Die Kriterien für erbrachte oder nicht erbrachte Leistungsnachweise werden von den Dozierenden festgelegt und stützen sich sinngemäss auf die Richtlinien zu den Leistungsnachweisen der PHZH.
+###### § 17 Zulassung zu den Modulen
 
-###### § 17 Betrugshandlungen
-
-<sup>1</sup> Bei Betrugshandlungen, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, sich während der Durchführung eines Leistungsnachweises unerlaubterweise unterhält oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, erklärt die PHZH den Leistungsnachweis als nicht bestanden oder einen ausgestellten Ausweis als ungültig.
-
-<sup>2</sup> Wurde der Titel bereits verliehen, so wird dieser auf Grund eines Beschlusses der PHZH und des ZHSF aberkannt; allfällige Urkunden werden eingezogen.
-
-###### § 18 Zulassung zu den Modulen
-
-<sup>1</sup> Die Studierenden werden zu einem Modul zugelassen, sofern sie die Voraussetzungen erfüllen, die in der Studienordnung für das betreffende Modul genannt sind.
+<sup>1</sup> Die Studierenden werden zu einem Modul zugelassen, sofern sie für das betreffende Modul die Voraussetzungen erfüllen, die im Studienplan genannt sind.
 
 <sup>2</sup> Die Studierenden haben während des Studiums berufskundlichen Unterricht an einer Berufsfachschule zu erteilen.
 
-###### § 19 Wiederholung von Modulen
+###### § 18 Wiederholung von Modulen
 
-Nicht bestandene Module können einmal wiederholt werden. Ist ein Wahlpflichtmodul nach der Wiederholung nicht bestanden, kann es einmal durch ein anderes Modul ersetzt werden. § 30 bleibt vorbehalten.
+Nicht bestandene Module können einmal wiederholt werden. Ist ein Wahlpflichtmodul nach der Wiederholung nicht bestanden, kann es einmal durch ein anderes Modul ersetzt werden.
 
-###### § 20 Kreditpunkte für gleiche und ähnliche Module
+###### § 19 Anrechnung bereits erworbener Kreditpunkte
 
-Wurde ein Modul erfolgreich absolviert, so werden für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren Kreditpunkte angerechnet. In Zweifelsfällen entscheidet die Studienleiterin oder der Studienleiter.
-
-###### § 21 Vergabe von Kreditpunkten
-
-Die für den Erwerb von Kreditpunkten zu erbringenden Leistungen werden mit der Aussage «bestanden» oder «nicht bestanden» bewertet. Kreditpunkte werden entweder vollständig oder gar nicht vergeben.
-
-###### § 22 Anrechnung bereits erworbener Kreditpunkte
-
-An einer Hochschule erbrachte Leistungen können anerkannt und die entsprechenden Kreditpunkte angerechnet werden, sofern sie äquivalent sind. Über die Äquivalenz entscheidet die Studienleiterin oder der Studienleiter.
+An einer Hochschule erbrachte Leistungen können anerkannt und die entsprechenden Kreditpunkte angerechnet werden, sofern sie äquivalent sind. Über die Äquivalenz entscheidet die Abteilungsleitung.
 
 # E. Diplomprüfung
 
-###### § 23 Inhalt
+###### § 20 Verhältnis zu anderen Rechtserlassen
 
-Die Diplomprüfung umfasst folgende Teilprüfungen:
+Soweit dieser Abschnitt keine besonderen Vorschriften enthält, gilt die Richtlinie zu den Prüfungsmodalitäten an der PHZH in ihrer jeweils aktuellen Fassung. Mangels Zwischenprüfung nicht anwendbar sind die §§ 9–13.
 
-- eine halbstündige mündliche Prüfung in Berufspädagogik,
-- eine viertelstündige mündliche Prüfung in Fachdidaktik,
-- eine berufspraktische Prüfung im berufskundlichen Unterricht.
+###### § 21 Inhalt
 
-###### § 24 Benotung
+<sup>1</sup> Die Diplomprüfung umfasst folgende Teilprüfungen:
 
-<sup>1</sup> Die Diplomprüfung stellt ein Modul dar. Der entsprechende Leistungsnachweis ist erbracht, wenn jede der drei Teilprüfungen mit einer genügenden Leistung bestanden ist.
+- a. eine mündliche Prüfung in Berufspädagogik,
+- b. eine mündliche Prüfung in Fachdidaktik,
+- c. eine berufspraktische Prüfung im berufskundlichen Unterricht (Lehrprobe und Kolloquium).
 
-<sup>2</sup> Diese Teilprüfungen werden je mit einer Note zwischen 1 und 6 bewertet, wobei 6 die beste und 1 die niedrigste Leistung bezeichnet. Halbe Noten sind zulässig. Noten unter 4 stehen für ungenügende Leistungen.
+<sup>2</sup> Die berufspraktische Prüfung besteht aus zwei Prüfungslektionen und einem halbstündigen Kolloquium. Das Kolloquium dient der Reflexion der Prüfungslektionen. Die Lehrprobe und das Kolloquium werden mit je einer Note bewertet.
 
-###### § 25 Validierung
+###### § 22 Teilprüfung Berufspädagogik
 
-Das ZHSF validiert die Ergebnisse der Diplomprüfung.
+Zur Teilprüfung Berufspädagogik wird zugelassen, wer die Module in Berufspädagogik bestanden hat.
 
-###### § 26 Prüfungen in Berufspädagogik und Didaktik
+###### § 23 Teilprüfung Fachdidaktik
 
-<sup>1</sup> Die Prüfung in Berufspädagogik wird von der zuständigen Professorin oder vom zuständigen Professor durchgeführt:
+Zur Teilprüfung Fachdidaktik wird zugelassen, wer ein abgeschlossenes, von der Fachdidaktikerin oder dem Fachdidaktiker angenommenes Portfolio vorweist.
 
-<sup>2</sup> Die Prüfung in Fachdidaktik wird von einer Dozentin oder einem Dozenten durchgeführt.
+###### § 24 Teilprüfung Lehrprobe
 
-<sup>3</sup> Den Prüfungen wohnt eine fachlich und didaktisch qualifizierte Person als Expertin oder Experte bei. Diese wird von der Studienleiterin oder dem Studienleiter bestimmt.
+Zur berufspraktischen Prüfung wird zugelassen, wer eine Bestätigung der Unterrichtspraxis im berufskundlichen Unterricht und ein abgeschlossenes, von der Fachdidaktikerin oder dem Fachdidaktiker angenommenes Portfolio vorweist.
 
-###### § 27 Lehrprobe
+###### § 25 Prüfungsorganisation
 
-<sup>1</sup> Die berufspraktische Prüfung besteht aus zwei Prüfungslektionen und einem halbstündigen Kolloquium. Das Kolloquium dient der Reflexion der Prüfungslektionen. Prüfungslektionen und Kolloquium führen zu einer gemeinsamen Note.
+Die Prüfungen werden von der Abteilungsleitung organisiert; für die Lehrprobe geschieht dies in Zusammenarbeit mit einer Prüfungsleiterin oder einem Prüfungsleiter aus dem Berufsfeld.
 
-<sup>2</sup> Examinatorin oder Examinator ist eine Fachdidaktikerin oder ein Fachdidaktiker. Als Expertin oder Experte fungiert eine fachlich und didaktisch qualifizierte Person.
+###### § 26 Bestehen
 
-<sup>3</sup> Die Prüfungen werden von einer Prüfungsleiterin oder einem Prüfungsleiter in Zusammenarbeit mit der Studienleitung organisiert. Sie oder er ist eine qualifizierte Berufsschullehrperson und wird von der Professur für Berufsbildung bestimmt.
+<sup>1</sup> Die Diplomprüfung ist bestanden, wenn jede der drei Teilprüfungen mit einer genügenden Leistung bestanden ist.
 
-###### § 28 Anmeldung zur Lehrprobe
+<sup>2</sup> Die Teilprüfungen werden je mit einer Note zwischen 1 und 6 bewertet, wobei 6 die beste und 1 die niedrigste Leistung bezeichnet. Halbe Noten sind zulässig. Noten unter 4 stehen für ungenügende Leistungen.
 
-Bei der Anmeldung zur berufspraktischen Prüfung müssen folgende Dokumente vorliegen:
+###### § 27 Wiederholung der Prüfungsteile
 
-- je ein Ausweis zu den bestandenen Teilprüfungen der Diplomprüfung in Berufspädagogik und in Fachdidaktik (gemäss § 26),
-- Bestätigung der Unterrichtspraxis im berufskundlichen Unterricht (gemäss § 18),
-- Nachweis über die erbrachten Leistungen bzw. die erworbenen Kreditpunkte in den Modulen des Studiengangs,
-- abgeschlossenes und von der Fachdidaktikerin oder dem Fachdidaktiker angenommenes Portfolio.
+<sup>1</sup> Wird eine Teilprüfung nicht bestanden, so kann der nicht bestandene Teil frühestens nach 6, spätestens nach 24 Monaten wiederholt werden. Bei erneutem Nichtbestehen beschliesst die Leitung des Prorektorats Ausbildung den Ausschluss vom Studiengang.
 
-###### § 29 Verbindlichkeit der Anmeldung
-
-<sup>1</sup> Eine Verschiebung eines festgelegten Prüfungstermins ist nur bei Vorliegen zwingender Gründe, insbesondere bei Krankheit und Unfall, möglich.
-
-<sup>2</sup> Erscheint eine Kandidatin oder ein Kandidat ohne einen zwingenden Grund nicht an einem Prüfungstermin, wird die Prüfung als nicht bestanden gewertet.
-
-###### § 30 Wiederholung der Prüfungsteile
-
-<sup>1</sup> Wird eine Teilprüfung nicht bestanden, so kann der nicht bestandene Teil frühestens nach 6, spätestens nach 24 Monaten wiederholt werden. Bei erneutem Nichtbestehen beschliesst die Institutsleitung des ZHSF den Ausschluss vom Studiengang.
-
-<sup>2</sup> An allen Wiederholungsprüfungen nimmt eine qualifizierte Person, die von der Studienleitung bestimmt wird, als Expertin oder Experte teil. Ansonsten gelten die gleichen Bedingungen für Organisation und Durchführung der Prüfung wie bei der ersten Durchführung.
+<sup>2</sup> An allen Wiederholungsprüfungen nimmt eine qualifizierte Person, die von der Abteilungsleitung bestimmt wird, als Expertin oder Experte teil. Ansonsten gelten die gleichen Bedingungen für Organisation und Durchführung der Prüfung wie bei der ersten Durchführung.
 
 # F. Titel und Diplomurkunde
 
-###### § 31 Titel «diplomierte Berufsfachschullehrerin / diplomierter Berufsfachschullehrer»
+###### § 28 Lehrdiplom
 
-<sup>1</sup> Der Titel diplomierte Berufsfachschullehrerin oder diplomierter Berufsfachschullehrer wird verliehen, wenn alle Bedingungen gemäss Reglement und Studienordnung erfüllt sind.
+Das «Lehrdiplom für die berufskundliche Bildung an Berufsfachschulen» wird verliehen, wenn alle Bedingungen gemäss Reglement und Studienplan und Prüfungsanforderungen erfüllt sind.
 
-<sup>2</sup> Studierende, bei denen die Diplomprüfung als ungenügend qualifiziert wurde, erhalten einen Nachweis über die erzielten Leistungen.
-
-###### § 32 Diplomurkunde
+###### § 29 Diplomurkunde
 
 Die Diplomurkunde enthält:
 
-- die Bezeichnungen «PHZH» und «Zürcher Hochschulinstitut für Schulpädagogik und Fachdidaktik der Pädagogischen Hochschule Zürich, der Universität Zürich und der ETH Zürich»,
-- die Personalien der oder des Diplomierten,
-- den Vermerk «BBT anerkanntes Lehrdiplom für berufskundlichen Unterricht an Berufsfachschulen»,
-- den Titel diplomierte Berufsfachschullehrerin oder diplomierter Berufsfachschullehrer für den berufskundlichen Unterricht,
-- Abschluss der höheren Berufsbildung oder Hochschule,
-- die Kompetenzbereiche, für die es ausgestellt ist, sowie die in den Teilprüfungen der Diplomprüfung erzielten Noten,
-- die Unterschrift der Rektorin oder des Rektors der PHZH sowie jene der Vorsteherin oder des Vorstehers des Zürcher Hochschulinstituts für Schulpädagogik und Fachdidaktik,
-- den Ort und das Datum,
-- den Vermerk «Eidgenössisch anerkanntes Diplom auf Fachhochschulstufe».
+- a. die Personalien der oder des Diplomierten,
+- b. den Vermerk «Lehrdiplom für berufskundliche Bildung an Berufsfachschulen»,
+- c. die Unterschrift der Rektorin oder des Rektors sowie der Abteilungsleitung,
+- d. den Vermerk[^6] «Das Diplom ist vom Bundesamt für Berufsbildung und Technologie anerkannt. Es bestätigt den Abschluss des Bildungsgangs gemäss Artikel 46 Absatz 2 der Berufsbildungsverordnung[^4] ».
 
-###### § 33 Master of Advanced Studies
-
-Studierenden, welche im fachwissenschaftlichen Studium mit einem Master abgeschlossen haben, wird zusätzlich der Titel «Master of Advanced Studies in Secondary and Higher Education für das Erteilen von berufskundlichem Unterricht an Berufsfachschulen verliehen».
-
-###### § 34 Transcript of Records
+###### § 30 Transcript of Records
 
 Im Transcript of Records werden die Leistungen mit den zugehörigen Kreditpunkten aufgeführt.
 
-###### § 35 Diploma Supplement
+###### § 31 Diploma Supplement
 
-<sup>1</sup> Zu jedem Diplom wird ein «Diploma Supplement» in deutscher und englischer Sprache ausgestellt.
+Zu jedem Diplom wird ein «Diploma Supplement» in deutscher und englischer Sprache ausgestellt.
 
-<sup>2</sup> Zusätzlich werden Status und Funktion des ZHSF mit folgendem Text erklärt: «Die Pädagogische Hochschule Zürich, die Universität Zürich und die ETH Zürich haben am 15. August 2002 das Zürcher Hochschulinstitut für Schulpädagogik und Fachdidaktik (ZHSF) errichtet, um in der Lehrerbildung zu kooperieren und die Studiengänge strukturähnlich zu gestalten und zu koordinieren. Für das Studiengangreglement zeichnet das ZHSF verantwortlich. Die Rektoren der drei Institutionen bilden die oberste Leitung des ZHSF.»
+# G. Schlussbestimmung
 
-# G. Inkraftsetzung
+###### § 32 Aufhebung bisherigen Rechts
 
-###### § 36 Inkrafttreten
+<sup>1</sup> Das Reglement über den Studiengang für Lehrpersonen berufskundlicher Bildung an Berufsfachschulen am ZHSF vom 21. August 2006 wird aufgehoben.
 
-Dieses Reglement tritt am 1. Oktober 2006 in Kraft.
+<sup>2</sup> Die Verleihung des Titels «Master of Advanced Studies in Secondary and Higher Education für das Erteilen von berufskundlichem Unterricht an Berufsfachschulen» erfolgt letztmals für Studierende mit Studienbeginn im Herbstsemester 2010.
 
-[^1]: OS 62, 58. Vom Schulrat der Pädagogischen Hochschule am 7. September 2006, vom Fachhochschulrat am 28. November 2006 genehmigt.
-[^2]: LS 414.20.
-[^3]: SR 412.101.
+[^1]: OS 66, 234; Begründung siehe ABl 2011, 44.
+[^2]: Inkrafttreten: 1. April 2011.
+[^3]: LS 414.10.
+[^4]: SR 412.101.
+[^5]: LS 414.20.
+[^6]: Vorbehältlich der Anerkennung durch das BBT.
