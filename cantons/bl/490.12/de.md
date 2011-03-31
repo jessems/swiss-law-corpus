@@ -3,75 +3,83 @@ jurisdiction: "BL"
 number: "490.12"
 title: "Verordnung über die kostendeckende Vergütung von Elektrizität aus erneuerbaren Energien"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/8491/de"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/8496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2336"
 format: "pdf"
 ---
 
-1
-
 490.12
+
+1
 
 Verordnung
 über die kostendeckende Vergütung von Elektrizität aus
 erneuerbaren Energien
-Vom 19. April 2005
-GS 35.0530
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
-der Kantonsverfassung vom 17. Mai 19841 und § 13 Absatz 6 des Energiegesetzes des Kantons Basel-Landschaft vom 4. Februar 19912, beschliesst:
+Vom 19. April 2005 (Stand 1. April 2011)
 
-§1
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
+der Kantonsverfassung vom 17. Mai 19841) und § 13 Absatz 6 des Energiegesetzes des Kantons Basel-Landschaft vom 4. Februar 19912), beschliesst:
+§ 1*
 Kostendeckende Vergütung
 1
-Die Elektrizitätsversorgungsunternehmen vergüten den Elektrizitätserzeugerinnen und Elektrizitätserzeugern - soweit diese unabhängige Produzenten sind
-- während der Abschreibungszeit der Anlage für die am Markt absetzbare
-erneuerbare Überschussenergie pauschal wie folgt pro Anlagekategorie:
-a. Holz:
-25 Rp./kWh
-b. Biomasse (ohne Holz):
-20 Rp./kWh
-c. Photovoltaik:
-90 Rp./kWh
-d. Kleinwasserkraft:
-20 Rp./kWh
-e. Trink-/Abwasserturbinierung:
-20 Rp./kWh
-f. Wind:
-25 Rp./kWh
-
-§2
+Die Elektrizitätsversorgungsunternehmen bezahlen den Elektrizitätserzeugerinnen und Elektrizitätserzeugern - soweit diese unabhängige Produzenten sind
+- während der Abschreibungszeit der Anlage für die am Markt absetzbare erneuerbare Überschussenergie eine Vergütung gemäss den jeweils geltenden
+Ansätzen der eidgenössischen Energieverordnung vom 7. Dezember 1998 3) für
+die Anlagekategorien:
+a.
+Kleinwasserkraftanlagen
+b.
+Photovoltaik
+c.
+Windenergie
+d.
+Geothermieanlagen
+e.
+Biomasseenergieanlagen
+2
+Die im Zeitpunkt des Eintretens des Vergütungsanspruches geltenden Ansätze bleiben über die ganze Abschreibungszeit einer Anlage unverändert gültig,
+auch wenn zwischenzeitlich die im eidgenössischen Recht festgelegten Vergütungsansätze ändern.
+3
+Sofern gestützt auf die eidgenössische Energieverordnung vom 7. Dezember
+19984) eine Kostendeckende Einspeisevergütung (KEV) durch die Swissgrid
+ausgerichtet wird, erlischt der Anspruch auf eine Vergütung durch die Elektrizitätsversorgungsunternehmen gemäss Absatz 1 und 2.
+§ 2
 Ausrichtung von Vergütungen
 1
 Vor Inbetriebnahme einer Anlage für erneuerbare Energie haben die unabhängigen Produzenten beim lokal zuständigen Elektrizitätsversorgungsunternehmen ein Gesuch um kostendeckende Vergütung zu stellen.
-2
-Für Anlagen, die nach dem Inkrafttreten der gesetzlichen Bestimmung und
-vor dem Inkrafttreten dieser Verordnung in Betrieb genommen worden sind,
-kann nachträglich beim lokal zuständigen Elektrizitätsversorgungsunternehmen ein prioritär zu behandelndes Gesuch um kostendeckende Vergütung
-gestellt werden.
 
-1
-2
+1)
+2)
+3)
+4)
 
 GS 29.276, SGS 100
 GS 30.585, SGS 490
+SR 730.01
+SR 730.01
 
-75 - 1.9.2005
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0530
 
 2
 
 490.12
 
-Abschreibungszeit
-§3
-1
-Die Abschreibungsdauer beträgt für alle Anlagekategorien in der Regel 20
-Jahre.
 2
-In begründeten Ausnahmefällen kann zwischen den Elektrizitätsversorgungsunternehmen und den Elektrizitätserzeugerinnen und Elektrizitätserzeugern
-eine abweichende Abschreibungszeit vereinbart werden. Bei bereits bestehenden Anlagen reduziert sich die Abschreibungsdauer um die abgelaufene
-Betriebsdauer der Anlage.
-§4
+
+Für Anlagen, die nach dem Inkrafttreten der gesetzlichen Bestimmung und
+vor dem Inkrafttreten dieser Verordnung in Betrieb genommen worden sind,
+kann nachträglich beim lokal zuständigen Elektrizitätsversorgungsunternehmen
+ein prioritär zu behandelndes Gesuch um kostendeckende Vergütung gestellt
+werden.
+§ 3*
+Abschreibungszeit
+1
+Die Abschreibungsdauer für die Anlagekategorien gemäss § 1 Absatz 1 richtet sich nach der jeweiligen in der eidgenössischen Energieverordnung vom
+7. Dezember 19981) festgelegten Zeitdauer.
+§ 4
 Überschussenergie
 1
 Als Überschussenergie gilt die von einem unabhängigen Produzenten erzeugte Energie, für die am Ort der Produktionsstätte kein Eigenbedarf besteht.
@@ -86,18 +94,131 @@ einen weitergehenden Anteil an Überschussenergie ist der unabhängige Produzent
 Verwertet ein unabhängiger Produzent die erzeugte erneuerbare Energie
 durch Verkauf an Dritte, so gilt die so verwertete erneuerbare Energie nicht als
 überschüssig.
-§5
+§ 5
 Marktgerechte Zubauleistung
 1
-Die von einer neuen Anlage produzierte Überschussenergie pro Anlagekategorie gilt als am Markt absetzbar, sofern - inklusive der von der Anlage produzierten Überschussenergie - die im vorangegangenen Kalenderjahr in den
-jeweiligen Netzgebieten im Kanton Basel-Landschaft am Markt zu effektiven
-Gestehungskosten abgesetzte Elektrizität aus erneuerbaren Energien um nicht
+Die von einer neuen Anlage produzierte Überschussenergie pro Anlagekategorie gilt als am Markt absetzbar, sofern - inklusive der von der Anlage produzierten Überschussenergie - die im vorangegangenen Kalenderjahr in den jeweiligen Netzgebieten im Kanton Basel-Landschaft am Markt zu effektiven Gestehungskosten abgesetzte Elektrizität aus erneuerbaren Energien um nicht
 mehr als 2% überschritten wird.
-§6
+§ 6
 Information der Elektrizitätsversorgungsunternehmen
+1
 Die Elektrizitätsversorgungsunternehmen informieren das Amt für Umweltschutz und Energie (AUE) jährlich zuhanden des Regierungsrates über die
 Produktion und den Vertrieb der abgesetzten erneuerbaren Energien zur
 Stromproduktion.
-§7
+
+1) SR 730.01
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0530
+
+3
+
+490.12
+
+§ 7
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Juli 2005 in Kraft.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0530
+
+490.12
+
+4
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+19.04.2005
+
+01.07.2005
+
+Erlass
+
+Erstfassung
+
+GS 35.0530
+
+29.03.2011
+
+01.04.2011
+
+§1
+
+totalrevidiert
+
+GS 37.474
+
+29.03.2011
+
+01.04.2011
+
+§3
+
+totalrevidiert
+
+GS 37.474
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0530
+
+490.12
+
+5
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+19.04.2005
+
+01.07.2005
+
+Erstfassung
+
+GS 35.0530
+
+§1
+
+29.03.2011
+
+01.04.2011
+
+totalrevidiert
+
+GS 37.474
+
+§3
+
+29.03.2011
+
+01.04.2011
+
+totalrevidiert
+
+GS 37.474
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0530
