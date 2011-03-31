@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG)"
 short: "MWSTG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20110101-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 641.20
 
 (Mehrwertsteuergesetz, MWSTG)
-vom 12. Juni 2009 (Stand am 1. Januar 2011)
+vom 12. Juni 2009 (Stand am 1. April 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 130 der Bundesverfassung1,
@@ -3597,10 +3597,19 @@ bestimmt das Inkrafttreten der Artikel 34 Absatz 3 und 78 Absatz 4.
 
 angenommen, so bestimmt der Bundesrat das Inkrafttreten.
 
+Übergangsbestimmung zur Änderung vom 19. März 201058
+Bis zum Inkrafttreten einer entsprechenden Bestimmung im Mehrwertsteuergesetz
+sind von der Mehrwertsteuer ausgenommen Leistungen von Durchführungsorganen
+der Arbeitslosenversicherung untereinander sowie Leistungen, die diese Durchführungsorgane aufgrund der ihnen gesetzlich übertragenen Aufgaben erbringen
+oder die der beruflichen und sozialen Vorsorge sowie der beruflichen Aus- und
+Weiterbildung dienen.
+
 57
+58
 
 Die Referendumsfrist für dieses Gesetz ist am 1. Oktober 2009 unbenützt abgelaufen
 (BBl 2009 4407).
+AS 2011 1167; BBl 2008 7733
 
 55
 

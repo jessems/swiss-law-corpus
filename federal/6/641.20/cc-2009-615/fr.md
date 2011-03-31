@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Loi fédérale du 12 juin 2009 régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA)"
 short: "LTVA"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20110101-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ régissant la taxe sur la valeur ajoutée
 641.20
 
 (Loi sur la TVA, LTVA)
-du 12 juin 2009 (Etat le 1er janvier 2011)
+du 12 juin 2009 (Etat le 1er avril 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 130 de la Constitution (Cst.)1,
@@ -3670,9 +3670,18 @@ fédéral fixe la date de l’entrée en vigueur des art. 34, al. 3, et 78, al. 
 
 fixe la date de l’entrée en vigueur.
 
+Disposition transitoire de la modification du 19 mars 201058
+Jusqu’à l’entrée en vigueur d’une disposition correspondante de la loi sur la TVA,
+les prestations que se fournissent entre eux les organes d’exécution de l’assurancechômage, les prestations que ces organes exécutent dans le cadre des tâches que la
+loi leur assigne et celles qu’ils destinent à la prévoyance professionnelle et sociale et
+à la formation professionnelle de base et continue sont exclues du champ de la taxe
+fédérale sur la valeur ajoutée.
+
 57
+58
 
 54
 
 Le délai référendaire s’appliquant à la présente loi a expiré le 1er oct. 2009 sans avoir été
 utilisé (FF 2009 3929).
+RO 2011 1167 ch. II 3; FF 2008 7029
