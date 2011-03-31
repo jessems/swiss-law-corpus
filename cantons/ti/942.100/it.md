@@ -1,703 +1,444 @@
 ---
 jurisdiction: "TI"
 number: "942.100"
-title: "Legge sugli esercizi pubblici"
+title: "Legge sugli esercizi alberghieri e sulla ristorazione"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/122547/it"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/122559/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22103"
 format: "pdf"
 ---
 
-11.3.2.1: L sugli esercizi pubblici - 21 dicembre 1994
-
 11.3.2.1
 Legge
-sugli esercizi pubblici
-(del 21 dicembre 1994)
+sugli esercizi alberghieri e sulla ristorazione
+(Lear)
+(del 1° giugno 2010)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-visti il messaggio 14 aprile 1992 n. 3923 del Consiglio di Stato e il rapporto 25 novembre 1994 n. 3923 R
-della Commissione delle legislazione,
+–
+–
+–
+–
+
+visto il messaggio 1° aprile 2009 n. 6193 del Consiglio di Stato;
+vista la Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull'alcool);
+vista la Legge federale del 3 ottobre 2008 concernente la protezione contro il fumo
+passivo;
+visto il rapporto 5 maggio 2010 n. 6193R della Commissione della legislazione,
 d e c r e t a :
-TITOLO I
-Norme generali
-Scopo
-1La presente legge ha lo scopo di disciplinare la conduzione degli esercizi pubblici, promuovendo
-Art. 1
-la qualità dei servizi oﬀerti, in particolare con la formazione e il perfezionamento professionale, nel rispetto
-delle esigenze di sicurezza, di ordine pubblico e di protezione del consumatore.
-2Per quanto concerne la vendita di bevande alcoliche essa è considerata legge di applicazione alla legge
-[1]
-federale sulle bevande distillate. Il regolamento disciplina il rilascio delle autorizzazioni.
-Definizione
-Art. 2
-Sono esercizi pubblici gli immobili o parti di essi, dove, a titolo professionale e a scopo di lucro
-diretto o indiretto:
-a) si alloggiano ospiti;
-b) si vendono cibi o bevande da consumare sul posto;
-Autorizzazione
-1Un esercizio pubblico può essere aperto e gestito se:
-Art. 3
-a) il proprietario dell’immobile è in possesso della patente corrispondente;
-b) il gerente è in possesso del certiﬁcato di capacità corrispondente e dell’autorizzazione dipartimentale di
-cui all’art. 28.
-2Sono riservate le disposizioni relative alle eccezioni di cui all’art. 6 e al permesso speciale di cui all’art. 30.
-TITOLO II
-Patente
-Definizione
-1La patente è una decisione amministrativa con la quale un immobile o una parte ben deﬁnita di
-Art. 4
-esso è ritenuto idoneo all’apertura e alla gestione del tipo di esercizio pubblico indicato.
-2Essa ha durata illimitata.
-Tipi di esercizi pubblici
-soggetti a patente
-Art. 5
-Sono soggetti all’obbligo della patente i seguenti esercizi pubblici:
-a) alberghi, apparthôtel, garni e pensioni;
-b) ostelli della gioventù;
-c) ristoranti, locande, osterie, grotti, canvetti e birrerie;
-d) caffè, bar e tea-rooms;
-e) locali notturni, discoteche e pianobar;
-f) circoli e club in cui si servono cibi e bevande;
-g) case di salute, cura, convalescenza, riposo, istituti di educazione e colonie di vacanza;
-h) pensioni private di famiglia con più di quattro pensionanti;
-i) rifugi e capanne di montagna raggiungibili direttamente con strade carrozzabili o con impianti di risalita;
-[2]
-l) mescite aperte regolarmente;
-m) cantine e cucine operaie, con o senza alloggio, mense aziendali e scolastiche.
-n) camere, appartamenti, case o altre unità abitative locate o sublocate a più di due persone maggiorenni
-
-[3]
-senza rapporti di parentela, se il soggiorno è inferiore ai tre mesi.
-Tipi di esercizi pubblici
-non soggetti a patente
-Art. 6
-Non sono soggetti all’obbligo della patente:
-a) pensioni private di famiglia fino a quattro pensionanti;
-b) mense riservate alla polizia, ai pompieri e agli altri servizi di pronto intervento;
-[4]
-c) aziende agricole e alpeggi che esercitano un’attività agrituristica;
-[5]
-d) mescite aperte saltuariamente;
-[6]
-e) …
-Tipi di esercizi pubblici
-Art. 7
-I singoli tipi di esercizi pubblici sono definiti nel regolamento.
-Competenza generale
-Art. 8
-Il Consiglio di Stato designa il Dipartimento preposto alla vigilanza sulla presente legge.
-Facoltà di delega
-Art. 9
-Il Consiglio di Stato ha la facoltà di delegare ai Municipi competenze ﬁssate nella presente legge.
-Esso ne stabilisce le condizioni e la procedura nel regolamento.
-Domanda e rilascio
-1La domanda per ottenere la patente dev’essere presentata al Dipartimento che la esamina
-Art. 10
-sentito il preavviso del Municipio.
-2Il rilascio è subordinato al collaudo con il quale si verificano le condizioni imposte.
-Nuova domanda
-[7]
-Art. 10a
-La modiﬁca di una delle condizioni poste dall’autorità o della situazione presentata alla
-medesima soggiace a nuova decisione di patente.
-Norme sui locali:
-a) attrezzature
-Art. 11
-I locali e le attrezzature dell’esercizio pubblico devono soddisfare i requisiti costruttivi, igienici,
-ambientali e di sicurezza previsti dalle norme federali e cantonali.
-b) uso
-Art. 12
-I locali dell’esercizio pubblico non possono essere usati per scopi estranei all’attività
-dell’esercizio e devono essere separati dai locali adibiti ad altro uso.
-c) insegna
-Art. 13
-Gli esercizi pubblici devono esporre un’insegna che, oltre alla denominazione del locale, ne
-indichi il tipo. Il regolamento di applicazione stabilisce le eventuali eccezioni.
-Assicurazione responsabilità civile
-1La concessione della patente è subordinata ad una adeguata copertura assicurativa per le
-Art. 14
-conseguenze derivanti dalla responsabilità civile.
-2Il regolamento stabilisce le prestazioni minime.
-Notifica obbligatoria
-Art. 15
-Il titolare della patente è tenuto a notificare ogni cambiamento relativo alla gerenza.
-Assicurazione di massima
-1Sentito il Municipio il Dipartimento rilascia, su richiesta, un’assicurazione di massima per la
-Art. 16
-costruzione, la sistemazione e la ristrutturazione di esercizi pubblici.
-2L’assicurazione di massima annovera tutte le condizioni che dovranno essere rispettate.
-3Essa ha una durata massima di due anni e può essere rinnovata per un altro anno.
-Decadenza della patente
-Art. 17
-La patente decade:
-a) con la rinuncia dell’avente diritto;
-
-b)
-c)
-d)
-
-con la chiusura dell’esercizio pubblico per oltre sessanta giorni senza il consenso del Dipartimento;
-con la revoca.
-[8]
-con la modifica dei requisiti che ne avevano portato alla concessione.
-TITOLO III
-Formazione professionale - Certificato di capacità
-
-Formazione professionale
-1Il Cantone, nell’ambito del promovimento economico e turistico, assume la formazione
-Art. 18
-professionale degli esercenti, assicurandone il finanziamento.
-2Esso istituisce un’apposita scuola in vista del conseguimento del certiﬁcato di capacità; l’organizzazione
-può essere delegata ad associazioni di categoria.
-Certificato di capacità
-a) definizione
-Art. 19
-Il certiﬁcato di capacità rilasciato dal Dipartimento attesta che una persona è in possesso delle
-conoscenze professionali necessarie per gestire un esercizio pubblico di un determinato tipo.
-b) conseguimento
-1Il certiﬁcato di capacità si ottiene dopo aver frequentato il corso, svolto un periodo di pratica e
-Art. 20
-superato l’esame finale.
-2Il regolamento ne fissa le modalità a dipendenza del tipo di certificato di capacità.
-Esame d’ammissione
-a) principio
-Art. 21
-La partecipazione ai corsi è subordinata al superamento di un esame d’ammissione.
-b) eccezioni
-1Sono ammessi al corso, senza esame d’ammissione, coloro che hanno suﬃcienti nozioni della
-Art. 22
-lingua italiana e che:
-a) sono in possesso di un diploma di una scuola alberghiera riconosciuta;
-b) sono in possesso di un certificato di capacità di assistente d’albergo;
-c) hanno svolto il periodo di pratica stabilito dal regolamento quale gerente nella categoria corrispondente.
-2Il regolamento stabilisce in quali casi si possa derogare al corso o all’esame o alla pratica e quali certiﬁcati
-concessi da altri Cantoni o scuole professionali sono parificati al certificato professionale.
-Insegnamento, esami e
-categorie di certificati
-Art. 23
-Il regolamento ﬁssa la durata e le modalità dei corsi e della pratica, le materie d’esame, le tasse
-d’iscrizione, le deroghe e le categorie di certificati di capacità.
-Riconoscimento di altri certificati
-Art. 24
-Il regolamento stabilisce a quali condizioni i certiﬁcati rilasciati da altri Cantoni o da altre scuole
-professionali sono parificabili al certificato cantonale.
-Validità del certificato di capacità
-1Il certificato di capacità ha una validità di dieci anni dalla data del rilascio.
-Art. 25
-2Esso si rinnova automaticamente per altri cinque anni, e così di seguito, se al momento della scadenza il
-titolare è gerente di un esercizio pubblico.
-3Il regolamento stabilisce le modalità per il mantenimento del certiﬁcato in caso di interruzione dell’attività di
-gerente.
-4Il Dipartimento assoggetta all’obbligo di un nuovo esame il titolare di un certiﬁcato che per un periodo
-ininterrotto di cinque anni dopo la scadenza decennale non è stato gerente di un esercizio pubblico.
-Requisiti personali
-[9]
-Art. 26
-Il titolare del certiﬁcato di capacità deve godere dei diritti civili e non essere interessato dai
-motivi di esclusione di cui all’art. 27.
-[10]
-Motivi di esclusione
-1
-Art. 27
-Il certiﬁcato di capacità non può essere rilasciato a, rispettivamente non può assumere la
-
-gerenza, chi:
-a) è stato condannato per reati intenzionali alla pena detentiva o alla pena pecuniaria, ﬁnché l’iscrizione
-non è stata eliminata dal casellario giudiziale;
-b) si trova in stato di fallimento o di insolvenza comprovati da attestati di carenza di beni;
-c)
-è stato condannato in sede penale per violazione degli obblighi di pagamento dei contributi
-AVS/AI/IPG, degli oneri sociali previsti dai contratti collettivi di lavoro e delle trattenute dell’imposta alla
-fonte, finché l’iscrizione non è stata eliminata dal casellario giudiziale;
-[11]
-d) ha assunto personale non dichiarandolo alle competenti autorità.
-2
-Il Dipartimento può consentire eccezioni alla lettera a trattandosi di pene detentive o di pene pecuniarie per
-[12]
-reati di minore gravità, di regola nei limiti di pena del decreto d’accusa.
-3Inoltre non può essere gerente a qualsiasi titolo chi è aﬀetto da malattie o colpito da infermità tali da
-impedirgli la normale conduzione dell’esercizio.
-Gestione di un esercizio pubblico
-1La gestione di un esercizio pubblico è aﬃdata, con decisione dipartimentale, solo ad una
-Art. 28
-persona, attiva in proprio o per conto di terzi, in possesso del certiﬁcato di capacità corrispondente al tipo di
-esercizio pubblico e che abbia un’adeguata copertura assicurativa per le conseguenze derivanti dalla
-[13]
-responsabilità civile.
-2Il regolamento ﬁssa le modalità e indica le deroghe per coloro i quali non hanno ancora concluso i corsi
-professionali e le condizioni per l’apertura di esercizi pubblici non soggetti a patente.
-Gestione transitoria di un esercizio pubblico
-Art. 29
-Quando la gestione di un esercizio pubblico diventa impossibile per un periodo superiore a dieci
-giorni per cause di forza maggiore, ma transitorie, il Dipartimento può autorizzare ad assumere la gestione
-una persona con adeguata pratica professionale per il periodo massimo di un anno.
-TITOLO IV
-Permessi speciali
-Permessi speciali:
-a) definizione
-Art. 30
-Il permesso speciale autorizza per un periodo non superiore a un mese e su fondi sprovvisti di
-patente la vendita di cibi e di bevande in occasioni straordinarie quali sagre, manifestazioni politiche,
-religiose e sportive, feste, fiere e mercati.
-b) concessione
-1I Municipi possono concedere permessi speciali della durata massima di dieci giorni.
-Art. 31
-2Essi trasmettono copia delle loro decisione alla polizia cantonale.
-3Permessi di durata superiore sono di competenza del Dipartimento.
-c) garanzia
-1Il richiedente deve garantire il rispetto delle disposizioni legali in materia e quelle stabilite
-Art. 32
-dall’autorità concedente.
-2Il regolamento ﬁssa le modalità relative alla copertura assicurativa e alla necessità o meno di un certiﬁcato
-di capacità.
-d) controllo
-Art. 33
-L’autorità concedente vigila sull’applicazione delle disposizioni legali e delle condizioni di rilascio,
-in particolare quelle della tutela dell’igiene, della salute, della quiete, della sicurezza e del mantenimento
-dell’ordine.
-TITOLO V
-Tasse
-Tasse di rilascio
-1Per il rilascio di una patente, di un’assicurazione di massima o di un permesso speciale e nei
-Art. 34
-casi di ristrutturazione dell’esercizio è dovuta una tassa da fr. 50.-- a fr. 10.000.--.
-2La tassa dev’essere commisurata all’importanza all’esercizio pubblico e alle prestazioni del Dipartimento.
-Tassa annua
-
-1L’autorizzazione a gestire un esercizio pubblico è soggetta a una tassa annua da fr. 100.-- a fr.
-Art. 35
-5 000.--, ritenuti come particolari elementi di computo il genere e l’importanza dell’esercizio, nonché le
-[14]
-necessarie attività di controllo e di vigilanza.
-2La tassa è computata in dodicesimi sulla durata dell’eﬀettiva apertura dell’esercizio nel corso dell’anno
-civile, ritenuto che la frazione di mese è calcolata come mese intero.
-
-Tassa LF sull’alcol
-[15]
-Art. 35a
-L’autorizzazione all’esercizio del commercio al minuto di bevande alcoliche è rilasciata per un
-anno civile, previo pagamento di una tassa da fr. 50.-- a fr. 10 000.--, ritenuti come particolari elementi di
-computo il genere e l’importanza dell’azienda.
-Tasse per deroghe d’orario
-Art. 36
-I Municipi prelevano una tassa da fr. 20.-- a fr. 1000.-- per il rilascio di deroghe d’orario.
-TITOLO VI
-Prescrizioni di polizia
 CAPITOLO I
-Orari e periodi di apertura e di chiusura
-Apertura e chiusura
-a) in generale
-1Gli esercizi pubblici, esclusi i locali notturni e le discoteche, devono rimanere aperti almeno per
-Art. 37
-otto ore giornaliere, anche non consecutive, tra le 05.00 e la 01.00, durante almeno cinque giorni per
-settimana.
-2Il Municipio ha la facoltà di imporre, secondo le circostanze, aperture superiori alle otto ore, rispettivamente
-di coordinare i giorni di riposo settimanale, per garantire un minimo di esercizi pubblici aperti.
-3I datori di alloggio hanno tuttavia la facoltà di accogliere i propri ospiti e di servire loro cibi e bevande al di
-fuori di tali orari.
-4Il regolamento fissa modalità ed eccezioni.
-b) deroghe
-1Il Municipio può concedere di volta in volta deroghe di orario durante occasioni straordinarie e
-Art. 38
-per la durata massima di dieci giorni.
-2In circostanze urgenti la facoltà di concedere deroghe spetta al Sindaco o a chi ne fa le veci, oppure, su
-delega, alla polizia comunale.
-c) locali notturni e discoteche
-[16]
-1I locali notturni, le discoteche e i piano-bar devono aprire tra le 19.00 e le 22.00 e chiudere
-Art. 39
-tra le 02.00 e le 05.00.
-2Il Municipio può regolare la chiusura tra le 03.00 e le 05.00.
-3L’apertura e la chiusura entro i limiti di cui al cpv. 1 non costituiscono deroga.
-d) discoteche pomeridiane
-Art. 40
-Le discoteche possono aprire anche durante i giorni di sabato e quelli festivi tra le 14.00 e le
-21.00 a condizione che non vengano consumate bevande alcoliche.
-Esercizi pubblici nelle aree autostradali
-[17]
-Art. 40a
-Il Municipio può concedere deroghe d’orario estese a tutto l’anno o a un determinato periodo
-agli esercizi pubblici inseriti nelle aree autostradali.
-Limitazioni di orario per motivi
-di ordine pubblico
-[18]
-Art. 40b
-I Municipi possono limitare gli orari di apertura degli esercizi pubblici per motivi di ordine
-pubblico.
-Riposo settimanale e chiusura
-per ferie - Notifica
-1Il gerente notifica al Municipio entro il 1° gennaio di ogni anno:
-Art. 41
-a) gli orari di apertura e di chiusura
+Disposizioni generali e definizioni
 
-b) i giorni di riposo settimanale
-c) i periodi di chiusura per vacanze o per altri motivi.
-2Eventuali modifiche devono essere comunicate al Municipio almeno trenta giorni in anticipo.
-Facoltà del Municipio
-1Il Municipio può intervenire a vietare o a coordinare le chiusure comunicate qualora il servizio
-Art. 42
-alla clientela non risultasse garantito nel territorio comunale o in parte di esso.
-2Il coordinamento può essere effettuato tra diversi Municipi.
-Obbligo di esposizione
-Art. 43
-Gli orari e i periodi di apertura e di chiusura degli esercizi pubblici devono essere esposti in modo
-ben visibile all’esterno.
-Notifica alla polizia cantonale
-Art. 44
-Le decisioni dei Municipi devono essere trasmesse tempestivamente alla polizia cantonale.
+Scopo
+Art. 1
+L a presente legge disciplina le condizioni per la conduzione degli esercizi
+alberghieri e della ristorazione (in seguito: esercizi).
+Campo d'applicazione
+Art. 2
+La presente legge si applica:
+a) alla vendita di cibi e bevande da consumare sul posto;
+b) all'alloggio di ospiti;
+c) alla vendita di bevande alcoliche ai sensi della legge federale sulle bevande distillate;
+d) al divieto di fumare nelle imprese del settore alberghiero e della ristorazione ai sensi della
+legge federale concernente la protezione contro il fumo passivo.
+Eccezioni
+Art. 3
+La presente legge non si applica a:
+a) ospedali, case di cura e case anziani;
+b) pensioni private di famiglia fino a quattro pensionanti;
+c)
+centri diurni per anziani e disabili e centri giovanili, mense riservate alla polizia, ai
+funzionari dello stato, alle scuole, ai pompieri, al penitenziario e agli altri servizi di pronto
+intervento;
+d) rifugi e capanne di montagna non raggiungibili direttamente con strade carrozzabili o con
+impianti di risalita;
+e) mescite aperte saltuariamente.
+Definizioni
+1L'esercizio è un immobile o una parte ben deﬁnita di esso dove, in forma
+Art. 4
+commerciale, si alloggiano ospiti e/o si vendono cibi e/o bevande da consumare sul posto.
+2I l gerente è la persona ﬁsica, titolare del diploma cantonale di esercente, alla quale è
+rilasciata l'autorizzazione alla conduzione di un determinato esercizio.
 CAPITOLO II
-Accesso agli esercizi pubblici - Limitazioni
-Accesso agli esercizi pubblici
-a) principio
-Art. 45
-L’accesso e la permanenza in un esercizio pubblico sono liberi a chiunque, riservate le eccezioni
-previste dalla legge.
-b) persone indesiderate
-1Il gerente può vietare l’accesso all'esercizio pubblico alle persone che già abbiano provocato
-Art. 46
-scandali o disordini o che siano da lui ritenute indesiderabili per fondate ragioni.
-2Il Dipartimento dirime le contestazioni.
-c) locali notturni
-Art. 47
-L’accesso ai locali notturni è vietato alle persone di età inferiore agli anni diciotto.
-d) discoteche
-1L’accesso alle discoteche è vietato alle persone di età inferiore agli anni diciotto.
-Art. 48
-2L’accesso alle discoteche tra le 14.00 e le 21.00 dei giorni di sabato e festivi è permesso alle persone che
-hanno compiuto gli anni sedici.
-e) altri esercizi pubblici
-Art. 49
-In tutti gli altri esercizi pubblici dopo le 21.00 l’accesso è vietato a tutte le persone di età inferiore
-ai sedici anni non accompagnate da un maggiorenne responsabile del loro comportamento.
+Autorizzazioni
+Obbligo d'autorizzazione
+Art. 5
+La conduzione di un esercizio soggiace ad autorizzazione.
+Genere di autorizzazione
+1Per la conduzione degli esercizi sono rilasciate le seguenti autorizzazioni:
+Art. 6
+a) esercizi con alloggio;
+b) esercizi senza alloggio;
+c) locali notturni;
+d) esercizi provvisori.
+2Di regola allo stesso gerente è rilasciata una sola autorizzazione, la quale può essere munita
+di oneri e condizioni.
+3
+
+3Il Consiglio di Stato ﬁssa le condizioni per le quali possono essere rilasciate eccezionalmente
+
+alla stessa persona più autorizzazioni di gerenza, nei casi in cui gli esercizi sono situati nello
+stesso stabile oppure costituiscono una sola unità turistica o commerciale.
 CAPITOLO III
-Vendita di bevande alcoliche. Limitazioni
-Limitazione della vendita di bevande alcoliche
-a) da parte del gerente
-Art. 50
-Il gerente non deve fornire bevande alcoliche:
-a) alle persone che si trovano in stato di ebrietà;
-b) alle persone di età inferiore ai diciotto anni
-c) alle persone colpite da speciale proibizione.
-b) da parte del Municipio
-Art. 51
-Al ﬁne di prevenire la violenza e i disordini, l’autorità concedente può vietare la vendita di
-bevande alcoliche nei luoghi ove si svolgono manifestazioni.
-c) vendita ambulante e mediante automatici
-1E’ vietata ogni forma di vendita ambulante di bevande alcoliche.
-Art. 52
-2E’ pure vietata la distribuzione di bevande alcoliche o di derrate alimentari contenenti alcool mediante
-apparecchi automatici.
+Presupposti per l'autorizzazione, l'esclusioni e la revoca
+Idoneità dei locali
+1Il municipio nell'ambito della procedura di rilascio della licenza edilizia è
+Art. 7
+competente per l'esame degli aspetti strutturali degli esercizi.
+2In tale ambito, l'ottenimento del preavviso del Laboratorio cantonale è d'obbligo e vincolante.
+3I requisiti strutturali ai quali il municipio deve attenersi nell'ambito della procedura di licenza
+edilizia, sono stabiliti nel regolamento di applicazione.
+Presupposti
+1Colui che richiede l'autorizzazione deve:
+Art. 8
+a) avere l'esercizio dei diritti civili;
+b)
+disporre del diploma cantonale di esercente o, in assenza di un certiﬁcato di capacità
+riconosciuto, attestare una pratica d'esercente di almeno tre anni svolta in maniera
+irreprensibile in un altro Cantone;
+c)
+produrre l'attestazione del municipio dell'idoneità dei locali comprensiva del numero dei
+posti disponibili;
+d) godere del diritto d'uso dei locali;
+e)
+disporre di un'adeguata copertura assicurativa per le conseguenze derivanti dalla
+responsabilità civile.
+2I l regolamento stabilisce le attività per le quali non è richiesto il possesso del diploma e le
+prestazioni minime della copertura assicurativa per la responsabilità civile.
+Motivi di esclusione e di revoca
+1Non è concessa o è revocata l'autorizzazione a chi:
+Art. 9
+a) è stato condannato per reati intenzionali alla pena detentiva o alla pena pecuniaria, finché
+l'iscrizione non è stata cancellata dal casellario giudiziale;
+b) è fallito o si trova in stato di insolvenza comprovato da attestati di carenza di beni;
+c)
+è aﬀetto da malattie o colpito da infermità tali da impedirgli la normale conduzione
+dell'esercizio.
+2I l Dipartimento può consentire eccezioni alla lett. a) trattandosi di pene detentive o pene
+pecuniarie per reati di minore gravità, di regola nei limiti di pena del decreto d'accusa.
+3L'autorizzazione è pure revocata quando i presupposti per il rilascio non sono più adempiuti
+ai sensi dell'art. 8.
 CAPITOLO IV
+Estinzione dell'autorizzazione
+Estinzione
+Art. 10
+La validità dell'autorizzazione si estingue in caso di:
+a) cambiamento del gerente;
+b) cambiamento del genere di autorizzazione;
+c) rinuncia scritta;
+d) decesso del titolare.
+CAPITOLO V
+Diploma cantonale di esercente
+Definizione
+Art. 11
+Il diploma cantonale di esercente (in seguito: diploma), attesta che una persona
+possiede le conoscenze professionali necessarie per condurre un esercizio.
+Diploma
+1Il Consiglio di Stato organizza l'esame per l'ottenimento del diploma.
+Art. 12
+2Sono esentati dall'esame per l'ottenimento del diploma coloro che hanno ottenuto il diploma
+di una scuola alberghiera riconosciuta dalla Confederazione.
+Condizioni
+Art. 13
+finale.
+2
+
+1Il diploma si ottiene dopo aver svolto un periodo di pratica e superato l'esame
+
+2Il regolamento fissa le condizioni per il conseguimento del diploma e le relative eccezioni.
+
+CAPITOLO VI
+Accesso agli esercizi / limitazioni
+Accesso dei giovani
+1In tutti gli esercizi dopo le ore 23:00 le persone di età inferiore ai 16 anni devono
+Art. 14
+essere accompagnate da un maggiorenne responsabile del loro comportamento.
+2L'accesso ai locali notturni è vietato ai minorenni.
+Allontanamento e divieto di accesso
+1Le persone che non danno seguito alle disposizioni del gerente o del personale di
+Art. 15
+servizio in merito al mantenimento della quiete, dell'ordine e della decenza, possono essere
+allontanate all'istante.
+2I l gerente può vietare l'accesso all'esercizio alle persone già oggetto della misura di cui al
+precedente capoverso o che siano da lui ritenute indesiderabili per fondata ragione.
+3Il Dipartimento dirime le contestazioni.
+CAPITOLO VII
+Orari di apertura e di chiusura
+Orari di apertura e chiusura degli esercizi
+1Gli esercizi, esclusi i locali notturni, devono rimanere aperti per un minimo di otto
+Art. 16
+ore giornaliere, anche non consecutive, tra le ore 05:00 e la 01:00, durante almeno cinque
+giorni per settimana.
+2Il municipio può prevedere eccezioni all'obbligo di apertura di cui al cpv. 1.
+3I locali notturni possono aprire dalle ore 19:00 e devono chiudere entro le 05:00.
+4Il municipio può regolare la chiusura dei locali notturni tra le ore 03:00 e le 05:00.
+Esercizi con alloggio
+Art. 17
+I datori di alloggio hanno la facoltà di accogliere i propri ospiti e di servire loro cibi
+e bevande al di fuori degli orari di cui all'art. 16 cpv. 1.
+Esercizi nelle case da gioco
+Art. 18
+Gli esercizi ubicati in una casa da gioco possono rimanere aperti durante gli stessi
+orari di attività di quest'ultima.
+Deroghe
+Art. 19
+
+Il municipio può rilasciare deroghe di orario durante occasioni straordinarie.
+
+Esercizi nelle aree autostradali
+Art. 20
+I l municipio può concedere deroghe d'orario estese a tutto l'anno o a un
+determinato periodo agli esercizi inseriti nelle aree autostradali.
+CAPITOLO VIII
+Obblighi e facoltà del gerente
+Responsabilità della conduzione
+1Il gerente è responsabile della conduzione dell'esercizio e garantisce, con la sua
+Art. 21
+presenza, il rispetto delle leggi e dei regolamenti.
+2Il regolamento fissa le modalità della sua presenza e reperibilità.
+Sostituzione
+1Il gerente in caso di assenza temporanea ﬁno a 30 giorni è tenuto ad incaricare in
+Art. 22
+sua vece una persona in grado di assumersi le necessarie responsabilità.
+2I l gerente, assente per cause di forza maggiore deve chiedere al Dipartimento la sua
+sostituzione con una persona con adeguata pratica professionale per il periodo massimo di un
+anno.
+Limitazione della vendita di bevande alcoliche
+1Il gerente non deve servire bevande alcoliche:
+Art. 23
+a) alle persone di età inferiore ai 18 anni;
+b) alle persone che si trovano in stato di ebrietà.
+2A tale obbligo soggiacciono anche gli avventori.
+
+Bevande analcoliche
+1Il gerente deve mettere a disposizione della clientela almeno tre bevande
+Art. 24
+analcoliche ad un prezzo inferiore, per la medesima quantità, di quello della bevanda alcolica
+più economica.
+2Quando vengono serviti pasti principali, il gerente deve fornire gratuitamente l'acqua; egli
+deve inoltre fornire, a pagamento, bevande gassate in imballaggi da almeno un litro.
+Divieto di incentivi al consumo di alcolici
+Art. 25
+È vietata:
+a)
+l a vendita di bevande alcoliche ad un prezzo ﬁsso indipendente dalla quantità offerta
+(happy-hour e 2x1);
+b)
+la distribuzione di bevande alcoliche a favore di persone minorenni, come premio per la
+vincita di giochi organizzati, quali tombole, lotterie, ruote della fortuna, riﬀe, pesche di
+beneficenza o altri giochi analoghi.
+c) l'impiego di personale il cui scopo è quello di incentivare il maggior consumo di bevande
+alcoliche.
+Notifica degli ospiti
+Art. 26
+Il gerente di un esercizio con alloggio è responsabile delle notiﬁche di tutti gli ospiti
+alla polizia.
+Notifica dell'attività
+1Il gerente notifica al municipio:
+Art. 27
+a) gli orari di apertura e di chiusura;
+b) i giorni di riposo settimanale;
+c) i periodi di chiusura per vacanze o per altri motivi.
+2Eventuali modifiche devono essere comunicate preventivamente al municipio.
+Obbligo di esposizione degli orari
+Art. 28
+I l gerente espone, in modo ben visibile dall'esterno, gli orari di apertura e di
+chiusura dell'esercizio.
+Accertamento età
+Art. 29
+In caso di dubbi circa l'età del cliente il gerente deve esigere la presentazione di un
+documento ufficiale di legittimazione.
+CAPITOLO IX
+Permessi speciali
+Permessi speciali
+1Il municipio può rilasciare al gerente permessi speciali della durata massima di
+Art. 30
+quindici giorni consecutivi per la vendita di cibi e di bevande in occasioni straordinarie
+segnatamente manifestazioni ricreative.
+2I l municipio comunica la sua decisione all'autorità cantonale, alla polizia cantonale e al
+Laboratorio cantonale.
+Controllo
+Art. 31
+
+Il municipio vigila sul rispetto delle disposizioni legali e delle condizioni di rilascio.
+CAPITOLO X
 Disposizioni diverse
 
-Responsabilità del gerente
-1Il gerente è responsabile dell'igiene, dell’ordine, della quiete e della tutela del buon costume
-Art. 53
-nell’esercizio pubblico e nelle immediate vicinanze.
-2Il regolamento fissa le modalità relative alla sua presenza.
-[19]
-3
-Il gerente di un esercizio pubblico con alloggio è responsabile delle notifiche degli ospiti alla polizia.
-Accertamento età
-[20]
-Art. 53a
-In caso di dubbi circa l’età del cliente il gerente deve esigere la presentazione di un
-documento ufficiale di legittimazione.
-Apparecchi da gioco e musica
-[21]
-1Il regolamento stabilisce le condizioni per l’installazione e il numero di apparecchi da gioco
-Art. 54
-e di musica.
-2È proibita l’installazione di apparecchi da gioco se non risulta incontestabilmente che l’esito della giocata
-dipende esclusivamente dall’abilità del giocatore.
-3È comunque esclusa ogni possibilità di vincita in denaro, gettoni, buoni merce, merci o altri beni.
-Giochi d’azzardo
-1Negli esercizi pubblici sono vietati giochi che oﬀrono possibilità di vincite dovute esclusivamente
-Art. 55
-o in modo preponderante alla fortuna.
-2Sono riservate le disposizioni delle leggi speciali.
-Ballo pubblico
-Art. 56
-Il ballo pubblico dev’essere notificato con almeno dieci giorni di anticipo al Municipio.
-[22]
+Delega di compiti di controllo
+1Il Consiglio di Stato ha la facoltà di delegare compiti di controllo:
+Art. 32
+a) ai municipi;
+b) alle associazioni di categoria.
+2Esso ne stabilisce le condizioni, la procedura e l'eventuale indennità nel regolamento.
+Insegne per gli esercizi
+1Qualsiasi esercizio deve disporre all'esterno di un'insegna con il proprio nome e il
+Art. 33
+tipo di locale.
+2L'insegna non deve essere fonte di confusione nello stesso Comune.
+Esposizione prezzi
+1All'esterno degli esercizi deve essere esposta una lista in lingua italiana dei prezzi
+Art. 34
+
+dei principali piatti e delle bevande.
+2Una lista completa dei prezzi deve inoltre essere esposta all'interno oppure presentata al
+cliente.
+3La lista dei prezzi delle camere è consultabile al ricevimento; inoltre il prezzo deve essere
+esposto in ogni camera.
 Fumo
-[23] 1
-Art. 57
-All’interno degli esercizi pubblici è vietato fumare.
-2
-È riservata la facoltà di creare spazi o locali ﬁsicamente separati e opportunamente ventilati adibiti ai
-[24]
-fumatori.
-3
-Il divieto di cui al cpv. 1 non si applica alle camere degli esercizi pubblici con alloggio.
-Facoltà del gerente
-1Il gerente può vietare l’accesso ad animali.
-Art. 58
-2Il divieto deve essere esposto all’esterno dell’esercizio pubblico.
-Prezzi
-a) Obbligo di esposizione
-1All’esterno degli esercizi pubblici deve essere esposta una lista in lingua italiana dei prezzi dei
-Art. 59
-principali piatti, delle bevande e degli eventuali supplementi.
-2Una lista completa dei prezzi deve inoltre essere esposta all’interno in modo ben visibile e leggibile oppure
-presentata al cliente.
-3La lista dei prezzi delle camere è consultabile al ricevimento; inoltre il prezzo deve essere esposto in ogni
-camera.
-4I prezzi esposti sono vincolanti.
-b) Fattura
-Art. 60
+1All'interno degli esercizi è vietato fumare.
+Art. 35
+2È riservata la facoltà di creare spazi o locali ﬁsicamente separati e opportunamente ventilati
+adibiti ai fumatori.
+3Il divieto di cui al cpv. 1 non si applica alle camere degli esercizi con alloggio.
+Interventi di controllo
+Art. 36
+Gli agenti della polizia cantonale e della polizia comunale come pure i funzionari
+preposti dell'autorità cantonale possono:
+a) ispezionare gli esercizi;
+b) accertare l'identità di chi vi si trova;
+c) ordinare lo sgombero dell'esercizio, qualora si verificassero disordini.
+Limitazione da parte del municipio
+Art. 37
+Al ﬁne di prevenire la violenza e i disordini il municipio può vietare la vendita di
+bevande alcoliche nei luoghi ove si svolgono manifestazioni.
+CAPITOLO XI
+Tasse
+Tassa di autorizzazione alla conduzione
+Art. 38
+L'autorizzazione è soggetta a una tassa unica da fr. 50.– a fr. 500.–.
+Tassa sull'alcool
+Art. 39
+L'autorizzazione all'esercizio del commercio al minuto di bevande alcoliche è
+rilasciata per un anno civile, previo pagamento di una tassa da fr. 150.– a fr. 10'000.–,
+commisurata al genere e all'importanza dell'azienda.
+Tasse per deroghe d'orario e permessi speciali
+Art. 40
+I l municipio preleva una tassa da fr. 20.– a fr. 1'000.– per il rilascio di deroghe
+d'orario e permessi speciali.
+Tassa d'esame
+Art. 41
+Per l'organizzazione dell'esame per l'ottenimento del diploma è prelevata una
+tassa a copertura delle spese amministrative. Il regolamento ne fissa l'ammontare.
+Tasse di controllo
+Art. 42
+Per ogni controllo è prelevata una tassa da fr. 50.– a fr. 500.– tenuto conto delle
+prestazioni fornite dall'autorità.
+CAPITOLO XII
+Sanzioni
+Ammonimento
+Art. 43
+Le infrazioni di lieve gravità sono punibili con l'ammonimento.
+Multe
+1Le infrazioni alla legge e al regolamento di applicazione, sono punite con una
+Art. 44
+multa da un minimo di fr. 50.– ad un massimo di fr. 40'000.–.
+2L'importo minimo per le contravvenzioni relative alla vendita di bevande alcoliche ai sensi
+dell'art. 24 e al divieto di fumo ai sensi dell'art. 35 è fissato a fr. 200.–.
+3Sono punibili:
+a) il gerente o chi lo sostituisce ai sensi dell'art. 22 cpv. 2;
+b) il cliente quando non si attiene ai divieti stabiliti dalla presente legge o alle ingiunzioni del
+gerente.
+4A l contravventore non domiciliato in Svizzera può essere chiesto un deposito cauzionale
+proporzionato alla gravità dei fatti oppure un'altra garanzia adeguata.
+Revoca
 
-Al cliente che ne fa richiesta deve essere rilasciata una fattura particolareggiata con la ricevuta.
-
-c) Altri obblighi
-1Tutti gli esercenti sono tenuti a mettere a disposizione della clientela almeno tre bevande
-Art. 61
-analcoliche ad un prezzo inferiore, per la medesima quantità, di quello della bevanda alcolica più
-economica.
-2Quando vengono serviti pasti principali il gerente deve fornire gratuitamente l’acqua; egli deve inoltre
-fornire, a pagamento, l’acqua minerale in grandi imballaggi.
-3Il Dipartimento è responsabile per controlli e sanzioni.
-
-Intervento della polizia
-Art. 62
-Gli agenti della polizia cantonale e della polizia comunale come pure gli ispettori del Dipartimento
-possono:
-a) ispezionare gli esercizi pubblici;
-b) accertare l’identità di chi vi si trova;
-c) ordinare lo sgombero dell’esercizio pubblico, qualora si verificassero disordini.
-TITOLO VII
-Commissioni
-Commissione d’esame
-Art. 63
-Il Consiglio di Stato nomina ogni quattro anni la Commissione d’esame per l’ottenimento del
-certificato di capacità.
-Art. 64
-
-…
-
-[25]
-TITOLO VIII
-Autorità giudiziarie
-
-Obbligo di notifica da parte dell’autorità
-Art. 65
-Le autorità giudiziarie informano il Dipartimento competente sull’apertura di un procedimento
-penale a carico di un titolare di certiﬁcato di capacità o di un gerente che possa giustiﬁcare l’adozione di
-provvedimenti amministrativi e contravvenzionali.
-TITOLO IX
-Multa - Sospensione - Revoca
-Multa
-1
-
-Art. 66
-Le infrazioni alla legge e al regolamento di applicazione, sono punite con una multa da un
-minimo di fr. 50.-- ad un massimo di fr. 10'000.--, giusta le norme della legge del 20 aprile 2010 di
-procedura per le contravvenzioni. Il minimo per le contravvenzioni relative alla vendita di bevande alcoliche
-[26]
-ai sensi dell’art. 50 è fissato a fr. 200.--.
-2Sono punibili:
-[27]
-a) il gestore, il gerente, il titolare della patente o i loro rappresentanti;
-b) il cliente quando compie atti molesti o tali da turbare l’ordine dell’esercizio oppure dà false indicazioni
-per le notifiche ufficiali.
-3Al contravventore non domiciliato in Svizzera può essere chiesto un deposito cauzionale proporzionato alla
-gravità dei fatti oppure un’altra garanzia adeguata.
+Art. 45
+L'autorizzazione è revocata:
+a) quando per ottenerla sono state date indicazioni inveritiere;
+b) in caso di ripetuta trasgressione preceduta da misure sanzionatorie;
+c) in caso di mancata riscossione della tassa di autorizzazione alla conduzione o della tassa
+sull'alcool, preceduta da una comminatoria.
+Indipendenza delle sanzioni
+Art. 46
+Le sanzioni degli art. 44 e 45 possono essere cumulate.
+Pubblicazione delle decisioni
+1Il Dipartimento pubblica, in caso di reiterata condanna, le decisioni passate in
+Art. 47
+giudicato inerenti alle violazioni delle norme previste dalla presente legge.
+2La pubblicazione avviene sul Foglio ufficiale.
 Competenze
-1Le infrazioni in materia di permessi speciali, di orari e periodi di apertura e chiusura e di deroghe
-Art. 67
-sono punite dall’autorità concedente.
-2Ogni altra infrazione è di esclusiva competenza del Dipartimento.
-[28]
-Sospensione per il gestore
-Art. 68
-L’autorizzazione a gestire un esercizio pubblico, di regola previa comminatoria, è sospesa per un
-periodo massimo di tre mesi quando:
-a) viene meno anche temporaneamente uno dei requisiti previsti dagli articoli 11, 12, 14, 26, 27 e 28;
-b)
-si contravviene gravemente o ripetutamente alle norme della presente legge o del regolamento di
-applicazione;
-c) non si effettua il pagamento della tassa annua e di rilascio;
-d) l’esercizio perturba in modo intollerabile la sicurezza, l’ordine e la quiete pubblica.
-Sospensione per il gerente
-[29] 1
-Art. 68a
-L’assunzione della gerenza è sospesa sino a tre mesi se è stata emessa una decisione ai
-sensi degli art. 68 o 69.
-2
-La sospensione ha la durata minima di un anno e massima di tre anni in caso di recidiva.
-3In caso di persistenza è emessa una nuova decisione di sospensione.
-
-[30]
-Revoca per il gestore
-Art. 69
-L’autorizzazione a gestire un esercizio pubblico è revocata quando:
-a) per ottenerla sono state date indicazioni inveritiere;
-b) in caso di sospensione dell’autorizzazione stessa si persiste o si ricade nella stessa infrazione per la
-quale era stata sospesa;
-c) si verifica, per un periodo superiore ai tre mesi, uno dei casi previsti all’art. 68 lett. a).
-Effetti per la patente
-[31]
-Art. 69a
-I provvedimenti di cui agli art. 68 e 69 possono avere effetto anche sulla patente.
-Revoca del certificato di capacità
-[32]
-Art. 69b
-Il certiﬁcato di capacità è revocato se è stato conseguito traendo in inganno l’autorità o se le è
-stato sottaciuto un motivo di esclusione.
-Revoca dei permessi speciali
-e deroghe d’orario
-Art. 70
-L’autorità concedente revoca i permessi speciali e le deroghe d’orario quando:
-a) per ottenerli sono state date indicazioni inveritiere;
-b)
-gli stessi hanno comportato un perturbamento intollerabile della sicurezza, dell’ordine e della quiete
-pubblica.
-TITOLO X
+1Il municipio punisce le infrazioni relative agli ambiti di sua competenza.
+Art. 48
+2Ogni altra infrazione è di competenza del Dipartimento.
+CAPITOLO XIII
+Autorità giudiziarie
+Obbligo di notifica da parte dell'autorità
+1Le autorità amministrative cantonali e comunali, nonché le autorità giudiziarie e
+Art. 49
+d i polizia, anche se vincolate dal segreto d'uﬃcio, comunicano gratuitamente, su richiesta
+scritta e motivata del Dipartimento, quelle informazioni che nel caso concreto risultano utili e
+necessarie per l'applicazione della presente legge.
+2Esse segnalano inoltre d'uﬃcio tutti i casi constatati nella loro attività, che possono dare
+adito ad un intervento da parte del Dipartimento.
+3L e autorità giudiziarie del Cantone comunicano al Dipartimento, una volta cresciute in
+giudicato, le sentenze ed i decreti di accusa aventi tratto a comportamenti illeciti.
+CAPITOLO XIV
 Procedura di ricorso
-In genere
-[33]
-1
-Art. 71
-Contro le decisioni dei Municipi, del Dipartimento, della direzione dei corsi e della
-Commissione d’esame in materia di conseguimento dei certiﬁcati di capacità è dato ricorso al Consiglio di
-Stato entro 15 giorni dall’intimazione della decisione. È riservato l’art. 72.
-2
-Chi ha un legittimo interesse contro la concessione di una nuova patente può ricorrere al Consiglio di Stato
-entro 15 giorni dalla pubblicazione della medesima nel Foglio ufficiale.
-3
-Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
+In generale
+1Contro le decisioni dei municipi e del Dipartimento è dato ricorso al Consiglio di
+Art. 50
+Stato entro 15 giorni dall'intimazione della decisione. È riservato l'art. 51.
+2L e decisioni del Consiglio di Stato sono impugnabili nel termine di 15 giorni al Tribunale
+cantonale amministrativo.
 In particolare
-[34]
-Art. 72
-
+1Contro le decisioni del Dipartimento in materia contravvenzionale, l'interessato
+Art. 51
+può ricorrere nel termine di 15 giorni alla Pretura penale, ai sensi dell'art. 4 della Legge di
+procedura per le contravvenzioni del 19 dicembre 1994.
+2Contro le decisioni dei municipi in materia contravvenzionale, l'interessato può ricorrere nel
+termine di 15 giorni al Consiglio di Stato, la cui decisione è appellabile al Tribunale cantonale
+amministrativo.
+CAPITOLO XV
+Norme finali, transitorie e abrogative
+Competenze comunali
+Art. 52
+I l municipio disciplina mediante ordinanza le materie delegategli dalla presente
+legge.
+Norme transitorie
+a) patente
+1La validità delle patenti rilasciate conformemente all'art. 5 della Legge sugli
+Art. 53
+esercizi pubblici del 21 dicembre 1994 (LesPubb) decade 3 anni dopo l'entrata in vigore della
+presente legge.
+2Entro tale scadenza il gerente è tenuto a produrre presso il competente Uﬃcio l'attestazione
+dell'idoneità dei locali (art. 8 cpv. 1 lett. c).
+3Entro tale periodo, la patente soggiace al regime giuridico del diritto anteriore.
+b) autorizzazione a gestire
 1
 
-Contro le decisioni del Dipartimento in materia contravvenzionale, l’interessato può ricorrere
-[35]
-nel termine di quindici giorni alla Pretura penale.
-2
-Contro le decisioni dei Municipi in materia contravvenzionale, l’interessato può ricorrere nel termine di 15
-giorni al Consiglio di Stato, la cui decisione è appellabile al Tribunale cantonale amministrativo.
-TITOLO XI
-Norme finali, transitorie e abrogative
+1Le autorizzazioni a gestire rilasciate secondo l'art. 28 LesPubb, mantengono la
+Art. 54
+loro validità per un periodo massimo di 3 anni a decorrere dall'entrata in vigore della presente
+legge.
+2Entro tale periodo, l'autorizzazione a gestire soggiace al regime del diritto previgente.
 
-Competenze comunali
-Art. 73
-Il Municipio disciplina mediante ordinanza le materie delegategli dalla presente legge.
-Norma transitoria
-1Le patenti, rilasciate secondo l’art. 8 della legge sugli esercizi pubblici dell’11 ottobre 1967,
-Art. 74
-mantengono la loro validità per un periodo massimo di 5 anni a decorrere dall’entrata in vigore della
-presente legge.
-2Nel periodo summenzionato ogni mutazione relativa alla titolarietà della patente soggiace al nuovo diritto.
-3I permessi rilasciati secondo l’art. 23 della legge sugli esercizi pubblici dell’11 ottobre 1967 sono validi sino
-alla loro scadenza.
-4Le autorizzazioni dipartimentali rilasciate prima dell’entrata in vigore della legge e ora di competenza dei
-Municipi, restano in vigore fino alla rispettiva scadenza prevista.
-5Il certiﬁcato di capacità professionale di chi gestisce un esercizio pubblico, al momento dell’entrata in
-vigore della presente legge, mantiene la sua validità ai ﬁni della gerenza dello stesso esercizio o di un altro
-dello stesso tipo.
-6Per le persone titolari di un certiﬁcato di capacità professionale, che al momento dell’entrata in vigore della
-legge non gestiscono un esercizio pubblico, è applicabile l’art. 25 cpv. 4 della legge.
-
-Disposizione abrogativa
-1È abrogato l’art. 51 cpv. 2 della legge sulla promozione della salute e il coordinamento sanitario
-Art. 75
-del 18 aprile 1989.
-2È abrogata la legge sugli esercizi pubblici dell’11 ottobre 1967.
+c) certificato di capacità
+1I certificati di capacità professionale di tipo 1 o di tipo I sono parificati al diploma.
+Art. 55
+2I certiﬁcati di capacità professionale tipo 2, tipo 3 o tipo II dei titolari attivi professionalmente,
+mantengono la loro validità per la conduzione di un esercizio corrispondente al tipo di
+certificato rilasciato.
+3La validità dei certiﬁcati di capacità professionale tipo 2, tipo 3 o tipo II, decade se entro 2
+anni dal mancato esercizio dell'attività, il loro titolare non ha assunto o ripreso la conduzione
+di un esercizio corrispondente al tipo di certificato rilasciato.
+d) agriturismo
+Art. 56
+G li operatori attivi nella conduzione di agriturismo sono tenuti ad acquisire il
+diploma cantonale di esercente entro 5 anni dall'entrata in vigore della presente legge.
+e) tasse di promozione
+Art. 57
+Sino alla scadenza della validità della patente il calcolo delle aliquote di cui all'art.
+19 cpv. 2 della Legge sul turismo del 30 novembre 1998 avviene sulla base del numero dei
+posti da essa stabilito.
+Norma abrogativa
+Art. 58
+È abrogata la Legge sugli esercizi pubblici del 21 dicembre 1994.
 Entrata in vigore
-1Decorsi i termini per l’esercizio del diritto di referendum la legge è pubblicata sul Bollettino
-Art. 76
-ufficiale delle leggi e degli atti esecutivi.
-[36]
-2
-Il Consiglio di Stato fissa la data dell’entrata in vigore.
+1Decorsi i termini per l'esercizio del diritto di referendum la legge è pubblicata sul
+Art. 59
+Bollettino ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato fissa la data dell'entrata in vigore.[1]
+Pubblicata nel BU 2011, 135.
 
-Pubblicata nel BU 1995, 335.
-
-[1]
-[2]
-[3]
-[4]
-[5]
-[6]
-[7]
-[8]
-[9]
-
-Cpv. introdotto dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-Lett. modificata dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-Lett. introdotta dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-Lett. modificata dal DL 8.11.1999; in vigore dal 1.2.2000 - BU 2000, 50.
-Lett. modificata dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-Lett. abrogata dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-Art. introdotto dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-Lett. introdotta dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-Art. modificato dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-
-[10]
-[11]
-197.
-[12]
-[13]
-[14]
-[15]
-[16]
-[17]
-[18]
-[19]
-[20]
-[21]
-[22]
-[23]
-[24]
-
-Nota marginale modificata dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-Cpv. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 21; precedente modiﬁca: BU 1998,
-Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 21.
-Cpv. modificato dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-Cpv. modificato dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-Art. introdotto dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-Art. modificato dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-Art. introdotto dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-Art. introdotto dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-Cpv. introdotto dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-Art. introdotto dalla L 28.1.2002; in vigore dal 15.4.2002 - BU 2002, 85.
-Art. modificato dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-Nota marginale modificata dalla L 12.10.2005; in vigore dal 12.4.2006 - BU 2006, 145 e 147.
-Art. modificato dalla L 12.10.2005; in vigore dal 12.4.2006 - BU 2006, 145 e 147.
-
-Norma transitoria: (in vigore dal 12.4.2006 - BU 2006, 145)
-È fissato un periodo transitorio di un anno dall’entrata in vigore della norma, durante il quale il gerente ha la facoltà
-di procrastinare l’introduzione del divieto di fumare nel proprio esercizio pubblico, rispettivamente il titolare di
-patente di adeguare i locali alla possibibità prevista dall’art. 57 cpv. 2.
-[25]
-Art. abrogato dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-[26]
-Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedente modifica: BU 2002, 85.
-
-[27]
-[28]
-[29]
-[30]
-[31]
-[32]
-[33]
-[34]
-[35]
-[36]
-
-Lett. modificata dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-Nota marginale modificata dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-Art. introdotto dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-Nota marginale modificata dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-Art. introdotto dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-Art. introdotto dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 42.
-Art. modificato dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 130.
-
-Entrata in vigore: 8 marzo 1996 - BU 1996, 122.
-Sospesa dal Tribunale federale dal 1.1.1996 al 7.3.1996.
+[1] Entrata in vigore: 1° aprile 2011 - BU 2011, 135.
