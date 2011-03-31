@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Ordonnance du DETEC du 24 novembre 1994 sur les aéronefs de catégories spéciales (OACS)"
 short: "OACS"
 lang: "fr"
-version: "2009-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20091201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20091201-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ sur les aéronefs de catégories spéciales
 748.941
 
 (OACS)1
-du 24 novembre 1994 (Etat le 1er décembre 2009)
+du 24 novembre 1994 (Etat le 1er avril 2011)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication2,
-vu l’art. 57 de la loi fédérale du 21 décembre 1948 sur l’aviation (LA)3,
-vu les art. 2a, 21, 24 et 125, al. 2, de l’ordonnance du 14 novembre 1973
-sur l’aviation (OSAv)4,
+vu l’art. 57, al. 1 et 2, de la loi fédérale du 21 décembre 1948 sur l’aviation (LA)3,
+vu les art. 2a, al. 3, 21, 24, al. 1, et 125, al. 2, de l’ordonnance du 14 novembre 1973
+sur l’aviation4,5
 arrête:
 
 Section 1
@@ -53,10 +53,7 @@ Lieu de départ et d’atterrissage
 1 Il n’existe aucune obligation d’utiliser un aérodrome pour les départs et les atterris-
 
 sages des aéronefs mentionnés à l’art. 1.
-2 Sont réservés dans tous les cas les droits qu’ont les personnes qui ont des droits sur
 
-un bien-fonds de se défendre contre les atteintes à leur possession et de demander
-réparation des dommages.
 RO 1994 3076
 1
 Nouvelle teneur selon le ch. I de l'O du DETEC du 16 oct. 2009, en vigueur depuis le
@@ -67,17 +64,25 @@ Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié)
 RS 748.0
 4
 RS 748.01
+5
+Nouvelle teneur selon le ch. I 8 de l’O du DETEC du 4 mars 2011, en vigueur depuis le
+1er avril 2011 (RO 2011 1155).
 
 1
 
 748.941
-Art. 4
 
 Aviation
 
+2 Sont réservés dans tous les cas les droits qu’ont les personnes qui ont des droits sur
+
+un bien-fonds de se défendre contre les atteintes à leur possession et de demander
+réparation des dommages.
+Art. 4
+
 Manifestations publiques d’aviation
 
-Aucune autorisation de l’Office fédéral de l’aviation civile (OFAC)5 n’est requise
+Aucune autorisation de l’Office fédéral de l’aviation civile (OFAC)6 n’est requise
 pour les manifestations publiques d’aviation auxquelles seuls des aéronefs mentionnés à l’art. 1 participent.
 Art. 5
 
@@ -103,7 +108,7 @@ Age minimal, licences et examens
 
 1 L’âge minimal est de quinze ans pour effectuer des vols d’instruction et de seize
 
-ans pour obtenir une licence officielle.6
+ans pour obtenir une licence officielle.7
 2 Seules les personnes titulaires d’une licence officielle peuvent effectuer des vols en
 
 planeur de pente. Les étrangers domiciliés hors de Suisse peuvent occasionnellement
@@ -121,9 +126,8 @@ ce dernier a approuvées, les examens permettant d’acquérir la licence.
 7 L’OFAC publie périodiquement une liste des licences étrangères dont il reconnaît
 
 l’équivalence.
-
-5
 6
+7
 
 2
 
@@ -159,7 +163,7 @@ dant sont réservés en cas d’utilisation de planeurs de pente sur des eaux pu
 au moyen de treuils, de véhicules ou de bateaux à une hauteur de plus de 150 m audessus du sol.
 6 Pour le reste, les dispositions relatives aux planeurs qui figurent dans l’ordonnance
 
-du DETEC du 4 mai 1981 concernant les règles de l’air applicables aux aéronefs7
+du DETEC du 4 mai 1981 concernant les règles de l’air applicables aux aéronefs8
 s’appliquent par analogie, à l’exception des prescriptions sur les hauteurs minimales
 de vol.
 Art. 9
@@ -199,7 +203,7 @@ son nom, à condition que la couverture soit équivalente à ce montant et que l
 3 L’utilisateur d’un planeur de pente doit se munir de l’attestation de l’assurance
 
 responsabilité civile.
-7
+8
 
 RS 748.121.11
 
@@ -231,7 +235,7 @@ Art. 12
 Règles de l’air
 
 Les sauts en parachute sont régis par les art. 3, al. 2, et 12 de l’ordonnance du 4 mai
-1981 concernant les règles de l’air applicables aux aéronefs8.
+1981 concernant les règles de l’air applicables aux aéronefs9.
 Art. 13
 
 Assurance responsabilité civile
@@ -263,7 +267,7 @@ fixe dans chaque cas les conditions d’admission et d’utilisation.
 
 rance responsabilité civile d’une somme d’un million de francs au moins.
 
-8
+9
 
 4
 
@@ -305,7 +309,7 @@ b.
 
 à une distance de moins de 5 km des pistes d’un aérodrome civil ou militaire, si leur capacité est supérieure à 1 m3.
 
-Art. 179
+Art. 1710
 
 Restrictions applicables aux modèles réduits d’aéronefs
 
@@ -324,7 +328,7 @@ b.
 dans les zones de contrôle (CTR), s’ils dépassent une hauteur de 150 m
 au-dessus du sol.
 
-Art. 1810
+Art. 1811
 
 Exceptions aux restrictions
 
@@ -344,8 +348,8 @@ restrictions selon les art. 15, let. a, 16, let. a, et 17, al. 1: par l’OFAC.
 ger les autres utilisateurs de l’espace aérien ou les tiers au sol.
 3 L’autorisation peut être assortie de conditions.
 
-9
 10
+11
 
 Nouvelle teneur selon le ch. I de l'O du DETEC du 16 oct. 2009, en vigueur depuis le
 1er déc. 2009 (RO 2009 5399).
@@ -396,6 +400,14 @@ les modèles réduits d’aéronefs dont le poids est inférieur à 0,5 kg.
 
 sabilité civile.
 
+Section 7a12
+
+Disposition pénale
+
+Art. 20a
+Quiconque enfreint l’une des obligations prévues à l’art. 10 est puni conformément à
+l’art. 91, al. 1, let. i, LA.
+
 Section 8
 
 Dispositions finales
@@ -406,21 +418,24 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-11
 12
+13
+14
 
 6
 
 a.
 
 l’ordonnance du 14 mars 1988 sur les planeurs de pente et certains autres
-aéronefs11;
+aéronefs13;
 
 b.
 
 l’ordonnance du 14 mars 1988 sur les restrictions applicables à certains
-appareils volants et projectiles12.
+appareils volants et projectiles14.
 
+Introduite par le ch. I 8 de l’O du DETEC du 4 mars 2011, en vigueur depuis le
+1er avril 2011 (RO 2011 1155).
 [RO 1988 549]
 [RO 1988 554, 1992 548 ch. II 2]
 
@@ -432,52 +447,27 @@ Art. 22
 
 Modification du droit en vigueur
 
-1. L’ordonnance du 4 mai 1981 concernant les règles de l’air applicables
-aux aéronefs13 est modifiée comme il suit:
-Art. 1
-Définition «Aéronef» abrogée
-Art. 3, al. 3 et 4
-…
-2. L’ordonnance du 8 juillet 1985 concernant l’admission et l’entretien
-des aéronefs14 est modifiée comme il suit:
-Art. 1
-Définition «Aéronef» abrogée
-3. L’ordonnance du 6 septembre 1984 sur les marques distinctives
-des aéronefs15 est modifiée comme il suit:
-Titre précédant l’art. 1
-…
-Titre précédant l’art. 11a
-…
-Art. 11a
-…
-Titre précédant l’art. 12
-…
+…15
 Art. 23
 
 Disposition transitoire
 
 La couverture de responsabilité civile doit répondre aux prescriptions des art. 11,
 al. 2, et 20, al. 1, au plus tard six mois à compter de l’entrée en vigueur de la présente ordonnance.
-
-13
-14
-15
-
-RS 748.121.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-[RO 1985 1567, 1993 2322, 1995 125. RO 1995 4897 art. 53]
-RS 748.216.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-7
-
-748.941
 Art. 24
-
-Aviation
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
+15
+
+Les modifications peuvent être consultées au RO 1994 3076.
+
+7
+
+748.941
+
 8
+
+Aviation

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Verordnung des UVEK vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien (VLK)"
 short: "VLK"
 lang: "de"
-version: "2009-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20091201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20091201-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,14 @@ Verordnung des UVEK
 748.941
 
 (VLK)1
-vom 24. November 1994 (Stand am 1. Dezember 2009)
+vom 24. November 1994 (Stand am 1. April 2011)
 
 Das Eidgenössische Departement für Umwelt, Verkehr,
 Energie und Kommunikation2,
-gestützt auf Artikel 57 des Luftfahrtgesetzes vom 21. Dezember 19483 (LFG)
-und die Artikel 2a, 21, 24 und 125 Absatz 2 der Luftfahrtverordnung vom
-14. November 19734 (LFV),
+gestützt auf Artikel 57 Absätze 1 und 2 des Luftfahrtgesetzes vom
+21. Dezember 19483 (LFG)
+und auf die Artikel 2a Absatz 3, 21, 24 Absatz 1 und 125 Absatz 2
+der Luftfahrtverordnung vom 14. November 19734,5
 verordnet:
 
 1. Abschnitt: Geltungsbereich
@@ -48,7 +49,6 @@ fliegen oder zu landen.
 2 Die Rechte der an einem Grundstück Berechtigten auf Abwehr von Besitzesstö-
 
 rungen und Ersatz ihres Schadens bleiben in allen Fällen vorbehalten.
-
 AS 1994 3076
 1
 Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
@@ -59,6 +59,9 @@ Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1977.
 SR 748.0
 4
 SR 748.01
+5
+Fassung gemäss Ziff. I 8 der V des UVEK vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1155).
 
 1
 
@@ -70,7 +73,7 @@ Luftfahrt
 Öffentliche Flugveranstaltungen
 
 Für öffentliche Flugveranstaltungen, an denen ausschliesslich Luftfahrzeuge nach
-Artikel 1 eingesetzt werden, ist keine Bewilligung des Bundesamtes für Zivilluftfahrt (BAZL)5 erforderlich.
+Artikel 1 eingesetzt werden, ist keine Bewilligung des Bundesamtes für Zivilluftfahrt (BAZL)6 erforderlich.
 Art. 5
 
 Gewerbsmässige Flüge
@@ -92,7 +95,7 @@ Mindestalter, Ausweise und Prüfungen
 
 1 Das Mindestalter für Ausbildungsflüge beträgt 15 Jahre; das Mindestalter zum
 
-Erwerb des amtlichen Ausweises beträgt 16 Jahre.6
+Erwerb des amtlichen Ausweises beträgt 16 Jahre.7
 2 Hängegleiterflüge darf nur ausführen, wer den entsprechenden amtlichen Ausweis
 
 besitzt. Für gelegentliche Flüge von Ausländern mit Wohnsitz im Ausland genügt
@@ -110,26 +113,26 @@ sungen von Sachverständigen abgenommen, die vom BAZL anerkannt sind.
 7 Das BAZL veröffentlicht periodisch eine Liste der ausländischen Ausweise, die
 
 von ihm als gleichwertig anerkannt werden.
+Art. 8
 
-5
+Verkehrs- und Betriebsregeln
+
+1 Starts und Landungen auf öffentlichen Strassen und Skipisten sind untersagt.
+
 6
+7
 
 2
 
-Ausdruck gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit
-1. Dez. 2009 (AS 2009 5399). Die Anpassung wurde im ganzen Text vorgenommen.
+Ausdruck gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5399). Die Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V des UVEK vom 1. Mai 2001, in Kraft seit 1. Juni 2001
 (AS 2001 1392).
 
 Luftfahrzeuge besonderer Kategorien
 
-Art. 8
-
 748.941
 
-Verkehrs- und Betriebsregeln
-
-1 Starts und Landungen auf öffentlichen Strassen und Skipisten sind untersagt.
 2 Menschenansammlungen
 
 im Freien, Gebäude, öffentliche Strassen, Skipisten,
@@ -148,7 +151,7 @@ vorbehalten.
 eine Höhe von mehr als 150 m über Grund ist eine Bewilligung des BAZL erforderlich.
 6 Im übrigen sind die für Segelflugzeuge geltenden Bestimmungen der Verordnung
 
-des UVEK vom 4. Mai 19817 über die Verkehrsregeln für Luftfahrzeuge, mit Ausnahme der Vorschriften über die Mindestflughöhen, sinngemäss anwendbar.
+des UVEK vom 4. Mai 19818 über die Verkehrsregeln für Luftfahrzeuge, mit Ausnahme der Vorschriften über die Mindestflughöhen, sinngemäss anwendbar.
 Art. 9
 
 Flugbeschränkungen
@@ -183,8 +186,11 @@ Halterin durch eine Haftpflichtversicherung mit einer Garantiesumme von mindeste
 
 Schweiz eine im Ausland auf seinen oder ihren Namen abgeschlossene Haftpflichtversicherung mit gleicher Garantiesumme, sofern diese Versicherung auch in der
 Schweiz Ansprüche von Dritten deckt.
+3 Der Haftpflichtversicherungsnachweis ist beim Betrieb des Hängegleiters mitzu-
 
-7
+führen.
+
+8
 
 SR 748.121.11
 
@@ -193,10 +199,6 @@ SR 748.121.11
 748.941
 
 Luftfahrt
-
-3 Der Haftpflichtversicherungsnachweis ist beim Betrieb des Hängegleiters mitzu-
-
-führen.
 
 4. Abschnitt: Drachen, Drachenfallschirme und Fesselballone
 Art. 11
@@ -214,7 +216,7 @@ Art. 12
 Verkehrsregeln
 
 Für Fallschirmabsprünge sind die Vorschriften der Artikel 3 Absatz 2 und 12 der
-Verordnung des UVEK vom 4. Mai 19818 über die Verkehrsregeln für Luftfahrzeuge anwendbar.
+Verordnung des UVEK vom 4. Mai 19819 über die Verkehrsregeln für Luftfahrzeuge anwendbar.
 Art. 13
 
 Haftpflichtversicherung
@@ -236,8 +238,11 @@ Kategorien
 
 lone, Freiballone und Modelluftfahrzeuge, mit einem Gewicht von mehr als 30 kg
 dürfen nur mit Bewilligung des BAZL eingesetzt werden. Das BAZL legt die Zulassungsanforderungen und die Betriebsbedingungen im Einzelfall fest.
+2 Die Haftpflichtansprüche von Dritten auf der Erde sind vom Halter oder von der
 
-8
+Halterin durch eine Haftpflichtversicherung mit einer Garantiesumme von mindestens 1 Million Franken sicherzustellen.
+
+9
 
 4
 
@@ -246,10 +251,6 @@ SR 748.121.11
 Luftfahrzeuge besonderer Kategorien
 
 748.941
-
-2 Die Haftpflichtansprüche von Dritten auf der Erde sind vom Halter oder von der
-
-Halterin durch eine Haftpflichtversicherung mit einer Garantiesumme von mindestens 1 Million Franken sicherzustellen.
 
 7. Abschnitt: Unbemannte Luftfahrzeuge bis 30 kg Gewicht
 Art. 15
@@ -281,7 +282,7 @@ b.
 mit mehr als 1 m3 Inhalt, in einem Abstand von weniger als 5 km von den
 Pisten eines zivilen oder militärischen Flugplatzes.
 
-Art. 179
+Art. 1710
 
 Einschränkungen für Modelluftfahrzeuge
 
@@ -301,14 +302,11 @@ b.
 in Kontrollzonen (CTR), sofern dabei eine Höhe von 150 m über Grund
 überstiegen wird.
 
-Art. 1810
+Art. 1811
 
 Ausnahmen von den Einschränkungen
 
 1 Es können Ausnahmen von den folgenden Einschränkungen bewilligt werden:
-
-9
-10
 
 a.
 
@@ -320,6 +318,14 @@ b.
 von den Einschränkungen nach den Artikeln 15 Buchstabe a, 16 Buchstabe a
 und 17 Absatz 1: vom BAZL.
 
+2 Solche Ausnahmen dürfen nur bewilligt werden, wenn die übrigen Benützerinnen
+
+und Benützer des Luftraums sowie Dritte am Boden nicht gefährdet werden.
+3 Die Bewilligung kann mit Auflagen verbunden werden.
+
+10
+11
+
 Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
 (AS 2009 5399).
 Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
@@ -328,15 +334,9 @@ Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 
 5
 
 748.941
+Art. 19
 
 Luftfahrt
-
-2 Solche Ausnahmen dürfen nur bewilligt werden, wenn die übrigen Benützerinnen
-
-und Benützer des Luftraums sowie Dritte am Boden nicht gefährdet werden.
-3 Die Bewilligung kann mit Auflagen verbunden werden.
-
-Art. 19
 
 Kantonale Vorschriften
 
@@ -373,6 +373,11 @@ Modelluftfahrzeuge mit einem Gewicht von weniger als 0,5 kg.
 
 3 Der Haftpflichtversicherungsnachweis ist beim Betrieb mitzuführen.
 
+7a. Abschnitt:12 Strafbestimmung
+Art. 20a
+Wer eine Pflicht nach Artikel 10 verletzt, wird nach Artikel 91 Absatz 1 Buchstabe i
+LFG bestraft.
+
 8. Abschnitt: Schlussbestimmungen
 Art. 21
 
@@ -380,20 +385,23 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-11
 12
+13
+14
 
 6
 
 a.
 
-die Hängegleiterverordnung vom 14. März 198811;
+die Hängegleiterverordnung vom 14. März 198813;
 
 b.
 
-die Verordnung vom 14. März 198812 über Einschränkungen für bestimmte
+die Verordnung vom 14. März 198814 über Einschränkungen für bestimmte
 Fluggeräte und Flugkörper.
 
+Eingefügt durch Ziff. I 8 der V des UVEK vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1155).
 [AS 1988 549]
 [AS 1988 554, 1992 548 Ziff. II 2]
 
@@ -405,51 +413,27 @@ Art. 22
 
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 4. Mai 198113 über die Verkehrsregeln für
-Luftfahrzeuge wird wie folgt geändert:
-Art. 1
-Begriff «Luftfahrzeug» Aufgehoben
-Art. 3 Abs. 3 und 4
-…
-2. Die Verordnung vom 8. Juli 198514 über die Zulassung und den Unterhalt
-von Luftfahrzeugen wird wie folgt geändert:
-Art. 1
-Begriff «Luftfahrzeug» Aufgehoben
-3. Die Verordnung vom 6. September 198415 über die Kennzeichen der Luftfahrzeuge wird wie folgt geändert:
-Gliederungstitel vor Art. 1
-…
-Gliederungstitel vor Art. 11a
-…
-Art. 11a
-…
-Gliederungstitel vor Art. 12
-…
+…15
 Art. 23
 
 Übergangsbestimmung
 
 Die Sicherstellung der Haftpflichtansprüche muss spätestens sechs Monate nach
 Inkrafttreten dieser Verordnung den Artikeln 11 Absatz 2 und 20 Absatz 1 entsprechen.
-
-13
-14
-
-15
-
-SR 748.121.11 . Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-[AS 1985 1567, 1993 2322, 1995 125; SR 748.941 Art. 22 Ziff. 2. SR 748.215.1
-Art. 53]. Siehe heute: die V vom 18. Sept. 1995 über die Lufttüchtigkeit von Luftfahrzeugen (SR 748.215.1).
-SR 748.216.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-7
-
-748.941
 Art. 24
-
-Luftfahrt
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
+15
+
+Die Änd. können unter AS 1994 3076 konsultiert werden.
+
+7
+
+748.941
+
 8
+
+Luftfahrt

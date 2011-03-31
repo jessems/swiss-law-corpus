@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Ordinanza del DATEC del 24 novembre 1994 sulle categorie speciali di aeromobili (OACS)"
 short: "OACS"
 lang: "it"
-version: "2009-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20091201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20091201-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,14 @@ sulle categorie speciali di aeromobili
 748.941
 
 (OACS)1
-del 24 novembre 1994 (Stato 1° dicembre 2009)
+del 24 novembre 1994 (Stato 1° aprile 2011)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni2,
-visto l’articolo 57 della legge federale del 21 dicembre 19483 sulla navigazione
-aerea (LNA);
-visti gli articoli 2a, 21, 24 e 125 capoverso 2 dell’ordinanza del 14 novembre 19734
-sulla navigazione aerea (ONA),
+visto l’articolo 57 capoversi 1 e 2 della legge federale del 21 dicembre 19483
+sulla navigazione aerea (LNA);
+visti gli articoli 2a capoverso 3, 21, 24 capoverso 1 e 125 capoverso 2 dell’ordinanza
+del 14 novembre 19734 sulla navigazione aerea,5
 ordina:
 
 Sezione 1: Campo d’applicazione
@@ -50,7 +50,6 @@ aerodromo.
 2 È fatto salvo in tutti i casi il diritto dei possessori di fondi di difendersi dalle tur-
 
 bative del possesso e di farsi risarcire i danni.
-
 RU 1994 3076
 1
 Nuovo testo giusta il n. I dell'O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
@@ -61,6 +60,9 @@ Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 RS 748.0
 4
 RS 748.01
+5
+Nuovo testo giusta il n. I 8 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
 
 1
 
@@ -72,7 +74,7 @@ Aviazione
 Manifestazioni aeronautiche pubbliche
 
 Le manifestazioni aeronautiche pubbliche cui partecipano esclusivamente gli aeromobili di cui all’articolo 1 non necessitano dell’autorizzazione dell’Ufficio federale
-dell’aviazione (qui di seguito: UFAC5).
+dell’aviazione (qui di seguito: UFAC6).
 Art. 5
 
 Voli commerciali
@@ -93,7 +95,7 @@ Età minima, licenza e esami
 
 1 L’età minima è di 15 anni per effettuare voli d’istruzione e di 16 anni per conse-
 
-guire una licenza ufficiale.6
+guire una licenza ufficiale.7
 2 Solo le persone titolari di una licenza ufficiale possono effettuare voli con alianti
 
 da pendio. Gli stranieri residenti all’estero possono effettuare voli occasionali se
@@ -118,13 +120,13 @@ Norme di circolazione e d’esercizio
 2 Gli assembramenti di persone all’aperto, gli edifici, le strade pubbliche, le piste di
 
 sci, gli impianti pubblici di trasporto, quali ferrovie, funivie e impianti di risalita, le
-5
 6
+7
 
 2
 
 Nuova espr. giusta il n. I dell'O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
-(RU 2009 5399). Di detta modifica é stato tenuto conto in tutto il presente testo.
+(RU 2009 5399). Di detta mod. é tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del DATEC del 1° mag. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1392).
 
@@ -145,7 +147,7 @@ legislazione federale sulla navigazione interna e il diritto cantonale in materi
 tezza di oltre 150 m sopra il suolo occorre un’autorizzazione dell’UFAC.
 6 Per il resto sono applicabili per analogia le disposizioni relative agli alianti che
 
-figurano nell’ordinanza del DATEC del 4 maggio 19817 concernente le norme di
+figurano nell’ordinanza del DATEC del 4 maggio 19818 concernente le norme di
 circolazione per aeromobili, ad eccezione di quelle che stabiliscono le quote minime
 di volo.
 Art. 9
@@ -186,7 +188,7 @@ suo nome, a condizione che la copertura sia dello stesso ammontare e che l’ass
 
 responsabilità civile.
 
-7
+8
 
 RS 748.121.11
 
@@ -211,7 +213,7 @@ Art. 12
 
 Norme di circolazione
 
-I lanci in paracadute sono disciplinati dagli articoli 3 capoverso 2 e 12 dell’ordinanza del 4 maggio 19818 concernente le norme di circolazione per aeromobili.
+I lanci in paracadute sono disciplinati dagli articoli 3 capoverso 2 e 12 dell’ordinanza del 4 maggio 19819 concernente le norme di circolazione per aeromobili.
 Art. 13
 
 Assicurazione responsabilità civile
@@ -241,7 +243,7 @@ caso le condizioni d’ammissione e di utilizzazione.
 
 una copertura assicurativa di almeno un milione di franchi.
 
-8
+9
 
 4
 
@@ -280,7 +282,7 @@ b.
 ad una distanza inferiore a 5 km dalle piste di un aerodromo civile e militare
 se la capacità è superiore a 1 m3.
 
-Art. 179
+Art. 1710
 
 Restrizioni per aeromodelli
 
@@ -298,7 +300,7 @@ b.
 nelle zone di controllo (CTR), ad un’altezza superiore a 150 m sopra il
 suolo.
 
-Art. 1810
+Art. 1811
 
 Eccezioni alle restrizioni
 
@@ -319,8 +321,8 @@ l’UFAC.
 aereo e terzi a terra non sono messi in pericolo.
 3 L’autorizzazione può sottostare a condizioni.
 
-9
 10
+11
 
 Nuovo testo giusta il n. I dell'O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
 (RU 2009 5399).
@@ -369,6 +371,11 @@ gli aeromodelli il cui peso è inferiore a 0,5 kg.
 
 responsabilità civile.
 
+Sezione 7a:12 Disposizione penale
+Art. 20a
+Chi viola uno degli obblighi di cui all’articolo 10 è punito in virtù dell’articolo 91
+capoverso 1 lettera i LNA.
+
 Sezione 8: Disposizioni finali
 Art. 21
 
@@ -376,19 +383,22 @@ Diritto previgente: abrogazione
 
 Sono abrogate:
 
-11
 12
+13
+14
 
 6
 
 a.
 
-l’ordinanza del 14 marzo 198811 sugli alianti da pendio e taluni altri aeromobili;
+l’ordinanza del 14 marzo 198813 sugli alianti da pendio e taluni altri aeromobili;
 
 b.
 
-l’ordinanza del 14 marzo 198812 sulle restrizioni applicabili a taluni apparecchi volanti e proiettili.
+l’ordinanza del 14 marzo 198814 sulle restrizioni applicabili a taluni apparecchi volanti e proiettili.
 
+Introdotta dal n. I 8 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
 [RU 1988 549]
 [RU 1988 554, 1992 548]
 
@@ -398,52 +408,29 @@ Art. 22
 
 748.941
 
-Diritto vigente: modificazione
+Diritto vigente: modifica
 
-1. L’ordinanza del 4 maggio 198113 concernente le norme di circolazione per
-aeromobili è modificata come segue:
-Art. 1
-Definizione «Aeromobile» abrogata
-Art. 3 cpv. 3 e 4
-…
-2. L’ordinanza dell’8 luglio 198514 concernente l’ammissione e la manutenzione
-degli aeromobili è modificata come segue:
-Art. 1
-Definizione «Aeromobile» abrogata
-3. L’ordinanza del 6 settembre 198415 sui contrassegni degli aeromobili è
-modificata come segue:
-Titolo che precede l’articolo 1
-…
-Titolo che precede l’articolo 11a
-…
-Art. 11a Alianti da pendio
-…
-Titolo che precede l’articolo 12
-…
+…15
 Art. 23
 
 Disposizione transitoria
 
 Entro sei mesi dall’entrata in vigore della presente ordinanza, la copertura della
 responsabilità civile dovrà essere conforme alle prescrizioni degli articoli 11 capoverso 2 e 20 capoverso 1.
-
-13
-14
-15
-
-RS 748.121.11. Le modificher qui appresso sono inserite nell’O menzionata.
-[RU 1985 1567, 1993 2322, 1995 125. RU 1995 4897 art. 53]
-RS 748.216.1. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-7
-
-748.941
 Art. 24
-
-Aviazione
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
+15
+
+Le mod. possono essere consultate alla RU 1994 3076.
+
+7
+
+748.941
+
 8
+
+Aviazione
