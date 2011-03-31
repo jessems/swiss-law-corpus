@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/77036/de"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/77038/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif
-KRB vom 24. Oktober 1979 (Stand 1. Januar 2011)
+KRB vom 24. Oktober 1979 (Stand 1. April 2011)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 371 des Gesetzes über die Einführung des Schweizerischen
@@ -2783,11 +2783,20 @@ Ausnahmebewilligung für die Durchfahrt bei Verbotssignalen
 3
 
 § 103. )
-Überwachung und Sicherung von Anlässen privater Organisatoren nach
-Aufwand. Zur Berechnung der Personalkosten sind die Weisungen des
-Regierungsrates über den Vollzug des Gebührentarifs massgebend. Der
-Einsatz von Sachmitteln wird nach den Ansätzen gemäss Gebührentarif
-verrechnet.
+1
+Besondere polizeiliche Leistungen des Kantons sind grundsätzlich kostenpflichtig. Der Einsatz von Sachmitteln wird nach den Ansätzen gemäss
+Gebührentarif verrechnet.
+2
+Kostenersatz wird insbesondere verlangt vom Veranstalter von Anlässen,
+die einen aufwendigen, ausserordentlichen Polizeieinsatz erforderlich
+machen. Kostenersatz kann auch verlangt werden vom Verursacher ausserordentlicher Aufwendungen, die bei einem anderen Polizeieinsatz
+entstehen, namentlich wenn er vorsätzlich oder grobfahrlässig verursacht
+worden ist oder wenn er in überwiegend privatem oder kommerziellem
+Interesse erfolgt ist.
+3
+Das Departement kann auf den Kostenersatz ganz oder teilweise verzichten bei Veranstaltungen, die teilweise im öffentlichen Interesse liegen
+oder einem ideellen Zweck dienen, sowie bei Anlässen, die keinen oder
+nur einen geringen Gewinn abwerfen.
 bis 4
 
 § 103 . )
@@ -2798,11 +2807,11 @@ zei vom 23. September 1990 ))
 
 100-1'000
 
-ter 6
+ter 1
 
 § 103 . )
 Massnahmen und Verfügungen im Bereich der Verkehrserziehung gegenüber Personen, welche dem Jugendstrafrecht unterstehen (§ 85 Abs. 2 des Gesetzes über die
-7
+2
 Gerichtsorganisation vom 13. März 1977 ))
 
 20-100
@@ -2817,31 +2826,24 @@ ________________
 )
 5
 )
-6
-)
-7
-)
 2
 3
 
 § 101 Fassung vom 8. September 1999.
 § 102 Fassung vom 8. September 1999.
-§ 103 Fassung vom 8. September 1999.
+§ 103 Fassung vom 10. November 2010.
 bis
 § 103 Fassung vom 6. Juli 2005.
 BGS 511.11.
-ter
-§ 103 eingefügt am 10. März 2010.
-BGS 125.12.
 
 31
 
 615.11
-1
+3
 
 12. Departement des Innern / Gesundheitsamt )
 Franken
-2
+4
 
 § 104. )
 Bewilligung zur Berufsausübung
@@ -2856,7 +2858,7 @@ d) Assistenten und Assistentinnen, Stellvertreter und Stellvertreterinnen (§ 16
 300
 200
 
-3
+5
 
 § 105. )
 1. Betriebsbewilligungen
@@ -2877,18 +2879,24 @@ a) Herstellung von Arzneimitteln (§ 25 EGHMG)
 b) Zulassung von Leistungserbringern zur Tätigkeit zu
 Lasten der obligatorischen Krankenversicherung
 
-________________
 1
 
 )
 )
-)
-
-2
 3
+)
+4
+)
+5
+)
+2
 
 32
 
+ter
+
+§ 103 eingefügt am 10. März 2010.
+BGS 125.12.
 Ziffer 12 Fassung vom 8. September 1999.
 § 104 Fassung vom 8. September 1999.
 § 105 Fassung vom 17. März 2004.
@@ -4322,6 +4330,7 @@ Inkrafttreten der Änderungen vom:
 - 17. März 2010 am 1. September 2010;
 - 10. März 2010 am 1. Januar 2011;
 - 24. August 2010 am 1. Januar 2011;
-- 28. September 2010 am 1. Januar 2011.
+- 28. September 2010 am 1. Januar 2011;
+- 10. November 2010 am 1. April 2011 (§ 103).
 
 51
