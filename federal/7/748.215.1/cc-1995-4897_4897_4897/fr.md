@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897"
 title: "Ordonnance du DETEC du 18 septembre 1995 sur la navigabilité des aéronefs (ONAE)"
 short: "ONAE"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20080801-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la navigabilité des aéronefs
 748.215.1
 
 (ONAE)1
-du 18 septembre 1995 (Etat le 1er août 2008)
+du 18 septembre 1995 (Etat le 1er avril 2011)
 
 Le Département fédéral, de l’environnement, des transports, de l’énergie
 et de la communication2,
@@ -1201,8 +1201,7 @@ Certificat de remise en service
 1 A l’issue des travaux d’entretien exécutés sur les aéronefs et les moteurs, hélices,
 
 pièces d’aéronefs et équipements qui y sont montés, spécialement après la réparation
-des défaillances techniques, des défauts ou des sollicitations anormales, une personne habilitée doit attester la maintenance au moyen d’un certificat de remise en
-service:
+des défaillances techniques, des défauts ou des sollicitations anormales, une personne habilitée doit attester la maintenance au moyen d’un certificat de remise en service:
 a.
 
 pour les avions, les hélicoptères, les motoplaneurs: dans le carnet de route ou
@@ -1496,41 +1495,55 @@ En vertu de l’art. 92 LA, l’OFAC peut retirer les certificats, les autorisat
 licences, ou en limiter la portée, si les conditions qui prévalaient lors de l’octroi ne
 sont plus remplies.
 
-Chapitre 11106 Dispositions finales
+Chapitre 10a106 Disposition pénale
+Art. 52a
+Quiconque enfreint l’une des obligations prévues aux art. 19, 20, 22 et 29, al. 1, est
+puni conformément à l’art. 91, al. 1, let. i, LA.
+
+Chapitre 11107 Dispositions finales
 Art. 53
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 8 juillet 1985 concernant l’admission et l’entretien des aéronefs107
+L’ordonnance du 8 juillet 1985 concernant l’admission et l’entretien des aéronefs108
 est abrogée.
 Art. 54
 
 Modification du droit en vigueur
 
-L’ordonnance du DETEC du 5 février 1988 concernant les entreprises de construction d’aéronefs108 est modifiée comme il suit:
-Art. 1, al. 2
-Abrogé
-Art. 2, al. 1
-...
-Art. 4, al. 1
-...
-Art. 54a109
+...109
+Art. 54a110
 
 Disposition transitoire de la modification du 8 août 2005
 
 Les attestations d’assurance mentionnées à l’art. 22, al. 1, let. d, doivent être adaptées aux nouvelles prescriptions d’ici au 30 juin 2006.
+Art. 54b111
 
+Dispositions transitoires relatives à la modification du 14 juillet 2008
+
+1 Les aéronefs classés dans la catégorie standard en application de l’art. 8, al. 1,
+
+let. a, de la version du 18 septembre 1995112 de la présente ordonnance restent
+classés dans la catégorie standard.
 105
 106
 107
 108
+109
+110
+111
+112
 
 Anciennement chap. 11.
+Introduit par le ch. I 4 de l’O du DETEC du 4 mars 2011, en vigueur depuis le
+1er avril 2011 (RO 2011 1155).
 Anciennement chap. 12.
 [RO 1985 1567, 1993 2322, 1994 3076 art. 22 ch. 2, 1995 125]
-RS 748.127.5. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-109 Introduit par le ch. I de l’O du DETEC du 8 août 2005 (RO 2005 4197).
+La modification peut être consultée au RO 1995 4897.
+Introduit par le ch. I de l’O du DETEC du 8 août 2005 (RO 2005 4197).
+Introduit par le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
+1er août 2008 (RO 2008 3629).
+RO 1995 4897
 
 23
 
@@ -1538,14 +1551,6 @@ ordonnance.
 
 Aviation
 
-Art. 54b110
-
-Dispositions transitoires relatives à la modification du 14 juillet 2008
-
-1 Les aéronefs classés dans la catégorie standard en application de l’art. 8, al. 1,
-
-let. a, de la version du 18 septembre 1995111 de la présente ordonnance restent
-classés dans la catégorie standard.
 2 Les personnes responsables au sens de l’art. 34, al. 4 de la version du 18 septembre
 
 1995 de la présente ordonnance autorisées à assurer la maintenance des aéronefs de
@@ -1556,16 +1561,11 @@ Art. 55
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1996.
-Annexe112
+Annexe113
 
-110
-111
-112
+113
 
 24
 
-Introduit par le ch. I de l’O du DETEC du 14 juillet 2008, en vigueur depuis le
-1er août 2008 (RO 2008 3629).
-RO 1995 4897
 Abrogée par le ch. II de l’O du DETEC du 14 juillet 2008, avec effet au 1er août 2008
 (RO 2008 3629).
