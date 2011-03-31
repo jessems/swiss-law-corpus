@@ -4,30 +4,32 @@ sr: "748.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/715_715_715"
 title: "Ordinanza del DATEC del 25 marzo 1975 concernente le licenze del personale aeronavigante che non sono disciplinate o armonizzate a livello europeo"
 lang: "it"
-version: "2009-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/715_715_715/20090301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-715_715_715-20090301-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/715_715_715/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-715_715_715-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 748.222.1
 Ordinanza del DATEC
 concernente le licenze del personale aeronavigante1
-del 25 marzo 1975 (Stato 1° marzo 2009)
+del 25 marzo 1975 (Stato 1° aprile 2011)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni2,
-visti gli articoli 24–29 dell’ordinanza del 14 novembre 19733 sulla navigazione
-aerea,4
+visti gli articoli 60, 62 e 63 della legge federale del 21 dicembre 19483 sulla
+navigazione aerea;
+visti gli articoli 24 capoverso 1, 25 capoversi 1 e 2, nonché 26 dell’ordinanza
+del 14 novembre 19734 sulla navigazione aerea,5
 ordina:
 
 A. Disposizioni generali
-Art. 15
+Art. 16
 Campo di
 applicazione
 
-1 La presente ordinanza6 disciplina il rilascio di licenze per piloti
+1 La presente ordinanza7 disciplina il rilascio di licenze per piloti
 d’aeroplano e d’elicottero che non sono regolate nell’ordinanza del
-14 aprile 19997 concernente le licenze JAR-FCL per piloti d’aeroplano
+14 aprile 19998 concernente le licenze JAR-FCL per piloti d’aeroplano
 e d’elicottero (OJAR-FCL). Esso disciplina in particolare:
 
 a.
@@ -37,8 +39,7 @@ rimorchio, il lancio di paracadutisti, i voli acrobatici e gli atterraggi in mon
 
 b.
 
-il rilascio di autorizzazioni ai piloti d’elicottero per gli atterraggi in montagna e i decolli con nebbia in pianura e nebbia
-alta;
+il rilascio di autorizzazioni ai piloti d’elicottero per gli atterraggi in montagna e i decolli con nebbia in pianura e nebbia alta;
 
 c.
 
@@ -49,20 +50,22 @@ RU 1975 715
 Nuovo testo giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
 (RU 2009 741).
 2
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta mod. è
+tenuto conto in tutto il presente testo.
 3
-RS 748.01
+RS 748.0
 4
-Nuovo testo giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
-(RU 2009 741).
+RS 748.01
 5
-Nuovo testo giusta l’art. 13 del DATEC del 14 apr. 1999 concernente le licenze JAR-FCL
-per piloti d’aeroplano e d’elicottero (RS 748.222.2).
+Nuovo testo giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
 6
-Nuova espr. giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
-(RU 2009 741). Di detta modifica é stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta l’art. 13 del DATEC del 14 apr. 1999 concernente le licenze JAR-FCL
+per piloti d’aeroplano e d’elicottero (RU 1999 1449).
 7
+Nuova espressione giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar.
+2009 (RU 2009 741). Di detta mod. é tenuto conto in tutto il presente testo.
+8
 RS 748.222.2
 
 1
@@ -75,81 +78,88 @@ Aviazione
 
 ordinanza e che rientrano nel campo di applicazione della OJAR-FCL
 sono disciplinati da quest’ultima a partire dalla data della sua entrata in
-vigore.8
-Art. 1a9
-I. Rilascio
-e ritiro
-delle licenze
-1. Obbligo
-di chiedere
-la licenza
+vigore.9
+Art. 1a10
+I. Rilascio e
+ritiro delle
+licenze
+1. Obbligo di
+disporre della
+licenza11
 
 1 I piloti d’aeroplano, di motoveleggiatore, d’elicottero e di altri aero-
 
 mobili ad ala rotante, i volovelisti, i piloti d’aerostato e di dirigibili, i
-radiotelefonisti di volo, i navigatori, i meccanici di volo nonché le persone che intendono formare personale aeronavigante, devono, per esercitare la loro attività, essere titolari di un’autorizzazione personale
-dell’Ufficio federale dell’aviazione civile (qui di seguito l’Ufficio); è
-fatto salvo l’articolo 40 dell’ordinanza del 18 settembre 199510 concernente la navigabilità degli aeromobili (ODNA).11
-2 Chiunque
+radiotelefonisti di volo, i navigatori, i meccanici di volo nonché le
+persone che intendono formare personale aeronavigante, devono, per
+esercitare la loro attività, essere titolari di un’autorizzazione personale
+dell’Ufficio federale dell’aviazione civile (UFAC); è fatto salvo
+l’articolo 40 dell’ordinanza del 18 settembre 199512 concernente la
+navigabilità degli aeromobili (ODNA).13
+2 L’istruzione per il conseguimento di una licenza, di un’estensione o
 
-intenda essere istruito come pilota d’aeroplano,
-d’elicottero e di altri aeromobili ad ala rotante, come volovelista, pilota
-d’aerostato e di dirigibile, nonché come navigatore o meccanico di
-volo deve essere titolare di una tessera d’allievo o di una licenza
-provvisoria rilasciata dall’Ufficio. L’istruzione per il conseguimento di
-una licenza, di un’estensione o di un permesso speciale può essere
-impartita unicamente da una scuola autorizzata o riconosciuta
-dall’Ufficio. Le introduzioni e le transizioni possono inoltre aver luogo
-presso un’impresa aeronautica autorizzata e riconosciuta dall’Ufficio a
-tale scopo. Le introduzioni su alianti e aerostati possono essere effettuate al di fuori di una scuola.12
-
+di un permesso speciale può essere impartita unicamente da una scuola
+autorizzata o riconosciuta dall’UFAC. Le introduzioni e le transizioni
+possono inoltre aver luogo presso un’impresa aeronautica autorizzata e
+riconosciuta dall’UFAC a tale scopo. Le introduzioni su alianti e
+aerostati possono essere effettuate al di fuori di una scuola.14
 3 Le autorizzazioni a pilotare aeroplani ed elicotteri, nonché le auto-
 
 rizzazioni per navigatori e meccanici di volo sono parimenti valide
-come tessere d’allievo per piloti d’aliante e d’aerostato.13
-4 Per l’esercizio di un’attività sottoposta a autorizzazione occorre sem-
+come tessere d’allievo per piloti d’aliante e d’aerostato.15
+4 Per
 
-pre portare seco le licenze.
+l’esercizio di un’attività soggetta ad autorizzazione occorre
+portare con sé i documenti (licenza e certificato medico).16
 Art. 2
+
 2. Requisiti per il 1 Le licenze sono rilasciate soltanto a persone che abbiano l’età miniconseguimento
 ma e le attitudini fisiche, intellettuali e morali richieste.
 delle licenze
 a. In generale
+2 Chiunque intende conseguire una licenza, deve, inoltre, dimostrare
 
-8
+con un esame di possedere le conoscenze tecniche richieste.
+
 9
 10
 11
 12
 13
+14
+15
+16
 
 2
 
 Nuovo testo giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
 (RU 2009 741).
 Originario art. 1.
+Nuovo testo giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
 RS 748.215.1
-Nuovo testo del per. giusta il n. I dell’O del DFTCE del 14 apr. 1997, in vigore dal
-1° lug. 1997 (RU 1997 1393).
+Nuovo testo giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
+Nuovo testo giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
+Nuovo testo giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
 
 Licenze del personale aeronavigante
 
 748.222.1
 
-2 Chiunque intende conseguire una licenza, deve, inoltre, dimostrare
+3 Se
 
-con un esame di possedere le conoscenze tecniche richieste.
-3 Se il richiedente non è domiciliato né soggiorna in Svizzera, l’Ufficio
-
-può esigere la prova che egli ha un interesse sufficiente per il conseguimento, l’estensione o il rinnovo della sua licenza.14
-Art. 3
+il richiedente non è domiciliato né soggiorna in Svizzera,
+l’UFAC17 può esigere la prova che egli ha un interesse sufficiente per
+il conseguimento, l’estensione o il rinnovo della sua licenza.18
+Art. 319
 b. Età minima
 
-1 L’età minima per il conseguimento di una licenza è di:
+1 L’età minima per l’inizio di una formazione è di:
 
 a.
 
@@ -159,16 +169,21 @@ b.
 
 16 anni per:
 1. allievi piloti d’aerostato,
-2. piloti d’aliante e d’aerostato,
-3. radiotelefonisti di volo;
+2. allievi piloti d’aeroplano e d’elicottero.
+
+2 L’età minima per il conseguimento di una licenza è di:
+
+a.
+
+16 anni per:
+1. piloti d’aliante e d’aerostato,
+2. radiotelefonisti di volo;
+
+b.
+
+17 anni per piloti privati d’aeroplano e d’elicottero;
 
 c.
-
-17 anni per:
-1. allievi piloti d’aeroplano e d’elicottero,
-2. piloti privati d’aeroplano e d’elicottero;
-
-d.
 
 18 anni per:
 1. piloti professionali titolari di una licenza ristretta,
@@ -176,15 +191,16 @@ d.
 3. aspiranti navigatori e aspiranti meccanici di volo,
 4. navigatori e meccanici di volo;
 
-e.
+d.
 
 21 anni per:
 1. piloti di linea,
-2. titolari di qualsiasi permesso d’istruttore.15
+2. titolari di qualsiasi permesso d’istruttore.
 
-1bis Al momento dell’esame di volo, il candidato deve aver raggiunto
-l’età minima prescritta per il conseguimento della licenza desiderata.16
-2 I minorenni che intendono conseguire una licenza devono allegare
+3 Al momento dell’esame di volo, il candidato deve aver raggiunto
+
+l’età minima prescritta per il conseguimento della licenza desiderata.
+4 I minorenni che intendono conseguire una licenza devono allegare
 
 alla domanda il consenso scritto del loro rappresentante legale.
 Art. 4
@@ -192,22 +208,24 @@ c. Attitudine
 fisica e
 intellettuale
 
-14
-15
-16
+17
+18
+19
 
-1 Chiunque richieda una tessera d’allievo per essere istruito come pilo-
+1 Chiunque
 
-ta d’aeroplano, d’elicottero, d’aliante o d’aerostato o anche una licenza
-temporanea di meccanico di volo o di navigatore, deve superare
-preventivamente un esame d’attitudine fisica e mentale presso un
+intende effettuare voli d’istruzione da solo a bordo o
+chiedere una licenza come pilota d’aeroplano, d’elicottero, d’aliante o
+d’aerostato o anche una licenza temporanea di meccanico di volo o di
+navigatore, deve superare preventivamente un esame d’attitudine fisica
+e mentale presso un medico di fiducia dell’UFAC. Inoltre, i piloti
 
+Nuovo espressione giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr.
+2011 (RU 2011 1155). Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
+Nuovo testo giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
 
 3
 
@@ -215,23 +233,22 @@ Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 
 
 Aviazione
 
-medico di fiducia dell’Ufficio. Inoltre, i piloti d’aliante che hanno
-compiuto i 60 anni di età, i piloti d’aeroplano e d’elicottero nonché i
-meccanici di volo ed i navigatori devono superare tale esame prima di
-ogni rinnovo della licenza.17 18
+d’aliante che hanno compiuto i 60 anni di età, i piloti d’aeroplano e
+d’elicottero, nonché i meccanici di volo e i navigatori devono superare
+tale esame prima di ogni rinnovo della licenza.20
 1bis Se dall’esame medico risulta che il titolare di una licenza non è più
 
 completamente idoneo a pilotare determinati aeromobili, tutte le sue
 licenze perdono validità, anche senza un ritiro ufficiale. Il medico di
-fiducia può tuttavia autorizzare lo svolgimento di determinate attività.19
+fiducia può tuttavia autorizzare lo svolgimento di determinate attività.21
 1ter Se sussistono ragioni per credere che l’attitudine possa peggiorare
 
 negli anni a venire, il medico limita la durata di validità del certificato
-che ha rilasciato.20
+che ha rilasciato.22
 2 Salvo motivi validi, la prima visita e quelle periodiche di controllo
 
 devono essere fatte dallo stesso medico.
-3 Nel caso di richiedenti domiciliati all’estero, l’Ufficio può eccezio-
+3 Nel caso di richiedenti domiciliati all’estero, l’UFAC può eccezio-
 
 nalmente riconoscere i certificati di medici dello Stato di cui si tratta,
 autorizzati ad effettuare queste visite, sempre che esse siano rispondenti alle norme dell’Organizzazione dell’aviazione civile internazionale.
@@ -239,21 +256,10 @@ Art. 5
 d. Attitudine
 morale
 
-1 e 2 …21
-3 L’Ufficio può negare il rilascio di una licenza quando si possa temere
+1 e 2 …23
+3 L’UFAC può negare il rilascio di una licenza quando si possa temere
 
 che il richiedente, esercitando la sua attività sottoposta ad autorizzazione, esporrebbe a pericolo l’ordine e la sicurezza pubblici o gli interessi militari e, segnatamente, quando egli sia
-
-17
-18
-19
-
-20
-21
-22
-
-4
-
 –
 
 sottoposto a tutela,
@@ -262,86 +268,91 @@ sottoposto a tutela,
 
 dedito all’alcole o a stupefacenti,
 
-–22
+– 24 stato condannato ad una pena privativa della libertà per un
+crimine o un delitto oppure condannato ripetutamente per infrazioni.
+4 …25
 
-stato condannato ad una pena privativa della libertà per un
-crimine o un delitto oppure condannato ripetutamente per
-infrazioni.
+20
+21
 
-Nuovo testo del per. giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal
-1° mar. 2009 (RU 2009 741).
-Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1980, in vigore dal 1° gen. 1981
-(RU 1980 1963).
+22
+23
+24
+25
+
+4
+
+Nuovo testo giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
 Introdotto dal n. I dell’O del DATEC dell’11 nov. 1980 (RU 1980 1963). Nuovo testo
 giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
 (RU 2009 741).
 Introdotto dal n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
 (RU 2009 741).
-Abrogati giusta l’art. 13 del DATEC del 14 apr. 1999 concernente le licenze JAR-FCL per
-piloti d’aeroplano e d’elicottero (RS 748.222.2).
+Abrogati dall’art. 13 del DATEC del 14 apr. 1999 concernente le licenze JAR-FCL per
+piloti d’aeroplano e d’elicottero (RU 1999 1449).
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
+Abrogato dall’art. 13 del DATEC del 14 apr. 1999 concernente le licenze JAR-FCL per
+piloti d’aeroplano e d’elicottero (RU 1999 1449).
 
 Licenze del personale aeronavigante
 
 748.222.1
 
-4 …23
-
 Art. 6
-1 L’Ufficio stabilisce le direttive concernenti la formazione. Esso emae. Istruzione ed
+1 L’UFAC stabilisce le direttive concernenti la formazione. Esso emae. Istruzione ed
 esami di capacità
 
 na inoltre le istruzioni complementari relative agli esami di capacità.
 
-2 Ove la precedente formazione del candidato lo giustifichi, l’Ufficio
+2 Ove la precedente formazione del candidato lo giustifichi, l’UFAC
 
 può autorizzare eccezionalmente un’istruzione ridotta e prescrivere un
 esame secondo un programma abbreviato.
-3 L’Ufficio può riconoscere gli esami superati all’estero se questi sono
-
+3 L’UFAC può riconoscere gli esami superati all’estero se questi sono
 avvenuti secondo le norme dell’Organizzazione dell’aviazione civile
 internazionale.
-4 L’Ufficio può autorizzare, nell’ambito della Scuola svizzera d’avia-
+4 L’UFAC può autorizzare, nell’ambito della Scuola svizzera d’avia-
 
 zione da trasporto, il raggruppamento degli esami necessari per il conseguimento di diversi gradi di licenze di piloti d’aeroplano.
-Art. 6a24
+Art. 6a26
 f. Deroghe
 
 In casi giustificati, in particolare per prevenire casi di rigore o per tener
-conto dello sviluppo tecnico, l’Ufficio può autorizzare o ordinare
+conto dello sviluppo tecnico, l’UFAC può autorizzare o ordinare
 deroghe a singole disposizioni della presente ordinanza. Le deroghe
 possono essere a termine e corredate di oneri o condizioni.
 Art. 7
 
 Piloti militari
-aa. In generale25
+aa. In generale27
 
 1 I piloti militari svizzeri attivi sono dispensati dalla visita effettuata da
 
-un medico di fiducia dell’Ufficio se producono un certificato equivalente dell’Istituto medico dell’aviazione militare che attesti la loro attitudine al volo.
+un medico di fiducia dell’UFAC se producono un certificato equivalente dell’Istituto medico dell’aviazione militare che attesti la loro attitudine al volo.
 2 I piloti militari svizzeri attivi sono dispensati dalla presentazione di
 
-un estratto del casellario giudiziale dell’Ufficio centrale svizzero di
+un estratto del casellario giudiziale dell’UFAC centrale svizzero di
 polizia.
-Art. 826
+Art. 828
 bb.
 Conseguimento
 di licenze per
 piloti di
 aeroplano
 
-23
-24
-25
-26
-
 1 I titolari di un brevetto di pilota militare (d’aeroplano o d’elicottero)
 
-possono conseguire, senza sostenere un esame di volo, la corrispondente licenza di pilota privato, la licenza ristretta di pilota professio-
+possono conseguire, senza sostenere un esame di volo, la corrispondente licenza di pilota privato, la licenza ristretta di pilota professionale o la licenza di pilota professionale e le loro estensioni se adempiono le altre condizioni della presente ordinanza.
+2 Gli aspiranti piloti militari che non hanno ultimato la formazione
 
-Abrogato giusta l’art. 13 del DATEC del 14 apr. 1999 concernente le licenze JAR-FCL
-per piloti d’aeroplano e d’elicottero (RS 748.222.2).
+possono computare l’istruzione di volo ricevuta per conseguire una
+licenza di pilota privato (d’aeroplano o d’elicottero), a condizione che
+26
+27
+28
+
 Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
@@ -355,14 +366,9 @@ Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1�
 
 Aviazione
 
-nale o la licenza di pilota professionale e le loro estensioni se adempiono le altre condizioni della presente ordinanza.
-2 Gli aspiranti piloti militari che non hanno ultimato la formazione
-
-possono computare l’istruzione di volo ricevuta per conseguire una
-licenza di pilota privato (d’aeroplano o d’elicottero), a condizione che
 tale istruzione adempia le disposizioni della presente ordinanza. Il
 corrispondente esame di volo può essere condonato se durante la formazione militare è stato superato un esame equivalente.
-Art. 927
+Art. 929
 cc.
 Conseguimento
 di permessi
@@ -372,40 +378,38 @@ volo
 Gli istruttori di volo militari attivi possono conseguire il permesso
 d’istruttore della corrispondente categoria se hanno portato a termine
 con successo un corso per quadri svolto o delegato e sorvegliato
-dall’Ufficio e se adempiono le altre condizioni della presente ordinanza.
-Art. 1028
+dall’UFAC e se adempiono le altre condizioni della presente ordinanza.
+Art. 1030
 Art. 11
 
 3. Genere
 delle licenze
 
 Sono considerati permessi personali:
-a.29 la tessera d’allievo, per le persone che intendono essere istruite
-come piloti d’aeroplano, d’elicottero, come volovelisti o piloti
-d’aerostato;
+a.
+
+... 31
+
 b.
 
-la licenza temporanea per le persone che intendono essere
-istruite come navigatori o meccanici di volo;
+la licenza temporanea per le persone che intendono essere istruite come navigatori o meccanici di volo;
 
-c.30 la licenza ristretta di pilota privato, la licenza di pilota privato,
+c.32 la licenza ristretta di pilota privato, la licenza di pilota privato,
 la licenza ristretta di pilota professionale, la licenza di pilota
 professionale, quella di pilota di linea, di pilota privato
 d’elicottero, di pilota professionale d’elicottero, di volovelista,
 di radiotelefonista di volo, di navigatore, di meccanico di volo
 e di pilota d’aerostato;
+d.33 la licenza d’istruttore, per le persone che intendono formare,
+dal punto di vista pratico, personale navigante dell’aeronautica;
 
-27
-28
 29
 30
+31
+32
+33
 
 6
-
-d.
-
-la licenza d’istruttore, per le persone che intendono formare
-personale navigante dell’aeronautica;
 
 e.
 
@@ -416,15 +420,6 @@ f.
 
 il permesso di breve durata;
 
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-Abrogato dal n. I dell’O del DATEC del 14 apr. 1997 (RU 1997 1393).
-Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
-(RU 1985 1908).
-Nuovo testo giusta il n. I dell’O del DATEC del 7 giu. 2005 (RU 2005 2523).
-
-Licenze del personale aeronavigante
-
 g.
 
 il permesso d’allenamento;
@@ -432,6 +427,17 @@ il permesso d’allenamento;
 h.
 
 la licenza che convalida una licenza straniera.
+
+Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+Abrogato dal n. I dell’O del DATEC del 14 apr. 1997 (RU 1997 1393).
+Abrogata dal n. I 5 dell'O del DATEC del 4 mar. 2011, con effetto dal 1° apr. 2011
+(RU 2011 1155).
+Nuovo testo giusta il n. I dell’O del DATEC del 7 giu. 2005 (RU 2005 2523).
+Nuovo testo giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
+
+Licenze del personale aeronavigante
 
 748.222.1
 
@@ -445,13 +451,11 @@ a. In generale
 1 I tipi d’aeromobile che il titolare è autorizzato a pilotare devono essere
 
 indicati nella sua licenza singolarmente o genericamente, non appena
-avrà superato, a bordo del rispettivo aeromobile, l’esame per il
-conseguimento di una licenza o effettuato con successo una transizione.
-2 L’Ufficio può annullare in ogni momento l’iscrizione di tipi d’aero-
-
-mobile per i quali un pilota non possiede più l’allenamento necessario
+avrà superato, a bordo del rispettivo aeromobile, l’esame per il conseguimento di una licenza o effettuato con successo una transizione.
+2 L’UFAC può annullare in ogni momento l’iscrizione di tipi d’aeromobile per i quali un pilota non possiede più l’allenamento necessario
 o farne dipendere la validità da un nuovo esame di volo superabile
 entro un termine stabilito.
+
 Art. 13
 b. Iscrizione
 generica
@@ -467,19 +471,19 @@ pilota professionale, per tutti gli aeroplani monomotori alternativi il cui peso
 – provvisti di un’elica a passo variabile,
 – provvisti di un carrello retrattile,
 l’iscrizione avviene non appena il pilota ha superato l’esame
-per il conseguimento di una licenza o una transizione conformemente all’articolo 85 capoverso 1 a bordo di tali aerei o
-superato una transizione a bordo di simili motoveleggiatori;
+per il conseguimento di una licenza o una transizione conformemente all’articolo 85 capoverso 1 a bordo di tali aerei o superato una transizione a bordo di simili motoveleggiatori;
 
-b.31 nella licenza di pilota privato, come pure nella licenza ristretta
+b.34 nella licenza di pilota privato, come pure nella licenza ristretta
 di pilota professionale, per tutti gli aeroplani bimotori alternativi con un peso massimo ammissibile in volo non superiore
-ai 2500 kg, non appena il pilota ha superato l’esame per il
-conseguimento di una licenza o una transizione conformemente all’articolo 85 capoverso 1;
-c.32 nella licenza di pilota professionale, per tutti gli aeroplani
-monomotori alternativi con un peso massimo ammissibile in
-volo non superiore ai 5700 kg; inoltre, non appena il pilota ha
-superato l’esame per il conseguimento di una licenza o una
-31
-32
+ai 2500 kg, non appena il pilota ha superato l’esame per il conseguimento di una licenza o una transizione conformemen-te
+all’articolo 85 capoverso 1;
+c.35 nella licenza di pilota professionale, per tutti gli aeroplani monomotori alternativi con un peso massimo ammissibile in volo
+non superiore ai 5700 kg; inoltre, non appena il pilota ha superato l’esame per il conseguimento di una licenza o una transizione conformemente all’articolo 85 capoverso 1, per tutti gli
+aeroplani monomotori e plurimotori alternativi con un peso
+massimo ammissibile in volo non superiore ai 5700 kg;
+
+34
+35
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
@@ -492,25 +496,23 @@ Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1�
 
 Aviazione
 
-transizione conformemente all’articolo 85 capoverso 1, per tutti gli aeroplani monomotori e plurimotori alternativi con un
-peso massimo ammissibile in volo non superiore ai 5700 kg;
 d.
 
 nella licenza di pilota di linea, per tutti gli aeroplani monomotori e plurimotori alternativi di un peso massimo ammissibile in volo non superiore ai 5700 kg;
 
-e.33 nella licenza di pilota d’aeroplano o d’elicottero, per i tipi
-d’aeromobile con caratteristiche analoghe, specificati dall’Ufficio, non appena il pilota ha superato l’esame per il conseguimento di una licenza o l’esame di transizione a bordo di un
-simile tipo d’aeromobile;
-ebis.34 nella licenza di pilota d’aeroplano, per aeroplani della categoria Ecolight, non appena il pilota ha assolto l’esame (skilltest)
-su un aeroplano di questa categoria oppure, nel caso in cui
-disponga dell’iscrizione per aeroplani monomotori alternativi,
+e.36 nella licenza di pilota d’aeroplano o d’elicottero, per i tipi
+d’aeromobile con caratteristiche analoghe, specificati
+dall’UFAC, non appena il pilota ha superato l’esame per il
+conseguimento di una licenza o l’esame di transizione a bordo
+di un simile tipo d’aeromobile;
+ebis.37 nella licenza di pilota d’aeroplano, per aeroplani della categoria Ecolight, non appena il pilota ha assolto l’esame (skilltest)
+su un aeroplano di questa categoria oppure, nel caso in cui disponga dell’iscrizione per aeroplani monomotori alternativi,
 non appena egli ha effettuato un’introduzione; la validità e il
 rinnovo si basano sull’articolo 57f;
-f.35 nella licenza di pilota d’aeroplano e di volovelista, per tutti i
+f.38 nella licenza di pilota d’aeroplano e di volovelista, per tutti i
 motoveleggiatori convenzionali, non appena il pilota ha superato l’esame di capacità a bordo di un simile motoveleggiatore
-conformemente agli articoli 161 e 162; sono fatte salve le
-disposizioni dell’articolo 146;
-g.36 nella licenza di volovelista, per tutti gli alianti convenzionali
+conformemente agli articoli 161 e 162; sono fatte salve le disposizioni dell’articolo 146;
+g.39 nella licenza di volovelista, per tutti gli alianti convenzionali
 compresi i motoveleggiatori conformemente all’articolo 146;
 h.
 
@@ -518,21 +520,25 @@ nella licenza di pilota di aerostato, per tutti i palloni liberi gonfiati con ga
 
 i.
 
-…37
+…40
 
 Art. 14
 c. Casi speciali
 
 1 È chiesta l’iscrizione individuale per gli aeromobili di tipo speciale,
 
-gli idroplani, gli aerei anfibi, nonché per gli aerei provvisti di turbopropulsori o di reattori.38
+gli idroplani, gli aerei anfibi, nonché per gli aerei provvisti di turbopropulsori o di reattori.41
+2 Restano riservate le direttive speciali dell’UFAC per i voli di prova, i
 
-33
-34
-35
+voli di controllo tecnico, i voli di dimostrazione e per quelli effettuati a
+bordo d’aeromobili il cui impiego è limitato.
+
 36
 37
 38
+39
+40
+41
 
 8
 
@@ -552,10 +558,6 @@ Licenze del personale aeronavigante
 
 748.222.1
 
-2 Restano riservate le direttive speciali dell’Ufficio per i voli di prova,
-
-i voli di controllo tecnico, i voli di dimostrazione e per quelli effettuati
-a bordo d’aeromobili il cui impiego è limitato.
 Art. 15
 d. Condizioni per 1 Il titolare di una licenza di pilota è autorizzato a pilotare un aeroil pilotaggio di
 mobile come pilota responsabile o come secondo pilota:
@@ -570,16 +572,14 @@ generica e
 
 b.
 
-ove conosca a fondo la condotta del rispettivo aeromobile,
-come pure il suo equipaggiamento e le sue caratteristiche di
-volo.
+ove conosca a fondo la condotta del rispettivo aeromobile, come pure il suo equipaggiamento e le sue caratteristiche di volo.
 
 lbis Il titolare di una licenza di pilota d’aeroplano con un’iscrizione
 
 generica per aeroplani monomotori alternativi (SEP) è autorizzato a
 pilotare anche un aeroplano della categoria Ecolight, se ha effettuato
 una relativa introduzione. L’introduzione è disciplinata per analogia
-dalle prescrizioni del regolamento JAR-FCL 139.40
+dalle prescrizioni del regolamento JAR-FCL 142.43
 2 Il titolare di una licenza di pilota d’aeroplano è autorizzato a traspor-
 
 tare passeggeri o paracadutisti in qualità di pilota responsabile, se ha
@@ -591,7 +591,7 @@ in volo non superiore ai 2500 kg, sono considerati come un solo tipo.
 3 Per i voli commerciali sono riservate le disposizioni speciali relative
 
 all’impiego dei membri dell’equipaggio di volo conformemente al
-numero 9.6 dell’ordinanza del 23 novembre 197341 concernente le
+numero 9.6 dell’ordinanza del 23 novembre 197344 concernente le
 norme d’esercizio per il traffico aereo commerciale.
 4 Il titolare:
 
@@ -612,12 +612,14 @@ di un’estensione alle funzioni d’istruttore di volo strumentale,
 
 di un’estensione alle funzioni d’istruttore di piloti di linea
 può formare allievi piloti e piloti in doppio comando soltanto
-se ha effettuato almeno 3 decolli e 3 atterraggi durante gli
-ultimi 3 mesi a bordo del rispettivo tipo d’aeroplano; i tipi
+se ha effettuato almeno 3 decolli e 3 atterraggi durante gli ultimi 3 mesi a bordo del rispettivo tipo d’aeroplano; i tipi
+d’aeroplano, che figurano nella sua licenza di pilota d’aeroplano sotto un’iscrizione generica, come pure i tipi d’aeroplano
+monomotori alternativi del peso massimo ammissibile in volo
+non superiore ai 2500 kg, sono considerati come un solo tipo.
 
-39
-40
-41
+42
+43
+44
 
 Joint Aviation Requirements, Flight Crew Licensing (1: Aeroplane).
 Introdotto dal n. I dell’O del DATEC del 7 giu. 2005 (RU 2005 2523).
@@ -629,10 +631,7 @@ RS 748.127.1
 
 Aviazione
 
-d’aeroplano, che figurano nella sua licenza di pilota d’aeroplano sotto un’iscrizione generica, come pure i tipi d’aeroplano
-monomotori alternativi del peso massimo ammissibile in volo
-non superiore ai 2500 kg, sono considerati come un solo tipo.
-5 L’Ufficio può autorizzare i periti che non soddisfano alle condizioni
+5 L’UFAC può autorizzare i periti che non soddisfano alle condizioni
 
 previste dai capoversi 1 a 4 a fungere da esaminatori agli esami di
 capacità, di transizione e durante i voli di controllo strumentali, se un
@@ -645,43 +644,44 @@ permessi speciali
 licenza valida e hanno la stessa durata di validità della licenza. Restano
 riservate le condizioni speciali di validità richieste per determinate
 estensioni e permessi speciali.
-2 Le estensioni sono iscritte nelle licenze dall’Ufficio o dagli organi di
-
+2 Le estensioni sono iscritte nelle licenze dall’UFAC o dagli organi di
 vigilanza debitamente autorizzati.
-3 I permessi speciali sono rilasciati dall’Ufficio sotto forma di allegati
+3 I permessi speciali sono rilasciati dall’UFAC sotto forma di allegati
 
 alle licenze.
-Art. 1742
+Art. 1745
 6. Validità
 delle licenze
 a. Durata
 
 1 La durata di validità dei permessi e delle licenze è di:
 
-a.43 4 anni per i permessi d’istruttore di volo a motore, d’istruttore
+a.46 4 anni per i permessi d’istruttore di volo a motore, d’istruttore
 di piloti d’elicottero, d’istruttore di volovelisti, d’istruttore di
 piloti d’aerostato, per le licenze di radiotelefonista di volo e le
 autorizzazioni a effettuare transizioni o introduzioni, nonché
 per le autorizzazioni a istruire piloti d’aeroplano nella tecnica
 degli atterraggi in montagna;
-b.
+b.47 2 anni per le licenze di pilota d’aliante, di pilota d’aerostato,
+per la licenza ristretta di pilota professionale, nonché per le licenze provvisorie;
+c.48 1 anno per le licenze di pilota professionale, di pilota professionale d’elicottero e di pilota di linea di meno di 40 anni di età, nonché per le licenze di navigatore e di meccanico di volo;
+d.49 6 mesi per le licenze di pilota professionale, di pilota professionale d’elicottero e di pilota di linea a partire dai 40 anni di
+età.
 
-2 anni per le tessere d’allievo e le licenze di pilota privato
-d’aeroplano, di pilota privato d’elicottero, di pilota d’aliante, di
-pilota d’aerostato, per la licenza ristretta di pilota professionale
-nonché per le licenze provvisorie;
-
-c.44 1 anno per le licenze di pilota professionale, di pilota professionale d’elicottero e di pilota di linea di meno di 40 anni di
-età, nonché per le licenze di navigatore e di meccanico di volo;
-
-42
-43
-44
+45
+46
+47
+48
+49
 
 10
 
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
+Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+Nuovo testo giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
@@ -691,8 +691,6 @@ Licenze del personale aeronavigante
 
 748.222.1
 
-d.45 6 mesi per le licenze di pilota professionale, di pilota professionale d’elicottero e di pilota di linea a partire dai 40 anni di
-età.
 2 La durata di validità di una licenza è contata a partire dalla data che
 
 figura sul certificato medico; se una licenza può essere conseguita o
@@ -706,28 +704,22 @@ il capoverso 1 lettera c restano valide ancora dodici mesi come licenze
 ristrette di pilota professionale o privato durante la durata ordinaria
 fissata per il genere di licenza di cui si tratta; le licenze di pilota giusta
 il capoverso 1 lettera d restano valide 18 mesi come licenze ristrette di
-pilota professionale o privato.46
+pilota professionale o privato.50
 4 La validità delle licenze di pilota professionale, di pilota professio-
 
 nale d’elicottero e di pilota di linea, la validità delle estensioni alle
 funzioni d’istruttore di volo strumentale e d’istruttore di piloti di linea,
 nonché la validità dell’autorizzazione a esercitare un’attività di esperto
 per le presenti categorie di licenza scadono in ogni caso quando il
-titolare ha compiuto i 65 anni di età.47
+titolare ha compiuto i 65 anni di età.51
 5 L’autorizzazione a esercitare un’attività di esperto per le altre catego-
 
 rie di licenza scade in ogni caso quando il titolare della licenza ha
 compiuto i 70 anni di età. La medesima scadenza si applica all’autorizzazione a esercitare un’attività di istruttore di piloti di aerostato o di
-introduzione al pilotaggio di un aerostato.48
+introduzione al pilotaggio di un aerostato.52
 6 La durata di validità del permesso speciale di volo strumentale (aero-
 
 plano e elicottero) è di:
-
-45
-46
-47
-48
-
 a.
 
 6 mesi per i permessi speciali che autorizzano l’esecuzione di
@@ -738,14 +730,28 @@ b.
 12 mesi per i permessi speciali che autorizzano l’esecuzione di
 avvicinamenti strumentali di categoria I.
 
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-Vedi anche il cpv. 1 delle disp. fin. della modificazione dell’11 nov. 1985 alla fine del
-presente testo.
+Art. 1853
+b. Riduzione
+della durata
+di validità
+
+50
+51
+52
+53
+
+Quando lo stato di salute della persona esaminata solleva seri dubbi,
+l’UFAC può, su proposta del medico di fiducia, fissare una durata di
+validità inferiore a quella prevista all’articolo 17.
+
+Vedi anche il cpv. 1 delle disp. fin. della mod. dell’11 nov. 1985 alla fine del presente
+testo.
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 Nuovo testo giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
 (RU 2009 741).
+Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+(RU 1985 1908).
 
 11
 
@@ -753,16 +759,7 @@ Nuovo testo giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1�
 
 Aviazione
 
-Art. 1849
-b. Riduzione
-della durata
-di validità
-
-Quando lo stato di salute della persona esaminata solleva seri dubbi,
-l’Ufficio può, su proposta del medico di fiducia, fissare una durata di
-validità inferiore a quella prevista all’articolo 17.
 Art. 19
-
 c. Permessi di
 breve durata
 
@@ -772,7 +769,7 @@ licenza, chi ha superato l’esame ottiene un permesso di breve durata
 che gli conferisce il diritto di svolgere l’attività sottoposta alla licenza.
 2 Il permesso è valido fino all’allestimento della licenza, ma al massi-
 
-mo 60 giorni e soltanto in Svizzera.50
+mo 60 giorni e soltanto in Svizzera.54
 Art. 20
 d. Limitazione
 dei diritti e
@@ -783,19 +780,19 @@ attitudini
 
 ad autorizzazione finché le sue capacità risultano menomate al punto
 che la sicurezza del volo o dell’ascensione in aerostato non è più
-garantita.51
+garantita.55
 1bis Il titolare di una licenza non può assumere alcun medicamento, con
 o senza obbligo di prescrizione, a meno che non si possa garantire che
-tali medicamenti non hanno alcun effetto collaterale che possa pregiudicare la sicura esecuzione dell’attività di volo.52
+tali medicamenti non hanno alcun effetto collaterale che possa pregiudicare la sicura esecuzione dell’attività di volo.56
 2 Il titolare di una licenza è tenuto a sottoporsi ad un nuovo esame
 
-medico o a consultare un medico di fiducia dell’Ufficio nei seguenti
+medico o a consultare un medico di fiducia dell’UFAC nei seguenti
 casi:
 
-49
-50
-51
-52
+54
+55
+56
+57
 
 12
 
@@ -823,19 +820,6 @@ e.
 
 in caso di ricovero ospedaliero superiore alle 12 ore;
 
-Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
-(RU 1985 1908).
-Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
-(RU 1985 1908).
-Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
-(RU 1985 1908).
-Introdotto dal n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
-(RU 2009 741).
-
-Licenze del personale aeronavigante
-
-748.222.1
-
 f.
 
 in seguito a un intervento chirurgico o a un altro intervento invasivo;
@@ -847,25 +831,38 @@ in caso di necessità di una correzione della vista;
 h.
 
 in presenza di un peggioramento dello stato di salute che si
-protrae nel tempo.53
+protrae nel tempo.57
 
-3 In caso di dubbio fondato, l’Ufficio può ordinare in ogni momento un
+Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+(RU 1985 1908).
+Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+(RU 1985 1908).
+Introdotto dal n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
+(RU 2009 741).
+Nuovo testo giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
+(RU 2009 741).
+
+Licenze del personale aeronavigante
+
+748.222.1
+
+3 In caso di dubbio fondato, l’UFAC può ordinare in ogni momento un
 
 controllo sia delle attitudini fisiche, mentali e morali sia delle conoscenze richieste.
 4 Se, all’atto di un controllo, il titolare di una licenza non soddisfa più
 
 alle esigenze richieste, egli deve astenersi dall’esercitare i diritti accordati mediante detta licenza.
-5 I titolari di licenze con certificati medici scaduti non possono esercitare i loro diritti senza disporre di un nuovo certificato.54
+5 I titolari di licenze con certificati medici scaduti non possono esercitare i loro diritti senza disporre di un nuovo certificato.58
 
 Art. 21
 e. Rinnovo
 aa. In generale
 
-1 L’Ufficio o gli organi di vigilanza debitamente autorizzati rinnovano
+1 L’UFAC o gli organi di vigilanza debitamente autorizzati rinnovano
 
 le licenze su domanda se il titolare prova di avere un allenamento
 sufficiente e, quando le prescrizioni lo esigono, se produce un nuovo
-certificato medico.55
+certificato medico.59
 2 L’allenamento richiesto per il rinnovo di una licenza o di un per-
 
 messo speciale dev’essere compiuto per la data della domanda del rinnovo.
@@ -876,31 +873,38 @@ nella stessa proporzione.
 4 Il rinnovo può essere negato se esiste motivo per la revoca della
 
 licenza.
-Art. 2256
+Art. 2260
 bb. Ricupero
 dell’allenamento
 o del volo di
 controllo
 strumentale
 
-53
-54
-55
-56
-
 1 Se mancano poche ore di volo e d’atterraggi per produrre la prova
 
-dell’allenamento richiesto, l’Ufficio può prolungare la durata di validità di una licenza di 3 mesi al massimo per consentire al titolare di
+dell’allenamento richiesto, l’UFAC può prolungare la durata di validità di una licenza di 3 mesi al massimo per consentire al titolare di
 ricuperare l’allenamento mancante; se il rinnovo della licenza dipende
+da un certificato medico, questa condizione è parimenti richiesta per
+l’ottenimento della proroga.61
+2 Se il volo di controllo prescritto per il rinnovo del permesso speciale
 
-Nuovo testo giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
-(RU 2009 741).
+di volo strumentale non può essere effettuato in seguito a circostanze
+particolari e se l’allenamento di volo strumentale del titolare lo giustificano, l’UFAC può prolungare eccezionalmente il permesso speciale
+di 2 mesi al massimo per consentire al titolare di recuperare il volo di
+
+58
+59
+60
+61
+
 Introdotto dal n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
 (RU 2009 741).
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1980, in vigore dal 1° gen. 1981
 (RU 1980 1963).
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1980, in vigore dal 1° gen. 1981
 (RU 1980 1963).
+Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+(RU 1985 1908).
 
 13
 
@@ -908,13 +912,6 @@ Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1980, in vigore dal
 
 Aviazione
 
-da un certificato medico, questa condizione è parimenti richiesta per
-l’ottenimento della proroga.57
-2 Se il volo di controllo prescritto per il rinnovo del permesso speciale
-
-di volo strumentale non può essere effettuato in seguito a circostanze
-particolari e se l’allenamento di volo strumentale del titolare lo giustificano, l’Ufficio può prolungare eccezionalmente il permesso speciale
-di 2 mesi al massimo per consentire al titolare di recuperare il volo di
 controllo mancante. In ogni caso, la durata di validità prorogata, contata a decorrere dall’ultimo volo di controllo, non potrà eccedere:
 a.
 
@@ -924,7 +921,7 @@ avvicinamenti strumentali di categoria II o III;
 b.
 
 14 mesi per i permessi speciali che autorizzano l’esecuzione di
-avvicinamenti strumentali di categoria I.58
+avvicinamenti strumentali di categoria I.62
 
 Art. 23
 cc. Allenamento
@@ -935,17 +932,15 @@ allenamento
 1 Chiunque non può dimostrare d’aver svolto l’attività pratica richie-
 
 sta, deve superare l’esame prescritto per il conseguimento della licenza
-o un esame pratico stabilito dall’Ufficio; l’istruttore deve certificare su
+o un esame pratico stabilito dall’UFAC; l’istruttore deve certificare su
 modulo ufficiale che l’esame è stato superato.
 2 Se il titolare di una licenza ha interrotto l’allenamento durante un
 
-periodo prolungato o se ragioni speciali lo giustificano, l’Ufficio può
+periodo prolungato o se ragioni speciali lo giustificano, l’UFAC può
 chiedere che l’esame teorico sia ripetuto, parzialmente o completamente.
-3 Scaduta che sia la licenza, è ammesso all’esame pratico previsto al
+3 Scaduta che sia la licenza, è ammesso all’esame pratico di cui al
 
-capoverso 1 soltanto il titolare di una tessera d’allievo, di un’altra
-licenza di personale aeronavigante o di un permesso d’allenamento
-allestito dall’Ufficio.
+capoverso 1 soltanto il titolare di un’altra licenza di personale aeronavigante o di un permesso d’allenamento rilasciato dall’UFAC.63
 4 Ai titolari di un permesso scaduto è rilasciato un permesso d’allena-
 
 mento di durata determinata, se presentano un nuovo certificato medico e se la loro esperienza lo giustifica. Un permesso d’allenamento
@@ -954,35 +949,37 @@ conferisce il diritto d’esercitare un’attività in Svizzera sotto la vigilan
 
 titolari di una licenza scaduta di volovelista che non hanno ancora
 compiuto i 60 anni di età. Ricevono il permesso d’allenamento senza
-certificato anche i piloti d’aerostato. Le licenze delle categorie sum-
-
-57
-58
-
-14
-
-Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
-(RU 1985 1908).
-Nuovo testo del per. 2 giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal
-1° gen. 1986 (RU 1985 1908).
-
-Licenze del personale aeronavigante
-
-748.222.1
-
-menzionate non sono riconosciute per l’ammissione all’esame pratico
-d’aeroplano o d’elicottero previsto al capoverso 1.59
+certificato anche i piloti d’aerostato. Le licenze delle categorie summenzionate non sono riconosciute per l’ammissione all’esame pratico
+d’aeroplano o d’elicottero previsto al capoverso 1.64
 Art. 24
 dd. Assenza
 del certificato
 medico
 
+62
+63
+64
+
+14
+
 Se, in seguito a circostanze straordinarie, il titolare di una licenza non
 è in grado di presentare tempestivamente un nuovo certificato medico,
-l’Ufficio può prorogare di 6 mesi al massimo la durata di validità della
+l’UFAC può prorogare di 6 mesi al massimo la durata di validità della
 licenza, a condizione che il titolare dimostri di possedere un allenamento sufficiente.
-Art. 25
 
+Nuovo testo del per. 2 giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal
+1° gen. 1986 (RU 1985 1908).
+Nuovo testo giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
+Introdotto dal n. I dell’O del DATEC dell’11 nov. 1980 (RU 1980 1963). Nuovo testo
+giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
+(RU 2009 741).
+
+Licenze del personale aeronavigante
+
+748.222.1
+
+Art. 25
 7. Licenze
 straniere
 
@@ -992,36 +989,55 @@ sciata da uno Stato membro dell’Organizzazione per l’aviazione civile
 internazionale (OACI), sono autorizzati a effettuare voli d’istruzione in
 doppio comando, all’interno della Svizzera e a bordo di aeromobili
 immatricolati in Svizzera, presso una scuola autorizzata e riconosciuta
-dall’Ufficio.60
+dall’UFAC.65
 1bis Gli stranieri e i cittadini svizzeri domiciliati all’estero sono inoltre
 autorizzati a effettuare occasionalmente voli a vista diurni non commerciali, all’interno della Svizzera e a bordo di aeromobili immatricolati in Svizzera, se sono titolari di una licenza valida rilasciata da uno
-Stato membro dell’OACI.61
+Stato membro dell’OACI.66
 2 Gli stranieri sono autorizzati a esercitare occasionalmente all’estero,
 
 a bordo d’aeromobili svizzeri, un’attività sottoposta ad autorizzazione,
 se sono titolari di una licenza straniera riconosciuta per scritto
-dall’Ufficio. Quest’ultimo decide, nei singoli casi, circa l’estensione
+dall’UFAC. Quest’ultimo decide, nei singoli casi, circa l’estensione
 del riconoscimento.
 3 Se
 
 un’attività, sottoposta a autorizzazione, dev’essere esercitata
 durevolmente a bordo d’aeromobili svizzeri, è necessaria una licenza
-svizzera. L’Ufficio stabilisce le condizioni.
+svizzera. L’UFAC stabilisce le condizioni.
 
-4 L’Ufficio decide in ogni singolo caso se può riconoscere licenze rila-
+4 L’UFAC decide in ogni singolo caso se può riconoscere licenze rila-
 
 sciate da Stati stranieri a cittadini svizzeri.
-5 …62
+5 …67
 
-59
+Art. 26
+8. Sostituzione
+di licenze
 
-60
-61
-62
+1 Chiunque abbia smarrito una licenza deve annunciarlo senza indugio
 
-Introdotto dal n. I dell’O del DATEC dell’11 nov. 1980 (RU 1980 1963). Nuovo testo
-giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
-(RU 2009 741).
+all’UFAC.
+2 Se una licenza è andata smarrita o è divenuta inutilizzabile, l’UFAC
+
+ne rilascia una nuova. Esso può, su domanda motivata, allestirne una
+copia.
+Art. 27
+9. Revoca e
+limitazione della
+durata di validità
+di una licenza
+
+65
+66
+67
+
+1 L’UFAC può revocare una licenza, per una durata determinata o
+
+indeterminata oppure definitivamente o limitarne la validità:
+a.
+
+se il titolare non ha più l’attitudine fisica o intellettuale richiesta;
+
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
@@ -1033,30 +1049,6 @@ Abrogato dal n. I dell’O del DATEC dell’11 nov. 1985 (RU 1985 1908).
 748.222.1
 
 Aviazione
-
-Art. 26
-8. Sostituzione
-di licenze
-
-1 Chiunque abbia smarrito una licenza deve annunciarlo senza indugio
-
-all’Ufficio.
-2 Se una licenza è andata smarrita o è divenuta inutilizzabile, l’Ufficio
-
-ne rilascia una nuova. Esso può, su domanda motivata, allestirne una
-copia.
-Art. 27
-9. Revoca e
-limitazione della
-durata di validità
-di una licenza
-
-1 L’Ufficio può revocare una licenza, per una durata determinata o
-
-indeterminata oppure definitivamente o limitarne la validità:
-a.
-
-se il titolare non ha più l’attitudine fisica o intellettuale richiesta;
 
 b.
 
@@ -1078,7 +1070,7 @@ e.
 se si viene a conoscenza di uno dei motivi di rifiuto menzionati
 all’articolo 5 capoverso 3;
 
-f.63 conformemente all’articolo 92 della legge federale del 21 dicembre 194864 sulla navigazione aerea.
+f.68 conformemente all’articolo 92 della legge federale del 21 dicembre 194869 sulla navigazione aerea.
 2 Le eventuali limitazioni del campo d’applicazione saranno menzio-
 
 nate nella licenza.
@@ -1090,15 +1082,29 @@ capacità
 1 L’esame di capacità comprende un esame teorico e uno pratico.
 2 Salvo disposizioni contrarie, le iscrizioni devono essere indirizzate,
 
-su modulo ufficiale, all’Ufficio; se la formazione deve essere sorvegliata, il candidato è raccomandato dalla scuola responsabile oppure,
-in caso di transizioni, dall’impresa aeronautica responsabile.65
+su modulo ufficiale, all’UFAC; se la formazione deve essere sorvegliata, il candidato è raccomandato dalla scuola responsabile oppure,
+in caso di transizioni, dall’impresa aeronautica responsabile.70
 3 Gli esami teorici devono essere superati dal candidato prima di pre-
 
-sentarsi agli esami pratici.66 Le domande poste durante gli esami teorici devono essere conformi alle direttive dell’Ufficio.
-63
-64
-65
-66
+sentarsi agli esami pratici.71 Le domande poste durante gli esami teorici devono essere conformi alle direttive dell’UFAC.
+3bis Il candidato è di regola dispensato dall’esame in una materia oggetto di un altro esame teorico già sostenuto sulla base di criteri altrettanto severi.72
+4I
+
+candidati devono aver effettuato l’allenamento richiesto per il
+conseguimento della licenza prima dell’esame, salvo deroga concessa
+dall’UFAC.73
+
+5 Qualora sia impossibile dimostrare che il candidato dispone dell’es-
+
+perienza necessaria o se quest’ultima risale a un’epoca troppo remota,
+l’UFAC può stabilire condizioni speciali d’ammissione.
+
+68
+69
+70
+71
+72
+73
 
 16
 
@@ -1109,23 +1115,16 @@ Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1�
 (RU 1997 1393).
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
+Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+Nuovo testo giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
 
 Licenze del personale aeronavigante
 
 748.222.1
 
-3bis Il candidato è di regola dispensato dall’esame in una materia oggetto di un altro esame teorico già sostenuto sulla base di criteri altrettanto severi.67
-4 I candidati sono ammessi agli esami pratici soltanto se sono titolari di
-
-una tessera d’allievo, di una licenza giusta l’articolo 1 capoverso 3 o di
-una licenza estera riconosciuta equivalente. L’allenamento richiesto
-per il conseguimento della licenza dev’essere effettuato prima
-dell’esame, riservate le deroghe autorizzate dall’Ufficio.
-5 Qualora sia impossibile dimostrare che il candidato dispone dell’es-
-
-perienza necessaria o se quest’ultima risale a un’epoca troppo remota,
-l’Ufficio può stabilire condizioni speciali d’ammissione.
-6 …68
+6 …74
 
 Art. 29
 2.
@@ -1134,14 +1133,14 @@ a. Periti e
 programma
 d’esame
 
-1 L’Ufficio designa il perito o i periti incaricati degli esami. Esso fissa
+1 L’UFAC designa il perito o i periti incaricati degli esami. Esso fissa
 
 parimente, se necessario, le condizioni particolari per gli esami.
 2 Se per un esame pratico il candidato utilizza un aeromobile le cui
 
 prestazioni o caratteristiche differiscono notevolmente dalle norme
-usuali, l’Ufficio può ordinare appropriate modificazioni al programma
-d’esame prescritto della presente ordinanza.69
+usuali, l’UFAC può ordinare appropriate modificazioni al programma
+d’esame prescritto della presente ordinanza.75
 3 I responsabili della formazione dei candidati preparano gli esami
 
 secondo le istruzioni dei periti.
@@ -1162,19 +1161,32 @@ cizi del candidato.
 Art. 31
 3. Esito
 
-67
-68
-69
-
 1 L’esito
 
 dell’esame deve risultare dal verbale steso dal perito su
-modulo ufficiale; tale modulo sarà inviato entro tre giorni all’Ufficio il
+modulo ufficiale; tale modulo sarà inviato entro tre giorni all’UFAC il
 quale può prolungare il termine per determinate categorie d’esami.
 
-Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
+2 Se un candidato non supera l’esame teorico in più della metà delle
+
+materie, l’esame è ripetuto integralmente. Se le condizioni degli esami
+pratici non sono adempiute, l’UFAC decide se il candidato deve ripetere tutto l’esame o soltanto parte di esso.
+3 Se un candidato non supera per la terza volta un esame teorico o pra-
+
+tico per il conseguimento o l’estensione di una licenza, deve ripetere
+tutto il rispettivo esame.76 L’UFAC può inoltre fare controllare la sua
+attitudine sottomettendolo a un esame psicologico o psichiatrico.77
+
+74
+75
+76
+77
+
 Abrogato dal n. I dell’O del DATEC del 14 apr. 1997 (RU 1997 1393).
+Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+(RU 1985 1908).
+Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
 
@@ -1184,26 +1196,17 @@ Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal
 
 Aviazione
 
-2 Se un candidato non supera l’esame teorico in più della metà delle
-
-materie, l’esame è ripetuto integralmente. Se le condizioni degli esami
-pratici non sono adempiute, l’Ufficio decide se il candidato deve ripetere tutto l’esame o soltanto parte di esso.
-3 Se un candidato non supera per la terza volta un esame teorico o pra-
-
-tico per il conseguimento o l’estensione di una licenza, deve ripetere
-tutto il rispettivo esame.70 L’Ufficio può inoltre fare controllare la sua
-attitudine sottomettendolo a un esame psicologico o psichiatrico.71
-Art. 3272
+Art. 3278
 4. Durata di
 validità
 
 1 L’esame d’attitudine deve essere terminato entro 36 mesi a contare
 
 dalla data del primo esame parziale riuscito. Trascorso questo termine,
-l’Ufficio determina gli esami parziali che il candidato deve ripetere.
-2 L’Ufficio si pronuncia nel singolo caso sulla validità degli esami teo-
+l’UFAC determina gli esami parziali che il candidato deve ripetere.
+2 L’UFAC si pronuncia nel singolo caso sulla validità degli esami teo-
 
-rici per il conseguimento delle licenze di pilota di linea.73
+rici per il conseguimento delle licenze di pilota di linea.79
 Art. 33
 5. Disposizioni
 generali per gli
@@ -1211,22 +1214,21 @@ esami di volo
 
 Per lo svolgimento e la valutazione degli esami sono applicabili le
 disposizioni generali seguenti:
-a.74 gli esami nel corso dei quali l’aeromobile utilizzato subisce
+a.80 gli esami nel corso dei quali l’aeromobile utilizzato subisce
 danni o la sicurezza aerea risulta pregiudicata per colpa del
 candidato sono considerati nulli;
 
-70
-71
-72
-73
-74
+78
+79
+80
+81
 
 18
 
 b.
 
 il carico da prendere a bordo, se non è fissato nella presente
-ordinanza o da direttive dell’Ufficio, dev’essere stabilito dal
+ordinanza o da direttive dell’UFAC, dev’essere stabilito dal
 perito;
 
 c.
@@ -1237,26 +1239,7 @@ con il perito. Questa norma non è valida:
 di un secondo pilota,
 – se si tratta di un esame di volo strumentale,
 – se il perito prescrive che un istruttore accompagni il candidato in doppio comando a titolo di controllo,
-
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
-(RU 1985 1908).
-Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
-(RU 1985 1908).
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-
-Licenze del personale aeronavigante
-
-–
-
-748.222.1
-
-se durante i voli in doppio comando con l’istruttore, il
-perito acconsente che siano presi a bordo altri allievi piloti;
+– se durante i voli in doppio comando con l’istruttore, il perito acconsente che siano presi a bordo altri allievi piloti;
 
 d.
 
@@ -1267,9 +1250,21 @@ e.
 
 gli atterraggi di precisione con aeroplani, motoveleggiatori o
 alianti devono essere eseguiti correttamente entro l’area
-d’atterraggio prescritta e l’aeromobile non deve toccare il suolo fuori di quest’area.75 Mentre l’aeromobile rulla o scivola sul
-suolo, la direzione di volo dev’essere conservata senza notevoli variazioni. Nessuna parte dell’aeromobile deve sporgere
-lateralmente dall’area dell’atterraggio di precisione.
+d’atterraggio prescritta e l’aeromobile non deve toccare il suolo fuori di quest’area.81 Mentre l’aeromobile rulla o scivola sul
+suolo, la direzione di volo dev’essere conservata senza notevoli variazioni. Nessuna parte dell’aeromobile deve sporgere lateralmente dall’area dell’atterraggio di precisione.
+
+Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+(RU 1985 1908).
+Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+
+Licenze del personale aeronavigante
+
+748.222.1
 
 Art. 34
 III. Prova
@@ -1280,19 +1275,19 @@ dell’attività
 1 Ogni titolare di una licenza, eccettuato il titolare della licenza di
 
 radiotelefonista di volo, deve registrare la propria attività di volo in un
-documento pubblicato o approvato dall’Ufficio.
+documento pubblicato o approvato dall’UFAC.
 1bis Le iscrizioni a bordo di aeroplani in generale, di aeroplani della
 categoria Ecolight, di alianti, di elicotteri e di palloni devono essere
-registrate in documenti separati.76
+registrate in documenti separati.82
 2 Le iscrizioni certificano l’allenamento prescritto; il titolare della
 licenza è responsabile che esse siano fatte conformemente alla verità e
-senza omissioni, secondo le istruzioni dell’Ufficio.
+senza omissioni, secondo le istruzioni dell’UFAC.
 3 Le
 
 iscrizioni devono essere conservate e, su richiesta, presentate
-all’organo di sorveglianza.77
+all’organo di sorveglianza.83
 
-Art. 3578
+Art. 3584
 2. Tempo di volo
 
 Ogni volo deve essere annotato secondo il tempo di volo globale
@@ -1305,33 +1300,14 @@ calcolo
 a. Computo
 reciproco delle
 varie prestazioni
-75
-76
-77
-78
 
 Per il conseguimento e il rinnovo di una licenza, di un’estensione o di
 un permesso speciale, il computo reciproco delle prestazioni a bordo di
-aeroplani, elicotteri, alianti e motoveleggiatori come anche le ascen-
-
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-Introdotto dal n. I dell’O del DATEC del 22 set. 2006 (RU 2006 3935).
-Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
-(RU 1985 1908).
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-
-19
-
-748.222.1
-
-Aviazione
-
-sioni in palloni gonfiati con gas e ad aria calda è ammesso, purché esso
+aeroplani, elicotteri, alianti e motoveleggiatori come anche le ascensioni in palloni gonfiati con gas e ad aria calda è ammesso, purché esso
 sia esplicitamente previsto dalle disposizioni speciali della presente
 ordinanza.
-Art. 3779
+Art. 3785
+
 b. Computo del
 tempo di volo
 
@@ -1343,6 +1319,25 @@ superiore.
 2 Il titolare di una licenza di pilota, che a bordo di un aeromobile per il
 
 quale è prescritta la presenza di un copilota esercita la funzione di
+82
+83
+84
+85
+
+Introdotto dal n. I dell’O del DATEC del 22 set. 2006 (RU 2006 3935).
+Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+(RU 1985 1908).
+Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+
+19
+
+748.222.1
+
+Aviazione
+
 secondo pilota, può computare al massimo il 50 per cento del tempo di
 volo effettuato in tal modo per raggiungere il tempo di volo globale
 richiesto per il conseguimento di una licenza di pilota di categoria
@@ -1352,153 +1347,52 @@ superiore.
 riprende le funzioni di comandante di bordo sotto sorveglianza di un
 pilota responsabile, può computare interamente il tempo di volo effettuato in tal modo per raggiungere il tempo di volo globale richiesto per
 il conseguimento di una licenza di pilota di categoria superiore.
-Art. 3880
+Art. 3886
 c. Ascensioni
 a scopi
 d’istruzione
 
 Per le ascensioni d’istruzione a bordo di aerostati, tanto l’istruttore
 quanto l’allievo pilota possono computare il tempo di volo complessivo e gli atterraggi.
-Art. 3981
+Art. 3987
 
 IV. Tasse
 
-79
-80
-81
-82
+Per l’allestimento e il rinnovo delle licenze del personale aeronavigante, compresi i permessi speciali e le estensioni, come anche per gli
+esami di capacità, sono riscosse le tasse previste nell’ordinanza del
+28 settembre 200788 sugli emolumenti dell’Ufficio federale dell’aviazione civile.
+Art. 4089
+
+V. Ricorsi
+
+Contro le decisioni dell’UFAC in materia di rifiuto o di revoca delle
+licenze può essere presentato ricorso secondo le disposizioni della
+procedura amministrativa federale.
+
+B. 90 ...
+Art. 41 a 49
+
+86
+87
+88
+89
+90
 
 20
 
-Per l’allestimento e il rinnovo delle licenze del personale aeronavigante, compresi i permessi speciali e le estensioni, come anche per gli
-esami di capacità, sono riscosse le tasse previste nell’ordinanza del
-28 settembre 200782 sugli emolumenti dell’Ufficio federale dell’aviazione civile.
-
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
 Nuovo testo giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
 (RU 2009 741).
 RS 748.112.11
+Nuovo testo giusta il n. I dell’O del DATEC del 22 set. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3935).
+Abrogata dal n. I 5 dell'O del DATEC del 4 mar. 2011, con effetto dal 1° apr. 2011
+(RU 2011 1155).
 
 Licenze del personale aeronavigante
 
 748.222.1
-
-Art. 4083
-V. Ricorsi
-
-Contro le decisioni dell’Ufficio in materia di rifiuto o di revoca delle
-licenze può essere presentato ricorso secondo le disposizioni della
-procedura amministrativa federale.
-
-B. Tessera d’allievo
-Art. 41
-I. In generale
-
-1 Per conseguire una tessera d’allievo, il richiedente deve adempiere
-
-alle condizioni degli articoli 2 a 5.
-2 …84
-
-Art. 42
-II. Esame
-preliminare
-
-Per stabilire l’attitudine di un candidato che adempie le disposizioni
-dell’articolo 3, l’istruttore gli può fare effettuare, nell’ambito di una
-scuola, gli esercizi seguenti:85
-a.
-
-fino a 20 voli in doppio comando a bordo d’aeroplani, alianti o
-motoveleggiatori;
-
-b.
-
-fino a 2 ore di volo in doppio comando a bordo d’elicotteri;
-
-c.
-
-…86
-
-d.
-
-fino a 2 ascensioni in aerostato.
-
-Art. 4387
-III. Diritti
-del titolare
-
-83
-84
-85
-86
-87
-
-1 Il titolare di una tessera d’allievo rilasciata in virtù di un certificato
-
-medico ha i diritti seguenti in Svizzera e al di sopra dei territori esteri
-compresi nelle regioni svizzere d’informazione di volo, nonché nella
-regione dell’aeroporto di Basilea-Mulhouse:
-a.
-
-eseguire voli d’istruzione a bordo d’aeroplani, d’elicotteri,
-d’alianti o motoveleggiatori, sia in doppio comando con
-l’istruttore, sia solo a bordo sotto la sua diretta vigilanza; è
-autorizzato a trasportare passeggeri soltanto se l’istruttore lo
-accompagna in doppio comando;
-
-b.
-
-eseguire voli d’istruzione a bordo d’aerostati;
-
-Nuovo testo giusta il n. I dell’O del DATEC del 22 set. 2006, in vigore dal 1° gen. 2007
-(RU 2006 3935).
-Abrogato dal n. I dell’O del DATEC dell’11 nov. 1985 (RU 1985 1908).
-Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1980, in vigore dal 1° gen. 1981
-(RU 1980 1963).
-Abrogata dal n. I dell’O del DATEC dell’11 nov. 1985 (RU 1985 1908).
-Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1980, in vigore dal 1° gen. 1981
-(RU 1980 1963).
-
-21
-
-748.222.1
-
-Aviazione
-
-c.
-
-…88
-
-d.
-
-usare la radiotelefonia a bordo di aeromobili per i contatti con
-gli organi dei servizi della circolazione aerea qualora sia stato
-introdotto alla procedura utilizzata nelle comunicazioni radiotelefoniche e conosca le espressioni convenzionali.
-
-2 …89
-3 La tessera d’allievo non autorizza ad effettuare voli nell’ambito di
-
-manifestazioni aeronautiche pubbliche.90
-Art. 4491
-IV. Rinnovo
-
-La tessera d’allievo può essere rinnovata senza prova d’allenamento;
-per il rinnovo è richiesto un ulteriore certificato medico, qualora il
-titolare intenda effettuare voli d’istruzione in aeroplano o in elicottero.
-
-V...
-
-Art. 45 a 4892
-Art. 4993
-
-VI. Istruzione
-senza tessera
-d’allievo
-
-Le disposizioni dell’articolo 43 capoverso 1 lettere a e b sono applicabili per analogia anche ai candidati che sono istruiti in base a un’altra licenza per personale aeronavigante.
 
 C. Licenze di piloti d’aeroplano
 Art. 50
@@ -1509,44 +1403,18 @@ il conseguimento
 
 Per conseguire la licenza di pilota privato, il richiedente deve soddisfare le esigenze generali degli articoli 2 a 5 e, inoltre, aver ricevuto
 l’istruzione prescritta e superato l’esame di capacità.
-Art. 5194
+Art. 5191
 
 2. Prova
 dell’istruzione
 
-88
-89
-90
-91
-92
-93
-94
-
-22
-
 1 Prima del rilascio di una licenza di pilota privato, il candidato deve
 dimostrare di aver ricevuto l’istruzione pratica seguente:
-
-Abrogata dal n. I dell’O del DATEC dell’11 nov. 1985 (RU 1985 1908).
-Abrogato dal n. I dell’O del DATEC dell’11 nov. 1985 (RU 1985 1908).
-Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
-(RU 1985 1908).
-Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1980, in vigore dal 1° gen. 1981
-(RU 1980 1963).
-Abrogati dal n. I dell’O del DATEC del 14 apr. 1997 (RU 1997 1393).
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-
-Licenze del personale aeronavigante
-
-748.222.1
 
 a.
 
 40 ore di volo su aeroplano, di cui al massimo 5 possono essere sostituite da esercizi effettuati su un simulatore riconosciuto
-dall’Ufficio e secondo un programma da esso approvato;
+dall’UFAC e secondo un programma da esso approvato;
 
 b.
 
@@ -1565,6 +1433,9 @@ essere state compiute su aeroplano, di cui almeno 4 solo a bordo.
 
 comando su aeroplano da parte di un istruttore di volo a motore autorizzato. Quest’ultimo deve assicurarsi che il candidato possieda la
 competenza operativa necessaria a un pilota privato nei campi seguenti:
+
+91
+
 a.
 
 preparazione del volo, in particolare calcolo della massa e del
@@ -1580,14 +1451,22 @@ pilotaggio dell’aeroplano sulla base di riferimenti visivi;
 
 d.
 
-pilotaggio a velocità critica ridotta; riconoscimento delle
-avvertenze che portano a un distacco dei filetti d’aria con conseguente stallo, ripristino dell’assetto normale di volo;
+pilotaggio a velocità critica ridotta; riconoscimento delle avvertenze che portano a un distacco dei filetti d’aria con conseguente stallo, ripristino dell’assetto normale di volo;
 
 e.
 
 pilotaggio a velocità critica elevata; riconoscimento dell’inizio
 di una virata non controllata e ripristino dell’assetto normale di
 volo;
+
+Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+
+21
+
+748.222.1
+
+Aviazione
 
 f.
 
@@ -1611,20 +1490,12 @@ k.
 
 procedure d’emergenza, in particolare con disturbi di funzionamento simulati dei sistemi di bordo;
 
-23
-
-748.222.1
-
-Aviazione
-
 l.
 
-avvicinamenti, decolli e sorvoli di aerodromi controllati,
-rispetto delle procedure dei servizi della navigazione aerea,
-nonché delle procedure e delle espressioni correnti di radiotelefonia;
+avvicinamenti, decolli e sorvoli di aerodromi controllati, rispetto delle procedure dei servizi della navigazione aerea, nonché delle procedure e delle espressioni correnti di radiotelefonia;
 
 m. voli d’introduzione al volo sulle Alpi.
-Art. 5295
+Art. 5292
 3. Esame
 di capacità
 a. Esame teorico
@@ -1671,19 +1542,28 @@ radiotelefonia internazionale (UIT) conformemente all’articolo
 
 2 Sono fatte salve le disposizioni dell’articolo 28 capoverso 3bis.
 
-Art. 5396
+Art. 5393
 b. Esame di volo
-
-95
-96
-
-24
 
 L’esame di volo rileva un grado di difficoltà corrispondente all’attività
 di un pilota privato. Il candidato, a bordo di un aeroplano, deve dimostrare di essere in grado di:
 a.
 
+92
+93
+
+22
+
 rispettare i limiti d’esercizio dell’aeroplano;
+
+Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+
+Licenze del personale aeronavigante
+
+748.222.1
 
 b.
 
@@ -1699,17 +1579,8 @@ applicare le proprie nozioni di aeronautica;
 
 e.
 
-mantenere in ogni momento il controllo dell’aeroplano, in
-modo da non suscitare mai seri dubbi sulla riuscita di procedure o manovre.
-
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-
-Licenze del personale aeronavigante
-
-748.222.1
+mantenere in ogni momento il controllo dell’aeroplano, in modo da non suscitare mai seri dubbi sulla riuscita di procedure o
+manovre.
 
 Art. 54
 4. Diritti
@@ -1719,8 +1590,8 @@ a. In generale
 1 Ove il titolare di una licenza di pilota privato soddisfi alle condizioni
 
 dell’articolo 15 capoversi 1 e 2, è autorizzato a:
-a.97 effettuare voli non commerciali;
-b.98 prendere a bordo 3 passeggeri al massimo a meno che non possa provare di aver effettuato 100 ore di volo su aeroplano, di
+a.94 effettuare voli non commerciali;
+b.95 prendere a bordo 3 passeggeri al massimo a meno che non possa provare di aver effettuato 100 ore di volo su aeroplano, di
 cui almeno 50 come pilota responsabile; nel computo possono
 essere incluse al massimo 50 ore di volo su elicottero, aliante o
 motoveleggiatore;
@@ -1729,34 +1600,28 @@ c.
 effettuare voli d’istruzione per conseguire un’estensione della
 licenza, un permesso speciale o una licenza di categoria superiore;
 
-d.99 effettuare voli non commerciali come secondo pilota; se nel
+d.96 effettuare voli non commerciali come secondo pilota; se nel
 manuale di volo dell’aeromobile (AFM) è prescritta la presenza di un secondo pilota, egli dev’essere inoltre titolare dell’autorizzazione per la radiotelefonia internazionale (UIT) conformemente all’articolo 174.
 2 Il titolare di una licenza di pilota privato è inoltre autorizzato a colla-
 
 borare alla condotta di un aeroplano come membro dell’equipaggio di
 volo, se questa collaborazione è prescritta nel Manuale di volo
 dell’aeromobile (AFM), purché adempia le condizioni stabilite
-dall’Ufficio e si tratti di voli non commerciali.
+dall’UFAC e si tratti di voli non commerciali.
 3 Il diritto di iniziare piloti è disciplinato dall’articolo 93.
 
 Art. 55
 b. Voli di
 rimorchio
 
+94
+95
+96
+
 1 Un pilota privato è autorizzato, con riserva dell’articolo 15 capoverso
 
 1, a effettuare voli di rimorchio non commerciali, se ha rimorchiato
 con successo almeno 5 alianti sotto la vigilanza di un istruttore di volo
-a motore o di un istruttore di volo a vela titolare di una licenza di
-pilota d’aeroplano debitamente autorizzato. L’istruttore certifica tale
-formazione nel libretto di volo.
-2 Durante questi voli d’istruzione, gli alianti rimorchiati devono essere
-
-pilotati da titolari della licenza di volovelista.
-
-97
-98
-99
 
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
@@ -1765,18 +1630,24 @@ Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-25
+23
 
 748.222.1
 
 Aviazione
 
+a motore o di un istruttore di volo a vela titolare di una licenza di
+pilota d’aeroplano debitamente autorizzato. L’istruttore certifica tale
+formazione nel libretto di volo.
+2 Durante questi voli d’istruzione, gli alianti rimorchiati devono essere
+
+pilotati da titolari della licenza di volovelista.
 Art. 56
 c. Lancio di
 paracadutisti
 
 Un pilota privato che soddisfa alle condizioni dell’articolo 15 capoversi 1 e 2, può effettuare voli non commerciali per il lancio di paracadutisti, se adempie le condizioni complementari seguenti:
-a.100 aver effettuato almeno 100 ore di volo su aeroplano, di cui 50
+a.97 aver effettuato almeno 100 ore di volo su aeroplano, di cui 50
 come pilota responsabile; nel computo di quelle possono essere incluse fino a 50 ore di volo su elicottero, aliante o motoveleggiatore;
 b.
 
@@ -1785,8 +1656,7 @@ a bordo di aeroplani con al minimo 3 posti;
 
 c.
 
-essere stato introdotto con successo da un pilota che abbia
-effettuato almeno 50 voli per il lancio di paracadutisti; l’introduzione dev’essere certificata nel libretto di volo.
+essere stato introdotto con successo da un pilota che abbia effettuato almeno 50 voli per il lancio di paracadutisti; l’introduzione dev’essere certificata nel libretto di volo.
 
 Art. 57
 5. Rinnovo
@@ -1797,33 +1667,35 @@ tare un nuovo certificato medico; inoltre, egli deve dimostrare di aver
 compiuto almeno 24 ore di volo su aeroplano o motoveleggiatore
 durante gli ultimi 24 mesi, di cui almeno 12 ore durante gli ultimi
 12 mesi.
-2 ...101
+2 ...98
 3 Le ore di volo su elicottero o aliante possono essere conteggiate fino
 
-a concorrenza della metà del numero di ore di volo prescritte.102
+a concorrenza della metà del numero di ore di volo prescritte.99
 4 Per i piloti privati con un’esperienza di volo su aeroplano o motove-
 
 leggiatore di oltre 700 ore, nelle quali possono essere computate
 350 ore al massimo su elicottero o aliante, il numero di ore di volo
-prescritte è ridotto della metà.103
+prescritte è ridotto della metà.100
 
-100
+97
 
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-101 Abrogato dal n. I dell’O del DATEC dell’11 nov. 1980 (RU 1980 1963).
-102 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+98
+Abrogato dal n. I dell’O del DATEC dell’11 nov. 1980 (RU 1980 1963).
+99
+Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-103 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+100 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
 
-26
+24
 
 Licenze del personale aeronavigante
 
 748.222.1
 
-Art. 57a104
+Art. 57a101
 6. Licenza
 ristretta di
 pilota privato
@@ -1838,14 +1710,13 @@ adempiere le condizioni di cui all’articolo 5;
 b.
 
 soddisfare i requisiti di età e di attitudine fisica e intellettuale
-necessari al conseguimento di una licenza di pilota privato
-secondo le prescrizioni dei regolamenti JAR-FCL 1105 e JARFCL 3106; e
+necessari al conseguimento di una licenza di pilota privato secondo le prescrizioni dei regolamenti JAR-FCL 1102 e JARFCL 3103; e
 
 c.
 
 avere svolto l’istruzione prescritta e superato l’esame di capacità.
 
-Art. 57b107
+Art. 57b104
 b. Prova
 dell’istruzione
 
@@ -1868,10 +1739,10 @@ comando su aeroplano da parte di un istruttore di volo a motore autorizzato. Que
 competenza operativa necessaria a un pilota privato con diritti limitati
 nei campi seguenti:
 
+101
+102
+103
 104
-105
-106
-107
 
 a.
 
@@ -1888,15 +1759,14 @@ pilotaggio dell’aeroplano sulla base di riferimenti visivi;
 
 d.
 
-pilotaggio a velocità critica ridotta; riconoscimento delle
-avvertenze che portano a un distacco dei filetti d’aria con conseguente stallo, ripristino dell’assetto normale di volo;
+pilotaggio a velocità critica ridotta; riconoscimento delle avvertenze che portano a un distacco dei filetti d’aria con conseguente stallo, ripristino dell’assetto normale di volo;
 
 Introdotto dal n. I dell’O del DATEC del 18 apr. 2000 (RU 2000 1435).
 Joint Aviation Requirements, Flight Crew Licensing (1: aeroplane).
 Joint Aviation Requirements, Flight Crew Licensing (3: medical).
 Introdotto dal n. I dell’O del DATEC del 18 apr. 2000 (RU 2000 1435).
 
-27
+25
 
 748.222.1
 
@@ -1933,7 +1803,7 @@ k.
 
 voli d’introduzione al volo sulle Alpi.
 
-Art. 57c108
+Art. 57c105
 c. Esame
 di capacità
 aa. Esame
@@ -1976,14 +1846,14 @@ fondamenti di volo.
 
 2 Sono fatte salve le disposizioni dell’articolo 28 capoverso 3bis.
 
-Art. 57d109
+Art. 57d106
 bb. Esame
 di volo
 
-108
-109
+105
+106
 
-28
+26
 
 L’esame di volo rileva un grado di difficoltà corrispondente all’attività
 di un pilota privato con diritti limitati. Il candidato, a bordo di un
@@ -2013,17 +1883,17 @@ e.
 
 748.222.1
 
-mantenere in ogni momento il controllo dell’aeroplano, in
-modo da non suscitare mai seri dubbi sulla riuscita di procedure o manovre.
+mantenere in ogni momento il controllo dell’aeroplano, in modo da non suscitare mai seri dubbi sulla riuscita di procedure o
+manovre.
 
-Art. 57e110
+Art. 57e107
 d. Diritti
 del titolare
 
 Il titolare di una licenza ristretta di pilota privato, nella misura in cui
 soddisfi le condizioni di cui all’articolo 15 capoversi 1 e 2, è autorizzato, a bordo di aeroplani monomotori alternativi immatricolati in
 Svizzera, omologati per un solo membro d’equipaggio, a:
-a.111 effettuare voli non commerciali negli spazi aerei delle classi E,
+a.108 effettuare voli non commerciali negli spazi aerei delle classi E,
 F e G nonché avvicinamenti e decolli su e da aerodromi situati
 all’interno di una zona di controllo dello spazio aereo della
 classe D, purché disponga di un’autorizzazione del competente
@@ -2044,7 +1914,7 @@ d.
 
 effettuare voli di rimorchio non commerciali e voli per il lancio di paracaduti, secondo gli articoli 55 e 56.
 
-Art. 57f112
+Art. 57f109
 e. Validità
 e rinnovo
 
@@ -2052,36 +1922,36 @@ e rinnovo
 
 di pilota privato per aeroplani monomotori alternativi (SEP) e per
 motoveleggiatori a decollo autonomo (TMG) sono disciplinati dalle
-prescrizioni del regolamento JAR-FCL 1113.
+prescrizioni del regolamento JAR-FCL 1110.
 2 La validità e il rinnovo dell’iscrizione generica per aeroplani della
 
 categoria Ecolight sono disciplinati dalle prescrizioni del regolamento
-JAR-FCL 1 relative agli aeroplani monomotori alternativi (SEP).114
+JAR-FCL 1 relative agli aeroplani monomotori alternativi (SEP).111
 3 Le ore di volo, i voli di allenamento, i decolli e gli atterraggi svolti su
 
 aeroplani della categoria Ecolight possono essere computati per la
 proroga dell’iscrizione generica per aeroplani monomotori alternativi
 (SEP) e motoveleggiatori a decollo autonomo (TMG), a condizione
 
-110
-111
-112
+107
+108
+109
 
 Introdotto dal n. I dell’O del DATEC del 18 apr. 2000 (RU 2000 1435).
 Nuovo testo giusta il n. I dell’O del DATEC del 22 set. 2006 (RU 2006 3935).
 Introdotto dal n. I dell’O del DATEC del 18 apr. 2000 (RU 2000 1435). Nuovo testo
 giusta il n. I dell’O del DATEC del 7 giu. 2005 (RU 2005 2523).
-113 Joint Aviation Requirements, Flight Crew Licensing (1: Aeroplane).
-114 Nuovo testo giusta il n. I dell’O del DATEC del 22 set. 2006 (RU 2006 3935).
+110 Joint Aviation Requirements, Flight Crew Licensing (1: Aeroplane).
+111 Nuovo testo giusta il n. I dell’O del DATEC del 22 set. 2006 (RU 2006 3935).
 
-29
+27
 
 748.222.1
 
 Aviazione
 
-che non si tratti di un’iscrizione su una licenza conforme alle prescrizioni del regolamento JAR-FCL 1.115
-Art. 57g116
+che non si tratti di un’iscrizione su una licenza conforme alle prescrizioni del regolamento JAR-FCL 1.112
+Art. 57g113
 f. Conseguimento di una
 licenza di pilota
 privato da parte
@@ -2097,9 +1967,7 @@ a.
 
 dimostrare di avere almeno un’esperienza di volo di 45 ore su
 aeroplano, di cui almeno 10 da solo a bordo, sotto la sorveglianza di un istruttore di volo; di questo totale minimo, almeno 5 ore devono essere in un volo di navigazione, compreso un
-volo di almeno 270 km (150 NM), durante il quale devono
-essere effettuati due atterraggi intermedi completi (full-stop
-landing) su due aerodromi diversi;
+volo di almeno 270 km (150 NM), durante il quale devono essere effettuati due atterraggi intermedi completi (full-stop landing) su due aerodromi diversi;
 
 b.
 
@@ -2111,10 +1979,10 @@ superare l’esame per l’ottenimento dell’autorizzazione «radiotelefonia» 
 
 2 L’istruzione supplementare comprende:
 
-115
-116
+112
+113
 
-30
+28
 
 a.
 
@@ -2122,17 +1990,15 @@ una formazione nella materia teorica «radiotelefonia internazionale» (UIT) in 
 
 b.
 
-un’istruzione pratica in doppio comando, da parte di un istruttore di volo autorizzato, durante la quale il candidato deve
-dimostrare di possedere la competenza operativa necessaria a
-un pilota privato nei campi seguenti:
+un’istruzione pratica in doppio comando, da parte di un istruttore di volo autorizzato, durante la quale il candidato deve dimostrare di possedere la competenza operativa necessaria a un
+pilota privato nei campi seguenti:
 1. pilotaggio solo con strumenti, compresa l’esecuzione di
 una virata orizzontale di 180°;
 2. volo di navigazione con l’impiego di riferimenti visivi,
 della navigazione stimata e degli ausili per la radionavigazione;
 3. avvicinamenti, decolli e sorvoli di aerodromi controllati,
-rispetto delle procedure dei servizi della navigazione
-aerea nonché delle procedure e delle espressioni correnti
-di radiotelefonia.
+rispetto delle procedure dei servizi della navigazione aerea nonché delle procedure e delle espressioni correnti di
+radiotelefonia.
 
 Nuovo testo giusta il n. I dell’O del DATEC del 22 set. 2006 (RU 2006 3935).
 Introdotto dal n. I dell’O del DATEC del 18 apr. 2000 (RU 2000 1435).
@@ -2141,7 +2007,7 @@ Licenze del personale aeronavigante
 
 748.222.1
 
-Art. 57h117
+Art. 57h114
 g. Licenza
 ristretta di pilota
 privato per
@@ -2156,7 +2022,7 @@ Gli articoli 57a–57g si applicano per analogia al conseguimento e al
 rinnovo di una licenza ristretta di pilota privato per motoveleggiatori a
 decollo autonomo (TMG) e per aeroplani della categoria Ecolight.
 
-Art. 57i118
+Art. 57i115
 7. Iscrizione
 nazionale
 particolare per
@@ -2221,8 +2087,8 @@ del titolare
 Ove il titolare della licenza estesa al volo acrobatico soddisfi alle condizioni dell’articolo 15 capoversi 1 e 2, è autorizzato a:
 a.
 
-117
-118
+114
+115
 
 effettuare voli acrobatici non commerciali con aeroplani senza
 passeggeri a bordo;
@@ -2230,7 +2096,7 @@ passeggeri a bordo;
 Nuovo testo giusta il n. I dell’O del DATEC del 7 giu. 2005 (RU 2005 2523).
 Introdotto dal n. I dell’O del DATEC del 22 set. 2006 (RU 2006 3935).
 
-31
+29
 
 748.222.1
 
@@ -2238,7 +2104,7 @@ Aviazione
 
 b.
 
-effettuare voli acrobatici non commerciali con passeggeri conformemente alle istruzioni dell’Ufficio e sotto la vigilanza del
+effettuare voli acrobatici non commerciali con passeggeri conformemente alle istruzioni dell’UFAC e sotto la vigilanza del
 capo d’aerodromo o di un istruttore.
 
 Art. 60
@@ -2247,7 +2113,7 @@ a. Condizioni
 
 Per conseguire l’estensione della licenza al volo notturno, il candidato
 deve adempiere le condizioni seguenti:
-a.119 aver effettuato almeno 50 ore di volo su aeroplano come pilota
+a.116 aver effettuato almeno 50 ore di volo su aeroplano come pilota
 responsabile;
 b.
 
@@ -2265,13 +2131,13 @@ impiegando gli impianti di radiocomunicazione e di radionavigazione;
 
 d
 
-…120
+…117
 
-Art. 61121
+Art. 61118
 b. Diritti
 del titolare
 
-Il titolare di una licenza estesa al volo notturno, ove soddisfi alle condizioni dell’articolo 15 capoversi 1 e 2, è autorizzato a:122
+Il titolare di una licenza estesa al volo notturno, ove soddisfi alle condizioni dell’articolo 15 capoversi 1 e 2, è autorizzato a:119
 a.
 
 effettuare voli notturni a vista non commerciali;
@@ -2286,7 +2152,7 @@ Art. 62
 3. Piloti di
 motoveleggiatori
 
-119
+116
 
 Le condizioni richieste per il conseguimento dell’estensione della
 licenza al volo su motoveleggiatori e i diritti del titolare sono definiti
@@ -2294,13 +2160,13 @@ negli articoli 158 a 163.
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-120 Abrogata dal n. I dell’O del DATEC del 14 apr. 1997 (RU 1997 1393).
-121 Nuovo testo giusta il n. I dell’O del DATEC del 27 dic. 1976, in vigore dal 1° mag. 1977
+117 Abrogata dal n. I dell’O del DATEC del 14 apr. 1997 (RU 1997 1393).
+118 Nuovo testo giusta il n. I dell’O del DATEC del 27 dic. 1976, in vigore dal 1° mag. 1977
 (RU 1977 733).
-122 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+119 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
 
-32
+30
 
 Licenze del personale aeronavigante
 
@@ -2312,17 +2178,15 @@ montagna
 a. Condizioni
 
 Per conseguire l’estensione della sua licenza agli atterraggi in montagna, il candidato deve adempiere le condizioni seguenti:
-a.123 dimostrare di aver effettuato almeno 200 ore di volo su aeroplano, di cui 100 come pilota responsabile; nel computo di
+a.120 dimostrare di aver effettuato almeno 200 ore di volo su aeroplano, di cui 100 come pilota responsabile; nel computo di
 quelle possono essere incluse fino a 50 ore di volo su elicottero, aliante o motoveleggiatore;
 b.
 
-aver effettuato, sotto la vigilanza di un istruttore di volo a
-motore autorizzato a istruire piloti nella tecnica degli atterraggi
-in montagna oppure di un pilota autorizzato a istruire piloti in
+aver effettuato, sotto la vigilanza di un istruttore di volo a motore autorizzato a istruire piloti nella tecnica degli atterraggi in
+montagna oppure di un pilota autorizzato a istruire piloti in
 questa tecnica, almeno 250 atterraggi, di cui 50 durante i mesi
 da novembre a marzo, su almeno 10 aree diverse d’atterraggio
-in montagna; inoltre, egli dev’essere raccomandato dal suo
-istruttore;
+in montagna; inoltre, egli dev’essere raccomandato dal suo istruttore;
 
 c.
 
@@ -2353,7 +2217,7 @@ montagna durante gli ultimi 12 mesi.
 
 4, è autorizzato a istruire piloti nella tecnica degli atterraggi in montagna:
 
-123
+120
 
 a.
 
@@ -2371,16 +2235,16 @@ l’inizio del rispettivo corso d’istruttori;
 
 d.
 
-se ha partecipato con successo a un corso d’istruttori per atterraggi in montagna, organizzato o riconosciuto dall’Ufficio;
+se ha partecipato con successo a un corso d’istruttori per atterraggi in montagna, organizzato o riconosciuto dall’UFAC;
 
 e.
 
-se ha terminato la pratica prescritta dall’Ufficio;
+se ha terminato la pratica prescritta dall’UFAC;
 
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
 
-33
+31
 
 748.222.1
 
@@ -2391,8 +2255,8 @@ f.
 se ha effettuato almeno 20 atterraggi in montagna durante gli
 ultimi 12 mesi.
 
-g.124 se ha seguito con successo un corso di perfezionamento o di
-ripetizione organizzato o riconosciuto dall’Ufficio nei 4 anni
+g.121 se ha seguito con successo un corso di perfezionamento o di
+ripetizione organizzato o riconosciuto dall’UFAC nei 4 anni
 che precedono la scadenza dell’autorizzazione.
 Art. 65
 c. Licenze
@@ -2408,7 +2272,7 @@ III. Permesso
 d’istruttore di
 volo a motore
 1. Condizioni
-per il conseguimento125
+per il conseguimento122
 
 1 Per conseguire l’estensione del permesso d’istruttore di volo a moto-
 
@@ -2446,34 +2310,34 @@ d’istruttori di volo a motore;
 h.
 
 aver partecipato con successo a un corso d’istruttori di volo a
-motore organizzato o delegato e controllato dall’Ufficio e aver
-terminato la pratica prescritta da detto Ufficio.126
+motore organizzato o delegato e controllato dall’UFAC e aver
+terminato la pratica prescritta da detto UFAC.123
 
 2 Le condizioni stabilite al capoverso 1 lettere a a e devono essere
 
 adempite per il momento dell’iscrizione.
 
-124
+121
 
 Introdotta dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-125 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+122 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-126 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+123 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-34
+32
 
 Licenze del personale aeronavigante
 
 748.222.1
 
-3 L’Ufficio fissa le condizioni che deve adempiere il titolare di un altro
+3 L’UFAC fissa le condizioni che deve adempiere il titolare di un altro
 
 permesso d’istruttore per conseguire il permesso d’istruttore di volo a
 motore; tiene conto dell’esperienza del candidato nella formazione del
-personale aeronavigante.127
-Art. 67128
+personale aeronavigante.124
+Art. 67125
 2. Prova
 dell’allenamento
 
@@ -2481,7 +2345,7 @@ Il candidato deve dimostrare di avere all’attivo almeno 200 ore di volo
 d’allenamento su aeroplano, di cui 100 ore come pilota responsabile;
 nel computo di quelle, possono essere incluse fino a 100 ore di volo su
 elicottero, aliante o motoveleggiatore.
-Art. 68129
+Art. 68126
 
 3. Permesso
 temporaneo
@@ -2490,7 +2354,7 @@ Terminato con successo il corso d’istruttori di volo a motore, il candidato ri
 questo lo autorizza, sotto sorveglianza di un istruttore di volo a motore
 designato, a esercitare le attività d’istruzione stabilite nell’articolo 69,
 fatta eccezione per le attività menzionate nel capoverso 1 lettera b.
-Art. 69130
+Art. 69127
 
 4. Diritti
 del titolare
@@ -2506,9 +2370,7 @@ istruire allievi piloti per il conseguimento della licenza di pilota privato;
 
 b.
 
-istruire piloti per il conseguimento della licenza ristretta di
-pilota professionale e della licenza di pilota professionale, se è
-titolare di una licenza valida di pilota professionale;
+istruire piloti per il conseguimento della licenza ristretta di pilota professionale e della licenza di pilota professionale, se è titolare di una licenza valida di pilota professionale;
 
 c.
 
@@ -2518,20 +2380,20 @@ d.
 
 istruire piloti per conseguire l’estensione della licenza al volo
 acrobatico, se vanta una formazione speciale di volo acrobatico
-stabilita dall’Ufficio;
+stabilita dall’UFAC;
 
-127
+124
 
 Introdotto dal n. I dell’O del DATEC del 27 dic. 1976, in vigore dal 1° mag. 1977
 (RU 1977 733).
-128 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+125 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-129 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+126 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-130 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+127 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-35
+33
 
 748.222.1
 
@@ -2544,9 +2406,7 @@ notturno, se è titolare dell’estensione al volo notturno e adempie le condizi
 
 f.
 
-istruire piloti per conseguire l’estensione della licenza agli
-atterraggi in montagna, se è titolare dell’estensione agli atterraggi in montagna e adempie le condizioni dell’articolo 64
-capoverso 2 lettere c a f.
+istruire piloti per conseguire l’estensione della licenza agli atterraggi in montagna, se è titolare dell’estensione agli atterraggi in montagna e adempie le condizioni dell’articolo 64 capoverso 2 lettere c a f.
 
 2 Il diritto di addestrare piloti o di svolgere transizioni è disciplinato
 
@@ -2558,7 +2418,7 @@ d’aeroplano al volo su motoveleggiatori, come pure a istruire piloti
 d’aeroplano e volovelisti per il conseguimento dell’estensione della
 licenza al volo su motoveleggiatore, se è titolare della rispettiva estensione; egli è autorizzato a istruire in doppio comando solo se durante
 gli ultimi 3 mesi ha effettuato almeno 3 decolli e 3 atterraggi su motoveleggiatore.
-Art. 70131
+Art. 70128
 5. Rinnovo
 
 1 Per il rinnovo del permesso d’istruttore di volo a motore, il titolare
@@ -2567,7 +2427,7 @@ deve dimostrare che durante gli ultimi 4 anni ha effettuato, presso una
 scuola di volo a motore o un’impresa aeronautica autorizzata o riconosciuta, almeno 100 ore come istruttore di volo su aeroplani, omologati
 per un solo membro d’equipaggio e con un peso massimo ammissibile
 in volo fino a 5700 kg, o su motoveleggiatori. Egli deve inoltre aver
-svolto un corso di perfezionamento o di ripetizione organizzato o riconosciuto dall’Ufficio. I titolari di un permesso valido di pilota d’elicottero o di volovelista possono computare fino a 50 ore di attività
+svolto un corso di perfezionamento o di ripetizione organizzato o riconosciuto dall’UFAC. I titolari di un permesso valido di pilota d’elicottero o di volovelista possono computare fino a 50 ore di attività
 d’istruttore.
 2 Gli istruttori di volo a motore devono unicamente provare di aver
 
@@ -2582,14 +2442,15 @@ volo a motore; nel computo possono essere incluse fino a
 b.
 
 se durante gli ultimi 4 anni hanno assolto almeno 400 ore di
-volo su aeroplani o motoveleggiatori; nel computo possono
-essere incluse fino a 200 ore di volo su elicotteri o alianti.
+volo su aeroplani o motoveleggiatori; nel computo possono essere incluse fino a 200 ore di volo su elicotteri o alianti.
 
 3 Per il rinnovo del permesso d’istruttore di volo a motore di un candi-
 
-dato che non può produrre le prove richieste ai capoversi 1 e 2, l’Ufficio decide nel singolo caso in che misura l’esperienza pratica del can131
+dato che non può produrre le prove richieste ai capoversi 1 e 2,
+l’UFAC decide nel singolo caso in che misura l’esperienza pratica del
+128
 
-36
+34
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
@@ -2598,9 +2459,10 @@ Licenze del personale aeronavigante
 
 748.222.1
 
-didato può essere considerata equivalente alle disposizioni dei capoversi 1 e 2 e l’eventuale formazione supplementare da svolgere.
-Art. 71132
-Art. 72133
+candidato può essere considerata equivalente alle disposizioni dei
+capoversi 1 e 2 e l’eventuale formazione supplementare da svolgere.
+Art. 71129
+Art. 72130
 1 Per conseguire la licenza ristretta di pilota professionale, il candidato
 IV. Licenza
 ristretta di pilota
@@ -2609,7 +2471,7 @@ professionale
 1. Condizioni per 2
 L’idoneità medica dei titolari di una licenza ristretta di pilota profesil conseguimento
 
-sionale è verificata in base ai requisiti stabiliti nel regolamento JARFCL 3134 per il rilascio di un certificato medico di 1a classe.
+sionale è verificata in base ai requisiti stabiliti nel regolamento JARFCL 3131 per il rilascio di un certificato medico di 1a classe.
 
 3 Il candidato deve inoltre:
 
@@ -2644,7 +2506,7 @@ g.
 
 produrre un estratto dal casellario giudiziale centrale svizzero.
 
-Art. 73135
+Art. 73132
 2. Prova
 dell’allenamento
 
@@ -2652,25 +2514,24 @@ Il candidato deve dimostrare di avere all’attivo almeno 100 ore di volo
 su aeroplano, di cui 50 come pilota responsabile; nel computo possono
 essere incluse fino a 50 ore di volo su elicottero, aliante o motoveleggiatore.
 
-132
-133
+129
+130
 
 Abrogato dal n. I dell’O del DATEC del 14 apr. 1997 (RU 1997 1393).
 Nuovo testo giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
 (RU 2009 741).
-134 Non pubblicato nella RU e non tradotto. Può essere consultato presso l’Ufficio federare
-dell’aviazione civile (UFAC), 3003 Berna (www.bazl.admin.ch) oppure ordinato dietro
-pagamento presso il servizio competente delle Joint Aviation Authorties.
-135 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+131 Il regolamento JAR-FCL 3 non è pubblicato nella RU e non è tradotto. Può essere
+consultato presso l’UFAC, 3003 Berna (www.bazl.admin.ch).
+132 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-37
+35
 
 748.222.1
 
 Aviazione
 
-Art. 74136
+Art. 74133
 
 3. …
 
@@ -2682,16 +2543,15 @@ Il titolare di una licenza ristretta di pilota professionale, se adempie le
 condizioni dell’articolo 15 capoversi 1 a 3, è autorizzato all’interno
 della Svizzera, e al di sopra dei territori esteri compresi nelle regioni
 d’informazione di volo svizzere, come pure nella regione dell’aeroporto di Basilea-Mulhouse:
-a.137 esercitare i diritti di titolare di una licenza di pilota privato;
+a.134 esercitare i diritti di titolare di una licenza di pilota privato;
 b.
 
-a svolgere le funzioni di un pilota responsabile nel traffico
-aereo commerciale interno fuori linea, su aeroplani di un peso
+a svolgere le funzioni di un pilota responsabile nel traffico aereo commerciale interno fuori linea, su aeroplani di un peso
 massimo ammissibile in volo fino a 2500 kg;
 
 c.
 
-…138
+…135
 
 d.
 
@@ -2704,7 +2564,7 @@ a effettuare voli per il lancio di paracadutisti a titolo commerciale, se è aut
 f.
 
 a effettuare voli acrobatici a titolo commerciale con o senza
-passeggeri, secondo le istruzioni dell’Ufficio e sotto la vigilanza del capo d’aerodromo o di un istruttore, se è titolare della
+passeggeri, secondo le istruzioni dell’UFAC e sotto la vigilanza del capo d’aerodromo o di un istruttore, se è titolare della
 licenza estesa al volo acrobatico;
 
 g.
@@ -2715,7 +2575,7 @@ d’atterraggio in montagna, se è titolare della rispettiva estensione e se ha 
 
 h.
 
-…139
+…136
 
 Il diritto di iniziare piloti è disciplinato nell’articolo 93.
 Art. 76
@@ -2725,17 +2585,17 @@ Art. 76
 
 ulteriore certificato medico e dimostrare che ha effettuato almeno
 48 ore di volo su aeroplano nel corso dei 24 mesi precedenti, di cui
-almeno 24 ore durante gli ultimi 12 mesi.140
-2 …141
+almeno 24 ore durante gli ultimi 12 mesi.137
+2 …138
 
+133
+134
+135
 136
 137
 138
-139
-140
-141
 
-38
+36
 
 Abrogato dal n. I dell’O del DATEC del 14 apr. 1997 (RU 1997 1393).
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
@@ -2752,7 +2612,7 @@ Licenze del personale aeronavigante
 
 3 Le ore di volo su elicottero, aliante o motoveleggiatore possono essere
 
-computate fino a concorrenza della metà delle ore di volo prescritte.142
+computate fino a concorrenza della metà delle ore di volo prescritte.139
 Art. 77
 V. Licenza
 di pilota
@@ -2763,11 +2623,11 @@ il conseguimento
 Per conseguire una licenza di pilota professionale, il candidato deve
 soddisfare le esigenze generali degli articoli 2 a 5 e, inoltre, adempiere
 le condizioni seguenti:
-a.143 essere titolare di una licenza di pilota privato con autorizzazione per la radiotelefonia internazionale (UIT) conformemente all’articolo 174 oppure di una licenza ristretta di pilota
+a.140 essere titolare di una licenza di pilota privato con autorizzazione per la radiotelefonia internazionale (UIT) conformemente all’articolo 174 oppure di una licenza ristretta di pilota
 professionale;
 b.
 
-…144
+…141
 
 c.
 
@@ -2777,33 +2637,33 @@ d.
 
 aver superato l’esame teorico;
 
-e.145 aver superato l’esame di volo.
-f.146 produrre un certificato medico per piloti professionali;
-g.147 produrre un estratto dal casellario giudiziale centrale svizzero.
+e.142 aver superato l’esame di volo.
+f.143 produrre un certificato medico per piloti professionali;
+g.144 produrre un estratto dal casellario giudiziale centrale svizzero.
 Art. 78
 1 Il candidato deve provare di avere all’attivo almeno 200 ore di volo
 2. Prova
-dell’istruzione148
+dell’istruzione145
 
 su aeroplano, di cui almeno 100 come pilota responsabile; nel computo
 di quelle possono essere incluse fino a 100 ore di volo su elicottero,
-aliante o motoveleggiatore.149
+aliante o motoveleggiatore.146
 
 2 Il candidato, se ha partecipato con successo a un corso di piloti pro-
 
-fessionali integrato e riconosciuto dall’Ufficio, deve dimostrare di
+fessionali integrato e riconosciuto dall’UFAC, deve dimostrare di
 avere all’attivo almeno 150 ore di volo su aeroplano, di cui 70 come
-pilota responsabile.150
+pilota responsabile.147
 
+139
+140
+141
 142
 143
 144
 145
 146
 147
-148
-149
-150
 
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
@@ -2823,7 +2683,7 @@ Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-39
+37
 
 748.222.1
 
@@ -2831,20 +2691,19 @@ Aviazione
 
 3 Del tempo di volo globale, al massimo 10 ore possono essere sosti-
 
-tuite da esercizi effettuati su un simulatore riconosciuto dall’Ufficio e
-secondo un programma da esso approvato.151
+tuite da esercizi effettuati su un simulatore riconosciuto dall’UFAC e
+secondo un programma da esso approvato.148
 4 Il tempo di volo globale deve inoltre comprendere:
 
 a.
 
 almeno 20 ore di volo di navigazione su aeroplano come pilota
-responsabile, con un volo di minimo 540 km (300 n mi),
-durante il quale devono essere effettuati due atterraggi intermedi completi (full-stop landing) su due aerodromi diversi;
+responsabile, con un volo di minimo 540 km (300 n mi), durante il quale devono essere effettuati due atterraggi intermedi
+completi (full-stop landing) su due aerodromi diversi;
 
 b.
 
-almeno 10 ore d’istruzione di volo strumentale, di cui al massimo 5 possono essere sostituite da esercizi effettuati su un
-simulatore di volo riconosciuto dall’Ufficio.152
+almeno 10 ore d’istruzione di volo strumentale, di cui al massimo 5 possono essere sostituite da esercizi effettuati su un simulatore di volo riconosciuto dall’UFAC.149
 
 5 Il candidato deve inoltre aver ricevuto da un istruttore autorizzato
 
@@ -2853,7 +2712,7 @@ di almeno quattro posti dotato di alette di atterraggio, elica a passo
 variabile, carrello retrattile e strumenti di radionavigazione. L’istruttore deve assicurarsi che il candidato possieda la competenza operativa
 necessaria a un pilota professionale nei campi seguenti:
 
-151
+148
 
 a.
 
@@ -2896,15 +2755,14 @@ di volo con il solo ausilio degli strumenti;
 i.
 
 volo di navigazione con l’impiego di riferimenti visivi, della
-navigazione stimata e degli ausili per la radionavigazione;
-manovre di deviazione;
+navigazione stimata e degli ausili per la radionavigazione; manovre di deviazione;
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-152 Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+149 Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-40
+38
 
 Licenze del personale aeronavigante
 
@@ -2916,11 +2774,9 @@ manovre di volo e procedure in caso di emergenza;
 
 l.
 
-avvicinamenti, decolli e sorvoli di aerodromi controllati,
-rispetto delle procedure dei servizi della navigazione aerea,
-nonché delle procedure e delle espressioni correnti di radiotelefonia.153
+avvicinamenti, decolli e sorvoli di aerodromi controllati, rispetto delle procedure dei servizi della navigazione aerea, nonché delle procedure e delle espressioni correnti di radiotelefonia.150
 
-Art. 79154
+Art. 79151
 3. Esame teorico
 
 1 L’esame teorico, il cui grado di difficoltà corrisponde all’attività di
@@ -2960,11 +2816,12 @@ fondamenti di volo;
 
 i.
 
-radiotelefonia internazionale (UIT) conformemente all’articolo 174.
+radiotelefonia internazionale (UIT) conformemente
+all’articolo 174.
 
 2 Sono fatte salve le disposizioni dell’articolo 28 capoverso 3bis.
 
-Art. 79a155
+Art. 79a152
 3a. Esame
 di volo
 
@@ -2990,16 +2847,16 @@ d.
 
 applicare le proprie nozioni di aeronautica;
 
-153
+150
 
 Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-154 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+151 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-155 Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+152 Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-41
+39
 
 748.222.1
 
@@ -3007,8 +2864,8 @@ Aviazione
 
 e.
 
-mantenere in ogni momento il controllo dell’aeroplano, in
-modo da non suscitare mai seri dubbi sulla riuscita di procedure o manovre.
+mantenere in ogni momento il controllo dell’aeroplano, in modo da non suscitare mai seri dubbi sulla riuscita di procedure o
+manovre.
 
 2 Questo esame può essere combinato con un esame di volo strumen-
 
@@ -3019,13 +2876,13 @@ Art. 80
 del titolare
 
 Il titolare di una licenza di pilota professionale, ove soddisfi alle condizioni dell’articolo 15 capoversi 1 a 3, è autorizzato a:
-a.156 esercitare i diritti di titolare di una licenza di pilota privato e di
+a.153 esercitare i diritti di titolare di una licenza di pilota privato e di
 titolare di una licenza ristretta di pilota professionale;
-b.157 esercitare le funzioni di pilota responsabile nel traffico aereo
+b.154 esercitare le funzioni di pilota responsabile nel traffico aereo
 commerciale:
 1. su tutti i tipi d’aeroplano omologati per un solo membro
 d’equipaggio,
-2. su tipi speciali d’aeroplano plurimotore a pistoni riconosciuti dall’Ufficio e pilotati unicamente secondo le regole
+2. su tipi speciali d’aeroplano plurimotore a pistoni riconosciuti dall’UFAC e pilotati unicamente secondo le regole
 del volo a vista e omologati per un equipaggio di più persone;
 c.
 
@@ -3033,7 +2890,7 @@ svolgere le funzioni di secondo pilota nel traffico aereo commerciale;
 
 d.
 
-…158
+…155
 
 e.
 
@@ -3057,15 +2914,15 @@ Art. 81
 dimostrare di aver eseguito almeno 50 ore di volo su aeroplano durante
 gli ultimi 12 mesi.
 
-156
+153
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-157 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+154 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-158 Abrogata dal n. I dell’O del DATEC del 14 apr. 1997 (RU 1997 1393).
+155 Abrogata dal n. I dell’O del DATEC del 14 apr. 1997 (RU 1997 1393).
 
-42
+40
 
 Licenze del personale aeronavigante
 
@@ -3077,7 +2934,7 @@ almeno 25 ore di volo durante gli ultimi 6 mesi o almeno 50 ore di
 volo su aeroplano durante gli ultimi 12 mesi.
 3 Le ore di volo su elicottero, aliante o motoveleggiatore possono esse-
 
-re computate fino a concorrenza della metà delle ore di volo prescritte.159
+re computate fino a concorrenza della metà delle ore di volo prescritte.156
 Art. 82
 VI. Iscrizione dei 1 L’iscrizione dei vari tipi d’aeroplano nella licenza è disciplinata negli
 tipi d’aeroplano
@@ -3087,7 +2944,7 @@ prima iscrizione 2
 La prima iscrizione avviene all’atto dell’allestimento della licenza e
 
 verte, in modo generale, sul gruppo d’aeroplani di cui fa parte quello
-impiegato all’esame; se la licenza è rilasciata senza esame, l’Ufficio
+impiegato all’esame; se la licenza è rilasciata senza esame, l’UFAC
 stabilisce l’iscrizione.
 Art. 83
 2. Iscrizioni
@@ -3100,12 +2957,12 @@ un’iscrizione generica, possono essere iscritti nella licenza quando il
 candidato ha effettuato una transizione e superato un esame di transizione.
 2 La transizione e l’esame di transizione devono essere certificati in un
 
-verbale da trasmettere all’Ufficio.
+verbale da trasmettere all’UFAC.
 Art. 84
 b. Corso di
 transizione
 
-1 La transizione dev’essere effettuata secondo le direttive dell’Ufficio;
+1 La transizione dev’essere effettuata secondo le direttive dell’UFAC;
 
 essa deve comprendere, segnatamente:
 a.
@@ -3120,25 +2977,25 @@ c.
 
 procedure d’emergenza.
 
-2 L’Ufficio può autorizzare che la transizione e l’esame di transizione
+2 L’UFAC può autorizzare che la transizione e l’esame di transizione
 
 vengano effettuati interamente o parzialmente su simulatori di volo
-approvati.160
+approvati.157
 
-159
+156
 
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-160 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+157 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-43
+41
 
 748.222.1
 
 Aviazione
 
-Art. 85161
+Art. 85158
 c. Aeroplani
 monomotori e
 plurimotori a
@@ -3174,20 +3031,20 @@ applicare le proprie nozioni di aeronautica;
 
 e.
 
-mantenere in ogni momento il controllo dell’aeroplano, in
-modo da non suscitare mai seri dubbi sulla riuscita di procedure o manovre.
+mantenere in ogni momento il controllo dell’aeroplano, in modo da non suscitare mai seri dubbi sulla riuscita di procedure o
+manovre.
 
 3 Per i titolari di un permesso speciale di volo strumentale che inten-
 
 dono far iscrivere nella propria licenza un tipo d’aeroplano omologato
 per il volo strumentale, il corso di transizione e l’esame di volo devono
-comprendere esercizi di volo a vista e di volo strumentale conformemente all’articolo 97. L’Ufficio può, in casi particolari, autorizzare
+comprendere esercizi di volo a vista e di volo strumentale conformemente all’articolo 97. L’UFAC può, in casi particolari, autorizzare
 deroghe alle condizioni di cui sopra.
-4 L’Ufficio può far dipendere l’iscrizione di determinati tipi d’aeromo-
+4 L’UFAC può far dipendere l’iscrizione di determinati tipi d’aeromo-
 
 bile da un esame teorico supplementare da sostenere di fronte a un
 esperto.
-Art. 86162
+Art. 86159
 1 Chiunque intenda far iscrivere nella propria licenza un aeroplano
 d. Aeroplani
 plurimotori
@@ -3195,31 +3052,33 @@ plurimotore provvisto di turbopropulsori o turboreattori e omologato
 provvisti di
 turbopropulsori o per un solo membro d’equipaggio deve aver partecipato a un corso di
 di turboreattori
-omologati per un transizione secondo un programma approvato o riconosciuto dall’Uffisolo membro
-cio e aver superato con successo l’esame di transizione, che comd’equipaggio
+omologati per un transizione secondo un programma approvato o riconosciuto
+solo membro
+dall’UFAC e aver superato con successo l’esame di transizione, che
+d’equipaggio
 
-prende un esame teorico e uno pratico conformemente all’articolo 85
-capoverso 2, come pure un upgrading.
+comprende un esame teorico e uno pratico conformemente all’articolo
+85 capoverso 2, come pure un upgrading.
 
 2 Per l’iscrizione di un tipo d’aeromobile di cui al capoverso 1 omolo-
 
 gato anche per il volo strumentale, il corso di transizione e l’esame di
 volo devono comprendere esercizi di volo a vista e di volo strumentale
-161
+158
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-162 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+159 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-44
+42
 
 Licenze del personale aeronavigante
 
 748.222.1
 
-conformemente all’articolo 97. L’Ufficio può, in casi particolari, autorizzare deroghe alle condizioni di cui sopra.
-Art. 87163
+conformemente all’articolo 97. L’UFAC può, in casi particolari, autorizzare deroghe alle condizioni di cui sopra.
+Art. 87160
 e. Aeroplani
 omologati per
 un equipaggio
@@ -3231,7 +3090,7 @@ omologato per un equipaggio di più persone, deve aver superato la
 formazione supplementare per equipaggi con più persone e l’esame
 teorico di pilota di linea (art. 110); deve inoltre aver partecipato a un
 corso di transizione secondo un programma approvato o riconosciuto
-dall’Ufficio e aver superato con successo l’esame di transizione, che
+dall’UFAC e aver superato con successo l’esame di transizione, che
 comprende un esame teorico e pratico, come pure un upgrading e/o un
 typegrading.
 2 L’esame di volo rileva un grado di difficoltà corrispondente all’atti-
@@ -3259,9 +3118,9 @@ f. Dispensa
 dall’esame
 pratico
 
-L’Ufficio può dispensare il candidato dall’esame pratico qualora il
+L’UFAC può dispensare il candidato dall’esame pratico qualora il
 corso di transizione sia svolto sotto la vigilanza di un perito. Il perito
-comunica per scritto il risultato all’Ufficio.
+comunica per scritto il risultato all’UFAC.
 Art. 89
 
 g. Aeroplani
@@ -3269,29 +3128,29 @@ speciali,
 idroplani e
 aeroplani anfibi
 
-163
+160
 
-L’Ufficio stabilisce, in ogni singolo caso, le condizioni che devono
+L’UFAC stabilisce, in ogni singolo caso, le condizioni che devono
 essere adempiute per l’iscrizione di aeroplani speciali, di idroplani e
 d’aeroplani anfibi.
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-45
+43
 
 748.222.1
 
 Aviazione
 
-Art. 90164
+Art. 90161
 h. Corsi ed esami
 di transizione.
 aa. Autorizzazioni
 
-164
+161
 
-46
+44
 
 Fatte salve le condizioni degli articoli 1 capoverso 2, 91 e 92, se soddisfano le esigenze dell’articolo 15 capoversi 1 e 4, come pure dell’articolo 17 capoverso 1 lettera a e capoverso 5, sono autorizzati a dirigere corsi di transizione e a fungere da esaminatori durante gli esami
 di transizione:
@@ -3302,37 +3161,33 @@ volo di 5700 kg omologati per un solo membro d’equipaggio:
 – gli istruttori di volo a motore, gli istruttori di volo strumentale e gli istruttori di piloti di linea,
 – i piloti professionali con all’attivo almeno 700 ore di volo
 su aeroplano e i piloti di linea, se hanno partecipato con
-successo a un corso d’introduzione organizzato o riconosciuto dall’Ufficio per dirigere transizioni su simili tipi
+successo a un corso d’introduzione organizzato o riconosciuto dall’UFAC per dirigere transizioni su simili tipi
 d’aeroplano: questa speciale autorizzazione viene iscritta
 nella licenza di pilota;
 
 b.
 
-su aeroplani plurimotore a pistoni con un peso massimo
-ammissibile in volo di 5700 kg, omologati per un solo membro
+su aeroplani plurimotore a pistoni con un peso massimo ammissibile in volo di 5700 kg, omologati per un solo membro
 d’equipaggio:
 – gli istruttori di volo strumentale e gli istruttori di piloti di
 linea,
 – i piloti professionali con all’attivo almeno 700 ore di volo
 su aeroplano, gli istruttori di volo a motore e gli istruttori
 di piloti di linea, se hanno partecipato con successo a un
-corso d’introduzione organizzato o riconosciuto dall’Ufficio per dirigere transizioni su simili tipi d’aeroplano:
-questa speciale autorizzazione viene iscritta nella licenza
-di pilota;
+corso d’introduzione organizzato o riconosciuto
+dall’UFAC per dirigere transizioni su simili tipi
+d’aeroplano: questa speciale autorizzazione viene iscritta
+nella licenza di pilota;
 
 c.
 
 su tutti gli altri aeroplani monomotore e plurimotore omologati
 per un solo membro d’equipaggio:
-– gli istruttori di volo strumentale, se sono titolari di una
-licenza di pilota professionale o di pilota di linea, e gli
-istruttori di piloti di linea,
-– i piloti professionali con all’attivo almeno 1500 ore di
-volo su aeroplano, se sono titolari di un permesso speciale
-di volo strumentale, e i piloti di linea, se hanno partecipato con successo a un corso d’introduzione organizzato o
-riconosciuto dall’Ufficio per dirigere transizioni su simili
-tipi d’aeroplano: questa speciale autorizzazione viene
-iscritta nella licenza di pilota;
+– gli istruttori di volo strumentale, se sono titolari di una licenza di pilota professionale o di pilota di linea, e gli istruttori di piloti di linea,
+– i piloti professionali con all’attivo almeno 1500 ore di volo su aeroplano, se sono titolari di un permesso speciale di
+volo strumentale, e i piloti di linea, se hanno partecipato
+con successo a un corso d’introduzione organizzato o riconosciuto dall’UFAC per dirigere transizioni su simili
+tipi d’aeroplano: questa speciale autorizzazione viene iscritta nella licenza di pilota;
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
@@ -3352,13 +3207,14 @@ complementari
 
 Se il corso di transizione e l’esame di transizione richiedono l’esecuzione di voli strumentali, chi dirige la transizione o funge da esaminatore deve parimenti essere titolare di un valido permesso speciale di
 volo strumentale.
-Art. 92165
+Art. 92162
 
 cc. Competenza
 esclusiva dei
 periti
 
-Solo periti designati dall’Ufficio sono autorizzati a sottoporre candidati a esami di transizione per:
+Solo periti designati dall’UFAC sono autorizzati a sottoporre candidati
+a esami di transizione per:
 a.
 
 la prima iscrizione nella licenza di pilota d’aeroplano plurimotore a pistoni con un peso massimo ammissibile in volo di
@@ -3393,19 +3249,19 @@ conformemente all’articolo 84 capoverso 1.
 esigenze dell’articolo 15 capoversi 1 e 4 nonché dell’articolo 17 capoverso 1 lettera a e capoverso 5, sono autorizzati a effettuare un’introduzione:
 a.
 
-165
+162
 
-su aeroplani monomotore a pistoni con un peso massimo
-ammissibile in volo di 5700 kg e omologati per un solo membro d’equipaggio:
+su aeroplani monomotore a pistoni con un peso massimo ammissibile in volo di 5700 kg e omologati per un solo membro
+d’equipaggio:
 – le persone menzionate nell’articolo 90 lettera a,
 – i piloti d’aeroplano con all’attivo almeno 500 ore di volo
-su aeroplano, se hanno partecipato con successo a un corso d’introduzione organizzato o riconosciuto dall’Ufficio
+su aeroplano, se hanno partecipato con successo a un corso d’introduzione organizzato o riconosciuto dall’UFAC
 per dirigere transizioni su simili tipi d’aeroplano: questa
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-47
+45
 
 748.222.1
 
@@ -3414,19 +3270,19 @@ Aviazione
 speciale autorizzazione viene iscritta nella licenza di pilota;
 b.
 
-su aeroplani plurimotore a pistoni con un peso massimo
-ammissibile in volo di 5700 kg e omologati per un solo membro d’equipaggio:
+su aeroplani plurimotore a pistoni con un peso massimo ammissibile in volo di 5700 kg e omologati per un solo membro
+d’equipaggio:
 – le persone menzionate nell’articolo 90 lettera b;
 
 c.
 
 su tutti i tipi d’aeroplano menzionati alla lettera a, se l’introduzione viene effettuata nell’ambito della formazione per atterraggi in montagna:
 – i titolari di un’autorizzazione conformemente all’articolo
-64 capoverso 2.166
+64 capoverso 2.163
 
 3 L’introduzione dev’essere certificata nel libretto di volo del candi-
 
-dato.167
+dato.164
 Art. 94
 4. Pilota
 responsabile o
@@ -3443,7 +3299,7 @@ speciale di volo
 il candidato deve adempiere le condizioni seguenti:
 strumentale
 (aeroplano)
-a.168 essere titolare di una licenza di pilota d’aeroplano con autoriz1. Condizioni per
+a.165 essere titolare di una licenza di pilota d’aeroplano con autoriz1. Condizioni per
 il conseguimento
 zazione per la radiotelefonia internazionale (UIT) conforme-
 
@@ -3452,37 +3308,34 @@ b.
 
 presentare il certificato medico richiesto;
 
-c.169 essere titolare di una licenza estesa al volo notturno o poter
+c.166 essere titolare di una licenza estesa al volo notturno o poter
 provare di aver ricevuto un’istruzione di volo notturno comprendente almeno 5 ore di volo con 10 decolli e 10 atterraggi
-notturni, di cui 5 atterraggi notturni con giri di pista in condizioni meteorologiche di volo a vista; inoltre, egli deve aver
-effettuato, con un istruttore a bordo, un volo di navigazione
-notturno con atterraggio su un aerodromo distante almeno
-50 km;
-166
+notturni, di cui 5 atterraggi notturni con giri di pista in condizioni meteorologiche di volo a vista; inoltre, egli deve aver effettuato, con un istruttore a bordo, un volo di navigazione notturno con atterraggio su un aerodromo distante almeno 50 km;
+
+163
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-167 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+164 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-168 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+165 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-169 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+166 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-48
+46
 
 Licenze del personale aeronavigante
 
 748.222.1
 
-d.170 aver compiuto almeno 50 ore di volo di navigazione in qualità
+d.167 aver compiuto almeno 50 ore di volo di navigazione in qualità
 di pilota responsabile su aeroplano o elicottero, di cui almeno
 10 ore di volo su aeroplano;
-e.171 aver ricevuto un’istruzione di volo strumentale di almeno
+e.168 aver ricevuto un’istruzione di volo strumentale di almeno
 40 ore su aeroplano o elicottero, di cui almeno 10 ore su aeroplano; una parte del numero totale di ore può essere compiuta
-su un simulatore riconosciuto dall’Ufficio; tenuto conto delle
-caratteristiche tecniche dell’apparecchio e delle pertinenti
-disposizioni internazionali, l’Ufficio fissa il numero di ore che
+su un simulatore riconosciuto dall’UFAC; tenuto conto delle
+caratteristiche tecniche dell’apparecchio e delle pertinenti disposizioni internazionali, l’UFAC fissa il numero di ore che
 possono essere compiute su simulatore, che comunque sono al
 massimo 30;
 f.
@@ -3502,7 +3355,7 @@ aver superato l’esame di volo.
 2 Le condizioni stabilite alle lettere a a g devono essere adempite prima
 
 dell’esame di volo.
-Art 96172
+Art 96169
 2. Esame di
 capacità
 a. Esame teorico
@@ -3545,16 +3398,16 @@ radiotelefonia per volo strumentale.
 
 2 Sono fatte salve le disposizioni dell’articolo 28 capoverso 3bis.
 
-170
+167
 
 Nuovo testo giusta il n. I dell’O del DATEC del 28 gen. 1994, in vigore dal 1° mar. 1994
 (RU 1994 303).
-171 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+168 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-172 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+169 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-49
+47
 
 748.222.1
 
@@ -3591,7 +3444,7 @@ carico durante l’istruzione.
 2 L’esame di volo dev’essere effettuato almeno a bordo di un aereo
 
 quadriposto provvisto di alette d’atterraggio, elica a passo variabile e
-carrello retrattile. In casi particolari, l’Ufficio può autorizzare delle
+carrello retrattile. In casi particolari, l’UFAC può autorizzare delle
 deroghe; i diritti conferiti dal permesso speciale si limitano quindi al
 tipo d’aeroplano impiegato durante l’esame, finché il titolare non avrà
 superato un esame di volo conformemente al capoverso 1 a bordo di
@@ -3608,17 +3461,17 @@ del titolare
 
 qualità di pilota responsabile o di secondo pilota ed entro i limiti dei
 diritti conferiti dalla sua licenza di pilota d’aeroplano, a effettuare voli
-strumentali e voli a vista notturni.173
+strumentali e voli a vista notturni.170
 2 Egli può effettuare avvicinamenti ILS di categoria II o III soltanto se
 
 ha frequentato con successo un corso d’introduzione, riconosciuto
-dall’Ufficio, per siffatti avvicinamenti e se ha adempito, durante l’ultimo volo strumentale di controllo, le condizioni previste per gli avvicinamenti di categoria II o III.
+dall’UFAC, per siffatti avvicinamenti e se ha adempito, durante l’ultimo volo strumentale di controllo, le condizioni previste per gli avvicinamenti di categoria II o III.
 3 Il permesso speciale di volo strumentale, di una durata di 12 mesi,
 giusta l’articolo 99 capoverso 2, o 14 mesi giusta l’articolo 99 capoverso 3 è valido soltanto se il suo titolare ha effettuato negli ultimi
 
-173
+170
 
-50
+48
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
@@ -3632,8 +3485,8 @@ norme del volo strumentale, compresi le partenze e gli avvicinamenti
 tra due aerodromi equipaggiati a tale effetto. In caso contrario, deve
 dapprima ricuperare i voli mancanti sotto il controllo di un istruttore di
 volo strumentale; se il permesso speciale è scaduto, questi voli devono
-inoltre essere effettuati presso una scuola di volo strumentale o un’impresa aeronautica autorizzata a tale scopo.174 L’Ufficio può autorizzare
-l’effettuazione dei voli su un simulatore da lui approvato.175
+inoltre essere effettuati presso una scuola di volo strumentale o un’impresa aeronautica autorizzata a tale scopo.171 L’UFAC può autorizzare
+l’effettuazione dei voli su un simulatore da lui approvato.172
 Art. 99
 4. Validità e
 rinnovo
@@ -3652,9 +3505,9 @@ avvicinamenti strumentali di categoria II o III;
 b.
 
 12 mesi per i permessi speciali che autorizzano l’esecuzione di
-avvicinamenti strumentali di categoria I.176
+avvicinamenti strumentali di categoria I.173
 
-2bis L’Ufficio o il perito prorogherà la durata di validità di 6 o 12 mesi:
+2bis L’UFAC o il perito prorogherà la durata di validità di 6 o 12 mesi:
 
 a.
 
@@ -3665,22 +3518,22 @@ volo strumentale, oppure
 b.
 
 se dopo la data di scadenza il titolare supera un volo strumentale di controllo o una transizione che comprende un esame
-pratico effettuato secondo le regole di volo strumentale.177 178
+pratico effettuato secondo le regole di volo strumentale.174 175
 
 3 La nuova durata di validità è prorogata a partire dalla data di scaden-
 
 za del permesso speciale di volo strumentale (nel caso di cui al cpv.
 2bis lett. a) oppure a partire dalla data in cui è stato effettuato il volo
 strumentale di controllo o la fine della transizione (nel caso di cui al
-cpv. 2bis lett. b).179
+cpv. 2bis lett. b).176
+171
+172
+
+173
 174
+
 175
-
 176
-177
-
-178
-179
 
 Nuovo testo del per. giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal
 1° lug. 1997 (RU 1997 1393).
@@ -3697,7 +3550,7 @@ Introdotto dal n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° ge
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
 
-51
+49
 
 748.222.1
 
@@ -3716,43 +3569,43 @@ d’avvicinamenti strumentali di categoria II o III;
 b.
 
 14 mesi per i permessi speciali che autorizzano l’esecuzione
-d’avvicinamenti strumentali di categoria I.180
+d’avvicinamenti strumentali di categoria I.177
 
 4 Durante il volo strumentale di controllo, il titolare deve, sotto la vigi-
 
 lanza di un perito, essere in grado di pilotare un aeroplano in volo
-strumentale e di padroneggiare le procedure d’emergenza. L’Ufficio o
+strumentale e di padroneggiare le procedure d’emergenza. L’UFAC o
 il perito possono stabilire su quali rotte, aerodromi e tipo d’aeroplano è
-effettuato il volo strumentale di controllo. L’Ufficio può consentire
-che un volo strumentale di controllo sia eseguito completamente o in
-parte su un simulatore da esso riconosciuto.
+effettuato il volo strumentale di controllo. L’UFAC può consentire che
+un volo strumentale di controllo sia eseguito completamente o in parte
+su un simulatore da esso riconosciuto.
 4bis Il volo strumentale di controllo previsto al capoverso 2bis può
-essere sostituito da un corso di ripetizione equivalente, il cui programma è stato preventivamente approvato dall’Ufficio. Un volo di
+essere sostituito da un corso di ripetizione equivalente, il cui programma è stato preventivamente approvato dall’UFAC. Un volo di
 controllo con un esperto a bordo può comunque essere richiesto in
-ogni momento.181
+ogni momento.178
 5 Il perito iscrive nel permesso speciale la data del volo strumentale di
 
 controllo o del compimento della transizione, il tipo d’aeroplano utilizzato, la funzione esercitata dal candidato, la categoria ILS autorizzata e la data di scadenza.
 6 Se il titolare di un permesso speciale valido non supera un volo stru-
 
 mentale di controllo, tale autorizzazione scade con effetto immediato.
-Il perito stralcia l’iscrizione corrispondente nella licenza.182
+Il perito stralcia l’iscrizione corrispondente nella licenza.179
 7 Un volo di controllo secondo il numero 9.7 dell’ordinanza del 23 no-
 
-vembre 1973183 concernente le norme d’esercizio per il traffico aereo
+vembre 1973180 concernente le norme d’esercizio per il traffico aereo
 commerciale può essere computato come volo strumentale di controllo, ove si applicano per analogia le disposizioni che precedono.
 
-180
+177
 
 Introdotto dal n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-181 Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+178 Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-182 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+179 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-183 RS 748.127.1
+180 RS 748.127.1
 
-52
+50
 
 Licenze del personale aeronavigante
 
@@ -3765,40 +3618,40 @@ alle funzioni
 volo strumentale, il candidato deve adempiere le condizioni seguenti:
 d’istruttore di
 volo strumentale
-a.184 essere da almeno 2 anni titolare di una licenza di pilota profesa. Condizioni per
+a.181 essere da almeno 2 anni titolare di una licenza di pilota profesa. Condizioni per
 il conseguimento
 sionale o di pilota di linea, come pure del permesso speciale di
 
 volo strumentale; questo termine non è valido per istruttori di
 volo strumentale (elicottero);
-b.185 poter dimostrare di avere all’attivo almeno 300 ore di volo
+b.182 poter dimostrare di avere all’attivo almeno 300 ore di volo
 strumentale; questo numero può essere ridotto a 200 ore se il
 candidato è già titolare di un permesso d’istruttore di volo a
 motore o di pilota d’elicottero;
-c.186 produrre un estratto dal casellario giudiziale centrale svizzero;
-d.187 essere raccomandato da un istruttore di volo strumentale che si
+c.183 produrre un estratto dal casellario giudiziale centrale svizzero;
+d.184 essere raccomandato da un istruttore di volo strumentale che si
 impegna a controllare la formazione del candidato;
-e.188 essere annunciato dalla scuola di volo strumentale che lo ha
+e.185 essere annunciato dalla scuola di volo strumentale che lo ha
 preparato e presso cui può assolvere la pratica prescritta;
-f.189 aver superato l’esame di capacità per l’ammissione al corso
+f.186 aver superato l’esame di capacità per l’ammissione al corso
 d’istruttori di volo strumentale;
-g.190 aver partecipato con successo a un corso d’istruttori di volo
-strumentale organizzato o delegato e controllato dall’Ufficio e
+g.187 aver partecipato con successo a un corso d’istruttori di volo
+strumentale organizzato o delegato e controllato dall’UFAC e
 aver terminato la pratica prescritta.
 2 Le condizioni stabilite al capoverso 1 lettere a a d devono essere
 
-adempite al momento dell’iscrizione al corso.191
+adempite al momento dell’iscrizione al corso.188
 
+181
+182
+183
 184
 185
 186
+
 187
+
 188
-189
-
-190
-
-191
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
@@ -3819,7 +3672,7 @@ giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
 
-53
+51
 
 748.222.1
 
@@ -3830,7 +3683,7 @@ b. Permesso
 temporaneo
 
 Terminato con successo il corso d’istruttori di volo strumentale, il
-candidato riceve un permesso temporaneo che l’autorizza,192 con
+candidato riceve un permesso temporaneo che l’autorizza,189 con
 riserva delle disposizioni dell’articolo 15 capoversi 1 e 4, a formare
 piloti sotto la vigilanza di un istruttore di volo strumentale.
 
@@ -3857,14 +3710,14 @@ linea;
 c.
 
 esercitare i diritti d’istruttore di volo a motore, se è titolare di
-permesso d’istruttore di volo a motore.193
+permesso d’istruttore di volo a motore.190
 
 2 Il diritto di iniziare piloti o di dirigere transizioni è disciplinato negli
 
 articoli 90 a 93.
 VIII. ...
 
-Art. 103 a 107194
+Art. 103 a 107191
 Art. 108
 
 1 Per conseguire una licenza di pilota di linea, il candidato deve soddiIX. Licenza di
@@ -3873,22 +3726,22 @@ sfare le esigenze generali degli articoli 2 a 5 e, inoltre, adempiere le
 1. Condizioni per
 il conseguimento condizioni seguenti:
 
-a.195 essere titolare di una licenza di pilota professionale e del permesso speciale di volo strumentale;
+a.192 essere titolare di una licenza di pilota professionale e del permesso speciale di volo strumentale;
 b.
 
 dimostrare di avere all’attivo l’allenamento di volo prescritto;
 
-c.196 essere autorizzato a pilotare un aereo plurimotore omologato
-per un equipaggio di più persone; l’Ufficio decide nel singolo
+c.193 essere autorizzato a pilotare un aereo plurimotore omologato
+per un equipaggio di più persone; l’UFAC decide nel singolo
 caso circa il riconoscimento di un’iscrizione di tipo conseguita
 all’estero;
+189
+190
+191
 192
 193
-194
-195
-196
 
-54
+52
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
@@ -3908,8 +3761,8 @@ d.
 
 aver superato l’esame teorico;
 
-e.197 aver superato l’esame di volo.
-2 …198
+e.194 aver superato l’esame di volo.
+2 …195
 
 Art. 109
 2. Prova
@@ -3918,7 +3771,7 @@ dell’allenamento
 1 Il candidato deve dimostrare di avere all’attivo almeno 1500 ore di
 
 volo su aeroplano, di cui al massimo 100 effettuate su un simulatore di
-volo riconosciuto dall’Ufficio.199
+volo riconosciuto dall’UFAC.196
 2 Il tempo di volo deve comprendere:
 
 a.
@@ -3926,27 +3779,27 @@ a.
 almeno 100 ore di volo notturno come pilota responsabile o
 come secondo pilota;
 
-b.200 almeno 250 ore di volo come pilota responsabile, di cui al
+b.197 almeno 250 ore di volo come pilota responsabile, di cui al
 massimo 150 ore in qualità di secondo pilota che esercita le
 funzioni di pilota responsabile sotto il controllo del comandante di bordo;
-c.201 almeno 200 ore di volo di navigazione, di cui almeno 100 ore
+c.198 almeno 200 ore di volo di navigazione, di cui almeno 100 ore
 come pilota responsabile o come secondo pilota che esercita le
 funzioni di pilota responsabile sotto il controllo del comandante di bordo;
-d.202 almeno 75 ore di volo strumentale, di cui al massimo 30 effettuate al suolo su un simulatore riconosciuto dall’Ufficio.
-Art. 110203
+d.199 almeno 75 ore di volo strumentale, di cui al massimo 30 effettuate al suolo su un simulatore riconosciuto dall’UFAC.
+Art. 110200
 3. Esame teorico
 
 1 L’esame teorico, il cui grado di difficoltà corrisponde all’attività di
 
 un pilota di linea, comprende le materie seguenti:
 
+194
+195
+196
 197
 198
 199
 200
-201
-202
-203
 
 a.
 
@@ -3978,7 +3831,7 @@ Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1�
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-55
+53
 
 748.222.1
 
@@ -4007,7 +3860,7 @@ radiotelefonia internazionale (UIT) conformemente all’articolo
 
 2 Sono fatte salve le disposizioni dell’articolo 28 capoverso 3bis.
 
-Art. 110a204
+Art. 110a201
 3a. Esame
 di volo
 
@@ -4033,9 +3886,7 @@ applicare le proprie nozioni di aeronautica;
 
 e.
 
-mantenere in ogni momento il controllo dell’aeroplano, in
-modo da non suscitare mai dubbi sulla riuscita di procedure o
-manovre;
+mantenere in ogni momento il controllo dell’aeroplano, in modo da non suscitare mai dubbi sulla riuscita di procedure o manovre;
 
 f.
 
@@ -4054,18 +3905,18 @@ del titolare
 
 Il titolare di una licenza di pilota di linea, ove soddisfi alle condizioni
 dell’articolo 15 capoversi 1 a 3, è autorizzato a:
-a.205 esercitare i diritti di titolare di una licenza di pilota privato, di
+a.202 esercitare i diritti di titolare di una licenza di pilota privato, di
 una licenza ristretta di pilota professionale e di una licenza di
 pilota professionale;
 
-204
+201
 
 Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-205 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+202 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-56
+54
 
 Licenze del personale aeronavigante
 
@@ -4081,7 +3932,7 @@ c.
 effettuare voli strumentali se è titolare di un valido permesso
 speciale di volo strumentale.
 
-Art. 112206
+Art. 112203
 5. Rinnovo
 
 1 Per il rinnovo, il titolare deve presentare un nuovo certificato medi-
@@ -4092,7 +3943,7 @@ co; inoltre, egli deve dimostrare di avere all’attivo, durante gli ultimi
 
 dimostrare di avere all’attivo almeno 50 ore di volo su aeroplano plurimotore durante gli ultimi 6 mesi o almeno 100 ore durante gli ultimi
 12 mesi.
-Art. 113207
+Art. 113204
 6. Estensione
 alle funzioni
 d’istruttore di
@@ -4107,22 +3958,22 @@ a.
 
 essere titolare della licenza di pilota di linea da almeno 2 anni;
 
-b.208 essere raccomandato da un’impresa aeronautica svizzera autorizzata o riconosciuta dall’Ufficio;
-c.209 aver partecipato con successo a un corso d’istruttori di piloti
-di linea delegato e sorvegliato dall’Ufficio;
+b.205 essere raccomandato da un’impresa aeronautica svizzera autorizzata o riconosciuta dall’UFAC;
+c.206 aver partecipato con successo a un corso d’istruttori di piloti
+di linea delegato e sorvegliato dall’UFAC;
 d.
 
-aver compiuto l’attività pratica prescritta dall’Ufficio.
+aver compiuto l’attività pratica prescritta dall’UFAC.
 
-Art. 113a210
+Art. 113a207
 7. Permesso
 temporaneo
 
+203
+204
+205
 206
 207
-208
-209
-210
 
 Il candidato che, con riserva delle disposizioni dell’articolo 15 capoversi 1 e 4, soddisfa alle condizioni dell’articolo 113 lettere a a c, riceve un permesso temporaneo che l’autorizza a formare piloti sotto la
 sorveglianza di un istruttore di piloti di linea.
@@ -4138,13 +3989,13 @@ Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1�
 Introdotto dal n. I dell’O del DATEC del 27 dic. 1976, in vigore dal 1° mag. 1977
 (RU 1977 733).
 
-57
+55
 
 748.222.1
 
 Aviazione
 
-Art. 113b211
+Art. 113b208
 8. Diritti
 del titolare
 
@@ -4152,16 +4003,14 @@ del titolare
 
 ove soddisfi alle condizioni dell’articolo 15 capoversi 1 e 4, e purché
 sia titolare di una licenza valida di pilota di linea e di un valido permesso speciale di volo strumentale è autorizzato a:
-a.212 istruire piloti titolari di una licenza di pilota professionale e del
-permesso speciale di volo strumentale per conseguire la
-licenza di pilota di linea, nonché piloti titolari di una licenza di
-pilota di linea per conseguire l’estensione alle funzioni
-d’istruttore di piloti di linea;
+a.209 istruire piloti titolari di una licenza di pilota professionale e del
+permesso speciale di volo strumentale per conseguire la licenza di pilota di linea, nonché piloti titolari di una licenza di pilota di linea per conseguire l’estensione alle funzioni d’istruttore
+di piloti di linea;
 b.
 
 esercitare i diritti di un istruttore di volo strumentale, se è titolare della relativa estensione;
 
-c.213 esercitare i diritti d’istruttore di volo a motore, se è titolare di
+c.210 esercitare i diritti d’istruttore di volo a motore, se è titolare di
 un permesso d’istruttore di volo a motore.
 2 Il diritto di iniziare piloti o di dirigere transizioni è disciplinato negli
 
@@ -4178,7 +4027,7 @@ il conseguimento
 Per conseguire una licenza di pilota privato d’elicottero, il candidato
 deve soddisfare alle esigenze generali degli articoli 2 a 5 e, inoltre,
 aver ricevuto l’istruzione prescritta e aver superato l’esame di capacità.
-Art 115214
+Art 115211
 
 2. Istruzione
 
@@ -4186,36 +4035,35 @@ Art 115214
 
 didato deve dimostrare di avere ricevuto l’istruzione pratica seguente:
 
-211
+208
 
 a.
 
 40 ore di volo su elicottero, di cui al massimo 5 ore possono
-essere sostituite da esercizi effettuati su un simulatore riconosciuto dall’Ufficio e secondo un programma da esso approvato;
+essere sostituite da esercizi effettuati su un simulatore riconosciuto dall’UFAC e secondo un programma da esso approvato;
 
 b.
 
-di questo totale, almeno 10 ore di volo devono essere state
-effettuate solo a bordo in presenza di un istruttore di piloti
-d’elicottero, di cui 5 in un volo di navigazione di minimo
+di questo totale, almeno 10 ore di volo devono essere state effettuate solo a bordo in presenza di un istruttore di piloti d’elicottero, di cui 5 in un volo di navigazione di minimo 180 km
+(100 n mi), durante il quale devono essere effettuati 2 atter-
 
 Introdotto dal n. I dell’O del DATEC del 27 dic. 1976, in vigore dal 1° mag. 1977
 (RU 1977 733).
-212 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+209 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-213 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+210 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-214 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+211 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-58
+56
 
 Licenze del personale aeronavigante
 
 748.222.1
 
-180 km (100 n mi), durante il quale devono essere effettuati
-2 atterraggi intermedi completi (full-stop landing) su 2 aerodromi o eliporti diversi.
+raggi intermedi completi (full-stop landing) su 2 aerodromi o
+eliporti diversi.
 2 I titolari di una licenza di pilota d’aeroplano o di volovelista possono
 
 computare fino a 10 ore di volo effettuate su aeroplano o su aliante;
@@ -4268,21 +4116,19 @@ procedure d’emergenza, in particolare con disturbi di funzionamento simulati d
 
 i.
 
-avvicinamenti, decolli e sorvoli per aerodromi controllati,
-rispetto delle procedure dei servizi della navigazione aerea,
-nonché delle procedure e delle espressioni correnti di radiotelefonia;
+avvicinamenti, decolli e sorvoli per aerodromi controllati, rispetto delle procedure dei servizi della navigazione aerea, nonché delle procedure e delle espressioni correnti di radiotelefonia;
 
 k.
 
 voli d’introduzione al volo sulle Alpi.
 
-59
+57
 
 748.222.1
 
 Aviazione
 
-Art. 116215
+Art. 116212
 3. Esame di
 capacità
 a. Esame teorico
@@ -4329,7 +4175,7 @@ radiotelefonia internazionale (UIT) conformemente all’articolo
 
 2 Sono fatte salve le disposizioni dell’articolo 28 capoverso 3bis.
 
-Art. 117216
+Art. 117213
 b. Esame di volo
 
 L’esame di volo rileva un grado di difficoltà corrispondente all’attività
@@ -4353,27 +4199,27 @@ applicare le proprie nozioni di aeronautica;
 
 e.
 
-mantenere in ogni momento il controllo dell’elicottero, in
-modo da non suscitare mai seri dubbi sulla riuscita di procedure o manovre.
+mantenere in ogni momento il controllo dell’elicottero, in modo da non suscitare mai seri dubbi sulla riuscita di procedure o
+manovre.
 
 Art. 118
 4. Diritti
 del titolare
 
-215
+212
 
 1 Fatto salvo l’articolo 15 capoverso 1, il titolare di una licenza di
 
-pilota privato d’elicottero è autorizzato a:217
+pilota privato d’elicottero è autorizzato a:214
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-216 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+213 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-217 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+214 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-60
+58
 
 Licenze del personale aeronavigante
 
@@ -4383,7 +4229,7 @@ a.
 
 eseguire voli non commerciali;
 
-b.218 trasportare passeggeri, se durante gli ultimi 3 mesi ha effettuato almeno 10 minuti di volo a bordo del tipo d’elicottero
+b.215 trasportare passeggeri, se durante gli ultimi 3 mesi ha effettuato almeno 10 minuti di volo a bordo del tipo d’elicottero
 previsto e ha compiuto almeno 3 decolli e 3 avvicinamenti con
 atterraggio;
 c.
@@ -4393,7 +4239,7 @@ un’estensione o un permesso speciale;
 
 2 Per l’iscrizione dei diversi tipi d’elicottero e per le introduzioni si
 
-applicano per analogia gli articoli 82–93.219
+applicano per analogia gli articoli 82–93.216
 Art. 119
 5. Rinnovo
 
@@ -4402,7 +4248,7 @@ Art. 119
 co; inoltre, deve dimostrare di avere all’attivo almeno 24 ore di volo su
 elicottero durante i 24 ultimi mesi, di cui almeno 12 ore durante gli
 ultimi 12 mesi.
-2 …220
+2 …217
 3 Per i piloti privati l’elicottero con più di 700 ore di volo su elicottero,
 
 il numero di ore di volo prescritto è ridotto della metà.
@@ -4417,19 +4263,16 @@ a.
 
 dimostrare di avere all’attivo almeno 100 ore di volo su elicottero;
 
-b.221 possedere una formazione di volo notturno su elicottero in
-doppio comando di almeno 5 ore di volo, comprendente almeno 30 decolli e 30 avvicinamenti notturni con atterraggio su
-elicottero; almeno 3 decolli e 3 avvicinamenti notturni con
-atterraggio devono essere stati effettuati durante gli ultimi
-3 mesi;
-c.222 aver effettuato, con un istruttore di piloti d’elicottero a bordo
+b.218 possedere una formazione di volo notturno su elicottero in
+doppio comando di almeno 5 ore di volo, comprendente almeno 30 decolli e 30 avvicinamenti notturni con atterraggio su elicottero; almeno 3 decolli e 3 avvicinamenti notturni con atterraggio devono essere stati effettuati durante gli ultimi 3 mesi;
+c.219 aver effettuato, con un istruttore di piloti d’elicottero a bordo
 di un elicottero, un volo di navigazione notturno con atterraggio distante almeno 50 km dal punto di partenza.
 
+215
+216
+217
 218
 219
-220
-221
-222
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
@@ -4441,7 +4284,7 @@ Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1�
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-61
+59
 
 748.222.1
 
@@ -4456,7 +4299,7 @@ a.
 
 effettuare voli notturni a vista non commerciali;
 
-b.223 trasportare passeggeri, se durante gli ultimi 3 mesi ha effettuato almeno 3 decolli e 3 avvicinamenti notturni con atterraggio e se adempie le condizioni dell’articolo 118 capoverso 1
+b.220 trasportare passeggeri, se durante gli ultimi 3 mesi ha effettuato almeno 3 decolli e 3 avvicinamenti notturni con atterraggio e se adempie le condizioni dell’articolo 118 capoverso 1
 lettera b.
 Art. 122
 2. Atterraggi in
@@ -4469,9 +4312,9 @@ a.
 
 dimostrare di avere all’attivo almeno 100 ore di volo su elicottero;
 
-b.224 essere stato istruito al volo in montagna su elicottero secondo
-le direttive dell’Ufficio;
-c.225 aver superato un esame di volo conformemente all’articolo 117
+b.221 essere stato istruito al volo in montagna su elicottero secondo
+le direttive dell’UFAC;
+c.222 aver superato un esame di volo conformemente all’articolo 117
 che deve comprendere almeno 2 atterraggi a un’altitudine di
 1100–2000 metri s.l.m. e 3 atterraggi a oltre i 2000 metri
 s.l.m., di cui uno oltre i 2700 metri s.l.m.
@@ -4480,23 +4323,23 @@ b. Diritti
 del titolare
 
 Fatto salvo l’articolo 15 capoverso 1, il titolare di una licenza estesa
-agli atterraggi in montagna è autorizzato a:226
+agli atterraggi in montagna è autorizzato a:223
 a.
 
 effettuare atterraggi in montagna a fini non commerciali;
 
-b.227 trasportare passeggeri se durante gli ultimi 12 mesi ha effettuato almeno 50 avvicinamenti con atterraggio in montagna o
-un volo di controllo con un istruttore di piloti d’elicottero designato dall’Ufficio e se adempie le condizioni dell’articolo 118
+b.224 trasportare passeggeri se durante gli ultimi 12 mesi ha effettuato almeno 50 avvicinamenti con atterraggio in montagna o
+un volo di controllo con un istruttore di piloti d’elicottero designato dall’UFAC e se adempie le condizioni dell’articolo 118
 capoverso 1 lettera b. Il volo di controllo deve essere attestato
 dall’istruttore nel libretto di volo.
 
+220
+221
+222
 223
 224
-225
-226
-227
 
-62
+60
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
@@ -4521,7 +4364,7 @@ I titolari di licenze straniere per atterraggi in montagna sono autorizzati
 a eseguire questi atterraggi in Svizzera soltanto se la loro capacità è
 stata esaminata da un istruttore svizzero autorizzato a insegnare ai
 piloti d’elicottero la tecnica degli atterraggi in montagna. Sono riservati gli accordi internazionali.
-Art. 125228
+Art. 125225
 
 1 Per conseguire un permesso d’istruttore di piloti d’elicottero, il canIII. Permesso
 d’istruttore di
@@ -4558,13 +4401,13 @@ d’istruttori di piloti d’elicottero;
 g.
 
 aver partecipato con successo a un corso d’istruttori di piloti
-d’elicottero organizzato o delegato e controllato dall’Ufficio e
+d’elicottero organizzato o delegato e controllato dall’UFAC e
 aver terminato la pratica prescritta.
 
 2 Le condizioni del capoverso 1 lettere a-d devono risultare adempite
 
 al momento dell’iscrizione.
-Art. 126229
+Art. 126226
 2. Permesso
 temporaneo
 
@@ -4574,14 +4417,14 @@ d’elicottero; questo lo autorizza, sotto sorveglianza di un istruttore di
 piloti d’elicottero e fatto salvo l’articolo 15 capoverso 1, a esercitare i
 diritti stabiliti nell’articolo 127, fatta eccezione per le attività menzionate nel capoverso 1 lettera d ed e.
 
-228
+225
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-229 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+226 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-63
+61
 
 748.222.1
 
@@ -4594,42 +4437,41 @@ del titolare
 1 Il titolare del permesso d’istruttore di piloti d’elicottero, se adempie
 
 le condizioni dell’articolo 15 capoverso 1 ed è titolare di una licenza
-valida di pilota d’elicottero, è autorizzato a:230
+valida di pilota d’elicottero, è autorizzato a:227
 a.
 
-istruire allievi piloti per il conseguimento della licenza di
-pilota privato d’elicottero;
+istruire allievi piloti per il conseguimento della licenza di pilota privato d’elicottero;
 
-b.231 dirigere transizioni e introduzioni su tutti i tipi d’elicottero che
+b.228 dirigere transizioni e introduzioni su tutti i tipi d’elicottero che
 egli stesso è autorizzato a pilotare;
-c.232 istruire piloti al volo notturno, se è titolare di una licenza estesa al volo notturno e se durante gli ultimi 3 mesi ha effettuato
+c.229 istruire piloti al volo notturno, se è titolare di una licenza estesa al volo notturno e se durante gli ultimi 3 mesi ha effettuato
 almeno 3 decolli e 3 avvicinamenti notturni con atterraggio su
 elicottero;
-d.233 istruire piloti all’utilizzo di equipaggiamenti di rilevamento
+d.230 istruire piloti all’utilizzo di equipaggiamenti di rilevamento
 notturno, se egli stesso ha ricevuto la formazione corrispondente e se durante gli ultimi 3 mesi ha effettuato almeno 3 decolli e 3 atterraggi con equipaggiamenti di rilevamento notturno su elicottero;
-e.234 istruire piloti nella tecnica degli atterraggi in montagna, se è
+e.231 istruire piloti nella tecnica degli atterraggi in montagna, se è
 titolare di una licenza estesa agli atterraggi in montagna, se ha
 superato con successo un corso d’istruttori per atterraggi in
-montagna diretto o riconosciuto dall’Ufficio e se adempie le
+montagna diretto o riconosciuto dall’UFAC e se adempie le
 condizioni dell’articolo 123 lettera b;
-f.235 istruire piloti per conseguire la licenza di pilota professionale
+f.232 istruire piloti per conseguire la licenza di pilota professionale
 d’elicottero, se è titolare di una licenza di pilota professionale
-d’elicottero e se ha concluso l’istruzione supplementare richiesta dall’Ufficio;
-g.236 istruire piloti per conseguire l’estensione ai decolli con nebbia
+d’elicottero e se ha concluso l’istruzione supplementare richiesta dall’UFAC;
+g.233 istruire piloti per conseguire l’estensione ai decolli con nebbia
 in pianura o nebbia alta e fungere da esaminatore nei voli di
 controllo conformemente all’articolo 136, se è titolare di
 un’estensione valida ai decolli in caso di nebbia in pianura o
 nebbia alta oppure di un permesso speciale di volo strumentale
 (elicottero);
+227
+228
+229
 230
 231
 232
 233
-234
-235
-236
 
-64
+62
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
@@ -4650,15 +4492,14 @@ Licenze del personale aeronavigante
 
 748.222.1
 
-h.237 istruire piloti per conseguire il permesso speciale di volo strumentale (elicottero), se è titolare di un permesso speciale
-valido di volo strumentale esteso alle funzioni d’istruttore di
-piloti di volo strumentale (elicottero).
+h.234 istruire piloti per conseguire il permesso speciale di volo strumentale (elicottero), se è titolare di un permesso speciale valido di volo strumentale esteso alle funzioni d’istruttore di piloti
+di volo strumentale (elicottero).
 2 Egli è autorizzato a istruire in doppio comando solo se durante gli
 
 ultimi 3 mesi ha effettuato almeno 10 minuti di volo a bordo del tipo
 d’elicottero previsto e ha compiuto almeno 3 decolli e 3 avvicinamenti
-con atterraggio.238
-Art. 128239
+con atterraggio.235
+Art. 128236
 4. Rinnovo del
 permesso
 
@@ -4666,11 +4507,11 @@ permesso
 
 re deve presentare l’attestazione di una scuola di piloti d’elicottero o di
 un’impresa aeronautica d’elicotteri secondo cui egli ha formato allievi
-piloti o piloti durante gli ultimi 4 anni o esercitato un’attività riconosciuta equivalente dall’Ufficio. Egli deve inoltre aver svolto con successo un corso di perfezionamento o di ripetizione organizzato o riconosciuto dall’Ufficio.
+piloti o piloti durante gli ultimi 4 anni o esercitato un’attività riconosciuta equivalente dall’UFAC. Egli deve inoltre aver svolto con successo un corso di perfezionamento o di ripetizione organizzato o riconosciuto dall’UFAC.
 2 Per il rinnovo del permesso d’istruttore di piloti d’elicottero di un
 
 candidato che non può produrre la prova richiesta al capoverso 1,
-l’Ufficio decide nel singolo caso in che misura l’esperienza pratica del
+l’UFAC decide nel singolo caso in che misura l’esperienza pratica del
 candidato può essere considerata equivalente alle disposizioni del
 capoverso 1 e l’eventuale formazione supplementare da svolgere.
 Art. 129
@@ -4683,15 +4524,15 @@ il conseguimento
 
 Per conseguire una licenza di pilota professionale d’elicottero, il candidato deve soddisfare le esigenze generali di cui agli articoli 2 a 5 e,
 inoltre, adempiere le condizioni seguenti:
-a.240 essere titolare di una licenza di pilota privato d’elicottero con
+a.237 essere titolare di una licenza di pilota privato d’elicottero con
 autorizzazione per la radiotelefonia internazionale (UIT) conformemente all’articolo 174;
-b. e c. …241
+b. e c. …238
 
+234
+235
+236
 237
 238
-239
-240
-241
 
 d.
 
@@ -4711,49 +4552,48 @@ Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1�
 (RU 1997 1393).
 Abrogate dal n. I dell’O del DATEC del 14 apr. 1997 (RU 1997 1393).
 
-65
+63
 
 748.222.1
 
 Aviazione
 
-f.242 produrre un certificato medico per piloti professionali;
-g.243 produrre un estratto del casellario giudiziale centrale svizzero.
+f.239 produrre un certificato medico per piloti professionali;
+g.240 produrre un estratto del casellario giudiziale centrale svizzero.
 Art. 130
 2. Prova di
-formazione244
+formazione241
 
 1 Il candidato deve dimostrare di avere all’attivo almeno 150 ore di
 
 volo su elicottero. Se ha seguito un programma d’istruzione approvato
-dall’Ufficio il tempo di volo richiesto è ridotto a 100 ore.
-2 Il tempo di volo globale deve in ogni caso comprendere:245
+dall’UFAC il tempo di volo richiesto è ridotto a 100 ore.
+2 Il tempo di volo globale deve in ogni caso comprendere:242
 
 a.
 
 35 ore di volo come pilota responsabile;
 
-b.246 10 ore di volo di navigazione come pilota responsabile, con un
+b.243 10 ore di volo di navigazione come pilota responsabile, con un
 volo di minimo di 270 km (150 n mi), durante il quale devono
 essere effettuati 2 atterraggi intermedi completi (full-stop landing) su 2 aerodromi controllati diversi;
-c.247 almeno 10 ore d’istruzione al volo strumentale, di cui al massimo 5 possono essere sostituite da esercizi effettuati su un
-simulatore riconosciuto dall’Ufficio.
+c.244 almeno 10 ore d’istruzione al volo strumentale, di cui al massimo 5 possono essere sostituite da esercizi effettuati su un simulatore riconosciuto dall’UFAC.
 3 Del tempo di volo globale, al massimo 10 ore possono essere sosti-
 
-tuite da esercizi effettuati su un simulatore riconosciuto dall’Ufficio e
-secondo un programma da esso approvato.248
+tuite da esercizi effettuati su un simulatore riconosciuto dall’UFAC e
+secondo un programma da esso approvato.245
 4 Il candidato deve inoltre aver ricevuto da un istruttore di piloti d’elicottero autorizzato un’istruzione pratica in doppio comando su elicottero. L’istruttore deve assicurarsi che il candidato possieda la competenza operativa necessaria a un pilota professionale d’elicottero nei
 campi seguenti:
 
+239
+240
+241
 242
 243
 244
 245
-246
-247
-248
 
-66
+64
 
 a.
 
@@ -4813,14 +4653,12 @@ del caso; voli d’alta quota;
 
 h.
 
-manovre fondamentali di volo e ristabilimento a partire da
-assetti inabituali con solo riferimento agli strumenti di base;
+manovre fondamentali di volo e ristabilimento a partire da assetti inabituali con solo riferimento agli strumenti di base;
 
 i.
 
 volo di navigazione con l’impiego di riferimenti visivi, della
-navigazione stimata e degli ausili per la radionavigazione;
-manovre di deviazione;
+navigazione stimata e degli ausili per la radionavigazione; manovre di deviazione;
 
 k.
 
@@ -4830,11 +4668,9 @@ avvicinamento e atterraggio in autorotazione;
 
 l.
 
-avvicinamenti, decolli e sorvoli di aerodromi controllati,
-rispetto delle procedure dei servizi della navigazione aerea,
-nonché delle procedure e delle espressioni correnti di radiotelefonia.249
+avvicinamenti, decolli e sorvoli di aerodromi controllati, rispetto delle procedure dei servizi della navigazione aerea, nonché delle procedure e delle espressioni correnti di radiotelefonia.246
 
-Art. 131250
+Art. 131247
 3. Esame di
 capacità
 a. Esame teorico
@@ -4874,14 +4710,14 @@ h.
 
 fondamenti di volo;
 
-249
+246
 
 Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-250 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+247 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-67
+65
 
 748.222.1
 
@@ -4889,11 +4725,18 @@ Aviazione
 
 i.
 
-radiotelefonia internazionale (UIT) conformemente all’articolo 174.
+radiotelefonia
+all’articolo 174.
+
+internazionale
+
+(UIT)
+
+conformemente
 
 2 Sono fatte salve le disposizioni dell’articolo 28 capoverso 3bis.
 
-Art. 132251
+Art. 132248
 b. Esame di volo
 
 L’esame di volo rileva un grado di difficoltà corrispondente all’attività
@@ -4916,8 +4759,8 @@ applicare le proprie nozioni di aeronautica;
 
 e.
 
-mantenere in ogni momento il controllo dell’elicottero, in
-modo da non suscitare mai seri dubbi sulla riuscita di procedure o manovre.
+mantenere in ogni momento il controllo dell’elicottero, in modo da non suscitare mai seri dubbi sulla riuscita di procedure o
+manovre.
 
 Art. 133
 4. Diritti
@@ -4926,7 +4769,7 @@ del titolare
 1 Se adempie le condizioni del capoverso 2 e dell’articolo 15 capoversi
 
 1 e 3, il titolare di una licenza di pilota professionale d’elicottero è
-autorizzato a:252
+autorizzato a:249
 a.
 
 esercitare i diritti del titolare di una licenza di pilota privato
@@ -4937,24 +4780,23 @@ b.
 svolgere le funzioni di pilota responsabile o di secondo pilota
 nel traffico aereo commerciale;
 
-c.253 effettuare voli per il lancio di paracadutisti a titolo commerciale e non commerciale, se è stato introdotto conformemente
+c.250 effettuare voli per il lancio di paracadutisti a titolo commerciale e non commerciale, se è stato introdotto conformemente
 all’articolo 56 lettera c;
-d.254 effettuare voli notturni a vista a titolo commerciale, se è titolare di una licenza estesa al volo notturno e
-– se adempie le condizioni dell’articolo 121 lettera b,
-oppure
+d.251 effettuare voli notturni a vista a titolo commerciale, se è titolare di una licenza estesa al volo notturno e
+– se adempie le condizioni dell’articolo 121 lettera b, oppure
 
-251
+248
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-252 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+249 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-253 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+250 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-254 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+251 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-68
+66
 
 Licenze del personale aeronavigante
 
@@ -4964,24 +4806,21 @@ Licenze del personale aeronavigante
 
 se si tratta di voli notturni a vista nell’ambito di un’operazione di salvataggio;
 
-e.255 effettuare voli notturni con equipaggiamento di rilevamento
-notturno, qualora abbia svolto una formazione specifica riconosciuta dall’Ufficio. Questa formazione deve essere notificata
+e.252 effettuare voli notturni con equipaggiamento di rilevamento
+notturno, qualora abbia svolto una formazione specifica riconosciuta dall’UFAC. Questa formazione deve essere notificata
 nel libretto di volo;
-f.256 effettuare atterraggi in montagna a titolo commerciale, se è
-titolare della corrispondente estensione e se adempie le condizioni dell’articolo 123 lettera b;
-g.257 effettuare voli per i quali sono richieste conoscenze speciali,
-qualora sia stato introdotto da un pilota d’elicottero in detti
-lavori secondo un programma approvato dall’Ufficio; questa
-introduzione deve essere notificata nel libretto di volo.
+f.253 effettuare atterraggi in montagna a titolo commerciale, se è titolare della corrispondente estensione e se adempie le condizioni dell’articolo 123 lettera b;
+g.254 effettuare voli per i quali sono richieste conoscenze speciali,
+qualora sia stato introdotto da un pilota d’elicottero in detti lavori secondo un programma approvato dall’UFAC; questa introduzione deve essere notificata nel libretto di volo.
 h.
 
 effettuare decolli con nebbia bassa o nebbia alta, secondo le
-direttive dell’Ufficio, se è titolare della relativa estensione e se
+direttive dell’UFAC, se è titolare della relativa estensione e se
 adempie le condizioni dell’articolo 136;
 
 i.
 
-effettuare voli strumentali, secondo le direttive dell’Ufficio, se
+effettuare voli strumentali, secondo le direttive dell’UFAC, se
 è titolare di un valido permesso speciale dì: volo strumentale
 (elicottero);
 
@@ -4993,24 +4832,24 @@ autorizzato a pilotare:
 volo su elicottero;
 – se ha seguito con successo un corso d’introduzione per
 transizioni su elicottero, organizzato o riconosciuto
-dall’Ufficio; l’autorizzazione si presenta sotto forma di un
+dall’UFAC; l’autorizzazione si presenta sotto forma di un
 allegato alla licenza di pilota;
 
 l.
 
-…258
+…255
 
 2 Le autorizzazioni menzionate nel capoverso 1 lettere b a k sono
 
 valide solo se durante gli ultimi 3 mesi il titolare ha effettuato almeno
 10 minuti di volo a bordo del tipo d’elicottero previsto e ha compiuto
-almeno 3 decolli e 3 avvicinamenti con atterraggio.259
+almeno 3 decolli e 3 avvicinamenti con atterraggio.256
 
+252
+253
+254
 255
 256
-257
-258
-259
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
@@ -5022,7 +4861,7 @@ Abrogata dal n. I dell’O del DATEC dell’11 nov. 1985 (RU 1985 1908).
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-69
+67
 
 748.222.1
 
@@ -5030,7 +4869,7 @@ Aviazione
 
 3 Per l’iscrizione dei diversi tipi d’elicottero si applicano per analogia
 
-gli articoli 82 a 93.260
+gli articoli 82 a 93.257
 Art. 134
 5. Rinnovo
 
@@ -5059,19 +4898,19 @@ essere titolare di una licenza di pilota professionale d’elicottero;
 
 b.
 
-aver ricevuto l’istruzione stabilita dall’Ufficio;
+aver ricevuto l’istruzione stabilita dall’UFAC;
 
 c.
 
-aver superato gli esami teorici e pratici stabiliti dall’Ufficio.
+aver superato gli esami teorici e pratici stabiliti dall’UFAC.
 
-Art. 136261
+Art. 136258
 b. Diritti
 del titolare
 
 Il titolare dell’estensione è autorizzato, entro i limiti dei diritti conferiti
-dalla sua licenza di pilota professionale d’elicottero, a effettuare decolli con nebbia in pianura o nebbia alta secondo le direttive dell’Ufficio,
-se durante gli ultimi 12 mesi ha superato con successo un volo di controllo in doppio comando con un istruttore di piloti d’elicottero autorizzato conformemente alle direttive dell’Ufficio oppure se è titolare di
+dalla sua licenza di pilota professionale d’elicottero, a effettuare decolli con nebbia in pianura o nebbia alta secondo le direttive dell’UFAC,
+se durante gli ultimi 12 mesi ha superato con successo un volo di controllo in doppio comando con un istruttore di piloti d’elicottero autorizzato conformemente alle direttive dell’UFAC oppure se è titolare di
 un permesso speciale valido di volo strumentale (elicottero). Questo
 volo deve essere notificato nel libretto di volo.
 Art. 137
@@ -5084,28 +4923,28 @@ strumentale
 (elicottero)
 a. Condizioni per
 il conseguimento
-260
+257
 
 Per conseguire un permesso speciale di volo strumentale (elicottero), il
-candidato deve adempiere le condizioni seguenti:262
-a.263 essere titolare di una licenza di pilota d’elicottero con autorizzazione per la radiotelefonia internazionale (UIT) conformemente all’articolo 174;
+candidato deve adempiere le condizioni seguenti:259
+a.260 essere titolare di una licenza di pilota d’elicottero con autorizzazione per la radiotelefonia internazionale (UIT) conformemente all’articolo 174;
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-261 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+258 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-262 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+259 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-263 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+260 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-70
+68
 
 Licenze del personale aeronavigante
 
 748.222.1
 
-b.264 essere titolare di un’estensione al volo notturno o adempiere le
+b.261 essere titolare di un’estensione al volo notturno o adempiere le
 condizioni dell’articolo 120.
 c.
 
@@ -5113,15 +4952,15 @@ produrre il certificato medico richiesto;
 
 d.
 
-aver ricevuto l’istruzione stabilita dall’Ufficio;
+aver ricevuto l’istruzione stabilita dall’UFAC;
 
 e.
 
-aver superato l’esame teorico stabilito dall’Ufficio;
+aver superato l’esame teorico stabilito dall’UFAC;
 
 f.
 
-aver superato l’esame di volo stabilito dall’Ufficio.
+aver superato l’esame di volo stabilito dall’UFAC.
 
 Le condizioni menzionate alle lettere a a e devono essere adempite
 prima dell’esame di volo.
@@ -5132,21 +4971,20 @@ titolare, rinnovo
 1 Il titolare del permesso speciale è autorizzato, entro i limiti dei diritti
 
 conferiti dalla sua licenza di pilota d’elicottero e in qualità di pilota
-responsabile o di secondo pilota, a effettuare con l’elicottero:265
-a.266 voli strumentali diurni e notturni;
+responsabile o di secondo pilota, a effettuare con l’elicottero:262
+a.263 voli strumentali diurni e notturni;
 b.
 
-…267
+…264
 
-c.268 voli notturni a vista, fatto salvo l’articolo 121 lettera b;
+c.265 voli notturni a vista, fatto salvo l’articolo 121 lettera b;
 d.
 
-decolli con nebbia bassa o nebbia alta conformemente alle
-direttive dell’Ufficio.
+decolli con nebbia bassa o nebbia alta conformemente alle direttive dell’UFAC.
 
-2 Le disposizioni degli articoli 98 e 99 si applicano per analogia.269
+2 Le disposizioni degli articoli 98 e 99 si applicano per analogia.266
 
-Art. 139270
+Art. 139267
 1 Per conseguire l’estensione della licenza alle funzioni d’istruttore di
 2. Estensione
 alle funzioni
@@ -5160,13 +4998,13 @@ sionale d’elicottero e del permesso speciale di volo strumentale
 (elicottero); questo termine non è valido per istruttori di volo
 strumentale (aeroplano);
 
+261
+262
+263
 264
 265
 266
 267
-268
-269
-270
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
@@ -5182,7 +5020,7 @@ Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1�
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-71
+69
 
 748.222.1
 
@@ -5212,18 +5050,18 @@ preparato e presso cui può assolvere la pratica prescritta;
 f.
 
 aver superato l’esame di capacità stabilito in una direttiva
-dell’Ufficio per l’ammissione al corso d’istruttori di volo strumentale;
+dell’UFAC per l’ammissione al corso d’istruttori di volo strumentale;
 
 g.
 
 aver partecipato con successo a un corso d’istruttori di volo
-strumentale organizzato o delegato e controllato dall’Ufficio e
-aver terminato la pratica prescritta da detto Ufficio.
+strumentale organizzato o delegato e controllato dall’UFAC e
+aver terminato la pratica prescritta da detto UFAC.
 
 2 Le condizioni di cui al capoverso 1 lettere a-d devono essere soddi-
 
 sfatte al momento dell’iscrizione.
-Art. 139a271
+Art. 139a268
 aa. Permesso
 temporaneo
 
@@ -5236,25 +5074,25 @@ del titolare
 
 Il titolare di una licenza estesa alle funzioni d’istruttore di volo strumentale (elicottero), se adempie le condizioni dell’articolo 15 capoverso 1 e 127 capoverso 2 e se è titolare di una licenza valida di pilota
 d’elicottero, nonché di un permesso speciale valido di volo strumentale
-(elicottero), è autorizzato a:272
+(elicottero), è autorizzato a:269
 a.
 
 istruire piloti per il conseguimento del permesso speciale di
 volo strumentale (elicottero);
 
-b.273 esercitare i diritti d’istruttore di piloti d’elicottero, se è titolare
+b.270 esercitare i diritti d’istruttore di piloti d’elicottero, se è titolare
 di un permesso d’istruttore di piloti d’elicottero.
 
-271
+268
 
 Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-272 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+269 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-273 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+270 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-72
+70
 
 Licenze del personale aeronavigante
 
@@ -5265,11 +5103,11 @@ VI. Altri
 aeromobili ad ala
 rotante
 
-L’Ufficio stabilisce, in ogni singolo caso, le condizioni richieste per la
+L’UFAC stabilisce, in ogni singolo caso, le condizioni richieste per la
 condotta di aeromobili ad ala rotante che non sono ammessi alla circolazione come elicotteri.
 
 E. Licenze di volovelista
-Art. 142274
+Art. 142271
 1 Per conseguire la licenza di volovelista, il candidato deve soddisfare i
 I. Licenza di
 volovelista
@@ -5278,9 +5116,9 @@ requisiti generali di cui agli articoli 2–5.
 il conseguimento 2
 L’idoneità medica dei volovelisti è verificata in base ai requisiti
 
-stabiliti nel regolamento JAR-FCL 3275 per il rilascio di un certificato
+stabiliti nel regolamento JAR-FCL 3272 per il rilascio di un certificato
 medico di 2a classe.
-3 In singoli casi l’Ufficio può dispensare il candidato da determinati
+3 In singoli casi l’UFAC può dispensare il candidato da determinati
 
 requisiti se:
 a.
@@ -5289,9 +5127,9 @@ a.
 
 b.
 
-sono soddisfatti i requisiti minimi previsti dalle norme276
+sono soddisfatti i requisiti minimi previsti dalle norme273
 dell’Organizzazione dell’Aviazione civile internazionale
-(OACI) riportate nell’allegato I alla Convenzione del 7 dicembre 1944277 relativa all’aviazione civile internazionale (Convenzione di Chicago).
+(OACI) riportate nell’allegato I alla Convenzione del 7 dicembre 1944274 relativa all’aviazione civile internazionale (Convenzione di Chicago).
 
 4 Il candidato deve inoltre:
 
@@ -5311,24 +5149,23 @@ aver superato l’esame di capacità.
 
 5 L’istruzione può aver luogo, in parte, su un motoveleggiatore.
 
-274
+271
 
 Nuovo testo giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
 (RU 2009 741).
-275 Non pubblicato nella RU e non tradotto. Può essere consultato presso l’Ufficio federare
-dell’aviazione civile (UFAC), 3003 Berna (www.bazl.admin.ch) oppure ordinato dietro
-pagamento presso il servizio competente delle Joint Aviation Authorties.
-276 Questi documenti si possono ordinare o ottenere tramite abbonamento presso librerie o
+272 Il regolamento JAR-FCL 3 non è pubblicato nella RU e non è tradotto. Può essere
+consultato presso l’UFAC, 3003 Berna (www.bazl.admin.ch).
+273 Questi documenti si possono ordinare o ottenere tramite abbonamento presso librerie o
 presso l’OACI (www.icao.int).
-277 RS 0.748.0
+274 RS 0.748.0
 
-73
+71
 
 748.222.1
 
 Aviazione
 
-Art. 143278
+Art. 143275
 2. Prova
 dell’istruzione
 
@@ -5352,8 +5189,7 @@ dell’aliante;
 
 b.
 
-tecniche e procedure corrispondenti al metodo di partenza
-adottato, in particolare limiti di velocità, procedure di emergenza e segnali;
+tecniche e procedure corrispondenti al metodo di partenza adottato, in particolare limiti di velocità, procedure di emergenza e segnali;
 
 c.
 
@@ -5385,12 +5221,12 @@ i.
 
 procedure d’emergenza.
 
-Art. 144279
+Art. 144276
 3. Esame di
 capacità
 a. Esame teorico
 
-278
+275
 
 1 L’esame teorico, il cui grado di difficoltà corrisponde all’attività di
 
@@ -5409,14 +5245,12 @@ preparazione del volo e prestazioni;
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-279 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+276 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-74
+72
 
 Licenze del personale aeronavigante
-
-748.222.1
 
 d.
 
@@ -5425,6 +5259,8 @@ prestazioni umane;
 e.
 
 meteorologia;
+
+748.222.1
 
 f.
 
@@ -5447,8 +5283,8 @@ radiotelefonia internazionale (UIT) conformemente all’articolo
 3 Il candidato a una licenza di volovelista può rinunciare a sostenere
 
 l’esame teorico di radiotelefonia. In tal caso, i suoi diritti in qualità di
-pilota secondo l’articolo 146 capoverso 2 sono limitati.280
-Art. 145281
+pilota secondo l’articolo 146 capoverso 2 sono limitati.277
+Art. 145278
 b. Esame di volo
 
 L’esame di volo rileva un grado di difficoltà corrispondente all’attività
@@ -5483,25 +5319,23 @@ a. In generale
 
 1 Fatto salvo l’articolo 15 capoverso 1, il titolare di una licenza di
 
-volovelista è autorizzato a:282
-a.283 effettuare voli su alianti o motoveleggiatori solo a bordo, se la
-partenza avviene con il metodo applicato all’esame di volo
-oppure con un altro metodo nel caso sia stato istruito da un
-istruttore di volovelisti autorizzato dall’Ufficio; l’istruttore
-notifica l’istruzione nel libretto di volo;
+volovelista è autorizzato a:279
+a.280 effettuare voli su alianti o motoveleggiatori solo a bordo, se la
+partenza avviene con il metodo applicato all’esame di volo oppure con un altro metodo nel caso sia stato istruito da un istruttore di volovelisti autorizzato dall’UFAC; l’istruttore notifica
+l’istruzione nel libretto di volo;
 
-280
-281
+277
+278
 
 Introdotto dal n. I dell’O del DATEC del 18 apr. 2000 (RU 2000 1435).
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-282 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+279 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-283 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+280 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-75
+73
 
 748.222.1
 
@@ -5512,11 +5346,9 @@ b.
 effettuare voli d’istruzione per conseguire un’estensione o un
 permesso speciale;
 
-c.284 effettuare voli solo a bordo di un motoveleggiatore a decollo
-non autonomo, se ha eseguito solo a bordo di questi almeno
-5 voli con l’aiuto del motore di una durata totale di almeno
-un’ora, sotto la sorveglianza di un istruttore di volo a vela
-titolare di un’estensione al volo su motoveleggiatore; l’istruttore ne attesterà l’esecuzione nel libretto di volo.
+c.281 effettuare voli con alianti a decollo non autonomo se ha eseguito almeno 5 voli con l’aiuto del motore su motoveleggiatori
+a decollo non autonomo di una durata totale di almeno un’ora,
+sotto la sorveglianza di un istruttore di volo autorizzato a pilotare alianti a decollo autonomo; l’istruttore ne attesta l’esecuzione nel libretto di volo.
 2 Il titolare di una licenza di volovelista che, in applicazione dell’arti-
 
 colo 144 capoverso 3, ha rinunciato a sostenere l’esame teorico di
@@ -5524,15 +5356,15 @@ radiotelefonia, può esercitare i suoi diritti in Svizzera soltanto negli
 spazi aerei delle classi E, F e G nonché effettuare avvicinamenti e
 decolli su e da aerodromi situati all’interno di una zona di controllo
 della classe D, purché disponga di un’autorizzazione del competente
-organo di controllo della circolazione aerea dell’aerodromo interessato. All’estero si applicano le rispettive regolamentazioni nazionali.285
-3 L’Ufficio stabilisce quali tipi di motoveleggiatori a decollo autonomo
+organo di controllo della circolazione aerea dell’aerodromo interessato. All’estero si applicano le rispettive regolamentazioni nazionali.282
+3 L’UFAC stabilisce quali tipi di motoveleggiatori a decollo autonomo
 
 e non autonomo sono soggetti alle disposizioni concernenti gli alianti
-della presente ordinanza.286
+della presente ordinanza.283
 Art. 147
 b. Voli notturni
 
-L’Ufficio stabilisce in ogni singolo caso le condizioni che devono
+L’UFAC stabilisce in ogni singolo caso le condizioni che devono
 essere adempite per l’esecuzione di voli notturni.
 Art. 148
 
@@ -5542,30 +5374,31 @@ c. Rinnovo
 
 12 ore di volo e 12 atterraggi su aliante o motoveleggiatore nel corso
 degli ultimi 24 mesi, di cui almeno 6 ore di volo e 6 atterraggi nel
-corso degli ultimi 12 mesi.287
+corso degli ultimi 12 mesi.284
 2 A partire dai 60 anni di età, il titolare di una licenza di volovelista
 
 deve aver effettuato con successo un volo di controllo sotto la sorveglianza di un istruttore di volo nell’arco dei 24 mesi precedenti il
-rinnovo della licenza.288
+rinnovo della licenza.285
 3 L’allenamento di volo a motore può essere computato fino a concor-
 
 renza della metà dell’allenamento prescritto per il volo a vela.
+281
+
+282
+283
 284
 285
-286
-287
-288
 
-76
+74
 
-Introdotta dal n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
-(RU 1985 1908).
+Introdotta dal n. I dell’O del DATEC dell’11 nov. 1985 (RU 1985 1908). Nuovo
+testo giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
 Nuovo testo giusta il n. I dell’O del DATEC del 18 apr. 2000 (RU 2000 1435).
 Introdotto dal n. I dell’O del DATEC del 18 apr. 2000 (RU 2000 1435).
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1980, in vigore dal 1° gen. 1981
 (RU 1980 1963).
-Abrogato dal n. I dell’O del DATEC dell’11 nov. 1980 (RU 1980 1963). Nuovo testo
-giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
+Nuovo testo giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
 (RU 2009 741).
 
 Licenze del personale aeronavigante
@@ -5588,8 +5421,7 @@ a.
 
 dimostrare di avere all’attivo almeno 30 ore di volo su aliante
 o motoveleggiatore a contare dal momento del conseguimento
-della licenza di volovelista; nel computo di queste possono
-essere incluse fino a 15 ore su aeroplano;
+della licenza di volovelista; nel computo di queste possono essere incluse fino a 15 ore su aeroplano;
 
 b.
 
@@ -5605,16 +5437,16 @@ nei quali sono compresi ogni volta una figura in forma di otto composta di 2 cer
 Dopo lo sganciamento, deve eseguire 3 cerchi di una durata massima
 di 60 secondi, in uno dei voli a sinistra e nell’altro a destra. Inoltre nel
 corso dei due voli deve eseguire una figura in forma di otto composta
-di 2 cerchi ed eseguita con un’inclinazione laterale di 45°.289
+di 2 cerchi ed eseguita con un’inclinazione laterale di 45°.286
 2 Ogni
 
 volo deve concludersi con un atterraggio di precisione su
 un’aviosuperficie di 30 m di larghezza, tenuto conto che l’aliante deve
-posarsi correttamente nei primi 60 m.290
+posarsi correttamente nei primi 60 m.287
 
 3 Soltanto 1 volo può essere ripetuto.
 
-Art. 151291
+Art. 151288
 c. Diritti
 del titolare
 
@@ -5623,22 +5455,22 @@ trasportare passeggeri se ha effettuato almeno 3 decolli e 3 atterraggi
 durante gli ultimi 3 mesi o 6 decolli e 6 atterraggi durante gli ultimi
 6 mesi su aliante o motoveleggiatore.
 
-289
+286
 
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-290 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+287 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-291 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+288 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
 
-77
+75
 
 748.222.1
 
 Aviazione
 
-Art. 152292
+Art. 152289
 2. Volo
 acrobatico
 a. Esame di volo
@@ -5672,7 +5504,7 @@ suo programma.
 volo deve concludersi con un atterraggio di precisione su
 un’aviosuperficie di 30 m di larghezza tenuto conto che l’aliante deve
 posarsi correttamente nei primi 60 m.
-Art. 153293
+Art. 153290
 
 b. Diritti
 del titolare
@@ -5680,18 +5512,18 @@ del titolare
 Il titolare di una licenza estesa al volo acrobatico è autorizzato a:
 a.
 
-eseguire a bordo di alianti voli con passeggeri composti da
-figure acrobatiche semplici giusta l’articolo 152, o combinazioni di esse;
+eseguire a bordo di alianti voli con passeggeri composti da figure acrobatiche semplici giusta l’articolo 152, o combinazioni
+di esse;
 
 b.
 
 eseguire altre figure acrobatiche senza passeggeri, se è stato
-formato all’alta acrobazia secondo le istruzioni dell’Ufficio, da
+formato all’alta acrobazia secondo le istruzioni dell’UFAC, da
 un istruttore debitamente autorizzato;
 
 c.
 
-eseguire con passeggeri figure acrobatiche alle quali è abilitato, secondo le istruzioni dell’Ufficio e sotto la sorveglianza
+eseguire con passeggeri figure acrobatiche alle quali è abilitato, secondo le istruzioni dell’UFAC e sotto la sorveglianza
 del capo d’aerodromo o di un istruttore di volo, se è titolare di
 un’estensione valida al volo con passeggeri.
 
@@ -5701,7 +5533,7 @@ strumentale
 (volo nelle nubi)
 a. Condizioni
 
-292
+289
 
 1 Per conseguire l’estensione della licenza al volo strumentale (volo
 
@@ -5709,26 +5541,25 @@ nelle nubi), il candidato deve adempiere le condizioni seguenti:
 a.
 
 dimostrare di avere all’attivo almeno 50 ore di volo su aliante a
-contare dal momento del conseguimento della licenza di
-volovelista; nel computo di queste possono essere incluse fino
-a 25 ore di volo su aeroplano o motoveleggiatore;
+contare dal momento del conseguimento della licenza di volovelista; nel computo di queste possono essere incluse fino a 25
+ore di volo su aeroplano o motoveleggiatore;
 
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-293 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+290 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
 
-78
+76
 
 Licenze del personale aeronavigante
 
 748.222.1
 
-b.294 essere stato istruito da un istruttore di volo a vela debitamente
+b.291 essere stato istruito da un istruttore di volo a vela debitamente
 autorizzato, durante almeno 6 ore di volo strumentale (volo
 nelle nubi) su un aliante o un motoveleggiatore; nel computo
 di queste, possono essere incluse al massimo 3 ore d’istruzione
-effettuate al suolo su un simulatore riconosciuto dall’Ufficio;
+effettuate al suolo su un simulatore riconosciuto dall’UFAC;
 c.
 
 aver superato l’esame di capacità.
@@ -5763,37 +5594,35 @@ di volo
 1 L’esame di volo a bordo di un aliante o di un motoveleggiatore
 
 ammessi al volo strumentale (volo nelle nubi), comprende gli esercizi
-seguenti:295
+seguenti:292
 a.
 
 un volo in linea retta durante 2 minuti seguendo una prua stabilita dal perito, quindi una virata di 180° a sinistra seguita da
 un volo in senso inverso in linea retta durante 2 minuti che si
-conclude con una virata di 180° a destra; le virate di 180°
-devono comprendere ciascuna una durata massima di 45 secondi;
+conclude con una virata di 180° a destra; le virate di 180° devono comprendere ciascuna una durata massima di 45 secondi;
 
 b.
 
 3 cerchi completi, una volta a destra e una volta a sinistra, per
-una durata non superiore a 72 secondi in ogni senso e continuazione del volo seguendo una prua, stabilita dal perito,
-durante 60 secondi;
+una durata non superiore a 72 secondi in ogni senso e continuazione del volo seguendo una prua, stabilita dal perito, durante 60 secondi;
 
 c.
 
 ripristino dell’assetto normale di volo in seguito ad almeno
 3 situazioni anormali di volo introdotte dal perito.
 
-2 L’esame può essere effettuato in uno o due voli.296
+2 L’esame può essere effettuato in uno o due voli.293
 
-294
+291
 
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-295 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+292 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-296 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+293 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
 
-79
+77
 
 748.222.1
 
@@ -5828,7 +5657,7 @@ Per conseguire l’estensione della licenza al volo su motoveleggiatore,
 il candidato deve adempiere le condizioni seguenti:
 a.
 
-…297
+…294
 
 b.
 
@@ -5852,18 +5681,18 @@ provvedimenti da prendere in casi d’emergenza.
 strare di avere all’attivo l’allenamento seguente a bordo di un motoveleggiatore:
 a.
 
-297
+294
 
-80
+78
 
 almeno 5 ore di volo e 20 atterraggi, di cui:
 – almeno 6 atterraggi solo a bordo con il motore fermo,
 sull’aerodromo usuale d’esercizio;
 – almeno 6 atterraggi solo a bordo, con o senza l’ausilio del
 motore o col motore fermo fuori dell’aerodromo usuale
-d’esercizio, su almeno 3 aerodromi diversi e sotto la
-vigilanza diretta dell’istruttore; questi atterraggi non
-devono essere combinati con il volo di navigazione triangolare di oltre 250 km;
+d’esercizio, su almeno 3 aerodromi diversi e sotto la vigilanza diretta dell’istruttore; questi atterraggi non devono
+essere combinati con il volo di navigazione triangolare di
+oltre 250 km;
 
 Abrogata dal n. I dell’O del DATEC dell’11 nov. 1985 (RU 1985 1908).
 
@@ -5871,22 +5700,21 @@ Licenze del personale aeronavigante
 
 748.222.1
 
-b.298 un volo di navigazione solo a bordo di minimo 270 km (150 n
+b.295 un volo di navigazione solo a bordo di minimo 270 km (150 n
 mi), durante il quale devono essere effettuati 2 atterraggi intermedi completi (full-stop landing) su 2 aerodromi diversi;
-c.299 voli d’introduzione al volo sulle Alpi.
+c.296 voli d’introduzione al volo sulle Alpi.
 3 Il candidato, se è titolare di una licenza di pilota d’aeroplano, deve
 
 dimostrare di avere all’attivo almeno 2 ore e 1/2 di volo e 10 atterraggi
 a bordo di un motoveleggiatore, di cui:
 a.
 
-almeno 3 atterraggi solo a bordo, con o senza l’ausilio del
-motore, eseguiti sull’aerodromo usuale d’esercizio;
+almeno 3 atterraggi solo a bordo, con o senza l’ausilio del motore, eseguiti sull’aerodromo usuale d’esercizio;
 
 b.
 
-almeno 3 atterraggi solo a bordo, con o senza l’ausilio del
-motore, fuori dell’aerodromo usuale d’esercizio sotto la vigilanza diretta dell’istruttore.
+almeno 3 atterraggi solo a bordo, con o senza l’ausilio del motore, fuori dell’aerodromo usuale d’esercizio sotto la vigilanza
+diretta dell’istruttore.
 
 Art. 161
 d. Esame
@@ -5897,7 +5725,7 @@ teorico
 1 I volovelisti devono superare l’esame di pilota privato conforme-
 
 mente all’articolo 52. L’esame deve aver luogo in presenza di un
-perito per esami di piloti privati.300
+perito per esami di piloti privati.297
 2 I piloti d’aeroplano sono dispensati dall’esame teorico.
 
 Art. 162
@@ -5922,28 +5750,28 @@ del titolare
 
 volovelista estesa al volo su motoveleggiatore è autorizzato a:
 
-298
+295
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-299 Introdotta dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+296 Introdotta dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-300 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+297 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-81
+79
 
 748.222.1
 
 Aviazione
 
-a.301 effettuare voli non commerciali solo a bordo di un motoveleggiatore;
+a.298 effettuare voli non commerciali solo a bordo di un motoveleggiatore;
 b.
 
 trasportare passeggeri, se è titolare di un’estensione valida per
 i voli con passeggeri;
 
-c.302 effettuare voli acrobatici giusta l’articolo 153, se è titolare
+c.299 effettuare voli acrobatici giusta l’articolo 153, se è titolare
 dell’estensione per il volo acrobatico con aliante;
 d.
 
@@ -5960,14 +5788,13 @@ effettuare voli non commerciali solo a bordo di un motoveleggiatore con il motor
 
 b.
 
-trasportare passeggeri, se ha effettuato almeno 3 decolli e 3
-atterraggi su motoveleggiatore durante gli ultimi 3 mesi;
+trasportare passeggeri, se ha effettuato almeno 3 decolli e 3 atterraggi su motoveleggiatore durante gli ultimi 3 mesi;
 
 c.
 
 effettuare voli acrobatici solo a bordo con il motore in marcia,
 se è titolare dell’estensione per il volo acrobatico con aeroplano; è autorizzato a effettuare voli acrobatici con passeggeri
-secondo le istruzioni dell’Ufficio e sotto la vigilanza del capo
+secondo le istruzioni dell’UFAC e sotto la vigilanza del capo
 d’aerodromo o di un istruttore di volo, se ha effettuato almeno
 3 decolli e 3 atterraggi su motoveleggiatore durante gli ultimi 3
 mesi;
@@ -5986,35 +5813,34 @@ il conseguimento
 
 il volo con passeggeri;
 
-b.303 dimostrare di avere all’attivo almeno 200 ore di volo su aliante; nel computo possono essere incluse fino a 100 ore di volo
+b.300 dimostrare di avere all’attivo almeno 200 ore di volo su aliante; nel computo possono essere incluse fino a 100 ore di volo
 su aeroplano o elicottero;
-301
+298
 
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-302 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+299 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-303 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+300 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-82
+80
 
 Licenze del personale aeronavigante
 
 748.222.1
 
-b.bis304 produrre un estratto dal casellario giudiziale centrale svizzero;
-c.305 essere raccomandato da un istruttore di volovelisti che si
-impegna a controllare la formazione del candidato;
-d.306 essere annunciato dalla scuola di volo a vela che lo ha preparato e presso cui può assolvere la pratica prescritta;
-e.307 aver superato l’esame di capacità per l’ammissione al corso
+b.bis301 produrre un estratto dal casellario giudiziale centrale svizzero;
+c.302 essere raccomandato da un istruttore di volovelisti che si impegna a controllare la formazione del candidato;
+d.303 essere annunciato dalla scuola di volo a vela che lo ha preparato e presso cui può assolvere la pratica prescritta;
+e.304 aver superato l’esame di capacità per l’ammissione al corso
 d’istruttori di volovelisti;
-f.308 aver partecipato con successo a un corso d’istruttori di volovelisti organizzato o delegato e controllato dall’Ufficio e aver
+f.305 aver partecipato con successo a un corso d’istruttori di volovelisti organizzato o delegato e controllato dall’UFAC e aver
 terminato la pratica prescritta.
 2 Le condizioni stabilite al capoverso 1 lettere a a c devono risultare
 
 adempiute al momento dell’iscrizione.
-Art. 165309
+Art. 165306
 2. Permesso
 temporaneo
 
@@ -6028,7 +5854,7 @@ speciali per gli
 istruttori di volo
 a motore
 
-L’Ufficio stabilisce le condizioni che devono essere adempiute da un
+L’UFAC stabilisce le condizioni che devono essere adempiute da un
 istruttore di volo a motore per conseguire il permesso d’istruttore di
 volovelisti; esso tiene conto dell’esperienza del candidato nell’istruzione di piloti di aeroplano.
 Art. 167
@@ -6041,12 +5867,12 @@ del titolare
 valida di volovelista, se soddisfa alle condizioni dell’articolo 15 capoverso 1 è autorizzato a:
 a.
 
+301
+302
+303
 304
 305
 306
-307
-308
-309
 
 istruire allievi piloti per il conseguimento della licenza di volovelista;
 
@@ -6063,7 +5889,7 @@ Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1�
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-83
+81
 
 748.222.1
 
@@ -6074,10 +5900,9 @@ b.
 istruire volovelisti per il conseguimento dell’estensione al volo
 con passeggeri;
 
-c.310 istruire volovelisti al volo acrobatico semplice, se è titolare
+c.307 istruire volovelisti al volo acrobatico semplice, se è titolare
 dell’estensione al volo acrobatico, nonché all’alta acrobazia se
-è stato lui stesso formato a tale effetto o se è titolare di una
-licenza di pilota d’aeroplano estesa al volo acrobatico;
+è stato lui stesso formato a tale effetto o se è titolare di una licenza di pilota d’aeroplano estesa al volo acrobatico;
 d.
 
 istruire volovelisti al volo strumentale (volo nelle nubi) e a
@@ -6086,10 +5911,8 @@ un’estensione valida per il volo strumentale (volo nelle nubi);
 
 e.
 
-istruire allievi volovelisti su motoveleggiatore e a formare
-volovelisti e piloti d’aeroplano per il conseguimento
-dell’estensione al volo per motoveleggiatore, se la sua licenza
-è estesa a questo genere di volo;
+istruire allievi volovelisti su motoveleggiatore e a formare volovelisti e piloti d’aeroplano per il conseguimento dell’estensione al volo per motoveleggiatore, se la sua licenza è estesa a
+questo genere di volo;
 
 f.
 
@@ -6100,41 +5923,39 @@ rimorchiare alianti.
 2 Egli è autorizzato a istruire in doppio comando soltanto se è titolare
 
 di un’estensione valida per il volo con passeggeri.
-Art. 168311
+Art. 168308
 5. Rinnovo
 
 1 Per il rinnovo del permesso d’istruttore di volovelisti, il titolare deve
 
 provare di aver effettuato, negli ultimi 4 anni, almeno 150 voli come
 istruttore di volo su alianti o su motoveleggiatori, di cui 50 voli durante gli ultimi 2 anni. Inoltre, deve aver seguito con successo un corso di
-perfezionamento o di ripetizione organizzato o riconosciuto dall’Ufficio.312
+perfezionamento o di ripetizione organizzato o riconosciuto
+dall’UFAC.309
 2 È sufficiente agli istruttori di volo a vela di provare che hanno effet-
 
 tuato 75 voli in questa attività durante gli ultimi 4 anni, di cui 25 voli
 durante gli ultimi 2 anni:
 
-310
+307
 
 a.
 
-se sono titolari di un permesso valido d’istruttore di volo a
-motore, o
+se sono titolari di un permesso valido d’istruttore di volo a motore, o
 
 b.
 
 se dispongono di un’esperienza di volo di almeno 700 ore su
-aliante o motoveleggiatore; nel computo di queste possono
-essere incluse fino a 350 ore di volo su aeroplano o elicottero,
-o
+aliante o motoveleggiatore; nel computo di queste possono essere incluse fino a 350 ore di volo su aeroplano o elicottero, o
 
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-311 Nuovo testo giusta il n. I dell’O del DATEC del 27 dic. 1976, in vigore dal 1° mag. 1977
+308 Nuovo testo giusta il n. I dell’O del DATEC del 27 dic. 1976, in vigore dal 1° mag. 1977
 (RU 1977 733).
-312 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+309 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-84
+82
 
 Licenze del personale aeronavigante
 
@@ -6142,16 +5963,16 @@ c.
 
 748.222.1
 
-se hanno effettuato almeno 200 ore su aliante o motoveleggiatore durante gli ultimi 4 anni; nel computo di queste possono essere incluse fino a 100 ore di volo su aeroplano o elicottero.313
+se hanno effettuato almeno 200 ore su aliante o motoveleggiatore durante gli ultimi 4 anni; nel computo di queste possono essere incluse fino a 100 ore di volo su aeroplano o elicottero.310
 
 3 Il rinnovo del permesso d’istruttore di volovelisti per candidati che
 
 non possono portare le prove richieste ai capoversi 1 e 2 è disciplinato
-secondo le istruzioni dell’Ufficio.
+secondo le istruzioni dell’UFAC.
 
 F. Licenza di radiotelefonista di volo e materia teorica
-«radiotelefonia»314
-Art. 169315
+«radiotelefonia»311
+Art. 169312
 1 Per conseguire la licenza di radiotelefonista di volo, il candidato deve
 I. Licenza di
 radiotelefonista
@@ -6172,7 +5993,7 @@ all’articolo 171.
 
 licenza di radiotelefonista di volo deve essere conforme alle
 norme dell’Unione internazionale delle telecomunicazioni (UIT).
-Art. 170316
+Art. 170313
 
 2. Esame teorico
 
@@ -6208,24 +6029,24 @@ navigazione.
 
 2 Sono fatte salve le disposizioni dell’articolo 28 capoverso 3bis.
 
-313
+310
 
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-314 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+311 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-315 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+312 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-316 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+313 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-85
+83
 
 748.222.1
 
 Aviazione
 
-Art. 171317
+Art. 171314
 3. Esame pratico
 
 1 L’esame pratico comprende una prova al suolo, durante la quale il
@@ -6235,7 +6056,7 @@ candidato deve dimostrare di essere in grado di garantire le comunicazioni radio
 
 Art. 172
 4. Diritti
-del titolare318
+del titolare315
 
 Il titolare di una licenza di radiotelefonista di volo è autorizzato a far
 uso della radiotelefonia a bordo d’aeromobili per stabilire le comunicazioni necessarie con i servizi della circolazione aerea.
@@ -6246,12 +6067,12 @@ esercitazione
 
 1 Per il rinnovo della licenza di radiotelefonista di volo, il titolare deve
 
-Art. 173319
+Art. 173316
 ripetere l’esame conformemente all’articolo 171.
 2 Il titolare di una licenza di radiotelefonista di volo è obbligato a
 
 tenersi a un livello di esercitazione sufficiente.
-Art. 174320
+Art. 174317
 II. Materia
 teorica
 «radiotelefonia»
@@ -6272,7 +6093,7 @@ b.
 aver superato l’esame pratico in lingua inglese conformemente
 all’articolo 171.
 
-Art. 175321
+Art. 175318
 1 Dopo il rilascio di una licenza menzionata nell’articolo 174, il titolab. Diritti del
 titolare e rinnovo
 
@@ -6280,13 +6101,13 @@ re che ha superato l’esame di radiotelefonia internazionale (UIT) è
 autorizzato a far uso della radiotelefonia a bordo di aeromobili per le
 comunicazioni con i servizi di controllo della circolazione aerea.
 
+314
+315
+316
 317
 318
-319
-320
-321
 
-86
+84
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
@@ -6307,7 +6128,7 @@ Licenze del personale aeronavigante
 
 volovelista, pilota d’aerostato, navigatore o meccanico di volo scaduta
 da più di 2 anni deve ripetere l’esame pratico conformemente all’articolo 171.
-Art. 176322
+Art. 176319
 2. Radiotelefonia
 in una lingua
 ufficiale
@@ -6316,8 +6137,7 @@ a. Condizioni
 Un titolare che svolge una formazione per il conseguimento di una
 licenza di pilota d’aeroplano, pilota d’elicottero, volovelista o pilota
 d’aerostato può sostenere la materia teorica di radiotelefonia anche in
-una lingua ufficiale. A tale scopo deve adempiere le condizioni
-seguenti:
+una lingua ufficiale. A tale scopo deve adempiere le condizioni seguenti:
 a.
 
 aver superato l’esame teorico conformemente all’articolo 170
@@ -6327,7 +6147,7 @@ b.
 
 aver superato l’esame pratico in lingua tedesca, francese o italiana conformemente all’articolo 176a.
 
-Art. 176a323
+Art. 176a320
 b. Esame pratico
 
 1 L’esame pratico consiste in una prova al suolo, durante la quale il
@@ -6336,7 +6156,7 @@ candidato deve dimostrare di essere in grado di garantire le comunicazioni radio
 2 L’esame al suolo consiste in un volo simulato corrispondente alla
 
 categoria per la quale il candidato si è annunciato.
-Art 176b324
+Art 176b321
 1 Dopo il rilascio di una licenza menzionata nell’articolo 176, il titolac. Diritti del
 titolare e rinnovo
 
@@ -6353,22 +6173,22 @@ quali è stato superato l’esame pratico conformemente all’articolo
 volovelista o pilota d’aerostato scaduta da più di 2 anni deve ripetere
 l’esame pratico conformemente all’articolo 176a.
 
-322
+319
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-323 Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+320 Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-324 Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+321 Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-87
+85
 
 748.222.1
 
 Aviazione
 
-Art. 177325
+Art. 177322
 
 G. Licenze di navigatore
 Art. 178
@@ -6380,7 +6200,7 @@ il conseguimento
 
 Per conseguire una licenza temporanea di navigatore, il richiedente
 deve soddisfare alle esigenze generali degli articoli 2 a 5 e aver superato l’esame teorico.
-Art. 179326
+Art. 179323
 1 L’esame teorico, il cui grado di difficoltà corrisponde all’attività di
 
 un navigatore, comprende le materie seguenti:
@@ -6436,10 +6256,10 @@ navigatore
 1. Condizioni per
 il conseguimento
 
-325
-326
+322
+323
 
-88
+86
 
 Per conseguire una licenza di navigatore, il richiedente deve soddisfare
 le esigenze generali degli articoli 2 a 5 e, inoltre, adempiere le condizioni seguenti:
@@ -6527,7 +6347,7 @@ essere raccomandato da un’impresa svizzera di trasporti aerei.
 istruttore di navigatori è autorizzato a dirigere e sorvegliare
 l’istruzione di aspiranti navigatori.
 
-89
+87
 
 748.222.1
 
@@ -6542,8 +6362,8 @@ volo
 1. Condizioni per
 il conseguimento
 
-Per conseguire una licenza temporanea di meccanico di volo, il candidato deve soddisfare alle esigenze generali degli articoli 2 a 5 e, inoltre, aver seguito un corso d’istruzione di meccanico di volo riconosciuto dall’Ufficio e aver superato l’esame teorico.
-Art. 188327
+Per conseguire una licenza temporanea di meccanico di volo, il candidato deve soddisfare alle esigenze generali degli articoli 2 a 5 e, inoltre, aver seguito un corso d’istruzione di meccanico di volo riconosciuto dall’UFAC e aver superato l’esame teorico.
+Art. 188324
 
 2. Esame teorico
 
@@ -6597,9 +6417,9 @@ di volo
 1. Condizioni per
 il conseguimento
 
-327
+324
 
-90
+88
 
 Per conseguire una licenza di meccanico di volo, il richiedente deve
 soddisfare le esigenze generali degli articoli 2 a 5 e, inoltre, adempiere
@@ -6638,7 +6458,7 @@ reattori o almeno 150 ore di volo su un aeromobile con motori alternativi, nel c
 Art. 192
 perito; esso concerne i metodi usuali di lavoro del meccanico di volo e
 le procedure d’emergenza applicabili in caso d’avaria.
-2 L’Ufficio può consentire che l’esame avvenga interamente o parzial-
+2 L’UFAC può consentire che l’esame avvenga interamente o parzial-
 
 mente al suolo su un apparecchio d’allenamento da esso riconosciuto.
 Art. 193
@@ -6648,8 +6468,7 @@ del titolare
 Il titolare di una licenza di meccanico di volo ha il diritto:
 a.
 
-d’esercitare le funzioni di meccanico di volo su aeromobili
-iscritti nella sua licenza, a condizione che ne conosca l’equipaggiamento installato a bordo e le prescrizioni d’impiego;
+d’esercitare le funzioni di meccanico di volo su aeromobili iscritti nella sua licenza, a condizione che ne conosca l’equipaggiamento installato a bordo e le prescrizioni d’impiego;
 
 b.
 
@@ -6685,7 +6504,7 @@ volo su questi tipi d’aeromobile durante almeno 50 ore e aver
 superato, sempre a bordo di quest’ultimi, l’esame pratico in
 presenza di un perito.
 
-91
+89
 
 748.222.1
 
@@ -6727,39 +6546,31 @@ funzioni di meccanico di volo, in modo autonomo, durante almeno
 200 ore.
 2 L’attività pratica di 200 ore può essere sostituita con un corso rico-
 
-nosciuto dall’Ufficio inerente a un tipo d’aeromobile determinato.
+nosciuto dall’UFAC inerente a un tipo d’aeromobile determinato.
 
 I. Licenze di piloti di aerostato
-Art. 198328
+Art. 198325
 1 Per conseguire la licenza di pilota di aerostato, il candidato deve
 I. Licenza di
 pilota di
 soddisfare i requisiti generali di cui agli articoli 2–5.
 aerostato
 1. Condizioni per 2
-Per il rilascio di una tessera d’allievo di cui all’articolo 4 capoverso 1
-il conseguimento
+L’idoneità medica dei piloti di aerostato è verificata in base ai requiil conseguimento
+siti stabiliti nel regolamento JAR-FCL 3326 per il rilascio di un certifi-
 
-è verificata l’idoneità medica dei piloti di aerostato in base ai requisiti
-stabiliti nel regolamento JAR-FCL 3329 per il rilascio di un certificato
-medico di 2a classe.
-3 In singoli casi l’Ufficio può dispensare il candidato da determinati
+cato medico di 2a classe.327
+3 In singoli casi l’UFAC può dispensare il candidato da determinati
 
 requisiti se:
 
+325
+326
+327
 328
+329
 
-Nuovo testo giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
-(RU 2009 741).
-329 Non è pubblicato nella RU e non tradotto. Può essere consultato presso l’Ufficio federare
-dell’aviazione civile (UFAC), 3003 Berna (www.bazl.admin.ch) oppure ordinato dietro
-pagamento presso il servizio competente delle Joint Aviation Authorties.
-
-92
-
-Licenze del personale aeronavigante
-
-748.222.1
+90
 
 a.
 
@@ -6767,8 +6578,22 @@ a.
 
 b.
 
-sono soddisfatti i requisiti minimi previsti dalle norme330
-dell’OACI riportate nell’allegato I alla Convenzione del 7 dicembre 1944331 relativa all’aviazione civile internazionale.
+sono soddisfatti i requisiti minimi previsti dalle norme328
+dell’OACI riportate nell’allegato I alla Convenzione del 7 dicembre 1944329 relativa all’aviazione civile internazionale.
+
+Nuovo testo giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
+(RU 2009 741).
+Il regolamento JAR-FCL 3 non è pubblicato nella RU e non è tradotto. Può essere
+consultato presso l’UFAC, 3003 Berna (www.bazl.admin.ch).
+Nuovo testo giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
+Questi documenti si possono ordinare o ottenere tramite abbonamento presso librerie o
+presso l’OACI (www.icao.int).
+RS 0.748.0
+
+Licenze del personale aeronavigante
+
+748.222.1
 
 4 Il candidato deve inoltre:
 
@@ -6786,27 +6611,21 @@ c.
 
 aver superato l’esame di capacità.
 
-Art. 199332
+Art. 199330
 2. Prova
 dell’istruzione
 
 1 Il candidato deve provare di avere all’attivo almeno 12 ascensioni in
 
 aerostato di una durata media di 2 ore, di cui almeno una solo a bordo,
-e 20 atterraggi durante gli ultimi 3 anni.333
+e 20 atterraggi durante gli ultimi 3 anni.331
 2 L’istruzione deve estendersi su almeno 8 giorni; essa si svolgerà con-
 
-formemente alle istruzioni dell’Ufficio.
-Art. 200334
+formemente alle istruzioni dell’UFAC.
+Art. 200332
 3. Esame di
 capacità
 a. Esame teorico
-
-330
-331
-332
-333
-334
 
 1 L’esame teorico, il cui grado di difficoltà corrisponde all’attività di
 
@@ -6843,22 +6662,6 @@ h.
 
 fondamenti di volo;
 
-Questi documenti si possono ordinare o ottenere tramite abbonamento presso librerie o
-presso l’OACI (www.icao.int).
-RS 0.748.0
-Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
-(RU 1985 1908).
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-
-93
-
-748.222.1
-
-Aviazione
-
 i.
 
 radiotelefonia internazionale (UIT) conformemente all’articolo
@@ -6866,21 +6669,36 @@ radiotelefonia internazionale (UIT) conformemente all’articolo
 
 2 Sono fatte salve le disposizioni dell’articolo 28 capoverso 3bis.
 
-Art. 201335
+330
+
+Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+(RU 1985 1908).
+331 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+332 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+
+91
+
+748.222.1
+
+Aviazione
+
+Art. 201333
 b. Esame pratico
 
 L’esame pratico comprende un’ascensione in aerostato della durata di
 almeno 2 ore, con un perito a bordo, durante la quale il candidato
 pilota l’aerostato in modo autonomo e dirige personalmente tutti i
 lavori di preparazione e di piegatura.
-Art. 202336
+Art. 202334
 
 4. Diritti
 del titolare
 
 Il titolare della licenza di pilota di aerostato è autorizzato a prendere
 passeggeri a bordo.
-Art. 203337
+Art. 203335
 
 5. Rinnovo
 
@@ -6892,7 +6710,7 @@ ultimi 12 mesi.
 2 Le ascensioni in palloni ad aria calda possono essere computate fino
 
 a concorrenza della metà dell’allenamento richiesto.
-Art. 204338
+Art. 204336
 6.
 Autorizzazione
 per pallone ad
@@ -6904,40 +6722,40 @@ licenza di pilota d’aerostato se il candidato dimostra che nel corso dei
 durata media di un’ora e 6 atterraggi.
 2 L’istruzione deve estendersi su almeno 2 giorni; essa si svolgerà con-
 
-formemente alle istruzioni dell’Ufficio.
+formemente alle istruzioni dell’UFAC.
 3 L’istruttore deve certificare che il candidato padroneggia il riempi-
 
 mento, l’equipaggiamento, la sgonfiatura e la piegatura nonché il pilotaggio dei palloni ad aria calda, sia in teoria che in pratica.
 4 Chi è autorizzato a pilotare palloni ad aria calda ha diritto a prendere
 
 passeggeri a bordo.
-335
+
+333
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
+334 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+(RU 1985 1908).
+335 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+(RU 1985 1908).
 336 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-337 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
-(RU 1985 1908).
-338 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
-(RU 1985 1908).
 
-94
+92
 
 Licenze del personale aeronavigante
 
 748.222.1
 
-Art. 205339
+Art. 205337
 1 Per conseguire la licenza di pilota di pallone ad aria calda, il candida-
 
 to deve soddisfare i requisiti generali di cui agli articoli 2–5.
-2 Per il rilascio di una tessera d’allievo di cui all’articolo 4 capoverso 1
+2 L’idoneità medica dei piloti di pallone ad aria calda è verificata in
 
-sono verificate le condizioni per l’idoneità medica dei piloti di pallone
-ad aria calda in base ai requisiti stabiliti nel regolamento JAR-FCL
-3340 per il rilascio di un certificato medico di 2a classe.
-3 In singoli casi l’Ufficio può dispensare il candidato da determinati
+base ai requisiti stabiliti nel regolamento JAR-FCL 3338 per il rilascio
+di un certificato medico di 2a classe.339
+3 In singoli casi l’UFAC può dispensare il candidato da determinati
 
 requisiti se:
 a.
@@ -6946,8 +6764,8 @@ a.
 
 b.
 
-sono soddisfatti i requisiti minimi previsti dalle norme341
-dell’OACI riportate nell’allegato I alla Convenzione del 7 dicembre 1944342 relativa all’aviazione civile internazionale.
+sono soddisfatti i requisiti minimi previsti dalle norme340
+dell’OACI riportate nell’allegato I alla Convenzione del 7 dicembre 1944341 relativa all’aviazione civile internazionale.
 
 4 Il candidato deve inoltre:
 
@@ -6966,31 +6784,32 @@ c.
 
 aver superato l’esame di capacità.
 
-Art. 206343
+Art. 206342
 2. Prova
 dell’istruzione
 
 1 Il candidato deve provare di avere all’attivo almeno 16 ascensioni in
 
 pallone ad aria calda di una durata media di un’ora, di cui almeno una
-solo a bordo, e 20 atterraggi.344
+solo a bordo, e 20 atterraggi.343
 2 L’istruzione deve estendersi su almeno 10 giorni; essa si svolgerà
 
-conformemente alle istruzioni dell’Ufficio.
+conformemente alle istruzioni dell’UFAC.
 
+337
+338
 339
 340
-
 341
 342
 343
-344
 
 Nuovo testo giusta il n. I dell’O del DATEC del 16 feb. 2009, in vigore dal 1° mar. 2009
 (RU 2009 741).
-Non pubblicato nella RU e non tradotto. Può essere consultato presso l’Ufficio federare
-dell’aviazione civile (UFAC), 3003 Berna (www.bazl.admin.ch) oppure ordinato dietro
-pagamento presso il servizio competente delle Joint Aviation Authorties.
+Il regolamento JAR-FCL 3 non è pubblicato nella RU e non è tradotto. Può essere
+consultato presso l’UFAC, 3003 Berna (www.bazl.admin.ch).
+Nuovo testo giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
 Questi documenti si possono ordinare o ottenere tramite abbonamento presso librerie o
 presso l’OACI (www.icao.int).
 RS 0.748.0
@@ -6999,13 +6818,13 @@ Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-95
+93
 
 748.222.1
 
 Aviazione
 
-Art. 207345
+Art. 207344
 3. Esame di
 capacità
 a. Esame teorico
@@ -7052,21 +6871,21 @@ radiotelefonia internazionale (UIT) conformemente all’articolo
 
 2 Sono fatte salve le disposizioni dell’articolo 28 capoverso 3bis.
 
-Art. 208346
+Art. 208345
 b. Esame pratico
 
 L’esame pratico comprende un’ascensione in pallone ad aria calda
 della durata di almeno 1 ora, con un perito a bordo, durante la quale il
 candidato pilota il pallone in modo autonomo e dirige personalmente
 tutti i lavori di preparazione e di piegatura.
-Art. 209347
+Art. 209346
 
 4. Diritti
 del titolare
 
 Il titolare di una licenza di pilota di pallone ad aria calda è autorizzato
 a prendere passeggeri a bordo.
-Art. 210348
+Art. 210347
 
 5. Rinnovo
 
@@ -7078,24 +6897,24 @@ luogo durante gli ultimi 12 mesi.
 2 Le ascensioni in aerostato possono essere computate fino a concor-
 
 renza della metà dell’allenamento richiesto.
-345
+344
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-346 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+345 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
+346 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+(RU 1985 1908).
 347 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-348 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
-(RU 1985 1908).
 
-96
+94
 
 Licenze del personale aeronavigante
 
 748.222.1
 
-Art. 211349
+Art. 211348
 6.
 Autorizzazione
 per aerostati
@@ -7107,14 +6926,14 @@ corso degli ultimi due anni, sotto la sorveglianza di un istruttore debitamente 
 media di 2 ore e 6 atterraggi.
 2 L’istruzione deve estendersi su almeno 2 giorni; essa si svolgerà con-
 
-formemente alle istruzioni dell’Ufficio.
+formemente alle istruzioni dell’UFAC.
 3 L’istruttore deve certificare che il candidato padroneggia il riempi-
 
 mento, l’equipaggiamento, la sgonfiatura e la piegatura nonché il pilotaggio degli aerostati, sia in teoria che in pratica.
 4 Chi è autorizzato a pilotare aerostati ha diritto a prendere passeggeri
 
 a bordo.
-Art. 212350
+Art. 212349
 III. Estensioni
 1. Ascensioni
 notturne
@@ -7125,14 +6944,14 @@ Per conseguire l’estensione della sua licenza alle ascensioni notturne,
 il candidato deve, dal momento in cui è titolare della licenza di pilota
 di pallone, aver effettuato almeno 2 ascensioni notturne in aerostato o
 pallone ad aria calda sotto la sorveglianza di un pilota di pallone autorizzato ad eseguire siffatte ascensioni e aver pilotato ogni volta il pallone in modo autonomo durante almeno un’ora e aver determinato correttamente la sua posizione.
-Art. 213351
+Art. 213350
 
 b. Diritti
 del titolare
 
 Il titolare di una licenza estesa alle ascensioni notturne è autorizzato ad
 effettuarle in modo autonomo.
-Art. 214352
+Art. 214351
 
 2. Istruttore di
 piloti di
@@ -7141,15 +6960,15 @@ Condizioni per il
 conseguimento e
 diritti del titolare
 
+348
 349
 350
 351
 352
-353
 
 1 Per conseguire un permesso d’istruttore di piloti d’aerostato, il
 
-candidato deve adempiere le condizioni seguenti:353
+candidato deve adempiere le condizioni seguenti:352
 a.
 
 essere titolare di una licenza di pilota d’aerostato da almeno
@@ -7166,7 +6985,7 @@ Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-97
+95
 
 748.222.1
 
@@ -7200,11 +7019,11 @@ adempite al momento dell’iscrizione al corso.
 3 I titolari del permesso d’istruttore di piloti di palloni ad aria calda
 
 ottengono il permesso d’istruttore di piloti d’aerostato se adempiono le
-condizioni di cui al capoverso 1 lettera b.354
+condizioni di cui al capoverso 1 lettera b.353
 4 Il titolare di un permesso d’istruttore di piloti d’aerostato è autoriz-
 
-zato a istruire allievi piloti d’aerostato.355
-Art. 215356
+zato a istruire allievi piloti d’aerostato.354
+Art. 215355
 3. Istruttore di
 piloti di pallone
 ad aria calda.
@@ -7214,7 +7033,7 @@ diritti del titolare
 
 1 Per conseguire un permesso d’istruttore di piloti di palloni ad aria
 
-calda, il candidato deve adempiere le condizioni seguenti:357
+calda, il candidato deve adempiere le condizioni seguenti:356
 a.
 
 essere titolare di una licenza di pilota di pallone ad aria calda
@@ -7247,18 +7066,18 @@ dimostrare durante un esame di capacità di conoscere approfonditamente le mater
 
 adempite al momento dell’iscrizione al corso.
 
-354
+353
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-355 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+354 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
-356 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
+355 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 1985, in vigore dal 1° gen. 1986
 (RU 1985 1908).
-357 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+356 Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
 (RU 1997 1393).
 
-98
+96
 
 Licenze del personale aeronavigante
 
@@ -7267,25 +7086,29 @@ Licenze del personale aeronavigante
 3 I titolari del permesso d’istruttore di piloti d’aerostato ottengono il
 
 permesso d’istruttore di piloti di palloni ad aria calda se adempiono le
-condizioni di cui al capoverso 1 lettera b.358
+condizioni di cui al capoverso 1 lettera b.357
 4 Il titolare di un permesso d’istruttore di piloti di palloni ad aria calda
 
-è autorizzato a istruire allievi piloti di palloni ad aria calda.359
-Art. 215a360
+è autorizzato a istruire allievi piloti di palloni ad aria calda.358
+Art. 215a359
 4. Rinnovo
 
 Per il rinnovo del permesso d’istruttore di piloti d’aerostato, il titolare
 deve provare di aver seguito con successo un corso di perfezionamento
-organizzato o riconosciuto dall’Ufficio.
+organizzato o riconosciuto dall’UFAC.
 Art. 216
 
 IV. Dirigibili
 
-L’Ufficio stabilisce in ogni singolo caso le condizioni richieste per la
+L’UFAC stabilisce in ogni singolo caso le condizioni richieste per la
 condotta di dirigibili.
 
-K.361 Licenza di paracadutista
-Art. 217 a 227362
+K. Licenza di paracadutista360
+Art. 217361
+Chiunque viola uno degli obblighi di cui agli articoli 34 e 35 della
+presente ordinanza è punito in virtù dell’articolo 91 capoverso 1 lettera
+i della legge federale del 21 dicembre 1948 sulla navigazione aerea.
+Art. 218 a 227362
 
 L. Disposizioni finali
 Art. 228
@@ -7293,9 +7116,36 @@ I. Abrogazione
 di disposizioni
 anteriori
 
-Il regolamento dell’11 dicembre 1969363 concernente i titoli del personale aeronavigante è abrogato.
-Art. 229364
+357
+358
+359
+360
+361
+362
+363
 
+Il regolamento dell’11 dicembre 1969363 concernente i titoli del personale aeronavigante è abrogato.
+
+Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+Nuovo testo giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
+Nuovo testo giusta il n. I 5 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
+Abrogati dal n. I dell’O del DATEC dell’11 nov. 1985 (RU 1985 1908).
+[RU 1969 1163, 1972 1811]
+
+97
+
+748.222.1
+
+Aviazione
+
+Art. 229364
 II. Disposizioni
 transitorie
 
@@ -7305,54 +7155,24 @@ svolgimento degli esami di capacità è disciplinato nel modo
 seguente:
 a.
 
-358
-359
-360
-361
-362
-363
-364
-
 fino al 31 dicembre 1997, tutti gli esami di capacità per il conseguimento, l’estensione o il rinnovo di una licenza sono svolti
 secondo le vecchie prescrizioni;
-
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-Introdotto dal n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-Abrogata (i) dal n. I dell’O del DATEC dell’11 nov. 1985 (RU 1985 1908).
-Abrogata (i) dal n. I dell’O del DATEC dell’11 nov. 1985 (RU 1985 1908).
-[RU 1969 1163, 1972 1811]
-Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
-(RU 1997 1393).
-
-99
-
-748.222.1
-
-Aviazione
 
 b.
 
 a partire dal 1° gennaio 1998, tutti gli esami di capacità si
-svolgono secondo le nuove prescrizioni, ad eccezione degli
-esami o esami parziali sostenuti e non superati menzionati nella lettera a che, secondo le vecchie prescrizioni, possono essere
+svolgono secondo le nuove prescrizioni, ad eccezione degli esami o esami parziali sostenuti e non superati menzionati nella
+lettera a che, secondo le vecchie prescrizioni, possono essere
 ripetuti al più tardi fino al 30 giugno 1998;
 
 c.
 
-gli esami teorici superati secondo le vecchie prescrizioni
-restano validi conformemente all’articolo 32, ma a partire dal
-1° luglio 1998 le materie d’esame mancanti devono essere
-ricuperate secondo le nuove prescrizioni;
+gli esami teorici superati secondo le vecchie prescrizioni restano validi conformemente all’articolo 32, ma a partire dal 1° luglio 1998 le materie d’esame mancanti devono essere ricuperate secondo le nuove prescrizioni;
 
 d.
 
-gli esami pratici superati secondo le vecchie prescrizioni
-restano validi conformemente all’articolo 32, ma al più tardi
-fino al 30 giugno 1998.
+gli esami pratici superati secondo le vecchie prescrizioni restano validi conformemente all’articolo 32, ma al più tardi fino al
+30 giugno 1998.
 
 1bis I corsi di formazione per l’ottenimento delle licenze JAR-FCL, che
 hanno avuto inizio prima del 1° luglio 1999 per i piloti d’aeroplano e
@@ -7361,12 +7181,14 @@ presente ordinanza a condizione che siano portati a termine rispettivamente entr
 2 Fatte salve le disposizioni del capoverso 1, le prescrizioni in vigore
 
 prima della modifica sono applicabili:
+
+364
+
 a.
 
 fino al 30 giugno 1998 per conseguire qualsiasi licenza di volo,
-ad eccezione della licenza di pilota professionale di prima classe, non più rilasciata con l’entrata in vigore della presente
-modifica, a condizione che l’istruzione sia iniziata prima del
-31 dicembre 1997 secondo le vecchie direttive di formazione;
+ad eccezione della licenza di pilota professionale di prima classe, non più rilasciata con l’entrata in vigore della presente modifica, a condizione che l’istruzione sia iniziata prima del 31
+dicembre 1997 secondo le vecchie direttive di formazione;
 
 b.
 
@@ -7374,27 +7196,25 @@ fino al 30 giugno 1999:
 1. per le condizioni di rinnovo prescritte nell’ambito dei vari
 permessi d’istruttore (svolgimento di un corso di perfezionamento o di ripetizione);
 2. per l’applicazione dei limiti d’età stabiliti dall’articolo 17
-capoversi 4 e 5 per i titolari di un’autorizzazione a effettuare transizioni o introduzioni e di un’autorizzazione a
-istruire piloti nella tecnica degli atterraggi in montagna
-(aeroplano).
+capoversi 4 e 5 per i titolari di un’autorizzazione a effettuare transizioni o introduzioni e di un’autorizzazione a i-
 
-3 Dopo il 30 giugno 1999, il titolare di una licenza di pilota privato,
-
-rilasciata in base al diritto previgente, riceve una licenza ristretta di
-pilota privato, se al momento del suo rinnovo non può dimostrare di:
-
-365
-
-100
-
-Introdotto giusta l’art. 13 del DATEC del 14 apr. 1999 concernente le licenze JAR-FCL
-per piloti d’aeroplano e d’elicottero (RS 748.222.2). Nuovo testo giusta il n. II dell’O del
+Nuovo testo giusta il n. I dell’O del DATEC del 14 apr. 1997, in vigore dal 1° lug. 1997
+(RU 1997 1393).
+365 Introdotto giusta l’art. 13 del DATEC del 14 apr. 1999 concernente le licenze JAR-FCL
+per piloti d’aeroplano e d’elicottero (RU 1999 1449). Nuovo testo giusta il n. II dell’O del
 DATEC del 7 dic. 2006 (RU 2006 5369).
+
+98
 
 Licenze del personale aeronavigante
 
 748.222.1
 
+struire piloti nella tecnica degli atterraggi in montagna (aeroplano).
+3 Dopo il 30 giugno 1999, il titolare di una licenza di pilota privato,
+
+rilasciata in base al diritto previgente, riceve una licenza ristretta di
+pilota privato, se al momento del suo rinnovo non può dimostrare di:
 a.
 
 essere in possesso di una licenza di radiotelefonista di volo
@@ -7453,7 +7273,7 @@ b non sono adempite.
 Nuovo testo giusta il n. I dell’O del DATEC del 18 apr. 2000 (RU 2000 1435).
 Introdotto dal n. I dell’O del DATEC del 18 apr. 2000 (RU 2000 1435).
 
-101
+99
 
 748.222.1
 
@@ -7465,13 +7285,13 @@ torizzazione a pilotare un tipo d’aeroplano plurimotore omologato per
 un equipaggio di più persone, conservano tale diritto e possono effettuare transizioni su un altro tipo d’aeroplano, con peso ed equipaggiamento analoghi a quello iscritto nella loro licenza di pilota, senza
 dover superare dapprima l’esame teorico di pilota di linea prescritto
 nell’articolo 87 capoverso 1.
-6 In singole circostanze, al fine di evitare casi di rigore, l’Ufficio può
+6 In singole circostanze, al fine di evitare casi di rigore, l’UFAC può
 
 stabilire disposizioni derogative o completive.
 Art. 230
 III. Entrata
 in vigore
 
-102
+100
 
 La presente ordinanza entra in vigore il 1° maggio 1975.
