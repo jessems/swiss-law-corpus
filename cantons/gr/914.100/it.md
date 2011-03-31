@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "914.100"
 title: "Veterinärverordnung"
 lang: "it"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/51665/it"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/51666/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9786"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ Se l'attività deve svolgersi nell'ambito di uno studio associato, vanno
 indicati gli altri titolari di un'autorizzazione all'esercizio di professioni
 veterinarie, nonché la forma giuridica della collaborazione.
 
-1.1.2009
+1.7.2011
 
 1
 
@@ -133,7 +133,7 @@ palpazione dell'utero;
 Art. 12
 Sono vietate in particolare tutte le visite ad animali da inseminare e da non
 inseminare ai sensi di una visita globale autonoma degli organi sessuali,
-1.1.2009
+1.7.2011
 
 Ordinanza sulla veterinaria (OVet)
 
@@ -195,7 +195,7 @@ L'esame è superato se la media dei voti delle due prove è di almeno 4
 3
 L'esito dell'esame viene comunicato per iscritto.
 
-1.1.2009
+1.7.2011
 
 3
 
@@ -273,7 +273,7 @@ Per il resto fa stato per analogia l'articolo 22.
 Art. 24
 I medicamenti devono essere conservati in un luogo inaccessibile a terzi e
 conformemente alle indicazioni di conservazione del produttore.
-1.1.2009
+1.7.2011
 
 Ordinanza sulla veterinaria (OVet)
 
@@ -287,6 +287,10 @@ registri (inventario, annotazioni sul flusso delle merci, ecc.). Essa deve
 essere titolare di un'autorizzazione per il commercio al dettaglio.
 2
 Se non viene designata una persona competente, tutti i titolari di un'autorizzazione per il commercio al dettaglio sono responsabili per la conservazione e la tenuta dei registri.
+Art. 25a 1)
+L'impiego di medicamenti mediante cerbottana o altre armi narcotizzanti Applicazione a
+può avvenire solo per scopi diagnostici. In merito a eventuali eccezioni distanza
+decide il veterinario competente in accordo con l'Ufficio.
 
 IV.
 
@@ -317,22 +321,26 @@ Art. 29
 Il trasporto dei rifiuti di origine animale al centro regionale di raccolta Trasporto al
 spetta in linea di principio ai proprietari. Nel caso della selvaggina, esso centro di raccolta
 spetta agli organi di vigilanza sulla caccia.
-Art. 30
-Quanto raccolto dal centro comunale di raccolta deve essere periodica- Centro comunale
-mente trasportato al centro regionale di raccolta oppure consegnato al di raccolta
-servizio di raccolta. Le spese sono a carico del comune.
+1) Testo giusta DG del 22 febbraio 2011; entrato in vigore il 1° aprile 2011
 
-1.1.2009
+1.7.2011
 
 5
 
 914.100
 
+Ordinanza sulla veterinaria (OVet)
+
+Centro comunale
+di raccolta
+
+Art. 30
+Quanto raccolto dal centro comunale di raccolta deve essere periodicamente trasportato al centro regionale di raccolta oppure consegnato al
+servizio di raccolta. Le spese sono a carico del comune.
+
 Servizio di ritiro
 di carcasse
 animali
-
-Ordinanza sulla veterinaria (OVet)
 
 Art. 31
 1
@@ -366,44 +374,43 @@ V.
 
 Protezione degli animali
 
-Art. 34
-1
 Esame delle
-L'iscrizione da parte del veterinario dell'effettivo può avvenire soltanto
-competenze per la dopo che il detentore di animali ha effettuato la decornazione o la castradecornazione e la
-zione di almeno cinque casi ciascuna sotto la supervisione del veterinario
+competenze per la
+decornazione e la
 castrazione
 1. Notifica da
-dell'effettivo.
 parte del
-2
 veterinario
-Con la sua iscrizione il veterinario dell'effettivo conferma che il detendell'effettivo
-tore di animali dispone delle competenze pratiche necessarie per effettuare
-gli interventi conformemente alla protezione degli animali.
-Art. 35
-Le tasse d'esame di 300 franchi devono essere versate insieme all'iscrizione.
+dell'effettivo
+
+Art. 34
+1
+L'iscrizione da parte del veterinario dell'effettivo può avvenire soltanto
+dopo che il detentore di animali ha effettuato la decornazione o la castrazione di almeno cinque casi ciascuna sotto la supervisione del veterinario
+dell'effettivo.
 2
-Fino a quando non vengono versate le tasse, l'iscrizione non è considerata completa.
+Con la sua iscrizione il veterinario dell'effettivo conferma che il detentore di animali dispone delle competenze pratiche necessarie per effettuare
+gli interventi conformemente alla protezione degli animali.
 
 2. Tasse d'esame
 
 1
 
-3. Verifica
-
-Art. 36
-Il detentore di animali deve mettere alla prova le proprie competenze
-pratiche con un intervento su un animale del suo effettivo in presenza di
-
 6
 
-1.1.2009
+Art. 35
+Le tasse d'esame di 300 franchi devono essere versate insieme all'iscrizione.
+2
+Fino a quando non vengono versate le tasse, l'iscrizione non è considerata completa.
+1.7.2011
 
 Ordinanza sulla veterinaria (OVet)
 
 914.100
 
+Art. 36
+Il detentore di animali deve mettere alla prova le proprie competenze 3. Verifica
+pratiche con un intervento su un animale del suo effettivo in presenza di
 un rappresentante dell'Ufficio. Al riguardo deve essere accordata anche la
 visione del registro dei trattamenti e di altri documenti necessari.
 Art. 37
@@ -455,16 +462,15 @@ con l'estero
 guenti:
 1. redazione di certificati (p.es. certificato TRACES):
 fr. 60.–
-2. attività di controllo del veterinario, all'ora:
-fr. 140.–
-3. spese di laboratorio per animale:
-fino a fr. 100.–
-
-1.1.2009
+1.7.2011
 
 7
 
 914.100
+
+Ordinanza sulla veterinaria (OVet)
+2.
+3.
 
 Controlli
 successivi
@@ -474,7 +480,11 @@ controllo degli
 animali da
 macello
 
-Ordinanza sulla veterinaria (OVet)
+attività di controllo del veterinario, all'ora:
+spese di laboratorio per animale:
+
+fr. 140.–
+fino a fr. 100.–
 
 Art. 43
 Per controlli volti ad accertare l'eliminazione del danno vengono riscosse
@@ -527,4 +537,4 @@ sulla veterinaria 3).
 
 8
 
-1.1.2009
+1.7.2011
