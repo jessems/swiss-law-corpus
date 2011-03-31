@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Tierschutzverordnung vom 23. April 2008 (TSchV)"
 short: "TSchV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20110101-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Tierschutzverordnung
 455.1
 
 (TSchV)
-vom 23. April 2008 (Stand am 1. Januar 2011)
+vom 23. April 2008 (Stand am 1. April 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32 Absatz 1 des Tierschutzgesetzes vom 16. Dezember 20051
@@ -132,7 +132,8 @@ erfährt, Schäden aufweist, in Angst lebt oder anderweitig einen tiefgreifenden
 
 l.
 
-belastete Linie oder belasteter Stamm: Zuchtlinien oder Stämme, die belastete Mutanten umfassen oder bei deren Zucht Tiere übermässig instrumentalisiert werden;
+belastete Linie oder belasteter Stamm: Zuchtlinien oder Stämme, die
+belastete Mutanten umfassen oder bei deren Zucht Tiere übermässig instrumentalisiert werden;
 
 m. Versuchstierhaltung: Tierhaltung, die Versuchstiere hält, züchtet oder mit
 ihnen handelt;
@@ -2764,7 +2765,8 @@ b.
 
 in Versuchstierhaltungen, in denen weder gentechnisch veränderte Tiere
 nach Artikel 3 Buchstabe c der Einschliessungsverordnung vom 25. August
-199913 noch Tiere mit besonderen Ansprüchen an Betreuung und Pflege erzeugt oder gehalten werden: Tierpflegerinnen und Tierpfleger sowie Personen, die nachweislich über die verlangten Kenntnisse und Fähigkeiten zur
+199913 noch Tiere mit besonderen Ansprüchen an Betreuung und Pflege
+erzeugt oder gehalten werden: Tierpflegerinnen und Tierpfleger sowie Personen, die nachweislich über die verlangten Kenntnisse und Fähigkeiten zur
 fachgerechten Betreuung der Tiere verfügen.
 
 2 Die kantonale Behörde verordnet eine ergänzende Weiterbildung, wenn Umfang
@@ -4301,16 +4303,20 @@ ins Ausland transportiert werden.
 4 Für Tiertransporte im Verkehr mit Sömmerungsbetrieben im angrenzenden Aus-
 
 land gilt Absatz 1 nicht.
-Art. 175
+Art. 17518
 
 Durchfuhr von Tieren
 
-Rinder, Schafe, Ziegen und Schweine dürfen nur im Bahn- oder Luftverkehr durch
-die Schweiz geführt werden.
+Rinder, Schafe, Ziegen, Schweine, Schlachtpferde und Schlachtgeflügel dürfen nur
+im Bahn- oder Luftverkehr durch die Schweiz durchgeführt werden.
 
 17
+18
 
 SR 0.452
+
+Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1071).
 
 59
 
@@ -4323,7 +4329,7 @@ Art. 176
 Transport mit Flugzeugen
 
 Für den Transport von Tieren mit Flugzeugen sind die anerkannten Regeln der
-Technik, wie sie insbesondere in der Norm der IATA18 festgehalten sind, zu berücksichtigen.
+Technik, wie sie insbesondere in der Norm der IATA19 festgehalten sind, zu berücksichtigen.
 
 8. Kapitel: Töten und Schlachten von Tieren
 1. Abschnitt: Allgemeine Bestimmungen
@@ -4346,7 +4352,7 @@ b.
 
 die Betäubung und das Entbluten der Tiere in Schlachtanlagen.
 
-3 Personen mit einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG19 als
+3 Personen mit einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG20 als
 
 Metzgerin oder Metzger sowie als Fleischfachfrau oder Fleischfachmann mit Wahlbereich Gewinnung sind von der Ausbildung nach Absatz 2 befreit.
 4 Personen mit einer landwirtschaftlichen Ausbildung nach Artikel 194 sind von der
@@ -4376,8 +4382,8 @@ Tötungsmethoden
 
 Das BVET kann nach Anhörung der kantonalen Behörden die zulässigen Tötungsmethoden für bestimmte Tierarten oder für besondere Zwecke festlegen.
 
-18
 19
+20
 
 60
 
@@ -4638,7 +4644,7 @@ Art. 188
 Tierärzte beim Vollzug der Tierschutzgesetzgebung in den Schlachtbetrieben.
 2 Die Untersuchungen und Kontrollen sind koordiniert mit der Schlachttier- und der
 
-Fleischuntersuchung nach der Verordnung vom 23. November 200520 über das
+Fleischuntersuchung nach der Verordnung vom 23. November 200521 über das
 Schlachten und die Fleischkontrolle durchzuführen.
 3 Für die amtliche Überwachung des Vollzugs der Tierschutzgesetzgebung im Rah-
 
@@ -4679,7 +4685,7 @@ Tierhalter anbieten.
 
 a.
 
-20
+21
 
 64
 
@@ -4787,7 +4793,7 @@ Landwirtschaftliche Berufe
 a.
 
 die Ausbildung als Landwirtin oder Landwirt mit eidgenössischem Berufsattest nach Artikel 37 oder mit eidgenössischem Fähigkeitszeugnis nach
-Artikel 38 BBG21;
+Artikel 38 BBG22;
 
 b.
 
@@ -4820,25 +4826,25 @@ Tierpflegeberufe
 Als Tierpflegerinnen und Tierpfleger im Sinne dieser Verordnung gelten Personen
 mit:
 
-21
 22
 23
 24
+25
 
 66
 
 a.
 
-einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG22;
+einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG23;
 
 b.
 
 einem Fähigkeitsausweis nach der Verordnung des EVD vom 22. August
-198623 über den Erwerb des Fähigkeitsausweises für Tierpfleger;
+198624 über den Erwerb des Fähigkeitsausweises für Tierpfleger;
 
 c.
 
-einem Fähigkeitsausweis des BVET, der vor 1998 ausgestellt wurde24.
+einem Fähigkeitsausweis des BVET, der vor 1998 ausgestellt wurde25.
 SR 412.10
 SR 412.10
 [AS 1986 1511. AS 2008 4303 Art. 70]
@@ -4856,7 +4862,7 @@ Als Ausbildung in einem Fischereiberuf gelten:
 a.
 
 die Ausbildung als Berufsfischerin oder Berufsfischer mit eidgenössischem
-Fachausweis nach Artikel 42 BBG25;
+Fachausweis nach Artikel 42 BBG26;
 
 b.
 
@@ -4907,7 +4913,7 @@ Zoofachhandel nach Artikel 103 Buchstabe b und veröffentlicht die Liste der ane
 
 Aus- und Weiterbildungen beauftragen. Pflichtenheft und Qualitätskriterien sind im
 Leistungsauftrag zu umschreiben.
-25
+26
 
 SR 412.10
 
@@ -5027,7 +5033,7 @@ c.
 
 einer anderen Organisation, die den Nachweis erbringt, dass sie über die für
 die Ausbildung qualifizierten Lehrkräfte verfügt und dass eine nach der
-Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199626 akkreditierte Organisation eine externe Qualitätskontrolle durchführt.
+Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199627 akkreditierte Organisation eine externe Qualitätskontrolle durchführt.
 
 Art. 206
 
@@ -5040,7 +5046,7 @@ entspricht, den die Praktikantin oder der Praktikant zu betreuen beabsichtigt.
 2 Der Praktikant oder die Praktikantin muss direkt durch die für die Betreuung der
 
 Tiere verantwortliche Person angewiesen werden.
-26
+27
 
 SR 946.512
 
@@ -5076,15 +5082,15 @@ Amtsverordnungen und zentrales Informationssystem
 1 Das BVET kann Amtsverordnungen technischer Art erlassen.
 2 Es kann die zuständigen kantonalen Behörden verpflichten, die Bewilligungen und
 
-Ergebnisse der amtlichen Kontrollen in das zentrale Informationssystem nach Artikel 54a TSG27 einzugeben.28
+Ergebnisse der amtlichen Kontrollen in das zentrale Informationssystem nach Artikel 54a TSG28 einzugeben.29
 3 Es erstellt die Vorlagen für die in dieser Verordnung vorgesehenen Formulare.
 4 Die
 
 Formularvorlage für Bewilligungsgesuche und Meldungen sieht folgende
 Angaben vor:
 
-27
 28
+29
 
 70
 
@@ -5134,7 +5140,7 @@ Kantonale Vollzugsorgane
 2 Der Kanton setzt die für einen wirksamen Vollzug erforderliche Anzahl ausge-
 
 bildeter Personen ein. Die Ausbildung richtet sich nach der Verordnung vom
-24. Januar 200729 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst.
+24. Januar 200730 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst.
 Art. 211
 
 Kaution
@@ -5161,22 +5167,22 @@ aussetzungen dafür nicht mehr erfüllt sind oder die Bedingungen und Auflagen t
 Mahnung nicht eingehalten werden.
 3 Vorbehalten bleiben die Massnahmen nach den Artikeln 23 und 24 TSchG.
 
-Art. 212a30
+Art. 212a31
 
 Eingabe von Tierhalteverboten ins Informationssystem
 
 Die zuständigen kantonalen Behörden sorgen dafür, dass Tierhalteverbote nach
-Artikel 23 TSchG in das zentrale Informationssystem nach Artikel 54a TSG31 eingegeben werden.
-Art. 212b32
+Artikel 23 TSchG in das zentrale Informationssystem nach Artikel 54a TSG32 eingegeben werden.
+Art. 212b33
 
 Mitteilung kantonaler Strafentscheide
 
 Die kantonalen Behörden teilen dem BVET sämtliche Strafentscheide und Einstellungsverfügungen mit, die nach der Tierschutzgesetzgebung ergangen sind.
 
-29
 30
 31
 32
+33
 
 SR 916.402
 Eingefügt durch Art. 26 der V vom 29. Okt. 2008 über das Informationssystem für den
@@ -5215,14 +5221,14 @@ die Tierhaltungen, in denen bei den Kontrollen im Vorjahr Mängel festgestellt w
 
 2 Die Koordination der Kontrollen richtet sich nach der Verordnung vom 14. No-
 
-vember 200733 über die Koordination der Inspektionen auf Landwirtschaftsbetrieben.
+vember 200734 über die Koordination der Inspektionen auf Landwirtschaftsbetrieben.
 3 Die kantonale Fachstelle erstellt jährlich nach Vorgabe des BVET einen Bericht
 
 über ihre Kontrolltätigkeit und über die verfügten Massnahmen.
 4 Die zuständigen kantonalen Behörden sorgen dafür, dass die Ergebnisse der amt-
 
 lichen Kontrollen in Nutztierbeständen in das zentrale Informationssystem nach
-Artikel 54a TSG34 eingegeben werden.
+Artikel 54a TSG35 eingegeben werden.
 5 Private Dritte dürfen nur dann mit Kontrollen beauftragt werden, wenn sie von der
 
 Schweizerischen Akkreditierungsstelle nach ISO/IEC 17020 für den betreffenden
@@ -5246,8 +5252,8 @@ kann das Kontrollintervall auf höchstens drei Jahre verlängert werden. Tierbö
 Tierausstellungen und Kleintiermärkte, an denen mit Tieren gehandelt wird, sowie
 die Verwendung von Tieren in der Werbung sind stichprobenweise zu kontrollieren.
 
-33
 34
+35
 
 72
 
@@ -5368,7 +5374,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden in Anhang 6 geregelt.
 2. Abschnitt: Übergangs- und Ausnahmebestimmungen
 Art. 221
 
-Übergangsbestimmung der Änderung vom 27. Juni 200135
+Übergangsbestimmung der Änderung vom 27. Juni 200136
 
 Für die am 1. September 2001 bestehenden Wildtierhaltungen gilt mit Ausnahme
 von Gehegen für Aras, Kakadus und grossen Leguanen für die bestehenden Gehege
@@ -5385,9 +5391,9 @@ eines Landwirtschaftsbetriebs bzw. als Halterin oder Halter von Tieren nach Arti
 31 Absatz 4 erfasst waren, müssen für die Tierhaltung die Ausbildung nach Artikel 31 Absätze 1 und 4 nicht nachholen.
 2 Personen, die am 1. September 2008 nachweislich Leiterinnen oder Leiter eines
 
-Betriebs zur gewerbsmässigen Haltung von Pferden waren, müssen den Ausbildungsnachweis nach Artikel 31 Absatz 5 nicht erbringen.36
-35
+Betriebs zur gewerbsmässigen Haltung von Pferden waren, müssen den Ausbildungsnachweis nach Artikel 31 Absatz 5 nicht erbringen.37
 36
+37
 
 74
 
@@ -5448,7 +5454,7 @@ Ziffer II/4 treten am 1. Januar 2009 in Kraft.
 
 75
 
-Anhang 137
+Anhang 138
 (Art. 10)
 
 455.1
@@ -5557,7 +5563,7 @@ Bereinigt gemäss Ziff. II der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 
 
 cm
 
-37
+38
 
 Jungtiere
 
@@ -5834,8 +5840,6 @@ cm
 22
 23
 
-79
-
 –
 –
 –
@@ -5847,6 +5851,62 @@ m2
 4
 5
 6
+
+79
+
+1
+
+–
+–
+–
+
+0,35
+0,25
+–
+–
+–
+
+–
+–
+–
+
+18
+
+–
+–
+–
+
+0,60
+0,40
+–
+–
+–
+
+–
+–
+–
+
+27
+
+–
+–
+–
+
+0,75
+0,50
+–
+–
+–
+
+–
+–
+–
+
+30
+
+Diese Masse gelten für Schweine, die in Gruppen von ausschliesslich gleichaltrigen Tieren gehalten werden.
+
+Anmerkungen zu Tabelle 3 – Schweine (ausgenommen Minipigs)
 
 Am 1. Juli 1997 bestehende Abferkelbuchten
 Nach dem 1. Juli 1997 eingerichtete Abferkelbuchten
@@ -5887,59 +5947,11 @@ cm
 1 Fressplatz
 11 Fressplatzbreite pro Tier bei Gruppenhaltung
 
-–
-–
-–
-
-0,35
-0,25
-–
-–
-–
-
-–
-–
-–
-
-18
-
-–
-–
-–
-
-0,60
-0,40
-–
-–
-–
-
-–
-–
-–
-
-27
-
 25–60 kg
 
 15–25 kg
 
 bis 15 kg
-
-–
-–
-–
-
-0,75
-0,50
-–
-–
-–
-
-–
-–
-–
-
-30
 
 –
 –
@@ -6043,11 +6055,8 @@ Tierschutzverordnung
 
 2
 
-1
-
 455.1
 
-Diese Masse gelten für Schweine, die in Gruppen von ausschliesslich gleichaltrigen Tieren gehalten werden.
 Für am 1. September 2008 bestehende Fressplätze genügen 40 cm.
 Bei der Verwendung von Abschrankungen, die in die Bucht hineinragen, muss die lichte Weite bei neu eingerichteten Fressplätzen an der engsten Stelle
 mindestens 45 cm betragen.
@@ -6063,8 +6072,6 @@ Davon müssen mindestens 2,25 m2 dem Liegebereich von Sau und Ferkeln zugeordnet
 muss in dem von der Sau begehbaren Bereich eine zusammenhängende Liegefläche von mindestens 1,2 m2 mit einer Mindestbreite von 65 cm und einer
 Mindestlänge von 125 cm vorhanden sein. Die Mindestbreite von Abferkelbuchten muss 150 cm betragen. Buchten, die schmaler als 170 cm sind, dürfen in
 den hinteren 150 cm der Bucht keine Einrichtungen aufweisen.
-
-Anmerkungen zu Tabelle 3 – Schweine (ausgenommen Minipigs)
 
 Natur- und Heimatschutz
 
@@ -7244,13 +7251,13 @@ wird. Der weitere Platzbedarf richtet sich nach der Grösse der anderen Tiere.
 
 B.
 
-38
+39
 
 Die Flächen- und Raummasse legen die kleinste jeweils zulässige Gehegegrösse fest. Die Gehege dürfen auch nicht kleiner sein, wenn
 weniger als die in den Tabellen genannte Zahl von Tieren (n) darin gehalten wird. Abtrenngehege, die die Mindestanforderungen nicht
 vollumfänglich erfüllen, dürfen nur für die kurzfristige Haltung von Tieren verwendet werden.
 
-Anhang 238
+Anhang 239
 (Art. 10)
 
 455.1
@@ -11629,10 +11636,10 @@ d)
 
 120
 
-41
+42
 
-39
 40
+41
 
 2
 2
@@ -11815,16 +11822,16 @@ Für Gruppen bis zu n Tieren
 
 d)
 
-Grosse Riesenschlangen41
+Grosse Riesenschlangen42
 Anakondas, Eunectes spp.
 
 Bodenbewohnende Grosswarane
-aus trockenen Gebieten39
+aus trockenen Gebieten40
 Bodenbewohnende Grosswarane
 aus halbtrockenen Gebieten,
 V. bengalensis, V. komodoensis, V. nebulosus
 Baumbewohnende Grosswarane
-aus feuchten Gebieten40
+aus feuchten Gebieten41
 Halbaquatisch lebende Grosswarane,
 Varanus niloticus, V. ornatus, V. salvator
 Wasserwarane, Varanus mertensi
@@ -12043,14 +12050,14 @@ d)
 d)
 d)
 
-Alligatoren, Gaviale, Kaimane, Krokodile43
+Alligatoren, Gaviale, Kaimane, Krokodile44
 
 Tuatara, Sphenodon spp.
 
 122
 
-42
 43
+44
 
 2
 2
@@ -12058,7 +12065,7 @@ Tuatara, Sphenodon spp.
 d)
 d)
 
-Seitenwindende Vipern und Grubenottern42
+Seitenwindende Vipern und Grubenottern43
 Baumbewohnende Vipern und Grubenottern,
 Viperidae, Viperinae und Crotalinae
 Wassermokassinotter, Agkistrodon piscivorus
@@ -13361,14 +13368,14 @@ Tabelle 4
 
 455.1
 
-Anhang 444
+Anhang 445
 (Art. 165 Abs. 1 Bst. f)
 
 455.1
 
 140
 
-44
+45
 
 Bereinigt gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 2979).
 
@@ -13663,14 +13670,14 @@ Tabelle 3
 
 455.1
 
-Anhang 545
+Anhang 546
 (Art. 225)
 
 455.1
 
 144
 
-45
+46
 
 Bereinigt gemäss Ziff. I der V vom 25. Juni 2008 (AS 2008 2979) und Ziff. II der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 565).
 
@@ -14842,13 +14849,13 @@ Anhang 6
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Tierschutzverordnung vom 27. Mai 198146 wird aufgehoben.
+Die Tierschutzverordnung vom 27. Mai 198147 wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…47
+…48
 
-46
 47
+48
 
 156
 

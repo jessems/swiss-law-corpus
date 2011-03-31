@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordinanza del 23 aprile 2008 sulla protezione degli animali (OPAn)"
 short: "OPAn"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20110101-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione degli animali
 455.1
 
 (OPAn)
-del 23 aprile 2008 (Stato 1° gennaio 2011)
+del 23 aprile 2008 (Stato 1° aprile 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 32 capoverso 1 della legge federale del 16 dicembre 20051
@@ -213,13 +213,14 @@ Detenzione adeguata degli animali
 
 corporee o nel comportamento e che la loro facoltà di adattamento non sia messa
 alla prova in modo eccessivo.
+2 I ricoveri e i parchi devono essere provvisti di luoghi adeguati in cui gli animali
 
+possano alimentarsi, abbeverarsi, urinare e defecare, di luoghi coperti in cui possano
 2
 
 Nuova espr. giusta il n. 1 dell'all. 2 all'O del 1° set. 2010 concernente il sistema
 d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore
-dal 1° gen. 2011 (RU 2010 3953). Di detta modifica é tenuto conto in tutto il presente
-testo.
+dal 1° gen. 2011 (RU 2010 3953). Di detta mod. é tenuto conto in tutto il presente testo.
 
 3
 
@@ -227,9 +228,6 @@ testo.
 
 Protezione della natura e del paesaggio
 
-2 I ricoveri e i parchi devono essere provvisti di luoghi adeguati in cui gli animali
-
-possano alimentarsi, abbeverarsi, urinare e defecare, di luoghi coperti in cui possano
 riposarsi e ritirarsi, di materiali che permettano loro di soddisfare le esigenze comportamentali tipiche della specie, di dispositivi per la cura del corpo e di ambienti
 climatizzati.
 3 L’alimentazione e la cura sono adeguati se, alla luce delle esperienze acquisite e
@@ -2264,8 +2262,11 @@ RS 916.401
 Protezione della natura e del paesaggio
 
 soggiorna per la prima volta, se necessario tenendo conto del permesso
-d’importazione dell’UFV.Art. 95
+d’importazione dell’UFV.
+Art. 95
+
 Condizioni per il rilascio dell’autorizzazione
+
 1 L’autorizzazione può essere rilasciata soltanto se:
 
 a.
@@ -4309,27 +4310,32 @@ periodo.
 4 Il capoverso 1 non si applica al trasporto di animali verso aziende d’estivazione
 
 situate nei Paesi esteri limitrofi.
-Art. 175
+Art. 17520
 
 Transito di animali
 
-Il transito di bovini, ovini, caprini e suini in Svizzera è limitato al traffico ferroviario
-o aereo.
-Art. 176
+Il transito di bovini, ovini, caprini, suini, cavalli da macello e pollame da macello in
+Svizzera è limitato al traffico ferroviario o aereo.
 
-Trasporto aereo
-
-Per il trasporto di animali per via aerea occorre tenere conto delle disposizioni
-tecniche riconosciute, in particolare di quelle contenute nella normativa IATA20.
 19
+20
 
 RS 0.452
+Nuovo testo giusta il n. I dell'O dell'11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1071).
 
 59
 
 455.1
 
 Protezione della natura e del paesaggio
+
+Art. 176
+
+Trasporto aereo
+
+Per il trasporto di animali per via aerea occorre tenere conto delle disposizioni
+tecniche riconosciute, in particolare di quelle contenute nella normativa IATA21.
 
 Capitolo 8: Abbattimento e macellazione di animali
 Sezione 1: Disposizioni generali
@@ -4353,7 +4359,7 @@ b.
 
 lo stordimento e il dissanguamento degli animali negli impianti di macellazione.
 
-3 Per le persone con un attestato federale di capacità secondo l’articolo 38 LFPr21
+3 Per le persone con un attestato federale di capacità secondo l’articolo 38 LFPr22
 
 come macellaia/macellaio o macellaia-salumiere/macellaio-salumiere con l’indirizzo
 di specializzazione «Produzione» non è richiesta la formazione di cui al capoverso 2.
@@ -4385,16 +4391,8 @@ Metodi di uccisione
 Dopo aver consultato le autorità cantonali, l’UFV può stabilire i metodi di uccisione
 ammessi per determinate specie animali o per particolari scopi.
 
-Sezione 2: Trattamento degli animali
-Art. 180
-
-Consegna
-
-1 Se l’ispezione sanitaria ante mortem viene effettuata nell’impianto di macella-
-
-zione, il veterinario ufficiale controlla alla consegna lo stato di cura e di salute degli
-20
 21
+22
 
 60
 
@@ -4406,6 +4404,14 @@ Protezione degli animali. O
 
 455.1
 
+Sezione 2: Trattamento degli animali
+Art. 180
+
+Consegna
+
+1 Se l’ispezione sanitaria ante mortem viene effettuata nell’impianto di macella-
+
+zione, il veterinario ufficiale controlla alla consegna lo stato di cura e di salute degli
 animali. Devono essere controllati anche la densità di occupazione dei veicoli di
 trasporto e le loro attrezzature.
 2 Nelle aziende in cui in genere il veterinario ufficiale non è presente al momento
@@ -4453,6 +4459,13 @@ sera e la mattina da una persona designata dall’azienda di macellazione.
 8 I cavalli devono essere macellati subito dopo la consegna se non esistono infra-
 
 strutture adeguate per un ricovero rispettoso.
+
+61
+
+455.1
+
+Protezione della natura e del paesaggio
+
 Art. 182
 
 Conduzione degli animali
@@ -4463,13 +4476,6 @@ della specie. Possono essere impiegati mezzi ausiliari di conduzione soltanto se
 l’animale condotto può allontanarsi per evitare l’azione dello strumento.
 2 L’impiego di dispositivi elettrici di conduzione va limitato allo stretto necessario.
 3 Le corsie devono permettere di condurre gli animali con riguardo.
-
-61
-
-455.1
-
-Protezione della natura e del paesaggio
-
 4 Gli impianti di trasporto devono essere organizzati e gestiti in modo da evitare
 
 dolori e ferite agli animali.
@@ -4545,6 +4551,10 @@ per struzioniformi:
 – proiettile captivo nel cervello,
 – elettronarcosi;
 
+455.1
+
+Protezione degli animali. O
+
 h.
 
 per selvaggina
@@ -4568,10 +4578,6 @@ per decapodi:
 
 – elettronarcosi,
 – distruzione meccanica del cervello.
-
-Protezione degli animali. O
-
-455.1
 
 2 Dopo aver consultato le autorità cantonali, l’UFV può ammettere altri metodi di
 stordimento.
@@ -4619,6 +4625,13 @@ Dissanguamento
 
 principali nella regione del collo. Deve avvenire il più rapidamente possibile dopo lo
 stordimento e finché l’animale è incosciente.
+
+63
+
+455.1
+
+Protezione della natura e del paesaggio
+
 2 Fino
 
 al sopraggiungere della morte per dissanguamento, gli animali soggetti
@@ -4631,12 +4644,6 @@ va immediatamente sospeso.
 altre operazioni di macellazione se non dopo la morte dell’animale.
 5 Dopo lo stordimento i pesci possono essere eviscerati anziché dissanguati.
 
-63
-
-455.1
-
-Protezione della natura e del paesaggio
-
 Sezione 4:
 Coordinamento dei compiti di controllo nelle aziende di macellazione
 Art. 188
@@ -4647,7 +4654,7 @@ macellazione.
 2 Le ispezioni e i controlli devono essere effettuati in coordinazione con il controllo
 
 degli animali da macello e il controllo delle carni secondo l’ordinanza del
-23 novembre 200522 concernente la macellazione e il controllo delle carni.
+23 novembre 200523 concernente la macellazione e il controllo delle carni.
 3 Per la sorveglianza ufficiale dell’esecuzione della legislazione sulla protezione
 
 degli animali nell’ambito della macellazione non sono riscossi emolumenti.
@@ -4676,6 +4683,16 @@ Obbligo di aggiornamento, perfezionamento
 1 Devono seguire i corsi di aggiornamento per almeno quattro giorni sull’arco di
 
 quattro anni:
+23
+
+64
+
+RS 817.190
+
+Protezione degli animali. O
+
+455.1
+
 a.
 
 i guardiani di animali;
@@ -4691,17 +4708,6 @@ le persone che offrono corsi di formazione per detentori di animali riconosciuti
 2 Devono seguire un corso di aggiornamento per almeno un giorno sull’arco di tre
 
 anni:
-
-22
-
-64
-
-RS 817.190
-
-Protezione degli animali. O
-
-455.1
-
 a.
 
 gli autisti delle imprese di commercio e di trasporto di bestiame, il personale
@@ -4757,17 +4763,16 @@ c.
 un corso riconosciuto dall’UFV che trasmetta conoscenze o competenze
 specialistiche;
 
-2 È considerata specialistica una formazione che fornisce le conoscenze necessarie
-
-per accudire gli animali, illustrando a tal fine le loro esigenze, il loro comportamento
-e il modo di trattarli.
-
 65
 
 455.1
 
 Protezione della natura e del paesaggio
 
+2 È considerata specialistica una formazione che fornisce le conoscenze necessarie
+
+per accudire gli animali, illustrando a tal fine le loro esigenze, il loro comportamento
+e il modo di trattarli.
 Art. 193
 
 Attestato di formazione
@@ -4805,7 +4810,7 @@ Professioni agricole
 a.
 
 la formazione di agricoltrice o agricoltore con certificato federale di formazione pratica di cui all’articolo 37 o con attestato federale di capacità di cui
-all’articolo 38 LFPr23;
+all’articolo 38 LFPr24;
 
 b.
 
@@ -4838,8 +4843,7 @@ Guardiani di animali
 
 Ai sensi della presente ordinanza si intendono per guardiani di animali le persone
 titolari di:
-
-23
+24
 
 66
 
@@ -4851,16 +4855,16 @@ Protezione degli animali. O
 
 a.
 
-un attestato federale di capacità di cui all’articolo 38 LFPr24;
+un attestato federale di capacità di cui all’articolo 38 LFPr25;
 
 b.
 
-un certificato di capacità secondo l’ordinanza del DFE del 22 agosto 198625
+un certificato di capacità secondo l’ordinanza del DFE del 22 agosto 198626
 concernente l’ottenimento del certificato di capacità di guardiano d’animali;
 
 c.
 
-un certificato di capacità rilasciato dall’UFV prima del 199826.
+un certificato di capacità rilasciato dall’UFV prima del 199827.
 
 Art. 196
 
@@ -4870,7 +4874,7 @@ Rientrano nelle professioni legate alla pesca le formazioni seguenti:
 a.
 
 la formazione di pescatrice o pescatore professionista con attestato federale
-di capacità di cui all’articolo 42 LFPr27;
+di capacità di cui all’articolo 42 LFPr28;
 
 b.
 
@@ -4908,10 +4912,10 @@ rispettoso degli animali.
 
 della formazione.
 
-24
 25
 26
 27
+28
 
 RS 412.10
 [RU 1986 1511. RU 2008 4303 art. 70]. Vedi ora l’O del 5 set. 2008 concernente le
@@ -5034,7 +5038,7 @@ Requisiti per i centri di formazione
 
 Le formazioni di cui all’articolo 203 possono essere offerte da:
 
-28
+29
 
 a.
 
@@ -5048,7 +5052,7 @@ c.
 
 un’altra organizzazione che dimostri di avere il personale docente qualificato
 per impartire tale formazione e che un’organizzazione accreditata secondo
-l’ordinanza del 17 giugno 199628 sull’accreditamento e sulla designazione
+l’ordinanza del 17 giugno 199629 sull’accreditamento e sulla designazione
 esegue un controllo esterno di qualità.
 
 RS 946.512
@@ -5099,14 +5103,14 @@ Ordinanze dell’Ufficio federale e sistema informatico centrale
 2 Esso può obbligare le autorità cantonali competenti a inserire le autorizzazioni e i
 
 risultati dei controlli ufficiali nel sistema informatico centrale di cui all’articolo 54a
-LFE29.30
+LFE30.31
 3 Esso redige i modelli per i formulari previsti nella presente ordinanza.
 4 Il modello di formulario per le domande di autorizzazione e le notifiche contiene i
 
 dati seguenti:
 
-29
 30
+31
 
 70
 
@@ -5154,7 +5158,7 @@ Organi esecutivi cantonali
 1 Il veterinario cantonale dirige il servizio specializzato cantonale.
 2 Il Cantone impiega persone formate in numero tale da assicurare un’esecuzione
 
-efficace. La formazione si basa sull’ordinanza del 24 gennaio 200731 concernente la
+efficace. La formazione si basa sull’ordinanza del 24 gennaio 200732 concernente la
 formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel
 Servizio veterinario pubblico.
 Art. 211
@@ -5181,17 +5185,17 @@ sono più adempiuti oppure se, nonostante avvertimento, le condizioni e gli oner
 sono rispettati.
 3 Sono fatti salvi i provvedimenti di cui agli articoli 23 e 24 LPAn.
 
-Art. 212a32
+Art. 212a33
 
 Inserimento nel sistema informatico dei divieti di tenere animali
 
 Le autorità cantonali competenti provvedono affinché i divieti di tenere animali di
 cui all’articolo 23 LPAn vengano inseriti nel sistema informatico centrale secondo
-l’articolo 54a LFE33.
+l’articolo 54a LFE34.
 
-31
 32
 33
+34
 
 RS 916.402
 Introdotto dall’art. 26 dell’O del 29 ott. 2008 concernente il Sistema d’informazione per
@@ -5204,7 +5208,7 @@ RS 916.40
 
 Protezione della natura e del paesaggio
 
-Art. 212b34
+Art. 212b35
 
 Comunicazione di decisioni penali cantonali
 
@@ -5235,14 +5239,14 @@ c.
 le detenzioni di animali in cui durante i controlli dell’anno precedente sono
 state riscontrate carenze.
 
-2 Il coordinamento dei controlli è retto dall’ordinanza del 14 novembre 200735 sul
+2 Il coordinamento dei controlli è retto dall’ordinanza del 14 novembre 200736 sul
 coordinamento dei controlli delle aziende agricole.
 3 Il servizio specializzato cantonale redige annualmente, secondo le disposizioni
 
 dell’UFV, un rapporto sulla propria attività di controllo e sulle misure disposte.
 4 Le autorità cantonali competenti provvedono affinché i risultati dei controlli uffi-
 
-ciali eseguiti negli effettivi degli animali da reddito siano inseriti nel sistema informatico centrale di cui all’articolo 54a LFE36.
+ciali eseguiti negli effettivi degli animali da reddito siano inseriti nel sistema informatico centrale di cui all’articolo 54a LFE37.
 5 Un istituto privato può essere incaricato di eseguire controlli unicamente se è
 
 accreditato dal Servizio di accreditamento svizzero secondo la norma ISO/IEC
@@ -5263,9 +5267,9 @@ di animali da compagnia, pensioni o rifugi per animali
 1 L’autorità cantonale controlla i commerci zoologici almeno una volta all’anno. Se
 
 due controlli consecutivi non hanno dato adito a contestazioni, l’intervallo tra i
-34
 35
 36
+37
 
 72
 
@@ -5389,7 +5393,7 @@ L’abrogazione e la modifica del diritto previgente sono disciplinate nell’al
 Sezione 2: Disposizioni transitorie e derogatorie
 Art. 221
 
-Disposizione transitoria della modifica del 27 giugno 200137
+Disposizione transitoria della modifica del 27 giugno 200138
 
 Per le detenzioni di animali selvatici esistenti il 1° settembre 2001, per i parchi e i
 bacini esistenti – a eccezione dei parchi per ara, cacatua e iguane di grossa taglia – è
@@ -5408,9 +5412,9 @@ animali.
 2 Le persone in grado di dimostrare che il 1° settembre 2008 erano registrate come
 
 gestori di un’azienda di detenzione professionale di cavalli non devono presentare
-l’attestato di formazione di cui all’articolo 31 capoverso 5.38
-37
+l’attestato di formazione di cui all’articolo 31 capoverso 5.39
 38
+39
 
 74
 
@@ -5468,7 +5472,7 @@ entrano in vigore il 1° gennaio 2009.
 
 75
 
-Allegato 139
+Allegato 140
 (art. 10)
 
 455.1
@@ -5482,7 +5486,7 @@ cm
 
 76
 
-39
+40
 
 –
 –
@@ -6424,16 +6428,56 @@ Categoria animale
 
 Protezione della natura e del paesaggio
 
-83
+m2
+
+Superficie per cavallo
+Box singoli1, 2 o di gruppo1, 3, 4
+Valori di tolleranza5
+Superficie di riposo nella stalla con diversi spazi1,3,4,6
+m2
+m2
+m2
+
+Altezza dei locali nel settore dei cavalli
+
+2
+
+–
+4
+
+5,5
+
+< 120 cm
+
+Altezza al garrese
 
 1
+11
+12
+13
 
-m2
+Cavallo
+
+Categoria animale
+
+83
+
 4
 
 Gli animali giovani possono essere tenuti nello stesso parco fino all’età di sei mesi.
 
+Cavalli
+
+1
+
 Osservazioni sulla tabella 6 – Lama e alpaca
+
+–
+4,5
+
+7
+
+120–134 cm
 
 Stabulazione individuale
 Superficie del riparo o della stalla
@@ -6469,93 +6513,79 @@ Categoria animale
 
 Protezione degli animali. O
 
+8
+7
+5,5
+
+134–148 cm
+
+9
+8
+6
+
+148–162 cm
+
+10,5
+9
+7,5
+
+162–175 cm
+
+12
+10,5
+8
+
+> 175 cm
+
+Tabella 7
+
 455.1
 
-m2
-m2
+84
+
+Superficie raccomandata8 per cavallo
+
+4
+
 m2
 
 Area d’uscita per cavallo3,7
 costantemente accessibile dalla stalla, superficie minima m2
-non adiacente alla stalla, superficie minima
 m2
-
-Superficie raccomandata8 per cavallo
+non adiacente alla stalla, superficie minima
 
 3
 31
 32
 
-4
+m
+m
 
-84
-
-Altezza dei locali nel settore dei cavalli
 Altezza minima
 Valori di tolleranza5
 
-2
 21
 22
 
-m2
-
-m
-m
-
-Superficie per cavallo
-Box singoli1, 2 o di gruppo1, 3, 4
-Valori di tolleranza5
-Superficie di riposo nella stalla con diversi spazi1,3,4,6
+Protezione della natura e del paesaggio
 
 12
 18
 
 1,8
 
-4
-
-5,5
-
 150
 
 –
-
-–
-
-< 120 cm
-
-Altezza al garrese
-
-1
-11
-12
-13
-
-Cavallo
-
-Categoria animale
-
-Cavalli
-
-Protezione della natura e del paesaggio
 
 14
 21
 
 1,9
 
-4,5
-
-7
-
 150
 
 –
-
-–
-
-120–134 cm
 
 150
 
@@ -6565,12 +6595,6 @@ Protezione della natura e del paesaggio
 2,1
 2,0
 
-8
-7
-5,5
-
-134–148 cm
-
 150
 
 20
@@ -6579,12 +6603,6 @@ Protezione della natura e del paesaggio
 2,3
 2,2
 
-9
-8
-6
-
-148–162 cm
-
 150
 
 24
@@ -6593,12 +6611,6 @@ Protezione della natura e del paesaggio
 2,5
 2,2
 
-10,5
-9
-7,5
-
-162–175 cm
-
 150
 
 24
@@ -6606,14 +6618,6 @@ Protezione della natura e del paesaggio
 
 2,5
 2,2
-
-12
-10,5
-8
-
-> 175 cm
-
-Tabella 7
 
 455.1
 
@@ -7402,13 +7406,13 @@ rettili e gli anfibi, la dimensione minima è definita in funzione dell’esempl
 
 B.
 
-40
+41
 
 Le superfici e i volumi indicano sempre la dimensione minima del parco. I parchi non possono essere di dimensioni inferiori neppure se vi
 è tenuto un numero di animali (n) inferiore a quello indicato nelle tabelle. I parchi divisori che non rispondono completamente ai requisiti
 minimi possono essere utilizzati soltanto per la detenzione a breve termine.
 
-Allegato 240
+Allegato 241
 (art. 10)
 
 455.1
@@ -11760,10 +11764,10 @@ d)
 
 122
 
-43
+44
 
-41
 42
+43
 
 1x0,5
 1x0,5
@@ -11899,11 +11903,11 @@ Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia am
 d)
 
 Varani terricoli di grossa taglia provenienti
-dalle zone aride41
+dalle zone aride42
 Varani terricoli di grossa taglia provenienti
 da zone semiaride
 V. bengalensis, V. komodoensis, V. nebulosus
-Varani arboricoli provenienti da zone umide42
+Varani arboricoli provenienti da zone umide43
 Varani semiacquatici di grossa taglia
 Varanus niloticus, V. ornatus, V. salvator
 Varani acquatici, Varanus mertensi
@@ -11921,7 +11925,7 @@ d)
 Dracaena, Crocodilurus
 Tupinambis spp.
 
-Boidi di grossa taglia43
+Boidi di grossa taglia44
 Anaconde, Eunectes spp.
 
 (n)
@@ -12159,14 +12163,14 @@ d)
 d)
 d)
 
-Alligatori, gaviali, caimani, coccodrilli45
+Alligatori, gaviali, caimani, coccodrilli46
 
 Tuatara, Sphenodon spp.
 
 124
 
-44
 45
+46
 
 2
 2
@@ -12177,7 +12181,7 @@ d)
 Atractaspididae
 Vipere e crotali terricoli
 Viperidae, Viperinae e Crotalinae
-Viperidi e crotalini44
+Viperidi e crotalini45
 Viperidi e crotalini arboricoli
 Viperidae, Viperinae e Crotalinae
 Mocassino acquatico, Agkistrodon piscivorus
@@ -13477,14 +13481,14 @@ La temperatura dell’acqua deve essere compresa tra 18 °C e 22 °C.
 
 Protezione degli animali. O
 
-Allegato 446
+Allegato 447
 (art. 165 cpv. 1 lett. f)
 
 455.1
 
 142
 
-46
+47
 
 Aggiornato dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 2979).
 
@@ -13768,14 +13772,14 @@ Tabella 3
 
 455.1
 
-Allegato 547
+Allegato 548
 (art. 225)
 
 455.1
 
 146
 
-47
+48
 
 Aggiornato dal n. I dell’O del 25 giu. 2008 (RU 2008 2979) e dal n. II dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 565).
 
@@ -15050,13 +15054,13 @@ Allegato 6
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 27 maggio 198148 sulla protezione degli animali è abrogata.
+L’ordinanza del 27 maggio 198149 sulla protezione degli animali è abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-...49
+...50
 
-48
 49
+50
 
 [RU 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 all. n. 1 2063,
 2006 1427 5217 all. n. 2, 2007 1847 all. 3 n. 1]

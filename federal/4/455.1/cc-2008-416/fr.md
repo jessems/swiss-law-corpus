@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordonnance du 23 avril 2008 sur la protection des animaux (OPAn)"
 short: "OPAn"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20110101-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des animaux
 455.1
 
 (OPAn)
-du 23 avril 2008 (Etat le 1er janvier 2011)
+du 23 avril 2008 (Etat le 1er avril 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 32, al. 1, de la loi du 16 décembre 2005 sur la protection des animaux
@@ -4608,18 +4608,20 @@ l’étranger.
 4 L’al. 1 n’est pas applicable aux échanges avec les exploitations d’estivage situées
 
 dans la zone limitrophe d’un pays étranger.
-Art. 175
+Art. 17519
 
 Transit d’animaux
 
-Le transit par la Suisse de bovins, de moutons, de chèvres et de porcs n’est admis
-que par le rail ou par avion.
-
+Le transit par la Suisse de bovins, de moutons, de chèvres et de porcs, de chevaux
+d’abattage et de volailles d’abattage n’est admis que par le rail ou par avion.
 18
+19
 
 62
 
 RS 0.452
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+(RO 2011 1071).
 
 Protection des animaux. O
 
@@ -4630,7 +4632,7 @@ Art. 176
 Transport aérien
 
 En cas de transport aérien d’animaux, les règles techniques reconnues, notamment
-celles de la norme de l’IATA19, doivent être respectées.
+celles de la norme de l’IATA20, doivent être respectées.
 
 Chapitre 8
 Section 1
@@ -4660,7 +4662,7 @@ l’étourdissement et la saignée des animaux dans les abattoirs.
 
 3 Les personnes titulaires d’un certificat fédéral de capacité de boucher-charcutier,
 
-domaine à option «production de viande», conforme à l’art. 38 LFPr20 sont dispensées de la formation visée à l’al. 2.
+domaine à option «production de viande», conforme à l’art. 38 LFPr21 sont dispensées de la formation visée à l’al. 2.
 4 Les personnes qui ont une formation agricole au sens de l’art. 194 sont dispensées
 
 de la formation visée à l’al. 2, let. a.
@@ -4689,8 +4691,8 @@ Méthodes de mise à mort
 L’OVF peut fixer en accord avec les autorités cantonales les méthodes de mise à
 mort spécifiquement admises pour certaines espèces animales ou dans un but particulier.
 
-19
 20
+21
 
 Ces informations sont disponibles auprès du Service vétérinaire de frontière des aéroports
 de Zurich et de Genève et auprès de l’OVF.
@@ -4959,7 +4961,7 @@ matière d’exécution de la législation sur la protection des animaux dans le
 
 2 Les examens et les contrôles doivent être coordonnés avec les contrôles ante et
 post mortem prévus par l’ordonnance du 23 novembre 2005 concernant l’abattage
-d’animaux et le contrôle des viandes21.
+d’animaux et le contrôle des viandes22.
 3 La surveillance officielle de l’exécution de la législation sur la protection des
 
 animaux lors de l’abattage n’est pas soumise à émoluments.
@@ -4980,7 +4982,7 @@ les connaissances spécifiques requises pour détenir les animaux conformément 
 leurs besoins et les traiter de manière responsable et avec ménagement.
 2 La formation de base, la formation qualifiante et la formation continue sont spécifiées par espèces animales ou groupes d’animaux selon la similarité des besoins dans
 la manière d’être détenus ou traités.
-21
+22
 
 RS 817.190
 
@@ -5124,7 +5126,7 @@ Professions de l’agriculture
 a.
 
 la formation d’agriculteur sanctionnée par une attestation fédérale de formation professionnelle visée à l’art. 37 ou par le certificat fédéral de capacité
-visé à l’art. 38 LFPr22;
+visé à l’art. 38 LFPr23;
 
 b.
 
@@ -5143,7 +5145,7 @@ toute formation équivalente dans une profession spécialisée de l’agricultur
 
 formation professionnelle conforme aux art. 37 ou 38 LFPr qui est complétée:
 
-22
+23
 
 RS 412.10
 
@@ -5171,16 +5173,16 @@ Par gardiens d’animaux au sens de la présente ordonnance on entend les person
 titulaires:
 a.
 
-du certificat fédéral de capacité visé à l’art. 38 LFPr23;
+du certificat fédéral de capacité visé à l’art. 38 LFPr24;
 
 b.
 
 d’un certificat de capacité établi sur la base de l’ordonnance du 22 août 1986
-du DFE concernant l’obtention du certificat de capacité de gardien d’animaux24;
+du DFE concernant l’obtention du certificat de capacité de gardien d’animaux25;
 
 c.
 
-d’un certificat de capacité de l’OVF délivré avant 199825.
+d’un certificat de capacité de l’OVF délivré avant 199826.
 
 Art. 196
 
@@ -5190,7 +5192,7 @@ Par formation dans une profession de la pêche on entend:
 a.
 
 la formation pour devenir pêcheur professionnel titulaire du brevet visé à
-l’art. 42 LFPr26;
+l’art. 42 LFPr27;
 
 b.
 
@@ -5216,10 +5218,10 @@ traiter avec ménagement.
 
 théorique et de la partie pratique de la formation.
 
-23
 24
 25
 26
+27
 
 70
 
@@ -5377,7 +5379,7 @@ une organisation mandatée par le service cantonal spécialisé;
 
 c.
 
-une autre organisation qui peut justifier qu’elle dispose d’un corps enseignant qualifié pour cette formation et qu’une organisation accréditée conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation27 effectue un contrôle externe de la qualité.
+une autre organisation qui peut justifier qu’elle dispose d’un corps enseignant qualifié pour cette formation et qu’une organisation accréditée conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation28 effectue un contrôle externe de la qualité.
 
 Art. 206
 
@@ -5419,10 +5421,10 @@ Ordonnances de l’office et système d’information central
 2 Il peut obliger les autorités cantonales compétentes à enregistrer les autorisations et
 
 les résultats des contrôles officiels dans le système d’information central prévu à
-l’art. 54a de la loi du 1er juillet 1966 sur les épizooties (LFE)28.
+l’art. 54a de la loi du 1er juillet 1966 sur les épizooties (LFE)29.
 3 Il élabore les modèles de formulaires prévus dans la présente ordonnance.
-27
 28
+29
 
 RS 946.512
 RS 916.40
@@ -5479,7 +5481,7 @@ Organes d’exécution cantonaux
 
 canton institue un nombre suffisant de personnes formées pour assurer
 l’efficacité de l’exécution. La formation est régie par l’ordonnance du 24 janvier
-2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes qui travaillent dans le Service vétérinaire public29.
+2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes qui travaillent dans le Service vétérinaire public30.
 
 Art. 211
 
@@ -5502,7 +5504,7 @@ Refus et retrait d’autorisations
 animaux, à la conservation des espèces ou à la police des épizooties, ou a refusé
 d’obtempérer à une injonction de l’autorité, peut se voir refuser ou retirer une autorisation.
 
-29
+30
 
 74
 
@@ -5518,15 +5520,15 @@ sement, ne remplit plus les exigences de base ou ne respecte pas les conditions 
 charges assortissant l’autorisation.
 3 Les mesures prévues aux art. 23 et 24 LPA sont réservées.
 
-Art. 212a30
+Art. 212a31
 
 Saisie, dans le système d’information, des interdictions de détenir
 des animaux
 
 Les autorités cantonales compétentes veillent à ce que les interdictions de détenir
 des animaux selon l’art. 23 LPA soient saisies dans le système d’information central
-visé à l’art. 54a LFE31.
-Art. 212b32
+visé à l’art. 54a LFE32.
+Art. 212b33
 
 Communication des jugements pénaux cantonaux
 
@@ -5560,18 +5562,18 @@ des défauts.
 
 2 La coordination des contrôles est régie par l’ordonnance du 14 novembre 2007 sur
 
-la coordination des inspections dans les exploitations agricoles33.
+la coordination des inspections dans les exploitations agricoles34.
 3 Chaque année, le service cantonal spécialisé établit un rapport selon le modèle de
 
 l’OVF où il présente ses activités de contrôle et les décisions émises.
 4 Les autorités cantonales compétentes veillent à ce que les résultats des contrôles
 
-officiels effectués dans les troupeaux d’animaux de rente soient saisis dans le système d’information central prévu à l’art. 54a LFE34.
-30
+officiels effectués dans les troupeaux d’animaux de rente soient saisis dans le système d’information central prévu à l’art. 54a LFE35.
 31
 32
 33
 34
+35
 
 Introduit par l’art. 26 de l’O du 29 oct. 2008 concernant le Système d’information du
 Service vétérinaire public, en vigueur depuis le 1er janv. 2009 (RO 2008 5589).
@@ -5737,7 +5739,7 @@ Dispositions transitoires et dérogatoires
 
 Art. 221
 
-Dispositions transitoires relatives à la modification du 27 juin 200135
+Dispositions transitoires relatives à la modification du 27 juin 200136
 
 Les établissements détenant des animaux sauvages qui existaient le 1er septembre
 2001, exception faite des enclos pour aras, cacatoès et grands iguanes, disposent
@@ -5755,7 +5757,7 @@ agricole ou comme détenteur d’animaux au sens de l’art. 31, al. 4, ne sont 
 de rattraper la formation à la détention d’animaux prévue à l’art. 31, al. 1 et 4.
 2 Les personnes qui peuvent établir qu’elles dirigeaient le 1er septembre 2008 un
 établissement de détention professionnel de chevaux ne sont pas tenues de présenter
-d’attestation de formation visée à l’art. 31, al. 5. 36
+d’attestation de formation visée à l’art. 31, al. 5. 37
 3 Les exigences de formation auxquelles doivent satisfaire les directeurs d’expé-
 
 riences sur animaux visés à l’art. 132, et les personnes qui effectuent des expériences
@@ -5786,8 +5788,8 @@ d’anesthésier les porcelets mâles lors de leur castration
 La castration sans anesthésie des porcelets mâles âgés de moins de quatorze jours
 reste autorisée pendant un délai transitoire qui court jusqu’au 31 décembre 2009.
 
-35
 36
+37
 
 78
 
@@ -5819,7 +5821,7 @@ art. 3, deuxième phrase, 5b et 5d de l’annexe 6, ch. II/4, entrent en vigueur
 
 79
 
-Annexe 137
+Annexe 138
 (art. 10)
 
 455.1
@@ -5833,7 +5835,7 @@ cm
 
 80
 
-37
+38
 
 –
 –
@@ -7781,13 +7783,13 @@ la plus grande taille détenu dans l’enclos. Le reste de la place nécessaire 
 
 B.
 
-38
+39
 
 Les surfaces et les volumes indiqués déterminent à chaque fois la taille minimale de l’enclos. Cette taille ne peut pas être réduite, même si
 le nombre d’animaux détenus est inférieur au nombre (n) figurant sur les tableaux. Les enclos utilisés pour séparer les animaux ne peuvent
 être utilisés qu’à court terme lorsqu’ils ne remplissent pas entièrement les exigences.
 
-Annexe 238
+Annexe 239
 (art. 10)
 
 455.1
@@ -12185,10 +12187,10 @@ Protection des animaux. O
 
 126
 
-41
+42
 
-39
 40
+41
 
 2
 2
@@ -12356,7 +12358,7 @@ Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, 
 V. spinulosus, V. yuwonoi.
 Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
 
-Boïdés de grande taille41
+Boïdés de grande taille42
 Anacondas, Eunectes spp.
 
 2
@@ -12375,12 +12377,12 @@ Crocodilurus
 Tégus (Tupinambis spp.)
 
 Varans terricoles de grande taille provenant
-des régions arides39
+des régions arides40
 Varans de grande taille provenant des
 régions semi-arides,
 V. bengalensis, V. komodoensis, V. nebulosus
 Varans arboricoles de grande taille
-provenant des régions humides40
+provenant des régions humides41
 Varans semi-aquatiques,
 Varanus niloticus, V. ornatus, V. salvator
 Varans aquatiques, Varanus mertensi
@@ -12619,14 +12621,14 @@ d)
 d)
 d)
 
-Alligatores, gavials, caïmans, crocodiles43
+Alligatores, gavials, caïmans, crocodiles44
 
 Sphénodons ou Tuataras, Sphenodon spp.
 
 128
 
-42
 43
+44
 
 2
 2
@@ -12637,7 +12639,7 @@ d)
 Vipères fouisseuses, Atractaspididae
 Vipères et crotalidés terricoles,
 Viperidae, Viperinae et Crotalinae
-Vipères et crotalidés des sables42
+Vipères et crotalidés des sables43
 Vipères et crotalidés arboricoles,
 Viperidae, Viperinae et Crotalinae
 Mocassin d’eau, Agkistrodon piscivorus
@@ -13925,12 +13927,12 @@ Tableau 4
 455.1
 
 455.1
-Annexe 444
+Annexe 445
 (art. 165, al. 1, let. f)
 
 146
 
-44
+45
 
 Mise à jour selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008 (RO 2008 2979).
 
@@ -14229,14 +14231,14 @@ Tableau 3
 
 455.1
 
-Annexe 545
+Annexe 546
 (art. 225)
 
 455.1
 
 150
 
-45
+46
 
 Mise à jour selon le ch. I de l’O du 25 juin 2008 (RO 2008 2979) et le ch. II de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009 (RO 2009 565).
 
@@ -15561,13 +15563,13 @@ Annexe 6
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 27 mai 1981 sur la protection des animaux46 est abrogée.
+L’ordonnance du 27 mai 1981 sur la protection des animaux47 est abrogée.
 II
 Les ordonnances ci-après sont modifiées comme suit:
-...47
+...48
 
-46
 47
+48
 
 164
 
