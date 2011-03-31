@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Organisationsverordnung vom 17. November 1999 für das Eidgenössische Justiz- und Polizeidepartement (OV-EJPD)"
 short: "OV-EJPD"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20110101-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Organisationsverordnung
 für das Eidgenössische Justiz- und Polizeidepartement
 (OV-EJPD)
-vom 17. November 1999 (Stand am 1. Januar 2011)
+vom 17. November 1999 (Stand am 1. April 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -189,7 +189,8 @@ Es konzipiert die Informationspolitik des Departements und informiert die
 
 f.
 
-Es organisiert eine effiziente Logistik des Departements, stellt Logistikfunktionen bereit und erbringt departementsinterne und gesamtschweizerische Informatikdienstleistungen.
+Es organisiert eine effiziente Logistik des Departements, stellt Logistikfunktionen bereit und erbringt departementsinterne und gesamtschweizerische
+Informatikdienstleistungen.
 
 g.
 
@@ -375,8 +376,9 @@ führungen, des internationalen Minderjährigenschutzes, der internationalen Ali
 in Zivil- und Handelssachen.18
 8 Es instruiert Beschwerden, über die der Bundesrat entscheidet, mit Ausnahme von
 
-Beschwerden gegen das Departement, Beschwerden gegen örtliche Verkehrsmassnahmen (Art. 3 Abs. 4 Strassenverkehrsgesetz vom 19. Dez. 195819, SVG), Abstimmungsbeschwerden (Art. 81 des Bundesgesetzes vom 17. Dez. 197620 über die
-politischen Rechte) und Beschwerden wegen Verletzung von völkerrechtlichen
+Beschwerden gegen das Departement, Beschwerden gegen örtliche Verkehrsmassnahmen (Art. 3 Abs. 4 Strassenverkehrsgesetz vom 19. Dez. 195819, SVG),
+Abstimmungsbeschwerden (Art. 81 des Bundesgesetzes vom 17. Dez. 197620 über
+die politischen Rechte) und Beschwerden wegen Verletzung von völkerrechtlichen
 Verträgen, die sich auf Freizügigkeit und Niederlassung beziehen (Art. 13 Abs. 1).
 9 Es vertritt die Schweiz in den Beschwerdeverfahren vor dem Europäischen
 Gerichtshof für Menschenrechte und dem Ausschuss der Vereinten Nationen gegen
@@ -727,8 +729,9 @@ Gewährleistung einer kohärenten Ausländerpolitik; dazu gehören namentlich:
 1. die Zulassung und der Aufenthalt von Ausländerinnen und Ausländern
 in Erfüllung der völkerrechtlichen Verpflichtungen und unter Berücksichtigung humanitärer Gründe und der Zusammenführung der Familien,
 2. die Zulassung ausländischer Arbeitskräfte unter Berücksichtigung der
-gesamtwirtschaftlichen Interessen, der langfristigen beruflichen und gesellschaftlichen Integrationschancen sowie der wissenschaftlichen und
-kulturellen Bedürfnisse der Schweiz;
+gesamtwirtschaftlichen Interessen, der langfristigen beruflichen und
+gesellschaftlichen Integrationschancen sowie der wissenschaftlichen
+und kulturellen Bedürfnisse der Schweiz;
 
 b.
 
@@ -937,14 +940,9 @@ a.
 
 Es unterstützt andere Bundesstellen und die Kantone bei der Lösung metrologischer Probleme.
 
-b.
-
-…70
-
-c.71
-
-Es führt das Sekretariat der Eidgenössischen Kommission für das Messwesen.
-
+b.70 Es unterhält für das Bundesamt für Umwelt das hydrologische Messnetz der
+Schweiz.
+c.71 Es führt das Sekretariat der Eidgenössischen Kommission für das Messwesen.
 2 Das METAS vertritt die Schweiz nach dem Vertrag vom 20. Mai 187572 betreffend
 die Errichtung eines internationalen Mass- und Gewichtsbüros (Meterkonvention) in
 der Generalkonferenz für Mass und Gewicht.
@@ -953,13 +951,12 @@ der Generalkonferenz für Mass und Gewicht.
 195573 zur Errichtung einer internationalen Organisation für das gesetzliche Messwesen im Komitee der Internationalen Organisation für das gesetzliche Messwesen.
 Art. 21
 
-Besondere Zuständigkeiten
+Besondere Zuständigkeiten und Befugnisse74
 
-1 Das METAS ist zuständig für die Bezeichnung von Prüf- und Konformitätsbewer-
+1 Das
 
-tungsstellen für Messinstrumente und -verfahren im Rahmen internationaler
+METAS ist zuständig für die Bezeichnung von Prüf- und Konformitätsbewertungsstellen für Messinstrumente und -verfahren im Rahmen internationaler
 Abkommen.
-2 …74
 
 67
 68
@@ -976,26 +973,32 @@ Aufgehoben durch Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
 Bezeichnung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 265). Diese Änd. ist im
 ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
-Aufgehoben durch Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
+Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1063).
 Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
 SR 0.941.291
 SR 0.941.290
-Aufgehoben durch Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
+Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1063).
 
 Organisationsverordnung für das EJPD
 
 172.213.1
 
-9. Abschnitt:75 …
+2 Es kann Leistungen auch für andere Bundesstellen erbringen und für diese insbe-
+
+sondere Labors und Messnetze betreiben und unterhalten.75
+
+9. Abschnitt:76 …
 Art. 22–24
 
 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
-1. Abschnitt:76
+1. Abschnitt:77
 Dienst für die Überwachung des Post- und Fernmeldeverkehrs
 Art. 25
 1 Der mit der Überwachung des Post- und Fernmeldeverkehrs betraute Dienst im
 
-Sinne von Artikel 2 des Bundesgesetzes vom 6. Oktober 200077 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) ist administrativ dem Generalsekretariat zugeordnet.
+Sinne von Artikel 2 des Bundesgesetzes vom 6. Oktober 200078 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) ist administrativ dem Generalsekretariat zugeordnet.
 2 Er erfüllt die Aufgaben nach den Artikeln 11–15 BÜPF selbstständig und ohne
 
 Weisungen des Departements.
@@ -1011,13 +1014,15 @@ internationales Recht den Behörden und Privaten den Zugang zu Informationen üb
 ausländisches Recht und begutachtet Rechtsfragen in seinem Aufgabenbereich.
 2 Seine Stellung, seine Aufgaben und seine Organisation richten sich nach dem
 
-Bundesgesetz vom 6. Oktober 197878 über das Schweizerische Institut für Rechtsvergleichung.
-
+Bundesgesetz vom 6. Oktober 197879 über das Schweizerische Institut für Rechtsvergleichung.
 75
 76
 77
 78
+79
 
+Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1063).
 Aufgehoben durch Ziff. I der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005
 (AS 2004 4813).
 Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
@@ -1035,16 +1040,16 @@ Bundeskanzlei und eidgenössische Departemente
 Art. 29
 1 Das Eidgenössische Institut für Geistiges Eigentum (IGE) ist nach dem Bundes-
 
-gesetz vom 24. März 199579 über Statut und Aufgaben des IGE die Fachbehörde des
-Bundes für Immaterialgüterrechtsfragen. Es erfüllt seine Aufgaben nach den massgebenden Gesetzen und internationalen Abkommen80.
+gesetz vom 24. März 199580 über Statut und Aufgaben des IGE die Fachbehörde des
+Bundes für Immaterialgüterrechtsfragen. Es erfüllt seine Aufgaben nach den massgebenden Gesetzen und internationalen Abkommen81.
 2 Das IGE erfüllt seine gemeinwirtschaftlichen Aufgaben und die weiteren ihm vom
 
 Bundesrat zugewiesenen Aufgaben unter der Aufsicht des Departements.
 3 Das IGE ist in seinem Zuständigkeitsbereich zur Beschwerde an das Bundesgericht
 
-berechtigt.81
+berechtigt.82
 
-4. Abschnitt:82 Eidgenössische Revisionsaufsichtsbehörde
+4. Abschnitt:83 Eidgenössische Revisionsaufsichtsbehörde
 Art. 29a
 1 Die Eidgenössische Revisionsaufsichtsbehörde ist die Fachbehörde des Bundes für
 
@@ -1054,22 +1059,22 @@ Revisionsstellen von Publikumsgesellschaften und die Gewährung von Amts- und
 Rechtshilfe im Bereich der Revisionsaufsicht.
 2 Ihre Stellung, ihre Aufgaben und Zuständigkeiten sowie ihre Organisation richten
 
-sich nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200583, der Revisionsaufsichtsverordnung vom 22. August 200784 und nach den massgeblichen internationalen Abkommen.
+sich nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200584, der Revisionsaufsichtsverordnung vom 22. August 200785 und nach den massgeblichen internationalen Abkommen.
 
-5. Abschnitt:85 Eidgenössische Spielbankenkommission
+5. Abschnitt:86 Eidgenössische Spielbankenkommission
 Art. 29b
 1 Organisation und Aufgaben der Eidgenössischen Spielbankenkommission richten
 
-sich nach den Artikeln 46–53 des Spielbankengesetzes vom 18. Dezember 199886.
-79
+sich nach den Artikeln 46–53 des Spielbankengesetzes vom 18. Dezember 199887.
 80
 81
-
 82
+
 83
 84
 85
 86
+87
 
 16
 
@@ -1093,7 +1098,7 @@ Organisationsverordnung für das EJPD
 
 zugeordnet.
 
-6. Abschnitt:87
+6. Abschnitt:88
 Eidgenössische Schiedskommission für die Verwertung
 von Urheberrechten und verwandten Schutzrechten
 Art. 29c
@@ -1101,7 +1106,7 @@ Art. 29c
 
 und Aufgaben der Eidgenössischen Schiedskommission für die
 Verwertung von Urheberrechten und verwandten Schutzrechten richten sich nach
-den Artikeln 55–60 des Urheberrechtsgesetzes vom 9. Oktober 199288.
+den Artikeln 55–60 des Urheberrechtsgesetzes vom 9. Oktober 199289.
 
 2 Die Kommission und ihr Sekretariat sind dem Generalsekretariat administrativ
 
@@ -1119,8 +1124,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-87
 88
+89
 
 Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5051).
@@ -1138,15 +1143,15 @@ Anhang
 Aufhebung und Änderung bisherigen Rechts
 I
 Der nachfolgende Erlass wird aufgehoben:
-Verordnung vom 7. September 197789 über die Vertretung des Bundesrates vor der
+Verordnung vom 7. September 197790 über die Vertretung des Bundesrates vor der
 Europäischen Menschenrechtskommission und dem Europäischen Gerichtshof für
 Menschenrechte
 II
 Die nachfolgenden Erlasse werden wie folgt geändert:
-…90
+…91
 
-89
 90
+91
 
 18
 

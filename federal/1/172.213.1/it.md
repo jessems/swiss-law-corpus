@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordinanza del 17 novembre 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia (Org-DFGP)"
 short: "Org-DFGP"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20110101-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di giustizia e polizia
 172.213.1
 
 (Org-DFGP)
-del 17 novembre 1999 (Stato 1° gennaio 2011)
+del 17 novembre 1999 (Stato 1° aprile 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge del 21 marzo 19971
@@ -46,7 +46,8 @@ creare le condizioni quadro di diritto federale atte a garantire la tutela dei
 diritti fondamentali e dei diritti politici e il corretto funzionamento della giustizia;
 
 c.3 creare basi giuridiche e istituzionali atte a garantire uno sviluppo economico
-ordinato, la protezione della proprietà intellettuale, la buona fede nelle operazioni commerciali e la protezione delle persone economicamente più deboli;
+ordinato, la protezione della proprietà intellettuale, la buona fede nelle operazioni commerciali e la protezione delle persone economicamente più
+deboli;
 d.
 
 sviluppare una politica svizzera in materia di migrazione nel settore degli
@@ -208,12 +209,12 @@ nonché gli organi di direzione e i rappresentanti della Confederazione.11
 
 11
 
-Introdotto dall'art. 125 n. 2 dell'O del 23 feb. 2000 (RU 2000 766). Abrogato dal n. I
-dell'O del 27 ott. 2010, con effetto dal 1° gen. 2011 (RU 2010 5051).
-Introdotto dal n. II 2 dell’O del 22 ago. 2007 (RU 2007 3967). Abrogato dal n. I dell'O del
-27 ott. 2010, con effetto dal 1° gen. 2011 (RU 2010 5051).
+Introdotto dall’art. 125 n. 2 dell’O del 23 feb. 2000 (RU 2000 766). Abrogato dal n. I
+dell’O del 27 ott. 2010, con effetto dal 1° gen. 2011 (RU 2010 5051).
+Introdotto dal n. II 2 dell’O del 22 ago. 2007 (RU 2007 3967). Abrogato dal n. I dell’O
+del 27 ott. 2010, con effetto dal 1° gen. 2011 (RU 2010 5051).
 [RU 1996 1651, 2000 1157, 2008 5949. RU 2009 6137 n. II 1]. Vedi ora gli art. 8l – 8t
-dell'O del 25 nov. 1998 sull'organizzazione del Governo e dell'Amministrazione
+dell’O del 25 nov. 1998 sull’organizzazione del Governo e dell’Amministrazione
 (RS 172.010.1).
 Introdotto dal n. I dell’O del 21 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5391).
 
@@ -323,7 +324,9 @@ sul registro fondiario, il diritto fondiario rurale e quello concernente l’aff
 agricolo nonché le norme sull’acquisto di fondi da parte di persone
 all’estero; è fatto salvo il diritto dei beni immateriali;
 
-c.14 diritto penale e procedura penale (fatti salvi il diritto penale militare e il diritto penale accessorio), inclusi il diritto internazionale penale e il diritto internazionale in materia di procedura penale e di esecuzione delle pene,
+c.14 diritto penale e procedura penale (fatti salvi il diritto penale militare e il
+diritto penale accessorio), inclusi il diritto internazionale penale e il diritto
+internazionale in materia di procedura penale e di esecuzione delle pene,
 l’esecuzione delle pene e delle misure e l’aiuto alle vittime di reati violenti;
 d.15 organizzazione e procedura dei tribunali federali, collaborazione con tribunali esteri e internazionali, procedura amministrativa, protezione generale
 dei dati, diritto della stampa, settore delle lotterie, aiuto sociale agli Svizzeri
@@ -381,8 +384,7 @@ civile, nella misura in cui non siano di competenza di altri uffici federali.
 11 Gestisce un servizio responsabile del trattamento elettronico dei dati giuridici.
 12 Mette a disposizione i moduli per i documenti giudiziari e per gli atti scritti delle
 
-parti in procedure civili
-19 dicembre 200822 (CPC).23
+parti in procedure civili secondo il Codice di procedura civile del 19 dicembre 200822 (CPC).23
 
 16
 17
@@ -395,20 +397,6 @@ parti in procedure civili
 
 6
 
-secondo
-
-il
-
-Codice
-
-di
-
-procedura
-
-civile
-
-del
-
 RS 311.0. Vedi ora gli art. 381 e 382.
 Introdotto dal n. I dell’O del 28 giu. 2000 (RU 2000 1849).
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2001 265).
@@ -416,14 +404,14 @@ RS 741.01
 RS 161.1
 Nuovo testo giusta il n. I dell’O del 28 giu. 2000 (RU 2000 1849).
 RS 272
-Introdotto dal n. II 1 dell'O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
+Introdotto dal n. II 1 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
 civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
 
 Organizzazione del Dipartimento federale di giustizia e polizia
 
 172.213.1
 
-13 È competente per l’approvazione di progetti pilota cantonali secondo l’articolo 401 CPC. 24
+13 È competente per l’approvazione di progetti pilota cantonali secondo l’articolo 401 CPC.24
 
 Art. 8
 
@@ -485,7 +473,7 @@ perseguimento penale nazionali e internazionali.
 29
 30
 
-Introdotto dal n. II 1 dell'O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
+Introdotto dal n. II 1 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
 civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
 Introdotta dal n. I dell’O del 28 giu. 2000 (RU 2000 1849).
 RS 211.112.2, 211.432.1, 221.411, 331
@@ -617,7 +605,11 @@ questo scopo dirige il relativo ufficio centrale.
 
 materia di documenti di legittimazione e dirige il Servizio di coordinazione
 nell’ambito dei documenti d’identità e di legittimazione.
-4 Adempie i compiti in materia di diritto degli stranieri connessi alla sicurezza interna.43
+4 Adempie
+
+i compiti in materia di diritto degli stranieri connessi alla sicurezza
+
+interna.43
 5 Stabilisce i requisiti degli addetti alla sicurezza del traffico aereo, dirige la loro
 
 formazione ed è responsabile del loro impiego. Elabora rapporti di analisi sui rischi e
@@ -657,7 +649,7 @@ Nuovo testo giusta il n. I dell’O del 17 ott. 2007 (RU 2007 4787).
 Abrogato dal n. I dell’O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6305).
 Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6305).
-Abrogato dal n. II dell'O del 30 giu. 2010, con effetto dal 15 lug. 2010 (RU 2010 2945).
+Abrogato dal n. II dell’O del 30 giu. 2010, con effetto dal 15 lug. 2010 (RU 2010 2945).
 
 9
 
@@ -720,13 +712,12 @@ Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787). Abrogato dal n. I 
 Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787).
 Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787).
 RS 101
-Nuovo testo giusta il n. II 9 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+Nuovo testo giusta il n. II 9 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
 informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 RS 143.1
 Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787).
 Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787). Nuovo testo giusta il n. II 9
-dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione,
-in vigore dal 1° gen. 2010 (RU 2009 6937).
+dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 
 Organizzazione del Dipartimento federale di giustizia e polizia
 
@@ -957,10 +948,7 @@ a.
 
 aiuta altri servizi federali e i Cantoni a risolvere problemi metrologici;
 
-b.
-
-…68
-
+b.68 mantiene la Rete di misurazione idrologica della Svizzera per l’Ufficio federale dell’ambiente;
 c.69 assicura il segretariato della Commissione federale di metrologia.
 2 Il METAS70 rappresenta la Svizzera in seno alla Conferenza generale dei pesi e
 
@@ -972,24 +960,18 @@ nazionale di metrologia legale conformemente alla Convenzione del 12 ottobre
 195572 istitutiva di un’Organizzazione internazionale di metrologia legale.
 Art. 21
 
-Competenze speciali
+Competenze e facoltà speciali73
 
 1 Il METAS è competente per la designazione di laboratori di prova e di organismi
 
 di valutazione della conformità di strumenti e procedure di misurazione nell’ambito
 di accordi internazionali.
-2 …73
+2 Può fornire prestazioni per altri servizi federali, in particolare gestire e mantenere
+laboratori e reti di misurazione per tali servizi.74
 
-Sezione 9:74 …
+Sezione 9:75 …
 Art. 22 a 24
 
-Capitolo 3: Unità dell’Amministrazione federale decentralizzata
-Sezione 1:75
-Servizio di sorveglianza della corrispondenza postale e del traffico
-delle telecomunicazioni
-Art. 25
-1 Il servizio incaricato della sorveglianza della corrispondenza postale e del traffico
-delle telecomunicazioni ai sensi dell’articolo 2 della legge federale del 6 ottobre
 67
 68
 69
@@ -1003,22 +985,31 @@ delle telecomunicazioni ai sensi dell’articolo 2 della legge federale del 6 ot
 14
 
 Nuovo testo giusta il n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
-Abrogata dal n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
+Nuovo testo giusta il n. I dell’O del 11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1063).
 Nuovo testo giusta il n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
 Nuova abbreviazione giusta il n. I dell’O del 4 dic. 2000 (RU 2001 265). Di detta mod.
 é tenuto conto in tutto il presente testo.
 RS 0.941.291
 RS 0.941.290
-Abrogato dal n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
+Nuovo testo giusta il n. I dell’O del 11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1063).
+Nuovo testo giusta il n. I dell’O del 11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1063).
 Abrogata dal n. I dell’O del 3 nov. 2004, con effetto dal 1° gen. 2005 (RU 2004 4813).
-Nuovo testo giusta il n. I dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5051).
 
 Organizzazione del Dipartimento federale di giustizia e polizia
 
 172.213.1
 
-200076 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT) è aggregato amministrativamente alla Segreteria generale.
+Capitolo 3: Unità dell’Amministrazione federale decentralizzata
+Sezione 1:76
+Servizio di sorveglianza della corrispondenza postale e del traffico
+delle telecomunicazioni
+Art. 25
+1 Il servizio incaricato della sorveglianza della corrispondenza postale e del traffico
+delle telecomunicazioni ai sensi dell’articolo 2 della legge federale del 6 ottobre
+200077 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT) è aggregato amministrativamente alla Segreteria generale.
 2 Svolge i compiti di cui agli articoli 11–15 LSCPT autonomamente e senza istru-
 
 zioni da parte del Dipartimento.
@@ -1033,20 +1024,14 @@ diritto estero e di diritto internazionale, l’Istituto svizzero di diritto com
 (ISDC) rende accessibili ad autorità e privati informazioni sul diritto estero e redige
 perizie su questioni giuridiche che rientrano nel suo campo d’attività.
 2 Il suo statuto, i suoi compiti e la sua organizzazione sono retti dalla legge federale
-del 6 ottobre 197877 sull’Istituto svizzero di diritto comparato.
+del 6 ottobre 197878 sull’Istituto svizzero di diritto comparato.
 
 Sezione 3: Istituto federale della proprietà intellettuale
 Art. 29
-1 Conformemente alla legge federale del 24 marzo 199578 sullo statuto e sui compiti
+1 Conformemente alla legge federale del 24 marzo 199579 sullo statuto e sui compiti
 dell’Istituto federale della proprietà intellettuale (LIPI), l’IPI è l’autorità competente
 della Confederazione in materia di diritto dei beni immateriali. Esso assolve i suoi
-compiti conformemente alle leggi e agli accordi internazionali vigenti79.
-2 L’IPI assolve i compiti relativi a questioni economiche generali e gli altri compiti
-
-affidatigli dal Consiglio federale sotto la vigilanza del Dipartimento.
-3 L’IPI è autorizzato, nella sua sfera di competenze, a presentare ricorso davanti al
-
-Tribunale federale.80
+compiti conformemente alle leggi e agli accordi internazionali vigenti80.
 
 76
 77
@@ -1054,13 +1039,12 @@ Tribunale federale.80
 79
 80
 
+Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5051).
 RS 780.1
 RS 425.1
 RS 172.010.31
 RS 231.1-232.23, 0.231.0-0.232.163
-Introdotto dal n. II 10 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
-del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
-in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 15
 
@@ -1068,7 +1052,14 @@ in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 Cancelleria federale e Dipartimenti federali
 
-Sezione 4:81 Autorità federale di sorveglianza dei revisori
+2 L’IPI assolve i compiti relativi a questioni economiche generali e gli altri compiti
+
+affidatigli dal Consiglio federale sotto la vigilanza del Dipartimento.
+3 L’IPI è autorizzato, nella sua sfera di competenze, a presentare ricorso davanti al
+
+Tribunale federale.81
+
+Sezione 4:82 Autorità federale di sorveglianza dei revisori
 Art. 29a
 1 L’Autorità
 
@@ -1079,51 +1070,52 @@ di società con azioni quotate in borsa e per la concessione dell’assistenza a
 
 2 Il suo statuto, i suoi compiti e le sue competenze nonché la sua organizzazione si
 
-basano sulla legge del 16 dicembre 200582 sui revisori, sull’ordinanza del 22 agosto
-200783 sui revisori e sui pertinenti accordi internazionali.
+basano sulla legge del 16 dicembre 200583 sui revisori, sull’ordinanza del 22 agosto
+200784 sui revisori e sui pertinenti accordi internazionali.
 
-Sezione 5:84 Commissione federale delle case da gioco
+Sezione 5:85 Commissione federale delle case da gioco
 Art. 29b
 1 L’organizzazione e i compiti della Commissione federale delle case da gioco sono
 
-retti dagli articoli 46–53 della legge del 18 dicembre 199885 sulle case da gioco.
+retti dagli articoli 46–53 della legge del 18 dicembre 199886 sulle case da gioco.
 2 La Commissione federale delle case da gioco e la sua segreteria sono aggregate
 
 amministrativamente alla Segreteria generale.
 
-Sezione 6:86
+81
+
+82
+83
+84
+85
+86
+
+16
+
+Introdotto dal n. II 10 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
+del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
+in vigore dal 1° gen. 2007 (RU 2006 4705).
+Introdotta dal n. II 2 dell’all. all’O del 22 ago. 2007 sui revisori (RU 2007 3989).
+RS 221.302
+RS 221.302
+Introdotta dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5051).
+RS 935.52
+
+Organizzazione del Dipartimento federale di giustizia e polizia
+
+172.213.1
+
+Sezione 6:87
 Commissione arbitrale federale per la gestione dei diritti d’autore
 e dei diritti affini
 Art. 29c
 1 L’organizzazione e i compiti della Commissione federale per la gestione dei diritti
 
 d’autore e dei diritti affini sono retti dagli articoli 55–60 della legge federale del
-9 ottobre 199287 sul diritto d’autore e sui diritti di protezione affini.
+9 ottobre 199288 sul diritto d’autore e sui diritti di protezione affini.
 2 La Commissione arbitrale federale per la gestione dei diritti d’autore e dei diritti
 
 affini e la sua segreteria sono aggregate amministrativamente alla Segreteria generale.
-
-81
-82
-83
-84
-85
-86
-87
-
-16
-
-Introdotta dal n. II 2 dell’all. all’O del 22 ago. 2007 sui revisori (RU 2007 3989).
-RS 221.302
-RS 221.302
-Introdotta dal n. I dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5051).
-RS 935.52
-Introdotta dal n. I dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5051).
-RS 231.1
-
-Organizzazione del Dipartimento federale di giustizia e polizia
-
-172.213.1
 
 Capitolo 4: Disposizioni finali
 Art. 30
@@ -1137,6 +1129,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
+87
+88
+
+Introdotta dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5051).
+RS 231.1
+
 17
 
 172.213.1
@@ -1149,13 +1147,14 @@ Allegato
 Diritto vigente: abrogazione e modifica
 I
 L’atto normativo seguente è abrogato:
-Ordinanza del 7 settembre 197788 sulla rappresentanza del Consiglio federale davanti alla Corte e Commissione europee dei diritti dell’uomo
+Ordinanza del 7 settembre 197789 sulla rappresentanza del Consiglio federale
+davanti alla Corte e Commissione europee dei diritti dell’uomo
 II
 Gli atti normativi seguenti sono modificati come segue:
-…89
+…90
 
-88
 89
+90
 
 18
 
