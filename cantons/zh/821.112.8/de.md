@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.112.8"
 title: "Beschluss des Regierungsrates über die Allgemeinverbindlicherklärung der Zusatzvereinbarung vom 1. April 2008 zum Gesamtarbeitsvertrag vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich und die Verlängerung der Allgemeinverbindlicherklärung des Gesamtarbeitsvertrages vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich sowie der Zusatzvereinbarungen vom 1. April 2001 / 1. April 2002 / 1. April 2003 / 22. Juni 2004 / 1. April 2005 / 1. April 2006 sowie 1. April 2007"
 lang: "de"
-version: "2009-02-01"
-source: "https://zh.odat.ch/cc/821.112.8-064.html"
+version: "2011-04-01"
+source: "https://zh.odat.ch/cc/821.112.8-073.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23629"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -37,7 +37,7 @@ beschliesst:
 <sup>2</sup> Akkordanten nehmen die Stellung eines Arbeitnehmers ein und unterstehen ebenfalls den allgemein verbindlichen Bestimmungen.
 
 - VI. Die allgemein verbindlich erklärten Bestimmungen der Zusatzvereinbarung über die Arbeits- und Lohnbedingungen im Sinne von Artikel 2 des Bundesgesetzes über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen[^12] sowie Artikel 1 und 2 der dazugehörenden Verordnung[^13] gelten auch für Arbeitgeberinnen und Arbeitgeber mit Sitz in der Schweiz, aber ausserhalb des unter Ziffer II umschriebenen räumlichen Geltungsbereichs, sowie ihre Arbeitnehmerinnen und Arbeitnehmer, sofern sie die Voraussetzungen der Ziffern III–V erfüllen und im Geltungsbereich des GAV nach Ziffer II Arbeiten ausführen.
-- C. Dieser Beschluss tritt nach Genehmigung durch den Bund[^14] und der anschliessenden Publikation im Amtsblatt[^15] auf den Ersten des darauffolgenden Monats in Kraft[^16] und gilt, unter Vorbehalt der Artikel 17 und 18 des Bundesgesetzes vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen bis zum 31. März 2011.
+- C. Dieser Beschluss tritt nach Genehmigung durch den Bund[^14] und der anschliessenden Publikation im Amtsblatt[^15] auf den Ersten des darauffolgenden Monats in Kraft[^16] und gilt, unter Vorbehalt der Artikel 17 und 18 des Bundesgesetzes vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen, bis zum 31. März 2011[^17].
 
 [^1]: OS 64, 66.
 [^2]: SR 221.215.311.
@@ -55,3 +55,4 @@ beschliesst:
 [^14]: Vom Bund genehmigt am 14. Januar 2009.
 [^15]: Publiziert im Amtsblatt Nr. 4 vom 23. Januar 2009, Seite 90.
 [^16]: In Kraft seit 1. Februar 2009.
+[^17]: Verlängert bis 31. März 2012 (OS 66, 319).
