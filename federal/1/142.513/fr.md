@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Ordonnance du 12 avril 2006 sur le système d'information central sur la migration (Ordonnance SYMIC)"
 lang: "fr"
-version: "2011-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20110124/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20110124-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le système d’information central sur la migration
 (Ordonnance SYMIC)
-du 12 avril 2006 (Etat le 24 janvier 2011)
+du 12 avril 2006 (Etat le 1er avril 2011)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 20 juin 2003 sur le système d’information commun
@@ -465,7 +465,7 @@ judiciaire ainsi que dans le domaine de l’échange intercantonal et internatio
 5. le service compétent en matière de documents d’identité et de recherches de personnes disparues, exclusivement pour les recherches
 concernant la résidence des personnes,
 
-Nouvelle teneur selon le ch. 9 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6305).
 RS 120
 Nouvelle teneur selon le ch. I 6 de l’O du 15 oct. 2008 sur les adaptations découlant de la
@@ -542,7 +542,7 @@ Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1e
 (RO 2007 5615).
 RS 823.20
 RS 823.201
-Nouvelle teneur selon le ch. I de l'annexe à l’O du 4 juin 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’annexe à l’O du 4 juin 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 3061).
 
 7
@@ -608,10 +608,10 @@ RS 142.31
 Introduite par le ch. 1 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation des registres,
 en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
 RS 431.02
-Introduite par le ch. 9 de l'annexe à l'O du 12 déc. 2008 (RO 2008 6305). Nouvelle teneur
-selon le ch. II 7 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la
-Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-Nouvelle teneur selon le ch. 9 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
+Introduite par le ch. 9 de l’annexe à l’O du 12 déc. 2008 (RO 2008 6305). Nouvelle
+teneur selon le ch. II 7 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement
+de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6305).
 Nouvelle teneur selon le ch. I 6 de l’O du 15 oct. 2008 sur les adaptations découlant de la
 loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
@@ -748,16 +748,16 @@ sécurité informatique.
 
 10
 
-Nouvelle teneur selon le ch. I de l'annexe à l’O du 4 juin 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’annexe à l’O du 4 juin 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 3061).
 RS 210
 RS 211.231
 Introduite par le ch. 1 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation des registres,
 en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
 RS 431.02
-Introduite par le ch. 9 de l'annexe à l'O du 12 déc. 2008 (RO 2008 6305). Nouvelle teneur
-selon le ch. II 7 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la
-Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+Introduite par le ch. 9 de l’annexe à l’O du 12 déc. 2008 (RO 2008 6305). Nouvelle
+teneur selon le ch. II 7 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement
+de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 
 Ordonnance SYMIC
 
@@ -812,22 +812,38 @@ données personnelles mentionnées à l’annexe 2.
 1993 concernant l’exécution des relevés statistiques fédéraux59 et de l’ordonnance
 du 21 novembre 2007 sur l’harmonisation de registres60 se font via sedex ou au
 moyen de supports électroniques de données.61
+4 Les données visées à l’art. 5, al. 2, let. a, sont communiquées de manière continue
+
+sous forme de fichiers électroniques au registre IDE de l’OFS.62
 Art. 14
 
 A des fins de planification, d’étude scientifique et de statistiques
 
 1 L’ODM peut communiquer des données rendues anonymes:
 
+a.
+
 58
 59
 60
 61
-
-a.
+62
 
 aux autorités suisses ainsi qu’aux personnes chargées par elles de procéder à
 des études de planification, à des fins de planification et de statistiques;
+RS 142.31
+RS 431.012.1
+RS 431.021
+Introduit par le ch. 1 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation des registres,
+en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
+Introduit par le ch. 1 de l’annexe à l’O du 26 janv. 2011 sur le numéro d’identification des
+entreprises, en vigueur depuis le 1er avril 2011 (RO 2011 533).
 
+11
+
+Droit de cité. Etablissement. Séjour
+
+142.513
 b.
 
 aux hautes écoles suisses et à leurs instituts, à des fins scientifiques;
@@ -835,18 +851,6 @@ aux hautes écoles suisses et à leurs instituts, à des fins scientifiques;
 c.
 
 à des organisations privées, à des fins scientifiques et de planification.
-
-RS 142.31
-RS 431.012.1
-RS 431.021
-Introduit par le ch. 1 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation des registres,
-en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
-
-11
-
-Droit de cité. Etablissement. Séjour
-
-142.513
 
 2 Exceptionnellement, des données personnelles peuvent être communiquées à ces
 
@@ -886,7 +890,7 @@ requérant rend vraisemblable que l’étranger concerné a refusé le renseigne
 le but de se soustraire à des prétentions fondées en droit ou d’empêcher la sauvegarde d’autres intérêts dignes de protection. L’ODM invite la personne concernée à se
 prononcer au préalable, dans la mesure où cela est possible et raisonnablement
 admissible.
-Art. 15a62
+Art. 15a63
 
 Communication des données biométriques
 
@@ -903,11 +907,11 @@ l’identification des personnes.
 
 paraison a été effectuée.
 
-62
+63
 
 12
 
-Introduit par le ch. 2 de l'annexe à l'O du 17 déc. 2010, en vigueur depuis le
+Introduit par le ch. 2 de l’annexe à l’O du 17 déc. 2010, en vigueur depuis le
 24 janv. 2011 (RO 2011 99).
 
 Ordonnance SYMIC
@@ -936,12 +940,12 @@ Sécurité informatique
 
 1 La sécurité des données est régie par les dispositions de l’ordonnance du 14 juin
 
-1993 relative à la loi fédérale sur la protection des données63, la section 3 de
-l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale64 ainsi que par les recommandations de l’organe stratégique de la Confédération.
+1993 relative à la loi fédérale sur la protection des données64, la section 3 de
+l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale65 ainsi que par les recommandations de l’organe stratégique de la Confédération.
 2 L’ODM, les autorités visées aux art. 9 et 10, l’Office fédéral de la statistique,
 
 l’Organisation suisse d’aide aux réfugiés, les tiers mandatés pour la gestion des
-comptes de sûreté en vertu de la LAsi65, la Caisse suisse de compensation et les
+comptes de sûreté en vertu de la LAsi66, la Caisse suisse de compensation et les
 caisses cantonales de compensation prennent, chacun dans leur secteur, les mesures
 organisationnelles et techniques propres à assurer la sécurité des données.
 Art. 18
@@ -964,9 +968,9 @@ l’étranger ou la dernière demande de naturalisation.
 que, selon la règlementation suivante:
 a.
 
-63
 64
 65
+66
 
 en cas d’adoption, les noms des parents nourriciers sont remplacés par les
 noms de l’enfant dès que ceux-ci sont connus: au plus tard un mois après
@@ -995,11 +999,11 @@ d.
 
 quinze ans après la fin du séjour en Suisse;
 
-e.66 les données sur l’engagement visées aux art. 19, al. 4, let. b, et 34 de
+e.67 les données sur l’engagement visées aux art. 19, al. 4, let. b, et 34 de
 l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour et à
-l’exercice d’une activité lucrative (OASA)67 sont radiées après dix ans;
-f.68 les déclarations d’engagement sont radiées après cinq ans;
-g.69 les données biométriques propres au titre de séjour sont effacées lors de
+l’exercice d’une activité lucrative (OASA)68 sont radiées après dix ans;
+f.69 les déclarations d’engagement sont radiées après cinq ans;
+g.70 les données biométriques propres au titre de séjour sont effacées lors de
 chaque nouvelle saisie des données biométriques ou, au plus tard, cinq ans
 après la saisie de ces données.
 5 Si une mesure d’éloignement figure dans un cas visé à l’al. 4, let. d, les données
@@ -1013,14 +1017,13 @@ Droits des personnes concernées
 1 Les droits des personnes concernées, notamment le droit d’accès, le droit d’être
 
 informé sur la collecte de données personnelles et le droit de rectifier et de supprimer les données, sont régis par les dispositions de la loi fédérale du 19 juin 1992 sur
-la protection des données (LPD)70, et de la loi fédérale du 20 décembre 1968 sur la
-procédure administrative71 et par les art. 111e à 111g LEtr72.73
+la protection des données (LPD)71, et de la loi fédérale du 20 décembre 1968 sur la
+procédure administrative72 et par les art. 111e à 111g LEtr73.74
 2 Si une personne concernée veut faire valoir des droits, elle doit justifier de son
 
 identité et présenter une demande écrite à l’ODM.
 3 Les données inexactes doivent être corrigées d’office.
 
-66
 67
 68
 69
@@ -1028,6 +1031,7 @@ identité et présenter une demande écrite à l’ODM.
 71
 72
 73
+74
 
 14
 
@@ -1036,7 +1040,7 @@ Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1e
 RS 142.201
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5615).
-Introduite par le ch. 2 de l'annexe à l'O du 17 déc. 2010, en vigueur depuis le
+Introduite par le ch. 2 de l’annexe à l’O du 17 déc. 2010, en vigueur depuis le
 24 janv. 2011 (RO 2011 99).
 RS 235.1
 RS 172.021
@@ -1063,10 +1067,10 @@ des données enregistrées dans le SYMIC. Les statistiques ne peuvent en aucun c
 servir à reconstituer des données personnelles par recoupement.
 2 Il communique aux autorités de la Confédération, des cantons et des communes les
 
-statistiques dont elles ont besoin pour accomplir les tâches prescrites par la LEtr74, la
-LAsi75, la LN76, l’accord sur la libre circulation des personnes avec la CE77 et la
-Convention instituant l’AELE78 ainsi que les accords d’association à Schengen79 et
-les accords d’association à Dublin80.81
+statistiques dont elles ont besoin pour accomplir les tâches prescrites par la LEtr75, la
+LAsi76, la LN77, l’accord sur la libre circulation des personnes avec la CE78 et la
+Convention instituant l’AELE79 ainsi que les accords d’association à Schengen80 et
+les accords d’association à Dublin81.82
 3 Il publie les statistiques les plus importantes.
 4 Il peut, sur demande et pour répondre à leurs besoins, fournir des statistiques
 
@@ -1075,7 +1079,7 @@ leur établir des statistiques spéciales.
 5 Il collabore à l’établissement de la statistique fédérale annuelle de l’effectif de la
 
 population, de la migration et de l’activité lucrative. Il fournit régulièrement à
-l’Office fédéral de la statistique, pour lui permettre d’accomplir ses tâches conformément à l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux82, des données sur l’effectif des étrangers enregistrés dans le SYMIC
+l’Office fédéral de la statistique, pour lui permettre d’accomplir ses tâches conformément à l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux83, des données sur l’effectif des étrangers enregistrés dans le SYMIC
 ainsi que sur son évolution.
 6 Il peut autoriser les services ayant un accès en ligne au SYMIC d’établir des statis-
 
@@ -1093,7 +1097,6 @@ services chargés du contrôle des étrangers dans les communes collaborent aux
 travaux de contrôle. Dans ce but, l’ODM leur communique des listes d’étrangers et
 d’autorisations avec indication de leurs dates d’échéance.
 
-74
 75
 76
 77
@@ -1102,6 +1105,7 @@ d’autorisations avec indication de leurs dates d’échéance.
 80
 81
 82
+83
 
 RS 142.20
 RS 142.31
@@ -1146,7 +1150,7 @@ résulte des frais ou une charge de travail importants.
 peuvent lui être facturés.
 4 Pour le reste, les dispositions générales du Tarif des émoluments LEtr du 24 octo-
 
-bre 200783 sont applicables.84
+bre 200784 sont applicables.85
 
 Section 9
 
@@ -1156,7 +1160,7 @@ Art. 23
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 23 novembre 1994 sur le Registre central des étrangers85 est abrogée.
+L’ordonnance du 23 novembre 1994 sur le Registre central des étrangers86 est abrogée.
 Art. 24
 
 Modification du droit en vigueur
@@ -1173,9 +1177,9 @@ l’entrée en vigueur de la présente ordonnance et si elles nécessitent la re
 fonction du Registre central des étrangers (RCE) et du système d’enregistrement
 automatisé des personnes (AUPER), les ordonnances suivantes demeurent applicables dans la version actuelle:
 
-83
 84
 85
+86
 
 16
 
@@ -1191,23 +1195,23 @@ Ordonnance SYMIC
 
 a.
 
-l’ordonnance du 23 novembre 1994 sur le Registre central des étrangers86;
+l’ordonnance du 23 novembre 1994 sur le Registre central des étrangers87;
 
 b.
 
 l’ordonnance 3 du 11 août 1999 sur l’asile relative au traitement de données
-personnelles87;
+personnelles88;
 
 c.
 
-l’ordonnance du 18 novembre 1992 sur le système d’enregistrement automatisé des personnes AUPER88.
+l’ordonnance du 18 novembre 1992 sur le système d’enregistrement automatisé des personnes AUPER89.
 
 2 Les systèmes d’information RCE et AUPER doivent être mis hors fonction au plus
 tard six mois après la mise en service de SYMIC. Toutes les données enregistrées
 dans ces systèmes doivent être radiées ou déposées aux Archives fédérales (art. 21
-LPD89).90
+LPD90).91
 
-Art. 25a91
+Art. 25a92
 
 Dispositions transitoires relatives à la modification
 du 21 novembre 2007
@@ -1215,7 +1219,7 @@ du 21 novembre 2007
 1 La modification du 21 novembre 2007 entre en vigueur en même temps que les
 
 art. 6, let. a, et 13, al. 1, et que les ch. 1 à 3 de l’annexe de la loi du 23 juin 2006 sur
-l’harmonisation de registres92.
+l’harmonisation de registres93.
 2 Le numéro d’assuré AVS des personnes déjà enregistrées dans SYMIC au moment
 
 de la première attribution globale et de la communication du numéro d’assuré AVS
@@ -1233,7 +1237,7 @@ pas encore fini d’être traité.
 3 La procédure de première mise à jour complète et de communication du numéro
 
 d’assuré AVS à SYMIC est réglée par les art. 133bis et 134quater du règlement du
-31 octobre 1947 sur l’assurance-vieillesse et survivants93.
+31 octobre 1947 sur l’assurance-vieillesse et survivants94.
 Art. 26
 
 Entrée en vigueur
@@ -1243,7 +1247,6 @@ Entrée en vigueur
 
 2007:
 
-86
 87
 88
 89
@@ -1251,6 +1254,7 @@ Entrée en vigueur
 91
 92
 93
+94
 
 [RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 ch. 3, 2003 1380
 art. 18 ch. 1, 2004 1569 ch. II 3 4813 annexe ch. 4, 2005 1321]
@@ -1296,7 +1300,7 @@ Droit de cité. Etablissement. Séjour
 Ordonnance SYMIC
 
 142.513
-Annexe 194
+Annexe 195
 (art. 4, al. 3)
 
 Niveaux d’accès et autorisations de traitement des données
@@ -1338,7 +1342,7 @@ ODM:
 – II:
 – III:
 – IV:
-94
+95
 
 Services de coordination asile et réfugiés
 Collaborateur
@@ -1368,8 +1372,8 @@ Collaborateur spécialisé dans le domaine des étrangers
 Service des dossiers
 Collaborateur spécialisé dans le domaine de l’asile
 
-Nouvelle teneur selon le ch. II de l'annexe à l’O du 4 juin 2010 (RO 2010 3061). Mise à
-jour selon le ch. 2 de l'annexe à l'O du 17 déc. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. II de l’annexe à l’O du 4 juin 2010 (RO 2010 3061). Mise à
+jour selon le ch. 2 de l’annexe à l’O du 17 déc. 2010, en vigueur depuis le
 24 janv. 2011 (RO 2011 99).
 
 19
@@ -5907,7 +5911,7 @@ IC
 
 Ordonnance SYMIC
 
-Annexe 295
+Annexe 296
 (art. 13, al. 2)
 
 Catalogue des données qui peuvent être communiquées
@@ -5975,7 +5979,7 @@ Etat de la procédure
 Canton d’attribution
 Date de l’entrée de l’affaire
 
-95
+96
 
 AU
 AU
@@ -5997,27 +6001,27 @@ Annexe 3
 (art. 24)
 
 Modification du droit en vigueur
-…96
-Annexe 497
+…97
+Annexe 498
 (art. 2, let. a, ch. 5)
 
 Accords d’association à Schengen et à Dublin
 1. Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-96
 97
+98
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen (AAS)98;
+Schengen (AAS)99;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs99;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs100;
 
 c.
 
@@ -6025,13 +6029,13 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège100;
+d’asile introduite en Suisse, en Islande ou en Norvège101;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
 Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
-instituant la Communauté européenne101;
+instituant la Communauté européenne102;
 
 e.
 
@@ -6043,12 +6047,11 @@ européenne, la Communauté européenne et la Confédération suisse sur
 Les modifications peuvent être consultées au RO 2006 1945.
 Introduite par le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
-98
-RS 0.362.31
 99
-RS 0.362.1
-100 RS 0.362.32
-101 RS 0.362.33
+RS 0.362.31
+100 RS 0.362.1
+101 RS 0.362.32
+102 RS 0.362.33
 
 40
 
@@ -6057,23 +6060,23 @@ Ordonnance SYMIC
 142.513
 
 l’association de la Confédération suisse à la mise en œuvre, à l’application et
-au développement de l’acquis de Schengen102.
+au développement de l’acquis de Schengen103.
 
 2. Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-102
 103
 104
 105
 106
+107
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)103;
+Etat membre ou en Suisse (AAD)104;
 
 b.
 
@@ -6081,21 +6084,21 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège104;
+d’asile introduite en Suisse, en Islande ou en Norvège105;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse105;
+présentée dans un Etat membre ou en Suisse106;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentées dans un Etat
-Membre ou en Suisse106.
+Membre ou en Suisse107.
 
 RS 0.362.311; pas encore publié.
 RS 0.142.392.68
