@@ -4,8 +4,8 @@ sr: "0.362.312"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/366"
 title: "Vereinbarung vom 19. März 2010 zwischen der Europäischen Gemeinschaft sowie der Republik Island, dem Königreich Norwegen, der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über zusätzliche Regeln im Zusammenhang mit dem Aussengrenzenfonds für den Zeitraum 2007-2013 (mit Erkl.)"
 lang: "de"
-version: "2010-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/366/20100320/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-366-20100320-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/366/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-366-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,10 +21,12 @@ im Zusammenhang mit dem Aussengrenzenfonds für den Zeitraum
 2007–2013
 Abgeschlossen in Brüssel am 19. März 2010
 Vorläufig angewendet ab dem 20. März 2010
+Von der Bundesversammlung genehmigt am 1. Oktober 20101
+In Kraft getreten am 1. April 20112
 
-(Stand am 20. März 2010)
+(Stand am 5. April 2011)
 
-Die Europäische Gemeinschaft1,
+Die Europäische Gemeinschaft3,
 nachstehend «Gemeinschaft» genannt,
 einerseits
 und
@@ -47,14 +49,15 @@ Schengen-Besitzstands (nachstehend «Assoziierungsübereinkommen mit Norwegen
 und Island» genannt),
 gestützt auf das Abkommen zwischen der Europäischen Union, der Europäischen
 Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Assoziierung
-der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands2 (nachstehend «Assoziierungsabkommen mit
-der Schweiz» genannt),
+der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Ent-
 
-AS 2010 2807
+AS 2010 2807; BBl 2010 1665
 1
-Heute: Europäische Union (AS 2010 4445).
+Art. 2 Abs. 1 des BB vom 1. Okt. 2010 (AS 2011 977)
 2
-SR 0.362.31
+AS 2011 1593
+3
+Heute: Europäische Union (AS 2010 4445).
 
 1
 
@@ -62,6 +65,8 @@ SR 0.362.31
 
 Zusammenarbeit der Polizeibehörden
 
+wicklung des Schengen-Besitzstands4 (nachstehend «Assoziierungsabkommen mit
+der Schweiz» genannt),
 gestützt auf das Protokoll zwischen der Europäischen Union, der Europäischen
 Gemeinschaft, der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen
 der Europäischen Union, der Europäischen Gemeinschaft und der Schweizerischen
@@ -91,17 +96,20 @@ Art. 1
 Regelungsbereich
 
 Diese Vereinbarung legt gemäss der Entscheidung Nr. 574/2007/EG des Europäischen Parlaments und des Rates zur Einrichtung des Aussengrenzenfonds für den
-Zeitraum 2007–2013 innerhalb des Generellen Programms «Solidarität und Steuerung der Migrationsströme» (nachstehend «Entscheidung» genannt) die für die
-Beteiligung der assoziierten Staaten an dem Fonds nötigen zusätzlichen Regeln fest.
+Zeitraum 2007–2013 innerhalb des Generellen Programms «Solidarität und Steue4
 
 2
+
+SR 0.362.31
 
 Zusätzliche Regeln im Zusammenhang mit dem Aussengrenzenfonds für den
 Zeitraum 2007–2013. Vereinb. mit der EG, Island, Norwegen und Liechtenstein
 
-Art. 2
-
 0.362.312
+
+rung der Migrationsströme» (nachstehend «Entscheidung» genannt) die für die
+Beteiligung der assoziierten Staaten an dem Fonds nötigen zusätzlichen Regeln fest.
+Art. 2
 
 Finanzverwaltung und -kontrolle
 
@@ -117,41 +125,35 @@ Artikel 248 Absätze 1–3, die Artikel 256 und 274 sowie Artikel 280 Absätze
 
 Artikel 27, 28a und 52, Artikel 53 Buchstabe b, Artikel 72 Absatz 2 sowie
 Artikel 95 Absatz 2 der Verordnung (EG, Euratom) Nr. 1605/2002 des Rates
-vom 25. Juni 20023 über die Haushaltsordnung für den Gesamthaushaltsplan
+vom 25. Juni 20025 über die Haushaltsordnung für den Gesamthaushaltsplan
 der Europäischen Gemeinschaften (nachstehend «Haushaltsordnung» genannt);
 
 –
 
 Die entsprechenden Vorschriften der Verordnung (EG, Euratom)
-Nr. 2342/2002 der Kommission vom 23. Dezember 20024 mit Durchführungsbestimmungen zur Verordnung (EG, Euratom) Nr. 1605/2002 des Rates über die Haushaltsordnung für den Gesamthaushaltsplan der Europäischen Gemeinschaften;
+Nr. 2342/2002 der Kommission vom 23. Dezember 20026 mit Durchführungsbestimmungen zur Verordnung (EG, Euratom) Nr. 1605/2002 des Rates über die Haushaltsordnung für den Gesamthaushaltsplan der Europäischen Gemeinschaften;
 
 –
 
-Verordnung (Euratom, EG) Nr. 2185/96 des Rates vom 11. November 19965
+Verordnung (Euratom, EG) Nr. 2185/96 des Rates vom 11. November 19967
 betreffend die Kontrollen und Überprüfungen vor Ort durch die Kommission
 zum Schutz der finanziellen Interessen der Europäischen Gemeinschaften
 vor Betrug und anderen Unregelmässigkeiten; und
 
 –
 
-Verordnung (EG) Nr. 1073/1999 des Europäischen Parlaments und des Rates vom 25. Mai 19996 über die Untersuchungen des Europäischen Amtes
+Verordnung (EG) Nr. 1073/1999 des Europäischen Parlaments und des Rates vom 25. Mai 19998 über die Untersuchungen des Europäischen Amtes
 für Betrugsbekämpfung (OLAF).
 
 Die Parteien der Vereinbarung können diese Liste im gegenseitigen Einvernehmen
 ändern.
 (3) Die assoziierten Staaten wenden die in Absatz 2 genannten Vorschriften in
 ihrem Hoheitsgebiet im Einklang mit dieser Vereinbarung an.
-Art. 3
 
-Grundsatz der Wirtschaftlichkeit der Haushaltsführung
-
-Die Verwendung der Fondsmittel im Hoheitsgebiet der assoziierten Staaten erfolgt
-nach dem Grundsatz der Wirtschaftlichkeit der Haushaltsführung.
-
-3
-4
 5
 6
+7
+8
 
 ABl. L 248 vom 16.09.2002, S. 1. Zuletzt geändert durch die Verordnung (EG, Euratom)
 Nr. 1525/2007 (ABl. L 343 vom 27.12.2007, S. 9).
@@ -163,9 +165,15 @@ ABl. L 136 vom 31.5.1999, S. 1.
 3
 
 0.362.312
-Art. 4
+Art. 3
 
 Zusammenarbeit der Polizeibehörden
+
+Grundsatz der Wirtschaftlichkeit der Haushaltsführung
+
+Die Verwendung der Fondsmittel im Hoheitsgebiet der assoziierten Staaten erfolgt
+nach dem Grundsatz der Wirtschaftlichkeit der Haushaltsführung.
+Art. 4
 
 Grundsatz der Vermeidung von Interessenkonflikten
 
@@ -201,13 +209,17 @@ Schutz der finanziellen Interessen der Gemeinschaften
 
 (1) In Übereinstimmung mit Artikel 280 EG-Vertrag obliegt es den assoziierten
 Staaten:
+a)
 
 4
 
-a)
-
 Betrügereien und sonstige gegen die finanziellen Interessen der Gemeinschaft gerichtete rechtswidrige Handlungen mit Massnahmen zu bekämpfen,
 die abschreckend und so gestaltet sind, dass sie einen effektiven Schutz bieten;
+
+Zusätzliche Regeln im Zusammenhang mit dem Aussengrenzenfonds für den
+Zeitraum 2007–2013. Vereinb. mit der EG, Island, Norwegen und Liechtenstein
+
+0.362.312
 
 b)
 
@@ -219,11 +231,6 @@ c)
 
 ihre Tätigkeit zum Schutz der finanziellen Interessen der Gemeinschaft mit
 den Mitgliedstaaten und der Kommission zu koordinieren.
-
-Zusätzliche Regeln im Zusammenhang mit dem Aussengrenzenfonds für den
-Zeitraum 2007–2013. Vereinb. mit der EG, Island, Norwegen und Liechtenstein
-
-0.362.312
 
 (2) Zu diesem Zweck ergreifen die assoziierten Staaten Massnahmen, die mit den
 von der Gemeinschaft gemäss Artikel 280 Absatz 4 EG-Vertrag ergriffenen, zum
@@ -257,18 +264,17 @@ Dienststellen. Der Rechnungshof und die einzelstaatlichen Rechnungsprüfungsorga
 mit, ob sie an der Prüfung teilzunehmen beabsichtigen.
 Der Rechnungshof hat mindestens die Rechte, die der Kommission gemäss den
 Artikeln 35 und 47 der Entscheidung und Artikel 8 dieser Vereinbarung zustehen.
-Art. 10
-
-Öffentliche Auftragsvergabe
-
-(1) Island, Norwegen und Liechtenstein wenden ihr Vergaberecht in Übereinstimmung mit Anhang XVI des EWR-Abkommens an.
 
 5
 
 0.362.312
+Art. 10
 
 Zusammenarbeit der Polizeibehörden
 
+Öffentliche Auftragsvergabe
+
+(1) Island, Norwegen und Liechtenstein wenden ihr Vergaberecht in Übereinstimmung mit Anhang XVI des EWR-Abkommens an.
 (2) Die Schweiz wendet ihr einzelstaatliches Vergaberecht in Übereinstimmung mit
 dem WTO-Übereinkommen über das öffentliche Beschaffungswesen an.
 Die Schweiz übermittelt der Kommission eine Beschreibung ihrer Vergabeverfahren
@@ -294,10 +300,10 @@ Schweiz
 5 100
 5 565
 
-Die Beiträge für das Jahr 2009 sind unveränderliche Festbeträge7.
+Die Beiträge für das Jahr 2009 sind unveränderliche Festbeträge9.
 in 1000 Euro
 
-Index8
+Index10
 
 2010
 
@@ -353,13 +359,9 @@ Für die Jahre 2010–2013 werden auf die zu zahlenden Beiträge vorbehaltlich A
 (2) In den Jahren 2011–2013 erfolgt die Zahlung der Beiträge bis 15. Februar des
 betreffenden Haushaltsjahres, nachdem die Kommission bis 15. Dezember des
 vorangegangenen Jahres die Einziehungsanordnungen ausgestellt hat.
-(3) Die Beiträge für 2009 werden 2010 in Form von Sonderbeitragszahlungen
-geleistet. Sie sind zusammen mit dem Beitrag für 2010 bis 15. Februar 2010 zu
-entrichten. Im Falle der Schweiz wird der Beitrag spätestens einen Monat nach
-Unterzeichnung dieser Vereinbarung fällig.
 
-7
-8
+9
+10
 
 6
 
@@ -371,6 +373,10 @@ Zeitraum 2007–2013. Vereinb. mit der EG, Island, Norwegen und Liechtenstein
 
 0.362.312
 
+(3) Die Beiträge für 2009 werden 2010 in Form von Sonderbeitragszahlungen
+geleistet. Sie sind zusammen mit dem Beitrag für 2010 bis 15. Februar 2010 zu
+entrichten. Im Falle der Schweiz wird der Beitrag spätestens einen Monat nach
+Unterzeichnung dieser Vereinbarung fällig.
 Die Zuweisung der von der Kommission gemäss den Artikeln 14 und 15 der Entscheidung errechneten Mittel für das Jahr 2009 an die betreffenden assoziierten
 Staaten durch die Gemeinschaft erfolgt erst 2010 in Form von Sonderzuweisungen,
 die sich wie folgt verteilen:
@@ -409,13 +415,11 @@ Für Liechtenstein bestimmt sich gemäss Artikel 3 des Assoziierungsprotokolls m
 (5) Im Falle einer Änderung der in Artikel 13 Absatz 1 der Entscheidung genannten
 Gesamtfinanzausstattung oder von Änderungen der in der Tabelle in Absatz 1 ausgewiesenen jährlichen Mittel, die die EG-Haushaltsbehörde gemäss Ziffer 37 der
 Interinstitutionellen Vereinbarung zwischen dem Europäischen Parlament, dem Rat
-und der Europäischen Kommission über die Haushaltsdisziplin und die wirtschaftliche Haushaltsführung9 im Rahmen des mehrjährigen Finanzrahmens für den Zeitraum 2007–2013 beschliesst, werden die Zahlen in der in Absatz 1 enthaltenen
+und der Europäischen Kommission über die Haushaltsdisziplin und die wirtschaftliche Haushaltsführung11 im Rahmen des mehrjährigen Finanzrahmens für den
+Zeitraum 2007–2013 beschliesst, werden die Zahlen in der in Absatz 1 enthaltenen
 Tabelle von den Parteien der Vereinbarung entsprechend angepasst.
-Jede Anpassung muss proportional zur Änderung der Gesamtfinanzausstattung
-beziehungsweise der jeweiligen jährlichen Mittelansätze erfolgen und gilt für das
-oder die von der Änderung betroffenen Haushaltsjahre.
 
-9
+11
 
 ABl. C 139 vom 14.6.2006, S. 1.
 
@@ -425,6 +429,9 @@ ABl. C 139 vom 14.6.2006, S. 1.
 
 Zusammenarbeit der Polizeibehörden
 
+Jede Anpassung muss proportional zur Änderung der Gesamtfinanzausstattung
+beziehungsweise der jeweiligen jährlichen Mittelansätze erfolgen und gilt für das
+oder die von der Änderung betroffenen Haushaltsjahre.
 Zu diesem Zweck teilt die Kommission den assoziierten Staaten schriftlich mit, wie
 sich die Anpassungen auf die Höhe ihrer Finanzbeiträge auswirken und wie bei
 etwaigen Nachzahlungen oder Rückerstattungen zu verfahren ist.
@@ -460,7 +467,6 @@ Monats nach Hinterlegung der Genehmigungsurkunde beim Verwahrer in Kraft.
 Artikel 6 ab dem ersten Tag nach ihrer Unterzeichnung vorläufig an.
 (6) Die Gemeinschaft und Liechtenstein wenden diese Vereinbarung ab dem Tag
 vorläufig an, an dem die Vorschriften des Artikels 2 des Protokolls über die Assoziierung Liechtensteins gemäss Artikel 10 des Protokolls in Kraft treten.
-
 8
 
 Zusätzliche Regeln im Zusammenhang mit dem Aussengrenzenfonds für den
@@ -557,6 +563,12 @@ Kommission frühzeitig hiervon in Kenntnis; die praktischen Vorkehrungen, die
 nötig sind, um die Anwendung der Entscheidung Nr. 574/2007/EG des Europäischen Parlaments und des Rates, der Durchführungsbestimmungen sowie dieser
 Vereinbarung zu gewährleisten, werden im Wege eines Briefwechsels festgelegt.
 
+11
+
+0.362.312
+
+Zusammenarbeit der Polizeibehörden
+
 Erklärung der Regierung Norwegens zur unmittelbaren
 Vollstreckbarkeit von Entscheidungen der EG-Organe,
 durch die in Norwegen ansässigen Unternehmen finanzielle
@@ -566,13 +578,7 @@ Verfassung Norwegens nicht vorsieht, dass Entscheidungen der Gemeinschaftsorgane
 auferlegt werden, unmittelbar vollstreckt werden können. Norwegen erkennt an,
 dass derartige Entscheidungen auch weiterhin unmittelbar an solche Unternehmen
 gerichtet werden und dass diese ihre Verpflichtungen nach der gegenwärtigen Praxis
-erfüllen sollten. Die genannten verfassungsrechtlichen Beschränkungen der unmittelbaren Vollstreckbarkeit von Entscheidungen der EG-Organe bezüglich finan11
-
-0.362.312
-
-Zusammenarbeit der Polizeibehörden
-
-zieller Verpflichtungen gelten nicht für Tochtergesellschaften und Vermögenswerte
+erfüllen sollten. Die genannten verfassungsrechtlichen Beschränkungen der unmittelbaren Vollstreckbarkeit von Entscheidungen der EG-Organe bezüglich finanzieller Verpflichtungen gelten nicht für Tochtergesellschaften und Vermögenswerte
 im Gebiet der Gemeinschaft, die in Norwegen ansässigen Unternehmen gehören.
 Sollten Schwierigkeiten auftreten, so ist Norwegen bereit, in Konsultationen einzutreten und auf eine alle Teile befriedigende Lösung hinzuarbeiten.
 
@@ -582,10 +588,17 @@ Erklärung Norwegens beschriebene Lage weiterhin beobachten. Sie kann jederzeit
 Konsultationen mit Norwegen einleiten, um befriedigende Lösungen für eventuell
 auftretende Probleme zu finden.
 
+12
+
+Zusätzliche Regeln im Zusammenhang mit dem Aussengrenzenfonds für den
+Zeitraum 2007–2013. Vereinb. mit der EG, Island, Norwegen und Liechtenstein
+
+0.362.312
+
 Gemeinsame Erklärung
 der Europäischen Union und der Republik Island, des
 Königreichs Norwegen, der Schweizerischen Eidgenossenschaft und des
-Fürstentums Liechtenstein zur Unterzeichnung des Abkommens10
+Fürstentums Liechtenstein zur Unterzeichnung des Abkommens12
 Nach Inkrafttreten des Vertrags von Lissabon am 1. Dezember 2009 tritt die Europäische Union als Nachfolgerin an Stelle der Europäischen Gemeinschaft; von dem
 Zeitpunkt an gehen sämtliche Rechte und Verpflichtungen der Europäischen Gemeinschaft an die Europäische Union über.
 Daraus folgt: Wird im Text des vorgenannten, heute unterzeichneten Abkommens
@@ -593,8 +606,50 @@ die «Europäische Gemeinschaft» erwähnt, so ist diese, wo angemessen, als «E
 Geschehen zu Brüssel am 19. März 2010.
 (Es folgen die Unterschriften)
 
-10
-
 12
 
 AS 2010 4445
+
+13
+
+0.362.312
+
+Zusammenarbeit der Polizeibehörden
+
+Geltungsbereich am 5. April 201113
+Vertragsstaaten
+
+Ratifikation
+
+Europäische Union
+Island
+Norwegen
+Schweiz
+
+21. März
+29. März
+12. Januar
+14. März
+
+13
+
+14
+
+AS 2011 1593
+
+Inkrafttreten
+
+2011
+2011
+2011
+2011
+
+1. April
+1. April
+1. April
+1. April
+
+2011
+2011
+2011
+2011

@@ -4,8 +4,8 @@ sr: "0.362.312"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/366"
 title: "Accordo del 19 marzo 2010 fra la Comunità europea e la Repubblica d'Islanda, il Regno di Norvegia, la Confederazione Svizzera e il Principato del Liechtenstein su disposizioni complementari in relazione al Fondo per le frontiere esterne per il periodo 2007-2013 (con Dichiarazioni)"
 lang: "it"
-version: "2010-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/366/20100320/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-366-20100320-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/366/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-366-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,8 +20,10 @@ il Principato del Liechtenstein su disposizioni complementari
 in relazione al Fondo per le frontiere esterne per il periodo 2007–2013
 Concluso a Bruxelles il 19 marzo 2010
 Applicato provvisoriamente dal 20 marzo 2010
+Approvato dall’Assemblea federale il 1° ottobre 20101
+Entrato in vigore il 1° aprile 20112
 
-(Stato 20 marzo 2010)
+(Stato 5 aprile 2011)
 
 La Comunità europea,
 in seguito denominata la «Comunità»,
@@ -42,16 +44,18 @@ d’Islanda e con il Regno di Norvegia sulla loro associazione all’attuazione,
 Norvegia e l’Islanda»),
 visto l’accordo tra l’Unione europea, la Comunità europea e la Confederazione
 Svizzera, riguardante l’associazione di quest’ultima all’attuazione, all’applicazione e
-allo sviluppo dell’acquis di Schengen1 («Accordo di associazione con la Svizzera»),
+allo sviluppo dell’acquis di Schengen3 («Accordo di associazione con la Svizzera»),
 visto il protocollo tra l’Unione europea, la Comunità europea, la Confederazione
 Svizzera e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra l’Unione europea, la Comunità europea e la Confederazione
 Svizzera riguardante l’associazione della Confederazione Svizzera all’attuazione,
 all’applicazione e allo sviluppo dell’acquis di Schengen («Protocollo di associazione
 con il Liechtenstein»),
-considerando quanto segue:
-
-RU 2010 2807
+RU 2010 2807; FF 2010 1483
 1
+Art. 2 cpv. 1 del DF del 1° ott. 2010 (RU 2011 977).
+2
+RU 2011 1593
+3
 RS 0.362.31
 
 1
@@ -60,6 +64,7 @@ RS 0.362.31
 
 Cooperazione tra le autorità di polizia
 
+considerando quanto segue:
 (1) Con decisione n. 574/2007/CE del Parlamento europeo e del Consiglio, la
 Comunità europea ha istituito il Fondo per le frontiere esterne per il periodo 2007–
 2013, nell’ambito del programma generale «Solidarietà e gestione dei flussi migratori» («il Fondo»).
@@ -114,7 +119,7 @@ il Liechtenstein
 
 0.362.312
 
-applicabile al bilancio generale delle Comunità europee2 («il Regolamento
+applicabile al bilancio generale delle Comunità europee4 («il Regolamento
 finanziario»);
 –
 
@@ -122,18 +127,18 @@ disposizioni corrispondenti del regolamento (CE, Euratom) n. 2342/2002
 della Commissione, del 23 dicembre 2002, recante modalità d’esecuzione
 del regolamento (CE, Euratom) n. 1605/2002 del Consiglio che stabilisce il
 regolamento finanziario applicabile al bilancio generale delle Comunità
-europee3;
+europee5;
 
 –
 
 regolamento (Euratom, CE) n. 2185/96 del Consiglio, dell’11 novembre
 1996, relativo ai controlli e alle verifiche sul posto effettuati dalla Commissione ai fini della tutela degli interessi finanziari delle Comunità europee
-contro le frodi e altre irregolarità4, e
+contro le frodi e altre irregolarità6, e
 
 –
 
 regolamento (CE) n. 1073/1999 del Parlamento europeo e del Consiglio, del
-25 maggio 1999, relativo alle indagini svolte dall’Ufficio per la lotta antifrode (OLAF)5.
+25 maggio 1999, relativo alle indagini svolte dall’Ufficio per la lotta antifrode (OLAF)7.
 
 Le Parti possono decidere di comune accordo di modificare tale elenco.
 (3) Gli Stati associati applicano sul loro territorio le disposizioni di cui al paragrafo 2, conformemente al presente Accordo.
@@ -156,10 +161,10 @@ Obblighi derivanti dalla delega d’attuazione
 Gli Stati associati prendono tutti i provvedimenti legislativi, regolamentari e amministrativi o di altro tipo necessari per tutelare gli interessi finanziari delle Comunità
 conformemente agli obblighi di cui all’articolo 53, lettera b), e all’articolo 95 paragrafo 2 del regolamento finanziario.
 
-2
-3
 4
 5
+6
+7
 
 GU L 248 del 16.9.2002, pag. 1. Regolamento modificato da ultimo dal regolamento (CE)
 del Consiglio n. 1525/2007 (GU L 343 del 27.12.2007, pag. 9).
@@ -293,10 +298,10 @@ Svizzera
 5 100
 5 565
 
-I pagamenti per il 2009 sono effettuati in base a importi fissi non soggetti a revisione6.
+I pagamenti per il 2009 sono effettuati in base a importi fissi non soggetti a revisione8.
 in migliaia di EUR
 
-indice7
+indice9
 
 2010
 
@@ -369,8 +374,8 @@ dotazioni eccezionali.
 A decorrere dal 2010 le dotazioni previste per gli Stati associati sono calcolate
 annualmente conformemente agli articoli 14 e 15 della Decisione.
 
-6
-7
+8
+9
 
 6
 
@@ -409,8 +414,8 @@ cui venga modificato l’importo totale di riferimento di cui all’articolo 13,
 a quelli previsti nella tabella di cui al paragrafo 1, come deciso dall’autorità di
 bilancio conformemente al punto 37 dell’Accordo interistituzionale tra il Parlamento
 europeo, il Consiglio e la Commissione sulla disciplina di bilancio e la sana gestione
-finanziaria8, nel contesto del quadro finanziario pluriennale dell’Unione europea per
-il periodo 2007–2013.
+finanziaria10, nel contesto del quadro finanziario pluriennale dell’Unione europea
+per il periodo 2007–2013.
 Ogni adeguamento è proporzionato alla modifica dell’importo totale di riferimento o
 degli stanziamenti annuali interessati e si applica agli esercizi interessati da tale
 modifica.
@@ -425,7 +430,7 @@ Accordo da parte di tali Stati.
 (8) Per il 2009 e il 2010 la Commissione assume gli impegni di bilancio comunitari
 per l’esercizio interessato sulla base degli importi da essa attribuiti agli Stati associati conformemente agli articoli 14 e 15 della Decisione.
 
-8
+10
 
 GU C 139 del 14.6.2006, pag. 1.
 
@@ -580,7 +585,7 @@ Dichiarazione della Comunità europea
 La Commissione terrà costantemente sotto esame la situazione alla quale si fa riferimento nella dichiarazione unilaterale della Norvegia. Essa può avviare in ogni
 momento consultazioni con la Norvegia per trovare soluzioni soddisfacenti ai problemi che dovessero presentarsi.
 
-Dichiarazione comune9
+Dichiarazione comune11
 dell’Unione europea e della Repubblica d’Islanda, del Regno di
 Norvegia, della Confederazione Svizzera e del Principato del
 Liechtenstein sulla firma dell’accordo fra la Comunità europea e la
@@ -596,7 +601,7 @@ riferimenti all’«Unione europea».
 Fatto a Bruxelles il 19 marzo 2010.
 (Seguono le firme)
 
-9
+11
 
 RU 2010 4445
 
@@ -604,6 +609,38 @@ RU 2010 4445
 
 0.362.312
 
+Cooperazione tra le autorità di polizia
+
+Campo d’applicazione il 5 aprile 2011
+Stati partecipanti
+
+Ratifica
+
+Unione europea
+Islanda
+Norvegia
+Svizzera
+
+21 marzo
+29 marzo
+12 gennaio
+14 marzo
+
 12
 
-Cooperazione tra le autorità di polizia
+Entrata in vigore
+
+2011
+2011
+2011
+2011
+
+1° aprile
+1° aprile
+1° aprile
+1° aprile
+
+2011
+2011
+2011
+2011
