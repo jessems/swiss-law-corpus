@@ -3,35 +3,52 @@ jurisdiction: "FR"
 number: "914.10.41"
 title: "Verordnung über die Sömmerungsbedingungen"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/26436/fr"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/26439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5776"
 format: "pdf"
 ---
 
 914.10.41
 Ordonnance
-du 20 avril 2010
+du 5 avril 2011
 
 fixant les conditions d’estivage
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 1er juillet 1966 sur les épizooties (LFE) et son
 ordonnance du 27 juin 1995 (OFE) ;
-Vu l’ordonnance fédérale du 18 août 2004 sur les médicaments
-vétérinaires (OMédV) ;
+Vu l’ordonnance fédérale du 18 août 2004 sur les médicaments vétérinaires
+(OMédV) ;
 Vu l’ordonnance fédérale du 23 juin 2004 concernant l’élimination des
 sous-produits animaux (OESPA) ;
-Vu la loi du 3 octobre 2006 sur l’agriculture (LAgri) et son règlement du
-27 mars 2007 (RAgri) ;
+Vu la loi du 3 octobre 2006 sur l’agriculture (LAgri) et son règlement du 27
+mars 2007 (RAgri) ;
+Vu l’ordonnance fédérale du 7 décembre 1998 sur la terminologie agricole
+et la reconnaissance des formes d’exploitation (OTerm) ;
 Vu les directives du 5 juin 2001 de l’Office vétérinaire fédéral concernant
 l’identification des animaux à onglons ;
-Vu les recommandations du 15 février 2010 de l’Office vétérinaire fédéral
+Vu l’ordonnance fédérale du 23 novembre 2005 concernant la banque de
+données sur le trafic des animaux (Ordonnance sur la BDTA) ;
+Vu la convention européenne du 6 novembre 2003 sur la protection des
+animaux en transport international ;
+Vu la décision 2001/672/CE du 20 août 2001 portant modalités
+particulières d’application aux mouvements de bovins destinés à pâturer
+durant l’été dans différents lieux situés en montagne ;
+Vu l’ordonnance fédérale du 18 avril 2007 concernant l’importation, le
+transit et l’exportation d’animaux et de produits animaux (OITE) ;
+Vu les recommandations du 15 février 2011 de l’Office vétérinaire fédéral
 pour l’harmonisation des prescriptions cantonales sur l’estivage ;
 Vu le préavis du Service de la sécurité alimentaire et des affaires
 vétérinaires ;
 Sur la proposition de la Direction des institutions, de l’agriculture et des
 forêts,
+
+1
+
+Conditions d'estivage – O
+
+914.10.41
 
 Arrête :
 CHAPITRE PREMIER
@@ -42,12 +59,6 @@ Mesures générales
 cantonal doivent être sains et indemnes d’épizooties contagieuses.
 2 Les animaux qui sont conduits à leur lieu d’estivage dans des véhicules ne
 doivent pas être transportés avec du bétail de boucherie ou du bétail de
-1
-
-Conditions d'estivage – O
-
-914.10.41
-
 commerce. Le transport doit être effectué dans des véhicules nettoyés et
 désinfectés.
 3 Le détenteur d’animaux responsable de l’exploitation d’alpage et les autres
@@ -60,11 +71,11 @@ tenus
 d’observer
 consciencieusement les animaux estivés et de faire appel au vétérinaire
 officiel à la moindre suspicion d’épizootie.
-4 Lorsque des animaux périssent à l’alpage, les cadavres doivent être
-éliminés conformément aux prescriptions de l’ordonnance fédérale
-concernant l’élimination des sous-produits animaux (OESPA). Ainsi, ils
-seront soit conduits à l’incinération, soit enfouis avec l’accord du vétérinaire
-cantonal. Ce dernier tranche les cas particuliers.
+4 Lorsque des animaux périssent à l’alpage, les cadavres doivent être éliminés
+conformément aux prescriptions de l’ordonnance fédérale concernant
+l’élimination des sous-produits animaux (OESPA). Ainsi, ils seront soit
+conduits à l’incinération, soit enfouis avec l’accord du vétérinaire cantonal.
+Ce dernier tranche les cas particuliers.
 5 Les prescriptions en matière de protection des animaux, notamment celles
 qui concernent le transport, la détention et la formation spécifique des
 détenteurs, sont également applicables à l’estivage.
@@ -72,15 +83,10 @@ Art. 2
 
 Obligation d’inscrire les médicaments vétérinaires dans un
 registre
-1 Selon l’ordonnance fédérale sur les médicaments vétérinaires (OMédV),
-presque tous les médicaments vétérinaires administrés à des animaux de
-rente doivent être inscrits dans un registre (médicaments remis sur
-ordonnance, médicaments pour lesquels un temps d’attente doit être respecté,
-médicaments reconvertis ou importés, médicaments non soumis à une
-autorisation de mise sur le marché, médicaments fabriqués selon une formule
-magistrale). Si des médicaments vétérinaires sont administrés à des animaux
-sur l’alpage, les informations suivantes doivent être inscrites dans un journal
-des traitements :
+1 Si des médicaments vétérinaires pour lesquels, selon l’OMédV, il y a une
+obligation d’inscription sont administrés à des animaux de rente sur l’alpage,
+les informations suivantes doivent être inscrites dans un journal des
+traitements :
 a) la date de la première et de la dernière administration ;
 b) l’identification des animaux ou du groupe d’animaux traités, par
 exemple le numéro de la marque auriculaire ;
@@ -88,33 +94,31 @@ c) l’indication thérapeutique ;
 d) la dénomination commerciale du médicament ;
 e) la quantité ;
 f) les délais d’attente ;
-g) les dates de libération des différentes denrées alimentaires issues de
-l’animal de rente ;
-h) le nom de la personne habilitée à remettre le médicament qui a prescrit,
-remis ou administré le médicament vétérinaire.
-
 2
 
 Conditions d'estivage – O
 
 914.10.41
 
+g) les dates de libération des différentes denrées alimentaires issues de
+l’animal de rente ;
+h) le nom de la personne habilitée à remettre le médicament qui a prescrit,
+remis ou administré le médicament vétérinaire.
 2 Si le détenteur d’animaux constitue un stock de médicaments, il doit
-
-conclure une convention sur les médicaments vétérinaires avec son
-vétérinaire. Si une convention MédV est conclue, le vétérinaire doit
-effectuer au moins une visite de l’exploitation d’estivage par saison
-d’estivage (art. 10 et annexe 1 OMédV). Lors de chaque constitution de
-stocks et lors de chaque restitution de médicaments, le détenteur
-d’animaux doit consigner dans un inventaire les données suivantes :
+conclure avec son vétérinaire pour l’exploitation d’estivage une convention
+sur les médicaments vétérinaires. Si une convention MédV est conclue, le
+vétérinaire doit effectuer au moins une visite de l’exploitation d’estivage
+par saison d’estivage (art. 10 et annexe 1 OMédV). Lors de chaque
+constitution de stocks et lors de chaque restitution de médicaments, le
+détenteur d’animaux doit consigner dans un inventaire les données
+suivantes :
 a) la date de remise ;
 b) la dénomination commerciale ;
 c) la quantité, exprimée en unités de confection ;
 d) le fournisseur ou la personne qui reprend les médicaments.
 Art. 3
 Estivage en commun
-Sur les alpages et pâturages du canton, l’estivage en commun est
-interdit :
+1 Sur les alpages et pâturages du canton, l’estivage en commun est interdit :
 a) aux animaux appartenant à des exploitations mises sous séquestre pour
 des raisons de police des épizooties ;
 b) aux animaux malades ou boiteux, notamment aux moutons souffrant du
@@ -126,31 +130,30 @@ indemnes d’arthrite-encéphalite caprine (AEC).
 2 Les animaux qui ont avorté et dont les contrôles sanitaires ne sont pas
 terminés au moment de la montée ne peuvent être conduits à l’estivage.
 3 Les porcs doivent être tenus à l’écart des bovins.
-1
-
 Art. 4
+
 Estivage dans d’autres cantons
+
 Les détenteurs d’animaux qui désirent que leur bétail estive sur des alpages
 et pâturages d’autres cantons se renseignent sur les exigences imposées par
 ces cantons.
-Art. 5
-
-Pâturages et étables
-
-1 Les pâturages doivent être clôturés de telle manière que les animaux ne
-
-puissent s’en échapper.
-2 Les clôtures doivent être maintenues constamment en bon état.
-3 Toutes les étables seront nettoyées et désinfectées avant la montée.
 
 3
 
 Conditions d'estivage – O
 
+Art. 5
+
 914.10.41
 
-4 Une réserve de fourrage pour au moins trois jours doit être disponible
+Pâturages, étables et réserve de fourrage
 
+1 Les pâturages doivent être clôturés de telle manière que les animaux ne
+
+puissent s’en échapper.
+2 Les clôtures doivent être maintenues constamment en bon état.
+3 Toutes les étables sont nettoyées et désinfectées avant la montée.
+4 Une réserve de fourrage pour au moins trois jours doit être disponible
 dans chaque alpage ou à proximité.
 Art. 6
 
@@ -164,8 +167,8 @@ l’exploitation d’estivage ;
 c) contrôler l’identification des animaux à onglons ;
 d) s’assurer que les pâturages sont entretenus correctement, que les
 clôtures des pâturages sont en bon état (art. 5 al. 1 et 2), que les étables
-ont été nettoyées et désinfectées (art. 5 al. 3 et 4), que les animaux sont
-en bonne condition et que leur état de santé ne présente rien de suspect.
+ont été nettoyées et désinfectées (art. 5 al. 3), que les animaux sont en
+bonne condition et que leur état de santé ne présente rien de suspect.
 2 Le Service de l’agriculture indemnise les préposés locaux pour les tâches
 prévues à l’alinéa 1, conformément à la législation en la matière.
 CHAPITRE 2
@@ -183,21 +186,28 @@ responsable de l’exploitation. Ce chef d’exploitation porte la responsabilit
 des points suivants :
 a) Il doit réceptionner les documents d’accompagnement prescrits, les
 listes des animaux et les certificats requis que lui remettent les
-détenteurs d’animaux le jour où les animaux sont amenés à
-l’exploitation d’estivage.
-b) Il doit, aux termes de l’article 8 OFE, établir un registre des animaux
-qui mentionne les variations d’effectif (arrivées et départs), les
-numéros des marques d’identification et les données relatives aux
-saillies.
+
 4
 
 Conditions d'estivage – O
 
+b)
+
+c)
+d)
+
+e)
+
 914.10.41
 
-c) Il doit tenir à jour le registre des animaux, en y inscrivant les
+détenteurs d’animaux le jour où les animaux sont amenés à
+l’exploitation d’estivage.
+Il doit, aux termes de l’article 8 OFE, établir un registre des animaux
+qui mentionne les variations d’effectif (arrivées et départs), les numéros
+des marques d’identification et les données relatives aux saillies.
+Il doit tenir à jour le registre des animaux, en y inscrivant les
 éventuelles mutations survenant au cours de l’estivage.
-d) Il restitue, à la fin de l’estivage, les documents d’accompagnement
+Il restitue, à la fin de l’estivage, les documents d’accompagnement
 apportés au début de l’estivage, à condition :
 – qu’il n’y ait pas de changement de propriétaire et que les animaux
 retournent dans leur exploitation d’origine ;
@@ -206,47 +216,69 @@ d’accompagnement soient toujours valables.
 Il atteste ces points sur le document d’accompagnement qu’il réutilise
 en y inscrivant le numéro BDTA de l’exploitation d’estivage, en y
 apposant sa signature et la date et en y ajoutant la note suivante : « Les
-confirmations figurant aux chiffres 4 et 5 sont toujours valables ».
+confirmations figurant aux chiffres 4 et 5 sont toujours valables. »
 Si ces conditions ne sont pas réunies, il doit remplir un nouveau
 document d’accompagnement.
-e) Il actualise les mutations sur les listes des animaux, signe ces dernières
+Il actualise les mutations sur les listes des animaux, signe ces dernières
 à l’emplacement prévu et les rend au propriétaire des animaux avec les
 documents d’accompagnement.
+
 Art. 9
+
 Document d’accompagnement – Liste des animaux
+
+1
+
 Les animaux à onglons ne peuvent être transportés dans une autre
 exploitation qu’avec un document d’accompagnement.
 2 Lorsque plusieurs animaux sont transportés, il est recommandé de les
 mentionner sur la liste des animaux.
 3 La liste des animaux ne peut être utilisée que conjointement avec un
 document d’accompagnement.
-1
-
 Art. 10
-
-Notification à la BDTA des mouvements d’animaux de
-l’espèce bovine
+Notification à la BDTA des mouvements
+a) Animaux de l’espèce bovine :
 Tous les mouvements d’animaux de l’espèce bovine déplacés vers des
-exploitations d’estivage, des exploitations de pâturage, des exploitations de
-pâturage communautaire ou estivés à l’étranger doivent être notifiés à la
-banque de données sur le trafic des animaux (BDTA). Les informations de
-celle-ci concernant les divers types et possibilités de notification doivent
-être prises en considération.
-
+exploitations d’estivage, des exploitations de pâturage, des
+exploitations de pâturage communautaire ou estivés à l’étranger doivent
+être notifiés à la banque de données sur le trafic des animaux (BDTA).
+Les informations de celle-ci concernant les divers types et possibilités
+de notification doivent être prises en considération.
 5
 
 Conditions d'estivage – O
 
 914.10.41
 
+b) Animaux de l’espèce porcine :
+Les entrées de porcs sur les exploitations d’estivage doivent être
+notifiées à la BDTA via le portail Internet www.agate.ch ou au moyen
+d’une carte de notification. Pour chaque notification, le nombre de
+porcs, l’exploitation d’origine et la date d’entrée doivent être
+mentionnés.
+c) Animaux de l’espèce équine :
+Le changement de détenteur qui a lieu lors de l’alpage de chevaux et
+d’ânes doit être notifié par le propriétaire via le portail Internet
+www.agate.ch. En plus du numéro de l’exploitation d’origine, de
+l’exploitation de destination et de la date de mutation, les numéros
+d’identification des animaux (UELN) doivent également être
+communiqués.
 CHAPITRE 3
 Mesures préventives
 Art. 11
-Bétail bovin
+Avortements avant l’estivage
+Les animaux ayant avorté et dont les contrôles sanitaires ne sont pas encore
+achevés au moment de la montée à l’alpage ne peuvent être amenés.
+Art. 12
+
+Vaccination contre le charbon symptomatique chez les bovins
+
 1 La vaccination contre le charbon symptomatique est facultative pour le
+
 bétail alpé sur les pâturages du canton.
-2 Elle est toutefois recommandée pour le bétail alpé sur les alpages situés
-dans les communes des districts suivants :
+2 Les animaux non vaccinés qui périssent à cause du charbon
+symptomatique sont indemnisés par Sanima uniquement si le sinistre s’est
+produit en dehors des zones à risque énumérées ci-dessous :
 a) Gruyère
 – Cerniat : Le Sapallex, La Chia, Lanthermannli, Stöck, Chüersch,
 Hammerboden-du-Milieu,
@@ -259,6 +291,12 @@ Murs-Blancs, Le Bourgoz, Le Leyti, La Foreyre, Le Vajux,
 Vacheresse ;
 – Gruyères : Les Groins ;
 – Haut-Intyamon : Fenil-Derrey, Tsuatsau-Dessous ;
+6
+
+Conditions d'estivage – O
+
+914.10.41
+
 – La Roche : Brunisholzena ;
 – Villarvolard : La Guille ;
 b) Singine
@@ -270,94 +308,99 @@ c) Veveyse
 3 Le vétérinaire atteste cette vaccination sur un certificat annexé au
 document d’accompagnement et transmet la liste des vaccinations au
 Service de la sécurité alimentaire et des affaires vétérinaires (SAAV). Les
-honoraires vétérinaires sont à la charge du détenteur. Le vaccin est payé
-par l’Etablissement d’assurance des animaux de rente (Sanima) à raison de
+honoraires vétérinaires sont à la charge du détenteur. Le vaccin est payé par
+l’Etablissement d’assurance des animaux de rente (Sanima) à raison de
 2 francs par bête vaccinée.
 4 En cas de mort par le charbon symptomatique, le responsable de
 l’exploitation d’estivage est tenu d’aviser le propriétaire de l’animal, le
 préposé local responsable du cercle d’alpage et le vétérinaire officiel,
-6
-
-Conditions d'estivage – O
-
-914.10.41
-
-lesquels procèdent conformément à la législation en la matière. Les
-animaux non vaccinés qui périssent à cause du charbon symptomatique
-sont indemnisés par Sanima uniquement si le sinistre s’est produit en
-dehors des zones à risque énumérées ci-dessus.
-5 Les bovins atteints d’hypodermose sont interdits d’estivage dans le
-canton. Les bovins porteurs de signes visibles d’hypodermose sont
+lesquels procèdent conformément à la législation en la matière.
+Art. 13
+Hypodermose chez les bovins
+1 Les bovins atteints d’hypodermose sont interdits d’estivage dans le
+canton.
+2
+Les bovins porteurs de signes visibles d’hypodermose sont
 immédiatement exclus de l’estivage et annoncés au vétérinaire cantonal.
-6 Tout avortement des animaux de l’espèce bovine doit être considéré comme
-un risque de maladie contagieuse. Le détenteur d’animaux responsable doit
-annoncer au vétérinaire de contrôle compétent tout avortement survenant
-chez des bovins. Les femelles qui présentent des signes d’un avortement
-prochain ou qui ont déjà avorté doivent être immédiatement séparées du
-troupeau. Elles doivent être isolées du troupeau, tant que les examens
-vétérinaires ne sont pas terminés. Les employés de l’exploitation d’alpage
-doivent prendre toutes les mesures de précaution qui sont en leur pouvoir,
-compte tenu des circonstances, pour empêcher une propagation ; ils doivent
-notamment éliminer le fœtus et les arrière-faix selon les prescriptions, une
-fois que ces derniers ont été examinés. Ils veilleront également à nettoyer à
-plusieurs reprises soigneusement les ustensiles souillés après chaque usage,
-l’animal lui-même et l’emplacement où il se trouvait. Le vétérinaire de
-contrôle veille à l’application des mesures indispensables, notamment les
-examens de laboratoire, la destruction du fœtus et des arrière-faix et la
-désinfection.
-7 BVD : Dans les exploitations de pâturage, les exploitations d’estivage et
-les exploitations de pâturage communautaire, au sens des articles 7 à 9 de
-l’ordonnance du 7 décembre 1998 sur la terminologie agricole (OTerm),
-dans lesquelles des bovins de différentes unités d’élevage sont détenus ou
-dans lesquelles le contact avec des bovins d’autres unités d’élevage est
-possible,
-a) Les bovins ne peuvent être amenés que s’ils ont été testés négatifs à
-l’égard de la diarrhée virale bovine (BVD) et que s’ils ne sont soumis à
-aucune mesure de séquestre. Pour leur permettre le contrôle du statut
-BVD, il est recommandé aux détenteurs d’animaux responsables de
-l’estivage de demander une confirmation attestant que les animaux ont
-été testés négatifs et, le cas échéant, qu’ils ne sont soumis à aucune
-mesure de séquestre (liste actuelle du troupeau de la BDTA).
-b) Tous les nouveau-nés et tous les avortements découverts sur les
-exploitations d’estivage doivent être examinés à l’égard de la BVD.
-c) Les exploitations de pâturage, d’estivage et de pâturage communautaire
-situées sur le territoire du canton de Fribourg qui prennent des animaux
-en gestation frappés d’une interdiction de déplacement doivent en
+Art. 14
+
+Avortements durant l’estivage
+
+1 Tout avortement des animaux de l’espèce bovine doit être considéré comme
+
+un risque de maladie contagieuse.
+2 Le détenteur d’animaux responsable doit annoncer au vétérinaire de
+contrôle compétent tout avortement survenant chez des bovins.
+3 Les femelles qui présentent des signes d’un avortement prochain ou qui ont
+déjà avorté doivent être immédiatement séparées du troupeau. Elles doivent
+être isolées du troupeau, tant que les examens vétérinaires ne sont pas
+terminés.
+4 Les employés de l’exploitation d’alpage doivent prendre toutes les mesures
+de précaution qui sont en leur pouvoir, compte tenu des circonstances, pour
+empêcher une propagation ; ils doivent notamment éliminer le fœtus et les
+arrière-faix selon les prescriptions, une fois que ces derniers ont été
 7
 
 Conditions d'estivage – O
 
-d)
-
-e)
-
-f)
-
-g)
-
 914.10.41
 
+examinés. Ils veillent également à nettoyer à plusieurs reprises
+soigneusement les ustensiles souillés après chaque usage, l’animal lui-même
+et l’emplacement où il se trouvait.
+5 Le vétérinaire de contrôle veille à l’application des mesures
+indispensables, notamment les examens de laboratoire, la destruction du
+fœtus et des arrière-faix et la désinfection.
+Art. 15
+
+Diarrhée virale bovine (BVD)
+
+Dans les exploitations de pâturage, les exploitations d’estivage et les
+exploitations de pâturage communautaire, au sens des articles 7 à 9 OTerm,
+dans lesquelles des bovins de différentes unités d’élevage sont détenus ou
+dans lesquelles le contact avec des bovins d’autres unités d’élevage est
+possible :
+a) les bovins ne peuvent être amenés que s’ils ont été testés négatifs à
+l’égard de la diarrhée virale bovine (BVD) et que s’ils ne sont soumis à
+aucune mesure de séquestre. Pour le contrôle du statut BVD, les
+détenteurs d’animaux responsables de l’estivage peuvent demander une
+confirmation attestant que les animaux ont été testés négatifs et, le cas
+échéant, qu’ils ne sont soumis à aucune interdiction de déplacement
+(liste actuelle du troupeau de la BDTA) ;
+b) sur les exploitations d’estivage, tous les nouveau-nés et tous les
+avortements découverts doivent être examinés à l’égard de la BVD ;
+c) les exploitations de pâturage, d’estivage et de pâturage communautaire
+situées sur le territoire du canton de Fribourg qui prennent des animaux
+en gestation frappés d’une interdiction de déplacement doivent en
 avertir le Service de la sécurité alimentaire et des affaires vétérinaires
-(SAAV), chemin de la Madeleine 1, 1763 Granges-Paccot, jusqu’au 30
-avril 2010 par l’intermédiaire du détenteur d’animaux responsable de
-l’estivage.
-Tous les propriétaires d’animaux qui amènent des animaux dans des
+(SAAV), chemin de la Madeleine 1, 1763 Granges-Paccot, jusqu’au
+30 avril 2011 par l’intermédiaire du détenteur d’animaux responsable
+de l’estivage ;
+d) tous les propriétaires d’animaux qui amènent des animaux dans des
 exploitations d’estivage selon la lettre c doivent être informés au
 préalable, par le détenteur d’animaux responsable de l’estivage, du fait
 que des animaux frappés d’interdiction de déplacement sont acceptés et
-que le risque est accru.
-Les animaux en gestation frappés d’une interdiction de déplacement
-doivent être accompagnés d’un document d’accompagnement rouge
-indiquant les dates d’insémination ou de saillie.
-Les bovins au terme de la gestation doivent être isolés du reste du
+que le risque est accru ;
+e) les animaux en gestation frappés d’une interdiction de déplacement
+doivent être munis d’un document d’accompagnement rouge indiquant
+les dates d’insémination ou de saillie ;
+f) les bovins au terme de la gestation doivent être isolés du reste du
 troupeau en vue du vêlage ou reconduits dans l’exploitation de
-provenance.
-Les nouveau-nés doivent être isolés du troupeau et sont sous séquestre
-jusqu’à connaissance du résultat du test BVD visible sur la BDTA.
+provenance ;
+8
 
-Art. 12
+Conditions d'estivage – O
+
+914.10.41
+
+g) les nouveau-nés doivent être isolés du troupeau et mis sous séquestre
+jusqu’à connaissance du résultat du test BVD visible sur la BDTA.
+Art. 16
+
 Moutons
+
 1 La gale n’est plus considérée comme une épizootie à combattre ; il est
+
 cependant vivement recommandé d’administrer un traitement acaricide avant
 l’estivage, dont les frais sont à la charge du détenteur.
 2 Seuls des animaux ayant des onglons sains peuvent être estivés. Les
@@ -373,35 +416,31 @@ des moutons infectés n’est autorisé.
 4 Tout avortement doit être annoncé au vétérinaire de contrôle qui prendra les
 mesures nécessaires, notamment les prélèvements pour les examens de
 laboratoire.
-Art. 13
+Art. 17
 Chèvres
-Seuls les caprins provenant de troupeaux reconnus officiellement
-indemnes d’AEC durant trois ans consécutifs peuvent être conduits en
-estivage commun.
-
-1
-
-8
-
-Conditions d'estivage – O
-
-914.10.41
-
+1 Seuls les caprins provenant de troupeaux reconnus officiellement
+indemnes d’AEC peuvent être conduits en estivage commun.
 2 Tout avortement doit être annoncé au vétérinaire de contrôle qui prendra les
-
 mesures nécessaires, notamment les prélèvements pour les examens de
 laboratoire.
 CHAPITRE 4
 Estivage à l’étranger
-Art. 14
+Art. 18
 Champ d’application
 Par pacage frontalier, on entend, par définition, l’action de mener au pâturage
 du bétail bovin vers une zone frontalière limitée à 10 kilomètres d’un côté et
 de l’autre de la frontière entre un Etat membre de l’Union européenne et la
 Suisse. Cependant, les autorités compétentes concernées peuvent
-exceptionnellement autoriser une profondeur plus grande de part et d’autre
-de la frontière entre la Suisse et la Communauté.
-Art. 15
+exceptionnellement autoriser une profondeur plus grande de part et d’autre de
+la frontière entre la Suisse et la Communauté.
+
+9
+
+Conditions d'estivage – O
+
+Art. 19
+
+914.10.41
 
 Mesures en Suisse avant le début de l’estivage
 
@@ -412,10 +451,10 @@ pacage. Le vétérinaire officiel établit un certificat sanitaire, qui accompag
 les animaux à leur lieu de destination. Le certificat sanitaire à utiliser pour le
 pacage ou le pacage journalier des bovins est celui qui est reproduit dans le
 système TRACES. Pour le pacage des autres catégories d’animaux, l’accord
-bilatéral ne fixe aucun certificat spécial. C’est la raison pour laquelle il
-faudra convenir avec les services vétérinaires du lieu de destination du
-certificat à utiliser. Le certificat sanitaire à utiliser pour le pacage frontalier
-ou le pacage journalier doit contenir les informations suivantes :
+bilatéral ne fixe aucun certificat spécial. C’est la raison pour laquelle il faut
+convenir, avec les services vétérinaires du lieu de destination, du certificat à
+utiliser. Le certificat sanitaire à utiliser pour le pacage frontalier ou le pacage
+journalier doit contenir les informations suivantes :
 a) la confirmation du vétérinaire officiel que l’exploitation de provenance
 des animaux qu’il est prévu d’estiver ne fait l’objet d’aucune
 interdiction ou limitation liée à une épizootie bovine ;
@@ -427,14 +466,8 @@ qu’ils n’ont pas eu de contact avec des animaux importés ;
 d) le nombre d’animaux de l’espèce bovine et l’identification des animaux
 (marque auriculaire) ;
 e) le numéro d’agrément du transporteur (si la distance de transport est
-supérieure à 50 km). A cet effet, les véhicules devront être conformes
-aux exigences en vigueur et autorisés par le SAAV ;
-9
-
-Conditions d'estivage – O
-
-914.10.41
-
+supérieure à 50 km). A cet effet, les véhicules devront être conformes aux
+exigences en vigueur et autorisés par le SAAV ;
 f) l’adresse de l’exploitation de destination, y compris le code
 d’enregistrement du pâturage. En cas de pacage frontalier en Allemagne,
 cette rubrique ne doit pas être remplie.
@@ -449,7 +482,16 @@ des animaux et de la date prévue du retour en Suisse).
 animaux au plus tard dans les vingt-quatre heures précédant la date prévue
 d’arrivée des animaux sur le lieu de pacage frontalier (au moyen d’un
 message TRACES).
-4 Le détenteur d’animaux annonce à la BDTA le départ d’animaux de
+
+10
+
+Conditions d'estivage – O
+
+914.10.41
+
+4
+
+Le détenteur d’animaux annonce à la BDTA le départ d’animaux de
 l’espèce bovine.
 5 Les animaux doivent rester sous contrôle douanier pendant toute la durée
 du pacage à l’étranger. Le détenteur des animaux doit s’informer des
@@ -460,69 +502,36 @@ perçoit plus d’émoluments vétérinaires sur mandat de l’OVF.
 SAAV et les autorités vétérinaires étrangères compétentes de tout contact
 de ses animaux avec des animaux du pays voisin et à communiquer à ces
 dernières la date de la fin du pacage.
-8 En ce qui concerne la BVD, les dispositions du Chapitre 3 (art. 11 al. 7)
-s’appliquent par analogie.
-9 En ce qui concerne la vaccination contre la maladie de la langue bleue,
-celle-ci est obligatoire pour les bovins et ovins estivés à l’étranger. Pour les
-chèvres, la vaccination est recommandée.
-Art. 16
+8 En ce qui concerne la BVD, les dispositions de l'article 15 de la présente
+ordonnance s’appliquent par analogie.
+Art. 20
+
 Mesures au lieu de destination à l’étranger
-Les animaux ne devraient pas avoir de contact avec des troupeaux
-étrangers (seuls les troupeaux autrichiens, parmi tous les troupeaux de
-bovins des pays qui nous entourent, sont considérés comme
-« officiellement indemnes d’IBR sur le plan national », la BVD étant
-également présente à de nombreux endroits).
-2 Les autorités vétérinaires compétentes procèdent sans tarder à un contrôle
-vétérinaire officiel des animaux au lieu de destination. Le détenteur
+
 1
 
-10
-
-Conditions d'estivage – O
-
-914.10.41
-
+Les animaux ne devraient pas avoir de contact avec des troupeaux
+étrangers.
+2 Les autorités vétérinaires compétentes procèdent sans tarder à un contrôle
+vétérinaire officiel des animaux au lieu de destination. Le détenteur
 d’animaux doit annoncer à temps, à l’autorité vétérinaire étrangère,
 l’arrivée des animaux sur le lieu de pacage.
 3 Selon la décision 2001/672/CE, les animaux doivent être enregistrés dans
 la banque de données nationale sur les mouvements d’animaux du pays de
 destination au plus tard sept jours après la date de montée à l’alpage.
-4 Le vétérinaire officiel de l’exploitation d’estivage procède à l’examen
-des animaux dans les quarante-huit heures avant leur départ et établit un
+4 Le vétérinaire officiel de l’exploitation d’estivage procède à l’examen des
+animaux dans les quarante-huit heures avant leur départ et établit un
 certificat sanitaire pour le retour des animaux du pacage frontalier. A cette
-fin, il utilisera, pour les bovins, le certificat sanitaire pour l’estivage
-reproduit dans le système TRACES. Le détenteur suisse des animaux doit
-demander le certificat requis et annoncer à temps à l’autorité étrangère la
-date du retour des animaux en Suisse.
+fin, il utilise, pour les bovins, le certificat sanitaire pour l’estivage reproduit
+dans le système TRACES. Le détenteur suisse des animaux doit demander
+le certificat requis et annoncer à temps à l’autorité étrangère la date du
+retour des animaux en Suisse.
 5 Le certificat sanitaire pour le retour des bovins du pacage frontalier doit
 contenir les données suivantes :
 a) la date de départ ;
 b) le nombre de bovins et l’identification des animaux (numéro de la
 marque auriculaire) ;
 c) l’adresse de l’exploitation de destination ;
-d) le numéro d’agrément du transporteur (si la distance de transport est
-supérieure à 50 km) ;
-e) la confirmation du vétérinaire officiel que les animaux ont été
-examinés dans les quarante-huit heures avant leur départ pour le retour
-dans leur exploitation de provenance et qu’ils n’ont présenté aucun
-signe de maladie infectieuse ;
-f) la confirmation du vétérinaire officiel que la zone de pacage dans
-laquelle les animaux ont séjourné ne fait l’objet d’aucune interdiction
-ou limitation liée à des maladies touchant les espèces bovines et
-qu’aucun cas de tuberculose, de brucellose ou de leucose n’a été
-constaté au cours de la période de pacage.
-6 Les autorités vétérinaires compétentes du pays de pacage annoncent au
-SAAV le retour des animaux au plus tard dans les vingt-quatre heures
-avant leur départ du lieu de pacage (par message TRACES). Le détenteur
-des animaux s’engage à informer à temps le SAAV de la fin de la période
-de pacage.
-Art. 17
-
-Mesures en Suisse après le retour des animaux
-
-1 Les animaux et le certificat sanitaire établi par les autorités vétérinaires
-
-étrangères doivent être contrôlés, immédiatement après le retour, par le
 
 11
 
@@ -530,56 +539,80 @@ Conditions d'estivage – O
 
 914.10.41
 
-vétérinaire officiel. Celui-ci sera averti par le SAAV qui aura reçu le
-message TRACES.
+d) le numéro d’agrément du transporteur (si la distance de transport est
+supérieure à 50 km) ;
+e) la confirmation du vétérinaire officiel que les animaux ont été examinés
+dans les quarante-huit heures avant leur départ pour le retour dans leur
+exploitation de provenance et qu’ils n’ont présenté aucun signe de
+maladie infectieuse ;
+f) la confirmation du vétérinaire officiel que la zone de pacage dans
+laquelle les animaux ont séjourné ne fait l’objet d’aucune interdiction
+ou limitation liée à des maladies touchant les espèces bovines et
+qu’aucun cas de tuberculose, de brucellose ou de leucose n’a été
+constaté au cours de la période de pacage.
+6 Les autorités vétérinaires compétentes du pays de pacage annoncent au
+SAAV le retour des animaux au plus tard dans les vingt-quatre heures avant
+leur départ du lieu de pacage (par message TRACES). Le détenteur des
+animaux s’engage à informer à temps le SAAV de la fin de la période de
+pacage.
+Art. 21
+Mesures en Suisse après le retour des animaux
+1 Les animaux et le certificat sanitaire établi par les autorités vétérinaires
+étrangères doivent être contrôlés, immédiatement après le retour, par le
+vétérinaire officiel. Celui-ci est averti par le SAAV qui a reçu le message
+TRACES.
 2 Le détenteur annonce à la BDTA le retour des animaux de l’espèce
 bovine.
 3 Dans des cas fondés, le vétérinaire cantonal peut exiger des examens à
 l’égard de l’IBR ou à l’égard d’autres maladies.
-Art. 18
+Art. 22
+
 Document d’accompagnement selon l’article 12 OFE
+
 Pour le transport des animaux du troupeau de provenance à la frontière
-douanière et leur transport de retour, de la frontière douanière au troupeau
+douanière et leur transport de retour de la frontière douanière au troupeau
 de provenance, le certificat sanitaire établi par le vétérinaire officiel fait
 office de document d’accompagnement au sens de l’article 12 OFE. Le
 détenteur des animaux ne doit par conséquent pas établir de document
 d’accompagnement.
-CHAPITRE 5
-Dispositions pénales et finales
-Art. 19
-Infractions
-Les infractions aux prescriptions de la présente ordonnance sont
-punissables conformément aux dispositions de la loi fédérale sur les
-épizooties.
-2 Les auteurs sont civilement responsables du dommage résultant de leur
-comportement illicite.
-1
 
-Art. 20
-Mesures d’urgence
-Le vétérinaire cantonal est autorisé à prendre d’urgence les mesures qu’il
-jugera utiles en vue de l’application de la présente ordonnance.
-Art. 21
-Abrogation
-L’ordonnance du 7 avril 2009 fixant les conditions d’estivage (RSF
-914.10.41) est abrogée.
-Art. 22
-
-Entrée en vigueur
-
-1 La présente ordonnance entre en vigueur avec effet rétroactif au 1er avril
-
-2010.
-2 Elle est communiquée aux préfectures, aux vétérinaires, au responsable
-
-de la région d’estivage, aux préposés locaux de l’agriculture responsables
 12
 
 Conditions d'estivage – O
 
 914.10.41
 
-des cercles d’alpage, aux postes de gendarmerie ainsi qu’à la Société
+CHAPITRE 5
+Dispositions pénales et finales
+Art. 23
+Infractions
+1 Les infractions aux prescriptions de la présente ordonnance sont
+punissables conformément aux dispositions de la loi fédérale sur les
+épizooties.
+2 Les auteurs sont civilement responsables du dommage résultant de leur
+comportement illicite.
+Art. 24
+
+Mesures d’urgence
+
+Le vétérinaire cantonal est autorisé à prendre d’urgence les mesures qu’il
+jugera utiles en vue de l’application de la présente ordonnance.
+Art. 25
+
+Abrogation
+
+L’ordonnance du 20 avril 2010 fixant les conditions d’estivage (RSF
+914.10.41) est abrogée.
+Art. 26
+
+Entrée en vigueur
+
+1 La présente ordonnance entre en vigueur avec effet rétroactif au 1er avril
+
+2011.
+2 Elle est communiquée aux préfectures, aux vétérinaires, au responsable de
+la région d’estivage, aux préposés locaux de l’agriculture responsables des
+cercles d’alpage, aux postes de gendarmerie ainsi qu’à la Société
 d’économie alpestre.
 
 13
