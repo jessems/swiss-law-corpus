@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "914.100"
 title: "Veterinärverordnung"
 lang: "rm"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/51665/rm"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/51666/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9786"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ Art. 1
 Il departament fixescha il dumber necessari d'inspecturas e d'inspecturs Inspecturas ed
 d'avieuls sco er d'expertas e d'experts da stimaziun. El assegna in tschert inspecturs
 d'avieuls sco er
-expertas ed
 territori a las inspecturas ed als inspecturs d'avieuls.
+expertas ed
 experts da
 stimaziun
 
@@ -42,7 +42,7 @@ direcziun d'ina pratica
 
 1.
 
-DISPOSIZIUNS COMMUNABLAS
+DISPOSIZIUNS CUMINAIVLAS
 
 Art. 3
 1
@@ -63,7 +63,7 @@ lieu d'origin sco er l'adressa da domicil exacta da la petenta u dal petent.
 2
 En la dumonda stoi vegnir inditgà, nua che la pratica duai vegnir manada
 (adressa da la pratica).
-1-1-2009
+1-7-2011
 
 1
 
@@ -74,6 +74,7 @@ Sche l'activitad duai avair lieu en il rom d'ina pratica cuminaivla, ston
 vegnir inditgadas las autras titularas ed ils auters titulars da la permissiun
 per pratitgar la professiun da la tgira da la sanadad d'animals e la furma
 giuridica da la collavuraziun.
+
 3
 
 Agiuntas tar la
@@ -136,7 +137,7 @@ l'attest d'avair absolvì la scolaziun prescritta.
 Art. 11
 Permess èsi – ultra da far il rapport preliminar – en spezial da:
 1. giuditgar l'animal exteriuramain (analisa da l'aspect);
-1-1-2009
+1-7-2011
 
 Ordinaziun davart ils fatgs veterinars (Ovet)
 2.
@@ -150,7 +151,7 @@ far l'inseminaziun.
 Art. 12
 Scumandadas èn cunzunt tut las analisas vi d'animals che ston vegnir Activitads
 inseminads e che na ston betg vegnir inseminads en il senn d'ina analisa scumandadas
-cumplessiva ed independenta dals organs genitals ubain scumandà esi da
+cumplessiva ed independenta dals organs genitals ubain scumandà èsi da
 prender mesiras terapeuticas vi dals organs genitals u da far diagnosas
 scientificas sco expertisas dals ovaris.
 Art. 13
@@ -194,7 +195,7 @@ L'uffizi fixescha ils termins da l'examen.
 Art. 17
 L'uffizi definescha il cuntegn da l'examen.
 
-1-1-2009
+1-7-2011
 
 Termin da
 l'examen
@@ -225,7 +226,6 @@ almain 4 (suffizient) e sche nagina nota n'è sut 3,5.
 3
 Il resultat da l'examen vegn communitgà en scrit.
 Art. 19
-1
 Persunas che exequeschan gia legalmain lur activitad en in auter chantun
 e che vulan exequir ussa questa activitad er en il chantun Grischun, ston
 s'annunziar tar l'uffizi avant che cumenzar cun l'activitad. Ellas ston sa
@@ -235,6 +235,7 @@ legala.
 L'uffizi po fixar cundiziuns per l'activitad en il chantun Grischun. En
 spezial po el pretender da repeter l'examen cumplettamain u parzialmain u
 d'absolver posteriuramain ina scolaziun.
+1
 
 III.
 Permissiun da
@@ -254,12 +255,11 @@ ensemen cun la dumonda per ina tala.
 Art. 21
 2. ulteriuras
 Ad ina persuna che pratitgescha in'ulteriura professiun da la tgira da la
-professiuns da la
-sanadad d'animals po vegnir concedida ina permissiun da commerzi en
+professiuns da la sanadad d'animals po vegnir concedida ina permissiun da commerzi en
 tgira da la
 sanadad d'animals detagl per tschertas gruppas da medicaments da la categoria D sco per
 a) dimensiun
-exempel per medicaments omeopatics u antroposifics.
+exempel per medicaments omeopats u antroposofics.
 
 b) premissas
 
@@ -281,7 +281,7 @@ examen a bucca d'almain ¼ d'ura.
 4
 Per l'examen valan dal rest ils artitgels 15 ss. confurm al senn.
 
-1-1-2009
+1-7-2011
 
 Ordinaziun davart ils fatgs veterinars (Ovet)
 
@@ -312,8 +312,13 @@ cumpetenta per il deposit regular dals medicaments e per la contabilitad cuminai
 posseder ina permissiun da commerzi en detagl.
 2
 Sch'i n'è vegnida designada nagina persuna sco cumpetenta, è mintga
-persuna che posseda ina premissiun da commerzi en detagl responsabla
+persuna che posseda ina permissiun da commerzi en detagl responsabla
 per il deposit e per la contabilitad.
+Art. 25a 1)
+L'applicaziun da medicaments cun agid d'in bavriel u d'auters apparats da Applicaziun a
+narcosa dastga vegnir fatga mo cun l'intent da far ina diagnosa. Las distanza
+eventualas excepziuns decida il veterinari cumpetent en enclegientscha
+cun l'uffizi.
 
 IV.
 
@@ -335,19 +340,19 @@ Ils centers regiunals da rimnada servan al deposit da cadavers d'animals Centers
 rimnada
 (inclusiv da selvaschina) fin ad in pais da 70 kilos sco er da restanzas da
 1. intent
-d'animals che pervegnan da meztgas e da mazlarias u da batgarias
-privatas.
-Art. 28
-La vischnanca da staziunament regla, en enclegientscha cun las 2. organisaziun
-vischnancas associadas, las uras d'avertura dal center regiunal da rimnada.
-Ella designescha l'instituziun u la persuna ch'è cumpetenta per prender
-encunter, per depositar, per pinar per la spediziun e per mantegnair il
-center da rimnada.
-1-1-2009
+1) versiun tenor CR dal 1. da mars 2011; entrà en vigur il 1. d'avrigl 2011
+
+1-7-2011
 
 5
 
 914.100
+
+Ordinaziun davart ils fatgs veterinars (Ovet)
+d'animals che pervegnan da meztgas e da mazlarias u da batgarias
+privatas.
+
+2. Organisaziun
 
 Transport al
 center da rimnada
@@ -359,16 +364,12 @@ Servetsch d'ir a
 prender cadavers
 d'animals
 
-Allontanament
-sin alps e sin
-culms
-
-Surveglianza
-
-6
-
-Ordinaziun davart ils fatgs veterinars (Ovet)
-
+Art. 28
+La vischnanca da staziunament regla, en enclegientscha cun las
+vischnancas associadas, las uras d'avertura dal center regiunal da rimnada.
+Ella designescha l'instituziun u la persuna ch'è cumpetenta per prender
+encunter, per depositar, per pinar, per la spediziun e per il mantegniment
+dal center da rimnada.
 Art. 29
 Il transport da las restanzas d'animals al center regiunal da rimnada è da
 princip chaussa da las possessuras e dals possessurs d'animals. En cas da
@@ -381,35 +382,46 @@ vischnanca.
 Art. 31
 1
 Cadavers d'animals cun in pais da passa 70 kilos vegnan transportads dal
-servetsch d'ir a prender cadavers d'animals. Per il transport ston els vegnir
-pinads en la vischnanca ubain a l'ur d'ina via principala u d'ina via da
-colliaziun. Las possessuras ed ils possessurs d'animals annunzian tals
-cadavers d'animals al center designà da la vischnanca. Il center transmetta
-l'annunzia al servetsch d'ir a prender cadavers d'animals.
+servetsch d'ir a prender cadavers d'animals. Els ston vegnir pinads en la
+vischnanca ubain a l'ur d'ina via principala u d'ina via da colliaziun. Las
+possessuras ed ils possessurs d'animals annunzian tals cadavers d'animals
+al center designà da la vischnanca. Il center transmetta l'annunzia al
+servetsch d'ir a prender cadavers d'animals.
 2
 L'allontanament sto vegnir fatg entaifer 24 uras, en cas excepziunals e
 durant las fins d'emna entaifer maximalmain 48 uras dapi l'entrada d'ina
 annunzia. En cas ch'il servetsch d'ir a prender vegn duvrà per cadavers
 d'animals d'in pais sut 70 kilos, vegnan ils custs da transport adossads a la
 vischnanca.
+
+Allontanament
+sin alps e sin
+culms
+
 Art. 32
 Cadavers d'animals che pervegnan sin alps e sin culms giu da via ston
 vegnir transportads tar ina via charrabla, nua ch'els pon vegnir chargiads
 si dal servetsch d'ir a prender cadavers d'animals. Ubain ch'els ston vegnir
 sutterrads tenor las disposiziuns respectivas.
+
+Surveglianza
+
 Art. 33
 La surveglianza da la dismessa da products secundars animals è chaussa
 da l'uffizi. El po relaschar directivas tecnicas professiunalas per ils centers
-communals e regiunals da rimnada sco er per il servetsch d'ir a prender
-cadavers d'animals.
 
-1-1-2009
+6
+
+1-7-2011
 
 Ordinaziun davart ils fatgs veterinars (Ovet)
 
-V.
-
 914.100
+
+communals e regiunals da rimnada sco er per il servetsch d'ir a prender
+cadavers d'animals.
+
+V.
 
 Protecziun dals animals
 
@@ -425,8 +437,7 @@ dal veterinari da l'effectiv.
 veterinaria u tras
 2
 La veterinaria u il veterinari da l'effectiv conferma cun sia annunzia che il veterinari da
-l'effectiv
-la possessura u ch'il possessur d'animals haja las abilitads praticas ch'èn
+la possessura u ch'il possessur d'animals haja las abilitads praticas ch'èn l'effectiv
 necessarias per far las intervenziuns en moda confurma a la protecziun
 dals animals.
 Art. 35
@@ -461,25 +472,27 @@ entaifer 5 onns.
 Sche – per motivs da la possessura u dal possessur d'animals – l'examen
 na po betg vegnir fatg entaifer 6 mais dapi che l'annunzia è entrada tar
 l'uffizi, extingua ella.
-Art. 39
-A la controlla concernent il diever da meds auxiliars e d'apparats vi da Meds auxiliars ed
-vi da
-chauns vegn admess, tgi che ha pajà la taxa ch'è vegnida fixada da l'uffizi. apparats
-chauns
 
-1-1-2009
+1-7-2011
 
 7
 
 914.100
 
-Ordinaziun davart ils fatgs veterinars (Ovet)
+Meds auxiliars ed
+apparats vi da
+chauns
 
 Conferma en il
 sectur da las
 professiuns da
 pestga
 
+Ordinaziun davart ils fatgs veterinars (Ovet)
+
+Art. 39
+A la controlla concernent il diever da meds auxiliars e d'apparats vi da
+chauns vegn admess, tgi che ha pajà la taxa ch'è vegnida fixada da l'uffizi.
 Art. 40
 L'uffizi da chatscha e pestga è cumpetent per confermar l'equivalenza
 d'ina scolaziun en il senn da l'artitgel 196 litera c da l'ordinaziun davart la
@@ -491,15 +504,19 @@ commerzi da
 muvel
 
 Art. 41
-Las controllas dal commerzi da muvel per l'onn passà ston vegnir inoltradas a l'uffizi fin ils 31 da schaner da l'onn proxim.
+Las controllas dal commerzi da muvel per l'onn passà ston vegnir
+inoltradas a l'uffizi fin ils 31 da schaner da l'onn proxim.
 
 VII.
 Controlla dal
-traffic cun animals cun
+traffic cun
+animals cun
 l'exteriur
 
 Controllas
 posteriuras
+
+8
 
 Commerzi da muvel
 
@@ -511,9 +528,7 @@ suandantas taxas per la controlla da la sanadad per cuvrir ils custs da la
 veterinaria u dal veterinari uffizial:
 1. far in attest da malsogna (p.ex. attest da TRACES):
 60.00 francs
-2. activitad da controlla da la veterinaria u
-dal veterinari per ura
-140.00 francs
+2. activitad da controlla da la veterinaria u dal veterinari per ura:140.00 francs
 3. custs da labor per animal:
 fin 100.00 francs
 Art. 43
@@ -543,18 +558,17 @@ b) lavur da controlla mesauna:
 c) blera lavur da controlla:
 1 000.00 francs fin 2 000.00 francs
 
-Art. 44
-Contribuziuns per Or dal fond cunter epidemias d'animals vegnan pajadas annualmain
-la controlla dals
-contribuziuns per finanziar la controlla dals animals da maz.
-animals da maz
-8
-
-1-1-2009
+1-7-2011
 
 Ordinaziun davart ils fatgs veterinars (Ovet)
 
 914.100
+
+Art. 44
+Or dal fond cunter epidemias d'animals vegnan pajadas annualmain Contribuziuns per
+la controlla dals
+contribuziuns per finanziar la controlla dals animals da maz.
+animals da maz
 
 VIII. Disposiziuns finalas
 Art. 45
@@ -564,7 +578,7 @@ dretg vertent
 a) il reglament dals 15 da december 1998 davart l'organisaziun dal
 servetsch per rimnar restanzas d'animals e davart il manaschi dals
 posts regiunals da rimnada 1);
-b) l'urden da taxas dals 22 d'avust 1983 per l'execuziun da la legislaziun
+b) urden da taxas dals 22 d'avust 1983 per l'execuziun da la legislaziun
 federala davart la protecziun dals animals 2).
 Art. 46
 Questa ordinaziun entra en vigur ensemen cun la lescha davart ils fatgs Entrada en vigur
@@ -572,8 +586,8 @@ veterinars 3).
 
 1) DG 914.460
 2) DG 497.200
-3) messa en vigur cun CR dals 11 da november 2008 per il 1. da december 2008
+3) mess en vigur cun CR dals 11 da november 2008 per il 1. da december 2008
 
-1-1-2009
+1-7-2011
 
 9
