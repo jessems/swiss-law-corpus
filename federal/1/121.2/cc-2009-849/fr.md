@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/849"
 title: "Ordonnance du 4 décembre 2009 sur les systèmes d'information du Service de renseignement de la Confédération (OSI-SRC)"
 short: "OSI-SRC"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/849/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-849-20100101-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/849/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-849-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de renseignement de la Confédération
 121.2
 
 (OSI-SRC)
-du 4 décembre 2009 (Etat le 1er janvier 2010)
+du 4 décembre 2009 (Etat le 1er avril 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 5, al. 1 et 4, de la loi fédérale du 3 octobre 2008 sur le renseignement civil
@@ -70,7 +70,7 @@ relation: le lien entre un objet et une communication;
 
 e.
 
-bloc de données: l'ensemble des communications et des relations relatives à
+bloc de données: l’ensemble des communications et des relations relatives à
 un objet;
 
 RO 2009 7041
@@ -272,7 +272,7 @@ l’actualité des données.
 a.
 
 qu’il ne peut utiliser les données que dans le but pour lequel elles lui ont été
-transmises, et
+transmises; et
 
 b.
 
@@ -747,9 +747,9 @@ Art. 27
 
 Droits de consultation
 
-1 Les autorités et organes officiels ci-après ont accès à ISIS pour consulter les don-
+1 Les autorités et organes officiels ci-après peuvent consulter le système ISIS dans la
 
-nées nécessaires à l’accomplissement de leurs tâches légales:
+mesure où il leur est nécessaire dans l’accomplissement de leurs tâches:10
 a.
 
 les collaborateurs du SRC et ceux des organes cantonaux chargés du maintien de la sécurité intérieure; ils accèdent au système en ligne;
@@ -758,14 +758,12 @@ b.
 
 les collaborateurs du Service fédéral de sécurité (SFS), de la Police judiciaire fédérale (PJF), de la Coopération policière opérationnelle, de la Centrale d’engagement et du service compétent pour décider de mesures
 d’éloignement à l’encontre d’étrangers, conformément aux art. 67, al. 2, et
-68 de la loi fédérale du 16 décembre 2005 sur les étrangers10; ils peuvent
+68 de la loi fédérale du 16 décembre 2005 sur les étrangers11; ils peuvent
 effectuer des consultations ponctuelles en ligne;
 
-c.
-
-les collaborateurs du service fédéral chargé des contrôles de sécurité relatifs
-aux personnes; ils peuvent effectuer des consultations ponctuelles en ligne.
-
+c.12 le personnel des services fédéraux compétents pour procéder aux contrôles
+de sécurité relatifs aux personnes; il peut obtenir de brèves informations par
+une procédure d’appel.
 2 Les organes cantonaux chargés du maintien de la sécurité intérieure ne peuvent pas
 
 consulter les données classifiées issues des contacts directs avec les autorités de
@@ -783,10 +781,16 @@ système.
 exigences techniques.
 
 10
+11
+12
 
 10
 
+Nouvelle teneur selon le ch. 2 de l’annexe 3 à l’O du 4 mars 2011 sur le contrôles de
+sécurité relatifs aux personnes, en vigueur depuis le 1er avril 2011 (RO 2011 1031).
 RS 142.20
+Nouvelle teneur selon le ch. 2 de l’annexe 3 à l’O du 4 mars 2011 sur le contrôles de
+sécurité relatifs aux personnes, en vigueur depuis le 1er avril 2011 (RO 2011 1031).
 
 Systèmes d’information du SRC
 
@@ -983,7 +987,7 @@ Art. 36
 
 Abrogation du droit en vigueur
 
-L’ordonnance ISIS du 30 novembre 200111 est abrogée.
+L’ordonnance ISIS du 30 novembre 200113 est abrogée.
 Art. 37
 
 Entrée en vigueur et durée de validité
@@ -992,7 +996,7 @@ Entrée en vigueur et durée de validité
 2 La durée de validité des dispositions de la section 3 (art. 17 à 24) est limitée au
 31 décembre 2014.
 
-11
+13
 
 [RO 2001 3173, 2004 3495 4813 annexe ch. 2, 2006 921, 2008 4943 ch. I 2 5525 annexe
 4 ch. II 1 6305 annexe ch. 3]
