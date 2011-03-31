@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/43585/de"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/43587/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ in Kraft gesetzt
 7) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
 in Kraft gesetzt
-1.01.2011
+1.07.2011
 
 1
 
@@ -115,10 +115,9 @@ oder subventionierte Werte des Verwaltungsvermögens schaffen, und die
 dafür zweckbestimmten Einnahmen eines Kalenderjahres. Sie weist im
 Ergebnis die Nettoinvestitionen aus.
 Art. 8
+1
 Investitionsausgaben für Sachanlagen bis 200 000 Franken pro Einheit
 werden der Laufenden Rechnung belastet.
-1
-
 1) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
 2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
@@ -127,7 +126,7 @@ in Kraft gesetzt
 
 2
 
-1.01.2011
+1.07.2011
 
 Finanzhaushaltsverordnung (FHVO)
 
@@ -156,34 +155,37 @@ Dritten, die am Bilanzstichtag bereits vorliegen, aber hinsichtlich ihrer
 Höhe oder dem Zeitpunkt ihres Eintritts unbestimmt sind. Sie sind offen
 auszuweisen, bestimmungsgemäss zu verwenden und aufzulösen, sobald
 die Voraussetzungen dahingefallen sind.
-3
-Für die Bildung und zweckbestimmte Verwendung von Reserven ist eine
-gesetzliche Grundlage und die Zustimmung des Grossen Rates nötig.
-Art. 12 1)
+3 1)
+Für die Bildung und zweckbestimmte Verwendung von Reserven sind
+eine gesetzliche Grundlage und die Zustimmung des Grossen Rates nötig.
+Die erforderlichen Beschlüsse können mit der Botschaft zum Budget oder
+zur Staatsrechnung beantragt werden.
+Art. 12 2)
 1
 Das Finanzvermögen besteht aus den flüssigen Mitteln, den Guthaben, Finanzvermögen
 den Kapitalanlagen, den vorsorglichen Landerwerbungen und den Vorrä- und Fremdmittel
 ten.
 2
 Das Departement für Finanzen und Gemeinden sorgt für eine effiziente
-Tresoreriebewirtschaftung. Es entscheidet über Geldmarktgeschäfte unbeschränkt. Weiter entscheidet es über die Kapitalmarktanlagen und die Veräusserung von Finanzanlagen sowie die Neuaufnahme von langfristigem
-Fremdkapital von jeweils bis 10 Millionen Franken.
+Tresoreriebewirtschaftung. Es entscheidet über Geldmarktgeschäfte unbeschränkt. Weiter entscheidet es über die Kapitalmarktanlagen und die Ver-
 
-1) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
+1) Fassung gemäss RB vom 8. März 2011; am 1. April 2011 in Kraft getreten
+2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
 in Kraft gesetzt
-1.01.2011
+1.07.2011
 
 3
 
 710.110
 
 Finanzhaushaltsverordnung (FHVO)
+äusserung von Finanzanlagen sowie die Neuaufnahme von langfristigem
+Fremdkapital von jeweils bis 10 Millionen Franken.
+3
 Das Departement für Finanzen und Gemeinden hat für eine sichere und
 möglichst ertragsreiche Bewirtschaftung des Finanzvermögens sowie für
 die Beschaffung der notwendigen Finanzmittel zu sorgen.
-
-3
 
 Bewertung des
 Finanzvermögens
@@ -236,7 +238,7 @@ in Kraft gesetzt
 
 4
 
-1.01.2011
+1.07.2011
 
 Finanzhaushaltsverordnung (FHVO)
 
@@ -287,8 +289,8 @@ die Regierung je in einem Reglement fest.
 den 31. Dezember
 2005 in Kraft gesetzt
 2) Aufgehoben gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
-3) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
-1.01.2011
+3) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten
+1.07.2011
 
 5
 
@@ -337,7 +339,7 @@ b) eine Übersicht über die voraussehbaren Investitionen;
 c) eine Schätzung des Finanzbedarfs und seiner Deckung;
 d) eine Übersicht über die Entwicklung des Vermögens und der Schulden;
 e) einen Ausblick auf die finanzpolitischen Konsequenzen und allenfalls auf die einzuleitenden vorsorglichen Massnahmen.
-1) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+1) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
 2) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft getre-
 
 ten
@@ -345,11 +347,11 @@ ten
 4) Aufgehoben gemäss RB vom 1. September 2009; am 1. September 2009 in
 
 Kraft getreten
-5) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+5) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
 
 6
 
-1.01.2011
+1.07.2011
 
 Finanzhaushaltsverordnung (FHVO)
 
@@ -394,7 +396,7 @@ Die Budgetbotschaft wird mit dem Jahresprogramm und insbesondere
 mit folgenden Angaben ergänzt:
 1
 
-1) Einfügung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+1) Einfügung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
 2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
 in Kraft gesetzt
@@ -403,7 +405,7 @@ in Kraft gesetzt
 in Kraft gesetzt
 4) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
 
-1.01.2011
+1.07.2011
 
 7
 
@@ -464,7 +466,7 @@ in Kraft gesetzt
 
 8
 
-1.01.2011
+1.07.2011
 
 Finanzhaushaltsverordnung (FHVO)
 
@@ -521,7 +523,7 @@ nungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1053;
 am 1. April 2007 in Kraft getreten.
 6) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft getreten
 7) BR 710.100
-1.01.2011
+1.07.2011
 
 9
 
@@ -539,11 +541,14 @@ Bedarf können die Departemente diese Kompetenz einschränken;
 b) bis 20 000 Franken je Budgetkredit das zuständige Departement und
 die Finanzkontrolle mit besonderem Antragsformular;
 c) 3)bis 50 000 Franken je Budgetkredit die Regierung beziehungsweise
-das Kantons- und das Verwaltungsgericht mit besonderem Antragsformular.
+beziehungsweise das Kantons- und das Verwaltungsgericht mit
+besonderem Antragsformular.
 6 4)
 Mehrausgaben im Rahmen von Verpflichtungskrediten gemäss Artikel
-23 Absatz 2 Litera g des Finanzhaushalts- und Finanzaufsichtsgesetzes
-von über 1 Mio. Franken bedürfen der vorgängigen Zustimmung des Departementes für Finanzen und Gemeinden.
+Artikel 23 Absatz 2 Litera g des Finanzhaushalts- und
+Finanzaufsichtsgesetzes von über 1 Mio. Franken bedürfen der
+vorgängigen Zustimmung des Departementes für Finanzen und
+Gemeinden.
 4
 
 Kreditverwendung bei Stellenvakanzen und
@@ -556,7 +561,6 @@ Bei Vakanzen und Dienstabwesenheiten auf Stellenplan-Stellen können
 die Dienststellen im Rahmen der Lohneinsparungen Aushilfen anstellen.
 Art. 29 6)
 Im Sinne von Artikel 23 Absatz 2 Litera i des Finanzhaushalts- und Finanzaufsichtsgesetzes 7) können die Dienststellen Kreditumlagerungen
-zwischen ihren Globalbudgets vornehmen. Wesentliche Umlagerungen
 1) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
 in Kraft gesetzt
@@ -576,12 +580,13 @@ in Kraft gesetzt
 
 10
 
-1.01.2011
+1.07.2011
 
 Finanzhaushaltsverordnung (FHVO)
 
 710.110
 
+zwischen ihren Globalbudgets vornehmen. Wesentliche Umlagerungen
 sind im Geschäftsbericht zu kommentieren. Einschränkungen bezüglich
 Personalkreditumlagerungen gemäss Artikel 28 gehen vor.
 Art. 29a 1)
@@ -598,6 +603,7 @@ Notwendigkeit und Dringlichkeit – bis 100 000 Franken pro Fall durch
 das Tiefbauamt, bis 600 000 Franken pro Fall durch das Departement und
 über 600 000 Franken durch die Regierung bewilligt werden.
 Art. 31
+1
 Verpflichtungskredite werden als Objekt- oder Rahmenkredite bewilligt. Verpflichtungskredite
 2
 Der Objektkredit ist ein Verpflichtungskredit für ein Einzelvorhaben.
@@ -605,8 +611,6 @@ Der Objektkredit ist ein Verpflichtungskredit für ein Einzelvorhaben.
 3
 Der Rahmenkredit ist ein Verpflichtungskredit für ein Programm mit
 mehreren Vorhaben.
-1
-
 Art. 32
 1
 Der Verpflichtungskredit umfasst alle direkten in der Finanzbuchhaltung 2. Kostenerfassten Kosten, die nach der Beschlussfassung zur Realisierung des Vor- bestandteile
@@ -622,19 +626,22 @@ Die Kostenberechnung ist auf dem aktuellsten Preisstand vorzunehmen.
 Sofern eine künftige Teuerung zu berücksichtigen ist, ist der Verpflichtungskredit mit einer Preisklausel zu versehen.
 5
 Der mutmassliche zeitliche Anfall der Kosten ist im Antrag anzugeben.
-6
-In der Verwaltungsrechnung ist pro Verpflichtungskredit nach Möglichkeit ein separates Konto zu führen.
+
 1) Einfügung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
 2) Fassung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von
 
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 170.340; am 1. Januar 2009 in Kraft getreten
 3) BR 710.100
-1.01.2011
+1.07.2011
 
 11
 
 710.110
+
+Finanzhaushaltsverordnung (FHVO)
+6
+In der Verwaltungsrechnung ist pro Verpflichtungskredit nach Möglichkeit ein separates Konto zu führen.
 
 3. Verfahren
 
@@ -642,8 +649,6 @@ Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 Mehrkosten
 
 5. Zusatzkredite
-
-Finanzhaushaltsverordnung (FHVO)
 
 Art. 33
 1
@@ -674,29 +679,27 @@ höchstens die tatsächlich eingetretene Teuerung verrechnet werden.
 Art. 35
 1
 Für teuerungs- und gesetzlich bedingte Mehrausgaben ist kein Zusatzkredit notwendig.
-2 3)
-Gesuche um Zusatzkredite werden von den Departementen der Regierung unterbreitet. Die Regierung leitet, unter Vorbehalt einer allfälligen
-Volksabstimmung, die beschlossenen Zusatzkreditbegehren zur Genehmigung an den Grossen Rat weiter.
+
 1) Fassung gemäss RB vom 18. April 2006; rückwirkend auf
 
 den 31. Dezember
 2005 in Kraft gesetzt
 2) Einfügung gemäss RB vom 18. April 2006; rückwirkend auf den 31. Dezember
 2005 in Kraft gesetzt
-3) Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054;
-am 1. April 2007 in Kraft getreten.
 
 12
 
-1.01.2011
+1.07.2011
 
 Finanzhaushaltsverordnung (FHVO)
 
 710.110
 
-1)Zusatzkredite sind dem Grossen Rat mit besonderer Botschaft zu beantragen, sofern auch der entsprechende Verpflichtungskredit mit besonderer Botschaft eingeholt wurde.
-
-3
+1)Gesuche um Zusatzkredite werden von den Departementen der Regierung unterbreitet. Die Regierung leitet, unter Vorbehalt einer allfälligen
+Volksabstimmung, die beschlossenen Zusatzkreditbegehren zur Genehmigung an den Grossen Rat weiter.
+3 2)
+Zusatzkredite sind dem Grossen Rat mit besonderer Botschaft zu beantragen, sofern auch der entsprechende Verpflichtungskredit mit besonderer Botschaft eingeholt wurde.
+2
 
 Art. 36
 Ein Verpflichtungskredit ist unmittelbar abzurechnen, sobald das Vorha- 6. Abrechnung
@@ -709,7 +712,7 @@ späteren Ausgaben und der Rückstellung sind über die Verwaltungsrechnung ausz
 ihrer Bildung.
 3
 Für die korrekte Erstellung der Abrechnung ist die Dienststelle verantwortlich, die das Vorhaben abgewickelt hat.
-4 2)
+4 3)
 Das zuständige Departement genehmigt im Einvernehmen mit dem
 Departement für Finanzen und Gemeinden die Abrechnungen.
 1
@@ -717,31 +720,32 @@ Departement für Finanzen und Gemeinden die Abrechnungen.
 Art. 37
 Der Bericht zur Staatsrechnung besteht aus der Verwaltungs-, Bestan Staatsrechnung
 des, Finanzierungs- und Mittelflussrechnung.
-2 3)
+2 4)
 Er ist mit einem Anhang zu ergänzen, der über die Vermögens-, Finanz- und Ertragslage des Kantons näher Aufschluss gibt. Inhaltlich
 orientiert er sich an den allgemein anerkannten Normen der Rechnungslegung der öffentlichen Haushalte. Aufzunehmen sind insbesondere folgende Angaben:
-a) 4)ein erläuternder Bericht mit den Beschlussanträgen der Regierung
-beziehungsweise des Kantons- und des Verwaltungsgerichts an den
-Grossen Rat;
 1
 
 1) Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverord-
 
 nungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054;
 am 1. April 2007 in Kraft getreten.
-2) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft getreten
-3) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
-in Kraft gesetzt
-4) Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054;
+2) Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054;
 am 1. April 2007 in Kraft getreten.
-1.01.2011
+3) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft getreten
+4)
+Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
+in Kraft gesetzt
+1.07.2011
 
 13
 
 710.110
 
 Finanzhaushaltsverordnung (FHVO)
-1)der Vergleich mit dem Budget und der Vorjahresrechnung sowie
+1)ein erläuternder Bericht mit den Beschlussanträgen der Regierung
+beziehungsweise des Kantons- und des Verwaltungsgerichts an den
+Grossen Rat;
+b) 2)der Vergleich mit dem Budget und der Vorjahresrechnung sowie
 die Begründung wesentlicher Abweichungen zum Budget;
 c) die funktionale Gliederung der Ausgaben;
 d) ein Finanzierungsausweis sowie eine detaillierte Mittelflussrechnung;
@@ -749,7 +753,7 @@ e) die Rechnungen der vom Kanton verwalteten Legate, Fonds und Stiftungen;
 f) die Rechnungen der unselbständigen öffentlich-rechtlichen Anstalten
 mit separater Rechnungsablage;
 g) der Stand der Beanspruchung der Verpflichtungskredite;
-h) 2)eine Zusammenstellung der offenen Beitragsverpflichtungen gemäss Artikel 43;
+h) 3)eine Zusammenstellung der offenen Beitragsverpflichtungen gemäss Artikel 43;
 i) Eventualverpflichtungen im Sinne von eingegangenen Verpflichtungen, gewährten Bürgschaften und sonstigen Garantien sowie Pfandbestellungen zugunsten Dritter;
 j) Verzeichnisse über Wertschriften, Liegenschaften, Schuldpapiere und
 den Bestand der Spezialfinanzierungen.
@@ -757,7 +761,7 @@ den Bestand der Spezialfinanzierungen.
 Die Finanzverwaltung koordiniert zeitlich und sachlich die Arbeiten für
 den Abschluss der Staatsrechnung und erlässt die dafür nötigen Weisungen.
 
-b)
+a)
 
 IV.
 Grundsätze der
@@ -771,32 +775,38 @@ Die Gebühren haben dem Verursacher-, Kostendeckungs- und dem
 Äquivalenzprinzip zu entsprechen.
 2
 Die Gebühren bemessen sich nach:
-a) 3)den gesamten Kosten;
+a) 4)den gesamten Kosten;
 b) der Bedeutung des Geschäfts für die Gebührenpflichtigen und deren
 Interesse an der Verrichtung.
 3
 Es werden in der Regel Pauschalgebühren erhoben. Besondere Leistungen und Auslagen können zusätzlich verrechnet werden.
+1) Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverord-
+
+nungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054;
+am 1. April 2007 in Kraft getreten.
+2)
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
+3) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
+in Kraft gesetzt
+4)
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+
+14
+
+1.07.2011
+
+Finanzhaushaltsverordnung (FHVO)
+
+710.110
+
 4
 Alle Leistungsentgelte sind periodisch aufgrund einer Kostenberechnung
 zu überprüfen und regelmässig der Kostenentwicklung anzupassen.
 
-1) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
-2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
-
-in Kraft gesetzt
-3) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
-
-14
-
-1.01.2011
-
-Finanzhaushaltsverordnung (FHVO)
 Art. 39 1)
 Für Verrichtungen von geringem Aufwand werden keine Gebühren erhoben.
 
 V.
-
-710.110
 
 Gebührenfreiheit
 
@@ -823,8 +833,6 @@ mangels kantonalen Budgetkrediten nicht ausbezahlt werden konnten.
 Art. 44
 Kantonsbeiträge werden nur ausbezahlt, wenn sie pro Empfänger, Be- Beitragsminimum
 reich und Jahr mindestens 500 Franken betragen.
-2
-Vorbehalten bleiben Beiträge mit gesetzlicher Verpflichtung sowie Mitgliederbeiträge.
 1
 
 1) Fassung gemäss Art. 18, Ziff. 5 der Verordnung über die Kosten in Verwaltungs-
@@ -833,17 +841,20 @@ verfahren vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten
 2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
 in Kraft gesetzt
-3) BR 710.100
+BR 710.100
 4) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
-
 in Kraft gesetzt
-1.01.2011
+3)
+
+1.07.2011
 
 15
 
 710.110
 
 Finanzhaushaltsverordnung (FHVO)
+Vorbehalten bleiben Beiträge mit gesetzlicher Verpflichtung sowie Mitgliederbeiträge.
+2
 
 Art.
 Zuständigkeiten
@@ -855,14 +866,16 @@ Zuständigkeiten
 1)Grundsätzlich richtet sich die Zuständigkeit für die Gewährung von
 
 Beiträgen nach der Spezialgesetzgebung.
-2 2)
-Liegen keine gesetzlichen Bestimmungen über die Kompetenzen zur
+2)Liegen keine gesetzlichen Bestimmungen über die Kompetenzen zur
 Beitragsgewährung vor oder ist aufgrund der Spezialgesetzgebung der
 Kanton zuständig, richten sich die Kompetenzen nach Artikel 51 (Delegation von Ausgabenkompetenzen). Ist aufgrund der Spezialgesetzgebung
 ausdrücklich die Regierung für die Beitragsgewährung zuständig, wird
 diese Kompetenz wie folgt an die Departemente und Dienststellen übertragen:
 a) für einmalige Beiträge bis 5 000 Franken pro Einzelfall die Dienststellen und bis 50 000 Franken pro Einzelfall die Departemente;
 b) für jährlich wiederkehrende Beiträge bis 20 000 Franken pro Einzelfall die Departemente..
+
+2
+
 Art.
 Auszahlungskompetenzen
 
@@ -870,16 +883,15 @@ Departement für
 Finanzen und
 Gemeinden 4)
 
-1
-
 46
 
-3)Für die Auszahlung von zugesicherten, durchlaufenden sowie bezüg-
+3)Für die Au
 
-lich Zweck, Höhe, Auszahlungsjahr und Empfänger feststehenden Beiträgen sind die Dienststellen zuständig.
+szahlung von zugesicherten, durchlaufenden sowie bezüglich Zweck, Höhe, Auszahlungsjahr und Empfänger feststehenden Beiträgen sind die Dienststellen zuständig.
 2
 In allen anderen Fällen richten sich die Kompetenzen für die Auszahlung
 von Beiträgen nach Artikel 51 (Delegation von Ausgabenkompetenzen).
+1
 
 VI.
 
@@ -893,33 +905,36 @@ Art.
 
 5)Das Departement für Finanzen und Gemeinden hat insbesondere:
 
-a) das gesamte Rechnungswesen zu organisieren;
-b) Weisungen über das Finanz- und Rechnungswesen zu erlassen;
-c) zu Fragen des Finanzrechtes Stellung zu nehmen.
-2
-Es ist für den Abschluss und die Änderung aller Versicherungsverträge
-sowie für die Behandlung sämtlicher Schadensfälle der kantonalen Verwaltung und der unselbständigen kantonalen Anstalten zuständig. Davon
+a)
+b)
+c)
+
+das gesamte Rechnungswesen zu organisieren;
+Weisungen über das Finanz- und Rechnungswesen zu erlassen;
+zu Fragen des Finanzrechtes Stellung zu nehmen.
 
 1) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
 in Kraft gesetzt
-2) Fassung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von
-
+Fassung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 170.340; am 1. Januar 2009 in Kraft getreten
 3) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 in Kraft gesetzt
 4) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 5) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+2)
 
 16
 
-1.01.2011
+1.07.2011
 
 Finanzhaushaltsverordnung (FHVO)
 
 710.110
 
+Es ist für den Abschluss und die Änderung aller Versicherungsverträge
+sowie für die Behandlung sämtlicher Schadensfälle der kantonalen Verwaltung und der unselbständigen kantonalen Anstalten zuständig. Davon
 ausgenommen sind Schadenfälle, die von der Gebäudeversicherungsanstalt zu behandeln sind sowie jene aufgrund der Haftung des Kantons als
 Strasseneigentümer. Diese werden vom Bau-, Verkehrs- und Forstdepartement behandelt.
 3 1)
@@ -931,6 +946,8 @@ Franken, für Betreibungsbegehren höchstens 50 Franken und für Rechtsöffnungs
 4 2)
 Es ist zuständig für die Erteilung von Vollmachten an Rechtsanwälte
 für die Vertretung des Kantons in Forderungssachen.
+2
+
 Art.
 
 48 3)
@@ -946,14 +963,6 @@ Für das Mitberichtsverfahren sind dem Departement für Finanzen und
 Gemeinden in der Regel zwei Wochen, im Zusammenhang mit Botschaften vier Wochen einzuräumen.
 1
 
-Art. 48a 5)
-1
-Soweit diese Verordnung Entscheidbefugnisse an die Departemente oder Kantonale
-die Dienststellen überträgt, gilt die Übertragung auch für das Kantons- Gerichte
-und das Verwaltungsgericht.
-2
-Dem Kantons- und dem Verwaltungsgericht obliegen die Aufgaben gemäss Artikel 50 dieser Verordnung.
-
 1) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
 in Kraft gesetzt
@@ -964,13 +973,14 @@ von Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 3) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 4) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft
 getreten
-5) Einfügung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA
-1054; am 1. April 2007 in Kraft getreten.
-1.01.2011
+1.07.2011
 
 17
 
 710.110
+
+Kantonale
+Gerichte
 
 Departemente,
 Standeskanzlei
@@ -980,17 +990,24 @@ NFAProgrammvereinbarungen
 Dienststellen
 
 Finanzhaushaltsverordnung (FHVO)
-Art. 49 1)
+
+Art. 48a 1)
+1
+Soweit diese Verordnung Entscheidbefugnisse an die Departemente oder
+die Dienststellen überträgt, gilt die Übertragung auch für das Kantonsund das Verwaltungsgericht.
+2
+Dem Kantons- und dem Verwaltungsgericht obliegen die Aufgaben gemäss Artikel 50 dieser Verordnung.
+Art. 49 2)
 1
 Die Departemente können für ihren Finanzbereich Verfügungen und
 Weisungen erlassen. Diese sind dem Departement für Finanzen und Gemeinden, der Finanzverwaltung und der Finanzkontrolle mitzuteilen.
-2 2)
+2 3)
 Die Standeskanzlei und die Finanzkontrolle sind kreditmässig den Departementen gleichgestellt.
-3 3)
+3 4)
 Die Aufsichtskommission über Rechtsanwälte und die Notariatskommission fallen kreditmässig in den Zuständigkeitsbereich des Departementes für Justiz, Sicherheit und Gesundheit.
 4
 ...
-Art. 49a 4)
+Art. 49a 5)
 Die Departemente können in ihrem Aufgabenbereich im Einvernehmen
 mit dem Departement für Finanzen und Gemeinden Änderungen an laufenden Programmvereinbarungen mit dem Bund genehmigen, sofern diese
 Änderungen vorwiegend technischer Natur sind sowie haushaltsneutral im
@@ -999,33 +1016,41 @@ Art. 50
 Die Dienststellen:
 a) kontrollieren laufend die Beanspruchung der bewilligten Budget- und
 Verpflichtungskredite und sind für deren Einhaltung besorgt;
-b) stellen die vorschriftsgemässe, sparsame und wirtschaftliche Verwendung ihrer Kredite und der ihnen anvertrauten Vermögenswerte sicher;
-c) sorgen für ein zweckmässiges internes Kontrollsystem;
-d) führen über die zugesicherten Beiträge und die bestehenden Eventualverpflichtungen Kontrolle;
-e) führen ein Inventar über bedeutende Vermögenswerte;
-f) machen die finanziellen Ansprüche gegenüber Dritten geltend;
-g) ... 5)
-1) Fassung und neue Nummerierung der Absätze 2 und 3 sowie Aufhebung von
+1) Einfügung gemäss RV über die Anpassung und Aufhebung von Regierungsver-
 
+ordnungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA
+1054; am 1. April 2007 in Kraft getreten.
+2) Fassung und neue Nummerierung der Absätze 2 und 3 sowie Aufhebung von
 Absatz 4 gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA
 1054; am 1. April 2007 in Kraft getreten.
-2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
+3) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 in Kraft gesetzt
-3) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
-4) Einfügung gemäss RB vom 23. November 2010; am 1. Dezember 2010 in Kraft
+4) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+5) Einfügung gemäss RB vom 23. November 2010; am 1. Dezember 2010 in Kraft
 getreten
-5) Aufgehoben gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar
-2008 in Kraft gesetzt
 
 18
 
-1.01.2011
+1.07.2011
 
 Finanzhaushaltsverordnung (FHVO)
-
-VII.
+b)
+c)
+d)
+e)
+f)
+g)
 
 710.110
+
+stellen die vorschriftsgemässe, sparsame und wirtschaftliche Verwendung ihrer Kredite und der ihnen anvertrauten Vermögenswerte sicher;
+sorgen für ein zweckmässiges internes Kontrollsystem;
+führen über die zugesicherten Beiträge und die bestehenden Eventualverpflichtungen Kontrolle;
+führen ein Inventar über bedeutende Vermögenswerte;
+machen die finanziellen Ansprüche gegenüber Dritten geltend;
+... 1)
+
+VII.
 
 Ausgaben- und Einnahmenkompetenzen
 
@@ -1035,7 +1060,7 @@ Die Ausgabenkompetenz beinhaltet das Recht, bewilligte Budgetkedite Delegation v
 Ausgabenkom
 zu verwenden. Sie steht der Regierung zu, soweit sie nicht delegiert ist.
 petenzen
-2 1)
+2 2)
 Die Departemente beschliessen einmalige Ausgaben (Verpflichtungen
 oder Auszahlungen) bis 300 000 Franken pro Einheit. Sie können wiederkehrende Verpflichtungen bis zu 100 000 Franken pro Einheit und Jahr
 eingehen. Ausgaben zur Schadenabwehr können die Departemente ohne
@@ -1052,34 +1077,32 @@ Art. 52
 1
 Geltungsbereich
 Die Ausgabenkompetenzen gelten für:
-der Ausgabena) 2)die Vergabe von Arbeiten;
+der Ausgaben3)
+a)
+die Vergabe von Arbeiten;
 kompetenzen
 b) den Einkauf von Gütern und Waren sowie die Beanspruchung von
 Leistungen Dritter;
-c) 3)den Abschluss von Pacht-, Miet-, Leasing- und für den Kanton
-kostenwirksame Versicherungsverträge;
-d) die Führung von Prozessen und den Abschluss von Vergleichen;
-e) die Gewährung und Kündigung von Darlehen des Verwaltungsvermögens;
+1) Aufgehoben gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar
 
-1) Fassung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von
+2008 in Kraft gesetzt
+2) Fassung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von
 
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 170.340; am 1. Januar 2009 in Kraft getreten
-2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
+3) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 in Kraft gesetzt
-3) Fassung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von
-Befugnissen der Regierung auf die Departemente und Dienststellen, BR
-170.340; am 1. Januar 2009 in Kraft getreten
-1.01.2011
+1.07.2011
 
 19
 
 710.110
 
 Finanzhaushaltsverordnung (FHVO)
-1)den Erwerb von Beteiligungen im Verwaltungsvermögen sowie das
-Eingehen von Eventualverbindlichkeiten.
 
+c)
+d)
+e)
 f)
 2
 3
@@ -1088,8 +1111,8 @@ Verkauf von
 Sachgütern und
 Vermietungen
 
-… 2)
 … 3)
+… 4)
 
 Art. 53
 Die Kompetenzen für den Verkauf von vollständig abgeschriebenen
@@ -1104,73 +1127,79 @@ erfolgen.
 Art.
 Einnahmenverzichte
 
+1)den Abschluss von Pacht-, Miet-, Leasing- und für den Kanton
+kostenwirksame Versicherungsverträge;
+die Führung von Prozessen und den Abschluss von Vergleichen;
+die Gewährung und Kündigung von Darlehen des Verwaltungsvermögens;
+2)den Erwerb von Beteiligungen im Verwaltungsvermögen sowie das
+Eingehen von Eventualverbindlichkeiten.
+
 1
 
-von Artikel 9 Absatz 1 des Finanzhaushalts- und Finanzaufsichtsgesetzes 5).
+54
+
+5)Der Verzicht auf Einnahmen gilt grundsätzlich als Ausgabe im Sinne
+
+von Artikel 9 Absatz 1 des Finanzhaushalts- und Finanzaufsichtsgesetzes 6).
 2
 Auf die Einforderung von Guthaben darf nur ganz oder teilweise
 verzichtet werden, wenn:
 a) die Bezahlung für die Pflichtigen eine unzumutbare Härte darstellt;
 b) die zuständige Dienststelle die Uneinbringlichkeit feststellt;
 c) der Verlustschein verwertet werden kann.
-3
-Die Departemente können Einnahmenverzichte bis zu 20 000 Franken
-pro Einheit gewähren.
-Art.
 
-Abschreibung
-von Forderungen
+1) Fassung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von
 
-54
-
-4)Der Verzicht auf Einnahmen gilt grundsätzlich als Ausgabe im Sinne
-
-1
-
-55
-
-6)Wenn die Eintreibung einer Schuld aufgrund vorliegender Unterlagen
-
-im Voraus aussichtslos erscheint, kann der Ausstand administrativ abgeschrieben werden.
-1) Einfügung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung
-
+Befugnissen der Regierung auf die Departemente und Dienststellen, BR
+170.340; am 1. Januar 2009 in Kraft getreten
+2) Einfügung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung
 von Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 170.340; am 1. Januar 2009 in Kraft getreten
-2) Aufgehoben gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung
+3) Aufgehoben gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung
 von Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 170.340; am 1. Januar 2009 in Kraft getreten.
-3) Aufgehoben gemäss RB vom 1. September 2009; am 1. September 2009 in
+4) Aufgehoben gemäss RB vom 1. September 2009; am 1. September 2009 in
 Kraft getreten
-4) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
+5) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 in Kraft gesetzt
-5) BR 710.100
-6) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
-in Kraft gesetzt
+6) BR 710.100
 
 20
 
-1.01.2011
+1.07.2011
 
 Finanzhaushaltsverordnung (FHVO)
 
 710.110
 
+3
+Die Departemente können Einnahmenverzichte bis zu 20 000 Franken
+pro Einheit gewähren.
+
+Art.
+1
+
+55
+
+1)Wenn die Eintreibung einer Schuld aufgrund vorliegender Unterlagen Abschreibung
+
+im Voraus aussichtslos erscheint, kann der Ausstand administrativ abge- von Forderungen
+schrieben werden.
+2
 Nach Möglichkeit ist ein Verlustschein zu erwirken.
+3
 Für die Abschreibungen aufgrund von Verlustscheinen sind die mit dem
 Inkasso betrauten Dienststellen zuständig.
 4
 Über die übrigen Abschreibungen entscheiden im Einzelfall:
 a) bis 5 000 Franken die mit dem Inkasso betraute Dienststelle;
-b) 1)in den übrigen Fällen das Departement für Finanzen und Gemeinden.
-2
-3
-
+b) 2)in den übrigen Fällen das Departement für Finanzen und Gemeinden.
 Art.
 1
 
 56
 
-2)Die Departemente können in erster Linie die jeweiligen Dienststellen- Ausgabenbe-
+3)Die Departemente können in erster Linie die jeweiligen Dienststellen- Ausgabenbe-
 
 leitenden und Stellvertretungen für ihren Fachbereich als ausgabenberech- rechtigte
 Personen
@@ -1180,52 +1209,54 @@ Mitarbeitenden gewährt werden.
 Falls die Ausgabenkompetenz durch eine übergeordnete Instanz in besonderer Form (Regierungsbeschluss, Departementsverfügung) delegiert
 wurde, können die ausgabenberechtigten Personen der zuständigen
 Dienststelle sämtliche entsprechenden Zahlungen auslösen.
-3 3)
+3 4)
 Die Departementsvorstehenden sowie die Departementssekretärinnen
 und Departementssekretäre, die Gerichtspräsidien und deren Stellvertretungen sowie die Kanzleidirektion sind auch für alle ihnen unterstellten
 Dienststellen und Fachbereiche ausgabenberechtigt.
 4
 Wer durch eine Ausgabe begünstigt wird oder die entsprechende Leistung alleine bestellt hat, ist für diesen Fall nicht ausgabenberechtigt.
-5 4)
-Der Name und die Funktion der ausgabenberechtigten Personen sind
-der Finanzverwaltung unter Beilage der Unterschriftenmuster bekannt zu
-geben.
 
-VIII. Buchungs- und Zahlungsverkehr
-Art. 57
-1
-Buchungen, Verrechnungen und Zahlungen dürfen nur erfolgen, wenn Vollzug von
-und
-die entsprechenden Belege von den Dienststellen vorschriftsgemäss über- Buchungen
-Zahlungen
-prüft, kontiert, visiert und wenn die Ausgaben von den zuständigen ausgabenberechtigten Instanzen bewilligt worden sind.
-1) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
-2) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft ge-treten.
-3) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
+1) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
 in Kraft gesetzt
-4) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft getre-
+2) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+3) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft ge-treten.
+4) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-ten
-1.01.2011
+in Kraft gesetzt
+1.07.2011
 
 21
 
 710.110
 
 Finanzhaushaltsverordnung (FHVO)
-Jeder Ausgabenbeleg muss neben der Bestätigung der materiellen und
-rechnerischen Richtigkeit die Unterschrift einer ausgabenberechtigten
-Person tragen.
-3 1)
-Einnahmenbelege bedürfen der Unterschrift einer ausgabenberechtigten Person. In besonderen Fällen kann der Dienststellenleitende diese Unterschriftenberechtigung schriftlich delegieren. Entsprechende Unterschriftenmuster sind der Finanzverwaltung zuzustellen.
-2
+1)Der Name und die Funktion der ausgabenberechtigten Personen sind
+der Finanzverwaltung unter Beilage der Unterschriftenmuster bekannt zu
+geben.
+
+5
+
+VIII. Buchungs- und Zahlungsverkehr
+Vollzug von
+Buchungen und
+Zahlungen
 
 Vorschuss- und
 Teilzahlungen
 
 Aufbewahrungspflicht
 
+Art. 57
+1
+Buchungen, Verrechnungen und Zahlungen dürfen nur erfolgen, wenn
+die entsprechenden Belege von den Dienststellen vorschriftsgemäss überprüft, kontiert, visiert und wenn die Ausgaben von den zuständigen ausgabenberechtigten Instanzen bewilligt worden sind.
+2
+Jeder Ausgabenbeleg muss neben der Bestätigung der materiellen und
+rechnerischen Richtigkeit die Unterschrift einer ausgabenberechtigten
+Person tragen.
+3 2)
+Einnahmenbelege bedürfen der Unterschrift einer ausgabenberechtigten Person. In besonderen Fällen kann der Dienststellenleitende diese Unterschriftenberechtigung schriftlich delegieren. Entsprechende Unterschriftenmuster sind der Finanzverwaltung zuzustellen.
 Art. 58
 1
 Vorschusszahlungen sind grundsätzlich nicht gestattet.
@@ -1236,30 +1267,40 @@ Unterlagen des Rechnungswesens sind solange aufzubewahren, wie sie
 als Beweismittel sowie zur Festlegung von Schuld- und Forderungsverhältnissen zur Verfügung stehen müssen, mindestens jedoch während 10
 Jahren.
 
+1) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft getre-
+
+ten
+2) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft
+
+getreten
+
+22
+
+1.07.2011
+
+Finanzhaushaltsverordnung (FHVO)
+
 IX.
-Aufhebung von
-Erlassen
 
-Übergangsbestimmungen
-
-In-Kraft-Treten
+710.110
 
 Schlussbestimmungen
 
 Art. 60
-Mit In-Kraft-Treten dieser Verordnung werden die Ausführungsbestimmungen zum Finanzhaushaltsgesetz vom 8. Dezember 1998 2) aufgehoben.
-Art. 60a 3)
-Die wirkungsorientierte Verwaltungsführung wird in Etappen eingeführt.
-Bis zur Umstellung bleibt für die betroffenen Dienststellen die Verordnung zum Finanzhaushaltsgesetz vom 14. Dezember 2004 in Kraft. Wirksam sind hingegen Revisionen, die unabhängig von der wirkungsorientierten Verwaltungsführung vorgenommen werden.
+Mit In-Kraft-Treten dieser Verordnung werden die Ausführungsbestim- Aufhebung von
+mungen zum Finanzhaushaltsgesetz vom 8. Dezember 1998 1) aufgeho- Erlassen
+ben.
+Art. 60a 2)
+Die wirkungsorientierte Verwaltungsführung wird in Etappen eingeführt. ÜbergangsBis zur Umstellung bleibt für die betroffenen Dienststellen die Verord- bestimmungen
+nung zum Finanzhaushaltsgesetz vom 14. Dezember 2004 in Kraft. Wirksam sind hingegen Revisionen, die unabhängig von der wirkungsorientierten Verwaltungsführung vorgenommen werden.
 Art. 61
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
-1) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft
+In-Kraft-Treten
 
-getreten
-2) AGS 1998, 4409 und Änderungen gemäss Register AGS
-3) Einfügung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
+1) AGS 1998, 4409 und Änderungen gemäss Register AGS
+2) Einfügung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
 
-22
+1.07.2011
 
-1.01.2011
+23
