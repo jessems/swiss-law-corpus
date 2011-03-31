@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/79_79_79"
 title: "Ordinanza del DATEC del 18 dicembre 1975 sul servizio medico aeronautico dell'aviazione civile (OMA)"
 short: "OMA"
 lang: "it"
-version: "2007-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/79_79_79/20070415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-79_79_79-20070415-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/79_79_79/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-79_79_79-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DATEC
 sul servizio medico aeronautico dell’aviazione civile
 (OMA)1
-del 18 dicembre 1975 (Stato 15 aprile 2007)
+del 18 dicembre 1975 (Stato 1° aprile 2011)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni (DATEC),
@@ -59,9 +59,7 @@ dei periti medici.
 
 2 Il servizio medico aeronautico dipende amministrativamente dall’Ufficio federale
 
-dell’aviazione civile; quest’ultimo emana le debite istruzioni.
-3 L’Ufficio federale dell’aviazione civile nomina il medico in capo.
-
+dell’aviazione civile (UFAC); quest’ultimo emana le debite istruzioni.5
 RU 1976 79
 1
 Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
@@ -71,6 +69,9 @@ RS 748.01
 Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
 4
 Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
+5
+Nuovo testo giusta il n. I 7 dell'O del DATEC del 4 mar. 2011, in vigore dal
+1° apr. 2011 (RU 2011 1155).
 
 1
 
@@ -78,12 +79,13 @@ Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
 
 Aviazione
 
-4 L’Ufficio federale dell’aviazione civile nomina il sostituto del medico in capo, i
+3 UFAC6 nomina il medico in capo.
+4 L’ UFAC nomina il sostituto del medico in capo, i medici di fiducia e i periti medi-
 
-medici di fiducia e i periti medici. Essi restano in carica per una durata di tre anni.
+ci. Essi restano in carica per una durata di tre anni.
 5 Su proposta dell’AMS, designa l’AMC.
 
-225
+227
 
 Sezione di medicina aeronautica (AMS)
 
@@ -114,7 +116,8 @@ tratta ricorsi.
 4 Il medico in capo e il suo sostituto devono almeno soddisfare i requisiti professio-
 
 nali posti ai medici di fiducia della categoria A. Essi stessi possono operare anche
-come medici di fiducia. I dettagli sono disciplinati dall’Ufficio federale dell’aviazione civile mediante capitolati d’oneri.
+come medici di fiducia. I dettagli sono disciplinati dall’ UFAC mediante capitolati
+d’oneri.
 5 Se sono necessarie visite speciali, il medico in capo può fare intervenire periti
 
 medici.
@@ -124,29 +127,30 @@ aggiornati sugli sviluppi della medicina aeronautica e partecipare a corsi di pe
 
 23
 
-Centro medico aeronautico (AMC)6
+Centro medico aeronautico (AMC)8
 
-Art. 47
+Art. 49
 1 I compiti dell’AMC sono svolti dall’Istituto di medicina aeronautica delle Forze
 
-aeree. L’Ufficio federale dell’aviazione civile può incaricare anche altri organismi,
-previo loro consenso, di svolgere le funzioni dell’AMC.
-2 L’AMC ha segnatamente i seguenti compiti:
-5
+aeree. L’ UFAC può incaricare anche altri organismi, previo loro consenso, di svolgere le funzioni dell’AMC.
 6
 7
+8
+9
 
 2
 
+Nuova espressione giusta il n. I 7 dell'O del DATEC del 4 mar. 2011, in vigore dal
+1° apr. 2011 (RU 2011 1155). Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
-Abrogato dal n. I dell’O del DFTCE del 1° nov. 1988 (RU 1988 1928). Nuovo testo giusta
-il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
-Abrogato dal n. I dell’O del DFTCE del 1° nov. 1988 (RU 1988 1928). Nuovo testo giusta
-il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
+Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
+Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
 
 Servizio medico aeronautico dell’aviazione civile
 
 748.222.5
+
+2 L’AMC ha segnatamente i seguenti compiti:
 
 a.
 
@@ -165,13 +169,13 @@ d.
 
 svolge, d’intesa con l’AMS, particolari compiti di medicina aeronautica convenuti.
 
-Art. 5 a 68
+Art. 5 a 610
 
 24
 
 Medici di fiducia
 
-Art. 79
+Art. 711
 
 Categorie
 
@@ -188,7 +192,7 @@ Con autorizzazione a effettuare visite mediche per piloti privati,
 piloti professionali con licenza ristretta, volovelisti, piloti di aerostato e personale del servizio della sicurezza aerea (ANS), eccettuati
 i controllori dei traffico aereo.
 
-Art. 810
+Art. 812
 
 Nomina
 
@@ -209,12 +213,12 @@ c.
 dispongono di un’attrezzatura appropriata per poter effettuare i controlli
 secondo le istruzioni e le direttive del medico in capo;
 
-d.11 nella regione in cui praticano la professione sussiste una necessità; e
+d.13 nella regione in cui praticano la professione sussiste una necessità; e
 
-8
-9
 10
 11
+12
+13
 
 Abrogati dal n. I dell’O del DFTCE del 1° nov. 1988 (RU 1988 1928).
 Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
@@ -228,37 +232,33 @@ Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
 
 Aviazione
 
-e.12 hanno seguito e superato un corso di medicina aeronautica riconosciuto
+e.14 hanno seguito e superato un corso di medicina aeronautica riconosciuto
 dall’AMS o una corrispondente formazione in medicina aeronautica.
-2 ...13
+2 ...15
 3 Durante il primo biennio i medici di fiducia sono ammessi nella categoria B. Tra-
 
 scorso detto termine sono ammessi nella categoria A sempreché abbiano seguito un
-corso di formazione complementare organizzato o riconosciuto dall’Ufficio federale
-dell’aviazione civile.
+corso di formazione complementare organizzato o riconosciuto dall’ UFAC.
 Art. 9
 
 Procedura
 
-1 Chiunque postula la nomina di medico di fiducia deve inoltrare all’Ufficio federale
+1 Chiunque postula la nomina di medico di fiducia deve inoltrare all’ UFAC una
 
-dell’aviazione civile una domanda con le indicazioni su la sua formazione, la sua
-attività medica e i suoi rapporti con l’aviazione.
-2 L’Ufficio federale dell’aviazione civile può assumere più ampie informazioni sul
+domanda con le indicazioni su la sua formazione, la sua attività medica e i suoi
+rapporti con l’aviazione.
+2 L’ UFAC può assumere più ampie informazioni sul candidato.
 
-candidato.
 Art. 10
 
 Perfezionamento
 
-I medici di fiducia devono tenersi informati sull’evoluzione della medicina aeronautica, attenersi alle istruzioni e direttive del medico in capo e dell’Ufficio federale
-dell’aviazione civile e partecipare alle conferenze e ai corsi indetti dall’Ufficio federale dell’aviazione civile.
+I medici di fiducia devono tenersi informati sull’evoluzione della medicina aeronautica, attenersi alle istruzioni e direttive del medico in capo e dell’ UFAC e partecipare alle conferenze e ai corsi indetti dall’ UFAC.
 Art. 11
 
 Cessazione dell’attività di medico di fiducia
 
-L’Ufficio federale dell’aviazione civile radia un medico dall’elenco dei medici di
-fiducia:
+L’ UFAC radia un medico dall’elenco dei medici di fiducia:
 a.
 
 se egli si dimette dalla carica di medico di fiducia;
@@ -269,9 +269,9 @@ se, al termine della carica, non è più riconfermato nella sua funzione;
 
 c.
 
-se l’Ufficio federale dell’aviazione civile lo destituisce dalla sua funzione;
+se l’ UFAC lo destituisce dalla sua funzione;
 
-d.14 allo scadere dell’anno in cui compie il 70° anno di età; in caso di necessità,
+d.16 allo scadere dell’anno in cui compie il 70° anno di età; in caso di necessità,
 l’AMS può eccezionalmente elevare questo limite di età.
 
 3
@@ -284,11 +284,14 @@ In generale
 
 1 I medici di fiducia eseguono le visite secondo le istruzioni e le direttive dell’AMS.
 
-Essi utilizzano i moduli di visita ufficiali e uno speciale programma elettronico.15
-12
-13
+Essi utilizzano i moduli di visita ufficiali e uno speciale programma elettronico.17
+2 I risultati delle visite sono trasmessi all’AMS conformemente all’articolo 18.18
+
 14
 15
+16
+17
+18
 
 4
 
@@ -297,12 +300,12 @@ Abrogato dal n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
 Introdotta dal n. I dell’O del DFTCE del 1° nov. 1988 (RU 1988 1928). Nuovo testo
 giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
 Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
+Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
 
 Servizio medico aeronautico dell’aviazione civile
 
 748.222.5
 
-2 I risultati delle visite sono trasmessi all’AMS conformemente all’articolo 18.16
 3 Il segreto medico è garantito; il medico in capo emana a tale scopo le istruzioni che
 
 s’impongono.
@@ -317,7 +320,7 @@ Ricusazione
 1 Il medico di fiducia, se conosce la persona da visitare da un’altra attività, può
 
 adempiere il suo compito di medico di fiducia unicamente se non ha nessun pregiudizio nei riguardi del paziente.
-2 Del resto l’articolo 10 della legge federale del 20 dicembre 196817 sulla procedura
+2 Del resto l’articolo 10 della legge federale del 20 dicembre 196819 sulla procedura
 
 amministrativa (detta qui di seguito «legge sulla procedura amministrativa») è applicabile per analogia.
 Art. 14
@@ -328,14 +331,14 @@ Obbligo di informare
 
 fiducia, se è già stato visitato a tale fine da un altro medico di fiducia e con quale
 esito.
-2 Se questa dichiarazione o se un’altra indicazione sul suo stato di salute non risulta
+2 Se questa dichiarazione o un’altra indicazione sul suo stato di salute non risulta
 
-conforme al vero o se sono stati dissimulati fatti essenziali, l’Ufficio federale
-dell’aviazione civile può negare o ritirare la licenza; sono fatte salve conseguenze
-penali.18
+conforme al vero o sono stati dissimulati fatti essenziali, l’UFAC può negare o
+ritirare la licenza; sono fatte salve conseguenze penali, in particolare in virtù
+dell’articolo 21a.20
 3 Salvo motivi validi, le visite periodiche di controllo devono essere eseguite dallo
 
-stesso medico.19
+stesso medico.21
 Art. 15
 
 Certificati
@@ -345,22 +348,21 @@ Certificati
 ufficiale firmato personalmente; il certificato attesta l’attitudine o l’inattitudine.
 2 Se il medico di fiducia attesta l’inattitudine, egli trasmette senza indugio il relativo
 
-modulo all’AMS per via elettronica.20
+modulo all’AMS per via elettronica.22
 3 Il medico di fiducia, nell’ambito della sua competenza medica, può vincolare la
 
 dichiarazione d’attitudine a certe condizioni (obbligo di portare gli occhiali, ecc.) o
-ridurre la durata di validità del certificato.21
+ridurre la durata di validità del certificato.23
 
-16
-17
-18
 19
 20
 21
+22
+23
 
-Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
 RS 172.021
-Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
+Nuovo testo giusta il n. I 7 dell'O del DATEC del 4 mar. 2011, in vigore dal
+1° apr. 2011 (RU 2011 1155).
 Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
 Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
 Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
@@ -368,29 +370,28 @@ Nuovo testo giusta il n. I dell’O del DATEC del 16 mar. 2007 (RU 2007 1161).
 5
 
 748.222.5
-Art. 1622
+Art. 1624
 
 Aviazione
 
 Riconoscimento di certificati esteri
 
-L’Ufficio federale dell’aviazione civile può accettare da candidati residenti all’estero
-certificati di medici che sono autorizzati nel rispettivo Stato a effettuare visite in
-qualità di medico di fiducia, a condizione che dette visite corrispondano alle norme
-internazionali.
-Art. 1723
+L’ UFAC può accettare da candidati residenti all’estero certificati di medici che sono
+autorizzati nel rispettivo Stato a effettuare visite in qualità di medico di fiducia, a
+condizione che dette visite corrispondano alle norme internazionali.
+Art. 1725
 
 Onorari
 
 1 Gli onorari per le visite di medicina aeronautica come anche per eventuali visite
 
 speciali ordinate dal medico di fiducia sono calcolati di regola secondo le tariffe
-concordate in base alla legge federale del 20 marzo 198124 sull’assicurazione contro
-gli infortuni (tariffe Tarmed).25
+concordate in base alla legge federale del 20 marzo 198126 sull’assicurazione contro
+gli infortuni (tariffe Tarmed).27
 2 Gli onorari per le visite di medicina aeronautica, per eventuali visite speciali e per
 
 visite complementari effettuate durante la procedura di ricorso sono, purché non esistano disposizioni contrarie, a carico della persona visitata.
-Art. 1826
+Art. 1828
 
 Conservazione e trasmissione degli atti
 
@@ -420,14 +421,14 @@ il termine di trenta giorni, presso il medico in capo; il ricorso deve contenere
 domanda e la sua motivazione.
 2 Se la decisione è stata pronunciata dal medico in capo o dal suo sostituto nella sua
 
-qualità di medico di fiducia, l’Ufficio federale dell’aviazione civile assegna a un
-perito indipendente il compito di trattare il ricorso.
+qualità di medico di fiducia, l’UFAC assegna a un perito indipendente il compito di
+trattare il ricorso.
 
-22
-23
 24
 25
 26
+27
+28
 
 6
 
@@ -448,19 +449,28 @@ Decisione
 
 1 Il medico in capo esamina i fatti ed tal fine può procedere ad ulteriori chiarimenti e
 
-chiedere il parere di periti; egli pronuncia la decisione finale sull’attitudine dal profilo medico e la comunica al ricorrente.27
-2 Tenuto conto dell’apprezzamento del caso da parte del medico in capo, l’Ufficio
+chiedere il parere di periti; egli pronuncia la decisione finale sull’attitudine dal profilo medico e la comunica al ricorrente.29
+2 Tenuto conto dell’apprezzamento del caso da parte del medico in capo, l’UFAC
 
-federale dell’aviazione civile decide circa il rilascio, il rinnovo o il ritiro di una
-licenza.
-3 Resta riservato il diritto di ricorso secondo la legge sulla procedura amministrativa.
+decide circa il rilascio, il rinnovo o il ritiro di una licenza.
+3 Resta riservato il diritto di ricorso secondo la legge sulla procedura amministrati-
 
+va30.
 Art. 21
 
 Spese
 
-Le disposizioni degli articoli 63, 64 e 65 della legge sulla procedura amministrativa
+Le disposizioni degli articoli 63, 64 e 65 della legge sulla procedura amministrativa31
 sono applicabili per analogia alla procedura di ricorso.
+
+4a32
+
+Disposizione penale
+
+Art. 21a
+Chiunque nell’adempimento degli obblighi di cui all’articolo 14 capoverso 1 fornisce
+informazioni false è punito in virtù dell’articolo 91 capoverso 1 lettera i della legge
+federale del 21 dicembre 194833 sulla navigazione aerea.
 
 5
 
@@ -480,32 +490,41 @@ Abrogazione di disposizioni anteriori
 Con l’entrata in vigore della presente ordinanza sono abrogati:
 a.
 
-il regolamento del 10 febbraio 196628 concernente il servizio medico aeronautico dell’aviazione civile;
-
-b.
-
-l’articolo 3 capoversi 4 a 6 del regolamento del dicembre 196029 concernente
-le licenze del personale d’infrastruttura dell’aeronavigazione.
-
-Art. 24
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° febbraio 1976.
-
-27
-28
 29
+30
+31
+32
+33
+34
+
+il regolamento del 10 febbraio 196634 concernente il servizio medico aeronautico dell’aviazione civile;
 
 Nuovo testo giusta il n. I dell’O del DFTCE del 1° nov. 1988, in vigore dal 1° gen. 1989
 (RU 1988 1928).
+RS 172.021
+RS 172.021
+Introdotto dal n. I 7 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
+RS 748.0
 Non pubblicato nella RU.
-[RU 1960 1560, 1983 285 art. 42. RU 1985 1548 art. 57 n. 1]
 
 7
 
 748.222.5
+b.
+
+Art. 24
+
+Aviazione
+
+l’articolo 3 capoversi 4 a 6 del regolamento del dicembre 196035 concernente
+le licenze del personale d’infrastruttura dell’aeronavigazione.
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° febbraio 1976.
+
+35
 
 8
 
-Aviazione
+[RU 1960 1560, 1983 285 art. 42. RU 1985 1548 art. 57 n. 1]
