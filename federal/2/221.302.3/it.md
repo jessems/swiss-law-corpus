@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordinanza del 22 agosto 2007 sull'abilitazione e la sorveglianza dei revisori (Ordinanza sui revisori, OSRev)"
 short: "OSRev"
 lang: "it"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20101201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20101201-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’abilitazione e la sorveglianza dei revisori
 221.302.3
 
 (Ordinanza sui revisori, OSRev)1
-del 22 agosto 2007 (Stato 1° dicembre 2010)
+del 22 agosto 2007 (Stato 1° aprile 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 2, 15 capoverso 2, 21 capoverso 3, 33 capoverso 2,
@@ -141,7 +141,7 @@ Svizzera.
 
 2
 
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° dic. 2010
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° dic. 2010
 (RU 2010 5171).
 
 Ordinanza sui revisori
@@ -219,7 +219,7 @@ che non hanno registrato alcun onorario versato da società con azioni quotate i
 
 6
 
-Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° set. 2009
+Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009
 (RU 2009 3965).
 
 3
@@ -318,6 +318,7 @@ Persone fisiche
 L’iscrizione concernente una persona fisica contiene i dati seguenti:
 
 7
+8
 
 a.
 
@@ -343,11 +344,10 @@ f.
 
 l’eventuale menzione di un’abilitazione provvisoria;
 
-g.
+g.8
 
-se del caso ditta o nome secondo iscrizione nel registro di commercio, indirizzo e numero del registro di commercio dell’impresa di revisione di cui la
-persona è titolare o contitolare, di cui è dipendente o a cui è legata in forma
-analoga;
+se del caso ditta o nome secondo iscrizione nel registro di commercio, indirizzo e numero d’identificazione delle imprese attribuito all’impresa di revisione di cui la persona è titolare o contitolare, di cui è dipendente o a cui è
+legata in forma analoga;
 
 h.
 
@@ -359,6 +359,8 @@ eventuali abilitazioni fondate su leggi speciali nell’ambito del sistema svizz
 
 Abrogato dal n. 5 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
 con effetto dal 1° gen. 2009 (RU 2008 5363).
+Nuovo testo giusta il n. 2 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
+imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 
 5
 
@@ -371,10 +373,7 @@ Art. 20
 Imprese di revisione
 
 L’iscrizione concernente un’impresa di revisione contiene i dati seguenti:
-a.
-
-numero del registro di commercio;
-
+a.9 numero d’identificazione delle imprese;
 b.
 
 ditta o nome e forma giuridica secondo iscrizione nel registro di commercio;
@@ -432,19 +431,20 @@ a.
 il cognome e il nome della persona oppure la ditta o il nome dell’impresa
 secondo iscrizione nel registro di commercio;
 
-b.8 il numero di registrazione personale della persona o il numero del registro di
-commercio dell’impresa;
-c.9 il tipo e la base legale dell’abilitazione; e
-d.10 la data dell’abilitazione.
-
-8
+b.10 il numero di registrazione personale della persona o il numero d’identificazione delle imprese attribuito all’impresa;
+c.11 il tipo e la base legale dell’abilitazione; e
+d.12 la data dell’abilitazione.
 9
 10
+11
+12
 
 6
 
-Nuovo testo giusta il n. 5 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RU 2008 5363).
+Nuovo testo giusta il n. 2 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
+imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+Nuovo testo giusta il n. 2 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
+imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 Nuovo testo giusta il n. 5 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
 in vigore dal 1° gen. 2009 (RU 2008 5363).
 Introdotta dal n. 5 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore
@@ -598,14 +598,14 @@ Rispetto di standard di controllo
 
 1 Nel fornire servizi di revisione a società con azioni quotate in borsa, le imprese di
 
-revisione sotto sorveglianza statale devono rispettare gli standard di revisione.11
+revisione sotto sorveglianza statale devono rispettare gli standard di revisione.13
 2 Gli standard sono determinati dall’autorità di sorveglianza, che si basa su standard
 
 riconosciuti a livello nazionale e internazionale. Se non esistono standard o se questi
 si rivelano insufficienti, l’autorità di sorveglianza può emanarne di propri oppure
 prevedere estensioni o deroghe a standard esistenti.
 
-11
+13
 
 8
 
@@ -673,7 +673,7 @@ azioni non quotate in borsa.
 Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
 
 Sezione 4: Autorità di sorveglianza
-Art. 3412
+Art. 3414
 
 Riconoscimento di regolamenti di esame
 
@@ -732,11 +732,11 @@ Principio
 1 L’autorità di sorveglianza riscuote emolumenti per le sue decisioni, controlli e
 
 prestazioni.
-12
+14
 
 10
 
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° dic. 2010
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° dic. 2010
 (RU 2010 5171).
 
 Ordinanza sui revisori
@@ -746,7 +746,7 @@ Ordinanza sui revisori
 2 Nella misura in cui la presente ordinanza non prevede una regolamentazione parti-
 
 colare, sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre
-200413 sugli emolumenti.
+200415 sugli emolumenti.
 Art. 38
 
 Abilitazione
@@ -805,7 +805,7 @@ Adeguamento al rincaro
 
 Il Dipartimento federale di giustizia e polizia può adeguare gli emolumenti al rincaro.
 
-13
+15
 
 RS 172.041.1
 
@@ -936,7 +936,7 @@ servizi di revisione sulla base del diritto svizzero.
 
 Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
 
-Art. 4914
+Art. 4916
 
 Sistema di assicurazione della qualità
 
@@ -953,7 +953,7 @@ applicazione dell’articolo 43 capoverso 6 LSR, se dimostrano che:
 a.
 
 entro il 1° luglio 1992 hanno potuto seguire una delle formazioni e la relativa
-pratica di cui all’articolo 1 capoverso 1 dell’ordinanza del 15 giugno 199215
+pratica di cui all’articolo 1 capoverso 1 dell’ordinanza del 15 giugno 199217
 sui requisiti professionali dei revisori particolarmente qualificati;
 
 b.
@@ -969,7 +969,7 @@ Art. 51
 Obbligo di rotazione
 
 Il termine di sette anni per la rotazione dei capi revisori (art. 730a cpv. 2 CO) decorre
-dall’entrata in vigore della modifica del 16 dicembre 200516 del Codice delle obbligazioni. Dopo l’entrata in vigore il capo revisore può verificare ancora sette conti
+dall’entrata in vigore della modifica del 16 dicembre 200518 del Codice delle obbligazioni. Dopo l’entrata in vigore il capo revisore può verificare ancora sette conti
 annuali al massimo.
 Art. 52
 
@@ -982,13 +982,13 @@ temporaneamente all’articolo 8 LSR.
 3 L’articolo 21 entra in vigore il 1° settembre 2009.
 4 I numeri II/7, II/8 e II/9 dell’allegato entrano in vigore il 1° gennaio 2008.
 
-14
-15
 16
+17
+18
 
 14
 
-Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° set. 2009
+Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009
 (RU 2009 3965).
 [RU 1992 1210]
 RU 2007 4751
@@ -1001,13 +1001,13 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 15 giugno 199217 sui requisiti professionali dei revisori particolarmente qualificati è abrogata.
+L’ordinanza del 15 giugno 199219 sui requisiti professionali dei revisori particolarmente qualificati è abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-...18
+…20
 
-17
-18
+19
+20
 
 [RU 1992 1210]
 Le modifiche possono essere consultate alla RU 2007 3989.
