@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Zollverordnung des EFD vom 4. April 2007 (ZV-EFD)"
 short: "ZV-EFD"
 lang: "de"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20101001-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zollverordnung des EFD
 631.011
 
 (ZV-EFD)
-vom 4. April 2007 (Stand am 1. Oktober 2010)
+vom 4. April 2007 (Stand am 1. April 2011)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 3 Absatz 5, 8 Absatz 1 Buchstabe b, 73 Absatz 2,
@@ -31,6 +31,7 @@ verordnet:
 
 Art. 1
 1 Von Privatpersonen mit Wohnsitz im Zollausland an Privatpersonen mit Wohnsitz
+
 im Zollgebiet gesandte Geschenke sind bis zu einem Wert von 100 Franken pro
 Sendung zollfrei.
 2 Von der Wertfreigrenze nach Absatz 1 ausgenommen sind:
@@ -71,14 +72,14 @@ Zollordnung im Allgemeinen
 Pauschalansätze
 (Art. 16 ZG; Art. 68 Abs. 3 ZV)
 
-1 Für zollpflichtige Waren des Reiseverkehrs gelten die Pauschalansätze nach An-
+1 Für
 
-hang 1.
+zollpflichtige Waren des Reiseverkehrs gelten die Pauschalansätze nach
+Anhang 1.
 
 2 In den Pauschalansätzen inbegriffen sind die Zollabgaben, die Bier-, Tabak- und
 
 Mineralölsteuer sowie die Monopolgebühr.
-
 3 In den Pauschalansätzen nicht inbegriffen sind die Mehrwertsteuer und alle übri-
 
 gen Steuern und Gebühren.
@@ -131,7 +132,6 @@ Anmeldung des Grenzweidegangs
 1 Die Tierhalterin oder der Tierhalter muss das Eintreffen einer Herde der Zollstelle
 
 zwei Tage im Voraus melden.
-
 2 Die Zollstelle entscheidet über Zeit und Ort der Veranlagung.
 
 2
@@ -145,7 +145,9 @@ Art. 8
 Voraussetzungen für den Grenzweidegang
 (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
-1 Die Tierhalterin oder der Tierhalter muss nachweisen, dass für den Grenzweidegang die nach Gattung und Tierzahl erforderlichen Weideplätze oder Futtervorräte
+1 Die Tierhalterin oder der Tierhalter muss nachweisen, dass für den Grenzweide-
+
+gang die nach Gattung und Tierzahl erforderlichen Weideplätze oder Futtervorräte
 zur Verfügung stehen.
 2 Die Tiere müssen vor einem Grenzweidegang für mindestens einen Monat in ihrem
 
@@ -218,11 +220,9 @@ Milch und Milchprodukte
 1 Milch und Milchprodukte der Nutztiere, die im Tierverzeichnis nach Artikel 9
 
 Absatz 2 aufgeführt sind, sind zollfrei.
-
 2 Milchprodukte von inländischen Tieren müssen innerhalb eines Monats nach der
 
 Wiedereinfuhr der Tiere ins Zollgebiet verbracht werden.
-
 3 Milch und Milchprodukte von ausländischen Tieren müssen der Zollstelle nur
 
 gemeldet werden, wenn sie aus dem Zollgebiet verbracht werden.
@@ -268,7 +268,9 @@ c.
 
 in den übrigen Fällen: in bar in Schweizerfranken oder mittels von der Zollverwaltung anerkannter Schecks.
 
-2 Die Zollverwaltung kann in Ausnahmefällen auch ausländische Währungen entgegennehmen.
+2 Die Zollverwaltung kann in Ausnahmefällen auch ausländische Währungen ent-
+
+gegennehmen.
 
 4
 
@@ -282,19 +284,20 @@ Zahlungserleichterungen
 (Art. 73 Abs. 2 ZG)
 
 1 Im Rahmen des ZAZ beträgt die Zahlungsfrist höchstens 60 Tage, sofern eine
+
 entsprechende Barhinterlage geleistet wird.
 2 Die Zollverwaltung kann auf Gesuch hin Ratenzahlungen bewilligen, wenn die
 
 Zahlung der gesamten Zollschuld aufgrund der Verhältnisse der Zollschuldnerin
 oder des Zollschuldners zu erheblichen wirtschaftlichen oder sozialen Schwierigkeiten führen würde.
-Art. 17
+Art. 174
 
 Verzugs- und Vergütungszins
 (Art. 74 Abs. 2 und 4 ZG; Art. 187 Abs. 1 und 188 Abs. 2 ZV)
 
 Für die Höhe des Verzugs- und des Vergütungszinses sowie für die Ausnahme von
-der Zinspflicht gilt Artikel 1 der Verordnung des EFD vom 4. April 20074 über die
-Verzugs- und Vergütungszinssätze.
+der Zinspflicht gilt die Verordnung des EFD vom 11. Dezember 20095 über die
+Verzugs- und die Vergütungszinssätze.
 
 5. Abschnitt: Zollpfandverwertung und Verwertung von Wertpapieren
 Art. 18
@@ -323,6 +326,7 @@ Bekanntmachung der Versteigerung
 sofern diese Wohnsitz oder ein Zustelldomizil in der Schweiz haben:
 
 4
+5
 
 a.
 
@@ -334,10 +338,12 @@ die Eigentümerin oder den Eigentümer des Zollpfands;
 
 c.
 
-die Personen, in deren Besitz oder Gewahrsam sich die Ware oder Sache befindet.
+die Personen, in deren Besitz oder Gewahrsam sich die Ware oder Sache
+befindet.
 
-[AS 2007 1801 4653. AS 2009 6835 Art. 3]. Siehe heute: die V des EFD vom
-11. Dez. 2009 (SR 641.207.1).
+Fassung gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011
+(AS 2011 1073).
+SR 641.207.1
 
 5
 
@@ -367,7 +373,7 @@ die Zahlungsweise; und
 d.
 
 den Hinweis, dass keine Gewährleistung für die versteigerten Waren erfolgt
-(Art. 234 Abs. 3 des Obligationenrechts, OR5).
+(Art. 234 Abs. 3 des Obligationenrechts, OR6).
 
 2 Die Zollverwaltung legt den Mindestzuschlagspreis so fest, dass er dem Betrag der
 
@@ -392,7 +398,7 @@ höheres Angebot zu erwarten ist.
 4 Sie muss über die Versteigerung ein Protokoll führen und eine Kopie davon der
 
 Zollverwaltung zustellen.
-5 Eine Anfechtung der Versteigerung nach Artikel 230 OR6 ist zulässig.
+5 Eine Anfechtung der Versteigerung nach Artikel 230 OR7 ist zulässig.
 
 Art. 22
 
@@ -401,17 +407,20 @@ Bezahlung des Steigerungspreises
 
 1 Die Person, die den Zuschlag erhalten hat, ist an ihr Angebot gebunden (Art. 231
 
-OR7).
-2 Die versteigerte Ware oder Sache wird erst nach Bezahlung oder geleisteter Sicherheit ausgehändigt. Die Aufbewahrung erfolgt auf Rechnung und Gefahr der
+OR8).
+2 Die
+
+versteigerte Ware oder Sache wird erst nach Bezahlung oder geleisteter
+Sicherheit ausgehändigt. Die Aufbewahrung erfolgt auf Rechnung und Gefahr der
 Steigerin oder des Steigerers.
+
 3 Kommt die Steigerin oder der Steigerer den Verpflichtungen nicht nach, so kann
 
 die Zollverwaltung entweder den Rücktritt vom Kaufvertrag erklären oder die Vollstreckung der Kaufpreisforderung unter Inanspruchnahme der geleisteten Sicherheit
 einleiten.
-
-5
 6
 7
+8
 
 6
 
@@ -429,6 +438,7 @@ Zweite Versteigerung
 (Art. 87 Abs. 3 ZG; Art. 221 Abs. 3 ZV)
 
 1 Wurde kein Zuschlag erteilt oder der Rücktritt vom Kaufvertrag erklärt, so wird
+
 eine zweite Versteigerung angeordnet.
 2 Bei der zweiten Versteigerung wird kein Mindestzuschlagspreis festgesetzt.
 3 Die Bestimmungen der Artikel 19–22 sind sinngemäss anwendbar.
@@ -463,7 +473,6 @@ Akten protokolliert.
 4 Die Ware oder Sache wird der meistbietenden Person gegen sofortige Bezahlung
 
 des gesamten Kaufpreises ausgehändigt.
-
 5 Die Zollverwaltung führt ein Protokoll über den Freihandverkauf.
 
 Art. 25
@@ -476,6 +485,7 @@ Verwendung des Erlöses
 messene Frist, damit sie oder er erklären kann, welche Schulden getilgt werden
 sollen.
 2 Die Zollverwaltung erstellt über die Verwendung des Erlöses eine schriftliche
+
 Abrechnung.
 
 7
@@ -491,7 +501,6 @@ Verkauf von Wertpapieren
 1 Die Zollverwaltung setzt vor dem Verkauf hinterlegter Wertpapiere eine Frist zur
 
 Bezahlung der Zollschuld.
-
 2 Der Verkauf von Wertpapieren ist nur zulässig, wenn:
 
 a.
@@ -511,19 +520,21 @@ Schweizerische Nationalbank.
 Art. 27
 
 Funktionen und Grade im Grenzwachtkorps
-(Art. 20a OV-EFD)
+(Art. 91 Abs. 1 ZG; Art. 221a Abs. 3 ZV)9
 
 1 Die Funktionen der Angehörigen des Grenzwachtkorps und die den Funktionen
 
 zugeordneten Grade sind im Anhang 2 festgelegt.
-
 2 Sind einer Funktion mehrere Grade zugeordnet, so legt die Chefin oder der Chef
 
 des Grenzwachtkorps den Grad im Einzelfall fest.
-
 3 Bei einem Wechsel in eine Funktion, der ein tieferer Grad zugeordnet ist, entschei-
 
 det die Chefin oder der Chef des Grenzwachtkorps, ob der bisherige Grad beibehalten werden kann.
+4 Die Chefin oder der Chef des Grenzwachtkorps kann Angehörigen des Grenz-
+
+wachtkorps, die in Ausübung ihrer Funktion eine Aufgabe erfüllen, die besondere
+Ansprüche stellt, vorübergehend einen höheren Grad verleihen.10
 Art. 28
 
 Vereinbarungen über die Erfüllung polizeilicher Aufgaben
@@ -532,23 +543,32 @@ im Grenzraum
 
 Die Oberzolldirektion ist ermächtigt, Vereinbarungen mit den Grenzkantonen über
 die Erfüllung polizeilicher Aufgaben im Grenzraum abzuschliessen.
+
+9
+10
+
+8
+
+Fassung des Verweises gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit
+1. April 2011 (AS 2011 1073).
+Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011
+(AS 2011 1073).
+
+Zollverordnung des EFD
+
 Art. 29
 
+631.011
+
 Zollkreise
-(Art. 20 Abs. 2 OV-EFD)
+(Art. 91 Abs. 1 ZG; Art. 221a Abs. 2 ZV)11
 
 Das Gebiet der Eidgenossenschaft besteht aus den folgenden vier Zollkreisen:
 a.
 
-8
-
 erster Zollkreis, mit Direktionssitz in Basel: er umfasst die Kantone Bern,
 Luzern, Obwalden, Nidwalden, Solothurn, Basel-Stadt, Basel-Landschaft,
 Aargau, mit Ausnahme der Bezirke Baden und Zurzach, und Jura;
-
-Zollverordnung des EFD
-
-631.011
 
 b.
 
@@ -564,6 +584,61 @@ d.
 
 vierter Zollkreis, mit Direktionssitz in Lugano: er umfasst den Kanton Tessin sowie den bündnerischen Bezirk Moësa.
 
+Art. 29a12
+
+Grenzwachtregionen
+(Art. 91 Abs. 2 ZG; Art. 221a Abs. 2 ZV)
+
+Das Gebiet der Eidgenossenschaft besteht aus den folgenden sieben Grenzwachtregionen:
+
+11
+12
+
+a.
+
+Grenzwachtregion I mit Kommando in Basel: Sie umfasst die Kantone Bern,
+Luzern, Obwalden, Nidwalden, Solothurn, Basel-Stadt, Basel-Landschaft
+und Aargau;
+
+b.
+
+Grenzwachtregion II mit Kommando in Schaffhausen: Sie umfasst die Kantone Zürich, Uri, Schwyz, Zug, Schaffhausen und Thurgau;
+
+c.
+
+Grenzwachtregion III mit Kommando in Chur: Sie umfasst die Kantone Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen und Graubünden;
+
+d.
+
+Grenzwachtregion IV mit Kommando in Lugano-Paradiso: Sie umfasst den
+Kanton Tessin;
+
+e.
+
+Grenzwachtregion V mit Kommando in Lausanne: Sie umfasst die Kantone
+Freiburg, Waadt und Wallis;
+
+f.
+
+Grenzwachtregion VI mit Kommando in Genf-Meyrin: Sie umfasst den
+Kanton Genf;
+
+g.
+
+Grenzwachtregion VIII mit Kommando in Pruntrut: Sie umfasst die Kantone
+Neuenburg und Jura.
+
+Fassung des Verweises gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1.
+April 2011 (AS 2011 1073).
+Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011
+(AS 2011 1073).
+
+9
+
+631.011
+
+Zollordnung im Allgemeinen
+
 7. Abschnitt: Schlussbestimmungen
 Art. 30
 
@@ -576,13 +651,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
-9
+10
+
+Zollverordnung des EFD
 
 631.011
-
-Zollordnung im Allgemeinen
-
-Anhang 18
+Anhang 113
 (Art. 2)
 
 Zolltarif für den Reiseverkehr
@@ -616,6 +690,17 @@ gesalzen, getrocknet oder geräuchert;
 Würste und ähnliche Erzeugnisse aus Fleisch,
 geniessbaren Schlachtnebenprodukten oder Blut von
 Tieren der Zolltarifgruppe 1 und Hausgeflügel;
+
+3
+
+4
+
+5
+
+6
+
+13
+
 Fleischzubereitungen und Fleischkonserven von
 Tieren der Zolltarifgruppe 1 und Hausgeflügel:
 – bis 3,5 kg pro Person
@@ -631,16 +716,13 @@ Butter und Rahm:
 zollfrei
 16.— je kg/l
 
-4
-
-Milch, Käse, Quark und andere Milchprodukte:
+Milch und andere Milchprodukte
+(ohne Käse und Quark):
 – bis 5 kg/l pro Person
 – 5 kg/l übersteigende Menge
 
 zollfrei
 3.— je kg/l
-
-5
 
 Vogeleier in der Schale:
 – bis 2,5 kg pro Person
@@ -649,8 +731,6 @@ Vogeleier in der Schale:
 zollfrei
 3.70 je kg
 
-6
-
 Schnittblumen:
 – bis 20 kg pro Person
 – 20 kg übersteigende Menge
@@ -658,18 +738,15 @@ Schnittblumen:
 zollfrei
 35.— je kg
 
-3
+Bereinigt gemäss Ziff. III der V des EFD vom 3. März 2008 (AS 2008 693), Ziff. I der V
+des EFD vom 24. Sept. 2010 (AS 2010 4277) und Ziff. II der V des EFD vom
+25. Febr. 2011, in Kraft seit 1. April 2011 (AS 2011 1073).
 
-8
-
-10
-
-Bereinigt gemäss Ziff. III der V des EFD vom 3. März 2008 (AS 2008 693) und vom
-24. Sept. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 4277).
+11
 
 631.011
 
-Zollverordnung des EFD
+Zollordnung im Allgemeinen
 
 Zolltarifgruppe
 
@@ -702,8 +779,6 @@ Pommes-Chips, Pommes frites:
 zollfrei
 7.50 je kg
 
-10
-
 Getreide, ausgenommen Reis; Müllereierzeugnisse:
 – je Sorte bis 20 kg pro Person
 – 20 kg übersteigende Menge
@@ -711,16 +786,12 @@ Getreide, ausgenommen Reis; Müllereierzeugnisse:
 zollfrei
 1.50 je kg
 
-11
-
 Öle, Fette und Margarine zu Speisezwecken:
 – bis 4 kg/l pro Person
 – 4 kg/l übersteigende Menge
 
 zollfrei
 2.10 je kg/l
-
-12
 
 Apfel-, Birnen- und Traubensaft, unvergoren,
 ohne Alkohol; Apfel- und Birnenwein:
@@ -733,6 +804,12 @@ zollfrei
 8
 
 9
+
+10
+
+11
+
+12
 
 13
 
@@ -764,6 +841,8 @@ Stoffen aromatisiert:
 
 16
 
+12
+
 Branntwein, Likör und andere Spirituosen:
 – bis 20 % Vol.
 – über 20 bis 40 % Vol.
@@ -780,11 +859,9 @@ Zolltarifgruppe 16
 18.— je l
 23.— je l
 
-11
-
 631.011
 
-Zollordnung im Allgemeinen
+Zollverordnung des EFD
 
 Zolltarifgruppe
 
@@ -806,8 +883,6 @@ Treibstoffe
 
 Andere Waren
 
-12
-
 Pauschalansatz
 Franken
 
@@ -818,11 +893,13 @@ Franken
 –.75 je l
 zollfrei
 
+13
+
 631.011
 
-Zollverordnung des EFD
+Zollordnung im Allgemeinen
 
-Anhang 2
+Anhang 214
 (Art. 27 Abs. 1)
 
 Funktionen und Grade im Grenzwachtkorps
@@ -866,16 +943,20 @@ Fachspezialist/in
 Hauptmann im GWK,
 Oberleutnant im GWK,
 Leutnant im GWK,
-Stabsadjutant im GWK oder
+Stabsadjutant im GWK,
+Adjutant im GWK oder
 Feldweibel im GWK
 
 Stv. Dienstgruppenleiter/in
 
-Stabsadjutant im GWK
+Stabsadjutant im GWK,
+Adjutant im GWK oder
+Feldweibel im GWK
 
 Dienstchef/in
 
-Stabsadjutant im GWK oder
+Stabsadjutant im GWK,
+Adjutant im GWK oder
 Feldweibel im GWK
 
 Postenchef/in
@@ -883,6 +964,21 @@ Chef/in Einsatzzentrale
 Teamchef/in Sonderformation (SOFO)
 
 Adjutant im GWK
+
+14
+
+14
+
+Bereinigt gemäss Ziff. II der V des EFD vom 25. Febr. 2011, in Kraft seit
+1. April 2011 (AS 2011 1073).
+
+631.011
+
+Zollverordnung des EFD
+
+Funktionen
+
+Grade
 
 Stv. Postenchef/in
 Stv. Chef/in Einsatzzentrale
@@ -897,81 +993,75 @@ Operator/in
 
 Feldweibel im GWK oder
 Wachtmeister im GWK
-13
 
-631.011
-
-Funktionen
-
-Zollordnung im Allgemeinen
-
-Grade
-
-Wachtmeister im GWK
 Einsatzleiter/in
+Wachtmeister im GWK
 Chef/in Motorisierte Autorevisionsequipe (MAR)
 Stv. Chef/in MAR
 Sachbearbeiter/in mit besonderen Aufgaben
 Grenzwächter/in
 Sachbearbeiter/in
 
-14
-
 Korporal im GWK, Gefreiter im
 GWK oder Grenzwächter
 
-Zollverordnung des EFD
+15
 
 631.011
+
+Zollordnung im Allgemeinen
+
 Anhang 3
 (Art. 30)
 
 Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 
-9
-10
-11
-12
-13
-14
 15
+16
+17
+18
+19
+20
+21
+22
+
 16
 
 1.
 
-Verfügung des EFZD vom 5. Oktober 19599 betreffend das Zollausschlussgebiet Samnaun und Sampuoir
+Verfügung des EFZD vom 5. Oktober 195915 betreffend das Zollausschlussgebiet Samnaun und Sampuoir
 
 2.
 
-Verordnung vom 24. August 197310 über Zollermässigung auf Übersiedlungsgut-Motorfahrzeugen
+Verordnung vom 24. August 197316 über Zollermässigung auf Übersiedlungsgut-Motorfahrzeugen
 
 3.
 
-Verfügung des EFZD vom 1. März 196811 über die Transitlagerung in den
+Verfügung des EFZD vom 1. März 196817 über die Transitlagerung in den
 Rheinhäfen
 
 4.
 
-Verfügung des EFZD vom 31. Dezember 196412 über die Transitlagerung
+Verfügung des EFZD vom 31. Dezember 196418 über die Transitlagerung
 von Getreide und ähnlichen Massengütern in den Rheinhäfen
 
 5.
 
-Verordnung vom 4. April 197213 über die Zollbehandlung von Sömmerungs- und Winterungsvieh
+Verordnung vom 4. April 197219 über die Zollbehandlung von Sömmerungs- und Winterungsvieh
 
 6.
 
-Verordnung des EFD vom 1. Februar 200214 über den Zolltarif für den Reisendenverkehr
+Verordnung des EFD vom 1. Februar 200220 über den Zolltarif für den Reisendenverkehr
 
 7.
 
-Verordnung des EFD vom 10. Dezember 200215 über die Strafkompetenzen
+Verordnung des EFD vom 10. Dezember 200221 über die Strafkompetenzen
 der Zollverwaltung
 
 8.
 
-Reglement vom 2. Dezember 197116 über die zollfreie Einfuhr von Kriegsmaterial das Bundes
+Reglement vom 2. Dezember 197122 über die zollfreie Einfuhr von Kriegsmaterial das Bundes
 
 [AS 1959 877]
 [AS 1973 1389]
@@ -981,11 +1071,3 @@ Reglement vom 2. Dezember 197116 über die zollfreie Einfuhr von Kriegsmaterial 
 [AS 2002 335, 2007 35 37]
 [AS 2002 4206]
 Sammelband des Militäramtsblatts (SMA) 88 970
-
-15
-
-631.011
-
-16
-
-Zollordnung im Allgemeinen
