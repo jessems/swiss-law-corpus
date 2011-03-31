@@ -3,19 +3,13 @@ jurisdiction: "BL"
 number: "211.53"
 title: "Kantonale Vermessungsverordnung"
 lang: "de"
-version: "2009-04-07"
-source: "https://www.lexfind.ch/tolv/10886/de"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/10888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2897"
 format: "pdf"
 ---
 
-> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-1
-
 Erlasstitel
-
-Kantonale Vermessungsverordnung (kVV)
 
 Kantonale Vermessungsverordnung (kVV)
 
@@ -38,10 +32,15 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-7. April 2009
+1. April 2011
+
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
+
+1
 
 211.53
 
+Kantonale Vermessungsverordnung (kVV)
 Vom 12. Dezember 1995
 
 GS 32.353
@@ -89,7 +88,7 @@ GS 16.104, SGS 211
 GS 23.607, SGS 400
 GS 32.307, SGS 211.5
 
-83 - 1.9.2009
+87 - 1.9.2011
 
 2
 
@@ -156,7 +155,6 @@ c. die bestockte Fläche mit ihrem Flächenmass in m2 .
 Anzeigepflicht von Vermessungsarbeiten (§ 97 BauG)
 Sämtliche Vermessungsarbeiten vor Ort sind den betroffenen Grundeigentümern
 und Grundeigentümerinnen in der Regel vorher anzuzeigen.
-
 B.
 
 Vermarkung
@@ -198,7 +196,7 @@ Nutzung oder andere Einwirkungen dauernd gefährdet sind;
 
 BS 2 592
 
-83 - 1.9.2009
+87 - 1.9.2011
 
 4
 
@@ -314,7 +312,7 @@ betroffenen Grundeigentümern und Grundeigentümerinnen schriftlich anzuzeigen
 und zu begründen.
 2
 Die Gemeinde führt das Anzeigeverfahren durch. Sie legt der Anzeige an die
-83 - 1.9.2009
+87 - 1.9.2011
 
 6
 
@@ -415,7 +413,7 @@ IV. Genehmigung
 Rechtsgültigkeit der Vermarkung (Artikel 12 VAV)
 Mit der Genehmigung des Vermessungswerkes wird die Vermarkung rechtsgültig.
 
-83 - 1.9.2009
+87 - 1.9.2011
 
 8
 
@@ -463,18 +461,6 @@ Unternehmer oder der Unternehmerin.
 Der Nachführungsgeometer oder die Nachführungsgeometerin ist für das gesamte Gebiet einer Gemeinde zuständig. Vorbehalten bleibt die Zuständigkeit
 des Unternehmers oder der Unternehmerin für den Perimeter einer Landumlegung, einer Ersterhebung, einer Neuerhebung oder einer Erneuerung. Der
 Perimeter kann durch Vertrag vergrössert werden.
-§ 35
-Sachliche Zuständigkeit (§§ 5 und 6 Dekret)
-1
-Das Amt führt das Lage- und Höhenfixpunktnetz 2 sowie die Kantonsgrenze
-nach.
-2
-Der Nachführungsgeometer oder die Nachführungsgeometerin führt nach:
-a. die Punkte des Lage- und Höhenfixpunktnetzes 3;
-b. die Gemeindegrenze;
-c. alle übrigen Bestandteile der amtlichen Vermessung;
-d. die aus dem Grunddatensatz abgeleiteten Produkte, die der Nachführung
-unterliegen.
 
 b.
 c.
@@ -487,8 +473,8 @@ Das Amt führt die ihm obliegenden Nachführungsarbeiten verzugslos aus.
 2
 Der Nachführungsgeometer oder die Nachführungsgeometerin hat die Daten
 wie folgt nachzuführen:
-a. bewilligungspflichtige bauliche Veränderungen in der Regel innert eines
-Jahres seit der Zustellung des Gebäudeinformationsblattes,
+a.1 bewilligungspflichtige bauliche Veränderungen innerhalb von sechs Monaten
+seit der ersten Meldung der GIS-Fachstelle oder der Gebäudeversicherung;
 b. die übrigen Daten innert zwei Jahren seit der Meldung.
 
 1
@@ -499,15 +485,28 @@ Das Amt ist die zuständige Behörde zur Anordnung der periodischen Nachführung
 § 39
 Verjährung (§§ 5 Absatz 1 und 6 Absatz 2 Dekret)
 Forderungen aus der Nachführung bewilligungspflichtiger baulicher Veränderungen verjähren nach zwei Jahren seit der Fertigstellung der Arbeiten (Zustellung
-des Gebäudeinformationsblattes).1
+des Gebäudeinformationsblattes).2
 2
 Forderungen gemäss Absatz 1 sowie Rückgriffsforderungen gemäss § 4 Absatz
-2 des Dekrets 2 verjähren nicht, wenn bauliche Veränderungen ohne Bewilligung
+2 des Dekrets 3 verjähren nicht, wenn bauliche Veränderungen ohne Bewilligung
 erstellt wurden.
 3
 Forderungen aus der Nachführung der übrigen Daten verjähren nach zwölf
 Jahren seit deren Entstehung oder Veränderung.
 
+1
+
+§ 35
+Sachliche Zuständigkeit (§§ 5 und 6 Dekret)
+Das Amt führt das Lage- und Höhenfixpunktnetz 2 sowie die Kantonsgrenze
+nach.
+2
+Der Nachführungsgeometer oder die Nachführungsgeometerin führt nach:
+a. die Punkte des Lage- und Höhenfixpunktnetzes 3;
+b. die Gemeindegrenze;
+c. alle übrigen Bestandteile der amtlichen Vermessung;
+d. die aus dem Grunddatensatz abgeleiteten Produkte, die der Nachführung
+unterliegen.
 1
 
 E.
@@ -537,11 +536,13 @@ a. die Grenzen zwischen Grundstücken durch Vereinbarung neu festgelegt,
 b. Grundstücke eines Eigentümers oder einer Eigentümerin vereinigt, oder
 1
 2
+3
 
+Fassung vom 1. März 2011 (GS 37.412), in Kraft seit 1. April 2011.
 In Kraft ab 1. Januar 1997
 GS 32.307, SGS 211.5
 
-83 - 1.9.2009
+87 - 1.9.2011
 
 10
 
@@ -663,7 +664,7 @@ Ermächtigung zur Abgabe (Artikel 34 Absatz 3 VAV)
 Zur Abgabe von Auszügen und Auswertungen aus der amtlichen Vermessung
 sind ausschliesslich das Amt und die zuständigen Nachführungsgeometer und
 Nachführungsgeometerinnen ermächtigt.
-83 - 1.9.2009
+87 - 1.9.2011
 
 12
 
@@ -676,61 +677,18 @@ Daten der amtlichen Vermessung:
 a. zur gewerblichen Nutzung,
 b. für den direkten Zugriff mit Informatikhilfsmitteln.
 
-H.
-
-Nomenklaturkommission (Artikel 3 BRB Ortsnamen)
-
-§ 52
-Zusammensetzung
-Die Nomenklaturkommission besteht aus drei Mitgliedern und einem Ersatzmitglied.
-2
-Der Kantonsgeometer oder die Kantonsgeometerin ist von Amtes wegen Mitglied der Kommission. Er oder sie führt den Vorsitz.
-3
-Der Regierungsrat wählt als ständiges Mitglied eine Fachperson der Lokalnamenforschung sowie deren Stellvertreter (Ersatzmitglied).
-4
-Jeder Gemeinderat bestimmt für seine Gemeinde ein weiteres Mitglied. Dieses
-muss ortskundig sein.
-5
-Die Vergütung richtet sich nach der Verordnung vom 3. Dezember 1985 1 über
-die Vergütung für Kommissionstätigkeit.
-1
-
 13
-§ 551
-§ 56
-Genehmigungsvorbehalt (Artikel 48 Absatz 3 VAV)
-§ 4 bedarf der Genehmigung des Bundes.
 
-§ 57
-Aufhebung bisherigen Rechts
-Es werden aufgehoben:
-a. das Reglement vom 27. April 1951 2 für die Nomenklaturkommission für die
-Erhebung und die Schreibweise der Lokalnamen des Kantons Basel-Landschaft,
-b. der Regierungsratsbeschluss vom 18. Mai 19713 betreffend W eisung über
-die Zuständigkeiten bei der Vermarkung von Verkehrsflächen und Gewässern, den Gemeinde- und Kantonsgrenzregulierungen und die Nomenklatur
-der Lokalnamen im Gefolge von Gesamtmeliorationen (Felderregulierungen),
-c. die §§ 1–65, 67, 70, 73–77 und 80–85 der Vermessungs- und KatasterInstruktion vom 23. Juni 1920 4 .
 § 58
 Inkrafttreten
+1
 Diese Verordnung tritt mit Ausnahme von § 39 Absatz 1 rückwirkend auf den
 1. Januar 1995 in Kraft.
 2
 § 39 Absatz 1 tritt am 1. Januar 1997 in Kraft.
 
-1
-
-§ 53
-Aufgaben
-Die Nomenklaturkommission legt die Lokalnamen fest und bestimmt deren
-Schreibweise und deren geographische Abgrenzung.
-2
-Können sich die Kommission und die Gemeinde über einen Lokalnamen nicht
-einigen, bestimmt die Direktion den Lokalnamen.
-3
-Die Kommission steht den Gemeinden zur Bereinigung der Strassen- und
-W egnamen beratend zur Verfügung.
-
-1
+H.1
+§§ 52 und 532
 
 I.
 
@@ -743,21 +701,34 @@ unvermessenen Gebieten (Artikel 53 VAV)
 Das Amt bestimmt die Nachführungsart von Grundbuchvermessungen, die nach
 alter Ordnung erstellt worden sind, sowie die Nachführungsart in unvermessenen
 Gebieten.
-
-1
-
-GS 29.157, SGS 158.12
-
-211.53
+§ 553
+§ 56
+Genehmigungsvorbehalt (Artikel 48 Absatz 3 VAV)
+§ 4 bedarf der Genehmigung des Bundes.
+§ 57
+Aufhebung bisherigen Rechts
+Es werden aufgehoben:
+a. das Reglement vom 27. April 1951 4 für die Nomenklaturkommission für die
+Erhebung und die Schreibweise der Lokalnamen des Kantons Basel-Landschaft,
+b. der Regierungsratsbeschluss vom 18. Mai 1971 5 betreffend W eisung über
+die Zuständigkeiten bei der Vermarkung von Verkehrsflächen und Gewässern, den Gemeinde- und Kantonsgrenzregulierungen und die Nomenklatur
+der Lokalnamen im Gefolge von Gesamtmeliorationen (Felderregulierungen),
+c. die §§ 1–65, 67, 70, 73–77 und 80–85 der Vermessungs- und KatasterInstruktion vom 23. Juni 1920 6 .
 
 1
 2
 3
 4
+5
+6
 
+211.53
+
+Aufgehoben am 1. März 2011 (GS 37.412), mit Wirkung ab 1. April 2011.
+Aufgehoben am 1. März 2011 (GS 37.412), mit Wirkung ab 1. April 2011.
 Aufgehoben am 7. April 2009 (GS 36.1086), mit Wirkung ab 7. April 2009.
 GS 20.327, SGS 211.56
 GS 24.521, SGS 211.53
 GS 16.835, SGS 211.52
 
-83 - 1.9.2009
+87 - 1.9.2011
