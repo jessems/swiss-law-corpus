@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20110101-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e il riconoscimento di altre farmacopee1
 
 812.214.11
 
-del 9 novembre 2001 (Stato 1° gennaio 2011)
+del 9 novembre 2001 (Stato 1° aprile 2011)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 visto l’articolo 52 capoverso 1 della legge del 15 dicembre 20002 sugli agenti
@@ -33,7 +33,8 @@ Farmacopea
 Per farmacopea si intendono le seguenti edizioni:
 a.
 
-Pharmacopoea Europaea, 7a edizione (Ph. Eur. 7), del dicembre 20097;
+Pharmacopoea Europaea, 7a edizione (Ph. Eur. 7), del dicembre 20097 e il
+supplemento alla Pharmacopoea Europaea del marzo 20107;
 
 b.
 
@@ -54,8 +55,8 @@ RS 812.216
 Nuovo testo giusta il n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari
 e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 6
-Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 10 set. 2010, in vigore dal
-1° gen. 2011 (RU 2010 4127).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 3 dic. 2011, in vigore dal
+1° apr. 2011 (RU 2011 301).
 7
 Edita in versione originale dal Consiglio d’Europa. L’edizione originale francese può
 essere ottenuta presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna, alle
