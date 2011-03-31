@@ -4,8 +4,8 @@ sr: "811.117.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/668"
 title: "Verordnung vom 15. Oktober 2008 über das Register der universitären Medizinalberufe (Registerverordnung MedBG)"
 lang: "de"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/668/20081101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-668-20081101-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/668/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-668-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über das Register der universitären Medizinalberufe
 (Registerverordnung MedBG)
-vom 15. Oktober 2008 (Stand am 1. November 2008)
+vom 15. Oktober 2008 (Stand am 1. April 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 51 Absatz 5 des Medizinalberufegesetzes vom 23. Juni 20061
@@ -78,10 +78,6 @@ e.
 
 Information ausländischer Behörden;
 
-f.
-
-Vereinfachung der Abläufe für die Erteilung der kantonalen Berufsausübungsbewilligungen;
-
 AS 2008 4743
 1
 SR 811.11
@@ -89,9 +85,14 @@ SR 811.11
 1
 
 811.117.3
-g.
 
 Medizinalpersonen
+
+f.
+
+Vereinfachung der Abläufe für die Erteilung der kantonalen Berufsausübungsbewilligungen;
+
+g.
 
 Vollzug des Bundesgesetzes vom 18. März 19942 über die Krankenversicherung (KVG).
 
@@ -164,18 +165,18 @@ j.
 Art des Weiterbildungstitels (eidgenössisch, anerkannt, gleichwertig gemäss
 MedBG oder andere);
 
+SR 832.10
+
+Registerverordnung MedBG
+
+811.117.3
+
 k.
 
 anerkannte ausländische Weiterbildungstitel gemäss Artikel 21 Absatz 1
 MedBG mit Ausstellungsdatum, Ort und Land der Erteilung des Weiterbildungstitels sowie Datum der Anerkennung durch die Medizinalberufekommission;
 
-SR 832.10
-
-Registerverordnung MedBG
-
 l.
-
-811.117.3
 
 Gleichwertigkeitsbescheinigung für Weiterbildungstitel gemäss Artikel 36
 Absatz 3 MedBG mit Ausstellungsdatum, Ort und Land der Erteilung des
@@ -200,8 +201,9 @@ das Datum des Vermerks;
 
 c.
 
-das Sterbedatum.
+das Sterbedatum;
 
+d.4 die Unternehmens-Identifikationsnummer.
 Art. 6
 
 Weiterbildungsorganisationen
@@ -217,7 +219,8 @@ MedBG oder andere);
 
 b.
 
-eidgenössische Weiterbildungstitel nach den Anhängen 1 und 2 der Verordnung vom 27. Juni 20074 über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen;
+eidgenössische Weiterbildungstitel nach den Anhängen 1 und 2 der Verordnung vom 27. Juni 20075 über Diplome, Ausbildung, Weiterbildung und
+Berufsausübung in den universitären Medizinalberufen;
 
 c.
 
@@ -226,23 +229,34 @@ Datum und Ort der Erteilung des Weiterbildungstitels.
 2 Die für die Weiterbildung der Ärztinnen und Ärzte zuständige Organisation ist für
 
 die Eintragung der privatrechtlichen Weiterbildungsqualifikationen zuständig, die
-für die Abrechnung von Leistungen nach KVG5 benötigt werden, und für die Eintragung des Datums der Erteilung dieser Qualifikationen gemäss Anhang 2.
+für die Abrechnung von Leistungen nach KVG6 benötigt werden, und für die Eintragung des Datums der Erteilung dieser Qualifikationen gemäss Anhang 2.
 3 Die
 
 Weiterbildungsorganisationen können freiwillig weitere privatrechtliche
 Weiterbildungsqualifikationen in das Medizinalberuferegister eintragen.
+
+3
+4
+5
+6
+
+GLN steht für Global Location Number
+Eingefügt durch Anhang Ziff. 6 der V vom 26. Jan. 2011 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
+SR 811.112.0
+SR 832.10
+
+3
+
+811.117.3
 Art. 7
+
+Medizinalpersonen
 
 Kantone
 
 1 Die zuständigen kantonalen Behörden tragen folgende Daten betreffend die selbst-
 
 ständige Berufsausübung in das Register ein:
-
-3
-4
-5
-
 a.
 
 den Kanton, der die Berufsausübungsbewilligung erteilt hat (Bewilligungskanton);
@@ -251,16 +265,6 @@ b.
 
 die Rechtsgrundlage, auf welcher die Berufsausübungsbewilligung erteilt
 wurde;
-
-GLN steht für Global Location Number
-SR 811.112.0
-SR 832.10
-
-3
-
-811.117.3
-
-Medizinalpersonen
 
 c.
 
@@ -273,7 +277,7 @@ das Datum einer allfälligen Befristung der Berufsausübungsbewilligung;
 
 e.
 
-Datum der Praxis- beziehungsweise Betriebseröffnung sowie der Praxis- beziehungsweise Betriebsaufgabe (fakultativ);
+Datum der Praxis- beziehungsweise Betriebseröffnung sowie der Praxisbeziehungsweise Betriebsaufgabe (fakultativ);
 
 f.
 
@@ -287,11 +291,12 @@ die Tatsache, ob eine Medizinalperson der Human-, Zahnmedizin, Pharmazie oder Ch
 h.
 
 allenfalls vorhandene fachliche, zeitliche oder räumliche Einschränkung(en)
-oder Auflagen gemäss Artikel 37 MedBG und deren Beschreibung mit Datum und allfälliger Befristung der Einschränkung(en) oder Auflagen;
+oder Auflagen gemäss Artikel 37 MedBG und deren Beschreibung mit
+Datum und allfälliger Befristung der Einschränkung(en) oder Auflagen;
 
 i.
 
-die Tatsache, ob eine Medizinalperson zur Selbstdispensation gemäss Artikel 22 Absatz 4 der Verordnung vom 29. Mai 19966 über die Betäubungsmittel und die psychotropen Stoffe (BetmV) berechtigt ist oder nicht;
+die Tatsache, ob eine Medizinalperson zur Selbstdispensation gemäss Artikel 22 Absatz 4 der Verordnung vom 29. Mai 19967 über die Betäubungsmittel und die psychotropen Stoffe (BetmV) berechtigt ist oder nicht;
 
 j.
 
@@ -299,7 +304,8 @@ allfällige Bemerkungen zur Selbstdispensation gemäss Buchstabe i;
 
 k.
 
-Umfang der Berechtigung über den Verkehr mit den Betäubungsmitteln gemäss Artikel 22 Absatz 4 BetmV;
+Umfang der Berechtigung über den Verkehr mit den Betäubungsmitteln
+gemäss Artikel 22 Absatz 4 BetmV;
 
 l.
 
@@ -318,14 +324,20 @@ E-Mail-Adresse (fakultativ).
 2 Sie können auch die entsprechenden Angaben gemäss Absatz 1 der nach kantona-
 
 lem Recht bewilligungspflichtigen Medizinalpersonen eintragen.
-3 Sie melden dem BAG folgende, besonders schützenswerte Personendaten betref-
 
-fend die selbstständig tätigen Medizinalpersonen:
-
-6
+7
 
 4
 
+SR 812.121.1
+
+Registerverordnung MedBG
+
+811.117.3
+
+3 Sie melden dem BAG folgende, besonders schützenswerte Personendaten betref-
+
+fend die selbstständig tätigen Medizinalpersonen:
 a.
 
 die Einschränkung, den Entzug oder die Verweigerung der Berufsausübungsbewilligung mit Datum sowie deren Gründe;
@@ -350,13 +362,8 @@ f.
 
 das befristete Verbot der selbstständigen Berufsausübung, mit dem Datum
 des Beginns und des Endes sowie mit dem Grund;
-SR 812.121.1
-
-Registerverordnung MedBG
 
 g.
-
-811.117.3
 
 das definitive Verbot der selbstständigen Berufsausübung oder eines Teils
 des Tätigkeitsspektrums, mit Datum und Grund.
@@ -395,7 +402,13 @@ Angaben über eine sichere Verbindung.
 3 Das BAG speichert die gemeldeten Daten in einem getrennten, sicheren Bereich
 
 ab.
+
+5
+
+811.117.3
 Art. 11
+
+Medizinalpersonen
 
 Bekanntgabe der besonders schützenswerten Personendaten
 durch das BAG an die kantonalen Behörden
@@ -415,13 +428,6 @@ an die Medizinalperson
 1 Die Medizinalperson kann beim BAG über einen elektronischen Antrag Auskunft
 
 über Einträge von besonders schützenswerten Personendaten zu ihrer Person verlangen.
-
-5
-
-811.117.3
-
-Medizinalpersonen
-
 2 Sie kann dazu beim BAG einen Benutzernamen und ein Passwort beantragen.
 3 Das BAG gibt der betroffenen Person die besonders schützenswerten Personen-
 
@@ -463,7 +469,13 @@ Meldung von Änderungen durch die Medizinalpersonen
 Mutationsanträge im Medizinalberuferegister der für die Eintragung der entsprechenden Daten verantwortlichen Stelle melden.
 2 Sie benötigen dazu einen Benutzernamen und ein Passwort.
 
+6
+
+Registerverordnung MedBG
+
 Art. 16
+
+811.117.3
 
 Archivierung
 
@@ -477,12 +489,6 @@ Die Eintragungen im Medizinalberuferegister werden gemäss Artikel 54 MedBG
 entfernt und anonymisiert. Das BAG trifft die Massnahmen, die notwendig sind, um
 die fristgerechte Datenlöschung und -entfernung sicherzustellen.
 
-6
-
-Registerverordnung MedBG
-
-811.117.3
-
 4. Abschnitt: Besondere Bestimmungen
 Art. 18
 
@@ -490,7 +496,8 @@ Kostenteilung und technische Anforderungen
 
 1 Das BAG finanziert die Programmierung des Medizinalberuferegisters und stellt
 
-dessen Betrieb sicher. Es trägt auch die Kosten für die Weiterentwicklung der Datenbank.
+dessen Betrieb sicher. Es trägt auch die Kosten für die Weiterentwicklung der
+Datenbank.
 2 Es stellt eine Standardschnittstelle zur Verfügung.
 3 Die
 
@@ -500,9 +507,10 @@ Art. 19
 
 Verwendung der Daten zu weiteren Zwecken
 
-1 Das BAG stellt dem Bundesamt für Statistik die öffentlich zugänglichen Daten aus
+1 Das BAG meldet dem Bundesamt für Statistik die öffentlich zugänglichen Daten
 
-dem Medizinalberuferegister über die Standardschnittstelle zur Verfügung.
+sowie die Geburtsdaten der Medizinalpersonen aus dem Medizinalberuferegister
+über die Standardschnittstelle.8
 2 Es kann auch andern mit der Durchführung des Krankenversicherungsgesetzes
 
 beauftragten Stellen die Daten aus dem Medizinalberuferegister über die Standardschnittstelle zur Verfügung stellen, soweit diese Daten für diesen Zweck benötigt
@@ -517,17 +525,13 @@ schutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen
 Massnahmen, damit ihre Daten vor Verlust und gegen jegliche unbefugte Bearbeitung, Kenntnisnahme oder Entwendung geschützt sind.
 2 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
 
-19937 zum Bundesgesetz über den Datenschutz und der Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung vom 26. September 20038 sowie
+19939 zum Bundesgesetz über den Datenschutz und der Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung vom 26. September 200310 sowie
 die Empfehlungen des Informatikstrategieorgans Bund.
-
-5. Abschnitt: Missbrauch und Zweckentfremdung
-Art. 21
-Wer das Funktionieren des Medizinalberuferegisters stört, wird mit einer Busse von
-bis zu 10 000 Franken bestraft.
-
-7
 8
+9
+10
 
+Fassung gemäss Anhang Ziff. 6 der V vom 26. Jan. 2011 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
 SR 235.11
 SR 172.010.58
 
@@ -536,6 +540,11 @@ SR 172.010.58
 811.117.3
 
 Medizinalpersonen
+
+5. Abschnitt: Missbrauch und Zweckentfremdung
+Art. 21
+Wer das Funktionieren des Medizinalberuferegisters stört, wird mit einer Busse von
+bis zu 10 000 Franken bestraft.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 22
@@ -562,21 +571,11 @@ Lesen
 Kein Zugriff
 Obligatorischer Inhalt
 Fakultativer Inhalt
+Meldung durch Medizinalberuferegister
 
 9
 
-MEBEKO
-BAG
-FMH
-pharmaSuisse
-SSO
-SCG
-GST
-Kantone
-Medizinalperson
-Versicherer
-Institut
-Öffentlichkeit
+11
 
 Medizinalberufekommission
 Bundesamt für Gesundheit
@@ -590,6 +589,27 @@ jede im Medizinalberuferegister registrierte Person
 Krankenversicherer
 Schweizerisches Heilmittelinstitut
 Bevölkerung im In- und Ausland
+Bundesamt für Statistik (UID-Register)
+
+811.117.3
+Anhang 111
+(Art. 8)
+
+Fassung gemäss Anhang Ziff. 6 der V vom 26. Jan. 2011 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
+
+MEBEKO
+BAG
+FMH
+pharmaSuisse
+SSO
+SCG
+GST
+Kantone
+Medizinalperson
+Versicherer
+Institut
+Öffentlichkeit
+BFS
 
 Datenlieferantinnen und -lieferanten sowie Benutzerinnen und Benutzer:
 
@@ -599,6 +619,7 @@ C
 Leer
 X
 Y
+M
 
 Zeichenerklärung:
 
@@ -606,15 +627,10 @@ Rechte und Pflichten
 
 Registerverordnung MedBG
 
-Anhang 1
-(Art. 8)
-
-811.117.3
-
 10
 
-9
-10
+12
+13
 
 A
 A
@@ -630,7 +646,7 @@ X
 
 X
 
-A9
+A12
 A
 
 MEBEKO
@@ -651,7 +667,7 @@ A
 
 A
 
-A10
+A13
 A
 A
 A
@@ -757,30 +773,6 @@ B
 
 Kantone
 
-Die MEBEKO erfasst die Personendaten der neuen Medizinalpersonen.
-Das BAG erfasst die Personendaten von bereits berufstätigen Medizinalpersonen, die vor 1984 ihr Diplom erhalten haben.
-
-Vorname(n), Name, frühere Namen
-Geburtsdatum
-Geschlecht
-Korrespondenzsprache
-Heimatort(e) und Nationalität(en)
-Versichertennummer der AHV
-Art des Diploms (eidgenössisches, anerkanntes, gleichwertiges oder anderes Diplom)
-Eidgenössische Diplome mit Ausstellungsdatum, Ort und Land der Diplomerteilung
-Anerkannte ausländische Diplome mit Ausstellungsdatum, Ort und Land der Diplomerteilung sowie Datum der Anerkennung durch
-die Schweiz
-Gleichwertigkeitsbescheinigungen für
-Diplome gemäss Artikel 36 Absatz 3 MedBG
-mit Ausstellungsdatum, Ort und Land der
-Diplomerteilung sowie Datum der Gleichwertigkeitsbescheinigung durch die Schweiz
-
-Datenfelder Medizinalberuferegister
-
-Verantwortlicher Datenlieferant
-
-Medizinalpersonen
-
 B
 
 B
@@ -796,6 +788,31 @@ B
 B
 
 Medizinalperson
+
+Die MEBEKO erfasst die Personendaten der neuen Medizinalpersonen.
+Das BAG erfasst die Personendaten von bereits berufstätigen Medizinalpersonen, die vor 1984 ihr Diplom erhalten haben.
+
+Vorname(n), Name, frühere Namen
+Geburtsdatum
+Geschlecht
+Korrespondenzsprache
+Heimatort(e) und Nationalität(en)
+Versichertennummer der AHV
+Art des Diploms (eidgenössisches, anerkanntes, gleichwertiges oder anderes Diplom)
+Eidgenössische Diplome mit Ausstellungsdatum, Ort und Land der Diplomerteilung
+Anerkannte ausländische Diplome mit
+Ausstellungsdatum, Ort und Land der Diplomerteilung sowie Datum der Anerkennung
+durch die Schweiz
+Gleichwertigkeitsbescheinigungen für
+Diplome gemäss Artikel 36 Absatz 3 MedBG
+mit Ausstellungsdatum, Ort und Land der
+Diplomerteilung sowie Datum der Gleichwertigkeitsbescheinigung durch die Schweiz
+
+Datenfelder Medizinalberuferegister
+
+Verantwortlicher Datenlieferant
+
+Medizinalpersonen
 
 B
 
@@ -843,14 +860,21 @@ C
 
 Öffentlichkeit
 
+C/M
+
+C/M
+C/M
+
+BFS
+
 811.117.3
 
 11
 
-11
-12
-13
 14
+15
+16
+17
 
 A
 A
@@ -903,7 +927,7 @@ C
 
 C
 
-A11
+A14
 
 FMH
 
@@ -912,19 +936,17 @@ Weiterbildungsorganisation SSO trägt eidgenössische Weiterbildungstitel ein.
 Weiterbildungsorganisation SCG trägt eidgenössische Weiterbildungstitel ein.
 Nur sichtbar in Bezug auf die eigenen Daten.
 
-Art des Weiterbildungstitels (eidgenössischer
-WBT, anerkannter WBT, gleichwertiger WBT,
-anderer WBT)
-Anerkannter ausländischer Weiterbildungstitel
-gemäss Artikel 21 Absatz 1 MedBG mit
+Art des Weiterbildungstitels
+(eidgenössischer WBT, anerkannter WBT,
+gleichwertiger WBT, anderer WBT)
+Anerkannter ausländischer Weiterbildungstitel gemäss Artikel 21 Absatz 1 MedBG mit
 Ausstellungsdatum, Ort und Land der
 Erteilung des Weiterbildungstitels sowie
 Datum der Anerkennung durch die Schweiz
 Gleichwertigkeitsbescheinigung für Weiterbildungstitel gemäss Artikel 36 Absatz 3
-MedBG mit Ausstellungsdatum, Ort und Land
-der Erteilung des Weiterbildungstitels sowie
-Datum der Gleichwertigkeitsbescheinigung
-durch die Schweiz
+MedBG mit Ausstellungsdatum, Ort und
+Land der Erteilung des Weiterbildungstitels
+sowie Datum der Gleichwertigkeitsbescheinigung durch die Schweiz
 Eindeutige Identifikationsnummer für
 Medizinalpersonen (GLN)
 Besonders schützenswerte Daten gemäss
@@ -964,7 +986,7 @@ C
 
 C
 
-A12
+A15
 
 SSO
 
@@ -978,7 +1000,7 @@ C
 
 C
 
-A13
+A16
 
 SCG
 
@@ -1014,7 +1036,7 @@ Kantone
 
 B
 
-C14
+C17
 
 B
 
@@ -1062,13 +1084,16 @@ C
 
 Öffentlichkeit
 
+C/M
+
+BFS
+
 811.117.3
 
 12
 
-15
+18
 
-C
 C
 C
 C
@@ -1087,11 +1112,15 @@ Y
 Y
 Y
 X
-X/Y15
+X/Y
 
 X
 X
 X
+
+18
+
+C
 
 MEBEKO
 
@@ -1254,37 +1283,6 @@ B
 
 Kantone
 
-Die Einträge von Berufsausübungsbewilligungen und der entsprechenden Angaben gemäss kantonalem Recht sind fakultativ.
-
-Eidgenössischer Weiterbildungstitel, Datum,
-Ort und Land der Erteilung
-Privatrechtliche Fähigkeitsausweise gemäss
-Anhang 2, Datum der Erteilung
-Privatrechtliche Weiterbildungstitel oder
--ausweise gemäss Weiterbildungsordnung,
-Datum der Erteilung
-Privatrechtliche Schwerpunkte gemäss Weiterbildungsordnung, Datum der Erteilung
-Privatrechtliche Fähigkeitsausweise gemäss
-Weiterbildungsordnung, Datum der Erteilung
-Privatrechtliche Fertigkeitsausweise gemäss
-Weiterbildungsordnung, Datum der Erteilung
-Bewilligungskanton
-Rechtsgrundlage und Form der Berufsausübung (MedBG, selbstständig; kant. Recht,
-unselbstständig + fachverantwortlich; Kant.
-Recht, unselbstständig + unter Aufsicht)
-Status der Berufsausübungsbewilligung
-Berufsausübung (nicht bewilligungspflichtig,
-erteilt, keine Bewilligung, abgemeldet)
-Datum betreffend Status
-Datum einer allfälligen Befristung der
-Berufsausübungsbewilligung
-
-Datenfelder Medizinalberuferegister
-
-Verantwortlicher Datenlieferant
-
-Medizinalpersonen
-
 B
 B
 
@@ -1306,6 +1304,38 @@ B
 B
 
 Medizinalperson
+
+Die Einträge von Berufsausübungsbewilligungen und der entsprechenden Angaben gemäss kantonalem Recht sind fakultativ.
+
+Eidgenössischer Weiterbildungstitel, Datum,
+Ort und Land der Erteilung
+Privatrechtliche Fähigkeitsausweise gemäss
+Anhang 2, Datum der Erteilung
+Privatrechtliche Weiterbildungstitel oder
+-ausweise gemäss Weiterbildungsordnung,
+Datum der Erteilung
+Privatrechtliche Schwerpunkte gemäss
+Weiterbildungsordnung, Datum der Erteilung
+Privatrechtliche Fähigkeitsausweise gemäss
+Weiterbildungsordnung, Datum der Erteilung
+Privatrechtliche Fertigkeitsausweise gemäss
+Weiterbildungsordnung, Datum der Erteilung
+Bewilligungskanton
+Rechtsgrundlage und Form der Berufsausübung (MedBG, selbstständig; kant. Recht,
+unselbstständig + fachverantwortlich; Kant.
+Recht, unselbstständig + unter Aufsicht)
+Status der Berufsausübungsbewilligung
+Berufsausübung (nicht bewilligungspflichtig,
+erteilt, keine Bewilligung, abgemeldet)
+Datum betreffend Status
+Datum einer allfälligen Befristung der
+Berufsausübungsbewilligung
+
+Datenfelder Medizinalberuferegister
+
+Verantwortlicher Datenlieferant
+
+Medizinalpersonen
 
 B
 B
@@ -1371,11 +1401,13 @@ C
 
 Öffentlichkeit
 
+BFS
+
 811.117.3
 
 13
 
-16
+19
 
 C
 C
@@ -1392,7 +1424,7 @@ C
 
 X
 Y
-X16
+X19
 X
 X
 X
@@ -1519,9 +1551,11 @@ Datum der Meldung
 Start- und Enddatum der Dienstleistung
 Berechtigung zur Abrechnung von Leistungen
 zulasten der obligatorischen Krankenpflegeversicherung OKP (ja/nein)
-Fachliche, zeitliche oder räumliche Einschränkung(en) oder Auflage(n) mit
+Fachliche, zeitliche oder räumliche
+Einschränkung(en) oder Auflage(n) mit
 Beschreibungsfeld
-Datum und allfällige Befristung der Einschränkung(en) oder Auflage(n)
+Datum und allfällige Befristung der
+Einschränkung(en) oder Auflage(n)
 Berechtigung zu Selbstdispensation (ja/nein)
 Allfällige Bemerkungen zu Selbstdispensation
 Umfang der Berechtigung über den Verkehr
@@ -1645,13 +1679,19 @@ C
 
 Öffentlichkeit
 
+C/M
+C/M
+
+BFS
+
 811.117.3
 
 14
 
-Praxis- bzw. Betriebsadressen (Strasse, PLZ,
-Ort)
-Praxis- oder Betriebstelefone- und Faxnummern
+Praxis- bzw. Betriebsadressen
+(Strasse, PLZ, Ort)
+Praxis- oder Betriebstelefone- und
+Faxnummern
 E-Mail-Adresse
 
 Datenfelder Medizinalberuferegister
@@ -1760,6 +1800,12 @@ C
 
 Öffentlichkeit
 
+C/M
+
+C/M
+
+BFS
+
 811.117.3
 
 811.117.3
@@ -1770,7 +1816,7 @@ Anhang 2
 (Art. 6 Abs. 2)
 
 Privatrechtliche Weiterbildungsqualifikationen nach der
-Krankenpflege-Leistungsverordnung vom 29. September 199517
+Krankenpflege-Leistungsverordnung vom 29. September 199520
 Zeichenerklärung:
 X
 
@@ -1789,7 +1835,7 @@ Schwangerschaftsultraschall (SGUM)
 
 X
 
-17
+20
 
 SR 832.112.31
 
