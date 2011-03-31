@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.14"
 title: "Ausführungsbeschluss zur Störfallverordnung des Bundes"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/18968/fr"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/18972/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4415"
 format: "pdf"
 ---
@@ -27,20 +27,22 @@ Arrête :
 Art. 1
 Les autorités d’exécution des dispositions fédérales sur la protection contre
 les accidents majeurs sont :
-a) la Direction de l’aménagement, de l’environnement et des
-constructions (ci-après : DAEC),
+a) la Direction de l’aménagement, de l’environnement et des constructions
+(ci-après : DAEC),
 b) le Service de l’environnement (ci-après : Service),
 c) le Groupe de coordination pour les accidents majeurs (ci-après :
 GROPAM),
 d) l’Etablissement cantonal d’assurance des bâtiments (ci-après : ECAB),
-e) l’Organisation cantonale en cas de catastrophe (ci-après : ORCAF).
+e) le Service de la protection de la population et des affaires militaires, par
+l’Organe cantonal de conduite.
 Art. 2
 1 La Direction est l’autorité d’exécution prévue à l’article 8 OPAM.
 2 Elle décide sur préavis du Service et du GROPAM.
+
 Art. 3
 1 Le Service est l’autorité d’exécution des articles 1 al. 3, et 5, 6, 9, 10, 11
-
 et 25 OPAM.
+
 1
 
 Protection contre les accidents majeurs – A
@@ -51,6 +53,7 @@ Protection contre les accidents majeurs – A
 
 autre organe.
 Art. 4
+
 1 Le GROPAM est composé de :
 
 a) deux représentants du Service, l’un étant président du groupe ;
@@ -61,7 +64,9 @@ représentant de l’Inspection cantonale des sapeurs-pompiers ;
 d) un représentant de la structure chargée de la protection des travailleurs
 auprès du Service public de l’emploi ;
 e) un représentant de la Conférence des commandants des centres de
-renfort du canton.
+renfort du canton ;
+f) un représentant du Service de la protection de la population et des
+affaires militaires.
 2 Il peut, au besoin, s’adjoindre la collaboration d’autres spécialistes.
 3 Son secrétariat est assumé par le Service.
 4 Le GROPAM est chargé :
@@ -76,41 +81,40 @@ e) de fournir son avis chaque fois qu’il en est requis.
 dépendent prennent en compte les exigences de l’OPAM.
 Art. 4a
 1 L’ECAB est l’autorité d’exécution pour l’évaluation des moyens et des
+
 plans d’intervention prévus notamment dans les annexes 2.1 let. o, 2.2 let.
 e, 2.3 let. h, 3.1 let. f et 3.2 let. d OPAM.
 2 Les procédures à suivre sont décrites dans une recommandation établie
 par l’ECAB.
-3 Les émoluments perçus pour les prestations de l’ECAB dans le cadre de
-l’élaboration des plans d’intervention (conseils, examen de dossiers,
-préavis, expertises, décisions, etc.) font l’objet d’un tarif spécial.
+
 2
 
 Protection contre les accidents majeurs – A
 
 810.14
 
-4
+3 Les émoluments perçus pour les prestations de l’ECAB dans le cadre de
 
-Les plans d’intervention sont soumis à un réexamen périodique de
+l’élaboration des plans d’intervention (conseils, examen de dossiers,
+préavis, expertises, décisions, etc.) font l’objet d’un tarif spécial.
+4 Les plans d’intervention sont soumis à un réexamen périodique de
 l’ECAB.
 5 Le détenteur informe sans délai le Service et l’ECAB des modifications
-de son mode d’exploitation ou de l’existence de faits nouveaux qui
-peuvent avoir des incidences sur le plan d’intervention. L’ECAB décide
-des adaptations nécessaires au plan d’intervention.
+de son mode d’exploitation ou de l’existence de faits nouveaux qui peuvent
+avoir des incidences sur le plan d’intervention. L’ECAB décide des
+adaptations nécessaires au plan d’intervention.
 Art. 5
-1 Les organes de l’ORCAF exercent les tâches prévues aux articles 12, 13
+1 L’Organe cantonal de conduite exerce les tâches prévues aux articles 12,
 
-et 14 OPAM, conformément à l’arrêté du 31 octobre 1988 instituant une
-organisation cantonale en cas de catastrophe.
-2 En cas d’accident majeur, le centre d’information et de transmission de la
-Police cantonale déclenche la procédure décrite au chapitre 2 du plan
-ORCAF.
+13 et 14 OPAM.
+2 Il dispose, comme organe d’alerte et d’alarme, du Centre d’engagement et
+d’alarmes de la Police cantonale.
 Art. 6
 Les mesures d’application de l’OPAM sont coordonnées si possible avec la
 procédure de demande de permis de construire (art. 140ss de la loi du 2
 décembre 2008 sur l’aménagement du territoire et les constructions,
-LATeC) ou celle d’approbation des plans d’aménagement local ou de
-détail (art. 83ss LATeC).
+LATeC) ou celle d’approbation des plans d’aménagement local ou de détail
+(art. 83ss LATeC).
 Art. 6a
 Les émoluments perçus pour les prestations fournies par le Service sont
 fixés conformément à l’arrêté fixant les émoluments du Service de
