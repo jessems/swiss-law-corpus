@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/10032/de"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/10034/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2762"
 format: "pdf"
 ---
@@ -110,7 +110,7 @@ In der Volksabstimmung vom 9. Juni 1974 angenommen.
 Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
 Aufgehoben am 19. Juni 2003 (GS 34.1300), mit Wirkung ab 1. Januar 2004.
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 2
 
@@ -189,7 +189,7 @@ Ergänzung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Aufgehoben am 21. Juni 2007 (GS 36.416), mit Wirkung ab 1. Januar 2008.
 Ergänzung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 4
 
@@ -314,7 +314,7 @@ Ergänzung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
 Ergänzung vom 2. November 2006 (GS 36.8), in Kraft seit 1. Januar 2007.
 Fassung vom 21. September 2006 (GS 35.1050), in Kraft seit 1. Januar 2007.
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 6
 
@@ -328,7 +328,6 @@ Vermögen, an dem eine Nutzniessung besteht, wird dem Nutzniesser zugerechnet, d
 welchem er rechtlich zufliesst. Kapitalgewinne und -verluste sind in der Regel
 dem Eigentümer oder Forderungsberechtigten zuzurechnen.
 § 10bis 1 7. Besteuerung nach dem Aufwand
-1
 Natürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit steuerrechtlichen W ohnsitz oder Aufenthalt in der Schweiz nehmen
 und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der
 laufenden Steuerperiode anstelle der Einkommens- und Vermögenssteuer eine
@@ -353,6 +352,9 @@ fliessen;
 f. der Einkünfte, für die der Steuerpflichtige aufgrund eines von der Schweiz
 abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung
 gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.
+
+1
+
 § 112
 V. Beginn und Ende der Steuerpflicht
 W er gemäss den §§ 4-10bis der Steuerhoheit des Kantons unterworfen ist, hat
@@ -361,6 +363,7 @@ die ihm auferlegten Verfahrenspflichten zu erfüllen.
 Die Steuerpflicht der natürlichen Personen beginnt mit der Begründung des
 steuerrechtlichen W ohnsitzes oder dem Aufenthalt im Kanton oder mit dem
 Erwerb von im Kanton steuerbaren W erten; sie endet mit dem Tod, dem W egzug
+aus dem Kanton oder der Aufgabe der steuerbaren Werte.
 1
 
 1
@@ -373,7 +376,8 @@ Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
 331
 
-aus dem Kanton oder der Aufgabe der steuerbaren Werte.
+3
+
 Die Steuerpflicht der juristischen Personen beginnt mit der Gründung, mit der
 Verlegung des Sitzes oder der tatsächlichen Verwaltung in den Kanton oder mit
 dem Erwerb von im Kanton steuerbaren W erten; sie endet mit der Auflösung und
@@ -393,9 +397,6 @@ bzw. des Aufenthaltes im Kanton (pro rata temporis-Besteuerung). Dies gilt auch
 bei einer nachträglichen ordentlichen Veranlagung gemäss § 68h Absatz 2.
 Änderungen in der Quellensteuerpflicht werden auf den Beginn des Folgemonats
 vorgenommen.
-
-3
-
 § 12
 VI. Steuernachfolge – 1. der Erben
 Stirbt der Steuerpflichtige, so treten seine Erben oder deren Steuernachfolger in
@@ -416,13 +417,21 @@ und die Verfahrenspflichten zu erfüllen.
 
 § 141
 VII. Haftung
+1
 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, haften
 solidarisch für die Gesamtsteuer. Jeder Ehegatte haftet jedoch nur für seinen
+Anteil an der Gesamtsteuer, wenn einer von beiden zahlungsunfähig ist. Ferner
+haften sie solidarisch für denjenigen Teil an der Gesamtsteuer, der auf das
+1
+
+Fassung vom 21. September 2006 (GS 35.1050), in Kraft seit 1. Januar 2007.
+
+87 - 1.9.2011
 
 8
 
-Anteil an der Gesamtsteuer, wenn einer von beiden zahlungsunfähig ist. Ferner
-haften sie solidarisch für denjenigen Teil an der Gesamtsteuer, der auf das
+331
+
 Kindereinkommen und -vermögen entfällt. Bei rechtlich oder tatsächlich getrennter Ehe entfällt die Solidarhaftung auch für alle noch offenen Steuerschulden.
 2
 Mit dem Steuerpflichtigen haften solidarisch
@@ -456,31 +465,19 @@ Kollektiv- oder Kommanditgesellschaft bis zum Betrag ihrer Gesellschaftsanteile 
 
 Der überlebende Ehegatte haftet mit seinem Erbteil und dem Betrag, den er auf
 Grund ehelichen Güterrechts vom Vorschlag oder Gesamtgut über den gesetzlichen Anteil nach schweizerischem Recht hinaus erhält.
-
-1
-
-1
-
-Fassung vom 21. September 2006 (GS 35.1050), in Kraft seit 1. Januar 2007.
-
-86 - 1.1.2011
-
-331
-
 § 15
 
 VIII. Ausnahmen von der Steuerpflicht
 1. Von sämtlichen Steuern
 Von der Steuerpflicht sind befreit
+a. der Bund und seine Anstalten gemäss der Bundesgesetzgebung;
 
 9
 
 331
 
-a.
 b.
 
-der Bund und seine Anstalten gemäss der Bundesgesetzgebung;
 der Kanton und seine Anstalten sowie die Basellandschaftliche Kantonalbank, soweit im Gesetz nicht Ausnahmen vorgesehen sind;
 die basellandschaftlichen Einwohnergemeinden und ihre Anstalten sowie die
 basellandschaftlichen Bürgergemeinden mit Ausnahme der Betriebe, die im
@@ -496,6 +493,7 @@ e.
 
 § 16
 2. Von der Staats- und Gemeindesteuer
+1
 Von der Staats- und Gemeindesteuer sind befreit
 a. Einrichtungen der beruflichen Vorsorge von Unternehmen mit W ohnsitz, Sitz
 oder Betriebsstätte in der Schweiz und von ihnen nahestehenden Unternehmen, sofern die Mittel der Einrichtung dauernd und ausschliesslich der
@@ -507,46 +505,15 @@ d.4 juristische Personen, die öffentliche Zwecke verfolgen;
 e.5 juristische Personen, die gemeinnützige Zwecke verfolgen;
 f.6 juristische Personen, die kantonal oder gesamtschweizerisch Kultuszwecke
 verfolgen.
-7
-g. kollektive Kapitalanlagen mit direktem Grundbesitz, sofern deren Anleger
+g. 7 kollektive Kapitalanlagen mit direktem Grundbesitz, sofern deren Anleger
 ausschliesslich steuerbefreite Einrichtungen der beruflichen Vorsorge (Buchstabe a) oder steuerbefreite inländische Sozialversicherungs- und Ausgleichskassen (Buchstabe b) sind.
-
-1
-
-2
-
-Die Steuerbefreiung gemäss den Buchstaben d, e und f umfasst nur das den
-umschriebenen Zwecken ausschliesslich und unwiderruflich dienende oder
-gewidmete Einkommen und Vermögen.8
-
-1
-2
-3
-4
-5
-6
-7
-8
-
-Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
-Aufgehoben am 25. Juni 1986 (GS 29.316), mit Wirkung ab 1. Januar 1987.
-Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-Ergänzung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2010.
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-
-86 - 1.1.2011
 
 10
 
 331
 
-3
-
-Grenzfällen ist durch die Gewährung einer teilweisen Steuerbefreiung angemessen Rechnung zu tragen.
 4
+
 Die von der Steuerpflicht ausgenommenen begünstigten Personen nach Artikel
 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 2007 1 werden insoweit nicht
 besteuert, als das Bundesrecht eine Steuerbefreiung vorsieht. Dies gilt auch für
@@ -568,19 +535,45 @@ gleichgestellt werden.
 
 § 18
 4. Steuerberechnung bei beschränkter Steuerpflicht
+1
 Steuerpflichtige, die im Kanton nur für einen Teil ihres Einkommens und Vermögens oder Ertrages und Kapitals steuerpflichtig sind, entrichten die Steuern für
-die im Kanton steuerbaren Werte nach dem Steuersatz, der ihrem gesamten
+die im Kanton steuerbaren W erte nach dem Steuersatz, der ihrem gesamten
 Einkommen und Vermögen oder Ertrag und Kapital entspricht. Steuerfreie Beträge werden ihnen anteilsmässig gewährt.
 2
 Steuerpflichtige mit W ohnsitz oder Sitz im Ausland entrichten die Steuern für
 Grundstücke und Betriebsstätten mindestens zu dem Steuersatz, der dem im
 Kanton erzielten Einkommen oder Ertrag und Vermögen oder Kapital entspricht.
-
-1
-
 § 18bis 4 VIIIa. Normale Staatssteuer
 Die nach den §§ 34 ff. berechnete Steuer vom Einkommen und vom Vermögen
 der natürlichen Personen stellt die normale Staatssteuer dar.
+
+2
+
+Die Steuerbefreiung gemäss den Buchstaben d, e und f umfasst nur das den
+umschriebenen Zwecken ausschliesslich und unwiderruflich dienende oder
+gewidmete Einkommen und Vermögen.8
+3
+Grenzfällen ist durch die Gewährung einer teilweisen Steuerbefreiung angemessen Rechnung zu tragen.
+1
+2
+3
+4
+5
+6
+7
+8
+
+Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
+Aufgehoben am 25. Juni 1986 (GS 29.316), mit Wirkung ab 1. Januar 1987.
+Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+Ergänzung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2010.
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+
+87 - 1.9.2011
+
 § 195
 IX. Gemeindesteuer
 1
@@ -589,6 +582,7 @@ IX. Gemeindesteuer
 2
 Die Gemeinden erheben die Einkommenssteuer und die Vermögenssteuer der
 natürlichen Personen in Prozenten der normalen Staatssteuer. Sie setzen jedes
+Jahr für beide Steuern den Steuerfuss fest. Dieser darf sowohl für die Einkommenssteuer als auch für die Vermögenssteuer höchstens 80% der normalen
 1
 2
 3
@@ -609,7 +603,6 @@ Aufgehoben am 19. April 2007 (GS 36.553), mit Wirkung ab 1. Juli 2008.
 
 12
 
-Jahr für beide Steuern den Steuerfuss fest. Dieser darf sowohl für die Einkommenssteuer als auch für die Vermögenssteuer höchstens 80% der normalen
 Staatssteuer betragen1 .
 3
 Für Kapitalgesellschaften und Genossenschaften, Vereine, Stiftungen und die
@@ -624,6 +617,26 @@ Staats- und Gemeindesteuer
 1.
 
 Einkommenssteuer
+
+331
+
+§ 23
+I. Steuerbare Einkünfte – 1. Im allgemeinen
+Der Einkommenssteuer unterliegen sämtliche wiederkehrenden und einmaligen
+Einkünfte aller Art der natürlichen sowie der ihnen gleichgestellten juristischen
+Personen.
+2
+Steuerbar sind die Naturaleinkünfte aller Art, insbesondere der W ert selbstverwendeter Erzeugnisse und Waren des eigenen Betriebes, durch eigene Arbeitsleistungen geschaffene W erte, der Mietwert selbstgenutzter Liegenschaften,
+der Bezug und die Nutzung von Sachen, Rechten und Dienstleistungen.1
+2bis
+Naturaleinkünfte werden nach ihrem Marktwert bemessen. Davon ausgenommen ist der Eigenmietwert. Dieser ist wegen des besonderen wirtschaftlichen und
+rechtlichen Charakters der Eigenheimnutzung und in Berücksichtigung der geringen Disponibilität und der steuerlichen Begünstigung des selbstgenutzten Wohneigentums (§ 133 Absatz 2 Buchstabe c Kantonsverfassung) massvoll festzusetzen. Der Förderung von Eigentumsbildung und Selbstvorsorge ist gebührend Rechnung zu tragen; zuständig ist im Rahmen von § 27ter der Regierungsrat.2
+3
+...3
+4
+Soweit Grundstückgewinne durch die Grundstückgewinnsteuer erfasst werden,
+unterliegen sie der Einkommenssteuer nicht.
+1
 
 § 19bis 3 IXa. Kantonaler Einkommenssteuerfuss
 Aufgrund des beschlossenen Voranschlags legt der Landrat jährlich nach Massgabe des Finanzhaushaltsgesetzes durch Dekret den kantonalen Einkommenssteuerfuss in Prozenten der normalen Staatssteuer vom Einkommen der natürlichen Personen für das folgende Steuerjahr fest.
@@ -650,34 +663,13 @@ Grundstückgewinne wird die Geldwertveränderung zur Hälfte berücksichtigt.7
 2
 Bei Vermögensverlusten ist hingegen die Berücksichtigung der Geldwertveränderung ausgeschlossen.
 
-331
-
-§ 23
-I. Steuerbare Einkünfte – 1. Im allgemeinen
-Der Einkommenssteuer unterliegen sämtliche wiederkehrenden und einmaligen
-Einkünfte aller Art der natürlichen sowie der ihnen gleichgestellten juristischen
-Personen.
-2
-Steuerbar sind die Naturaleinkünfte aller Art, insbesondere der W ert selbstverwendeter Erzeugnisse und Waren des eigenen Betriebes, durch eigene Arbeitsleistungen geschaffene W erte, der Mietwert selbstgenutzter Liegenschaften,
-der Bezug und die Nutzung von Sachen, Rechten und Dienstleistungen.1
-2bis
-Naturaleinkünfte werden nach ihrem Marktwert bemessen. Davon ausgenommen ist der Eigenmietwert. Dieser ist wegen des besonderen wirtschaftlichen und
-rechtlichen Charakters der Eigenheimnutzung und in Berücksichtigung der geringen Disponibilität und der steuerlichen Begünstigung des selbstgenutzten Wohneigentums (§ 133 Absatz 2 Buchstabe c Kantonsverfassung) massvoll festzusetzen. Der Förderung von Eigentumsbildung und Selbstvorsorge ist gebührend Rechnung zu tragen; zuständig ist im Rahmen von § 27ter der Regierungsrat.2
-3
-...3
-4
-Soweit Grundstückgewinne durch die Grundstückgewinnsteuer erfasst werden,
-unterliegen sie der Einkommenssteuer nicht.
-1
-
 § 24
 2. Bestandteile des Einkommens
 Zum steuerbaren Einkommen gehören insbesondere
 a.
 alle Einkünfte aus unselbständiger Erwerbstätigkeit, namentlich aus einer
-Beamtung, einem Anstellungs- oder Arbeitsverhältnis oder aus der ErfÜllung einer Dienstpflicht, mit Einschluss der Natural- und Nebenbezüge, wie
-Entschädigungen für Sonderleistungen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Provisionen, Tantiemen,
-Sitzungsentschädigungen, Trinkgelder oder ähnliche Zuwendungen;
+Beamtung, einem Anstellungs- oder Arbeitsverhältnis oder aus der Erfüllung einer Dienstpflicht, mit Einschluss der Natural- und Nebenbezüge, wie
+Entschädigungen für Sonderleistungen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Provisionen, Tantiemen, Sitzungsentschädigungen, Trinkgelder oder ähnliche Zuwendungen;
 
 § 22
 XI. Verbot von Steuerabkommen
@@ -699,7 +691,7 @@ Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
 Fassung vom 21. September 2006 (GS 35.1050), in Kraft seit 1. Januar 2007.
 Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 1
 2
@@ -787,7 +779,7 @@ Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2011.
 Ergänzung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
 Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2010.
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 quater
 
@@ -874,7 +866,7 @@ Bei einer Umstrukturierung nach Absatz 1 Buchstabe b werden die übertrageErgän
 Fassung vom 12. Mai 2005 (GS 35.618), in Kraft seit 1. Januar 2006.
 Fassung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 16
 
@@ -1070,7 +1062,7 @@ Fassung vom 21. September 2006 (GS 35.1050), in Kraft seit 1. Januar 2007.
 Fassung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
 GS 27.690, SGS 350
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
@@ -1135,7 +1127,7 @@ Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
 Fassung vom 13. Dezember 2000 (GS 34.44), in Kraft seit 1. Januar 2001.
 Fassung vom 21. September 2006 (GS 35.1050), in Kraft seit 1. Januar 2007.
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 331
 
@@ -1242,7 +1234,7 @@ Aufgehoben am 18. Mai 2000 (GS 33.1335), mit Wirkung ab 1. Januar 2001.
 Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 22
 
@@ -1280,7 +1272,7 @@ Der Regierungsrat erlässt die näheren Ausführungsbestimmungen, um insbesonder
 § 30
 2. Insbesondere Abschreibungen
 1
-Für W ertverminderungen von Aktiven des Geschäftsvermögens sind Abschreibungen zulässig, soweit sie buchmässig oder in besonderen Abschreibungstabellen ausgewiesen werden.
+Für Wertverminderungen von Aktiven des Geschäftsvermögens sind Abschreibungen zulässig, soweit sie buchmässig oder in besonderen Abschreibungstabellen ausgewiesen werden.
 2
 Abschreibungen haben der Entwertung der einzelnen Vermögensstücke im
 Geschäftsjahr zu entsprechen oder sind nach der voraussichtlichen Gebrauchsdauer eines Vermögensstückes angemessen zu verteilen.
@@ -1289,12 +1281,13 @@ Die Höherbewertung von Aktiven kann den Ausgangswert für die Abschreibungen nu
 Geschäftsertrag vermehrt hat oder zum Ausgleich von Verlusten dient, die nach
 § 29 Absatz 1 Buchstabe b verrechenbar gewesen wären.
 4
-Investitionen für wertvermehrende Aufwendungen, durch welche die Emissionen unterhalb der Grenzwerte weiter gesenkt werden, können im betreffenden
+Investitionen für wertvermehrende Aufwendungen, durch welche die Emis-
 
 23
 
 331
 
+sionen unterhalb der Grenzwerte weiter gesenkt werden, können im betreffenden
 Jahr vollständig abgeschrieben werden.1
 § 31
 3. Insbesondere Rückstellungen
@@ -1312,8 +1305,6 @@ Bisherige Rückstellungen, die nicht mehr oder nicht mehr im bisherigen Umfang
 begründet sind, werden dem steuerbaren Geschäftsertrag zugerechnet.
 
 24
-
-331
 
 in Abzug gebracht:
 a. 2000 Fr. für jede erwerbsunfähige oder beschränkt erwerbsfähige Person,
@@ -1335,6 +1326,20 @@ Für Zwecke der wissenschaftlichen oder technischen Forschung sowie für Kosten
 wirtschaftlich erforderlicher Betriebsumstellungen und -umstrukturierungen
 können jährlich steuerfreie Rücklagen gebildet werden. Der Regierungsrat regelt
 das Nähere über Bildung, Umfang und Auflösung dieser Rücklagen.
+§ 32
+4. Ersatzbeschaffungen
+W erden Gegenstände des betriebsnotwendigen Anlagevermögens ersetzt, so
+können die stillen Reserven auf die als Ersatz erworbenen Anlagegüter übertragen werden, wenn diese ebenfalls betriebsnotwendig sind und sich in der
+Schweiz befinden. Vorbehalten bleibt die Besteuerung beim Ersatz von Liegenschaften durch Gegenstände des beweglichen Vermögens.3
+2
+Sofern die Ersatzbeschaffung nicht im gleichen Geschäftsjahr stattfindet, kann
+im Umfang der stillen Reserven eine Rückstellung gebildet werden. Diese Rückstellung ist innert 2 Jahren zur Abschreibung auf dem Ersatzobjekt zu verwenden
+oder zugunsten der Erfolgsrechnung aufzulösen.
+3
+Als betriebsnotwendig gilt nur solches Anlagevermögen, das für die Abwicklung
+eines Fabrikations-, Gewerbe-, Handels-, Dienstleistungs- oder Landwirtschaftsbetriebes unmittelbar notwendig ist. Ausgeschlossen sind Vermögensobjekte, die
+dem Unternehmen nur zum Zwecke der Vermögensanlage oder nur durch ihren
+Ertrag dienen.
 
 Ehepaar
 Alleinstehende Person
@@ -1384,24 +1389,9 @@ in Fr.
 Der Abzug kann nicht beansprucht werden, sofern nach allen Abzügen
 sowie ohne Berücksichtigung der dauernd und selbstbewohnten Liegenschaft noch steuerbares Vermögen vorliegt.
 
-§ 32
-4. Ersatzbeschaffungen
 1
-W erden Gegenstände des betriebsnotwendigen Anlagevermögens ersetzt, so
-können die stillen Reserven auf die als Ersatz erworbenen Anlagegüter übertragen werden, wenn diese ebenfalls betriebsnotwendig sind und sich in der
-Schweiz befinden. Vorbehalten bleibt die Besteuerung beim Ersatz von Liegenschaften durch Gegenstände des beweglichen Vermögens.3
-2
-Sofern die Ersatzbeschaffung nicht im gleichen Geschäftsjahr stattfindet, kann
-im Umfang der stillen Reserven eine Rückstellung gebildet werden. Diese Rückstellung ist innert 2 Jahren zur Abschreibung auf dem Ersatzobjekt zu verwenden
-oder zugunsten der Erfolgsrechnung aufzulösen.
-3
-Als betriebsnotwendig gilt nur solches Anlagevermögen, das für die Abwicklung
-eines Fabrikations-, Gewerbe-, Handels-, Dienstleistungs- oder Landwirtschaftsbetriebes unmittelbar notwendig ist. Ausgeschlossen sind Vermögensobjekte, die
-dem Unternehmen nur zum Zwecke der Vermögensanlage oder nur durch ihren
-Ertrag dienen.
-4
 
-§ 33
+§ 33 4
 IV. Bestimmung des steuerbaren Einkommens
 Vom Reineinkommen werden für die Steuerberechnung folgende Sozialabzüge
 1
@@ -1414,7 +1404,9 @@ Ergänzung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
 Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2011.
 Fassung vom 21. September 2006 (GS 35.1050), in Kraft seit 1. Januar 2007.
 
-86 - 1.1.2011
+87 - 1.9.2011
+
+331
 
 § 34 1
 V. Steuerberechnung - 1. Einkommenssteuer
@@ -1515,7 +1507,7 @@ Fassung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
 Ergänzung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
 Ergänzung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 26
 
@@ -1563,6 +1555,7 @@ anwendbaren Steuersatzes gemäss § 34 Absatz 1 ist ein Fünftel dieses Restbetr
 Die gleiche Besteuerung gilt auch für den überlebenden Ehegatten, die anderen
 Erben und die Vermächtnisnehmer, sofern sie das übernommene Unternehmen
 nicht fortführen; die steuerliche Abrechnung erfolgt spätestens fünf Kalenderjahre
+nach Ablauf des Todesjahres des Erblassers.
 1
 2
 3
@@ -1579,9 +1572,9 @@ Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2011.
 
 331
 
-nach Ablauf des Todesjahres des Erblassers.
 § 36ter 1
 5. Vereinfachtes Abrechnungsverfahren
+1
 Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die Steuer
 ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5% zu erheben. Voraussetzung dazu ist, dass der
 Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens
@@ -1596,31 +1589,13 @@ den Steuerabzug aus. Sie überweist der zuständigen Steuerbehörde die so
 einkassierten Steuerzahlungen.
 4
 Das Recht auf eine Bezugsprovision nach § 68f Absatz 3 wird auf die zuständige AHV-Ausgleichskasse übertragen.
-1
-
-§§ 37–403
-
-2.
-
-Vermögenssteuer
-
-§ 41
-I. Gegenstand
-Der Vermögenssteuer unterliegt das gesamte Reinvermögen.
-§ 42 4
-II. Bewertung - 1. Grundsatz
-1
-Das Vermögen wird, soweit die nachstehenden Bestimmungen nichts Abweichendes vorschreiben, zum Verkehrswert bewertet.
-2
-Immaterielle Güter und bewegliches Vermögen, die zum Geschäftsvermögen
-der steuerpflichtigen Person gehören, werden zu dem für die Einkommenssteuer
-massgeblichen W ert bewertet.
 
 28
 
-die nicht notwendiger Bestandteil eines landwirtschaftlichen Betriebes sind oder
-deren Übernahmepreis nicht im wesentlichen im Hinblick auf dauernde landwirtschaftliche Nutzung bemessen worden ist.
+331
+
 3
+
 Massgebend ist die Katasterschätzung. Das Nähere bestimmt die Vollziehungsverordnung.
 4
 ...1
@@ -1657,6 +1632,25 @@ deren direktem Grundbesitz steuerbar.2
 
 1
 
+§§ 37–403
+
+2.
+
+Vermögenssteuer
+
+§ 41
+I. Gegenstand
+Der Vermögenssteuer unterliegt das gesamte Reinvermögen.
+§ 42 4
+II. Bewertung - 1. Grundsatz
+Das Vermögen wird, soweit die nachstehenden Bestimmungen nichts Abweichendes vorschreiben, zum Verkehrswert bewertet.
+2
+Immaterielle Güter und bewegliches Vermögen, die zum Geschäftsvermögen
+der steuerpflichtigen Person gehören, werden zu dem für die Einkommenssteuer
+massgeblichen W ert bewertet.
+
+1
+
 § 47
 6. Ansprüche aus Versicherungen und Spareinrichtungen
 Kapitalversicherungen unterliegen der Vermögenssteuer mit ihrem Rückkaufswert.
@@ -1666,6 +1660,7 @@ aufgeschoben ist.
 3
 Ansprüche der Arbeitnehmer gegenüber betrieblichen Versicherungs- und
 Spareinrichtungen werden nicht besteuert, solange die Einlagen nach den statutarischen Bestimmungen der Vorsorgeeinrichtung gebunden sind.
+
 1
 
 § 43
@@ -1673,6 +1668,8 @@ Spareinrichtungen werden nicht besteuert, solange die Einlagen nach den statutar
 Der W ert der Grundstücke ist unter billiger Berücksichtigung des Verkehrswertes und des Ertragswertes zu ermitteln.
 2
 Landwirtschaftlich genutzte Grundstücke werden mit Einschluss der erforderlichen Gebäude zum Ertragswert besteuert. Ausgenommen sind Grundstücke,
+die nicht notwendiger Bestandteil eines landwirtschaftlichen Betriebes sind oder
+deren Übernahmepreis nicht im wesentlichen im Hinblick auf dauernde landwirtschaftliche Nutzung bemessen worden ist.
 1
 
 1
@@ -1685,10 +1682,11 @@ SR 822.41
 Aufgehoben am 25. Juni 1986 (GS 29.316), mit Wirkung ab 1. Januar 1987.
 Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2010.
 
-86 - 1.1.2011
+87 - 1.9.2011
 
-331
-
+§ 48
+III. Schuldenabzug
+Der Steuerpflichtige kann von seinem Vermögen die nachgewiesenen Schulden
 1
 2
 
@@ -1699,18 +1697,10 @@ Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2010.
 
 331
 
-30
-
-§ 48
-III. Schuldenabzug
-Der Steuerpflichtige kann von seinem Vermögen die nachgewiesenen Schulden
 abrechnen, für die er unmittelbar haftet. Haftet er mit anderen für eine Schuld, so
 kann er nur den nach den Verhältnissen auf ihn entfallenden Betrag abziehen.
 Bürgschaftsschulden können nur abgezogen werden, wenn feststeht, dass der
 Bürge für die Schuld belangt wird.
-
-2bis
-
 § 491
 IV. Hausrat
 Der für den persönlichen Gebrauch bestimmte Hausrat ist steuerfrei.
@@ -1738,8 +1728,10 @@ Vermögen unter 10'000 Fr. sind steuerfrei.
 
 Steuern der juristischen Personen
 
-Den übrigen juristischen Personen im Sinne von Absatz 1 Buchstabe b
-gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz nach
+30
+
+331
+
 Artikel 58 des Kollektivanlagengesetzes vom 23. Juni 2006 1 (KAG) . Die Investmentgesellschaften mit festem Kapital nach Artikel 110 KAG werden wie
 Kapitalgesellschaften besteuert.2
 3
@@ -1769,9 +1761,12 @@ Der Ertrags- und Kapitalsteuer der juristischen Personen unterliegen
 a. die Kapitalgesellschaften und die Genossenschaften;
 b. die Vereine, die Stiftungen und die übrigen juristischen Personen.
 2
+
 Kapitalgesellschaften im Sinne von Absatz 1 Buchstabe a sind die Aktiengesellschaften, die Kommanditaktiengesellschaften und die Gesellschaften mit beschränkter Haftung. Andere juristische Personen gelten als Kapitalgesellschaften,
 wenn sie den Reingewinn ausschliesslich oder vorwiegend nach der Kapitalbeteiligung der Mitglieder verteilen.
-
+2bis
+Den übrigen juristischen Personen im Sinne von Absatz 1 Buchstabe b
+gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz nach
 1
 2
 3
@@ -1780,9 +1775,7 @@ Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
 Fassung vom 21. September 2006 (GS 35.1050), in Kraft seit 1. Januar 2007.
 
-86 - 1.1.2011
-
-331
+87 - 1.9.2011
 
 Nicht zum steuerbaren Reinertrag gehören die der Grundstückgewinnsteuer
 unterliegenden Gewinne, die Sanierungsgewinne, die Kapitaleinlagen von Anteilsinhabern und Mitgliedern einschliesslich Aufgelder.
@@ -1790,7 +1783,10 @@ unterliegenden Gewinne, die Sanierungsgewinne, die Kapitaleinlagen von Anteilsin
 Kein steuerbarer Ertrag entsteht durch die Verlegung des Sitzes, der Verwaltung oder einer Betriebsstätte in einen anderen Kanton, soweit keine Veräusserungen oder buchmässigen Höherbewertungen vorgenommen worden sind.
 4
 Kein steuerbarer Ertrag entsteht durch Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung.5
-
+§ 54
+2. Geschäftsmässig begründete Aufwendungen
+1
+Als geschäftsmässig begründete Aufwendungen im Sinne von § 53 Absatz 1
 1
 2
 3
@@ -1807,19 +1803,33 @@ Ergänzung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
 331
 
-§ 54
-2. Geschäftsmässig begründete Aufwendungen
-1
-Als geschäftsmässig begründete Aufwendungen im Sinne von § 53 Absatz 1
+32
+
+331
+
 Buchstabe b gelten insbesondere
 a. die verbuchten eidgenössischen, kantonalen und kommunalen Steuern, ausgenommen Strafsteuern und Steuerbussen;
 b. Zuwendungen für die W ohlfahrt des eigenen Personals an steuerfreie Ausgleichskassen, Sozialversicherungskassen, Personalvorsorgeeinrichtungen
 und Verbandsvorsorgekassen;
-1
-c. die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an
+c.1 die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an
 juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind sowie
 an Bund, Kantone, Gemeinden und deren Anstalten;
 d. Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf dem Entgelt für Lieferungen und Leistungen sowie die zur Verteilung an die Versicherten bestimmten Überschüsse von Versicherungsgesellschaften.
+
+a.
+
+bei der Umwandlung in eine Personenunternehmung oder in eine andere
+juristische Person;
+bei der Auf- oder Abspaltung einer juristischen Person, sofern ein oder
+mehrere Betriebe oder Teilbetriebe übertragen werden und soweit die nach
+der Spaltung bestehenden juristischen Personen einen Betrieb oder Teilbetrieb weiterführen;
+beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich von
+Umstrukturierungen oder von fusionsähnlichen Zusammenschlüssen;
+bei der Übertragung von Betrieben oder Teilbetrieben sowie von Gegenständen des betrieblichen Anlagevermögens auf eine inländische Tochtergesellschaft. Als Tochtergesellschaft gilt eine Kapitalgesellschaft oder Genossenschaft, an der die übertragende Kapitalgesellschaft oder Genossenschaft
+zu mindestens 20 Prozent am Grund- oder Stammkapital beteiligt ist.
+
+2
+
 2
 
 Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von
@@ -1841,13 +1851,14 @@ W ertberichtigungen sowie Abschreibungen auf den Gestehungskosten von
 Beteiligungen, welche die Voraussetzungen gemäss § 59 Absatz 5 Buchstabe b
 erfüllen, werden dem steuerbaren Gewinn zugerechnet, soweit sie nicht mehr
 begründet sind.5
-§ 566
+6
+
+§ 56
 4. Umstrukturierungen
+1
 Stille Reserven einer juristischen Person werden bei Umstrukturierungen,
 insbesondere im Fall der Fusion, Spaltung oder Umwandlung, nicht besteuert,
-soweit die Steuerpflicht in der Schweiz fortbesteht und die bisher für die Ertrags-
-
-1
+soweit die Steuerpflicht in der Schweiz fortbesteht und die bisher für die Ertragssteuer massgeblichen W erte übernommen werden:
 
 1
 2
@@ -1863,23 +1874,13 @@ Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2011.
 Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2011.
 Fassung vom 12. Mai 2005 (GS 35.618), in Kraft seit 1. Januar 2006.
 
-86 - 1.1.2011
+87 - 1.9.2011
 
-32
+b.
 
-331
+c.
+d.
 
-steuer massgeblichen W erte übernommen werden:
-a. bei der Umwandlung in eine Personenunternehmung oder in eine andere
-juristische Person;
-b. bei der Auf- oder Abspaltung einer juristischen Person, sofern ein oder
-mehrere Betriebe oder Teilbetriebe übertragen werden und soweit die nach
-der Spaltung bestehenden juristischen Personen einen Betrieb oder Teilbetrieb weiterführen;
-c. beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich von
-Umstrukturierungen oder von fusionsähnlichen Zusammenschlüssen;
-d. bei der Übertragung von Betrieben oder Teilbetrieben sowie von Gegenständen des betrieblichen Anlagevermögens auf eine inländische Tochtergesellschaft. Als Tochtergesellschaft gilt eine Kapitalgesellschaft oder Genossenschaft, an der die übertragende Kapitalgesellschaft oder Genossenschaft
-zu mindestens 20 Prozent am Grund- oder Stammkapital beteiligt ist.
-2
 Bei einer Übertragung auf eine Tochtergesellschaft nach Absatz 1 Buchstabe
 d werden die übertragenen stillen Reserven im Verfahren nach § 146 nachträglich besteuert, soweit während den der Umstrukturierung nachfolgenden fünf
 Jahren die übertragenen Vermögenswerte oder Beteiligungs- oder Mitgliedschaftsrechte an der Tochtergesellschaft veräussert werden; die Tochtergesellschaft kann in diesem Fall entsprechende, als Ertrag versteuerte stille Reserven
@@ -1908,16 +1909,15 @@ Genossenschaften haften für die Nachsteuer solidarisch.
 5
 Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft oder einer Genossenschaft, deren Beteiligungsrechte der übernehmenden
 Kapitalgesellschaft oder Genossenschaft gehören, ein Buchverlust auf der
+Beteiligung, so kann dieser steuerlich nicht abgezogen werden; ein allfälliger
+Buchgewinn auf der Beteiligung wird besteuert.
 
 33
 
 331
 
-Beteiligung, so kann dieser steuerlich nicht abgezogen werden; ein allfälliger
-Buchgewinn auf der Beteiligung wird besteuert.
 § 571
 5. Verlustverrechnung
-1
 Vom Reinertrag können Verluste aus den 7 der Steuerperiode vorausgegangenen Geschäftsjahren abgezogen werden, soweit sie bei der Berechnung des
 steuerbaren Reinertrags dieser Jahre nicht berücksichtigt werden konnten.
 2
@@ -1925,6 +1925,9 @@ Mit Leistungen zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung,
 die nicht Kapitaleinlagen im Sinne von § 53 Absatz 2 sind, können auch Verluste
 verrechnet werden, die in früheren Geschäftsperioden entstanden und noch nicht
 mit Erträgen verrechnet werden konnten.
+
+1
+
 § 58 2
 6. Ertragssteuersatz
 1
@@ -1946,7 +1949,7 @@ der darauf entfallenden Finanzierungskosten und eines Beitrags von 5% zur
 Deckung der Verwaltungsspesen. Der Nachweis des effektiven Verwaltungsaufwands bleibt vorbehalten. Als Finanzierungsaufwand gelten Schuldzinsen sowie
 weiterer Aufwand, der wirtschaftlich den Schuldzinsen gleichzustellen ist. Zum
 Ertrag aus Beteiligungen gehören auch Kapitalgewinne auf diesen Beteiligungen
-sowie die Erlöse aus dazugehörigen Bezugsrechten. Vorbehalten bleibt § 59bis .4
+sowie die Erlöse aus dazugehörigen Bezugsrechten. Vorbehalten bleibt § 59 bis .4
 3 5
 Keine Beteiligungserträge sind:
 a. Leistungen, die bei der leistenden Kapitalgesellschaft oder Genossenschaft
@@ -1954,43 +1957,42 @@ geschäftsmässig begründeten Aufwand darstellen;
 b. Aufwertungsgewinne auf Beteiligungen.
 4
 
-Der Ertrag aus einer Beteiligung wird bei der Berechnung der Ermässigung insoweit nicht berücksichtigt, als auf der gleichen Beteiligung zulasten des steuerbaren Reinertrages eine Abschreibung vorgenommen wird, die mit der Gewinn1
+Der Ertrag aus einer Beteiligung wird bei der Berechnung der Ermässigung insoweit nicht berücksichtigt, als auf der gleichen Beteiligung zulasten des steuerbaren Reinertrages eine Abschreibung vorgenommen wird, die mit der Gewinnausschüttung im Zusammenhang steht.
+5 6
+Kapitalgewinne werden bei der Berechnung der Ermässigung nur berücksichtigt:
+1
 2
 3
 4
 5
+6
 
 Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Fassung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
 Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2011.
 Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+Ergänzung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 34
 
 331
 
-ausschüttung im Zusammenhang steht.
-Kapitalgewinne werden bei der Berechnung der Ermässigung nur berücksichtigt:
 a. soweit der Veräusserungserlös die Gestehungskosten übersteigt;
-b.2 wenn die veräusserte Beteiligung mindestens 10 Prozent des Grund- oder
+b.1 wenn die veräusserte Beteiligung mindestens 10 Prozent des Grund- oder
 Stammkapitals einer anderen Gesellschaft betrug oder einen Anspruch auf
 mindestens 10 Prozent des Gewinns und der Reserven einer anderen Gesellschaft begründete und während mindestens eines Jahres im Besitz der Kapitalgesellschaft oder Genossenschaft war. Fällt die Beteiligungsquote infolge
 Teilveräusserung unter 10 Prozent, so kann die Ermässigung für jeden folgenden Veräusserungsgewinn nur gewährt werden, wenn die Beteiligungsrechte
 am Ende des Steuerjahres vor dem Verkauf einen Verkehrswert von mindestens einer Million Franken hatten.
-
-5 1
-
 6
 
 Transaktionen, die im Konzern eine ungerechtfertigte Steuerersparnis bewirken,
 führen zu einer Berichtigung des steuerbaren Ertrags oder zu einer Kürzung der
 Ermässigung. Eine ungerechtfertigte Steuerersparnis liegt vor, wenn Kapitalgewinne und Kapitalverluste oder Abschreibungen auf Beteiligungen im Sinne der
-§§ 55 und 59 in kausalem Zusammenhang stehen.3
-
-§ 59bis 4 8. Altrechtliche Beteiligungen
+§§ 55 und 59 in kausalem Zusammenhang stehen.2
+§ 59bis 3 8. Altrechtliche Beteiligungen
 1
 Kapitalgewinne auf Beteiligungen sowie der Erlös aus dem Verkauf von zugehörigen Bezugsrechten werden bei der Berechnung des Nettoertrags nach §
 59 nicht berücksichtigt, wenn die betreffenden Beteiligungen schon vor dem 1.
@@ -2009,12 +2011,13 @@ diesem Fall gehören die betreffenden Beteiligungen weiterhin zum Bestand der
 vor dem 1. Januar 1997 gehaltenen Beteiligungen. Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine
 unbesteuerte Reserve zu bilden. Diese Reserve ist steuerlich wirksam aufzulösen, wenn die übertragene Beteiligung an einen konzernfremden Dritten
 veräussert wird, wenn die Gesellschaft, deren Beteiligung übertragen wurde, ihre
+Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung
+ein Verzeichnis der Beteiligungen beizulegen, für die eine unbesteuerte Reserve
+im Sinne dieser Bestimmung besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
 1
 2
 3
-4
 
-Ergänzung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2011.
 Ergänzung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Ergänzung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
@@ -2023,9 +2026,6 @@ Ergänzung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
 331
 
-Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung
-ein Verzeichnis der Beteiligungen beizulegen, für die eine unbesteuerte Reserve
-im Sinne dieser Bestimmung besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
 § 60
 
 III. Kapitalsteuer der Kapitalgesellschaften und
@@ -2048,20 +2048,19 @@ steuerbare Eigenkapital um jenen Teil dieses Fremdkapitals, dem wirtschaftlich
 die Funktion von Eigenkapital zukommt.
 § 62 5
 3. Kapitalsteuersatz
+1
 Die Kapitalsteuer der Kapitalgesellschaften und Genossenschaften beträgt für
 den Staat 1.0 ‰ des steuerbaren Kapitals. Die Ertragssteuer wird an die Kapitalsteuer angerechnet.
 2
 Die Kapitalsteuer der Kapitalgesellschaften und Genossenschaften beträgt für
 die Gemeinde 1.75 - 2.75 ‰ des steuerbaren Kapitals. Die Gemeinden setzen
 den Steuersatz innerhalb dieser Grenzen jährlich fest. Sie können die Ertragssteuer ebenfalls an die Kapitalsteuer anrechnen.
-
+§ 636
+4. Holdinggesellschaften
 1
-
-36
-
-331
-
-chen Ertrags- und Kapitalsteuer eine Kapitalsteuer für den Staat und die Gemeinde von je 0.1 ‰.
+Kapitalgesellschaften und Genossenschaften, deren statutarischer Zweck zur
+Hauptsache in der dauernden Verwaltung von Beteiligungen besteht und die in
+der Schweiz keine Geschäftstätigkeit ausüben, entrichten anstelle der ordentlichen Ertrags- und Kapitalsteuer eine Kapitalsteuer für den Staat und die Gemeinde von je 0.1 ‰.
 2
 Die Beteiligungen oder die Erträge aus den Beteiligungen müssen längerfristig
 mindestens zwei Drittel der gesamten Aktiven oder Erträge ausmachen.
@@ -2069,6 +2068,26 @@ mindestens zwei Drittel der gesamten Aktiven oder Erträge ausmachen.
 Staat und Gemeinde erheben eine Mindeststeuer im Betrag von je 100 Franken.
 4
 Erträge aus schweizerischem Grundeigentum solcher Gesellschaften und
+1
+2
+3
+4
+5
+6
+
+Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2011.
+Fassung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
+Ergänzung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2010.
+Fassung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
+
+87 - 1.9.2011
+
+36
+
+331
+
 Genossenschaften werden zum ordentlichen Tarif besteuert. Dabei werden die
 einer üblichen hypothekarischen Belastung entsprechenden Abzüge gewährt.
 § 641
@@ -2096,42 +2115,29 @@ Massgabe des Umfangs der Geschäftstätigkeit in der Schweiz besteuert.
 3
 Domizilgesellschaften gemäss den Absätzen 1 und 2 entrichten eine Kapitalsteuer für den Staat und die Gemeinde von je 0.5 ‰, mindestens aber je 100
 Franken.3
-
-§ 636
-4. Holdinggesellschaften
-1
-Kapitalgesellschaften und Genossenschaften, deren statutarischer Zweck zur
-Hauptsache in der dauernden Verwaltung von Beteiligungen besteht und die in
-der Schweiz keine Geschäftstätigkeit ausüben, entrichten anstelle der ordentli-
-
 § 65
 6. Sonderfälle4
 Juristische Personen, die nach den §§ 59, 63 oder 64 besteuert werden und
 quellenbesteuerte Einkünfte aus Staaten erhalten, mit denen die Schweiz Staatsverträge abgeschlossen hat, entrichten, sofern sie die Vergünstigungen der Doppelbesteuerungsabkommen beanspruchen wollen und diese von einer Besteuerung beim Empfänger abhängig gemacht werden, auf dem Reinertrag dieser
 Einkünfte die Ertragssteuer gemäss § 53.
+§ 665
 
+IV. Vereine, Stiftungen und übrige juristische Personen
+1. Ertrags- und Kapitalsteuer
+1
+Vereine, Stiftungen und die übrigen juristischen Personen entrichten eine
+Ertragssteuer von 6%.
+2
+Gewinne, die auf ein Jahr berechnet 15'000 Franken nicht erreichen, werden
+nicht besteuert.
 1
 2
 3
 4
 5
-6
-
-1
-2
-3
-4
-
-Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2011.
-Fassung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
-Ergänzung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2010.
-Fassung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
-
-86 - 1.1.2011
 
 Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+Fassung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
 Fassung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
 Fassung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
 Fassung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
@@ -2142,15 +2148,6 @@ Fassung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
 
 38
 
-IV. Vereine, Stiftungen und übrige juristische Personen
-1. Ertrags- und Kapitalsteuer
-1
-Vereine, Stiftungen und die übrigen juristischen Personen entrichten eine
-Ertragssteuer von 6%.
-2
-Gewinne, die auf ein Jahr berechnet 15'000 Franken nicht erreichen, werden
-nicht besteuert.
-3
 Das steuerbare Eigenkapital besteht aus dem Reinvermögen, wie es nach den
 Bestimmungen für die natürlichen Personen berechnet wird.
 4
@@ -2161,24 +2158,24 @@ Eigenkapital unter 75'000 Franken wird nicht besteuert.
 
 5.1
 
-§ 661
+3
 
 § 67
 2. Besondere Bestimmungen
+1
 Die Mitgliederbeiträge an die Vereine und die Einlagen in das Vermögen von
-Stiftungen werden nicht zum steuerbaren Ertrag gerechnet.2
+Stiftungen werden nicht zum steuerbaren Ertrag gerechnet.1
 2
 Von den steuerbaren Erträgen der Vereine können die zur Erzielung dieser
 Erträge erforderlichen Aufwendungen in vollem Umfang abgezogen werden,
-andere Aufwendungen nur insoweit, als sie die Mitgliederbeiträge übersteigen.3
+andere Aufwendungen nur insoweit, als sie die Mitgliederbeiträge übersteigen.2
 3
 Für besondere Aufwendungen künftiger Jahre, die den statutarischen Zwecken
 entsprechen, sind Rückstellungen zulässig. Diese sind innert 5 Jahren nach ihrer
 Bildung entweder zweckentsprechend zu verwenden oder zugunsten der Erfolgsrechnung aufzulösen.
 4
 Die kollektiven Kapitalanlagen gemäss § 52 Absatz 2bis unterliegen der Ertragssteuer für den Ertrag aus direktem Grundbesitz; der Kapitalsteuer unterliegen sie
-für den auf den direkten Grundbesitz entfallenden Anteil am Reinvermögen.4
-1
+für den auf den direkten Grundbesitz entfallenden Anteil am Reinvermögen.3
 
 4.
 
@@ -2187,26 +2184,11 @@ juristische Persönlichkeit
 
 § 68
 Besteuerungsart und Steuersatz
+1
 Personengemeinschaften und Vermögensmassen ohne juristische Persönlichkeit, die als solche besteuert werden (§ 7 Absatz 2), entrichten eine Einkommens- und Vermögenssteuer.
 2
 Der Steuersatz (§ 34 Absatz 1) beträgt mindestens 5% für das Einkommen und
-mindestens 2 ‰ für das Vermögen. Im übrigen sind die für die natürlichen Personen geltenden Ansätze anwendbar.5
-
-1
-
-1
-2
-3
-4
-5
-
-Fassung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2010.
-Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
-
-86 - 1.1.2011
+mindestens 2 ‰ für das Vermögen. Im übrigen sind die für die natürlichen Personen geltenden Ansätze anwendbar.4
 
 331
 Quellensteuer für natürliche und juristische Personen
@@ -2251,7 +2233,21 @@ berücksichtigen.
 1
 Der Regierungsrat setzt die Steuertarife für die Staats- und Gemeindesteuer
 gemäss § 68c fest. Die Gemeindesteuer ist aufgrund eines mittleren, gewogenen
-Gemeindesteuerfusses inklusive Fürsorge- und Kirchensteuer sowie Feuerwehr1
+Gemeindesteuerfusses inklusive Fürsorge- und Kirchensteuer sowie Feuerwehr-
+
+1
+2
+3
+4
+
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2010.
+Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
+
+87 - 1.9.2011
+
+1
 2
 3
 4
@@ -2319,7 +2315,7 @@ Ergänzung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1993.
 Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 40
 
@@ -2438,7 +2434,7 @@ Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Ergänzung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Ergänzung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 42
 
@@ -2547,7 +2543,7 @@ gemäss den §§ 24 Buchstabe d und 53 Absatz 1 steuerbar ist.
 2. Steuerfreie Veräusserungen
 Die Grundstückgewinnsteuer wird nicht erhoben
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 331
 
@@ -2603,6 +2599,10 @@ Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
 
 331
 
+46
+
+331
+
 § 74
 III. Steuersubjekt
 1
@@ -2613,6 +2613,18 @@ Gesamteigentümers.
 3
 W erden Miteigentumsanteile gleichzeitig veräussert, haben die Miteigentümer
 die Steuer gemeinsam zu entrichten.
+
+§ 78
+b. Aufwendungen
+1
+Als Aufwendungen gelten
+a. Kosten für Bauten, Umbauten, Bodenmeliorationen und andere dauernde
+Verbesserungen, die eine Werterhöhung des Grundstückes bewirkt haben;
+b. Grundeigentümerbeiträge für den Anschluss des Grundstückes an Strassen
+und öffentliche Werke;
+c. Kosten, die mit dem Erwerb und der Veräusserung des Grundstückes
+verbunden sind, mit Einschluss der üblichen Mäklerprovision.
+
 § 75
 IV. Steuerobjekt – 1. Grundstückgewinn
 1
@@ -2634,12 +2646,37 @@ beginnt mit der Kenntnisnahme der Veräusserung durch die Steuerbehörden zu
 laufen.2
 5
 Die Ersatzbeschaffung unterbricht die Besitzdauer nicht.3
+
+2
+Aufwendungen, die bei der Einkommenssteuer bzw. Ertragssteuer als Abzüge
+berücksichtigt worden sind, können nicht mehr geltend gemacht werden.
+3
+Bei Teilveräusserung sind die Gestehungskosten anteilsmässig abzuziehen.
+4
+Aufwendungen Dritter, für die der Veräusserer nicht ersatz- oder rückerstattungspflichtig ist, sind von den Gestehungskosten abzuziehen. Nicht als Dritte
+gelten der Erblasser im Verhältnis zum Erben und der Schenker im Verhältnis
+zum Beschenkten.
+5
+Anrechenbar sind die in der massgebenden Besitzesdauer gemachten Aufwendungen.
+
 § 76
 2. Veräusserungserlös
 Als Veräusserungserlös gilt der Kaufpreis mit Einschluss aller weiteren Leistungen des Erwerbers.
 2
 Ausgenommen sind Enteignungsentschädigungen für persönliche Nachteile
 (Inkonvenienzen).
+
+§ 78bis1
+4. Ermässigung bei selbstbewohnten Liegenschaften
+Der Grundstückgewinn ermässigt sich bei der Veräusserung von selbstbewohnten Liegenschaften für jedes nach dem 20. Besitzesjahr nachgewiesene
+Jahr der Selbstnutzung um 5000 Franken, höchstens jedoch um 50'000 Franken,
+sofern der Veräusserer die Liegenschaft während mindestens 20 Jahren zu
+Eigentum besessen hat.
+2
+Hat der Veräusserer die Liegenschaft vom Ehegatten erworben, werden ihm
+dessen Eigentums- und Nutzungsjahre angerechnet.
+
+1
 
 1
 
@@ -2652,6 +2689,7 @@ Ist der Kaufpreis nicht feststellbar, so gilt als solcher der Verkehrswert im Ze
 3
 Liegt der Erwerb mehr als 20 Jahre zurück, so bestimmt sich der Erwerbspreis
 nach dem Verkehrswert des Grundstückes vor 20 Jahren, sofern kein höherer
+Erwerbspreis nachweisbar ist.
 
 1
 
@@ -2663,46 +2701,7 @@ Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
 Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
 
-86 - 1.1.2011
-
-46
-
-331
-
-Erwerbspreis nachweisbar ist.
-§ 78
-b. Aufwendungen
-1
-Als Aufwendungen gelten
-a. Kosten für Bauten, Umbauten, Bodenmeliorationen und andere dauernde
-Verbesserungen, die eine Werterhöhung des Grundstückes bewirkt haben;
-b. Grundeigentümerbeiträge für den Anschluss des Grundstückes an Strassen
-und öffentliche Werke;
-c. Kosten, die mit dem Erwerb und der Veräusserung des Grundstückes
-verbunden sind, mit Einschluss der üblichen Mäklerprovision.
-2
-
-Aufwendungen, die bei der Einkommenssteuer bzw. Ertragssteuer als Abzüge
-berücksichtigt worden sind, können nicht mehr geltend gemacht werden.
-3
-Bei Teilveräusserung sind die Gestehungskosten anteilsmässig abzuziehen.
-4
-Aufwendungen Dritter, für die der Veräusserer nicht ersatz- oder rückerstattungspflichtig ist, sind von den Gestehungskosten abzuziehen. Nicht als Dritte
-gelten der Erblasser im Verhältnis zum Erben und der Schenker im Verhältnis
-zum Beschenkten.
-5
-Anrechenbar sind die in der massgebenden Besitzesdauer gemachten Aufwendungen.
-§ 78bis1
-4. Ermässigung bei selbstbewohnten Liegenschaften
-Der Grundstückgewinn ermässigt sich bei der Veräusserung von selbstbewohnten Liegenschaften für jedes nach dem 20. Besitzesjahr nachgewiesene
-Jahr der Selbstnutzung um 5000 Franken, höchstens jedoch um 50'000 Franken,
-sofern der Veräusserer die Liegenschaft während mindestens 20 Jahren zu
-Eigentum besessen hat.
-2
-Hat der Veräusserer die Liegenschaft vom Ehegatten erworben, werden ihm
-dessen Eigentums- und Nutzungsjahre angerechnet.
-
-1
+87 - 1.9.2011
 
 § 79
 V. Zusammenrechnung
@@ -2718,19 +2717,27 @@ Grundstück erzielt wurde, mit einem Verlust ab, so kann dieser vom betreffenden
 steuerbaren Grundstückgewinn abgezogen werden.2
 4
 Die Bestimmungen über die Verlustverrechnung bei der Einkommens- bzw.
+Ertragssteuer (§§ 89 bzw. 57) sind sinngemäss anwendbar.3
+
 1
 2
+3
 
 Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
+Ergänzung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
 Ergänzung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
 
 47
 
 331
 
-Ertragssteuer (§§ 89 bzw. 57) sind sinngemäss anwendbar.1
-§ 80 2
+48
+
+331
+
+§ 80 1
 VI. Steuersatz
+1
 Bei der Berechnung der Steuer wird von einem Steuersatz von 3% ausgegangen. Dieser Steuersatz erhöht sich gleichmässig von 100 zu 100 Franken Grundstückgewinn, und zwar bei Gewinnen
 bis 30'000 Fr. um je 0.03% bis auf 12%
 von 30'000 Fr. bis 70'000 Fr. um je 0.02% bis auf 20%
@@ -2741,51 +2748,16 @@ Für Grundstückgewinne über 120'000 Fr. beträgt der Steuersatz 25%.
 Ist der Grundstückgewinn innerhalb von 5 Jahren entstanden, erhöht sich die
 nach den Absätzen 1 und 2 errechnete Steuer für jeden Monat, um den die Besitzesdauer kürzer ist, um 1 2 /3 %.
 
-48
-3.
+a.
 
-331
-Handänderungssteuer
-
-§ 81
-I. Gegenstand
-Die Handänderungssteuer wird auf Handänderungen von Grundstücken oder
-Anteilen von solchen erhoben.
-2
-Handänderungen von Grundstücken sind gleichgestellt
-a. Rechtsgeschäfte, die hinsichtlich der Verfügungsgewalt wirtschaftlich wie
+Rechtsgeschäfte, die hinsichtlich der Verfügungsgewalt wirtschaftlich wie
 eine Veräusserung wirken;
-b. Belastungen von Grundstücken mit privatrechtlichen Dienstbarkeiten oder
+Belastungen von Grundstücken mit privatrechtlichen Dienstbarkeiten oder
 öffentlich-rechtlichen Eigentumsbeschränkungen, wenn diese die unbeschränkte Bewirtschaftung oder den Veräusserungswert der Grundstücke
 dauernd und wesentlich beeinträchtigen und die Belastung gegen Entgelt
 erfolgt.
 
-1
-
-1
-
-§ 80bis 3
-
-§ 82
-II. Steuerbefreiung
-1
-Die Handänderungssteuer wird nicht erhoben bei:
-a. Handänderungen, an denen der Bund, der Kanton oder Gemeinden (Einwohner-, Bürger- und Kirchgemeinden) beteiligt sind;
-a.bis Veräusserungen an W ohnbaugenossenschaften, Vereine oder Stiftungen,
-sofern das erworbene Grundstück innert zweier Jahre gemeinnützigem sozialem W ohnungsbau zugeführt wird;1
-b. Handänderungen infolge Erbgangs (Erbfolge, Erbteilung, Vermächtnis);
-c. Handänderungen infolge einer Schenkung, soweit hierauf die Schenkungssteuer erhoben wird;
-d. Verkäufen oder anderen Übertragungen unter Eltern und Kindern oder
-Pflegekindern, unter Stiefeltern und Stiefkindern, unter Schwiegereltern und
-Schwiegerkindern, unter Grosseltern und Grosskindern sowie unter Ehegatten;2
-e. Enteignungen sowie bei allen Handänderungen, die ausschliesslich durch
-eine Felderregulierung bedingt sind;
-f. Baulandumlegungen und landwirtschaftlichen Arrondierungen, soweit im
-Kanton Basel-Landschaft gelegene Grundstücke gegeneinander abgetauscht
-werden;
-g. Verkäufen im Zwangsvollstreckungs- oder Nachlassverfahren, sofern der Erwerber seit mindestens zwei Jahren Gläubiger einer auf der Liegenschaft lastenden Grundpfandschuld ist oder dafür Bürgschaft oder eine andere Sicherheit geleistet hat und soweit der Kaufpreis die vorhergehenden und die
-dem Erwerber zustehenden oder von ihm verbürgten und sichergestellten
-Grundpfandforderungen samt aufgelaufenen Zinsen nicht übersteigt.
+§ 80bis 2
 
 VII. Grundstückgewinne bei Aufgabe der selbständigen
 Erwerbstätigkeit
@@ -2809,71 +2781,95 @@ Erben und die Vermächtnisnehmer, sofern sie das übernommene Unternehmen
 nicht fortführen; die steuerliche Abrechnung erfolgt spätestens fünf Kalenderjahre
 nach Ablauf des Todesjahres des Erblassers.
 
+3.
+
+Handänderungssteuer
+
+§ 81
+I. Gegenstand
+1
+Die Handänderungssteuer wird auf Handänderungen von Grundstücken oder
+Anteilen von solchen erhoben.
+2
+Handänderungen von Grundstücken sind gleichgestellt
 1
 2
-3
 
-Ergänzung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
 Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
 Fassung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2011.
 
-86 - 1.1.2011
+87 - 1.9.2011
+
+b.
+
+§ 82
+II. Steuerbefreiung
+1
+Die Handänderungssteuer wird nicht erhoben bei:
+a. Handänderungen, an denen der Bund, der Kanton oder Gemeinden (Einwohner-, Bürger- und Kirchgemeinden) beteiligt sind;
+a.bis Veräusserungen an W ohnbaugenossenschaften, Vereine oder Stiftungen,
+sofern das erworbene Grundstück innert zweier Jahre gemeinnützigem sozialem W ohnungsbau zugeführt wird;1
+b. Handänderungen infolge Erbgangs (Erbfolge, Erbteilung, Vermächtnis);
+c. Handänderungen infolge einer Schenkung, soweit hierauf die Schenkungssteuer erhoben wird;
+d. Verkäufen oder anderen Übertragungen unter Eltern und Kindern oder
+Pflegekindern, unter Stiefeltern und Stiefkindern, unter Schwiegereltern und
+Schwiegerkindern, unter Grosseltern und Grosskindern sowie unter Ehegatten;2
+e. Enteignungen sowie bei allen Handänderungen, die ausschliesslich durch
+eine Felderregulierung bedingt sind;
+f. Baulandumlegungen und landwirtschaftlichen Arrondierungen, soweit im
+Kanton Basel-Landschaft gelegene Grundstücke gegeneinander abgetauscht
+werden;
+g. Verkäufen im Zwangsvollstreckungs- oder Nachlassverfahren, sofern der Erwerber seit mindestens zwei Jahren Gläubiger einer auf der Liegenschaft lastenden Grundpfandschuld ist oder dafür Bürgschaft oder eine andere Sicherheit geleistet hat und soweit der Kaufpreis die vorhergehenden und die
+dem Erwerber zustehenden oder von ihm verbürgten und sichergestellten
+Grundpfandforderungen samt aufgelaufenen Zinsen nicht übersteigt.
+h. bei Handänderungen infolge Umstrukturierungen gemäss § 26 und § 56
+sowie bei Ersatzbeschaffungen gemäss § 55 Absatz 2.3
+2
+Die Handänderungssteuer wird beim Erwerber nicht erhoben, wenn dieser eine
+Liegenschaft als ausschliesslich und dauernd selbstgenutztes W ohneigentum
+erwirbt.4
+3
+Die Handänderungssteuer wird beim Veräusserer nicht erhoben bei Veräus-
 
 1
 2
+3
+4
 
 Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
+Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
+Fassung vom 12. Mai 2005 (GS 35.618), in Kraft seit 1. Januar 2006.
 Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
 
 49
 
 331
 
-h.
-
-bei Handänderungen infolge Umstrukturierungen gemäss § 26 und § 56
-sowie bei Ersatzbeschaffungen gemäss § 55 Absatz 2.1
-
-50
-
-331
-
-3
-
-Ändert sich die Höhe des verhältnismässigen Anteils eines Berechtigten, so
-wird die Steuer von dem Mehr- oder Minderwert seiner Beteiligung erhoben.
-
-2
-
-Die Handänderungssteuer wird beim Erwerber nicht erhoben, wenn dieser eine
-Liegenschaft als ausschliesslich und dauernd selbstgenutztes W ohneigentum
-erwirbt.2
-3
-Die Handänderungssteuer wird beim Veräusserer nicht erhoben bei Veräusserung einer dauernd und ausschliesslich selbstbewohnten Liegenschaft, sofern
+serung einer dauernd und ausschliesslich selbstbewohnten Liegenschaft, sofern
 der Erlös in der Regel innerhalb zweier Jahre zum Erwerb einer gleichgenutzten
-Ersatzliegenschaft in der Schweiz verwendet wird.3
+Ersatzliegenschaft in der Schweiz verwendet wird.1
 4
 Die Handänderungssteuer wird beim Veräusserer nicht erhoben bei Veräusserung einer Liegenschaft des betriebsnotwendigen Anlagevermögens im Sinne
 von § 32 Absatz 3, sofern der Erlös in der Regel innert zweier Jahre zum Erwerb
 von Liegenschaften des betriebsnotwendigen Anlagevermögens in der Schweiz
-verwendet wird.4
+verwendet wird.2
 5
 Die Handänderungssteuer wird beim Erwerber nicht erhoben beim Erwerb einer
 Liegenschaft des betriebsnotwendigen Anlagevermögens im Sinne von § 32
-Absatz 3 als Ersatz für eine zuvor veräusserte Liegenschaft gemäss Absatz 4.5
+Absatz 3 als Ersatz für eine zuvor veräusserte Liegenschaft gemäss Absatz 4.3
 § 83
 III. Steuerberechnung aufgrund des Verkehrswertes
 W ird kein Kaufpreis festgesetzt oder ist der vereinbarte Kaufpreis erheblich
 niedriger als der Verkehrswert des Grundstückes, so wird die Handänderungssteuer aufgrund einer amtlichen Schätzung nach dem Verkehrswert berechnet.
 § 84
 IV. Steuersatz
-Die Handänderungssteuer beträgt für Veräusserer und Erwerber je 1,25% 6 des
+Die Handänderungssteuer beträgt für Veräusserer und Erwerber je 1,25% 4 des
 Kaufpreises.
 2
-Bei Tauschgeschäften sind von jedem Beteiligten 1,25% 7 des Verkehrswertes
+Bei Tauschgeschäften sind von jedem Beteiligten 1,25% 5 des Verkehrswertes
 seines Tauschobjektes mit Einschluss eines allfälligen Aufpreises als Handänderungssteuer zu entrichten.
 3
-...8
+...6
 1
 
 § 85
@@ -2883,34 +2879,19 @@ gemäss seiner Anteilsberechtigung zu entrichten.
 2
 Für die Berechnung der Steuer wird angenommen, dass alle Gemeinschafter
 gleichmässig anteilsberechtigt sind, solange nichts anderes nachgewiesen ist.
-
-1
-
-1
-2
 3
-4
-5
-6
-7
-8
+Ändert sich die Höhe des verhältnismässigen Anteils eines Berechtigten, so
+wird die Steuer von dem Mehr- oder Minderwert seiner Beteiligung erhoben.
 
-Fassung vom 12. Mai 2005 (GS 35.618), in Kraft seit 1. Januar 2006.
-Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
-Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
-Ergänzung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2010.
-Ergänzung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2010.
-Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
-Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
-Aufgehoben am 8. Dezember 2004 (GS 35.460), mit Wirkung ab 1. Januar 2005.
-
-86 - 1.1.2011
+1
 
 4.
 
 Grundstücksteuer
 
-§ 861
+50
+
+331
 
 Zweiter Abschnitt: Steuerverfahren
 A.
@@ -2921,7 +2902,7 @@ Steuerveranlagung
 
 Veranlagungsgrundlagen
 
-§ 872
+§ 871
 I. Natürliche Personen – 1. Steuerperiode
 1
 Die Steuern vom Einkommen und Vermögen werden für jede Steuerperiode
@@ -2935,7 +2916,7 @@ sich der Steuersatz für regelmässig fliessende Einkünfte nach dem auf 12 Mona
 die Satzbestimmung nicht umgerechnet.
 4
 Für die Abzüge gelten Absatz 3 und § 90 Absatz 2 sinngemäss.
-§ 883
+§ 882
 2. Bemessungsperiode
 Das steuerbare Einkommen bemisst sich nach den Einkünften in der Steuerperiode.
 2
@@ -2948,45 +2929,65 @@ Quartal der Steuerperiode aufgenommen wird.
 
 1
 
-§ 894
+§ 893
 3. Verlustverrechnung
 Verluste aus den 7 der Steuerperiode vorangegangenen Geschäftsjahren
 können abgezogen werden, soweit sie bei der Berechnung des steuerbaren
-
-1
-
-1
-2
-3
-4
-
-Aufgehoben am 19. Juni 2003 (GS 34.1300), mit Wirkung ab 1. Januar 2004.
-Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
-Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-
-51
-
-331
-
 Einkommens dieser Jahre nicht berücksichtigt werden konnten.
 2
 Mit Leistungen Dritter, die zum Ausgleich einer Unterbilanz im Rahmen einer
 Sanierung erbracht werden, können auch Verluste verrechnet werden, die in
 früheren Geschäftsjahren entstanden sind und noch nicht mit Einkommen verrechnet werden konnten.
-§ 901
-4. Sozialabzüge
-Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode
-beziehungsweise der Steuerpflicht festgelegt.
+
+1
+
+§ 867
+1
 2
+3
+4
+5
+6
+7
+
+Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
+Ergänzung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2010.
+Ergänzung vom 25. Juni 2009 (GS 36.1193), in Kraft seit 1. Januar 2010.
+Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
+Fassung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
+Aufgehoben am 8. Dezember 2004 (GS 35.460), mit Wirkung ab 1. Januar 2005.
+Aufgehoben am 19. Juni 2003 (GS 34.1300), mit Wirkung ab 1. Januar 2004.
+
+87 - 1.9.2011
+
+§ 904
+4. Sozialabzüge
+1
+Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode
+1
+2
+3
+4
+
+Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
+Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
+
+51
+
+331
+
+beziehungsweise der Steuerpflicht festgelegt.
 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, werden die
 Sozialabzüge anteilsmässig gewährt; für die Satzbestimmung werden sie voll
 angerechnet.
 
-1
+2
 
-§ 912
+§ 911
 5. Bemessung des Vermögens
+1
 Das steuerbare Vermögen bemisst sich nach dem Stand am Ende der Steuerperiode beziehungsweise der Steuerpflicht.
 2
 Stimmt bei Steuerpflichtigen mit selbständiger Erwerbstätigkeit das Geschäftsjahr nicht mit dem Kalenderjahr überein, so wird das steuerbare Geschäftsvermögen nach dem Eigenkapital am Ende des in der Steuerperiode abgeschlossenen Geschäftsjahres bestimmt.
@@ -2997,48 +2998,12 @@ diesem Zeitraum entsprechende Steuer erhoben.
 Erbt die steuerpflichtige Person während der Steuerperiode Vermögen oder
 entfällt die wirtschaftliche Zugehörigkeit zu einem anderen Kanton während der
 Steuerperiode, gilt Absatz 3 sinngemäss.
-1
-
-§§ 92 und 933
-§ 944
-5. Kapitalleistungen aus Vorsorge
-1
-Die Jahressteuer auf Kapitalleistungen aus Vorsorge gemäss § 36 wird für jenes Jahr der Veranlagungsperiode (Steuerjahr) festgesetzt, in dem die entsprechenden Einkünfte zugeflossen sind.
-2
-Eine volle Jahressteuer wird auch dann erhoben, wenn die Steuerpflicht im
-Steuerjahr endet.
-§§ 95 und 965
-
-1
-2
-3
-4
-5
-
-Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
-Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
-Aufgehoben am 11. März 1999 (GS 33.702), mit Wirkung ab 1. Januar 2001.
-Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
-Aufgehoben am 11. März 1999 (GS 33.702), mit Wirkung ab 1. Januar 2001.
-
-86 - 1.1.2011
 
 52
 
 331
 
-§ 971
-II. Juristische Personen – 1. Steuerperiode
-Die Steuern vom Reinertrag und vom Eigenkapital werden für jede Steuerperiode festgesetzt und erhoben.
-2
-Als Steuerperiode gilt das Geschäftsjahr.
-3
-Die Steuerpflichtigen müssen in jedem Kalenderjahr, ausgenommen im Gründungsjahr, einen Geschäftsabschluss mit Bilanz und Erfolgsrechnung erstellen.
-Ausserdem ist ein Geschäftsabschluss bei Verlegung des Sitzes, der Verwaltung,
-eines Geschäftsbetriebes oder einer Betriebsstätte ins Ausland sowie bei Abschluss der Liquidation erforderlich.
-1
-
-§ 982
+§ 981
 2. Bemessung des Reinertrags
 Der steuerbare Reinertrag bemisst sich nach dem Ergebnis der Steuerperiode.
 2
@@ -3048,21 +3013,52 @@ umgerechnet.
 W ird eine juristische Person aufgelöst oder verlegt sie ihren Sitz, die Verwaltung, einen Geschäftsbetrieb oder eine Betriebsstätte ins Ausland, werden die
 aus nicht versteuertem Ertrag gebildeten stillen Reserven zusammen mit dem
 Reinertrag des letzten Geschäftsjahres besteuert.
-
 1
 
-§ 993
+§ 992
 3. Bemessung des Eigenkapitals
 Das steuerbare Eigenkapital bemisst sich nach dem Stand am Ende der Steuerperiode.
 2
 Bei unter- oder überjährigen Geschäftsabschlüssen bestimmt sich die Höhe der
 Kapitalsteuer nach der Dauer des Geschäftsjahres.
-
 1
 
-§ 100 4
+§ 100 3
 4. Steuersätze
 Anwendbar sind die am Ende der Steuerperiode geltenden Steuersätze.
+
+§§ 92 und 932
+§ 943
+5. Kapitalleistungen aus Vorsorge
+1
+Die Jahressteuer auf Kapitalleistungen aus Vorsorge gemäss § 36 wird für jenes Jahr der Veranlagungsperiode (Steuerjahr) festgesetzt, in dem die entsprechenden Einkünfte zugeflossen sind.
+2
+Eine volle Jahressteuer wird auch dann erhoben, wenn die Steuerpflicht im
+Steuerjahr endet.
+§§ 95 und 964
+§ 975
+II. Juristische Personen – 1. Steuerperiode
+1
+Die Steuern vom Reinertrag und vom Eigenkapital werden für jede Steuerperiode festgesetzt und erhoben.
+2
+Als Steuerperiode gilt das Geschäftsjahr.
+3
+Die Steuerpflichtigen müssen in jedem Kalenderjahr, ausgenommen im Gründungsjahr, einen Geschäftsabschluss mit Bilanz und Erfolgsrechnung erstellen.
+Ausserdem ist ein Geschäftsabschluss bei Verlegung des Sitzes, der Verwaltung,
+eines Geschäftsbetriebes oder einer Betriebsstätte ins Ausland sowie bei Abschluss der Liquidation erforderlich.
+1
+2
+3
+4
+5
+
+Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
+Aufgehoben am 11. März 1999 (GS 33.702), mit Wirkung ab 1. Januar 2001.
+Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
+Aufgehoben am 11. März 1999 (GS 33.702), mit Wirkung ab 1. Januar 2001.
+Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
+
+87 - 1.9.2011
 
 2.
 
@@ -3074,27 +3070,10 @@ Veranlagungsverfahren
 Zu Beginn jeder Veranlagungsperiode sowie bei Eintritt in die Steuerpflicht hat
 der Steuerpflichtige eine Steuererklärung einzureichen. Er hat Einkommen,
 Vermögen bzw. Ertrag und Kapital sowie gemachte oder erhaltene Schenkungen
-mit den schenkenden oder beschenkten Personen anzugeben.5
-1
+mit den schenkenden oder beschenkten Personen anzugeben.4
 2
-3
-4
-5
-
-Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
-Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
-Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
-Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
-Fassung vom 20. Oktober 2005 (GS 35.841), in Kraft seit 1. Januar 2006.
-
-53
-
-331
-
-2
-
 Gemeinsam steuerpflichtige Ehegatten haben eine gemeinsame, von beiden
-Ehegatten unterzeichnete Steuererklärung einzureichen.1
+Ehegatten unterzeichnete Steuererklärung einzureichen.5
 § 102
 2. Frist zur Einreichung, Einreichungsort
 Die Finanzdirektion setzt die Frist für die Einreichung der Steuererklärung fest.
@@ -3104,22 +3083,39 @@ Die Einreichungsfrist kann auf Gesuch hin verlängert werden.
 Die vom Steuerpflichtigen oder von dessen gesetzlichem Vertreter unterschriebene Steuererklärung ist der Gemeindekanzlei des W ohnsitzes einzureichen.
 4
 Juristische Personen sowie Inhaber und Teilhaber der im Handelsregister eingetragenen Geschäftsunternehmungen haben ihre Steuererklärung der kantonalen Steuerverwaltung einzureichen.
-5
-Hat ein Steuerpflichtiger kein Steuerformular erhalten, so ist er verpflichtet, bei
-der Gemeindekanzlei des W ohnsitzes oder bei der kantonalen Steuerverwaltung
-bis Ende März der Veranlagungsperiode bzw. innert 2 Monaten nach Beginn der
-Steuerpflicht ein Formular zu verlangen.2
 
 1
 
+1
+2
+3
+4
+5
+
+Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
+Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
+Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
+Fassung vom 20. Oktober 2005 (GS 35.841), in Kraft seit 1. Januar 2006.
+Ergänzung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
+
+53
+
+331
+
+5
+
+Hat ein Steuerpflichtiger kein Steuerformular erhalten, so ist er verpflichtet, bei
+der Gemeindekanzlei des W ohnsitzes oder bei der kantonalen Steuerverwaltung
+bis Ende März der Veranlagungsperiode bzw. innert 2 Monaten nach Beginn der
+Steuerpflicht ein Formular zu verlangen.1
 § 103
 3. Beilagen
 Der Steuererklärung sind beizufügen
 a. Ausweise, die den gesamten Lohn und ähnliche Bezüge des Steuerpflichtigen aus unselbständigem Erwerb in dem für die Bemessung massgebenden
 Zeitraum belegen;
 bis
-a. Bescheinigungen über die Beiträge aus Einrichtungen der beruflichen Vorsorge und für anerkannte Vorsorgeformen, sofern diese nicht im Lohnausweis aufgeführt werden;3
-b. ein vom Steuerpflichtigen oder von dessen gesetzlichem Vertreter unterschriebenes Verzeichnis der Wertschriften und der sonstigen Kapitalanlagen;
+a. Bescheinigungen über die Beiträge aus Einrichtungen der beruflichen Vorsorge und für anerkannte Vorsorgeformen, sofern diese nicht im Lohnausweis aufgeführt werden;2
+b. ein vom Steuerpflichtigen oder von dessen gesetzlichem Vertreter unterschriebenes Verzeichnis der W ertschriften und der sonstigen Kapitalanlagen;
 c. von buchführenden Steuerpflichtigen ausserdem die Bilanzen sowie Gewinnund Verlustrechnungen der für die Bemessung massgebenden Geschäftsjahre;
 d. von nicht buchführenden selbständig erwerbenden Steuerpflichtigen eine
 Aufstellung über die Berechnung des Einkommens aus selbständigem Erwerb.
@@ -3135,20 +3131,6 @@ werden.
 1
 W ird eine Personengemeinschaft oder Vermögensmasse ohne juristische Persönlichkeit selbständig besteuert, so haben die mit der Geschäftsführung oder
 Verwaltung betrauten Personen die Steuererklärung samt den erforderlichen
-1
-2
-3
-
-Ergänzung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
-Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
-Ergänzung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
-
-86 - 1.1.2011
-
-54
-
-331
-
 Beilagen zu unterzeichnen und einzureichen.
 2
 Die Beteiligten haben auf Verlangen der Steuerbehörde einen gemeinsamen
@@ -3159,6 +3141,18 @@ in der vorgeschriebenen Form den Steuerbehörden bekanntzugeben und gleichzeitig
 § 105
 5. Ergänzung der Steuererklärung
 Mangelhaft ausgefüllte oder nicht unterzeichnete Formulare sind zurückzuweisen, fehlende Beilagen einzufordern. Dem Steuerpflichtigen ist zur Vervollständigung der Steuererklärung eine angemessene Frist zu setzen.
+1
+2
+
+Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
+Ergänzung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
+
+87 - 1.9.2011
+
+54
+
+331
+
 § 106
 II. Mahnung und amtliche Einschätzung
 1
@@ -3190,23 +3184,7 @@ die Gemeinden.4
 ...5
 6
 Das Nähere,regelt der Regierungsrat.
-1
-2
-3
-4
-5
-
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-Fassung vom 23. Juni 1982 (GS 28.154), in Kraft seit 1. Januar 1983.
-Fassung vom 23. Juni 1982 (GS 28.154), in Kraft seit 1. Januar 1983.
-Fassung vom 23. Juni 1982 (GS 28.154), in Kraft seit 1. Januar 1983.
-Aufgehoben am 23. Juni 1982 (GS 28.154), mit Wirkung ab 1. Januar 1983.
-
-55
-
-331
-
-§ 107a1
+§ 107a6
 IIIa Vergütungen
 1
 Der Kanton entrichtet den Gemeinden für die Einschätzung der Unselbständigerwerbenden eine Vergütung.
@@ -3219,9 +3197,28 @@ Der Regierungsrat legt die Höhe der Vergütung pro Veranlagung fest.
 § 108
 IV. Einschätzungsbehörden – 1. Organisation
 Die Einschätzungsbehörden sind
+
+1
+2
+3
+4
+5
+6
+
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+Fassung vom 23. Juni 1982 (GS 28.154), in Kraft seit 1. Januar 1983.
+Fassung vom 23. Juni 1982 (GS 28.154), in Kraft seit 1. Januar 1983.
+Fassung vom 23. Juni 1982 (GS 28.154), in Kraft seit 1. Januar 1983.
+Aufgehoben am 23. Juni 1982 (GS 28.154), mit Wirkung ab 1. Januar 1983.
+Ergänzung vom 23. Juni 1982 (GS 28.155), in Kraft seit 1. Januar 1983.
+
+55
+
+331
+
 a. die kantonale Steuerverwaltung;
 b. die kantonale Taxationskommission;
-c.2 die von den Gemeinden bezeichneten Organe für die Einschätzung der Unselbständigerwerbenden und der ambulanten Steuerpflichtigen sowie für die
+c.1 die von den Gemeinden bezeichneten Organe für die Einschätzung der Unselbständigerwerbenden und der ambulanten Steuerpflichtigen sowie für die
 Veranlagung der Grundstücksteuer.
 § 109
 2. Pflichten und Befugnisse der Einschätzungsbehörden
@@ -3243,21 +3240,9 @@ zu, an denen der Steuerpflichtige beteiligt ist.
 5
 Soweit eine genaue Veranlagung aufgrund der vorhandenen Unterlagen nicht
 möglich ist, wird sie nach pflichtgemässen Ermessen vorgenommen. Das Einkommen ist, soweit möglich, nach Erfahrungszahlen oder nach dem Lebensaufwand des Steuerpflichtigen zu schätzen.
-
-1
-2
-
-Ergänzung vom 23. Juni 1982 (GS 28.155), in Kraft seit 1. Januar 1983.
-Fassung vom 23. Juni 1982 (GS 28.154), in Kraft seit 1. Januar 1983.
-
-86 - 1.1.2011
-
-56
-
-331
-
-§ 110 1
+§ 110 2
 3. Kantonale Taxationskommission
+1
 Die kantonale Taxationskommission überprüft die ihr durch die kantonale
 Steuerverwaltung vorgelegten Einschätzungen. Sie behandelt die Gesuche um
 Steuerbefreiung sowie um Anwendung von § 183 (Behandlung von Härtefällen).
@@ -3268,7 +3253,18 @@ und ein weiteres Mitglied. Das dritte Mitglied sowie die Ersatzmitglieder werden
 vom Landrat gewählt.
 3
 Das Aktuariat führt eine Mitarbeiterin oder ein Mitarbeiter der kantonalen Steuerverwaltung. Diese Person hat beratende Stimme.
+
 1
+2
+
+Fassung vom 23. Juni 1982 (GS 28.154), in Kraft seit 1. Januar 1983.
+Fassung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
+
+87 - 1.9.2011
+
+56
+
+331
 
 § 111
 V. Schweigepflicht
@@ -3286,38 +3282,21 @@ alle benötigten Auskünfte und leiten die Daten weiter, die für die Erfüllung
 Aufgaben dienlich sein können. Ebenso zur Auskunft verpflichtet sind die Behörden des Bundes, der Kantone, Bezirke und Gemeinden, die den Steuerbehörden
 diejenigen Daten weitergeben, die für die Durchführung dieses Gesetzes von
 Bedeutung sein können. Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt. Sie können auch mittels eines Abrufverfahrens
-zugänglich gemacht werden. Diese Amtshilfe ist kostenlos.2
-
+zugänglich gemacht werden. Diese Amtshilfe ist kostenlos.1
 1
 
 § 112
 VI. Ausstandspflicht
 1
-Für den Ausstand von Beamten und Behördenmitgliedern gelten die Entsprechenden Vorschriften des Verwaltungsverfahrengesetz vom 13. Juni 1988 3 .4
+Für den Ausstand von Beamten und Behördenmitgliedern gelten die Entsprechenden Vorschriften des Verwaltungsverfahrengesetz vom 13. Juni 1988 2 .3
 2
-...5
+...4
 § 113
 
 VII. Auskunftspflicht Dritter
 1. Der Verwaltungs- und Gerichtsbehörden
 Die Verwaltungs- und Gerichtsbehörden sowie die übrigen Amtsstellen des
-Kantons und der Gemeinden haben den Einschätzungsbehörden ungeachtet ei1
-2
-3
-4
-5
-
-Fassung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
-Ergänzung vom 13. Dezember 2000 (GS 34.44), in Kraft seit 1. Januar 2001.
-GS 29.677, SGS 175
-Fassung vom 13. Juni 1988 (GS 29.694), in Kraft seit 1. Januar 1989.
-Aufgehoben am 5. Juni 1978 (GS 26.802) mit Wirkung ab 1. Juli 1979.
-
-57
-
-331
-
-ner allfälligen Geheimhaltungspflicht aus den amtlichen Registern und Akten auf
+Kantons und der Gemeinden haben den Einschätzungsbehörden ungeachtet einer allfälligen Geheimhaltungspflicht aus den amtlichen Registern und Akten auf
 Verlangen kostenlos Auskunft zu geben.
 § 114
 
@@ -3330,13 +3309,27 @@ sowie über die sonstigen Ansprüche gegenüber der Gesellschaft zu geben. Sie
 sind überdies verpflichtet, den Einschätzungsbehörden Einblick in die Bücher zu
 gewähren, daraus Auszüge zu liefern und über alle Verhältnisse Auskunft zu
 erteilen, die für die Veranlagung der Anteile und sonstiger Ansprüche der Gesellschafter und Kommanditäre von Bedeutung sind.
+1
 2
+3
+4
+
+Ergänzung vom 13. Dezember 2000 (GS 34.44), in Kraft seit 1. Januar 2001.
+GS 29.677, SGS 175
+Fassung vom 13. Juni 1988 (GS 29.694), in Kraft seit 1. Januar 1989.
+Aufgehoben am 5. Juni 1978 (GS 26.802) mit Wirkung ab 1. Juli 1979.
+
+57
+
+331
+
+2
+
 Die Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit
 beschränkter Haftung und Genossenschaften sind verpflichtet, den Einschätzungsbehörden eine Bescheinigung über die festen Entschädigungen, Gratifikationen, Tantiemen, Spesenvergütungen, Sitzungsgelder und sonstige Bezüge
 einzusenden, die den Mitgliedern der Verwaltung oder den Organen der Geschäftsführung ausgerichtet werden.
 § 115 1
 3. Des Arbeitgebenden
-1
 Arbeitgebende sind verpflichtet, für jede arbeitnehmende Person einen Ausweis
 über Lohn, Gehalt und sonstige Bezüge auszustellen und diesen für jede Steuerperiode direkt der kantonalen Steuerverwaltung einzureichen.
 2
@@ -3355,19 +3348,12 @@ Gehaltsverhältnisse, Gewinnanteile und sonstigen Bezüge direkt Auskunft zu
 geben. Die gleichen Pflichten obliegen den Stiftungen und Fürsorgeinstitutionen
 in Bezug auf Person und Bezüge ihrer Destinatäre.
 
+1
+
 58
 
-dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen
-auszustellen.
-2
-Gläubiger und Schuldner sind verpflichtet, einander auf Verlangen Bescheinigungen über den Bestand, die Höhe und die Verzinsung der Guthaben auszustellen.
-§ 117
-5. Vorbehalt des Gegenrechtes
-Die Pflicht, Ausweise abzugeben und Auskünfte zu erteilen, besteht auch gegenüber ausserhalb des Kantons wohnenden Personen und ausserkantonalen
-Steuerbehörden, sofern der andere Kanton Gegenrecht hält.
-§ 118
-VIII. Fristansetzung, Folgen der Fristversäumnis
-Die Einschätzungsbehörden haben im Veranlagungsverfahren für jede vom
+331
+
 Steuerpflichtigen oder von einer auskunftspflichtigen Drittperson verlangte
 Handlung eine angemessene Frist anzusetzen. W ird diese Frist nicht eingehalten, so ist der Steuerpflichtige oder auskunftspflichtige Dritte unter Ansetzung
 einer neuen Frist zu mahnen. W ird auch diese Frist nicht eingehalten, so treten
@@ -3375,9 +3361,6 @@ die gesetzlichen Folgen ein (§§ 109 Absatz 5,151,154).
 2
 Dem Steuerpflichtigen bleibt der Nachweis vorbehalten, dass er die Frist nicht
 einhalten konnte.
-
-1
-
 § 119 1
 IX. Eröffnung der Veranlagung
 Die Einschätzung ist dem Steuerpflichtigen mit der Veranlagungsverfügung
@@ -3390,44 +3373,14 @@ der Gemeinde zu eröffnen.
 X. Veranlagung der Grundstückgewinn- und
 Handänderungssteuer
 1
-Die Grundstückgewinnsteuer und die Handänderungssteuer werden beim
-Eigentumsübergang durch die zuständige Notarin oder den zuständigen Notar
-veranlagt. Die Veranlagungen werden von der kantonalen Steuerverwaltung
-überprüft.2
+Veranlagungs- und Bezugsbehörde ist die kantonale Steuerverwaltung.2
 2
-Das nähere Verfahren wird durch die Vollziehungsverordnung geregelt.
+...3
 3
 Die Veranlagung wird ergänzt, wenn nachträglich ein Verlust gemäss Artikel 79
-Absatz 3 anzurechnen ist.3
-
-§ 116
-4. Des Versicherers, Gläubigers und Schuldners
-1
-Der Versicherer ist verpflichtet, dem Anspruchsberechtigten auf Verlangen eine
-Bescheinigung über den Rückkaufswert von Versicherungen und über die aus
-1
-
-Fassung vom 23. Juni 2005 (GS 35.659), in Kraft seit 1. Januar 2006.
-
-86 - 1.1.2011
-
-331
-
-1
-2
-3
-
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-Fassung vom 16. November 2006 (GS 36.213), in Kraft seit 1. August 2007.
-Ergänzung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
-
-59
-
-331
-
+Absatz 3 anzurechnen ist.4
 § 121
 XI. Katasterschätzung
-1
 Bis zur Vornahme einer Neuschätzung gelten die im Zeitpunkt des Inkrafttretens
 dieses Gesetzes rechtskräftig festgesetzten Katasterwerte.
 2
@@ -3435,6 +3388,34 @@ Ein Grundstück ist neu zu schätzen
 a. wenn sich seine Beschaffenheit, die Baureife oder die Nutzung wesentlich
 geändert hat;
 b. wenn sich der Bestand durch Neubau, Umbau, Abbruch und dergleichen verändert hat.
+
+1
+
+§ 116
+4. Des Versicherers, Gläubigers und Schuldners
+1
+Der Versicherer ist verpflichtet, dem Anspruchsberechtigten auf Verlangen eine
+Bescheinigung über den Rückkaufswert von Versicherungen und über die aus
+dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen
+auszustellen.
+2
+Gläubiger und Schuldner sind verpflichtet, einander auf Verlangen Bescheinigungen über den Bestand, die Höhe und die Verzinsung der Guthaben auszustellen.
+§ 117
+5. Vorbehalt des Gegenrechtes
+Die Pflicht, Ausweise abzugeben und Auskünfte zu erteilen, besteht auch gegenüber ausserhalb des Kantons wohnenden Personen und ausserkantonalen
+Steuerbehörden, sofern der andere Kanton Gegenrecht hält.
+§ 118
+VIII. Fristansetzung, Folgen der Fristversäumnis
+Die Einschätzungsbehörden haben im Veranlagungsverfahren für jede vom
+
+1
+
+1
+
+Fassung vom 23. Juni 2005 (GS 35.659), in Kraft seit 1. Januar 2006.
+
+87 - 1.9.2011
+
 3
 
 Die Grundstücke (Boden, Gebäude oder beides) sind im ganzen Kanton, in einzelnen Gemeinden oder Teilen derselben neu zu schätzen, wenn sich ihr Verkehrswert seit der letzten allgemeinen Neuschätzung erheblich verändert hat,
@@ -3442,8 +3423,21 @@ frühestens aber in zeitlichen Abständen von 6 Jahren. Die Vollziehungsverordnu
 prozentuale Abzüge erfolgt.
 4
 Der Regierungsrat hat für die Verkehrs- und Ertragswertschätzung Kategorien
-zu bilden und innerhalb derselben Limiten festzusetzen. Er ordnet eine Neuschätzung nach Absatz 3 an.
-5
+zu bilden und innerhalb derselben Limiten festzusetzen. Er ordnet eine Neu1
+2
+3
+4
+
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+Fassung vom 27. Januar 2011 (GS 37.510), rückwirkened in Kraft seit 1. April 2011.
+Aufgehoben am 27. Januar 2011 (GS 37.510), rückwirkend ab 1. April 2011.
+Ergänzung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
+
+59
+
+331
+
+schätzung nach Absatz 3 an.
 Die Katasterschätzung wird durch den Gemeinderat vorgenommen. Er kann
 diese Aufgabe einer Gemeindeschätzungskommission übertragen.
 6
@@ -3456,40 +3450,31 @@ Sowohl der Eigentümer und der Nutzniesser als auch die kantonale Steuerverwaltu
 9
 Für die Eröffnung der Neuschätzung sowie für das Einsprache- und Rekursverfahren gelten im übrigen sinngemäss die Bestimmungen der §§ 119 und
 122–131.
-§ 121a1
+5
+
+§ 121a
+
+1
 
 XII. Verfahren bei Erhebung der Quellensteuer
 1. Verfahrenspflichten
 Der Steuerpflichtige und der Schuldner der steuerbaren Leistung haben der
 kantonalen Steuerverwaltung auf Verlangen über die für die Erhebung der Quellensteuer massgebenden Verhältnisse mündlich oder schriftlich Auskunft zu erteilen. Die §§ 109, 114, 115 und 116 gelten sinngemäss.
 § 121b2 2. Verfügung
-1
 Ist der Steuerpflichtige oder der Schuldner der steuerbaren Leistung mit dem
-1
-2
-
-Ergänzung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1993.
-Ergänzung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1993.
-
-86 - 1.1.2011
-
-60
-
-331
-
 Steuerabzug nicht einverstanden, so kann er bis Ende März des auf die Fälligkeit
 der Steuer folgenden Kalenderjahres von der kantonalen Steuerverwaltung eine
 Verfügung über Bestand und Umfang der Steuerpflicht verlangen.
 2
 Der Schuldner der steuerbaren Leistung bleibt bis zum rechtskräftigen Entscheid zum Steuerabzug verpflichtet.
-§ 121c1
-3. Nachforderung und Rückerstattung
+
 1
-Hat der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder ungenügend vorgenommen, so verpflichtet ihn die kantonale Steuerverwaltung zur
-Nachzahlung. Der Rückgriff des Schuldners auf den Steuerpflichtigen bleibt vorbehalten.
-2
-Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug vorgenommen, so muss er dem Steuerpflichtigen die Differenz zurückzahlen.
-§ 121d2 Schenkungsregister
+
+60
+
+331
+
+§ 121d1 Schenkungsregister
 Die kantonale Steuerverwaltung führt aufgrund der Angaben des Steuerpflichtigen oder Dritter ein Schenkungsregister über erhaltene oder gemachte Schenkungen mit den schenkenden oder beschenkten Personen für Beträge von über
 10'000 Fr., wobei wiederholte Vermögensübergänge vom gleichen Schenker an
 denselben Empfänger zusammenzurechnen sind, soweit sie nicht mehr als 10
@@ -3503,7 +3488,7 @@ Rechtsmittel
 
 Einsprache
 
-§ 122 3
+§ 122 2
 I. Form und Inhalt, Einsprachefrist, Aktivlegitimation
 1
 Der Steuerpflichtige und, bezüglich der Staats- und Gemeindesteuer, die
@@ -3520,39 +3505,37 @@ Der kantonalen Steuerverwaltung stehen im Einspracheverfahren die nämlichen
 Befugnisse zu wie im Veranlagungsverfahren.
 2
 Sie hat eine Untersuchung durchzuführen und sämtliche Steuerfaktoren des
-1
-2
-3
-
-Ergänzung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1993.
-Ergänzung vom 20. Oktober 2005 (GS 35.841), in Kraft seit 1. Januar 2006.
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-
-61
-
-331
-
-62
-
-331
-
-4
-
 Einsprechers neu festzusetzen. Bei Einsprache des Steuerpflichtigen hat sie der
 Gemeinde, bei Einsprache der Gemeinde dem Steuerpflichtigen Gelegenheit zur
 Vernehmlassung zu geben.
 3
 Sie eröffnet dem Steuerpflichtigen und der Gemeinde ihren begründeten Entscheid schriftlich und mit einer Belehrung über die Rechtsmittel.
 
-Das Steuergericht schätzt den Steuerpflichtigen aufgrund des Ergebnisses
-seiner Untersuchungen ein. Es ist dabei im Sinne von Absatz 2 nicht an die
-Parteibegehren gebunden.1
-5
-Der Entscheid wird dem Steuerpflichtigen und der Gemeinde durch eingeschriebenen Brief eröffnet. Er ist auch der kantonalen Steuerverwaltung mitzuteilen.
+§ 121c 3 3. Nachforderung und Rückerstattung
+Hat der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder ungenügend vorgenommen, so verpflichtet ihn die kantonale Steuerverwaltung zur
+Nachzahlung. Der Rückgriff des Schuldners auf den Steuerpflichtigen bleibt vorbehalten.
+2
+Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug vorgenommen, so muss er dem Steuerpflichtigen die Differenz zurückzahlen.
+
+1
+
+1
+2
+3
+
+1
+2
+3
+
+1
+
+Ergänzung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1993.
+Ergänzung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1993.
+Ergänzung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1993.
+
+87 - 1.9.2011
 
 2.
-
-§§ 127 und 1282
 
 Rekurs
 
@@ -3560,54 +3543,117 @@ Rekurs
 I. Form und Inhalt, Rekursfristen, Aktivlegitimation
 Gegen den Einspracheentscheid können der Steuerpflichtige und bezüglich der
 Staats- und Gemeindesteuer die Gemeinde innert 30 Tagen nach der Zustellung
-beim Steuergericht schriftlich Rekurs erheben.1
+beim Steuergericht schriftlich Rekurs erheben.3
 2
-Die kantonale Steuerverwaltung kann gegen Entscheide der kantonalen Taxationskommission innert 30 Tagen nach Eröffnung des Entscheides beim Steuergericht Rekurs erheben.2
+Die kantonale Steuerverwaltung kann gegen Entscheide der kantonalen TaxaErgänzung vom 20. Oktober 2005 (GS 35.841), in Kraft seit 1. Januar 2006.
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
+
+61
+
+331
+
+tionskommission innert 30 Tagen nach Eröffnung des Entscheides beim Steuergericht Rekurs erheben.1
 3
 Im Rekurs sind die Begehren sowie die sie begründenden Tatsachen und
-Beweismittel deutlich anzugeben.3
-1
-
-§ 125 4
+Beweismittel deutlich anzugeben.2
+§ 125 3
 II. Steuergericht - 1. Organisation und Befugnisse
 1
 Das Steuergericht bildet eine Abteilung des Steuer-und Enteignungsgerichts.
 2
 Dem Steuergericht stehen die gleichen Befugnisse zu wie den Einschätzungsbehörden.
-
-§ 129 3
-IV. Zuständigkeit
-1
-Der Präsident des Steuergerichts beurteilt als Einzelrichter Rekurse, deren
-umstrittener Steuerbetrag 2'000 Fr. nicht übersteigt.4
-2
-Der Präsident und zwei Richterinnen und Richter beurteilen Rekurse, deren
-umstrittener Steuerbetrag 8'000 Fr. nicht übersteigt.5
-3
-Der Präsident und vier Richterinnen und Richter beurteilen Rekurse mit höherem Streitwert sowie Rekurse gegen Neuschätzungen gemäss § 121
-Absatz 8.6
-4
-Bei periodischen Steuern ist der umstrittene Steuerbetrag pro Steuerjahr für die
-Berechnung des Streitwerts gemäss den Absätzen 1 bis 3 massgebend.
-5
-Stellen sich bei Rekursen gemäss den Absätzen 1 und 2 Rechtsfragen von
-grundsätzlicher Bedeutung, kann der Einzelrichter beziehungsweise das Dreiergremium den Fall dem Fünfergremium zur Beurteilung übertragen.7
-§ 130 8
-
 § 126
 2. Verfahren
 1
 Das Steuergericht ordnet die Untersuchungs- und Beweismassnahmen an, die
 zur Abklärung der umstrittenen Punkte der Einschätzung erforderlich sind.
-Ungenügend abgeklärte Fälle kann es an die Steuerverwaltung zurückweisen.5
+Ungenügend abgeklärte Fälle kann es an die Steuerverwaltung zurückweisen.4
 2
 Das Steuergericht kann seine Untersuchungs- und Beweismassnahmen auf
 andere Punkte der Einschätzung ausdehnen, wenn nach den Akten Grund zur
 Annahme besteht, dass die Einschätzung unrichtig ist. In jedem Fall hat es
-offensichtliche Fehler zu berichtigen.6
+offensichtliche Fehler zu berichtigen.5
 3
 Das Steuergericht hat dem Steuerpflichtigen und der Gemeinde auf ausdrückliches Verlangen Gelegenheit zu geben, in die Akten Einsicht zu nehmen und den
-Rekurs vor ihm zu vertreten, wobei jedoch die Steuerverhältnisse Dritter geheimzuhalten sind.7
+Rekurs vor ihm zu vertreten, wobei jedoch die Steuerverhältnisse Dritter geheimzuhalten sind.6
+4
+Das Steuergericht schätzt den Steuerpflichtigen aufgrund des Ergebnisses
+seiner Untersuchungen ein. Es ist dabei im Sinne von Absatz 2 nicht an die
+Parteibegehren gebunden.7
+5
+Der Entscheid wird dem Steuerpflichtigen und der Gemeinde durch eingeschriebenen Brief eröffnet. Er ist auch der kantonalen Steuerverwaltung mitzuteilen.
+§§ 127 und 1288
+§ 129 9
+IV. Zuständigkeit
+1
+Der Präsident des Steuergerichts beurteilt als Einzelrichter Rekurse, deren
+umstrittener Steuerbetrag 2'000 Fr. nicht übersteigt.10
+
+62
+
+331
+
+2
+
+Der Präsident und zwei Richterinnen und Richter beurteilen Rekurse, deren
+umstrittener Steuerbetrag 8'000 Fr. nicht übersteigt.1
+3
+Der Präsident und vier Richterinnen und Richter beurteilen Rekurse mit höherem Streitwert sowie Rekurse gegen Neuschätzungen gemäss § 121
+Absatz 8.2
+4
+Bei periodischen Steuern ist der umstrittene Steuerbetrag pro Steuerjahr für die
+Berechnung des Streitwerts gemäss den Absätzen 1 bis 3 massgebend.
+5
+Stellen sich bei Rekursen gemäss den Absätzen 1 und 2 Rechtsfragen von
+grundsätzlicher Bedeutung, kann der Einzelrichter beziehungsweise das Dreiergremium den Fall dem Fünfergremium zur Beurteilung übertragen.3
+§ 130 4
+
+V. Gesetz über die Verfassungs- und
+Verwaltungsprozessordnung
+Im übrigen gelten für das Rekursverfahren die Vorschriften des Gesetzes vom
+16. Dezember 1993 5 über die Verfassungs- und Verwaltungsprozessordnung.
+
+3.
+
+Verwaltungsgerichtliche Beschwerde
+
+§ 131 6
+Beschwerde, Beschwerdebefugnis
+Gegen den Entscheid des Steuergerichts und gegen den Präsidialentscheid
+kann innert 30 Tagen beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) schriftlich Beschwerde erhoben werden. In der Beschwerde sind
+die Begehren sowie die sie begründenden Tatsachen und Beweismittel deutlich
+anzugeben. Eine Kopie des angefochtenen Entscheids ist beizulegen.7
+2
+Zur Beschwerde sind befugt:
+a. die steuerpflichtige Person,
+b. die Gemeinde,
+c. die kantonale Steuerverwaltung.
+
+1
+
+4.
+
+Revision und Wiedererwägung
+
+§ 132 8
+Revision
+Eine rechtskräftige Veranlagung oder ein rechtskräftiger Entscheid kann auf
+
+1
+
+1 Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
+2 Fassung vom 17. November 2005 (GS 35.896), in Kraft seit 1. März 2006.
+3 Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
+4 Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
+5 Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
+6 Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
+7 Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
+8 Aufgehoben am 22. Februar 2001 (GS 34.205), mit Wirkung ab 1. April 2002.
+9 Fassung vom 14. Dezember 1994 (GS 32.144), in Kraft seit 1. Juli 1995.
+10 Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
+
+87 - 1.9.2011
 
 1
 2
@@ -3616,69 +3662,27 @@ Rekurs vor ihm zu vertreten, wobei jedoch die Steuerverhältnisse Dritter geheim
 5
 6
 7
+8
 
 Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
 Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
+Ergänzung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
+Fassung vom 14. Dezember 1994 (GS 32.144), in Kraft seit 1. Juli 1995.
+GS 31.847, SGS 271
+Fassung vom 16. Dezember 1993 (GS 31.866), in Kraft seit 1. Januar 1995.
 Fassung vom 17. November 2005 (GS 35.896), in Kraft seit 1. März 2006.
-Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
-Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
-Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
-Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
-
-86 - 1.1.2011
-
-V. Gesetz über die Verfassungs- und
-Verwaltungsprozessordnung
-Im übrigen gelten für das Rekursverfahren die Vorschriften des Gesetzes vom
-16. Dezember 1993 9 über die Verfassungs- und Verwaltungsprozessordnung.
-
-3.
-
-Verwaltungsgerichtliche Beschwerde
-
-§ 131 10
-Beschwerde, Beschwerdebefugnis
-1
-Gegen den Entscheid des Steuergerichts und gegen den Präsidialentscheid
-kann innert 30 Tagen beim Kantonsgericht (Abteilung Verfassungs- und Ver1 Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
-2 Aufgehoben am 22. Februar 2001 (GS 34.205), mit Wirkung ab 1. April 2002.
-3 Fassung vom 14. Dezember 1994 (GS 32.144), in Kraft seit 1. Juli 1995.
-4 Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
-5 Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
-6 Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
-7 Ergänzung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
-8 Fassung vom 14. Dezember 1994 (GS 32.144), in Kraft seit 1. Juli 1995.
-9 GS 31.847, SGS 271
-10 Fassung vom 16. Dezember 1993 (GS 31.866), in Kraft seit 1. Januar 1995.
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
 63
 
 331
 
-waltungsrecht) schriftlich Beschwerde erhoben werden. In der Beschwerde sind
-die Begehren sowie die sie begründenden Tatsachen und Beweismittel deutlich
-anzugeben. Eine Kopie des angefochtenen Entscheids ist beizulegen.1
-2
-Zur Beschwerde sind befugt:
-a. die steuerpflichtige Person,
-b. die Gemeinde,
-c. die kantonale Steuerverwaltung.
-4.
-
-Revision und Wiedererwägung
-
-§ 132 2
-Revision
-Eine rechtskräftige Veranlagung oder ein rechtskräftiger Entscheid kann auf
 Antrag oder von Amtes wegen zugunsten des Steuerpflichtigen revidiert werden,
 wenn:
 a. erhebliche Tatsachen oder entscheidende Beweismittel entdeckt werden;
 b. die erkennende Behörde erhebliche Tatsachen oder entscheidende Beweismittel, die ihr bekannt waren oder bekannt sein mussten, ausser acht gelassen oder in anderer Weise wesentliche Verfahrensgrundsätze verletzt hat;
 c. wenn ein Verbrechen oder Vergehen die Verfügung oder den Entscheid
 beeinflusst hat.
-
-1
-
 2
 
 Eine Revision ist jedoch ausgeschlossen, wenn der Antragsteller als Revisionsgrund vorbringt, was er bei der ihm zumutbaren Sorgfalt schon im ordentlichen
@@ -3689,20 +3693,26 @@ des Entscheids eingereicht werden.
 4
 Für die Behandlung des Revisionsbegehrens ist diejenige Behörde zuständig,
 welche die fragliche Verfügung oder den fraglichen Entscheid erlassen hat.
+§§ 133 und 1341
 
-64
+5.
 
-331
+Rechtsmittel bei der Quellensteuer2
 
+§ 134a3
+Rechtsmittel
+1
+Gegen eine Verfügung über die Quellensteuer kann der Betroffene Einsprache
+nach den §§ 122 und 123 erheben.
 2
-
 Gegen den Einspracheentscheid der kantonalen Steuerverwaltung stehen die
 weiteren Rechtsmittel gemäss den §§ 124–134 offen.
+
 C.
 
 Steuerbezug
 
-§ 135 1
+§ 135 4
 I. Fälligkeit
 1
 Allgemeiner Fälligkeitstermin für die periodisch geschuldeten Einkommens-,
@@ -3711,7 +3721,23 @@ Vermögens-, Ertrags- und Kapitalsteuern ist der 30. September des Kalenderjahre
 Beginnt die Steuerpflicht nach dem 30. September des Steuerjahres, so wird die
 Steuer per 31. Dezember fällig.
 3
-Für steuerpflichtige Personen, bei denen das Steuerjahr nicht mit dem Kalenderjahr übereinstimmt, kann die kantonale Steuerverwaltung besondere Fälligkeitstermine festsetzen.
+Für steuerpflichtige Personen, bei denen das Steuerjahr nicht mit dem Kalen1
+2
+3
+4
+
+Aufgehoben am 13. Juni 1988 (GS 29.694), mit Wirkung ab 1. Januar 1989.
+Ergänzung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1993.
+Ergänzung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1993.
+Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+
+87 - 1.9.2011
+
+64
+
+331
+
+derjahr übereinstimmt, kann die kantonale Steuerverwaltung besondere Fälligkeitstermine festsetzen.
 4
 Mit der Zustellung der Verfügung oder Rechnung werden fällig:
 a. die Steuer auf Kapitalleistungen aus Vorsorge gemäss § 36;
@@ -3731,36 +3757,11 @@ e. beim Tod der steuerpflichtigen Person.
 
 6
 
-§§ 133 und 1343
-
-5.
-
-Rechtsmittel bei der Quellensteuer4
-
-§ 134a5
-Rechtsmittel
-1
-Gegen eine Verfügung über die Quellensteuer kann der Betroffene Einsprache
-nach den §§ 122 und 123 erheben.
-1
-2
-3
-4
-5
-
-Fassung vom 17. November 2005 (GS 35.896), in Kraft seit 1. März 2006.
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-Aufgehoben am 13. Juni 1988 (GS 29.694), mit Wirkung ab 1. Januar 1989.
-Ergänzung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1993.
-Ergänzung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1993.
-
-86 - 1.1.2011
-
 Der Fälligkeitstermin bleibt unverändert, auch wenn zu diesem Zeitpunkt der
 steuerpflichtigen Person noch keine definitive Rechnung zugestellt worden ist
 oder gegen die Veranlagung ein Rechtsmittel ergriffen wird.
 
-§ 135a 2 II. Zahlungsfrist und Verzugszinspflicht
+§ 135a 1 II. Zahlungsfrist und Verzugszinspflicht
 1
 Die periodisch geschuldeten Steuern auf Einkommen, Vermögen, Ertrag und
 Kapital sind mit der Fälligkeit gemäss § 135 Absatz 1, 2 oder 3 zu entrichten.
@@ -3769,18 +3770,7 @@ Die nicht periodisch geschuldeten Steuern sowie die Bussen und Gebühren
 gemäss § 135 Absatz 4 und die periodisch geschuldeten Steuern mit besonderen
 Fälligkeiten gemäss § 135 Absatz 5 sind innert 30 Tagen nach Fälligkeit zu
 entrichten.
-1
-2
-
-Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-
-65
-
-331
-
 3
-
 Nach Ablauf der Zahlungsfrist wird ein Verzugszins erhoben. Der Regierungsrat
 setzt die Höhe der Verzugzinsen pro Kalenderjahr fest.
 4
@@ -3791,6 +3781,15 @@ Fälligkeit noch keine Steuerrechnung gestellt worden, beginnt die Verzugszinspf
 Steuerpflichtigen Personen, die ihren Zahlungsverpflichtungen nicht vollständig
 nachkommen, wird eine Mahnung zugestellt. Für Mahnungen kann eine Gebühr
 erhoben werden. Der Regierungsrat setzt die Höhe der Gebühr fest.
+
+1
+
+Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+
+65
+
+331
+
 § 135b1 III. Vorauszahlungen und Vergütungszinsen
 1
 Die steuerpflichtigen Personen können vor Eintritt der Fälligkeit Vorauszahlungen leisten.
@@ -3818,38 +3817,11 @@ Die Höhe der provisorischen Rechnung wird aufgrund einer früheren Veranlagung,
 Vergütungs- und Verzugszinsen im Zusammenhang mit einer provisorischen
 Rechnung werden mit der definitiven Rechnung abgerechnet.
 
-1
-2
-3
-
-Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-Aufgehoben am 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-
-86 - 1.1.2011
-
 66
 
 331
 
-§ 137 1
-V. Definitive Rechnung
-Nach Vornahme der Veranlagung wird die definitive Rechnung zugestellt. W ird
-die Veranlagung in einem Rechtsmittelverfahren geändert, wird die definitive
-Rechnung rektifiziert.
-2
-Die definitive Rechnung enthält eine Abrechnung über sämtliche Gutschriften
-und Belastungen auf dem betreffenden Steuerkonto.
-3
-Allfällige Restguthaben werden mit anderen offenen Steuerforderungen, Zinsen,
-Bussen und Gebühren verrechnet oder dem Steuerkonto des Folgejahres gutgeschrieben.
-4
-Besteht keine Steuerpflicht mehr und bestehen keine offenen Steuerforderungen, Zinsen, Bussen und Gebühren mehr, wird ein allfälliges Restguthaben samt
-Zins zurückerstattet.
-
-1
-
-§ 138 2
+§ 138 1
 VI. Gemeindesteuern
 Der Bezug der Gemeindesteuern ist Sache der Gemeinden, wobei die Gemeindesteuern pränumerando zu beziehen sind.
 2
@@ -3860,7 +3832,7 @@ und verwaltungsinternen W eisungen sinngemäss auch für den Bezug der Gemeindes
 
 1
 
-§ 139 3
+§ 139 2
 VII. Vollstreckung
 1
 W erden offene Steuerforderungen, Zinsen, Bussen und Gebühren auf Mahnung
@@ -3875,32 +3847,9 @@ Gesetzes betrauten Behörden sind vollstreckbaren gerichtlichen Urteilen gleichg
 4
 Die Eingabe offener Steuerforderungen, Zinsen, Bussen und Gebühren in
 öffentliche Inventare und auf Rechnungsrufe ist nicht erforderlich.
-§ 139a4
+§ 139a3
 VIII. Zahlungserleichterungen
 Ist die Zahlung der Steuern, Zinsen, Bussen und Gebühren innert der vorgeschriebenen Frist für die zahlungspflichtige Person mit einer erheblichen Härte
-
-1
-
-1
-2
-3
-4
-
-Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-Ergänzung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-
-67
-
-331
-
-68
-
-331
-
-3
-
 verbunden, kann die kantonale Steuerverwaltung die Zahlungsfrist erstrecken
 oder Ratenzahlungen bewilligen.
 2
@@ -3911,21 +3860,59 @@ Zahlungserleichterungen werden widerrufen, wenn ihre Voraussetzungen
 wegfallen oder wenn die Bedingungen, an die sie geknüpft sind, nicht erfüllt
 werden.
 
-W urden die Ehegatten geschieden oder leben sie nicht mehr in tatsächlich und
-rechtlich ungetrennter Ehe, so erfolgt die Rückerstattung von Beträgen, die ihnen
-gemeinsam in Rechnung gestellt wurden, je zur Hälfte an jeden der beiden
-Ehegatten. Zulässig ist auch die Verrechnung
-a. mit provisorischen oder definitiven Rechnungen zuhanden beider Ehegatten
-oder
-b. je zur Hälfte mit anderen provisorischen oder definitiven Rechnungen zuhanden jedes Ehegatten.
-
-§ 139b1 IX. Erlass
 1
+
+§ 137 4
+V. Definitive Rechnung
+1
+Nach Vornahme der Veranlagung wird die definitive Rechnung zugestellt. W ird
+die Veranlagung in einem Rechtsmittelverfahren geändert, wird die definitive
+Rechnung rektifiziert.
+2
+Die definitive Rechnung enthält eine Abrechnung über sämtliche Gutschriften
+und Belastungen auf dem betreffenden Steuerkonto.
+3
+Allfällige Restguthaben werden mit anderen offenen Steuerforderungen, Zinsen,
+Bussen und Gebühren verrechnet oder dem Steuerkonto des Folgejahres gutgeschrieben.
+4
+Besteht keine Steuerpflicht mehr und bestehen keine offenen Steuerforderungen, Zinsen, Bussen und Gebühren mehr, wird ein allfälliges Restguthaben samt
+Zins zurückerstattet.
+
+§ 139b4 IX. Erlass
 Steuerpflichtigen Personen, für die infolge einer Notlage die Bezahlung der
 Steuern, Zinsen, Bussen und Gebühren eine grosse Härte bedeuten würde,
 können die geschuldeten Beträge ganz oder teilweise erlassen werden.
 2
 Das Erlassgesuch muss schriftlich begründet und mit den nötigen Beweismitteln
+
+1
+2
+3
+4
+
+1
+2
+3
+4
+
+Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+Aufgehoben am 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+
+87 - 1.9.2011
+
+1
+
+Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+Ergänzung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+Ergänzung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+
+67
+
+331
+
 bei der Finanz- und Kirchendirektion eingereicht werden. Diese entscheidet nach
 Anhörung des zuständigen Gemeinderates.
 3
@@ -3934,10 +3921,7 @@ Ein Erlass oder Teilerlass der Staatssteuer hat auch die entsprechende Herabsetz
 Das Erlassverfahren ist kostenfrei. Die Kosten des Verfahrens können der
 gesuchstellenden Person aber auferlegt werden, wenn sie ein offensichtlich
 unbegründetes Erlassgesuch eingereicht hat.
-
-4
-
-§ 140 2
+§ 140 1
 X. Rechnungsfehler und Schreibversehen
 1
 Rechnungsfehler und Schreibversehen in rechtskräftigen Verfügungen und
@@ -3949,7 +3933,7 @@ wie gegen die Verfügung oder den Entscheid ergriffen werden.
 3
 W ird der Antrag auf Berichtigung rechtskräftig abgewiesen, hat die antragstellende Person die Kosten des Verfahrens zu tragen, wenn sie ein offensichtlich
 unbegründetes Berichtigungsbegehren eingereicht hat.
-§ 141 3
+§ 141 2
 XI. Rückerstattung
 1
 Hat eine rechtskräftige Veranlagung nur für einen Teil des Steuerjahres Gültigkeit oder wird durch eine nachträgliche Verfügung die Steuer oder Busse aufgehoben oder niedriger festgesetzt, ist ein allfällig zuviel bezahlter Betrag samt Zins
@@ -3957,23 +3941,36 @@ von Amtes wegen zurückzuerstatten, gutzuschreiben oder mit einer anderen
 Forderung des Staats zu verrechnen.
 2
 Bei Rückerstattungen an Ehegatten, die in tatsächlich und rechtlich ungetrennter Ehe leben, gilt jeder Ehegatte als berechtigt, Zahlungen entgegenzunehmen.
-1
-2
 3
-
-Ergänzung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-
-86 - 1.1.2011
+W urden die Ehegatten geschieden oder leben sie nicht mehr in tatsächlich und
+rechtlich ungetrennter Ehe, so erfolgt die Rückerstattung von Beträgen, die ihnen
+gemeinsam in Rechnung gestellt wurden, je zur Hälfte an jeden der beiden
+Ehegatten. Zulässig ist auch die Verrechnung
+a. mit provisorischen oder definitiven Rechnungen zuhanden beider Ehegatten
+oder
+b. je zur Hälfte mit anderen provisorischen oder definitiven Rechnungen zuhanden jedes Ehegatten.
+4
 
 Anstelle der Rückerstattung oder Verrechnung nach Absatz 3 kann die Bezugsbehörde auf rechtzeitigen und gemeinsamen Antrag der Ehegatten eine andere
 Verteilung oder Verrechnung vornehmen.
 5
 Grundstückgewinn- und Handänderungssteuern werden mit Zins zurückerstattet, wenn das Rechtsgeschäft, das die Steuerpflicht begründet hat, durch einen
 behördlichen Akt nachträglich als nichtig erklärt wird.
+1
+2
+
+Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+
+87 - 1.9.2011
+
+68
+
+331
+
 § 142 1
 XII. Rückforderung
+1
 Die steuerpflichtige Person kann einen von ihr bezahlten Steuerbetrag zurückfordern, wenn sie irrtümlicherweise eine ganz oder teilweise nicht geschuldete
 Steuer bezahlt hat. Das Gleiche gilt für nicht geschuldete Zinsen, Bussen und
 Gebühren.
@@ -3986,9 +3983,6 @@ gleichen Rechtsmittel zu wie gegen eine Veranlagungsverfügung.
 4
 W ird das Rückforderungsgesuch rechtskräftig abgewiesen, hat die gesuchstellende Person die Kosten des Verfahrens zu tragen, wenn sie ein offensichtlich
 unbegründetes Rückforderungsgesuch eingereicht hat.
-
-1
-
 § 143 2
 XIII. Sicherstellung
 1
@@ -4000,37 +3994,42 @@ vollstreckbares gerichtliches Urteil.
 2
 Die Sicherstellung muss in Geld, durch Hinterlegung sicherer, marktgängiger
 W ertschriften oder durch Bankbürgschaft geleistet werden.
-1
-2
-
-Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-
-69
-
-331
-
 3
-
 Die steuerpflichtige Person kann gegen die Sicherstellungsverfügung innert 30
 Tagen nach Zustellung verwaltungsgerichtliche Beschwerde beim Kantonsgericht
 erheben.
 4
 Eine Beschwerde hemmt die Vollstreckung der Sicherstellungsverfügung nicht.
-§ 144 1
+§ 144 3
 XIV. Arrest
-1
 Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
 2
 Die Einsprache gegen den Arrestbefehl nach Artikel 278 des Bundesgesetzes
-vom 11. April 1889 2 über Schuldbetreibung und Konkurs ist nicht zulässig.
-§ 145 3
+vom 11. April 1889 4 über Schuldbetreibung und Konkurs ist nicht zulässig.
+
+1
+
+1
+2
+3
+4
+
+Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+SR 281.1
+
+69
+
+331
+
+§ 145 1
 XV. Löschung im Handelsregister
 Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn
 die kantonale Steuerverwaltung nach Rücksprache mit dem Gemeindesteueramt
 dem Handelsregisteramt angezeigt hat, dass die geschuldeten Steuern, Zinsen,
 Bussen und Gebühren bezahlt oder sichergestellt sind.
-§ 146 4
+§ 146 2
 XVII. Nachsteuer
 1
 Ergibt sich aufgrund von Tatsachen oder Beweismitteln, die der Steuerbehörde
@@ -4048,27 +4047,8 @@ Steuerperiode, auf die sie sich bezieht.
 4
 W enn bei Einleitung eines Nachsteuerverfahrens ein Strafverfahren wegen
 Steuerhinterziehung weder eingeleitet wird, noch hängig ist, noch von vornherein
-ausgeschlossen werden kann, wird die steuerpflichtige Person auf die Möglichkeit der späteren Einleitung eines solchen Strafverfahrens aufmerksam gemacht.5
-
-1
-2
-3
-4
-5
-
-Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-SR 281.1
-Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
-
-86 - 1.1.2011
-
-70
-
-331
-
-§ 146 bis 1 Vereinfachte Nachbesteuerung von Erben
+ausgeschlossen werden kann, wird die steuerpflichtige Person auf die Möglichkeit der späteren Einleitung eines solchen Strafverfahrens aufmerksam gemacht.3
+§ 146 bis 4 Vereinfachte Nachbesteuerung von Erben
 1
 Alle Erben haben unabhängig voneinander Anspruch auf eine vereinfachte
 Nachbesteuerung der vom Erblasser hinterzogenen Bestandteile von Vermögen
@@ -4078,6 +4058,7 @@ b. sie die Verwaltung bei der Festsetzung der hinterzogenen Vermögens- und
 Einkommensteile vorbehaltlos unterstützen, und
 c. sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemühen.
 2
+
 Die Nachsteuer wird für die letzten drei vor dem Todesjahr abgelaufenen
 Steuerperioden nach den Vorschriften über die ordentliche Veranlagung berechnet und samt Verzugszins nachgefordert.
 3
@@ -4086,11 +4067,29 @@ amtlich oder konkursamtlich liquidiert wird.
 4
 Auch der W illensvollstrecker oder der Erbschaftsverwalter können um eine
 vereinfachte Nachbesteuerung ersuchen.
+1
+2
+3
+4
+
+Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
+Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
+
+87 - 1.9.2011
+
+70
+
+331
+
 5
+
 Auf Erbgängen, die vor dem 1. Januar 2010 eröffnet wurden, sind die Bestimmungen über die Nachsteuern nach bisherigem Recht anwendbar.
 
-§ 147 2
+§ 147 1
 XVIII. Verjährung
+1
 Das Recht eine Steuer zu veranlagen, verjährt 5 Jahre, bei Stillstand oder
 Unterbrechung der Verjährung spätestens 15 Jahre nach Ablauf der Steuerperiode. Vorbehalten bleiben die §§ 146 und 166.
 2
@@ -4104,8 +4103,6 @@ b. solange die Steuerforderung sichergestellt oder eine Zahlungserleichterung
 gewährt worden ist;
 c. solange weder die steuerpflichtige noch eine mithaftende Person in der
 Schweiz steuerrechtlichen W ohnsitz oder Aufenthalt haben.
-1
-
 4
 
 Die Verjährung beginnt neu mit:
@@ -4113,51 +4110,50 @@ a. jeder auf Feststellung oder Geltendmachung der Steuerforderung gerichteten
 Amtshandlung, die einer steuerpflichtigen oder mithaftenden Person zur
 Kenntnis gebracht wird;
 b. jeder ausdrücklichen Anerkennung der Steuerforderung durch die steuerpflichtige oder eine mithaftende Person;
-1
-2
-
-Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
-Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
-
-71
-
-331
-
-c.
-d.
-
-der Einreichung eines Erlassgesuches;
-der Einleitung einer Strafverfolgung wegen vollendeter Steuerhinterziehung
+c. der Einreichung eines Erlassgesuches;
+d. der Einleitung einer Strafverfolgung wegen vollendeter Steuerhinterziehung
 oder wegen Steuervergehens.
 
 Dritter Abschnitt: Widerhandlungen und Strafen
 A.
 
-Steuervergehen 1
+Steuervergehen 2
 
-§ 148 2
+§ 148 3
 I. Steuerbetrug
 1
 W er zum Zwecke der Steuerhinterziehung gefälschte, verfälschte oder inhaltlich
 unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder
 Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht,
 wer als zum Steuerabzug an der Quelle Verpflichteter abgezogene Steuern zu
-seinem oder eines andern Nutzen verwendet,
-wird mit Gefängnis oder mit Busse bis zu 30'000 Fr. bestraft.
+1
+2
+3
+
+Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+
+71
+
+331
+
+seinem oder eines andern Nutzen verwendet, wird mit Gefängnis oder mit Busse
+bis zu 30'000 Fr. bestraft.
 2
 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 3
-Liegt eine Selbstanzeige nach § 156 oder § 157 Absatz 3 wegen Steuerhinterziehung vor, so wird von einer Strafverfolgung aller anderer Straftaten abgesehen, die zum Zweck der Steuerhinterziehung begangen wurden. Diese Bestimmung ist auch in den Fällen nach § 153 und § 157 Absätze 5 und 6 anwendbar.3
+Liegt eine Selbstanzeige nach § 156 oder § 157 Absatz 3 wegen Steuerhinterziehung vor, so wird von einer Strafverfolgung aller anderer Straftaten abgesehen, die zum Zweck der Steuerhinterziehung begangen wurden. Diese Bestimmung ist auch in den Fällen nach § 153 und § 157 Absätze 5 und 6 anwendbar.1
 4
 Liegt eine straflose Selbstanzeige wegen Veruntreuung der Quellensteuer vor,
 so wird von einer Strafverfolgung aller anderer Straftaten abgesehen, die zum
-Zweck der Veruntreuung der Quellensteuer begangen wurden. Diese Bestimmung ist auch in den Fällen nach § 153 und § 157 Absätze 5 und 6 anwendbar.4
+Zweck der Veruntreuung der Quellensteuer begangen wurden. Diese Bestimmung ist auch in den Fällen nach § 153 und § 157 Absätze 5 und 6 anwendbar.2
 § 149
 II. Allgemeine Bestimmungen
 1
 Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches vom
-21. Dezember 1937 5 (Artikel 1–110) und des kantonalen Einführungsgesetzes
-vom 30. Oktober 1941 6 (§§ 1–38) sind unter Vorbehalt nachstehender Vorschriften anwendbar.
+21. Dezember 1937 3 (Artikel 1–110) und des kantonalen Einführungsgesetzes
+vom 30. Oktober 1941 4 (§§ 1–38) sind unter Vorbehalt nachstehender Vorschriften anwendbar.
 2
 In besonders leichten Fällen kann der Richter die Strafe nach freiem Ermessen
 mildern oder von einer Bestrafung Umgang nehmen.
@@ -4165,41 +4161,45 @@ mildern oder von einer Bestrafung Umgang nehmen.
 Zeigt ein Steuerpflichtiger seine nach § 148 strafbare Handlung an, bevor sie
 von einer Behörde oder Amtsstelle entdeckt worden ist, so kann der Richter die
 Strafe nach freiem Ermessen mildern.
+4
+W ie ein Gehilfe wird bestraft, wer jemanden, der sich eines Steuervergehens im
+vorstehenden Sinne schuldig gemacht hat, der Strafverfolgung oder dem Strafvollzug entzieht.5
+5
+Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von 10 Jahren,
+seitdem der Täter die letzte strafbare Tätigkeit ausgeführt hat. Die Verjährung
+wird durch jede Strafverfolgungshandlung gegenüber dem Täter, dem Anstifter
+oder dem Gehilfen unterbrochen. Die Unterbrechung wirkt dabei gegenüber jeder
+der drei genannten Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als 5 Jahre hinausgeschoben werden.6
+§ 150
+III. Verfahren
+1
+Die Steuervergehen nach § 148 werden nach der Schweizerischen Strafprozessordnung (StPO 7 ) verfolgt und beurteilt.8
 1
 2
 3
 4
 5
 6
+7
+8
 
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
 Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
 SR 311.0
 GS 18.592, SGS 241
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+SR 312.0
+Fassung vom 12. März 2009 (GS 37.85), in Kraft seit 1. Januar 2011.
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 72
 
 331
 
-4
-
-W ie ein Gehilfe wird bestraft, wer jemanden, der sich eines Steuervergehens im
-vorstehenden Sinne schuldig gemacht hat, der Strafverfolgung oder dem Strafvollzug entzieht.1
-5
-Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von 10 Jahren,
-seitdem der Täter die letzte strafbare Tätigkeit ausgeführt hat. Die Verjährung
-wird durch jede Strafverfolgungshandlung gegenüber dem Täter, dem Anstifter
-oder dem Gehilfen unterbrochen. Die Unterbrechung wirkt dabei gegenüber jeder
-der drei genannten Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als 5 Jahre hinausgeschoben werden.2
-§ 150
-III. Verfahren
-1
-Die Steuervergehen nach § 148 werden nach der Schweizerischen Strafprozessordnung (StPO 3 ) verfolgt und beurteilt.4
 2
+
 Für die Verfolgung dieser Delikte sind die basellandschaftlichen Strafverfolgungsbehörden auch dann ausschliesslich zuständig, wenn der Täter wegen einer anderen strafbaren Handlung gleichzeitig ausserhalb des Kantons verfolgt
 wird.
 
@@ -4209,9 +4209,9 @@ Verw altungsstrafrecht
 
 1.
 
-Steuerhinterziehung und Verletzung von Verfahrenspflichten5
+Steuerhinterziehung und Verletzung von Verfahrenspflichten1
 
-§ 151 6
+§ 151 2
 I. Steuerhinterziehung – 1. Vollendetes Delikt
 W er als Steuerpflichtiger vorsätzlich oder fahrlässig bewirkt, dass eine Veranlagung zu Unrecht unterbleibt oder dass eine rechtskräftige Veranlagung
 unvollständig ist,
@@ -4221,18 +4221,31 @@ wer vorsätzlich oder fahrlässig eine unrechtmässige Rückerstattung oder eine
 ungerechtfertigten Erlass bewirkt, wird mit einer Busse entsprechend seinem
 Verschulden bestraft, die einen Drittel bis das Dreifache, in der Regel das Einfache der hinterzogenen Steuer beträgt; bei Selbstanzeige kann die Busse bis
 auf einen Fünftel der hinterzogenen Steuer ermässigt werden.
-
+§ 152 3
+2. Versuchtes Delikt
+W er Steuern zu hinterziehen versucht, wird mit einer Busse bestraft, die zwei
+Drittel der bei vollendeter Begehung auszufällenden Busse beträgt.
+§ 153 4
+3. Teilnahme
+W er zu einer Steuerhinterziehung anstiftet, Hilfe leistet oder als Vertreter des
+Steuerpflichtigen vorsätzlich eine Steuerhinterziehung bewirkt oder an einer
+solchen mitwirkt, wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen
+mit Busse bestraft und haftet solidarisch für die hinterzogene Steuer. Die Busse
+beträgt bis zu 10'000 Fr., in schweren Fällen oder bei Rückfall bis zu 50'000 Fr.
+§ 1545
+II. Verletzung von Verfahrenspflichten
+W er einer Pflicht, die ihm nach den Vorschriften dieses Gesetzes oder nach einer
+aufgrund dieses Gesetzes getroffenen Anordnung obliegt, trotz Mahnung vorsätzlich oder fahrlässig nicht nachkommt, wird mit Busse bis zu 1000 Fr., in schweren
+Fällen oder bei Rückfall bis zu 10'000 Fr. bestraft.
 1
 2
 3
 4
 5
-6
 
 Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-SR 312.0
-Fassung vom 12. März 2009 (GS 37.85), in Kraft seit 1. Januar 2011.
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
@@ -4240,29 +4253,13 @@ Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
 331
 
-§ 152 1
-2. Versuchtes Delikt
-W er Steuern zu hinterziehen versucht, wird mit einer Busse bestraft, die zwei
-Drittel der bei vollendeter Begehung auszufällenden Busse beträgt.
-§ 153 2
-3. Teilnahme
-W er zu einer Steuerhinterziehung anstiftet, Hilfe leistet oder als Vertreter des
-Steuerpflichtigen vorsätzlich eine Steuerhinterziehung bewirkt oder an einer
-solchen mitwirkt, wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen
-mit Busse bestraft und haftet solidarisch für die hinterzogene Steuer. Die Busse
-beträgt bis zu 10'000 Fr., in schweren Fällen oder bei Rückfall bis zu 50'000 Fr.
-§ 154 3
-II. Verletzung von Verfahrenspflichten
-W er einer Pflicht, die ihm nach den Vorschriften dieses Gesetzes oder nach einer
-aufgrund dieses Gesetzes getroffenen Anordnung obliegt, trotz Mahnung vorsätzlich oder fahrlässig nicht nachkommt, wird mit Busse bis zu 1000 Fr., in schweren
-Fällen oder bei Rückfall bis zu 10'000 Fr. bestraft.
 § 155
 III. Strafbemessungsgrundsätze
 Die in den §§ 151–154 vorgesehenen Strafen werden nach der Schwere des
 Verschuldens, nach dem eingetretenen oder beabsichtigten Erfolg und nach den
 persönlichen Verhältnissen des Angeschuldigten bemessen.
-§ 156 4
-§ 156a 5 IV. Straflose Selbstanzeige
+§ 156 1
+§ 156a 2 IV. Straflose Selbstanzeige
 1
 Zeigt die steuerpflichtige Person erstmals eine Steuerhinterziehung selbst an,
 so wird von einer Strafverfolgung abgesehen (straflose Selbstanzeige), wenn:
@@ -4275,27 +4272,9 @@ Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen
 nach Absatz 1 auf ein Fünftel der hinterzogenen Steuer ermässigt.
 3
 Zeigt sich eine Person nach § 153 erstmals selbst an und sind die Voraussetzungen nach Absatz 1 Buchstaben a und b erfüllt, so wird von einer Strafverfolgung abgesehen und die Solidarhaftung entfällt.
-
-1
-2
-3
-4
-5
-
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-Aufgehoben am 18. Mai 2000 (GS 33.1335), mit Wirkung ab 1. Januar 2001.
-Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
-
-86 - 1.1.2011
-
-74
-
-331
-
-§ 1571
+§ 157 3
 V. Besondere Fälle – 1. Bei juristischen Personen
+1
 W erden zum Vorteil einer juristischen Person Verfahrenspflichten verletzt,
 Steuern hinterzogen oder Steuern zu hinterziehen versucht, so wird die juristische Person gebüsst. Die handelnden Organe oder Vertreter können zudem
 nach § 153 bestraft werden.
@@ -4303,64 +4282,61 @@ nach § 153 bestraft werden.
 W erden im Geschäftsbereich einer juristischen Person Teilnahmehandlungen
 im Sinne von § 153 an Steuerhinterziehungen Dritter begangen, so ist § 153 auf
 die juristische Person anwendbar.
-3 2
+3 4
 Zeigt eine steuerpflichtige juristische Person erstmals eine in ihrem Geschäftsbetrieb begangene Steuerhinterziehung selbst an, so wird von einer
 Strafverfolgung abgesehen (straflose Selbstanzeige), wenn:
 a. die Hinterziehung keiner Steuerbehörde bekannt ist;
 b. sie die Verwaltung bei der Festsetzung der Nachsteuer vorbehaltlos unterstützt; und
 c. sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.
-
-1
-
-4 3
-
-Die straflose Selbstanzeige kann auch eingereicht werden:
-a. nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der
-Schweiz;
-b. nach einer Umwandlung nach den Artikeln 53-68 des Fusionsgesetzes vom
-3. Oktober 2005 4 (FusG) durch die neue juristische Person für die vor der
-Umwandlung begangenen Steuerhinterziehungen;
-c. nach einer Absorption (Art. 3 Abs. 1 Bst. a FusG) oder Abspaltung (Art. 29
-Bst. b FusG) durch die weiterbestehende juristische Person für die vor der
-Absorption oder Abspaltung begangenen Steuerhinterziehungen.
-5
-Die straflose Selbstanzeige muss von den Organen oder Vertretern der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe
-oder Vertreter wird abgesehen und ihre Solidarhaftung entfällt.5
-6
-Zeigt ein ausgeschiedenes Organmitglied oder ein ausgeschiedener Vertreter
-der juristischen Person diese wegen Steuerhinterziehung erstmals an und ist die
-Steuerhinterziehung keiner Steuerbehörde bekannt, so wird von einer Strafverfolgung der juristischen Person, sämtlicher aktueller und ausgeschiedener
-Mitglieder der Organe und sämtlicher aktueller und ausgeschiedener Vertreter
-abgesehen. Ihre Solidarhaftung entfällt.6
-7
-Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen
-nach Absatz 3 auf ein Fünftel der hinterzogenen Steuer ermässigt.7
-8
-Nach Beendigung der Steuerpflicht einer juristischen Person in der Schweiz
+4 5
 
 1
 2
 3
 4
 5
-6
-7
 
+Die straflose Selbstanzeige kann auch eingereicht werden:
+
+Aufgehoben am 18. Mai 2000 (GS 33.1335), mit Wirkung ab 1. Januar 2001.
+Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
 Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
 Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
-SR 221.301
-Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
-Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
-Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
 
-75
+87 - 1.9.2011
+
+74
 
 331
 
-kann keine Selbstanzeige mehr eingereicht werden.1
-§ 158 2
+a. nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der
+Schweiz;
+b. nach einer Umwandlung nach den Artikeln 53-68 des Fusionsgesetzes vom
+3. Oktober 2005 1 (FusG) durch die neue juristische Person für die vor der
+Umwandlung begangenen Steuerhinterziehungen;
+c. nach einer Absorption (Art. 3 Abs. 1 Bst. a FusG) oder Abspaltung (Art. 29
+Bst. b FusG) durch die weiterbestehende juristische Person für die vor der
+Absorption oder Abspaltung begangenen Steuerhinterziehungen.
+5
+
+Die straflose Selbstanzeige muss von den Organen oder Vertretern der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe
+oder Vertreter wird abgesehen und ihre Solidarhaftung entfällt.2
+6
+Zeigt ein ausgeschiedenes Organmitglied oder ein ausgeschiedener Vertreter
+der juristischen Person diese wegen Steuerhinterziehung erstmals an und ist die
+Steuerhinterziehung keiner Steuerbehörde bekannt, so wird von einer Strafverfolgung der juristischen Person, sämtlicher aktueller und ausgeschiedener
+Mitglieder der Organe und sämtlicher aktueller und ausgeschiedener Vertreter
+abgesehen. Ihre Solidarhaftung entfällt.3
+7
+Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen
+nach Absatz 3 auf ein Fünftel der hinterzogenen Steuer ermässigt.4
+8
+Nach Beendigung der Steuerpflicht einer juristischen Person in der Schweiz
+kann keine Selbstanzeige mehr eingereicht werden.5
+§ 158 6
 2. Beim Nachlassinventar
+1
 W er Nachlasswerte, zu deren Bekanntgabe er im Inventarverfahren verpflichtet
 ist, verheimlicht oder beiseite schafft, in der Absicht, sie der Inventaraufnahme zu
 entziehen, sowie wer hierzu anstiftet, Hilfe leistet oder eine solche Tat begünstigt,
@@ -4376,8 +4352,24 @@ b. die Person die Verwaltung bei der Berichtigung des Inventars vorbehaltlos
 unterstützt.
 
 1
+2
+3
+4
+5
+6
 
-§ 159 3
+SR 221.301
+Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
+Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
+Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
+Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
+Fassung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
+
+75
+
+331
+
+§ 159 1
 3. Bei Ehegatten
 Die steuerpflichtige Person, die in rechtlich und tatsächlich ungetrennter Ehe lebt,
 wird nur für die Hinterziehung ihrer eigenen Steuerfaktoren gebüsst. Vorbehalten
@@ -4393,7 +4385,7 @@ I. Zuständigkeit
 1
 Die kantonale Steuerverwaltung setzt die Nachsteuern und Bussen fest.
 2
-Das Steuergericht kann4 im Rekursverfahren von sich aus die in den §§
+Das Steuergericht kann2 im Rekursverfahren von sich aus die in den §§
 151–154 vorgesehenen Strafen verhängen.
 § 161
 II. Untersuchung durch die kantonale Steuerverwaltung
@@ -4404,29 +4396,13 @@ und nimmt die notwendigen Untersuchungen vor.
 2
 Die Einleitung eines Strafverfahrens wegen Steuerhinterziehung wird der
 betroffenen Person schriftlich mitgeteilt. Es wird ihr Gelegenheit gegeben, sich zu
-1
-2
-3
-4
-
-Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
-Fassung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
-Fassung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
-Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
-
-86 - 1.1.2011
-
-76
-
-331
-
 der gegen sie erhobenen Anschuldigung zu äussern; sie wird auf ihr Recht
-hingewiesen, die Aussage und ihre Mitwirkung zu verweigern.1
+hingewiesen, die Aussage und ihre Mitwirkung zu verweigern.3
 3
 Beweismittel aus einem Nachsteuerverfahren dürfen in einem Strafverfahren
 wegen Steuerhinterziehung nur dann verwendet werden, wenn sie weder unter
 Androhung einer Veranlagung nach pflichtgemässem Ermessen mit Umkehr der
-Beweislast noch unter Androhung einer Busse wegen Verletzung von Verfahrenspflichten beschafft wurden.2
+Beweislast noch unter Androhung einer Busse wegen Verletzung von Verfahrenspflichten beschafft wurden.4
 § 162
 III. Meldepflicht
 Die Beamten des Staates und der Gemeinden sowie die Gemeinderäte haben die
@@ -4435,18 +4411,37 @@ andere W eise bei ihrer amtlichen Tätigkeit zur Kenntnis gelangt sind, bei der
 Steuerverwaltung anzuzeigen.
 § 163
 IV. Pflichten des Angeschuldigten und Dritter
-1
 Der Angeschuldigte ist verpflichtet, Vorladungen Folge zu leisten, sämtliche von
 ihm verlangten Auskünfte zu geben, auf Verlangen die in seinem Besitz befindlichen Urkunden, Aufzeichnungen und sonstigen Belege vorzuweisen, Bescheinigungen zu beschaffen und Verzeichnisse anzufertigen.
+
+1
+
+1
 2
+3
+4
+
+Fassung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
+Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
+Fassung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
+Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
+
+87 - 1.9.2011
+
+76
+
+331
+
+2
+
 Dritte sind unter Vorbehalt abweichender Vorschriften des Bundesrechts zu
 jeder Auskunft verpflichtet und haben auf Verlangen die in ihrem Besitz befindlichen Urkunden und sonstigen Beweismittel vorzulegen. Die Auskunft kann von
-denjenigen Personen verweigert werden, denen nach Schweizerischer Strafprozessordnung3 ein Zeugnisverweigerungsrecht zusteht sowie von Personen,
-die zum Steuerpflichtigen in einem Arbeitsverhältnis stehen.4
+denjenigen Personen verweigert werden, denen nach Schweizerischer Strafprozessordnung1 ein Zeugnisverweigerungsrecht zusteht sowie von Personen,
+die zum Steuerpflichtigen in einem Arbeitsverhältnis stehen.2
 3
 Leistet der Angeschuldigte einer Aufforderung keine Folge, so wird aufgrund der
 vorhandenen Akten entschieden.
-§ 164 5
+§ 164 3
 V. Verfahrensnachfolge
 Die Erben des Steuerpflichtigen, der eine Steuerhinterziehung begangen hat,
 haften ohne Rücksicht auf eigenes Verschulden für die rechtskräftig festgesetzten Bussen solidarisch bis zum Betrag ihres Anteils am Nachlass mit Einschluss
@@ -4454,36 +4449,21 @@ der Vorempfänge. Ist das Hinterziehungsverfahren beim Tod des Steuerpflichtigen
 Steuerpflichtigen eingeleitet worden, so entfällt die Erhebung einer Busse, sofern
 die Erben an der unrichtigen Versteuerung kein Verschulden trifft und sie das
 ihnen Zumutbare zur Feststellung der Steuerhinterziehung getan haben.
-
-1
-2
-3
-4
-5
-
-Fassung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
-Ergänzung vom 12. März 2009 (GS 36.1182), in Kraft seit 1. Januar 2010.
-SR 312.0
-Fassung vom 12. März 2009 (GS 37.85), in Kraft seit 1. Januar 2011.
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-
-77
-
-331
-
 § 165
 VI. Rechtsmittel
-1
 Gegen Nachsteuer- und Bussenverfügungen stehen die Einsprache, der Rekurs
 und die verwaltungsgerichtliche Beschwerde beim Kantonsgericht (Abteilung
-Verfassungs- und Verwaltungsrecht) offen.1
+Verfassungs- und Verwaltungsrecht) offen.4
 2
 Das Steuergericht kann Bussen nur erhöhen, wenn weitere W iderhandlungen
-festgestellt werden.2
+festgestellt werden.5
 3
 Die Revision und die W iedererwägung solcher Verfügungen und Entscheide
 sind zulässig.
-§ 166 3
+
+1
+
+§ 166 6
 VII. Verfolgungsverjährung
 1
 Die Strafverfolgung wegen Verletzung von Verfahrenspflichten verjährt 2 Jahre
@@ -4493,6 +4473,24 @@ die versuchte Steuerhinterziehung begangen wurde.
 Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt 10 Jahre
 nach dem Ablauf der Steuerperiode, für die der Steuerpflichtige nicht oder unvollständig veranlagt wurde oder der Steuerabzug an der Quelle nicht gesetzmässig
 erfolgte, oder 10 Jahre nach Ablauf des Kalenderjahres, in dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde oder
+1
+2
+3
+4
+5
+6
+
+SR 312.0
+Fassung vom 12. März 2009 (GS 37.85), in Kraft seit 1. Januar 2011.
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
+Fassung vom 17. November 2005 (GS 35.896), in Kraft seit 1. März 2006.
+Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+
+77
+
+331
+
 Nachlasswerte im Inventarverfahren verheimlicht oder beiseite geschafft wurden.
 3
 Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem
@@ -4505,23 +4503,10 @@ die Hälfte ihrer ursprünglichen Dauer verlängert werden.
 
 331
 
-§§ 175 bis 180 1
-§ 181 2
-A. bis 3
-
-Beiträge der Gemeinden an den Kanton
-
-§§ 181a und 181b4
-B.
-
-Anteile der Gemeinden an der Grundstückgew inn- und
-Handänderungssteuer
-
-§ 182 5
-
 Fünfter Abschnitt: Übergangs- und Schlussbestimmungen
-§ 183 6
+§ 183 1
 I. Behandlung von Härtefällen
+1
 Ergibt sich bei der Anwendung der gesetzlichen Bestimmungen in Einzelfällen
 eine sachlich ungerechtfertigte Belastung, so kann im Einschätzungsverfahren
 die kantonale Taxationskommission oder im Rekursverfahren das Steuergericht
@@ -4531,7 +4516,47 @@ Der Steuerpflichtige und die kantonale Steuerverwaltung sowie die Gemeinde
 können den Entscheid der kantonalen Taxationskommission binnen 30 Tagen
 beim Steuergericht anfechten. Dieses entscheidet endgültig.
 
+Vierter Abschnitt: Finanzausgleich
+A.
+
+Beiträge des Kantons an die Einw ohnergem einden
+
+§§ 167 bis 170 1
+§ 171 2
+§§ 172 bis 174 3
+§§ 175 bis 180 4
+§ 181 5
+A.bis 6
+
+Beiträge der Gemeinden an den Kanton
+
+§§ 181a und 181b7
+B.
+
+Anteile der Gemeinden an der Grundstückgew inn- und
+Handänderungssteuer
+
+§ 182 8
+
 1
+2
+3
+4
+5
+6
+7
+8
+
+Aufgehoben am 5. Juni 2003 (GS 34.1132), mit Wirkung ab 1. August 2003.
+Aufgehoben am 23. Juni 1982 (GS 28.156), mit Wirkung ab 1. Januar 1983.
+Aufgehoben am 5. Juni 2003 (GS 34.1132), mit Wirkung ab 1. August 2003.
+Aufgehoben am 23. Juni 1982 (GS 28.156), mit Wirkung ab 1. Januar 1983.
+Aufgehoben am 5. Juni 2003 (GS 34.1132), mit Wirkung ab 1. August 2003.
+Ergänzung vom 23. Juni 1982 (GS 28.156/157), in Kraft seit 1. Januar 1983.
+Aufgehoben am 5. Juni 2003 (GS 34.1132), mit Wirkung ab 1. August 2003.
+Aufgehoben am 5. Juni 2003 (GS 34.1132), mit Wirkung ab 1. August 2003.
+
+87 - 1.9.2011
 
 § 184
 II. Vergeltungsmassnahmen, Gegenrechtserklärungen
@@ -4541,89 +4566,45 @@ Hinsicht unbillig behandelt, so kann der Regierungsrat unter Vorbehalt bundesrec
 Der Regierungsrat kann auf dem Gebiet des Steuerwesens mit anderen Kantonen oder Staaten Gegenrechtserklärungen austauschen, die auch für die Gemeinden verbindlich sind.
 1
 
-Vierter Abschnitt: Finanzausgleich
-A.
-
-Beiträge des Kantons an die Einw ohnergem einden
-
-§§ 167 bis 170 4
-§ 171 5
-§§ 172 bis 174 6
-
-1
-2
-3
-4
-5
-6
-
-Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
-Fassung vom 17. November 2005 (GS 35.896), in Kraft seit 1. März 2006.
-Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-Aufgehoben am 5. Juni 2003 (GS 34.1132), mit Wirkung ab 1. August 2003.
-Aufgehoben am 23. Juni 1982 (GS 28.156), mit Wirkung ab 1. Januar 1983.
-Aufgehoben am 5. Juni 2003 (GS 34.1132), mit Wirkung ab 1. August 2003.
-
-86 - 1.1.2011
-
 § 185
 
 III. Übergangsbestimmungen für die Gemeindesteuer
 1. Verbindlichkeit der Staatssteuer für die Gemeindesteuer
 Die für die Staatssteuer getroffenen Einschätzungen und Entscheide sind für die
 Gemeindesteuer verbindlich.
-1
-2
-3
-4
-5
-6
-
-Aufgehoben am 23. Juni 1982 (GS 28.156), mit Wirkung ab 1. Januar 1983.
-Aufgehoben am 5. Juni 2003 (GS 34.1132), mit Wirkung ab 1. August 2003.
-Ergänzung vom 23. Juni 1982 (GS 28.156/157), in Kraft seit 1. Januar 1983.
-Aufgehoben am 5. Juni 2003 (GS 34.1132), mit Wirkung ab 1. August 2003.
-Aufgehoben am 5. Juni 2003 (GS 34.1132), mit Wirkung ab 1. August 2003.
-Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
-
-79
-
-331
-
-80
-
-331
-
 § 186
 2. Widerhandlungen und Strafen
 Die Bestimmungen dieses Gesetzes über die W iderhandlungen und Strafen (§§
 148–166) gelten auch für die Gemeinde- und die Fürsorgesteuer. Der Gemeinderat hat der kantonalen Steuerverwaltung über jede W iderhandlung schriftlich
 Bericht zu erstatten. Er hat im Verfahren Anspruch auf rechtliches Gehör.
-
-5.
-
-der Landratsbeschluss vom 27. September 1956 7 über die Berechnung der
-finanziellen Leistungsfähigkeit der Gemeinden;
-§ 3 des Gesetzes vom 12. Mai 1952 2 Über die Beteiligung des Kantons
-und der Gemeinden an der finanziellen Erleichterung privatwirtschaftlicher
-Reservebildung für die Arbeitsbeschaffung.
-
-6.
-
-3
-
 § 187
 3. lnterkommunale Steuerausscheidung
-1
 Der Landrat erlässt die erforderlichen Bestimmungen zur Vermeidung der Doppelbesteuerung und zur Steuerausscheidung unter den Gemeinden.
 2
 Bei Meinungsverschiedenheiten zwischen den Gemeinden über die Steuerausscheidung entscheidet die kantonale Steuerverwaltung. Ihr Entscheid kann
 sowohl von den beteiligten Gemeinden als auch vom Steuerpflichtigen an das
-Steuergericht und an das Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) weitergezogen werden 1 .
+Steuergericht und an das Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) weitergezogen werden 2 .
 3
 Das Nähere bestimmt die Vollziehungsverordnung.
-§§ 188 bis 192 2
-§ 192a 3
+1
+
+1
+2
+
+Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
+Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
+
+79
+
+80
+
+331
+
+§§ 188 bis 192 1
+
+2.
+
+§ 192a 2
 Übergangsregelung zum Kapitalsteuersatz
 Die Kapitalsteuer der Kapitalgesellschaften und Genossenschaften beträgt für
 den Staat 1.0 ‰ und für die Gemeinde in den Steuerjahren 2008, 2009 und 2010
@@ -4631,80 +4612,55 @@ den Staat 1.0 ‰ und für die Gemeinde in den Steuerjahren 2008, 2009 und 2010
 2
 Die Gemeinden setzen den Steuersatz innerhalb dieser Grenzen fest.
 
+3.
+
+das Gesetz vom 29. November 1951 12 betreffend Abänderung von § 8 des
+Gesetzes über das Strassenwesen vom 30. November 1916 ...2
+das Gesetz vom 24. Januar 1946 3 über die Ergänzung des Gesetzes betreffend Felderregulierungen und Anregung von Feldwegen vom 2.
+September 1895/30. November 1931 ...4
+das Schulgesetz vom 13. Juni 1946 5 für den Kanton Basel-Landschaft ...6
+das Gesetz vom 5. Oktober 19537 über die finanzielle Beteiligung des
+Staates an der Errichtung, am Umbau und der Erweiterung der Schiessanlagen in den Gemeinden ...8
+das Gesetz vom 18. April 1963 9 betreffend die finanzielle Beteiligung des
+Staates an der Errichtung von Turn- und Sportanlagen ...10
+das Gesetz vom 27. September 1948 11 betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung ...12
+das Gesetz vom 21. Mai 1953 13 über die Beitragsleistung an einfache
+W ohnbauten für Familien in bescheidenen finanziellen Verhältnissen und
+an Alterswohnungen ...14
+
+331
+
 1
 
 § 193
 V. Aufhebung und Änderung bisherigen Rechtes
-1
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle damit im W iderspruch stehenden Bestimmungen aufgehoben.
 2
 Insbesondere sind als im W iderspruch stehend aufgehoben
-1. das Gesetz vom 7. Juli 1952 4 über die kantonalen Steuern;
-2. die Vollziehungsverordnung vom 22. Januar 1953 5 zum Gesetz über die
+1. das Gesetz vom 7. Juli 1952 3 über die kantonalen Steuern;
+2. die Vollziehungsverordnung vom 22. Januar 1953 4 zum Gesetz über die
 kantonalen Steuern;
-3. die Verordnung vom 30. November 1964 6 für die Katasterschätzung;
+3. die Verordnung vom 30. November 1964 5 für die Katasterschätzung;
 4. die Steuerreglemente der Gemeinden über die Einkommens- und Vermögenssteuern der natürlichen sowie die Ertrags- und Kapitalsteuern der juristischen Personen;
-
+5. der Landratsbeschluss vom 27. September 1956 6 über die Berechnung der
+finanziellen Leistungsfähigkeit der Gemeinden;
+6. § 3 des Gesetzes vom 12. Mai 1952 7 Über die Beteiligung des Kantons
+und der Gemeinden an der finanziellen Erleichterung privatwirtschaftlicher
+Reservebildung für die Arbeitsbeschaffung.
 1
-2
+
 3
-4
-5
-6
-
-Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
-Aufgehoben am 2. November 2000 (GS 34.41), mit Wirkung ab 1. Januar 2001.
-Ergänzung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
-GS 20.445
-GS 20.552
-GS 22.729
-
-86 - 1.1.2011
 
 Ferner werden aufgehoben
-1. das Gesetz vom 22. Februar 1932 3 betreffend ausserordentliche Staatsbeiträge an die Gemeinden;
-2. § 4 Absatz 2 des Gesetzes vom 14. Mai 1923 4 betreffend das Kinematographenwesen;
-4
+1. das Gesetz vom 22. Februar 1932 8 betreffend ausserordentliche Staatsbeiträge an die Gemeinden;
+2. § 4 Absatz 2 des Gesetzes vom 14. Mai 1923 9 betreffend das Kinematographenwesen;
 
-Nachstehende Erlasse werden wie folgt geändert
-1. das Besoldungsgesetz vom 14. November 1944 5 ...6
-2. das Gesetz vom 29. November 1951 7 betreffend Abänderung von § 8 des
-Gesetzes über das Strassenwesen vom 30. November 1916 ...8
-3. das Gesetz vom 24. Januar 1946 9 über die Ergänzung des Gesetzes betreffend Felderregulierungen und Anregung von Feldwegen vom 2.
-September 1895/30. November 1931 ...10
-4. das Schulgesetz vom 13. Juni 1946 11 für den Kanton Basel-Landschaft ...12
-5. das Gesetz vom 5. Oktober 195313 über die finanzielle Beteiligung des
-Staates an der Errichtung, am Umbau und der Erweiterung der Schiessanlagen in den Gemeinden ...14
-6. das Gesetz vom 18. April 196315 betreffend die finanzielle Beteiligung des
-Staates an der Errichtung von Turn- und Sportanlagen ...16
-7. das Gesetz vom 27. September 1948 17 betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung ...18
-8. das Gesetz vom 21. Mai 1953 19 über die Beitragsleistung an einfache
-W ohnbauten für Familien in bescheidenen finanziellen Verhältnissen und
-an Alterswohnungen ...20
-1 GS 21.131
-2 GS 20.428
-3 GS 17.541
-4 GS 17.17
-5 GS 19.141
-6 GS 25.485
-7 GS 20.378
-8 GS 25.485
-9 GS 19.363
-10 GS 25.486
-11 GS 19.427
-12 GS 25.486
-13 GS 20.700
-14 GS 25.486
-15 GS 22.460
-16 GS 25.486
-17 GS 19.722
-18 GS 25.486
-19 GS 20.609
-20 GS 25.487
+4.
+5.
 
-81
-
-331
+6.
+7.
+8.
 
 § 194
 VI. Verhältnis zu anderen Erlassen
@@ -4712,28 +4668,69 @@ W ird in anderen Erlassen auf Bestimmungen hingewiesen, die durch dieses Gesetz 
 § 195
 VII. Inkrafttreten
 1
-Dieses Gesetz tritt nach seiner Annahme durch das Volk 1 am 1. Januar 1975 in
-Kraft. Es wird erstmals auf die Steuern des Jahres 1975 angewendet.
+Dieses Gesetz tritt nach seiner Annahme durch das Volk 15 am 1. Januar 1975
+in Kraft. Es wird erstmals auf die Steuern des Jahres 1975 angewendet.
 2
 Nachsteuern und Bussen werden nach dem bisherigen Recht erhoben, sofern
 das Nachsteuerverfahren im Zeitpunkt des Inkrafttretens dieses Gesetzes bereits
 eröffnet ist. W iderhandlungen, die während der Gültigkeit der durch dieses
 Gesetz aufgehobenen Bestimmungen begangen worden sind, dürfen nicht
 schärfer bestraft werden, als nach dem bisherigen Recht möglich wäre.
+
+4
+
+Nachstehende Erlasse werden wie folgt geändert
+1. das Besoldungsgesetz vom 14. November 1944 10 ...11
+
+1 Aufgehoben am 2. November 2000 (GS 34.41), mit Wirkung ab 1. Januar 2001.
+2 Ergänzung vom 21. Juni 2007 (GS 36.416), in Kraft seit 1. Januar 2008.
+3 GS 20.445
+4 GS 20.552
+5 GS 22.729
+6 GS 21.131
+7 GS 20.428
+8 GS 17.541
+9 GS 17.17
+10 GS 19.141
+11 GS 25.485
+
+87 - 1.9.2011
+
+1 GS 20.378
+2 GS 25.485
+3 GS 19.363
+4 GS 25.486
+5 GS 19.427
+6 GS 25.486
+7 GS 20.700
+8 GS 25.486
+9 GS 22.460
+10 GS 25.486
+11 GS 19.722
+12 GS 25.486
+13 GS 20.609
+14 GS 25.487
+15 In der Volksabstimmung vom 9. Juni 1974 angenommen.
+
+81
+
+331
+
 3
+
 Die in den Jahren 1985 und 1986 realisierten Kapitalgewinne auf beweglichem
-Privatvermögen werden nicht mehr besteuert.2
+Privatvermögen werden nicht mehr besteuert.1
 4
 Die Geldwertveränderung gemäss § 20 wird erstmals für die Veranlagungsperiode 1989/90 berücksichtigt. Für diese Periode ist als Basis die vom 1. Januar
-1987 bis 30. Juni 1988 eingetretene Geldwertveränderung massgebend.3
+1987 bis 30. Juni 1988 eingetretene Geldwertveränderung massgebend.2
 5
 Der Regierungsrat kann weitere Übergangsbestimmungen aufstellen, soweit sie
 aus rechtlichen oder administrativen Gründen geboten sind oder wenn die sofortige uneingeschränkte Anwendung des neuen Rechtes zu übermässigen Härten
-führen würde.4
+führen würde.3
 6
 Die Geldwertveränderung gemäss § 20 hinsichtlich der durch die Revision vom
 28. Mai 1990 des Steuergesetzes geänderten Einkommenssteuertarife wird
-erstmals für die Veranlagungsperiode 1993/1994 berücksichtigt.5
+erstmals für die Veranlagungsperiode 1993/1994 berücksichtigt.4
 § 196
 VIII. Vollziehungsverordnung
 Der Landrat erlässt die zur Ausführung dieses Gesetzes erforderlichen Ausführungsbestimmungen, soweit nicht der Regierungsrat hiefür als zuständig erklärt
@@ -4745,29 +4742,8 @@ Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt
 insbesondere auch die Hauptveranlagungsjahre.
 2
 Der Regierungsrat kann im Rahmen des Bundesrechtes und dieses Gesetzes
-nähere Bestimmungen über die Besteuerung der beruflichen Vorsorge erlassen.6
-
-1
-2
-3
-4
-5
-6
-
-In der Volksabstimmung vom 9. Juni 1974 angenommen.
-Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
-Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
-Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
-Ergänzung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
-Ergänzung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
-
-86 - 1.1.2011
-
-82
-
-331
-
-§ 198 1
+nähere Bestimmungen über die Besteuerung der beruflichen Vorsorge erlassen.5
+§ 1986
 
 X. Wechsel der zeitlichen Bemessung für die natürlichen
 Personen
@@ -4784,6 +4760,26 @@ ausserordentlichen Einkünfte unmittelbar zusammenhängen, können abgezogen
 werden.
 3
 Als ausserordentliche Einkünfte gelten insbesondere Kapitalgewinne auf geschäftlichen Vermögenswerten, Aufwertungen, aperiodische Vermögenserträge,
+1
+2
+3
+4
+5
+6
+
+Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
+Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
+Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
+Ergänzung vom 28. Mai 1990 (GS 30.427), in Kraft seit 1. Januar 1991.
+Ergänzung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
+Ergänzung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
+
+87 - 1.9.2011
+
+82
+
+331
+
 Lotteriegewinne, Kapitalabfindungen sowie Gewinne, die auf die Auflösung von
 Rückstellungen sowie auf die Unterlassung geschäftsmässig begründeter Abschreibungen und Rückstellungen zurückzuführen sind.
 4
@@ -4800,7 +4796,7 @@ Einkauf von fehlenden Beitragsjahren;
 c. Krankheits-, Unfall-, Invaliditäts-, W eiterbildungs- und Umschulungskosten
 sowie freiwillige Zuwendungen, soweit diese die bereits berücksichtigten
 Aufwendungen übersteigen.
-d. Gebundene Bausparrücklagen gemäss § 29bis .2
+d. Gebundene Bausparrücklagen gemäss § 29bis .1
 6
 
 Im Jahr 2001 ist eine nach den altrechtlichen Bestimmungen der zweijährigen
@@ -4808,18 +4804,7 @@ Vergangenheitsbemessung ausgefüllte Steuererklärung einzureichen.
 7
 In der Steuerperiode 2001 wird pro Kind zusätzlich ein Kinderabzug von 400 Fr.
 vom Steuerbetrag gewährt, wenn das Kind am 31. Dezember 2000 die Voraussetzungen von § 34 Absatz 4 Buchstabe a oder b erfüllt.
-
-1
-2
-
-Ergänzung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
-Ergänzung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
-
-83
-
-331
-
-§ 199 1
+§ 199 2
 
 XI. Wechsel der zeitlichen Bemessung für die juristischen
 Personen
@@ -4838,25 +4823,55 @@ begründeter Abschreibungen und Rückstellungen zurückzuführen sind.
 Im Jahr 2001 ist eine nach den altrechtlichen Bestimmungen der einjährigen
 Vergangenheitsbemessung ausgefüllte Steuererklärung einzureichen.
 5
-Soweit die im Jahre 2001 zu Ende gehende Steuerperiode in das vorangegangene Kalenderjahr zurückreicht, werden die auf diesen Zeitraum entfallenden
+Soweit die im Jahre 2001 zu Ende gehende Steuerperiode in das vorangegan1
+2
+
+Ergänzung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
+Ergänzung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
+
+83
+
+331
+
+gene Kalenderjahr zurückreicht, werden die auf diesen Zeitraum entfallenden
 Steuern des vorangegangenen Steuerjahres an die für den gleichen Zeitraum
 berechneten Steuern der Steuerperiode 2001 angerechnet; ein Überschuss wird
 nicht zurückerstattet.
-§ 200 2
+
+Vademekum
+Erlasstitel
+
+Gesetz über die Staats- und Gemeindesteuern
+(Steuergesetz)
+
+§ 200 1
 
 XII. Anwendbares Recht beim Wechsel der zeitlichen
 Bemessung
 Unter altem Recht ist das Steuer- und Finanzgesetz vom 7. Februar 1974 in
 seiner Fassung vor dem 1. Januar 2001 zu verstehen, unter neuem Recht dasjenige Gesetz mit Geltung ab 1. Januar 2001.
-§ 201 3
+
+SGS-Nr.
+
+331
+
+GS-Nr.
+
+25.427
+
+§ 201 2
 XIII. Aufhebung anderer Gesetzesbestimmungen
 Mit dem Inkrafttreten des neuen Rechts wird ersatzlos aufgehoben:
-§ 12 des Dekrets vom 13. März 1967 4 zum Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965.
-§ 202 5
+§ 12 des Dekrets vom 13. März 1967 3 zum Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965.
+
+> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+§ 202 4
 Änderung bisherigen Rechts
-1. Das Gesetz vom 12. Januar 19816 über den Feuerschutz wird wie folgt
-geändert: ...7
-2. Das Kirchengesetz vom 3. April 1950 8 wird wie folgt geändert: ...9
+1. Das Gesetz vom 12. Januar 1981 5 über den Feuerschutz wird wie folgt
+geändert: ...6
+2. Das Kirchengesetz vom 3. April 1950 7 wird wie folgt geändert: ...8
+
 1
 2
 3
@@ -4865,9 +4880,7 @@ geändert: ...7
 6
 7
 8
-9
 
-Ergänzung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
 Ergänzung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
 Ergänzung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
 GS 23.391, SGS 336.3
@@ -4877,154 +4890,13 @@ GS 34.46
 GS 20.131, SGS 191
 GS 34.46
 
-86 - 1.1.2011
-
-84
-
-331
-
-Vademekum
-
-05.06.2003
-
-31.1132
-
-01.08.2003
-
-LRV 2002-223
-
-21.06.2001
-
-34.143
-
-01.01.2002
-
-LRV 2000-092
-
-22.02.2001
-
-34.205
-
-01.04.2002
-
-LRV 2000-090
-
-Erlasstitel
-
-Gesetz über die Staats- und Gemeindesteuern
-(Steuergesetz)
-
-13.12.2000
-
-34.44
-
-01.01.2001
-
-LRV 2000-153
-
-02.11.2000
-
-34.41
-
-01.01.2001
-
-LRV 2000-105
-
-SGS-Nr.
-
-331
-
-18.05.2000
-
-33.1335
-
-01.01.2001
-
-LRV 1999-025; 1999-025a; L1999-025b
-
-GS-Nr.
-
-25.427
-
-11.03.1999
-
-33.702
-
-01.01.2001
-
-LRV 1997-160
+87 - 1.9.2011
 
 Erlassdatum 7. Februar 1974
-
-12.03.1995
-
-32.146
-
-01.01.1995
-
-Landratsprotokoll nicht elektronisch
-
 In Kraft seit
-
-14.12.1994
-
-32.144
-
-01.07.1995
-
-Landratsprotokoll nicht elektronisch
-
-16.12.1993
-
-31.866
-
-01.01.1995
-
-Landratsprotokoll nicht elektronisch
-
-20.06.1991
-
-30.699
-
-01.01.1991
-
-Landratsprotokoll nicht elektronisch
-
-28.05.1990
-
-30.427
-
-01.01.1991
-
-Landratsprotokoll nicht elektronisch
-
-13.06.1988
-
-29.694
-
-01.01.1989
-
-25.06.1986
-
-29.316
-
-01.01.1987
-
-23.06.1982
-
-28.154
-
-28.154
-
-05.06.1978
-
-26.802
-
-01.07.1979
 
 1. Januar 1975
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
 woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
 sind. > Mehr
@@ -5036,6 +4908,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+27.01.2011
+
+37.510
+
+01.04.2011
+
+wg. Veranlagungsbehörde
 
 12.03.2009
 
@@ -5140,6 +5020,10 @@ LRV 2004-307
 
 LRV 2004-132
 
+LRV 2007-282
+
+LRV 2005-300
+
 19.06.2003
 
 34.1300
@@ -5148,8 +5032,124 @@ LRV 2004-132
 
 LRV 2003-100
 
-LRV 2007-282
+05.06.2003
 
-LRV 2005-300
+31.1132
+
+01.08.2003
+
+LRV 2002-223
+
+21.06.2001
+
+34.143
+
+01.01.2002
+
+LRV 2000-092
+
+22.02.2001
+
+34.205
+
+01.04.2002
+
+LRV 2000-090
+
+13.12.2000
+
+34.44
+
+01.01.2001
+
+LRV 2000-153
+
+02.11.2000
+
+34.41
+
+01.01.2001
+
+LRV 2000-105
+
+18.05.2000
+
+33.1335
+
+01.01.2001
+
+LRV 1999-025; 1999-025a; L1999-025b
+
+11.03.1999
+
+33.702
+
+01.01.2001
+
+LRV 1997-160
+
+12.03.1995
+
+32.146
+
+01.01.1995
+
+Landratsprotokoll nicht elektronisch
+
+14.12.1994
+
+32.144
+
+01.07.1995
+
+Landratsprotokoll nicht elektronisch
+
+16.12.1993
+
+31.866
+
+01.01.1995
+
+Landratsprotokoll nicht elektronisch
+
+20.06.1991
+
+30.699
+
+01.01.1991
+
+Landratsprotokoll nicht elektronisch
+
+28.05.1990
+
+30.427
+
+01.01.1991
+
+Landratsprotokoll nicht elektronisch
+
+13.06.1988
+
+29.694
+
+01.01.1989
+
+25.06.1986
+
+29.316
+
+01.01.1987
+
+23.06.1982
+
+28.154
+
+28.154
+
+05.06.1978
+
+26.802
+
+01.07.1979
 
 LRV 1995-136
