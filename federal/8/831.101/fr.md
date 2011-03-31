@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Règlement du 31 octobre 1947 sur l'assurance-vieillesse et survivants (RAVS)"
 short: "RAVS"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20110101-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-vieillesse et survivants
 831.101
 
 (RAVS)1
-du 31 octobre 1947 (Etat le 1er janvier 2011)
+du 31 octobre 1947 (Etat le 1er avril 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des
@@ -113,7 +113,7 @@ d.18 le personnel de l’IATA19 et de la SITA20, ainsi que les membres de leur f
 
 2
 
-Association Suisse pour l'échange de personnes dans la coopération internationale
+Association Suisse pour l’échange de personnes dans la coopération internationale
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3710).
 Introduit par le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
@@ -169,7 +169,7 @@ d’assurance-vieillesse et survivants
 
 1 Les personnes affiliées à des institutions officielles étrangères d’assurance-vieillesse et survivants pour lesquelles l’assujettissement à l’assurance constituerait un
 cumul de charges trop lourdes seront exemptées de l’assurance obligatoire par la
-caisse de compensation complémentaire, sur présentation d’une requête.
+caisse de compensation compétente, sur présentation d’une requête.
 2 …24
 
 Art. 425
@@ -3632,7 +3632,7 @@ VII. …
 Art. 79quater 309
 
 Chapitre IV L’organisation
-A. ...
+A. …
 Art. 80310
 Art. 81 et 82311
 
@@ -4963,7 +4963,10 @@ c.
 2 Un forfait annuel de 1200 francs est perçu pour l’utilisation du système d’inter-
 
 rogation de données prévu à l’art. 134quater, al. 3.
-Art. 134octies 402 Ordonnance générale sur les émoluments
+Art. 134octies 402
+
+Ordonnance générale sur les émoluments
+
 Sauf disposition particulière du présent règlement, les dispositions de l’ordonnance
 générale du 8 septembre 2004 sur les émoluments403 s’appliquent.
 
@@ -5076,8 +5079,8 @@ a.
 
 le numéro de l’assuré;
 
-b.415 le numéro du relevé de compte de la personne qui a réglé le compte de ses
-cotisations avec la caisse de compensation ou le numéro d’assuré du conjoint
+b.415 le numéro d’identification des entreprises, le numéro administratif ou le
+numéro du relevé de compte de la personne qui a réglé le compte de ses cotisations avec la caisse de compensation ou le numéro d’assuré du conjoint
 dont le revenu a été partagé;
 c.416 un chiffre-clé indiquant le genre d’inscriptions sur le compte individuel;
 d.417 l’année de cotisations et la durée de cotisations en mois;
@@ -5104,7 +5107,6 @@ l’étranger adressent leur demande à la Caisse suisse de compensation.421
 2 L’assuré peut, dans les trente jours suivant la remise de l’extrait de compte, exiger
 
 de la caisse de compensation la rectification de l’inscription. La caisse de compensation se prononce dans la forme d’une décision.422
-
 413
 414
 415
@@ -5119,8 +5121,8 @@ de la caisse de compensation la rectification de l’inscription. La caisse de c
 Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 668).
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
-(RO 1996 668).
+Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 26 janv. 2011 sur le numéro
+d’identification des entreprises, en vigueur depuis le 1er avril 2011 (RO 2011 533).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 668).
 Nouvelle teneur selon le ch. I de l’O du 5 juillet 1978, en vigueur depuis le 1er janv. 1979
@@ -5210,8 +5212,10 @@ Art. 144430
 
 Contrôle des relevés de compte et des paiements
 
-La caisse de compensation attribue un numéro de relevé de compte à chaque personne tenue de payer des cotisations et de régler son compte avec elle. Elle tient un
-fichier de ces personnes.
+La caisse de compensation communique le numéro d’identification des entreprises
+ou le numéro administratif à chaque personne tenue de payer des cotisations et de
+régler son compte avec elle ou lui attribue un numéro de relevé de compte. Elle tient
+un fichier de ces personnes.
 
 II. …431
 Art. 145 et 146
@@ -5243,22 +5247,23 @@ Besoin d’argent
 1 En temps opportun, la CdC met à la disposition des caisses, en un montant arrondi,
 
 les fonds nécessaires au paiement principal des rentes.
-2 Si les caisses ont besoin de fonds supplémentaires pour le paiement d’autres presta-
-
-tions fondées sur le droit fédéral, elles les demandent à la CdC.
 430
 431
 432
+433
+434
+435
 
-Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135).
+Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 26 janv. 2011 sur le numéro
+d’identification des entreprises, en vigueur depuis le 1er avril 2011 (RO 2011 533).
 Abrogé par le ch. I de l’O du 16 sept. 1998 (RO 1998 2579).
 Nouvelle teneur selon le ch. II 58 de l’O du 1er déc. 1997, en vigueur depuis le
 1er janv. 1998 (RO 1997 2779).
-433 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5631).
-434 Introduit par le ch. I de l’O du 11 août 1976, en vigueur depuis le 1er janv. 1977
+Introduit par le ch. I de l’O du 11 août 1976, en vigueur depuis le 1er janv. 1977
 (RO 1976 1720).
-435 Nouvelle teneur selon le ch. I de l’O du 11 août 1976, en vigueur depuis le 1er janv. 1977
+Nouvelle teneur selon le ch. I de l’O du 11 août 1976, en vigueur depuis le 1er janv. 1977
 (RO 1976 1720).
 
 77
@@ -5267,6 +5272,9 @@ Nouvelle teneur selon le ch. II 58 de l’O du 1er déc. 1997, en vigueur depuis
 
 Assurance-vieillesse et survivants
 
+2 Si les caisses ont besoin de fonds supplémentaires pour le paiement d’autres presta-
+
+tions fondées sur le droit fédéral, elles les demandent à la CdC.
 Art. 149bis 436 Prêts
 En cas de circonstances particulières, des montants prélevés sur le fonds de compensation de l’assurance-vieillesse et survivants peuvent être prêtés aux caisses de compensation pour couvrir momentanément des frais d’administration. Les requêtes en
 vue d’obtenir un tel prêt doivent être adressées à l’office fédéral. Celui-ci peut subordonner son consentement à certaines conditions et exiger des sûretés.
@@ -6644,7 +6652,6 @@ le régime des allocations familiales dans l’agriculture au sens de la LFA541.
 
 rance-chômage régie par la loi du 25 juin 1982 sur l’assurance-chômage542 peuvent
 utiliser le numéro d’assuré prévu par l’ancien droit jusqu’au 31 décembre 2008.
-
 3 Jusqu’au 31 décembre 2008, la CdC attribue le numéro d’assuré prévu par l’ancien
 
 droit en plus du nouveau numéro d’assuré.

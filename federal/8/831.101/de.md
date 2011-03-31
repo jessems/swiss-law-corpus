@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Verordnung vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung (AHVV)"
 short: "AHVV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20110101-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.101
 
 (AHVV)1
-vom 31. Oktober 1947 (Stand am 1. Januar 2011)
+vom 31. Oktober 1947 (Stand am 1. April 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
@@ -3064,8 +3064,11 @@ Art. 61–66246
 
 F.247 Die Hilflosenentschädigung und die Hilfsmittel
 Art. 66bis
+
 Hilflosenentschädigung248
+
 1 Für die Bemessung der Hilflosigkeit ist Artikel 37 Absätze 1, 2 Buchstaben a und b
+
 sowie 3 Buchstaben a–d der Verordnung vom 17. Januar 1961249 über die Invalidenversicherung (IVV) sinngemäss anwendbar.250
 
 244
@@ -4762,9 +4765,9 @@ bei den Bildungsinstitutionen, die mehrheitlich von AHV-beitragspflichtigen
 Personen besucht werden.
 
 Art. 134septies 394 Gebühren
-1
+1 Für
 
-Für die Bekanntgabe und Verifizierung der Versichertennummer nach Artikel 134quater Absatz 2 oder 4 werden folgende Gebühren erhoben:
+die Bekanntgabe und Verifizierung der Versichertennummer nach Artikel 134quater Absatz 2 oder 4 werden folgende Gebühren erhoben:
 
 384
 385
@@ -4908,11 +4911,15 @@ a.
 
 die Versichertennummer;
 
-b.407 die Abrechnungsnummer des Beitragspflichtigen, der über die Beiträge mit
-der Ausgleichskasse abgerechnet hat, oder die Versichertennummer des Ehegatten, dessen Einkommen aufgeteilt worden ist;
+b.407 die
+
+Unternehmens-Identifikationsnummer, die Administrativnummer oder
+die Abrechnungsnummer des Beitragspflichtigen, der die Beiträge mit der
+Ausgleichskasse abgerechnet hat, oder die Versichertennummer des Ehegatten, dessen Einkommen aufgeteilt worden ist;
+
 c.408 eine Schlüsselzahl, welche Auskunft über die Art des Eintrages in das individuelle Konto gibt;
 d.409 das Beitragsjahr und die Beitragsdauer in Monaten;
-e.
+
 401
 402
 403
@@ -4925,7 +4932,6 @@ e.
 
 72
 
-das Jahreseinkommen in Franken;
 Aufgehoben durch Ziff. I des BRB vom 19. Nov. 1965 (AS 1965 1021). Fassung gemäss
 Ziff. I der V vom 7. Nov. 2007, in Kraft seit 1. Juli 2008 (AS 2007 5271).
 Fassung gemäss Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
@@ -4935,8 +4941,7 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3710).
 Fassung gemäss Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
 Fassung gemäss Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
+Fassung gemäss Anhang Ziff. 8 der V vom 26. Jan. 2011 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
 Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
 (AS 1996 668).
 Fassung gemäss Ziff. I der V vom 5. Juli 1978, in Kraft seit 1. Jan. 1979 (AS 1978 1172).
@@ -4944,6 +4949,10 @@ Fassung gemäss Ziff. I der V vom 5. Juli 1978, in Kraft seit 1. Jan. 1979 (AS 1
 831.101
 
 AHVV
+
+e.
+
+das Jahreseinkommen in Franken;
 
 f.410 die für die Festsetzung der Betreuungsgutschrift notwendigen Angaben.
 2 Die Eintragungen auf den individuellen Konten sind auf einer Liste aufzuzeichnen
@@ -4979,15 +4988,13 @@ Umfang der Zahlung und Abrechnung
 Beitragspflichtigen als Versichertem oder als Arbeitgeber zu leistenden Beiträge,
 einschliesslich der Verwaltungskostenbeiträge. Mit den Beiträgen sind in der Regel
 die Renten zu verrechnen, auf die der Beitragspflichtige in der Abrechnungsperiode
-selbst Anspruch hatte oder die er in dieser Zeit seinen Arbeitnehmern ausbezahlt
-hat.416
+
 410
 411
 412
 413
 414
 415
-416
 
 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
 (AS 1996 668).
@@ -5000,8 +5007,6 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3710).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3710).
-Fassung gemäss Ziff. I des BRB vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966
-(AS 1965 1021).
 
 73
 
@@ -5009,10 +5014,12 @@ Fassung gemäss Ziff. I des BRB vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966
 
 Alters- und Hinterlassenenversicherung
 
+selbst Anspruch hatte oder die er in dieser Zeit seinen Arbeitnehmern ausbezahlt
+hat.416
 2 Sind einer Ausgleichskasse weitere Aufgaben im Sinne von Artikel 63 Absatz 4
 
 AHVG übertragen worden, so können die hierfür erforderlichen Beiträge und auszurichtenden Leistungen mit Bewilligung des Bundesamtes in die Abrechnung einbezogen werden, soweit dadurch die Abrechnung nicht erschwert wird.
-3 ... 417
+3 … 417
 
 Art. 143418
 
@@ -5029,20 +5036,13 @@ Art. 144422
 
 Abrechnungs- und Zahlungskontrolle
 
-Die Ausgleichskasse teilt jedem mit ihr abrechnenden Beitragspflichtigen eine Abrechnungsnummer zu. Sie führt ein Register dieser Beitragspflichtigen.
+Die Ausgleichskasse teilt jedem mit ihr abrechnenden Beitragspflichtigen die Unternehmens-Identifikationsnummer oder die Administrativnummer mit oder teilt ihm
+eine Abrechnungsnummer zu. Sie führt ein Register dieser Beitragspflichtigen.
 
 II. …423
 Art. 145–146
 
-III. Geldverkehr der Ausgleichskassen
-Art. 147
-
-Grundsatz
-
-1 Der Zahlungsverkehr der Ausgleichskassen ist soweit möglich über ein Post- oder
-
-Bankkonto abzuwickeln.424
-
+416
 417
 418
 419
@@ -5050,10 +5050,11 @@ Bankkonto abzuwickeln.424
 421
 422
 423
-424
 
 74
 
+Fassung gemäss Ziff. I des BRB vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966
+(AS 1965 1021).
 Aufgehoben durch Ziff. I der V vom 17. Juni 1985 (AS 1985 913).
 Fassung gemäss Ziff. I des BRB vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966
 (AS 1965 1021).
@@ -5063,15 +5064,21 @@ Fassung gemäss Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2629).
 Eingefügt durch Ziff. I 1 der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
 (AS 1972 2507).
-Fassung gemäss Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
+Fassung gemäss Anhang Ziff. 8 der V vom 26. Jan. 2011 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
 Aufgehoben durch Ziff. I der V vom 16. Sept. 1998 (AS 1998 2579).
-Fassung gemäss Ziff. II 58 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2779).
 
 831.101
 
 AHVV
 
+III. Geldverkehr der Ausgleichskassen
+Art. 147
+
+Grundsatz
+
+1 Der Zahlungsverkehr der Ausgleichskassen ist soweit möglich über ein Post- oder
+
+Bankkonto abzuwickeln.424
 2 Die Ausgleichskassen sollen Barmittel nur soweit vorrätig halten, als dies nach den
 
 Verhältnissen zur Bestreitung kleiner Ausgaben nötig ist.
@@ -5101,22 +5108,21 @@ der Alters- und Hinterlassenenversicherung gewährt werden. Entsprechende Gesuch
 sind an das Bundesamt zu richten. Dieses kann an die Bewilligung Bedingungen
 knüpfen und Sicherstellung verlangen.
 
-IV. Buchführung der Ausgleichskassen
-Art. 150
-
-Grundsatz
-
-Die Buchhaltung der Ausgleichskasse hat den gesamten Abrechnungs- und Zahlungsverkehr sowie die Betriebsrechnung zu umfassen und jederzeit über alle Forderungs- und Schuldverhältnisse der Ausgleichskasse Aufschluss zu geben.
-
+424
 425
+426
+427
+428
 
+Fassung gemäss Ziff. II 58 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2779).
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5631).
-426 Eingefügt durch Ziff. I der V vom 11. Aug. 1976, in Kraft seit 1. Jan. 1977
+Eingefügt durch Ziff. I der V vom 11. Aug. 1976, in Kraft seit 1. Jan. 1977
 (AS 1976 1720).
-427 Fassung gemäss Ziff. I der V vom 11. Aug. 1976, in Kraft seit 1. Jan. 1977
+Fassung gemäss Ziff. I der V vom 11. Aug. 1976, in Kraft seit 1. Jan. 1977
 (AS 1976 1720).
-428 Eingefügt durch Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
+Eingefügt durch Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
 (AS 1951 394).
 
 75
@@ -5125,6 +5131,12 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 
 Alters- und Hinterlassenenversicherung
 
+IV. Buchführung der Ausgleichskassen
+Art. 150
+
+Grundsatz
+
+Die Buchhaltung der Ausgleichskasse hat den gesamten Abrechnungs- und Zahlungsverkehr sowie die Betriebsrechnung zu umfassen und jederzeit über alle Forderungs- und Schuldverhältnisse der Ausgleichskasse Aufschluss zu geben.
 Art. 151429
 Art. 152430
 
@@ -5153,15 +5165,6 @@ Die Ausgleichskassen reichen jeweils bis zum 20. des folgenden Monats der Zentra
 diese umfasst die Monatsbilanzen und Betriebsrechnungen der Monate Januar bis
 und mit Dezember.
 
-V. Aktenaufbewahrung
-Art. 156
-1 Die Akten der Ausgleichskassen sind geordnet und derart aufzubewahren, dass
-
-Unbefugte keine Einsicht in sie nehmen können.
-2 Das Bundesamt kann nähere Vorschriften über die Aktenaufbewahrung sowie über
-
-die Ablieferung oder Vernichtung alter Akten erlassen.
-
 429
 430
 
@@ -5179,6 +5182,15 @@ Fassung gemäss Ziff. I der V vom 13. Sept. 1995, in Kraft seit 1. Jan. 1996
 831.101
 
 AHVV
+
+V. Aktenaufbewahrung
+Art. 156
+1 Die Akten der Ausgleichskassen sind geordnet und derart aufzubewahren, dass
+
+Unbefugte keine Einsicht in sie nehmen können.
+2 Das Bundesamt kann nähere Vorschriften über die Aktenaufbewahrung sowie über
+
+die Ablieferung oder Vernichtung alter Akten erlassen.
 
 K. Die Deckung der Verwaltungskosten
 Art. 157434
@@ -5221,10 +5233,6 @@ c.
 einer Entschädigung ausgenommen sind Schadenfälle, die mittels Vergleich
 abgeschlossen wurden.
 
-2 Das Bundesamt für Sozialversicherungen wird mit dem Vollzug und der Kontrolle
-
-beauftragt.
-
 434
 435
 
@@ -5240,6 +5248,10 @@ Fassung gemäss Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
 831.101
 
 Alters- und Hinterlassenenversicherung
+
+2 Das Bundesamt für Sozialversicherungen wird mit dem Vollzug und der Kontrolle
+
+beauftragt.
 
 L. Kassenrevisionen und Arbeitgeberkontrollen
 I. Kassenrevisionen
@@ -5289,14 +5301,11 @@ Grundsatz
 
 periodische Arbeitgeberkontrolle gemäss Artikel 68 Absatz 2 erster Satz
 AHVG ist an Ort und Stelle durchzuführen.440
-
 438
 
 Fassung gemäss Ziff. I der V vom 21. Aug. 1991, in Kraft seit 1. Jan. 1992
 (AS 1991 2110).
 439 Fassung gemäss Ziff. I des BRB vom 30. Dez. 1953 (AS 1954 219).
-440 Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5125).
 
 78
 
@@ -5345,12 +5354,15 @@ AHVG erfüllen (im Folgenden externe Revisionsstellen genannt), zu revidieren.
 können durch besondere Abteilungen der Ausgleichskassen (im folgenden interne
 Revisionsstellen genannt) revidiert werden.
 
+440
 441
 442
 443
 444
 445
 
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5125).
 Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5125).
 Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
