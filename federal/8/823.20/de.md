@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/231"
 title: "Bundesgesetz vom 8. Oktober 1999 über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne (Entsendegesetz, EntsG)"
 short: "EntsG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20070101-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Arbeitnehmer und flankierende Massnahmen
 
 (Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen
 und Arbeitnehmer)
-vom 8. Oktober 1999 (Stand am 1. Januar 2007)
+vom 8. Oktober 1999 (Stand am 1. April 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 110 Absatz 1 Buchstaben a und b der Bundesverfassung1,
@@ -45,7 +45,9 @@ in einer Niederlassung oder einem Betrieb arbeiten, der zur Unternehmensgruppe d
 2 Der
 
 Begriff der Arbeitnehmerin und des Arbeitnehmers bestimmt sich nach
-schweizerischem Recht (Art. 319 ff. Obligationenrecht, OR3). Wer sich auf selbständige Erwerbstätigkeit beruft, hat diese gegenüber den zuständigen Kontrollorganen auf Verlangen nachzuweisen.4
+schweizerischem Recht (Art. 319 ff. Obligationenrecht, OR3). Wer sich auf selbständige Erwerbstätigkeit beruft, hat diese gegenüber den zuständigen Kontrollorganen
+auf Verlangen nachzuweisen.4
+
 Art. 2
 
 Minimale Arbeits- und Lohnbedingungen
@@ -68,7 +70,7 @@ Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die ne
 EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
 EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
 flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
-(AS 2006 979 994; BBl 2004 5891 6565).
+(AS 2006 979; BBl 2004 5891 6565).
 
 1
 
@@ -133,21 +135,21 @@ Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die ne
 EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
 EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
 flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
-(AS 2006 979 994; BBl 2004 5891 6565).
+(AS 2006 979; BBl 2004 5891 6565).
 Eingefügt durch Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
 Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
 EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
 EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
 flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
-(AS 2006 979 994; BBl 2004 5891 6565).
+(AS 2006 979; BBl 2004 5891 6565).
 Eingefügt durch Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
 Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
 EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
 EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
 flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
-(AS 2006 979 994; BBl 2004 5891 6565).
+(AS 2006 979; BBl 2004 5891 6565).
 
-In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - BG
+In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer. BG
 
 823.20
 
@@ -213,7 +215,7 @@ Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die ne
 EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
 EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
 flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
-(AS 2006 979 994; BBl 2004 5891 6565).
+(AS 2006 979; BBl 2004 5891 6565).
 
 3
 
@@ -290,9 +292,9 @@ Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die ne
 EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
 EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
 flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
-(AS 2006 979 994; BBl 2004 5891 6565).
+(AS 2006 979; BBl 2004 5891 6565).
 
-In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - BG
+In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer. BG
 
 823.20
 
@@ -326,8 +328,9 @@ platz und den Verwaltungsräumen gewähren.
 
 über die Auferlegung von Kontrollkosten vor, so gelten die entsprechenden Bestimmungen auch für Arbeitgeber, die Arbeitnehmerinnen und Arbeitnehmer in die
 Schweiz entsenden. In diesem Fall ist Artikel 9 Absatz 2 Buchstabe c nicht anwendbar.12
-5 Bundesrat und Kantone regeln die Entschädigung der Organe, die mit der Kontrolle der Gesetzesanwendung betraut sind.
+5 Bundesrat und Kantone regeln die Entschädigung der Organe, die mit der Kon-
 
+trolle der Gesetzesanwendung betraut sind.
 Art. 7a13
 
 Inspektoren
@@ -350,13 +353,13 @@ Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die ne
 EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
 EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
 flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
-(AS 2006 979 994; BBl 2004 5891 6565).
+(AS 2006 979; BBl 2004 5891 6565).
 Eingefügt durch Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
 Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
 EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
 EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
 flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
-(AS 2006 979 994; BBl 2004 5891 6565).
+(AS 2006 979; BBl 2004 5891 6565).
 SR 220
 
 5
@@ -390,6 +393,12 @@ zusammen, soweit dies zur Erfüllung ihrer Aufgabe notwendig ist.
 arbeiten, um über die grenzüberschreitende Beschäftigung von Arbeitnehmerinnen
 und Arbeitnehmern Informationen auszutauschen, die Verstösse gegen dieses Gesetz
 verhindern.
+4 Die Arbeitslosenkassen informieren die kantonalen tripartiten Kommissionen nach
+
+Artikel 360b OR15 sowie die mit der Durchsetzung eines allgemeinverbindlich
+erklärten Gesamtarbeitsvertrags betrauten paritätischen Organe über Feststellungen,
+die sie im Rahmen ihrer Tätigkeit machen und die Anhaltspunkte für eine
+Verletzung der orts- und berufsüblichen Lohn- und Arbeitsbedingungen sind.16
 Art. 9
 
 Sanktionen
@@ -403,36 +412,43 @@ a.
 
 bei geringfügigen Verstössen gegen Artikel 2 und bei Verstössen gegen
 die Artikel 3 und 6 eine Verwaltungsbusse bis 5000 Franken aussprechen;
-Artikel 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197415 ist anwendbar;
+Artikel 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197417 ist anwendbar;
 
-b.16 bei Verstössen gegen Artikel 2, die nicht geringfügig sind, bei Verstössen im
-Sinne von Artikel 12 Absatz 1 oder bei Nichtbezahlung rechtskräftiger Bussen dem betreffenden Arbeitgeber verbieten, während ein bis fünf Jahren in
-der Schweiz seine Dienste anzubieten;
-c.
+b.18 bei Verstössen gegen Artikel 2, die nicht geringfügig sind, bei Verstössen im
+Sinne von Artikel 12 Absatz 1 oder bei Nichtbezahlung rechtskräftiger Bus-
 
 15
 16
+17
+18
 
 6
 
-dem fehlbaren Arbeitgeber die Kontrollkosten ganz oder teilweise auferlegen.
-
+SR 220
+Eingefügt durch Ziff. II 2 des BG vom 19. März 2010, in Kraft seit 1. April 2011
+(AS 2011 1167; BBl 2008 7733).
 SR 313.0
 Fassung gemäss Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
 Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
 EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
 EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
 flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
-(AS 2006 979 994; BBl 2004 5891 6565).
+(AS 2006 979; BBl 2004 5891 6565).
 
-In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - BG
+In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer. BG
 
 823.20
 
-3 Die Behörde, die eine Sanktion ausspricht, stellt der zuständigen Bundesbehörde17
+sen dem betreffenden Arbeitgeber verbieten, während ein bis fünf Jahren in
+der Schweiz seine Dienste anzubieten;
+c.
 
-eine Kopie ihres Entscheides zu. Diese führt eine Liste der Arbeitgeber, die Gegenstand einer rechtskräftigen Sanktion gewesen sind. Diese Liste ist öffentlich.18
-Art. 1019
+dem fehlbaren Arbeitgeber die Kontrollkosten ganz oder teilweise auferlegen.
+
+3 Die Behörde, die eine Sanktion ausspricht, stellt der zuständigen Bundesbehörde19
+
+eine Kopie ihres Entscheides zu. Diese führt eine Liste der Arbeitgeber, die Gegenstand einer rechtskräftigen Sanktion gewesen sind. Diese Liste ist öffentlich.20
+Art. 1021
 Art. 11
 
 Klagerecht
@@ -445,7 +461,7 @@ Strafbestimmungen
 
 1 Mit Busse bis zu 40 000 Franken wird bestraft, sofern nicht ein mit höherer Strafe
 
-bedrohtes Vergehen des Strafgesetzbuches20 vorliegt, wer:
+bedrohtes Vergehen des Strafgesetzbuches22 vorliegt, wer:
 a.
 
 in Verletzung der Auskunftspflicht wissentlich falsche Auskünfte erteilt oder
@@ -463,21 +479,14 @@ Strafe bedrohtes Verbrechen oder Vergehen des Strafgesetzbuches vorliegt, wer in
 seiner Funktion als Arbeitgeber einer Arbeitnehmerin oder einem Arbeitnehmer die
 in Artikel 2 genannten Mindestbedingungen systematisch und in gewinnsüchtiger
 Absicht nicht garantiert.
-4 Die Artikel 70–72 des Strafgesetzbuchs sind anwendbar.21
-
-Art. 13
-
-Strafverfolgung
-
-Strafbare Handlungen gegen dieses Gesetz werden von den Kantonen verfolgt und
-beurteilt.
-
-17
-18
+4 Die Artikel 70–72 des Strafgesetzbuchs sind anwendbar.23
 
 19
 20
+
 21
+22
+23
 
 Gegenwärtig Staatssekretariat für Wirtschaft (SECO).
 Satz eingefügt durch Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
@@ -485,23 +494,29 @@ Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die ne
 EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
 EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
 flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
-(AS 2006 979 994; BBl 2004 5891 6565).
+(AS 2006 979; BBl 2004 5891 6565).
 Aufgehoben durch Anhang Ziff. 102 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 SR 311.0
 Fassung gemäss Art. 334 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 
 7
 
 823.20
-Art. 14
+Art. 13
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
+Strafverfolgung
+
+Strafbare Handlungen gegen dieses Gesetz werden von den Kantonen verfolgt und
+beurteilt.
+Art. 14
+
 Aufsicht über den Vollzug
 
-Die zuständige Bundesbehörde22 beaufsichtigt den Vollzug dieses Gesetzes. Sie
+Die zuständige Bundesbehörde24 beaufsichtigt den Vollzug dieses Gesetzes. Sie
 kann den Kontrollorganen nach Artikel 7 Weisungen erteilen.
 Art. 15
 
@@ -510,81 +525,39 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten dieses Gesetzes; es gilt so lange das
 
-Abkommen vom 21. Juni 199923 zwischen der Schweizerischen Eidgenossenschaft
+Abkommen vom 21. Juni 199925 zwischen der Schweizerischen Eidgenossenschaft
 einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit in Kraft ist.
-Datum des Inkrafttretens:24
+Datum des Inkrafttretens:26
 Anhang Ziff. 2 (Art. 360b und 360c OR): 1. Juni 2003
 alle übrigen Bestimmungen: 1. Juni 2004
 
-22
-23
 24
+25
+26
 
 8
 
 Gegenwärtig Staatssekretariat für Wirtschaft (SECO).
 SR 0.142.112.681
-BRB vom 14. Mai 2003 (AS 2003 1375).
+BRB vom 14. Mai 2003
+
+In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer. BG
 
 823.20
-
-In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - BG
-
 Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
+...27
 
-1. Bundesgesetz vom 18. Dezember 198725 über das Internationale
-Privatrecht
-Ingress
-...
-Art. 115 Absatz 3
-...
+27
 
-2. Obligationenrecht26
-Art. 360a
-...
-Art. 360b
-...
-Art. 360c
-...
-Art. 360d
-...
-Art. 360e
-...
-Art. 360f
-...
-
-25
-26
-
-SR 291. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+Die Änderungen können unter AS 2003 1370 konsultiert werden.
 
 9
 
 823.20
 
-Arbeitsmarkt und Arbeitsbeschaffung
-
-3. Bundesgesetz vom 28. September 195627
-über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
-Ingress
-...
-Art. 1 Randtitel
-...
-Art. 1a
-...
-Art. 2 Ziff. 3bis
-...
-Art. 6
-...
-Art. 20 Abs. 2
-...
-
-27
-
 10
 
-SR 221.215.311. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+Arbeitsmarkt und Arbeitsbeschaffung
