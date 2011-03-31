@@ -4,8 +4,8 @@ sr: "811.117.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/668"
 title: "Ordonnance du 15 octobre 2008 concernant le registre des professions médicales universitaires (Ordonnance concernant le registre LPMéd)"
 lang: "fr"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/668/20081101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-668-20081101-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/668/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-668-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ universitaires
 811.117.3
 
 (Ordonnance concernant le registre LPMéd)
-du 15 octobre 2008 (Etat le 1er novembre 2008)
+du 15 octobre 2008 (Etat le 1er avril 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 51, al. 5, de la loi fédérale du 23 juin 2006 sur les professions médicales
@@ -209,8 +209,9 @@ la mention «radié» selon l’art. 54, al. 1 et 2, LPMéd et la date de la men
 
 c.
 
-la date du décès.
+la date du décès;
 
+d. 4 le numéro d’identification des entreprises.
 Art. 6
 
 Organisations de formation postgrade
@@ -226,7 +227,7 @@ la LPMéd, autre);
 b.
 
 titres postgrades fédéraux visés aux annexes 1 et 2 de l’ordonnance du
-27 juin 2007 concernant les diplômes, la formation universitaire, la formation postgrade et l’exercice des professions médicales universitaires4;
+27 juin 2007 concernant les diplômes, la formation universitaire, la formation postgrade et l’exercice des professions médicales universitaires5;
 
 c.
 
@@ -235,22 +236,34 @@ date et lieu d’établissement du titre postgrade.
 2 L’organisation de formation postgrade des médecins est responsable de l’inscrip-
 
 tion des qualifications postgrades de droit privé, nécessaires à la facturation des
-prestations, selon la LAMal5, ainsi que leur date de délivrance, selon l’annexe 2.
+prestations, selon la LAMal6, ainsi que leur date de délivrance, selon l’annexe 2.
 3 Les organisations de formation postgrade qui le souhaitent peuvent enregistrer
 
 d’autres qualifications postgrades de droit privé.
+
+3
+4
+5
+6
+
+L’abréviation «GLN» signifie «Global Location Number».
+Introduite par le ch. 6 de l’annexe à l’O du 26 janv. 2011 sur le numéro d’identification
+des entreprises, en vigueur depuis le 1er avril 2011 (RO 2011 533).
+RS 811.112.0
+RS 832.10
+
+3
+
+811.117.3
 Art. 7
+
+Professions sanitaires
 
 Cantons
 
 1 Les autorités cantonales compétentes inscrivent dans le registre les données sui-
 
 vantes concernant les autorisations de pratiquer à titre indépendant:
-
-3
-4
-5
-
 a.
 
 le canton qui a octroyé l’autorisation de pratiquer;
@@ -259,19 +272,9 @@ b.
 
 la base légale en vertu de laquelle l’autorisation de pratiquer a été octroyée;
 
-L’abréviation «GLN» signifie «Global Location Number».
-RS 811.112.0
-RS 832.10
-
-3
-
-811.117.3
-
-Professions sanitaires
-
 c.
 
-le statut de l'autorisation de pratiquer (autorisation octroyée, pas d’autorisation, déclaration de départ), avec la date correspondante;
+le statut de l’autorisation de pratiquer (autorisation octroyée, pas d’autorisation, déclaration de départ), avec la date correspondante;
 
 d.
 
@@ -301,7 +304,7 @@ de fin des restrictions ou des charges;
 i.
 
 le droit ou non pour une personne exerçant une profession médicale de dispenser des médicaments selon l’art. 22, al. 4, de l’ordonnance du 29 mai
-1996 sur les stupéfiants et les substances psychotropes (OStup)6;
+1996 sur les stupéfiants et les substances psychotropes (OStup)7;
 
 j.
 
@@ -334,14 +337,18 @@ pratiquer en vertu de la législation cantonale.
 3 Elles déclarent à l’OFSP les données sensibles suivantes concernant les personnes
 
 exerçant une profession médicale à titre indépendant:
+a.
 
-6
+7
 
 4
 
-a.
-
 la restriction à l’autorisation, le retrait ou le refus de l’autorisation de pratiquer ainsi que date et motif de la restriction, du retrait ou du refus;
+RS 812.121.1
+
+O concernant le registre LPMéd
+
+811.117.3
 
 b.
 
@@ -358,12 +365,6 @@ le blâme, la date et le motif du blâme;
 e.
 
 la condamnation à une amende, le montant, la date et le motif de l’amende;
-
-RS 812.121.1
-
-O concernant le registre LPMéd
-
-811.117.3
 
 f.
 
@@ -514,9 +515,10 @@ Art. 19
 
 Utilisation des données à d’autres fins
 
-1 L’OFSP met les données publiques du registre des professions médicales à la
+1 L’OFSP met les données publiques du registre des professions médicales et la date
 
-disposition de l’Office fédéral de la statistique via l’interface standard.
+de naissance des personnes relevant des professions médicales à la disposition de
+l’Office fédéral de la statistique via l’interface standard. 8
 2 Il peut également mettre les données du registre des professions médicales à la
 
 disposition d’autres organes chargés de l’exécution de la loi sur l’assurance-maladie
@@ -530,9 +532,9 @@ Mesures techniques et organisationnelles
 mesures organisationnelles et techniques selon les dispositions en matière de protection des données pour que les données personnelles dont ils sont responsables ne
 puissent pas être perdues, ni traitées, consultées ou utilisées par des personnes non
 autorisées.
-2 La sécurité des données est assurée conformément aux dispositions de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données7, aux
+2 La sécurité des données est assurée conformément aux dispositions de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données9, aux
 dispositions de la section relative à la sécurité informatique de l’ordonnance du
-26 septembre 2003 sur l’informatique dans l’administration fédérale8 et aux recommandations de l’Unité de stratégie informatique de la Confédération.
+26 septembre 2003 sur l’informatique dans l’administration fédérale10 et aux recommandations de l’Unité de stratégie informatique de la Confédération.
 
 Section 5
 
@@ -542,9 +544,12 @@ Art. 21
 Quiconque nuira au fonctionnement du registre des professions médicales sera puni
 d’une amende allant jusqu’à 10 000 francs.
 
-7
 8
+9
+10
 
+Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 26 janv. 2011 sur le numéro
+d’identification des entreprises, en vigueur depuis le 1er avril 2011 (RO 2011 533).
 RS 235.11
 RS 172.010.58
 
@@ -584,8 +589,29 @@ Lecture
 Pas d’accès
 Contenu obligatoire
 Contenu facultatif
+Annonce par le registre des professions médicales
 
 9
+
+11
+
+Assureurs maladie
+Institut suisse des produits thérapeutiques
+Population en Suisse et à l’étranger
+Office fédéral de la statistique (registre IDE)
+
+Commission des professions médicales
+Office fédéral de la santé publique
+Fédération des médecins suisses
+Société suisse des pharmaciens
+Société suisse d’odonto-stomatologie
+Association Suisse des Chiropraticiens
+Société des vétérinaires suisses
+Autorités cantonales/tous les offices cantonaux compétents pour l’octroi de l’autorisation de pratiquer
+Toutes les personnes inscrites dans le registre des professions médicales
+
+Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 26 janv. 2011 sur le numéro d’identification des entreprises, en vigueur depuis le 1er avril 2011
+(RO 2011 533).
 
 MEBEKO
 OFSP
@@ -600,20 +626,7 @@ médicales
 Assureurs
 Institut
 Public
-
-Assureurs maladie
-Institut suisse des produits thérapeutiques
-Population en Suisse et à l’étranger
-
-Commission des professions médicales
-Office fédéral de la santé publique
-Fédération des médecins suisses
-Société suisse des pharmaciens
-Société suisse d’odonto-stomatologie
-Association Suisse des Chiropraticiens
-Société des vétérinaires suisses
-Autorités cantonales/tous les offices cantonaux compétents pour l’octroi de l’autorisation de pratiquer
-Toutes les personnes inscrites dans le registre des professions médicales
+OFS
 
 Fournisseurs de données et utilisateurs:
 
@@ -623,6 +636,7 @@ C
 Vide
 X
 Y
+M
 
 Légende:
 
@@ -630,21 +644,17 @@ Droits et devoirs
 
 O concernant le registre LPMéd
 
-Annexe 1
+Annexe 111
 (art. 8)
 
 811.117.3
 
 10
 
-9
-10
-11
 12
 13
 
-A9
-A
+A12
 A
 A
 A
@@ -656,7 +666,6 @@ A
 
 A
 
-X
 X
 X
 
@@ -680,9 +689,7 @@ A
 
 A
 
-A
-
-A10
+A13
 A
 A
 A
@@ -693,10 +700,6 @@ A
 OFSP
 
 C
-
-C
-
-A11
 
 C
 
@@ -728,8 +731,6 @@ B
 
 FMH
 
-A12
-
 C
 
 C
@@ -745,8 +746,6 @@ B
 B
 
 SSO
-
-A13
 
 C
 
@@ -772,8 +771,6 @@ C
 
 C
 
-C
-
 B
 B
 B
@@ -781,8 +778,6 @@ B
 B
 
 SVS
-
-B
 
 B
 
@@ -807,8 +802,6 @@ B
 B
 
 B
-
-B
 B
 B
 B
@@ -820,8 +813,6 @@ Personnes
 relevant des
 professions
 médicales
-
-C
 
 B
 
@@ -839,11 +830,24 @@ B
 
 Assureurs
 
+B
+
+B
+
+B
+
+C
+
+B
+B
+B
+B
+B
+
+Institut
+
 La MEBEKO saisit les données personnelles des nouvelles personnes relevant des professions médicales.
 L’OFSP saisit les données personnelles des personnes relevant des professions médicales déjà en activité dont le diplôme date d’avant 1984.
-L’organisation de formation postgrade FMH saisit les titres postgrades fédéraux.
-L’organisation de formation postgrade SSO saisit les titres postgrades fédéraux.
-L’organisation de formation postgrade ASC saisit les titres postgrades fédéraux.
 
 Prénom(s), nom, nom(s) antérieur(s)
 Date de naissance
@@ -851,44 +855,29 @@ Sexe
 Langue de correspondance
 Lieu(x) d’origine et nationalité(s)
 Numéro d’assuré AVS
-Genre de diplôme (diplôme fédéral, diplôme
-reconnu ou équivalent selon la LPMéd, autre)
-Diplôme fédéral, date d’établissement du
-diplôme, lieu et pays où le diplôme a été délivré
-Diplôme étranger reconnu, date d’établissement
-du diplôme, lieu et pays où le diplôme a été
-délivré, date de la reconnaissance par la Suisse
+Genre de diplôme (diplôme fédéral,
+diplôme reconnu ou équivalent selon la
+LPMéd, autre)
+Diplôme fédéral, date d’établissement
+du diplôme, lieu et pays où le diplôme a
+été délivré
+Diplôme étranger reconnu, date
+d’établissement du diplôme, lieu et pays
+où le diplôme a été délivré, date de la
+reconnaissance par la Suisse
 Pour les diplômes visés à l’art. 36, al. 3,
 LPMéd, certificat d’équivalence, date
-d’établissement du diplôme, lieu et pays où le
-diplôme a été délivré, date du certificat
-d’équivalence octroyé par la Suisse
-Genre de titre postgrade (titre postgrade fédéral,
-reconnu, équivalent ou autre)
+d’établissement du diplôme, lieu et pays
+où le diplôme a été délivré, date du
+certificat d’équivalence octroyé par la
+Suisse
 
-Champs de données du registre des professions médicales
+Champs de données du registre des professions
+médicales
 
 Fournisseur de données responsable
 
 Professions sanitaires
-
-C
-
-B
-
-B
-
-B
-
-C
-
-B
-B
-B
-B
-B
-
-Institut
 
 C
 
@@ -903,13 +892,24 @@ C
 C
 
 Public
+
+C/M
+
+C/M
+C/M
+
+OFS
 
 811.117.3
 
 11
 
 14
+15
+16
+17
 
+A
 A
 
 A
@@ -919,10 +919,8 @@ C
 C
 C
 C
-C
-C
 
-C
+X
 
 X
 
@@ -930,10 +928,6 @@ X
 X
 X
 X
-X
-X
-Y
-
 X
 
 MEBEKO
@@ -942,15 +936,11 @@ X
 
 Contenu
 
-B
-
-B
-
-B
-
 A
 A
 B
+
+A
 
 A
 
@@ -962,27 +952,11 @@ A
 
 OFSP
 
-A
-
-A
-
-A
-
 B
 B
 A
 
 C
-
-C
-
-C
-
-FMH
-
-A
-
-A
 
 C
 
@@ -994,16 +968,17 @@ C
 
 C
 
+C
+
+C
+
+A14
 C
 
 Pharma
 Suisse
 
-A
-
-A
-
-C
+FMH
 
 B
 B
@@ -1014,15 +989,11 @@ C
 C
 
 C
+
+A15
 
 SSO
 
-A
-
-C
-
-C
-
 B
 B
 A
@@ -1032,17 +1003,15 @@ C
 C
 
 C
+
+A16
 
 ASC
 
-A
-
-A
-
+B
+B
 C
 
-B
-B
 C
 
 C
@@ -1053,47 +1022,10 @@ C
 
 SVS
 
-Les personnes relevant des professions médicales peuvent consulter uniquement les données les concernant.
-
-Titre postgrade étranger reconnu selon l’art. 21,
-al. 1, LPMéd, date d’établissement du titre, lieu
-et pays où le titre a été délivré, date de la
-reconnaissance du titre par la Suisse
-Pour les titres visés à l’art. 36, al. 3, LPMéd,
-certificat d’équivalence, date d’établissement
-du titre, lieu et pays où le titre a été délivré, date
-du certificat d’équivalence octroyé par la Suisse
-Numéro d’identification des personnes relevant
-des professions médicales (GLN)
-Existence de données sensibles selon l’art. 7,
-al. 3 (oui/non)
-Mention « radié » et date de la mention
-Date de décès
-Titre postgrade fédéral, date d’établissement du
-titre, lieu et pays où le titre a été délivré
-Certificat de formation complémentaire de droit
-privé selon l’annexe 2 et date de délivrance
-Titre ou certificat de formation postgrade de
-droit privé selon la règlementation pour la
-formation postgraduée (RFP) et date de
-délivrance
-Certificat de formation approfondie de droit
-privé selon la RFP et date de délivrance
-
-Champs de données du registre des professions médicales
-
-Fournisseur de données responsable
-
-O concernant le registre LPMéd
-
-B
-
-B
-
-B
-
 B
 B
+B
+
 B
 
 B
@@ -1106,17 +1038,46 @@ B
 
 Cantons
 
-B
+L’organisation de formation postgrade FMH saisit les titres postgrades fédéraux.
+L’organisation de formation postgrade SSO saisit les titres postgrades fédéraux.
+L’organisation de formation postgrade ASC saisit les titres postgrades fédéraux.
+Les personnes relevant des professions médicales peuvent consulter uniquement les données les concernant.
+
+Genre de titre postgrade (titre postgrade
+fédéral, reconnu, équivalent ou autre)
+Titre postgrade étranger reconnu selon
+l’art. 21, al. 1, LPMéd, date d’établissement du titre, lieu et pays où le titre a
+été délivré, date de la reconnaissance du
+titre par la Suisse
+Pour les titres visés à l’art. 36, al. 3,
+LPMéd, certificat d’équivalence, date
+d’établissement du titre, lieu et pays où
+le titre a été délivré, date du certificat
+d’équivalence octroyé par la Suisse
+Numéro d’identification des personnes
+relevant des professions médicales
+(GLN)
+Existence de données sensibles selon
+l’art. 7, al. 3 (oui/non)
+Mention «radié» et date de la mention
+Date de décès
+Titre postgrade fédéral, date d’établissement du titre, lieu et pays où le titre a
+été délivré
+
+Champs de données du registre des professions
+médicales
+
+Fournisseur de données responsable
+
+O concernant le registre LPMéd
 
 B
 
 B
 
-B
+C17
 
 B
-
-C14
 
 B
 
@@ -1130,12 +1091,6 @@ professions
 médicales
 
 B
-
-B
-
-B
-
-B
 B
 B
 
@@ -1144,15 +1099,11 @@ B
 B
 
 B
+
+C
 
 Assureurs
 
-C
-
-C
-
-C
-
 B
 B
 C
@@ -1162,6 +1113,8 @@ B
 B
 
 B
+
+C
 
 Institut
 
@@ -1173,67 +1126,54 @@ C
 
 C
 
-C
-
-C
-
-C
-
 Public
+
+C/M
+
+OFS
 
 811.117.3
 
 12
 
-15
+18
+
+C
+C
 
 C
 C
 C
 C
-
 C
 
-C
-C
-C
-C
-C
 C
 
 Y
-X
-X/Y15
 
+Y
+Y
+Y
 X
+X/Y18
 
-X
-X
-X
-X
-X
 X
 
 MEBEKO
 
-Y
+X
 
 Contenu
 
 B
 
 B
-
 B
 
 B
 
 B
-B
 
-B
-
-B
 B
 
 B
@@ -1245,18 +1185,13 @@ OFSP
 B
 
 B
-
-B
-
-B
-
-B
-B
-
-B
-
-B
 C
+
+A
+
+A
+
+A
 
 A
 
@@ -1267,22 +1202,17 @@ FMH
 B
 
 B
-
-B
-
-B
-
-B
-B
-
-B
-
-B
 C
 
 A
 
 A
+
+A
+
+A
+
+C
 
 Pharma
 Suisse
@@ -1290,42 +1220,32 @@ Suisse
 B
 
 B
-
-B
-
-B
-
-B
-B
-
-B
-
-B
 C
 
 C
 
 A
 
+A
+
+A
+
+C
+
 SSO
 
 B
 
 B
-
-B
-
-B
-
-B
-B
-
-B
-
-B
 C
 
 C
+
+C
+
+A
+
+A
 
 C
 
@@ -1334,40 +1254,30 @@ ASC
 B
 
 B
-
-B
-
-B
-
-B
-B
-
-B
-
-B
 C
 
 A
 
 A
 
+A
+
+A
+
+C
+
 SVS
 
 A
 
 A
-
 A
 
-A
+B
 
-A
-A
+B
 
-A
-
-A
-A
+B
 
 B
 
@@ -1378,17 +1288,12 @@ Cantons
 B
 
 B
-
 B
 
 B
 
 B
-B
 
-B
-
-B
 B
 
 B
@@ -1403,18 +1308,13 @@ médicales
 B
 
 B
-
-B
-
-B
-
-B
-B
-
-B
-
-B
 C
+
+B
+
+B
+
+B
 
 B
 
@@ -1422,53 +1322,15 @@ B
 
 Assureurs
 
-L’inscription dans le registre des autorisations de pratiquer octroyées en vertu de la législation cantonale et des données afférentes est facultative.
-
-Certificat de formation complémentaire de droit
-privé selon la RFP et date de délivrance
-Certificat d’aptitude technique selon la RFP et
-date de délivrance
-Canton ayant octroyé l’autorisation
-Base légale et forme d’exercice de la profession
-(LPMéd, à titre indépendant; droit cantonal,
-à titre dépendant avec responsabilité
-professionnelle; droit cantonal, à titre
-dépendant sous surveillance)
-Statut d’autorisation de pratiquer (pas
-d’assujettissement à l’autorisation de pratiquer,
-autorisation octroyée, pas d’autorisation,
-déclaration de départ)
-Date du statut
-Le cas échéant, date de fin de l’autorisation de
-pratiquer
-Date d’ouverture du cabinet ou de
-l’établissement
-Date de fermeture du cabinet ou de
-l’établissement
-Annonce des fournisseurs de prestations limités
-à 90 jours selon l’art. 35 LPMéd
-Date de l’annonce
-
-Champs de données du registre des professions médicales
-
-Fournisseur de données responsable
-
-Professions sanitaires
-
 B
 
 B
+C
 
-B
+C
 
-B
+C
 
-B
-B
-
-B
-
-B
 C
 
 C
@@ -1476,6 +1338,40 @@ C
 C
 
 Institut
+
+L’inscription dans le registre des autorisations de pratiquer octroyées en vertu de la législation cantonale et des données afférentes est facultative.
+
+Certificat de formation complémentaire
+de droit privé selon l’annexe 2 et date de
+délivrance
+Titre ou certificat de formation postgrade
+de droit privé selon la règlementation
+pour la formation postgraduée (RFP) et
+date de délivrance
+Certificat de formation approfondie de
+droit privé selon la RFP et date de
+délivrance
+Certificat de formation complémentaire
+de droit privé selon la RFP et date de
+délivrance
+Certificat d’aptitude technique selon la
+RFP et date de délivrance
+Canton ayant octroyé l’autorisation
+Base légale et forme d’exercice de la
+profession (LPMéd, à titre indépendant;
+droit cantonal, à titre dépendant avec
+responsabilité professionnelle; droit cantonal, à titre dépendant sous surveillance)
+Statut d’autorisation de pratiquer (pas
+d’assujettissement à l’autorisation de
+pratiquer, autorisation octroyée, pas
+d’autorisation, déclaration de départ)
+
+Champs de données du registre des professions
+médicales
+
+Fournisseur de données responsable
+
+Professions sanitaires
 
 C
 
@@ -1492,12 +1388,14 @@ C
 C
 
 Public
+
+OFS
 
 811.117.3
 
 13
 
-16
+19
 
 C
 C
@@ -1510,35 +1408,38 @@ C
 C
 C
 C
+C
 
-X
-X
-X
-X
-X
-X
+Y
+Y
 X
 X
 Y
+X19
+X
+X
+X
+X
 
 MEBEKO
 
 X
-X16
+X
 
 Contenu
 
-B, C
-
-B, C
-
-B, C
+B
 
 B
 
 B
 
 B
+
+B
+B
+B
+
 B
 
 B
@@ -1550,17 +1451,18 @@ B
 
 OFSP
 
-B, C
-
-B, C
-
-B, C
+B
 
 B
 
 B
 
 B
+
+B
+B
+B
+
 B
 
 B
@@ -1572,17 +1474,18 @@ B
 
 FMH
 
-B, C
-
-B, C
-
-B, C
+B
 
 B
 
 B
 
 B
+
+B
+B
+B
+
 B
 
 B
@@ -1595,17 +1498,18 @@ B
 Pharma
 Suisse
 
-B, C
-
-B, C
-
-B, C
+B
 
 B
 
 B
 
 B
+
+B
+B
+B
+
 B
 
 B
@@ -1617,17 +1521,18 @@ B
 
 SSO
 
-B, C
-
-B, C
-
-B, C
+B
 
 B
 
 B
 
 B
+
+B
+B
+B
+
 B
 
 B
@@ -1639,17 +1544,18 @@ B
 
 ASC
 
-B, C
-
-B, C
-
-B, C
+B
 
 B
 
 B
 
 B
+
+B
+B
+B
+
 B
 
 B
@@ -1670,8 +1576,9 @@ A
 A
 
 A
-
 A
+A
+
 A
 
 A
@@ -1683,17 +1590,18 @@ A
 
 Cantons
 
-B, C
-
-B, C
-
-B, C
+B
 
 B
 
 B
 
 B
+
+B
+B
+B
+
 B
 
 B
@@ -1708,46 +1616,18 @@ relevant des
 professions
 médicales
 
-Ces informations concernent toutes les personnes relevant des professions médicales visées par la LPMéd hormis les vétérinaires.
+B
 
-Dates de début et de fin des prestations
-Droit de facturer des prestations à la charge de
-l’assurance maladie obligatoire (AOS)
-(oui/non)
-Restrictions techniques, temporelles ou
-géographiques ou charges avec description
-Date de début et, le cas échéant, de fin des
-restrictions ou des charges
-Droit de dispenser des médicaments (oui/non)
-Observations éventuelles concernant le droit de
-dispenser des médicaments
-Etendue de l’autorisation d’utiliser des
-stupéfiants à titre professionnel
-Observations éventuelles concernant
-l’utilisation à titre professionnel des stupéfiants
-Adresse du cabinet ou de l’établissement (rue,
-NPA, lieu)
-Numéros de téléphone et de télécopie du
-cabinet ou de l’établissement
-Adresse de courrier électronique
-
-Champs de données du registre des professions médicales
-
-Fournisseur de données responsable
-
-O concernant le registre LPMéd
-
-B, C
-
-B, C
-
-B, C
+B
 
 B
 
 B
 
 B
+B
+B
+
 B
 
 B
@@ -1759,17 +1639,49 @@ B
 
 Assureurs
 
-B, C
+Ces informations concernent toutes les personnes relevant des professions médicales visées par la LPMéd hormis les vétérinaires.
 
-B, C
+Date du statut
+Le cas échéant, date de fin de l’autorisation de pratiquer
+Date d’ouverture du cabinet ou de
+l’établissement
+Date de fermeture du cabinet ou de
+l’établissement
+Annonce des fournisseurs de prestations
+limités à 90 jours selon l’art. 35 LPMéd
+Date de l’annonce
+Dates de début et de fin des prestations
+Droit de facturer des prestations à la
+charge de l’assurance maladie obligatoire
+(AOS) (oui/non)
+Restrictions techniques, temporelles ou
+géographiques ou charges avec description
+Date de début et, le cas échéant, de fin
+des restrictions ou des charges
+Droit de dispenser des médicaments
+(oui/non)
+Observations éventuelles concernant le
+droit de dispenser des médicaments
 
-B, C
+Champs de données du registre des professions
+médicales
+
+Fournisseur de données responsable
+
+O concernant le registre LPMéd
 
 B
 
 B
 
 B
+
+B
+
+B
+B
+B
+
 B
 
 B
@@ -1788,22 +1700,204 @@ C
 C
 
 C
+
 C
 
 Public
 
-811.117.3
+C/M
+
+C/M
+
+OFS
 
 811.117.3
+
+14
+
+Etendue de l’autorisation d’utiliser des
+stupéfiants à titre professionnel
+Observations éventuelles concernant
+l’utilisation à titre professionnel des
+stupéfiants
+Adresse du cabinet ou de l’établissement
+(rue, NPA, lieu)
+Numéros de téléphone et de télécopie du
+cabinet ou de l’établissement
+Adresse de courrier électronique
+
+Champs de données du registre des professions
+médicales
+
+Fournisseur de données responsable
 
 Professions sanitaires
+
+C
+C
+C
+C
+C
+
+X
+X
+Y
+Y
+
+MEBEKO
+
+X
+
+Contenu
+
+B
+
+B
+
+B
+
+B
+
+B
+
+OFSP
+
+B
+
+B
+
+B
+
+B
+
+B
+
+FMH
+
+B
+
+B
+
+B
+
+B
+
+B
+
+Pharma
+Suisse
+
+B
+
+B
+
+B
+
+B
+
+B
+
+SSO
+
+B
+
+B
+
+B
+
+B
+
+B
+
+ASC
+
+B
+
+B
+
+B
+
+B
+
+B
+
+SVS
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Cantons
+
+B
+
+B
+
+B
+
+B
+
+B
+
+Personnes
+relevant des
+professions
+médicales
+
+B
+
+B
+
+B
+
+B
+
+B
+
+Assureurs
+
+B
+
+B
+
+B
+
+B
+
+B
+
+Institut
+
+C
+
+C
+
+Public
+
+C/M
+
+C/M
+
+OFS
+
+811.117.3
+
+811.117.3
+
+O concernant le registre LPMéd
 
 Annexe 2
 (art. 6, al. 2)
 
 Qualifications postgrades de droit privé selon l’ordonnance
 du 29 septembre 1995 sur les prestations de l’assurance
-des soins17
+des soins20
 Légende:
 X
 
@@ -1825,8 +1919,14 @@ Ultrasonographie prénatale (SSUM)
 
 X
 
-17
-
-14
+20
 
 RS 832.112.31
+
+15
+
+811.117.3
+
+16
+
+Professions sanitaires

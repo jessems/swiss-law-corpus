@@ -4,8 +4,8 @@ sr: "811.117.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/668"
 title: "Ordinanza del 15 ottobre 2008 sul registro delle professioni mediche universitarie (Ordinanza sul registro LPMed)"
 lang: "it"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/668/20081101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-668-20081101-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/668/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-668-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul registro delle professioni mediche universitarie
 811.117.3
 
 (Ordinanza sul registro LPMed)
-del 15 ottobre 2008 (Stato 1° novembre 2008)
+del 15 ottobre 2008 (Stato 1° aprile 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 51 capoverso 5 della legge del 23 giugno 20061 sulle professioni
@@ -103,9 +103,9 @@ Art. 3
 
 Gestione del registro delle professioni mediche e coordinamento
 
-1 L’Ufficio federale della sanità pubblica (UFSP) gestisce il registro delle professio-
+1 L’Ufficio federale della sanità pubblica (UFSP) gestisce il registro delle profes-
 
-ni mediche.
+sioni mediche.
 2 L’UFSP coordina le sue attività con i fornitori di dati del registro delle professioni
 
 mediche e l’Istituto svizzero per gli agenti terapeutici (Istituto).
@@ -169,7 +169,8 @@ la data dell’attestato di equivalenza concesso dalla Commissione delle profess
 
 j.
 
-il genere di titolo di perfezionamento (federale, riconosciuto, equivalente secondo la LPMed o altro);
+il genere di titolo di perfezionamento (federale, riconosciuto, equivalente
+secondo la LPMed o altro);
 
 RS 832.10
 
@@ -179,9 +180,9 @@ Ordinanza sul registro LPMed
 
 k.
 
-i titoli di perfezionamento esteri riconosciuti secondo l’articolo 21 capoverso
-1 LPMed con data d’emissione, luogo e Paese di rilascio del titolo di perfezionamento, nonché la data di riconoscimento dello stesso da parte della
-Commissione delle professioni mediche;
+i titoli di perfezionamento esteri riconosciuti secondo l’articolo 21 capoverso 1 LPMed con data d’emissione, luogo e Paese di rilascio del titolo di
+perfezionamento, nonché la data di riconoscimento dello stesso da parte
+della Commissione delle professioni mediche;
 
 l.
 
@@ -207,7 +208,11 @@ data della menzione;
 
 c.
 
-la data del decesso.
+la data del decesso;
+
+d.4
+
+il numero d’identificazione delle imprese.
 
 Art. 6
 
@@ -226,8 +231,7 @@ secondo la LPMed o altro);
 b.
 
 i titoli federali di perfezionamento secondo gli allegati 1 e 2 dell’ordinanza
-del 27 giugno 20074 sui diplomi, la formazione, il perfezionamento e
-l’esercizio della professione nelle professioni mediche universitarie;
+del 27 giugno 20075 sui diplomi, la formazione, il perfezionamento e l’esercizio della professione nelle professioni mediche universitarie;
 
 c.
 
@@ -236,28 +240,32 @@ la data e il luogo di rilascio del titolo di perfezionamento.
 2 L’organizzazione responsabile del perfezionamento dei medici è responsabile per
 
 l’iscrizione delle qualifiche di perfezionamento di diritto privato necessarie per
-fatturare prestazioni secondo la LAMal5 e della data di rilascio di tali qualifiche
+fatturare prestazioni secondo la LAMal6 e della data di rilascio di tali qualifiche
 secondo l’allegato 2.
-3 Le
-
-organizzazioni responsabili del perfezionamento possono iscrivere a titolo
-facoltativo nel registro delle professioni mediche altre qualifiche di perfezionamento
-di diritto privato.
 
 3
 4
 5
+6
 
 GLN è l’acronimo di Global Location Number.
+Introdotta dal n. 6 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
+imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 RS 811.112.0
 RS 832.10
 
 3
 
 811.117.3
-Art. 7
 
 Professioni sanitarie
+
+3 Le
+
+organizzazioni responsabili del perfezionamento possono iscrivere a titolo
+facoltativo nel registro delle professioni mediche altre qualifiche di perfezionamento
+di diritto privato.
+Art. 7
 
 Cantoni
 
@@ -270,8 +278,7 @@ il Cantone che ha rilasciato l’autorizzazione all’esercizio della profession
 
 b.
 
-la base legale in virtù della quale è stata rilasciata l’autorizzazione
-all’esercizio della professione;
+la base legale in virtù della quale è stata rilasciata l’autorizzazione all’esercizio della professione;
 
 c.
 
@@ -280,8 +287,7 @@ di partenza) con la data corrispondente;
 
 d.
 
-la data di un’eventuale limitazione temporanea dell’autorizzazione
-all’esercizio della professione;
+la data di un’eventuale limitazione temporanea dell’autorizzazione all’esercizio della professione;
 
 e.
 
@@ -296,7 +302,8 @@ dell’annuncio e, a titolo facoltativo, la data di inizio e fine della prestazi
 
 g.
 
-se una persona che esercita una professione medica di medicina umana, medicina dentaria, farmacia o chiropratica è autorizzata o no a fatturare prestazioni a carico dell’assicurazione obbligatoria delle cure medico-sanitarie;
+se una persona che esercita una professione medica di medicina umana,
+medicina dentaria, farmacia o chiropratica è autorizzata o no a fatturare prestazioni a carico dell’assicurazione obbligatoria delle cure medico-sanitarie;
 
 h.
 
@@ -306,7 +313,7 @@ all’articolo 37 LPMed, le relative descrizioni con la data dell’inizio ed ev
 i.
 
 se una persona che esercita una professione medica è legittimata a dispensare direttamente secondo l’articolo 22 capoverso 4 dell’ordinanza del
-29 maggio 19966 sugli stupefacenti e le sostanze psicotrope (OStup);
+29 maggio 19967 sugli stupefacenti e le sostanze psicotrope (OStup);
 
 j.
 
@@ -324,6 +331,11 @@ eventuali osservazioni in merito all’utilizzazione di sostanze stupefacenti
 conformemente alla lettera k;
 
 m. l’indirizzo dello studio medico o dell’azienda (via, NPA, località);
+
+7
+
+4
+
 n.
 
 il numero di telefono e di fax dello studio medico o dell’azienda (facoltativo);
@@ -332,21 +344,15 @@ o.
 
 l’indirizzo elettronico (facoltativo).
 
-2 Le autorità cantonali competenti possono iscrivere nel registro anche i dati di cui al
-
-capoverso 1 concernenti le persone che esercitano una professione medica soggette
-ad autorizzazione in virtù della legislazione cantonale.
-
-6
-
-4
-
 RS 812.121.1
 
 Ordinanza sul registro LPMed
 
 811.117.3
 
+2 Le autorità cantonali competenti possono iscrivere nel registro anche i dati di cui al
+capoverso 1 concernenti le persone che esercitano una professione medica soggette
+ad autorizzazione in virtù della legislazione cantonale.
 3 Esse comunicano all’UFSP i dati degni di particolare protezione seguenti concer-
 
 nenti le persone che esercitano una professione medica a titolo indipendente:
@@ -516,10 +522,10 @@ Art. 19
 
 Impiego dei dati per altri scopi
 
-1 L’UFSP mette a disposizione dell’Ufficio federale di statistica i dati accessibili al
+1 L’UFSP comunica all’Ufficio federale di statistica, mediante l’interfaccia standard,
 
-pubblico provenienti dal registro delle professioni mediche mediante l’interfaccia
-standard.
+i dati accessibili al pubblico, nonché la data di nascita delle persone appartenenti alle
+professioni mediche, contenuti nel registro delle professioni mediche.8
 2 Può mettere i dati provenienti dal registro delle professioni mediche a disposizione
 
 anche di altri servizi incaricati dell’esecuzione della legge sull’assicurazione malattie mediante l’interfaccia standard, sempre che i dati in questione siano necessari a
@@ -535,14 +541,16 @@ protezione dei dati affinché i loro dati non vadano persi né siano trattati, c
 utilizzati da persone non autorizzate.
 2 La sicurezza dei dati è garantita dalle disposizioni dell’ordinanza del 14 giugno
 
-19937 relativa alla legge federale sulla protezione dei dati, dalle disposizioni della
-sezione sulla sicurezza informatica dell’ordinanza del 26 settembre 20038
+19939 relativa alla legge federale sulla protezione dei dati, dalle disposizioni della
+sezione sulla sicurezza informatica dell’ordinanza del 26 settembre 200310
 sull’informatica nell’Amministrazione federale e dalle raccomandazioni dell’Organo
 strategia informatica della Confederazione.
-
-7
 8
+9
+10
 
+Nuovo testo giusta il n. 6 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione
+delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 RS 235.11
 RS 172.010.58
 
@@ -581,8 +589,13 @@ Lettura
 Nessun accesso
 Contenuto obbligatorio
 Contenuto facoltativo
+Notifica da parte del registro delle professioni mediche
 
 9
+
+11
+
+Nuovo testo giusta il n. 6 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 
 MEBEKO
 Commissione delle professioni mediche
@@ -600,14 +613,17 @@ SVS
 Società dei veterinari svizzeri
 Cantoni
 Autorità cantonali / tutti gli uffici cantonali competenti per il rilascio di autorizzazioni all’esercizio della professione
-Persone apparte- Tutte le persone iscritte nel registro delle professioni mediche
-nenti alle professioni mediche
+Persone appartenenti Tutte le persone iscritte nel registro delle professioni mediche
+alle professioni
+mediche
 Assicuratori
 Assicuratori malattia
 Istituto
 Istituto svizzero per gli agenti terapeutici
 Pubblico
 Popolazione in Svizzera e all’estero
+UST
+Ufficio federale di statistica (Registro IDI)
 
 Fornitori di dati e utenti:
 
@@ -617,6 +633,7 @@ C
 Vuoto
 X
 Y
+M
 
 Legenda:
 
@@ -624,19 +641,16 @@ Diritti e obblighi
 
 Ordinanza sul registro LPMed
 
-Allegato 1
+Allegato 111
 (art. 8)
 
 811.117.3
 
 10
 
-9
-10
+12
+13
 
-A9
-A
-A
 A
 A
 A
@@ -648,13 +662,16 @@ A
 
 X
 X
+X
+X
 
 X
+
+A12
+A
 
 MEBEKO
 
-X
-X
 X
 X
 X
@@ -669,9 +686,10 @@ A
 
 A
 
-A10
 A
 A
+
+A13
 A
 A
 A
@@ -687,11 +705,20 @@ C
 
 C
 
-C
+B
+B
+B
+B
+B
+
+FMH
 
 C
 
 C
+
+C
+
 C
 
 B
@@ -702,14 +729,6 @@ B
 
 pharma
 Suisse
-
-B
-B
-B
-B
-B
-
-FMH
 
 C
 
@@ -767,6 +786,7 @@ B
 
 B
 B
+
 B
 B
 B
@@ -783,6 +803,7 @@ B
 
 B
 B
+
 B
 B
 B
@@ -790,8 +811,8 @@ B
 B
 
 Persone
-appartenenti
-alle professioni
+appartenenti alle
+professioni
 mediche
 
 B
@@ -810,35 +831,6 @@ B
 
 Assicuratori
 
-La MEBEKO registra i dati personali delle nuove persone appartenenti alle professioni mediche.
-L’UFSP registra i dati personali delle persone appartenenti alle professioni mediche già operative il cui diploma è stato rilasciato prima del 1984.
-
-Nome/i, cognome, cognome/i precedente/i
-Data di nascita
-Sesso
-Lingua di corrispondenza
-Luogo o luoghi di attinenza e cittadinanza/e
-Numero di assicurato AVS
-Genere di diploma (federale, riconosciuto,
-equivalente o altro)
-Diploma federale, data d’emissione, luogo e
-Paese di rilascio del diploma
-Diplomi esteri riconosciuti con data
-d’emissione, luogo e Paese di rilascio del
-diploma, nonché data di riconoscimento da
-parte della Svizzera
-Per i diplomi di cui all’art. 36 cpv. 3 LPMed,
-attestati di equivalenza con data d’emissione,
-luogo e Paese di rilascio del diploma, nonché
-data dell’attestato di equivalenza rilasciato dalla
-Svizzera
-
-Campi di dati del registro delle professioni mediche
-
-Fornitore di dati responsabile
-
-Professioni sanitarie
-
 B
 
 B
@@ -855,6 +847,37 @@ B
 
 Istituto
 
+La MEBEKO registra i dati personali delle nuove persone appartenenti alle professioni mediche.
+L’UFSP registra i dati personali delle persone appartenenti alle professioni mediche già operative il cui diploma è stato rilasciato prima del 1984.
+
+Per i diplomi di cui all’art. 36 cpv. 3
+LPMed, attestati di equivalenza con data
+d’emissione, luogo e Paese di rilascio del
+diploma, nonché data dell’attestato di
+equivalenza rilasciato dalla Svizzera
+
+Nome/i, cognome, cognome/i precedente/i
+Data di nascita
+Sesso
+Lingua di corrispondenza
+Luogo o luoghi di attinenza e
+cittadinanza/e
+Numero di assicurato AVS
+Genere di diploma (federale, riconosciuto,
+equivalente o altro)
+Diploma federale, data d’emissione, luogo
+e Paese di rilascio del diploma
+Diplomi esteri riconosciuti con data
+d’emissione, luogo e Paese di rilascio del
+diploma, nonché data di riconoscimento
+da parte della Svizzera
+
+Campi di dati del registro delle professioni mediche
+
+Fornitore di dati responsabile
+
+Professioni sanitarie
+
 C
 
 C
@@ -869,14 +892,21 @@ C
 
 Pubblico
 
+C/M
+
+C/M
+C/M
+
+UST
+
 811.117.3
 
 11
 
-11
-12
-13
 14
+15
+16
+17
 
 A
 A
@@ -884,7 +914,6 @@ A
 A
 
 A
-C
 C
 C
 C
@@ -893,7 +922,6 @@ X
 
 X
 
-X
 X
 X
 X
@@ -906,8 +934,8 @@ X
 Contenuto
 
 A
+
 A
-B
 
 A
 
@@ -922,22 +950,16 @@ A
 UFSP
 
 B
-B
-A
-
-C
-
-C
-
-C
-
-A11
-
-FMH
 
 B
+
+C
+
+C
+
 B
-C
+
+B
 
 C
 
@@ -945,14 +967,19 @@ C
 
 C
 
+C
+
+A14
 C
 
 pharma
 Suisse
 
+FMH
+
 B
+
 B
-A
 
 C
 
@@ -960,13 +987,13 @@ C
 
 C
 
-A12
+A15
 
 SSO
 
 B
+
 B
-A
 
 C
 
@@ -974,13 +1001,13 @@ C
 
 C
 
-A13
+A16
 
 ASC
 
 B
+
 B
-C
 
 C
 
@@ -993,7 +1020,7 @@ C
 SVS
 
 B
-B
+
 B
 
 B
@@ -1007,6 +1034,23 @@ B
 B
 
 Cantoni
+
+B
+
+C17
+
+B
+
+B
+
+B
+
+B
+
+Persone
+appartenenti alle
+professioni
+mediche
 
 La FMH, responsabile del perfezionamento nel settore della medicina umana, registra i titoli federali di perfezionamento.
 La SSO, responsabile del perfezionamento nel settore odontoiatrico, registra i titoli federali di perfezionamento.
@@ -1017,21 +1061,22 @@ Genere di titolo di perfezionamento (titolo
 federale, riconosciuto, equivalente o altro)
 Titoli di perfezionamento esteri riconosciuti
 secondo l’art. 21 cpv. 1 LPMed con data
-d’emissione, luogo e Paese di rilascio del titolo
-di perfezionamento, nonché data del
+d’emissione, luogo e Paese di rilascio del
+titolo di perfezionamento, nonché data del
 riconoscimento da parte della Svizzera
-Per i titoli di perfezionamento di cui all’art. 36
-cpv. 3 LPMed, attestato di equivalenza con data
-d’emissione, luogo e Paese di rilascio del titolo,
-nonché data dell’attestato di equivalenza
-rilasciato dalla Svizzera
-Numero di identificazione univoco delle persone appartenenti alle professioni mediche (GLN)
-Esistenza di dati degni di particolare protezione
-secondo l’articolo 7 cpv. 3 (sì/no)
-Menzione «cancellato» e data della menzione
+Per i titoli di perfezionamento di cui
+all’art. 36 cpv. 3 LPMed, attestato di
+equivalenza con data d’emissione, luogo e
+Paese di rilascio del titolo, nonché data
+dell’attestato di equivalenza rilasciato
+dalla Svizzera
+Numero di identificazione univoco delle
+persone appartenenti alle professioni
+mediche (GLN)
+Esistenza di dati degni di particolare protezione secondo l’art. 7 cpv. 3 (sì/no)
+Menzione «cancellato» e data della
+menzione
 Data del decesso
-Titoli federali di perfezionamento, data, luogo e
-Paese di rilascio
 
 Campi di dati del registro delle professioni mediche
 
@@ -1043,25 +1088,6 @@ B
 
 B
 
-C14
-
-B
-
-B
-
-B
-
-B
-
-Persone
-appartenenti
-alle professioni
-mediche
-
-B
-B
-B
-
 B
 
 B
@@ -1073,8 +1099,8 @@ C
 Assicuratori
 
 B
+
 B
-C
 
 B
 
@@ -1092,251 +1118,36 @@ C
 
 C
 
-C
-
 Pubblico
 
-811.117.3
+C/M
 
-Contenuto
+UST
+
+811.117.3
 
 12
 
-15
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-
-C
-C
-C
-C
-C
-C
-
-C
-
-UFSP
-
-C
-
-MEBEKO
-
-B
-
-B
-C
-
-A
-
-A
-
-A
-
-A
-
-A
-
-FMH
-
-B
-
-B
-C
-
-A
-
-A
-
-A
-
-A
-
-C
-
-pharma
-Suisse
-
-B
-
-B
-C
-
-C
-
-A
-
-A
-
-A
-
-C
-
-SSO
-
-B
-
-B
-C
-
-C
-
-C
-
-A
-
-C
-
-C
-
-ASC
-
-B
-
-B
-C
-
-A
-
-A
-
-A
-
-A
-
-C
-
-SVS
-
-A
-
-A
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-Cantoni
-
-B
-
-B
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-Persone
-appartenenti
-alle professioni
-mediche
-
-B
-
-B
-C
-
-B
-
-B
-
-B
-
-B
-
-B
-
-Assicuratori
-
-B
-
-B
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-Istituto
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-Pubblico
-
-811.117.3
-
-L’iscrizione nel registro delle autorizzazioni all’esercizio della professione concesse in virtù della legislazione cantonale e dei dati corrispondenti è facoltativa.
-
+Titoli federali di perfezionamento, data,
+luogo e Paese di rilascio
 Certificati di formazione complementare di
-X
 diritto privato secondo l’allegato 2, data di
 rilascio
-Titoli o certificati di perfezionamento di diritto
-Y
-privato secondo l’ordinamento del
-perfezionamento professionale, data di rilascio
-Certificati di formazione approfondita di diritto
-X
-privato secondo l’ordinamento del
-perfezionamento professionale, data di rilascio
-Certificati di formazione complementare di
-Y
+Titoli o certificati di perfezionamento di
 diritto privato secondo l’ordinamento del
-perfezionamento professionale, data di rilascio
+perfezionamento professionale, data di
+rilascio
+Certificati di formazione approfondita di
+diritto privato secondo l’ordinamento del
+perfezionamento professionale, data di
+rilascio
+Certificati di formazione complementare di
+diritto privato secondo l’ordinamento del
+perfezionamento professionale, data di
+rilascio
 Certificati di attitudine tecnica secondo
-Y
-l’ordinamento del perfezionamento
-professionale, data di rilascio
+l’ordinamento del perfezionamento professionale, data di rilascio
 Cantone che ha rilasciato l’autorizzazione
-X
-Base legale e forma di esercizio della profesX/Y15
-sione (LPMed, a titolo indipendente; diritto
-cantonale, a titolo dipendente con responsabilità
-professionale; diritto cantonale, a titolo
-dipendente e sotto vigilanza)
-Stato dell’autorizzazione all’esercizio della
-X
-professione (non soggetto ad autorizzazione,
-autorizzazione concessa, nessuna autorizzazione, dichiarazione di partenza)
 
 Campi di dati del registro delle professioni mediche
 
@@ -1344,50 +1155,35 @@ Fornitore di dati responsabile
 
 Professioni sanitarie
 
-13
-
-16
-
-C
-C
-C
-C
-C
-C
-C
-C
-C
 C
 C
 C
 
+C
+
+C
+
+C
+C
+
 X
-X
-X
-X
-X
-X16
-X
-X
-X
+Y
+
+Y
+
+Y
+
+Y
 X
 
 MEBEKO
 
 X
-X
 
 Contenuto
 
 B
-B
 
-B
-
-B
-
-B
-B
 B
 
 B
@@ -1397,153 +1193,332 @@ B
 B
 
 B
+
 B
 
 UFSP
 
 B
-B
 
-B
+A
 
-B
+A
 
-B
-B
-B
+A
 
-B
+A
 
-B
+A
 
-B
-
-B
-B
+A
 
 FMH
 
 B
-B
 
-B
+A
 
-B
+A
 
-B
-B
-B
+A
 
-B
+A
 
-B
+C
 
-B
-
-B
-B
+C
 
 pharma
 Suisse
 
 B
-B
 
-B
+C
 
-B
+A
 
-B
-B
-B
+A
 
-B
+A
 
-B
+C
 
-B
-
-B
-B
+A
 
 SSO
 
 B
-B
 
-B
+C
 
-B
+C
 
-B
-B
-B
+A
 
-B
+A
 
-B
+C
 
-B
-
-B
-B
+A
 
 ASC
 
 B
-B
 
-B
+A
 
-B
+A
 
-B
-B
-B
+A
 
-B
+A
 
-B
+C
 
-B
-
-B
-B
+C
 
 SVS
 
 A
-A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+Cantoni
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+Persone
+appartenenti alle
+professioni
+mediche
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+Assicuratori
+
+B
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+Istituto
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+Pubblico
+
+UST
+
+811.117.3
+
+13
+
+18
+
+C
+
+C
+C
+C
+C
+C
+C
+
+X
+
+X
+X
+Y
+Y
+X
+X
+
+18
+
+C
+
+MEBEKO
+
+X/Y
+
+Contenuto
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+
+B
+
+UFSP
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+
+C
+
+FMH
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+
+C
+
+pharma
+Suisse
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+
+C
+
+SSO
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+
+C
+
+ASC
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+
+C
+
+SVS
 
 A
 
 A
 
 A
+
+A
+
 A
 A
 
 A
 
-A
-
-A
-
-A
 A
 
 Cantoni
 
 B
-B
-
-B
-
-B
-
-B
-B
-B
 
 B
 
@@ -1552,15 +1527,80 @@ B
 B
 
 B
+B
+
+B
+
 B
 
 Persone
-appartenenti
-alle professioni
+appartenenti alle
+professioni
 mediche
 
-Queste informazioni concernono tutte le persone appartenenti alle professioni mediche ai sensi della LPMed eccetto i veterinari.
+B
 
+B
+
+B
+
+B
+
+B
+B
+
+B
+
+C
+
+Assicuratori
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+
+C
+
+Istituto
+
+C
+
+C
+
+C
+
+C
+
+Pubblico
+
+C/M
+
+C/M
+
+UST
+
+811.117.3
+
+L’iscrizione nel registro delle autorizzazioni all’esercizio della professione concesse in virtù della legislazione cantonale e dei dati corrispondenti è facoltativa.
+
+Base legale e forma di esercizio della
+professione (LPMed, a titolo indipendente;
+diritto cantonale, a titolo dipendente con
+responsabilità professionale; diritto
+cantonale, a titolo dipendente e sotto
+vigilanza)
+Stato dell’autorizzazione all’esercizio della
+professione (non soggetto ad autorizzazione,
+autorizzazione concessa, nessuna autorizzazione, dichiarazione di partenza)
 Data dello stato
 Data di un’eventuale limitazione temporale
 dell’autorizzazione all’esercizio della
@@ -1572,17 +1612,6 @@ dell’azienda
 Annunci di fornitori di prestazioni limitati a
 90 giorni secondo l’art. 35 LPMed
 Data dell’annuncio
-Dato di inizio e fine della prestazione
-Diritto a fatturare prestazioni a carico
-dell’assicurazione obbligatoria delle cure
-medico-sanitarie (AOMS) (sì/no)
-Restrizioni tecniche, temporali o geografiche o
-oneri con descrizione
-Data di inizio ed eventualmente di fine delle
-restrizioni o degli oneri
-Diritto di dispensare direttamente (sì/no)
-Eventuali osservazioni concernenti il diritto di
-dispensare direttamente
 
 Campi di dati del registro delle professioni mediche
 
@@ -1590,81 +1619,14 @@ Fornitore di dati responsabile
 
 Ordinanza sul registro LPMed
 
-B
-B
-
-B
-
-B
-
-B
-B
-B
-
-B
-
-B
-
-B
-
-B
-B
-
-Assicuratori
-
-B
-B
-
-B
-
-B
-
-B
-B
-B
-
-B
-
-B
-
-B
-
-B
-B
-
-Istituto
-
-C
-C
-
-C
-
-C
-
-C
-
-Pubblico
-
-811.117.3
-
 14
 
-Portata dell’autorizzazione di utilizzare
-stupefacenti a titolo professionale
-Eventuali osservazioni concernenti
-l’utilizzazione di stupefacenti a titolo professionale
-Indirizzo dello studio medico o dell’azienda
-(via, NPA, località)
-Numero di telefono e di fax dello studio medico
-o dell’azienda
-Indirizzo elettronico
+19
 
-Campi di dati del registro delle professioni mediche
-
-Fornitore di dati responsabile
-
-Professioni sanitarie
-
+C
+C
+C
+C
 C
 C
 C
@@ -1674,83 +1636,123 @@ C
 X
 X
 X
-Y
+X
+X
+X
+X
 
 MEBEKO
 
-X
+Y
+X19
 
 Contenuto
 
-B, C
-
-B, C
-
-B, C
+B
 
 B
 
+B
+
+B
+B
+
+B
+
+B
+
+B
 B
 
 UFSP
 
-B, C
-
-B, C
-
-B, C
+B
 
 B
 
+B
+
+B
+B
+
+B
+
+B
+
+B
 B
 
 FMH
 
-B, C
-
-B, C
-
-B, C
+B
 
 B
 
+B
+
+B
+B
+
+B
+
+B
+
+B
 B
 
 pharma
 Suisse
 
-B, C
-
-B, C
-
-B, C
+B
 
 B
 
+B
+
+B
+B
+
+B
+
+B
+
+B
 B
 
 SSO
 
-B, C
-
-B, C
-
-B, C
+B
 
 B
 
+B
+
+B
+B
+
+B
+
+B
+
+B
 B
 
 ASC
 
-B, C
-
-B, C
-
-B, C
+B
 
 B
 
+B
+
+B
+B
+
+B
+
+B
+
+B
 B
 
 SVS
@@ -1762,43 +1764,194 @@ A
 A
 
 A
+A
 
+A
+
+A
+
+A
 A
 
 Cantoni
 
-B, C
+B
 
-B, C
+B
 
-B, C
+B
+
+B
+B
+
+B
+
+B
+
+B
+B
+
+Persone
+appartenenti alle
+professioni
+mediche
+
+Queste informazioni concernono tutte le persone appartenenti alle professioni mediche ai sensi della LPMed eccetto i veterinari.
+
+Dato di inizio e fine della prestazione
+Diritto a fatturare prestazioni a carico
+dell’assicurazione obbligatoria delle
+cure medico-sanitarie (AOMS) (sì/no)
+Restrizioni tecniche, temporali o
+geografiche o oneri con descrizione
+Data di inizio ed eventualmente di fine delle
+restrizioni o degli oneri
+Diritto di dispensare direttamente (sì/no)
+Eventuali osservazioni concernenti il diritto
+di dispensare direttamente
+Portata dell’autorizzazione di utilizzare
+stupefacenti a titolo professionale
+Eventuali osservazioni concernenti
+l’utilizzazione di stupefacenti a titolo
+professionale
+Indirizzo dello studio medico o dell’azienda
+(via, NPA, località)
+
+Campi di dati del registro delle professioni mediche
+
+Fornitore di dati responsabile
+
+Professioni sanitarie
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+
+B
+
+B
+B
+
+Assicuratori
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+
+B
+
+B
+B
+
+Istituto
+
+C
+
+C
+C
+
+Pubblico
+
+C/M
+
+UST
+
+811.117.3
+
+15
+
+Numero di telefono e di fax dello studio
+medico o dell’azienda
+Indirizzo elettronico
+
+Campi di dati del registro delle professioni mediche
+
+Fornitore di dati responsabile
+
+Ordinanza sul registro LPMed
+
+C
+C
+
+Y
+
+MEBEKO
+
+Y
+
+Contenuto
+
+B
+
+B
+
+UFSP
+
+B
+
+B
+
+FMH
+
+B
+
+B
+
+pharma
+Suisse
+
+B
+
+B
+
+SSO
+
+B
+
+B
+
+ASC
+
+B
+
+B
+
+SVS
+
+A
+
+A
+
+Cantoni
 
 B
 
 B
 
 Persone
-appartenenti
-alle professioni
+appartenenti alle
+professioni
 mediche
-
-B, C
-
-B, C
-
-B, C
 
 B
 
 B
 
 Assicuratori
-
-B, C
-
-B, C
-
-B, C
 
 B
 
@@ -1808,23 +1961,23 @@ Istituto
 
 C
 
-C
-
-C
-
 Pubblico
 
-811.117.3
+C/M
+
+UST
 
 811.117.3
 
-Ordinanza sul registro LPMed
+811.117.3
+
+Professioni sanitarie
 
 Allegato 2
 (art. 6 cpv. 2)
 
 Qualifiche di perfezionamento di diritto privato secondo
-l’ordinanza del 29 settembre 199517 sulle prestazioni
+l’ordinanza del 29 settembre 199520 sulle prestazioni
 Legenda:
 X
 
@@ -1846,14 +1999,8 @@ Ultrasonografia prenatale (SSUM)
 
 X
 
-17
-
-RS 832.112.31
-
-15
-
-811.117.3
+20
 
 16
 
-Professioni sanitarie
+RS 832.112.31
