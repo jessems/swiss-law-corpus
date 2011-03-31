@@ -4,8 +4,8 @@ sr: "748.131.121.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/136"
 title: "Ordinanza del DATEC del 13 febbraio 2008 sul capo d'aerodromo (Ordinanza sul capo d'aerodromo)"
 lang: "it"
-version: "2008-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/136/20080315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-136-20080315-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/136/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-136-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul capo d’aerodromo
 748.131.121.8
 
 (Ordinanza sul capo d’aerodromo)
-del 13 febbraio 2008 (Stato 15 marzo 2008)
+del 13 febbraio 2008 (Stato 1° aprile 2011)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni (DATEC),
@@ -111,8 +111,10 @@ traffico aereo e alla trasmissione di comunicazioni ai servizi della circolazion
 2 Egli assicura che le comunicazioni siano diffuse per tempo a livello locale.
 3 Se è ricevuto un segnale di emergenza, il capo d’aerodromo verifica se si tratta di
 
-un segnale d’emergenza emesso per errore da un aeromobile parcheggiato nell’aerodromo. Egli informa l’organo competente secondo il Manuale d’informazione
-aeronautica (AIP) di tutti gli allarmi ricevuti, compresi quelli lanciati per errore.
+un segnale d’emergenza emesso per errore da un aeromobile parcheggiato
+nell’aerodromo. Egli informa l’organo competente secondo il Manuale
+d’informazione aeronautica (AIP) di tutti gli allarmi ricevuti, compresi quelli lanciati
+per errore.
 4 Il capo d’aerodromo vigila affinché sia garantito l’ascolto della frequenza di emer-
 
 genza. Egli se ne assicura prima della chiusura dell’aerodromo o prima di lasciarlo.
@@ -215,13 +217,23 @@ d’aerodromo predispone un giornale.
 
 giornale le indicazioni necessarie per il rilevamento dei dati statistici.
 
+Sezione 3a:5 Disposizione penale
+Art. 14a
+Chiunque, in qualità di capo d’aerodromo, viola uno degli obblighi di cui agli articoli 5 capoverso 2 e 13, è punito in virtù dell’articolo 91 capoverso 1 lettera i della
+legge federale del 21 dicembre 19486 sulla navigazione aerea.
+
 Sezione 4: Entrata in vigore
 Art. 15
 La presente ordinanza entra in vigore il 15 marzo 2008.
 
 4
+5
+6
 
 4
 
 Questo documento può essere consultato in lingua francese o inglese presso l’UFAC.
 Può anche essere ordinato o richiesto in abbonamento nelle librerie o presso l’OACI.
+Introdotta dal n. I 3 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
+RS 748.0
