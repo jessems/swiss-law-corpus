@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.11"
 title: "Reglement über den Zivilschutz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/22437/fr"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/22441/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5116"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ Vu l’ordonnance fédérale du 5 décembre 2003 sur la protection civile
 (OPCi) ;
 Vu l’ordonnance fédérale du 5 décembre 2003 sur les interventions de la
 protection civile au profit de la collectivité (OIPCC) ;
-Vu l’ordonnance fédérale du 9 décembre 2003 concernant les fonctions,
-les grades et la solde de la protection civile (OFGS) ;
+Vu l’ordonnance fédérale du 9 décembre 2003 concernant les fonctions, les
+grades et la solde de la protection civile (OFGS) ;
 Vu l’ordonnance fédérale du 5 décembre 2003 sur l’alerte, la transmission
 de l’alarme à la population et la diffusion de consignes de comportement
 (OAL) ;
@@ -37,21 +37,23 @@ Objet
 civile.
 2 Il désigne notamment les autorités cantonales compétentes et en fixe les
 attributions.
-3 Les dispositions de l’arrêté du 31 octobre 1988 instituant une
-organisation cantonale en cas de catastrophe (ORCAF) sont réservées.
+3 Les dispositions de la loi sur la protection de la population (LProtPop)
+sont réservées.
+Art. 2
 
+Direction de la sécurité et de la justice (art. 4 LPCi)
+
+1 La Direction de la sécurité et de la justice (ci-après : la Direction) est
+
+l’autorité cantonale compétente en matière de protection civile. Elle exerce
+ses tâches et compétences par le Service de la protection de la population et
 1
 
 Protection civile – R
 
 52.11
 
-Art. 2
-Direction de la sécurité et de la justice (art. 4 LPCi)
-1 La Direction de la sécurité et de la justice (ci-après : la Direction) est
-l’autorité cantonale compétente en matière de protection civile. Elle exerce
-ses tâches et compétences par le Service de la protection de la population
-et des affaires militaires (ci-après : le Service), conformément aux
+des affaires militaires (ci-après : le Service), conformément aux
 dispositions du présent règlement.
 2 Elle nomme les commandants des compagnies d’intervention, les
 commandants remplaçants et les officiers de l’état-major de ces
@@ -59,23 +61,31 @@ compagnies.
 3 Elle émet, à l’intention des communes et des particuliers, les dispositions
 d’exécution complémentaires nécessaires.
 Art. 3
+
 Service de la santé publique (art. 4 et 19 LPCi)
+
 Le Service de la santé publique est compétent pour prendre les mesures
 incombant à l’Etat en matière de constructions du service sanitaire (cf. art.
 38 al. 2).
 Art. 4
+
 Collaboration intercommunale (art. 3 LPCi)
+
+1
+
 La liste des groupements de communes et la liste des communes
 dispensées de collaborer figurent en annexe du présent règlement.
 2 La collaboration entre des communes fribourgeoises et des communes
 d’autres cantons est réglée par convention intercantonale passée par le
 Conseil d’Etat.
-1
-
 CHAPITRE 2
 Formations de protection civile
 Art. 5
+
 Corps locaux (art. 6 et 7 LPCi)
+
+1
+
 Les corps locaux de protection civile (ci-après : les corps locaux) se
 composent de 29 à 59 astreints, en fonction du nombre d’abris à gérer et du
 nombre d’ouvrages de protection.
@@ -85,20 +95,18 @@ du matériel et de la subsistance.
 3 Le Service tient la liste des corps locaux et des personnes astreintes
 incorporées dans ceux-ci. Il approuve la nomination des commandants et
 des cadres.
-1
-
-2
-
-Protection civile – R
-
-52.11
-
 Art. 6
 Compagnies d’intervention (art. 6 et 8 LPCi)
 1 Les compagnies d’intervention comprennent 161 à 341 astreints, en
 fonction notamment de la population des régions de protection civile. Elles
 se composent des éléments suivants :
 a) une section d’aide à la conduite ;
+2
+
+Protection civile – R
+
+52.11
+
 b) des sections d’assistance ;
 c) des sections d’appui ;
 d) une section logistique ;
@@ -115,8 +123,9 @@ Art. 7
 
 Grades (art. 1 OFGS)
 
-1 Le chef cantonal de la protection civile a le grade de colonel et son
+1
 
+Le chef cantonal de la protection civile a le grade de colonel et son
 remplaçant, celui de lieutenant-colonel. Le personnel d’instruction a le
 grade de major.
 2 Les commandants des compagnies d’intervention ont le grade de major et
@@ -127,27 +136,31 @@ CHAPITRE 3
 Commissions de protection civile régionales
 Art. 8
 Convocation (art. 9 LPCi)
-Les commissions de protection civile régionales (ci-après : les
+1 Les commissions de protection civile régionales (ci-après : les
 commissions régionales) sont convoquées par écrit par les commandants
 des compagnies d’intervention au moins une fois par année, en automne.
 2 Sauf si l’un de leurs membres s’y oppose, elles peuvent décider par voie
 de circulation des préavis pour la nomination des commandants et des
 cadres des compagnies d’intervention.
+Art. 9
+
+Fonctionnement (art. 9 LPCi)
+
 1
 
+Les commissions régionales désignent leur vice-président parmi leurs
+membres et édictent, sous réserve des dispositions qui suivent, les règles
+complémentaires relatives à leur organisation interne et à leur
+fonctionnement.
 3
 
 Protection civile – R
 
 52.11
 
-Art. 9
-Fonctionnement (art. 9 LPCi)
-1 Les commissions régionales désignent leur vice-président parmi leurs
-membres et édictent, sous réserve des dispositions qui suivent, les règles
-complémentaires relatives à leur organisation interne et à leur
-fonctionnement.
-2 Le chef cantonal de la protection civile ou une personne du Service
+2
+
+Le chef cantonal de la protection civile ou une personne du Service
 désignée par celui-ci peut assister aux séances avec voix consultative.
 3 Pour que les délibérations soient valables, la présence de la majorité des
 membres est requise.
@@ -161,8 +174,11 @@ propositions dans leur domaine de compétence.
 CHAPITRE 4
 Personnes astreintes
 Art. 11
+
 Incorporation (art. 10 LPCi)
+
 1 Le Service annonce chaque année aux commandements des centres de
+
 recrutement le nombre de personnes astreintes nécessaire par fonction de
 base ainsi que la période et le lieu de l’instruction de base.
 2 Les personnes astreintes de plus de 30 ans et celles qui n’ont pas suivi de
@@ -173,13 +189,17 @@ une journée d’information. Il prononce la libération des volontaires sur
 requête écrite de ceux-ci.
 Art. 12
 Exemption, libération anticipée et exclusion (art. 11 LPCi)
-Le Service décide de l’exemption, de la libération anticipée et de
+1 Le Service décide de l’exemption, de la libération anticipée et de
 l’exclusion de la protection civile. Il décide de la réintégration dans la
 protection civile.
 2 Les demandes de libération anticipée doivent être adressées au Service.
 Elles doivent être présentées sous forme écrite et être, le cas échéant,
 accompagnées du livret de service. Le préavis de l’Etablissement cantonal
-1
+d’assurance des bâtiments est requis par le Service pour la libération
+anticipée des sapeurs-pompiers.
+3 L’exemption de l’obligation de servir est prononcée d’office.
+4 Le Service procède à la libération des personnes astreintes qui ont rempli
+leurs obligations de servir.
 
 4
 
@@ -187,11 +207,6 @@ Protection civile – R
 
 52.11
 
-d’assurance des bâtiments est requis par le Service pour la libération
-anticipée des sapeurs-pompiers.
-3 L’exemption de l’obligation de servir est prononcée d’office.
-4 Le Service procède à la libération des personnes astreintes qui ont rempli
-leurs obligations de servir.
 Art. 13
 
 Ajournements de service et congés (art. 12 al. 2 LPCi)
@@ -208,54 +223,45 @@ applicables par analogie.
 3 En cas d’ajournement d’un service d’instruction, le Service fixe le cours
 de rattrapage, en principe accompli la même année.
 Art. 14
-
 b) Pour des raisons de santé
-
 1 L’appréciation médicale de l’aptitude à faire un service de protection
-
 civile des personnes astreintes est de la compétence :
-a) du médecin-conseil si la requête est présentée avant le cours ; la
-requête est adressée au Service ;
+a) du médecin-conseil si la requête est présentée avant le cours ; la requête
+est adressée au Service ;
 b) du médecin du cours si la requête est présentée pendant le service.
 2 Les personnes malades qui peuvent se déplacer doivent se présenter à
 l’entrée en service.
 3 Le Service désigne le médecin-conseil et les médecins de cours.
 4 L’ordonnance fédérale du 5 décembre 2003 concernant l’appréciation
-médicale des personnes astreintes à servir dans la protection civile
-(OAMP) est applicable pour le surplus.
+médicale des personnes astreintes à servir dans la protection civile (OAMP)
+est applicable pour le surplus.
 Art. 15
 
 Contrôle des personnes astreintes (art. 12 al. 3 LPCi)
 
 1 Le contrôle des personnes astreintes comprend les nom, prénom, numéro
 
-AVS, adresse, fonction PCi, jours et services accomplis ainsi que les
-motifs de la libération anticipée et de l’exemption.
-
+AVS, adresse, fonction PCi, jours et services accomplis ainsi que les motifs
+de la libération anticipée et de l’exemption.
+2 Le Service dispose des données du système de gestion du personnel de
+l’armée (PISA), conformément aux dispositions du droit fédéral.
+3 Le Service cantonal des contributions communique au Service, sur appel,
+les données nécessaires à la mise à jour des adresses des personnes
+astreintes. La procédure d’appel est documentée dans un règlement
+d’utilisation établi par les organes concernés.
+4 Le Service fournit aux commandants des formations les résultats du
+contrôle de corps des personnes astreintes.
 5
 
 Protection civile – R
 
 52.11
 
-2 Le Service dispose des données du système de gestion du personnel de
-
-l’armée (PISA), conformément aux dispositions du droit fédéral.
-3 Le Service cantonal des contributions communique au Service, sur appel,
-
-les données nécessaires à la mise à jour des adresses des personnes
-astreintes. La procédure d’appel est documentée dans un règlement
-d’utilisation établi par les organes concernés.
-4 Le Service fournit aux commandants des formations les résultats du
-contrôle de corps des personnes astreintes.
 CHAPITRE 5
 Instruction
 Art. 16
-
 Généralités (art. 13 al. 1 LPCi)
-
 1 Le Service assure l’instruction des personnes incorporées. Il dispose à cet
-
 effet du personnel instructeur nécessaire, des commandants des formations
 de protection civile et d’un centre d’instruction cantonal.
 2 L’instruction des cadres et des spécialistes peut être organisée en
@@ -284,12 +290,6 @@ le lieu des cours.
 2 Les priorités en matière d’instruction sont fixées comme il suit :
 a) exercice des formations ;
 b) contrôle des abris ;
-6
-
-Protection civile – R
-
-52.11
-
 c) interventions au profit des collectivités publiques ;
 d) interventions au profit de personnes privées.
 3 Le tableau des cours tient lieu de convocation pour les cours de
@@ -298,8 +298,19 @@ convocation individuel.
 4 Le Service informe les personnes astreintes des périodes de cours.
 5 Les personnes astreintes qui, dix jours avant le cours de répétition, n’ont
 pas reçu de convocation en informent immédiatement le Service.
+
+6
+
+Protection civile – R
+
 Art. 19
+
+52.11
+
 Programme et rapport de cours (art. 13 al. 1 LPCi)
+
+1
+
 Les commandants des formations soumettent au Service, pour
 approbation, le programme de détail et le budget du cours ainsi que les
 demandes de matériel supplémentaire au plus tard six semaines avant le
@@ -308,18 +319,14 @@ début du cours.
 a) la liste des participants avec les jours de service accomplis ;
 b) les propositions pour les services d’avancement ;
 c) la comptabilité du cours.
-1
-
 Art. 20
 Frais des cours
-Le Service avance, aux formations concernées, les frais des services
+1 Le Service avance, aux formations concernées, les frais des services
 d’instruction à raison de 26 fr. 20 par homme et par jour.
 2 L’indemnité couvre notamment la solde ainsi que les frais de subsistance,
 du matériel d’emploi et d’utilisation des véhicules.
-3 Après le cours, le fourrier responsable du cours fait parvenir au Service
-un décompte des frais.
-1
-
+3 Après le cours, le fourrier responsable du cours fait parvenir au Service un
+décompte des frais.
 CHAPITRE 6
 Engagement
 Art. 21
@@ -331,36 +338,39 @@ l’installation des sirènes fixes.
 2 Les communes établissent une planification concernant la mise en œuvre
 des moyens d’alarme nécessaires pour que la population qui ne peut pas
 être atteinte par les moyens usuels d’alarme puisse être informée.
+3 La préparation de l’alarme, la transmission de l’alarme à la population et
+la diffusion des consignes de comportement sont exécutées par les organes
+prévus par la législation sur la protection de la population. La compétence
+des organes de la Confédération demeure réservée.
+Art. 22
+
+b) Sirènes (art. 17 OAL)
+
+1
+
+Les communes sont tenues de procéder à l’installation des sirènes
+d’alarme et veillent à l’entretien de celles-ci, conformément aux
+dispositions du droit fédéral et aux directives du Service.
+2 En cas de carence, le Service peut faire procéder à l’installation.
 7
 
 Protection civile – R
 
 52.11
 
-3 La préparation de l’alarme, la transmission de l’alarme à la population et
+3
 
-la diffusion des consignes de comportement sont exécutées par les organes
-prévus par la législation sur la protection de la population. La compétence
-des organes de la Confédération demeure réservée.
-Art. 22
-b) Sirènes (art. 17 OAL)
-Les communes sont tenues de procéder à l’installation des sirènes
-d’alarme et veillent à l’entretien de celles-ci, conformément aux
-dispositions du droit fédéral et aux directives du Service.
-2 En cas de carence, le Service peut faire procéder à l’installation.
-3 Des essais d’alarme générale sont effectués conformément aux
+Des essais d’alarme générale sont effectués conformément aux
 prescriptions fédérales. Le Service en avise la population par la voie de la
 Feuille officielle et de la presse.
-1
-
 Art. 23
 
 Intervention des formations (art. 14 LPCi)
 a) Informations
 1 Les autorités qui mettent sur pied une formation de protection civile pour
-des interventions liées à la protection de personnes et de biens en
-informent au plus vite le Service, en précisant la nature et la durée
-prévisible de l’intervention ainsi que les effectifs qu’il est prévu d’engager.
+des interventions liées à la protection de personnes et de biens en informent
+au plus vite le Service, en précisant la nature et la durée prévisible de
+l’intervention ainsi que les effectifs qu’il est prévu d’engager.
 2 A la fin de l’engagement, les commandants des formations engagées
 fournissent au Service un rapport d’intervention comprenant notamment la
 liste des participants et le nombre de jours accomplis.
@@ -371,28 +381,17 @@ b) Frais
 1 Les frais des interventions sont à la charge de la collectivité qui met sur
 
 pied la formation de protection civile.
-Par frais, on entend la solde des personnes astreintes, les frais de
+2 Par frais, on entend la solde des personnes astreintes, les frais de
 subsistance, les frais d’hébergement, les frais de matériel d’emploi et les
 frais d’utilisation des véhicules.
-
-2
-
 Art. 25
 
-Travaux pratiques au profit de la collectivité (art. 2 et 7
-OIPCC)
+Travaux pratiques au profit de la collectivité (art. 2 et 7 OIPCC)
 a) Requêtes
 aa) de communes
 Les communes qui requièrent l’intervention des corps locaux pour des
 travaux pratiques à leur profit doivent en informer l’autorité compétente en
 règle générale jusqu’au 30 septembre de l’année précédant les travaux.
-
-8
-
-Protection civile – R
-
-52.11
-
 Art. 26
 bb) de personnes privées
 1 Les demandes de travaux pratiques formulées par des personnes privées
@@ -405,6 +404,13 @@ a) qu’ils ne sont pas en mesure d’assurer la tâche par leurs propres
 moyens ;
 b) que ces travaux ne concurrencent pas de façon excessive les entreprises
 privées ;
+
+8
+
+Protection civile – R
+
+52.11
+
 c) que ces travaux n’ont pas pour objectif premier la réalisation d’un
 profit.
 3 Ils joignent à leur requête les documents nécessaires, à savoir
@@ -413,11 +419,8 @@ a) un programme de la manifestation ou des travaux requis, avec, le cas
 échéant, les statuts de l’association constituée ;
 b) le budget de la manifestation ou des travaux.
 Art. 27
-
 b) Autorités compétentes et détermination
-
 1 Les demandes de travaux pratiques sont transmises par les communes aux
-
 commissions régionales, avec, le cas échéant, le préavis des communes si
 elles émanent de personnes privées. Les commissions régionales
 transmettent les demandes au Service, avec leur préavis.
@@ -434,18 +437,19 @@ c) Frais
 
 répartis entre l’Etat et toutes les communes, conformément aux principes
 fixés à l’article 23 al. 2 et 4 LPCi.
-2 Les frais des travaux pratiques réalisés à la demande de personnes
-privées sont à la charge de celles-ci.
+2 Les frais des travaux pratiques réalisés à la demande de personnes privées
+sont à la charge de celles-ci.
 3 Ces frais comprennent la solde des personnes astreintes, les frais de
 subsistance, les frais d’hébergement, les frais de matériel d’emploi et les
+frais d’utilisation des véhicules, pour autant qu’ils ne soient pas pris en
+charge par le requérant.
+
 9
 
 Protection civile – R
 
 52.11
 
-frais d’utilisation des véhicules, pour autant qu’ils ne soient pas pris en
-charge par le requérant.
 CHAPITRE 7
 Ouvrages de protection et matériel
 1. Abris et installations de commandement
@@ -470,44 +474,48 @@ b) Libération de l’obligation de construire (art. 18 OPCi)
 
 un abri privé ou public dans les cas prévus par la législation fédérale.
 2 La demande motivée est présentée avant la mise à l’enquête publique.
-
 Art. 31
+
 c) Gestion des places protégées (art. 47 al. 2 LPPCi)
+
+1
+
 Aucun abri n’est construit dès que le besoin en places protégées est
 considéré comme couvert conformément aux normes fédérales. Dans ce
-cas, les propriétaires restent soumis à l’obligation de payer une
-contribution de remplacement.
+cas, les propriétaires restent soumis à l’obligation de payer une contribution
+de remplacement.
 2 Toutefois, les places protégées doivent dans tous les cas être réalisées
 dans les nouveaux bâtiments lorsque le nombre de places est égal ou
 supérieur à trente.
-1
-
 Art. 32
 
 Abris privés communs (art. 16 LPCi)
 a) Principes
 1 La commune qui ordonne la réunion d’abris privés en abris privés
-communs précise, dans son préavis et dans chaque cas, qui des
+communs précise, dans son préavis et dans chaque cas, qui des propriétaires
+ou d’elle-même construit l’abri privé commun. Elle prend l’avis du Service.
+2 Le nombre de places protégées obligatoires est déterminé conformément
+au droit fédéral.
+
 10
 
 Protection civile – R
 
+Art. 33
+
 52.11
 
-propriétaires ou d’elle-même construit l’abri privé commun. Elle prend
-l’avis du Service.
-2 Le nombre de places protégées obligatoires est déterminé conformément
-au droit fédéral.
-Art. 33
 b) Contributions de rachat
+
 1 Le Conseil d’Etat fixe annuellement, sur la proposition du Service, le
+
 montant des contributions de rachat.
 2 Lorsqu’un propriétaire construit un abri privé commun, la commune lui
 rétrocède les contributions de rachat afférentes à l’objet, selon un calcul
 effectué par le Service.
 3 Si la commune s’associe à un projet pour intégrer des places publiques
-manquantes dans la commune, le Service procède de la même façon pour
-le calcul du coût de ces places protégées.
+manquantes dans la commune, le Service procède de la même façon pour le
+calcul du coût de ces places protégées.
 4 Les intérêts du placement des contributions de rachat ne peuvent être
 utilisés que pour les besoins de la protection civile.
 Art. 34
@@ -524,16 +532,19 @@ soit procédé au contrôle final.
 modernisés. Il peut être chargé par la Confédération du contrôle final des
 installations de commandement.
 4 Les communes qui disposent des services techniques nécessaires
-procèdent aux contrôles finals des abris privés et des abris privés
-communs. Le Service peut collaborer à ces contrôles.
+procèdent aux contrôles finals des abris privés et des abris privés communs.
+Le Service peut collaborer à ces contrôles.
 5 Les dispositions de la législation sur l’aménagement du territoire et les
 constructions concernant la procédure de permis de construire sont
 réservées.
 Art. 35 Contrôles périodiques (art. 15 al. 3 LPCi)
-Les communes effectuent tous les cinq ans les contrôles de l’état de
-préparation et de l’entretien des abris privés, des abris privés communs,
-
-1
+1 Les communes effectuent tous les cinq ans les contrôles de l’état de
+préparation et de l’entretien des abris privés, des abris privés communs, des
+abris publics, des abris pour biens culturels ainsi que du matériel qui équipe
+ces constructions.
+2 En collaboration avec le Service, elles effectuent tous les cinq ans le
+contrôle des installations de commandement et du matériel qui équipe ces
+installations.
 
 11
 
@@ -541,22 +552,16 @@ Protection civile – R
 
 52.11
 
-des abris publics, des abris pour biens culturels ainsi que du matériel qui
-équipe ces constructions.
-2 En collaboration avec le Service, elles effectuent tous les cinq ans le
-contrôle des installations de commandement et du matériel qui équipe ces
-installations.
-3 Pour le contrôle des abris et celui qui est prévu à l’alinéa 2, les
-communes disposent des corps locaux qui effectuent ces tâches dans le
-cadre des services d’instruction.
+3 Pour le contrôle des abris et celui qui est prévu à l’alinéa 2, les communes
+
+disposent des corps locaux qui effectuent ces tâches dans le cadre des
+services d’instruction.
 4 Le contrôle fait l’objet d’un rapport destiné au Service, à la commune et
 au propriétaire.
+
 Art. 36
-
 Mesures en cas de carences (art. 20 LPCi)
-
 1 En cas de carence d’un propriétaire, le Service impartit à l’intéressé un
-
 délai convenable pour s’exécuter. Si ce délai n’est pas observé, il ordonne
 les mesures suivantes :
 a) le versement rétroactif d’une contribution de remplacement pour
@@ -569,7 +574,9 @@ manquantes faisant l’objet de contributions de rachat encaissées, le préfet
 peut exiger, à la demande du Service, que l’abri soit réalisé dans toute
 nouvelle construction.
 Art. 37
+
 Désaffectation (art. 29 OPCi)
+
 Le Service est compétent pour approuver la désaffectation des abris et pour
 prendre les mesures en cas de désaffectation effectuée sans autorisation.
 2. Constructions du service sanitaire
@@ -582,21 +589,19 @@ Obligation de construire et entretien (art. 19 LPCi)
 sanitaire (centres sanitaires protégés et unités d’hôpital protégées),
 comprenant notamment l’implantation, la réalisation et la gestion de ces
 constructions.
+2 Le Service de la santé publique assure la réalisation, l’équipement,
+l’entretien et la modernisation des constructions du service sanitaire. Il
+peut, par voie de convention, déléguer cette tâche à une autre instance.
+3 Les tâches confiées par le droit fédéral aux institutions dont relèvent les
+constructions du service sanitaire sont réservées.
 
 12
 
 Protection civile – R
 
-52.11
-
-2
-
-Le Service de la santé publique assure la réalisation, l’équipement,
-l’entretien et la modernisation des constructions du service sanitaire. Il
-peut, par voie de convention, déléguer cette tâche à une autre instance.
-3 Les tâches confiées par le droit fédéral aux institutions dont relèvent les
-constructions du service sanitaire sont réservées.
 Art. 39
+
+52.11
 
 Contrôles périodiques (art. 19 LPCi)
 
@@ -607,16 +612,14 @@ sanitaire ainsi que du matériel qui équipe ces constructions. Il peut requéri
 2 Il peut être chargé par l’autorité fédérale compétente du contrôle final des
 nouvelles constructions et des installations modernisées.
 3. Entretien du matériel et des installations des communes
+
 Art. 40
-
 Entretien
-
 1 Par entretien du matériel et des installations des communes, on entend les
-
 mesures propres à conserver et à rétablir le parfait état de fonctionnement
 du matériel de sauvetage des communes, du matériel équipant les abris
-publics et les installations de commandement ainsi que le parfait état de
-ces installations.
+publics et les installations de commandement ainsi que le parfait état de ces
+installations.
 2 L’entretien comprend les travaux de maintenance, les réparations et les
 contrôles.
 3 Le remplacement du matériel ou de parties importantes d’installations,
@@ -624,25 +627,19 @@ consécutif notamment à l’usure ou à un mauvais fonctionnement, doit faire
 l’objet d’un rapport circonstancié envoyé au Service.
 Art. 41
 Réparations
-Les petites réparations sont effectuées par les corps locaux ou les
+1 Les petites réparations sont effectuées par les corps locaux ou les
 compagnies d’intervention.
 2 Les formations qui ne sont pas en mesure de procéder elles-mêmes à la
 réparation font établir un devis par une entreprise spécialisée.
 3 Si le montant du devis dépasse 1000 francs, ce dernier est soumis au
 Service qui décide si la réparation peut être confiée à un centre de
-réparation reconnu ou à une entreprise spécialisée. Si la réparation se
-révèle trop onéreuse, eu égard notamment à l’usure de l’objet en cause, le
-Service peut en exiger le remplacement.
-1
-
-13
-
-Protection civile – R
-
-52.11
-
+réparation reconnu ou à une entreprise spécialisée. Si la réparation se révèle
+trop onéreuse, eu égard notamment à l’usure de l’objet en cause, le Service
+peut en exiger le remplacement.
 Art. 42
+
 Inventaire
+
 Le Service et les formations de protection civile tiennent un inventaire du
 matériel de sauvetage et du matériel équipant les installations. Le matériel
 doit être entreposé de manière appropriée.
@@ -650,70 +647,64 @@ Art. 43
 Préposé au matériel
 1 Les formations de protection civile disposent chacune au moins d’un
 préposé au matériel.
+13
+
+Protection civile – R
+
+52.11
+
 2 Elles remettent annuellement au Service, en janvier, un rapport sur l’état
+
 du matériel et des installations. Les rapports sont visés par les
 commandants des formations concernées.
 Art. 44
+
 Contrôle du matériel de sauvetage
+
+1
+
 Le Service procède, en principe tous les cinq ans, à un contrôle du
 matériel de sauvetage.
 2 Les formations de protection civile restent toutefois responsables du
 contrôle périodique de leur matériel.
-1
-
 Art. 45
-
 Autre utilisation
-
 1 L’utilisation du matériel des constructions et des installations à des fins
-
 étrangères à la protection civile nécessite l’assentiment du Service.
-La mise à la disposition d'organisations partenaires du matériel de
+2 La mise à la disposition d'organisations partenaires du matériel de
 sauvetage (cf. art. 21 al. 3 LPCi) fait l’objet d’un protocole de remise de
 matériel.
-
-2
-
 CHAPITRE 8
 Financement
 Art. 46
-
 Définitions (art. 23 al. 2 let. b et d LPCi)
-
 1 Par frais d’instruction, au sens de l’article 23 al. 2 let. b LPCi, on entend :
-
-a)
-b)
-c)
-d)
-e)
-f)
-
-la rémunération du personnel instructeur du Service ;
-les frais de subsistance ;
-la solde des personnes astreintes ;
-la participation aux coûts d’exploitation du centre d’instruction ;
-les frais du médecin de cours ;
-les frais de nettoyage des vêtements ;
-
+a) la rémunération du personnel instructeur du Service ;
+b) les frais de subsistance ;
+c) la solde des personnes astreintes ;
+d) la participation aux coûts d’exploitation du centre d’instruction ;
+e) les frais du médecin de cours ;
+f) les frais de nettoyage des vêtements ;
+g) les frais de transports publics ;
+h) les frais de fournitures et de petit matériel d’emploi ;
+i) les frais d’administration.
+2 Par frais d’exploitation des systèmes d’alarme, au sens de l’article 23 al. 2
+let. d LPCi, on entend :
+a) les frais de location de lignes ;
+b) les frais de maintenance du système de télécommande ;
+c) les frais de réparation ;
 14
 
 Protection civile – R
 
 52.11
 
-g) les frais de transports publics ;
-h) les frais de fournitures et de petit matériel d’emploi ;
-i) les frais d’administration.
-2 Par frais d’exploitation des systèmes d’alarme, au sens de l’article 23 al.
-2 let. d LPCi, on entend :
-a) les frais de location de lignes ;
-b) les frais de maintenance du système de télécommande ;
-c) les frais de réparation ;
 d) les frais de remplacement des sirènes lorsqu'ils ne sont pas pris en
 charge par la Confédération.
 Art. 47
+
 Répartitions des frais entre les communes (art. 23 al. 4 LPCi)
+
 La part des frais incombant aux communes est débitée sur les comptes
 courants de celles-ci ouverts auprès de l’Administration des finances.
 Art. 48
@@ -741,15 +732,7 @@ Art. 50
 
 incriminée et procède à toutes les opérations d’enquête nécessaires ; un
 procès-verbal d’audition est dressé.
-
-15
-
-Protection civile – R
-
-52.11
-
 2 Le Service est compétent pour prononcer les avertissements dans les cas
-
 de peu de gravité. Cette mesure donne lieu à la perception d’un émolument
 de 80 à 200 francs, fixé selon le temps et le travail requis. Les dispositions
 du code de procédure et de juridiction administrative s’appliquent au
@@ -758,6 +741,13 @@ surplus.
 prononcées. Le Service a accès aux dossiers pénaux des personnes
 astreintes condamnées. Les dispositions du code de procédure pénale sont
 applicables par analogie.
+
+15
+
+Protection civile – R
+
+52.11
+
 CHAPITRE 10
 Dispositions finales
 Art. 51
@@ -791,16 +781,12 @@ exemptés ou comme libérés de façon anticipée selon le nouveau droit à
 l’entrée en vigueur de la loi du 23 mars 2004 sur la protection civile.
 2 Les autres catégories de personnes qui ont été exemptées selon l’ancien
 droit sont considérées comme exemptées d’office selon le nouveau droit.
-
-16
-
-Protection civile – R
-
-52.11
-
 Art. 54
+
 d) Organes compétents pour l’alarme
+
 1 Jusqu’à l’entrée en vigueur des dispositions topiques de la législation
+
 spéciale sur la protection de la population, prévues à l’article 21 al. 3, les
 dispositions suivantes s’appliquent.
 2 En cas de catastrophe ou d’autres événements dont la gestion incombe au
@@ -809,18 +795,28 @@ par les organes suivants :
 a) préparation de l’alarme : la Police cantonale ;
 b) ordre d’alarme et diffusion des consignes de comportement : la Police
 cantonale.
+
+16
+
+Protection civile – R
+
+52.11
+
 3 La Police cantonale est compétente pour demander à la Centrale nationale
+
 d’alarme (CENAL) d’ordonner aux communes de déclencher l’alarme,
 conformément à l’article 6 al. 1 let. a OAL.
 Art. 55
+
 Abrogations
+
 Sont abrogés :
 a) le règlement du 26 septembre 2000 sur la protection civile (RPC ; RSF
 52.11) ;
 b) le tarif du 23 novembre 1999 des contributions de remplacement et de
 rachat pour les abris de la protection civile ;
-c) l’arrêté du 11 janvier 1999 relatif à l’organisation de la protection
-civile « OPC 2000 FR » (RSF 52.22).
+c) l’arrêté du 11 janvier 1999 relatif à l’organisation de la protection civile
+« OPC 2000 FR » (RSF 52.22).
 Art. 56
 
 Modifications
@@ -835,23 +831,26 @@ Le règlement du 18 décembre 1984 d’exécution de la loi du 9 mai 1983 sur
 l’aménagement du territoire et les constructions (RSF 710.11) est modifié
 comme il suit :
 …
+Art. 58
+
+c) Centres de renfort pour la défense contre l’incendie
+
+Le règlement du 29 décembre 1967 concernant l’organisation,
+l’exploitation et le subventionnement des centres de renfort pour la défense
+contre l’incendie (RSF 731.3.21) est modifié comme il suit :
+…
+Art. 59
+
+Entrée en vigueur
+
+Le présent règlement entre en vigueur avec effet rétroactif au 1er janvier
+2004.
 
 17
 
 Protection civile – R
 
 52.11
-
-Art. 58
-c) Centres de renfort pour la défense contre l’incendie
-Le règlement du 29 décembre 1967 concernant l’organisation,
-l’exploitation et le subventionnement des centres de renfort pour la défense
-contre l’incendie (RSF 731.3.21) est modifié comme il suit :
-…
-Art. 59
-Entrée en vigueur
-Le présent règlement entre en vigueur avec effet rétroactif au 1er janvier
-2004.
 
 ANNEXE I
 Liste des groupements de communes et des communes
@@ -885,12 +884,6 @@ Mouret, Senèdes, Treyvaux)
 La Brillaz (Autigny, Avry, La Brillaz, Chénens, Corserey,
 Cottens, Matran, Neyruz, Noréaz, Prez-vers-Noréaz)
 
-18
-
-Protection civile – R
-
-52.11
-
 DISTRICT DE LA SINGINE
 10
 11
@@ -910,6 +903,12 @@ Sense Oberland (Brünisried, Oberschrot, Plaffeien, Plasselb,
 Zumholz)
 Hesasch (Heitenried, St. Antoni, Schmitten)
 Tast (Alterswil, St. Ursen, Tafers)
+
+18
+
+Protection civile – R
+
+52.11
 
 DISTRICT DE LA GRUYÈRE
 18
@@ -939,6 +938,7 @@ DISTRICT DU LAC
 29
 
 30
+31
 
 Haut-Lac français (Barberêche, Courtepin, Misery-Courtion,
 Villarepos, Wallenried)
@@ -948,15 +948,6 @@ Verband der Region Murten (Büchslen, Courgevaux,
 Courlevon, Galmiz, Gempenach, Greng, Meyriez, Morat,
 Muntelier, Clavaleyres/BE, Münchenwiler/BE)
 Frak (Agriswil, Fräschels, Kerzers, Ried bei Kerzers)
-
-19
-
-Protection civile – R
-
-31
-
-52.11
-
 Vully (Bas-Vully, Haut-Vully)
 
 DISTRICT DE LA GLÂNE
@@ -972,6 +963,12 @@ Villaz-Saint-Pierre (Châtonnaye, Lussy, Massonnens, Torny,
 Villarimboud, Villaz-Saint-Pierre, Villorsonnens)
 Vuisternens-devant-Romont (Le Châtelard, Grangettes,
 Mézières, Vuisternens-devant-Romont)
+
+19
+
+52.11
+
+Protection civile – R
 
 DISTRICT DE LA BROYE
 36
@@ -999,12 +996,6 @@ Châtel-Saint-Denis (Châtel-Saint-Denis, Remaufens)
 La Biorda (Attalens, Bossonnens, Granges)
 Haute-Veveyse (Le Flon, Saint-Martin, Semsales, La Verrerie)
 
-20
-
-52.11
-
-Protection civile – R
-
 ANNEXE II
 Siège et organisation
 d’intervention
@@ -1026,6 +1017,12 @@ B. Région de protection civile Centre
 Siège : Villars-sur-Glâne
 Autres lieux de stationnement : – Düdingen
 – Fribourg
+20
+
+52.11
+
+Protection civile – R
+
 – Giffers
 C. Région de protection civile Sud
 (districts de la Glâne, de la Gruyère et de la Veveyse)
