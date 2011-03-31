@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "912.510"
-title: "Verordnung zum Gesetz über die Fischerei im Kanton Basel-Stadt"
+title: "Verordnung über die Fischerei im Kanton Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/10304/de"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/10306/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2798"
 format: "pdf"
 ---
@@ -13,295 +13,285 @@ Fischereiverordnung
 
 912.510
 
-Verordnung zum Gesetz über die Fischerei
-im Kanton Basel-Stadt (Fischereiverordnung)1)
-Vom 18. März 20032)
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Bundesgesetz vom 21. Juni 1991 über die Fischerei3) und die dazugehörige
-Verordnung vom 24. November 19934) sowie gestützt auf § 3 des Gesetzes über die Fischerei im Kanton Basel-Stadt vom 13. Dezember 19785),
-beschliesst:
-Die Verordnung zum Gesetz über die Fischerei im Kanton BaselStadt (Fischereiverordnung) vom 1. März 1994 wird total revidiert:
+CS
+Verordnung
+2011-025 über die Fischerei im Kanton Basel-Stadt1)
 
-i. aufsichtsorgane
-Departement für Wirtschaft, Soziales und Umwelt
-§ 1. Die Aufsicht über die Fischerei im Kanton Basel-Stadt obliegt
-dem Departement für Wirtschaft, Soziales und Umwelt, das diese Aufgabe im Sinn von § 2 delegiert.
-Fischereiaufsicht
-§ 2. Die unmittelbare Aufsicht über die Fischerei übt die Fischereiaufsicht aus.
+(Fischereiverordnung)
+Vom 8. Februar 2011
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Bundesgesetz über die Fischerei (BGF) vom 21. Juni 19912) und die Verordnung zum Bundesgesetz über die Fischerei (VBGF) vom 24. November
+19933) sowie gestützt auf § 3 des Gesetzes über die Fischerei im Kanton
+Basel-Stadt vom 13. Dezember 19784), beschliesst:
+
+I. Aufsichtsorgane
+Aufsichts- und Vollzugsbehörde
+§ 1. Das Departement für Wirtschaft, Soziales und Umwelt (WSU)
+hat die Aufsicht über die Fischerei im Kanton Basel-Stadt. Das Amt für
+Umwelt und Energie (AUE) ist die kantonale Vollzugsbehörde.
+Kantonale Fischereiverwaltung und Kantonale Fischereiaufsicht
+§ 2. Das AUE sorgt für die Berücksichtigung der Nachhaltigkeit bei
+der Nutzung und Bewirtschaftung der einheimischen Fisch- und Krebsbestände. Es trifft Massnahmen zum Schutz und Erhalt gefährdeter
+Arten und Rassen sowie ihrer Lebensräume.
 2
-Der Fischereiaufsicht ist auch die Besorgung der Kantonalen Fischaufzuchtanstalt und die Kontrolle über die privaten Fischbrutanstalten
-übertragen.
+Die Kantonale Fischereiaufsicht übt die unmittelbare Aufsicht über
+die Fischerei aus. Sie ist auch für die Überwachung von Fischzuchtanstalten zuständig.
 3
-Mit der Aufsicht über die Fischerei sind ausserdem die Kantonspolizei sowie das Grenzwachtkorps betraut.
+Bei Gewässerverunreinigungen, die ein Fischsterben zur Folge
+haben, beurteilt die Kantonale Fischereiaufsicht das Schadensausmass.
+4
+Die Kantonspolizei unterstützt die Kantonale Fischereiaufsicht bei
+den Kontrollgängen. Sie kann eigenständige Kontrollen der Ausweise
+durchführen.
 Beizug der Fischereiberechtigten
-§ 3. Zur Abklärung grundsätzlicher Fischereifragen zieht die Fischereiaufsicht Beauftragte der Fischereiberechtigten zu.
+§ 3. Zur Abklärung grundsätzlicher Fischereifragen kann das AUE
+Delegierte der Fischereiverbände beiziehen.
 
 1)
 
-Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der ZuständigkeitsV vom 9. 12. 2008, § 3 Ziff. 123 (wirksam seit 1. 1. 2009, publiziert am
-18. 3. 2009, SG 153.110) ist die vorliegende V an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1 samt Titel; 5 Abs. 2; 9; 28 Abs. 1;
-32 Abs. 3; 33).
-2)
-Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 9. 5. 2003.
-3)
+Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 5. 4. 2011.
 SR 923.0.
-4)
+3)
 SR 923.01.
-5)
+4)
 SG 912.500.
+2)
 
 1
-1. 1. 2009 81
+1. 5. 2011 87
 
 912.510
 
 Jagd und Fischerei
 
-ii. fischereirecht
-Systeme
-§ 4. Die Verleihung der Fischereirechte erfolgt im Kanton BaselStadt nach folgenden Systemen:
-– für den Rhein: Patentsystem;
-– für die Wiese und ihre Nebenkanäle sowie für die Birs: Pachtsystem.
-Fischerprüfung/Fischerkarten
-§ 5. Den Fischfang im Kanton Basel-Stadt darf nur ausüben, wer eine
-entsprechende amtliche Fischerkarte besitzt und die Fischerprüfung
-bestanden hat. Die Fischereiaufsicht kann Ausnahmebewilligungen erteilen. Personen, welche das 14. Altersjahr noch nicht zurückgelegt
-haben, sind von der Fischerprüfung befreit.
+II. Fischereirechte
+Vergabe von Fischereirechten
+§ 4. Die Vergabe von Fischereirechten steht in der Stadt Basel dem
+AUE und in Riehen der Gemeinde zu. Vorbehalten bleiben herkömmliche und vertraglich erworbene Rechte Dritter.
 2
-Die Fischerprüfung im Kanton Basel-Stadt wird von der Fischereiaufsicht abgenommen, die in Absprache mit den Fischereiberechtigten
-die Prüfungsmodalitäten in einem Reglement festlegt. Die Prüfungsgebühren werden durch das Departement für Wirtschaft, Soziales und
-Umwelt festgelegt.
+Die Inhaberinnen und Inhaber von Privatfischweiden müssen die fischereirechtlichen Bestimmungen sowie die übrigen Pflichten einhalten, die ihnen aufgrund der Fischereigesetzgebung obliegen. Sie können ihr Fischereirecht weiter verpachten.
+Patent- und Pachtsystem / Fischereikarten
+§ 5. Die Vergabe der Fischereirechte erfolgt im Kanton Basel-Stadt
+nach folgenden Systemen:
+a) für den Rhein: Patentsystem
+b) für die Wiese und deren Nebengewässer sowie für die Birs: Pachtsystem
+2
+Den Fischfang im Kanton Basel-Stadt darf nur ausüben, wer eine entsprechende Fischereikarte besitzt.
+Sachkundenachweis
+§ 6. Fischereikarten dürfen nur an Personen abgegeben werden, die
+nachweisen, dass sie in einem vom AUE anerkannten Kurs ausreichende Sachkenntnisse erworben haben.
+2
+Das AUE anerkennt Kurse der Fischereiorganisationen, wenn der
+Kursinhalt mindestens folgendes Wissen vermittelt:
+a) Anhaken und Anlanden von Fischen
+b) Behandeln von gefangenen Fischen
+c) Töten von Fischen
+d) Zurücksetzen von Fischen ins Wasser
+e) Körperbau von Fischen
+f) Funktion der Organsysteme
+g) Artenkenntnis über die vorkommenden Fischarten und Krebse
+h) Lebensraumansprüche der Fische
+i) Fischereigesetzgebung
 3
-Für die Anerkennung ausserkantonaler und ausländischer Fischerprüfungen ist die Fischereiaufsicht zuständig.
+Das AUE kann die Durchführung der Kurse an den Kantonalen
+Fischereiverband delegieren.
 4
-Die Fischerkarten werden jeweils auf die Dauer eines Jahres für den
-Stadtbann von der Fischereiaufsicht, für die Gemeinde Riehen von der
-Gemeindekanzlei ausgestellt.
+Im Ausland erworbene Fischereiprüfungen und Sachkundenachweise anderer Kantone werden anerkannt, sofern sie die gleichen Anforderungen erfüllen wie der Sachkundenachweis im Kanton BaselStadt.
 5
-Die Ausgabe von Fischerkarten kann auch an Personen erfolgen, die
-nicht im Kanton Basel-Stadt wohnhaft sind.
+Die Kantonale Fischereiaufsicht führt eine Liste der anerkannten
+Sachkundenachweise.
 6
-Beim erstmaligen Bezug der Fischerkarte ist das Fischerbrevet vorzulegen.
+Personen, welche das 14. Altersjahr noch nicht zurückgelegt haben,
+sind vom Sachkundenachweis befreit, sofern sie von einer Person mit
+Sachkundenachweis begleitet werden. Wenn sie die Sachkundeprüfung
+bestanden haben, dürfen sie ohne Begleitung fischen.
+
+2
+
+Fischereiverordnung
+
+912.510
+
+Ausstellen der Fischereikarten
+§ 7. Die Fischereikarten für den Rhein werden vom AUE ausgestellt.
+Die Fischereikarten für die Wiese und ihre Nebengewässer werden
+für das Gemeindegebiet Riehen von der Gemeindekanzlei ausgestellt.
+3
+Für das Ausstellen von Fischereikarten für Wiese und Birs im Stadtgebiet sind die jeweiligen Pächterinnen und Pächter verantwortlich.
+4
+Fischereikarten können auch an Personen ausgestellt werden, die
+nicht im Kanton Basel-Stadt wohnen.
+2
+
 Kategorien
-§ 6. Folgende Kategorien von Fischerkarten werden ausgegeben:
-a) Fischerkarte I Wiese, berechtigt zum Fischen in der Wiese und
-ihren Nebenkanälen in den im Pachtvertrag bezeichneten Gebieten und mit den gesetzlich und vertraglich festgelegten Fanggeräten.
-b) Fischerkarte I Birs, berechtigt zum Fischen von der Grenze des
+§ 8. Im Kanton Basel-Stadt sind folgende Kategorien von Fischereikarten erhältlich:
+a) «Fischereikarte Wiese»: berechtigt zum Fischen in der Wiese und
+ihren Nebengewässern in den im Pachtvertrag bezeichneten Gebieten und mit den in dieser Verordnung und vertraglich festgelegten Fanggeräten.
+b) «Fischereikarte Birs»: berechtigt zum Fischen von der Grenze des
 Kantons Basel-Landschaft unterhalb der Birsbrücke bei St. Jakob
-bis zum Rhein (Eisenbahnbrücke, mittlerer Pfeiler) mit den gesetzlich und vertraglich festgelegten Fanggeräten.
-c) Fischerkarte II, berechtigt zum Fischen im Rhein mit Fischgalgen
-und im Umkreis von 30 m davon mit Angel, Handbären, Reusen.
-Die Karte berechtigt ebenfalls zur Angelfischerei im Rhein, Stadtbann, vom Ufer aus. Inhaberinnen und Inhaber der Fischerkarte II
-können Besitzerinnen und Besitzern von Fischerkarten IV bis VI
-den Fischfang im Umkreis ihres Galgens erlauben.
-
-2
-
-Fischereiverordnung
-
-912.510
-
-d) Die drei nachgenannten Fischerkarten IV, V und VI berechtigen
-zur Angelfischerei im Rhein im Stadtbann vom Ufer aus, mit Ausnahme des linken Rheinufers zwischen Birsmündung und Eisenbahnbrücke sowie im Gebiet des Rheinhafens und der Schonstrecken.
-e) Fischerkarte IV, mit der Setzangel, Löffel, Spinner, künstlicher
-Fliege, fliegender Angel mit natürlichem oder künstlichem Köder.
-f) Fischerkarte V, für Jugendliche ab dem 8. bis zum zurückgelegten
-14. Altersjahr, mit der fliegenden Angel und einem Haken; das
-Setzen ist verboten.
-g) Fischerkarte VI (Tageskarte Rhein), mit Setzangel, Löffel, Spinner, künstlicher Fliege, fliegender Angel mit natürlichem oder
-künstlichem Köder
-h) Fischerkarte VII (Tageskarte), berechtigt zum Fischen in Wiese
-oder Birs (zuständig für die Ausgabe dieser Fischerkarte ist der/die
-jeweilige Pächter/in).
-Fischen im Rheinhafengebiet
-2
-
-§ 7.6) Das Fischen im Gebiet des Rheinhafens ist verboten.
-Das Hafengebiet umfasst:
-a) Den Rheinhafen St. Johann, welcher sich linksrheinisch von oberhalb der Dreirosenbrücke (Rhein-km 167,8) bis zur Landesgrenze
-mit Frankreich (Rhein-km 168,4) erstreckt, und
-b) die Rheinhäfen Klybeck und Kleinhüningen welche sich rechtsrheinisch von oberhalb der Dreirosenbrücke (Rhein-km 167,7
-bzw. Ende Auszugsgleis) bis zur Landesgrenze mit Deutschland
-(Rhein-km 170,0) erstrecken.
-
-iii. die fischerei in wiese und birs
-Pacht
-§ 8. Die Verpachtung der Wiese und ihren Nebenkanälen sowie der
-Birs im Stadtbann Basel erfolgt auf die Dauer von acht Jahren.
-2
-Die jährliche Pachtgebühr sowie Einzelheiten der Pacht werden
-durch den jeweiligen Pachtvertrag geregelt.
-3
-Für die Wiese und die Birs im Stadtbann Basel dürfen höchstens je
-45 Fischerkarten ausgegeben werden.
-Verfahren
-§ 9. Das Departement für Wirtschaft, Soziales und Umwelt bietet die
-Pacht vorerst zu einer vom Regierungsrat festgelegten Pauschale dem
-Kantonalen Fischerei-Verband Basel-Stadt oder allfälligen Rechtsnachfolgenden an. Schlägt der Verband die Pacht aus, kommen die
-Pachtgewässer zum öffentlichen Angebot.
-
-6)
-
-§ 7 Abs. 1 in der Fassung von § 3 Ziff. 123 der ZuständigkeitsV vom 9. 12. 2008
-(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+bis zum Rhein (Eisenbahnbrücke, mittlerer Pfeiler) mit den in dieser Verordnung und vertraglich festgelegten Fanggeräten.
+c) «Galgenkarte Rhein»: berechtigt zum Fischen im Rhein mit Fischgalgen und im Umkreis von 30 m davon mit Angel, Handbären,
+Reusen. Die Karte berechtigt ebenfalls zur Angelfischerei im
+Rhein vom Ufer aus. Inhaberinnen und Inhaber der Galgenkarte
+Rhein können Besitzerinnen und Besitzern der «Fischereikarte
+Rhein» den Fischfang im Umkreis ihres Galgens erlauben.
+d) «Fischereikarte Rhein»: berechtigt zur Angelfischerei im Rhein
+vom Ufer aus (mit Ausnahme des linken Rheinufers zwischen
+Birsmündung und Eisenbahnbrücke sowie im Gebiet des Rheinhafens).
+e) «Jugendfischereikarte Rhein»: berechtigt Jugendliche ab dem
+8. bis zum 14. Altersjahr zur Angelfischerei im Rhein vom Ufer aus
+(mit Ausnahme des linken Rheinufers zwischen Birsmündung und
+Eisenbahnbrücke sowie im Gebiet des Rheinhafens).
+f) «Tageskarte Rhein»: berechtigt zur Angelfischerei im Rhein vom
+Ufer aus (mit Ausnahme des linken Rheinufers zwischen Birsmündung und Eisenbahnbrücke sowie im Gebiet des Rheinhafens).
+g) «Tageskarte Wiese» und «Tageskarte Birs»: berechtigen zum
+Fischen in Wiese bzw. Birs.
 
 3
-1. 1. 2009 81
+1. 5. 2011 87
 
 912.510
 
 Jagd und Fischerei
 
-iv. ausübung der fischerei
-Allgemeines
-§ 10. Über die Ausübung der Fischerei gelten in sämtlichen Gewässern des Kantons Basel-Stadt die nachfolgenden Bestimmungen.
+III. Die Fischerei in Wiese und Birs
+Verpachtung
+§ 9. Das AUE bietet die Pacht der Wiese und ihren Nebengewässern
+sowie der Birs im Stadtgebiet zu einer vom Regierungsrat festgelegten
+Pauschale dem Kantonalen Fischerei-Verband Basel-Stadt oder allfälligen Rechtsnachfolgenden an. Schlägt der Verband die Pacht aus, wird
+sie öffentlich ausgeschrieben. Die Verpachtung der Gewässer in der
+Gemeinde Riehen erfolgt nach kommunalem Recht.
 2
-Vorbehalten bleiben Vereinbarungen in den Pachtverträgen bezüglich der Wiese und der Birs, soweit sie zwingendes Bundesrecht und
-kantonales Recht berücksichtigen.
-Ausweispflicht
-§ 11. Jede Fischerin und jeder Fischer hat ihre bzw. seine Fischerkarte
-sowie einen amtlichen Ausweis beim Fischen auf sich zu tragen und den
-Weisungen der Aufsichtsorgane Folge zu leisten. Insbesondere sind die
-Fischerkarten und der Ausweis auf Verlangen hin vorzuweisen.
-Angelfischerei
-§ 12. Gleichzeitig darf nur mit einer Angelrute gefischt werden. Lediglich beim Angelfischen mit der Setzangel darf noch mit einer zweiten Angelrute, die nicht eine Setzangel zu sein braucht, gefischt werden. Beim Fischen mit der Setzangel, der künstlichen Fliege und der
-fliegenden Angel dürfen höchstens drei Haken verwendet werden. Als
-Fischen mit fliegender Angel gilt die Angelfischerei mit von Hand geführter Angelrute mit oder ohne Kork, mit geringer oder ohne Bleibeschwerung, aber mit treibendem natürlichem oder künstlichem Köder
-jedoch ohne Köderfisch. Das Fischen mit einem lebenden Köderfisch
-ist verboten.
-2
-Mit Ausnahme der Raubfisch-Angelei und der Setz-Angelei im
-Rhein ist das Angelfischen in allen Gewässern nur ohne Widerhaken
-gestattet. Die Verwendung des sogenannten Goldhakens ist verboten.
+Der Pachtvertrag muss mindestens Folgendes enthalten: Bezeichnung der Verpachtenden, Bezeichnung der Pachtenden, Umschreibung des Pachtreviers, Dauer des Pachtvertrages, Höhe des Pachtzinses, Art und Menge des Fischbesatzes, Mindest- und Höchstzahl der Fischereikarten, Hinweis auf die solidarische Haftung der Pachtenden,
+Hinweis auf die Pflicht zur Führung einer Fangstatistik, Hinweis auf die
+Straffolgen bei Nichtbeachten der fischereirechtlichen Vorschriften.
 3
-Die Fischerin und der Fischer sind verpflichtet, sich in unmittelbarer
-Nähe der Angelrute aufzuhalten und diese im Auge zu behalten.
+Für die Wiese und die Birs im Gebiet der Stadt Basel dürfen höchstens je 45 Fischereikarten ausgegeben werden.
 4
-Jegliches Anfüttern ist verboten.
-Dauer der Angelfischerei
-§ 13. Die Angelfischerei ist während des ganzen Jahres gestattet. In
-der Zeit vom 1. Oktober bis Ende Februar ist sie jedoch auf die Zapfenfischerei und das Fischen mit der Setzangel, Löffel und Spinner beschränkt. Während dieser Zeit darf mit Löffel und Spinner nur gefischt
-werden, wenn diese Geräte, ohne Haken gemessen, mindestens 8 cm
-lang sind und keine Widerhaken besitzen. Das Fliegenfischen ist das
-ganze Jahr erlaubt. Während der Schonzeit der Forellen müssen tote
-Köderfische mindestens 10 cm lang sein.
-Reusen
-§ 14. Reusen sind an der Wasseroberfläche zu markieren und dürfen
-nicht länger als 24 Stunden im Wasser belassen werden (gilt nur für die
-Fischerkarte II).
-4
+Die Kantonale Fischereiaufsicht kann jederzeit von den Pachtenden
+Auskunft über die ausgegebenen Fischereikarten verlangen und Einsicht in die Akten nehmen.
+5
+Die Pachtenden sind verpflichtet, jeweils unaufgefordert bis zum
+31. Januar der Kantonalen Fischereiaufsicht eine Fangstatistik des vergangenen Jahres abzugeben.
+Auflösung des Pachtverhältnisses
+§ 10. Das AUE ist befugt, Pachtverhältnisse im Stadtgebiet aufzulösen, wenn die Pachtenden gegen fischereirechtliche Bestimmungen
+verstossen, mit der Bezahlung des Pachtzinses in Verzug sind oder
+wenn sie gegen den Pachtvertrag verstossen.
 
-912.510
+IV. Ausübung der Fischerei
+Allgemeines
+§ 11. Über die Ausübung der Fischerei gelten in sämtlichen Gewässern des Kantons Basel-Stadt die nachfolgenden Bestimmungen.
+2
+Vorbehalten bleiben Vereinbarungen in den Pachtverträgen bezüglich der Wiese und der Birs, soweit sie Bundesrecht und kantonales
+Recht berücksichtigen.
+Ausweispflicht
+§ 12. Jede fischende Person muss beim Fischen die Fischereikarte,
+das Fangbüchlein sowie einen amtlichen Ausweis auf sich tragen. Sie
+haben diese den Aufsichtsorganen auf Verlangen vorzuweisen.
+
+4
 
 Fischereiverordnung
 
-Schonzeiten und Mindestmasse
-§ 15. Für die nachgenannten Fischarten werden folgende Schonzeiten und Mindestmasse festgesetzt:
-Fischarten
+912.510
 
-Schonzeiten
-
-Äsche . . . . . . . . . . . . . . .
-Hecht . . . . . . . . . . . . . . .
-Zander . . . . . . . . . . . . . .
-Barsch(Egli) . . . . . . . . . .
-Barbe . . . . . . . . . . . . . . .
-Schleie . . . . . . . . . . . . . . .
-Rheinforelle (Seeforelle)
-Übrige Forellenarten . . .
-Karpfen . . . . . . . . . . . . . .
-Aal . . . . . . . . . . . . . . . . . .
-
-1. Februar bis 30. April
-1. März bis 30. April
-1. April bis 31. Mai
-
-Mindestmass
-
-30 cm
-50 cm
-45 cm
-18 cm
-30 cm
-25 cm
-1. Oktober bis Ende Februar 35 cm
-1. Oktober bis Ende Februar 28 cm
-30 cm
-30 cm
-
-Ist der Normalbestand des Aals wieder erreicht, kann sein Mindestmass, nach
-Absprache mit den Fischereiberechtigten, bis auf 50 cm erhöht werden.
+Fanggeräte und Fangarten
+§ 13. Der Fang von Fischen muss schonend erfolgen. Die Fanggeräte
+und Fangarten dürfen den Tieren keine unnötigen Schäden zufügen.
 2
-Das Mindestmass der vorbezeichneten Fische bezieht sich auf die
-Länge, gemessen von der Kopfspitze bis zu den Spitzen der natürlich
-ausgebreiteten Schwanzflosse.
+In sämtlichen Gewässern darf nur mit einer Angelrute gefischt werden. Lediglich beim Angelfischen im Rhein mit der Setzangel und der
+Fischereikarte Rhein darf noch mit einer zweiten Angelrute gefischt
+werden.
 3
-Werden Fische gefangen, die das Fangmindestmass nicht erreichen,
-so dürfen diese nicht behändigt werden. Sie sind unter allen Umständen sofort sorgfältig wieder auszusetzen. Dasselbe gilt für Fische, die
-während der Schonzeit gefangen werden. Lässt sich ein auszusetzender
-Fisch nicht ohne Verletzung vom Haken lösen, so ist der Angelhaken
-vom Vorfach abzuschneiden. Die Fische sind mit angefeuchteten Händen oder nassen Tüchern möglichst schonend anzufassen.
+Jede Angelrute darf nur mit einem Haken, einem Kunstköder oder
+einem Kunstködersystem im Originalzustand mit maximal drei Haken
+ausgestattet werden. Doppelhaken und Drilling gelten als ein Haken.
+Die Verwendung von galvanisch behandelten Haken sowie Goldhaken
+ist verboten.
 4
-Das Auswechseln behändigter, also nicht unmittelbar nach dem Fang
-wieder ausgesetzter Fische, ist untersagt.
+Die Verwendung von Widerhaken jeglicher Art ist verboten.
 5
-In den Gewässern Wiese und Birs gilt für Hecht und Zander keine
-Schonzeit.
+Die Fischenden müssen sich in unmittelbarer Nähe der Angelrute
+aufhalten und diese im Auge behalten.
 6
-Alle einheimischen Krebsarten sowie die nachstehenden in ihrem
-Bestand gefährdeten Fischarten werden das ganze Jahr geschont:
-Strömer, Schneider, Bitterling, Groppe, Moderlieschen, Bachneunauge, Steinbeisser, Gründling, Schlammbeitzker und Lachs.
+Folgende Handlungen und Fangarten sind verboten:
+a) das Anfüttern,
+b) das Fischen mit lebenden Köderfischen,
+c) das Fischen vom Boot aus,
+d) das Hältern von Fischen in Setzkeschern jeglicher Art,
+e) das Fischen mit Jauche- und Fleischmaden.
 7
-Für nicht einheimische Krebsarten, insbesondere für den Amerikanischen Flusskrebs und für den Kamberkrebs, gelten während des ganzen
-Jahres in allen Gewässern weder Mindestmasse noch Schonzeiten.
-
-Nachtfischverbot
-§ 16. Jegliche Nachtfischerei ist verboten. Als Nacht gilt die Zeit zwischen 23.00 bis 05.00 Uhr während der Sommerzeit und 22.00 bis
-06.00Uhr während der Winterzeit.
+Fische, welche die Fangkriterien des Anhangs zu dieser Verordnung
+erfüllen, dürfen nicht zurückgesetzt werden und müssen unmittelbar
+nach dem Fang resp. vor dem Angellösen getötet werden.
+Zeitliche Einschränkungen der Fischerei
+§ 14. Die Fischerei mit Galgen ist während des ganzen Jahres gestattet.
 2
-Die Fischereiaufsicht kann Ausnahmen bewilligen.
+In der Zeit vom 1. Oktober bis Ende Februar ist die Angelfischerei
+auf die Zapfenfischerei und das Fischen mit Setzangel, Löffel und Spinner beschränkt. Während dieser Zeit darf mit Löffel und Spinner nur
+gefischt werden, wenn diese Geräte, ohne Haken gemessen, mindestens 8 cm lang sind.
+3
+Das Fliegenfischen ist das ganze Jahr erlaubt. Während der Schonzeit
+der Forellen müssen tote Köderfische mindestens 10 cm lang sein.
+4
+Das Fischen in der Nacht ist verboten. Als Nacht gilt die Zeit von
+24.00 bis 05.00 Uhr während der Sommerzeit und von 22.00 bis 06.00
+Uhr während der Winterzeit.
+Galgenfischerei im Rhein
+§ 15. Reusen sind an der Wasseroberfläche zu markieren und dürfen
+nicht länger als 24 Stunden im Wasser belassen werden.
 
 5
-1. 1. 2009 81
+1. 5. 2011 87
 
 912.510
 
 Jagd und Fischerei
 
 Fanglimite für Fische
-§ 17. Inhaberinnen und Inhaber einer Fischerkarte dürfen pro Tag
-nicht mehr als drei Edelfische (Forellen und/oder Äschen) behändigen.
-Im Rhein gilt diese Fanglimite von drei Fischen auch für Hecht und/
-oder Zander.
-Hältern von Fischen
-§ 18. Das Hältern von Fischen in Setzkeschern jeglicher Art ist verboten.
+§ 16. Pro Tag dürfen nicht mehr als drei Edelfische (Forellen und /
+oder Äschen) gefangen werden. Im Rhein gilt die Fanglimite von drei
+Fischen auch für Hecht und / oder Zander.
+Sonderfänge
+§ 17. Das AUE kann Bewilligungen für Sonderfänge erteilen:
+a) für die Fischzucht,
+b) für Hegemassnahmen,
+c) zu wissenschaftlichen Zwecken oder
+d) wenn diese in anderer Weise der Erhaltung eines wertvollen und
+artenreichen Fisch- oder Krebsbestandes dienen.
 2
-Werden gefangene Fische behändigt, sind sie vor dem Angellösen zu
-töten.
-Schonbewilligungen
-§ 19. Zur Gewinnung von Brutmaterial für die künstliche Fischzucht
-können von der Fischereiaufsicht Bewilligungen (Schonkarten) an die
-Inhaberinnen und Inhaber der Fischerkarten I–II erteilt werden. Die
-Inhaberinnen und Inhaber einer solchen Bewilligung müssen über
-einen Fischkasten oder einen Lagel verfügen.
-Fischnährtiere
-§ 20. Zur Gewinnung von Fischnährtieren aus öffentlichen Gewässern zu wissenschaftlichen Zwecken bedarf es einer Bewilligung der Fischereiaufsicht.
+Das AUE kann Personen, welche einen Elektrofangkurs bestanden
+haben, im Einzelfall die Verwendung von Elektrofanggeräten oder anderen geeigneten ausserordentlichen Fangmethoden bewilligen. Die
+Kantonale Fischereiaufsicht kontrolliert die Fänge.
+Köderfische / Fischnährtiere
+§ 18. Der Fang von Köderfischen ist mit der Köderflasche, der Reuse
+und dem Senknetz erlaubt. Die Köderfische müssen unmittelbar nach
+dem Fang getötet werden. Für andere Fangmethoden muss vorgängig
+eine Bewilligung des AUE eingeholt werden.
 2
-Die Fischereiaufsicht kann Pächtern bzw. Pächterinnen, welche
-einen Elektrofangkurs bestanden haben, im Einzelfall die Verwendung
-von Elektrofanggeräten oder anderen geeigneten ausserordentlichen
-Fangmethoden gestatten. Eine hinreichende Kontrolle ist durch die Fischereiaufsicht zu gewährleisten.
-Statistik und Meldepflicht
-§ 21. Jede Fischerin und jeder Fischer ist verpflichtet, über die gefangenen Fische nach Art, Stückzahl und Gewicht eine Jahresstatistik zu
-führen und diese bis Ende März des dem Fischereijahr folgenden Jahres der Fischereiaufsicht zuzustellen; auch leere Statistiken unterliegen
-der Zustellungspflicht. Die gefangenen Fische sind sofort nach dem
-Fang in das Statistikblatt einzutragen.
-2
-Wird die Statistik nicht ordnungsgemäss geführt oder bis spätestens
-Ende März des dem Fischereijahr folgenden Jahres nicht zugestellt,
-kann die Fischereiaufsicht die Fischerkarte entziehen.
+Als Köderfische dürfen nur Fischarten verwendet werden, für die
+weder ein Fangmindestmass noch eine Schonzeit vorgeschrieben ist
+(siehe Anhang). Pro Tag und fischende Person dürfen maximal 20 Köderfische gefangen werden.
 3
-Beobachtungen von markierten Fischen sind der Fischereiaufsicht zu
-melden; Fischmarken sind dieser unverzüglich zuzustellen.
+Köderfische und Fischnährtiere müssen aus dem befischten Gewässer stammen. Fischnährtiere sind, sofern sie wieder freigelassen werden, in das gleiche Gewässer zurückzusetzen.
+4
+Die Gewinnung von Fischnährtieren und Köderfischen zum Zweck
+des gewerbsmässigen Verkaufs ist verboten.
+5
+Für die Entnahme von Fischnährtieren für wissenschaftliche Zwecke
+ist eine Bewilligung des AUE nötig.
+Meldepflicht der Fänge
+§ 19. Alle fischenden Personen müssen jeden behändigten Fisch sofort im Fangbüchlein eintragen.
+2
+Ebenso muss zu Beginn jedes Fischgangs das Datum eingetragen
+werden.
+3
+Das ausgefüllte Fangbüchlein muss bis spätestens am 31. Januar des
+folgenden Jahres der Kantonalen Fischereiaufsicht eingereicht werden.
+Auch leere Fangbüchlein müssen eingesandt werden.
+4
+Wird das Fangbüchlein nicht ordnungsgemäss geführt oder nicht bis
+spätestens am 31. Januar des folgenden Jahres eingereicht, kann die
+Kantonale Fischereiaufsicht die Fischereikarte entziehen.
 
 6
 
@@ -309,135 +299,210 @@ Fischereiverordnung
 
 912.510
 
-Fischerei im Bereich der Rheinbadeanstalten
-§ 22. Die Fischerei ist während der Badesaison der Rheinbadeanstalten Breite und St. Johann innerhalb der markierten Bereiche verboten.
-Erlass von Verboten durch die Fischereiaufsicht
-§ 23. Die Fischereiaufsicht kann aus Gründen des Naturschutzes, der
-Sicherheit oder der Rücksichtnahme auf bauliche und gewerbliche Tätigkeiten den Fischfang an bestimmten Stellen des Reviers für eine befristete Zeit verbieten. Sofern erforderlich, kann das Verbot für unbestimmte Zeit angeordnet werden.
+Fischeinsatz
+§ 20. Die Kantonale Fischereiaufsicht bestimmt in allen Gewässern
+des Kantons Art, Menge, Qualität und Altersklassen der einzusetzenden Fische in die Gewässer. Dabei berücksichtigt sie die Ertragsfähigkeit des Gewässers, die Fangzahlen und die Abgänge durch Raubfrass
+und Fischkrankheiten.
 2
-Ein Fischverbot zwecks Aufbau eines gesunden Fischbestandes (z. B.
-nach grossen Fischsterben) kann für gewisse Reviere oder Revierstellen angeordnet werden.
+Alle Fischeinsätze müssen mindestens 14 Tage im Voraus der Kantonalen Fischereiaufsicht schriftlich gemeldet werden.
 3
-Die Gemeindezuständigkeit bleibt vorbehalten.
-
-v. gebühren
-§ 24. Die Fischereiaufsicht erhebt von den Fischerkarteninhaberinnen und -inhabern (§ 6) folgende Gebühren.
-Fischerkarte I Wiese . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30.–
-Fischerkarte I Birs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30.–
-Fischerkarte II . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80.–
-Fischerkarte IV . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 50.–
-Fischerkarte V . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10.–
-Fischerkarte VI . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20.–
-Fischerkarte VII . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20.–
+Die Kantonale Fischereiaufsicht nimmt Fischeinsätze, welche bis
+zum Ende der Besatzperiode nicht vorgenommen worden sind, auf
+Kosten der Pflichtigen vor.
+4
+Der Einsatz fangfähiger Fische ist verboten. In begründeten Fällen
+kann die Kantonale Fischereiaufsicht Ausnahmen bewilligen.
+Einschränkungen der Fischerei
+§ 21. Das Fischen im Gebiet des Rheinhafens ist verboten. Die
+Schweizerischen Rheinhäfen können Ausnahmen bewilligen.
 2
-Die Gebühren für die von Gemeinden ausgestellten Fischerkarten
-werden durch die Gemeinden festgesetzt.
-§ 25. Die Fischerkarten I Wiese und I Birs werden auf Antrag der
-Pächterin oder des Pächters ausgestellt.
-2
-Die von den Fischkarteninhaberinnen und Fischkarteninhabern direkt an die Pächterin oder an den Pächter entrichteten Gebühren sind
-für die Bewirtschaftung (insbesondere Fischbesatz, Uferverbau, Schilfgürtel, Schaffen von Laichplätzen, fischereibiologischen Abklärungen,
-Kosten von Verwaltung und Drucksachen) zu verwenden.
+Das Hafengebiet umfasst die Rheinhäfen Klybeck und Kleinhüningen, welche sich rechtsrheinisch von oberhalb der Dreirosenbrücke
+(Rhein-km 167,8 bzw. Ende Auszugsgleis) bis zur Landesgrenze mit
+Deutschland (Rhein-km 170,0) erstrecken sowie die Anlegestelle
+St. Johann (Rhein-km 167,3–167,6).
 3
-Der Fischeinsatz erfolgt unter Aufsicht der Fischereiaufsicht.
-Beitrag an die Bewirtschaftung
-§ 26. Von den Gebühren der Fischerkarten II–VII wird ein Gebührenanteil von 50% für die Bewirtschaftung im Rhein verwendet. Über
-die Verwendung dieses Betrages entscheidet die Fischereiaufsicht.
+Die Fischerei ist während der Badesaison bei den Rheinbadeanstalten Breite und St. Johann innerhalb der markierten Bereiche verboten.
+4
+In Fischaufstiegshilfen wie Fischpässen, Fischtreppen und Umgehungsrinnen sowie in einem Radius von 20 Metern um den tiefer gelegenen Einstieg der Fischaufstiegshilfe ist das Fangen von Fischen und
+anderen Wassertieren verboten.
+5
+Das AUE kann für den Erhalt eines gesunden Fischbestandes, aus
+Gründen der Sicherheit, der Gesundheitsvorsorge oder der Rücksichtnahme auf bauliche und gewerbliche Tätigkeiten den Fischfang in bestimmten Gebieten für eine befristete Zeit verbieten. Sofern erforderlich, kann das Verbot für unbestimmte Zeit angeordnet werden.
 
 7
-1. 1. 2009 81
+1. 5. 2011 87
 
 912.510
 
 Jagd und Fischerei
 
-Fischereiveranstaltungen
-§ 27. Fischereiveranstaltungen müssen bei der Fischereiaufsicht angezeigt werden.
+V. Gebühren
+§ 22. Das AUE erhebt von den Pächterinnen und Pächtern und den
+Fischereikarteninhaberinnen und -inhabern (§ 8) folgende Gebühren:
+Fischereikarte Wiese (Pachtkarte)
+CHF 30
+Fischereikarte Birs (Pachtkarte)
+CHF 30
+Galgenkarte Rhein
+CHF 80
+Fischereikarte Rhein
+CHF 50
+Jugendfischereikarte Rhein
+CHF 20
+Tageskarte Rhein
+CHF 15
+Tageskarte Wiese und Birs (Pachtkarte) CHF 15
 2
-Gefischt werden darf nur mit der Setzangel oder mit der fliegenden
-Angel.
+Die Fischereikarten Wiese und Birs werden von den Pachtenden ausgestellt. Die Pachtenden entrichten dem AUE die Fischereikartengebühr gemäss Absatz 1.
 3
-Die Fischereiaufsicht erhebt eine Gebühr von Fr. 10.– pro Tag und Fischerin bzw. Fischer.
-Verzugszins und Mahngebühren 7)
-§ 27a.7) Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen in § 14 b der Verordnung zum Verwaltungsgebührengesetz.
-
-vi. besondere bestimmungen
-Galgen und Wehre
-§ 28. Das Bau- und Verkehrsdepartement bestimmt im Einvernehmen mit den Fischereiberechtigten über Gesuche für den Neubau oder
-die Versetzung von Galgen, Bootsankerplätzen, die Errichtung von
-Wehren und dergleichen. Einrichtungen oder Veränderungen im Flussbett oder an den Ufern, die eine Änderung des Flusslaufes bezwecken,
-sind untersagt.
+Die Gemeinde Riehen legt die Gebühren für die von ihr ausgestellten Fischereikarten selbst fest.
+Notabfischungen
+§ 23. Muss die Kantonale Fischereiaufsicht infolge negativer Einwirkungen auf das Gewässer eine Notabfischung durchführen, so überbindet sie die Kosten dafür der Verursacherin oder dem Verursacher.
 2
-Die Pächterinnen und Pächter sowie die Fischerinnen und Fischer
-sind für Beschädigungen, die sie fremdem Eigentum oder Flussbauten
-zufügen, verantwortlich und schadenersatzpflichtig.
-Verwendung von Schadenersatzleistungen
-§ 29. Die für die Beeinträchtigung des Fischbestandes an Pächterinnen und Pächter sowie an Patentausgeberinnen und Patentausgeber
-ausgerichteten Schadenersatzbeträge sind nach den Weisungen der Fischereiaufsicht innerhalb einer von dieser festgesetzten Frist für den
-zusätzlichen Einsatz von Fischen zum Wiederaufbau eines gesunden
-Fischbestandes zu verwenden.
-
-7)
+Wird eine Notabfischung in der Wiese und ihren Nebengewässern
+oder in der Birs durch Naturgewalten verursacht, so werden die Kosten
+zwischen den Pachtenden bzw. Privatfischweidenden und der Kantonalen Fischereiaufsicht hälftig geteilt.
+Fischereibewirtschaftungsfonds
+§ 24. Sämtliche Einkünfte aus dem Verkauf von Fischereikarten auf
+Stadtgebiet, der Verpachtung der Gewässer auf Stadtgebiet sowie Bundessubventionen werden in den Fischereibewirtschaftungsfonds einbezahlt.
+2
+Der Fischereibewirtschaftungsfonds dient ausschliesslich der Fischerei. Das AUE bestimmt über die Verwendung der Mittel, welche
+zweckgebunden eingesetzt werden müssen.
+Fischereiveranstaltungen
+§ 25. Fischereiveranstaltungen am Wasser sind mindestens 14 Tage
+im Voraus der Kantonalen Fischereiaufsicht zu melden.
+2
+Aufwände und spezielle Einsätze der Kantonalen Fischereiaufsicht
+werden dem Veranstalter in Rechnung gestellt.
+3
+Jegliche Art von Wettfischen ist untersagt.
 
 8
-
-§ 27a samt Titel eingefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12.
-2006).
 
 Fischereiverordnung
 
 912.510
 
-Bewilligungsverfahren bei technischen Eingriffen
-§ 30. Technische Eingriffe im Sinn von Art. 8 Abs. 1 des Bundesgesetzes über die Fischerei bedürfen, soweit sie die Interessen der Fischerei
-berühren können, der Zustimmung der Fischereiaufsicht.
+VI. Besondere Bestimmungen
+Fischereirechtliche Bewilligung für technische Eingriffe
+§ 26. Für technische Eingriffe in Gewässer gemäss Art. 8 des Bundesgesetzes über die Fischerei vom 21. Juni 1991 ist eine fischereirechtliche
+Bewilligung des AUE nötig.
 2
-Gesuche für technische Eingriffe sind beim Tiefbauamt Basel-Stadt
-(Allmendverwaltung) einzureichen, das die erforderliche Vernehmlassung mit Einbezug der Fischereiaufsicht durchführt.
+Das AUE kann für Neuanlagen Auflagen gemäss Art. 9 und für bestehende Anlagen Massnahmen gemäss Art. 10 des Bundesgesetzes
+vorschreiben.
 3
-Die Fischereiaufsicht teilt ihren Entscheid samt Begründung der Bewilligungsinstanz schriftlich mit.
+Wird das Gesuch zu einem technischen Eingriff in ein Gewässer bei
+einer anderen Dienststelle als dem AUE eingereicht, hat diese dem
+AUE davon Kenntnis zu geben.
 4
-Das Bewilligungsverfahren bei technischen Eingriffen am Weilmühleteich in Riehen richtet sich nach Gemeinderecht.
-Ausführung der technischen Eingriffe
-§ 31. Jeder bewilligte technische Eingriff in ein Gewässer im Sinn von
-Art. 8 Abs. 1 des Bundesgesetzes über die Fischerei, welcher voraussehbare Auswirkungen auf den Fischbestand hat, ist mindestens fünf Arbeitstage vor Beginn der Arbeiten der Fischereiaufsicht zur Kenntnis
-zu bringen.
+Die zuständige Bewilligungsinstanz hat allfällige Auflagen des AUE
+in den Bewilligungsentscheid aufzunehmen.
+Meldung von technischen Eingriffen und von Unterhaltsmassnahmen
+§ 27. Jeder bewilligte technische Eingriff in ein Gewässer muss mindestens 14 Tage vor Beginn der Arbeiten dem AUE mitgeteilt werden.
 2
-Ebenso sind Kanalabschläge mindestens fünf Arbeitstage vorher der
-Fischereiaufsicht zu melden. Diese entscheidet über die nötigen Abfischungen und setzt die betroffenen Pächterinnen und Pächter davon
-in Kenntnis.
-
-vii. strafbestimmungen
-Übertretungen
-§ 32. Wer vorsätzlich oder fahrlässig den Vorschriften dieser Verordnung zuwiderhandelt, wird in Anwendung von § 90 des kantonalen
-Übertretungsstrafgesetzes mit Haft oder Busse bestraft.
+Kanalabschläge, Bachbettreinigungen und ähnliche Unterhaltsmassnahmen müssen den Bedürfnissen der Fischerei Rechnung tragen. Solche Arbeiten sind im Einvernehmen mit dem AUE durchzuführen. Sie
+müssen mindestens 14 Tage vor Beginn dem AUE gemeldet werden.
+Dieses setzt die betroffenen Pachtenden davon in Kenntnis. Die Kantonale Fischereiaufsicht entscheidet über allfällig nötige Abfischungen.
+Verbot der Fischereiausübung
+§ 28. Bei Zuwiderhandlungen gegen die Vorschriften dieser Verordnung kann das AUE die Ausübung der Fischerei für eine Dauer von bis
+zu fünf Jahren verbieten.
+Rechtsschutz
+§ 29. Gegen Verfügungen des AUE steht den Betroffenen nach den
+Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt vom 22. April
+1976 ein Rekursrecht an das WSU zu; vorbehalten bleibt Abs. 2.
 2
-Die Strafbestimmungen des Bundesgesetzes über die Fischerei bleiben vorbehalten.
-3
-Bei Zuwiderhandlungen im Sinn von Abs. 1 kann das Departement
-für Wirtschaft, Soziales und Umwelt die Ausübung der Fischerei für
-eine Dauer bis zu fünf Jahren verbieten.
-Rechtsmittel
-§ 33. Gegen Verfügungen der Fischereiaufsicht kann an das Departement für Wirtschaft, Soziales und Umwelt rekurriert werden. Im übrigen gelten die Bestimmungen von §§ 41ff. des Gesetzes betreffend die
-Organisation des Regierungsrates und der Verwaltung des Kantons
-Basel-Stadt vom 22. April 1976.
+Ergeht eine Verfügung des AUE im Rahmen eines durch eine andere
+Behörde koordinierten Bewilligungsverfahrens, so richtet sich das Rekursrecht nach den Bestimmungen des entsprechenden Bewilligungsverfahrens.
 
 9
-1. 1. 2009 81
+1. 5. 2011 87
 
 912.510
 
 Jagd und Fischerei
 
-viii. schlussbestimmungen
-Diese Verordnung ist zu publizieren; sie wird unter Vorbehalt der
+VII. Schlussbestimmung
+Diese Verordnung ist zu publizieren. Sie wird unter Vorbehalt der
 Genehmigung durch das Eidgenössische Departement für Umwelt,
-Verkehr, Energie und Kommunikation per 1. Januar 2003 wirksam.8)
-Auf den gleichen Zeitpunkt hin wird die Verordnung zum Gesetz über
-die Fischerei im Kanton Basel-Stadt vom 1. März 1994 aufgehoben.
-
-8)
-
-Publiziert am 26. 3. 2003.
+Verkehr, Energie und Kommunikation am 1. April 2011 wirksam. Auf
+den gleichen Zeitpunkt wird die Verordnung zum Gesetz über die Fischerei im Kanton Basel-Stadt (Fischereiverordnung) vom 18. März
+2003 aufgehoben.
 
 10
+
+912.510
+
+Fischereiverordnung
+
+Anhang
+Schonzeiten und Mindestfangmasse, geschützte Fisch- und Krebsarten
+1. Für die nachgenannten Fischarten werden folgende Schonzeiten und
+Mindestfangmasse festgesetzt:
+Fischart
+
+Schonzeiten
+
+Mindestmass
+
+Aal
+Aesche
+Bachforelle/Flussforelle/
+Seeforelle
+Bachforelle in Wiese
+und Birs
+Barbe
+Barsch (Egli)
+Hecht
+
+keine
+1. Februar bis 30. April
+1. Oktober bis Ende Februar
+
+50 cm
+35 cm
+35 cm
+
+1. Oktober bis Ende Februar
+
+26 cm
+
+1. Mai bis 15. Juni
+keine
+15. Februar bis 15. Mai
+(ausser in Wiese,
+Riehenteich und Birs)
+keine
+15. Mai bis 30. Juni
+1. November bis Ende
+Februar
+1. April bis 31. Mai
+(ausser in Wiese,
+Riehenteich und Birs)
+
+35 cm
+18 cm
+50 cm
+
+Karpfen
+Schleie
+Trüsche
+Zander
+
+35 cm
+25 cm
+50 cm
+45 cm
+
+2. Die nachstehenden in ihrem Bestand gefährdeten Fisch- und Krebsarten sind geschützt: Strömer, Schneider, Bitterling, Groppe, Moderlieschen, Nase, Bachneunauge, Steinbeisser / Dorngrundel,
+Gründling, Schlammpeitzger / Moorgrundel, Meerforellen, Lachs,
+Edelkrebs, Steinkrebs und Dohlenkrebs.
+3. Das Mindestmass der in Ziff. 1 bezeichneten Fische bezieht sich auf
+die Länge, gemessen von der Kopfspitze bis zu den Spitzen der natürlich ausgebreiteten Schwanzflosse.
+4. Fische, die das Fangmindestmass nicht erreichen, geschont oder geschützt sind, müssen sofort wieder sorgfältig in das Gewässer zurückgesetzt werden. Lässt sich ein Fisch nicht ohne Verletzung vom
+Haken lösen, so ist der Angelhaken vom Vorfach abzuschneiden.
+Die Fische müssen mit angefeuchteten Händen oder nassen Tüchern möglichst schonend angefasst werden.
+5. Für alle Flusskrebsarten gilt ein generelles Fang- und Entnahmeverbot. Das Fang- und Entnahmeverbot gilt nicht für die Kantonale
+Vollzugsbehörde.
+
+11
+1. 5. 2011 87
