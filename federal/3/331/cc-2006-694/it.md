@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
 title: "Ordinanza del 29 settembre 2006 sul casellario giudiziale (Ordinanza VOSTRA)"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20100101-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul casellario giudiziale
 331
 
 (Ordinanza VOSTRA)
-del 29 settembre 2006 (Stato 1° gennaio 2010)
+del 29 settembre 2006 (Stato 1° aprile 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 367 capoversi 3 e 6 del Codice penale1 (CP) e
@@ -733,6 +733,7 @@ Estratti rilasciati ad autorità svizzere su richiesta scritta
 
 un estratto di VOSTRA, i dati concernenti sentenze, necessari all’adempimento dei
 compiti elencati:
+a.
 
 17
 18
@@ -742,14 +743,8 @@ compiti elencati:
 
 10
 
-a.
-
 le autorità di cui all’articolo 367
 capoverso 2 CP:
-
-b.
-
-le autorità amministrative federali
 
 per l’adempimento dei loro compiti
 legali secondo l’articolo 365 capoverso 2 CP;
@@ -759,7 +754,7 @@ Abrogata dal n. 13 dell’all. all’O del 12 dic. 2008, con effetto dal 1° gen
 (RU 2008 6305).
 Introdotto dal n. I dell’O del 14 dic. 2007, in vigore dal 15 feb. 2008 (RU 2008 51).
 Nuovo testo giusta il n. II 13 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 Introdotto dal n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6305).
 
@@ -767,6 +762,9 @@ Introdotto dal n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen
 
 Ordinanza VOSTRA
 
+b.
+
+le autorità amministrative federali
 e cantonali che pronunciano
 decisioni penali basate sul diritto
 federale:
@@ -793,15 +791,15 @@ tutorie;
 e.
 
 le autorità cantonali competenti per per la pronuncia e la revoca della
-privazione della libertà a fini assistenla privazione della libertà
+la privazione della libertà
+privazione della libertà a fini assistenpersonale a fini assistenziali:
 ziali;
-personale a fini assistenziali:
 
 f.
 
-le autorità cantonali competenti per per controlli di sicurezza civili e milil’esecuzione dei controlli di sicutari secondo l’articolo 2 capoverso 4
+le autorità cantonali competenti per per controlli di sicurezza civili e militari secondo l’articolo 2 capoverso 4
+l’esecuzione dei controlli di siculettera c LMSI22;
 rezza relativi alle persone:
-lettera c LMSI22;
 
 g.
 
@@ -844,10 +842,6 @@ Art. 24
 Estratti rilasciati a privati
 
 1 Soltanto l’UFG è abilitato al rilascio di estratti a privati.
-2 Il privato deve comprovare la propria identità.
-3 Un privato può ottenere un estratto su terzi unicamente se questi danno il loro
-
-consenso scritto.
 
 22
 23
@@ -859,9 +853,14 @@ Abrogata dal n. I dell’O del n. I dell’O del 14 dic. 2007, con effetto dal 1
 11
 
 331
-Art. 25
 
 Casellario giudiziale
+
+2 Il privato deve comprovare la propria identità.
+3 Un privato può ottenere un estratto su terzi unicamente se questi danno il loro
+
+consenso scritto.
+Art. 25
 
 Contenuto degli estratti rilasciati a privati
 
@@ -935,16 +934,15 @@ dell’attività o interdizione di esercitare autonomamente l’attività) (n. 4
 15. autorità giudicante (n. 5.3);
 16. tipo di decisione (n. 5.4);
 17. data della liberazione (n. 5.5);
-18. pena eseguita, non eseguita (n. 5.6);
-19. misura (revoca, modifica o nuova misura) (n. 5.7);
-20. durata del periodo di prova prorogato (n. 5.8);
-
 12
 
 Ordinanza VOSTRA
 
 331
 
+18. pena eseguita, non eseguita (n. 5.6);
+19. misura (revoca, modifica o nuova misura) (n. 5.7);
+20. durata del periodo di prova prorogato (n. 5.8);
 21. menzione di un’eventuale norma di condotta o assistenza riabilitativa
 (n. 5.9);
 22. ammonimento (n. 5.10);
@@ -976,6 +974,16 @@ con tutte le iscrizioni. Tale documento scritto non può essere rilasciato.
 
 fare valere le sue pretese secondo l’articolo 25 LPD.
 
+24
+
+RS 235.1
+
+13
+
+331
+
+Casellario giudiziale
+
 Sezione 8: Sicurezza dei dati ed esigenze tecniche
 Art. 27
 
@@ -985,20 +993,8 @@ Sicurezza dei dati
 
 a.
 
-24
-25
-
 l’ordinanza del 26 settembre 200325 sull’informatica nell’Amministrazione
 federale;
-
-RS 235.1
-RS 172.010.58
-
-13
-
-331
-
-Casellario giudiziale
 
 b.
 
@@ -1046,7 +1042,21 @@ ordinazioni.
 5 Per il resto è applicabile l’ordinanza generale dell’8 settembre 200427 sugli emo-
 
 lumenti.
+25
+26
+27
+
+14
+
+RS 172.010.58
+RS 235.11
+RS 172.041.1
+
+Ordinanza VOSTRA
+
 Art. 31
+
+331
 
 Ripartizione dei costi tra Confederazione e Cantoni
 
@@ -1057,18 +1067,6 @@ capoluogo cantonale.
 2 I Cantoni si assumono le spese d’installazione e d’esercizio delle linee secondarie
 
 necessarie sul loro territorio.
-26
-27
-
-14
-
-RS 235.11
-RS 172.041.1
-
-Ordinanza VOSTRA
-
-331
-
 3 Le autorità collegate si assumono le spese d’acquisto e d’esercizio degli apparecchi
 
 utilizzati.
@@ -1432,27 +1430,9 @@ Casellario giudiziale
 
 A
 
-A
-
 E
 
-A
-
-A
-
 E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -1486,17 +1466,7 @@ A
 
 A
 
-A
-
-A
-
 E
-
-A
-
-A
-
-A
 
 A
 
@@ -1517,8 +1487,18 @@ competente in
 materia
 di grazia
 
-Nuovo testo giusta il n. II 13 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010
-(RS 121.1).
+–
+
+–
+
+Autorità
+competente in
+materia
+di
+amnistia
+
+Nuovo testo giusta il n. II 13 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione (RU 2009 6937). Aggiornato dal n. 3
+dell'all. 3 dell'O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
 
 A
 
@@ -1565,33 +1545,24 @@ federale
 di
 giustizia
 
-Autorità Ufficio Giustizia Personale Servizio
-Servizio
+Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
-federale militare dell’eser- del DDPS delle
+federale militare dell’eser- controllo
+delle
 giustizia di polizia
-cito (J1) (PIO)
+cito (J1) della
 attività
 penale
-competente informatiin materia ve della
-di controlli Confededi sicurezza razione
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
 relativi alle
 persone
 
 331
-
-–
-
-–
-
-–
-
-Autorità
-competente in
-materia
-di
-amnistia
-
 Allegato 230
 (art. 8 cpv. 3 e 10 cpv. 2)
 
@@ -1606,9 +1577,6 @@ Cognome,
 E
 cognome di
 nascita, nome
-Cognomi
-E
-precedenti
 
 Nome del campo
 di dati
@@ -1623,6 +1591,8 @@ VOSTRA. O
 
 20
 
+Cognomi
+precedenti
 Data, luogo e
 Paese di nascita
 Sesso
@@ -1641,9 +1611,6 @@ di trattamento
 supplementari
 per l’identificazione di
 persone)
-Statuto di
-soggiorno dello
-straniero
 
 Nome del campo
 di dati
@@ -1652,6 +1619,8 @@ preposto
 all’esecuzione del
 servizio
 civile
+
+A
 
 E
 
@@ -1673,8 +1642,6 @@ E
 E
 
 E
-E
-
 E
 
 E
@@ -1688,21 +1655,19 @@ A
 A
 
 A
-
-A
 A
 
 A
+A
+
+A
+
 A
 
 A
 
 E
 
-A
-
-E
-
 E
 E
 
@@ -1711,20 +1676,6 @@ E
 
 E
 
-–
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
 A
 
 A
@@ -1777,6 +1728,22 @@ A
 A
 
 A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
 A
 
 A
@@ -1793,19 +1760,17 @@ A
 A
 
 A
-
-A
 A
 
 A
+A
+
 A
 
 A
 
 Cittadinanza
 
-–
-
 A
 
 A
@@ -1856,6 +1821,8 @@ A
 A
 
 A
+A
+
 A
 
 A
@@ -1894,16 +1861,20 @@ federale
 di
 giustizia
 
-Autorità Ufficio Giustizia Personale Servizio
-Servizio
+Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
-federale militare dell’eser- del DDPS delle
+federale militare dell’eser- controllo
+delle
 giustizia di polizia
-cito (J1) (PIO)
+cito (J1) della
 attività
 penale
-competente informatiin materia ve della
-di controlli Confededi sicurezza razione
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
 relativi alle
 persone
 
@@ -1916,11 +1887,11 @@ A
 A
 
 A
-
-A
 A
 
 A
+A
+
 A
 
 A
@@ -1935,11 +1906,11 @@ di grazia
 –
 
 –
-
-–
 –
 
 –
+–
+
 –
 
 –
@@ -1952,43 +1923,6 @@ amnistia
 
 331
 
-A
-
-E
-E
-
-A
-
-A
-
-A
-
-A
-
-2. Dati concernenti false identità
-Cognome, nome E
-E
-A
-Data di nascita E
-E
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Casellario giudiziale
-
-A
-
 21
 
 Organo
@@ -1997,7 +1931,42 @@ all’esecuzione del
 servizio
 civile
 
+Casellario giudiziale
+
 A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+–
+
 A
 
 A
@@ -2009,6 +1978,15 @@ A
 A
 
 A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 A
@@ -2020,28 +1998,9 @@ A
 A
 
 A
-A
 
 A
 
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 A
 
 A
@@ -2049,6 +2008,8 @@ A
 A
 
 –
+
+A
 
 A
 
@@ -2059,7 +2020,6 @@ stranieri
 Settore
 dell’asilo
 
-A
 A
 
 A
@@ -2073,9 +2033,6 @@ A
 Cittadinanza
 
 A
-A
-
-A
 
 –
 
@@ -2083,18 +2040,8 @@ A
 
 A
 
-E
-E
+–
 
-A
-
-A
-
-A
-
-A
-
-A
 A
 
 A
@@ -2106,6 +2053,13 @@ A
 A
 
 A
+
+A
+
+A
+
+A
+
 A
 
 A
@@ -2113,6 +2067,8 @@ A
 A
 
 –
+
+A
 
 A
 
@@ -2149,21 +2105,29 @@ federale
 di
 giustizia
 
-Autorità Ufficio Giustizia Personale Servizio
-Servizio
+Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
-federale militare dell’eser- del DDPS delle
+federale militare dell’eser- controllo
+delle
 giustizia di polizia
-cito (J1) (PIO)
+cito (J1) della
 attività
 penale
-competente informatiin materia ve della
-di controlli Confededi sicurezza razione
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
 relativi alle
 persone
 
 con accesso diretto (on line)
 
+Statuto di
+E
+soggiorno dello
+straniero
 Menzione di
 A
 un’eventuale
@@ -2193,13 +2157,12 @@ di dati
 VOSTRA. O
 
 A
-A
-
-A
 
 A
 
 –
+
+A
 
 A
 
@@ -2208,7 +2171,6 @@ competente in
 materia
 di grazia
 
-–
 –
 
 –
@@ -2228,212 +2190,6 @@ amnistia
 331
 
 Casellario giudiziale
-
-4. Dati su sentenze
-A
-Numero della
-sentenza (numero sistematico
-progressivo)
-
-22
-
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-A
-
-A
-
-A
-A
-
-A
-
-E
-
-E
-
-E
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Settore
-degli
-stranieri
-
-Settore
-dell’asilo
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Cittadinanza
-
-A
-
-–
-
-–
-
-–
-
-–
-
-–
-
-A
-
-E
-
-E
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-–
-
-–
-
-–
-
-–
-
-previa richiesta scritta
-Ufficio
-federale
-della
-migrazione
-
-Autorità
-Ufficio Servizio
-amminifederale federale
-strative
-di
-di sicufederali
-giustizia rezza
-che pronun(SFS)
-Assistenciano
-za giudecisioni
-diziaria
-penali
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-di
-giustizia
-
-Autorità Ufficio Giustizia Personale Servizio
-Servizio
-della
-federale militare dell’eser- del DDPS delle
-giustizia di polizia
-cito (J1) (PIO)
-attività
-penale
-competente informatiin materia ve della
-di controlli Confededi sicurezza razione
-relativi alle
-persone
-
-con accesso diretto (on line)
 
 3. Dati su procedimenti penali pendenti
 Numero attribui- A
@@ -2464,11 +2220,75 @@ E
 E
 A
 
-Nome del campo
-di dati
+22
 
-Casellario giudiziale
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
 
+A
+
+A
+A
+A
+
+A
+
+E
+
+E
+
+E
+
+E
+
+A
+A
+
+A
+
+E
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 A
 
 –
@@ -2480,6 +2300,162 @@ A
 –
 
 –
+
+A
+A
+
+Settore
+degli
+stranieri
+
+Settore
+dell’asilo
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+Cittadinanza
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A
+A
+
+E
+
+E
+
+E
+
+E
+
+A
+
+E
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A
+A
+
+previa richiesta scritta
+Ufficio
+federale
+della
+migrazione
+
+Autorità
+Ufficio Servizio
+amminifederale federale
+strative
+di
+di sicufederali
+giustizia rezza
+che pronun(SFS)
+Assistenciano
+za giudecisioni
+diziaria
+penali
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+di
+giustizia
+
+Autorità Ufficio Giustizia Personale Autorità di Servizio
+della
+federale militare dell’eser- controllo
+delle
+giustizia di polizia
+cito (J1) della
+attività
+penale
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
+relativi alle
+persone
+
+con accesso diretto (on line)
+
+2. Dati concernenti false identità
+Cognome, nome E
+E
+A
+Data di nascita E
+E
+A
+
+Nome del campo
+di dati
+
+Casellario giudiziale
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A
+A
 
 Autorità
 competente in
@@ -2496,6 +2472,7 @@ di grazia
 
 –
 
+–
 –
 
 Autorità
@@ -2532,27 +2509,11 @@ E
 
 E
 
-A
-
 E
 
 E
 
 E
-
-E
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -2611,8 +2572,6 @@ A
 
 A
 
-A
-
 Cittadinanza
 
 A
@@ -2623,19 +2582,11 @@ A
 
 A
 
-A
-
-E
-
-A
-
 E
 
 E
 
 E
-
-A
 
 A
 
@@ -2688,21 +2639,30 @@ federale
 di
 giustizia
 
-Autorità Ufficio Giustizia Personale Servizio
-Servizio
+Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
-federale militare dell’eser- del DDPS delle
+federale militare dell’eser- controllo
+delle
 giustizia di polizia
-cito (J1) (PIO)
+cito (J1) della
 attività
 penale
-competente informatiin materia ve della
-di controlli Confededi sicurezza razione
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
 relativi alle
 persone
 
 con accesso diretto (on line)
 
+4. Dati su sentenze
+A
+Numero della
+sentenza (numero sistematico
+progressivo)
 Data della
 E
 sentenza, della
@@ -2716,17 +2676,12 @@ tenza di grado
 inferiore e
 autorità di grado
 inferiore
-E
 Numero di
+E
 riferimento
 utilizzato
 dall’autorità
 giudicante
-Cantone d’ese- E
-cuzione (sentenza militare)
-In contradditto- E
-rio, in contumacia, decreto
-d’accusa
 
 Nome del campo
 di dati
@@ -2741,14 +2696,10 @@ A
 
 A
 
-A
-
 Autorità
 competente in
 materia
 di grazia
-
-–
 
 –
 
@@ -2786,7 +2737,11 @@ A
 
 A
 
-E
+A
+
+A
+
+A
 
 E
 
@@ -2805,6 +2760,34 @@ E
 E
 
 E
+
+E
+
+E
+
+E
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -2873,6 +2856,10 @@ A
 
 A
 
+A
+
+A
+
 Cittadinanza
 
 A
@@ -2885,7 +2872,9 @@ A
 
 A
 
-E
+A
+
+A
 
 E
 
@@ -2894,6 +2883,20 @@ E
 E
 
 E
+
+E
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -2949,21 +2952,30 @@ federale
 di
 giustizia
 
-Autorità Ufficio Giustizia Personale Servizio
-Servizio
+Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
-federale militare dell’eser- del DDPS delle
+federale militare dell’eser- controllo
+delle
 giustizia di polizia
-cito (J1) (PIO)
+cito (J1) della
 attività
 penale
-competente informatiin materia ve della
-di controlli Confededi sicurezza razione
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
 relativi alle
 persone
 
 con accesso diretto (on line)
 
+Cantone d’ese- E
+cuzione (sentenza militare)
+In contradditto- E
+rio, in contumacia, decreto
+d’accusa
 Pena iniziale,
 E
 complementare,
@@ -2983,12 +2995,6 @@ E
 Tipo e durata
 della pena
 principale
-nonché forma
-dell’esecuzione
-(senza condizionale, con la
-condizionale
-parziale, con la
-condizionale)
 
 Nome del campo
 di dati
@@ -3005,10 +3011,18 @@ A
 
 A
 
+A
+
+A
+
 Autorità
 competente in
 materia
 di grazia
+
+–
+
+–
 
 –
 
@@ -3038,43 +3052,11 @@ civile
 
 Casellario giudiziale
 
-A
-
-A
-
-A
-
-E
-
-E
-
-E
-
-E
-
-E
-
 E
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+E
 
 A
 
@@ -3095,31 +3077,11 @@ dell’asilo
 
 A
 
-A
-
-A
-
 Cittadinanza
 
 A
 
-A
-
-A
-
 E
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -3158,21 +3120,31 @@ federale
 di
 giustizia
 
-Autorità Ufficio Giustizia Personale Servizio
-Servizio
+Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
-federale militare dell’eser- del DDPS delle
+federale militare dell’eser- controllo
+delle
 giustizia di polizia
-cito (J1) (PIO)
+cito (J1) della
 attività
 penale
-competente informatiin materia ve della
-di controlli Confededi sicurezza razione
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
 relativi alle
 persone
 
 con accesso diretto (on line)
 
+nonché forma
+dell’esecuzione
+(senza condizionale, con la
+condizionale
+parziale, con la
+condizionale)
 In caso di pena E
 pecuniaria,
 numero di
@@ -3181,17 +3153,6 @@ ammontare
 (valuta) della
 singola aliquota
 giornaliera
-In caso di pena E
-con la sospensione condizionale parziale,
-durata complessiva nonché
-durata della
-parte della pena
-con la sospensione condizionale
-Ammontare e
-E
-valuta delle
-multe, pene
-detentive sostitutive
 
 Nome del campo
 di dati
@@ -3200,18 +3161,10 @@ VOSTRA. O
 
 A
 
-A
-
-A
-
 Autorità
 competente in
 materia
 di grazia
-
-–
-
-–
 
 –
 
@@ -3236,6 +3189,7 @@ Casellario giudiziale
 A
 
 A
+
 A
 
 A
@@ -3243,13 +3197,15 @@ A
 E
 
 E
-E
 
 E
 
 E
 
 E
+
+E
+
 E
 
 E
@@ -3257,6 +3213,11 @@ E
 A
 
 A
+
+A
+
+A
+
 A
 
 A
@@ -3264,6 +3225,11 @@ A
 A
 
 A
+
+A
+
+A
+
 A
 
 A
@@ -3271,13 +3237,7 @@ A
 A
 
 A
-A
 
-A
-
-A
-
-A
 A
 
 A
@@ -3285,6 +3245,7 @@ A
 A
 
 A
+
 A
 
 A
@@ -3299,6 +3260,7 @@ dell’asilo
 A
 
 A
+
 A
 
 A
@@ -3308,6 +3270,7 @@ Cittadinanza
 A
 
 A
+
 A
 
 A
@@ -3315,20 +3278,23 @@ A
 E
 
 E
-E
 
 E
 
-A
-
-A
-A
+E
 
 A
 
 A
 
 A
+
+A
+
+A
+
+A
+
 A
 
 A
@@ -3367,25 +3333,198 @@ federale
 di
 giustizia
 
-Autorità Ufficio Giustizia Personale Servizio
-Servizio
+Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
-federale militare dell’eser- del DDPS delle
+federale militare dell’eser- controllo
+delle
 giustizia di polizia
-cito (J1) (PIO)
+cito (J1) della
 attività
 penale
-competente informatiin materia ve della
-di controlli Confededi sicurezza razione
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
 relativi alle
 persone
 
 con accesso diretto (on line)
 
+In caso di pena E
+con la sospensione condizionale parziale,
+durata complessiva nonché
+durata della
+parte della pena
+con la sospensione condizionale
+Ammontare e
+E
+valuta delle
+multe, pene
+detentive sostitutive
 Durata del
 E
 periodo di prova
 Tipo di misura E
+
+Nome del campo
+di dati
+
+Casellario giudiziale
+
+A
+
+A
+
+A
+
+A
+
+Autorità
+competente in
+materia
+di grazia
+
+–
+
+–
+
+–
+
+–
+
+Autorità
+competente in
+materia
+di
+amnistia
+
+331
+
+27
+
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
+
+Casellario giudiziale
+
+A
+
+A
+
+E
+
+E
+
+E
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Settore
+degli
+stranieri
+
+Settore
+dell’asilo
+
+A
+
+A
+
+Cittadinanza
+
+A
+
+A
+
+E
+
+E
+
+A
+
+A
+
+A
+
+A
+
+previa richiesta scritta
+Ufficio
+federale
+della
+migrazione
+Autorità
+Ufficio Servizio
+amminifederale federale
+strative
+di
+di sicufederali
+giustizia rezza
+che pronun(SFS)
+Assistenciano
+za giudecisioni
+diziaria
+penali
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+di
+giustizia
+
+Autorità Ufficio Giustizia Personale Autorità di Servizio
+della
+federale militare dell’eser- controllo
+delle
+giustizia di polizia
+cito (J1) della
+attività
+penale
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
+relativi alle
+persone
+
+con accesso diretto (on line)
+
 E
 In caso di
 interdizione
@@ -3408,11 +3547,8 @@ computato
 Nome del campo
 di dati
 
-Casellario giudiziale
+VOSTRA. O
 
-A
-
-A
 A
 
 A
@@ -3422,9 +3558,6 @@ competente in
 materia
 di grazia
 
-–
-
-–
 –
 
 –
@@ -3485,15 +3618,8 @@ E
 A
 Autorità
 giudicante
-Tipo di
-E
-E
-A
-E
-A
-decisione
 
-27
+28
 
 Organo
 preposto
@@ -3506,15 +3632,6 @@ A
 A
 
 A
-A
-
-A
-
-A
-A
-
-A
-A
 
 A
 
@@ -3528,14 +3645,17 @@ A
 A
 
 A
+A
+
+A
+
+A
 
 A
 
 A
 
 A
-A
-
 A
 
 A
@@ -3565,8 +3685,6 @@ A
 A
 
 A
-
-A
 A
 
 A
@@ -3580,13 +3698,9 @@ A
 A
 
 A
-
-A
 A
 
 A
-
-E
 
 E
 
@@ -3606,10 +3720,6 @@ A
 A
 
 A
-
-A
-A
-
 A
 
 A
@@ -3630,6 +3740,7 @@ Ufficio
 federale
 della
 migrazione
+
 Autorità
 Ufficio Servizio
 amminifederale federale
@@ -3658,16 +3769,20 @@ federale
 di
 giustizia
 
-Autorità Ufficio Giustizia Personale Servizio
-Servizio
+Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
-federale militare dell’eser- del DDPS delle
+federale militare dell’eser- controllo
+delle
 giustizia di polizia
-cito (J1) (PIO)
+cito (J1) della
 attività
 penale
-competente informatiin materia ve della
-di controlli Confededi sicurezza razione
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
 relativi alle
 persone
 
@@ -3684,9 +3799,7 @@ alla commisurazione della pena
 Nome del campo
 di dati
 
-VOSTRA. O
-
-E
+Casellario giudiziale
 
 E
 
@@ -3708,8 +3821,6 @@ M
 
 M
 
-M
-
 –
 
 –
@@ -3725,7 +3836,7 @@ amnistia
 
 331
 
-28
+29
 
 Organo
 preposto
@@ -3746,23 +3857,12 @@ A
 A
 
 A
-A
 
 A
-
 A
 
 E
 
-E
-
-E
-
-E
-
-E
-
-E
 E
 
 E
@@ -3777,7 +3877,6 @@ E
 E
 
 E
-
 E
 
 E
@@ -3786,30 +3885,13 @@ E
 
 E
 
-A
+E
+
+E
+
+E
 
 A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
 A
 
 A
@@ -3840,8 +3922,6 @@ A
 A
 
 A
-
-A
 A
 
 A
@@ -3857,8 +3937,23 @@ A
 A
 
 A
+A
 
 A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
 A
 
 A
@@ -3879,10 +3974,8 @@ Settore
 dell’asilo
 
 A
-
 A
 
-A
 A
 
 A
@@ -3898,10 +3991,6 @@ A
 Cittadinanza
 
 A
-
-A
-
-A
 A
 
 A
@@ -3914,9 +4003,7 @@ A
 
 A
 
-E
-
-E
+A
 
 E
 E
@@ -3931,13 +4018,9 @@ E
 
 E
 
-A
+E
 
 A
-
-A
-A
-
 A
 
 A
@@ -3953,6 +4036,8 @@ A
 A
 
 A
+A
+
 A
 
 A
@@ -3970,7 +4055,6 @@ Ufficio
 federale
 della
 migrazione
-
 Autorità
 Ufficio Servizio
 amminifederale federale
@@ -3999,21 +4083,28 @@ federale
 di
 giustizia
 
-Autorità Ufficio Giustizia Personale Servizio
-Servizio
+Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
-federale militare dell’eser- del DDPS delle
+federale militare dell’eser- controllo
+delle
 giustizia di polizia
-cito (J1) (PIO)
+cito (J1) della
 attività
 penale
-competente informatiin materia ve della
-di controlli Confededi sicurezza razione
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
 relativi alle
 persone
 
 con accesso diretto (on line)
 
+Tipo di
+E
+decisione
 Data della
 E
 liberazione
@@ -4033,23 +4124,15 @@ norma di condotta o assistenza riabilitativa
 Ammonimento E
 Menzione se vi è E
 stata o no revoca
-Menzione se vi E
-è stato o no un
-ripristino della
-misura
-Pena residua
-E
 
 Nome del campo
 di dati
 
-Casellario giudiziale
+VOSTRA. O
 
 E
-
 E
 
-E
 E
 
 E
@@ -4068,10 +4151,8 @@ materia
 di grazia
 
 M
-
 M
 
-M
 M
 
 M
@@ -4097,11 +4178,20 @@ Casellario giudiziale
 A
 
 A
+A
+
+A
 
 E
 
 E
+E
 
+E
+
+E
+
+E
 E
 
 E
@@ -4109,18 +4199,24 @@ E
 A
 
 A
+A
 
+A
+
+A
+
+A
 A
 
 A
 
 6. Dati concernenti richieste a casellari giudiziali stranieri
-E
-–
-E
-–
-–
 Dati personali E
+E
+–
+E
+–
+–
 giusta il n. 1
 Motivo della
 E
@@ -4130,32 +4226,15 @@ E
 –
 –
 richiesta
+E
+–
+E
+–
+–
 Menzione di un E
-E
-–
-E
-–
-–
 eventuale arresto
-Autorità
-E
-E
-–
-E
-–
-–
-richiedente e
-data della
-richiesta
-Autorità stranie- E
-E
-–
-E
-–
-–
-ra richiesta
 
-29
+30
 
 Organo
 preposto
@@ -4166,26 +4245,29 @@ civile
 A
 
 A
+A
 
-E
-E
-E
-E
-
-E
+A
 
 E
 E
 E
 
 E
+E
 
+A
+
+A
 A
 
 A
 
 E
 
+A
+
+A
 A
 
 A
@@ -4203,6 +4285,17 @@ dell’asilo
 
 –
 
+A
+
+A
+A
+
+A
+
+Cittadinanza
+
+–
+
 –
 
 –
@@ -4210,6 +4303,209 @@ dell’asilo
 A
 
 A
+A
+
+A
+
+–
+
+–
+
+–
+
+E
+
+E
+E
+
+E
+
+–
+
+–
+
+–
+
+A
+
+A
+A
+
+A
+
+–
+
+–
+
+–
+
+A
+
+A
+A
+
+A
+
+previa richiesta scritta
+Ufficio
+federale
+della
+migrazione
+
+Autorità
+Ufficio Servizio
+amminifederale federale
+strative
+di
+di sicufederali
+giustizia rezza
+che pronun(SFS)
+Assistenciano
+za giudecisioni
+diziaria
+penali
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+di
+giustizia
+
+Autorità Ufficio Giustizia Personale Autorità di Servizio
+della
+federale militare dell’eser- controllo
+delle
+giustizia di polizia
+cito (J1) della
+attività
+penale
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
+relativi alle
+persone
+
+con accesso diretto (on line)
+
+Menzione se vi E
+è stato o no un
+ripristino della
+misura
+Pena residua
+E
+E
+Esecuzione
+successiva della
+pena con la
+condizionale
+Grazia e
+E
+amnistia
+
+Nome del campo
+di dati
+
+Casellario giudiziale
+
+–
+
+–
+
+–
+
+E
+
+E
+E
+
+E
+
+Autorità
+competente in
+materia
+di grazia
+
+–
+
+–
+
+–
+
+M
+
+M
+M
+
+M
+
+Autorità
+competente in
+materia
+di
+amnistia
+
+331
+
+31
+
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
+
+Casellario giudiziale
+
+–
+
+–
+
+E
+
+E
+
+E
+
+E
+
+–
+
+–
+
+–
+
+–
+
+E
+
+E
+
+E
+
+E
+
+Settore
+degli
+stranieri
+
+Settore
+dell’asilo
+
+–
+
+–
 
 Cittadinanza
 
@@ -4223,51 +4519,11 @@ Cittadinanza
 
 –
 
-A
-
-A
-
 –
 
 –
 
 –
-
-–
-
-–
-
-E
-
-E
-
-–
-
-–
-
-–
-
-–
-
-–
-
-A
-
-A
-
-–
-
-–
-
-–
-
-–
-
-–
-
-A
-
-A
 
 previa richiesta scritta
 Ufficio
@@ -4302,29 +4558,32 @@ federale
 di
 giustizia
 
-Autorità Ufficio Giustizia Personale Servizio
-Servizio
+Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
-federale militare dell’eser- del DDPS delle
+federale militare dell’eser- controllo
+delle
 giustizia di polizia
-cito (J1) (PIO)
+cito (J1) della
 attività
 penale
-competente informatiin materia ve della
-di controlli Confededi sicurezza razione
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
 relativi alle
 persone
 
 con accesso diretto (on line)
 
+Autorità
 E
-Esecuzione
-successiva della
-pena con la
-condizionale
-Grazia e
-E
-amnistia
+richiedente e
+data della
+richiesta
+Autorità stranie- E
+ra richiesta
 
 Nome del campo
 di dati
@@ -4335,16 +4594,6 @@ VOSTRA. O
 
 –
 
-–
-
-–
-
-–
-
-E
-
-E
-
 Autorità
 competente in
 materia
@@ -4354,16 +4603,6 @@ di grazia
 
 –
 
-–
-
-–
-
-–
-
-M
-
-M
-
 Autorità
 competente in
 materia
@@ -4372,7 +4611,7 @@ amnistia
 
 331
 
-30
+32
 
 31
 32
@@ -4579,7 +4818,7 @@ A
 
 A
 
-31
+33
 
 E
 E
@@ -4828,7 +5067,7 @@ di amnistia
 
 331
 
-32
+34
 
 4. Dati su sentenze
 Numero della sentenza
@@ -5064,7 +5303,7 @@ di amnistia
 
 331
 
-33
+35
 
 E
 
@@ -5323,7 +5562,7 @@ di amnistia
 
 331
 
-34
+36
 
 A
 
@@ -5539,7 +5778,7 @@ Numero della decisione
 (numero sistematico
 progressivo)
 
-35
+37
 
 A
 A
@@ -5721,7 +5960,7 @@ di amnistia
 
 331
 
-36
+38
 
 E
 E
@@ -6012,7 +6251,7 @@ Autorità
 preposte
 all’esecuzione penale
 
-37
+39
 
 6. Dati concernenti richieste a casellari giudiziali stranieri
 Dati personali giusta il n. 1 E
@@ -6197,6 +6436,6 @@ di amnistia
 
 331
 
-38
+40
 
 Casellario giudiziale
