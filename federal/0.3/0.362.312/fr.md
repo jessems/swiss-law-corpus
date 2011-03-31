@@ -4,8 +4,8 @@ sr: "0.362.312"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/366"
 title: "Accord du 19 mars 2010 entre la Communauté européenne et la République d'Islande, le Royaume de Norvège, la Confédération suisse et la Principauté de Liechtenstein concernant des dispositions complémentaires relatives au fonds pour les frontières extérieures pour la période 2007 à 2013 (avec décl.)"
 lang: "fr"
-version: "2010-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/366/20100320/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-366-20100320-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/366/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-366-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,8 +21,10 @@ des dispositions complémentaires relatives au fonds
 pour les frontières extérieures pour la période 2007 à 2013
 Conclu à Bruxelles le 19 mars 2010
 Appliqué provisoirement dès le 20 mars 2010
+Approuvé par l’Assemblée fédérale le 1er octobre 20101
+Entré en vigueur le 1er avril 20112
 
-(Etat le 20 mars 2010)
+(Etat le 5 avril 2011)
 
 La Communauté européenne,
 ci-après la «Communauté»,
@@ -43,16 +45,17 @@ le Royaume de Norvège sur l’association de ces deux Etats à la mise en œuvr
 l’application et au développement de l’acquis de Schengen (ci-après «l’accord
 d’association avec la Norvège et l’Islande»),
 vu l’accord entre l’Union européenne, la Communauté européenne et la Confédération suisse sur l’association de la Confédération suisse à la mise en œuvre, à
-l’application et au développement de l’acquis de Schengen1 (ci-après «l’accord
+l’application et au développement de l’acquis de Schengen3 (ci-après «l’accord
 d’association avec la Suisse»),
 vu le protocole entre l’Union européenne, la Communauté européenne, la Confédération suisse et la Principauté de Liechtenstein sur l’adhésion de la Principauté de
 Liechtenstein à l’accord entre l’Union européenne, la Communauté européenne et la
 Confédération suisse sur l’association de la Confédération suisse à la mise en œuvre,
-à l’application et au développement de l’acquis de Schengen (ci-après «le protocole
-d’association avec le Liechtenstein»),
-
-RO 2010 2807
+RO 2010 2807; FF 2010 1521
 1
+Art. 2 al. 1 de l’AF du 1er oct. 2010 (RO 2011 977)
+2
+RO 2011 1593
+3
 RS 0.362.31
 
 1
@@ -61,6 +64,8 @@ RS 0.362.31
 
 Coopération entre les autorités de police
 
+à l’application et au développement de l’acquis de Schengen (ci-après «le protocole
+d’association avec le Liechtenstein»),
 considérant ce qui suit:
 (1) Par la décision no 574/2007/CE du Parlement européen et du Conseil, la Communauté a créé le Fonds pour les frontières extérieures pour la période 2007 à 2013
 dans le cadre du programme général «Solidarité et gestion des flux migratoires»
@@ -98,17 +103,11 @@ dispositions pertinentes en matière de gestion et de contrôle financiers conte
 dans le traité instituant la Communauté européenne (ci-après «le traité CE») et dans
 le droit communautaire dérivé.
 (2) Les dispositions visées au par. 1 sont les suivantes:
+–
 
 2
 
-–
-
 art. 248, par. 1 à 3, art. 256, art. 274 et art. 280, par. 1 à 3, du traité CE;
-
-–
-
-art. 27, art. 28bis, art. 52, art. 53, point b), art. 72, par. 2, et art. 95, par. 2, du
-règlement (CE, Euratom) no 1605/2002 du Conseil du 25 juin 2002 portant
 
 Dispositions complémentaires relatives au fonds pour les frontières extérieures
 pour la période 2007 à 2013. Ac. avec la CE, l’Islande, la Norvège
@@ -116,24 +115,29 @@ et le Liechtenstein
 
 0.362.312
 
-règlement financier applicable au budget général des Communautés européennes2 (ci-après «le règlement financier»);
+–
+
+art. 27, art. 28bis, art. 52, art. 53, point b), art. 72, par. 2, et art. 95, par. 2, du
+règlement (CE, Euratom) no 1605/2002 du Conseil du 25 juin 2002 portant
+règlement financier applicable au budget général des Communautés européennes4 (ci-après «le règlement financier»);
+
 –
 
 dispositions correspondantes du règlement (CE, Euratom) no 2342/2002 de
 la Commission du 23 décembre 2002 établissant les modalités d’exécution
-du règlement (CE, Euratom) no 1605/2002 du Conseil portant règlement financier applicable au budget général des Communautés européennes3;
+du règlement (CE, Euratom) no 1605/2002 du Conseil portant règlement financier applicable au budget général des Communautés européennes5;
 
 –
 
 règlement (Euratom, CE) no 2185/96 du Conseil du 11 novembre 1996 relatif aux contrôles et vérifications sur place effectués par la Commission pour
 la protection des intérêts financiers des Communautés européennes contre
-les fraudes et autres irrégularités4; et
+les fraudes et autres irrégularités6; et
 
 –
 
 règlement (CE) no 1073/1999 du Parlement européen et du Conseil, du
 25 mai 1999, relatif aux enquêtes effectuées par l’Office européen de lutte
-antifraude (OLAF)5.
+antifraude (OLAF)7.
 
 Les parties peuvent, d’un commun accord, décider de modifier cette liste.
 (3) Les Etats associés appliquent sur leur territoire les dispositions citées au par. 2,
@@ -158,10 +162,10 @@ Obligations résultant de la délégation de l’exécution
 
 Les Etats associés prennent toutes les mesures législatives, réglementaires, administratives ou autres nécessaires à la protection des intérêts des Communautés, conformément aux obligations énoncées à l’art. 53, point b), et à l’art. 95, par. 2, du règlement financier.
 
-2
-3
 4
 5
+6
+7
 
 JO L 248 du 16.9.2002, p. 1. Règlement modifié en dernier lieu par le règlement (CE)
 no 1525/2007 du Conseil (JO L 343 du 27.12.2007, p. 9).
@@ -296,10 +300,10 @@ Suisse
 5 100
 5 565
 
-Pour 2009, les paiements sont effectués sur la base de montants fixes non révisables6.
+Pour 2009, les paiements sont effectués sur la base de montants fixes non révisables8.
 en milliers d’euros
 
-indice7
+indice9
 
 2010
 
@@ -372,8 +376,8 @@ Suisse
 
 Un programme annuel unique (2010) couvrira tant les dotations de 2010 que ces
 dotations exceptionnelles.
-6
-7
+8
+9
 
 6
 
@@ -413,7 +417,7 @@ de modification du montant de référence total visé à l’art. 13, par. 1, de
 ou des crédits annuels effectifs par rapport aux crédits annuels prévus indiqués dans
 le tableau du par. 1, par suite d’une décision de l’autorité budgétaire communautaire,
 conformément au point 37 de l’accord interinstitutionnel entre le Parlement européen, le Conseil et la Commission sur la discipline budgétaire et la bonne gestion
-financière8 dans le contexte du cadre financier pluriannuel de l’Union européenne
+financière10 dans le contexte du cadre financier pluriannuel de l’Union européenne
 pour la période 2007 à 2013.
 Tout ajustement est proportionné à la modification du montant de référence total ou
 des crédits annuels en question et est appliqué à l’exercice concerné par la modification.
@@ -425,7 +429,7 @@ visée à l’art. 13, par. 6.
 effectués par les Etats associés chaque année en vue de financer les dépenses administratives liées au personnel interne ou externe nécessaire pour soutenir la mise en
 œuvre, par les Etats associés, de la décision et du présent Accord.
 
-8
+10
 
 JO C 139 du 14.6.2006, p. 1.
 
@@ -592,7 +596,7 @@ Communauté européenne et la République d’Islande,
 le Royaume de Norvège, la Confédération suisse et
 la Principauté de Liechtenstein concernant des dispositions
 complémentaires relatives au Fonds pour les frontières extérieures
-pour la période 2007 à 20139
+pour la période 2007 à 201311
 A la suite de l’entrée en vigueur du traité de Lisbonne, le 1er décembre 2009,
 l’Union européenne se substitue et succède à la Communauté européenne et, à
 compter de cette date, exerce tous les droits et assume toutes les obligations de la
@@ -603,7 +607,7 @@ européenne».
 Fait à Bruxelles, le 19 mars 2010.
 (Suivent les signatures)
 
-9
+11
 
 RO 2010 4445
 
@@ -611,6 +615,42 @@ RO 2010 4445
 
 0.362.312
 
+Coopération entre les autorités de police
+
+Champ d’application le 5 avril 201112
+Etats parties
+
+Ratification
+
+Union européenne
+Islande
+Norvège
+Suisse
+
+21 mars
+29 mars
+12 janvier
+14 mars
+
 12
 
-Coopération entre les autorités de police
+12
+
+RO 2011 1593
+
+Entrée en vigueur
+
+2011
+2011
+2011
+2011
+
+1er avril
+1er avril
+1er avril
+1er avril
+
+2011
+2011
+2011
+2011
