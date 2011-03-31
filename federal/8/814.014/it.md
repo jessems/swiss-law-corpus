@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordinanza del 3 giugno 2005 sugli emolumenti dell'Ufficio federale dell'ambiente (Ordinanza sugli emolumenti dell'UFAM, OE-UFAM)"
 short: "OE-UFAM"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20110101-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza del 3 giugno 2005 sugli emolumenti
-dell’Ufficio federale dell’ambiente
+Ordinanza
+sugli emolumenti dell’Ufficio federale dell’ambiente
 
 814.014
 
 (Ordinanza sugli emolumenti dell’UFAM; OE-UFAM)1
-del 3 giugno 2005 (Stato 1° gennaio 2011)
+del 3 giugno 2005 (Stato 1° aprile 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 capoverso 2 della legge federale del 7 ottobre 19832
@@ -255,11 +255,11 @@ delle acque (art. 35 cpv. 3 e 48 cpv. 1)
 
 4
 
-Aggiornato dal n. II 3 dell’all. 3 all’O del 22 giu. 2005 sul traffico di rifiuti
-(RU 2005 4199), dal n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE
-(2006 4889, 2007 2267), dal n. 4 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente (RU 2008 4377) e dall'art. 61 n. 1 dell'O del 27 ott. 2010 sulla protezione
-dei vegetali, in vigore dal 1° gen. 2011 (RU 2010 6167).
+Aggiornato dal n. II 3 dell’all. 3 all’O del 22 giu. 2005 sul traffico di rifiuti (RU 2005
+4199), dal n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE (2006 4889,
+2007 2267), dal n. 4 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata nell'ambiente (RU 2008 4377), dall'art. 61 n. 1 dell'O del 27 ott. 2010 sulla protezione dei vegetali
+(RU 2010 6167) e dal n. II dell’O del 11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011
+1063).
 RS 451
 RS 748.0
 RS 748.01
@@ -530,7 +530,6 @@ grafica
 Emolumento di base per ordinazione
 Supplemento per stazione, parametro di misura e anno
 – per medie giornaliere, mensili o valori estremi
-Supplemento per stazione, parametro di misura e mese
 
 100
 1
@@ -547,6 +546,7 @@ Protezione dell’equilibrio ecologico
 
 franchi
 
+Supplemento per stazione, parametro di misura e mese
 – per medie orarie o idrogrammi
 Supplemento per statistiche dei valori estremi secondo la
 procedura standard
@@ -587,14 +587,6 @@ Supplemento per idrometria
 Supplemento per giorno
 – rimorchio per taratura
 
-8.5
-
-Uso del canale di taratura
-
-8.5.1
-
-Taratura dei mulinelli idrometrici
-
 8
 
 1
@@ -618,91 +610,3 @@ dispendio
 130–800
 160–450
 200
-
-814.014
-
-Emolumenti dell’UFAM
-
-Genere del fissaggio del mulinello
-
-franchi, taratura fino alla velocità di
-1,0 m/s
-
-Micromulinello
-Asta profilata
-Ø 20 mm, 40/20 mm,
-60/25 mm
-Ø 75/35 mm
-Ø 210/40 mm
-Crociera al centro del
-profilo
-Sospeso a un cavo con
-peso salmone o
-galleggiante
-
-2,5 m/s
-
-5,0 m/s
-
-8,0 m/s
-
-10,0 m/s
-
-175.–
-204.–
-258.–
-
-246.–
-374.–
-414.–
-
-500.–
-540.–
-
-562.–
-602.–
-
-525.–
-
-726.–
-
-805.–
-
-915.–
-
-525.–
-
-726.–
-
-140.–
-
-franchi
-
-8.5.2
-
-Taratura di apparecchi di misura induttivi
-v = 3,5 m/s
-v < 3,5 m/s
-Per ogni certificato supplementare
-
-325
-140–325
-9
-franchi
-
-8.5.3
-
-Uso della stazione di taratura per altri scopi
-Uso della stazione di taratura e delle apparecchiature
-compresa l’assistenza di un collaboratore dell’Ufficio,
-per giorno (max. 9 ore)
-
-1280
-
-9
-
-814.014
-
-10
-
-Protezione dell’equilibrio ecologico

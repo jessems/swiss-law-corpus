@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordonnance du 3 juin 2005 sur les émoluments de l'Office fédéral de l'environnement (Ordonnance sur les émoluments de l'OFEV, OEmol-OFEV)"
 short: "OEmol-OFEV"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20110101-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les émoluments de l’Office fédéral de l’environnement
 (Ordonnance sur les émoluments de l’OFEV, OEmol-OFEV)1
-du 3 juin 2005 (Etat le 1er janvier 2011)
+du 3 juin 2005 (Etat le 1er avril 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 48, al. 2, de la loi fédérale du 7 octobre 1983 sur la protection de
@@ -253,15 +253,15 @@ dans l’environnement21 (art. 44, al. 1)
 18
 19
 20
-21
 
 4
 
 Mise à jour selon le ch. II 3 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements de
 déchets (RO 2005 4199), le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments
 de l’OFEN (RO 2006 4889, 2007 2267), le ch. 4 de l’annexe 5 à l’O du 10 sept. 2008 sur
-la dissémination dans l’environnement (RO 2008 4377) et l'art. 61 ch. 1 de l'O du 27 oct.
-2010 sur la protection des végétaux, en vigueur depuis le 1er janv. 2011 (RO 2010 6167).
+la dissémination dans l’environnement (RO 2008 4377), l'art. 61 ch. 1 de l'O du 27 oct.
+2010 sur la protection des végétaux (RO 2010 6167) et le ch. II de l’O du 11 mars 2011,
+en vigueur depuis le 1er avril 2011 (RO 2011 1063).
 RS 451
 RS 748.0
 RS 748.01
@@ -269,7 +269,6 @@ RS 814.01
 RS 814.011
 RS 814.20
 RS 814.91
-RS 814.911
 
 Emoluments de l'OFEV
 
@@ -308,17 +307,7 @@ Révocation de décisions de subventionnement
 Actes administratifs selon l’ordonnance du 22 juin 2005 sur
 les mouvements de déchets31:
 
-500
-
-a. autorisation d’exporter des déchets
-
-350–2 500
-
-b. accord d’importer des déchets
-
-350–2500
-
-c. fourniture de 50 documents de suivi électroniques ou plus
+21
 22
 23
 24
@@ -332,6 +321,17 @@ c. fourniture de 50 documents de suivi électroniques ou plus
 30
 31
 
+500
+
+a. autorisation d’exporter des déchets
+
+350–2 500
+
+b. accord d’importer des déchets
+
+350–2500
+
+RS 814.911
 RS 814.912
 RS 916.161
 RS 916.171
@@ -358,12 +358,9 @@ Protection de l'équilibre écologique
 
 francs
 
+c. fourniture de 50 documents de suivi électroniques ou plus
 par année civile, par document de suivi
 3.
-
-a. autorisation de disséminations expérimentales
-b. surveillance de disséminations expérimentales,
-par demi-journée et par personne
 
 3a.
 
@@ -372,7 +369,13 @@ par demi-journée et par personne
 Actes administratifs selon l’ordonnance du
 10 septembre 2008 sur la dissémination dans
 l’environnement:
+a. autorisation de disséminations expérimentales
+
 1000–20 000
+
+b. surveillance de disséminations expérimentales,
+par demi-journée et par personne
+
 600–900
 
 c. autorisation de mise en circulation
@@ -417,13 +420,31 @@ Autorisation pour l’introduction de poissons et d’écrevisses
 étrangers au pays ou à la région selon l’ordonnance
 du 24 novembre 1993 relative à la loi fédérale sur la pêche35
 
-7.
+500
 
 Séances d’information et de formation continue,
 par personne et par jour
 
-500
 200
+
+7.
+
+32
+33
+34
+35
+
+6
+
+RS 916.20
+RS 921.01
+RS 922.01
+RS 923.01
+
+814.014
+
+Emoluments de l'OFEV
+
 francs par station
 et par an
 
@@ -438,31 +459,6 @@ l’aménagement des cours d’eau38):
 8.1
 
 Fourniture de données hydrologiques
-
-32
-33
-34
-35
-36
-37
-38
-
-6
-
-RS 916.20
-RS 921.01
-RS 922.01
-RS 923.01
-RS 814.20
-RS 721.100
-RS 721.100.1
-
-814.014
-
-Emoluments de l'OFEV
-
-francs par station
-et par an
 
 8.1.1
 
@@ -496,7 +492,9 @@ francs
 
 8.1.3
 
-8.2
+36
+37
+38
 
 Fournitures de documents sans abonnement
 Emolument de base par commande
@@ -531,26 +529,13 @@ de représentation graphique
 Emolument de base par commande
 supplément par station, paramètre et année
 – pour moyennes journalières, moyennes mensuelles et
-valeurs extrêmes, supplément par station, paramètre et mois
-– pour moyennes horaires ou chroniques, par statistiques
-des valeurs extrêmes selon procédure standard
-– par chronique
-supplément pour traitement des données, graphiques et
-compilations
-
-tarif horaire
-
-Fourniture de données de stations de mesure
-Raccordement au système d’alarme-crue
-Abonnement par station et par an
-
-tarif horaire
-800
 
 100
 1
-1
-15
+
+RS 814.20
+RS 721.100
+RS 721.100.1
 
 7
 
@@ -560,17 +545,28 @@ Protection de l'équilibre écologique
 
 francs
 
+valeurs extrêmes, supplément par station, paramètre et mois
+– pour moyennes horaires ou chroniques, par statistiques
+des valeurs extrêmes selon procédure standard
+– par chronique
+supplément pour traitement des données, graphiques et
+compilations
+8.2
+
+8.3
+
+8.4
+
+8
+
+Fourniture de données de stations de mesure
+Raccordement au système d’alarme-crue
+Abonnement par station et par an
 Abonnement téléphonique pour la transmission de mesures
 – numérique (avec modem) par station et par an
 Utilisation en commun de stations de mesure avec matériel
 du client et fourniture du signal de mesure
 – par station et par an
-8.3
-
-8.4
-
-1100
-
 Fourniture de prévisions de niveaux d’eau et de débits
 Abonnement annuel aux prévisions journalières par fax
 – pour la transmission en Suisse
@@ -581,14 +577,6 @@ selon exigences du client
 Fourniture de prévisions par fax pour une durée limitée:
 – émolument de base par commande
 – supplément par prévision
-
-3980
-4160
-300–1500
-tarif horaire
-100
-15
-
 Jaugeages
 Réalisation de jaugeages
 supplément par jaugeage
@@ -597,97 +585,21 @@ supplément par jaugeage
 supplément par jour
 – remorque de jaugeage complète
 
-8.5
-
-Utilisation du canal d’étalonnage
-
-8.5.1
-
-Etalonnage de moulinets hydrométriques
-Mode de fixation du moulinet
-
-8
-
+1
+15
+tarif horaire
+tarif horaire
+800
 540
+1100
+
+3980
+4160
+300–1500
+tarif horaire
+100
+15
 
 130–800
 160–450
 200
-
-en francs, étalonnage jusqu’à la vitesse de
-1,0 m/s
-
-2,5 m/s
-
-5,0 m/s
-
-8,0 m/s
-
-10,0 m/s
-
-Micromoulinet
-140.–
-sur perche profilée
-Ø 20 mm, 40/20 mm,
-60/25 mm
-Ø 75/35 mm
-Ø 210/40 mm
-au centre d’un croisillon
-profilé
-suspendu à un câble avec
-saumon ou flotteur
-
-175.–
-204.–
-258.–
-525.–
-
-246.–
-374.–
-414.–
-726.–
-
-500.–
-540.–
-805.–
-
-562.–
-602.–
-915.–
-
-525.–
-
-726.–
-
-Emoluments de l'OFEV
-
-814.014
-
-francs
-
-8.5.2
-
-8.5.3
-
-Etalonnage d’appareils de mesure à induction
-v = 3,5 m/s
-v < 3,5 m/s
-Pour chaque certificat d’étalonnage supplémentaire
-Utilisation du service d’étalonnage à d’autres fins
-Utilisation du service d’étalonnage et des installations,
-y compris l’intervention d’un collaborateur de l’office,
-par jour (9 heures max.)
-
-325
-140–325
-9
-
-1280
-
-9
-
-814.014
-
-10
-
-Protection de l'équilibre écologique
