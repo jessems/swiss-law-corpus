@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 30.01"
 title: "Règlement d'exécution de la loi visant à encourager l'implantation, la sauvegarde et l'entretien des surfaces de compensation écologique"
 lang: "fr"
-version: "2008-11-27"
-source: "https://www.lexfind.ch/tolv/174389/fr"
+version: "2011-04-07"
+source: "https://www.lexfind.ch/tolv/174390/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31326"
 format: "pdf"
 ---
@@ -126,8 +126,9 @@ toute nouvelle mesure.
 2 Le département peut exiger la restitution des contributions indûment perçues.
 Art. 20(4) Décompte et paiement
 Le département effectue annuellement le décompte et le versement des contributions.
-Art. 21 Règlement d'application des contributions fédérales
-Les dispositions du règlement d'application des contributions fédérales, du 20 avril 1994, sont applicables à titre supplétif.
+Art. 21(5) Réglementation supplétive
+Les dispositions du règlement d'application des ordonnances fédérales sur les paiements directs et les contributions à la culture des champs, du 30 mars 2011, sont applicables à titre
+supplétif.
 
 Chapitre V Dispositions finales et transitoires
 Art. 22 Clause abrogatoire
@@ -160,9 +161,14 @@ compensation écologique
 11.11.2008
 27.11.2008
 
+30.03.2011
+
+07.04.2011
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 3. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3, 4/g, 7/3, 10/1, 10/3, 14/2, 16/1, 16/2, 18/1, 19/1, 19/2, 20)
 4. n. : (d. : 4/e-g >> 4/g-i) 4/e-f, 10A, 10B, 16A, 17A;
 n.t. : 1, 3, 4/i, 6/2, 7/3, 7/4, 9/2, 10/1, 10/3, 12/2, 13, 14/2, 16, 18, 19, 20
+5. n.t. : 21
