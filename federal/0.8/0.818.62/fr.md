@@ -4,8 +4,8 @@ sr: "0.818.62"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/295_295_295"
 title: "Accord du 26 octobre 1973 sur le transfert des corps des personnes décédées (avec annexe)"
 lang: "fr"
-version: "2004-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/295_295_295/20040816/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-295_295_295-20040816-fr-pdf-a.pdf"
+version: "2011-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/295_295_295/20110407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-295_295_295-20110407-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclu à Strasbourg le 26 octobre 1973
 Signé par la Suisse le 17 décembre 19791
 Entré en vigueur pour la Suisse le 18 janvier 1980
 
-(Etat le 12 avril 2005)
+(Etat le 7 avril 2011)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Accord,
 considérant la nécessité de simplifier les formalités relatives au transfert international des corps des personnes décédées;
@@ -30,8 +30,7 @@ l’étanchéité du cercueil,
 sont convenus de ce qui suit:
 Art. 1
 (1) Les Parties Contractantes appliqueront, dans les relations entre elles, les dispositions du présent Accord.
-(2) Aux fins du présent Accord, on entend par transfert de corps le transport international de corps de personnes décédées de l’Etat de départ vers l’Etat de destination;
-l’Etat de départ est celui où le transfert a commencé ou, dans le cas d’un corps
+(2) Aux fins du présent Accord, on entend par transfert de corps le transport international de corps de personnes décédées de l’Etat de départ vers l’Etat de destination; l’Etat de départ est celui où le transfert a commencé ou, dans le cas d’un corps
 exhumé, celui où a eu lieu l’inhumation; l’Etat de destination est celui où le corps
 devra être inhumé ou incinéré après le transport.
 (3) Le présent Accord ne s’applique pas au transport international de cendres.
@@ -42,6 +41,7 @@ l’admission de celui-ci sur le territoire d’une des Parties Contractantes.
 application soit d’accords bilatéraux, soit de décisions prises d’un commun accord
 dans des cas d’espèce, notamment lorsqu’il s’agit de transfert entre régions frontalières.
 Pour l’application de tels accords et décisions dans des cas d’espèce, le consentement de tous les Etats intéressés sera requis.
+
 RO 1980 295
 1
 Sans réserve de ratification.
@@ -65,7 +65,7 @@ A l’exception des documents prévus par les conventions et accords internation
 relatifs aux transports en général, ou les conventions ou arrangements futurs sur le
 transfert des corps des personnes décédées, il n’est pas exigé par l’Etat de destination ni par l’Etat de transit d’autres pièces que le laissez-passer mortuaire.
 Art. 5
-Le laissez-passer est délivré par l’autorité compétente visée à l’article 8 du présent
+Le laissez-passer est délivré par l’autorité compétente visée à l’art. 8 du présent
 Accord après que celle-ci se soit assurée que:
 a)
 
@@ -76,7 +76,7 @@ l’inhumation et l’exhumation, en vigueur dans l’Etat de départ, ont été
 b)
 
 le corps est placé dans un cercueil dont les caractéristiques sont conformes à
-celles définies aux articles 6 et 7 du présent Accord;
+celles définies aux art. 6 et 7 du présent Accord;
 
 c)
 
@@ -94,7 +94,9 @@ soit d’un cercueil extérieur en bois dont l’épaisseur des parois ne doit p
 
 ii)
 
-soit d’un seul cercueil en bois dont l’épaisseur des parois ne doit pas être inférieure à 30 mm, doublé intérieurement d’une feuille de zinc ou de toute autre matière autodestructible.
+soit d’un seul cercueil en bois dont l’épaisseur des parois ne doit pas être
+inférieure à 30 mm, doublé intérieurement d’une feuille de zinc ou de toute
+autre matière autodestructible.
 
 (2) Si le décès est dû à une maladie contagieuse, le corps lui-même sera enveloppé
 dans un linceul imbibé d’une solution antiseptique.
@@ -105,18 +107,18 @@ Transfert des corps des personnes décedées
 
 0.818.62
 
-(3) Sans préjudice des dispositions des paragraphes 1 et 2 du présent article, le
-cercueil doit comporter, lorsque le transfert est effectué par la voie aérienne, un
-appareil épurateur ou, à défaut, présenter des garanties de résistance reconnues
-comme suffisante par l’autorité compétente de l’Etat de départ.
+(3) Sans préjudice des dispositions des par. 1 et 2 du présent article, le cercueil doit
+comporter, lorsque le transfert est effectué par la voie aérienne, un appareil épurateur
+ou, à défaut, présenter des garanties de résistance reconnues comme suffisante par
+l’autorité compétente de l’Etat de départ.
 Art. 7
 Lorsque le cercueil est transporté comme fret ordinaire, il doit être placé dans un
 emballage n’ayant pas l’apparence d’un cercueil et sur lequel on indiquera qu’il doit
 être manipulé avec précaution.
 Art. 8
 Toute Partie Contractante communiquera au Secrétaire Général du Conseil de
-l’Europe la désignation de l’autorité compétente mentionnée à l’article 3, paragraphe
-1, à l’article 5 et à l’article 6, paragraphes 1 et 3 du présent Accord.
+l’Europe la désignation de l’autorité compétente mentionnée à l’art. 3, par. 1, à
+l’art. 5 et à l’art. 6, par. 1 et 3 du présent Accord.
 Art. 9
 Si un transfert concerne un Etat tiers qui est Partie à l’Arrangement de Berlin sur le
 transfert des corps du 10 février 19372, tout Etat Contractant au présent Accord peut
@@ -137,7 +139,7 @@ la signature sous réserve de ratification ou d’acceptation, suivie de ratific
 Général du Conseil de l’Europe.
 Art. 11
 (1) Le présent Accord entrera en vigueur un mois après la date à laquelle trois Etats
-membres du Conseil seront devenus Parties à l’Accord conformément aux dispositions de l’article 10.
+membres du Conseil seront devenus Parties à l’Accord conformément aux dispositions de l’art. 10.
 (2) Pour tout Etat membre qui le signera ultérieurement sans réserve de ratification
 ou d’acceptation ou le ratifiera ou l’acceptera, l’Accord entrera en vigueur un mois
 après la date de la signature ou du dépôt de l’instrument de ratification ou d’acceptation.
@@ -169,14 +171,15 @@ Conseil de l’Europe, à tout autre territoire désigné dans la déclaration e
 assure les relations internationales ou pour lequel elle est habilitée à stipuler.
 (3) Toute déclaration faite en vertu du paragraphe précédent pourra être retirée, en
 ce qui concerne tout territoire désigné dans cette déclaration, aux conditions prévues
-par l’article 14 du présent Accord.
+par l’art. 14 du présent Accord.
 Art. 14
 (1) Le présent Accord demeurera en vigueur sans limitation de durée.
 (2) Toute Partie Contractante pourra, en ce qui la concerne, dénoncer le présent
 Accord en adressant une notification au Secrétaire Général du Conseil de l’Europe.
 (3) La dénonciation prendra effet six mois après la date de la réception de la notification par le Secrétaire Général.
 Art. 15
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil et à tout Etat ayant adhéré au présent Accord:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
+Conseil et à tout Etat ayant adhéré au présent Accord:
 
 4
 
@@ -194,13 +197,13 @@ le dépôt de tout instrument de ratification, d’acceptation ou d’adhésion;
 
 d)
 
-toute date d’entrée en vigueur du présent Accord conformément à son article
-11;
+toute date d’entrée en vigueur du présent Accord conformément à son
+art. 11;
 
 e)
 
-toute déclaration reçue en application des dispositions des paragraphes 2 et 3
-de l’article 13;
+toute déclaration reçue en application des dispositions des par. 2 et 3 de
+l’art. 13;
 
 Transfert des corps des personnes décedées
 
@@ -208,12 +211,12 @@ Transfert des corps des personnes décedées
 
 f)
 
-toute notification reçue en application des dispositions de l’article 14 et la
-date à laquelle la dénonciation prendra effet;
+toute notification reçue en application des dispositions de l’art. 14 et la date
+à laquelle la dénonciation prendra effet;
 
 g)
 
-toute communication qui lui sera adressée en vertu de l’article 8.
+toute communication qui lui sera adressée en vertu de l’art. 8.
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent
 Accord.
@@ -232,7 +235,7 @@ Annexe
 
 Laissez-passer mortuaire
 Ce laissez-passer est délivré conformément aux termes de l’Accord sur le transfert
-des corps des personnes décédées, notamment des articles 3 et 53.
+des corps des personnes décédées, notamment des art. 3 et 53.
 Il autorise le transfert du corps de:
 Nom et prénom de la personne décédée
 
@@ -254,13 +257,14 @@ Date et lieu de naissance (si possible)
 
 6
 
-Le texte des articles 3 et 5 de l’Accord devra figurer au verso du laissez-passer.
+Le texte des art. 3 et 5 de l’Accord devra figurer au verso du laissez-passer.
 Indiquer la cause du décès, soit en français ou en anglais, soit en utilisant le code chiffré
 de l’O.M.S. de la classification internationale des maladies.
 Si la cause du décès n’est pas donnée, pour des motifs ayant trait au secret professionnel,
-un certificat indiquant la cause du décès doit être placé sous enveloppe scellée, accompagner le corps au cours du transport et être présenté à l’autorité compétente dans l’Etat de
-destination. L’enveloppe scellée, qui comportera une indication extérieure permettant son
-identification, sera solidement fixée au laissez-passer.
+un certificat indiquant la cause du décès doit être placé sous enveloppe scellée,
+accompagner le corps au cours du transport et être présenté à l’autorité compétente dans
+l’Etat de destination. L’enveloppe scellée, qui comportera une indication extérieure
+permettant son identification, sera solidement fixée au laissez-passer.
 Sinon, le laissez-passer doit indiquer si la personne est décédée de mort naturelle et d’une
 maladie non contagieuse.
 Si ce n’est pas le cas, les circonstances du décès ou la nature de la maladie contagieuse
@@ -299,7 +303,7 @@ Cachet officiel de l’autorité compétente
 
 Lutte contre les maladies
 
-Champ d’application le 16 août 2004
+Champ d’application le 7 avril 20116
 Etats parties
 
 Ratification
@@ -310,6 +314,7 @@ réserve de ratification
 
 Entrée en vigueur
 
+Andorre*
 Autriche*
 Belgique*
 Chypre*
@@ -320,17 +325,19 @@ France*
 Grèce*
 Islande*
 Lettonie*
+Lituanie
 Luxembourg*
 Moldova*
 Norvège*
 Pays-Bas*
 Portugal*
-Slovaquie
+Slovaquie*
 Slovénie
 Suède*
 Suisse*
 Turquie*
 
+9 février
 10 juillet
 25 septembre
 1er août
@@ -341,6 +348,7 @@ Turquie*
 7 avril
 10 octobre
 5 décembre
+10 août
 21 octobre
 13 février
 12 novembre
@@ -352,6 +360,7 @@ Turquie*
 17 décembre
 19 décembre
 
+10 mars
 11 août
 26 octobre
 11 novembre
@@ -362,6 +371,7 @@ Turquie*
 8 mai
 11 novembre
 6 janvier
+11 septembre
 22 novembre
 14 mars
 11 novembre
@@ -375,6 +385,30 @@ Turquie*
 
 *
 
+2007
+1978
+1981
+1975
+1992
+2001 Si
+1989 A
+2000
+1983
+1975 Si
+1996
+2009
+1983
+2003
+1974 Si
+1975
+1980
+1996 Si
+1998
+1982 Si
+1979 Si
+1975
+
+2007
 1978
 1981
 1975
@@ -385,6 +419,7 @@ Turquie*
 1983
 1975
 1997
+2009
 1983
 2003
 1975
@@ -399,36 +434,19 @@ Turquie*
 Réserves et déclarations.
 Les réserves et déclarations, l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou
-obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 
-Déclaration faite conformément à l’article 8
+Déclaration faite conformément à l’art. 8
 Suisse
 Office fédéral de la santé publique
 Bollwerk 27
 Case postale 2644
 CH-3001 Berne
+6
 
 8
 
-1978
-1981
-1975
-1992
-2001 Si
-1989 A
-2000
-1983
-1975 Si
-1996
-1983
-2003
-1974 Si
-1975
-1980
-1996 Si
-1998
-1982 Si
-1979 Si
-1975
+RO 1980 302, 1982 1818, 1983 262 1343, 1985 279, 1989 1116, 2005 1737 et 2011 1609.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
