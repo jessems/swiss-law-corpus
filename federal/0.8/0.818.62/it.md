@@ -4,8 +4,8 @@ sr: "0.818.62"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/295_295_295"
 title: "Accordo del 26 ottobre 1973 sulla traslazione delle salme (con All.)"
 lang: "it"
-version: "2004-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/295_295_295/20040816/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-295_295_295-20040816-it-pdf-a.pdf"
+version: "2011-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/295_295_295/20110407/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-295_295_295-20110407-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conchiuso a Strasburgo il 26 ottobre 1973
 Firmato dalla Svizzera il 17 dicembre 19792
 Entrato in vigore per la Svizzera il 18 gennaio 1980
 
-(Stato 12 aprile 2005)
+(Stato 7 aprile 2011)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Accordo,
 considerata la necessità di semplificare le formalità inerenti alla traslazione internazionale delle salme;
@@ -59,8 +59,7 @@ Lotta contro le malattie
 
 Art. 3
 (1) Durante la traslazione internazionale, la salma deve essere accompagnata da un
-documento speciale denominato «carta di passo per cadavere», rilasciato
-dall’autorità competente dello Stato di partenza.
+documento speciale denominato «carta di passo per cadavere», rilasciato dall’autorità competente dello Stato di partenza.
 (2) La carta di passo deve riprodurre almeno i dati menzionati nel modello allegato
 al presente Accordo; deve essere redatta nella lingua ufficiale o in una lingua ufficiale dello Stato in cui è rilasciata e in una lingua ufficiale del Consiglio d’Europa.
 Art. 4
@@ -68,8 +67,7 @@ Eccettuati i documenti previsti dalle convenzioni e dagli accordi internazionali
 delle saline, l’unico documento richiesto dallo Stato di destinazione e dallo Stato di
 transito è la carta di passo per cadavere.
 Art. 5
-La carta di passo è rilasciata dall’autorità competente di cui all’articolo 8 del
-presente Accordo allorché questa abbia accertato che:
+La carta di passo è rilasciata dall’autorità competente di cui all’articolo 8 del presente Accordo allorché questa abbia accertato che:
 a)
 
 siano state adempiute le formalità mediche, sanitarie, amministrative e legali
@@ -94,7 +92,8 @@ essere provvista di un apparecchio depuratore atto ad uguagliare la pressione in
 ed esterna. La bara deve essere costituita:
 i)
 
-sia di una bara esterna in legno con pareti il cui spessore non deve essere inferiore a 20 mm e di una bara interna di zinco accuratamente saldato o di
+sia di una bara esterna in legno con pareti il cui spessore non deve essere
+inferiore a 20 mm e di una bara interna di zinco accuratamente saldato o di
 qualsiasi altra materia autodistruttibile;
 
 ii)
@@ -102,7 +101,8 @@ ii)
 sia di un’unica bara in legno con pareti il cui spessore non deve essere inferiore a 30 mm, rivestita internamente di una lamina di zinco o di qualsiasi
 altra materia autodistruttibile.
 
-(2) Se il decesso è dovuto a una malattia contagiosa, la salma stessa deve essere avvolta in un lenzuolo impregnato di una soluzione antisettica.
+(2) Se il decesso è dovuto a una malattia contagiosa, la salma stessa deve essere
+avvolta in un lenzuolo impregnato di una soluzione antisettica.
 
 2
 
@@ -119,8 +119,7 @@ La bara trasportata come carico ordinario deve essere posta in un imballaggio ch
 non dia l’apparenza di un feretro e sul quale sia menzionato che deve essere manipolato con precauzione.
 Art. 8
 Ogni Parte Contraente comunica al Segretario Generale del Consiglio d’Europa la
-designazione dell’autorità competente menzionata nell’articolo 3 paragrafo 1,
-nell’articolo 5 e nell’articolo 6 paragrafi 1 e 3 del presente Accordo.
+designazione dell’autorità competente menzionata nell’articolo 3 paragrafo 1, nell’articolo 5 e nell’articolo 6 paragrafi 1 e 3 del presente Accordo.
 Art. 9
 Se una traslazione concerne uno Stato terzo partecipe della Convenzione di Berlino
 concernente il trasporto dei cadaveri del 10 febbraio 19373, ogni Stato Contraente
@@ -142,8 +141,7 @@ o accettazione.
 Segretario Generale del Consiglio d’Europa.
 Art. 11
 (1) Il presente Accordo entra in vigore un mese dopo la data in cui tre Stati membri
-del Consiglio ne saranno divenuti partecipi conformemente alle disposizioni
-dell’articolo 10.
+del Consiglio ne saranno divenuti partecipi conformemente alle disposizioni dell’articolo 10.
 (2) Per qualsiasi Stato che lo firmerà successivamente senza riserva di ratificazione
 o d’accettazione ovvero lo ratificherà o accetterà, l’Accordo entra in vigore un mese
 dopo la data della firma o del deposito dello strumento di ratificazione o d’accettazione.
@@ -160,8 +158,7 @@ Lotta contro le malattie
 
 Art. 12
 (1) Dopo l’entrata in vigore del presente Accordo, il Comitato dei Ministri del Consiglio d’Europa può invitare qualsiasi Stato non membro del Consiglio ad aderirvi.
-(2) L’adesione avverrà mediante il deposito, presso il Segretario Generale del
-Consiglio d’Europa, di uno strumento d’adesione, efficace un mese dopo la data del
+(2) L’adesione avverrà mediante il deposito, presso il Segretario Generale del Consiglio d’Europa, di uno strumento d’adesione, efficace un mese dopo la data del
 deposito.
 Art. 13
 (1) Ogni Parte Contraente può, al momento della firma o al momento del deposito
@@ -251,9 +248,11 @@ Data e luogo di nascita (se possibile) .........................................
 Il testo degli art. 3 e 5 dell’Acc. deve essere riprodotto sul verso della carta di passo.
 Indicare la causa del decesso, in francese o in inglese, ovvero impiegando il codice cifrato
 dell’O.M.S. della classificazione internazionale delle malattie.
-Se la causa del decesso non è data, per motivi inerenti al segreto professionale, un certificato indicante la causa del decesso deve essere messo in busta sigillata, accompagnare la
-salma durante il trasporto ed essere presentato all’autorità competente nello Stato di destinazione. La busta sigillata, con un’indicazione esterna che ne permetta l’identificazione,
-deve essere solidamente fissata alla carta di passo.
+Se la causa del decesso non è data, per motivi inerenti al segreto professionale, un
+certificato indicante la causa del decesso deve essere messo in busta sigillata,
+accompagnare la salma durante il trasporto ed essere presentato all’autorità competente
+nello Stato di destinazione. La busta sigillata, con un’indicazione esterna che ne permetta
+l’identificazione, deve essere solidamente fissata alla carta di passo.
 Altrimenti, la carta di passo deve indicare se il defunto è deceduto per morte naturale e
 per una malattia non contagiosa.
 Se ciò non è il caso, devono essere indicate le circostanze del decesso o la natura della
@@ -282,7 +281,7 @@ Timbro ufficiale dell’autorità competente
 
 Lotta contro le malattie
 
-Campo d'applicazione il 16 agosto 2004
+Campo d’applicazione il 7 aprile 20117
 Stati partecipanti
 
 Ratifica
@@ -290,6 +289,7 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Andorra*
 Austria*
 Belgio*
 Cipro*
@@ -299,18 +299,20 @@ Francia*
 Grecia*
 Islanda*
 Lettonia*
+Lituania
 Lussemburgo*
 Moldova*
 Norvegia*
 Paesi Bassi*
 Portogallo*
-Slovacchia
+Slovacchia*
 Slovenia
 Spagna*
 Svezia*
 Svizzera*
 Turchia*
 
+9 febbraio
 10 luglio
 25 settembre
 1° agosto
@@ -320,6 +322,7 @@ Turchia*
 7 aprile
 10 ottobre
 5 dicembre
+10 agosto
 21 ottobre
 13 febbraio
 12 novembre
@@ -332,8 +335,11 @@ Turchia*
 17 dicembre
 19 dicembre
 
+*
+
 Entrata in vigore
 
+2007
 1978
 1981
 1975
@@ -343,6 +349,7 @@ Entrata in vigore
 1983
 1975 F
 1996
+2009
 1983
 2003
 1974 F
@@ -355,6 +362,7 @@ Entrata in vigore
 1979 F
 1975
 
+10 marzo
 11 agosto
 26 ottobre
 11 novembre
@@ -364,6 +372,7 @@ Entrata in vigore
 8 maggio
 11 novembre
 6 gennaio
+11 settembre
 22 novembre
 14 marzo
 11 novembre
@@ -376,6 +385,7 @@ Entrata in vigore
 18 gennaio
 20 gennaio
 
+2007
 1978
 1981
 1975
@@ -385,6 +395,7 @@ Entrata in vigore
 1983
 1975
 1997
+2009
 1983
 2003
 1975
@@ -397,13 +408,11 @@ Entrata in vigore
 1980
 1976
 
-Riserve e dichiarazioni
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francesi e inglesi si possono consultare sul Sito Internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-a Firma senza riserva di ratifica.
-*
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
+d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Dichiarazione giusta l’articolo 8
 Svizzera
@@ -412,4 +421,10 @@ Bollwerk 27
 Casella postale 2644
 CH-3001 Berna
 
+7
+
 8
+
+RU 1980 302, 1982 1818, 1983 262 1343, 1985 279, 1989 1116, 2005 1737 e 2011 1609.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).

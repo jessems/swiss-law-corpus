@@ -4,8 +4,8 @@ sr: "0.818.62"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/295_295_295"
 title: "Übereinkommen vom 26. Oktober 1973 über die Leichenbeförderung (mit Anlage)"
 lang: "de"
-version: "2004-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/295_295_295/20040816/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-295_295_295-20040816-de-pdf-a.pdf"
+version: "2011-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/295_295_295/20110407/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-295_295_295-20110407-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Abgeschlossen in Strassburg am 26. Oktober 1973
 Von der Schweiz unterzeichnet am 17. Dezember 19792
 In Kraft getreten für die Schweiz am 18. Januar 1980
 
-(Stand am 12. April 2005)
+(Stand am 7. April 2011)
 
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen,
 in Anbetracht der Notwendigkeit, die Förmlichkeiten für die internationale Beförderung von Leichen zu vereinfachen,
@@ -39,10 +39,7 @@ Art. 2
 (1) Die Bestimmungen dieses Übereinkommens stellen die Höchstanforderungen
 dar, die in Verbindung mit der Beförderung von Leichen sowie der Durchfuhr oder
 ihrer Annahme im Hoheitsgebiet einer Vertragspartei vereinbart werden können.
-(2) Es bleibt den Vertragsparteien unbenommen, entweder aufgrund zweiseitiger
-Übereinkünfte oder durch gemeinsam getroffene Entscheidungen in Sonderfällen
-und insbesondere bei Beförderungen in Grenzgebieten grössere Erleichterungen zu
-gewähren.
+
 AS 1980 295
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -56,6 +53,10 @@ Ohne Ratifikationsvorbehalt.
 
 Krankheitsbekämpfung
 
+(2) Es bleibt den Vertragsparteien unbenommen, entweder aufgrund zweiseitiger
+Übereinkünfte oder durch gemeinsam getroffene Entscheidungen in Sonderfällen
+und insbesondere bei Beförderungen in Grenzgebieten grössere Erleichterungen zu
+gewähren.
 Damit derartige Übereinkünfte oder Entscheidungen in jedem gegebenen Fall anwendbar sind, ist die Zustimmung aller beteiligten Staaten erforderlich.
 Art. 3
 (1) Jeder Leiche muss für die internationale Beförderung ein besonderes von der
@@ -91,6 +92,10 @@ Aussendruck auszugleichen. Er muss bestehen
 
 2
 
+Leichenbeförderung
+
+0.818.62
+
 i)
 
 entweder aus einem äusseren Holzsarg mit einer Wandstärke von mindestens
@@ -98,12 +103,8 @@ entweder aus einem äusseren Holzsarg mit einer Wandstärke von mindestens
 
 ii)
 
-oder aus einem einzigen Holzsarg mit einer Wandstärke von mindestens 30
-mm, der mit einer Schicht aus Zink oder aus einem anderen selbstzersetzenden Stoff ausgekleidet ist.
-
-Leichenbeförderung
-
-0.818.62
+oder aus einem einzigen Holzsarg mit einer Wandstärke von mindestens
+30 mm, der mit einer Schicht aus Zink oder aus einem anderen selbstzersetzenden Stoff ausgekleidet ist.
 
 (2) Ist der Tod auf eine ansteckende Krankheit zurückzuführen, so muss die Leiche
 in ein mit einer antiseptischen Lösung durchtränktes Leichentuch eingewickelt
@@ -136,10 +137,6 @@ und später ratifizieren oder annehmen.
 
 (2) Die Ratifikations- oder Annahmeurkunden werden beim Generalsekretär des
 Europarats hinterlegt.
-Art. 11
-(1) Dieses Übereinkommen tritt einen Monat nach dem Tag in Kraft, an dem drei
-Mitgliedstaaten des Europarats nach Artikel 10 Vertragsparteien des Übereinkommens geworden sind.
-
 3
 
 SR 0.818.61
@@ -150,6 +147,9 @@ SR 0.818.61
 
 Krankheitsbekämpfung
 
+Art. 11
+(1) Dieses Übereinkommen tritt einen Monat nach dem Tag in Kraft, an dem drei
+Mitgliedstaaten des Europarats nach Artikel 10 Vertragsparteien des Übereinkommens geworden sind.
 (2) Für jeden Mitgliedstaat, der das Übereinkommen später ohne Vorbehalt der
 Ratifikation oder der Annahme unterzeichnet oder der es ratifiziert oder annimmt,
 tritt es einen Monat nach der Unterzeichnung oder der Hinterlegung der Ratifikations- oder der Annahmeurkunde in Kraft.
@@ -184,6 +184,10 @@ b)
 
 jede Unterzeichnung vorbehaltlich der Ratifikation oder Annahme;
 
+Leichenbeförderung
+
+0.818.62
+
 c)
 
 jede Hinterlegung einer Ratifikations-, Annahme- oder Beitrittsurkunde,
@@ -195,10 +199,6 @@ jeden Zeitpunkt des Inkrafttretens dieses Übereinkommens nach seinem Artikel 11
 e)
 
 jede nach Artikel 13 Absätze 2 und 3 eingegangene Erklärung;
-
-Leichenbeförderung
-
-0.818.62
 
 f)
 
@@ -249,9 +249,11 @@ Der Wortlaut der Artikel 3 und 5 des Übereinkommens muss sich auf der Rückseit
 Passes befinden.
 Die Todesursache soll in Englisch oder Französisch oder im WHO-Zahlenkode für die
 internationale Klassifizierung von Krankheiten angegeben werden.
-Wird aus Gründen der beruflichen Schweigepflicht die Todesursache nicht angegeben, so
-ist der Leiche während der Beförderung in einem versiegelten Umschlag eine Bescheinigung der Todesursache beizugeben und der zuständigen Behörde im Bestimmungsland
-vorzulegen. Der versiegelte Umschlag muss zur Identifizierung aussen entsprechend gekennzeichnet und fest am Leichenpass angeheftet sein.
+Wird aus Gründen der beruflichen Schweigepflicht die Todesursache nicht angegeben,
+so ist der Leiche während der Beförderung in einem versiegelten Umschlag eine
+Bescheinigung der Todesursache beizugeben und der zuständigen Behörde im
+Bestimmungsland vorzulegen. Der versiegelte Umschlag muss zur Identifizierung aussen
+entsprechend gekennzeichnet und fest am Leichenpass angeheftet sein.
 Anderenfalls ist auf dem Pass zu vermerken, ob die Person eines natürlichen Todes und
 an einer nicht ansteckenden Krankheit verstorben ist.
 Ist dies nicht der Fall, so sind die Umstände des Todes oder die Art der ansteckenden
@@ -293,7 +295,7 @@ Dienststempel der zuständigen Behörde
 
 Krankheitsbekämpfung
 
-Geltungsbereich am 16. August 2004
+Geltungsbereich am 7. April 20117
 Vertragsstaaten
 
 Ratifikation
@@ -301,8 +303,9 @@ Beitritt (B)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Andorra*
 Belgien*
 Estland*
 Finnland*
@@ -310,6 +313,7 @@ Frankreich*
 Griechenland*
 Island*
 Lettland*
+Litauen
 Luxemburg*
 Moldau*
 Niederlande*
@@ -318,12 +322,14 @@ Norwegen*
 Portugal*
 Schweden*
 Schweiz*
-Slowakei
+Slowakei*
 Slowenien
 Spanien*
-Türkei
+Türkei*
 Zypern*
 
+9. Februar
+2007
 25. September 1981
 6. Dezember 2001 U
 14. Februar
@@ -335,6 +341,8 @@ Zypern*
 10. Oktober
 1975 U
 5. Dezember 1996
+10. August
+2009
 21. Oktober
 1983
 13. Februar
@@ -357,6 +365,8 @@ Zypern*
 1. August
 1975
 
+10. März
+2007
 26. Oktober
 1981
 7. Januar
@@ -370,6 +380,7 @@ Zypern*
 11. November 1975
 6. Januar
 1997
+11. September 2009
 22. November 1983
 14. März
 2003
@@ -395,9 +406,8 @@ Zypern*
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 Erklärung gemäss Artikel 8
 Schweiz
@@ -405,5 +415,10 @@ Bundesamt für Gesundheitswesen
 Bollwerk 27
 Postfach 2644
 CH-3001 Bern
+7
 
 8
+
+AS 1980 302, 1982 1818, 1983 262 1343, 1985 279, 1989 1116, 2005 1737 und 2011
+1609. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
