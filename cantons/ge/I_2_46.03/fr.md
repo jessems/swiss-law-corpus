@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 46.03"
 title: "Règlement relatif aux traducteurs-jurés"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/175551/fr"
+version: "2011-04-07"
+source: "https://www.lexfind.ch/tolv/175552/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31435"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Tableau historique
 du 6 décembre 2004
 (Entrée en vigueur : 14 décembre 2004)
 
-Le CONSEIL D’ÉTAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu les articles 101 et 119 de la constitution de la République et canton de Genève, du 24 mai 1847, (7)
 arrête :
 
 Chapitre I Principe et conditions
@@ -60,7 +61,8 @@ traducteurs-jurés, prévue à l'article 14.
 3 Cette commission vérifie l’admissibilité du candidat à l’examen d’aptitude, au regard des documents produits et visés à l’article 2 du présent règlement.
 Art. 5 Examen d’aptitude
 1 La commission d’examen des traducteurs-jurés contrôle les connaissances du candidat en français et dans les langues pour lesquelles ce dernier sollicite l’assermentation.
-2 Les modalités de l’examen d’aptitude sont définies par la commission et portées à la connaissance du candidat lors de la convocation à l’examen.
+2 Les modalités de l’examen d’aptitude sont définies par la commission dans un règlement interne adopté par celle-ci et porté à la connaissance du candidat lors de la convocation à
+l’examen.(7)
 3 A l’issue de la procédure d’examen, la commission émet un préavis à l’intention de la chancellerie d’Etat.
 Art. 6 Emolument
 1 Lors de la convocation à l’examen d’aptitude, le candidat est invité à s’acquitter d’un émolument qui s’élève à :
@@ -93,9 +95,9 @@ Chapitre III Statut des traducteurs-jurés et commission d'examen
 Art. 9 Sceau
 1 Les traducteurs-jurés reçoivent, après leur assermentation, un sceau comportant leur nom, prénom, qualité, ainsi que les armoiries du canton.
 2 Ils sont tenus de restituer d'office ce sceau à la chancellerie d'Etat, si leur autorisation est suspendue ou prend fin.
+
 Art. 10 Tableau
 La chancellerie d'Etat dresse un tableau des traducteurs-jurés, qui est publié mensuellement dans la Feuille d'avis officielle.
-
 Art. 11 Obligations et responsabilités
 1 Les traducteurs-jurés ne peuvent apposer leur sceau que sur les traductions réalisées dans les combinaisons linguistiques pour lesquelles ils ont été assermentés.
 2 Ils sont tenus de procéder en priorité aux traductions qui leur sont demandées par les services de l'Etat.
@@ -116,13 +118,17 @@ entières. Les chiffres et tableaux sont convertis en lignes normalisées. Le te
 idéographiques, le décompte des lignes est effectué à partir du français.
 2 Le prix minimum par document unique est de 75 F.
 3 Le tarif des traductions est fixé par groupe de langues. Le prix du groupe de langues le plus élevé est toujours déterminant pour le calcul. Les fourchettes suivantes sont applicables :
-Groupe de langues
-
 Langues indo-européennes
+Groupe de
+langues
 
-Langues non indo‑européennes
+Langues latines et germaniques
 
-Langues latines et germaniques Autres langues indo‑européennes
+Autres langues indo‑européennes
+
+Langues non
+indo‑européennes
+
 Prix par ligne
 
 3,50 F à 4,50 F
@@ -146,7 +152,7 @@ Art. 13 Validité et renouvellement de l'autorisation
 nécessaires à exercer cette activité et à en porter le titre.
 2 Elle contrôle notamment le domicile de celui-ci, son statut professionnel et s'il a une pratique régulière de la traduction dans les combinaisons linguistiques pour lesquelles il a été
 assermenté.
-3 La confirmation de l’autorisation pour une nouvelle période de cinq ans a lieu par lettre de la chancellerie d’Etat. (2)
+3 La confirmation de l’autorisation pour une nouvelle période de 5 ans a lieu par lettre de la chancellerie d’Etat. (2)
 4 Il est perçu un émolument de 100 F. (2)
 Art. 14 Commission d'examen des traducteurs-jurés
 1 Les membres de la commission d'examen des traducteurs-jurés sont nommés pour 4 ans par le Conseil d'Etat, au début de chaque législature.
@@ -203,6 +209,7 @@ Entrée en vigueur
 10.03.2010
 18.05.2010
 01.01.2011
+30.03.2011
 
 28.02.2006
 01.07.2007
@@ -210,6 +217,7 @@ Entrée en vigueur
 01.06.2010
 18.05.2010
 01.01.2011
+07.04.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4, 14)
@@ -218,3 +226,4 @@ Modifications :
 4. n.t. : 14/4; a. : 14/5
 5. n.t. : rectification selon 7C/1, B 2 05 (4/1, 4/2, 14/2b)
 6. n.t. : rectification selon 7C/1, B 2 05 (16/2)
+7. n. : cons.; n.t. : 5/2
