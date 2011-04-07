@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/268"
 title: "Accord européen du 1<sup>er</sup> juillet 1970 relatif au travail des équipages des véhicules effectuant des transports internationaux par route (AETR) (avec annexe)"
 short: "AETR"
 lang: "fr"
-version: "2010-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20100920/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-268-20100920-fr-pdf-a.pdf"
+version: "2011-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20110408/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-268-20110408-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,9 +23,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification déposé par la Suisse le 7 avril 2000
 Entré en vigueur pour la Suisse le 4 octobre 2000
 
-(Etat le 20
-
-septembre 2010)
+(Etat le 8 avril 2011)
 
 Les Parties contractantes,
 désireuses de favoriser le développement et l’amélioration des transports internationaux par route de voyageurs et de marchandises,
@@ -74,8 +72,8 @@ RO 2003 1764
 
 Protection des travailleurs
 
-f)2 par «masse maximale autorisée», la masse maximale du véhicule chargé,
-déclarée admissible par l’autorité compétente de l’Etat dans lequel le véhicule est immatriculé;
+f)2 par «masse maximale autorisée», la masse maximale du véhicule chargé, déclarée admissible par l’autorité compétente de l’Etat dans lequel le véhicule
+est immatriculé;
 g)3 par «transport par route», tout déplacement effectué, en totalité ou en partie
 et à vide ou en charge sur le réseau routier ouvert au public, par un véhicule
 utilisé pour le transport de voyageurs ou de marchandises;
@@ -134,7 +132,7 @@ Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suiss
 le 20 sept. 2010 (RO 2010 5727).
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 l)
 
@@ -157,8 +155,7 @@ trois heures au moins et la deuxième une période ininterrompue d’au
 moins neuf heures;
 – «temps de repos journalier réduit», toute période de repos d’au moins
 neuf heures, mais de moins de onze heures;
-p)8 par «temps de repos hebdomadaire», une période hebdomadaire pendant
-laquelle un conducteur peut disposer librement de son temps, et qui peut être
+p)8 par «temps de repos hebdomadaire», une période hebdomadaire pendant laquelle un conducteur peut disposer librement de son temps, et qui peut être
 un «temps de repos hebdomadaire normal» ou un «temps de repos hebdomadaire réduit»:
 – «temps de repos hebdomadaire normal», toute période de repos d’au
 moins quarante-cinq heures;
@@ -212,11 +209,8 @@ au moins deux conducteurs à bord du véhicule pour assurer la relève. Au
 cours de la première heure de conduite en équipage, la présence d’un autre
 ou d’autres conducteurs est facultative, mais elle est obligatoire pour le reste
 de la période à courir;
-w)15par «entreprise de transport», toute personne physique ou morale, toute
-association ou tout groupe de personnes sans personnalité juridique, à but
-lucratif ou non, ou tout organisme public doté de la personnalité juridique ou
-dépendant d’une autorité dotée de la personnalité juridique qui effectue des
-transports par route, pour compte d’autrui ou pour compte propre;
+w)15par «entreprise de transport», toute personne physique ou morale, toute association ou tout groupe de personnes sans personnalité juridique, à but lucratif
+ou non, ou tout organisme public doté de la personnalité juridique ou dépendant d’une autorité dotée de la personnalité juridique qui effectue des transports par route, pour compte d’autrui ou pour compte propre;
 Art. 216
 
 Champ d’application
@@ -250,7 +244,7 @@ Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suiss
 le 20 sept. 2010 (RO 2010 5727).
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
@@ -286,8 +280,7 @@ confiée à ces services et s’effectue sous leur conduite;
 
 f)
 
-véhicules utilisés dans les états d’urgence ou affectés à des missions de
-sauvetage, y compris le transport d’aide humanitaire à des fins non commerciales;
+véhicules utilisés dans les états d’urgence ou affectés à des missions de sauvetage, y compris le transport d’aide humanitaire à des fins non commerciales;
 
 g)
 
@@ -379,7 +372,7 @@ Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suiss
 le 20 sept. 2010 (RO 2010 5727).
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
@@ -470,8 +463,7 @@ heures dans les trente heures qui suivent la fin d’un temps de repos journalie
 hebdomadaire.
 4. Un temps de repos journalier peut être prolongé pour devenir un temps de repos
 hebdomadaire normal ou un temps de repos hebdomadaire réduit.
-5. Un conducteur ne peut pas prendre plus de trois temps de repos journaliers
-réduits entre deux temps de repos hebdomadaires.
+5. Un conducteur ne peut pas prendre plus de trois temps de repos journaliers réduits entre deux temps de repos hebdomadaires.
 6. a)
 
 20
@@ -494,7 +486,7 @@ Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suiss
 le 20 sept. 2010 (RO 2010 5727).
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
@@ -503,8 +495,7 @@ six périodes de vingt-quatre heures à compter du temps de repos hebdomadaire p
 b)
 
 Par dérogation au par. 6 a), un conducteur effectuant un seul service de
-transport international de voyageurs, autre qu’un service régulier, peut reporter son temps de repos hebdomadaire jusqu’au plus tard la fin de douze
-périodes de 24 heures écoulées après sa période de repos hebdomadaire précédente, à condition que:
+transport international de voyageurs, autre qu’un service régulier, peut reporter son temps de repos hebdomadaire jusqu’au plus tard la fin de douze périodes de 24 heures écoulées après sa période de repos hebdomadaire précédente, à condition que:
 i) le service dure au moins 24 heures consécutives dans une Partie
 Contractante ou un pays tiers, autre que celui dans lequel le service
 avait commencé, et
@@ -512,8 +503,7 @@ ii) le conducteur prenne, après avoir utilisé la dérogation:
 a. soit deux temps de repos hebdomadaire normaux,
 b. soit un temps de repos hebdomadaire normal et un temps de repos
 hebdomadaire réduit d’au moins 24 heures. La réduction doit toutefois être compensée par une période de repos équivalente prise
-en bloc avant la fin de la troisième semaine suivant la fin de la
-période de dérogation,
+en bloc avant la fin de la troisième semaine suivant la fin de la période de dérogation,
 et
 iii) quatre ans après la mise en œuvre du tachygraphe numérique par le
 pays d’immatriculation, le véhicule soit équipé d’un appareil de contrôle conforme à l’Appendice 1B de l’annexe au présent Accord, et
@@ -525,8 +515,8 @@ c)
 
 Par dérogation au par. 6 a), chaque conducteur qui participe à la conduite en
 équipage doit prendre un repos hebdomadaire d’au moins 45 heures. Ce
-temps de repos peut être réduit à un minimum de 24 heures (repos hebdomadaire réduit). Toutefois, chaque réduction doit être compensée par une
-période de repos équivalente prise en bloc au plus tard au cours de la troisième semaine suivant la semaine où la réduction a été prise.
+temps de repos peut être réduit à un minimum de 24 heures (repos hebdomadaire réduit). Toutefois, chaque réduction doit être compensée par une période de repos équivalente prise en bloc au plus tard au cours de la troisième
+semaine suivant la semaine où la réduction a été prise.
 Un temps de repos hebdomadaire commence au plus tard à la fin de
 six périodes de 24 heures à compter du temps de repos hebdomadaire précédent.
 
@@ -604,7 +594,7 @@ pour la Suisse depuis le 20 sept. 2010 (RO 2010 5727).
 Nouvelle teneur selon les mod. des 27 fév. 2004/16.6.2006 (RO 2007 2209).
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
@@ -676,22 +666,19 @@ moins 2 % et à partir du 1er janvier 2012 d’au moins 3 %;
 ii) au moins 15 % du nombre total des jours ouvrés contrôlés le sont sur la
 route et au moins 25 % dans les locaux des entreprises. A partir du
 1er janvier 2010 au moins 30 % du nombre total des jours ouvrés
-contrôlés le seront sur la route et au moins 50 % dans les locaux des
-entreprises.
+contrôlés le seront sur la route et au moins 50 % dans les locaux des entreprises.
 b)32 Les contrôles effectués sur les routes doivent porter sur les éléments suivants:
 i) les temps de conduite journaliers et hebdomadaires, les interruptions et
 les temps de repos journaliers et hebdomadaires;
-ii) les feuilles d’enregistrement des jours précédents, qui doivent se trouver à bord du véhicule, et/ou les données mémorisées pour la même
-période dans la carte du conducteur et/ou dans la mémoire de l’appareil
-de contrôle et/ou sur les sorties imprimées, le cas échéant;
+ii) les feuilles d’enregistrement des jours précédents, qui doivent se trouver à bord du véhicule, et/ou les données mémorisées pour la même période dans la carte du conducteur et/ou dans la mémoire de l’appareil de
+contrôle et/ou sur les sorties imprimées, le cas échéant;
 iii) le fonctionnement correct de l’appareil de contrôle.
 Ces contrôles sont effectués sans discrimination des véhicules, des entreprises et des conducteurs résidents ou non résidents, et quelque soit le point de
 départ et d’arrivée du trajet ou le type de tachygraphe.
 c)33 Les éléments à contrôler dans les locaux des entreprises, outre les éléments
 soumis aux contrôles sur route et le respect des dispositions du par. 2 de
 l’art. 11 de l’annexe, doivent porter sur:
-i) les temps de repos hebdomadaires et les temps de conduite entre ces
-périodes de repos;
+i) les temps de repos hebdomadaires et les temps de conduite entre ces périodes de repos;
 ii) la limitation sur deux semaines des heures de conduite;
 
 30
@@ -710,14 +697,14 @@ Nouvelle teneur selon la modification du 20 sept. 2010, en vigueur pour la Suiss
 le 20 sept. 2010 (RO 2010 5727).
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
 iii) la compensation pour la réduction des temps de repos hebdomadaires
 en application du par. 6 de l’art. 8;
-iv) l’utilisation des feuilles d’enregistrement et/ou des données et des
-copies papier provenant de l’unité embarquée et de la carte du conducteur et/ou l’organisation du temps de travail des conducteurs.
+iv) l’utilisation des feuilles d’enregistrement et/ou des données et des copies papier provenant de l’unité embarquée et de la carte du conducteur
+et/ou l’organisation du temps de travail des conducteurs.
 2. Dans le cadre d’une assistance mutuelle, les autorités compétentes des Parties
 contractantes se communiquent régulièrement toutes les informations disponibles
 concernant:
@@ -800,8 +787,7 @@ Art. 1338
 Dispositions transitoires
 
 1. Toutes les nouvelles dispositions du présent Accord, y compris son annexe et
-ses appendices 1B et 2, relatives à l’introduction d’un appareil de contrôle numérique deviendront obligatoires pour les pays qui sont Parties contractantes audit
-Accord au plus tard quatre ans après la date d’entrée en vigueur des amendements
+ses appendices 1B et 2, relatives à l’introduction d’un appareil de contrôle numérique deviendront obligatoires pour les pays qui sont Parties contractantes audit Accord au plus tard quatre ans après la date d’entrée en vigueur des amendements
 35
 36
 37
@@ -818,7 +804,7 @@ Introduit par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
 Nouvelle teneur selon les mod. des 27 fév. 2004/16.6.2006 (RO 2007 2209).
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
@@ -844,9 +830,8 @@ l’appendice 1B de la présente annexe sur son territoire;
 b)
 
 Dans l’attente de la délivrance par les Parties contractantes des cartes visées
-à l’al. a), les dispositions de l’art. 14 de l’annexe au présent Accord sont
-applicables aux conducteurs qui pourraient être amenés à conduire des véhicules équipés d’un appareil de contrôle numérique conforme à l’appendice
-1B de la présente annexe.
+à l’al. a), les dispositions de l’art. 14 de l’annexe au présent Accord sont applicables aux conducteurs qui pourraient être amenés à conduire des véhicules équipés d’un appareil de contrôle numérique conforme à l’appendice 1B
+de la présente annexe.
 
 3. Tout instrument de ratification ou d’adhésion déposé par un Etat après la date
 d’entrée en vigueur du présent amendement, sera réputé s’appliquer à l’Accord tel
@@ -911,7 +896,7 @@ dénoncer le présent Accord en ce qui concerne ledit territoire.
 16
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
@@ -1000,7 +985,7 @@ application du par. 2b) du présent article, à la plus rapprochée des deux dat
 suivantes:
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 –
 
@@ -1015,10 +1000,9 @@ mois visé au par. 2 du présent article si toutes les acceptations étaient
 notifiées antérieurement à cette expiration;
 expiration du délai de neuf mois visé au par. 3 du présent article.
 
-5bis. Au cas où un pays serait devenu Partie contractante à cet accord entre le
-moment de la notification d’un projet d’amendement et le moment où il aura été
-réputé accepté, le secrétariat du Groupe de travail des transports routiers de la
-Commission économique pour l’Europe notifiera le plus tôt possible l’amendement
+5bis. Au cas où un pays serait devenu Partie contractante à cet accord entre le moment de la notification d’un projet d’amendement et le moment où il aura été réputé
+accepté, le secrétariat du Groupe de travail des transports routiers de la Commission
+économique pour l’Europe notifiera le plus tôt possible l’amendement
 proposé au nouvel Etat partie. Ce dernier peut faire part de son objection éventuelle
 au Secrétaire général avant l’expiration du délai de six mois à compter de la date de
 circulation de la communication d’amendement originale à toutes les Parties
@@ -1096,7 +1080,7 @@ Modifiée en dernier lieu par les Règlements de la Commission (CE) no 1360/2002
 no 432/2004 du 5 mars 2004 (JO L 71 du 10 mars 2004)
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
@@ -1197,7 +1181,7 @@ Fait à Genève, le 1er juillet 1970, en un seul exemplaire, en langues anglaise
 22
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
@@ -1270,8 +1254,7 @@ autre Partie contractante de l’existence d’un des cas visés aux par. 1 et 2
 peut suspendre jusqu’à nouvel avis la mise sur le marché et la mise en service des
 appareils de contrôle ou des feuilles d’enregistrement ou des cartes à mémoire. Il en
 est de même dans les cas prévus au par. 1 pour les appareils de contrôle ou les
-feuilles d’enregistrement ou les cartes à mémoire dispensés de la première vérification, si le fabricant, après avertissement, ne les met pas en conformité avec le
-modèle approuvé ou avec les exigences de la présente annexe.
+feuilles d’enregistrement ou les cartes à mémoire dispensés de la première vérification, si le fabricant, après avertissement, ne les met pas en conformité avec le modèle approuvé ou avec les exigences de la présente annexe.
 En tout cas, les autorités compétentes des Parties contractantes s’informent mutuellement dans le délai d’un mois, du retrait d’une homologation accordée et des autres
 mesures prises en conformité avec les par. 1, 2 et 3, ainsi que des motifs justifiant
 ces actions.
@@ -1282,7 +1265,7 @@ intéressées s’efforcent de régler le différend.
 24
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
@@ -1371,7 +1354,7 @@ conducteurs concernés qui en font la demande. L’entreprise remet également
 une copie des données téléchargées depuis les cartes de conducteur aux
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
@@ -1388,8 +1371,7 @@ embarquée et de la carte de conducteur aussi régulièrement que l’exige
 la Partie contractante et que les données pertinentes soient téléchargées
 plus fréquemment pour faire en sorte que toutes les activités effectuées
 par ou pour cette entreprise soient téléchargées;
-ii) Veille à ce que toutes les données téléchargées à partir de l’unité
-embarquée et de la carte de conducteur soient conservées au moins
+ii) Veille à ce que toutes les données téléchargées à partir de l’unité embarquée et de la carte de conducteur soient conservées au moins
 12 mois après l’enregistrement et qu’au cas où un agent de contrôle en
 ferait la demande ces données soient consultables, directement ou à distance, dans les locaux de l’entreprise;
 
@@ -1470,31 +1452,28 @@ La carte de conducteur est personnelle. Elle ne peut faire l’objet, pendant la
 durée de sa validité administrative, d’un retrait ou d’une suspension pour
 quelque motif que ce soit, sauf si l’autorité compétente d’une Partie contractante constate que la carte a été falsifiée, que le conducteur utilise une carte
 dont il n’est pas titulaire ou que la carte détenue a été obtenue sur la base de
-fausses déclarations et/ou de documents falsifiés. Si les mesures de suspension ou de retrait susmentionnées sont prises par une Partie contractante
-autre que celle qui a délivré la carte, cette Partie contractante renvoie la carte
+fausses déclarations et/ou de documents falsifiés. Si les mesures de suspension ou de retrait susmentionnées sont prises par une Partie contractante autre que celle qui a délivré la carte, cette Partie contractante renvoie la carte
 aux autorités de la Partie contractante qui l’ont délivrée en indiquant les raisons de cette restitution;
+
+Travail des équipages des véhicules effectuant des transports internationaux
+par route. Ac. européen
 
 d)
 
-Les cartes de conducteur délivrées par les Parties contractantes sont mutuellement reconnues;
-
-Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
-
 0.822.725.22
 
+Les cartes de conducteur délivrées par les Parties contractantes sont mutuellement reconnues;
 Lorsque le titulaire d’une carte de conducteur en cours de validité délivrée
 par une Partie contractante a fixé sa résidence normale dans une autre Partie
 contractante, il peut demander l’échange de sa carte contre une carte de
 conducteur équivalente; il appartient à la Partie contractante qui effectue
-l’échange de vérifier, au besoin, si la carte présentée est effectivement
-encore en cours de validité;
+l’échange de vérifier, au besoin, si la carte présentée est effectivement encore en cours de validité;
 Les Parties contractantes qui effectuent un échange renvoient l’ancienne carte aux autorités de la Partie contractante qui l’ont délivrée et indiquent les
 raisons de cette restitution;
+
 e)
 
-Lorsqu’une Partie contractante remplace ou échange une carte de conducteur, ce remplacement ou cet échange, ainsi que tout remplacement ou
-renouvellement ultérieur, est enregistré dans cette Partie contractante;
+Lorsqu’une Partie contractante remplace ou échange une carte de conducteur, ce remplacement ou cet échange, ainsi que tout remplacement ou renouvellement ultérieur, est enregistré dans cette Partie contractante;
 
 f)
 
@@ -1522,7 +1501,6 @@ Lorsque les conducteurs souhaitent renouveler leur carte de conducteur, ils doiv
 en faire la demande auprès des autorités compétentes de la Partie contractante dans
 laquelle ils ont leur résidence normale, au plus tard 15 jours ouvrables avant la date
 d’expiration de la carte.
-
 29
 
 0.822.725.22
@@ -1532,10 +1510,9 @@ Protection des travailleurs
 
 Les conducteurs utilisent les feuilles d’enregistrement ou la carte de conducteur chaque jour où ils conduisent, dès le moment où ils prennent en charge
 le véhicule. La feuille d’enregistrement ou la carte de conducteur n’est pas
-retirée avant la fin de la période de travail journalière, à moins que son
-retrait ne soit autrement autorisé. Aucune feuille d’enregistrement ou carte
-de conducteur ne peut être utilisée pour une période plus longue que celle
-pour laquelle elle a été destinée.
+retirée avant la fin de la période de travail journalière, à moins que son retrait ne soit autrement autorisé. Aucune feuille d’enregistrement ou carte de
+conducteur ne peut être utilisée pour une période plus longue que celle pour
+laquelle elle a été destinée.
 Lorsque plus d’un conducteur se trouve à bord d’un véhicule équipé d’un
 appareil de contrôle conforme à l’Appendice 1B, les conducteurs veillent à
 ce que leur carte de conducteur soit insérée dans la fente correcte du tachygraphe.
@@ -1594,7 +1571,7 @@ ou de faire d’autres travaux;
 30
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 (d) Sous le signe
 *
@@ -1653,8 +1630,7 @@ ouverture du boîtier, que les enregistrements s’effectuent.
 7. a)
 
 Lorsque le conducteur conduit un véhicule équipé d’un appareil de contrôle
-conforme à l’appendice 1, il doit être en mesure de présenter, à toute
-demande des agents de contrôle:
+conforme à l’appendice 1, il doit être en mesure de présenter, à toute demande des agents de contrôle:
 i) les feuilles d’enregistrement de la semaine en cours et celles utilisées
 par le conducteur au cours des 15 jours calendaires précédents;
 ii) la carte de conducteur s’il est titulaire d’une telle carte; et
@@ -1672,15 +1648,13 @@ les durées visées aux points i) et iii) couvriront la journée en cours et les
 b)
 
 Lorsque le conducteur conduit un véhicule équipé d’un appareil de contrôle
-conforme à l’Appendice 1B, il doit être en mesure de présenter, à toute
-demande d’un agent de contrôle:
+conforme à l’Appendice 1B, il doit être en mesure de présenter, à toute demande d’un agent de contrôle:
 i) la carte de conducteur dont il est titulaire;
 ii) toute information recueillie manuellement et toute sortie imprimée pour
 la semaine en cours et pour les 15 jours calendaires précédents, telles
 que prévues par le présent Accord;
 iii) les feuilles d’enregistrement correspondant à la même période que celle
-visée au point précédent pendant laquelle il a conduit un véhicule
-équipé d’un appareil d’enregistrement conforme à l’appendice 1.
+visée au point précédent pendant laquelle il a conduit un véhicule équipé d’un appareil d’enregistrement conforme à l’appendice 1.
 A partir de la date d’application définie à l’art. 13bis du présent Accord, les
 durées visées au point ii) couvriront la journée en cours et les 28 jours précédents.
 
@@ -1711,7 +1685,7 @@ réparation doit être effectuée en cours de route.
 32
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
@@ -1731,8 +1705,7 @@ b)
 
 Lorsqu’une carte de conducteur est détériorée, ne fonctionne pas, est perdue
 ou n’est pas en possession du conducteur, ce dernier doit:
-i) au début de son trajet, imprimer les données détaillées relatives au
-véhicule qu’il conduit et faire figurer sur cette sortie imprimée:
+i) au début de son trajet, imprimer les données détaillées relatives au véhicule qu’il conduit et faire figurer sur cette sortie imprimée:
 – les données détaillées permettant d’identifier le conducteur (nom,
 numéro de carte de conducteur ou de permis de conduire), y compris sa signature;
 – les périodes visées au par. 3, second tiret, points b), c) et d) de
@@ -1785,7 +1758,7 @@ tous les éléments d’information permettant d’identifier le conducteur (nom
 34
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
@@ -1885,15 +1858,18 @@ un dispositif marqueur indiquant séparément sur la feuille d’enregistrement:
 – toute ouverture du boîtier contenant cette feuille,
 – pour les appareils électroniques tels que définis au point 7 du chap. 11,
 toute coupure d’alimentation supérieure à 100 millisecondes de l’appareil (exception faite de l’éclairage), au plus tard au moment de la réalimentation,
-– pour les appareils électroniques tels que définis au point 7 du chap. 11,
-toute coupure d’alimentation supérieure à 100 millisecondes du capteur
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
+
+–
 
 0.822.725.22
 
+pour les appareils électroniques tels que définis au point 7 du chap. 11,
+toute coupure d’alimentation supérieure à 100 millisecondes du capteur
 de distance et de vitesse et toute coupure du signal du capteur de distance et de vitesse.
+
 2. La présence éventuelle dans l’appareil de dispositifs autres que ceux énumérés
 ci-avant ne doit pas compromettre le bon fonctionnement des dispositifs obligatoires
 ni gêner leur lecture. L’appareil doit être présenté à l’homologation muni de ces dispositifs complémentaires éventuels.
@@ -1952,16 +1928,16 @@ a)
 Les dispositifs indicateurs de l’appareil doivent être pourvus d’un éclairage
 adéquat non éblouissant.
 
-b)
-
-Pour les conditions normales d’utilisation, toutes les parties internes de
-l’appareil doivent être protégées contre l’humidité et la poussière. Elles doi37
+37
 
 0.822.725.22
+b)
 
 Protection des travailleurs
 
-vent en outre être protégées contre l’accessibilité par des enveloppes susceptibles d’être scellées.
+Pour les conditions normales d’utilisation, toutes les parties internes de
+l’appareil doivent être protégées contre l’humidité et la poussière. Elles doivent en outre être protégées contre l’accessibilité par des enveloppes susceptibles d’être scellées.
+
 B. Dispositifs indicateur
 1. Indicateur de la distance parcourue (compteur totalisateur)
 a)
@@ -2019,22 +1995,21 @@ b)
 
 Le mécanisme entraînant la feuille d’enregistrement doit garantir que celleci soit entraînée sans jeu et puisse être placée et enlevée librement.
 
+Travail des équipages des véhicules effectuant des transports internationaux
+par route. Ac. européen
+
+0.822.725.22
+
 c)
 
 Le dispositif d’avancement de la feuille d’enregistrement, lorsque celle-ci a
 la forme d’un disque, sera commandé par le mécanisme de l’horloge. Dans
 ce cas, le mouvement de rotation de la feuille sera continu et uniforme, avec
 une vitesse minimale de 7 mm/h mesurée sur le bord intérieur de la couronne
-circulaire délimitant la zone d’enregistrement de la vitesse. Dans les appa-
-
-Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
-
-0.822.725.22
-
-reils du type à bande, lorsque le dispositif d’avancement des feuilles est
+circulaire délimitant la zone d’enregistrement de la vitesse. Dans les appareils du type à bande, lorsque le dispositif d’avancement des feuilles est
 commandé par le mécanisme de l’horloge, la vitesse d’avancement rectiligne
 sera de 10 mm/h au moins.
+
 d)
 
 Les enregistrements de la distance parcourue, de la vitesse du véhicule et de
@@ -2078,11 +2053,20 @@ a)
 
 L’appareil doit enregistrer le temps de conduite de façon entièrement automatique. Il doit également enregistrer, après manœuvre éventuelle d’une
 commande appropriée, les autres groupes de temps comme suit:
+
+39
+
+0.822.725.22
+
+Protection des travailleurs
+
 i)
 
 sous le signe
 
 :
+
+le temps de conduite;
 
 ii)
 
@@ -2098,23 +2082,15 @@ iii) sous le signe
 
 le temps de disponibilité à savoir:
 
-le temps de conduite;
+–
 
-39
-
-0.822.725.22
-
-Protection des travailleurs
-
+–
 –
 
 le temps d’attente, c’est-à-dire la période pendant laquelle les conducteurs ne sont pas tenus de rester à leur poste de travail, sauf
 pour répondre à des appels éventuels afin d’entreprendre ou de reprendre la conduite ou de faire d’autres travaux;
 le temps passé à côté d’un conducteur pendant la marche du véhicule;
 le temps passé sur une couchette pendant la marche du véhicule;
-
-–
-–
 
 iv) sous le signe
 
@@ -2146,6 +2122,9 @@ commande du dispositif de remise à l’heure doit être marquée automatiquemen
 la ou les feuilles.
 E. Inscriptions
 1. Sur le cadran de l’appareil doivent figurer les inscriptions suivantes:
+
+40
+
 –
 
 à proximité du nombre indiqué par le compteur totalisateur, l’unité de mesure des distances sous la forme de son symbole «km»;
@@ -2154,20 +2133,17 @@ E. Inscriptions
 
 à proximité de l’échelle des vitesses, l’indication «km/h»;
 
+Travail des équipages des véhicules effectuant des transports internationaux
+par route. Ac. européen
+
 –
+
+0.822.725.22
 
 l’étendue de mesure du tachymètre, sous la forme «Vmin … km/h, Vmax …
 km/h». Cette indication n’est pas nécessaire si elle figure sur la plaque signalétique de l’appareil.
 
 Toutefois, ces prescriptions ne sont pas applicables aux appareils de contrôle homologués avant le 10 août 1970.
-
-40
-
-Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
-
-0.822.725.22
-
 2. Sur la plaque signalétique rendue solidaire de l’appareil doivent figurer les indications suivantes, qui doivent être visibles sur l’appareil installé:
 –
 
@@ -2226,6 +2202,12 @@ distance parcourue:
 ±2 % en plus ou en moins de la distance réelle, celle-ci étant au moins égale
 à 1 km;
 
+41
+
+0.822.725.22
+
+Protection des travailleurs
+
 b)
 
 vitesse:
@@ -2238,12 +2220,6 @@ temps:
 ±10 mn par 7 jours.
 
 3. En usage:
-41
-
-0.822.725.22
-
-Protection des travailleurs
-
 a)
 
 distance parcourue:
@@ -2274,6 +2250,9 @@ supportent soient indélébiles et clairement lisibles et identifiables.
 Les feuilles d’enregistrement doivent conserver leurs dimensions et leurs enregistrements dans des conditions normales d’hygrométrie et de température.
 Il doit, en outre, être possible pour chaque membre de l’équipage d’inscrire sur les
 feuilles, sans les détériorer et sans empêcher la lisibilité des enregistrements, les indications suivantes:
+
+42
+
 a)
 
 ses nom et prénom au début d’utilisation de la feuille;
@@ -2292,23 +2271,23 @@ d)
 le relevé du compteur kilométrique:
 – avant le premier voyage enregistré sur la feuille;
 – à la fin du dernier voyage enregistré sur la feuille;
-– en cas de changement de véhicule pendant la journée de service (compteur du véhicule auquel il a été affecté et compteur du véhicule auquel il
-va être affecté);
+
+Travail des équipages des véhicules effectuant des transports internationaux
+par route. Ac. européen
+
+–
 
 e)
+
+0.822.725.22
+
+en cas de changement de véhicule pendant la journée de service (compteur du véhicule auquel il a été affecté et compteur du véhicule auquel il
+va être affecté);
 
 le cas échéant, l’heure du changement de véhicule.
 
 Dans des conditions normales de conservation, les enregistrements doivent rester
 lisibles avec précision pendant au moins un an.
-
-42
-
-Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
-
-0.822.725.22
-
 2. La capacité minimale d’enregistrement des feuilles, quelle que soit leur forme,
 doit être de 24 heures.
 Si plusieurs disques sont reliés entre eux afin d’augmenter la capacité
@@ -2358,16 +2337,16 @@ feuille est utilisable;
 
 limite supérieure de la vitesse enregistrable imprimée en km/h.
 
-Chaque feuille doit en outre porter, imprimée, au moins une échelle de temps graduée de façon à permettre la lecture directe du temps par intervalles de 15 mn ainsi
-qu’une détermination simple des intervalles de 5 mn.
-D. Espace libre pour les inscriptions manuscrites
-Un espace libre sur les feuilles doit être prévu pour permettre au conducteur d’y reporter au moins les mentions manuscrites suivantes:
 43
 
 0.822.725.22
 
 Protection des travailleurs
 
+Chaque feuille doit en outre porter, imprimée, au moins une échelle de temps graduée de façon à permettre la lecture directe du temps par intervalles de 15 mn ainsi
+qu’une détermination simple des intervalles de 5 mn.
+D. Espace libre pour les inscriptions manuscrites
+Un espace libre sur les feuilles doit être prévu pour permettre au conducteur d’y reporter au moins les mentions manuscrites suivantes:
 –
 
 le nom et le prénom du conducteur;
@@ -2402,6 +2381,9 @@ l’appareil, ou sur l’appareil même, après la vérification lors de la prem
 modification de réglage de l’installation proprement dite, une nouvelle plaquette,
 remplaçant la précédente, doit être apposée.
 La plaquette doit porter au moins les mentions suivantes:
+
+44
+
 –
 
 nom, adresse ou marque de l’installateur ou atelier agréé;
@@ -2420,11 +2402,13 @@ circonférence effective des pneus des roues sous la forme «1 = … mm»;
 la date du relevé du coefficient caractéristique du véhicule et du mesurage de
 la circonférence effective des pneus des roues.
 
+Travail des équipages des véhicules effectuant des transports internationaux
+par route. Ac. européen
+
+0.822.725.22
+
 B. Scellements
 Les éléments suivants doivent être scellés:
-
-44
-
 a)
 
 la plaquette d’installation, à moins qu’elle ne soit appliquée de telle manière
@@ -2434,11 +2418,6 @@ b)
 
 les extrémités de la liaison entre l’appareil de contrôle proprement dit et le
 véhicule;
-
-Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
-
-0.822.725.22
 
 c)
 
@@ -2476,6 +2455,13 @@ Lors de son installation à bord d’un véhicule, l’appareil et l’installat
 ensemble doivent satisfaire aux dispositions relatives aux erreurs maximales tolérées
 fixées au chap. III, sect. F, par. 2.
 Les essais de contrôle y afférents sont exécutés, sous sa responsabilité, par l’installateur ou l’atelier agréé.
+
+45
+
+0.822.725.22
+
+Protection des travailleurs
+
 3. Contrôles périodiques
 a)
 
@@ -2486,19 +2472,11 @@ Seront notamment contrôlés:
 – l’état de bon fonctionnement de l’appareil;
 – la présence du signe d’homologation sur les appareils;
 – la présence de la plaquette d’installation;
-
-45
-
-0.822.725.22
-–
-–
-b)
-
-Protection des travailleurs
-
-l’intégrité des scellements de l’appareil et des autres éléments de
+– l’intégrité des scellements de l’appareil et des autres éléments de
 l’installation;
-la circonférence effective des pneus.
+– la circonférence effective des pneus.
+
+b)
 
 Le contrôle du respect des dispositions du chap. III, sect. F, par. 3, relatif
 aux erreurs maximales tolérées en usage, sera effectué au moins une fois
@@ -2530,7 +2508,7 @@ pourvu qu’il soit d’une exactitude comparable, peut également être effectu
 sur un banc d’essai approprié.
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
@@ -2543,8 +2521,7 @@ Art. 1
 
 Préambule
 
-1. Etant donné que le présent appendice est une adaptation de l’annexe 1B du
-Règlement (CEE) no 3821/85 du Conseil, en date du 20 décembre 1985, concernant
+1. Etant donné que le présent appendice est une adaptation de l’annexe 1B du Règlement (CEE) no 3821/85 du Conseil, en date du 20 décembre 1985, concernant
 l’appareil de contrôle dans le domaine des transports par route47, le contenu de cette
 annexe n’est pas reproduit dans l’AETR en raison de son volume et de son caractère
 très technique. Pour obtenir le texte officiel complet ainsi que ses amendements
@@ -2661,8 +2638,7 @@ Règlement CEE no 10
 
 La liste des textes ou des dispositions pour lesquels il n’existe pas
 d’équivalent CEE-ONU ou qui nécessitent un complément d’information est
-donnée ci-dessous. Ces textes ou informations ne sont cités que pour
-mémoire.
+donnée ci-dessous. Ces textes ou informations ne sont cités que pour mémoire.
 
 2.3.1
 
@@ -2680,7 +2656,7 @@ no 97/27/CE du Conseil, en date du 22 juillet 1997, telle qu’elle a été amen
 48
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
@@ -2710,8 +2686,7 @@ Autres dispositions à modifier ou à supprimer:
 
 2.4.1
 
-Le texte de la disposition 172 est supprimé et remplacé par la mention
-«Réservé».
+Le texte de la disposition 172 est supprimé et remplacé par la mention «Réservé».
 
 2.4.2
 
@@ -2925,7 +2900,7 @@ Mise à jour selon les mod. des 27 fév. 2004/16.6.2006 (RO 2007 2209) et du
 20 sept. 2010, en vigueur pour la Suisse depuis le 20 sept. 2010 (RO 2010 5727).
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
@@ -2945,17 +2920,16 @@ doivent être respectés.
 
 (1) Ces chiffres sont donnés à titre indicatif uniquement.
 
-II. Fiche d’homologation pour les produits conformes à l’appendice 1
-La Partie contractante ayant procédé à une homologation délivre au demandeur une
-fiche d’homologation, établie selon le modèle figurant ci-après. Pour la communication aux autres Parties contractantes des homologations accordées ou des retraits
-éventuels, chaque Partie contractante utilise des copies de ce document.
-
 51
 
 0.822.725.22
 
 Protection des travailleurs
 
+II. Fiche d’homologation pour les produits conformes à l’appendice 1
+La Partie contractante ayant procédé à une homologation délivre au demandeur une
+fiche d’homologation, établie selon le modèle figurant ci-après. Pour la communication aux autres Parties contractantes des homologations accordées ou des retraits
+éventuels, chaque Partie contractante utilise des copies de ce document.
 Fiche d’homologation
 Nom de l’administration compétente .............................................................................
 Communication concernant *
@@ -2983,7 +2957,14 @@ Numéro d’homologation .......................................................
 (Signature)
 *
 
+52
+
 Rayer les mentions inutiles.
+
+Travail des équipages des véhicules effectuant des transports internationaux
+par route. Ac. européen
+
+0.822.725.22
 
 III. Fiche d’homologation pour les produits conformes à l’appendice 1B
 La Partie contractante ayant procédé à une homologation délivre au demandeur une
@@ -2991,31 +2972,16 @@ fiche d’homologation, établie selon le modèle ci-après. Pour la communicati
 autres Parties contractantes des homologations accordées ou des retraits éventuels,
 chaque Partie contractante utilise des copies de ce document.
 Fiche d’homologation pour les produits conformes à l’appendice 1B
-Nom de l’administration compétente .............................................................................
+Nom de l’administration compétente ............................................................................
 Communication concernant (1):
  l’homologation
  le retrait d’homologation
-52
-
-Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
-
-
-
-
-
-
-
-
-0.822.725.22
-
-d’un modèle d’appareil de contrôle
-d’un composant d’appareil de contrôle (2)
-d’une carte de conducteur
-d’une carte d’atelier
-d’une carte d’entreprise
-d’une carte de contrôleur
-
+ d’un modèle d’appareil de contrôle
+ d’un composant d’appareil de contrôle (2)
+ d’une carte de conducteur
+ d’une carte d’atelier
+ d’une carte d’entreprise
+ d’une carte de contrôleur
 Numéro d’homologation................................................................................................
 1. Marque de fabrique ou de commerce ....................................................................
 2. Dénomination du modèle.......................................................................................
@@ -3073,8 +3039,7 @@ d)
 
 Le formulaire peut être imprimé avec le logo de l’entreprise. Les rubriques 1
 à 5 peuvent être pré-imprimées. Le cachet de l’entreprise ne peut remplacer
-la signature du soussigné, mais sa signature peut être accompagnée du
-cachet.
+la signature du soussigné, mais sa signature peut être accompagnée du cachet.
 
 e)
 
@@ -3084,8 +3049,7 @@ verso du formulaire.
 f)
 
 Si ce formulaire est établi dans une langue autre que l’anglais ou le français,
-son titre, dans la langue nationale, devra apparaître en dessous des titres
-anglais et français qui doivent être conservés. Les titres des rubriques à
+son titre, dans la langue nationale, devra apparaître en dessous des titres anglais et français qui doivent être conservés. Les titres des rubriques à
 l’intérieur du formulaire devront être répétés en anglais lorsque le document
 original est fait dans une autre langue que l’anglais (voir le modèle joint).
 
@@ -3099,7 +3063,7 @@ Introduit par la modification du 20 sept. 2010, en vigueur pour la Suisse depuis
 20 sept. 2010 (RO 2010 5727).
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 0.822.725.22
 
@@ -3192,7 +3156,7 @@ Ne cocher qu’une des cases/Choose only one box.
 
 Protection des travailleurs
 
-Champ d’application le 16 février 200751
+Champ d’application le 8 avril 201151
 Etats parties
 
 Ratification
@@ -3229,6 +3193,7 @@ Luxembourg*
 Macédoine
 Malte*
 Moldova
+Monaco*
 Monténégro
 Norvège
 Ouzbékistan
@@ -3237,7 +3202,6 @@ Pologne
 Portugal
 République tchèque*
 Roumanie
-Royaume-Uni*
 
 20 juillet
 9 juillet
@@ -3268,6 +3232,7 @@ Royaume-Uni*
 10 novembre
 24 septembre
 26 mai
+16 juin
 23 octobre
 28 octobre
 22 octobre
@@ -3276,7 +3241,6 @@ Royaume-Uni*
 20 septembre
 2 juin
 8 décembre
-4 janvier
 
 51
 
@@ -3313,6 +3277,7 @@ Entrée en vigueur
 1999 S
 2004 A
 1993 A
+2008 A
 2006 S
 1971
 1998 A
@@ -3321,7 +3286,6 @@ Entrée en vigueur
 1973
 1993 S
 1994 A
-1978
 
 16 janvier
 5 janvier
@@ -3352,6 +3316,7 @@ Entrée en vigueur
 17 novembre
 23 mars
 22 novembre
+14 décembre
 3 juin
 5 janvier
 19 avril
@@ -3360,7 +3325,6 @@ Entrée en vigueur
 5 janvier
 1er janvier
 6 juin
-18 août
 
 2007
 1976
@@ -3391,6 +3355,7 @@ Entrée en vigueur
 1991
 2005
 1993
+2008
 2006
 1976
 1999
@@ -3399,13 +3364,12 @@ Entrée en vigueur
 1976
 1993
 1995
-1978
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites
+RO 2003 1798, 2007 2059 et 2011 1611. Une version du champ d’application mise à jour
+est publiée sur le site web du DFAE (http://www.dfae.admin.ch/traites).
 
 Travail des équipages des véhicules effectuant des transports internationaux
-par route - Ac. européen
+par route. Ac. européen
 
 Etats parties
 
@@ -3414,7 +3378,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Royaume-Uni*
 Russie*
+Saint-Marin
 Serbie
 Slovaquie*
 Slovénie
@@ -3424,7 +3390,9 @@ Turkménistan
 Turquie
 Ukraine
 
+4 janvier
 31 juillet
+25 avril
 12 mars
 28 mai
 6 août
@@ -3440,7 +3408,9 @@ Ukraine
 
 Entrée en vigueur
 
+1978
 1978 A
+2007 A
 2001 S
 1993 S
 1993 S
@@ -3450,7 +3420,9 @@ Entrée en vigueur
 2001 A
 2006
 
+18 août
 27 janvier
+21 octobre
 27 avril
 1er janvier
 25 juin
@@ -3460,7 +3432,9 @@ Entrée en vigueur
 16 juillet
 2 août
 
+1978
 1979
+2007
 1992
 1993
 1991
@@ -3470,10 +3444,9 @@ Entrée en vigueur
 2001
 2006
 
-Réserves et déclarations
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées
-au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site
-Internet des Nations Unies:
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
