@@ -4,8 +4,8 @@ sr: "0.814.291.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031"
 title: "Protocole de 1992 du 27 novembre 1992 modifiant la Convention internationale de 1969 sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures (avec annexe)"
 lang: "fr"
-version: "2008-01-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20080103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20080103-fr-pdf-a.pdf"
+version: "2011-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20110408/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20110408-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 11 décembre 19951
 Instrument d’adhésion déposé par la Suisse le 4 juillet 1996
 Entré en vigueur pour la Suisse le 4 juillet 1997
 
-(Etat le 29 novembre 2008)
+(Etat le 8 avril 2011)
 
 Les Parties au présent Protocole,
 Ayant examiné la Convention internationale de 19692 sur la responsabilité civile
@@ -60,95 +60,8 @@ RS 0.814.291
 
 Protection de l’équilibre écologique
 
-Art. 2
-L’art. I de la Convention de 1969 sur la responsabilité est modifié comme suit:5
-1. Le par. 1 est remplacé par le texte ci-après:
-...
-2. Le par. 5 est remplacé par le texte ci-après:
-...
-3. Le par. 6 est remplacé par le texte ci-après:
-...
-4. Le par. 8 est remplacé par le texte ci-après:
-...
-5. Le par. 9 est remplacé par le texte ci-après:
-...
-6. Après le par. 9, un nouveau paragraphe est inséré comme suit:
-...
-Art. 3
-L’art. II de la Convention de 1969 sur la responsabilité est remplacé par le texte ciaprès:
-...
-Art. 4
-L’art. III de la Convention de 1969 sur la responsabilité est modifié comme suit:
-1. Le par. 1 est remplacé par le texte ci-après:
-...
-2. Le par. 4 est remplacé par le texte ci-après:
-...
-Art. 5
-L’art. IV de la Convention de 1969 sur la responsabilité est remplacé par le texte ciaprès:
-...
-
-5
-
-2
-
-Les modifications mentionnées aux art. 2 à 10 sont insérées dans ladite convention.
-
-Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
-
-0.814.291.2
-
-Art. 6
-L’art. V de la Convention de 1969 sur la responsabilité est modifié comme suit:
-1. Le par. 1 est remplacé par le texte ci-après:6
-...
-2. Le par. 2 est remplacé par le texte ci-après:
-...
-3. Le par. 3 est remplacé par le texte ci-après:
-...
-4. Le par. 9 est remplacé par le texte ci-après:
-...
-5. Le par. 10 est remplacé par le texte ci-après:
-...
-6. La deuxième phrase du par. 11 est remplacée par le texte ci-après:
-...
-Art. 7
-L’art. VII de la Convention de 1969 sur la responsabilité est modifié comme suit:
-1. Les deux premières phrases du par. 2 sont remplacées par le texte ci-après:
-...
-2. Le par. 4 est remplacé par le texte ci-après:
-...
-3. La première phrase du par. 7 est remplacée par le texte ci-après:
-...
-4. Dans la deuxième phrase du par. 7, les mots «à l’Etat d’immatriculation» sont
-remplacés par les mots «à l’Etat qui a délivré ou visé le certificat».
-5. La deuxième phrase du par. 8 est remplacée par le texte ci-après:
-...
-
-6
-
-Nouvelle teneur selon les amendements adoptés par le Comité juridique le 18 oct. 2000 et
-entrés en vigueur le 1er nov. 2003 (RO 2007 3347).
-
-3
-
-0.814.291.2
-
-Protection de l’équilibre écologique
-
-Art. 8
-L’art. IX de la Convention de 1969 sur la responsabilité est modifié comme suit:
-Le par. 1 est remplacé par le texte ci-après:
-...
-Art. 9
-Après l’art. XII de la Convention de 1969 sur la responsabilité, deux nouveaux
-articles sont insérés comme suit:
-Art. XIIbis
-...
-Art. XIIter
-...
-Art. 10
-Le modèle de certificat joint en annexe à la Convention de 1969 sur la responsabilité
-est remplacé par le modèle joint en annexe au présent Protocole.
+Art. 2 à 10
+...5
 Art. 11
 1. La Convention de 1969 sur la responsabilité et le présent Protocole sont, entre les
 Parties au présent Protocole, considérés et interprétés comme formant un seul instrument.
@@ -167,9 +80,6 @@ Signature, ratification, acceptation, approbation et adhésion
 15 janvier 1993 au 14 janvier 1994.
 2. Sous réserve des dispositions du par. 4, tout Etat peut devenir Partie au présent
 Protocole par:
-
-4
-
 a)
 
 signature sous réserve de ratification, acceptation ou approbation suivie de
@@ -178,10 +88,6 @@ ratification, acceptation ou approbation; ou
 b)
 
 adhésion.
-
-Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
-
-0.814.291.2
 
 3. La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le
 dépôt d’un instrument en bonne et due forme à cet effet auprès du Secrétaire général
@@ -199,6 +105,16 @@ de 1969 sur la responsabilité est lié par les dispositions de la Convention de
 la responsabilité, telle que modifiée par le présent Protocole, à l’égard des autres
 Etats parties au Protocole, mais n’est pas lié par les dispositions de la Convention de
 1969 sur la responsabilité à l’égard des Etats parties à cette convention.
+5
+
+2
+
+Les modifications de la convention peuvent être consultées au RO 1998 1031.
+
+Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
+
+0.814.291.2
+
 6. Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion,
 déposé après l’entrée en vigueur d’un amendement à la Convention de 1969 sur la
 responsabilité, telle que modifiée par le présent Protocole, est réputé s’appliquer à la
@@ -225,13 +141,6 @@ la retirer à tout moment au moyen d’une notification adressée au Secrétaire
 de l’Organisation. Tout retrait ainsi effectué prend effet à la date de la réception de
 la notification, à condition que cet Etat soit considéré comme ayant déposé à cette
 date son instrument de ratification, d’acceptation, d’approbation ou d’adhésion relatif au présent Protocole.
-
-5
-
-0.814.291.2
-
-Protection de l’équilibre écologique
-
 4. Pour tout Etat qui le ratifie, l’accepte, l’approuve ou y adhère après que les conditions d’entrée en vigueur prévues au par. 1 ont été remplies, le présent Protocole
 entre en vigueur douze mois après la date du dépôt par cet Etat de l’instrument
 approprié.
@@ -251,6 +160,13 @@ Modification des limites de responsabilité
 1. A la demande d’un quart au moins des Etats contractants, toute proposition visant
 à modifier les limites de responsabilité prévues à l’art. V, par. 1, de la Convention de
 1969 sur la responsabilité, telle que modifiée par le présent Protocole, est diffusée
+
+3
+
+0.814.291.2
+
+Protection de l’équilibre écologique
+
 par le Secrétaire général à tous les Membres de l’Organisation et à tous les Etats
 contractants.
 2. Tout amendement proposé et diffusé suivant la procédure ci-dessus est soumis au
@@ -270,13 +186,6 @@ tient également compte des rapports qui existent entre les limites prévues à 
 par. 1, de la Convention de 1969 sur la responsabilité, telle que modifiée par le
 présent Protocole, et les limites prévues à l’art. 4, par. 4, de la Convention internationale de 1992 portant création d’un Fonds international d’indemnisation pour les
 dommages dus à la pollution par les hydrocarbures.
-
-6
-
-Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
-
-0.814.291.2
-
 6. a)
 
 Aucun amendement visant à modifier les limites de responsabilité en vertu
@@ -303,6 +212,12 @@ de l’adoption de l’amendement par le Comité juridique ne fassent savoir à
 l’Organisation qu’ils ne l’acceptent pas, auquel cas l’amendement est rejeté et n’a
 pas d’effet.
 8. Un amendement réputé avoir été accepté conformément au par. 7 entre en vigueur dix-huit mois après son acceptation.
+4
+
+Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
+
+0.814.291.2
+
 9. Tous les Etats contractants sont liés par l’amendement, à moins qu’ils ne dénoncent le présent Protocole conformément à l’art. 16, par. 1 et 2, six mois au moins
 avant l’entrée en vigueur de cet amendement. Cette dénonciation prend effet lorsque
 ledit amendement entre en vigueur.
@@ -324,13 +239,6 @@ général de l’Organisation.
 3. La dénonciation prend effet douze mois après la date du dépôt de l’instrument de
 dénonciation auprès du Secrétaire général de l’Organisation ou à l’expiration de
 toute période plus longue qui pourrait être spécifiée dans cet instrument.
-
-7
-
-0.814.291.2
-
-Protection de l’équilibre écologique
-
 4. Entre les Parties au présent Protocole, la dénonciation par l’une quelconque
 d’entre elles de la Convention de 1969 sur la responsabilité en vertu de l’art. XVI de
 ladite convention n’est en aucun cas interprétée comme une dénonciation de la
@@ -354,6 +262,13 @@ de la date à laquelle cette signature ou ce dépôt sont intervenus;
 ii) de toute déclaration et notification effectuées en vertu de l’art. 13 et de
 toute déclaration et communication effectuées en vertu de l’art. V,
 par. 9, de la Convention de 1992 sur la responsabilité;
+
+5
+
+0.814.291.2
+
+Protection de l’équilibre écologique
+
 iii) de la date d’entrée en vigueur du présent Protocole;
 iv) de toute proposition visant à modifier les limites de responsabilité, qui a
 été présentée conformément à l’art. 15, par. 1;
@@ -367,7 +282,6 @@ dénonciation prend effet;
 viii) de toute dénonciation réputée avoir été effectuée en vertu de l’art. 16,
 par. 5;
 ix) de toute communication prévue par l’un quelconque des articles du présent Protocole;
-
 b)
 
 transmet des copies certifiées conformes du présent Protocole à tous les
@@ -375,18 +289,8 @@ Etats signataires et à tous les Etats qui y adhèrent.
 
 3. Dès l’entrée en vigueur du présent Protocole, le Secrétaire général de l’Organisation en transmet le texte au Secrétariat de l’Organisation des Nations Unies en vue
 de son enregistrement et de sa publication conformément à l’Art. 102 de la Charte
-des Nations Unies7.
-7
-
-8
-
-RS 0.120
-
-Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
-
+des Nations Unies6.
 Art. 18
-
-0.814.291.2
 
 Langues
 
@@ -397,23 +301,17 @@ respectifs, ont signé le présent Protocole.
 Fait à Londres, ce vingt-sept novembre mil neuf cent quatre-vingt-douze.
 (Suivent les signatures)
 
-9
+6
 
-0.814.291.2
+6
 
-Protection de l’équilibre écologique
-
-Annexe
-...
-
-10
+RS 0.120
 
 Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
 
 0.814.291.2
 
-Champ d’application du protocole et de la convention le 29 novembre
-20088
+Champ d’application le 8 avril 20117
 Etats parties
 
 Ratification
@@ -434,6 +332,7 @@ Bahreïn
 Barbade
 Belgique
 Belize
+Brésil
 Brunéi
 Bulgarie
 Cambodge
@@ -455,9 +354,9 @@ Dominique
 Egypte
 El Salvador
 Emirats arabes unis
+Equateur
 Espagne
 Estonie
-Fidji
 
 1er octobre
 30 juin
@@ -474,6 +373,7 @@ Fidji
 7 juillet
 6 octobre
 27 novembre
+18 janvier
 3 janvier
 28 novembre
 8 juin
@@ -495,11 +395,11 @@ Fidji
 21 avril
 2 janvier
 19 novembre
+11 décembre
 6 juillet
 8 août
-30 novembre
 
-8
+7
 
 Entrée en vigueur
 
@@ -518,6 +418,7 @@ Entrée en vigueur
 1998 A
 1998 A
 1998 A
+2008
 2002 A
 2003 A
 2001 A
@@ -539,9 +440,9 @@ Entrée en vigueur
 1995 A
 2002 A
 1997 A
+2007 A
 1995 A
 2004 A
-1999 A
 
 1er octobre
 30 juin
@@ -558,6 +459,7 @@ Entrée en vigueur
 7 juillet
 6 octobre
 27 novembre
+17 avril
 3 janvier
 28 novembre
 8 juin
@@ -579,9 +481,9 @@ Entrée en vigueur
 30 mai
 2 janvier
 19 novembre
+11 décembre
 6 juillet
 8 août
-30 novembre
 
 2005
 2006
@@ -598,6 +500,7 @@ Entrée en vigueur
 1999
 1999
 1999
+2008
 2003
 2004
 2002
@@ -619,14 +522,15 @@ Entrée en vigueur
 1996
 2003
 1998
+2008
 1996
 2005
-2000
 
+RO 1998 1043, 2005 1673 5011, 2008 27 753 et 2011 1607.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
-11
+7
 
 0.814.291.2
 
@@ -637,6 +541,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Fidji
 Finlande
 France
 Gabon
@@ -675,14 +580,14 @@ Maurice**
 Mexique
 Moldova
 Monaco
+Mongolie
 Mozambique
 Namibie
 Nigéria
 Norvège
 Nouvelle-Zélande*
-Oman
-Pakistan
 
+30 novembre
 24 novembre
 29 septembre
 31 mai
@@ -721,18 +626,18 @@ Pakistan
 13 mai
 11 octobre
 8 novembre
+8 août
 26 avril
 18 décembre
 24 mai
 3 avril
 25 juin
-8 juillet
-2 mars
 
-12
+8
 
 Entrée en vigueur
 
+1999 A
 1995
 1994
 2002 A
@@ -771,14 +676,14 @@ Entrée en vigueur
 1994 A
 2005 A
 1996
+2008 A
 2002 A
 2002 A
 2002 A
 1995
 1998 A
-1994 A
-2005
 
+30 novembre
 24 novembre
 30 mai
 31 mai
@@ -817,14 +722,14 @@ Entrée en vigueur
 30 mai
 11 octobre
 8 novembre
+8 août
 26 avril
 18 décembre
 24 mai
 30 mai
 25 juin
-30 mai
-2 mars
 
+2000
 1996
 1996
 2003
@@ -863,13 +768,12 @@ Entrée en vigueur
 1996
 2006
 1997
+2009
 2003
 2003
 2003
 1996
 1999
-1996
-2006
 
 0.814.291.2
 
@@ -880,6 +784,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Oman
+Pakistan
 Panama
 Papouasie-Nouvelle-Guinée
 Pays-Bas
@@ -923,9 +829,9 @@ Seychelles
 Sierra Leone
 Singapour
 Slovénie
-Sri Lanka
-Suède
 
+8 juillet
+2 mars
 18 mars
 23 janvier
 15 novembre
@@ -947,6 +853,8 @@ Suède
 
 Entrée en vigueur
 
+1994 A
+2005
 1999 A
 2001 A
 1996 A
@@ -966,6 +874,8 @@ Entrée en vigueur
 1994
 1998
 
+30 mai
+2 mars
 18 mars
 23 janvier
 15 novembre
@@ -985,6 +895,8 @@ Entrée en vigueur
 30 mai
 15 mai
 
+1996
+2006
 2000
 2002
 1997
@@ -1060,8 +972,6 @@ Entrée en vigueur
 4 juin
 18 septembre
 19 juillet
-22 janvier
-25 mai
 
 1998
 2000 A
@@ -1073,8 +983,6 @@ Entrée en vigueur
 2001 A
 1997 A
 2000 A
-1999 A
-1995
 
 20 février
 20 mars
@@ -1086,8 +994,6 @@ Entrée en vigueur
 4 juin
 18 septembre
 19 juillet
-22 janvier
-30 mai
 
 1998
 2001
@@ -1099,9 +1005,7 @@ Entrée en vigueur
 2002
 1998
 2001
-2000
-1996
-13
+9
 
 0.814.291.2
 
@@ -1112,6 +1016,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Sri Lanka
+Suède
 Suisse
 Syrie
 Tanzanie
@@ -1127,6 +1033,8 @@ Venezuela
 Vietnam
 Yémen
 
+22 janvier
+25 mai
 4 juillet
 22 février
 19 novembre
@@ -1145,10 +1053,12 @@ Yémen
 *
 **
 
-14
+10
 
 Entrée en vigueur
 
+1999 A
+1995
 1996 A
 2005 A
 2002 A
@@ -1164,6 +1074,8 @@ Entrée en vigueur
 2003 A
 2006 A
 
+22 janvier
+30 mai
 4 juillet
 22 février
 19 novembre
@@ -1179,6 +1091,8 @@ Entrée en vigueur
 17 juin
 20 septembre
 
+2000
+1996
 1997
 2006
 2003
@@ -1198,7 +1112,6 @@ Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais
 pourront être consultés à l’adresse du site Internet l’Organisation maritime internationale
-(OMI): www.imo.org/Conventions/mainframe.asp?topic_id=248 et
-http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf ou obtenus
-à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+(OMI): http://www.imo.org/About/Conventions/Pages/Home.aspx
+ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.

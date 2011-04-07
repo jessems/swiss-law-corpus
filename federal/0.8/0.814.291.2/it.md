@@ -4,8 +4,8 @@ sr: "0.814.291.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031"
 title: "Protocollo del 1992 del 27 novembre 1992 che modifica la Convenzione internazionale del 1969 sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi (con allegato)"
 lang: "it"
-version: "2008-01-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20080103/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20080103-it-pdf-a.pdf"
+version: "2011-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20110408/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20110408-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale l’11 dicembre 19952
 Ratificato dalla Svizzera con strumento depositato il 4 luglio 1996
 Entrato in vigore per la Svizzera il 4 luglio 1997
 
-(Stato 29 novembre 2008)
+(Stato 8 aprile 2011)
 
 Le Parti del presente Protocollo,
 avendo esaminato la Convenzione internazionale del 19693 sulla responsabilità
@@ -64,100 +64,8 @@ RS 0.814.291
 
 Protezione dell’equilibrio ecologico
 
-Art. 2
-L’articolo I della Convenzione del 1969 sulla responsabilità è modificato come
-segue:7
-1. Il paragrafo 1 è sostituito dal testo seguente:
-...
-2. Il paragrafo 5 è sostituito dal testo seguente:
-...
-3. Il paragrafo 6 è sostituito dal testo seguente:
-...
-4. Il paragrafo 8 è sostituito dal testo seguente:
-...
-5. Il paragrafo 9 è sostituito dal testo seguente:
-...
-6. Dopo il paragrafo 9 è inserito il seguente nuovo paragrafo:
-...
-Art. 3
-L’articolo II della Convenzione del 1969 sulla responsabilità è sostituito dal testo
-seguente:
-...
-Art. 4
-L’articolo III della Convenzione del 1969 è modificato come segue:
-1. Il paragrafo 1 è sostituito dal testo seguente:
-...
-2. Il paragrafo 4 è sostituito dal testo seguente:
-...
-Art. 5
-L’articolo IV della Convenzione del 1969 sulla responsabilità è sostituito dal testo
-seguente:
-...
-
-7
-
-2
-
-Le modifiche agli art. 2 a 10, sono inserite nella Conv. menzionata.
-
-Inquinamento da idrocarburi. Responsabilità civile Prot. del 1992
-
-0.814.291.2
-
-Art. 6
-L’articolo V della Convenzione del 1969 sulla responsabilità è modificato come
-segue:
-1. Il paragrafo 1 è sostituito dal testo seguente:8
-...
-2. Il paragrafo 2 è sostituito dal testo seguente:
-...
-3. Il paragrafo 3 è sostituito dal testo seguente:
-...
-4. Il paragrafo 9 è sostituito dal testo seguente:
-...
-5. Il paragrafo 10 è sostituito dal testo seguente:
-...
-6. Il secondo periodo del paragrafo 11 è sostituito dal testo seguente:
-...
-Art. 7
-L’articolo VII della Convenzione del 1969 sulla responsabilità è modificato come
-segue:
-1. I primi due periodi del paragrafo 2 sono sostituiti dal testo seguente:
-...
-2. Il paragrafo 4 è sostituito dal testo seguente:
-...
-3. Il primo periodo del paragrafo 7 è sostituito dal testo seguente:
-...
-4. Nel secondo periodo del paragrafo 7, le parole «allo Stato di immatricolazione»
-sono sostituite da «allo Stato che ha rilasciato o autenticato il certificato».
-5. Il secondo periodo del paragrafo 8 è sostituito dal testo seguente:
-...
-
-8
-
-Nuovo testo giusta gli emendamenti adottati dal Comitato giuridico il 18 ott. 2000, in
-vigore dal 1° nov. 2003 (RU 2007 3347).
-
-3
-
-0.814.291.2
-
-Protezione dell’equilibrio ecologico
-
-Art. 8
-L’articolo IX della Convenzione del 1969 sulla responsabilità è modificato come
-segue:
-Il paragrafo 1 è sostituito dal testo seguente:
-...
-Art. 9
-Dopo l’articolo XII della Convenzione del 1969 sulla responsabilità, due nuovi articoli sono inseriti come segue:
-Articolo XIIbis
-...
-Articolo XIIter
-...
-Art. 10
-Il modello di certificato in allegato alla Convenzione del 1969 sulla responsabilità è
-sostituito dal modello in allegato al presente Protocollo.
+Art. 2 a 10
+...7
 Art. 11
 1. La Convenzione del 1969 sulla responsabilità e il presente Protocollo sono, tra le
 Parti del presente Protocollo, considerati e interpretati come un solo strumento.
@@ -166,12 +74,6 @@ Parti del presente Protocollo, considerati e interpretati come un solo strumento
 designati con il termine di «Convenzione internazionale del 1992 sulla responsabilità
 civile per i danni derivanti da inquinamento da idrocarburi» («Convenzione del 1992
 sulla responsabilità»).
-
-4
-
-Inquinamento da idrocarburi. Responsabilità civile Prot. del 1992
-
-0.814.291.2
 
 Clausole finali
 Art. 12
@@ -206,6 +108,17 @@ del 1969 sulla responsabilità è vincolato dalle disposizioni della Convenzione
 confronti degli altri Stati parte del Protocollo, ma non è vincolato dalle disposizioni
 della Convenzione del 1969 sulla responsabilità nei confronti degli Stati parte di tale
 Convenzione.
+7
+
+2
+
+Le mod. possono essere consultate alla RU 1998 1031.
+
+Inquinamento da idrocarburi. Responsabilità civile.
+Prot. del 1992
+
+0.814.291.2
+
 6. Ogni strumento di ratifica, accettazione, approvazione o adesione, depositato
 dopo l’entrata in vigore di un emendamento della Convenzione del 1969 sulla
 responsabilità, nella versione modificata dal presente Protocollo, si intende riferito
@@ -221,12 +134,6 @@ adesione presso il Segretario generale dell’Organizzazione.
 Fondo può, al momento del deposito del proprio strumento di ratifica, accettazione,
 approvazione o adesione relativo al presente Protocollo, dichiarare che tale strumento è ritenuto senza effetto ai fini del presente articolo fino alla scadenza del
 termine di sei mesi previsto dall’articolo 31 del Protocollo del 1992 che modifica la
-5
-
-0.814.291.2
-
-Protezione dell’equilibrio ecologico
-
 Convenzione del 1971 sull’istituzione del Fondo. Uno Stato, che non è Stato contraente della Convenzione del 1971 sull’istituzione del Fondo ma che deposita uno
 strumento di ratifica, accettazione, approvazione o adesione relativo al Protocollo
 del 1992 che modifica la Convenzione del 1971 sull’istituzione del Fondo, può
@@ -252,7 +159,13 @@ Art. 15
 Modifica dei limiti di responsabilità
 
 1. Su richiesta di almeno un quarto degli Stati contraenti, ogni proposta tendente a
-modificare i limiti di responsabilità previsti nell’articolo V paragrafo 1 della Convenzione del 1969 sulla responsabilità, nella versione modificata dal presente Protocollo, è trasmessa dal Segretario generale a tutti i Membri dell’Organizzazione e a
+modificare i limiti di responsabilità previsti nell’articolo V paragrafo 1 della Convenzione del 1969 sulla responsabilità, nella versione modificata dal presente Proto3
+
+0.814.291.2
+
+Protezione dell’equilibrio ecologico
+
+collo, è trasmessa dal Segretario generale a tutti i Membri dell’Organizzazione e a
 tutti gli Stati contraenti.
 2. Ogni emendamento proposto e diffuso secondo la procedura di cui sopra è sottoposto al Comitato giuridico dell’Organizzazione affinché lo esamini entro sei mesi
 dalla data in cui è stato diffuso.
@@ -264,12 +177,6 @@ paragrafo 3, a condizione che al momento del voto sia presente almeno la metà d
 Stati contraenti.
 5. Nel pronunciarsi su una proposta tendente a modificare i limiti di responsabilità,
 il Comitato giuridico tiene conto dell’esperienza acquisita in materia di incidenti e,
-6
-
-Inquinamento da idrocarburi. Responsabilità civile Prot. del 1992
-
-0.814.291.2
-
 in particolare, dell’ammontare dei danni che ne risultano, delle fluttuazioni del
 valore delle monete e dell’influenza dell’emendamento proposto sul costo delle
 assicurazioni. Esso tiene altresì conto delle relazioni esistenti tra i limiti previsti
@@ -305,6 +212,14 @@ salvo che durante detto periodo di tempo almeno un quarto degli Stati contraenti
 comunichi all’Organizzazione, al momento dell’adozione dell’emendamento da
 parte del Comitato giuridico, che essi non l’accettano, nel quale caso l’emendamento
 è respinto e non ha alcun effetto.
+
+4
+
+Inquinamento da idrocarburi. Responsabilità civile.
+Prot. del 1992
+
+0.814.291.2
+
 8. Un emendamento che si ritiene accettato conformemente al paragrafo 7 entra in
 vigore diciotto mesi dopo la sua accettazione.
 9. Tutti gli Stati contraenti sono vincolati dall’emendamento, salvo che denuncino il
@@ -316,13 +231,7 @@ accettazione di diciotto mesi non è ancora scaduto, ogni Stato che diventa Stat
 vigore. Uno Stato che diventa Stato contraente allo spirare di questo termine è vincolato da ogni emendamento che sia stato accettato conformemente al paragrafo 7.
 Nei casi contemplati dal presente paragrafo, uno Stato è vincolato da un emendamento dalla data di entrata in vigore dell’emendamento o dalla data di entrata in
 vigore del presente Protocollo per tale Stato, se quest’ultima data è posteriore.
-
-7
-
-0.814.291.2
 Art. 16
-
-Protezione dell’equilibrio ecologico
 
 Denuncia
 
@@ -350,11 +259,18 @@ sono depositati presso il Segretario generale dell’Organizzazione.
 2. Il Segretario generale dell’Organizzazione:
 a)
 
-8
-
 informa tutti gli Stati che hanno firmato il presente Protocollo o che vi hanno
 aderito:
-i) di ogni nuova firma o di ogni nuovo deposito di strumento nonché della
+
+5
+
+0.814.291.2
+
+Protezione dell’equilibrio ecologico
+
+i)
+
+di ogni nuova firma o di ogni nuovo deposito di strumento nonché della
 data in cui tale firma o tale deposito è stato effettuato;
 ii) di ogni dichiarazione e notificazione effettuate in virtù dell’articolo 13 e
 di ogni dichiarazione e comunicazione effettuate in virtù dell’articolo V
@@ -367,11 +283,6 @@ vi) di ogni emendamento che si ritiene accettato in virtù dell’articolo 15
 paragrafo 7 nonché della data in cui l’emendamento entra in vigore conformemente ai paragrafi 8 e 9 di tale articolo;
 vii) del deposito di ogni strumento di denuncia del presente Protocollo nonché della data in cui tale deposito ha avuto luogo e della data in cui la
 denuncia ha effetto;
-
-Inquinamento da idrocarburi. Responsabilità civile Prot. del 1992
-
-0.814.291.2
-
 viii) di ogni denuncia che si ritiene effettuata in virtù dell’articolo 16 paragrafo 5;
 ix) di ogni comunicazione prevista da qualunque articolo del presente Protocollo;
 b)
@@ -381,7 +292,7 @@ che l’hanno firmato o che vi hanno aderito.
 
 3. All’entrata in vigore del presente Protocollo, il Segretario generale dell’Organizzazione ne trasmette una copia al Segretariato dell’Organizzazione delle Nazioni
 Unite per la sua registrazione e pubblicazione, conformemente all’articolo 102 dello
-Statuto delle Nazioni Unite9.
+Statuto delle Nazioni Unite8.
 Art. 18
 
 Lingue
@@ -393,18 +304,19 @@ In fede di che, i sottoscritti, debitamente autorizzati a tale scopo dai rispett
 Fatto a Londra, il 27 novembre 1992.
 (Seguono le firme)
 
-9
+8
+
+6
 
 RS 0.120
 
-9
-
 0.814.291.2
 
-Protezione dell’equilibrio ecologico
+Inquinamento da idrocarburi. Responsabilità civile.
+Prot. del 1992
 
 Campo d’applicazione del Protocollo e della Convenzione
-il 29 novembre 200810
+l’8 aprile 20119
 Stati partecipanti
 
 Ratifica
@@ -423,6 +335,7 @@ Bahrein
 Barbados
 Belgio
 Belize
+Brasile
 Brunei
 Bulgaria
 Cambogia
@@ -441,14 +354,11 @@ Croazia
 Danimarca
 Dominica
 Dominicana, Repubblica
+Ecuador
 Egitto
 El Salvador
 Emirati Arabi Uniti
 Estonia
-Figi
-Filippine
-Finlandia
-Francia
 
 30 giugno
 11 giugno
@@ -463,6 +373,7 @@ Francia
 7 luglio
 6 ottobre
 27 novembre
+18 gennaio
 3 gennaio
 28 novembre
 8 giugno
@@ -481,18 +392,13 @@ Francia
 30 maggio
 31 agosto
 24 giugno
+11 dicembre
 21 aprile
 2 gennaio
 19 novembre
 8 agosto
-30 novembre
-7 luglio
-24 novembre
-29 settembre
 
-10
-
-10
+9
 
 Entrata in vigore
 
@@ -509,6 +415,7 @@ Entrata in vigore
 1998 A
 1998 A
 1998 A
+2008
 2002 A
 2003 A
 2001 A
@@ -527,14 +434,11 @@ Entrata in vigore
 1995
 2001 A
 1999 A
+2007 A
 1995 A
 2002 A
 1997 A
 2004 A
-1999 A
-1997 A
-1995
-1994
 
 30 giugno
 11 giugno
@@ -549,6 +453,7 @@ Entrata in vigore
 7 luglio
 6 ottobre
 27 novembre
+17 aprile
 3 gennaio
 28 novembre
 8 giugno
@@ -567,17 +472,11 @@ Entrata in vigore
 30 maggio
 31 agosto
 24 giugno
+11 dicembre
 30 maggio
 2 gennaio
 19 novembre
 8 agosto
-30 novembre
-7 luglio
-24 novembre
-30 maggio
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 2006
 1999
@@ -592,6 +491,7 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1999
 1999
 1999
+2008
 2003
 2004
 2002
@@ -610,24 +510,31 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1996
 2002
 2000
+2008
 1996
 2003
 1998
 2005
-2000
-1998
-1996
-1996
+
+RU 1998 1043, 2005 1673 5011, 2008 27 753 e 2011 1607.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+7
 
 0.814.291.2
 
-Inquinamento da idrocarburi. Responsabilità civile Prot. del 1992
+Protezione dell’equilibrio ecologico
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Figi
+Filippine
+Finlandia
+Francia
 Gabon
 Georgia
 Germania*
@@ -664,15 +571,16 @@ Maurizio**
 Messico
 Moldova
 Monaco
+Mongolia
 Mozambico
 Namibia
 Nigeria
 Norvegia
-Nuova Zelanda*
-Oman
-Paesi Bassi
-Pakistan
 
+30 novembre
+7 luglio
+24 novembre
+29 settembre
 31 maggio
 18 aprile
 29 settembre
@@ -709,17 +617,20 @@ Pakistan
 13 maggio
 11 ottobre
 8 novembre
+8 agosto
 26 aprile
 18 dicembre
 24 maggio
 3 aprile
-25 giugno
-8 luglio
-15 novembre
-2 marzo
+
+8
 
 Entrata in vigore
 
+1999 A
+1997 A
+1995
+1994
 2002 A
 2000 A
 1994
@@ -756,15 +667,16 @@ Entrata in vigore
 1994 A
 2005 A
 1996
+2008 A
 2002 A
 2002 A
 2002 A
 1995
-1998 A
-1994 A
-1996 A
-2005
 
+30 novembre
+7 luglio
+24 novembre
+30 maggio
 31 maggio
 18 aprile
 30 maggio
@@ -801,15 +713,16 @@ Entrata in vigore
 30 maggio
 11 ottobre
 8 novembre
+8 agosto
 26 aprile
 18 dicembre
 24 maggio
 30 maggio
-25 giugno
-30 maggio
-15 novembre
-2 marzo
 
+2000
+1998
+1996
+1996
 2003
 2001
 1996
@@ -846,25 +759,30 @@ Entrata in vigore
 1996
 2006
 1997
+2009
 2003
 2003
 2003
 1996
-1999
-1996
-1997
-2006
-11
 
 0.814.291.2
 
-Stati partecipanti
+Inquinamento da idrocarburi. Responsabilità civile.
+Prot. del 1992
 
-Protezione dell’equilibrio ecologico
+Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Nuova Zelanda*
+25 giugno
+Oman
+8 luglio
+Paesi Bassi
+15 novembre
+Pakistan
+2 marzo
 Panama
 18 marzo
 Papua Nuova Guinea
@@ -912,8 +830,8 @@ Territorio britannico dell’Oceano
 Indiano
 20 febbraio
 Gruppo Pitcairn (Ducie, Oeno,
-20 febbraio
 Henderson e Pitcairn)
+20 febbraio
 Romania
 27 novembre
 Russia*
@@ -938,20 +856,13 @@ Siria
 22 febbraio
 Slovenia
 19 luglio
-Spagna
-6 luglio
-Sri Lanka
-22 gennaio
-Sudafrica
-1° ottobre
-Svezia
-25 maggio
-Svizzera
-4 luglio
-12
 
 Entrata in vigore
 
+1998 A
+1994 A
+1996 A
+2005
 1999 A
 2001 A
 2005 A
@@ -963,6 +874,10 @@ Entrata in vigore
 1998
 1998
 
+25 giugno
+30 maggio
+15 novembre
+2 marzo
 18 marzo
 23 gennaio
 1° settembre
@@ -974,6 +889,10 @@ Entrata in vigore
 20 febbraio
 20 febbraio
 
+1999
+1996
+1997
+2006
 2000
 2002
 2006
@@ -1043,11 +962,6 @@ Entrata in vigore
 1997 A
 2005 A
 2000 A
-1995 A
-1999 A
-2004 A
-1995
-1996 A
 
 20 febbraio
 27 novembre
@@ -1062,11 +976,6 @@ Entrata in vigore
 18 settembre
 22 febbraio
 19 luglio
-6 luglio
-22 gennaio
-1° ottobre
-30 maggio
-4 luglio
 
 1998
 2001
@@ -1081,21 +990,22 @@ Entrata in vigore
 1998
 2006
 2001
-1996
-2000
-2005
-1996
-1997
+9
 
 0.814.291.2
 
-Inquinamento da idrocarburi. Responsabilità civile Prot. del 1992
+Protezione dell’equilibrio ecologico
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Spagna
+Sri Lanka
+Sudafrica
+Svezia
+Svizzera
 Tanzania
 Tonga
 Trinidad e Tobago
@@ -1110,6 +1020,11 @@ Venezuela
 Vietnam
 Yemen
 
+6 luglio
+22 gennaio
+1° ottobre
+25 maggio
+4 luglio
 19 novembre
 10 dicembre
 6 marzo
@@ -1124,8 +1039,16 @@ Yemen
 17 giugno
 20 settembre
 
+* Riserve e dichiarazioni.
+** Obiezioni.
+
 Entrata in vigore
 
+1995 A
+1999 A
+2004 A
+1995
+1996 A
 2002 A
 1999 A
 2000 A
@@ -1140,6 +1063,11 @@ Entrata in vigore
 2003 A
 2006 A
 
+6 luglio
+22 gennaio
+1° ottobre
+30 maggio
+4 luglio
 19 novembre
 10 dicembre
 6 marzo
@@ -1154,6 +1082,11 @@ Entrata in vigore
 17 giugno
 20 settembre
 
+1996
+2000
+2005
+1996
+1997
 2003
 2000
 2001
@@ -1168,17 +1101,9 @@ Entrata in vigore
 2004
 2007
 
-* Riserve e dichiarazioni.
-** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
+possono consultare al sito dell'Organizzazione marittima mondiale (OMI):
+http://www.imo.org/About/Conventions/Pages/Home.aspx ed ottenere presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
-Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi originali si
-possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
-Sezione trattati internazionali, 3003 Berna.
-
-13
-
-0.814.291.2
-
-14
-
-Protezione dell’equilibrio ecologico
+10
