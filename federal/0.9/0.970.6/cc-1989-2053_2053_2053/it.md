@@ -4,8 +4,8 @@ sr: "0.970.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/2053_2053_2053"
 title: "Accordo del 27 giugno 1980 istitutivo del Fondo comune per i prodotti di base (con All.)"
 lang: "it"
-version: "2007-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2053_2053_2053/20070216/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2053_2053_2053-20070216-it-pdf-a.pdf"
+version: "2011-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2053_2053_2053/20110408/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2053_2053_2053-20110408-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 9 ottobre 19812
 Strumento di ratifica depositato dalla Svizzera
 Entrato in vigore per la Svizzera il 9 giugno 1989
 
-(Stato 16 febbraio 2007)
+(Stato 8 aprile 2011)
 
 Le Parti contraenti,
 decise a promuovere la cooperazione economica e la comprensione tra tutti gli Stati,
@@ -423,10 +423,9 @@ Pagamento delle azioni
 
 3
 
-Ai fini dell’articolo 11, i tassi di correzione delle monete utilizzabili in unità di conto
-(UC), alla data dell’Accordo (27 giugno 1980), sono i seguenti: marco tedesco 2,33306,
-dollaro USA 1,32162, franco francese 5,42029, lira sterlina 0,563927,
-yen giapponese 287,452.
+Ai fini dell’art. 11, i tassi di correzione delle monete utilizzabili in unità di conto (UC),
+alla data dell’Acc. (27 giu. 1980), sono i seguenti: marco tedesco 2,33306, dollaro USA
+1,32162, franco francese 5,42029, lira sterlina 0,563927, yen giapponese 287,452.
 
 7
 
@@ -792,8 +791,9 @@ della necessità di preservare la viabilità finanziaria del Fondo e tiene prese
 principio di un trattamento non discriminatorio tra le organizzazioni di prodotto
 associate.
 C. Fabbisogni finanziari massimali
-7. Ogni accordo di associazione specifica i fabbisogni massimali dell’organizzazione internazionale di prodotto associata e le misure da adottare in caso di modifica di
-tali fabbisogni.
+7. Ogni accordo di associazione specifica i fabbisogni massimali
+dell’organizzazione internazionale di prodotto associata e le misure da adottare in
+caso di modifica di tali fabbisogni.
 14
 
 Istituzione del Fondo commune per i prodotti di base
@@ -2023,6 +2023,9 @@ Sottoscrizione di azioni di capitale rappresentato dai contributi
 diretti
 Stato
 
+Azioni interamente liberate
+Numero
+
 Afghanistan
 Albania
 Algeria
@@ -2062,15 +2065,6 @@ Corea (Sud)
 Costarica
 Côte d’Ivoire
 
-Azioni interamente liberate
-
-Azioni esigibili
-
-Numero
-
-Valore (in unità Numero
-di conto)
-
 105
 103
 118
@@ -2109,6 +2103,8 @@ di conto)
 151
 118
 147
+
+Azioni esigibili
 
 Valore (in unità Numero
 di conto)
@@ -2190,6 +2186,9 @@ di conto)
 25
 8
 22
+
+Valore (in unità Numero
+di conto)
 
 Totale
 Valore (in unità
@@ -4051,7 +4050,7 @@ prassi di un organismo monetario internazionale competente.
 
 Istituzione del Fondo commune per i prodotti di base
 
-Campo d’applicazione il 16 febbraio 20074
+Campo d’applicazione l’8 aprile 20114
 Stati partecipanti
 
 Ratifica
@@ -4097,12 +4096,20 @@ Cina
 2 settembre
 Colombia
 8 aprile
-Communauté des états de l’Afrique 25 aprile
+Communauté des états de l’Afrique
 orientale
+25 aprile
 Comore
 27 gennaio
-Comunità europea (CE/UE/CEE)
-6 luglio
+Comunità andina
+24 gennaio
+Comunità dei Caraibi
+15 maggio
+Comunità economica degli Stati
+dell’Africa Occidentale
+1° maggio
+Comunità economica eurasiatica
+6 marzo
 Congo (Brazzaville)
 4 novembre
 Congo (Kinshasa)
@@ -4125,16 +4132,6 @@ Egitto
 11 giugno
 Emirati Arabi Uniti
 26 aprile
-Etiopia
-19 novembre
-Filippine
-13 maggio
-Finlandia
-30 dicembre
-Francia
-17 settembre
-Gabon
-30 novembre
 4
 
 Entrata in vigore
@@ -4159,54 +4156,66 @@ Entrata in vigore
 1984
 1981
 1986
+
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+
 2006 A
-
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-25 aprile
-
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-2006
-
 1984
-1990
+2008 A
+2007 A
+
+25 aprile
+19 giugno
+24 gennaio
+15 maggio
+
+2006
+1989
+2008
+2007
+
+2009 A
+2009 A
 1987
 1983
 1987
@@ -4218,14 +4227,9 @@ Entrata in vigore
 1982
 1982
 1983
-1981
-1981
-1981
-1982
-1981
 
-19 giugno
-6 luglio
+1° maggio
+6 marzo
 19 giugno
 19 giugno
 19 giugno
@@ -4237,14 +4241,9 @@ Entrata in vigore
 19 giugno
 19 giugno
 19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
 
-1989
-1990
+2009
+2009
 1989
 1989
 1989
@@ -4256,14 +4255,10 @@ Entrata in vigore
 1989
 1989
 1989
-1989
-1989
-1989
-1989
-1989
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+RU 1989 2108, 1992 992, 2003 2571, 2007 2061 e 2011 1627.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 51
 
@@ -4276,6 +4271,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Etiopia
+Filippine
+Finlandia
+Francia
+Gabon
 Gambia
 Germania
 Ghana
@@ -4316,12 +4316,12 @@ Nicaragua
 Niger
 Nigeria
 Norvegia
-Organisation de l’Unité Africaine
-(OUA)
-Paesi Bassi*
-Pakistan
-Papua Nuova Guinea
 
+19 novembre
+13 maggio
+30 dicembre
+17 settembre
+30 novembre
 14 aprile
 15 agosto
 19 gennaio
@@ -4350,8 +4350,12 @@ Papua Nuova Guinea
 22 settembre
 11 luglio
 11 gennaio
-3 febbraio
 
+1981
+1981
+1981
+1982
+1981
 1983
 1985
 1983
@@ -4380,8 +4384,12 @@ Papua Nuova Guinea
 1983
 1988
 1982
-1998
 
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+19 giugno
 19 giugno
 19 giugno
 19 giugno
@@ -4410,8 +4418,12 @@ Papua Nuova Guinea
 19 giugno
 19 giugno
 19 giugno
-3 febbraio
 
+1989
+1989
+1989
+1989
+1989
 1989
 1989
 1989
@@ -4440,8 +4452,8 @@ Papua Nuova Guinea
 1989
 1989
 1989
-1998
 
+3 febbraio
 29 maggio
 28 agosto
 11 febbraio
@@ -4452,8 +4464,8 @@ Papua Nuova Guinea
 19 ottobre
 30 settembre
 15 luglio
-16 marzo
 
+1998
 1987
 1990
 1982
@@ -4464,8 +4476,8 @@ Papua Nuova Guinea
 1981
 1983
 1981
-1998 A
 
+3 febbraio
 19 giugno
 28 agosto
 19 giugno
@@ -4476,8 +4488,8 @@ Papua Nuova Guinea
 19 giugno
 19 giugno
 19 giugno
-16 marzo
 
+1998
 1989
 1990
 1989
@@ -4485,23 +4497,6 @@ Papua Nuova Guinea
 1996
 1989
 1989
-1989
-1989
-1989
-1998
-
-9 giugno
-9 giugno
-27 gennaio
-
-1983
-1983
-1982
-
-19 giugno
-19 giugno
-19 giugno
-
 1989
 1989
 1989
@@ -4519,6 +4514,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Organisation de l’Unité Africaine
+Paesi Bassi*
+Pakistan
+Papua Nuova Guinea
 Perù
 Portogallo
 Regno Unito
@@ -4545,11 +4544,18 @@ Togo
 Trinidad e Tobago
 Tunisia
 Uganda
+Unione economica e monetaria
+dell’Africa occidentale
+Unione europea
 Venezuela*
 Yemen
 Zambia
 Zimbabwe
 
+16 marzo
+9 giugno
+9 giugno
+27 gennaio
 29 luglio
 3 luglio
 31 dicembre
@@ -4576,15 +4582,11 @@ Zimbabwe
 22 gennaio
 15 dicembre
 19 marzo
-31 marzo
-8 gennaio
-16 marzo
-28 settembre
 
-*
-
-Entrata in vigore
-
+1998 A
+1983
+1983
+1982
 1987
 1989
 1981
@@ -4611,11 +4613,11 @@ Entrata in vigore
 1998 A
 1982
 1982
-1982
-1986
-1983
-1983
 
+16 marzo
+19 giugno
+19 giugno
+19 giugno
 19 giugno
 3 luglio
 19 giugno
@@ -4642,11 +4644,11 @@ Entrata in vigore
 22 gennaio
 19 giugno
 19 giugno
-19 giugno
-19 giugno
-19 giugno
-19 giugno
 
+1998
+1989
+1989
+1989
 1989
 1989
 1989
@@ -4673,17 +4675,40 @@ Entrata in vigore
 1998
 1989
 1989
+
+9 giugno
+6 luglio
+31 marzo
+8 gennaio
+16 marzo
+28 settembre
+
+2009 A
+1990
+1982
+1986
+1983
+1983
+
+9 giugno
+6 luglio
+19 giugno
+19 giugno
+19 giugno
+19 giugno
+
+2009
+1990
 1989
 1989
 1989
 1989
+
+*
+
+Entrata in vigore
 
 Riserve e dichiarazioni, vedi qui appresso.
-
-L’opzione prevista nell’articolo 11 paragrafo 1 lettera a) è stata scelta dagli
-Stati seguenti:
-Giappone
-Pakistan
 
 53
 
@@ -4691,6 +4716,10 @@ Pakistan
 
 Cooperazione economica e tecnica
 
+L’opzione prevista nell’articolo 11 paragrafo 1 lettera a) è stata scelta dagli
+Stati seguenti:
+Giappone
+Pakistan
 L’opzione prevista nell’articolo 11 paragrafo 1 lettera b) è sta scelta dagli
 Stati seguenti:
 Divisa
@@ -4730,6 +4759,8 @@ Tanzania
 Tunisia
 Venezuela
 
+54
+
 franco francese
 franco francese
 franco francese
@@ -4764,6 +4795,10 @@ franco francese
 dollaro USA
 franco francese
 franco francese
+
+Istituzione del Fondo commune per i prodotti di base
+
+0.970.6
 
 Riserve e dichiarazioni
 Argentina
@@ -4771,12 +4806,6 @@ L’Argentina formula una riserva riguardo all’articolo 53 dell’Accordo.
 Belgio
 Conformemente all’articolo 11 paragrafo 3 dell’Accordo, il pagamento del capitale
 da liberare interamente sottoscritto dal Belgio (2 640 699 unità di conto) verrà
-54
-
-Istituzione del Fondo commune per i prodotti di base
-
-0.970.6
-
 effettuato in tre versamenti, secondo modalità definite, di cui il primo avverrà entro i
 60 giorni successivi all’entrata in vigore dell’Accordo.
 Il capitale esigibile sottoscritto dal Belgio (915 543 unità di conto) potrà essere
