@@ -1,178 +1,167 @@
 ---
 jurisdiction: "TI"
 number: "822.310"
-title: "Regolamento concernente il trattamento ambulatoriale di tossicomani con metadone"
+title: "Regolamento concernente il trattamento dei tossicomani con stupefacenti"
 lang: "it"
-version: "2002-03-15"
-source: "https://www.lexfind.ch/tolv/106820/it"
+version: "2011-04-08"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/297"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20278"
-format: "pdf"
+format: "portal-html"
 ---
 
-6.1.3.3.1: R conc. il trattamento ambulatoriale di tossicomani con metadone - 7 ottobre 1992
-
-6.1.3.3.1
 Regolamento
-concernente il trattamento ambulatoriale
-di tossicomani con metadone
-(del 7 ottobre 1992)
+
+concernente il trattamento dei tossicomani con stupefacenti
+
+(Regolamento sulle terapie sostitutive)
+
+(del 5 aprile 2011)
+
 IL CONSIGLIO DI STATO
+
 DELLA REPUBBLICA E CANTONE TICINO
-viste:
--
 
-[1]
-la legge federale sugli stupefacenti del 3 ottobre 1951 (LF), in particolare gli artt. 15a, cpv. 5 e 34;
-la legge cantonale d’ applicazione della legge federale 3 ottobre 1951 sugli stupefacenti del 19 giugno
-1978 (LST), in particolare gli artt. 1, 2, 3, 4 e 16, cpv. 2,
-d e c r e t a :
+richiamate:
 
-Sostanza ammessa
-Art. 1
-Il trattamento ambulatoriale di pazienti tossicomani con stupefacenti è ammesso esclusivamente
-mediante la prescrizione, la consegna e la somministrazione di metadone.
-Medici autorizzati
-Art. 2
-Possono prescrivere trattamenti ambulatoriali metadonici i medici autorizzati al libero esercizio
-della professione nel Cantone, in possesso dell’ autorizzazione speciale del Medico cantonale.
-Finalità terapeutiche
-1Le ﬁnalità terapeutiche dei trattamenti metadonici sono a lunga scadenza, la liberazione dalla
-Art. 3
-dipendenza, a media e breve scadenza, la stabilizzazione fisica, psichica e sociale dell’ eroinomane.
-2In particolare si intende:
-migliorare i comportamenti igienico-alimentari;
-impedire lo stato abbandonico e deresponsabilizzante;
-evitare il contagio e la trasmissione di malattie infettive;
-allontanare dalla scena della droga, dalla criminalità indotta da astinenza e dalla prostituzione;
-favorire il reinserimento sociale e professionale.
-Indicazione
-1Il medico autorizzato pone l’ indicazione per il trattamento metadonico.
-Art. 4
-2In particolare devono essere soddisfatte le seguenti condizioni:
-a) eroinomania comprovata del paziente;
-b) accettazione delle regole terapeutiche da parte del paziente.
-3Prima dell’ inizio del trattamento, il medico curante esegue una visita medica atta a chiarire lo stato di
-salute, sociale e di dipendenza del paziente, l’ eroinomania deve essere indubbia.
-Modalità di trattamento
-1Il trattamento metadonico è indicato unicamente quando terapie di disassuefazione stazionarie
-Art. 5
-sono fallite o non possono essere proposte al paziente per controindicazioni di ordine fisico o psichico.
-2Sussiste in particolare una controindicazione in caso di:
-a) minori di 18 anni;
-b) persistente politossicomania;
-c) epatopatie floride.
-3Non esiste alcun diritto ad un trattamento metadonico.
-Autorizzazione speciale
-1La concessione di autorizzazioni speciali ai medici per la prescrizione di trattamenti metadonici
-Art. 6
-è delegata al Medico cantonale.
-2L’ autorizzazione ha portata generale e non è limitata ad un singolo caso di trattamento.
-3Essa può essere concessa se il medico che ne fa richiesta si mostra seriamente motivato e si impegna a
-seguire gli aggiornamenti delle terapie metadoniche ed a rispettare le regole terapeutiche.
-Revoca
+- la legge federale sugli stupefacenti del 3 ottobre 1951 (LST), in particolare gli art. 15a, cpv. 5 e 34;
+- la legge cantonale d’applicazione della legge federale sugli stupefacenti, del 19 giugno 1978 (LCStup), in particolare gli art. 1, 8, 21, 33 e 43,
 
-1Costituiscono motivo di revoca dell’ autorizzazione in particolare la violazione delle regole
-Art. 7
-terapeutiche ed il rifiuto ingiustificato di presa a carico di pazienti tossicomani che ne fanno richiesta.
-2In caso di revoca dell’ autorizzazione, il Medico cantonale attribuisce i pazienti in trattamento metadonico
-ad altri medici in possesso dell’ autorizzazione.
+decreta:
 
-Ricorso
-Art. 8
+# Capitolo primo Disposizioni generali
 
-1Contro il diniego o la revoca dell’ autorizzazione da parte del Medico cantonale è ammesso il
+###### Art. 1 Scopo
 
-[2]
-reclamo, entro quindici giorni, al Dipartimento delle opere sociali .
-2Il Dipartimento può valersi della collaborazione di specialisti ai fini del giudizio.
-3Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato secondo l’ art. 37 LST.
-Regole terapeutiche
-a) Terapia
-1Il metadone viene somministrato nell’ ambito di una terapia seguita personalmente.
-Art. 9
-2Essa comprende il soddisfacimento delle necessità di ordine medico, il sostegno di ordine psicologico e
-sociale e le misure appropriate di ordine riabilitativo.
-3È attuata di regola tramite colloqui settimanali in cui sono discussi i problemi e le motivazioni del paziente.
-4Il medico autorizzato deve sincerarsi delle condizioni ﬁsiche dei pazienti ed in particolare veriﬁcare che egli
-non faccia uso di altri stupefacenti o di medicamenti controindicati.
-b) Somministrazione
-1Il metadone è somministrato sciolto in liquido non iniettabile (sciroppo, succo di frutta o latte).
-Art. 10
-2La somministrazione deve avvenire in presenza del medico autorizzato o del farmacista ad eccezione della
-dose festiva.
-3La dispensazione in farmacia è sottoposta a ricetta per stupefacenti, personale, di durata massima di tre
-mesi.
-4La posologia va adattata individualmente, rifacendosi al commento estensivo del Medico cantonale.
-5Controlli improvvisi delle urine per determinare l’ assunzione di altri stupefacenti o medicamenti oltre il
-metadone devono avvenire, a seconda della stabilità del paziente, da due volte la settimana a due volte il
-mese.
-c) Eccezioni
-1Le regole terapeutiche di cui agli artt. 9 e 10 sono vincolanti per i medici al beneﬁcio di un’
-Art. 11
-autorizzazione speciale del Medico cantonale.
-2Eccezioni sono ammesse solo per gravi motivi, con l’ autorizzazione preventiva del Medico cantonale e se
-gli obiettivi terapeutici non sono compromessi.
-Notifica di trattamento
-a) Inizio
-1Il medico curante al beneﬁcio di un’ autorizzazione speciale deve notiﬁcare al Medico cantonale,
-Art. 12
-mediante apposito formulario, ogni singolo trattamento ambulatoriale di un tossicomane con metadone,
-entro 72 ore dal suo inizio.
-2L’ avviso deve recare la firma del paziente che comprova la sua accettazione delle regole terapeutiche.
-b) Interruzione
-1Entro lo stesso termine dalla ricezione della notiﬁca, ove sussistano controindicazioni, il Medico
-Art. 13
-cantonale può ordinare l’ interruzione del trattamento.
-2Insieme all’ interruzione devono essere ordinate le necessarie misure alternative di presa a carico del
-paziente.
-c) Fine del trattamento
-1Alla conclusione del trattamento (o in caso di interruzione dello stesso) deve esserne dato
-Art. 14
-avviso al Medico cantonale con l’ apposito formulario.
-2Lo stesso avviso deve essere dato quando il paziente ha interrotto spontaneamente il trattamento o non si
-sia presentato al controllo per più di quattro settimane.
-Valutazione scientifica
-[3]
-1
-Art. 15
-I trattamenti dei tossicomani con metadone sono valutati scientiﬁcamente dal Medico
-cantonale.
-2
+Il presente Regolamento disciplina la prescrizione, somministrazione e consegna di stupefacenti per la terapia sostitutiva di persone tossicodipendenti.
 
-2
+###### Art. 2 Sostanze
 
-Il medico autorizzato a svolgere trattamenti metadonici fornisce al Medico cantonale tutti i dati richiesti,
-relativi allo svolgimento della cura e allo stato di salute del paziente.
-Commissione consultiva
-1Ai ﬁni della valutazione scientiﬁca dei trattamenti metadonici, il Medico cantonale può valersi
-Art. 16
-della collaborazione di una apposita commissione consultiva di esperti, composta da tre a cinque membri,
-nominata dal Consiglio di Stato.
-2Il periodo di nomina è quadriennale e scade l’ anno successivo alle elezioni politiche cantonali.
-Formazione e informazione dei medici
-Art. 17
-Il Medico cantonale, sentita la commissione ed in collaborazione con l’ Ordine dei medici,
-organizza e promuove periodicamente occasioni di informazione e formazione dei medici in possesso dell’
-autorizzazione per trattamenti metadonici.
-Norma abrogativa, entrata in vigore
-1Questo regolamento abroga e sostituisce il decreto esecutivo concernente il trattamento
-Art. 18
-ambulatoriale di tossicomani con stupefacenti, del 24 giugno 1986.
-2Questo regolamento, dopo l’ approvazione del Consiglio federale, [4] entra in vigore [5] con la sua
-pubblicazione nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+Per le terapie sostitutive sono ammessi gli stupefacenti la cui efficacia è stata dimostrata scientificamente.
 
-Pubblicato nel BU 1992, 401 e BU 1993, 185.
+###### Art. 3 Finalità terapeutiche
 
-[1]
-[2]
+<sup>1</sup> La finalità terapeutica è, a breve-medio termine, la riduzione del danno e la stabilizzazione fisica, psichica e sociale del tossicodipendente, a lungo termine l'astinenza.
 
-RS 812.121
+<sup>2</sup> In particolare la terapia si prefigge di:
 
-Denominazione modiﬁcata in “Dipartimento della sanità e della socialità” DE del 12.3.2002 in vigore dal
-15.3.2002 - BU 2002, 76.
-[3]
-Art. modificato dal R 5.5.1999; in vigore dal 7.5.1999 - BU 1999, 131.
-[4]
-Non sottoposto a ratifica federale (vedi comunicazione 30.11.1992 Capo del DFI).
-[5]
-Entrata in vigore: 11 dicembre 1992 - BU 1992, 401.
+- migliorare i comportamenti igienico-alimentari;
+- responsabilizzare la persona tossicodipendente sul suo stato di salute;
+- evitare la propagazione delle malattie trasmissibili;
+- favorire il reinserimento professionale;
+- impedire l'esclusione e lo stato di abbandono sociale;
+- ostacolare il mercato nero, ridurre criminalità e prostituzione.
+
+###### Art. 4 Autorizzazione speciale – a) prescrizione
+
+<sup>1</sup> Possono prescrivere terapie sostitutive con gli stupefacenti a persone tossicodipendenti i firmatari del contratto terapeutico di cui all’art. 11 ed adattarne il dosaggio i medici autorizzati all'esercizio della professione e in possesso dell’autorizzazione speciale del Medico cantonale.
+
+<sup>2</sup> I medici attivi presso i servizi dell'Organizzazione sociopsichiatrica cantonale ed i medici delle strutture carcerarie sono autorizzati d’ufficio e sottostanno ai medesimi doveri e requisiti di qualità.
+
+<sup>3</sup> I medici autorizzati rispettano i requisiti di qualità (art. 8) e le disposizioni emanate dal Medico cantonale.
+
+###### Art. 5 b) somministrazione
+
+<sup>1</sup> In presenza di una prescrizione ai sensi dell’art. 4 sono autorizzati a somministrare stupefacenti per la terapia sostitutiva di persone tossicodipendenti i medici autorizzati alla prescrizione e i farmacisti.
+
+<sup>2</sup> All’interno di un servizio ambulatoriale o residenziale per il trattamento di tossicodipendenti la somministrazione di stupefacenti per la terapia sostitutiva è autorizzata se l’istituzione dispone di un’autorizzazione dell’Ufficio di sanità per procurarsi e detenere stupefacenti ai sensi dell’art. 14 LST. La somministrazione può in tal caso essere delegata dal responsabile ai sensi dell’art. 9 LST ad un infermiere in possesso del libero esercizio.
+
+<sup>3</sup> I dettagli della somministrazione sono disciplinati mediante Direttive del Medico cantonale.
+
+###### Art. 6 c) consegna
+
+<sup>1</sup> Allorquando la persona tossicodipendente ha raggiunto l’equilibrio clinico il farmaco sostitutivo può anche essere consegnato al paziente in terapia sostitutiva.
+
+<sup>2</sup> Al riguardo fanno stato le Direttive del Medico cantonale.
+
+###### Art. 7 Medico cantonale
+
+<sup>1</sup> L’autorizzazione speciale è rilasciata dal Medico cantonale, previo rispetto dei requisiti di qualità (art. 8).
+
+<sup>2</sup> Il Medico cantonale vigila sull'esecuzione del presente Regolamento e può emettere apposite Direttive e specifiche Raccomandazioni.
+
+<sup>3</sup> Egli organizza e gestisce un Registro cantonale dei pazienti che seguono una terapia sostitutiva.
+
+###### Art. 8 Requisiti di qualità
+
+Il rilascio e il mantenimento dell'autorizzazione speciale sono subordinati al rispetto dei seguenti requisiti:
+
+- a) partecipazione al corso introduttivo del Medico cantonale;
+- b) frequenza di almeno un corso di aggiornamento all’anno sulle dipendenze;
+- c) utilizzo dei moduli ufficiali, in particolare del contratto terapeutico per la gestione delle cure;
+- d) adesione ai progetti di valutazione scientifica delle terapie;
+- e) collaborazione con i farmacisti e i Centri interdisciplinari di riferimento;
+- f) assenza di ragioni di revoca (art. 9).
+
+###### Art. 9 Ammonimento e revoca dell’autorizzazione speciale
+
+<sup>1</sup> L’ammonimento e la revoca dell’autorizzazione speciale compete al Dipartimento della sanità e della socialità.
+
+<sup>2</sup> Costituiscono in particolare motivo di ammonimento e revoca dell’autorizzazione la violazione dei requisiti di qualità, l’inosservanza delle Direttive del Medico cantonale, l'esistenza di procedimenti penali relativi alla legge sugli stupefacenti e ogni comportamento lesivo degli obblighi e della deontologia professionale.
+
+<sup>3</sup> Costituiscono ragione di revoca la gravità e la reiterazione dei motivi di ammonimento.
+
+<sup>4</sup> In caso di revoca dell’autorizzazione speciale, il Medico cantonale informa i pazienti in terapia presso il medico autorizzato sanzionato e li invita a rivolgersi ad altri medici autorizzati.
+
+###### Art. 10 Ricorso
+
+Contro il diniego dell’autorizzazione da parte del Medico cantonale e contro la revoca dell’autorizzazione da parte del Dipartimento della sanità e della socialità è dato ricorso, entro quindici giorni, al Consiglio di Stato secondo l’art. 43 LCStup.
+
+# Capitolo secondo
+
+## Gestione delle cure
+
+###### Art. 11 Contratto terapeutico
+
+<sup>1</sup> Il contratto terapeutico è lo strumento di gestione delle cure, sottoscritto dal paziente, dal medico autorizzato e da colui che somministra lo stupefacente. Tutti i contraenti s’impegnano a rispettarlo.
+
+<sup>2</sup> La sottoscrizione del contratto è un requisito essenziale per l’inizio della cura sostitutiva. Il Medico cantonale definisce le eccezioni.
+
+<sup>3</sup> In caso di prescrizione di sostanze psicotrope *off label* ogni medico curante ha la facoltà di verificare presso il Registro cantonale dei pazienti dell’Ufficio del Medico cantonale se un paziente ha stipulato un contratto terapeutico.
+
+###### Art. 12 Inizio del contratto terapeutico
+
+<sup>1</sup> Prima di iniziare una terapia sostitutiva il medico con autorizzazione speciale verifica presso il Registro cantonale dei pazienti dell’Ufficio del Medico cantonale che il paziente non sia già in cura.
+
+<sup>2</sup> In seguito, entro 3 giorni dall’inizio della terapia, trasmette una copia firmata del contratto terapeutico al Medico cantonale.
+
+<sup>3</sup> Nei successivi 3 giorni il Medico cantonale, ove non sussistano i presupposti, può ordinare l’interruzione della cura e le necessarie misure alternative di presa a carico del paziente.
+
+###### Art. 13 Fine del contratto terapeutico
+
+<sup>1</sup> La fine del contratto terapeutico si realizza alternativamente quando:
+
+- a) i contraenti decidono di sciogliere il contratto terapeutico;
+- b) il medico autorizzato e il farmacista perdono ogni contatto con il paziente per almeno quattro settimane;
+- c) il medico autorizzato, il farmacista o l’operatore sanitario contraenti cedono la loro attività professionale.
+
+<sup>2</sup> Il medico autorizzato e/o l’operatore sanitario che somministra o consegna il farmaco segnalano tempestivamente la conclusione del contratto terapeutico al Medico cantonale.
+
+###### Art. 14 Valutazione scientifica
+
+<sup>1</sup> Al fine di migliorare l’efficacia delle terapie sostitutive, il Medico cantonale può organizzare progetti di valutazione scientifica.
+
+<sup>2</sup> Egli può valersi della collaborazione di esperti nei limiti del preventivo a disposizione.
+
+<sup>3</sup> Il medico con autorizzazione speciale, il farmacista e gli altri operatori coinvolti, attraverso il contratto terapeutico, forniscono al conduttore del progetto i dati richiesti per la valutazione.
+
+<sup>4</sup> I pazienti sono informati su natura e finalità del progetto, nonché sui suoi risultati.
+
+###### Art. 15 Formazione e aggiornamento
+
+<sup>1</sup> Il Medico cantonale organizza o sostiene corsi di formazione e aggiornamento per medici, farmacisti e altri operatori socio-sanitari coinvolti nelle terapie sostitutive.
+
+<sup>2</sup> Egli si avvale, in tal caso, della collaborazione dei Centri interdisciplinari di riferimento, nonché degli Ordini e delle Associazioni professionali.
+
+# Capitolo terzo
+
+## Disposizioni finali
+
+###### Art. 16 Norma abrogativa e entrata in vigore
+
+<sup>1</sup> Il Regolamento concernente il trattamento ambulatoriale di tossicomani con metadone del 7 ottobre 1992 è abrogato.
+
+<sup>2</sup> Il presente Regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.[^1]
+
+[Bild]Pubblicato nel BU **2011**, 216.
+
+[^1]: Entrata in vigore: 8 aprile 2011 - BU 2011, 216.
