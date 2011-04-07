@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/268"
 title: "Accordo europeo del 1° luglio 1970 modificato relativo alle prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti internazionali su strada (AETR) (con allegato)"
 short: "AETR"
 lang: "it"
-version: "2010-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20100920/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-268-20100920-it-pdf-a.pdf"
+version: "2011-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20110408/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-268-20110408-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19992
 Ratificato con strumenti depositati dalla Svizzera il 7 aprile 2000
 Entrato in vigore per la Svizzera il 4 ottobre 2000
 
-(Stato 20 settembre 2010)
+(Stato 8 aprile 2011)
 
 Le parti contraenti,
 desiderose di favorire lo sviluppo e il miglioramento dei trasporti internazionali su
@@ -134,7 +134,7 @@ Nuovo testo giusta la mod. del 20 set. 2010, in vigore per la Svizzera dal 20 se
 (RU 2010 5727).
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 l)
 
@@ -247,7 +247,7 @@ Nuovo testo giusta la mod. del 20 set. 2010, in vigore per la Svizzera dal 20 se
 (RU 2010 5727).
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -379,7 +379,7 @@ viaggiatori che non sono soggetti al presente accordo, sempreché l’autorità
 competente ritenga che essi abbiano in tal modo acquisito l’esperienza necessaria;
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 c)
 
@@ -492,7 +492,7 @@ Nuovo testo giusta la mod. del 20 set. 2010, in vigore per la Svizzera dal 20 se
 (RU 2010 5727).
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -600,7 +600,7 @@ Nuovo testo del per. giusta la mod. del 20 set. 2010, in vigore per la Svizzera 
 Nuovo testo giusta le mod. dei 27 feb. 2004/16 giu. 2006 (RU 2007 2209).
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 Art. 11
 
@@ -707,7 +707,7 @@ Nuovo testo giusta la mod. del 20 set. 2010, in vigore per la Svizzera dal 20 se
 (RU 2010 5727).
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 –
 
@@ -815,7 +815,7 @@ Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 20
 Nuovo testo giusta le mod. dei 27 feb. 2004/16 giu. 2006 (RU 2007 2209).
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -908,7 +908,7 @@ una decisione.
 16
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -1003,7 +1003,7 @@ notifica di un progetto di emendamento e il momento in cui esso è accettato, il
 18
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -1104,7 +1104,7 @@ del 13 giu. 2002 (GU L 207 del 5 ago. 2002, rettifica GU L 77 del 13 mar. 2004) 
 n. 432/2004 del 5 mar. 2004 (GU L 71 del 10 mar. 2004).
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -1187,7 +1187,7 @@ francese, i due testi facenti ugualmente fede.
 22
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -1270,7 +1270,7 @@ precisare nella domanda il/i modello/i di apparecchio di controllo sui quali tal
 24
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -1352,7 +1352,7 @@ carte del conducente ai conducenti interessati che le richiedono e gli stampati 
 richiesta degli agenti incaricati del controllo.
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 b)
 
@@ -1450,7 +1450,7 @@ questa restituzione;
 28
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -1589,7 +1589,7 @@ b)
 data e luogo all’inizio e alla fine dell’utilizzazione del foglio;
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -1692,7 +1692,7 @@ conducente, inserendo su tale tabulato:
 32
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -1753,7 +1753,7 @@ tutti gli elementi di informazione che consentano di identificare il conducente
 34
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -1866,7 +1866,7 @@ munito degli eventuali dispositivi complementari.
 36
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -1998,7 +1998,7 @@ apparecchi del tipo a nastro, se il dispositivo di avanzamento dei fogli è coma
 retta sarà di 10 mm/h almeno.
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 d)
 
@@ -2154,7 +2154,7 @@ numero di fabbricazione e anno di costruzione,
 marchio di omologazione del modello dell’apparecchio,
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -2285,7 +2285,7 @@ all’altro, non presentino né interruzioni né sovrapposizioni.
 42
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -2352,17 +2352,18 @@ data e luogo dell’inizio e della fine di utilizzazione del foglio,
 numero (numeri) della targa d’immatricolazione del veicolo (dei veicoli) al
 quale (ai quali) il conducente è assegnato durante l’utilizzazione del foglio,
 
+43
+
+0.822.725.22
+
+Tutela dei lavoratori
+
 –
 
 rilevamenti del contatore chilometrico del veicolo (dei veicoli) al quale (ai
 quali) il conducente è assegnato durante l’utilizzazione del foglio,
 
-43
-
-0.822.725.22
 –
-
-Tutela dei lavoratori
 
 ora del cambio del veicolo.
 
@@ -2429,7 +2430,7 @@ f)
 gli involucri di cui al capitolo III sezione A punto 7b).
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -2502,7 +2503,7 @@ condizione che venga eseguito con una precisione analoga, può anche essere
 effettuato su un appropriato banco di prova.
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -2652,7 +2653,7 @@ L’identificazione del veicolo, come stabilita dall’allegato 1B/dall’append
 48
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -2891,7 +2892,7 @@ Aggiornata dalle mod. dei 27 feb. 2004/16 giu. 2006 (RU 2007 2209) e del 20 set.
 in vigore per la Svizzera dal 20 set. 2010 (RU 2010 5727).
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -2947,7 +2948,7 @@ ad essere utilizzato ...........................................................
 Cancellare le menzioni inutili.
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
@@ -3050,7 +3051,7 @@ Introdotta dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 20
 0.822.725.22
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 Appendice 3 dell’allegato all’AETR
 Formulaire d’attestation d’activités*/Attestation of activities*
@@ -3139,7 +3140,7 @@ Contrassegnare una sola casella/Choose only one box.
 
 Tutela dei lavoratori
 
-Campo d’applicazione il 16 febbraio 200752
+Campo d’applicazione l’8 aprile 201152
 Stati partecipanti
 
 Ratifica
@@ -3175,6 +3176,7 @@ Lussemburgo*
 Macedonia
 Malta*
 Moldova
+Monaco*
 Montenegro
 Norvegia
 Paesi Bassi*
@@ -3183,9 +3185,7 @@ Portogallo
 Regno Unito*
 Romania
 Russia*
-Serbia
-Slovacchia*
-Slovenia
+San Marino
 
 20 luglio
 13 febbraio
@@ -3215,6 +3215,7 @@ Slovenia
 10 novembre
 24 settembre
 26 maggio
+16 giugno
 23 ottobre
 28 ottobre
 30 dicembre
@@ -3223,9 +3224,7 @@ Slovenia
 4 gennaio
 8 dicembre
 31 luglio
-12 marzo
-28 maggio
-6 agosto
+25 aprile
 
 52
 
@@ -3261,6 +3260,7 @@ Entrata in vigore
 1999 S
 2004 A
 1993 A
+2008 A
 2006 S
 1971
 1977
@@ -3269,9 +3269,7 @@ Entrata in vigore
 1978
 1994 A
 1978 A
-2001 S
-1993 S
-1993 S
+2007 A
 
 16 gennaio
 12 agosto
@@ -3301,6 +3299,7 @@ Entrata in vigore
 17 novembre
 23 marzo
 22 novembre
+14 dicembre
 3 giugno
 5 gennaio
 16 agosto
@@ -3309,10 +3308,9 @@ Entrata in vigore
 18 agosto
 6 giugno
 27 gennaio
-27 aprile
-1° gennaio
-25 giugno
+21 ottobre
 
+RU 2003 1798, 2007 2059 e 2011 1611.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -3344,6 +3342,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1991
 2005
 1993
+2008
 2006
 1976
 1978
@@ -3352,12 +3351,10 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1978
 1995
 1979
-1992
-1993
-1991
+2007
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada – Acc. europeo
+internazionali su strada. Acc. europeo
 
 Stati partecipanti
 
@@ -3366,6 +3363,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Serbia
+Slovacchia*
+Slovenia
 Spagna*
 Svezia
 Svizzera
@@ -3375,6 +3375,9 @@ Ucraina
 Ungheria
 Uzbekistan
 
+12 marzo
+28 maggio
+6 agosto
 3 gennaio
 24 agosto
 7 aprile
@@ -3390,6 +3393,9 @@ Uzbekistan
 
 Entrata in vigore
 
+2001 S
+1993 S
+1993 S
 1973 A
 1973
 2000
@@ -3399,6 +3405,9 @@ Entrata in vigore
 1999 A
 1998 A
 
+27 aprile
+1° gennaio
+25 giugno
 5 gennaio
 5 gennaio
 4 ottobre
@@ -3408,6 +3417,9 @@ Entrata in vigore
 19 aprile
 19 aprile
 
+1992
+1993
+1991
 1975
 1976
 2000
@@ -3418,10 +3430,10 @@ Entrata in vigore
 1999
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul sito Internet dell’Organizzazione della Nazioni Unite:
-http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 57
 

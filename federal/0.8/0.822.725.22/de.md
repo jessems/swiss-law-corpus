@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/268"
 title: "Europäisches Übereinkommen vom 1. Juli 1970 über die Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals (AETR) (mit Anhang)"
 short: "AETR"
 lang: "de"
-version: "2010-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20100920/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-268-20100920-de-pdf-a.pdf"
+version: "2011-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20110408/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-268-20110408-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19992
 Ratifikationsurkunde von der Schweiz hinterlegt am 7. April 2000
 In Kraft getreten für die Schweiz am 4. Oktober 2000
 
-(Stand am 20. September 2010)
+(Stand am 8. April 2011)
 
 Die Vertragsparteien,
 von dem Wunsche geleitet, die Entwicklung und Verbesserung des internationalen
@@ -3052,7 +3052,7 @@ Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
 
 0.822.725.22
 
-Geltungsbereich am 16. Februar 200752
+Geltungsbereich am 8. April 201152
 Vertragsstaaten
 
 Ratifikation
@@ -3086,6 +3086,7 @@ Luxemburg*
 Malta*
 Mazedonien
 Moldau
+Monaco*
 Montenegro
 Niederlande*
 Norwegen
@@ -3094,12 +3095,10 @@ Polen
 Portugal
 Rumänien
 Russland*
+San Marino
 Schweden
 Schweiz
 Serbien
-Slowakei*
-Slowenien
-Spanien*
 
 20. Juli
 2006 B
@@ -3144,8 +3143,10 @@ Spanien*
 10. November 1999 N
 26. Mai
 1993 B
+16. Juni
+2008 B
 23. Oktober
-2006
+2006 N
 30. Dezember 1977
 28. Oktober
 1971
@@ -3157,18 +3158,14 @@ Spanien*
 8. Dezember 1994 B
 31. Juli
 1978 B
+25. April
+2007 B
 24. August
 1973
 7. April
 2000
 12. März
 2001 N
-28. Mai
-1993 N
-6. August
-1993 N
-3. Januar
-1973 B
 
 16. Januar
 2007
@@ -3215,7 +3212,8 @@ Spanien*
 2005
 17. November 1991
 22. November 1993
-03. Juni
+14. Dezember 2008
+3. Juni
 2006
 16. August
 1978
@@ -3231,23 +3229,18 @@ Spanien*
 1995
 27. Januar
 1979
+21. Oktober
+2007
 5. Januar
 1976
 4. Oktober
 2000
 27. April
 1992
-1. Januar
-1993
-25. Juni
-1991
-5. Januar
-1975
 
 52
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2003 1797, 2007 2059 und 2011 1611. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 55
 
@@ -3263,6 +3256,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Slowakei*
+Slowenien
+Spanien*
 Tschechische Republik*
 Türkei
 Turkmenistan
@@ -3272,6 +3268,12 @@ Usbekistan
 Vereinigtes Königreich*
 Zypern
 
+28. Mai
+1993 N
+6. August
+1993 N
+3. Januar
+1973 B
 2. Juni
 1993 N
 16. Januar
@@ -3288,6 +3290,9 @@ Zypern
 5. September 2003 B
 
 1. Januar
+25. Juni
+5. Januar
+1. Januar
 16. Juli
 17. März
 2. August
@@ -3301,6 +3306,9 @@ Zypern
 56
 
 1993
+1991
+1975
+1993
 2001
 1997
 2006
@@ -3313,15 +3321,3 @@ Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals
-
-0.822.725.22
-
-57
-
-0.822.725.22
-
-58
-
-Arbeitnehmerschutz
