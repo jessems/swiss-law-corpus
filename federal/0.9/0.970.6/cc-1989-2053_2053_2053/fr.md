@@ -4,8 +4,8 @@ sr: "0.970.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/2053_2053_2053"
 title: "Accord du 27 juin 1980 portant création du Fonds commun pour les produits de base (avec annexes)"
 lang: "fr"
-version: "2007-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2053_2053_2053/20070216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2053_2053_2053-20070216-fr-pdf-a.pdf"
+version: "2011-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2053_2053_2053/20110408/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2053_2053_2053-20110408-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 9 octobre 19811
 Instrument de ratification déposé par la Suisse le 27 août 1982
 Entré en vigueur pour la Suisse le 19 juin 1989
 
-(Etat le 16 février 2007)
+(Etat le 8 avril 2011)
 
 Les Parties,
 Résolues à promouvoir la coopération économique et la compréhension, entre tous
@@ -421,8 +421,7 @@ application de l’art. 56.
 
 3. Chaque Membre peut allouer au deuxième compte une partie de sa souscription
 en application du par. 1 a) du présent article, la somme globale allouée au deuxième
-compte, à titre volontaire, ne devant pas être inférieure à 52 965 300 unités de
-compte.
+compte, à titre volontaire, ne devant pas être inférieure à 52 965 300 unités de compte.
 4. Les actions de capital représenté par les contributions directes ne sont ni données
 en nantissement ni grevées par les Membres de quelque manière que ce soit et ne
 peuvent être cédées qu’au Fonds.
@@ -498,12 +497,9 @@ Création du Fonds commun pour les produits de base
 
 0.970.6
 
-entièrement libérées. Ces billets sont encaissés selon les modalités et à la
-date que le Conseil d’administration décide à la majorité qualifiée, compte
-dûment tenu des besoins des opérations du Fonds, étant entendu toutefois
-que les billets à ordre déposés en ce qui concerne les actions allouées au
-deuxième compte sont encaissés selon les modalités et à la date que le
-Conseil d’administration décide.
+entièrement libérées. Ces billets sont encaissés selon les modalités et à la date que le Conseil d’administration décide à la majorité qualifiée, compte dûment tenu des besoins des opérations du Fonds, étant entendu toutefois que
+les billets à ordre déposés en ce qui concerne les actions allouées au deuxième compte sont encaissés selon les modalités et à la date que le Conseil
+d’administration décide.
 4. Le montant souscrit par chaque Membre pour les actions exigibles n’est appelable par le Fonds que dans les conditions prévues au par. 12 de l’art. 17.
 5. Les appels d’actions de capital représenté par les contributions directes se répartissent proportionnellement entre tous les Membres, quelles que soient la catégorie
 ou les catégories d’actions qui font l’objet de l’appel, sous réserve des dispositions
@@ -1164,16 +1160,15 @@ reprêté à des conditions plus favorables que celles auxquelles il a été acq
 
 b)
 
-Aux fins de la comptabilité, le produit des emprunts est placé dans un
-compte de prêt dont les ressources sont détenues, utilisées, engagées, investies ou autrement aliénées tout à fait séparément des autres ressources du
-Fonds, y compris des autres ressources du deuxième compte.
+Aux fins de la comptabilité, le produit des emprunts est placé dans un compte de prêt dont les ressources sont détenues, utilisées, engagées, investies ou
+autrement aliénées tout à fait séparément des autres ressources du Fonds, y
+compris des autres ressources du deuxième compte.
 
 c)
 
 Les autres ressources du Fonds, y compris les autres ressources du deuxième
 compte, ne doivent pas être grevées des pertes, ou utilisées pour le règlement
-des engagements, découlant des opérations ou d’autres activités dudit
-compte de prêt.
+des engagements, découlant des opérations ou d’autres activités dudit compte de prêt.
 
 d)
 
@@ -1747,9 +1742,9 @@ perquisition, de toute forme de saisie, de mainmise, de saisie-exécution, ainsi
 toute forme de saisie-arrêt, opposition ou autre mesure judiciaire tendant à empêcher
 le versement de fonds ou concernant ou empêchant l’aliénation de stocks de produits
 de base ou warrants de stock, et de toute autre mesure interlocutoire, avant qu’un
-jugement définitif n’ait été rendu contre le Fonds par un tribunal ayant la compétence requise conformément au paragraphe 1 du présent article. Le Fonds peut
-convenir avec ses créanciers d’une limite aux biens ou avoirs du Fonds qui peuvent
-faire l’objet d’une mesure d’exécution comme suite à un jugement définitif.
+jugement définitif n’ait été rendu contre le Fonds par un tribunal ayant la compétence requise conformément au paragraphe 1 du présent article. Le Fonds peut convenir
+avec ses créanciers d’une limite aux biens ou avoirs du Fonds qui peuvent faire
+l’objet d’une mesure d’exécution comme suite à un jugement définitif.
 
 30
 
@@ -2024,15 +2019,15 @@ l’annexe A et que 50 % au moins de l’objectif spécifié pour les annonces d
 aussi que les conditions susmentionnées aient été remplies d’ici au 31 mars 1982 ou
 d’ici à la date ultérieure que les Etats qui auront déposé ces instruments avant la fin
 de cette période pourront décider par un vote à la majorité des deux tiers desdits
-Etats. Si les conditions énoncées ci-dessus ne sont pas remplies à cette date ultérieure, les Etats qui auront déposé ces instruments à cette date ultérieure pourront
-décider d’une date plus lointaine par un vote à la majorité des deux tiers desdits
+Etats. Si les conditions énoncées ci-dessus ne sont pas remplies à cette date ultérieure, les Etats qui auront déposé ces instruments à cette date ultérieure pourront décider d’une date plus lointaine par un vote à la majorité des deux tiers desdits Etats.
 35
 
 0.970.6
 
 Coopération économique et technique
 
-Etats. Les Etats en cause notifieront au Dépositaire toutes décisions prises en application du présent paragraphe.
+Les Etats en cause notifieront au Dépositaire toutes décisions prises en application
+du présent paragraphe.
 2. Pour tout Etat ou toute organisation intergouvernementale qui dépose son instrument de ratification, d’acceptation ou d’approbation après l’entrée en vigueur du
 présent Accord et pour tout Etat ou toute organisation intergouvernementale qui
 dépose un instrument d’adhésion, le présent Accord entrera en vigueur à la date du
@@ -3172,9 +3167,9 @@ ordre irrévocables, non négociables et ne portant pas intérêt, selon les mod
 
 2. Nonobstant les dispositions de l’art. 31, un pays appartenant à la catégorie des
 pays en développement les moins avancés ne peut être suspendu de la qualité de
-Membre pour avoir manqué aux obligations financières visées au par. 1 de la présente annexe sans avoir eu toutes les possibilités de présenter sa défense dans un
-délai raisonnable et d’établir devant le Conseil des gouverneurs qu’il est dans
-l’incapacité de s’acquitter desdites obligations.
+Membre pour avoir manqué aux obligations financières visées au par. 1 de la présente annexe sans avoir eu toutes les possibilités de présenter sa défense dans un délai
+raisonnable et d’établir devant le Conseil des gouverneurs qu’il est dans l’incapacité
+de s’acquitter desdites obligations.
 
 41
 
@@ -4108,7 +4103,7 @@ aux règlements adoptés par le Conseil des gouverneurs à la majorité qualifi�
 
 Création du Fonds commun pour les produits de base
 
-Champ d’application le 16 février 20073
+Champ d’application le 8 avril 20113
 Etats parties
 
 Ratification
@@ -4130,8 +4125,8 @@ Autriche
 4 mai
 Bangladesh
 1er juin
-6 juin
 Belgique*
+6 juin
 Bénin
 25 octobre
 Bhoutan
@@ -4154,12 +4149,19 @@ Chine
 2 septembre
 Colombie
 8 avril
+Communauté andine
+24 janvier
+Communauté des Caraïbes
+15 mai
 Communauté des états de l’Afrique
 orientale
 25 avril
-Communauté européenne
-(CE/UE/CEE)
-6 juillet
+Communauté économique des états
+de l’Afrique de l’Ouest
+1er mai
+Communauté économique
+eurasienne
+6 mars
 Comores
 27 janvier
 Congo (Brazzaville)
@@ -4182,16 +4184,6 @@ Djibouti
 25 novembre
 Egypte
 11 juin
-Emirats arabes unis
-26 avril
-Equateur
-4 mai
-Espagne
-5 janvier
-Ethiopie
-19 novembre
-Finlande
-30 décembre
 3
 
 Entrée en vigueur
@@ -4216,6 +4208,8 @@ Entrée en vigueur
 1984
 1981
 1986
+2008 A
+2007 A
 
 19 juin
 19 juin
@@ -4237,6 +4231,8 @@ Entrée en vigueur
 19 juin
 19 juin
 19 juin
+24 janvier
+15 mai
 
 1989
 1989
@@ -4258,6 +4254,8 @@ Entrée en vigueur
 1989
 1989
 1989
+2008
+2007
 
 2006 A
 
@@ -4265,7 +4263,13 @@ Entrée en vigueur
 
 2006
 
-1990
+2009 A
+
+1er mai
+
+2009
+
+2009 A
 1984
 1987
 1983
@@ -4277,13 +4281,8 @@ Entrée en vigueur
 1981
 1985
 1982
-1983
-1982
-1984
-1981
-1981
 
-6 juillet
+6 mars
 19 juin
 19 juin
 19 juin
@@ -4295,13 +4294,8 @@ Entrée en vigueur
 19 juin
 19 juin
 19 juin
-19 juin
-19 juin
-19 juin
-19 juin
-19 juin
 
-1990
+2009
 1989
 1989
 1989
@@ -4313,14 +4307,10 @@ Entrée en vigueur
 1989
 1989
 1989
-1989
-1989
-1989
-1989
-1989
 
+RO 1989 2108, 1992 992, 2003 2571, 2007 2061 et 2011 1627.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 51
 
@@ -4333,6 +4323,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Emirats arabes unis
+Equateur
+Espagne
+Ethiopie
+Finlande
 France
 Gabon
 Gambie
@@ -4373,12 +4368,12 @@ Nicaragua
 Niger
 Nigéria
 Norvège
-Organisation de l’Unité Africaine
-(OUA)
-Ouganda
-Pakistan
-Papouasie-Nouvelle-Guinée
 
+26 avril
+4 mai
+5 janvier
+19 novembre
+30 décembre
 17 septembre
 30 novembre
 14 avril
@@ -4408,6 +4403,11 @@ Papouasie-Nouvelle-Guinée
 11 juillet
 11 janvier
 
+1983
+1982
+1984
+1981
+1981
 1982
 1981
 1983
@@ -4428,7 +4428,7 @@ Papouasie-Nouvelle-Guinée
 1981
 1982
 1983
-2002
+2002 A
 1983
 1985
 1987
@@ -4437,6 +4437,11 @@ Papouasie-Nouvelle-Guinée
 1988
 1982
 
+19 juin
+19 juin
+19 juin
+19 juin
+19 juin
 19 juin
 19 juin
 19 juin
@@ -4466,6 +4471,11 @@ Papouasie-Nouvelle-Guinée
 19 juin
 19 juin
 
+1989
+1989
+1989
+1989
+1989
 1989
 1989
 1989
@@ -4543,26 +4553,6 @@ Papouasie-Nouvelle-Guinée
 1989
 1989
 
-16 mars
-19 mars
-9 juin
-27 janvier
-
-1998 A
-1982
-1983
-1982
-
-16 mars
-19 juin
-19 juin
-19 juin
-
-1998
-1989
-1989
-1989
-
 52
 
 Entrée en vigueur
@@ -4576,6 +4566,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Organisation de l’Unité Africaine
+Ouganda
+Pakistan
+Papouasie-Nouvelle-Guinée
 Pays-Bas*
 Pérou
 Philippines
@@ -4603,11 +4597,18 @@ Thaïlande
 Togo
 Trinité-et-Tobago
 Tunisie
+Union économique et monétaire
+ouest-africaine
+Union européenne
 Venezuela*
 Yémen
 Zambie
 Zimbabwe
 
+16 mars
+19 mars
+9 juin
+27 janvier
 9 juin
 29 juillet
 13 mai
@@ -4635,15 +4636,11 @@ Zimbabwe
 10 avril
 22 janvier
 15 décembre
-31 mars
-8 janvier
-16 mars
-28 septembre
 
-*
-
-Entrée en vigueur
-
+1998 A
+1982
+1983
+1982
 1983
 1987
 1981
@@ -4671,11 +4668,11 @@ Entrée en vigueur
 1984
 1998 A
 1982
-1982
-1986
-1983
-1983
 
+16 mars
+19 juin
+19 juin
+19 juin
 19 juin
 19 juin
 19 juin
@@ -4703,11 +4700,11 @@ Entrée en vigueur
 19 juin
 22 janvier
 19 juin
-19 juin
-19 juin
-19 juin
-19 juin
 
+1998
+1989
+1989
+1989
 1989
 1989
 1989
@@ -4735,10 +4732,38 @@ Entrée en vigueur
 1989
 1998
 1989
+
+9 juin
+6 juillet
+31 mars
+8 janvier
+16 mars
+28 septembre
+
+2009 A
+1990
+1982
+1986
+1983
+1983
+
+9 juin
+6 juillet
+19 juin
+19 juin
+19 juin
+19 juin
+
+2009
+1990
 1989
 1989
 1989
 1989
+
+*
+
+Entrée en vigueur
 
 Réserves et déclarations, voir ci-après.
 
@@ -4848,9 +4873,8 @@ l’art. 17.12.
 Cuba
 Même réserve que l’Argentine.
 Japon
-Le Gouvernement japonais versera, comme contribution initiale au deuxième
-compte du Fonds commun, un montant en yens japonais équivalent à vingt-sept
-millions de dollars des Etats-Unis, conformément à l’art. 13 de l’accord.
+Le Gouvernement japonais versera, comme contribution initiale au deuxième compte du Fonds commun, un montant en yens japonais équivalent à vingt-sept millions
+de dollars des Etats-Unis, conformément à l’art. 13 de l’accord.
 Le Gouvernement japonais opte pour le paiement de la contribution susmentionnée
 en trois versements annuels égaux, le premier devant être fait en espèces ou en
 billets à ordre dans un délai d’une année après l’entrée en vigueur de l’accord. Il est

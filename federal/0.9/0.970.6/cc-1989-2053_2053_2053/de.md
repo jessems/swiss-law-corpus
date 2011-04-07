@@ -4,8 +4,8 @@ sr: "0.970.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/2053_2053_2053"
 title: "Übereinkommen vom 27. Juni 1980 zur Errichtung des Gemeinsamen Rohstoff-Fonds (mit Anhängen)"
 lang: "de"
-version: "2007-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2053_2053_2053/20070216/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2053_2053_2053-20070216-de-pdf-a.pdf"
+version: "2011-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2053_2053_2053/20110408/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2053_2053_2053-20110408-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 9. Oktober 19812
 Schweizerische Ratifikationsurkunde hinterlegt am 27. August 1982
 In Kraft getreten für die Schweiz am 19. Juni 1989
 
-(Stand am 16. Februar 2007)
+(Stand am 8. April 2011)
 
 Die Vertragsparteien,
 entschlossen, die wirtschaftliche Zusammenarbeit und die Verständigung zwischen
@@ -53,8 +53,7 @@ Im Sinne dieses Übereinkommens bedeutet
 
 AS 1989 2053; BBl 1981 II 1
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1989 2052
 
@@ -158,7 +157,7 @@ international koordinierter nationaler Lager im Gesamtrahmen von internationalen
 
 b)
 
-durch sein zweites Konto, entsprechend den Regelungen, die im folgenden
+durch sein zweites Konto, entsprechend den Regelungen, die im Folgenden
 beschrieben werden, andere Massnahmen im Rohstoffbereich als die Lagerhaltung zu finanzieren;
 
 c)
@@ -342,14 +341,13 @@ b)
 10 000 einforderbare Anteile.
 
 3. Anteile der direkten Beitragsleistungen können nur von Mitgliedern nach Artikel 10 gezeichnet werden.
-
+4. Die Anteile der direkten Beitragsleistungen:
 6
 
 Errichtung des gemeinsamen Rohstoff-Fonds
 
 0.970.6
 
-4. Die Anteile der direkten Beitragsleistungen:
 a)
 
 werden nach Beitritt eines Staates gemäss Artikel 56, falls erforderlich, vom
@@ -363,9 +361,8 @@ c)
 
 werden um den nach Artikel 17 Absatz 14 erforderlichen Betrag erhöht.
 
-5. Gibt der Gouverneursrat die nicht gezeichneten Anteile der direkten Beitragsleistungen nach Artikel 12 Absatz 3 zur Zeichnung frei oder erhöht er die Anteile der
-direkten Beitragsleistungen nach Absatz 4 Buchstabe b oder c, so ist jedes Mitglied
-berechtigt, aber nicht verpflichtet, solche Anteile zu zeichnen.
+5. Gibt der Gouverneursrat die nicht gezeichneten Anteile der direkten Beitragsleistungen nach Artikel 12 Absatz 3 zur Zeichnung frei oder erhöht er die Anteile
+der direkten Beitragsleistungen nach Absatz 4 Buchstabe b oder c, so ist jedes Mitglied berechtigt, aber nicht verpflichtet, solche Anteile zu zeichnen.
 Art. 10
 
 Zeichnung der Anteile
@@ -402,13 +399,18 @@ Art. 113
 Zahlung der Anteile
 
 1. Die Zahlung der von jedem Mitglied gezeichneten Anteile der direkten Beitragsleistungen erfolgt:
-a)
 
 3
+
+a)
 
 in beliebiger verwendbarer Währung zu dem am Tag der Zahlung gültigen
 Wechselkurs zwischen der betreffenden verwendbaren Währung und der
 Rechnungseinheit oder
+
+b)
+
+in einer von dem betreffenden Mitglied bei Hinterlegung seiner Ratifikations-, Annahmeoder Genehmigungsurkunde ausgewählten verwendbaren
 
 Für die Zwecke des Artikels 11 sind die Wechselkurse für verwendbare Währungen,
 ausgedrückt in der Rechnungseinheit (RE), bei Unterzeichnung des Übereinkommens
@@ -419,15 +421,10 @@ Pfund Sterling 0,563927 RE, US-Dollar 1,32162 RE.
 7
 
 0.970.6
-b)
 
 Wirtschaftliche und technische Zusammenarbeit
 
-in einer von dem betreffenden Mitglied bei Hinterlegung seiner Ratifikations-, Annahmeoder Genehmigungsurkunde ausgewählten verwendbaren
-Währung zu dem am Datum dieses Übereinkommens geltenden Wechselkurs zwischen der betreffenden verwendbaren Währung und der Rechnungseinheit. Der Gouverneursrat erlässt Regeln und Vorschriften über die Zahlung der Zeichnungen in verwendbaren Währungen für den Fall, dass
-zusätzliche verwendbare Währungen bestimmt werden oder verwendbare
-Währungen von der Liste der verwendbaren Währungen nach Artikel 1 Begriffsbestimmung 9 gestrichen werden.
-
+Währung zu dem am Datum dieses Übereinkommens geltenden Wechselkurs zwischen der betreffenden verwendbaren Währung und der Rechnungseinheit. Der Gouverneursrat erlässt Regeln und Vorschriften über die Zahlung der Zeichnungen in verwendbaren Währungen für den Fall, dass zusätzliche verwendbare Währungen bestimmt werden oder verwendbare Währungen von der Liste der verwendbaren Währungen nach Artikel 1 Begriffsbestimmung 9 gestrichen werden.
 Jedes Mitglied wählt bei Hinterlegung seiner Ratifikations-, Annahme- oder
 Genehmigungsurkunde eines der beiden Verfahren, das für alle derartigen Zahlungen gilt.
 2. Nimmt der Gouverneursrat eine Überprüfung nach Artikel 12 Absatz 2 vor, so
@@ -464,6 +461,9 @@ hiervon sind aufgrund der dem zweiten Konto zugewiesenen Anteile hinterlegte
 Schuldscheine, welche in einer Weise und zu einem Zeitpunkt, die das Exekutivdirektorium bestimmt, zur Zahlung vorgelegt werden.
 4. Der Fonds kann den von jedem Mitglied für einforderbare Anteile gezeichneten
 Betrag nur nach Artikel 17 Absatz 12 abrufen.
+5. Vorbehaltlich des Absatzes 3 Buchstabe c werden die Zahlungen auf Anteile der
+direkten Beitragsleistungen bei allen Mitgliedern hinsichtlich aller betroffenen
+Anteilsklassen im gleichen Verhältnis abgerufen.
 
 8
 
@@ -471,9 +471,6 @@ Errichtung des gemeinsamen Rohstoff-Fonds
 
 0.970.6
 
-5. Vorbehaltlich des Absatzes 3 Buchstabe c werden die Zahlungen auf Anteile der
-direkten Beitragsleistungen bei allen Mitgliedern hinsichtlich aller betroffenen
-Anteilsklassen im gleichen Verhältnis abgerufen.
 6. Anhang B enthält besondere Bestimmungen über die Zahlung der gezeichneten
 Anteile der direkten Beitragsleistungen durch die am wenigsten entwickelten Länder.
 7. Die gezeichneten Anteile der direkten Beitragsleistungen können gegebenenfalls
@@ -482,9 +479,9 @@ Art. 12
 
 Angemessenheit der Zeichnungen von Anteilen der direkten Beitragsleistungen
 
-1. Erreichen die Zeichnungen von Anteilen der direkten Beitragsleistungen 18 Monate nach Inkrafttreten dieses Übereinkommens nicht den in Artikel 9 Absatz 1
-Buchstabe a genannten Betrag, so überprüft der Gouverneursrat so bald wie möglich
-die Angemessenheit der Zeichnungen.
+1. Erreichen die Zeichnungen von Anteilen der direkten Beitragsleistungen
+18 Monate nach Inkrafttreten dieses Übereinkommens nicht den in Artikel 9 Absatz
+1 Buchstabe a genannten Betrag, so überprüft der Gouverneursrat so bald wie möglich die Angemessenheit der Zeichnungen.
 2. Der Gouverneursrat überprüft ferner in von ihm für geeignet erachteten Zeitabständen die Angemessenheit der dem ersten Konto zur Verfügung stehenden
 direkten Beitragsleistungen. Die erste derartige Überprüfung findet spätestens am
 Ende des dritten Jahres nach Inkrafttreten dieses Übereinkommens statt.
@@ -505,9 +502,8 @@ Rahmen des zweiten Kontos beläuft sich auf 211 861 200 Rechnungseinheiten,
 unabhängig von der Zuweisung nach Artikel 10 Absatz 3.
 3. a)
 
-Spätestens am Ende des dritten Jahres nach Inkrafttreten dieses Übereinkommens überprüft der Gouverneursrat die Angemessenheit der Mittel des
-zweiten Kontos. Unter Berücksichtigung der Geschäftstätigkeit des zweiten
-Kontos kann der Gouverneursrat auch zu jedem anderen von ihm bestimmten Zeitpunkt eine derartige Überprüfung vornehmen.
+Spätestens am Ende des dritten Jahres nach Inkrafttreten dieses Übereinkommens überprüft der Gouverneursrat die Angemessenheit der Mittel des zweiten Kontos. Unter Berücksichtigung der Geschäftstätigkeit des zweiten Kontos kann der Gouverneursrat auch zu jedem anderen von ihm bestimmten
+Zeitpunkt eine derartige Überprüfung vornehmen.
 
 b)
 
@@ -516,16 +512,16 @@ die Mittel des zweiten Kontos wieder aufzufüllen und die erforderlichen
 Vorkehrungen treffen. Derartige Wiederauffüllungen sind freiwillig für die
 Mitglieder und müssen mit diesem Übereinkommen in Einklang stehen.
 
-9
-
-0.970.6
-
-Wirtschaftliche und technische Zusammenarbeit
-
 4. Freiwillige Beiträge werden ohne Einschränkung hinsichtlich ihrer Verwendung
 durch den Fonds geleistet, ausser dass der Geber sie zur Verwendung für das erste
 oder das zweite Konto bestimmen darf.
+
+9
+
+0.970.6
 Art. 14
+
+Wirtschaftliche und technische Zusammenarbeit
 
 Aus der Assoziierung internationaler Rohstofforganisationen
 mit dem Fonds anfallende Mittel
@@ -558,17 +554,17 @@ Mitglieder, so zahlt die betreffende assoziierte internationale Rohstofforganisa
 zusätzlich zu den Barleistungen im Sinne des Absatzes 1 Barbeträge in Höhe des
 Garantiekapitals, das derartige Teilnehmer gezahlt hätten, wenn sie Mitglieder
 gewesen wären; der Gouverneursrat kann jedoch mit besonders qualifizierter Mehrheit der betreffenden assoziierten internationalen Rohstofforganisation gestatten,
+entweder die Leistung zusätzlichen Garantiekapitals in derselben Höhe seitens der
+an der betreffenden assoziierten internationalen Rohstofforganisation beteiligten
+Mitglieder oder die Leistung von Garantien in derselben Höhe seitens der Teilnehmer an der betreffenden assoziierten internationalen Rohstofforganisation, die nicht
 10
 
 Errichtung des gemeinsamen Rohstoff-Fonds
 
 0.970.6
 
-entweder die Leistung zusätzlichen Garantiekapitals in derselben Höhe seitens der an
-der betreffenden assoziierten internationalen Rohstofforganisation beteiligten Mitglieder oder die Leistung von Garantien in derselben Höhe seitens der Teilnehmer an
-der betreffenden assoziierten internationalen Rohstofforganisation, die nicht Mitglieder sind, vorzusehen-; derartige Garantien sind mit finanziellen Verpflichtungen
-verbunden, die mit denen des Garantiekapitals vergleichbar sind, und müssen in
-einer den Fonds zufriedenstellenden Form geleistet werden.
+Mitglieder sind, vorzusehen-; derartige Garantien sind mit finanziellen Verpflichtungen verbunden, die mit denen des Garantiekapitals vergleichbar sind, und müssen
+in einer den Fonds zufriedenstellenden Form geleistet werden.
 6. Garantiekapital und Garantien können vom Fonds nur nach Artikel 17 Absätze
 11–13 abgerufen werden. Die Zahlung derartigen Garantiekapitals und derartiger
 Garantien erfolgt in verwendbaren Währungen.
@@ -609,6 +605,7 @@ Absätze 4–7 sowie
 c)
 
 der nach Artikel 16 Absatz 4 gebildeten Sonderrücklage.
+
 11
 
 0.970.6
@@ -977,8 +974,8 @@ zweiten Kontos nach diesem Übereinkommen zur Verfügung gestellt oder
 von ihm entgegengenommen oder erworben werden.
 
 B. Finanzielle Grenzen des zweiten Kontos
-2. Der Gesamtbetrag der Darlehen und Zuschüsse, die der Fonds durch die Geschäfte im Rahmen des zweiten Kontos gewähren oder an denen er sich beteiligen kann,
-darf den Gesamtbetrag der Mittel des zweiten Kontos nicht übersteigen.
+2. Der Gesamtbetrag der Darlehen und Zuschüsse, die der Fonds durch die Geschäfte im Rahmen des zweiten Kontos gewähren oder an denen er sich beteiligen
+kann, darf den Gesamtbetrag der Mittel des zweiten Kontos nicht übersteigen.
 C. Geschäftsgrundsätze des zweiten Kontos
 3. Der Fonds kann aus den Mitteln des zweiten Kontos Darlehen und Zuschüsse –
 letztere jedoch nicht aus dem Teil der direkten Beitragsleistungen, die dem zweiten
@@ -1028,9 +1025,7 @@ f)
 
 Zur Bewertung von vorgeschlagenen Vorhaben, die ihm zur Finanzierung
 vorgelegt werden, bedient der Fonds sich in der Regel der Dienste internationaler oder regionaler Institutionen; er kann gegebenenfalls die Dienste anderer auf das betreffende Gebiet spezialisierter zuständiger Stellen und Berater
-in Anspruch nehmen. Der Fonds kann derartigen Institutionen auch die
-Verwaltung von Darlehen oder Zuschüssen sowie die Aufsicht über die
-Durchführung der von ihm finanzierten Vorhaben übertragen. Derartige
+in Anspruch nehmen. Der Fonds kann derartigen Institutionen auch die Verwaltung von Darlehen oder Zuschüssen sowie die Aufsicht über die Durchführung der von ihm finanzierten Vorhaben übertragen. Derartige
 Institutionen, Stellen und Berater werden nach den vom Gouverneursrat
 beschlossenen Regeln und Vorschriften ausgewählt.
 
@@ -1105,16 +1100,17 @@ b)
 Für die Buchführung werden die Darlehensbeträge in ein Darlehenskonto
 eingezahlt, dessen Mittel völlig getrennt von anderen Mitteln des Fonds, einschliesslich der anderen Mittel des zweiten Kontos, geführt, verwendet, eingesetzt, investiert oder sonst gehandhabt werden müssen.
 
+c)
+
+Die anderen Mittel des Fonds, einschliesslich anderer Mittel des zweiten
+Kontos, dürfen nicht mit Verlusten belastet oder zur Erfüllung von Verbind-
+
 Errichtung des gemeinsamen Rohstoff-Fonds
 
 0.970.6
 
-c)
-
-Die anderen Mittel des Fonds, einschliesslich anderer Mittel des zweiten
-Kontos, dürfen nicht mit Verlusten belastet oder zur Erfüllung von Verbindlichkeiten, die sich aus Geschäften oder sonstigen Tätigkeiten im Rahmen
+lichkeiten, die sich aus Geschäften oder sonstigen Tätigkeiten im Rahmen
 eines derartigen Darlehenskontos ergeben, verwendet werden.
-
 d)
 
 Die Darlehen zugunsten des zweiten Kontos bedürfen der Genehmigung des
@@ -1183,15 +1179,16 @@ Sonderrücklage verbleibenden Nettoerträge zu fassen;
 k)
 
 vorgeschlagene Assoziierungsabkommen zu genehmigen;
-21
 
-0.970.6
 l)
-
-Wirtschaftliche und technische Zusammenarbeit
 
 vorgeschlagene Vereinbarungen mit anderen internationalen Organisationen
 nach Artikel 29 Absätze 1 und 2 zu genehmigen;
+21
+
+0.970.6
+
+Wirtschaftliche und technische Zusammenarbeit
 
 m) Wiederauffüllungen der Mittel des zweiten Kontos nach Artikel 13 zu
 beschliessen.
@@ -1233,17 +1230,16 @@ Gouverneursrat übertragenen Befugnisse wahr. Übt der Exekutivausschuss übertr
 wären, wenn diese Befugnisse beim Gouverneursrat verblieben wären.
 2. Der Gouverneursrat wählt 28 Exekutivdirektoren und einen Stellvertreter für
 jeden Exekutivdirektor nach dem in Anhang E festgelegten Verfahren.
-
+3. Jeder Exekutivdirektor und sein Stellvertreter werden für eine Amtszeit von zwei
+Jahren gewählt; sie können wiedergewählt werden. Sie bleiben bis zur Wahl ihrer
+Nachfolger im Amt. Ein Stellvertreter darf an Tagungen teilnehmen, sich an
+Abstimmungen jedoch nur bei Abwesenheit des Vertretenen beteiligen.
 22
 
 Errichtung des gemeinsamen Rohstoff-Fonds
 
 0.970.6
 
-3. Jeder Exekutivdirektor und sein Stellvertreter werden für eine Amtszeit von zwei
-Jahren gewählt; sie können wiedergewählt werden. Sie bleiben bis zur Wahl ihrer
-Nachfolger im Amt. Ein Stellvertreter darf an Tagungen teilnehmen, sich an
-Abstimmungen jedoch nur bei Abwesenheit des Vertretenen beteiligen.
 4. Der Exekutivausschuss ist am Sitz des Fonds tätig und tritt so oft zusammen, wie
 es die Geschäfte des Fonds erfordern.
 5. a)
@@ -1285,6 +1281,11 @@ Direktor. Ist der Ernannte im Zeitpunkt seiner Ernennung Gouverneur oder Exekuti
 Amtes des Geschäftsführenden Direktors zurück.
 2. Der Geschäftsführende Direktor führt nach Weisung des Gouverneursrats und des
 Exekutivausschusses die ordentlichen Geschäfte des Fonds.
+3. Der Geschäftsführende Direktor ist der höchste Exekutivbeamte des Fonds sowie
+Vorsitzender des Exekutivausschusses; er nimmt an dessen Tagungen ohne Stimmrecht teil.
+4. Die Amtszeit des Geschäftsführenden Direktors beträgt vier Jahre; er kann
+anschliessend für eine Amtszeit wiederernannt werden. Der Gouverneursrat kann ihn
+jedoch jederzeit mit qualifizierter Mehrheit seines Amtes entheben.
 
 23
 
@@ -1292,11 +1293,6 @@ Exekutivausschusses die ordentlichen Geschäfte des Fonds.
 
 Wirtschaftliche und technische Zusammenarbeit
 
-3. Der Geschäftsführende Direktor ist der höchste Exekutivbeamte des Fonds sowie
-Vorsitzender des Exekutivausschusses; er nimmt an dessen Tagungen ohne Stimmrecht teil.
-4. Die Amtszeit des Geschäftsführenden Direktors beträgt vier Jahre; er kann
-anschliessend für eine Amtszeit wiederernannt werden. Der Gouverneursrat kann ihn
-jedoch jederzeit mit qualifizierter Mehrheit seines Amtes entheben.
 5. Der Geschäftsführende Direktor ist für den Einsatz, die Einstellung und Entlassung des Personals nach den vom Fonds zu beschliessenden Personalvorschriften
 verantwortlich. Bei der Einstellung des Personals hat der Geschäftsführende Direktor gebührend darauf zu achten, dass die Auswahl auf möglichst breiter geographischer Grundlage erfolgt, wobei jedoch einem Höchstmass an Leistungsfähigkeit und
 Sachkunde vorrangige Bedeutung zukommt.
@@ -1343,17 +1339,17 @@ Beratung des Exekutivausschusses in bezug auf Richtlinien und Massstäbe
 zur Bestimmung des den Massnahmen im Bereich des zweiten Kontos
 jeweilig beizumessenden Vorrangs, in bezug auf Bewertungsverfahren zur
 Gewährung von Hilfe in Form von Zuschüssen und Darlehen und zur
-
-Errichtung des gemeinsamen Rohstoff-Fonds
-
-0.970.6
-
 Gemeinschaftsfinanzierung zusammen mit anderen internationalen Finanzinstitutionen und sonstigen Stellen;
+
 d)
 
 Stellungnahme zu Berichten des Geschäftsführenden Direktors über Überwachung, Durchführung und Auswertung von aus dem zweiten Konto finanzierten Vorhaben.
 
+Errichtung des gemeinsamen Rohstoff-Fonds
+
 Art. 26
+
+0.970.6
 
 Bestimmungen über Haushaltsfragen und Rechnungsprüfung
 
@@ -1392,17 +1388,15 @@ Abkommen zu schliessen, das den Fonds als eine der in Artikel 57 der Charta der
 Vereinten Nationen bezeichneten Sonderorganisationen mit den Vereinten Nationen
 verbindet. Alle nach Artikel 63 der Charta geschlossenen Abkommen bedürfen der
 Genehmigung durch den Gouverneursrat, die auf Empfehlung des Exekutivausschusses erteilt wird.
-2. Der Fonds kann mit der UNCTAD und den Organisationen der Vereinten Nationen, mit anderen zwischenstaatlichen Organisationen, internationalen Finanzinstitutionen, nichtstaatlichen Organisationen und Regierungsstellen, die sich mit verwand-
+2. Der Fonds kann mit der UNCTAD und den Organisationen der Vereinten Nationen, mit anderen zwischenstaatlichen Organisationen, internationalen Finanzinstitutionen, nichtstaatlichen Organisationen und Regierungsstellen, die sich mit verwandten Tätigkeitsgebieten befassen, eng zusammenarbeiten und, falls er es für notwendig erachtet, mit diesen Gremien Übereinkünfte schliessen.
+3. Der Fonds kann mit den in Absatz 2 bezeichneten Gremien entsprechend den
+Beschlüssen des Exekutivausschusses Arbeitsbeziehungen herstellen.
 
 25
 
 0.970.6
 
 Wirtschaftliche und technische Zusammenarbeit
-
-ten Tätigkeitsgebieten befassen, eng zusammenarbeiten und, falls er es für notwendig erachtet, mit diesen Gremien Übereinkünfte schliessen.
-3. Der Fonds kann mit den in Absatz 2 bezeichneten Gremien entsprechend den
-Beschlüssen des Exekutivausschusses Arbeitsbeziehungen herstellen.
 
 Kapitel VIII
 Austritt und zeitweiliger Ausschluss eines Mitglieds sowie Rücktritt
@@ -1441,19 +1435,18 @@ zahlen sowie die an diesem Tag noch offenen Zahlungen zu leisten. Das Mitglied
 bleibt ferner verpflichtet, seine Verbindlichkeiten hinsichtlich seines Garantiekapitals zu erfüllen, bis Vorkehrungen getroffen worden sind, die den Fonds zufriedenstellen und Artikel 14 Absätze 4–7 genügen. In jedem Assoziierungsabkommen ist
 für den Fall, dass die Mitgliedschaft eines Teilnehmers der betreffenden assoziierten
 internationalen Rohstofforganisation endet, vorzusehen, dass die Organisation
-
-26
-
-Errichtung des gemeinsamen Rohstoff-Fonds
-
-0.970.6
-
 sicherstellt, dass derartige Vorkehrungen spätestens am Tag der Beendigung der
 Mitgliedschaft abgeschlossen sind.
 2. Endet die Mitgliedschaft eines Mitglieds, so sorgt der Fonds für den Rückkauf
 der Anteile des betreffenden Mitglieds im Einklang mit Artikel 16 Absätze 2 und 3
 als Teil der Abrechnung mit dem betreffenden Mitglied und löscht sein Garantiekapital, sofern die Verpflichtungen und Erfordernisse des Absatzes 1 erfüllt wurden.
 Der Rückkaufpreis der Anteile ist der Wert, der in den Büchern des Fonds am Tag
+26
+
+Errichtung des gemeinsamen Rohstoff-Fonds
+
+0.970.6
+
 der Beendigung der Mitgliedschaft ausgewiesen ist; ein dem Mitglied deswegen
 geschuldeter Betrag kann jedoch vom Fonds zur Deckung von Beträgen, die das
 betreffende Mitglied dem Fonds nach Absatz 1 schuldet, verwendet werden.
@@ -1494,18 +1487,18 @@ Beendigung der Geschäftstätigkeit
 1. Durch einen Beschluss, der von zwei Dritteln aller Gouverneure gefasst wurde,
 die mindestens drei Viertel der Gesamtstimmenzahl auf sich vereinigen, kann der
 Gouverneursrat die Geschäftstätigkeit des Fonds beenden. Nach Beendigung der
-27
-
-0.970.6
-
-Wirtschaftliche und technische Zusammenarbeit
-
 Geschäftstätigkeit stellt der Fonds sofort alle Tätigkeiten ein, ausgenommen derjenigen, die zur ordnungsgemässen Verwertung und Erhaltung seiner Vermögenswerte
 und zur Regelung seiner noch offenen Verbindlichkeiten notwendig sind.
 2. Bis zu der endgültigen Regelung seiner Verbindlichkeiten und der endgültigen
 Verteilung seiner Vermögenswerte bleibt der Fonds bestehen, alle Rechte und
 Pflichten des Fonds und seiner Mitglieder aufgrund dieses Übereinkommens bleiben
 unberührt, abgesehen davon, dass:
+27
+
+0.970.6
+
+Wirtschaftliche und technische Zusammenarbeit
+
 a)
 
 der Fonds nicht verpflichtet ist, auf Verlangen einer assoziierten internationalen Rohstofforganisation für den Abzug ihrer Einlagen nach Artikel 17
@@ -1551,17 +1544,18 @@ Erfüllung von Verbindlichkeiten – erstes Konto
 Geschäftstätigkeit des ersten Kontos gewährt wurden und im Zeitpunkt des
 Beschlusses über die Beendigung der Geschäftstätigkeit des Fonds noch offen sind,
 haben die betreffenden assoziierten internationalen Rohstofforganisationen innerhalb
+von zwölf Monaten nach dem Beschluss zur Beendigung zurückzuzahlen. Nach
+Rückzahlung derartiger Darlehen sind Lagerscheine, die wegen dieser Darlehen an
+den Fonds verpfändet oder zugunsten des Fonds in treuhänderische Verwahrung
+gegeben wurden, den assoziierten internationalen Rohstofforganisationen zurückzugeben.
+2. Wurden für Rohstoffe, die mit Bareinlagen assoziierter internationaler Rohstofforganisationen erworben worden sind, Lagerscheine an den Fonds verpfändet oder
+
 28
 
 Errichtung des gemeinsamen Rohstoff-Fonds
 
 0.970.6
 
-von zwölf Monaten nach dem Beschluss zur Beendigung zurückzuzahlen. Nach
-Rückzahlung derartiger Darlehen sind Lagerscheine, die wegen dieser Darlehen an
-den Fonds verpfändet oder zugunsten des Fonds in treuhänderische Verwahrung
-gegeben wurden, den assoziierten internationalen Rohstofforganisationen zurückzugeben.
-2. Wurden für Rohstoffe, die mit Bareinlagen assoziierter internationaler Rohstofforganisationen erworben worden sind, Lagerscheine an den Fonds verpfändet oder
 zugunsten des Fonds in treuhänderische Verwahrung gegeben, so sind sie den betreffenden assoziierten internationalen Rohstofforganisationen in einer Weise, die mit
 der in Absatz 3 Buchstabe b bezeichneten Behandlung von Bareinlagen und Überschüssen vereinbar ist, zurückzugeben, soweit diese assoziierten internationalen
 Rohstofforganisationen ihren Verpflichtungen gegenüber dem Fonds voll nachgekommen sind.
@@ -1603,16 +1597,16 @@ Verbindlichkeiten werden unter Verwendung der Mittel des zweiten Kontos nach
 Art. 18 Absatz 4 erfüllt.
 2. Etwa verbleibende Vermögenswerte des zweiten Kontos werden zunächst an die
 Mitglieder bis zur Höhe des Wertes ihrer diesem Konto nach Artikel 10 Absatz 3
-29
-
-0.970.6
-
-Wirtschaftliche und technische Zusammenarbeit
-
 zugewiesenen Zeichnungen von Anteilen der direkten Beitragsleistungen und
 sodann an die Beitragszahler dieses Kontos im Verhältnis ihres Anteils an dem nach
 Artikel 13 geleisteten Gesamtbeitrag verteilt.
+
+29
+
+0.970.6
 Art. 39
+
+Wirtschaftliche und technische Zusammenarbeit
 
 Erfüllung von Verbindlichkeiten – sonstige Vermögenswerte
 des Fonds
@@ -1651,9 +1645,6 @@ Immunität gegenüber der Gerichtsbarkeit
 
 1. Der Fonds geniesst Immunität gegenüber der Gerichtsbarkeit in jeder Art von
 gerichtlichen Verfahren, ausgenommen Klagen, die gegen den Fonds erhoben werden:
-
-30
-
 a)
 
 von den Darlehensgläubigern des Fonds in bezug auf diese Darlehen;
@@ -1668,14 +1659,17 @@ c)
 von Zessionaren und Rechtsnachfolgern der oben genannten Personen in
 bezug auf die oben genannten Geschäfte.
 
-Errichtung des gemeinsamen Rohstoff-Fonds
-
-0.970.6
-
 Derartige Klagen können nur bei den zuständigen Gerichten und an Orten erhoben
 werden, die der Fonds mit der anderen Partei schriftlich vereinbart hat. Ist jedoch
 über den Gerichtsstand keine Vereinbarung getroffen worden oder ist eine Vereinbarung über die Zuständigkeit eines derartigen Gerichts aus Gründen unwirksam,
 welche die gegen den Fonds klagende Partei nicht zu vertreten hat, so kann eine
+
+30
+
+Errichtung des gemeinsamen Rohstoff-Fonds
+
+0.970.6
+
 derartige Klage vor einem zuständigen Gericht an dem Ort erhoben werden, an dem
 der Fonds seinen Sitz oder einen Bevollmächtigten für die Zustellung oder Entgegennahme der Klagen hat.
 2. Mitglieder, assoziierte internationale Rohstofforganisationen, internationale
@@ -1711,17 +1705,18 @@ Befreiung der Vermögenswerte von Beschränkungen
 
 Soweit es für die Durchführung der in diesem Übereinkommen vorgesehenen
 Geschäftstätigkeit erforderlich ist und vorbehaltlich dieses Übereinkommens, unterliegen die Vermögenswerte des Fonds keinen Beschränkungen, Regelungen, Kontrollen und Moratorien irgendwelcher Art.
-
-31
-
-0.970.6
 Art. 46
-
-Wirtschaftliche und technische Zusammenarbeit
 
 Vorrecht im Nachrichtenverkehr
 
 Soweit dies mit den geltenden, unter der Schirmherrschaft der Internationalen Fernmelde-Union geschlossenen völkerrechtlichen Übereinkünften über das Fernmeldewesen, denen ein Mitglied als Vertragspartei angehört, vereinbar ist, behandelt jedes
+
+31
+
+0.970.6
+
+Wirtschaftliche und technische Zusammenarbeit
+
 Mitglied den amtlichen Nachrichtenverkehr des Fonds wie den amtlichen Nachrichtenverkehr anderer Mitglieder.
 Art. 47
 
@@ -1768,15 +1763,16 @@ sind, und schliesst der Preis derartiger Käufe Steuern oder Gebühren ein, so t
 betreffende Mitglied soweit möglich und vorbehaltlich seiner Rechtsvorschriften
 geeignete Massnahmen, um Befreiung von derartigen Steuern oder Gebühren zu
 gewähren oder für ihre Rückerstattung zu sorgen. Eingeführte oder gekaufte Waren,
+die aufgrund dieses Artikels von Steuern oder Gebühren befreit sind, dürfen im
+Hoheitsgebiet des Mitglieds, das die Befreiung gewährt hat, nur unter den mit ihm
+vereinbarten Bedingungen verkauft oder in anderer Weise veräussert werden.
+
 32
 
 Errichtung des gemeinsamen Rohstoff-Fonds
 
 0.970.6
 
-die aufgrund dieses Artikels von Steuern oder Gebühren befreit sind, dürfen im
-Hoheitsgebiet des Mitglieds, das die Befreiung gewährt hat, nur unter den mit ihm
-vereinbarten Bedingungen verkauft oder in anderer Weise veräussert werden.
 3. Auf oder wegen Gehältern und anderen Bezügen sowie sonstigen Vergütungen,
 die der Fonds an Gouverneure, Exekutivdirektoren, deren Stellvertreter, die Mitglieder des Beratenden Ausschusses, den Geschäftsführenden Direktor und das Personal
 sowie die für den Fonds tätigen Sachverständigen zahlt, die nicht Bürger, Angehörige oder Bewohner eines Mitgliedstaates sind, werden von den Mitgliedern keine
@@ -1822,14 +1818,14 @@ Art. 51
 Änderungen
 Vorschläge eines Mitglieds zur Änderung dieses Übereinkommens werden
 allen Mitgliedern vom Geschäftsführenden Direktor notifiziert und dem
+Exekutivausschuss vorgelegt, der seine Empfehlungen dazu dem Gouverneursrat zuleitet.
+
 33
 
 0.970.6
+b)
 
 Wirtschaftliche und technische Zusammenarbeit
-
-Exekutivausschuss vorgelegt, der seine Empfehlungen dazu dem Gouverneursrat zuleitet.
-b)
 
 Vorschläge des Exekutivausschusses zur Änderung dieses Übereinkommens
 werden allen Mitgliedern vom Geschäftsführenden Direktor notifiziert und
@@ -1880,18 +1876,17 @@ den vom Gouverneursrat zu beschliessenden Regeln und Vorschriften an den Beratun
 jedes Mitglied innerhalb von drei Monaten nach der Notifikation der Entscheidung
 verlangen, dass die Frage dem Gouverneursrat vorgelegt wird, der an seiner nächsten Tagung mit besonders qualifizierter Mehrheit entscheidet. Die Entscheidung des
 Gouverneursrats ist endgültig.
-
-34
-
-Errichtung des gemeinsamen Rohstoff-Fonds
-
-0.970.6
-
 3. Gelangt der Gouverneursrat nicht zu einer Entscheidung nach Absatz 2, so wird
 die Frage entsprechend den in Artikel 53 Absatz 2 niedergelegten Verfahren einem
 Schiedsverfahren unterworfen, wenn ein Mitglied dies innerhalb von drei Monaten
 nach dem letzten Tag der Erörterung der Frage durch den Gouverneursrat beantragt.
+34
+
+Errichtung des gemeinsamen Rohstoff-Fonds
+
 Art. 53
+
+0.970.6
 
 Schiedsverfahren
 
@@ -1928,13 +1923,6 @@ Unterzeichnung und Ratifikation, Annahme oder Genehmigung
 1. Oktober 1980 bis zum Ablauf eines Jahres nach seinem Inkrafttreten für alle in
 Anhang A aufgeführten Staaten sowie die in Artikel 4 Buchstabe b bezeichneten
 zwischenstaatlichen Organisationen zur Unterzeichnung auf.
-
-35
-
-0.970.6
-
-Wirtschaftliche und technische Zusammenarbeit
-
 2. Staaten oder zwischenstaatliche Organisationen, die dieses Übereinkommen
 unterzeichnet haben, können Vertragsparteien des Übereinkommens werden, indem
 sie bis zum Ablauf von 18 Monaten nach Inkrafttreten des Übereinkommens eine
@@ -1944,7 +1932,12 @@ Art. 55
 Depositar
 
 Depositar dieses Übereinkommens ist der Generalsekretär der Vereinten Nationen.
+35
+
+0.970.6
 Art. 56
+
+Wirtschaftliche und technische Zusammenarbeit
 
 Beitritt
 
@@ -1972,22 +1965,23 @@ Depositar alle nach diesem Absatz gefassten Beschlüsse.
 dieses Übereinkommens eine Ratifikations-, Annahme- oder Genehmigungsurkunde
 hinterlegen, sowie für jeden Staat oder jede zwischenstaatliche Organisation, die
 eine Beitrittsurkunde hinterlegen, tritt dieses Übereinkommen am Tag dieser Hinterlegung in Kraft.
-
-36
-
-Errichtung des gemeinsamen Rohstoff-Fonds
-
 Art. 58
-
-0.970.6
 
 Vorbehalte
 
 Mit Ausnahme des Artikels 53 unterliegt dieses Übereinkommen keinem Vorbehalt.
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen an dem jeweils angegebenen Tag unterschrieben.
+
 Geschehen zu Genf am 27. Juni 1980 in einer Urschrift in arabischer, chinesischer,
 englischer, französischer, russischer und spanischer Sprache, wobei jeder Wortlaut
 gleichermassen verbindlich ist.
+
+36
+
+Errichtung des gemeinsamen Rohstoff-Fonds
+
+0.970.6
+
 (Es folgen die Unterschriften)
 
 37
@@ -3167,8 +3161,7 @@ der Ein- und Ausfuhren des betreffenden Rohstoffs repräsentativ sind, als Mitgl
 umfassen.
 4. Die Entscheide des Gremiums müssen nach einem zweckdienlichen Verfahren
 getroffen werden, das den Interessen der Mitglieder Rechnung trägt.
-5. Das Gremium muss in der Lage sein, ein zweckdienliches Verfahren einzuschlagen, das die ordnungsgemässe Erfüllung der technischen oder sonstigen Verantwortlichkeiten gewährleistet, die sich aus seiner Assoziierung mit der Geschäftstätigkeit
-des zweiten Kontos ergeben.
+5. Das Gremium muss in der Lage sein, ein zweckdienliches Verfahren einzuschlagen, das die ordnungsgemässe Erfüllung der technischen oder sonstigen Verantwortlichkeiten gewährleistet, die sich aus seiner Assoziierung mit der Geschäftstätigkeit des zweiten Kontos ergeben.
 
 44
 
@@ -4096,116 +4089,157 @@ Mehrheit im Einklang mit der Praxis einer zuständigen internationalen Währungs
 
 Errichtung des gemeinsamen Rohstoff-Fonds
 
-Geltungsbereich vom 16. Februar 20074
+Geltungsbereich vom 8. April 20114
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-Inkrafttreten
-
 Afghanistan
-Ägypten
-Algerien
-Angola
-Äquatorialguinea
-Argentinien*
-Äthiopien
-Bangladesch
-Belgien*
-Benin
-Bhutan
-Botsuana
-Brasilien
-Bulgarien
-Burkina Faso
-Burundi
-China
-Communauté des états de l'Afrique
-orientale
-Costa Rica
-Côte d'Ivoire
-Dänemark
-Deutschland
-Dschibuti
-Ecuador
-Europäische Gemeinschaft
-(EG/EU/EWG)
-Finnland
-Frankreich
-Gabun
-Gambia
-Ghana
-Griechenland
-Guatemala
-Guinea
-Guinea-Bissau
-Haiti
-Honduras
-Indien
-Indonesien
-
 28. März
 1984
+Ägypten
 11. Juni
 1982
+Algerien
 31. März
 1982
+Anden-Gemeinschaft
+24. Januar
+2008 B
+Angola
 28. Januar
 1986
+Äquatorialguinea
 22. Juli
 1983
+Argentinien*
 1. Juli
 1983
+Äthiopien
 19. November 1981
+Bangladesch
 1. Juni
 1981
+Belgien*
 6. Juni
 1985
+Benin
 25. Oktober
 1982
+Bhutan
 18. September 1984
+Botsuana
 22. April
 1982
+Brasilien
 28. Juni
 1984
+Bulgarien
 24. September 1987
+Burkina Faso
 8. Juli
 1983
+Burundi
 1. Juni
 1982
+China
 2. September 1981
-
-19. Juni
-19. Juni
-19. Juni
-19. Juni
-19. Juni
-19. Juni
-19. Juni
-19. Juni
-19. Juni
-19. Juni
-19. Juni
-19. Juni
-19. Juni
-19. Juni
-19. Juni
-19. Juni
-19. Juni
-
+Communauté des états de l'Afrique
+orientale
 25. April
 2006 B
+Costa Rica
 21. November 2002
+Côte d'Ivoire
 29. Oktober
 1996
+Dänemark
 13. Mai
 1981
+Deutschland
 15. August
 1985
+Dschibuti
 25. November 1985
+Ecuador
 4. Mai
 1982
+Eurasische Wirtschaftsgemeinschaft 6. März
+2009 B
+Europäische Union
+6. Juli
+1990
+Finnland
+30. Dezember 1981
+Frankreich
+17. September 1982
+Gabun
+30. November 1981
+Gambia
+14. April
+1983
+Ghana
+19. Januar
+1983
+Griechenland
+10. August
+1984
+Guatemala
+22. März
+1985
+Guinea
+9. Dezember 1982
+Guinea-Bissau
+7. Juni
+1983
+Haiti
+20. Juli
+1981
+Honduras
+26. Mai
+1988
+4
+
+Inkrafttreten
+
+19. Juni
+19. Juni
+19. Juni
+24. Januar
+19. Juni
+19. Juni
+19. Juni
+19. Juni
+19. Juni
+19. Juni
+19. Juni
+19. Juni
+19. Juni
+19. Juni
+19. Juni
+19. Juni
+19. Juni
+19. Juni
+
+1989
+1989
+1989
+2008
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
+1989
 
 25. April
 2006
@@ -4220,83 +4254,36 @@ Indonesien
 1989
 19. Juni
 1989
-
+6. März
+2009
 6. Juli
 1990
-30. Dezember 1981
-17. September 1982
-30. November 1981
-14. April
-1983
-19. Januar
-1983
-10. August
-1984
-22. März
-1985
-9. Dezember 1982
-7. Juni
-1983
-20. Juli
-1981
-26. Mai
-1988
-22. Dezember 1981
-24. Februar
-1981
-
-6. Juli
 19. Juni
+1989
 19. Juni
+1989
 19. Juni
+1989
 19. Juni
+1989
 19. Juni
+1989
 19. Juni
+1989
 19. Juni
+1989
 19. Juni
+1989
 19. Juni
+1989
 19. Juni
+1989
 19. Juni
-19. Juni
-19. Juni
-
-4
-
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
 1989
 
-1990
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1989 2108, 1992 992, 2003 2571, 2007 2061 und 2011 1627. Eine aktualisierte
+Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 53
 
@@ -4311,6 +4298,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Indien
+Indonesien
 Irak
 Irland
 Italien
@@ -4319,6 +4308,7 @@ Japan*
 Jemen
 Kamerun
 Kap Verde
+Karibische Gemeinschaft
 Kenia
 Kolumbien
 Komoren
@@ -4353,10 +4343,10 @@ Organisation de l'Unité Africaine
 (OUA)
 Österreich
 Pakistan*
-Papua-Neuguinea
-Peru
-Philippinen
 
+22. Dezember 1981
+24. Februar
+1981
 10. September 1981
 11. August
 1982
@@ -4371,6 +4361,8 @@ Philippinen
 1983
 30. Juli
 1984
+15. Mai
+2007 B
 6. April
 1982
 8. April
@@ -4388,7 +4380,7 @@ Philippinen
 1988
 26. April
 1983
-17. Dezember 2002
+17. Dezember 2002 B
 6. Dezember 1983
 4. Oktober
 1985
@@ -4417,6 +4409,12 @@ Philippinen
 1989
 19. Juni
 1989
+19. Juni
+1989
+19. Juni
+1989
+15. Mai
+2007
 19. Juni
 1989
 19. Juni
@@ -4499,14 +4497,8 @@ Philippinen
 16. März
 4. Mai
 9. Juni
-27. Januar
-29. Juli
-13. Mai
 
 16. März
-19. Juni
-19. Juni
-19. Juni
 19. Juni
 19. Juni
 
@@ -4515,14 +4507,8 @@ Philippinen
 1998 B
 1983
 1983
-1982
-1987
-1981
 
 1998
-1989
-1989
-1989
 1989
 1989
 
@@ -4537,6 +4523,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Papua-Neuguinea
+Peru
+Philippinen
 Portugal
 Ruanda
 Russland
@@ -4567,8 +4556,17 @@ Uganda
 Venezuela*
 Vereinigte Arabische Emirate
 Vereinigtes Königreich
+Westafrikanische Wirtschaftsgemeinschaft
+Westafrikanische Wirtschafts- und
+Währungsunion
 Zentralafrikanische Republik
 
+27. Januar
+1982
+29. Juli
+1987
+13. Mai
+1981
 3. Juli
 1989
 23. März
@@ -4620,9 +4618,10 @@ Zentralafrikanische Republik
 26. April
 1983
 31. Dezember 1981
-2. August
-1983
 
+19. Juni
+19. Juni
+19. Juni
 3. Juli
 19. Juni
 19. Juni
@@ -4653,10 +4652,10 @@ Zentralafrikanische Republik
 19. Juni
 19. Juni
 19. Juni
-19. Juni
 
-*
-
+1989
+1989
+1989
 1989
 1989
 1989
@@ -4687,14 +4686,30 @@ Zentralafrikanische Republik
 1989
 1989
 1989
+
+1. Mai
+
+2009 B
+
+1. Mai
+
+2009
+
+9. Juni
+2. August
+
+2009 B
+1983
+
+9. Juni
+19. Juni
+
+2009
 1989
 
-Vorbehalte und Erklärungen siehe hiernach.
+*
 
-Die in Artikel 11 Absatz 1 Buchstabe a) vorgesehene Zahlungsmodalität wurde von
-folgenden Staaten gewählt:
-Japan
-Pakistan
+Vorbehalte und Erklärungen siehe hiernach.
 
 55
 
@@ -4702,6 +4717,10 @@ Pakistan
 
 Wirtschaftliche und technische Zusammenarbeit
 
+Die in Artikel 11 Absatz 1 Buchstabe a) vorgesehene Zahlungsmodalität wurde von
+folgenden Staaten gewählt:
+Japan
+Pakistan
 Die in Artikel 11 Absatz 1 Buchstabe b) vorgesehene Zahlungsmodalität wurde von
 folgenden Staaten gewählt:
 Währung
