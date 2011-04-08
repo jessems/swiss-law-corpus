@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.11"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.11/versions/148/show_as_json"
+version: "2011-04-09"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.11/versions/934/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20854"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Einführungsgesetz zu den Bundesgesetzen über die Berufsbildung und die Fachhoc
 
 (EG Berufsbildung)
 
-Vom 30. August 2001 (Stand 1. Januar 2011)
+Vom 30. August 2001 (Stand 9. April 2011)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf die Bundesgesetze über die Berufsbildung[^1] vom 19. April 1978 und die Fachhochschulen[^2] vom 6. Oktober 1995 sowie § 41 Bst. b der Kantonsverfassung[^3],
+gestützt auf Art. 66 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^1], auf Art. 1a des Bundesgesetzes über die Fachhochschulen vom 6. Oktober 1995[^2] sowie auf § 41 Bst. b der Kantonsverfassung[^3], \*
 
 beschliesst:
 
@@ -64,7 +64,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton fördert die tertiäre Bildung durch höhere Bildungsgänge und -einrichtungen, bei welchen höhere Berufsabschlüsse möglich sind.
 
-<sup>2</sup> Er führt eine Höhere Fachschule für Wirtschaft, eine Höhere Fachschule für Gesundheit und eine Höhere Fachschule für Technik und Gestaltung. \*
+<sup>2</sup> Er führt eine Höhere Fachschule am Kaufmännischen Berufsbildungszentrum (KBZ), am Gewerblich-Industriellen Bildungszentrum (GIBZ) und am Landwirtschaftlichen Bildungs- und Beratungszentrum Schluechthof (LBBZ). \*
 
 <sup>3</sup> Er beteiligt sich an der Zuger Techniker- und Informatikschule und am Fachhochschulinstitut für Finanzdienstleistungen Zug.
 
@@ -134,16 +134,20 @@ GS 27, 219
 | 28.08.2008 | 01.01.2009 | § 7 | totalrevidiert | GS 29, 933 |
 | 28.08.2008 | 01.01.2009 | § 8 | totalrevidiert | GS 29, 933 |
 | 26.08.2010 | 01.01.2011 | § 9 | aufgehoben | GS 30, 619 |
+| 27.01.2011 | 09.04.2011 | Ingress | geändert | GS 31, 93 |
+| 27.01.2011 | 09.04.2011 | § 4 Abs. 2 | geändert | GS 31, 93 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.08.2001 | 01.01.2002 | Erstfassung | GS 27, 219 |
+| Ingress | 27.01.2011 | 09.04.2011 | geändert | GS 31, 93 |
 | § 2 Abs. 1, d) | 30.03.2006 | 01.07.2006 | geändert | GS 28, 697 |
 | § 2 Abs. 1, f) | 30.03.2006 | 01.07.2006 | geändert | GS 28, 697 |
 | § 3 | 30.03.2006 | 01.07.2006 | Titel geändert | GS 28, 697 |
 | § 4 Abs. 2 | 30.03.2006 | 01.07.2006 | geändert | GS 28, 697 |
+| § 4 Abs. 2 | 27.01.2011 | 09.04.2011 | geändert | GS 31, 93 |
 | § 5 Abs. 2 | 30.03.2006 | 01.07.2006 | geändert | GS 28, 697 |
 | § 6 Abs. 5 | 02.06.2005 | 01.08.2006 | aufgehoben | GS 28, 415 |
 | § 7 | 28.08.2008 | 01.01.2009 | totalrevidiert | GS 29, 933 |
