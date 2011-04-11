@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49"
 title: "Loi sur la prostitution"
 lang: "fr"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/179721/fr"
+version: "2011-04-12"
+source: "https://www.lexfind.ch/tolv/179723/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31854"
 format: "pdf"
 ---
@@ -76,7 +76,7 @@ La personne responsable d'un salon doit remplir les conditions personnelles suiv
 a) être de nationalité suisse ou titulaire de l'autorisation nécessaire pour exercer une activité indépendante en Suisse;
 b) avoir l'exercice des droits civils;
 c) offrir, par ses antécédents et son comportement, toute garantie d'honorabilité et de solvabilité concernant la sphère d'activité envisagée;
-d) être au bénéfice de l'accord écrit du propriétaire ou des copropriétaires de l'immeuble pour y exploiter un salon;
+d) (1)
 e) ne pas avoir été responsable, au cours des 10 dernières années, d'un salon ou d'une agence d'escorte ayant fait l'objet d'une fermeture et d'une interdiction d'exploiter au sens
 des articles 14 et 21.
 Art. 11 Communications à l'autorité
@@ -128,8 +128,7 @@ La personne responsable d'une agence d'escorte doit remplir les conditions perso
 a) être de nationalité suisse ou titulaire de l'autorisation nécessaire pour exercer une activité indépendante en Suisse;
 b) avoir l'exercice des droits civils;
 c) offrir, par ses antécédents et son comportement, toute garantie d'honorabilité et de solvabilité concernant la sphère d'activité envisagée;
-d) être au bénéfice de l'accord écrit du propriétaire ou des copropriétaires de l'immeuble pour exploiter une agence d'escorte; l'autorité compétente peut toutefois renoncer à cette
-condition, notamment lorsque l'exploitant n'utilise pas de locaux professionnels ou commerciaux;
+d) (1)
 e) ne pas avoir été responsable, au cours des 10 dernières années, d'une agence d'escorte ou d'un salon ayant fait l'objet d'une fermeture et d'une interdiction d'exploiter au sens
 des articles 14 et 21.
 Art. 18 Communication à l'autorité
@@ -203,10 +202,76 @@ I 2 49
 
 L sur la prostitution
 
-Modification : néant
+Modifications :
+1. a. : 10/d, 17/d (ATF 2C_230/2010)
 
 Date d'adoption
-17.12.2009
 
 Entrée en vigueur
+
+17.12.2009
+
 01.05.2010
+
+12.04.2011
+
+12.04.2011
+
+RSG
+
+Intitulé
+
+G 3 03.03
+
+R sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)
+
+Date d'adoption
+
+Entrée en vigueur
+
+22.01.2003
+
+01.02.2003
+
+30.05.2006
+21.03.2007
+
+30.05.2006
+29.03.2007
+
+30.05.2007
+27.08.2008
+11.11.2008
+22.07.2009
+26.08.2009
+18.05.2010
+31.08.2010
+07.12.2010
+29.06.2011
+
+07.06.2007
+04.09.2008
+11.11.2008
+30.07.2009
+03.09.2009
+18.05.2010
+31.08.2010
+16.12.2010
+07.07.2011
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (2, 34)
+2. n. : 2/3, 20/3, 29/4;
+n.t. : cons., 2/1, 3/3, 14/1, 20/2, 26, 30;
+a. : 32, 35
+3. n. : 37A; n.t. : cons.
+4. n.t. : 14/2f, 20 (note), 20/1, 20/2
+5. n.t. : rectification selon 7C/1, B 2 05 (2/1b 2°, 2/1b 8°, 14/1, 17/3, 19/2, 29/4)
+6. n.t. : 2/3, 17/3, 19/2
+7. n.t. : 19/1a; a. : 19/1b (d. : 19/1c >> 19/1b)
+8. n.t. : rectification selon 7C/1, B 2 05 (2/1a 1°, 2/1a 2°, 2/1a 3°, 34/3)
+9. n.t. : rectification selon 7C/1, B 2 05 (2/1b 2°, 2/3, 14/1, 17/3, 19/2, 29/4)
+10. n.t. : 2/1b 8°, 20/2, 20/3
+11. n. : (d. : 5°-6°cons. >> 6°-7°cons.) 5°cons.;
+n.t. : 29/1, 36;
+a. : 2/1a 4° (d. : 2/1a 5° >> 2/1a 4°), 37A
