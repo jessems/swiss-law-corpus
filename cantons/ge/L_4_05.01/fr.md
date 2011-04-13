@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.01"
 title: "Règlement général d'exécution de la loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/172242/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/172244/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31125"
 format: "pdf"
 ---
@@ -52,8 +52,8 @@ d) de l’article 26 de la loi lorsque les objets mobiliers constituent des arch
 
 Section 2 Commission des monuments, de la nature et des sites
 Art. 3 Organisation
-1 La commission des monuments, de la nature et des sites (ci-après : commission) comporte 3 sous-commissions dont les membres sont désignés par le Conseil d’Etat sur proposition
-de la commission plénière :
+1 La commission des monuments, de la nature et des sites (ci-après : la commission) comporte 3 sous-commissions dont les membres sont désignés par le Conseil d’Etat sur
+proposition de la commission plénière :
 a) une sous-commission architecture;
 b) une sous-commission monuments et antiquités;
 c) une sous-commission nature et sites,
@@ -130,8 +130,8 @@ d) de délivrer les autorisations de sa compétence;
 e) d'assurer la protection des espèces rares et menacées, ainsi que le maintien de leur diversité génétique, en validant les listes rouges cantonales répertoriant les espèces rares
 et menacées de la flore;
 f) d'assurer la liaison avec la Confédération, les commissions officielles et institutions concernées par la conservation de la nature et du paysage;
-g) d'ordonner, en application de l'article 14, alinéa 5, de l'ordonnance sur la protection de la nature et du paysage, du 16 février 1991, à titre provisionnel, les mesures
-conservatoires nécessaires pour assurer la protection des biotopes dignes de protection et des espèces figurant à l'article 20 de l'ordonnance;
+g) d'ordonner, en application de l'article 14, alinéa 5, de l'ordonnance fédérale sur la protection de la nature et du paysage, du 16 février 1991, à titre provisionnel, les mesures
+conservatoires nécessaires pour assurer la protection des biotopes dignes de protection et des espèces figurant à l'article 20 de l'ordonnance fédérale;
 h) d'encourager la prise en compte des biotopes dignes de protection dans le cadre de la gestion agricole, forestière, des espaces verts et des aménagements extérieurs en
 milieu urbain, ainsi que la plantation d'arbres et de haies.
 Art. 12 Mesures conservatoires
@@ -146,8 +146,8 @@ département, qui assure les liaisons avec les autorités, services ou organisme
 Art. 14 Notifications
 1 Les notifications et communications officielles aux propriétaires, prescrites par la loi, sont faites par lettre recommandée.
 2 Les propriétaires d’immeubles ou titulaires de droits domiciliés en dehors du canton ne peuvent invoquer le défaut de réception de l’avis s’ils n’ont pas de mandataire à Genève.
-Art. 15(2) Computation des délais
-Les dispositions des articles 29 et 31 à 34 de la loi de procédure civile, du 10 avril 1987, relatives à la computation des délais sont applicables.
+Art. 15(23) Computation des délais
+Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, relatives à la computation des délais sont applicables.
 
 Section 2 Inventaire
 Art. 16 Proposition
@@ -393,8 +393,10 @@ Entrée en vigueur
 01.06.2010
 
 18.05.2010
+06.04.2011
 
 18.05.2010
+14.04.2011
 
 Modifications :
 1. n.t. : 5/2d, 21/1 phr. 1, 22-23
@@ -425,3 +427,4 @@ a. : 5/2f, 5/2i phr. 2, 20/2
 n.t. : 39B/4, 39B/5;
 a. : 4/2, 4/5, 8
 22. n.t. : rectification selon 7C/1, B 2 05 (1/a, 2 (note), 2, 31/1)
+23. n.t. : 15
