@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.24"
 title: "Règlement du centre éducatif de détention et d'observation de la Clairière"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/173826/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/173827/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31277"
 format: "pdf"
 ---
@@ -19,15 +19,13 @@ Tableau historique
 du 3 novembre 2004
 (Entrée en vigueur : 11 novembre 2004)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu les règles des Nations Unies pour la protection des mineurs privés de liberté, adoptées par l'Assemblée générale dans sa résolution 45/113 du 14 décembre 1990;
-vu les articles 82 à 99 et 369 et suivants du code pénal suisse, du 21 décembre 1937;
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu les règles des Nations Unies pour la protection des mineurs privés de liberté, adoptées par l’Assemblée générale dans sa résolution 45/113 du 14 décembre 1990;
+vu la loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003;
 vu les articles 307 et suivants et 314a du code civil suisse, du 10 décembre 1907;
-vu l'article 12, alinéa 1, de la constitution de la République et canton de Genève, du 24 mai 1847;
-vu les articles 5, alinéa 2, 25, 27, 44 de la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973;
+vu l’article 12 de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu l’article 1, lettre a, du règlement sur la surveillance des mineurs, du 25 mai 1945;
-vu les articles 1 et 14 de la loi sur l’exécution des peines, la libération conditionnelle et le patronage des détenus libérés, du 22 novembre 1941;
-vu les articles 11 et 12 du règlement de l’institut universitaire de médecine légale, du 18 juillet 1984;
+vu les articles 11 et 12 du règlement de l’institut universitaire de médecine légale, du 18 juillet 1984, (3)
 arrête :
 
 Titre I Dispositions générales
@@ -40,11 +38,11 @@ d) les réintégrations après octroi d'une libération conditionnelle,
 e) les révocations de sursis,
 f) l'exécution des courtes peines de détention,
 g) à titre exceptionnel, les placements civils ordonnés par le Tribunal tutélaire en matière de privation de liberté à des fins d'assistance.
-2 L'établissement accueille également des enfants âgés de moins de 15 ans placés par le Tribunal de la jeunesse, pour une mise en observation, conformément à l’article 5, alinéa 2,
-de la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973.
-Art. 2 But de l’établissement
-L'établissement assure l'exécution des décisions prises par le Tribunal de la jeunesse et le Tribunal tutélaire. Il applique un concept de prise en charge éducative adapté à la nature et à
-la durée du placement.
+2 Il accueille également des enfants âgés de moins de 15 ans placés par le Tribunal des mineurs, pour une observation, conformément à l’article 9 de la loi fédérale régissant la
+condition pénale des mineurs, du 20 juin 2003.(3)
+Art. 2 (3) But de l’établissement
+L'établissement assure l'exécution des décisions prises par le Tribunal des mineurs et le Tribunal tutélaire. Il applique un concept de prise en charge éducative adapté à la nature et à la
+durée du placement.
 Art. 3 Définition
 A moins que cela ne soit expressément précisé, on entend par mineur, au sens du présent règlement, tant les adolescents, garçons et filles, que les enfants, garçons et filles, âgés de
 moins de 15 ans.
@@ -61,7 +59,7 @@ règlement sur l’organisation et le personnel de la prison, du 30 septembre 19
 4 L'établissement dispose des structures et des moyens nécessaires à l'obtention de la subvention au sens de la loi fédérale sur les prestations de la Confédération dans le domaine
 de l'exécution des peines et mesures, du 5 octobre 1984.
 Art. 6 Autorités de placement
-1 Le Tribunal de la jeunesse est l’autorité de placement en matière pénale.
+1 Le Tribunal des mineurs est l’autorité de placement en matière pénale. (3)
 2 Le Tribunal tutélaire est l’autorité de placement pour les privations de liberté à des fins d’assistance.
 3 La détention consécutive au mandat d'amener est ordonnée par le juge ou l'officier de police.
 4 Les offices des mineurs des autres cantons peuvent également ordonner des placements, avec l'accord du directeur de l'établissement.
@@ -93,8 +91,8 @@ Art. 13 Horaires
 La direction de l'établissement fixe l’horaire des activités éducatives, des repas, des visites, des activités physiques et des promenades.
 
 Titre II Régime de l'enfermement
-
 Chapitre I Principe
+
 Art. 14 Régime ordinaire et exception
 1 L'établissement applique un régime d'enfermement différencié en fonction de la nature du placement défini à l'article 1.
 2 Les dispositions des articles 15 à 43 constituent le régime d'enfermement ordinaire.
@@ -173,9 +171,9 @@ psychiatriques, du 7 décembre 1979 et son règlement d’exécution, du 20 avri
 5 L’hospitalisation d’un mineur âgé de moins de 15 ans dans une unité carcérale psychiatrique est réservée.
 Art. 28 Frais médicaux
 1 Dans la mesure où ils ne sont pas couverts par l'assurance-maladie du mineur, les frais hospitaliers, médicaux, dentaires et pharmaceutiques sont supportés par ses parents ou ses
-
 représentants légaux, dans le cadre de leur obligation d'entretien selon les dispositions du code civil, lorsque leur situation de fortune ou de revenu le permet. A défaut, l'autorité de
 placement les prend à sa charge.
+
 2 La prise en charge des coûts des prestations médicales en faveur des mineurs non soumis au droit fédéral (LAMal) est supportée par ses parents ou ses représentants légaux, dans
 le cadre de leur obligation d’entretien selon les dispositions du code civil, lorsque leur situation de fortune ou de revenu le permet. A défaut, l’autorité de placement les prend à sa
 charge.
@@ -250,8 +248,8 @@ Les mineurs doivent observer les dispositions du présent règlement, les ordres
 Art. 46 Attitude des mineurs
 En toute circonstance, les mineurs doivent observer une attitude correcte à l’égard du personnel de l'établissement, des autres personnes placées et des tiers.
 Art. 47 Respect de la tranquillité
-
 Il est strictement interdit de communiquer en criant à travers les fenêtres.
+
 Art. 48 Actes prohibés
 1 Peuvent faire l'objet de sanctions disciplinaires les infractions au règlement de l'établissement, aux directives complémentaires ou aux instructions de la direction lorsqu'elles
 compromettent l'ordre à l'intérieur de l'établissement ainsi que la tranquillité des alentours de l'établissement.
@@ -280,18 +278,18 @@ Art. 50 Principes
 Art. 51 Autorités compétentes
 1 Le directeur de l'établissement est compétent pour prononcer les sanctions prévues à l'article 53, alinéa 1, lettres a à e.
 2 Le directeur du service des établissements de détention et des peines alternatives (1) est compétent pour prononcer les sanctions prévues à l'article 53, alinéa 1, lettre f.
-3 La compétence attribuée par l'article 44 de la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973, au Tribunal de la jeunesse est réservée.
+3 Les compétences du Tribunal des mineurs sont réservées. (3)
 Art. 52 Procédure
 1 Les faits donnant lieu à une sanction disciplinaire font l'objet d'un rapport écrit adressé à la direction de l'établissement. Une copie du rapport est transmise à l'autorité de placement.
 2 Avant le prononcé de la sanction, le mineur doit être informé des faits qui lui sont reprochés et être entendu.
 3 La décision est notifiée par écrit au mineur et à son représentant légal.
 Art. 53 Sanctions disciplinaires
 1 Les sanctions sont les suivantes :
-a) l'avertissement écrit,
-b) la suppression de moments de prise en charge communautaire tels que les repas, les soirées, les loisirs et les ateliers, pour une durée de 1 à 5 jours,
-c) le confinement en cellule avec ou sans prise en charge individuelle pour une durée de 2 à 48 heures,
-d) la mise en cellule d’isolement avec prise en charge individuelle pour une durée de 12 à 48 heures,
-e) la mise en cellule d’isolement sans prise en charge individuelle pour un durée de 12 à 48 heures.
+a) l'avertissement écrit;
+b) la suppression de moments de prise en charge communautaire tels que les repas, les soirées, les loisirs et les ateliers, pour une durée de 1 à 5 jours;
+c) le confinement en cellule avec ou sans prise en charge individuelle pour une durée de 2 à 48 heures;
+d) la mise en cellule d’isolement avec prise en charge individuelle pour une durée de 12 à 48 heures;
+e) la mise en cellule d’isolement sans prise en charge individuelle pour un durée de 12 à 48 heures;
 f) sur proposition du directeur de l’établissement, le confinement en cellule ou la mise en cellule d’isolement avec ou sans prise en charge individuelle pour une durée de 5 jours
 au plus.
 2 Demeure réservée l’application des lois pénales en cas de crime, délit ou contravention.
@@ -322,9 +320,9 @@ Art. 59 Prescription de la sanction proprement dite
 L'exécution d'une sanction disciplinaire se prescrit par trois mois à compter de sa notification.
 
 Chapitre V Recours
-Art. 60 Droit de recours
-Les mineurs concernés peuvent former un recours auprès du Tribunal administratif contre toute sanction prononcée par le directeur de l’établissement, respectivement par le directeur
-du service des établissements de détention et des peines alternatives(1) dans les 30 jours suivant la notification.
+Art. 60(3) Droit de recours
+Les mineurs concernés peuvent former un recours auprès de la chambre administrative de la Cour de justice contre toute sanction prononcée par le directeur de l’établissement,
+respectivement par le directeur du service des établissements de détention et des peines alternatives dans les 30 jours suivant la notification.
 
 Titre IV Dispositions finales et transitoires
 Art. 61 Instructions complémentaires
@@ -350,8 +348,14 @@ Entrée en vigueur
 11.11.2004
 
 11.11.2008
+01.01.2011
+06.04.2011
 
 11.11.2008
+01.01.2011
+14.04.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (5/2, 11/1, 42/3, 51/2, 53/3, 60, 61)
+2. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2, 6/1, 60)
+3. n.t. : cons., 1/2, 2, 6/1, 51/3, 60
