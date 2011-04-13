@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.04"
 title: "Règlement instituant une commission de réexamen en matière d'évaluation des fonctions"
 lang: "fr"
-version: "2005-05-12"
-source: "https://www.lexfind.ch/tolv/175872/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/175873/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31461"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 7 avril 1982
 (Entrée en vigueur : 17 avril 1982)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Commission de réexamen
@@ -37,8 +37,8 @@ Art. 2 Composition
 président à son tour.(3)
 5 Le département des finances assure le secrétariat de la commission. (3)
 6 Le président convoque la commission en fonction des dossiers à traiter et prend toutes les dispositions nécessaires au bon fonctionnement de celle-ci. (3)
-Art. 3 Récusation
-Les dispositions de la loi sur l’organisation judiciaire, du 22 novembre 1941, concernant la récusation des juges s’appliquent par analogie aux membres de la commission.
+Art. 3 (6) Récusation
+L’article 15 de la loi sur la procédure administrative, du 12 septembre 1985, s’applique aux membres de la commission.
 
 Chapitre III Opposition
 Art. 4 Objet
@@ -118,10 +118,12 @@ Entrée en vigueur
 06.12.2000
 06.11.2002
 04.05.2005
+06.04.2011
 
 01.01.2001
 09.11.2002
 12.05.2005
+14.04.2011
 
 Modifications :
 1. n. : (d. : 2/3 >> 2/4) 2/3;
@@ -132,3 +134,4 @@ n.t. : 2/2-4, 9/2-3, 11/3-4
 3. n. : (d. : 2/3-5 >> 2/4-6) 2/3; n.t. : 2/2, 10A
 4. n.t. : 1/2, 5
 5. n.t. : 1/2
+6. n.t. : 3
