@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 15.01"
 title: "Règlement d’application de la loi concernant la Chambre des relations collectives de travail"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/173667/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/173668/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31262"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Art. 4 Conciliation
 3 La chambre cherche à concilier les parties. Elle peut tenter autant d’essais de conciliation qu’elle le juge nécessaire.
 Art. 5 Administration des preuves
 1 La chambre peut, à la demande des parties ou de sa propre initiative, entendre des témoins ou recourir à l’administration d’autres preuves à tous les stades de la procédure.
-2 Les dispositions de la loi sur la juridiction des prud’hommes, du 21 juin 1990, en matière d’administration des preuves sont applicables par analogie.
+2 Au surplus, les dispositions du code de procédure civile, du 19 décembre 2008, sont applicables. (5)
 Art. 6 Transaction
 1 A moins que les parties ne s’entendent entre elles, la chambre émet une proposition et invite les intéressés à se prononcer.
 2 Une acceptation partielle vaut refus.
@@ -163,14 +163,17 @@ Entrée en vigueur
 28.02.2006
 31.08.2010
 01.01.2011
+06.04.2011
 
 03.03.2005
 28.02.2006
 31.08.2010
 01.01.2011
+14.04.2011
 
 Modifications :
 1. n. : 20A; n.t. : 20
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
 3. n.t. : rectification selon 7C/1, B 2 05 (19/3)
 4. n.t. : rectification selon 7C/1, B 2 05 (8/1, 12/1, 18/1)
+5. n.t. : 5/2
