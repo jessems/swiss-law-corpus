@@ -1,17 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "E 3 10.03"
-title: "Règlement relatif au brevet de président ou conciliateur de la juridiction des prud’hommes"
+title: "Règlement relatif au brevet de président du Tribunal des prud’hommes"
 lang: "fr"
-version: "2001-11-15"
-source: "https://www.lexfind.ch/tolv/177841/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/177842/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31645"
 format: "pdf"
 ---
 
-Règlement relatif au brevet de président ou
-conciliateur de la juridiction des prud’hommes
-(RBJP)
+Règlement relatif au brevet de président du
+Tribunal des prud’hommes(1)
+(RBTPH)
 
 E 3 10.03
 
@@ -20,17 +20,16 @@ du 7 novembre 2001
 (Entrée en vigueur : 15 novembre 2001)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 6, alinéa 4, et 18, alinéa 2, de la loi sur la juridiction des prud’hommes (juridiction du travail), du 25 février 1999;
-vu l’article 75A, alinéa 4, lettre d, de la loi sur l’organisation judiciaire, du 22 novembre 1941,
+vu l’article 6, alinéa 4, de la loi sur le Tribunal des prud’hommes, du 11 février 2010, (1)
 arrête :
 
 Chapitre I Enseignement
 Art. 1 Matières
-La formation spécifique prévue aux articles 6, alinéa 4, et 18, alinéa 2, de la loi sur la juridiction des prud’hommes, du 25 février 1999, porte sur les matières suivantes :
+La formation spécifique prévue à l’article 6, alinéa 4, de la loi sur le Tribunal des prud’hommes, du 11 février 2010, porte sur les matières suivantes : (1)
 a) introduction au droit et à la partie générale du code des obligations;
 b) contrat de travail;
 c) conventions collectives de travail;
-d) loi sur la juridiction des prud’hommes et principes généraux de procédure civile;
+d) loi sur le Tribunal des prud’hommes, du 11 février 2010, et principes généraux de procédure civile; (1)
 e) lois spéciales touchant au domaine du travail;
 f) protection des travailleurs.
 Art. 2 Cours
@@ -41,9 +40,9 @@ Art. 2 Cours
 
 Chapitre II Commission d’examens
 Art. 3 Composition
-1 La commission d’examens (ci-après : la commission) est présidée par le président de la Cour d’appel de la juridiction des prud’hommes, qui en fait partie de droit ou un membre
-désigné par lui. Elle se compose en outre de 7 membres et 6 suppléants, juges, anciens juges, professeurs à l’université ou avocats au barreau, nommés tous les 4 ans par le Conseil
-d’Etat sur proposition de la commission de gestion du pouvoir judiciaire.
+1 La commission d’examens (ci-après : la commission) est présidée par le président de la Cour de justice ou un membre désigné par lui, qui en fait partie de droit. Elle se compose en
+outre de 7 membres et 6 suppléants, juges, anciens juges, professeurs à l’université ou avocats au barreau, nommés tous les 4 ans par le Conseil d’Etat sur proposition de la
+commission de gestion du pouvoir judiciaire.(1)
 2 Les membres de la commission reçoivent une indemnité.
 3 Le secrétariat de la commission est rattaché au secrétariat général du pouvoir judiciaire.
 Art. 4 Organisation
@@ -70,7 +69,7 @@ Le candidat qui n’est pas reçu peut se représenter 2 fois. Après le troisi�
 Art. 10 Procès-verbal
 Le résultat de l’examen est consigné dans un procès-verbal conservé par le secrétariat de la commission.
 Art. 11 Recours
-1 Le Tribunal administratif connaît des recours contre les décisions de la commission portant sur le résultat de l’examen.
+1 La chambre administrative de la Cour de justice connaît des recours contre les décisions de la commission portant sur le résultat de l’examen. (1)
 2 Le recours peut être formé pour violation du droit.
 
 Chapitre IV Délivrance du brevet
@@ -87,12 +86,20 @@ Intitulé
 
 E 3 10.03
 
-R relatif au brevet de président ou conciliateur de la juridiction des prud'hommes
-
-Modification : néant
+R relatif au brevet de président du Tribunal des prud'hommes
 
 Date d'adoption
-07.11.2001
 
 Entrée en vigueur
+
+07.11.2001
+
 15.11.2001
+
+06.04.2011
+
+14.04.2011
+
+Modifications :
+1. n.t. : intitulé du règlement, 1°cons., 1 phr. 1, 1/d, 3/1, 11/1;
+a. : 2°cons.
