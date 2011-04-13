@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 80.04"
 title: "Règlement d’application de diverses dispositions fiscales fédérales"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/172779/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/172781/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31175"
 format: "pdf"
 ---
@@ -115,10 +115,10 @@ b) sur les impôts communaux perçus sur le revenu et la fortune des personnes p
 Art. 17(4) Remboursements
 L’impôt anticipé excédant les impôts sur lesquels se fait l’imputation est remboursé en espèces.
 
-Chapitre IIA(23) Ordonnances sur les redevances dans le trafic routier
+Chapitre IIA(23) Ordonnances fédérales sur les redevances dans le trafic routier
 Section 1(23) Redevance pour le trafic des poids lourds
-(Loi fédérale concernant une redevance sur le trafic des poids lourds liée aux prestations, du 19 décembre 1997 (ci-après : LRPL), et ordonnance concernant une redevance sur le trafic
-des poids lourds liée aux prestations, du 6 mars 2000 (ci-après : ORPL))
+(Loi fédérale concernant une redevance sur le trafic des poids lourds liée aux prestations, du 19 décembre 1997 (ci-après : LRPL), et ordonnance fédérale concernant une redevance
+sur le trafic des poids lourds liée aux prestations, du 6 mars 2000 (ci-après : ORPL))
 Art. 17A(23) Autorité compétente
 Le département de la sécurité, de la police et de l’environnement (28) (ci‑après : département) est chargé de l’exécution de la LRPL et de l’ORPL, dans la mesure où celle-ci incombe au
 canton.
@@ -132,18 +132,19 @@ Art. 17C(23) Réclamation et recours
 2 La réclamation est adressée au département, par écrit, sur papier libre, avec indication des motifs et, s’il y a lieu, dépôt des pièces justificatives, dans un délai de 30 jours à compter
 de la remise du bordereau ou de la communication de la décision.
 3 Conformément à l’article 23, alinéa 1, LRPL, la décision sur réclamation peut faire l’objet d’un recours auprès de la Direction générale des douanes dans un délai de 30 jours.
-Art. 17D(23) Poursuite pénale
-Dans les cas où la poursuite et le jugement des infractions visées aux articles 20 et 21, LRPL, incombent au canton, le code de procédure pénale, du 29 septembre 1977, et la loi sur
-l’organisation judiciaire, du 22 novembre 1941, sont applicables.
+Art. 17D(30) Poursuite pénale
+Dans les cas où la poursuite et le jugement des infractions visées aux articles 20 et 21, LRPL, incombent au canton, le code de procédure pénale suisse, du 5 octobre 2007, et la loi sur
+l’organisation judiciaire, du 26 septembre 2010, sont applicables.
 
-Section 2(23) Ordonnance pour l’utilisation des routes nationales
-(Ordonnance relative à une redevance pour l’utilisation des routes nationales, du 26 octobre 1994, ci-après : ordonnance pour l’utilisation des routes nationales)
+Section 2(23) Ordonnance fédérale pour l’utilisation des routes nationales
+(Ordonnance fédérale relative à une redevance pour l’utilisation des routes nationales, du 26 octobre 1994, ci-après : ordonnance fédérale pour l’utilisation des routes nationales)
 Art. 17E (23) Réclamation et recours
-1 Tout contribuable peut formuler une réclamation auprès du département contre les décisions cantonales prises en application de l’ordonnance pour l’utilisation des routes nationales.
+1 Tout contribuable peut formuler une réclamation auprès du département contre les décisions cantonales prises en application de l’ordonnance fédérale pour l’utilisation des routes
+nationales.
 2 La réclamation est adressée au département, par écrit, sur papier libre, avec indication des motifs et, s’il y a lieu, dépôt des pièces justificatives, dans un délai de 30 jours à compter
 de la remise du bordereau ou de la communication de la décision.
-3 Conformément à l’article 8, alinéa 1, de l’ordonnance pour l’utilisation des routes nationales, la décision sur réclamation peut faire l’objet d’un recours auprès de la Direction générale
-des douanes dans un délai de 30 jours.
+3 Conformément à l’article 8, alinéa 1, de l’ordonnance fédérale pour l’utilisation des routes nationales, la décision sur réclamation peut faire l’objet d’un recours auprès de la Direction
+générale des douanes dans un délai de 30 jours.
 
 Chapitre III(4) Conventions internationales
 Art. 18(22) Retenue d’impôt USA
@@ -243,6 +244,7 @@ Entrée en vigueur
 15.12.2008
 18.05.2010
 01.01.2011
+06.04.2011
 
 28.02.2006
 11.11.2008
@@ -250,6 +252,7 @@ Entrée en vigueur
 01.01.2009
 18.05.2010
 01.01.2011
+14.04.2011
 
 a. approuvé par le département fédéral des finances et des douanes le 24.09.1959
 Modifications :
@@ -285,3 +288,4 @@ n.t. : chap. IIA, 17A-17D
 27. n. : 15/2; n.t. : 5/1, 15/1
 28. n.t. : rectification selon 7C/1, B 2 05 (17A)
 29. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/2, 8, 9/2, 15/1)
+30. n.t. : 17D
