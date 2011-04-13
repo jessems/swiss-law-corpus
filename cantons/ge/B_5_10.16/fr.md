@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2011-03-15"
-source: "https://www.lexfind.ch/tolv/172506/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/172508/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 10 octobre 2001
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les hautes écoles spécialisées, du 6 octobre 1995;
-vu l'ordonnance relative à la création et à la gestion des hautes écoles spécialisées, du 11 septembre 1996;
+vu l'ordonnance fédérale relative à la création et à la gestion des hautes écoles spécialisées, du 11 septembre 1996;
 vu le concordat intercantonal créant une Haute école spécialisées de Suisse occidentale, du 9 janvier 1997;
 vu la convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande, du 6 juillet 2001;
 vu l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février 1993;
@@ -414,10 +414,7 @@ Art. 37(14) Traitement initial – enseignement professionnel ou artistique spé
 Exigence d’une expérience professionnelle ou artistique dans le domaine d’enseignement concerné
 
 Le tableau ci-après fixe le traitement initial, selon l'expérience professionnelle ou artistique acquise, sous réserve de l'article 36, alinéa 3, du présent règlement.
-Années d'expérience professionnelle ou artistique après l'obtention du diplôme HES ou équivalent
-
-Position dans la classe de traitement
-
+Années d'expérience professionnelle ou artistique après l'obtention du diplôme HES ou équivalent Position dans la classe de traitement
 3
 
 0
@@ -680,12 +677,7 @@ Art. 56 Remise des pièces
 ainsi que les prestations sociales.
 2 Chaque membre du corps enseignant reçoit tout document pouvant lui être utile pour l’accomplissement de sa tâche. (1)
 Art. 57(10)
-Art. 58 Egalité entre femmes et hommes
-1 Les litiges relatifs à des discriminations au sens de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, sont soumis à l’essai préalable de conciliation,
-conformément à la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998.
-2 Les dispositions de la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998, sont applicables pour le surplus.
-3 En cas de non-conciliation, le demandeur peut recourir auprès du Tribunal administratif dans les 30 jours qui suivent l'échec de la tentative de conciliation, selon l'article 67, alinéas 1
-à 3, du présent règlement.(16)
+Art. 58(26)
 Art. 59 Maintien du salaire en cas de maladie professionnelle
 Les maladies professionnelles à caractère temporaire, d’origine physique ou mentale, ne peuvent conduire à la suppression ou à la diminution du salaire, dans les limites des articles 46
 et 51 du présent règlement.
@@ -713,12 +705,12 @@ services mettent des panneaux à disposition des organisations.
 Art. 63 Respect de la vie privée
 Le respect par l’employeur de la vie privée des membres du corps enseignant est garanti.
 Art. 63A(9) Entretien de service
-
 1 Un entretien de service entre le membre du personnel enseignant HES et son supérieur hiérarchique a pour objet les manquements aux devoirs du personnel.
 2 Le membre du personnel peut se faire accompagner d'une personne de son choix. Il peut demander qu’un responsable des ressources humaines soit présent.
 3 La convocation doit parvenir au membre du personnel 14 jours avant l'entretien. Ce délai peut être réduit lorsque l'entretien a pour objet une infraction aux devoirs du personnel. (25)
 4 La convocation précise la nature, le motif de l’entretien et les personnes présentes pour l'employeur. Elle rappelle le droit de se faire accompagner.
 5 A la demande d'un des participants, un compte rendu d'entretien est établi dans les 7 jours. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le
+
 membre du personnel dans un délai de 14 jours, dès réception du compte rendu de l'entretien de service.(25)
 Procédure écrite
 
@@ -738,15 +730,15 @@ Art. 66 Certificat
 la demande expresse du membre du corps enseignant, le certificat ne porte que sur la nature et la durée du travail.
 2 Il peut recourir contre les décisions relatives à un certificat de travail le concernant conformément à l’article 67, alinéas 1 à 4, du présent règlement.
 Art. 67(16) Recours
-1 Dans les cas prévus aux articles 48, alinéa 1, lettres b et c, 49, alinéa 1, 50 à 53, 58, alinéa 3, 66 et 82, le membre du corps enseignant a le droit de recourir dans les 30 jours contre
-la décision prise à son égard auprès du Tribunal administratif.
-2 Le recours est déposé au greffe de la chambre administrative du Tribunal administratif.
+1 Dans les cas prévus aux articles 48, alinéa 1, lettres b et c, 50 à 53, 66 et 82, le membre du corps enseignant a le droit de recourir dans les 30 jours contre la décision prise à son
+égard auprès de la chambre administrative de la Cour de justice. (26)
+2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice. (26)
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du corps enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
-décision sur recours ouvre la voie de recours au Tribunal administratif dans les 30 jours dès sa communication.
+décision sur recours ouvre la voie de recours à la chambre administrative de la Cour de justice dans les 30 jours dès sa communication.(26)
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 du présent article peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur
 communication.
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours au Tribunal administratif dans les 30 jours dès sa communication.
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice dans les 30 jours dès sa communication. (26)
 Art. 67A(9) Proposition de réintégration faite par l'autorité de recours
 1 Lorsque l'autorité de recours retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit, elle peut proposer à l'autorité compétente
 la réintégration.
@@ -795,11 +787,11 @@ g) l’affiliation à la caisse de prévoyance du personnel.
 Art. 74(1) Période probatoire et formation didactique
 1 Pour la ou le professeur HES, la ou le chargé de cours HES et la ou le chargé d'enseignement HES, la période probatoire est en principe de 2 ans. Elle fait l'objet d'une analyse
 annuelle des prestations par la direction qui tient compte des avis exprimés, conformément aux dispositions fédérales et/ou intercantonales en matière de gestion de qualité et
-
 d'évaluation interne. La période probatoire peut être raccourcie ou prolongée d'une année au plus. (7)
 2 La ou le professeur HES, la ou le chargé de cours HES et la ou le chargé d'enseignement HES peuvent accomplir, durant la période probatoire en emploi, la formation didactique
 exigée selon les dispositions prévues par les instances fédérales et intercantonales.
 Art. 75 Renouvellement
+
 1 L’engagement de la ou du professeur HES, de la ou du chargé de cours HES ou de la ou du chargé d’enseignement HES est renouvelé d’année en année, sous réserve d’un
 engagement portant sur une durée déterminée inférieure à une année académique. Le renouvellement de l'engagement de la ou du professeur invité HES selon l’article 91 du présent
 règlement demeure réservé.(1)
@@ -882,12 +874,12 @@ Enseignement
 du corps enseignant, y compris ceux d’autres établissements HES.
 4 Il participe au choix des méthodes d’évaluation et à leur mise en oeuvre.
 5 Il participe à l’élaboration et à la mise en œuvre des mesures de la gestion de qualité et contribue, en particulier par ses suggestions, à l’amélioration des prestations d’enseignement
-
 aux étudiantes et étudiants et au suivi de leur formation dans l’optique de leur réussite.
 Recherche
 
 6 Il assure la responsabilité de projets de recherche appliquée-développement et de transfert de technologies, respectivement de recherche fondamentale et d’expérimentation dans les
 domaines artistiques.
+
 Art. 85 Autres caractéristiques liées à la fonction
 1 La ou le professeur HES exerce son activité principale dans une école genevoise HES.
 2 Il est rattaché, sur le plan administratif, à une école genevoise HES.
@@ -963,12 +955,12 @@ Art. 91 Autres caractéristiques liées à la fonction
 
 Chapitre V(17) Professeure ou professeur HES honoraire
 Art. 91A(17) Professeure ou professeur HES honoraire
-
 1 La directrice ou le directeur d’école, d’entente avec la direction générale de la Haute Ecole de Genève, peut proposer à la professeure ou au professeur HES qui prend sa retraite ou
 quitte ses fonctions à la HES-SO Genève, le titre de professeure ou professeur HES honoraire, si elle ou il a apporté une contribution exceptionnelle au rayonnement de la HES-SO
 Genève.
 2 La directrice générale ou le directeur général propose à la conseillère ou au conseiller d’Etat chargé du département (19) la désignation au titre de professeure ou professeur HES
 honoraire.
+
 3 La directrice ou le directeur d’école peut autoriser les professeures et professeurs HES honoraires à dispenser des enseignements pour autant qu’ils ne puissent pas être accomplis
 par une professeure ou un professeur HES de l’école.
 4 La directrice ou le directeur d’école, d’entente avec la direction générale de la Haute Ecole de Genève, peut autoriser, à titre exceptionnel, les professeures et professeurs HES
@@ -1049,6 +1041,7 @@ Chapitre V(13) Adjointe ou adjoint scientifique
 Art. 100 Responsabilités
 1 L’adjointe ou l’adjoint scientifique HES effectue des recherches scientifiques ou artistiques originales dans un domaine hautement spécialisé. (1)
 2 A cet effet, il peut être chargé d’un projet de recherche sur délégation d’une ou d’un professeur HES et être amené à encadrer des assistantes et assistants de recherche HES .
+
 3 Il participe à des activités d’enseignement dans son domaine de spécialisation, en particulier pour les cours et études postgrades.
 Art. 101 Autres caractéristiques liées à la fonction
 1 L’adjointe ou l’adjoint scientifique HES est un professionnel ou un artiste expérimenté qui s’est spécialisé dans un domaine particulier, en principe par le biais de cours ou études
@@ -1121,11 +1114,11 @@ représentants du corps enseignant, dont 6 choisis parmi le corps professoral et
 3 La commission s’organise librement. Pour des raisons d'efficacité, elle peut, en particulier, créer des sous-commissions présidées par l’un de ses membres et recourir au service
 d’autres personnes en qualité d’experts.(2)
 4 Le secrétariat de la commission est assuré par la direction générale de la Haute Ecole de Genève. (2)
-
 Art. 105 Durée, désignation, élection
 1 La commission paritaire est constituée pour une durée de 4 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonction le 1 er mars suivant.(2)
 2 Sur proposition du département, le Conseil d’Etat nomme par arrêté les membres de la commission paritaire.
 3 La nomination des représentantes et représentants du corps enseignant est faite sur proposition commune des associations ou fédération d'associations professionnelles concernées
+
 qui veillent, de manière concertée, à une représentation équitable des écoles HES ainsi que des deux sexes.(2)
 4 La commission paritaire se réunit au moins une fois par trimestre sur convocation de la présidente ou du président ou en tout temps sur demande de la moitié de ses membres.
 
@@ -1227,6 +1220,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 23. n.t. : rectification selon 7C/1, B 2 05 (35/1, 39/2, 83/7)
 24. n. : 33/8, 33/9
 25. n. : 63A/6, 63A/7; n.t. : 63A/3, 63A/5
+26. n.t. : 67/1, 67/2, 67/4, 67/6; a. : 58
 
 22.10.2003 30.10.2003
 
@@ -1256,6 +1250,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 31.08.2010
 09.02.2011
 02.03.2011
+06.04.2011
 
 01.01.2009
 09.04.2009
@@ -1269,3 +1264,4 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 31.08.2010
 17.02.2011
 15.03.2011
+14.04.2011
