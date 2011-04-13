@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 50.15"
 title: "Règlement sur le service de probation et d'insertion"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177345/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/177346/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31593"
 format: "pdf"
 ---
@@ -19,11 +19,10 @@ Tableau historique
 du 7 janvier 2009
 (Entrée en vigueur : 15 janvier 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 82, 93 à 96 et 376 du code pénal suisse, du 21 décembre 1937;
-vu les articles 8, alinéa 2, lettres e et f, 8, alinéa 3 à 6, 9, alinéa 1, lettre c, et 9, alinéa 2, de la loi d'application du code pénal suisse et d'autres lois fédérales en matière pénale, du 17
-novembre 2006;
-vu les articles 157 et 376 à 378 du code de procédure pénale, du 29 septembre 1977;
+vu les articles 5, alinéa 2, lettres e et f, 5, alinéas 3 à 6, 6, alinéa 1, lettre c, 6, alinéa 2, 40 et 42 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale,
+du 27 août 2009;(2)
 vu le concordat sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (concordat latin sur la détention
 pénale des adultes), du 10 avril 2006;
 vu les décisions de la Conférence romande des autorités cantonales compétente en matière pénitentiaire,
@@ -81,8 +80,8 @@ personne est entendue. Les avis divergents sont mentionnés dans le rapport qui 
 prise en charge. Ce rapport contient des informations d'ordre personnel et social utiles pour apprécier l'intégration de l'intéressé. Il renseigne notamment sur les circonstances du
 développement de l'intéressé, sur les particularités de son caractère et sur son environnement personnel, mais aussi sur les possibilités dont dispose le service pour opérer
 concrètement son travail d'intégration et sur les expériences faites par l’intéressé à ce jour.
-3 Lorsque le service constate l'inobservation, l'impossibilité d'exécuter ou la contingence de l'assistance de probation et des règles de conduite, il adresse un rapport au procureur
-général. Une copie de ce rapport est remise au service de l'application des peines et mesures.
+3 Lorsque le service constate l'inobservation, l'impossibilité d'exécuter ou la contingence de l'assistance de probation et des règles de conduite, il adresse un rapport au Ministère public.
+Une copie de ce rapport est remise au service de l'application des peines et mesures.(2)
 
 Chapitre III Gestion financière
 Art. 8 Ressources
@@ -97,10 +96,10 @@ Art. 10 Aides accordées et contrôle
 la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995.
 
 Chapitre IV Voies de droit
-Art. 11 Recours
-1 Les usagers du service peuvent recourir auprès de la Cour de justice, dans un délai de 30 jours à partir de la notification de la décision, contre les décisions de la direction du service.
+Art. 11(2) Recours
+1 Les décisions du service sont susceptibles de recours, dans le délai de 30 jours à partir de leur notification, auprès de la chambre pénale d’appel et de révision de la Cour de justice.
 
-2 Les articles 376 à 378 du code de procédure pénale, du 29 septembre 1977, sont applicables.
+2 Les articles 379 à 397 du code de procédure pénale suisse, du 5 octobre 2007, sont applicables.
 
 Chapitre V Dispositions finales et transitoires
 Art. 12 Instructions complémentaires
@@ -127,8 +126,11 @@ Entrée en vigueur
 15.01.2009
 
 18.05.2010
+06.04.2011
 
 18.05.2010
+14.04.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6/2, 6/4)
+2. n.t. : 2°cons., 7/3, 11; a. : 3°cons.
