@@ -4,8 +4,8 @@ sr: "0.979.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680"
 title: "Statuts de l'Association Internationale de Développement, du 26 janvier 1960 (avec annexe)"
 lang: "fr"
-version: "2004-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680/20040920/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2680_2680_2680-20040920-fr-pdf-a.pdf"
+version: "2011-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680/20110414/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2680_2680_2680-20110414-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvés par l’Assemblée fédérale le 4 octobre 19912
 Signés et acceptés par la Suisse le 29 mai 1992
 Entrés en vigueur pour la Suisse le 29 mai 1992
 
-(Etat le 10 mai 2005)
+(Etat le 14 avril 2011)
 
 Les Gouvernements aux noms desquels est signé le présent Accord,
 vu
@@ -342,15 +342,12 @@ l’œuvre de développement à la lumière des besoins de la ou des régions in
 c)
 
 L’Association ne fournira pas de moyens de financement si, à son avis, de
-tels moyens peuvent être fournis par le secteur privé à des conditions raisonnables pour le bénéficiaire ou pourraient faire l’objet d’un prêt du même
-type que les prêts faits par la Banque.
+tels moyens peuvent être fournis par le secteur privé à des conditions raisonnables pour le bénéficiaire ou pourraient faire l’objet d’un prêt du même type que les prêts faits par la Banque.
 
 d)
 
-L’Association ne fournira des moyens de financement que sur recommandation d’un Comité compétent après examen approfondi de la demande. Chacun de ces Comités sera désigné par l’Association et comportera une personne nommée par le ou les Gouverneurs représentant le ou les membres sur
-les territoires duquel ou desquels se situe le projet envisagé ainsi qu’un ou
-plusieurs membres du personnel technique de l’Association. La disposition
-selon laquelle le Comité doit comporter une personne nommée par un ou des
+L’Association ne fournira des moyens de financement que sur recommandation d’un Comité compétent après examen approfondi de la demande. Chacun de ces Comités sera désigné par l’Association et comportera une personne nommée par le ou les Gouverneurs représentant le ou les membres sur les
+territoires duquel ou desquels se situe le projet envisagé ainsi qu’un ou plusieurs membres du personnel technique de l’Association. La disposition selon laquelle le Comité doit comporter une personne nommée par un ou des
 Gouverneurs ne sera pas appliquée dans le cas où les moyens de financement
 sont fournis à un organisme officiel international ayant vocation pour
 l’ensemble ou une région du monde.
@@ -413,8 +410,7 @@ c)
 L’Association pourra fournir des moyens de financement à un Etat-membre,
 au gouvernement d’un territoire couvert par une affiliation à l’Association, à
 une subdivision politique de l’un ou de l’autre, à une entité publique ou privée sur les territoires d’un ou de plusieurs Etats-membres, ou à un organisme
-officiel international ayant vocation pour l’ensemble ou une région du
-monde.
+officiel international ayant vocation pour l’ensemble ou une région du monde.
 
 d)
 
@@ -527,8 +523,7 @@ Institutions de Bretton Woods
 f)
 
 Le quorum pour toute réunion du Conseil des Gouverneurs sera une majorité
-des Gouverneurs disposant des deux-tiers au moins du total des droits de
-vote.
+des Gouverneurs disposant des deux-tiers au moins du total des droits de vote.
 
 g)
 
@@ -604,8 +599,7 @@ Administrateurs disposant de la moitié au moins du total des droits de vote.
 
 f)
 
-Les Administrateurs se réuniront aussi fréquemment que l’exigera la
-conduite des affaires de l’Association.
+Les Administrateurs se réuniront aussi fréquemment que l’exigera la conduite des affaires de l’Association.
 
 g)
 
@@ -652,8 +646,7 @@ L’Association sera une entité séparée et distincte de la Banque et ses fond
 seront administrés séparément et indépendamment de ceux de la Banque.
 L’Association ne contractera pas d’emprunts auprès de la Banque et ne lui
 consentira pas de prêts; toutefois, les présentes dispositions n’empêcheront
-pas l’Association d’investir en obligations de la Banque les capitaux dont
-elle n’aura pas besoin pour ses opérations de financement.
+pas l’Association d’investir en obligations de la Banque les capitaux dont elle n’aura pas besoin pour ses opérations de financement.
 
 11
 
@@ -813,9 +806,10 @@ d)
 
 En aucune façon, les sommes dues à un Etat au titre de la présente section ne
 seront payées dans les six mois qui suivent la date à laquelle l’Etat cesse
-d’être membre. Si, au cours de cette période de six mois, à compter de la
-date à laquelle un Etat cesse d’être membre de l’Association, celle-ci suspend ses opérations conformément aux dispositions de la section 5 du présent article, tous les droits dudit gouvernement seront fixés par les dispositions de ladite section 5 et ledit Etat sera considéré comme membre de
-l’Association aux fins de ladite section 5 mais sans avoir droit de vote.
+d’être membre. Si, au cours de cette période de six mois, à compter de la date à laquelle un Etat cesse d’être membre de l’Association, celle-ci suspend
+ses opérations conformément aux dispositions de la section 5 du présent article, tous les droits dudit gouvernement seront fixés par les dispositions de
+ladite section 5 et ledit Etat sera considéré comme membre de l’Association
+aux fins de ladite section 5 mais sans avoir droit de vote.
 
 Section 5: Suspension des opérations et apurement des engagements
 de l’Association
@@ -992,7 +986,9 @@ Interprétation et arbitrage
 a)
 
 Toute question d’interprétation des dispositions du présent Accord opposant
-un Etat-membre à l’Association ou des Etats-membres entre eux sera soumise à la décision des Administrateurs. Si la question affecte particulièrement un Etat-membre de l’Association non habilité à nommer un Administrateur de la Banque, cet Etat-membre aura la facilité de se faire représenter,
+un Etat-membre à l’Association ou des Etats-membres entre eux sera soumise à la décision des Administrateurs. Si la question affecte particulièrement
+un Etat-membre de l’Association non habilité à nommer un Administrateur
+de la Banque, cet Etat-membre aura la facilité de se faire représenter,
 conformément à l’art. VI, section 4 (g).
 
 b)
@@ -1269,10 +1265,10 @@ Total
 
 Institutions de Bretton Woods
 
-Champ d’application le 20 septembre 2004
+Champ d’application le 14 avril 20114
 Etats parties
 
-Acceptation4
+Acceptation5
 Déclaration de
 succession (S)
 
@@ -1288,6 +1284,7 @@ Arménie
 Australie
 Autriche
 Azerbaïdjan
+Bahamas
 Bangladesh
 Barbade
 Belgique
@@ -1309,11 +1306,8 @@ Chine
 Hong Kong
 Chypre
 Colombie
+Comores
 Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Sud)
-Costa Rica
-Côte d'Ivoire
 
 2 février
 12 octobre
@@ -1327,6 +1321,7 @@ Côte d'Ivoire
 11 juillet
 28 juin
 31 mars
+23 juin
 17 août
 29 septembre
 2 juillet
@@ -1348,13 +1343,12 @@ Côte d'Ivoire
 18 juin
 2 mars
 16 juin
+9 décembre
 8 novembre
-28 septembre
-18 mai
-30 juin
-11 mars
 
 4
+
+5
 
 22
 
@@ -1372,6 +1366,7 @@ Entrée en vigueur
 1960
 1961
 1995
+2008
 1972
 1999
 1964
@@ -1393,13 +1388,8 @@ Entrée en vigueur
 1997
 1962
 1961
+1977
 1963
-1963
-1961
-1961
-1963
-
-La date de l’acceptation est aussi la date de la signature.
 
 2 février
 12 octobre
@@ -1413,6 +1403,7 @@ La date de l’acceptation est aussi la date de la signature.
 24 septembre
 28 juin
 31 mars
+23 juin
 17 août
 29 septembre
 2 juillet
@@ -1434,11 +1425,8 @@ La date de l’acceptation est aussi la date de la signature.
 1er juillet
 2 mars
 16 juin
+9 décembre
 8 novembre
-28 septembre
-18 mai
-30 juin
-11 mars
 
 1961
 1960
@@ -1452,6 +1440,7 @@ La date de l’acceptation est aussi la date de la signature.
 1960
 1961
 1995
+2008
 1972
 1999
 1964
@@ -1473,11 +1462,13 @@ La date de l’acceptation est aussi la date de la signature.
 1997
 1962
 1961
+1977
 1963
-1963
-1961
-1961
-1963
+
+RO 1992 2702, 2005 2113 et 2011 1739.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+La date de l’acceptation est aussi la date de la signature.
 
 0.979.3
 
@@ -1489,6 +1480,10 @@ Acceptation
 Déclaration de
 succession (S)
 
+Congo (Kinshasa)
+Corée (Sud)
+Costa Rica
+Côte d'Ivoire
 Croatie
 Danemark
 Djibouti
@@ -1499,6 +1494,7 @@ Emirats arabes unis
 Equateur
 Erythrée
 Espagne
+Estonie
 Etats-Unis
 Ethiopie
 Fidji
@@ -1527,13 +1523,11 @@ Irlande
 Islande
 Israël
 Italie
-Japon
-Jordanie
-Kazakhstan
-Kenya
-Kirghizistan
-Kiribati
 
+28 septembre
+18 mai
+30 juin
+11 mars
 25 février
 30 novembre
 1er octobre
@@ -1544,6 +1538,7 @@ Kiribati
 7 novembre
 6 juillet
 18 octobre
+11 octobre
 9 août
 11 avril
 29 septembre
@@ -1572,15 +1567,13 @@ Kiribati
 19 mai
 22 décembre
 19 septembre
-27 décembre
-4 octobre
-23 juillet
-3 février
-24 septembre
-2 octobre
 
 Entrée en vigueur
 
+1963
+1961
+1961
+1963
 1993 S
 1960
 1980
@@ -1591,6 +1584,7 @@ Entrée en vigueur
 1961
 1994
 1960
+2008
 1960
 1961
 1972
@@ -1619,13 +1613,11 @@ Entrée en vigueur
 1961
 1960
 1960
-1960
-1960
-1992
-1964
-1992
-1986
 
+28 septembre
+18 mai
+30 juin
+11 mars
 25 février
 30 novembre
 1er octobre
@@ -1636,6 +1628,7 @@ Entrée en vigueur
 7 novembre
 6 juillet
 18 octobre
+11 octobre
 24 septembre
 11 avril
 29 septembre
@@ -1664,13 +1657,11 @@ Entrée en vigueur
 19 mai
 22 décembre
 24 septembre
-27 décembre
-4 octobre
-23 juillet
-3 février
-24 septembre
-2 octobre
 
+1963
+1961
+1961
+1963
 1993
 1960
 1980
@@ -1681,6 +1672,7 @@ Entrée en vigueur
 1961
 1994
 1960
+2008
 1960
 1961
 1972
@@ -1709,12 +1701,7 @@ Entrée en vigueur
 1961
 1960
 1960
-1960
-1960
-1992
-1964
-1992
-1986
+
 23
 
 0.979.3
@@ -1729,6 +1716,13 @@ succession (S)
 
 Entrée en vigueur
 
+Japon
+Jordanie
+Kazakhstan
+Kenya
+Kirghizistan
+Kiribati
+Kosovo
 Koweït
 Laos
 Lesotho
@@ -1750,6 +1744,7 @@ Mexique
 Micronésie
 Moldova
 Mongolie
+Monténégro
 Mozambique
 Myanmar
 Népal
@@ -1764,16 +1759,19 @@ Ouzbékistan
 Pakistan
 Palaos
 Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas
-Pérou
-Philippines
-Pologne
-Portugal
-République centrafricaine
-République dominicaine
 
+27 décembre 1960
+4 octobre
+1960
+23 juillet
+1992
+3 février
+1964
+24 septembre 1992
+2 octobre
+1986
+29 juin
+2009
 13 septembre 1962
 28 octobre
 1963
@@ -1808,6 +1806,8 @@ République dominicaine
 1994
 14 février
 1991
+18 janvier
+2007
 24 septembre 1984
 5 novembre 1962
 6 mars
@@ -1827,23 +1827,19 @@ République dominicaine
 1960
 16 décembre 1997
 1er septembre 1961
-9 octobre
-1975
-10 février
-1961
-30 juin
-1961
-30 août
-1961
-28 octobre
-1960
-28 juin
-1988
-29 décembre 1992
-27 août
-1963
-16 novembre 1962
 
+27 décembre 1960
+4 octobre
+1960
+23 juillet
+1992
+3 février
+1964
+24 septembre 1992
+2 octobre
+1986
+29 juin
+2009
 13 septembre 1962
 28 octobre
 1963
@@ -1878,6 +1874,8 @@ République dominicaine
 1994
 14 février
 1991
+18 janvier
+2007
 24 septembre 1984
 5 novembre 1962
 6 mars
@@ -1895,22 +1893,6 @@ République dominicaine
 24 septembre 1960
 16 décembre 1997
 1er septembre 1961
-9 octobre
-1975
-10 février
-1961
-30 juin
-1961
-30 août
-1961
-28 octobre
-1960
-28 juin
-1988
-29 décembre 1992
-27 août
-1963
-16 novembre 1962
 
 24
 
@@ -1924,6 +1906,15 @@ Acceptation
 Déclaration de
 succession (S)
 
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Pérou
+Philippines
+Pologne
+Portugal
+République centrafricaine
+République dominicaine
 République tchèque
 Royaume-Uni
 Russie
@@ -1935,7 +1926,9 @@ Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
+Serbie
 Sierra Leone
+Singapour
 Slovaquie
 Slovénie
 Somalie
@@ -1949,17 +1942,23 @@ Tadjikistan
 Tanzanie
 Tchad
 Thaïlande
+Timor-Leste
 Togo
 Tonga
 Trinité-et-Tobago
 Tunisie
 Turquie
-Vanuatu
-Vietnam
-Yémen
-Zambie
-Zimbabwe
+Tuvalu
 
+9 octobre
+10 février
+30 juin
+30 août
+28 octobre
+28 juin
+29 décembre
+27 août
+16 novembre
 1er janvier
 14 septembre
 16 juin
@@ -1971,7 +1970,9 @@ Zimbabwe
 28 juin
 30 septembre
 31 août
+25 février
 13 novembre
+27 septembre
 1er janvier
 25 février
 31 août
@@ -1985,19 +1986,25 @@ Zimbabwe
 6 novembre
 7 novembre
 24 septembre
+23 juillet
 21 août
 23 octobre
 30 octobre
 30 décembre
 22 décembre
-28 septembre
-27 juillet
-22 mai
-23 septembre
-29 septembre
+24 juin
 
 Entrée en vigueur
 
+1975
+1961
+1961
+1961
+1960
+1988
+1992
+1963
+1962
 1993 S
 1960
 1992
@@ -2009,7 +2016,9 @@ Entrée en vigueur
 1974
 1977
 1962
+1993
 1962
+2002
 1993 S
 1993 S
 1962
@@ -2023,17 +2032,23 @@ Entrée en vigueur
 1962
 1963
 1960
+2002
 1962
 1985
 1972
 1960
 1960
-1981
-1960
-1970
-1965
-1980
+2010
 
+9 octobre
+10 février
+30 juin
+30 août
+28 octobre
+28 juin
+29 décembre
+27 août
+16 novembre
 1er janvier
 24 septembre
 16 juin
@@ -2045,7 +2060,9 @@ Entrée en vigueur
 28 juin
 30 septembre
 31 août
+25 février
 13 novembre
+27 septembre
 1er janvier
 25 février
 31 août
@@ -2059,17 +2076,23 @@ Entrée en vigueur
 6 novembre
 7 novembre
 24 septembre
+23 juillet
 21 août
 23 octobre
 30 octobre
 30 décembre
 22 décembre
-28 septembre
-24 septembre
-22 mai
-23 septembre
-29 septembre
+24 juin
 
+1975
+1961
+1961
+1961
+1960
+1988
+1992
+1963
+1962
 1993
 1960
 1992
@@ -2081,7 +2104,9 @@ Entrée en vigueur
 1974
 1977
 1962
+1993
 1962
+2002
 1993
 1993
 1962
@@ -2095,21 +2120,61 @@ Entrée en vigueur
 1962
 1963
 1960
+2002
 1962
 1985
 1972
 1960
 1960
+2010
+
+25
+
+0.979.3
+
+Institutions de Bretton Woods
+
+Etats parties
+
+Acceptation
+Déclaration de
+succession (S)
+
+Ukraine
+Vanuatu
+Vietnam
+Yémen
+Zambie
+Zimbabwe
+
+27 mai
+28 septembre
+27 juillet
+22 mai
+23 septembre
+29 septembre
+
+26
+
+Entrée en vigueur
+
+2004
 1981
 1960
 1970
 1965
 1980
 
-25
+27 mai
+28 septembre
+24 septembre
+22 mai
+23 septembre
+29 septembre
 
-0.979.3
-
-26
-
-Institutions de Bretton Woods
+2004
+1981
+1960
+1970
+1965
+1980

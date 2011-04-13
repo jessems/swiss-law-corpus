@@ -4,8 +4,8 @@ sr: "0.979.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680"
 title: "Abkommen vom 26. Januar 1960 über die Internationale Entwicklungsorganisation (mit Verzeichnis)"
 lang: "de"
-version: "2004-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680/20040920/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2680_2680_2680-20040920-de-pdf-a.pdf"
+version: "2011-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680/20110414/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2680_2680_2680-20110414-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19912
 Durch die Schweiz unterzeichnet und angenommen am 29. Mai 1992
 In Kraft getreten für die Schweiz am 29. Mai 1992
 
-(Stand am 10. Mai 2005)
+(Stand am 14. April 2011)
 
 Die Regierungen, in deren Namen dieses Abkommen unterzeichnet ist,
 in der Erwägung, –
@@ -84,11 +84,10 @@ Verzeichnis A neben seinem Namen in US-Dollar mit dem Gewicht und
 dem Feingehalt vom 1. Januar 1960 angegeben.
 (c) Zehn Prozent der Erstzeichnung jedes Gründungsmitglieds sind in Gold oder
 frei konvertierbarer Währung wie folgt einzuzahlen: fünfzig Prozent hiervon
-binnen dreissig Tagen, nachdem die Organisation ihre Tätigkeit gemäss
-Artikel XI Abschnitt 4 aufgenommen hat, oder zu dem Zeitpunkt, an dem
-das betreffende Gründungsmitglied die Mitgliedschaft erwirbt (je nachdem,
-welcher Zeitpunkt später liegt); zwölfeinhalb Prozent ein Jahr nach Aufnahme der Geschäftstätigkeit und zwölfeinhalb Prozent in jedem nachfolgenden Jahr in jährlichen Abständen, bis der zehnprozentige Teilbetrag der
-Erstzeichnung voll eingezahlt ist.
+binnen dreissig Tagen, nachdem die Organisation ihre Tätigkeit gemäss Artikel XI Abschnitt 4 aufgenommen hat, oder zu dem Zeitpunkt, an dem das
+betreffende Gründungsmitglied die Mitgliedschaft erwirbt (je nachdem, welcher Zeitpunkt später liegt); zwölfeinhalb Prozent ein Jahr nach Aufnahme
+der Geschäftstätigkeit und zwölfeinhalb Prozent in jedem nachfolgenden
+Jahr in jährlichen Abständen, bis der zehnprozentige Teilbetrag der Erstzeichnung voll eingezahlt ist.
 (d) Die restlichen neunzig Prozent der Erstzeichnung jedes Gründungsmitglieds
 sind von den im Verzeichnis A Teil I genannten Mitgliedern in Gold oder
 frei konvertierbarer Währung und von den im Verzeichnis A Teil II
@@ -113,10 +112,7 @@ diese müssen unübertragbar, unverzinslich und auf Verlangen zum Nennwert auf d
 (f) Im Sinne dieses Abkommens betrachtet die Organisation als «frei konvertierbare Währung»
 (i) die Währung eines Mitglieds, von der die Organisation nach Konsultation mit dem Internationalen Währungsfonds feststellt, dass sie für die
 Geschäfte der Organisation hinreichend in die Währungen anderer Mitglieder konvertierbar ist, sowie
-(ii) die Währung eines Mitglieds, das sich zu Bedingungen, welche die
-Organisation zufriedenstellen, bereit erklärt, diese Währung für die
-Geschäfte der Organisation in die Währungen anderer Mitglieder
-umzuwechseln.
+(ii) die Währung eines Mitglieds, das sich zu Bedingungen, welche die Organisation zufriedenstellen, bereit erklärt, diese Währung für die Geschäfte der Organisation in die Währungen anderer Mitglieder umzuwechseln.
 (g) Soweit die Organisation keiner anderen Regelung zustimmt, hält jedes im
 Verzeichnis A Teil I genannte Mitglied die Konvertierbarkeit der von ihm
 als frei konvertierbare Währung gemäss Buchstabe (d) eingezahlten Beträge
@@ -132,14 +128,11 @@ Zusätzliche Mittel
 
 Abschnitt 1: Zusatzzeichnungen
 (a) Die Organisation überprüft, sobald es ihr nach dem Plan für die Leistung
-von Zahlungen auf Grund der Erstzeichnungen der Gründungsmitglieder
-angebracht erscheint, und anschliessend in Abständen von etwa fünf Jahren,
+von Zahlungen auf Grund der Erstzeichnungen der Gründungsmitglieder angebracht erscheint, und anschliessend in Abständen von etwa fünf Jahren,
 die Zulänglichkeit ihrer Mittel und genehmigt, wenn es ihr wünschenswert
 erscheint, eine allgemeine Erhöhung der Zeichnungsbeträge. Ungeachtet der
 vorstehenden Bestimmung können allgemeine oder individuelle Erhöhungen
-von Zeichnungsbeträgen jederzeit genehmigt werden; eine individuelle
-Erhöhung kann jedoch nur auf Verlangen des betreffenden Mitglieds in
-Betracht gezogen werden. Zeichnungen gemäss diesem Abschnitt werden in
+von Zeichnungsbeträgen jederzeit genehmigt werden; eine individuelle Erhöhung kann jedoch nur auf Verlangen des betreffenden Mitglieds in Betracht gezogen werden. Zeichnungen gemäss diesem Abschnitt werden in
 diesem Abkommen Zusatzzeichnungen genannt.
 
 3
@@ -157,21 +150,20 @@ ermöglicht; kein Mitglied ist jedoch zur Zeichnung verpflichtet.
 Abschnitt 2: Ergänzungsleistungen eines Mitglieds in der Währung
 eines anderen Mitglieds
 (a) Die Organisation kann zu Bedingungen, die im gegenseitigen Einvernehmen
-festgelegt werden und mit diesem Abkommen im Einklang stehen, mit
-einem Mitglied vereinbaren, dass sie von ihm ausser den Beträgen, welche
-es auf Grund seiner Erstzeichnung oder etwaiger Zusatzzeichnungen zu zahlen hat, Ergänzungsleistungen in der Währung eines anderen Mitglieds
-erhält; die Organisation darf jedoch eine derartige Vereinbarung nur treffen,
-wenn sie sich vergewissert hat, dass das Mitglied, um dessen Währung es
-sich handelt, der Verwendung der betreffenden Mittel als Ergänzungsleistung sowie den für ihre Verwendung geltenden Bedingungen zustimmt. Die
-Vereinbarungen, auf Grund deren die Organisation solche Leistungen erhält,
+festgelegt werden und mit diesem Abkommen im Einklang stehen, mit einem Mitglied vereinbaren, dass sie von ihm ausser den Beträgen, welche es
+auf Grund seiner Erstzeichnung oder etwaiger Zusatzzeichnungen zu zahlen
+hat, Ergänzungsleistungen in der Währung eines anderen Mitglieds erhält;
+die Organisation darf jedoch eine derartige Vereinbarung nur treffen, wenn
+sie sich vergewissert hat, dass das Mitglied, um dessen Währung es sich
+handelt, der Verwendung der betreffenden Mittel als Ergänzungsleistung
+sowie den für ihre Verwendung geltenden Bedingungen zustimmt. Die Vereinbarungen, auf Grund deren die Organisation solche Leistungen erhält,
 können Bestimmungen über die Verwendung des Ertrags aus diesen Mitteln
 enthalten; für den Fall, dass die Mitgliedschaft des diese Mittel bereitstellenden Mitglieds erlischt oder die Organisation ihre Geschäftstätigkeit
 endgültig einstellt, können Bestimmungen über die Verwendung der Mittel
 selbst vorgesehen werden.
-(b) Die Organisation erteilt dem die Mittel bereitstellenden Mitglied ein Besonderes Entwicklungszertifikat (Special Development Certificate), in dem
-Betrag und Währung dieser Mittel sowie die in der Vereinbarung hierüber
-festgelegten Bedingungen angegeben sind. Mit einem Besonderen Entwicklungszertifikat sind keinerlei Stimmrechte verbunden; es ist nur auf die
-Organisation übertragbar.
+(b) Die Organisation erteilt dem die Mittel bereitstellenden Mitglied ein Besonderes Entwicklungszertifikat (Special Development Certificate), in dem Betrag und Währung dieser Mittel sowie die in der Vereinbarung hierüber festgelegten Bedingungen angegeben sind. Mit einem Besonderen
+Entwicklungszertifikat sind keinerlei Stimmrechte verbunden; es ist nur auf
+die Organisation übertragbar.
 (c) Dieser Abschnitt schliesst nicht aus, dass die Organisation von einem Mitglied Mittel in seiner Landeswährung unter Bedingungen annimmt, die von
 Fall zu Fall vereinbart werden.
 Art. IV
@@ -180,8 +172,7 @@ Währungen
 
 Abschnitt 1: Verwendung von Währungen
 (a) Die Beträge, gleichviel ob in frei oder nicht frei konvertierbarer Währung,
-welche die Organisation gemäss Artikel II Abschnitt 2 Buchstabe (d) von
-einem im Verzeichnis A Teil II genannten Mitglied als Zahlung auf den in
+welche die Organisation gemäss Artikel II Abschnitt 2 Buchstabe (d) von einem im Verzeichnis A Teil II genannten Mitglied als Zahlung auf den in
 Landeswährung zu leistenden neunzigprozentigen Teilbetrag der Zeichnung
 erhalten hat, sowie die Beträge, welche hieraus als Kapitalrückzahlung, Zin-
 
@@ -191,10 +182,8 @@ Internationale Entwicklungsorganisation
 
 0.979.3
 
-sen oder sonstige Gebühren in dieser Landeswährung anfallen, kann die
-Organisation für ihre Verwaltungsausgaben in den Hoheitsgebieten des
-betreffenden Mitglieds verwenden; soweit es mit einer gesunden Währungspolitik vereinbar ist, kann sie diese Beträge auch zur Bezahlung von in den
-Hoheitsgebieten dieses Mitglieds hergestellten Waren und dort erbrachten
+sen oder sonstige Gebühren in dieser Landeswährung anfallen, kann die Organisation für ihre Verwaltungsausgaben in den Hoheitsgebieten des betreffenden Mitglieds verwenden; soweit es mit einer gesunden Währungspolitik
+vereinbar ist, kann sie diese Beträge auch zur Bezahlung von in den Hoheitsgebieten dieses Mitglieds hergestellten Waren und dort erbrachten
 Dienstleistungen verwenden, die für Vorhaben benötigt werden, welche die
 Organisation in diesen Hoheitsgebieten finanziert; ausserdem können diese
 Beträge für Vorhaben, welche die Organisation ausserhalb der Hoheitsgebiete des Mitglieds finanziert, frei konvertiert oder in sonstiger Weise verwendet werden, wenn und soweit die wirtschaftliche und finanzielle Lage des
@@ -218,11 +207,9 @@ Teile der Zeichnungsbeträge, welche die im Verzeichnis A Teil I genannten
 Mitglieder gemäss Artikel II Abschnitt 2 Buchstabe (d) einzahlen, von ihr
 innerhalb angemessener Zeitabschnitte annähernd anteilmässig verwendet
 werden; jedoch können diejenigen Teile dieser Zeichnungsbeträge, die in
-Gold oder in einer anderen als der Währung des zeichnenden Mitglieds
-gezahlt werden, schneller verwendet werden.
+Gold oder in einer anderen als der Währung des zeichnenden Mitglieds gezahlt werden, schneller verwendet werden.
 Abschnitt 2: Aufrechterhaltung des Wertes der Währungsbestände
-(a) Wird die Parität der Währung eines Mitglieds herabgesetzt, oder ist der
-Devisenwert der Währung eines Mitglieds nach Ansicht der Organisation in
+(a) Wird die Parität der Währung eines Mitglieds herabgesetzt, oder ist der Devisenwert der Währung eines Mitglieds nach Ansicht der Organisation in
 den Hoheitsgebieten dieses Mitglieds in beträchtlichem Masse gesunken, so
 hat das Mitglied innerhalb einer angemessenen Frist an die Organisation einen zusätzlichen Betrag in seiner Währung zu leisten, der ausreicht, um den
 zur Zeit der Zeichnung geltenden Wert des von dem Mitglied gemäss
@@ -238,11 +225,8 @@ aufrechtzuerhalten; dies gilt auch, wenn die Bestände in dieser Währung aus
 Schuldscheinen bestehen, die gemäss Artikel II Abschnitt 2 Buchstabe (e)
 angenommen wurden; diese Bestimmung ist jedoch nur anzuwenden, solange und soweit diese Beträge nicht bereits einmal ausgegeben oder in die
 Währung eines anderen Mitglieds umgewechselt worden sind.
-(b) Wird die Parität der Währung eines Mitglieds erhöht, oder ist der Devisenwert der Währung eines Mitglieds nach Ansicht der Organisation in den
-Hoheitsgebieten dieses Mitglieds in beträchtlichem Masse gestiegen, so hat
-die Organisation diesem Mitglied innerhalb einer angemessenen Frist einen
-Betrag in seiner Währung zu erstatten, der dem Wertzuwachs desjenigen
-Betrags in dieser Währung entspricht, auf den Buchstabe (a) anwendbar ist.
+(b) Wird die Parität der Währung eines Mitglieds erhöht, oder ist der Devisenwert der Währung eines Mitglieds nach Ansicht der Organisation in den Hoheitsgebieten dieses Mitglieds in beträchtlichem Masse gestiegen, so hat die
+Organisation diesem Mitglied innerhalb einer angemessenen Frist einen Betrag in seiner Währung zu erstatten, der dem Wertzuwachs desjenigen Betrags in dieser Währung entspricht, auf den Buchstabe (a) anwendbar ist.
 (c) Die Organisation kann auf die Anwendung der Buchstaben (a) und (b)
 verzichten, wenn die Paritäten der Währungen aller ihrer Mitglieder vom
 Internationalen Währungsfonds einheitlich im gleichen Verhältnis geändert
@@ -256,12 +240,11 @@ Geschäftstätigkeit
 
 Abschnitt 1: Verwendung der Mittel und Finanzierungsbedingungen
 (a) Die Organisation stellt zur Förderung der Entwicklung in den in die Mitgliedschaft einbezogenen Entwicklungsgebieten der Welt Finanzierungsmittel bereit.
-(b) Die von der Organisation bereitgestellten Finanzierungsmittel haben Zwecken zu dienen, die nach Ansicht der Organisation im Hinblick auf die
-Bedürfnisse des oder der betreffenden Gebiete für deren Entwicklung vordringlich sind; sie müssen, wenn nicht besondere Umstände vorliegen, für
+(b) Die von der Organisation bereitgestellten Finanzierungsmittel haben Zwecken zu dienen, die nach Ansicht der Organisation im Hinblick auf die Bedürfnisse des oder der betreffenden Gebiete für deren Entwicklung vordringlich sind; sie müssen, wenn nicht besondere Umstände vorliegen, für
 bestimmte Vorhaben gegeben werden.
-(c) Die Organisation stellt Finanzierungsmittel nicht bereit, wenn nach ihrer
-Ansicht solche Mittel aus privater Quelle zu Bedingungen erhältlich sind,
-die dem Empfänger zumutbar sind oder als Darlehen der Art beschafft werden können, wie die Bank sie gewährt.
+(c) Die Organisation stellt Finanzierungsmittel nicht bereit, wenn nach ihrer Ansicht solche Mittel aus privater Quelle zu Bedingungen erhältlich sind, die
+dem Empfänger zumutbar sind oder als Darlehen der Art beschafft werden
+können, wie die Bank sie gewährt.
 (d) Die Organisation stellt Finanzierungsmittel nur auf Empfehlung eines sachkundigen Ausschusses bereit, der vorher die Zweckdienlichkeit des Vorschlags sorgfältig geprüft hat. Ein solcher Ausschuss wird von der Organisation von Fall zu Fall gebildet; es müssen ihm ein oder mehrere Angehörige
 des technischen Personals der Organisation sowie eine Persönlichkeit angehören, die von dem oder den Gouverneuren des oder der Mitglieder benannt
 wird, in dessen oder deren Hoheitsgebieten das betreffende Vorhaben gelegen ist; Benennungen durch Gouverneure entfallen, wenn einer öffentlichen
@@ -296,9 +279,7 @@ Abschnitt 2: Form und Bedingungen der Finanzierung
 kann jedoch auch in anderer Form Finanzierungsmittel bereitstellen, und
 zwar
 (i) entweder aus den gemäss Artikel III Abschnitt 1 gezeichneten Beträgen
-und aus den hieraus als Kapitalrückzahlung, Zinsen oder sonstige
-Gebühren anfallenden Beträgen, sofern die Genehmigung für diese
-Zeichnungen eine solche Finanzierung ausdrücklich vorsieht,
+und aus den hieraus als Kapitalrückzahlung, Zinsen oder sonstige Gebühren anfallenden Beträgen, sofern die Genehmigung für diese Zeichnungen eine solche Finanzierung ausdrücklich vorsieht,
 (ii) oder unter besonderen Umständen aus den Ergänzungsleistungen an die
 Organisation und den hieraus als Kapitalrückzahlung, Zinsen oder sonstige Gebühren anfallenden Beträgen, sofern die Vereinbarungen über
 diese Leistungen eine solche Finanzierung ausdrücklich zulassen.
@@ -367,22 +348,18 @@ leitende Angestellte sowie sonstiges Personal zur Durchführung der voll der Org
 Abschnitt 2: Der Gouverneursrat
 (a) Alle Befugnisse der Organisation liegen beim Gouverneursrat.
 (b) Jeder Gouverneur und jeder Stellvertretende Gouverneur der Bank, der von
-einem Mitglied der Bank, das gleichfalls Mitglied der Organisation ist,
-ernannt wurde, ist von Amts wegen Gouverneur oder Stellvertretender Gouverneur der Organisation. Ein Stellvertretender Gouverneur ist nur bei
-Abwesenheit seines Gouverneurs zur Stimmabgabe berechtigt. Der Vorsitzende des Gouverneursrats der Bank ist von Amts wegen Vorsitzender des
-Gouverneursrats der Organisation; vertritt jedoch der Vorsitzende des Gouverneursrats der Bank einen Staat, der nicht Mitglied der Organisation ist, so
+einem Mitglied der Bank, das gleichfalls Mitglied der Organisation ist, ernannt wurde, ist von Amts wegen Gouverneur oder Stellvertretender Gouverneur der Organisation. Ein Stellvertretender Gouverneur ist nur bei Abwesenheit seines Gouverneurs zur Stimmabgabe berechtigt. Der Vorsitzende
+des Gouverneursrats der Bank ist von Amts wegen Vorsitzender des Gouverneursrats der Organisation; vertritt jedoch der Vorsitzende des Gouverneursrats der Bank einen Staat, der nicht Mitglied der Organisation ist, so
 wählt der Gouverneursrat einen der Gouverneure zu seinem Vorsitzenden.
 Jeder Gouverneur oder Stellvertretende Gouverneur scheidet aus seinem
 Amt aus, wenn das Mitglied, von dem er ernannt worden ist, aus der Organisation ausscheidet.
 (c) Der Gouverneursrat kann den Direktoren die Ausübung jeder seiner Befugnisse übertragen, mit Ausnahme der Befugnis
 (i) zur Aufnahme neuer Mitglieder und Festlegung der Bedingungen für
 ihre Aufnahme;
-(ii) zur Genehmigung von Zusatzzeichnungen und zur Festlegung der
-Bedingungen hierfür;
+(ii) zur Genehmigung von Zusatzzeichnungen und zur Festlegung der Bedingungen hierfür;
 (iii) zur Suspendierung eines Mitglieds;
 (iv) zur Entscheidung über Berufungen gegen Auslegungen dieses Abkommens durch die Direktoren;
-(v) zum Abschluss von Abmachungen gemäss Abschnitt 7 über die
-Zusammenarbeit mit anderen internationalen Organisationen (dies gilt
+(v) zum Abschluss von Abmachungen gemäss Abschnitt 7 über die Zusammenarbeit mit anderen internationalen Organisationen (dies gilt
 nicht für informelle Abmachungen vorübergehenden oder verwaltungstechnischen Charakters);
 (vi) zum Beschluss über die endgültige Einstellung der Geschäftstätigkeit
 der Organisation und über die Verteilung ihrer Vermögenswerte;
@@ -416,52 +393,45 @@ der Gouverneursrat gemäss Artikel II Abschnitt 1 Buchstabe (b) oder Artikel
 III Abschnitt 1 Buchstaben (b) und (c) die Stimmrechte. Mit zusätzlichen
 Mitteln, die weder Zeichnungen gemäss Artikel II Abschnitt 1 Buchstabe (b)
 noch Zusatzzeichnungen gemäss Artikel III Abschnitt 1 darstellen, sind keine Stimmrechte verbunden.
-(b) Soweit nicht ausdrücklich etwas anderes bestimmt ist, wird über alle der
-Organisation vorliegenden Angelegenheiten mit einfacher Mehrheit der
-abgegebenen Stimmen entschieden.
+(b) Soweit nicht ausdrücklich etwas anderes bestimmt ist, wird über alle der Organisation vorliegenden Angelegenheiten mit einfacher Mehrheit der abgegebenen Stimmen entschieden.
 Abschnitt 4: Die Direktoren
 (a) Die Direktoren sind für die Führung der laufenden Geschäfte der Organisation verantwortlich und üben zu diesem Zweck alle ihnen durch dieses
 Abkommen zuerkannten oder vom Gouverneursrat übertragenen Befugnisse
 aus.
 (b) Direktoren der Organisation sind von Amts wegen alle Direktoren der Bank,
-die entweder (i) von einem Mitglied der Bank, das zugleich Mitglied der
-Organisation ist, ernannt oder (ii) in einer Wahl mit den Stimmen mindestens eines Mitglieds der Bank, das zugleich Mitglied der Organisation ist,
-gewählt worden sind. Der Stellvertreter jedes dieser Direktoren der Bank ist
+die entweder (i) von einem Mitglied der Bank, das zugleich Mitglied der Organisation ist, ernannt oder (ii) in einer Wahl mit den Stimmen mindestens
+eines Mitglieds der Bank, das zugleich Mitglied der Organisation ist, gewählt worden sind. Der Stellvertreter jedes dieser Direktoren der Bank ist
 von Amts wegen Stellvertretender Direktor der Organisation. Ein Direktor
 scheidet aus seinem Amt aus, wenn das Mitglied, von dem er ernannt wurde,
-oder wenn alle Mitglieder, mit deren Stimmen er gewählt wurde, aus der
-Organisation ausscheiden.
+oder wenn alle Mitglieder, mit deren Stimmen er gewählt wurde, aus der Organisation ausscheiden.
 (c) Jeder Direktor, der ein ernannter Direktor der Bank ist, hat das Recht zur
-Abgabe der Anzahl von Stimmen, zu deren Abgabe das Mitglied, das ihn
-ernannt hat, in der Organisation berechtigt ist. Jeder Direktor, der ein
-gewählter Direktor der Bank ist, hat das Recht zur Abgabe der Anzahl von
-Stimmen, zu deren Abgabe das oder die Mitglieder der Organisation, mit
+Abgabe der Anzahl von Stimmen, zu deren Abgabe das Mitglied, das ihn ernannt hat, in der Organisation berechtigt ist. Jeder Direktor, der ein gewählter Direktor der Bank ist, hat das Recht zur Abgabe der Anzahl von Stimmen, zu deren Abgabe das oder die Mitglieder der Organisation, mit dessen
 10
 
 Internationale Entwicklungsorganisation
 
 0.979.3
 
-dessen oder deren Stimmen er in die Bank gewählt wurde, in der Organisation berechtigt ist. Alle Stimmen, zu deren Abgabe ein Direktor berechtigt ist,
-sind einheitlich abzugeben.
-(d) Ein Stellvertretender Direktor ist bei Abwesenheit des Direktors, der ihn
-ernannt hat, befugt, für ihn zu handeln. Bei Anwesenheit eines Direktors
-kann sein Stellvertreter an Sitzungen teilnehmen; er hat aber kein Stimmrecht.
+oder deren Stimmen er in die Bank gewählt wurde, in der Organisation berechtigt ist. Alle Stimmen, zu deren Abgabe ein Direktor berechtigt ist, sind
+einheitlich abzugeben.
+(d) Ein Stellvertretender Direktor ist bei Abwesenheit des Direktors, der ihn ernannt hat, befugt, für ihn zu handeln. Bei Anwesenheit eines Direktors kann
+sein Stellvertreter an Sitzungen teilnehmen; er hat aber kein Stimmrecht.
 (e) Die Direktoren sind bei Anwesenheit einer Mehrheit von Direktoren, die
 mindestens die Hälfte der gesamten Stimmrechte vertreten, beschlussfähig.
 (f) Die Direktoren treten zusammen, sooft es die Geschäfte der Organisation
 erfordern.
-(g) Der Gouverneursrat erlässt Bestimmungen, nach denen ein Mitglied der
-Organisation, das nicht zur Ernennung eines Direktors der Bank berechtigt
-ist, einen Vertreter zur Teilnahme an Sitzungen der Direktoren der Organisation entsenden kann, wenn ein Antrag dieses Mitglieds oder eine Angelegenheit, die es besonders betrifft, zur Erörterung steht.
+(g) Der Gouverneursrat erlässt Bestimmungen, nach denen ein Mitglied der Organisation, das nicht zur Ernennung eines Direktors der Bank berechtigt ist,
+einen Vertreter zur Teilnahme an Sitzungen der Direktoren der Organisation
+entsenden kann, wenn ein Antrag dieses Mitglieds oder eine Angelegenheit,
+die es besonders betrifft, zur Erörterung steht.
 Abschnitt 5: Präsident und Personal
 (a) Der Präsident der Bank ist von Amts wegen Präsident der Organisation. Der
 Präsident ist Vorsitzender der Direktoren der Organisation, hat jedoch, abgesehen von einer entscheidenden Stimme bei Stimmengleichheit, kein Stimmrecht. Er kann an den Sitzungen des Gouverneursrats ohne Stimmrecht teilnehmen.
 (b) Der Präsident ist Vorgesetzter des Personals der Organisation. Gemäss den
 Weisungen der Direktoren führt er die laufenden Geschäfte der Organisation, und unter der allgemeinen Aufsicht der Direktoren ist er für das Organisationswesen sowie für die Einstellung und Entlassung der leitenden Angestellten und des sonstigen Personals verantwortlich. Nach Möglichkeit sind
 leitende Angestellte und sonstiges Personal der Bank gleichzeitig in entsprechender Funktion auch in die Dienste der Organisation zu übernehmen.
-(c) Der Präsident, die leitenden Angestellten und das sonstige Personal der
-Organisation sind in der Ausübung ihrer Dienstgeschäfte nur der Organisation und keiner anderen Stelle verantwortlich. Jedes Mitglied der Organisation
+(c) Der Präsident, die leitenden Angestellten und das sonstige Personal der Organisation sind in der Ausübung ihrer Dienstgeschäfte nur der Organisation
+und keiner anderen Stelle verantwortlich. Jedes Mitglied der Organisation
 hat den internationalen Charakter ihrer Pflichten zu beachten und jeden Versuch zu unterlassen, sie bei der Ausübung ihrer Pflichten zu beeinflussen.
 (d) Vorbehaltlich der überragenden Bedeutung eines Höchstmasses an Leistungsfähigkeit und fachlichem Können hat der Präsident bei der Ernennung
 der leitenden Angestellten und des sonstigen Personals gebührend darauf zu
@@ -471,15 +441,14 @@ Abschnitt 6: Beziehungen zur Bank
 (a) Die Organisation ist eine besondere, von der Bank getrennte Rechtsperson;
 die Mittel der Organisation sind gesondert und getrennt von denen der Bank
 zu halten. Die Organisation darf bei der Bank weder Kredite aufnehmen
-11
+noch ihr solche gewähren; dies schliesst jedoch nicht aus, dass die Organisa11
 
 0.979.3
 
 Wirtschaftliche und technische Zusammenarbeit
 
-noch ihr solche gewähren; dies schliesst jedoch nicht aus, dass die Organisation Mittel, die sie für ihre Finanzierungstätigkeit nicht benötigt, in Schuldtiteln der Bank anlegt.
-(b) Die Organisation kann mit der Bank Abmachungen über Einrichtungen, Personal und Dienstleistungen sowie über die Erstattung von Verwaltungskosten treffen, die von einer der beiden Organisationen im Interesse der
-anderen verauslagt worden sind.
+tion Mittel, die sie für ihre Finanzierungstätigkeit nicht benötigt, in Schuldtiteln der Bank anlegt.
+(b) Die Organisation kann mit der Bank Abmachungen über Einrichtungen, Personal und Dienstleistungen sowie über die Erstattung von Verwaltungskosten treffen, die von einer der beiden Organisationen im Interesse der anderen verauslagt worden sind.
 (c) Dieses Abkommen begründet weder eine Haftung der Organisation für
 Handlungen oder Verbindlichkeiten der Bank noch eine Haftung der Bank
 für Handlungen oder Verbindlichkeiten der Organisation.
@@ -503,8 +472,7 @@ Sofern keine andere Stelle bestimmt wird, dient die für die Bank bestimmte Verb
 Abschnitt 11: Veröffentlichung von Berichten und Übermittlung
 von Informationen
 (a) Die Organisation veröffentlicht Jahresberichte mit einer geprüften Jahresrechnung und übermittelt den Mitgliedern in angemessenen Zeitabständen
-zusammengefasste Übersichten über ihre finanzielle Lage und über die
-Ergebnisse ihrer Geschäftstätigkeit.
+zusammengefasste Übersichten über ihre finanzielle Lage und über die Ergebnisse ihrer Geschäftstätigkeit.
 (b) Die Organisation kann auch andere Berichte veröffentlichen, soweit es ihr
 für die Verwirklichung ihrer Ziele wünschenswert erscheint.
 (c) Die Mitglieder erhalten Abdrucke aller gemäss diesem Abschnitt gefertigten
@@ -544,9 +512,9 @@ Abschnitt 4: Rechte und Pflichten der Regierungen, deren Mitgliedschaft erlischt
 der Organisation als Mitglied, Kreditnehmer, Bürge oder in anderer Eigenschaft übernommen hat, haftbar, soweit in diesem Abschnitt nichts anderes
 vorgesehen ist.
 (b) Erlischt die Mitgliedschaft einer Regierung, so nehmen die Organisation und
-diese Regierung eine gegenseitige Abrechnung vor. Im Rahmen dieser
-Abrechnung können die Organisation und die Regierung vereinbaren, welche Beträge an die Regierung auf Grund ihrer Zeichnung zu zahlen sind und
-zu welcher Zeit und in welchen Währungen die Zahlung erfolgen soll. Als
+diese Regierung eine gegenseitige Abrechnung vor. Im Rahmen dieser Abrechnung können die Organisation und die Regierung vereinbaren, welche
+Beträge an die Regierung auf Grund ihrer Zeichnung zu zahlen sind und zu
+welcher Zeit und in welchen Währungen die Zahlung erfolgen soll. Als
 «Zeichnung» einer Mitgliedsregierung sind im Sinne dieses Artikels sowohl
 die Erstzeichnung als auch jede Zusatzzeichnung dieser Mitgliedsregierung
 zu verstehen.
@@ -557,8 +525,7 @@ zu verstehen.
 
 Wirtschaftliche und technische Zusammenarbeit
 
-(c) Ist binnen sechs Monaten nach dem Erlöschen der Mitgliedschaft der Regierung oder innerhalb einer anderen zwischen der Organisation und der Regierung einvernehmlich festgesetzten Frist eine solche Vereinbarung nicht
-zustande gekommen, so gelten folgende Bestimmungen:
+(c) Ist binnen sechs Monaten nach dem Erlöschen der Mitgliedschaft der Regierung oder innerhalb einer anderen zwischen der Organisation und der Regierung einvernehmlich festgesetzten Frist eine solche Vereinbarung nicht zustande gekommen, so gelten folgende Bestimmungen:
 (i) Die Regierung wird von jeder weiteren Zahlungsverpflichtung gegenüber der Organisation auf Grund ihrer Zeichnung befreit; sie hat jedoch
 an die Organisation unverzüglich die im Zeitpunkt des Erlöschens der
 Mitgliedschaft fälligen und noch ausstehenden Beträge zu zahlen, welche nach Ansicht der Organisation zur Erfüllung ihrer zu dem genannten Zeitpunkt im Rahmen ihrer Finanzierungstätigkeit bestehenden
@@ -574,16 +541,13 @@ benötigt werden.
 (iii) Die Organisation zahlt an die Regierung einen proportionalen Anteil aller Beträge aus, die bei der Organisation nach dem Zeitpunkt des Erlöschens der Mitgliedschaft der Regierung zur Tilgung von vor diesem
 Zeitpunkt gewährten Darlehen eingehen; dies gilt jedoch nicht für Darlehen aus Ergänzungsleistungen, welche der Organisation auf Grund
 von Vereinbarungen, die besondere Liquidationsrechte vorsehen, zur
-Verfügung gestellt worden sind. Dieser Anteil muss im gleichen Verhältnis zur gesamten Kapitalsumme dieser Darlehen stehen wie der
-Gesamtbetrag, der von der Regierung auf Grund ihrer Zeichnung gezahlt und ihr nicht auf Grund der Ziffer (ii) erstattet worden ist, zu dem
-Gesamtbetrag, welchen alle Mitglieder auf Grund ihrer Zeichnungen
-gezahlt haben und der von der Organisation im Zeitpunkt des Erlöschens der Mitgliedschaft der Regierung verwendet worden ist oder zur
-Erfüllung ihrer im Rahmen ihrer Finanzierungstätigkeit bestehenden
-Auszahlungsverpflichtungen nach ihrer Ansicht noch benötigt wird.
-Diese Zahlung der Organisation erfolgt in Teilbeträgen entsprechend
-dem Eingang der erwähnten Kapitalrückzahlungen bei der Organisation, jedoch höchstens einmal im Jahr. Diese Teilbeträge werden in den
-bei der Organisation eingegangenen Währungen gezahlt; die Organisation kann jedoch nach ihrem Ermessen auch Zahlungen in der Währung
-der betreffenden Regierung leisten.
+Verfügung gestellt worden sind. Dieser Anteil muss im gleichen Verhältnis zur gesamten Kapitalsumme dieser Darlehen stehen wie der Gesamtbetrag, der von der Regierung auf Grund ihrer Zeichnung gezahlt
+und ihr nicht auf Grund der Ziffer (ii) erstattet worden ist, zu dem Gesamtbetrag, welchen alle Mitglieder auf Grund ihrer Zeichnungen gezahlt haben und der von der Organisation im Zeitpunkt des Erlöschens
+der Mitgliedschaft der Regierung verwendet worden ist oder zur Erfüllung ihrer im Rahmen ihrer Finanzierungstätigkeit bestehenden Auszahlungsverpflichtungen nach ihrer Ansicht noch benötigt wird. Diese Zahlung der Organisation erfolgt in Teilbeträgen entsprechend dem
+Eingang der erwähnten Kapitalrückzahlungen bei der Organisation, jedoch höchstens einmal im Jahr. Diese Teilbeträge werden in den bei der
+Organisation eingegangenen Währungen gezahlt; die Organisation kann
+jedoch nach ihrem Ermessen auch Zahlungen in der Währung der
+betreffenden Regierung leisten.
 (iv) Ein der Regierung auf Grund ihrer Zeichnung geschuldeter Betrag kann
 zurückbehalten werden, solange diese Regierung, die Regierung eines
 in ihre Mitgliedschaft einbezogenen Hoheitsgebiets oder eine untergeordnete Gebietskörperschaft oder Stelle der genannten Regierungen
@@ -618,8 +582,7 @@ gesamte Geschäftstätigkeit ein, soweit es sich nicht um die ordnungsgemässe
 Verwertung, Sicherstellung und Erhaltung ihrer Vermögenswerte und die
 Regelung ihrer Verbindlichkeiten handelt. Bis zur endgültigen Regelung
 dieser Verbindlichkeiten und Verteilung dieser Vermögenswerte bleibt die
-Organisation bestehen, und die gegenseitigen Rechte und Pflichten der
-Organisation und ihrer Mitglieder aus diesem Abkommen bleiben unberührt;
+Organisation bestehen, und die gegenseitigen Rechte und Pflichten der Organisation und ihrer Mitglieder aus diesem Abkommen bleiben unberührt;
 jedoch kann kein Mitglied suspendiert werden oder ausscheiden, und eine
 Verteilung an die Mitglieder darf nur auf Grund dieses Abschnitts erfolgen.
 (b) Eine Verteilung an die Mitglieder auf Grund ihrer Zeichnungen erfolgt erst,
@@ -630,8 +593,7 @@ Verteilung beschlossen hat.
 (c) Vorbehaltlich der vorstehenden Bestimmungen und etwaiger Sondervereinbarungen über die Verwendung von Ergänzungsleistungen, die im Zusammenhang mit der Bereitstellung dieser Mittel an die Organisation getroffen
 worden sind, verteilt sie ihre Vermögenswerte an die Mitglieder anteilmässig
 im Verhältnis zu den von ihnen auf Grund ihrer Zeichnungen eingezahlten
-Beträgen. Voraussetzung für jede Verteilung nach diesem Buchstaben ist
-jedoch, dass alle etwa ausstehenden Forderungen der Organisation gegen das
+Beträgen. Voraussetzung für jede Verteilung nach diesem Buchstaben ist jedoch, dass alle etwa ausstehenden Forderungen der Organisation gegen das
 betreffende Mitglied zuvor geregelt sind. Diese Verteilung wird zu den Zeitpunkten, in den Währungen sowie in bar oder anderen Vermögenswerten
 15
 
@@ -697,12 +659,8 @@ Alle Gouverneure, Direktoren, Stellvertreter, leitenden Angestellten und das ges
 geniessen Immunität gegenüber gerichtlichen Verfahren, die sich auf Handlungen beziehen, die sie in ihrer amtlichen Eigenschaft vorgenommen haben,
 soweit die Organisation diese Immunität nicht aufhebt;
 
-(ii) geniessen, falls sie nicht einheimische Staatsangehörige sind, die gleiche
-Befreiung von Einwanderungsbeschränkungen, von der Meldepflicht für
-Ausländer und von staatlichen Dienstverpflichtungen und die gleichen
-Erleichterungen in bezug auf Devisenbeschränkungen, wie sie die Mitglieder
-den Vertretern und Bediensteten vergleichbaren Ranges anderer Mitglieder
-gewähren;
+(ii) geniessen, falls sie nicht einheimische Staatsangehörige sind, die gleiche Befreiung von Einwanderungsbeschränkungen, von der Meldepflicht für Ausländer und von staatlichen Dienstverpflichtungen und die gleichen Erleichterungen in bezug auf Devisenbeschränkungen, wie sie die Mitglieder den
+Vertretern und Bediensteten vergleichbaren Ranges anderer Mitglieder gewähren;
 (iii) geniessen in bezug auf Reiseerleichterungen die gleiche Behandlung, wie sie
 die Mitglieder den Vertretern und Bediensteten vergleichbaren Ranges anderer Mitglieder gewähren.
 Abschnitt 9: Befreiung von der Besteuerung
@@ -758,39 +716,37 @@ Annahme durch drei Fünftel von Mitgliedern, die vier Fünftel der gesamten
 Stimmrechte vertreten, bestätigt die Organisation diese Annahme durch formelle Mitteilung an alle Mitglieder.
 (b) Ungeachtet des Buchstaben (a) ist die Annahme durch sämtliche Mitglieder
 erforderlich für eine Änderung
-(i) des Rechts zum Austritt aus der Organisation gemäss Artikel VII
-Abschnitt 1,
+(i) des Rechts zum Austritt aus der Organisation gemäss Artikel VII Abschnitt 1,
 (ii) des durch Artikel III Abschnitt 1 Buchstabe (c) gewährleisteten Rechts,
 (iii) der in Artikel II Abschnitt 3 vorgesehenen Haftungsbeschränkung.
 (c) Änderungen werden für alle Mitglieder drei Monate nach der formellen Mitteilung verbindlich, sofern nicht in dem Rundschreiben oder Telegramm eine
 kürzere Frist festgesetzt ist.
+
+18
+
+Internationale Entwicklungsorganisation
+
 Art. X
+
+0.979.3
 
 Auslegung und Schiedsgerichtsverfahren
 
 (a) Alle Zweifelsfragen bezüglich der Auslegung dieses Abkommens, die sich
 zwischen einem Mitglied und der Organisation oder zwischen Mitgliedern
-der Organisation ergeben, sind den Direktoren zur Entscheidung zu unter18
-
-Internationale Entwicklungsorganisation
-
-0.979.3
-
-breiten. Wenn die Frage ein Mitglied der Organisation besonders betrifft, das
-nicht zur Ernennung eines Direktors der Bank berechtigt ist, so ist es zu
-einer Vertretung gemäss Artikel VI Abschnitt 4 Buchstabe (g) berechtigt.
+der Organisation ergeben, sind den Direktoren zur Entscheidung zu unterbreiten. Wenn die Frage ein Mitglied der Organisation besonders betrifft, das
+nicht zur Ernennung eines Direktors der Bank berechtigt ist, so ist es zu einer Vertretung gemäss Artikel VI Abschnitt 4 Buchstabe (g) berechtigt.
 (b) Haben die Direktoren gemäss Buchstabe (a) eine Entscheidung getroffen, so
 kann jedes Mitglied verlangen, dass die Frage an den Gouverneursrat verwiesen wird; dessen Entscheidung ist endgültig. Solange das Ergebnis der
 Verweisung an den Gouverneursrat nicht vorliegt, kann die Organisation,
-soweit sie es für erforderlich hält, nach Massgabe der Entscheidung der
-Direktoren handeln.
+soweit sie es für erforderlich hält, nach Massgabe der Entscheidung der Direktoren handeln.
 (c) Kommt es zwischen der Organisation und einem Staat, der als Mitglied ausgeschieden ist, oder nach der endgültigen Einstellung der Geschäftstätigkeit
 der Organisation zwischen dieser und einem Mitglied zu einer Meinungsverschiedenheit, so ist diese zur Entscheidung einem aus drei Schiedsrichtern
 bestehenden Schiedsgericht zu unterbreiten; ein Schiedsrichter wird von der
 Organisation, der zweite von dem beteiligten Staat und der Obmann des
 Schiedsgerichts, sofern die Parteien nichts anderes vereinbaren, von dem
-Präsidenten des Internationalen Gerichtshofs oder einer anderen durch allgemeine Anordnung der Organisation bestimmten Instanz ernannt. Der
-Obmann ist befugt, alle Verfahrensfragen zu regeln, über die sich die Parteien nicht zu einigen vermögen.
+Präsidenten des Internationalen Gerichtshofs oder einer anderen durch allgemeine Anordnung der Organisation bestimmten Instanz ernannt. Der Obmann ist befugt, alle Verfahrensfragen zu regeln, über die sich die Parteien
+nicht zu einigen vermögen.
 Art. XI
 
 Schlussbestimmungen
@@ -805,8 +761,6 @@ Abschnitt 2: Unterzeichnung
 Abkommen in Übereinstimmung mit ihrem innerstaatlichen Recht angenommen und alle notwendigen Schritte unternommen hat, um alle ihre Verpflichtungen aus diesem Abkommen zu erfüllen.
 (b) Jede Regierung wird mit Wirkung von dem Zeitpunkt an Mitglied der Organisation, zu dem die in Buchstabe (a) bezeichnete Urkunde in ihrem Namen
 hinterlegt wird; jedoch kann keine Regierung Mitglied werden, solange dieses Abkommen nicht gemäss Abschnitt 1 in Kraft getreten ist.
-(c) Dieses Abkommen liegt für die Regierungen der im Verzeichnis A genannten Staaten bis zum Geschäftsschluss am 31. Dezember 1960 in der Hauptgeschäftsstelle der Bank zur Unterzeichnung auf; die Direktoren der Bank
-können jedoch die Zeit der Auflegung dieses Abkommens zur Unterzeich-
 
 19
 
@@ -814,7 +768,8 @@ können jedoch die Zeit der Auflegung dieses Abkommens zur Unterzeich-
 
 Wirtschaftliche und technische Zusammenarbeit
 
-nung um höchstens sechs Monate verlängern, wenn es bis zu dem genannten
+(c) Dieses Abkommen liegt für die Regierungen der im Verzeichnis A genannten Staaten bis zum Geschäftsschluss am 31. Dezember 1960 in der Hauptgeschäftsstelle der Bank zur Unterzeichnung auf; die Direktoren der Bank
+können jedoch die Zeit der Auflegung dieses Abkommens zur Unterzeichnung um höchstens sechs Monate verlängern, wenn es bis zu dem genannten
 Zeitpunkt nicht in Kraft getreten ist.
 (d) Nach dem Inkrafttreten dieses Abkommens liegt es für die Regierung eines
 jeden Staates zur Unterzeichnung auf, deren Mitgliedschaft gemäss Artikel II Abschnitt 1 Buchstabe (b) genehmigt worden ist.
@@ -828,8 +783,7 @@ Abschnitt 4: Aufnahme der Geschäftstätigkeit der Organisation
 (a) Sobald dieses Abkommen gemäss Abschnitt 1 in Kraft getreten ist, beruft
 der Präsident eine Sitzung der Direktoren ein.
 (b) Die Organisation nimmt am Tage dieser Sitzung ihre Geschäftstätigkeit auf.
-(c) Bis zur ersten Sitzung des Gouverneursrats können die Direktoren alle
-Befugnisse des Gouverneursrats mit Ausnahme derjenigen ausüben, die nach
+(c) Bis zur ersten Sitzung des Gouverneursrats können die Direktoren alle Befugnisse des Gouverneursrats mit Ausnahme derjenigen ausüben, die nach
 diesem Abkommen dem Gouverneursrat vorbehalten sind.
 Abschnitt 5: Registrierung
 Die Bank ist ermächtigt, dieses Abkommen gemäss Artikel 102 der Charta der
@@ -1026,14 +980,13 @@ Gesamtsumme
 
 Internationale Entwicklungsorganisation
 
-Geltungsbereich am 20. September 2004
+Geltungsbereich am 14. April 20114
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -1046,6 +999,7 @@ Armenien
 Aserbaidschan
 Äthiopien
 Australien
+Bahamas
 Bangladesch
 Barbados
 Belgien
@@ -1062,7 +1016,7 @@ Chile
 China
 Hongkong
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
@@ -1071,12 +1025,7 @@ Dschibuti
 Ecuador
 El Salvador
 Eritrea
-Fidschi
-Finnland
-Frankreich
-Gabun
-Gambia
-Georgien
+Estland
 
 2. Februar
 1961
@@ -1098,6 +1047,8 @@ Georgien
 1961
 11. Juli
 1960
+23. Juni
+2008
 17. August
 1972
 29. September 1999
@@ -1138,14 +1089,8 @@ Georgien
 1962
 6. Juli
 1994
-29. September 1972
-29. Dezember 1960
-30. Dezember 1960
-4. November 1963
-18. Oktober
-1967
-31. August
-1993
+11. Oktober
+2008
 
 2. Februar
 1961
@@ -1166,6 +1111,8 @@ Georgien
 11. April
 1961
 24. September 1960
+23. Juni
+2008
 17. August
 1972
 29. September 1999
@@ -1206,14 +1153,13 @@ Georgien
 1962
 6. Juli
 1994
-29. September 1972
-29. Dezember 1960
-30. Dezember 1960
-4. November 1963
-18. Oktober
-1967
-31. August
-1993
+11. Oktober
+2008
+
+4
+
+AS 1992 2703, 2005 2113 und 2011 1739. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+
 23
 
 0.979.3
@@ -1223,11 +1169,16 @@ Wirtschaftliche und technische Zusammenarbeit
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Fidschi
+Finnland
+Frankreich
+Gabun
+Gambia
+Georgien
 Ghana
 Grenada
 Griechenland
@@ -1257,22 +1208,24 @@ Kenia
 Kirgisistan
 Kiribati
 Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
+Kosovo
 Kroatien
 Kuwait
 Laos
 Lesotho
-Lettland
-Libanon
-Liberia
-Libyen
-Luxemburg
-Madagaskar
-Malawi
-Malaysia
 
+29. September 1972
+29. Dezember 1960
+30. Dezember 1960
+4. November 1963
+18. Oktober
+1967
+31. August
+1993
 29. Dezember 1960
 27. August
 1975
@@ -1320,31 +1273,28 @@ Malaysia
 1986
 16. Juni
 1961
+9. Dezember 1977
 8. November 1963
 28. September 1963
 18. Mai
 1961
+29. Juni
+2009
 25. Februar
 1993 N
 13. September 1962
 28. Oktober
 1963
 19. September 1968
-11. August
-1992
-10. April
-1962
-28. März
-1962
-1. August
-1961
-4. Juni
-1964
-25. September 1963
-19. Juli
-1965
-2. September 1960
 
+29. September 1972
+29. Dezember 1960
+30. Dezember 1960
+4. November 1963
+18. Oktober
+1967
+31. August
+1993
 29. Dezember 1960
 27. August
 1975
@@ -1391,30 +1341,19 @@ Malaysia
 1986
 16. Juni
 1961
+9. Dezember 1977
 8. November 1963
 28. September 1963
 18. Mai
 1961
+29. Juni
+2009
 25. Februar
 1993
 13. September 1962
 28. Oktober
 1963
 19. September 1968
-11. August
-1992
-10. April
-1962
-28. März
-1962
-1. August
-1961
-4. Juni
-1964
-25. September 1963
-19. Juli
-1965
-24. September 1960
 
 24
 
@@ -1425,11 +1364,18 @@ Internationale Entwicklungsorganisation
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Lettland
+Libanon
+Liberia
+Libyen
+Luxemburg
+Madagaskar
+Malawi
+Malaysia
 Malediven
 Mali
 Marokko
@@ -1441,6 +1387,7 @@ Mexiko
 Mikronesien
 Moldau
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Nepal
@@ -1463,18 +1410,23 @@ Polen
 Portugal
 Ruanda
 Russland
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
 Salomoninseln
 Sambia
-Samoa
-São Tomé und Príncipe
-Saudi-Arabien
-Schweden
-Schweiz
-Senegal
 
+11. August
+1992
+10. April
+1962
+28. März
+1962
+1. August
+1961
+4. Juni
+1964
+25. September 1963
+19. Juli
+1965
+2. September 1960
 13. Januar
 1978
 27. September 1963
@@ -1493,6 +1445,8 @@ Senegal
 1994
 14. Februar
 1991
+18. Januar
+2007
 24. September 1984
 5. November 1962
 6. März
@@ -1529,26 +1483,24 @@ Senegal
 30. September 1963
 16. Juni
 1992
-23. Oktober
-1987
-28. April
-1982
-30. August
-1982
 21. Juli
 1980
 23. September 1965
-28. Juni
-1974
-30. September 1977
-30. Dezember 1960
-21. Juni
-1960
-29. Mai
-1992
-31. August
-1962
 
+11. August
+1992
+10. April
+1962
+28. März
+1962
+1. August
+1961
+4. Juni
+1964
+25. September 1963
+19. Juli
+1965
+24. September 1960
 13. Januar
 1978
 27. September 1963
@@ -1567,6 +1519,8 @@ Senegal
 1994
 14. Februar
 1991
+18. Januar
+2007
 24. September 1984
 5. November 1962
 6. März
@@ -1601,24 +1555,9 @@ Senegal
 30. September 1963
 16. Juni
 1992
-23. Oktober
-1987
-28. April
-1982
-30. August
-1982
 21. Juli
 1980
 23. September 1965
-28. Juni
-1974
-30. September 1977
-30. Dezember 1960
-24. September 1960
-29. Mai
-1992
-31. August
-1962
 25
 
 0.979.3
@@ -1628,18 +1567,28 @@ Wirtschaftliche und technische Zusammenarbeit
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Samoa
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien
 Sierra Leone
 Simbabwe
+Singapur
 Slowakei
 Slowenien
 Somalia
 Spanien
 Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Swasiland
@@ -1647,6 +1596,7 @@ Syrien
 Tadschikistan
 Tansania
 Thailand
+Timor-Leste
 Togo
 Tonga
 Trinidad und Tobago
@@ -1654,19 +1604,31 @@ Tschad
 Tschechische Republik
 Tunesien
 Türkei
+Tuvalu
 Uganda
+Ukraine
 Ungarn
 Usbekistan
 Vanuatu
 Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich
-Vietnam
-Zentralafrikanische Republik
-Zypern
 
+28. Juni
+1974
+30. September 1977
+30. Dezember 1960
+21. Juni
+1960
+29. Mai
+1992
+31. August
+1962
+25. Februar
+1993
 13. November 1962
 29. September 1980
+27. September 2002
 1. Januar
 1993 N
 25. Februar
@@ -1677,6 +1639,12 @@ Zypern
 1960
 27. Juni
 1961
+23. Oktober
+1987
+28. April
+1982
+30. August
+1982
 12. Oktober
 1960
 25. August
@@ -1688,6 +1656,8 @@ Zypern
 1993
 6. November 1962
 24. September 1960
+23. Juli
+2002
 21. August
 1962
 23. Oktober
@@ -1699,7 +1669,11 @@ Zypern
 1993 N
 30. Dezember 1960
 22. Dezember 1960
+24. Juni
+2010
 27. September 1963
+27. Mai
+2004
 29. April
 1985
 24. September 1992
@@ -1708,15 +1682,21 @@ Zypern
 9. August
 1960
 14. September 1960
-27. Juli
-1960
-27. August
-1963
-2. März
-1962
 
+28. Juni
+1974
+30. September 1977
+30. Dezember 1960
+24. September 1960
+29. Mai
+1992
+31. August
+1962
+25. Februar
+1993
 13. November 1962
 29. September 1980
+27. September 2002
 1. Januar
 1993
 25. Februar
@@ -1727,6 +1707,12 @@ Zypern
 1960
 27. Juni
 1961
+23. Oktober
+1987
+28. April
+1982
+30. August
+1982
 12. Oktober
 1960
 24. September 1960
@@ -1737,6 +1723,8 @@ Zypern
 1993
 6. November 1962
 24. September 1960
+23. Juli
+2002
 21. August
 1962
 23. Oktober
@@ -1748,7 +1736,11 @@ Zypern
 1993
 30. Dezember 1960
 22. Dezember 1960
+24. Juni
+2010
 27. September 1963
+27. Mai
+2004
 29. April
 1985
 24. September 1992
@@ -1756,10 +1748,42 @@ Zypern
 23. Dezember 1981
 24. September 1960
 24. September 1960
+
+26
+
+0.979.3
+
+Internationale Entwicklungsorganisation
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Vietnam
+Zentralafrikanische Republik
+Zypern
+
+27. Juli
+27. August
+2. März
+
+Inkrafttreten
+
+1960
+1963
+1962
+
 24. September 1960
 27. August
 1963
 2. März
 1962
 
-26
+27
+
+0.979.3
+
+28
+
+Wirtschaftliche und technische Zusammenarbeit
