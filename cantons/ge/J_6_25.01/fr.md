@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 25.01"
 title: "Règlement sur l'accueil et le placement d'enfants hors du foyer familial"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/179117/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/179119/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31768"
 format: "pdf"
 ---
@@ -54,8 +54,10 @@ Sur demande, l'émolument fixé par l'office peut être réduit ou remis si les 
 
 Chapitre IV Amendes
 Art. 7 Compétence
-1 L'office est compétent pour prononcer la sanction prévue à l'article 26 de l'ordonnance réglant le placement d'enfants à des fins d'entretien et en vue d'adoption, du 19 octobre 1977.
-2 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+1 L'office est compétent pour prononcer la sanction prévue à l'article 26 de l'ordonnance fédérale réglant le placement d'enfants à des fins d'entretien et en vue d'adoption, du 19
+octobre 1977.
+2 La procédure est régie par le code de procédure pénale suisse, du 5 octobre 2007, et par l’article 11 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière
+pénale, du 27 août 2009.(2)
 
 Chapitre V Dispositions finales et transitoires
 Art. 8 Entrée en vigueur
@@ -78,8 +80,11 @@ Entrée en vigueur
 13.09.2007
 
 18.05.2010
+06.04.2011
 
 18.05.2010
+14.04.2011
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+2. n.t. : 7/2
