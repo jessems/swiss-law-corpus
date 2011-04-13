@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.08"
 title: "Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172360/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/172362/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31138"
 format: "pdf"
 ---
@@ -20,17 +20,17 @@ Tableau historique
 du 25 juillet 2007
 (Entrée en vigueur : 31 juillet 2007)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 74 à 86, 91, 92, 372, 377, 378, 380 et 388, alinéa 3, du code pénal suisse, du 21 décembre 1937;
 vu les articles 3, 34b, 60a, 190 à 192 et 215, alinéa 3, du code pénal militaire, du 13 juin 1927;
-vu les articles 1, 4, 15, 19 et 20 de l'ordonnance relative au code pénal et au code pénal militaire, du 19 septembre 2006;
+vu les articles 1, 4, 15, 19 et 20 de l'ordonnance fédérale relative au code pénal et au code pénal militaire, du 19 septembre 2006;
 vu l'article 212, alinéa 1, de la procédure pénale militaire, du 23 mars 1979;
-vu l'article 68 de l'ordonnance concernant la justice pénale militaire, du 24 octobre 1979;
-vu le Concordat sur l'exécution des peines et mesures concernant les adultes et les jeunes adultes dans les cantons romands et du Tessin, du 22 octobre 1984;
+vu l'article 68 de l'ordonnance fédérale concernant la justice pénale militaire, du 24 octobre 1979;
+vu le Concordat sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (concordat latin sur la détention
+pénale des adultes), du 10 avril 2006;(2)
 vu les décisions de la Conférence romande des autorités cantonales compétente en matière pénitentiaire;
-vu les articles 8, alinéa 2, lettres d, g, i, et k, 8, alinéas 3 à 6, 9, alinéa 1, lettres a, e, f, g et i, et 9, alinéa 2, de la loi d'application du code pénal suisse et d'autres lois fédérales en
-matière pénale, du 17 novembre 2006;
-vu les articles 376 à 378 du code de procédure pénale, du 29 septembre 1977,
+vu les articles 5, alinéa 2, lettres d, g, i et k, 5, alinéas 3 à 6, 6, alinéa 1, lettres a, e, f, g et i, 6, alinéa 2, 40 et 42 de la loi d'application du code pénal suisse et d'autres lois fédérales en
+matière pénale, du 27 août 2009,(2)
 arrête :
 
 Titre I Dispositions générales
@@ -122,8 +122,8 @@ service placeur) est l'autorité de placement du canton de Genève.
 2 Les autorités de placement décident de la forme d'exécution.
 3 Le directeur du service gère les entrées. Il peut déléguer cette tâche au directeur de l'établissement.
 Art. 10 Informations à l'autorité de placement
-1 Le directeur de l'établissement porte à la connaissance du service placeur les informations et pièces susceptibles d'être transmises au procureur général pour requérir une décision du
-Tribunal d'application des peines et mesures ou pouvant justifier une modification de la forme d'exécution.
+1 Le directeur de l'établissement porte à la connaissance du service placeur les informations et pièces susceptibles d'être transmises au Ministère public pour requérir une décision du
+Tribunal d'application des peines et des mesures ou pouvant justifier une modification de la forme d'exécution.(2)
 2 Le directeur de l'établissement informe également les autorités de placement des autres cantons des faits pouvant aboutir à des décisions postérieures au jugement.
 Art. 11 Ecrou
 1 Nul ne peut être placé dans un établissement s'il ne fait pas l'objet d'un ordre d'écrou délivré par l'autorité compétente.
@@ -187,8 +187,8 @@ Art. 24 Service médical
 1 Sur demande, la personne détenue est autorisée à consulter un médecin. Le directeur de l'établissement peut contraindre une personne détenue à se soumettre à un contrôle médical,
 dans l'intérêt de celle-ci, des autres personnes détenues et du personnel.
 2 Les établissements bénéficient des services d'une unité mobile de médecine pénitentiaire ou d'un service médical sur site.
-3 En cas d'urgence ou de nécessité, la personne détenue peut être transférée dans un établissement hospitalier. Elle bénéficie alors du régime ordinaire des patients ou est placée, par
 
+3 En cas d'urgence ou de nécessité, la personne détenue peut être transférée dans un établissement hospitalier. Elle bénéficie alors du régime ordinaire des patients ou est placée, par
 nécessité, au quartier cellulaire de l'Hôpital cantonal. Est réservé l'article 92 du code pénal suisse.
 4 Lorsqu'elles consomment des médicaments, les personnes détenues en informent le personnel. En règle générale, les médicaments ne peuvent être conservés en chambre ou en
 cellule et sont distribués par le personnel.
@@ -269,8 +269,8 @@ tout temps, d'un contrôle par le directeur de l'établissement ou le personnel.
 Chapitre X Discipline et sanctions
 Art. 42 Devoir général
 Les personnes détenues ont l'obligation de respecter les dispositions du présent règlement, les instructions du directeur de l'office pénitentiaire, du directeur du service, ainsi que les
-ordres du directeur de l'établissement et du personnel.
 
+ordres du directeur de l'établissement et du personnel.
 Art. 43 Attitude de la personne détenue
 La personne détenue doit observer une attitude correcte à l'égard du personnel, des autres personnes détenues et des tiers.
 Art. 44 Actes prohibés
@@ -319,12 +319,12 @@ Art. 48 Pétitions, plaintes et dénonciations
 En tout temps, la personne détenue peut adresser, sous pli fermé, une pétition, une plainte ou une dénonciation au directeur de l'établissement, au directeur du service, à l'autorité de
 placement, au directeur de l'office pénitentiaire, au chef du département, à la commission des visiteurs officiels du Grand Conseil ou à toute autre autorité.
 Art. 49 Recours
-1 Le procureur général et la personne condamnée peuvent recourir auprès de la Cour de justice contre les décisions prises par le directeur de l'établissement, le directeur du service et
-le directeur de l'office pénitentiaire en matière d'exécution des peines et des mesures ainsi que de sanctions disciplinaires.
+1 Le Ministère public et la personne condamnée peuvent recourir auprès de la chambre pénale d’appel et de révision de la Cour de justice contre les décisions prises par le directeur de
+l'établissement, le directeur du service et le directeur de l'office pénitentiaire en matière d'exécution des peines et des mesures ainsi que de sanctions disciplinaires.(2)
 2 Le délai de recours est de 30 jours à partir de la notification de la décision.
 3 Toute décision indique le délai et l'autorité de recours.
 4 Le recours n'a d'effet suspensif que si le président de la chambre le décide.
-5 Les articles 376 à 378 du code de procédure pénale, du 29 septembre 1977, sont applicables.
+5 Les articles 379 à 397 du code de procédure pénale suisse, du 5 octobre 2007, sont applicables. (2)
 
 Titre IV Grâce et libération conditionnelle
 Art. 50 Grâce
@@ -353,6 +353,7 @@ Art. 55 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 Art. 56 Dispositions transitoires
 Les dispositions du code pénal suisse modifiées les 13 décembre 2002 et 24 mars 2006 relatives au régime d'exécution des peines et aux droits et obligations du détenu s'appliquent
+
 aussi aux personnes condamnées en vertu de l'ancien droit.
 
 RSG
@@ -373,8 +374,12 @@ Entrée en vigueur
 31.07.2007
 
 18.05.2010
+06.04.2011
 
 18.05.2010
+14.04.2011
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (26/1)
+2. n.t. : 6°cons., 8°cons., 10/1, 49/1, 49/5;
+a. : 9°cons.
