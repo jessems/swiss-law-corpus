@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 15.04"
 title: "Règlement sur l’exercice de la profession d’huissier judiciaire"
 lang: "fr"
-version: "2010-11-11"
-source: "https://www.lexfind.ch/tolv/175381/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/175382/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31416"
 format: "pdf"
 ---
@@ -20,30 +20,29 @@ du 3 juillet 1964
 (Entrée en vigueur : 3 juillet 1964)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 150, lettres a, c et d, de la loi sur l’organisation judiciaire, du 22 novembre 1941 (ci-après : la loi),
+vu la loi sur la profession d’huissier judiciaire, du 19 mars 2010 (ci-après : la loi), (13)
 arrête :
 
 Chapitre I Nomination
 Art. 1 (1) Nombre
 Les huissiers judiciaires sont au nombre de 9.
-Art. 1A (12) Compétence
-Le département de la sécurité, de la police et de l’environnement (ci-après : département) est l’autorité compétente pour appliquer les articles 144 à 149F de la loi et le présent
-règlement.
+Art. 1A (13) Compétence
+Le département de la sécurité, de la police et de l’environnement (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
 Art. 2 (8) Vacance
 En cas de vacance, une inscription est ouverte pendant 15 jours au moins, au département; elle est annoncée par la voie de la Feuille d’avis officielle.
 Art. 3 Inscription
-1 Sont admises à s’inscrire les personnes qui remplissent les conditions de l’article 145 de la loi ainsi que celles qui, sans avoir réussi l’examen prévu à la lettre d, ont présenté une
-demande au département pour le subir. (8)
+1 Sont admises à s’inscrire les personnes qui remplissent les conditions de l’article 4 de la loi ainsi que celles qui, sans avoir réussi l’examen prévu à la lettre d, ont présenté une
+demande au département pour le subir. (13)
 2 A la demande d’inscription sont joints :
 a) un certificat de bonne vie et mœurs;
-b) les certificats attestant l’accomplissement du stage prévu à l’article 145, lettre c, de la loi;
+b) les certificats attestant l’accomplissement du stage prévu à l’article 4, lettre c, de la loi; (13)
 c) le cas échéant, le certificat constatant la réussite de l’examen d’admission.
 3 A la clôture de l’inscription, le département organise, le cas échéant, une session pour les candidats qui ont demandé à subir l’examen. (8)
 Art. 4 (8)
 
 Chapitre II Examen
 Art. 5 Nature de l’examen
-1 L’examen prévu à l’article 145, lettre d, de la loi, comprend des épreuves écrites et des épreuves orales.
+1 L’examen prévu à l’article 4, lettre d, de la loi comprend des épreuves écrites et des épreuves orales. (13)
 2 N’est pas admis à subir les épreuves orales le candidat qui n’a pas obtenu aux épreuves écrites une moyenne de 4 ou dont une épreuve a été appréciée par une note inférieure à 1.
 Art. 6 Epreuves écrites
 Les épreuves écrites comprennent :
@@ -62,12 +61,10 @@ Art. 8 Notes
 2 Le président de la commission d’examen délivre aux candidats un certificat mentionnant la note obtenue pour chaque épreuve.
 Art. 9 Echec
 Le candidat qui n’est pas reçu peut subir à nouveau l’examen à la session suivante. Après le troisième échec, le candidat est définitivement éliminé.
-Art. 9A (5) Recours
-En cas d’échec, le candidat peut recourir contre le résultat de l’examen auprès du Tribunal administratif. Ce dernier ne peut contrôler que la légalité du résultat contesté, l’établissement
-arbitraire d’un fait étant assimilé à une violation du droit.
+Art. 9A (13)
 Art. 10 Commission d’examen
-1 Une commission d'examens composée de 7 à 9 membres, dont 2 huissiers judiciaires, et de 2 suppléants est nommée par le Conseil d'Etat. (10)
-2 La commission est présidée par le conseiller d’Etat chargé du département (11) ou par un des membres de la commission désigné par lui. Elle siège selon les besoins.
+1 La commission de surveillance des huissiers judiciaires exerce la fonction de commission d’examen. (13)
+2 Elle siège selon les besoins. (13)
 3 La commission apprécie la valeur des diplômes, certificats et titres produits par le candidat. Elle peut, si celui-ci justifie de connaissances juridiques et pratiques reconnues suffisantes,
 le dispenser de tout ou partie de l’examen.(5)
 4 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (10)
@@ -81,7 +78,7 @@ judiciaire.
 Chapitre III Obligations des huissiers judiciaires et service auprès des tribunaux
 Art. 12 Devoirs du ministère
 1 Les huissiers doivent faire dans toute l’étendue du canton tous les actes dont la loi les charge. Ils sont tenus d’exercer leur ministère toutes les fois qu’ils en sont requis et sans
-acception de personne, sous réserve des prohibitions pour cause de parenté prévues par la loi de procédure civile.
+acception de personne, sous réserve des prohibitions prévues par la loi.(13)
 2 Ils ont cependant le droit d’exiger le paiement préalable de leurs émoluments et déboursés, conformément au tarif.
 Art. 13 Secret de fonction
 1 Les huissiers sont tenus d’observer le secret dans tous les actes de leur ministère, notamment lorsqu’il s’agit de mesures provisionnelles.
@@ -94,8 +91,8 @@ Art. 15(3) Ventes aux enchères
 En matière de ventes volontaires aux enchères publiques, les obligations des huissiers judiciaires sont déterminées par la loi sur les ventes volontaires aux enchères publiques, du 24
 juin 1983, et par le règlement d’exécution de la loi sur les ventes volontaires aux enchères publiques, du 19 octobre 1983.
 Art. 16 Garantie
-1 La garantie prévue à l'article 147, alinéa 2, de la loi consiste soit en un dépôt d'argent ou de valeurs acceptées par le département, soit en une hypothèque sur des biens suffisants,
-soit en une assurance individuelle ou collective contractée auprès d'une compagnie reconnue en Suisse.(8)
+1 La garantie prévue à l'article 1, alinéa 2, de la loi consiste soit en un dépôt d'argent ou de valeurs acceptées par le département, soit en une hypothèque sur des biens suffisants, soit
+en une assurance individuelle ou collective contractée auprès d'une compagnie reconnue en Suisse.(13)
 2 Si la garantie consiste en une assurance, l’huissier doit justifier périodiquement du paiement de la prime.
 Art. 17(6) Service auprès des tribunaux
 Tableau
@@ -109,7 +106,7 @@ Remplacement
 
 Chapitre IV Commission de surveillance
 Art. 19 Procédure
-1 La commission de surveillance des huissiers judiciaires est présidée par le procureur général.
+1 La commission de surveillance des huissiers judiciaires est présidée par le procureur général ou par un magistrat du Ministère public désigné par lui. (13)
 2 Elle se réunit, sur convocation du département, à la demande de l’un de ses membres ou d’une autorité judiciaire. (8) Elle peut désigner un ou plusieurs de ses membres pour procéder
 à une enquête préparatoire sur les faits qui lui sont déférés.
 3 Aucune sanction ne peut être prononcée contre un huissier qu’après l’avoir entendu ou dûment appelé et par une décision motivée.
@@ -158,11 +155,13 @@ Entrée en vigueur
 10.03.2010
 18.05.2010
 03.11.2010
+06.04.2011
 
 01.08.2009
 01.06.2010
 18.05.2010
 11.11.2010
+14.04.2011
 
 Modifications :
 1. n.t. : 1
@@ -179,3 +178,5 @@ a. : 4
 10. n. : 10/4; n.t. : 10/1
 11. n.t. : rectification selon 7C/1, B 2 05 (1A, 10/2)
 12. n.t. : 1A
+13. n.t. : cons., 1A, 3/1, 3/2b, 5/1, 10/1, 10/2, 12/1, 16/1, 19/1;
+a. : 9A
