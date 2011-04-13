@@ -4,12 +4,13 @@ sr: "0.979.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646"
 title: "Statuto della Banca Internazionale per la Ricostruzione e lo Sviluppo, del 22 luglio 1944 (con. All.)"
 lang: "it"
-version: "2004-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20040920/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20040920-it-pdf-a.pdf"
+version: "2011-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20110414/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20110414-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.979.2
+
 Traduzione1
 
 Statuto
@@ -21,7 +22,7 @@ Approvato dall’Assemblea federale il 4 ottobre 19912
 Firmato e accettato dalla Svizzera il 29 maggio 1992
 Entrato in vigore per la Svizzera il 29 maggio 1992
 
-(Stato 10 maggio 2005)
+(Stato 14 aprile 2011)
 
 I Governi nel nome dei quali è firmato il presente Accordo convengono quanto
 segue:
@@ -101,7 +102,7 @@ di capitale.
 
 Il 27 apr. 1988 il capitale autorizzato della Banca è stato portato a 1 420 500 parti.
 
-Banca Internazionale per la Ricostruzione e lo Sviluppo
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 0.979.2
 
@@ -195,7 +196,7 @@ possono essere cedute soltanto alla Banca.
 
 4
 
-Banca Internazionale per la Ricostruzione e lo Sviluppo
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 Art. III
 
@@ -287,7 +288,7 @@ autorizzati in virtù della presente Sezione.
 
 Sezione aggiunta mediante emendamento entrato in vigore il 17 dic. 1965.
 
-Banca Internazionale per la Ricostruzione e lo Sviluppo
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 Art. IV
 
@@ -381,7 +382,7 @@ I contratti di mutui conclusi ai sensi della sezione 1 (a) (i) o (ii) del presen
 devono essere formulati conformemente alle seguenti clausole di pagamento:
 8
 
-Banca Internazionale per la Ricostruzione e lo Sviluppo
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 0.979.2
 
@@ -476,7 +477,7 @@ obblighi risultanti dai mutui, compresi gli accomodamenti previsti dalla
 sezione 4 (c) del presente articolo o accomodamenti similari.
 10
 
-Banca Internazionale per la Ricostruzione e lo Sviluppo
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 0.979.2
 
@@ -564,7 +565,7 @@ riunioni previste dal Consiglio o convocate dai Direttori esecutivi. Riunioni
 
 12
 
-Banca Internazionale per la Ricostruzione e lo Sviluppo
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 0.979.2
 
@@ -645,7 +646,7 @@ Direttori esecutivi.
 
 14
 
-Banca Internazionale per la Ricostruzione e lo Sviluppo
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 0.979.2
 
@@ -729,7 +730,7 @@ designato.
 
 16
 
-Banca Internazionale per la Ricostruzione e lo Sviluppo
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 0.979.2
 
@@ -820,7 +821,7 @@ l’ammontare della riserva costituita per farvi fronte, tale Governo è
 
 18
 
-Banca Internazionale per la Ricostruzione e lo Sviluppo
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 0.979.2
 
@@ -915,7 +916,7 @@ di stipulare contratti;
 
 20
 
-Banca Internazionale per la Ricostruzione e lo Sviluppo
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 0.979.2
 
@@ -971,8 +972,7 @@ dalla Banca ai propri Direttori esecutivi, supplenti, dirigenti o impiegati, se
 essi non siano cittadini, sudditi o nazionali del Paese in cui esercitano le loro
 funzioni.
 (c) Nessuna imposta, di qualsiasi natura, può essere riscossa sulle obbligazioni o
-sui valori emessi dalla Banca, né sui suoi dividendi e interessi relativi,
-chiunque sia il detentore di tali titoli;
+sui valori emessi dalla Banca, né sui suoi dividendi e interessi relativi, chiunque sia il detentore di tali titoli;
 (i) se detta imposta costituisca una misura discriminatoria nei confronti di
 tale azione, od obbligazione per il solo fatto che sia emessa dalla Banca;
 (ii) o se detta imposta abbia per sola base giuridica il luogo o la moneta
@@ -1009,7 +1009,7 @@ Stati membri che rappresentino l’85 per cento5 dei voti attribuiti abbiano
 L’espressione: «quattro quinti» è stata sostituita con quella: «85 per cento», in virtù di un
 emendamento entrato in vigore il 16 feb. 1989.
 
-Banca Internazionale per la Ricostruzione e lo Sviluppo
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 0.979.2
 
@@ -1102,7 +1102,7 @@ dei territori sotto la loro protezione, sovranità o autorità, e dei territori 
 quali esercitano un mandato.
 24
 
-Banca Internazionale per la Ricostruzione e lo Sviluppo
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 0.979.2
 
@@ -1254,7 +1254,7 @@ Totale
 La quota della Danimarca è fissata dalla Banca dopo che la Danimarca abbia accettato di
 affiliarsi, conformemente agli articoli del presente Accordo.
 
-Banca Internazionale per la Ricostruzione e lo Sviluppo
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 0.979.2
 Allegato B
@@ -1294,7 +1294,7 @@ tali voti.
 
 Cooperazione economica e tecnica
 
-Campo d’applicazione il 20 settembre 2004
+Campo d’applicazione il 14 aprile 20116
 Stati partecipanti
 
 Ratifica
@@ -1333,16 +1333,12 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
-Cina
+Cinaa
 Hong Kong
 Cipro
-Colombia
-Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Sud)
 
 14 luglio
 15 ottobre
@@ -1376,16 +1372,14 @@ Corea (Sud)
 10 luglio
 27 dicembre
 20 novembre
+1° gennaio
 10 luglio
 31 dicembre
 15 maggio
 18 giugno
 21 dicembre
-24 dicembre
-28 ottobre
-10 luglio
-28 settembre
-26 agosto
+
+6
 
 28
 
@@ -1423,16 +1417,12 @@ Entrata in vigore
 1963
 1945
 1978
+1993 S
 1963
 1945
 1980
 1997
 1961
-1946
-1976
-1963
-1963
-1955
 
 14 luglio
 15 ottobre
@@ -1466,16 +1456,16 @@ Entrata in vigore
 10 luglio
 27 dicembre
 20 novembre
+1° gennaio
 10 luglio
 31 dicembre
 15 maggio
 1° luglio
 21 dicembre
-24 dicembre
-28 ottobre
-10 luglio
-28 settembre
-26 agosto
+
+RU 1992 2674, 2005 2111 e 2011 2337.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1955
 1991
@@ -1509,20 +1499,16 @@ Entrata in vigore
 1963
 1945
 1978
+1993
 1963
 1945
 1980
 1997
 1961
-1946
-1976
-1963
-1963
-1955
 
 0.979.2
 
-Banca Internazionale per la Ricostruzione e lo Sviluppo
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 Stati partecipanti
 
@@ -1530,11 +1516,17 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Colombia
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Sud)
 Costa Rica
-Croazia
 Côte d’Ivoire
+Croazia
 Danimarca
 Dominica
+Domenicana, Repubblicab
 Ecuador
 Egitto
 El Salvador
@@ -1565,21 +1557,21 @@ Guyana
 Haiti
 Honduras
 India
-Indonesia
+Indonesiab
 Iran
 Iraq
-Irlanda
-Islanda
-Isole Marshall
-Israele
-Italia
-Kazakstan
 
+24 dicembre
+28 ottobre
+10 luglio
+28 settembre
+26 agosto
 8 gennaio
-25 febbraio
 11 marzo
+25 febbraio
 30 marzo
 29 settembre
+18 settembre
 28 dicembre
 26 dicembre
 14 marzo
@@ -1613,20 +1605,20 @@ Kazakstan
 13 aprile
 29 dicembre
 26 dicembre
-8 agosto
-27 dicembre
-21 maggio
-12 luglio
-27 marzo
-23 luglio
 
 Entrata in vigore
 
 1946
-1993 S
+1976
 1963
+1963
+1955
+1946
+1963
+1993 S
 1946
 1980
+1961
 1945
 1945
 1946
@@ -1660,18 +1652,18 @@ Entrata in vigore
 1967
 1945
 1945
-1957
-1945
-1992
-1954
-1947
-1992
 
+24 dicembre
+28 ottobre
+10 luglio
+28 settembre
+26 agosto
 8 gennaio
-25 febbraio
 11 marzo
+25 febbraio
 30 marzo
 29 settembre
+18 settembre
 28 dicembre
 27 dicembre
 14 marzo
@@ -1705,18 +1697,18 @@ Entrata in vigore
 13 aprile
 29 dicembre
 27 dicembre
-8 agosto
-27 dicembre
-21 maggio
-12 luglio
-27 marzo
-23 luglio
 
 1946
-1993
+1976
 1963
+1963
+1955
+1946
+1963
+1993
 1946
 1980
+1961
 1945
 1945
 1946
@@ -1750,12 +1742,6 @@ Entrata in vigore
 1967
 1945
 1945
-1957
-1945
-1992
-1954
-1947
-1992
 29
 
 0.979.2
@@ -1768,9 +1754,16 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Irlanda
+Islanda
+Isole Marshall
+Israele
+Italia
+Kazakstan
 Kenya
 Kirghizistan
 Kiribati
+Kosovo
 Kuwait
 Laos
 Lesotho
@@ -1794,6 +1787,7 @@ Messico
 Micronesia
 Moldova
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -1804,18 +1798,17 @@ Nigeria
 Norvegia
 Nuova Zelanda
 Oman
-Paesi Bassi
-Pakistan
-Palau
-Panama
-Papua Nuova Guinea
-Paraguay
-Perù
-Polonia
 
+8 agosto
+27 dicembre
+21 maggio
+12 luglio
+27 marzo
+23 luglio
 3 febbraio
 18 settembre
 29 settembre
+22 giugno
 13 settembre
 5 luglio
 25 luglio
@@ -1839,6 +1832,7 @@ Polonia
 24 giugno
 12 agosto
 14 febbraio
+18 gennaio
 24 settembre
 3 gennaio
 25 settembre
@@ -1849,22 +1843,21 @@ Polonia
 27 dicembre
 31 agosto
 23 dicembre
-26 dicembre
-11 luglio
-16 dicembre
-14 marzo
-9 ottobre
-28 dicembre
-31 dicembre
-27 giugno
 
 30
 
 Entrata in vigore
 
+1957
+1945
+1992
+1954
+1947
+1992
 1964
 1992
 1986
+2009
 1962
 1961
 1968
@@ -1888,6 +1881,7 @@ Entrata in vigore
 1993
 1992
 1991
+2007
 1984
 1952
 1990
@@ -1898,18 +1892,17 @@ Entrata in vigore
 1945
 1961
 1971
-1945
-1950
-1996
-1946
-1975
-1945
-1945
-1986
 
+8 agosto
+27 dicembre
+21 maggio
+12 luglio
+27 marzo
+23 luglio
 3 febbraio
 18 settembre
 29 settembre
+22 giugno
 13 settembre
 5 luglio
 25 luglio
@@ -1933,6 +1926,7 @@ Entrata in vigore
 24 giugno
 12 agosto
 14 febbraio
+18 gennaio
 24 settembre
 3 gennaio
 25 settembre
@@ -1943,18 +1937,17 @@ Entrata in vigore
 27 dicembre
 31 agosto
 23 dicembre
-27 dicembre
-11 luglio
-16 dicembre
-14 marzo
-9 ottobre
-28 dicembre
-31 dicembre
-27 giugno
 
+1957
+1945
+1992
+1954
+1947
+1992
 1964
 1992
 1986
+2009
 1962
 1961
 1968
@@ -1978,6 +1971,7 @@ Entrata in vigore
 1993
 1992
 1991
+2007
 1984
 1952
 1990
@@ -1988,18 +1982,10 @@ Entrata in vigore
 1945
 1961
 1971
-1945
-1950
-1997
-1946
-1975
-1945
-1945
-1986
 
 0.979.2
 
-Banca Internazionale per la Ricostruzione e lo Sviluppo
+Banca Internazionale per la Ricostruzione e lo Sviluppo. Statuto
 
 Stati partecipanti
 
@@ -2007,12 +1993,18 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Paesi Bassi
+Pakistan
+Palau
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia
 Portogallo
 Qatar
 Regno Unito
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Russia
@@ -2021,8 +2013,11 @@ Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
+San Marino
+São Tomé e Príncipe
 Seicelle
 Senegal
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -2038,26 +2033,23 @@ Suriname
 Svezia
 Svizzera
 Swaziland
-São Tomé e Príncipe
 Tagikistan
 Tanzania
 Thailandia
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Ucraina
-Uganda
-Ungheria
+Timor Est
 
+26 dicembre
+11 luglio
+16 dicembre
+14 marzo
+9 ottobre
+28 dicembre
+31 dicembre
+27 giugno
 29 marzo
 25 settembre
 27 dicembre
 10 luglio
-1° gennaio
-18 settembre
 15 dicembre
 30 settembre
 16 giugno
@@ -2066,8 +2058,11 @@ Ungheria
 31 agosto
 22 settembre
 28 giugno
+21 settembre
+30 settembre
 29 settembre
 31 agosto
+25 febbraio
 10 settembre
 3 agosto
 10 aprile
@@ -2083,28 +2078,25 @@ Ungheria
 31 agosto
 29 maggio
 22 settembre
-30 settembre
 4 giugno
 10 settembre
 3 maggio
-1° agosto
-13 settembre
-16 settembre
-14 aprile
-11 marzo
-22 settembre
-3 settembre
-27 settembre
-7 luglio
+23 luglio
 
 Entrata in vigore
 
+1945
+1950
+1996
+1946
+1975
+1945
+1945
+1986
 1961
 1972
 1945
 1963
-1993 S
-1961
 1972
 1963
 1992
@@ -2113,8 +2105,11 @@ Entrata in vigore
 1982
 1978
 1974
+2000
+1977
 1980
 1962
+1993
 1962
 1966
 1947
@@ -2130,26 +2125,23 @@ Entrata in vigore
 1951
 1992
 1969
-1977
 1993
 1962
 1949
-1962
-1985
-1963
-1958
-1947
-1992
-1992
-1963
-1982
+2002
 
+27 dicembre
+11 luglio
+16 dicembre
+14 marzo
+9 ottobre
+28 dicembre
+31 dicembre
+27 giugno
 29 marzo
 25 settembre
 27 dicembre
 10 luglio
-1° gennaio
-18 settembre
 15 dicembre
 30 settembre
 16 giugno
@@ -2158,8 +2150,11 @@ Entrata in vigore
 31 agosto
 22 settembre
 28 giugno
+21 settembre
+30 settembre
 29 settembre
 31 agosto
+25 febbraio
 10 settembre
 3 agosto
 10 aprile
@@ -2175,26 +2170,23 @@ Entrata in vigore
 31 agosto
 29 maggio
 22 settembre
-30 settembre
 4 giugno
 10 settembre
 3 maggio
-1° agosto
-13 settembre
-16 settembre
-14 aprile
-11 marzo
-22 settembre
-3 settembre
-27 settembre
-7 luglio
+23 luglio
 
+1945
+1950
+1997
+1946
+1975
+1945
+1945
+1986
 1961
 1972
 1945
 1963
-1993
-1961
 1972
 1963
 1992
@@ -2203,8 +2195,11 @@ Entrata in vigore
 1982
 1978
 1974
+2000
+1977
 1980
 1962
+1993
 1962
 1966
 1947
@@ -2220,19 +2215,10 @@ Entrata in vigore
 1951
 1992
 1969
-1977
 1993
 1962
 1949
-1962
-1985
-1963
-1958
-1947
-1992
-1992
-1963
-1982
+2002
 31
 
 0.979.2
@@ -2245,6 +2231,16 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Tuvalu
+Ucraina
+Uganda
+Ungheria
 Uruguay
 Uzbekistan
 Vanuatu
@@ -2254,6 +2250,16 @@ Yemen
 Zambia
 Zimbabwe
 
+1° agosto
+13 settembre
+16 settembre
+14 aprile
+11 marzo
+22 settembre
+24 giugno
+3 settembre
+27 settembre
+7 luglio
 11 marzo
 21 settembre
 28 settembre
@@ -2263,10 +2269,18 @@ Zimbabwe
 23 settembre
 29 settembre
 
-32
-
 Entrata in vigore
 
+1962
+1985
+1963
+1958
+1947
+1992
+2010
+1992
+1963
+1982
 1946
 1992
 1981
@@ -2276,6 +2290,16 @@ Entrata in vigore
 1965
 1980
 
+1° agosto
+13 settembre
+16 settembre
+14 aprile
+11 marzo
+22 settembre
+24 giugno
+3 settembre
+27 settembre
+7 luglio
 11 marzo
 21 settembre
 28 settembre
@@ -2285,6 +2309,24 @@ Entrata in vigore
 23 settembre
 29 settembre
 
+a Data della Dec. del Consiglio degli amministratori della Banca Internazionale per la
+
+Ricostruzione e lo Sviluppo.
+
+b Riammissione.
+
+32
+
+1962
+1985
+1963
+1958
+1947
+1992
+2010
+1992
+1963
+1982
 1946
 1992
 1981
