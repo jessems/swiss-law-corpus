@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2011-01-20"
-source: "https://www.lexfind.ch/tolv/179743/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/179745/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -75,8 +75,8 @@ f) la commission de surveillance des notaires;
 g) la commission d'examens des notaires;
 h) la commission d'examens des avocats;
 i) la commission de surveillance des huissiers judiciaires;
-j) la commission d'examens des huissiers judiciaires;
-k) la commission de taxation des huissiers judiciaires;
+j) (5)
+k) (5)
 l) la commission d'examens des agents d'affaires;
 m) la commission de taxation des agents d'affaires;
 n) la commission de surveillance des agents d'affaires;
@@ -156,8 +156,8 @@ d) la commission d'examen pour la carte professionnelle de chauffeur de taxi emp
 e) le conseil stratégique de la promotion économique;
 f) la commission d'examen pour le certificat de capacité de cafetier, restaurateur et hôtelier;
 g) la commission consultative en matière de planification hospitalière;
-h) la commission quadripartite chargée d'accompagner la mise en place de l'ordonnance sur la limitation de l'admission des fournisseurs de prestations à pratiquer à charge de
-l'assurance-maladie obligatoire;
+h) la commission quadripartite chargée d'accompagner la mise en place de l'ordonnance fédérale sur la limitation de l'admission des fournisseurs de prestations à pratiquer à
+charge de l'assurance-maladie obligatoire;
 i) la commission chargée de statuer sur les demandes de levée du secret professionnel;
 j) la commission de coordination du réseau de soins et du maintien à domicile;
 k) la commission consultative de l'aide sanitaire urgente;
@@ -327,8 +327,10 @@ Entrée en vigueur
 02.12.2010
 
 12.01.2011
+06.04.2011
 
 20.01.2011
+14.04.2011
 
 Modifications :
 1. n. : 7/k
@@ -336,3 +338,4 @@ Modifications :
 3. n. : (d. : 24/5 >> 24/6) 24/5;
 a. : 6/k (d. : 6/l-w >> 6/k-v)
 4. n. : 3/y
+5. a. : 4/j, 4/k
