@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10.12"
 title: "Règlement de l’office cantonal du casier judiciaire"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171541/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/171543/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31047"
 format: "pdf"
 ---
@@ -21,16 +21,15 @@ du 19 décembre 1941
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 62 et 359 à 364 du code pénal;
-vu l’ordonnance du Conseil fédéral sur le casier judiciaire, du 21 décembre 1973; (4)
-vu l’article 8 de la loi pénale genevoise, du 20 septembre 1941; (5)
-vu l’article 13, lettre i, de la loi d’application du code pénal et de la loi fédérale sur le droit pénal administratif, du 14 mars 1975, (5)
+vu l’ordonnance du Conseil fédéral sur le casier judiciaire, du 21 décembre 1973 (ci-après : l’ordonnance fédérale); (4)
+vu l’article 8 de la loi pénale genevoise, du 20 septembre 1941, (5)
 arrête :
 Art. 1
 L’office cantonal du casier judiciaire, placé sous la direction du département de la sécurité, de la police et de l’environnement (10), est rattaché au greffe de la Cour de justice.
 Art. 2
 1 Tous les jugements rendus dans le canton, contradictoirement ou par défaut, non frappés d’opposition et soumis à l’inscription à teneur des articles 62, 360 et 361 du code pénal, 9 à
-12 de l’ordonnance du Conseil fédéral, du 21 décembre 1973, et 8 de la loi pénale genevoise, du 20 septembre 1941, sont communiqués immédiatement à l’office cantonal du casier
-judiciaire par l’autorité qui a prononcé. (4)
+12 de l’ordonnance fédérale et 8 de la loi pénale genevoise, du 20 septembre 1941, sont communiqués immédiatement à l’office cantonal du casier judiciaire par l’autorité qui a
+prononcé.(4)
 2 Il en est de même des décisions qui entraînent une modification des inscriptions ou concernent l’exécution des peines ou mesures de sûreté.
 Art. 3 (4)
 1 L’office inscrit au casier judiciaire les faits donnant lieu à inscription. Il procède à la radiation des condamnations prononcées avec sursis (art. 41, ch. 4, 49, ch. 4, al. 2, du code pénal).
@@ -81,7 +80,7 @@ Les extraits délivrés aux autorités le sont gratuitement, sous la réserve pr
 Art. 11
 1 L’office signale immédiatement au département de la sécurité, de la police et de l’environnement (10) les cas où il y a doute au sujet de la mention à insérer dans les extraits délivrés
 ou sur le droit du requérant à demander la délivrance d’un extrait.
-2 Le département de la sécurité, de la police et de l’environnement (10) statue, sous réserve de recours au Tribunal administratif. (2)
+2 Le département de la sécurité, de la police et de l’environnement statue, sous réserve de recours à la chambre administrative de la Cour de justice. (11)
 Art. 12
 Est abrogé le règlement d’exécution de la loi du 17 mars 1900 sur l’organisation d’un office du casier judiciaire, du 29 juin 1900.
 Art. 13
@@ -113,6 +112,7 @@ Entrée en vigueur
 22.12.1993
 28.02.2006
 18.05.2010
+06.04.2011
 
 18.08.1966
 21.06.1971
@@ -124,6 +124,7 @@ Entrée en vigueur
 01.01.1994
 28.02.2006
 18.05.2010
+14.04.2011
 
 Modifications :
 1. n.t. : 9/1
@@ -136,3 +137,4 @@ Modifications :
 8. n.t. : dénomination du département (1, 11)
 9. n.t. : rectification selon 7C/1, B 2 05 (1, 11)
 10. n.t. : rectification selon 7C/1, B 2 05 (1, 11/1, 11/2)
+11. n.t. : 11/2; a. : 4°cons.
