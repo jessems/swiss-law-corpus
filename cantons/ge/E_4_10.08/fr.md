@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10.08"
 title: "Règlement désignant les autorités compétentes en matière d’application du code pénal"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173061/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/173062/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31201"
 format: "pdf"
 ---
@@ -20,9 +20,8 @@ du 10 mars 1942
 (Entrée en vigueur : 15 mars 1942)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi d’application du code pénal et de la loi fédérale sur le droit pénal administratif, du 14 mars 1975; (3)
-vu la loi sur l’organisation judiciaire, du 22 novembre 1941;
-vu la loi sur l’exécution des peines, la libération conditionnelle et le patronage des détenus libérés, du 22 novembre 1941,
+vu la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009;
+vu la loi sur l’organisation judiciaire, du 26 septembre 2010, (7)
 arrête :
 Art. 1
 Le département de la sécurité, de la police et de l’environnement (6) est l’autorité compétente pour exercer la surveillance sur les établissements publics et privés servant à l’exécution
@@ -69,9 +68,11 @@ Entrée en vigueur
 
 28.02.2006
 18.05.2010
+06.04.2011
 
 28.02.2006
 18.05.2010
+14.04.2011
 
 Modifications :
 1. a. : 2°cons., 7
@@ -81,3 +82,4 @@ Modifications :
 5-6)
 5. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 3, 5, 6)
 6. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 3, 5, 6)
+7. n.t. : cons.
