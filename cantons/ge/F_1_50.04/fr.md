@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.04"
 title: "Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées"
 lang: "fr"
-version: "2009-10-31"
-source: "https://www.lexfind.ch/tolv/170191/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/170192/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30920"
 format: "pdf"
 ---
@@ -19,13 +19,12 @@ Tableau historique
 du 30 septembre 1985
 (Entrée en vigueur : 15 octobre 1985)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu les articles 37, 37bis, 39, 42, 46, 320 et 321 du code pénal suisse, du 21 décembre 1937;
-vu les articles 38, 39, 40 et 150 du code de procédure pénale, du 29 septembre 1977;
-vu les articles 1 et 14 de la loi sur l’exécution des peines, la libération conditionnelle et le patronage des détenus libérés, du 22 novembre 1941;
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu les articles 74 à 92, 320 et 321 du code pénal suisse, du 21 décembre 1937;
+vu les articles 18, alinéa 1, 212, alinéa 3, 214, alinéa 1, 220 à 236, 439 et 440 du code de procédure pénale suisse, du 5 octobre 2007;
 vu l’article 1, alinéas 3 et 4, de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984;
-vu l’article 3 du règlement du service de patronage, du 13 mars 1964;
-vu les articles 11 et 12 du règlement de l’institut universitaire de médecine légale, du 18 juillet 1984,
+vu les articles 2 à 4 du règlement sur le service de probation et d’insertion, du 7 janvier 2009;
+vu les articles 11 et 12 du règlement de l’institut universitaire de médecine légale, du 18 juillet 1984, (7)
 arrête :
 
 Titre I Dispositions générales
@@ -38,7 +37,7 @@ b) détenues en application du droit pénal administratif;
 c) détenues à titre extraditionnel;
 d) détenues sur ordre des autorités fédérales.
 3 Exceptionnellement, elle peut accueillir :
-a) des adolescents à la demande du Tribunal de la jeunesse;
+a) des adolescents à la demande du Tribunal des mineurs; (7)
 b) des condamnés autres que les personnes mentionnées à l’alinéa 2, lettre a.
 c) des détenus à la demande de l’autorité d’un autre canton et avec l’accord du directeur.
 4 Demeurent réservées les dispositions sur l’exécution des arrêts répressifs, sur l’exécution des peines d’arrêts et d’emprisonnement par journées séparées et sous forme de semidétention.
@@ -89,8 +88,8 @@ b) les condamnés;
 c) les adolescents.
 Art. 14 Classement
 1 La direction donne au personnel les ordres relatifs au classement des détenus. Demeurent réservées les instructions spéciales émanant de la direction de l'office pénitentiaire ou de
-
 l'autorité judiciaire.(3)
+
 2 En règle générale et indépendamment des dispositions de l’article 13, le classement s’effectue d’après l’âge des détenus, la gravité et la nature des actes qui leur sont imputés.
 Art. 15 Locaux de détention
 1 Chaque cellule est équipée de manière à permettre une vie décente et conforme aux exigences de la salubrité.
@@ -164,23 +163,23 @@ Art. 33 Journaux
 Sauf ordre contraire de l’autorité dont ils dépendent, les détenus peuvent s’abonner aux journaux et périodiques de leur choix ou les commander par l’intermédiaire du service d’achat
 de la prison.
 Art. 34 Radio et autres moyens audiovisuels
-
 Les détenus peuvent disposer des moyens audiovisuels autorisés par la direction.
+
 Art. 35 Animation
 La direction est responsable de l’animation et des loisirs.
 
 Chapitre VIII Avocats
 Art. 36 Entretiens et visites
-1 Les avocats et les avocats-stagiaires inscrits au tableau officiel dressé par le procureur général sont autorisés à conférer librement et sans témoin avec les détenus pour lesquels ils
-sont constitués et qui ont déjà été interrogés par le juge d’instruction.
+1 Les avocats et les avocats-stagiaires inscrits au tableau officiel dressé par la commission du barreau sont autorisés à conférer librement et sans témoin avec les détenus pour
+lesquels ils sont constitués.(7)
 2 Ils peuvent rendre visite à leurs clients du lundi au vendredi.
 
 Chapitre IX Contacts avec l’extérieur
 Art. 37 Visites
 1 Les détenus ont droit à un parloir une fois par semaine; le nombre des visiteurs est limité à 2.
 2 Les visites ont lieu en présence d’un fonctionnaire de la prison; leur durée est d’une heure au maximum. (3)
-3 Les visiteurs doivent être munis d’une autorisation délivrée par l’autorité dont ils dépendent, soit selon les cas, le juge d’instruction, le Parquet, le Tribunal de la jeunesse, le service de
-l’application des peines et mesures, l’autorité fédérale ou le directeur.
+3 Les visiteurs doivent être munis d’une autorisation délivrée par l’autorité dont ils dépendent, soit, selon les cas, le Ministère public, le Tribunal des mineurs, le service de l’application
+des peines et mesures, l’autorité fédérale ou le directeur.(7)
 4 Dans les cas urgents ou exceptionnels, la direction peut autoriser des visites en dehors des jours et heures fixés, ainsi que des visites supplémentaires.
 Art. 38 Parloirs
 Les visites ont lieu aux parloirs et sont interdites en tout autre endroit. Pendant leur durée, elles sont contrôlées par un fonctionnaire de la prison qui ne doit en aucun cas s’absenter.
@@ -237,14 +236,14 @@ en tout temps faire appel au service médical.(3)
 
 Titre III Règles particulières
 Chapitre I Prévenus
-Art. 48 Isolement
-Tant que le prévenu n‘a pas été entendu par le juge d’instruction, et sauf ordre contraire de ce magistrat, il reste isolé en cellule.
-Art. 49 Régime normal
-Après avoir été entendu par le juge d’instruction et sauf ordre contraire de celui-ci, le prévenu est soumis au régime normal de la détention.
+Art. 48(7) Isolement
+Tant que le prévenu n’a pas été entendu par le Ministère public, et sauf ordre contraire de ce dernier, il reste isolé en cellule.
+Art. 49(7) Régime normal
+Après avoir été entendu par le Ministère public, et sauf ordre contraire de ce dernier, le prévenu est soumis au régime normal de la détention.
 Art. 50(1) Sécurité renforcée
-1 Le procureur général, le juge d'instruction, le directeur de l'office pénitentiaire et le directeur de la prison sont compétents pour interdire la détention en commun si elle présente des
-inconvénients ou des risques, notamment pour ce qui concerne la sauvegarde de la sécurité collective.(3)
+1 Le procureur général, le directeur de l'office pénitentiaire et le directeur de la prison sont compétents pour interdire la détention en commun si elle présente des inconvénients ou des
 
+risques, notamment pour ce qui concerne la sauvegarde de la sécurité collective.(7)
 2 La décision de placement en régime de sécurité renforcée peut être ordonnée pour une durée de 6 mois au maximum; elle peut être renouvelée aux mêmes conditions.
 Art. 51 Travail et rémunération
 1 Sauf ordre contraire de l’autorité compétente, le prévenu peut, sur demande, être affecté à un travail dans les ateliers ou les services généraux de l’établissement ou en cellule, sous
@@ -265,9 +264,9 @@ Art. 53 Travail et rémunération
 2 L’article 51, alinéa 2, est applicable par analogie.
 
 Chapitre III Adolescents
-Art. 54 Généralités
-1 Le présent règlement est applicable aux adolescents, sous réserve des dispositions spéciales prises à leur égard par le Tribunal de la jeunesse.
-2 Les visites sont autorisées par le Tribunal de la jeunesse.
+Art. 54(7) Généralités
+1 Le présent règlement est applicable aux adolescents, sous réserve des dispositions spéciales prises à leur égard par le Tribunal des mineurs.
+2 Les visites sont autorisées par le Tribunal des mineurs.
 
 Chapitre IV Autres détenus
 Art. 55 Dispositions applicables aux autres catégories de détenus
@@ -275,7 +274,7 @@ Les détenus d’autres catégories sont soumis au présent règlement, sous ré
 
 Chapitre V Secret
 Art. 56 Effet
-1 Le détenu mis au secret ne peut communiquer avec aucune personne étrangère à l’administration de l’établissement, sauf autorisation expresse du juge d’instruction.
+1 Le détenu mis au secret ne peut communiquer avec aucune personne étrangère à l’administration de l’établissement, sauf autorisation expresse du Ministère public. (7)
 2 Il peut toutefois conférer avec son avocat.
 
 Titre IV Droit de plainte et recours
@@ -285,11 +284,12 @@ Art. 57 Appel d’urgence
 Art. 58 Requêtes
 1 Lorsqu’un détenu a une requête ou une remarque à formuler, il s’adresse au personnel.
 2 Si un différend subsiste, la direction en est saisie.
-Art. 59(3) Pétitions, plaintes et dénonciations
+Art. 59(7) Pétitions, plaintes et dénonciations
 En tout temps, le détenu peut adresser sous pli fermé une pétition, une plainte ou une dénonciation au directeur de l'office pénitentiaire, au directeur de la prison, au magistrat dont il
-dépend, au procureur général, au chef du département ou à la commission des visiteurs officiels du Grand Conseil.
-Art. 60(3) Recours
-Un recours peut être formé auprès du Tribunal administratif contre toute sanction prononcée par le directeur de l'office pénitentiaire ou le directeur de la prison.
+dépend, au Ministère public, au chef du département ou à la commission des visiteurs officiels du Grand Conseil.
+Art. 60(7) Recours
+Un recours peut être formé auprès de la chambre administrative de la Cour de justice contre toute sanction prononcée par le directeur de l'office pénitentiaire ou le directeur de la
+prison.
 
 Titre V Grâce et libération conditionnelle
 Art. 61 Recours en grâce
@@ -335,12 +335,14 @@ Entrée en vigueur
 20.10.2004
 29.07.2005
 07.10.2009
+06.04.2011
 
 27.04.2000
 09.05.2002
 28.10.2004
 06.08.2005
 31.10.2009
+14.04.2011
 
 Modifications :
 1. n.t. : 8/1, 10/1, 12/1, 26/4, 28, 30/2, 50, 52;
@@ -350,3 +352,4 @@ a. : 27/2
 4. n.t. : 47/4
 5. n. : 51A
 6. a. : 43
+7. n.t. : cons., 1/3a, 36/1, 37/3, 48, 49, 50/1, 54, 56/1, 59, 60
