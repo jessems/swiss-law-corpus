@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 18.02"
 title: "Règlement d’application de la loi fédérale sur les armes, les accessoires d’armes et les munitions"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170943/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/170945/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30992"
 format: "pdf"
 ---
@@ -21,9 +21,9 @@ du 21 décembre 1998
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les armes, les accessoires d’armes et les munitions, du 20 juin 1997;
-vu l’ordonnance sur les armes, les accessoires d’armes et les munitions, du 21 septembre1998;
+vu l’ordonnance fédérale sur les armes, les accessoires d’armes et les munitions, du 21 septembre1998;
 vu le règlement d’examen pour la patente de commerce d’armes, du 21 septembre 1998;
-vu l’ordonnance sur les exigences minimales relatives aux locaux commerciaux servant au commerce d’armes, du 21 septembre 1998;
+vu l’ordonnance fédérale sur les exigences minimales relatives aux locaux commerciaux servant au commerce d’armes, du 21 septembre 1998;
 vu le règlement d’examen pour le permis de port d’arme, du 21 septembre 1998,
 arrête :
 Art. 1 Conseil d’Etat
@@ -50,13 +50,13 @@ f) statuer sur la révocation d’autorisations;
 g) ordonner la mise sous séquestre et statuer sur la procédure à suivre après mise sous séquestre;
 h) assurer la conservation, puis la destruction, des formulaires ainsi que des documents et des résultats des examens pour la patente de commerce d’armes et ceux des examens
 pour le permis de port d’arme;
-i) encaisser les émoluments prévus par l'ordonnance sur les armes, les accessoires d'armes et les munitions, du 21 septembre 1998. (3)
+i) encaisser les émoluments prévus par l'ordonnance fédérale sur les armes, les accessoires d'armes et les munitions, du 21 septembre 1998. (3)
 Art. 4 Délégation de compétences
 Le chef de la police cantonale peut déléguer tout ou partie de ses compétences à l’un de ses subordonnés.
-Art. 5 Voies de recours
+Art. 5 (6) Voies de recours
 Les décisions des résultats des examens pour la patente de commerce d’armes ou pour le permis de port d’arme, ainsi que les décisions prises par la police cantonale peuvent faire
-l’objet d’un recours auprès du département, puis contre les décisions de ce dernier au Tribunal administratif, conformément à l’article 8, alinéa 3, de la loi sur le Tribunal administratif et
-le Tribunal des conflits, du 29 mai 1970.
+l’objet d’un recours auprès du département, puis contre les décisions de ce dernier à la chambre administrative de la Cour de justice, conformément à l’article 132 de la loi sur
+l’organisation judiciaire, du 26 septembre 2010.
 Art. 6 Clause abrogatoire
 Le règlement d’exécution du concordat intercantonal sur le commerce des armes et des munitions, du 20 décembre 1972, est abrogé.
 Art. 7 Entrée en vigueur
@@ -83,12 +83,14 @@ Entrée en vigueur
 13.06.2007
 28.01.2009
 18.05.2010
+06.04.2011
 
 30.05.2006
 12.10.2006
 21.06.2007
 05.02.2009
 18.05.2010
+14.04.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
@@ -96,3 +98,4 @@ Modifications :
 3. n.t. : 3/2i; a. : 3/2c
 4. n. : 3/2c
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+6. n.t. : 5
