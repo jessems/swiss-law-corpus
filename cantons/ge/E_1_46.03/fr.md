@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 46.03"
 title: "Règlement sur le service de la mensuration officielle"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/171924/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/171926/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31087"
 format: "pdf"
 ---
@@ -22,9 +22,9 @@ du 9 juin 1997
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 950, 969 et 970 du code civil suisse;
 vu l’article 38 du titre final du code civil suisse;
-vu l’ordonnance sur la mensuration officielle, du 18 novembre 1992 (ci‑après : l’ordonnance fédérale);
-vu l’ordonnance technique sur la mensuration officielle, du 10 juin 1994 (ci‑après : l’ordonnance technique);
-vu l’ordonnance sur l’utilisation commerciale des données de la mensuration officielle, du 6 décembre 1993;
+vu l’ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992 (ci‑après : l’ordonnance fédérale);
+vu l’ordonnance technique fédérale sur la mensuration officielle, du 10 juin 1994;
+vu l’ordonnance fédérale sur l’utilisation commerciale des données de la mensuration officielle, du 6 décembre 1993;
 vu les articles 158, 188 et suivants de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (6),
 arrête :
 
@@ -119,7 +119,7 @@ Art. 26 Limites communales
 1 Le levé des parcelles est précédé de la vérification du périmètre de la commune.
 2 La limite passant par un cours d’eau est déterminée par l’axe de ce dernier.
 Art. 27 Niveaux de tolérance
-1 En référence à l’article 3 de l’ordonnance technique, les niveaux de tolérance genevois (NTG) sont :
+1 En référence à l’article 3 de l’ordonnance technique fédérale sur la mensuration officielle, du 10 juin 1994, les niveaux de tolérance genevois (NTG) sont :
 a) NTG 2 : régions construites et zones à bâtir;
 b) NTG 3 : régions agricoles, forestières et viticoles.
 En l’état actuel de la mensuration, il n’y a pas de niveau de tolérance 1.
@@ -221,11 +221,8 @@ l’ordonnance fédérale du 6 décembre 1993 en la matière.
 Art. 48 Double de sécurité
 Le service de la mensuration (4) veille à ce qu’un double des plans soit conservé dans un lieu offrant toutes garanties de sécurité.
 
-Chapitre VI Organisation de la commission cantonale de recours en matière de mensuration officielle
-Art. 49 Commission cantonale de recours en matière de mensuration officielle
-1 Le secrétariat de la commission cantonale de recours en matière de mensuration officielle (ci-après : la commission de recours) prévue à l’article 108 de la loi d’application du code
-civil et du code des obligations, du 7 mai 1981, est assuré par le greffe du Tribunal administratif.
-2 La commission de recours siège en présence du président – ou de son suppléant – et d’un nombre égal de membres juristes et géomètres.
+Chapitre VI(7)
+Art. 49(7)
 
 Chapitre VII Dispositions finales et transitoires
 Art. 50 Clause abrogatoire
@@ -266,9 +263,11 @@ R sur le service de la mensuration officielle
 
 18.05.2010
 01.01.2011
+06.04.2011
 
 18.05.2010
 01.01.2011
+14.04.2011
 
 Modifications :
 1. n.t. : 43/1
@@ -278,3 +277,4 @@ Modifications :
 34, 35/1, 37/2, 40, 41/2, 42 phr. 1, 42/a, 42/b, 47, 48)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 6. n.t. : rectification selon 7C/1, B 2 05 (6°cons., 3/1 phr. 1, 6/2, 30, 32/c, 38/3, 41/1, 43/1, 46/2)
+7. a. : chap. VI, 49
