@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.07"
 title: "Règlement sur la protection contre le rayonnement non ionisant des installations stationnaires"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177866/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/177868/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31648"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ fréquence allant de 0 Hz à 300 GHz.
 2 Par lieu à utilisation sensible on entend un lieu destiné au séjour prolongé des personnes, notamment les logements (y compris les balcons et terrasses privatives), les locaux de
 travail, les bâtiments scolaires, les établissements médicaux ou les places de jeux.
 3 Les valeurs limites d’immissions sont celles définies par l’annexe 2 de l’ordonnance fédérale sur la protection contre le rayonnement non ionisant, du 23 décembre 1999 (ci-après :
-l’ordonnance).
+l’ordonnance fédérale).
 
 Chapitre II Implantation des installations stationnaires
 Art. 4 (1) Législation applicable
@@ -48,25 +48,25 @@ La procédure d’autorisation des installations stationnaires qui ne sont pas d
 installations diverses, du 14 avril 1988, et ses règlements d’application.
 Art. 5 Pièces
 En plus des pièces visées par la loi sur les constructions et les installations diverses, du 14 avril 1988, les requêtes en autorisation sont accompagnées :
-a) d’un exemplaire dûment rempli de la feuille de calcul des évaluations du rayonnement non ionisant élaborée par l’office fédéral de l’environnement, des forêts et du paysage;
+a) d’un exemplaire dûment rempli de la feuille de calcul des évaluations du rayonnement non ionisant élaborée par l’Office fédéral de l’environnement, des forêts et du paysage;
 b) d’une fiche de données spécifiques au site, sous un format convenu avec l’autorité, permettant l’établissement d’un cadastre des installations.
 Art. 6 (1) Autorité
 1 L’autorisation relative aux installations stationnaires est délivrée par le département des constructions et des technologies de l’information (2).
-2 Le département des constructions et des technologies de l’information (2) est l’autorité de coordination au sens de l’article 19 de l’ordonnance.
+2 Le département des constructions et des technologies de l’information (2) est l’autorité de coordination au sens de l’article 19 de l’ordonnance fédérale.
 Art. 7 Préavis
 Le département des constructions et des technologies de l’information (2) consulte le département chargé de l’environnement (3) qui lui communique les préavis de ses services
 concernés.
 Art. 8 (1)
 Art. 9 (1) Non assujettissement
 Les installations de téléphonie mobile stationnaires ou des stations de radiocommunication d’une puissance apparente rayonnée (ERP) inférieure à 6W ne sont pas assujetties à une
-autorisation au sens de l’ordonnance.
+autorisation au sens de l’ordonnance fédérale.
 
 Chapitre III Limitation, assainissement et contrôle des installations
 Art. 10 Autorité
 Le département chargé de l’environnement (3) est l’autorité compétente pour effectuer les contrôles et ordonner l’assainissement.
 Art. 11(1) Assainissement des installations existantes
 1 Le département chargé de l’environnement (3) ordonne l’assainissement dans un délai raisonnable des installations existantes qui ne respectent pas les exigences fixées par
-l’ordonnance.
+l’ordonnance fédérale.
 2 Sur la base du cadastre des installations, l’autorité élabore les programmes d’assainissement. Les délais sont fixés en fonction de l’ampleur des atteintes potentielles (degré de
 dépassement des valeurs limites et le nombre des personnes touchées) ainsi que de l’importance des mesures techniques à prendre.
 Art. 12 Contrôle
@@ -78,8 +78,8 @@ Art. 13(1) Obligation de renseigner et de notifier
 1 Le détenteur ou l’exploitant d’une installation visée par le présent règlement est tenu de fournir au département des constructions et des technologies de l’information (2) tous les
 renseignements nécessaires relatifs à l’installation; il notifie en particulier sans délai toutes les modifications, notamment les constructions, déplacements ou changements de puissance
 ou de direction apportées à l’installation.
-2 Cette obligation s’étend aux anciennes installations au sens de l’ordonnance; le détenteur ou l’exploitant de telles installations fournit les informations requises jusqu’au 31 décembre
-2000. Sur demande, le département des constructions et des technologies de l’information(2) peut accorder un délai complémentaire.
+2 Cette obligation s’étend aux anciennes installations au sens de l’ordonnance fédérale; le détenteur ou l’exploitant de telles installations fournit les informations requises jusqu’au 31
+décembre 2000. Sur demande, le département des constructions et des technologies de l’information(2) peut accorder un délai complémentaire.
 Art. 14 Cadastre des installations
 1 Dans la règle, la notification consiste dans la transmission dans un format convenu des pièces visées à l’article 5 du présent règlement.
 2 Les informations fournies par le détenteur ou l’exploitant sont consignées dans un cadastre des installations géré par le département chargé de l’environnement (3).
@@ -90,12 +90,8 @@ mobile ou des modifications apportées à des installations existantes, sur l’
 2 Le propriétaire ou l’exploitant doivent veiller à ce que l’information prenne en compte, le cas échéant, les résultats d’une évaluation conjointe des émissions.
 
 Chapitre V Voies de droit
-Art. 16 Voies de recours
-1 Conformément à l’article 17, alinéa 1 de la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre 1997, les décisions prises en application du présent
-règlement peuvent faire l’objet d’un recours au Tribunal administratif.
-2 C’est à l’exception des décisions en matière d’autorisation d’installer qui peuvent faire l’objet d’un recours devant la commission cantonale en recours en matière de construction, en
-application des articles 145 et suivants de la loi sur les constructions et les installations diverses, du 14 avril 1988, et 17, alinéa 2, de la loi d’application de la loi fédérale sur la
-protection de l’environnement, du 2 octobre 1997.
+Art. 16(4) Voies de recours
+Les décisions prises en application du présent règlement peuvent faire l’objet d’un recours au Tribunal administratif de première instance.
 
 RSG
 
@@ -119,12 +115,15 @@ Entrée en vigueur
 
 28.02.2006
 18.05.2010
+06.04.2011
 
 28.02.2006
 18.05.2010
+14.04.2011
 
 Modifications :
 1. n.t. : intitulé du règlement, 1, 3-4, 6, 9, 11, 13;
 a. : 2, 8
 2. n.t. : rectification selon 7C/1, B 2 05 (1, 6, 7, 10, 11, 12, 13, 14)
 3. n.t. : rectification selon 7C/1, B 2 05 (1/2, 7, 10, 11/1, 12/1, 14/2)
+4. n.t. : 16
