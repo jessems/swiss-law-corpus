@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "E 4 50.06"
-title: "Règlement sur l'exécution du travail d'intérêt général"
+title: "Règlement sur l’exécution du travail d’intérêt général"
 lang: "fr"
-version: "2007-07-31"
-source: "https://www.lexfind.ch/tolv/172737/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/172739/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31171"
 format: "pdf"
 ---
 
-Règlement sur l'exécution du travail d'intérêt
+Règlement sur l’exécution du travail d’intérêt
 général
 (RTIG)
 
@@ -19,18 +19,18 @@ Tableau historique
 du 25 juillet 2007
 (Entrée en vigueur : 31 juillet 2007)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 37 à 39, 107, 372, 375 et 388, alinéa 1, du code pénal suisse, du 21 décembre 1937;
-vu les articles 1, 11, 12 et 20 de l'ordonnance relative au code pénal et au code militaire, du 19 septembre 2006;
+vu les articles 1, 11, 12 et 20 de l'ordonnance fédérale relative au code pénal et au code militaire, du 19 septembre 2006;
 vu les articles 3, 31 à 33, 60d et 215, alinéa 1, du code pénal militaire, du 13 juin 1927;
-vu l'article 68 de l'ordonnance concernant la justice pénale militaire, du 24 octobre 1979;
-vu les articles 8, alinéa 1, lettre b, alinéa 2, lettres b, c et g, alinéa 5, et 9 de la loi d'application du code pénal suisse et d'autres lois fédérales en matière pénale, du 17 novembre 2006;
-vu les articles 376 à 378 du code de procédure pénale, du 29 septembre 1977,
+vu l'article 68 de l'ordonnance fédérale concernant la justice pénale militaire, du 24 octobre 1979;
+vu les articles 5, alinéa 1, lettre b, 5, alinéa 2, lettres b, c et g, 5, alinéa 5, 6, 40 et 42 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août
+2009,(1)
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Champ d'application
-Le présent règlement est applicable aux personnes condamnées par l'autorité judiciaire à exécuter un travail d'intérêt général allant jusqu'à 720 heures. Cette durée peut être dépassée
+Le présent règlement est applicable aux personnes condamnées par l'autorité judiciaire à exécuter un travail d'intérêt général allant jusqu’à 720 heures. Cette durée peut être dépassée
 en cas de concours de travaux d'intérêt général.
 Art. 2 Compétences
 1 La section des peines alternatives du service des établissements de détention et des peines alternatives (ci-après : section du service) détermine la nature et la forme du travail
@@ -92,19 +92,19 @@ n'est plus justifié, le responsable de l'organisme bénéficiaire suspend l'ex�
 3 Dans ce cas, le service placeur, après avoir entendu la personne condamnée, peut :
 a) ordonner la reprise du travail; la date est fixée par la section du service;
 b) prononcer un avertissement formel et ordonner la reprise du travail; la date est fixée par la section du service;
-c) interrompre l'exécution du travail d'intérêt général, si la procédure décrite à la lettre b ne peut raisonnablement être exigée.
 
-4 En cas d'interruption, le service placeur transmet au procureur général les informations nécessaires pour requérir une décision du Tribunal d'application des peines et des mesures.
+c) interrompre l'exécution du travail d'intérêt général, si la procédure décrite à la lettre b ne peut raisonnablement être exigée.
+4 En cas d'interruption, le service placeur transmet au Ministère public les informations nécessaires pour requérir une décision du Tribunal d'application des peines et des mesures. (1)
 5 La suspension et l'interruption du travail peuvent également être ordonnées pour des raisons non directement imputables à la personne condamnée.
 Art. 16 Fin du travail
 Si la personne condamnée a accompli correctement sa tâche, l'organisme bénéficiaire délivre à la section du service une attestation indiquant que le travail a été effectué à sa
 satisfaction. La section du service informe le service placeur.
 
 Chapitre V Voies de droit
-Art. 17 Recours
-1 Les décisions de la section du service et du service placeur sont susceptibles de recours, dans le délai de 30 jours à partir de leur notification, auprès de la Cour de justice. Le recours
-est formé par des conclusions motivées adressées au greffe de la Cour de justice.
-2 Les articles 376 à 378 du code de procédure pénale, du 29 septembre 1977, sont applicables.
+Art. 17(1) Recours
+1 Les décisions de la section du service et du service placeur sont susceptibles de recours, dans le délai de 30 jours à partir de leur notification, auprès de la chambre pénale d’appel et
+de révision de la Cour de justice.
+2 Les articles 379 à 397 du code de procédure pénale suisse, du 5 octobre 2007, sont applicables.
 
 Chapitre VI Dispositions finales et transitoires
 Art. 18 Clause abrogatoire
@@ -122,10 +122,17 @@ E 4 50.06
 
 R sur l’exécution du travail d’intérêt général
 
-Modification : néant
-
 Date d'adoption
-25.07.2007
 
 Entrée en vigueur
+
+25.07.2007
+
 31.07.2007
+
+06.04.2011
+
+14.04.2011
+
+Modifications :
+1. n.t. : 5°cons., 15/4, 17; a. : 6°cons.
