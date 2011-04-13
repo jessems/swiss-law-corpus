@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 25.04"
 title: "Règlement concernant le protocole"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172278/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/172279/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31128"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 8 décembre 1970
 (Entrée en vigueur : 1 er janvier 1971)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 101, 122, alinéa 2, et 128, alinéa 1, de la constitution de la République et canton de Genève, du 24 mai 1847,
 arrête :
 
@@ -63,11 +63,10 @@ Art. 5 Visite d’ambassadeurs accrédités à Berne
 3 La réception est suivie d’un déjeuner.
 Art. 6 Visite de délégués permanents
 Les chefs de missions permanentes qui désirent rendre une visite de courtoisie au gouvernement, sont reçus par le président du Conseil d’Etat ou, en son absence, par le viceprésident accompagné du chef du protocole. Le maire de Genève est invité à assister à cette visite.
-Art. 7 Magistrats fédéraux
+Art. 7 (11) Magistrats fédéraux
 Le Conseil d’Etat organise une cérémonie appropriée lors de :
-a) l’élection d’un Genevois au Conseil fédéral, au Tribunal fédéral, au Tribunal fédéral des assurances;
-b) l’élection d’un Genevois à la présidence de la Confédération, du Conseil national, du Conseil des Etats, du Tribunal fédéral, du Tribunal fédéral des assurances, du Tribunal
-militaire de cassation.(2)
+a) l’élection d’un Genevois au Conseil fédéral, au Tribunal fédéral;
+b) l’élection d’un Genevois à la présidence de la Confédération, du Conseil national, du Conseil des Etats, du Tribunal fédéral, du Tribunal militaire de cassation.
 Art. 8 (2) Officiers généraux et supérieurs
 Le Conseil d’Etat invite, dans la règle, tous les 2 ans, les anciens et nouveaux officiers généraux et supérieurs qui exercent ou ont exercé un commandement ou une fonction
 intéressant le canton de Genève.
@@ -112,8 +111,8 @@ a) sur les bâtiments mentionnés à l’alinéa 1 lors du décès d’un consei
 b) à l’Hôtel de Ville, lors du décès du chef d’un Etat qui entretient un poste consulaire résidant à Genève, d’un conseiller national genevois, d’un député genevois au Conseil des
 Etats, d’un juge fédéral genevois, du chancelier d’Etat, d’un député ou d’un maire; il en est de même pour un ancien conseiller fédéral genevois, un ancien conseiller d’Etat ou un
 ancien président du Grand Conseil;
-c) au Palais de justice, lors du décès d’un magistrat du pouvoir judiciaire, d’un ancien juge genevois au Tribunal fédéral ou au Tribunal fédéral des assurances, d’un ancien
-procureur général, d’un ancien président de juridiction.
+c) au Palais de justice, lors du décès d’un magistrat du pouvoir judiciaire, d’un ancien juge genevois au Tribunal fédéral, d’un ancien procureur général, d’un ancien président de
+juridiction.(11)
 Art. 15 Ecussons et pavillons étrangers
 1 Le pavillon national de l’Etat d’envoi peut être arboré et l’écusson aux armes de cet Etat placé sur les bâtiments occupés, les résidences des chefs de postes consulaires et des
 missions diplomatiques, ainsi que sur leurs moyens de transport.(1)
@@ -298,6 +297,13 @@ Armée
 
 Procureur général
 
+Directeur général de l’Office des Nations Unies à Genève et secrétaires et
+directeurs généraux des organisations intergouvernementales ayant leur siège à
+Genève
+Chef de la Mission permanente de la Suisse auprès des organisations
+internationales à Genève
+Représentants permanents auprès de ces organisations internationales
+
 4.
 
 Vice-président du Conseil d’Etat et conseillers
@@ -318,41 +324,33 @@ Juges fédéraux
 8.
 
 Présidents des juridictions :
+Chefs de poste consulaire :
 a) Cour de justice;
-b) Cour de cassation;
-c) Tribunal des conflits;
-d) Tribunal administratif;
-e) collège des juges d’instruction;
-f) Tribunal de 1 re instance et
+a) consuls généraux;
+b) Tribunal civil;
+b) consuls
+c) Tribunal pénal;
+d) Tribunal tutélaire et Justice de paix;
+e) Tribunal des prud’hommes;
+f) Tribunal des mineurs;
+g) Tribunal administratif de première instance;
+h) Cour d’appel du pouvoir judiciaire
 
-Directeur général de l’Office des Nations Unies à Genève et secrétaires et
-directeurs généraux des organisations intergouvernementales ayant leur siège à
-Genève
-Chef de la Mission permanente de la Suisse auprès des organisations
-internationales à Genève
-Représentants permanents auprès de ces organisations internationales
+Commandants de
+corps(11)
+
+9.
+
+Maire de la Ville de Genève
+
+Divisionnaires
+
 Secrétaire général du Conseil
 œcuménique des Eglises
 Conseil de la fédération des
 Eglises nationales
 protestantes
 Evêques
-
-Chefs de poste consulaire :
-a) consuls généraux;
-b) consuls
-
-Commandants de
-corps
-
-de police;
-g) Tribunal de la jeunesse;
-h) Justice de paix et Tribunal tutélaire
-9.
-
-Maire de la Ville de Genève
-
-Divisionnaires
 
 10. Chancelier d’Etat
 11. Membres du bureau et députés au Grand
@@ -363,20 +361,17 @@ Anciens procureurs généraux
 Anciens chanceliers d'Etat
 13. Juges :
 a) Cour de justice;
-b) Cour de cassation;
-c) Tribunal des conflits;
-d) Tribunal administratif;
-e) Tribunal de 1 re instance et
+b) Procureurs;
+c) Tribunal civil;
+d) Tribunal pénal;
+e) Tribunal tutélaire et Justice de paix;
+f) Tribunal des mineurs;
+g) Tribunal administratif de première instance;
+h) Cour d’appel du pouvoir judiciaire;
+i) Suppléants et assesseurs
 
-Brigadiers
+Brigadiers(11)
 
-de police;
-f) juges d’instruction;
-g) Tribunal de la jeunesse;
-h) Justice de paix
-et Tribunal tutélaire;
-i) substituts du procureur général;
-j) suppléants et assesseurs
 14. Magistrats de la Cour des comptes
 15. Vice-président du Conseil administratif de la
 Ville de Genève
@@ -429,9 +424,8 @@ Président des Transports publics genevois
 Officiers
 supérieurs
 
-N.B. Lorsqu’un conseiller fédéral, ou le président du Conseil national, ou le président du Conseil des Etats, ou le président du Tribunal fédéral, ou le président du Tribunal fédéral des
-assurances, ou le président du Tribunal militaire de cassation, est présent, on peut, à la rigueur, adopter l’ordre protocolaire fédéral. Mais, dans tous les cas, il faut lui donner la
-préséance.
+N.B. Lorsqu’un conseiller fédéral, ou le président du Conseil national, ou le président du Conseil des Etats, ou le président du Tribunal fédéral, ou le président du Tribunal militaire de
+cassation, est présent, on peut, à la rigueur, adopter l’ordre protocolaire fédéral. Mais, dans tous les cas, il faut lui donner la préséance.(11)
 
 Annexe II(9)
 En principe, l’ordre du cortège, en ce qui concerne les autorités, est le suivant :
@@ -442,16 +436,16 @@ avec 2 huissiers
 Conseil d’Etat et chancelier
 Chef du protocole, respectivement chef du protocole adjoint
 Bureau du Grand Conseil
-Députés au Grand Conseil
 
 avec huissier
 
+Députés au Grand Conseil
 Députés aux Chambres fédérales
 Pouvoir judiciaire
+Cour des comptes
 
 avec huissier
 
-Cour des comptes
 Conseil administratif de la Ville de Genève
 
 avec huissier
@@ -507,9 +501,11 @@ R concernant le protocole
 
 30.11.2009
 18.05.2010
+06.04.2011
 
 08.12.2009
 18.05.2010
+14.04.2011
 
 Modifications :
 1. n. : 19/5;
@@ -526,3 +522,4 @@ a. : 23
 n.t. : annexe II
 9. n.t. : annexe I, annexe II
 10. n.t. : rectification selon 7C/1, B 2 05 (18/9)
+11. n.t. : 7, 14/2c, annexe I (ch. 8, ch. 13, N.B.)
