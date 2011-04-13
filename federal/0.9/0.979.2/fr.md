@@ -4,8 +4,8 @@ sr: "0.979.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646"
 title: "Statuts de la Banque internationale pour la Reconstruction et le Développement, du 22 juillet 1944 (avec annexes)"
 lang: "fr"
-version: "2004-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20040920/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20040920-fr-pdf-a.pdf"
+version: "2011-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20110414/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20110414-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,9 @@ Approuvés par l’Assemblée fédérale le 4 octobre 19912
 Signés et acceptés par la Suisse le 29 mai 1992
 Entrés en vigueur pour la Suisse le 29 mai 1992
 
-(Etat le 10 mai 2005)
+(Etat le 14
+
+avril 2011)
 
 Les Gouvernements aux noms desquels est signé le présent Accord conviennent de
 ce qui suit:
@@ -158,7 +160,8 @@ Institutions de Bretton Woods
 
 tout Etat-membre originaire dont le territoire métropolitain aura été
 éprouvé pendant la présente guerre par les hostilités ou par l’occupation
-ennemie se verra accorder le droit de surseoir au payement de ½ % pendant cinq ans, à partir de cette date;
+ennemie se verra accorder le droit de surseoir au payement de ½ %
+pendant cinq ans, à partir de cette date;
 (ii) tout membre originaire qui ne peut effectuer un tel payement faute
 d’avoir repris possession de ses réserves d’or encore saisies ou immobilisées du fait de la guerre, pourra surseoir à tout payement jusqu’à une
 date que fixera la Banque.
@@ -591,7 +594,8 @@ nommé les suppléants sont présents, ces derniers peuvent assister aux
 réunions, mais sans droit de vote.
 (d) Les Administrateurs resteront en fonctions tant que leurs successeurs ne seront pas nommés ou élus. Si le poste d’un Administrateur élu devient vacant
 plus de quatre-vingt-dix jours avant l’expiration de son mandat, un autre
-Administrateur sera élu pour la durée du mandat restant à courir par les Gouverneurs ayant élu l’Administrateur précédent. L’élection sera faite à la
+Administrateur sera élu pour la durée du mandat restant à courir par les
+Gouverneurs ayant élu l’Administrateur précédent. L’élection sera faite à la
 majorité des voix exprimées. Tant que le poste restera vacant, le suppléant
 de l’Administrateur précédent exercera ses pouvoirs sauf celui de désigner
 un suppléant.
@@ -640,8 +644,7 @@ Section 6: Commission consultative
 (a) Il sera créé une Commission consultative d’au moins sept personnes choisies
 par le Conseil des Gouverneurs et qui comprendra des représentants des
 banques, du commerce, de l’industrie, du travail, de l’agriculture et aussi représentative que possible des différentes nations. Dans les secteurs où existent des organisations internationales spécialisées, les membres représentant
-ces secteurs à la Commission seront choisis en accord avec lesdites organisations. La Commission conseillera la Banque sur sa politique d’ensemble.
-Elle se réunira annuellement et dans tous les autres cas où la Banque le demandera.
+ces secteurs à la Commission seront choisis en accord avec lesdites organisations. La Commission conseillera la Banque sur sa politique d’ensemble. Elle se réunira annuellement et dans tous les autres cas où la Banque le demandera.
 (b) Le mandat des Conseillers est fixé à deux ans et renouvelable. Ils seront
 remboursés des frais raisonnables qui leur incomberont du fait de la Banque.
 Section 7: Comités des prêts
@@ -748,8 +751,8 @@ quelconque au titre du présent Accord, à l’exception de celui de démissionn
 il restera astreint à toutes les obligations des Etats-membres.
 Section 3: Cessation de l’affiliation au Fonds Monétaire International
 Tout Etat-membre cessant d’être affilié au Fonds Monétaire International cessera
-automatiquement, trois mois après, d’être membre de la Banque, à moins que
-celle-ci n’ait consenti, à une majorité des trois quarts de l’ensemble des voix attribuées, à l’autoriser à rester membre.
+automatiquement, trois mois après, d’être membre de la Banque, à moins que celle-ci n’ait consenti, à une majorité des trois quarts de l’ensemble des voix attribuées,
+à l’autoriser à rester membre.
 Section 4: Apurement des comptes avec les gouvernements
 qui cessent d’être membres
 (a) Quand un Gouvernement cessera d’être membre de la Banque, il restera tenu
@@ -787,13 +790,11 @@ indiqués ci-dessus sous (c) (i), jusqu’au moment où l’ex-Etat-membre
 aura encaissé le prix intégral de rachat.
 (iii) Les payements seront effectués dans la monnaie du pays bénéficiaire
 ou, au choix de la Banque, en or.
-(iv) Si des pertes sont éprouvées par la Banque à raison de garanties, de participations à des prêts, ou de prêts qui étaient en cours à la date à laquelle le Gouvernement a cessé d’être membre, et si le montant de ces
-pertes excède, à cette date, le montant de la réserve constituée pour y
-faire face, ledit Gouvernement sera tenu de rembourser sur demande le
-montant à concurrence duquel le prix de rachat de ses parts aurait été
-réduit, s’il avait été tenu compte de ces pertes au moment de la fixation
-du prix de rachat. En outre, l’ex-Etat-membre restera soumis à tout appel de souscriptions non libérées, au titre de l’art. II, section 5 (ii), dans
-la mesure où il y aurait été tenu si la perte de capital était survenue et si
+(iv) Si des pertes sont éprouvées par la Banque à raison de garanties, de participations à des prêts, ou de prêts qui étaient en cours à la date à laquelle le Gouvernement a cessé d’être membre, et si le montant de ces pertes excède, à cette date, le montant de la réserve constituée pour y faire
+face, ledit Gouvernement sera tenu de rembourser sur demande le montant à concurrence duquel le prix de rachat de ses parts aurait été réduit,
+s’il avait été tenu compte de ces pertes au moment de la fixation du prix
+de rachat. En outre, l’ex-Etat-membre restera soumis à tout appel de
+souscriptions non libérées, au titre de l’art. II, section 5 (ii), dans la mesure où il y aurait été tenu si la perte de capital était survenue et si
 l’appel avait été fait au jour de fixation du prix de rachat.
 (d) Si la Banque suspend ses opérations d’une manière permanente, conformément à la section 5 (b) du présent article, dans les six mois suivant la date à
 laquelle un Gouvernement cesse d’être membre, tous les droits dudit Gouvernement seront déterminés par les dispositions de la section 5 du présent
@@ -1026,21 +1027,16 @@ Gouvernement ne deviendra membre de la Banque avant que le présent Accord ne so
 (c) Le Gouvernement des Etats-Unis d’Amérique informera les Gouvernements
 de tous les Etats dont les noms sont mentionnés à l’Annexe A et tous les
 Gouvernements dont l’affiliation sera agréée en conformité de l’art. II, section 1 (b) de toutes les signatures recueillies par le présent Accord et du dépôt de tous les instruments visés ci-dessus sous (a).
-(d) Au moment où le présent Accord sera signé en son nom, chaque Gouvernement fera parvenir au Gouvernement des Etats-Unis d’Amérique un centième de 1% du prix de chaque part, en or ou en dollars des Etats-Unis, en
-vue de couvrir les dépenses d’administration de la Banque. Ce versement
-constituera un acompte au titre du payement à effectuer conformément à
-l’art. II, section 8 (a). Le Gouvernement des Etats-Unis d’Amérique versera
-lesdits fonds à un compte spécial de dépôt et les transférera au Conseil des
-Gouverneurs de la Banque, lorsque la réunion initiale prévue à la section 3
-24
+(d) Au moment où le présent Accord sera signé en son nom, chaque Gouvernement fera parvenir au Gouvernement des Etats-Unis d’Amérique un centième de 1% du prix de chaque part, en or ou en dollars des Etats-Unis, en vue
+de couvrir les dépenses d’administration de la Banque. Ce versement constituera un acompte au titre du payement à effectuer conformément à l’art. II,
+section 8 (a). Le Gouvernement des Etats-Unis d’Amérique versera lesdits
+fonds à un compte spécial de dépôt et les transférera au Conseil des Gouverneurs de la Banque, lorsque la réunion initiale prévue à la section 3 du pré24
 
 Banque internationale pour la reconstruction et le Développement
 
 0.979.2
 
-du présent article aura été convoquée. Si le présent Accord n’est pas entré en
-vigueur le 31 décembre 1945, le Gouvernement des Etats-Unis fera retour
-desdits fonds aux Gouvernements qui les auront fait parvenir.
+sent article aura été convoquée. Si le présent Accord n’est pas entré en vigueur le 31 décembre 1945, le Gouvernement des Etats-Unis fera retour desdits fonds aux Gouvernements qui les auront fait parvenir.
 (e) Le présent Accord demeurera, jusqu’au 31 décembre 1945, ouvert à la signature, à Washington, des représentants des Gouvernements des Etats à
 l’annexe A.
 (f) Après le 31 décembre 1945, le présent Accord sera ouvert à la signature des
@@ -1241,10 +1237,10 @@ réserve qu’après l’élection de six personnes, la septième pourra être �
 
 Banque internationale pour la reconstruction et le Développement
 
-Champ d’application le 20 septembre 2004
+Champ d’application le 14 avril 20116
 Etats parties
 
-Acceptation6
+Acceptation7
 Déclaration de
 succession (S)
 
@@ -1283,11 +1279,6 @@ Cameroun
 Canada
 Cap-Vert
 Chili
-Chine
-Hong Kong
-Chypre
-Colombie
-Comores
 
 14 juillet
 26 décembre
@@ -1324,13 +1315,10 @@ Comores
 27 décembre
 20 novembre
 31 décembre
-15 mai
-18 juin
-21 décembre
-24 décembre
-28 octobre
 
 6
+
+7
 
 Entrée en vigueur
 
@@ -1369,11 +1357,6 @@ Entrée en vigueur
 1945
 1978
 1945
-1980*
-1997
-1961
-1946
-1976
 
 14 juillet
 27 décembre
@@ -1410,11 +1393,6 @@ Entrée en vigueur
 27 décembre
 20 novembre
 31 décembre
-15 mai
-1er juillet
-21 décembre
-24 décembre
-28 octobre
 
 1955
 1945
@@ -1451,12 +1429,10 @@ Entrée en vigueur
 1945
 1978
 1945
-1980
-1997
-1961
-1946
-1976
 
+RO 1992 2673, 2005 2111 et 2011 2237
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 La date de l’acceptation est aussi la date de la signature.
 
 29
@@ -1471,6 +1447,11 @@ Acceptation
 Déclaration de
 succession (S)
 
+Chine*
+Hong Kong
+Chypre
+Colombie
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
@@ -1508,14 +1489,14 @@ Honduras
 Hongrie
 Iles Marshall
 Inde
-Indonésie
+Indonésie**
 Iran
-Iraq
-Irlande
-Islande
-Israël
-Italie
 
+15 mai
+18 juin
+21 décembre
+24 décembre
+28 octobre
 10 juillet
 28 septembre
 26 août
@@ -1555,16 +1536,16 @@ Italie
 27 décembre
 13 avril
 29 décembre
-26 décembre
-8 août
-27 décembre
-12 juillet
-27 mars
 
 30
 
 Entrée en vigueur
 
+1980
+1997
+1961
+1946
+1976
 1963
 1963
 1955
@@ -1604,12 +1585,12 @@ Entrée en vigueur
 1945
 1967
 1945
-1945
-1957
-1945
-1954
-1947
 
+15 mai
+1er juillet
+21 décembre
+24 décembre
+28 octobre
 10 juillet
 28 septembre
 26 août
@@ -1649,12 +1630,12 @@ Entrée en vigueur
 27 décembre
 13 avril
 29 décembre
-27 décembre
-8 août
-27 décembre
-12 juillet
-27 mars
 
+1980
+1997
+1961
+1946
+1976
 1963
 1963
 1955
@@ -1694,11 +1675,6 @@ Entrée en vigueur
 1945
 1967
 1945
-1945
-1957
-1945
-1954
-1947
 
 0.979.2
 
@@ -1710,6 +1686,11 @@ Acceptation
 Déclaration de
 succession (S)
 
+Iraq
+Irlande
+Islande
+Israël
+Italie
 Jamaïque
 Japon
 Jordanie
@@ -1717,6 +1698,7 @@ Kazakhstan
 Kenya
 Kirghizistan
 Kiribati
+Kosovo
 Koweït
 Laos
 Lesotho
@@ -1740,21 +1722,19 @@ Mexique
 Micronésie
 Moldova
 Mongolie
+Monténégro
 Mozambique
 Myanmar
 Namibie
 Népal
 Nicaragua
 Niger
-Nigéria
-Norvège
-Nouvelle-Zélande
-Oman
-Ouganda
-Ouzbékistan
-Pakistan
-Palaos
 
+26 décembre
+8 août
+27 décembre
+12 juillet
+27 mars
 21 février
 13 août
 29 août
@@ -1762,6 +1742,7 @@ Palaos
 3 février
 18 septembre
 29 septembre
+22 juin
 13 septembre
 5 juillet
 25 juillet
@@ -1785,23 +1766,21 @@ Palaos
 24 juin
 12 août
 14 février
+18 janvier
 24 septembre
 3 janvier
 25 septembre
 6 septembre
 14 mars
 24 avril
-30 mars
-27 décembre
-31 août
-23 décembre
-27 septembre
-21 septembre
-11 juillet
-16 décembre
 
 Entrée en vigueur
 
+1945
+1957
+1945
+1954
+1947
 1963
 1952
 1952
@@ -1809,6 +1788,7 @@ Entrée en vigueur
 1964
 1992
 1986
+2009
 1962
 1961
 1968
@@ -1832,21 +1812,19 @@ Entrée en vigueur
 1993
 1992
 1991
+2007
 1984
 1952
 1990
 1961
 1946
 1963
-1961
-1945
-1961
-1971
-1963
-1992
-1950
-1997
 
+27 décembre
+8 août
+27 décembre
+12 juillet
+27 mars
 21 février
 13 août
 29 août
@@ -1854,6 +1832,7 @@ Entrée en vigueur
 3 février
 18 septembre
 29 septembre
+22 juin
 13 septembre
 5 juillet
 25 juillet
@@ -1877,21 +1856,19 @@ Entrée en vigueur
 24 juin
 12 août
 14 février
+18 janvier
 24 septembre
 3 janvier
 25 septembre
 6 septembre
 14 mars
 24 avril
-30 mars
-27 décembre
-31 août
-23 décembre
-27 septembre
-21 septembre
-11 juillet
-16 décembre
 
+1945
+1957
+1945
+1954
+1947
 1963
 1952
 1952
@@ -1899,6 +1876,7 @@ Entrée en vigueur
 1964
 1992
 1986
+2009
 1962
 1961
 1968
@@ -1922,20 +1900,14 @@ Entrée en vigueur
 1993
 1992
 1991
+2007
 1984
 1952
 1990
 1961
 1946
 1963
-1961
-1945
-1961
-1971
-1963
-1992
-1950
-1997
+
 31
 
 0.979.2
@@ -1948,6 +1920,14 @@ Acceptation
 Déclaration de
 succession (S)
 
+Nigéria
+Norvège
+Nouvelle-Zélande
+Oman
+Ouganda
+Ouzbékistan
+Pakistan
+Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
@@ -1966,11 +1946,13 @@ Russie
 Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
+Saint-Marin
 Saint-Vincent-et-les Grenadines
 Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
+Serbie
 Seychelles
 Sierra Leone
 Singapour
@@ -1981,18 +1963,15 @@ Soudan
 Sri Lanka
 Suède
 Suisse
-Suriname
-Swaziland
-Syrie
-Tadjikistan
-Tanzanie
-Tchad
-Thaïlande
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
 
+30 mars
+27 décembre
+31 août
+23 décembre
+27 septembre
+21 septembre
+11 juillet
+16 décembre
 14 mars
 9 octobre
 28 décembre
@@ -2011,11 +1990,13 @@ Tunisie
 30 septembre
 27 juin
 15 août
+21 septembre
 31 août
 22 septembre
 28 juin
 30 septembre
 31 août
+25 février
 29 septembre
 10 septembre
 3 août
@@ -2026,22 +2007,19 @@ Tunisie
 29 août
 31 août
 29 mai
-27 juin
-22 septembre
-10 avril
-4 juin
-10 septembre
-10 juillet
-3 mai
-1er août
-13 septembre
-16 septembre
-14 avril
 
 32
 
 Entrée en vigueur
 
+1961
+1945
+1961
+1971
+1963
+1992
+1950
+1997
 1946
 1975
 1945
@@ -2060,11 +2038,13 @@ Entrée en vigueur
 1963
 1980
 1984
+2000
 1982
 1978
 1974
 1977
 1962
+1993
 1980
 1962
 1966
@@ -2075,18 +2055,15 @@ Entrée en vigueur
 1950
 1951
 1992
-1978
-1969
-1947
-1993
-1962
-1963
-1949
-1962
-1985
-1963
-1958
 
+30 mars
+27 décembre
+31 août
+23 décembre
+27 septembre
+21 septembre
+11 juillet
+16 décembre
 14 mars
 9 octobre
 28 décembre
@@ -2105,11 +2082,13 @@ Entrée en vigueur
 30 septembre
 27 juin
 15 août
+21 septembre
 31 août
 22 septembre
 28 juin
 30 septembre
 31 août
+25 février
 29 septembre
 10 septembre
 3 août
@@ -2120,18 +2099,15 @@ Entrée en vigueur
 29 août
 31 août
 29 mai
-27 juin
-22 septembre
-10 avril
-4 juin
-10 septembre
-10 juillet
-3 mai
-1er août
-13 septembre
-16 septembre
-14 avril
 
+1961
+1945
+1961
+1971
+1963
+1992
+1950
+1997
 1946
 1975
 1945
@@ -2150,11 +2126,13 @@ Entrée en vigueur
 1963
 1980
 1984
+2000
 1982
 1978
 1974
 1977
 1962
+1993
 1980
 1962
 1966
@@ -2165,17 +2143,6 @@ Entrée en vigueur
 1950
 1951
 1992
-1978
-1969
-1947
-1993
-1962
-1963
-1949
-1962
-1985
-1963
-1958
 
 0.979.2
 
@@ -2187,8 +2154,21 @@ Acceptation
 Déclaration de
 succession (S)
 
+Suriname
+Swaziland
+Syrie
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande
+Timor-Leste
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
 Turkménistan
 Turquie
+Tuvalu
 Ukraine
 Uruguay
 Vanuatu
@@ -2198,8 +2178,21 @@ Yémen
 Zambie
 Zimbabwe
 
+27 juin
+22 septembre
+10 avril
+4 juin
+10 septembre
+10 juillet
+3 mai
+23 juillet
+1er août
+13 septembre
+16 septembre
+14 avril
 22 septembre
 11 mars
+24 juin
 3 septembre
 11 mars
 28 septembre
@@ -2211,8 +2204,21 @@ Zimbabwe
 
 Entrée en vigueur
 
+1978
+1969
+1947
+1993
+1962
+1963
+1949
+2002
+1962
+1985
+1963
+1958
 1992
 1947
+2010
 1992
 1946
 1981
@@ -2222,8 +2228,21 @@ Entrée en vigueur
 1965
 1980
 
+27 juin
+22 septembre
+10 avril
+4 juin
+10 septembre
+10 juillet
+3 mai
+23 juillet
+1er août
+13 septembre
+16 septembre
+14 avril
 22 septembre
 11 mars
+24 juin
 3 septembre
 11 mars
 28 septembre
@@ -2233,8 +2252,21 @@ Entrée en vigueur
 23 septembre
 29 septembre
 
+1978
+1969
+1947
+1993
+1962
+1963
+1949
+2002
+1962
+1985
+1963
+1958
 1992
 1947
+2010
 1992
 1946
 1981
