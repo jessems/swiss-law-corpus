@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 43.01"
 title: "Règlement d'exécution de la loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits"
 lang: "fr"
-version: "2010-11-11"
-source: "https://www.lexfind.ch/tolv/174118/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/174120/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31304"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ du 28 mai 2003
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur le crédit à la consommation, du 23 mars 2001 (ci-après : la loi fédérale);
-vu l'ordonnance relative à la loi fédérale sur le crédit à la consommation, du 6 novembre 2002 (ci-après : l’ordonnance);
+vu l'ordonnance relative à la loi fédérale sur le crédit à la consommation, du 6 novembre 2002 (ci-après : l’ordonnance fédérale);
 vu la loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits, du 24 octobre 2003, notamment ses articles 1 et 3 (ci-après : la loi cantonale),
 arrête :
 Art. 1 Conditions d'octroi
@@ -31,10 +31,10 @@ du commerce (ci-après : service), est compétent pour recevoir et instruire les
 de la police et de l'environnement peut être chargé de recueillir des éléments d'information permettant d'apprécier si le requérant remplit les conditions d'octroi de l'autorisation.(5)
 2 Celui qui, sur le territoire de la Confédération, consent un crédit à la consommation en qualité de prêteur ou de courtier en crédit, doit en solliciter l'autorisation auprès du service,
 conformément aux conditions relatives à la domiciliation stipulées à l'article 39, alinéa 2, de la loi fédérale. (3)
-3 L'autorisation est accordée, si les conditions prévues aux articles 40 de la loi fédérale et 4, 5, et 6 de l'ordonnance sont respectées. Le requérant doit présenter un extrait du casier
-judiciaire central ainsi qu'une attestation de l'office des poursuites et faillites certifiant qu'aucun acte de défaut de biens n'a été délivré à son encontre.
+3 L'autorisation est accordée, si les conditions prévues aux articles 40 de la loi fédérale et 4, 5, et 6 de l'ordonnance fédérale sont respectées. Le requérant doit présenter un extrait du
+casier judiciaire central ainsi qu'une attestation de l'office des poursuites et faillites certifiant qu'aucun acte de défaut de biens n'a été délivré à son encontre.
 Art. 2 (2) Assurance responsabilité civile professionnelle et sûretés équivalentes
-Les conditions prévues aux articles 7 et 7a de l'ordonnance doivent être respectées.
+Les conditions prévues aux articles 7 et 7a de l'ordonnance fédérale doivent être respectées.
 Art. 3 Titulaire de l'autorisation
 1 L'autorisation est personnelle et non transmissible.
 2 Lorsque l'entreprise est exploitée sous la forme collective, l'autorisation est libellée au nom de toutes les personnes participant à la gestion des affaires. Nul ne peut devenir associé,
@@ -61,10 +61,10 @@ courtier en crédit.(3)
 Art. 8 (3) Emolument de surveillance
 1 En couverture des frais que comportent, pour le service, les mesures de surveillance, il est perçu un émolument de 50 F à 500 F selon l'importance et la complexité du travail
 accompli. Le Conseil d'Etat peut, sur demande justifiée par le service, autoriser un émolument supérieur conforme au principe juridique de la couverture des frais.
-2 Le service établit et notifie les bordereaux. Leur recouvrement a lieu conformément aux dispositions de l'article 40 de la loi d'application dans le canton de Genève de la loi fédérale
-sur la poursuite pour dettes et la faillite, du 16 mars 1912.
-Art. 9 (3) Recours
-Les décisions du service sont susceptibles de recours au Tribunal administratif dans les 30 jours.
+2 Le service établit et notifie les bordereaux. Ces derniers sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite,
+du 11 avril 1889.(6)
+Art. 9 (6) Recours
+Les décisions du service sont susceptibles de recours à la chambre administrative de la Cour de justice dans les 30 jours.
 Art. 10(3) Amende
 Tout contrevenant aux dispositions du présent règlement est passible de l'amende prévue aux articles 4 et 5 de la loi cantonale, sans préjudice du retrait de l'autorisation pour les
 prêteurs et courtiers en crédit concernés.
@@ -101,10 +101,12 @@ Entrée en vigueur
 17.10.2007
 18.05.2010
 03.11.2010
+06.04.2011
 
 01.12.2007
 18.05.2010
 11.11.2010
+14.04.2011
 
 Modifications :
 1. n. : 2/3-6
@@ -114,3 +116,4 @@ a. : chap. I-V
 3. n.t. : 1/1, 1/2, 3/2, 5/1, 6, 7/1, 8, 9, 10
 4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 5. n.t. : 1/1
+6. n.t. : 8/2, 9
