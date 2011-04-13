@@ -4,12 +4,13 @@ sr: "0.979.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680"
 title: "Statuto dell'Associazione Internazionale di Sviluppo, del 26 gennaio 1960 (con All.)"
 lang: "it"
-version: "2004-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680/20040920/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2680_2680_2680-20040920-it-pdf-a.pdf"
+version: "2011-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680/20110414/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2680_2680_2680-20110414-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.979.3
+
 Traduzione 1
 
 Statuto
@@ -19,7 +20,7 @@ Approvato dall’Assemblea federale il 4 ottobre 19912
 Firmato e accettato dalla Svizzera il 29 maggio 1992
 Entrato in vigore per la Svizzera il 29 maggio 1992
 
-(Stato 10 maggio 2005)
+(Stato 14 aprile 2011)
 
 I Governi a nome dei quali è firmato il presente Accordo,
 visto:
@@ -46,8 +47,7 @@ del mondo, coperte da un’affiliazione all’Associazione, fornendo ad esse, pe
 possano far fronte ai loro bisogni importanti in materia di sviluppo, mezzi finanziari
 a condizioni più flessibili e meno gravose per la loro bilancia dei pagamenti di quelle
 dei mutui accordati secondo formule classiche, aiutando così la Banca Internazionale
-per la Ricostruzione e lo Sviluppo (denominata in seguito «la Banca») a realizzare i
-suoi obiettivi di sviluppo con il completamento della sua attività.
+
 RU 1992 2680; FF 1991 II 949
 1
 Traduzione dal testo originale inglese.
@@ -60,6 +60,8 @@ RU 1992 2570
 
 Cooperazione economica e tecnica
 
+per la Ricostruzione e lo Sviluppo (denominata in seguito «la Banca») a realizzare i
+suoi obiettivi di sviluppo con il completamento della sua attività.
 In tutte le proprie decisioni, l’Associazione s’ispira alle disposizioni del presente
 articolo.
 Art. II
@@ -90,25 +92,25 @@ del decimo della sottoscrizione iniziale.
 originario è pagabile in oro o in divise liberamente convertibili, nel caso dei
 membri il cui nome figuri nella prima parte dell’Allegato A, e nella moneta
 del membro sottoscrittore, ove si tratti di membri il cui nome figuri nella
-seconda parte dell’Allegato A. Tale porzione del novanta per cento delle sottoscrizioni iniziali dei membri originari è pagabile come segue in cinque versamenti annuali e uguali: il primo versamento, nei trenta giorni successivi
+seconda parte dell’Allegato A. Tale porzione del novanta per cento delle sottoscrizioni iniziali dei membri originari è pagabile come segue in cinque
+versamenti annuali e uguali: il primo versamento, nei trenta giorni successivi
 alla data in cui l’Associazione cominci le proprie operazioni conformemente
 alle disposizioni dell’Articolo XI, Sezione 4, o al giorno in cui il membro
 originario divenga membro, se lo diviene posteriormente; il secondo versamento, un anno dopo l’inizio delle operazioni dell’Associazione, e i versamenti seguenti durante ogni esercizio ulteriore, a intervalli di dodici mesi
 fino a concorrenza del versamento integrale del novanta per cento della
 sottoscrizione iniziale.
-(e) In sostituzione di qualsiasi parte della moneta di uno Stato membro versata o
-da versare all’Associazione, conformemente alle disposizioni del precedente
 2
 
 Associazione Internazionale di Sviluppo
 
 0.979.3
 
+(e) In sostituzione di qualsiasi parte della moneta di uno Stato membro versata o
+da versare all’Associazione, conformemente alle disposizioni del precedente
 capoverso (d), o dell’Articolo IV, Sezione 2, e di cui l’Associazione non
 necessita per le proprie operazioni, l’Associazione accetta buoni o qualsiasi
 altra forma di obbligazioni, emessi dal Governo dello Stato membro o dal
-depositario da esso designato; tali titoli non sono cedibili, non fruttano
-interessi e sono pagabili a vista al loro valore nominale mediante iscrizione a
+depositario da esso designato; tali titoli non sono cedibili, non fruttano interessi e sono pagabili a vista al loro valore nominale mediante iscrizione a
 credito sul conto aperto a favore dell’Associazione presso il depositario
 designato.
 (f) Ai fini dell’applicazione del presente Accordo, l’Associazione considera
@@ -651,18 +653,16 @@ Statuto, immunità e privilegi
 Sezione 1: Oggetto del presente Articolo
 Allo scopo di mettere l’Associazione in grado di adempiere le funzioni affidatele,
 sono accordate all’Associazione sui territori di ogni Stato membro lo Statuto giuridico, le immunità e i privilegi definiti nel presente Articolo.
-
-15
-
-0.979.3
-
-Cooperazione economica e tecnica
-
 Sezione 2: Statuto giuridico dell’Associazione
 L’Associazione ha personalità giuridica completa e, in particolare, la capacità:
 (i)
 
 di stipulare contratti;
+15
+
+0.979.3
+
+Cooperazione economica e tecnica
 
 (ii) di acquistare e alienare beni mobili e immobili;
 (iii) di essere parte in giudizio.
@@ -698,18 +698,17 @@ non possono essere perseguiti per atti da essi compiuti nell’esercizio ufficia
 (ii) quando non siano cittadini dello Stato in cui esercitano le loro funzioni, essi
 beneficiano, in materia di restrizioni all’immigrazione, di formalità di registrazione degli stranieri, di obblighi militari e in materia di restrizioni di
 cambio, delle stesse immunità e agevolazioni accordate dagli Stati membri ai
-
+rappresentanti, funzionari e impiegati di rango analogo degli altri Stati
+membri;
+(iii) beneficiano, in materia di agevolazioni di viaggio, dello stesso trattamento
+accordato dagli Stati membri ai rappresentanti, funzionari e impiegati di
+rango analogo degli altri Stati membri.
 16
 
 Associazione Internazionale di Sviluppo
 
 0.979.3
 
-rappresentanti, funzionari e impiegati di rango analogo degli altri Stati
-membri;
-(iii) beneficiano, in materia di agevolazioni di viaggio, dello stesso trattamento
-accordato dagli Stati membri ai rappresentanti, funzionari e impiegati di
-rango analogo degli altri Stati membri.
 Sezione 9: Immunità fiscali
 (a) L’Associazione, i suoi averi, i suoi beni, i suoi redditi, come pure le sue
 operazioni e affari autorizzati dal presente Accordo sono esenti da qualsiasi
@@ -720,8 +719,7 @@ qualsiasi tributo.
 dall’Associazione ai propri Direttori esecutivi, supplenti, funzionari o impiegati se essi non siano cittadini, sudditi o nazionali del Paese in cui esercitano
 le loro funzioni.
 (c) Nessuna imposta, di qualsiasi natura, può essere riscossa sulle obbligazioni o
-sui valori emessi dall’Associazione, né sui dividendi e interessi relativi,
-chiunque sia il detentore di tali titoli:
+sui valori emessi dall’Associazione, né sui dividendi e interessi relativi, chiunque sia il detentore di tali titoli:
 (i) se detta imposta costituisca una misura discriminatoria nei confronti di
 detta obbligazione o di detto valore per il solo fatto che sia emesso
 dall’Associazione;
@@ -746,18 +744,18 @@ Emendamenti
 (a) Ogni proposta tendente ad apportare modifiche al presente Accordo, che essa
 emani da uno Stato membro o da un Governatore o dai Direttori esecutivi, è
 comunicata al Presidente del Consiglio dei Governatori, che la sottopone a
-17
-
-0.979.3
-
-Cooperazione economica e tecnica
-
 detto Consiglio. Se l’emendamento proposto è approvato dal Consiglio,
 l’Associazione chiede, mediante lettera o telegramma circolare, a tutti gli
 Stati membri se accettano tale progetto di emendamento. Ove i tre quinti
 degli Stati membri, che dispongano dei quattro quinti del totale dei diritti di
 voto, abbiano accettato l’emendamento proposto, l’Associazione ne dà atto
 mediante una comunicazione ufficiale a tutti gli Stati membri.
+17
+
+0.979.3
+
+Cooperazione economica e tecnica
+
 (b) Nonostante il capoverso (a) di cui sopra, l’accettazione di tutti gli Stati
 membri è richiesta nel caso di ogni emendamento che modifichi:
 (i) il diritto di recedere dall’Associazione, previsto dall’Articolo VII,
@@ -791,14 +789,7 @@ dallo Stato membro e un superarbitro che, salvo diversa intesa tra le parti, è
 nominato dal Presidente della Corte Permanente Internazionale di Giustizia
 o da altra autorità designata dal regolamento adottato dall’Associazione. Il
 superarbitro dispone di pieni poteri per regolare tutte le questioni di procedura sulle quali le parti siano in disaccordo.
-
-18
-
-Associazione Internazionale di Sviluppo
-
 Art. XI
-
-0.979.3
 
 Disposizioni finali
 
@@ -808,6 +799,13 @@ sottoscrizioni rappresentino almeno il 65 per cento del totale delle sottoscrizi
 enumerate nell’allegato A e quando i documenti menzionati nella Sezione 2 (a) del
 presente Articolo siano stati depositati a loro nome; in nessun caso il presente
 Accordo può entrare in vigore prima del 15 settembre 1960.
+
+18
+
+Associazione Internazionale di Sviluppo
+
+0.979.3
+
 Sezione 2: Firma
 (a) Ogni Governo, a nome del quale il presente Accordo sia stato firmato, deposita, presso la Banca, uno strumento in cui si dichiara che esso ha accettato il
 presente Accordo conformemente alle proprie leggi e che ha adottato tutte le
@@ -834,6 +832,14 @@ Direttori esecutivi.
 (b) L’Associazione inizia le proprie operazioni alla data di tale riunione.
 (c) Precedentemente alla prima riunione del Consiglio dei Governatori, i Direttori esecutivi possono esercitare tutti i poteri del Consiglio dei Governatori,
 salvo i poteri ad esso riservati dal presente Accordo.
+Sezione 5: Locali
+La Banca è autorizzata a depositare il presente Accordo presso il Segretariato delle
+Nazioni Unite conformemente alle disposizioni dell’Articolo 102 della Carta delle
+Nazioni Unite3 e dei relativi Regolamenti adottati dall’Assemblea Generale.
+
+3
+
+RS 0.120
 
 19
 
@@ -841,10 +847,6 @@ salvo i poteri ad esso riservati dal presente Accordo.
 
 Cooperazione economica e tecnica
 
-Sezione 5: Locali
-La Banca è autorizzata a depositare il presente Accordo presso il Segretariato delle
-Nazioni Unite conformemente alle disposizioni dell’Articolo 102 della Carta delle
-Nazioni Unite3 e dei relativi Regolamenti adottati dall’Assemblea Generale.
 Fatto a Washington in un esemplare unico che rimane depositato negli archivi della
 Banca Internazionale per la Ricostruzione e lo Sviluppo, la quale ha indicato con la
 propria firma qui appresso che essa sarà la depositaria del presente Accordo, che
@@ -854,11 +856,7 @@ Accordo sia entrato in vigore conformemente alle disposizioni del suo Articolo X
 Sezione 1.
 (Seguono le firme)
 
-3
-
 20
-
-RS 0.120
 
 0.979.3
 
@@ -1028,7 +1026,7 @@ Total
 
 Cooperazione economica e tecnica
 
-Campo d’applicazione il 20 settembre 2004
+Campo d’applicazione il 14 aprile 20114
 Stati partecipanti
 
 Ratifica
@@ -1045,6 +1043,7 @@ Armenia
 Australia
 Austria
 Azerbaigian
+Bahama
 Bangladesh
 Barbados
 Belgio
@@ -1061,22 +1060,16 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
-Cina
 Cina
 Hong Kong
 Cipro
 Colombia
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corea (Sud)
-Costa Rica
-Croazia
-Côte d’Ivoire
-Danimarca
-Dominica
-Ecuador
 
 2 febbraio
 15 ottobre
@@ -1088,6 +1081,7 @@ Ecuador
 11 luglio
 28 giugno
 31 marzo
+23 giugno
 17 agosto
 29 settembre
 2 luglio
@@ -1104,22 +1098,18 @@ Ecuador
 10 aprile
 9 agosto
 20 novembre
+1° gennaio
 7 novembre
 30 dicembre
-1° agosto
 1° agosto
 18 giugno
 2 marzo
 16 giugno
+9 dicembre
 8 novembre
 28 settembre
-18 maggio
-30 giugno
-25 febbraio
-11 marzo
-30 novembre
-29 settembre
-7 novembre
+
+4
 
 22
 
@@ -1135,6 +1125,7 @@ Entrata in vigore
 1960
 1961
 1995
+2008
 1972
 1999
 1964
@@ -1151,22 +1142,16 @@ Entrata in vigore
 1964
 1960
 1978
+1993 S
 1963
-1960
 1960
 1960
 1997
 1962
 1961
+1977
 1963
 1963
-1961
-1961
-1993 S
-1963
-1960
-1980
-1961
 
 2 febbraio
 15 ottobre
@@ -1178,6 +1163,7 @@ Entrata in vigore
 24 settembre
 28 giugno
 31 marzo
+23 giugno
 17 agosto
 29 settembre
 2 luglio
@@ -1194,22 +1180,20 @@ Entrata in vigore
 10 aprile
 24 settembre
 20 novembre
+1° gennaio
 7 novembre
 30 dicembre
-1° agosto
 1° agosto
 1° luglio
 2 marzo
 16 giugno
+9 dicembre
 8 novembre
 28 settembre
-18 maggio
-30 giugno
-25 febbraio
-11 marzo
-30 novembre
-29 settembre
-7 novembre
+
+RU 1992 2701, 2005 2113 e 2011 1739.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1961
 1991
@@ -1221,6 +1205,7 @@ Entrata in vigore
 1960
 1961
 1995
+2008
 1972
 1999
 1964
@@ -1237,22 +1222,16 @@ Entrata in vigore
 1964
 1960
 1978
+1993
 1963
-1960
 1960
 1960
 1997
 1962
 1961
+1977
 1963
 1963
-1961
-1961
-1993
-1963
-1960
-1980
-1961
 
 0.979.3
 
@@ -1264,10 +1243,19 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Corea (Sud)
+Costa Rica
+Côte d’Ivoire
+Croazia
+Danimarca
+Dominica
+Dominicana, Repubblica
+Ecuador
 Egitto
 El Salvador
 Emirati Arabi Uniti
 Eritrea
+Estonia
 Etiopia
 Figi
 Filippine
@@ -1299,20 +1287,20 @@ Islanda
 Isole Marshall
 Israele
 Italia
-Kazakstan
-Kenya
-Kirghizistan
-Kiribati
-Kuwait
-Laos
-Lesotho
-Lettonia
-Libano
 
+18 maggio
+30 giugno
+11 marzo
+25 febbraio
+30 novembre
+29 settembre
+16 novembre
+7 novembre
 26 ottobre
 23 aprile
 23 dicembre
 6 luglio
+11 ottobre
 11 aprile
 29 settembre
 28 ottobre
@@ -1344,22 +1332,22 @@ Libano
 19 gennaio
 22 dicembre
 19 settembre
-23 luglio
-3 febbraio
-24 settembre
-2 ottobre
-13 settembre
-28 ottobre
-19 settembre
-11 agosto
-10 aprile
 
 Entrata in vigore
 
+1961
+1961
+1963
+1993 S
+1960
+1980
+1962
+1961
 1960
 1962
 1981
 1994
+2008
 1961
 1972
 1960
@@ -1391,20 +1379,20 @@ Entrata in vigore
 1993
 1960
 1960
-1992
-1964
-1992
-1986
-1962
-1963
-1968
-1992
-1962
 
+18 maggio
+30 giugno
+11 marzo
+25 febbraio
+30 novembre
+29 settembre
+16 novembre
+7 novembre
 26 ottobre
 23 aprile
 23 dicembre
 6 luglio
+11 ottobre
 11 aprile
 29 settembre
 28 ottobre
@@ -1436,20 +1424,20 @@ Entrata in vigore
 19 gennaio
 22 dicembre
 24 settembre
-23 luglio
-3 febbraio
-24 settembre
-2 ottobre
-13 settembre
-28 ottobre
-19 settembre
-11 agosto
-10 aprile
 
+1961
+1961
+1963
+1993
+1960
+1980
+1962
+1961
 1960
 1962
 1981
 1994
+2008
 1961
 1972
 1960
@@ -1481,15 +1469,6 @@ Entrata in vigore
 1993
 1960
 1960
-1992
-1964
-1992
-1986
-1962
-1963
-1968
-1992
-1962
 23
 
 0.979.3
@@ -1502,6 +1481,16 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Kazakstan
+Kenya
+Kirghizistan
+Kiribati
+Kosovo
+Kuwait
+Laos
+Lesotho
+Lettonia
+Libano
 Liberia
 Libia
 Lussemburgo
@@ -1518,6 +1507,7 @@ Messico
 Micronesia
 Moldova
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Nepal
@@ -1535,18 +1525,17 @@ Papua Nuova Guinea
 Paraguay
 Perù
 Polonia
-Portogallo
-Regno Unito
-Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
-Ruanda
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Salomone, Isole
 
+23 luglio
+3 febbraio
+24 settembre
+2 ottobre
+29 giugno
+13 settembre
+28 ottobre
+19 settembre
+11 agosto
+10 aprile
 28 marzo
 1° agosto
 4 giugno
@@ -1563,6 +1552,7 @@ Salomone, Isole
 24 giugno
 14 giugno
 14 febbraio
+18 gennaio
 24 settembre
 5 novembre
 6 marzo
@@ -1580,22 +1570,21 @@ Salomone, Isole
 10 febbraio
 30 agosto
 28 giugno
-29 dicembre
-14 settembre
-27 agosto
-1° gennaio
-16 novembre
-30 settembre
-16 giugno
-23 ottobre
-28 aprile
-30 agosto
-21 luglio
 
 24
 
 Entrata in vigore
 
+1992
+1964
+1992
+1986
+2009
+1962
+1963
+1968
+1992
+1962
 1962
 1961
 1964
@@ -1612,6 +1601,7 @@ Entrata in vigore
 1993
 1994
 1991
+2007
 1984
 1962
 1963
@@ -1629,18 +1619,17 @@ Entrata in vigore
 1961
 1961
 1988
-1992
-1960
-1963
-1993 S
-1962
-1963
-1992
-1987
-1982
-1982
-1980
 
+23 luglio
+3 febbraio
+24 settembre
+2 ottobre
+29 giugno
+13 settembre
+28 ottobre
+19 settembre
+11 agosto
+10 aprile
 28 marzo
 1° agosto
 4 giugno
@@ -1657,6 +1646,7 @@ Entrata in vigore
 24 giugno
 14 giugno
 14 febbraio
+18 gennaio
 24 settembre
 5 novembre
 6 marzo
@@ -1674,18 +1664,17 @@ Entrata in vigore
 10 febbraio
 30 agosto
 28 giugno
-29 dicembre
-24 settembre
-27 agosto
-1° gennaio
-16 novembre
-30 settembre
-16 giugno
-23 ottobre
-28 aprile
-30 agosto
-21 luglio
 
+1992
+1964
+1992
+1986
+2009
+1962
+1963
+1968
+1992
+1962
 1962
 1961
 1964
@@ -1702,6 +1691,7 @@ Entrata in vigore
 1993
 1994
 1991
+2007
 1984
 1962
 1963
@@ -1719,17 +1709,6 @@ Entrata in vigore
 1961
 1961
 1988
-1992
-1960
-1963
-1993
-1962
-1963
-1992
-1987
-1982
-1982
-1980
 
 0.979.3
 
@@ -1741,9 +1720,21 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Portogallo
+Regno Unito
+Rep. Centrafricana
+Ruanda
+Russia
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
 Samoa
+São Tomé e Príncipe
 Senegal
+Serbia
 Sierra Leone
+Singapore
 Siria
 Slovacchia
 Slovenia
@@ -1756,27 +1747,39 @@ Sudan
 Svezia
 Svizzera
 Swaziland
-São Tomé e Príncipe
 Tagikistan
 Tanzania
 Thailandia
+Timor Est
 Togo
 Tonga
 Trinidad e Tobago
 Tunisia
 Turchia
+Tuvalu
+Ucraina
 Uganda
 Ungheria
 Uzbekistan
 Vanuatu
 Vietnam
 Yemen
-Zambia
-Zimbabwe
 
+29 dicembre
+14 settembre
+27 agosto
+30 settembre
+16 giugno
+23 ottobre
+28 aprile
+30 agosto
+21 luglio
 28 giugno
+30 settembre
 31 agosto
+25 febbraio
 13 novembre
+27 settembre
 28 giugno
 1° gennaio
 25 febbraio
@@ -1789,29 +1792,41 @@ Zimbabwe
 21 giugno
 29 maggio
 22 settembre
-30 settembre
 4 giugno
 6 novembre
 24 settembre
+23 luglio
 21 agosto
 23 ottobre
 30 ottobre
 30 dicembre
 22 dicembre
+24 giugno
+27 maggio
 27 settembre
 29 aprile
 24 settembre
 28 settembre
 27 luglio
 22 maggio
-23 settembre
-29 settembre
 
 Entrata in vigore
 
+1992
+1960
+1963
+1963
+1992
+1987
+1982
+1982
+1980
 1974
+1977
 1962
+1993
 1962
+2002
 1962
 1993 S
 1993 S
@@ -1824,27 +1839,39 @@ Entrata in vigore
 1960
 1992
 1969
-1977
 1993
 1962
 1960
+2002
 1962
 1985
 1972
 1960
 1960
+2010
+2004
 1963
 1985
 1992
 1981
 1960
 1970
-1965
-1980
 
+29 dicembre
+24 settembre
+27 agosto
+30 settembre
+16 giugno
+23 ottobre
+28 aprile
+30 agosto
+21 luglio
 28 giugno
+30 settembre
 31 agosto
+25 febbraio
 13 novembre
+27 settembre
 28 giugno
 1° gennaio
 25 febbraio
@@ -1857,27 +1884,39 @@ Entrata in vigore
 24 settembre
 29 maggio
 22 settembre
-30 settembre
 4 giugno
 6 novembre
 24 settembre
+23 luglio
 21 agosto
 23 ottobre
 30 ottobre
 30 dicembre
 22 dicembre
+24 giugno
+27 maggio
 27 settembre
 29 aprile
 24 settembre
 28 settembre
 24 settembre
 22 maggio
-23 settembre
-29 settembre
 
+1992
+1960
+1963
+1963
+1992
+1987
+1982
+1982
+1980
 1974
+1977
 1962
+1993
 1962
+2002
 1962
 1993
 1993
@@ -1890,28 +1929,50 @@ Entrata in vigore
 1960
 1992
 1969
-1977
 1993
 1962
 1960
+2002
 1962
 1985
 1972
 1960
 1960
+2010
+2004
 1963
 1985
 1992
 1981
 1960
 1970
-1965
-1980
-
 25
 
 0.979.3
 
+Cooperazione economica e tecnica
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Zambia
+Zimbabwe
+
+23 settembre
+29 settembre
+
 26
 
-Cooperazione economica e tecnica
+Entrata in vigore
+
+1965
+1980
+
+23 settembre
+29 settembre
+
+1965
+1980
