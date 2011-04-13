@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 05.01"
 title: "Règlement d’exécution de la loi sur le service de l’emploi et la location de services"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/177363/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/177365/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31594"
 format: "pdf"
 ---
@@ -75,8 +75,8 @@ tous documents utiles au contrôle.
 2 L’office se réserve le droit de contrôler périodiquement si l’entreprise remplit toujours les conditions d’autorisation.
 Art. 6 (6) Emolument
 1 Un émolument est perçu par l’office pour l’octroi de l’autorisation, ainsi que pour la modification de celle-ci.
-2 Le montant de l’émolument est fixé en fonction du travail occasionné à l’office, et ce dans les limites prévues dans l’ordonnance sur les émoluments, commissions et sûretés en vertu
-de la loi sur le service de l’emploi, du 16 janvier 1991.
+2 Le montant de l’émolument est fixé en fonction du travail occasionné à l’office, et ce dans les limites prévues dans l’ordonnance fédérale sur les émoluments, commissions et sûretés
+en vertu de la loi sur le service de l’emploi, du 16 janvier 1991.
 3 Les bureaux de placement d’institutions d’utilité publique sont dispensés du paiement de l’émolument.
 
 Section 2 Sûretés
@@ -99,8 +99,8 @@ Section 3 Emploi des sûretés
 
 § 1(6) Sûretés fournies par le bailleur de services lui-même
 Art. 11(6) Autorité compétente
-Les sûretés visées à l’article 37, lettres b à d, de l’ordonnance sur le service de l’emploi et la location de services, du 16 janvier 1991 (ci-après : l’ordonnance), qui ont été fournies par le
-bailleur de services lui-même sont réalisées par l’office des poursuites et faillites.
+Les sûretés visées à l’article 37, lettres b à d, de l’ordonnance fédérale sur le service de l’emploi et la location de services, du 16 janvier 1991 (ci-après : l’ordonnance fédérale), qui ont
+été fournies par le bailleur de services lui-même sont réalisées par l’office des poursuites et faillites.
 Art. 12(6) Procédure
 1 Les sûretés tombent dans la masse en faillite et sont réparties conformément aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, applicables
 en matière de faillite.
@@ -108,8 +108,8 @@ en matière de faillite.
 
 § 2(6) Sûretés fournies par des tiers
 Art. 13(6) Autorité compétente
-Les sûretés visées à l’article 37, lettre a, de l’ordonnance, de même que celles visées à l’article 37, lettres b à d, de l’ordonnance qui ont été fournies par un tiers pour le compte du
-bailleur de services sont réalisées par l’office.
+Les sûretés visées à l’article 37, lettre a, de l’ordonnance fédérale, de même que celles visées à l’article 37, lettres b à d, de l’ordonnance fédérale qui ont été fournies par un tiers pour
+le compte du bailleur de services sont réalisées par l’office.
 Art. 14(6) Information du garant
 Dès l’ouverture de la faillite, l’office en informe le garant.
 Art. 15(6) Appel aux créanciers
@@ -128,8 +128,9 @@ Les frais de réalisation et de distribution des sûretés sont prélevés en pr
 dettes et faillites.
 Art. 19(6) Répartition des sûretés
 1 Une fois le tableau de distribution entré en force, l’office demande au garant, lorsque les sûretés ont été fournies sous forme de cautionnement, de déclaration ou d’assurance de
-garantie (art. 37, lettres a et b, de l’ordonnance), de lui en verser le montant correspondant, à concurrence toutefois des prétentions admises et des frais de réalisation et de distribution.
-2 Lorsque les sûretés ont été fournies sous forme d’obligations de caisse (art. 37, lettre c, de l’ordonnance), l’office pourvoit à leur réalisation.
+garantie (art. 37, lettres a et b, de l’ordonnance fédérale), de lui en verser le montant correspondant, à concurrence toutefois des prétentions admises et des frais de réalisation et de
+distribution.
+2 Lorsque les sûretés ont été fournies sous forme d’obligations de caisse (art. 37, lettre c, de l’ordonnance fédérale), l’office pourvoit à leur réalisation.
 3 L’office procède ensuite au versement des montants dus aux travailleurs loués selon le tableau de distribution, sous réserve des droits de recours reconnus à l’assurance-chômage.
 4 Un solde éventuel est restitué au garant.
 Art. 20(6) Subrogation
@@ -174,8 +175,8 @@ Composition
 a) 2 représentants de l'office, dont l'un la préside, ou leurs suppléants;
 b) 4 représentants des milieux professionnels (2 employeurs et 2 travailleurs) ou leurs suppléants, nommés sur proposition des associations d'employeurs et de travailleurs
 représentatives au sens de l'article 12, alinéa 3, lettre b, de la loi;
-c) 1 expert permanent de l'office pour l'orientation, la formation professionnelle et continue, ou son suppléant.
 
+c) 1 expert permanent de l'office pour l'orientation, la formation professionnelle et continue, ou son suppléant.
 Art. 25(5) Secrétariat
 Le secrétariat du conseil, des commissions et sous-commissions, est assuré par le département.
 Art. 26(18)
@@ -196,18 +197,17 @@ c) ou ne démontrent pas une volonté suffisante de retrouver un emploi ou rende
 d) ou en font un mauvais usage.
 Art. 30 Notification du retrait
 Le retrait de la carte de contrôle ou son renouvellement doit être motivé et notifié à son détenteur par une décision écrite de l’office; cette décision indique les voies de recours.
-Art. 31(6) Réclamation et recours
-1 Le retrait ou le non-renouvellement de la carte de contrôle peut être contesté par la voie d’une réclamation auprès de la direction générale de l’office.
-2 La décision sur réclamation peut faire l’objet d’un recours auprès de la commission cantonale de recours en matière d’assurance-chômage.
-3 La procédure est pour le surplus régie par les articles 59 à 66 du règlement d’exécution de la loi en matière de chômage, du 3 décembre 1984.
+Art. 31(19) Opposition et recours
+1 Le retrait ou le non-renouvellement de la carte de contrôle peut être contesté par la voie d'une opposition auprès du service juridique de l'office.
+2 La décision sur opposition peut faire l'objet d'un recours auprèsde la chambre des assurances sociales de la Cour de Justice.
 
 Section 3 Annonce des places vacantes
 Art. 32 Annonce
 1 L’annonce obligatoire des places vacantes prévues à l’article 21, alinéa 1, de la loi, est prescrite par arrêté du Conseil d’Etat.
 2 Dans la règle, l’annonce doit être faite au moyen d’une formule ad hoc que l’office tient à la disposition des employeurs.
 Art. 33(17) Démarches et recherches de l’employeur
-En outre et en application de la loi fédérale sur les étrangers, du 16 décembre 2005, et de l'ordonnance relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24
-octobre 2007, l'employeur qui sollicite une autorisation de travail en faveur d'un étranger doit prouver :
+En outre et en application de la loi fédérale sur les étrangers, du 16 décembre 2005, et de l'ordonnance fédérale relative à l'admission, au séjour et à l'exercice d'une activité lucrative,
+du 24 octobre 2007, l'employeur qui sollicite une autorisation de travail en faveur d'un étranger doit prouver :
 a) qu'il a entrepris en temps voulu toutes les démarches nécessaires en vue de recruter un travailleur en Suisse ou un ressortissant d'un Etat avec lequel a été conclu un accord
 sur la libre circulation des personnes;
 b) qu'il a effectué des recherches suffisantes (notamment insertion d'annonces dans la presse et inscription dans les bureaux privés de placement ou d'associations
@@ -298,6 +298,7 @@ Entrée en vigueur
 01.12.2008
 09.03.2009
 10.03.2010
+06.04.2011
 
 14.02.2002
 01.06.2002
@@ -311,6 +312,7 @@ Entrée en vigueur
 09.12.2008
 17.03.2009
 01.06.2010
+14.04.2011
 
 Modifications et commentaire :
 a. l’annulation de l’art. 8 de la loi J 2 05,
@@ -336,3 +338,4 @@ n.t. : 2/2, 6, 7/2, 11-20, 31
 16. n.t. : 24
 17. n.t. : 23, 33, 35/3
 18. n.t. : 22/4; a. : 26
+19. n.t. : 31
