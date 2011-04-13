@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2011-03-15"
-source: "https://www.lexfind.ch/tolv/169604/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/169605/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -47,11 +47,7 @@ valoir leur personnalité, leurs aptitudes professionnelles et leurs facultés d
 2 Il est veillé à la protection de la personnalité des membres du personnel, notamment en matière de harcèlement psychologique et de harcèlement sexuel, par des mesures de
 prévention et d’information.(2)
 Art. 3 (13)
-Art. 4 Egalité entre femmes et hommes
-1 Les litiges relatifs à des discriminations au sens de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, sont soumis à l’essai préalable de conciliation
-conformément à la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998.
-2 Les dispositions de la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998, sont applicables pour le surplus.
-3 En cas de non-conciliation, le demandeur peut recourir au Tribunal administratif dans les 30 jours qui suivent l’échec de la tentative de conciliation.
+Art. 4 (21)
 Art. 5 Etat de santé
 1 Le membre du personnel doit jouir d’un état de santé lui permettant de remplir les devoirs de sa fonction.
 2 Il peut en tout temps être soumis à un examen médical pratiqué sous la responsabilité du service de santé du personnel de l’Etat.
@@ -91,11 +87,11 @@ service.
 Art. 11 Exercice d’un mandat électif
 1 Les conditions de l'exercice d'un mandat électif font l'objet d'un accord entre le membre du personnel et le chef du département. (15)
 2 Cet accord fixe, notamment, le temps de congé nécessaire et une éventuelle réduction de traitement.
-
 Art. 12 Perfectionnement professionnel
 1 Le perfectionnement professionnel des membres du personnel de l’administration est garanti; à cet effet, ils peuvent demander ou être appelés à suivre des cours ou à effectuer des
 stages :
 a) dans des écoles spécialisées;
+
 b) dans un autre service ou un autre département;
 c) dans une autre administration;
 d) dans une entreprise privée.
@@ -178,10 +174,10 @@ Art. 23A Utilisation du téléphone et des ressources informatiques (18)
 communication électronique mis à disposition par l'Etat doit utiliser ces ressources à des fins professionnelles.(18)
 2 Leur utilisation à titre privé n'est tolérée que si elle est minime en temps et en fréquence, qu'elle n'entraîne qu'une utilisation négligeable des ressources informatiques, qu'elle ne
 compromet ni n'entrave l'activité professionnelle ou celle du service, qu'elle ne relève pas d'une activité lucrative privée, et qu'elle n'est ni illicite, ni contraire à la bienséance ou à la
-
 décence.
 3 Toute propagande politique ou religieuse est interdite.
 4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
+
 5 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
 un accès à la liste des appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département ou son secrétaire
 général. Ces mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(18)
@@ -258,7 +254,8 @@ Art. 33 Congés spéciaux
 1 Les membres du personnel ont droit aux congés spéciaux suivants :
 a) mariage ou partenariat enregistré
 
-5 jours (9)
+5
+jours (9)
 
 b) mariage ou partenariat enregistré d’un enfant ou d’un enfant du conjoint ou du partenaire enregistré
 
@@ -266,11 +263,13 @@ b) mariage ou partenariat enregistré d’un enfant ou d’un enfant du conjoint
 
 c) pour le père : naissance ou adoption d’un enfant, durant l’année qui suit la naissance ou l’accueil de l’enfant
 
-10 jours (17)
+10
+jours (17)
 
 d) dècès du conjoint ou partenaire enregistré
 
-5 jours (9)
+5
+jours (9)
 
 e) décès d’un ascendant ou d’un descendant au 1 er degré
 
@@ -282,7 +281,7 @@ f) décès d’un ascendant ou descendant au 2 e degré
 
 g) décès d’un ascendant ou descendant au 1 er degré du conjoint ou partenaire enregistré
 
-2 jours (9)
+2
 
 h) décès d’un ascendant ou descendant au 2 e degré du conjoint ou partenaire enregistré
 
@@ -308,9 +307,10 @@ m) déménagement (une seule fois par an)
 
 2 jours
 
-n) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une
-obligation d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à
-6 ans)
+jours (9)
+
+n) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une obligation
+d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à 6 ans)
 ou 2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d’un quart du traitement (9)
 2 Le supérieur direct est compétent pour fixer, d’entente avec l’intéressé, la date du congé.
 Art. 34 Congé maternité
@@ -374,8 +374,9 @@ cette période.
 Chapitre III Assurances
 Art. 42(7)
 Art. 43 Assurance-accidents
+1 L’Etat pourvoit à l’assurance des membres du personnel contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur l’assurance-
 
-1 L’Etat pourvoit à l’assurance des membres du personnel contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur l’assuranceaccidents, du 20 mars 1981.
+accidents, du 20 mars 1981.
 2 La prime d’assurance contre les accidents non professionnels est à la charge du membre du personnel.
 3 Les prestations sont celles prévues par la loi fédérale sur l’assurance-accidents, du 20 mars 1981, et, le cas échéant, par le règlement concernant les prestations complémentaires
 aux magistrats et aux membres du personnel de l’Etat en cas d’accidents, du 21 décembre 1983.
@@ -452,7 +453,6 @@ examens ont lieu, les candidats qui y sont soumis sont informés des résultats 
 2 L’office du personnel organise ces concours en collaboration avec les départements intéressés. Il peut déléguer cette compétence à une commission d’experts.
 Art. 52 Choix
 1 A compétences et qualités égales, la préférence est donnée aux candidats qui sont déjà fonctionnaires ou employés.
-
 2 Les candidats sont informés de la décision. (15)
 
 Chapitre IV Traitement
@@ -609,6 +609,7 @@ Chapitre IV Assurances
 Art. 81(7)
 
 Chapitre V Fin des rapports de service
+
 Art. 82 Résiliation des rapports de service
 1 Pendant toute la durée du stage, l’Etat et le stagiaire peuvent l’un et l’autre résilier les rapports de service.
 2 Si le stage a duré moins d’un an, le délai de résiliation est d’un mois pour la fin d’un mois.
@@ -754,9 +755,11 @@ vigueur
 
 31.08.2010
 02.03.2011
+06.04.2011
 
 31.08.2010
 15.03.2011
+14.04.2011
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -790,3 +793,4 @@ a. : 49, 61
 n.t. : 23A (note), 23A/1, 23A/5, 23A/6
 19. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, cons.)
 20. n. : 44/6, 44/7; n.t. : 44/3, 44/5
+21. a. : 4
