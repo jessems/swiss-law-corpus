@@ -4,8 +4,8 @@ sr: "0.979.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646"
 title: "Abkommen vom 22. Juli 1944 über die Internationale Bank für Wiederaufbau und Entwicklung (mit Anhängen)"
 lang: "de"
-version: "2004-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20040920/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20040920-de-pdf-a.pdf"
+version: "2011-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20110414/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20110414-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19912
 Durch die Schweiz unterzeichnet und angenommen am 29. Mai 1992
 In Kraft getreten für die Schweiz am 29. Mai 1992
 
-(Stand am 10. Mai 2005)
+(Stand am 14. April 2011)
 
 Die Regierungen, in deren Namen das vorliegende Abkommen unterzeichnet ist,
 kommen wie folgt überein:
@@ -36,18 +36,14 @@ Aufgaben
 Die Aufgaben der Bank sind:
 (i)
 
-Den Wiederaufbau und die Entwicklung der Gebiete der Mitglieder zu
-unterstützen durch Erleichterung der Kapitalanlage für produktive Zwecke,
+Den Wiederaufbau und die Entwicklung der Gebiete der Mitglieder zu unterstützen durch Erleichterung der Kapitalanlage für produktive Zwecke,
 einschliesslich der Wiederherstellung durch den Krieg zerstörter oder zerrütteter Volkswirtschaften, der Umstellung der Produktionsanlagen auf den
 Friedensbedarf und der Förderung der Entwicklung von Produktionsanlagen
 und Hilfsquellen in weniger entwickelten Ländern.
 
-(ii) Die private ausländische Investitionstätigkeit durch die Übernahme von
-Garantien oder durch Beteiligung an Darlehen und anderen von privaten
-Geldgebern durchgeführten Investitionen zu fördern, und wenn privates
-Kapital nicht zu annehmbaren Bedingungen erhältlich ist, die private Investitionstätigkeit dadurch zu ergänzen, dass sie aus ihrem eigenen Kapital, aus
-von ihr aufgebrachten Geldern. oder aus ihren anderen Mitteln zu geeigneten
-Bedingungen Kapital für produktive Zwecke bereitstellt.
+(ii) Die private ausländische Investitionstätigkeit durch die Übernahme von Garantien oder durch Beteiligung an Darlehen und anderen von privaten Geldgebern durchgeführten Investitionen zu fördern, und wenn privates Kapital
+nicht zu annehmbaren Bedingungen erhältlich ist, die private Investitionstätigkeit dadurch zu ergänzen, dass sie aus ihrem eigenen Kapital, aus von ihr
+aufgebrachten Geldern. oder aus ihren anderen Mitteln zu geeigneten Bedingungen Kapital für produktive Zwecke bereitstellt.
 (iii) Eine auf lange Sicht ausgewogene Ausdehnung des internationalen Handels
 und die Aufrechterhaltung des Gleichgewichts der Zahlungsbilanzen durch
 die Anregung internationaler Investitionen zwecks Entwicklung der Produktionsquellen von Mitgliedern zu fördern und damit zu einer Hebung der Produktivität, des Lebensstandards und der Arbeitsbedingungen in deren Gebieten beizutragen.
@@ -75,7 +71,7 @@ Art. II
 Mitgliedschaft bei der Bank und Kapital der Bank
 
 Abschnitt 1: Mitgliedschaft
-(a) Stammitglieder der Bank sind diejenigen Mitglieder des Internationalen
+(a) Stammmitglieder der Bank sind diejenigen Mitglieder des Internationalen
 Währungsfonds, die vor dem in Artikel XI Abschnitt 2 (e) angegebenen
 Zeitpunkt die Mitgliedschaft bei der Bank annehmen.
 (b) Die Mitgliedschaft wird anderen Mitgliedern des Fonds zu den von der Bank
@@ -86,15 +82,14 @@ Abschnitt 2: Genehmigtes Kapital
 (b) Das Grundkapital kann, wenn es die Bank für ratsam hält, mit einer Dreiviertelmehrheit der Gesamtstimmenzahl erhöht werden.
 Abschnitt 3: Zeichnung von Anteilen
 (a) Jedes Mitglied hat Anteile des Grundkapitals der Bank zu zeichnen. Die
-Mindestzahl der von den Stammitgliedern zu zeichnenden Anteile ist im
+Mindestzahl der von den Stammmitgliedern zu zeichnenden Anteile ist im
 Anhang A aufgeführt. Die Mindestzahl der von anderen Mitgliedern zu
 zeichnenden Anteile wird von der Bank bestimmt, die einen ausreichenden
 Teil des Grundkapitals für die Zeichnung durch diese Mitglieder reserviert.
 (b) Die Bank erlässt Richtlinien über die Bedingungen unter denen die Mitglieder zusätzlich zu ihren Mindestzeichnungen Anteile des genehmigten
 Grundkapitals der Bank zeichnen können.
-(c) Wird das genehmigte Grundkapital der Bank erhöht, so ist jedem Mitglied
-hinreichend Gelegenheit zu geben, zu den von der Bank festgesetzten
-Bedingungen einen dem von ihm bereits gezeichneten Anteil am Gesamtgrundkapital der Bank entsprechenden Teil des Betrags, um den das Grund3
+
+3
 
 2
 
@@ -104,20 +99,18 @@ Internationale Bank für Wiederaufbau und Entwicklung
 
 0.979.2
 
-kapital erhöht wird, zu zeichnen. Kein Mitglied ist jedoch verpflichtet,
+(c) Wird das genehmigte Grundkapital der Bank erhöht, so ist jedem Mitglied
+hinreichend Gelegenheit zu geben, zu den von der Bank festgesetzten Bedingungen einen dem von ihm bereits gezeichneten Anteil am Gesamtgrundkapital der Bank entsprechenden Teil des Betrags, um den das Grundkapital erhöht wird, zu zeichnen. Kein Mitglied ist jedoch verpflichtet,
 irgendeinen Teil des erhöhten Kapitals zu zeichnen.
 Abschnitt 4: Ausgabepreis der Anteile
-Mindestzeichnungsanteile von Stammitgliedern werden zum Nennwert ausgegeben.
-Andere Anteile werden ebenfalls zum Nennwert ausgegeben, es sei denn, dass die
-Bank in besonderen Fällen mit einer Mehrheit der gesamten Stimmenzahl
-beschliesst, dass sie zu anderen Bedingungen ausgegeben werden.
+Mindestzeichnungsanteile von Stammmitgliedern werden zum Nennwert ausgegeben. Andere Anteile werden ebenfalls zum Nennwert ausgegeben, es sei denn, dass
+die Bank in besonderen Fällen mit einer Mehrheit der gesamten Stimmenzahl beschliesst, dass sie zu anderen Bedingungen ausgegeben werden.
 Abschnitt 5: Aufgliederung und Aufforderung zur Einzahlung
 des gezeichneten Kapitals
 Der von einem jeden Mitglied gezeichnete Betrag gliedert sich in zwei Teile:
 (i)
 
-zwanzig Prozent sind zu zahlen oder unterliegen einem Abruf gemäss
-Abschnitt 7 (i) dieses Artikels in dem von der Bank zur Durchführung ihrer
+zwanzig Prozent sind zu zahlen oder unterliegen einem Abruf gemäss Abschnitt 7 (i) dieses Artikels in dem von der Bank zur Durchführung ihrer
 Operationen benötigten Umfang;
 
 (ii) die verbleibenden achtzig Prozent unterliegen einem Abruf durch die Bank
@@ -155,13 +148,9 @@ Abschnitt 8: Einzahlungstermine
 US-Dollar zahlbaren zwei Prozent sind innerhalb von sechzig Tagen nach
 Aufnahme der Geschäftstätigkeit der Bank einzuzahlen mit der Massgabe,
 dass
-(i) jedem Stammitglied der Bank, dessen Mutterland unter Feindbesetzung
-oder Kampfhandlungen während des gegenwärtigen Krieges gelitten
-hat, das Recht eingeräumt wird, die Zahlung von einem halben Prozent
-bis fünf Jahre nach diesem Zeitpunkt aufzuschieben;
-(ii) ein Stammitglied, das eine solche Zahlung nicht leisten kann, weil es
-noch nicht wieder in den Besitz seiner infolge des Krieges noch
-beschlagnahmten oder gesperrten Goldreserven gelangt ist, alle Zahlungen bis zu einem durch die Bank zu bestimmenden Zeitpunkt aufschieben kann.
+(i) jedem Stammmitglied der Bank, dessen Mutterland unter Feindbesetzung oder Kampfhandlungen während des gegenwärtigen Krieges gelitten hat, das Recht eingeräumt wird, die Zahlung von einem halben Prozent bis fünf Jahre nach diesem Zeitpunkt aufzuschieben;
+(ii) ein Stammmitglied, das eine solche Zahlung nicht leisten kann, weil es
+noch nicht wieder in den Besitz seiner infolge des Krieges noch beschlagnahmten oder gesperrten Goldreserven gelangt ist, alle Zahlungen bis zu einem durch die Bank zu bestimmenden Zeitpunkt aufschieben kann.
 (b) Der Rest des Preises eines jeden gemäss Abschnitt 7 (i) dieses Artikels zu
 zahlenden Anteils ist gemäss und nach Aufforderung durch die Bank einzuzahlen mit der Massgabe, dass
 (i) die Bank innerhalb eines Jahres nach Beginn ihrer Geschäftstätigkeit
@@ -177,12 +166,11 @@ desjenigen Betrags der Währung dieses Mitglieds aufrechtzuerhalten, der
 sich im Besitz der Bank befindet und der aus ursprünglich von dem Mitglied
 gemäss Artikel II Abschnitt 7 (i) an die Bank geleisteten Währungszahlungen oder aus Währungstransaktionen, wie sie in Artikel IV Abschnitt 2 (b)
 erwähnt werden, oder aus irgendeiner gemäss den Bestimmungen des vorliegenden Abschnitts geleisteten zusätzlichen Währungszahlung herstammt,
-sofern der Währungsbetrag im Besitz der Bank nicht durch das Mitglied
-gegen Gold oder gegen die für die Bank annehmbare Währung irgendeines
+sofern der Währungsbetrag im Besitz der Bank nicht durch das Mitglied gegen Gold oder gegen die für die Bank annehmbare Währung irgendeines
 Mitglieds zurückgekauft worden ist.
 (b) Wird der paritätische Wert der Währung eines Mitglieds heraufgesetzt, so
-hat die Bank diesem Mitglied innerhalb einer angemessenen Frist einen
-Betrag in dessen Währung zurückzuzahlen, welcher der Werterhöhung dieses unter (a) bezeichneten Währungsbetrags entspricht.
+hat die Bank diesem Mitglied innerhalb einer angemessenen Frist einen Betrag in dessen Währung zurückzuzahlen, welcher der Werterhöhung dieses
+unter (a) bezeichneten Währungsbetrags entspricht.
 
 4
 
@@ -212,8 +200,7 @@ Stellen.
 Abschnitt 3: Begrenzung der Garantien und Darlehensaufnahmen der Bank
 Der ausstehende Gesamtbetrag an Garantien, Darlehensbeteiligungen und direkten
 von der Bank gewährten Darlehen darf zu keiner Zeit erhöht werden, wenn durch
-eine solche Erhöhung der Gesamtbetrag hundert Prozent des unverminderten
-gezeichneten Kapitals, der Reserven und der ausserordentlichen Reserven der Bank
+eine solche Erhöhung der Gesamtbetrag hundert Prozent des unverminderten gezeichneten Kapitals, der Reserven und der ausserordentlichen Reserven der Bank
 übersteigen würde.
 Abschnitt 4: Bedingungen, unter denen die Bank Darlehen garantieren
 oder geben kann
@@ -239,13 +226,9 @@ sorgfältiger Prüfung der Vorzüge des Projekts in einem schriftlichen Gutachte
 (iv) Die Bank muss der Auffassung sein, dass der Zinssatz und die anderen Spesen angemessen und der Zinssatz, die Spesen und der Tilgungsplan dem
 Vorhaben angepasst sind.
 (v) Bei der Gewährung eines Darlehens oder bei der Garantieübernahme für ein
-Darlehen hat die Bank gebührend darauf zu achten, dass der Darlehensnehmer und, wenn dieser kein Mitglied ist, der Bürge, voraussichtlich in der
-Lage sein wird, seinen aus dem Darlehen herrührenden Verpflichtungen
-nachzukommen; die Bank hat dabei die Interessen sowohl des Mitglieds, auf
-dessen Gebiet das Projekt zur Durchführung gelangt, als auch die der
-Gesamtheit aller Mitglieder mit Umsicht wahrzunehmen.
-(vi) Für die Übernahme der Garantie für ein durch andere Darlehensgeber
-gewährtes Darlehen muss die Bank eine angemessene Entschädigung für ihr
+Darlehen hat die Bank gebührend darauf zu achten, dass der Darlehensnehmer und, wenn dieser kein Mitglied ist, der Bürge, voraussichtlich in der Lage sein wird, seinen aus dem Darlehen herrührenden Verpflichtungen nachzukommen; die Bank hat dabei die Interessen sowohl des Mitglieds, auf
+dessen Gebiet das Projekt zur Durchführung gelangt, als auch die der Gesamtheit aller Mitglieder mit Umsicht wahrzunehmen.
+(vi) Für die Übernahme der Garantie für ein durch andere Darlehensgeber gewährtes Darlehen muss die Bank eine angemessene Entschädigung für ihr
 Risiko erhalten.
 (vii) Von der Bank gewährte oder garantierte Darlehen dürfen, ausser in besonderen Umständen, nur für bestimmte Wiederaufbau- und Entwicklungsvorhaben verwendet werden.
 Abschnitt 5: Verwendung von Darlehen, die durch die Bank garantiert werden,
@@ -255,9 +238,8 @@ in den Gebieten eines bestimmten Mitglieds oder bestimmter Mitglieder zu
 verwenden sind.
 (b) Die Bank hat dafür zu sorgen, dass Darlehensbeträge nur für diejenigen
 Zwecke verwendet werden, für die das Darlehen gewährt worden ist, wobei
-Gesichtspunkte der Wirtschaftlichkeit und des Nutzeffekts gebührend zu
-berücksichtigen und politische oder andere nicht wirtschaftliche Momente
-oder Überlegungen ausser acht zu lassen sind.
+Gesichtspunkte der Wirtschaftlichkeit und des Nutzeffekts gebührend zu berücksichtigen und politische oder andere nicht wirtschaftliche Momente oder
+Überlegungen ausser acht zu lassen sind.
 (c) Wird von der Bank ein Darlehen gewährt, so eröffnet sie ein Konto auf den
 Namen des Darlehensnehmers. Diesem Konto wird der Darlehensbetrag in
 der Währung oder in den Währungen, in denen dieses Darlehen gewährt
@@ -316,23 +298,18 @@ Währungen angeboten werden, zur Erfüllung vertraglich begründeter Zins-,
 Spesen- oder Amortisationszahlungen auf die eigenen Darlehensschulden
 der Bank oder zur Erfüllung der Verpflichtungen der Bank hinsichtlich
 solcher vertraglicher Zahlungen auf von der Bank garantierte Darlehen verwendet oder in die hierfür erforderlichen Währungen umgewechselt werden.
-(b) Währungsbeträge, die die Bank von Darlehensnehmern oder Bürgen als
-Kapitalrückzahlungen auf direkte, in den unter (a) erwähnten Währungen
-gewährte Darlehen erhält, dürfen nur dann in Währungen anderer Mitglieder
-umgewechselt oder erneut ausgeliehen werden, wenn die Mitglieder, um
-deren Währungen es sich handelt, in jedem Einzelfall damit einverstanden
+(b) Währungsbeträge, die die Bank von Darlehensnehmern oder Bürgen als Kapitalrückzahlungen auf direkte, in den unter (a) erwähnten Währungen gewährte Darlehen erhält, dürfen nur dann in Währungen anderer Mitglieder
+umgewechselt oder erneut ausgeliehen werden, wenn die Mitglieder, um deren Währungen es sich handelt, in jedem Einzelfall damit einverstanden
 sind: notfalls können jedoch solche Währungsbeträge, sobald das gezeichnete Kapital der Bank gänzlich eingefordert worden ist, ohne Einschränkung
 seitens der Mitglieder, deren Währungen angeboten werden, zur Erfüllung
 vertraglich begründeter Zins-, Spesen- oder Amortisationszahlungen auf die
 eigenen Anleiheschulden der Bank oder zur Erfüllung der Verpflichtungen
-der Bank hinsichtlich solcher vertraglicher Zahlungen auf von der Bank
-garantierte Darlehen verwendet oder in die hierfür erforderlichen Währungen umgewechselt werden.
-(c) Währungsbeträge, die die Bank von Darlehensnehmern oder Bürgen als
-Kapitalrückzahlung auf durch die Bank gemäss Abschnitt 1 (a) (ii) dieses
-Artikels gewährte direkte Anleihen erhält, werden von ihr verwaltet und
-ohne Einschränkung seitens der Mitglieder für Amortisationszahlungen oder
-für die vorzeitige Rückzahlung oder die teilweise oder gänzliche Ablösung
-der eigenen Verpflichtungen der Bank verwendet.
+der Bank hinsichtlich solcher vertraglicher Zahlungen auf von der Bank garantierte Darlehen verwendet oder in die hierfür erforderlichen Währungen
+umgewechselt werden.
+(c) Währungsbeträge, die die Bank von Darlehensnehmern oder Bürgen als Kapitalrückzahlung auf durch die Bank gemäss Abschnitt 1 (a) (ii) dieses Artikels gewährte direkte Anleihen erhält, werden von ihr verwaltet und ohne
+Einschränkung seitens der Mitglieder für Amortisationszahlungen oder für
+die vorzeitige Rückzahlung oder die teilweise oder gänzliche Ablösung der
+eigenen Verpflichtungen der Bank verwendet.
 (d) Alle anderen der Bank zur Verfügung stehenden Währungsbeträge, einschliesslich derjenigen, die gemäss Abschnitt 1 (a) (ii) dieses Artikels auf
 dem Kapitalmarkt aufgebracht oder auf andere Weise entliehen wurden und
 derjenigen, die durch den Verkauf von Gold erworben wurden, sowie derjenigen, die als Zinsen oder sonstige Spesen für gemäss Abschnitt 1 (a) (i)
@@ -355,16 +332,14 @@ dieses Artikels gewährte direkte Darlehen Anwendung:
 (a) Die Bank stellt dem Darlehensnehmer diejenigen Mitgliederwährungen, ausser der Währung des Mitglieds, auf dessen Gebieten das Projekt zur Durchführung gelangt, zur Verfügung, die von dem Darlehensnehmer für die in
 den Gebieten dieser anderen Mitglieder zur Durchführung des Darlehenszwecks entstehenden Ausgaben benötigt werden.
 (b) In Ausnahmefällen, wenn die für die Durchführung des Darlehenszwecks
-benötigte Landeswährung von dem Darlehensnehmer zu annehmbaren
-Bedingungen nicht aufgebracht werden kann, kann die Bank dem Darlehensnehmer einen angemessenen Betrag dieser Währung als Teil des Darlehens zur Verfügung stellen.
+benötigte Landeswährung von dem Darlehensnehmer zu annehmbaren Bedingungen nicht aufgebracht werden kann, kann die Bank dem Darlehensnehmer einen angemessenen Betrag dieser Währung als Teil des Darlehens zur Verfügung stellen.
 (c) Wenn das Projekt indirekt einen gesteigerten Devisenbedarf des Mitglieds
 verursacht, in dessen Gebiet das Projekt zur Durchführung gelangt, so kann
 die Bank in Ausnahmefällen dem Darlehensnehmer einen angemessenen
 Gold- oder Devisenbetrag als Teil des Darlehens zur Verfügung stellen, dieser darf die in Zusammenhang mit dem Darlehenszweck stehenden örtlichen
 Ausgaben des Darlehensnehmers nicht übersteigen.
 (d) Auf Antrag eines Mitglieds, in dessen Gebieten ein Teil des Darlehens verbraucht wird, kann die Bank in Ausnahmefällen einen Teil der auf diese
-Weise verbrauchten Währung dieses Mitglieds gegen Gold oder Devisen
-zurückkaufen, jedoch darf der so zurückgekaufte Anteil in keinem Fall den
+Weise verbrauchten Währung dieses Mitglieds gegen Gold oder Devisen zurückkaufen, jedoch darf der so zurückgekaufte Anteil in keinem Fall den
 durch die Verwendung des Darlehens in diesen Gebieten verursachten zusätzlichen Devisenbedarf übersteigen.
 Abschnitt 4: Zahlungsbestimmungen für direkte Darlehen
 Darlehensverträge gemäss Abschnitt 1 (a) (i) oder (ii) dieses Artikels sind in Übereinstimmung mit den nachfolgenden Zahlungsbestimmungen abzuschliessen:
@@ -372,12 +347,10 @@ Darlehensverträge gemäss Abschnitt 1 (a) (i) oder (ii) dieses Artikels sind in
 bestimmt. Die Bank setzt ferner die Höhe und alle anderen Bestimmungen
 und Bedingungen für die im Zusammenhang mit einem solchen Darlehen zu
 belastende Provision fest.
-Bei Darlehen gemäss Abschnitt 1 (a) (ii) dieses Artikels beträgt dieser Provisionssatz für die während der ersten zehn Jahre der Tätigkeit der Bank
-gewährten Darlehen mindestens ein Prozent und höchstens eineinhalb Prozent jährlich; er wird auf den ausstehenden Teil des Darlehens belastet. Nach
-Ablauf dieser zehn Jahre kann die Bank den Provisionssatz sowohl für die
-ausstehenden Teile bereits gegebener Darlehen als auch für künftige Darlehen ermässigen, wenn die Höhe der von der Bank gemäss Abschnitt 6 dieses Artikels und aus anderen Einnahmen angesammelten Reserven ihrer
-Auffassung nach eine Ermässigung rechtfertigt. Bei künftigen Darlehen
-bleibt es ebenfalls dem Ermessen der Bank überlassen, den Provisionssatz
+Bei Darlehen gemäss Abschnitt 1 (a) (ii) dieses Artikels beträgt dieser Provisionssatz für die während der ersten zehn Jahre der Tätigkeit der Bank gewährten Darlehen mindestens ein Prozent und höchstens eineinhalb Prozent
+jährlich; er wird auf den ausstehenden Teil des Darlehens belastet. Nach Ablauf dieser zehn Jahre kann die Bank den Provisionssatz sowohl für die ausstehenden Teile bereits gegebener Darlehen als auch für künftige Darlehen
+ermässigen, wenn die Höhe der von der Bank gemäss Abschnitt 6 dieses Artikels und aus anderen Einnahmen angesammelten Reserven ihrer Auffassung nach eine Ermässigung rechtfertigt. Bei künftigen Darlehen bleibt es
+ebenfalls dem Ermessen der Bank überlassen, den Provisionssatz über die
 
 9
 
@@ -385,8 +358,8 @@ bleibt es ebenfalls dem Ermessen der Bank überlassen, den Provisionssatz
 
 Wirtschaftliche und technische Zusammenarbeit
 
-über die obenerwähnte Grenze hinaus zu erhöhen, wenn die Erfahrung eine
-Erhöhung ratsam erscheinen lässt.
+obenerwähnte Grenze hinaus zu erhöhen, wenn die Erfahrung eine Erhöhung
+ratsam erscheinen lässt.
 (b) In allen Darlehensverträgen ist die Währung bzw. sind die Währungen festzulegen, in denen die vertragsmässigen Zahlungen an die Bank zu erfolgen
 haben. Nach Wahl des Darlehensnehmers können diese Zahlungen indessen
 in Gold oder, vorbehaltlich der Zustimmung der Bank, in einer anderen als
@@ -429,8 +402,7 @@ den Provisionssatz sowohl für die ausstehenden Teile bereits garantierter
 Darlehen als auch für künftige Darlehen ermässigen, wenn die Höhe der von
 der Bank gemäss Abschnitt 6 dieses Artikels oder aus anderen Einnahmen
 angesammelten Reserven, ihrer Auffassung nach eine Ermässigung rechtfertigt. Bei künftigen Darlehen bleibt es ebenfalls dem Ermessen der Bank
-überlassen, den Provisionssatz über die obenerwähnte Grenze hinaus zu
-erhöhen, wenn die Erfahrung eine Erhöhung ratsam erscheinen lässt.
+überlassen, den Provisionssatz über die obenerwähnte Grenze hinaus zu erhöhen, wenn die Erfahrung eine Erhöhung ratsam erscheinen lässt.
 (b) Die Garantie-Provisionen sind durch die Darlehensnehmer unmittelbar an
 die Bank zu zahlen.
 (c) In den von der Bank gegebenen Garantien ist niederzulegen, dass die Bank
@@ -441,8 +413,7 @@ Angebot bezeichneten Zeitpunkt zu kaufen.
 (d) Die Bank ist zur Festsetzung beliebiger anderer Garantiebestimmungen und
 -bedingungen ermächtigt.
 Abschnitt 6: Sonderreserve
-Der Betrag der von der Bank gemäss Abschnitt 4 und 5 dieses Artikels eingenommenen Provisionsbeträge wird als Sonderreserve beiseite gestellt, die für die
-Deckung von Verbindlichkeiten der Bank gemäss Abschnitt 7 dieses Artikels bereitgehalten wird. Die Sonderreserve wird im Rahmen dieses Abkommens in der von
+Der Betrag der von der Bank gemäss Abschnitt 4 und 5 dieses Artikels eingenommenen Provisionsbeträge wird als Sonderreserve beiseite gestellt, die für die Deckung von Verbindlichkeiten der Bank gemäss Abschnitt 7 dieses Artikels bereitgehalten wird. Die Sonderreserve wird im Rahmen dieses Abkommens in der von
 den Direktoren bestimmten flüssigen Form gehalten.
 Abschnitt 7: Methoden zur Erfüllung der Bankverpflichtungen in Verzugsfällen
 Für Verzugsfälle bei Darlehen, die durch die Bank gewährt wurden an denen sie
@@ -463,8 +434,8 @@ eigenen Anleihen der Bank zu leisten oder ähnliche Zahlungsverpflichtungen der 
 Wirtschaftliche und technische Zusammenarbeit
 
 len sind, so kann die Bank gemäss Artikel II Abschnitt 5 und 7 einen entsprechenden Betrag der nicht eingezahlten Mitgliederanteile einfordern.
-Darüber hinaus kann die Bank, wenn sie annimmt, dass ein Verzug von
-langer Dauer sein kann, einen zusätzlichen Betrag auf diese nicht eingezahlten Anteile, der jährlich höchstens ein Prozent der gesamten Anteile der Mitglieder betragen darf, für die folgenden Zwecke einfordern:
+Darüber hinaus kann die Bank, wenn sie annimmt, dass ein Verzug von langer Dauer sein kann, einen zusätzlichen Betrag auf diese nicht eingezahlten
+Anteile, der jährlich höchstens ein Prozent der gesamten Anteile der Mitglieder betragen darf, für die folgenden Zwecke einfordern:
 (i) um den ausstehenden Teil eines von der Bank garantierten Darlehens,
 hinsichtlich dessen der Darlehensnehmer in Verzug ist, vor der Fälligkeit ganz oder teilweise zurückzuzahlen oder die Verpflichtungen der
 Bank daraus in anderer Weise zu erfüllen;
@@ -474,12 +445,11 @@ Neben den an anderer Stelle in diesem Abkommen aufgeführten Geschäften ist die
 Bank befugt,
 (i)
 
-von ihr ausgegebene oder garantierte Wertpapiere oder Wertpapiere, in
-denen sie Gelder angelegt hat, zu kaufen und zu verkaufen, vorausgesetzt,
-dass die Bank hierzu die Zustimmung des Mitglieds erhält, in dessen Gebieten die Wertpapiere gekauft oder verkauft werden sollen;
+von ihr ausgegebene oder garantierte Wertpapiere oder Wertpapiere, in denen sie Gelder angelegt hat, zu kaufen und zu verkaufen, vorausgesetzt, dass
+die Bank hierzu die Zustimmung des Mitglieds erhält, in dessen Gebieten die
+Wertpapiere gekauft oder verkauft werden sollen;
 
-(ii) Wertpapiere, in denen sie Gelder angelegt hat, zu garantieren, um ihre
-Unterbringung zu erleichtern;
+(ii) Wertpapiere, in denen sie Gelder angelegt hat, zu garantieren, um ihre Unterbringung zu erleichtern;
 (iii) mit Zustimmung eines Mitglieds dessen Währung zu entleihen;
 (iv) andere Wertpapiere zu kaufen und zu verkaufen, die das Direktorium mit
 Dreiviertelmehrheit der gesamten Stimmenzahl für die Anlage der Gesamtheit oder eines Teils der in Abschnitt 6 dieses Artikels genannten Sonderreserve für geeignet hält.
@@ -513,17 +483,16 @@ Abschnitt 2: Gouverneursrat
 (a) Alle Befugnisse der Bank liegen beim Gouverneursrat, dieser besteht aus je
 einem Gouverneur und je einem Stellvertreter, die von jedem Mitglied in der
 von ihm bestimmten Weise bestellt werden. Die Amtsdauer jedes Gouverneurs und jedes Stellvertreters, die wiederbestellt werden können, beläuft
-sich auf fünf Jahre, ist jedoch dem Ermessen des bestellenden Mitglieds
-unterworfen. Kein Stellvertreter ist zur Stimmabgabe berechtigt, es sei denn
-in Abwesenheit des Vertretenen. Der Rat wählt einen der Gouverneure zum
+sich auf fünf Jahre, ist jedoch dem Ermessen des bestellenden Mitglieds unterworfen. Kein Stellvertreter ist zur Stimmabgabe berechtigt, es sei denn in
+Abwesenheit des Vertretenen. Der Rat wählt einen der Gouverneure zum
 Vorsitzenden.
-(b) Der Gouverneursrat kann auf die Direktoren die Ausübung jeder seiner Vollmachten übertragen, mit Ausnahme der Vollmacht.
+(b) Der Gouverneursrat kann auf die Direktoren die Ausübung jeder seiner
+Vollmachten übertragen, mit Ausnahme der Vollmacht.
 (i) neue Mitglieder aufzunehmen und die Bedingungen ihrer Aufnahme zu
 bestimmen;
 (ii) das Grundkapital zu erhöhen oder herabzusetzen;
 (iii) ein Mitglied zum Ausscheiden aufzufordern;
-(iv) über Berufungen gegen Auslegungen dieses Abkommens durch die
-Direktoren zu entscheiden;
+(iv) über Berufungen gegen Auslegungen dieses Abkommens durch die Direktoren zu entscheiden;
 (v) Abmachungen zu treffen über die Zusammenarbeit mit anderen internationalen Organisationen (ausgenommen formlose Abmachungen
 zeitweiligen oder administrativen Charakters);
 (vi) die dauernde Einstellung der Geschäftstätigkeit der Bank und die Verteilung ihrer Aktiven zu beschliessen;
@@ -567,11 +536,10 @@ sein.
 Anteilen besitzen;
 (ii) sieben werden gemäss Anhang B von allen Gouverneuren mit Ausnahme derjenigen gewählt, die durch die unter (i) erwähnten fünf Mitglieder ernannt werden.
 Unter «Mitgliedern» im Sinne dieses Absatzes sind die Regierungen von
-Ländern zu verstehen, deren Namen im Anhang A aufgeführt sind, gleichgültig, ob sie Stammitglieder sind oder die Mitgliedschaft gemäss Artikel II
-Abschnitt 1 (b) erworben haben. Wenn Regierungen anderer Länder die
-Mitgliedschaft erwerben, kann der Gouverneursrat mit einer Mehrheit von
-vier Fünfteln der Gesamtstimmenzahl die Gesamtzahl der Direktoren durch
-Erhöhung der Anzahl der zu wählenden Direktoren heraufsetzen.
+Ländern zu verstehen, deren Namen im Anhang A aufgeführt sind, gleichgültig, ob sie Stammmitglieder sind oder die Mitgliedschaft gemäss Artikel II Abschnitt 1 (b) erworben haben. Wenn Regierungen anderer Länder
+die Mitgliedschaft erwerben, kann der Gouverneursrat mit einer Mehrheit
+von vier Fünfteln der Gesamtstimmenzahl die Gesamtzahl der Direktoren
+durch Erhöhung der Anzahl der zu wählenden Direktoren heraufsetzen.
 Die Direktoren werden alle zwei Jahre ernannt oder gewählt.
 (c) Jeder Direktor ernennt einen Stellvertreter, der befugt ist, für ihn zu handeln,
 wenn er nicht anwesend ist. Wenn die Direktoren, die sie ernennen, anwesend sind, können die Stellvertreter an Sitzungen teilnehmen, dürfen jedoch
@@ -593,8 +561,7 @@ oft zusammen, wie die Geschäfte der Bank es erfordern.
 einer Mehrheit der Direktoren, durch die mindestens die Hälfte aller Stimmen vertreten wird, erforderlich.
 (g) Jeder ernannte Direktor ist zur Abgabe von soviel Stimmen berechtigt, wie
 dem Mitglied, das ihn ernannt hat, gemäss Abschnitt 3 dieses Artikels zuerkannt wurden. Jeder gewählte Direktor ist zur Abgabe derjenigen Zahl von
-Stimmen berechtigt, mit der er gewählt wurde. Alle Stimmen, zu deren
-Abgabe ein Direktor berechtigt ist, müssen als Einheit abgegeben werden.
+Stimmen berechtigt, mit der er gewählt wurde. Alle Stimmen, zu deren Abgabe ein Direktor berechtigt ist, müssen als Einheit abgegeben werden.
 (h) Der Gouverneursrat erlässt Vorschriften, wonach ein gemäss (b) nicht zur
 Ernennung eines Direktors berechtigtes Mitglied einen Vertreter zu den Sitzungen der Direktoren entsenden kann, wenn ein von dem Mitglied gestellter Antrag oder eine dieses Mitglied besonders betreffende Angelegenheit
 behandelt wird.
@@ -603,10 +570,9 @@ behandelt wird.
 Die Direktoren können die ihnen geeignet erscheinenden Ausschüsse bestellen. Die Zugehörigkeit zu solchen Ausschüssen braucht nicht auf Gouverneure oder Direktoren oder ihre Vertreter beschränkt zu sein.
 
 Abschnitt 5: Präsident und Personal
-(a) Die Direktoren wählen einen Präsidenten, der weder Gouverneur noch
-Direktor noch Vertreter eines Gouverneurs oder Direktors sein darf. Der Präsident ist Vorsitzer der Direktoren, hat aber, abgesehen von einer entscheidenden Stimme im Falle von Stimmengleichheit, kein Stimmrecht. Er kann
-an den Sitzungen des Gouverneursrats teilnehmen, hat aber bei solchen Sitzungen kein Stimmrecht. Der Präsident hat auf Beschluss der Direktoren
-sein Amt niederzulegen.
+(a) Die Direktoren wählen einen Präsidenten, der weder Gouverneur noch Direktor noch Vertreter eines Gouverneurs oder Direktors sein darf. Der Präsident ist Vorsitzer der Direktoren, hat aber, abgesehen von einer entscheidenden Stimme im Falle von Stimmengleichheit, kein Stimmrecht. Er kann an
+den Sitzungen des Gouverneursrats teilnehmen, hat aber bei solchen Sitzungen kein Stimmrecht. Der Präsident hat auf Beschluss der Direktoren sein
+Amt niederzulegen.
 (b) Der Präsident ist Vorgesetzter des Bankpersonals und führt gemäss den Weisungen der Direktoren die laufenden Geschäfte der Bank. Vorbehaltlich der
 allgemeinen Kontrolle durch die Direktoren ist er für die Organisation sowie
 für die Anstellung und Entlassung der Beamten und Angestellten verantwortlich.
@@ -648,8 +614,7 @@ Artikel VIII getroffen werden.
 (b) Bei Entscheidungen über die Gewährung von Darlehen oder Garantien in
 Angelegenheiten, die unmittelbar in den Aufgabenbereich einer internationalen Organisation von der Art, wie sie im vorhergehenden Absatz beschrieben
 wurde, fallen und an denen vor allem Mitglieder der Bank beteiligt sind, hat
-die Bank die Auffassungen und Empfehlungen dieser Organisation zu
-berücksichtigen.
+die Bank die Auffassungen und Empfehlungen dieser Organisation zu berücksichtigen.
 Abschnitt 9: Sitz der Geschäftsstellen
 (a) Die Bank hat ihren Hauptsitz im Gebiet des Mitglieds, das die grösste Zahl
 von Anteilen besitzt.
@@ -678,10 +643,8 @@ bei derjenigen Hinterlegungsstelle hinterlegt werden, die von dem Mitglied
 bestimmt wird, in dessen Gebiet die Bank ihren Hauptsitz hat, und mindestens vierzig Prozent müssen in den von den übrigen vier obenerwähnten
 Mitgliedern bestimmten Hinterlegungsstellen gehalten werden; bei jeder dieser Hinterlegungsstellen muss zunächst mindestens derjenige Goldbetrag
 liegen, der auf die Anteile des betreffenden Mitglieds eingezahlt worden ist.
-Alle von der Bank vorgenommenen Goldüberführungen haben indessen
-unter gebührender Berücksichtigung der Transportkosten und des voraussichtlichen Bedarfs der Bank zu erfolgen. Im Notfalle können die Direktoren
-die Goldbestände der Bank in ihrer Gesamtheit oder teilweise an jeden
-beliebigen Ort überführen, an dem sie hinreichend gesichert werden können.
+Alle von der Bank vorgenommenen Goldüberführungen haben indessen unter gebührender Berücksichtigung der Transportkosten und des voraussichtlichen Bedarfs der Bank zu erfolgen. Im Notfalle können die Direktoren die
+Goldbestände der Bank in ihrer Gesamtheit oder teilweise an jeden beliebigen Ort überführen, an dem sie hinreichend gesichert werden können.
 Abschnitt 12: Art der Währungsbestände
 Die Bank hat von jedem Mitglied statt irgendeines Teils der Währungsbeträge dieses
 Mitglieds, die gemäss Artikel II Abschnitt 7 (i) an die Bank eingezahlt werden oder
@@ -706,8 +669,7 @@ Durchführung ihrer Ziele wünschenswert erscheinen.
 Veröffentlichungen sind an die Mitglieder zu verteilen.
 Abschnitt 14: Verteilung des Nettoeinkommens
 (a) Der Gouverneursrat bestimmt jährlich, welcher Teil des Nettoeinkommens
-der Bank nach Abzug der Rücklagen den ausserordentlichen Reserven
-zugewiesen, und welcher Teil gegebenenfalls ausgeschüttet wird.
+der Bank nach Abzug der Rücklagen den ausserordentlichen Reserven zugewiesen, und welcher Teil gegebenenfalls ausgeschüttet wird.
 (b) Wenn ein Teil ausgeschüttet wird, so werden als erste Ausschüttung auf die
 Verteilung jedes Jahres an jedes Mitglied bis zu zwei Prozent nichtkumulativ
 aus der seiner Zeichnung entsprechenden Währung auf der Grundlage des
@@ -762,18 +724,13 @@ Rückkaufpreis der Anteile der Wert, den die Bücher der Bank am Tage des
 Erlöschens der Mitgliedschaft der Regierung ausweisen.
 (c) Die Bezahlung der durch die Bank gemäss diesem Abschnitt zurückgekauften Anteile unterliegt den nachstehenden Bedingungen:
 (i) Jeder der Regierung für ihre Anteile geschuldete Betrag wird so lange
-zurückbehalten, als die Regierung, ihre Zentralbank oder eine ihrer
-Behörden als Darlehensnehmer oder als Garant der Bank gegenüber
-haften. Er kann nach dem Ermessen der Bank zur Deckung einer jeden
-solchen Verpflichtung bei Fälligkeit herangezogen werden; jedoch wird
+zurückbehalten, als die Regierung, ihre Zentralbank oder eine ihrer Behörden als Darlehensnehmer oder als Garant der Bank gegenüber haften. Er kann nach dem Ermessen der Bank zur Deckung einer jeden solchen Verpflichtung bei Fälligkeit herangezogen werden; jedoch wird
 kein Betrag wegen der Verbindlichkeit der Regierung aus ihrer Anteilszeichnung gemäss Artikel II Abschnitt 5 (ii) zurückbehalten. Auf keinen Fall darf an ein Mitglied ein für dessen Anteile geschuldeter Betrag
 vor Ablauf von sechs Monaten nach dem Zeitpunkt, an welchem die
 Mitgliedschaft der Regierung erlischt, ausbezahlt werden.
-(ii) Soweit der als Rückkaufpreis gemäss (b) geschuldete Betrag die
-Gesamtverpflichtungen aus Darlehen und Garantien gemäss (c) (i)
-übersteigt, kann die Bezahlung von Anteilen von Fall zu Fall gegen
-deren Übergabe durch die Regierung erfolgen, bis das frühere Mitglied
-den vollen Rückkaufpreis erhalten hat.
+(ii) Soweit der als Rückkaufpreis gemäss (b) geschuldete Betrag die Gesamtverpflichtungen aus Darlehen und Garantien gemäss (c) (i) übersteigt, kann die Bezahlung von Anteilen von Fall zu Fall gegen deren
+Übergabe durch die Regierung erfolgen, bis das frühere Mitglied den
+vollen Rückkaufpreis erhalten hat.
 (iii) Zahlungen werden in der Währung des die Zahlung empfangenden
 Landes geleistet oder, nach Wahl der Bank, in Gold.
 (iv) Hat die Bank aus Garantien, Beteiligungen an Darlehen oder Darlehen,
@@ -789,14 +746,12 @@ auf Verlangen den Betrag zurückzuzahlen, um welchen sich der Rückkaufpreis ihr
 
 Wirtschaftliche und technische Zusammenarbeit
 
-punkt der Bestimmung des Rückkaufpreises in Rechnung gestellt worden wäre. Darüber hinaus bleibt die frühere Mitgliedsregierung hinsichtlich jeder Einforderung unbezahlter Anteile gemäss Artikel II
-Abschnitt 5 (ii) soweit haftbar, als dies der Fall gewesen wäre, wenn die
+punkt der Bestimmung des Rückkaufpreises in Rechnung gestellt worden wäre. Darüber hinaus bleibt die frühere Mitgliedsregierung hinsichtlich jeder Einforderung unbezahlter Anteile gemäss Artikel II Abschnitt 5 (ii) soweit haftbar, als dies der Fall gewesen wäre, wenn die
 Verminderung des Kapitals und die Einforderung zum Zeitpunkt der
 Bestimmung des Rückkaufpreises seiner Anteile erfolgt wäre.
 (d) Stellt die Bank ihre Geschäftstätigkeit gemäss Abschnitt 5 (b) dieses Artikels
-innerhalb von sechs Monaten nach Erlöschen der Mitgliedschaft einer
-Regierung endgültig ein, so bestimmen sich alle Rechte dieser Regierung
-nach den Bestimmungen des Abschnitts 5 dieses Artikels.
+innerhalb von sechs Monaten nach Erlöschen der Mitgliedschaft einer Regierung endgültig ein, so bestimmen sich alle Rechte dieser Regierung nach
+den Bestimmungen des Abschnitts 5 dieses Artikels.
 Abschnitt 5: Einstellung der Geschäftstätigkeit und Regelung der Verbindlichkeiten
 (a) In einem Notfall können die Direktoren vorübergehend die Geschäftstätigkeit in bezug auf die Gewährung neuer Darlehen und Garantien einstellen,
 bis sich eine Gelegenheit für weitere Beratungen und Massnahmen des Gouverneursrats ergeben hat.
@@ -903,8 +858,8 @@ Abschnitt 8: Immunitätsrechte und Privilegien von Beamten und Angestellten
 Alle Gouverneure, Direktoren, Stellvertreter, Beamten und Angestellten der Bank
 (i)
 
-geniessen gegenüber gerichtlichen Verfahren, die sich auf Handlungen
-beziehen, die sie in ihrer offiziellen Stellung vorgenommen haben, Immunität, es sei denn, dass die Bank auf diese Immunität verzichtet;
+geniessen gegenüber gerichtlichen Verfahren, die sich auf Handlungen beziehen, die sie in ihrer offiziellen Stellung vorgenommen haben, Immunität,
+es sei denn, dass die Bank auf diese Immunität verzichtet;
 
 (ii) geniessen, wenn sie nicht einheimische Staatsangehörige sind, die gleiche
 Befreiung von Einwanderungsbeschränkungen, von der Registrierungspflicht für Ausländer und von staatlichen Dienstverpflichtungen und die
@@ -942,8 +897,7 @@ ausgegeben ist,
 auch befinden mögen, dürfen mit keiner Steuer, gleich welcher Art, belegt
 werden,
 (i) wenn die Steuer eine solche Schuldverschreibung oder ein solches
-Wertpapier nur deshalb diskriminiert, weil das Papier von der Bank
-garantiert ist, oder
+Wertpapier nur deshalb diskriminiert, weil das Papier von der Bank garantiert ist, oder
 (ii) wenn die einzige rechtliche Grundlage für diese Besteuerung der Sitz
 einer von der Bank unterhaltenen Niederlassung oder Geschäftsstelle
 ist.
@@ -978,12 +932,9 @@ Art. IX
 
 Auslegung
 
-(a) Alle Zweifelsfragen bezüglich der Auslegung der Bestimmungen dieses
-Abkommens, die sich zwischen einem Mitglied und der Bank oder zwischen
-Mitgliedern der Bank ergeben, sind den Direktoren zur Entscheidung zu
-unterbreiten. Wenn die Frage ein nicht zur Ernennung eines Direktors
-berechtigtes Mitglied besonders betrifft, so ist dieses Mitglied zur Bestellung
-einer Vertretung gemäss Artikel V Abschnitt 4 (h) berechtigt.
+(a) Alle Zweifelsfragen bezüglich der Auslegung der Bestimmungen dieses Abkommens, die sich zwischen einem Mitglied und der Bank oder zwischen
+Mitgliedern der Bank ergeben, sind den Direktoren zur Entscheidung zu unterbreiten. Wenn die Frage ein nicht zur Ernennung eines Direktors berechtigtes Mitglied besonders betrifft, so ist dieses Mitglied zur Bestellung einer
+Vertretung gemäss Artikel V Abschnitt 4 (h) berechtigt.
 (b) In den Fällen, in denen die Direktoren eine Entscheidung gemäss vorstehendem Absatz (a) getroffen haben, kann jedes Mitglied verlangen, dass die
 Frage dem Gouverneursrat überwiesen wird, dessen Entscheidung endgültig
 ist. Bis ein Ergebnis der Überweisung an den Gouverneursrat vorliegt, kann
@@ -1041,9 +992,7 @@ aller Länder, die im Anhang A aufgeführt sind, und alle Regierungen, deren
 Mitgliedschaft gemäss Artikel II Abschnitt 1 (b), genehmigt wird, von allen
 Unterzeichnungen dieses Abkommens und von der Hinterlegung aller im
 vorstehenden Absatz (a) genannten Urkunden zu verständigen.
-(d) Jede Regierung hat zu dem Zeitpunkt, in dem dieses Abkommen für sie
-unterzeichnet wird, zur Deckung der Verwaltungsausgaben der Bank der
-Regierung der Vereinigten Staaten von Amerika ein Hundertstel Prozent des
+(d) Jede Regierung hat zu dem Zeitpunkt, in dem dieses Abkommen für sie unterzeichnet wird, zur Deckung der Verwaltungsausgaben der Bank der Regierung der Vereinigten Staaten von Amerika ein Hundertstel Prozent des
 Preises jedes ihrer Anteile in Gold oder US-Dollar zu überweisen. Diese
 Überweisung wird auf die gemäss Artikel II Abschnitt 8 (a) zu leistende
 Zahlung angerechnet. Die Regierung der Vereinigten Staaten von Amerika
@@ -1064,12 +1013,10 @@ Washington den Regierungen der im Anhang A angeführten Länder offen.
 der Regierung jedes Landes offen, dessen Mitgliedschaft gemäss Artikel II
 Abschnitt 1 (b) genehmigt worden ist.
 (g) Durch die Unterzeichnung dieses Abkommens erkennen es alle Regierungen
-sowohl für sich selbst an als auch für alle ihre Kolonien, überseeischen
-Gebiete, alle Gebiete unter ihrer Schutzherrschaft, Suzeränität oder obrigkeitlichen Gewalt und alle Gebiete, über die sie ein Mandat ausüben.
+sowohl für sich selbst an als auch für alle ihre Kolonien, überseeischen Gebiete, alle Gebiete unter ihrer Schutzherrschaft, Suzeränität oder obrigkeitlichen Gewalt und alle Gebiete, über die sie ein Mandat ausüben.
 (h) Regierungen, deren Mutterland unter feindlicher Besetzung gestanden hat,
 können die Hinterlegung der in Absatz (a) genannten Urkunde bis zu hundertachtzig Tagen vom Zeitpunkt der Befreiung dieser Gebiete an aufschieben. Wenn indessen von einer solchen Regierung die Urkunde nicht bis zum
-Ablauf dieser Frist hinterlegt worden ist, so wird die für diese Regierung
-geleistete Unterschrift nichtig und der gemäss Absatz (d) eingezahlte Teilbetrag ihrer Subskription wird ihr zurückgegeben.
+Ablauf dieser Frist hinterlegt worden ist, so wird die für diese Regierung geleistete Unterschrift nichtig und der gemäss Absatz (d) eingezahlte Teilbetrag ihrer Subskription wird ihr zurückgegeben.
 (i)
 
 Die Absätze (d) und (h) treten für jede Unterzeichnerregierung mit dem
@@ -1077,22 +1024,19 @@ Zeitpunkt ihrer Unterzeichnung in Kraft.
 
 Abschnitt 3: Eröffnung der Bank
 (a) Sobald dieses Abkommen gemäss Abschnitt 1 dieses Artikels in Kraft tritt,
-ernennt jedes Mitglied einen Gouverneur und dasjenige Mitglied, dem
-gemäss Anhang A die meisten Anteile zugeteilt sind, beruft die erste Sitzung
+ernennt jedes Mitglied einen Gouverneur und dasjenige Mitglied, dem gemäss Anhang A die meisten Anteile zugeteilt sind, beruft die erste Sitzung
 des Gouverneursrats ein.
 (b) Bei der ersten Sitzung des Gouverneursrats sind Vorkehrungen für die Wahl
 vorläufiger Direktoren zu treffen. Die Regierungen der fünf Länder, denen
 gemäss Anhang A die meisten Anteile zugeteilt sind, ernennen vorläufige
 Direktoren. Wenn eine oder mehrere dieser Regierungen nicht Mitglieder
-geworden sind, so bleiben die Direktorenstellen, zu deren Besetzung sie
-berechtigt wären, unbesetzt, bis sie Mitglieder werden, jedoch nicht länger
-als bis zum 1. Januar 1946. Sieben vorläufige Direktoren werden gemäss den
+geworden sind, so bleiben die Direktorenstellen, zu deren Besetzung sie berechtigt wären, unbesetzt, bis sie Mitglieder werden, jedoch nicht länger als
+bis zum 1. Januar 1946. Sieben vorläufige Direktoren werden gemäss den
 Bestimmungen des Anhangs B gewählt und bleiben im Amt bis zum Zeitpunkt der ersten ordentlichen Wahl der Direktoren, die sobald wie möglich
 nach dem 1. Januar 1946 vorgenommen wird.
 (c) Der Gouverneursrat kann auf die vorläufigen Direktoren alle Vollmachten
 übertragen mit Ausnahme derjenigen, die auf die Direktoren nicht übertragen werden dürfen.
-(d) Die Bank unterrichtet die Mitglieder, sobald sie zur Aufnahme ihrer
-Geschäftstätigkeit bereit ist.
+(d) Die Bank unterrichtet die Mitglieder, sobald sie zur Aufnahme ihrer Geschäftstätigkeit bereit ist.
 
 26
 
@@ -1259,14 +1203,13 @@ diesen Stimmen gewählt.
 
 Wirtschaftliche und technische Zusammenarbeit
 
-Geltungsbereich am 20. September 2004
+Geltungsbereich am 14. April 20116
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -1298,18 +1241,13 @@ Bulgarien
 Burkina Faso
 Burundi
 Chile
-China
+Chinaa
 Hongkong
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
-Dominikanische Republik
-Dschibuti
-Ecuador
-El Salvador
-Eritrea
 
 14. Juli
 1955
@@ -1368,14 +1306,6 @@ Eritrea
 14. August
 1952
 29. September 1980
-18. September 1961
-1. Oktober
-1980
-28. Dezember 1945
-14. März
-1946
-6. Juli
-1994
 
 14. Juli
 1955
@@ -1434,16 +1364,14 @@ Eritrea
 14. August
 1952
 29. September 1980
-18. September 1961
-1. Oktober
-1980
-28. Dezember 1945
-14. März
-1946
-6. Juli
-1994
+
+6
 
 30
+
+Diese Veröffentlichung ergänzt die früheren in AS 1992 2675, 2005 2111 und 2011 2237.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.979.2
 
@@ -1452,11 +1380,15 @@ Internationale Bank für Wiederaufbau und Entwicklung
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Dominikanische Republikb
+Dschibuti
+Ecuador
+El Salvador
+Eritrea
 Estland
 Fidschi
 Finnland
@@ -1474,7 +1406,7 @@ Guyana
 Haiti
 Honduras
 Indien
-Indonesien
+Indonesienb
 Irak
 Iran
 Irland
@@ -1496,12 +1428,15 @@ Kirgisistan
 Kiribati
 Kolumbien
 Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Süd-)
-Kroatien
-Kuwait
 
+18. September 1961
+1. Oktober
+1980
+28. Dezember 1945
+14. März
+1946
+6. Juli
+1994
 23. Juni
 1992
 28. Mai
@@ -1561,15 +1496,15 @@ Kuwait
 24. Dezember 1946
 28. Oktober
 1976
-10. Juli
-1963
-28. September 1963
-26. August
-1955
-25. Februar
-1993 N
-13. September 1962
 
+18. September 1961
+1. Oktober
+1980
+28. Dezember 1945
+14. März
+1946
+6. Juli
+1994
 23. Juni
 1992
 28. Mai
@@ -1629,14 +1564,6 @@ Kuwait
 24. Dezember 1946
 28. Oktober
 1976
-10. Juli
-1963
-28. September 1963
-26. August
-1955
-25. Februar
-1993
-13. September 1962
 31
 
 0.979.2
@@ -1646,11 +1573,16 @@ Wirtschaftliche und technische Zusammenarbeit
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Süd-)
+Kosovo
+Kroatien
+Kuwait
 Laos
 Lesotho
 Lettland
@@ -1674,6 +1606,7 @@ Mexiko
 Mikronesien
 Moldau
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -1688,14 +1621,17 @@ Oman
 Österreich
 Pakistan
 Palau
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
-Polen
-Portugal
 
+10. Juli
+1963
+28. September 1963
+26. August
+1955
+22. Juni
+2009
+25. Februar
+1993 N
+13. September 1962
 5. Juli
 1961
 25. Juli
@@ -1734,6 +1670,8 @@ Portugal
 1992
 14. Februar
 1991
+18. Januar
+2007
 24. September 1984
 3. Januar
 1952
@@ -1755,18 +1693,17 @@ Portugal
 11. Juli
 1950
 16. Dezember 1997
-14. März
-1946
-9. Oktober
-1975
-28. Dezember 1945
-31. Dezember 1945
-21. Dezember 1945
-27. Juni
-1986
-29. März
-1961
 
+10. Juli
+1963
+28. September 1963
+26. August
+1955
+22. Juni
+2009
+25. Februar
+1993
+13. September 1962
 5. Juli
 1961
 25. Juli
@@ -1805,6 +1742,8 @@ Portugal
 1992
 14. Februar
 1991
+18. Januar
+2007
 24. September 1984
 3. Januar
 1952
@@ -1826,17 +1765,6 @@ Portugal
 11. Juli
 1950
 16. Dezember 1997
-14. März
-1946
-9. Oktober
-1975
-28. Dezember 1945
-31. Dezember 1945
-27. Dezember 1945
-27. Juni
-1986
-29. März
-1961
 
 32
 
@@ -1847,22 +1775,30 @@ Internationale Bank für Wiederaufbau und Entwicklung
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
 Ruanda
 Rumänien
 Russland
 Salomoninseln
 Sambia
 Samoa
+San Marino
 São Tomé und Príncipe
 Saudi-Arabien
 Schweden
 Schweiz
 Senegal
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -1883,20 +1819,22 @@ Syrien
 Tadschikistan
 Tansania
 Thailand
+Timor-Leste
 Togo
 Tonga
 Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien
-Türkei
-Turkmenistan
-Uganda
-Ukraine
-Ungarn
-Uruguay
-Usbekistan
 
+14. März
+1946
+9. Oktober
+1975
+28. Dezember 1945
+31. Dezember 1945
+21. Dezember 1945
+27. Juni
+1986
+29. März
+1961
 30. September 1963
 15. Dezember 1972
 16. Juni
@@ -1905,6 +1843,7 @@ Usbekistan
 23. September 1965
 28. Juni
 1974
+21. September 2000
 30. September 1977
 26. August
 1957
@@ -1914,6 +1853,8 @@ Usbekistan
 1992
 31. August
 1962
+25. Februar
+1993
 29. September 1980
 10. September 1962
 29. September 1980
@@ -1946,27 +1887,24 @@ Usbekistan
 10. September 1962
 3. Mai
 1949
+23. Juli
+2002
 1. August
 1962
 13. September 1985
 16. September 1963
-10. Juli
-1963
-1. Januar
-1993 N
-14. April
-1958
-11. März
-1947
-22. September 1992
-27. September 1963
-3. September 1992
-7. Juli
-1982
-11. März
-1946
-21. September 1992
 
+14. März
+1946
+9. Oktober
+1975
+28. Dezember 1945
+31. Dezember 1945
+27. Dezember 1945
+27. Juni
+1986
+29. März
+1961
 30. September 1963
 15. Dezember 1972
 16. Juni
@@ -1975,6 +1913,7 @@ Usbekistan
 23. September 1965
 28. Juni
 1974
+21. September 2000
 30. September 1977
 26. August
 1957
@@ -1984,6 +1923,8 @@ Usbekistan
 1992
 31. August
 1962
+25. Februar
+1993
 29. September 1980
 10. September 1962
 29. September 1980
@@ -2016,26 +1957,12 @@ Usbekistan
 10. September 1962
 3. Mai
 1949
+23. Juli
+2002
 1. August
 1962
 13. September 1985
 16. September 1963
-10. Juli
-1963
-1. Januar
-1993
-14. April
-1958
-11. März
-1947
-22. September 1992
-27. September 1963
-3. September 1992
-7. Juli
-1982
-11. März
-1946
-21. September 1992
 33
 
 0.979.2
@@ -2045,11 +1972,21 @@ Wirtschaftliche und technische Zusammenarbeit
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
+Tuvalu
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
 Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
@@ -2059,6 +1996,24 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+10. Juli
+1963
+1. Januar
+1993 N
+14. April
+1958
+11. März
+1947
+22. September 1992
+24. Juni
+2010
+27. September 1963
+3. September 1992
+7. Juli
+1982
+11. März
+1946
+21. September 1992
 28. September 1981
 30. Dezember 1946
 22. September 1972
@@ -2070,6 +2025,24 @@ Zypern
 1963
 21. Dezember 1961
 
+10. Juli
+1963
+1. Januar
+1993
+14. April
+1958
+11. März
+1947
+22. September 1992
+24. Juni
+2010
+27. September 1963
+3. September 1992
+7. Juli
+1982
+11. März
+1946
+21. September 1992
 28. September 1981
 30. Dezember 1946
 22. September 1972
@@ -2081,4 +2054,11 @@ Zypern
 1963
 21. Dezember 1961
 
+a
+b
+
 34
+
+Datum des Beschlusses des Exekutivrats der Internationalen Bank für Wiederaufbau und
+Entwicklung
+Wiederaufnahme
