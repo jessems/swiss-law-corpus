@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 05.16"
 title: "Règlement fixant les compétences des départements en matière de professions de la santé"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173741/fr"
+version: "2011-04-14"
+source: "https://www.lexfind.ch/tolv/173742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31271"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ vu la loi sur la santé, du 7 avril 2006 (ci-après : la loi), et ses règlement
 arrête :
 Art. 1 Compétences
 1 Le département compétent pour appliquer la loi et ses règlements d’exécution est le département des affaires régionales, de l’économie et de la santé (4).
-2 Demeurent toutefois réservées les attributions conférées au département de la sécurité, de la police et de l’environnement (4) par le code de procédure pénale (recherche et poursuite
-des délits et contraventions), du 29 septembre 1977.
+2 Demeurent toutefois réservées les attributions conférées à d’autres autorités par la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août
+2009.(5)
 Art. 2 Autorisation
 1 Le département des affaires régionales, de l’économie et de la santé (4) est chargé de remettre au département de la sécurité, de la police et de l’environnement (4), en 2 exemplaires,
 tout arrêté autorisant une personne à exercer une profession de la santé, au sens de la loi et de ses règlements.(3)
@@ -59,14 +59,17 @@ Entrée en vigueur
 28.02.2006
 22.08.2006
 18.05.2010
+06.04.2011
 
 01.01.1994
 28.02.2006
 01.09.2006
 18.05.2010
+14.04.2011
 
 Modifications :
 1. n.t. : dénomination du département (1/1-2, 2/1, 3)
 2. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 3)
 3. n.t. : 1°cons., 2/1
 4. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 2/1, 3)
+5. n.t. : 1/2
