@@ -4,8 +4,8 @@ sr: "817.026.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/199"
 title: "Ordinanza dell'USAV del 30 marzo 2011 sull'importazione di derrate alimentari originarie o provenienti dal Giappone"
 lang: "it"
-version: "2011-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20110331/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20110331-it-pdf-a.pdf"
+version: "2011-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20110414/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20110414-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ o provenienti dal Giappone
 
 817.026.2
 
-del 30 marzo 2011 (Stato 31 marzo 2011)
+del 30 marzo 2011 (Stato 14 aprile 2011)
 
 L’Ufficio federale della sanità pubblica (UFSP),
 visto l’articolo 68 capoverso 1 dell’ordinanza del 23 novembre 20051 sulle derrate
@@ -41,14 +41,48 @@ hanno lasciato il Giappone prima del 31 marzo 2011.
 una parte di derrate alimentari di origine animale, e sono originarie o provengono
 dal Giappone, si applicano le disposizioni particolari dell’ordinanza del 16 maggio
 20072 sui controlli OITE.
+Art 1a3
+
+Valori massimi
+
+1 Le derrate alimentari di cui all’articolo 1 non possono superare i valori massimi
+
+dell’allegato II del regolamento di esecuzione (UE) n. 297/20114.
+2 Se superano i valori massimi, non possono essere immesse sul mercato.
+
 Art. 2
 
 Dichiarazione
 
 1 Una derrata alimentare di cui all’articolo 1 può essere importata in Svizzera sol-
 
-tanto se accompagnata da una dichiarazione secondo l’allegato del regolamento di
-esecuzione (UE) n. 297/20113.
+tanto se accompagnata da una dichiarazione secondo l’allegato I del regolamento di
+esecuzione (UE) n. 297/20115.6
+RU 2011 1295
+1
+RS 817.02
+2
+RS 916.443.106
+3
+Introdotto dal n. I dell'O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
+(RU 2011 1569).
+4
+Regolamento di esecuzione (UE) n. 297/2011 della Commissione del 25 mar. 2011 che
+impone condizioni speciali per l’importazione di alimenti per animali e prodotti alimentari originari del Giappone o da esso provenienti, a seguito dell’incidente alla centrale
+nucleare di Fukushima, GU L 80, del 26.3.2011, pag. 5; modificato in ultimo dal
+regolamento (UE) n. 351/2011, GU L 97, del 12.4.2011, pag. 20.
+5
+Vedi nota all’art. 1a.
+6
+Nuovo testo giusta il n. I dell'O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
+(RU 2011 1569).
+
+1
+
+817.026.2
+
+Derrate alimentari e oggetti d'uso
+
 2 La dichiarazione deve essere redatta in tedesco, francese, italiano o inglese.
 3 Essa deve essere firmata da un rappresentante autorizzato dell’autorità giapponese
 
@@ -58,29 +92,14 @@ competente.
 colo 3, l’autorità di cui al capoverso 3 deve confermare che il tenore dei radionuclidi
 iodio 131, cesio 134 e cesio 137 non supera i valori massimi indicati nell’articolo 2
 paragrafo 3 del regolamento di esecuzione (UE) n. 297/2011.
-
-RU 2011 1295
-1
-RS 817.02
-2
-RS 916.443.106
-3
-RE (UE) n. 297/2011 della Commissione del 25 mar. 2011 che impone condizioni speciali per l’importazione di alimenti per animali e prodotti alimentari originari del Giappone
-o da esso provenienti, a seguito dell’incidente alla centrale nucleare di Fukushima,
-GU L 80, del 26.3.2011, pag. 5.
-
-1
-
-817.026.2
-Art. 3
-
-Derrate alimentari e oggetti d'uso
+Art. 37
 
 Rapporto d’analisi
 
 Se la derrata alimentare proviene dalle prefetture di Fukushima, Gunma, Ibaraki,
 Tochigi, Miyagi, Yamagata, Niigata, Nagano, Yamanashi, Saitama, Tokyo o Chiba,
-alla dichiarazione deve essere allegato un rapporto d’analisi sul tenore dei radionuclidi iodio 131, cesio 134 e cesio 137.
+incluse le acque costiere di queste prefetture, alla dichiarazione deve essere allegato
+un rapporto d’analisi sul tenore dei radionuclidi iodio 131, cesio 134 e cesio 137.
 Art. 4
 
 Codificazione della partita
@@ -92,29 +111,47 @@ un codice di identificazione.
 
 riassume i risultati del campionamento e dell’analisi, come pure su tutti i documenti
 che accompagnano la partita.
-Art. 5
+Art. 58
 
-Notifica preventiva agli uffici doganali
+Notifica agli uffici doganali
 
 Le partite contenenti derrate alimentari secondo l’articolo 1 devono essere notificate
-preventivamente all’ufficio doganale interessato4.
+all’ufficio doganale interessato9.
 Art. 6
 
 Attività di controllo nell’ambito dell’importazione
 
 1 I controlli ufficiali eseguiti nell’ambito dell’importazione comprendono:
 
+7
+8
+9
+10
+
+2
+
 a.
 
 un esame sistematico dei documenti e un controllo d’identità;
 
-b.
+b.10
 
 un esame della merce, comprese le analisi di laboratorio per rilevare la presenza di iodio 131, cesio 134 e cesio 137 eseguite su:
 1. almeno il 10 per cento delle partite di derrate alimentari provenienti
-dalle prefetture di Fukushima, Gunma, Ibaraki, Tochigi, Miyagi,
-Yamagata, Niigata, Nagano, Yamanashi, Saitama, Tokyo o Chiba,
-2. almeno il 20 per cento delle partite di derrate alimentari che non provengono da una delle prefetture di cui al numero 1.
+dalle prefetture e dalle acque costiere di cui all’articolo 3,
+2. almeno il 20 per cento delle partite di derrate alimentari che non provengono da una delle prefetture o dalle acque costiere di cui all’articolo 3.
+
+Nuovo testo giusta il n. I dell'O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
+(RU 2011 1569).
+Nuovo testo giusta il n. I dell'O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
+(RU 2011 1569).
+http://www.ezv.admin.ch/kontakt/01972/index.html?lang=it
+Nuovo testo giusta il n. I dell'O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
+(RU 2011 1569).
+
+Importazione di derrate alimentari originarie o provenienti dal Giappone
+
+817.026.2
 
 2 L’autorità di esecuzione libera una partita soltanto se:
 
@@ -126,26 +163,13 @@ b.
 
 dall’esame della merce risulta che il tenore dei radionuclidi iodio 131,
 cesio 134 e cesio 137 non supera i valori massimi indicati nell’articolo 2
-paragrafo 3 del regolamento di esecuzione (UE) n. 297/20115.
+paragrafo 3 del regolamento di esecuzione (UE) n. 297/201111.
 
 3 L’autorità
 
 di esecuzione libera la derrata alimentare firmando e vidimando la
 dichiarazione.
-
-4
-5
-
-2
-
-http://www.ezv.admin.ch/kontakt/01972/index.html?lang=it
-Vedi nota all’art. 2 cpv. 1.
-
-Importazione di derrate alimentari originarie o provenienti dal Giappone
-
 Art. 7
-
-817.026.2
 
 Emolumenti
 
@@ -155,6 +179,10 @@ Art. 8
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 31 marzo 2011.
+
+11
+
+Vedi nota all’art. 2 cpv. 1.
 
 3
 
