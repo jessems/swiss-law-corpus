@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2011-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110331/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110331-fr-pdf-a.pdf"
+version: "2011-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 31 mars 2011)
+du 16 mai 2007 (Etat le 15 avril 2011)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -208,20 +208,20 @@ d’artiodactyles, de périssodactyles, d’équidés et de
 proboscidiens; abeilles et
 bourdons
 
-Règlement (UE) no 206/2010 de la Commission du 12 mars
-2010 établissant des listes des pays tiers, territoires ou parties
-de pays tiers ou territoires en provenance desquels
+Règlement (UE) no 206/2010 de la Commission du
+12 mars 2010 établissant des listes des pays tiers, territoires ou
+parties de pays tiers ou territoires en provenance desquels
 l’introduction dans l’Union européenne de certains animaux et
 viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73 du
 20.3.2010, p. 1;
-modifié en dernier lieu par le règlement (UE) no 144/2011 de la
-Commission du 17 février 2011 portant modification du
-règlement (UE) no 206/2010 établissant des listes des pays
-tiers, territoires ou parties de pays tiers ou territoires en provenance desquels l’introduction dans l’Union européenne de
-certains animaux et viandes fraîches est autorisée, et définissant les exigences applicables en matière de certification
-vétérinaire, JO L 44 du 18.2.2011, p. 7, rectifiée au JO L 49 du
-24.2.2011, p. 53.
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 342/2011 de la Commission du 8 avril 2011 modifiant
+l’annexe II du règlement (UE) no 206/2010 établissant des
+listes des pays tiers, territoires ou parties de pays tiers ou
+territoires en provenance desquels l’introduction dans l’Union
+européenne de certains animaux et viandes fraîches est autorisée, et définissant les exigences applicables en matière de
+certification vétérinaire, JO L 96 du 9.4.2011, p. 10.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -241,12 +241,12 @@ version du JO L 70 du 17.3.2011, p. 40.
 4
 
 Nouvelle teneur selon le ch. I al. 1 de l'O de l'OVF du 9 nov. 2010 (RO 2010 5097). Mise
-à jour selon le ch. I des O de l'OVF du 25 nov. 2010 (RO 2010 5541), du 6 déc. 2010
-(RO 2010 6289), du 15 déc. 2010 (RO 2010 6397), du 23 déc. 2010 (RO 2011 47), du
-10 déc. 2010 (RO 2010 6291, 2011 345), le ch. I al. 1 de l'O de l'OVF du 2 mars 2011
-(RO 2011 947), le ch. I des O de l'OVF du 4 mars 2011 (RO 2011 955), du
-24 mars 2011 (RO 2011 1267) et du 30 mars 2011, en vigueur depuis le 31 mars 2011
-(RO 2011 1301).
+à jour selon le ch. I des O de l'OVF du 25 nov. 2010 (RO 2010 5541), du 10 déc. 2010
+(RO 2010 6291), du 15 déc. 2010 (RO 2010 6397), du 23 déc. 2010 (RO 2011 47),
+le ch. I al. 1 de l'O de l'OVF du 2 mars 2011 (RO 2011 947), le ch. I des O de l'OVF
+du 4 mars 2011 (RO 2011 955), du 24 mars 2011 (RO 2011 1267), du 30 mars 2011
+(RO 2011 1301) et du 14 avril 2011, en vigueur depuis le 15 avril 2011 (RO 2011 1571
+1575).
 
 Ordonnance sur les contrôles OITE
 
@@ -379,6 +379,10 @@ directive 88/407/CEE du Conseil et la décision 2004/639/CE
 établissant les conditions d’importation de sperme d’animaux
 domestiques de l’espèce bovine, JO L 42 du 16.2.2008, p. 63.
 
+7. sperme d’animaux domes-
+
+Décision 2009/893/CE de la Commission du 30 novembre
+
 6
 
 Ordonnance sur les contrôles OITE
@@ -389,9 +393,8 @@ Catégorie
 
 Texte législatif de l’UE
 
-7. sperme d’animaux domestiques de l’espèce porcine
+tiques de l’espèce porcine
 
-Décision 2009/893/CE de la Commission du 30 novembre
 2009 relative à l’importation de sperme d’animaux domestiques de l’espèce porcine dans la Communauté pour ce qui
 concerne les listes des pays tiers et des centres de collecte de
 sperme, ainsi qu’aux conditions de certification, version du
@@ -456,6 +459,10 @@ relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 version du JO L 70 du 17.3.2011, p. 40.
 
+12. escargots, cuisses de
+
+Décision 2003/812/CE de la Commission du 17 novembre
+
 7
 
 916.443.106
@@ -466,12 +473,10 @@ Catégorie
 
 Texte législatif de l’UE
 
-12. escargots, cuisses de
 grenouilles, gélatine, miel et
 gelée royale destinés à la
 consommation humaine
 
-Décision 2003/812/CE de la Commission du 17 novembre
 2003 établissant des listes de pays tiers en provenance desquels
 les Etats membres doivent autoriser l’importation de certains
 produits destinés à la consommation humaine visés par la
@@ -907,21 +912,22 @@ Agriculture
 
 Texte législatif de l’UE
 
-modifié en dernier lieu par le règlement (UE) no 144/2011 de
-la Commission du 17 février 2011 portant modification du
-règlement (UE) no 206/2010 établissant des listes des pays
-tiers, territoires ou parties de pays tiers ou territoires en provenance desquels l’introduction dans l’Union européenne de
-certains animaux et viandes fraîches est autorisée, et définissant les exigences applicables en matière de certification
-vétérinaire, JO L 44 du 18.2.2011, p. 7, rectifié au JO L 49 du
-24.2.2011, p. 53.
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 342/2011 de la Commission du 8 avril 2011 modifiant
+l’annexe II du règlement (UE) no 206/2010 établissant des
+listes des pays tiers, territoires ou parties de pays tiers ou
+territoires en provenance desquels l’introduction dans l’Union
+européenne de certains animaux et viandes fraîches est autorisée, et définissant les exigences applicables en matière de
+certification vétérinaire, JO L 96 du 9.4.2011, p. 10.
 Règlement (CE) no 999/2001 du Parlement européen et du
 Conseil du 22 mai 2001 fixant les règles pour la prévention, le
 contrôle et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
-modifié en dernier lieu par le règlement (CE) no 956/2010 de
-la Commission du 22 octobre 2010 modifiant l’annexe X du
-règlement (CE) no 999/2001 du Parlement européen et du
-Conseil en ce qui concerne la liste des tests rapides, JO L 279
-du 23.10.2010, p. 10.
+modifié en dernier lieu par le règlement (CE) no 189/2011 de la
+Commission du 25 février 2011 modifiant les annexes VII et
+IX du règlement (CE) no 999/2001 du Parlement européen et
+du Conseil fixant les règles pour la prévention, le contrôle et
+l’éradication de certaines encéphalopathies spongiformes
+transmissibles, JO L 53 du 26.2.2011, p. 56.
 2. équidés
 
 Directive 2009/156/CE du Conseil du 30 novembre 2009
@@ -1499,12 +1505,19 @@ modifiée en dernier lieu par la décision 2010/611/UE de la
 Commission du 8 octobre 2010 modifiant la décision
 2006/241/CE concernant les importations de guano originaires
 de Madagascar, JO L 266 du 9.10.2010, p. 62.
-Règlement d’exécution (UE) no 297/2011 de la Commission
-du 25 mars 2011 imposant des conditions particulières à
+Règlement d’exécution (UE) no 297/2011 de la Commission du
+25 mars 2011 imposant des conditions particulières à
 l’importation de denrées alimentaires et d’aliments pour
 animaux originaires ou en provenance du Japon à la suite de
 l’accident survenu à la centrale nucléaire de Fukushima,
-version du JO L 80 du 26.3.2011, p. 5.
+JO L 80 du 26.3.2011, p. 5;
+modifié en dernier lieu par le règlement d'exécution (UE)
+no 351/2011 de la Commission du 11 avril 2011 modifiant le
+règlement (UE) no 297/2011 imposant des conditions particulières à l’importation de denrées alimentaires et d’aliments
+pour animaux originaires ou en provenance du Japon à la suite
+de l’accident survenu à la centrale nucléaire de Fukushima,
+JO L 97 du 12.4.2011, p. 20,
+rectifié au JO L 98 du 13.4.2011, p. 16.
 2. viandes fraîches de
 volaille, de ratites et de
 gibier à plumes d’élevage et
@@ -1551,10 +1564,6 @@ Décision 2002/249/CEE de la Commission du 27 mars 2002
 relative à certaines mesures de protection à l’égard de certains
 produits de la pêche et de l’aquaculture destinés à la consommation humaine et importés du Myanmar, version du JO L 84
 du 28.3.2002, p. 73.
-Décision 2007/642/CE de la Commission du 4 octobre 2007
-relative à des mesures d’urgence applicables aux produits de
-la pêche importés d’Albanie et destinés à la consommation
-humaine, version du JO L 260 du 5.10.2007, p. 21.
 
 22
 
@@ -1566,6 +1575,10 @@ Catégorie
 
 Texte législatif de l’UE
 
+Décision 2007/642/CE de la Commission du 4 octobre 2007
+relative à des mesures d’urgence applicables aux produits de
+la pêche importés d’Albanie et destinés à la consommation
+humaine, version du JO L 260 du 5.10.2007, p. 21.
 Règlement (CE) no 601/2008 de la Commission du 25 juin
 2008 relatif à des mesures de protection vis-à-vis de certains
 produits de la pêche importés du Gabon et destinés à la
