@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2011-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110331/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110331-de-pdf-a.pdf"
+version: "2011-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 31. März 2011)
+vom 16. Mai 2007 (Stand am 15. April 2011)
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -207,17 +207,16 @@ Hummeln
 Verordnung (EU) Nr. 206/2010 der Kommission vom
 12. März 2010 zur Erstellung von Listen der Drittländer,
 Gebiete und Teile davon, aus denen das Verbringen bestimmter Tiere und bestimmten frischen Fleisches in die Europäische
-Union zulässig ist, und zur Festlegung der diesbezüglichen
+Union zu-lässig ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 73 vom 20.3.2010, S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 144/2011 der
-Kommission vom 17. Februar 2011 zur Änderung der Verordnung (EU) Nr. 206/2010 zur Erstellung von Listen der Drittländer, Gebiete und Teile davon, aus denen das Verbringen
-bestimmter Tiere und bestimmten frischen Fleisches in die
-Europäische Union zulässig ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigung, ABl. L 44 vom 18.2.2011,
-S. 7, berichtigt in ABl. L 49 vom 24.2.2011, S. 53.
-Entscheidung 2007/453/EG der Kommission vom 29. Juni
-2007 zur Festlegung des BSE-Status von Mitgliedstaaten,
-Drittländern oder Gebieten davon nach ihrem BSE-Risiko,
-ABl. L 172 vom 30.6.2007, S. 84;
+zuletzt geändert durch Durchführungsverordnung (EU)
+Nr. 342/2011 der Kommission vom 8. April 2011 zur Änderung des Anhangs II der Verordnung (EU) Nr. 206/2010 zur
+Erstellung von Listen der Drittländer, Gebiete und Teile
+davon, aus denen das Verbringen bestimmter Tiere und bestimmten frischen Fleisches in die Europäische Union zulässig
+ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 96 vom 9.4.2011, S. 10.
+Entscheidung 2007/453/EG der Kommission vom
+29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
+BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
 zuletzt geändert durch Beschluss 2010/749/EU der Kommission vom 2. Dezember 2010 zur Änderung der Entscheidung
 2007/453/EG hinsichtlich des BSE-Status von Indien, Peru,
 Panama und Südkorea, ABl. L 318 vom 4.12.2010, S. 47.
@@ -241,11 +240,12 @@ Drittländern sowie zur Aufhebung der Entscheidung
 4
 
 Fassung gemäss Ziff. I Abs. 1 der V des BVET vom 9. Nov. 2010 (AS 2010 5097).
-Bereinigt gemäss Ziff. I der V des BVET vom 25. Nov. 2010 (AS 2010 5541), vom 10.
-Dez. 2010 (AS 2010 6291, 2011 345), vom 15. Dez. 2010 (AS 2010 6397), vom 23. Dez
-2010 (AS 2011 47), Ziff. I Abs. 1 der V des BVET vom 2. März 2011 (AS 2011 947),
-Ziff. I der V des BVET vom 4. März 2011 (AS 2011 955), vom 24. März 2011 (AS 2011
-1267) und vom 30. März 2011, in Kraft seit 31. März 2011 (AS 2011 1301).
+Bereinigt gemäss Ziff. I der V des BVET vom 25. Nov. 2010 (AS 2010 5541), vom
+10. Dez. 2010 (AS 2010 6291), vom 15. Dez. 2010 (AS 2010 6397), vom 23. Dez 2010
+(AS 2011 47), Ziff. I Abs. 1 der V des BVET vom 2. März 2011 (AS 2011 947), Ziff. I
+der V des BVET vom 4. März 2011 (AS 2011 955), vom 24. März 2011 (AS 2011 1267),
+vom 30. März 2011 (AS 2011 1301) und vom 14. April 2011, in Kraft seit 15. April 2011
+(AS 2011 1571).
 
 916.443.106
 
@@ -294,7 +294,8 @@ Königreich teilnehmen, Fassung gemäss ABl. L 268 vom
 12.10.2010, S. 40.
 
 4. Geflügel; Eintagsküken;
-Bruteier; spezifiziert pathogenfreie Eier; Fleisch, Hackfleisch und Separatorenfleisch von Geflügel, einschliesslich Laufvögeln und
+Bruteier; spezifiziert pathogenfreie Eier; Fleisch,
+Hackfleisch und Separatorenfleisch von Geflügel, einschliesslich Laufvögeln und
 Wildgeflügel; Eier und
 Eiprodukte
 
@@ -782,10 +783,12 @@ Kategorie
 EU-Erlass
 
 1. lebende Paarhufer,
-Unpaarhufer (ohne Equiden) und Rüsseltiere;
-frisches Fleisch von Paarhufern, Unpaarhufern,
-Equiden und Rüsseltieren;
-Bienen und Hummeln
+Unpaarhufer (ohne Equiden)
+und Rüsseltiere; frisches
+Fleisch von Paarhufern,
+Unpaarhufern, Equiden und
+Rüsseltieren; Bienen und
+Hummeln
 
 Richtlinie 2004/68/EG des Rates vom 26. April 2004 zur
 Festlegung der Veterinärbedingungen für die Einfuhr und die
@@ -799,16 +802,18 @@ Verordnung (EU) Nr. 206/2010 der Kommission vom
 Gebiete und Teile davon, aus denen das Verbringen bestimmter Tiere und bestimmten frischen Fleisches in die Europäische
 Union zulässig ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 73 vom 20.3.2010, S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 144/2011 der
-Kommission vom 17. Februar 2011 zur Änderung der Verordnung (EU) Nr. 206/2010 zur Erstellung von Listen der Drittländer, Gebiete und Teile davon, aus denen das Verbringen
-bestimmter Tiere und bestimmten frischen Fleisches in die
-Europäische Union zulässig ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 44 vom
-18.2.2011, S. 7, berichtigt in ABl. L 49 vom 24.2.2011, S. 53.
+zuletzt geändert durch Durchführungsverordnung (EU)
+Nr. 342/2011 der Kommission vom 8. April 2011 zur Änderung des Anhangs II der Verordnung (EU) Nr. 206/2010 zur
+Erstellung von Listen der Drittländer, Gebiete und Teile davon,
+aus denen das Verbringen bestimmter Tiere und bestimmten
+frischen Fleisches in die Europäische Union zulässig ist, und
+zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
+ABl. L 96 vom 9.4.2011, S. 10.
 Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments
 und des Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 956/2010 der
-Kommission vom 22. Oktober 2010 zur Änderung des Anhangs X der Verordnung (EG) Nr. 999/2001 des Europäischen
-Parlaments und des Rates hinsichtlich der Liste der Schnelltests, ABl. L 279 vom 23.10.2010, S. 10.
+zuletzt geändert durch Verordnung (EU) Nr. 189/2011 der
+Kommission vom 25. Februar 2011 zur Änderung der Anhänge
+VII und IX der Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des Rates mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 53 vom 26.2.2011, S. 56.
 
 2. Equiden
 
@@ -818,8 +823,8 @@ Verbringen von Equiden und für ihre Einfuhr aus Drittländern,
 Fassung gemäss ABl. L 192 vom 23.7.2010, S. 1.
 Beschluss 2010/57/EU der Kommission vom 3. Februar 2010
 zur Festlegung von Gesundheitsgarantien für die Durchfuhr
-von Equiden durch die in Anhang I der Richtlinie 97/78/EG
-des Rates aufgeführten Gebiete, Fassung gemäss ABl. L 32 vom
+von Equiden durch die in Anhang I der Richtlinie 97/78/EG des
+Rates aufgeführten Gebiete, Fassung gemäss ABl. L 32 vom
 4.2.2010, S. 9, berichtigt in ABl. L 159 vom 25.6.2010, S. 28.
 
 3. registrierte Pferde
@@ -844,14 +849,14 @@ EU-Erlass
 
 Pferde sowie die Einfuhr von Equidensperma aus bestimmten
 Teilen Ägyptens, ABl. L 220 vom 21.8.2010, S. 74.
-Beschluss 2010/613/EU der Kommission vom 8. Oktober 2010
-über eine Abweichung von den Entscheidungen 92/260/EWG
-und 2004/211/EG hinsichtlich der zeitweiligen Zulassung
-bestimmter männlicher registrierter Pferde, die an Pferdesportveranstaltungen der vorolympischen Probeveranstaltung im
-Jahr 2011, der Olympischen Sommerspiele 2012 und/oder der
-Paralympischen Sommerspiele im Jahr 2012 im Vereinigten
-Königreich teilnehmen, gemäss Fassung ABl. L 268 vom
-12.10.2010, S. 40.
+Beschluss 2010/613/EU der Kommission vom 8. Oktober
+2010 über eine Abweichung von den Entscheidungen
+92/260/EWG und 2004/211/EG hinsichtlich der zeitweiligen
+Zulassung bestimmter männlicher registrierter Pferde, die an
+Pferdesportveranstaltungen der vorolympischen Probeveranstaltung im Jahr 2011, der Olympischen Sommerspiele 2012
+und/oder der Paralympischen Sommerspiele im Jahr 2012 im
+Vereinigten Königreich teilnehmen, gemäss Fassung ABl. L
+268 vom 12.10.2010, S. 40.
 Entscheidung 2008/698/EG der Kommission vom
 8. August 2008 über die vorübergehende Zulassung und die
 Einfuhr registrierter Pferde aus Südafrika in die Gemeinschaft,
@@ -990,10 +995,11 @@ Samen, Eizellen und
 Embryonen
 
 Richtlinie 92/65/EWG des Rates vom 13. Juli 1992 über die
-tierseuchenrechtlichen Bedingungen für den Handel mit
-Tieren, Samen, Eizellen und Embryonen in der Gemeinschaft
-sowie für ihre Einfuhr in die Gemeinschaft, soweit sie diesbezüglich nicht den spezifischen Gemeinschaftsregelungen nach
-Anhang A Abschnitt 1 der Richtlinie 90/425/EWG unterliegen,
+tierseuchenrechtlichen Bedingungen für den Handel mit Tieren,
+Samen, Eizellen und Embryonen in der Gemeinschaft sowie
+für ihre Einfuhr in die Gemeinschaft, soweit sie diesbezüglich
+nicht den spezifischen Gemeinschaftsregelungen nach Anhang
+A Abschnitt 1 der Richtlinie 90/425/EWG unterliegen,
 ABl. L 268 vom 14.9.1992, S. 54;
 zuletzt geändert durch Beschluss 2010/270/EU der Kommission vom 6. Mai 2010 zur Änderung von Anhang E Teile 1 und
 2 der Richtlinie 92/65/EWG des Rates hinsichtlich der MusterVeterinärbescheinigungen für Tiere aus Betrieben bzw. für
