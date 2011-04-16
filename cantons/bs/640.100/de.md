@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.100"
 title: "Gesetz über die direkten Steuern"
 lang: "de"
-version: "2011-02-20"
-source: "https://www.lexfind.ch/tolv/12396/de"
+version: "2011-04-17"
+source: "https://www.lexfind.ch/tolv/12397/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3099"
 format: "pdf"
 ---
@@ -120,7 +120,7 @@ b) Indirekte Teilliquidation und Transponierung . . . . . . . . . . . . . . . . 
 19
 
 1
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -371,7 +371,7 @@ I. Steuerobjekt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 45
 
 3
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -455,12 +455,6 @@ c) Verlustverrechnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 53
 54
 
-5. abschnitt: die grundstückgewinnsteuer
-
-49
-49
-49
-
 III. Steuerberechnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 54
@@ -468,6 +462,12 @@ III. Steuerberechnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 IV. Zeitliche Grundlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 54
+
+5. abschnitt: die grundstückgewinnsteuer
+
+49
+49
+49
 
 ................................
 
@@ -629,7 +629,7 @@ II. Verfahrensrechtliche Stellung der steuerpflichtigen Person . . . . . . . . .
 2. abschnitt: veranlagung der steuer
 
 5
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -884,7 +884,7 @@ b) Selbstanzeige . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 89
 
 7
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -1041,7 +1041,7 @@ vom 6. 6. 2007 (wirksam seit 1. 1. 2008, SG 170.600; Ratschlag Nr. 03.1664.02,
 Kommissionsbericht Nr. 03.1664.05).
 
 9
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -1134,7 +1134,7 @@ Kanton steuerrechtlichen Wohnsitz hat.
 § 8: Abs. 3 in der Fassung des GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001); Abs. 4 beigefügt durch denselben GRB.
 
 11
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -1234,7 +1234,7 @@ direktem Grundbesitz.5)
 Ratschlag Nr. 07.0922.01; Kommissionsbericht Nr. 07.0922.02).
 
 13
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -1331,7 +1331,7 @@ Erzeugnisse und Waren des eigenen Betriebes; sie werden grundsätzlich nach ihre
 Ratschlag Nr. 09.0594.01, Kommissionsbericht Nr. 09.0594.02).
 
 15
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -1424,7 +1424,7 @@ Titel d: Durch Einfügen der §§ 19a und 19b samt Titel b und c wurde der bishe
 12)
 
 17
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -1509,7 +1509,7 @@ Der Regierungsrat erlässt die näheren Ausführungsbestimmungen.
 2007; Ratschlag Nr. 07.0922.01, Kommissionsbericht Nr. 07.0922.02).
 
 19
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -1595,7 +1595,7 @@ des Jahres oder als Teilzeitarbeit ausgeübt, ist der Pauschalabzug angemessen z
 Nr. 07.1357.02).
 
 21
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -1684,19 +1684,18 @@ b) die dauernden Lasten sowie 40 Prozent der bezahlten Leibrenten;
 
 22)
 
-23)
-
 § 31 Abs. 2 lit. a in der Fassung des GRB vom 11. 11. 2009 (wirksam seit 29. 12.
 2009; Ratschlag Nr. 09.0594.01, Kommissionsbericht Nr. 09.0594.02).
+23)
 § 32: Abs. 1 lit a und lit. d in der Fassung des GRB vom 7. 11. 2007 (wirksam seit
 23. 12. 2007; Ratschlag Nr. 07.0922.01; Kommissionsbericht Nr. 07.0922.02);
-Abs. 1 lit. g in der Fassung des GRB vom 13. 12. 2007 (wirksam seit 3. 2. 2008;
-Ratschlag Nr. 07.1357.01, Kommissionsbericht Nr. 07.1357.02); Abs. 1 lit. h
-beigefügt durch GRB vom 18. 2. 2004 (wirksam seit 4. 4. 2004); Abs. 2 in der
-Fassung des vorerwähnten GRB vom 13. 12. 2007.
+Abs. 1 lit. g in der Fassung des GRB vom 2. 3. 2011 (wirksam seit 17. 4. 2011;
+Geschäftsnr. 10.1642); Abs. 1 lit. h beigefügt durch GRB vom 18. 2. 2004 (wirksam seit 4. 4. 2004); Abs. 1 lit. i eingefügt durch GRB vom 2. 3. 2011 (wirksam
+seit 17. 4. 2011; Geschäftsnr. 10.1642); Abs. 2 in der Fassung des vorerwähnten
+GRB vom 13. 12. 2007.
 
 23
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -1709,16 +1708,19 @@ Prämien und Beiträge an die Alters-, Hinterlassenen- und Invalidenversicherung
 e) Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen
 Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge gemäss dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge;
 f) die Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und die obligatorische Unfallversicherung;
-g) die Einlagen, Prämien und Beiträge für die Lebens-, die Krankenund die nicht unter lit. f fallende Unfallversicherung sowie die Zinsen von Sparkapitalien der steuerpflichtigen Person und der von
-ihr unterhaltenen Personen bis zum Maximalbetrag von 4'000
-Franken für in rechtlich und tatsächlich ungetrennter Ehe lebende
-Ehegatten bzw. von 2'000 Franken für alle übrigen Steuerpflichtigen. Für jedes Kind, für das ein Abzug nach § 35 Abs. 1 lit. a oder b
-zulässig ist, können 1'000 Franken abgezogen werden24);
+g) die Einlagen, Prämien und Beiträge für die Lebens-, die Krankenund die nicht unter lit. f fallende Unfallversicherung sowie die Zinsen von Sparkapitalien der steuerpflichtigen Person und der von ihr
+unterhaltenen Personen bis zum Maximalbetrag von 4'000 Franken
+für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten
+bzw. von 2'000 Franken für alle übrigen Steuerpflichtigen24);
 h) die behinderungsbedingten Kosten der steuerpflichtigen Person
 oder der von ihr unterhaltenen Personen mit Behinderungen im
 Sinne des Behindertengleichstellungsgesetzes des Bundes vom
 13. Dezember 2002, soweit die steuerpflichtige Person die Kosten
-selber trägt.
+selber trägt;
+i) die nachgewiesenen Kosten, jedoch höchstens 10'000 Franken, für
+die Drittbetreuung jedes Kindes, das das 14. Altersjahr noch nicht
+vollendet hat und mit der steuerpflichtigen Person, die für seinen
+Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen.
 2
 Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe und
 üben sie beide eine vom Beruf, Geschäft oder Gewerbe des andern unabhängige Erwerbstätigkeit aus, so werden vom niedrigeren Erwerbseinkommen 1'000 Franken abgezogen; ein gleicher Abzug ist zulässig
@@ -1727,10 +1729,7 @@ vorgenommen werden.25)
 b) Von der Höhe des Einkommens abhängige Abzüge
 § 33.26) Von den Einkünften werden ferner abgezogen:
 a) die Krankheits- und Unfallkosten der steuerpflichtigen Person
-und der von ihr unterhaltenen Personen, soweit sie die Kosten selber trägt und diese 5 Prozent der um die Aufwendungen gemäss
-§§ 27–32 verminderten Einkünfte übersteigen;
-
-24)
+und der von ihr unterhaltenen Personen, soweit sie die Kosten sel24)
 
 § 32: Abs. 1 lit. g: Die Frankenbeträge dieser Bestimmung werden gemäss § 37
 an die Teuerung angepasst; die Anpassungen sind im Anhang aufgeführt.
@@ -1747,6 +1746,8 @@ Steuergesetz
 
 640.100
 
+ber trägt und diese 5 Prozent der um die Aufwendungen gemäss
+§§ 27–32 verminderten Einkünfte übersteigen;
 b) die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die im Hinblick
 auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 66 lit. f), wenn diese Leistungen im Steuerjahr CHF 100 erreichen und insgesamt 20 Prozent der um die Aufwendungen gemäss §§ 27–32 verminderten steuerbaren Einkünfte
 nicht übersteigen; im gleichen Umfang abzugsfähig sind entsprechende freiwillige Leistungen an Bund, Kantone, Gemeinden und
@@ -1766,27 +1767,30 @@ f) Unterstützungen und Zuwendungen an Verwandte und Dritte, soweit das Gesetz k
 
 iv. sozialabzüge
 § 35. Vom Einkommen werden abgezogen27):
-a) 6'800 Franken für jedes minderjährige, erwerbsunfähige oder der
-beruflichen Ausbildung obliegende, in häuslicher Gemeinschaft
-mit der steuerpflichtigen Person lebende Kind, an dessen Unterhalt sie zur Hauptsache beiträgt. Pro Kind kann der Abzug nur einmal beansprucht werden;
-b) 5'500 Franken für jede angehörige Person, an deren Unterhalt die
-steuerpflichtige Person in Erfüllung einer rechtlichen Unterstützungspflicht mindestens in der Höhe des Abzuges beiträgt; ausgenommen sind Ehegatten, auch nach einer Trennung oder Scheidung, und Kinder, für welche entweder ein Kinderabzug nach lit. a
-oder ein Alimentenabzug nach § 32 Abs. 1 lit. c gegeben ist;
+a) 7'800 Franken für jedes minderjährige, erwerbsunfähige oder in
+der beruflichen oder schulischen Ausbildung stehende Kind, für
+dessen Unterhalt die steuerpflichtige Person zur Hauptsache
+sorgt; werden die Eltern getrennt besteuert, so wird der Kinderabzug hälftig aufgeteilt, wenn das Kind unter gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge nach § 32 Abs. 1
+lit. c für das Kind geltend gemacht werden;
 
 27)
 
 § 35: Abs. 1 und 2 in der Fassung des GRB vom 13. 12. 2007 (wirksam seit 3. 2.
 2008; Ratschlag Nr. 07.1357.01, Kommissionsbericht Nr. 07.1357.02). Die
-Frankenbeträge dieser Bestimmung werden gemäss § 37 an die Teuerung angepasst; die Anpassungen sind im Anhang aufgeführt. Abs. 1 lit. h eingefügt
-durch GRB vom 10. 11. 2010 (wirksam seit 20. 2. 2011; Geschäftsnr. 09.1118).
+Frankenbeträge dieser Bestimmung werden gemäss § 37 an die Teuerung angepasst; die Anpassungen sind im Anhang aufgeführt. Abs. 1 lit. a in der Fassung des GRB vom 2. 3. 2011 (wirksam seit 17. 4. 2011; Geschäftsnr. 10.1642);
+Abs. 1 lit. g aufgehoben durch den vorgenannten GRB vom 2. 3. 2011; Abs. 1
+lit. h eingefügt durch GRB vom 10. 11. 2010 (wirksam seit 20. 2. 2011; Geschäftsnr. 09.1118).
 
 25
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
 Allgemeine Steuern
 
+b) 5'500 Franken für jede angehörige Person, an deren Unterhalt die
+steuerpflichtige Person in Erfüllung einer rechtlichen Unterstützungspflicht mindestens in der Höhe des Abzuges beiträgt; ausgenommen sind Ehegatten, auch nach einer Trennung oder Scheidung, und Kinder, für welche entweder ein Kinderabzug nach lit. a
+oder ein Alimentenabzug nach § 32 Abs. 1 lit. c gegeben ist;
 c) 18'000 Franken für alle steuerpflichtigen Personen, denen kein
 Abzug nach lit. d oder e zusteht;
 d) 35'000 Franken für in rechtlich und tatsächlich ungetrennter Ehe
@@ -1794,10 +1798,7 @@ lebende Ehegatten;
 e) 28'000 Franken für Alleinstehende mit eigenem Haushalt, sofern
 sie allein mit minderjährigen, erwerbsunfähigen oder der beruflichen Ausbildung obliegenden Kindern in häuslicher Gemeinschaft leben und an deren Unterhalt zur Hauptsache beitragen;
 f) 3'300 Franken für allein stehende Rentner und Rentnerinnen zusätzlich zum Abzug nach lit. c;
-g) 5'500 Franken höchstens für jedes im eigenen Haushalt lebende
-Kind unter 15 Jahren, soweit wegen Erwerbstätigkeit, Invalidität
-oder schwerer Erkrankung der steuerpflichtigen Person Kosten
-für dessen Betreuung durch eine Drittperson anfallen;
+g)
 h) 18'000 Franken höchstens für die Unterstützung der Partnerin
 oder des Partners einer Lebensgemeinschaft mit gemeinsamen
 oder nicht gemeinsamen Kindern, insoweit deren bzw. dessen Einkommen zur Deckung des nötigen Lebensbedarfs von CHF 18'000
@@ -1824,8 +1825,6 @@ für Alleinstehende, die mit Kindern oder unterstützungsbedürftigen
 Personen zusammenleben und deren Unterhalt zur Hauptsache bestreiten, nach folgendem Tarif (Tarif B) berechnet:
 Von CHF 100 bis CHF 400'000: CHF 22.25 je CHF 100
 Über CHF 400'000: CHF 26 je CHF 100.
-3
-Für die Berechnung der Steuer nach diesen Tarifen werden die Frankenbeträge des steuerbaren Einkommens auf die nächsten 100 Franken abgerundet.
 
 28)
 
@@ -1837,6 +1836,10 @@ Für die Berechnung der Steuer nach diesen Tarifen werden die Frankenbeträge de
 Steuergesetz
 
 640.100
+
+3
+
+Für die Berechnung der Steuer nach diesen Tarifen werden die Frankenbeträge des steuerbaren Einkommens auf die nächsten 100 Franken abgerundet.
 
 2. Steuerfuss29)
 § 36a.30) Die jährliche Einkommenssteuer beträgt 100 Prozent der
@@ -1858,7 +1861,6 @@ a) Kapitalabfindungen für wiederkehrende Leistungen
 § 38. Gehören zu den Einkünften Kapitalabfindungen für wiederkehrende Leistungen, so wird die Einkommenssteuer unter Berücksichtigung der übrigen Einkünfte und der zulässigen Abzüge zu dem
 Steuersatz berechnet, der sich ergäbe, wenn anstelle der einmaligen
 Leistung eine entsprechende jährliche Leistung ausgerichtet würde.
-
 29)
 
 2. Titel eingefügt durch GRB vom 20. 3. 2002, angenommen in der Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1. 2003); dadurch wurden die
@@ -1881,7 +1883,7 @@ Teuerung angepasst; die Anpassungen sind im Anhang aufgeführt.
 bisherigen Titel 2. und 3. zu 3. und 4.
 
 27
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -1979,7 +1981,7 @@ Titel d: Durch Eingefügen des neuen Titel b durch GRB vom 7. 11. 2007 (wirksam 
 Nr. 07.0922.02) wurde der bisherige Titel b vor § 39 zu Titel c resp. infolge späteren Einschubes von § 38b zu Titel d.
 
 29
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -2069,7 +2071,7 @@ Fassung des GRB vom 11. 11. 2009 (wirksam seit 29. 12. 2009; Ratschlag Nr.
 § 48 in der Fassung des GRB vom 7. 11. 2007 (wirksam seit 23. 12. 2007; Ratschlag Nr. 07.0922.01; Kommissionsbericht Nr. 07.0922.02).
 
 31
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -2175,7 +2177,7 @@ Ehegatten.
 § 56 Abs. 1 in der Fassung des GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001).
 
 33
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -2267,7 +2269,7 @@ den Kanton besteht die Steuerpflicht im Kanton für die Dauer der gesamten Steue
 § 63: Abs. 3 in der Fassung des GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001); Abs. 4 beigefügt durch denselben GRB.
 
 35
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -2353,7 +2355,7 @@ durch GRB vom 7. 11. 2007 (wirksam seit 23. 12. 2007; Ratschlag Nr.
 07.0922.01; Kommissionsbericht Nr. 07.0922.02).
 
 37
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -2451,7 +2453,7 @@ beigefügt durch GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6
 2001).
 
 39
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -2545,7 +2547,7 @@ Fassung des GRB vom 11. 11. 2009 (wirksam seit 29. 12. 2009; Ratschlag
 Nr. 09.0594.01, Kommissionsbericht Nr. 09.0594.02).
 
 41
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -2645,7 +2647,7 @@ Franken hatten.
 09.0594.02).
 
 43
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -2738,7 +2740,7 @@ Ausland sowie bei Abschluss der Liquidation.
 § 81 in der Fassung des GRB vom 7. 11. 2007 (wirksam seit 23. 12. 2007; Ratschlag Nr. 07.0922.01; Kommissionsbericht Nr. 07.0922.02).
 
 45
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -2841,7 +2843,7 @@ Ratschlag Nr. 07.0922.01; Kommissionsbericht Nr. 07.0922.02).
 Ratschlag Nr. 07.0922.01; Kommissionsbericht Nr. 07.0922.02).
 
 47
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -2928,7 +2930,7 @@ einer dieser Personen selber, sondern einer Drittperson zufliessen, die
 deren Tätigkeit organisiert hat.
 
 49
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -3020,7 +3022,7 @@ b) die Krankenkassen und Krankenversicherer im Sinne von § 66
 lit. e.
 
 51
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -3100,7 +3102,7 @@ des Rechtsvorgängers oder der Rechtsvorgängerin massgeblich.
 Ratschlag Nr. 04.1965.01 [9426], Kommissionsbericht Nr. 04.1965.02).
 
 53
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -3184,7 +3186,7 @@ Betrieb oder der Betrieb einer nahestehenden Person abwickelt;
 die blosse Verwaltung und Nutzung oder der Handel mit Grundstücken gilt nicht als Betrieb in diesem Sinne.
 
 55
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -3275,7 +3277,7 @@ Die Gegenrechtsregelungen sind publiziert in: www.steuerverwaltung.bs.ch/
 stgg-gesetze.html
 
 57
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -3350,7 +3352,7 @@ e) die Gerichts- und Anwaltskosten für Ungültigkeits-, Herabsetzungs- und Erbs
 Ist ein Vermögensübergang mit einer Nutzniessung oder einer Verpflichtung zu einer periodischen Leistung belastet, so wird der Kapitalwert der Belastung abgezogen.
 
 59
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -3451,7 +3453,7 @@ Die Erbschafts- und Schenkungssteuer wird im Anschluss an ihre
 Entstehung veranlagt und erhoben.
 
 61
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -3536,7 +3538,7 @@ die amtlichen Akten.
 2. Titel in der Fassung des GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001).
 
 63
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -3623,7 +3625,7 @@ sind. Die Steuerverwaltung kann Ausnahmen vorsehen.78)
 § 144 Abs. 2 beigefügt durch GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001).
 
 65
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -3718,7 +3720,7 @@ ii. verfahrenspflichten
 Sie kann insbesondere Sachverständige beiziehen, Augenscheine
 durchführen und Geschäftsbücher und Belege an Ort und Stelle einsehen. Die sich daraus ergebenden Kosten können ganz oder teilweise
 67
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -3804,7 +3806,7 @@ vorbehalten.
 § 153 Abs. 3 in der Fassung des GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001).
 
 69
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -3882,7 +3884,7 @@ wegen offensichtlicher Unrichtigkeit anfechten; Abs. 3 ist nicht anwendbar.
 am 9. 6. 2001).
 
 71
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -3977,7 +3979,7 @@ Geschäftsnr. 10.0197).
 Geschäftsnr. 10.0197).
 
 73
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -4082,7 +4084,7 @@ Ratschlag Nr. 07.0922.01; Kommissionsbericht Nr. 07.0922.02).
 § 172 in der Fassung des GRB vom 7. 11. 2007 (wirksam seit 23. 12. 2007; Ratschlag Nr. 07.0922.01; Kommissionsbericht Nr. 07.0922.02).
 
 75
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -4162,7 +4164,7 @@ b) bei der Grundstückgewinn- sowie bei der Erbschafts- und Schenkungssteuer 15 
 Ratschlag Nr. 09.0594.01, Kommissionsbericht Nr. 09.0594.02).
 
 77
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -4253,7 +4255,7 @@ c) alle Räumlichkeiten und Behältnisse zu öffnen, die dem Erblasser
 oder der Erblasserin zur Verfügung gestanden haben.
 
 79
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -4350,7 +4352,7 @@ Gegen die Verfügung über die Quellensteuer kann die steuerpflichtige Person od
 Leistung Einsprache nach § 160 erheben, gegen den Einspracheentscheid Rekurs nach § 164.
 
 81
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -4447,7 +4449,7 @@ vom 7. 11. 2007 (wirksam seit 23. 12. 2007; Ratschlag Nr. 07.0922.01; Kommission
 (wirksam seit 30. 4. 2006; Ratschlag Nr. 04.1965.03).
 
 83
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -4541,7 +4543,7 @@ erheben. Der Rekurs hemmt die Vollstreckung der Sicherstellungsverfügung nicht.
 aufgehoben durch denselben GRB vom 7. 11. 2007.
 
 85
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -4623,7 +4625,7 @@ Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen nach A
 beigefügt durch denselben GRB.
 
 87
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -4723,7 +4725,7 @@ bemüht.
 108)
 
 89
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -4815,7 +4817,7 @@ für die die steuerpflichtige Person nicht oder unvollständig veranlagt wurde;
 Ratschlag Nr. 07.0922.01; Kommissionsbericht Nr. 07.0922.02).
 
 91
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -4905,7 +4907,7 @@ Ratschlag Nr. 09.0594.01, Kommissionsbericht Nr. 09.0594.02).
 Ratschlag Nr. 07.0922.01; Kommissionsbericht Nr. 07.0922.02).
 
 93
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -4985,7 +4987,7 @@ nach § 205 zu.
 6. 6. 2007 (wirksam seit 1. 1. 2008; SG 170.600; Ratschlag Nr. 03.1664.02, Kommissionsbericht Nr. 03.1664.05).
 
 95
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -5078,10 +5080,11 @@ Kommissionsbericht Nr. 07.1357.02); Abs. 16 beigefügt durch GRB vom
 GRB vom 10. 11. 2010 (wirksam seit 20. 2. 2011; Geschäftsnr. 09.1118); Abs. 19
 beigefügt durch GRB vom 10. 11. 2010 (wirksam seit 20. 2. 2011; Geschäftsnr.
 09.1122); Abs. 20 beigefügt durch GRB vom 10. 11. 2010 (wirksam seit 26. 12.
-2010; Geschäftsnr. 10.0902).
+2010; Geschäftsnr. 10.0902); Abs. 21 beigefügt durch GRB vom 2. 3. 2011
+(wirksam seit 17. 4. 2011; Geschäftsnr. 10.1642).
 
 97
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 7
@@ -5162,6 +5165,10 @@ Steuerperiode 2012 anwendbar.
 20
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
 10. November 2010 zur Gewinnsteuer werden erstmals für die Steuerperiode 2011 anwendbar.
+21
+Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
+2. März 2011 finden erstmals Anwendung auf die Einkommenssteuer
+der Steuerperiode 2011.
 3. Kapitalversicherungen mit Einmalprämie127)
 § 235. § 21 Abs. 1 lit. a ist auf Kapitalversicherungen mit Einmalprämie anwendbar, die nach dem 31. Dezember 1998 abgeschlossen wurden.
 
@@ -5172,7 +5179,7 @@ Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
 1.–6. zu Titel 2.–7.
 
 99
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -5260,7 +5267,7 @@ Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1. 2003); dadurch wurden 
 2011; Geschäftsnr. 09.1118).
 
 101
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -5352,7 +5359,7 @@ wurden die bisherigen Titel 8. (vor § 242) und 9. (vor § 242a) zu Titeln 9. un
 1.–6. zu Titel 2.–7., durch Einfügen von § 239a samt Titel wurden die bisherigen Titel 6. und 7. zu Titel 7. und 8., durch Einfügen von § 241b wurden die bisherigen Titel 8. (vor § 242) und 9. (vor § 242a) zu Titeln 9. und 20.
 
 103
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
@@ -5498,7 +5505,7 @@ Anhang beigefügt durch RRB vom 16. 1. 2001 (wirksam seit 1. 1. 2001, publiziert
 vom 10. 8. 2004 (wirksam seit 1. 1. 2005).
 
 105
-1. 1. 2011 86
+1. 5. 2011 87
 
 640.100
 
