@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49353/de"
+version: "2011-04-18"
+source: "https://www.lexfind.ch/tolv/49357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ GRP 1993/94, 286 (1. Lesung), 560 (2. Lesung)
 5) SR 272
 6) BR 320.100
 
-1.01.2011
+1.07.2011
 
 1
 
@@ -114,7 +114,7 @@ AGS 2006, KA 4885; am 1. April 2007 in Kraft getreten.
 
 2
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
@@ -169,7 +169,7 @@ AGS 2006, KA 4885; am 1. April 2007 in Kraft getreten.
 9) Mit Art. 3 der Verordnung betreffend die Übertragung von Befugnissen der
 Regierung auf die Departemente und Dienststellen, BR 170.340 wird die Befugnis zur Klage auf Ungültigerklärung der Ehe an das Amt für Polizeiwesen und
 Zivilrecht delegiert; am 1. Januar 2009 in Kraft getreten.
-1.01.2011
+1.07.2011
 
 3
 
@@ -224,15 +224,14 @@ Januar 2010 in Kraft getreten.
 
 4
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
 Art. 16
-1 1)
-Das Verfahren richtet sich nach den Bestimmungen des Verwaltungs- II. Verfahren
+1)Das Verfahren richtet sich nach den Bestimmungen des Verwaltungs- II. Verfahren
 rechtspflegegesetzes 2).
 2
 … 3)
@@ -240,6 +239,7 @@ rechtspflegegesetzes 2).
 Entscheide der Regierung, der kantonalen Departemente und anderer
 kantonaler Instanzen auf dem Gebiete des Zivilrechtes können mit Berufung gemäss Zivilprozessordnung 5) an das Kantonsgericht weitergezogen
 werden, wenn nach übergeordnetem Recht eine letztinstanzliche Beurteilung durch ein kantonales Gericht erforderlich ist.
+1
 
 2.
 
@@ -283,7 +283,7 @@ getreten
 7) Aufgehoben gemäss Art. 51 Notariatsgesetz, BR 210.300; am 1. Mai 2005 in
 Kraft getreten
 8) SR 210
-1.01.2011
+1.07.2011
 
 5
 
@@ -342,14 +342,13 @@ AGS 2006, KA 3311, am 1. Januar 2007 in Kraft getreten.
 
 6
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
 Art. 20a 1)
-1
 Der Kreisrat ernennt nach vorgängiger Genehmigung durch die kanto- II. Zivilstandsnale Aufsichtsbehörde die nötige Anzahl Zivilstandsbeamte, bezeichnet beamte
 den Leiter des Amtes und regelt die Stellvertretung.
 2
@@ -358,6 +357,8 @@ Kreise, einigen sich diese über das Wahlorgan und das Wahlverfahren.
 3
 Wählbar sind Personen, welche die Voraussetzungen des Bundesrechts
 erfüllen und zur selbstständigen Amtsausübung befähigt erscheinen.
+1
+
 Art. 20b 2)
 Die Gemeinden tragen die Kosten für die Einrichtung und den Betrieb III. Kosten
 des Zivilstandsamtes im Verhältnis zur Einwohnerzahl, sofern sie keine
@@ -395,7 +396,7 @@ GRP 2004/2005, 606; Die Referendumsfrist ist am 26. Januar 2005 unbenutzt
 abgelaufen. Mit RB vom 1. Februar 2005 rückwirkend auf den 1. Januar 2005
 in Kraft gesetzt.
 4) SR 211.112.2
-1.01.2011
+1.07.2011
 
 7
 
@@ -456,7 +457,7 @@ abgelaufen. Mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in Kraft gesetzt.
 
 8
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
@@ -472,13 +473,14 @@ Für Personalfürsorgestiftungen gelten die Interkantonale Vereinbarung II. Aufs
 setz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 (BVG) 4).
 Art. 22
-1
 Die Aufsicht über die kirchlichen Stiftungen der Landeskirchen wird 5)III. Aufsicht
 über die
 durch die landeskirchlichen Organe ausgeübt.
 landeskirchlichen
 2
 Der Regierung steht die Oberaufsicht zu.
+1
+
 Stiftungen
 
 Art.
@@ -513,7 +515,7 @@ abgelaufen. Mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in Kraft gesetzt.
 5; GRP 2006/2007, 205; Die Referendumsfrist ist am 6. Dezember 2006 unbenutzt abgelaufen. Mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in Kraft gesetzt.
 6) Aufgehoben gemäss GRB vom 22. Oktober 2007; B vom 26. Juni 2007, 355;
 GRP 2007/2008, 225; mit RB vom 5. Februar 2008 rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
-1.01.2011
+1.07.2011
 
 9
 
@@ -578,14 +580,13 @@ GRP 2007/2008, 225; mit RB vom 5. Februar 2008 rückwirkend auf den 1. Januar 20
 
 10
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
 Art. 28
-1
 Die Genossenschaftsversammlung, in der jedes Mitglied stimmberech- III. Organisation
 tigt ist, bildet das oberste Organ. Sie wird vom Vorstand einberufen. Die
 Einberufung erfolgt nach Vorschrift der Statuten, jedenfalls sooft das Interesse der Genossenschaft es erfordert, überdies von Gesetzes wegen, wenn
@@ -595,6 +596,8 @@ Die Genossenschaftsversammlung hat von Gesetzes wegen das Recht,
 den Vorstand jederzeit abzuberufen, wenn ein wichtiger Grund vorliegt.
 3
 Der Vorstand hat nach den ihm zustehenden Befugnissen die Angelegenheiten der Genossenschaft zu besorgen und zu vertreten.
+1
+
 Art. 29
 1
 Zur Gültigkeit von Beschlüssen der Genossenschaftsversammlung und IV. Abstimdes Vorstandes ist von Gesetzes wegen erforderlich, dass soweit möglich mungen
@@ -621,7 +624,7 @@ und Benutzung sowie über die Veränderung, Verpfändung und Veräusserung des G
 Gesetzes wegen Zweidrittelmehrheit der Mitglieder beziehungsweise der
 Teilrechte erforderlich.
 
-1.01.2011
+1.07.2011
 
 11
 
@@ -677,7 +680,7 @@ AGS 2006, KA 3311, am 1. Januar 2007 in Kraft getreten.
 
 12
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
@@ -740,7 +743,7 @@ Kraft getreten
 5) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
 
 2011 in Kraft getreten
-1.01.2011
+1.07.2011
 
 13
 
@@ -810,7 +813,7 @@ Kraft getreten
 
 14
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
@@ -862,7 +865,7 @@ werden. Die Gebühren können dem Gesuchsteller überbunden werden,
 1) Fassung gemäss Volksbeschluss vom 12. März 2000; B vom 23. Februar 1999,
 
 57; GRP 1999/2000, 179 (1. Lesung), 417 (2. Lesung)
-1.01.2011
+1.07.2011
 
 15
 
@@ -921,19 +924,19 @@ gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 
 16
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
 Art. 51
-1 1)
 Der Kreisrat ist zuständig, die Stelle eines Amtsvormundes zu schaffen IV. Amtsvorund dessen Besoldung festzulegen. Er wählt auf Antrag der Vormund- mundschaft
 schaftsbehörde den Amtsvormund.
 2
 Zwei oder mehrere Kreise können eine Amtsvormundschaft gemeinsam
 führen. Näheres regeln die beteiligten Kreise.
+1 1)
 
 C.
 
@@ -971,7 +974,7 @@ in einem begründeten, anfechtbaren Entscheid mit.
 1) Fassung gemäss Volksbeschluss vom 12. März 2000; B vom 23. Februar 1999,
 
 57; GRP 1999/2000, 179 (1. Lesung), 417 (2. Lesung)
-1.01.2011
+1.07.2011
 
 17
 
@@ -1034,7 +1037,7 @@ holt er die von Gesetzes wegen notwendigen Gutachten der Sachverständigen ein (
 
 18
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
@@ -1077,7 +1080,7 @@ des Präsidenten und des Aktuars zu tragen.
 
 1) SR 272
 
-1.01.2011
+1.07.2011
 
 19
 
@@ -1147,15 +1150,14 @@ Im Übrigen gelten die Bestimmungen für das Verfahren vor der Vormundschaftsbeh
 
 20
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
 Art. 63
-1 1)
-Der Entscheid ist schriftlich zu begründen und mit einer Rechtsmittel- c) Entscheid
+1)Der Entscheid ist schriftlich zu begründen und mit einer Rechtsmittel- c) Entscheid
 belehrung zu versehen. Wenn das Bezirksgericht die Erwägungen der Vormundschaftsbehörde teilt, genügt es, auf diese zu verweisen.
 2
 Wird die Beschwerde abgewiesen, sind die Kosten des Verfahrens in der
@@ -1164,6 +1166,8 @@ durch grobfahrlässiges Verhalten unnötige Kosten verursacht hat.
 3
 Bedürftigen Personen können die Kosten ganz oder teilweise erlassen
 werden.
+1
+
 Art. 64
 1 2)
 Gegen Entscheide des Bezirksgerichts kann die Berufung gemäss Zi- III. Weiterzug an
@@ -1203,7 +1207,7 @@ Januar 2011 in Kraft getreten
 5) Aufgehoben gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1.
 
 Januar 2011 in Kraft getreten
-1.01.2011
+1.07.2011
 
 21
 
@@ -1274,7 +1278,7 @@ seine Heimatangehörigkeit gemäss Artikel 22 Absatz 3 hat.
 
 22
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
@@ -1333,7 +1337,7 @@ Erklärung das darüber aufgenommene Protokoll der für die Aufbewah1) Fassung g
 3) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
 
 2011 in Kraft getreten
-1.01.2011
+1.07.2011
 
 23
 
@@ -1387,21 +1391,22 @@ nicht endgültig.
 
 24
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
 Art. 76
-1 1)
-Der Bezirksgerichtspräsident ernennt einen Erbschaftsverwalter, der II. Öffentliches
+1)Der Bezirksgerichtspräsident ernennt einen Erbschaftsverwalter, der II. Öffentliches
 Inventar
 die Rechte und Pflichten eines Beistandes hat (Art. 419 Abs. 1).
 1. Ernennung und
 2
 Der Erbschaftsverwalter hat die Erbschaft bis zur Abgabe der Erklärung Aufgabe des Erbschaftsverwalters
 nach Artikel 588 zu verwalten.
+1
+
 Art. 77
 1 2)
 Der vom Bezirksgerichtspräsidenten beauftragte Notar entsiegelt die 2. Aufnahme des
@@ -1445,7 +1450,7 @@ Sicherstellungsbegehren der Miterben.
 3) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
 
 2011 in Kraft getreten
-1.01.2011
+1.07.2011
 
 25
 
@@ -1490,12 +1495,12 @@ IV. Erbschaftsverwalter und
 Willensvollstrecker
 
 Art. 83 4)
-1
 Erbschaftsverwalter und Willensvollstrecker unterstehen der Aufsicht
 des Bezirksgerichtspräsidenten.
 2
 Der Erbschaftsverwalter ist verpflichtet, die Beendigung seiner Tätigkeit
 dem Bezirksgerichtspräsidenten mitzuteilen.
+1
 
 C.
 I. Anrechnungswert von Grundstücken
@@ -1520,7 +1525,7 @@ Sinne von Artikel 618 nicht einigen, ist der Bezirksgerichtspräsident für
 
 26
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
@@ -1567,7 +1572,7 @@ und dergleichen.
 2) SR 272
 3) SR 210
 
-1.01.2011
+1.07.2011
 
 27
 
@@ -1634,7 +1639,7 @@ vom 6. Dezember 2004; BR 801.100; am 1. November 2005 in Kraft getreten
 
 28
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
@@ -1687,7 +1692,7 @@ ins Miteigentum der beiden Nachbarn über.
 4
 Schon bestehende Brandmauern kann der Nachbar für seinen Bau mitbenutzen, wenn sie an der Grenze stehen. Ausser dem Beitrag an die Erstellungskosten hat er die Hälfte des Wertes des Bodenstreifens, auf dem
 die Mauer steht, zu bezahlen, wodurch er Miteigentümer der Mauer wird.
-1.01.2011
+1.07.2011
 
 29
 
@@ -1742,7 +1747,7 @@ vom 6. Dezember 2004; BR 801.100; am 1. November 2005 in Kraft getreten
 
 30
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
@@ -1797,7 +1802,7 @@ vom 6. Dezember 2004; BR 801.100; am 1. November 2005 in Kraft getreten
 2) Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden
 
 vom 6. Dezember 2004; BR 801.100; am 1. November 2005 in Kraft getreten
-1.01.2011
+1.07.2011
 
 31
 
@@ -1855,7 +1860,7 @@ Art. 107
 Die üblichen Winterwege sollen, entgegenstehende Übungen oder Verträge vorbehalten, in der Regel nur bei Schlittbahn oder gefrorenem Boden benutzt werden. Wenn Dringlichkeit vorliegt und ein anderer geeigneter Weg nicht vorhanden ist, kann ausnahmsweise von Mitte Februar bis
 1. März auch über schneefreien und nicht gefrorenen Boden gefahren wer-
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
@@ -1895,11 +1900,14 @@ Art. 110
 Für die Vermarchung und Grenzbereinigung in der Grundbuchvermessung III. Vermarchung
 bei der Grundsind die eidgenössischen und kantonalen Vorschriften massgebend.
 buchvermessung
-Art. 111
+Art.
 1
-Zur Sicherung von Natur- und Kulturlandschaften, Naturdenkmälern und IV. Natur- und
-wertvollen Lebensräumen, zum Schutze von Heilquellen sowie zur Erhal- Heimatschutz
-tung von Kulturdenkmälern (Orts- und Strassenbildern, Baugruppen, Baudenkmälern sowie historischen Wegen und Stätten) und zur Bewahrung
+... 5)
+
+111
+IV. Öffentliche
+Archive 4)
+
 1) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
 
 2011 in Kraft getreten
@@ -1907,27 +1915,24 @@ tung von Kulturdenkmälern (Orts- und Strassenbildern, Baugruppen, Baudenkmäler
 
 2011 in Kraft getreten
 3) SR 272
+4) Fassung gemäss Art. 49 KNHG, BR 496.000; am 1. Mai 2011 in Kraft getreten
+5) Aufgehoben gemäss Art. 49 KNHG, BR 496.000; am 1. Mai 2011 in Kraft ge-
 
-1.01.2011
+treten
+1.07.2011
 
 33
 
 210.100
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-beweglicher Kulturgüter erlässt der Kanton die nötigen Vorschriften. Zuständig ist hiefür, abgesehen von den beiden folgenden Ausnahmen, der
-Grosse Rat. 1)
-2
-Die Regierung kann durch Verordnung die Veräusserung und die Ausfuhr
-von Gegenständen besonderer naturwissenschaftlicher, historischer oder
-kulturgeschichtlicher Bedeutung von Kunstgegenständen und historischem Schriftgut untersagen. Sie kann darin das Recht des Vorkaufs und
-der Enteignung zugunsten des Kantons, von Gemeinden und von Korporationen des öffentlichen Rechts vorsehen und ordnen.
-3
+... 1)
 Die Regierung kann auf dem Verordnungswege 2) die Verwaltung öffentlicher Archive regeln. Sie ist befugt, Massnahmen zu ergreifen, um die
 Archive von Gemeinden, Korporationen und öffentlich-rechtlichen Institutionen der Forschung zugänglich zu machen.
 4
-Für Enteignungen und enteignungsähnliche Eigentumsbeschränkungen
-gilt das kantonale Enteignungsgesetz. 3)
+... 3)
+2
+3
 
 E.
 I. Benutzung
@@ -1960,32 +1965,37 @@ oder Weilers oder eines grösseren Kreises von Anliegern bisher benutzt wurde un
 einem grösseren Umkreis unentbehrlich ist;
 3. wenn dadurch der Wasserstand oder Wasserlauf eines öffentlichen
 Gewässers in erheblicher Weise nachteilig beeinflusst wird;
-1) Vgl. Erlasse über Natur- und Heimatschutz, BR 496.100
+4. wenn die Ableitung über die Kantonsgrenze erfolgen soll.
+2
+Aus Gründen des öffentlichen Wohles kann die Regierung die Bewilligung verweigern oder an sichernde Bedingungen knüpfen.
+3
+Dieser Artikel findet vorbehältlich abweichender Bestimmungen des öffentlichen Rechts auch auf die öffentlichen Gewässer Anwendung.
+
+1) Aufgehoben gemäss Art. 49 KNHG, BR 496.000; am 1. Mai 2011 in Kraft ge-
+
+treten
 2) BR 490.150
-3) BR 803.100
+3) Aufgehoben gemäss Art. 49 KNHG, BR 496.000; am 1. Mai 2011 in Kraft ge-
+
+treten
 
 34
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
-4. wenn die Ableitung über die Kantonsgrenze erfolgen soll.
-Aus Gründen des öffentlichen Wohles kann die Regierung die Bewilligung verweigern oder an sichernde Bedingungen knüpfen.
-3
-Dieser Artikel findet vorbehältlich abweichender Bestimmungen des öffentlichen Rechts auch auf die öffentlichen Gewässer Anwendung.
-2
-
 Art. 114
-1
 Bäche, die nachweislich im Privateigentum stehen, gehören den Eigen- III. Private Bäche
 tümern der Grundstücke, welche sie berühren. Kein Eigentümer darf ihren
 Lauf zum Nachteil eines anderen Mitberechtigten verändern. Die Eigentümer sind verpflichtet, überschüssiges Wasser an Eigentümer anderer
 Grundstücke abzugeben, soweit es zu deren Bewirtschaftung, insbesondere auch Bewässerung, notwendig ist.
 2
 Bestehende, davon abweichende Rechtsverhältnisse bleiben vorbehalten.
+1
+
 Art. 115
 1
 Die Eigentümer von Heilquellen dürfen diese weder willkürlich verder- IV. Heilquellen
@@ -2002,12 +2012,12 @@ Der Boden, der durch eine Gewässerkorrektion gewonnen worden ist, fällt I. Dur
 in das Eigentum desjenigen Gemeinwesens, das die Korrektion durchge- tion
 Boden
 führt hat (Art. 659).
-Art. 117
-Werden herrenlose Naturkörper oder Altertümer von erheblichem wissen- II. Herrenlose
+Art. 117 1)
+Die Zuweisung herrenloser Naturkörper oder Altertümer von erheblichem II. Herrenlose
 und
-schaftlichem Wert aufgefunden, entscheidet die Regierung über deren Zu- Naturkörper
+wissenschaftlichem Wert richtet sich nach den Bestimmungen des Naturkörper
 Altertümer
-weisung (Art. 724).
+Kantonalen Natur- und Heimatschutzgesetzes (Artikel 724).
 Art. 118
 Boden, der keinen anderen Eigentümer hat, gehört der politischen Ge- III. Herrenloser
 Boden
@@ -2021,21 +2031,24 @@ Sachen.
 2
 Sie sind als Eigentum der politischen Gemeinde anzusehen, vorbehalten
 die dem Staate gehörenden Strassen.
-1.01.2011
+3
+Den Flüssen und Bächen sind Quellen von solcher Mächtigkeit, dass ihr
+Abfluss von Anfang an den Charakter eines Baches oder Flusses hat,
+gleichgestellt.
+
+1) Fassung gemäss Art. 49 KNHG, BR 496.000; am 1. Mai 2011 in Kraft getreten
+
+1.07.2011
 
 35
 
 210.100
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-Den Flüssen und Bächen sind Quellen von solcher Mächtigkeit, dass ihr
-Abfluss von Anfang an den Charakter eines Baches oder Flusses hat,
-gleichgestellt.
-4
 Wenn Gewässer oder Strassen das Gebiet von zwei Gemeinden trennen,
 wird vermutet, ihre Mitte bilde die Grenze zwischen dem Gebiet und dem
 Eigentum der beiden Gemeinden.
-3
+4
 
 2. Gemeingebrauch und Sondernutzung
 
@@ -2087,14 +2100,13 @@ Vorbehalten bleiben die Bestimmungen der Forstgesetzgebung betreffend Ablösung 
 
 36
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
 Art. 124
-1
 Wenn eine Gemeinde oder Genossenschaft auf Boden einer anderen Ge- 3. Ablösung
 meinde oder Genossenschaft ein Weidrecht hat, ist die berechtigte Korpo- gegen
 Bodenabtretung
@@ -2104,6 +2116,8 @@ abgetreten wird.
 2
 Denselben Anspruch haben auch private Alpeigentümer, welche für ihr
 Vieh einer Schneeflucht bedürfen.
+1
+
 Art. 125
 Das Beholzungsrecht darf nur innert den von der Forstwirtschaft gebote- II. Beholzungsnen Schranken ausgeübt werden. Wird es infolge Misswirtschaft nötig, die recht
 1. Ausübung
@@ -2140,7 +2154,7 @@ wo besondere Gründe hiefür vorliegen, auch nur für einen Teil desselben
 1) Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
 2) Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
 
-1.01.2011
+1.07.2011
 
 37
 
@@ -2199,7 +2213,7 @@ AGS 2006, KA 3311, am 1. Januar 2007 in Kraft getreten.
 
 38
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
@@ -2253,7 +2267,7 @@ vom 6. Dezember 2004; BR 801.100; am 1. November 2005 in Kraft getreten
 6) Fassung gemäss Artikel 48 Ziffer 1 Gebäudeversicherungsgesetz; BR 850.100
 
 am 1. Januar 2011 in Kraft getreten.
-1.01.2011
+1.07.2011
 
 39
 
@@ -2307,7 +2321,7 @@ Die Regierung ist zuständig zum Erlass einer Verordnung über die Ausübung des
 
 40
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
@@ -2358,7 +2372,7 @@ und Soziales zuständig
 5) Einfügung gemäss Volksbeschluss vom 25. Juni 1995; B vom 15. November
 1994, 559; GRP 1994/95, 883
 6) SR 210
-1.01.2011
+1.07.2011
 
 41
 
@@ -2382,12 +2396,13 @@ Art. 140
 Die Regierung ist befugt, auf dem Verordnungswege die Gebühren für die
 Eintragungen in das Grundbuch und für die damit verbundenen Vermessungsarbeiten festzusetzen. 3) Die Grundbuchgebühren fallen dem Grundbuchkreis zu.
 Art. 141
-1
 Die Grundbuchanlage erfolgt nach politischen Gemeinden, auch wenn
 der Grundbuchkreis mehrere Gemeinden umfasst.
 2 4)
 Die Regierung ist befugt anzuordnen, in welcher Reihenfolge und innert welcher Frist die einzelnen Gemeinden die Vermessung durchzuführen und das Grundbuch einzurichten haben. Entscheide der Regierung
 sind endgültig.
+1
+
 Art. 142
 Die zivilrechtliche Haftung richtet sich nach Artikel 955 Absätze 1 und 2. 5)
 Art. 143
@@ -2420,7 +2435,7 @@ Januar 2011 in Kraft getreten
 
 42
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
@@ -2477,7 +2492,7 @@ Gütertrennung verlangen, wenn sie bei der gegen den Ehegatten durchgeführten B
 1) Aufgehoben gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1.
 
 Januar 2011 in Kraft getreten
-1.01.2011
+1.07.2011
 
 43
 
@@ -2539,7 +2554,7 @@ In Gemeinden, deren bisherige Formvorschriften mit oder ohne Ergänzung durch de
 
 44
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
@@ -2597,7 +2612,7 @@ Januar 2011 in Kraft getreten
 2) Einfügung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1.
 
 Januar 2011 in Kraft getreten
-1.01.2011
+1.07.2011
 
 45
 
@@ -2655,7 +2670,7 @@ Art. 160 Abs. 4 sowie Art. 161 und 162 aufgehoben.
 
 46
 
-1.01.2011
+1.07.2011
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 4.
@@ -2712,7 +2727,7 @@ b) Art. 56 Abs. 1 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 8);
 7) BR 130.100
 8) BR 210.100
 
-1.01.2011
+1.07.2011
 
 47
 
@@ -2744,4 +2759,4 @@ in Kraft gesetzt.
 
 48
 
-1.01.2011
+1.07.2011

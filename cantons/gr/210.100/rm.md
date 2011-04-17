@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49353/rm"
+version: "2011-04-18"
+source: "https://www.lexfind.ch/tolv/49357/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ vigur il 1. da schaner 2011
 7) abolì tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en vi-
 
 gur il 1. da schaner 2011
-1-1-2011
+1-7-2011
 
 1
 
@@ -115,7 +115,7 @@ federala davart il partenadi registrà da pèrs da la medema schlattaina, CUL
 
 2
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -167,7 +167,7 @@ federala davart il partenadi registrà da pèrs da la medema schlattaina, CUL
 als departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza da
 purtar plant sin nunvalaivladad da la lètg delegada a l'uffizi da fatgs da polizia e
 da dretg civil; entrà en vigur il 1. da schaner 2009
-1-1-2011
+1-7-2011
 
 3
 
@@ -226,7 +226,7 @@ vigur il 1. da schaner 2011
 
 4
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -287,7 +287,7 @@ il 1. da matg 2005
 7) abolì tenor l'art. 51 da la lescha davart il notariat, DG 210.300; entrà en vigur il
 1. da matg 2005
 8) CS 210
-1-1-2011
+1-7-2011
 
 5
 
@@ -353,7 +353,7 @@ d'october 2004; M dals 29 da zercladur 2004, 1027; PCG 2004/2005, 606; il termin
 
 6
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -404,7 +404,7 @@ vigur retroactivamain cun CR dal 1. da favrer 2005 per il 1. da schaner 2005
 2005, entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en
 vigur retroactivamain cun CR dal 1. da favrer 2005 per il 1. da schaner 2005
 4) CS 211.112.2
-1-1-2011
+1-7-2011
 
 7
 
@@ -469,7 +469,7 @@ PCG 2007/2008, 225; mess en vigur retroactivamain cun CR dals 5 da favrer
 
 8
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -531,7 +531,7 @@ cun CR dals 22 da matg 2007 per il 1. da fanadur 2007
 8) abolì tenor CCG dals 22 d'october 2007; M dals 26 da zercladur 2007, 355;
 PCG 2007/2008, 225; mess en vigur retroactivamain cun CR dals 5 da favrer
 2008 per il 1. da schaner 2008
-1-1-2011
+1-7-2011
 
 9
 
@@ -591,7 +591,7 @@ vigur il 1. da schaner 2011
 
 10
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -643,7 +643,7 @@ Ils commembers na pon betg pretender ina partiziun dals bains da l'associaziun.
 3
 L'associaziun sco tala ha il dretg da prender conclus davart l'administraziun ed il diever sco er davart la midada, l'impegnaziun e l'alienaziun dals
 
-1-1-2011
+1-7-2011
 
 11
 
@@ -704,7 +704,7 @@ tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
 
 12
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -765,7 +765,7 @@ vigur il 1. da schaner 2011
 5) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
 
 vigur il 1. da schaner 2011
-1-1-2011
+1-7-2011
 
 13
 
@@ -840,7 +840,7 @@ vigur il 1. da schaner 2011
 
 14
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -890,7 +890,7 @@ qualas lur servetschs vegnan duvrads.
 1) versiun tenor il conclus dal pievel dals 12 da mars 2000; M dals 23 da favrer
 
 1999, 57; PCG 1999/2000, 179 (emprima lectura), 417 (segunda lectura)
-1-1-2011
+1-7-2011
 
 15
 
@@ -953,7 +953,7 @@ per l'avugadia da famiglia.
 
 16
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -1013,7 +1013,7 @@ tras il medi
 1) versiun tenor il conclus dal pievel dals 12 da mars 2000; M dals 23 da favrer
 
 1999, 57; PCG 1999/2000, 179 (emprima lectura), 417 (segunda lectura)
-1-1-2011
+1-7-2011
 
 17
 
@@ -1080,7 +1080,7 @@ vigur il 1. da schaner 2011
 
 18
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -1140,7 +1140,7 @@ vigur il 1. da schaner 2011
 4) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
 
 vigur il 1. da schaner 2011
-1-1-2011
+1-7-2011
 
 19
 
@@ -1209,7 +1209,7 @@ vigur il 1. da schaner 2011
 
 20
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -1261,7 +1261,7 @@ gur il 1. da schaner 2011
 gur il 1. da schaner 2011
 5) DG 215.100
 
-1-1-2011
+1-7-2011
 
 21
 
@@ -1338,7 +1338,7 @@ vigur il 1. da schaner 2011
 
 22
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -1394,7 +1394,7 @@ vigur il 1. da schaner 2011
 2) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
 
 vigur il 1. da schaner 2011
-1-1-2011
+1-7-2011
 
 23
 
@@ -1467,7 +1467,7 @@ vigur il 1. da schaner 2011
 
 24
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -1518,7 +1518,7 @@ vigur il 1. da schaner 2011
 2) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
 
 vigur il 1. da schaner 2011
-1-1-2011
+1-7-2011
 
 25
 
@@ -1593,7 +1593,7 @@ vigur il 1. da schaner 2011
 
 26
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -1641,7 +1641,7 @@ fieu.
 
 1) CS 210
 
-1-1-2011
+1-7-2011
 
 27
 
@@ -1705,7 +1705,7 @@ Grischun dals 6 da december 2004, DG 801.100; entrà en vigur il 1. da november 
 
 28
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -1758,7 +1758,7 @@ en il terren. Sch'il vischin construescha vi dal nov mir, sto el pajar la contri
 2
 Sch'ina construcziun nova u sch'ina midada da construcziun pretenda
 quai, ha il construider il dretg da demolir il mir-spartafieu existent e da
-remplazzar quel tras in nov. El sto surpigliar sez ils custs e sto eventual1-1-2011
+remplazzar quel tras in nov. El sto surpigliar sez ils custs e sto eventual1-7-2011
 
 29
 
@@ -1778,6 +1778,8 @@ mirs-spartafieu communabels.
 
 X. Mirs
 da sustegn
+
+XI. Clasiras
 
 Art. 100
 1 1)
@@ -1799,27 +1801,29 @@ questa lescha è applitgabel confurm al senn.
 Per mirs da sustegn communabels valan ils medems princips areguard
 l'obligaziun da mantegniment ed areguard las midadas da construcziun
 sco per ils mirs-spartafieu (art. 99 da questa lescha).
+Art.
+... 2)
+
+101
+
+1
 
 1) versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il
 
 chantun Grischun dals 6 da december 2004, DG 801.100; entrada en vigur il
 1. da november 2005
+2) abolì tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun
+Grischun dals 6 da december 2004, DG 801.100; entrà en vigur il 1. da november 2005
 
 30
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
 210.100
 
-Art. 101
-1
-XI. Clasiras
 ... 1)
-2
-... 2)
-3
 Clasiras sco er plantas sin il cunfin da dus bains immobigliars vegnan
 consideradas en cas da dubi sco cumproprietad dals dus proprietaris.
 4
@@ -1829,6 +1833,9 @@ dal tuttafatg, appartegnian a quel, premess ch'il bain immobigliar cunfinant na 
 Da clasiras che separan bains immobigliars da vias, da plazzas publicas,
 da guauds e da pastgiras communablas vegn supponì ch'ellas appartegnian
 al bain immobigliar circumdà.
+2
+3
+
 Art. 102
 Sch'in rieven u sch'in foss separa dus bains immobigliars, vegn supponì XII. Rievens
 e foss
@@ -1858,27 +1865,25 @@ cunfinant e da volver là l'arader.
 Per far diever dal dretg da passadi per arar e per volver l'arader dastgan
 saivs da pastgira vegnir allontanadas, ston dentant vegnir restabilidas en
 moda equivalenta suenter l'arar.
+5
+Dal dretg na dastga betg vegnir fatg diever, sch'il bain immobigliar cunfinant è emplantà u cuvert cun pastg aut. Sche la racolta n'è betg anc fatga
+e sch'il possessur è en retard considerabel cun la racolta, po la suprastanza
+communala al fixar – sin dumonda – in termin per far la racolta. Sch'el
+n'observa betg quest termin, ha la suprastanza communala d'ordinar las
 1) abolì tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun
 
 Grischun dals 6 da december 2004, DG 801.100; entrà en vigur il 1. da november 2005
-2) abolì tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun
-Grischun dals 6 da december 2004, DG 801.100; entrà en vigur il 1. da november 2005
-1-1-2011
+1-7-2011
 
 31
 
 210.100
 
 Lescha introductiva tar il cudesch civil svizzer
-Dal dretg na dastga betg vegnir fatg diever, sch'il bain immobigliar cunfinant è emplantà u cuvert cun pastg aut. Sche la racolta n'è betg anc fatga
-e sch'il possessur è en retard considerabel cun la racolta, po la suprastanza
-communala al fixar – sin dumonda – in termin per far la racolta. Sch'el
-n'observa betg quest termin, ha la suprastanza communala d'ordinar las
 mesiras necessarias per far diever dal dretg da passadi per arar e per volver l'arader. Resalvadas restan las disposiziuns penalas da las ordinaziuns
 communalas funsilas.
 6
 Tgi che fa diever dal dretg da passadi per arar e per volver l'arader e violescha las disposiziuns da quest artitgel, sto remplazzar il donn chaschunà.
-5
 
 XV. Fastatgs
 
@@ -1926,7 +1931,7 @@ mars er sur terren senza naiv e betg schelà. Sch'i resulta qua tras in donn
 considerabel per il proprietari dal bain immobigliar, sto quest donn vegnir
 indemnisà.
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -1970,48 +1975,39 @@ ziun funsila èn decisivas las prescripziuns federalas e chantunalas.
 funsila
 Art. 111
 1
-Per segirar cuntradas natiralas e culturalas, monuments natirals e spazis IV. Protecziun
-la natira
-vitals prezius, per proteger funtaunas mineralas sco er per mantegnair mo- da
-e da la patria
-numents culturals (maletgs dal vitg e da las vias, gruppas d'edifizis, monuments architectonics, vias istoricas e lieus istorics) e per conservar bains
-culturals movibels relascha il chantun las prescripziuns necessarias. Cun
-excepziun dals dus suandants cas è il cussegl grond cumpetent da far
-quai. 4)
-
-1) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+IV. Archivs
+... 5 )
+publics 4 )
+2
+... 6 )
+3
+Tras in'ordinaziun 7 ) po la regenza reglar l'administraziun d'archivs publics. Ella è autorisada da prender mesiras per render accessibels ils ar1) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
 
 vigur il 1. da schaner 2011
 2) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
 
 vigur il 1. da schaner 2011
 3) CS 272
-4) cf. relaschs davart la protecziun da la natira e da la patria, DG 496.100
+4) versiun tenor l'art. 49 LNPGR, DG 496.000; entrà en vigur il 1. da matg 2011
+5) abolì tenor l'art. 49 LNPGR, DG 496.000; entrà en vigur il 1. da matg 2011
+6) abolì tenor l'art. 49 LNPGR, DG 496.000; entrà en vigur il 1. da matg 2011
+7) DG 490.150
 
-1-1-2011
+1-7-2011
 
 33
 
 210.100
 
 Lescha introductiva tar il cudesch civil svizzer
-Tras in'ordinaziun po la regenza scumandar l'alienaziun e l'export d'objects d'impurtanza scientific-natirala, istorica u istoric-culturala speziala,
-d'objects d'art e da documents istorics. En questa ordinaziun po ella prevair ed ordinar il dretg da la precumpra e da l'expropriaziun a favur dal
-chantun, da vischnancas e da corporaziuns da dretg public.
-3
-Tras in'ordinaziun 1) po la regenza reglar l'administraziun d'archivs publics. Ella è autorisada da prender mesiras per render accessibels ils archivs da vischnancas, da corporaziuns e d'instituziuns da dretg public a la
+chivs da vischnancas, da corporaziuns e d'instituziuns da dretg public a la
 perscrutaziun.
 4
-Per expropriaziuns e per restricziuns da la proprietad sumegliantas a l'expropriaziun vala la lescha d'expropriaziun dal chantun Grischun 2).
-2
+... 1 )
 
 E.
 I. Utilisaziun
 da bigls esters
-
-II. Deviaziun da
-funtaunas, d'autras auas privatas
-e d'aua sutterrana
 
 Bigls, funtaunas ed aua sutterrana
 
@@ -2038,28 +2034,36 @@ Per motivs dal bainstar public po la regenza refusar la permissiun u la
 colliar cun cundiziuns da segirezza.
 3
 Cun resalva da disposiziuns divergentas dal dretg public vegn quest artitgel applitgà er per las auas publicas.
+
+II. Deviaziun da
+funtaunas, d'autras auas privatas
+e d'aua sutterrana
+
 1
 
-1) DG 490.150
-2) DG 803.100
+III. Auals privats
 
-34
-
-1-1-2011
-
-Lescha introductiva tar il cudesch civil svizzer
-
-210.100
+1
 
 Art. 114
-1
-Auals che sa chattan cumprovadamain en proprietad privata, appartegnan III. Auals privats
+Auals che sa chattan cumprovadamain en proprietad privata, appartegnan
 als proprietaris dals bains immobigliars ch'els tangheschan. Nagins proprietaris na dastgan midar lur curs en disfavur d'in auter cumproprietari.
 Ils proprietaris èn obligads da ceder l'aua danvanz a proprietaris d'auters
 bains immobigliars, uschenavant che quai è necessari per la cultivaziun,
 en spezial er per sauar.
 2
 Relaziuns giuridicas existentas divergentas restan resalvadas.
+
+1) abolì tenor l'art. 49 LNPGR, DG 496.000; entrà en vigur il 1. da matg 2011
+
+34
+
+1-7-2011
+
+Lescha introductiva tar il cudesch civil svizzer
+
+210.100
+
 Art. 115
 1
 Ils proprietaris da funtaunas mineralas na dastgan ni ruinar quellas arbi- IV. Funtaunas
@@ -2076,10 +2080,11 @@ Art. 116
 Il terren ch'è vegnì gudagnà tras ina correcziun da las auas daventa pro- I. Terren gudagnà
 tras correcziun
 prietad da quella communitad che ha fatg la correcziun (art. 659).
-Art. 117
-Sch'i vegnan chattads objects natirals ed antiquitads d'ina valur scientifica II. Objects natirals ed antiquitads
-considerabla, decida la regenza davart lur attribuziun (art. 724).
+Art. 117 1 )
+L'attribuziun d'objects natirals u d'antiquitads senza patrun d'ina valur II. Objects natied antiquitads
+scientifica considerabla sa drizza tenor las disposiziuns da la lescha chan- rals
 senza patrun
+tunala davart la protecziun da la natira e da la patria (art. 724).
 Art. 118
 Terren che n'ha nagins auters proprietaris appartegna a la vischnanca poli- III. Terren
 senza patrun
@@ -2098,30 +2103,31 @@ Funtaunas cun ina tala dimensiun, che lur deflussiun ha dal cumenzament davent i
 ils flums ed ils auals.
 4
 Sche auas u sche vias separan il territori da duas vischnancas, vegn supponì che lur la lingia da mez furmia il cunfin tranter il territori e la proprietad da las duas vischnancas.
+Art. 120
+1
+Chaussas ch'èn destinadas al diever general po mintgin utilisar libramain 2. diever general
+ed utilisaziun
+en il rom da las prescripziuns existentas.
+speziala
+2
+Uschè ditg che questas chaussas servan al diever general, pon dretgs
+d'utilisaziun speziala visavi la communitad vegnir acquistads vi da quellas
+mo tras concessiun. L'appropriaziun u l'acquist tras giudida è exclus.
 
-1-1-2011
+1) versiun tenor l'art. 49 LNPGR, DG 496.000; entrà en vigur il 1. da matg 2011
+
+1-7-2011
 
 35
 
 210.100
 
-2. diever general
-ed utilisaziun
-speziala
-
 V. Aua sutterrana
 
 Lescha introductiva tar il cudesch civil svizzer
 
-Art. 120
-1
-Chaussas ch'èn destinadas al diever general po mintgin utilisar libramain
-en il rom da las prescripziuns existentas.
-2
-Uschè ditg che questas chaussas servan al diever general, pon dretgs
-d'utilisaziun speziala visavi la communitad vegnir acquistads vi da quellas
-mo tras concessiun. L'appropriaziun u l'acquist tras giudida è exclus.
 Art. 121
+1
 Las auas sutterranas èn auas publicas, sch'ellas sa chattan – sin basa da
 lur extensiun territoriala, da la dimensiun, da l'impurtanza per la bilantscha d'aua e da la mancanza da relaziun cun in bain immobigliar u cun in
 cumplex da bains immobigliars – medemamain sco las auas sur terra ordaifer la sfera dal dretg privat.
@@ -2130,7 +2136,6 @@ Igl è permess senza concessiun da retrair aua or da talas auas, numnadamain fin
 minuta per il basegn chasan ed industrial.
 3
 Resalvadas restan las prescripziuns davart la protecziun da las auas.
-1
 
 G.
 I. Dretgs da
@@ -2143,6 +2148,10 @@ cumprar liber
 3. cumprar liber
 cunter cessiun
 da terren
+
+II. Dretg
+da far laina
+1. diever
 
 Servituts vi da bains immobigliars e pasculaziun cumina
 
@@ -2164,30 +2173,26 @@ Art. 124
 Sch'ina vischnanca u sch'ina associaziun ha in dretg da pasculaziun sin il
 terren d'ina autra vischnanca u d'ina autra associaziun, è la corporaziun
 autorisada obligada da tolerar mo alura ch'il terren vegnia cumprà liber,
-1
-
-1) vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e
-
-l'art. 17 OECG tar la LCG, DG 920.110
-
-36
-
-1-1-2011
-
-Lescha introductiva tar il cudesch civil svizzer
-
-210.100
-
 sch'i vegn cedì ad ella en proprietad ina part dal terren engrevgià che
 correspunda al dretg da pasculaziun.
 2
 Il medem dretg han er proprietaris privats dad alps, ils quals basegnan
 ina guntgida per lur muvel en cas da naiv.
+1
+
 Art. 125
-Dal dretg da far laina dastga mo vegnir fatg diever entaifer ils limits ordi- II. Dretg
-far laina
-nads da l'economia forestala. Sch'igl è necessari da restrenscher considera- da
-1. diever
+Dal dretg da far laina dastga mo vegnir fatg diever entaifer ils limits ordinads da l'economia forestala. Sch'igl è necessari da restrenscher considera1) vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e
+
+l'art. 17 OECG tar la LCG, DG 920.110
+
+36
+
+1-7-2011
+
+Lescha introductiva tar il cudesch civil svizzer
+
+210.100
+
 blamain l'utilisaziun da laina pervia da nauscha economia, sto la part
 culpaivla – tut tenor las circumstanzas – ubain renunziar a l'utilisaziun da
 laina fin ch'il donnegià po far diever senza restricziuns da ses dretg, ubain
@@ -2220,19 +2225,6 @@ Igl è garantì da cumprar liber la pasculaziun cumina sin bains immobigliars pr
 Mintga vischnanca po concluder da cumprar liber la pasculaziun cumina
 per ses territori u, nua ch'igl èn avant maun motivs spezials, er mo per ina
 part da quel. Uschè ditg ch'il cumprar liber n'è betg succedì en general, èsi
-1) vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e
-
-l'art. 17 OECG tar la LCG, DG 920.110
-2) vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e
-
-l'art. 17 OECG tar la LCG, DG 920.110
-1-1-2011
-
-37
-
-210.100
-
-Lescha introductiva tar il cudesch civil svizzer
 chaussa da quels che han cumprà liber da proteger lur bains immobigliars
 distgargiads cunter la pasculaziun cumina tras clasiras u tras pertgirar.
 4
@@ -2241,6 +2233,19 @@ cun quella part da lur muvel, la quala correspunda a la reducziun dal terren sut
 5 1)
 En vischnancas, en las qualas la pasculaziun cumina serva al bainstar
 general, po ella vegnir introducida cun la permissiun da la regenza, sche
+1) vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e
+
+l'art. 17 OECG tar la LCG, DG 920.110
+2) vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e
+
+l'art. 17 OECG tar la LCG, DG 920.110
+1-7-2011
+
+37
+
+210.100
+
+Lescha introductiva tar il cudesch civil svizzer
 ella ed uschenavant ch'ella n'è betg vegnida abolida u dismessa cun cumprar liber. La decisiun da la regenza è definitiva. L'introducziun po mo vegnir concludida cun il consentiment da dus terzs da tut ils proprietaris da
 bains immobigliars, als quals appartegnan almain dus terzs dal terren suttamess a la pasculaziun cumina.
 
@@ -2274,6 +2279,12 @@ Art. 131
 In dretg da pegn legal exista:
 1. per las taglias sin l'augment da valur, sin midada da maun e sin immobiglias dal chantun, da vischnancas e d'autras corporaziuns da
 dretg public che crodan sin ils bains immobigliars;
+2. 4)per ils custs da l'execuziun d'uffizi da la vischnanca e dal chantun
+tenor l'artitgel 73 alinea 3, tenor l'artitgel 79 alinea 4, tenor l'artitgel
+84 alinea 3 e tenor l'artitgel 94 alinea 3 da la lescha davart la planisaziun dal territori per il chantun Grischun 5).
+2
+In dretg da pegn che ha la preferenza vers tut ils auters dretgs da pegn
+exista:
 
 1) versiun
 
@@ -2281,33 +2292,34 @@ tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3311; entrà en vigur il 1. da schaner 2007
 2) CS 210
 3) versiun tenor l'art. 184 al. 5 da la lescha da taglia; DG 720.000
+4) versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il
+chantun Grischun dals 6 da december 2004, DG 801.100; entrada en vigur il
+1. da november 2005
+5) DG 801.100
 
 38
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
-210.100
-
-1)per ils custs da l'execuziun d'uffizi da la vischnanca e dal chantun
-tenor l'artitgel 73 alinea 3, tenor l'artitgel 79 alinea 4, tenor l'artitgel
-84 alinea 3 e tenor l'artitgel 94 alinea 3 da la lescha davart la planisaziun dal territori per il chantun Grischun 2).
-2
-In dretg da pegn che ha la preferenza vers tut ils auters dretgs da pegn
-exista:
-1. 3)per las premias da l'institut d'assicuranza d'edifizis che vegnan
-debitadas dal proprietari dal bain immobigliar;
-2. 4)per las contribuziuns ad interpresas publicas (correcziuns da flums,
-rempars da torrents, stabiliments da traffic, provediments d'aua, chanalisaziuns, stabiliments electrics, planisaziuns da quartier, regruppaments dal terren da construcziun e.u.v.) che crodan sin immobiglias e
-sin edifizis, exceptà las taxas periodicas da diever.
-3. per las contribuziuns che vegnan debitadas dal proprietari dal bain
-immobigliar tenor l'artitgel 33 da la lescha da meglieraziun 5).
-
+1.
 2.
 
+3.
+
+210.100
+
+1)per las premias da l'institut d'assicuranza d'edifizis che vegnan
+debitadas dal proprietari dal bain immobigliar;
+2)per las contribuziuns ad interpresas publicas (correcziuns da flums,
+rempars da torrents, stabiliments da traffic, provediments d'aua, chanalisaziuns, stabiliments electrics, planisaziuns da quartier, regruppaments dal terren da construcziun e.u.v.) che crodan sin immobiglias e
+sin edifizis, exceptà las taxas periodicas da diever.
+per las contribuziuns che vegnan debitadas dal proprietari dal bain
+immobigliar tenor l'artitgel 33 da la lescha da meglieraziun 3).
+
 Art. 132
-6)Il dretg da pegn legal sa constituescha cun la pretensiun da dretg pu- 3. constituziun
+4)Il dretg da pegn legal sa constituescha cun la pretensiun da dretg pu- 3. constituziun
 blic, va dentant a fin, sch'el na vegn betg inscrit en il register funsil entai- e durada
 fer 2 onns dapi che la scadenza è succedida. Per l'augment da valur che
 vegn eruì cun la taglia sin las entradas, cun la taglia sin il gudogn u cun la
@@ -2323,37 +2335,9 @@ Dretgs da pegn che n'èn betg anc inscrits, perdan lur vigur suenter la scadenza
 che ha constituì la pretensiun.
 1
 
-1) versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il
-
-chantun Grischun dals 6 da december 2004, DG 801.100; entrada en vigur il
-1. da november 2005
-2) DG 801.100
-3) versiun tenor il conclus dal pievel dals 26 da november 2000; M dals 14 da december 1999, 413; PCG 1999/2000, 939
-4) versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il
-chantun Grischun dals 6 da december 2004, DG 801.100; entrada en vigur il
-1. da november 2005
-5) DG 915.100
-6) versiun tenor l'art. 48 cifra 1 da la lescha davart l'assicuranza d'edifizis, DG
-850.100; entrà en vigur il 1. da schaner 2011
-1-1-2011
-
-39
-
-210.100
-
-4. procedura
-
-5. extincziun en
-il register funsil
-
-I. Ordinaziun
-executiva
-
-Lescha introductiva tar il cudesch civil svizzer
-
 Art. 133
 1
-Tgi che fa valair in dretg da pegn legal u vul impedir sia finiziun tras
+Tgi che fa valair in dretg da pegn legal u vul impedir sia finiziun tras 4. procedura
 l'inscripziun en il register funsil, sto relaschar ina disposiziun contestabla
 davart il dretg da pegn.
 2
@@ -2361,13 +2345,37 @@ Questa disposiziun sto vegnir motivada curtamain e sto inditgar en spezial il pr
 pegn inclusiv ils tschains ed ils custs, il debitur da la pretensiun da dretg
 public, la basa da calculaziun da la pretensiun e sto cuntegnair ina indicaziun dals meds legals; eventualmain sto vegnir ordinada l'inscripziun en il
 register funsil.
-3
+1) versiun tenor il conclus dal pievel dals 26 da november 2000; M dals 14 da de-
+
+cember 1999, 413; PCG 1999/2000, 939
+2) versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il
+
+chantun Grischun dals 6 da december 2004, DG 801.100; entrada en vigur il
+1. da november 2005
+3) DG 915.100
+4) versiun tenor l'art. 48 cifra 1 da la lescha davart l'assicuranza d'edifizis, DG
+850.100; entrà en vigur il 1. da schaner 2011
+1-7-2011
+
+39
+
+210.100
+
+Lescha introductiva tar il cudesch civil svizzer
 L'autorisà po ordinar la prenotaziun d'ina inscripziun provisorica en il register funsil avant che tadlar las persunas pertutgadas. En quest cas sto la
 disposiziun davart il dretg da pegn vegnir relaschada entaifer in termin da
 scadenza da 60 dis dapi l'inscripziun provisorica.
 4
 La disposiziun davart il dretg da pegn è suttamessa a las medemas pussaivladads da protesta e da contestaziun sco la pretensiun segirada. Al proprietari dal pegn che n'è betg identic cun il debitur sto, uschenavant che
 quai è necessari, vegnir dà invista da las actas.
+3
+
+5. extincziun en
+il register funsil
+
+I. Ordinaziun
+executiva
+
 Art. 134
 La prenotaziun e l'inscripziun dal dretg da pegn vegnan extinguidas tras
 la permissiun da l'autorisà u sin ordinaziun dal derschader.
@@ -2391,6 +2399,20 @@ Il cussegl grond è cumpetent per relaschar in'ordinaziun davart l'impegnaziun d
 2
 La regenza è cumpetenta per relaschar in'ordinaziun davart l'execuziun
 da las professiuns d'emprestader cunter pegn e da vendider da rauba veglia. 3)
+
+K.
+I. Circuls da
+register funsil
+
+Register funsil
+
+Art. 137
+1
+Mintga vischnanca furma in circul da register funsil; cun il consentiment
+da la regenza pon duas u pliras vischnancas dentant s'unir ad in circul da
+register funsil.
+2
+La regenza ha la cumpetenza d'unir pliras vischnancas ad in circul da register funsil tenor ils basegns da l'administraziun dal register funsil.
 1) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 
 131 al. 1 cifra 1
@@ -2399,25 +2421,16 @@ da las professiuns d'emprestader cunter pegn e da vendider da rauba veglia. 3)
 
 40
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
-K.
+3
 
 210.100
 
-Register funsil
+1)Las decisiuns da la regenza tenor ils alineas 1 e 2 èn definitivas.
 
-Art. 137
-1
-Mintga vischnanca furma in circul da register funsil; cun il consentiment I. Circuls da
-da la regenza pon duas u pliras vischnancas dentant s'unir ad in circul da register funsil
-register funsil.
-2
-La regenza ha la cumpetenza d'unir pliras vischnancas ad in circul da register funsil tenor ils basegns da l'administraziun dal register funsil.
-3 1)
-Las decisiuns da la regenza tenor ils alineas 1 e 2 èn definitivas.
 Art. 138
 1
 L'administratur dal register funsil ed ils substituts necessaris vegnan ele- II. Administratur
@@ -2427,18 +2440,21 @@ gids tras il circul da register funsil per ina perioda d'uffizi da 6 onns.
 Sco administraturs dal register funsil pon vegnir elegidas mo persunas
 ch'èn en possess d'in attest da qualificaziun emess u renconuschì da la regenza. En cas motivads po ella permetter excepziuns. La decisiun da la regenza è definitiva.
 Art. 139 3)
+1
 La surveglianza dal register funsil è chaussa dal departament designà da III. Surveglianza
 la regenza 4).
 2
 L'autoritad da surveglianza suttametta la gestiun dals uffizis dal register
 funsil ad ina inspecziun regulara, prenda las mesiras adattadas per impedir
 e per eliminar stadis incunvegnents u cuntraris a l'urden e chastia violaziuns da l'obligaziun d'uffizi dals funcziunaris e dals emploiads dal register funsil.
-1
-
 Art. 139a 5)
 Cunter disposiziuns da l'administratur dal register funsil e cunter sia ge- IV. Recurs da
 stiun po vegnir fatg recurs da register funsil tenor l'artitgel 956 alinea 2 register funsil
 CCS 6) tar l'autoritad da surveglianza.
+2 7)
+Cunter la decisiun da l'autoritad da surveglianza po vegnir fatg recurs
+da register funsil entaifer 30 dis tar la dretgira chantunala. La procedura sa
+drizza tenor il cudesch da procedura civila 8).
 1
 
 1) integraziun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
@@ -2452,22 +2468,24 @@ november 1994, 559; PCG 1994/95, 883
 5) integraziun tenor il conclus dal pievel dals 25 da zercladur 1995; M dals 15 da
 november 1994, 559; PCG 1994/95, 883
 6) CS 210
+7) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+vigur il 1. da schaner 2011
+8) CS 272
 2) versiun
 
-1-1-2011
+1-7-2011
 
 41
 
 210.100
 
 Lescha introductiva tar il cudesch civil svizzer
-1)Cunter la decisiun da l'autoritad da surveglianza po vegnir fatg recurs
-da register funsil entaifer 30 dis tar la dretgira chantunala. La procedura sa
-drizza tenor il cudesch da procedura civila 2).
-
-2
 
 V. Taxas
+
+Art. 140
+La regenza è autorisada da fixar tras in'ordinaziun las taxas per las inscripziuns en il register funsil e per las lavurs da mesiraziun correspundentas 1).
+Las taxas dal register funsil tutgan al circul da register funsil.
 
 VI. Indriz dal
 register funsil
@@ -2476,52 +2494,46 @@ VII. Responsabladad
 
 VIII. Disposiziuns executivas
 
-Art. 140
-La regenza è autorisada da fixar tras in'ordinaziun las taxas per las inscripziuns en il register funsil e per las lavurs da mesiraziun correspundentas 3).
-Las taxas dal register funsil tutgan al circul da register funsil.
 Art. 141
 1
 L'indriz dal register funsil succeda tenor vischnancas politicas, er sch'il
 circul da register funsil cumpiglia pliras vischnancas.
-2 4)
+2 2)
 La regenza è autorisada d'ordinar, en tge successiun ed entaifer tge tertermin che las singulas vischnancas ston far la mesiraziun ed endrizzar il
 register funsil. Las decisiuns da la regenza èn definitivas.
 Art. 142
-La responsabladad da dretg civil sa drizza tenor l'artitgel 955 alineas 1 e 2 5).
-e 2 5).
+La responsabladad da dretg civil sa drizza tenor l'artitgel 955 alineas 1 e 2 3).
+e 2 3).
 Art. 143
 Il cussegl grond relascha in'ordinaziun executiva davart il register
-funsil 6).
+funsil 4).
 
 5.
 
-... 7)
+... 5)
 
 A.
 
-... 8)
+... 6)
 
 Art.
 
-144 – 148 1)
+144 – 148 7)
 
-1) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-
-vigur il 1. da schaner 2011
-2) CS 272
-3) ordinaziun davart las taxas dals uffizis dal register funsil, DG 217.200
-4) versiun
+1) ordinaziun davart las taxas dals uffizis dal register funsil, DG 217.200
+2) versiun
 
 tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3312; entrà en vigur il 1. da schaner 2007
-5) CS 210
-6) DG 217.100
+3) CS 210
+4) DG 217.100
+5) abolì tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en vigur il 1. da schaner 2011
+6) abolì tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en vigur il 1. da schaner 2011
 7) abolì tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en vigur il 1. da schaner 2011
-8) abolì tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en vigur il 1. da schaner 2011
 
 42
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -2572,7 +2584,7 @@ sin proposta
 dretg matrimonial dals 5 d'october 1984 sut il stadi da l'uniun dals bains bains
 dals crediturs
 pon pretender tar il president da la dretgira districtuala l'ordinaziun da la
-separaziun dals bains, sch'els han gì perditas tar la scussiun sin sequestraziun fatga cunter il consort (art. 115 e 149 LSC 2)).
+separaziun dals bains, sch'els han gì perditas tar la scussiun sin sequestraziun fatga cunter il consort (art. 115 e 149 LSC 1)).
 Art. 152
 1
 La consorta che viva suenter l'entrada en vigur dal nov dretg matrimonial 3. segirada dal
@@ -2581,20 +2593,16 @@ dals 5 d'october 1984 sut il stadi da l'uniun dals bains po pretender tar il bai
 appurtà tar l'uniun
 president da la dretgira districtuala l'ordinaziun da la segirada da ses bain dals bains
 appurtà en la lètg, sch'il consort refusa ina tala segirada.
-1) abolì tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en vi-
+2
+I valan las disposiziuns davart la procedura per proteger la lètg.
 
-gur il 1. da schaner 2011
-2) CS 281.1
+1) CS 281.1
 
-1-1-2011
+1-7-2011
 
 43
 
 210.100
-
-Lescha introductiva tar il cudesch civil svizzer
-
-2
 
 4. aboliziun da la
 cuminanza dals
@@ -2602,7 +2610,7 @@ bains cuntinuada
 sin dumonda dals
 crediturs
 
-I valan las disposiziuns davart la procedura per proteger la lètg.
+Lescha introductiva tar il cudesch civil svizzer
 
 Art. 153
 Sch'il consort survivent viva suenter l'entrada en vigur dal nov dretg matrimonial dals 5 d'october 1984 cun ils uffants communabels sut ina cuminanza dals bains cuntinuada, pon ils crediturs che han gì perditas tar la
@@ -2623,16 +2631,6 @@ d'indrizs existents
 d'immobiglias
 e da servituts
 
-3. effect da
-register funsil
-a) tenor l'art. 46
-dal titel final
-
-b) tenor l'art. 48
-dal titel final
-
-44
-
 Dretgs reals
 
 Art. 154
@@ -2651,18 +2649,32 @@ Art. 156
 Las ulteriuras vischnancas duain far registers d'immobiglias e da servituts
 u, nua che tals existan gia, reveder quels ed endrizzar il register funsil sin
 basa da quels sco er a maun dals protocols da pegn.
+
+3. effect da
+register funsil
+a) tenor l'art. 46
+dal titel final
+
 Art. 157
 En las vischnancas, en las qualas las prescripziuns formalas – cun u senza
 cumplettaziun – vegnan decleradas dal cussegl federal en il senn da l'artitgel 46 dal titel final sco suffizientas, survegnan questas furmas il cumplain effect da register funsil.
+
+b) tenor l'art. 48
+dal titel final
+
 Art. 158
 Uschè ditg ch'ina vischnanca n'ha ni endrizzà il register funsil tenor ils artitgels 155 u 156 da questa lescha ni creà ina cumpensaziun en il senn da
-1-1-2011
+l'artitgel 157 da questa lescha, han ses registers d'immobiglias e da servi-
+
+44
+
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
 
 210.100
 
-l'artitgel 157 da questa lescha, han ses registers d'immobiglias e da servituts u ses protocols da cumpra e da pegn l'effect da register funsil, dentant
+tuts u ses protocols da cumpra e da pegn l'effect da register funsil, dentant
 betg a favur da terzas persunas da buna fai (art. 48 al. 3 dal titel final).
 Art. 159
 La regenza relascha las disposiziuns executivas necessarias.
@@ -2711,14 +2723,16 @@ DISPOSIZIUNS FINALAS
 Art. 161
 Suenter ch'il pievel ha acceptà questa lescha, fixescha la regenza la data I. Entrada
 en vigur
-da l'entrada en vigur 1).
+da l'entrada en vigur 3).
 1) integraziun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà
 
 en vigur il 1. da schaner 2011
 2) integraziun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà
 
 en vigur il 1. da schaner 2011
-1-1-2011
+3) messa en vigur cun CR dals 27 da zercladur 1994 per il 1. d'october 1994
+
+1-7-2011
 
 45
 
@@ -2734,20 +2748,20 @@ Lescha introductiva tar il cudesch civil svizzer
 
 Art. 162
 1
-Cun questa data vegnan abolids ils relaschs che cuntradin a questa lescha, en spezial la LItCCS dals 5 da mars 1944 2).
+Cun questa data vegnan abolids ils relaschs che cuntradin a questa lescha, en spezial la LItCCS dals 5 da mars 1944 1).
 2
 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas
 tras questa lescha, vegnan applitgadas las disposiziuns correspundentas da
 questa lescha u las ordinaziuns ch'èn vegnidas relaschadas en quest connex.
 Art. 163
 Las leschas qua sutvart vegnan adattadas a la lescha introductiva tar il cudesch civil svizzer e midadas sco suonda:
-1. ... 3)
+1. ... 2)
 2. Procedura civila dal chantun Grischun (PC) dal 1. da december
-1985 4)
+1985 3)
 Art. 139
 titel: IV. Procedura tar la giurisdicziun voluntara
 stritgà la segunda frasa
-3. Lescha da taglia per il chantun Grischun dals 8 da zercladur 1986 5)
+3. Lescha da taglia per il chantun Grischun dals 8 da zercladur 1986 4)
 Art. 160 al. 1
 Per las taglias sin l'augment da valur da bains immobigliars exista in dretg da pegn legal tenor ils artitgels 130 ss. LItCCS.
 Art. 160 al. 2
@@ -2760,22 +2774,25 @@ Art. 160 al. 3
 Las partidas ston vegnir fatgas attentas al dretg da pegn tenor las
 disposiziuns da l'ordinaziun executiva.
 abolì l'art. 160 al. 4 sco er ils art. 161 e 162
-
-1) messa en vigur cun CR dals 27 da zercladur 1994 per il 1. d'october 1994
-2) vDG 222; midadas (CUL) tenor il register da materias dal DG
-3) abolì tenor l'art. 17 cifra 1 da la lescha davart la responsabladad dal stadi, DG
+4. Lescha davart la planisaziun dal territori per il chantun Grischun en la
+versiun dals 6 da december 1987 5)
+Art. 60 al. 3
+Per ils custs da las mesiras substitutivas han la vischnanca ed il
+chantun in dretg da pegn legal tenor ils artitgels 130 ss. LItCCS
+vers il proprietari da bains immobigliars.
+1) vDG 222; midadas (CUL) tenor il register da materias dal DG
+2) abolì tenor l'art. 17 cifra 1 da la lescha davart la responsabladad dal stadi, DG
 
 170.050; entrà en vigur il 1. da matg 2007
-4) DG 320.000
-5) DG 720.000
+3) DG 320.000
+4) DG 720.000
+5) DG 801.100
 
 46
 
-1-1-2011
+1-7-2011
 
 Lescha introductiva tar il cudesch civil svizzer
-4.
-
 5.
 
 6.
@@ -2788,14 +2805,8 @@ Lescha introductiva tar il cudesch civil svizzer
 
 210.100
 
-Lescha davart la planisaziun dal territori per il chantun Grischun en la
-versiun dals 6 da december 1987 1)
-Art. 60 al. 3
-Per ils custs da las mesiras substitutivas han la vischnanca ed il
-chantun in dretg da pegn legal tenor ils artitgels 130 ss. LItCCS
-vers il proprietari da bains immobigliars.
 Lescha da perimeter dal chantun Grischun dals 28 da settember
-1980 2)
+1980 1)
 Art. 8 al. 1
 Per las contribuziuns exista in dretg da pegn legal tenor ils artitgels 130 ss. LItCCS che ha la preferenza vers tut ils auters
 dretgs da pegn.
@@ -2803,55 +2814,53 @@ Art. 9
 Cunter disposiziuns tenor l'artitgel 7 alinea 3 po vegnir recurrì
 tar la dretgira administrativa entaifer 20 dis.
 Lescha davart l'assicuranza d'edifizis dal chantun Grischun dals 12
-d'avrigl 1970 3)
+d'avrigl 1970 2)
 Art. 23
 Per las premias exista vi da l'edifizi assicurà in dretg da pegn legal tenor ils artitgels 130 ss. LItCCS che ha la preferenza vers tut
 ils auters dretgs da pegn.
 Lescha davart l'indemnisaziun da donns elementars betg assicurabels
-(LIDE) dals 23 da settember 1984 4)
+(LIDE) dals 23 da settember 1984 3)
 Art. 21
 abolì
 Lescha introductiva tar la lescha federala dals 12 da zercladur 1951
-davart l'introducziun da la proprietad funsila purila 5)
+davart l'introducziun da la proprietad funsila purila 4)
 Art. 17
 abolì
-6)En las suandantas disposiziuns vegn l'expressiun «pussanza» remplazzada tras l'expressiun «tgira»:
-a) art. 13 al. 1 e 2, art. 32 al. 1 da la lescha davart l'acquist e la perdita dal dretg da burgais chantunal e communal 7);
-b) art. 56 al. 1 da la lescha introductiva tar il cudesch civil svizzer 8);
+5)En las suandantas disposiziuns vegn l'expressiun «pussanza» remplazzada tras l'expressiun «tgira»:
+a) art. 13 al. 1 e 2, art. 32 al. 1 da la lescha davart l'acquist e la perdita dal dretg da burgais chantunal e communal 6);
+b) art. 56 al. 1 da la lescha introductiva tar il cudesch civil svizzer 7);
+c) art. 24 cifra 2 da la procedura civila dal chantun Grischun 8);
+d) art. 35 al. 3 da la lescha davart la procedura penala 9);
+e) art. 17 al. 1 da la lescha davart las scolas popularas dal chantun
+Grischun 10)
 
-1) DG 801.100
-2) DG 803.200
-3) DG 830.100
-4) DG 835.100
-5) DG 910.100
-6) integraziun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 3
-7) DG 130.100
-8) DG 210.100
+1) DG 803.200
+2) DG 830.100
+3) DG 835.100
+4) DG 910.100
+5) integraziun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 3
+6) DG 130.100
+7) DG 210.100
+8) DG 320.000
+9) DG 350.000
+10) DG 421.000
 
-1-1-2011
+1-7-2011
 
 47
 
 210.100
 
 Lescha introductiva tar il cudesch civil svizzer
-art. 24 cifra 2 da la procedura civila dal chantun Grischun 1);
-art. 35 al. 3 da la lescha davart la procedura penala 2);
-art. 17 al. 1 da la lescha davart las scolas popularas dal chantun
-Grischun 3)
-4)
-10. Lescha da taglia per il chantun Grischun dals 8 da zercladur 1986
+
+10.
+
+1)Lescha da taglia per il chantun Grischun dals 8 da zercladur 1986
 Art. 123 al. 3
 La suprastanza communala da l'ultim lieu da domicil d'ina persuna u l'uffizi ch'ella ha designà fa immediatamain a savair ils
 mortoris ch'en vegnids annunziads ad ella u ad el a l'administraziun chantunala da taglia.
-c)
-d)
-e)
 
-1) DG 320.000
-2) DG 350.000
-3) DG 421.000
-4) integraziun tenor CCG dals 20 d'october 2004; M dals 29 da zercladur 2004,
+1) integraziun tenor CCG dals 20 d'october 2004; M dals 29 da zercladur 2004,
 
 1027; PCG 2004/2005, 606; il termin da referendum è scadì ils 26 da schaner
 2005, entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en
@@ -2859,4 +2868,4 @@ vigur retroactivamain cun CR dal 1. da favrer 2005 per il 1. da schaner 2005
 
 48
 
-1-1-2011
+1-7-2011
