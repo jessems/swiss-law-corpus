@@ -4,8 +4,8 @@ sr: "0.632.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/97"
 title: "Accord du 30 novembre 1999 instituant le Centre consultatif sur la législation de l'OMC (avec annexes)"
 lang: "fr"
-version: "2004-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20041205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20041205-fr-pdf-a.pdf"
+version: "2011-04-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20110418/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20110418-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 21 mars 20031
 Instrument d’adhésion déposé par la Suisse le 5 novembre 2004
 Entré en vigueur pour la Suisse le 5 décembre 2004
 
-(Etat le 8 février 2005)
+(Etat le 5
+
+mai 2014)
 
 Les Parties au présent Accord,
 prenant note que l’Accord instituant l’Organisation mondiale du commerce2
@@ -122,7 +124,7 @@ direction pour nomination par l’Assemblée générale. Les pays les moins avan
 Conseil de direction pour nomination par l’Assemblée générale.
 2
 
-Centre consultatif sur la législation de l’OMC
+Institution du Centre consultatif sur la législation de l’OMC. Ac.
 
 0.632.209
 
@@ -247,7 +249,7 @@ du présent article.
 
 4
 
-Centre consultatif sur la législation de l’OMC
+Institution du Centre consultatif sur la législation de l’OMC. Ac.
 
 Art. 7
 
@@ -354,7 +356,7 @@ d’approbation devront être déposés au plus tard le 30 septembre 2002.
 
 6
 
-Centre consultatif sur la législation de l’OMC
+Institution du Centre consultatif sur la législation de l’OMC. Ac.
 
 0.632.209
 
@@ -429,7 +431,7 @@ RS 0.120
 
 0.632.209
 
-Centre consultatif sur la législation de l’OMC
+Institution du Centre consultatif sur la législation de l’OMC. Ac.
 
 Annexe I
 
@@ -660,9 +662,7 @@ ou Revenu élevé
 
 Membre OMC
 
-0.632.209
-
-Centre consultatif sur la législation de l’OMC
+Institution du Centre consultatif sur la législation de l’OMC. Ac.
 
 Critère
 
@@ -679,28 +679,28 @@ Bolivie
 0,03
 Botswana
 0,04
-Bulgarie
 0,11
+Bulgarie
 Cameroun
 0,04
-Congo
 0,04
+Congo
 Costa Rica
 0,07
 Côte d’Ivoire
 0,07
 Cuba
 0,04
-Dominique
 0,03
-El Salvador
+Dominique
 0,04
+El Salvador
 Equateur
 0,09
 Estonie*
 0,03
-Fidji
 0,03
+Fidji
 Georgie*
 0,03
 Ghana
@@ -709,18 +709,18 @@ Grenade
 0,03
 Guatemala
 0,05
-Guyana
 0,03
+Guyana
 Honduras
 0,03
-Jamaïque
 0,06
+Jamaïque
 Kenya
 0,05
 Lettonie
 0,03
-Mongolie
 0,03
+Mongolie
 Namibie
 0,03
 Nicaragua
@@ -729,14 +729,14 @@ Panama
 0,14
 Papouasie-Nouvelle-Guinée
 0,05
-Paraguay
 0,05
+Paraguay
 Pérou
 0,12
 République dominicaine
 0,10
-République kirguize
 0,03
+République kirguize
 St-Vincent-et-Grenadines
 0,03
 Sénégal
@@ -745,8 +745,8 @@ Sri Lanka
 0,09
 Surinam
 0,03
-Swaziland
 0,03
+Swaziland
 Tunisie
 0,14
 Zimbabwe
@@ -756,6 +756,8 @@ le présent Accord.
 < 0,15 %
 
 *
+
+0.632.209
 
 Contribution
 à la dotation
@@ -855,7 +857,7 @@ fournis exclusivement aux Membres et aux pays les moins avancés.
 
 0.632.209
 
-Centre consultatif sur la législation de l’OMC
+Institution du Centre consultatif sur la législation de l’OMC. Ac.
 
 Annexe III
 
@@ -974,8 +976,8 @@ le Conseil de direction.
 – Pays en développement non Membres du Centre:
 Catégorie A
 US$ 350
-Catégorie B
 US$ 300
+Catégorie B
 Catégorie C
 US$ 250
 Aide dans les procédures de règlement des différends de l’OMC
@@ -1017,9 +1019,7 @@ US$ 350
 US$ 300
 US$ 250
 
-0.632.209
-
-Centre consultatif sur la législation de l’OMC
+Institution du Centre consultatif sur la législation de l’OMC. Ac.
 
 Service
 
@@ -1029,6 +1029,8 @@ Séminaires sur la jurisprudence et
 autres activités de formation
 
 Gratuit pour les Membres.
+
+0.632.209
 
 Stages
 – Pays les moins avancés
@@ -1050,126 +1052,161 @@ Note: Ce tarif peut être modifié par l’Assemblée générale sur proposition
 
 Tarifs douaniers
 
-Champ d’application de l’Accord le 17 décembre 2004
+Champ d’application le 5 mai 20145
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Australie
 Bolivie
+Canada
+Chine
+Hong Kong
 Colombie
+Costa Rica
+Cuba
 Danemark
 Egypte
+El Salvador
 Equateur
 Finlande
 Guatemala
 Honduras
 Inde
+Indonésie
 Irlande
 Italie
 Jordanie
 Kenya
-Lettonie
+Maurice
 Nicaragua
 Norvège
+Oman
 Pakistan
 Panama
 Paraguay
 Pays-Bas
 Pérou
+Philippines
 République dominicaine
 Royaume-Uni
-Suèdea
+Seychelles
+Sri Lanka
+Suède
 Suisse
+Taiwan (Taipei chinois)
 Thaïlande
-Tunisie
-Uruguay
-Venezuela
 
+28 juin
 30 septembre
+1er décembre
+
+2011 A
+2002
+1999
+
+28 juillet
+30 octobre
+15 juillet
+
+2011
+2002
+2001
+
+1er décembre
 25 juillet
+31 mars
+4 octobre
 31 octobre
 3 juin
+4 août
 22 mai
 24 mai
 27 août
 11 décembre
 18 décembre
+29 mars
 6 novembre
 3 janvier
-30 janvier
+21 décembre
 15 juin
-27 octobre
+12 mai
 7 juin
 6 décembre
+26 mars
 14 mars
 26 avril
 30 septembre
 30 septembre
 30 mai
+1er décembre
 1er juin
 18 mai
+25 février
+22 octobre
 1er décembre
 5 novembre
+13 avril
 31 octobre
-19 octobre
-25 septembre
-6 mai
 
-a
-
-16
-
-Signature sans réserve de ratification.
-
-Entrée en vigueur
-
+1999
 2002
-2002
+2009 A
+2013
 2000
 2003
+2004 A
 2001
 2000
 2002
 2002
 2000
-2000
-2001
-2002 A
-2001
-2000
-2001
-2000
-2001
-2001
-2002
-2000
-2001
-2001
-2001
-1999
 2004 A
 2000
 2001
+2001 A
+2001
+2003 A
+2001
+2000
+2003 A
+2001
+2001
 2002
-2002
+2000
+2001
+1999
+2001
+2001
+2014
+2008 A
+1999
+2004 A
+2004 A
+2000
 
-30 octobre
+15 juillet
 24 août
+30 avril
+4 novembre
 15 juillet
 3 juillet
+3 septembre
 15 juillet
 15 juillet
 26 septembre
 10 janvier
 15 juillet
+28 avril
 15 juillet
 15 juillet
-1er mars
+20 janvier
+15 juillet
+11 juin
 15 juillet
 15 juillet
-15 juillet
-15 juillet
+25 avril
 15 juillet
 15 juillet
 30 octobre
@@ -1178,38 +1215,104 @@ Entrée en vigueur
 15 juillet
 15 juillet
 15 juillet
-5 décembre
+27 mars
+21 novembre
 15 juillet
-18 novembre
-25 octobre
-5 juin
+5 décembre
+13 mai
+15 juillet
 
+2001
 2002
-2002
+2009
+2013
 2001
 2003
+2004
 2001
 2001
 2002
 2003
-2001
-2001
-2001
-2002
-2001
-2001
-2001
-2001
-2001
-2001
-2002
-2001
-2001
-2001
-2001
 2001
 2004
 2001
 2001
 2002
+2001
+2003
+2001
+2001
+2003
+2001
+2001
 2002
+2001
+2001
+2001
+2001
+2001
+2014
+2008
+2001
+2004
+2004
+2001
+
+5
+
+16
+
+Entrée en vigueur
+
+RO 2005 771, 2011 2299, 2014 1195.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+0.632.209
+
+Institution du Centre consultatif sur la législation de l’OMC. Ac.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Tunisie
+Turquie
+Uruguay
+Venezuela
+Vietnam
+
+19 octobre
+18 juillet
+25 septembre
+6 mai
+26 août
+
+Entrée en vigueur
+
+2001
+2003 A
+2002
+2002
+2009 A
+
+18 novembre
+17 août
+25 octobre
+5 juin
+25 septembre
+
+2001
+2003
+2002
+2002
+2009
+
+17
+
+0.632.209
+
+18
+
+Tarifs douaniers

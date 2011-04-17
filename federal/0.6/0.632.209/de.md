@@ -4,8 +4,8 @@ sr: "0.632.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/97"
 title: "Übereinkommen vom 30. November 1999 zur Errichtung des Beratungszentrums für WTO-Recht (mit Anhängen)"
 lang: "de"
-version: "2004-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20041205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20041205-de-pdf-a.pdf"
+version: "2011-04-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20110418/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20110418-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 21. März 20032
 Beitrittsurkunde von der Schweiz hinterlegt am 5. November 2004
 In Kraft getreten für die Schweiz am 5. Dezember 2004
 
-(Stand am 8. Februar 2005)
+(Stand am 5. Mai 2014)
 
 Die Vertragsparteien des vorliegenden Abkommens,
 in Anbetracht dessen, dass das Abkommen zur Errichtung der Welthandelsorganisation3 (nachstehend «WTO») ein Rechtssystem sowie komplexe Verfahren für die
@@ -127,7 +127,7 @@ Abkommens aufgezählten drei Mitgliedergruppen können jeweils ein Mitglied der
 Geschäftsleitung für die Ernennung durch die Generalversammlung vorschlagen.
 Die in Anhang III des vorliegenden Abkommens genannten ärmsten Entwicklungs2
 
-Errichtung des Beratungszentrums für WTO-Recht
+Errichtung des Beratungszentrums für WTO-Recht. Übereink.
 
 0.632.209
 
@@ -188,9 +188,7 @@ stellt Berater ein und kontrolliert deren Tätigkeit;
 
 d)
 
-unterbreitet der Geschäftsleitung und der Generalversammlung eine von
-einer Drittperson geprüfte Bilanz des Budgets des vorangegangenen
-Geschäftsjahres; und
+unterbreitet der Geschäftsleitung und der Generalversammlung eine von einer Drittperson geprüfte Bilanz des Budgets des vorangegangenen Geschäftsjahres; und
 
 e)
 
@@ -222,8 +220,7 @@ Art. 5
 Finanzstruktur des Zentrums
 
 1. Mit den nach Artikel 6 Absatz 2 des vorliegenden Abkommens von den Mitgliedern eingezahlten Beiträgen wird ein Grundkapital angelegt.
-2. Das Zentrum stellt die Kosten für seine Rechtsdienste entsprechend der in
-Anhang IV des vorliegenden Abkommens enthaltenen Tarifordnung in Rechnung.
+2. Das Zentrum stellt die Kosten für seine Rechtsdienste entsprechend der in Anhang IV des vorliegenden Abkommens enthaltenen Tarifordnung in Rechnung.
 3. Das Jahresbudget des Zentrums wird über die Einnahmen der Kapitalausstattung
 des Zentrums, die in Rechnung gestellten Kosten für die Dienstleistungen des Zentrums sowie allfällige freiwillige Beiträge von Regierungen, internationalen Organisationen oder privaten Gönnern finanziert.
 4. Das Zentrum verfügt über einen externen Wirtschaftsprüfer.
@@ -232,10 +229,8 @@ Art. 6
 Rechte und Pflichte der Mitglieder
 
 1. Jedes Mitglied-Entwicklungsland und jedes Mitglied-Transitionsland, das in
-Anhang II des vorliegenden Abkommens aufgeführt ist, hat Anrecht auf die Dienstleistungen des Zentrums nach den von der Generalversammlung genehmigten
-Regeln und der in Anhang IV aufgestellten Tarifordnung. Jedes Mitglied kann
-verlangen, dass der juristische Beistand im Streitbeilegungsverfahren der WTO in
-einer der drei offiziellen Sprachen der WTO erteilt wird.
+Anhang II des vorliegenden Abkommens aufgeführt ist, hat Anrecht auf die Dienstleistungen des Zentrums nach den von der Generalversammlung genehmigten Regeln und der in Anhang IV aufgestellten Tarifordnung. Jedes Mitglied kann verlangen, dass der juristische Beistand im Streitbeilegungsverfahren der WTO in einer
+der drei offiziellen Sprachen der WTO erteilt wird.
 2. Jedes Mitglied, welches das vorliegende Abkommen genehmigt hat, ist verpflichtet, umgehend einen einmaligen Beitrag an die Kapitalausstattung des Zentrums zu
 überweisen und/oder in den ersten fünf Betriebsjahren des Zentrums jährliche Beiträge gemäss der in den Anhängen I und II des vorliegenden Abkommens enthaltenen Beitragstabelle zu entrichten. Jedes Mitglied, das diesem Abkommen beitritt, hat
 nach den Bestimmungen der Beitrittsurkunde Beiträge zu zahlen.
@@ -250,7 +245,7 @@ den Absätzen 2 und 3 dieses Artikels ergebenden Verantwortlichkeiten hinausgeht
 
 4
 
-Errichtung des Beratungszentrums für WTO-Recht
+Errichtung des Beratungszentrums für WTO-Recht. Übereink.
 
 Art. 7
 
@@ -319,9 +314,7 @@ Zentrums und der Geschäftsleitung der Generalversammlung einen Antrag zur
 Beitragstabelle und dem im Anhang IV des vorliegenden Abkommens genannten
 Tarif unterbreiten. Die Änderung tritt am 30. Tag in Kraft, der auf das Datum folgt,
 an dem die Generalversammlung den Vorschlag einstimmig angenommen hat.
-3. Die Absätze 1 und 2 dieses Artikels berühren nicht die Verpflichtung der
-Geschäftsleitung, die Anhänge II und IV entsprechend den darin enthaltenen
-Anmerkungen zu ändern.
+3. Die Absätze 1 und 2 dieses Artikels berühren nicht die Verpflichtung der Geschäftsleitung, die Anhänge II und IV entsprechend den darin enthaltenen Anmerkungen zu ändern.
 4. Jedes Mitglied kann jederzeit von diesem Abkommen zurücktreten, indem es dies
 dem Depositar schriftlich mitteilt. Der Depositar informiert den Exekutivdirektor
 des Zentrums und die Mitglieder des Zentrums über diese Notifikation. Der Austritt
@@ -348,7 +341,7 @@ der Geschäftsleitung haben werden.
 
 6
 
-Errichtung des Beratungszentrums für WTO-Recht
+Errichtung des Beratungszentrums für WTO-Recht. Übereink.
 
 0.632.209
 
@@ -382,9 +375,7 @@ II des vorliegenden Abkommens zu entrichten haben, 6 Millionen US-Dollar
 c)
 
 der Gesamtbetrag der jährlichen Beiträge, welche die Staaten und getrennten
-Zollgebiete, die dieses Abkommen angenommen haben, nach Artikel 6
-Absatz 2 und nach Anhang I des vorliegenden Abkommens zu entrichten
-haben, 6 Millionen US-Dollar übersteigt.
+Zollgebiete, die dieses Abkommen angenommen haben, nach Artikel 6 Absatz 2 und nach Anhang I des vorliegenden Abkommens zu entrichten haben, 6 Millionen US-Dollar übersteigt.
 
 3. Für jeden Unterzeichner des vorliegenden Abkommens, der seine Ratifizierungs-,
 Annahme- oder Genehmigungsurkunden nach dem Datum hinterlegt, an dem die in
@@ -441,7 +432,7 @@ SR 0.120
 
 0.632.209
 
-Errichtung des Beratungszentrums für WTO-Recht
+Errichtung des Beratungszentrums für WTO-Recht. Übereink.
 
 Anhang I
 
@@ -674,9 +665,7 @@ US$ 100 000
 US$ 100 000
 US$ 100 000
 
-0.632.209
-
-Errichtung des Beratungszentrums für WTO-Recht
+Errichtung des Beratungszentrums für WTO-Recht. Übereink.
 
 Kriterium
 
@@ -691,12 +680,12 @@ Bolivien
 0,03
 Botswana
 0,04
-Bulgarien
 0,11
+Bulgarien
 Kamerun
 0,04
-Kongo
 0,04
+Kongo
 Costa Rica
 0,07
 Côte d’Ivoire
@@ -705,59 +694,59 @@ Kuba
 0,04
 Dominica
 0,03
-El Salvador
 0,04
-Ecuador
+El Salvador
 0,09
+Ecuador
 Estland*
 0,03
 Fidschi
 0,03
-Georgien*
 0,03
+Georgien*
 Ghana
 0,03
 Grenada
 0,03
 Guatemala
 0,05
-Guyana
 0,03
+Guyana
 Honduras
 0,03
 Jamaika
 0,06
 Kenia
 0,05
+0,03
 Lettland
 0,03
 Mongolei
-0,03
 Namibia
 0,03
 Nicaragua
 0,03
 Panama
 0,14
-Papua-Neuguinea
 0,05
+Papua-Neuguinea
 Paraguay
 0,05
-Peru
 0,12
+Peru
 Dominikanische Republik
 0,10
 Kirgisistan
 0,03
-St.Vincent und die Grenadinen 0,03
-Senegal
+St. Vincent und die Grenadinen 0,03
 0,03
+Senegal
 Sri Lanka
 0,09
 Surinam
 0,03
-Swaziland
 0,03
+Swaziland
 Tunesien
 0,14
 Zimbabwe
@@ -767,6 +756,8 @@ die das vorliegende Abkommen angenommen haben.
 < 0,15 %
 
 *
+
+0.632.209
 
 Beitrag zur
 Kapitalausstattung
@@ -863,10 +854,9 @@ Entwicklungsländer bestimmt.
 
 12
 
+Errichtung des Beratungszentrums für WTO-Recht. Übereink.
+
 0.632.209
-
-Errichtung des Beratungszentrums für WTO-Recht
-
 Anhang III
 
 Ärmste Entwicklungsländer, die Anrecht
@@ -1031,9 +1021,7 @@ US$ 350
 US$ 300
 US$ 250
 
-0.632.209
-
-Errichtung des Beratungszentrums für WTO-Recht
+Errichtung des Beratungszentrums für WTO-Recht. Übereink.
 
 Dienstleistungen
 
@@ -1043,6 +1031,8 @@ Seminare über die Rechtsprechung
 und andere Ausbildungsaktivitäten
 
 Für die Mitglieder kostenlos.
+
+0.632.209
 
 Praktika
 – Ärmste Entwicklungsländer:
@@ -1066,166 +1056,265 @@ geändert werden, um ihn an die Entwicklung des Schweizerischen Indexes der Kons
 
 Zolltarife
 
-Geltungsbereich des Übereinkommens am 17. Dezember 2004
+Geltungsbereich am 5. Mai 20146
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
 Ägypten
+Australien
 Bolivien
+China
+Hongkong
+Costa Rica
 Dänemark
 Dominikanische Republik
 Ecuador
+El Salvador
 Finnland
 Guatemala
 Honduras
 Indien
+Indonesien
 Irland
 Italien
 Jordanien
+Kanada
 Kenia
 Kolumbien
-Lettland
+Kuba
+Mauritius
 Nicaragua
 Niederlande
 Norwegen
+Oman
 Pakistan
 Panama
 Paraguay
 Peru
-Schwedena
+Philippinen
+Schweden
 Schweiz
+Seychellen
+Sri Lanka
+Taiwan (Chinesisches Taipei)
 Thailand
 Tunesien
-Uruguay
-Venezuela
-Vereinigtes Königreich
+Türkei
 
 3. Juni
+28. Juni
 30. September
+
+2003
+2011 B
+2002
+
+3. Juli
+28. Juli
+30. Oktober
+
+2003
+2011
+2002
+
+1. Dezember
+31. März
 31. Oktober
 1. Juni
 22. Mai
+4. August
 24. Mai
 27. August
 11. Dezember
 18. Dezember
+29. März
 6. November
 3. Januar
-30. Januar
+21. Dezember
+1. Dezember
 15. Juni
 25. Juli
-27. Oktober
+4. Oktober
+12. Mai
 7. Juni
 30. September
 6. Dezember
+26. März
 14. März
 26. April
 30. September
 30. Mai
 1. Dezember
+1. Dezember
 5. November
+25. Februar
+22. Oktober
+13. April
 31. Oktober
 19. Oktober
-25. September
-6. Mai
-18. Mai
+18. Juli
 
-a
-
-16
-
-Unterschrift ohne Ratifikationsvorbehalt.
-
-In-Kraft-Treten
-
-2003
-2002
+1999
+2009 B
 2000
 2001
 2001
+2004 B
 2000
 2002
 2002
 2000
+2004 B
 2000
 2001
-2002 B
+2001 B
+1999
 2001
 2002
-2000
+2013
+2003 B
 2001
 2000
 2000
+2003 B
 2001
 2001
 2002
 2001
 1999
+1999
+2004 B
+2014
+2008 B
 2004 B
 2000
 2001
-2002
-2002
-2001
+2003 B
 
-3. Juli
-30. Oktober
+15. Juli
+30. April
 15. Juli
 15. Juli
 15. Juli
+3. September
 15. Juli
 26. September
 10. Januar
 15. Juli
+28. April
 15. Juli
 15. Juli
-1. März
+20. Januar
+15. Juli
 15. Juli
 24. August
+4. November
+11. Juni
 15. Juli
 15. Juli
 15. Juli
-15. Juli
+25. April
 15. Juli
 15. Juli
 30. Oktober
 15. Juli
 15. Juli
+15. Juli
 5. Dezember
+27. März
+21. November
+13. Mai
 15. Juli
 18. November
-25. Oktober
-5. Juni
-15. Juli
+17. August
 
+2001
+2009
+2001
+2001
+2001
+2004
+2001
+2002
 2003
-2002
-2001
-2001
-2001
-2001
-2002
-2003
-2001
-2001
-2001
-2002
-2001
-2002
-2001
-2001
-2001
-2001
-2001
-2001
-2002
-2001
 2001
 2004
 2001
 2001
 2002
+2001
+2001
+2002
+2013
+2003
+2001
+2001
+2001
+2003
+2001
+2001
 2002
 2001
+2001
+2001
+2004
+2014
+2008
+2004
+2001
+2001
+2003
+
+6
+
+16
+
+Inkrafttreten
+
+AS 2005 771, 2011 2299 und 2014 1195. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+0.632.209
+
+Errichtung des Beratungszentrums für WTO-Recht. Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Uruguay
+Venezuela
+Vereinigtes Königreich
+Vietnam
+
+25. September
+6. Mai
+18. Mai
+26. August
+
+Inkrafttreten
+
+2002
+2002
+2001
+2009 B
+
+25. Oktober
+5. Juni
+15. Juli
+25. September
+
+2002
+2002
+2001
+2009
+
+17
+
+0.632.209
+
+18
+
+Zolltarife
