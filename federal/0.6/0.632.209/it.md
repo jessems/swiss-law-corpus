@@ -4,8 +4,8 @@ sr: "0.632.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/97"
 title: "Accordo del 30 novembre 1999 che istituisce il Centro di consulenza giuridica sulla legislazione dell'OMC (con all.)"
 lang: "it"
-version: "2004-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20041205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20041205-it-pdf-a.pdf"
+version: "2011-04-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20110418/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20110418-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 21 marzo 20032
 Strumento d’adesione depositato dalla Svizzera il 5 novembre 2004
 Entrato in vigore per la Svizzera il 5 dicembre 2004
 
-(Stato 8 febbraio 2005)
+(Stato 5 maggio 2014)
 
 Le Parti al presente Accordo,
 prendendo atto che l’Accordo che istituisce l’Organizzazione mondiale del commercio (di seguito «OMC») ha costituito un sistema giuridico e procedure complesse per
@@ -137,7 +137,7 @@ generale.
 2
 
 Istituzione del Centro di consulenza giuridica
-sulla legislazione dell’OMC
+sulla legislazione dell’OMC. Acc.
 
 0.632.209
 
@@ -265,7 +265,7 @@ articolo.
 4
 
 Istituzione del Centro di consulenza giuridica
-sulla legislazione dell’OMC
+sulla legislazione dell’OMC. Acc.
 
 0.632.209
 
@@ -370,7 +370,7 @@ del presente Accordo, non è toccato dal ritiro di detto Membro dal presente Acc
 6
 
 Istituzione del Centro di consulenza giuridica
-sulla legislazione dell’OMC
+sulla legislazione dell’OMC. Acc.
 
 Art. 13
 
@@ -456,7 +456,7 @@ RS 0.120
 0.632.209
 
 Istituzione del Centro di consulenza giuridica
-sulla legislazione dell’OMC
+sulla legislazione dell’OMC. Acc.
 
 Allegato I
 
@@ -690,7 +690,7 @@ US$ 100 000
 0.632.209
 
 Istituzione del Centro di consulenza giuridica
-sulla legislazione dell’OMC
+sulla legislazione dell’OMC. Acc.
 
 Criterio
 
@@ -706,12 +706,12 @@ Bolivia
 0,03
 Botswana
 0,04
-Bulgaria
 0,11
+Bulgaria
 Camerun
 0,04
-Congo
 0,04
+Congo
 Costa d’Avorio
 0,07
 Costa Rica
@@ -720,14 +720,14 @@ Cuba
 0,04
 Dominica
 0,03
-Ecuador
 0,09
+Ecuador
 El Salvador
 0,04
 Estonia*
 0,03
-Figi
 0,03
+Figi
 Georgia*
 0,03
 Ghana
@@ -738,14 +738,14 @@ Grenada
 0,03
 Guatemala
 0,05
-Guyana
 0,03
+Guyana
 Honduras
 0,03
 Kenia
 0,05
-Kirghizistan
 0,03
+Kirghizistan
 Lettonia
 0,03
 Mongolia
@@ -756,14 +756,14 @@ Nicaragua
 0,03
 Panama
 0,14
-Papua Nuova Guinea
 0,05
+Papua Nuova Guinea
 Paraguay
 0,05
 Perù
 0,12
-Repubblica Dominicana
 0,10
+Repubblica Dominicana
 Saint Vincent e Grenadine
 0,03
 Senegal
@@ -772,8 +772,8 @@ Sri Lanka
 0,09
 Suriname
 0,03
-Swaziland
 0,03
+Swaziland
 Tunisia
 0,14
 Zimbabwe
@@ -883,7 +883,7 @@ servizi sono forniti esclusivamente ai Membri e ai Paesi meno progrediti.
 0.632.209
 
 Istituzione del Centro di consulenza giuridica
-sulla legislazione dell’OMC
+sulla legislazione dell’OMC. Acc.
 
 Allegato III
 
@@ -1048,7 +1048,7 @@ US$ 250
 0.632.209
 
 Istituzione del Centro di consulenza giuridica
-sulla legislazione dell’OMC
+sulla legislazione dell’OMC. Acc.
 
 Servizio
 
@@ -1080,166 +1080,268 @@ direzione per tenere conto delle modifiche dell’indice svizzero dei prezzi al 
 
 Tariffe doganali
 
-Campo d'applicazione dell'accordo il 17 dicembre 2004
+Campo d’applicazione il 5 maggio 20146
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Australia
 Bolivia
+Canada
+Cina
+Hong Kong
 Colombia
+Costa Rica
+Cuba
 Danimarca
+Dominicana, Repubblica
 Ecuador
 Egitto
+El Salvador
+Filippine
 Finlandia
 Giordania
 Guatemala
 Honduras
 India
+Indonesia
 Irlanda
 Italia
-Kenia
-Lettonia
+Kenya
+Maurizio
 Nicaragua
 Norvegia
+Oman
 Paesi Bassi
 Pakistan
 Panama
 Paraguay
 Perù
 Regno Unito
-Repubblica Dominicana
-Sveziaa
+Seicelle
+Sri Lanka
+Svezia
 Svizzera
 Tailandia
-Tunisia
-Uruguay
-Venezuela
+Taiwan (Taipei cinese)
 
+28 giugno
 30 settembre
+1° dicembre
+
+2011 A
+2002
+1999
+
+28 luglio
+30 ottobre
+15 luglio
+
+2011
+2002
+2001
+
+1° dicembre
 25 luglio
+31 marzo
+4 ottobre
 31 ottobre
+1° giugno
 22 maggio
 3 giugno
+4 agosto
+1° dicembre
 24 maggio
-30 gennaio
+21 dicembre
 27 agosto
 11 dicembre
 18 dicembre
+29 marzo
 6 novembre
 3 gennaio
 15 giugno
-27 ottobre
+12 maggio
 7 giugno
 6 dicembre
+26 marzo
 30 settembre
 14 marzo
 26 aprile
 30 settembre
 30 maggio
 18 maggio
-1° giugno
+25 febbraio
+22 ottobre
 1° dicembre
 5 novembre
 31 ottobre
-19 ottobre
-25 settembre
-6 maggio
+13 aprile
 
-a
-
-16
-
-Firma senza riserva di ratifica
-
-Entrata in vigore
-
+1999
 2002
-2002
+2009 A
+2013
 2000
+2001
 2001
 2003
-2000
-2002 A
-2002
-2002
-2000
-2000
-2001
-2001
-2000
-2001
-2000
-2000
-2001
-2001
-2002
-2001
-2001
-2001
+2004 A
 1999
+2000
+2001 A
+2002
+2002
+2000
 2004 A
 2000
 2001
+2001
+2003 A
+2001
+2000
+2003 A
+2000
+2001
+2001
 2002
-2002
+2001
+2001
+2014
+2008 A
+1999
+2004 A
+2000
+2004 A
 
-30 ottobre
+15 luglio
 24 agosto
+30 aprile
+4 novembre
+15 luglio
 15 luglio
 15 luglio
 3 luglio
+3 settembre
 15 luglio
-1° marzo
+15 luglio
+20 gennaio
 26 settembre
 10 gennaio
 15 luglio
+28 aprile
 15 luglio
 15 luglio
 15 luglio
+11 giugno
 15 luglio
 15 luglio
-15 luglio
+25 aprile
 15 luglio
 15 luglio
 15 luglio
 30 ottobre
 15 luglio
 15 luglio
-15 luglio
+27 marzo
+21 novembre
 15 luglio
 5 dicembre
 15 luglio
-18 novembre
-25 ottobre
-5 giugno
+13 maggio
 
+2001
 2002
-2002
+2009
+2013
+2001
 2001
 2001
 2003
-2001
-2002
-2002
-2003
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2002
-2001
-2001
-2001
-2001
 2004
 2001
 2001
 2002
 2002
+2003
+2001
+2004
+2001
+2001
+2001
+2003
+2001
+2001
+2003
+2001
+2001
+2001
+2002
+2001
+2001
+2014
+2008
+2001
+2004
+2001
+2004
+
+6
+
+16
+
+Entrata in vigore
+
+RU 2005 771, 2011 2299 e 2014 1195.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
+
+0.632.209
+
+Istituzione del Centro di consulenza giuridica
+sulla legislazione dell’OMC. Acc.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Tunisia
+Turchia
+Uruguay
+Venezuela
+Vietnam
+
+19 ottobre
+18 luglio
+25 settembre
+6 maggio
+26 agosto
+
+Entrata in vigore
+
+2001
+2003 A
+2002
+2002
+2009 A
+
+18 novembre
+17 agosto
+25 ottobre
+5 giugno
+25 settembre
+
+2001
+2003
+2002
+2002
+2009
+
+17
+
+0.632.209
+
+18
+
+Tariffe doganali
