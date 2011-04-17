@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49353/it"
+version: "2011-04-18"
+source: "https://www.lexfind.ch/tolv/49357/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ entrato in vigore il 1° gennaio 2011
 4) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 
 entrato in vigore il 1° gennaio 2011
-1.1.2011
+1.7.2011
 
 1
 
@@ -120,7 +120,7 @@ entrato in vigore il 1° apr. 2007
 
 2
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -173,7 +173,7 @@ entrata in vigore il 1° gennaio 2009
 9) Testo giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie omosessuali, art. 1, n. 4, AGS 2006, FUC 4897; entrato in vigore il 1° apr. 2007
 10) Con l'art. 3 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi, CSC 170.340, la competenza per l'azione di nullità
 dell'unione domestica registrata viene delegata all'Ufficio per questioni di polizia e di diritto civile; entrata in vigore il 1° gennaio 2009
-1.1.2011
+1.7.2011
 
 3
 
@@ -240,7 +240,7 @@ entrato in vigore il 1° gennaio 2011
 
 4
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -302,7 +302,7 @@ ignota dimora;
 vigore il 1° mag. 2005
 4) RS 210
 
-1.1.2011
+1.7.2011
 
 5
 
@@ -372,7 +372,7 @@ Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005
 
 6
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -427,7 +427,7 @@ Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005
 5) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 entrato in vigore il 1° gennaio 2011
 6) RS 272
-1.1.2011
+1.7.2011
 
 7
 
@@ -494,7 +494,7 @@ Posta in vigore il 1° lug. 2007 con DG del 22 mag. 2007
 
 8
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -549,7 +549,7 @@ Abrogazione giusta DGC del 2 ott. 2007; M del 26 gen. 2007, 355; PGC
 2007/2008, 225; posta in vigore retroattivamente al 1° gen. 20087 con DG del 5
 feb. 2008
 
-1.1.2011
+1.7.2011
 
 9
 
@@ -616,7 +616,7 @@ entrato in vigore il 1° gennaio 2011
 
 10
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -677,7 +677,7 @@ piano di ammortamento.
 1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3405; entrato in vigore il 1° gen. 2007
-1.1.2011
+1.7.2011
 
 11
 
@@ -752,7 +752,7 @@ entrato in vigore il 1° gennaio 2011
 
 12
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -806,7 +806,7 @@ entrato in vigore il 1° gennaio 2011
 3) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 
 entrato in vigore il 1° gennaio 2011
-1.1.2011
+1.7.2011
 
 13
 
@@ -876,7 +876,7 @@ PGC 1999/2000, 179 (1a lettura), 417 (2a lettura)
 
 14
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -930,7 +930,7 @@ I presupposti e gli importi delle erogazioni verranno stabiliti in un'ordinanza 
 
 1) CSC 215.200
 
-1.1.2011
+1.7.2011
 
 15
 
@@ -1003,7 +1003,7 @@ PGC 1999/2000, 179 (1a lettura), 417 (2a lettura)
 
 16
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -1064,7 +1064,7 @@ a scopo di assistenza, la clinica propone all'autorità tutoria il rilascio nel
 1) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 
 entrato in vigore il 1° gennaio 2011
-1.1.2011
+1.7.2011
 
 17
 
@@ -1129,7 +1129,7 @@ presidente e dall'attuario.
 
 18
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -1196,7 +1196,7 @@ entrato in vigore il 1° gennaio 2011
 6) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 
 entrato in vigore il 1° gennaio 2011
-1.1.2011
+1.7.2011
 
 19
 
@@ -1269,7 +1269,7 @@ segg.; entrata in vigore il 1° gennaio 2011
 
 20
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 5.
@@ -1334,7 +1334,7 @@ ufficio competente.
 2) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 
 entrato in vigore il 1° gennaio 2011
-1.1.2011
+1.7.2011
 
 21
 
@@ -1401,7 +1401,7 @@ entrato in vigore il 1° gennaio 2011
 
 22
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -1468,7 +1468,7 @@ entrato in vigore il 1° gennaio 2011
 4) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 
 entrato in vigore il 1° gennaio 2011
-1.1.2011
+1.7.2011
 
 23
 
@@ -1539,7 +1539,7 @@ entrato in vigore il 1° gennaio 2011
 
 24
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -1604,7 +1604,7 @@ entrato in vigore il 1° gennaio 2011
 4) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 
 entrato in vigore il 1° gennaio 2011
-1.1.2011
+1.7.2011
 
 25
 
@@ -1669,7 +1669,7 @@ per quanto il diritto federale non preveda altre regolamentazioni.
 
 26
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -1729,7 +1729,7 @@ giusta art. 106 della legge sulla pianificazione territoriale del
 Cantone dei Grigioni del 6 dic. 2004; CSC 801.100; entrata in vigore il 1° nov.
 2005
 
-1.1.2011
+1.7.2011
 
 27
 
@@ -1797,7 +1797,7 @@ legali, il vicino dovrà pagare un contributo proporzionato alle spese.
 3
 Da nessuna parte si potranno fare nel muro divisorio tagliafuoco modifiche edilizie che ne pregiudichino la funzione; in modo particolare non si
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -1852,7 +1852,7 @@ Cantone dei Grigioni del 6 dic. 2004; CSC 801.100; entrata in vigore il 1° nov.
 2005
 2) Abrogazione
 
-1.1.2011
+1.7.2011
 
 29
 
@@ -1917,7 +1917,7 @@ completo risarcimento, esigere dai proprietari dei fondi inferiori di
 permettere il transito del legname in un punto adatto, all'occorrenza
 mediante risine.
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -1975,7 +1975,7 @@ tribunale distrettuale per l'accertamento di termini e linee di confine esistent
 distrettuale deve invitare tutti i vicini confinanti interessati e all'occor1) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 
 entrato in vigore il 1° gennaio 2011
-1.1.2011
+1.7.2011
 
 31
 
@@ -1993,68 +1993,64 @@ III. Terminazione
 in sede di
 misurazione
 
-IV. Protezione
-della natura e del
-patrimonio
-culturale
+IV. Archivi
+pubblici 3)
 
 Art. 110
 Per la terminazione e la rettifica dei confini in sede di misurazione
 catastale fanno stato le norme federali e cantonali.
 Art. 111
 1
-Il Cantone emana le prescrizioni necessarie a preservare il paesaggio naturale e culturale, i monumenti naturali e i biotopi preziosi, a tutelare le
-fonti d'acqua minerale nonché a conservare i monumenti di civiltà (panoramiche locali e itinerari, gruppi e monumenti architettonici nonché
-luoghi e vie storici) e a conservare i beni culturali mobili. Fatta eccezione
-per i due casi qui di seguito specificati, tale compito spetta al Gran
-Consiglio. 3)
+... 4)
 2
-Il Governo può vietare mediante ordinanza l'alienazione e l'esportazione
-di oggetti che hanno una particolare importanza per le scienze naturali o la
-storia delle civiltà, di oggetti d'arte e documenti storici. Esso vi può
-prevedere e regolare il diritto di prelazione ed espropriazione a favore del
-Cantone, dei comuni e degli enti del dritto pubblico.
+... 5)
 3
-Il Governo può regolare mediante ordinanza 4) l'amministrazione degli
+Il Governo può regolare mediante ordinanza 6) l'amministrazione degli
 archivi pubblici. Esso è autorizzato ad adottare misure allo scopo di
 rendere accessibili alla ricerca gli archivi dei comuni nonché degli enti e
 delle istituzioni di diritto pubblico.
 4
-Per le espropriazioni e restrizioni del diritto di proprietà simili alle espropriazioni fa stato la legge cantonale sulle espropriazioni. 5)
-
-1) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
-
-entrato in vigore il 1° gennaio 2011
-2) RS 272
-3) Cfr.
-
-alti legislativi concernenti la protezione della natura e del patrimonio
-culturale, CSC 496.100
-4) CSC 490.150
-5) CSC 803.110
-
-32
-
-1.1.2011
-
-Legge d'introduzione al Codice civile svizzero
+... 7)
 
 E.
-
-210.100
+I. Uso di fontane
+altrui
 
 Fontane, sorgenti e acqua freatica
 
 Art. 112
 1
-Qualora d'inverno o durante periodi di grande siccità nelle fontane pub- I. Uso di fontane
-bliche o private scarseggi l'acqua, ognuno potrà utilizzare la fontana più altrui
+Qualora d'inverno o durante periodi di grande siccità nelle fontane pubbliche o private scarseggi l'acqua, ognuno potrà utilizzare la fontana più
 vicina per i bisogni dell'economia domestica e per abbeverare il bestiame,
 se ciò è possibile senza danno considerevole.
 2
 In questo caso colui che ne fa uso è tenuto a partecipare in equa misura
 alla pulizia e in caso di uso prolungato anche alla manutenzione della
 fontana.
+1) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
+
+entrato in vigore il 1° gennaio 2011
+2) RS 272
+3) Testo giusta art. 49 LCNP, CSC 496.000; entrato in vigore il 1° maggio 2011
+4) Abrogazione giusta art. 49 LCNP, CSC 496.000; entrata in vigore il 1° maggio
+
+2011
+5) Abrogazione giusta art. 49 LCNP, CSC 496.000; entrata in vigore il 1° maggio
+
+2011
+6) CSC 490.150
+7) Abrogazione giusta art. 49 LCNP, CSC 496.000; entrata in vigore il 1° maggio
+
+2011
+
+32
+
+1.7.2011
+
+Legge d'introduzione al Codice civile svizzero
+
+210.100
+
 Art. 113
 1
 La deviazione o il cambiamento del deflusso di una sorgente o di un II. Deviazione di
@@ -2091,22 +2087,28 @@ arbitrariamente né rendere difficile oltre misura la loro utilizzazione.
 2
 In caso di controversia decide il Governo.
 
-1.1.2011
+F.
+
+Delle cose senza padrone e delle cose di dominio pubblico
+
+Art. 116
+Il terreno recuperato in seguito a correzione delle acque diventa di I. Terreno recuperato con
+proprietà di quell'ente pubblico che ha eseguito la correzione (art. 659).
+correzione
+Art. 117 1)
+L'attribuzione di rarità naturali e antichità senza padrone e di rilevante II. Oggetti
+senza
+pregio scientifico si conforma alle disposizioni della legge cantonale sulla naturali
+padrone e
+protezione della natura e del paesaggio (articolo 724).
+antichità
+1) Testo giusta art. 49 LCNP, CSC 496.000; entrato in vigore il 1° maggio 2011
+
+1.7.2011
 
 33
 
 210.100
-
-Legge d'introduzione al Codice civile svizzero
-
-F.
-I. Terreno recuperato con
-correzione
-
-II. Oggetti
-naturali senza
-padrone e
-antichità
 
 III. Terre senza
 padrone
@@ -2115,13 +2117,8 @@ IV. Cose di
 dominio pubblico
 a) Proprietà
 
-Art. 116
-Il terreno recuperato in seguito a correzione delle acque diventa di
-proprietà di quell'ente pubblico che ha eseguito la correzione (art. 659).
-Art. 117
-Sull'attribuzione di oggetti senza padrone o di rilevante pregio scientifico
-per la loro rarità naturale e per la loro antichità, decide il Governo (art.
-724).
+Legge d'introduzione al Codice civile svizzero
+
 Art. 118
 Le terre che non hanno altro proprietario, appartengono al comune
 politico sul cui territorio si trovano (art. 664).
@@ -2155,43 +2152,43 @@ V. Acqua freatica
 
 1
 
-34
-
-Delle cose senza padrone e delle cose di dominio pubblico
-
 Art. 121
 Le presenze di acqua freatica sono considerate acque pubbliche, se in
 base alla loro estensione, alla loro forza, alla loro importanza per
 l'economia idrica e alla mancanza di un rapporto con un fondo o un complesso di fondi si situano fuori della sfera del diritto privato, alla pari delle
 acque di superficie.
-
-1.1.2011
-
-Legge d'introduzione al Codice civile svizzero
-
-210.100
-
+2
 Il prelievo da tali acque è consentito senza concessione: fino a 100 litri al
 minuto per i bisogni dell'agricoltura e fino a 50 litri al minuto per i bisogni
 domestici e artigianali. Restano riservate le norme sulla protezione delle
 acque.
-2
 
 G.
+I. Diritti di
+pascolo
+1. Esercizio
+
+34
 
 Delle servitù su fondi e del pascolo pubblico
 
 Art. 122
 1
-In caso di dubbio il diritto di pascolo può essere esercitato solo con il I. Diritti di
-pascolo
+In caso di dubbio il diritto di pascolo può essere esercitato solo con il
 bestiame svernato con il prodotto del fondo dominante.
-1. Esercizio
+
+1.7.2011
+
+Legge d'introduzione al Codice civile svizzero
+
+210.100
+
 2
 Il proprietario gravato può, nonostante l'esistenza della servitù, fare
 quanto è necessario per la coltivazione del suo fondo. Se con ciò il
 proprietario del fondo dominante viene considerevolmente danneggiato,
 egli potrà chiedere il risarcimento del danno.
+
 Art. 123
 1
 Il proprietario gravato ha il diritto di riscattare il diritto di pascolo contro 2. Diritto di
@@ -2223,35 +2220,34 @@ Art. 126
 1
 Il proprietario gravato ha il diritto di riscattare i diritti di far legna e ciò a 2. Riscatto
 scelta dell'avente diritto, sia pagandogliene il relativo valore sia cedendogli in proprietà una parte del bosco gravato.
-1) Vedi art. 21 legge forestale, CSC 920.100 e art. 17 OCFo, CSC 920.110
+2
+Sono riservate le disposizioni della legislazione forestale.
+Art. 127
+1
+I diritti di raccogliere strame possono essere esercitati soltanto nei limiti III. Diritto di
+raccogliere
+delle norme della polizia forestale. 2)
+strame
+2
+Per il riscatto di tale diritto è applicabile per analogia l'articolo 126 della
+presente legge.
 
-1.1.2011
+1) Vedi art. 21 legge forestale, CSC 920.100 e art. 17 OCFo, CSC 920.110
+2) Vedi art. 42f. legge forestale, CSC 820.100
+
+1.7.2011
 
 35
 
 210.100
 
-Legge d'introduzione al Codice civile svizzero
-
-2
-
-III. Diritto di
-raccogliere
-strame
-
 IV. Pascolo
 pubblico
 
-Sono riservate le disposizioni della legislazione forestale.
+Legge d'introduzione al Codice civile svizzero
 
-Art. 127
-1
-I diritti di raccogliere strame possono essere esercitati soltanto nei limiti
-delle norme della polizia forestale. 1)
-2
-Per il riscatto di tale diritto è applicabile per analogia l'articolo 126 della
-presente legge.
 Art. 128
+1
 Il pascolo pubblico (pascolo vago, «traso») deve, dove sussiste, essere
 esercitato in modo tale che i diversi complessi dei fondi soggetti vengano
 gravati in modo quanto mai proporzionato. Il singolo non potrà mediante
@@ -2271,47 +2267,49 @@ I proprietari i cui fondi sono stati riscattati dal pascolo pubblico, possono
 essere esclusi dal comune dalla partecipazione al traso con quella parte del
 loro bestiame che corrisponde alla diminuzione del terreno soggetto al
 pascolo pubblico, avvenuta mediante il riscatto.
-5 2)
+5 1)
 Nei comuni dove il pascolo pubblico serve al bene comune, esso potrà
 essere introdotto con l'autorizzazione del Governo, se e in quanto non sia
 già stato revocato o redento mediante riscatto. La decisione del Governo è
 definitiva. L'introduzione può essere decisa solo con il consenso di due
 terzi di tutti i proprietari di fondi, ai quali appartengono almeno i due terzi
 del terreno soggetto al pascolo pubblico.
-1
 
 H.
 I. Purgazione
 delle ipoteche
 
+II. Ipoteche legali
+l. Generalità
+
 Del pegno immobiliare
 
 Art. 129
-Sono applicabili le prescrizioni del CC 3) concernenti la purgazione delle
+Sono applicabili le prescrizioni del CC 2) concernenti la purgazione delle
 ipoteche (art. 828 e 829).
+Art. 130
+1
+Un'ipoteca legale a carico del fondo gravato per crediti di diritto
+pubblico sussiste soltanto se il diritto cantonale lo prevede. L'ipoteca
+legale prevale sugli altri pegni soltanto nei casi citati nella legge.
+2 3)
+I pegni che prevalgono su tutti gli altri, tra di loro occupano lo stesso
+rango. Le altre ipoteche legali ottengono il rango secondo la loro costituzione.
 
-1) Vedi art. 42f. legge forestale, CSC 820.100
-2) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3405; entrato in vigore il 1° gen. 2007
-3) RS 210
+2) RS 210
+3) Testo giusta art. 184 cpv. 5 della legge sulle imposte, CSC 720.000
 
 36
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
 210.100
 
-Art. 130
-1
-Un'ipoteca legale a carico del fondo gravato per crediti di diritto II. Ipoteche legali
-pubblico sussiste soltanto se il diritto cantonale lo prevede. L'ipoteca l. Generalità
-legale prevale sugli altri pegni soltanto nei casi citati nella legge.
-2 1)
-I pegni che prevalgono su tutti gli altri, tra di loro occupano lo stesso
-rango. Le altre ipoteche legali ottengono il rango secondo la loro costituzione.
 Art. 131
 1
 2. Le singole
@@ -2320,47 +2318,23 @@ ipoteche
 1. per le imposte relative ai fondi sull'incremento del valore, sul
 trapasso di proprietà e su quella fondiaria del Cantone, dei comuni e
 delle ulteriori corporazioni i diritto pubblico;
-2. 2)per le spese dei provvedimenti sostitutivi del comune e del Cantone
+2. 1)per le spese dei provvedimenti sostitutivi del comune e del Cantone
 ai sensi dell'articolo 73 capoverso 3, articolo 79 capoverso 4, articolo
 84 capoverso 3 e articolo 94 capoverso 3 della legge cantonale sulla
-pianificazione territoriale 3).
+pianificazione territoriale 2).
 2
 Un'ipoteca legale che prevale su tutti gli altri pegni sussiste:
-1. 4) per i premi dell'Assicurazione fabbricati dovuti dal proprietario del
+1. 3) per i premi dell'Assicurazione fabbricati dovuti dal proprietario del
 fondo;
-2. 5)per i contributi dovuti da immobili ed edifici a imprese di utilità
+2. 4)per i contributi dovuti da immobili ed edifici a imprese di utilità
 pubblica (correzioni di fiumi, arginamenti di torrenti, impianti viari,
 acquedotti, canalizzazioni, impianti elettrici, pianificazioni di quartiere, ricomposizioni particellari e simili) fatta eccezione per le periodiche tasse di utilizzazione;
 3. per i contributi dovuti dal proprietario del fondo giusta l'articolo 33
-della legge sulle bonifiche fondiarie. 6)
+della legge sulle bonifiche fondiarie. 5)
 Art. 132
-7)L'ipoteca legale si costituisce con il credito di diritto pubblico, ma si 3. Costituzione e
+6)L'ipoteca legale si costituisce con il credito di diritto pubblico, ma si 3. Costituzione e
 estingue se entro due anni dalla data di scadenza non viene iscritta a regi- durata
 stro fondiario. Per l'aumento di valore accertato con l'imposta sul reddito,
-1
-
-1) Testo giusta art. 184 cpv. 5 della legge sulle imposte, CSC 720.000
-2) Testo giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei
-
-Grigioni del 6 dic. 2004; CSC 801.100; entrata in vigore il 1° nov. 2005
-3) CSC 801.100
-4) Testo giusta decreto popolare del 26 nov. 2000; M del 14 dic. 1999, 413; PGC
-
-1999/2000, 939
-5) Testo giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei
-
-Grigioni del 6 dic. 2004; CSC 801.100; entrata in vigore il 1° nov. 2005
-6) CSC 915.100
-7) Testo giusta art. 48 n. 1 della legge concernente l'assicurazione fabbricati; CSC
-
-850.100; entrato in vigore il 1° gennaio 2011
-1.1.2011
-
-37
-
-210.100
-
-Legge d'introduzione al Codice civile svizzero
 sugli utili o l'imposta supplementare nonché per l'imposta sugli immobili
 la scadenza è di due anni.
 2
@@ -2373,6 +2347,27 @@ o in altro modo, si estingue in ogni caso anche l'ipoteca.
 Le ipoteche che non sono ancora iscritte decadono decorsi cinque anni
 dalla fine dell'anno civile in cui è subentrata la situazione di fatto
 motivante il credito.
+1
+
+1) Testo giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei
+
+Grigioni del 6 dic. 2004; CSC 801.100; entrata in vigore il 1° nov. 2005
+2) CSC 801.100
+3) Testo giusta decreto popolare del 26 nov. 2000; M del 14 dic. 1999, 413; PGC
+
+1999/2000, 939
+4) Testo giusta art. 106 della legge sulla pianificazione territoriale del Cantone dei
+
+Grigioni del 6 dic. 2004; CSC 801.100; entrata in vigore il 1° nov. 2005
+5) CSC 915.100
+6) Testo giusta art. 48 n. 1 della legge concernente l'assicurazione fabbricati; CSC
+
+850.100; entrato in vigore il 1° gennaio 2011
+1.7.2011
+
+37
+
+210.100
 
 4. Procedura
 
@@ -2380,9 +2375,14 @@ motivante il credito.
 nel registro
 fondiario
 
-38
+1. Ordinanza
+d'esecuzione e
+d'attuazione
+
+Legge d'introduzione al Codice civile svizzero
 
 Art. 133
+1
 Chi fa valere un'ipoteca legale oppure vuole impedirne l'estinzione
 mediante iscrizione a registro fondiario deve, dopo aver udito gli interessati, emanare una decisione di diritto di pegno impugnabile.
 2
@@ -2399,19 +2399,12 @@ di diritto di pegno deve essere emanata entro un termine di decadenza di
 4
 Contro la decisione di diritto di pegno si può fare capo alle stesse opposizioni e impugnazioni come contro il credito garantito. All'occorrenza
 va concessa visione negli atti al proprietario del pegno non identico al debitore.
-1
-
 Art. 134
 1
 L'annotazione e l'iscrizione dell'ipoteca vengono cancellate su autorizzazione dell'avente diritto oppure su disposizione del giudice.
 2
 Chi fa valere un interesse tutelabile, può esigere la cancellazione dell'ipoteca. Se l'avente diritto si rifiuta di autorizzare la totale o parziale cancellazione, entro il termine di 30 giorni egli deve emanare una relativa
 decisione impugnabile.
-
-1.1.2011
-
-Legge d'introduzione al Codice civile svizzero
-
 Art.
 
 135 1)
@@ -2420,19 +2413,27 @@ I.
 
 Del pegno mobiliare
 
-210.100
-
 Art. 136
 1
-Il Gran Consiglio è competente per emanare un'ordinanza concernente i 1. Ordinanza
-d'esecuzione e
+Il Gran Consiglio è competente per emanare un'ordinanza concernente i
 pegni sul bestiame, in cui vengono designati i circoli e i funzionari.
-d'attuazione
 2
 Il Governo è competente per emanare un'ordinanza sull'esercizio del
 prestito a pegno e del mestiere di rigattiere.
 
+1) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 131
+
+cpv. 1 cif. 1
+
+38
+
+1.7.2011
+
+Legge d'introduzione al Codice civile svizzero
+
 K.
+
+210.100
 
 Del registro fondiario
 
@@ -2444,57 +2445,64 @@ circondario di registro fondiario.
 2
 Il Governo ha la facoltà di riunire a seconda delle necessità della tenuta
 del registro fondiario più comuni in un solo circondario.
-3 2)
+3 1)
 Le decisioni del Governo secondo i capoversi 1 e 2 sono definitive.
 Art. 138
 L'ufficiale di registro fondiario e i necessari supplenti vengono nominati II. Ufficiale di
 registro fondiario
 dal circondario per un periodo di carica di sei anni.
-2 3)
+2 2)
 Possono essere nominati ufficiali di registro fondiario solo le persone
 in possesso di un certificato di abilitazione rilasciato o riconosciuto dal
 Governo, il quale in casi motivati può autorizzare delle eccezioni. La
 decisione del Governo è definitiva.
 1
 
-Art. 139 4)
+Art. 139 3)
 1
 La vigilanza sul registro fondiario spetta al dipartimento designato dal III. Vigilanza
-Governo. 5)
+Governo. 4)
+2
+L'autorità di vigilanza ispeziona regolarmente la gestione degli uffici del
+registro fondiario, adotta le misure atte a prevenire ed eliminare situazioni
+inadeguate o irregolari e punisce le violazioni degli obblighi d'ufficio
+commesse dai funzionari e impiegati dell'ufficio del registro fondiario.
+Art. 139a 5)
+Contro le decisioni dell'ufficiale del registro e la sua gestione è dato il IV. Ricorso in
+di
+ricorso di registro fondiario all'autorità di vigilanza conformemente al- materia
+registro fondiario
+l'articolo 956 capoverso 2 CC 6).
+1
 
-1) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 131
-
-cpv. 1 cif. 1
-2) Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
+1) Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
 
 AGS 2006, FUC 3406; entrata in vigore il 1° gen. 2007
-3) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+2) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3406; entrato in vigore il 1° gen. 2007
-4) Testo giusta decreto popolare del 25 giu. 1995; M del 15 novembre 1994, 559;
+3) Testo giusta decreto popolare del 25 giu. 1995; M del 15 novembre 1994, 559;
 
 PGC 1994/95, 883
 DG del 12 sett. 1995 è competente il Dipartimento dell'economia
 pubblica e socialità
+5) Introduzione giusta decreto popolare del 25 giu. 1995; M del 15 novembre
+1994, 559; PGC 1994/95, 883
+6) RS 210
+4) Giusta
 
-5) Giusta
-
-1.1.2011
+1.7.2011
 
 39
 
 210.100
 
 Legge d'introduzione al Codice civile svizzero
-L'autorità di vigilanza ispeziona regolarmente la gestione degli uffici del
-registro fondiario, adotta le misure atte a prevenire ed eliminare situazioni
-inadeguate o irregolari e punisce le violazioni degli obblighi d'ufficio
-commesse dai funzionari e impiegati dell'ufficio del registro fondiario.
-2
+1)La decisione dell'autorità di vigilanza può essere impugnata con
+ricorso di registro fondiario entro 30 giorni dinanzi al Tribunale cantonale.
+La procedura si conforma al Codice di procedura civile 2).
 
-IV. Ricorso in
-materia di
-registro fondiario
+2
 
 V. Tasse
 
@@ -2506,22 +2514,14 @@ VII. Responsabilità
 VIII. Disposizioni
 di attuazione
 
-Art. 139a 1)
-1
-Contro le decisioni dell'ufficiale del registro e la sua gestione è dato il
-ricorso di registro fondiario all'autorità di vigilanza conformemente all'articolo 956 capoverso 2 CC 2).
-2 3)
-La decisione dell'autorità di vigilanza può essere impugnata con
-ricorso di registro fondiario entro 30 giorni dinanzi al Tribunale cantonale.
-La procedura si conforma al Codice di procedura civile 4).
 Art. 140
-Il Governo è autorizzato, mediante ordinanza, a fissare le tasse per l'iscrizione nel registro fondiario e per le relative operazioni di misurazione. 5)
+Il Governo è autorizzato, mediante ordinanza, a fissare le tasse per l'iscrizione nel registro fondiario e per le relative operazioni di misurazione. 3)
 Tali tasse si devolvono al circondario del registro fondiario.
 Art. 141
 1
 Il registro fondiario viene impiantato per comune politico, anche se il
 circondario del registro fondiario abbraccia più comuni.
-2 6)
+2 4)
 Il Governo ha la facoltà di stabilire in quale ordine ed entro quali
 termini i singoli comuni devono eseguire le misurazioni e introdurre il
 registro fondiario. Entscheide der Regierung sind endgültig.
@@ -2530,25 +2530,21 @@ La responsabilità di diritto civile si conforma all'articolo 955 capoversi 1 e
 2.
 Art. 143
 Il Gran Consiglio emana un'ordinanza d'esecuzione sul registro
-fondiario 7).
+fondiario 5).
 
-1) Introduzione giusta decreto popolare del 25 giu. 1995; M del 15 novembre
-
-1994, 559; PGC 1994/95, 883
-2) RS 210
-3) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
+1) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 
 entrato in vigore il 1° gennaio 2011
-4) RS 272
-5) Ordinanza sulle tasse dei registri fondiari, CSC 217.200
-6) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+2) RS 272
+3) Ordinanza sulle tasse dei registri fondiari, CSC 217.200
+4) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3406; entrato in vigore il 1° gen. 2007
-7) CSC 217.100
+5) CSC 217.100
 
 40
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -2615,7 +2611,7 @@ segg.; entrata in vigore il 1° gennaio 2011
 3) Abrogazione giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517
 
 segg.; entrata in vigore il 1° gennaio 2011
-1.1.2011
+1.7.2011
 
 41
 
@@ -2690,7 +2686,7 @@ e completare le loro misurazioni, come pure gli elenchi dei beni e il libro
 maestro, in quanto ciò sia necessario per il nuovo impianto del registro
 fondiario.
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -2738,7 +2734,7 @@ Fanno stato le seguenti eccezioni e restrizioni:
 precedente;
 2. l'ammissibilità di un rimedio legale contro tutte le decisioni comunicate dopo l'entrata in vigore si giudica in base al nuovo diritto.
 
-1.1.2011
+1.7.2011
 
 43
 
@@ -2806,7 +2802,7 @@ CSC 170.050; entrata in vigore il 1° mag. 2007
 
 44
 
-1.1.2011
+1.7.2011
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -2868,7 +2864,7 @@ Legge sull'indennizzo dei danni causati dalla natura non assicurabili
 4) CSC 830.100
 5) CSC 835.100
 
-1.1.2011
+1.7.2011
 
 45
 
@@ -2898,4 +2894,4 @@ Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005
 
 46
 
-1.1.2011
+1.7.2011
