@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.221"
 title: "Règlement d'exécution de la loi sur les mesures en faveur des invalides"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/56134/fr"
+version: "2011-04-20"
+source: "https://www.lexfind.ch/tolv/56135/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10571"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement d'exécution
 de la loi sur les mesures en faveur des invalides
 
 Etat au
-er
-1 janvier 2011
+20 avril 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 1)
@@ -88,11 +87,10 @@ construction, d'agrandissement ou de rénovation;
 b) conformément à la loi, au présent règlement et aux directives du
 Département de la santé et des affaires sociales (ci-après: département),
 s'il s'agit de frais d'exploitation.
+7)
 
 Ecoles
 spécialisées
-
-7)
 
 Art. 4a Pour les écoles spécialisées transférées au Département de
 l’éducation, de la culture et des sports, à savoir le Centre pédagogique de
@@ -102,17 +100,25 @@ d’apprentissages spécialisés Berne, Jura, Neuchâtel (CERAS) et le secteur
 référence dans le cadre de l’application du présent règlement est l’office de
 l’enseignement spécialisé.
 
+Promotion et
+soutien aux
+professions du
+domaine social
+
+Art. 4b8) Le département soutient financièrement, sous forme d'indemnités
+au sens de l'article 3, alinéa 1, lettre a de la loi sur les subventions (LSub), du
+er
+9)
+1 février 1999 , l'organisation neuchâteloise du monde du travail santé-social
+(OrTra santé-social), en vue de promouvoir et de soutenir les professions du
+domaine social
+
 TITRE II
 Personnel
 A. Des établissements spécialisés pour enfants et adolescents
 Directeur
 
-8)
-
-1
-
-Art. 5
-Le directeur doit posséder la formation, l'expérience et les aptitudes
+Art. 510) 1Le directeur doit posséder la formation, l'expérience et les aptitudes
 nécessaires à la bonne marche de l'établissement. Il doit être muni:
 a) du titre requis par la législation cantonale en matière d'enseignement
 public, si l'établissement dispense à ses pensionnaires un enseignement
@@ -130,6 +136,25 @@ En cas de nécessité, le SDES peut déroger exceptionnellement aux
 dispositions du présent article; il peut subordonner sa décision à
 l'accomplissement de certaines conditions, notamment à la fréquentation de
 cours.
+
+5)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+7)
+Introduit par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
+8)
+er
+Introduit par A du 20 avril 2011 (FO 2011 N° 17) avec effet rétroactif au 1 janvier 2011
+9)
+RSN 601.8
+10)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+6)
+
+2
+
+820.221
 Enseignants
 
 Art. 6 Si l'établissement dispense à ses pensionnaires un enseignement
@@ -139,25 +164,7 @@ législation cantonale en matière d'enseignement public.
 
 Educateurs
 
-5)
-6)
-7)
-8)
-
-2
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-Introduit par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-
-820.221
-9)
-
-1
-
-Art. 7
-Les personnes chargées de l'éducation des enfants ou des
+Art. 711) 1Les personnes chargées de l'éducation des enfants ou des
 adolescents doivent avoir la formation et les aptitudes nécessaires.
 2
 
@@ -171,7 +178,7 @@ socio-professionnel ou d'une formation reconnue équivalente par le SDES,
 après consultation des organismes paritaires concernés.
 
 B. Des homes pour invalides
-Art. 810) 1La direction ainsi que le personnel éducatif et d'encadrement
+Art. 812) 1La direction ainsi que le personnel éducatif et d'encadrement
 doivent posséder la formation, l'expérience et les aptitudes nécessaires à la
 bonne marche de tels homes.
 2
@@ -183,9 +190,7 @@ b) les personnes bénéficiant d'une formation reconnue équivalente par le
 SDES.
 
 C. Des ateliers d'occupation permanente et centres de réadaptation
-1
-
-Art. 9 La direction et les cadres responsables de l'atelier doivent posséder la
+Art. 9 1La direction et les cadres responsables de l'atelier doivent posséder la
 formation et les aptitudes nécessaires à la bonne marche de l'entreprise. Il en
 est de même pour le personnel d'encadrement.
 2
@@ -200,35 +205,38 @@ D. Dispositions communes
 Engagement
 a) personnel
 
-Art. 1011)
+Art. 1013)
 
 b) stagiaires
 
-Art. 1112)
+Art. 1114)
 
 Secret de fonction
 
-Art. 12 1Il est interdit aux personnes travaillant, à quelque titre que ce soit,
+Art. 12 Il est interdit aux personnes travaillant, à quelque titre que ce soit,
 dans un établissement de divulguer des faits dont elles ont eu connaissance
+
+1
+
+11)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+13)
+Abrogé par A du 20 février 2006 (FO 2006 N° 15)
+14)
+Abrogé par A du 20 février 2006 (FO 2006 N° 15)
+12)
+
+3
+
+820.221
 dans l'exercice de leurs fonctions et qui doivent rester secrets en raison de
 leur nature, des circonstances ou d'instructions spéciales.
 2
 
 Il est également interdit, dans les mêmes limites, de communiquer à un tiers
 ou de conserver des documents de service en original ou en copie.
-9)
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-11)
-Abrogé par A du 20 février 2006 (FO 2006 N° 15)
-12)
-Abrogé par A du 20 février 2006 (FO 2006 N° 15)
-10)
-
-3
-
-820.221
 3
 
 Il ne peut être dérogé aux dispositions du présent article qu'en faveur de tiers
@@ -253,9 +261,7 @@ Gestion
 A. Dispositions communes
 Documents
 
-13)
-
-Art. 14
+Art. 1415)
 
 1
 
@@ -287,25 +293,23 @@ invalides et centres de réadaptation
 Obligation de
 renseigner
 
-Art. 1514) 1Les établissements ou homes sont tenus de fournir en tout temps
+Art. 1516) 1Les établissements ou homes sont tenus de fournir en tout temps
 au SDES tous renseignements et tous documents sur leur activité, leur
 personnel et leurs pensionnaires.
+15)
+
+4
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+
+820.221
 2
 
 Ils doivent informer le SDES de tout changement apporté à leurs statuts, à
 leur organisation ou à leur activité.
 
-13)
-14)
-
-4
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-
-820.221
 C. Ateliers d'occupation
-Art. 1615) 1Le SDES doit pouvoir, en tout temps, examiner le fonctionnement
+Art. 1617) 1Le SDES doit pouvoir, en tout temps, examiner le fonctionnement
 des ateliers d'occupation. Sur demande, les directions sont tenues de fournir
 en tout temps renseignements, rapports et dossiers.
 2
@@ -325,7 +329,7 @@ Participation aux frais d'exploitation
 A. Pour les établissements spécialisés pour enfants et adolescents
 Montant
 
-16)
+18)
 
 Art. 17
 Les frais d'exploitation pris en charge par l'Etat représentent la
@@ -340,35 +344,35 @@ et
 présent règlement, après déduction des subventions de l'assuranceinvalidité à l'exploitation.
 
 B. Pour les centres de réadaptation
-Art. 1817) Les frais d'exploitation pris en charge par l'Etat représentent
+Art. 1819) Les frais d'exploitation pris en charge par l'Etat représentent
 l'excédent de dépenses calculé conformément aux articles 23 à 27 du présent
 règlement, après déduction des subventions de l'assurance-invalidité à
 l'exploitation.
 
 C. Pour les homes pour invalides
-18)
-
-Art. 19
-Les frais d'exploitation pris en charge par l'Etat représentent la
+Art. 1920) Les frais d'exploitation pris en charge par l'Etat représentent la
 différence entre:
+
+16)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+18)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+19)
+Teneur selon A du 15 août 2007 (FO 2007 N° 61)
+20)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+17)
+
+5
+
+820.221
 – la part du prix de pension facturée au pensionnaire ou à ses parents,
 subsidiairement à l'assistance publique ou à d'autres répondants, fixée en
 fonction des ressources du pensionnaire (rente AI, allocation d'impotence,
 prestations complémentaires, revenus de titres, etc.) par le SDES, sur la
 base des directives du département,
-15)
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-17)
-Teneur selon A du 15 août 2007 (FO 2007 N° 61)
-18)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-16)
-
-5
-
-820.221
 et
 – l'excédent de dépenses calculé conformément aux articles 23 à 27 du
 présent règlement, après déduction des subventions de l'assuranceinvalidité à l'exploitation.
@@ -376,19 +380,27 @@ Art. 20 Le subside d'exploitation est versé pour chaque pensionnaire jusqu'à
 l'âge légal AVS au plus tard.
 
 D. Pour les ateliers d'occupation
-Art. 2119) Les frais d'exploitation pris en charge par l'Etat représentent
+Art. 2121) Les frais d'exploitation pris en charge par l'Etat représentent
 l'excédent de dépenses calculé conformément aux articles 23 à 27 du présent
 règlement, après déduction des subventions de l'assurance-invalidité à
 l'exploitation.
 
 E. Dispositions communes
-Art. 2220) Si une personne morale ou une corporation de droit public exploite
+22)
+
+Art. 22
+Si une personne morale ou une corporation de droit public exploite
 plusieurs établissements, la participation de l'Etat fait l'objet d'un calcul spécial
 pour chacun d'eux.
 Charges prises en
 considération
 
-Art. 2321) 1Sont prises en considération les charges réelles occasionnées par
+23)
+
+1
+
+Art. 23
+Sont prises en considération les charges réelles occasionnées par
 une gestion judicieuse et économique et dûment comptabilisées, qu'elles
 soient couvertes par l'établissement lui-même ou par un fonds qui en dépend.
 2
@@ -409,22 +421,22 @@ prévoyance en faveur du personnel sous la forme de contribution d'entrée
 ou de rappels de cotisations, dans la mesure où ces prestations ont été
 préalablement admises par le SDES;
 d) les rentes et allocations versées à d'anciens employés;
-e) la valeur des denrées fournies par une exploitation agricole annexe, mais
-au maximum jusqu'à concurrence des prix du marché;
-f) les frais d'acquisition du linge de maison et des vêtements professionnels, à
-l'exclusion des frais de linge et de vêtements personnels des pensionnaires;
-19)
+21)
 
 Teneur selon A du 15 août 2007 (FO 2007 N° 61)
 Teneur selon A du 15 août 2007 (FO 2007 N° 61)
-21)
+23)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 3 septembre 1997 (FO 1997 N°
 68) et A du 15 août 2007 (FO 2007 N° 61)
-20)
+22)
 
 6
 
 820.221
+e) la valeur des denrées fournies par une exploitation agricole annexe, mais
+au maximum jusqu'à concurrence des prix du marché;
+f) les frais d'acquisition du linge de maison et des vêtements professionnels, à
+l'exclusion des frais de linge et de vêtements personnels des pensionnaires;
 g) les frais de surveillance médicale et d'hygiène;
 h) l'amortissement des immeubles:
 – jusqu'à concurrence de 2% au maximum de leur valeur d'acquisition,
@@ -464,6 +476,10 @@ n) les frais effectifs d'entretien et de réparation des biens mobiliers;
 o) les intérêts versés effectivement à des tiers;
 p) le solde des frais de l'aumônerie spécialisée organisée dans certaines
 institutions, après versement de la contribution des églises.
+
+7
+
+820.221
 Charges non
 prises en
 considération
@@ -473,9 +489,6 @@ a) les dépenses occasionnées par la participation de la direction et du
 personnel à des congrès professionnels en Suisse ou à l'étranger, ainsi
 qu'à des manifestations similaires;
 b) les sommes versées aux pensionnaires à titre d'argent de poche;
-7
-
-820.221
 c) la valeur des cadeaux faits au personnel, aux stagiaires ou à des
 pensionnaires;
 d) les frais de contribution à l'entretien d'anciens pensionnaires;
@@ -489,6 +502,7 @@ i) l'amortissement des immeubles non bâtis;
 j) les sommes dont est débité le compte d'exploitation pour la constitution de
 fonds de réserve, en dehors des cas prévus à l'article 26 du présent
 règlement.
+
 Recettes prises en Art. 25
 considération
 
@@ -526,19 +540,20 @@ c) le produit des collectes et autres recettes de même nature;
 d) les dons et legs.
 Art. 27 Les charges et recettes des exploitations agricoles annexes ne sont
 prises en considération, dans la mesure prévue aux articles 23 à 26, que si
-ces exploitations servent principalement à l'approvisionnement de
-l'établissement ou si elles revêtent une grande importance pour l'application de
-mesures éducatives ou pédagogiques.
 
 8
 
 820.221
+ces exploitations servent principalement à l'approvisionnement de
+l'établissement ou si elles revêtent une grande importance pour l'application de
+mesures éducatives ou pédagogiques.
+
 TITRE VI
 Procédure
 Demande
 a) ordinaire
 
-Art. 2822) 1Un établissement ou atelier d'occupation ne peut prétendre à une
+Art. 2824) 1Un établissement ou atelier d'occupation ne peut prétendre à une
 participation aux frais d'exploitation enregistrés pendant un exercice déterminé
 que s'il adresse à cet effet une requête au SDES dans les 6 mois qui suivent
 la clôture de cet exercice.
@@ -547,28 +562,32 @@ la clôture de cet exercice.
 La demande de participation doit être rédigée sur une formule spéciale
 délivrée par le secrétariat aux maisons d'enfants et être accompagnée de
 toutes les pièces justificatives exigées.
-23)
-
 b) extraordinaire
 
-Art. 29
-Si un établissement ou atelier d'occupation éprouve des difficultés
+Art. 2925) Si un établissement ou atelier d'occupation éprouve des difficultés
 de trésorerie et qu'il est à même de l'établir, il peut obtenir du SDES un ou des
 acomptes provisoires.
 
 Recours
 
-Art. 3024) Les décisions prises par le SDES peuvent faire l'objet d'un recours
+Art. 3026) Les décisions prises par le SDES peuvent faire l'objet d'un recours
 au département, puis au Tribunal cantonal, conformément à la loi sur
 l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
-198325), et à la loi sur la procédure et la juridiction administratives, du 27 juin
-197926).
+27)
+1983 , et à la loi sur la procédure et la juridiction administratives, du 27 juin
+28)
+1979 .
 
 TITRE VII
 Octroi de subsides en cas de placement dans des établissements
 ou ateliers, homes, sis hors du canton, d'enfants, d'adolescents,
 d'invalides adultes domiciliés dans le canton
-Art. 3127) 1Les placements hors du canton dans un établissement ou un
+29)
+
+1
+
+Art. 31
+Les placements hors du canton dans un établissement ou un
 home d’enfants, d’adolescents ou d’adultes invalides domiciliés dans le
 canton, ou la fréquentation d’ateliers d’occupation hors du canton par ces
 mêmes personnes sont régis par la convention intercantonale relative aux
@@ -587,33 +606,35 @@ lequel se trouve l’établissement, le home ou l’atelier d’occupation.
 Le Conseil d’Etat peut reconnaître par voie d’arrêté des établissements,
 homes ou ateliers sis hors du canton qui ne font pas partie de la liste établie
 par la CIIS, mais pour lesquels un subside cantonal est versé en cas de
-placement d’enfants, d’adolescents ou d’adultes invalides domiciliés dans le
-canton, agréé au préalable par le SDES.
-
-22)
+24)
 
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
 er
 et A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-25)
-RSN 152.100
-26)
-RSN 152.130
 27)
+RSN 152.100
+28)
+RSN 152.130
+29)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-23)
-24)
+25)
+26)
 
 9
 
 820.221
+placement d’enfants, d’adolescents ou d’adultes invalides domiciliés dans le
+canton, agréé au préalable par le SDES.
+
 TITRE VIII
 Frais de construction
 Frais considérés
 
-Art. 32 1Sont considéré comme frais de construction au sens de la loi, et
+1
+
+Art. 32 Sont considéré comme frais de construction au sens de la loi, et
 pour autant qu'il concernent des immeubles nécessaires au fonctionnement de
 l'institution, les dépenses pour:
 a) la construction, l'agrandissement ou la transformation de bâtiments, y
@@ -629,9 +650,14 @@ Sont en outre applicables, par analogie et lorsque les projets sont également
 subventionnés par l'assurance-invalidité, les directives de l'office des
 constructions fédérales concernant le calcul de la part du coût de construction
 à considérer dans l'octroi des subventions fédérales.
+30)
+
+1
+
 Procédure
 
-Art. 3328) 1Les demandes de subventions à la construction doivent parvenir
+Art. 33
+Les demandes de subventions à la construction doivent parvenir
 au SDES avant d'engager les dépenses.
 
 Document
@@ -661,6 +687,14 @@ Octroi
 
 Art. 34 Les décisions de subventions sont rendues conformément à la loi et
 au présent règlement.
+
+30)
+
+10
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+
+820.221
 1
 
 Art. 35 Les subventions doivent être restituées si l'institution s'écarte du but
@@ -669,13 +703,6 @@ qui a justifié leur octroi ou interrompt son exploitation.
 
 Le montant à restituer est toutefois diminué d'un vingtième par année
 d'exploitation à compter du moment de leur octroi.
-28)
-
-10
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-
-820.221
 
 TITRE IX
 Dispositions transitoires et finales
@@ -686,16 +713,16 @@ applicable aux demandes de subventions relatives à l'exercice 1988.
 2
 
 Il abroge le règlement d'exécution de la loi sur les mesures en faveur des
-invalides, du 30 avril 197429).
-Art. 3730) 1Le département est chargé de veiller à l'exécution du présent
+invalides, du 30 avril 197431).
+Art. 3732) 1Le département est chargé de veiller à l'exécution du présent
 règlement.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-29)
-30)
+31)
+32)
 
 RLN V 645
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
