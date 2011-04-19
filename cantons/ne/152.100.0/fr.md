@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/60444/fr"
+version: "2011-04-20"
+source: "https://www.lexfind.ch/tolv/60447/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-er
-1 janvier 2011
+20 avril 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -138,7 +137,7 @@ Tâches générales
 de la chancellerie
 d'Etat
 
-Art. 9 1La chancellerie d'Etat remplit les fonctions de secrétariat du Grand
+Art. 96) 1La chancellerie d'Etat remplit les fonctions de secrétariat du Grand
 Conseil et du Conseil d'Etat.
 2
 
@@ -146,51 +145,53 @@ Elle assume les tâches dévolues à l'Etat dans le domaine des droits
 politiques, des publications officielles et de l'information.
 3
 
-L'inspection des finances lui est rattachée administrativement.
+Abrogé
 
 Règlements
 particuliers
 
 Art. 10 L'organisation de chaque département et de la chancellerie fait l'objet
 de règlements particuliers.
-Art. 116)
+Art. 117)
 
 Abrogation
 
 Art. 12 L'arrêté fixant les attributions et l'organisation des départements et de
-la chancellerie, du 13 mai 19977), est abrogé.
+la chancellerie, du 13 mai 19978), est abrogé.
 
 Entrée en vigueur
 
 Art. 13
 
-1
-
-Le présent arrêté entre en vigueur le 31 mai 2005.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
 3)
 4)
 5)
 6)
 7)
+8)
 
 2
+
+1
+
+Le présent arrêté entre en vigueur le 31 mai 2005.
 
 Teneur selon A du 6 juin 2005 (FO 2005 N° 43) et A du 22 décembre 2008 (FO 2008 N° 58)
 Teneur selon A du 22 décembre 2008 (F0 2008 N° 58)
 Teneur selon A du 6 juin 2005 (FO 2005 N° 43) et A du 22 décembre 2008 (F0 2008 N° 58)
+Teneur selon A du 20 avril 2011 (F0 2011 N° 17) avec effet immédiat
 er
 Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 FO 1997 N° 36
 
 152.100.0
-ANNEXE8)
+2
 
-8)
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+ANNEXE9)
+
+9)
 
 er
 
