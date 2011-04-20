@@ -4,8 +4,8 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Traité de Singapour du 27 mars 2006 sur le droit des marques (avec R d'ex.)"
 lang: "fr"
-version: "2009-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20091229/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20091229-fr-pdf-a.pdf"
+version: "2011-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20110421/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20110421-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,9 +18,9 @@ Conclu à Singapour le 27 mars 2006
 Instrument de ratification déposé par la Suisse le 6 juillet 2007
 Entré en vigueur pour la Suisse le 16 mars 2009
 
-(Etat le 29
+(Etat le 21
 
-décembre 2009)
+avril 2011)
 
 Liste des articles
 Art.
@@ -1420,12 +1420,6 @@ Dépositaire
 Le Directeur général est le dépositaire du présent Traité.
 (Suivent les signatures)
 
-24
-
-Traité de Singapour sur le droit des marques
-
-0.232.112.11
-
 Règlement d’exécution
 Liste des règles
 Règle
@@ -1459,6 +1453,10 @@ Conditions relatives à la requête en inscription d’une licence ou à la
 requête en modification ou en radiation de l’inscription d’une licence
 
 Liste des formulaires internationaux types
+24
+
+Traité de Singapour sur le droit des marques
+
 Formulaire no
 Formulaire no
 Formulaire no
@@ -1478,6 +1476,10 @@ Formulaire no 10
 Formulaire no 11
 Formulaire no 12
 
+Règle 1
+
+0.232.112.11
+
 Demande d’enregistrement d’une marque
 Pouvoir
 Requête en inscription de changements de noms ou d’adresses
@@ -1495,13 +1497,6 @@ Requête en inscription d’une licence
 Déclaration de licence
 Déclaration de modification de licence
 Déclaration de radiation de licence
-
-25
-
-0.232.112.11
-Règle 1
-
-Propriété industrielle
 
 Expressions abrégées
 
@@ -1535,11 +1530,20 @@ a)
 
 Lorsque le nom d’une personne doit être indiqué, toute Partie contractante
 peut exiger,
-i) dans le cas d’une personne physique, que le nom à indiquer soit le nom
-de famille ou le nom principal et le ou les prénoms ou noms secondaires de cette personne ou que le nom à indiquer soit, lorsque cette personne le préfère, le ou les noms utilisés habituellement par elle;
-ii) dans le cas d’une personne morale, que le nom à indiquer soit la dénomination officielle complète de cette personne.
 
+25
+
+0.232.112.11
+i)
+
+ii)
 b)
+
+Propriété industrielle
+
+dans le cas d’une personne physique, que le nom à indiquer soit le nom
+de famille ou le nom principal et le ou les prénoms ou noms secondaires de cette personne ou que le nom à indiquer soit, lorsque cette personne le préfère, le ou les noms utilisés habituellement par elle;
+dans le cas d’une personne morale, que le nom à indiquer soit la dénomination officielle complète de cette personne.
 
 Lorsque le nom d’un mandataire doit être indiqué et que ce mandataire est
 un cabinet d’avocats ou un cabinet de conseils en propriété industrielle, toute
@@ -1549,16 +1553,10 @@ ou ce cabinet de conseils utilise habituellement.
 2) [Adresse]
 a)
 
-26
-
 Lorsque l’adresse d’une personne doit être indiquée, toute Partie contractante peut exiger que l’adresse soit indiquée de la façon habituellement requise
 pour une distribution postale rapide à l’adresse en question et, en tout cas,
 comprenne toutes les unités administratives pertinentes jusque et y compris
 le numéro de la maison ou du bâtiment, s’il y en a un.
-
-Traité de Singapour sur le droit des marques
-
-0.232.112.11
 
 b)
 
@@ -1590,6 +1588,12 @@ Précisions relatives à la demande
 1) [Caractères standard] Lorsque l’office d’une Partie contractante utilise des caractères (lettres et chiffres) qu’il considère comme standard et lorsque la demande
 contient une déclaration indiquant que le déposant souhaite que la marque soit
 enregistrée et publiée dans les caractères standard utilisés par l’office, l’office enregistre et publie cette marque dans lesdits caractères standard.
+26
+
+Traité de Singapour sur le droit des marques
+
+0.232.112.11
+
 2) [Marque revendiquant la couleur] Lorsque la demande contient une déclaration
 indiquant que le déposant souhaite revendiquer la couleur comme élément distinctif
 de la marque, l’office peut exiger que la demande indique le nom ou le code de la
@@ -1610,12 +1614,7 @@ ii) d’une reproduction de la marque en noir et blanc lorsque la demande
 contient une déclaration indiquant que le déposant souhaite que la marque soit enregistrée et publiée dans les caractères standard utilisés par
 l’office de cette Partie contractante.
 
-27
-
-0.232.112.11
 b)
-
-Propriété industrielle
 
 Lorsque la demande contient une déclaration indiquant que le déposant souhaite revendiquer la couleur comme élément distinctif de la marque, une
 Partie contractante ne peut pas exiger plus de cinq reproductions de la marque en noir et blanc et cinq reproductions de la marque en couleur.
@@ -1654,6 +1653,12 @@ L’al. 3a)i) et b) est applicable mutatis mutandis.
 
 5) [Marque hologramme, marque de mouvement, marque de couleur, marque de
 position] Lorsque la demande contient une déclaration indiquant que la marque est
+27
+
+0.232.112.11
+
+Propriété industrielle
+
 une marque hologramme, une marque de mouvement, une marque de couleur ou une
 marque de position, une Partie contractante peut exiger une ou plusieurs reproductions de la marque et des précisions sur celle-ci, selon ce que prévoit la législation de
 la Partie contractante.
@@ -1671,13 +1676,6 @@ peut être exigée.
 compose, en tout ou en partie, d’un ou plusieurs mots d’une langue autre que la
 langue ou que l’une des langues admises par l’office, une traduction de ce ou ces
 mots dans cette langue ou dans l’une de ces langues peut être exigée.
-
-28
-
-Traité de Singapour sur le droit des marques
-
-0.232.112.11
-
 9) [Délai pour la fourniture d’une preuve établissant l’usage effectif de la marque]
 Le délai visé à l’art. 3.3) n’est pas inférieur à six mois à compter de la date
 d’acceptation de la demande par l’office de la Partie contractante auprès duquel la
@@ -1697,7 +1695,14 @@ de la communication visée dans cet article par l’office de la Partie contract
 intéressée et n’est pas inférieur à un mois lorsque l’adresse de la personne au nom de
 laquelle cette communication est faite se situe sur le territoire de cette Partie contractante et à deux mois lorsque cette adresse se situe hors du territoire de cette Partie
 contractante.
+
+28
+
+Traité de Singapour sur le droit des marques
+
 Règle 5
+
+0.232.112.11
 
 Précisions relatives à la date de dépôt
 
@@ -1716,12 +1721,7 @@ tous les éléments exigés qui sont mentionnés à l’art. 5.1)a) et à laquel
 lieu, les taxes exigées qui sont visées à l’art. 5.2)a) ont été payées à l’office. Sinon,
 la demande est considérée comme n’ayant pas été déposée.
 
-29
-
-0.232.112.11
 Règle 6
-
-Propriété industrielle
 
 Précisions relatives aux communications
 
@@ -1754,9 +1754,15 @@ ii)
 
 peut permettre, en lieu et place d’une signature manuscrite, l’utilisation
 d’autres formes de signature, telles qu’une signature imprimée ou apposée
+
+29
+
+0.232.112.11
+
+Propriété industrielle
+
 au moyen d’un timbre, ou l’utilisation d’un sceau ou d’une étiquette portant
 un code à barres;
-
 iii) peut exiger, lorsque la personne physique qui signe la communication est
 ressortissante de ladite Partie contractante et qu’elle a son adresse sur le territoire de celle-ci, ou lorsque la personne morale au nom de laquelle la
 communication est signée est constituée dans le cadre de la législation de
@@ -1770,12 +1776,6 @@ communication ainsi reçue.
 5) [Original d’une communication sur papier déposée par des moyens de transmission électroniques] Une Partie contractante qui prévoit le dépôt de communications
 sur papier par des moyens de transmission électroniques peut exiger que l’original
 d’une communication ainsi transmise soit déposé
-
-30
-
-Traité de Singapour sur le droit des marques
-
-0.232.112.11
 
 i)
 
@@ -1807,7 +1807,13 @@ visée à l’art. 26.1)ii),
 iii) un service postal officiel,
 iv) une entreprise d’acheminement du courrier ou un organisme indiqués par la
 Partie contractante,
+30
+
+Traité de Singapour sur le droit des marques
+
 v)
+
+0.232.112.11
 
 une adresse autre que les adresses désignées de l’office.
 
@@ -1836,12 +1842,6 @@ iii) une représentation de la marque, accompagnée de l’indication de la date
 laquelle, à la connaissance du déposant ou du mandataire, l’office a reçu la
 demande et d’un numéro d’identification attribué à la demande par le déposant ou le mandataire.
 
-31
-
-0.232.112.11
-
-Propriété industrielle
-
 2) [Interdiction d’autres conditions] Aucune Partie contractante ne peut exiger que
 des conditions autres que celles qui sont énoncées à l’al. 1) soient remplies aux fins
 d’identification d’une demande lorsque celle-ci n’a pas encore de numéro ou que
@@ -1868,8 +1868,12 @@ i)
 
 contienne l’indication de l’identité du requérant, du numéro de la demande
 ou de l’enregistrement en cause et du délai considéré, et
+31
 
+0.232.112.11
 ii)
+
+Propriété industrielle
 
 soit présentée dans un délai qui ne doit pas être inférieur à deux mois à
 compter de la date d’expiration du délai considéré.
@@ -1892,18 +1896,12 @@ même temps que la présentation de la requête.
 3) [Conditions relatives au rétablissement des droits en vertu de l’art. 14.2)iii)]
 a)
 
-32
-
 Une Partie contractante peut exiger que la requête en rétablissement des
 droits visée à l’art. 14.2)iii)
 i) contienne l’indication de l’identité du requérant, du numéro de la
 demande ou de l’enregistrement en cause et du délai considéré, et
 ii) indique les faits et les preuves à l’appui des raisons de l’inobservation
 du délai considéré.
-
-Traité de Singapour sur le droit des marques
-
-0.232.112.11
 
 b)
 
@@ -1939,6 +1937,13 @@ pour l’accomplissement d’un acte dans une procédure inter partes,
 
 vi) pour la remise de la déclaration visée à l’art. 3.1)a)vii) ou de la déclaration
 visée à l’art. 3.1)a)viii),
+
+32
+
+Traité de Singapour sur le droit des marques
+
+0.232.112.11
+
 vii) pour la remise d’une déclaration qui, conformément à la législation de la
 Partie contractante, peut fixer une nouvelle date de dépôt pour une demande
 en instance, et
@@ -1963,13 +1968,6 @@ vi) si le preneur de licence a fait élection de domicile, le domicile élu;
 vii) s’il y a lieu, le nom d’un État dont le preneur de licence est ressortissant, le nom d’un État dans lequel le preneur de licence est domicilié et
 le nom d’un État dans lequel le preneur de licence a un établissement
 industriel ou commercial effectif et sérieux;
-
-33
-
-0.232.112.11
-
-Propriété industrielle
-
 viii) lorsque le titulaire ou le preneur de licence est une personne morale, la
 forme juridique de cette personne morale ainsi que l’État et, le cas
 échéant, la division territoriale de cet État, dont la législation a servi de
@@ -1984,12 +1982,21 @@ xi) le fait que la licence est une licence exclusive, une licence non exclusive 
 xii) le cas échéant, le fait que la licence ne concerne qu’une partie du territoire visé par l’enregistrement, avec une indication explicite de cette
 partie du territoire;
 xiii) la durée de la licence.
+
 b)
 
 Une Partie contractante peut exiger que la requête en modification ou radiation de l’inscription d’une licence visée à l’art. 18.1) contienne une partie ou
 la totalité des indications ou éléments suivants:
 i) les indications mentionnées aux points i) à ix) du sous-al. a),
-ii) si la modification ou la radiation concerne l’une des indications ou l’un
+
+33
+
+0.232.112.11
+ii)
+
+Propriété industrielle
+
+si la modification ou la radiation concerne l’une des indications ou l’un
 des éléments mentionnés au sous-al. a), la nature et la portée de la
 modification ou radiation dont l’inscription est demandée.
 
@@ -2011,20 +2018,13 @@ signé par lui.
 3) [Documents à l’appui d’une modification de l’inscription d’une licence]
 a)
 
-34
-
 Une Partie contractante peut exiger que la requête en modification de
 l’inscription d’une licence soit accompagnée, au choix du requérant, de l’un
 des éléments suivants:
-
-Traité de Singapour sur le droit des marques
-
 i)
 ii)
 
 b)
-
-0.232.112.11
 
 des pièces à l’appui de la modification demandée de l’inscription de la
 licence, ou
@@ -2039,6 +2039,9 @@ un document signé par lui.
 4) [Documents à l’appui d’une radiation de l’inscription d’une licence] Une Partie
 contractante peut exiger que la requête en radiation de l’inscription d’une licence
 soit accompagnée, au choix du requérant, de l’un des éléments suivants:
+
+34
+
 i)
 
 des pièces à l’appui de la radiation demandée de l’inscription de la licence,
@@ -2051,11 +2054,9 @@ contenu correspond à celui du formulaire de déclaration de radiation de
 licence prévu dans le présent règlement d’exécution, signée à la fois par le
 titulaire et le preneur de licence.
 
-35
-
 0.232.112.11
 
-Propriété industrielle
+Traité de Singapour sur le droit des marques
 
 Formulaire international Type no 1
 
@@ -2063,7 +2064,7 @@ Demande d’enregistrement d’une marque
 présentée à l’office de _____________
 Réservé à l’office
 
-Numéro de référence du déposant:4__________________________________
+Numéro de référence du déposant:4 _________________________________
 Numéro de référence du mandataire:4 ________________________________
 
 1.
@@ -2107,8 +2108,6 @@ Etat de l’établissement:6
 5
 6
 
-36
-
 Le numéro de référence attribué par le déposant ou le numéro de référence attribué par le
 mandataire à la présente demande peut être indiqué ici.
 Les noms à indiquer sous a) et b) sont soit les noms complets du déposant soit les noms
@@ -2116,9 +2115,11 @@ utilisés habituellement par celui-ci.
 On entend par «établissement» un établissement industriel ou commercial effectif et
 sérieux.
 
+35
+
 0.232.112.11
 
-Traité de Singapour sur le droit des marques
+Propriété industrielle
 
 (Formulaire no 1, page 2)
 2.5
@@ -2130,7 +2131,7 @@ législation a servi de cadre à la constitution de ladite personne morale:
 
 2.6
 
-Cocher cette case en cas de pluralité de déposants; si tel est le cas, en
+ Cocher cette case en cas de pluralité de déposants; si tel est le cas, en
 dresser la liste sur une feuille supplémentaire et indiquer, pour chacun
 d’eux, les éléments d’information demandés aux points 2.1 ou 2.2, 2.3,
 2.4 et 2.5.7
@@ -2141,11 +2142,11 @@ Mandataire
 
 3.1
 
-Le déposant n’a pas de mandataire.
+ Le déposant n’a pas de mandataire.
 
 3.2
 
-Le déposant a un mandataire.
+ Le déposant a un mandataire.
 
 3.2.1
 
@@ -2167,24 +2168,26 @@ Numéro(s) de télécopieur:
 Adresse électronique:
 3.2.2
 
-Le pouvoir a déjà été remis à l’office.
+ Le pouvoir a déjà été remis à l’office.
 Numéro d’ordre: ____________ 8
 
 3.2.3
 
-Le pouvoir est joint.
+ Le pouvoir est joint.
 
 3.2.4
 
-Le pouvoir sera remis à une date ultérieure.
+ Le pouvoir sera remis à une date ultérieure.
 
 3.2.5
 
-Aucun pouvoir n’est nécessaire.
+ Aucun pouvoir n’est nécessaire.
 
 7
 
 8
+
+36
 
 Lorsque la liste figurant sur la feuille supplémentaire indique plusieurs déposants avec
 des adresses différentes mais qu’il n’y a pas de mandataire, l’adresse à utiliser pour la
@@ -2192,11 +2195,9 @@ correspondance doit être soulignée sur la feuille supplémentaire.
 Ne rien indiquer si un numéro d’ordre n’a pas été ou n’a pas encore été attribué au
 pouvoir ou si le déposant ou le mandataire ne connaît pas encore le numéro d’ordre.
 
-37
+Traité de Singapour sur le droit des marques
 
 0.232.112.11
-
-Propriété industrielle
 
 (Formulaire no 1, page 3)
 4.
@@ -2206,7 +2207,7 @@ Domicile élu9
 5.
 
 Revendication de priorité
-Le déposant revendique la priorité suivante:
+ Le déposant revendique la priorité suivante:
 
 5.1
 
@@ -2227,11 +2228,11 @@ revendiquée11
 
 5.4.1
 
-est jointe.
+ est jointe.
 
 5.4.2
 
-sera remise dans les trois mois à compter de la date de dépôt de la
+ sera remise dans les trois mois à compter de la date de dépôt de la
 présente demande.
 
 5.5
@@ -2240,16 +2241,16 @@ La traduction de la copie certifiée conforme
 
 5.5.1
 
-est jointe.
+ est jointe.
 
 5.5.2
 
-sera remise dans les trois mois à compter de la date de dépôt de la
+ sera remise dans les trois mois à compter de la date de dépôt de la
 présente demande.
 
 5. 6
 
-Cocher cette case si la priorité est revendiquée sur la base de plusieurs
+ Cocher cette case si la priorité est revendiquée sur la base de plusieurs
 dépôts; si tel est le cas, dresser la liste de ces dépôts sur une feuille
 supplémentaire et indiquer, pour chacun d’entre eux, les éléments
 d’information demandés aux points 5.1, 5.2, 5.3, 5.4 et 5.5 et les produits ou les services mentionnés dans chacun d’entre eux.
@@ -2259,8 +2260,6 @@ d’information demandés aux points 5.1, 5.2, 5.3, 5.4 et 5.5 et les produits o
 10
 
 11
-
-38
 
 Le domicile élu doit être indiqué dans l’emplacement réservé à cet effet sous le titre de la
 rubrique 4 lorsque le déposant ou, en cas de pluralité de déposants, aucun des déposants
@@ -2275,21 +2274,23 @@ pas le nom de l’office mais celui du pays.
 On entend par «copie certifiée conforme» une copie de la demande dont la priorité est
 revendiquée, certifiée conforme par l’office qui a reçu cette demande.
 
-Traité de Singapour sur le droit des marques
+37
 
 0.232.112.11
+
+Propriété industrielle
 
 (Formulaire no 1, page 4)
 6.
 
 Enregistrement(s) dans le pays (l’office) d’origine12
-Le ou les certificats d’enregistrement dans le pays (l’office) d’origine
+ Le ou les certificats d’enregistrement dans le pays (l’office) d’origine
 sont joints.
 
 7.
 
 Protection résultant d’une présentation dans une exposition
-Cocher cette case si le déposant souhaite bénéficier d’une protection
+ Cocher cette case si le déposant souhaite bénéficier d’une protection
 résultant de la présentation de produits ou de services dans une
 exposition. Si tel est le cas, donner des précisions sur une feuille
 supplémentaire.
@@ -2300,21 +2301,21 @@ Représentation de la marque
 
 8.1
 
-La marque est un signe visible.
+ La marque est un signe visible.
 
 8.1.1
 
 Reproduction de la marque:
-(8 cm × 8 cm)
+(8 cm  8 cm)
 
 8.2
 
-Le déposant souhaite que l’office enregistre et publie la marque dans
+ Le déposant souhaite que l’office enregistre et publie la marque dans
 les caractères standard utilisés par celui-ci.13
 
 8.3
 
-La couleur est revendiquée comme élément distinctif de la marque.
+ La couleur est revendiquée comme élément distinctif de la marque.
 
 8.3.1
 
@@ -2326,7 +2327,9 @@ Principales parties de la marque qui ont ces couleurs:
 
 8.4
 
-Il s’agit d’une marque tridimensionnelle.
+ Il s’agit d’une marque tridimensionnelle.
+
+
 _____ 15 vues différentes de la marque sont jointes.
 
 8.5
@@ -2335,17 +2338,19 @@ La marque est une
 
 8.5.1
 
-marque hologramme.
+ marque hologramme.
 
 8.5.2
 
-marque de mouvement.
+ marque de mouvement.
 
 12
 13
 
 14
 15
+
+38
 
 A remplir lorsque le déposant souhaite fournir une preuve en vertu de l’art. 6quinquies A.1)
 de la Convention de Paris au moment du dépôt de la demande.
@@ -2359,20 +2364,18 @@ Si plusieurs vues différentes de la marque ne figurent pas dans le carré prév
 8 mais sont jointes au présent formulaire, cocher cette case et indiquer le nombre de ces
 vues.
 
-39
+Traité de Singapour sur le droit des marques
 
 0.232.112.11
-
-Propriété industrielle
 
 (Formulaire no 1, page 5)
 8.5.3
 
-marque de couleur.
+ marque de couleur.
 
 8.5.4
 
-marque de position.
+ marque de position.
 
 8.6
 
@@ -2387,9 +2390,11 @@ _____ 17 reproduction(s) de la marque en noir et blanc est (sont) jointe(s).
 _____ 17 reproduction(s) de la marque en couleur est (sont) jointe(s).
 
 8.9
+
+ La marque est un signe non visible.18
+
 9.
 
-La marque est un signe non visible.18
 Translittération de la marque
 La marque ou une partie de la marque est translittérée comme suit:
 
@@ -2402,7 +2407,7 @@ La marque ou une partie de la marque est traduite comme suit:
 
 Produits ou services
 Noms des produits ou des services:19
-Cocher cette case si la place prévue ci-dessus est insuffisante; si tel est
+ Cocher cette case si la place prévue ci-dessus est insuffisante; si tel est
 le cas, donner le nom des produits ou des services sur une feuille
 supplémentaire.
 
@@ -2412,8 +2417,6 @@ supplémentaire.
 18
 
 19
-
-40
 
 En ce qui concerne ces types de marques, l’office d’une Partie contractante peut exiger
 une ou plusieurs reproductions de la marque et des précisions sur celle-ci, selon ce que
@@ -2431,9 +2434,11 @@ de services doit être présenté dans l’ordre des classes de la classificatio
 tous les produits ou services appartiennent à une seule classe de la classification de Nice,
 le numéro de cette classe doit être indiqué.
 
-Traité de Singapour sur le droit des marques
+39
 
 0.232.112.11
+
+Propriété industrielle
 
 (Formulaire no 1, page 6)
 12.
@@ -2443,16 +2448,16 @@ effectif de la marque; preuve de l’usage effectif
 
 12.1
 
-Cocher cette case si une déclaration est jointe.
+ Cocher cette case si une déclaration est jointe.
 
 12.2
 
-Cocher cette case si une preuve de l’usage effectif est jointe.
+ Cocher cette case si une preuve de l’usage effectif est jointe.
 
 13.
 
 Conditions relatives aux langues
-Cocher cette case si une pièce est jointe pour remplir toute condition
+ Cocher cette case si une pièce est jointe pour remplir toute condition
 relative aux langues qui est applicable à l’égard de l’office.20
 
 14.
@@ -2470,11 +2475,11 @@ utilisé, par ou au nom du
 
 14.2.1
 
-déposant.
+ déposant.
 
 14.2.2
 
-mandataire.
+ mandataire.
 
 14.3
 
@@ -2500,18 +2505,18 @@ Mode de paiement:
 16.
 
 Feuilles supplémentaires et pièces jointes
-Cocher cette case si des feuilles supplémentaires ou des pièces sont
+ Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
 20
 
+40
+
 Cette case ne doit pas être utilisée si l’office n’admet pas plus d’une langue.
 
-41
+Traité de Singapour sur le droit des marques
 
 0.232.112.11
-
-Propriété industrielle
 
 Formulaire international Type no 2
 
@@ -2554,8 +2559,6 @@ Adresse électronique:
 21
 22
 
-42
-
 Le numéro de référence attribué au présent pouvoir par la personne qui fait la constitution
 de mandataire peut être indiqué ici.
 Si la personne qui fait la constitution de mandataire est le déposant (ou l’un des
@@ -2566,9 +2569,11 @@ dans le registre des marques. Si ladite personne est une personne intéressée m
 un déposant ni un titulaire, le nom qui doit être indiqué est le nom complet de cette
 personne ou le nom utilisé habituellement par celle-ci.
 
-Traité de Singapour sur le droit des marques
+41
 
 0.232.112.11
+
+Propriété industrielle
 
 (Formulaire no 2, page 2)
 4.
@@ -2578,13 +2583,13 @@ Le présent pouvoir concerne:
 
 4.1
 
-toutes les demandes et tous les enregistrements existants ou futurs de la
+ toutes les demandes et tous les enregistrements existants ou futurs de la
 personne qui fait la constitution de mandataire, sous réserve des
 exceptions éventuelles indiquées sur une feuille supplémentaire.
 
 4.2
 
-les demandes ou les enregistrements suivants:
+ les demandes ou les enregistrements suivants:
 
 4.2.1
 
@@ -2600,37 +2605,40 @@ les enregistrements portant les numéros suivants:
 
 4.2.4
 
-5.
-
-Si la place prévue aux points 4.2.1, 4.2.2 ou 4.2.3 est insuffisante,
+ Si la place prévue aux points 4.2.1, 4.2.2 ou 4.2.3 est insuffisante,
 cocher cette case et fournir les éléments d’information sur une feuille
 supplémentaire.
+
+5.
+
 Portée du pouvoir
 
 5.1
 
-Cocher cette case si le droit du mandataire d’agir comme tel s’étend à
+ Cocher cette case si le droit du mandataire d’agir comme tel s’étend à
 tous les actes de la procédure, y compris, lorsque la personne qui fait la
 constitution de mandataire est un déposant ou un titulaire, aux actes
 ci-après:
 
 5.1.1
 
-retrait de la ou des demandes
+ retrait de la ou des demandes
 
 5.1.2
 
-renonciation à l’enregistrement ou aux enregistrements
+ renonciation à l’enregistrement ou aux enregistrements
 
 5.2
 
-Cocher cette case si le droit du mandataire d’agir comme tel ne s’étend
+ Cocher cette case si le droit du mandataire d’agir comme tel ne s’étend
 pas à tous les actes de la procédure et indiquer ici ou sur une feuille
 supplémentaire les actes auxquels ne s’étendent pas les pouvoirs du
 mandataire:
 
 23
 24
+
+42
 
 A remplir si le pouvoir est déposé auprès de l’office avec les demandes.
 Lorsqu’une demande n’a pas encore de numéro ou que son numéro n’est pas connu du
@@ -2643,11 +2651,9 @@ date à laquelle, à la connaissance du déposant ou de son mandataire, l’offi
 la demande et d’un numéro d’identification attribué à la demande par le déposant ou
 son mandataire.
 
-43
+Traité de Singapour sur le droit des marques
 
 0.232.112.11
-
-Propriété industrielle
 
 (Formulaire no 2, page 3)
 6.
@@ -2669,14 +2675,14 @@ Signature ou sceau:
 7.
 
 Feuilles supplémentaires et pièces jointes
-Cocher cette case si des feuilles supplémentaires ou des pièces sont
+ Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
-44
-
-Traité de Singapour sur le droit des marques
+43
 
 0.232.112.11
+
+Propriété industrielle
 
 Formulaire international Type no 3
 
@@ -2685,8 +2691,8 @@ en ce qui concerne des enregistrements de marques ou des demandes d’enregistre
 présentée à l’office de _____________
 Réservé à l’office
 
-Numéro de référence du titulaire ou du déposant:25 ____________________
-Numéro de référence du mandataire:25 ______________________________
+Numéro de référence du titulaire ou du déposant:25 _____________________
+Numéro de référence du mandataire:25 _______________________________
 
 1.
 
@@ -2709,11 +2715,13 @@ Numéros des demandes:26
 
 2.3
 
+ Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
+et fournir les éléments d’information sur une feuille supplémentaire.
+
 25
 26
 
-Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
-et fournir les éléments d’information sur une feuille supplémentaire.
+44
 
 Le numéro de référence attribué par le titulaire ou le déposant ou le numéro de référence
 attribué par le mandataire à la présente requête peuvent être indiqués ici.
@@ -2727,11 +2735,9 @@ date à laquelle, à la connaissance du déposant ou de son mandataire, l’offi
 la demande et d’un numéro d’identification attribué à la demande par le déposant ou
 son mandataire.
 
-45
-
 0.232.112.11
 
-Propriété industrielle
+Traité de Singapour sur le droit des marques
 
 (Formulaire no 3, page 2)
 3.
@@ -2761,7 +2767,7 @@ Numéro(s) de télécopieur:
 Adresse électronique:
 3.4
 
-Cocher cette case en cas de pluralité de titulaires ou de déposants; si tel
+ Cocher cette case en cas de pluralité de titulaires ou de déposants; si tel
 est le cas, en dresser la liste sur une feuille supplémentaire et indiquer,
 pour chacun d’eux, les éléments d’information demandés aux points
 3.1 ou 3.2 et 3.3.
@@ -2796,8 +2802,6 @@ Domicile élu
 
 28
 
-46
-
 Les noms à indiquer sous a) et b) sont ceux qui figuraient dans les demandes auxquelles a
 trait la présente requête ou qui sont inscrits en ce qui concerne les enregistrements sur
 lesquels porte ladite requête.
@@ -2805,9 +2809,11 @@ Ne rien indiquer si un numéro d’ordre n’a pas été ou n’a pas encore ét
 pouvoir ou si le numéro d’ordre n’est pas encore connu du titulaire ou déposant ou du
 mandataire.
 
-Traité de Singapour sur le droit des marques
+45
 
 0.232.112.11
+
+Propriété industrielle
 
 (Formulaire no 3, page 3)
 6.
@@ -2821,7 +2827,7 @@ Eléments après modification:29
 
 6.2
 
-Cocher cette case si la place prévue ci-dessus est insuffisante; si tel est
+ Cocher cette case si la place prévue ci-dessus est insuffisante; si tel est
 le cas, indiquer sur une feuille supplémentaire les éléments à modifier
 et les éléments après modification.
 
@@ -2840,11 +2846,11 @@ utilisé, par ou au nom du
 
 7.2.1
 
-titulaire ou déposant.
+ titulaire ou déposant.
 
 7.2.2
 
-mandataire.
+ mandataire.
 
 7.3
 
@@ -2870,18 +2876,18 @@ Mode de paiement:
 9.
 
 Feuilles supplémentaires et pièces jointes
-Cocher cette case si des feuilles supplémentaires ou des pièces sont
+ Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
 29
 
+46
+
 Indiquer les noms ou les adresses modifiés.
 
-47
+Traité de Singapour sur le droit des marques
 
 0.232.112.11
-
-Propriété industrielle
 
 Formulaire international type no 4
 
@@ -2890,7 +2896,7 @@ en ce qui concerne des enregistrements de marques ou des demandes d’enregistre
 présentée à l’office de _____________
 Réservé à l’office
 
-Numéro de référence du titulaire ou du déposant:30 _______________________
+Numéro de référence du titulaire ou du déposant:30 ______________________
 Numéro de référence du mandataire:30 _________________________________
 
 1.
@@ -2914,13 +2920,11 @@ Numéros des demandes:31
 
 2.3
 
+ Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
+et fournir les éléments d’information sur une feuille supplémentaire.
+
 30
 31
-
-48
-
-Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
-et fournir les éléments d’information sur une feuille supplémentaire.
 
 Le numéro de référence attribué par le titulaire ou le déposant ou le numéro de référence
 attribué par le mandataire à la présente requête peuvent être indiqués ici.
@@ -2934,9 +2938,11 @@ date à laquelle, à la connaissance du déposant ou de son mandataire, l’offi
 la demande et d’un numéro d’identification attribué à la demande par le déposant ou
 son mandataire.
 
-Traité de Singapour sur le droit des marques
+47
 
 0.232.112.11
+
+Propriété industrielle
 
 (Formulaire no 4, page 2)
 3.
@@ -2945,13 +2951,13 @@ Produits ou services concernés par le changement
 
 3.1
 
-Cocher cette case lorsque tous les produits ou services énumérés dans
+ Cocher cette case lorsque tous les produits ou services énumérés dans
 les demandes ou les enregistrements mentionnés dans la rubrique 2
 sont concernés par le changement.
 
 3.2
 
-Cocher cette case lorsque la rubrique 2 ne mentionne qu’une seule
+ Cocher cette case lorsque la rubrique 2 ne mentionne qu’une seule
 demande ou un seul enregistrement et lorsque seulement quelques-uns
 des produits ou des services énumérés dans cette demande ou cet
 enregistrement sont concernés par le changement et indiquer les
@@ -2962,7 +2968,7 @@ l’enregistrement du déposant ou du titulaire):
 
 3.3
 
-Cocher cette case lorsque la rubrique 2 mentionne plusieurs demandes
+ Cocher cette case lorsque la rubrique 2 mentionne plusieurs demandes
 ou enregistrements et si, pour au moins l’une de ces demandes ou l’un
 de ces enregistrements, le changement ne concerne pas la totalité des
 produits ou des services énumérés. Si tel est le cas, indiquer sur une
@@ -2973,56 +2979,58 @@ demandes ou les enregistrements dans lesquels uniquement quelques
 produits ou services sont concernés par le changement, procéder comme pour le point 3.2.
 
 4.
-4.1
 
 Base du changement de titulaire
-Le changement de titulaire résulte d’un contrat.
+
+4.1
+
+ Le changement de titulaire résulte d’un contrat.
 L’un des documents ci-après est joint:
 
 4.1.1
 
-une copie du contrat, certifiée conforme à l’original.
+ une copie du contrat, certifiée conforme à l’original.
 
 4.1.2
 
-un extrait du contrat, certifié conforme à l’original.
+ un extrait du contrat, certifié conforme à l’original.
 
 4.1.3
 
-un certificat de cession.
+ un certificat de cession.
 
 4.1.4
 
-un document de cession.
+ un document de cession.
 
 4.2
 
-Le changement de titulaire résulte d’une fusion.
+ Le changement de titulaire résulte d’une fusion.
 Une copie, certifiée conforme à l’original, du document ci-après, apportant
 la preuve de la fusion, est jointe:
 
 4.2.1
 
-extrait du registre du commerce.
+48
 
-49
+ extrait du registre du commerce.
 
 0.232.112.11
 
-Propriété industrielle
+Traité de Singapour sur le droit des marques
 
 (Formulaire no 4, page 3)
 4.2.2
 
-autre document émanant de l’autorité compétente.
+ autre document émanant de l’autorité compétente.
 
 4.3
 
-Le changement de titulaire ne résulte ni d’un contrat ni d’une fusion.
+ Le changement de titulaire ne résulte ni d’un contrat ni d’une fusion.
 
 4.3.1
 
-Une copie, certifiée conforme à l’original, d’un document apportant la
+ Une copie, certifiée conforme à l’original, d’un document apportant la
 preuve du changement est jointe.
 
 5.
@@ -3052,13 +3060,13 @@ Numéro(s) de télécopieur:
 Adresse électronique:
 5.4
 
-Cocher cette case si plusieurs titulaires ou déposants sont concernés par
+ Cocher cette case si plusieurs titulaires ou déposants sont concernés par
 ce changement; si tel est le cas, en dresser la liste sur une feuille supplémentaire et indiquer, pour chacun d’eux, les éléments d’information
 demandés aux points 5.1 ou 5.2 et 5.3.
 
 5.5
 
-Cocher cette case si le titulaire ou le déposant, ou l’un des titulaires ou
+ Cocher cette case si le titulaire ou le déposant, ou l’un des titulaires ou
 des déposants, a changé de nom ou d’adresse sans demander
 l’inscription de ce changement, et joindre un document attestant que la
 personne ayant transféré la titularité et le titulaire ou le déposant sont
@@ -3066,15 +3074,15 @@ une seule et même personne.
 
 32
 
-50
-
 Les noms à indiquer sous a) et b) sont ceux qui figuraient dans les demandes auxquelles a
 trait la présente requête ou qui sont inscrits en ce qui concerne les enregistrements sur
 lesquels porte ladite requête.
 
+49
+
 0.232.112.11
 
-Traité de Singapour sur le droit des marques
+Propriété industrielle
 
 (Formulaire no 4, page 4)
 6.
@@ -3146,6 +3154,8 @@ législation a servi de cadre à la constitution de ladite personne morale:
 34
 35
 
+50
+
 Ne rien indiquer si un numéro d’ordre n’a pas été ou n’a pas encore été attribué au
 pouvoir ou si le numéro d’ordre n’est pas encore connu du titulaire ou déposant ou du
 mandataire.
@@ -3154,16 +3164,14 @@ les noms utilisés habituellement par celui-ci.
 On entend par «établissement» un établissement industriel ou commercial effectif et
 sérieux.
 
-51
-
 0.232.112.11
 
-Propriété industrielle
+Traité de Singapour sur le droit des marques
 
 (Formulaire no 4, page 5)
 8.6
 
-Cocher cette case en cas de pluralité de nouveaux propriétaires; si tel
+ Cocher cette case en cas de pluralité de nouveaux propriétaires; si tel
 est le cas, en dresser la liste sur une feuille supplémentaire et indiquer,
 pour chacun d’eux, les éléments d’information demandés aux
 points 8.1 ou 8.2, 8.3, 8.4 et 8.5.36
@@ -3174,11 +3182,11 @@ Mandataire du nouveau propriétaire
 
 9.1
 
-Le nouveau propriétaire n’a pas de mandataire.
+ Le nouveau propriétaire n’a pas de mandataire.
 
 9.2
 
-Le nouveau propriétaire a un mandataire.
+ Le nouveau propriétaire a un mandataire.
 
 9.2.1
 
@@ -3200,20 +3208,20 @@ Numéro(s) de télécopieur:
 Adresse électronique:
 9.2.2
 
-Le pouvoir a déjà été remis à l’office.
+ Le pouvoir a déjà été remis à l’office.
 Numéro d’ordre: 37 ______
 
 9.2.3
 
-Le pouvoir est joint.
+ Le pouvoir est joint.
 
 9.2.4
 
-Le pouvoir sera remis à une date ultérieure.
+ Le pouvoir sera remis à une date ultérieure.
 
 9.2.5
 
-Aucun pouvoir n’est nécessaire.
+ Aucun pouvoir n’est nécessaire.
 
 10.
 
@@ -3233,8 +3241,6 @@ Nom de la personne physique qui signe ou dont le sceau est utilisé:
 
 38
 
-52
-
 Lorsque la liste figurant sur la feuille supplémentaire indique plusieurs nouveaux
 propriétaires avec des adresses différentes mais qu’il n’y a pas de mandataire, l’adresse
 à utiliser pour la correspondance doit être soulignée sur la feuille supplémentaire.
@@ -3247,9 +3253,11 @@ commercial effectif et sérieux sur le territoire de la Partie contractante dont
 l’office mentionné sur la première page de la présente requête, sauf lorsqu’un mandataire
 est indiqué dans la rubrique 9.
 
-Traité de Singapour sur le droit des marques
+51
 
 0.232.112.11
+
+Propriété industrielle
 
 (Formulaire no 4, page 6)
 11.2
@@ -3259,15 +3267,15 @@ utilisé, par ou au nom du
 
 11.2.1
 
-titulaire ou déposant.
+ titulaire ou déposant.
 
 11.2.2
 
-nouveau propriétaire.
+ nouveau propriétaire.
 
 11.2.3
 
-mandataire.
+ mandataire.
 
 11.3
 
@@ -3293,14 +3301,14 @@ Mode de paiement:
 13.
 
 Feuilles supplémentaires et pièces jointes
-Cocher cette case si des feuilles supplémentaires ou des pièces sont
+ Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
-53
+52
+
+Traité de Singapour sur le droit des marques
 
 0.232.112.11
-
-Propriété industrielle
 
 Formulaire international Type no 5
 
@@ -3330,29 +3338,29 @@ Numéros des enregistrements:
 Numéros des demandes:39
 
 2.3
+
+ Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
+et fournir les éléments d’information sur une feuille supplémentaire.
+
 3.
 
-Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
-et fournir les éléments d’information sur une feuille supplémentaire.
 Produits ou services concernés par la cession
 
 3.1
 
-Cocher cette case lorsque tous les produits ou services énumérés dans
+ Cocher cette case lorsque tous les produits ou services énumérés dans
 les demandes ou les enregistrements mentionnés dans la rubrique 2 ont
 été concernés par la cession.
 
 3.2
 
-Cocher cette case lorsque la rubrique 2 ne mentionne qu’une seule
+ Cocher cette case lorsque la rubrique 2 ne mentionne qu’une seule
 demande ou un seul enregistrement et lorsque seulement quelques-uns
 des produits ou des services énumérés dans cette demande ou cet
 enregistrement ont été concernés par la cession et indiquer les produits
 ou services qui ont été concernés par la cession:
 
 39
-
-54
 
 Lorsqu’une demande n’a pas encore de numéro ou que son numéro n’est pas connu du
 cédant ou de son mandataire, il est possible de désigner cette demande:
@@ -3364,14 +3372,16 @@ date à laquelle, à la connaissance du cédant ou de son mandataire, l’office
 demande et d’un numéro d’identification attribué à la demande par le cédant ou son
 mandataire.
 
+53
+
 0.232.112.11
 
-Traité de Singapour sur le droit des marques
+Propriété industrielle
 
 (Formulaire no 5, page 2)
 3.3
 
-Cocher cette case lorsque la rubrique 2 mentionne plusieurs demandes
+ Cocher cette case lorsque la rubrique 2 mentionne plusieurs demandes
 ou enregistrements et si, pour au moins l’une de ces demandes ou l’un
 de ces enregistrements, la cession n’a pas concerné la totalité des
 produits ou des services énumérés. Si tel est le cas, indiquer sur une
@@ -3408,7 +3418,7 @@ Numéro(s) de télécopieur:
 Adresse électronique:
 4.4
 
-Cocher cette case en cas de pluralité de cédants; si tel est le cas, en
+ Cocher cette case en cas de pluralité de cédants; si tel est le cas, en
 dresser la liste sur une feuille supplémentaire et indiquer, pour chacun
 d’eux, les éléments d’information demandés aux points 4.1 ou 4.2 et
 4.3.
@@ -3437,11 +3447,11 @@ noms utilisés habituellement par celui-ci.
 
 41
 
-55
+54
 
 0.232.112.11
 
-Propriété industrielle
+Traité de Singapour sur le droit des marques
 
 (Formulaire no 5, page 3)
 5.3
@@ -3456,7 +3466,7 @@ Numéro(s) de télécopieur:
 Adresse électronique:
 5.4
 
-Cocher cette case en cas de pluralité de cessionnaires; si tel est le cas,
+ Cocher cette case en cas de pluralité de cessionnaires; si tel est le cas,
 en dresser la liste sur une feuille supplémentaire et indiquer, pour
 chacun d’eux, les éléments d’information demandés aux points 5.1 ou
 5.2 et 5.3.
@@ -3502,14 +3512,14 @@ Signature(s) ou sceau(x):
 7.
 
 Feuilles supplémentaires et pièces jointes
-Cocher cette case si des feuilles supplémentaires ou des pièces sont
+ Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
-56
-
-Traité de Singapour sur le droit des marques
+55
 
 0.232.112.11
+
+Propriété industrielle
 
 Formulaire international Type no 6
 
@@ -3539,27 +3549,31 @@ Numéros des enregistrements:
 Numéros des demandes:42
 
 2.3
+
+ Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
+et fournir les éléments d’information sur une feuille supplémentaire.
+
 3.
 
-Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
-et fournir les éléments d’information sur une feuille supplémentaire.
 Produits ou services concernés par la cession
 
 3.1
 
-Cocher cette case lorsque tous les produits ou services énumérés dans
+ Cocher cette case lorsque tous les produits ou services énumérés dans
 les demandes ou les enregistrements mentionnés dans la rubrique 2
 sont concernés par la cession.
 
 3.2
 
-Cocher cette case lorsque la rubrique 2 ne mentionne qu’une seule
+ Cocher cette case lorsque la rubrique 2 ne mentionne qu’une seule
 demande ou un seul enregistrement et lorsque seulement quelques-uns
 des produits ou des services énumérés dans cette demande ou cet
 enregistrement sont concernés par la cession et indiquer les produits ou
 services qui sont concernés par la cession:
 
 42
+
+56
 
 Lorsqu’une demande n’a pas encore de numéro ou que son numéro n’est pas connu du
 cédant ou de son mandataire, il est possible de désigner cette demande:
@@ -3571,16 +3585,14 @@ date à laquelle, à la connaissance du cédant ou de son mandataire, l’office
 demande et d’un numéro d’identification attribué à la demande par le cédant ou son
 mandataire.
 
-57
-
 0.232.112.11
 
-Propriété industrielle
+Traité de Singapour sur le droit des marques
 
 (Formulaire no 6, page 2)
 3.3
 
-Cocher cette case lorsque la rubrique 2 mentionne plusieurs demandes
+ Cocher cette case lorsque la rubrique 2 mentionne plusieurs demandes
 ou enregistrements et si, pour au moins l’une de ces demandes ou l’un
 de ces enregistrements, la cession ne concerne pas la totalité des produits ou des services énumérés. Si tel est le cas, indiquer sur une feuille
 supplémentaire, séparément pour chaque demande ou enregistrement,
@@ -3616,14 +3628,17 @@ Numéro(s) de télécopieur:
 Adresse électronique:
 4.4
 
-5.
-5.1
-
-Cocher cette case en cas de pluralité de cédants; si tel est le cas, en
+ Cocher cette case en cas de pluralité de cédants; si tel est le cas, en
 dresser la liste sur une feuille supplémentaire et indiquer, pour chacun
 d’eux, les éléments d’information demandés aux points 4.1 ou 4.2
 et 4.3.
+
+5.
+
 Cessionnaire(s)
+
+5.1
+
 Si le cessionnaire est une personne physique,
 a) nom de famille ou nom principal de cette personne:44
 b) prénom(s) ou nom(s) secondaire(s) de cette personne:44
@@ -3642,11 +3657,11 @@ noms utilisés habituellement par celui-ci.
 
 44
 
-58
+57
 
 0.232.112.11
 
-Traité de Singapour sur le droit des marques
+Propriété industrielle
 
 (Formulaire no 6, page 3)
 5.3
@@ -3661,17 +3676,18 @@ Numéro(s) de télécopieur:
 Adresse électronique:
 5.4
 
-6.
-
-Cocher cette case en cas de pluralité de cessionnaires; si tel est le cas,
+ Cocher cette case en cas de pluralité de cessionnaires; si tel est le cas,
 en dresser la liste sur une feuille supplémentaire et indiquer, pour
 chacun d’eux, les éléments d’information demandés aux points 5.1 ou
 5.2 et 5.3.
+
+6.
+
 Indications supplémentaires (voir l’annexe du présent formulaire
 [ci-joint])
 (la fourniture de l’une ou l’autre de ces indications est facultative aux fins
 de l’inscription du changement de titulaire)
-Cocher cette case si l’annexe est utilisée.
+ Cocher cette case si l’annexe est utilisée.
 
 7.
 
@@ -3714,17 +3730,17 @@ Signature(s) ou sceau(x):
 8.
 
 Feuilles supplémentaires, pièces jointes et annexe
-Cocher cette case si des feuilles supplémentaires ou des pièces sont
+ Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
-Cocher cette case si une annexe est jointe et indiquer le nombre des
+ Cocher cette case si une annexe est jointe et indiquer le nombre des
 pages de l’annexe et le nombre des éventuelles feuilles
 supplémentaires accompagnant l’annexe:
 
-59
+58
 
 0.232.112.11
 
-Propriété industrielle
+Traité de Singapour sur le droit des marques
 
 Annexe du formulaire no 6
 
@@ -3733,14 +3749,14 @@ Indications supplémentaires relatives à un document de cession
 A. Cession de l’entreprise ou du fonds de commerce
 a)
 
-Cocher cette case lorsque la cession est effectuée avec l’entreprise ou le
+ Cocher cette case lorsque la cession est effectuée avec l’entreprise ou le
 fonds de commerce correspondant pour tous les produits ou services
 indiqués dans la demande ou l’enregistrement mentionné dans la rubrique 2
 du document de cession.
 
 b)
 
-Cocher cette case lorsque la rubrique 2 du document de cession ne
+ Cocher cette case lorsque la rubrique 2 du document de cession ne
 mentionne qu’une seule demande ou un seul enregistrement et lorsque la
 cession est effectuée avec l’entreprise ou le fonds de commerce correspondant pour quelques-uns seulement des produits ou des services énumérés
 dans cette demande ou cet enregistrement et indiquer les produits ou les
@@ -3749,7 +3765,7 @@ commerce correspondant.
 
 c)
 
-Cocher cette case lorsque la rubrique 2 du document de cession mentionne
+ Cocher cette case lorsque la rubrique 2 du document de cession mentionne
 plusieurs demandes ou enregistrements et si, pour au moins l’une de ces
 demandes ou l’un de ces enregistrements, la cession est effectuée avec
 l’entreprise ou le fonds de commerce correspondant pour une partie des
@@ -3764,52 +3780,52 @@ B. Cession de droits résultant de l’usage
 Les droits, résultant de l’usage de la marque, sont cédés en ce qui concerne
 a)
 
-tous les enregistrements et toutes les demandes.
+ tous les enregistrements et toutes les demandes.
 
 b)
 
-uniquement les enregistrements ou les demandes ci-après:
+ uniquement les enregistrements ou les demandes ci-après:
 
 C. Cession du droit d’engager une action en justice
-Le cessionnaire a le droit d’engager une action en justice pour toute atteinte
+ Le cessionnaire a le droit d’engager une action en justice pour toute atteinte
 portée dans le passé.
+
+59
+
+0.232.112.11
+
+Propriété industrielle
+
+(Annexe du formulaire no 6, page 2)
+D. Contrepartie
+a)
+
+ La cession est effectuée contre une somme d’argent reçue.
+
+b)
+
+ La cession est effectuée moyennant une somme d’argent reçue et toute
+autre contrepartie valable.
+
+c)
+
+ Le cédant reconnaît avoir reçu la contrepartie susmentionnée.
+
+E. Date effective de la cession
+a)
+
+ La cession est effective à la date de la signature du présent document de
+cession.
+
+b)
+
+ La cession est effective à compter de la date suivante:
 
 60
 
 Traité de Singapour sur le droit des marques
 
 0.232.112.11
-
-(Annexe du formulaire no 6, page 2)
-D. Contrepartie
-a)
-
-La cession est effectuée contre une somme d’argent reçue.
-
-b)
-
-La cession est effectuée moyennant une somme d’argent reçue et toute
-autre contrepartie valable.
-
-c)
-
-Le cédant reconnaît avoir reçu la contrepartie susmentionnée.
-
-E. Date effective de la cession
-a)
-
-La cession est effective à la date de la signature du présent document de
-cession.
-
-b)
-
-La cession est effective à compter de la date suivante:
-
-61
-
-0.232.112.11
-
-Propriété industrielle
 
 Formulaire international Type no 7
 
@@ -3818,8 +3834,8 @@ dans des enregistrements de marques ou des demandes d’enregistrement de marque
 présentée à l’office de _____________
 Réservé à l’office
 
-Numéro de référence du titulaire ou du déposant:45 _____________________
-Numéro de référence du mandataire:45 _______________________________
+Numéro de référence du titulaire ou du déposant:45 ____________________
+Numéro de référence du mandataire:45 ______________________________
 
 1.
 
@@ -3842,13 +3858,11 @@ Numéros des demandes:46
 
 2.3
 
+ Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
+et fournir les éléments d’information sur une feuille supplémentaire.
+
 45
 46
-
-62
-
-Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
-et fournir les éléments d’information sur une feuille supplémentaire.
 
 Le numéro de référence attribué par le titulaire ou le déposant ou le numéro de référence
 attribué par le mandataire à la présente requête peuvent être indiqués ici.
@@ -3862,9 +3876,11 @@ date à laquelle, à la connaissance du déposant ou de son mandataire, l’offi
 la demande et d’un numéro d’identification attribué à la demande par le déposant ou
 son mandataire.
 
+61
+
 0.232.112.11
 
-Traité de Singapour sur le droit des marques
+Propriété industrielle
 
 (Formulaire no 7, page 2)
 3.
@@ -3893,7 +3909,7 @@ Numéro(s) de télécopieur:
 Adresse électronique:
 3.4
 
-Cocher cette case en cas de pluralité de titulaires ou de déposants; si tel
+ Cocher cette case en cas de pluralité de titulaires ou de déposants; si tel
 est le cas, en dresser la liste sur une feuille supplémentaire et indiquer,
 pour chacun d’eux, les éléments d’information demandés aux points
 3.1 ou 3.2 et 3.3.
@@ -3928,6 +3944,8 @@ Domicile élu
 
 48
 
+62
+
 Les noms à indiquer sous a) et b) sont ceux qui figuraient dans les demandes auxquelles a
 trait la présente requête ou qui sont inscrits en ce qui concerne les enregistrements sur
 lesquels porte ladite requête.
@@ -3935,11 +3953,9 @@ Ne rien indiquer si un numéro d’ordre n’a pas été ou n’a pas encore ét
 pouvoir ou si le numéro d’ordre n’est pas encore connu du titulaire ou déposant ou du
 mandataire.
 
-63
+Traité de Singapour sur le droit des marques
 
 0.232.112.11
-
-Propriété industrielle
 
 (Formulaire no 7, page 3)
 6.
@@ -3953,7 +3969,7 @@ Eléments après rectification:
 
 6.2
 
-Cocher cette case si la place prévue ci-dessus est insuffisante; si tel est
+ Cocher cette case si la place prévue ci-dessus est insuffisante; si tel est
 le cas, indiquer sur une feuille supplémentaire les éléments à rectifier et
 les éléments après rectification.
 
@@ -3972,11 +3988,11 @@ utilisé, par ou au nom du
 
 7.2.1
 
-titulaire ou déposant.
+ titulaire ou déposant.
 
 7.2.2
 
-mandataire.
+ mandataire.
 
 7.3
 
@@ -4002,14 +4018,14 @@ Mode de paiement:
 9.
 
 Feuilles supplémentaires et pièces jointes
-Cocher cette case si des feuilles supplémentaires ou des pièces sont
+ Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
-64
+63
 
 0.232.112.11
 
-Traité de Singapour sur le droit des marques
+Propriété industrielle
 
 Formulaire international Type no 8
 
@@ -4050,10 +4066,12 @@ a) nom de famille ou nom principal de cette personne:50
 b) prénom(s) ou nom(s) secondaire(s) de cette personne:50
 
 3.2
-3.3
 
 Si le titulaire est une personne morale, dénomination officielle complète de
 cette personne:
+
+3.3
+
 Adresse (y compris le code postal et le pays):
 Numéro(s) de téléphone:
 (avec l’indicatif de zone)
@@ -4066,21 +4084,21 @@ Adresse électronique:
 49
 50
 
+64
+
 Le numéro de référence attribué par le titulaire ou le numéro de référence attribué par le
 mandataire à la présente requête en renouvellement peuvent être indiqués ici.
 Les noms à indiquer sous a) et b) sont ceux qui sont inscrits en ce qui concerne
 l’enregistrement sur lequel porte la présente requête.
 
-65
+Traité de Singapour sur le droit des marques
 
 0.232.112.11
-
-Propriété industrielle
 
 (Formulaire no 8, page 2)
 3.4
 
-Cocher cette case en cas de pluralité de titulaires; si tel est le cas, en
+ Cocher cette case en cas de pluralité de titulaires; si tel est le cas, en
 dresser la liste sur une feuille supplémentaire et indiquer, pour chacun
 d’eux, les éléments d’information demandés aux points 3.1 ou 3.2 et
 3.3.
@@ -4117,22 +4135,22 @@ Produits ou services52
 
 6.1
 
-Le renouvellement est demandé pour tous les produits ou services
+ Le renouvellement est demandé pour tous les produits ou services
 couverts par l’enregistrement.
 
 6.2
 
-Le renouvellement est demandé uniquement pour les produits ou les
+ Le renouvellement est demandé uniquement pour les produits ou les
 services ci-après couverts par l’enregistrement:53
 
 6.3
 
-Le renouvellement est demandé pour tous les produits ou services
+ Le renouvellement est demandé pour tous les produits ou services
 couverts par l’enregistrement sauf:54
 
 6.4
 
-Cocher cette case si la place prévue ci-dessus est insuffisante et utiliser
+ Cocher cette case si la place prévue ci-dessus est insuffisante et utiliser
 une feuille supplémentaire.
 
 51
@@ -4140,8 +4158,6 @@ une feuille supplémentaire.
 53
 
 54
-
-66
 
 Ne rien indiquer si un numéro d’ordre n’a pas été ou n’a pas encore été attribué au
 pouvoir ou si le numéro d’ordre n’est pas encore connu du titulaire ou du mandataire.
@@ -4156,16 +4172,18 @@ lorsqu’ils appartiennent à plusieurs classes de la classification de Nice, ê
 les classes de cette classification, avec, en premier, l’indication du numéro de la classe
 correspondante, et être présentés dans l’ordre des classes de ladite classification.
 
+65
+
 0.232.112.11
 
-Traité de Singapour sur le droit des marques
+Propriété industrielle
 
 (Formulaire no 8, page 3)
 7.
 
 Personne, autre que le titulaire ou le mandataire du titulaire,
 qui dépose la présente requête en renouvellement55
-Cocher cette case si la présente requête en renouvellement est déposée
+ Cocher cette case si la présente requête en renouvellement est déposée
 par une personne autre que le titulaire ou le mandataire du titulaire.
 
 7.1
@@ -4204,15 +4222,15 @@ utilisé, par ou au nom du
 
 8.2.1
 
-titulaire.
+ titulaire.
 
 8.2.2
 
-mandataire du titulaire.
+ mandataire du titulaire.
 
 8.2.3
 
-personne visée à la rubrique 7.
+ personne visée à la rubrique 7.
 
 8.3
 
@@ -4224,6 +4242,8 @@ Signature ou sceau:
 
 55
 
+66
+
 Une personne autre que le titulaire ou le mandataire du titulaire ne peut déposer une
 requête en renouvellement que si la Partie contractante concernée l’admet. De ce fait, la
 présente rubrique ne doit pas être remplie si la Partie contractante dont l’office est l’office
@@ -4231,11 +4251,9 @@ mentionné en première page de la présente requête en renouvellement ne perme
 qu’une requête en renouvellement soit déposée par une personne autre que le titulaire ou
 le mandataire du titulaire.
 
-67
+Traité de Singapour sur le droit des marques
 
 0.232.112.11
-
-Propriété industrielle
 
 (Formulaire no 8, page 4, suite)
 9.
@@ -4254,14 +4272,14 @@ Mode de paiement:
 10.
 
 Feuilles supplémentaires
-Cocher cette case si des feuilles supplémentaires sont jointes et
+ Cocher cette case si des feuilles supplémentaires sont jointes et
 indiquer le nombre total de ces feuilles:
 
-68
-
-Traité de Singapour sur le droit des marques
+67
 
 0.232.112.11
+
+Propriété industrielle
 
 Formulaire international Type no 9
 
@@ -4278,7 +4296,7 @@ Référence du mandataire du preneur de licence:56 ______________________
 1.
 
 Requête
-La présente requête vise l’inscription du fait que la ou les marques sur
+ La présente requête vise l’inscription du fait que la ou les marques sur
 lesquelles portent les enregistrements ou les demandes qui y sont
 indiqués font l’objet d’une licence.
 
@@ -4288,10 +4306,12 @@ Enregistrements ou demandes visés
 La présente requête concerne les enregistrements ou les demandes ci-après:
 
 2.1
-2.2
 
 Numéros des enregistrements ou des demandes:
-Si la place prévue au point 2.1 est insuffisante, cocher cette case et
+
+2.2
+
+ Si la place prévue au point 2.1 est insuffisante, cocher cette case et
 fournir les éléments d’information sur une feuille supplémentaire.
 
 3.
@@ -4308,17 +4328,17 @@ b) prénom(s) ou nom(s) secondaire(s) de cette personne:57
 
 57
 
+68
+
 La référence attribuée par le titulaire ou déposant ou le preneur de licence et la référence
 attribuée par tout mandataire de l’un ou de l’autre à la présente requête peuvent être indiquées ici.
 Les noms à indiquer sous a) et b) sont ceux qui figurent dans les dossiers de l’office en ce
 qui concerne le titulaire/déposant des enregistrements/demandes auxquels se rapporte la
 présente requête.
 
-69
-
 0.232.112.11
 
-Propriété industrielle
+Traité de Singapour sur le droit des marques
 
 (Formulaire no 9, page 2)
 3.2
@@ -4341,7 +4361,7 @@ Numéro(s) de télécopieur:58
 Adresse électronique:
 3.4
 
-Cocher cette case en cas de pluralité de titulaires; si tel est le cas, en
+ Cocher cette case en cas de pluralité de titulaires; si tel est le cas, en
 dresser la liste sur une feuille supplémentaire et indiquer, pour chacun
 d’eux, les éléments d’information demandés aux points 3.1 ou 3.2
 et 3.3.
@@ -4381,8 +4401,6 @@ Domicile élu du (des) titulaire(s)/déposant(s)60
 59
 60
 
-70
-
 Même lorsque l’office choisit de demander ces indications, le titulaire/déposant ou son
 mandataire peut ne pas les donner. Lorsque ces indications sont fournies, elles doivent
 comprendre l’indicatif du pays (s’il y a lieu) et l’indicatif de zone.
@@ -4394,9 +4412,11 @@ pas, ou n’a pas indiqué, de domicile, ni d’établissement industriel ou com
 et sérieux sur le territoire de la Partie contractante dont l’office est l’office mentionné sur
 la première page de la présente requête, sauf lorsqu’un mandataire est indiqué à la rubrique 4.
 
+69
+
 0.232.112.11
 
-Traité de Singapour sur le droit des marques
+Propriété industrielle
 
 (Formulaire no 9, page 3)
 6.
@@ -4442,7 +4462,7 @@ commercial effectif et sérieux:
 
 6.7
 
-Cocher cette case en cas de pluralité de preneurs de licence; dresser
+ Cocher cette case en cas de pluralité de preneurs de licence; dresser
 alors la liste des preneurs de licence sur une feuille supplémentaire et
 indiquer, pour chacun d’eux, les éléments d’information demandés aux
 points 6.1 à 6.6.
@@ -4468,15 +4488,15 @@ Adresse électronique:
 
 61
 
+70
+
 Même lorsque l’office choisit de demander ces indications, le preneur de licence ou son
 mandataire peut ne pas les donner. Lorsque ces indications sont fournies, elles doivent
 comprendre l’indicatif du pays (s’il y a lieu) et l’indicatif de zone.
 
-71
+Traité de Singapour sur le droit des marques
 
 0.232.112.11
-
-Propriété industrielle
 
 (Formulaire no 9, page 4)
 7.3
@@ -4497,18 +4517,18 @@ Produits ou services pour lesquels la licence est concédée64
 
 9.1
 
-La licence est concédée pour l’ensemble des produits ou services
+ La licence est concédée pour l’ensemble des produits ou services
 énumérés dans les enregistrements ou demandes visés à la rubrique 2.
 
 9.2
 
-Un seul enregistrement ou une seule demande est indiqué à la rubrique 2 et la licence est concédée pour une partie seulement des produits
+ Un seul enregistrement ou une seule demande est indiqué à la rubrique 2 et la licence est concédée pour une partie seulement des produits
 ou services énumérés dans cet enregistrement ou cette demande. La
 licence porte sur les produits ou services suivants:
 
 9.3
 
-Plusieurs enregistrements ou demandes sont indiqués à la rubrique 2 et,
+ Plusieurs enregistrements ou demandes sont indiqués à la rubrique 2 et,
 pour l’un d’entre eux au moins, la licence ne porte pas sur la totalité
 des produits ou services énumérés. Indiquer dans ce cas sur une feuille
 supplémentaire, pour chaque enregistrement ou demande séparément,
@@ -4520,27 +4540,25 @@ Type de licence64
 
 10.1
 
-La licence concédée est exclusive.
+ La licence concédée est exclusive.
 
 10.2
 
-La licence concédée est unique.
+ La licence concédée est unique.
 
 10.3
 
-La licence concédée est non exclusive.
+ La licence concédée est non exclusive.
 
 10.4
 
-La licence n’est concédée que pour la partie suivante du territoire visé
+ La licence n’est concédée que pour la partie suivante du territoire visé
 par l’enregistrement:
 
 62
 63
 
 64
-
-72
 
 Ne rien indiquer si un numéro n’a pas ou n’a pas encore été attribué au pouvoir ou s’il
 n’est pas encore connu du preneur de licence ou de son mandataire.
@@ -4552,9 +4570,11 @@ sur la première page de la présente requête, sauf lorsqu’un mandataire est 
 rubrique 7.
 Cocher les cases appropriées.
 
-Traité de Singapour sur le droit des marques
+71
 
 0.232.112.11
+
+Propriété industrielle
 
 (Formulaire no 9, page 5)
 11.
@@ -4563,16 +4583,16 @@ Durée de la licence
 
 11.1
 
-La licence a une durée limitée; elle est concédée pour la période
+ La licence a une durée limitée; elle est concédée pour la période
 du ………… au ……………
 
 11.1.1
 
-La licence fait l’objet d’une prolongation automatique.
+ La licence fait l’objet d’une prolongation automatique.
 
 11.2
 
-La licence est concédée sans limitation de durée.
+ La licence est concédée sans limitation de durée.
 
 12.
 
@@ -4589,15 +4609,15 @@ utilisé, par ou au nom du
 
 12.2.1
 
-titulaire ou déposant.
+ titulaire ou déposant.
 
 12.2.2
 
-preneur de licence.
+ preneur de licence.
 
 12.2.3
 
-mandataire.
+ mandataire.
 
 12.3
 
@@ -4622,17 +4642,17 @@ Mode de paiement:
 14.
 
 Feuilles supplémentaires
-Cocher cette case si des feuilles supplémentaires sont jointes et indiquer le nombre total de ces feuilles:
+ Cocher cette case si des feuilles supplémentaires sont jointes et indiquer le nombre total de ces feuilles:
 
 65
 
+72
+
 Lorsqu’il y a plusieurs personnes qui signent ou dont le sceau est utilisé, toutes les indications demandées aux points 12.1 à 12.4 doivent être fournies sur une feuille supplémentaire.
 
-73
+Traité de Singapour sur le droit des marques
 
 0.232.112.11
-
-Propriété industrielle
 
 Formulaire international Type no 10
 
@@ -4642,7 +4662,7 @@ d’enregistrement,
 présentée à l’office de _____________
 Réservé à l’office
 
-Référence du titulaire/déposant ou du preneur de licence:66 _______________
+Référence du titulaire/déposant ou du preneur de licence:66_______________
 Référence du mandataire du titulaire/déposant: ________________________
 Référence du mandataire du preneur de licence:66 ______________________
 
@@ -4658,10 +4678,12 @@ Enregistrements ou demandes visés
 La présente déclaration concerne les enregistrements ou les demandes ciaprès:
 
 2.1
-2.2
 
 Numéros des enregistrements ou des demandes:
-Si la place prévue au point 2.1 est insuffisante, cocher cette case et
+
+2.2
+
+ Si la place prévue au point 2.1 est insuffisante, cocher cette case et
 fournir les éléments d’information sur une feuille supplémentaire.
 
 3.
@@ -4678,17 +4700,17 @@ b) prénom(s) ou nom(s) secondaire(s) de cette personne:67
 
 67
 
-74
-
 La référence attribuée par le titulaire/déposant ou le preneur de licence et la référence
 attribuée par tout mandataire de l’un ou de l’autre à la présente requête peuvent être indiquées ici.
 Les noms à indiquer sous a) et b) sont ceux qui figurent dans les dossiers de l’office en ce
 qui concerne le titulaire/déposant des enregistrements/demandes auxquels se rapporte la
 présente requête.
 
+73
+
 0.232.112.11
 
-Traité de Singapour sur le droit des marques
+Propriété industrielle
 
 (Formulaire no 10, page 2)
 3.2
@@ -4711,7 +4733,7 @@ Numéro(s) de télécopieur:
 Adresse électronique:
 3.4
 
-Cocher cette case en cas de pluralité de titulaires/déposants; si tel est le
+ Cocher cette case en cas de pluralité de titulaires/déposants; si tel est le
 cas, en dresser la liste sur une feuille supplémentaire et indiquer, pour
 chacun d’eux, les éléments d’information demandés aux points 3.1 ou
 3.2 et 3.3.
@@ -4754,15 +4776,15 @@ b) prénom(s) ou nom(s) secondaire(s) de cette personne:
 
 68
 
+74
+
 Même lorsque l’office choisit de demander ces indications, le titulaire/déposant ou son
 mandataire peut ne pas les donner. Lorsque ces indications sont fournies, elles doivent
 comprendre l’indicatif du pays (s’il y a lieu) et l’indicatif de zone.
 
-75
-
 0.232.112.11
 
-Propriété industrielle
+Traité de Singapour sur le droit des marques
 
 (Formulaire no 10, page 3)
 5.2
@@ -4798,7 +4820,7 @@ commercial effectif et sérieux:
 
 5.7
 
-Cocher cette case en cas de pluralité de preneurs de licence; si tel est le
+ Cocher cette case en cas de pluralité de preneurs de licence; si tel est le
 cas, en dresser la liste sur une feuille supplémentaire et indiquer, pour
 chacun d’eux, les éléments d’information demandés aux points 5.1
 à 5.6.
@@ -4834,17 +4856,17 @@ Numéro attribué au pouvoir:70
 
 70
 
-76
-
 Même lorsque l’office choisit de demander ces indications, le preneur de licence ou son
 mandataire peut ne pas les donner. Lorsque ces indications sont fournies, elles doivent
 comprendre l’indicatif du pays (s’il y a lieu) et l’indicatif de zone.
 Ne rien indiquer si un numéro n’a pas ou n’a pas encore été attribué au pouvoir ou s’il
 n’est pas encore connu du preneur de licence ou du mandataire.
 
-Traité de Singapour sur le droit des marques
+75
 
 0.232.112.11
+
+Propriété industrielle
 
 (Formulaire no 10, page 4)
 7.
@@ -4853,18 +4875,18 @@ Produits ou services pour lesquels la licence est concédée71
 
 7.1
 
-La licence est concédée pour l’ensemble des produits ou services
+ La licence est concédée pour l’ensemble des produits ou services
 énumérés dans les enregistrements ou demandes visés à la rubrique 2.
 
 7.2
 
-Un seul enregistrement ou une seule demande est indiqué à la rubrique
+ Un seul enregistrement ou une seule demande est indiqué à la rubrique
 2 et la licence est concédée pour une partie seulement des produits ou
 services énumérés dans cet enregistrement ou cette demande. La licence porte sur les produits ou services suivants:
 
 7.3
 
-Plusieurs enregistrements ou demandes sont indiqués à la rubrique 2 et,
+ Plusieurs enregistrements ou demandes sont indiqués à la rubrique 2 et,
 pour l’un d’entre eux au moins, la licence ne porte pas sur la totalité
 des produits ou services énumérés. Indiquer dans ce cas sur une feuille
 supplémentaire, pour chaque enregistrement ou demande séparément,
@@ -4876,19 +4898,19 @@ Type de licence71
 
 8.1
 
-La licence concédée est exclusive.
+ La licence concédée est exclusive.
 
 8.2
 
-La licence concédée est unique.
+ La licence concédée est unique.
 
 8.3
 
-La licence concédée est non exclusive.
+ La licence concédée est non exclusive.
 
 8.4
 
-La licence n’est concédée que pour la partie suivante du territoire visé
+ La licence n’est concédée que pour la partie suivante du territoire visé
 par l’enregistrement:
 
 9.
@@ -4897,16 +4919,16 @@ Durée de la licence71
 
 9.1
 
-La licence a une durée limitée; elle est concédée pour la période
+ La licence a une durée limitée; elle est concédée pour la période
 du ………… au …………
 
 9.1.1
 
-La licence fait l’objet d’une prolongation automatique.
+ La licence fait l’objet d’une prolongation automatique.
 
 9.2
 
-La licence est concédée sans limitation de durée.
+ La licence est concédée sans limitation de durée.
 
 10.
 
@@ -4924,14 +4946,14 @@ morale, nom de la personne agissant en son nom:
 71
 72
 
+76
+
 Cocher les cases appropriées.
 Lorsqu’il y a plusieurs personnes qui signent ou dont le sceau est utilisé, toutes les indications demandées aux points 10.1 à 10.4 doivent être fournies sur une feuille supplémentaire.
 
-77
+Traité de Singapour sur le droit des marques
 
 0.232.112.11
-
-Propriété industrielle
 
 (Formulaire no 10, page 5)
 10.1.2
@@ -4994,13 +5016,13 @@ Signature ou sceau:
 11.
 
 Feuilles supplémentaires
-Cocher cette case si des feuilles supplémentaires sont jointes et indiquer le nombre total de ces feuilles:
+ Cocher cette case si des feuilles supplémentaires sont jointes et indiquer le nombre total de ces feuilles:
 
-78
-
-Traité de Singapour sur le droit des marques
+77
 
 0.232.112.11
+
+Propriété industrielle
 
 Formulaire international Type no 11
 
@@ -5010,7 +5032,7 @@ d’enregistrement,
 présentée à l’office de _____________
 Réservé à l’office
 
-Référence du titulaire/déposant ou du preneur de licence:73_______________
+Référence du titulaire/déposant ou du preneur de licence:73 _______________
 Référence du mandataire du titulaire/déposant: ________________________
 Référence du mandataire du preneur de licence:73 ______________________
 
@@ -5027,10 +5049,12 @@ La présente déclaration concerne les enregistrements ou les demandes
 ci-après:
 
 2.1
-2.2
 
 Numéros des enregistrements ou des demandes:
-Si la place prévue au point 2.1 est insuffisante, cocher cette case et
+
+2.2
+
+ Si la place prévue au point 2.1 est insuffisante, cocher cette case et
 fournir les éléments d’information sur une feuille supplémentaire.
 
 3.
@@ -5047,17 +5071,17 @@ b) prénom(s) ou nom(s) secondaire(s) de cette personne: 74
 
 74
 
+78
+
 La référence attribuée par le titulaire/déposant ou le preneur de licence et la référence
 attribuée par tout mandataire de l’un ou de l’autre à la présente requête peuvent être indiquées ici.
 Les noms à indiquer sous a) et b) sont ceux qui figurent dans les dossiers de l’office en ce
 qui concerne le titulaire/déposant des enregistrements/demandes auxquels se rapporte la
 présente requête.
 
-79
-
 0.232.112.11
 
-Propriété industrielle
+Traité de Singapour sur le droit des marques
 
 (Formulaire no 11, page 2)
 3.2
@@ -5078,7 +5102,7 @@ Numéro(s) de télécopieur:75
 Adresse électronique:
 3.4
 
-Cocher cette case en cas de pluralité de titulaires/déposants; si tel est le
+ Cocher cette case en cas de pluralité de titulaires/déposants; si tel est le
 cas, en dresser la liste sur une feuille supplémentaire et indiquer, pour
 chacun d’eux, les éléments d’information demandés aux points 3.1 ou
 3.2 et 3.3.
@@ -5119,15 +5143,15 @@ b) prénom(s) ou nom(s) secondaire(s) de cette personne:
 
 75
 
-80
-
 Même lorsque l’office choisit de demander ces indications, le titulaire/déposant ou son
 mandataire peut ne pas les donner. Lorsque ces indications sont fournies, elles doivent
 comprendre l’indicatif du pays (s’il y a lieu) et l’indicatif de zone.
 
+79
+
 0.232.112.11
 
-Traité de Singapour sur le droit des marques
+Propriété industrielle
 
 (Formulaire no 11, page 3)
 5.2
@@ -5161,7 +5185,7 @@ commercial effectif et sérieux:
 
 5.7
 
-Cocher cette case en cas de pluralité de preneurs de licence; dresser
+ Cocher cette case en cas de pluralité de preneurs de licence; dresser
 alors la liste des preneurs de licence sur une feuille supplémentaire et
 indiquer, pour chacun d’eux, les éléments d’information demandés aux
 points 5.1 à 5.6.
@@ -5194,17 +5218,17 @@ Numéro attribué au pouvoir77
 
 77
 
+80
+
 Même lorsque l’office choisit de demander ces indications, le preneur de licence ou son
 mandataire peut ne pas les donner. Lorsque ces indications sont fournies, elles doivent
 comprendre l’indicatif du pays (s’il y a lieu) et l’indicatif de zone.
 Ne rien indiquer si un numéro n’a pas ou n’a pas encore été attribué au pouvoir ou s’il
 n’est pas encore connu du preneur de licence ou du mandataire.
 
-81
+Traité de Singapour sur le droit des marques
 
 0.232.112.11
-
-Propriété industrielle
 
 (Formulaire no 11, page 4 )
 7.
@@ -5219,19 +5243,19 @@ Type de licence modifiée78
 
 8.1
 
-La licence modifiée est exclusive.
+ La licence modifiée est exclusive.
 
 8.2
 
-La licence modifiée est unique.
+ La licence modifiée est unique.
 
 8.3
 
-La licence modifiée est non exclusive.
+ La licence modifiée est non exclusive.
 
 8.4
 
-La licence n’est modifiée que pour la partie suivante du territoire visé
+ La licence n’est modifiée que pour la partie suivante du territoire visé
 par l’enregistrement:
 
 9.
@@ -5240,16 +5264,16 @@ Durée de la licence78
 
 9.1
 
-La licence modifiée a une durée limitée; elle est concédée pour la
+ La licence modifiée a une durée limitée; elle est concédée pour la
 période du ……….… au …………….
 
 9.1.1
 
-La licence modifiée fait l’objet d’une prolongation automatique.
+ La licence modifiée fait l’objet d’une prolongation automatique.
 
 9.2
 
-La licence modifiée est concédée sans limitation de durée.
+ La licence modifiée est concédée sans limitation de durée.
 
 10.
 
@@ -5292,14 +5316,14 @@ Signature ou sceau:
 78
 79
 
-82
-
 Cocher les cases appropriées.
 Lorsqu’il y a plusieurs personnes qui signent ou dont le sceau est utilisé, toutes les indications demandées aux points 10.1 à 10.4 doivent être fournies sur une feuille supplémentaire.
 
-Traité de Singapour sur le droit des marques
+81
 
 0.232.112.11
+
+Propriété industrielle
 
 (Formulaire no 11, page 5)
 10.3
@@ -5337,13 +5361,13 @@ Signature ou sceau:
 11.
 
 Feuilles supplémentaires
-Cocher cette case si des feuilles supplémentaires sont jointes et indiquer le nombre total de ces feuilles:
+ Cocher cette case si des feuilles supplémentaires sont jointes et indiquer le nombre total de ces feuilles:
 
-83
+82
+
+Traité de Singapour sur le droit des marques
 
 0.232.112.11
-
-Propriété industrielle
 
 Formulaire international Type no 12
 
@@ -5370,10 +5394,12 @@ La présente déclaration concerne les enregistrements et les demandes
 ci-après:
 
 2.1
-2.2
 
 Numéros des enregistrements ou des demandes:
-Si la place prévue au point 2.1 est insuffisante, cocher cette case et
+
+2.2
+
+ Si la place prévue au point 2.1 est insuffisante, cocher cette case et
 fournir les éléments d’information sur une feuille supplémentaire.
 
 3.
@@ -5390,17 +5416,17 @@ b) prénom(s) ou nom(s) secondaire(s) de cette personne:81
 
 81
 
-84
-
 La référence attribuée par le titulaire/déposant ou le preneur de licence et la référence
 attribuée par tout mandataire de l’un ou de l’autre à la présente requête peuvent être indiquées ici.
 Les noms à indiquer sous a) et b) sont ceux qui figurent dans les dossiers de l’office en ce
 qui concerne le titulaire/déposant des enregistrements/demandes auxquels se rapporte la
 présente requête.
 
+83
+
 0.232.112.11
 
-Traité de Singapour sur le droit des marques
+Propriété industrielle
 
 (Formulaire no 12, page 2)
 3.2
@@ -5421,7 +5447,7 @@ Numéro(s) de télécopieur:82
 Adresse électronique:
 3.4
 
-Cocher cette case en cas de pluralité de titulaires/déposants; si tel est le
+ Cocher cette case en cas de pluralité de titulaires/déposants; si tel est le
 cas, en dresser la liste sur une feuille supplémentaire et indiquer, pour
 chacun d’eux, les éléments d’information demandés aux points 3.1 ou
 3.2 et 3.3.
@@ -5462,15 +5488,15 @@ b) prénom(s) ou nom(s) secondaire(s) de cette personne:
 
 82
 
+84
+
 Même lorsque l’office choisit de demander ces indications, le titulaire/déposant ou son
 mandataire peut ne pas les donner. Lorsque ces indications sont fournies, elles doivent
 comprendre l’indicatif du pays (s’il y a lieu) et l’indicatif de zone.
 
-85
-
 0.232.112.11
 
-Propriété industrielle
+Traité de Singapour sur le droit des marques
 
 (Formulaire no 12, page 3)
 5.2
@@ -5504,7 +5530,7 @@ commercial effectif et sérieux:
 
 5.7
 
-Cocher cette case en cas de pluralité de preneurs de licence; si tel est le
+ Cocher cette case en cas de pluralité de preneurs de licence; si tel est le
 cas, en dresser la liste sur une feuille supplémentaire et indiquer, pour
 chacun d’eux, les éléments d’information demandés aux points 5.1 à
 5.6.
@@ -5537,17 +5563,17 @@ Numéro attribué au pouvoir84
 
 84
 
-86
-
 Même lorsque l’office choisit de demander ces indications, le preneur de licence ou son
 mandataire peut ne pas les donner. Lorsque ces indications sont fournies, elles doivent
 comprendre l’indicatif du pays (s’il y a lieu) et l’indicatif de zone.
 Ne rien indiquer si un numéro n’a pas ou n’a pas encore été attribué au pouvoir ou s’il
 n’est pas encore connu du preneur de licence ou du mandataire.
 
-Traité de Singapour sur le droit des marques
+85
 
 0.232.112.11
+
+Propriété industrielle
 
 (Formulaire no 12, page 4)
 7.
@@ -5628,19 +5654,19 @@ Signature ou sceau:
 9.
 
 Feuilles supplémentaires
-Cocher cette case si des feuilles supplémentaires sont jointes et indiquer le nombre total de ces feuilles:
+ Cocher cette case si des feuilles supplémentaires sont jointes et indiquer le nombre total de ces feuilles:
 
 85
 
-Lorsqu’il y a plusieurs personnes qui signent ou dont le sceau est utilisé, toutes les indications demandées aux points 8.1 à 8.4 doivent être fournies sur une feuille supplémentaire.
+86
 
-87
+Lorsqu’il y a plusieurs personnes qui signent ou dont le sceau est utilisé, toutes les indications demandées aux points 8.1 à 8.4 doivent être fournies sur une feuille supplémentaire.
 
 0.232.112.11
 
-Propriété industrielle
+Traité de Singapour sur le droit des marques
 
-Champ d’application le 29 décembre 200986
+Champ d’application le 21 avril 201186
 Etats parties
 
 Ratification
@@ -5648,90 +5674,86 @@ Adhésion (A)
 
 Australie
 Bulgarie*
+Croatie
 Danemarka
-Espagne
+Espagne*
 Estonie
 Etats-Unis
 France
+Italie
 Kirghizistan
 Lettonie
 Liechtenstein
+Macédoine
 Mali
 Moldova
+Mongolie
+Pays-Bas
+Curaçao
+Sint Maarten
 Pologne
 Roumanie
 Russie
+Serbie
 Singapour
+Slovaquie
 Suisse
+Ukraine
 
 16 décembre
 21 janvier
+13 janvier
 24 juin
 18 février
 14 mai
 1er octobre
 28 août
+21 juin
 12 septembre
 9 septembre
 3 décembre
+6 juin
 1er septembre
 16 décembre
-2 avril
-25 mars
-18 septembre
-26 mars
-6 juillet
-
-*
-
-a
-
-86
-
-88
-
-Entrée en vigueur
+3 décembre
 
 2008
 2008 A
+2011
 2008
 2009
 2009
 2008
 2009
+2010
 2008
 2008
 2009 A
+2010
 2009
 2008
-2009 A
-2008
-2009
-2007
-2007
+2010 A
 
 16 mars
 16 mars
+13 avril
 16 mars
 18 mai
 14 août
 16 mars
 28 novembre
+21 septembre
 16 mars
 16 mars
 3 mars
+6 octobre
 1er décembre
 16 mars
-2 juillet
-16 mars
-18 décembre
-16 mars
-16 mars
+3 mars
 
 2009
 2009
-2009
-2009
+2011
 2009
 2009
 2009
@@ -5740,11 +5762,63 @@ Entrée en vigueur
 2010
 2009
 2009
+2010
+2010
+2009
+2009
+2011
+
+2 octobre
+2 octobre
+2 avril
+25 mars
+18 septembre
+19 août
+26 mars
+16 février
+6 juillet
+24 février
+
+2009
+2009
+2009 A
+2008
+2009
+2010 A
+2007
+2010 A
+2007
+2010
+
+2 janvier
+2 janvier
+2 juillet
+16 mars
+18 décembre
+19 novembre
+16 mars
+16 mai
+16 mars
+24 mai
+
+2010
+2010
 2009
 2009
 2009
+2010
 2009
+2010
 2009
+2010
+
+*
+
+a
+
+86
+
+Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
@@ -5753,5 +5827,14 @@ la propriété intellectuelle : http://www.wipo.int/treaties/fr ou obtenus à la
 droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 Le traité ne s’applique ni aux Iles Féroé ni au Groënland.
 
+RO 2009 974, 2010 81 et 2011 2289.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
+
+87
+
+0.232.112.11
+
+88
+
+Propriété industrielle
