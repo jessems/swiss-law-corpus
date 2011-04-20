@@ -4,8 +4,8 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Markenrechtsvertrag von Singapur vom 27. März 2006 (mit Ausführungsordnung)"
 lang: "de"
-version: "2009-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20091229/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20091229-de-pdf-a.pdf"
+version: "2011-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20110421/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20110421-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Abgeschlossen in Singapur am 27. März 2006
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Juli 2007
 In Kraft getreten für die Schweiz am 16. März 2009
 
-(Stand am 29. Dezember 2009)
+(Stand am 21. April 2011)
 
 Verzeichnis der Artikel
 Artikel
@@ -1943,9 +1943,6 @@ Lizenzvertrags ist, in einem von ihm unterschriebenen Dokument seine ausdrückli
 (4) [Die Löschung der Eintragung einer Lizenz stützende Dokumente] Eine Vertragspartei kann verlangen, dass dem Antrag auf Löschung der Eintragung einer
 Lizenz, je nach Wahl der antragstellenden Partei, eines der folgenden Dokumente
 beigefügt wird:
-
-36
-
 i)
 
 Dokumente zur Begründung der beantragten Streichung der Eintragung der
@@ -1957,23 +1954,29 @@ eine nicht beglaubigte Erklärung zur Löschung der Lizenz, deren Inhalt dem
 Formblatt zur Erklärung der Löschung der Lizenz in dieser Ausführungsordnung entspricht und die sowohl vom Inhaber als auch vom Lizenznehmer
 unterschrieben ist.
 
-0.232.112.11
-
-Markenrechtsvertrag von Singapur
-
 Muster des Internationalen Formblatts Nr. 1
 
 Anmeldung zur Eintragung einer Marke
 vorgelegt bei dem Amt _____________
 Nur vom Amt auszufüllen
 
-1.
-
 Aktenzeichen des Anmelders:5
+5
+
+36
 
 ___________________________________
 
+Hier kann das der vorliegenden Anmeldung vom Anmelder zugewiesene Aktenzeichen
+und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben werden.
+
+0.232.112.11
+
+Markenrechtsvertrag von Singapur
+
 Aktenzeichen des Vertreters:5
+
+1.
 
 ___________________________________
 
@@ -2011,23 +2014,6 @@ Staatsangehörigkeit (Staat):
 Wohnsitz (Staat):
 Niederlassung (Staat):7
 
-5
-6
-7
-
-Hier kann das der vorliegenden Anmeldung vom Anmelder zugewiesene Aktenzeichen
-und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben werden.
-Die unter den Buchstaben a und b anzugebenden Namen sind entweder die vollen Namen
-oder die vom Anmelder üblicherweise benutzten Namen.
-«Niederlassung» bezieht sich auf eine tatsächliche und nicht nur zum Schein bestehende
-gewerbliche oder Handelsniederlassung.
-
-37
-
-0.232.112.11
-
-Gewerblicher Rechtsschutz
-
 (Formblatt Nr. 1, Seite 2)
 2.5
 
@@ -2039,22 +2025,37 @@ Staates, nach deren Recht die juristische Person gegründet wurde:
 
 2.6
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Anmelder handelt; in diesem Fall sind sie auf einem Zusatzblatt
 anzugeben, und für jeden von ihnen sind die unter den Nummern 2.1
-oder 2.2, 2.3, 2.4 und 2.5 genannten Angaben zu machen.8
 
+6
+
+Die unter den Buchstaben a und b anzugebenden Namen sind entweder die vollen Namen
+oder die vom Anmelder üblicherweise benutzten Namen.
+«Niederlassung» bezieht sich auf eine tatsächliche und nicht nur zum Schein bestehende
+gewerbliche oder Handelsniederlassung.
+
+7
+
+37
+
+0.232.112.11
+
+Gewerblicher Rechtsschutz
+
+oder 2.2, 2.3, 2.4 und 2.5 genannten Angaben zu machen.8
 3.
 
 Vertreter
 
 3.1
 
-Der Anmelder wird nicht vertreten.
+ Der Anmelder wird nicht vertreten.
 
 3.2
 
-Der Anmelder wird vertreten.
+ Der Anmelder wird vertreten.
 
 3.2.1
 
@@ -2076,20 +2077,20 @@ Telefaxnummer(n):
 E-Mail-Adresse:
 3.2.2
 
-Die Vollmacht liegt dem Amt bereits vor.
+ Die Vollmacht liegt dem Amt bereits vor.
 Laufende Nummer: _________ 9
 
 3.2.3
 
-Die Vollmacht ist beigefügt.
+ Die Vollmacht ist beigefügt.
 
 3.2.4
 
-Die Vollmacht wird zu einem späteren Zeitpunkt vorgelegt.
+ Die Vollmacht wird zu einem späteren Zeitpunkt vorgelegt.
 
 3.2.5
 
-Eine Vollmacht ist nicht erforderlich.
+ Eine Vollmacht ist nicht erforderlich.
 
 8
 
@@ -2114,7 +2115,7 @@ Zustellungsanschrift10
 5.
 
 Beanspruchung einer Priorität
-Der Anmelder beansprucht hiermit folgende Priorität:
+ Der Anmelder beansprucht hiermit folgende Priorität:
 
 5.1
 
@@ -2134,11 +2135,11 @@ Die beglaubigte Kopie der Anmeldung, deren Priorität beansprucht wird12
 
 5.4.1
 
-liegt bei.
+ liegt bei.
 
 5.4.2
 
-wird innerhalb von drei Monaten ab dem Anmeldedatum der vorliegenden Anmeldung vorgelegt.
+ wird innerhalb von drei Monaten ab dem Anmeldedatum der vorliegenden Anmeldung vorgelegt.
 
 5.5
 
@@ -2146,15 +2147,15 @@ Die Übersetzung der beglaubigten Kopie
 
 5.5.1
 
-liegt bei.
+ liegt bei.
 
 5.5.2
 
-wird innerhalb von drei Monaten ab dem Anmeldedatum der vorliegenden Anmeldung vorgelegt.
+ wird innerhalb von drei Monaten ab dem Anmeldedatum der vorliegenden Anmeldung vorgelegt.
 
 5.5.6
 
-Dieses Kästchen ist anzukreuzen, falls die Priorität von mehr als einer
+ Dieses Kästchen ist anzukreuzen, falls die Priorität von mehr als einer
 Anmeldung beansprucht wird; in diesem Fall sind die Anmeldungen
 auf einem Zusatzblatt anzugeben, und für jede von ihnen sind die unter
 den Nummern 5.1, 5.2, 5.3, 5.4 und 5.5 genannten Angaben und die
@@ -2190,13 +2191,13 @@ Gewerblicher Rechtsschutz
 6.
 
 Eintragung(en) im Ursprungsland (bei der Ursprungsbehörde)13
-Die Bestätigung(en) über die Eintragung im Ursprungsland (bei der
+ Die Bestätigung(en) über die Eintragung im Ursprungsland (bei der
 Ursprungsbehörde) ist (sind) beigefügt.
 
 7.
 
 Schutz aufgrund einer Zurschaustellung auf einer Ausstellung
-Dieses Kästchen ist anzukreuzen, wenn sich der Anmelder den Schutz
+ Dieses Kästchen ist anzukreuzen, wenn sich der Anmelder den Schutz
 aus der Zurschaustellung von Waren und/oder Dienstleistungen auf
 einer Ausstellung zunutze machen möchte. In diesem Fall sind die
 Einzelheiten auf einem Zusatzblatt anzugeben.
@@ -2207,21 +2208,21 @@ Darstellung der Marke
 
 8.1
 
-Die Marke ist ein sichtbares Zeichen.
+ Die Marke ist ein sichtbares Zeichen.
 
 8.1.1
 
 Wiedergabe der Marke
-(8 cm × 8 cm)
+(8 cm  8 cm)
 
 8.2
 
-Der Anmelder wünscht, dass das Amt die Marke in den von dem Amt
+ Der Anmelder wünscht, dass das Amt die Marke in den von dem Amt
 benutzten üblichen Schriftzeichen einträgt und veröffentlicht.14
 
 8.3
 
-Farbe wird als unterscheidendes Merkmal der Marke beansprucht.
+ Farbe wird als unterscheidendes Merkmal der Marke beansprucht.
 
 8.3.1
 
@@ -2233,7 +2234,9 @@ In dieser (diesen) Farbe(n) ausgeführte Hauptbestandteile der Marke:
 
 8.4
 
-Es handelt sich um eine dreidimensionale Marke.
+ Es handelt sich um eine dreidimensionale Marke.
+
+
 _____ 16 verschiedene Ansichten der Marke sind beigefügt.
 
 8.5
@@ -2242,11 +2245,11 @@ Die Marke ist eine:
 
 8.5.1
 
-Hologramm-Marke.
+ Hologramm-Marke.
 
 8.5.2
 
-Bewegungsmarke.
+ Bewegungsmarke.
 
 13
 
@@ -2277,11 +2280,11 @@ Markenrechtsvertrag von Singapur
 (Formblatt Nr. 1, Seite 5)
 8.5.3
 
-Farbmarke.
+ Farbmarke.
 
 8.5.4
 
-Positionsmarke.
+ Positionsmarke.
 
 8.6
 
@@ -2297,9 +2300,11 @@ _____ 18 Wiedergabe(n) der Marke in Schwarzweiss ist (sind) beigefügt.
 _____ 18 Wiedergabe(n) der Marke in Farbe ist (sind) beigefügt.
 
 8.9
+
+ Die Marke ist ein nicht sichtbares Zeichen.19
+
 9.
 
-Die Marke ist ein nicht sichtbares Zeichen.19
 Transliteration der Marke
 Die Marke oder ein Teil der Marke ist wie folgt transliteriert:
 
@@ -2312,7 +2317,7 @@ Die Marke oder ein Teil der Marke ist wie folgt übersetzt:
 
 Waren und/oder Dienstleistungen
 Namen der Waren und/oder Dienstleistungen:20
-Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
+ Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
 in diesem Fall sind die Namen der Waren und/oder Dienstleistungen
 auf einem Zusatzblatt anzugeben.
 
@@ -2348,16 +2353,16 @@ Benutzung; Nachweis über die tatsächliche Benutzung
 
 12.1
 
-Dieses Kästchen ist anzukreuzen, wenn eine Erklärung beigefügt ist.
+ Dieses Kästchen ist anzukreuzen, wenn eine Erklärung beigefügt ist.
 
 12.2
 
-Dieses Kästchen ist anzukreuzen, wenn Nachweise über die tatsächliche Benutzung beigefügt sind.
+ Dieses Kästchen ist anzukreuzen, wenn Nachweise über die tatsächliche Benutzung beigefügt sind.
 
 13.
 
 Erfordernisse bezüglich Sprachen
-Dieses Kästchen ist anzukreuzen, wenn ein Beiblatt über die Erfüllung
+ Dieses Kästchen ist anzukreuzen, wenn ein Beiblatt über die Erfüllung
 der bei dem Amt geltenden Spracherfordernisse beigefügt ist.21
 
 14.
@@ -2376,11 +2381,11 @@ oder die Benutzung des Siegels durch oder für
 
 14.2.1
 
-den Anmelder.
+ den Anmelder.
 
 14.2.2
 
-den Vertreter.
+ den Vertreter.
 
 14.3
 
@@ -2405,7 +2410,7 @@ Zahlungsweise:
 16.
 
 Zusatzblätter und Beiblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
 21
 
@@ -2479,13 +2484,13 @@ Diese Vollmacht betrifft:
 
 4.1
 
-alle vorhandenen und künftigen Anmeldungen und/oder Eintragungen
+ alle vorhandenen und künftigen Anmeldungen und/oder Eintragungen
 der Person, die den Vertreter bestellt, vorbehaltlich der auf einem
 Zusatzblatt angegebenen Ausnahmen.
 
 4.2
 
-folgende Anmeldung(en) und/oder Eintragung(en):
+ folgende Anmeldung(en) und/oder Eintragung(en):
 
 4.2.1
 
@@ -2502,29 +2507,30 @@ die Eintragung(en) mit der (den) folgenden Eintragungsnummer(n):
 
 4.2.4
 
-5.
-
-Reicht der Platz unter der Nummer 4.2.1, 4.2.2 oder 4.2.3 nicht aus,
+ Reicht der Platz unter der Nummer 4.2.1, 4.2.2 oder 4.2.3 nicht aus,
 so ist dieses Kästchen anzukreuzen; die Angaben sind auf einem
 Zusatzblatt zu machen.
+
+5.
+
 Umfang der Vollmacht
 
 5.1
 
-Dieses Kästchen ist anzukreuzen, wenn der Vertreter berechtigt ist, bei
+ Dieses Kästchen ist anzukreuzen, wenn der Vertreter berechtigt ist, bei
 allen Handlungen als Vertreter aufzutreten, einschliesslich der folgenden Handlungen, wenn es sich bei der Person, die den Vertreter bestellt, um einen Anmelder oder einen Inhaber handelt:
 
 5.1.1
 
-Rücknahme der Anmeldung(en)
+ Rücknahme der Anmeldung(en)
 
 5.1.2
 
-Verzicht auf die Eintragung(en)
+ Verzicht auf die Eintragung(en)
 
 5.2
 
-Dieses Kästchen ist anzukreuzen, wenn der Vertreter nicht berechtigt
+ Dieses Kästchen ist anzukreuzen, wenn der Vertreter nicht berechtigt
 ist, bei allen Handlungen als Vertreter aufzutreten; hier oder auf
 einem Zusatzblatt sind die Handlungen anzugeben, auf die sich die
 Vollmacht des Vertreters nicht erstreckt:
@@ -2571,7 +2577,7 @@ Unterschrift oder Siegel:
 7.
 
 Zusatzblätter und Beiblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
 45
 
@@ -2613,15 +2619,16 @@ Anmeldenummer(n):27
 
 2.3
 
+ Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
+Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
+machen.
+
 26
 
 27
 
 46
 
-Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
-Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
-machen.
 Hier kann das dem vorliegenden Antrag vom Inhaber und/oder vom Anmelder zugewiesene Aktenzeichen und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben
 werden.
 Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist sie dem
@@ -2668,7 +2675,7 @@ Telefaxnummer(n):
 E-Mail-Adresse:
 3.4
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Inhaber und/oder Anmelder handelt; in diesem Fall sind sie auf einem
 Zusatzblatt anzugeben, und für jeden von ihnen sind die unter den
 Nummern 3.1 oder 3.2 und 3.3 genannten Angaben zu machen.
@@ -2726,7 +2733,7 @@ Geänderte Angaben:30
 
 6.2
 
-Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
+ Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
 in diesem Fall sind die zu ändernden Angaben und die geänderten
 Angaben auf einem Zusatzblatt zu machen.
 
@@ -2746,11 +2753,11 @@ oder die Benutzung des Siegels durch oder für
 
 7.2.1
 
-den Inhaber und/oder den Anmelder.
+ den Inhaber und/oder den Anmelder.
 
 7.2.2
 
-den Vertreter.
+ den Vertreter.
 
 7.3
 
@@ -2776,7 +2783,7 @@ Zahlungsweise:
 9.
 
 Zusatzblätter und Beiblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
 30
 
@@ -2822,13 +2829,13 @@ Anmeldenummer(n):32
 
 2.3
 
+ Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
+Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
+machen.
+
 31
 
 32
-
-Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
-Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
-machen.
 
 Hier kann das dem vorliegenden Antrag vom Inhaber und/oder vom Anmelder zugewiesene Aktenzeichen und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben
 werden.
@@ -2857,13 +2864,13 @@ sind
 
 3.1
 
-Dieses Kästchen ist anzukreuzen, wenn die Änderung alle in der (den)
+ Dieses Kästchen ist anzukreuzen, wenn die Änderung alle in der (den)
 unter Nummer 2 genannten Anmeldung(en) und/oder Eintragung(en)
 angegebenen Waren und/oder Dienstleistungen betrifft.
 
 3.2
 
-Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 nur eine
+ Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 nur eine
 Anmeldung oder Eintragung genannt wird und die Änderung nur
 einige der in dieser Anmeldung oder Eintragung angegebenen Waren
 und/oder Dienstleistungen betrifft; die Waren und/oder Dienstleistungen, die in der Anmeldung oder Eintragung des neuen Inhabers
@@ -2873,7 +2880,7 @@ Eintragung des Anmelders oder Inhabers):
 
 3.3
 
-Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 mehr als eine
+ Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 mehr als eine
 Anmeldung oder Eintragung genannt wird und die Änderung bei
 mindestens einer von ihnen nicht alle angegebenen Waren und/oder
 Dienstleistungen betrifft. In diesem Fall ist auf einem Zusatzblatt für
@@ -2884,29 +2891,31 @@ betrifft. Betrifft bei einer Anmeldung und/oder Eintragung die
 Angaben in der unter Nummer 3.2 beschriebenen Weise zu machen.
 
 4.
-4.1
 
 Grundlage für die Änderung der Inhaberschaft
-Die Änderung der Inhaberschaft ergibt sich aus einem Vertrag.
+
+4.1
+
+ Die Änderung der Inhaberschaft ergibt sich aus einem Vertrag.
 Eines der folgenden Dokumente ist beigefügt:
 
 4.1.1
 
-eine Kopie des Vertrags, deren Übereinstimmung mit dem Original
+ eine Kopie des Vertrags, deren Übereinstimmung mit dem Original
 beglaubigt ist.
 
 4.1.2
 
-ein Auszug aus dem Vertrag, dessen Übereinstimmung mit dem
+ ein Auszug aus dem Vertrag, dessen Übereinstimmung mit dem
 Original beglaubigt ist.
 
 4.1.3
 
-eine Bestätigung des Rechtsübergangs.
+ eine Bestätigung des Rechtsübergangs.
 
 4.1.4
 
-ein Dokument über den Rechtsübergang.
+ ein Dokument über den Rechtsübergang.
 
 50
 
@@ -2915,28 +2924,28 @@ ein Dokument über den Rechtsübergang.
 Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 4, Seite 3)
+ Die Änderung der Inhaberschaft ergibt sich aus einem Unternehmenszusammenschluss.
+
 4.2
 
-Die Änderung der Inhaberschaft ergibt sich aus einem Unternehmenszusammenschluss.
 Eine Kopie des folgenden Dokuments zum Nachweis des Unternehmenszusammenschlusses, deren Übereinstimmung mit dem Original beglaubigt
 ist, ist beigefügt:
-
 4.2.1
 
-ein Auszug aus dem Handelsregister.
+ ein Auszug aus dem Handelsregister.
 
 4.2.2
 
-ein anderes von der zuständigen Behörde ausgestelltes Dokument.
+ ein anderes von der zuständigen Behörde ausgestelltes Dokument.
 
 4.3
 
-Die Änderung der Inhaberschaft ergibt sich weder aus einem Vertrag
+ Die Änderung der Inhaberschaft ergibt sich weder aus einem Vertrag
 noch aus einem Unternehmenszusammenschluss.
 
 4.3.1
 
-Eine Kopie des Dokuments, deren Übereinstimmung mit dem Original
+ Eine Kopie des Dokuments, deren Übereinstimmung mit dem Original
 beglaubigt ist, aus dem die Änderung ersichtlich ist, ist beigefügt.
 
 5.
@@ -2967,7 +2976,7 @@ E-Mail-Adresse:
 
 33
 
-Dieses Kästchen ist anzukreuzen, wenn sich die Änderung auf mehr als
+ Dieses Kästchen ist anzukreuzen, wenn sich die Änderung auf mehr als
 einen Inhaber und/oder Anmelder auswirkt; in diesem Fall sind sie auf
 einem Zusatzblatt anzugeben, und für jeden von ihnen sind die unter
 den Nummern 5.1 oder 5.2 und 5.3 genannten Angaben zu machen.
@@ -2983,7 +2992,7 @@ Gewerblicher Rechtsschutz
 (Formblatt Nr. 4, Seite 4)
 5.5
 
-Dieses Kästchen ist anzukreuzen, wenn der Inhaber und/oder der
+ Dieses Kästchen ist anzukreuzen, wenn der Inhaber und/oder der
 Anmelder oder einer der Inhaber und/oder der Anmelder seinen Namen
 und/oder seine Anschrift geändert hat, ohne die Eintragung dieser
 Änderung zu beantragen; ein Dokument ist beizufügen, aus dem ersichtlich ist, dass es sich bei der Person, welche die Inhaberschaft
@@ -3071,13 +3080,12 @@ anzugeben
 – deren Rechtsnatur:
 – der Staat sowie gegebenenfalls die Gebietseinheit innerhalb dieses
 Staates, nach deren Recht die juristische Person gegründet wurde:
-
-8.6
-
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 neuen Inhaber handelt; in diesem Fall sind sie auf einem Zusatzblatt
 anzugeben, und für jeden von ihnen sind die unter den Nummern 8.1
 oder 8.2, 8.3, 8.4 und 8.5 genannten Angaben zu machen.37
+
+8.6
 
 9.
 
@@ -3085,11 +3093,11 @@ Vertreter des neuen Inhabers
 
 9.1
 
-Der neue Inhaber wird nicht vertreten.
+ Der neue Inhaber wird nicht vertreten.
 
 9.2
 
-Der neue Inhaber wird vertreten.
+ Der neue Inhaber wird vertreten.
 
 9.2.1
 
@@ -3111,20 +3119,20 @@ Telefaxnummer(n):
 E-Mail-Adresse:
 9.2.2
 
-Die Vollmacht liegt dem Amt bereits vor.
+ Die Vollmacht liegt dem Amt bereits vor.
 Laufende Nummer _____ 38
 
 9.2.3
 
-Die Vollmacht ist beigefügt.
+ Die Vollmacht ist beigefügt.
 
 9.2.4
 
-Die Vollmacht wird zu einem späteren Zeitpunkt vorgelegt.
+ Die Vollmacht wird zu einem späteren Zeitpunkt vorgelegt.
 
 9.2.5
 
-Eine Vollmacht ist nicht erforderlich.
+ Eine Vollmacht ist nicht erforderlich.
 
 36
 37
@@ -3166,15 +3174,15 @@ oder die Benutzung des Siegels durch oder für
 
 11.2.1
 
-den Inhaber und/oder den Anmelder.
+ den Inhaber und/oder den Anmelder.
 
 11.2.2
 
-den neuen Inhaber.
+ den neuen Inhaber.
 
 11.2.3
 
-den Vertreter.
+ den Vertreter.
 
 11.3
 
@@ -3200,7 +3208,7 @@ Zahlungsweise:
 13.
 
 Zusatzblätter und Beiblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
 39
 
@@ -3249,18 +3257,21 @@ Anmeldenummer(n):40
 
 2.3
 
-3.
-3.1
-
-40
-
-Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
+ Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
 Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
 machen.
+
+3.
+
 Waren und/oder Dienstleistungen, die von dem Rechtsübergang
 betroffen sind
-Dieses Kästchen ist anzukreuzen, wenn der Rechtsübergang alle in der
+
+3.1
+
+ Dieses Kästchen ist anzukreuzen, wenn der Rechtsübergang alle in der
 (den) unter Nummer 2 genannten Anmeldung(en) und/oder Eintragung(en) angegebenen Waren und/oder Dienstleistungen betrifft.
+
+40
 
 Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist sie dem
 Übertragenden oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch Folgendes bezeichnet werden:
@@ -3281,14 +3292,14 @@ Gewerblicher Rechtsschutz
 (Formblatt Nr. 5, Seite 2)
 3.2
 
-Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 nur eine
+ Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 nur eine
 Anmeldung oder Eintragung genannt wird und der Rechtsübergang nur
 einige der in dieser Anmeldung oder Eintragung angegebenen Waren
 und/oder Dienstleistungen betrifft; die Waren und/oder Dienstleistungen, die von dem Rechtsübergang betroffen sind, sind anzugeben:
 
 3.3
 
-Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 mehr als eine
+ Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 mehr als eine
 Anmeldung oder Eintragung genannt wird und der Rechtsübergang bei
 mindestens einer von ihnen nicht alle angegebenen Waren und/oder
 Dienstleistungen betrifft. In diesem Fall ist auf einem Zusatzblatt für
@@ -3329,7 +3340,7 @@ E-Mail-Adresse:
 
 56
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Übertragenden handelt; in diesem Fall sind sie auf einem Zusatzblatt
 anzugeben, und für jeden von ihnen sind die unter den Nummern 4.1
 oder 4.2 und 4.3 genannten Angaben zu machen.
@@ -3368,7 +3379,7 @@ Telefaxnummer(n):
 E-Mail-Adresse:
 5.4
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Erwerber handelt; in diesem Fall sind sie auf einem Zusatzblatt anzugeben, und für jeden von ihnen sind die unter den Nummern 5.1 oder
 5.2 und 5.3 genannten Angaben zu machen.
 
@@ -3413,7 +3424,7 @@ Unterschrift(en) oder Siegel:
 7.
 
 Zusatzblätter und Beiblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
 42
 
@@ -3455,20 +3466,23 @@ Anmeldenummer(n):43
 
 2.3
 
+ Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
+Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
+machen.
+
 3.
+
+Waren und/oder Dienstleistungen, die von dem Rechtsübergang
+betroffen sind
+
 3.1
+
+ Dieses Kästchen ist anzukreuzen, wenn der Rechtsübergang alle in der
+(den) unter Nummer 2 genannten Anmeldung(en) und/oder Eintragung(en) angegebenen Waren und/oder Dienstleistungen betrifft.
 
 43
 
 58
-
-Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
-Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
-machen.
-Waren und/oder Dienstleistungen, die von dem Rechtsübergang
-betroffen sind
-Dieses Kästchen ist anzukreuzen, wenn der Rechtsübergang alle in der
-(den) unter Nummer 2 genannten Anmeldung(en) und/oder Eintragung(en) angegebenen Waren und/oder Dienstleistungen betrifft.
 
 Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist sie dem
 Übertragenden oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch Folgendes bezeichnet werden:
@@ -3487,14 +3501,14 @@ Markenrechtsvertrag von Singapur
 (Formblatt Nr. 6, Seite 2)
 3.2
 
-Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 nur eine
+ Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 nur eine
 Anmeldung oder Eintragung genannt wird und der Rechtsübergang nur
 einige der in dieser Anmeldung oder Eintragung angegebenen Waren
 und/oder Dienstleistungen betrifft; die Waren und/oder Dienstleistungen, die von dem Rechtsübergang betroffen sind, sind anzugeben:
 
 3.3
 
-Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 mehr als eine
+ Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 mehr als eine
 Anmeldung oder Eintragung genannt wird und der Rechtsübergang bei
 mindestens einer von ihnen nicht alle angegebenen Waren und/oder
 Dienstleistungen betrifft. In diesem Fall ist auf einem Zusatzblatt für
@@ -3531,14 +3545,17 @@ Telefaxnummer(n):
 E-Mail-Adresse:
 4.4
 
-5.
-5.1
-
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Übertragenden handelt; in diesem Fall sind sie auf einem Zusatzblatt
 anzugeben, und für jeden von ihnen sind die unter den Nummern 4.1
 oder 4.2 und 4.3 genannten Angaben zu machen.
+
+5.
+
 Erwerber
+
+5.1
+
 Handelt es sich bei dem Erwerber um eine natürliche Person,
 a) deren Familien- oder Hauptname:45
 b) deren Vor- oder Beiname(n):45
@@ -3577,15 +3594,16 @@ Telefaxnummer(n):
 E-Mail-Adresse:
 5.4
 
-6.
-
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Erwerber handelt; in diesem Fall sind sie auf einem Zusatzblatt
 anzugeben, und für jeden von ihnen sind die unter den Nummern 5.1
 oder 5.2 und 5.3 genannten Angaben zu machen.
+
+6.
+
 Zusatzangaben (siehe die Anlage dieses Formblatts [beigefügt])
 (Die Vorlage dieser Angaben für die Zwecke der Eintragung einer Änderung der Inhaberschaft ist freigestellt)
-Dieses Kästchen ist anzukreuzen, wenn die Anlage benutzt wird.
+ Dieses Kästchen ist anzukreuzen, wenn die Anlage benutzt wird.
 
 7.
 
@@ -3628,8 +3646,8 @@ Unterschrift(en) oder Siegel:
 8.
 
 Zusatzblätter, Beiblätter und Anlage
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
-Dieses Kästchen ist anzukreuzen, wenn eine Anlage beigefügt ist; die
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
+ Dieses Kästchen ist anzukreuzen, wenn eine Anlage beigefügt ist; die
 Anzahl der Seiten der Anlage und die Anzahl etwaiger Zusatzblätter zu
 der Anlage sind anzugeben.
 
@@ -3646,7 +3664,7 @@ Rechtsübergang (Nummer 6)
 A. Rechtsübergang des Firmenwerts (Goodwill) oder des Geschäfts
 a)
 
-Dieses Kästchen ist anzukreuzen, wenn der Rechtsübergang des
+ Dieses Kästchen ist anzukreuzen, wenn der Rechtsübergang des
 entsprechenden Firmenwerts (Goodwill) oder des Geschäfts für alle Waren
 und/oder Dienstleistungen erfolgt, die in der (den) unter Nummer 2 des
 Dokuments über den Rechtsübergang genannten Anmeldung(en) und/oder
@@ -3654,7 +3672,7 @@ Eintragung(en) angegeben sind.
 
 b)
 
-Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 des Dokuments
+ Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 des Dokuments
 über den Rechtsübergang nur eine Anmeldung oder Eintragung genannt ist
 und wenn der Rechtsübergang des entsprechenden Firmenwerts (Goodwill)
 oder des Geschäfts nur für einige in dieser Anmeldung oder Eintragung
@@ -3663,7 +3681,7 @@ Dienstleistungen, für die der Rechtsübergang des entsprechenden Firmenwerts (G
 
 c)
 
-Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 des Dokuments
+ Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 des Dokuments
 über den Rechtsübergang mehr als eine Anmeldung oder Eintragung
 genannt ist und wenn bei mindestens einer von ihnen der Rechtsübergang
 des entsprechenden Firmenwerts (Goodwill) oder des Geschäfts nicht für
@@ -3680,14 +3698,14 @@ B. Übertragung von Rechten, die sich aus der Benutzung ergeben
 Die Rechte, die sich aus der Benutzung der Marke ergeben, werden übertragen
 a)
 
-für alle Eintragung(en) und/oder Anmeldung(en).
+ für alle Eintragung(en) und/oder Anmeldung(en).
 
 b)
 
-nur für die folgende(n) Eintragung(en) und/oder Anmeldung(en):
+ nur für die folgende(n) Eintragung(en) und/oder Anmeldung(en):
 
 C. Übertragung der Klagebefugnis
-Der Erwerber hat das Recht, gegen bisherige Verletzungen zu klagen.
+ Der Erwerber hat das Recht, gegen bisherige Verletzungen zu klagen.
 
 61
 
@@ -3699,26 +3717,26 @@ Gewerblicher Rechtsschutz
 D. Gegenleistung
 a)
 
-Der Rechtsübergang erfolgt gegen Geld.
+ Der Rechtsübergang erfolgt gegen Geld.
 
 b)
 
-Der Rechtsübergang erfolgt gegen Geld und aufgrund anderer geldwerter
+ Der Rechtsübergang erfolgt gegen Geld und aufgrund anderer geldwerter
 Gegenleistungen.
 
 c)
 
-Hiermit bestätigt der Übertragende den Erhalt der oben genannten Gegenleistung.
+ Hiermit bestätigt der Übertragende den Erhalt der oben genannten Gegenleistung.
 
 E. Tag des Wirksamwerdens des Rechtsübergangs
 a)
 
-Der Rechtsübergang wird an dem Tag wirksam, an dem das vorliegende
+ Der Rechtsübergang wird an dem Tag wirksam, an dem das vorliegende
 Dokument über den Rechtsübergang unterschrieben wird.
 
 b)
 
-Der Rechtsübergang wird mit folgendem Tag wirksam:
+ Der Rechtsübergang wird mit folgendem Tag wirksam:
 
 62
 
@@ -3759,12 +3777,12 @@ Anmeldenummer(n):47
 
 2.3
 
-46
-47
-
-Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
+ Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
 Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
 machen.
+
+46
+47
 
 Hier kann das dem vorliegenden Antrag vom Inhaber und/oder Anmelder zugewiesene
 Aktenzeichen und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben werden.
@@ -3813,7 +3831,7 @@ Telefaxnummer(n):
 E-Mail-Adresse:
 3.4
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Inhaber und/oder Anmelder handelt; in diesem Fall sind sie auf einem
 Zusatzblatt anzugeben, und für jeden von ihnen sind die unter den
 Nummern 3.1 oder 3.2 und 3.3 genannten Angaben zu machen.
@@ -3863,15 +3881,17 @@ Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 7, Seite 3)
 6.
-6.1
 
 Angabe von Fehlern und Berichtigungen
-Zu berichtigende Daten:
+
+6.1
+
+ Zu berichtigende Daten:
 Berichtigte Daten:
 
 6.2
 
-Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
+ Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
 in diesem Fall sind auf einem Zusatzblatt die zu berichtigenden und die
 berichtigten Daten anzugeben.
 
@@ -3891,11 +3911,11 @@ oder die Benutzung des Siegels durch oder für
 
 7.2.1
 
-den Inhaber und/oder den Anmelder.
+ den Inhaber und/oder den Anmelder.
 
 7.2.2
 
-den Vertreter.
+ den Vertreter.
 
 7.3
 
@@ -3921,7 +3941,7 @@ Zahlungsweise:
 9.
 
 Zusatzblätter und Beiblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
 65
 
@@ -4000,7 +4020,7 @@ Markenrechtsvertrag von Singapur
 (Formblatt Nr. 8, Seite 2)
 3.4
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Inhaber handelt; in diesem Fall sind die Inhaber auf einem Zusatzblatt
 anzugeben, und für jeden von ihnen sind die unter den Nummern 3.1
 oder 3.2 und 3.3 genannten Angaben zu machen.
@@ -4037,22 +4057,22 @@ Waren und/oder Dienstleistungen53
 
 6.1
 
-Die Verlängerung wird für alle Waren und/oder Dienstleistungen, auf
+ Die Verlängerung wird für alle Waren und/oder Dienstleistungen, auf
 die sich die Eintragung bezieht, beantragt.
 
 6.2
 
-Die Verlängerung wird nur für folgende Waren und/oder Dienstleistungen, auf die sich die Eintragung bezieht, beantragt:54
+ Die Verlängerung wird nur für folgende Waren und/oder Dienstleistungen, auf die sich die Eintragung bezieht, beantragt:54
 
 6.3
 
-Die Verlängerung wird für alle Waren und/oder Dienstleistungen, auf
+ Die Verlängerung wird für alle Waren und/oder Dienstleistungen, auf
 die sich die Eintragung bezieht, mit Ausnahme der folgenden
 beantragt:55
 
 6.4
 
-Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
+ Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
 in diesem Fall ist ein Zusatzblatt zu benutzen.
 
 52
@@ -4089,7 +4109,7 @@ Gewerblicher Rechtsschutz
 Die den vorliegenden Antrag auf Verlängerung einreichende Person,
 bei der es sich weder um den Inhaber noch um den Vertreter des
 Inhabers handelt56
-Dieses Kästchen ist anzukreuzen, wenn der Antrag auf Verlängerung
+ Dieses Kästchen ist anzukreuzen, wenn der Antrag auf Verlängerung
 von einer anderen Person als dem Inhaber oder dem Vertreter des
 Inhabers eingereicht wird.
 
@@ -4130,15 +4150,15 @@ oder die Benutzung des Siegels durch oder für
 
 8.2.1
 
-den Inhaber.
+ den Inhaber.
 
 8.2.2
 
-den Vertreter.
+ den Vertreter.
 
 8.2.3
 
-die unter Nummer 7 genannte Person.
+ die unter Nummer 7 genannte Person.
 
 8.3
 
@@ -4179,7 +4199,7 @@ Zahlungsweise:
 10.
 
 Zusatzblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
 die Gesamtzahl dieser Blätter ist anzugeben:
 
 69
@@ -4202,7 +4222,7 @@ Aktenzeichen des Vertreters des Lizenznehmers:57 _____________________
 1.
 
 Antrag
-Der vorliegende Antrag betrifft die Eintragung aufgrund der Tatsache,
+ Der vorliegende Antrag betrifft die Eintragung aufgrund der Tatsache,
 dass die Marke(n), auf die sich die Eintragungen oder die Anmeldungen beziehen, Gegenstand einer Lizenz ist/sind.
 
 2.
@@ -4211,10 +4231,12 @@ Betroffene Eintragungen oder Anmeldungen
 Der vorliegende Antrag betrifft die folgenden Eintragungen oder Anmeldungen:
 
 2.1
-2.2
 
 Nummern der Eintragungen oder Anmeldungen:
-Reicht der Platz unter der Nummer 2.1 nicht aus, so ist dieses Kästchen
+
+2.2
+
+ Reicht der Platz unter der Nummer 2.1 nicht aus, so ist dieses Kästchen
 anzukreuzen; die Angaben sind auf einem Zusatzblatt zu machen.
 
 3.
@@ -4264,7 +4286,7 @@ Telefaxnummer(n):59
 E-Mail-Adresse:
 3.4
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Inhaber handelt; in diesem Fall sind sie auf einem Zusatzblatt
 anzugeben, und für jeden von ihnen sind die unter den Nummern 3.1
 oder 3.2 und 3.3 genannten Angaben zu machen.
@@ -4365,7 +4387,7 @@ bestehende gewerbliche oder Handelsniederlassung hat:
 
 6.7
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Lizenznehmer handelt; in diesem Fall sind sie auf einem Zusatzblatt anzugeben, und für jeden von ihnen sind die unter den Nummern 6.1–6.6 genannten Angaben zu machen.
 
 7.
@@ -4418,19 +4440,19 @@ Waren oder Dienstleistungen, für welche die Lizenz erteilt wird65
 
 9.1
 
-Die Lizenz wird für alle in den Eintragungen oder Anmeldungen
+ Die Lizenz wird für alle in den Eintragungen oder Anmeldungen
 aufgeführten Waren und Dienstleistungen, die in der Nummer 2 erfasst
 sind, erteilt.
 
 9.2
 
-In der Nummer 2 wird eine einzige Eintragung oder eine einzige
+ In der Nummer 2 wird eine einzige Eintragung oder eine einzige
 Anmeldung angegeben, und die Lizenz wird nur für einen Teil der in
 dieser Eintragung oder Anmeldung aufgeführten Waren oder Dienstleistungen erteilt. Die Lizenz betrifft die folgenden Waren oder Dienstleistungen:
 
 9.3
 
-Mehrere Eintragungen oder Anmeldungen sind in der Nummer 2
+ Mehrere Eintragungen oder Anmeldungen sind in der Nummer 2
 angegeben, und für mindestens eine davon betrifft die Lizenz nicht alle
 aufgeführten Waren oder Dienstleistungen. In diesem Fall ist auf einem
 Zusatzblatt für jede Eintragung oder Anmeldung getrennt anzugeben,
@@ -4442,19 +4464,19 @@ Art der Lizenz65
 
 10.1
 
-Die erteilte Lizenz ist eine ausschliessliche Lizenz.
+ Die erteilte Lizenz ist eine ausschliessliche Lizenz.
 
 10.2
 
-Die erteilte Lizenz ist eine Alleinlizenz.
+ Die erteilte Lizenz ist eine Alleinlizenz.
 
 10.3
 
-Die erteilte Lizenz ist eine nicht ausschliessliche Lizenz.
+ Die erteilte Lizenz ist eine nicht ausschliessliche Lizenz.
 
 10.4
 
-Die Lizenz wird nur für den folgenden Teil des von der Eintragung
+ Die Lizenz wird nur für den folgenden Teil des von der Eintragung
 betroffenen Gebiets erteilt:
 
 63
@@ -4486,16 +4508,16 @@ Dauer der Lizenz
 
 11.1
 
-Die Lizenz ist von begrenzter Dauer; sie wird für den Zeitraum
+ Die Lizenz ist von begrenzter Dauer; sie wird für den Zeitraum
 vom …………… bis …………… erteilt.
 
 11.1.1
 
-Die Lizenz wird automatisch verlängert.
+ Die Lizenz wird automatisch verlängert.
 
 11.2
 
-Die Lizenz wird unbefristet erteilt.
+ Die Lizenz wird unbefristet erteilt.
 
 12.
 
@@ -4512,15 +4534,15 @@ oder für die Benutzung des Siegels durch oder für
 
 12.2.1
 
-den Inhaber oder den Anmelder.
+ den Inhaber oder den Anmelder.
 
 12.2.2
 
-den Lizenznehmer.
+ den Lizenznehmer.
 
 12.2.3
 
-den Vertreter.
+ den Vertreter.
 
 12.3
 
@@ -4546,7 +4568,7 @@ Zahlungsweise:
 14.
 
 Zusatzblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
 die Gesamtzahl dieser Blätter ist anzugeben:
 
 66
@@ -4585,10 +4607,12 @@ Die vorliegende Erklärung betrifft die folgenden Eintragungen oder
 Anmeldungen:
 
 2.1
-2.2
 
 Nummern der Eintragungen oder Anmeldungen:
-Reicht der Platz unter der Nummer 2.1 nicht aus, so ist dieses Kästchen
+
+2.2
+
+ Reicht der Platz unter der Nummer 2.1 nicht aus, so ist dieses Kästchen
 anzukreuzen; die Angaben sind auf einem Zusatzblatt zu machen.
 
 3.
@@ -4638,7 +4662,7 @@ Telefaxnummer(n):69
 E-Mail-Adresse:
 3.4
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Inhaber/Anmelder handelt; in diesem Fall sind sie auf einem Zusatzblatt anzugeben, und für jeden von ihnen sind die unter den Nummern
 3.1 oder 3.2 und 3.3 genannten Angaben zu machen.
 
@@ -4723,7 +4747,7 @@ bestehende gewerbliche oder Handelsniederlassung hat:
 
 5.7
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Lizenznehmer handelt; in diesem Fall sind sie auf einem Zusatzblatt anzugeben, und für jeden von ihnen sind die unter den Nummern 5.1–5.6 genannten Angaben zu machen.
 
 6.
@@ -4776,19 +4800,19 @@ Waren oder Dienstleistungen, für welche die Lizenz erteilt wird72
 
 7.1
 
-Die Lizenz wird für alle in den Eintragungen oder Anmeldungen
+ Die Lizenz wird für alle in den Eintragungen oder Anmeldungen
 aufgeführten Waren und Dienstleistungen, die in der Nummer 2 erfasst
 sind, erteilt.
 
 7.2
 
-In der Nummer 2 wird eine einzige Eintragung oder eine einzige
+ In der Nummer 2 wird eine einzige Eintragung oder eine einzige
 Anmeldung angegeben, und die Lizenz wird nur für einen Teil der in
 dieser Eintragung oder Anmeldung aufgeführten Waren oder Dienstleistungen erteilt. Die Lizenz betrifft die folgenden Waren oder Dienstleistungen:
 
 7.3
 
-Mehrere Eintragungen oder Anmeldungen sind in der Nummer 2
+ Mehrere Eintragungen oder Anmeldungen sind in der Nummer 2
 angegeben, und für mindestens eine davon betrifft die Lizenz nicht alle
 aufgeführten Waren oder Dienstleistungen; in diesem Fall ist auf einem
 Zusatzblatt für jede Eintragung oder Anmeldung getrennt anzugeben,
@@ -4800,19 +4824,19 @@ Art der Lizenz72
 
 8.1
 
-Die erteilte Lizenz ist eine ausschliessliche Lizenz.
+ Die erteilte Lizenz ist eine ausschliessliche Lizenz.
 
 8.2
 
-Die erteilte Lizenz ist eine Alleinlizenz.
+ Die erteilte Lizenz ist eine Alleinlizenz.
 
 8.3
 
-Die erteilte Lizenz ist eine nicht ausschliessliche Lizenz.
+ Die erteilte Lizenz ist eine nicht ausschliessliche Lizenz.
 
 8.4
 
-Die Lizenz wird nur für den folgenden Teil des von der Eintragung
+ Die Lizenz wird nur für den folgenden Teil des von der Eintragung
 betroffenen Gebiets erteilt:
 
 9.
@@ -4821,16 +4845,16 @@ Dauer der Lizenz72
 
 9.1
 
-Die Lizenz ist von begrenzter Dauer; sie wird für den Zeitraum
+ Die Lizenz ist von begrenzter Dauer; sie wird für den Zeitraum
 vom …………… bis …………… erteilt.
 
 9.1.1
 
-Die Lizenz wird automatisch verlängert.
+ Die Lizenz wird automatisch verlängert.
 
 9.2
 
-Die Lizenz wird unbefristet erteilt.
+ Die Lizenz wird unbefristet erteilt.
 
 10.
 
@@ -4919,7 +4943,7 @@ Unterschrift oder Siegel:
 11.
 
 Zusatzblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
 die Gesamtzahl dieser Blätter ist anzugeben:
 
 79
@@ -4952,10 +4976,12 @@ Die vorliegende Erklärung betrifft die folgenden Eintragungen oder
 Anmeldungen:
 
 2.1
-2.2
 
 Nummern der Eintragungen oder Anmeldungen:
-Reicht der Platz unter der Nummer 2.1 nicht aus, so ist dieses Kästchen
+
+2.2
+
+ Reicht der Platz unter der Nummer 2.1 nicht aus, so ist dieses Kästchen
 anzukreuzen; die Angaben sind auf einem Zusatzblatt zu machen.
 
 3.
@@ -5005,7 +5031,7 @@ Telefaxnummer(n):76
 E-Mail-Adresse:
 3.4
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Inhaber/Anmelder handelt; in diesem Fall sind sie auf einem Zusatzblatt anzugeben, und für jeden von ihnen sind die unter den Nummern
 3.1 oder 3.2 und 3.3 genannten Angaben zu machen.
 
@@ -5090,7 +5116,7 @@ bestehende gewerbliche oder Handelsniederlassung hat:
 
 5.7
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Lizenznehmer handelt; in diesem Fall sind sie auf einem Zusatzblatt anzugeben, und für jeden von ihnen sind die unter den Nummern 5.1–5.6 genannten Angaben zu machen.
 
 6.
@@ -5149,19 +5175,19 @@ Art der geänderten Lizenz79
 
 8.1
 
-Die geänderte Lizenz ist eine ausschliessliche Lizenz.
+ Die geänderte Lizenz ist eine ausschliessliche Lizenz.
 
 8.2
 
-Die geänderte Lizenz ist eine Alleinlizenz.
+ Die geänderte Lizenz ist eine Alleinlizenz.
 
 8.3
 
-Die geänderte Lizenz ist eine nicht ausschliessliche Lizenz.
+ Die geänderte Lizenz ist eine nicht ausschliessliche Lizenz.
 
 8.4
 
-Die Lizenz wird nur für den folgenden Teil des von der Eintragung
+ Die Lizenz wird nur für den folgenden Teil des von der Eintragung
 betroffenen Gebiets geändert:
 
 9.
@@ -5170,15 +5196,15 @@ Dauer der Lizenz79
 
 9.1
 
-Die geänderte Lizenz ist von begrenzter Dauer; sie wird für den Zeitraum vom ………… bis ………… erteilt.
+ Die geänderte Lizenz ist von begrenzter Dauer; sie wird für den Zeitraum vom ………… bis ………… erteilt.
 
 9.1.1
 
-Die geänderte Lizenz wird automatisch verlängert.
+ Die geänderte Lizenz wird automatisch verlängert.
 
 9.2
 
-Die geänderte Lizenz wird unbefristet erteilt.
+ Die geänderte Lizenz wird unbefristet erteilt.
 
 10.
 
@@ -5268,7 +5294,7 @@ Unterschrift oder Siegel:
 11.
 
 Zusatzblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
 die Gesamtzahl dieser Blätter ist anzugeben:
 
 84
@@ -5301,10 +5327,12 @@ Die vorliegende Erklärung betrifft die folgenden Eintragungen oder
 Anmeldungen:
 
 2.1
-2.2
 
 Nummern der Eintragungen oder Anmeldungen:
-Reicht der Platz unter der Nummer 2.1 nicht aus, so ist dieses Kästchen
+
+2.2
+
+ Reicht der Platz unter der Nummer 2.1 nicht aus, so ist dieses Kästchen
 anzukreuzen; die Angaben sind auf einem Zusatzblatt zu machen.
 
 3.
@@ -5354,7 +5382,7 @@ Telefaxnummer(n):83
 E-Mail-Adresse:
 3.4
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Inhaber/Anmelder handelt; in diesem Fall sind sie auf einem Zusatzblatt anzugeben, und für jeden von ihnen sind die unter den Nummern 3.1 oder 3.2 und 3.3 genannten Angaben zu machen.
 
 4.
@@ -5438,7 +5466,7 @@ bestehende gewerbliche oder Handelsniederlassung hat:
 
 5.7
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Lizenznehmer handelt; in diesem Fall sind sie auf einem Zusatzblatt anzugeben, und für jeden von ihnen sind die unter den Nummern 5.1–5.6 genannten Angaben zu machen.
 
 6.
@@ -5577,7 +5605,7 @@ Markenrechtsvertrag von Singapur
 9.
 
 Zusatzblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
 die Gesamtzahl dieser Blätter ist anzugeben:
 
 89
@@ -5586,7 +5614,7 @@ die Gesamtzahl dieser Blätter ist anzugeben:
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich am 29. Dezember 200987
+Geltungsbereich am 21. April 201187
 Vertragsstaaten
 
 Ratifikation
@@ -5599,17 +5627,27 @@ Bulgarien*
 Dänemarka
 Estland
 Frankreich
+Italien
 Kirgisistan
+Kroatien
 Lettland
 Liechtenstein
 Mali
+Mazedonien
 Moldau
+Mongolei
+Niederlande
+Curaçao
+Sint Maarten
 Polen
 Rumänien
 Russland
 Schweiz
+Serbien
 Singapur
-Spanien
+Slowakei
+Spanien*
+Ukraine
 Vereinigte Staaten
 
 16. Dezember 2008
@@ -5621,24 +5659,18 @@ Vereinigte Staaten
 2009
 28. August
 2009
+21. Juni
+2010
 12. September 2008
+13. Januar
+2011
 9. September 2008
 3. Dezember 2009 B
 1. September 2009
+6. Juni
+2010
 16. Dezember 2008
-2. April
-2009 B
-25. März
-2008
-18. September 2009
-6. Juli
-2007
-26. März
-2007
-18. Februar
-2009
-1. Oktober
-2008
+3. Dezember 2010 B
 
 16. März
 2009
@@ -5649,15 +5681,51 @@ Vereinigte Staaten
 14. August
 2009
 28. November 2009
+21. September 2010
 16. März
 2009
+13. April
+2011
 16. März
 2009
 3. März
 2010
 1. Dezember 2009
+6. Oktober
+2010
 16. März
 2009
+3. März
+2011
+
+2. Oktober
+2009
+2. Oktober
+2009
+2. April
+2009 B
+25. März
+2008
+18. September 2009
+6. Juli
+2007
+19. August
+2010 B
+26. März
+2007
+16. Februar
+2010 B
+18. Februar
+2009
+24. Februar
+2010
+1. Oktober
+2008
+
+2. Januar
+2010
+2. Januar
+2010
 2. Juli
 2009
 16. März
@@ -5665,10 +5733,15 @@ Vereinigte Staaten
 18. Dezember 2009
 16. März
 2009
+19. November 2010
 16. März
 2009
+16. Mai
+2010
 18. Mai
 2009
+24. Mai
+2010
 16. März
 2009
 
@@ -5680,11 +5753,11 @@ a
 
 90
 
-Vorbehalte und Erklärungen
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Weltorganisation für geistiges
-Eigentum: http://www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Eigentum: http://www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Der Vertrag gilt nicht für die Färöer und Grönland.
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2009 975, 2010 81 und 2011 2289. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
