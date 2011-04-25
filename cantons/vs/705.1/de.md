@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.1"
 title: "Baugesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/95092/de"
+version: "2011-04-26"
+source: "https://www.lexfind.ch/tolv/95094/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18823"
 format: "pdf"
 ---
@@ -189,7 +189,7 @@ Art. 121
 Vollgeschosse
 1
 Bei der Berechnung der Anzahl Vollgeschosse ist jedes Erd- oder jedes Untergeschoss dann mitzurechnen, wenn es mit mehr als zwei Drittel seiner Aussenflächen aus dem natürlich gewachsenen oder fertigem Terrain herausragt.
-Die Geschosshöhe wird im Baureglement der Gemeinde festgelegt .
+Die Geschosshöhe wird im Baureglement der Gemeinde festgelegt.
 2
 Das Dach- und Attikageschoss ist dann mitzurechnen, wenn seine Bruttogeschossfläche mehr als zwei Drittel der darunter liegenden Vollgeschossfläche
 beträgt. Bei gestaffelten Baukörpern wird die Geschosszahl für jeden der versetzten Gebäudeteile separat gezählt.
@@ -222,8 +222,7 @@ Raumplanung, des Umweltschutzes oder der Baupolizei wesentliche Umgestaltung, Er
 Bauten und Anlagen müssen diesem Gesetz, den gestützt darauf erlassenen
 Bauvorschriften und Nutzungsplänen sowie den übrigen öffentlichrechtlichen
 Vorschriften des Bundes, des Kantons und der Gemeinden entsprechen.
-Art. 161
-Koordination
+Art. 161,3 Koordination
 1
 Bedarf eine Baute oder Anlage von verschiedenen Behörden zu erlassende
 Entscheide, die in enger Beziehung zur Baubewilligung stehen, sind diese im
@@ -237,8 +236,16 @@ Die Kantonale Baukommission integriert in ihrem Gesamtentscheid alle in
 Bezug auf das Bauobjekt zu erlassenden kantonalen Bewilligungen derart,
 dass gegen ihren Entscheid nur ein einziger Rechtsmittelweg offen steht. Sollte diese Konzentration nicht möglich sein, achtet sie darauf, dass die getrennt
 erlassenen Entscheide gleichzeitig mit ihrem Entscheid eröffnet werden.
+3bis
+Bei Widersprüchen und wenn keine Einigung erfolgt, werden die Entscheide separat, aber gleichzeitig eröffnet.
+3ter
+Zu einer separaten Eröffnung kommt es auch, wenn eine Konzentration der
+Kompetenzen nicht realisierbar ist, namentlich wenn das massgebliche Verfahren auf Gemeindeebene entschieden wird.
 4
 Die Leitverfahren sind im kantonalen Ausführungsreglement zur Bundesverordnung über die Umweltverträglichkeitsprüfung festgelegt.
+
+705.1
+-6-
 
 4. Kapitel: Anforderungen an das Bauvorhaben
 A. Schutz und Gestaltung von Landschaft und Umwelt
@@ -249,10 +256,7 @@ Bauten und Anlagen müssen sich namentlich hinsichtlich ihrer Grösse, Stellung,
 einordnen.
 2
 Bauten und Anlagen sowie ihre Umgebung sind zur Wahrung eines schutzwürdigen Orts- und Landschaftsbildes in gutem Zustand zu erhalten.
-
-705.1
--63
-
+3
 Die zuständige Baubewilligungsbehörde kann verfügen, dass Gebäude oder
 andere Anlagen, die so verfallen sind, dass sie das Landschafts- und Ortsbild
 beeinträchtigen oder für die Öffentlichkeit eine Gefahr darstellen, wieder instandgestellt oder beseitigt werden.
@@ -288,14 +292,13 @@ Bauvorhaben in und an Gewässern
 1
 In Gewässern und im geschützten Uferbereich sind nur Bauten und Anlagen
 gestattet, welche für die öffentliche Nutzung und den Unterhalt der Gewässer
-notwendig sind, wie Anlagen für die Schiffahrt und den Bade- und Wassersport, Bootshäfen, Strandwege, Uferanlagen und dergleichen.
+
+705.1
+-7notwendig sind, wie Anlagen für die Schiffahrt und den Bade- und Wassersport, Bootshäfen, Strandwege, Uferanlagen und dergleichen.
 2
 Private Anlagen der in Absatz 1 genannten Art können auf privatem Seeoder Flussgrund oder im privaten Uferbereich bewilligt werden, falls keine
 öffentlichen Interessen entgegenstehen.
-
-705.1
--73
-
+3
 Uferaufschüttungen und Materialablagerungen zu privaten Zwecken sind
 untersagt.
 4
@@ -340,15 +343,15 @@ Durch Errichtung einer Dienstbarkeit der Grundeigentümer können die
 Grenzabstände unter Wahrung des Gebäudeabstandes auf die beiden
 Grundstücke verteilt werden. Diese Dienstbarkeit ist zugunsten der Gemeinde
 im Grundbuch einzutragen.
-* Massgebend ist der französische Text : «...que l'emprise au sol n'excède pas
-10 m2 .» (Redaktionskommission).
-Art. 23
+* Massgebend ist der französische Text: «...que l'emprise au sol n'excède pas 10 m2 .»
+(Redaktionskommission).
+
+705.1
+-8Art. 23
 Abstand vom Wald
 Bauten und Anlagen haben gegenüber Waldrändern und Waldgrundstücken
 einen Abstand von 10 m einzuhalten.
-
-705.1
--8Art. 24
+Art. 24
 Von Strassen und Gewässern
 1
 Die Abstände gegenüber Strassen richten sich nach dem Strassengesetz und
@@ -387,11 +390,12 @@ Die Zweckbestimmung der Abstellplätze kann durch Errichtung einer
 Dienstbarkeit zugunsten der Gemeinde sichergestellt werden.
 4
 Um die nach dieser Bestimmung geltenden Verpflichtungen des Bauherrn
-sicherzustellen, verfügt die Gemeinde ein gesetzliches Pfandrecht, das zu seiner Gültigkeit keiner Eintragung in das Grundbuch bedarf. Der Grundeigentümer kann vom Pfandrecht befreit werden, wenn er eine dem Umfang des
-Pfandes entsprechende Bankgarantie aufbringt.
+sicherzustellen, verfügt die Gemeinde ein gesetzliches Pfandrecht, das zu seiner Gültigkeit keiner Eintragung in das Grundbuch bedarf. Der Grundeigen-
 
 705.1
--9Art. 27
+-9tümer kann vom Pfandrecht befreit werden, wenn er eine dem Umfang des
+Pfandes entsprechende Bankgarantie aufbringt.
+Art. 27
 Sicherheit und Gesundheit
 1
 Bauten und Anlagen sind nach den anerkannten Regeln der Baukunde auszuführen. Sie entsprechen den feuer-, gesundheits- und gewerbepolizeilichen
@@ -436,12 +440,10 @@ dartut und einstweilen keine öffentlichen oder wesentlichen Nachbarinteressen e
 3
 Bei Bauvorhaben mit sowohl architektonisch als auch bautechnisch traditionellem oder experimentellem Charakter können die zuständigen Bewilligungsbehörden im Rahmen ihrer Zuständigkeiten, unter Beachtung der Rechte
 Dritter sowie des Landschafts- und Ortsbildschutzes Ausnahmen von den in
-diesem Gesetz, seinen Ausführungsbestimmungen und in den Gemeindebaureglementen festgelegten Vorschriften bewilligen.
 
 705.1
-- 10 1
-
-Art. 31
+- 10 diesem Gesetz, seinen Ausführungsbestimmungen und in den Gemeindebaureglementen festgelegten Vorschriften bewilligen.
+Art. 311
 Ausnahmen nach Art. 24c Abs. 2 RPG und Art. 42 RPV
 1
 Bestehende Bauten und Anlagen ausserhalb der Bauzone können erneuert,
@@ -485,10 +487,11 @@ vorgesehene Nutzung geeignet und haben keine Ersatzbaute oder -anlage
 zur Folge, die objektiv nicht notwendig ist;
 d) ihre äussere Erscheinung und ihre bauliche Grundstruktur bleiben im Wesentlichen unverändert;
 e) es ist nur eine geringfügige Erweiterung der bestehenden Einrichtungen
-notwendig und alle zusätzlichen Kosten für die Infrastrukturen und öffentlichen Dienste, die durch die totale Änderung der Zweckbestimmung entstehen, werden vom Eigentümer übernommen;
+notwendig und alle zusätzlichen Kosten für die Infrastrukturen und öffentlichen Dienste, die durch die totale Änderung der Zweckbestimmung ent-
 
 705.1
-- 11 f) die landwirtschaftliche Bewirtschaftung der umliegenden Grundstücke ist
+- 11 stehen, werden vom Eigentümer übernommen;
+f) die landwirtschaftliche Bewirtschaftung der umliegenden Grundstücke ist
 nicht gefährdet;
 g) es stehen keine überwiegenden Interessen entgegen.
 Art. 32
@@ -533,9 +536,10 @@ Sache der Bauverordnung.
 Sie regelt:
 a) die Bewilligungsfälle nach eidgenössischem und kantonalem Recht sowie
 die bewilligungsfreien baulichen Massnahmen;
+b) die Bewilligungsarten, die Zusammensetzung, Organisation und die Auf-
 
 705.1
-- 12 b) die Bewilligungsarten, die Zusammensetzung, Organisation und die Aufgaben der kantonalen Baukommission (KBK) sowie des kantonalen Bausekretariates (KBS);
+- 12 gaben der kantonalen Baukommission (KBK) sowie des kantonalen Bausekretariates (KBS);
 c) die Organisation und die Kompetenzen der konsultativen Kommission für
 Architektur;
 d) die Anforderungen an die Baueingabe, die vorläufige Prüfung von Baueingaben und den Bauentscheid, dessen Eröffnung sowie die Baupolizei;
@@ -575,11 +579,10 @@ Die Publikation hat zu enthalten:
 a) den Namen des Baugesuchstellers und Projektverfassers;
 b) die genaue Bezeichnung der Bauparzelle (Nummer, Plan und Ortsnamen),
 die Koordinaten der topographischen Karte, den Namen des Grundeigentümers sowie die Art des Bauvorhabens;
-c) die Nutzungszone und den Hinweis auf allenfalls geltende Sonderbauvor-
+c) die Nutzungszone und den Hinweis auf allenfalls geltende Sonderbauvorschriften für Detailnutzungs- oder Quartierpläne;
 
 705.1
-- 13 schriften für Detailnutzungs- oder Quartierpläne;
-d) die Angabe darüber, dass das Bauvorhaben Ausnahmen, namentlich gemäss Artikel 24 RPG, beansprucht ;
+- 13 d) die Angabe darüber, dass das Bauvorhaben Ausnahmen, namentlich gemäss Artikel 24 RPG, beansprucht ;
 e) die Bekanntgabe von Ort und Zeit der Auflage der Baugesuchsakten, der
 Einsprachemöglichkeit mit Angabe der Einsprachefrist.
 Art. 38
@@ -675,12 +678,11 @@ Art. 47
 Sicherheiten
 1
 Wurde die aufschiebende Wirkung auf Antrag des Beschwerdeführers angeordnet, so kann von diesem die Leistung von Sicherheiten für Verfahrenskosten und für allfällige Parteientschädigung verlangt werden.
+2
+Werden die Sicherheiten nicht in der von der zuständigen Behörde festgelegten Frist geleistet, so wird die verfügte aufschiebende Wirkung hinfällig.
 
 705.1
-- 15 2
-
-Werden die Sicherheiten nicht in der von der zuständigen Behörde festgelegten Frist geleistet, so wird die verfügte aufschiebende Wirkung hinfällig.
-Art. 481
+- 15 Art. 481
 Schaden
 1
 Der Beschwerdeführer hat den durch das Gesuch um aufschiebende Wirkung
@@ -719,12 +721,11 @@ Den Baupolizeibehörden obliegt insbesondere:
 a) die Wiederherstellung des rechtmässigen Zustandes bei widerrechtlicher
 Bauausführung oder bei nachträglicher Missachtung von Bauvorschriften,
 Bedingungen und Auflagen;
-b) die Beseitigung von Störungen der öffentlichen Ordnung, die von unvoll-
+b) die Beseitigung von Störungen der öffentlichen Ordnung, die von unvollendeten, mangelhaft unterhaltenen oder sonstwie ordnungswidrigen Bauten
+und Anlagen ausgehen;
 
 705.1
-- 16 endeten, mangelhaft unterhaltenen oder sonstwie ordnungswidrigen Bauten
-und Anlagen ausgehen;
-c) die Erteilung oder Verweigerung der Wohn- und Betriebsbewilligung;
+- 16 c) die Erteilung oder Verweigerung der Wohn- und Betriebsbewilligung;
 d) die Verpflichtung, Fehlbare wegen Zuwiderhandlungen gegen die Bauvorschriften anzuzeigen.
 Art. 51
 
@@ -764,13 +765,14 @@ zugleich darüber, ob und inwieweit der rechtmässige Zustand wiederherzustellen
 Nach Ablauf von zehn Jahren, seitdem die Rechtswidrigkeit erkennbar war,
 kann die Wiederherstellung des rechtmässigen Zustandes nur verlangt werden,
 wenn zwingende öffentliche Interessen es erfordern. Die Wiederherstellungsverfügung verjährt in jedem Fall nach 30 Jahren seit Beendigung der Bauarbeiten.
-
-705.1
-- 17 Art. 52
+Art. 52
 Störungen der öffentlichen Ordnung
 1
 Landschaft, Umwelt, Siedlungen, Sicherheit und Gesundheit von Personen
-sowie erhebliche Sachwerte dürfen nicht durch unvollendete, mangelhaft unterhaltene, beschädigte oder vorschriftswidrig betriebene Bauten und Anlagen
+sowie erhebliche Sachwerte dürfen nicht durch unvollendete, mangelhaft un-
+
+705.1
+- 17 terhaltene, beschädigte oder vorschriftswidrig betriebene Bauten und Anlagen
 beeinträchtigt werden.
 2
 Wer die öffentliche Ordnung in der genannten Weise stört, ist von der Baupolizeibehörde zur Behebung der Störung innert angemessener Frist aufzufordern. Ist der Störer unbekannt, so ist die Aufforderung an den Eigentümer des
@@ -807,12 +809,13 @@ c) wer in irgendeiner anderen Weise gegen die Bestimmungen dieses Gesetzes oder 
 2
 In schweren Fällen, insbesondere bei Ausführung von Bauten und Anlagen
 trotz rechtskräftigem Bauabschlag, bei Verletzung der Vorschriften aus Habgier oder im Wiederholungsfall kann die Busse bis auf 200'000 Franken erhöht werden. Ausserdem sind widerrechtliche Gewinne gemäss Artikel 58 des
-
-705.1
-- 18 Schweizerischen Strafgesetzbuches einzuziehen.
+Schweizerischen Strafgesetzbuches einzuziehen.
 3
 Darüber hinaus wird eine Busse von mindestens 10'000 Franken gegenüber
-demjenigen ausgesprochen, der Bauarbeiten weiterführt oder Bauten und Anlagen weiterhin benutzt, obwohl ihm eine Baueinstellung oder ein Benutzungsverbot zugestellt wurde.
+demjenigen ausgesprochen, der Bauarbeiten weiterführt oder Bauten und An-
+
+705.1
+- 18 lagen weiterhin benutzt, obwohl ihm eine Baueinstellung oder ein Benutzungsverbot zugestellt wurde.
 4
 Im Falle der Nichtbefolgung der Wiederherstellungsverfügung nach Ablauf
 der gewährten Frist, werden von der zuständigen Behörde, unter Ansetzung
@@ -859,11 +862,11 @@ d) die Artikel 11, 12 und 13 des Gesetzes vom 18. November 1977 zum
 Schutz gegen Feuer und Naturelemente sowie die Artikel 42, 43, 44, 45
 und 46 des Vollziehungsreglementes vom 4. Oktober 1978 zum Gesetz
 vom 18. November 1977 zum Schutz gegen Feuer und Naturelemente;
+e) die Artikel 52 und 53 des Gesetzes vom 21. November 1856 über die
+Bergwerke und Steinbrüche.
 
 705.1
-- 19 e) die Artikel 52 und 53 des Gesetzes vom 21. November 1856 über die
-Bergwerke und Steinbrüche.
-Art. 57bis2 Abänderung geltenden Rechts
+- 19 Art. 57bis2 Abänderung geltenden Rechts
 Ab dem Inkrafttreten des vorliegenden Gesetzes werden wie folgt abgeändert:
 a) Gesetz über die Gewerbepolizei vom 8. Februar 2007:
 Art. 28 Abs. 1
@@ -911,15 +914,15 @@ b) das Verfahren über die Inventarisierung besonders schützenswerter Objekte;
 c) das Baubewilligungsverfahren und die Baupolizei;
 d) die Begriffsbestimmungen sowie Vorschriften über die Berechnungsweise
 und Berechnungsart.
-
-705.1
-- 20 Art. 59
+Art. 59
 Anpassung von Vorschriften
 1
 Die materiellen Vorschriften der Gemeinden und des Kantons sind, soweit
 nötig, innert fünf Jahren seit Inkrafttreten dieses Gesetzes anzupassen. Das
 sind solche Änderungen, die nach Art und Inhalt durch das eidgenössische
-und kantonale Recht zwingend vorgeschrieben sind.
+
+705.1
+- 20 und kantonale Recht zwingend vorgeschrieben sind.
 2
 Die redaktionellen Anpassungen bilden Gegenstand eines Beschlusses des
 Gemeinderates und unterliegen der Genehmigung durch den Staatsrat.
@@ -948,6 +951,8 @@ Baugesetz vom 8. Februar 1996
 2
 Änderung vom 12. November 2009: n.: Art. 57bis;
 n.W.: Art. 41
+3
+Änderung vom 18. November 2010: n.W.: Art. 16
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
@@ -960,6 +965,5 @@ GS/VS 2004, 2
 
 1.7.2004
 
-Abl. Nr. 1/2010
-
-1.1.2010
+Abl. Nr. 1/2010 1.1.2010
+Abl. Nr. 48/2010 26.4.2011
