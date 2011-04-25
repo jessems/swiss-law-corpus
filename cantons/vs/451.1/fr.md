@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "451.1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/94616/fr"
+version: "2011-04-26"
+source: "https://www.lexfind.ch/tolv/94618/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18760"
 format: "pdf"
 ---
@@ -525,7 +525,7 @@ des travaux contraires à la présente législation.
 2
 Ils peuvent ordonner le rétablissement de l'état antérieur, donner des instructions de comportement avec indication des sanctions encourues et exiger les
 mesures de sécurité nécessaires.
-Art. 34
+Art. 348
 Dispositions pénales
 1
 Sera puni d'une amende jusqu'à 100 000 francs celui qui, intentionnelle-ment
@@ -540,20 +540,26 @@ Demeurent réservées les sanctions aux contraventions et délits prévus par la
 législation fédérale, ainsi que l’obligation de réparer le dommage causé et de
 rétablir l’état conforme à la législation.
 3
-Le Département est compétent pour réprimer les contraventions ainsi que les
-atteintes de moindre importance aux objets de protection par une amende jusqu'à 40 000 francs.
+Le Département réprime les contraventions prévues par la législation fédérale
+et cantonale. La décision rendue par le Département est susceptible de réclamation, puis d'appel auprès du Tribunal cantonal qui se prononce en dernière
+instance cantonale.
 4
-Les cas graves et de récidive de délits feront l'objet d'une dénonciation pénale
-à l'autorité judiciaire par le Département.
+Les délits font l’objet d’une dénonciation pénale aux autorités judiciaires par
+le Département.
 5
-Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif sont applicables. Les personnes morales ou les entreprises répondent solidairement des
+Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif sont appli8
+
+Nouvelle teneur selon l’art. 57 let. e la loi sur le protection de l’environnement
+(LcPE) du 18 nov. 2010. En vigueur depuis le 26 avril 2011 (BO No 48/2010;
+17/2011)
+
+451.1
+- 12 cables. Les personnes morales ou les entreprises répondent solidairement des
 amendes et frais mis à charge lors d'infraction commise dans le cadre de leur
 gestion.
 6
 Les gains illicites seront confisqués conformément à l’article 59 du Code pénal suisse.
-
-451.1
-- 12 Art. 35
+Art. 35
 Procédure pénale
 1
 Les procédures pénales relevant de la compétence du Département sont soumises aux dispositions de la loi sur la procédure et la juridiction administratives.
@@ -595,15 +601,15 @@ Sont abrogées toutes dispositions contraires à la présente loi ainsi que nota
 a) les articles 167 à 169 de la loi d'application du code civil suisse du 24 mars
 1998;
 b) la loi du 28 novembre 1906 concernant la conservation des objets d’art et
-des monuments historiques;
+
+451.1
+- 13 des monuments historiques;
 c) le décret du 13 novembre 1992 relatif à l’octroi des contributions à
 l’exploitation agricole du sol pour des prestations de caractère écologique.
 2
 Le décret du 21 juin 1990 concernant l'application de la législation fédérale
 sur la protection de l'environnement est modifié comme suit:
-
-451.1
-- 13 art. 40: les mots «24 LPN» et «24a LPN» sont supprimés.
+art. 40: les mots «24 LPN» et «24a LPN» sont supprimés.
 3
 La loi d'application du code civil suisse du 24 mars 1998 est modifiée comme
 suit:
@@ -613,12 +619,12 @@ Votation populaire et entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
 2
-Le Conseil d'Etat fixe la date de son entrée en vigueur.8
+Le Conseil d'Etat fixe la date de son entrée en vigueur.9
 Ainsi adopté en deuxième lecture au Grand Conseil, à Sion, le 13 novembre
 1998.
 Le président du Grand Conseil: François Gay
 Les secrétaires: Grégoire Dayer, Hans-Peter Constantin
 
-8
+9
 
 Entrée en vigueur le 1er oct. 2000 (RO/VS 2000, 3)

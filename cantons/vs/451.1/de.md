@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "451.1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/94616/de"
+version: "2011-04-26"
+source: "https://www.lexfind.ch/tolv/94618/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18760"
 format: "pdf"
 ---
@@ -494,8 +494,7 @@ Natur- und Heimatschutzgesetzgebung widersprechen.
 2
 Sie können die Wiederherstellung des gesetzlichen Zustandes anordnen,
 Verhaltensanweisungen unter Strafandrohung erteilen und die nötigen Sicherheitsleistungen verlangen.
-Art. 34
-Strafbestimmungen
+Art. 34 8 Strafbestimmungen
 1
 Mit Busse bis 100 000 Franken wird bestraft, wer absichtlich oder fahrlässig:
 a) ein gesetzliches Verbot oder Gebot oder Bestimmungen eines Schutzbeschlusses missachtet;
@@ -509,20 +508,26 @@ Vergehen und Übertretungen sowie die Wiedergutmachung des verursachten
 Schadens und die Wiederinstandstellung des durch das Gesetz verlangten
 Zustandes.
 3
-Das Departement ist zuständig für die Bestrafung von Zuwiderhandlungen
-und Eingriffen geringerer Bedeutung mit Busse bis 40 000 Franken.
+Das Departement ahndet die Übertretungen, die das Bundesrecht oder das
+Kantonsrecht nennt. Gegen den gefällten Entscheid des Departements kann
+Einsprache erhoben werden, und er kann in letzter kantonaler Instanz an das
+Kantonsgericht weitergezogen werden.
 4
-Schwerwiegende Fälle und Wiederholungsdelikte werden vom Departement
-der Strafbehörde angezeigt.
-5
+Die Vergehen werden vom Departement bei den Strafverfolgungsbehörden
+angezeigt .
+8
+
+Neuer Wortlaut gemäss Art. 57 Bst. e des Gesetzes über den Umweltschutz (kUSG)
+vom 18. Nov. 2010, in Kraft seit dem 26. April 2011 (Abl. Nr. 48/2010 und 17/2011)
+
+451.1
+- 11 5
+
 Die Artikel 6 und 7 des Bundesgesetzes betreffend Verwaltungsstrafrecht
 sind anwendbar. Juristische Personen oder Unternehmungen haften solidarisch
 für Bussen und Kosten, welche im Zusammenhang mit Widerhandlungen im
 Geschäftsbetrieb auferlegt werden.
-
-451.1
-- 11 6
-
+6
 Widerrechtliche Gewinne sind gemäss Artikel 59 des Schweizerischen Strafgesetzbuches einzuziehen.
 Art. 35
 Strafverfahren
@@ -565,12 +570,12 @@ Aufhebung und Abänderung von Gesetzen
 1
 Es werden aufgehoben alle diesem Gesetz widersprechenden Vorschriften
 sowie namentlich:
-a) Artikel 167 bis 169 des Einführungsgesetzes zum Zivilgesetzbuch vom
-24 März 1998;
-b) das Gesetz vom 28. November 1906 über die Erhaltung von Kunstgegenständen und historischen Denkmälern;
 
 451.1
-- 12 c) das Dekret vom 13. November 1992 betreffend Bewirtschaftungsbeiträge
+- 12 a) Artikel 167 bis 169 des Einführungsgesetzes zum Zivilgesetzbuch vom
+24 März 1998;
+b) das Gesetz vom 28. November 1906 über die Erhaltung von Kunstgegenständen und historischen Denkmälern;
+c) das Dekret vom 13. November 1992 betreffend Bewirtschaftungsbeiträge
 an die Landwirtschaft für ökologische Leistungen.
 2
 Das Dekret vom 21. Juni 1990 betreffend die Anwendung des Bundesgesetzes über Umweltschutz wird wie folgt geändert:
@@ -584,11 +589,11 @@ Volksabstimmung und Inkrafttreten
 1
 Das vorliegende Gesetz wird dem fakultativen Referendum unterstellt.
 2
-Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens.8
+Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens.9
 So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 13. November 1998.
 Der Präsident des Grossen Rates: François Gay
 Die Schriftführer: Hans-Peter Constantin, Grégoire Dayer
 
-8
+9
 
 Inkrafttreten am 1. Okt. 2000 (GS/VS 2000, 3)
