@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "814.1"
-title: "Gesetz betreffend die Anwendung der Bundesgesetzgebung über Umweltschutz"
+title: "Gesetz über den Umweltschutz"
 lang: "de"
-version: "2006-03-31"
-source: "https://www.lexfind.ch/tolv/94506/de"
+version: "2011-04-26"
+source: "https://www.lexfind.ch/tolv/94510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18746"
 format: "pdf"
 ---
@@ -13,552 +13,918 @@ format: "pdf"
 -1-
 
 Gesetz
-betreffend die Anwendung der Bundesgesetzg ebung über Umweltschutz
-vom 21. Juni 1990
-
+über den Umweltschutz (kUSG)
+vom 18. November 2010
 Der Grosse Rat des Kantons Wallis
 eingesehen das Bundesgesetz über den Umweltschutz vom 7. Oktober 1983
-und die eidgenössischen Ausführungsbestimmungen;
-eingesehen Artikel 30, Ziffer 3, Buchstabe b der Kantonsverfassung;
+und die diesbezüglichen Verordnungen des Bundes;
+eingesehen die Artikel 31 und 42 der Kantonsverfassung;
+eingesehen die Artikel 43 und 94 des Gesetzes über die Organisation der Räte
+und die Beziehungen zwischen den Gewalten vom 28. März 1996;
 auf Antrag des Staatsrates,
-verordnet:
+verordnet: 1
 
-1. Kapitel: Allgemeine Bestimmungen
+1. Kapitel:
+1. Abschnitt:
+
+Allgemeine Bestimmungen
+Zweck, Geltungsbereich und allgemeine
+Organisation
+
 Art. 1
 Zweck
-Das vorliegende Gesetz regelt die Anwendung des Bundesgesetzes über den
-Umweltschutz vom 7. Oktober 1983 (USG) und seiner Verordnungen.
+1
+Das vorliegende Gesetz soll die Bevölkerung und die Umwelt gegen
+schädliche oder lästige Einwirkungen schützen und die natürlichen
+Ressourcen dauerhaft erhalten.
+2
+Es regelt und ergänzt die Anwendung des Bundesgesetzes über den
+Umweltschutz und dessen Verordnungen.
 Art. 2
-Befugnisse
-1
-Die Vollziehung des USG obliegt in erster Linie den kantonalen Behörden.
-Die besonderen Bestimmungen des Gesetzes und der Spezialgesetzgebung
-umschreiben den Gemeinden vorbehaltenen Interventionsbereich.
-2
-Das Departement für Umwelt und Raumplanung (DUR) übt alle Befugnisse
-aus, die nicht ausdrücklich einer andern Behörde zugewiesen werden.
-3
-Die zuständigen Behörden ziehen bei der Ausführung ihrer besonderen Aufgaben alle andern betroffenen Behörden zu Rate und berücksichtigen die dabei erhaltenen Vormeinungen. Sie können für die Ausführung ihrer Aufgaben
-auch Privatpersonen beauftragen.
-4
-Der Staatsrat überwacht die Anwendung der Bundesgesetzgebung über den
-Umweltschutz und des vorliegenden Gesetzes.
-5
-Befindet sich eine Behörde mit der Ausführung ihrer Aufgaben in Verzug, so
-dass die Umwelt ernsthaft bedroht ist, verordnet oder nimmt das DUR die
-nötigen Massnahmen auf Kosten des Säumigen vor.
+Staatsrat
+Der Staatsrat übt die Oberaufsicht über die Anwendung von Bundes- und
+Kantonsrecht im Umweltschutzbereich aus.
 Art. 3
-Umweltschutzfachstelle
+Zuständiges Departement für Umweltschutz
 1
-Die Umweltschutzfachstelle im Sinne von Artikel 42, Absatz 1 USG ist die
-kantonale Dienststelle für Umweltschutz (DUS). Vorbehalten bleibt die Erfüllung einiger besonderer Aufgaben durch andere spezialisierte kantonale oder
-kommunale Stellen.
-
-814.1
--22
-
-Die DUS gewährleistet die Koordination bei der Ausarbeitung der verschiedenen Kataster der Emissionsquellen sowie der Sanierungspläne.
+Das mit dem Umweltschutz beauftragte Departement (nachstehend:
+Departement) ist zuständig für die Anwendung des Bundes- und
+Kantonsrechts im Umweltschutzbereich; vorbehalten sind die Kompetenzen,
+die ausdrücklich einer anderen Behörde erteilt werden.
+2
+Es kann seine Kompetenzen bereichs- oder fallweise an untergeordnete
+Instanzen delegieren.
 Art. 4
-Erfassung der Umweltbelastung
-Das DUR führt Verzeichnisse über Umweltbelastungen namentlich durch
-Lärm, Luftverunreinigung und Verunreinigungen des Bodens. Es überprüft
-auch die Altlasten.
+Fachstelle
+1
+Die Dienststelle für Umweltschutz (nachstehend: Dienststelle) ist die
+zuständige Fachstelle im Sinne des Bundesrechts. Die Ausführung gewisser
+spezifischer Aufgaben durch andere spezialisierte Behörden des Kantons oder
+der Gemeinden bleibt vorbehalten.
+2
+Sie führt Untersuchungen zu Einwirkungen auf die Umwelt durch.
+1
+
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann
+oder Frau.
+
+814.1
+-2Sie gewährleistet die Koordination bei der Erstellung der verschiedenen
+Kataster über Schadstoffquellen und die Gestaltung von Massnahmen- und
+Sanierungsplänen. Sie kontrolliert die Wirksamkeit der getroffenen
+Massnahmen.
+4
+Sie kann von einem Inhaber verlangen, dass er Auskunft über die
+Umweltbelastung gibt, die von seiner Anlage oder von seinem Standort
+ausgeht.
+3
+
+2. Abschnitt:
+
+Bewilligungen, Koordination und
+Zusammenarbeit
+
 Art. 5
-Ausbildung, Beratung, Information
+
+Baubewilligung,
+Plangenehmigung,
+Konzession,
+Betriebs-bewilligung und Genehmigung von Nutzungsplänen
 1
-Kanton und Gemeinden übernehmen die Aus- und Weiterbildung ihres jeweiligen Personals im Bereich des Umweltschutzes.
+Bevor die jeweils zuständige Behörde im massgeblichen Verfahren eine
+Baubewilligung oder eine Plangenehmigung erteilt, eine Konzession oder eine
+Betriebsbewilligung gewährt oder einen Nutzungsplan genehmigt, prüft sie,
+ob das Projekt den Vorschriften von Bundes- und Kantonsrecht im
+Umweltschutzbereich entspricht.
 2
-Die DUS steht den Gemeinden beratend zur Verfügung.
+Der Gesuchsteller hat nachzuweisen, dass sein Projekt den Anforderungen
+des Umweltrechts entspricht.
 3
-Die Umweltschutzfachstellen, im Sinne von Artikel 3, Absatz 1 informieren
-und beraten gemäss Artikel 6 USG.
+Bei Projekten, die schädliche oder lästige Einwirkungen verursachen
+könnten, hört die Behörde im massgeblichen Verfahren vor ihrem Entscheid
+unverzüglich die Dienststelle an, welche innert 60 Tagen ihre Stellungnahme
+abzugeben hat.
+4
+Die Behörde im massgeblichen Verfahren stellt sicher, dass die gestellten
+Bedingungen bei der Realisierung eingehalten werden.
 Art. 6
-Beratende Umweltkommission
+Koordination
 1
-Der Staatsrat bezeichnet eine kantonale Umweltkommission, welche die
-kantonalen Behörden zu beraten hat.
+Wenn ein Projekt mehrere Umweltbewilligungen von unterschiedlichen
+Behörden erfordert, werden die einzelnen Entscheide gleichzeitig innert 60
+Tagen eingeholt und zu einem Gesamtentscheid zusammengefasst, welcher
+von der kantonalen Behörde im massgeblichen Verfahren gefällt wird und
+gegen welchen es nur einen Rechtsmittelweg gibt.
 2
-Diese Kommission nimmt Stellung zu allen Vorhaben von kantonaler Bedeutung.
+Dieses System der Konzentration der Kompetenzen ist auf alle Verfahren des
+Umweltrechts im weiteren Sinne anwendbar, insbesondere beim
+Gewässerschutz und in den Bereichen Wald, Natur und Landschaft.
 3
-Sie schlägt dem Staatsrat Massnahmen vor zur Vermeidung, Verminderung
-und Behebung von Umweltbelastungen und -schäden.
-
-2. Kapitel: Umweltverträglichkeitsprüfung
+Bei Widersprüchen und wenn keine Einigung erfolgt, werden die Entscheide
+separat, aber gleichzeitig eröffnet.
+4
+Zu einer separaten Eröffnung kommt es auch, wenn eine Konzentration der
+Kompetenzen nicht realisierbar ist, namentlich wenn massgebliche Verfahren
+auf Gemeindeebene entschieden werden.
 Art. 7
-Zuständigkeit
-Der Staatsrat erlässt ein Reglement über das Verfahren bei der Erarbeitung
-von Umweltverträglichkeitsprüfungen laut Bundesverordnung (UVPV) und
-bestimmt die massgeblichen Verfahren.
+Zusammenarbeit und Ersatzvornahme
+1
+Die zuständigen Behörden hören beim Vollzug ihrer Aufgaben alle anderen
+betroffenen Behörden an und berücksichtigen deren Stellungnahmen. Sie
+können zum Vollzug ihrer Aufgaben auch Dritte hinzuziehen.
+
+814.1
+-3Wenn eine Behörde dem Vollzug ihrer Aufgaben nicht nachkommt und
+daraus eine erhebliche Gefahr für die Umwelt entsteht, ordnet das
+Departement die erforderlichen Massnahmen zu Lasten der säumigen Behörde
+an oder nimmt die Massnahmen selbst vor.
+2
+
+3. Abschnitt:
+
+Ausbildung, Information und Beratung
+
 Art. 8
-Beurteilung des Berichtes
+Ausbildung
 1
-Die DUS ist die Behörde die mit der Beurteilung des Umweltverträglichkeitsberichtes für alle im Kanton vorgesehenen Anlagen beauftragt ist.
+Der Kanton und die Gemeinden übernehmen die fachliche Aus- und
+Weiterbildung ihres jeweiligen Personals im Umweltbereich.
 2
-Zu diesem Zweck arbeitet sie mit den andern kantonalen, in Umweltfragen
-im weitesten Sinne spezialisierten Dienststellen zusammen und verlangt die
-Beurteilung in ihren jeweiligen Bereichen.
-3
-Bei allen Projekten für Anlagen, die in die Zuständigkeit der Gemeinde fallen und eine UVP benötigen, sollte die DUS vor der Ausarbeitung des Pflichtenheftes beigezogen werden.
+Innerhalb der Grenzen ihres Globalbudgets kann die Dienststelle finanzielle
+oder andere Leistungen erbringen, die allen Arten von Massnahmen zur Ausund Weiterbildung von Dritten im Umweltbereich dienen.
 Art. 9
-Kantonale Koordination
+Information und Beratung
 1
-Anlässlich der Umweltverträglichkeitsprüfung untersucht die zuständige
-Behörde die Einhaltung sowohl der eidgenössischen als auch der kantonalen
-Umweltschutzbestimmungen.
+Die Dienststelle ist für die Information und die Beratung von kantonalen und
+kommunalen Behörden sowie Privaten besorgt.
+2
+Sie ist die zuständige Behörde für den Vollzug der Bundesverordnung zum
+Register über die Freisetzung von Schadstoffen sowie den Transfer von
+Abfällen und von Schadstoffen im Abwasser.
 
-814.1
--32
+4. Abschnitt:
 
-Sie sorgt dafür, dass die übrigen notwendigen Bewilligungen gestützt auf
-kantonales Recht erst nach Abschluss der UVP erteilt werden.
-3
-Die Behörde, die eine der übrigen Bewilligungen erteilt, ist an die gegenüber
-der zuständigen Behörde abgegebene Stellungnahme gebunden, sofern sich
-die Voraussetzungen für die Beurteilung in der Zwischenzeit nicht geändert
-haben.
-4
-Die kantonalen Behörden, die Subventionen für den Bau oder die Änderung
-von Anlagen gewähren können, welche der UVP unterliegen, entscheiden erst
-nach deren Abschluss und unter Berücksichtigung deren Resultate und nachdem die Spezialbewilligungen erteilt sind.
+Finanzierung
 
-3. Kapitel: Katastrophenschutz
 Art. 10
-1
-Die Koordination zwischen den Stellen für den Katastrophenschutz sowie die
-Errichtung einer Meldestelle im Sinne von Artikel 10, Absatz 2 USG werden
-der vom Kommandanten der Kantonspolizei geleiteten Katastrophenzelle
-(KAZE) übertragen.
-2
-Die KAZE führt ein Inventar der möglichen Risiken und kann zu diesem
-Zweck von den Unternehmen die Aushändigung der von der Bundesgesetzgebung vorgesehenen Berichte und Einsatzpläne anfordern.
-3
-Ein Erlass regelt die Aufbewahrung, Nachführung, Zugänglichkeit und Einsichtnahme dieser Dokumente.
-4
-Eine interdepartementale Kommission besorgt die von der Bundesgesetzgebung verlangte Koordination und erstellt die Berichte, die den Bundesbehörden zu übermitteln sind.
-5
-Die KAZE schlägt Massnahmen vor, die vom Kanton zur Abwehr unmittelbar drohender Gefahren oder zur Behebung von Schäden im Zusammenhang
-mit Sonderabfällen (Art. 33 VVS), gefährlichen Erzeugnissen, Stoffen und
-Organismen getroffen werden müssen.
-
-4. Ka pitel: Schutz gegen Luftverunreinigungen
-Art. 11
-Zuständigkeit
-Das DUR ist die mit der Anwendung der Luftreinhalte-Verordnung (LRV)
-betraute Behörde. Vorbehalten bleiben die Artikel 12 bis 20 des vorliegenden
-Gesetzes.
-Art. 12
-Baubewilligung
-1
-Bei der Prüfung von Baugesuchen oder Plangenehmigungen hat die Bewilligungsbehörde für alle stationären Anlagen, welche Luftverunreinigungen verursachen können, vorgängig bei der DUS eine Bescheinigung einzuverlangen,
-dass die Anlage die Emissionsbegrenzungen im Sinne der Anhänge oder die
-speziellen Anforderungen der LRV erfüllt.
-
-814.1
--42
-
-Neben einer Emissionserklärung im Sinne von Artikel 12 LRV kann die
-DUS zusätzlich Immissionsprognosen verlangen.
-3
-Hält sich der Bauherr nicht an die ihm auferlegten Vorschriften, kann die
-DUS in dringenden Fällen, die Einstellung der Arbeiten anordnen und den
-Fall der Aufsichtsbehörde zur Anzeige bringen.
-Art. 13
-Kontrolle
-1
-Die DUS misst und kontrolliert regelmässig, ob die stationären Anlagen die
-Emissionsbegrenzungen einhalten.
-2
-Die Dienststelle kann in Anwendung der LRV die Aufstellung von Immissionsmessanlagen vorschreiben.
-Art. 14
-Sanierung
-1
-Die DUS überprüft, in Zusammenarbeit mit den Gemeinden, die stationären
-Anlagen, die den Anforderungen der LRV nicht entsprechen. Sie sorgt dafür,
-dass diese Anlagen saniert werden.
-2
-Im Sinne der LRV setzt das DUR, nach Anhörung der Gemeinde, die zu
-realisierenden Sanierungsmassnahmen sowie die zu beachtende Frist fest und
-gewährt dem Inhaber einer Anlage auf Gesuch hin Erleichterungen.
-3
-Die DUS verfügt ergänzende Massnahmen für stationäre Anlagen im Sinne
-des LRV.
-Art. 15
-Emissionen - Immissionen
-1
-Die DUS überwacht den Stand und die Entwicklung der Luftverunreinigung
-auf dem Kantonsgebiet.
-2
-Sie erstellt ein Verzeichnis der Emissionsquellen.
-3
-Sie errichtet und betreibt ein fixes kantonales Netz zur Messung der Luftverschmutzung.
-4
-Der Staatsrat kann den Anschluss von Messstationen, die durch die Gemeinden auf eigene Rechnung angekauft und aufgestellt werden, an das kantonale
-Netz zur Messung der Luftverschmutzung bewilligen, um den Betrieb und die
-Auswertung sicherzustellen. Die Bedingungen werden von Fall zu Fall festgelegt.
-Art. 16
-Massnahmenplan
-Steht fest oder ist zu erwarten, dass übermässige Immissionen auftreten, so
-erstellt der Staatsrat einen Plan der Massnahmen, die zur Verhinderung, Verminderung oder Beseitigung dieser Immissionen nötig sind.
-Art. 17
-Strassennetz
-1
-Bei der Plangenehmigung von Verkehrsanlagen ordnen das Baudepartement
-und das Departement des Innern, nach Anhörung der DUS, alle technisch und
-betrieblich möglichen und wirtschaftlich tragbaren Massnahmen an, mit denen
-die vom Verkehr verursachten Emissionen begrenzt werden können.
-2
-Zuständig zur Anordnung von Massnahmen beim Verkehr ist das Baudepartement, respektive die Gemeinden für ihr jeweiliges Strassennetz.
-
-814.1
--5Art. 18
-Feuer im Freien
-1
-Die Verbrennung von Abfällen im Freien oder in Anlagen, die nicht für diesen Zweck vorgesehen sind, ist im ganzen Kanton verboten.
-2
-Von dieser Regel ausgenommen ist die Verbrennung von Wald-, Wiesen-,
-Garten- oder Rebenabfällen in schwach besiedelten Gebieten, soweit sie nicht
-übermässige Immissionen und Belästigungen für die Nachbarn zu Folge hat
-und kein umweltfreundlicheres Mittel zur Beseitigung vorhanden ist.
-3
-Die Gemeinden sorgen für die Einhaltung dieser Vorschrift auf ihrem Gebiet.
-Art. 19
-Dringliche Massnahmen
-Begünstigen die meteorologischen Verhältnisse übermässige Immissionen,
-setzt der Staatsrat mittels Beschluss die notwendigen dringenden Massnahmen
-fest.
-Art. 20
-M ehrjahresplan
-1
-Der Staatsrat genehmigt die Mehrjahrespläne für Strassensanierungen im
-Sinne der eidgenössischen Verordnung über Beiträge an den Kosten für die im
-Strassenverkehr erforderlichen Massnahmen.
-2
-Die DUS erstellt in Zusammenarbeit mit dem Baudepartement und den beteiligten Gemeinden die diesbezüglichen Unterlagen. Sie gewährleistet die Verbindung zwischen den Bundes- und kantonalen Behörden.
-
-5. Kapitel: Schutz vor Lärm
-Art. 21
-Zuständigkeit
-1
-Das DUR ist die mit der Anwendung der Lärmschutz-Verordnung (LSV)
-betraute Behörde. Vorbehalten bleiben die Artikel 22 bis 26 des vorliegenden
-Gesetzes.
-2
-Sie erstellt das Lärmbelastungskataster für die kantonalen Strassen. Zu diesem Zweck stellen ihr die Gemeinden auf eigene Rechnung das betreffende
-Strassenkataster zur Verfügung.
-Art. 22
-Bauzonen und Empfindlichkeitsstufen
-1
-Die Gemeinden sorgen für die Anwendung der LSV bezüglich der Anforderungen an Bauzonen und Baubewilligungen in lärmbelasteten Gebieten (Art.
-29 bis 31, 43 und 44 LSV).
-2
-Bei den Plangenehmigungen sorgt der Staatsrat dafür, dass die Empfindlichkeitsstufen und die Belastungsgrenzwerte den Nutzungszonen in den Baureglementen oder Nutzungsplänen der Gemeinden zugeordnet werden.
-3
-Bis zur Zuordnung durch die Pläne bestimmt die Dienststelle für Raumplanung die Empfindlichkeitsstufen im Einzelfall nach Anhörung des Gemeinderates. Sie gestattet die Ausnahmen im Sinne von Artikel 30 LSV.
-4
-Die in Artikel 31, Absatz 2 LSV (Überschreitung der Belastungsgrenzwerte)
-verlangte Zustimmung obliegt der kantonalen Baupolizeibehörde.
-
-814.1
--6Art. 23
-Baubewilligung: a) Gebäude
-1
-Der Kanton stellt den Gesuchstellern ein Formular zur Verfügung, welches
-erlaubt festzustellen, ob die Bauvorhaben den anerkannten Regeln der Baukunde zur Begrenzung von Immissionen entsprechen.
-2
-Bei Bauvorhaben in der Nähe von lärmempfindlichen Zonen kann die Behörde vom Gesuchsteller eine Lärmprognose verlangen.
-3
-Die DUS verschärft die Anforderungen, falls die Immissionsgrenzwerte
-überschritten sind und gewährt Erleichterungen, wenn die Einhaltung der Anforderungen unverhältnismässig ist.
-4
-Die Gemeinden führen nachträgliche Kontrollen durch. Falls es sich um eine
-Anlage handelt, die dem Kanton gehört, führt die DUS die Kontrolle durch.
-Art. 24
-b) Ortsfeste Anlagen
-1
-Die Baupolizei- oder Plangenehmigungsbehörde bewilligt die Erstellung
-einer neuen ortsfesten Anlage nur, wenn die Immissionen die Planungswerte
-nicht überschreiten.
-2
-Auf Vormeinung der DUS können diese Behörden Erleichterungen im Sinne
-von Artikel 25, Absatz 2 USG gewähren oder die in Artikel 25, Absatz 3 USG
-vorgesehenen Ersatzmassnahmen anordnen.
-Art. 25
-Sanierungen: a) Strassen
-1
-Das Baudepartement sorgt für die Durchführung der zu treffenden Massnahmen bei den Kantons- und Nationalstrassen.
-2
-Den Gemeinden obliegt die Anwendung der sich aus der LSV ergebenden
-Massnahmen bei den Gemeindestrassen.
-3
-Die DUS erstellt im Einvernehmen mit den Gemeinden die Mehrjahrespläne
-für Sanierungen und Schallschutzmassnahmen und legt sie dem Staatsrat zur
-Genehmigung vor. Gestützt darauf erstellt die Dienststelle die Jahrespläne und
-gewährleistet die Verbindung zwischen den eidgenössischen und kantonalen
-Behörden.
-Art. 26
-b) andere Anlagen
-1
-In der Bauzone überprüfen die Gemeinden alle lärmbelasteten Gebiete.
-2
-Sie kontrollieren mittels Stichproben oder auf Gesuch hin die Lärmbelastung
-von beweglichen Geräten und Maschinen auf ihrem Gebiet.
-3
-Sie ordnen bei bestehenden ortsfesten Anlagen, deren Betrieb die Immissionsgrenzwerte überschreitet, die Sanierung an. Sie können sich dabei von der
-DUS beraten lassen.
-
-6. Kapitel: Umweltgefährdende Stoffe
-Art. 27
-Zuständigkeit
-1
-Das Gesundheitsdepartement ist die mit der Anwendung der Bundesverordnung über umweltgefährdende Stoffe (StoV) betraute Behörde. Vorbehalten
-bleiben die Artikel 28 bis 30 des vorliegenden Gesetzes.
-
-814.1
--72
-
-Für die Marktüberwachung dieser Stoffe wird es vorgängig die Dienststelle
-für Landwirtschaft zu Rate ziehen.
-Art. 28
-Stoffe aus der Luft
-1
-Das Volkswirtschaftsdepartement beteiligt sich an der Ausarbeitung eines
-Plans bezüglich Ausstreuen und Versprühen von Stoffen aus der Luft, führt
-ein Verzeichnis der von den Bundesbehörden erteilten Anwendungsbewilligungen (Art. 46, Abs. 1, Litt. b StoV) und stellt dieses der Öffentlichkeit zur
-Verfügung. Es stellt die Einhaltung dieser Pläne in bezug auf Stoffe, zeitliche
-Befristung und geographische Abgrenzung usw. sicher.
-2
-Die Dienststelle für Landwirtschaft ist zuständig, was die Düngemittel betrifft. Sie beantragt vorgängig die Stellungnahme, bzw. die Zustimmung der
-DUS.
-Art. 29
-Auftaumittel
-1
-Das Baudepartement ist zuständig für die Erstellung der Routenverzeichnisse
-für öffentliche Strassen, Wege und Plätze in denen festgehalten wird, wo Auftaumittel verwendet werden dürfen und wie sie auszubringen sind.
-2
-Es zieht dabei vorgängig die Dienststellen für Landwirtschaft und Umweltschutz zu Rate.
-Art. 30
-Kondensatoren und Transformatoren
-1
-Die DUS sorgt für die Ausserbetriebnahme und Entsorgung von schadstoffhaltigen Kondensatoren und Transformatoren.
-2
-Sie führt ein Verzeichnis der in Betrieb stehenden Anlagen und versichert
-sich, dass auf den Apparaten eine Warnung angebracht ist. Sie übermittelt jede
-Änderung der Anlagen auf dieser Liste unverzüglich dem kantonalen Feuerinspektorat sowie der KAZE.
-
-7. Kapitel: Sonderabfälle
-Art. 31
-Zuständigkeit
-1
-Das DUR ist die mit der Anwendung der Bundesverordnung über den Verkehr mit Sonderabfällen (VVS) betraute Behörde.
-2
-Es erstellt ein Konzept zur lokalen Sammlung von Sonderabfällen aus Gewerbe, Handel und Haushalten und zeigt deren Entsorgungsart auf.
-3
-Die DUS erteilt die Bewilligungen zur Annahme von Sonderabfällen, nimmt
-die von den Empfängern erstellten Listen entgegen und gibt den Bundesbehörden die in der VVS verlangten Auskünfte.
-
-8. Kapitel: Abfälle
-Art. 322
-Zuständigkeit
-1
-Unter Vorbehalt von Artikel 33 bis 34d dieses Gesetzes sowie der Spezialgesetzegebung ist das mit dem Umweltschutz beauftragte Departement (nachstehend das Departement) die zuständige Behörde für die Massnahmen zur
-
-814.1
--8Abfallbehandlung, die Massnahmen für die Untersuchung der belasteten oder
-voraussichtlich belasteten Standorte sowie die Sanierung von Altlasten.
-2
-Das Departement ist zuständig, die Errichtung einer Deponie zu bewilligen.
-3
-Es setzt die Bedingungen zum Betrieb einer Deponie im Baubewilligungsverfahren oder in einem separaten Entscheid fest. Dabei trägt es den einschlägigen eidgenössischen und kantonalen technischen Vorschriften in diesem
-Bereich Rechnung und kann gewisse Deponiearten untersagen.
-Art. 332
-Aufgaben der Gemeinden im Abfallbereich
-1
-Die Gemeinden treffen alle nötigen Vorkehren zur Verminderung der Siedlungsabfälle. Je nach Verwertungsmöglichkeit organisieren sie Separatsammlungen dieser Abfälle. Zur Erfüllung dieser Aufgaben können sie sich zu Verbänden zusammenschliessen.
-2
-Sie organisieren die Verwertung von häuslichen, organischen Abfällen und
-sorgen für die Aufsicht über die dafür vorgesehenen Plätze.
-3
-Sie unterstützen die Verwertung von Pflanzenabfällen jeglicher Herkunft.
-4
-Sie treffen im Sinne von Artikel 31, Absatz 2 USG alle Massnahmen bezüglich der Abfälle, deren Verursacher unbekannt oder zahlungsunfähig ist.
-5
-Das DUR fördert die Bildung regionaler Institutionen und Verbände zur
-Siedlungsabfallbewirtschaftung.
-Art. 342
-Aufgaben des Kantons im Abfallbereich
-1
-Das DUR entwirft einen Abfallwirtschaftsplan (Ist-Zustand, Bedarf für die
-nächsten dreissig Jahre) und trifft Lösungen zur Wiederverwertung, Behandlung oder Lagerung. Dieser Plan gibt Auskunft über die Möglichkeiten einer
-Zusammenarbeit mit anderen Kantonen.
-2
-Das DUR verpflichtet den Besitzer von alten Deponien zur Sanierung. Es
-verfügt die Schliessung von Deponien, welche die Betriebsbedingungen nicht
-einhalten, wenn daraus die Gefahr einer Verschmutzung besteht.
-3
-Die DUS ermittelt in Zusammenarbeit mit der Dienststelle für Raumplanung
-den Bedarf an Deponien und andern Entsorgungsanlagen und schlägt die dafür
-erforderlichen Standorte vor. Diese werden in den kantonalen Richtplan und
-in die Nutzungspläne einbezogen.
-4
-Die DUS führt ein Verzeichnis der Deponien und der regelmässig durchgeführten Kontrollen.
-Art. 34a2
-
-Aufgaben des Kantons im Bereich belasteter oder voraussichtlich
-belasteter Standorte
-1
-Die kantonale Fachstelle erstellt und führt einen öffentlich zugänglichen
-Kataster der belasteten und voraussichtlich belasteten Standorte.
-2
-Das Departement verfügt die Untersuchung von belasteten oder voraussichtlich belasteten Standorten und die Sanierung der Altlasten.
-3
-Es verfügt die Kostenverteilung gemäss Artikel 32d USG, falls mehrere Verursacher beteiligt sind und einer unter ihnen dies verlangt.
-
-814.1
--9Art. 34b2
-
-Finanzierung der Untersuchung von belasteten oder
-voraussichtlich belasteten Standorten und der Sanierung von
-Altlasten
-1
-Die durch die Untersuchung von belasteten oder voraussichtlich belasteten
-Standorten, die Überwachung von belasteten Standorten sowie die durch die
-Sanierung von Altlasten verursachten Kosten obliegen den Verursachern.
-2
-Die eidgenössischen Abgeltungen an den Kanton für die Massnahmen der
-Untersuchung, der Überwachung und der Sanierung belasteter Standorte werden an die Verursacher weitergeleitet.
-3
-Die Kosten der vom Departement verlangten Voruntersuchungen werden
-nach Abzug der Bundesabgeltungen vom Kanton übernommen, wenn nachträglich nachgewiesen wird, dass der Standort nicht belastet ist. Dasselbe gilt
-für die Kosten der Untersuchung, die vom Inhaber eines Standortes vorgenommen wird, der sich als nicht belastet erweist, sofern das Untersuchungsprogramm von der kantonalen Fachstelle genehmigt worden ist.
-4
-Zusätzlich zu den betreffenden eidgenössischen Abgeltungen beteiligt sich
-der Kanton an den Kosten der Gemeinden für die Voruntersuchungen mit
-einer Subvention von 50 Prozent.
-5
-Bei Altlasten obliegt der Anteil der Kosten eines unbekannten oder zahlungsunfähigen Verursachers den Gemeinden. Zusätzlich zu den betreffenden
-eidgenössischen Abgeltungen beteiligt sich der Kanton an dem der Gemeinde
-verbleibenden Kostenanteil mit einer abgestuften Subvention von 25 bis 45
-Prozent. Die abgestufte Subvention setzt sich zusammen aus einem allen Gemeinden gewährten Basisbeitrag von 25 Prozent und einem variablen Teil von
-0 bis 20 Prozent, dessen Ansatz vom Staatsrat nach der Finanzkraft der jeweiligen Gemeinde festgesetzt wird. Die Massnahmen der Untersuchung, der
-Überwachung und Sanierung müssen mit den eidgenössischen Anforderungen
-übereinstimmen. Bei einer Altlast mit mehreren Verursachern muss eine
-rechtskräftige Verfügung über die Kostenverteilung vorliegen.
-6
-Die Beiträge werden entsprechend einer vom Departement erstellten Prioritätenliste zugesprochen.
-Art. 34c2 Kantonaler Fonds für Voruntersuchungen
-1
-Der Kanton bildet einen Fonds für die Finanzierung der Voruntersuchungskosten von Standorten, die sich als nicht belastet erweisen.
-2
-Dieser Fonds wird mit den pauschalen Bundesabgeltungen für jeden im Kataster verzeichneten Standort und mit den Abgeltungen für die Untersuchungskosten von nicht belasteten Standorten gespeist.
-3
-Der Staatsrat regelt die Modalitäten zur Bewirtschaftung des Fonds.
-Art. 34d2 Gesetzliches Grundpfandrecht
-1
-Die Rückzahlung der Kosten an das Departement, die durch die Ausführung
-von Ersatzarbeiten für den Grundeigentümer verursacht werden, sowie die
-Bezahlung der Verwaltungskosten werden durch ein gesetzliches Grundpfandrecht garantiert (Art. 836 ZGB).
-2
-Das Grundpfandrecht entsteht ohne Eintragung, gleichzeitig wie die Forderung, die es garantiert. Die Forderung sowie die Zinsen, Verwirklichungskos-
-
-814.1
-- 10 ten und übrigen Zusätze sind im ersten Rang in Konkurrenz mit den übrigen
-öffentlich-rechtlichen gesetzlichen Grundpfandrechten und gehen jedem weiteren Grundpfand vor.
-3
-Im Falle mehrerer betroffener Grundstücke wird das einzelne nur für seinen
-Teil mit einem Grundpfand belastet.
-4
-Für die deklaratorische Eintragung des Grundpfandrechts im Grundbuch
-genügt das Begehren des Departements.
-
-9. Kapitel: Verunreinigung des Bodens
-Art. 35
-Zuständigkeit
-1
-Das DUR ist die mit der Anwendung der Bundesverordnung über Schadstoffe im Boden (VSBo) betraute Behörde.
-2
-Die verschärften Massnahmen nach Artikel 35 USG werden vom Staatsrat
-getroffen.
-Art. 36
-Überwachung, Beurteilung
-1
-Die DUS legt ein Netz zur Beobachtung der Bodenbelastung fest, je nach
-Nutzungsart des Bodens und Schadstoffquellen. Zu diesem Zweck kann sie
-die Mitarbeit anderer Dienststellen in Anspruch nehmen.
-2
-Sie beurteilt in Zusammenarbeit mit den kantonalen Forschungsanstalten
-regelmässig die Bodenbelastung und deren Entwicklung im Vergleich mit den
-angegebenen Richtwerten im Anhang zur VSBo. Sie veröffentlicht die Ergebnisse dieser Untersuchungen.
-
-10. Kapitel: Schlussbestimmungen
-Art. 37
 Verursacherprinzip
-Wer Massnahmen nach Bundesrecht oder nach diesem Gesetz verursacht,
-trägt die Kosten dafür.
-Art. 38
-Gebühren, Vorschüsse, Sicherstellung
+Wer Massnahmen nach Vorschriften des Bundes oder nach dem vorliegenden
+Gesetz verursacht, trägt die Kosten dafür.
+Art. 11
+Gebühren, Vorschüsse, Sicherheiten und Anderes
 1
-Der Staatsrat genehmigt mittels Beschluss einen Tarif der Kosten und Gebühren, welche von den kantonalen Behörden nach Bundesrecht oder nach
-diesem Gesetz für Bewilligungen, Kontrollen und andere besondere Dienstleistungen erhoben werden können. Als Grundlage dienen dabei die effektiven
-Kosten der angebotenen Dienstleistungen. Der Gemeinderat setzt den Tarif für
-die Gemeindekosten und -gebühren fest.
+Der Staatsrat erlässt einen Tarif der Kosten und Gebühren, welche von den
+kantonalen Behörden für Vormeinungen, Bewilligungen, Kontrollen und
+andere besondere Dienstleistungen nach Bundesrecht oder nach dem
+vorliegenden Gesetz erhoben werden können. Als Grundlage dienen dabei die
+effektiven Kosten der angebotenen Dienstleistungen. Der Gemeinderat setzt
+den Tarif für die Gemeindekosten und -gebühren fest.
 2
 Die Behörde kann verlangen, dass der Gesuchsteller die voraussichtlichen
 Kosten vorschiesst.
 3
-Die Behörde kann Sicherheiten in Form einer Bürgschaft, Bankgarantie,
-Versicherung usw. verlangen, um die Einhaltung der an eine Bewilligung
-geknüpften Bedingungen und Auflagen sicherzustellen.
-Art. 39
-Verfahren
+Damit die Erfüllung von Verpflichtungen, die sich aus dem Vollzug des
+vorliegenden Gesetzes ergeben, gewährleistet wird, kann die Behörde
+Sicherheiten verlangen (Bürgschaft, Bankgarantie, Versicherung usw.).
+Art. 12
+Fonds
 1
-Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege
+Der
+Kanton
+schafft
+einen
+Fonds
+zur
+Finanzierung
+der
+Umweltschutzmassnahmen, die er selber als Ersatzvornahme trifft.
+2
+In diesen Fonds fliessen die verlangten Sicherheiten sowie Bussgelder und
+Gebühren, die im Rahmen des Vollzugs von Bundes- und Kantonsrecht im
+Umweltschutzbereich eingenommen werden. Die hinterlegten Sicherheiten
+werden nur für die Ausführung der von der Behörde verlangten
 
 814.1
-- 11 (VVRG) ist anwendbar insoweit das Verfahren nicht durch Bundesrecht geregelt wird.
-2
-Einspracheberechtigte Personen sowie die vom Bundesrat bezeichneten
-Fachorganisationen haben bereits im Einspracheverfahren zu handeln.
-Art. 401
-Strafrechtliche Verfolgung
-1
-Das DUR ahndet die in Artikel 61 USG unter Strafe gestellten Übertretungen. Zur Anwendung kommen dabei die allgemeinen Bestimmungen des
-VVRG. Der vom Departement ausgefällte Entscheid kann Gegenstand einer
-Einsprache und einer Berufung an den Instruktionsrichter sein, welcher letztinstanzlich entscheidet.
-2
-Die in Artikel 60 USG unter Strafe gestellten Vergehen fallen in die Zuständigkeit der ordentlichen Strafbehörden gemäss Strafprozessordnung.
+-4Verpflichtungen verwendet.
 3
-Jeder mit der Anwendung von Umweltschutzbestimmungen betraute öffentliche Beamte ist verpflichtet, den Strafverfolgungsbehörden Verstösse im Sinne der Artikel 60 und 61 USG anzuzeigen.
-Art. 41
-Änderung bisherigen Rechts
-Vgl. Reglement über die Fischerei.
-Art. 42
-Inkraftsetzung
-1
-Der Staatsrat setzt den Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes fest.
-2
-Er ist mit seinem Vollzug beauftragt und erlässt zu diesem Zweck die notwendigen Beschlüsse.
-Art. 43
-Da dieses Gesetz den Vollzug eines Bundesgesetzes verordnet, ist es nicht der
-Volksabstimmung unterworfen. Vor seinem Inkraftsetzen ist es dem Bundesrat zur Genehmigung zu unterbreiten.
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 21. Juni
-1990.
-Der Präsident des Grossen Rates: Bernard Premand
-Die Schriftführer: Hermann Fux, Jean-Dominique Cipolla
-Genehmigt durch den Bundesrat am 6. März 1991
-Titel und Änderungen
-Publikation
-G betreffend die Anwendung der Bundesgesetzgebung über Umweltschutz vom 21. Juni 1990
-GS/VS 1991, 31
-1
-G über Natur- und Heimatschutz vom 13. November 1998: n.W.: Art. 40
-GS/VS 2000, 3
-2
-Änderung vom 16. März 2006: n.: Art. 34a-34d;
-n.W.: Art. 32-34
-Abl. Nr. 13/2006
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+Der Staatsrat regelt die Einzelheiten zur Verwaltung des Fonds.
 
-In Kraft
-1.4.1991
-1.10.2000
-31.3.2006
+2. Kapitel:
+1. Abschnitt:
+
+Besondere Bestimmungen
+Umweltverträglichkeitsprüfung
+
+Art. 13
+Zuständigkeit und Verfahren
+1
+Der Staatsrat regelt das Verfahren zur Durchführung von
+Umweltverträglichkeitsprüfungen (UVP), wie dies von der Bundesverordnung
+über die Umweltverträglichkeitsprüfung verlangt wird. Er bestimmt die
+massgeblichen Verfahren.
+2
+Die vom Staatsrat definierten massgeblichen Verfahren gelten analog auch
+für Projekte, die nicht der UVP unterstehen.
+Art. 14
+Beurteilung des Umweltverträglichkeitsberichts
+1
+Die Dienststelle beurteilt innert 60 Tagen die Voruntersuchung, das
+Pflichtenheft und den Umweltverträglichkeitsbericht zu allen Projekten auf
+Kantonsgebiet, die der UVP unterstehen.
+2
+Zu diesem Zweck arbeitet sie mit den betreffenden kantonalen Dienststellen
+im Sinne der Bundesverordnung zusammen und holt deren Stellungnahmen.
+Art. 15
+Umweltverträglichkeitsprüfung
+1
+Im Rahmen der UVP sorgt die zuständige Behörde im massgeblichen
+Verfahren für die Einhaltung der Umweltschutzvorschriften des Bundes sowie
+des Kantons.
+2
+Kantonale Behörden, die befugt sind, Subventionen für den Bau oder die
+Änderung von UVP-pflichtigen Anlagen zu sprechen, fällen ihren Entscheid
+erst, wenn die UVP abgeschlossen ist und unter Berücksichtigung der
+Prüfungsresultate. Sie überweisen die Subventionen nur, wenn das Projekt
+gemäss den Auflagen des Entscheids realisiert ist.
+
+2. Abschnitt:
+
+Schutz vor Störfällen und Katastrophenschutz
+
+Art. 16
+Schutz vor Störfällen
+Der Staatsrat bezeichnet die Verwaltungsorgane für den Vollzug der
+Bundesverordnung über den Schutz vor Störfällen.
+Art. 17
+Katastrophenschutz
+Die Gesetzgebung zum Schutz der Anlagen vor Naturgefahren und anderen
+Katastrophenfällen bezeichnet die mit ihrem Vollzug betrauten
+Verwaltungsorgane.
+
+814.1
+-5-
+
+3. Abschnitt:
+
+Luftreinhaltung
+
+Art. 18
+Emissionserklärung und Immissionsprognose
+1
+Wer eine Anlage, die Luftverunreinigungen verursacht, betreibt oder
+errichten will, muss der Dienststelle eine Emissionserklärung im Sinne der
+Luftreinhalte-Verordnung abgeben.
+2
+Bevor eine stationäre Anlage oder eine Verkehrsanlage, aus der erhebliche
+Emissionen zu erwarten sind, errichtet, geändert oder saniert wird, kann die
+Dienststelle vom Inhaber eine Immissionsprognose verlangen.
+Art. 19
+Kontrollen
+1
+Die Dienststelle führt bei stationären Anlagen und bei Baumaschinen
+regelmässige Messungen und Kontrollen durch, um sicherzustellen, dass die
+Emissionsbegrenzungen nicht überschritten werden. Anlagen und
+Baumaschinen, welche den bundesrechtlichen Anforderungen nicht
+entsprechen, werden von der Dienststelle in Zusammenarbeit mit den
+Gemeinden erfasst.
+2
+Die Dienststelle kann den Inhaber einer Anlage, aus der erhebliche
+Emissionen austreten, dazu verpflichten, die Immissionen im betroffenen
+Gebiet messtechnisch zu überwachen.
+3
+Die Gemeinden erfassen und kontrollieren in Zusammenarbeit mit der
+Dienststelle die Anlagen, die Geruchsbelästigungen auf dem Gemeindegebiet
+verursachen.
+Art. 20
+Sanierung - Erleichterung
+1
+Die Dienststelle ordnet die Sanierung nicht gesetzeskonformer stationärer
+Anlagen und Baumaschinen an. Sie entscheidet über die zu ergreifenden
+Massnahmen und setzt verbindliche Fristen für deren Durchführung fest.
+2
+In geringfügigen Fällen von sanierungsbedürftigen Anlagen, die
+Geruchsbelästigungen verursachen, ist die Gemeinde zuständig.
+3
+Auf Gesuch und nach Anhörung der Gemeinde kann das Departement dem
+Inhaber der Anlage eine Erleichterung gemäss den Bedingungen des
+Bundesrechts gewähren.
+Art. 21
+Emissionen - Immissionen
+1
+Die Dienststelle überwacht den Zustand und die Entwicklung der
+Luftverunreinigung auf dem Kantonsgebiet.
+2
+Sie errichtet und betreibt ein Netz zur Messung der Immissionen durch
+Luftverunreinigungen auf dem Kantonsgebiet.
+3
+Sie erstellt ein Kataster über die Emissionsquellen.
+Art. 22
+Dringliche Massnahmen
+Der Staatsrat ordnet dringliche Massnahmen an, wenn die meteorologischen
+Bedingungen übermässige Immissionen begünstigen.
+
+814.1
+-6Art. 23
+Massnahmenplan
+Steht fest oder ist zu erwarten, dass schädliche oder lästige Einwirkungen
+durch Luftverunreinigungen auftreten, erlässt der Staatsrat gemäss
+Bundesverordnung einen Massnahmenplan zur Verhinderung, Verringerung
+oder Beseitigung dieser Einwirkungen. Er beschliesst alle notwendigen
+Massnahmen zur Umsetzung des Plans.
+Art. 24
+Verbrennung von Abfällen
+1
+Das Verbrennen von Abfällen im Freien oder in Anlagen, die nicht für diesen
+Zweck vorgesehen sind, ist verboten.
+2
+Die Gemeinden sorgen für die Einhaltung dieser Vorschriften auf ihrem
+Gebiet.
+3
+Der Staatsrat beschliesst die Modalitäten zur Erteilung von
+Ausnahmebewilligungen für das Verbrennen von Abfällen in besonderen
+Situationen.
+Art. 25
+Förderungsmassnahmen
+1
+Zur Förderung von Massnahmen, die über die bundesrechtlichen
+Minimalanforderungen
+hinausgehen,
+kann
+der
+Staatsrat
+eine
+Finanzierungsbeihilfe für Investitionen beschliessen um damit Einwirkungen
+durch
+Luftschadstoffe
+von
+Holzheizungen,
+Landund
+Forstwirtschaftsmaschinen sowie, gezielt, von anderen Anlagen zu verhindern
+oder zu verringern.
+2
+Die Höhe der Beihilfe wird so bemessen, dass der von der Massnahme
+bezweckte Anreiz geschaffen wird.
+3
+Die Modalitäten der Beihilfe werden durch den Beschluss über den
+Massnahmenplan gemäss Artikel 23 des vorliegenden Gesetzes geregelt.
+Art. 26
+Lenkungsabgabe auf flüchtigen organischen Verbindungen
+Die Dienststelle ist die zuständige kantonale Behörde für den Vollzug der
+Verordnung über die Lenkungsabgabe auf flüchtigen organischen
+Verbindungen.
+
+4. Abschnitt:
+
+Schutz vor Lärm
+
+Art. 27
+Erfassung der Immissionen
+1
+Die Gemeinden erfassen die Lärmquellen und die lärmbelasteten Orte auf
+ihrem Gebiet.
+2
+Falls notwendig, stellt die Dienststelle den Gemeinden geeignete
+Messinstrumente zur Verfügung.
+3
+Davon ausgenommen sind Anlagen, für die der Kanton oder der Bund
+zuständig ist.
+Art. 28
+Nutzungszonen und Lärmempfindlichkeitsstufen
+1
+Die Gemeinden sorgen bei der Ausscheidung neuer Zonen und bei der
+Erschliessung bestehender Zonen für die Anwendung der bundesrechtlichen
+Vorschriften betreffend die Bauzonen.
+
+814.1
+-7Die Gemeinden sorgen bei der Ausarbeitung oder Änderung ihrer
+Zonennutzungspläne oder ihres Bau- und Zonenreglements für die Zuordnung
+der Empfindlichkeitsstufen gemäss Lärmschutzverordnung.
+3
+Der Staatsrat sorgt bei der Genehmigung der Nutzungspläne auf Vormeinung
+der Dienststelle dafür, dass die gesetzlichen Anforderungen an die Bauzonen
+und an die Zuordnung der Empfindlichkeitsstufen eingehalten werden.
+4
+Wenn keine Zuordnung der Empfindlichkeitsstufen vorliegt, erfolgt die
+Zuordnung und die öffentliche Auflage von Fall zu Fall im Rahmen des
+massgeblichen Verfahrens zu einem spezifischen Projekt. Die Behörde im
+massgeblichen Verfahren holt im Voraus die Vormeinungen der für
+Raumplanung zuständigen Dienststelle, der Dienststelle und der Gemeinde
+ein.
+2
+
+Art. 29
+Kontrollen
+1
+Im Allgemeinen werden die Lärmschutz-Kontrollen durch die Behörde im
+massgeblichen Verfahren ausgeübt, in Übereinstimmung mit Artikel 5 Absatz
+4 des vorliegenden Gesetzes.
+2
+Die Dienststelle kontrolliert die Wirksamkeit der in der Bundesverordnung
+festgelegten Schallschutzmassnahmen und/oder Ersatzmassnahmen.
+Art. 30
+Sanierung - Erleichterung
+1
+Für die Anordnung der Sanierung einer nicht gesetzeskonformen Anlage ist
+diejenige Behörde zuständig, die auch über ihre Änderung entscheidet.
+2
+Im Rahmen des Sanierungsverfahrens oder des Leitverfahrens bei einem Bau
+oder einer Plangenehmigung kann das Departement eine Erleichterung
+gewähren, den Eigentümer des bestehenden lärmbelasteten Gebäudes dazu
+verpflichten, die Fenster der lärmempfindlichen Räume gegen Schall zu
+dämmen und/oder Ersatzmassnahmen anordnen gemäss den Bestimmungen
+des Bundesrechts.
+3
+Wenn die Zuständigkeit für die Anordnung einer Sanierung und die
+Gewährung einer Erleichterung bei einer Bundesbehörde liegt, entscheidet das
+Departement über die Schallschutzmassnahmen im Sinne der
+Bundesverordnung.
+4
+Die für den Strassenbau zuständige Dienststelle stellt dem für den
+Umweltschutz zuständigen Bundesamt die notwendigen Angaben für die
+periodischen Erhebungen gemäss der Bundesverordnung zur Verfügung.
+Art. 31
+
+Baubewilligungen für Gebäude mit lärmempfindlichen Räumen in
+lärmbelasteten Gebieten
+1
+Bevor eine Baubewilligung erteilt wird, kontrolliert die Behörde im
+massgeblichen Verfahren, ob die Immissionsgrenzwerte eingehalten werden.
+2
+Wenn die Immissionsgrenzwerte überschritten werden, erteilt sie die
+Bewilligung nur, wenn die Einhaltung dieser Werte durch die in der
+Bundesverordnung vorgesehenen Massnahmen erreicht werden kann.
+3
+Wenn die Massnahmen der Bundesverordnung die Einhaltung der
+Immissionsgrenzwerte nicht gewährleisten können, erteilt die Behörde im
+massgeblichen Verfahren die Bewilligung nur, wenn das Gebäude ein
+
+814.1
+-8überwiegendes Interesse darstellt und nur mit Zustimmung der Dienststelle.
+Art. 32
+Bewegliche Geräte und Maschinen, andere Lärmquellen
+1
+Die Gemeinden sind für die Begrenzung der Emissionen von beweglichen
+Geräten und Maschinen sowie von anderen Lärmquellen zuständig, gemäss
+ihrer eigenen Gesetzgebung durch Regulierungen der Betriebszeiten und der
+baulichen Massnahmen.
+2
+Vorbehalten bleiben die Richtlinien des Bundes, insbesondere die
+Baulärm-Richtlinie.
+Art. 33
+
+Beihilfen des Bundes für die Sanierung und Schallisolierung
+bestehender Strassen
+1
+Der Staatsrat schliesst unter Vorbehalt seiner Finanzkompetenz eine
+Programmvereinbarung ab, die durch das für den Strassenbau zuständige
+Department mit dem Bund ausgehandelt wird, um die Beihilfen des Bundes
+für die Sanierung und Schallisolierung bestehender Strassen zu erhalten.
+2
+Die Verhandlung der Programmvereinbarung, welche durch die für den
+Strassenbau zuständige Dienststelle vorbereitet wurde, erfolgt durch das für
+den Strassenbau zuständige Departement.
+3
+Die Gemeinden müssen ihr Strassensanierungsprojekt der Dienststelle zur
+Bewilligung und Aufnahme in die Programmvereinbarung unterbreiten. Nach
+Überprüfung des Antrags leitet die Dienststelle den Antrag zur Aufnahme des
+Projekts in die Programmvereinbarung an die für den Strassenbau zuständige
+Dienststelle weiter.
+4
+Das für den Strassenbau zuständige Department legt der zuständigen
+Bundesbehörde Rechenschaft über die Verwendung der Beihilfen ab.
+
+5. Abschnitt:
+
+Schutz vor Schalleinwirkungen und
+Laserstrahlen
+
+Art. 34
+Zuständigkeit
+1
+Die Gemeinden sind mit dem Vollzug der Verordnung über den Schutz des
+Publikums
+von
+Veranstaltungen
+vor
+gesundheitsgefährdenden
+Schalleinwirkungen und Laserstrahlen beauftragt.
+2
+Die Dienststelle stellt den Gemeinden geeignete Messinstrumente zur
+Verfügung.
+
+6. Abschnitt:
+
+Schutz vor nichtionisierender Strahlung
+
+Art. 35
+Meldepflicht
+1
+Der Inhaber einer Anlage, für die Anhang 1 der Verordnung über den Schutz
+vor nichtionisierender Strahlung Emissionsbegrenzungen festlegt, muss der
+für die Bewilligung zuständigen Behörde ein Standortdatenblatt einreichen,
+bevor die Anlage neu erstellt, an einen anderen Standort verlegt, am
+bestehenden Standort ersetzt oder im Sinne von Anhang 1 geändert wird.
+Ausgenommen sind elektrische Hausinstallationen und Anlagen, die der
+Zuständigkeit des Bundes unterliegen.
+
+814.1
+-9Für Anlagen, auf welche die Bestimmungen von Anhang 1 der Verordnung
+nicht zutreffen, kann die Dienststelle vom Inhaber verlangen, dass er ihr ein
+Meldeformular einreicht.
+2
+
+Art. 36
+Kontrolle der Anlagen und Mitwirkung
+1
+Die Dienststelle sorgt für die Einhaltung der Emissions- und
+Immissionsbegrenzungen. Zu diesem Zweck führt sie ein Verzeichnis über die
+Anlagen und führt auch deren Kontrollen durch. Ausgenommen sind die
+Anlagen, die der Zuständigkeit des Bundes unterliegen.
+2
+Der Inhaber einer Anlage ist verpflichtet, der Dienststelle die von ihr
+verlangten Auskünfte zu geben.
+Art. 37
+Sanierung - Ausnahmebewilligungen
+1
+Die Dienstelle erfasst in Zusammenarbeit mit den Gemeinden die ortsfesten
+Anlagen, die den Anforderungen der Bundesverordnung nicht entsprechen.
+2
+Die Dienstelle ordnet für diese Anlagen die Sanierung und die zu treffenden
+Massnahmen an und setzt eine Frist für deren Durchführung fest.
+3
+Auf Gesuch gewährt das Departement dem Inhaber einer Anlage eine
+Ausnahmebewilligung im Rahmen der bundesrechtlichen Vorschriften.
+4
+Ausgenommen sind die Anlagen, die der Zuständigkeit des Bundes
+unterliegen.
+
+7. Abschnitt:
+
+Abfälle
+
+Art. 38
+Kantonale Abfallplanung
+1
+Der Staatsrat erlässt nach Anhörung der Gemeinden einen Abfallplan im
+Sinne des Bundesgesetzes und trifft die notwendigen Entscheide für dessen
+Umsetzung.
+2
+In Zusammenarbeit mit der für Raumplanung zuständigen Dienststelle
+bestimmt die Dienststelle den Bedarf an Deponien und anderen Anlagen zur
+Behandlung von Abfall und schlägt sodann in Zusammenarbeit mit den
+Gemeinden Standorte für deren Einrichtung vor. Diese werden in den
+kantonalen Richtplan und in die Nutzungspläne aufgenommen.
+Art. 39
+Aufgaben der Gemeinden
+1
+Die Gemeinden treffen alle zweckdienlichen Vorkehren zur Verringerung
+der Siedlungsabfälle. Sie organisieren die Trennung des Abfalls am
+Entstehungsort, damit dieser, soweit möglich, wiederverwertet werden kann.
+Sie fördern die Verwertung kompostierbarer Abfälle durch Private. Wo eine
+Verwertung durch Private nicht möglich ist, sorgen die Gemeinden dafür, dass
+diese Abfälle separat gesammelt und verwertet werden.
+2
+Die Gemeinden sorgen dafür, dass die Siedlungsabfälle, der Klärschlamm
+und die brennbaren Bauabfälle in geeigneten Anlagen verbrannt werden, wenn
+diese Abfälle nicht verwertet werden können. Zur Erfüllung dieser Aufgaben
+können sie sich zu Verbänden zusammenschliessen.
+3
+Die Gemeinden regeln die Finanzierung zur Entsorgung der Siedlungsabfälle
+durch Gebühren, die mindestens zu einem Teil der Menge und der Art der
+
+814.1
+- 10 übergebenen Abfälle Rechnung tragen.
+4
+Die Gemeinden treffen alle Massnahmen für die Abfälle, deren Verursacher
+im Sinne des Bundesgesetzes unbekannt oder zahlungsunfähig ist. Die
+Gemeinden kommen für die Kosten zur Entsorgung dieser Abfälle auf.
+Art. 40
+Deponien
+1
+Das Departement erteilt die Errichtungsbewilligung für eine Deponie im
+Rahmen des massgeblichen Verfahrens.
+2
+Die Dienststelle erteilt die Betriebsbewilligung für eine Deponie. Diese ist
+erneuerbar und höchstens fünf Jahre gültig.
+3
+Die Dienststelle ordnet die Schliessung nicht bewilligter Deponien an.
+Art. 41
+Sonderabfälle und andere kontrollpflichtige Abfälle
+1
+Die Dienststelle ist die kantonale Behörde für den Vollzug der
+Bundesverordnung über den Verkehr mit Abfällen.
+2
+Sie erteilt Bewilligungen zur Entgegennahme von Abfällen gemäss
+Bundesrecht.
+Art. 42
+Finanzierungsbeihilfen des Kantons
+1
+Der Kanton beteiligt sich an den Kosten, die den Gemeinden entstehen für
+Kapazitätserweiterungen und zusätzliche Behandlungsstufen bei:
+a) Anlagen zur Behandlung von Klärschlamm und von Abfällen aus dem
+Strassenunterhalt;
+b) Anlagen zur Behandlung von Siedlungsabfällen;
+c) Deponien für die Verbrennungsrückstände von Siedlungsabfällen und
+Schlamm aus den kommunalen Kläranlagen.
+2
+Diese Beihilfe besteht aus:
+a) einer Beteiligung von 50 Prozent an den Studienkosten;
+b) einer Beteiligung von 25 Prozent an den Kosten für das
+Ausführungsprojekt und den Bau.
+
+8. Abschnitt:
+
+Belastete Standorte
+
+Art. 43
+Kataster
+Die Dienststelle erstellt und besorgt die Nachführung eines öffentlich
+zugänglichen Katasters der belasteten Standorte.
+Art. 44
+Erstellung und Änderung von Bauten und Anlagen
+1
+Wenn ein Bauvorhaben auf einem Grundstück geplant wird, das gemäss
+Kataster als belasteter Standort gilt, muss der Baugesuchsteller der
+Dienststelle einen Bericht zur Voruntersuchung im Sinne der
+Altlastenverordnung sowie ein Konzept zur Entsorgung der Abbruchabfälle
+und des Aushubmaterials, die bei Ausführung des Bauvorhabens anfallen,
+unterbreiten.
+2
+Die Behörde im massgeblichen Verfahren holt die Zustimmung der
+Dienststelle ein und befindet innert 60 Tagen über das Vorhaben.
+
+814.1
+- 11 Art. 45
+Grundbuchanmerkung
+1
+Ein belasteter Standort kann mit der öffentlich-rechtlichen Anmerkung
+«Grundstück ist im kantonalen Kataster der belasteten Standorte aufgeführt»
+im Grundbuch verzeichnet werden.
+2
+Der Antrag zu dieser Anmerkung erfolgt durch die Dienststelle und enthält
+die von der Bundesverordnung vorgeschriebenen Auskünfte.
+3
+Die Dienststelle beantragt die Löschung der Anmerkung, sobald der Eintrag
+im Kataster der belasteten Standorte gestrichen wird.
+Art. 46
+Verbot der Zerstückelung eines Grundstücks
+1
+Die Zerstückelung eines im Kataster der belasteten Standorte aufgeführten
+Grundstücks ist verboten.
+2
+Das Departement kann eine Ausnahmebewilligung erteilen unter folgenden
+Bedingungen:
+a) es liegt ein überwiegendes Interesse vor, oder
+b) die
+Zerstückelung
+beeinträchtigt
+die
+Sanierung
+oder
+die
+Überwachungsmassnahmen nicht und die Kosten dafür sind gedeckt.
+Art. 47
+Untersuchung, Überwachung und Sanierung
+1
+Die Dienststelle entscheidet über die Untersuchung und Überwachung der
+belasteten Standorte.
+2
+Sie ordnet die Sanierung der Altlasten an.
+3
+Das Departement entscheidet über die Aufteilung der Kosten für
+Untersuchungs-, Überwachungs- und Sanierungsmassnahmen, wenn mehrere
+Verantwortliche vorhanden sind und wenn einer von ihnen dies verlangt, oder
+wenn ein öffentliches Interesse vorliegt.
+Art. 48
+Finanzierung der Untersuchung, Überwachung und Sanierung
+1
+Die Kosten für die Untersuchung, die Überwachung und die Sanierung der
+belasteten Standorte tragen die Verursacher.
+2
+Die Abgeltungen des Bundes an den Kanton für Untersuchungs-,
+Überwachungs- und Sanierungsmassnahmen der belasteten Standorte werden
+vom Kostenanteil der Verursacher abgezogen.
+3
+Die Kosten einer von der Dienststelle verlangten Voruntersuchung
+übernimmt, nach Abzug der Abgeltungen des Bundes, der Kanton, wenn sich
+der Standort nachträglich als nicht belastet erweist. Dasselbe gilt auch für die
+Kosten einer Voruntersuchung, die der Inhaber eines Standortes veranlasst
+hat, vorausgesetzt die Voruntersuchung wurde von der Dienststelle genehmigt
+und der Standort erweist sich als nicht belastet.
+4
+Nebst den Abgeltungen des Bundes leistet der Kanton einen Beitrag von 50
+Prozent an die Kosten für Voruntersuchungen, die zu Lasten der Gemeinden
+gehen.
+5
+Wenn der Verursacher unbekannt oder zahlungsunfähig ist, trägt dessen
+Kostenanteil die Gemeinde. Nebst den Abgeltungen des Bundes leistet der
+Kanton an die Gemeinde einen Beitrag von 40 Prozent an den anrechenbaren
+Kosten. Die Massnahmen zur Untersuchung, Überwachung und Sanierung
+
+814.1
+- 12 richten sich nach den gesetzlichen Anforderungen des Bundes.
+6
+Die Beträge werden anhand einer Prioritätenliste geleistet, die das
+Departement erstellt.
+Art. 49
+Kantonaler Fonds für Voruntersuchungen
+1
+Der Kanton bildet einen Fonds für die Finanzierung der
+Voruntersuchungskosten von Standorten, die sich als nicht belastet erweisen.
+2
+Dieser Fonds wird mit den pauschalen Bundesabgeltungen für jeden im
+Kataster verzeichneten Standort und mit den Abgeltungen für die
+Untersuchungskosten von nicht belasteten Standorten gespeist.
+3
+Der Staatsrat regelt die Modalitäten zur Bewirtschaftung des Fonds.
+Art. 50
+Gesetzliches Grundpfandrecht
+1
+Die Rückzahlung der Kosten an den Kanton oder die Gemeinde, die durch
+die Ausführung von Ersatzarbeiten für den Grundeigentümer verursacht
+werden, sowie die Bezahlung der Verwaltungskosten werden durch ein
+gesetzliches Grundpfandrecht garantiert.
+2
+Das Grundpfandrecht entsteht ohne Eintragung gleichzeitig wie die
+Forderung, die es sicherstellt. Die Forderung sowie die Zinsen,
+Realisierungskosten und übrigen Kosten sind im ersten Rang und haben den
+gleichen Anspruch auf Befriedigung wie die übrigen öffentlich-rechtlichen
+gesetzlichen Grundpfandrechte und gehen jedem weiteren Grundpfand vor.
+3
+Für die deklaratorische Eintragung des Grundpfandrechts im Grundbuch
+genügt das Begehren der Dienststelle.
+
+9. Abschnitt:
+
+Belastungen des Bodens
+
+Art. 51
+Überwachung und Beurteilung der Belastungen des Bodens
+1
+Die Überwachung und Beurteilung von physikalischen Belastungen des
+Bodens in der Bauzone obliegen der Gemeinde.
+2
+Die Dienststelle sorgt für die Überwachung und Beurteilung chemischer und
+biologischer Belastungen des Bodens.
+3
+Die Überwachung und Beurteilung von physikalischen Belastungen des
+landwirtschaftlich und des forstwirtschaftlich genutzten Bodens obliegen der
+für die Landwirtschaft bzw. der für die Forstwirtschaft zuständigen
+Dienststelle.
+Art. 52
+Weitergehende Massnahmen
+Weitergehende Massnahmen für gefährdeten oder belasteten Boden im Sinne
+des Bundesrechts beschliesst der Staatsrat.
+
+814.1
+- 13 -
+
+10. Abschnitt:
+
+Umgang mit Organismen in der Umwelt und
+in geschlossenen Systemen
+
+Art. 53
+Zuständigkeiten
+1
+Die für die Landwirtschaft zuständige Dienststelle ist die Fachstelle im Sinne
+der Freisetzungsverordnung.
+2
+Der Staatsrat bestimmt, welche Verwaltungsorgane mit der Prävention,
+Überwachung und Bekämpfung von Organismen im Sinne der
+Freisetzungsverordnung beauftragt werden.
+3
+Der für den Arbeitnehmerschutz zuständigen Dienststelle obliegt der Vollzug
+der Verordnung über den Umgang mit Organismen in geschlossenen
+Systemen.
+
+3. Kapitel:
+
+Vollzugs-, Übergangs- und Schlussbestimmungen
+
+Art. 54
+Verfahren
+Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege
+(VVRG) ist anwendbar, sofern das Verfahren nicht durch Bestimmungen des
+Bundesrechts oder denjenigen des massgeblichen Verfahrens geregelt wird.
+Art. 55
+Strafverfolgung
+1
+Die Dienststelle ahndet die im Bundes- oder Kantonsrecht vorgesehenen
+Übertretungen. Die allgemeinen Bestimmungen des VVRG sind anwendbar.
+Gegen die getroffene Verfügung kann Einsprache erhoben werden. Der
+Einspracheentscheid kann mittels Berufung an das Kantonsgericht weiter
+gezogen werden, welches in letzter kantonaler Instanz entscheidet.
+2
+Über die im Bundes- oder Kantonsrecht vorgesehenen Vergehen befinden
+die ordentlichen Strafbehörden in Anwendung der schweizerischen
+Strafprozessordnung.
+3
+Vorbehalten bleiben Verstösse gegen die kommunalen Vorschriften.
+Art. 56
+Übergangsbestimmungen
+1
+Für Entscheide, welche vor dem Inkrafttreten des vorliegenden Gesetzes
+gefällt wurden, bleibt der Satz der Beihilfe unverändert.
+2
+Alle hängigen und noch nicht von der zuständigen Behörde entschiedenen
+Subventionsgesuche unterliegen mit dem Inkrafttreten des vorliegenden
+Gesetzes den neuen Gesetzesbestimmungen.
+Art. 57
+Ausserkraftsetzung - Änderung
+Das vorliegende Gesetz setzt das Gesetz betreffend die Anwendung der
+Bundesgesetzgebung über den Umweltschutz vom 21. Juni 1990 ausser Kraft
+und ändert die folgenden Bestimmungen:
+a) Das Gesetz betreffend die Vollziehung des Bundesgesetzes über den
+Schutz der Gewässer gegen die Verunreinigung vom 16. November 1978:
+1
+Der Kanton beteiligt sich an den Kosten, die den Gemeinden entstehen:
+Art. 23 Abs. 1 Bst. a und c Subventionen
+des
+Kantons
+für
+die
+Studienkosten, das Ausführungsprojekt und
+
+814.1
+- 14 den Bau
+mit einem Betrag von 50 Prozent an den
+Studienkosten:
+3. des allgemeinen Projekts der Anlagen für
+die Behandlung der Abwässer;
+c)
+mit einem abgestuften Beitrag von 25 bis 45
+Prozent an den Baukosten und an den Kosten
+der Ausführungsprojekte:
+Ziffern 7 bis 9 aufgehoben
+b) Strassengesetz vom 3. September 1965:
+Art. 230bis Verfahrenskoordination
+1
+Wenn ein Projekt mehrere Bewilligungen von unterschiedlichen Behörden
+erfordert, werden die einzelnen Entscheide gleichzeitig innert 60 Tagen
+eingeholt und zu einem Gesamtentscheid zusammengefasst, welcher von der
+zuständigen kantonalen Behörde im massgeblichen Verfahren gefällt wird und
+gegen welchen es nur einen Beschwerdeweg gibt.
+2
+Bei Widersprüchen und wenn keine Einigung erfolgt, werden die Entscheide
+separat, aber gleichzeitig eröffnet.
+3
+Zu einer separaten Eröffnung kommt es auch, wenn eine Konzentration der
+Kompetenzen nicht realisierbar ist, namentlich wenn das massgebliche
+Verfahren auf Gemeindeebene entschieden wird.
+c) Das Baugesetz vom 8. Februar 1996:
+Art. 16 Abs. 3bis und 3ter Koordination
+3bis
+Bei Widersprüchen und wenn keine Einigung erfolgt, werden die
+Entscheide separat, aber gleichzeitig eröffnet.
+3ter
+Zu einer separaten Eröffnung kommt es auch, wenn eine Konzentration der
+Kompetenzen nicht realisierbar ist, namentlich wenn das massgebliche
+Verfahren auf Gemeindeebene entschieden wird.
+d) Das Gesetz über den Wasserbau vom 15. März 2007:
+Art. 35bis Verfahrenskoordination
+1
+Wenn ein Projekt mehrere Bewilligungen von unterschiedlichen Behörden
+erfordert, werden die einzelnen Entscheide gleichzeitig innert 60 Tagen
+eingeholt und zu einem Gesamtentscheid zusammengefasst, welcher von der
+kantonalen zuständigen Behörde im massgeblichen Verfahren gefällt wird und
+gegen welchen es nur einen Beschwerdeweg gibt.
+2
+Bei Widersprüchen und wenn keine Einigung erfolgt, werden die Entscheide
+separat, aber gleichzeitig eröffnet.
+3
+Zu einer separaten Eröffnung kommt es auch, wenn eine Konzentration der
+Kompetenzen nicht realisierbar ist, namentlich wenn das massgebliche
+Verfahren auf Gemeindeebene entschieden wird.
+e) Das Gesetz über den Natur- und Heimatschutz vom 13. November 1998:
+Art. 34 Abs. 3 und 4 Strafbestimmungen
+3
+Das Departement ahndet die Übertretungen, die das Bundesrecht oder das
+Kantonsrecht nennt. Gegen den gefällten Entscheid des Departements kann
+Einsprache erhoben werden, und er kann in letzter kantonaler Instanz an das
+Kantonsgericht weitergezogen werden.
+4
+Die Vergehen werden vom Departement bei den Strafverfolgungsbehörden
+angezeigt.
+a)
+
+814.1
+- 15 Art. 58
+Inkraftsetzung und Publikation
+1
+Das vorliegende Gesetz untersteht dem fakultativen Referendum.
+2
+Der Staatsrat wird mit dem Vollzug des vorliegenden Gesetzes beauftragt
+und erlässt alle dazu notwendigen Bestimmungen.
+3
+Der Staatsrat legt das Datum der Inkraftsetzung fest.2
+So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 18.
+November 2010.
+Der Präsident des Grossen Rates: Jean-François Copt
+Der Chef des Parlamentsdienstes: Claude Bumann
+
+2
+
+Powered by TCPDF (www.tcpdf.org)
+
+Inkrafttreten am 26. April 2011 gemäss Beschluss vom 20. April 2011 (Abl. Nr. 17/2011)
