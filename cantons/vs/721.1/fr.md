@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.1"
 title: "Gesetz über den Wasserbau"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/94071/fr"
+version: "2011-04-26"
+source: "https://www.lexfind.ch/tolv/94072/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18681"
 format: "pdf"
 ---
@@ -490,6 +490,17 @@ L'approbation du projet d’exécution comprend la déclaration d’utilité pub
 droits résultant des dispositions sur la propriété foncière en matière de rapport
 de voisinage, de même que les droits personnels des locataires ou des fermiers
 des immeubles à exproprier. Pour le surplus, la loi cantonale sur les expropriations est applicable.
+Art. 35bis2 Coordination des procédures
+1
+Lorsqu’un projet implique plusieurs autorisations relevant d’autorités
+distinctes, les décisions spéciales sont recueillies simultanément dans un délai
+de 60 jours et intégrées dans une décision globale rendue par l’autorité cantonale de la procédure décisive, contre laquelle une seule voie de recours est
+2ouverte.
+En cas de contradictions et à défaut de conciliation, les décisions sont notifiées séparément, mais de manière simultanée.
+3
+Une telle notification a également lieu, quand une attraction de compétences
+n’est pas réalisable, notamment quand la décision de la procédure décisive est
+communale.
 Art. 36
 Force exécutoire du projet d'exécution
 1
@@ -499,7 +510,14 @@ mention de la date d'entrée en force du projet d'exécution.
 2
 Le projet d'exécution en force est déposé également dans la ou les communes
 de situation où chaque intéressé peut en prendre connaissance.
-Art. 37
+
+2
+
+Introduit par l’art. 57 let. d de la loi sur la protection de l’environnement (LcPE) du 18
+nov. 2010, en vigueur depuis le 26 avril 2011 (BO No 48/2010; No 17/2011)
+
+721.1
+- 11 Art. 37
 Abandon, modification du projet en force
 Les dispositions de procédure précitées sont applicables par analogie à la modification importante du projet d'exécution et à l'abandon du projet
 d’exécution en force.
@@ -514,9 +532,6 @@ des plans d’affectation spéciaux.
 Si la réalisation du projet d’exécution est imminente, l'autorité compétente
 peut également interdire tous travaux d'entretien ayant pour effet d'augmenter
 la valeur de l'immeuble ou de justifier une indemnité.
-
-721.1
-- 11 -
 
 Section 6: Entretien des cours d’eau
 Art. 39
@@ -555,6 +570,9 @@ b) s'ils sont conformes au plan d’aménagement des cours d’eau;
 c) s'ils respectent l’ordre de priorité établi par le canton d'entente avec les
 communes.
 
+721.1
+- 12 -
+
 Section 7: Cas particuliers
 Art. 41
 Mesures provisoires et cas de faible importance
@@ -570,18 +588,14 @@ Les mesures décidées en procédure simplifiée ne doivent pas porter préjudic
 aux solutions définitives.
 4
 Les détails sont réglés dans l'ordonnance.
-
-721.1
-- 12 5
-
-Le délai de l’enquête publique est de 20 jours. 2
+5
+Le délai de l’enquête publique est de 20 jours. 3
+6
 Après l’adoption des mesures provisoires par le Conseil d’Etat, le requérant
 engage la procédure ordinaire des articles 25ss.
 7
 La procédure simplifiée peut également être appliquée pour les cas de faible
 importance.
-6
-
 Art. 42
 Mesures urgentes
 1
@@ -610,7 +624,13 @@ Aménagement
 1
 Pour les cours d’eau communaux, après déduction d’éventuelles contributions de tiers:
 a) le canton participe à l’aménagement des cours d’eau par une subvention
-comprise entre 65 pour cent et 85 pour cent des coûts reconnus. La subvention cantonale comprend les contributions reçues de la Confédération;
+comprise entre 65 pour cent et 85 pour cent des coûts reconnus. La subven3
+
+Nouvelle teneur selon ch. I de la modification du 12 nov. 2009, en vigueur depuis le
+1 er janv. 2010 (BO No 1/2010)
+
+721.1
+- 13 tion cantonale comprend les contributions reçues de la Confédération;
 b) la subvention cantonale dépend de la nature des aménagements et de leur
 intérêt pour les collectivités publiques concernées. Les conditions d’octroi
 des subventions, les critères visant à établir la priorité des projets et leur
@@ -622,13 +642,7 @@ d) la subvention cantonale peut être octroyée sous forme forfaitaire.
 2
 Pour les cours d’eau cantonaux, après déduction des participations de la
 Confédération et d’éventuelles contributions de tiers:
-a) les communes participent à l’aménagement des cours d’eau par une contri2
-
-Nouvelle teneur selon ch. I de la modification du 12 nov. 2009, en vigueur depuis le
-1 er janv. 2010 (BO No 1/2010)
-
-721.1
-- 13 bution de 20 pour cent des coûts restants reconnus, mais au maximum de 5
+a) les communes participent à l’aménagement des cours d’eau par une contribution de 20 pour cent des coûts restants reconnus, mais au maximum de 5
 pour cent des coûts totaux reconnus;
 b) le canton peut prendre à sa charge tout ou partie de la participation des
 communes si celle-ci compromet leur situation financière.
@@ -666,7 +680,10 @@ recherches à caractère fondamental ou appliqué, sont à la charge du canton.
 2
 Après déduction d’éventuelles participations de tiers, les communes qui en
 retirent un intérêt particulier peuvent être appelées à participer aux frais jusqu’à concurrence de 20 pour cent.
-3
+
+721.1
+- 14 3
+
 Les mesures passives au sens de l'article 24 sont financées selon la législation spécifique.
 Art. 48
 Contribution de tiers
@@ -677,9 +694,7 @@ pour l'aménagement, l'entretien, ainsi que les études et travaux d'intérêt g
 La loi concernant la perception des contributions des propriétaires fonciers
 aux frais d’équipement et aux frais d’autres ouvrages publics est applicable
 par analogie.
-
-721.1
-- 14 Art. 49
+Art. 49
 Indemnité pour mesures d’aménagement des cours d’eau
 1
 Une pleine indemnité est accordée lorsque des mesures d’aménagement des
@@ -723,7 +738,9 @@ Exécution par substitution
 1
 Si les autorités compétentes ne remplissent pas leurs obligations en matière
 de cours d’eau, le Conseil d'Etat ordonne toutes les mesures nécessaires et leur
-fixe un délai convenable pour exécuter leurs tâches après les avoir entendues.
+
+721.1
+- 15 fixe un délai convenable pour exécuter leurs tâches après les avoir entendues.
 2
 En cas d’inexécution dans le délai imparti, le Conseil d’Etat a notamment les
 compétences suivantes:
@@ -733,13 +750,9 @@ et la menace d’exécution par substitution en cas d’inexécution;
 c) il fait exécuter les travaux aux frais de l'autorité défaillante en cas d'inexécution de la décision dans le délai imparti. Les dispositions relatives à la
 répartition des frais sont applicables par analogie. L'autorité défaillante
 supporte les frais supplémentaires causés par la négligence dans l'obligation d'aménager les cours d’eau et par l'intervention relevant de l'obligation
-
-721.1
-- 15 3
-
 de surveillance.
+3
 En cas d’urgence, les mesures ordonnées sont immédiatement exécutoires.
-
 Art. 53
 Mesures particulières de la police des eaux
 Il incombe en particulier aux autorités compétentes:
@@ -775,20 +788,19 @@ de police des eaux adapte, si nécessaire, la décision de rétablissement de
 l'état antérieur et fixe, le cas échéant, un nouveau délai;
 c) en cas de refus de l'approbation ou lorsque la demande de régularisation est
 retirée, l'autorité de police des eaux fixe un nouveau délai convenable pour
-le rétablissement de l'état antérieur.
-4
+
+721.1
+- 16 le rétablissement de l'état antérieur.
 L'autorité de police des eaux exécute ou fait exécuter par un tiers, aux frais
 du responsable des interventions ou travaux illicites, les mesures de rétablissement de l'état antérieur ayant force exécutoire lorsque ces mesures n’ont pas
 été exécutées dans le délai imparti.
+4
 
 Section 10: Dispositions diverses
 Art. 55
 Constructions dans l’emprise des cours d’eau
 Toute demande d’autorisation de construire portant sur une construction ou
-une installation sise dans l’emprise des cours d’eau doit faire l’objet d’un pré-
-
-721.1
-- 16 avis motivé du service chargé des cours d’eau.
+une installation sise dans l’emprise des cours d’eau doit faire l’objet d’un préavis motivé du service chargé des cours d’eau.
 Art. 56
 Extraction de graviers dans les cours d’eau
 1
@@ -826,19 +838,20 @@ Si des dommages sont causés, les auteurs sont solidairement responsables.
 Art. 58
 Hypothèque légale directe
 Pour garantir les créances découlant de l'aménagement et de l’entretien des
-cours d’eau ainsi que toutes les autres mesures, l'Etat et les communes disposent d'une hypothèque légale directe, valable sans inscription au Registre foncier.
+cours d’eau ainsi que toutes les autres mesures, l'Etat et les communes dispo-
+
+721.1
+- 17 sent d'une hypot hèque légale directe, valable sans inscription au Registre foncier.
 Art. 59
 Voies de droit
 Les décisions prises en application de la présente loi sont soumises aux dispositions de la loi sur la procédure et la juridiction administratives.
 Art. 60
-Actes punissables et sanctions pénales
+Actes p unissables et sanctions pénales
 1
 Est puni par l'autorité compétente d'une amende de 1’000 à 100'000 francs:
 a) celui qui en tant que responsable (notamment concessionnaire, bénéficiaire
 d’une autorisation, responsable du projet, maître d'ouvrage, ingénieur, chef
-
-721.1
-- 17 de chantier, entrepreneur) exécute ou fait exécuter des travaux sans être au
+de chantier, entrepreneur) exécute ou fait exécuter des travaux sans être au
 bénéfice d'une approbation, concession ou autorisation en force, ne respecte pas les conditions et charges liées à l’approbation, à la concession ou
 à l'autorisation octroyée, requiert une approbation, une concession ou une
 autorisation sur la base d’informations inexactes, ne se soumet pas à des
@@ -877,6 +890,9 @@ La prescription absolue intervient après dix ans.
 La prescription relative à la remise en état des lieux intervient après dix ans.
 La prescription absolue est de 30 ans dès l'achèvement des travaux.
 
+721.1
+- 18 -
+
 Section 11: Dispositions finales
 Art. 62
 Exécution
@@ -888,9 +904,7 @@ a) une ordonnance sur l'aménagement des cours d’eau portant notamment sur
 les objets suivants: les cours d’eau assujettis, la délégation des tâches, le
 contenu du projet d’exécution, la répartition financière des projets, les critères de participation des communes, le subventionnement;
 b) toutes les autres dispositions nécessaires à l'exécution de la présente loi.
-
-721.1
-- 18 Art. 63
+Art. 63
 Abrogation
 La présente loi abroge toutes les dispositions qui lui sont contraires et notamment la loi sur les cours d'eau du 6 juillet 1932.
 Art. 64
@@ -912,12 +926,12 @@ Disposition finale
 1
 La présente loi est soumise au référendum facultatif.
 2
-Le Conseil d'Etat fixe la date de son entrée en vigueur. 3
+Le Conseil d'Etat fixe la date de son entrée en vigueur. 4
 Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 15
 mars 2007.
 Le président du Grand Conseil: Albert Bétrisey
 Le chef du Service parlementaire: Claude Bumann
 
-3
+4
 
 Entrée en vigueur le 1 er janv. 2008 selon l’arrêté du 5 déc. 2007 (RO/VS 2007, 519)
