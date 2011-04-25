@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "725.1"
 title: "Strassengesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/94664/fr"
+version: "2011-04-26"
+source: "https://www.lexfind.ch/tolv/94666/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18764"
 format: "pdf"
 ---
@@ -2245,6 +2245,17 @@ de recours au Conseil d'Etat.
 Les autorisations délivrées par les communes contrairement aux dispositions
 de la présente loi peuvent être annulées par le Conseil d'Etat sur demande du
 département compétent ou sur recours de tout intéressé.
+Art. 230bis10 Coordination des procédures
+1
+Lorsqu’un projet implique plusieurs autorisations relevant d’autorités distinctes, les décisions spéciales sont recueillies simultanément dans un délai de
+60 jours et intégrées dans une décision globale rendue par l’autorité cantonale
+de la procédure décisive, contre laquelle une seule voie de recours est ouverte.
+2
+En cas de contradictions et à défaut de conciliation, les décisions sont notifiées séparément, mais de manière simultanée.
+3
+Une telle notification a également lieu, quand une attraction de compétences
+n’est pas réalisable, notamment quand la décision de la procédure décisive est
+communale.
 Art. 2312 Police de la route
 Les agents assermentés de la police cantonale et communale et les cantonniers,
 par voie de service, dénoncent les infractions aux dispositions de la présente
@@ -2269,8 +2280,13 @@ entendues.
 5
 La pose et l'entretien de ces panneaux incombent à ceux qui ont la charge d'entretien de ces voies publiques. A défaut d'entente, le département compétent
 décide.
-Art. 2332 Recours
-1
+Art. 2332
+
+Recours
+
+725.1
+- 46 1
+
 Tout particulier et toute collectivité intéressés peuvent recourir au Conseil
 d'Etat contre les décisions prises par les communes ou le département compétent en application de la présente loi.
 2
@@ -2282,10 +2298,7 @@ Art. 234 Mesures
 Lorsque des communes ou des particuliers ne donnent pas suite aux décisions
 qui leur sont notifiées en vertu de la présente loi et de ses dispositions d'exécution, l'autorité de surveillance prend toute mesure utile en lieu et place et aux
 frais des contrevenants.
-
-725.1
-- 46 2
-
+2
 S'il y a péril en la demeure, les décisions prises sont immédiatement exécutoires; dans le cas contraire, elles ne le deviennent qu'après écoulement du délai de
 recours.
 3
@@ -2326,7 +2339,9 @@ L'autorité de surveillance désignée par l'article 229 est compétente pour pr
 En cas de carence de l'autorité communale, le département compétent se substituera à elle.
 3
 La procédure de réclamation et de recours est réglée par la législation spéciale.
-Art. 2372 Prescription
+
+725.1
+- 47 Art. 2372 Prescription
 1
 Les contraventions et les peines se prescrivent par trois ans dès connaissance
 de l'infraction.
@@ -2336,7 +2351,7 @@ Art. 2382
 Abrogé.
 
 725.1
-- 47 Art. 2392 Dommages
+- 48 Art. 2392 Dommages
 1
 Les dommages sont fixés, au besoin après expertise, par l'autorité compétente
 pour statuer sur la contravention.
@@ -2388,7 +2403,7 @@ L'organe d'instruction peut exiger des piquetages, profils, maquettes, etc.,
 précisant l'étendue des droits à exproprier.
 
 725.1
-- 48 4
+- 49 4
 
 A l'issue de l'enquête publique, le Conseil d'Etat statue sur la demande
 d'expropriation et sur les oppositions. Il décide en même temps de l'étendue
@@ -2439,10 +2454,10 @@ Le président du Grand Conseil: A. Copt
 Les secrétaires: H. Parchet, W. Perrig
 
 725.1
-- 49 -
+- 50 -
 
 725.1
-- 50 Intitulé et modifications
+- 51 Intitulé et modifications
 
 Publication
 
@@ -2490,6 +2505,10 @@ BO No 13/2009
 Modification du 16 juin 2010: n.: art. 111bis;
 n.t.: art. 16, 17, 80, 87, 111, 112, 200
 BO No 28/2010
+10
+Modification du 18 novembre 2010; n.: art.
+230bis
+BO No 48/2010
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Entrée en
@@ -2507,3 +2526,4 @@ Vigueur
 1.1.2010
 1.1.2011
 1.1.2011
+26.4.2011
