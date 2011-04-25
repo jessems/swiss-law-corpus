@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.1"
 title: "Gesetz über den Wasserbau"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/94071/de"
+version: "2011-04-26"
+source: "https://www.lexfind.ch/tolv/94072/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18681"
 format: "pdf"
 ---
@@ -485,13 +485,25 @@ Die Genehmigung des Ausführungsprojekts umfasst die Erklärung des öffentliche
 Ausführung des Werkes benötigten dinglichen Rechte an Grundstücken sowie
 der aus dem Grundeigentum hervorgehenden Nachbarrechte, ferner der persönlichen Rechte von Mietern und Pächtern. Darüber hinaus ist das kantonale
 Enteignungs gesetz anwendbar.
+
+721.1
+- 11 Art. 35bis2 Verfahrenskoordination
+1
+Wenn ein Projekt mehrere Bewilligungen von unterschiedlichen Behörden
+erfordert, werden die einzelnen Entscheide gleichzeitig innert 60 Tagen eingeholt und zu einem Gesamtentscheid zusammengefasst, welcher von der
+kantonalen zuständigen Behörde im massgeblichen Verfahren gefällt wird und
+gegen welchen es nur einen Beschwerdeweg gibt.
+2
+Bei Widersprüchen und wenn keine Einigung erfolgt, werden die Entscheide
+separat, aber gleichzeitig eröffnet.
+3
+Zu einer separaten Eröffnung kommt es auch, wenn eine Konzentration der
+Kompetenzen nicht realisierbar ist, namentlich wenn das massgebliche Verfahren auf Gemeindeebene entschieden wird.
 Art. 36
 Rechtskraft des Ausführungsprojektes
 1
 Das Departement bringt durch Veröffentlichung im Amtsblatt der Öffentlichkeit zur Kenntnis, dass der Genehmigungsentscheid des Ausführungsprojekts rechtskräftig geworden ist. In dieser Mitteilung ist der Zeitpunkt des
-
-721.1
-- 11 Eintritts der Rechtskraft des Ausführungsprojektes anzugeben.
+Eintritts der Rechtskraft des Ausführungsprojektes anzugeben.
 2
 Das rechtskräftige Ausführungsprojekt wird zudem in der oder den Standortgemeinde(n) aufgelegt, wo jeder Interessierte Einsicht nehmen kann.
 Art. 37
@@ -518,7 +530,13 @@ Die Gewässer und die Hochwasserschutzbauten müssen unterhalten werden,
 um das erforderliche Schutzniveau sicherzustellen.
 2
 Dem Unterhalt der Gewässer dienen alle Massnahmen zur Erhaltung der
-Funktion der Hochwasserschutzbauten und zur Sicherstellung eines dynamischen und natürlichen Abflusses unter Berücksichtigung der Sicherheits- und
+Funktion der Hochwasserschutzbauten und zur Sicherstellung eines dynami2
+
+Eingefügt durch Art. 57 Bst. d des Gesetzes über den Umweltschutz (kUSG) vom
+18. Nov. 2010, in Kraft seit dem 26. April 2011 (Abl. Nr. 48/2010 und 17/2011)
+
+721.1
+- 12 schen und natürlichen Abflusses unter Berücksichtigung der Sicherheits- und
 Umweltanforderungen.
 3
 Der Unterhalt der Gewässer umfasst namentlich:
@@ -539,9 +557,7 @@ unter Vorbehalt der notwendigen Spezialbewilligungen und der geltenden
 Richtlinien.
 2
 Wenn vom Staat ein Beitrag erwartet wird, müssen die Unterhaltsarbeiten
-
-721.1
-- 12 vorgängig dem Departement schriftlich mitgeteilt werden.
+vorgängig dem Departement schriftlich mitgeteilt werden.
 3
 Innerhalb von 30 Tagen ab Ankündigung der Unterhaltsarbeiten wird deren
 Ausführung vom Departement bewilligt, wenn sie:
@@ -567,10 +583,16 @@ Die im vereinfachten Verfahren beschlossenen Massnahmen dürfen die definitiven 
 4
 Die Einzelheiten werden in der Verordnung geregelt.
 5
-Die Frist der öffentlichen Auflage beträgt 20 Tage. 2
+Die Frist der öffentlichen Auflage beträgt 20 Tage. 3
 6
 Nach Annahme der provisorischen Massnahmen durch den Staatsrat wird
-vom Gesuchsteller das ordentliche Verfahren gemäss Artikel 25 ff. eingeleitet.
+3
+
+Fassung gemäss Ziff. I der Änderung vom 12. Nov. 2009, in Kraft seit dem 1. Jan.
+2010 (Abl. Nr. 1/2010)
+
+721.1
+- 13 vom Gesuchsteller das ordentliche Verfahren gemäss Artikel 25 ff. eingeleitet.
 7
 Das vereinfachte Verfahren kann auch in Fällen von geringer Bedeutung
 angewendet werden.
@@ -590,13 +612,7 @@ Bundesbeiträge und Umsetzung
 Der Kanton unternimmt die nötigen Schritte zur Erlangung von Bundesbeiträgen für Wasserbauprojekte, die entweder in Form von Verfügungen oder
 im Rahmen von Programmvereinbarungen gewährt werden.
 2
-Die Umsetzung der mit dem Bund vereinbarten Massnahmen bildet Gegens2
-
-Fassung gemäss Ziff. I der Änderung vom 12. Nov. 2009, in Kraft seit dem 1. Jan.
-2010 (Abl. Nr. 1/2010)
-
-721.1
-- 13 tand eines Ausführungsprogramms.
+Die Umsetzung der mit dem Bund vereinbarten Massnahmen bildet Gegenstand eines Ausführungsprogramms.
 3
 Die Modalitäten werden in der Verordnung festgelegt.
 
@@ -620,7 +636,10 @@ a) beteiligen sich die Gemeinden mit einem Beitrag von 20 Prozent der anerkannte
 Kosten;
 b) kann der Kanton die Gemeindebeiträge ganz oder teilweise übernehmen,
 falls diese die Finanzlage der Gemeinden gefährden würden.
-3
+
+721.1
+- 14 3
+
 Die Verteilung der kommunalen Beiträge und der Beteiligungen Dritter erfolgt insbesondere aufgrund des Nutzniesser- und Verursacherprinzips. Die
 Modalitäten werden in der Verordnung festgelegt.
 4
@@ -637,14 +656,10 @@ a) beteiligt sich der Kanton mit einer Subvention von 30 Prozent bis 50 Prozent 
 Interesses der betroffenen öffentlichen Gemeinwesen. Die Modalitäten für
 die Berechnung der Subventionierung werden in der Verordnung festgelegt;
 b) beteiligen sich die Gemeinden mit einem Beitrag von 30 Prozent am Unterhalt der auf ihrem Gebiet befindlichen kantonalen Gewässer.
-
-721.1
-- 14 2
-
+2
 Die kantonale Subvention kann in Form einer Pauschale erteilt werden.
-Die Kosten für den Unterhalt privater Gewässer gehen unter Vorbehalt anderer Bestimmungen zulasten der Eigentümer.
 3
-
+Die Kosten für den Unterhalt privater Gewässer gehen unter Vorbehalt anderer Bestimmungen zulasten der Eigentümer.
 Art. 47
 Studien und Arbeiten von allgemeinem Interesse
 1
@@ -668,7 +683,10 @@ Art. 49
 Entschädigung für wasserbauliche Massnahmen
 1
 Eine volle Entschädigung wird gewährt, wenn die wasserbaulichen Massnahmen die Eigentumsrechte in einer Weise einschränken, die einer Enteignung gleichkommt.
-2
+
+721.1
+- 15 2
+
 Für zusätzliche Schäden, die durch Wasserbaumassnahmen verursacht werden, wird eine Entschädigung gewährt.
 3
 Die Entschädigung geht zulasten der Gemeinwesen, denen der Wasserbau
@@ -687,9 +705,7 @@ Die Wasserbaupolizei auf den übrigen Wasserläufen obliegt den Gemeinden.
 4
 Das Departement hat hinsichtlich des Wasserbaus und Unterhalts eine beratende Funktion, dient als Vermittler zwischen den Gemeinden und stellt die
 Koordination bei dringenden Arbeiten sicher.
-
-721.1
-- 15 Art. 51
+Art. 51
 Kontrolle der Gewässer
 1
 Die im Sinne von Artikel 6 zuständige Behörde kontrolliert den Zustand der
@@ -719,7 +735,9 @@ Wasserbaupflicht und durch das Eingreifen aufgrund der Aufsichtspflicht
 entstanden sind.
 3
 In Notfällen sind die angeordneten Massnahmen unverzüglich vollstreckbar.
-Art. 53
+
+721.1
+- 16 Art. 53
 Sondermassnahmen der Wasserbaupolizei
 Die zuständigen Behörden haben namentlich:
 a) den gesetzeskonformen Zustand wiederherzustellen, wenn Bauarbeiten
@@ -736,10 +754,7 @@ für die Wiederherstellung des rechtmässigen Zustandes unter Androhung der
 Ersatzvornahme. Die Einstellung der Arbeiten ist unverzüglich vollstreckbar.
 2
 Die Wiederherstellungsverfügung muss die folgenden Elemente enthalten:
-a) die genaue Bezeichnung der Massnahme, die der Pflichtige zur Herbeifüh-
-
-721.1
-- 16 rung des rechtmässigen Zustandes zu treffen hat;
+a) die genaue Bezeichnung der Massnahme, die der Pflichtige zur Herbeiführung des rechtmässigen Zustandes zu treffen hat;
 b) die Angabe der Frist, innert welcher die verfügte Massnahme auszuführen
 ist;
 c) die Androhung der Ersatzvornahme für den Fall der nicht rechtzeitigen
@@ -763,6 +778,9 @@ Die Wasserbaupolizei lässt selbst oder durch einen Dritten, auf Kosten des
 für die widerrechtlichen Eingriffe oder Arbeiten Verantwortlichen, die vollstreckbaren Massnahmen zur Wiederherstellung des rechtmässigen Zustandes
 ausführen, wenn diese Massnahmen nicht innerhalb der gesetzten Frist ausgeführt werden.
 
+721.1
+- 17 -
+
 10. Abschnitt: Verschiedene Bestimmungen
 Art. 55
 Bauten im Bereich der Gewässer
@@ -782,10 +800,7 @@ vom Staatsrat festgesetzt; die Gemeinden bestimmen die Höhe der Gebühren
 für die anderen Gewässer.
 3
 Falls die Gefahr besteht, dass die Geschiebebilanz durch die Kiesentnahme
-gestört wird oder falls gegen Bestimmungen des Gewässer- oder Naturschutzes verstossen wird, kann die Bewilligung oder die Konzession von der zu-
-
-721.1
-- 17 ständigen Behörde widerrufen oder eingeschränkt werden.
+gestört wird oder falls gegen Bestimmungen des Gewässer- oder Naturschutzes verstossen wird, kann die Bewilligung oder die Konzession von der zuständigen Behörde widerrufen oder eingeschränkt werden.
 4
 Nach Ablauf der Konzession oder der Bewilligung muss die Wiederherstellung gemäss dem Plan für die Wiederherstellung des früheren Zustandes erfolgen. Der zur Kiesentnahme Berechtigte muss namentlich auf seine Kosten
 die Anlagen zur Kiesentnahme entfernen. Im Falle der Erteilung einer Konzession oder einer Bewilligung kann eine Kaution zur Gewährleistung der
@@ -805,7 +820,9 @@ Art. 58
 Gesetzliches Grundpfandrecht
 Der Staat und die Gemeinden verfügen zur Sicherung ihrer Forderungen aus
 dem Wasserbau und dem Gewässerunterhalt sowie für alle anderen Massnahmen über ein gesetzliches Pfandrecht, das zu seiner Gültigkeit keiner Eintragung in das Grundbuch bedarf.
-Art. 59
+
+721.1
+- 18 Art. 59
 Rechtsmittel
 Die in Anwendung dieses Gesetzes getroffenen Entscheide unterliegen den
 Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
@@ -824,9 +841,7 @@ c) wer in irgendeiner anderen Weise gegen das Gesetz oder dessen Ausführungsbes
 In schweren Fällen, namentlich bei der Realisierung eines Ausführungsprojektes trotz verweigerter Genehmigung, bei Verletzung der Vorschriften aus
 Habgier oder im Wiederholungsfall kann die Busse bis auf 200’000 Franken
 erhöht werden. Ausserdem sind widerrechtliche Gewinne gemäss Artikel 59
-
-721.1
-- 18 des Schweizerischen Strafgesetzbuches einzuziehen.
+des Schweizerischen Strafgesetzbuches einzuziehen.
 3
 Darüber hinaus wird eine Busse von mindestens 10'000 Franken gegenüber
 demjenigen aus gesprochen, der Bauarbeiten fortsetzt, den Betrieb weiterführt
@@ -855,6 +870,9 @@ Die absolute Verjährung tritt nach zehn Jahren ein.
 Die Verjährung betreffend die Wiederherstellung des rechtmässigen Zustandes beträgt zehn Jahre. Die absolute Verjährung erfolgt nach 30 Jahren ab
 Beendigung der Arbeiten.
 
+721.1
+- 19 -
+
 11. Abschnitt: Schlussbestimmungen
 Art. 62
 Vollzug
@@ -877,10 +895,7 @@ Die Ausführungsprojekte, die vor Inkrafttreten des vorliegenden Gesetzes
 öffentlich aufgelegt wurden, werden nach dem bisherigen Recht genehmigt
 und ausgeführt.
 2
-Das Kriterium der Finanzkraft der Gemeinden für die Berechnung des Sub-
-
-721.1
-- 19 ventionierungssatzes und für die finanzielle Beteiligung der Gemeinden wird
+Das Kriterium der Finanzkraft der Gemeinden für die Berechnung des Subventionierungssatzes und für die finanzielle Beteiligung der Gemeinden wird
 bis zum Inkrafttreten des Gesetzes über den Finanzausgleich beibehalten.
 3
 Das Verfahren betreffend die unter Artikel 16 ff. definierten Gefahrenzonen
@@ -893,12 +908,12 @@ Art. 65 Schlussbestimmung
 1
 Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 2
-Der Staatsrat bestimmt das Datum seines Inkrafttretens.3
+Der Staatsrat bestimmt das Datum seines Inkrafttretens.4
 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 15. März
 2007.
 Der Präsident des Grossen Rates: Albert Bétrisey
 Der Chef des Parlamentsdienstes: Claude Bumann
 
-3
+4
 
 Inkrafttreten am 1. Jan. 2008 gemäss Beschluss vom 5. Dez. 2007 (GS/VS 2007, 529)
