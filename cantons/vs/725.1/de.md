@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "725.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/94664/de"
+version: "2011-04-26"
+source: "https://www.lexfind.ch/tolv/94666/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18764"
 format: "pdf"
 ---
@@ -2224,6 +2224,18 @@ Kommt eine Gemeinde ihren Verpflichtungen nicht nach, so kann das zuständige De
 erforderlichen Massnahmen anordnen und sie nötigenfalls selbst ergreifen.
 4
 Die seitens der Gemeinden im Widerspruch zum vorliegenden Gesetz erteilten Bewilligungen können vom Staatsrat auf Ersuchen des zuständigen Departementes sowie auf Beschwerde jedes Betroffenen aufgehoben werden.
+Art. 230bis10 Verfahrenskoordination
+1
+Wenn ein Projekt mehrere Bewilligungen von unterschiedlichen Behörden
+erfordert, werden die einzelnen Entscheide gleichzeitig innert 60 Tagen eingeholt und zu einem Gesamtentscheid zusammengefasst, welcher von der
+zuständigen kantonalen Behörde im massgeblichen Verfahren gefällt wird und
+gegen welchen es nur einen Beschwerdeweg gibt.
+2
+Bei Widersprüchen und wenn keine Einigung erfolgt, werden die Entscheide
+separat, aber gleichzeitig eröffnet.
+3
+Zu einer separaten Eröffnung kommt es auch, wenn eine Konzentration der
+Kompetenzen nicht realisierbar ist, namentlich wenn das massgebliche Verfahren auf Gemeindeebene entschieden wird.
 Art. 2312 Strassenbaupolizei
 Die vereidigten Kantons- und Gemeindepolizisten und die Strassenwärter
 haben auf dem Dienstwege bei Verstössen gegen das vorliegende Gesetz
@@ -2244,7 +2256,9 @@ Baudepartementes instand zu halten.
 4
 Die Aufstellung von Signaltafeln an Einmündungen der für Motorfahrzeugverkehr nicht geöffneten öffentlichen Verkehrswege hat nach den Weisungen
 des vorgenannten Departementes zu erfolgen. Die betroffenen Gemeinden
-sind zuvor anzuhören.
+
+725.1
+- 49 sind zuvor anzuhören.
 5
 Das Aufstellen und der Unterhalt dieser Tafeln obliegt den Organen, denen
 der Unterhalt dieser Verkehrswege anvertraut ist. Kommt keine Einigung zustande, so entscheidet das zuständige Departement.
@@ -2255,9 +2269,6 @@ Massgabe des vorliegenden Gesetzes gegen Verfügungen der Gemeinden oder
 des zuständigen Departementes an den Staatsrat rekurrieren.
 2
 Aufgehoben.
-
-725.1
-- 49 -
 
 2. Kapitel Widerhandlungen
 Art. 234 Massnahmen
@@ -2293,7 +2304,9 @@ Die Bestimmungen des Strafgesetzes bleiben vorbehalten.
 Der Staat und die beteiligten Gemeinden haben im Strafverfahren die Rechte
 einer Partei und können sich im Haupt- und im Rechtsmittelverfahren durch
 ihre Organe vertreten lassen.
-Art. 2362 Ahndungsorgane
+
+725.1
+- 50 Art. 2362 Ahndungsorgane
 1
 Die im Artikel 229 bezeichnete Aufsichtsbehörde ist zur Verhängung von
 Sanktionen zuständig, sofern diese nicht in den Kompetenzbereich des Strafrichters fallen.
@@ -2304,12 +2317,8 @@ Das Einsprache- und Berufungsverfahren richtet sich nach der Spezialgesetzgebung
 Art. 2372 Verjährung
 1
 Widerhandlungen und Strafen verjähren in drei Jahren seit Erkennbarkeit.
-
-725.1
-- 50 2
-
+2
 Die absolute Verjährung tritt nach fünf Jahren ein.
-
 Art. 2382
 Aufgehoben.
 Art. 2392 Schäden
@@ -2339,7 +2348,10 @@ Aufgehoben.
 5. Titel: Übergangs- und Schlussbestimmungen
 Art. 2442 Ingenieur- und Technikerberufe
 Bis zur Reglementierung der Berufe der Ingenieure und Architekten sind die
-Aufträge zur Erstellung der Strassenprojekte und Bebauungspläne nur diplomierten Architekten und Architekten HTL, Geometern, diplomierten Ingenieuren und Ingenieur-Technikern HTL zu erteilen, die im Besitze eines
+Aufträge zur Erstellung der Strassenprojekte und Bebauungspläne nur diplomierten Architekten und Architekten HTL, Geometern, diplomierten Ingeni-
+
+725.1
+- 51 euren und Ingenieur-Technikern HTL zu erteilen, die im Besitze eines
 schweizerischen oder eines gleichwertigen ausländischen Diploms sind.
 Art. 2452 Aufhebung und Änderung bisherigen Rechts
 Alle gesetzlichen Bestimmungen, die im Widerspruch zu diesem Gesetz stehen, werden aufgehoben, namentlich:
@@ -2350,10 +2362,7 @@ ist beim Staatsrat ein begründetes Gesuch einzureichen, der das zuständige
 Instruktionsorgan bezeichnet.
 2
 Dem Enteignungsgesuch sind beizulegen:
-a) ein Erläuterungsbericht über Art, Zweck und Nutzung des geplanten Wer-
-
-725.1
-- 51 kes;
+a) ein Erläuterungsbericht über Art, Zweck und Nutzung des geplanten Werkes;
 b) die Pläne, aus denen Umfang und Lage des Werkes ersichtlich sind;
 c) der Landerwerbsplan, aus dem hervorgeht, welche Grundstücke vom Enteigner beansprucht werden;
 d) die Liste der Grundeigentümer, der Dienstbarkeitsberechtigten und der
@@ -2373,8 +2382,7 @@ Beschlusses bilden.
 Der Enteignungsbeschluss des Staatsrates kann innert 30 Tagen seit der Eröffnung mit Verwaltungsgerichtsbeschwerde ans Kantonsgericht weitergezogen werden.»
 b) Artikel 29 des Gesetzes vom 24. Juni 1980 über die Geschäftsführung und
 den Finanzhaushalt des Kantons und deren Kontrolle wird wie folgt abgeändert:
-1
-« Soweit Ausgaben ohne gesetzliche Grundlage gemäss Artikel 3 dieses Gesetzes nicht der Volksabstimmung unterliegen, werden sie vom Grossen Rat
+«1 Soweit Ausgaben ohne gesetzliche Grundlage gemäss Artikel 3 dieses Gesetzes nicht der Volksabstimmung unterliegen, werden sie vom Grossen Rat
 beschlossen und mit dem Voranschlag genehmigt.
 2
 Die aufgrund von Gesetzesbestimmungen an den Staatsrat delegierte Ausgabenkompetenz für einen Objektkredit wird einheitlich auf einen Betrag von
@@ -2383,7 +2391,9 @@ c) Artikel 53, Absatz 2, Litera c des vorgenannten Gesetzes wird aufgehoben.
 Art. 2462 Vollziehende Behörde
 1
 Der Staatsrat ist mit dem Vollzug des vorliegenden Gesetzes beauftragt. Er
-erlässt zu diesem Zweck die notwendigen Verordnungen und Reglemente.
+
+725.1
+- 52 erlässt zu diesem Zweck die notwendigen Verordnungen und Reglemente.
 2
 Er kann namentlich die technischen Vorschriften in diesem Gesetz abändern
 oder anpassen.
@@ -2397,10 +2407,7 @@ Enteignungsverfahren, die vor dem Inkrafttreten der Gesetzesrevision vom
 2. Oktober 1991 hängig gewesen sind, werden nach bisherigem Recht zu Ende
 geführt.
 3
-Enteignungsrechte, welche mehr als fünf Jahre vor Inkrafttreten der Gesetzesrevision vom 2. Oktober 1991 verliehen wurden und für welche das Schat-
-
-725.1
-- 52 zungsverfahren nicht eingeleitet und fortgesetzt worden ist, sind verwirkt.
+Enteignungsrechte, welche mehr als fünf Jahre vor Inkrafttreten der Gesetzesrevision vom 2. Oktober 1991 verliehen wurden und für welche das Schatzungsverfahren nicht eingeleitet und fortgesetzt worden ist, sind verwirkt.
 4
 Dekrete und Beschlüsse betreffend den Neubau, die Korrektion und den
 Ausbau klassierter Verkehrswege bleiben in Kraft, solange sie rechtsgültig
@@ -2462,6 +2469,10 @@ Abl. Nr. 28/2010
 
 1.1.2011
 
+Abl. Nr. 48/2010
+
+26.4.2011
+
 1
 
 Grundeigentümerbeitragsdekret vom 15. November 1988: a.: Art.72-75, 77-79
@@ -2497,4 +2508,7 @@ G über den öffentlichen Verkehr vom 28. September 1998: n.W.: Art. 128, 136
 9
 Änderung vom 16. Juni 2010: n.: Art. 111bis;
 n.W.: Art. 16, 17, 80, 87, 111, 112, 200
+10
+Änderung vom 18. November 2011: n.: Art.
+230bis
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
