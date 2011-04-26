@@ -4,8 +4,8 @@ sr: "0.211.212.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546"
 title: "Convenzione del 1<sup>o</sup> giugno 1970 sul riconoscimento dei divorzi e delle separazioni"
 lang: "it"
-version: "2004-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546/20041102/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1546_1546_1546-20041102-it-pdf-a.pdf"
+version: "2011-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546/20110427/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1546_1546_1546-20110427-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 4 marzo 19762
 Istrumento di ratificazione depositato dalla Svizzera il 18 maggio 1976
 Entrata in vigore per la Svizzera il 17 luglio 1976
 
-(Stato 15 febbraio 2005)
+(Stato 27 aprile 2011)
 
 Gli Stati firmatari della presente Convenzione,
 Desiderosi di agevolare il riconoscimento dei divorzi e delle separazioni acquisiti sui
@@ -32,11 +32,14 @@ La presente Convenzione si applica al riconoscimento, in uno Stato contraente, d
 divorzi e delle separazioni acquisiti in un altro Stato contraente per effetto di un
 procedimento giudiziario o di un’altra procedura ufficialmente riconosciuta in quest’ultimo Stato, e che vi hanno efficacia legale.
 La Convenzione non concerne le disposizioni relative alla colpa, né i provvedimenti
-o le condanne accessori pronunciati nella decisione di divorzio o di separazione, segnatamente le condanne di ordine pecuniario o le disposizioni circa l’assegnazione
+o le condanne accessori pronunciati nella decisione di divorzio o di separazione,
+segnatamente le condanne di ordine pecuniario o le disposizioni circa l’assegnazione
 dei figli.
 Art. 2
 I suddetti divorzi e separazioni sono riconosciuti in qualsiasi altro Stato contraente,
-riservate le altre disposizioni della presente Convenzione, se, al momento della domanda nello Stato del divorzio o della separazione (detto qui di seguito «Stato d’origine»):
+riservate le altre disposizioni della presente Convenzione, se, al momento della
+domanda nello Stato del divorzio o della separazione (detto qui di seguito «Stato
+d’origine»):
 1.
 
 il convenuto vi aveva la propria dimora abituale; o
@@ -92,11 +95,13 @@ Se vi è stata una domanda riconvenzionale, il divorzio o la separazione pronunc
 in base alla domanda principale o alla domanda riconvenzionale sono riconosciuti se
 soddisfano alle condizioni di cui agli articoli 2 o 3.
 Art. 5
-Qualora una separazione corrispondente alle disposizioni della presente Convenzione sia stata convertita in divorzio nello Stato d’origine, il riconoscimento del divorzio non può essere negato adducendo che le condizioni previste negli articoli 2 o
-3 non erano più adempiute al momento della domanda di divorzio.
+Qualora una separazione corrispondente alle disposizioni della presente Convenzione sia stata convertita in divorzio nello Stato d’origine, il riconoscimento del
+divorzio non può essere negato adducendo che le condizioni previste negli articoli 2
+o 3 non erano più adempiute al momento della domanda di divorzio.
 Art. 6
 Qualora il convenuto sia comparso nel procedimento, le autorità dello Stato in cui è
-invocato il riconoscimento del divorzio o della separazione sono vincolate dagli accertamenti di fatto su cui è stata fondata la competenza.
+invocato il riconoscimento del divorzio o della separazione sono vincolate dagli
+accertamenti di fatto su cui è stata fondata la competenza.
 Il riconoscimento del divorzio o della separazione non può essere negato adducendo
 che:
 
@@ -108,7 +113,8 @@ la legge interna dello Stato in cui è invocato il riconoscimento non permettere
 
 b)
 
-è stata applicata una legge diversa da quella che sarebbe stata applicabile secondo le norme di diritto internazionale privato di questo Stato.
+è stata applicata una legge diversa da quella che sarebbe stata applicabile
+secondo le norme di diritto internazionale privato di questo Stato.
 
 Riconoscimento dei divorzi e delle separazioni
 
@@ -127,7 +133,8 @@ informare il convenuto della domanda di divorzio o di separazione, o se il conve
 non è stato messo in grado di far valere i suoi diritti, il riconoscimento del divorzio o
 della separazione può essere negato.
 Art. 9
-Qualsiasi Stato contraente può negare il riconoscimento di un divorzio o di una separazione incompatibili con una decisione anteriore, vertente principalmente sullo
+Qualsiasi Stato contraente può negare il riconoscimento di un divorzio o di una
+separazione incompatibili con una decisione anteriore, vertente principalmente sullo
 stato matrimoniale dei coniugi, resa nello Stato in cui è invocato il riconoscimento
 ovvero riconosciuta o adempiente le condizioni del riconoscimento in questo Stato.
 Art. 10
@@ -135,7 +142,8 @@ Ogni Stato contraente può negare il riconoscimento di un divorzio o di una sepa
 Art. 11
 Uno Stato tenuto a riconoscere un divorzio in applicazione della presente Convenzione non può vietare all’uno o all’altro coniuge di passare a nuove nozze, adducendo che la legge di un altro Stato non riconosce il divorzio.
 Art. 12
-In qualsiasi Stato contraente, si può soprassedere alla pronuncia su qualsiasi domanda di divorzio o di separazione se lo stato matrimoniale dell’uno o dell’altro coniuge è oggetto d’istanza in un altro Stato contraente.
+In qualsiasi Stato contraente, si può soprassedere alla pronuncia su qualsiasi domanda di divorzio o di separazione se lo stato matrimoniale dell’uno o dell’altro coniuge
+è oggetto d’istanza in un altro Stato contraente.
 Art. 13
 Riguardo ai divorzi o alle separazioni acquisiti o invocati negli Stati contraenti che,
 per queste materie, prevedono due o più sistemi di diritto applicabili in unità territoriali diverse:
@@ -176,7 +184,8 @@ l’articolo 2 numeri 4 e 5 s’applica se l’attore era cittadino dello Stato 
 
 Art. 15
 Riguardo a uno Stato contraente che, in materia di divorzio o di separazione, prevede due o più sistemi di diritto applicabili a diverse categorie di persone, qualsiasi
-riferimento alla legge di questo Stato concerne il sistema giuridico designato dal diritto di questo.
+riferimento alla legge di questo Stato concerne il sistema giuridico designato dal
+diritto di questo.
 Art. 16
 Se, per l’applicazione della presente Convenzione, si deve tener conto della legge di
 uno Stato contraente o no, che non sia quello d’origine o di riconoscimento e che, in
@@ -207,7 +216,8 @@ Art. 19
 Qualsiasi Stato contraente può, il più tardi al momento della ratificazione o dell’adesione, riservarsi il diritto di:
 1.
 
-non riconoscere un divorzio o una separazione fra due coniugi che, al momento in cui questo è stato acquisito, erano esclusivamente suoi cittadini,
+non riconoscere un divorzio o una separazione fra due coniugi che, al
+momento in cui questo è stato acquisito, erano esclusivamente suoi cittadini,
 qualora una legge diversa da quella designata dal suo diritto internazionale
 privato sia stata applicata, salvo che questa applicazione non abbia portato al
 risultato che si sarebbe ottenuto se si avesse osservato quest’ultima legge;
@@ -215,7 +225,8 @@ risultato che si sarebbe ottenuto se si avesse osservato quest’ultima legge;
 2.
 
 non riconoscere il divorzio fra due coniugi che, al momento in cui questo è
-stato acquisito, avevano ambedue la dimora abituale in Stati che non prevedevano il divorzio. Lo Stato che fa uso della riserva prevista nel presente paragrafo non può negare il riconoscimento in applicazione dell’articolo 7.
+stato acquisito, avevano ambedue la dimora abituale in Stati che non prevedevano il divorzio. Lo Stato che fa uso della riserva prevista nel presente
+paragrafo non può negare il riconoscimento in applicazione dell’articolo 7.
 
 Art. 20
 Qualsiasi Stato contraente la cui legge non prevede il divorzio può, il più tardi al
@@ -232,46 +243,51 @@ Art. 22
 Qualsiasi Stato contraente può dichiarare in qualsiasi momento che certe categorie di
 persone sue cittadine potranno non essere considerate tali per l’applicazione della
 presente Convenzione.
-Art. 23
-Qualsiasi Stato contraente che, in materia di divorzio o di separazione, comprende
-due o più sistemi di diritto, può, al momento della firma, ratificazione o adesione,
+
 5
 
 0.211.212.3
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
+Art. 23
+Qualsiasi Stato contraente che, in materia di divorzio o di separazione, comprende
+due o più sistemi di diritto, può, al momento della firma, ratificazione o adesione,
 dichiarare che la presente Convenzione si estende a tutti questi sistemi di diritto o
 soltanto a uno o più di essi e, in qualsiasi momento, può modificare questa dichiarazione facendone una nuova.
 Queste dichiarazioni sono notificate al Ministero degli Affari Esteri dei Paesi Bassi e
 indicano esplicitamente i sistemi di diritto cui s’applica la Convenzione.
-Qualsiasi Stato contraente può negare il riconoscimento di un divorzio o di una separazione se, al momento in cui è invocato il riconoscimento, la Convenzione non è
-applicabile al sistema di diritto giusta il quale sono stati acquisiti.
+Qualsiasi Stato contraente può negare il riconoscimento di un divorzio o di una
+separazione se, al momento in cui è invocato il riconoscimento, la Convenzione non
+è applicabile al sistema di diritto giusta il quale sono stati acquisiti.
 Art. 24
 La presente Convenzione s’applica indipendentemente dalla data in cui è stato
 acquisito il divorzio o la separazione.
 Tuttavia, qualsiasi Stato contraente può, il più tardi al momento della ratificazione o
-dell’adesione, riservarsi il diritto di non applicare la presente Convenzione a un divorzio o a una separazione acquisiti prima della data dell’entrata in vigore per questo
-Stato.
+dell’adesione, riservarsi il diritto di non applicare la presente Convenzione a un
+divorzio o a una separazione acquisiti prima della data dell’entrata in vigore per
+questo Stato.
 Art. 25
 Qualsiasi Stato può, il più tardi al momento della ratificazione o dell’adesione, fare
 una o più delle riserve previste negli articoli 19, 20, 21 e 24 della presente Convenzione. Non è ammessa nessun’altra riserva.
-Parimente, qualsiasi Stato contraente può, notificando un’estensione della Convenzione conformemente all’articolo 29, fare una o più di queste riserve con effetto limitato ai territori o a certi territori compresi nell’estensione.
+Parimente, qualsiasi Stato contraente può, notificando un’estensione della Convenzione conformemente all’articolo 29, fare una o più di queste riserve con effetto
+limitato ai territori o a certi territori compresi nell’estensione.
 Qualsiasi Stato contraente può, in qualsiasi momento, ritirare una riserva fatta. Questo ritiro è notificato al Ministero degli Affari Esteri dei Paesi Bassi.
-L’effetto della riserva cessa il sessantesimo giorno dopo la notificazione di cui all’alinea precedente.
+L’effetto della riserva cessa il sessantesimo giorno dopo la notificazione di cui
+all’alinea precedente.
 Art. 26
 La presente Convenzione è aperta alla firma degli Stati rappresentati nell’Undicesima sessione della Conferenza dell’Aia di diritto internazionale privato.
 Essa sarà ratificata e gli strumenti di ratificazione saranno depositati presso il Ministero degli Affari Esteri dei Paesi Bassi.
 Art. 27
 La presente Convenzione entra in vigore il sessantesimo giorno dopo il deposito del
 terzo strumento di ratificazione previsto nell’articolo 26 alinea 2.
-La Convenzione entra in vigore, per ogni Stato firmatario che la ratifichi successivamente, il sessantesimo giorno dopo il deposito del rispettivo strumento di ratificazione.
 6
 
 Riconoscimento dei divorzi e delle separazioni
 
 0.211.212.3
 
+La Convenzione entra in vigore, per ogni Stato firmatario che la ratifichi successivamente, il sessantesimo giorno dopo il deposito del rispettivo strumento di ratificazione.
 Art. 28
 Qualsiasi Stato non rappresentato nell’Undicesima sessione della Conferenza dell’Aia di diritto internazionale privato, se Membro di questa Conferenza o dell’Organizzazione delle Nazioni Unite o di un’istituzione specializzata di quest’ultima o
 partecipe dello Statuto della Corte internazionale di Giustizia3, potrà aderire alla
@@ -288,19 +304,19 @@ La Convenzione entra in vigore tra lo Stato aderente e lo Stato che dichiara d�
 Art. 29
 Qualsiasi Stato, al momento della firma, ratificazione o adesione, può dichiarare che
 la presente Convenzione si estende all’insieme dei territori da esso rappresentati sul
-piano internazionale, o a uno o più di essi. Questa dichiarazione avrà effetto al momento dell’entrata in vigore della Convenzione per detto Stato.
+piano internazionale, o a uno o più di essi. Questa dichiarazione avrà effetto al
+momento dell’entrata in vigore della Convenzione per detto Stato.
 Successivamente, ogni estensione di questa natura sarà notificata al Ministero degli
 Affari Esteri dei Paesi Bassi.
 L’estensione avrà effetto soltanto nei rapporti con gli Stati contraenti che avranno
-dichiarato di accettarla. Questa dichiarazione sarà depositata presso il Ministero degli Affari Esteri dei Paesi Bassi; questo ne invierà, per via diplomatica, copia certificata conforme a ciascuno Stato contraente.
+dichiarato di accettarla. Questa dichiarazione sarà depositata presso il Ministero
+degli Affari Esteri dei Paesi Bassi; questo ne invierà, per via diplomatica, copia
+certificata conforme a ciascuno Stato contraente.
 L’estensione sarà efficace in ogni caso sessanta giorni dopo il deposito della dichiarazione d’accettazione.
 Art. 30
 La presente Convenzione vige per cinque anni a contare dalla data dell’entrata in
 vigore conformemente all’articolo 27 alinea 1 anche per gli Stati che l’avranno
 ratificata o vi avranno successivamente aderito.
-La Convenzione sarà rinnovata tacitamente ogni cinque anni, salvo disdetta.
-La disdetta sarà, almeno sei mesi prima dello spirare del termine quinquennale, notificata al Ministero degli Affari Esteri dei Paesi Bassi.
-
 3
 
 RS 0.193.501
@@ -311,6 +327,9 @@ RS 0.193.501
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
+La Convenzione sarà rinnovata tacitamente ogni cinque anni, salvo disdetta.
+La disdetta sarà, almeno sei mesi prima dello spirare del termine quinquennale,
+notificata al Ministero degli Affari Esteri dei Paesi Bassi.
 Essa potrà restringersi a certi territori cui s’applica la Convenzione.
 La disdetta avrà effetto soltanto riguardo allo Stato che l’avrà notificata. La Convenzione rimarrà in vigore per gli altri Stati contraenti.
 Art. 31
@@ -358,7 +377,7 @@ di diritto internazionale privato.
 
 Riconoscimento dei divorzi e delle separazioni
 
-Campo d’applicazione della Convenzione il 2 novembre 2004
+Campo d’applicazione il 27 aprile 20114
 Stati partecipanti
 
 Ratifica
@@ -367,17 +386,20 @@ Dichiarazione di
 successione (S)
 
 Australia* a
+Ceca, Repubblica*
 Cina
 Hong Kongb
 Cipro* a
 Danimarca*
 Egitto
+Estoniaa
 Finlandia
 Italia*
 Lussemburgo*
 Norvegia
 Paesi Bassi*
-Aruba
+Arubaa
+Polonia* a
 Portogallo
 Regno Unito*
 Bermuda* a
@@ -385,29 +407,34 @@ Gibilterra* a
 Guernesey* a
 Isola di Man* a
 Jersey* a
-Repubblica Ceca*
 Slovacchia*
 Svezia
 Svizzera*
 
 24 settembre
+28 gennaio
 
 1985 A
+1993 S
 
 13 aprile
+1° gennaio
 
 1986
+1993
 
 16 giugno
 13 gennaio
 25 giugno
 21 aprile
+7 novembre
 16 giugno
 19 febbraio
 13 febbraio
 15 agosto
 23 giugno
 28 maggio
+25 aprile
 10 maggio
 21 maggio
 20 agosto
@@ -415,7 +442,6 @@ Svizzera*
 3 marzo
 3 marzo
 3 marzo
-28 gennaio
 26 aprile
 25 giugno
 18 maggio
@@ -424,12 +450,14 @@ Svizzera*
 1983 A
 1975
 1980
+2002 A
 1977
 1986
 1991
 1978
 1981
 1986 A
+1996 A
 1985
 1974
 1982 A
@@ -438,7 +466,6 @@ Svizzera*
 1978 A
 1978 A
 1993 S
-1993 S
 1975
 1976
 
@@ -446,22 +473,14 @@ Svizzera*
 14 novembre
 24 agosto
 20 giugno
+29 marzo
 15 agosto
 20 aprile
 14 aprile
 14 ottobre
 22 agosto
-
-1997
-1983
-1975
-1980
-1977
-1986
-1991
-1978
-1981
-
+29 marzo
+29 marzo
 9 luglio
 24 agosto
 11 febbraio
@@ -470,10 +489,21 @@ Svizzera*
 2 maggio
 2 maggio
 1° gennaio
-1° gennaio
 24 agosto
 17 luglio
 
+1997
+1983
+1975
+1980
+2008
+1977
+1986
+1991
+1978
+1981
+2008
+2008
 1985
 1975
 1983
@@ -481,7 +511,6 @@ Svizzera*
 1978
 1978
 1978
-1993
 1993
 1975
 1976
@@ -491,19 +520,26 @@ Svizzera*
 a
 b
 
+4
+
 Entrata in vigore
 
-Riserve e dichiarazioni vedi qui appresso.
-Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
-Svizzera. I testi francese e inglese possono essere consultati sul sito internet della Conferenza dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuti presso la Direzione
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
+dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione
 del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 L’adesione è soggetta alla procedura di accettazione. La data dell’entrata in vigore è
 quella tra la Svizzera e questo Stato partecipante o territorio.
-Dal 4 giugno 1977 al 30 giu. 1997 la Convenzione era applicabile a Hong Kong in
-base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong
-Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
-Cinese. In virtù della dichiarazione cinese del 3 giu. 1997 la Convenzione è applicabile
-dal 1° lug. 1997 anche alla RAS Hong Kong.
+Dal 4 giu. 1977 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 3 giu. 1997 la Conv. è applicabile dal 1° lug. 1997
+anche alla RAS Hong Kong.
+
+RU 2005 999 e 2011 2229.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 9
 
