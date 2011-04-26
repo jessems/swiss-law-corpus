@@ -4,8 +4,8 @@ sr: "0.274.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809"
 title: "Convention du 15 novembre 1965 relative à la signification et la notification à l'étranger des actes judiciaires et extrajudiciaires en matière civile ou commerciale (avec annexe)"
 lang: "fr"
-version: "2009-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20090615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20090615-fr-pdf-a.pdf"
+version: "2011-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20110427/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20110427-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 9 juin 19941
 Instrument de ratification déposé par la Suisse le 2 novembre 1994
 Entrée en vigueur pour la Suisse le 1er janvier 1995
 
-(Etat le 1er juillet 2009)
+(Etat le 27 avril 2011)
 
 Les Etats signataires de la présente Convention,
 désirant créer les moyens appropriés pour que les actes judiciaires et extrajudiciaires
@@ -96,7 +96,7 @@ L’attestation est directement adressée au requérant.
 
 2
 
-Actes judiciaires et extrajudiciaires en matière civile ou commerciale
+Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
 
 0.274.131
 
@@ -181,7 +181,7 @@ législation de l’Etat requis pour la signification ou la notification des act
 dressés dans ce pays et qui sont destinés aux personnes se trouvant sur son
 territoire,
 
-Actes judiciaires et extrajudiciaires en matière civile ou commerciale
+Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
 
 b)
 
@@ -290,7 +290,7 @@ b)
 la désignation de l’autorité compétente pour établir l’attestation prévue à
 l’art. 6,
 
-Actes judiciaires et extrajudiciaires en matière civile ou commerciale
+Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
 
 c)
 
@@ -319,8 +319,8 @@ ratifiée, les art. 1 à 7 des Conventions relatives à la procédure civile, re
 signées à La Haye, le 17 juillet 19052 et le 1er mars 19543, dans la mesure où lesdits
 Etats sont Parties à l’une ou à l’autre de ces Conventions.
 Art. 23
-La présente Convention ne porte pas atteinte à l’application de l’art. 23 de la Convention relative à la procédure civile, signée à La Haye, le 17 juillet 19054, ni de
-l’art. 24 de celle signée à La Haye, le 1er mars 19545.
+La présente Convention ne porte pas atteinte à l’application de l’art. 23 de la Convention relative à la procédure civile, signée à La Haye, le 17 juillet 1905, ni de l’art.
+24 de celle signée à La Haye, le 1er mars 1954.
 Ces articles ne sont toutefois applicables que s’il est fait usage de modes de communication identiques à ceux prévus par lesdites Conventions.
 Art. 24
 Les accords, additionnels auxdites Conventions de 1905 et de 1954, conclus par les
@@ -334,14 +334,11 @@ La présente Convention est ouverte à la signature des Etats représentés à l
 session de la Conférence de La Haye de droit international privé.
 Elle sera ratifiée et les instruments de ratification seront déposés auprès du Ministère
 des Affaires Etrangères des Pays-Bas.
+
 2
 3
-4
-5
 
-RS 0.274.11
-RS 0.274.12
-RS 0.274.11
+[RS 12 249. RO 2009 7101]
 RS 0.274.12
 
 7
@@ -385,7 +382,7 @@ La dénonciation n’aura d’effet qu’à l’égard de l’Etat qui l’aura 
 
 8
 
-Actes judiciaires et extrajudiciaires en matière civile ou commerciale
+Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
 
 0.274.131
 
@@ -448,7 +445,7 @@ l’autorité destinataire les documents ci-dessous énumérés, en la priant, c
 (identité et adresse)
 a)
 
-selon les formes légales (art. 5, al. 1, let. a)6.
+selon les formes légales (art. 5, al. 1, let. a)4.
 
 b)
 
@@ -464,22 +461,22 @@ Enumération des pièces
 Fait à ........................................ , le ....................
 Signature et/ou cachet
 
-6
+4
 
 10
 
 Rayer les mentions inutiles.
 
-0.274.131
+Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
 
-Actes judiciaires et extrajudiciaires en matière civile ou commerciale
+0.274.131
 
 Verso de la demande
 Attestation
 L’autorité soussignée a l’honneur d’attester conformément à l’art. 6 de ladite Convention,
 1.
 
-que la demande a été exécutée7
+que la demande a été exécutée5
 –
 
 le (date)
@@ -518,7 +515,7 @@ Le cas échéant, les documents justificatifs de l’exécution:
 Fait à .................................. , le .........................
 Signature et/ou cachet
 
-7
+5
 
 Rayer les mentions inutiles.
 
@@ -534,9 +531,9 @@ judiciaires et extrajudiciaires en matière civile ou commerciale,
 signée à La Haye, le 15 novembre 1965
 (art. 5, al. 4)
 Nom et adresse de l’autorité requérante:
-Identité des parties8:
+Identité des parties6:
 
-Acte judiciaire9
+Acte judiciaire7
 Nature et objet de l’acte:
 Nature et objet de l’instance, le cas échéant, le montant du litige:
 Date et lieu de la comparution9:
@@ -548,94 +545,150 @@ Acte extrajudiciaire9
 Nature et objet de l’acte:
 Indication des délais figurant dans l’acte9:
 
-8
-9
+6
+7
 
 12
 
 S’il y a lieu, identité et adresse de la personne intéressée à la transmission de l’acte.
 Rayer les mentions inutiles.
 
-Actes judiciaires et extrajudiciaires en matière civile ou commerciale
+Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
 
 0.274.131
 
-Champ d’application le 1er juillet 200910
+Champ d’application le 27 avril 20118
 Etats parties
 
 Ratification
 Adhésion (A)
 Succession (S)
 
-Albanie
+Albanie*
+1er novembre
 Allemagne*
+27 avril
 Antigua-et-Barbuda*
+17 mai
 Argentine*
+2 février
+Australie*
+15 mars
+Ile Christmas
+12 août
+Ile Norfolk
+12 août
+Iles Ashmore et Cartier
+12 août
+Iles Cocos
+12 août
+Territoire antarctique australien
+12 août
+Territoire de l’Ile de Heard et
+des Iles Mc Donald
+12 août
+Territoire des Iles de la mer
+de Corail
+12 août
 Bahamas*
+17 juin
 Barbade*
+27 septembre
 Bélarus*
+6 juin
 Belgique*
-Bosnie et Herzégovine
+19 novembre
+Belize
+8 septembre
+Bosnie et Herzégovine*
+16 juin
 Botswana*
+28 août
 Bulgarie*
+23 novembre
 Canada*
+10 avril
 Chine*
+6 mai
 Hong Kong* a
+16 juin
 Macao* b
+10 décembre
 Chypre*
+15 mai
 Corée (Sud)*
+13 janvier
 Croatie*
+28 février
 Danemark*
+2 août
 Egypte*
+12 décembre
 Espagne* **
+4 juin
 Estonie*
+2 février
 Etats-Unis*
+24 août
 Commonwealth des Iles
 Mariannes du Nord
+31 mars
 Finlande*
+11 septembre
 France*
-Grèce*
-Hongrie*
-Inde*
-Irlande*
-Islande*
-Israël*
-Italie*
-Japon*
-Koweït*
+3 juillet
+8
 
-1er novembre
-27 avril
-17 mai
-2 février
-17 juin
-27 septembre
-6 juin
-19 novembre
-16 juin
-28 août
-23 novembre
-10 avril
-6 mai
-16 juin
-10 décembre
-15 mai
-13 janvier
-28 février
-2 août
-12 décembre
-4 juin
-2 février
-24 août
+Entrée en vigueur
 
 2006 A
 1979
 1985 S
 2001 A
+2010 A
+2010
+2010
+2010
+2010
+
+1er juillet
+26 juin
+1er novembre
+1er décembre
+1er novembre
+1er novembre
+1er novembre
+1er novembre
+1er novembre
+
+2007
+1979
+1981
+2001
+2010
+2010
+2010
+2010
+2010
+
+2010
+
+1er novembre
+
+2010
+
+2010
+
+1er novembre
+
+2010
+
+2010
 1997 A
 1969 A
 1997 A
 1970
+2009 A
 2008 A
 1969 A
 1999 A
@@ -652,14 +705,12 @@ Koweït*
 1996 A
 1967
 
-1er juillet
-26 juin
 1er novembre
-1er décembre
 1er février
 1er octobre
 1er février
 18 janvier
+1er mai
 1er février
 1er septembre
 1er août
@@ -676,14 +727,12 @@ Koweït*
 1er octobre
 10 février
 
-2007
-1979
-1981
-2001
+2010
 1998
 1969
 1998
 1971
+2010
 2009
 1969
 2000
@@ -700,62 +749,16 @@ Koweït*
 1996
 1969
 
-31 mars
-11 septembre
-3 juillet
-20 juillet
-13 juillet
-23 novembre
-5 avril
-10 novembre
-14 août
-25 novembre
-28 mai
-8 mai
-
 1994
 1969
 1972
-1983
-2004 A
-2006 A
-1994
-2008 A
-1972
-1981
-1970
-2002 A
 
 30 mai
-10 novembre
-1er septembre
-18 septembre
-1er avril
-1er août
-4 juin
-1er juillet
-13 octobre
-24 janvier
-27 juillet
-1er décembre
-
 1994
-1969
-1972
-1983
-2005
-2007
-1994
-2009
-1972
-1982
-1970
-2002
+10 novembre 1969
+1er septembre 1972
 
-10
-
-Entrée en vigueur
-
+RO 1995 934, 2003 733, 2006 2117, 2009 3639 et 2011 2291
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -771,12 +774,32 @@ Ratification
 Adhésion (A)
 Succession (S)
 
+Grèce*
+20 juillet
+Hongrie*
+13 juillet
+Inde*
+23 novembre
+Irlande*
+5 avril
+Islande*
+10 novembre
+Israël*
+14 août
+Italie*
+25 novembre
+Japon*
+28 mai
+Koweït*
+8 mai
 Lettonie*
 28 mars
 Lituanie*
 2 août
 Luxembourg*
 9 juillet
+Macédoine*
+23 décembre
 Malawi
 25 novembre
 Mexique*
@@ -816,6 +839,8 @@ Russie*
 Saint-Marin*
 15 avril
 Saint-Vincent-et-les Grenadines* 6 janvier
+Serbie*
+2 juillet
 Seychelles*
 18 juin
 Slovaquie*
@@ -828,14 +853,25 @@ Suède*
 2 août
 Suisse*
 2 novembre
-
+Turquie*
+28 février
 14
 
 Entrée en vigueur
 
+1983
+2004 A
+2006 A
+1994
+2008 A
+1972
+1981
+1970
+2002 A
 1995 A
 2000 A
 1975
+2008 A
 1972 A
 2000 A
 2007 A
@@ -849,9 +885,19 @@ Entrée en vigueur
 2003 A
 1967
 
+18 septembre
+1er avril
+1er août
+4 juin
+1er juillet
+13 octobre
+24 janvier
+27 juillet
+1er décembre
 1er novembre
 1er juin
 7 septembre
+1er septembre
 1er décembre
 1er juin
 1er novembre
@@ -865,9 +911,19 @@ Entrée en vigueur
 1er avril
 10 février
 
+1983
+2005
+2007
+1994
+2009
+1972
+1982
+1970
+2002
 1995
 2001
 1975
+2009
 1972
 2000
 2007
@@ -886,38 +942,40 @@ Entrée en vigueur
 2001 A
 2002 A
 2005 S
+2010 A
 1981 A
 1993 S
 2000 A
 2000 A
 1969
 1994
+1972
 
 19 juillet
-28 septembre
-1er décembre
-1er novembre
-27 octobre
-1er juillet
-1er janvier
-1er juin
-1er juin
-1er octobre
-1er janvier
-
 1970
-1982
-2001
-2002
+28 septembre 1982
+1er décembre 2001
+1er novembre 2002
+27 octobre
 1979
+1er février
+2011
+1er juillet
 1981
+1er janvier
 1993
+1er juin
 2001
+1er juin
 2001
+1er octobre
 1969
+1er janvier
 1995
+28 avril
+1972
 
-Actes judiciaires et extrajudiciaires en matière civile ou commerciale
+Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
 
 Etats parties
 
@@ -925,11 +983,9 @@ Ratification
 Adhésion (A)
 Succession (S)
 
-Turquie*
 Ukraine*
 Venezuela*
 
-28 février
 1er février
 29 octobre
 
@@ -944,15 +1000,12 @@ b
 
 Entrée en vigueur
 
-1972
 2001 A
 1993 A
 
-28 avril
 1er décembre
 1er juillet
 
-1972
 2001
 1994
 
@@ -976,7 +1029,7 @@ En vertu de la déclaration chinoise du 13 avril 1987, la convention est égalem
 applicable à la RAS Macao à partir du 20 déc. 1999.
 
 Réserves et déclarations
-Suisse11
+Suisse9
 1. Ad art. 1
 Se référant à l’art. 1, la Suisse estime que la convention s’applique de manière
 exclusive entre les Etats contractants. Elle considère en particulier que des actes dont
@@ -990,7 +1043,7 @@ convention. Les demandes en vue de signification ou de notification d’actes po
 également être adressées au Département fédéral de justice et police à Berne, qui se
 chargera de les transmettre aux autorités centrales compétentes.
 
-11
+9
 
 Art. 1 al. 3 de l’AF du 9 juin 1994 (RO 1994 2807)
 
@@ -1017,7 +1070,7 @@ son territoire, des voies de transmission prévues aux art. 8 et 10.
 6. Ad art. 9
 Conformément à l’art. 21, al. 1, let. c, la Suisse désigne les autorités centrales cantonales en tant qu’autorités compétentes pour recevoir les actes transmis par la voie
 consulaire selon l’art. 9 de la convention.
-Liste des autorités suisses12
+Liste des autorités suisses10
 a) Autorités centrales cantonales
 Une liste mise à jour des autorités centrales cantonales avec leurs coordonnées peut
 être consultée en ligne à l’adresse suivante:
@@ -1026,7 +1079,7 @@ b) Autorités fédérales
 Département fédéral de Justice et Police, DFJP, Office fédéral de la justice, 3003
 Berne
 
-12
+10
 
 16
 

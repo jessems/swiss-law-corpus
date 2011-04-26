@@ -4,13 +4,14 @@ sr: "0.274.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809"
 title: "Convenzione del 15 novembre 1965 relativa alla notificazione e alla comunicazione all'estero degli atti giudiziari e extragiudiziari in materia civile o commerciale"
 lang: "it"
-version: "2009-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20090615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20090615-it-pdf-a.pdf"
+version: "2011-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20110427/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20110427-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.274.131
 Traduzione1
+
+0.274.131
 
 Convenzione
 relativa alla notificazione e alla comunicazione
@@ -21,7 +22,7 @@ Approvata dall’Assemblea federale il 9 giugno 19942
 Istrumento di ratificazione depositato dalla Svizzera il 2 novembre 1994
 Entrata in vigore per la Svizzera il 1° gennaio 1995
 
-(Stato 1° luglio 2009)
+(Stato 27 aprile 2011)
 
 Gli Stati firmatari della presente Convenzione,
 desiderando creare i mezzi idonei affinché gli atti giudiziari e extragiudiziari che
@@ -43,6 +44,7 @@ Art. 2
 Ciascuno Stato contraente designa una Autorità centrale che assume, in conformità
 agli articoli da 3 a 6, l’onere di ricevere le richieste di notificazione o di comunicazione provenienti da un altro Stato contraente e di darvi seguito.
 L’Autorità centrale è organizzata secondo le modalità previste dallo Stato richiesto.
+
 RU 1994 2809, 1995 934; FF 1993 III 1005
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -97,7 +99,7 @@ L’attestazione è direttamente indirizzata al richiedente.
 2
 
 Notificazione e comunicazione all'estero degli atti giudiziari
-e extragiudiziari in materia civile o commerciale
+e extragiudiziari in materia civile o commerciale. Conv.
 
 0.274.131
 
@@ -193,7 +195,7 @@ consegna ha avuto luogo in tempo utile perché il convenuto abbia avuto la possi
 4
 
 Notificazione e comunicazione all'estero degli atti giudiziari
-e extragiudiziari in materia civile o commerciale
+e extragiudiziari in materia civile o commerciale. Conv.
 
 0.274.131
 
@@ -287,7 +289,7 @@ al momento del deposito del proprio strumento di ratifica o d’adesione, o succ
 6
 
 Notificazione e comunicazione all'estero degli atti giudiziari
-e extragiudiziari in materia civile o commerciale
+e extragiudiziari in materia civile o commerciale. Conv.
 
 0.274.131
 
@@ -326,8 +328,7 @@ gli articoli da 1 a 7 delle Convenzioni relative alla procedura civile, rispetti
 firmate all’Aja il 17 luglio 19053 e il 1° marzo 19544, purché detti Stati siano Parti
 all’una o all’altra di dette Convenzioni.
 Art. 23
-La presente Convenzione non pregiudica l’applicazione dell’articolo 23 della Convenzione relativa alla procedura civile, firmata all’Aja, il 17 luglio 19055, né
-dell’articolo 24 di quella firmata all’Aja il 1° marzo 19546.
+La presente Convenzione non pregiudica l’applicazione dell’articolo 23 della Convenzione relativa alla procedura civile, firmata all’Aja, il 17 luglio 1905, né dell’articolo 24 di quella firmata all’Aja il 1° marzo 1954.
 Detti articoli non sono tuttavia applicabili se non nel caso in cui si faccia uso di modi
 di comunicazione identici a quelli previsti da dette Convenzioni.
 Art. 24
@@ -341,12 +342,8 @@ contengano delle disposizioni sulle materie regolate dalla presente Convenzione.
 
 3
 4
-5
-6
 
-RS 0.274.11
-RS 0.274.12
-RS 0.274.11
+[CS 12 257. RU 2009 7101]
 RS 0.274.12
 
 7
@@ -392,7 +389,7 @@ La Convenzione sarà rinnovata tacitamente ogni 5 anni, salvo denuncia.
 8
 
 Notificazione e comunicazione all'estero degli atti giudiziari
-e extragiudiziari in materia civile o commerciale
+e extragiudiziari in materia civile o commerciale. Conv.
 
 0.274.131
 
@@ -481,11 +478,11 @@ exemplaire au destinataire, à savoir:
 0.274.131
 
 Notificazione e comunicazione all'estero degli atti giudiziari
-e extragiudiziari in materia civile o commerciale
+e extragiudiziari in materia civile o commerciale. Conv.
 
 a)
 
-secondo le forme di legge (art. 5 comma 1 lett. a)7.
+secondo le forme di legge (art. 5 comma 1 lett. a)5.
 selon les formes légales (art. 5, alinéa premier, let. a7.
 
 b)
@@ -513,7 +510,7 @@ Fait à
 Firma e/o timbro
 Signature et/ou cachet
 
-7
+5
 
 Cancellare le annotazioni inutili.
 Rayer les mentions inutiles
@@ -532,7 +529,7 @@ L’autorità sottoscritta si pregia attestare in conformità all’art. 6 di de
 L’autorité soussignée a l’honneur d’attester conformément à l’art. 6 de ladite Convention,
 1.
 
-che la domanda è stata eseguita8
+che la domanda è stata eseguita6
 que la demande a été exécutée8
 –
 –
@@ -563,7 +560,7 @@ Les documents mentionnés dans la demande ont été remis à:
 
 2.
 
-8
+6
 
 12
 
@@ -588,10 +585,10 @@ Rayer les mentions inutiles
 0.274.131
 
 Notificazione e comunicazione all'estero degli atti giudiziari
-e extragiudiziari in materia civile o commerciale
+e extragiudiziari in materia civile o commerciale. Conv.
 
 In conformità all’articolo 12 comma 2 di detta Convenzione, il richiedente è pregato
-di pagare o rimborsare le spese indicate dettagliatamente nella memoria allegata9.
+di pagare o rimborsare le spese indicate dettagliatamente nella memoria allegata7.
 Conformément à l’art. 12, al. 2, de ladite Convention, le requérant est prié de payer
 ou de rembourser les frais dont de détail figure au mémoire ci-joint9.
 Allegati
@@ -609,7 +606,7 @@ Fait à
 Firma e/o timbro/oder Stempel
 Signature et/ou cachet
 
-9
+7
 
 Cancellare le annotazioni inutili.
 Rayer les mentions inutiles
@@ -632,10 +629,10 @@ signée à La Haye, le 15 novembre 1965
 (art. 5, al. 4)
 Nome e indirizzo dell’autorità richiedente:
 Nom et adresse de l’autorité requérante:
-Identità delle parti10:
+Identità delle parti8:
 Identité des parties10:
 
-Atto giudiziario11
+Atto giudiziario9
 Acte judiciaire11
 Natura e oggetto dell’atto:
 Nature et objet de l’acte:
@@ -644,8 +641,8 @@ Nature et objet de l’instance, le cas échéant, le montant du litige:
 Data e luogo della comparizione11:
 Date et lieu de la comparution11:
 
-10
-11
+8
+9
 
 14
 
@@ -655,11 +652,11 @@ Cancellare le annotazioni inutili.
 Rayer les mentions inutiles.
 
 Notificazione e comunicazione all'estero degli atti giudiziari
-e extragiudiziari in materia civile o commerciale
+e extragiudiziari in materia civile o commerciale. Conv.
 
 0.274.131
 
-Autorità che ha pronunciato la decisione12:
+Autorità che ha pronunciato la decisione10:
 Juridiction qui a rendu la décision12:
 Data della decisione12:
 Date de la décision12:
@@ -673,7 +670,7 @@ Nature et objet de l’acte:
 Indicazione dei termini che figurano nell’atto12:
 Indication des délais figurant dans l’acte12:
 
-12
+10
 
 Cancellare le annotazioni inutili.
 Rayer les mentions inutiles.
@@ -684,7 +681,7 @@ Rayer les mentions inutiles.
 
 Procedura civile
 
-Campo d'applicazione il 1° luglio 200913
+Campo d’applicazione il 27 aprile 201111
 Stati partecipanti
 
 Ratifica
@@ -694,14 +691,26 @@ successione (S)
 
 Entrata in vigore
 
-Albania
+Albania*
 Antigua e Barbuda*
 Argentina*
+Australia*
+Ashmore e Cartier, Isole
+Christmas, Isola
+Cocos, Isole
+Norfolk, Isola
+Territorio australiano
+dell’Antartico
+Territorio dell’Isola di Heard e
+delle Isole McDonald
+Territorio delle Isole del mare
+di Corallo
 Bahamas*
 Barbados*
 Belarus*
 Belgio*
-Bosnia e Erzegovina
+Belize
+Bosnia e Erzegovina*
 Botswana*
 Bulgaria*
 Canada*
@@ -720,87 +729,106 @@ Francia*
 Germania*
 Giappone*
 Grecia*
-India*
-Irlanda*
-Islanda*
-Israele*
-Italia*
-Kuwait*
-Lettonia*
-Lituania*
-Lussemburgo*
 
 1° novembre 2006 A
 17 maggio
 1985 S
 2 febbraio
 2001 A
-17 giugno
-1997 A
-27 settembre 1969 A
-6 giugno
-1997 A
-19 novembre 1970
-16 giugno
-2008 A
-28 agosto
-1969 A
-23 novembre 1999 A
-10 aprile
-1989 A
-28 gennaio
-1993 S
-6 maggio
-1991 A
-16 giugno
-1997
-10 dicembre 1999
-15 maggio
-1983 A
-13 gennaio
-2000 A
-28 febbraio
-2006 A
-2 agosto
-1969
-12 dicembre 1968
-2 febbraio
-1996 A
-11 settembre 1969
-3 luglio
-1972
-27 aprile
-1979
-28 maggio
-1970
-20 luglio
-1983
-23 novembre 2006 A
-5 aprile
-1994
-10 novembre 2008 A
-14 agosto
-1972
-25 novembre 1981
-8 maggio
-2002 A
-28 marzo
-1995 A
-2 agosto
-2000 A
-9 luglio
-1975
+15 marzo
+2010 A
+12 agosto
+2010
+12 agosto
+2010
+12 agosto
+2010
+12 agosto
+2010
 
 1° luglio
 2007
 1° novembre 1981
 1° dicembre 2001
+1° novembre 2010
+1° novembre 2010
+1° novembre 2010
+1° novembre 2010
+1° novembre 2010
+
+12 agosto
+
+2010
+
+1° novembre 2010
+
+12 agosto
+
+2010
+
+1° novembre 2010
+
+12 agosto
+17 giugno
+27 settembre
+6 giugno
+19 novembre
+8 settembre
+16 giugno
+28 agosto
+23 novembre
+10 aprile
+28 gennaio
+6 maggio
+16 giugno
+10 dicembre
+15 maggio
+13 gennaio
+28 febbraio
+2 agosto
+12 dicembre
+2 febbraio
+11 settembre
+3 luglio
+27 aprile
+28 maggio
+20 luglio
+
+2010
+1997 A
+1969 A
+1997 A
+1970
+2009 A
+2008 A
+1969 A
+1999 A
+1989 A
+1993 S
+1991 A
+1997
+1999
+1983 A
+2000 A
+2006 A
+1969
+1968
+1996 A
+1969
+1972
+1979
+1970
+1983
+
+1° novembre 2010
 1° febbraio 1998
 1° ottobre
 1969
 1° febbraio 1998
 18 gennaio
 1971
+1° maggio
+2010
 1° febbraio 2009
 1° settembre 1969
 1° agosto
@@ -830,31 +858,17 @@ Lussemburgo*
 27 luglio
 1970
 18 settembre 1983
-1° agosto
-2007
-4 giugno
-1994
-1° luglio
-2009
-13 ottobre
-1972
-24 gennaio
-1982
-1° dicembre 2002
-1° novembre 1995
-1° giugno
-2001
-7 settembre 1975
 
-13
+11
 
 16
 
+RU 1995 934, 2003 733, 2006 2117, 2009 3639 e 2011 2291.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
 Notificazione e comunicazione all'estero degli atti giudiziari
-e extragiudiziari in materia civile o commerciale
+e extragiudiziari in materia civile o commerciale. Conv.
 
 0.274.131
 
@@ -867,6 +881,16 @@ successione (S)
 
 Entrata in vigore
 
+India*
+Irlanda*
+Islanda*
+Israele*
+Italia*
+Kuwait*
+Lettonia*
+Lituania*
+Lussemburgo*
+Macedonia*
 Malawi
 Messico*
 Monaco*
@@ -897,17 +921,20 @@ Russia*
 Saint Vincent e Grenadine*
 San Marino*
 Seicelle*
+Serbia*
 Slovacchia*
 Slovenia*
-Spagna* **
-Sri Lanka*
-Stati Uniti*
-Commonwealth delle Isole
-Marianne Settentrionali
-Svezia*
-Svizzera*
-Turchia*
 
+23 novembre
+5 aprile
+10 novembre
+14 agosto
+25 novembre
+8 maggio
+28 marzo
+2 agosto
+9 luglio
+23 dicembre
 25 novembre
 30 maggio
 1° marzo
@@ -922,6 +949,16 @@ Turchia*
 20 maggio
 20 maggio
 
+2006 A
+1994
+2008 A
+1972
+1981
+2002 A
+1995 A
+2000 A
+1975
+2008 A
 1972 A
 2000 A
 2007 A
@@ -936,6 +973,22 @@ Turchia*
 1970
 1970
 
+1° agosto
+2007
+4 giugno
+1994
+1° luglio
+2009
+13 ottobre
+1972
+24 gennaio
+1982
+1° dicembre 2002
+1° novembre 1995
+1° giugno
+2001
+7 settembre 1975
+1° settembre 2009
 1° dicembre 1972
 1° giugno
 2000
@@ -975,11 +1028,9 @@ Turchia*
 6 gennaio
 15 aprile
 18 giugno
+2 luglio
 26 aprile
 18 settembre
-4 giugno
-30 agosto
-24 agosto
 
 1970
 1970
@@ -997,11 +1048,9 @@ Turchia*
 2005 S
 2002 A
 1981 A
+2010 A
 1993 S
 2000 A
-1987
-2000 A
-1967
 
 19 luglio
 1970
@@ -1033,36 +1082,10 @@ Turchia*
 1° novembre 2002
 1° luglio
 1981
+1° febbraio 2011
 1° gennaio 1993
 1° giugno
 2001
-3 agosto
-1987
-1° giugno
-2001
-10 febbraio
-1969
-
-31 marzo
-2 agosto
-2 novembre
-28 febbraio
-
-1994
-1969
-1994
-1972
-
-30 maggio
-1° ottobre
-1° gennaio
-28 aprile
-
-1994
-1969
-1995
-1972
-
 17
 
 0.274.131
@@ -1076,13 +1099,65 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Spagna* **
+Sri Lanka*
+Stati Uniti*
+Commonwealth delle Isole
+Marianne Settentrionali
+Svezia*
+Svizzera*
+Turchia*
 Ucraina*
 Ungheria*
 Venezuela*
 
+4 giugno
+30 agosto
+24 agosto
+
+1987
+2000 A
+1967
+
+3 agosto
+1° giugno
+10 febbraio
+
+1987
+2001
+1969
+
+31 marzo
+2 agosto
+2 novembre
+28 febbraio
 1° febbraio
 13 luglio
 29 ottobre
+
+1994
+1969
+1994
+1972
+2001 A
+2004 A
+1993 A
+
+30 maggio
+1° ottobre
+1° gennaio
+28 aprile
+1° dicembre
+1° aprile
+1° luglio
+
+1994
+1969
+1995
+1972
+2001
+2005
+1994
 
 *
 **
@@ -1093,23 +1168,12 @@ b
 
 Entrata in vigore
 
-2001 A
-2004 A
-1993 A
-
-1° dicembre 2001
-1° aprile
-2005
-1° luglio
-1994
-
 Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, , eccetto quelle della Svizzera, non sono pubblicate
-nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet della
-Conferenza dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet della
+Conferenza dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso
+la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
 Fino al 30 giu. 1997 la Conv. era applicabile a Hong Kong sulla base di una
 dichiarazione d’estensione territoriale del Regno Unito. A partire dal 1° lug. 1997,
 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica
@@ -1123,29 +1187,29 @@ alla dichiarazione cinese del 13 apr. 1987 la Conv. è applicabile dal 20 dic. 1
 RAS Macao.
 
 Riserve e dichiarazioni
-Svizzera14
+Svizzera12
 1. Ad Articolo 1
 1. Riferendosi all’articolo 1, la Svizzera ritiene che la Convenzione si applichi in
 maniera esclusiva tra Stati contraenti. In particolare ritiene che gli atti il cui destinatario effettivo è domiciliato all’estero non possano essere notificati o comunicati a
 un’entità giuridica non autorizzata a riceverli nel Paese in cui sono stati redatti senza
 derogare in particolare agli articoli 1 e 15 comma 1 lettera b) della Convenzione.
+
+12
+
+18
+
+Art. 1 cpv. 3 del DF del 9 giu. 1994 (RU 1994 2807).
+
+Notificazione e comunicazione all'estero degli atti giudiziari
+e extragiudiziari in materia civile o commerciale. Conv.
+
+0.274.131
+
 2. Ad Articoli 2 e 18
 2. Conformemente all’articolo 21 comma 1 lettera a), la Svizzera designa le autorità
 cantonali elencate qui appresso in quanto autorità centrali ai sensi degli articoli 2 e
 18. Le richieste di notifica o comunicazione di atti potranno essere parimenti inviate
 al Dipartimento federale di giustizia e polizia a Berna che le trasmetterà alle competenti autorità centrali.
-
-14
-
-18
-
-Art. 1 cpv. 3 del DF del 9 giu. 1994 (RU 1994 2807)
-
-Notificazione e comunicazione all'estero degli atti giudiziari
-e extragiudiziari in materia civile o commerciale
-
-0.274.131
-
 Articolo 5 comma 3
 3. La Svizzera dichiara che qualora il destinatario non accetti volontariamente la
 consegna dell’atto, quest’ultimo potrà essergli notificato o comunicato formalmente
@@ -1163,7 +1227,7 @@ all’uso, sul proprio territorio, delle vie di trasmissione previste negli arti
 6. Ad Articolo 9
 6. Conformemente all’articolo 21 comma 1 lettera c), la Svizzera designa le autorità
 centrali cantonali come autorità competenti a ricevere gli atti trasmessi per via consolare ai sensi dell’articolo 9 della Convenzione.
-Elenco delle autorità svizzere15
+Elenco delle autorità svizzere13
 a) Autorità centrali cantonali
 Una lista aggiornata delle autorità centrali cantonali con gli indirizzi completi può
 essere consultata all’indirizzo seguente:
@@ -1171,7 +1235,7 @@ http://www.rhf.admin.ch/rhf/it/home/zivil/behoerden/zentral.html
 b) Autorità federali
 Dipartimento federale di giustizia e polizia, Ufficio federale di giustizia, 3003 Berna.
 
-15
+13
 
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
