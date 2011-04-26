@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Ordinanza del 28 giugno 2006 che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2011-02-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20110222/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20110222-it-pdf-a.pdf"
+version: "2011-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20110427/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20110427-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Bielorussia
 
 946.231.116.9
 
-del 28 giugno 2006 (Stato 22 febbraio 2011)
+del 28 giugno 2006 (Stato 27 aprile 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -148,8 +148,6 @@ La presente ordinanza entra in vigore il 29 giugno 2006.
 
 3
 
-5.
-
 4.
 
 3.
@@ -158,67 +156,35 @@ La presente ordinanza entra in vigore il 29 giugno 2006.
 
 1.
 
-Mogilev
-Zagorsk (Sergijev Posad)
-
-1.10.1963
+Рубiнаў
+Анатоль
+Мiкалаевiч
 
 РУБИНОВ
 Анатолий
 Николаевич
-ПРОЛЕСКОВСК
-ИЙ Олег
-Витольдович
-
-Minsk
-
-Parahonsk, Pinsk
-district
-
-4.4.1939
-
-11.2.1954
-
-Kopys, Vitebsk
-district
-
-Рубiнаў
-Анатоль
-Мiкалаевiч
-Праляскоўскi
-Алег
-Вiтольдавiч
-
-НЕВЫГЛАС
-Геннадий
-Николаевич
-
-Невыглас
-Генадзь
-Мiкалаевiч
-
-30.8.1954
-
-PLACE OF BIRTH
-
-24.10.1972
-
-ЛУКАШЕНКО
-Александр
-Григорьевич
-
-Лукашенка
-Аляксандр
-Рыгоравiч
-
-DATE OF
-BIRTH
 
 Пяткевiч
 ПЕТКЕВИЧ
 Наталля
 Наталья
 Уладзiмiраўна Владимировна
+
+НЕВЫГЛАС
+Геннадий
+Николаевич
+
+ЛУКАШЕНКО
+Александр
+Григорьевич
+
+Лукашэнка
+Аляксандр
+Рыгоравiч
+
+Нявыглас
+Генадзь
+Мiкалаевiч
 
 NAMES
 (Russian spelling)
@@ -227,20 +193,48 @@ NAMES
 (Belarusian
 spelling)
 
-Nuovo testo giusta il n. I dell’O del DFE del 14 feb. 2011, in vigore dal 22 feb. 2011 (RU 2011 783).
+4.4.1939
 
+24.10.1972
+
+11.2.1954
+
+30.8.1954
+
+DATE OF
+BIRTH
+
+Mogilev
+
+Minsk
+
+Parahonsk,
+Pinsk district
+
+Kopys,
+Vitebsk
+district
+
+PLACE OF
+BIRTH
+
+Nuovo testo giusta il n. I dell’O del DFE del 21 apr. 2011, in vigore dal 27 apr. 2011 (RU 2011 1673).
+
+Lukashenka, Aliaksandr
+Ryhoravich
 Lukashenko, Aleksandr
-Grigorievich (Lukashenka, Alaksandr
-Ryhoravich)
+Grigorievich
+Niavyhlas, Henadz
+Mikalaevich
 Nevyglas, Gennadi
-Nikolaevich (Nievyhlas, Hienadz Mikalaevich)
-Petkevich, Natalya
-Vladimirovna (Piatkevich, Natallia Uladzimirauna)
-Rubinov, Anatoli
-Nikolaevich (Rubinau,
-Anatol Mikalaevich)
-Proleskovsky, Oleg
-Vitoldovich (Pralaskouski, Aleh Vitoldavich)
+Nikolaevich
+Piatkevich, Natallia
+Uladzimirauna
+Petkevich, Natalia
+Vladimirovna (Petkevich,
+Natalya Vladimirovna)
+Rubinau, Anatol Mikalaevich
+Rubinov, Anatoli Nikolaevich
 
 NAMES
 (English transcription)
@@ -254,16 +248,17 @@ Persone fisiche, imprese e organizzazioni alle quali si applicano le misure di c
 
 946.231.116.9
 
-Minister of Information
-
-Deputy Head in charge
-of Media
+Chairman of the Upper
+House of Parliament,
+Former Deputy Head in
+charge of Media and
+Ideology of the Administration of the President
 
 Former Deputy Head of
 President's Administration
 
-Head of President's
-Administration
+Former Deputy Head of
+President's Administration
 
 President
 
@@ -274,91 +269,102 @@ Allegato 13
 
 Commercio con l'estero
 
-ГОЛОВАНОВ
-Виктор
-Григорьевич
-ЗИМОВСКИЙ
-Александр
-Леонидович
-КОНОПЛЕВ
-Владимир
-Николаевич
-ЧЕРГИНЕЦ
-Николай
-Иванович
-
-Галаванаў
-Вiктар
-Рыгоравiч
-
-Зiмоўскi
-Аляксандр
-Леанiдавiч
-
-Канаплёў
-Уладзiмiр
-Мiкалаевiч
-
-Чаргiнец
-Мiкалай
-Iванавiч
-
-11.
-
 10.
 
 9.
 
 8.
 
-РУСАКЕВИЧ
-Владимир
-Васильевич
+Rusakevich, Uladzimir
+Vasilievich
+Rusakevich, Vladimir
+Vasilievich
+Halavanau, Viktar Ryhoravich
+Golovanov, Viktor Grigorievich
+Zimouski Aliaksandr
+Leanidavich
+Zimovski, Aleksandr
+Leonidovich
+Kanapliou, Uladzimir
+Mikalaevich
+Konoplev, Vladimir
+Nikolaevich
+
+7.
+
+Канаплёў
+Уладзiмiр
+Мiкалаевiч
+
+Зiмоўскi
+Аляксандр
+Леанiдавiч
+
+Галаванаў
+Вiктар
+Рыгоравiч
 
 Русакевiч
 Уладзiмiр
 Васiльевiч
 
-Rusakevich, Vladimir
-Vasilievich (Rusakevich, Uladzimir Vasilievich)
-Golovanov, Viktor
-Grigoryevich (Halavanau, Viktar Ryhoravich)
-Zimovski, Aleksandr
-Leonidovich (Zimouski
-Alaksandr Lieanidavich; Zimovsky, Alexander Leonidovich)
-Konopliev, Vladimir
-Nikolaevich (Kanapliou, Uladzimir Mikalaevich)
-Cherginets, Nikolai
-Ivanovich (Charhiniets,
-Mikalai Ivanavich)
+Радзькоў
+Аляксандр
+Мiхайлавiч
 
-7.
+Radzkou, Aliaksandr
+Mikhailavich
+Radkov, Aleksandr
+Mikhailovich
+
+6.
+
+КОНОПЛЕВ
+Владимир
+Николаевич
+
+ЗИМОВСКИЙ
+Александр
+Леонидович
+
+ГОЛОВАНОВ
+Виктор
+Григорьевич
+
+РУСАКЕВИЧ
+Владимир
+Васильевич
 
 РАДЬКОВ
 Александр
 Михайлович
 
+ПРОЛЕСКОВС
+КИЙ Олег
+Витольдович
+
+Праляскоўскi
+Алег
+Вiтольдавiч
+
+Praliaskouski, Aleh Vitoldavich
+Proleskovski, Oleg
+Vitoldovich (Proleskovsky,
+Oleg Vitoldovich
+
 NAMES
 (Russian spelling)
-
-Radkov, Aleksandr
-Радзькоў
-Mikhailovich (RadzАляксандр
-kou, Alaksandr Mikhai- Мiхайлавiч
-lavich)
 
 NAMES
 (Belarusian
 spelling)
 
-6.
+5.
 
 NAMES
 (English transcription)
 
 Provvedimenti nei confronti della Bielorussia
-
-17.10.1937
 
 3.1.1954
 
@@ -370,43 +376,41 @@ Provvedimenti nei confronti della Bielorussia
 
 1.7.1951
 
+1.10.1963
+
 DATE OF
 BIRTH
 
-Akulintsi, д.
-Акулинцы
-Могилевского
-района
-Minsk
+Akulintsi,
+Mogilev
+district
 
 Germany
 
-Botnia, Вотня
-Быховского
-района
-Могилевской
-области
-Vygonoshchi,
-Выгонощи,
-Брестская
-область
 Borisov
 
-PLACE OF BIRTH
+Vygonoshchi,
+Brest district
+
+Botnia,
+Mogilev
+district
+
+Zagorsk
+(Sergijev
+Posad/ Russia)
+
+PLACE OF
+BIRTH
 
 ADDRESS
 
 PASSPORT
 NUMBER
 
-5
-
-Chairman of the Foreign
-Affairs Committee of
-the Upper House
-
-Chairman of the Lower
-House of the Parliament
+Former Chairman of the
+Lower House of the
+Parliament
 
 Former President of the
 State television
@@ -420,89 +424,93 @@ Deputy Head of the
 Administration of the
 President
 
+Minister of Information
+
 POSITION
+
+5
 
 946.231.116.9
 
-Orda, Mikhail Sergeievich (Orda, Mikhail
-Siarhieevich)
-
-Lozovik, Nikolai
-Ivanovich (Lazavik,
-Mikalai Ivanavich)
-
-Miklashevich, Petr
-Petrovich (Miklashevich, Piotr Piatrovich)
-
-Slizhevski, Oleg
-Leonidovich (Slizheuski, Aleh Leanidavich)
-Khariton, Aleksandr
-(Kharyton, Alaksandr)
-
-13.
-
-14.
+Miklashevich, Piotr Piatrovich
+Miklashevich, Petr Petrovich
+Slizheuski, Aleh Leanidavich
+Slizhevski, Oleg Leonidovich
 
 15.
 
-16.
-
 6
 
-17.
+16.
 
-Kostian, Sergei Ivanovich (Kastsian, Siarhiei
-Ivanavich),
+Lazavik, Mikalai Ivanavich
+Lozovik, Nikolai Ivanovich
+
+Charhinets, Mikalai Ivanavich
+Cherginets, Nikolai Ivanovich
+Kastsian, Siarhei Ivanavich
+Kostian, Sergei Ivanovich
+(Kostyan, Sergey Ivanovich)
+Orda, Mikhail Siarheevich
+Orda, Mikhail Sergeievich
+
+14.
+
+13.
 
 12.
+
+11.
 
 NAMES
 (English transcription)
 
 946.231.116.9
 
-ХАРИТОН
-Александр
-
-СЛИЖЕВСКИЙ
-Олег Леонидович
+ЛОЗОВИК
+Николай
+Иванович
 
 Слiжэўскi
 Алег
 Леанiдавiч
 
-Харытон
-Аляксандр
-
-МИКЛАШЕВИЧ
-Петр Петрович
-
-ЛОЗОВИК
-Николай
-Иванович
-
-ОРДА Михаил
-Сергеевич
-
-КОСТЯН Сергей
-Иванович
-
-NAMES
-(Russian spelling)
+СЛИЖЕВСКИЙ
+Олег
+Леонидович
 
 Мiклашэвiч
-Пётр
-Пятровiч
+МИКЛАШЕВИ
+Пётр Пятровiч Ч Петр
+Петрович
 
 Лазавiк
 Мiкалай
 Iванавiч
 
-Орда Мiхаiл
-Сяргеевiч
+ОРДА Михаил
+Сергеевич
+
+КОСТЯН
+Сергей
+Иванович
 
 Касцян
 Сяргей
+Iванавiч
+
+Орда Мiхаiл
+Сяргеевiч
+
+ЧЕРГИНЕЦ
+Николай
+Иванович
+
+NAMES
+(Russian spelling)
+
+Чаргiнец
+Мiкалай
 Iванавiч
 
 NAMES
@@ -517,68 +525,79 @@ spelling)
 
 15.1.1941
 
+17.10.1937
+
 DATE OF
 BIRTH
 
-Usokhi, Mogilevdistrict,
-Усохи
-Кличевского
-района
-Могилевской
-области
-Diatlovo, Grodnodistrict,
+Diatlovo,
+Grodno
+district,
 Дятлово
 Гродненской
 области
 Nevinyany,
-Minskdistrict,
+Minsk district,
 Невиняны
-Вилейского рна Минской обл
-Kosuta,
-Minskdistrict,
-Косута
-Минской
-области
+Вилейского
+р-на
+Минской обл
+Kosuta, Minsk
+District
 
-PLACE OF BIRTH
+Usokhi,
+Mogilev
+district
+
+Minsk
+
+PLACE OF
+BIRTH
 
 ADDRESS
 
 PASSPORT
 NUMBER
 
-Consultant of the
-Division of Social
-Organisations, Parties
-and NGOs of the Ministry of Justice
-
-Member, CEC
+CEC Member
 
 Prosecutor General
 
-Secretary, CEC
+Secretary of the CEC
 
 Member of the Upper
-House, leader of BRSM
+House, former leader of
+BRSM
 
 Chairman of the Foreign
 Affairs Committee of
 the Lower House
 
+Chairman of the Foreign
+Affairs Committee of
+the Upper House
+
 POSITION
 
 Commercio con l'estero
 
-Dementei, Vasili
-Ivanovich (Dzemiantsiei, Vasil Ivanavich)
-Kozik, Leonid Petrovich (Kozik, Leanid
-Piatrovich)
+Smirnou, Iauhen Aliaksandravich (Smirnou,
+Yauhen Aliaksandravich)
+Smirnov, Evgeni Aleksandrovich (Smirnov,
+Yevgeni Aleksandrovich)
+Ravutskaia, Nadzeia Zalauna (Ravutskaya, Nadzeya
+Zalauna)
+Reutskaia, Nadezhda
+Zalovna (Reutskaya,
+Nadezhda Zalovna)
+Trubnikau, Mikalai Aliakseevich
+Trubnikov, Nikolai Alekseevich
+Kupryianau, Mikalai Mikhailavich
+Kupriianov, Nikolai Mikhailovich (Kuprianov, Nikolai
+Mikhailovich; Kupriyanov,
+Nikolai Mikhailovich)
 
-23.
-
-24.
-
-22.
+18.
 
 21.
 
@@ -586,66 +605,23 @@ Piatrovich)
 
 19.
 
-Smirnov, Evgeni
-Aleksandrovich (Smirnou, Yauhien Alaksandravich
-Reutskaia, Nadezhda
-Zalovna (Ravutskaya,
-Nadzieja Zalauna)
-Trubnikov, Nikolai
-Alekseievich (Trubnikau, Mikalai Alakseevich)
-Kuprianov, Nikolai
-Mikhailovich (Kupryianau, Mikalai Mikhailavich)
-Sukhorenko, Stepan
-Nikolaevich (Sukharenka, Stsiapan Mikalaevich)
+Kharyton, Aliaksandr
+Khariton, Aleksandr
 
-18.
+17.
 
 NAMES
 (English transcription)
 
-Дземянцей
-Васiль
-Iванавiч
-Козiк Леанiд
-Пятровiч
+ХАРИТОН
+Александр
 
-Сухарэнка
-Сцяпан
-Мiкалаевiч
+NAMES
+(Russian spelling)
 
-ДЕМЕНТЕЙ
-Василий
-Иванович
-КОЗИК Леонид
-Петрович
-
-СУХОРЕНКО
-Степан
-Николаевич
-
-13.7.1948
-
-27.1.1957
-
-Borisov
-
-Zdudichi, Gomel
-district, Здудичи
-Светлогорского
-района
-Гомельской
-области
-
-Head of the Federation
-of Trade Unions
-
-First deputy, KGB
-
-Chairman of KGB
-
-Deputy Prosecutor
-General
-
+ТРУБНИКОВ
+Николай
+Алексеевич
 КУПРИЯНОВ
 Николай
 Михайлович
@@ -654,60 +630,26 @@ General
 Мiкалай
 Мiхайлавiч
 
-First Deputy of the
-Chairman of the Economic Court
-
-POSITION
-
-Judge of the Partizanskiy disctrict of
-Minsk
-
-PASSPORT
-NUMBER
-
-ТРУБНИКОВ
-Николай
-Алексеевич
-
-Riazan district,
-Russia
-
-ADDRESS
-
-Judge of the Moscow
-district of Minsk
-
-15.3.1949
-
-PLACE OF BIRTH
-
 РЕУТСКАЯ
-Надежда Заловна
+Надежда
+Заловна
 
-CМИРНОВ
-Евгений
-Александрович
-
-DATE OF
-BIRTH
-
-7
-
-946.231.116.9
-
-Смiрноў
-Яўген
-Аляксандравi
-ч
-Равуцкая
-Надзея
-Залаўна
 Трубнiкаў
 Мiкалай
 Аляксеевiч
 
-NAMES
-(Russian spelling)
+Равуцкая
+Надзея
+Залаўна
+
+Смiрноў
+CМИРНОВ
+Яўген
+Евгений
+Аляксандравiч Александрович
+
+ХАРИТОН
+Александр
 
 NAMES
 (Belarusian
@@ -715,32 +657,45 @@ spelling)
 
 Provvedimenti nei confronti della Bielorussia
 
-Kurlovich, Vladimir
-Anatolievich (Kurlovich, Uladzimir Anatolievich)
-Metelitsa, Nikolai
-Timofeievich (Miatsielitsa, Mikalai Tsimafeevich)
-Pishchulenok, Mikhail
-Vasilievich (Pishchulenak, Mikhail Vasilievich)
+15.3.1949
 
-29.
+DATE OF
+BIRTH
+
+Riazan
+district, Russia
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+7
+
+Former Deputy Prosecutor General
+
+Judge of the Partizanski
+district of Minsk
+
+Judge of the Partizanski
+district of Minsk
+
+Consultant of the
+Division of Social
+Organisations, Parties
+and NGOs of the
+Ministry of Justice
+First Deputy of the
+Chairman of the Economic Court
+
+POSITION
+
+946.231.116.9
 
 8
-
-31.
-
-30.
-
-Karpenko, Igor Vasilievich (Karpenka, Ihar
-Vasilievich)
-
-Koleda, Aleksandr
-Mikhailovich (Kalada,
-Alaksandr Mikhailavich)
-Mikhasev, Vladimir
-Ilich (Mikhasiou,
-Uladzimir Iliich)
-Luchina, Leonid
-Aleksandrovich
 
 28.
 
@@ -750,171 +705,223 @@ Aleksandrovich
 
 25.
 
+24.
+
+23.
+
+22.
+
+Luchyna, Leanid Aliaksandravich
+Luchina, Leonid Aleksandrovich
+Karpenka, Ihar Vasilievich
+Karpenko, Igor Vasilievich
+
+Sukharenka, Stsiapan
+Mikalaevich
+Sukhorenko, Stepan Nikolaevich
+Dzemiantsei, Vasil Ivanavich (Dzemyantsey, Vasil
+Ivanovich)
+Dementei, Vasili Ivanovich
+(Dementey, Vasili Ivanovich)
+Kozik, Leanid Piatrovich
+Kozik, Leonid Petrovich
+Kaliada, Aliaksandr Mikhailavich
+Koleda, Aleksandr Mikhailovich
+Mikhasiou, Uladzimir Ilich
+Mikhasev, Vladimir Ilich
+
 NAMES
 (English transcription)
 
 946.231.116.9
 
-КАРПЕНКО
-28.4.1964
-Игорь Васильевич
-
-КУРЛОВИЧ
-Владимир
-Анатольевич
-МЕТЕЛИЦА
-Николай
-Тимофеевич
-ПИЩУЛЕНОК
-Михаил
-Васильевич
-
-Курловiч
-Уладзiмiр
-Анатольевiч
-
-Мяцелiца
-Мiкалай
-Цiмафеевiч
-
-Пiшчулёнак
-Мiхаiл
-Васiльевiч
-
-18.11.1947
-
 МИХАСЕВ
-Владимир Ильич
-
-Мiхасёў
-Уладзiмiр
-Iльiч
-Лучына
-Леанiд
-Аляксандравi
-ч
-Карпенка Iгар
-Васiльевiч
-ЛУЧИНА Леонид
-Александрович
+Владимир
+Ильич
 
 КОЛЕДА
 Александр
 Михайлович
 
+КОЗИК Леонид
+Петрович
+
+ДЕМЕНТЕЙ
+Василий
+Иванович
+
+СУХОРЕНКО
+Степан
+Николаевич
+
+NAMES
+(Russian spelling)
+
+Карпенка Iгар
+Васiльевiч
+
+КАРПЕНКО
+Игорь
+Васильевич
+
+Лучына
+ЛУЧИНА
+Леанiд
+Леонид
+Аляксандравiч Александрович
+
+Мiхасёў
+Уладзiмiр
+Iльiч
+
 Каляда
 Аляксандр
 Мiхайлавiч
 
-DATE OF
-BIRTH
+Козiк Леанiд
+Пятровiч
 
-NAMES
-(Russian spelling)
+Дземянцей
+Васiль
+Iванавiч
+
+Сухарэнка
+Сцяпан
+Мiкалаевiч
 
 NAMES
 (Belarusian
 spelling)
 
-Novokuznetsk,
-Russia
-Новокузнецк
-Кемеровской
-области, Россия
+28.4.1964
+
+18.11.1947
+
+13.7.1948
+
+27.1.1957
+
+DATE OF
+BIRTH
+
+Novokuznetsk, Russia
 
 Minsk district
 
-PLACE OF BIRTH
+Borisov
+
+Zdudichi,
+Gomel district
+
+PLACE OF
+BIRTH
 
 ADDRESS
 
 PASSPORT
 NUMBER
 
-Сhairman of the CEC of
-the Vitebsk district
-
-Сhairman of the CEC of
-the Mogilev district
-
-Сhairman of the CEC of
-the Minsk district
-
 Head of Regional
 Election Commission
 (REC), Minsk City
 
-Сhairman of the CEC of
-the Grodno district
+Former Сhairman of the
+Regional Election
+Committee (REC) of the
+Gomel district
+Former Сhairman of the
+REC of the Grodno
+district
 
-Сhairman of the CEC of
-the Gomel district
+CEC Member
 
-Member, CEC
+Head of the Federation
+of Trade Unions
+
+First deputy, KGB
+
+Former Chairman of
+KGB
 
 POSITION
 
 Commercio con l'estero
 
-Ribakov, Aleksei
+Bortnik, Siarhei Aliaksandrovich (Bortnik,
+Siarhey Aliaksandrovich)
+Bortnik, Sergei Aleksandrovich (Bortnik,
+Sergey Aleksandrovich)
 
-Bortnik, Sergei Aleksandrovich
-
-Iasinovich, Leonid
-Stanislavovich
-
-Migun, Andrei Arkadievich
-
-Sheiman, Victor Vladimirovich
-
-Naumov, Vladimir
-Vladimïrovich
-
-Pavlichenko, Dmitri
-Valeriyevich (Pavliuchenko, Dmitry)
+Iasianovich, Leanid Stanislavavich (Yasianovich,
+Leanid Stanislavavich)
+Iasenovich, Leonid Stanislavovich (Yasenovich,
+Leonid Stanislavovich
 
 32.
 
 33.
 
-34.
+31.
 
-35.
+30.
 
-36.
+Kurlovich, Uladzimir
+Anatolievich
+Kurlovich, Vladimir Anatolievich
+Miatselitsa, Mikalai Tsimafeevich
+Metelitsa, Nikolai Timofeevich
+Rybakou, Aliaksei (Rybakov, Aliaksey)
+Rybakov, Aleksei (Rybakov, Alexey)
 
-37.
-
-38.
+29.
 
 NAMES
 (English transcription)
 
-НАУМОВ
-Владимир
-Владимирови
-ч
-Павличенко,
-Дмитрий
-Валериевич
-
-ШЕЙМАН
-Виктор
-Владимирови
-ч
-
-Бортнiк
-Сяргей
-Аляксандравi
-ч
-Ясiновiч
-Леанiд
-Станiслававiч
-Мiгун Андрэй
-Аркадзевiч
+РЫБАКОВ
+Алексей
 
 Рыбакоў
 Аляксей
+
+DATE OF
+BIRTH
+
+Ясяновiч
+Леанiд
+Станiслававiч
+
+ЯСЕНОВИЧ
+Леонид
+Станиславович
+
+26.11.1961
+
+28.5.1953
+Бортнiк
+БОРТНИК
+Сяргей
+Сергей
+Аляксандравiч Александрович
+
+МЕТЕЛИЦА
+Николай
+Тимофеевич
+
+КУРЛОВИЧ
+Владимир
+Анатольевич
+
+NAMES
+(Russian spelling)
+
+Мяцелiца
+Мiкалай
+Цiмафеевiч
+
+Курловiч
+Уладзiмiр
+Анатольевiч
 
 NAMES
 (Belarusian
@@ -922,85 +929,48 @@ spelling)
 
 Provvedimenti nei confronti della Bielorussia
 
-DATE OF
-BIRTH
+Buchani,
+Vitebsk
+district
 
-ЯСИНОВИЧ
-Леонид
-Станиславович
-МИГУН Андрей
-Аркадевич
-
-1966
-
-7.2.1956
-
-26.5.1958
-
-5.2.1978
-
-26.11.1961
-
-БОРТНИК Сергей 28.5.1953
-Александрович
-
-РЫБАКОВ
-Алексей
-
-NAMES
-(Russian spelling)
-
-Ul. Jesenina
-31-1-104,
 Minsk
-Ul. Surganovo 80263, Minsk
 
-ADDRESS
+PLACE OF
+BIRTH
 
 MP0469554
 
 PASSPORT
 NUMBER
 
-Vitebsk
-
-Smolensk
-
-Buchani, Vitebsk Ul. Gorovtsa MP0515811
-district
+Ul. Gorovtsa MP0515811
 4-104,
 Minsk
+
+Ul. Surganovo 80263, Minsk
+
+Ul. Yesenina
+31-1-104,
 Minsk
-UI. GoMP1313262
-retskovo
-Maksima 5316, Minsk
-Grodno region
 
-Minsk
-
-PLACE OF BIRTH
-
-Former Member of the
-Security Council,
-actually Special Assistant/Aid to the
-President
-Former Minister of
-Interior, actually Chairman of the National
-Hockey Federation
-Head of the Special
-Response Group at the
-ministry of Interior
-(SOBR)
+ADDRESS
 
 Judge of the Minsk
-Tsentralny District
-Court
+Central District Court
+
 Public Prosecutor
 
 Judge of the Minsk
-Moskovsky District
+Moskovski District
 Court
-Public Prosecutor
+
+Former Сhairman of the
+REC of the Mogilev
+district
+
+Former Сhairman of the
+REC of the Minsk
+district
 
 POSITION
 
@@ -1008,49 +978,313 @@ POSITION
 
 946.231.116.9
 
-Podobed, Iuri Nikolaevich (Podobed Yuri
-Nikolaevich)
-Lukashenko, Viktor
-Aleksandrovich
-
-Bazanov, Aleksandr
-Viktorovich
-
-Gusev, Aleksei Viktorovich
-
-Krishtapovich, Lev
-Efstafievich
-
-Kolos, Elena Petrovna
-
-Makei, Vladimir
-Vladimirovich
-
-40.
-
-42.
-
-43.
-
-44.
-
-45.
-
-46.
-
 10
 
-41.
+38.
 
-Ermoshina, Lidia
-Mikhailovna (Yermoshina Lydia Mihajlovna)
+37.
 
-39.
+36.
+
+35.
+
+34.
+
+Paulichenka, Dzmitry
+Valerievich
+Pavlichenko, Dmitri Valerievich (Pavlichenko,
+Dmitriy Valeriyevich)
+
+Mihun, Andrei Arkadzevich
+(Mihun, Andrey Arkadzevich)
+Migun, Andrei Arkadievich
+(Migun, Andrey Arkadievich)
+Sheiman, Viktar Uladzimiravich (Sheyman, Viktar
+Uladzimiravich)
+Sheiman, Viktor Vladimirovich (Sheyman, Viktor
+Vladimirovich)
+Navumau, Uladzimir
+Uladzimiravich
+Naumov, Vladimir Vladimirovich
+Sivakov, Iury (Yurij, Yuri)
+Leonidovich
 
 NAMES
 (English transcription)
 
 946.231.116.9
+
+Паўлiчэнка
+Дзмiтрый
+Валер'евiч
+
+Навумаў
+Уладзiмiр
+Уладзiмiравiч
+
+Павличенко,
+Дмитрий
+Валериевич
+
+Сиваков, Юрий
+Леонидович
+
+ШЕЙМАН
+Виктор
+Владимирович
+
+1966
+
+5.8.1946
+
+7.2.1956
+
+26.5.1958
+
+Vitebsk
+
+Sakhalin
+Region
+
+Smolensk
+
+Grodno region
+
+PLACE OF
+BIRTH
+
+Шэйман
+Вiктар
+Уладзiмiравiч
+
+DATE OF
+BIRTH
+
+Minsk
+
+NAMES
+(Russian spelling)
+
+Мiгун Андрэй МИГУН Андрей 5.2.1978
+Аркадзевiч
+Аркадевич
+
+NAMES
+(Belarusian
+spelling)
+
+PASSPORT
+NUMBER
+
+UI. GoMP1313262
+retskovo
+Maksima 5316, Minsk
+
+ADDRESS
+
+Former Minister of
+Tourism and former
+Minister of Interior
+Head of the Special
+Response Group at the
+ministry of Interior
+(SOBR)
+
+Former Minister of
+Interior
+
+Former Secretary of the
+Security Council,
+actually Special
+Assistant/Aid to the
+President
+
+Public Prosecutor
+
+POSITION
+
+Commercio con l'estero
+
+43.
+
+42.
+
+41.
+
+40.
+
+39.
+
+Iarmoshyna, Lidziia Mikhailauna (Yarmoshyna, Lidzia
+Mikhailauna; Yarmoshyna,
+Lidziya Mikhailauna)
+Ermoshina, Lidiia Mikhailovna (Yermoshina, Lidia
+Mikhailovna; Yermoshina,
+Lidiya Mikhailovna)
+Padabed, Iury Mikalaevich
+(Padabed, Yury Mikalaevich)
+Podobed, Iuri Nikolaevich
+(Podobed, Yuri Nikolaevich)
+Lukashenka, Viktar Aliaksandravich
+Lukashenko, Viktor Aleksandrovich
+Bazanau, Aliaksandr Viktaravich
+Bazanov, Aleksandr Viktorovich
+Guseu, Aliaksei Viktaravich
+Gusev, Aleksei Viktorovich
+(Gusev, Alexey Viktorovich)
+
+NAMES
+(English transcription)
+
+Подобед, Юрий
+Николаевич
+
+ЕРМОШИНА
+Лидия
+Михайловна
+
+NAMES
+(Russian spelling)
+
+Гусеў
+Аляксей
+Вiктаравiч
+
+Базанаў
+Аляскандр
+Вiктаравiч
+Гусев Алексей
+Викторович
+
+Базанов
+Александр
+Викторович
+
+Лукашэнка
+Виктор
+Вiктар
+Александрович
+Аляксандравiч
+
+Падабед
+Юрый
+Мiкалаевiч
+
+Ярмошына
+Лiдзiя
+Мiхайлаўна
+
+NAMES
+(Belarusian
+spelling)
+
+Provvedimenti nei confronti della Bielorussia
+
+1976
+
+5.3.1962
+
+29.1.1953
+
+DATE OF
+BIRTH
+
+Slutsk (Minsk
+Region)
+
+Slutsk (Minsk
+Region)
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+11
+
+1st Deputy Director,
+Information and Analytical Center of the
+Administration of the
+President
+
+Director, Information
+and Analytical Center of
+the Administration of
+the President
+
+Assistant/Aid to the
+President in National
+Security Affairs
+
+Unit for Special Purposes, Ministry of Interior
+
+Chairwoman of the
+Central Election
+Commission of Belarus
+(CEC)
+
+POSITION
+
+946.231.116.9
+
+Makei, Uladzimir Uladzimiravich (Makey, Uladzimir
+Uladzimiravich)
+Makei, Vladimir Vladimirovich (Makey, Vladimir
+Vladimirovich)
+Iancheuski, Usevalad
+Viachaslavavich (Yancheuski, Usevalad Vyachaslavavich)
+Ianchevski, Vsevolod
+Viacheslavovich (Yanchevski, Vsevolod Vyacheslavovich
+Maltsau, Leanid Siamionavich Maltsev, Leonid
+Semenovich
+
+46.
+
+12
+
+48.
+
+47.
+
+45.
+
+Kryshtapovich, Leu Eustafievich (Kryshtapovich, Leu
+Yeustafievich)
+Krishtapovich, Lev Evstafievich (Krishtapovich, Lev
+Yevstafievich)
+Kolas, Alena Piatrovna
+Kolos, Elena Petrovna
+(Kolos, Yelena Petrovna)
+
+44.
+
+NAMES
+(English transcription)
+
+946.231.116.9
+
+Мальцаў
+Леанiд
+Сямёнавiч
+
+Янчэўскi
+Усевалад
+Вячаслававiч
+
+Макей
+Уладзiмiр
+Уладзiмiравiч
+
+МАЛЬЦЕВ
+Леонид
+Семенович
+
+ЯНЧЕВСКИЙ
+Всеволод
+Вячеславович
 
 МАКЕЙ
 Владимир
@@ -1059,118 +1293,68 @@ NAMES
 Колос Елена
 Петровна
 
-Криштапович Лев
+Криштапович
+Лев
 Евстафьевич
 
-Лукашенко
-Виктор
-Александрович
-Базанов
-Александр
-Викторович
-Гусев Алексей
-Викторович
+Крыштаповiч
+Леў
+Еўстафьевiч
 
-5.8.1958
-
-1976
-
-5.3.1962
-
-Подобед,
-Юрий
-Николаевич
-
-DATE OF
-BIRTH
-
-29.1.1953
+Колас Алена
+Пятроўна
 
 NAMES
 (Russian spelling)
-
-ЕРМОШИНА
-Лидия
-Михайловна
 
 NAMES
 (Belarusian
 spelling)
 
+29.8.1949
+
+22.4.1976
+
+5.8.1958
+
+DATE OF
+BIRTH
+
+Vetenevka,
+Slonim raion,
+Grodno
+Region
+
+Borisov
+
 Grodno region
 
-Slutsk (Minsk
-Region)
-
-Slutsk (Minsk
-Region)
-
-PLACE OF BIRTH
+PLACE OF
+BIRTH
 
 ADDRESS
 
 PASSPORT
 NUMBER
 
-Assistant/Aid to the
-President in National
-Security Affairs
-Director, Information
-and Analytical Center of
-the President
-1st Deputy Director,
-Information and Analytical Center of the
-President
+Secretary of the Security
+Council
+
+Assistant to the President, Head of the
+Ideological Department
+of the President Administration
+
 Deputy Director, Information and Analytical
-Center of the President
-Deputy Director, Information and Analytical
-Center of the President
+Center of the Administration of the President
 Head of the President
 Adminstration
 
-Chairwoman of the
-Central Election Commission of Belarus
-(CEC)
-Unit for Special Purposes, Ministry of Interior
+Deputy Director, Information and Analytical
+Center of the Administration of the President
 
 POSITION
 
 Commercio con l'estero
-
-Maltsev, Leonid Semenovich
-
-Tiurin, Andrei
-
-Ipatov, Vadim Dmitrievich
-
-Bushnaia, Natalia
-Vladimirovna
-Bushchik, Vasili
-Vasilevich
-Katsubo, Svetlana
-Petrovna
-Kiseleva, Nadezhda
-Nikolaevna
-
-Podoliak, Eduard
-Vasilievich
-Rakhmanova, Marina
-Iurievna
-Shchurok, Ivan, Antonovich
-
-48.
-
-49.
-
-50.
-
-51.
-
-55.
-
-57.
-
-56.
 
 54.
 
@@ -1178,177 +1362,160 @@ Shchurok, Ivan, Antonovich
 
 52.
 
-Ianchevski, Vsevolod
-Viacheslavovich
+51.
 
-47.
+50.
+
+49.
 
 NAMES
-(English transcription)
+(Russian spelling)
+
+ИПАТОВ
+Вадим
+Дмитриевич
+
+Кацубо,
+Светлана
+Петровна
+Киселева,
+Надежда
+Николаевна
+
+Бущик, Василий
+Васильевич
+
+Бушная
+Бушная,
+Наталля
+Наталья
+Уладзiмiраўна Владимировна
+
+Iпатаў Вадзiм
+Дзмiтрыевiч
+
+Уцюрын
+Втюрин,
+Андрэй
+Андрей
+Аляксандравiч Александрович
 
 NAMES
 (Belarusian
 spelling)
 
-Provvedimenti nei confronti della Bielorussia
+Бушчык
+Васiль
+Васiльевiч
+Katsuba, Sviatlana Piatrouna Кацуба
+Katsubo, Svetlana Petrovna Святлана
+Пятроўна
+Kisialiova, Nadzeia MikaКiсялёва
+laeuna (Kisyaliova, Nadzeya Надзея
+Mikalaeuna)
+Мiкалаеўна
+Kiseleva, Nadezhda Nikolaevna
 
-Бушная, Наталья
-Владимировна
-Бущик, Василий
-Васильевич
-Кацубо, Светлана
-Петровна
-Киселева,
-Надежда
-Николаевна
-Подоляк, Эдуард
-Васильевич
-Рахманова,
-Марина Юрьевна
-Щурок, Иван
-Антонович
-
-ИПАТОВ Вадим
-Дмитриевич
-
-МАЛЬЦЕВ
-Леонид
-Семенович
-Тюрин, Андрей
-
-ЯНЧЕВСКИЙ
-Всеволод
-Вячеславович
+Utsiuryn, Andrei Aliaksandravich (Utsiuryn,
+Andrey Aliaksandravich;
+Utsyuryn, Andrei Aliaksandravich)
+Vtiurin, Andrei Aleksandrovich (Vtiurin, Andrey
+Aleksandrovich; Vtyurin,
+Andrei Aleksandrovich)
+Ipatau, Vadzim Dzmitryevich
+Ipatov, Vadim Dmitrievich
+Bushnaia, Natallia Uladzimirauna (Bushnaya, Natallia
+Uladzimirauna)
+Bushnaia, Natalia Vladimirovna (Bushnaya, Natalya
+Vladimirovna
+Bushchyk, Vasil Vasilievich
+Bushchik, Vasili Vasilievich
 
 NAMES
-(Russian spelling)
+(English transcription)
 
-29.8.1949
+Provvedimenti nei confronti della Bielorussia
 
-22.4.1976
+1953
 
 DATE OF
 BIRTH
 
-Vetenevka,
-Slonim raion,
-Grodno Region
+Mogilev
 
-Borisov
-
-PLACE OF BIRTH
+PLACE OF
+BIRTH
 
 ADDRESS
 
 PASSPORT
 NUMBER
 
-Member, CEC
+CEC Member
 
-Member, CEC
+CEC Member
 
-Member, CEC
+CEC Member
 
-Member, CEC
+CEC Member
 
-Member, CEC
-
-Member, CEC
-
-11
+Deputy Chairperson,
+Central Electoral
+Commission (CEC)
 
 Head of the Security
 Detachment of the
 President
-Deputy Chairperson,
-Central Electoral Commission (CEC)
-Member, CEC
-
-Assistant to the President, Head of the
-Ideological Department
-of the President Administration
-Secretary of the Security
-Council
 
 POSITION
 
+13
+
 946.231.116.9
 
-Stosh, Nikolai Nikolaievich
-
-Savko, Valeri Iosifovich
-
-Vasiliev, Aleksei
-Aleksandrovich
-
-Berestov, Valeri Vasilevich
-
-Vasilievich, Grigoriy
-Alekseievich
-
-Shved, Andrei Ivanovich
-Lashin, Aleksandr
-Mikhailovich
+14
 
 60.
 
-61.
-
-62.
-
-63.
-
-64.
-
-65.
-
-12
-
-67.
-
-Konon, Viktor Aleksandrovich
-
-Kriukovski, Viacheslav
-Iefimovich
-
 59.
 
-66.
-
-Kiselev, Anatoli Semenovich
-
 58.
+
+57.
+
+56.
+
+55.
+
+Padaliak, Eduard Vasilievich (Padalyak, Eduard
+Vasilyevich)
+Podoliak, Eduard Vasilievich (Podolyak, Eduard
+Vasilyevich)
+Rakhmanava, Maryna
+Iurievna
+Rakhmanova, Marina
+Iurievna
+Shchurok, Ivan Antonavich
+Shchurok, Ivan Antonovich
+Kisialiou, Anatol Siamionavich
+Kiselev, Anatoli Semenovich (Kiselyov, Anatoli
+Semyonovich
+Krukouski, Viachaslau
+Iafimavich (Krukouski,
+Vyachaslau Yafimavich)
+Kriukovski, Viacheslav
+Iefimovich (Kryukovski,
+Vyacheslav Yefimovich)
+Stosh, Mikalai Mikalaevich
+Stosh, Nikolai Nikolaevich
 
 NAMES
 (English transcription)
 
 946.231.116.9
 
-NAMES
-(Belarusian
-spelling)
-
-ВАСИЛЕВИЧ
-Григорий
-Алексеевич
-Швед Андрей
-Иванович
-Лашин,
-Александр
-Михайлович
-Конон, Виктoр
-Александрович
-
-Васильев,
-Алексей
-Александрович
-Берестов, Валерий
-Васильевич
-
-Савко, Валерий
-Иосифович
-
-Стош, Николай
+Стош Мiкалай Стош, Николай
+Мiкалаевiч
 Николаевич
 
 Крюковский,
@@ -1359,105 +1526,155 @@ spelling)
 Анатолий
 Семенович
 
+Кiсялёў
+Анатоль
+Сямёнавiч
+
+Крукоўскi,
+Вячаслаў
+Яфiмавiч
+
+Щурок, Иван
+Антонович
+
+Шчурок Iван
+Антонавiч
+
+Рахманова,
+Марина
+Юрьевна
+
+Подоляк,
+Эдуард
+Васильевич
+
+Падаляк
+Эдуард
+Васiльевiч
+
+Рахманава
+Марына
+Юр'еўна
+
 NAMES
 (Russian spelling)
 
-13.2.1955
+NAMES
+(Belarusian
+spelling)
 
 DATE OF
 BIRTH
 
-PLACE OF BIRTH
+PLACE OF
+BIRTH
 
 ADDRESS
 
 PASSPORT
 NUMBER
 
-Deputy Prosecutor
-General
-
-Deputy Prosecutor
-General
-Deputy Prosecutor
-General
-
-Head of Regional
-Election Commission
-(REC), Brest
-Region
-Head of Regional
-Election Commission
-(REC), Vitebsk
-Region
 Head of Regional
 Election Commission
 (REC), Gomel Region
+
 Head of Regional
 Election Commission
-(REC), Grodno Region
+(REC), Vitebsk Region
+
 Head of Regional
 Election Commission
-(REC), Minsk Region
-Head of Regional
-Election Commission
-(REC), Mogilev Region
-Prosecutor General
+(REC), Brest Region
+
+CEC Member
+
+CEC Member
+
+CEC Member
 
 POSITION
 
 Commercio con l'estero
 
-Kulik, Nikolai Nikolaievich
-Dudkin, Anatoli Konstantynovich
+Vasilieu, Aliaksei Aliaksandravich (Vasilyeu,
+Aliaksey Aliaksandravich)
+Vasiliev, Aleksei Aleksandrovich (Vasilyev,
+Alexey Alexandrovich)
+Berastau, Valery Vasilievich
+Berestov, Valeri Vasilievich
+(Berestov, Valeriy Vasilyevich)
+Vasilevich, Ryhor Aliakseevich
+Vasilevich, Grigori Alekseevich (Vasilevich, Grigoriy Alekseyevich)
+Shved, Andrei Ivanavich
+Shved, Andrei Ivanovich
+(Shved, Andrey Ivanovich)
+Lashyn, Aliaksandr Mikhailavich
+Lashin, Aleksandr Mikhailovich
 
-Dranica, Aleksandr
-Nikolaievich
+62.
 
-Vileichik, Aleksandr
-Vladimirovich
+66.
 
-76.
+65.
 
-78.
+64.
 
-79.
+63.
 
-77.
+Sauko, Valery Iosifavich
+Savko, Valeri Iosifovich
 
-Sienkievich, Eduard
-Aleksandrovich
-
-Stuk, Aleksei Konstantinovich
-Kuklis, Nikolai Ivanovich
-Khmaruk, Sergei
-Konstantinovich
-Dysko, Gennadi Iosifovich
-Shaiev, Valentin
-Pietrovich
-Morozov, Viktor
-Nikolaievich
-Arkhipov, Aleksandr
-Mikhailovich
-
-75.
-
-74.
-
-73.
-
-72.
-
-71.
-
-70.
-
-69.
-
-68.
+61.
 
 NAMES
 (English transcription)
+
+ВАСИЛЕВИЧ
+Григорий
+Алексеевич
+
+Васiлевiч
+Рыгор
+Аляксеевiч
+
+Лашын
+Аляксандр
+Мiхайлавiч
+
+Лашин,
+Александр
+Михайлович
+
+Швед Андрей
+Иванович
+
+Берестов,
+Валерий
+Васильевич
+
+Берастаў
+Валерый
+Васiльевiч
+
+Швед Андрэй
+Iванавiч
+
+Васильев,
+Алексей
+Александрович
+
+Савко, Валерий
+Иосифович
+
+NAMES
+(Russian spelling)
+
+Саўко
+Валерый
+Iосiфавiч
+Васiльеў
+Аляксей
+Аляксандравiч
 
 NAMES
 (Belarusian
@@ -1465,211 +1682,302 @@ spelling)
 
 Provvedimenti nei confronti della Bielorussia
 
-Стук, Алексей
-Константинович
-Куклис, Николай
-Иванович
-Хмарук, Сергей
-Константинович
-Дыско, Генадий
-Иосифович
-Шаев, Валентин
-Петрович
-Морозов, Виктор
-Николаевич
-Архипов,
-Александр
-Михайлович
-Сенькевич,
-Эдуард
-Александрович
-Кулик, Николай
-Николаевич
-Дудкин,
-Анатолий
-Константинович
-Драница,
-Александр
-Николаевич
-ВИЛЕЙЧИК
-Александр
-Владимирович
-
-NAMES
-(Russian spelling)
-
-1964
+13.2.1955
 
 DATE OF
 BIRTH
 
-PLACE OF BIRTH
+PLACE OF
+BIRTH
 
 ADDRESS
 
 PASSPORT
 NUMBER
 
-13
-
-First Deputy Minister of
-Justice
-
-Prosecutor of the City of
-Minsk
-Prosecutor on Transport
-Issues of the Republic of
-Belarus
-General Army Prosecutor
-
-Prosecutor of the
-District of Mogilev
+Deputy Prosecutor
+General
 
 Deputy Prosecutor
 General
-Deputy Prosecutor
-General
-Prosecutor of the
-District of Brest
-Prosecutor of the
-District of Vitebsk
-Prosecutor of the
-District of Gomel
-Prosecutor of the
-District of Grodno
-Prosecutor of the
-District of Minsk
+
+Prosecutor General
+
+15
+
+Head of Regional
+Election Commission
+(REC), Mogilev Region
+
+Head of Regional
+Election Commission
+(REC), Grodno Region
+Head of Regional
+Election Commission
+(REC), Minsk Region
 
 POSITION
 
 946.231.116.9
 
-Kuleshov, Anatoliy
-Nilovich
+16
 
-Pekarski, Oleg Anatolievich
-Poludien, Evgeni
-Evgenievich
+72.
 
-Evseev, Igor Vladimirovich
-Farmagey, Leonid
-Konstantinovich
+71.
 
-81.
+ADDRESS
 
-82.
+PASSPORT
+NUMBER
 
-84.
+POSITION
 
-14
+Куклiс
+Мiкалай
+Iванавiч
+Хмарук Сяргей
+Канстанцiнавiч
 
-89.
+Prosecutor of the
+District of Gomel
 
-Bakhmatov, Igor
-Andreevich
+Prosecutor of the
+District of Vitebsk
 
-Zaicev, Vadim Iurievich
-Dedkov, Leonid Nikolaevich
+Дыско, Генадий
+Иосифович
+Шаев, Валентин
+Петрович
 
-87.
+Prosecutor of the
+District of Brest
 
-88.
+Deputy Prosecutor
+General
 
-Lukomsky, Aleksandr
-Valentinovych
+Куклис,
+Николай
+Иванович
+Хмарук, Сергей
+Константинович
 
-86.
+Deputy Prosecutor
+General
 
-85.
+PLACE OF
+BIRTH
 
-83.
+Стук Аляксей Стук, Алексей
+Канстанцiнавiч Константинович
 
-Lomat, Zenon Kuzmich
+DATE OF
+BIRTH
 
-80.
+Deputy Prosecutor
+General
+
+NAMES
+(Russian spelling)
+
+Commercio con l'estero
+
+Конан Вiктар Конон, Виктoр
+Аляксандравiч Александрович
+
+NAMES
+(Belarusian
+spelling)
+
+Дыско
+Генадзь
+Iосiфавiч
+Shaeu, Valiantsin Piatrovich Шаеў
+(Shayeu, Valyantsin Piatro- Валянцiн
+vich)
+Пятровiч
+Shaev, Valentin Petrovich
+(Shayev, Valentin Petrovich)
+
+Khmaruk, Siargei Konstantinovich
+Khmaruk, Sergei Konstantinovich (Khmaruk, Sergey
+Konstantinovich)
+Dysko, Henadz Iosifavich
+Dysko, Gennadi Iosifovich
+
+70.
+
+69.
+
+68.
+
+Konan, Viktar Aliaksandravich
+Konon, Viktor Aleksandrovich
+Stuk, Aliaksei Kanstantsinavich
+Stuk, Aleksei Konstantinovich (Stuk, Alexey Konstantinovich)
+Kuklis, Mikalai Ivanovich
+Kuklis, Nikolai Ivanovich
+
+67.
 
 NAMES
 (English transcription)
 
 946.231.116.9
 
+Dudkin, Anatol Kanstantsinavich
+Dudkin, Anatoli Konstantinovich
+Dranitsa, Aliaksandr Mikalaevich
+Dranitsa, Aleksandr Nikolaevich
+Bileichyk, Aliaksandr
+Uladzimiravich
+Bileichik, Aleksandr Vladimirovich (Bileychik, Aleksandr Vladimirovich)
+
+77.
+
+79.
+
+78.
+
+76.
+
+75.
+
+74.
+
+Morozau, Viktar Mikalaevich
+Morozov, Viktor Nikolaevich
+Arkhipau, Aliaksandr
+Mikhailavich
+Arkhipov, Aleksandr
+Mikhailovich
+Siankevich, Eduard Aliaksandravich
+Senkevich, Eduard Aleksandrovich
+Kulik, Mikalai Mikalaevich
+Kulik, Nikolai Nikolaievich
+
+73.
+
 NAMES
-(Belarusian
-spelling)
+(English transcription)
 
-Бахматов, Игорь
-Андреевич
-
-Зайцев, Вадим
-Юрьевич
-Дедков, Леонид
-Николаевич
-
-Кулешов
-Анатолий
-Нилович
-Пекарский, Олег
-Анатольевич
-Полудень,
-Евгений
-Евгеньевич
-Евсеев, Игорь
-Владимирович
-ФАРМАГЕЙ,
-Леонид
-Константинович
-Лукомский,
+Архипов,
 Александр
-Валентинович
+Михайлович
 
-Ломать, Зенон
-Кузьмич
+Морозов,
+Виктор
+Николаевич
 
 NAMES
 (Russian spelling)
 
+Бiлейчык
+Аляксандр
+Уладзiмiравiч
+
+Дранiца
+Аляксандр
+Мiкалаевiч
+
+Кулiк
+Мiкалай
+Мiкалаевiч
+Дудкiн
+Анатоль
+Канстанцiнавiч
+
+БИЛЕЙЧИК
+Александр
+Владимирович
+
+Драница,
+Александр
+Николаевич
+
+Дудкин,
+Анатолий
+Константинович
+
+Кулик, Николай
+Николаевич
+
+Сянькевiч
+Сенькевич,
+Эдуард
+Эдуард
+Аляксандравiч Александрович
+
+Архiпаў
+Аляксандр
+Мiхайлавiч
+
+Марозаў
+Вiктар
+Мiкалаевiч
+
+NAMES
+(Belarusian
+spelling)
+
+Provvedimenti nei confronti della Bielorussia
+
 1964
 
-1962
-
 1959
-
-1944
 
 DATE OF
 BIRTH
 
-Karabani
+Mogilev
 
-PLACE OF BIRTH
+PLACE OF
+BIRTH
 
 ADDRESS
 
 PASSPORT
 NUMBER
 
-First Deputy Head of the
-KGB, Head of the KGB
-of the District of
-Vitebsk
-Deputy Head of the
-KGB
-
-Commander of the
-Special Regiment of
-Ministry of Interior of
-the District of Minsk
-Head of the KGB
-
-Leader of the OMON
-operation team
-Militia Commander of
-the District of Minsk
+17
 
 First Deputy Minister of
-Interior
-Deputy Minister of
-Interior
+Justice
+
+Army Prosecutor
+
+Prosecutor on Transport
+Issues of the Republic of
+Belarus
+
+Prosecutor of the City of
+Minsk
+
+Prosecutor of the
+District of Mogilev
+
+Prosecutor of the
+District of Minsk
+
+Prosecutor of the
+District of Grodno
+
+POSITION
+
+946.231.116.9
+
+18
+
+85.
+
+84.
+
+83.
+
+ADDRESS
+
+PASSPORT
+NUMBER
 
 Former President
 of the State Control
@@ -1678,41 +1986,111 @@ Minister of Interior
 
 POSITION
 
+Евсеев, Игорь
+Владимирович
+
+Фармагей
+ФАРМАГЕЙ,
+1962
+Леанiд
+Леонид
+Канстанцiнавiч Константинович
+
+Яўсееў Iгар
+Уладзiмiравiч
+
+Полудень,
+Евгений
+Евгеньевич
+
+Militia Commander of
+the City of Minsk
+
+Leader of the OMON
+operation team
+
+Deputy Minister of
+Interior
+
+Karabani
+
+PLACE OF
+BIRTH
+
+Полудзень
+Яўген
+Яўгенавiч
+
+25.07.1959
+
+1944
+
+DATE OF
+BIRTH
+
+First Deputy Minister of
+Interior
+
+Piakarski, Aleh Anatolievich
+Pekarski, Oleg Anatolievich
+Poludzen, Iauhen Iauhenavich (Poludzen, Yauhen
+Yauhenavich
+Poluden, Evgeni Evgenievich (Poluden, Yevgeni
+Yevgenyevich)
+Iauseev, Ihar Uladzimiravich (Yauseev, Ihar Uladzimiravich; Yauseyev, Ihar
+Uladzimiravich)
+Evseev, Igor Vladimirovich
+(Yevseev, Igor Vladimirovich; Yevseyev, Igor
+Vladimirovich)
+Farmahei, Leanid Kanstantsinavich (Farmahey, Leanid
+Kanstantsinavich)
+Farmagei, Leonid Konstantinovich (Farmagey, Leonid
+Konstantinovich)
+
+82.
+
+Кулешов
+Анатолий
+Нилович
+
+Ломать, Зенон
+Кузьмич
+
+NAMES
+(Russian spelling)
+
 Commercio con l'estero
 
-Zakharov, Aleksei
-Ivanovich
+Пякарскi Алег Пекарский,
+Анатольевiч
+Олег
+Анатольевич
 
-Tolstashov, Aleksandr
-Olegovich
+Kuliashou, Anatol Nilavich Куляшоў
+Анатоль
+Kuleshov, Anatoli NiloНiлавiч
+vich
 
-Rusak, Viktor
+81.
 
-Yurata, Viktor
+Ломаць Зянон
+Кузьмiч
 
-Voropaev, Igor Grigorievich
+Lomats, Zianon Kuzmich
+Lomat, Zenon Kuzmich
 
-95.
+NAMES
+(Belarusian
+spelling)
 
-96.
+80.
 
-97.
+NAMES
+(English transcription)
 
-98.
-
-99.
-
-94.
+946.231.116.9
 
 93.
-
-Vegera, Victor Pavlovich
-Svorob, Nikolai Konstantinovich
-Tretiak, Piotr
-
-Tertiel, Ivan Stanislawovich
-Smolenski, Nikolai
-Zinovievich
 
 92.
 
@@ -1720,469 +2098,103 @@ Zinovievich
 
 90.
 
+89.
+
+88.
+
+87.
+
+86.
+
+Lukomski, Aliaksandr
+Valiantsinavich
+Lukomski, Aleksandr
+Valentinovich
+Zaitsau, Vadzim Iurievich
+Zaitsev, Vadim Iurievich
+Dziadkou, Leanid Mikalaevich
+Dedkov, Leonid Nikolaevich
+Bakhmatau, Ihar Andreevich
+Bakhmatov, Igor Andreevich
+Tsertsel, Ivan Stanislavavich
+Tertel, Ivan Stanislavovich
+Smalenski, Mikalai Zinouevich
+Smolenski, Nikolai Zinovievich
+Vehera, Viktar Paulavich
+Vegera, Viktor Pavlovich
+Svorab, Mikalai Kanstantsinavich
+Svorob, Nikolai Konstantinovich
+
 NAMES
 (English transcription)
 
-NAMES
-(Belarusian
-spelling)
-
-Provvedimenti nei confronti della Bielorussia
-
-Воропаев Игорь
-Григорьевич
-
-Юрата, Виктор
-
-Русак, Виктор
-
-Толсташов
+Лукомский,
 Александр
-Олегович
+Валентинович
 
-Захаров, Алексей
-Иванович
+NAMES
+(Russian spelling)
 
-Тертель Иван
-Станиславович
+Вегера Виктор
+Павлович
+
+Вегера Вiктар
+Паўлавiч
+
+Свораб
+Свороб Николай
+Мiкалай
+Константинoвич
+Канстанцiнавiч
+
 Смоленский,
 Николай
 Зиновьевич
-Вегера Виктор
-Павлович
-Свороб, Николай
-Константинович
-Третьяк, Петр
 
-NAMES
-(Russian spelling)
+Тертель Иван
+Станиславович
 
-DATE OF
-BIRTH
+Бахматов, Игорь
+Андреевич
 
-PLACE OF BIRTH
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-15
-
-Former First Deputy
-Head of the KGB
-Former Deputy Head of
-the KGB
-Deputy Head of the
-KGB
-Head of Counterintelligence Board of the
-KGB
-Head of the KGB Board
-on Protection of the
-Constitutional Order and
-Fight Against Terrorism
-Head of the KGB
-Board on Economic
-Security
-Head of the KGB Board
-on State Communications
-Former Head of the
-KGB Board on State
-Communications
-
-Deputy Head of the
-KGB
-Deputy Head of the
-KGB
-
-POSITION
-
-946.231.116.9
-
-ЖАДОБИН Юрий 14.11.1954
-Викторович
-КРАШЕВСКИЙ
-Виктор
-АНАНИЧ Лилия
-1960
-Станиславовна
-ЛАПТЕНОК
-1961
-Игорь
+Дедков, Леонид
 Николаевич
 
-108. Zhadobin, Iuri Viktorovich
-109. Krashevski, Victor
+Смаленскi
+Мiкалай
+Зiноўевiч
 
-16
+Церцель Iван
+Станiслававiч
 
-110. Ananich, Lilya Stanislavovich
-111. Laptienok, Igor Nikolaevich
+Бахматаў Iгар
+Андрэевiч
 
-107. Volkov, Sergei
+Дзядкоў
+Леанiд
+Мiкалаевiч
 
-Маслаков
-Валерий
-Волков Сергей
+Зайцаў Вадзiм Зайцев, Вадим
+Юр'евiч
+Юрьевич
 
-DATE OF
-BIRTH
-
-106. Maslakov, Valeri
-
-105. Leskovski, Ivan Anatolievich
-
-Бусько Игорь
-Евгеньевич
-Корж Иван
-Алексеевич
-Сергеенко Игорь
-Петрович
-Герасименко
-Геннадий
-Анатольевич
-Лесковский Иван
-Анатольевич
-
-101. Busko, Igor Evgenievich
-102. Korzh, Ivan Aleksieevich
-103. Sergeenko, Igor Petrovich
-104. Gerasimenko, Gennadiy Anatolievich
-
-NAMES
-(Russian spelling)
-
-Калач Владимир
-Викторович
+Лукомскi
+Аляксандр
+Валянцiнавiч
 
 NAMES
 (Belarusian
 spelling)
 
-100. Kalach, Vladimir
-Viktorovich
+Provvedimenti nei confronti della Bielorussia
 
-NAMES
-(English transcription)
-
-946.231.116.9
-
-PLACE OF BIRTH
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-First Deputy Minister of
-Information
-Deputy Head Minister
-of Information
-
-Head of the GRU
-
-Former Head of the
-KGB of the City of
-Gomel
-Head of the KGB Board
-of Intelligence
-Former Head of the
-KGB Board of Intelligence
-Minister of Defence
-
-Former Head of the
-KGB of the District of
-Minsk
-Head of the KGB of the
-City of Brest
-Head of the KGB of the
-City of Grodno
-Head of the KGB of the
-City of Mogilev
-Head of the KGB of the
-City of Gomel
-
-POSITION
-
-Commercio con l'estero
-
-Михальченко
-Алексей
-Таранда
-Александр
-Михайлович
-Гордиенко Сергей
-Александрович
-Торопецкая
-Галина
-Михайловна
-
-117. Mikhalchenko, Aleksei
-
-118. Taranda, Aleksandr
-Mikhailovich
-
-120. Toropetskaia, Galina
-Mikhailovna
-
-119. Gordienko, Sergei
-Aleksandrovich
-
-116. Prokopov, Iuri
-
-DATE OF
-BIRTH
-
-23.9.1946
-
-Давидко,
-Геннадий
-Брониславович
-КОЗИЯТКО
 1964
-Юрий Васильевич
-
-NAMES
-(Russian spelling)
-
-ЯКУБОВИЧ
-Павел Изотович
-ЛЕМЕШЕНОК
-Анатолий
-Иванович
-Прокопов Юрий
-
-NAMES
-(Belarusian
-spelling)
-
-114. Yakubovich, Pavel
-Izotovich
-115. Lemeshenok, Anatoli
-Ivanovich
-
-113. Koziatko, Iuri Vasilievich
-
-112. Davydko, Gennadi
-Bronislavovich
-
-NAMES
-(English transcription)
-
-Provvedimenti nei confronti della Bielorussia
-
-Brest
-
-PLACE OF BIRTH
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-Journalist of the state
-TV channel «Pervi»
-(№ 1) with senior
-and influential
-position
-Journalist of the state
-TV channel ONT with
-senior and influential
-position
-Deputy Editor of the
-paper «Sovietskaia
-Belarus»
-Deputy Editor of the
-paper «Sovietskaia
-Belarus»
-Deputy Editor of the
-paper «Sovietskaia
-Belarus»
-
-17
-
-General Director of the
-«Stolichnoe Televidenie»
-Editor-in-Chief of
-«Sovietskaia Belarus»
-Editor-in-Chief of
-«Republika»
-
-President of the State
-TV
-
-POSITION
-
-946.231.116.9
-
-Абламейко,
-Сергей
-Владимирович
-Сиренко Виктор
-Иванович
-Ананич Елена
-Николаевна
-Ревинская
-Татьяна
-Владимировна
-Есьман Валерий
-Александрович
-
-124. Ablameiko, Sergei
-Vladimirovich
-
-125. Sirenko, Victor Ivanovich
-
-126. Ananich, Alena Nikolaevna
-
-127. Revinskaia, Tatiana
-Vladimirovna
-
-18
-
-129. Bychko, Aleksey
-Viktorovich
-130. Hodanevich, Aleksandr
-Aleksandrovich
-
-Бычко Алексей
-Викторович
-Ходаневич
-Александр
-Александрович
-
-Гигин Вадим
-
-123. Gigin, Vadim
-
-128. Esman, Valeri Aleksandrovich
-
-Жук Дмитрий
-
-122. Zhuk, Dmitri
-
-NAMES
-(Russian spelling)
-
-Шадрина Анна
-Станиславовна
-
-NAMES
-(Belarusian
-spelling)
-
-121. Shadrina, Anna Stanislavovna
-
-NAMES
-(English transcription)
-
-946.231.116.9
 
 DATE OF
 BIRTH
 
-PLACE OF BIRTH
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-Chief Surgeon of the
-Minsk Emergency
-Hospital
-Judge at the Pervomaysky Rayon Court of
-the city of Minsk
-Judge at the Pervomaysky Rayon Court of
-the city of Minsk
-Judge at the Central
-Rayon Court of the city
-of Minsk
-Judge at the Central
-Rayon Court of Minsk
-Judge at the Central
-Rayon Court of the city
-of Minsk
-
-Deputy Editor of the
-paper «Sovietskaia
-Belarus»
-Deputy Editor of the
-paper «Sovietskaia
-Belarus»
-Editor-in-Chief, «Belorusskaia Dumka»
-monthly review
-Rector, Belorusian State
-University
-
-POSITION
-
-Commercio con l'estero
-
-Тупик Вера
-Михайловна
-Некрасова Елена
-Тимофеевна
-Лаптева Елена
-Вячеславовна
-Боловнев
-Николай
-Васильевич
-Казак Виктор
-Владимирович
-Шилько Елена
-Николаевна
-Симахина Любовь
-Сергеевна
-
-134. Tupik, Vera Mikhalevna
-
-135. Nekrasova, Elena
-Timofeevna
-
-136. Lapteva, Elena Viacheslavovna
-137. Bolovnev, Nikolai
-Vasilevich
-
-138. Kazak, Victor Vladimirovich
-
-139. Shilko, Elena Nikolaevna
-
-140. Simahina, Liubov
-Sergeievna
-
-133. Titenkova, Elena
-Victorovna
-
-Барановский
-Андрей
-Федорович
-Титенкова Елена
-Викоровна
-
-132. Baranovski, Andrei
-Fedorovich
-
-NAMES
-(Russian spelling)
-
-Ясенович Леонид
-
-NAMES
-(Belarusian
-spelling)
-
-131. Iasenovich, Leonid
-
-NAMES
-(English transcription)
-
-Provvedimenti nei confronti della Bielorussia
-
-DATE OF
+PLACE OF
 BIRTH
-
-PLACE OF BIRTH
 
 ADDRESS
 
@@ -2191,109 +2203,816 @@ NUMBER
 
 19
 
-Judge at the Central
-Rayon Court of the city
-of Minsk
-Judge at the Partisanski
-Rayon Court of the city
-of Minsk
-Judge at the Partisanski
-Rayon Court of the city
-of Minsk
-Judge at the Leninski
-Rayon Court of the city
-of Minsk
-Judge at the Zavadski
-Rayon Court of the city
-of Minsk
-Judge at the Zavadski
-Rayon Court of Minsk
-Judge at the Zavadski
-Rayon Court of the city
-of Minsk
-Judge at the Moskovski
-Rayon Court of the city
-of Minsk
-Judge at the Moskovski
-Rayon Court of the city
-of Minsk
-Judge at the Moskovski
-Rayon Court of the city
-of Minsk
+Former Deputy Head of
+the KGB
+
+First Deputy Head of the
+KGB
+
+Former Deputy Head of
+the KGB
+
+Deputy Head of the
+KGB
+
+Deputy Head of the
+KGB
+
+Deputy Head of the
+KGB, Head of the KGB
+of the District of
+Vitebsk
+
+Head of the KGB
+
+Commander of the
+Special Regiment of
+Ministry of Interior of
+the City of Minsk
 
 POSITION
 
 946.231.116.9
 
-Мотыль Татьяна
-Ярославовна
-Хаткевич Евгений
-Викторович
-Гусакова Ольга
-Аркадьевна
-Шаграй Рита
-Петровна
-Митрахович
-Ирина Алексеевна
-Протосовицкая
-Наталья
-Владимировна
-
-145. Motyl, Tatiana Iaroslavovna
-
-146. Khatkevich, Evgeni
-Viktorovich
-
-147. Gusakova, Olga Arkadievna
-148. Shargai, Rita Petrovna
-
-149. Mitrakhovich, Irina
-Alekseievna
-
-150. Protosovitskaia, Natalia
-Vladimirovna
-
 20
 
-Шестаков Юрий
-Валерьевич
+99.
 
-144. Shestakov, Iuri Vale-
+98.
 
-rievich
+97.
 
-Черняк Елена
-Леонидовна
+96.
 
-143. Cherniak, Elena Leonidovna
+95.
 
-NAMES
-(Russian spelling)
+94.
 
-142. Telitsa, Lidia Fedorovna
-
-NAMES
-(Belarusian
-spelling)
-
-Кузнецова
-Наталья
-Анатольевна
-Телица Лидия
-Федоровна
-
-141. Kuznietsova, Natalia
-Anatolievna
+Tratsiak, Piotr
+Tretiak, Petr (Tretyak, Piotr)
+Zakharau, Aliaksei Ivanavich
+Zakharov, Aleksei Ivanovich (Zakharov, Alexey
+Ivanovich)
+Talstashou, Aliaksandr
+Alehavich
+Tolstashov, Aleksandr
+Olegovich
+Rusak, Viktar Uladzimiravich
+Rusak, Viktor Vladimirovich
+Iaruta, Viktar (Yaruta,
+Viktar)
+Iaruta, Viktor (Yaruta,
+Viktor)
+Varapaev, Ihar Ryhoravich
+(Varapayev, Ihar Ryhoravich)
+Voropaev, Igor Grigorievich
+(Voropayev, Igor Grigoryevich)
 
 NAMES
 (English transcription)
 
 946.231.116.9
 
+Воропаев Игорь
+Григорьевич
+
+Ярута, Виктор
+
+Ярута Вiктар
+
+Варапаеў Iгар
+Рыгоравiч
+
+Русак Виктор
+Владимирович
+
+Русак Вiктар
+Уладзiмiравiч
+
+Former Head of the
+KGB Board on State
+Communications
+
+Head of the KGB Board
+on State Communications
+
+Head of the KGB Board
+on Economic Security
+
+Head of the KGB Board
+on Protection of the
+Constitutional Order and
+Fight Against Terrorism
+
+Толсташов
+Александр
+Олегович
+
+POSITION
+
+Талсташоў
+Аляксандр
+Алегавiч
+
+PASSPORT
+NUMBER
+
+Former Head of Military
+Counter-intelligence,
+Board of the KGB
+
+ADDRESS
+
+Толсташов
+Александр
+Олегович
+
+PLACE OF
+BIRTH
+
+Захараў
+Аляксей
+Iванавiч
+
 DATE OF
 BIRTH
 
-PLACE OF BIRTH
+Former Deputy Head of
+the KGB
+
+NAMES
+(Russian spelling)
+
+Третьяк, Петр
+
+Траццяк Пётр
+
+NAMES
+(Belarusian
+spelling)
+
+Commercio con l'estero
+
+100. Kalach, Uladzimir Viktaravich
+Kalach, Vladimir Viktorovich
+101. Busko, Ihar Iauhenavich
+(Busko, Ihar Yauhenavich
+Busko, Igor Evgenievich
+(Busko, Igor Yevgenyevich)
+102. Korzh, Ivan Aliakseevich
+Korzh, Ivan Alekseevich
+103. Siarheenka, Ihar Piatrovich
+Sergeenko, Igor Petrovich
+(Sergeyenko, Igor Petrovich)
+104. Herasimenka, Henadz
+Anatolievich
+Gerasimenko, Gennadi
+Anatolievich
+105. Liaskouski, Ivan Anatolievich
+Leskovski, Ivan Anatolievich
+106. Maslakou, Valery
+Maslakov, Valeri
+107. Volkau, Siarhei
+Volkov, Sergei (Volkov,
+Sergey)
+
+NAMES
+(English transcription)
+
+Калач
+Владимир
+Викторович
+Бусько Игорь
+Евгеньевич
+
+Корж Иван
+Алексеевич
+Сергеенко
+Игорь Петрович
+
+Герасименко
+Геннадий
+Анатольевич
+Лесковский
+Иван
+Анатольевич
+Маслаков
+Валерий
+Волков Сергей
+
+Бусько Iгар
+Яўгенавiч
+
+Корж Iван
+Аляксеевiч
+
+Сяргеенка
+Iгар Пятровiч
+
+Герасiменка
+Генадзь
+Анатольевiч
+
+Ляскоўскi
+Iван
+Анатольевiч
+
+Маслакоў
+Валерый
+
+Волкаў
+Сяргей
+
+NAMES
+(Russian spelling)
+
+Калач
+Уладзiмiр
+Вiктаравiч
+
+NAMES
+(Belarusian
+spelling)
+
+Provvedimenti nei confronti della Bielorussia
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+Former Head of the
+KGB Board of Intelligence
+
+21
+
+Head of the KGB Board
+of Intelligence
+
+Former Head of the
+KGB of the District of
+Gomel
+
+Head of the KGB of the
+District of Vitebsk
+
+Head of the KGB of the
+City District of Mogilev
+
+Head of the KGB of the
+District of Grodno
+
+Head of the KGB of the
+District of Brest
+
+Former Head of the
+KGB of the District of
+Minsk
+
+POSITION
+
+946.231.116.9
+
+22
+
+108. Zhadobin, Iury Viktaravich
+(Zhadobin, Yury Viktaravich)
+Zhadobin, Iuri Viktorovich
+(Zhadobin, Yuri Viktorovich)
+109. Krasheuski, Viktar
+Krashevski, Viktor
+110. Ananich, Liliia Stanislavauna (Ananich, Lilia Stanislavauna; Ananich, Liliya
+Stanislavauna)
+Ananich, Liliia Stanislavovna (Ananich, Lilia Stanislavovna; Ananich, Liliya
+Stanislavovna)
+111. Laptsionak, Ihar Mikalaevich
+Laptionok, Igor Nikolaevich
+112. Davydzka, Henadz Branislavavich
+Davydko, Gennadi Bronislavovich
+113. Kaziiatka, Iury Vasilievich
+(Kaziatka, Yury Vasilievich;
+Kaziyatka, Yury Vasilievich)
+Koziiatko, Iuri Vasilievich
+(Koziatko, Yuri Vasilievich;
+Koziyatko, Yuri Vasilievich)
+
+NAMES
+(English transcription)
+
+946.231.116.9
+
+Давыдько,
+Геннадий
+Брониславович
+КОЗИЯТКО
+Юрий
+Васильевич
+
+Давыдзька
+Генадзь
+Бранiслававiч
+
+Казiятка
+Юрый
+Васiльевiч
+
+1964
+
+1947
+
+ЛАПТЕНОК
+Игорь
+Николаевич
+
+Лапцёнак Iгар
+Мiкалаевiч
+
+КРАШЕВСКИЙ
+Виктор
+
+Крашэўскi
+Вiктар
+
+14.11.1954
+
+1960
+
+ЖАДОБИН
+Юрий
+Викторович
+
+Жадобiн
+Юрый
+Вiктаравiч
+
+DATE OF
+BIRTH
+
+Ананiч Лiлiя
+АНАНИЧ
+Станiславаўна Лилия
+Станиславовна
+
+NAMES
+(Russian spelling)
+
+NAMES
+(Belarusian
+spelling)
+
+Brest
+
+Minsk
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+General Director
+of the «Stolichnoe
+Televidenie»
+
+President of the State
+TV
+
+Deputy Head Minister
+of Information
+
+First Deputy Minister of
+Information
+
+Head of the GRU
+
+Minister of Defence
+
+POSITION
+
+Commercio con l'estero
+
+118. Taranda, Aliaksandr Mikhailavich
+Taranda, Aleksandr Mikhailovich
+119. Gardzienka, Siarhei Aliaksandravich
+Gordienko, Sergei Aleksandrovich (Gordiyenko,
+Sergey Aleksandrovich)
+
+114. Iakubovich, Pavel Izotavich
+(Yakubovich, Pavel Izotavich)
+Iakubovich, Pavel Izotovich
+(Yakubovich, Pavel Izotovich)
+115. Lemiashonak, Anatol
+Ivanavich
+Lemeshenok, Anatoli
+Ivanovich
+116. Prakopau, Iury (Prakopau,
+Yury)
+Prokopov, Iuri (Prokopov,
+Yuri)
+117. Mikhalchanka, Aliaksei
+Mikhalchenko, Aleksei
+(Mikhalchenko, Alexey)
+
+NAMES
+(English transcription)
+
+NAMES
+(Russian spelling)
+
+Михальченко
+Алексей
+
+Мiхальчанка
+Аляксей
+
+Гардзiенка
+Гордиенко
+Сяргей
+Сергей
+Аляксандравiч Александрович
+
+Таранда
+Александр
+Михайлович
+
+Прокопов Юрий
+
+Пракопаў
+Юрый
+
+Таранда
+Аляксандр
+Мiхайлавiч
+
+ЛЕМЕШЕНОК
+Анатолий
+Иванович
+
+Лемяшонак
+Анатоль
+Iванавiч
+
+Якубовiч
+ЯКУБОВИЧ
+Павел Iзотавiч Павел Изотович
+
+NAMES
+(Belarusian
+spelling)
+
+Provvedimenti nei confronti della Bielorussia
+
+23.9.1946
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+Deputy Editor of the
+paper «Sovietskaia
+Belarus»
+
+Journalist of the state
+TV channel ONT with
+senior and influential
+position
+Deputy Editor of the
+paper «Sovietskaia
+Belarus»
+
+Journalist of the state
+TV channel «Pervi»
+(№ 1) with senior and
+influential position
+
+Editor-in-Chief of
+«Republika»
+
+Editor-in-Chief of
+«Sovietskaia Belarus»
+
+POSITION
+
+23
+
+946.231.116.9
+
+24
+
+126. Ananich, Alena Mikalaeuna
+Ananich, Elena Nikolaevna
+(Ananich, Yelena Nikolaevna)
+
+124. Ablameika, Siarhei Uladzimiravich
+Ablameiko, Sergei Vladimirovich (Ablameyko, Sergey
+Vladimirovich)
+125. Sirenka, Viktar Ivanavich
+Sirenko, Viktor Ivanovich
+
+120. Tarapetskaia, Halina Mikhailauna (Tarapetskaya,
+Halina Mikhailauna)
+Toropetskaia, Galina Mikhailovna (Toropetskaya,
+Galina Mikhailovna)
+121. Shadryna, Hanna Stanislavauna
+Shadrina, Anna Stanislavovna
+122. Zhuk, Dzmitry Aliaksandravich
+Zhuk, Dmitri Aleksandrovich
+123. Hihin, Vadzim
+Gigin, Vadim
+
+NAMES
+(English transcription)
+
+946.231.116.9
+
+Сиренко Виктор
+Иванович
+
+Сiрэнка
+Вiктар
+Iванавiч
+Ананiч Алена
+Мiкалаеўна
+Ананич Елена
+Николаевна
+
+Абламейко,
+Сергей
+Владимирович
+
+Абламейка
+Сяргей
+Уладзiмiравiч
+
+Гигин Вадим
+
+Chief Surgeon of the
+Minsk Emergency
+Hospital
+Judge at the Pervomayski Rayon Court of
+the city of Minsk
+
+Editor-in-Chief,
+«Belorusskaia Dumka»
+monthly review
+Rector, Belorusian State
+University
+
+Deputy Editor of the
+paper «Sovietskaia
+Belarus»
+
+POSITION
+
+Гiгiн Вадзiм
+
+PASSPORT
+NUMBER
+
+Director General (CEO)
+State News Agency
+BELTA
+
+ADDRESS
+
+Жук Дзмiтрый Жук Дмитрий
+Аляксандравiч Александрович
+
+PLACE OF
+BIRTH
+
+Deputy Editor-in-Chief
+of the paper
+«Sovietskaia Belarus»
+
+Торопецкая
+Галина
+Михайловна
+
+Тарапецкая
+Галiна
+Мiхайлаўна
+
+DATE OF
+BIRTH
+
+Шадрына
+Шадрина Анна
+Ганна
+Станиславовна
+Станiславаўна
+
+NAMES
+(Russian spelling)
+
+NAMES
+(Belarusian
+spelling)
+
+Commercio con l'estero
+
+127. Ravinskaia, Tatsiana Uladzimirauna (Ravinskaya,
+Tatsiana Uladzimirauna)
+Revinskaia, Tatiana Vladimirovna (Revinskaya,
+Tatiana Vladimirovna;
+Revinskaya, Tatyana Vladimirovna)
+128. Esman, Valery Aliaksandravich (Yesman, Valery
+Aliaksandravich)
+Esman, Valeri Aleksandrovich (Yesman, Valeri
+Aleksandrovich; Yesman,
+Valeriy Aleksandrovich)
+129. Bychko, Aliaksei Viktaravich
+Bychko, Aleksei Viktorovich (Bychko, Alexey
+Viktorovich)
+130. Khadanevich, Aliaksandr
+Aliaksandravich
+Khodanevich, Aleksandr
+Aleksandrovich
+131. Baranouski, Andrei Fiodaravich
+Baranovski, Andrei Fedorovich (Baranovski, Andrey
+Fedorovich
+
+NAMES
+(English transcription)
+
+Judge at the Partizanski
+Rayon Court of the city
+of Minsk
+
+Бараноўскi
+Андрэй
+Фёдаравiч
+
+25
+
+Judge at the Central
+Rayon Court of the city
+of Minsk
+
+Хаданевiч
+Ходаневич
+Аляксандр
+Александр
+Аляксандравiч Александрович
+Барановский
+Андрей
+Федорович
+
+Judge at the Central
+Rayon Court of Minsk
+
+POSITION
+
+Бычко Алексей
+Викторович
+
+PASSPORT
+NUMBER
+
+Бычко
+Аляксей
+Вiктаравiч
+
+ADDRESS
+
+Judge at the Central
+Rayon Court of the city
+of Minsk
+
+PLACE OF
+BIRTH
+
+Есьман
+Есьман Валерий
+Валерый
+Александрович
+Аляксандравiч
+
+DATE OF
+BIRTH
+
+Judge at the Pervomayski Rayon Court of
+the city of Minsk
+
+NAMES
+(Russian spelling)
+
+946.231.116.9
+
+Равiнская
+Ревинская
+Таццяна
+Татьяна
+Уладзiмiраўна Владимировна
+
+NAMES
+(Belarusian
+spelling)
+
+Provvedimenti nei confronti della Bielorussia
+
+26
+
+134. Niakrasava, Alena Tsimafeeuna
+Nekrasova, Elena Timofeevna (Nekrasova, Yelena
+Timofeyevna)
+135. Laptseva, Alena Viacheslavauna
+Lapteva, Elena Viacheslavovna (Lapteva, Yelena
+Vyacheslavovna)
+136. Balauniou, Mikalai Vasilievich
+Bolovnev, Nikolai Vasilievich
+137. Kazak, Viktar Uladzimiravich
+Kazak, Viktor Vladimirovich
+138. Shylko, Alena Mikalaeuna
+Shilko, Elena Nikolaevna
+(Shilko, Yelena Nikolaevna)
+
+132. Tsitsiankova, Alena Viktarauna
+Titenkova, Elena Viktorovna (Titenkova, Yelena
+Viktorovna)
+133. Tupik, Vera Mikhailauna
+Tupik, Vera Mikhailovna
+
+NAMES
+(English transcription)
+
+946.231.116.9
+
+Лаптева Елена
+Вячеславовна
+
+Боловнев
+Николай
+Васильевич
+Казак Виктор
+Владимирович
+
+Шилько Елена
+Николаевна
+
+Лапцева
+Алена
+Вячаславаўна
+
+Балаўнёў
+Мiкалай
+Васiльевiч
+
+Казак Вiктар
+Уладзiмiравiч
+
+Шылько
+Алена
+Мiкалаеўна
+
+Тупик Вера
+Михайловна
+
+Тупiк Вера
+Мiхайлаўна
+Некрасова
+Елена
+Тимофеевна
+
+Титенкова
+Елена
+Викторовна
+
+Цiцянкова
+Алена
+Вiктараўна
+
+Някрасава
+Алена
+Цiмафееўна
+
+NAMES
+(Russian spelling)
+
+NAMES
+(Belarusian
+spelling)
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
 
 ADDRESS
 
@@ -2303,79 +3022,498 @@ NUMBER
 Judge at the Moskovski
 Rayon Court of the city
 of Minsk
+
 Judge at the Moskovski
 Rayon Court of the city
 of Minsk
-Judge at the Moskovski
+
+Judge at the Zavodskoi
 Rayon Court of the city
 of Minsk
-Judge at the Moskovski
-Rayon Court of the city
-of Minsk
-Judge at the Moskovski
-Rayon Court of the city
-of Minsk
-Judge at the Moskovski
-Rayon Court of the city
-of Minsk
-Judge at the Oktiabrski
+
+Judge at the Zavodskoi
 Rayon Court of Minsk
-Judge at the Oktiabrski
+
+Judge at the Leninski
 Rayon Court of the city
 of Minsk
-Judge at the Oktiabrski
+Judge at the Zavodskoi
 Rayon Court of the city
 of Minsk
-Judge at the Oktiabrski
-Rayon Court of Minsk
+
+Judge at the Partizanski
+Rayon Court of the city
+of Minsk
 
 POSITION
 
 Commercio con l'estero
 
-Вареник Наталья
-Семеновна
-Жуковская Жанна
-Алексеевна
-Самолюк Анна
-Валерьевна
-Лукашенко
-Дмитрий
-Александрович
-Шугаев, Сергей
-Кузнецов, Игорь
+139. Simakhina, Liubou
+Siarheeuna
+Simakhina, Liubov
+Sergeevna
+140. Kuzniatsova, Natallia
+Anatolieuna
+Kuznetsova, Natalia Anatolievna (Kuznetsova, Natalya
+Anatolyevna)
+141. Tselitsa, Lidziia Fiodarauna
+(Tselitsa, Lidzia Fiodarauna;
+Tselitsa, Lidziya Fiodarauna) Telitsa, Lidiia Fedorovna (Telitsa, Lidia Fedorovna; Telitsa, Lidiya
+Fedorovna)
+142. Charniak, Alena Leanidauna
+Cherniak, Elena Leonidovna
+(Cherniak, Yelena Leonidovna; Chernyak, Yelena
+Leonidovna)
+143. Shestakou, Iury Valerievich
+(Shestakou, Yury Valerievich)
+Shestakov, Iuri Valerievich
+(Shestakov, Yuri Valerievich)
 
-153. Zhukovskaia, Zhanna
-
-154. Samoliuk, Anna
-
-155. Lukashenko, Dmitri
-
-156. Shugaiev, Sergei
-
-157. Kuzniecov, Igor
-
-Aleksandrovich
-
-Valerievna
-
-Alekseievna
-
-Semenovna
-
-152. Varenik, Natalia
+NAMES
+(English transcription)
 
 NAMES
 (Russian spelling)
 
-Лапко Максим
-Федорович
+Симахина
+Любовь
+Сергеевна
+Кузнецова
+Наталья
+Анатольевна
+
+Телица Лидия
+Федоровна
+
+Черняк Елена
+Леонидовна
+
+Шестаков Юрий
+Валерьевич
 
 NAMES
 (Belarusian
 spelling)
 
-151. Lapko, Maksim Fedorovich
+Сiмахiна
+Любоў
+Сяргееўна
+
+Кузняцова
+Наталля
+Анатольеўна
+
+Целiца Лiдзiя
+Фёдараўна
+
+Чарняк Алена
+Леанiдаўна
+
+Шастакоў
+Юрый
+Валер'евiч
+
+Provvedimenti nei confronti della Bielorussia
+
+1973
+
+DATE OF
+BIRTH
+
+Minsk
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+27
+
+Judge at the Moskovski
+Rayon Court of the city
+of Minsk
+
+Judge at the Moskovski
+Rayon Court of the city
+of Minsk
+
+Judge at the Moskovski
+Rayon Court of the city
+of Minsk
+
+Judge at the Moskovski
+Rayon Court of the city
+of Minsk
+
+Judge at the Moskovski
+Rayon Court of the city
+of Minsk
+
+POSITION
+
+946.231.116.9
+
+28
+
+148. Mitrakhovich, Iryna Aliakseeuna
+Mitrakhovich, Irina Alekseevna
+149. Pratasavitskaia, Natallia
+Uladzimirauna
+Protosovitskaia, Natalia
+Vladimirovna (Protosovitskaya, Natalia Vladimirovna; Protosovitskaya,
+Natalya Vladimirovna)
+
+144. Motyl, Tatsiana Iaraslavauna (Motyl, Tatsiana Yaraslavauna)
+Motyl, Tatiana Iaroslavovna
+(Motyl, Tatyana Yaroslavovna)
+145. Khatkevich, Iauhen Viktaravich (Khatkevich, Yauhen
+Viktaravich)
+Khatkevich, Evgeni Viktorovich (Khatkevich, Yevgeni Viktorovich)
+146. Husakova, Volha Arkadzieuna
+Gusakova, Olga Arkadievna
+147. Shahrai, Ryta Piatrouna
+Shagrai, Rita Petrovna
+
+NAMES
+(English transcription)
+
+946.231.116.9
+
+Хаткевич
+Евгений
+Викторович
+
+Гусакова Ольга
+Аркадьевна
+Шаграй Рита
+Петровна
+
+Хаткевiч
+Яўген
+Вiктаравiч
+
+Гусакова
+Вольга
+Аркадзьеўна
+
+Шаграй Рыта
+Пятроўна
+
+Пратасавiцкая Протосовицкая
+Наталля
+Наталья
+Уладзiмiраўна Владимировна
+
+Митрахович
+Ирина
+Алексеевна
+
+Мотыль Татьяна
+Ярославовна
+
+Матыль
+Таццяна
+Яраславаўна
+
+Мiтраховiч
+Iрына
+Аляксееўна
+
+NAMES
+(Russian spelling)
+
+NAMES
+(Belarusian
+spelling)
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+Judge at the Oktiabrski
+Rayon Court of Minsk
+
+Judge at the Oktiabrski
+Rayon Court of the city
+of Minsk
+Judge at the Oktiabrski
+Rayon Court of the city
+of Minsk
+
+Judge at the Oktiabrski
+Rayon Court of Minsk
+
+Judge at the Moskovski
+Rayon Court of the city
+of Minsk
+
+Judge at the Moskovski
+Rayon Court of the city
+of Minsk
+
+POSITION
+
+Commercio con l'estero
+
+150. Lapko, Maksim Fiodaravich
+Lapko, Maksim Fedorovich
+(Lapko, Maxim Fyodorovich)
+151. Varenik, Natallia Siamionauna
+Varenik, Natalia Semenovna
+(Varenik, Natalya Semyonovna)
+152. Zhukouskaia, Zhanna
+Aliakseeuna (Zhukouskaya,
+Zhanna Aliakseyeuna)
+Zhukovskaia, Zhanna
+Alekseevna (Zhukovskaya,
+Zhanna Alekseyevna)
+153. Samaliuk, Hanna Valerieuna
+Samoliuk, Anna Valerievna
+(Samolyuk, Anna Valeryevna)
+154. Lukashenka, Dzmitry
+Aliaksandravich
+Lukashenko, Dmitri Aleksandrovich
+155. Shuhaeu, Siarhei (Shuhayeu,
+Siarhei)
+Shugaev, Sergei (Shugayev,
+Sergey)
+
+NAMES
+(English transcription)
+
+Businessman, active
+participantion in financial operations involving
+the Lukashenko family
+Deputy Head of the
+KGB
+Head of Counterintelligence Board of the
+KGB
+
+Самолюк Анна
+Валерьевна
+
+Самалюк
+Ганна
+Валер'еўна
+
+Лукашэнка
+Лукашенко
+Дзмiтрый
+Дмитрий
+Аляксандравiч Александрович
+
+Шугаеў
+Сяргей
+
+Шугаев Сергей
+
+Judge at the Frunzenski
+Rayon Court of the city
+of Minsk
+
+Жуковская
+Жанна
+Алексеевна
+
+29
+
+Judge at the Frunzenski
+Rayon Court of the city
+of Minsk
+
+Judge at the Frunzenski
+Rayon Court of the city
+of Minsk
+
+Judge at the Oktiabrski
+Rayon Court of the city
+of Minsk
+
+Жукоўская
+Жанна
+Аляксееўна
+
+POSITION
+
+Вареник
+Наталья
+Семеновна
+
+PASSPORT
+NUMBER
+
+Варэнiк
+Наталля
+Сямёнаўна
+
+ADDRESS
+
+Лапко Максим
+Федорович
+
+PLACE OF
+BIRTH
+
+Лапко Максiм
+Фёдаравiч
+
+DATE OF
+BIRTH
+
+NAMES
+(Russian spelling)
+
+946.231.116.9
+
+NAMES
+(Belarusian
+spelling)
+
+Provvedimenti nei confronti della Bielorussia
+
+30
+
+Качанов
+Владимир
+Владимирович
+
+Качанаў
+Уладзiмiр
+Уладзiмiравiч
+
+159. Kachanau Uladzimir Uladzimiravich (Kachanov
+Vladimir Vladimirovich)
+
+Гайдукевич
+Валерий
+Владимирович
+
+Гайдукевiч
+Валерый
+Уладзiмiравiч
+
+Гурэеў Сяргей Гуреев Сергей
+Вiктаравiч
+Викторович
+
+Кузнецов Игорь
+
+NAMES
+(Russian spelling)
+
+Кузняцоў Iгар
+
+NAMES
+(Belarusian
+spelling)
+
+158. Hureeu Siarhei Viktaravich
+(Hureyeu Siarhey Viktaravich, Gureev Sergei Viktorovich, Gureyev Sergey
+Viktorovich)
+
+156. Kuzniatsou, Ihar
+Kuznetsov, Igor
+157. Haidukevich Valery Uladzimiravich (Gaidukevich
+Valeri Vladimirovich)
+
+NAMES
+(English transcription)
+
+946.231.116.9
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+Deputy Minister of
+Interior
+Commander of internal
+troops; as a commander
+of internal troops he
+bears responsibility for
+the violent suppression
+of protests
+Deputy Minister of
+Interior
+Head of Preliminary
+Investigation; as Deputy
+Minister of Interior he
+bears responsibility for
+the violent suppression
+of protests and violations of human rights
+during investigation
+proceedings
+Aide/Advisor to the
+Minister of Justice; as
+the aide to the Minister
+of Justice he bears
+responsibility for the
+functioning of the
+Belarusian judiciary
+
+Head of State KGB
+Training Center
+
+POSITION
+
+Commercio con l'estero
+
+Тушынскi Iгар Тушинский
+Геранiнавiч
+Игорь
+Геронинович
+
+Скурат Вiктар Скурат Виктор
+
+162. Tushynski Ihar Heraninavich (Tushinski Igor Geroninovich)
+
+163. Skurat, Viktar (Skurat,
+Viktor)
+
+Симонов
+Александр
+Анатольевич
+
+Сiманаў
+Аляксандр
+Анатольевiч
+
+161. Simanau Aliaksandr Anatolievich (Simonov Aleksandr
+Anatolievich)
+
+Бодак Алла
+Николаевна
+
+NAMES
+(Russian spelling)
+
+Бадак Ала
+Мiкалаеўна
+
+NAMES
+(Belarusian
+spelling)
+
+160. Badak Ala Mikalaeuna
+(Bodak Alla Nikolaevna)
 
 NAMES
 (English transcription)
@@ -2385,88 +3523,373 @@ Provvedimenti nei confronti della Bielorussia
 DATE OF
 BIRTH
 
-PLACE OF BIRTH
+PLACE OF
+BIRTH
 
 ADDRESS
 
 PASSPORT
 NUMBER
 
-21
+31
 
-Judge at the Oktiabrski
-Rayon Court of the city
-of Minsk
-Judge at the Frunzenski
-Rayon Court of the city
-of Minsk
-Judge at the Frunzenski
-Rayon Court of the city
-of Minsk
-Judge at the Frunzenski
-Rayon Court of the city
-of Minsk
-Businessman, active
-participantion in financial operations involving
-the Lukashenko family
-Deputy Head of the
-KGB since 15.1.2010
-Head of State KGB
-Training Center since
-15.1.2010
+Deputy Minister of
+Justice; as Deputy
+Minister of Justice she
+bears responsibility for
+the functioning of the
+Belarusian judiciary
+Deputy Minister of
+Justice; as Deputy
+Minister of Justice he
+bears responsibility for
+the functioning of the
+Belarusian judiciary
+Deputy Minister of
+Justice; as Deputy
+Minister of Justice he
+bears responsibility for
+the functioning of the
+Belarusian judiciary
+Head of Minsk Municipal Directorate of the
+Public Security Department of the Ministry of
+Interior, Colonel of
+Militia.
+He was decorated by
+Lukashenko for his
+active participation and
+implementation of
+orders during the
+crackdown of the
+19 December 2010
+demonstration
 
 POSITION
 
 946.231.116.9
 
-22
+Кадзiн Раман
 
-4
+Комар Вольга
 
-1.
+165. Kadzin, Raman (Kadin,
+Roman)
+
+166. Komar, Volha (Komar,
+Olga)
+
+32
+
+Iваноў Сяргей
 
 NAMES
 (Belarusian
 spelling)
 
-DATE OF
-BIRTH
+164. Ivanou, Siarhei (Ivanov,
+Sergei , Ivanov, Sergey)
 
-5.8.1946
+NAMES
+(English transcription)
+
+946.231.116.9
+
+Комар Ольга
+
+Кадин Роман
+
+Иванов Сергей
 
 NAMES
 (Russian spelling)
 
-Сиваков, Юрий
-Леонидович
+DATE OF
+BIRTH
 
-Sakhalin Region
-
-PLACE OF BIRTH
-
-Nuovo testo giusta il n. I dell’O del DFE del 14 feb. 2011, in vigore dal 22 feb. 2011 (RU 2011 783).
-
-Sivakov, Iury (Yurij,
-Yuri) Leonidovich
-
-NAMES
-(English transcription)
+PLACE OF
+BIRTH
 
 ADDRESS
 
 PASSPORT
 NUMBER
 
-Il divieto di entrata e di transito si applica a tutte le persone menzionate nell’allegato 1 come pure alla persona seguente:
+Deputy Head of Supply
+Division of the Ideological and Personnel
+Directorate of the Minsk
+Municipal Department
+of Interior, Major of
+Militia
+He was decorated by
+Lukashenko for his
+active participation and
+implementation of
+orders during the
+crackdown of the
+19 December 2010
+demonstration
+Commanding officer of
+Weaponry and Technical Supply of the Motorized Patrol Service,
+Major of Militia.
+He was decorated by
+Lukashenko for his
+active participation and
+implementation of
+orders during the crackdown of the 19 December 2010 demonstration
+Judge of the Frunzenski
+District of Minsk,
+dealing with Vasili
+Parfenkov's case
 
-Persone a cui si applica il divieto di entrata e di transito
+POSITION
+
+Commercio con l'estero
+
+Чаркас
+Черкас Татьяна
+(Чэркас)
+Станиславовна
+Таццяна
+Станiславаўна
+
+Маладцова
+Таццяна
+
+168. Charkas, Tatsiana Stanislavauna (Cherkas, Tatsiana
+Stanislavauna; Cherkas,
+Tatiana Stanislavovna)
+
+169. Maladtsova, Tatsiana
+(Molodtsova, Tatiana)
+
+Молодцова
+Татьяна
+
+Загоровский
+Антон
+
+Загароўскi
+Антон
+
+167. Zaharouski, Anton (Zagorovski, Anton)
+
+NAMES
+(Russian spelling)
+
+NAMES
+(Belarusian
+spelling)
+
+NAMES
+(English transcription)
+
+Provvedimenti nei confronti della Bielorussia
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+33
+
+Prosecutor of the
+Frunzenski District of
+Minsk, dealing with
+Vasili Parfenkov's case
+Judge of the Frunzenski
+District of Minsk,
+dealing with the cases of
+Aleksandr Otroshchenkov (sentenced to a
+4-years restricted prison
+term), Aleksandr
+Molchanov (3 years)
+and Dmitri Novik
+(3.5 years of restricted
+imprisonment)
+Prosecutor of the
+Frunzenski District of
+Minsk, dealing with
+Aleksandr Otroshchenkov's, Aleksandr Molchanov's and Dmitri
+Novik's case
+
+POSITION
 
 946.231.116.9
 
-Former Minister of
-Tourism
+Лябедзiк
+Мiхаiл
+Пятровiч
+
+Падгайскi
+Генадзь
+Данатавiч
+
+Кухарчык
+Пётр
+Дзмiтрыевiч
+
+Батура Мiхаiл
+Паўлавiч
+
+Часноўскi
+Мечыслаў
+Эдвардавiч
+
+170. Liabedzik, Mikhail Piatrovich (Lebedik, Mikhail
+Petrovich)
+
+171. Padhaiski, Henadz Danatavich (Podgaiski, Gennadi
+Donatovich
+
+172. Kukharchyk, Piotr Dzmitryevich (Kukharchik, Piotr
+Dmitrievich)
+
+173. Batura, Mikhail Paulavich
+(Batura, Mikhail Pavlovich)
+
+174. Chasnouski, Mechyslau
+Edvardavich (Chesnovski,
+Mechislav Edvardovich)
+
+34
+
+NAMES
+(Belarusian
+spelling)
+
+NAMES
+(English transcription)
+
+946.231.116.9
+
+Чесновский
+Мечислав
+Эдвардович
+
+Батура Михаил
+Павлович
+
+Кухарчик Пётр
+Дмитриевич
+
+Подгайский
+Геннадий
+Донатович
+
+Лебедик
+Михаил
+Петрович
+
+NAMES
+(Russian spelling)
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+First Deputy Editor of
+the paper «Sovietskaia
+Belarus»”; active
+transmitter and analyst
+of pro-governmental
+policy falsifying facts
+and making unfair
+comments on the
+ongoing processes in
+Belarus against the civil
+society
+Director of Minsk State
+Polytechnic College,
+responsible for the
+expulsion of students
+Rector of Minsk State
+Pedagogical University;
+responsible for the
+expulsion of students
+Rector of Minsk State
+University of Informatics and Radioelectronics; responsible for the
+expulsion of students
+Rector of Brest State
+University named after
+Pushkin; responsible for
+the expulsion of students
 
 POSITION
+
+Commercio con l'estero
+
+NAMES
+(Belarusian
+spelling)
+
+Алпеева
+launa (Alpeyeva, Tamara
+Тамара
+Mikhailauna; Alpeeva,
+Мiхайлаўна
+Tamara Mikhailovna;
+Alpeyeva, Tamara Mikhailovna)
+
+175. Alpeeva, Tamara Mikhai-
+
+NAMES
+(English transcription)
+
+Provvedimenti nei confronti della Bielorussia
+
+Алпеева
+Тамара
+Михайловна
+
+NAMES
+(Russian spelling)
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+35
+
+Rector of International
+HumanitarianEconomic Institute;
+responsible for the
+expulsion of students
+
+POSITION
+
+946.231.116.9
+
+36
+
+4
+
+Nuovo testo giusta il n. I dell’O del DFE del 21 apr. 2011, in vigore dal 27 apr. 2011 (RU 2011 1673).
+
+Il divieto di entrata e di transito si applica a tutte le persone menzionate nell’allegato 1.
+
+Persone alle quali si applica il divieto di entrata e di transito di cui all’articolo 3
+
+946.231.116.9
 
 Allegato 24
 (art. 3 cpv. 1)
