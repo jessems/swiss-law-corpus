@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/801"
 title: "Convenzione del 30 ottobre 2007 concernente la competenza giurisdizionale, il riconoscimento e l'esecuzione delle decisioni in materia civile e commerciale (Convenzione di Lugano, CLug) (con prot. e all.)"
 short: "CLug"
 lang: "it"
-version: "2011-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/801/20110303/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-801-20110303-it-pdf-a.pdf"
+version: "2011-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/801/20110429/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-801-20110429-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approvata dall’Assemblea federale l’11 dicembre 20091
 Strumento di ratifica depositato dalla Svizzera il 20 ottobre 2010
 Entrata in vigore per la Svizzera il 1° gennaio 2011
 
-(Stato 3 marzo 2011)
+(Stato 3 maggio 2011)
 
 Preambolo
 Le alte parti contraenti della presente convenzione,
@@ -57,7 +57,7 @@ RU 2010 5609; FF 2009 1435
 1
 Art. 1 cpv. 1 del DF dell’11 dic. 2009 (RU 2010 5601).
 2
-RS 0.275.11
+[RU 1991 2436]
 
 1
 
@@ -477,6 +477,7 @@ Tuttavia in materia di contratti d’affitto di immobili ad uso privato temporan
 è domiciliato il convenuto, purché l’affittuario sia una persona fisica e il
 proprietario e l’affittuario siano domiciliati nel medesimo Stato vincolato
 dalla presente convenzione;
+
 9
 
 0.275.12
@@ -1085,23 +1086,18 @@ scambio avranno depositato gli strumenti di ratifica.
 del terzo mese successivo al deposito del rispettivo strumento di ratifica.
 6. Fatto salvo l’articolo 3, paragrafo 3, del protocollo n. 2, la presente convenzione
 sostituisce la convenzione concernente la competenza giurisdizionale e l’esecuzione
-delle decisioni in materia civile e commerciale, fatta a Lugano il 16 settembre 19885,
+delle decisioni in materia civile e commerciale, fatta a Lugano il 16 settembre 1988,
 a decorrere dalla data della sua entrata in vigore a norma dei paragrafi 4 e 5. Ogni
 riferimento alla convenzione di Lugano del 1988 contenuto in altri atti normativi si
 intende fatto alla presente convenzione.
-
-5
-
-RS 0.275.11
-
-23
+7. Per quanto riguarda le relazioni tra gli Stati membri della Comunità europea e i
+territori non europei di cui all’articolo 70, paragrafo 1, lettera b), la presente convenzione sostituisce la convenzione concernente la competenza giurisdizionale e l’ese23
 
 0.275.12
 
 Procedura civile
 
-7. Per quanto riguarda le relazioni tra gli Stati membri della Comunità europea e i
-territori non europei di cui all’articolo 70, paragrafo 1, lettera b), la presente convenzione sostituisce la convenzione concernente la competenza giurisdizionale e l’esecuzione delle decisioni in materia civile e commerciale, firmata a Bruxelles il
+cuzione delle decisioni in materia civile e commerciale, firmata a Bruxelles il
 27 settembre 1968, e il protocollo relativo all’interpretazione di detta convenzione
 da parte della Corte di giustizia delle Comunità europee, firmato a Lussemburgo il
 3 giugno 1971, modificati dalle convenzioni di adesione a detta convenzione e a
@@ -1155,16 +1151,19 @@ b)
 
 può presentare dichiarazioni a norma degli articoli I e III del protocollo n. 1;
 
-Conv. di Lugano del 2007
-
 c)
-
-0.275.12
 
 fornisce al depositario informazioni riguardanti, in particolare:
 1) il suo ordinamento giudiziario, segnatamente sulla nomina e l’indipendenza dei giudici,
 2) le sue norme di diritto interno di procedura civile e sull’esecuzione delle decisioni,
-3) le sue norme di diritto internazionale privato e processuale civile.
+
+Conv. di Lugano del 2007
+
+3)
+
+0.275.12
+
+le sue norme di diritto internazionale privato e processuale civile.
 
 2. Il depositario trasmette le informazioni ricevute conformemente al paragrafo 1
 alle altre parti contraenti prima di invitare lo Stato interessato ad aderire a norma del
@@ -1200,12 +1199,6 @@ esecuzione;
 un protocollo n. 2 relativo all’interpretazione uniforme della convenzione e
 al comitato permanente;
 
-25
-
-0.275.12
-
-Procedura civile
-
 –
 
 un protocollo n. 3 relativo all’applicazione dell’articolo 67 della convenzione;
@@ -1214,6 +1207,12 @@ un protocollo n. 3 relativo all’applicazione dell’articolo 67 della convenzi
 
 gli allegati da I a IV e l’allegato VII recanti informazioni sull’applicazione
 della convenzione;
+
+25
+
+0.275.12
+
+Procedura civile
 
 –
 
@@ -1265,6 +1264,11 @@ le comunicazioni fatte ai sensi dell’articolo 74, paragrafo 2, dell’articolo
 paragrafo 1, e del paragrafo 4 del protocollo n. 3.
 
 2. Le notificazioni saranno corredate di una traduzione in lingua inglese e francese.
+Art. 79
+La presente convenzione, redatta in un unico esemplare nelle lingue indicate
+nell’allegato VIII, tutte facenti ugualmente fede, è depositata nell’Archivio federale
+svizzero. Il Consiglio federale svizzero provvede a trasmetterne copia certificata
+conforme a ciascuna parte contraente.
 
 26
 
@@ -1272,11 +1276,6 @@ Conv. di Lugano del 2007
 
 0.275.12
 
-Art. 79
-La presente convenzione, redatta in un unico esemplare nelle lingue indicate
-nell’allegato VIII, tutte facenti ugualmente fede, è depositata nell’Archivio federale
-svizzero. Il Consiglio federale svizzero provvede a trasmetterne copia certificata
-conforme a ciascuna parte contraente.
 In fede di che, i plenipotenziari sottoscritti hanno apposto la propria firma alla presente convenzione.
 Fatto a Lugano il trenta ottobre duemilasette.
 (Seguono le firme)
@@ -1509,6 +1508,12 @@ giudicata opportuna.
 al comitato permanente di cui all’articolo 4 del presente protocollo, per il seguito
 necessario.
 
+33
+
+0.275.12
+
+Procedura civile
+
 Protocollo n. 3
 relativo all’applicazione dell’articolo 67 della convenzione
 
@@ -1528,16 +1533,16 @@ convenzioni contemplate dall’articolo 67, paragrafo 1.
 4. Le parti contraenti comunicano al depositario il testo delle disposizioni menzionate al paragrafo 3. La comunicazione è corredata di una traduzione in lingua
 inglese e francese.
 
-33
+34
+
+Conv. di Lugano del 2007
 
 0.275.12
+Allegato I5
 
-Procedura civile
-
-Allegato I
 Le norme nazionali sulla competenza di cui all’articolo 3, paragrafo 2, e all’articolo 4, paragrafo 2, della convenzione sono le seguenti:
 
-34
+5
 
 –
 
@@ -1545,8 +1550,7 @@ in Belgio: gli articoli da 5 a 14 della legge del 16 luglio 2004 sul diritto int
 
 –
 
-in Bulgaria: l’articolo 4, primo comma, del codice di diritto internazionale
-privato,
+in Bulgaria: l’articolo 4, primo comma 1, punto 2 del codice di diritto internazionale privato,
 
 –
 
@@ -1612,6 +1616,19 @@ in Lussemburgo: gli articoli 14 e 15 del codice civile (Code civil),
 in Ungheria: l’articolo 57 del decreto legge n. 13 del 1979 sul diritto internazionale privato (a nemzetközi magánjogról szóló 1979. évi 13. törvényerejű
 rendelet),
 
+Aggiornato dal n. I della mod. comunicata dall'UE il 28 mar. 2011 e dalla Svizzera il
+29 apr. 2011 (RU 2011 6059).
+
+35
+
+0.275.12
+
+6
+
+36
+
+Procedura civile
+
 –
 
 a Malta: gli articoli 742, 743 e 744 del codice di procedura civile – Cap. 12
@@ -1623,28 +1640,23 @@ del codice di commercio – Cap. 13 (Kodiċi tal-kummerċ – Kap. 13),
 in Norvegia: l’articolo 4–3, secondo comma, seconda frase, della legge sul
 contenzioso (tvisteloven),
 
-Conv. di Lugano del 2007
-
-6
-7
-
-0.275.12
-
 –
 
 in Austria: l’articolo 99 della legge sulla competenza giurisdizionale (Jurisdiktionsnorm),
 
 –
 
-in Polonia: gli articoli 1103 e 1110 del codice di procedura civile (Kodeks
-postępowania cywilnego), nella parte in cui fondano la competenza sulla circostanza che il convenuto risiede in Polonia, possiede beni in Polonia o è titolare di diritti di proprietà in Polonia oppure che l’oggetto della causa si
-trova in Polonia o che una delle parti è cittadina polacca,
+in Polonia: l’articolo 1103, paragrafo 4, del codice di procedura civile
+(Kodeks postępowania cywilnego),
 
 –
 
-in Portogallo: l’articolo 65 e l’articolo 65 A del codice di procedura civile
-(Código de Processo Civil) e l’articolo 11 del codice di procedura del lavoro
-(Código de Processo de Trabalho),
+in Portogallo: l’articolo 65, paragrafo 1, lettera b del codice di procedura
+civile (Código de Processo Civil), nella misura in cui siano contemplati criteri di competenza esorbitanti, quali il giudice del luogo in cui risiede la succursale, agenzia o qualsiasi altra sede d’attività (se in Portogallo) qualora la
+parte convenuta sia l’amministrazione centrale (presso uno Stato estero), e
+l’articolo 10 del codice di procedura del lavoro (Código de Processo de
+Trabalho), nella misura in cui siano contemplati criteri di competenza esorbitanti, quali il giudice del luogo in cui è domiciliato l’attore nei procedimenti avviati dal lavoratore contro il datore di lavoro riguardanti contratti di
+lavoro individuali,
 
 –
 
@@ -1665,13 +1677,13 @@ in Slovacchia: gli articoli da 37 a 37e della legge n. 97/1963 sul diritto inter
 
 –
 
-in Svizzera:6 l’articolo 4 della legge federale sul diritto internazionale privato7 (foro del luogo del sequestro/for du lieu du séquestre/Gerichtsstand des
+in Svizzera: l’articolo 4 della legge federale sul diritto internazionale privato6 (foro del luogo del sequestro/for du lieu du séquestre/Gerichtsstand des
 Arrestortes),
 
 –
 
-in Finlandia: il capo 10, articolo 1, primo comma, seconda, terza e quarta
-frase del codice di procedura civile (oikeudenkäymiskaari/rättegångsbalken),
+in Finlandia: il capo 10, sezione 18, paragrafi 1 e 2, del codice di procedura
+civile (oikeudenkäymiskaari/ rättegångsbalken),
 
 –
 
@@ -1683,23 +1695,32 @@ procedura civile (rättegångsbalken),
 nel Regno Unito: le disposizioni relative alla competenza basata:
 a) su un atto di citazione notificato o comunicato al convenuto durante il
 suo temporaneo soggiorno nel Regno Unito, o
-b) sull’esistenza nel Regno Unito di beni appartenenti al convenuto, o
-c) sul sequestro, ottenuto dall’attore, di beni situati nel Regno Unito.
 
-Secondo la dichiarazione della Svizzera all’atto della ratifica.
 RS 291
 
-35
+Conv. di Lugano del 2007
+
+b)
+c)
+
+0.275.12
+
+sull’esistenza nel Regno Unito di beni appartenenti al convenuto, o
+sul sequestro, ottenuto dall’attore, di beni situati nel Regno Unito.
+
+37
 
 0.275.12
 
 Procedura civile
 
-Allegato II
+Allegato II7
 I giudici o le autorità competenti dinanzi ai quali deve essere proposta l’istanza di
 cui all’articolo 39 della convenzione sono i seguenti:
 
-36
+7
+
+38
 
 –
 
@@ -1708,7 +1729,7 @@ o «erstinstanzliches Gericht»,
 
 –
 
-in Bulgaria: «Софийски градски съд»,
+in Bulgaria: «окръжният съд»,
 
 –
 
@@ -1785,6 +1806,11 @@ fil-ġurisdizzjoni superjuri tagħha» ovvero, nel caso di procedimenti in mater
 
 nei Paesi Bassi: «voorzieningenrechter van de rechtbank»,
 
+Aggiornato dal n. I della mod. comunicata dall'UE il 28 mar. 2011 e dalla Svizzera il
+29 apr. 2011 (RU 2011 6059).
+
+Conv. di Lugano del 2007
+
 –
 
 in Norvegia: «tingrett»,
@@ -1792,10 +1818,6 @@ in Norvegia: «tingrett»,
 –
 
 in Austria: «Bezirksgericht»,
-
-Conv. di Lugano del 2007
-
-8
 
 0.275.12
 
@@ -1821,8 +1843,8 @@ in Slovacchia: «okresný súd»,
 
 –
 
-in Svizzera:8 il giudice dell’esecuzione / le Tribunal cantonal de l’exécution/
-kantonales Vollstreckungsgericht
+in Svizzera: il giudice cantonale dell’esecuzione/tribunal cantonal de
+l’exécution/kantonales Vollstreckungsgericht,
 
 –
 
@@ -1838,25 +1860,25 @@ nel Regno Unito:
 a) in Inghilterra e nel Galles, «High Court of Justice» ovvero, nel caso di
 procedimenti in materia di obbligazioni alimentari, «Magistrates’
 Court», cui l’istanza è trasmessa dal «Secretary of State»,
-b) in Scozia, «Court of Session» ovvero, nel caso di procedimenti in materia di obbligazioni alimentari, «Sheriff Court», cui l’istanza è trasmessa
-dal «Secretary of State»;
+b) in Scozia, «Court of Session» ovvero, nel caso di procedimenti in materia di obbligazioni alimentari, «Sheriff Court», alla quale l’istanza sarà
+trasmessa dagli «Scottish Ministers»;
 c) nell’Irlanda del Nord, «High Court of Justice» ovvero, nel caso di procedimenti in materia di obbligazioni alimentari, «Magistrates’ Court»,
 cui l’istanza è trasmessa dal «Secretary of State»,
 d) a Gibilterra, «Supreme Court of Gibraltar» ovvero, nel caso di procedimenti in materia di obbligazioni alimentari, «Magistrates’ Court», cui
 l’istanza è trasmessa dall’«Attorney General of Gibraltar».
 
-Secondo la dichiarazione della Svizzera all’atto della ratifica.
-
-37
+39
 
 0.275.12
 
 Procedura civile
 
-Allegato III
+Allegato III8
 I giudici dinanzi ai quali deve essere proposto il ricorso di cui all’articolo 43, paragrafo 2, della convenzione sono i seguenti:
 
-38
+8
+
+40
 
 –
 
@@ -1892,7 +1914,7 @@ in Grecia: «Εφετείο»,
 
 –
 
-in Spagna: «Juzgado de Primera Instancia» che ha reso la decisione contestata, affinché l’Audiencia Provincial si pronunci sul ricorso,
+in Spagna: «Juzgado de Primera Instancia» che ha reso la decisione contestata, affinché l’«Audiencia Provincial» si pronunci sul ricorso,
 
 –
 
@@ -1932,9 +1954,10 @@ in Lussemburgo: «Cour supérieure de justice» giudicante in appello in materia
 
 in Ungheria: giudice locale con sede presso il tribunale distrettuale (a Budapest, tribunale distrettuale centrale di Buda); il ricorso è assegnato dal tribunale distrettuale (a Budapest, il tribunale della capitale),
 
-Conv. di Lugano del 2007
+Aggiornato dal n. I della mod. comunicata dall'UE il 28 mar. 2011 e dalla Svizzera il
+29 apr. 2011 (RU 2011 6059).
 
-9
+Conv. di Lugano del 2007
 
 0.275.12
 
@@ -1981,7 +2004,7 @@ di cui si impugna la decisione,
 
 –
 
-in Svizzera:9 «tribunale cantonale superiore»/ «tribunal cantonal supérieur»/ «beim oberen Kantonalen Gericht»,
+in Svizzera: il tribunale cantonale superiore,
 
 –
 
@@ -2001,9 +2024,7 @@ b) in Scozia, «Court of Session» ovvero, nel caso di procedimenti in materia d
 c) nell’Irlanda del Nord, «High Court of Justice» ovvero, nel caso di procedimenti in materia di obbligazioni alimentari, «Magistrates’ Court»,
 d) a Gibilterra, «Supreme Court of Gibraltar» ovvero, nel caso di procedimenti in materia di obbligazioni alimentari, «Magistrates’ Court».
 
-Secondo la dichiarazione della Svizzera all’atto della ratifica.
-
-39
+41
 
 0.275.12
 
@@ -2012,7 +2033,7 @@ Procedura civile
 Allegato IV
 I ricorsi proponibili in forza dell’articolo 44 della convenzione sono i seguenti:
 
-40
+42
 
 –
 
@@ -2149,7 +2170,7 @@ Firma e/o timbro
 
 Cancellare la dicitura inutile.
 
-41
+43
 
 0.275.12
 
@@ -2185,7 +2206,7 @@ d’origine (art. 57, par. 1, della convenzione)
 Fatto a ………………, data ……………
 Firma e/o timbro
 
-42
+44
 
 Conv. di Lugano del 2007
 
@@ -2194,27 +2215,27 @@ Allegato VII
 
 Le convenzioni sostituite ai sensi dell’articolo 65 della convenzione sono, in particolare:
 
+9
 10
 11
 12
 13
 14
 15
-16
 
 –
 
 il trattato tra la Confederazione Svizzera e la Spagna sull’esecuzione reciproca delle decisioni in materia civile e commerciale, firmato a Madrid il
-19 novembre 189610;
+19 novembre 18969;
 
 –
 
 la convenzione tra la Repubblica cecoslovacca e la Confederazione Svizzera
-relativa al riconoscimento e all’esecuzione delle decisioni giudiziarie, e protocollo addizionale, firmata a Berna il 21 dicembre 192611;
+relativa al riconoscimento e all’esecuzione delle decisioni giudiziarie, e protocollo addizionale, firmata a Berna il 21 dicembre 192610;
 
 –
 
-la convenzione tra la Confederazione Svizzera ed il Reich Germanico relativa al riconoscimento e all’esecuzione delle decisioni giudiziarie e delle sentenze arbitrali, firmata a Berna il 2 novembre 192912;
+la convenzione tra la Confederazione Svizzera ed il Reich Germanico relativa al riconoscimento e all’esecuzione delle decisioni giudiziarie e delle sentenze arbitrali, firmata a Berna il 2 novembre 192911;
 
 –
 
@@ -2224,24 +2245,24 @@ Svezia per il riconoscimento e l’esecuzione di sentenze, firmata a Copenaghen 
 –
 
 la convenzione tra la Confederazione Svizzera e l’Italia sul riconoscimento e
-l’esecuzione delle decisioni giudiziarie, firmata a Roma il 3 gennaio 193313;
+l’esecuzione delle decisioni giudiziarie, firmata a Roma il 3 gennaio 193312;
 
 –
 
 la convenzione tra la Svezia e la Confederazione Svizzera sul riconoscimento e l’esecuzione delle decisioni giudiziarie e delle sentenze arbitrali, firmata
-a Stoccolma il 15 gennaio 193614;
+a Stoccolma il 15 gennaio 193613;
 
 –
 
 la convenzione tra la Confederazione Svizzera e il Belgio sul riconoscimento
 e l’esecuzione delle decisioni giudiziarie e delle sentenze arbitrali, firmata a
-Berna il 29 aprile 195915;
+Berna il 29 aprile 195914;
 
 –
 
 la convenzione tra la Repubblica d’Austria e la Confederazione Svizzera sul
 riconoscimento e l’esecuzione delle decisioni giudiziarie, firmata a Berna il
-16 dicembre 196016;
+16 dicembre 196015;
 
 –
 
@@ -2267,12 +2288,12 @@ RS 0.276.197.141
 RS 0.276.191.721
 RS 0.276.191.632
 
-43
+45
 
 0.275.12
 –
 
-44
+46
 
 Procedura civile
 
@@ -2288,32 +2309,63 @@ Le lingue di cui all’articolo 79 della convenzione sono: bulgaro, ceco, danese
 maltese, norvegese, olandese, polacco, portoghese, rumeno, slovacco, sloveno,
 spagnolo, svedese, tedesco e ungherese.
 
-45
+47
 
 0.275.12
 
 Procedura civile
 
-Allegato IX
-Gli Stati e le norme di cui all’articolo II del protocollo n. 1 sono:
+Allegato IX16
+Gli Stati e le norme di cui all’articolo II del protocollo 1 sono:
+
+16
+
+48
+
 –
 
-Germania: articoli 68, 72, 73 e 74 del codice di procedura civile (Zivilprozessordnung) concernenti la litis denuntiatio;
+Germania: articoli 68, 72, 73 e 74 del codice di procedura civile (Zivilprozessordnung) concernenti la litis denuntiatio,
+
+–
+
+Estonia: articolo 214, paragrafi 3 e 4, e articolo 216 del codice di procedura
+civile (tsiviilkohtumenetluse seadustik) concernenti la litis denuntiatio,
+
+–
+
+Lettonia: articoli 78–81 del codice di procedura civile (Civilprocesa likums)
+concernenti la litis denuntiatio,
+
+–
+
+Lituania: articolo 47 del codice di procedura civile (Civilinio proceso kodeksas),
+
+–
+
+Ungheria: articoli da 58–60 del codice di procedura civile (Polgári perrendtartás) concernenti la litis denuntiatio,
 
 –
 
 Austria: articolo 21 del codice di procedura civile (Zivilprozessordnung)
-concernente la litis denuntiatio;
+concernente la litis denuntiatio,
 
 –
 
-Ungheria: articoli da 58 a 60 del codice di procedura civile (Polgári perrendtartás) concernenti la litis denuntiatio;
+Polonia: articoli 84 e 85 del codice di procedura civile (Kodeks postępowania cywilnego) concernenti la litis denuntiatio (przypozwanie),
 
 –
 
-Svizzera17
+Slovenia: articolo 204 della legge sulla procedura civile (Zakon o pravdnem
+postopku) concernente la litis denuntiatio.
 
-Campo di applicazione il 3 marzo 201118
+Nuovo testo giusta il n. II della mod. adottata dal Comitato permanente il 3 mag. 2011
+(RU 2011 6059).
+
+0.275.12
+
+Conv. di Lugano del 2007
+
+Campo di applicazione il 3 marzo 201117
 Stati partecipanti
 
 Ratifica
@@ -2355,13 +2407,14 @@ Entrata in vigore
 2010
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU, a eccezione di quelle della
-Svizzera. I testi francesi si possono consultare sul sito Internet del Depositario:
-http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/chdep/miscel/cvlug2.html od
-ottenere alla Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-La convenzione non è applicabile alle Isole Feroe e alla Groenlandia.
+Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
+nella RU. I testi francesi si possono consultare sul sito Internet del depositario:
+www.eda.admin.ch/eda/fr/home/topics/intla/intrea/chdep/miscel/cvlug2.html od ottenere
+alla Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
+3003 Berna.
+La Conv. non è applicabile alle Isole Feroe e alla Groenlandia.
 
-Riserve e dichiarazioni della Svizzera19
+Riserve e dichiarazioni della Svizzera18
 Conformemente all’articolo I capoverso 2 del Protocollo n. 1, la Confederazione
 Svizzera si riserva il diritto di esigere l’osservanza di altri modi di trasmissione, tra
 pubblici ufficiali giudiziari, di atti provenienti dalla Svizzera o ad essa destinati.
@@ -2371,14 +2424,18 @@ dell’articolo 34 capoverso 2: «eccetto qualora, pur avendone avuto la possibi
 non abbia impugnato la decisione».
 
 17
+
 18
 
-19
-
-46
-
-Alla ratifica, l’indicazione concernente la Svizzera è stata rimossa.
 RU 2010 5657 e 2011 1215.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 Art. 1 cpv. 3 del DF dell’11 dic. 2009 (RU 2010 5601).
+
+49
+
+0.275.12
+
+50
+
+Procedura civile
