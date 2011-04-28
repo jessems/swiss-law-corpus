@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/801"
 title: "Übereinkommen vom 30. Oktober 2007 über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen (Lugano-Übereinkommen, LugÜ) (mit Prot. und Anhängen)"
 short: "LugÜ"
 lang: "de"
-version: "2011-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/801/20110303/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-801-20110303-de-pdf-a.pdf"
+version: "2011-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/801/20110429/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-801-20110429-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 11. Dezember 20091
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Oktober 2010
 In Kraft getreten für die Schweiz am 1. Januar 2011
 
-(Stand am 3. März 2011)
+(Stand am 3. Mai 2011)
 
 Präambel
 Die Hohen Vertragsparteien dieses Übereinkommens,
@@ -49,7 +49,7 @@ AS 2010 5609; BBl 2009 1777
 1
 Art. 1 Abs. 1 des BB vom 11. Dez. 2009 (AS 2010 5601)
 2
-SR 0.275.11
+[AS 1991 2436]
 
 1
 
@@ -554,7 +554,9 @@ die Gerichte dieses Staates sind ausschliesslich zuständig, sofern die Parteien
 anderes vereinbart haben. Eine solche Gerichtsstandsvereinbarung muss geschlossen
 werden:
 
-3 SR 0.232.142.2
+3
+
+SR 0.232.142.2
 
 11
 
@@ -1133,7 +1135,7 @@ den Tag folgt, an dem die Europäische Gemeinschaft und ein Mitglied der Europä
 5. Für jede andere Vertragspartei tritt dieses Übereinkommen am ersten Tag des
 dritten Monats in Kraft, der auf die Hinterlegung ihrer Ratifikationsurkunde folgt.
 6. Unbeschadet des Artikels 3 Absatz 3 des Protokolls 2 ersetzt dieses Übereinkommen ab dem Tag seines Inkrafttretens gemäss den Absätzen 4 und 5 das am
-16. September 19885 in Lugano geschlossene Übereinkommen über die gerichtliche
+16. September 1988 in Lugano geschlossene Übereinkommen über die gerichtliche
 Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und
 Handelssachen. Jede Bezugnahme auf das Lugano-Übereinkommen von 1988 in
 anderen Rechtsinstrumenten gilt als Bezugnahme auf dieses Übereinkommen.
@@ -1163,11 +1165,8 @@ jeder andere Staat unter den Voraussetzungen des Artikels 72.
 2. Die in Absatz 1 genannten Staaten, die diesem Übereinkommen beitreten wollen,
 richten ein entsprechendes Ersuchen an den Verwahrer. Dem Beitrittsersuchen und
 den Angaben nach den Artikeln 71 und 72 ist eine englische und französische Übersetzung beizufügen.
-5
 
 26
-
-SR 0.275.11
 
 Lugano-Übereinkommen von 2007
 
@@ -1592,9 +1591,12 @@ wie die Übereinkünfte im Sinne von Artikel 67 Absatz 1 des Übereinkommens.
 
 Lugano-Übereinkommen von 2007
 
-Anhang I
+Anhang I5
 Die innerstaatlichen Zuständigkeitsvorschriften im Sinne von Artikel 3 Absatz 2 und
 Artikel 4 Absatz 2 des Übereinkommens sind folgende:
+
+5
+
 –
 
 in Belgien: Artikel 5–14 des Gesetzes vom 16. Juli 2004 über Internationales
@@ -1602,7 +1604,7 @@ Privatrecht,
 
 –
 
-in Bulgarien: Artikel 4 Absatz 1 des Gesetzbuches über Internationales Privatrecht,
+in Bulgarien: Artikel 4 Absatz 1 Nummer 2 des Gesetzbuchs über Internationales Privatrecht,
 
 –
 
@@ -1668,17 +1670,14 @@ in Ungarn: Artikel 57 der Gesetzesverordnung Nr. 13 von 1979 über International
 
 in Malta: Artikel 742, 743 und 744 der Gerichtsverfassungs- und Zivilprozessordnung – Kapitel 12 (Kodiċi ta’ Organizzazzjoni u Proċedura Ċivili –
 Kap. 12) und Artikel 549 des Handelsgesetzbuches – Kapitel 13 (Kodiċi talkummerċ – Kap. 13),
-
-–
-
-in Norwegen: Abschnitt 4–3 Absatz 2 Satz 2 der Prozessordnung (tvisteloven),
+Bereinigt gemäss den Mitteilungen der EU vom 28. März 2011 und der Schweiz vom
+29. April 2011 (AS 2011 6059).
 
 39
 
 0.275.12
 
 6
-7
 
 40
 
@@ -1686,18 +1685,28 @@ Zivilrechtspflege
 
 –
 
+in Norwegen: Abschnitt 4–3 Absatz 2 Satz 2 der Prozessordnung (tvisteloven),
+
+–
+
 in Österreich: § 99 der Jurisdiktionsnorm,
 
 –
 
-in Polen: Artikel 1103 und 1110 der Zivilprozessordnung (Kodeks postępowania cywilnego), insofern als die Zuständigkeit nach diesen Artikeln begründet wird aufgrund des Wohnsitzes des Beklagten in Polen, des Vorhandenseins von Vermögenswerten oder vermögensrechtlichen Ansprüchen des
-Beklagten in Polen, des Umstands, dass sich der Streitgegenstand in Polen
-befindet oder aufgrund des Umstands, dass eine Partei die polnische Staatsangehörigkeit besitzt,
+in Polen: Artikel 1103 Absatz 4 der Zivilprozessordnung (Kodeks postępowania cywilnego),
 
 –
 
-in Portugal: Artikel 65 und Artikel 65A der Zivilprozessordnung (Código de
-Processo Civil) und Artikel 11 der Arbeitsprozessordnung (Código de Processo de Trabalho),
+in Portugal: Artikel 65 Absatz 1 Buchstabe b der Zivilprozessordnung
+(Código de Processo Civil), insofern als nach diesem Artikel ein exorbitanter Gerichtsstand begründet werden kann – zum Beispiel ist das Gericht des
+Ortes zuständig, an dem sich die Zweigniederlassung, Agentur oder sonstige
+Niederlassung befindet (sofern sie sich in Portugal befindet), wenn die
+(im Ausland befindliche) Hauptverwaltung Zustellungsadressat ist –, und
+Artikel 10 der Arbeitsprozessordnung (Código de Processo de Trabalho),
+insofern als nach diesem Artikel ein exorbitanter Gerichtsstand begründet
+werden kann – zum Beispiel ist in einem Verfahren, das ein Arbeitnehmer in
+Bezug auf einen individuellen Arbeitsvertrag gegen einen Arbeitgeber angestrengt hat, das Gericht des Ortes zuständig, an dem der Kläger seinen
+Wohnsitz hat,
 
 –
 
@@ -1717,12 +1726,12 @@ in der Slowakei: die Artikel 37–37e des Gesetzes Nr. 97/1963 über Internation
 
 –
 
-in der Schweiz6: Artikel 4 des Bundesgesetzes über das Internationale Privatrecht7 (Gerichtsstand des Arrestortes/for du lieu du séquestre/foro del luogo del sequestro),
+in der Schweiz: Artikel 4 des Bundesgesetzes über das internationale Privatrecht6 (Gerichtsstand des Arrestortes/for du lieu du séquestre/foro del luogo
+del sequestro),
 
 –
 
-in Finnland: Kapitel 10 § 1 Absatz 1 Sätze 2, 3 und 4 der Prozessordnung
-(oikeudenkäymiskaari/rättegångsbalken),
+in Finnland: Kapitel 10 § 18 Absatz 1 Unterabsätze 1 und 2 der Prozessordnung (oikeudenkäymiskaari/rättegångsbalken),
 
 –
 
@@ -1733,20 +1742,34 @@ in Schweden: Kapitel 10 § 3 Absatz 1 Satz 1 der Prozessordnung (rättegångsbal
 im Vereinigten Königreich: Vorschriften, nach denen die Zuständigkeit begründet wird durch:
 a) die Zustellung eines verfahrenseinleitenden Schriftstücks an den Beklagten während dessen vorübergehender Anwesenheit im Vereinigten
 Königreich,
-b) das Vorhandensein von Vermögenswerten des Beklagten im Vereinigten Königreich oder
-c) die Beschlagnahme von Vermögenswerten im Vereinigten Königreich
-durch den Kläger.
 
-Gemäss der schweizerischen Erklärung bei der Ratifikation.
 SR 291
 
 Lugano-Übereinkommen von 2007
 
-0.275.12
-Anhang II
+b)
+c)
 
+0.275.12
+
+das Vorhandensein von Vermögenswerten des Beklagten im Vereinigten Königreich oder
+die Beschlagnahme von Vermögenswerten im Vereinigten Königreich
+durch den Kläger.
+
+41
+
+0.275.12
+
+Zivilrechtspflege
+
+Anhang II7
 Anträge nach Artikel 39 des Übereinkommens sind bei folgenden Gerichten oder
 zuständigen Behörden einzureichen:
+
+7
+
+42
+
 –
 
 in Belgien beim tribunal de première instance oder bei der rechtbank van
@@ -1754,7 +1777,7 @@ eerste aanleg oder beim erstinstanzlichen Gericht,
 
 –
 
-in Bulgarien beim Софийски градски съд,
+in Bulgarien beim Окръжния съд,
 
 –
 
@@ -1827,6 +1850,11 @@ in Malta beim Prim’ Awla tal-Qorti Ċivili oder Qorti tal-Maġistrati ta’
 Għawdex fil-ġurisdizzjoni superjuri tagħha, oder für Entscheidungen in Unterhaltssachen beim Reġistratur tal-Qorti auf Befassung durch den Ministru
 responsabbli għall-Ġustizzja,
 
+Bereinigt gemäss den Mitteilungen der EU vom 28. März 2011 und der Schweiz vom
+29. April 2011 (AS 2011 6059).
+
+Lugano-Übereinkommen von 2007
+
 –
 
 in den Niederlanden beim voorzieningenrechter van de rechtbank,
@@ -1838,13 +1866,6 @@ in Norwegen beim Tingrett,
 –
 
 in Österreich beim Bezirksgericht,
-41
-
-0.275.12
-
-8
-
-42
 
 –
 
@@ -1854,11 +1875,11 @@ in Polen beim Sąd Okręgowy,
 
 in Portugal beim Tribunal de Comarca,
 
-Zivilrechtspflege
-
 –
 
 in Rumänien beim Tribunal,
+
+0.275.12
 
 –
 
@@ -1870,7 +1891,7 @@ in der Slowakei beim okresný súd,
 
 –
 
-in der Schweiz8 beim kantonalen Vollstreckungsgericht/tribunal cantonal de
+in der Schweiz beim kantonalen Vollstreckungsgericht/tribunal cantonal de
 l’exécution/giudice cantonale dell’esecuzione,
 
 –
@@ -1885,20 +1906,25 @@ in Schweden beim Svea hovrätt,
 
 im Vereinigten Königreich:
 a) in England und Wales beim High Court of Justice oder für Entscheidungen in Unterhaltssachen beim Magistrates’ Court über den Secretary of State,
-b) in Schottland beim Court of Session oder für Entscheidungen in Unterhaltssachen beim Sheriff Court über den Secretary of State,
+b) in Schottland beim Court of Session oder für Entscheidungen in Unterhaltssachen beim Sheriff Court über die Scottish Ministers,
 c) in Nordirland beim High Court of Justice oder für Entscheidungen in
 Unterhaltssachen beim Magistrates’ Court über den Secretary of State,
 d) in Gibraltar beim Supreme Court of Gibraltar oder für Entscheidungen
 in Unterhaltssachen beim Magistrates’ Court über den Attorney General of Gibraltar.
 
-Gemäss der schweizerischen Erklärung bei der Ratifikation.
-
-Lugano-Übereinkommen von 2007
+43
 
 0.275.12
-Anhang III
 
+Zivilrechtspflege
+
+Anhang III8
 Die Rechtsbehelfe nach Artikel 43 Absatz 2 des Übereinkommens sind bei folgenden Gerichten einzulegen:
+
+8
+
+44
+
 –
 
 in Belgien:
@@ -1933,7 +1959,7 @@ in Griechenland beim Εφετείο,
 
 –
 
-in Spanien bei der Audiencia Provincial über das Juzgado de Primera Instancia, das die Entscheidung erlassen hat
+in Spanien bei der Audiencia Provincial über das Juzgado de Primera Instancia, das die Entscheidung erlassen hat,
 
 –
 
@@ -1970,24 +1996,20 @@ in Litauen beim Lietuvos apeliacinis teismas,
 –
 
 in Luxemburg bei der Cour supérieure de Justice als Berufungsinstanz für
-Zivilsachen
+Zivilsachen,
 
 –
 
 in Ungarn bei dem Amtsgericht am Sitz des Landgerichts (in Budapest bei
 dem Budai Központi Kerületi Bíróság, dem zentralen Bezirksgericht von
 Buda); über den Rechtsbehelf entscheidet das Landgericht (in Budapest der
-Fővárosi Bíróság, das Hauptstadtgericht)
+Fővárosi Bíróság, das Hauptstadtgericht),
+Bereinigt gemäss den Mitteilungen der EU vom 28. März 2011 und der Schweiz vom
+29. April 2011 (AS 2011 6059).
 
-43
+Lugano-Übereinkommen von 2007
 
 0.275.12
-
-9
-
-44
-
-Zivilrechtspflege
 
 –
 
@@ -2028,7 +2050,7 @@ in der Slowakei beim Berufungsgericht, über das Bezirksgericht, gegen dessen En
 
 –
 
-in der Schweiz9 beim oberen kantonalen Gericht,
+in der Schweiz beim oberen Gericht des Kantons,
 
 –
 
@@ -2048,15 +2070,18 @@ Unterhaltssachen beim Magistrates’ Court,
 d) in Gibraltar beim Supreme Court of Gibraltar oder für Entscheidungen
 in Unterhaltssachen beim Magistrates’ Court.
 
-Gemäss der schweizerischen Erklärung bei der Ratifikation.
+45
 
 0.275.12
 
-Lugano-Übereinkommen von 2007
+Zivilrechtspflege
 
 Anhang IV
 Nach Artikel 44 des Übereinkommens können folgende Rechtsbehelfe eingelegt
 werden:
+
+46
+
 –
 
 in Belgien, Griechenland, Spanien, Frankreich, Italien, Luxemburg und den
@@ -2150,13 +2175,9 @@ fédéral/ricorso davanti al Tribunale federale,
 
 in Finnland: ein Rechtsbehelf beim korkein oikeus/högsta domstolen,
 
-45
+Lugano-Übereinkommen von 2007
 
 0.275.12
-
-46
-
-Zivilrechtspflege
 
 –
 
@@ -2167,9 +2188,11 @@ in Schweden: ein Rechtsbehelf beim Högsta domstolen,
 im Vereinigten Königreich: ein einziger auf Rechtsfragen beschränkter
 Rechtsbehelf.
 
+47
+
 0.275.12
 
-Lugano-Übereinkommen von 2007
+Zivilrechtspflege
 
 Anhang V
 Bescheinigung über Urteile und gerichtliche Vergleiche im Sinne der Artikel 54 und
@@ -2203,13 +2226,13 @@ Geschehen zu …………, am …………
 Unterschrift und/oder Dienstsiegel
 *
 
-Nichtzutreffendes streichen.
+48
 
-47
+Nichtzutreffendes streichen.
 
 0.275.12
 
-Zivilrechtspflege
+Lugano-Übereinkommen von 2007
 
 Anhang VI
 Bescheinigung über öffentliche Urkunden im Sinne des Artikels 57 Absatz 4 des
@@ -2242,38 +2265,40 @@ Die öffentliche Urkunde ist im Ursprungsstaat gegen den Schuldner vollstreckbar
 Geschehen zu …………, am …………
 Unterschrift und/oder Dienstsiegel
 
-48
-
-Lugano-Übereinkommen von 2007
+49
 
 0.275.12
-Anhang VII
 
+Zivilrechtspflege
+
+Anhang VII
 Die nachstehenden Übereinkünfte werden gemäss Artikel 65 des Übereinkommens
 durch das Übereinkommen ersetzt:
 
+9
 10
 11
 12
 13
 14
 15
-16
+
+50
 
 –
 
-der am 19. November 189610 in Madrid unterzeichnete spanisch-schweizerische Vertrag über die gegenseitige Vollstreckung gerichtlicher Urteile und
+der am 19. November 18969 in Madrid unterzeichnete spanisch-schweizerische Vertrag über die gegenseitige Vollstreckung gerichtlicher Urteile und
 Entscheidungen in Zivil- und Handelssachen,
 
 –
 
-der am 21. Dezember 192611 in Bern unterzeichnete Vertrag zwischen der
+der am 21. Dezember 192610 in Bern unterzeichnete Vertrag zwischen der
 Schweiz und der Tschechoslowakischen Republik über die Anerkennung
 und Vollstreckung gerichtlicher Entscheidungen mit Zusatzprotokoll,
 
 –
 
-das am 2. November 192912 in Bern unterzeichnete deutsch-schweizerische
+das am 2. November 192911 in Bern unterzeichnete deutsch-schweizerische
 Abkommen über die gegenseitige Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und Schiedssprüchen,
 
 –
@@ -2282,21 +2307,21 @@ das am 16. März 1932 in Kopenhagen unterzeichnete Übereinkommen zwischen Däne
 
 –
 
-das am 3. Januar 193313 in Rom unterzeichnete italienisch-schweizerische
+das am 3. Januar 193312 in Rom unterzeichnete italienisch-schweizerische
 Abkommen über die Anerkennung und Vollstreckung gerichtlicher Entscheidungen,
 
 –
 
-das am 15. Januar 193614 in Stockholm unterzeichnete schwedisch-schweizerische Abkommen über die Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und Schiedssprüchen,
+das am 15. Januar 193613 in Stockholm unterzeichnete schwedisch-schweizerische Abkommen über die Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und Schiedssprüchen,
 
 –
 
-das am 29. April 195915 in Bern unterzeichnete belgisch-schweizerische
+das am 29. April 195914 in Bern unterzeichnete belgisch-schweizerische
 Abkommen über die Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und Schiedssprüchen,
 
 –
 
-der am 16. Dezember 196016 in Bern unterzeichnete österreichisch-schweizerische Vertrag über die Anerkennung und Vollstreckung gerichtlicher Entscheidungen,
+der am 16. Dezember 196015 in Bern unterzeichnete österreichisch-schweizerische Vertrag über die Anerkennung und Vollstreckung gerichtlicher Entscheidungen,
 
 –
 
@@ -2315,13 +2340,9 @@ SR 0.276.197.141
 SR 0.276.191.721
 SR 0.276.191.632
 
-49
+Lugano-Übereinkommen von 2007
 
 0.275.12
-
-50
-
-Zivilrechtspflege
 
 –
 
@@ -2334,37 +2355,45 @@ Anerkennung und Vollstreckung gerichtlicher Entscheidungen in Zivilsachen,
 das am 21. Mai 1984 in Wien unterzeichnete norwegisch-österreichische
 Abkommen über die Anerkennung und die Vollstreckung von Entscheidungen in Zivilsachen.
 
-Lugano-Übereinkommen von 2007
-
-0.275.12
-Anhang VIII
-
-Sprachen im Sinne des Artikels 79 des Übereinkommens sind: Bulgarisch, Tschechisch, Dänisch, Niederländisch, Englisch, Estnisch, Finnisch, Französisch, Deutsch,
-Griechisch, Ungarisch, Isländisch, Irisch, Italienisch, Lettisch, Litauisch, Maltesisch,
-Norwegisch, Polnisch, Portugiesisch, Rumänisch, Slowakisch, Slowenisch, Spanisch
-und Schwedisch.
-
 51
 
 0.275.12
 
 Zivilrechtspflege
 
-Anhang IX
-Die Staaten und Vorschriften im Sinne des Artikels II des Protokolls 1 sind folgende:
-
-17
+Anhang VIII
+Sprachen im Sinne des Artikels 79 des Übereinkommens sind: Bulgarisch, Tschechisch, Dänisch, Niederländisch, Englisch, Estnisch, Finnisch, Französisch, Deutsch,
+Griechisch, Ungarisch, Isländisch, Irisch, Italienisch, Lettisch, Litauisch, Maltesisch,
+Norwegisch, Polnisch, Portugiesisch, Rumänisch, Slowakisch, Slowenisch, Spanisch
+und Schwedisch.
 
 52
 
+Lugano-Übereinkommen von 2007
+
+0.275.12
+Anhang IX16
+
+Die Staaten und Vorschriften im Sinne des Artikels II des Protokolls 1 sind folgende:
+
+16
+
 –
 
-Deutschland: §§ 68, 72, 73 und 74 der Zivilprozessordnung, die für die
-Streitverkündung gelten,
+Deutschland: §§ 68 und 72–74 der Zivilprozessordnung, die für die Streitverkündung gelten,
 
 –
 
-Österreich: § 21 der Zivilprozessordnung, der für die Streitverkündung gilt,
+Estland: Artikel 214 Absätze 3 und 4 und Artikel 216 der Zivilprozessordnung (Tsiviilkohtumenetluse seadustik), die für die Streitverkündung gelten,
+
+–
+
+Lettland: Artikel 78–81 der Zivilprozessordnung (Civilprocesa likums), die
+für die Streitverkündung gelten,
+
+–
+
+Litauen: Artikel 47 der Zivilprozessordnung (Civilinio proceso kodeksas),
 
 –
 
@@ -2373,15 +2402,26 @@ für die Streitverkündung gelten,
 
 –
 
-Schweiz17.
+Österreich: § 21 der Zivilprozessordnung, der für die Streitverkündung gilt,
 
-Die Erklärung der Schweiz ist anlässlich der Ratifikation gestrichen.
+–
+
+Polen: Artikel 84–85 der Zivilprozessordnung (Kodeks postępowania cywilnego), die für die Streitverkündung (przypozwanie) gelten,
+
+–
+
+Slowenien: Artikel 204 der Zivilprozessordnung (Zakon o pravdnem postopku), der für die Streitverkündung gilt.
+
+Fassung gemäss Beschluss des Ständigen Ausschusses am 3. Mai 2011, in Kraft seit
+3. Mai 2011 (AS 2011 6059).
+
+53
 
 0.275.12
 
-Lugano-Übereinkommen von 2007
+Zivilrechtspflege
 
-Geltungsbereich am 3. März 201118
+Geltungsbereich am 3. März 201117
 Vertragsstaaten
 
 Ratifikation
@@ -2423,11 +2463,13 @@ a
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen Texte können auf der Internetseite des Depositars:
-http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/chdep/miscel/cvlug2.html eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+www.eda.admin.ch/eda/fr/home/topics/intla/intrea/chdep/miscel/cvlug2.html eingesehen
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen
+werden.
 Das Übereinkommen gilt nicht für die Färöer-Inseln und Grönland
 
 Vorbehalte und Erklärungen
-Schweiz19
+Schweiz18
 Die Schweizerische Eidgenossenschaft behält sich das in Artikel I Absatz 2 des
 Protokolls 1 vorgesehene Recht vor, für die Zustellung von Schriftstücken zwischen
 gerichtlichen Amtspersonen von und nach der Schweiz die Einhaltung abweichender
@@ -2436,17 +2478,11 @@ Die Schweizerische Eidgenossenschaft erklärt entsprechend Artikel III Absatz 1 
 Protokolls 1, dass sie den folgenden Teilsatz der Bestimmung von Artikel 34 Absatz 2 nicht anwenden wird: «es sei denn, der Beklagte hat gegen die Entscheidung
 keinen Rechtsbehelf eingelegt, obwohl er die Möglichkeit dazu hatte».
 
+17
 18
-19
-
-AS 2010 5660 und 2011 1215. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
-Art. 1 Abs. 3 des BB vom 11. Dez. 2009 (AS 2010 5601)
-
-53
-
-0.275.12
 
 54
 
-Zivilrechtspflege
+AS 2010 5660 und 2011 1215. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+Art. 1 Abs. 3 des BB vom 11. Dez. 2009 (AS 2010 5601)
