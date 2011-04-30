@@ -1,216 +1,266 @@
 ---
 jurisdiction: "BS"
 number: "365.150"
-title: "Anordnungen betreffend das Halten von Hunden"
+title: "Reglement betreffend das Halten von Hunden"
 lang: "de"
-version: "2007-07-10"
-source: "https://www.lexfind.ch/tolv/17323/de"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/17325/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3991"
 format: "pdf"
 ---
 
-Hundehaltung: Anordnungen des Veterinäramtes
+Hundehaltung: R
 
 365.150
 
-Anordnungen betreffend das Halten von Hunden
-Vom 31. Oktober 19781)
-Das Veterinäramt, gestützt auf § 1 der Verordnung betreffend das
-Halten von Hunden2) und im Einvernehmen mit den Gemeinderäten
-von Riehen und Bettingen sowie der Kantonspolizei, der Allmendverwaltung, dem Strasseninspektorat und der Abteilung Stadtgärtnerei
-und Friedhöfe, verfügt:
-1.
+Reglement betreffend das Halten von Hunden
+Vom 21. April 2011 (Stand 1. Mai 2011)
+Das Veterinäramt Basel-Stadt,
+gestützt auf §§ 4 und 5 der Verordnung betreffend das Halten von
+Hunden (Hundeverordnung) vom 10. Juli 2007 1) und im Einvernehmen mit den Gemeinderäten von Bettingen und Riehen sowie der
+Kantonspolizei und der Stadtgärtnerei,
+beschliesst:
 
-In den nachgenannten öffentlichen Anlagen, auf folgenden Plätzen, Promenaden usw. dürfen Hunde nicht mitgeführt oder frei
-laufen gelassen werden:
+1. Im Allgemeinen
+§ 1.
+1
 
-1.1. Im Allgemeinen:
-In Kirchen, auf Vorplätzen von Kirchen, auf Gottesäckern, in amtlichen Gebäuden, Theatern, Konzerten, Versammlungslokalen,
-Lebensmittelgeschäften, auf Obst- und Gemüsemärkten sowie
-Spiel- und offiziellen Badeplätzen und auf den unteren Rheinbermen (Gehwegen).
-1.2. Im Besonderen:
-Basel
-Allschwilerplatz, Anlage
-Bernoullianumterrasse
-Birskopf (ausgenommen Wege)
-Breitematte (entlang Zürcherstrasse)
-Brunnmatt-Schulhaus
-Castellioweglein
-Christoph Merian-Park
-Claramatte-Spielplatz
-Daniel Fechter-Promenade
-Dreirosen, Spielplatz
-Dreirosen-Turnplatz
-Eisenbahnweg (Wiese)
-Efringerstrasse 25/Hammerstrasse 164 (Spielstrasse)
-Exerziermatte am Schorenweg (ausgenommen Wege)
-Fussweg Gundeli–St. Jakob: Kinderspielplatz
-Gellertschulhaus
-General Guisan-Promenade
-Gotthelfplatz, Anlage
-Gotthelf- und Gottfried Keller-Schulhaus
-Helvetiaplatz und Spielplatz
-Hochstrasse 101: Kinderspielplatz
-Horburgpark, ganzer Park
+§ 2.
+1
+
+Hundeverbot
+
+Es ist verboten, Hunde mitzunehmen:
+a)
+in Lebensmittelgeschäfte (ausgenommen sind Hunde, die eine
+behinderte Person führen oder begleiten),
+b)
+auf Kinderspielplätze,
+c)
+auf Friedhöfe,
+d)
+auf offizielle Badeplätze und in öffentliche Schwimmbäder.
+Leinenpflicht
+
+In jedem Fall müssen Hunde an der kurzen Leine geführt werden:
+a)
+von 22.00 bis 06.00 Uhr,
+b)
+in Gastwirtschaftsbetrieben inklusive Gartenwirtschaften und
+Boulevard-Restaurants,
+c)
+in öffentlichen Verkehrsmitteln,
+d)
+auf stark frequentierten Strassen und Plätzen,
+e)
+auf Märkten,
+f)
+Hündinnen während ihrer Läufigkeit.
+
+§ 3.
+
+Zulassung in öffentlichen Einrichtungen
+
+Über die Zulassung von Hunden in Kirchen, Spitälern, öffentlichen
+Gebäuden, Sportplätzen usw. entscheiden die für die entsprechenden
+Einrichtungen zuständigen Verantwortungsträger.
+
+1
 
 1)
 
-Mit Ergänzungen vom 19. 12. 1979, 30. 6. 1980, 25. 5. 1981, vom 16. 3. 1984
-(wirksam seit 1. 4. 1984) und vom 3. 4. 1985 (wirksam seit 14. 4. 1985).
-2)
-Diese V ist aufgehoben. Massgebend ist jetzt die V betreffend das Halten von
-Hunden (Hundeverordnung) vom 10. 7. 2007 (SG 365.110).
+SG 365.110.
+
+1.5.2011
+
+87
 
 1
-1. 10. 2007 77
 
 365.150
 
 Tierhaltung und Tierschutz
 
-Kannenfeldpark
-Kantonale Handelsschule
-Klosterfiechten: Kinderspielplatz
-Kronenplatz/Dorfstrasse
-Lange Erlen: Finnenbahn
-Leonhardskirchplatz (ausgenommen Wege)
-Liesbergermatten
-Margarethenpark
-Matthäuskirchplatz
-Münsterplatz (Pfalz)
-Nachtigallenwäldeli (Wiese hinter ehem. Gas- und Wasserwerk)
-Oberwileranlage (Oberwilerstrasse–Pfirtergasse)
-Pestalozzistrasse (vor den Schulhäusern)
-Petersplatz: Grünflächen und Diagonalwege
-Peterskirchplatz
-Pilatusplatz
-Reservoir Jakobsberg: Kinderspielplatz
-Riehenteichanlage
-Rosenfeldpark
-Sandgruben-Anlage
-Solitude: Kinderspielplatz inkl. Terrasse
-Sommercasino
-Schützenmattpark
-Schützenhausanlage
-St. Alban-Rheinweg (Fussballplatz)
-St. Alban-Tor-Anlage
-St. Johanns-Pestalozzi-Anlage
-St. Johanns-Turnplatz
-St. Johanns-Platz (beidseits St. Johanns-Ring)
-St. Johanns-Tor-Anlage/Rheinschanze
-Steinbühlplatz
-Steinenschanze
-Theodorsgrabenanlage
-Theodorskirchplatz
-Vogelsang, Spiel- und Turnplatz
-Voltamatte
-Wasgenring, Spielplatz
-Wasgenring-Schulhaus
-Wilhelm Klein-Strasse (Südseite)
-Wilhelm Klein-Promenade
-Winkelriedplatz
-Riehen
-Amphibienweiher
-Berowergut
-Bettingertäli, Anlage und Spielplatz
-Eisweiher
-Essiganlage
-Gemeindehaus, Anlage
-Gemeindehaus, Spielwiese
-Grenzacherweg (Anlage bei der Bettingerstrasse)
+2. Im Besonderen
+§ 4.
+
+Hundeverbote
+
+An den nachfolgend genannten Örtlichkeiten dürfen Hunde entsprechend der Signalisation vor Ort nicht mitgeführt werden:
+a) Basel
+– Ackermätteli
+– Bernoullianumterrasse (an der Hebelstrasse)
+– Birskopf (Ausgenommen auf Birskopfweglein und auf Birskopfsteg:
+Leinenpflicht)
+– Breitematte (Zürcherstrasse – Froburgstrasse – Lehenmattstrasse)
+– Castellioweglein inkl. Verbindungsweg Mühlenberg – St. Alban-Kirche
+– Cecile Ines Loos-Anlage: eigentliche Anlage
+– Christoph Merian-Park
+– Claramatte-Anlage
+– Daniel Fechter-Promenade
+– Dreirosen-Anlage: westlich der Achse Breisacherstrasse
+– Efringerstrasse 25 / Hammerstrasse 164 (Spielstrasse)
+– Erlenmatt (Ausgenommen auf asphaltierten Wegen: Leinenpflicht)
+– Giessliweg: Anlage
+– Gotthelfplatz
+– Guisan-Promenade
+– Helvetiaplatz (beidseits Bündnerstrasse) (Ausgenommen Ring um
+die Anlage: Leinenpflicht)
+– Horburgpark
+– Kannenfeldpark
+– Kasernenmatte: Rasenfläche
+– Kronenplatz
+– Landhof-Areal
+– Liesbergermatte
+– Liestaleranlage: Spielplatzbereich
+– Matthäuskirchplatz: Spielplatzbereich
+– Nachtigallenwäldeli: Promenade auf Seite Binningerstrasse
+– Oekolampad-Anlage (beim Allschwilerplatz)
+– Parkanlage Riehenring – Riehenstrasse
+– Parkanlage zwischen Reinacherstrasse und Jakobsbergerstrasse
+– Pestalozzistrasse: vor den Schulhäusern
+– Peter Rot-Strasse: Grünflächen und Spielplatzbereich
+– Petersplatz: Grünflächen und Diagonalwege
+– Pfalz
+– Pfirteranlage
+– Pilatusplatz
+– Reservoir Jakobsberg: Wiese
+– Rosenfeldpark
+– Sandgrubenweglein (Ausgenommen Vogelsangweglein)
+– Schäfermatte
+– Schützenmattpark
+– Solitudepark / Paul Sacher-Anlage: Spielplatzbereich
+– Sommercasino
+
+1
 
 2
 
-Hundehaltung: Anordnungen des Veterinäramtes
+Hundehaltung: R
 
 365.150
 
-Habermatten, Spielplatz
-Hackberg, Spielplatz
-Hebelschulhaus (Fussballmatte)
-Hinter der Mühle, Spielplatz
-Keltenweg/Gstaltenrainweg (Fussballmatte)
-Kornfeldstrasse/Vierjuchartenweg (Fussballmatte)
-Landauer, Freizeitanlage
-Mohrhaldenanlage (alter Gottesacker)
-Sarasinpark
-Seidenmannweg, Spielplatz
-Siegwaldweg/Grenzacherweg, Spielplatz
-Steingrubenweg, Spielplatz
-Wenkenhof, Reithallenareal
-Wenkenpark (Englischer Garten)
-Wettsteinanlage (Park)
-Bettingen
-Baiergasse, Spielplatz
-Friedhof, Anlage
-Gartenbad, Rasen und Rabatten
-Kleinkinderschule, Anlage
-Parkplatz, Wiese
-Schulhausareal (Wiese, Spielplatz)
-Turnplatz
-2.
+– St. Alban-Tor-Anlage (Ausgenommen Fussweg St. Alban-Tor – St.
+Alban-Talstrasse und südöstlicher Teil der Anlage: Leinenpflicht)
+– Steinbühlplatz
+– Steinenschanze
+– St. Johanns-Park
+– St. Johanns-Platz (Ausgenommen befestigte Wege: Leinenpflicht)
+– St. Johanns-Tor-Anlage
+– Theodorsgrabenanlage
+– Untere Rheinbermen: entlang St. Alban-Rheinweg, entlang St. Johanns-Rheinweg, entlang Elsässerrheinweg, entlang Schaffhauserrheinweg, entlang Oberer Rheinweg, entlang Unterer Rheinweg
+– Verbindungsweglein Sempacherstrasse – Gempenstrasse
+– Verkehrsgarten
+– Voltamatte: Spielplatzbereich
+– Wiese zwischen Schorenweg – Pumpwerk (Ausgenommen Fussweg)
+– Wilhelm Klein-Promenade: Fussweg zwischen Wilhelm Klein-Strasse und Flughafenstrasse
+– Winkelriedplatz
+b) Riehen
+– Eisweiher
+– Essiganlage
+– Grenzacherweg: Anlage bei der Bettingerstrasse
+– Hinter der Mühle: Anlage mit Spielplatz
+– Im Bettingertäli: Anlage mit Spielplatz
+– Immenbachstrasse / Mohrhaldenstrasse: Parkanlage
+– In den Habermatten: Anlage mit Spielplatz
+– Keltenweg / Gstaltenrainweg: Anlage
+– Kornfeldstrasse / Vierjuchartenweg: Anlage
+– Sarasinpark
+– Wenkenhofpark (Ausgenommen an der Leine auf der Wegachse
+Wenkenmattweg-Hellring, auf dem Zugangsweg zu Reithalle/Café und
+auf Fusswegen der Terrassenanlage im Teil westlich der Bettingerstrasse)
+– Wettsteinanlage: Parkanlagen (Ausgenommen Promenade zwischen
+Kilchgässli und Sieglinweg: Leinenpflicht)
+c) Bettingen
+– Mattenwegli
+§ 5.
 
-In den nachstehend bezeichneten Anlagen, Promenaden und auf
-folgenden Plätzen müssen Hunde stets an der Leine geführt werden:
-Basel
-Aeschengraben
-Bachgraben-Promenade/Badweglein
-Benken-Anlage
-Binninger-Promenade
-Claramatte-Anlage
-Claragraben–Riehentorstrasse
-Dreirosen-Anlage
-Elisabethen-Anlage
-Ensisheimerstrasse
-Fussweg mit Sitzplätzen zwischen Tellstrasse und Thiersteinerallee
-Fusswegverbindung Venusstrasse–Predigerhofstrasse (Schäublinstrasse, Rappenbodenweg, Oberer Batterieweg, Predigerhofstrasse)
-Fussweg Gundeli–St. Jakob (entlang Wolf-Gottesacker)
-Gellertdreieck
-Hegenheimerstrasse
-Hirzbrunnenpromenade (Abschnitt Allmendstrasse–BäumlihofGymnasium)
-Kasernenstrasse – Unterer Rheinweg (Promenade)
-Matthäuskirchplatz
-Nachtigallenwäldeli
+Leinenpflicht
+
+An den nachfolgend genannten Örtlichkeiten müssen Hunde entsprechend der Signalisation vor Ort an der kurzen Leine geführt werden:
+a) Basel
+– Aeschengraben
+– Bachgraben-Promenade / Badweglein
+– Bauhinweglein: Bereich Reinacherstrasse – Wolf-Gottesacker
+– Benken-Anlage
+– Binninger-Promenade: entlang Binningerstasse auf Höhe Zoo
+1
+
+1.5.2011
+
+87
+
 3
-
-1. 10. 2007 77
 
 365.150
 
 Tierhaltung und Tierschutz
 
-Oberer und Unterer Rheinweg
-Petersplatz: Fussweg um die Grünfläche herum
-Prattelerstrasse
-Rollschuhbahn Lehenmattstrasse
-Solitudepark
-St. Alban-Anlage
-St. Alban-Schanze
-Tierpark Lange Erlen
-Riehen
-Bettingerstrasse – Reithalle Wenkenhof (Fussweg)
-Brunnwegli
-Frühmesswegli (Bahnhofstrasse bis Wettsteinstrasse)
-Hellring (Kehrplatz) – Schnitterweg (Fussweg)
-Keltenwegli
-Spittlerwegli – Eisenbahnweg (bis Schützengasse)
-Wenkenhofterrasse und Anlage
-Wenkenmattweg (Wenkenstrasse bis Hellring)
-Wenkenpark (westlich der Bettingerstrasse)
-Wettsteinstrasse (inkl. Parkplatz)
-Wettsteinanlage (Fussweg)
-Bettingen
-Café «Waldrain», Rasen und Anlagen
-Ferien- und Erholungsheim «Haus zu den Bergen»
-Freizeitheim St. Chrischona
-Gemeindehausplatz
-Lindenplatz, Anlagen
-Rekonvaleszentenstation St. Chrischona
-St. Chrischona, sämtliche Anlagen inkl. Kinderspielplatz
-3.3)
-
-3)
+– Birskopf: Birskopfweglein und Birskopfsteg
+– Cecile Ines Loos-Anlage: Fussverbindung Zürcherstrasse – St. Alban-Rheinweg
+– Dreirosen-Anlage: östlich der Achse Breisacherstrasse
+– Elisabethen-Anlage
+– Elsässerrheinweg
+– Erlenmatt: asphaltierte Wege
+– Falkensteinerpark
+– Helvetiaplatz: Ring um die Anlage
+– Kasernenmatte: Ring um die Rasenfläche
+– Klingentalweglein
+– Lachenalweglein
+– Lange Erlen: Verbindungsweglein Parkplatz Lange Erlen – Wiesendammpromenade
+– Lehenmattstrasse: Bereich zwischen Zürcherstrasse und Froburgstrasse
+– Letziplatz
+– Liestaleranlage (Ausgenommen Spielplatzbereich: Hundeverbot)
+– Matthäuskirchplatz (Ausgenommen Spielplatzbereich: Hundeverbot)
+– Oberer Rheinweg: Fussgängerpromenade
+– Peter Rot-Strasse: Fussweg und begehbare Plätze
+– Petersplatz: Fusswege um Grünflächen herum
+– Promenade Hegenheimerstrasse – Ensisheimerstrasse
+– Promenade Reservoirstrasse – Bodenackerstrasse (entlang Predigerhofstrasse)
+– Rheinschanze inkl. Verbindungsweg Rheinschanze – St. Johanns-Rheinweg
+– Rosentalanlage
+– Schwarzpark
+– Solitudepark / Paul Sacher-Anlage (Ausgenommen Spielplatzbereich: Hundeverbot)
+– Solitude-Promenade
+– St. Alban-Anlage
+– St. Alban-Tor-Anlage: Fussweg St. Alban-Tor – St. Alban-Talstrasse und südöstlicher Teil der Anlage
+– St. Galler-Ring: auf Höhe Gotthelfschulhaus
+– St. Johanns-Parkweg
+– St. Johanns-Platz: befestigte Wege
+– Tierpark Lange Erlen
+– Unterer Rheinweg: Fussgängerpromenade
+– Voltamatte: Bereich um Robispielplatz
+b) Riehen
+– Amphibienweiher
+– Brunnwegli
+– Frühmesswegli: Bahnhofstrasse bis Wettsteinstrasse
+– Hellringwegli
+– Im Bettingertäli: Fussweg zwischen Bettingerstrasse und Wenkenmattweg
 
 4
 
-Ziff. 3 (Rechtsmittelbelehrung) wird hier nicht abgedruckt.
+Hundehaltung: R
+
+365.150
+
+– Wenkenhofpark: Auf der Wegachse Wenkenmattweg-Hellring, auf
+dem Zugangsweg zu Reithalle/Café und auf Fusswegen der Terrassenanlage im Teil westlich der Bettingerstrasse
+– Wettsteinanlage: Promenade zwischen Kilchgässli und Sieglinweg
+c) Bettingen
+– Parkplatz, Wiese (Wiese zwischen Parkplatz Gottesacker)
+
+3. Strafbestimmungen
+§ 6.
+1
+Zuwiderhandlungen gegen dieses Reglement werden gemäss § 89
+des Übertretungsstrafgesetzes vom 15. Juni 1978 bestraft.
+
+Dieses Reglement ist zu publizieren. Es wird am 1. Mai 2011 wirksam.
+Auf den gleichen Zeitpunkt werden die Anordnungen betreffend das
+Halten von Hunden vom 31. Oktober 1978 aufgehoben.
+
+1.5.2011
+
+87
+
+5
