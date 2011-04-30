@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "176.481"
-title: "Arrêté fixant le tarif-cadre des émoluments pour le contrôle des viandes"
+title: "Arrêté fixant le tarif-cadre des émoluments pour le contrôle des viandes et le contrôle des animaux avant abattage"
 lang: "fr"
-version: "1998-07-01"
-source: "https://www.lexfind.ch/tolv/48226/fr"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/48228/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9088"
 format: "pdf"
 ---
@@ -14,88 +14,93 @@ format: "pdf"
 Arrêté
 fixant le tarif-cadre des émoluments pour le contrôle des
 viandes
-du 30 juin 1998
+du 30 mars 2011
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 58, alinéa 2, de l'ordonnance fédérale du 1er mars 1995 sur
-l'hygiène des viandes (OHyV)1),
-vu l'article 25, alinéa 1, de l'ordonnance du 30 juin 1998 concernant le
-contrôle des viandes2),
+vu l'article 63 de l'ordonnance fédérale du 23 novembre 2005 concernant
+l'abattage d'animaux et le contrôle des viandes (OAbCV)1),
+vu l'article 21, alinéa 2, lettre a, de la loi du 22 septembre 1999 portant
+introduction de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires
+et les objets usuels2),
+vu l'ordonnance du 30 juin 1998 concernant le contrôle des viandes3),
 arrête :
-Article premier Les communes perçoivent des émoluments pour le contrôle
-des viandes dans le cadre des dispositions qui suivent.
-Art. 2
-suit :
 
-1
+.
 
-Pour le contrôle des animaux abattus, l'émolument est fixé comme
+Article premier L'Etat perçoit des émoluments pour le contrôle des animaux
+avant l'abattage et le contrôle des viandes dans le cadre des dispositions qui
+suivent.
 
+.
+
+Art. 2 1 Par animal de boucherie, l'émolument est fixé comme suit :
 a) bovin
 b) cheval
-c) veau, poulain, gibier d’élevage à ongles, autre gibier
+c) veau, poulain, gibier à onglons, autre gibier,
 par carcasse
-- à partir de six animaux de la même espèce, par carcasse
-d) mouton, chèvre, porc, par carcasse
-- à partir de six animaux de la même espèce, par carcasse
+par carcasse à partir de six animaux
+d) mouton, chèvre, porc,
+par carcasse
+par carcasse à partir de six animaux
 e) sanglier
-f) gibier (recherche de trichinelles)
+f) recherche de trichines, au maximum
 
-francs
+Points
 12.00
 12.00
 8.00
-6.00
+7.00
 8.00
-6.00
+7.00
 8.00
 50.00
 
 2
 
-Dans les petits établissements, les communes peuvent percevoir, en sus
-des émoluments prévus à l'alinéa 1, un émolument de base pour la visite de
-l'établissement calculé de la manière suivante :
-a) pour une visite dans un rayon de déplacement de 10 kilomètres
-b) par kilomètre simple course supplémentaire
-c) montant maximal
+Dans les petits établissements, l'Etat peut percevoir, en sus des émoluments
+prévus à l'alinéa 1, un émolument de base de 20 francs pour la visite de
+l'établissement.
+3
 
-francs
-12.00
-1.50
-20.00
-
+Pour une déclaration écrite délivrée sur requête par le contrôleur des
+viandes, l'émolument est fixé à 6.00 points.
 1
 
 176.481
-
-3
-
-Pour toute déclaration écrite délivrée sur requête par le contrôleur des
-viandes, la commune percevra un émolument de 6 francs.
 4
 
 Dans les grands établissements, il peut être perçu un émolument forfaitaire,
-calculé sur les coûts effectifs.
+calculé selon les coûts effectifs.
+
 Art. 3 Pour les contrôles ayant donné lieu à contestation ainsi que pour les
 prestations et contrôles spéciaux, non effectués d'office et ayant occasionné
 plus de travail que les contrôles habituels (par exemple les abattages
 d'urgence, les prélèvements en vue d'une analyse bactériologique de viande),
-les communes perçoivent un émolument proportionnel au travail effectué
-dans le cadre de l'article 10 de l'ordonnance concernant le contrôle des
-viandes.
-Art. 4 Le présent arrêté entre en vigueur le 1er juillet 1998.
-Delémont, le 30 juin 1998
+l'Etat perçoit un émolument proportionnel au travail effectué.
+Art. 4 L'indexation de la valeur du point, conformément à l'article 23a, alinéa
+3, de la loi du 9 novembre 1978 sur les émoluments4), est possible dans les
+limites du droit fédéral.
+Art. 5 L'arrêté du 30 juin 1998 fixant le tarif-cadre des émoluments pour le
+contrôle des viandes est abrogé.
+Entrée en
+vigueur
+
+Art. 6 Le présent arrêté entre en vigueur le 1er mai 2011.
+Delémont, le 30 mars 2011
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Gérald Schaller
+Le président : Philippe Receveur
 Le chancelier : Sigismond Jacquod
 
 1)
 2)
+3)
+4)
 
 RS 817.190
+RSJU 817.0
 RSJU 817.190
+RSJU 176.11
 
 2
