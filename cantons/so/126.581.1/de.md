@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.581.1"
 title: "Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge für die Mitglieder des Regierungsrates"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/75629/de"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/75638/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15067"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Hinterlassenen- und Invalidenvorsorge
 für die Mitglieder des Regierungsrates
 (Ruhegehaltsordnung des
 Regierungsrates)
-Vom 4. Juli 1990 (Stand 1. Januar 2007)
+Vom 4. Juli 1990 (Stand 1. Mai 2011)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 27 des Gesetzes über die Kantonsschule Solothurn vom
@@ -66,10 +66,11 @@ GS 91, 684
 1
 
 126.581.1
+2
+
 Die Altersrente (§ 4 Abs. 2) und die zeitlich befristete Ersatzrente (§ 17)
 werden um 50% gekürzt, wenn ein Mitglied des Regierungsrates disziplinarisch entlassen oder wenn das Dienstverhältnis aus wichtigen Gründen
 wegen eigenem Verschulden aufgelöst wird. In diesen Fällen kann das Mitglied des Regierungsrates anstelle der Altersrente und der zeitlich befristeten Ersatzrente die Freizügigkeitsleistung beanspruchen.
-2
 
 2. Altersleistungen
 § 4*
@@ -133,7 +134,7 @@ Waisenrente
 a) Voraussetzungen
 1
 Die Kinder eines im Amt verstorbenen Mitgliedes des Regierungsrates
-oder eines verstorbenen Bezügers einer Alters-, Invaliden- oder zeitlich befristeten Ersatzrente haben Anspruch auf Waisenrenten. Pflegekinder haben den gleichen Anspruch, sofern der oder die Verstorbene für ihren Unterhalt aufkommen musste.
+oder eines verstorbenen Bezügers einer Alters-, Invaliden- oder zeitlich befristeten Ersatzrente haben Anspruch auf Waisenrenten. Pflegekinder haben den gleichen Anspruch, sofern der oder die Verstorbene für ihren Un terhalt aufkommen musste.
 § 10* b) Höhe
 1
 Die Waisenrente beträgt 10% der versicherten Altersrente oder der ausgerichteten Alters-, Invaliden- oder zeitlich befristeten Ersatzrente. Vollwaisen erhalten die doppelte Waisenrente.
@@ -151,10 +152,7 @@ Bruttobesoldung nach § 4 Absatz 1 nicht übersteigen.
 § 13* Leistungsanspruch
 1
 Die Mitglieder des Regierungsrates, die wegen Erwerbsinvalidität infolge
-Krankheit oder Unfall aus dem Rat ausscheiden, haben Anspruch auf Invalidenleistungen. Beginn und Ende des Anspruchs richtet sich nach Artikel
-26 BVG. Der Anspruch auf Invalidenleistungen wird aufgeschoben, soweit
-das Mitglied des Regierungsrates den vollen Lohn oder gleichwertigen,
-vom Staat mitfinanzierten Ersatz erhält.
+Krankheit oder Unfall aus dem Rat ausscheiden, haben Anspruch auf Invalidenleistungen. Beginn und Ende des Anspruchs richtet sich nach Artikel 26 BVG. Der Anspruch auf Invalidenleistungen wird aufgeschoben, soweit das Mitglied des Regierungsrates den vollen Lohn oder gleichwertigen, vom Staat mitfinanzierten Ersatz erhält.
 § 14* Invalidenrente
 1
 Die Invalidenrente entspricht der versicherten Altersrente nach § 4.
@@ -196,9 +194,8 @@ Diese wird für jedes fehlende Dienstjahr um 6,5% gekürzt. Das Mitglied
 des Regierungsrates kann jedoch anstelle der Altersrente und der zeitlich
 befristeten Ersatzrente die Freizügigkeitsleistung beanspruchen.
 4
-Der Anspruch auf die zeitlich befristete Ersatzrente erlischt beim Tod,
-spätestens jedoch, wenn das ehemalige Mitglied des Regierungsrates das
-65. Altersjahr vollendet hat.
+Der Anspruch auf die zeitlich befristete Ersatzrente erlischt beim Tod, spätestens jedoch, wenn das ehemalige Mitglied des Regierungsrates das 65.
+Altersjahr vollendet hat.
 § 17bis* Kinderrente
 1
 Ehemalige Mitglieder des Regierungsrates, denen eine zeitlich befristete
@@ -218,14 +215,14 @@ Ein neugewähltes Mitglied des Regierungsrates, das beim Amtsantritt das
 4
 
 126.581.1
+2
+
 Freizügigkeitsleistungen von früheren Vorsorgeeinrichtungen müssen
 eingebracht werden. Sie werden an das Eintrittsgeld angerechnet. Ein allfälliger Mehrbetrag wird nach Artikel 13 des Bundesgesetzes über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge
 (Freizügigkeitsgesetz, FZG)1) verwendet.
 3
 Derjenige Teil des Eintrittsgeldes nach Absatz l, der nicht bezahlt worden
 ist, wird dem Mitglied des Regierungsrates in einem versicherungstechnisch ermittelten Zusatzbeitrag umgerechnet. Falls das Mitglied diesen Zusatzbeitrag nicht entrichtet, wird das fehlende Eintrittsgeld in eine Kürzung der versicherten Leistungen umgerechnet (nach der Formel im Anhang). Zusatzbeiträge können durch Einlagen ganz oder teilweise abgegolten werden.
-2
-
 § 19
 Wiederkehrende Beiträge
 1
@@ -296,7 +293,6 @@ Vorbezug, Verpfändung und Zahlung scheidungsrechtlicher Ansprüche
 richten sich nach den Vorschriften des Bundesrechts.
 2
 Hat das Mitglied des Regierungsrates nach Absatz 1 einen Vorbezug getätigt oder wurden Gelder infolge scheidungsrechtlicher Ansprüche überwiesen, werden die versicherten Leistungen gemäss Anhang gekürzt.
-w
 
 7. Spezialfinanzierung «Berufliche Vorsorge der
 Mitglieder des Regierungsrates»
@@ -309,7 +305,7 @@ der Spezialfinanzierung «Berufliche Vorsorge der Mitglieder des Regierungsrates
 Die Leistungen nach dieser Verordnung werden der Spezialfinanzierung
 belastet.
 3
-Der Staat garantiert die Leistungen nach dieser Verordnung. Er übernimmt mindestens 80 % des jährlichen Ausgabenüberschusses der Spezialfinanzierung.*
+Der Staat garantiert die Leistungen nach dieser Verordnung. Er übernimmt 100% des jährlichen Ausgabenüberschusses der Spezialfinanzierung.*
 § 23
 Jahresrechnung
 1
@@ -333,13 +329,13 @@ der Vorsteher des Finanzdepartementes;
 c)
 ein weiteres Mitglied des Regierungsrates.
 2
-Den Vorsitz führen abwechselnd je für eine Amtsperiode ein Vertreter
-der Finanzkommission und der Vorsteher des Finanzdepartementes. Bei
-Stimmengleichheit zählt die Stimme des Vorsitzenden doppelt.*
+Den Vorsitz führen abwechselnd je für eine Amtsperiode ein Vertreter der
+Finanzkommission und der Vorsteher des Finanzdepartementes. Bei Stimmengleichheit zählt die Stimme des Vorsitzenden doppelt.*
 3
 Der Verwaltungskommission stehen alle Kompetenzen im Rahmen dieser
 Verordnung zu, soweit sie nicht ausdrücklich einem anderen Organ übertragen werden. Sie setzt insbesondere die Renten nach dieser Verordnung
-fest, verabschiedet die Jahresrechnung der Spezialfinanzierung, "Berufliche Vorsorge der Mitglieder des Regierungsrates" zu Handen des Kantonsrates und wählt den Experten für berufliche Vorsorge.
+fest, verabschiedet die Jahresrechnung der Spezialfinanzierung, "Berufliche Vorsorge der Mitglieder des Regierungsrates" zu Handen des
+Kantonsrates und wählt den Experten für berufliche Vorsorge.
 § 25
 Kontrollstelle
 1
@@ -357,6 +353,9 @@ Verwaltung
 Die Verwaltung der Staatlichen Pensionskasse besorgt die Verwaltung der
 Spezialfinanzierung, Berufliche Vorsorge der Mitglieder des Regierungsrates.
 
+7
+
+126.581.1
 9. Rechtspflege
 § 28
 Rechtspflege
@@ -368,20 +367,12 @@ Die Rechtspflege richtet sich nach Artikel 73 BVG.
 Ergänzendes Recht
 1
 Die Statuten der Staatlichen Pensionskasse1) gelten als ergänzendes Recht.
-
-1)
-
-BGS 126.582.1.
-
-7
-
-126.581.1
 § 30
 Übergangsbestimmung
 1
 Für die Bezüger eines Ruhegehaltes nach dem Kantonsratsbeschluss vom
-28. Juni 19671) und für die Mitglieder des Regierungsrates, die beim Inkrafttreten dieser Verordnung das Amt ausüben, sind die §§ 2 und 3 des
-Kantonsratsbeschlusses vom 28. Juni 19672) über die «Ruhegehälter der
+28. Juni 19672) und für die Mitglieder des Regierungsrates, die beim Inkrafttreten dieser Verordnung das Amt ausüben, sind die §§ 2 und 3 des
+Kantonsratsbeschlusses vom 28. Juni 19673) über die «Ruhegehälter der
 ehemaligen Mitglieder des Regierungsrates und ihrer Hinterbliebenen; Errichtung eines Fonds» anwendbar, soweit sie günstiger sind als die entsprechenden Vorschriften dieser Verordnung.
 § 30bis* Übergangsbestimmung zur Änderung der Verordnung
 vom 12. Juni 1996
@@ -390,13 +381,15 @@ Für Mitglieder des Regierungsrates, die beim Inkrafttreten dieser Verordnungsä
 Eintrittsgeld bei ihrem Amtsantritt wird nach § 18 berechnet. Eine allfällige
 Differenz zwischen dem Eintrittsgeld nach dieser Verordnung und dem
 beim Amtsantritt geleisteten Eintrittsgeld gilt als Beteiligung des Staates
-am Einkauf und wird von der Freizügigkeitsleistung abgezogen. Der Abzug vermindert sich mit jedem Dienstjahr um einen Zehntel des vom Kanton übernommenen Betrages.
+am Einkauf und wird von der Freizügigkeitsleistung abgezogen. Der
+Abzug vermindert sich mit jedem Dienstjahr um einen Zehntel des vom
+Kanton übernommenen Betrages.
 § 31
 Inkrafttreten; Aufheben des bisherigen Rechts
 1
 Diese Verordnung untersteht dem fakultativen Referendum; der Regierungsrat bestimmt das Inkrafttreten.
 2
-Der Kantonsratsbeschluss vom 28. Juni 19673) über die «Ruhegehälter der
+Der Kantonsratsbeschluss vom 28. Juni 19674) über die «Ruhegehälter der
 ehemaligen Mitglieder des Regierungsrates und ihrer Hinterbliebenen; Errichtung eines Fonds» ist aufgehoben. Vorbehalten bleibt § 30 dieser Verordnung.
 Die Referendumsfrist ist am 11. Oktober 1990 unbenutzt abgelaufen.
 Inkrafttreten am 1. Januar 1991.
@@ -404,15 +397,17 @@ Inkrafttreten am 1. Januar 1991.
 1)
 2)
 3)
+4)
 
 8
 
+BGS 126.582.1.
 GS 84, 63; 88, 653.
 GS 84, 63; 88, 653.
 GS 84, 63; 88, 653.
 
 126.581.1
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 28.08.1996
 
@@ -445,6 +440,8 @@ Inkrafttreten
 28.08.1996
 28.08.1996
 29.08.2007
+15.12.2010
+15.12.2010
 
 10.01.1997
 01.01.1997
@@ -472,6 +469,8 @@ Inkrafttreten
 01.01.1997
 01.01.1997
 01.01.2007
+01.05.2011
+01.05.2011
 
 Element
 § 2 Abs. 1, a),
@@ -502,6 +501,8 @@ Titel 6.
 § 24 Abs. 2
 § 30bis
 § 19 Abs. 2, a)
+§ 22 Abs. 3
+Anhang 1
 
 Änderung
 eingefügt
@@ -535,13 +536,16 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+Inhalt geändert
 
--
+GS 105
+GS 105
 
 9
 
 126.581.1
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 2 Abs. 1, a),
 4.
@@ -568,9 +572,11 @@ Titel 6.
 § 21
 § 21bis
 § 22 Abs. 3
+§ 22 Abs. 3
 § 24 Abs. 1
 § 24 Abs. 2
 § 30bis
+Anhang 1
 
 10
 
@@ -609,9 +615,11 @@ GS Fundstelle
 28.08.1996
 28.08.1996
 28.08.1996
+15.12.2010
 28.08.1996
 28.08.1996
 28.08.1996
+15.12.2010
 
 10.01.1997
 01.01.1997
@@ -636,9 +644,11 @@ GS Fundstelle
 01.01.1997
 01.01.1997
 01.01.1997
+01.05.2011
 01.01.1997
 01.01.1997
 01.01.1997
+01.05.2011
 
 totalrevidiert
 totalrevidiert
@@ -665,9 +675,12 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 eingefügt
+Inhalt geändert
 
--
+GS 105
+GS 105
 
 126.581.1
 Anhang 1
