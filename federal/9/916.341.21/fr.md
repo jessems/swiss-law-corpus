@@ -4,8 +4,8 @@ sr: "916.341.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/481"
 title: "Ordonnance de l'OFAG du 23 septembre 1999 sur la taxation de la qualité des procins abattus"
 lang: "fr"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20100601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20100601-fr-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20110501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20110501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OFAG
 sur l’estimation des animaux de l’espèce porcine
 ainsi que sur l’utilisation des appareils techniques
 destinés à la taxation de la qualité
-du 23 septembre 1999 (Etat le 1er juin 2010)
+du 23 septembre 1999 (Etat le 1er mai 2011)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 6 de l’ordonnance du 7 décembre 1998 sur le bétail de boucherie1,
@@ -28,34 +28,26 @@ Art. 1
 
 Pourcentage de viande maigre
 
-1
+1 La charnure est déterminée par le pourcentage de viande maigre (PVM).
+2 Par PVM, on entend le rapport entre le poids de tous les muscles rouges striés,
 
-La charnure est déterminée par le pourcentage de viande maigre (PVM).
+pour autant qu’on puisse les mesurer après la coupe, et le poids de la carcasse.
+3 Le PVM est calculé par un des appareils de classification admis aux annexes 1 et 2
 
-2
-
-Par PVM, on entend le rapport entre le poids de tous les muscles rouges striés, pour
-autant qu’on puisse les mesurer après la coupe, et le poids de la carcasse.
-
-3
-
-Le PVM est calculé par un des appareils de classification admis aux annexes 1 et 2
 où sont décrites les procédures d’estimation concernées.
 Art. 2
 
 Utilisation et surveillance des appareils de classification
 
-1
+1 Les appareils de classification admis selon l’annexe 1 sont utilisés par les experts
 
-Les appareils de classification admis selon l’annexe 1 sont utilisés par les experts
 de l’organisation mandatée, conformément à l’art. 34, al. 1, let. a, de l’ordonnance
 du 7 décembre 1998 sur le bétail de boucherie.
+2 Les appareils de classification admis selon l’annexe 2 sont surveillés périodique-
 
-2
-
-Les appareils de classification admis selon l’annexe 2 sont surveillés périodiquement par les experts de l’organisation mandatée.
-
+ment par les experts de l’organisation mandatée.
 3 La procédure pour la première homologation et la surveillance d’un AUTOFOM
+
 ou d’un autre appareil de classification admis à l’annexe 2 est régie par l’annexe 3.2
 4 La procédure pour l’admission d’un nouvel appareil de classification aux annexes
 
@@ -67,7 +59,7 @@ pour la taxation de la qualité tant qu’il n’aura pas été remédié au dé
 RO 1999 3143
 1
 [RO 1999 111, 2000 401, 2001 314 2091 annexe ch. 18 2880, 2002 3495. RO 2003 5473
-art. 29]. Voir actuellement l'O du 26 nov. 2003 (RS 916.341).
+art. 29]. Voir actuellement l’O du 26 nov. 2003 (RS 916.341).
 2
 Introduit par le ch. I de l’O de l’OFAG du 23 janv. 2002 (RO 2002 555).
 3
@@ -123,10 +115,45 @@ endroit que x1.
 
 La formule vaut pour les carcasses de 50 à 120 kg.
 
-CSB-Ultra-Meater
+Fat-O-Meater II
 
 5
 
+1.
+
+La classification des carcasses se fait à l’aide de l’appareil appelé «Fat-OMeater II» (FOM II).
+
+2.
+
+Il est équipé d’une sonde d’un diamètre de 6 mm. La distance opérable est
+comprise entre 0 et 125 mm. Les valeurs mesurées sont converties en résultats d’estimation du pourcentage de viande maigre par un calculateur central.
+
+3.
+
+Le pourcentage de viande maigre de la carcasse est calculé selon la formule
+suivante:
+ŷ = 58,6688 – 0,82809 x1 + 0,18306 x2
+ŷ = pourcentage (%) évalué de la viande maigre de la carcasse,
+x1 = épaisseur du lard de dos (couenne comprise) en mm sur la demicarcasse chaude pendante, à 7 cm latéralement de la ligne médiane de
+la carcasse, entre la deuxième et la troisième côte depuis la fin,
+
+Mise à jour selon le ch. I des O de l’OFAG du 21 janv. 2003 (RO 2003 338),
+du 1er juin 2010 (RO 2010 2795) et du 5 avril 2011, en vigueur depuis le 1er mai 2011
+(RO 2011 1413).
+
+3
+
+916.341.21
+
+Agriculture
+
+x2 = épaisseur des muscles en mm, mesurée en même temps et au même
+endroit que x1.
+4.
+
+La formule vaut pour les carcasses de 50 à 120 kg.
+
+CSB-Ultra-Meater
 1.
 
 La classification des carcasses se fait à l’aide de l’appareil appelé «CSB-Ultra-Meater», équipé d’un dispositif à ultrasons B-Scan.
@@ -143,18 +170,9 @@ suivante:
 ŷ = pourcentage (%) évalué de la viande maigre de la carcasse,
 x1 = épaisseur du lard de dos (couenne comprise) en mm, mesurée sur la
 demi-carcasse chaude pendante, à 7 cm latéralement de la ligne médiane de la carcasse, entre la deuxième et la troisième côte depuis la fin,
-
-Mise à jour selon le ch. I des O de l'OFAG du 21 janv. 2003 (RO 2003 338)
-et du 1er juin 2010, en vigueur depuis le 1er juin 2010 (RO 2010 2795).
-
-3
-
-916.341.21
-
-Agriculture
-
 x2 = épaisseur des muscles en mm, mesurée en même temps et au même
 endroit que x1.
+
 4.
 
 La formule vaut pour les carcasses de 50 à 120 kg.
