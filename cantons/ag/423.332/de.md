@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2010-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/333/show_as_json"
+version: "2011-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/1040/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Fachmittelschule
 
 (V FMS)
 
-Vom 19.05.2010 (Stand 01.08.2010)
+Vom 19.05.2010 (Stand 01.05.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -332,7 +332,7 @@ beschliesst:
 
 <sup>4</sup> Eine dritte Fachmaturitätsprüfung ist nicht gestattet.
 
-## 5.2. Gesundheit, Soziale Arbeit und Kommunikation
+## 5.2. Gesundheit, Soziale Arbeit, Kommunikation und Gestaltung \*
 
 ### 5.2.1. Praktikum
 
@@ -346,13 +346,15 @@ beschliesst:
 
 ###### § 39 Fachmaturitätsarbeit
 
-<sup>1</sup> Die Schülerinnen und Schüler müssen wahlweise alleine oder in einer Gruppe eine grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit erstellen, mündlich präsentieren und anschliessend an die Präsentation ein Fachgespräch führen. Bei Absolvierung des Fachmaturitätslehrgangs Kommunikation (Schwerpunkt Angewandte Linguistik) muss die Fachmaturitätsarbeit in einer Zweitsprache verfasst und präsentiert werden.
+<sup>1</sup> Die Schülerinnen und Schüler müssen wahlweise alleine oder in einer Gruppe eine grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit erstellen, mündlich präsentieren und anschliessend an die Präsentation ein Fachgespräch führen. Vorbehalten bleibt Absatz 2. \*
 
-<sup>2</sup> Die mündliche Präsentation und das Fachgespräch dauern in der Regel 30 Minuten.
+<sup>2</sup> Bei Absolvierung des Fachmaturitätslehrgangs Kommunikation (Schwerpunkt Angewandte Linguistik) muss die Fachmaturitätsarbeit in einer Zweitsprache verfasst und präsentiert werden. Bei Absolvierung des Fachmaturitätslehrgangs Gestaltung muss die Fachmaturitätsarbeit alleine verfasst und präsentiert werden. \*
+
+<sup>3</sup> Die mündliche Präsentation und das Fachgespräch dauern in der Regel 30 Minuten. \*
 
 ###### § 40 Thema, unredliche Handlungen und Wiederholung
 
-<sup>1</sup> Die Fachmaturitätsarbeit umfasst ein Thema, das in konkretem Bezug zum absolvierten Praktikum steht und zwischen Schule, Praktikumsbetrieb und Schülerin beziehungsweise Schüler vereinbart wurde.
+<sup>1</sup> Die Fachmaturitätsarbeit umfasst ein Thema, das in konkretem Bezug zum absolvierten Praktikum oder Bildungsgang respektive gestalterischen Propädeutikum steht und zwischen der Fachmittelschule, dem Praktikumsbetrieb oder der Höheren Fachschule Gesundheit und Soziales Aarau respektive der Schule für Gestaltung Aargau und der Schülerin beziehungsweise dem Schüler vereinbart wurde. \*
 
 <sup>2</sup> Die Fachmaturitätsarbeit ist persönlich zu verfassen. Ist dies nachgewiesenermassen nicht der Fall, wird die Fachmaturitätsarbeit auf Antrag der Prüfungskommission FMS durch das Departement Bildung, Kultur und Sport als ungültig und die Fachmaturität als nicht bestanden erklärt.
 
@@ -362,7 +364,7 @@ beschliesst:
 
 <sup>1</sup> Die Fachmaturitätsarbeit wird mit einer Note entsprechend § 15 bewertet.
 
-<sup>2</sup> Die Bewertung der Fachmaturitätsarbeit erfolgt durch eine Lehrperson der Fachmittelschule und eine Person des Praktikumsbetriebs, welche die Schülerin oder den Schüler betreuen, aufgrund des Arbeitsprozesses, der schriftlichen oder schriftlich kommentierten Arbeit und ihrer Präsentation.
+<sup>2</sup> Die Fachmaturitätsarbeit wird durch eine Lehrperson der Fachmittelschule und eine Person des Praktikumsbetriebs oder eine Lehrperson der Höheren Fachschule Gesundheit und Soziales Aarau respektive der Schule für Gestaltung Aargau bewertet, welche die Schülerin oder den Schüler betreuen. Die Bewertung der Fachmaturitätsarbeit erfolgt aufgrund des Arbeitsprozesses, des Arbeitsergebnisses der schriftlichen oder schriftlich kommentierten Arbeit und aufgrund der durchgeführten Präsentation. \*
 
 <sup>3</sup> Wird die Fachmaturitätsarbeit mit einer ungenügenden Note bewertet, muss diese nachgebessert werden und wird höchstens mit der Note 4 bewertet.
 
@@ -381,7 +383,7 @@ beschliesst:
 <sup>1</sup> Die Fachmaturität ist bestanden, wenn
 
 - a) die Note der Fachmaturitätsarbeit mindestens 4 beträgt,
-- b) das Praktikum, sofern es absolviert werden muss, mindestens mit dem Prädikat «genügend» bewertet wurde und
+- b) \* das Praktikum, sofern es absolviert werden muss, mindestens mit dem Prädikat «genügend» bewertet oder der Bildungsgang an der Höheren Fachschule Gesundheit und Soziales Aarau respektive das gestalterische Propädeutikum an der Schule für Gestaltung Aargau erfolgreich absolviert wurde oder im Fachmaturitätslehrgang Kommunikation (Schwerpunkt Angewandte Linguistik) ein international anerkanntes Sprachzertifikat auf mindestens Niveau C1 vorliegt und
 - c) die berufsspezifischen Zusatzleistungen (Sprachaufenthalt, Einführungs- und Vertiefungsmodul), sofern sie absolviert werden müssen, erbracht wurden.
 
 ## 5.3. Gemeinsame Bestimmungen
@@ -399,7 +401,7 @@ beschliesst:
 - a) die Überschrift «Kanton Aargau» und die Bezeichnung der Schule,
 - b) den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»,
 - c) den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Absolventin oder des Absolventen,
-- d) die Angabe der Zeit während der die Absolventin beziehungsweise der Absolvent das Praktikum, den Sprachaufenthalt oder die Sprachaufenthalte beziehungsweise den Fachmaturitätslehrgang Pädagogik absolviert hat,
+- d) \* die Angabe der Zeit, während der die Absolventin beziehungsweise der Absolvent das Praktikum, den Sprachaufenthalt oder die Sprachaufenthalte, den Fachmaturitätslehrgang Pädagogik beziehungsweise das gestalterische Propädeutikum absolviert hat,
 - e) die Bewertung des Praktikums, sofern es absolviert wurde,
 - f) das Thema und die Bewertung der Fachmaturitätsarbeit,
 - g) die Abschlussnoten der Abschlussfächer gemäss § 19 sowie das Thema und die Bewertung der selbstständigen Arbeit gemäss § 18,
@@ -435,11 +437,27 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 19.05.2010 | 01.08.2010 | Erlass | Erstfassung | 2010 S. 166 |
+| 02.03.2011 | 01.05.2011 | Titel 5.2. | geändert | 2011/2-03 |
+| 02.03.2011 | 01.05.2011 | § 39 Abs. 1 | geändert | 2011/2-03 |
+| 02.03.2011 | 01.05.2011 | § 39 Abs. 2 | geändert | 2011/2-03 |
+| 02.03.2011 | 01.05.2011 | § 39 Abs. 3 | eingefügt | 2011/2-03 |
+| 02.03.2011 | 01.05.2011 | § 40 Abs. 1 | geändert | 2011/2-03 |
+| 02.03.2011 | 01.05.2011 | § 41 Abs. 2 | geändert | 2011/2-03 |
+| 02.03.2011 | 01.05.2011 | § 43 Abs. 1, lit. b) | geändert | 2011/2-03 |
+| 02.03.2011 | 01.05.2011 | § 45 Abs. 2, lit. d) | geändert | 2011/2-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.05.2010 | 01.08.2010 | Erstfassung | 2010 S. 166 |
+| Titel 5.2. | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
+| § 39 Abs. 1 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
+| § 39 Abs. 2 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
+| § 39 Abs. 3 | 02.03.2011 | 01.05.2011 | eingefügt | 2011/2-03 |
+| § 40 Abs. 1 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
+| § 41 Abs. 2 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
+| § 43 Abs. 1, lit. b) | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
+| § 45 Abs. 2, lit. d) | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 
 [^1]: SAR 423.120
