@@ -3,286 +3,216 @@ jurisdiction: "GR"
 number: "500.100"
 title: "Verordnung über die Gebühren im Gesundheitsbereich"
 lang: "rm"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/45758/rm"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/45761/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8541"
 format: "pdf"
 ---
 
 500.100
 
-Ordinaziun davart las taxas per il sectur da
-sanadad 1)
-relaschada da la regenza il 1. da december 1998
-Art. 1 2)
-Per conceder permissiuns a persunas medicinalas vegnan incassadas las Professiuns
-medicinalas
-suandantas taxas:
-1. permissiun per la pratica professiunala autonoma
-1.1. persunas medicinalas cun in diplom federal u
-equivalent
-fr.
-800.–
-1.2. persunas medicinalas cun in diplom da facultad
-fr.
-800.–
-prolungaziun
-fr.
-400.–
-1.3. persunas medicinalas cun in diplom ester
-fr. 1 600.–
-prolungaziun
-fr.
-400.–
-2. permissiun per la pratica professiunala dependenta
-2.1. substitutas e substituts
-fr.
-150.–
-2.2. assistentas ed assistents
-fr.
-250.–
-2.3. prolungaziun
-fr.
-70.–
-Art. 2 3)
-Per conceder permissiuns per pratitgar autras professiuns dals fatgs da Professiuns betg
-sanadad en moda independenta areguard dumondas da la professiun, vegn da sanadad
-incassada ina taxa da 450 francs.
-Art. 3 4)
-Per conceder permissiuns per manar ospitals privats, laboratoris privats Ospitals,
-sco er instituts medicinals privats vegnan incassadas las suandantas taxas: laboratoris,
-instituts e lieus da
-1. manar clinicas ed ospitals privats
-fr. 1 300.– fin fr. 7 200.– scolaziun privats
-2. manar laboratoris privats
-fr.
-250.– fin fr. 800.–
-3. manar instituts medicinals
-fr.
-250.– fin fr. 1 500.–
-
-1) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4292; entrà en vigur il
-
-1. da schaner 2007
-2) versiun tenor CR dals 8 da december 2003; entra en vigur il 1. da schaner 2004
-3) versiun tenor CR dals 8 da december 2003; entra en vigur il 1. da schaner 2004
-4) versiun tenor CR dals 8 da december 2003; entra en vigur il 1. da schaner 2004
-
-1-1-2009
-
+Ordinaziun davart las taxas per il sectur da sanadad
+sa basond sin l'art. 45 da la constituziun chantunala 1) e sin l'art. 75 al. 3 da
+la lescha davart la giurisdicziun administrativa 2),
+relaschada da la regenza ils 12 d'avrigl 2011
+Art. 1
+Questa ordinaziun regla las taxas da permissiun, d'inspecziun e da Champ
+d'applicaziun
+chanzlia che l'uffizi da sanadad incassescha.
+Art. 2
 1
-
-500.100
-
-Purschidas per la
-tgira e per
-l'assistenza da
-persunas
-attempadas e da
-persunas che
-basegnan tgira
-Commerzi cun
-medicaments
-
-Narcotics
-
-Taxas dal DGPS per il sectur da sanitad
-
-Art. 3a 1)
-Per conceder permissiuns per manar purschidas per la tgira e per
-l'assistenza da persunas attempadas e da persunas che basegnan tgira vegn
-incassada ina taxa da 400 fin 2 000 francs.
-Art. 4
-1 2)
-Per conceder permissiuns tenor l'ordinaziun davart ils medicaments
-vegnan incassadas las suandantas taxas:
-1. gestiun d'ina apoteca publica
-fr. 1 800.–
-2. manar ina apoteca publica
-fr.
-200.–
-3. direcziun d'ina apoteca privata en ospitals, clinicas,
-sanatoris e chasas da tgira
-fr.
-250.–
-4. direcziun d'ina apoteca privata en praticas da media u
-da medi
-fr.
-250.–
-5. gestiun d'ina drogaria
-fr. 1 000.–
-6. manar ina drogaria
-fr.
-200.–
-7. direcziun d'in deposit da medicaments
-fr.
-200.–
-8. producziun da medicaments
-fr. 2 000.–
-9. conservar e metter en circulaziun sang e products da
-sang labils
-fr.
-200.–
-10. traffic commerzial da spediziun da medicaments
-fr. 1 000.–
-11. renovar ina permissiun
-fr.
-200.–
-12. vender spezialitads farmaceuticas betg registradas
-(orphan drugs)
-fr.
-250.–
-2 3)
-En pli vegn incassada – ultra da la taxa per conceder e per renovar ina
-concessiun per manar in'apoteca u ina drogaria, per producir
-medicaments, per il commerzi a l'engrossa da medicaments, per manar
-in'apoteca privata e per manar in deposit da medicaments – ina taxa
-d'inspecziun tenor temp impundì da 200 francs per ura.
+Per examinar ina dumonda per survegnir ina permissiun importa la taxa: Permissiuns per
+pratitgar la
+a) per pratitgar independentamain ina professiun dal
+professiun
+sectur da sanadad, cun excepziun da la permissiun per
+l'activitad independenta sco psicoterapeuta u sco
+psicoterapeut
+fr. 500.–
+b) per l'activitad independenta sco psicoterapeuta u sco
+psicoterapeut, inclusiv l'examinaziun da la dumonda
+tras la cumissiun preexaminanta
+fr. 800.–
+2
+Sch'ina petenta u in petent sto vegnir intimà repetidamain d'inoltrar
+documents, vegn – cun la segunda intimaziun – incassada ina taxa da 50
+francs supplementarmain a la taxa da permissiun.
 3
-… 4)
-Art. 5 5)
-Per conceder permissiuns tenor la lescha da narcotics vegnan incassadas
-las suandantas taxas:
-1. producziun e commerzi cun narcotics
-fr.
-700.–
-2. cumpra e vendita da narcotics
-Fr. 200.–
+Sch'ina dumonda vegn retratga, vegn incassada ina taxa da 200 francs.
+4
+La taxa per far ina decleraziun ch'i na dettia naginas ristgas importa 50
+francs.
+Art. 3
+La taxa per examinar ina dumonda da survegnir respectivamain da Permissiuns da
+manaschi
+renovar ina permissiun importa:
+a)
+per la gestiun d'ospitals publics e
+privats sco er da clinicas publicas
+e privatas
+fr. 3 000.– fin fr. 10 000.–
+b)
+per la gestiun da laboratoris
+privats e d'instituts medicinals
+privats
+fr. 1 000.– fin fr. 2 000.–
+1
 
-1) versiun tenor CR dals 8 da december 2003; entra en vigur il 1. da schaner 2004
-2) versiun tenor CR dals 8 da december 2003; entra en vigur il 1. da schaner 2004
-3) versiun tenor CR dals 8 da december 2003; entra en vigur il 1. da schaner 2004
-4) abolì tenor CR dals 8 da december 2003; entra en vigur il 1. da schaner 2004
-5) versiun tenor CR dals 8 da december 2003; entra en vigur il 1. da schaner 2004
+1) DG 110.100
+2) DG 370.100
 
-2
+1-7-2011
 
-1-1-2009
+1
 
 500.100
 
-Taxas dal DGPS per il sectur da sanitad
-3.
-4.
-5.
+Ordinaziun davart las taxas per il sectur da sanadad
+c)
 
-cumpra, deposit ed utilisaziun da narcotics en
-ospitals, clinicas, chasas da tgira ed instituts
-medicinals
-tractament da persunas ch'èn dependentas da
-narcotics cun narcotics
-renovaziun d'ina permissiun
-
-fr.
-
-200.–
-
-fr.
-fr.
-
-200.–
-100.–
-
-Art. 6
-La cumissiun chantunala etica incassa per sia activitad ina taxa da 1 000 Experiments
-fin 30 000 francs. L'autezza da la taxa sa drizza tenor il temp impundì e clinics
-tenor ils custs per l'examinaziun e per l'expertisa.
+per la gestiun da purschidas da la
+tgira e da l'assistenza staziunara
+da pazientas e da pazients stabels
+sco er da persunas attempadas
+fr. 3 000.– fin fr. 10 000.–
+d)
+per la gestiun da purschidas da la
+tgira e da l'assistenza a chasa
+fr. 2 000.– fin fr. 7 000.–
+e)
+per la gestiun da transports
+professiunals da persunas
+malsaunas e da persunas che han
+gì in accident
+- cun renconuschientscha da la
+IAS
+- senza renconuschientscha da
+fr. 800.–
+la IAS
+fr. 1 000.–
+f)
+per la gestiun da chasas da
+parturir
+fr. 1 000.– fin fr. 3 000.–
+g)
+per l'applicaziun da proceduras
+da reproducziun tenor la lescha
+federala davart la reproducziun
+cun assistenza medicinala
+fr. 600.– fin fr. 3 000.–
 2
-Per studis da multicenter pon las taxas vegnir reducidas en moda
-adequata. Per studis ch'èn en l'interess da las pazientas e dals pazients e
-che na vegnan betg sustegnids d'in sponsur pon las taxas vegnir reducidas
-u relaschadas dal tuttafatg.
-1
+En la taxa tenor l'alinea 1 è cuntegnida ina inspecziun dal manaschi per
+durada da la permissiun. Per mintga ulteriura inspecziun sco er per la
+preparaziun e per l'elavuraziun posteriura da tala vegn incassada ina taxa
+tenor il temp impundì da 200 francs per ura. Sch'i ston vegnir engaschadas
+per quai terzas persunas externas, vegnan mess a quint ils custs effectivs.
 
-Art. 7 1)
-Per conceder permissiuns per il transport professiunal da pazientas e da Transport da
-pazientas e da
-pazients vegnan incassadas las suandantas taxas:
-pazients
-1. permissiun da manaschi
-fr.
-250.– fin fr. 1 000.–
-2. renovaziun da la permissiun da
-manaschi
-fr.
-100.– fin fr. 500.–
-Art. 8 2)
+Legislaziun
+davart ils
+products
+terapeutics
+
+2
+
+Art. 4
+1
+Per examinar dumondas da survegnir respectivamain da renovar
+permissiuns tenor la legislaziun davart ils products terapeutics vegnan
+incassadas las suandantas taxas:
+a) per la gestiun d'ina apoteca publica
+fr. 500.–
+b) per la gestiun d'ina apoteca privata en ina pratica da
+medi u da dentist, en in ospital, en ina clinica, en ina
+chasa da tgira
+fr. 500.–
+c) per la gestiun d'ina drogaria
+fr. 500.–
+d) per la conferma per metter en circulaziun medicaments
+ch'èn vegnids producids tenor in'atgna furmla
+fr. 100.–
+e) per la conservaziun da sang e da products da sang
+fr. 500.–
+f)
+per il martgà da spediziun cun medicaments
+fr. 500.–
+g) per la consegna da medicaments en exposiziuns
+fr. 300.–
+2
+Ultra da la taxa tenor l'alinea 1 vegn incassada ina taxa tenor il temp
+impundì da 200 francs per ura per ina inspecziun sco er per la preparaziun
+e per l'elavuraziun posteriura da tala. Sch'i ston vegnir engaschadas per
+quai terzas persunas externas, vegnan mess a quint ils custs effectivs.
+
+1-7-2011
+
+Ordinaziun davart las taxas per il sectur da sanadad
+
+500.100
+
+Art. 5
+1
+Per examinar la concessiun da permissiuns per retrair, per conservar e Legislaziun da
+per duvrar narcotics en ospitals, en clinicas, en chasas da tgira ed en narcotics
+instituts scientifics vegn incassada ina taxa da 200 francs.
+2
+Ultra da la taxa tenor l'alinea 1 vegn incassada ina taxa tenor il temp
+impundì da 200 francs per ura per ina inspecziun sco er per la preparaziun
+e per l'elavuraziun posteriura da tala. Sch'i ston vegnir engaschadas per
+quai terzas persunas externas, vegnan mess a quint ils custs effectivs.
+Art. 6
 Per conceder permissiuns per exhumar baras vegn incassada ina taxa da Fatgs da sepultura
 300 francs.
-Art.
-
-9 – 12 3)
-
-Art. 13 4)
-Per far mutaziuns da permissiuns – cun excepziun da prolungar e da Mutaziuns
-renovar permissiuns existentas – vegn incassada ina taxa da 70 francs.
-
-1) versiun tenor CR dals 8 da december 2003; entra en vigur il 1. da schaner 2004
-2) versiun tenor CR dals 8 da december 2003; entra en vigur il 1. da schaner 2004
-3) abolì tenor l'art. 7 da l'ordinaziun davart las taxas en il sectur da las victualias,
-
-da las chemicalias e da l'equiliber ecologic, DG 507.310; entrà en vigur il 1. da
-schaner 2009
-4) versiun tenor CR dals 8 da december 2003; entra en vigur il 1. da schaner 2004
-1-1-2009
-
-3
-
-500.100
-
-Taxas dal DGPS per il sectur da sanitad
+Art. 7
+1
+La cumissiun chantunala d'etica incassescha per sia activitad ina taxa da Experiments
+500 fin 30 000 francs. L'autezza da la taxa sa drizza tenor il temp impundì clinics
+e tenor ils custs per l'examinaziun e per l'expertisa.
+2
+Per studis ch'èn en l'interess da las pazientas e dals pazients e che na
+vegnan betg sustegnids d'in sponsur pon las taxas vegnir reducidas u
+relaschadas.
+Art. 8
+Per far mutaziuns da permissiuns existentas vegn incassada ina taxa dad Mutaziuns da
+permissiuns
+80 fin 200 francs.
+Art. 9
+Per legalisar documents vegn incassada ina taxa da 50 francs.
 
 Legalisaziuns
 
-Art. 14 1)
-Per la legalisaziun da documents, sco per exempel attestats da la media u
-dal medi, attests da vaccinaziun e confermas da lavur, vegn incassada ina
-taxa da 30 francs.
+Art. 10
+Per permissiuns che n'èn betg numnadas explicitamain en ils artitgels 1 fin Clausula generala
+9 da questa ordinaziun, per disposiziuns, per controllas sco er per autras
+activitads e per auters scleriments sa drizzan ils custs da procedura tenor
+la lescha davart la giurisdicziun administrativa 1).
+Art. 11
+Per examinar dumondas per conceder ina permissiun ch'èn entradas tar Disposiziun
+l'uffizi avant che questa ordinaziun è entrada en vigur vegn incassada la transitorica
+taxa tenor il dretg vertent.
 
-Adressas
+1) DG 370.100
 
-Art. 15
-Per la consegna da glistas d'adressas vegn incassada ina taxa dad 1 franc
-per adressa.
+1-7-2011
 
-Expensas da
-chanzlia ed
-expensas en daner
-blut
+3
 
-Art. 16
-Ils custs per redacziuns e per communicaziuns èn cuntegnids en las taxas
-tenor ils artitgels 1 fin 13; però betg eventualas expensas en daner blut.
-Quellas ston vegnir messas a quint tenor ils custs effectivs
-supplementarmain a la taxa da permissiun.
+500.100
 
-Clausula generala
+Ordinaziun davart las taxas per il sectur da sanadad
 
-Entrada en vigur
+Entrada en vigur,
+aboliziun dal
+dretg vertent
 
-Art. 17
-1 2)
-Per las permissiuns che n'èn betg numnadas explicitamain en ils artitgels 1 fin 12, per disposiziuns, per controllas sco er per autras lavurs,
-sco retratgas da la permissiun ed admoniziuns, sa drizzan ils custs da
-procedura tenor la legislaziun davart la giurisdicziun administrativa.
-2
-La taxa dal stadi sto vegnir fixada entaifer il rom da las taxas tenor il
-temp impundì e tenor la lavur impundida, tenor l'impurtanza da la
-chaussa, tenor l'interess vi da l'execuziun sco er tenor la capacitad
-economica da las persunas obligadas da pajar taxas.
-Art. 18
-Questa ordinaziun entra en vigur il 1. da schaner 1999.
-2
-Cun quai vegn abolida l'ordinaziun davart las taxas dal departament da
-giustia, polizia e sanitad dals 15 da december 1992. 3)
+Art. 12
 1
+Questa ordinaziun entra en vigur il 1. da matg 2011.
+2
+L'ordinaziun davart las taxas per il sectur da sanadad dal 1. da december
+1998 1) vegn abolida.
 
-1) versiun tenor CR dals 8 da december 2003; entra en vigur il 1. da schaner 2004
-2) versiun tenor l'art. 18 cifra 4 da l'ordinaziun davart ils custs en proceduras admi-
-
-nistrativas dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
-3) CUL 1992, 2715
+1) CUL 1998, 4405
 
 4
 
-1-1-2009
+1-7-2011
