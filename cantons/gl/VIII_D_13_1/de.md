@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/13/1"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/33940/de"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/33943/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6890"
 format: "pdf"
 ---
@@ -30,21 +30,23 @@ Begrenzung der Heimtaxen
 
 Regierungsrat legt für die stationäre Altersbetreuung die maximal
 anrechenbaren Tagestaxen fest.
-2 Er orientiert sich dabei an den Kosten, die in einem dem üblichen Standard
+2
+Er orientiert sich dabei an den Kosten, die in einem dem üblichen Standard
 entsprechenden, wirtschaftlich geführten Heim anfallen.
 Art. 3
 Heimtaxen gemäss IFEG
 Das zuständige Departement schliesst mit Wohnheimen und anderen
 betreuten kollektiven Wohnformen für invalide Personen gemäss Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden
 Personen (IFEG) eine Vereinbarung ab, in der die für die Ergänzungsleistungsberechnung massgebende Tagestaxe festgelegt wird.
-Art. 4
+Art. 4*
 Persönliche Auslagen für Heimbewohner
-Der Regierungsrat bestimmt die Höhe der anrechenbaren persönlichen
-Auslagen für Alters-, Invaliden- und Pflegeheimbewohner.
+Der Regierungsrat bestimmt die Höhe der anerkannten persönlichen Auslagen für Personen, die dauernd oder längere Zeit in einem Heim oder Spital
+leben.
 Art. 5
 Vermögensverzehr
 Der Vermögensverzehr beträgt für in Heimen oder Spitälern lebende Personen 20 Prozent des Reinvermögens.
-1. 7. 2008– 33
+
+1. 5. 2011– 35
 
 1
 
@@ -52,20 +54,30 @@ VIII D/13/1
 
 Ergänzungsleistungen zur AHV und IV – G
 
-Art. 6
-Krankheits- und Behinderungskosten
-1 Die Vergütung der Krankheits- und Behinderungskosten erfolgt im Rahmen
+Art. 6*
+Krankheits-, Behinderungs- und Pflegekosten
+1
+
+Die Vergütung der Krankheits- und Behinderungskosten erfolgt im Rahmen
 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung. Sie erfolgt maximal bis zu den dort
 aufgeführten Höchstbeträgen.
-2 Es werden ausschliesslich Ausgaben vergütet, die einer wirtschaftlichen
+2
+Es werden ausschliesslich Ausgaben vergütet, die einer wirtschaftlichen
 und zweckmässigen Leistungserbringung entsprechen. Der Regierungsrat
 regelt die Einzelheiten.
+3
+Als Ausgaben im Pflegebereich werden die den EL-berechtigten Personen
+in Rechnung gestellten Kostenbeteiligungen gemäss den Artikeln 33 b und
+33 c EG KVG angerechnet.
 
 II. Organisation und Verfahren
 Art. 7
-1 Die Durchführung dieses Gesetzes wird der kantonalen Ausgleichskasse
+1
+
+Die Durchführung dieses Gesetzes wird der kantonalen Ausgleichskasse
 übertragen. Der Regierungsrat regelt die Einzelheiten.
-2 Die kantonale Ausgleichskasse sorgt für eine angemessene Information
+2
+Die kantonale Ausgleichskasse sorgt für eine angemessene Information
 der möglichen anspruchsberechtigten Personen.
 
 III. Finanzierung
@@ -83,10 +95,11 @@ Inkrafttreten
 Dieses Gesetz tritt nach der Genehmigung durch den Bund gleichzeitig mit
 der Änderung des Bundesrechts zur Neugestaltung des Finanzausgleichs
 und der Aufgabenteilung zwischen Bund und Kantonen in Kraft.1)
-
-1) In Kraft getreten per 1. Januar 2008
+1)
 
 2
+
+In Kraft getreten per 1. Januar 2008
 
 Ergänzungsleistungen zur AHV und IV – G
 
@@ -100,7 +113,13 @@ geändert, so beauftragt die Landsgemeinde den Landrat, diese Änderungen
 zusammenzuführen und ihren endgültigen Wortlaut verbindlich festzulegen.
 Allfällige Widersprüche, die von der Landsgemeinde nicht bereinigt wurden,
 hat der Landrat zu beseitigen.
+Änderung des Gesetzes:
+LG 1. Mai 2011
+(SBE 12. Bd.
+)
+Art. 4, 6 Sachüberschrift und Abs. 3 (n); Art. 6 tritt rückwirkend auf
+den 1. Januar 2011, Art. 4 sofort in Kraft
 
-1. 7. 2007– 32
+1. 5. 2011– 35
 
 3
