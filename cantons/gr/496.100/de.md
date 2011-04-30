@@ -1,427 +1,702 @@
 ---
 jurisdiction: "GR"
 number: "496.100"
-title: "Verordnung über den Natur- und Heimatschutz"
+title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/46087/de"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/46091/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8615"
 format: "pdf"
 ---
 
 496.100
 
-Verordnung über den Natur- und Heimatschutz
-Gestützt auf Art. 139 EG zum ZGB 1)
-vom Grossen Rat erlassen am 27. November 1946 2)
+Kantonale Natur- und Heimatschutzverordnung
+(KNHV)
+Gestützt auf Art. 45 der Kantonsverfassung 1)
+von der Regierung erlassen am 18. April 2011
 
 I.
 
 Allgemeine Bestimmungen
 
 Art. 1
-Der Kanton und die Gemeinden wahren gemäss vorliegender Verordnung Zweckdie Interessen des Natur- und Heimatschutzes. Dies geschieht insbeson- bestimmung
-dere durch:
-1. die Sicherung der in der Landschaft liegenden besondere Schönheiten
-der Natur gegen jede Verunstaltung und unnötige Beeinträchtigung
-durch öffentliche und private Bauwerke, Vorrichtungen der Reklame,
-Lagerplätze, Steinbrüche, Kiesgruben, Abfallstätten, Absenkungen,
-Trübung und Verunreinigung von Gewässern, Verbauung und Abschliessung von Aussichtspunkten;
-2. die Erhaltung von künstlerisch oder historisch wertvollen Bauwerken
-oder ihren Überresten, Orts- und Strassenbildern sowie Pflanzungen;
-3. den Schutz der Örtlichkeiten und Denkmäler von besonderem naturwissenschaftlichem Interesse (bemerkenswerte geologische Bildungen, Heilquellen, Waldbestände, Planzengemeinschaften 3), seltene
-oder eigenartige Bäume, Tiere, erratische Blöcke, Versteinerungen,
-Überreste von geschichtlichen und vorgeschichtlichen Menschen,
-Tieren und Pflanzen);
-4. die Bewahrung von wertvollen Altertümern (Gebäudebestandteile,
-Inschriften, Wappen, Mobiliar, Geräte, Werkzeuge, Waffen, Schmucksachen, Textilien, Münzen, Handschriften, Bücher, Bilder, Kultgegenstände, vorgeschichtliche Denkmäler, wie Grabanlagen, Versteckfunde, Siedlungsreste, Wehranlagen, Wohnhöhlen und Opferplätze)
-vor der Zerstörung, dem Verschwinden oder der Ausfuhr aus dem
-Kanton;
-
-1) Nunmehr Art. 111; BR 210.100
-2) B vom 12. April 1946, 129; GRP 1946, 490, 495, 545; Genehmigung des Bun-
-
-desrates vom 18. Februar 1947
-3) Vgl. dazu auch Gesetz über Schutz von Pflanzen und Pilzen, BR 498.100
-
-1.01.2011
-
 1
-
-496.100
-
-Verordnung über den Natur- und Heimatschutz
-5.
-
-6.
-
-Zuständigkeit der
-Regierung
-
-Besondere
-Aufgaben der
-kantonalen
-Verwaltung
-
-Interessenabwägung
-
-Natur- und
-Heimatschutzkommission
-
+Zuständiges Departement für den Natur- und Heimatschutz ist das Zuständigkeit
+Erziehungs-, Kultur- und Umweltschutzdepartement (Departement).
 2
-
-die fachgemässe Ausgrabung und Bergung vorgeschichtlicher und
-geschichtlicher Fundgegenstände sowie die Sicherung ausgegrabener
-Bauwerke und sonstiger Anlagen;
-die Rückerwerbung von Naturdenkmälern, Altertümern und Erzeugnissen der einheimischen Kunst und des Handwerkes, welche dem
-Kanton durch Veräusserung entfremdet wurden. Der Kanton und die
-Gemeinden unterstützen gleichgerichtete private Bestrebungen im
-Sinne der vorstehenden Ziffern 1 bis 6.
-
-Art. 2
-Die Regierung ist zuständig, die erforderlichen Vollzugsmassnahmen zur
-Wahrung der in Artikel 1 umschriebenen öffentlichen Interessen durch
-den Kanton zu treffen.
-Art. 3
-Im Rahmen der kantonalen Verwaltungstätigkeit sind die in Artikel 1 umschriebenen Ziele namentlich zu verfolgen:
-a) bei der Erstellung, im Unterhalt und bei Renovationen von kantonalen Gebäuden, Anlagen und Werken;
-b) bei der Subventionierung privater Bauten;
-c) bei Konzessionsbewilligungen für Transportanlagen;
-d) bei der Erteilung des Enteignungsrechtes für Bauwerke öffentlicher
-und privater Unternehmungen;
-e) bei der Genehmigung von Wasserrechtsverleihungen der Gemeinden
-und bei der Erstellung von Hochspannungsleitungen;
-f) bei der Genehmigung von Baugesetzen und von Natur- und Heimatschutzbestimmungen der Gemeinden.
-Art. 4
-Bei der Abwägung der Interessen an der Ausführung der in Frage stehenden Projekte und der mit ihnen kollidierenden öffentlichen Interessen an
-der Erhaltung von Natur- und Heimatschutzobjekten ist auf die Einzigartigkeit und Unersetzlichkeit der letzteren gebührend Rücksicht zu nehmen.
-Art. 5
-1
-Die Regierung bestellt eine Natur- und Heimatschutzkommission.
-2
-Die Kommission hat die Aufgabe, Fragen des Natur- und Heimatschutzes zuhanden der Regierung zu begutachten und der Regierung und den
-Gemeinden von sich aus Vorschläge für besondere Massnahmen zu unterbreiten.
-
-1.01.2011
-
-Verordnung über den Natur- und Heimatschutz
-
-496.100
-
-Die Regierung kann die Einsetzung, Organisation und Geschäftsordnung
-der Kommission durch Reglement ordnen. 1)
+Zuständige Fachstellen sind:
+a) für die Bereiche Landschafts- und Naturschutz das Amt für Natur und
+Umwelt;
+b) für die Bereiche Denkmalschutz und Archäologie das Amt für Kultur.
 3
+Das Amt für Natur und Umwelt ist zuständig für die Gewährung der
+landwirtschaftlichen Beiträge für ökologische Ausgleichsflächen von besonderer Qualität und die Vernetzung von ökologischen Ausgleichsflächen
+(Öko-Qualitätsbeiträge).
+Art. 2
+1
+Die Präsidentin oder der Präsident und die Mitglieder der Natur- und Natur- und
+eimatschutzHeimatschutzkommission werden von der Regierung auf eine Amts- H
+kommission
+dauer von vier Jahren gewählt. Die Kommission setzt sich aus höchstens
+neun Mitgliedern zusammen.
+2
+Bei der Zusammensetzung der Kommission sind die verschiedenen Aufgabenbereiche gemäss Artikel 1 des Kantonalen Natur- und Heimatschutzgesetzes 2) zu berücksichtigen.
+3
+Die Kommission wird von der Präsidentin oder dem Präsidenten einberufen, wenn ein Antrag eines Departementes oder einer Gemeinde vorliegt oder die Geschäfte es erfordern. Das Sekretariat wird von der Kantonalen Denkmalpflege geführt.
+4
+Wird die Kommission von einer Gemeinde zur Begutachtung beigezogen, kann sie ihren Aufwand der Gemeinde in Rechnung stellen. Für die
+Verrechnung der Kosten für die Mitglieder der Kommission gelten die
+Ansätze gemäss den Bestimmungen der Personalgesetzgebung für nebenamtliche Mitarbeitende.
+1) BR 110.100
+2) BR 496.000
+
+1.07.2011
+
+1
+
+496.100
+
+Inventare
+
+Ersatzleistung
+
+Reduktion oder
+Befreiung von der
+Ersatzpflicht
+
+Verwendung der
+Ersatzabgabe
+
+2
+
+Kantonale Natur- und Heimatschutzverordnung
+
+Art.
+3
+Im Rahmen der öffentlichen Auflage von neuen Inventaren sowie deren
+Nachführungen werden neben den betroffenen Grundeigentümerinnen und
+Grundeigentümern auch die betroffenen Baurechtsnehmerinnen und Baurechtsnehmer benachrichtigt.
+
+II.
+
+Landschafts- und Naturschutz
+
+1.
+
+LANDSCHAFTSSCHUTZ
+
+Art. 4
+1
+Die Höhe der Ersatzpflicht wird anhand der Richtlinien der Regierung
+ermittelt.
+2
+Die Höhe der Ersatzabgabe entspricht den durchschnittlichen Kosten für
+gleichwertigen Realersatz.
+3
+Die Ersatzabgabe wird einer eigenen Spezialfinanzierung gemäss den
+Bestimmungen der Finanzhaushaltgesetzgebung zugewiesen.
+Art. 5
+Gesuche um Reduktion oder Befreiung von der Ersatzpflicht bei Eingriffen in kantonal geschützte Landschaften sind der Fachstelle einzureichen.
+2
+Die Fachstelle prüft die Gesuche und stellt der Regierung Antrag.
+3
+Dem Gesuch wird entsprochen, wenn nachgewiesen werden kann, dass
+von den Verursachenden des Eingriffs in den letzten zehn Jahren auf freiwilliger Basis Leistungen zugunsten der Landschaft erbracht worden sind,
+welche die Höhe der Ersatzpflicht ganz oder teilweise abdecken.
+1
 
 Art. 6
 1
-In Fragen ihres besonderen Tätigkeitsbereiches kann die Regierung zur Wissenschaftliche
-Begutachtung auch die kantonalen oder lokalen Natur- und Heimatschutz- und
-Heimatschutzvereinigungen sowie wissenschaftliche Vereinigungen und Institutionen vereinigungen
-heranziehen.
+Die Ersatzabgabe wird für Aufwertungsmassnahmen mit einer hohen
+Landschaftswirksamkeit verwendet. Die Verwendung der Mittel erfolgt
+soweit möglich in derselben Region.
 2
-Diese sind auch legitimiert, von sich aus der Regierung und den Gemeinden Anregungen zu besonderen Massnahmen zu machen.
+Gesuche um Freigabe von Mitteln für Ersatzmassnahmen sind an die
+Fachstelle zu richten.
+3
+Die Fachstelle prüft eingehende Gesuche. Die Zuständigkeit für die Gewährung von Mitteln richtet sich nach Artikel 20.
+
+1.07.2011
+
+Kantonale Natur- und Heimatschutzverordnung
+
+2.
+
+NATURSCHUTZ
+
+A.
+
+Biotopschutz
+
+496.100
+
 Art. 7
 1
-Natur- und
-… 2)
-Heimatschutz2
-Der Fonds soll dazu dienen, Rückerwerbungen gemäss Artikel 1 Ziffer 6 fonds
-vorzunehmen, Erwerbungen auf Grund des Vorkaufsrechtes zu finanzieren, Beiträge an die Kosten von Massnahmen zur Erhaltung von Schutzobjekten, wie Renovationen und Konservierungsarbeiten sowie Entschädigungen für Eigentumsbeschränkungen im Sinne von Artikel 16 auszurichten.
+Die Höhe der Ersatzpflicht wird anhand der Richtlinien der Regierung Ersatzleistung
+ermittelt.
+2
+Bei Eingriffen in seltene Waldgesellschaften wird die Höhe der Ersatzpflicht nach den Grundlagen des Amtes für Wald ermittelt.
 3
-Reicht der Fonds zur Erfüllung dieser Aufgabe nicht aus, befindet der
-Grosse Rat über die Gewährung weiterer Mittel.
+Die Höhe der Ersatzabgabe entspricht den durchschnittlichen Kosten für
+gleichwertigen Realersatz.
+4
+Die Ersatzabgabe wird einer eigenen Spezialfinanzierung gemäss den
+Bestimmungen der Finanzhaushaltgesetzgebung zugewiesen.
 Art. 8
 1
-Die Gemeinden sind befugt, im Rahmen dieser Verordnung nähere Be- Zuständigkeit der
-Gemeinden
-stimmungen über den Natur- und Heimatschutz aufzustellen.
+Die Ersatzabgabe wird für Projekte zur Neuschaffung, Wiederherstel- Verwendung der
+lung und Aufwertung von schutzwürdigen Biotopen einschliesslich Pro- Ersatzabgabe
+jektierung und Landerwerb verwendet. Die Verwendung der Mittel erfolgt
+soweit möglich in derselben Region, wobei Fruchtfolgeflächen soweit
+möglich zu schonen sind.
 2
-Bei der Ausführung eigener Bauten, Anlagen und Werke sollen sie den
-Forderungen des Natur- und Heimatschutzes soweit möglich Rechnung
-tragen und dadurch der privaten Bautätigkeit ein gutes Beispiel geben.
+Gesuche um Freigabe von Mitteln für Ersatzmassnahmen sind an die
+Fachstelle zu richten.
 3
-Die Gemeinden haben insbesondere die Aufgabe, in ihren Bauordnungen
-und Bebauungsplänen das öffentliche Interesse an der Erhaltung von
-schönen Landschafts-, Orts- und Strassenbildern wahrzunehmen. Sie sollen künstlerisch oder geschichtlich wertvolle Bauten vor Verbauung, Verderbnis, Abbruch sowie vor Verunstaltung durch unsachgemässe Renovationen und Umbauten bewahren.
+Die Fachstelle prüft eingehende Gesuche. Die Zuständigkeit für die Gewährung von Mitteln richtet sich nach Artikel 20.
+Art. 9
+1
+Als Hecken oder Feldgehölze gelten Flächen, soweit es sich nicht um Hecken und
+Wald handelt, welche mit mindestens fünf Jahre alten, vorwiegend Feldgehölze
+einheimischen Sträuchern und Bäumen bestockt sind, eine Flächenausdehnung von mindestens 30 m2 oder eine Länge von mindestens 10 m
+aufweisen.
+2
+Die Fläche der Hecken und der Feldgehölze wird von der Verbindungslinie von Stockmitte zu Stockmitte der äussersten Bäume oder bei Sträuchern vom Zentrum der Stockausschläge (bestockte Fläche) und zusätzlich einem Streifen von 2 m Breite (Heckensaum) gebildet. Die Flächenausdehnung der Hecken und Feldgehölze sowie deren Ersatz werden nach
+Anhang 1 ermittelt.
+3
+Die Pflege der Hecken und Feldgehölze erfolgt in Absprache und nach
+den Anweisungen des zuständigen Forstdienstes. Dieser kontrolliert die
+Heckenpflegeleistungen im Rahmen seiner hoheitlichen Aufgaben.
 
-1) Kein Reglement erlassen
-2) Aufgehoben
-
-gemäss Art. 17 Abs. 2
-
-Natur- und Heimatschutzgesetz, BR
-
-496.000
-1.01.2011
+1.07.2011
 
 3
 
 496.100
 
-Verordnung über den Natur- und Heimatschutz
+Kantonale Natur- und Heimatschutzverordnung
 
-II.
-Unterhaltspflicht
+B.
+Kantonal
+geschützte
+Pflanzen und
+Tiere
 
-Öffentliches
-Erwerbsrecht
+Pflanzen- und
+Pilzschutzgebiete
 
-Besondere Bestimmungen
+Pilzsammeln
 
-Art. 9
-1
-Der Eigentümer eines künstlerisch, historisch oder naturwissenschaftlich
-wertvollen Objektes, dessen Erhaltung im öffentlichen Interesse liegt, ist
-verpflichtet, dieses vor Beschädigung, Zerstörung oder Verlust nach Möglichkeit zu bewahren und die erforderlichen Arbeiten zu seiner Instandhaltung auszuführen.
-2
-Sind die Kosten der erforderlichen Erhaltungs- und Wiederherstellungsarbeiten nicht trag- oder zumutbar, soll die Regierung sich der Sache annehmen und, sofern die Erwerbung für den Kanton, die Gemeinden oder
-wissenschaftliche und kulturelle Institutionen nicht geboten oder nicht
-möglich ist, die notwendigen Arbeiten durch öffentliche und private Beiträge zu ermöglichen suchen.
-Art. 10
-An Gegenständen im Sinne von Artikel 9 besteht nach Massgabe der folgenden Bestimmungen ein öffentliches Erwerbsrecht:
-a) Besteht die Gefahr, dass der Gegenstand verloren geht, verdirbt oder
-zerstört wird, ist der Kanton zu seiner Erwerbung befugt. 1)Im Streitfalle entscheidet das Verwaltungsgericht.
-b) Wird ein Gegenstand im Sinne dieses Artikels in irgend einer Form
-(Verkauf, freiwillige oder Zwangsversteigerung, Schenkung) veräussert, ist der Kanton befugt, ihn innert drei Monaten seit Kenntnisnahme, höchstens aber innert drei Jahren seit Abschluss des Rechtsgeschäftes zu dessen Bedingungen zu erwerben. Liegt eine Schenkung vor, wird der Erwerbspreis gemäss litera a Absatz 2 festgesetzt.
-c) Ein Erwerbsrecht zugunsten des Kantons besteht auch, wenn ein
-wertvoller Gegenstand des bündnerischen Natur- oder Kulturgutes
-aus dem Kantonsgebiet ausgeführt wird.
-d) An Stelle des Erwerbes kann die Regierung, sofern der Eigentümer
-dies vorzieht, die Deponierung in einem öffentlichen Archiv, einer
-Bibliothek oder Sammlung anordnen.
-e) Bevor der Kanton von einer Befugnis gemäss diesem Artikel Gebrauch macht, hat er der Gemeinde das Vorrecht einzuräumen.
-2
-Der Erwerbspreis wird nötigenfalls gemäss litera a Absatz 2 festgesetzt.
-1
+Aufsicht
 
-1) Lit. a letzter Satz gemäss Revision durch Art. 1 Ziff. 8 GrV über die Anpassung
-
-grossrätlicher Erlasse an das VGG, AGS 1967, 358; B vom 10. März 1966, 1;
-GRP 1966, 32, 101 (erste Lesung), 329, 405 (zweite Lesung)
+Kantonales
+Bauinventar
 
 4
 
-1.01.2011
+Artenschutz
 
-Verordnung über den Natur- und Heimatschutz
+Art. 10
+Auf dem Gebiet des Kantons Graubünden sind zusätzlich zu den durch
+Bundesrecht geschützten Pflanzen und Tieren alle im Anhang 2 aufgeführten Arten geschützt.
+Art. 11
+Die Gemeinden sorgen bei der Ausscheidung von Pflanzen- und Pilzschutzgebieten für eine angemessene Mitwirkung der Bevölkerung und
+der betroffenen Grundeigentümerinnen und Grundeigentümer.
+Art. 12
+1
+Das Sammeln von Pilzen ist vom 1. bis 10. Tag jedes Monats im ganzen
+Kanton verboten.
+2
+An den übrigen Tagen dürfen pro Tag und Person höchstens 2 kg Pilze
+gesammelt werden.
+3
+Das Sammeln von Pilzen in Gruppen von mehr als drei Personen ist verboten. Ausgenommen von diesem Verbot sind Familien sowie von der
+Fach stelle bewilligte Ausnahmen für Exkursionen.
+4
+Der Gebrauch von Rechen, Hacken und anderen Geräten zum Sammeln
+von Pilzen sowie das mutwillige Zerstören von Pilzen sind nicht zulässig.
+Art. 13
+Für die Überwachung und Einhaltung der Bestimmungen zum Schutz
+der Pflanzen und Pilze sorgen die Organe der Polizei, des Forstdienstes,
+der Jagd- und Fischereiaufsicht sowie die Hilfsaufseherinnen und Hilfsaufseher für den Pflanzen- und Pilzschutz.
+2
+Die Hilfsaufseherinnen und Hilfsaufseher für den Pflanzen- und Pilzschutz werden vom Departement für die Dauer von jeweils vier Jahren gewählt. Sie haben in der Ausübung ihrer Tätigkeit Dritten gegenüber die
+Stellung eines nebenamtlichen Mitarbeitenden des Kantons und erhalten
+vom Departement einen Ausweis.
+1
+
+III.
+
+Heimatschutz
+
+1.
+
+DENKMALPFLEGE
+
+Art. 14
+1
+Bei der Erstellung des kantonalen Inventars der schutzwürdigen Bauten
+und Anlagen werden die Inventare und Sachpläne des Bundes, die Richtund Nutzungspläne des Kantons und der Gemeinden sowie weitere
+Grundlagen berücksichtigt.
+1.07.2011
+
+Kantonale Natur- und Heimatschutzverordnung
 
 496.100
 
-Art. 11
-Beschränkungen
-Die Regierung ist namentlich zum Erlass folgender Verfügungen befugt:
-des Grunda) Sie kann einem Grundeigentümer verbieten, Naturdenkmäler, histori- eigentums
-sche und prähistorische Denkmäler von seinem Grundstück zu entfernen, zu verändern, zu zerstören oder zu verbauen.
-b) Sie kann anordnen, dass Lagerplätze, Abfallstätten, Vorrichtungen der
-Reklame und dergleichen, durch welche ein schutzwürdiges Landschafts-, Orts- oder Strassenbild verunstaltet oder wesentlich beeinträchtigt wird, entfernt, verlegt oder so umgestaltet werden, dass die
-Beeinträchtigung behoben oder auf ein unerlässliches Minimum beschränkt wird.
-c) Sie kann verbieten, dass bestimmte Grundstücke im Sinne von Artikel 1 Ziffer 1, 2 und 3 ohne ihre Bewilligung überbaut oder durch irgendwelche bauliche Anlagen umgestaltet werden sowie dass Bauwerke oder Bauteile gemäss Artikel 1 Ziffer 2 und 4 ohne ihre Bewillligung ganz oder teilweise abgebrochen, entfernt oder verunstaltet werden.
-Art. 12
-1
-Vor Erlass einer Verfügung gemäss Artikel 11 sind der Grundeigentümer Verfahren
-und die Gemeinde anzuhören. Die Verfügung ist ihnen schriftlich mitzuteilen.
-2 1)
-Der Gemeindevorstand ist verpflichtet, der Regierung von jeder Vorkehrung oder Unterlassung, welche eine Missachtung der getroffenen Verfügung in sich schliesst, Mitteilung zu machen.
-3
-Die Verfügung einer Baubeschränkung kann aufgehoben werden, wenn
-die Gemeinde einen Bebauungsplan oder Bauvorschriften aufgestellt hat,
-welche den betreffenden Objekten einen ausreichenden Schutz gewähren.
-Art. 13
-1
-Grundstücke von Gemeinden und anderen Korporationen des öffentli- Beschränkung der
-von
-chen Rechtes, welche historisch denkwürdige Stätten sind oder auf denen Veräusserung
-öffentlichen
-sich historische Bauten, Überreste von solchen oder Naturdenkmäler be- Grundstücken
-finden, dürfen nur mit Genehmigung der Regierung veräussert werden.
-Wird die Genehmigung erteilt, ist sie von Bedingungen abhängig zu machen, welche zum Beispiel das allgemeine Zutrittsrecht, die unveränderte
-Erhaltung der zu schützenden Objekte, den öffentlich-rechtlichen Rückerwerb durch die Gemeinde oder durch den Kanton gewährleisten.
 2
-Vorbehalten bleiben auch gegenüber Gemeinden und anderen Korporationen des öffentlichen Rechtes die Bestimmungen des Artikels 11.
+Das Inventar kann bei der kantonalen Denkmalpflege eingesehen werden.
 
-1) Fassung gemäss GRB vom 29. November 1966; B vom 27. September 1966,
+Art. 15
+1
+Nach der Anordnung von vorsorglichen Schutzmassnahmen sind durch Definitive
+chutzmassdie zuständige Behörde innert drei Monaten definitive Schutzmassnah- Snahmen
+men im Sinne von Artikel 26 des Kantonalen Natur- und Heimatschutzgesetzes zu erlassen.
+2
+Die vorsorglichen Schutzmassnahmen werden hinfällig, wenn innert dieser Frist auf die Anordnung von definitiven Schutzmassnahmen verzichtet
+wird.
 
-371; GRP 1966, 384
-1.01.2011
+2.
+
+ARCHÄOLOGISCHE AUSGRABUNGEN
+
+Art. 16
+1
+Die Fachstelle kann archäologische Ausgrabungen durch Dritte bewilli- Archäologische
+Ausgrabungen
+gen, wenn eine sachgerechte Durchführung gewährleistet ist.
+2
+Der Einsatz von Metalldetektoren zur Suche von vermuteten archäologischen Gegenständen durch Dritte bedarf der Bewilligung der Fachstelle.
+
+IV.
+
+Kantonsbeiträge
+
+Art. 17
+1
+Beitragsgesuche sind vor Beginn allfälliger Arbeiten oder Massnahmen Gesuche
+bei der zuständigen Fachstelle mit den erforderlichen Unterlagen einzureichen.
+2
+Mit Arbeiten und Massnahmen darf erst nach dem Beitragsentscheid
+durch die zuständige Behörde begonnen werden.
+3
+In dringenden Fällen kann die für die Beitragsgewährung zuständige Behörde den vorzeitigen Beginn der Arbeiten bewilligen. Diese Bewilligung
+verleiht keinen Anspruch auf die Beitragsgewährung.
+Art. 18
+1
+Wesentliche Änderungen an Vorhaben, für welche Beiträge zugesichert Wesentliche
+wurden, sowie Änderungen, welche eine Anpassung der Beiträge zur Änderungen
+Folge haben können, sind der Fachstelle vor Inangriffnahme mitzuteilen.
+2
+Für eine Anpassung der Beitragszusicherung ist ein entsprechendes Gesuch einzureichen.
+Art. 19
+Die Beitragsgewährung entfällt, wenn Arbeiten oder Massnahmen vor Verwirkung
+der Beitragszusicherung begonnen wurden oder wesentliche Änderun-
+
+1.07.2011
 
 5
 
 496.100
 
-Anmerkung im
-Grundbuch
+Kantonale Natur- und Heimatschutzverordnung
+gen am Vorhaben während der Realisierung nicht vorgängig von der für
+die Beitragsgewährung zuständigen Behörde bewilligt wurden.
 
-Verzeichnis der
-geschützten
-Objekte
+Begutachtung
 
-Entschädigung
+Zuständigkeit
 
-Enteignungsrecht
-
-Verordnung über den Natur- und Heimatschutz
-
-Art. 14
-Verfügungen, welche eine Beschränkung des Grundeigentums begründen,
-werden auf Anmeldung der Regierung im Grundbuch angemerkt.
-Art. 15
+Art. 20
+Die zuständigen Fachstellen unterbreiten Beitragsgesuche von über
+200 000 Franken der kantonalen Natur- und Heimatschutzkommission.
+Art. 21
 1
-Die Regierung stellt bestimmte besonders wertvolle Objekte im Sinne
-von Artikel 1 von vornherein unter kantonalen Natur- und Denkmalschutz,
-trifft die zu ihrer Erhaltung erforderlichen Verfügungen gemäss dieser
-Verordnung und nimmt sie in ein Verzeichnis auf, welches von jedermann
-eingesehen werden kann.
+Die zuständigen Fachstellen sind für die Gewährung von Beiträgen bis
+50 000 Franken je Gesuch zuständig.
 2
-Diese Objekte können an Ort und Stelle durch Anbringung einer Tafel
-oder Anschrift gekennzeichnet werden.
-Art. 16
-Verfügungen der Regierung und der Gemeinden, welche öffentlichrechtliche Eigentumsbeschränkungen im Sinne von Artikel 702 ZGB 1)
-zur Folge haben, begründen keinen Anspruch auf Entschädigung. Dies gilt
-insbesondere von jedem Verbot der Verunstaltung von schutzwürdigen
-Landschafts-, Orts- und Strassenbildern sowie von historisch oder künstlerisch wertvollen Bauwerken und Anlagen.
-2 2)
-Weitergehende Eigentumsbeschränkungen, welche den von ihnen Betroffenen unter dem Gesichtspunkt des Artikels 9 Absatz 4 der Kantonsverfassung 3) nicht zugemutet werden können, besonders wenn sie nur
-einen Einzelnen oder einen kleinen Kreis von Eigentümern der in Frage
-stehenden Sachkategorien treffen und eine wichtige, dem Wesen und der
-Bestimmung dieser Sachen entsprechende tatsächlich bestehende Nutzungsmöglichkeit aufheben, können nur gegen angemessene Entschädigung begründet werden. Kann die Entschädigung nicht gütlich vereinbart
-werden, so wird sie nach den Bestimmungen des Enteignungsgesetzes 4),
-festgelegt.
+Beiträge bis 300 000 Franken je Gesuch gewährt das Erziehungs-, Kultur- und Umweltschutzdepartement.
+3
+Die Gewährung darüber hinaus gehender Beiträge fällt in die Zuständigkeit der Regierung.
+
+Bemessung der
+Beiträge
+1. Massnahmen
+des Landschaftsund
+Naturschutzes
+
+Art. 22
+1
+Die Höhe des Kantonsbeitrages sowie die Einzelheiten der Beitragsgewährung werden mit Verfügung oder im Rahmen einer Leistungsvereinbarung geregelt.
+2
+Als anrechenbare Kosten gelten diejenigen Aufwendungen, welche in
+unmittelbarem Zusammenhang mit den Bestrebungen des Natur- und
+Landschaftsschutzes stehen.
+
+2. Pärke
+
 1
 
-Art. 17
-1
-Ist eine entschädigungslose Eigentumsbeschränkung im Sinne von Artikel 16 Absatz 1 nicht zumutbar und kann auch keine Einigung über die
-Entschädigung herbeigeführt werden, steht dem Kanton das Recht der
-Enteignung zu. Die Regierung kann es auch zugunsten und ganz oder teilweise auf Rechnung von wissenschaftlichen oder kulturellen Vereinigun1) SR 210
-2) Fassung
+3. Massnahmen
+des
+Heimatschutzes
+a) Kosten der
+Erhaltung
 
-gemäss Revision durch Art. 1 Ziff. 8 GrV über die Anpassung
-grossrätlicher Erlasse an das VGG, AGS 1967, 358; B vom 10. März 1966, 1;
-GRP 1966, 32, 101 (erste Lesung), 329, 405 (zweite Lesung)
-3) BR 110.100
-4) BR 803.100
+1
 
 6
 
-1.01.2011
+Art. 23
+Der Kantonsbeitrag an ein Parkprojekt ist auf maximal 100 Prozent des
+Bundesbeitrages begrenzt.
+2
+Ein Kantonsbeitrag wird nur gewährt, wenn sich die Gemeinden, deren
+Gebiet in den Park einbezogen ist, angemessen an den Kosten beteiligen.
+3
+Die Höhe des Kantonsbeitrages sowie die Einzelheiten der Beitragsgewährung werden im Rahmen einer Leistungsvereinbarung mit der Parkträgerschaft geregelt.
+Art. 24
+Die Kantonsbeiträge an die anrechenbaren Kosten der Erhaltung, Instandstellung und Pflege von schutzwürdigen Baudenkmälern betragen:
+a) 15 Prozent bei öffentlichen Bauten;
+b) 20 Prozent bei privaten Bauten;
+c) bis 35 Prozent für besonders aufwändige Massnahmen einschliesslich
+Massnahmen des Ortsbildschutzes.
+2
+Die Beiträge sind auf 300 000 Franken pro Objekt begrenzt. Die Regierung kann in ausserordentlichen Fällen höhere Beiträge gewähren.
 
-Verordnung über den Natur- und Heimatschutz
+1.07.2011
+
+Kantonale Natur- und Heimatschutzverordnung
 
 496.100
 
-gen oder Stiftungen ausüben oder es den Gemeinden und anderen Korporationen des öffentlichen Rechtes einräumen.
+Als anrechenbar gelten diejenigen Aufwendungen, welche unmittelbar
+bei der Erhaltung, Instandstellung oder Pflege des schutzwürdigen Baudenkmals anfallen.
+3
+
+Art. 25
+Der Kantonsbeitrag an den Erwerb von schutzwürdigen Bauten von na- b) Kosten des
+tionaler Bedeutung beläuft sich auf höchstens 20 Prozent des amtlich ge- Erwerbs
+schätzten Kaufpreises des Objektes.
+Art. 26
+1
+Der Kantonsbeitrag an die Kosten der Erhaltung und Instandstellung c) Archäologische
+von archäologischen Fundstellen beträgt höchstens 35 Prozent der anre- Fundstellen
+chenbaren Kosten.
 2
-Durch Enteignung können auch Dienstbarkeiten zugunsten der Allgemeinheit begründet werden.
-Art. 18
-Der Eigentümer, in dessen Grundstück herrenlose Naturkörper oder Alter- Ausgrabungsrecht
-tümer von erheblichem wissenschaftlichem Wert entdeckt oder mit grosser Wahrscheinlichkeit vermutet werden, ist verpflichtet, ihre Ausgrabung gegen Ersatz des dadurch verursachten Sach- und Kulturschadens zu
-gestatten (Art. 724 Abs. 2 ZGB) 1). Über die Pflicht zur Duldung der Ausgrabung entscheidet im Streitfall die Regierung (Art. 2 dieser Verordnung). Zur Beurteilung von Schadenersatzansprüchen ist im Streitfall der
-Zivilrichter zuständig. Die Beurteilung von Schadenersatzansprüchen
-richtet sich nach dem Enteignungsgesetz 2).
-Art. 19
-1 3)
-Alle Ausgrabungen von herrenlosen Naturkörpern und Altertümern Aufsicht über
-stehen unter der Oberaufsicht der Regierung. Diese bezeichnet die zu- Ausgrabungen
-ständigen Aufsichtsorgane und umschreibt ihre Kompetenzen. Funde und
-Entdeckungen von wissenschaftlichem Interesse sind dem zuständigen
-Aufsichtsorgan anzuzeigen. Dieses trifft die erforderlichen vorläufigen
-Massnahmen zur Sicherung, Ausgrabung und Bergung und stellt nötigenfalls bei der Regierung Antrag auf Erlass endgültiger Verfügungen. Diese
-können sich auch auf die Sicherung von Ausgrabungsstätten, gegen Wiedereindeckung und Überbauung sowie von ausgegrabenen Bauwerken
-und sonstigen unbeweglichen Anlagen, gegen Abbruch, Veränderung und
-Entfernung erstrecken.
+Die Beiträge sind auf 300 000 Franken pro Objekt begrenzt. Die Regierung kann in ausserordentlichen Fällen höhere Beiträge gewähren.
+3
+Der Kantonsbeitrag an den Erwerb von archäologischen Fundstellen beläuft sich auf höchstens 50 Prozent des amtlichen Schätzwertes des
+Grundstücks.
+Art. 27
+1
+An Forschungsvorhaben werden nur Kantonsbeiträge ausgerichtet, 4. Forschung,
+ffentlichkeitswenn deren Ergebnisse einen konkreten Nutzen für den Vollzug der kan- Ö
+arbeit
+tonalen Natur- und Heimatschutzgesetzgebung erwarten lassen. Anrechenbar sind die Kosten für die Feldarbeit und deren Auswertung.
 2
-Die Regierung kann andere wissenschaftliche Institutionen oder Einzelpersonen, welche Gewähr für fachgemässe Ausgrabungen und rechtmässige vorläufige Verwahrung der Fundgegenstände bieten, ermächtigen,
-selber Ausgrabungen vorzunehmen oder zu beaufsichtigen.
+Die Kantonsbeiträge an Forschungsvorhaben sowie an Massnahmen zur
+Sensibilisierung der Öffentlichkeit für die Belange des Natur- und Heimatschutzes belaufen sich auf höchstens 35 Prozent der anrechenbaren
+Kosten.
+3
+Die Kantonsbeiträge an Forschungsvorhaben werden in der Regel aufgrund der finanziellen Möglichkeiten der Gesuchstellenden sowie aufgrund der Leistungen der Gemeinden, sowie anderer öffentlich-rechtlicher
+Körperschaften und Institutionen festgelegt.
+Art. 28
+Die Zusicherung eines Beitrages für ein Objekt wird in der Regel mit Bedingungen und
+Auflagen
+folgenden Auflagen und Bedingungen verknüpft:
+a) das Objekt ist in einem dem Beitragszweck entsprechenden Zustand
+zu erhalten;
+b) Änderungen des Zustandes des Objektes bedürfen der Zustimmung
+der zuständigen Fachstelle;
+c) die Weisungen der zuständigen Fachstelle sind zu befolgen;
+d) Objekte, an welche Beiträge von über 25 000 Franken geleistet werden, sind unter Schutz zu stellen. Die Unterschutzstellung ist im
 
-1) SR 210
-2) Letzter Satz Fassung gemäss Revision durch Art. 1 Ziff. 8 GrV über die An-
-
-passung grossrätlicher Erlasse an das VGG, AGS 1967, 358; B vom 10. März
-1966, 1; GRP 1966, 32, 101 (erste Lesung), 329, 405 (zweite Lesung)
-3) Fassung gemäss GRB vom 29. November 1966; B vom 27. September 1966,
-371; GRP 1966, 384
-
-1.01.2011
+1.07.2011
 
 7
 
 496.100
 
-Anzeigepflicht
+Kantonale Natur- und Heimatschutzverordnung
+Grundbuch als öffentlich-rechtliche Eigentumsbeschränkungen anzumerken.
 
-Verfügungsrecht
-und Vergütung
+Auszahlung
+
+Art. 29
+1
+Der Kantonsbeitrag wird nach Prüfung der Arbeiten ausbezahlt.
+2
+Bei grösseren Projekten sind Akonto- oder Ratenzahlungen nach Massgabe des Projektfortschrittes möglich.
+3
+Die Schlusszahlung erfolgt nach Prüfung der Schlussabrechnung und der
+Ablieferung einer fachgerechten Dokumentation.
+
+V.
+Ordnungsbussenverfahren
+1. Grundsatz
+
+2. Zuständige
+Organe
+
+3. Ablehnung und
+Verzeigung
+
+4. Bezahlung
 
 Strafbestimmungen
 
-Verordnung über den Natur- und Heimatschutz
-
-Art. 20
-1 1)
-Zur Anzeige im Sinne des Artikels 19 ist verpflichtet, wer herrenlose
-Naturkörper oder Altertümer von erheblichem wissenschaftlichem Wert
-entdeckt oder findet, ferner wer bei Grabungen auf Überreste menschlicher Anlagen oder menschlicher Tätigkeit aus vorgeschichtlicher oder
-frühgeschichtlicher Zeit stösst, zum Beispiel auf sogenannte Kulturschichten (Knochen oder Töpfereien enthaltende Bodenschichten) in der Erde.
-Ferner ist bei Bauarbeiten zur Anzeige verpflichtet, wer sie als Bauherr
-ausführen lässt, wer sie als Unternehmer ausführt oder als Bauführer
-leitet. Ausserdem obliegt die Anzeigepflicht, wenn die genannten Personen sie nicht erfüllen, dem Gemeindepräsidenten.
+Art. 30
+1
+Übertretungen der Pilzschutzbestimmungen des Kantons können nach
+Massgabe des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EGzStPO) vom 16. Juni 2010 1) im Ordnungsbussenverfahren geahndet werden.
 2
-Die Anzeigepflicht kann auch durch Mitteilung an den Gemeindepräsidenten, eine wissenschaftliche Institution oder Einzelperson im Sinne von
-Artikel 19 Absatz 2 erfüllt werden.
-Art. 21
-Das Verfügungsrecht über herrenlose Naturkörper und Altertümer von erheblichem wissenschaftlichem Wert steht dem Kanton zu (Art. 724 ZGB 2)).
+Die Bussenbeiträge sind in Anhang 3 aufgeführt.
+Art. 31
+Zur Erhebung von Ordnungsbussen berechtigt sind die Organe der Polizei, des Forstdienstes, der Jagd- und Fischereiaufsicht, der eidgenössischen Grenzwacht sowie die Hilfsaufseherinnen und Hilfsaufseher für den
+Pflanzen- und Pilzschutz.
+Art. 32
+1
+Die zuständigen Organe sind verpflichtet, der Täterin oder dem Täter
+mitzuteilen, dass sie oder er das Ordnungsbussenverfahren ablehnen kann.
 2
-Die Regierung entscheidet über deren Zuweisung an wissenschaftliche
-Institute, öffentliche Sammlungen, Gemeinden oder Private, welche Gewähr für die zweckentsprechende Aufbewahrung und wissenschaftliche
-Benützungsmöglichkeit bieten (Art. 147 EG zum ZGB 3)). Jede Veräusserung solcher Gegenstände ohne Bewilligung der Regierung ist verboten.
-3 4)
-Über die Vergütung gemäss Artikel 724 Absatz 3 ZGB 5) befindet die
-Regierung. Im Streitfalle entscheidet das Verwaltungsgericht.
+Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab, wird
+das Strafverfahren vor Verwaltungsbehörden durchgeführt.
+Art. 33
+Die Täterin oder der Täter kann die Busse sofort oder innert 30 Tagen
+bezahlen.
+2
+Bei sofortiger Bezahlung wird eine Quittung ausgestellt.
+3
+Bezahlt die Täterin oder der Täter die Busse nicht sofort, so erhält sie
+oder er ab Rechnungsstellung eine Bedenkfrist von 30 Tagen. Wird die
+Rechnung innert dieser Frist bezahlt, ist das ausgefüllte Bussenformular
+zu vernichten. Andernfalls ist das Strafverfahren vor Verwaltungsbehörden einzuleiten.
 1
 
-Art. 22 6)
-Wer vorsätzlich die Vorschriften dieser Verordnung, die von den Gemeinden erlassenen Bestimmungen über den Natur- und Heimatschutz
-sowie die zu ihrer Ausführung erlassenen Verfügungen übertritt, indem er
-geschützte Landschaften, Örtlichkeiten oder andere Objekte beschädigt,
-verunreinigt oder verunstaltet, wird mit Busse bestraft.
-
-1
-
-1) Fassung gemäss GRB vom 29. November 1966; B vom 27. September 1966,
-
-371; GRP 1966, 384
-2) SR 210
-3) Nunmehr Art. 111 Abs. 2 EG zum ZGB, BR 210.100
-4) Fassung
-
-gemäss Revision durch Art. 1 Ziff. 8 GrV über die Anpassung
-grossrätlicher Erlasse an das VGG; B vom 10. März 1966, 1; GRP 1966, 32,
-101 (1. Lesung), 329, 405 (zweite Lesung)
-5) SR 210
-6) Fassung gemäss VO über die Aufhebung und Anpassung von grossrätlichen
-Verordnungen im Zusammenhang mit dem Inkrafttreten der Strafprozessordnung und des kantonalen Einführungsgesetzes Artikel 2 Ziffer 2, AGS 2010, KA
-4804; am 1. Januar 2011 in Kraft getreten
+1) BR 350.100
 
 8
 
-1.01.2011
+1.07.2011
 
-Verordnung über den Natur- und Heimatschutz
+Kantonale Natur- und Heimatschutzverordnung
 
 496.100
 
-Die Regierung und die zuständige Behörde der Gemeinden sind befugt,
-Verfügungen ausgenommen Strafverfügungen unter Hinweis auf die
-Strafandrohung des Artikels 292 StGB 1) zu erlassen.
-2
+Art. 34
+Die Formulare im Ordnungsbussenverfahren müssen mindestens die An- 5. Formulare
+gaben nach Anhang 4 enthalten.
 
-Art. 23
-Diese Verordnung tritt mit ihrer Annahme durch den Grossen Rat in Kraft.
+VI.
 
-Inkrafttreten
+Schlussbestimmungen
 
-1) SR 312.0
+Art. 35
+Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufge- Aufhebung
+bisherigen Rechts
+hoben:
+a) Ausführungsbestimmungen zur Verordnung über den Natur- und Heimatschutz vom 16. Dezember 1985 1);
+b) Verordnung über den Schutz der Pilze (Pilzschutzverordnung, PSV)
+vom 9. Dezember 1996 2);
+c) Reglement für die Hilfsaufseher im Dienste des Pflanzen- und Pilzschutzes vom 7. Juli 1975 3);
+d) Reglement für die Ausrichtung von Beiträgen an Massnahmen des
+Natur- und Heimatschutzes vom 19. Februar 1991 4).
+Art. 36
+Diese Verordnung tritt zusammen mit dem Kantonalen Natur- und Hei- Inkrafttreten
+matschutzgesetz (KNHG) in Kraft 5).
 
-1.01.2011
+1) AGS 1985, 1587
+2) AGS 1996, 3786
+3) AGS 1975, 849
+4) AGS 1991, 2747
+5) 1. Mai 2011
+
+1.07.2011
 
 9
+
+496.100
+
+Kantonale Natur- und Heimatschutzverordnung
+
+Anhang 1
+(Art. 9)
+Hecken und Feldgehölze
+A) Hecken und Feldgehölze richtig messen
+Hecken und Feldgehölze bestehen aus der bestockten Fläche inklusive
+Heckensaum. Die bestockte Fläche wird von der Verbindungslinie von
+Stockmitte zu Stockmitte der äussersten Bäume oder bei Sträuchern vom
+Zentrum der Stockausschläge und der Heckensaum vom Perimeter der bestockten Fläche aus eingemessen. Besteht zwischen bestockten Flächen
+ein Abstand von weniger als 10 m, gelten die Flächen als eine Fläche.
+Die Pufferzone im Sinne von Artikel 14 Absatz 2 Litera d der Eidgenössischen Verordnung über den Natur- und Heimatschutz 1) wird vom Perimeter des Heckensaumes aus eingemessen. Sie hat in der Regel eine Breite
+von 5 m.
+
+B)
+
+Realersatz
+
+Beim Ersatz von Hecken und Feldgehölzen ist darauf zu achten, dass genügend Fläche für den 2 m breiten Heckensaum zur Verfügung steht.
+Ersatzpflanzungen von Hecken sind mit einheimischen und standortgerechten Sträuchern und einzelnen Bäumen vorzunehmen. Es sind verschiedene Strauch- und Baumarten zu verwenden. Der Anteil an Dornen
+tragenden Sträuchern muss mindestens 20 Prozent der Gehölze ausmachen.
+
+1) SR 451.1
+
+10
+
+1.07.2011
+
+Kantonale Natur- und Heimatschutzverordnung
+
+496.100
+
+Anhang 2
+(Art. 10)
+Liste der kantonal geschützten Pflanzen
+wissenschaftlich
+
+deutsch
+
+Anthericum liliago
+Asplenium adulterinum
+Asplenium cuneifolium
+Campanula thyrsoides
+Cortusa matthiolii
+Cyclamen purpurascens Mill.
+Daphne Mezereum L.
+Draba ladina
+Eriophorum spp.
+Gentiana asclepiadea
+Gentiana prostrata
+Helleborus viridis
+Leontopodium alpinum
+Lomatogonium carinthiacum
+Lychnis flos-jovis
+Menyanthes trifoliata
+Pinguicula L.
+Primula Auricula L.
+Narcissus, weisse Arten
+Pulsatilla montana Rchb.
+Ranunculus pygmaeus
+Saxifraga cernua
+Scilla bifolia
+Stipa, alle Arten
+Swertia perennis
+Trientalis europea
+
+Graslilien
+Braungrünstieliger Streifenfarn
+Keilblättriger Streifenfarn
+Straussblütige Glockenblume
+Mattioliprimel
+Hasenöhrli, Cyclamen
+Seidelbast
+Ladiner Hungerblümchen
+Wollgräser, alle Arten
+Schwalbenwurzenzian
+Niederliegender Enzian
+Grüne Nieswurz
+Edelweiss
+Saumnarbe
+Jupiters Lichtnelke
+Fieberklee
+Fettblatt, Fettkraut
+Aurikel
+Narzisse, weisse Arten
+Berg-Anemone (dunkelviolett)
+Zwerg-Hahnenfuss
+Arktischer Knöllchensteinbrech
+Zweiblättriger Blaustern
+Federgras
+Moorenzian
+Siebenstern
+
+Liste der kantonal geschützten Tiere
+wissenschaftlich
+
+deutsch
+
+Coenonympha tullia
+Erinaceidae
+Helix pomatia
+
+Grosses Wiesenvögelchen
+Igel
+Weinbergschnecke
+
+1.07.2011
+
+11
+
+496.100
+
+Kantonale Natur- und Heimatschutzverordnung
+
+Anhang 3
+(Art. 30 Abs. 2)
+
+Bussenliste bei Übertretungen der Pilzschutzbestimmungen
+1.
+2.
+
+3.
+4.
+5.
+
+12
+
+(Art. 12)
+Fr.
+200.–
+
+Pilzsammeln während der Schonzeit
+Nichteinhalten der Mengenbeschränkungen/zu viel gesammelte Pilze:
+1/2 kg
+50.–
+1 kg
+100.–
+2 kg
+200.–
+3 kg
+300.–
+4 kg
+400.–
+5 kg
+500.–
+Bei einer Überschreitung der Mengenbeschränkung um über 5 kg leiten die Ordnungsorgane das Strafverfahren vor Verwaltungsbehörden
+ein.
+Sammeln in Gruppen von mehr als 3 Personen
+je Person
+100.–
+Gebrauch von Rechen, Hacken und anderen Geräten
+200.–
+Mutwilliges Zerstören von Pilzen
+200.–
+
+1.07.2011
+
+Kantonale Natur- und Heimatschutzverordnung
+
+496.100
+
+Anhang 4
+(Art. 34)
+
+Mindestanforderungen für Formulare
+BUSSENFORMULARE
+Die Bussenformulare müssen mindestens folgende Angaben enthalten:
+a) Name, Vorname, Geburtsdatum und Wohnort der Täterin oder des Täters;
+b) Art, Zeit und Ort der Widerhandlung sowie die einschlägigen Ziffern
+der Bussenliste;
+c) den Bussenbetrag;
+d) den Hinweis, dass das Strafverfahren vor Verwaltungsbehörden
+durchgeführt wird, sofern die Busse nicht innert 30 Tagen bezahlt
+wird;
+e) die Dauer der Bedenkfrist;
+f) das Datum der Abgabe des Bussenformulars;
+g) die Unterschrift des Aufsichtsorgans.
+
+1.07.2011
+
+13
