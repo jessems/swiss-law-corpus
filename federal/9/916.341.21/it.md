@@ -4,8 +4,8 @@ sr: "916.341.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/481"
 title: "Ordinanza dell'UFAG del 23 settembre 1999 concernente la classificazione della qualità di animali macellati della specie suina"
 lang: "it"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20100601-it-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20110501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20110501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’UFAG
 concernente la valutazione di animali da macello
 della specie suina e l’impiego di apparecchi tecnici
 di classificazione della qualità
-del 23 settembre 1999 (Stato 1° giugno 2010)
+del 23 settembre 1999 (Stato 1° maggio 2011)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 6 dell’ordinanza del 7 dicembre 19981 sul bestiame da macello,
@@ -45,8 +45,7 @@ dell’ordinanza del 7 dicembre 1998 sul bestiame da macello.
 lati periodicamente dagli esperti dell’organizzazione incaricata.
 3 La procedura per la prima omologazione e il controllo di un apparecchio denomi-
 
-nato «AUTOFOM» o di un altro degli apparecchi di classificazione menzionati
-nell’allegato 2 è descritta nell’allegato 3.2
+nato «AUTOFOM» o di un altro degli apparecchi di classificazione menzionati nell’allegato 2 è descritta nell’allegato 3.2
 4 La procedura per l’iscrizione di un nuovo apparecchio di classificazione nell’alle-
 
 gato 1 o 2 è descritta nell’allegato 4.3
@@ -59,7 +58,7 @@ della qualità fino a quando non sia eliminato l’eventuale difetto.4
 RU 1999 3143
 1
 [RU 1999 111, 2000 401, 2001 314 2091 all. n. 18 2880, 2002 3495. RU 2003 5473 art.
-29]. Vedi ora l'O del 26 nov. 2003 (RS 916.341).
+29]. Vedi ora l’O del 26 nov. 2003 (RS 916.341).
 2
 Nuovo testo giusta il n. I dell’O dell’UFAG del 23 gen. 2002 (RU 2002 555).
 3
@@ -73,7 +72,7 @@ Nuovo testo giusta il n. I dell’O dell’UFAG del 23 gen. 2002 (RU 2002 555).
 
 Sezione 2: Entrata in vigore
 Art. 3
-La presente ordinanza entra in vigore il 1o gennaio 2000.
+La presente ordinanza entra in vigore il 1° gennaio 2000.
 
 2
 
@@ -114,10 +113,46 @@ di x1.
 
 La formula è valida per le carcasse di peso tra 50 e 120 kg.
 
-CSB-Ultra-Meater
+Fat-O-Meater II
 
 5
 
+1.
+
+La classificazione delle carcasse di suino è effettuata mediante l’impiego
+dell’apparecchio denominato «Fat-O-Meater II» (FOM II).
+
+2.
+
+L’apparecchio è munito di una sonda del diametro di 6 mm. La distanza operativa è compresa tra 0 e 125 mm. I valori di misurazione sono convertiti in
+risultati di stima del tenore di carne magra da un’unità centrale di elaborazione dei dati.
+
+3.
+
+Il tenore di carne magra della carcassa è calcolato secondo la seguente formula:
+ŷ = 58,6688 – 0,82809 x1 + 0,18306 x2
+laddove:
+ŷ = tenore stimato di carne magra (%) della carcassa,
+
+Aggiornato dai n. I delle O dell’UFAG del 21 gen. 2003 (RU 2003 338), del 1° giu. 2010
+(RU 2010 2795) e del 5 apr. 2011, in vigore dal 1° mag. 2011 (RU 2011 1413).
+
+3
+
+916.341.21
+
+Agricoltura
+
+x1 = spessore, in mm, del lardo dorsale (inclusa la cotenna), misurato a 7 cm
+lateralmente alla linea media della carcassa calda, appesa, al livello fra
+la penultima e la terzultima costola e
+x2 = spessore, in mm, del muscolo allo stesso tempo e nello stesso punto
+di x1.
+4.
+
+La formula è valida per le carcasse di peso tra 50 e 120 kg.
+
+CSB-Ultra-Meater
 1.
 
 La classificazione delle carcasse di suino è effettuata mediante l’impiego
@@ -137,18 +172,9 @@ laddove:
 x1 = spessore, in mm, del lardo dorsale (inclusa la cotenna), misurato a 7 cm
 lateralmente alla linea media della carcassa calda, appesa, al livello fra
 la penultima e la terzultima costola e
-
-Aggiornato dal n. I delle O dell’UFAG del 21 gen. 2003 (RU 2003 338) e del 1° giu.
-2010, in vigore dal 1° giu. 2010 (RU 2010 2795).
-
-3
-
-916.341.21
-
-Agricoltura
-
 x2 = spessore, in mm, del muscolo allo stesso tempo e nello stesso punto
 di x1.
+
 4.
 
 La formula è valida per le carcasse di peso tra 50 e 120 kg.
@@ -157,9 +183,8 @@ Procedura per la misurazione di due punti sulla carcassa
 1.
 
 La classificazione delle carcasse di suino è effettuata mediante l’impiego
-dell’apparecchio «calibro a corsoio» o «calibro» secondo il metodo
-denominato «Zwei-Punkte-Messverfahren» (ZP), sempre che vengano
-macellate annualmente meno di 1000 unità di macellazione suine.
+dell’apparecchio «calibro a corsoio» o «calibro» secondo il metodo denominato «Zwei-Punkte-Messverfahren» (ZP), sempre che vengano macellate
+annualmente meno di 1000 unità di macellazione suine.
 
 2.
 
@@ -167,28 +192,37 @@ Il tenore di carne magra della carcassa è calcolato secondo la seguente formula
 ŷ = 49,7 – 0,56 x1 + 0,22 x2
 laddove:
 ŷ = tenore stimato di carne magra (%) della carcassa,
-x1 = spessore, in mm, del lardo dorsale (inclusa la cotenna), misurato sulla
-fenditura nella parte più stretta che ricopre il Musculus glutaeus
-medius della carcassa calda, appesa e
-x2 = spessore, in mm, del muscolo lombare, misurato sulla fenditura corrispondente alla distanza più piccola tra la parte anteriore (craniale) del
-Musculus glutaeus medius e il bordo superiore (dorsale) del canale
-vertebrale della carcassa calda, appesa.
-
-3.
 
 4
-
-La formula è valida per le carcasse di peso da 70 a 130 kg.
 
 Valutazione di animali da macello della specie suina
 e impiego di apparecchi tecnici di classificazione della qualità
 
 916.341.21
 
+x1 = spessore, in mm, del lardo dorsale (inclusa la cotenna), misurato sulla
+fenditura nella parte più stretta che ricopre il Musculus glutaeus
+medius della carcassa calda, appesa e
+x2 = spessore, in mm, del muscolo lombare, misurato sulla fenditura corrispondente alla distanza più piccola tra la parte anteriore (craniale) del
+Musculus glutaeus medius e il bordo superiore (dorsale) del canale
+vertebrale della carcassa calda, appesa.
+3.
+
+La formula è valida per le carcasse di peso da 70 a 130 kg.
+
+5
+
+916.341.21
+
+Agricoltura
+
 Allegato 2
 (art. 1 cpv. 3)
 
 AUTOFOM
+
+6
+
 1.
 
 La classificazione delle carcasse di suino è effettuata mediante l’impiego
@@ -219,11 +253,10 @@ in base a 127 diversi punti di misurazione.
 
 La formula è valida per le carcasse di peso da 50 a 120 kg.
 
-5
-
 916.341.21
 
-Agricoltura
+Valutazione di animali da macello della specie suina
+e impiego di apparecchi tecnici di classificazione della qualità
 
 Allegato 36
 (art. 2 cpv. 3)
@@ -241,8 +274,8 @@ l’apparecchio di riferimento scanner a ultrasuoni Logiq 200 Pro.
 
 Il collaudo tecnico consiste nella verifica dell’installazione (misurazione della distanza, distanza fra i trasportatori, velocità di trasporto) nonché in una
 verifica del sistema (hardware e software), procedendo come previsto dai
-documenti (CD di verifica, ecc.) della Stazione federale di ricerche sulla carne (BAFF) di Kulmbach, Germania. I risultati vanno elencati in un
-verbale, nel quale vanno anche descritti i documenti BAFF di riferimento.
+documenti (CD di verifica, ecc.) della Stazione federale di ricerche sulla carne (BAFF) di Kulmbach, Germania. I risultati vanno elencati in un verbale,
+nel quale vanno anche descritti i documenti BAFF di riferimento.
 
 3.
 
@@ -308,21 +341,20 @@ castrati e femmine in ugual numero.
 
 6
 
-6
-
 La misurazione con l’ausilio dello scanner a ultrasuoni Logiq 200 Pro
 avviene al momento della consueta classificazione e pesatura circa un’ora
 dopo l’abbattimento dell’animale. Dopo la pesatura le mezzene vengono
 appese e misurate. Si misura:
 
 Introdotto dal n. II dell’O dell’UFAG del 23 gen. 2002 (RU 2002 555). Nuovo testo
-giusta il n. I dell'O dell’UFAG del 18 mag. 2009, in vigore dal 18 mag. 2009 (RU 2009
+giusta il n. I dell’O dell’UFAG del 18 mag. 2009, in vigore dal 18 mag. 2009 (RU 2009
 2601).
 
-Valutazione di animali da macello della specie suina
-e impiego di apparecchi tecnici di classificazione della qualità
+7
 
 916.341.21
+
+Agricoltura
 
 x1 = spessore, in mm, del lardo dorsale (inclusa la cotenna), misurato a 7 cm
 lateralmente alla linea media della carcassa calda, al livello fra la penultima
@@ -341,20 +373,23 @@ Differenza media tra l’apparecchio di classificazione e lo scanner a ultrasuon
 Variazione delle singole differenze tra l’apparecchio di classificazione e lo
 scanner a ultrasuoni Logiq 200 Pro: <2,5%
 
+8
+
 6.
 
 L’organizzazione incaricata sottopone all’Ufficio federale dell’agricoltura
-(Ufficio federale) i risultati del collaudo tecnico e della comparazione dei valori di misurazione. All’Ufficio federale spetta la decisione, per iscritto, relativa alla prima omologazione e legata a un determinato luogo dell’apparecchio di classificazione.
+(Ufficio federale) i risultati del collaudo tecnico e della comparazione dei
+valori di misurazione. All’Ufficio federale spetta la decisione, per iscritto,
+relativa alla prima omologazione e legata a un determinato luogo dell’apparecchio di classificazione.
 
 7.
 
 È vietato apportare modifiche tecniche o spostare un apparecchio di classificazione omologato.
 
-7
+Valutazione di animali da macello della specie suina
+e impiego di apparecchi tecnici di classificazione della qualità
 
 916.341.21
-
-Agricoltura
 
 Allegato 47
 (art. 2 cpv. 4)
@@ -363,8 +398,6 @@ Procedura per l’iscrizione di un nuovo apparecchio
 di classificazione nell’allegato 1 o 2
 
 7
-
-8
 
 1.
 
@@ -383,3 +416,11 @@ L’organizzazione incaricata sottopone all’Ufficio federale tutta la document
 classificazione.
 
 Introdotto dal n. II dell’O dell’UFAG del 23 gen. 2002 (RU 2002 555).
+
+9
+
+916.341.21
+
+10
+
+Agricoltura

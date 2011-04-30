@@ -4,8 +4,8 @@ sr: "916.341.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/481"
 title: "Verordnung des BLW vom 23. September 1999 über die Qualitätseinstufung von geschlachteten Tieren der Schweinegattung"
 lang: "de"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20100601-de-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20110501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20110501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über die Einschätzung von Tieren der Schweinegattung
 sowie die Verwendung von technischen Geräten
 zur Qualitätseinstufung
-vom 23. September 1999 (Stand am 1. Juni 2010)
+vom 23. September 1999 (Stand am 1. Mai 2011)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 6 der Schlachtviehverordnung vom 7. Dezember 19981,
@@ -52,6 +52,7 @@ richtet sich nach Anhang 3.2
 hang 1 oder 2 richtet sich nach Anhang 4.3
 
 AS 1999 3143
+1
 [AS 1999 111, 2000 401, 2001 314 2091 Anhang Ziff. 18 2880, 2002 3495.
 AS 2003 5473 Art. 29]. Siehe heute: die Schlachtviehverordnung vom 26. Nov. 2003
 (SR 916.341).
@@ -59,7 +60,6 @@ AS 2003 5473 Art. 29]. Siehe heute: die Schlachtviehverordnung vom 26. Nov. 2003
 Fassung gemäss Ziff. I der V des BLW vom 23. Jan. 2002 (AS 2002 555).
 3
 Fassung gemäss Ziff. I der V des BLW vom 23. Jan. 2002 (AS 2002 555).
-1
 
 1
 
@@ -115,10 +115,45 @@ gemessen.
 
 Die Formel gilt für Schlachtkörper von 50 bis 120 kg.
 
-CSB-Ultra-Meater
+Fat-O-Meater II
 
 5
 
+1.
+
+Die Einstufung von Schweineschlachtkörpern erfolgt mit dem Gerät «Fat-OMeater II» (FOM II).
+
+2.
+
+Die Messpistole hat einen Sondendurchmesser von 6 mm. Der Messbereich
+liegt zwischen 0 und 125 mm. Die Messwerte werden über einen Zentralrechner in Schätzwerte für den Magerfleischanteil umgesetzt.
+
+3.
+
+Der Magerfleischanteil des Schlachtkörpers wird anhand folgender Formel
+berechnet:
+
+Bereinigt durch Ziff. I der V des BLW vom 21. Jan. 2003 (AS 2003 338), vom 1. Juni
+2010 (AS 2010 2795) und vom 5. April 2011, in Kraft seit 1. Mai 2011 (AS 2011 1413).
+
+3
+
+916.341.21
+
+Landwirtschaft
+
+ŷ = 58,6688 – 0,82809 x1 + 0,18306 x2
+dabei sind:
+ŷ = der geschätzte Magerfleischanteil (%) des Schlachtkörpers,
+x1 = Rückenspeckdicke (einschliesslich Schwarte) in mm, an der hängenden,
+warmen Schlachthälfte, 7 cm seitlich der Mittellinie des Schlachtkörpers zwischen der zweit- und drittletzen Rippe und
+x2 = Muskeldicke in mm, gleichzeitig und an der gleichen Stelle wie x1
+gemessen.
+4.
+
+Die Formel gilt für Schlachtkörper von 50 bis 120 kg.
+
+CSB-Ultra-Meater
 1.
 
 Die Einstufung von Schweineschlachtkörpern erfolgt mit dem Gerät «CSBUltra-Meater» im Ultraschall-B-Scan-Verfahren.
@@ -140,19 +175,14 @@ warmen Schlachthälfte, 7 cm seitlich der Mittellinie des Schlachtkörpers zwisc
 x2 = Muskeldicke in mm, gleichzeitig und an der gleichen Stelle wie x1
 gemessen.
 
-Bereinigt durch Ziff. I der V des BLW vom 21. Jan. 2003 (AS 2003 338) und vom
-1. Juni 2010, in Kraft seit 1. Juni 2010 (AS 2010 2795).
-
-3
-
-916.341.21
 4.
-
-Landwirtschaft
 
 Die Formel gilt für Schlachtkörper von 50 bis 120 kg.
 
 Zwei-Punkte-Messverfahren
+
+4
+
 1.
 
 Die Einstufung von Schweineschlachtkörpern erfolgt mit den Geräten
@@ -163,6 +193,12 @@ Die Einstufung von Schweineschlachtkörpern erfolgt mit den Geräten
 
 Der Magerfleischanteil des Schlachtkörpers wird anhand folgender Formel
 berechnet:
+
+Einschätzung von Tieren der Schweinegattung sowie
+die Verwendung von technischen Geräten zur Qualitätseinstufung
+
+916.341.21
+
 ŷ = 49.7 – 0,56 x1 + 0,22 x2
 dabei sind:
 ŷ = der geschätzte Magerfleischanteil (%) des Schlachtkörpers,
@@ -172,17 +208,15 @@ x2 = Stärke des Lendenmuskels in mm, gemessen an der hängenden,
 warmen Schlachthälfte auf der Spaltfläche des Schlachtkörpers als
 kürzeste Verbindung des vorderen (cranialen) Endes des Musculus
 glutaeus medius zur oberen (dorsalen) Kante des Wirbelkanals.
-
 3.
-
-4
 
 Die Formel gilt für Schlachtkörper von 70 bis 130 kg.
 
-Einschätzung von Tieren der Schweinegattung sowie
-die Verwendung von technischen Geräten zur Qualitätseinstufung
+5
 
 916.341.21
+
+Landwirtschaft
 
 Anhang 2
 (Art. 1 Abs. 3)
@@ -217,13 +251,14 @@ Grundlage von 127 einzelnen Messstellen.
 
 5.
 
-Die Formel gilt für Schlachtkörper von 50 bis 120 kg.
+6
 
-5
+Die Formel gilt für Schlachtkörper von 50 bis 120 kg.
 
 916.341.21
 
-Landwirtschaft
+Einschätzung von Tieren der Schweinegattung sowie
+die Verwendung von technischen Geräten zur Qualitätseinstufung
 
 Anhang 36
 (Art. 2 Abs. 3)
@@ -305,16 +340,15 @@ x2 = die Muskeldicke in mm, gleichzeitig und an der gleichen Stelle wie x1.
 
 6
 
-6
-
 Eingefügt durch Ziff. II der V des BLW vom 23. Jan. 2002 (AS 2002 555). Bereinigt
 gemäss Ziff. I der V des BLW vom 18. Mai 2009, in Kraft seit 18. Mai 2009
 (AS 2009 2601).
 
-Einschätzung von Tieren der Schweinegattung sowie
-die Verwendung von technischen Geräten zur Qualitätseinstufung
+7
 
 916.341.21
+
+Landwirtschaft
 
 Jede Schlachthälfte wird zweimal gemessen. Bei Abweichungen von mehr
 als 1 mm muss die Messung wiederholt werden. Diese Werte werden in die
@@ -328,6 +362,8 @@ Mittlere Abweichung vom Klassifizierungsgerät zum Ultraschallscanner
 Logiq 200 Pro: <0,5 %
 Streuung der Einzelabweichungen vom Klassifizierungsgerät zum Ultraschallscanner Logiq 200 Pro: <2,5 %
 
+8
+
 6.
 
 Die beauftragte Organisation unterbreitet dem Bundesamt für Landwirtschaft (Bundesamt) die Ergebnisse der technischen Abnahme und des
@@ -337,11 +373,10 @@ Messwertvergleichs. Das Bundesamt entscheidet schriftlich über die standortgebu
 
 Am zugelassenen Klassifizierungsgerät dürfen keine technischen Änderungen und keine Verschiebung des Standorts vorgenommen werden.
 
-7
-
 916.341.21
 
-Landwirtschaft
+Einschätzung von Tieren der Schweinegattung sowie
+die Verwendung von technischen Geräten zur Qualitätseinstufung
 
 Anhang 47
 (Art. 2 Abs. 4)
@@ -350,8 +385,6 @@ Verfahren für die Aufnahme eines neuen Klassifizierungsgeräts
 in den Anhang 1 oder 2
 
 7
-
-8
 
 1.
 
@@ -370,3 +403,11 @@ einen eigenen technischen Gerätetest vorsieht, ist dieser anzuwenden.
 Die beauftragte Organisation unterbreitet dem Bundesamt sachdienliche Unterlagen (Gerätebeschrieb, Arbeitsanleitung, Länderzulassungen, soweit vorhanden) sowie die Ergebnisse der technischen Abnahme und des Messwertvergleichs für ein neu zu bezeichnendes Klassifizierungsgerät.
 
 Eingefügt durch Ziff. II der V des BLW vom 23. Jan. 2002 (AS 2002 555).
+
+9
+
+916.341.21
+
+10
+
+Landwirtschaft
