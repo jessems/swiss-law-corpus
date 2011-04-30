@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "153.13"
-title: "Verordnung über den Schwangerschafts-, Mutterschafts-, Vaterschafts- und Adoptionsurlaub"
+title: "Verordnung über den Elternurlaub"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/11900/de"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/192287/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3039"
 format: "pdf"
 ---
@@ -14,250 +14,262 @@ format: "pdf"
 153.13
 
 Verordnung
-über den Schwangerschafts-, Mutterschafts-,
-Vaterschafts- und Adoptionsurlaub
-Vom 13. Mai 1997
-GS 32.816
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 66 des
-Dekrets vom 17. Mai 19791 zum Beamtengesetz, beschliesst:
+über den Elternurlaub
+Vom 11. Januar 2011 (Stand 1. Mai 2011)
+
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 32 Abs. 2 Bst. b und c des Gesetzes vom 25. September 19971)
+über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons
+(Personalgesetz),
+beschliesst:
+§ 1
 Geltungsbereich
-§ 12
 1
 Diese Verordnung gilt für alle Mitarbeiterinnen und Mitarbeiter, die in einem
-Arbeitsverhältnis gemäss § 1 des Personalgesetzes 3 stehen. Mit Ausnahme
-von § 8 gilt sie auch für nebenamtliche Richterinnen und Richter.
+Arbeitsverhältnis gemäss § 1 des Personalgesetzes stehen. Mit Ausnahme von
+§ 11 und § 13 gilt sie auch für nebenamtliche Richterinnen und Richter.
 2
-Mit Ausnahme von § 8 gilt diese Verordnung nur, wenn die Tätigkeit oder das
-Arbeitsverhältnis bis zum Antritt des Urlaubs mehr als 3 Monate gedauert hat.
-
-A.
-
-Schwangerschaft und Schwangerschaftsurlaub
-
-§2
+Mit Ausnahme von § 11 und § 13 gilt diese Verordnung nur, wenn die Tätigkeit oder das Arbeitsverhältnis bis zum Antritt des Urlaubs mehr als 3 Monate
+gedauert hat.
+3
+Dauerte das Anstellungsverhältnis bis zum Antritt des Mutterschaftsurlaubs
+weniger als 3 Monate oder wurde für weniger als 3 Monate eingegangen, so
+finden die Leistungsvoraussetzungen des Bundesgesetzes vom 25. September
+19522) über den Erwerbsersatz für Dienstleistende und bei Mutterschaft Anwendung.
+§ 2
+Mutterschaft
+1
+Mutterschaft umfasst Schwangerschaft und Niederkunft sowie die nachfolgende Erholungszeit der Mutter.
+§ 3
 Arbeitsentlastung
 1
-Die Mitarbeiterin darf ab ihrem sechsten Schwangerschaftsmonat und während der Zeit des Stillens nicht zu Überzeitarbeit verpflichtet werden.
+Die Mitarbeiterin darf ab ihrem 6. Schwangerschaftsmonat und während der
+Zeit des Stillens nicht zu Überzeitarbeit verpflichtet werden.
 2
-Auf Gesuch hin ist der Mitarbeiterin ab ihrem sechsten Schwangerschaftsmonat, unter entsprechender Kürzung des Lohnanspruches, eine Reduktion
-ihres Arbeitspensums oder unbezahlten Urlaub zu gewähren. Auf die betrieblichen Erfordernisse ist dabei Rücksicht zu nehmen.
-3
-In begründeten Fällen kann die Mitarbeiterin die Leistung von Nachtdienst
-ablehnen.
-§3
-Informationspflicht
-Die Mitarbeiterin ist verpflichtet, ihre Schwangerschaft bis spätestens vier
-Monate vor dem voraussichtlichen Geburtstermin der vorgesetzten Stelle
-anzuzeigen. Über den voraussichtlichen Geburtstermin ist ein Arztzeugnis
-vorzulegen.
-1
-2
-3
+Auf Gesuch hin ist der Mitarbeiterin ab ihrem 6. Schwangerschaftsmonat, unter entsprechender Kürzung des Lohnanspruches, eine Reduktion ihres
+Arbeitspensums oder unbezahlten Urlaub zu gewähren. Auf die betrieblichen
+Erfordernisse ist dabei Rücksicht zu nehmen.
+1) SGS 150
+2) SR 834.1
 
-GS 27.71, SGS 150.1
-Fassung vom 10. Mai 2005 (GS 35.534), in Kraft seit 1. Juli 2005.
-GS 32.1008, SGS 150
+* Änderungstabellen am Schluss des Erlasses
 
-75 - 1.9.2005
+GS 37.0370
 
 2
 
 153.13
 
-Schwangerschaftsurlaub
-§ 41
-1
-Auf die Geburt hin wird der Mitarbeiterin unter Vorbehalt von Absatz 2 ein
-bezahlter Schwangerschaftsurlaub von insgesamt 16 Wochen gewährt.
-1bis
-Dieser beginnt frühestens 2 Wochen vor der voraussichtlichen Niederkunft.
-Die Arbeit kann frühestens 8 Wochen nach der Niederkunft wieder aufgenommen werden.
-2
-Wird das Arbeitsverhältnis auf Wunsch der Mitarbeiterin nach der Geburt
-nicht für mindestens 3 Monate fortgesetzt, wird ein Urlaub von insgesamt 14
-Wochen gewährt. Dieser beginnt am Tag der Niederkunft.
 3
-Verzichtet die Mitarbeiterin auf einen Schwangerschaftsurlaub vor der Geburt, wird eine gesundheitsbedingte Absenz in den letzten zwei Wochen vor
-dem voraussichtlichen Geburtstermin an den Schwangerschaftsurlaub angerechnet.
+
+In begründeten Fällen kann die Mitarbeiterin die Leistung von Nachtdienst ablehnen.
+§ 4
+Informationspflicht
+1
+Die Mitarbeiterin ist verpflichtet, ihre Schwangerschaft bis spätestens 4 Monate vor dem voraussichtlichen Geburtstermin der vorgesetzten Stelle anzuzeigen.
+2
+Über den voraussichtlichen Geburtstermin ist ein Arztzeugnis vorzulegen.
+§ 5
+Bezahlter Mutterschaftsurlaub
+1
+Ab der Geburt hat die Mitarbeiterin unter Vorbehalt von Abs. 2 Anspruch auf
+einen bezahlten Mutterschaftsurlaub von insgesamt 16 Wochen.
+2
+Wird das Arbeitsverhältnis auf Wunsch der Mitarbeiterin nach Beendigung
+des bezahlten bzw. unbezahlten Mutterschaftsurlaubs nicht für mindestens
+3 Monate fortgesetzt, wird ab Geburt ein Urlaub von insgesamt 14 Wochen
+gewährt.
+3
+Der Anspruch auf bezahlten Mutterschaftsurlaub entsteht:
+a.
+wenn das Kind lebensfähig geboren wird; oder
+b.
+wenn die Schwangerschaft mindestens 23 Wochen gedauert hat.
 4
-Krankheit oder Unfall nach Antritt des Schwangerschaftsurlaubs zieht keine
-Verlängerung des Urlaubs nach sich.
-§5
+Die Arbeit kann frühestens 8 Wochen nach der Niederkunft wieder aufgenommen werden.
+§ 6
 Lohnanspruch
 1
-Hat die Schwangerschaft bei Arbeitsantritt noch nicht bestanden, hat die
-Mitarbeiterin während des Schwangerschaftsurlaubs einen Lohnanspruch von
-100% des nach § 6 berechneten Lohnes.
+Hat die Schwangerschaft bei Arbeitsantritt noch nicht bestanden, hat die Mitarbeiterin während des bezahlten Mutterschaftsurlaubs einen Lohnanspruch
+von 100 % des nach § 7 berechneten Lohnes.
 2
-Hat die Schwangerschaft bei Arbeitsantritt schon bestanden, hat die Mitarbeiterin Anspruch auf 80% des nach § 6 berechneten Lohnes.2
+Hat die Schwangerschaft bei Arbeitsantritt schon bestanden, hat die Mitarbeiterin Anspruch auf 80 % des nach § 7 berechneten Lohnes.
 3
-Wird das Arbeitsverhältnis auf Wunsch der Mitarbeiterin nach der Geburt
-nicht für mindestens 3 Monate fortgesetzt, hat sie einen Anspruch auf 80%
-des nach § 6 berechneten Lohnes.3
-3bis
-Wird der Beschäftigungsgrad auf Wunsch der Mitarbeiterin auf einen Zeitpunkt innerhalb von 3 Monaten nach Beendigung des Schwangerschafts- oder
-Mutterschaftsurlaubs reduziert, besteht ein Lohnanspruch von 80% des nach
-§ 6 berechneten Lohnes, mindestens aber in Höhe des Lohnes nach Reduktion
-des Beschäftigungsgrades.4
-§6
+Wird das Arbeitsverhältnis auf Wunsch der Mitarbeiterin nach Beendigung
+des bezahlten bzw. unbezahlten Mutterschaftsurlaubs nicht für mindestens
+3 Monate fortgesetzt, hat sie einen Anspruch auf 80 % des nach § 7 berechneten Lohnes.
+4
+Wird der Beschäftigungsgrad auf Wunsch der Mitarbeiterin auf einen Zeitpunkt innerhalb von 3 Monaten nach Beendigung des bezahlten bzw. unbezahlten Mutterschaftsurlaubs reduziert, besteht ein Lohnanspruch von 80 %
+des nach § 7 berechneten Lohnes, mindestens aber in Höhe des Lohnes nach
+Reduktion des Beschäftigungsgrades.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0370
+
+3
+
+153.13
+
+§ 7
 Berechnung und Ausrichtung des Lohnes
 1
-Nach Antritt des Schwangerschaftsurlaubs wird der Mitarbeiterin der Lohn in
-Form einer Lohnfortzahlung ausgerichtet.
+Nach Antritt des bezahlten Mutterschaftsurlaubs wird der Mitarbeiterin der
+vertraglich vereinbarte Lohn zuzüglich allfälliger Sozialzulagen in Form einer
+Lohnfortzahlung ausgerichtet.
 2
-Der Monatslohn umfasst den vor Antritt des Schwangerschaftsurlaubs
-bezogenen Monatsgrundlohn zuzüglich Sozialzulagen. 5
-3
-Bei wechselnden Beschäftigungsgraden vor Antritt des Schwangerschaftsurlaubs ist der Durchschnitt der 6 vor Antritt des Schwangerschaftsurlaubs
-1
-2
-3
-4
-5
-
-Fassung vom 10. Mai 2005 (GS 35.534), in Kraft seit 1. Juli 2005.
-Fassung vom 10. Mai 2005 (GS 35.534), in Kraft seit 1. Juli 2005.
-Fassung vom 10. Mai 2005 (GS 35.534), in Kraft seit 1. Juli 2005.
-Ergänzung vom 10. Mai 2005 (GS 35.534), in Kraft seit 1. Juli 2005.
-Fassung vom 10. Mai 2005 (GS 35.534), in Kraft seit 1. Juli 2005.
-
-3
-
-153.13
-
-bezogenen Monatslöhnen massgebend. 1
-4
-...2
-§ 6a 3
+Bei wechselnden Beschäftigungsgraden vor Antritt des bezahlten Mutterschaftsurlaubs ist der Durchschnitt der 6 vor Antritt des bezahlten Mutterschaftsurlaubs bezogenen Monatslöhne massgebend.
+§ 8
 Abtretung Leistungen Dritter
-Während der Dauer der Lohnfortzahlung fällt die Erwerbsausfallentschädigung
-an den Arbeitgeber.
-
-B.
-
-Mutterschaftsurlaub
-
-Mutterschaftsurlaub
-§7
+1
+Während der Dauer der Lohnfortzahlung fällt die Erwerbsausfallentschädigung an den Arbeitgeber.
+§ 9
+Unbezahlter Mutterschaftsurlaub
 1
 Auf Gesuch hin wird der Mitarbeiterin ein unbezahlter Mutterschaftsurlaub
-gewährt, der höchstens bis zu einem Jahr nach der Niederkunft dauert. Das
-Gesuch ist bei der vorgesetzten Stelle schriftlich bis zum Antritt des Schwangerschaftsurlaubs zu stellen. In begründeten Fällen kann das Gesuch zu
-einem späteren Zeitpunkt erfolgen.
+gewährt, der höchstens bis zu 1 Jahr nach der Niederkunft dauert.
 2
-Der Urlaub kann ganz oder teilweise bezogen werden. Die Aufspaltung des
-Urlaubs in zeitlich getrennte Teilabschnitte ist im Rahmen der betrieblichen
-Gegebenheiten möglich.
+Das Gesuch ist bei der vorgesetzten Stelle schriftlich bis zum Antritt des bezahlten Mutterschaftsurlaubs zu stellen. In begründeten Fällen kann das Gesuch zu einem späteren Zeitpunkt erfolgen.
 3
-Nach Ablauf des Mutterschaftsurlaubs erhält die Mitarbeiterin im Rahmen der
-betrieblichen Möglichkeiten die gleiche oder eine ähnliche Funktion zugewiesen.
-4
-Die Bestimmungen über die Änderung des Amtsauftrages bleiben vorbehalten.
-
-C.
-
-Vaterschaftsurlaub
-
-§ 84
+Der Urlaub kann ganz oder teilweise bezogen werden. Die Aufspaltung des
+Urlaubs in zeitlich getrennte Teilabschnitte ist im Rahmen der betrieblichen Gegebenheiten möglich.
+§ 10
+Weiterbeschäftigung
+1
+Nach Beendigung des bezahlten Mutterschaftsurlaubes hat die Mitarbeiterin
+Anspruch auf ihre bisherige Stelle im bisherigen Umfang.
+2
+Nach Ablauf des unbezahlten Mutterschaftsurlaubs erhält die Mitarbeiterin im
+Rahmen der betrieblichen Möglichkeiten die gleiche oder eine ähnliche Funktion zugewiesen.
+3
+Es besteht kein Anspruch auf Weiterbeschäftigung nach Reduktion des Beschäftigungsgrades; eine Weiterbeschäftigung erfolgt im Rahmen der betrieblichen Möglichkeiten.
+§ 11
 Bezahlter Vaterschaftsurlaub
 1
-Bei der Geburt eines eigenen Kindes, wird dem Vater ein bezahlter Urlaub
-von 5 Tagen gewährt.
+Bei der Geburt eines eigenen Kindes wird dem Vater ein bezahlter Urlaub von
+5 Tagen gewährt.
 2
-Der Urlaub ist innerhalb von 3 Monaten ab dem Tag der Geburt des Kindes
-zu beziehen.
+Bei einer Mehrlingsgeburt besteht ebenfalls nur ein Anspruch auf 5 Tage bezahlten Urlaubs.
 3
+Der Urlaub ist innerhalb von 3 Monaten ab dem Tag der Geburt zu beziehen.
+4
 Die Urlaubstage können aneinander oder einzeln bezogen werden.
-§ 8a 5
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0370
+
+4
+
+153.13
+
+§ 12
 Unbezahlter Vaterschaftsurlaub
 1
-Auf Gesuch hin ist dem Vater während des ersten Lebensjahres seines
-
-4
-
-153.13
-
-Kinds ein unbezahlter Urlaub von bis zu 12 Wochen Dauer zu gewähren. Das
-Gesuch ist schriftlich bis zwei Monate vor Antritt des beabsichtigten Urlaubsbezugs bei der vorgesetzten Stelle einzureichen.
+Auf Gesuch hin ist dem Vater während des 1. Lebensjahres seines Kindes
+ein unbezahlter Urlaub von bis zu 12 Wochen Dauer zu gewähren.
 2
-Der Urlaub kann ganz oder teilweise bezogen werden. Die Aufspaltung des
-Urlaubs in zeitlich getrennte Teilabschnitte ist im Rahmen der betrieblichen
-Gegebenheiten möglich.
-
-D.
-
-Adoptionsurlaub
-
-Adoptionsurlaub
-§9
-1
-Mitarbeiterinnen und Mitarbeiter, die ein Kind adoptieren, haben Anspruch auf
-unbezahlten Urlaub von bis zu 12 Wochen Dauer, sofern das Adoptivkind
-bisher nicht in ihrem Haushalt lebte und nicht älter als 6 Jahre ist. Der Antrag
-ist schriftlich bei der vorgesetzten Stelle einzureichen.
-2
-Der Urlaub kann ganz oder teilweise bezogen werden.Die Aufspaltung des
-Urlaubs in zeitlich getrennte Teilabschnitte ist im Rahmen der betrieblichen
-Gegebenheiten möglich.
-
-Verschiedene Bestimmungen
-
-E.
-
-Arbeitsunfähigkeit während des SchwangerschaftsMutterschafts-, Vaterschafts- oder Adoptionsurlaubes
-1
-Die Verordnung vom 27. Juni 20001 über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls gilt
-nur ausserhalb des Schwangerschaftsurlaubs und des unbezahlten Mutterschaftsurlaubs. Ebenso gilt sie nur ausserhalb des Vaterschafts- bzw. Adoptionsurlaubs.2
-2
-Der Schwangerschaftsurlaub wird nicht an die Dauer der Lohnfortzahlung bei
-Krankheit oder Unfall angerechnet.
-§ 10
-
-§ 10a 3
-Übergangsbestimmungen
-1
-Die Bestimmungen von §§ 4 bis 6 gelten für alle Mitarbeiterinnen, die den
-Schwangerschaftsurlaub nach dem 30. Juni 2005 antreten.
-2
-Die Bestimmung von § 8 gilt für Mitarbeiter, deren Kind nach dem 30. Juni
-2005 geboren wird.
-§ 11
-
-1
-2
+Das Gesuch ist schriftlich bis 2 Monate vor Antritt des beabsichtigten Urlaubsbezugs bei der vorgesetzten Stelle einzureichen.
 3
+Bei einer Mehrlingsgeburt besteht ebenfalls nur ein Anspruch auf 12 Wochen
+unbezahlten Urlaubs.
 4
+Der Urlaub kann ganz oder teilweise bezogen werden.
 5
-
-Ergänzung vom 18. März 2003 (GS 34.881), in Kraft seit 1. April 2003.
-Aufgehoben am 10. Mai 2005 (GS 35.534), mit Wirkung ab 1. Juli 2005.
-Ergänzung vom 10. Mai 2005 (GS 35.534), in Kraft seit 1. Juli 2005.
-Fassung vom 10. Mai 2005 (GS 35.534), in Kraft seit 1. Juli 2005.
-Ergänzung vom 10. Mai 2005 (GS 35.534), in Kraft seit 1. Juli 2005.
-
-75 - 1.9.2005
-
+Die Aufspaltung des Urlaubs in zeitlich getrennte Teilabschnitte ist im Rahmen der betrieblichen Gegebenheiten möglich.
+§ 13
+Adoptionsurlaub
 1
+Bei Aufnahme eines Kindes im Hinblick auf eine spätere Adoption haben Mitarbeiterinnen und Mitarbeiter Anspruch auf bezahlten Urlaub von 8 Wochen,
+sofern das Kind bisher nicht im selben Haushalt lebte und nicht älter als 6 Jah re ist.
 2
+Im Falle einer Adoption, bei der das Kind vor der Adoption nicht bei den Adoptiveltern gelebt hat, gilt für die Adoptiveltern der Abs. 1 analog.
 3
-
+Arbeiten beide Elternteile beim Kanton Basel-Landschaft, so besteht insgesamt nur ein Anspruch auf bezahlten Urlaub im Umfang von 8 Wochen.
+4
+Die Eltern können diesen nach eigenem Ermessen unter sich aufteilen.
+§ 14
+Arbeitsunfähigkeit während des Elternurlaubs
+1
+Krankheit oder Unfall nach Antritt des Elternurlaubs zieht keine Verlängerung
+des Urlaubs nach sich.
+2
+Der bezahlte Mutterschaftsurlaub wird nicht an die Dauer der Lohnfortzahlung
+bei Krankheit oder Unfall angerechnet.
+§ 15
+Änderung bisherigen Rechts
+1
+Die Verordnung vom 24. März 20091) über die Vergütung während der Ausbildung wird wie folgt geändert: ...2)
+§ 16
 Aufhebung bisherigen Rechts
+1
+Die Verordnung vom 13. Mai 1997 3) über den Schwangerschafts-, Mutterschafts-, Vaterschafts- und Adoptionsurlaub wird aufgehoben.
+§ 17
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Mai 2011 in Kraft.
+1) GS 36.1044, SGS 155.11
+2) GS 37.373
+3) GS 32.816
 
-GS 33.1289, SGS 153.12
-Fassung vom 10. Mai 2005 (GS 35.534), in Kraft seit 1. Juli 2005.
-Ergänzung vom 10. Mai 2005 (GS 35.534), in Kraft seit 1. Juli 2005.
+* Änderungstabellen am Schluss des Erlasses
 
-5
+GS 37.0370
 
 153.13
 
-Die Regierungsratsverordnung vom 23. Dezember 19861 über Schwangerschafts- und Mutterschaftsurlaub wird aufgehoben.
-Inkrafttreten
-§ 12
-Diese Verordnung tritt am 1. Juli 1997 in Kraft.
+5
 
-1
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-GS 29.382, SGS 153.13
+Inkraft seit
 
-75 - 1.9.2005
+Element
+
+Wirkung
+
+Publiziert mit
+
+11.01.2011
+
+01.05.2011
+
+Erlass
+
+Erstfassung
+
+GS 37.0370
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0370
+
+153.13
+
+6
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+11.01.2011
+
+01.05.2011
+
+Erstfassung
+
+GS 37.0370
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0370
