@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/127080/fr"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/127085/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -128,8 +128,10 @@ Directeur ou directrice
 
 ci pour autant que le pouvoir de décision n'ait pas été délégué au Secrétariat général, à un office ou à une
 autre unité administrative par la législation ou par le règlement de la Direction.
-2 Il ou elle édicte le règlement de la Direction et règle les détails de l'organisation de celle-ci, en particulier
+2 Il ou elle édicte une ordonnance de Direction et un règlement, dans le cadre des dispositions de l'article
 
+21, alinéa 2 et de l'article 25, alinéa 4 LOCA ainsi que de la législation sur le personnel et sur les finances,
+et règle les détails de l'organisation de la Direction, en particulier [Teneur du 9. 2. 2011]
 a
 
 la subdivision de la Police cantonale et des offices en états-majors et sections,
@@ -144,7 +146,9 @@ la collaboration au sein de la Direction,
 
 d
 
-la délégation de compétences,
+la délégation de compétences, notamment en ce qui concerne les compétences en matière de
+personnel et d'autorisation de dépenses, ainsi que celles de rendre des décisions, sous réserve
+des prescriptions de la législation spéciale, [Teneur du 9. 2. 2011]
 
 e
 
@@ -180,6 +184,7 @@ chefs des services décentralisés.
 IV. Tâches des unités administratives
 Art. 7
 Secrétariat général (SG POM)
+
 Le Secrétariat général
 a
 
@@ -231,9 +236,7 @@ l
 
 est responsable des questions touchant au bilinguisme;
 
-m assure le secrétariat de la Commission de recours contre les mesures LCR; [Teneur du 14. 5.
-2008]
-
+m ... [Abrogée le 9. 2. 2011]
 n
 
 assure le secrétariat du Service de lutte contre la violence domestique (SLVD); [Teneur du 14. 5.
@@ -241,7 +244,7 @@ assure le secrétariat du Service de lutte contre la violence domestique (SLVD);
 
 o
 
-assume et coordonne les tâches relevant de l’informatique, pour autant que ces fonctions ne
+assume et coordonne les tâches relevant de l'informatique, pour autant que ces fonctions ne
 ressortissent pas aux seules unités administratives; [Introduite le 14. 5. 2008]
 
 p
@@ -280,7 +283,7 @@ exerce la police judiciaire;
 
 d
 
-prend lors de catastrophes, de situations d’urgence ou d’accidents les mesures d’urgence
+prend lors de catastrophes, de situations d'urgence ou d'accidents les mesures d'urgence
 prévues dans la législation sur la protection de la population et la protection civile; [Teneur du 14.
 5. 2008]
 
@@ -292,8 +295,8 @@ nécessaire à l'exécution de l'ordre juridique;
 
 f
 
-est chargée de réunir des informations en cas de catastrophe ou en situation d’urgence, et en
-fonction de l’évolution de celles-ci, à l’échelon du canton, des régions et des arrondissements;
+est chargée de réunir des informations en cas de catastrophe ou en situation d'urgence, et en
+fonction de l'évolution de celles-ci, à l'échelon du canton, des régions et des arrondissements;
 [Teneur du 14. 5. 2008]
 
 g
@@ -311,8 +314,14 @@ tient une garde d'honneur;
 
 k
 
-gère un parc de véhicules à moteur et fournit des prestations de transport à l’administration
-centrale; elle édicte les directives nécessaires à cet effet. [Teneur du 14. 5. 2008]
+gère un parc de véhicules à moteur et fournit des prestations de transport à l'administration
+centrale; elle édicte les directives nécessaires à cet effet; [Teneur du 14. 5. 2008]
+
+l
+
+représente la Direction et le Conseil-exécutif devant les tribunaux et devant les autorités de
+justice administrative cantonales et fédérales dans les affaires de son ressort. [Introduite le 9. 2.
+2011]
 
 2 La Police cantonale s'occupe des finances, de la comptabilité, du personnel, de l'informatique, du
 
@@ -335,8 +344,9 @@ bateaux, moniteurs et monitrices de conduite), des véhicules routiers et des ba
 
 c
 
-décide et applique les mesures administratives à l'encontre des conducteurs et conductrices et
-des détenteurs et détentrices de véhicules routiers et de bateaux;
+accomplit les tâches qui lui sont attribuées dans le domaine des mesures administratives à
+l'encontre des conducteurs et conductrices et des détenteurs et détentrices de véhicules routiers
+et de bateaux; [Teneur du 9. 2. 2011]
 
 d
 
@@ -388,7 +398,7 @@ Office de la population et des migrations (OPM) [Teneur du 14. 5. 2008]
 a
 
 accomplit les tâches de police des étrangers relatives au séjour et à l'établissement des
-ressortissants et ressortissantes étrangers ainsi qu'au droit d'asile et rend les décisions requises;
+ressortissants et ressortissantes étrangers ainsi qu'au droit d'asile; [Teneur du 9. 2. 2011]
 
 b
 
@@ -416,8 +426,8 @@ f
 
 g
 
-gère le service des passeports du canton et les centres de documents d’identité; [Teneur du 14.
-5. 2008]
+gère le service des passeports du canton et les centres de documents d'identité; [Teneur du 14. 5.
+2008]
 
 h
 
@@ -540,7 +550,6 @@ le chancelier: Nuspliger
 Annexe: organigramme
 
 Appendice
-
 18.10.1995 ROB 95–88; en vigueur dès le 1. 1. 1996
 Modifications
 9.6.1999 O
@@ -570,9 +579,12 @@ vigueur dès le 1. 1. 2004
 ROB 04–86; O sur la mise en œuvre des mesures ESPP dans le domaine de compétence de la Direction
 des travaux publics, des transports et de l'énergie; en vigueur dès le 1. 1. 2005
 27.10.2004 O
+
 ROB 04–91 (art. 60); O sur la protection de la population (OPP); en vigueur dès le 1. 1. 2005
 14.5.2008 O
 ROB 08–60; en vigueur dès le 1. 8. 2008
 29.10.2008 O
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+9.2.2011 O
+ROB 11–20; en vigueur dès le 1. 5. 2011
