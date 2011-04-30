@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.4"
 title: "Organisationsverordnung der Volkswirtschaftsdirektion"
 lang: "de"
-version: "2010-05-01"
-source: "https://zh.odat.ch/cc/172.110.4-070.html"
+version: "2011-05-01"
+source: "https://zh.odat.ch/cc/172.110.4-073.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23775"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -333,7 +333,7 @@ Die Europafachstelle erfüllt insbesondere folgende Aufgaben:
 | darüber bis 3 Mio. Franken: | Direktionsvorsteherin oder Direktionsvorsteher |
 
 - g. Entscheid über die Führung eines Prozesses oder über den Abschluss eines Vergleichs bei einem Streitwert bzw. einer Verpflichtung des Kantons: bis Fr. 50 000: Verwaltungseinheiten darüber bis Fr. 400 000: Direktionsvorsteherin oder Direktionsvorsteher
-- h. Zustimmung zu Erwerb und Veräusserung von Grundstücken des Strassenfonds: bis Fr. 250 000: Verwaltungseinheiten darüber bis 1 Mio. Franken: Direktionsvorsteherin oder Direktionsvorsteher
+- h. [^8] Für die Zustimmung zu Erwerb und Veräusserung von Grundstücken des Strassenfonds bis 1 Mio. Franken ist das Amt für Verkehr zuständig. Es stellt sicher, dass die Zustimmung ab Fr. 500 000 durch die Leiterin oder den Leiter des Amtes erfolgt.
 
 <sup>2</sup> In die ausschliessliche Zuständigkeit der Direktionsvorsteherin oder des Direktionsvorstehers fallen Beteiligungen an Gesellschaften bis zu 1 Mio. Franken sowie Übertragungen ins Finanzvermögen oder Veräusserungen von nicht mehr benötigten Vermögenswerten des Verwaltungsvermögens im Wert von bis zu 1 Mio. Franken.
 
@@ -436,14 +436,14 @@ Diese Verordnung tritt am 1. Mai 2010 in Kraft. Sie ersetzt alle Weisungen, die 
 
 | Ausgabenbereich | Leitungen der Ämter und des Generalsekretariats Ausgabenkompetenz bis Fr. einmalig wiederkehrend | Direktionsvorsteherin oder Direktionsvorsteher Ausgabenkompetenz bis Fr. einmalig wiederkehrend |
 |---|---|---|
-| Neue oder gebundene Ausgaben | ã 250 000 ã 50 000 | > 250 000 > 50 000 ã 1 Mio. ã 200 000 |
-| Gebundene wiederkehrende Ausgaben zulasten eines der im Anhang 1 FCV<sup>[^7]</sup> aufgeführten Konten | — ã 50 000 | — > 50 000 (nach oben unbegrenzt) |
-| Gebundene einmalige und gebundene wiederkehrende Ausgaben, sofern sie aufgrund einer der im Anhang 2 FCV<sup>[^7]</sup> aufgeführten Bestimmungen bewilligt werden | ã 1,5 Mio. ã 100 000 | > 1,5 Mio. > 100 000 (nach oben (nach oben unbegrenzt) unbegrenzt) |
-| Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen für die Vergabe von Aufträgen an Dritte, im Zusammenhang mit Bauten des Kantons | ã 1,5 Mio. | ã 3 Mio. |
-| Prozesse führen und Vergleiche abschliessen bis zum Streitwert von | ã 50 000 | > 50 000 ã 400 000 |
-| Beteiligungen an Gesellschaften (z. B. Aktiengesellschaften) | — | ã 1 Mio. |
-| Übertragung ins Finanzvermögen oder Veräusserung von nicht mehr benötigten Vermögenswerten des Verwaltungsvermögens | — | ã 1 Mio. |
-| Zustimmung zum Erwerb und zur Veräusserung von Grundstücken des Strassenfonds | ã 250 000 | ã 1 Mio. |
+| Neue oder gebundene Ausgaben | ≤ 250 000 ≤ 50 000 | > 250 000 > 50 000 ≤ 1 Mio. ≤ 200 000 |
+| Gebundene wiederkehrende Ausgaben zulasten eines der im Anhang 1 FCV<sup>[^7]</sup> aufgeführten Konten | — ≤ 50 000 | — > 50 000 (nach oben unbegrenzt) |
+| Gebundene einmalige und gebundene wiederkehrende Ausgaben, sofern sie aufgrund einer der im Anhang 2 FCV<sup>[^7]</sup> aufgeführten Bestimmungen bewilligt werden | ≤ 1,5 Mio. ≤ 100 000 | > 1,5 Mio. > 100 000 (nach oben (nach oben unbegrenzt) unbegrenzt) |
+| Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen für die Vergabe von Aufträgen an Dritte, im Zusammenhang mit Bauten des Kantons | ≤ 1,5 Mio. | ≤ 3 Mio. |
+| Prozesse führen und Vergleiche abschliessen bis zum Streitwert von | ≤ 50 000 | > 50 000 ≤ 400 000 |
+| Beteiligungen an Gesellschaften (z. B. Aktiengesellschaften) | — | ≤ 1 Mio. |
+| Übertragung ins Finanzvermögen oder Veräusserung von nicht mehr benötigten Vermögenswerten des Verwaltungsvermögens | — | ≤ 1 Mio. |
+| Zustimmung zum Erwerb und zur Veräusserung von Grundstücken des Strassenfonds | ≤ 1 Mio.<sup>[^8]</sup> | —<sup>[^8]</sup> |
 
 [^1]: OS 65, 444.
 [^2]: LS 172.1.
@@ -452,3 +452,4 @@ Diese Verordnung tritt am 1. Mai 2010 in Kraft. Sie ersetzt alle Weisungen, die 
 [^5]: LS 740.4.
 [^6]: LS 172.15.
 [^7]: LS 611.2.
+[^8]: Fassung gemäss Vfg. vom 10. März 2011 (OS 66, 356; ABl 2011, 901). In Kraft seit 1. Mai 2011.
