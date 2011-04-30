@@ -3,39 +3,39 @@ jurisdiction: "ZH"
 number: "133.1"
 title: "Verordnung über den Gemeindehaushalt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/121542/de"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/121544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21968"
 format: "pdf"
 ---
 
-Verordnung über den Gemeindehaushalt
+Verordnung über den Gemeindehaushalt (VGH)
 
 133.1
 
 Verordnung
-über den Gemeindehaushalt
+über den Gemeindehaushalt (VGH)12
 (vom 26. September 1984)1
 1. Geltungsbereiche
-§ 1. Diese Verordnung gilt für den Finanzhaushalt
+§ 1.12 Diese Verordnung gilt für den Finanzhaushalt
 Geltungsbereich
-a. der Politischen Gemeinden, Schulgemeinden, Kirchgemeinden und
-Zivilgemeinden,
+a. der Politischen Gemeinden und der Schulgemeinden,
 b. aller den Gemeinden zugeordneten rechtlich selbstständigen oder
 unselbstständigen Einrichtungen,
-c. der Zweckverbände.
+c. der Zweckverbände und der gemeinsamen Anstalten.
 
 2. Kreditbewilligung
-§ 2. Der Verpflichtungskredit umfasst alle Aufwendungen von Verpflichtungsder Projektierung bis zum Eintritt der Nutzung, einschliesslich der kredit
-wesentlichen Eigenleistungen der Gemeinde. Darunter fallen die a. Inhalt
-Projektierungskosten des Ausführungsprojekts, der Landerwerb, die
-Übertragung von Liegenschaften des Finanzvermögens ins Verwaltungsvermögen, die gesamten Baukosten, die Kosten für Provisorien
-und die für den Sachgebrauch erforderlichen Erstausstattungen.
+§ 2. Der Verpflichtungskredit umfasst alle Aufwendungen von der VerpflichtungsProjektierung bis zum Eintritt der Nutzung, einschliesslich der wesent- kredit
+lichen Eigenleistungen der Gemeinde. Darunter fallen die Projektie- a. Inhalt
+rungskosten des Ausführungsprojekts, der Landerwerb, die Übertragung
+von Liegenschaften des Finanzvermögens ins Verwaltungsvermögen,
+die gesamten Baukosten, die Kosten für Provisorien und die für den
+Sachgebrauch erforderlichen Erstausstattungen.
 § 3. Der Kredit kann aufgrund einer Teuerungsklausel höchstens b. Teuerung
 soweit erhöht werden, als es die Steigerung des Baukostenindexes bis
 zur Arbeitsvergebung zulässt und die Unternehmer eine spätere Teuerung nachzuweisen vermögen.
-§ 4. Bürgschaften und andere Eventualverpflichtungen werden Eventualbei der Kreditbewilligung den Ausgaben gleichgestellt, soweit die verpflichtungen
-Gemeindeordnung nichts anderes bestimmt.
+§ 4. Bürgschaften und andere Eventualverpflichtungen werden Eventualbei der Kreditbewilligung den Ausgaben gleichgestellt, soweit die Ge- verpflichtungen
+meindeordnung nichts anderes bestimmt.
 § 5. Für kleinere Abschlussarbeiten, die nach der Schlussabrech- Kreditrücknung vorgenommen werden, kann diese mit einer Rückstellung belas- stellungen
 tet werden. Solche Rückstellungen verfallen spätestens fünf Jahre nach
 ihrer Bildung. Die Rückstellung wird über die Laufende Rechnung
@@ -44,19 +44,17 @@ aufgelöst.
 a. Zuständigkeit
 nach der Höhe der Überschreitung.
 
-1. 1. 09 - 63
+1. 7. 11 - 73
 
 1
 
 133.1
 
-Verordnung über den Gemeindehaushalt
+Verordnung über den Gemeindehaushalt (VGH)
 
 b. Gemeindebefugnisse
 
-§ 7. Die Gemeindeordnung kann für geringfügige Beträge die
-vollziehende Behörde von den Obliegenheiten gemäss § 120 des
-Gemeindegesetzes2 entbinden und das Verfahren vereinfachen.
+§ 7. Die Gemeindeordnung kann für geringfügige Beträge die vollziehende Behörde von den Obliegenheiten gemäss § 120 des Gemeindegesetzes2 entbinden und das Verfahren vereinfachen.
 
 Gebundene
 Ausgabe
@@ -66,8 +64,9 @@ a. Begriff
 
 b. Behandlung
 
-§ 9. Gebundene Ausgaben werden in den Voranschlag oder in
-eine Ergänzung desselben eingestellt. Verweigert die Gemeindeversammlung oder der Grosse Gemeinderat die Bewilligung, entscheidet die Aufsichtsbehörde auf Antrag der Gemeindevorsteherschaft.
+§ 9. Gebundene Ausgaben werden in den Voranschlag oder in eine
+Ergänzung desselben eingestellt. Verweigert die Gemeindeversammlung oder der Grosse Gemeinderat die Bewilligung, entscheidet die
+Aufsichtsbehörde auf Antrag der Gemeindevorsteherschaft.
 
 Ausgabenvollzug
 
@@ -107,12 +106,12 @@ Gemeindesteuern und Grundsteuern verwendet werden.
 
 Unterhaltspflicht
 
-§ 15. Sachwerte sind laufend so zu unterhalten, dass ihre Substanz erhalten bleibt, die Gebrauchsfähigkeit und Funktionstüchtigkeit gewährleistet ist und keine Personen-, Sach- oder Bauschäden
-auftreten.
+§ 15. Sachwerte sind laufend so zu unterhalten, dass ihre Substanz erhalten bleibt, die Gebrauchsfähigkeit und Funktionstüchtigkeit
+gewährleistet ist und keine Personen-, Sach- oder Bauschäden auftreten.
 
 2
 
-Verordnung über den Gemeindehaushalt
+Verordnung über den Gemeindehaushalt (VGH)
 
 133.1
 
@@ -129,12 +128,10 @@ Titel, die an der Börse gehandelt werden:
 Titel ohne Handel:
 – Einstandspreis,
 d. überbaute Liegenschaften:
-grundsätzlich zum Verkehrswert nach der Formel: einfacher
-Realwert plus dreifacher Ertragswert, geteilt durch 4,
+grundsätzlich zum Verkehrswert nach der Formel: einfacher Realwert plus dreifacher Ertragswert, geteilt durch 4,
 Neuerwerbungen:
 – Kaufpreis,
-Wertvermehrende Investitionen werden aktiviert, wobei der
-Bilanzwert den neu zu ermittelnden Verkehrswert nicht übersteigen darf,
+Wertvermehrende Investitionen werden aktiviert, wobei der Bilanzwert den neu zu ermittelnden Verkehrswert nicht übersteigen darf,
 e. nicht überbaute Liegenschaften:
 – grundsätzlich zum Verkehrswert,
 Neuerwerbungen:
@@ -153,14 +150,14 @@ h. Vorräte:
 Weisungen der Direktion der Justiz und des Innern8 nach jeweils längstens zehn Jahren.
 a.
 
-1. 1. 09 - 63
+1. 7. 11 - 73
 
 3
 
 133.1
 Verwaltungsvermögen
 
-Verordnung über den Gemeindehaushalt
+Verordnung über den Gemeindehaushalt (VGH)
 
 § 17.10 1 Der Wert des Verwaltungsvermögens ergibt sich aus der
 Aktivierung der Nettoinvestitionen, vermindert um die Abschreibungen.
@@ -185,33 +182,24 @@ b. Verluste von Kontokorrent-, Steuer- und anderen Debitorenguthaben,
 c. Wertschriften auf den Verkehrswert, wenn dieser um mindestens
 20% unter den bisherigen Buchwert gefallen ist,
 d. nach baulichen Veränderungen von Liegenschaften des Finanzvermögens:
-die Differenz zwischen dem alten Buchwert zuzüglich Umbaukosten und dem Ergebnis der Neubewertung. Wenn die ganze
-Abschreibung im Rechnungsjahr nicht tragbar ist, kann sie auf
-mehrere Jahre verteilt werden; in diesem Fall richten sich die
-Abschreibungen sinngemäss nach § 20,
+die Differenz zwischen dem alten Buchwert zuzüglich Umbaukosten und dem Ergebnis der Neubewertung. Wenn die ganze Abschreibung im Rechnungsjahr nicht tragbar ist, kann sie auf mehrere
+Jahre verteilt werden; in diesem Fall richten sich die Abschreibungen sinngemäss nach § 20,
 e. bei Liegenschaften Wertverminderungen wegen Verträgen oder
 behördlichen Entscheidungen,
 f. Mobilien innert fünf Jahren,
 g. bei Vorräten die tatsächlichen Wertminderungen.
 
-Verwaltungsvermögen
-a. Obligatorische
-
-§ 20. 1 Die Abschreibungen werden auf dem Restbuchwert des
-Verwaltungsvermögens (Buchwert am 1. Januar des Rechnungsjahres
-zuzüglich Nettoinvestition des Rechnungsjahres) vorgenommen und
-betragen jährlich:
-a. 10% bei Sachgütern (ohne Mobilien und Vorräte),
-
 4
 
-Verordnung über den Gemeindehaushalt
+Verordnung über den Gemeindehaushalt (VGH)
 
 133.1
 
-b.
-
-20% bei Mobilien (Mobiliar, Maschinen, Einrichtungen und Fahrzeuge),
+§ 20. 1 Die Abschreibungen werden auf dem Restbuchwert des VerwaltungsVerwaltungsvermögens (Buchwert am 1. Januar des Rechnungsjahres vermögen
+zuzüglich Nettoinvestition des Rechnungsjahres) vorgenommen und a. Obligatorische
+betragen jährlich:
+a. 10% bei Sachgütern (ohne Mobilien und Vorräte),
+b. 20% bei Mobilien (Mobiliar, Maschinen, Einrichtungen und Fahrzeuge),
 c. 10% bei Investitionsbeiträgen,
 d. 10% bei andern aktivierten Investitionsausgaben,
 e.10 10% bei Darlehen und Beteiligungen, die gemäss § 17 Abs. 2
@@ -227,7 +215,8 @@ gen10
 verursachen würden.
 § 22. 1 Ein Bilanzfehlbetrag ist innert längstens 5 Jahren abzu- Bilanzschreiben. Das jährliche Abschreibungsbetreffnis beträgt mindestens fehlbetrag
 1/5 des Fehlbetrags.
-2 Ein Ertragsüberschuss der Jahresrechnung wird zur Abschreibung des Bilanzfehlbetrags verwendet.
+2 Ein Ertragsüberschuss der Jahresrechnung wird zur Abschreibung
+des Bilanzfehlbetrags verwendet.
 
 6. Besondere Vorschriften für die Haushaltführung
 § 23. 1 Sofern es die finanziellen Verhältnisse erlauben, können Investitionen,
@@ -240,18 +229,21 @@ Fr. 50 000,
 – in Gemeinden mit mehr Einwohnern
 Fr. 100 000.
 2 Investitionsbeiträge werden ungeachtet ihrer Höhe der Investitionsrechnung belastet.
-§ 23 a.9 1 Die politischen Gemeinden können für Steuerkraft- Rückstellungen
-abschöpfungen Rückstellungen bilden. Diese sind im Folgejahr über für Steuerkraftabschöpfungen
-die Laufende Rechnung aufzulösen.
-2 Bildet eine Gemeinde eine Rückstellung für die erwartete Steuerkraftabschöpfung, hat sie diese Rechnungslegungspraxis in den Folgejahren beizubehalten.
-1. 1. 09 - 63
+
+1. 7. 11 - 73
 
 5
 
 133.1
 
-Verordnung über den Gemeindehaushalt
+Verordnung über den Gemeindehaushalt (VGH)
 
+Rückstellungen
+für Steuerkraftabschöpfungen
+
+§ 23 a.9 1 Die politischen Gemeinden können für Steuerkraftabschöpfungen Rückstellungen bilden. Diese sind im Folgejahr über
+die Laufende Rechnung aufzulösen.
+2 Bildet eine Gemeinde eine Rückstellung für die erwartete Steuerkraftabschöpfung, hat sie diese Rechnungslegungspraxis in den Folgejahren beizubehalten.
 3 Die Höhe der Rückstellung entspricht der im Folgejahr erwarteten gesamten Steuerkraftabschöpfung. Bei der erstmaligen Bildung
 der Rückstellung sowie in den vier Folgejahren kann die Rückstellung
 geringer sein.
@@ -261,21 +253,20 @@ a. Gegenstand
 
 § 24.8 1 Die Guthaben und Schulden der Gemeinde gegenüber
 Sonderrechnungen und Spezialfinanzierungen sowie die Liegenschaften des Finanzvermögens werden verzinst.
-2 Massgebend ist deren Wert gemäss Eingangsbilanz des Rechnungsjahres.
+2 Die Gemeindevorsteherschaft legt eine marktübliche interne Verzinsung fest.12
 3 Ausgenommen von der internen Verzinsung sind Spezialfonds
 und Vorfinanzierungen des steuerfinanzierten Haushalts.
 
-b. Zinssatz
+b. Offenlegung
 
-§ 25.10 Der interne Zinssatz der Gemeinden entspricht dem für
-die Kantonsverwaltung jeweils geltenden internen Zinssatz, wie er
-vom Regierungsrat gestützt auf § 27 Abs. 3 der Finanzcontrollingverordnung vom 5. März 20083 festgelegt wird.
+§ 25.12 Gegenstand und Modalitäten der internen Verzinsung sind
+im Voranschlag und in der Jahresrechnung offenzulegen.
 
 Interne
 Abschreibungen
 
-§ 26. Bei Gemeindebetrieben, für welche Ausgleichskonten gemäss § 27 geführt werden, wird eine interne Umlage der tatsächlichen
-Abschreibungen vorgenommen.
+§ 26. Bei Gemeindebetrieben, für welche Ausgleichskonten gemäss
+§ 27 geführt werden, wird eine interne Umlage der tatsächlichen Abschreibungen vorgenommen.
 
 Spezialfinanzierungskonten
 
@@ -284,8 +275,8 @@ Gemeindebetriebs auf Ausgleichskonten (Spezialfinanzierungskonten)
 vorgetragen, muss das Betriebsergebnis die Abschreibungen und die
 Zinsanteile enthalten.
 2 Der aufgelaufene Vorschuss der Gemeinde darf 50% des Jahresertrags der Nutzniesserleistungen des Gemeindebetriebs nicht übersteigen. Vorschüsse sind innert fünf Jahren zu tilgen.
-3 Für Abschreibungen und Verrechnungen der Zinsen gelten
-§§ 24–26. Die Direktion der Justiz und des Innern bewilligt abweichende Regelungen, wenn übergeordnetes Recht es erfordert.
+3 Für Abschreibungen und Verrechnungen der Zinsen gelten §§ 24–
+26. Die Direktion der Justiz und des Innern bewilligt abweichende Regelungen, wenn übergeordnetes Recht es erfordert.
 
 Vorfinanzierungen
 
@@ -293,17 +284,17 @@ Vorfinanzierungen
 Vorfinanzierungskonten dürfen 25% der voraussichtlichen Nettoinvestitionen nicht übersteigen.
 2 Die Vorfinanzierung wird für die Abschreibung des Vorhabens
 verwendet. §§ 20 und 21 finden Anwendung. Die Vorfinanzierung ist
-bis zur Vorlage der Abrechnung zu Gunsten der Laufenden Rechnung
+bis zur Vorlage der Abrechnung zugunsten der Laufenden Rechnung
 aufzulösen.
 
 6
 
-Verordnung über den Gemeindehaushalt
+Verordnung über den Gemeindehaushalt (VGH)
 
 133.1
 
 3 Soweit die Vorfinanzierung die Gesamtkosten übersteigt, wird sie
-zu Gunsten des Kapitalkontos aufgelöst, desgleichen wenn ihr Zweck
+zugunsten des Kapitalkontos aufgelöst, desgleichen wenn ihr Zweck
 anderswie erfüllt oder seit mehr als fünf Jahren nicht mehr verfolgt
 wird.
 
@@ -311,8 +302,7 @@ wird.
 rechtlicher Selbstständigkeit führen eigene Rechnungen nach den Be- Einrichtungen
 stimmungen dieser Verordnung.
 2 Für das Finanzvermögen gelten die Bewertungs- und Abschreibungssätze dieser Verordnung. Für Vermögensbestandteile, welche
-unmittelbar der öffentlichen Aufgabenerfüllung dienen, gelten die
-Vorschriften für das Verwaltungsvermögen, soweit nicht Spezialbestimmungen bestehen.
+unmittelbar der öffentlichen Aufgabenerfüllung dienen, gelten die Vorschriften für das Verwaltungsvermögen, soweit nicht Spezialbestimmungen bestehen.
 3 Die Rechnungen werden in gleicher Weise wie diejenigen der
 Gemeinde veröffentlicht und in einem Anhang zur Jahresrechnung
 dargestellt.
@@ -322,23 +312,23 @@ dargestellt.
 Exemplar muss jedoch zur Einsichtnahme zur Verfügung stehen.
 § 31. 1 Über die Sachwertanlagen des Finanzvermögens sowie Inventar
 über das Verwaltungsvermögen wird ein Inventar geführt.
-2 Das Inventar wird laufend aufgrund der Anschaffungs- und
-Abgangsbelege geführt und mindestens alle fünf Jahre mit dem
-Bestand verglichen.
+2 Das Inventar wird laufend aufgrund der Anschaffungs- und Abgangsbelege geführt und mindestens alle fünf Jahre mit dem Bestand
+verglichen.
 3 Die Jahresrechnung wird durch eine Übersicht über die Inventarveränderungen ergänzt.
-§ 32.8 1 Die Gemeinden stellen die Jahresrechnung der Direktion Finanzder Justiz und des Innern nach Abschluss der Prüfung durch die Rech- informationen
-nungsprüfungskommission in elektronischer Form oder mit besonderem Formular zu.
+§ 32. 1 Die Gemeinden stellen die Jahresrechnung der Direktion Finanzder Justiz und des Innern nach Abschluss der Prüfung durch die Rech- informationen
+nungsprüfungskommission in elektronischer Form zu.12
 2 Die Rechnungen werden statistisch ausgewertet. Der Staat stellt
-dafür allenfalls ergänzende Daten zur Verfügung. Den Gemeinden
-und der Öffentlichkeit werden die besonders interessierenden Ergebnisse mitgeteilt.
+dafür allenfalls ergänzende Daten zur Verfügung. Den Gemeinden und
+der Öffentlichkeit werden die besonders interessierenden Ergebnisse
+mitgeteilt.8
 
-1. 1. 09 - 63
+1. 7. 11 - 73
 
 7
 
 133.1
 
-Verordnung über den Gemeindehaushalt
+Verordnung über den Gemeindehaushalt (VGH)
 
 8. Haushaltkontrolle
 A. Allgemeines9
@@ -355,17 +345,18 @@ Prüfungsorgane
 § 33 a.9 1 In Gemeinden und Zweckverbänden prüft die Rechnungsprüfungskommission das Finanzhaushalts- und Rechnungswesen.
 2 Die Prüfung nach finanztechnischen Gesichtspunkten kann einer
 Prüfstelle nach § 35 übertragen werden. Gemeinden und Zweckverbände sind dazu verpflichtet, wenn der Rechnungsprüfungskommission die gebotene Fachkunde oder Unabhängigkeit fehlt.
-3 Bei Anstalten prüft das Gemeindeorgan, das sie beaufsichtigt,
-den Finanzhaushalt nach finanzpolitischen Gesichtspunkten. Die finanztechnische Prüfung obliegt der Prüfstelle.
+3 Bei Anstalten prüft das Gemeindeorgan, das sie beaufsichtigt, den
+Finanzhaushalt nach finanzpolitischen Gesichtspunkten. Die finanztechnische Prüfung obliegt der Prüfstelle.
 
 Prüfungsfristen
 
 § 33 b.9 1 Die Rechnungsprüfungskommission behandelt die ihr
-unterbreiteten Geschäfte in der Regel innert 30 Tagen. Ist das
-Geschäft an der Gemeindeversammlung zu behandeln, stellt sie ihren
-Bericht und Antrag spätestens 15 Tage vor der Gemeindeversammlung der antragstellenden Behörde und der Gemeinderatskanzlei zu.
-Wird über das Geschäft eine Urnenabstimmung durchgeführt, beträgt
-die Frist 40 Tage.
+unterbreiteten Geschäfte in der Regel innert 30 Tagen. Ist das Geschäft
+an der Gemeindeversammlung zu behandeln, stellt sie ihren Bericht
+und Antrag spätestens 15 Tage vor der Gemeindeversammlung der
+antragstellenden Behörde und der Gemeinderatskanzlei zu. Wird über
+das Geschäft eine Urnenabstimmung durchgeführt, beträgt die Frist
+40 Tage.
 2 Die Prüfstelle und das die Anstalt beaufsichtigende Gemeindeorgan erfüllen ihre Aufgabe gemäss Auftrag und Anstaltsordnung.
 
 Bezirksrat
@@ -374,25 +365,24 @@ Bezirksrat
 Gemeinden, Zweckverbänden und Anstalten fachkundig und unabhängig geprüft werden.
 2 Er berücksichtigt im Rahmen seiner Aufsichtstätigkeit den umfassenden Prüfungsbericht nach § 34 f Abs. 1.
 
-B. Finanztechnische Prüfung9
-Prüfungsgegenstand
-und -massstab
-
-§ 34.10 1 Gegenstand der finanztechnischen Prüfung sind:
-a. die Jahresrechnung,
-b. der Geldverkehr,
-c. die Bücher ausgewählter Verwaltungsbereiche.
 8
 
-Verordnung über den Gemeindehaushalt
+Verordnung über den Gemeindehaushalt (VGH)
 
 133.1
 
-2 Zu prüfen ist, ob die Rechnungsführung und die Rechnungslegung den gesetzlichen Vorschriften sowie den Regelungen der
-geprüften Organisation entsprechen.
-
-§ 34 a.9 1 Die finanztechnische Prüfung erfolgt gemäss den all- Prüfungsverfahren
-gemein anerkannten Revisionsgrundsätzen.
+B. Finanztechnische Prüfung9
+§ 34.10 1 Gegenstand der finanztechnischen Prüfung sind:
+Prüfungsgegenstand
+a. die Jahresrechnung,
+und -massstab
+b. der Geldverkehr,
+c. die Bücher ausgewählter Verwaltungsbereiche.
+2 Zu prüfen ist, ob die Rechnungsführung und die Rechnungslegung
+den gesetzlichen Vorschriften sowie den Regelungen der geprüften
+Organisation entsprechen.
+§ 34 a.9 1 Die finanztechnische Prüfung erfolgt gemäss den allge- Prüfungsverfahren
+mein anerkannten Revisionsgrundsätzen.
 2 Bei der Festlegung des Prüfungsumfangs und -vorgehens sowie
 beim Prüfen wird das interne Kontrollsystem berücksichtigt.
 § 34 b.9 1 Die an der finanztechnischen Prüfung beteiligten Perso- Fachkunde
@@ -402,34 +392,40 @@ Fachkunde verfügen.
 a. eine Ausbildung nach Art. 4 Abs. 2 des Bundesgesetzes über die
 Zulassung und Beaufsichtigung der Revisorinnen und Revisoren
 vom 16. Dezember 20054 abgeschlossen hat oder
-b. über den Kantonalen Fachausweis Öffentliche Finanzen und
-Steuern verfügt.
+b. über den Kantonalen Fachausweis Öffentliche Finanzen und Steuern
+verfügt.
 § 34 c.9 1 Die an der finanztechnischen Prüfung beteiligten Per- Unabhängigkeit
 sonen müssen tatsächlich und dem Anschein nach unabhängig sein.
-2 Diese Personen sowie ihnen vorgesetzte oder nahestehende
-Personen dürfen insbesondere
+2 Diese Personen sowie ihnen vorgesetzte oder nahestehende Personen dürfen insbesondere
 a. weder einem Exekutivorgan noch einem beratenden Organ der
 geprüften Organisation gemäss § 33 Abs. 1 angehören,
 b. in keinem andern dienst- oder vertragsrechtlichen Verhältnis zur
 geprüften Organisation stehen.
 3 Die an der finanztechnischen Prüfung beteiligten Personen arbeiten frei von Weisungen der geprüften Organisation.
-§ 34 d.9 1 Die an der finanztechnischen Prüfung beteiligten Per- Datenzugriff
-sonen sind berechtigt, die für die Prüfung erforderlichen Daten ein- und Dokumenschliesslich Personendaten aus den Datensammlungen der zu prüfen- tation
-den Organisation abzurufen.
-2 Die Zugriffe auf die Datensammlungen und die damit verfolgten
-Zwecke sind zu dokumentieren.
-3 Die zum Prüfungszweck erhobenen Personendaten sind zehn
-Jahre nach Abschluss der Prüfung zu löschen oder zu vernichten.
-§ 34 e.9 1 Die geprüften Organisationen unterstützen die an der Mitwirkungsfinanztechnischen Prüfung beteiligten Personen bei der Erfüllung ihrer pflicht
-Aufgabe.
-2 Sie stellen insbesondere die notwendigen Unterlagen zur Verfügung und erteilen die erforderlichen Auskünfte uneingeschränkt.
-1. 1. 09 - 63
+
+1. 7. 11 - 73
 
 9
 
 133.1
 
-Verordnung über den Gemeindehaushalt
+Verordnung über den Gemeindehaushalt (VGH)
+
+Datenzugriff
+und Dokumentation
+
+§ 34 d.9 1 Die an der finanztechnischen Prüfung beteiligten Personen sind berechtigt, die für die Prüfung erforderlichen Daten einschliesslich Personendaten aus den Datensammlungen der zu prüfenden Organisation abzurufen.
+2 Die Zugriffe auf die Datensammlungen und die damit verfolgten
+Zwecke sind zu dokumentieren.
+3 Die zum Prüfungszweck erhobenen Personendaten sind zehn
+Jahre nach Abschluss der Prüfung zu löschen oder zu vernichten.
+
+Mitwirkungspflicht
+
+§ 34 e.9 1 Die geprüften Organisationen unterstützen die an der
+finanztechnischen Prüfung beteiligten Personen bei der Erfüllung ihrer
+Aufgabe.
+2 Sie stellen insbesondere die notwendigen Unterlagen zur Verfügung und erteilen die erforderlichen Auskünfte uneingeschränkt.
 
 Prüfungsbericht
 
@@ -445,129 +441,124 @@ Empfehlung zur Genehmigung oder Nichtgenehmigung,
 3. Angaben zur Person, welche die Prüfung geleitet hat, und zu deren
 fachlicher Befähigung,
 4. Angaben zur Unabhängigkeit nach § 34 c.
-3 Der Kurzbericht über die Prüfung der Jahresrechnung bildet
-fortan Bestandteil der Jahresrechnung.
-4 Die Vorsteherschaft beziehungsweise die Anstaltsleitung stellt
-dem Bezirksrat den umfassenden Bericht nach Abs. 1 zu und informiert ihn über die Massnahmen, die zur Beseitigung von Unzulänglichkeiten getroffen worden sind.
+3 Der Kurzbericht über die Prüfung der Jahresrechnung bildet fortan
+Bestandteil der Jahresrechnung.
+4 Die Vorsteherschaft beziehungsweise die Anstaltsleitung stellt dem
+Bezirksrat den umfassenden Bericht nach Abs. 1 zu und informiert ihn
+über die Massnahmen, die zur Beseitigung von Unzulänglichkeiten
+getroffen worden sind.
 
+Melde- und
 Anzeigepflicht
 
 § 34 g.9 1 Werden anlässlich der finanztechnischen Prüfung Verstösse gegen gesetzliche Vorschriften oder gegen Regelungen der
 geprüften Organisation festgestellt, meldet dies die Leiterin oder der
 Leiter der Prüfung schriftlich der Vorsteherschaft beziehungsweise der
 Anstaltsleitung.
-2 Sind die Verstösse schwerwiegend oder ergreift die Vorsteherschaft
-beziehungsweise die Anstaltsleitung trotz Meldung nach Abs. 1 keine
-angemessenen Massnahmen, informiert die Leiterin oder der Leiter
-der Prüfung die Rechnungsprüfungskommission beziehungsweise das
-die Anstalt beaufsichtigende Gemeindeorgan sowie den Bezirksrat.
+
+10
+
+Verordnung über den Gemeindehaushalt (VGH)
+
+133.1
+
+2 Verstösse gegen gesetzliche Vorschriften oder gegen Regelungen
+der geprüften Organisation sind dem Bezirksrat und der Rechnungsprüfungskommission bzw. dem die Anstalt beaufsichtigenden Gemeindeorgan anzuzeigen, wenn12
+a. die Vorsteherschaft oder die Anstaltsleitung trotz Meldung keine
+angemessenen Massnahmen ergreift,
+b. der Verstoss schwerwiegend ist oder
+c. begründeter Verdacht einer strafbaren Handlung vorliegt.
 
 C. Prüfstelle9
-Voraussetzungen
-
-§ 35.10 1 Prüfstellen nach § 33 a Abs. 2 und 3 können natürliche
-und juristische Personen des Privatrechts, Personengesellschaften sowie
+§ 35.10 1 Prüfstellen nach § 33 a Abs. 2 und 3 können natürliche Vorausund juristische Personen des Privatrechts, Personengesellschaften sowie setzungen
 juristische Personen des öffentlichen Rechts und deren Verwaltungseinheiten sein.
 2 Die finanztechnische Prüfung muss von einer Person geleitet werden, die während mindestens zwei Jahren unter fachkundiger Aufsicht
 das Rechnungswesen von juristischen Personen des privaten oder des
 öffentlichen Rechts berufsmässig geprüft hat.
-10
-
-Verordnung über den Gemeindehaushalt
-
-133.1
-
-3 Die Prüfstelle darf in keinem anderen auftragsrechtlichen Verhältnis zur geprüften Organisation stehen und muss von ihr wirtschaftlich unabhängig sein.
-
+3 Die Prüfstelle darf in keinem anderen auftragsrechtlichen Verhältnis zur geprüften Organisation stehen und muss von ihr wirtschaftlich
+unabhängig sein.
 § 35 a.9 1 Der Entscheid, eine Prüfstelle einzusetzen, deren Be- Entscheid
-zeichnung sowie die Festlegung des Prüfungsgegenstands erfordern
-bei Gemeinden und Zweckverbänden übereinstimmende Beschlüsse
-der Vorsteherschaft und der Rechnungsprüfungskommission.
+zeichnung sowie die Festlegung des Prüfungsgegenstands erfordern bei
+Gemeinden und Zweckverbänden übereinstimmende Beschlüsse der
+Vorsteherschaft und der Rechnungsprüfungskommission.
 2 Anstelle der Zuständigkeit nach Abs. 1 kann das formelle kommunale Gesetz verlangen:
 a. übereinstimmende Beschlüsse der Gemeindevorsteherschaft und
 des Grossen Gemeinderates,
 b. einen Beschluss der Rechnungsprüfungskommission,
 c. einen Beschluss des Grossen Gemeinderates.
-3 Bei Anstalten wird die Prüfstelle durch übereinstimmende
-Beschlüsse der Anstaltsleitung und des die Anstalt beaufsichtigenden
+3 Bei Anstalten wird die Prüfstelle durch übereinstimmende Beschlüsse der Anstaltsleitung und des die Anstalt beaufsichtigenden
 Gemeindeorgans bezeichnet. Die Anstaltsordnung kann diesem Gemeindeorgan die alleinige Kompetenz zur Einsetzung der Prüfstelle
 einräumen.
 4 Können sich die zuständigen Organe nicht einigen, entscheidet
 der Bezirksrat.
 
-D. Ausführungsbestimmungen9
-§ 36.10 Die Direktion der Justiz und des Innern kann Ausfüh- Ausführungsbestimmungen
-rungsrecht erlassen über:
-a. Prüfungsgegenstand und Prüfungsverfahren,
-b. Form und Inhalt des Prüfungsberichts,
-c. Voraussetzungen für die Empfehlung zur Genehmigung der Jahresrechnung aus finanztechnischer Sicht.
-
-9. Fristen
-§ 37.8 1 Es gelten folgende Fristen:
-Voranschlag
-und Jahresa. Voranschlag
-rechnung
-– Verabschiedung des Entwurfs durch die Gemeindevorsteherschaft und Zustellung an den Präsidenten der Rechnungsprüfungskommission bis 31. Oktober,
-
-1. 1. 09 - 63
+1. 7. 11 - 73
 
 11
 
 133.1
 
-Verordnung über den Gemeindehaushalt
+Verordnung über den Gemeindehaushalt (VGH)
 
-–
+D. Ausführungsbestimmungen und Versuchsprojekte12
+Ausführungsbestimmungen
 
-Prüfung und Antragstellung durch die Rechnungsprüfungskommission bis 30. November,
+§ 36.10 Die Direktion der Justiz und des Innern kann Ausführungsrecht erlassen über:
+a. Prüfungsgegenstand und Prüfungsverfahren,
+b. Form und Inhalt des Prüfungsberichts,
+c. Voraussetzungen für die Empfehlung zur Genehmigung der Jahresrechnung aus finanztechnischer Sicht.
+
+Versuchsprojekte
+
+§ 36 a.11 1 Die Direktion der Justiz und des Innern kann für befristete Versuchsprojekte mit einzelnen Gemeinden Organisations-, Buchführungs- und Rechnungslegungsregeln vereinbaren, die von der allgemeinen Ordnung abweichen.
+2 Die Vereinbarung bedarf der Genehmigung durch die Gemeindeversammlung oder das Gemeindeparlament.
+
+9. Fristen
+Voranschlag
+und Jahresrechnung
+
+§ 37.8 1 Es gelten folgende Fristen:
+a. Voranschlag
+– Verabschiedung des Entwurfs durch die Gemeindevorsteherschaft und Zustellung an den Präsidenten der Rechnungsprüfungskommission bis 31. Oktober,
+– Prüfung und Antragstellung durch die Rechnungsprüfungskommission bis 30. November,
 – Festsetzung des Voranschlags und des Steuerfusses durch die
 Gemeindeversammlung oder den Grossen Gemeinderat bis
 31. Dezember.
 b. Jahresrechnung
-– Übergabe an den Präsidenten der Gemeindevorsteherschaft
-bis 28. Februar,
+– Übergabe an den Präsidenten der Gemeindevorsteherschaft bis
+28. Februar,
 – Verabschiedung durch die Gemeindevorsteherschaft und Zustellung an den Präsidenten der Rechnungsprüfungskommission bis 31. März,
 – Prüfung und Antragstellung durch die Rechnungsprüfungskommission bis 15. Mai,
 – Verabschiedung durch die Gemeindeversammlung oder den
 Grossen Gemeinderat und Überweisung an den Bezirksrat bis
 30. Juni.
+
+12
+
+Verordnung über den Gemeindehaushalt (VGH)
+
+133.1
+
 2 Der Bezirksrat kann die Frist unter Mitteilung an die Direktion
 der Justiz und des Innern notfalls erstrecken.
 
 10. Schlussbestimmungen
-Vollzug
-
-§ 38. Die Direktion der Justiz und des Innern8 erlässt die Weisungen für den Vollzug. Ihre Kontenrahmen, Kontenpläne, Voranschlagsund Rechnungsformulare usw. sind verbindlich. Sie kann gemeindeeigene Formulare zulassen, die den Anforderungen entsprechen.
-
-Aufhebung bisherigen Rechts
-
+§ 38.12 Die Direktion der Justiz und des Innern erlässt die Weisun- Vollzug
+gen für den Vollzug. Die von ihr festgelegten Kontenrahmen, Kontenpläne, Voranschlags- und Rechnungsformulare, Datenaustauschformate
+usw. sind verbindlich. Sie kann gemeindeeigene Formulare zulassen,
+die den Anforderungen entsprechen.
 § 39. Es werden aufgehoben:
-a. die Verordnung über das Rechnungswesen der Gemeinden vom
+Aufhebung bisa. die Verordnung über das Rechnungswesen der Gemeinden vom herigen Rechts
 11. November 1926,
 b. die Vorschriften betreffend die Verwaltung und die Rechnungsstellung über gewerbliche Gemeindebetriebe und Gemeindewaldungen vom 23. September 1915.
-
-Änderungen
-bisherigen
+§ 40. Das Regulativ über die Anlage von Forstreservefonds der Änderungen
+Gemeinden und Korporationen vom 2. März 19445 wird wie folgt geän- bisherigen
 Rechts
-
-§ 40. Das Regulativ über die Anlage von Forstreservefonds der
-Gemeinden und Korporationen vom 2. März 19445 wird wie folgt
-geändert: . . .7
-
-Übergangsbestimmungen
-
-§ 41. 1 Auf den 1. Januar 1986 wird eine Eingangsbilanz nach den
+dert: . . .7
+§ 41. 1 Auf den 1. Januar 1986 wird eine Eingangsbilanz nach den Übergangsbestimmungen
 neuen Vorschriften erstellt. Dabei gelten folgende Bestimmungen:
 a. Das gesamte Vermögen der Gemeinde wird nach den Bestimmungen dieser Verordnung bereinigt und bewertet,
-
-12
-
-Verordnung über den Gemeindehaushalt
-
-133.1
-
-b. die ungedeckten Passiven, vermehrt oder vermindert um die
-Nettodifferenz der Vermögensänderungen aus dem Bereinigungsverfahren, bilden das neue Verwaltungsvermögen,
+b. die ungedeckten Passiven, vermehrt oder vermindert um die Nettodifferenz der Vermögensänderungen aus dem Bereinigungsverfahren, bilden das neue Verwaltungsvermögen,
 c. die freiwerdenden Reserven aus Fonds- und Sondervermögen
 bilden Eigenkapital.
 2 Die bereinigte Eingangsbilanz samt Unterlagen wird der Direktion des Innern bis zum 30. Juni 1986 zur Genehmigung eingereicht.
@@ -577,19 +568,23 @@ Gemeindegesetzes vom 23. September 19842 in Kraft6.
 1986 nach den neuen Bestimmungen geführt.
 3 Das Inventar wird erstmals auf den 31. Dezember 1986 erstellt.
 
+1. 7. 11 - 73
+
+13
+
+133.1
+
+Verordnung über den Gemeindehaushalt (VGH)
+
 Übergangsbestimmungen zur Änderung vom 22. Oktober 2008
 (OS 63, 577)
-1 Für die Rechnungsprüfungskommissionen gelten die Anforderungen an die Fachkunde nach § 34 b und die Unabhängigkeit nach
-§ 34 c ab Beginn der Amtsdauer 2010–2014.
+1 Für die Rechnungsprüfungskommissionen gelten die Anforderungen an die Fachkunde nach § 34 b und die Unabhängigkeit nach § 34 c
+ab Beginn der Amtsdauer 2010–2014.
 2 Die Anforderungen an den Kurzbericht nach § 34 f Abs. 2 und 3
 sind spätestens bei der Prüfung der Jahresrechnung 2010 zu erfüllen.
-3 Natürliche Personen, welche die fachlichen Voraussetzungen
-nach § 34 b Abs. 2 nicht erfüllen, aber spätestens seit 1. Januar 2007 im
-Bereich der Prüfung von Gemeinderechnungen beruflich tätig sind,
-können bis zum 31. Dezember 2009 bei der Direktion der Justiz und
-des Innern eine Bewilligung zur Prüfungsleitung beantragen. Die
-Bewilligung wird für die Dauer bis zum Erreichen des ordentlichen
-Pensionsalters, höchstens aber für zehn Jahre erteilt.
+3 Natürliche Personen, welche die fachlichen Voraussetzungen nach
+§ 34 b Abs. 2 nicht erfüllen, aber spätestens seit 1. Januar 2007 im Bereich der Prüfung von Gemeinderechnungen beruflich tätig sind, können bis zum 31. Dezember 2009 bei der Direktion der Justiz und des
+Innern eine Bewilligung zur Prüfungsleitung beantragen. Die Bewilligung wird für die Dauer bis zum Erreichen des ordentlichen Pensionsalters, höchstens aber für zehn Jahre erteilt.
 
 1
 
@@ -599,24 +594,16 @@ LS 131.1.
 4 SR 221.302.
 5 Aufgehoben; OS 37, 200 und GS VII, 217.
 6 In Kraft seit 1. Januar 1986 (OS 49, 165).
-2
-
-1. 1. 09 - 63
-
-13
-
-133.1
-
-7
-
-Verordnung über den Gemeindehaushalt
-
-Text siehe OS 49, 166.
-Fassung gemäss RRB vom 2. März 2005 (OS 60, 76). In Kraft seit 1. Mai 2005.
+7 Text siehe OS 49, 166.
+8 Fassung gemäss RRB vom 2. März 2005 (OS 60, 76). In Kraft seit 1. Mai 2005.
 9 Eingefügt durch RRB vom 22. Oktober 2008 (OS 63, 577; ABl 2008, 1843). In
 Kraft seit 1. Januar 2009.
 10 Fassung gemäss RRB vom 22. Oktober 2008 (OS 63, 577; ABl 2008, 1843). In
 Kraft seit 1. Januar 2009.
-8
+11 Eingefügt durch RRB vom 9. Februar 2011 (OS 66, 287; ABl 2011, 562). In
+Kraft seit 1. Mai 2011.
+12 Fassung gemäss RRB vom 9. Februar 2011 (OS 66, 287; ABl 2011, 562). In
+Kraft seit 1. Mai 2011.
+2
 
 14
