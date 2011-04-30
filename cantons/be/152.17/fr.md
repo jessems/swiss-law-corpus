@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.17"
 title: "Verordnung über die Klassifizierung, die Veröffentlichung und die Archivierung von Dokumenten zu Regierungsratsgeschäften"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/132561/fr"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/132565/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23615"
 format: "pdf"
 ---
@@ -13,15 +13,15 @@ format: "pdf"
 16 décembre 2009
 
 Ordonnance
-sur la classification, la publication et l’archivage des arrêtés du
+sur la classification, la publication et l'archivage des arrêtés du
 Conseil-exécutif et des rapports y relatifs (Ordonnance sur la
 classification, OCACE)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 36, alinéa 1 de la loi du 2 novembre 1993 sur l’information du public (loi sur l’information; LIn)
-[RSB 107.1] , l’article 50, lettre a de la loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de
-l’administration (loi d’organisation, LOCA) [RSB 152.01] et l’article 38 de la loi du 19 février 1986 sur la
+vu l'article 36, alinéa 1 de la loi du 2 novembre 1993 sur l'information du public (loi sur l'information; LIn)
+[RSB 107.1] , l'article 50, lettre a de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de
+l'administration (loi d'organisation, LOCA) [RSB 152.01] et l'article 38 de la loi du 19 février 1986 sur la
 protection des données (LCPD) [RSB 152.04],
-sur proposition de la Chancellerie d’Etat,
+sur proposition de la Chancellerie d'Etat,
 arrête:
 1. Objet et but
 Art. 1
@@ -95,7 +95,7 @@ Catégorie B
 a
 
 dont la révélation à des personnes non autorisées pourrait sensiblement entraver le processus
-de décision d’une autorité ou la mise en oeuvre conforme aux objectifs de mesures concrètes
+de décision d'une autorité ou la mise en oeuvre conforme aux objectifs de mesures concrètes
 décidées par une autorité,
 
 b
@@ -106,7 +106,7 @@ sécurité de particuliers,
 c
 
 qui contiennent des données personnelles particulièrement dignes de protection au sens de
-l’article 3 LCPD [RSB 152.04],
+l'article 3 LCPD [RSB 152.04],
 
 d
 
@@ -114,12 +114,11 @@ qui contiennent des données sur la situation familiale ou financière de partic
 
 e
 
-qui concernent des contributions financières à des particuliers, à l’octroi desquelles il n’existe
-aucun droit,
+... [Abrogée le 2. 3. 2011]
 
 f
 
-qui contiennent des secrets d’affaires, des secrets professionnels ou des secrets de fabrication,
+qui contiennent des secrets d'affaires, des secrets professionnels ou des secrets de fabrication,
 ou
 
 g
@@ -130,7 +129,7 @@ qui concernent des procédures de recours.
 
 a
 
-doivent être rangés dans cette catégorie en raison d’obligations légales ou contractuelles de
+doivent être rangés dans cette catégorie en raison d'obligations légales ou contractuelles de
 garder le secret, ou
 
 b
@@ -151,7 +150,7 @@ les actes législatifs,
 
 b
 
-les affaires de crédit à l’intention du Grand Conseil,
+les affaires de crédit à l'intention du Grand Conseil,
 
 c
 
@@ -161,8 +160,7 @@ les réponses données aux interventions parlementaires.
 
 a
 
-les arrêtés de dépenses, notamment les arrêtés sur les contributions financières directes à des
-particuliers, à l’octroi desquelles il existe un droit,
+les arrêtés de dépenses, [Teneur du 2. 3. 2011]
 
 b
 
@@ -182,7 +180,6 @@ domaines de compétences respectifs.
 
 charge.
 Art. 7
-
 Prescriptions de traitement
 1 Les Directions et la Chancellerie d’Etat mentionnent la catégorie de classification sur les projets
 
@@ -199,24 +196,28 @@ Limitation de durée
 La classification d’un arrêté dans la catégorie A (secret) ou B (confidentiel) peut être limitée dans le
 temps.
 3. Publication et consultation
-Art. 9
+Art. 9 [Teneur du 2. 3. 2011]
 Principe
-1 Les arrêtés du Conseil-exécutif et les rapports de catégorie C (public) sont publiés sur Internet.
-2 Le Conseil-exécutif peut, sur demande de la Direction compétente ou de la Chancellerie d’Etat,
+1 Les arrêtés du Conseil-exécutif de catégorie C (public) sont publiés sur Internet.
+2 Les rapports concernant les actes législatifs sont également publiés sur Internet.
+3 Les Directions et la Chancellerie d'Etat décident de l'accès du public aux autres rapports. Sur demande
 
-ordonner la publication de ses arrêtés et de ses rapports de catégorie B (confidentiel) si
+des Directions, la Chancellerie d'Etat peut publier des rapports de catégorie C (public) sur Internet.
+4 Le Conseil-exécutif peut, sur demande de la Direction compétente ou de la Chancellerie d'Etat,
+
+ordonner la publication de ses arrêtés et de ses rapports de catégorie B (confidentiel) si [Ancien alinéa 2]
 a
 
-l’arrêté est d’une importance fondamentale,
+l'arrêté est d'une importance fondamentale,
 
 b
 
 toutes les informations dignes de protection (notamment les données à caractère personnel)
-peuvent être facilement supprimées de l’arrêté, et
+peuvent être facilement supprimées de l'arrêté, et
 
 c
 
-que l’arrêté n’en perde pas sa teneur informative essentielle.
+que l'arrêté n'en perde pas sa teneur informative essentielle.
 
 Art. 10
 Protection des données
@@ -232,12 +233,12 @@ rend préalablement vraisemblable un intérêt privé ou public prépondérant q
 inexactes.
 Art. 11
 Compétences
-1 La publication sur Internet est du ressort de la Chancellerie d’Etat.
-2 Les Directions sont responsables de la préparation, pour leur publication sur Internet, des arrêtés qui
+1 La publication sur Internet est du ressort de la Chancellerie d'Etat.
+2 Les Directions sont responsables de la préparation, pour leur publication sur Internet, des arrêtés et des
 
-relèvent de leurs domaines de compétences, notamment dans le cas d’une publication au sens de l’article
-9, alinéa 2. Elles mettent à disposition de la Chancellerie d’Etat une version électronique du document à
-publier.
+rapports qui relèvent de leurs domaines de compétences, notamment dans le cas d'une publication au
+sens de l'article 9, alinéa 4. Elles mettent à disposition de la Chancellerie d'Etat une version électronique
+du document à publier. [Teneur du 2. 3. 2011]
 Art. 12
 Réserve de la publication officielle
 La publication officielle est réservée, dans la mesure où elle est prévue.
@@ -246,6 +247,7 @@ Consultation
 1 La consultation des arrêtés du Conseil-exécutif des catégories A (secret) et B (confidentiel) et des
 
 rapports y relatifs est régie par les dispositions sur la consultation des dossiers (art. 27 ss LIn [RSB 107.1]).
+
 2 Le droit de consulter les arrêtés du Conseil-exécutif de catégorie A (secret) est accordé, en dérogation à
 
 l’article 7 de l’ordonnance du 26 octobre 1994 sur l’information du public (ordonnance sur l’information;
@@ -284,3 +286,6 @@ le chancelier: Nuspliger
 Appendice
 16.12.2009 O
 ROB 10–7; en vigueur dès le 1. 6. 2010
+Modification
+2.3.2011 O
+ROB 11–27; en vigueur dès le 1. 5. 2011
