@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.01.3"
 title: "RÈGLEMENT d'administration de l'ordre judiciaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/120447/fr"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/120460/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21790"
 format: "pdf"
 ---
 
-Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2011 (en vigueur)
+Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.05.2011 (en vigueur)
 
 RÈGLEMENT
 d'administration de l'ordre judiciaire
@@ -312,7 +312,7 @@ b) En matière de LP
 Art. 26
 1
 La Cour administrative décide de l'ouverture d'une enquête et prononce les peines disciplinaires envers les préposés et
-autres collaborateurs des offices des poursuites et faillites (art. 14 LP Aet 9 LVLP B).
+autres collaborateurs des offices des poursuites et faillites (art. 14 LP A et 9 LVLP B).
 Art. 27 2
 1
 
@@ -377,8 +377,8 @@ Examens professionnels
 La Cour administrative nomme, sur proposition des présidents des commissions concernées, les membres des
 commissions d'examens pour l'obtention des brevets d'avocat (art. 27, al. 1 LPAv A) , d'agent d'affaires breveté
 (art. 16 LPAg B) et de préposé aux poursuites et faillites (art. 10 LVLP C), ainsi que de l'autorisation de représenter ou
-d'assister professionnellement les parties conformément à l'article 27, alinéa 2 LP D(art. 5 du règlement sur les représentants
-professionnels autorisés E).
+d'assister professionnellement les parties conformément à l'article 27, alinéa 2 LP D (art. 5 du règlement sur les
+représentants professionnels autorisés E).
 2
 
 Au vu du rapport de la commission d'examens, elle accorde ou refuse les brevets ou l'autorisation mentionnés à
@@ -400,7 +400,7 @@ i.
 
 statue sur les requêtes d'inscription au tableau des avocats stagiaires (art. 17ss LPAv A), au tableau des agents
 d'affaires brevetés (art. 22 LPAg B) et au tableau des représentants autorisés conformément à l'article 27,
-alinéa 2 LP C(art. 7 du règlement sur les représentants professionnels autorisés) ;
+alinéa 2 LP C (art. 7 du règlement sur les représentants professionnels autorisés) ;
 accorde l'autorisation préalable concernant les modalités du stage (art. 21, al. 2 LPAv) et statue sur les
 demandes d'admission aux examens (art. 26, al. 2bis à 4 LPAv) ;
 dresse la liste des organisations reconnues d'utilité publique (art. 31, al.2 LPAv) ;
@@ -426,7 +426,7 @@ b.
 
 des avocats stagiaires (art. 20 LPAv A) ;
 des agents d'affaires brevetés (art. 24 LPAg B) et des représentants autorisés conformément à l'article 27,
-alinéa 2 LP C(art. 6 du règlement sur les représentants professionnels autorisés D).
+alinéa 2 LP C (art. 6 du règlement sur les représentants professionnels autorisés D).
 
 Art. 38 2
 1
@@ -855,10 +855,10 @@ Art. 76
 
 Les assesseurs des justices de paix sont nommés sur préavis du premier juge de paix, après consultation du préfet et des
 députés du district par l'intermédiaire d'un représentant de chaque groupe du Grand Conseil.
-Art. 77
+Art. 77 3
 1
 
-Les vice-présidents et les juges du Tribunal des mineurs sont nommés sur préavis du premier président.
+Les vice-présidents et les juges assesseurs du Tribunal des mineurs sont nommés sur préavis du premier président.
 
 Art. 78
 1
@@ -979,14 +979,13 @@ Chapitre IV
 Règles diverses
 
 Art. 92
-Tenue d'audience
+Tenue d'audience 3
 1
 Un règlement régit la tenue aux audiences des magistrats et des collaborateurs de l'ordre judiciaire.
 2
 
-Lors d'audiences tenues dans les salles d'audience du Tribunal cantonal ou d'un tribunal d'arrondissement par ces autorités
-ou l'un de leurs membres, sauf en matière de poursuites et de faillites, les avocats et les stagiaires portent la robe ou un
-vêtement noir.
+Lors d'audiences tenues dans les salles d'audience des autorités judiciaires, sauf en matière de poursuites et de faillites, les
+représentants du Ministère public, les avocats et les stagiaires portent la robe ou un vêtement noir.
 Art. 93
 
 Huissiers
@@ -1032,15 +1031,15 @@ procès-verbal peut se référer au rôle des affaires.
 
 Les registres et le catalogue des archives sont visés, à la date de la remise, par le chef d'office entrant en fonction et par
 son prédécesseur, son représentant ou celui de ses héritiers.
+Art. 96a
+Siège du Tribunal des baux 2
+1
+Le Tribunal des baux a son siège à Lausanne (art. 3, al. 1 LJB A).
 
 173.01.3
 
 Organisation judiciaire
 
-Art. 96a
-Siège du Tribunal des baux 2
-1
-Le Tribunal des baux a son siège à Lausanne (art. 3, al. 1 LJB A).
 Art. 96b
 Greffiers 2
 1
@@ -1060,7 +1059,7 @@ Disposition finale
 Art. 97
 1
 
-Le présent règlement entre en vigueur le 1 er janvier 2008.
+Le présent règlement entre en vigueur le 1er janvier 2008.
 
 2
 
@@ -1071,7 +1070,7 @@ Tableau des modifications ( RAOJ )
 173.01.3
 
 en vigueur
-Etat au 01.01.2011
+Etat au 01.05.2011
 
 Règlement d'administration de l'ordre judiciaire (RAOJ)
 
@@ -1159,10 +1158,15 @@ Art.
 
 Alinéa(s)
 1
+
+En vigueur le
+
 1
 1
 
-En vigueur le
+173.01.3-03
+
+modif. en
 
 Etat
 Modification
@@ -1175,12 +1179,69 @@ Abrogation
 Introduction
 Introduction
 
+(RA/FAO 10.05.2011)
+
 historique
 historique
 historique
 historique
 historique
 historique
+historique
+historique
+historique
+
+ev le 01.05.2011
+
+(RA/FAO 10.05.2011)
+
+bloc le 19.04.2011
+Art.
+77
+92
+
+Alinéa(s)
+
+En vigueur le
+
+2
+
+173.01.3-04
+
+modif. en
+
+Etat
+Modification
+Modification
+
+(RA/FAO 20.12.2011)
+
+historique
+historique
+
+ev le 01.07.2012
+
+(RA/FAO 20.12.2011)
+
+bloc le 14.06.2011
+Actes liés
+Art.
+75
+75
+76
+
+Alinéa(s)
+1
+2
+1
+
+En vigueur le
+
+Etat
+Modification
+Abrogation
+Modification
+
 historique
 historique
 historique
@@ -1282,7 +1343,8 @@ Art. 27
 
 lien vers article
 
-Comm. A : Loi du 31.10.2006 sur la juridiction pénale des mineurs ( RSV 312.05)
+Comm. A : Loi du 02.02.2010 d'introduction de la loi fédérale du 20.03.2009 sur la procédure applicable
+aux mineurs ( RSV 312.05)
 
 Art. 30
 
@@ -1330,15 +1392,15 @@ conformément à l'article 27, alinéa 2, LP ( RSV 280.07.1)
 
 Art. 36
 
-professionnels
-
 lien vers article
 
 Comm. A : Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
-Comm. B : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés ( RSV 179.11)
+
+professionnels
 
 autorisés
 
+Comm. B : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés ( RSV 179.11)
 Comm. C : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 Comm. D : Code pénal suisse du 21.12.1937 (RS 311.0)
 Comm. E : Règlement du 24.06.2003 concernant la garantie des agents d'aﬀaires brevetés ( RSV
