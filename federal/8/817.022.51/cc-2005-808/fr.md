@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/808"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires génétiquement modifiées (ODAlGM)"
 short: "ODAlGM"
 lang: "fr"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20101101-fr-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20110501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20110501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DFI
 sur les denrées alimentaires génétiquement modifiées
 (ODAlGM)
-du 23 novembre 2005 (Etat le 1er novembre 2010)
+du 23 novembre 2005 (Etat le 1er mai 2011)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 22, al. 4, 23, al. 2, 24, al. 5, 25, al. 2, 26, al. 5, et 80, al. 9, de l’ordonnance
@@ -96,7 +96,6 @@ Demande d’autorisation
 1 La demande d’autorisation pour un produit OGM doit être soumise à l’Office
 
 fédéral de la santé publique (OFSP) dans une des langues officielles ou en anglais.
-
 2 Elle doit comporter:
 
 a.3 les indications définies à l’annexe 1;
@@ -141,7 +140,6 @@ l’art. 22, al. 2, ODAlOUs.6
 
 devient caduque si aucune demande de renouvellement n’a été déposée avant
 l’expiration de la durée de validité.
-
 4 Elle
 
 est renouvelée pour autant que de nouvelles connaissances scientifiques
@@ -252,11 +250,9 @@ Art. 7
 1 Les denrées alimentaires et les additifs qui sont des produits OGM doivent porter
 
 l’indication «produit à partir de X génétiquement modifié»8.
-
 2 Les auxiliaires technologiques qui sont des produits OGM et qui sont remis comme
 
 tels doivent porter l’indication visée à l’al. 1.
-
 3 Les
 
 denrées alimentaires qui contiennent des microorganismes génétiquement
@@ -268,8 +264,8 @@ ils doivent porter sur l’étiquette l’indication «génétiquement modifié�
 
 tement après le nom de l’ingrédient, de la substance ou du microorganisme en question. S’il n’existe pas de liste des ingrédients, l’indication doit apparaître à proximité
 de la dénomination spécifique du produit.
-
 5 Lorsqu’un ingrédient ou une substance figure déjà dans la liste des ingrédients ou
+
 dans la dénomination spécifique comme étant «produit à partir de X», l’indication
 peut être abrégée en «génétiquement modifié».
 6 Si
@@ -293,7 +289,6 @@ lorsqu’il peut être prouvé que les mesures appropriées ont été prises pou
 prévenir la présence d’un tel matériel dans l’ingrédient.
 
 7bis On peut renoncer à l’indication pour les denrées alimentaires, les additifs ou les
-
 auxiliaires technologiques:
 
 8
@@ -314,13 +309,15 @@ Y = nom des microorganismes génétiquement modifiés.
 
 Denrées alimentaires génétiquement modifiées
 
-817.022.51
-
 c.
 
+817.022.51
+
 si la fabrication a lieu en milieu confiné au sens de l’art. 3, let. d, de l’ordonnance du 25 août 1999 sur l’utilisation confinée10.11
+
 8 Les denrées alimentaires, les additifs et les auxiliaires technologiques peuvent
 porter l’indication «produit sans recours au génie génétique»:
+
 a.
 
 s’il peut être prouvé, à l’aide d’une documentation sans faille:
@@ -760,19 +757,21 @@ Restrictions/conditions
 
 Maïs NK603
 MON-ØØ6Ø3-6
-
-aucune
-
 Maïs GA21
 MON-ØØØ21-9
+Maïs 1507
+DAS-Ø15Ø7-1
 
 aucune
 
 21
 
+aucune
+aucune
+
 Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1057).
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 15 oct. 2010, en vigueur depuis
-le 1er nov. 2010 (RO 2010 4667).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 13 avril 2011, en vigueur depuis
+le 1er mai 2011 (RO 2011 1409).
 
 11
 
