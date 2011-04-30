@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/809"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les objets et matériaux"
 lang: "fr"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/809/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-809-20100401-fr-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/809/20110501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-809-20110501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les objets et matériaux
 
 817.023.21
 
-du 23 novembre 2005 (Etat le 1er avril 2010)
+du 23 novembre 2005 (Etat le 1er mai 2011)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 34, al. 2, de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires
@@ -231,7 +231,7 @@ d.
 de la nécessité technologique de l’emploi de la substance visée.
 
 3 Il limite l’autorisation et la publie dans la Feuille officielle suisse du commerce.
-4 ...2
+4 …2
 
 Art. 9
 
@@ -2590,7 +2590,7 @@ Objets et matériaux
 s. list III.11
 s. list III.11
 
-for use only in polyesters (PET,...)
+for use only in polyesters (PET,…)
 
 0,04 (e.a. Antimony)
 
@@ -2904,8 +2904,8 @@ containing: a) 5,7-di-tert-butyl-3-(3,4-dimethylphenyl)-3H-benzofuran2-one (80 t
 3,5-Di-tert-butyl-4-hydroxybenzylphosphonic acid, monoethyl ester,
 065140-91-2
 calcium salt
-000461-58-5
 Dicyanodiamide
+000461-58-5
 N,N’-Dicyclohexyl-2,6-naphthalene dicarboxamide
 153250-52-3
 Diethyleneglycol
@@ -6838,20 +6838,23 @@ Annexe 619
 (art. 26g et 26i)
 
 Listes des substances admises pour la fabrication des encres
-d’emballage et exigences y relatives20
-La liste des substances admises au 1er avril 2010 pour la fabrication des encres
+d’emballage et exigences qui y sont liées20
+La liste des substances admises au 1er mai 2011 pour la fabrication des encres
 d’emballage et les exigences qui y sont liées peuvent être obtenues auprès de
-l’Office fédéral de la santé publique, 3003 Berne et sont publiées sur son site Internet à l’adresse suivante:
+l’Office fédéral de la santé publique21. Elles sont publiées sur son site Internet à
+l’adresse suivante:
 www.bag.admin.ch/encres_emballage
 
 19
 
 20
+21
 
 96
 
 Introduite par le ch. II 2 de l’O du DFI du 7 mars 2008 (RO 2008 1061). Nouvelle teneur
-selon le ch. I de l’O de l’OFSP du 11 mars 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 977).
+selon le ch. I de l’O de l’OFSP du 4 avril 2011, en vigueur depuis le 1er mai 2011
+(RO 2011 1411).
 Conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles
 (RS 170.512), l’annexe 6 n’est plus publiée au RO.
+Office fédéral de la santé publique, 3003 Berne.

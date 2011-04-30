@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/809"
 title: "Ordinanza del DFI del 23 novembre 2005 sui materiali e gli oggetti"
 lang: "it"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/809/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-809-20100401-it-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/809/20110501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-809-20110501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sui materiali e gli oggetti
 
 817.023.21
 
-del 23 novembre 2005 (Stato 1° aprile 2010)
+del 23 novembre 2005 (Stato 1° maggio 2011)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 34 capoverso 2 dell’ordinanza del 23 novembre 20051 sulle derrate
@@ -73,7 +73,7 @@ RS 817.02
 
 817.023.21
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 4 Se i materiali e gli oggetti non sono consegnati ai consumatori, le indicazioni
 
@@ -223,7 +223,7 @@ Abrogato dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 20
 817.023.21
 Art. 9
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Requisiti
 
@@ -343,7 +343,7 @@ plastica.
 817.023.21
 Art. 17
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Autorizzazione di ulteriori sostanze
 
@@ -469,7 +469,7 @@ Vendita di pubblicazioni federali, 3003 Berna.
 817.023.21
 Art. 26
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Coloranti
 
@@ -546,7 +546,7 @@ ro di commercio.
 
 RS 817.022.31
 Introdotta dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4989). Vedi anche le disp. fin. di detta modifica qui appresso.
+(RU 2006 4989). Vedi anche le disp. fin. di detta mod. qui appresso.
 
 Materiali e oggetti
 
@@ -620,7 +620,7 @@ Introdotta dal n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1061).
 817.023.21
 Art. 26h
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Obbligo di annunciare altre sostanze
 
@@ -743,7 +743,7 @@ RU 2010 977
 
 817.023.21
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Allegato 114
 (art. 7, 9 cpv. 2–4 e 16 cpv. 3)
@@ -803,8 +803,8 @@ Gli additivi di cui al numero 2.1 non possono superare i valori limite riportati
 
 12
 
-Nuovo testo giusta il n. I dell’O dell'UFSP dell' 11 mar. 2010, in vigore dal 1° apr. 2010
-(RU 2010 977). Vedi anche le disp. fin. di detta modifica qui avanti.
+Nuovo testo giusta il n. I dell’O dell’UFSP dell’ 11 mar. 2010, in vigore dal 1° apr. 2010
+(RU 2010 977). Vedi anche le disp. fin. di detta mod. qui avanti.
 
 Materiali e oggetti
 
@@ -874,7 +874,7 @@ per dm2.
 
 817.023.21
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Per i sali (compresi i sali doppi e i sali acidi) di zinco di acidi, fenoli o alcoli
 autorizzati, si applica un limite di migrazione specifica (LMS) totale di
@@ -1118,7 +1118,7 @@ N. CAS
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 5
 
@@ -1319,7 +1319,7 @@ N. CAS
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 QMA = n.d. (DL = 0,02 mg/6 dm2)
 Comonomer for polymeric additive
@@ -1505,7 +1505,7 @@ N. CAS
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 0,05
 
@@ -1709,7 +1709,7 @@ N. CAS
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 0,05
 0,05
@@ -1905,7 +1905,7 @@ N. CAS
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 n.d. (DL = 0,01, e.a.
 Acrylamide)
@@ -2109,7 +2109,7 @@ N. CAS
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 6 (T) (e.a. Acetaldehyde)
 
@@ -2301,7 +2301,7 @@ N. CAS
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 w. Trimellitic anhydride
 
@@ -2420,7 +2420,7 @@ Osservazioni
 Parte B: Elenco di monomeri e altre sostanze di partenza che possono continuare a essere utilizzati in attesa
 di una decisione in merito all’inclusione nella parte A dell’elenco 1
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 817.023.21
 
@@ -2547,7 +2547,7 @@ N. CAS
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 s. list III.11
 s. list III.11
@@ -2728,7 +2728,7 @@ N. CAS
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 15 (T)
 
@@ -2888,7 +2888,7 @@ Dipentaerythritol
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 5
 30 (T)
@@ -3037,7 +3037,7 @@ N. CAS
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 3
 Valore limite di migrazione
@@ -3172,7 +3172,7 @@ N. CAS
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 30 (T)
 6 (T)
@@ -3328,7 +3328,7 @@ Neodecanoic acid, cobalt salt
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 6
 
@@ -3531,7 +3531,7 @@ N. CAS
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 068439-49-6
 009005-64-5
@@ -3654,7 +3654,7 @@ N. CAS
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 3
 Valore limite di migrazione
@@ -3798,7 +3798,7 @@ N. CAS
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 1 (T) (e.a. Barium)
 
@@ -3955,7 +3955,7 @@ N. CAS
 1
 Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 s. list III.14.3
 
@@ -4054,7 +4054,7 @@ del derivato BADGE.2H2O.
 
 817.023.21
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 5.2
 
@@ -4220,7 +4220,7 @@ Vedi numero 9.6
 
 10.2
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Polidimetilsilossano che termina con un 3-aminopropile polimerizzato con
 4,4’-diisocianato di dicicloesilmetano
@@ -4345,7 +4345,7 @@ più bassa.
 
 18
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Esteri dell’acido metacrilico
 La somma della migrazione degli esteri dell’acido metacrilico non deve
@@ -4447,7 +4447,7 @@ per poliesteri (PET, PBT).
 
 25
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Carbone attivo
 Da impiegare unicamente nel PET e con una quantità massima di 10 mg per
@@ -4553,7 +4553,7 @@ Frazione PM < 1000 inferiore allo 0,5 per cento di massa
 
 29
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Omopolimeri e/o copolimeri idrogenati del 1-decile e/o dodecile
 e/o 1-ottile
@@ -4656,7 +4656,7 @@ inferiore o uguale a 1 % (m/m) di sostanza.
 
 817.023.21
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Denominazione
 
@@ -4760,7 +4760,7 @@ N,N’ dipalmitolo e N,N’ dioliolo
 
 Denominazione
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Limitazioni
 
@@ -4858,7 +4858,7 @@ oli alimentari con ossido di polietilene
 
 817.023.21
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Allegato 3
 (art. 16 cpv. 2)
@@ -4971,7 +4971,7 @@ alimentari
 
 817.023.21
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Denominazione
 
@@ -5099,7 +5099,7 @@ alimentari.
 
 Denominazione
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Limitazioni
 
@@ -5192,7 +5192,7 @@ fissati al numero 1 per il recipiente corrispondente.
 
 817.023.21
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Allegato 518
 
@@ -5229,9 +5229,9 @@ decisione in merito all’inclusione nella parte A, a condizione che rispettino 
 
 72
 
-Introdotto dal n. II cpv. 2 dell’O del DFI del 15 nov. 2006 (RU 2006 4989).
-Nuovo testo giusta il n. I dell’O dell'UFSP dell' 11 mar. 2010, in vigore dal 1° apr. 2010
-(RU 2010 977). Vedi anche le disp. fin. di detta modifica qui avanti.
+Introdotto dal n. II cpv. 2 dell’O del DFI del 15 nov. 2006 (RU 2006 4989). Nuovo
+testo giusta il n. I dell’O dell’UFSP dell’ 11 mar. 2010, in vigore dal 1° apr. 2010
+(RU 2010 977). Vedi anche le disp. fin. di detta mod. qui avanti.
 
 73
 
@@ -6759,17 +6759,20 @@ Allegato 619
 
 Elenco delle sostanze ammesse per la fabbricazione
 degli inchiostri per imballaggi e requisiti in merito20
-L’elenco delle sostanze ammesse il 1° aprile 2010 per la fabbricazione degli inchiostri per imballaggi e i relativi requisiti possono essere ottenuti presso l’Ufficio
-federale della sanità pubblica, 3003 Berna e sono pubblicati sul suo sito Internet
-all’indirizzo seguente:
+L’elenco delle sostanze ammesse il 1° maggio 2011 per la fabbricazione degli
+inchiostri per imballaggi e i relativi requisiti possono essere ottenuti presso l’Ufficio
+federale della sanità pubblica21 e sono pubblicati sul suo sito Internet all’indirizzo
+seguente:
 www.bag.admin.ch/inchiostri_imballaggi
 
 19
 20
+21
 
 96
 
 Introdotto dal n. II 2 dell’O del DFI del 7 mar. 2008 (RU 2008 1061). Nuovo testo giusta
-il n. I dell’O dell'UFSP dell' 11 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 977).
+il n. I dell’O dell’UFSP del 4 apr. 2011, in vigore dal 1° mag. 2011 (RU 2011 1411).
 Ai sensi dell’art. 5 cpv. 1 della legge del 18 giu. 2004 sulle pubblicazioni ufficiali
 (RS 170.512), l’all. 6 non è più pubblicato nella Raccolta ufficiale delle leggi federali.
+Ufficio federale della sanità pubblica, 3003 Berna.

@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/809"
 title: "Verordnung des EDI vom 23. November 2005 über Bedarfsgegenstände"
 lang: "de"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/809/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-809-20100401-de-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/809/20110501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-809-20110501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 817.023.21
 
-vom 23. November 2005 (Stand am 1. April 2010)
+vom 23. November 2005 (Stand am 1. Mai 2011)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 34 Absatz 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 20051 (LGV),
@@ -340,17 +340,18 @@ fen oder Stoffgruppen unter Einhaltung der dort genannten Voraussetzungen herges
 
 den in Anhang 3 aufgeführten Stoffen oder Stoffgruppen unter Einhaltung der dort
 genannten Voraussetzungen hergestellt werden.
-3 Kunststoffbeschichtete Zellglasfolien dürfen vor dem Anbringen der Beschichtung
 
-nur aus den in Anhang 2 aufgeführten Stoffen oder Stoffgruppen unter Einhaltung
-der dort genannten Voraussetzungen hergestellt werden. Die Kunststoffbeschichtung
-darf nur aus den in Anhang 1 aufgeführten Stoffen oder Stoffgruppen unter Berück5
+5
 
 817.023.21
 
 Lebensmittel und Gebrauchsgegenstände
 
-sichtigung der Anforderungen an Materialien und Gegenstände aus Kunststoff
+3 Kunststoffbeschichtete Zellglasfolien dürfen vor dem Anbringen der Beschichtung
+
+nur aus den in Anhang 2 aufgeführten Stoffen oder Stoffgruppen unter Einhaltung
+der dort genannten Voraussetzungen hergestellt werden. Die Kunststoffbeschichtung
+darf nur aus den in Anhang 1 aufgeführten Stoffen oder Stoffgruppen unter Berücksichtigung der Anforderungen an Materialien und Gegenstände aus Kunststoff
 hergestellt werden.
 4 Vorbehalten bleiben die Artikel 17 und 18.
 
@@ -528,7 +529,7 @@ Heute: 9. Ausgabe. In der AS nicht veröffentlicht; zu beziehen beim BBL, Verkau
 Bundespublikationen, 3003 Bern.
 SR 817.022.31
 Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4989). Siehe hiernach die Schlussbestimmung der genannten Änd..
+(AS 2006 4989). Siehe hiernach die Schlussbestimmung der genannten Änd.
 
 Bedarfsgegenstände
 
@@ -621,7 +622,7 @@ Lösungsmitteln, Trockenstoffen sowie weiteren Additiven hergestellt und durch e
 geeignetes Druck- oder Lackierverfahren auf die Bedarfsgegenstände aufgebracht.
 3 In ihrem fertigen Zustand sind Verpackungstinten-Schichten dünne Schichten aus
 
-trockener oder erhärteter Drucktinte oder Druckfarbe auf der Oberfläche Bedarfsgegenstände.
+trockener oder erhärteter Drucktinte oder Lacke auf der Oberfläche von Bedarfsgegenständen.
 Art. 26g
 
 Zulässige Stoffe
@@ -669,9 +670,7 @@ packungstinten die darin enthaltenen Stoffe nur in Mengen, die gesundheitlich
 unbedenklich sind und keine inakzeptable Veränderung der Zusammensetzung oder
 der organoleptischen Eigenschaften der Lebensmittel herbeiführen, an Lebensmittel
 abgeben.
-2 Bei den Stoffen nach Absatz 1 dürfen die in Anhang 6 beziehungsweise Anhang 1
 
-aufgeführten Migrationsgrenzwerte nicht überschritten werden.
 7
 
 10
@@ -683,6 +682,9 @@ Bedarfsgegenstände
 
 817.023.21
 
+2 Bei den Stoffen nach Absatz 1 dürfen die in Anhang 6 beziehungsweise Anhang 1
+
+aufgeführten Migrationsgrenzwerte nicht überschritten werden.
 3 Verpackungstinten
 
 müssen nach den branchenüblichen Leitfäden für die Gute
@@ -746,9 +748,7 @@ Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 Übergangsbestimmungen zur Änderung vom 11. März 201013
 Bedarfsgegenstände, die den Änderungen vom 11. März 2010 der Anhänge 1 und 5
 dieser Verordnung nicht entsprechen, dürfen noch bis zum 31. März 2011 nach
-bisherigem Recht hergestellt und eingeführt werden. Sie dürfen noch bis zur
-Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben
-werden.
+bisherigem Recht hergestellt und eingeführt werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
 12
 13
@@ -1815,7 +1815,6 @@ Methacrylic acid, sec-butyl ester
 Methacrylic acid, tert-butyl ester
 Methacrylic acid, cyclohexyl ester
 Methacrylic acid, diester with 1,4-butanediol
-
 Methacrylic acid, diester with ethyleneglycol
 Methacrylic acid, 2-(dimethylamino)ethyl ester
 Methacrylic acid, 2,3-epoxypropyl ester
@@ -1835,10 +1834,6 @@ s. 2-Methyl-1,3-butadiene
 4
 Bemerkungen
 
-0,05
-n.d. (DL = 0,02, a.t.i.)
-QMA = 0,02 mg/6 dm2
-
 30 (T)
 w. Maleic anhydride
 30 (T) (e.a. Maleic acid)
@@ -1857,6 +1852,9 @@ s. list III.18
 s. list III.18
 0,05
 0,05
+0,05
+n.d. (DL = 0,02, a.t.i.)
+QMA = 0,02 mg/6 dm2
 
 5
 
@@ -3975,7 +3973,9 @@ Bemerkungen
 
 817.023.21
 
-Bedarfsgegenstände AS 2010
+Bedarfsgegenstände
+
+817.023.21
 
 III
 
@@ -4060,9 +4060,11 @@ Die Verwendung von NOGE für die Herstellung von Konserveninnenbeschichtungen is
 
 52
 
-Bedarfsgegenstände AS 2010
+817.023.21
 
 6
+
+Bedarfsgegenstände
 
 Aromatische Amine
 Bedarfsgegenstände dürfen primäre aromatische Amine nicht in einer nachweisbaren Menge abgeben (DL: 0,01 mg/kg Lebensmittel oder Lebensmittelsimulans, analytische Toleranz eingeschlossen). Von dieser Beschränkung
@@ -4146,7 +4148,7 @@ Chrom(VI)-Pigmente dürfen nicht verwendet werden.
 
 53
 
-Bedarfsgegenstände AS 2010
+Bedarfsgegenstände
 
 f.
 g.
@@ -4156,6 +4158,7 @@ Blei
 Quecksilber
 Selen
 
+817.023.21
 0,01 Massenprozent
 0,005 Massenprozent
 0,01 Massenprozent
@@ -4228,9 +4231,11 @@ Die Fraktion mit Molekulargewicht unter 1000 sollte 1 Massenprozent nicht
 
 54
 
-Bedarfsgegenstände AS 2010
+817.023.21
 
 11
+
+Bedarfsgegenstände
 
 Polyhydroxyaminether (PHAE)
 Dieses Thermoplast, gebildet aus Resorcinol-Diglycidylether, BADGE,
@@ -4287,9 +4292,11 @@ Die Verwendung von Azodicarbonamid ist verboten.
 
 55
 
-Bedarfsgegenstände AS 2010
+Bedarfsgegenstände
 
 16
+
+817.023.21
 
 Weichmacherhaltige PVC- und PVDC-Folien
 Die Verwendung von Phthalaten als Weichmacher für PVC- und PVDCFolien, die in Kontakt mit Lebensmitteln kommen, ist verboten.
@@ -4345,9 +4352,11 @@ Gegenständen
 
 56
 
-Bedarfsgegenstände AS 2010
+817.023.21
 
 20
+
+Bedarfsgegenstände
 
 Ethylencarbonat
 Rückstandsgehalt von 5 mg/kg Hydrogel bei einem Verhältnis von
@@ -4381,14 +4390,16 @@ ermittelt nach Hydrolyse als Mischung von 3-D-Hydroxybuttersäure und
 Beschreibung
 Nach Isolierung weisses bis cremefarbenes Pulver.
 Löslichkeit
-Löslich in Chlorkohlenwasserstoffen, z. B.Chloroform, Dichlormethan,
+Löslich in Chlorkohlenwasserstoffen, z. B. Chloroform, Dichlormethan,
 jedoch praktisch unlöslich in Ethanol, aliphatischen Alkanen und Wasser.
 Einschränkung
 QMA für Crotonsäure beträgt 0,05 mg/6 dm2.
 
 57
 
-Bedarfsgegenstände AS 2010
+Bedarfsgegenstände
+
+817.023.21
 
 Reinheit
 Vor dem Granulieren darf der Ausgangsstoff (Copolymerpulver) enthalten:
@@ -4438,7 +4449,9 @@ Destillation, Hydrierung und Weiterverarbeitung.
 
 58
 
-Bedarfsgegenstände AS 2010
+817.023.21
+
+Bedarfsgegenstände
 
 Eigenschaften:
 Viskosität: >3 Pa.s bei 120 °C
@@ -4488,7 +4501,9 @@ b. Weichmacher in Einwegmaterialien und -gegenständen, die mit fettfreien Leben
 Beikost für Säuglinge und Kleinkinder;
 59
 
-Bedarfsgegenstände AS 2010
+Bedarfsgegenstände
+
+817.023.21
 
 c.
 
@@ -4545,11 +4560,13 @@ Zusatzstoffverordnung vom 22. Juni 2007 (SR 817.022.31).
 
 Polyvinylpyrrolidon
 Der Stoff muss den in Anhang 8 der Zusatzstoffverordnung vom
-22. Juni 2007 (SR 817.022.31) festgelegten Reinheitskriterien für Polyvinylpyrrolidon E 1201 enstprechen.
+22. Juni 2007 (SR 817.022.31) festgelegten Reinheitskriterien für Polyvinylpyrrolidon E 1201 entsprechen.
 
 60
 
-Bedarfsgegenstände AS 2010
+817.023.21
+
+Bedarfsgegenstände
 
 Anhang 2
 (Art. 16 Abs. 1 und 3)
@@ -4616,7 +4633,9 @@ als 1 Prozent (m/m)
 
 61
 
-Bedarfsgegenstände AS 2010
+Bedarfsgegenstände
+
+817.023.21
 
 Bezeichnung
 
@@ -4655,9 +4674,11 @@ Stärke und Stärkemehl
 
 62
 
-Bedarfsgegenstände AS 2010
+817.023.21
 
 Bezeichnung
+
+Bedarfsgegenstände
 
 Einschränkungen
 
@@ -4699,10 +4720,11 @@ Natriumsalz
 
 63
 
-Bedarfsgegenstände AS 2010
+Bedarfsgegenstände
 
 Bezeichnung
 
+817.023.21
 Einschränkungen
 
 – Isopropylnaphthalinsulfonat, Natriumsalz
@@ -4751,9 +4773,11 @@ der unbeschichteten Folie
 
 64
 
-Bedarfsgegenstände AS 2010
+817.023.21
 
 Bezeichnung
+
+Bedarfsgegenstände
 
 Einschränkungen
 
@@ -4790,7 +4814,9 @@ Freies Formaldehyd: nicht mehr als
 
 65
 
-Bedarfsgegenstände AS 2010
+Bedarfsgegenstände
+
+817.023.21
 
 Bezeichnung
 
@@ -4808,7 +4834,9 @@ Speiseölen und Polyethylenoxid
 
 66
 
-Bedarfsgegenstände AS 2010
+817.023.21
+
+Bedarfsgegenstände
 
 Anhang 3
 (Art. 16 Abs. 2)
@@ -4869,10 +4897,11 @@ polyvalenten C2–C6-Alkoholen
 oder Gemische dieser Alkohole
 67
 
-Bedarfsgegenstände AS 2010
+Bedarfsgegenstände
 
 Bezeichnung
 
+817.023.21
 Einschränkungen
 
 – Kolophonium und/oder seine Polymerisations-, Hydrierungs- oder
@@ -4911,7 +4940,9 @@ Lebensmitteln
 Nicht mehr als 4,0 mg/dm2 des Lacks auf
 der Berührungsfläche mit den Lebensmitteln
 
-Bedarfsgegenstände AS 2010
+817.023.21
+
+Bedarfsgegenstände
 
 Bezeichnung
 
@@ -4964,10 +4995,11 @@ Butyl-, Amyl- und Oleylalkoholen
 
 69
 
-Bedarfsgegenstände AS 2010
+Bedarfsgegenstände
 
 Bezeichnung
 
+817.023.21
 Einschränkungen
 
 – Montanwachs, einschliesslich
@@ -5022,9 +5054,11 @@ Die Gesamtmenge der Substanzen darf
 – Isobutylacetat
 70
 
-Bedarfsgegenstände AS 2010
+817.023.21
 
 Bezeichnung
+
+Bedarfsgegenstände
 
 Einschränkungen
 
@@ -5049,8 +5083,9 @@ auf der Berührungsfläche mit den Lebensmitteln
 
 71
 
-Bedarfsgegenstände AS 2010
+Bedarfsgegenstände
 
+817.023.21
 Anhang 4
 (Art. 20)
 
@@ -5111,7 +5146,9 @@ Bst. b und c) des Behälters allein bezogen. Für die Beurteilung gelten die
 Grenzwerte in mg/dm2 oder mg/l, wie sie in Ziff. 1 für den entsprechenden
 Behälter festgelegt sind.
 
-Bedarfsgegenstände AS 2010
+817.023.21
+
+Bedarfsgegenstände
 
 Anhang 518
 (Art. 26b und 26d)
@@ -5215,8 +5252,6 @@ Migrationsgrenzwert
 
 75
 
-1-Dodecene
-
 000506-30-9
 001302-78-9
 002634-33-5
@@ -5264,7 +5299,6 @@ Dipropyleneglycol
 000112-34-5
 025265-71-8
 000110-98-5
-000112-41-4
 
 2
 CAS Nr.
@@ -5273,8 +5307,6 @@ CAS Nr.
 Bezeichnung
 
 Bedarfsgegenstände
-
-0,05
 
 3 (T) (w. Ethyleneglycol monobutyl ether)
 
@@ -5295,8 +5327,10 @@ Migrationsgrenzwert
 
 76
 
+000112-41-4
 027176-87-0
 
+1-Dodecene
 Dodecylbenzenesulphonic acid
 Dodecylsulphuric acid, salts
 Ethanol
@@ -5320,7 +5354,6 @@ Hydroxyethylcellulose
 Hydroxyethyl starch
 12-Hydroxystearic acid, calcium salt
 Iron oxide
-Lauric acid
 000064-17-5
 000100-41-4
 009004-57-3
@@ -5342,7 +5375,6 @@ Lauric acid
 009005-27-0
 003159-62-4
 001332-37-2
-000143-07-7
 
 2
 CAS Nr.
@@ -5359,6 +5391,7 @@ Lebensmittel und Gebrauchsgegenstände
 
 0,6
 
+0,05
 30
 
 3
@@ -5367,13 +5400,16 @@ Migrationsgrenzwert
 
 817.023.21
 
-77
-
-061791-12-6
-009004-99-3
-
 025322-68-3
 
+Polydimethylsiloxane, gamma-hydroxypropylated
+Polyethyleneglycol
+Polyethyleneglycol esters of aliphatic monocarboxylic acids (C6-C22)
+Polyethyleneglycol ester of castor oil
+
+77
+
+000143-07-7
 001309-42-8
 001309-48-4
 011129-60-5
@@ -5395,6 +5431,7 @@ Migrationsgrenzwert
 009016-00-6
 063148-62-9
 
+Lauric acid
 Magnesium hydroxide
 Magnesium oxide
 Manganese oxide
@@ -5415,11 +5452,7 @@ Polyacrylic acid, ammonium salt
 Polyacrylic acid, sodium salt
 Polydimethylsiloxane
 
-Polydimethylsiloxane, gamma-hydroxypropylated
-Polyethyleneglycol
-Polyethyleneglycol esters of aliphatic monocarboxylic acids (C6-C22)
-Polyethyleneglycol ester of castor oil
-Polyethyleneglycol monostearate
+061791-12-6
 
 2
 CAS Nr.
@@ -5456,8 +5489,8 @@ Migrationsgrenzwert
 001310-73-2
 000110-44-1
 001338-43-8
-001338-41-6
 
+009004-99-3
 009005-64-5
 009005-65-6
 009005-66-7
@@ -5475,6 +5508,7 @@ Migrationsgrenzwert
 014808-60-7
 000069-72-7
 
+Polyethyleneglycol monostearate
 Polyethyleneglycol sorbitan monolaurate
 Polyethyleneglycol sorbitan monoleate
 Polyethyleneglycol sorbitan monopalmitate
@@ -5498,7 +5532,6 @@ Silicon dioxide
 Sodium hydroxide
 Sorbic acid
 Sorbitan monooleate
-Sorbitan monostearate
 
 2
 CAS Nr.
@@ -5516,6 +5549,7 @@ Migrationsgrenzwert
 
 817.023.21
 
+001338-41-6
 008001-22-7
 009005-25-8
 000057-11-4
@@ -5534,6 +5568,7 @@ Migrationsgrenzwert
 020427-58-1
 001314-13-2
 
+Sorbitan monostearate
 Soybean oil
 Starch, edible
 Stearic acid
@@ -6655,29 +6690,29 @@ Grenzwert der Migration
 
 817.023.21
 
-817.023.21
-
 Bedarfsgegenstände
 
+817.023.21
 Anhang 619
 (Art. 26g und 26i)
 
-Listen der zulässigen Stoffe für die Herstellung von
-Verpackungstinten und Anforderungen an diese Stoffe20
-Die Liste der am 1. April 2010 zugelassenen Stoffe und die damit verbundenen
-Anforderungen können beim Bundesamt für Gesundheit, 3003 Bern bezogen werden
-und werden auf dessen Website unter folgender Adresse veröffentlicht:
+Liste der zulässigen Stoffe für die Herstellung von
+Verpackungstinten und der Anforderungen an diese Stoffe20
+Die Liste der am 1. Mai 2011 für die Herstellung von Verpackungstinten zugelassenen Stoffe und der Anforderungen an diese Stoffe kann beim Bundesamt für Gesundheit21 bezogen werden. Sie ist auf dessen Website unter folgender Adresse
+veröffentlicht:
 www.bag.admin.ch/verpackungstinten
 
 19
 
 20
+21
 
 Eingefügt durch Ziff. II 2 der V des EDI vom 7. März 2008 (AS 2008 1061). Fassung
-gemäss Ziff. I der V des BAG vom 11. März 2010, in Kraft seit 1. April 2010
-(AS 2010 977).
-Anhang 6 wird nach Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004
+gemäss Ziff. I der V des BAG vom 4. April 2011, in Kraft seit 1. Mai 2011
+(AS 2011 1411).
+Anhang 6 wird nach Artikel 5 Absatz 1 des Publikationsgesetzes vom 18. Juni 2004
 (SR 170.512) nicht mehr in der Amtlichen Sammlung des Bundesrechts veröffentlicht.
+Bundesamt für Gesundheit, 3003 Bern.
 
 97
 
