@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.01.7"
 title: "RÈGLEMENT sur le port de la robe judiciaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/df3837d9-56ec-4f35-a800-1dfdb93a4077/html"
+version: "2011-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/221a21b1-c5e1-400e-969b-ecd6e0492009/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21057"
 format: "portal-html"
 ---
@@ -57,7 +57,7 @@ arrête
 
 ###### Art. 4[^7]
 
-<sup>1</sup> Les présidents, vice-présidents, juges, juges suppléants et collaborateurs judiciaires du Tribunal des mineurs portent un vêtement noir ou foncé lors des audiences de la chambre.
+<sup>1</sup> Les présidents, vice-présidents, juges assesseurs et collaborateurs judiciaires du Tribunal des mineurs portent un vêtement noir ou foncé lors des audiences de jugement.
 
 ###### Art. 5[^8]
 
