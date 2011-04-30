@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2007-11-26"
-source: "https://zh.odat.ch/cc/171.11-059.html"
+version: "2011-05-01"
+source: "https://zh.odat.ch/cc/171.11-073.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22463"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -79,7 +79,7 @@ Das Präsidium bestimmt mit der Einladung zur Sitzung die Reihenfolge der Verhan
 
 ###### § 11 Vorberatung
 
-<sup>1</sup> Die Ratsgeschäfte, ausgenommen Motionen, Postulate, Interpellationen, Anfragen und Wahlen, werden einer Kommission zur Vorberatung zugewiesen und auf Grund des Kommissionsberichts beraten. Vorbehalten sind abweichende Anordnungen des Gesetzes oder dieses Reglements.
+<sup>1</sup> Die Ratsgeschäfte, ausgenommen Motionen, Postulate, Interpellationen, Anfragen und Wahlen, werden einer Kommission zur Vorberatung zugewiesen und aufgrund des Kommissionsberichts beraten. Vorbehalten sind abweichende Anordnungen des Gesetzes oder dieses Reglements.
 
 <sup>2</sup> Der Geschäftsleitung obliegt die Vorbereitung der Erwahrung der Ergebnisse von Volksabstimmungen und Volkswahlen.
 
@@ -424,11 +424,13 @@ Die Geschäftsleitung sorgt für die redaktionelle Bereinigung von Verfassungsvo
 
 ## 2. Kommissionen
 
-###### § 58[^12] a. Aufsichtskommissionen
+###### § 58[^12] Aufsichtskommissionen – a. Bestand
 
-<sup>1</sup> Die Finanzkommission, die Geschäftsprüfungskommission und die Justizkommission zählen elf Mitglieder.
+Die Finanzkommission, die Geschäftsprüfungskommission und die Justizkommission zählen elf Mitglieder.
 
-<sup>2</sup> Die Finanzkommission ist insbesondere für die folgenden Aufgabenbereiche zuständig:
+###### § 58a[^12] b. Aufgaben der Finanzkommission
+
+Die Finanzkommission ist insbesondere für die folgenden Aufgabenbereiche zuständig:
 
 - a. Konsolidierter Entwicklungs- und Finanzplan: Stellungnahmen zu den Legislaturschwerpunkten, der Finanzentwicklung und den direktionsübergreifenden Funktionsbereichen,
 - b. Beratung des Berichts über die Legislaturschwerpunkte,
@@ -439,15 +441,27 @@ Die Geschäftsleitung sorgt für die redaktionelle Bereinigung von Verfassungsvo
 - g. Überprüfung des Beteiligungscontrollings,
 - h. Beratung der Lotteriefondsgeschäfte.
 
-###### § 59[^12] b. Aufsichtskommissionen über die selbstständigen Anstalten
+###### § 58b[^13] c. Aufgaben der Justizkommission bei Richterwahlen
+
+<sup>1</sup> Ist die Stelle eines Mitglieds oder Ersatzmitglieds eines für das ganze Kantonsgebiet zuständigen Gerichts neu zu besetzen, schreibt die Justizkommission diese unter Vorbehalt von Abs. 5 öffentlich aus. Dabei wird auf die Fraktion hingewiesen, welche den Sitz beansprucht.
+
+<sup>2</sup> Die Justizkommission prüft die fachliche und persönliche Eignung der Kandidierenden für das Richteramt. Kandidierende, die sich zur Wiederwahl stellen, werden nicht erneut geprüft.
+
+<sup>3</sup> Bei der Prüfung stützt sich die Justizkommission auf die Bewerbungsunterlagen. Sie führt in der Regel Befragungen mit den Kandidierenden durch und kann Auskünfte bei Behörden und Privaten einholen sowie weitere Abklärungen treffen.
+
+<sup>4</sup> Nach Abschluss der Prüfung teilt sie den Fraktionen und der Interfraktionellen Konferenz mit, welche Kandidierenden sie für das Richteramt als geeignet erachtet. Die andern Kandidierenden informiert sie über die Gründe der ablehnenden Beurteilung.
+
+<sup>5</sup> Ist die Stelle eines Ersatzmitglieds zu besetzen, für die das betreffende Gericht ein gesetzliches Vorschlagsrecht hat, schreibt das zuständige Gericht die Stelle öffentlich aus. Die Justizkommission prüft die vom Gericht genannte Kandidatin oder den vom Gericht genannten Kandidaten.
+
+###### § 59[^14] Aufsichtskommissionen über die selbstständigen Anstalten
 
 <sup>1</sup> Die Aufsichtskommission über die Zürcher Kantonalbank, die Elektrizitätswerke des Kantons Zürich und die Gebäudeversicherung (Aufsichtskommission über die wirtschaftlichen Unternehmen) zählt elf Mitglieder.
 
 <sup>2</sup> Die Aufsichtskommission über die Universität Zürich, die Zürcher Fachhochschule, das Universitätsspital Zürich und das Kantonsspital Winterthur (Aufsichtskommission Bildung und Gesundheit) zählt elf Mitglieder.
 
-###### § 60 c. Sachkommissionen
+###### § 60 Sachkommissionen
 
-<sup>1</sup> Die Sachkommissionen zählen je 15 Mitglieder. Sie tragen folgende Bezeichnungen:[^12]
+<sup>1</sup> Die Sachkommissionen zählen je 15 Mitglieder. Sie tragen folgende Bezeichnungen:[^14]
 
 - a. Kommission für Bildung und Kultur,
 - b. [^3] Kommission für Energie, Verkehr und Umwelt,
@@ -459,7 +473,7 @@ Die Geschäftsleitung sorgt für die redaktionelle Bereinigung von Verfassungsvo
 
 <sup>2</sup> Der Kantonsrat wählt das Präsidium und die Mitglieder. Die Kommissionen konstituieren sich im Übrigen selbst.
 
-###### § 61[^12] d. Aufgaben der Sachkommissionen
+###### § 61[^14] Aufgaben der Sachkommissionen
 
 Die Sachkommissionen haben folgende Aufgaben:
 
@@ -469,13 +483,13 @@ Die Sachkommissionen haben folgende Aufgaben:
 - d. Beratung der Abrechnung von Verpflichtungskrediten, die vom Kantonsrat genehmigt werden müssen,
 - e. Koordination mit andern Kommissionen, die gleiche oder ähnliche Fragen bearbeiten, insbesondere mit den Aufsichtskommissionen.
 
-###### § 62[^12] e. Zuweisung der Geschäfte
+###### § 62[^14] Zuweisung der Geschäfte
 
 <sup>1</sup> Der Rat weist die zu behandelnden Vorlagen und Geschäfte den Kommissionen auf Antrag der Geschäftsleitung zur Vorberatung zu.
 
 <sup>2</sup> Die Geschäftsleitung kann in besonderen Fällen oder auf Antrag einer Kommission eine zweite Kommission einladen, einen Mitbericht über den in ihrer Zuständigkeit liegenden sachlichen Teil eines Geschäftes zu verfassen.
 
-###### § 63 f. Sitzungstage
+###### § 63 Sitzungstage
 
 <sup>1</sup> Die Aufsichtskommissionen legen in Absprache mit der Geschäftsleitung einen wöchentlichen Sitzungstag fest.
 
@@ -483,19 +497,19 @@ Die Sachkommissionen haben folgende Aufgaben:
 
 <sup>3</sup> Die Sitzungen finden nach Bedarf statt.
 
-###### § 64 g. Koordinationssitzung
+###### § 64 Koordinationssitzung
 
-<sup>1</sup> Das Ratspräsidium lädt die Präsidien der Aufsichtskommissionen und der Sachkommissionen zwei- bis viermal im Jahr zu einer Sitzung ein.[^12]
+<sup>1</sup> Das Ratspräsidium lädt die Präsidien der Aufsichtskommissionen und der Sachkommissionen zwei- bis viermal im Jahr zu einer Sitzung ein.[^14]
 
 <sup>2</sup> Die Sitzung bezweckt, die Ratsarbeit zu koordinieren und die Zusammenarbeit und Information der Kommissionen zu gewährleisten.
 
-###### § 65 h. Spezialkommissionen
+###### § 65 Spezialkommissionen
 
 <sup>1</sup> Der Rat kann auf Antrag eine Spezialkommission mit in der Regel 15 Mitgliedern bestellen.
 
 <sup>2</sup> Die Wahl des Präsidiums und der Mitglieder der Spezialkommissionen obliegt der Geschäftsleitung. Sie gibt die Namen der Gewählten dem Rat in der nächsten Sitzung bekannt, was im Protokoll festgehalten wird.
 
-###### § 66 i. Berichterstattung und Anträge
+###### § 66 Berichterstattung und Anträge
 
 <sup>1</sup> Die Geschäftsleitung beziehungsweise die Kommissionen berichten dem Rat schriftlich oder mündlich über ihre Beratungen und Anträge. Sie wählen eines oder mehrere ihrer Mitglieder für die Berichterstattung. Ausnahmsweise können sie für eine Minderheit zu grundsätzlichen Fragen eine eigene Berichterstattung bestimmen.
 
@@ -505,7 +519,7 @@ Die Sachkommissionen haben folgende Aufgaben:
 
 <sup>4</sup> Die Kommission stellt der Geschäftsleitung Antrag, in welcher Beratungsart das Geschäft im Rat behandelt werden soll.
 
-###### § 67 k. Kommissionssekretariate
+###### § 67 Kommissionssekretariate
 
 <sup>1</sup> Die von der Geschäftsleitung gemäss § 49 Abs. 3 des Kantonsratsgesetzes[^2] geschaffenen Kommissionssekretariate sind für die Erfüllung ihrer Aufträge ausschliesslich der Kommission verantwortlich.
 
@@ -517,7 +531,7 @@ Die Sachkommissionen haben folgende Aufgaben:
 
 <sup>1</sup> Die Kommissionsmitglieder sind zur Teilnahme an den Kommissionssitzungen verpflichtet.
 
-<sup>2</sup> Für einzelne Sitzungen können die Fraktionen für Kommissionsmitglieder eine Stellvertretung bestimmen. Das zuständige Kommissionspräsidium ist über die Stellvertretung frühzeitig zu benachrichtigen.[^13]
+<sup>2</sup> Für einzelne Sitzungen können die Fraktionen für Kommissionsmitglieder eine Stellvertretung bestimmen. Das zuständige Kommissionspräsidium ist über die Stellvertretung frühzeitig zu benachrichtigen.[^15]
 
 <sup>3</sup> In der Geschäftsleitung und in den Aufsichtskommissionen findet keine Stellvertretung statt. Bei längerdauernder Verhinderung eines Kommissionsmitglieds kann die Geschäftsleitung auf Antrag der Fraktion eine Stellvertretung genehmigen.
 
@@ -573,7 +587,9 @@ Die Fraktionen befassen sich neben den Kommissionen mit der Vorberatung der Gesc
 
 <sup>1</sup> Die Interfraktionelle Konferenz bereitet insbesondere die durch den Rat zu treffenden Wahlen vor.
 
-<sup>2</sup> Die Grundsätze, die für die Ausrichtung von Sitzungsgeldern an die Mitglieder der Kommissionen gelten[^14], sind sinngemäss auf die Teilnahme an der Interfraktionellen Konferenz anwendbar.
+<sup>2</sup> Vor der Besetzung von Richterstellen ermittelt sie jene Fraktion, die aufgrund ihrer Stärke im Kantonsrat rechnerischen Anspruch auf den Sitz erheben kann. Sie teilt dies der Justizkommission mit.[^13]
+
+<sup>3</sup> Die Grundsätze, die für die Ausrichtung von Sitzungsgeldern an die Mitglieder der Kommissionen gelten[^16], sind sinngemäss auf die Teilnahme an der Interfraktionellen Konferenz anwendbar.
 
 # IV. Schlussbestimmungen
 
@@ -585,7 +601,7 @@ Mit dem Inkrafttreten dieser Änderung werden alle Kommissionen neu bestellt. Vo
 
 <sup>1</sup> Dieses Geschäftsreglement ersetzt jenes vom 22. Dezember 1980.
 
-<sup>2</sup> Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens[^15].
+<sup>2</sup> Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens[^17].
 
 [^1]: OS 55, 164.
 [^2]: LS 171.1.
@@ -598,7 +614,10 @@ Mit dem Inkrafttreten dieser Änderung werden alle Kommissionen neu bestellt. Vo
 [^9]: LS 161.
 [^10]: Aufgehoben durch KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
 [^11]: Eingefügt durch KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
-[^12]: Fassung gemäss KRB vom 16. April 2007 (OS 62, 117). In Kraft seit 20. Mai 2007.
-[^13]: Fassung gemäss KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
-[^14]: Siehe LS 171.13.
-[^15]: In Kraft seit 31. Mai 1999 (OS 55, 179).
+[^12]: Fassung gemäss KRB vom 17. Januar 2011 (OS 66, 327; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
+[^13]: Eingefügt durch KRB vom 17. Januar 2011 (OS 66, 327; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
+[^14]: Fassung gemäss KRB vom 16. April 2007 (OS 62, 117). In Kraft seit 20. Mai 2007.
+[^15]: Fassung gemäss KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
+[^16]: Siehe LS 171.13.
+[^17]: In Kraft seit 31. Mai 1999 (OS 55, 179).
+[^18]: Formale Anpassung der Marginalien gemäss KRB vom 17. Januar 2011 (OS 66, 327; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
