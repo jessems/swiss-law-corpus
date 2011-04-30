@@ -3,22 +3,49 @@ jurisdiction: "BL"
 number: "155.11"
 title: "Verordnung über die Vergütungen während der Ausbildung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/11852/de"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/11853/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3031"
 format: "pdf"
 ---
 
-1
-
-155.11
+Erlasstitel
 
 Verordnung
 über die Vergütungen während der Ausbildung
+
+1
+
+SGS-Nr.
+
+155.11
+
+GS-Nr.
+
+36.1044
+
+Verordnung
+über die Vergütungen während der Ausbildung
+
+Erlass-Datum
+
+24. März 2009
+
+In Kraft seit
+
+1. August 2009
+
+Inkrafttreten der
+letzten Änderung
+
+1. Mai 2011
+
+155.11
+
 Vom 24. März 2009
 
 GS 36.1044
-
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 11 Absatz 4 des
 Dekrets vom 8. Juni 20001 zum Personalgesetz (Personaldekret), beschliesst:
 §1
@@ -39,8 +66,10 @@ Eine Anpassung der Vergütungen an die Teuerung gemäss § 49 des Personaldekret
 §3
 Vergütungsfindung für Praktika
 1
-Sowohl ein Bachelor- als auch ein Masterstudium führen jeweils zu einer abgeschlossenen Ausbildung. Sieht ein Studiengang am Ende zwingend ein Praktikum vor, um den Abschluss zu erreichen, so ist dieses ein Praktikum während
-des Studiums.
+Sowohl ein Bachelor- als auch ein Masterstudium führen jeweils zu einer
+abgeschlossenen Ausbildung. Sieht ein Studiengang am Ende zwingend ein
+Praktikum vor, um den Abschluss zu erreichen, so ist dieses ein Praktikum
+während des Studiums.
 2
 Praktika, die nach einem bestandenen Bachlor- oder Masterstudium ohne
 Notwendigkeit gemacht werden, gelten als Praktikum nach einem Studium.
@@ -52,7 +81,7 @@ während des Studiums dar, auch dann, wenn vorgängig ein Bachelorstudium
 
 GS 33.1248, SGS 150.1
 
-83 - 1.9.2009
+87 - 1.9.2011
 
 2
 
@@ -81,6 +110,28 @@ und Unterkunft.
 Die in Ausbildung Stehenden tragen die Kosten für Arbeits- und Schulwege. Sie
 sind ihrem Lehrbetrieb für gewährte Unterkunft und Verpflegung entschädigungspflichtig. Abweichende Regelungen bei einem Schulort ausserhalb der Region
 sind individuell zu verabreden.
+
+3
+
+155.11
+
+§ 101
+Lohnansprüche infolge Mutterschaft, Vaterschaft und Adoption
+Die Ansprüche im Rahmen von Mutterschaft, Vaterschaft und Adoption richten
+sich nach der Verordnung vom 11. Januar 2011 2 über den Elternurlaub.
+§ 11
+Lohnansprüche bei Krankheit oder Unfall
+Die Lohnansprüche bei Krankheit oder Unfall richten sich nach der Verordnung
+vom 27. Juni 2000 3 über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter
+bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls.
+§ 12
+Treueprämie
+Eine Treueprämie wird nicht ausgerichtet.
+§ 13
+Vorsorge
+Sofern die in Ausbildung Stehenden nicht der Vollversicherung der Basellandschaftlichen Pensionskasse unterstehen, haben sie der Risikoversicherung
+beizutreten.
+
 1
 
 §7
@@ -92,46 +143,11 @@ Der Ferienanspruch berechnet sich gemäss §§ 6 bis 8 des Personaldekrets,
 soweit nicht spezialrechtliche Bestimmungen für die einzelnen Lehrberufe vorgehen.
 §9
 Öffentlichkeitsdienste
-Die Lohnansprüche während der Einsätze im Rahmen von Öffentlichkeitsdiensten richten sich nach der Verordnung vom 13. Juni 20001 über die Lohnzahlung
+Die Lohnansprüche während der Einsätze im Rahmen von Öffentlichkeitsdiensten richten sich nach der Verordnung vom 13. Juni 2000 1 über die Lohnzahlung
 beim Einsatz im Rahmen von öffentlichen Dienstleistungen (Öffentlichkeitsdiensten).
-
 1
 
 GS 331281, SGS 153.17
-
-3
-
-155.11
-
-§ 10
-
-Lohnansprüche infolge von Schwangerschaft, Mutterschaft,
-Vaterschaft und Adoption
-Die Ansprüche im Rahmen von Schwangerschaft, Mutterschaft, Vaterschaft und
-Adoption richten sich nach der Verordnung vom 13. Mai 19971 über den
-Schwangerschafts-, Mutterschafts-, Vaterschafts- und Adoptionsurlaub.
-§ 11
-Lohnansprüche bei Krankheit oder Unfall
-Die Lohnansprüche bei Krankheit oder Unfall richten sich nach der Verordnung
-vom 27. Juni 20002 über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter
-bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls.
-§ 12
-Treueprämie
-Eine Treueprämie wird nicht ausgerichtet.
-
-4
-
-155.11
-
-d. Pflegeassistent/in (EBA s. Anhang I)
-e. Medizinisch-technische Angestellte Radiologie und Labor
-Weitere Berufe (1 Jahr)
-f. Sozialarbeiter/innen post graduate (P.G.)
-g. Psychologinnen und Psychologen post graduate (P.G)
-
-§ 17
-Inkrafttreten
-Diese Verordnung tritt am 1. August 2009 in Kraft.
 
 § 14
 
@@ -148,14 +164,17 @@ Massgeblich ist die vorgesehene Ausbildungsdauer eines Ausbildungsberufs.
 Übergangsbestimmung
 Für die laufenden Ausbildungen im Gesundheits- und Pflegebereich werden bis
 zum Auslauf der Ausbildungsgänge folgende Vergütungen ausgerichtet:
-
+Gesundheitsberufe
+Lehrjahr:
+a. Gesundheits- und Krankenpflege (Diplom I
+und II)
+b. nach abgeschlossener Berufsausbildung oder
+Haushaltsführung mit Erziehungsaufgaben
+c. Hebamme/Entbindungspfleger und Technische/r Operationsassistent/in
+d. Pflegeassistent/in (EBA s. Anhang I)
 1
 2
-
-GS 32.816, SGS 153.13
-GS 33.1289, SGS 153.12
-
-83 - 1.9.2009
+3
 
 1.
 1'020 Fr.
@@ -173,85 +192,42 @@ GS 33.1289, SGS 153.12
 
 1'650 Fr. 2'015 Fr.
 
+1'430 Fr.
+
+Fassung vom 11. Januar 2011 (GS 37.373), in Kraft seit 1. Mai 2011.
+GS 37.370, SGS 153.13
+GS 33.1289, SGS 153.12
+
+87 - 1.9.2011
+
+4
+
+155.11
+
+e. Medizinisch-technische Angestellte Radiologie und Labor
+Weitere Berufe (1 Jahr)
+f. Sozialarbeiter/innen post graduate (P.G.)
+g. Psychologinnen und Psychologen post graduate (P.G)
+
+1'430 Fr.
+
 1'650 Fr. 2'015 Fr.
+
+5
+
+155.11
+
+Anhang I1
+Monatliche Vergütungen für Personen in Beruflicher Grundbildung
+Kat. Bezeichnung
 
 LK 16.A abzüglich 40%
 LK 11.A abzüglich 50%
 
 § 16
 Aufhebung bestehenden Rechts
-Die Verordnung vom 22. Mai 20011 über die Vergütung während der Ausbildung
+Die Verordnung vom 22. Mai 2001 1 über die Vergütung während der Ausbildung
 wird aufgehoben.
-
-§ 13
-Vorsorge
-Sofern die in Ausbildung Stehenden nicht der Vollversicherung der Basellandschaftlichen Pensionskasse unterstehen, haben sie der Risikoversicherung
-beizutreten.
-
-Gesundheitsberufe
-Lehrjahr:
-a. Gesundheits- und Krankenpflege (Diplom I
-und II)
-b. nach abgeschlossener Berufsausbildung oder
-Haushaltsführung mit Erziehungsaufgaben
-c. Hebamme/Entbindungspfleger und Technische/r Operationsassistent/in
-
-1'430 Fr.
-1'430 Fr.
-
-1
-
-GS 34.118, SGS 155.11
-
-5
-
-155.11
-
-6
-
-155.11
-
-Anhang I1
-Monatliche Vergütungen für Personen in Beruflicher Grundbildung
-
-B:
-
-Kat. Bezeichnung
-
-Kat.
-
-Bezeichnung
-
-2
-
-Praktika in Sekundarstufe II (gemäss Detailliste)
-(notwendige Praktika zur Anerkennung eines Ausbildungsabschlusses/notwendige Praktika im Rahmen
-einer Ausbildung)
-– Nutzen eher gering, wenig Vorkenntnisse
-650
-– kurze Einsatzdauer (bis 12 Wochen)
---> (bei einem 4 Wochenpraktikum gilt der gleiche
-Vergütungssatz)
-– erheblicher Nutzen, Vorkenntnisse vorhanden
-1'300
-– längere Einsatzdauer (ab 12 Wochen)
-Praktika vor Aufnahme einer Ausbildung im Tertiärbereich
-– die ersten 2 Monate (unabhängig von der Gesamt1'000
-praktikumsdauer)
-– ab dem 3. Monat (unabhängig von der Gesamt1'500
-praktikumsdauer)
-Praktika während eines Bachelor- oder Master-Studiums
-(vgl. § 3 Vergütungsfindung für Praktika)
-– unabhängig von der Dauer
-1'700
-– unabhängig von der Anzahl vorgängiger Praktika
-Juristische Volontariate und Praktika nach einem
-Bachelor- oder Masterstudium
-(vgl. § 3 Vergütungsfindung für Praktika)
-– unabhängig von der Dauer
-2'700
-Ausbildungspraktika der Pädagogischen Hochkeine Vergütung
-schule (FH NW)
 
 1
 2
@@ -277,6 +253,10 @@ alle weiteren Berufe
 Vorlehren
 
 4
+
+§ 17
+Inkrafttreten
+Diese Verordnung tritt am 1. August 2009 in Kraft.
 
 5
 
@@ -317,31 +297,27 @@ s. § 15 Übergangsbestimmungen
 
 875
 
-3
-
 1'225
 
 Das Personalamt gibt in Zusammenarbeit mit der Kommission Berufsbildung
 jährlich eine Detailliste zu Händen der Personaldienste heraus.
 
-3
-
 Anhang II2
 Vergütungen für weitere in Ausbildung stehende Personen
 (Bruttobeträge bei 100% Anstellung und 100% Praxiseinsatz)
-
-3
-
 A:
 Kat.
-
-Ferienbeschäftigungen
-Bezeichnung
-
-4
+1
 
 1
 
+GS 34.118, SGS 155.11
+
+1
+2
+
+Ferienbeschäftigungen
+Bezeichnung
 Ferienbeschäftigungen:
 sind erst im Alter ab 15 Jahren möglich
 – 15 Jahre
@@ -349,44 +325,80 @@ sind erst im Alter ab 15 Jahren möglich
 – 17 Jahre
 – 18 Jahre und älter
 
-1
-2
-
 Fassung vom 28. April 2009 (GS 36.1091), in Kraft seit 1. August 2009.
 Fassung vom 28. April 2009 (GS 36.1091), in Kraft seit 1. August 2009.
 
-83 - 1.9.2009
+87 - 1.9.2011
 
-pro 5 Arbeitstage in
-CHF
+pro 5 Arbeitstage in CHF
 
 300
 400
 500
 600
 
+6
+B:
+
+155.11
 Praktikanten und Volontäre der Sekundarstufe II,
 Berufsmaturität und Tertiärstufe
-Monatl. Vergütung
-in CHF
+
+Kat.
+
+Bezeichnung
+
+2
+
+Praktika in Sekundarstufe II (gemäss Detailliste)
+(notwendige Praktika zur Anerkennung eines Ausbildungsabschlusses/notwendige Praktika im Rahmen
+einer Ausbildung)
+– Nutzen eher gering, wenig Vorkenntnisse
+– kurze Einsatzdauer (bis 12 W ochen)
+--> (bei einem 4 Wochenpraktikum gilt der gleiche
+Vergütungssatz)
+– erheblicher Nutzen, Vorkenntnisse vorhanden
+– längere Einsatzdauer (ab 12 W ochen)
+Praktika vor Aufnahme einer Ausbildung im Tertiärbereich
+– die ersten 2 Monate (unabhängig von der Gesamtpraktikumsdauer)
+– ab dem 3. Monat (unabhängig von der Gesamtpraktikumsdauer)
+Praktika während eines Bachelor- oder Master-Studiums
+(vgl. § 3 Vergütungsfindung für Praktika)
+– unabhängig von der Dauer
+– unabhängig von der Anzahl vorgängiger Praktika
+Juristische Volontariate und Praktika nach einem
+Bachelor- oder Masterstudium
+(vgl. § 3 Vergütungsfindung für Praktika)
+– unabhängig von der Dauer
+Ausbildungspraktika der Pädagogischen Hochschule (FH NW)
+
+3
+
+3
+
+3
+
+4
 
 7
 
 155.11
 
-8
+C:
 
-155.11
+Monatl. Vergütung
+in CHF
+
+650
+
+1'300
+
+1'000
 
 Praktikanten und Lernende in Gesundheits- und Sozialberufen
 auf Tertiärebene
 HF = Höhere Fachschule; FH = Fachhochschule
 (Bruttobeträge bei 100% Anstellung)
-
-Kat. Bezeichnung
-6
-Diätköche und -köchinnen
-
 Kat. Bezeichnung
 5
 Pflegefachfrauen/-männer HF
@@ -399,15 +411,26 @@ Pflegefachfrauen/-männer HF /männer HF, verkürzter Ausbildungsgang 2 Jahre bi
 Ausbildungsberufe im Bereich
 Gesundheit HF ab Ausbildungsbeginn 2009
 
-6
-
-C:
+1'500
 
 5
 
+Sozialpädagogik/-arbeit HF
+oder
+berufsbegleitend Sozialarbeit/
+-pädagogik, Soziokultur, Aktivierungstherapie FH
+
 5
 
-D:
+Arbeitsagogik HFP (höhere
+Fachprüfung mit eidgenössischem Diplom)
+
+1'700
+
+2'700
+keine Vergütung
+
+87 - 1.9.2011
 
 Ergänzung
 Fortlaufende monatliche Vergütung ab dem
@@ -427,31 +450,48 @@ dem ersten Ausbildungstag
 Zahlungsbeginn ab
 dem ersten Ausbildungstag; bei verkürzten Studiengängen
 erfolgt die Lohnzahlung gemäss dem Eintritt in das entsprechende Ausbildungsjahr
-Sozialpädagogik/-arbeit HF
-Fortlaufende monatliche Vergütung. Lohnoder
-berufsbegleitend Sozialarbeit/ ansatz bei 100%. Die
+Fortlaufende monatliche Vergütung. Lohnansatz bei 100%. Die
 konkrete Vergütung
--pädagogik, Soziokultur, Aktivie- wird nach jeweiligem
-rungstherapie FH
+wird nach jeweiligem
 Praxiseinsatz berechnet.
-Arbeitsagogik HFP (höhere
-Fortlaufende monatliFachprüfung mit eidgenössiche Vergütung. Lohnschem Diplom)
-ansatz bei 100%. Die
+Fortlaufende monatliche Vergütung. Lohnansatz bei 100%. Die
 konkrete Vergütung
 wird nach jeweiligem
 Praxiseinsatz berechnet.
 
+4.
+
+800 1'000 1'250
+
+3'875 4'125 4'357 4'625
+
+3'875 4'125 4'357 4'625
+
+8
+D:
+
+155.11
+Weitere in Ausbildung stehende Personen
+
+Kat. Bezeichnung
+6
+Diätköche und -köchinnen
 6
 
-1.
+6
 
+6
+
+Ergänzung
+1.
 2.
 3. 4.
+1 Jahr berufsbegleitend während
 LK 20
+der Tätigkeit als Koch/Köchin
 (ohne ES-Anstieg für ein Jahr)
-Polizeiaspiranim 2. und 3. Jahr mit individueller
-LK 19A LK 18 LK 17
-ten/Polizeiaspirantin ES-Berechnung
+Polizeiaspiranim 2. und 3. Jahr mit individuelLK 19A L K 18L K 17
+ten/Polizeiaspirantin ler ES-Berechnung
 nen
 Sozialpädagogik/1 jähriges Berufspraktikum nach s. § 15 Übergangsbestimmungen
 arbeit post graduate Diplomprüfung während der letz(P.G.)
@@ -464,20 +504,3 @@ Abschluss der Ausbildung notwendig.
 
 Das Personalamt gibt in Zusammenarbeit mit der Kommission Berufsbildung
 jährlich eine Detailliste zu Händen der Personaldienste heraus.
-800 1'000 1'250
-
-3'875 4'125 4'357 4'625
-
-3'875 4'125 4'357 4'625
-
-Weitere in Ausbildung stehende Personen
-
-83 - 1.9.2009
-
-4.
-
-6
-
-Ergänzung
-1 Jahr berufsbegleitend während
-der Tätigkeit als Koch/Köchin
