@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.121"
 title: "Verordnung über die Mittelschulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/5525/de"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/5527/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1470"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Mittelschulen (Mittelschulverordnung)
-Vom 19. Mai 2010 (Stand 1. August 2010)
+Vom 19. Mai 2010 (Stand 1. Mai 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
@@ -67,8 +67,8 @@ c)
 die Fachmittelschule an der Neuen Kantonsschule Aarau und der
 Kantonsschule Wettingen.
 
-§ 2
 Anhänge und Ressourcenzuteilung
+§ 2
 1
 In den Anhängen festgelegt sind
 a)
@@ -163,8 +163,8 @@ Die Schülerorganisation kann der Schulleitung in allen mit der Schule
 zusammenhängenden Fragen Anträge zur Prüfung unterbreiten.
 1
 
-§ 11
 Individuelle Anliegen und Anliegen von Abteilungen
+§ 11
 Bei schulischen Problemen können sich die Schülerinnen und Schüler jederzeit an
 die zuständigen Fach- und Abteilungslehrpersonen sowie an die Mitglieder der
 Schulleitung wenden.
@@ -234,10 +234,10 @@ In die 1. Klasse des Gymnasiums wird definitiv aufgenommen, wer die
 Aufnahmeprüfung auf dem Niveau der Abschlussprüfung an den Bezirksschulen
 und mit der entsprechenden Fächerkombination besteht.
 2
-Die schriftlichen Prüfungen in den einzelnen Fächern sind inhaltlich identisch mit
-denjenigen der Bezirksabschlussprüfung desselben Jahrs und finden zum gleichen
-Zeitpunkt statt. Die mündlichen Teilprüfungen werden von den jeweiligen
-Mittelschulen individuell erarbeitet und organisiert.
+Die schriftlichen Prüfungen sind an allen Mittelschulen gleich und finden zum
+gleichen Zeitpunkt statt wie die Bezirksschulabschlussprüfung. Die mündlichen
+Teilprüfungen werden von den jeweiligen Mittelschulen individuell erarbeitet und
+organisiert. 1)
 3
 Der Anmeldetermin für die Aufnahmeprüfung wird vom Departement Bildung,
 Kultur und Sport auf Vorschlag der Rektorenkonferenz jeweils öffentlich
@@ -270,6 +270,10 @@ Schülerinnen und Schüler, die in die 1. Klasse des Gymnasiums eintreten, könn
 im Rahmen der verfügbaren Plätze den Lehrgang für Spitzensportlerinnen
 beziehungsweise Spitzensportler absolvieren, sofern sie die Eignungsabklärung
 erfolgreich durchlaufen.
+
+1)
+
+Fassung vom 2. März 2011, in Kraft seit 1. Mai 2011 (AGS 2011/2-2)
 
 5
 
@@ -354,8 +358,8 @@ Vorschlagsrecht, für jene der Sekundarschullehrpersonen der Vorstand des Verein
 Sekundarlehrpersonen Aargau.
 1
 
-§ 23
 Aufgaben und Befugnisse der Aufnahmeprüfungskommission
+§ 23
 Die Aufnahmeprüfungskommission ist für die Gestaltung und Durchführung der
 Aufnahmeprüfung zuständig. Sie hat insbesondere folgende Aufgaben und
 Befugnisse:
@@ -370,12 +374,7 @@ c)
 sie legt in Zusammenarbeit mit den Schulleitungen der Schulen, an denen die
 Prüfungen stattfinden, die Prüfungsorganisation fest und bestimmt die
 Examinatorinnen beziehungsweise Examinatoren (Fachlehrpersonen an
-Mittelschulen),
-die
-Expertinnen
-beziehungsweise
-Experten
-(Sekundarlehrpersonen) und die Aufsichtspersonen,
+Mittelschulen), die Expertinnen beziehungsweise Experten (Sekundarlehrpersonen) und die Aufsichtspersonen,
 d)
 sie stellt das Prüfungsprogramm auf und regelt das Verfahren für die
 schriftlichen und die mündlichen Prüfungen,
@@ -409,8 +408,8 @@ nächsthöhere halbe oder ganze Note gerundet.
 Können sich Examinatorinnen beziehungsweise Examinatoren und Expertinnen
 beziehungsweise Experten in der Notengebung nicht einigen, setzt die
 Aufnahmeprüfungskommission die Noten fest.
-§ 25
 Verstösse gegen die Prüfungsordnung
+§ 25
 Bei nachgewiesenen unredlichen Handlungen wird die ganze Aufnahmeprüfung
 von der Aufnahmeprüfungskommission für ungültig erklärt. Die Kandidatinnen
 beziehungsweise Kandidaten sind vor Beginn der Prüfung von der Schulleitung
@@ -430,8 +429,8 @@ Gestaltung oder wer den Fachmittelschulausweis in einem anderen Berufsfeld
 erworben hat und während zwei Jahren Psychologie/Pädagogik als
 berufsfeldbezogenes Fach oder Freifach und mindestens ein Jahr
 Instrumentalunterricht als Freifach besucht hat.
-§ 27
 Aufnahme in den Fachmaturitätslehrgang Gesundheit
+§ 27
 In den Fachmaturitätslehrgang Gesundheit wird aufgenommen, wer den
 Fachmittelschulausweis im Berufsfeld Gesundheit oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während zwei Jahren
 Psychologie/Pädagogik als berufsfeldbezogenes Fach oder Freifach besucht und die
@@ -468,8 +467,8 @@ Zulassungsverfahren zum vorerwähnten Bildungsgang erfolgreich durchlaufen
 haben, um in den Fachmaturitätslehrgang aufgenommen zu werden.
 1
 
-§ 29
 Aufnahme in den Fachmaturitätslehrgang Kommunikation
+§ 29
 In den Fachmaturitätslehrgang Kommunikation wird aufgenommen, wer den
 Fachmittelschulausweis im Berufsfeld Kommunikation oder wer den
 Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während
@@ -478,6 +477,19 @@ Freifach besucht und die selbständige Arbeit im Bereich Medienkunde absolviert
 hat.
 1
 
+§ 29a 1) Aufnahme in den Fachmaturitätslehrgang Gestaltung
+1
+In den Fachmaturitätslehrgang Gestaltung wird aufgenommen, wer einen
+Fachmittelschulausweis erworben und das Aufnahmeverfahren in das gestalterische
+Propädeutikum an der Schule für Gestaltung Aargau erfolgreich durchlaufen hat.
+
+1)
+
+Eingefügt am 2. März 2011, in Kraft seit 1. Mai 2011 (AGS 2011/2-2)
+
+9
+
+423.121
 3.6. Aufnahme in alle Schultypen im Lauf des Lehrgangs
 § 30
 Aufnahme von Schülerinnen und Schülern im Lauf des Lehrgangs
@@ -493,9 +505,6 @@ eintreten, behalten ihren bisherigen Promotionsstatus bei.
 Über die Aufnahme übriger Bewerberinnen und Bewerber entscheidet die
 Schulleitung.
 
-9
-
-423.121
 4. Lehrpersonen und weitere Mitarbeitende
 § 31
 Amt als Abteilungslehrperson
@@ -528,10 +537,15 @@ Die Rektorin beziehungsweise der Rektor beruft die Gesamtkonferenz ein, wenn es
 die Geschäfte erfordern oder auf Begehren von mindestens einem Viertel der
 Konferenzmitglieder. Über die Sitzung ist ein Protokoll zu führen. Die Teilnahme ist
 für die Mitglieder obligatorisch.
+10
+
+423.121
 3
+
 Die Delegation der Schülerorganisation wird zu allen Geschäften eingeladen.
 Davon ausgenommen sind Geschäfte, die Disziplinarfälle und personelle Entscheide
 betreffen.
+
 § 34
 Aufgaben und Befugnisse
 Die Gesamtkonferenz behandelt Geschäfte, die ihr von der Rektorin
@@ -542,9 +556,6 @@ Sie kann der Schulleitung in allen mit der Schule zusammenhängenden Fragen
 Anträge zur Prüfung unterbreiten.
 1
 
-10
-
-423.121
 5.2. Konferenzausschuss
 § 35
 Konferenzausschuss
@@ -580,7 +591,9 @@ Promotionskonferenz. Bei Bedarf können weitere Lehrpersonen zugezogen werden.
 3
 Die Promotionsentscheide werden von der am Unterricht der Abteilung beteiligten
 Lehrpersonen gefällt.
+11
 
+423.121
 5.5. Fachschaftskonferenz und Konferenz der
 Fachschaftsvorsitzenden
 § 38
@@ -593,18 +606,15 @@ einnimmt. Im Übrigen konstituiert sich die Fachschaftskonferenz selbst.
 2
 Sie behandelt unterrichtsbezogene Fragen aus ihrem Fachbereich sowie die ihr von
 der Schulleitung zugewiesenen Geschäfte.
-11
-
-423.121
 § 39
 Konferenz der Fachschaftsvorsitzenden
-1
 Die Konferenz der Fachschaftsvorsitzenden, welche sich aus den Vorsitzenden der
 Fachschaftskonferenzen zusammensetzt, wird von der Rektorin beziehungsweise
 dem Rektor einberufen. Die Rektorin beziehungsweise der Rektor bestimmt den
 Vorsitz. Im Übrigen konstituiert sich die Konferenz selbst.
 2
 Sie behandelt die ihr von der Rektorin oder dem Rektor zugewiesenen Themen.
+1
 
 5.6. Konferenztermine
 § 40
@@ -628,7 +638,11 @@ Organisation
 1
 Die Amtszeit der Mitglieder der Schulkommission ist auf drei Amtsdauern
 beschränkt.
+12
+
+423.121
 2
+
 Die Schulkommission wird von der Präsidentin beziehungsweise vom Präsidenten
 zu einer Sitzung einberufen, wenn es die Geschäfte erfordern oder auf Begehren von
 mindestens einem Drittel der Mitglieder. Die Sitzungen sind durch eine Vertretung
@@ -639,14 +653,8 @@ anwesend ist. Bei Stimmengleichheit hat die Präsidentin beziehungsweise der
 Präsident den Stichentscheid.
 4
 Beschlüsse dürfen auch auf dem Zirkulationsweg gefasst werden.
-
-12
-
-423.121
-
-§ 43
 Aufgaben und Kompetenzen
-1
+§ 43
 Die Schulkommission ist insbesondere zuständig für die
 a)
 Beratung der Schulleitung bei grundsätzlichen Geschäften und im
@@ -663,6 +671,7 @@ Planungen, Ergebnisse, Problemstellungen und Massnahmen informiert.
 3
 Sie kann dem Departement Bildung, Kultur und Sport in allen mit der Schule
 zusammenhängenden Fragen Anträge zur Prüfung unterbreiten.
+1
 
 7. Schulübergreifende Organe
 7.1. Rektorenkonferenz
@@ -680,8 +689,13 @@ Rektorenkonferenz und der vorgesetzten Behörde.
 3
 Eine Vertreterin beziehungsweise ein Vertreter des Departements Bildung, Kultur
 und Sport hat Einsitz in der Rektorenkonferenz.
+
+13
+
+423.121
 § 45
 Aufgaben und Befugnisse
+1
 Neben den der Rektorenkonferenz in § 46 des Mittelschuldekrets übertragenen
 Aufgaben und Befugnissen ist sie insbesondere zuständig für die
 a)
@@ -695,12 +709,6 @@ Entwicklungstendenzen an den Mittelschulen,
 c)
 Behandlung der ihr vom Departement für Bildung, Kultur und Sport
 zugewiesenen Geschäfte,
-
-1
-
-13
-
-423.121
 d)
 Mitarbeit an den Schwerpunkten der Qualitätsentwicklung für alle Schulen.
 2
@@ -714,8 +722,8 @@ Organisation
 Die Kantonale Mittelschulkommission wird von ihrer Präsidentin oder ihrem
 Präsidenten zu einer Sitzung einberufen, wenn es die Geschäfte erfordern oder auf
 Begehren aus dem Kreis ihrer Mitglieder.
-§ 47
 Aufgaben und Befugnisse
+§ 47
 Neben den der Kantonalen Mittelschulkommission in § 47 des Mittelschuldekrets
 übertragenen Aufgaben und Befugnissen ist sie als beratende Kommission des
 Departements Bildung, Kultur und Sport zuständig für
@@ -745,22 +753,23 @@ die Stundentafel gemäss Anhang 1.
 2
 Für Schülerinnen und Schüler, die ihre Maturitätsprüfung nach 2012 ablegen, gilt
 die Stundentafel gemäss Anhang 2.
+
+14
+
+423.121
 3
+
 Für Schülerinnen und Schüler, die den Lehrgang an der Handelsmittelschule vor
 dem Schuljahr 2010/11 begonnen haben, gilt die Stundentafel gemäss Anhang 5.
 4
 Für Schülerinnen und Schüler, die den Lehrgang an der Informatikmittelschule vor
 dem Schuljahr 2010/11 begonnen haben, gilt die Stundentafel gemäss Anhang 8.
-
-14
-
-423.121
-
 § 49
 Publikation und Inkrafttreten
-1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
 1. August 2010 in Kraft.
+
+1
 
 Aarau, 19. Mai 2010
 
@@ -2684,3 +2693,15 @@ Für die Organisation und die Durchführung des Vertiefungsmoduls sind die
 Fachmittelschulen verantwortlich.
 
 2
+
+423.121
+Anhang 18
+
+Fachmaturitätslehrgang Gestaltung
+Gliederung
+Der Fachmaturitätslehrgang gliedert sich wie folgt:
+a) Absolvierung des gestalterischen Propädeutikums an der Schule für Gestaltung
+Aargau,
+b) Verfassen einer Fachmaturitätsarbeit.
+
+1
