@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/850"
 title: "Regolamento di esecuzione del 7 dicembre 2006 della Convenzione sul brevetto europeo (RE CBE 2000) (con R sulle tasse)"
 short: "RE CBE 2000"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20110101-it-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20110501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20110501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ della Convenzione sul brevetto europeo
 Approvato dal Consiglio d’amministrazione il 7 dicembre 2006
 Entrato in vigore per la Svizzera il 13 dicembre 2007
 
-(Stato 1° gennaio 2011)
+(Stato 1° maggio 2011)
 
 Parte prima
 Disposizioni di applicazione della parte prima della Convenzione
@@ -104,7 +104,7 @@ procedura.
 
 2
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -205,7 +205,7 @@ brevetti conferisce le attribuzioni con riferimento alla classificazione interna
 
 RS 0.232.143.1
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -296,7 +296,7 @@ dopo la scadenza di un termine di tre mesi a decorrere dal momento in cui la dec
 riprendere la procedura di concessione, senza tener conto dello stato della procedura
 nazionale avviata a norma del paragrafo 1. Questa data è notificata al terzo, al ri6
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -416,7 +416,7 @@ essere menzionata quale inventore.
 
 8
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -523,7 +523,7 @@ biologico.
 
 10
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -662,7 +662,7 @@ all’Ufficio europeo dei brevetti è fornito un documento che prova che il depo
 
 RS 0.232.145.1
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -771,7 +771,7 @@ presso un’autorità di deposito abilitata in conformità alle condizioni del T
 Budapest sul riconoscimento internazionale del deposito di microrganismi ai fini
 della procedura in materia di brevetti del 28 aprile 1977 e che una copia della ricevu14
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -878,7 +878,7 @@ Nuovo testo giusta l’art. 1 n. 1 della Dec. del 25 mar. 2009, in vigore dal 1�
 Nuovo testo giusta l’art. 1 n. 2 della Dec. del 21 ott. 2008, in vigore dal 1° apr. 2009
 (RU 2009 2539). Vedi anche le disp. trans. di detta modifica alla fine del presente testo.
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 Regola 389
 
@@ -1017,7 +1017,7 @@ a)
 
 precisare il ramo della tecnica al quale l’invenzione si riferisce;
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -1139,9 +1139,9 @@ decorrere dalla notificazione dell’inosservanza del termine fissato.
 
 Nuovo testo giusta l’art. 1 par. 1 della Dec. del 6 mar. 2008 (RU 2008 1745).
 
-Brevetto europeo. Reg. d’esecuzione
-
 0.232.142.21
+
+Brevetto europeo. RE
 
 (3) In caso di mancato pagamento di una tassa di rivendicazione entro il termine, si
 considera che il richiedente abbia abbandonato la rivendicazione corrispondente.
@@ -1271,9 +1271,9 @@ c)
 
 elementi palesemente estranei al soggetto o superflui.
 
-Brevetto europeo. Reg. d’esecuzione
-
 0.232.142.21
+
+Brevetto europeo. RE
 
 (2) Se la domanda contiene elementi o disegni di cui al paragrafo 1 lettera a),
 l’Ufficio europeo dei brevetti può ometterli al momento della pubblicazione della
@@ -1383,7 +1383,7 @@ data di ricevimento. In caso contrario, il documento è considerato non ricevuto
 Nuovo testo giusta l’art. 1 n. 5 della Dec. del 21 ott. 2008, in vigore dal 1° apr. 2009
 (RU 2009 2539).
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -1478,7 +1478,7 @@ priorità.
 
 26
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -1581,7 +1581,7 @@ ultimo periodo; in tal caso la data di deposito non è considerata modificata.
 L’Ufficio europeo dei brevetti informa il richiedente a tale proposito.
 28
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 Regola 57
 
@@ -1700,7 +1700,7 @@ europeo secondo il sistema di classificazione internazionale.
 
 30
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 Regola 62
 
@@ -1802,7 +1802,7 @@ terminati.
 Nuovo testo giusta l’art. 1 n. 3 della Dec. del 25 mar. 2009, in vigore dal 1° apr. 2010
 (RU 2010 83).
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 Regola 68
 
@@ -1899,7 +1899,7 @@ Introdotta dall’art. 1 n. 5 della Dec. del 25 mar. 2009, in vigore dal 1° apr
 Introdotta dall’art. 1 n. 2 della Dec. del 28 ott. 2009, in vigore dal 1° gen. 2011
 (RU 2010 4443). Vedi anche le disp. trans. di detta modifica alla fine del presente testo.
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 Regola 71
 
@@ -2007,7 +2007,7 @@ Nuovo testo giusta l’art. 1 n. 10 della Dec. del 21 ott. 2008, in vigore dal 1
 Nuovo testo giusta l’art. 1 n. 9 della Dec. del 21 ott. 2008, in vigore dal 1° apr. 2009
 (RU 2009 2539). Vedi anche le disp. trans. di detta modifica alla fine del presente testo.
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -2116,7 +2116,7 @@ dall’opponente, se questi si oppongono al mantenimento del brevetto europeo.
 periodo, nonché ogni risposta sono notificate a tutte le parti. La divisione di opposizione invita le parti, se lo reputa opportuno, a replicare entro un termine da stabilire.
 38
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -2219,7 +2219,7 @@ data in cui è stata promossa un’azione in conformità alle disposizioni dell�
 regole 76 e 77. L’intervento è considerato dichiarato soltanto ad avvenuto pagamento della tassa di opposizione.
 40
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -2335,7 +2335,7 @@ esame respinge la richiesta.
 Nuovo testo giusta l’art. 1 n. 14 della Dec. del 21 ott. 2008, in vigore dal 1° apr. 2009
 (RU 2009 2539).
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 Regola 96
 
@@ -2476,7 +2476,7 @@ b)
 se il ricorso è stato ritirato prima della presentazione della motivazione di
 ricorso e prima della scadenza del termine per la relativa presentazione.
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -2583,7 +2583,7 @@ revisione in caso di riapertura della procedura davanti alle commissioni di rico
 
 46
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -2682,7 +2682,7 @@ dichiarare il loro nome e indirizzo.
 
 48
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 Regola 118
 
@@ -2790,7 +2790,7 @@ paragrafi è effettuato dall’Ufficio europeo dei brevetti.
 
 50
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 Regola 123
 
@@ -2909,7 +2909,7 @@ Stato in cui la notifica è effettuata.
 
 52
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 Regola 127
 
@@ -3008,7 +3008,7 @@ presente disposizione è applicabile a tutte le parti e ai loro mandatari. Il pr
 
 54
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -3115,7 +3115,7 @@ all’Ufficio europeo dei brevetti possono essere rettificati su richiesta. Tutt
 Nuovo testo giusta l’art. 1 n. 7 della Dec. del 25 mar. 2009, in vigore dal 1° apr. 2010
 (RU 2010 83). Vedi anche le disp. trans. di detta modifica alla fine del presente testo.
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -3232,7 +3232,7 @@ e)
 
 gli Stati contraenti designati;
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -3382,7 +3382,7 @@ fornire.
 
 60
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 Regola 147
 
@@ -3482,7 +3482,7 @@ spese; in caso contrario, l’Organizzazione non ha da rimborsare queste spese.
 
 62
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -3604,7 +3604,7 @@ non ha più il domicilio professionale o il posto di lavoro in uno Stato contrae
 Nuovo testo giusta l’art. 1 n. 15 della Dec. del 21 ott. 2008, in vigore dal 1° apr. 2009
 (RU 2009 2539).
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -3713,7 +3713,7 @@ modificata, sui quali si basa la procedura europea di concessione;
 
 RS 0.232.141.1
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 c)
 
@@ -3754,7 +3754,7 @@ merito al parere scritto dell’amministrazione incaricata della ricerca interna
 sul rapporto d’esame preliminare internazionale e, se del caso, lo invita a rimediare
 alle irregolarità constatate nel parere scritto o nel rapporto d’esame preliminare
 internazionale e a modificare la descrizione, le rivendicazioni e i disegni entro un
-termine di un mese a decorrere dalla relativa notificazione. Se l’Ufficio europeo dei
+termine di sei mesi a decorrere dalla relativa notificazione. Se l’Ufficio europeo dei
 brevetti ha redatto un rapporto complementare di ricerca internazionale, l’invito
 emesso in conformità al primo periodo riguarda le spiegazioni fornite in conformità
 della regola 45bis.7 e) PCT. Se il richiedente non ottempera all’invito di cui al primo
@@ -3763,11 +3763,11 @@ della regola 45bis.7 e) PCT. Se il richiedente non ottempera all’invito di cui
 40
 
 Nuovo testo giusta l’art. 1 n. 18 della Dec. del 21 ott. 2008, in vigore dal 1° apr. 2009
-(RU 2009 2539). Vedi anche le disp. trans. di detta modifica alla fine del presente testo.
+(RU 2009 2539). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 Nuovo testo giusta l’art. 1 n. 19 della Dec. del 21 ott. 2008, in vigore dal 1° apr. 2009
-(RU 2009 2539). Vedi anche le disp. trans. di detta modifica alla fine del presente testo.
-Nuovo testo giusta l’art. 1 n. 1 della Dec. del 27 ott. 2009, in vigore dal 1° apr. 2010
-(RU 2010 1243).
+(RU 2009 2539). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Nuovo testo giusta l’art. 1 n. 1 della Dec. del 26 ott. 2010, in vigore dal 1° mag. 2011
+(RU 2011 1513). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 
 67
 
@@ -3779,21 +3779,19 @@ o secondo periodo oppure non prende posizione in merito, la domanda è considera
 ritirata.
 (2) Se l’Ufficio europeo dei brevetti redige un rapporto complementare di ricerca
 europea relativo a una domanda euro-PTC, la domanda può essere modificata una
-sola volta entro un termine di un mese dalla relativa notificazione al richiedente. La
+sola volta entro un termine di sei mesi dalla relativa notificazione al richiedente. La
 domanda modificata serve come base per la ricerca europea complementare.
-Regola 162
-
-Rivendicazioni soggette a tassa
-
+Regola 16241 Rivendicazioni soggette a tassa
 (1) Se i documenti della domanda sui quali si fonda la procedura di concessione
 europea contengono più di quindici rivendicazioni, per la sedicesima rivendicazione
 e per ogni rivendicazione ulteriore devono essere versate tasse di rivendicazione
 conformemente al regolamento relativo alle tasse entro il termine previsto dalla
-regola 159 paragrafo 1.41
+regola 159 paragrafo 1.
 (2) Le tasse di rivendicazione, qualora non siano pagate entro i termini, possono
-essere pagate entro il termine di un mese a decorrere dalla notificazione dell’inosservanza del termine fissato. Se entro tale termine supplementare vengono presentate
-rivendicazioni modificate, le tasse di rivendicazione sono calcolate in base alle
-rivendicazioni modificate.
+essere pagate entro un termine di sei mesi a decorrere dalla notificazione
+dell’inosservanza del termine fissato. Se entro tale termine supplementare vengono
+presentate rivendicazioni modificate, le tasse di rivendicazione sono calcolate in
+base alle rivendicazioni modificate.
 (3) Le tasse di rivendicazione pagate entro il termine di cui al paragrafo 1 che
 superano le tasse esigibili di cui al paragrafo 2 secondo periodo vengono rimborsate.
 (4) Nel caso in cui una tassa di rivendicazione non venga pagata in tempo utile, si
@@ -3814,17 +3812,17 @@ applicabili le disposizioni della regola 53 paragrafo 2.
 (3) Qualora allo scadere del termine di cui alla regola 159 paragrafo 1 non sia
 pervenuto all’Ufficio europeo dei brevetti un elenco della sequenza conforme allo
 standard delle istruzioni amministrative del PCT, il richiedente è sollecitato a depositare entro un termine di due mesi un elenco della sequenza redatto conformemente
-
 41
 42
 
 68
 
-Nuovo testo giusta l’art. 1 par. 3 della Dec. del 6 mar. 2008 (RU 2008 1745).
+Nuovo testo giusta l’art. 1 n. 2 della Dec. del 26 ott. 2010, in vigore dal 1° mag. 2011
+(RU 2011 1513). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 Nuovo testo giusta l’art. 1 n. 20 della Dec. del 21 ott. 2008, in vigore dal 1° apr. 2009
 (RU 2009 2539).
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -3918,7 +3916,7 @@ RU 2010 83 art. 2
 RU 2010 471 art. 2
 RU 2010 4443 art. 2
 
-Brevetto europeo. Reg. d’esecuzione
+Brevetto europeo. RE
 
 0.232.142.21
 
@@ -3928,9 +3926,18 @@ Disposizioni transitorie della modifica del 26 ottobre 201048
 d’amministrazione, la regola 36 paragrafo 1, modificata all’articolo 1 della presente
 decisione, vale per le domande divisionali presentate a decorrere dal 1° aprile 2010.
 
+Disposizioni transitorie della modifica del 26 ottobre 201049
+(1) La presente decisione entra in vigore il 1° maggio 2011.
+(2) Le nuove regole 161 e 162 CBE come modificate dall’articolo 1 della presente
+decisione si applicano alle domande di brevetto euro-PCT per le quali, al 1° maggio
+2011, non è stata emessa alcuna notificazione ai sensi delle vigenti regole 161 e 162
+CBE.
+
 48
+49
 
 RU 2010 6541 art. 2
+RU 2011 1513 art. 2
 
 71
 
@@ -3938,9 +3945,9 @@ RU 2010 6541 art. 2
 
 Proprietà industriale
 
-Campo d’applicazione del Regolamento d’esecuzione49
+Campo d’applicazione del Regolamento d’esecuzione50
 
-49
+50
 
 72
 

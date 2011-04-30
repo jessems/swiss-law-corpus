@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/850"
 title: "Règlement d'exécution du 7 décembre 2006 de la convention sur le brevet européen (RE CBE 2000) (avec R relatif aux taxes)"
 short: "RE CBE 2000"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20110101-fr-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20110501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20110501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ de la convention sur le brevet européen
 Approuvé par le Conseil d’administration le 7 décembre 2006
 Entré en vigueur pour la Suisse le 13 décembre 2007
 
-(Etat le 1er janvier 2011)
+(Etat le 1er mai 2011)
 
 Première partie
 Dispositions générales et institutionnelles
@@ -103,7 +103,7 @@ officielles, à moins que cette interprétation ne doive être assurée par l’
 
 2
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -197,7 +197,7 @@ recherche est transmis au demandeur.
 
 RS 0.232.143.1
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 Règle 11
 
@@ -294,7 +294,7 @@ compter de la date fixée dans la notification, à moins qu’une nouvelle deman
 brevet européen n’ait été déposée conformément à l’art. 61, par. 1 b), pour l’ensemble des Etats contractants désignés. Si la décision est prononcée en faveur du tiers, la
 6
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -411,11 +411,11 @@ e)
 
 les Etats contractants désignés.
 
-Nouvelle teneur selon l'art. 1 par. 1 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 1 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette modification, à la fin du
 présent texte.
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -531,7 +531,7 @@ produit composé de matière biologique ou en contenant, ou sur un procédé per
 
 10
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -666,7 +666,7 @@ la demande telle que déposée contient les informations pertinentes dont dispos
 
 RS 0.232.145.1
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -779,7 +779,7 @@ dépôt habilitées et des experts agréés aux fins de l’application des règ
 
 14
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 Règle 34
 
@@ -826,7 +826,7 @@ Demandes divisionnaires européennes
 
 5
 
-Nouvelle teneur selon l'art. 1 par. 1 de la D du 26 oct. 2010, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 1 de la D du 26 oct. 2010, en vigueur depuis le
 26 oct. 2010 (RO 2010 5923). Voir aussi les disp. fin. de cette modification, à la fin du
 présent texte.
 
@@ -889,14 +889,14 @@ revendiquée, de quatorze mois à compter de la date de priorité, lorsqu’il y
 lieu d’examiner si l’objet de ces demandes est susceptible d’être mis au
 secret.
 
-Nouvelle teneur selon l'art. 1 par. 1 de la D du 25 mars 2009, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 1 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 471). Voir aussi les disp. fin. de cette modification, à la fin du
 présent texte.
-Nouvelle teneur selon l'art. 1 par. 2 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 2 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette modification, à la fin du
 présent texte.
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -953,10 +953,10 @@ c)
 
 une description ou un renvoi à une demande déposée antérieurement.
 
-Nouvelle teneur selon l'art. 1 par. 3 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 3 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette modification, à la fin du
 présent texte.
-Nouvelle teneur selon l'art. 1 par. 4 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 4 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette modification, à la fin du
 présent texte.
 
@@ -1029,7 +1029,7 @@ h)
 
 être revêtue de la signature du demandeur ou de celle de son mandataire;
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -1153,7 +1153,7 @@ s’il existe une relation technique entre ces inventions, portant sur un ou plu
 
 20
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -1216,7 +1216,7 @@ d)
 
 Tous les chiffres, lettres et signes de référence figurant dans les dessins doivent être simples et clairs. L’utilisation de parenthèses, cercles ou guillemets, en combinaison avec des chiffres et des lettres, n’est pas autorisée.
 
-Nouvelle teneur selon l'art. 1 par. 1 de la D du 6 mars 2008 (RO 2008 1745).
+Nouvelle teneur selon l’art. 1 par. 1 de la D du 6 mars 2008 (RO 2008 1745).
 
 21
 
@@ -1281,7 +1281,7 @@ allégués de l’invention ou à ses éventuelles applications.
 
 22
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -1336,7 +1336,7 @@ lisse, mat et durable, de format A4 (29,7 cm × 21 cm). Sous réserve du par. 9 
 
 11
 
-Nouvelle teneur selon l'art. 1 par. 5 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 5 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 23
@@ -1396,10 +1396,10 @@ présentés horizontalement doivent être disposés de telle sorte que les parti
 
 24
 
-Nouvelle teneur selon l'art. 1 par. 5 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 5 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -1444,7 +1444,7 @@ demande divisionnaire à la date de son dépôt. Ces taxes ainsi que toute taxe 
 
 13
 
-Nouvelle teneur selon l'art. 1 par. 6 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 6 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 25
@@ -1503,7 +1503,7 @@ laquelle cette demande a été déposée et de toute année antérieure.
 
 26
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -1606,7 +1606,7 @@ produise une copie de la demande antérieure, à moins qu’une telle copie ne
 soit à la disposition de l’Office européen des brevets en vertu de la règle 53,
 par. 2;
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -1669,7 +1669,7 @@ d)
 
 si la demande contient un abrégé conformément à l’art. 78, par. 1 e);
 
-Nouvelle teneur selon l'art. 1 par. 2 de la D du 25 mars 2009, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 2 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 471).
 
 29
@@ -1739,10 +1739,10 @@ cette désignation dans un délai qu’il lui impartit.
 
 30
 
-Nouvelle teneur selon l'art. 1 par. 7 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 7 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -1790,7 +1790,7 @@ visée au par. 1 n’était pas justifiée.
 
 16
 
-Introduite par l'art. 1 par. 1 de la D du 25 mars 2009, en vigueur depuis le 1er avril 2010
+Introduite par l’art. 1 par. 1 de la D du 25 mars 2009, en vigueur depuis le 1er avril 2010
 (RO 2010 83). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
 
 31
@@ -1847,12 +1847,12 @@ avec les copies de tous les documents cités.
 
 32
 
-Nouvelle teneur selon l'art. 1 par. 2 de la D du 25 mars 2009, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 2 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 83). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
-Nouvelle teneur selon l'art. 1 par. 3 de la D du 25 mars 2009, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 3 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 83).
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 Règle 66
 
@@ -1943,12 +1943,12 @@ dans l’avis qui accompagne le rapport de recherche européenne et à modifier 
 
 34
 
-Nouvelle teneur selon l'art. 1 par. 4 de la D du 25 mars 2009, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 4 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 83).
-Introduite par l'art. 1 par. 5 de la D du 25 mars 2009, en vigueur depuis le 1er avril 2010
+Introduite par l’art. 1 par. 5 de la D du 25 mars 2009, en vigueur depuis le 1er avril 2010
 (RO 2010 83). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -1996,9 +1996,9 @@ délivrance du brevet tel que modifié ou corrigé.
 21
 22
 
-Introduite par l'art. 1 par. 2 de la D du 28 oct. 2009, en vigueur depuis le 1er janv. 2011
+Introduite par l’art. 1 par. 2 de la D du 28 oct. 2009, en vigueur depuis le 1er janv. 2011
 (RO 2010 4443). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
-Nouvelle teneur selon l'art. 1 par. 9 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 9 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette modification, à la fin du
 présent texte.
 
@@ -2046,20 +2046,20 @@ brevet européen sur la base duquel elle a été prise.
 
 36
 
-Nouvelle teneur selon l'art. 1 par. 9 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 9 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette modification, à la fin du
 présent texte.
-Nouvelle teneur selon l'art. 1 par. 2 de la D du 6 mars 2008 (RO 2008 1745).
-Nouvelle teneur selon l'art. 1 par. 9 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 2 de la D du 6 mars 2008 (RO 2008 1745).
+Nouvelle teneur selon l’art. 1 par. 9 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette modification, à la fin du
 présent texte.
-Nouvelle teneur selon l'art. 1 par. 10 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 10 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
-Nouvelle teneur selon l'art. 1 par. 9 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 9 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette modification, à la fin du
 présent texte.
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 Règle 72
 
@@ -2173,7 +2173,7 @@ description, les revendications et les dessins dans un délai qu’elle lui impa
 
 38
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -2219,7 +2219,7 @@ brevet européen à acquitter la taxe prescrite et à produire une traduction de
 que celle de la procédure, dans un délai de trois mois. Cette invitation contient une
 28
 
-Nouvelle teneur selon l'art. 1 par. 12 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 12 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 39
@@ -2276,7 +2276,7 @@ et les dessins tels que modifiés. La règle 73, par. 2 et 3, et la règle 74 so
 
 40
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 Règle 88
 
@@ -2327,7 +2327,7 @@ Exigences auxquelles doit satisfaire la requête
 (1)29 La requête en limitation ou en révocation d’un brevet européen doit être présentée par écrit dans l’une des langues officielles de l’Office européen des brevets.
 29
 
-Nouvelle teneur selon l'art. 1 par. 13 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 13 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 41
@@ -2395,7 +2395,7 @@ Décision sur la requête
 et le notifie au requérant.
 42
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -2437,7 +2437,7 @@ faire l’objet d’un recours que si le montant est supérieur à celui de la t
 
 30
 
-Nouvelle teneur selon l'art. 1 par. 14 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 14 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 43
@@ -2502,7 +2502,7 @@ dans les délais, la chambre de recours rejette le recours comme irrecevable.
 
 44
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 Règle 102
 
@@ -2645,7 +2645,7 @@ les chambres de recours s’appliquent à la procédure prévue à l’art. 112b
 règle 115, par. 1, deuxième phrase, la règle 118, par. 2, première phrase, et la
 46
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -2754,7 +2754,7 @@ la cause.
 
 48
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -2874,7 +2874,7 @@ comparaissent devant lui ont droit à un remboursement adéquat de leurs frais d
 déplacement et de séjour. Une avance peut leur être accordée sur ces frais. Ceci vaut
 50
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -2999,7 +2999,7 @@ de l’Office européen des brevets prescrit qu’il sera fait usage de ce mode 
 
 52
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -3097,7 +3097,7 @@ elle a été reçue plus de trois mois après l’expiration du délai.
 
 54
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 Règle 134
 
@@ -3195,12 +3195,12 @@ de sa propre initiative, modifier la description, les revendications et les dess
 
 56
 
-Nouvelle teneur selon l'art. 1 par. 6 de la D du 25 mars 2009, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 6 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 83).
-Nouvelle teneur selon l'art. 1 par. 7 de la D du 25 mars 2009, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 7 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 83). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -3252,7 +3252,7 @@ Informations sur l’état de la technique
 copie des résultats de toute recherche effectuée par l’administration auprès de
 33
 
-Nouvelle teneur selon l'art. 1 par. 1 de la D du 28 oct. 2009, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 1 de la D du 28 oct. 2009, en vigueur depuis le
 1er janv. 2011 (RO 2010 4443). Voir aussi les disp. fin. de cette modification, à la fin du
 présent texte.
 
@@ -3312,7 +3312,7 @@ titulaire du brevet que:
 
 58
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -3484,7 +3484,7 @@ c)
 les pièces concernant la désignation de l’inventeur s’il a renoncé au droit
 d’être mentionné en tant que tel, en vertu de la règle 20, par. 1;
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 d)
 
@@ -3596,7 +3596,7 @@ au par. 1. Celle-ci transmet la commission rogatoire à une autre juridiction ou
 
 62
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -3689,12 +3689,12 @@ communications échangées à ce propos entre ce mandataire et son mandant ou to
 
 64
 
-Nouvelle teneur selon l'art. 1 par. 15 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 15 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
-Nouvelle teneur selon l'art. 1 par. 16 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 16 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -3814,7 +3814,7 @@ l’objet d’une recherche internationale.
 RS 0.232.141.1
 RS 0.232.141.1
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -3877,7 +3877,7 @@ l’art. 25, par. 2 a) PCT39.
 
 39
 
-Nouvelle teneur selon l'art. 1 par. 18 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 18 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette modification, à la fin du
 présent texte.
 RS 0.232.141.1
@@ -3907,7 +3907,7 @@ a été déposée au titre de l’art. 31 PCT, d’administration chargée de l�
 recherche internationale ou sur le rapport d’examen préliminaire international et, s’il
 y a lieu, l’invite à remédier aux irrégularités constatées dans l’opinion écrite ou dans
 le rapport d’examen préliminaire international et à modifier la description, les
-revendications et les dessins dans un délai d’un mois à compter d’une notification
+revendications et les dessins dans un délai de six mois à compter de la notification
 correspondante. Si l’Office européen des brevets a établi un rapport de recherche
 internationale supplémentaire, l’invitation émise conformément à la première phrase
 concerne les explications fournies en vertu de la règle 45bis.7 e) PCT. Si le demandeur ne donne pas suite à une invitation émise conformément à la première ou à la
@@ -3915,35 +3915,41 @@ deuxième phrase ni ne prend position au sujet de cette invitation, la demande e
 réputée retirée.
 (2) Lorsque l’Office européen des brevets établit un rapport complémentaire de
 recherche européenne pour une demande euro-PCT, la demande peut être modifiée
-une seule fois, dans un délai d’un mois à compter de la notification en informant le
+une seule fois, dans un délai de six mois à compter de la notification en informant le
 demandeur. La demande modifiée sert de base à la recherche européenne complémentaire.
-Règle 162
+Règle 16242
 
 Revendications donnant lieu au paiement de taxes
 
-(1)42 Si les pièces de la demande sur lesquelles la procédure de délivrance européenne doit se fonder comportent plus de quinze revendications, des taxes de revendication doivent être acquittées pour toutes les revendications à partir de la seizième,
-con-formément au règlement relatif aux taxes, dans le délai prévu à la règle 159,
+(1) Si les pièces de la demande sur lesquelles la procédure de délivrance européenne
+doit se fonder comportent plus de quinze revendications, des taxes de revendication
+doivent être acquittées pour toutes les revendications à partir de la seizième,
+conformément au règlement relatif aux taxes, dans le délai prévu à la règle 159,
 par. 1.
-(2) Si les taxes de revendication ne sont pas acquittées dans les délais, elles peuvent
-encore l’être dans un délai d’un mois à compter de la notification signalant que le
 40
 
 41
+
 42
 
 68
 
-Nouvelle teneur selon l'art. 1 par. 19 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l’art. 1 par. 19 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette modification, à la fin du
 présent texte.
-Nouvelle teneur selon l'art. 1 par. 1 de la D du 27 oct. 2009, en vigueur depuis le
-1er avril 2010 (RO 2010 1243).
-Nouvelle teneur selon l'art. 1 par. 3 de la D du 6 mars 2008 (RO 2008 1745).
+Nouvelle teneur selon l’art. 1 par. 1 de la D du 26 oct. 2010, en vigueur depuis le
+1er mai 2011 (RO 2011 1513). Voir aussi les disp. fin. de cette mod. à la fin du présent
+texte.
+Nouvelle teneur selon l’art. 1 par. 2 de la D du 26 oct. 2010, en vigueur depuis le
+1er mai 2011 (RO 2011 1513). Voir aussi les disp. fin. de cette mod. à la fin du présent
+texte.
 
-Conv. sur le brevet européen - R d'ex.
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
+(2) Si les taxes de revendication ne sont pas acquittées dans les délais, elles peuvent
+encore l’être dans un délai de six mois à compter de la notification signalant que le
 délai n’a pas été observé. Si des revendications modifiées sont produites dans ce
 délai, les taxes de revendication exigibles sont calculées sur la base de ces revendications modifiées.
 (3) Les taxes de revendication acquittées dans le délai prévu au par. 1 en sus de
@@ -3977,26 +3983,23 @@ constituer un mandataire agréé dans un délai de deux mois.
 (6) Lorsqu’il n’est pas remédié aux irrégularités constatées au titre des par. 1, 4 ou 5
 dans les délais, la demande de brevet européen est rejetée. Lorsqu’il n’est pas remédié à l’irrégularité constatée au titre du par. 2 dans les délais, le droit de priorité est
 perdu pour la demande.
+
+43
+
+Nouvelle teneur selon l’art. 1 par. 20 de la D du 21 oct. 2008, en vigueur depuis le
+1er avril 2009 (RO 2009 2539).
+
+69
+
+0.232.142.21
 Règle 16444
+
+Propriété industrielle
 
 Examen de l’unité par l’Office européen des brevets
 
 (1) Si l’Office européen des brevets estime que les pièces de la demande qui doivent
 servir de base à la recherche européenne complémentaire ne satisfont pas aux exigences d’unité d’invention, un rapport complémentaire de recherche européenne est
-43
-44
-
-Nouvelle teneur selon l'art. 1 par. 20 de la D du 21 oct. 2008, en vigueur depuis le
-1er avril 2009 (RO 2009 2539).
-Nouvelle teneur selon l'art. 1 par. 2 de la D du 27 oct. 2009, en vigueur depuis le
-1er avril 2010 (RO 2010 1243).
-
-69
-
-0.232.142.21
-
-Propriété industrielle
-
 établi pour les parties de la demande qui se rapportent à l’invention, ou à la pluralité
 d’inventions au sens de l’art. 82, mentionnée en premier lieu dans les revendications.
 (2) Si la division d’examen constate que les pièces de la demande sur lesquelles la
@@ -4016,9 +4019,14 @@ Une demande euro-PCT est considérée comme comprise dans l’état de la techni
 au sens de l’art. 54, par. 3, si les conditions prévues à l’art. 153, par. 3 ou 4 sont
 remplies, et si la taxe de dépôt visée à la règle 159, par. 1 c) a été payée.
 
+44
+
 70
 
-Conv. sur le brevet européen - R d'ex.
+Nouvelle teneur selon l’art. 1 par. 2 de la D du 27 oct. 2009, en vigueur depuis le
+1er avril 2010 (RO 2010 1243).
+
+Conv. sur le brevet européen - R d’ex.
 
 0.232.142.21
 
@@ -4076,12 +4084,19 @@ Dispositions finales de la modification du 26 octobre 201049
 la règle 36, par. 1, telle que modifiée par l’article premier de la présente décision
 s’applique aux demandes divisionnaires déposées à compter du 1er avril 2010.
 
-Champ d’application du Règlement d’exécution50
+Dispositions finales de la modification du 26 octobre 201050
+Les règles 161 et 162 CBE telles que modifiées par l’article premier de la présente
+décision s’appliquent aux demandes euro-PCT pour lesquelles aucune notification
+au titre des actuelles règles 161 et 162 CBE n’a été émise avant le 1er mai 2011.
+
+Champ d’application du Règlement d’exécution51
 
 49
 50
+51
 
 72
 
 RO 2010 5923 art. 2
+RO 2011 1513 art. 2
 Voir le champ d’application de la conv. sur le brevet européen (RS 0.232.142.2).
