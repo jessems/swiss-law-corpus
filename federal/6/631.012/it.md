@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110401-it-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° aprile 2011)
+del 4 aprile 2007 (Stato 1° maggio 2011)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -717,7 +717,6 @@ Frattaglie commestibili di animali delle
 
 Cotenna di maiale fresca, refrigerata o
 30 91 congelata
-49 91
 
 per la fabbricazione di
 carne secca
@@ -767,19 +766,21 @@ mag. 2010 (RU 2010 2211), dell’O del DFF del 26 mag. 2010 (RU 2010 2307), dell
 della DGD del 29 giu. 2010 (RU 2010 2961), 29 lug. 2010 (RU 2010 3443), dal n. II
 dell’O del DFF del 4 ago. 2010 (RU 2010 3503), dai n. I delle O del DGD del 30 ago.
 2010 (RU 2010 3979), del 28 set. 2010 (RU 2010 4479), dell’O del DFF del 14 ott. 2010
-(RU 2010 4607), delle O della DGD del 28 ott. 2010 (RU 2010 5015), del 26 nov. 2010
-(RU 2010 5831), delle O del DFF del 13 dic. 2010 (RU 2010 6389), della DGD del 29
-dic. 2010 (RU 2011 111), del 31 gen. 2011 (RU 2011 489), 24 feb. 2011 (RU 2011 837)
-e dal 29 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1243).
+(RU 2010 4607), dai n. I delle O della DGD del 28 ott. 2010 (RU 2010 5015), del 26 nov.
+2010 (RU 2010 5831), delle O del DFF del 13 dic. 2010 (RU 2010 6389), dai n. I dell'O
+della DGD del 29 dic. 2010 (RU 2011 111), del 31 gen. 2011 (RU 2011 489), 24 feb.
+2011 (RU 2011 837), del 29 mar. 2011 (RU 2011 1243) e del 28 apr. 2011, in vigore dal
+1° mag. 2011 (RU 2011 1749).
 RS 632.10 all.
 
 11
 
 631.012
 
-Voce di tariffa
-
 Ordinamento generale
+
+49 91
+Voce di tariffa
 
 Designazione della merce
 
@@ -1155,8 +1156,6 @@ per taglio verde
 
 1008.
 
-1102.
-
 90 38
 
 90 38
@@ -1178,8 +1177,6 @@ per taglio verde
 
 90 59
 
-20 10
-
 Farro
 Segala da semina
 Segala
@@ -1198,8 +1195,6 @@ Scagliola
 Triticale
 
 Altri cereali
-
-Farina di granturco
 
 per la fabbricazione
 di succedanei del caffè
@@ -1236,9 +1231,6 @@ per la fabbricazione
 di derrate alimentari,
 con residui per il
 foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
 
 Dazio di
 favore
@@ -1262,11 +1254,9 @@ esenti
 
 4.––
 
-1.50
+2.––
 
 1.50
-
-20.—
 
 15
 
@@ -1282,8 +1272,11 @@ Impiego
 
 1102.
 
-Farina di riso
+Farina di granturco
 
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -1306,11 +1299,14 @@ alcol o per usi tecnici
 8.50
 
 1102.
+1102.
 1103.
 
+20 10
 90 51
 90 61
 
+Farina di riso
 Farine di altri cereali
 
 Semole, semolini e agglomerati in forma
@@ -1336,7 +1332,6 @@ o di triticale
 20 19 – – di frumento
 20 29 – – di segala, di frumento segalato
 o di triticale
-20 99 – – di altri cereali
 20 99 – – di altri cereali
 
 16
@@ -1364,6 +1359,7 @@ Fr. / 100 kg
 peso lordo
 
 20.—
+20.—
 
 4.50
 40.—
@@ -1388,9 +1384,7 @@ per usi tecnici
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per usi tecnici
 
-10.—
 10.—
 
 631.012
@@ -1403,6 +1397,7 @@ Voce di tariffa
 
 Designazione della merce
 
+20 99 – – di altri cereali
 Cereali altrimenti lavorati (p. es.
 mondati, schiacciati, in fiocchi, perlati,
 tagliati o spezzati), escluso il riso della
@@ -1441,6 +1436,10 @@ favore
 Fr. / 100 kg
 peso lordo
 
+per usi tecnici
+
+10.—
+
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -1454,10 +1453,6 @@ per l’alimentazione
 umana, senza residui
 per il foraggiamento
 per usi tecnici
-
-10.—
-10.—
-10.—
 
 10.—
 
@@ -1478,7 +1473,16 @@ per il foraggiamento
 per la fabbricazione di
 corn-flakes
 
+10.—
+10.—
+
+10.—
+7.20
+
 —.60
+
+10.—
+4.50
 
 per usi tecnici
 
@@ -1496,11 +1500,6 @@ con residui per il
 foraggiamento
 
 1.—
-
-7.20
-
-10.—
-4.50
 
 17
 
@@ -1606,7 +1605,7 @@ Fr. / 100 kg
 peso lordo
 
 10.—
-6.60
+8.40
 
 10.—
 10.—
