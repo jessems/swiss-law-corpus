@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "823.2"
 title: "Verordnung über den Verkehr mit Heilmitteln"
 lang: "de"
-version: "2009-07-11"
-source: "https://bgs.zg.ch/api/de/texts_of_law/823.2/versions/267/show_as_json"
+version: "2011-05-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/823.2/versions/819/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20389"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Verkehr mit Heilmitteln
 
 (Heilmittelverordnung, HMV)
 
-Vom 30. Juni 2009 (Stand 11. Juli 2009)
+Vom 30. Juni 2009 (Stand 1. Mai 2011)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -183,7 +183,11 @@ beschliesst:
 
 ###### § 21 Privatapotheken
 
-<sup>1</sup> Für ambulante ärztliche Einrichtungen und tierärztliche Praxisbetriebe mit einer Betriebsbewilligung nach § 26 GesG[^19] gelten die Bestimmungen des Gesundheitsgesetzes über die Privatapotheke[^20] sinngemäss.
+<sup>1</sup> Für folgende Betriebe mit einer Betriebsbewilligung nach § 26 GesG[^19] gelten die Bestimmungen des Gesundheitsgesetzes über die Privatapotheke[^20] sinngemäss: \*
+
+- a) \* Einrichtungen, die der ambulanten Krankenpflege durch Ärztinnen und Ärzte dienen (HMO und dergleichen);
+- b) \* tierärztliche Praxisbetriebe;
+- c) \* ärztliche und zahnärztliche Praxisbetriebe.
 
 ###### § 22 Spital-, Heim- und andere Betriebsapotheken
 
@@ -250,12 +254,20 @@ GS 30, 191
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 30.06.2009 | 11.07.2009 | Erlass | Erstfassung | GS 30, 191 |
+| 12.04.2011 | 01.05.2011 | § 21 Abs. 1 | geändert | GS 31, 111 |
+| 12.04.2011 | 01.05.2011 | § 21 Abs. 1, a) | eingefügt | GS 31, 111 |
+| 12.04.2011 | 01.05.2011 | § 21 Abs. 1, b) | eingefügt | GS 31, 111 |
+| 12.04.2011 | 01.05.2011 | § 21 Abs. 1, c) | eingefügt | GS 31, 111 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.06.2009 | 11.07.2009 | Erstfassung | GS 30, 191 |
+| § 21 Abs. 1 | 12.04.2011 | 01.05.2011 | geändert | GS 31, 111 |
+| § 21 Abs. 1, a) | 12.04.2011 | 01.05.2011 | eingefügt | GS 31, 111 |
+| § 21 Abs. 1, b) | 12.04.2011 | 01.05.2011 | eingefügt | GS 31, 111 |
+| § 21 Abs. 1, c) | 12.04.2011 | 01.05.2011 | eingefügt | GS 31, 111 |
 
 [^1]: SR 812.21
 [^2]: BGS 821.1
