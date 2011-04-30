@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "158.12"
 title: "Verordnung über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/11726/de"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/11727/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3008"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
---
+1. Mai 2011
 
 > Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 
@@ -89,7 +89,7 @@ in einer Arbeitsgruppe eine Vergütung, kann die Anstellungsbehörde eine kosten
 
 GS 33.1248, SGS 150.1
 
-85 - 1.9.2010
+87 - 1.9.2011
 
 2
 
@@ -207,7 +207,7 @@ GS 33.691, SGS 153.15
 GS 33.1033, SGS 153.11
 GS 33.1248, SGS 150.1
 
-85 - 1.9.2010
+87 - 1.9.2011
 
 4
 
@@ -322,7 +322,7 @@ Die prüfenden Mitglieder erhalten pro Kandidatin oder Kandidat folgende Vergüt
 
 1
 
-85 - 1.9.2010
+87 - 1.9.2011
 
 6
 
@@ -431,7 +431,7 @@ c. Kommission zur Beurteilung von Risikoermittlungen
 
 1
 
-85 - 1.9.2010
+87 - 1.9.2011
 
 8
 
@@ -439,6 +439,7 @@ c. Kommission zur Beurteilung von Risikoermittlungen
 
 d. Arealbaukommission
 e. Nomenklaturkommission
+f.1 Fachkommission Aufsicht über die Staatsanwaltschaft und die Jugendanwaltschaft.
 2
 
 Die Kommissionsmitglieder erhalten neben der Sitzungszeit auch diejenige Zeit
@@ -452,12 +453,14 @@ Schlussbestimmungen
 
 § 32
 Aufhebung bisherigen Rechts
-Die Verordnung vom 30. März 20041 über die Vergütungen für die Inhaberinnen
+Die Verordnung vom 30. März 20042 über die Vergütungen für die Inhaberinnen
 und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen wird aufgehoben.
 § 33
 Inkrafttreten
 Diese Verordnung tritt am 1. April 2010 in Kraft.
 
 1
+2
 
+Ergänzung vom 19. April 2011 (GS 37.504), in Kraft seit 1. Mai 2011.
 GS 35.65, SGS 158.12
