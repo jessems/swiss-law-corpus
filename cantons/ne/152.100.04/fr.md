@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.04"
 title: "Règlement d'organisation du Département de l'économie publique"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/54810/fr"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/54811/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10313"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'organisation du Département de l'économie
 
 Etat au
 er
-1 janvier 2009
+1 mai 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -58,24 +58,26 @@ Organisation
 Art. 23) Le département est composé d'un secrétariat général et de services
 et autres entités administratives regroupés par secteurs:
 a) secrétariat général;
-b) secteur économie et tourisme:
+b) secteur économie:
 –
 –
 –
 –
 
 service de l'économie;
+service de statistique;
 service des poursuites et faillites;
 Evologia;
-Tourisme neuchâtelois;
+o
 
-FO 2007 No 96
+FO 2007 N 96
 1)
 RSN 152.100
 2)
 RSN 152.100.0
 3)
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) et A du 28 mars 2011 (FO 2011
+N° 13)
 
 1
 
@@ -89,7 +91,7 @@ c) secteur emploi:
 –
 
 service de l'emploi;
-Centre neuchâtelois d'intégration professionnelle;
+Centre neuchâtelois d'intégration professionnelle (CNIP);
 Caisse cantonale neuchâteloise d'assurance-chômage (CCNAC);
 Caisse cantonale neuchâteloise de compensation (CCNC);
 Office de l'assurance-invalidité (OAI);
@@ -110,33 +112,57 @@ réunissent régulièrement sous la présidence de ce dernier.
 Structures et
 compétences
 
-Art. 4 1Les structures et les compétences des services et des autres entités
-administratives sont fixées par le présent règlement.
+Art. 44) 1Les compétences des services et des autres entités administratives
+sont fixées par le présent règlement.
 2
 
 L'attribution de tâches ou de mandats spéciaux est réservée.
 
 CHAPITRE II
 Secrétariat général
-Secrétariat général Art. 5
+Secrétariat général Art. 55)
 
 1
 
-Le secrétariat général a pour mission:
-
-a) la coordination, au niveau du département, de la gestion, des finances, de
-l'organisation, des ressources humaines et de la communication;
-b) le conseil stratégique du chef du département.
+Le secrétariat général du département est chargé des tâches de
+coordination, de planification, de conseil et d'information, conformément à
+l'arrêté fixant les attributions et l'organisation des départements et de la
+chancellerie d'Etat, du 25 mai 2005.
 2
+
+Le secrétariat général a notamment pour tâches:
+
+a) de conseiller et assister la cheffe ou le chef du département;
+b) de gérer et administrer le secrétariat de la cheffe ou du chef du
+département;
+c) d'assurer la coordination des activités internes au département;
+d) d'assurer la coordination interdépartementale;
+e) de coordonner et de contrôler les procédures financières;
+f) d'assumer les tâches lui incombant pour le département, en matière de
+ressources humaines;
+g) de veiller à la communication et à l'information interne et externe.
+3
 
 Par ailleurs, il gère la cellule transport.
 
+4)
+
+5)
+
+2
+
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) et A du 28 mars 2011 (FO 2011
+N° 13)
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) et A du 28 mars 2011 (FO 2011
+N° 13)
+
+152.100.04
 CHAPITRE III
-Secteur économie et tourisme
+Secteur économie
 Service de
 l'économie
 
-Art. 64)
+Art. 66)
 
 1
 
@@ -149,21 +175,30 @@ b) contribuer de manière significative au rayonnement et à la valorisation des
 intérêts économiques du canton en participant à l'élaboration, la mise en
 œuvre et l'évaluation de sa politique extérieure;
 c) favoriser un développement économique durable du canton;
-d) fournir aux autorités cantonales et communales, ainsi qu’à la collectivité
-dans son ensemble, des informations statistiques pertinentes;
-4)
-
-2
-
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
-
-152.100.04
-e) régler les conditions d'exploitation des établissements publics et l'exercice
-du commerce dans le canton.
+d) abrogé;
+e) abrogé.
 2
 
 Le registre du commerce relève administrativement du service de l'économie.
 
+Service de
+statistique
+
+Art. 6a7)
+
+1
+
+Le service de statistique est chargé des missions suivantes:
+
+a) fournir aux autorités cantonales et communales, ainsi qu'à la collectivité
+dans son ensemble, des informations statistiques pertinentes, significatives,
+fiables et cohérentes;
+b) collecter, produire, traiter, analyser et stocker des données à but statistique
+sur la base de principes scientifiques choisis en toute indépendance, dans
+le respect de la charte de la statistique publique suisse;
+c) contribuer au développement du système suisse d'information statistique en
+collaborant avec la Confédération, les autres cantons, les communes et
+divers partenaires.
 Service des
 poursuites et
 faillites
@@ -185,7 +220,7 @@ Le Conseil d'Etat arrête les principales tâches et compétences du service.
 
 Evologia
 
-Art. 85) Evologia est un pôle de développement du secteur primaire voué à la
+Art. 88) Evologia est un pôle de développement du secteur primaire voué à la
 formation et à la sensibilisation à la terre et à la nature.
 
 Développement
@@ -193,36 +228,34 @@ Développement
 canton de
 Neuchâtel
 
-Art. 96)
+Art. 99)
 
+6)
+7)
+8)
+9)
+
+Teneur selon A du 28 mars 2011 (FO 2011 N° 13) et A du 28 mars 2011 (FO 2011 N° 13)
+Introduit par A du 28 mars 2011 (FO 2011 N° 13)
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
+Abrogé par A du 22 décembre 2008 (FO 2008 N° 58)
+
+3
+
+152.100.04
 Tourisme
 neuchâtelois
 
-Art. 10 Tourisme neuchâtelois est une association dont la mission est de
-promouvoir le tourisme neuchâtelois.
+Art. 1010)
 
 Réseau urbain
 neuchâtelois
 
-Art. 11 Le Réseau urbain neuchâtelois – RUN est une association qui a pour
-but de:
-a) contribuer à la définition et à la mise en œuvre de la stratégie de
-développement régional et territorial du canton de Neuchâtel (RUN), en
-application de la politique régionale et d'agglomérations de la
-Confédération;
-b) faciliter au niveau cantonal, intercantonal et transfrontalier la coordination
-politique,
-administrative,
-technique
-et
-financière
-des
-projets
-d'agglomérations et de région.
+Art. 1111)
 
 CHAPITRE IV
 Secteur emploi
-Service de l'emploi Art. 127)
+Service de l'emploi Art. 1212)
 
 Le service de l'emploi est chargé des missions suivantes:
 
@@ -234,17 +267,6 @@ d'institutions de prévoyance professionnelle, d'allocations familiales et
 d'agences de placement et de location de services;
 d) exécuter les prescriptions de contrôle à l'égard des bénéficiaires de
 prestations de l'assurance-chômage;
-5)
-6)
-7)
-
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
-Abrogé par A du 22 décembre 2008 (FO 2008 N° 58)
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
-
-3
-
-152.100.04
 e) favoriser le développement du canton en participant à l'élaboration, la mise
 en œuvre et l'évaluation de sa politique de l'emploi;
 f) alimenter, avec le service de l'économie, une réflexion intégrée de
@@ -259,19 +281,9 @@ marché du travail;
 k) conseiller et gérer
 indépendants;
 
-l'octroi
+l'octroi des prestations en faveur
 
-des
-
-prestations
-
-en
-
-faveur
-
-des
-
-futurs
+des futurs
 
 l) assurer une prestation de conseil, de placement public et de réinsertion
 professionnelle en matière de marché du travail, d'assurance-chômage et
@@ -286,7 +298,29 @@ neuchâtelois
 d'intégration
 professionnelle
 
-Art. 138)
+Art. 1313)
+Art. 1414) 1Le Centre neuchâtelois d'intégration professionnelle (CNIP) est un
+établissement de droit public doté de la personnalité juridique qui a pour but la
+mise en place d'un outil d'aide à la réinsertion professionnelle destiné à des
+adultes peu pas qualifiés.
+10)
+
+Abrogé par A du 28 mars 2011 (FO 2011 N° 13)
+Abrogé par A du 28 mars 2011 (FO 2011 N° 13)
+12)
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
+13)
+Abrogé par A du 22 décembre 2008 (FO 2008 N° 58)
+14)
+Teneur selon A du 28 mars 2011 (FO 2011 N° 13)
+11)
+
+4
+
+152.100.04
+2
+
+Son organisation fait l'objet d'un règlement spécial.
 
 Caisse cantonale
 neuchâteloise
@@ -296,13 +330,6 @@ Art. 15 1La Caisse cantonale d’assurance-chômage est un établissement
 autonome de droit public sans personnalité juridique chargé de l’application de
 la législation sur l’assurance-chômage obligatoire et l’indemnité en cas
 d’insolvabilité.
-
-Art. 14 Le Centre neuchâtelois d'intégration professionnelle (CNIP) a pour but
-la mise en place d'un outil d'aide à la réinsertion professionnelle (bilan,
-formation professionnelle, stages en production) destiné à des adultes peu ou
-pas qualifiés. Il développe ses prestations de requalification professionnelle
-dans les secteurs de l'industrie et de l'artisanat.
-
 2
 
 Son organisation fait l'objet d'un règlement spécial.
@@ -326,13 +353,6 @@ pour allocations familiales.
 
 Son organisation fait l'objet d'un règlement spécial.
 
-8)
-
-4
-
-Abrogé par A du 22 décembre 2008 (FO 2008 N° 58)
-
-152.100.04
 Office de
 l'assuranceinvalidité
 
@@ -348,7 +368,7 @@ Secteur agriculture et consommation
 Service de
 l'agriculture
 
-Art. 189)
+Art. 1815)
 
 1
 
@@ -373,6 +393,13 @@ protégées (IGP).
 
 Il constitue l'antenne neuchâteloise du service intercantonal BE-FR-NE de
 consultation en économie fromagère (Casei).
+15)
+
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
+
+5
+
+152.100.04
 3
 
 Il gère et administre la Station viticole et l'Encavage de l'Etat qui a pour tâches
@@ -388,25 +415,20 @@ consommation et
 des affaires
 vétérinaires
 
-Art. 19 1Le service de la consommation et des affaires vétérinaires est chargé
-de l'application des législations fédérale et cantonale en matière de:
+Art. 1916) 1Le service de la consommation et des affaires vétérinaires est
+chargé de l'application des législations fédérale et cantonale en matière de:
 a) protection des consommateurs dans les domaines de la sécurité
 alimentaire, des eaux de baignade, du contrôle de la vendange, de la
 vérification des poids et mesures et de la lutte contre les zoonoses;
 b) protection des animaux dans les domaines de la santé animale et du bienêtre animal;
 c) sécurité publique dans le domaine des chiens dangereux.
+d) conditions d'exploitation des établissements et de l'exercice du commerce
+dans le canton.
 2
 
 Il est l'organe cantonal de coordination des inspections dans les exploitations
 agricoles.
 
-9)
-
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
-
-5
-
-152.100.04
 CHAPITRE VI
 Secteur migrations
 Service des
@@ -426,7 +448,7 @@ Service de la
 cohésion
 multiculturelle
 
-Art. 2110) Le service de la cohésion multiculturelle est chargé de l'application
+Art. 2117) Le service de la cohésion multiculturelle est chargé de l'application
 des législations fédérale et cantonale concernant l'intégration des étrangers,
 de la lutte contre le racisme, la xénophobie et les discriminations ainsi que de
 toute action favorisant la cohésion multiculturelle.
@@ -436,8 +458,19 @@ Dispositions finales
 Abrogation
 
 Art. 22 Le règlement d'organisation du Département de l'économie publique,
-du 13 février 200211), est abrogé.
+du 13 février 200218), est abrogé.
 
+16)
+
+Teneur selon A du 28 mars 2011 (FO 2011 N° 13)
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
+18)
+FO 2002 N° 14
+17)
+
+6
+
+152.100.04
 Entrée en vigueur
 et publication
 
@@ -452,10 +485,4 @@ Le présent règlement entre en vigueur le 1er janvier 2008.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-10)
-11)
-
-6
-
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
-FO 2002 N° 14
+7
