@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20110101-it-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20110501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20110501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 1° gennaio 2011)
+del 14 giugno 2002 (Stato 1° maggio 2011)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -159,7 +159,7 @@ dal 1° gen. 2008 (RU 2007 7081).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore
 dal 1° gen. 2008 (RU 2007 7081).
 Nuova espr. giusta il n. I dell’O dell’UFCOM del 6 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5839). Di detta modifica è stato tenuto conto in tutto il presente testo.
+(RU 2009 5839). Di detta mod. è tenuto conto in tutto il presente testo.
 
 Impianti di telecomunicazione. O dell’UFCOM
 
@@ -268,7 +268,7 @@ Art. 516
 
 Identificatori di categoria
 
-L’identificatore di categoria (art. 21 cpv. 1 lett. d OIT) è indicato come segue:
+1 L’identificatore di categoria (art. 21 cpv. 1 lett. d OIT) è indicato come segue:
 Categoria
 
 Identificatore
@@ -276,9 +276,14 @@ Identificatore
 Impianti di radiocomunicazione il cui esercizio è
 vietato, sottostà a restrizioni, concessione o autorizzazione:
 Altri impianti:
-Art. 6
 
 Nessuno
+
+2 L’identificatore di categoria deve accompagnare il contrassegno di conformità e
+
+avere la stessa altezza.17
+Art. 6
+
 Consegna di impianti di telecomunicazione
 
 1 Gli impianti di telecomunicazione elencati nell’articolo 16 lettera a OIT possono
@@ -289,17 +294,20 @@ LTC).
 essere ceduti unicamente:
 
 16
+17
 
 4
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
+Introdotto dal n. I dell'O dell'UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011
+(RU 2011 1391).
 
 Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
 
-a.17 ai titolari di una concessione per radioamatori ai sensi dell’articolo 30
-dell’ordinanza del 9 marzo 200718 sulla gestione delle frequenze e sulle
+a.18 ai titolari di una concessione per radioamatori ai sensi dell’articolo 30
+dell’ordinanza del 9 marzo 200719 sulla gestione delle frequenze e sulle
 concessioni di radiocomunicazione, dietro presentazione di una ricevuta e
 della concessione stessa;
 b.
@@ -314,28 +322,62 @@ cazione ceduti, l’indirizzo e la firma della persona a cui essi sono stati ced
 e 2 deve conservare la ricevuta per due anni.
 5 Chiunque cede impianti di cui all’articolo 6 capoverso 4 OIT deve conservare per
 
-cinque anni le pezze giustificative dell’immissione in commercio, in particolare bolletta di consegna e fattura.19
-Art. 6a20
+cinque anni le pezze giustificative dell’immissione in commercio, in particolare bolletta di consegna e fattura.20
+Art. 6a21
 
 Messa in servizio ed esercizio di impianti di telecomunicazione usati
 
 Gli impianti di telecomunicazione usati, per i quali sono state modificate sostanzialmente le norme tecniche applicabili (art. 20a OIT) e le prescrizioni sulla loro
 messa in servizio ed esercizio, sono elencati nell’allegato 3.
-Art. 7
+Art. 722
 
 Disposizioni applicabili nel caso di modifica delle norme tecniche
+definite dall’UFCOM
+(art. 31 cpv. 2 lett. a LTC)
 
-1 Nel
+1 Nel caso di modifica di una norma tecnica definita, l’UFCOM decide la data dalla
 
-caso di modifica delle norme tecniche, e salvo disposizione contraria di
-quest’ultime, un impianto di telecomunicazione può ancora essere offerto e immesso
-in commercio secondo le norme tecniche previgenti, se è stato oggetto di una procedura di valutazione della conformità entro un anno dall’entrata in vigore della modifica.
+quale la nuova versione dà luogo alla presunzione di conformità alle esigenze fondamentali, nonché la data dalla quale la versione precedente cessa di dar luogo a tale
+presunzione. Salvo decisione contraria, tra queste due date intercorre un periodo di
+un anno.
+2 Dalla data in cui una norma tecnica definita cessa di dar luogo alla presunzione di
 
-2 Gli impianti basati sulle norme tecniche previgenti che, allo scadere del termine
-previsto nel capoverso 1, sono oggetto di una valutazione della conformità, possono
-ancora essere offerti e immessi in commercio a condizione che la domanda inoltrata
-corrisponda alle esigenze legali e gli impianti soddisfino le norme in vigore.
+conformità alle esigenze fondamentali, gli impianti di telecomunicazione la cui
+procedura di valutazione della conformità secondo l’allegato III OIT si basa su
+questa norma non possono più essere offerti né immessi in commercio.
+3 Dalla data in cui una norma tecnica definita cessa di dar luogo alla presunzione di
 
+conformità alle esigenze fondamentali, gli impianti di telecomunicazione che rientrano nel campo d’applicazione di questa norma, ma la cui procedura di valutazione
+della conformità si basa su una norma tecnica che non dà luogo a tale presunzione
+18
+19
+20
+21
+22
+
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 ago. 2009, in vigore dal 1° set. 2010
+(RU 2009 4229).
+RS 784.102.1
+Introdotto dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193). Nuovo testo
+giusta il n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
+Introdotto dal n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
+Nuovo testo giusta il n. I dell'O dell'UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011
+(RU 2011 1391).
+
+5
+
+784.101.21
+
+Telecomunicazioni
+
+(allegato IV OIT), non possono più essere offerti né immessi in commercio, a meno
+che la valutazione della conformità si sia svolta dopo la data dalla quale la nuova
+versione della norma tecnica definita dà luogo alla presunzione di conformità alle
+esigenze fondamentali.
+4 Agli impianti di telecomunicazione che sono stati oggetto di una procedura di
+
+valutazione della conformità secondo l’allegato V OIT si applica il capoverso 2 o 3 a
+seconda della norma tecnica utilizzata.
 Art. 8
 
 Disposizioni applicabili in caso d’applicazione di esigenze
@@ -344,56 +386,41 @@ fondamentali supplementari
 Se l’UFCOM decide che le esigenze fondamentali supplementari di cui all’articolo 7
 capoverso 4 OIT sono applicabili, gli impianti di telecomunicazione in questione
 possono, salvo disposizioni contrarie, essere ancora offerti e immessi in commercio
-
-17
-18
-19
-20
-
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 ago. 2009, in vigore dal 1° set. 2010
-(RU 2009 4229).
-RS 784.102.1
-Introdotto dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193). Nuovo testo
-giusta il n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
-Introdotto dal n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
-
-5
-
-784.101.21
-
-Telecomunicazioni
-
 senza soddisfare le nuove esigenze fondamentali per un periodo di un anno a decorrere dall’entrata in vigore della decisione.
 Art. 9
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre 199721 sugli
+L’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre 199723 sugli
 impianti di telecomunicazione è abrogata.
-Art. 9a22
+Art. 9a24
 
-Disposizione transitoria della modifica del 28 aprile 2008
+Disposizione transitoria della modifica del 7 aprile 2011
 
-Gli impianti di telecomunicazione sul cui imballaggio non è stato apposto il contrassegno di conformità, se del caso, il numero d’identificazione e l’identificatore di
-categoria (art. 3 cpv. 2 lett. a n. 2), possono essere ancora offerti e immessi in commercio fino al 30 aprile 2009.
+Gli impianti di telecomunicazione il cui contrassegno o le cui informazioni per
+l’utente contengano un identificatore di categoria la cui altezza sia diversa da quella
+del marchio di conformità possono essere offerti e immessi sul mercato fino al
+31 dicembre 2011.
 Art 10
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2002.
 
-21
-22
+23
+24
 
 6
 
 [RU 1998 485, 2000 1077 3017, 2001 968 2881]
 Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
+Nuovo testo giusta il n. I dell'O dell'UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011
+(RU 2011 1391).
 
 Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
-Allegato 123
+Allegato 125
 (art. 1 cpv. 1)
 
 Esigenze fondamentali applicabili giusta l’articolo 7 capoverso 4
@@ -419,7 +446,7 @@ impianti di radiocomunicazione marittimi installati
 su navi marittime non sottoposte alla convenzione
 SOLAS per partecipare al sistema mondiale di
 soccorso e sicurezza in mare (SMSSM) e che non
-sottostanno alla direttiva 96/98/EG24 del Consiglio
+sottostanno alla direttiva 96/98/EG26 del Consiglio
 sull’equipaggiamento marittimo.
 Prescrizioni tecniche e amministrative relative agli
 impianti di ricerca in valanga (ARVA) che operano
@@ -450,9 +477,9 @@ Ed. 2
 
 PTA 05
 
-23
+25
 
-24
+26
 
 Impianti di ricerca in
 valanga/art. 7 cpv. 4 lett. e
@@ -477,10 +504,10 @@ rue de l’Avenir 44, casella postale, 2501 Bienne.
 
 Telecomunicazioni
 
-Allegato 225
+Allegato 227
 (art. 1 cpv. 2)
 
-Interfacce prescritte giusta l’articolo 3 capoverso 1 OIT26
+Interfacce prescritte giusta l’articolo 3 capoverso 1 OIT28
 Numero
 
 Titolo del documento
@@ -516,7 +543,7 @@ RIR1004
 RIR1005
 
 Prescrizioni tecniche d’interfacce: documento di base
-4
+5
 Comunicazione aeronautica
 5
 Navigazione aeronautica
@@ -532,19 +559,19 @@ Impianti ausiliari di radiodiffusione (ENG/OB e SAP/SAB)
 6
 Ponti radio punto a multipunto
 Ponti radio punto a punto
-12
+13
 Telefonia digitale cellulare
-8
+9
 Telefoni senza filo
-4
+5
 Impianti di radiocomunicazione del servizio di emergenza
 5
 Impianti di ricerca di persona (Pager)
 3
-7
+8
 Impianti di radiocomunicazione PMR/PAMR
 Sistemi intelligenti di trasporto (ITS)
-2
+3
 Stazioni terminali per il sistema mondiale di soccorso e sicurezza in mare 6
 Comunicazione marittima
 5
@@ -569,13 +596,13 @@ Applicazioni ferroviarie
 Ricerca, seguito ed acquisizione di dati
 6
 Radiodeterminazione
-9
+10
 Applicazioni induttive
 7
 
-25
+27
 
-26
+28
 
 8
 
@@ -583,9 +610,9 @@ Edizione
 
 Nuovo testo giusta il n. II dell’O dell’UFCOM del 5 dic. 2008 (RU 2008 6471).
 Aggiornato dal n. II dell’O dell’UFCOM del 17 ago. 2009 (RU 2009 4229), dai n. I delle
-O dell'UFCOM del 30 nov. 2009 (RU 2009 6543), del 15 mar. 2010 (RU 2010 959), del
-16 ago. 2010 (RU 2010 3549) e del 1° nov. 2010, in vigore dal 1° gen. 2011 (RU 2010
-5067).
+O dell'UFCOM del 30 nov. 2009 (RU 2009 6543), del 15 mar. 2010 (RU 2010 959),
+del 16 ago. 2010 (RU 2010 3549), del 1° nov. 2010 (RU 2010 5067) e dal n. II dell'O
+dell'UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011 (RU 2011 1391).
 Le prescrizioni relative alle interfacce sono ottenibili presso l’Ufficio federale delle
 comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure sul sito Internet
 «www.ufcom.ch» alla rubrica «L’UFCOM», e in seguito «Basi legali», «Prassi
@@ -625,7 +652,7 @@ Identificazione per frequenze radio (RFID)
 Telematica dei trasporti e del traffico stradali
 Applicazioni audio senza filo
 Telecomando, trasmissione di dati e telemetria a potenza elevata
-Applicazioni di bio telemetria
+Abrogato
 Applicazioni a banda ultra larga (UWB)
 Impianti per radioamatori
 Impianti di radiocomunicazione CB
@@ -634,13 +661,12 @@ Radiolocalizzazione (civile)
 6
 4
 8
-12
+13
 9
 7
 5
 8
-5
-3
+6
 4
 7
 3
@@ -652,7 +678,7 @@ Radiolocalizzazione (civile)
 
 Telecomunicazioni
 
-Allegato 327
+Allegato 329
 (art. 6a)
 
 Messa in servizio ed esercizio di impianti di telecomunicazione
@@ -668,7 +694,7 @@ Fatta salva una concessione corrispondente,
 l’esercizio deve cessare al più tardi il
 31 dicembre 2007.
 
-27
+29
 
 10
 
@@ -677,7 +703,7 @@ Introdotto dal n. II dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
 Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
-Allegato 428
+Allegato 430
 (art. 3a)
 
 Contrassegno di conformità giusta l’articolo 21 capoverso 1
@@ -696,12 +722,12 @@ Il contrassegno ha una grandezza di almeno 5 mm. In caso di riduzione o di ingra
 Contrassegno di conformità straniero
 
 Il seguente contrassegno di conformità è definito nell’allegato VII della Direttiva
-1999/5/CE del Parlamento europeo e del Consiglio del 9 marzo 199929 riguardante
+1999/5/CE del Parlamento europeo e del Consiglio del 9 marzo 199931 riguardante
 le apparecchiature radio e le apparecchiature terminali di telecomunicazione e il
 reciproco riconoscimento della loro conformità. L’illustrazione è puramente informativa.
 
-28
-29
+30
+31
 
 Introdotto dal n. II cpv. 2 dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
 GU L 91 del 7.4.1999, pag. 27. Il testo di questa direttiva è ottenibile presso l'UFCOM,
@@ -713,13 +739,13 @@ rue de l’Avenir, casella postale, 2501 Bienne.
 
 Telecomunicazioni
 
-Allegato 530
+Allegato 532
 (art. 1a)
 
 Prescrizioni tecniche e amministrative varie
 N.
 
-Titolo del documento31
+Titolo del documento33
 
 PTA 5.1
 (art.1a)
@@ -729,8 +755,8 @@ telecomunicazione collegati per filo basati sulla tecnologia delle correnti port
 on line (CPL) nell'ambito dei servizi di telecomunicazione e delle reti private che
 si estendono a diversi edifici non contigui.
 
-30
-31
+32
+33
 
 12
 
