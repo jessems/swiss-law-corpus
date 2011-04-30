@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/127080/de"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/127085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -119,9 +119,12 @@ Direktorin oder Direktor
 
 Direktion, soweit die Entscheidungsbefugnis nicht durch die Gesetzgebung oder die Geschäftsordnung
 dem Generalsekretariat, einem Amt oder einer anderen Organisationseinheit übertragen ist.
-2 Die Direktorin oder der Direktor erlässt eine Geschäftsordnung und regelt die Organisation der Direktion
+2 Sie oder er erlässt im Rahmen von Artikel 21 Absatz 2 und Artikel 25 Absatz 4 OrG und der
 
-im einzelnen, insbesondere
+einschlägigen Bestimmungen der Personal- und Finanzgesetzgebung eine Direktionsverordnung sowie
+eine Geschäftsordnung und regelt die Organisation der Direktion im Einzelnen, insbesondere
+[Einleitungssatz Fassung vom 9. 2. 2011]
+
 a
 
 die Gliederung der Kantonspolizei und der Ämter in Stäbe und Abteilungen,
@@ -136,7 +139,9 @@ die Zusammenarbeit innerhalb der Direktion,
 
 d
 
-die Kompetenzdelegation,
+die Kompetenzendelegation, namentlich bezüglich Personal- und Ausgabenbefugnisse sowie
+sonstige Entscheid- und Verfügungsbefugnisse, unter Vorbehalt spezialgesetzlicher Vorschriften,
+[Fassung vom 9. 2. 2011]
 
 e
 
@@ -174,6 +179,7 @@ IV. Aufgaben der Organisationseinheiten
 Art. 7
 Generalsekretariat (GS POM)
 Das Generalsekretariat
+
 a
 
 unterstützt und berät die Direktorin oder den Direktor in der Führung und Aufgabenerfüllung der
@@ -224,9 +230,7 @@ l
 
 ist für die Belange der Zweisprachigkeit zuständig;
 
-m führt die Geschäftsstelle der Rekurskommission für Massnahmen gegenüber Fahrzeugführern;
-[Fassung vom 31. 5. 2000]
-
+m ... [Aufgehoben am 9. 2. 2011]
 n
 
 führt die Geschäftsstelle der Berner Interventionsstelle gegen häusliche Gewalt (big); [Fassung
@@ -301,13 +305,18 @@ stellt eine Ehrengarde;
 k
 
 führt einen Motorfahrzeugbetrieb und erbringt für die Zentralverwaltung Dienstleistungen im
-Transportwesen. Sie erlässt die dafür erforderlichen Weisungen. [Fassung vom 14. 5. 2008]
+Transportwesen. Sie erlässt die dafür erforderlichen Weisungen; [Fassung vom 14. 5. 2008]
+
+l
+
+vertritt die Direktion und den Regierungsrat in ihrem Geschäftsbereich vor kantonalen und
+eidgenössischen Verwaltungsjustizbehörden und Gerichten. [Eingefügt am 9. 2. 2011]
 
 2 Die Kantonspolizei besorgt das Finanz-, Rechnungs- und Personalwesen, die Informatik, das Controlling
 
 sowie weitere Querschnittsaufgaben in ihrem Zuständigkeitsbereich.
 Art. 9
-Strassenverkehrs- und Schiffahrtsamt (SVSA)
+Strassenverkehrs- und Schifffahrtsamt (SVSA)
 1 Das Strassenverkehrs- und Schiffahrtsamt
 
 a
@@ -323,8 +332,9 @@ Strassenfahrzeugen und Schiffen zum Verkehr;
 
 c
 
-verfügt und vollzieht Administrativmassnahmen gegenüber Führern und Haltern von
-Strassenfahrzeugen und Schiffen;
+erfüllt die ihm zugewiesenen Aufgaben im Bereich der Administrativmassnahmen gegenüber
+Führerinnen und Führern sowie Halterinnen und Haltern von Strassenfahrzeugen und Schiffen;
+[Fassung vom 9. 2. 2011]
 
 d
 
@@ -375,8 +385,8 @@ Amt für Migration und Personenstand (MIP) [Fassung vom 14. 5. 2008]
 a
 
 erfüllt die auf dem Gebiet des Aufenthalts- und Niederlassungsrechts ausländischer
-Staatsangehöriger und des Asylrechts anfallenden fremdenpolizeilichen Aufgaben und erlässt die
-entsprechenden Verfügungen;
+Staatsangehöriger und des Asylrechts anfallenden fremdenpolizeilichen Aufgaben; [Fassung vom
+9. 2. 2011]
 
 b
 
@@ -498,13 +508,13 @@ vier Amtsvorsteherinnen oder Amtsvorsteher. [Fassung vom 19. 1. 2000]
 2 Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
 
 VI. Schlussbestimmungen
+
 Art. 15
 Änderung bisherigen Rechts
 Folgende Erlasse werden geändert:
 1. Gesetz vom 11. September 1985 über die Katastrophenhilfe und Gesamtverteidigung im
 Kanton Bern (GKG) [Aufgehoben, jetzt Kantonales Bevölkerungsschutz- und Zivilschutzgesetz, BSG
 521.1]:
-
 2. Verordnung vom 17. Dezember 1986 über die Katastrophenhilfe und Gesamtverteidigung
 im Kanton Bern (VKG) [Aufgehoben, jetzt V vom 27. 10. 2004 über den Bevölkerungsschutz; BSG
 521.10]:
@@ -530,13 +540,13 @@ BAG 95–88, in Kraft am 1. 1. 1996
 BAG 99–57, in Kraft am 1. 8. 1999
 12.5.1999 V
 über das Zivilstandswesen, BAG 99–48 (Art. 30), in Kraft am 1. 1. 2000
+
 17.11.1999 V
 über die Aussen- und Strassenreklame, BAG 00–2 (Art. 7), in Kraft am 1. 3. 2000
 1.12.1999 V
 über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion, BAG 00–8 (II.), in
 Kraft am 1. 4. 2000
 19.1.2000 V
-
 BAG 00–15, in Kraft am 1. 1. 2001
 31.5.2000 V
 BAG 00–49, in Kraft am 1. 8. 2000
@@ -554,3 +564,5 @@ Kantonale Verordnung über den Bevölkerungsschutz, BAG 04–91 (Art. 60), in Kr
 BAG 08–60, in Kraft am 1. 8. 2008
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+9.2.2011 v
+BAG 11–20, in Kraft am 1. 5. 2011
