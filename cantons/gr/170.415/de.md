@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.415"
 title: "Arbeitszeitverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49843/de"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/49845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9415"
 format: "pdf"
 ---
@@ -12,139 +12,145 @@ format: "pdf"
 170.415
 
 Arbeitszeitverordnung (AzV)
-Gestützt auf Artikel 45 der Kantonsverfassung 1) und Artikel 49 des Gesetzes über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden (Personalgesetz, PG) 2)
-von der Regierung erlassen am 12. Dezember 2006
+Gestützt auf Artikel 45 Absatz 1 der Kantonsverfassung 1) und Artikel 49
+des Gesetzes über das Arbeitsverhältnis der Mitarbeitenden des Kantons
+Graubünden (Personalgesetz, PG) 2)
+von der Regierung erlassen am 08. März 2011
 
 I.
 
-Geltungsbereich, Rahmenbedingungen und Zuständigkeit
+Geltungsbereich, Zuständigkeit und Grundsätze
 
 Art. 1
-1
 Diese Verordnung regelt die Arbeitszeit der kantonalen Mitarbeitenden Geltungsbereich
-gemäss Artikel 3 Absatz 1 PG 3).
-2
-Die selbstständigen kantonalen Anstalten und die kantonalen Gerichte
-können für ihre Mitarbeitenden andere gleichwertige Regelungen treffen.
+gemäss Artikel 3 Absatz 1 des Gesetzes über das Arbeitsverhältnis der
+Mitarbeitenden des Kantons Graubünden (Personalgesetz, PG) 3).
 Art. 2
 1
-Die Dienststellen, die selbstständigen kantonalen Anstalten und die kan- Zuständige
-tonalen Gerichte gelten als zuständige Instanzen. Die Departementssekre- Instanzen
-tariate sind den Dienststellen gleichgestellt.
+Zuständige Instanzen sind die Dienststellen, die Standeskanzlei, die Zuständige
+Instanzen
+Departementssekretariate und die Finanzkontrolle.
 2
-Die zuständigen Instanzen legen die Arbeitszeitformen fest und können
-im Rahmen der nachfolgenden Bestimmungen geeignete Lösungen treffen
-und die Regelungen dieser Verordnung einschränken, wenn übergeordnete
-Interessen vorliegen.
+Die zuständigen Instanzen legen die Arbeitszeitformen gemäss Artikel
+15 ff. und die Arbeitszeitpläne gemäss Anhang fest.
 3
-Das Personal- und Organisationsamt (POA) berät die zuständigen Instanzen in grundsätzlichen Fragen.
+Die zuständigen Instanzen können in Einzelfällen nach Anhören des
+Personalamts von den Bestimmungen dieser Verordnung und vom Anhang
+abweichen, wenn übergeordnete betriebliche Interessen es erfordern. Die
+Dienststellen und die Departementssekretariate bedürfen dazu der Zustimmung des Departements.
 Art. 3
 1
-Die zeitliche Arbeitsleistung ist auf die Erfordernisse der zu erfüllenden RahmenAufgaben auszurichten. Die Interessen der externen und internen Kund- bedingungen
-schaft haben Vorrang gegenüber den Interessen des Teams, die Interessen
-des Teams gegenüber denjenigen der Mitarbeitenden.
+Die zeitliche Arbeitsleistung ist auf die Erfordernisse der zu erfüllenden Grundsätze
+Aufgaben auszurichten. Die Interessen der externen und internen Kundschaft haben Vorrang gegenüber den Interessen des Teams, die Interessen
+des Teams gegenüber denjenigen der einzelnen Mitarbeitenden.
 2
-Die Mitarbeitenden haben keinen Anspruch auf eine bestimmte Arbeitszeitform.
+Die Mitarbeitenden haben keinen Anspruch auf eine bestimmte Arbeitszeitform oder auf einen bestimmten Arbeitszeitplan.
 
 1) BR 110.100
 2) BR 170.400
 3) BR 170.400
 
-1.01.2007
+1.07.2011
 
 1
 
 170.415
 
-Arbeitszeitverordnung
+Arbeitszeitverordnung (AzV)
 
 II.
-Arbeitszeit
-
 Anrechenbare
 Arbeitszeit
+1. Im Allgemeinen
 
 Allgemeine Bestimmungen
 
 Art. 4
 1
-Die Arbeitszeit richtet sich nach Artikel 49 PG 1) und nach den besonderen Erlassen und Regelungen.
+Bezahlte Abwesenheiten werden im Umfang der Sollarbeitszeit an die
+Arbeitszeit angerechnet.
 2
-Das POA teilt den zuständigen Instanzen die Sollarbeitszeit jährlich mit.
-3
-Die Dienststellenleitenden sowie die Departementssekretärinnen und
--sekretäre teilen ihre Arbeitszeit entsprechend ihren Aufgaben selbstständig ein. In der Regel sollten sie während der Blockzeiten gemäss Artikel 15 Absatz 1 anwesend sein. Allfällige notwendige Überstunden werden weder durch Freizeit noch durch Lohnzahlung abgegolten, sondern
-gelten als im Lohn inbegriffen.
+Für die Arbeit nach Einsatzplan gilt die folgende Regelung: Nicht
+planbare bezahlte Absenzen wie Krankheit, Unfall und Kurzurlaube
+werden mit der Sollarbeitszeit gemäss Einsatzplan an die Arbeitszeit
+angerechnet. Dauern solche Absenzen über den Zeitraum des Einsatzplans
+hinaus, gilt Absatz 1.
 Art. 5
+Als Aussendienst gelten halb- oder ganztägig dauernde Tätigkeiten
+ausserhalb des Dienstortes. Zu erfassen ist die innerhalb der Betriebszeit
+gemäss Artikel 7 effektiv geleistete Arbeitszeit. Sie wird mit höchstens elf
+Stunden pro ganzen Tag und mit höchstens fünfeinhalb Stunden pro
+halben Tag angerechnet.
+2
+Die Reisezeit ab Dienstort zum jeweiligen Einsatzort und zurück gilt als
+Arbeitszeit. Liegt der Einsatzort näher beim Wohnort der Mitarbeiterin
+oder des Mitarbeiters, wird die Reisezeit ab Wohnort zum Einsatzort als
+Arbeitszeit angerechnet.
+
+2. Aussendienst
+
 1
-Bezahlte Abwesenheiten, wie Ferien, Militär-, Zivilschutz-, militärischer
-Frauen-, Zivil- und Rotkreuzdienst, bezahlte Aus- oder Weiterbildung, Unfall, Krankheit und bezahlter Urlaub, werden im Umfang der Sollarbeitszeit an die Arbeitszeit angerechnet.
+
+Arztbesuche
+
+1
+
+Betriebszeit
+
+Art. 7
+Die Betriebszeit ergibt sich aus dem von der zuständigen Instanz festgelegten Arbeitszeitplan oder aus der fixen Arbeitszeit.
+
+Öffnungszeiten
+und telefonische
+Erreichbarkeit
+
 2
-Für die Arbeit nach Einsatzplan gilt die folgende Regelung: Nicht planbare bezahlte Absenzen, wie Krankheit, Unfall und Kurzurlaube werden
-mit der Sollarbeitszeit gemäss Einsatzplan an die Arbeitszeit angerechnet.
-Dauern solche Absenzen über den Zeitraum des Einsatzplans hinaus, gilt
-Absatz 1.
+
+Art. 6
+Arzt- und Zahnarztbesuche sowie ärztlich verordnete Therapien sind
+grundsätzlich in die Freizeit zu legen.
+2
+Im Ausnahmefall kann nach vorgängiger Absprache mit der vorgesetzten
+Person die effektiv benötigte Zeit, höchstens jedoch zwei Stunden pro
+Tag, als bezahlte Absenz an die Arbeitszeit angerechnet werden.
 3
-Die zuständige Instanz kann aus betriebsorganisatorischen Gründen von
-den Bestimmungen gemäss Absatz 1 und 2 abweichen.
-4
-Arzt- und Zahnarztbesuche sowie ärztlich verordnete Therapien gelten
-als bezahlte Absenzen. Angerechnet wird die effektive Absenzzeit, jedoch
-höchstens zwei Stunden pro Tag. Arztvisiten, welche durch Berufsunfälle
-verursacht werden, und länger dauernde ärztlich verordnete Therapien
-können die Vorgesetzten als Arbeitszeit anrechen. Die angerechnete Absenzzeit darf jedoch pro Tag die jahresdurchschnittliche Sollarbeitszeit
-nicht übersteigen.
-5
-Im Aussendienst ist die innerhalb der Betriebszeit effektiv geleistete Arbeitszeit zu erfassen. Sie wird mit höchstens elf Stunden pro ganzen Tag
-und mit höchstens fünfeinhalb Stunden pro halben Tag angerechnet. Die
-Reisezeit ab Dienstort zum jeweiligen Einsatzort und zurück gilt als Arbeitszeit. Liegt der Einsatzort näher beim Wohnort der Mitarbeiterin oder
-des Mitarbeiters, wird die Reisezeit ab Wohnort zum Einsatzort als Arbeitszeit angerechnet. Der Besuch von Tagungen im eigenen Fachbereich
-gilt als Aussendienst.
+Arztbesuche, welche durch Berufsunfälle verursacht werden, und länger
+dauernde ärztlich verordnete Therapien, die in die Arbeitszeit fallen,
+werden höchstens im Rahmen der Sollarbeitszeit als Arbeitszeit
+angerechnet.
 
-1) BR 170.400
-
+Art. 8
+1
+Öffnungszeiten sind von 08.00 bis 12.00 Uhr und von 13.30 bis
+17.00 Uhr. Während dieser Zeiten ist die telefonische Erreichbarkeit
+sicherzustellen.
 2
+Wenn es die Kundenbedürfnisse erfordern, sind die Öffnungszeiten zu
+erweitern. Im Einzelfall sind Kundinnen und Kunden auch ausserhalb der
+Öffnungszeiten zu empfangen.
+1.07.2011
 
-1.01.2007
-
-Arbeitszeitverordnung
+Arbeitszeitverordnung (AzV)
 
 170.415
 
-Art. 6
-Die Betriebszeit von Montag bis Freitag dauert von 06.00 bis 20.00 Uhr. Betriebszeit
-Über betrieblich begründete Ausnahmen, wie Arbeit nach Einsatzplan,
-Schicht- und Nachtarbeit sowie Arbeit an Wochenenden, entscheidet die
-zuständige Instanz.
-Art. 7
-Die telefonische Erreichbarkeit ist mindestens von 08.00 bis 12.00 Uhr Telefonische
-Erreichbarkeit
-und von 13.30 bis 17.00 Uhr sicherzustellen.
-2
-In der Telefonzentrale der kantonalen Verwaltung ist die telefonische Erreichbarkeit von 07.30 bis 12.00 Uhr und von 13.30 bis 17.30 Uhr, am
-Freitagnachmittag bis 17.00 Uhr sicherzustellen.
-1
-
-Art. 8
-Die Dienststellen regeln die Öffnungszeiten für regelmässigen unange- Öffnungszeiten
-meldeten Publikumsverkehr nach den Kundenbedürfnissen. In der Regel
-gelten mindestens folgende Öffnungszeiten:
-Montag bis Freitag von 08.30 bis 11.30 Uhr und von 14.00 bis 16.30 Uhr.
-2
-Nach Möglichkeit sind Kundinnen und Kunden auch ausserhalb der Öffnungszeiten zu empfangen.
-1
+3
+Wenn es die betriebliche Aufgabenerledigung zulässt, kann die
+zuständige Instanz die Öffnungszeiten und die telefonische Erreichbarkeit
+einschränken. Die Dienststellen und die Departementssekretariate
+bedürfen dazu der Zustimmung des Departements.
 
 Art. 9
 1
-Als Feiertage gelten der Neujahrstag, Karfreitag, Ostermontag, Auf- Feiertage
-fahrtstag, Pfingstmontag, 1. August, Weihnachtstag und der Stefanstag.
-Können diese Feiertage aus betrieblichen Gründen nicht bezogen werden,
-besteht Anspruch auf Kompensation mit Freizeit. In die Ferien fallende
-Feiertage werden nicht als Ferien angerechnet.
+Als Feiertage gelten der Neujahrstag, Karfreitag, Ostermontag, Feiertage
+Auffahrtstag, Pfingstmontag, 1. August, Weihnachtstag und der
+Stefanstag. Können diese Feiertage aus betrieblichen Gründen nicht
+bezogen werden, besteht Anspruch auf Kompensation mit Freizeit. In die
+Ferien fallende Feiertage werden nicht als Ferien angerechnet.
 2
-Die von den Gemeinden bezeichneten zusätzlichen lokalen Feiertage gelten unter Vorbehalt der betrieblichen Interessen für die Mitarbeitenden, die
-dort ihren Dienstort haben. Davon ausgeschlossen sind Mitarbeitende der
-Anstalten und Betriebe.
+Die von den Gemeinden bezeichneten zusätzlichen lokalen Feiertage
+gelten unter Vorbehalt der betrieblichen Interessen für die Mitarbeitenden,
+die dort ihren Dienstort haben.
 3
 Die Mitarbeitenden können an den lokalen Feiertagen aus betrieblichen
 Gründen andernorts eingesetzt werden.
@@ -152,198 +158,101 @@ Gründen andernorts eingesetzt werden.
 Fallen lokale Feiertage in die Ferien, können sie nicht vor- oder nachbezogen werden, sondern gelten als Ferien.
 Art. 10
 1
-Die Nachmittage am Gründonnerstag und am 24. Dezember sind arbeits- Arbeitsfreie Tage
-und verkürzte
-frei. Fallen sie in die Ferien, werden sie nicht als solche angerechnet.
-Arbeitstage
+Arbeitsfreie Tage sind der 2. Januar, der Tag nach Auffahrt, der 24. und Arbeitsfreie Tage,
+der 31. Dezember. Fallen sie in die Ferien, werden sie nicht als Ferien 1. bezahlte
+angerechnet.
 2
-Am Tag vor der Auffahrt ist um 16.00 Uhr Arbeitsschluss. Dadurch verkürzt sich die Soll-Arbeitszeit an diesem Tag um zwei Stunden. Fällt dieser Tag in die Ferien, wird die Absenz mit einem vollen Tag angerechnet.
+Der 2. Januar, der Vormittag des 24. Dezembers und der 31. Dezember
+werden an die fünf freien Tage gemäss Artikel 49 Absatz 1 PG 1)
+angerechnet. Fallen diese auf einen freien Tag, legt das Personalamt nach
+Rücksprache mit dem Departement für Finanzen und Gemeinden die
+Kompensation fest.
+3
+Die übrigen zweieinhalb Tage gemäss Artikel 49 Absatz 1 PG 2) werden
+den Ferien dazugeschlagen.
+Art. 11
+Solange es der Dienstbetrieb zulässt und es die zuständige Instanz bewil- 2. unbezahlte
+ligt, können Mitarbeitende mit einem Arbeitsumfang von 100 Prozent pro
+Kalenderjahr fünf oder zehn zusätzliche unbezahlte arbeitsfreie Tage
+beziehen.
+2
+Bei fünf zusätzlichen Tagen wird der Lohn um 1,98 Prozent, bei zehn
+zusätzlichen unbezahlten arbeitsfreien Tagen um 3,96 Prozent gekürzt.
+3
+Das einmal gewählte Modell gilt mindestens für ein Kalenderjahr und
+kann dazwischen nicht geändert werden. Ohne anders lautenden Antrag
+gilt das gewählte Modell unverändert auch im folgenden Jahr.
+1
 
-1.01.2007
+1) BR 170.400
+2) BR 170.400
+
+1.07.2011
 
 3
 
 170.415
-
-Arbeitszeitverordnung
-3
-Die fünf freien Tage gemäss Artikel 49 Absatz 1 PG 1) setzen sich
-zusammen aus dem 2. Januar, dem Vormittag des 24. Dezembers und dem
-31. Dezember. Fallen diese Tage auf einen arbeitsfreien Tag, legt das POA
-nach Rücksprache mit dem Departement Finanzen die Kompensation fest.
-Die restlichen zweieinhalb Tage bestimmen die Mitarbeitenden in Absprache mit den Vorgesetzten.
 
 Mittagspause,
 Arbeitspausen
 
-Art. 11
-1
-Die Mittagspause beträgt mindestens 30 Minuten. Ausnahmsweise kann
-eine kürzere Mittagspause bewilligt oder angeordnet werden.
-2
-Die als Arbeitszeit anrechenbare Arbeitspause beträgt höchstens 15 Minuten je halben Arbeitstag.
-Art. 12
-Als Überstunden gelten nur vom Vorgesetzten angeordnete oder monatlich anerkannte Arbeitsstunden ausserhalb der ordentlichen Betriebszeit
-gemäss Artikel 6.
-2
-Überstunden können durch Freizeit gleicher Dauer ausgeglichen werden.
-Ist die Kompensation mit Freizeit nicht möglich, beträgt die finanzielle
-Vergütung bei Vollzeitbeschäftigung je Überstunde 1/183 des monatlichen
-Grundgehalts zuzüglich eines Zuschlages von 25 Prozent.
-3
-Wird ein finanzieller Zuschlag gewährt, entfallen allfällige Nacht- und
-Sonntagsdienstzulagen.
-4
-Bei den Arbeitszeitformen „Fixe Arbeitszeit“ gemäss Artikel 17 und
-„Jahresarbeitszeit“ gemäss Artikel 18 ff. kann von dieser Bestimmung abgewichen werden.
-5
-Über die Überstundenleistung, den -bezug und die -vergütung ist Kontrolle zu führen, welche von den Vorgesetzten zu visieren ist.
-
 Überstunden
 
-1
-
-Arbeitszeitmenüs
-
-1
-
-Art. 13
-Sofern es der Dienstbetrieb zulässt, können Vollzeitbeschäftigte mit Einwilligung der zuständigen Instanz eines der nachfolgenden Arbeitszeitmenüs wählen:
-
-Menü
-
-wöchentliche
-Arbeitszeit
-in Stunden
-
-zusätzliche Ferientage
-
-Entlöhnung
-in Prozenten
-
-1
-
-43
-
-–
-
-100
-
-2
-
-43
-
-5
-
-98,02
-
-1) BR 170.400
+Zeit- und
+Leistungserfassung
 
 4
 
-1.01.2007
+Arbeitszeitverordnung (AzV)
+
+Art. 12
+1
+Die Mittagspause beträgt mindestens 30 Minuten. Aus betrieblichen
+Gründen kann die zuständige Instanz in Ausnahmefällen eine kürzere
+Mittagspause bewilligen oder anordnen.
+2
+Die als Arbeitszeit anrechenbare Arbeitspause beträgt höchstens 15 Minuten je halben Arbeitstag.
+Art. 13
+Als Überstunden gelten nur von der zuständigen Instanz angeordnete
+oder bewilligte Arbeitsstunden
+a) ausserhalb der gemäss festgelegtem Arbeitszeitplan geltenden
+Betriebszeit bei Monatsarbeitszeit;
+b) ausserhalb der von der zuständigen Instanz festgelegten Betriebszeit
+bei fixer Arbeitszeit.
+2
+Überstunden sind durch Freizeit gleicher Dauer auszugleichen. Der
+Überstundensaldo ist einmal jährlich auf höchstens 25 Überstunden abzubauen.
+3
+Ist die Kompensation mit Freizeit nicht möglich, beträgt die finanzielle
+Vergütung bei einem Arbeitsumfang von 100 Prozent je Überstunde 1/183
+des monatlichen Grundgehalts einschliesslich Anteil des 13.
+Monatslohnes zuzüglich eines Zuschlages von 25 Prozent.
+4
+Wird von der Möglichkeit der Kompensation von Überstunden mit Freizeit kein Gebrauch gemacht, dürfen höchstens 25 Überstunden auf die
+nächste Abrechnungsperiode übertragen werden. Die allenfalls darüber
+hinaus gehenden Überstunden verfallen ohne Vergütung.
+1
+
+Art. 14
+1
+Mitarbeitende mit einer Anstellungsdauer von mehr als drei Monaten haben die Arbeitszeit und die Leistungen sowie die Absenzen elektronisch
+zu erfassen.
+2
+Im System nicht erfasst werden Praktika sowie Mitarbeitende mit Stunden-, Tag- oder Pauschallohn. Über Ausnahmen entscheidet die
+zuständige Instanz.
+3
+Die Dienststellenleitenden, deren Stellvertretende sowie die
+Departementssekretärinnen und -sekretäre haben nur die halb- und
+ganztageweisen Absenzen zu erfassen. Sie teilen ihre Arbeitszeit
+entsprechend ihren Aufgaben selbstständig ein. Allfällige Mehrarbeit gilt
+als im Lohn inbegriffen. Die Leistungen können mit Pauschalen erfasst
+werden.
+
+1.07.2011
 
 170.415
 
-Arbeitszeitverordnung
-
-Menü
-
-wöchentliche
-Arbeitszeit
-in Stunden
-
-zusätzliche Ferientage
-
-Entlöhnung
-in Prozenten
-
-3
-
-43
-
-10
-
-96,04
-
-4
-
-42
-
-–
-
-97,67
-
-5
-
-42
-
-5
-
-95,69
-
-6
-
-42
-
-10
-
-93,71
-
-7
-
-41
-
-–
-
-95,34
-
-8
-
-41
-
-5
-
-93,36
-
-9
-
-41
-
-10
-
-91,38
-
-10
-
-40
-
-–
-
-93,01
-
-11
-
-40
-
-5
-
-91,03
-
-12
-
-40
-
-10
-
-89,05
-
-5 Ferientage = 1,98 Prozent Lohnreduktion
-1 Wochenarbeitsstunde = 2,33 Prozent Lohnreduktion
-2
-Die Berechnung dieser Arbeitszeitmenüs basiert auf einer Wochenarbeitszeit von 43 Stunden. Bei anderen Arbeitszeitregelungen sind die Berechnungen der Arbeitszeitmenüs entsprechend anzupassen.
-3
-Das einmal gewählte Arbeitszeitmenü gilt mindestens für ein Kalenderjahr und kann dazwischen in der Regel nicht geändert werden. Ohne anders lautenden Antrag wird es im folgenden Jahr unverändert weitergeführt.
+Arbeitszeitverordnung (AzV)
 
 III.
 
@@ -351,214 +260,141 @@ Arbeitszeitformen
 
 1.
 
-GLEITENDE ARBEITSZEIT
+MONATSARBEITSZEIT
 
-Art. 14
-Die gleitende Arbeitszeit ermöglicht den Mitarbeitenden, die Arbeitszeit Zweck
-im Rahmen dieser Verordnung selbst zu bestimmen.
+Art. 15
+1
+Bei der Monatsarbeitszeit gelten folgende Gleit- und Blockzeiten:
+Gleitzeiten:
+06.00 bis 08.30 Uhr
+11.00 bis 14.00 Uhr
+16.30 bis 20.00 Uhr
 
-1.01.2007
+Blockzeiten:
+08.30 bis 11.00 Uhr
+14.00 bis 16.30 Uhr
+
+Gleit- und
+Blockzeiten
+
+Davon ausgenommen ist der Freitagnachmittag, an welchem die Blockzeit
+von 14.00 bis 16.00 Uhr und die Gleitzeit von 16.00 bis 20.00 Uhr dauert.
+2
+Während der Blockzeiten haben alle Mitarbeitenden anwesend zu sein.
+Die zuständige Instanz kann begründete Privatausgänge während der
+Blockzeiten bewilligen.
+Art. 16
+1
+Der Gleitzeitsaldo ergibt sich aus der täglich anrechenbaren Arbeitszeit Gleitzeitsaldo
+abzüglich der Sollarbeitszeit.
+2
+Der Gleitzeitsaldo muss grundsätzlich während der Gleitzeit
+kompensiert werden. Falls die betriebliche Situation es gestattet, kann der
+Gleitzeitsaldo im Einvernehmen mit der zuständigen Instanz tage- und
+halbtageweise mit Freizeit kompensiert werden. Pro Kalenderjahr dürfen
+höchstens fünf ganze Arbeitstage bezogen werden. Aus betrieblichen
+Gründen, insbesondere bei starken Arbeitsschwankungen, kann die
+zuständige Instanz bis fünfzehn Kompensationstage anordnen oder
+bewilligen.
+3
+Bei Voll- und Teilzeitangestellten darf der Saldoübertrag auf den
+nächsten Monat höchstens +/–50 Stunden betragen. Die zuständige
+Instanz kann diese Eckwerte im Ausnahmefall auf +/–100 Stunden
+festlegen.
+Art. 17
+1
+Vor Beendigung des Arbeitsverhältnisses ist der positive oder negative Beendigung des
+ArbeitsGleitzeitsaldo auszugleichen.
+verhältnisses
+2
+Ein positiver Saldo wird ohne Zuschlag finanziell abgegolten, wenn der
+Abbau der Plusstunden aus dienstlichen Gründen oder wegen längerer
+bezahlter Absenzen bis zum Austritt nicht möglich war. Ein positiver
+Saldo von weniger als drei Stunden verfällt ohne Vergütung.
+3
+Ein allfälliger negativer Restsaldo von drei Stunden und mehr führt zu
+einer anteilmässigen Lohnkürzung oder zu einer Rückforderung des
+zuviel bezahlten Lohnes.
+
+1.07.2011
 
 5
 
 170.415
 
-Gleit- und
-Blockzeiten
-
-Arbeitszeitverordnung
-
-Art. 15
-1
-Es gelten folgende Gleit- und Blockzeiten:
-Gleitzeiten:
-
-Blockzeiten:
-
-06.00 bis 08.30 Uhr
-
-08.30 bis 11.00 Uhr
-
-11.00 bis 14.00 Uhr
-
-14.00 bis 16.30 Uhr
-
-16.30 bis 20.00 Uhr
-Davon ausgenommen ist der Freitagnachmittag, an welchem die Blockzeit
-von 14.00 bis 16.00 Uhr und die Gleitzeit von 16.00 bis 20.00 Uhr dauert.
-2
-Während der Blockzeiten haben grundsätzlich alle Mitarbeitenden anwesend zu sein. Die Vorgesetzten können begründete Privatausgänge während der Blockzeiten bewilligen.
-3
-Innerhalb der Gleitzeiten können die Mitarbeitenden Arbeitsbeginn und
--ende frei festlegen.
-4
-Wenn äussere Bedingungen es rechtfertigen, können die zuständigen Instanzen von den Gleit - und Blockzeiten abweichen.
-
-Gleitzeitsaldo
-
-Art. 16
-Der Gleitzeitsaldo ergibt sich aus der täglich anrechenbaren Arbeitszeit
-abzüglich der Sollarbeitszeit gemäss Artikel 4. Das jeweils Ende Monat zu
-übertragende persönliche Zeitguthaben oder -defizit darf 50 Stunden nicht
-überschreiten. In begründeten Ausnahmefällen können die Vorgesetzten
-das zu übertragende Zeitguthaben oder -defizit bis auf 80 Stunden erhöhen.
-2
-Der Gleitzeitsaldo muss grundsätzlich während der Gleitzeit kompensiert
-werden. Falls die betriebliche Situation es gestattet, kann der Gleitzeitsaldo im Einvernehmen mit den Vorgesetzten tage- und halbtageweise mit
-Freizeit kompensiert werden. Pro Kalenderjahr dürfen höchstens fünf ganze Arbeitstage bezogen werden. Aus betrieblichen Gründen, insbesondere
-bei starken Arbeitsschwankungen, können die Vorgesetzten bis fünfzehn
-Kompensationstage anordnen oder bewilligen.
-3
-Bevor das Arbeitsverhältnis endet, sind Zeitdefizite auszugleichen. Ein
-allfälliger negativer Restsaldo führt zu einer anteilmässigen Lohnkürzung
-oder zu einer Rückforderung. Beim Austritt nicht ausgeglichene Zeitguthaben verfallen ohne Vergütung.
-1
+Arbeitszeitverordnung (AzV)
 
 2.
-Fixe Arbeitszeit,
-Gruppenarbeitszeit
+Zweck
 
-6
+Jährliche
+Sollarbeitszeit,
+Entlöhnung
 
-FIXE ARBEITSZEIT UND GRUPPENARBEITSZEIT
+Zeitsaldo
 
-Art. 17
+Einschränkende
+Bestimmungen
+
+Art. 18
+Mit der Jahresarbeitszeit soll eine möglichst hohe Flexibilität bei der
+Gestaltung der Arbeitszeit erreicht werden. Die Arbeitszeit soll an
+Schwankungen der Arbeitsbelastung während des Jahres sowie an die
+unterschiedlichen Bedürfnisse der Mitarbeitenden angepasst werden.
+Art. 19
 1
-Aus organisatorischen oder anderen betrieblichen Gründen kann die zuständige Instanz Arbeitsbeginn und -ende pro Bereich oder individuell
-festlegen.
-1.01.2007
-
-Arbeitszeitverordnung
-
-170.415
-
+Die jährliche Sollarbeitszeit kann innert weniger als zwölf Monaten erbracht werden. Der Zeitausgleich kann zusammenhängend erfolgen.
 2
-Die zuständige Instanz kann einer Arbeitsgruppe bewilligen, die Einsatzplanung, die Ferieneinteilung und den kurzfristigen Arbeitsabtausch frei
-zu gestalten. Der Arbeitsgruppe können Auflagen bezüglich Präsenzzeiten
-gemacht werden.
+Die Entlöhnung erfolgt in gleichmässigen monatlichen Raten
+Art. 20
+Bei Voll- und Teilzeitangestellten darf der jährliche Zeitsaldoübertrag
+höchstens +/–50 Stunden betragen. Die zuständige Instanz kann diese
+Eckwerte im Ausnahmefall auf +/–100 Stunden festlegen.
+2
+Der jährliche Zeitsaldoübertrag erfolgt Ende Dezember. Die zuständige
+Instanz kann bei Bedarf ein anderes Datum für den Zeitsaldoübertrag festlegen.
+3
+Bei der Beendigung des Arbeitsverhältnisses gilt Artikel 17.
+1
+
+Art. 21
+Die zuständigen Instanzen können nach Anhören des Personalamts die
+Bestimmungen über die Jahresarbeitszeit einschränken, wenn
+übergeordnete betriebliche Interessen es erfordern. Die Dienststellen und
+die Departementssekretariate bedürfen dazu der Zustimmung des
+Departements.
 
 3.
+Fixe Arbeitszeit
+
+Aufhebung
+bisherigen
+Rechts,
+Inkrafttreten
 
 JAHRESARBEITSZEIT
 
-Art. 18
-1
-Bei der Jahresarbeitszeit beträgt der Zeitraum für die Abrechnung der Ar- Grundlagen,
-Zweck
-beitszeit ein ganzes Jahr.
-2
-Mit der Jahresarbeitszeit soll eine möglichst hohe Flexibilität bei der Gestaltung der Arbeitszeit erreicht werden. Die Arbeitszeit soll an allfällige
-Schwankungen der Arbeitsbelastung während des Jahres sowie an die unterschiedlichen Bedürfnisse der Mitarbeitenden angepasst werden.
-Art. 19
-Grundlage für das Arbeiten nach Jahresarbeitszeit bildet die jährliche dem Jährliche
-Arbeitsumfang entsprechende Sollarbeitszeit. Diese kann innert weniger Sollarbeitszeit
-als zwölf Monaten oder mit unterschiedlichen Teilpensen während eines
-Kalenderjahres erbracht werden. Der Zeitausgleich kann zusammenhängend bezogen werden.
-Art. 20
-1
-Die vereinbarte Jahresarbeitszeit ist innerhalb eines Kalenderjahres zu Jährlicher
-erbringen. Der Saldoübertrag erfolgt in der Regel Ende Dezember. Die zu- Saldoübertrag
-ständige Instanz kann nach Rücksprache mit dem POA bei Bedarf ein anderes geeignetes Datum für den Saldoübertrag bestimmen.
-2
-Bei Voll- und Teilzeitangestellten darf der jährliche Saldoübertrag höchstens +50 Stunden beziehungsweise –50 Stunden betragen. Zeitguthaben,
-die 50 Stunden übersteigen, verfallen. Zeitschulden von mehr als 50 Stunden werden durch Lohnabzug ausgeglichen. Die zuständige Instanz kann
-nach Anhören des POA diese Eckwerte im Ausnahmefall auf +/–100 Stunden festlegen.
-Art. 21
-Vor Beendigung des Arbeitsverhältnisses ist der positive oder der negative Beendigung des
-Stundensaldo grundsätzlich auszugleichen. Ein positiver Saldo wird ohne Arbeitsverhältnisses
-Zuschlag finanziell abgegolten, wenn der Abbau der Plusstunden aus
-dienstlichen Gründen, wegen Krankheit oder Unfalls bis zum Austritt
-nicht möglich war. Ein allfälliger negativer Restsaldo führt zu einer anteilmässigen Lohnkürzung oder zu einer Rückforderung.
-
-1.01.2007
-
-7
-
-170.415
-
-Ansprechzeiten
-
-Entlöhnung
-
-Arbeitszeitverordnung
+FIXE ARBEITSZEIT
 
 Art. 22
-1
-Die zuständigen Instanzen legen die Ansprechzeiten der Mitarbeitenden
-fest, während denen sie anwesend sein müssen.
-2
-Die Mitarbeitenden können die übrige Arbeitszeit selber bestimmen.
+Aus organisatorischen oder anderen betrieblichen Gründen kann die zuständige Instanz Arbeitsbeginn und -ende pro Bereich oder individuell
+festlegen.IV.
+Schlussbestimmungen
 Art. 23
-Die Entlöhnung erfolgt in der Regel in gleichmässigen monatlichen Raten.
+Diese Verordnung tritt am 1. Mai 2011 in Kraft und ersetzt die Arbeitszeitverordnung vom 12. Dezember 2006 1).
 
-4.
-Zweck
+1) AGS 2006, 4867
 
-Art. 24
-Die zuständigen Instanzen können aus betrieblichen Gründen von den Artikeln 14 bis 23 abweichende Arbeitszeitformen bereichs- oder personenbezogen wählen. Die speziellen Bestimmungen dieser Arbeitszeitformen,
-wie kapazitätsorientierte variable Arbeitszeit, Schicht- und Nachtarbeit,
-Job-Sharing oder Heimarbeit, sind mit dem POA festzulegen.
+6
 
-IV.
-Zeiterfassung
+1.07.2011
 
-An- und
-Abwesenheitskontrolle
-
-Sanktionen
-
-8
-
-ANDERE ARBEITSZEITFORMEN
-
-Kontrolle, Verantwortlichkeit und Sanktionen
-
-Art. 25
-1
-Die Regierung legt die Grundsätze für die Zeit- und Leistungserfassung
-fest.
-2
-Das POA erlässt eine Wegleitung für die Erfassung der Arbeitszeit und
-kann administrative Weisungen erteilen.
-3
-Die Dienststellenleitenden sowie die Departementssekretärinnen und -sekretäre werden von der Zeiterfassung befreit.
-Art. 26
-Die zuständigen Instanzen haben eine An- und Abwesenheitskontrolle
-nach den Weisungen des POA zu führen. Darin sind alle Mitarbeitenden
-im Monatslohn mit einer Anstellungsdauer von mehr als drei Monaten
-aufzuführen.
-2
-Die An- und Abwesenheitskontrolle ist jeden Kalendermonat abzuschliessen und spätestens bis zum 10. des darauf folgenden Monats dem
-POA einzureichen. Dieses kann einzelne Bereiche von dieser Verpflichtung entbinden, wenn ein Einsatzplan oder ähnliche gleichwertige Kontrollen geführt werden.
-1
-
-Art. 27
-Missachtungen der Bestimmungen über die Arbeitszeit werden mit Führungsmassnahmen gemäss Personalrecht geahndet. Absichtliche Verstösse
-
-1.01.2007
-
-Arbeitszeitverordnung
+Arbeitszeitverordnung (AzV)
 
 170.415
 
-gegen die Arbeitszeitbestimmungen werden streng geahndet und können
-ohne vorhergehende Androhung bis zur Entlassung führen.
+Anhang
 
-V.
+1.07.2011
 
-Schlussbestimmungen
-
-Art. 28
-Der Lohnzuschlag gemäss Artikel 12 Absatz 2 gilt für Überstunden, die ab Übergangsbestimmung
-1. Januar 2007 geleistet werden.
-Art. 29
-Diese Verordnung tritt mit dem Personalgesetz (PG) in Kraft und ersetzt Aufhebung
-auf diesen Zeitpunkt das Reglement über die Arbeitszeit der Mitarbeiten- bisherigen
-Rechts, Inkraftden des Kantons Graubünden vom 23. Dezember 1997 1).
-treten
-
-1) AGS 1997, 4014 und AGS 2001, KA 2001_1106
-
-1.01.2007
-
-9
+7
