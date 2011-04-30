@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Bundesgesetz vom 7. Oktober 2005 über den eidgenössischen Finanzhaushalt (Finanzhaushaltgesetz, FHG)"
 short: "FHG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20110101-de-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20110501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20110501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 611.0
 
 (Finanzhaushaltgesetz, FHG)
-vom 7. Oktober 2005 (Stand am 1. Januar 2011)
+vom 7. Oktober 2005 (Stand am 1. Mai 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 126 und 173 Absatz 2 der Bundesverfassung1 (BV),
@@ -686,20 +686,23 @@ steigen.
 
 Finanzhaushalt
 
-Art. 28
+Art. 2811
 
 Dringlichkeit
 
 1 Erträgt die Ausführung eines Vorhabens keinen Aufschub, so kann der Bundesrat
 
 die Ermächtigung zur Inangriffnahme oder Fortsetzung des Vorhabens schon vor der
-Bewilligung des erforderlichen Verpflichtungskredites erteilen. Wo dies möglich ist,
-holt er vorgängig die Zustimmung der Finanzdelegation der eidgenössischen Räte
-(Finanzdelegation) ein.
-2 Der Bundesrat unterbreitet die von ihm allein oder mit Zustimmung der Finanz-
+Bewilligung des erforderlichen Verpflichtungskredites erteilen. Er holt vorgängig
+die Zustimmung der Finanzdelegation der eidgenössischen Räte (Finanzdelegation)
+ein.
+2 Der Bundesrat unterbreitet die dringliche Verpflichtung der Bundesversammlung
 
-delegation eingegangenen dringlichen Verpflichtungen der Bundesversammlung zur
-nachträglichen Genehmigung.
+zur nachträglichen Genehmigung.
+3 Überschreitet die dringliche Verpflichtung 500 Millionen Franken und wird für
+
+ihre nachträgliche Genehmigung innert einer Woche nach der Zustimmung der
+Finanzdelegation die Einberufung der Bundesversammlung zu einer ausserordentlichen Session verlangt, so findet diese in der dritten Kalenderwoche nach der Einreichung des Begehrens für die Einberufung der Session statt.
 
 5. Abschnitt: Voranschlag und Nachträge
 Art. 29
@@ -746,6 +749,19 @@ Ausgaben- und Einnahmenarten im Investitionsbereich.
 4 In der Botschaft zum Voranschlag gibt der Bundesrat eine Übersicht über die
 
 einzelnen Budgetpositionen, die er gegenüber dem Vorjahr neu eingeführt, aufgehoben, getrennt oder zusammengelegt hat.
+
+11
+
+10
+
+Fassung gemäss Ziff. I 3 des BG vom 17. Dez. 2010 über die Wahrung von Demokratie,
+Rechtsstaat und Handlungsfähigkeit in ausserordentlichen Lagen, in Kraft seit 1. Mai
+2011 (AS 2011 1381; BBl 2010 1563 2803).
+
+611.0
+
+Bundesgesetz
+
 Art. 31
 
 Grundsätze
@@ -754,12 +770,6 @@ Grundsätze
 
 Bruttodarstellung, der Vollständigkeit, der Jährlichkeit und der Spezifikation.
 2 Im Übrigen gelten die Grundsätze nach Artikel 47 sinngemäss.
-
-10
-
-611.0
-
-Bundesgesetz
 
 Art. 32
 
@@ -795,30 +805,30 @@ b.
 
 Fondseinlagen aus zweckgebundenen Einnahmen;
 
-c.11 nicht budgetierte Abschreibungen, Wertberichtigungen und Rückstellungen.
-Art. 34
+c.12 nicht budgetierte Abschreibungen, Wertberichtigungen und Rückstellungen.
+Art. 3413
 
 Dringliche Nachträge
 
 1 Ertragen Aufwände oder Investitionsausgaben, für die im Voranschlag kein oder
 
 kein ausreichender Kredit bewilligt ist, keinen Aufschub, so kann sie der Bundesrat
-vor der Bewilligung eines Nachtragskredites durch die Bundesversammlung beschliessen. Wo dies möglich ist, holt er vorgängig die Zustimmung der Finanzdelegation ein.
-2 Der Bundesrat unterbreitet die von ihm allein oder mit Zustimmung der Finanz-
+vor der Bewilligung eines Nachtragskredites durch die Bundesversammlung
+beschliessen. Er holt vorgängig die Zustimmung der Finanzdelegation ein.
+2 Der Bundesrat unterbreitet die mit Zustimmung der Finanzdelegation beschlosse-
 
-delegation beschlossenen dringlichen Aufwände und Investitionsausgaben der
-Bundesversammlung mit dem nächsten Nachtrag zum Voranschlag oder, wenn dies
-nicht mehr möglich ist, als Kreditüberschreitung mit der Staatsrechnung zur nachträglichen Genehmigung.
-Art. 35
+nen dringlichen Aufwände und Investitionsausgaben der Bundesversammlung mit
+dem nächsten Nachtrag zum Voranschlag oder, wenn dies nicht mehr möglich ist,
+als Kreditüberschreitung mit der Staatsrechnung zur nachträglichen Genehmigung.
 
-Kreditüberschreitungen
+12
+13
 
-Der Bundesversammlung sind nachträglich mit der Staatsrechnung zur Genehmigung zu unterbreiten:
-
-11
-
-Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011
-(AS 2010 5003; BBl 2009 7207).
+Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011 (AS 2010
+5003; BBl 2009 7207).
+Fassung gemäss Ziff. I 3 des BG vom 17. Dez. 2010 über die Wahrung von Demokratie,
+Rechtsstaat und Handlungsfähigkeit in ausserordentlichen Lagen, in Kraft seit 1. Mai
+2011 (AS 2011 1381; BBl 2010 1563 2803).
 
 11
 
@@ -826,10 +836,31 @@ Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011
 
 Finanzhaushalt
 
+3 Er kann der Bundesversammlung dringliche Aufwände oder Investitionsausgaben
+
+ohne vorgängige Zustimmung der Finanzdelegation zur nachträglichen Genehmigung unterbreiten, wenn:
+a.
+
+eine Kreditüberschreitung beansprucht werden muss; und
+
+b.
+
+der Betrag im Einzelfall 5 Millionen Franken nicht überschreitet.
+
+4 Überschreitet der Aufwand oder die Investitionsausgabe 500 Millionen Franken
+
+und wird für die nachträgliche Genehmigung innert einer Woche nach der Zustimmung der Finanzdelegation die Einberufung der Bundesversammlung zu einer
+ausserordentlichen Session verlangt, so findet diese in der dritten Kalenderwoche
+nach der Einreichung des Begehrens für die Einberufung der Session statt.
+Art. 35
+
+Kreditüberschreitungen
+
+Der Bundesversammlung sind nachträglich mit der Staatsrechnung zur Genehmigung zu unterbreiten:
 a.
 
 folgende Aufwände, soweit sie nicht budgetiert wurden:
-1. …12
+1. …14
 2. Verwendung von Reserven durch FLAG-Verwaltungseinheiten (Art. 42),
 3. passive Rechnungsabgrenzung,
 4. Belastungen durch Fremdwährungsdifferenzen und verminderten Münzumlauf;
@@ -859,7 +890,18 @@ Begrenzung der Nachträge
 Der Gesamtbetrag der Nachträge zum Voranschlag soll den Gesamtbetrag der voraussichtlich nicht beanspruchten Teile von Voranschlagskrediten nach Möglichkeit
 nicht überschreiten.
 
-6. Abschnitt:13 Sperrung und Freigabe von Krediten
+14
+
+12
+
+Aufgehoben durch Ziff. I des BG vom 18. Juni 2010, mit Wirkung seit 1. Jan 2011
+(AS 2010 5003; BBl 2009 7207).
+
+611.0
+
+Bundesgesetz
+
+6. Abschnitt:15 Sperrung und Freigabe von Krediten
 Art. 37a
 
 Sperrung
@@ -885,21 +927,6 @@ Freigabe
 1 Der Bundesrat ist befugt, die von der Bundesversammlung beschlossenen Kredit-
 
 sperren ganz oder teilweise aufzuheben, wenn:
-
-12
-13
-
-12
-
-Aufgehoben durch Ziff. I des BG vom 18. Juni 2010, mit Wirkung seit 1. Jan 2011
-(AS 2010 5003; BBl 2009 7207).
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2008 321; BBl 2007 301).
-
-611.0
-
-Bundesgesetz
-
 a.
 
 eine schwere Rezession dies erfordert; oder
@@ -926,6 +953,8 @@ Interne Kontrolle
 
 1 Der Bundesrat trifft die notwendigen Massnahmen, um:
 
+15
+
 a.
 
 das Vermögen des Bundes zu schützen;
@@ -938,6 +967,15 @@ c.
 
 Fehler und Unregelmässigkeiten bei der Rechnungsführung zu verhindern
 oder aufzudecken;
+
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2008 321; BBl 2007 301).
+
+13
+
+611.0
+
+Finanzhaushalt
 
 d.
 
@@ -963,20 +1001,13 @@ sind.
 4 Vergütungen zwischen Verwaltungseinheiten des Bundes sind zulässig, soweit sie
 
 für die Aufwand- und Ertragsermittlung oder für die wirtschaftliche Aufgabenerfüllung unerlässlich sind.
-
-13
-
-611.0
-
-Finanzhaushalt
-
 Art. 41
 
-Gewerbliche Leistungen; Grundsatz14
+Gewerbliche Leistungen; Grundsatz16
 
 Verwaltungseinheiten dürfen Dritten gewerbliche Leistungen nur erbringen, soweit
 ein Gesetz sie hierzu ermächtigt.
-Art. 41a15
+Art. 41a17
 
 Gewerbliche Leistungen; Ermächtigungen
 
@@ -1002,6 +1033,12 @@ das Bundesamt für Informatik und Telekommunikation.
 2 Die ermächtigten Verwaltungseinheiten dürfen gewerbliche Leistungen erbringen,
 
 wenn diese:
+
+16
+17
+
+14
+
 a.
 
 mit den Hauptaufgaben in einem engen Zusammenhang stehen;
@@ -1013,6 +1050,15 @@ die Erfüllung der Hauptaufgaben nicht beeinträchtigen; und
 c.
 
 keine bedeutenden zusätzlichen sachlichen und personellen Mittel erfordern.
+
+Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011
+(AS 2010 5003; BBl 2009 7207).
+Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011
+(AS 2010 5003; BBl 2009 7207).
+
+611.0
+
+Bundesgesetz
 
 3 Die gewerblichen Leistungen sind auf der Grundlage einer Kosten- und Leistungs-
 
@@ -1028,7 +1074,7 @@ Zuständigkeit
 1 Die Bundesversammlung bewilligt mit dem jährlichen Voranschlag die Global-
 
 budgets der FLAG-Verwaltungseinheiten nach Artikel 44 des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 199716.
+Verwaltungsorganisationsgesetzes vom 21. März 199718.
 2 Sie kann im Sinne einer Leistungssteuerung Planungsgrössen für die Kosten und
 
 Erlöse einzelner Produktgruppen festlegen.
@@ -1037,22 +1083,6 @@ Art. 43
 Globalbudget
 
 1 Das Globalbudget umfasst:
-
-14
-15
-16
-
-14
-
-Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011
-(AS 2010 5003; BBl 2009 7207).
-Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011
-(AS 2010 5003; BBl 2009 7207).
-SR 172.010
-
-611.0
-
-Bundesgesetz
 
 a.
 
@@ -1096,6 +1126,16 @@ Reserven
 
 1 FLAG-Verwaltungseinheiten können Reserven bilden, wenn sie:
 
+18
+
+SR 172.010
+
+15
+
+611.0
+
+Finanzhaushalt
+
 a.
 
 Kredite wegen projektbedingter Verzögerungen nicht oder nicht vollständig
@@ -1124,13 +1164,7 @@ den tatsächlichen Verhältnissen entsprechend dargestellt werden.
 2 Die Rechnungslegung folgt den Grundsätzen der Wesentlichkeit, der Verständ-
 
 lichkeit, der Stetigkeit und der Bruttodarstellung.
-
-15
-
-611.0
 Art. 48
-
-Finanzhaushalt
 
 Standards
 
@@ -1165,6 +1199,13 @@ wenn ihr Wert verlässlich ermittelt werden kann.
 2 Bestehende Verpflichtungen werden als Passiven in der Bilanz aufgeführt, wenn
 
 ihre Erfüllung voraussichtlich zu einem Mittelabfluss führen wird.
+
+16
+
+611.0
+
+Bundesgesetz
+
 3 Rückstellungen werden gebildet für bestehende Verpflichtungen, bei denen der
 
 Zeitpunkt der Erfüllung oder die Höhe des künftigen Mittelabflusses mit Unsicherheiten behaftet sind.
@@ -1204,12 +1245,6 @@ ausserplanmässig: um anderen Wertverminderungen Rechnung zu tragen.
 
 werte berichtigt. Die Wertberichtigungen beeinflussen die Ansprüche des Bundes
 gegenüber Dritten nicht.
-16
-
-611.0
-
-Bundesgesetz
-
 3 Ausserplanmässige Abschreibungen und Wertberichtigungen werden vorgenom-
 
 men, sobald die Wertverminderung absehbar ist.
@@ -1237,6 +1272,13 @@ Spezialfinanzierungen
 
 ten Aufgabe zweckgebunden werden. Die Bildung einer Spezialfinanzierung bedarf
 der gesetzlichen Grundlage.
+
+17
+
+611.0
+
+Finanzhaushalt
+
 2 Ausgaben, die nicht der Anschaffung von Vermögenswerten dienen, dürfen nur
 
 dann als Aktiven in der Bilanz aufgeführt werden, wenn sie durch zweckgebundene
@@ -1268,11 +1310,6 @@ b.
 
 die Verwaltungseinheiten und die Fonds des Bundes, die im Rahmen der
 Staatsrechnung eine Sonderrechnung unterbreiten (Art. 5 Bst. b);
-17
-
-611.0
-
-Finanzhaushalt
 
 c.
 
@@ -1303,6 +1340,12 @@ Departemente und Bundeskanzlei
 
 und der Bundesversammlung die übergeordneten finanz- und haushaltpolitischen
 Ziele.
+18
+
+611.0
+
+Bundesgesetz
+
 2 Sie nehmen insbesondere folgende Aufgaben wahr:
 
 a.
@@ -1340,13 +1383,6 @@ Zahlungen leisten. Die Kredite dürfen nur für den bewilligten Zweck und für u
 
 waltungseinheiten dienen, so prüft sie deren Kreditbegehren auf ihre Notwendigkeit.
 Im Übrigen tragen die den Kredit anfordernden Verwaltungseinheiten die Verantwortung für die Bedarfsabklärung.
-
-18
-
-611.0
-
-Bundesgesetz
-
 4 Grundsätzlich wird ein Vorhaben nur durch eine Verwaltungseinheit finanziert.
 
 Der Bundesrat kann Ausnahmen bestimmen.
@@ -1378,6 +1414,12 @@ der Verwaltung der Bilanzbestände in der Bundesverwaltung.
 
 2 Sie ist befugt:
 
+19
+
+611.0
+
+Finanzhaushalt
+
 a.
 
 die Eidgenossenschaft zur Eintreibung bestrittener oder zur Abwehr unbegründeter vermögensrechtlicher Ansprüche zu vertreten:
@@ -1391,33 +1433,18 @@ auf die Eintreibung bestrittener Ansprüche zu verzichten, wenn sie aussichtslos
 
 c.
 
-bei den zuständigen Behörden einschliesslich der Steuerbehörden des Bundes, der Kantone und der Gemeinden zur Durchsetzung öffentlichrechtlicher Forderungen Auskünfte über die Einkommens- und Vermögensverhältnisse säumiger Schuldner einzuholen.17
+bei den zuständigen Behörden einschliesslich der Steuerbehörden des Bundes, der Kantone und der Gemeinden zur Durchsetzung öffentlichrechtlicher Forderungen Auskünfte über die Einkommens- und Vermögensverhältnisse säumiger Schuldner einzuholen.19
 
 3 Besteht keine Aussicht auf ein für den Bund günstigeres Ergebnis, so kann die
 
 EFV unabhängig von spezialgesetzlichen Bestimmungen:
-
-17
-18
-
 a.
 
 Nachlassverträgen zustimmen;
 
 b.
 
-Schuldnern Verlust- und Pfandausfallscheine unter dem Nennwert überlassen.18
-
-Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011
-(AS 2010 5003; BBl 2009 7207).
-Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011
-(AS 2010 5003; BBl 2009 7207).
-
-19
-
-611.0
-
-Finanzhaushalt
+Schuldnern Verlust- und Pfandausfallscheine unter dem Nennwert überlassen.20
 
 Art. 60
 
@@ -1425,7 +1452,7 @@ Zentrale Tresorerie und Geldaufnahme
 
 1 Die EFV führt die zentrale Tresorerie der diesem Gesetz unterstehenden Institutio-
 
-nen und Verwaltungseinheiten und sorgt für die ständige Zahlungsbereitschaft.19
+nen und Verwaltungseinheiten und sorgt für die ständige Zahlungsbereitschaft.21
 2 Zur Sicherstellung der Zahlungsbereitschaft kann die EFV Gelder am Geld- und
 
 Kapitalmarkt aufnehmen.
@@ -1444,6 +1471,24 @@ Tresorerie anschliessen, soweit andere Bundesgesetze nichts Abweichendes vorsehe
 2 Die EFV und die angeschlossene Verwaltungseinheit legen die Einzelheiten des
 
 Anschlusses einvernehmlich fest.
+
+19
+20
+21
+
+20
+
+Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011
+(AS 2010 5003; BBl 2009 7207).
+Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011
+(AS 2010 5003; BBl 2009 7207).
+Fassung gemäss Ziff. II 8 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+
+611.0
+
+Bundesgesetz
+
 Art. 62
 
 Anlage verfügbarer Gelder
@@ -1469,10 +1514,6 @@ Vollzug
 1 Der Bundesrat erlässt die Ausführungsbestimmungen.
 2 Er bestimmt insbesondere:
 
-19
-
-20
-
 a.
 
 den Kontenrahmen;
@@ -1489,25 +1530,18 @@ d.
 
 die Unterarten der Voranschlags- und Verpflichtungskredite.
 
-Fassung gemäss Ziff. II 8 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-
-611.0
-
-Bundesgesetz
-
 Art. 64
 
 Aufhebung bisherigen Rechts
 
-Das Finanzhaushaltgesetz vom 6. Oktober 198920 wird aufgehoben.
+Das Finanzhaushaltgesetz vom 6. Oktober 198922 wird aufgehoben.
 Art. 65
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…21
-Art. 6622
+…23
+Art. 6624
 
 Übergangsbestimmungen zur Änderung vom 20. März 2009
 
@@ -1517,24 +1551,11 @@ nach Artikel 16 Absatz 2 um eine Milliarde Franken.
 2 Artikel 17a ist auf alle ausserordentlichen Einnahmen und Ausgaben des beim
 
 Inkrafttreten dieser Änderung laufenden Rechnungsjahres anwendbar.
-Art. 67
 
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Mai 200623
-Art. 55: 1. Januar 200924
-Art. 41: 1. Januar 201125
-
-20
-
-21
 22
+
 23
 24
-25
 
 [AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
 Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
@@ -1543,14 +1564,29 @@ Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4
 Die Änderungen können unter AS 2006 1275 konsultiert werden.
 Fassung gemäss Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5941; BBl 2008 8491).
-BRB vom 5. April 2006
-V vom 5. Dez. 2008 (AS 2008 6453).
-V vom 13. Okt. 2010 (AS 2010 5011).
 
 21
 
 611.0
+Art. 67
+
+Finanzhaushalt
+
+Referendum und Inkrafttreten
+
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Bundesrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens: 1. Mai 200625
+Art. 55: 1. Januar 200926
+Art. 41: 1. Januar 201127
+
+25
+26
+27
 
 22
 
-Finanzhaushalt
+BRB vom 5. April 2006
+V vom 5. Dez. 2008 (AS 2008 6453).
+V vom 13. Okt. 2010 (AS 2010 5011).

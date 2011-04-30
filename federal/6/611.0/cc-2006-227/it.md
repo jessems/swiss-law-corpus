@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Legge federale del 7 ottobre 2005 sulle finanze della Confederazione (LFC)"
 short: "LFC"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20110101-it-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20110501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20110501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle finanze della Confederazione
 611.0
 
 (LFC)
-del 7 ottobre 2005 (Stato 1° gennaio 2011)
+del 7 ottobre 2005 (Stato 1° maggio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 126 e 173 capoverso 2 della Costituzione federale (Cost.)1;
@@ -676,21 +676,25 @@ il credito aggiuntivo dopo l’esecuzione del progetto.
 9
 
 611.0
-Art. 28
 
 Getione finanziaria
+
+Art. 2811
 
 Urgenza
 
 1 Per i progetti la cui esecuzione non ammette rinvii, il Consiglio federale può auto-
 
 rizzare l’avvio o il proseguimento dei lavori prima dello stanziamento del credito
-d’impegno. Se possibile, domanda previamente il consenso della Delegazione delle
-finanze delle Camere federali (Delegazione delle finanze).
-2 Gli impegni urgenti che il Consiglio federale ha assunto di moto proprio o con il
+d’impegno. Domanda previamente il consenso della Delegazione delle finanze delle
+Camere federali (Delegazione delle finanze).
+2 Gli impegni urgenti che il Consiglio federale ha assunto sono poi sottoposti per
+approvazione all’Assemblea federale.
+3 Se l’impegno urgente supera i 500 milioni di franchi e se, per la sua successiva
 
-consenso della Delegazione delle finanze sono poi sottoposti per approvazione
-all’Assemblea federale.
+approvazione, è chiesta la convocazione dell’Assemblea federale in sessione straordinaria entro una settimana dal consenso della Delegazione delle finanze, questa
+sessione si svolge nella terza settimana successiva al deposito della domanda di
+convocazione.
 
 Sezione 5: Preventivo e aggiunte
 Art. 29
@@ -738,7 +742,20 @@ tipi di uscite e di entrate nel settore degli investimenti.
 4 Nel messaggio sul preventivo il Consiglio federale indica le singole voci di bilan-
 
 cio che ha introdotto, soppresso, disgiunto o riunito rispetto all’esercizio precedente.
+
+11
+
+10
+
+Nuovo testo giusta il n. I 3 della LF del 17 dic. 2010 concernente la salvaguardia della
+democrazia, dello Stato di diritto e della capacità di agire in situazioni straordinarie,
+in vigore dal 1° mag. 2011 (RU 2011 1381; FF 2010 1393 2473).
+
+Finanze della Confederazione
+
 Art. 31
+
+611.0
 
 Principi
 
@@ -749,13 +766,7 @@ dell’espressione al lordo, dell’integralità, dell’annualità e della spec
 
 2 Per il rimanente si applicano per analogia i principi di cui all’articolo 47.
 
-10
-
-Finanze della Confederazione
-
 Art. 32
-
-611.0
 
 Calcolo dei crediti
 
@@ -789,18 +800,55 @@ b.
 
 conferimenti a fondi mediante entrate a destinazione vincolata;
 
-c.11 ammortamenti non preventivati, rettificazioni di valore e accantonamenti.
-Art. 34
+c.12 ammortamenti non preventivati, rettificazioni di valore e accantonamenti.
+Art. 3413
 
 Aggiunte urgenti
 
-1 Il Consiglio federale può decidere spese o uscite per investimenti non o insuffi-
+1 Il Consiglio federale può decidere spese o uscite per investimenti non coperte o
 
-cientemente coperte da crediti ma indifferibili, anche prima che l’Assemblea federale abbia stanziato il credito aggiuntivo. Se possibile, domanda previamente il consenso della Delegazione delle finanze.
-2 Il Consiglio federale sottopone tali spese e uscite urgenti all’Assemblea federale
-con la successiva aggiunta al preventivo oppure, se ciò non sia più possibile, con il
-consuntivo come sorpassi di credito.
+insufficientemente coperte da crediti ma indifferibili, anche prima che l’Assemblea
+federale abbia stanziato il credito aggiuntivo. Domanda previamente il consenso
+della Delegazione delle finanze.
+2 Con la successiva aggiunta al preventivo oppure, se ciò non sia più possibile, con il
 
+consuntivo come sorpassi di credito, il Consiglio federale sottopone all’Assemblea
+federale le spese e uscite urgenti decise con il consenso della Delegazione delle
+finanze.
+
+12
+13
+
+Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5003; FF 2009 6281).
+Nuovo testo giusta il n. I 3 della LF del 17 dic. 2010 concernente la salvaguardia della
+democrazia, dello Stato di diritto e della capacità di agire in situazioni straordinarie,
+in vigore dal 1° mag. 2011 (RU 2011 1381; FF 2010 1393 2473).
+
+11
+
+611.0
+
+Getione finanziaria
+
+3 Il Consiglio federale può sottoporre all’Assemblea federale per successiva appro-
+
+vazione le spese e le uscite per investimenti urgenti, senza previo consenso della
+Delegazione delle finanze, se:
+a.
+
+un sorpasso di credito è necessario;
+
+b.
+
+l’importo nel singolo caso non supera i 5 milioni di franchi.
+
+4 Se la spesa o l’uscita per investimenti è superiore a 500 milioni di franchi e se, per
+
+la sua successiva approvazione, è chiesta la convocazione dell’Assemblea federale
+in sessione straordinaria entro una settimana dal consenso della Delegazione delle
+finanze, questa sessione si svolge nella terza settimana successiva al deposito della
+domanda di convocazione.
 Art. 35
 
 Sorpassi di credito
@@ -809,29 +857,14 @@ Sono sottoposte all’Assemblea federale per approvazione a posteriori insieme c
 consuntivo:
 a.
 
-11
-12
-
 le seguenti spese, sempre che non siano già state preventivate:
-1. ...12
+1. ...14
 2. impiego di riserve da parte di unità amministrative GEMAP (art. 42),
 3. delimitazioni contabili passive,
-Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5003; FF 2009 6281).
-Abrogato dal n. I della LF del 18 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 5003;
-FF 2009 6281).
-
-11
-
-611.0
-
-Getione finanziaria
-
-4.
-b.
-
-oneri dovuti a differenze tra valute estere e a circolazione monetaria
+4. oneri dovuti a differenze tra valute estere e a circolazione monetaria
 ridotta;
+
+b.
 
 le aggiunte urgenti che non possono essere presentate con la successiva
 aggiunta al preventivo (art. 34 cpv. 2).
@@ -856,7 +889,18 @@ Per quanto possibile, l’importo totale delle aggiunte al preventivo non deve s
 l’importo totale delle parti dei crediti a preventivo che non saranno probabilmente
 utilizzate.
 
-Sezione 6:13 Blocco e liberazione di crediti
+14
+
+12
+
+Abrogato dal n. I della LF del 18 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 5003;
+FF 2009 6281).
+
+Finanze della Confederazione
+
+611.0
+
+Sezione 6:15 Blocco e liberazione di crediti
 Art. 37a
 
 Blocco di crediti
@@ -894,18 +938,6 @@ promessa vincolante.
 2 La liberazione di crediti a causa di una grave recessione sottostà all’approvazione
 
 dell’Assemblea federale. Circa le altre liberazioni di crediti il Consiglio federale
-
-13
-
-12
-
-Introdotta dal n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008 (RU 2008 321;
-FF 2007 295).
-
-Finanze della Confederazione
-
-611.0
-
 riferisce all’Assemblea federale nei messaggi sulle domande di crediti aggiuntivi o
 nell’ambito del consuntivo.
 
@@ -922,6 +954,8 @@ Art. 39
 Controllo interno
 
 1 Il Consiglio federale adotta le misure necessarie per:
+
+15
 
 a.
 
@@ -940,6 +974,15 @@ d.
 
 garantire il rispetto delle prescrizioni in materia di presentazione dei conti e
 l’affidabilità del rendiconto.
+
+Introdotta dal n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008 (RU 2008 321;
+FF 2007 295).
+
+13
+
+611.0
+
+Getione finanziaria
 
 2 A tal fine il Consiglio federale tiene conto della situazione di rischio e del rapporto
 
@@ -964,22 +1007,11 @@ esecutive.
 qualora siano indispensabili per calcolare le spese e i ricavi o per adempiere i compiti in modo economico.
 Art. 41
 
-Prestazioni commerciali; principio14
+Prestazioni commerciali; principio16
 
 Le unità amministrative possono fornire a terzi prestazioni commerciali soltanto per
 quanto siano autorizzate a farlo a norma di legge.
-14
-
-Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5003; FF 2009 6281).
-
-13
-
-611.0
-
-Getione finanziaria
-
-Art. 41a15
+Art. 41a17
 
 Prestazioni commerciali; autorizzazioni
 
@@ -1023,6 +1055,19 @@ non richiedono considerevoli risorse materiali o di personale supplementari.
 prezzi che consentano almeno di coprire i costi. Il Dipartimento competente può
 concedere deroghe per singole prestazioni, a condizione di non entrare in tal modo
 in concorrenza con l’economia privata.
+16
+17
+
+14
+
+Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5003; FF 2009 6281).
+Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003;
+FF 2009 6281).
+
+Finanze della Confederazione
+
+611.0
 
 Sezione 2:
 Gestione mediante mandati di prestazione e preventivo globale
@@ -1033,7 +1078,7 @@ Competenza
 
 1 L’Assemblea federale approva nel preventivo annuo i preventivi globali delle unità
 
-amministrative GEMAP secondo l’articolo 44 della legge del 21 marzo 199716
+amministrative GEMAP secondo l’articolo 44 della legge del 21 marzo 199718
 sull’organizzazione del Governo e dell’Amministrazione.
 2 L’Assemblea federale può determinare valori di pianificazione orientativi per i
 
@@ -1056,19 +1101,6 @@ considerato.
 2 Un’unità amministrativa GEMAP può superare le spese o le uscite per investimenti
 
 approvate nel preventivo globale se:
-15
-16
-
-14
-
-Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003;
-FF 2009 6281).
-RS 172.010
-
-Finanze della Confederazione
-
-611.0
-
 a.
 
 riesce a coprire il sorpasso entro l’anno contabile mediante ricavi supplementari non preventivati e derivanti da prestazioni fornite; o
@@ -1098,6 +1130,8 @@ Riserve
 
 1 Le unità amministrative GEMAP possono costituire riserve se:
 
+18
+
 a.
 
 non utilizzano un credito o lo utilizzano solo parzialmente in seguito a ritardi
@@ -1106,9 +1140,21 @@ dovuti a un progetto (riserve a destinazione vincolata);
 b.
 
 pur rispettando gli obiettivi di prestazione:
-1. realizzano un maggiore ricavo netto grazie alla fornitura di prestazioni
+
+RS 172.010
+
+15
+
+611.0
+
+Getione finanziaria
+
+1.
+2.
+
+realizzano un maggiore ricavo netto grazie alla fornitura di prestazioni
 supplementari non preventivate (riserve generali), o
-2. rimangono al di sotto della spesa preventivata (riserve generali).
+rimangono al di sotto della spesa preventivata (riserve generali).
 
 2 Su proposta del Consiglio federale, in merito alla costituzione di riserve l’Assem-
 
@@ -1134,13 +1180,6 @@ Norme di riferimento
 2 Il Consiglio federale disciplina i particolari. Consulta previamente le Commissioni
 
 delle finanze.
-
-15
-
-611.0
-
-Getione finanziaria
-
 3 Qualsiasi deroga alle norme dev’essere motivata nell’allegato del conto annuale
 
 della Confederazione.
@@ -1171,7 +1210,14 @@ comporterà verosimilmente un deflusso di fondi.
 
 incertezza circa il momento dell’adempimento o l’ammontare del futuro deflusso di
 fondi.
+
+16
+
+Finanze della Confederazione
+
 Art. 50
+
+611.0
 
 Principi di valutazione
 
@@ -1212,12 +1258,6 @@ confronti di terzi.
 
 appena la diminuzione di valore sia prevedibile.
 
-16
-
-Finanze della Confederazione
-
-611.0
-
 Sezione 3: Generi di finanziamento particolari
 Art. 52
 
@@ -1244,7 +1284,13 @@ una base legale.
 
 iscritte a bilancio come attivi soltanto se devono essere coperte mediante entrate a
 destinazione vincolata.
+
+17
+
+611.0
 Art. 54
+
+Getione finanziaria
 
 Mezzi di terzi e cofinanziamenti
 
@@ -1279,12 +1325,6 @@ tengono una contabilità propria.
 
 2 Il Consiglio federale può, mediante ordinanza:
 
-17
-
-611.0
-
-Getione finanziaria
-
 a.
 
 escludere dal consolidamento integrale le unità amministrative dell’Amministrazione federale decentralizzata che tengono una contabilità propria oppure
@@ -1312,8 +1352,14 @@ e di bilancio.
 
 a.
 
+18
+
 pianificano, gestiscono e coordinano il sistema finanziario nel proprio
 ambito;
+
+Finanze della Confederazione
+
+611.0
 
 b.
 
@@ -1348,14 +1394,7 @@ amministrative richiedenti sono responsabili della valutazione dei bisogni.
 4 Di massima un progetto è finanziato da una sola unità amministrativa. Il Consiglio
 
 federale può prevedere eccezioni.
-
-18
-
-Finanze della Confederazione
-
 Art. 58
-
-611.0
 
 Dipartimento federale delle finanze
 
@@ -1387,8 +1426,17 @@ a.
 
 rappresentare la Confederazione per l’esazione di pretese pecuniarie contestate o la reiezione di pretese pecuniarie infondate:
 1. davanti ai tribunali civili e arbitrali,
-2. nella proposizione di azioni civili nel processo penale,
-3. nell’ambito del diritto in materia di esecuzione e fallimento;
+19
+
+611.0
+
+Getione finanziaria
+
+2.
+3.
+
+nella proposizione di azioni civili nel processo penale,
+nell’ambito del diritto in materia di esecuzione e fallimento;
 
 b.
 
@@ -1399,15 +1447,11 @@ c.
 
 chiedere alle autorità competenti, comprese le autorità fiscali federali, cantonali e comunali, informazioni circa la situazione inerente al reddito e al
 patrimonio dei debitori in mora ai fini dell’attuazione di pretese di diritto
-pubblico.17
+pubblico.19
 
 3 Se non vi è alcuna prospettiva di un esito più vantaggioso per la Confederazione, a
 
 prescindere da disposizioni previste da leggi speciali, l’AFF può:
-
-17
-18
-
 a.
 
 approvare concordati;
@@ -1415,25 +1459,15 @@ approvare concordati;
 b.
 
 cedere ai debitori attestati di carenza di beni e di insufficienza del pegno al
-di sotto del valore nominale.18
+di sotto del valore nominale.20
 
-Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5003; FF 2009 6281).
-Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003;
-FF 2009 6281).
-
-19
-
-611.0
 Art. 60
-
-Getione finanziaria
 
 Tesoreria centrale e raccolta di fondi
 
 1 L’AFF gestisce la tesoreria centrale delle istituzioni e unità amministrative sog-
 
-gette alla presente legge e provvede alla solvibilità permanente.19
+gette alla presente legge e provvede alla solvibilità permanente.21
 2 Per garantire la solvibilità, l’AFF può raccogliere fondi sul mercato monetario e su
 quello finanziario.
 3 Il piano finanziario, il preventivo e il consuntivo includono un prospetto, rispetti-
@@ -1458,6 +1492,23 @@ Investimento di capitali disponibili
 
 garantita la sicurezza e un ricavo conforme al mercato. Tali capitali devono essere
 inclusi nei beni patrimoniali.
+19
+20
+21
+
+20
+
+Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5003; FF 2009 6281).
+Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003;
+FF 2009 6281).
+Nuovo testo giusta il n. II 8 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
+in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+
+Finanze della Confederazione
+
+611.0
+
 2 L’acquisto di fondi o di diritti di partecipazione a imprese con fine lucrativo non è
 
 permesso a scopo d’investimento.
@@ -1472,10 +1523,6 @@ Esecuzione
 
 1 Il Consiglio federale emana le disposizioni esecutive.
 2 Il Consiglio federale determina in particolare:
-
-19
-
-20
 
 a.
 
@@ -1493,26 +1540,19 @@ d.
 
 le sottocategorie dei crediti a preventivo e d’impegno.
 
-Nuovo testo giusta il n. II 8 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-
-Finanze della Confederazione
-
 Art. 64
-
-611.0
 
 Diritto previgente: abrogazione
 
-La legge del 6 ottobre 198920 sulle finanze della Confederazione è abrogata.
+La legge del 6 ottobre 198922 sulle finanze della Confederazione è abrogata.
 Art. 65
 
 Modifica del diritto vigente
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…21
-Art. 6622
+…23
+Art. 6624
 
 Disposizioni transitorie della modifica del 20 marzo 2009
 
@@ -1522,39 +1562,41 @@ compensazione di cui all’articolo 16 capoverso 2 si riduce di un miliardo di f
 2 L’articolo 17a si applica a tutte le entrate e uscite straordinarie dell’esercizio
 
 annuale in corso al momento dell’entrata in vigore della presente modifica.
+
+22
+
+23
+24
+
+[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
+art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
+2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143]
+Le mod. possono essere consultate alla RU 2006 1275
+Nuovo testo giusta il n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5941; FF 2008 7415).
+
+21
+
+611.0
 Art. 67
+
+Getione finanziaria
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 200623
-Art. 55: 1° gennaio 200924
-Art. 41: 1° gennaio 201125
+Data dell’entrata in vigore: 1° maggio 200625
+Art. 55: 1° gennaio 200926
+Art. 41: 1° gennaio 201127
 
-20
-
-21
-22
-23
-24
 25
+26
+27
 
-[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
-art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
-2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143]
-Le modifiche possono essere consultate alla RU 2006 1275
-Nuovo testo giusta il n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5941; FF 2008 7415).
+22
+
 DCF del 5 apr. 2006
 O del 5 dic. 2008 (RU 2008 6453).
 O del 13 ott. 2010 (RU 2010 5011).
-
-21
-
-611.0
-
-22
-
-Getione finanziaria

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Loi du 7 octobre 2005 sur les finances de la Confédération (Loi sur les finances, LFC)"
 short: "LFC"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20110101-fr-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20110501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20110501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les finances de la Confédération
 611.0
 
 (Loi sur les finances, LFC)
-du 7 octobre 2005 (Etat le 1er janvier 2011)
+du 7 octobre 2005 (Etat le 1er mai 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 126 et 173, al. 2, de la Constitution (Cst.)1,
@@ -706,19 +706,23 @@ Conseil fédéral peut demander un crédit additionnel après l’exécution du 
 
 Gestion financière
 
-Art. 28
+Art. 2811
 
 Urgence
 
 1 Si un projet doit être exécuté sans délai, le Conseil fédéral peut autoriser sa mise en
 
 chantier ou sa poursuite avant que le crédit d’engagement nécessaire ne soit ouvert.
-Lorsque cela est possible, il requiert au préalable l’assentiment de la Délégation des
-finances des Chambres fédérales (Délégation des finances).
-2 Le Conseil fédéral soumet pour approbation subséquente à l’Assemblée fédérale
+Il requiert au préalable l’assentiment de la Délégation des finances des Chambres
+fédérales (Délégation des finances).
+2 Le Conseil fédéral soumet à l’approbation ultérieure de l’Assemblée fédérale les
 
-les engagements urgents qu’il a décidés seul ou avec l’assentiment de la Délégation
-des finances.
+engagements urgents qu’il a décidés.
+3 Si l’engagement urgent est supérieur à 500 millions de francs et que, en vue de son
+
+approbation ultérieure, la convocation de l’Assemblée fédérale en session extraordinaire est demandée dans un délai d’une semaine après l’assentiment de la Délégation
+des finances, cette session a lieu pendant la troisième semaine qui suit le dépôt de la
+demande de convocation.
 
 Section 5
 
@@ -769,7 +773,20 @@ la nature des dépenses et des recettes d’investissement.
 
 positions budgétaires qu’il a introduites, supprimées, séparées ou réunies depuis
 l’année précédente.
+
+11
+
+10
+
+Nouvelle teneur selon le ch. I 3 de la LF du 17 déc. 2010 sur la sauvegarde de la
+démocratie, de l’Etat de droit et de la capacité d’action dans les situations extraordinaires,
+en vigueur depuis le 1er mai 2011 (RO 2011 1381; FF 2010 1431 2565).
+
+Finances de la Confédération - LF
+
 Art. 31
+
+611.0
 
 Principes
 
@@ -778,13 +795,7 @@ Principes
 brut, de l’universalité, de l’annualité et de la spécialité.
 2 Pour le reste, les principes énoncés à l’art. 47 sont applicables par analogie.
 
-10
-
-Finances de la Confédération - LF
-
 Art. 32
-
-611.0
 
 Evaluation des crédits
 
@@ -816,40 +827,29 @@ b.
 
 les attributions à des fonds provenant de recettes affectées;
 
-c.11 les amortissements, les réévaluations et les provisions non budgétisés.
-Art. 34
+c.12 les amortissements, les réévaluations et les provisions non budgétisés.
+Art. 3413
 
 Suppléments urgents
 
-1 Le Conseil fédéral peut décider une charge ou une dépense d’investissement avant
+1 Le Conseil fédéral peut arrêter une charge ou une dépense d’investissement avant
 
 l’ouverture du crédit supplémentaire par l’Assemblée fédérale lorsque cette charge
-ou cette dépense ne peut être ajournée et que le crédit fait défaut ou ne suffit pas.
-Lorsque cela est possible, il requiert au préalable l’assentiment de la Délégation des
-finances.
-2 Le Conseil fédéral soumet pour approbation subséquente à l’Assemblée fédérale
+ou cette dépense ne peut être ajournée et que le crédit fait défaut ou ne suffit pas. Il
+requiert au préalable l’assentiment de la Délégation des finances.
+2 Il soumet à l’approbation ultérieure de l’Assemblée fédérale les charges et dépen-
 
-les charges et dépenses d’investissement urgentes qu’il a décidées, seul ou avec
-l’assentiment de la Délégation des finances, avec le prochain supplément du budget;
-lorsque cela n’est plus possible, il les lui soumet à titre de dépassement de crédit
-avec le compte d’Etat.
-Art. 35
+ses d’investissement urgentes qu’il a décidées, avec l’assentiment de la Délégation
+des finances, avec le prochain supplément du budget; lorsque cela n’est plus possible, il les lui soumet à titre de dépassement de crédit avec le compte d’Etat.
 
-Dépassements de crédit
-
-L’Assemblée fédérale approuve après coup, avec le compte d’Etat:
-a.
-
-11
 12
+13
 
-les charges suivantes pour autant qu’elles n’aient pas été budgétisées:
-1. ... 12
-2. l’utilisation de réserves par des unités administratives GMEB (art. 42),
 Nouvelle teneur selon le ch. I de la LF du 18 juin 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
-Abrogé par le ch. I de la LF du 18 juin 2010, avec effet au 1er janv. 2011
-(RO 2010 5003; FF 2009 6525).
+Nouvelle teneur selon le ch. I 3 de la LF du 17 déc. 2010 sur la sauvegarde de la
+démocratie, de l’Etat de droit et de la capacité d’action dans les situations extraordinaires,
+en vigueur depuis le 1er mai 2011 (RO 2011 1381; FF 2010 1431 2565).
 
 11
 
@@ -857,13 +857,39 @@ Abrogé par le ch. I de la LF du 18 juin 2010, avec effet au 1er janv. 2011
 
 Gestion financière
 
-3.
-4.
+3 Il peut soumettre à l’approbation ultérieure de l’Assemblée fédérale les charges ou
+
+dépenses d’investissement urgentes qui n’ont pas reçu l’assentiment préalable de la
+Délégation des finances lorsque les conditions suivantes sont réunies:
+a.
+
+un dépassement de crédit est nécessaire;
+
 b.
 
-les passifs de régularisation,
-les charges dues à des différences de cours de devises étrangères et à
+le montant n’excède pas 5 millions de francs par charge ou dépense d’investissement.
+
+4 Si la charge ou la dépense d’investissement est supérieure à 500 millions de francs
+
+et que, en vue de son approbation ultérieure, la convocation de l’Assemblée fédérale
+en session extraordinaire est demandée dans un délai d’une semaine après
+l’assentiment de la Délégation des finances, cette session a lieu pendant la troisième
+semaine qui suit le dépôt de la demande de convocation.
+Art. 35
+
+Dépassements de crédit
+
+L’Assemblée fédérale approuve après coup, avec le compte d’Etat:
+a.
+
+les charges suivantes pour autant qu’elles n’aient pas été budgétisées:
+1. … 14
+2. l’utilisation de réserves par des unités administratives GMEB (art. 42),
+3. les passifs de régularisation,
+4. les charges dues à des différences de cours de devises étrangères et à
 une réduction de la circulation monétaire;
+
+b.
 
 les suppléments urgents qui ne peuvent lui être soumis avec le prochain supplément du budget (art. 34, al. 2).
 
@@ -887,13 +913,24 @@ Limitation des crédits supplémentaires
 Les suppléments au budget ne doivent pas, dans la mesure du possible, dépasser le
 montant total des parts de crédits qui ne seront probablement pas utilisées.
 
-Section 613
+14
+
+12
+
+Abrogé par le ch. I de la LF du 18 juin 2010, avec effet au 1er janv. 2011
+(RO 2010 5003; FF 2009 6525).
+
+Finances de la Confédération - LF
+
+Section 615
 
 Blocage et libération de crédits
 
 Art. 37a
 
 Blocage de crédits
+
+611.0
 
 L’Assemblée fédérale peut, par l’arrêté sur le budget, bloquer partiellement:
 a.
@@ -928,15 +965,6 @@ d’une promesse formelle.
 
 de l’Assemblée fédérale. Le Conseil fédéral établit un rapport sur les autres libérations dans les messages sur les crédits supplémentaires ou dans le compte d’Etat.
 
-13
-
-12
-
-Introduite par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2008 321; FF 2007 297).
-
-Finances de la Confédération - LF
-
 Chapitre 4
 Section 1
 
@@ -946,8 +974,6 @@ Dispositions générales
 Art. 38
 
 Principes régissant la tenue des comptes
-
-611.0
 
 Les comptes sont tenus selon les principes de l’universalité, de la véracité, de la
 ponctualité et de la traçabilité.
@@ -975,6 +1001,17 @@ garantir la régularité de la tenue des comptes et la fiabilité des rapports.
 
 2 Il tient compte des risques encourus et du rapport coût-utilité.
 
+15
+
+Introduite par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2008 321; FF 2007 297).
+
+13
+
+611.0
+
+Gestion financière
+
 Art. 40
 
 Transparence des coûts
@@ -993,23 +1030,11 @@ la mesure où ils sont nécessaires pour déterminer les charges et les revenus 
 exécuter les tâches efficacement.
 Art. 41
 
-Prestations commerciales; principe14
+Prestations commerciales; principe16
 
 Les unités administratives ne peuvent fournir des prestations commerciales à des
 tiers que si une loi les y autorise.
-
-14
-
-Nouvelle teneur selon le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv.
-2011 (RO 2010 5003; FF 2009 6525).
-
-13
-
-611.0
-
-Gestion financière
-
-Art. 41a15
+Art. 41a17
 
 Prestations commerciales; autorisations
 
@@ -1054,6 +1079,20 @@ couvrir les coûts calculés sur la base d’une comptabilité analytique. Le d�
 compétent peut autoriser des dérogations pour certaines prestations à condition
 qu’elles n’entrent pas en concurrence avec le secteur privé.
 
+16
+17
+
+14
+
+Nouvelle teneur selon le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv.
+2011 (RO 2010 5003; FF 2009 6525).
+Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5003; FF 2009 6525).
+
+Finances de la Confédération - LF
+
+611.0
+
 Section 2
 Gestion par mandat de prestations et enveloppe budgétaire (GMEB)
 Art. 42
@@ -1063,7 +1102,7 @@ Compétence
 1 L’Assemblée fédérale approuve, par la voie du budget annuel, les enveloppes bud-
 
 gétaires des unités administratives GMEB au sens de l’art. 44 de la loi du 21 mars
-1997 sur l’organisation du gouvernement et de l’administration16.
+1997 sur l’organisation du gouvernement et de l’administration18.
 2 L’Assemblée fédérale peut, dans la perspective d’une gestion des prestations, fixer
 
 des objectifs de coût et de recettes pour certains groupes de produits.
@@ -1073,11 +1112,6 @@ Enveloppe budgétaire
 
 1 L’enveloppe budgétaire comprend:
 
-15
-16
-
-14
-
 a.
 
 l’ensemble des charges et des revenus du domaine propre de l’administration;
@@ -1086,14 +1120,6 @@ b.
 
 l’ensemble des dépenses et des recettes d’investissement du domaine propre
 de l’administration.
-
-Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5003; FF 2009 6525).
-RS 172.010
-
-Finances de la Confédération - LF
-
-611.0
 
 2 Une unité administrative GMEB peut dépasser le montant des charges ou des
 
@@ -1131,8 +1157,17 @@ Réserves
 
 a.
 
+18
+
 des crédits n’ont pas été utilisés ou ne l’ont pas été entièrement en raison de
 retards liés à un projet (réserves affectées);
+RS 172.010
+
+15
+
+611.0
+
+Gestion financière
 
 b.
 
@@ -1161,13 +1196,6 @@ et des revenus conforme à la réalité.
 2 Ils sont établis selon les principes de l’importance, de la clarté, de la permanence
 
 des méthodes comptables et du produit brut.
-
-15
-
-611.0
-
-Gestion financière
-
 Art. 48
 
 Normes
@@ -1208,7 +1236,13 @@ d’entraîner une sortie de fonds.
 3 Des provisions sont constituées en vue de couvrir des engagements existants dont
 
 la date d’exécution ou le montant des sorties de fonds qu’ils entraîneront sont indéterminés.
+16
+
+Finances de la Confédération - LF
+
 Art. 50
+
+611.0
 
 Principes d’évaluation
 
@@ -1232,8 +1266,6 @@ Amortissements et réévaluations
 
 1 Les immobilisations corporelles figurant au bilan sont amorties:
 
-16
-
 a.
 
 selon la planification: pour tenir compte des moins-values dues à leur utilisation ordinaire;
@@ -1241,10 +1273,6 @@ selon la planification: pour tenir compte des moins-values dues à leur utilisat
 b.
 
 sans planification: pour tenir compte d’autres moins-values.
-
-Finances de la Confédération - LF
-
-611.0
 
 2 Le bilan est corrigé en cas de dépréciation des avoirs et des participations. Les
 
@@ -1278,6 +1306,13 @@ tion d’une tâche définie. Un tel financement requiert une base légale.
 2 Les dépenses qui ne servent pas à acquérir des éléments de fortune ne peuvent être
 
 inscrites à l’actif que si elles doivent être couvertes au moyen de recettes affectées.
+
+17
+
+611.0
+
+Gestion financière
+
 Art. 54
 
 Fonds de tiers et cofinancements
@@ -1303,12 +1338,6 @@ a.
 
 les institutions et les unités administratives qui figurent dans les comptes de
 la Confédération (art. 5, let. a, ch. 3);
-
-17
-
-611.0
-
-Gestion financière
 
 b.
 
@@ -1352,8 +1381,14 @@ l’Assemblée fédérale, les objectifs financiers et budgétaires généraux.
 
 a.
 
+18
+
 ils planifient, dirigent et coordonnent la gestion financière dans leur
 domaine;
+
+Finances de la Confédération - LF
+
+611.0
 
 b.
 
@@ -1382,13 +1417,6 @@ nome des crédits qui leur sont attribués et des actifs qui leur sont confiés.
 
 limites des crédits qui leur sont attribués. Ceux-ci ne doivent être utilisés que
 conformément à leur destination et dans la limite de ce qui est strictement nécessaire.
-
-18
-
-Finances de la Confédération - LF
-
-611.0
-
 3 Lorsqu’une unité administrative gère un crédit qui doit satisfaire les besoins de
 
 plusieurs unités administratives, elle s’assure du bien-fondé des demandes qui lui
@@ -1421,6 +1449,13 @@ Administration fédérale des finances
 
 de la comptabilité et des opérations de paiement ainsi que de la gestion des postes du
 bilan dans l’administration fédérale.
+
+19
+
+611.0
+
+Gestion financière
+
 2 L’AFF est habilitée:
 
 a.
@@ -1439,21 +1474,10 @@ c.
 
 à demander des informations sur le revenu et la fortune de débiteurs défaillants aux autorités compétentes, y compris aux autorités fiscales fédérales,
 cantonales et communales, afin de faire valoir des prétentions de droit
-public. 17
+public. 19
 
 3 Faute de pouvoir obtenir un meilleur résultat pour la Confédération, l’AFF peut,
 indépendamment de dispositions spéciales:
-
-17
-
-Nouvelle teneur selon le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv.
-2011 (RO 2010 5003; FF 2009 6525).
-
-19
-
-611.0
-
-Gestion financière
 
 a.
 
@@ -1462,7 +1486,7 @@ approuver des concordats;
 b.
 
 remettre à des débiteurs des actes de défaut de biens et des certificats
-d’insuffisance de gage au-dessous de leur valeur nominale. 18
+d’insuffisance de gage au-dessous de leur valeur nominale. 20
 
 Art. 60
 
@@ -1470,7 +1494,7 @@ Trésorerie centrale et emprunt de fonds
 
 1 L’AFF gère la trésorerie centrale des institutions et unités d’administrations assu-
 
-jetties à la présente loi et veille à leur constante solvabilité.19
+jetties à la présente loi et veille à leur constante solvabilité.21
 2 L’AFF est autorisée à emprunter des fonds sur le marché monétaire et le marché
 
 des capitaux pour assurer les paiements.
@@ -1489,7 +1513,25 @@ trésorerie centrale pour la gestion de leurs liquidités.
 2 L’AFF et l’unité administrative rattachée fixent d’un commun accord les modalités
 
 du rattachement.
+
+19
+20
+21
+
+20
+
+Nouvelle teneur selon le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv.
+2011 (RO 2010 5003; FF 2009 6525).
+Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5003; FF 2009 6525).
+Nouvelle teneur selon le ch. II 8 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+
+Finances de la Confédération - LF
+
 Art. 62
+
+611.0
 
 Placement des capitaux disponibles
 
@@ -1504,18 +1546,6 @@ pas autorisée à des fins de placement.
 
 placés aux conditions définies par les dispositions en matière de prévoyance professionnelle.
 
-18
-19
-
-20
-
-Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5003; FF 2009 6525).
-Nouvelle teneur selon le ch. II 8 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-
-Finances de la Confédération - LF
-
 Chapitre 7
 
 Dispositions finales
@@ -1523,8 +1553,6 @@ Dispositions finales
 Art. 63
 
 Exécution
-
-611.0
 
 1 Le Conseil fédéral édicte les dispositions d’exécution.
 2 Il détermine notamment:
@@ -1549,13 +1577,13 @@ Art. 64
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 6 octobre 1989 sur les finances de la Confédération20 est abrogée.
+La loi fédérale du 6 octobre 1989 sur les finances de la Confédération22 est abrogée.
 Art. 65
 
 Modification du droit en vigueur
 
-...21
-Art. 6622
+…23
+Art. 6624
 
 Dispositions transitoires de la modification du 20 mars 2009
 
@@ -1565,24 +1593,11 @@ sation au sens de l’art. 16, al. 2, diminue de 1 milliard de francs.
 2 L’art. 17a s’applique à toutes les recettes et dépenses extraordinaires de l’exercice
 
 en cours à l’entrée en vigueur de la présente modification.
-Art. 67
 
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er mai 200623
-Art. 55: 1er janvier 200924
-Art. 41: 1er janvier 201125
-
-20
-
-21
 22
+
 23
 24
-25
 
 [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
 ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
@@ -1591,14 +1606,29 @@ ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch.
 Les modifications peuvent être consultées au RO 2006 1275.
 Nouvelle teneur selon le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv.
 2010 (RO 2009 5941; FF 2008 7693).
-ACF du 5 avril 2006
-O du 5 déc. 2008 (RO 2008 6453)
-O du 13 oct. 2010 (RO 2010 5011)
 
 21
 
 611.0
+Art. 67
+
+Gestion financière
+
+Référendum et entrée en vigueur
+
+1 La présente loi est sujette au référendum.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+
+Date de l’entrée en vigueur: 1er mai 200625
+Art. 55: 1er janvier 200926
+Art. 41: 1er janvier 201127
+
+25
+26
+27
 
 22
 
-Gestion financière
+ACF du 5 avril 2006
+O du 5 déc. 2008 (RO 2008 6453)
+O du 13 oct. 2010 (RO 2010 5011)
