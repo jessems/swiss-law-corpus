@@ -1,449 +1,783 @@
 ---
 jurisdiction: "GR"
 number: "496.100"
-title: "Verordnung über den Natur- und Heimatschutz"
+title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/46087/it"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/46091/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8615"
 format: "pdf"
 ---
 
 496.100
 
-Ordinanza sulla protezione della natura e del
-patrimonio culturale
-emanata dal Gran Consiglio il 27 novembre 1946 1)
-ai sensi dell'art. 139 della legge d'introduzione al CC 2)
+Ordinanza cantonale sulla protezione della natura e
+del paesaggio (OCNP)
+Emanata dal Governo il 18 aprile 2011
+visto l'art. 45 della Costituzione cantonale 1)
 
-I.
-
-Disposizioni generali
-
+I. Disposizioni generali
 Art. 1
 1
-Il Cantone e i comuni provvedono alla protezione della natura e del Oggetto
-patrimonio culturale ai sensi della presente ordinanza con le seguenti
-misure:
-1. preservare le bellezze naturali da ogni guasto e inutile deterioramento
-causati da costruzioni pubbliche e private, manifesti pubblicitari,
-depositi di materiale, cave di pietra e di ghiaia, depositi di rifiuti,
-abbassamento del livello dei laghi, acque torbide o insudiciate, fabbricati e recinti intorno ai belvederi;
-2. conservare edifici o rovine, gruppi di case e strade importanti dal
-punto di vista artistico e storico, come pure particolari forme di
-vegetazione;
-3 proteggere località e complessi particolarmente interessanti per le
-scienze naturali (formazioni geologiche notevoli, sorgenti termali,
-boschi, associazioni vegetali 3), alberi e animali rari o caratteristici,
-massi erratici, pietrificazioni, resti e tracce di uomini, animali e
-piante preistorici e storici);
-4. preservare dalla distruzione, dalla disparizione o dall'esportazione
-fuori Cantone preziose antichità (parti di edifici, iscrizioni, stemmi,
-mobili, attrezzi, strumenti, armi, ornamenti, tessili, monete, manoscritti, libri, quadri, oggetti di culto e monumenti preistorici, ad
-esempio tombe, nascondigli, resti di colonizzazione, opere di difesa,
-abitazioni trogloditiche, luoghi di sacrificio);
-5. eseguire con metodi scientifici scavi e mettere al sicuro gli oggetti
-preistorici e storici rinvenuti, nonché conservare edifici e altri complessi costruttivi messi in luce;
-
-1) M 12 apr. 1964, 129; PGC 1946, 490, 545. L'ordinanza venne approvata dal
-
-Consiglio Federale il 18 feb. 1947
-2) Ora art. 111; CSC 210.100
-3) Cfr. anche la legge per la protezione delle piante e dei funghi, CSC 498.100
-
-1.1.2011
-
-1
-
-496.100
-
-Ordinanza sulla protezione della natura e del patrimonio culturale
-6.
-
-provvedere al riacquisto di complessi naturali, antichità e prodotti
-dell'arte e dell'artigianato locale alienati a persone estranee al Cantone.
+Il Dipartimento competente per la protezione della natura e del Competenza
+paesaggio è il Dipartimento dell'educazione, cultura e protezione
+dell'ambiente (Dipartimento).
 2
-Il Cantone e i comuni appoggiano anche iniziative private tendenti agli
-scopi illustrati nelle cifre 1-6.
-
-Competenza del
-Governo
-
-Speciali compiti
-dell'Ammininstrazione cantonale
-
-Conflitto di
-interessi
-
-Commissione per
-la protezione
-della natura e del
-patrimonio
-culturale
-
+I servizi specializzati sono:
+a) per i settori protezione del paesaggio e protezione della natura
+l'Ufficio per la natura e l'ambiente;
+b) per i settori conservazione dei monumenti storici e archeologia
+l'Ufficio della cultura.
+3
+L'Ufficio per la natura e l'ambiente è competente per la concessione di
+sussidi agricoli per superfici di compensazione ecologica di qualità
+particolare e per il collocamento di superfici di compensazione ecologica
+(contributi per la qualità ecologica).
 Art. 2
-Il Governo è competente a prendere i provvedimenti esecutivi necessari
-allo scopo di salvaguardare gli interessi del Cantone definiti nell'articolo
-1.
-Art. 3
-Esercitando le loro funzioni, le autorità cantonali dovranno specialmente
-tener presenti gli scopi definiti nell'articolo 1 in caso di:
-a) costruzione, manutenzione e restauri di edifici, impianti e aziende di
-proprietà del Cantone;
-b) sovvenzionamento di costruzioni di privati;
-c) concessioni concernenti i mezzi di comunicazione;
-d) concessione del diritto di espropriazione a scopo di costruzione a
-imprese pubbliche e private;
-e) omologazione delle concessioni comunali concernenti le forze idriche
-e costruzione di linee di corrente ad alta tensione;
-f) approvazione di disposizioni comunali sull'edilizia e la salvaguardia
-delle bellezze naturali e del patrimonio culturale.
-Art. 4
-Confrontando l'interesse che presenta l'esecuzione di un determinato progetto e l'opposto interesse pubblico alla protezione degli aspetti della
-natura e dei valori culturali, si dovrà tener conto se questi siano unici e
-insostituibili.
-Art. 5
 1
-Il Governo nomina una Commissione per la protezione della natura e del
-patrimonio culturale.
+Il presidente e i membri della Commissione per la protezione della Commissione per
+protezione
+natura e del paesaggio vengono nominati dal Governo per un periodo di la
+della natura e del
+carica di quattro anni. La Commissione è composta da al massimo nove paesaggio
+membri.
 2
-La Commissione ha il compito di dare pareri al Governo su questioni
-concernenti le bellezze naturali e il patrimonio culturale e di sottoporre di
-propria iniziativa al Governo e ai comuni proposte di speciali provvedimenti.
+Per la composizione della Commissione bisogna considerare i diversi
+settori di competenza conformemente all'articolo 1 della legge cantonale
+sulla protezione della natura e del paesaggio 2).
 3
-Il Governo può fissare con un regolamento la nomina, l'organizzazione e
-l'ordinamento della Commissione. 1)
+La Commissione viene convocata dal presidente se vi è una richiesta da
+parte di un dipartimento o di un comune, oppure se lo esigono le
+pendenze. Il segretariato è gestito dal Servizio monumenti cantonale.
+4
+Se la Commissione viene interpellata da un comune per una perizia, essa
+può fatturare al comune le spese risultate. Per la fatturazione delle spese
+per i membri della Commissione valgono le aliquote conformemente alle
 
-1) Non è stato emanato un regolamento
+1) CSC 110.100
+2) CSC 496.000
 
-2
+1.7.2011
 
-1.1.2011
-
-Ordinanza sulla protezione della natura e del patrimonio culturale
+1
 
 496.100
 
-Art. 6
-1
-Il Governo può sollecitare pareri anche dalle società cantonali e locali di Società scientiprotezione della natura e del patrimonio culturale e da società e istituzioni fiche e culturali
-scientifiche, quando si tratti di questioni concernenti il loro speciale ramo
-d'attività.
+Ordinanza cantonale sulla protezione della natura e del paesaggio
+disposizioni della legislazione sul personale per collaboratori a titolo
+accessorio.
+
+Inventari
+
+Prestazione di
+compensazione
+
+Riduzione della
+tassa di
+compensazione o
+esonero
+
+Impiego della
+tassa di
+compensazione
+
 2
-Per parte loro queste società e istituzioni hanno facoltà di presentare al
-Governo e ai comuni proposte di speciali provvedimenti.
-Art. 7
-1
-Fondo per la
-… 1)
-protezione della
-2
-Questo fondo servirà a effettuare riacquisti ai sensi dell'articolo 1 natura e del
-numero 6, a finanziare acquisti con diritto di prelazione e a partecipare patrimonio
-culturale
-alle spese dei provvedimenti concernenti gli oggetti sotto protezione, ad
-esempio dei lavori di restauro e di conservazione e degli indennizzi per le
-limitazioni al diritto di proprietà fondiaria ai sensi dell'articolo 16.
-2
-Se il fondo non è sufficiente, il Gran Consiglio decide circa la concessione di ulteriori mezzi.
-Art. 8
-1
-I comuni hanno la competenza di emanare nell'ambito di questa ordi- Competenza dei
-nanza ulteriori disposizioni per la protezione della natura e del patrimonio comuni
-culturale.
-2
-Nel costruire propri edifici, aziende e impianti essi debbono tener conto
-per quanto possibile delle esigenze di questa protezione e dare così un
-buon esempio ai costruttori privati.
-3
-Uno speciale compito dei comuni è quello di tener conto del pubblico
-interesse alla conservazione di paesaggi, località e strade attraenti nei loro
-regolamenti edilizi e piani regolatori. I comuni hanno da preservare edifici
-importanti artisticamente e storicamente da costruzioni che li nascondono,
-da deperimento e demolizione come pure da restauri o ricostruzioni ad
-opera di incompetenti.
+
+Art. 3
+Nel quadro dell'esposizione pubblica di nuovi inventari, nonché dei loro
+aggiornamenti, oltre ai proprietari fondiari interessati vengono informati
+anche i titolari del diritto di superficie interessati.
 
 II.
 
-Disposizioni speciali
+Protezione del paesaggio e della natura
+
+1.
+
+PROTEZIONE DEL PAESAGGIO
+
+Art. 4
+1
+L'entità dell'obbligo di compensazione viene determinata in base alle
+direttive del Governo.
+2
+L'ammontare della tassa di compensazione corrisponde alle spese medie
+per una compensazione in natura equivalente.
+3
+La tassa di compensazione viene attribuita a un proprio finanziamento
+speciale conformemente alle disposizioni della legislazione sulla gestione
+finanziaria.
+Art. 5
+Le domande di riduzione della tassa di compensazione o di esonero in
+caso di interventi in paesaggi cantonali protetti vanno presentate al
+servizio specializzato.
+2
+Il servizio specializzato esamina le domande e presenta richiesta al
+Governo.
+3
+La domanda viene accolta se può essere dimostrato che chi causa
+l'intervento negli ultimi dieci anni ha effettuato prestazioni volontarie a
+favore del paesaggio che coprono integralmente o in parte la tassa di
+compensazione.
+1
+
+Art. 6
+1
+La tassa di compensazione viene impiegata per provvedimenti di
+valorizzazione che incidono molto sul paesaggio. Per quanto possibile
+l'impiego dei mezzi avviene nella stessa regione.
+2
+Le domande di stanziamento di mezzi per misure compensative vanno
+indirizzate al servizio specializzato.
+3
+Il servizio specializzato esamina le domande presentate. La competenza
+per la concessione di mezzi si conforma all'articolo 20.
+
+1.7.2011
+
+Ordinanza cantonale sulla protezione della natura e del paesaggio
+
+2.
+
+PROTEZIONE DELLA NATURA
+
+A.
+
+Protezione dei biotopi
+
+496.100
+
+Art. 7
+1
+L'entità dell'obbligo di compensazione viene determinata in base alle Prestazione di
+compensazione
+direttive del Governo.
+2
+In caso di interventi in fitocenosi forestali rare, l'entità dell'obbligo di
+compensazione viene determinata secondo le basi dell'Ufficio forestale.
+3
+L'ammontare della tassa di compensazione corrisponde alle spese medie
+per una compensazione in natura equivalente.
+4
+La tassa di compensazione viene attribuita a un proprio finanziamento
+speciale conformemente alle disposizioni della legislazione sulla gestione
+finanziaria.
+Art. 8
+La tassa di compensazione viene impiegata per progetti di creazione, Impiego della
+di
+ripristino e valorizzazione di biotopi degni di protezione, compresa la tassa
+compensazione
+progettazione e l'acquisto di terreni. Per quanto possibile, l'impiego dei
+mezzi avviene nella stessa regione e se possibile le superfici per
+l'avvicendamento delle colture vanno protette.
+2
+Le domande di stanziamento di mezzi per misure compensative vanno
+indirizzate all'ufficio specializzato.
+3
+Il servizio specializzato esamina le domande presentate. La competenza
+per la concessione di mezzi si conforma all'articolo 20.
+1
 
 Art. 9
 1
-Il proprietario di un oggetto importante artisticamente, storicamente o Obbligo di
-per le scienze naturali, la cui conservazione è di interesse pubblico, è manutenzione
-tenuto a preservarlo per quanto possibile da danneggiamenti, distruzioni o
-perdita e ad eseguire i necessari lavori di manutenzione.
+Sono considerati siepi o boschetti campestri le superfici coperte da Siepi e boschetti
+arbusti e piante di almeno cinque anni, prevalentemente indigeni, pari ad campestri
+almeno 30 m2 o con una lunghezza di almeno 10 m, se non sono
+considerate bosco.
+2
+La superficie delle siepi e dei boschetti campestri viene delimitata dalla
+linea che collega i centri dei tronchi delle piante esterne, dai centri dei
+polloni se si tratta di cespugli (superficie boscata) aggiungendo una
+striscia larga 2 m (limite del bosco). La superficie di siepi e boschetti
+campestri, nonché la loro compensazione vengono stabilite secondo
+l'appendice 1.
+3
+La cura delle siepi e dei boschetti campestri avviene in accordo con il
+servizio forestale competente, secondo le sue istruzioni. Esso controlla la
+cura delle siepi nel quadro dei suoi compiti sovrani.
 
-1) Abrogazione giusta art. 17 cpv. 2 della legge per l'incremento della protezione
-
-della natura e del patrimonio culturale nel Cantone dei Grigioni, CSC 496.000
-1.1.2011
+1.7.2011
 
 3
 
 496.100
 
-Ordinanza sulla protezione della natura e del patrimonio culturale
-Se le spese di conservazione e di restauro fossero troppo gravose o non
-potessero essere pretese dal proprietario, il Governo si occuperà della cosa
-e, qualora l'acquisto da parte del Cantone, dei comuni o di istituzioni
-scientifiche o culturali non appaia indicato o possibile, cercherà di rendere
-possibili i lavori con contributi pubblici e privati.
+Ordinanza cantonale sulla protezione della natura e del paesaggio
 
-2
+B.
+Piante e animali
+protetti a livello
+cantonale
 
-Diritto d'acquisto
-del Cantone e dei
-comuni
+Zone di protezione delle piante e
+dei funghi
 
-Restrizioni del
-diritto di
-proprietà
+Raccolta di
+funghi
 
-Art. 10
-Il diritto pubblico di acquistare gli oggetti di cui all'articolo 9 si conforma alle seguenti norme:
-a) Se vi è pericolo di perdita, di deperimento o di distruzione dell'oggetto, il Cantone ha diritto di acquistarlo.
-1)In caso di controversia decide il Tribunale amministrativo.
-b) Se un oggetto ai sensi di questo articolo viene alienato in una qualsiasi forma (vendita, asta volontaria o forzata, donazione), il Cantone
-ha diritto di acquistarlo alle condizioni di alienazione entro tre mesi
-da che ne ha avuto notizia, ma al più tardi entro tre anni dalla conclusione del contratto. In caso di donazione il prezzo viene fissato ai
-sensi della lettera a) capoverso 2.
-c) Un diritto di acquisto da parte del Cantone esiste pure se un oggetto
-di particolare interesse per il patrimonio naturale e culturale dei
-Grigioni viene esportato dal territorio cantonale.
-d) Invece dell'acquisto il Governo può ordinare il deposito dell'oggetto
-in un archivio, biblioteca o raccolta pubblica, se il proprietario preferisce questa soluzione.
-e) Prima di far uso del diritto ai sensi di questo articolo, il Cantone
-accorderà al comune il diritto di prelazione.
-2
-Il prezzo d'acquisto viene fissato, se necessario, ai sensi della lettera a)
-capoverso 2.
-1
+Vigilanza
 
-Art. 11
-Il Governo è specialmente autorizzato a emanare disposizioni di questo
-genere:
-a) Esso può vietare al proprietario di rimuovere dal fondo, modificare,
-distruggere o nascondere complessi naturali interessanti, monumenti
-storici e preistorici.
-b) Può ordinare che depositi di materiale, di rifiuti, manifesti pubblicitari e simili, che guastano o menomano notevolmente un paesaggio,
-luogo o strada degni di protezione, vengano tolti, trasferiti altrove o
-modificati in modo da far sparire o ridurre al minimo questo guasto.
-
-1) Lett. a cpv. 2 riveduta giusta l'art. 1 cifra 8 ordinanza del Gran Consiglio
-
-sull'adeguamento di atti legislativi del Gran Consiglio alla LTA, RC 1967, 358;
-M 10 mar. 1966, 1; PGC 1966, 32 (1a lettura), 329, 405 (2a lettura)
+Inventario
+cantonale delle
+costruzioni
 
 4
 
-1.1.2011
+Protezione delle specie
 
-Ordinanza sulla protezione della natura e del patrimonio culturale
-c)
+Art. 10
+Oltre alle piante e agli animali protetti secondo il diritto federale, sul
+territorio del Cantone dei Grigioni sono protette anche tutte le specie
+elencate nell'appendice 2.
+Art. 11
+Nell'ambito della delimitazione di zone di protezione delle piante e dei
+funghi i comuni garantiscono una cooperazione adeguata della
+popolazione e dei proprietari fondiari interessati.
+Art. 12
+1
+In tutto il Cantone la raccolta di funghi è vietata dal 1° al 10° giorno di
+ogni mese.
+2
+Negli altri giorni possono essere raccolti al massimo 2 kg di funghi al
+giorno per persona.
+3
+È vietato raccogliere funghi in gruppi di oltre tre persone. Da questo
+divieto sono escluse le famiglie e le eccezioni per escursioni autorizzate
+dal servizio specializzato.
+4
+L'utilizzo di rastrelli, zappe e altri arnesi per raccogliere i funghi, nonché
+la distruzione intenzionale di funghi non sono ammessi.
+Art. 13
+1
+Gli organi della polizia, del servizio forestale, della vigilanza sulla caccia
+e sulla pesca, nonché i sorveglianti ausiliari per la protezione delle piante
+e dei funghi si occupano della sorveglianza e del rispetto delle
+disposizioni per la protezione delle piante e dei funghi.
+2
+I sorveglianti ausiliari per la protezione delle piante e dei funghi
+vengono nominati dal Dipartimento per la durata di quattro anni. Essi
+svolgono la loro attività di fronte a terzi in veste di collaboratori cantonali
+a titolo accessorio e ricevono una tessera di legittimazione dal
+Dipartimento.
+
+III.
+
+Protezione del paesaggio
+
+1.
+
+SERVIZIO MONUMENTI
+
+Art. 14
+1
+Per l'allestimento dell'inventario cantonale degli edifici e degli impianti
+degni di protezione vengono considerati gli inventari e i piani settoriali
+della Confederazione, i piani direttori e i piani delle utilizzazioni del
+Cantone e dei comuni, nonché ulteriori basi.
+1.7.2011
+
+Ordinanza cantonale sulla protezione della natura e del paesaggio
 
 496.100
 
-Può vietare che senza il suo permesso esplicito determinati terreni
-vengano usati a scopo di costruzione o modificati con aggiunte edilizie oppure edifici o parti di essi ai sensi dell'articolo 1 cifre 2 e 4 vengano interamente o parzialmente demoliti, rimossi o deteriorati.
-
-Art. 12
-1
-Prima di emanare una disposizione ai sensi dell'articolo 11 si dovrà sen- Procedura
-tire il parere del proprietario del terreno e del comune. La disposizione va
-loro comunicata per iscritto.
-2 1)
-La sovrastanza comunale è tenuta ad avvertire il Governo di ogni
-provvedimento o omissione che implica una contravvenzione alla disposizione presa.
-3
-Si può revocare una restrizione di costruzione, se il comune ha approvato
-un piano regolatore o prescrizioni edilizie, che offrono sufficiente protezione agli oggetti in questione.
-Art. 13
-1
-Terreni di comuni e di altri enti di diritto pubblico, che hanno importanza Restrizione
-di
-storica o accolgono edifici o resti di essi notevoli dal punto di vista storico dell'alienazione
-terreni pubblici
-o complessi naturali interessanti, possono essere alienati solo col permesso del Governo. Se si impartisce questo permesso, lo si vincolerà a
-condizioni che garantiscano ad esempio il diritto d'accesso del pubblico,
-la conservazione immutata dell'oggetto da proteggere, il riacquisto da
-parte del comune o del Cantone.
+L'inventario può essere visionato presso il Servizio monumenti cantonale.
 2
-Restano riservate anche nei confronti dei comuni e di altri enti di diritto
-pubblico le disposizioni dell'articolo 11.
-Art. 14
-Disposizioni di restrizione del diritto di proprietà fondiaria vengono men- Menzione nel
-registro fondiario
-zionate nel registro fondiario in seguito a notifica del Governo.
+
 Art. 15
 1
-Il Governo sottopone tempestivamente alla protezione cantonale della Registro degli
-sotto
-natura e dei monumenti oggetti di particolare valore ai sensi dell'arti- oggetti
-protezione
-colo 1, prende le disposizioni necessarie alla loro conservazione conforme
-a questa ordinanza e li accoglie in un registro che può essere richiesto in
-visione da chiunque.
+Dopo la disposizione di provvedimenti di protezione cautelativi, Provvedimenti di
+l'autorità competente deve emanare entro tre mesi provvedimenti di protezione
+definitivi
+protezione definitivi ai sensi dell'articolo 26 della legge cantonale sulla
+protezione della natura e del paesaggio.
 2
-Questi oggetti possono essere segnalati sul luogo mediante un cartello o
-un'iscrizione.
+I provvedimenti di protezione cautelativi vengono meno se entro questo
+termine si rinuncia alla disposizione di provvedimenti di protezione
+definitivi.
 
-1) Cpv. 2 riveduto con DGC 29 nov. 1966; M 27 set. 1966, 371; PGC 1966, 384
+2.
 
-1.1.2011
+SCAVI ARCHEOLOGICI
+
+Art. 16
+1
+Il servizio specializzato può autorizzare scavi archeologici da parte di Scavi
+archeologici
+terzi se è garantita un'esecuzione appropriata.
+2
+L'impiego di metal detector da parte di terzi per cercare oggetti
+archeologici di cui si presume la presenza è soggetto all'autorizzazione del
+servizio specializzato.
+
+IV.
+
+Sussidi cantonali
+
+Art. 17
+1
+Le domande di sussidio vanno inoltrate al competente servizio Domande
+specializzato prima dell'inizio di eventuali lavori o provvedimenti,
+corredate della documentazione richiesta.
+2
+I lavori e i provvedimenti possono essere avviati solo dopo la decisione
+dell'autorità competente concernente i sussidi.
+3
+In casi urgenti l'autorità competente per la concessione dei sussidi può
+autorizzare l'inizio anticipato dei lavori. Questa autorizzazione non dà
+alcun diritto alla concessione di sussidi.
+Art. 18
+1
+Cambiamenti considerevoli a progetti per i quali sono già stati assegnati Cambiamenti
+sussidi, nonché modifiche che possono avere quale conseguenza un considerevoli
+adeguamento dei sussidi devono essere comunicati al servizio
+specializzato prima della messa in opera.
+2
+Per un adeguamento dell'assegnazione dei sussidi deve essere presentata
+una rispettiva domanda.
+
+1.7.2011
 
 5
 
 496.100
 
-Indennizzo
+Perenzione
 
-Diritto di
-espropriazione
+Esame della
+domanda
 
-Diritto di scavo
+Competenza
 
-Ordinanza sulla protezione della natura e del patrimonio culturale
+Calcolo dei
+sussidi
+1. Provvedimenti
+di protezione
+della natura e del
+paesaggio
 
-Art. 16
+Ordinanza cantonale sulla protezione della natura e del paesaggio
+
+Art. 19
+La concessione di sussidi decade se i lavori o i provvedimenti sono stati
+iniziati prima dell'assegnazione dei sussidi, oppure se dei cambiamenti
+considerevoli al progetto durante la realizzazione non sono stati
+previamente autorizzati dall'autorità competente.
+Art. 20
+I competenti servizi specializzati sottopongono le domande di sussidio che
+superano i 200 000 franchi alla Commissione cantonale per la protezione
+della natura e del paesaggio.
+Art. 21
 1
-Le disposizioni del Governo e dei comuni concernenti restrizioni di
-proprietà di diritto pubblico ai sensi dell'articolo 702 CC 1) non creano una
-pretesa di indennizzo. Ciò vale particolarmente per ogni divieto di deturpazione di paesaggi, luoghi e tratti di strada degni di protezione come pure
-di edifici e complessi notevoli storicamente o artisticamente.
-2 2)
-Maggiori restrizioni del diritto di proprietà fondiaria che in considerazione dell'articolo 9 capoverso 4 delle costituzione cantonale 3) non possono essere senz'altro imposte ai colpiti, soprattutto se esse concernono un
-singolo o un piccolo numero di proprietari del genere di oggetti in questione e se impediscono un'interessante possibilità di sfruttamento inerente
-alla natura e alla destinazione dell'oggetto, possono essere statuite solo
-contro indennizzo adeguato. Se l'indennizzo non può essere concordato in
-via pacifica, verrà stabilito a norma della legge sulle espropriazioni. 4)
-Art. 17
-Se non è ammissibile una restrizione del diritto di proprietà senza indennizzo ai sensi dell'articolo 16 capoverso 1 e non si raggiunge un accordo
-circa l'indennizzo, il Cantone ha il diritto d'espropriare. Il Governo può far
-valere questo diritto anche a favore e carico - interamente o parzialmente di società e fondazioni scientifiche o culturali oppure assicurarlo ai
-comuni e ad altri enti di diritto pubblico.
+I competenti servizi specializzati possono concedere sussidi fino a
+50 000 franchi per domanda.
 2
-Con l'espropriazione si possono anche costituire servitù a favore del
-pubblico.
+Sussidi fino a 300 000 franchi per domanda vengono concessi dal
+Dipartimento dell'educazione, cultura e protezione dell'ambiente.
+3
+La concessione di sussidi che superano questi importi rientra nella
+competenza del Governo.
+Art. 22
+1
+L'entità del sussidio cantonale, nonché i dettagli della concessione del
+sussidio vengono disciplinati con una decisione oppure nel quadro di un
+accordo di prestazioni.
+2
+Sono considerati costi computabili le spese direttamente collegate con le
+iniziative della protezione della natura e del paesaggio.
+Art. 23
+Il sussidio cantonale a un progetto di parco è limitato al massimo al 100
+percento del sussidio federale.
+2
+Un sussidio cantonale viene concesso solo se i comuni il cui territorio è
+incluso nel parco partecipano finanziariamente alle spese in misura
+adeguata.
+3
+L'ammontare del sussidio cantonale, nonché i dettagli della concessione
+dei sussidi vengono disciplinati nel quadro di un accordo di prestazioni
+con l'ente responsabile del parco.
+
+2. Parchi
+
 1
 
-Art. 18
-Il proprietario, nel cui fondo si scoprono o si ritengono molto probabili
-oggetti senza padrone di rilevante pregio scientifico per la loro rarità naturale o antichità, è tenuto a permettere gli scavi contro risarcimento dei
-danni causati alle cose e alle colture (art. 724 cpv. 2 CC 5)). In caso di
-controversia il Governo decide riguardo all'obbligo di tollerare lo scavo
-(art. 2 dell'ordinanza) e il giudice civile è competente a giudicare le pre-
+3. Provvedimenti
+di protezione del
+paesaggio
+a) spese per la
+conservazione
 
-1) RS 210
-2) Cpv.
-
-2 riveduto giusta l'art. 1 cifra 8 ordinanza del Gran Consiglio
-sull'adeguamento di atti legislativi del Gran Consiglio alla LTA, RC 1967, 358;
-per le fonti vedi la nota all'art. 10
-3) CSC 110.100
-4) CSC 803.100
-5) RS 210
+1
 
 6
 
-1.1.2011
+Art. 24
+I sussidi cantonali ai costi computabili per la conservazione, il ripristino
+e la cura di monumenti storici degni di protezione ammontano:
+a) al 15 percento per edifici pubblici;
+b) al 20 percento per edifici privati;
+c) fino al 35 percento per provvedimenti particolarmente onerosi,
+inclusi provvedimenti di protezione del sito caratteristico.
 
-Ordinanza sulla protezione della natura e del patrimonio culturale
+1.7.2011
+
+Ordinanza cantonale sulla protezione della natura e del paesaggio
 
 496.100
 
-tese di indennizzo. 1)La decisione delle pretese d'indennizzo si conforma
-alla legge sulle espropriazioni. 2)
-Art. 19
-3)Tutti gli scavi di oggetti naturali e antichità senza proprietario sono Vigilanza sugli
-sottoposti all'alta vigilanza del Governo, che designa gli organi di vigi- scavi
-lanza e ne precisa le competenze. I ritrovamenti e le scoperte di valore
-scientifico sono da notificare al competente organo di vigilanza, il quale
-prende i necessari provvedimenti provvisori per la salvaguardia e lo
-scavo, mette al sicuro l'oggetto e all'occorrenza propone al Governo
-l'emanazione di disposizioni definitive. Tali disposizioni possono
-concernere anche la protezione dei luoghi di scavo da ricoprimento e
-sovraedificazione nonché la protezione di opere edilizie dissotterate e di
-altri impianti inamovibili da demolizione, modifiche e rimozione.
 2
-Il Governo può autorizzare altre istituzioni scientifiche o persone singole, che offrono garanzia per scavi razionali e conservazione temporanea
-adeguata degli oggetti messi in luce, a fare o sorvegliare scavi.
-1
+I sussidi sono limitati a 300 000 franchi per oggetto. In casi straordinari
+il Governo può concedere sussidi più elevati.
+3
+Sono considerate computabili le spese che risultano direttamente dalla
+conservazione, dal ripristino o dalla cura di monumenti storici degni di
+protezione.
 
-Art. 20
-1 4)
-È obbligato alla notifica ai sensi dell'articolo 19 chi scopre o trova Obbligo di
-oggetti naturali o antichità senza padrone di rilevante valore scientifico, e notifica
-chi scavando nel terreno rintraccia residui di costruzioni umane o di attività umana di età preistoriche, dell'età antica e dell'alto medioevo, per
-esempio nei cosiddetti «strati» (strati di terreno contenenti ossa o ceramiche). Nel caso di lavori edilizi è obbligato alla notifica chi li fa eseguire
-quale committente, chi li eseguisce quale imprenditore o chi li dirige. Se
-queste persone non soddisfano al loro obbligo di notifica, questo compete
-al presidente del comune.
+Art. 25
+Il sussidio cantonale all'acquisto di edifici di importanza nazionale degni b) spese di
+di protezione ammonta al massimo al 20 percento del prezzo d'acquisto acquisto
+dell'oggetto secondo la stima ufficiale.
+Art. 26
+1
+Il sussidio cantonale alle spese di conservazione e ripristino di luoghi di c) luoghi di
+ritrovamenti archeologici ammonta al massimo al 35 percento delle spese ritrovamenti
+archeologici
+computabili.
 2
-All'obbligo di notifica si può soddisfare anche informando il presidente
-del comune, un'istituzione scientifica o persona competente ai sensi
-dell'articolo 19 capoverso 2.
-Art. 21
+I sussidi sono limitati a 300 000 franchi per oggetto. In casi straordinari
+il Governo può concedere sussidi più elevati.
+3
+Il sussidio cantonale all'acquisto di siti archeologici ammonta al
+massimo al 50 percento del valore del fondo secondo la stima ufficiale.
+Art. 27
 1
-Il diritto di disporre di oggetti naturali e antichità senza padrone di rile- Diritto di disporre
-e compenso
-vante valore scientifico compete al Cantone (art. 724 CC 5)).
-
-1) Ultima
-
-frase aggiunta giusta l'art. 1 cifra 8 ordinanza del Gran Consiglio
-sull'adeguamento di atti legislativi del Gran Consiglio alla LTA, RC 1967, 358;
-per le fonti vedi la nota all'art. 10
-2) CSC 803.100
-3) Testo giusta DGC 29 nov. 1966; M 27 set. 1966, 371; PGC 1966, 384
-4) Testo giusta DGC 29 nov. 1966; M 27 set. 1966, 371; PGC 1966, 384
-5) RS 210
-1.1.2011
+A progetti di ricerca vengono versati sussidi cantonali solo se dai risultati 4. Ricerca,
+può essere attesa un'utilità concreta per l'esecuzione della legislazione pubbliche
+relazioni
+cantonale sulla protezione della natura e del paesaggio. Sono computabili
+le spese per il lavoro sul terreno e le relative analisi.
+2
+I sussidi cantonali a progetti di ricerca e a provvedimenti per
+sensibilizzare l'opinione pubblica sull'importanza della protezione della
+natura e del paesaggio ammontano al massimo al 35 percento delle spese
+computabili.
+3
+I sussidi cantonali a progetti di ricerca dipendono di regola dalle
+possibilità finanziarie del richiedente, nonché dalle prestazioni dei comuni
+e di altri enti e istituzioni di diritto pubblico.
+Art. 28
+L'assegnazione di un sussidio per un oggetto viene di regola vincolata alle Condizioni e
+oneri
+seguenti condizioni e oneri:
+a) l'oggetto deve essere conservato in uno stato conforme allo scopo dei
+sussidi;
+b) le modifiche dello stato dell'oggetto richiedono l'approvazione del
+competente servizio specializzato;
+c) devono essere osservate le istruzioni del competente servizio
+specializzato;
+d) gli oggetti per i quali vengono versati sussidi superiori a
+25 000 franchi devono essere messi sotto protezione. La messa sotto
+1.7.2011
 
 7
 
 496.100
 
-Ordinanza sulla protezione della natura e del patrimonio culturale
-Il Governo decide circa l'attribuzione di proprietà a istituti scientifici,
-pubbliche raccolte, comuni o privati, che offrono garanzia di conservazione adeguata e di possibilità di studio (art. 147 legge d'introduzione al
-CC 1)). È vietata ogni alienazione di questi oggetti senza il consenso del
-Governo.
-3 2)
-Il Governo decide sul compenso conforme all'articolo 724 capoverso 3
-CC. 3) In caso di controversia decide il Tribunale amministrativo.
-2
+Ordinanza cantonale sulla protezione della natura e del paesaggio
+protezione deve essere menzionata nel registro fondiario quale
+restrizione della proprietà di diritto pubblico.
 
-Disposizioni
-penali
+Versamento
 
-Entrata in vigore
-
-Art. 22 4)
+Art. 29
 1
-Chiunque contravviene intenzionalmente alle norme di questa ordinanza,
-alle disposizioni emanate dai comuni per la protezione della natura e del
-patrimonio culturale e alle decisioni in applicazione delle stesse danneggiando, insudiciando o guastando paesaggi e luoghi o altri oggetti sotto
-protezione, è punito con la multa.
+Il sussidio cantonale viene versato soltanto dopo la verifica dei lavori.
 2
-Il Governo e l'autorità comunale competente hanno il potere di intimare
-decisioni, ad eccezione di decisioni penali, citando la comminatoria di
-pena dell'articolo 292 CP 5).
-Art. 23
-Questa ordinanza entra in vigore non appena approvata dal Gran Consiglio.
+In caso di progetti più importanti sono possibili acconti o versamenti
+rateali in base all'avanzamento del progetto.
+3
+Il versamento finale avviene dopo l'esame del conteggio finale e previa
+presentazione di una documentazione appropriata.
 
-1) Ora art. 111 cpv. 2 LICC, CSC 210.100
-2) Cpv.
+V.
 
-3 riveduto giusta l'art. 1 cifra 8 ordinanza del Gran Consiglio sull'adeguamento di atti legislativi del Gran Consiglio alla LTA, RC 1967, 360; per
-le fonti vedi la nota all'art. 10
-3) RS 210
-4) Testo giusta ordinanza sull'abrogazione e l'adeguamento di ordinanze del Gran
-Consiglio in relazione all'entrata in vigore del Codice di procedura penale e
-della legge cantonale d'applicazione articolo 2 numero 2, AGS 2010, FUC
-4804; entrato in vigore il 1° gennaio 2011
-5) RS 312.0
+Disposizioni penali
+
+Art. 30
+1
+Procedura di
+Le contravvenzioni alle disposizioni cantonali sulla protezione dei
+multa disciplinare funghi possono essere punite nella procedura di multa disciplinare
+1. Principio
+secondo la legge d'applicazione del Codice di diritto processuale penale
+svizzero (LACPP) del 16 giugno 2010 1).
+2
+L'ammontare delle multe è elencato nell'appendice 3.
+
+2. Organi
+competenti
+
+3. Rifiuto e
+denuncia
+
+4. Pagamento
+
+Art. 31
+Sono autorizzati a riscuotere multe disciplinari gli organi della polizia, del
+servizio forestale, della vigilanza sulla caccia e sulla pesca, delle guardie
+di confine, nonché i sorveglianti ausiliari per la protezione delle piante e
+dei funghi.
+Art. 32
+1
+Gli organi competenti sono tenuti a comunicare all'autore che egli può
+opporsi alla procedura di multa disciplinare.
+2
+Se l'autore si oppone alla procedura di multa disciplinare, si applica la
+procedura penale dinanzi alle autorità amministrative.
+Art. 33
+L'autore può pagare la multa immediatamente o entro trenta giorni.
+2
+In caso di pagamento immediato viene rilasciata una ricevuta.
+3
+Se l'autore non paga la multa immediatamente, gli viene concesso un
+periodo di riflessione di trenta giorni a partire dal momento della
+fatturazione. In caso di pagamento entro il termine, il modulo compilato
+della multa deve essere distrutto. In caso contrario va avviata la procedura
+penale dinanzi alle autorità amministrative.
+1
+
+1) CSC 350.100
 
 8
 
-1.1.2011
+1.7.2011
+
+Ordinanza cantonale sulla protezione della natura e del paesaggio
+
+496.100
+
+Art. 34
+I moduli per la procedura di multa disciplinare devono contenere almeno 5. Moduli
+le indicazioni secondo l'appendice 4.
+
+VI.
+
+Disposizioni finali
+
+Art. 35
+Con l'entrata in vigore della presente ordinanza sono abrogati i seguenti Abrogazione del
+diritto previgente
+atti normativi:
+a) disposizioni di attuazione dell'ordinanza sulla protezione della natura
+e del patrimonio culturale del 16 dicembre 1985 1);
+b) ordinanza sulla protezione dei funghi (Ordinanza protezione funghi,
+OPF) del 9 dicembre 1996 2);
+c) regolamento per i sorveglianti ausiliari al servizio della protezione
+delle piante e dei funghi del 7 luglio 1975 3);
+d) regolamento per il versamento di sussidi alle misure della protezione
+della natura e dei beni culturali del 19 febbraio 1991 4).
+Art. 36
+La presente ordinanza entra in vigore insieme alla legge cantonale sulla Entrata in vigore
+protezione della natura e del paesaggio 5).
+
+1) AGS 1985, 1587
+2) AGS 1996, 3786
+3) AGS 1975, 849
+4) AGS 1991, 2747
+5) 1° maggio 2011
+
+1.7.2011
+
+9
+
+496.100
+
+Ordinanza cantonale sulla protezione della natura e del paesaggio
+
+Appendice 1
+(art. 9)
+Siepi e boschetti campestri
+A) Misurare correttamente siepi e boschetti campestri
+Le siepi e i boschetti campestri sono costituiti dalla superficie boscata,
+incluso il limite del bosco. La superficie boscata viene determinata dalla
+linea che collega i centri dei tronchi delle piante esterne, dal centro dei
+polloni se si tratta di cespugli; il limite del cespuglio viene determinato
+dal perimetro della superficie boscata. Se la distanza tra le superfici
+boscate è inferiore ai 10 m, esse vengono considerate come un'unica
+superficie.
+La zona-cuscinetto ai sensi dell'articolo 14 capoverso 2 lettera d
+dell'ordinanza federale sulla protezione della natura e del paesaggio 1)
+viene determinata a partire dal perimetro del limite del bosco. Di regola
+essa è larga 5 m.
+
+B)
+
+Compensazione in natura
+
+In caso di compensazione di siepi e boschetti campestri bisogna prestare
+attenzione a una superficie sufficiente per il limite del bosco largo 2m.
+Le sostituzioni di siepi vanno effettuate con cespugli e singoli alberi
+indigeni e adeguati all'ubicazione. Vanno impiegate specie diverse di
+alberi e cespugli. La quota di cespugli con aculei deve corrispondere ad
+almeno il 20 percento dei boschetti.
+
+1) RS 451.1
+
+10
+
+1.7.2011
+
+Ordinanza cantonale sulla protezione della natura e del paesaggio
+
+496.100
+
+Appendice 2
+(art. 10)
+
+Elenco delle piante protette a livello cantonale
+Nome scientifico
+
+italiano
+
+Anthericum liliago
+Asplenium adulterinum
+Asplenium cuneifolium
+Campanula thyrsoides
+Cortusa matthiolii
+Cyclamen purpurascens Mill.
+Daphne Mezereum L.
+Draba ladina
+Eriophorum spp.
+Gentiana asclepiadea
+Gentiana prostrata
+Helleborus viridis
+Leontopodium alpinum
+Lomatogonium carinthiacum
+Lychnis flos-jovis
+Menyanthes trifoliata
+Pinguicula L.
+Primula Auricula L.
+Narcissus, specie bianche
+Pulsatilla montana Rchb.
+Ranunculus pygmaeus
+Saxifraga cernua
+Scilla bifolia
+Stipa, tutte le specie
+Swertia perennis
+Trientalis europea
+
+Lilioasfodelo maggiore
+Asplenio ibrido
+Asplenio del serpentino
+Campanula gialla
+Cortusa di Mattioli
+Ciclamino delle Alpi
+Dafne mezereo
+Draba ladina
+Eriofori, tutte le specie
+Genziana asclepiade
+Genziana a dieci punte
+Elleboro verde
+Stella alpina
+Genzianella di Carinzia
+Crotonella fior di Giove
+Trifoglio fibrino
+Erba-unta bianco-maculata
+Primula auricola
+Narcisi, specie bianche
+Anemone montana (violetto-rosso)
+Ranuncolo pigmeo
+Sassifraga incurvata
+Scilla silvestre
+Stipa
+Genzianella stellata
+Trientale europea
+
+Elenco degli animali protetti a livello cantonale
+Nome scientifico
+
+italiano
+
+Coenonympha tullia
+Erinaceidae
+Helix pomatia
+
+Coenonympha tullia
+Istrice
+Chiocciola
+
+1.7.2011
+
+11
+
+496.100
+
+Ordinanza cantonale sulla protezione della natura e del paesaggio
+
+Appendice 3
+(art. 30 cpv. 2)
+
+Elenco delle multe per infrazioni alle disposizioni
+sulla protezione dei funghi (art. 12)
+1.
+2.
+
+3.
+4.
+5.
+
+12
+
+fr.
+200.–
+
+Raccolta di funghi durante il periodo in cui vige il divieto
+Mancato rispetto della limitazione quantitativa/raccolta
+eccessiva di funghi:
+1/2 kg
+50.–
+1 kg
+100.–
+2 kg
+200.–
+3 kg
+300.–
+4 kg
+400.–
+5 kg
+500.–
+In caso di superamento della limitazione quantitativa di oltre 5 kg,
+gli organi responsabili avviano la procedura penale dinanzi alle
+autorità amministrative.
+Raccolta in gruppi di oltre 3 persone, ciascuno
+100.–
+Utilizzo di rastrelli, zappe e altri arnesi
+200.–
+Distruzione volontaria di funghi
+200.–
+
+1.7.2011
+
+Ordinanza cantonale sulla protezione della natura e del paesaggio
+
+496.100
+
+Appendice 4
+(art. 34)
+
+Requisiti minimi per i moduli
+MODULI DELLE MULTE
+I moduli delle multe devono contenere almeno le indicazioni seguenti:
+a) cognome, nome, data di nascita e domicilio dell'autore;
+b) tipo, ora e luogo dell'infrazione, nonché i relativi numeri dell'elenco
+delle multe;
+c) importo della multa;
+d) indicazione che in caso di mancato pagamento della multa entro 30
+giorni sarà avviata la procedura penale dinanzi alle autorità
+amministrative;
+e) termine di riflessione;
+f) data del rilascio del modulo della multa;
+g) firma dell'organo di vigilanza.
+
+1.7.2011
+
+13
