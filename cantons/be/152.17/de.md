@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.17"
 title: "Verordnung über die Klassifizierung, die Veröffentlichung und die Archivierung von Dokumenten zu Regierungsratsgeschäften"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/132561/de"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/132565/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23615"
 format: "pdf"
 ---
@@ -116,7 +116,7 @@ die Angaben über familiäre oder finanzielle Verhältnisse Einzelner enthalten,
 
 e
 
-die finanzielle Beiträge an Private betreffen, auf die kein Rechtsanspruch besteht,
+... [Aufgehoben am 2. 3. 2011]
 
 f
 
@@ -161,8 +161,7 @@ Antworten auf parlamentarische Vorstösse.
 
 a
 
-Ausgabenbeschlüsse, einschliesslich der Beschlüsse über direkte finanzielle Beiträge an Private,
-auf die ein Rechtsanspruch besteht,
+Ausgabenbeschlüsse, [Fassung vom 2. 3. 2011]
 
 b
 
@@ -197,12 +196,15 @@ Art. 8
 Befristung
 Die Zuweisung eines Beschlusses zu Kategorie A (Geheim) oder B (Vertraulich) kann befristet werden.
 3. Veröffentlichung und Akteneinsicht
-Art. 9
+Art. 9 [Fassung vom 2. 3. 2011]
 Grundsatz
-1 Beschlüsse des Regierungsrates und Vorträge der Kategorie C (Öffentlich) werden im Internet
+1 Beschlüsse des Regierungsrates der Kategorie C (Öffentlich) werden im Internet veröffentlicht.
+2 Vorträge zu Erlassen werden ebenfalls im Internet veröffentlicht.
+3 Die Direktionen und die Staatskanzlei entscheiden über den Zugang der Öffentlichkeit zu den übrigen
 
-veröffentlicht.
-2 Der Regierungsrat kann auf Antrag der zuständigen Direktion oder der Staatskanzlei bei
+Vorträgen. Im Auftrag der Direktionen kann die Staatskanzlei Vorträge der Kategorie C (Öffentlich) im
+Internet veröffentlichen.
+4 Der Regierungsrat kann auf Antrag der zuständigen Direktion oder der Staatskanzlei bei
 
 Regierungsratsbeschlüssen und Vorträgen der Kategorie B (Vertraulich) die Publikation anordnen, wenn
 a
@@ -231,10 +233,11 @@ machen, namentlich das Recht auf Sperrung, auf Auskunft sowie auf Berichtigung u
 Art. 11
 Zuständigkeiten
 1 Die Staatskanzlei ist für die Veröffentlichung im Internet zuständig.
-2 Die Direktionen sind verantwortlich für die Aufbereitung der Beschlüsse aus ihren jeweiligen
+2 Die Direktionen sind verantwortlich für die Aufbereitung der Beschlüsse und Vorträge aus ihren
 
-Zuständigkeitsbereichen für die Veröffentlichung im Internet, namentlich bei einer Veröffentlichung nach
-Artikel 9 Absatz 2. Sie stellen der Staatskanzlei die zu publizierende Fassung elektronisch zur Verfügung.
+jeweiligen Zuständigkeitsbereichen für die Veröffentlichung im Internet, namentlich bei einer
+Veröffentlichung nach Artikel 9 Absatz 4. Sie stellen der Staatskanzlei die zu publizierenden Fassungen
+elektronisch zur Verfügung. [Fassung vom 2. 3. 2011]
 Art. 12
 Vorbehalt der amtlichen Publikation
 Die amtliche Publikation bleibt vorbehalten, soweit sie vorgesehen ist.
@@ -243,12 +246,12 @@ Akteneinsicht
 1 Die Einsicht in Beschlüsse des Regierungsrates, die unter die Kategorien A (Geheim) und B
 
 (Vertraulich) fallen, und die dazugehörenden Vorträge richtet sich nach den Bestimmungen über die
+
 Akteneinsicht (Art. 27 ff. IG [BSG 107.1]).
 2 Über die Einsicht in Beschlüsse des Regierungsrates, die unter die Kategorie A (Geheim) fallen,
 
 entscheidet in Abweichung von Artikel 7 der Verordnung vom 26. Oktober 1994 über die Information der
 Bevölkerung (Informationsverordnung, IV [BSG 107.111]) die Vorsteherin oder der Vorsteher der
-
 zuständigen Direktion.
 4. Speicherung und Archivierung
 Art. 14
@@ -282,3 +285,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 16.12.2009 V
 BAG 10–7, in Kraft am 1. 6. 2010
+Änderungen
+2.3.2011 V
+BAG 11–27, in Kraft am 1. 5. 2011
