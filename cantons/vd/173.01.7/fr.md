@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.01.7"
 title: "RÈGLEMENT sur le port de la robe judiciaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/114488/fr"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/114495/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21057"
 format: "pdf"
 ---
 
-Adopté le 14.12.2004, entrée en vigueur le 01.02.2005 - Etat au 01.01.2011 (en vigueur)
+Adopté le 14.12.2004, entrée en vigueur le 01.02.2005 - Etat au 01.05.2011 (en vigueur)
 
 RÈGLEMENT
 sur le port de la robe judiciaire
@@ -69,11 +69,11 @@ les assesseurs de la Cour des assurances sociales ;
 les assesseurs et les greffiers des justices de paix ;
 les juges assesseurs et les experts du Tribunal des baux.
 
-Art. 4
+Art. 4 4
 1
 
-Les présidents, vice-présidents, juges, juges suppléants et collaborateurs judiciaires du Tribunal des mineurs portent un
-vêtement noir ou foncé lors des audiences de la chambre.
+Les présidents, vice-présidents, juges assesseurs et collaborateurs judiciaires du Tribunal des mineurs portent un vêtement
+noir ou foncé lors des audiences de jugement.
 Art. 5
 1
 
@@ -114,7 +114,7 @@ Tableau des modifications ( RPR )
 173.01.7
 
 en vigueur
-Etat au 01.01.2011
+Etat au 01.05.2011
 
 Règlement sur le port de la robe judiciaire (RPR)
 du 14.12.2004
@@ -191,11 +191,67 @@ Art.
 Alinéa(s)
 2
 
+173.01.7-04
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 
+(RA/FAO 10.05.2011)
+
+historique
+
+ev le 01.05.2011
+
+(RA/FAO 10.05.2011)
+
+bloc le 19.04.2011
+Art.
+4
+
+Alinéa(s)
+
+173.01.7-05
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 09.03.2012)
+
+historique
+
+ev le 01.04.2012
+
+(RA/FAO 09.03.2012)
+
+bloc le 21.02.2012
+Actes liés
+Art.
+2
+3
+5
+
+Alinéa(s)
+1
+1
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+
+historique
+historique
 historique
 
 Tableau des commentaires (RPR)
