@@ -4,8 +4,8 @@ sr: "414.131.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853"
 title: "Ordonnance du Conseil des EPF du 31 mai 1995 sur les taxes perçues dans le domaine des Écoles polytechniques fédérales (Ordonnance sur les taxes du domaine des EPF)"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20080801-fr-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20110501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20110501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ des Ecoles polytechniques fédérales
 414.131.7
 
 (Ordonnance sur les taxes du domaine des EPF)1
-du 31 mai 1995 (Etat le 1er août 2008)
+du 31 mai 1995 (Etat le 1er mai 2011)
 
 Le Conseil des Ecoles polytechniques fédérales,
-vu l’art. 34d de la loi du 4 octobre 1991 sur les EPF2,3
+vu l’art. 34d, al. 3, de la loi du 4 octobre 1991 sur les EPF2,3
 arrête:
 
 Section 1
@@ -35,13 +35,15 @@ Section 2
 
 Finance de cours et autres taxes d’utilisation
 
-Art. 2
+Art. 24
 
-Finance de cours pour les études sanctionnées par un diplôme
+Finance de cours pour la formation menant au bachelor ou au master
 
-1 Les étudiants versent une finance de cours à chaque semestre (annexe 1). Y sont
+1 Les étudiants versent une finance de cours pour chaque semestre du bachelor et du
 
-incluses les prestations nécessaires pour:
+master et, pour l’EPF de Lausanne (EPFL), du CMS (cours de mathématiques spéciales). Cela vaut également pour tout semestre entamé.
+2 La finance de cours couvre les prestations nécessaires pour:
+
 a.
 
 suivre les formations annoncées;
@@ -54,14 +56,6 @@ c.
 
 participer aux examens.
 
-2 Pour le semestre de diplôme, les étudiants versent 50 pour cent de la finance de
-
-cours si le semestre de diplôme est terminé durant la première moitié du semestre.
-3 Les étudiants en congé, les étudiants hôtes ainsi que les auditeurs versent une
-
-finance de cours pour chaque heure de cours hebdomadaire suivie pendant un
-semestre, le montant ne pouvant excéder la finance de cours applicable aux étudiants
-(annexe 1).
 RO 1995 3853
 1
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 avril 2008, en vigueur
@@ -69,8 +63,11 @@ depuis le 1er août 2008 (RO 2008 2263).
 2
 RS 414.110
 3
-Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 avril 2008, en vigueur
-depuis le 1er août 2008 (RO 2008 2263).
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur
+depuis le 1er mai 2011 (RO 2011 1201).
+4
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur
+depuis le 1er mai 2011 (RO 2011 1201).
 
 1
 
@@ -78,38 +75,58 @@ depuis le 1er août 2008 (RO 2008 2263).
 
 Haute école
 
+3 Les étudiants en congé, les étudiants hôtes ainsi que les auditeurs versent une
+
+finance de cours pour chaque heure de cours hebdomadaire suivie pendant un
+semestre, le montant ne pouvant excéder la finance de cours applicable aux étudiants.
 4 Les étudiants d’autres hautes écoles inscrits dans le cadre des programmes «mobi-
 
 lité» sont exemptés du paiement de la finance de cours pour deux semestres au plus.
-Art. 3
+5 Les directions des écoles exonèrent du paiement de la finance de cours les étu-
 
-Finance de cours pour les formations spéciales de l’EPFZ
-
-1 Les étudiants de la Section de formation pour maîtres de gymnastique et de sport
-
-de l’EPF de Zurich (EPFZ) versent:
+diants d’autres hautes écoles universitaires suisses lorsqu’ils:
 a.
 
-pour un cycle de base, une finance de cours identique à celle des étudiants
-des autres sections;
+sont soumis à une finance de cours régulière dans leur université; et
 
 b.
 
-pour un cycle spécialisé, la moitié de la finance de cours;
+suivent des cours dans l’une des EPF dans le cadre d’une collaboration institutionnelle.
 
-c.
+6 Pour
 
-pour un cycle complémentaire, la moitié de la finance de cours lors de la
-première inscription et l’autre moitié avant de se présenter à l’examen.
+les formations dispensées en partenariat avec d’autres hautes écoles, les
+partenaires déterminent à quelle école la finance de cours doit être versée. S’il s’agit
+d’une EPF, la finance de cours est réglée par l’al. 1.
 
-2 Les personnes suivant pendant ou après leurs études une formation complémen-
+7 Les étudiants immatriculés aussi bien dans une filière de bachelor que dans la
 
-taire en vue de l’obtention du certificat didactique de l’EPFZ versent la moitié de la
-finance de cours lors de la première inscription au cycle d’études Formation didactique; l’autre moitié sera perçue avant qu’elles se présentent à l’examen.
-3 Les personnes suivant des branches didactiques figurant parmi les branches secon-
+filière de master consécutive ne versent qu’une finance de cours.
+8 Pour le travail de master, la finance de cours selon l’al. 1 doit être versée au cours
 
-daires dans le plan d’études et voulant ensuite obtenir le certificat didactique de
-l’EPFZ versent une finance de cours entière avant de se présenter à l’examen.
+du semestre où l’étudiant a consacré le plus de temps à ce travail.
+9 Le montant de la finance de cours est réglé à l’annexe, ch. 1.
+
+Art. 35
+
+Finance de cours pour les formations didactiques de l’EPFZ
+
+Les personnes qui, durant ou après leurs études, terminent une formation didactique
+complémentaire à l’EPF de Zurich, versent:
+a.
+
+pour la formation complète en vue de l’obtention du titre de «Master of
+Advanced Studies in Secondary and Higher Education» (MAS SHE) ou du
+diplôme d’enseignement, une finance de cours qui correspond à la finance
+de cours semestrielle visée à l’art. 2, al. 1 (finance de cours semestrielle
+complète);
+
+b.
+
+pour la formation complète en vue de l’obtention du certificat didactique, la
+moitié de la finance de cours semestrielle visée à l’art. 2, al. 1 (demi-finance
+de cours semestrielle).
+
 Art. 4
 
 Taxe pour travaux autonomes des étudiants hôtes et des auditeurs
@@ -118,58 +135,86 @@ Taxe pour travaux autonomes des étudiants hôtes et des auditeurs
 
 ils utilisent l’infrastructure de l’école, doivent acquitter une taxe dont le montant est
 fixé et perçue par les directions des écoles.
-2 Sont considérés comme des travaux autonomes les travaux qui ne sont ni des tra-
 
-vaux de semestre, ni des travaux de diplôme, ni des thèses de doctorat.
-Art. 5
-
-Taxe de doctorat
-
-Les candidats au doctorat versent une taxe forfaitaire payable avant l’inscription à
-l’examen oral.
-Art. 6
-
-Finance de cours et autres taxes pour les enseignements
-de postformation
-
-1 Les personnes suivant des cycles postgrades versent pour l’ensemble du cycle une
-
-finance de cours correspondant au double de la finance de cours semestrielle pour
-les études de diplôme.
-2 Les personnes participant à des cours postgrades versent pour l’ensemble du cours
-
-une finance de cours égale à la finance de cours semestrielle pour les études de
-diplôme.
-3 Pour les personnes ne suivant qu’une partie d’un cycle postgrade ou d’un cours
-
-postgrade, une taxe d’auditeur est perçue.
+5
 
 2
+
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur
+depuis le 1er mai 2011 (RO 2011 1201).
 
 Taxes du domaine des EPF
 
 414.131.7
 
-4 Suivant le cycle postgrade ou le cours postgrade qu’ils suivent, les participants ver-
+2 Ne sont pas considérés comme des travaux autonomes les travaux de semestre, les
 
-sent, en outre, une contribution aux frais destinée à couvrir le surcroît de dépenses
-lié notamment au matériel d’enseignement, aux excursions et au personnel supplémentaire. Pour les personnes ne suivant qu’une partie du cycle postgrade ou du
-cours postgrade une contribution est perçue au prorata des frais.
-5 Les directions des établissements fixent et perçoivent, pour la participation aux
+travaux de bachelor et de master et les thèses de doctorat. 6
+Art. 57
 
-cours de perfectionnement, des taxes permettant de couvrir les dépenses occasionnées. Ces taxes se composent de la taxe de cours ainsi que d’une contribution aux
-frais des intervenants et aux frais de restauration des participants.
-6 Les directions des établissements fixent de cas en cas le montant de la contribution
+Taxe de doctorat
 
-aux frais au sens de l’al. 4.
+1 Les candidats au doctorat versent une taxe forfaitaire unique.
+2 Le montant de la taxe est réglé dans l’annexe.
+3 La taxe est payable au moment de l’inscription à l’examen de doctorat.
+
+Art. 68
+
+Taxes de participation et autres taxes pour la formation continue et
+la formation approfondie universitaires
+
+1 Les personnes qui suivent des programmes de formation continue universitaire de
+
+types «Master of Advanced Studies» (MAS), «Master of Business Administration»
+(MBA) ou «Executive Master» (EM) versent pour l’ensemble du programme une
+finance de cours correspondant au double de la finance de cours semestrielle visée à
+l’art. 2, al. 1.
+2 Les
+
+personnes qui suivent des programmes de formation continue en vue de
+l’obtention d’un certificat ou d’un diplôme «Certificate of Advanced Studies»
+(CAS) ou «Diploma of Advanced Studies» (DAS) versent pour l’ensemble du
+programme une finance de cours correspondant à la finance de cours semestrielle
+visée à l’art. 2, al. 1.
+
+3 Pour les programmes de formation continue, les participants versent, en outre, une
+
+contribution aux frais correspondant au prix du marché; cette contribution est destinée à couvrir les dépenses supplémentaires telles que celles liées au personnel enseignant supplémentaire, à l’infrastructure particulière, au matériel d’enseignement,
+aux frais de laboratoires et aux frais administratifs. Les montants de ces contributions sont fixés par les directions des écoles au cas par cas.
+4 Les directions des établissements fixent et perçoivent, pour la participation à des
+
+formations non certifiantes et l’utilisation des offres de «Distance Education», des
+taxes correspondant au prix du marché.
+5 Lorsque le retrait d’une inscription à un programme de formation continue ou une
+
+formation non certifiante n’est pas annoncé dans les délais ou qu’une personne
+interrompt sa formation, les taxes sont perçues intégralement ou partiellement. Les
+directions des établissements fixent les modalités.
+
+6
+7
+8
+
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur
+depuis le 1er mai 2011 (RO 2011 1201).
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur
+depuis le 1er mai 2011 (RO 2011 1201).
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur
+depuis le 1er mai 2011 (RO 2011 1201).
+
+3
+
+414.131.7
 Art. 7
+
+Haute école
 
 Taxes d’utilisation des installations spéciales
 
 Pour l’utilisation des installations spéciales, telles que les bibliothèques, les centres
 de calcul, les centres de langues et les locaux disponibles, les directions des établissements peuvent fixer et percevoir des taxes dans la mesure où l’utilisation de cette
 infrastructure n’est pas couverte par d’autres taxes.
-Art. 84
+Art. 89
 
 Exemption de la finance de cours et d’autres taxes d’utilisation
 
@@ -180,18 +225,20 @@ Art. 9
 
 Exonération de la finance de cours
 
-Les agents du domaine des EPF participant à des enseignements de postformation
-sont exonérés de la finance de cours lorsque la postformation suivie a été approuvée
-par leurs supérieurs.
+1 Les agents du domaine des EPF participant à des enseignements de formation
+
+continue sont exonérés de la finance de cours lorsque la formation continue suivie a
+été approuvée par leurs supérieurs. 10
+2 Les agents du domaine des EPF qui s’inscrivent comme auditeurs sont exonérés de
+
+la finance de cours. 11
 
 Section 3
 
 Taxes administratives
 
-Art. 10
-1 Des taxes administratives (annexe 1) doivent être versées pour:
-
-4
+Art. 1012
+1 Des taxes administratives doivent être versées pour:
 
 a.
 
@@ -203,52 +250,63 @@ les examens d’admission des étudiants et des candidats au doctorat;
 
 c.
 
-un changement de section;
+un changement de filière;
 
 d.
 
 le non-respect d’un délai prescrit;
 
-Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 avril 2008, en vigueur
-depuis le 1er août 2008 (RO 2008 2263).
-
-3
-
-414.131.7
-
-Haute école
-
 e.
-
-le remplacement, en cas de perte, de la carte de légitimation, de la carte
-d’étudiant, du questionnaire d’inscription et de la fiche personnelle;
-
-f.
 
 la réadmission après une exmatriculation;
 
+f.
+
+la contribution au Fonds de bourses;
+
 g.
 
-le non-respect des délais en cas de retrait d’inscription après l’admission à
-un cycle postgrade;
+le traitement d’une demande de nouvelle appréciation d’une décision.
 
-h.
+2 Le montant des taxes administratives est réglé à l’annexe, ch. 2.
+3 Les directions des écoles peuvent fixer d’autres taxes pour:
 
-l’assurance-accidents;
+9
+10
+11
+12
 
-i.
+4
 
-la contribution au Fonds de bourses.
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 avril 2008, en vigueur
+depuis le 1er août 2008 (RO 2008 2263).
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur
+depuis le 1er mai 2011 (RO 2011 1201).
+Introduit par le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le
+1er mai 2011 (RO 2011 1201).
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur
+depuis le 1er mai 2011 (RO 2011 1201).
 
-2 Les directions des établissements peuvent fixer d’autres taxes pour:
+Taxes du domaine des EPF
+
+414.131.7
 
 a.
 
-des opérations administratives simples sans frais particuliers (taxe de chancellerie);
+des tâches administratives simples sans frais particuliers (taxe de chancellerie);
 
 b.
 
-des rappels de paiement.
+le remplacement de la carte de légitimation ou d’autres documents, en cas de
+perte;
+
+c.
+
+des rappels de paiement;
+
+d.
+
+des primes pour l’assurance-accidents facultative.
 
 Section 4
 
@@ -285,27 +343,29 @@ Art. 13
 
 Nature et calcul de la taxe
 
-1 Les directions des établissements fixent la nature et le montant des taxes en tenant
+1 Les directions des établissements fixent la nature et le montant des taxes. Elles
 
-compte du principe de la couverture des frais.
+tiennent compte du principe de la couverture des frais et du principe de l’équivalence. 13
 2 Le barème établi tient compte de l’ampleur et de la difficulté de la prestation.
 
-4
+13
 
-Taxes du domaine des EPF
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur
+depuis le 1er mai 2011 (RO 2011 1201).
+
+5
 
 414.131.7
 
+Haute école
+
 3 Le calcul des coûts tient en particulier compte des éléments suivants:
 
-a.
-
-coût du travail du personnel rémunéré par la Confédération, cotisations
-d’assurances sociales comprises;
-
+a. 14 les coûts du travail du personnel engagé, cotisations d’assurances sociales
+comprises;
 b.
 
-coût du travail du personnel supplémentaire engagé pour fournir la prestation demandée, cotisations d’assurances sociales comprises;
+… 15
 
 c.
 
@@ -342,21 +402,19 @@ Art. 15
 Débours
 
 Les débours sont comptés en sus des taxes. Sont réputés débours les coûts supplémentaires liés à une prestation, notamment:
-
-5
-
-a.
-
-les honoraires au sens de l’ordonnance du 1er octobre 1973 sur les indemnités versées aux membres des commissions, aux experts et aux personnes
-chargées d’assumer un autre mandat5;
-
+a. 16 les honoraires d’experts et de mandataires;
 b.
 
 les frais occasionnés par l’administration de la preuve, les expertises scientifiques, les examens spéciaux ou la constitution d’une documentation;
 
-c.
+c. 17 les frais de port, de téléphone, de télécopieur et autres moyens de transmission;
 
-les frais de port, de téléphone, de télégramme, de télex et de télécopieur;
+14
+15
+16
+17
+
+6
 
 d.
 
@@ -367,19 +425,23 @@ e.
 les frais afférents aux travaux que les établissements confient à des tiers en
 vue de l’exécution de la prestation;
 
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur
+depuis le 1er mai 2011 (RO 2011 1201).
+Abrogée par le ch. I de l’O du Conseil des EPF du 3 mars 2011, avec effet au
+1er mai 2011 (RO 2011 1201).
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur
+depuis le 1er mai 2011 (RO 2011 1201).
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur
+depuis le 1er mai 2011 (RO 2011 1201).
+
+Taxes du domaine des EPF
+
+414.131.7
+
 f.
 
 les frais d’acquisition ou de location d’outils ou de machines spéciales
 nécessaires à l’exécution de la prestation;
-
-[RO 1973 1559, 1989 50, 1996 518 art. 72 ch. 2. RO 1996 1651 art. 21 let. b].
-Voir actuellement l’O du 3 juin 1996 sur les commissions (RS 172.31).
-
-5
-
-414.131.7
-
-Haute école
 
 g.
 
@@ -422,56 +484,13 @@ Art. 17
 Avance
 
 Les directions des établissements peuvent exiger une avance de l’assujetti.
-Art. 18
+Art. 18 à 2018
 
-Echéance
+Section 519
 
-1 La taxe est échue dès notification de la facture à l’assujetti.
-2 Le délai de paiement est de 30 jours à compter de la date de la notification.
+…
 
-Art. 19
-
-Décision concernant la taxe et voies de droit
-
-1 Si la taxe n’est pas payée dans le délai imparti, la direction de l’établissement rend
-
-une décision.
-2 La procédure de recours est régie par les dispositions générales de la procédure
-
-administrative fédérale.6
-Art. 20
-
-Prescription
-
-1 L’obligation de payer les taxes se prescrit par cinq ans après la date d’échéance.
-2 La prescription est interrompue par tout acte administratif faisant valoir la créance
-
-auprès de l’assujetti.
-
-6
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 avril 2008, en vigueur
-depuis le 1er août 2008 (RO 2008 2263).
-
-Taxes du domaine des EPF
-
-414.131.7
-
-Section 5
-Cotisations pour prestations de service fournies par des organisations
-regroupant des personnes relevant des écoles
-Art. 21
-
-Compétence
-
-Le Conseil des EPF décide de la nature et du montant des cotisations, sur proposition des directions des établissements.
-Art. 22
-
-Montant des cotisations
-
-Le montant des cotisations est fixé dans l’annexe 2.
+Art. 21 et 22
 
 Section 6
 
@@ -486,13 +505,25 @@ Compétence et dispositions applicables
 pour leur domaine.
 2 Sous réserve des dérogations suivantes, l’ordonnance du 20 mai 1992 concernant
 
-l’attribution de places de stationnement dans l’administration fédérale7 (ordonnance)
-est applicable.
+l’attribution de places de stationnement dans l’administration fédérale20 (ordonnance) est applicable.
+18
+19
+
+Abrogés par le ch. I de l’O du Conseil des EPF du 3 mars 2011, avec effet au
+1er mai 2011 (RO 2011 1201).
+Abrogée par le ch. I de l’O du Conseil des EPF du 3 mars 2011, avec effet au
+1er mai 2011 (RO 2011 1201).
+
+7
+
+414.131.7
 Art. 24
+
+Haute école
 
 Critères d’attribution
 
-1 Les critères d’attribution prévus à l’art. 3 de l’ordonnance8 s’appliquent par analo-
+1 Les critères d’attribution prévus à l’art. 3 de l’ordonnance21 s’appliquent par analo-
 
 gie. L’art. 3, al. 3, let. a, s’applique aussi aux personnes handicapées relevant des
 établissements qui n’y sont pas liées par des rapports de service, notamment aux
@@ -512,21 +543,7 @@ Dérogations au barème des taxes
 1 Les établissements peuvent, dans des cas dûment justifiés, et compte tenu notam-
 
 ment des conditions locales, des circonstances particulières et de la configuration
-des bâtiments, déroger au barème mentionné à l’art. 5, al. 2, de l’ordonnance9.
-7
-8
-9
-
-RS 172.058.41
-RS 172.058.41
-RS 172.058.41
-
-7
-
-414.131.7
-
-Haute école
-
+des bâtiments, déroger au barème mentionné à l’art. 5, al. 2, de l’ordonnance22.
 2 Les critères déterminants à cet égard sont notamment les suivants:
 
 a.
@@ -543,7 +560,46 @@ lieu de travail ou d’études à un autre.
 
 en location contre paiement des taxes.
 
-Section 7
+Section 723
+
+Echéance, décision concernant la taxe et prescription
+
+Art. 25a
+1 La taxe est échue dès notification de la facture à l’assujetti.
+2 Le délai de paiement est de 30 jours à compter de la date de la notification.
+
+Art. 25b
+1 En cas de litige concernant la facture, la direction de l’institution compétente rend
+
+une décision. Cette décision peut inclure, en surplus, un dédommagement pour les
+frais occasionnés (taxes d’administration).
+20
+21
+22
+23
+
+8
+
+RS 172.058.41
+RS 172.058.41
+RS 172.058.41
+Introduite par le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le
+1er mai 2011 (RO 2011 1201).
+
+Taxes du domaine des EPF
+
+414.131.7
+
+2 La procédure de recours est régie par les dispositions générales de la procédure
+
+administrative fédérale.
+Art. 25c
+1 L’obligation de payer les taxes se prescrit par cinq ans après la date d’échéance.
+2 La prescription est interrompue par tout acte administratif faisant valoir la créance
+
+auprès de l’assujetti.
+
+Section 824
 
 Dispositions finales
 
@@ -560,129 +616,30 @@ Sont abrogées:
 a.
 
 l’ordonnance du 12 septembre 1984 sur les taxes d’inscription des auditeurs
-et des autres utilisateurs des Ecoles polytechniques fédérales10;
+et des autres utilisateurs des Ecoles polytechniques fédérales25;
 
 b.
 
 l’ordonnance transitoire du 31 mars 1993 sur la taxe d’inscription aux Ecoles
-polytechniques fédérales11.
+polytechniques fédérales26.
 
-Art. 28
-
-Disposition transitoire
-
-Les étudiants et les candidats au doctorat qui commencent leurs études au semestre
-d’hiver 1995/96 doivent payer une taxe d’inscription au sens de la présente ordonnance. La taxe d’admission valable jusque-là est caduque.
+Art. 2827
 Art. 29
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1995.
 
-10
-11
+24
+25
+26
+27
 
-8
-
+Anciennement Section 7.
 [RO 1986 734]
 [RO 1993 1443]
-
-414.131.7
-
-Taxes du domaine des EPF
-
-Annexe 112
-(art. 2, al. 1 et 3, 10, al. 1)
-
-Taxes d’utilisation et d’administration
-EPF Zurich EPF Lausanne
-(en francs)
-(en francs)
-
-1. Finance de cours
-a. finances de cours par semestre
-Etudiants suivant des études sanctionnées par un diplôme
-(semestre de diplôme compris)
-
-580
-
-580
-
-Etudiants du semestre de diplôme, si ce dernier se termine
-durant la première moitié du semestre
-
-290
-
-–
-
-Etudiants en congé suivant des matières séparées
-– heure de cours hebdomadaire par semestre
-
-30
-
-30
-
-Etudiants de la filière d’étude pour maîtres de gymnastique
-et de sport
-– études de base
-– études spécialisées
-
-580
-290
-
-–
-–
-
-Etudiants hôtes et auditeurs
-– heure de cours hebdomadaire par semestre
-(580 fr. au maximum par semestre)
-
-30
-
-30
-
-Candidats au doctorat
-(avant l’inscription à l’examen oral)
-
-1200
-
-1200
-
-Certificats didactiques et études complémentaires
-– lors de la première inscription
-– avant la présentation aux examens
-
-290
-290
-
-–
-–
-
-b. finances de cours uniques
-
-Cycle postgrade
-(payable pour moitié au 1er semestre et pour moitié au
-2e semestre)
-– finance de cours
-– contribution aux frais
-
-1160
-1160
-variable selon le cycle
-
-Cours postgrade
-(payable au 1er semestre)
-– finance de cours
-– contribution aux frais
-
-580
-580
-variable selon le cours
-
-12
-
-Mise à jour selon le ch. I de l’O du Conseil des EPF du 12 mai 2004, en vigueur depuis le
-1er sept. 2004 (RO 2004 3423).
+Abrogé par le ch. I de l’O du Conseil des EPF du 3 mars 2011, avec effet au
+1er mai 2011 (RO 2011 1201).
 
 9
 
@@ -690,166 +647,205 @@ Mise à jour selon le ch. I de l’O du Conseil des EPF du 12 mai 2004, en vigue
 
 Haute école
 
-EPF Zurich EPF Lausanne
-(en francs)
-(en francs)
+Annexe 28
+(art. 2, al. 9, 10, al. 2)
 
-2. Autres taxes d’utilisation et d’administration
-a. Taxes par semestre
-– assurance-accidents
+Finance de cours et autres taxes d’utilisation et d’administration
+EPFZ
+EPFL
+(en francs) (en francs)
 
-Prime selon les tarifs
-prévus par la police
-d’assurance
+1.
 
-– assurance-accidents pour auditeurs participant à des stages
-pratiques et à des excursions
+Finance de cours
 
-Prime selon les tarifs
-prévus par la police
-d’assurance
+1.1
 
-– contribution au Fonds de bourses des étudiants, étudiants
-en congé, candidats au doctorat, étudiants postgrades
+Finances de cours par semestre
+
+1.1.1
+
+Etudiants en formation de bachelor ou de master
+
+580
+
+580
+
+1.1.2
+
+Etudiants en congé suivant des matières séparées,
+étudiants hôtes et auditeurs
+– par heure de cours hebdomadaire par semestre
+(EPFZ) ou par unité de crédit ECTS (EPFL)
+(au maximum 580 francs par semestre)
+
+50
+
+50
+
+1200
+
+1200
+
+1160
+
+1160
+
+580
+
+580
 
 7
 
-–
+9
 
-b. Taxes uniques
-Taxes d’inscription pour le traitement de demandes (ces
-taxes sont payables lors de l’inscription)
+50
+150
+150
+
+50
+150
+150
+
+50
+
+50
+
+1.2
+
+Finance de cours unique
+
+1.2.1
+
+Candidats au doctorat (avant l’examen de doctorat)
+
+1.2.2
+
+Programme de formation continue universitaire:
+MAS, MBA, EM
+– finance de cours (payable pour moitié au 1er semestre
+et pour moitié au 2e semestre)
+– contribution aux frais variable selon le programme
+
+1.2.3
+
+Programme de formation continue: CAS ou DAS
+– finance de cours (payable au 1er semestre)
+– contribution aux frais variable selon le programme
+
+2.
+
+Autres taxes d’utilisation et d’administration
+
+2.1
+
+Taxes par semestre
+contribution au Fonds de bourses des étudiants,
+étudiants en congé, candidats au doctorat
+
+2.2
+
+Taxes uniques
+
+2.2.1
+
+Taxes d’inscription pour le traitement de demandes
+(ces taxes sont payables lors de l’inscription)
 – étudiants avec certificat suisse
 – étudiants avec certificat étranger
 – étudiants hôtes
-– candidats au doctorat (diplômés d’une université suisse)
-– candidats au doctorat (diplômés d’une université
-étrangère)
+– candidats au doctorat
+(diplômés d’une université suisse)
 
-50
-110
-50
-50
-
-50
-110
-110
-–
-
-110
-
-–
-
-Taxes d’examen
-(ces taxes sont payables avant l’examen)
-Etudiants
-– examen d’admission complet
-– examen d’admission réduit, trois branches ou plus
-– examen d’admission réduit, deux branches ou moins
-
-380
-250
-80
-
-380
-250
-80
-
-Candidats au doctorat
-– examen d’admission correspondant à un examen final de
-diplôme
-– examen d’admission réduit
-
-380
-80
-
-–
-–
-
-20
-
-–
-
-50
-20
-
-50
-20
-
-10
-50
-
-10
-50
-
-200
-
-200
-
-Autres taxes
-– changement de section
-(sauf pour passer à la Section des sciences de la gestion et
-de la production de l’EPFZ)
-– non-respect d’un délai prescrit
-– remplacement d’une carte de légitimation
-– remplacement d’une carte d’étudiant, d’un questionnaire
-d’inscription, d’une fiche personnelle
-– réadmission après une exmatriculation
-– non-respect des délais en cas de retrait d’inscription après
-admission à un cycle postgrade
+28
 
 10
 
-414.131.7
+Anciennement annexe 1. Nouvelle teneur selon le ch. II al. 1 de l’O du Conseil des EPF
+du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
 
 Taxes du domaine des EPF
 
-Annexe 213
-(art. 22)
+414.131.7
 
-Cotisations pour prestations de service fournies
-par des organisations regroupant des personnes
-relevant de l’EPF Zurich
-1. Cotisations obligatoires par semestre (en francs)
-Akademischer Sportverband Zürich (ASVZ)
-– étudiants et étudiants en congé
-– candidats au doctorat et étudiants postgrades
+EPFZ
+EPFL
+(en francs) (en francs)
 
-25
-25
+2.2.2
 
-Verband der Studierenden an der ETH (VSETH)
-(prestations générales)
-– étudiants et étudiants en congé
+2.2.3
+2.2.4
 
-32
+– candidats au doctorat
+(diplômés d’une université étrangère)
+– surtaxe pour non-respect du délai d’inscription
+en 1re année (dans la mesure où la demande peut
+encore être traitée)
 
-2. Cotisations volontaires (en francs)
-Membres du VSETH
-– étudiants et étudiants en congé
-– candidats au doctorat, auditeurs, étudiants postgrades
+150
 
-10
-35
+150
 
-Cotisations membres SOS-eth
+200
 
-5
+150
 
-Fonds de solidarité avec les étudiants étrangers
+Examen d’admission (ces taxes sont payables avant
+l’examen)
+– examen d’admission complet
+– examen d’admission réduit
+– examen uniquement des connaissances de l’allemand
 
-5
+800
+550
+250
 
-13
+800
+550
+–
 
-Nouvelle teneur selon le ch. I de l’O du CEPF du 1er juillet 2004 (RO 2004 3557).
-Mise à jour selon le ch. I de l’O du CEPF du 23 mai 2006, en vigueur depuis le
-23 oct. 2006 (RO 2006 2939).
+Candidats au doctorat
+– examen d’admission
+
+120
+
+–
+
+50
+50
+50
+
+–
+50
+50
+
+50
+–
+
+–
+100
+
+Autres taxes
+– changement de filière
+– non-respect d’un délai prescrit
+– réadmission après une exmatriculation
+– demande de reconnaissance de crédits acquis, en vue
+d’une libération du contrôle des connaissances
+– traitement d’une demande de nouvelle appréciation
+d’une décision
 
 11
 
 414.131.7
 
+Haute école
+
+Annexe 229
+
+29
+
 12
 
-Haute école
+Abrogée par le ch. II al. 2 de l’O du Conseil des EPF du 3 mars 2011, avec effet au
+1er mai 2011 (RO 2011 1201).
