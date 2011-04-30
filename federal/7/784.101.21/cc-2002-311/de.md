@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20110101-de-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20110501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20110501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. Januar 2011)
+vom 14. Juni 2002 (Stand am 1. Mai 2011)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
 (FMG)
 und auf die Artikel 3 Absätze 1 und 2, 7 Absatz 4, 9 Absatz 4, 11 Absatz 3, 20a, 21
-Absatz 4bis und 31 Absatz 1 der Verordnung vom 14. Juni 20022 über Fernmeldeanlagen (FAV),3 4
+Absatz 4bis und 31 Absatz 1 der Verordnung vom 14. Juni 20022 über Fernmeldeanlagen (FAV),3, 4
 verordnet:
 Art. 1
 
@@ -282,8 +282,9 @@ Art. 515
 
 Identifikation der Anlagenklassen
 
-Für die Identifikation der Anlagenklasse (Art. 21 Abs. 1 Bst. d FAV) wird folgende
-Darstellung benutzt:
+1 Für die Identifikation der Anlagenklasse (Art. 21 Abs. 1 Bst. d FAV) wird folgen-
+
+de Darstellung benutzt:
 Geräte-/Anlagenkategorie
 
 Identifikation
@@ -292,9 +293,27 @@ Funkanlagen, deren Betreiben verboten ist oder einer
 Einschränkung, Konzession oder Bewilligung
 unterliegt:
 Andere Anlagen:
-Art. 6
 
 Keine
+
+2 Die Identifikationsnummer muss das Konformitätskennzeichen begleiten und die
+
+gleiche Höhe aufweisen.16
+
+15
+16
+
+4
+
+Fassung gemäss Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1907).
+Eingefügt durch Ziff. I der V des BAKOM vom 7. April 2011, in Kraft seit 1. Mai 2011
+(AS 2011 1391).
+
+Fernmeldeanlagen. V des BAKOM
+
+Art. 6
+
+784.101.21
 
 Abgabe von Fernmeldeanlagen
 
@@ -302,21 +321,10 @@ Abgabe von Fernmeldeanlagen
 
 gegen Quittung an militärische Stellen, Zivilschutzorganisationen oder andere in
 ausserordentlichen Lagen handelnde Organisationen (Art. 31 Abs. 5 FMG) abgegeben werden.
-
-15
-
-4
-
-Fassung gemäss Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1907).
-
-Fernmeldeanlagen. V des BAKOM
-
-784.101.21
-
 2 Die im Handel erhältlichen, neuen oder gebrauchten Sendeanlagen für die Teil-
 
 nahme am Amateurfunk dürfen nur abgegeben werden an:
-a.16 Inhaberinnen und Inhaber einer Amateurfunkkonzession im Sinne von Artikel 30 der Verordnung vom 9. März 200717 über Frequenzmanagement und
+a.17 Inhaberinnen und Inhaber einer Amateurfunkkonzession im Sinne von Artikel 30 der Verordnung vom 9. März 200718 über Frequenzmanagement und
 Funkkonzessionen gegen Quittung und Vorweisung dieser Konzession;
 b.
 
@@ -332,33 +340,29 @@ wenn die Anlagen per Post zugestellt werden.
 die Quittung zwei Jahre aufbewahren.
 5 Wer Anlagen nach Artikel 6 Absatz 4 FAV abgibt, muss die Belege zur Inver-
 
-kehrbringung, insbesondere Lieferschein und Rechnung, fünf Jahre aufbewahren.18
-Art. 6a19
+kehrbringung, insbesondere Lieferschein und Rechnung, fünf Jahre aufbewahren.19
+Art. 6a20
 
 Inbetriebnahme und Betreiben von gebrauchten Fernmeldeanlagen
 
 Gebrauchte Fernmeldeanlagen, für welche die anwendbaren technischen Normen
 wesentlich geändert haben (Art. 20a FAV), sowie die Vorschriften über ihre Inbetriebnahme und ihr Betreiben sind im Anhang 3 aufgeführt.
-Art. 7
+Art. 721
 
-Regelung bei Änderung der technischen Normen
+Regelung bei Änderung der durch das BAKOM
+bezeichneten technischen Normen
+(Art. 31 Abs. 2 Bst. a FMG)
 
-1 Bei Änderung der technischen Normen und sofern diese keine gegenteilige Rege-
+1 Bei Änderung einer bezeichneten technischen Norm bestimmt das BAKOM das
 
-lung enthalten, darf eine Fernmeldeanlage gestützt auf die alten technischen Normen
-noch angeboten und in Verkehr gebracht werden, wenn sie innerhalb eines Jahres
-seit dem Inkrafttreten der Änderung Gegenstand einer Konformitätsbewertung war.
-2 Die auf den alten technischen Normen basierenden Anlagen, für die beim Ablauf
+Datum, ab welchem die neue Version die Vermutung der Konformität zu den grundlegenden Anforderungen vermittelt und ab welchem Datum die vorangegangene
+Version die Vermutung der Konformität verliert. Vorbehältlich einer anderen Regelung beträgt die Frist zwischen diesen Daten ein Jahr.
 
-der in Absatz 1 vorgesehenen Frist eine Konformitätsbewertung hängig ist, können
-weiterhin angeboten und in Verkehr gebracht werden, sofern der eingereichte Antrag
-den gesetzlichen Anforderungen entspricht und die Anlagen die entsprechenden
-Normen erfüllen.
-
-16
 17
 18
 19
+20
+21
 
 Fassung gemäss Ziff. I der V des BAKOM vom 17. Aug. 2009, in Kraft seit 1. Sept. 2009
 (AS 2009 4229).
@@ -366,13 +370,32 @@ SR 784.102.1
 Eingefügt durch Ziff. I der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Fassung
 gemäss Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
 Eingefügt durch Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
+Fassung gemäss Ziff. I der V des BAKOM vom 7. April 2011, in Kraft seit 1. Mai 2011
+(AS 2011 1391).
 
 5
 
 784.101.21
-Art. 8
 
 Fernmeldeverkehr
+
+2 Ab dem Zeitpunkt, ab welchem die bezeichnete technische Norm die Vermutung
+
+der Konformität zu den grundlegenden Anforderungen verliert, können Fernmeldeanlagen, die ein Konformitätsbewertungsverfahren gemäss Anhang III FAV nach
+dieser Norm durchlaufen haben, nicht mehr angeboten und in Verkehr gebracht
+werden.
+3 Ab dem Zeitpunkt, ab welchem die bezeichnete technische Norm die Vermutung
+
+der Konformität zu den grundlegenden Anforderungen verliert, können Fernmeldeanlagen, die in den Anwendungsbereich dieser Norm fallen, aber ein Konformitätsbewertungsverfahren nach einer technischen Norm durchlaufen haben, die keine
+Vermutung der Konformität (Anhang IV FAV) vermittelt, nur noch angeboten und
+in Verkehr gebracht werden, wenn das Konformitätsbewertungsverfahren nach dem
+Datum, ab welchem die neue Version dieser bezeichneten technischen Norm die
+Vermutung der Konformität zu den grundlegenden Anforderungen vermittelt, stattgefunden hat.
+4 Für Fernmeldeanlagen, die ein Konformitätsbewertungsverfahren nach Anhang V
+
+FAV durchlaufen haben, ist je nach angewendeter technischer Norm Absatz 2 oder 3
+anwendbar.
+Art. 8
 
 Regelung bei Anwendung von zusätzlichen grundlegenden
 Anforderungen
@@ -387,33 +410,34 @@ Art. 9
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 199720
+Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 199722
 über Fernmeldeanlagen wird aufgehoben.
-Art. 9a21
+Art. 9a23
 
-Übergangsbestimmung zur Änderung vom 28. April 2008
+Übergangsbestimmung zur Änderung vom 7. April 2011
 
-Fernmeldeanlagen, deren Verpackung kein Konformitätskennzeichen, gegebenenfalls keine Identifikationsnummer und keine Identifikation der Anlageklasse (Art. 3
-Abs. 2 Bst. a Ziff. 2) tragen, können noch bis 30. April 2009 angeboten und in
-Verkehr gebracht werden.
+Fernmeldeanlagen, deren Kennzeichnung oder Benutzerinformationen eine Identifikationsnummer mit einer anderen Höhe als die des Konformitätskennzeichens
+aufweisen, können bis zum 31. Dezember 2011 angeboten und in Verkehr gebracht
+werden.
 Art. 10
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2002 in Kraft.
-
-20
-21
+22
+23
 
 6
 
 [AS 1998 485, 2000 1077 3017, 2001 968 2881]
-Eingefügt durch Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1907).
+Eingefügt durch Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1907). Fassung
+gemäss Ziff. I der V des BAKOM vom 7. April 2011, in Kraft seit 1. Mai 2011
+(AS 2011 1391).
 
 Fernmeldeanlagen. V des BAKOM
 
 784.101.21
-Anhang 122
+Anhang 124
 (Art. 1 Abs. 1)
 
 Im Sinne von Artikel 7 Absatz 4 FAV
@@ -435,10 +459,10 @@ betreffend die Funkanlagen, die der regionalen
 Vereinbarung über den Binnenschifffahrtsfunk
 unterliegen.
 Technische und administrative Anforderungen
-betreffend die Seefunkanlagen, die für die Ausrüstung von nicht dem SOLAS-Übereinkommen23
+betreffend die Seefunkanlagen, die für die Ausrüstung von nicht dem SOLAS-Übereinkommen25
 unterliegenden Seeschiffen zwecks Teilnahme am
 weltweiten Seenot- und Sicherheitsfunksystem
-(GMDSS) bestimmt sind und nicht unter die Richtlinie 96/98/EG24 des Rates über Schiffsausrüstung
+(GMDSS) bestimmt sind und nicht unter die Richtlinie 96/98/EG26 des Rates über Schiffsausrüstung
 fallen.
 Technische und administrative Anforderungen
 betreffend Lawinenverschüttetensuchgeräte mit
@@ -464,10 +488,10 @@ Ed. 2
 
 PTA 05
 
-22
-
-23
 24
+
+25
+26
 
 Funkanlagen für die Hochseeschifffahrt/Art. 7 Abs. 4
 Bst. e FAV
@@ -495,10 +519,10 @@ Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
 
 Fernmeldeverkehr
 
-Anhang 225
+Anhang 227
 (Art. 1 Abs. 2)
 
-Vorgeschriebene Schnittstellen gemäss Artikel 3 Absatz 1 FAV26
+Vorgeschriebene Schnittstellen gemäss Artikel 3 Absatz 1 FAV28
 Nr.
 
 Titel der technischen Anforderung
@@ -565,7 +589,7 @@ Suchen, Verfolgen und Erfassen von Daten
 Funkortung
 Induktive Anwendungen
 
-4
+5
 5
 4
 4
@@ -573,13 +597,13 @@ Induktive Anwendungen
 8
 10
 6
-12
-8
-4
+13
+9
+5
 5
 3
-7
-2
+8
+3
 6
 5
 5
@@ -592,20 +616,20 @@ Induktive Anwendungen
 6
 6
 6
-9
+10
 7
 
-25
+27
 
-26
+28
 
 8
 
 Fassung gemäss Ziff. I der V des BAKOM vom 5. Dez 2008 (AS 2008 6471). Bereinigt
 gemäss Ziff. II der V des BAKOM vom 17. Aug. 2009 (AS 2009 4229), Ziff. I der V des
 BAKOM vom 30. Nov. 2009 (AS 2009 6543), vom 15. März 2010 (AS 2010 959), vom
-16. Aug. 2010 (AS 2010 3549) und vom 1. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5067).
+16. Aug. 2010 (AS 2010 3549), vom 1. Nov. 2010 (AS 2010 5067) und Ziff. II der V des
+BAKOM vom 7. April 2011, in Kraft seit 1. Mai 2011 (AS 2011 1391).
 Die vorgeschriebene Schnittstellen können beim Bundesamt für Kommunikation,
 Zukunftstrasse 44, Postfach, 2501 Biel oder unter www.bakom.ch, «Das BAKOM»,
 «Rechtliche Grundlagen», «Vollzugspraxis», «Geräte & Anlagen», «Technische Schnittstellenanforderungen (RIR)» bezogen werden.
@@ -640,7 +664,7 @@ Strassentransport- und Verkehrstelematik
 Drahtlose Audioanlagen
 Fernsteuerung, Fernmessung und Datenübertragung mit höheren
 Leistungen
-Biotelemetrie-Anwendungen
+Aufgehoben
 Ultra-Breitband-Anwendungen (UWB)
 Amateurfunkanlagen
 CB-Funkanlagen
@@ -649,12 +673,12 @@ Funkortung (zivil)
 6
 4
 8
-12
+13
 9
 7
 5
 8
-5
+6
 
 RIR1022
 RIR1023
@@ -662,7 +686,6 @@ RIR1101
 RIR1102
 RIR1108
 
-3
 4
 7
 3
@@ -674,7 +697,7 @@ RIR1108
 
 Fernmeldeverkehr
 
-Anhang 327
+Anhang 329
 (Art. 6a)
 
 Inbetriebnahme und Betreiben von gebrauchten
@@ -689,7 +712,7 @@ Unter Vorbehalt einer entsprechenden
 Konzession ist das Betreiben spätestens
 am 31. Dezember 2007 einzustellen.
 
-27
+29
 
 10
 
@@ -698,7 +721,7 @@ Eingefügt durch Ziff. II der V des BAKOM vom 9. März 2007 (AS 2007 1001).
 Fernmeldeanlagen. V des BAKOM
 
 784.101.21
-Anhang 428
+Anhang 430
 (Art. 3a)
 
 Konformitätskennzeichen nach Artikel 21 Absatz 1 Buchstabe e
@@ -718,12 +741,12 @@ Grösse die abgebildeten Proportionen beibehalten.
 Ausländische Konformitätskennzeichen
 
 Das folgende Konformitätskennzeichen wird in Anhang VII der Richtlinie 99/5/EG
-des Europäischen Parlaments und des Rates vom 9. März 199929 über Funkanlagen
+des Europäischen Parlaments und des Rates vom 9. März 199931 über Funkanlagen
 und Telekommunikationsendeinrichtungen und die gegenseitige Anerkennung ihrer
 Konformität festgelegt. Die Abbildung dient nur der Information.
 
-28
-29
+30
+31
 
 Eingefügt durch Ziff. II Abs. 2 der V des BAKOM vom 28. April 2008 (AS 2008 1907).
 ABl. L 91 vom 7.4.1999, S. 27. Der Text der Richtlinie kann beim Bundesamt für
@@ -735,13 +758,13 @@ Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden.
 
 Fernmeldeverkehr
 
-Anhang 530
+Anhang 532
 (Art. 1a)
 
 Verschiedene technische und administrative Vorschriften
 Nr.
 
-Dokumenttitel31
+Dokumenttitel33
 
 TAV 5.1
 (Art. 1a)
@@ -750,8 +773,8 @@ Technische und administrative Vorschriften zu den leitungsgebundenen Fernmeldeei
 Rahmen von Fernmeldediensten und Privatnetzen, die sich über mehrere nicht
 aneinander angrenzende Gebäude erstrecken
 
-30
-31
+32
+33
 
 12
 

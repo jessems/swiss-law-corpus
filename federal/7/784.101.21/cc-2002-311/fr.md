@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20110101-fr-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20110501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20110501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 1er janvier 2011)
+du 14 juin 2002 (Etat le 1er mai 2011)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -63,7 +63,7 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 100
 5
 RS 784.101.113
 6
-Introduit par le ch. I de l'O de l'OFCOM du 6 nov. 2009, en vigueur depuis le
+Introduit par le ch. I de l’O de l’OFCOM du 6 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 5839).
 7
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
@@ -157,11 +157,11 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur
 1er janv. 2008 (RO 2007 7081).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 7081).
-Nouveau terme selon le ch. I de l’O de l'OFCOM du 6 nov. 2009, en vigueur depuis le
+Nouveau terme selon le ch. I de l’O de l’OFCOM du 6 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 5839). Il a été tenu compte de cette modification dans tout le
 présent texte.
 
-Installations de télécommunication - O de l'OFCOM
+Installations de télécommunication - O de l’OFCOM
 
 784.101.21
 
@@ -272,7 +272,8 @@ Art. 516
 
 Identificateurs de catégories
 
-La représentation graphique de l’identificateur de catégorie (art. 21, al. 1, let. d,
+1 La représentation graphique de l’identificateur de catégorie (art. 21, al. 1, let. d,
+
 OIT) est la suivante:
 Catégorie
 
@@ -282,9 +283,13 @@ Installations de radiocommunication
 dont l’exploitation est interdite ou soumise à
 restriction, concession ou autorisation:
 Autres installations
-Art. 6
 
 Aucun
+
+2 L’identificateur de catégorie doit accompagner la marque de conformité et avoir la
+
+même hauteur que cette dernière.17
+Art. 6
 
 Remise d’installations de télécommunication
 
@@ -295,10 +300,8 @@ remises contre quittance qu’à des autorités militaires, à des organismes de
 2 Les installations émettrices pour radioamateurs disponibles dans le commerce,
 
 neuves ou usagées, peuvent être remises uniquement:
-a.17 aux titulaires d’une concession de radioamateur au sens de l’art. 30 de
+a.18 aux titulaires d’une concession de radioamateur au sens de l’art. 30 de
 l’ordonnance du 9 mars 2007 sur la gestion des fréquences et les concessions
-de radiocommunication18 contre quittance et présentation de ladite concession;
-
 16
 17
 18
@@ -306,15 +309,17 @@ de radiocommunication18 contre quittance et présentation de ladite concession;
 4
 
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
+Introduit par le ch. I de l’O de l’OFCOM du 7 avril 2011, en vigueur depuis le
+1er mai 2011 (RO 2011 1391).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 août 2009, en vigueur depuis le
 1er sept. 2009 (RO 2009 4229).
-RS 784.102.1
 
-Installations de télécommunication - O de l'OFCOM
-
-b.
+Installations de télécommunication - O de l’OFCOM
 
 784.101.21
+
+de radiocommunication19 contre quittance et présentation de ladite concession;
+b.
 
 aux commerçants, contre quittance.
 
@@ -328,8 +333,8 @@ poste.
 doit conserver la quittance pendant deux années.
 5 Quiconque remet des installations au sens de l’art. 6, al. 4, OIT doit conserver
 
-pendant cinq ans les pièces justificatives concernant la mise sur le marché, en particulier le bulletin de livraison et la facture.19
-Art. 6a20
+pendant cinq ans les pièces justificatives concernant la mise sur le marché, en particulier le bulletin de livraison et la facture.20
+Art. 6a21
 
 Mise en place et exploitation d’installations de télécommunication
 usagées
@@ -337,21 +342,50 @@ usagées
 Les installations de télécommunication usagées pour lesquelles les normes techniques applicables ont été modifiées de manière substantielle (art. 20a OIT) ainsi
 que les prescriptions sur leur mise en place et leur exploitation sont énumérées dans
 l’annexe 3.
-Art. 7
+Art. 722
 
-Disposition applicable en cas de modification des normes techniques
+Disposition applicable en cas de modification
+des normes techniques désignées par l’OFCOM
+(art. 31, al. 2, let. a, LTC)
 
-1 En cas de modification des normes techniques, et sauf disposition contraire de ces
+1 En cas de modification d’une norme technique désignée, l’OFCOM fixe la date à
 
-dernières, une installation de télécommunication peut encore être offerte et mise sur
-le marché sur la base des anciennes normes techniques si elle a fait l’objet d’une
-procédure d’évaluation de la conformité dans le délai d’une année à compter de
-l’entrée en vigueur de la modification.
-2 Les installations qui sont basées sur les anciennes normes techniques et qui font
+partir de laquelle la nouvelle version pose présomption de conformité aux exigences
+essentielles et celle à partir de laquelle la version précédente cesse de poser présomption de conformité. Sauf décision contraire, un délai d’une année court entre
+ces deux dates.
+2 A partir de la date à laquelle une norme technique désignée cesse de poser pré-
 
-l’objet d’une demande d’évaluation de la conformité pendante à l’échéance du délai
-prévu à l’al. 1 pourront encore être offertes et mises sur le marché si la demande
-déposée répond aux exigences légales et si l’installation satisfait aux normes appliquées.
+somption de conformité aux exigences essentielles, les installations de télécommunication dont la procédure d’évaluation de la conformité selon l’annexe III OIT se
+base sur cette norme ne peuvent plus être offertes ni mises sur le marché.
+3 A partir de la date à laquelle une norme technique désignée cesse de poser pré-
+
+somption de conformité aux exigences essentielles, les installations de télécommunication qui relèvent du champ d’application de cette norme, mais dont la procédure
+d’évaluation de la conformité se base sur une norme technique qui ne pose pas
+19
+20
+21
+22
+
+RS 784.102.1
+Introduit par le ch. I de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193). Nouvelle
+teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
+Introduit par le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 7 avril 2011, en vigueur depuis le
+1er mai 2011 (RO 2011 1391).
+
+5
+
+784.101.21
+
+Télécommunications
+
+présomption de conformité (annexe IV OIT), ne peuvent plus être offertes ni mises
+sur le marché, sauf si l’évaluation de la conformité a eu lieu après la date à partir de
+laquelle la nouvelle version de la norme technique désignée pose présomption de
+conformité aux exigences essentielles.
+4 Pour les installations de télécommunication qui ont fait l’objet d’une évaluation de
+
+la conformité selon l’annexe V OIT, l’al. 2 ou 3 s’applique suivant la norme technique utilisée.
 Art. 8
 
 Disposition applicable en cas d’application d’exigences essentielles
@@ -360,49 +394,39 @@ additionnelles
 Lorsque l’OFCOM décide que des exigences essentielles additionnelles au sens de
 l’art. 7, al. 4, OIT sont applicables, les installations de télécommunication concernées peuvent, sauf disposition contraire, encore être offertes et mises sur le marché
 sans satisfaire aux nouvelles exigences essentielles pendant un délai d’un an à compter de l’entrée en vigueur de la décision.
-
-19
-20
-
-Introduit par le ch. I de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193). Nouvelle
-teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
-Introduit par le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
-
-5
-
-784.101.21
 Art. 9
-
-Télécommunications
 
 Abrogation du droit en vigueur
 
-L’ordonnance de l’OFCOM du 9 décembre 1997 sur les installations de télécommunication21 est abrogée.
-Art. 9a22
+L’ordonnance de l’OFCOM du 9 décembre 1997 sur les installations de télécommunication23 est abrogée.
+Art. 9a24
 
-Disposition transitoire relative à la modification du 28 avril 2008
+Disposition transitoire relative à la modification du 7 avril 2011
 
-Les installations de télécommunication dont l’emballage ne porte pas la marque de
-conformité, et, le cas échéant, le numéro d’identification et l’identificateur de catégorie (art. 3, al. 2, let. a, ch. 2), peuvent être offertes et mises sur le marché jusqu’au
-30 avril 2009.
+Les installations de télécommunication dont la caractérisation ou les informations à
+l’usager comportent un identificateur de catégorie d’une hauteur différente de celle
+de la marque de conformité peuvent être offertes et mises sur le marché jusqu’au
+31 décembre 2011.
 Art. 10
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2002.
 
-21
-22
+23
+24
 
 6
 
 [RO 1998 485, 2000 1077 3017, 2001 968 2881]
 Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 7 avril 2011, en vigueur depuis le
+1er mai 2011 (RO 2011 1391).
 
-Installations de télécommunication - O de l'OFCOM
+Installations de télécommunication - O de l’OFCOM
 
 784.101.21
-Annexe 123
+Annexe 125
 (art. 1, al. 1)
 
 Exigences essentielles applicables au sens de l’art. 7, al. 4, OIT
@@ -425,7 +449,7 @@ Prescriptions techniques et administratives concernant les équipements de radio
 mis à bord des navires non soumis à la SOLAS en
 vue de participer au système mondial de détresse et
 de sécurité en mer (SMDSM) et non visés par la
-directive 96/98/CE24 du Conseil relative aux
+directive 96/98/CE26 du Conseil relative aux
 équipements marins.
 Prescriptions techniques et administratives concernant les balises d’avalanche avec une fréquence de
 travail de 457 kHz.
@@ -452,9 +476,9 @@ PTA 04
 Ed. 2
 PTA 05
 
-23
+25
 
-24
+26
 
 Balises avalanche/art. 7, al. 4,
 let. e, OIT
@@ -478,10 +502,10 @@ fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
 
 Télécommunications
 
-Annexe 225
+Annexe 227
 (art. 1, al. 2)
 
-Interfaces prescrites selon l’art. 3, al. 1, OIT26
+Interfaces prescrites selon l’art. 3, al. 1, OIT28
 Nº
 
 Titre du document
@@ -546,7 +570,7 @@ Applications ferroviaires
 Recherche, suivi et acquisition de données
 Radiorepérage
 
-4
+5
 5
 4
 4
@@ -554,13 +578,13 @@ Radiorepérage
 8
 10
 6
-12
-8
-4
+13
+9
+5
 5
 3
-7
-2
+8
+3
 6
 5
 5
@@ -573,26 +597,26 @@ Radiorepérage
 6
 6
 6
-9
+10
 
-25
+27
 
-26
+28
 
 8
 
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 5 déc. 2008 (RO 2008 6471). Mise
 à jour selon le ch. II de l’O de l’OFCOM du 17 août 2009 (RO 2009 4229), le ch. I des
 O de l’OFCOM du 30 nov. 2009 (RO 2009 6543), du 15 mars 2010 (RO 2010 959), du
-16 août 2010 (RO 2010 3549) et du 1er nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5067).
+16 août 2010 (RO 2010 3549), du 1er nov. 2010 (RO 2010 5067) et le ch. II de l’O de
+l’OFCOM du 7 avril 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1391).
 Les interfaces prescrites peuvent être obtenues auprès de l’Office fédéral de la
 communication, 44, rue de l’Avenir, case postale, 2501 Bienne ou à l’adresse Internet
 suivante: www.ofcom.ch, sous «L’OFCOM», puis «Bases légales», puis «Pratique en
 matière d’exécution», puis «Appareils et installations», puis «Prescriptions techniques
 d’interface (RIR) ».
 
-Installations de télécommunication - O de l'OFCOM
+Installations de télécommunication - O de l’OFCOM
 
 784.101.21
 
@@ -627,7 +651,7 @@ Télécommandes de modèles réduits
 Applications à courte portée non spécifiques
 8
 Microphones sans fil
-12
+13
 Systèmes de transmission de données à large bande
 9
 7
@@ -636,9 +660,8 @@ Télématique des transports et du trafic routiers
 5
 Applications audio sans fil
 8
-Télécommande, transmission de données et télémétrie à puissance élevée 5
-Applications de biotélémétrie
-3
+Télécommande, transmission de données et télémétrie à puissance élevée 6
+Abrogé
 Applications à bande ultra-large (UWB)
 4
 7
@@ -654,7 +677,7 @@ Radiolocalisation (civil)
 
 Télécommunications
 
-Annexe 327
+Annexe 329
 (art. 6a)
 
 Mise en place et exploitation d’installations de
@@ -670,16 +693,16 @@ Sous réserve d’une concession
 appropriée, l’exploitation prendra fin au
 plus tard le 31 décembre 2007.
 
-27
+29
 
 10
 
 Introduite par le ch. II de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
 
-Installations de télécommunication - O de l'OFCOM
+Installations de télécommunication - O de l’OFCOM
 
 784.101.21
-Annexe 428
+Annexe 430
 (art. 3a)
 
 Marque de conformité au sens de l’art. 21, al. 1, let. e, OIT
@@ -700,10 +723,10 @@ Marque de conformité étrangère
 La marque de conformité suivante est définie à l’Annexe VII de la directive
 1999/5/CE du Parlement européen et du Conseil du 9 mars 1999 concernant les
 équipements hertziens et les équipements terminaux de télécommunications et la
-reconnaissance mutuelle de leur conformité29. L’illustration a un caractère informatif.
+reconnaissance mutuelle de leur conformité31. L’illustration a un caractère informatif.
 
-28
-29
+30
+31
 
 Introduite par le ch. II al. 2 de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
 JO no 91 du 7.4.1999, p. 27. Le texte de cette directive peut être obtenu auprès de l’Office
@@ -715,13 +738,13 @@ fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
 
 Télécommunications
 
-Annexe 530
+Annexe 532
 (art. 1a)
 
 Prescriptions techniques et administratives diverses
 No
 
-Titre du document31
+Titre du document33
 
 PTA 5.1
 (art. 1a)
@@ -730,8 +753,8 @@ Prescriptions techniques et administratives concernant les installations de tél
 (CPL) dans le cadre de services de télécommunication et de réseaux privés
 s’étendant sur plusieurs bâtiments non contigus
 
-30
-31
+32
+33
 
 12
 
