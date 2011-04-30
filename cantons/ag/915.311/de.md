@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "915.311"
 title: "Verordnung über den landwirtschaftlichen Pflanzenschutz"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/2145/de"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/2146/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/765"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über den landwirtschaftlichen Pflanzenschutz
-Vom 2. Juni 1975 (Stand 1. September 2005)
+Vom 2. Juni 1975 (Stand 1. Mai 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 1 der Verordnung des Bundesrates über Pflanzenschutz
@@ -72,6 +72,8 @@ Gewässerschutz befassen, zusammen.
 Der Regierungsrat kann Massnahmen gegen besonders gefährliche Krankheiten
 und Schädlinge für das ganze Kantonsgebiet oder einzelne Regionen obligatorisch
 erklären.
+2
+Obligatorische Massnahmen sind im Anhang 1 aufgeführt. 1)
 1
 
 § 5
@@ -81,18 +83,16 @@ Verbreitung gefährlicher Krankheiten und Schädlinge die Vernichtung der
 Befallsherde anordnen.
 § 6
 Das Departement Finanzen und Ressourcen ist für die Anordnung der
-Beschlagnahme im Sinne von Art. 35 der eidgenössischen Pflanzenschutzverordnung zuständig. 1)
+Beschlagnahme im Sinne von Art. 35 der eidgenössischen Pflanzenschutzverordnung zuständig. 2)
 2
 In dringenden Fällen kann die Beschlagnahme unter sofortiger Anzeige an die
 Abteilung Landwirtschaft durch die Zentralstelle verfügt werden.
 1
 
 § 7 2)
+1
 Über Abfindungsbegehren im Sinne von Art. 32 der eidgenössischen
 Pflanzenschutzverordnung entscheidet das Departement Finanzen und Ressourcen.
-
-1
-
 § 8
 Lehrer an landwirtschaftlichen Berufs- und Fachschulen, Betriebsberater sowie
 weitere Funktionäre, an deren Besoldung der Staat direkt oder indirekt Beiträge
@@ -103,13 +103,11 @@ gewerbsmässig durchführen.
 1
 
 1)
-
 2)
 
 2
 
-Fassung gemäss Ziff. 114 der Verordnung 1 über die Umsetzung der Regierungsreform
-vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 453).
+Eingefügt am 16. März 2011, in Kraft seit 1. Mai 2011 (AGS 2011/2-5)
 Fassung gemäss Ziff. 114 der Verordnung 1 über die Umsetzung der Regierungsreform
 vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 453).
 
@@ -147,6 +145,17 @@ Kirschbäume vom 8. Dezember 1966 8),
 i)
 Verordnung über das Einfangen und Vertilgen von Feldmäusen vom
 3. Dezember 1894 9).
+3
+Die aufgehobenen Vorschriften bleiben auf alle während ihrer Geltungsdauer
+eingetretenen Tatsachen anwendbar.
+
+Aarau, den 2. Juni 1975
+
+Im Namen des Regierungsrates
+Der Landammann
+HUNZIKER
+Der Staatsschreiber
+SUTER
 
 1)
 2)
@@ -171,20 +180,27 @@ AGS Bd. 1 S. 333
 3
 
 915.311
-3
-
-Die aufgehobenen Vorschriften bleiben auf alle während ihrer Geltungsdauer
-eingetretenen Tatsachen anwendbar.
-
-Aarau, den 2. Juni 1975
-
-Im Namen des Regierungsrates
-Der Landammann
-HUNZIKER
-Der Staatsschreiber
-SUTER
-
 Vom Bundesrat genehmigt am 13. August 1975.
 Veröffentlichung: 6. September 1975
 
 4
+
+915.311
+
+Anhang 1
+(§ 4)
+Obligatorische Massnahmen gegen besonders gefährliche Krankheiten und
+Schädlinge für das ganze Kantonsgebiet oder einzelne Regionen
+1.
+
+2.
+
+Der Anbau und das Anpflanzen von Chaenomeles Lindl. (Feuerbusch,
+Scheinquitte, Japanische Quitte), Eriobotrya Lindl. (Wollmispel), Mespilus L.
+(Mispel) und Pyracantha Roem. (Feuerdorn) ist auf dem ganzen
+Kantonsgebiet verboten.
+Der Anbau und das Anpflanzen aller Arten von Weissdorn (Crataegus spp.) ist
+auf dem ganzen Kantonsgebiet ab dem 1. Mai 2012 für die Dauer von fünf
+Jahren verboten.
+
+1
