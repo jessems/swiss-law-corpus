@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/5672/de"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/5675/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Fachmittelschule (V FMS)
-Vom 19. Mai 2010 (Stand 1. August 2010)
+Vom 19. Mai 2010 (Stand 1. Mai 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 12 und 17 des Dekrets über die Mittelschulen (Mittelschuldekret)
@@ -82,8 +82,8 @@ beiden Noten).
 5
 Ergibt das Mittel der Noten gemäss Absatz 3 und 4 einen Viertelswert, wird auf die
 nächsthöhere halbe oder ganze Note gerundet.
-§ 5
 Definitive Aufnahme, Beförderung
+§ 5
 Schülerinnen und Schüler werden nach der allfälligen Probezeit, welche bis zum
 Ende des 1. Semesters dauert, definitiv aufgenommen beziehungsweise am Ende des
 Schuljahrs in die nächsthöhere Klasse befördert, wenn in den Promotionsfächern
@@ -186,15 +186,9 @@ Medienkunde und Informatik im Ausbildungsbereich Kommunikation,
 Psychologie/Pädagogik und Naturwissenschaften mit Praktikum im
 Ausbildungsbereich Gesundheit,
 3.
-Psychologie/Pädagogik und Individuum und Gesellschaft im
-Ausbildungsbereich Soziale Arbeit,
+Psychologie/Pädagogik und Individuum und Gesellschaft im Ausbildungsbereich Soziale Arbeit,
 4.
-Psychologie/Pädagogik,
-Gestalten
-und
-Instrument
-im
-Ausbildungsbereich Erziehung und Gestaltung.
+Psychologie/Pädagogik, Gestalten und Instrument im Ausbildungsbereich Erziehung und Gestaltung.
 2
 Die Fächer Musik und Instrument schliessen sich als Prüfungsfächer gegenseitig
 aus.
@@ -230,8 +224,8 @@ ungenügende Leistungen.
 In denjenigen Fächern, die schriftlich und mündlich geprüft werden, entspricht die
 Prüfungsnote dem ungerundeten Mittel der schriftlichen und mündlichen Note.
 
-§ 16
 Verstösse gegen die Prüfungsordnung
+§ 16
 Bei nachgewiesenen unredlichen Handlungen wird die ganze Abschlussprüfung
 auf Antrag der Prüfungskommission FMS durch das Departement Bildung, Kultur
 und Sport für ungültig erklärt. Die Kandidatinnen und Kandidaten sind vor Beginn
@@ -282,7 +276,6 @@ Selbstständige Arbeit
 Die Schülerinnen und Schüler müssen im letzten Ausbildungsjahr wahlweise in
 einer Gruppe oder alleine eine grössere eigenständige schriftliche oder schriftlich
 kommentierte Arbeit erstellen und mündlich präsentieren.
-
 5
 
 423.332
@@ -340,8 +333,8 @@ Abschlusses und stellt den Fachmittelschulausweis aus.
 
 1
 
-§ 24
 Übertritt ans Gymnasium
+§ 24
 Schülerinnen und Schüler, welche in den Abschlussfächern einen Notendurchschnitt von mindestens 4,5 erreichen, können in die 3. Klasse des Gymnasiums
 übertreten.
 1
@@ -482,8 +475,8 @@ mündlich geprüft. Die übrigen Prüfungsfächer werden mündlich geprüft.
 423.332
 3
 
-Die schriftlichen Prüfungen dauern drei Stunden. Die übrigen Prüfungen dauern
-15 Minuten
+Die schriftlichen Prüfungen dauern drei Stunden. Die übrigen Prüfungen dauern 15
+Minuten
 
 § 32
 Notengebung
@@ -492,8 +485,8 @@ mündlichen Prüfungen sind in ganzen und halben Noten auszudrücken. 6 ist die
 höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 1
 
-§ 33
 Verstösse gegen die Prüfungsordnung
+§ 33
 1
 Bei nachgewiesenen unredlichen Handlungen wird die ganze Fachmaturitätsprüfung auf Antrag der Prüfungskommission FMS durch das Departement
 Bildung, Kultur und Sport für ungültig erklärt. Die Kandidatinnen und Kandidaten
@@ -535,7 +528,6 @@ Hinweis, dass sie die Möglichkeit einer Stellungnahme an das Departement haben.
 9
 
 423.332
-
 § 36
 Bestehensnorm
 1
@@ -563,7 +555,7 @@ Die Note der Fachmaturitätsarbeit des ersten Versuchs wird übernommen.
 Eine dritte Fachmaturitätsprüfung ist nicht gestattet.
 1
 
-5.2. Gesundheit, Soziale Arbeit und Kommunikation
+5.2. Gesundheit, Soziale Arbeit, Kommunikation und Gestaltung 1)
 5.2.1. Praktikum
 § 38
 Bewertung, Wiederholung
@@ -576,7 +568,11 @@ genügend» erfolgt in schriftlicher Form durch den Praktikumsbetrieb.
 Schülerinnen und Schüler können ein mit dem Prädikat «ungenügend» bewertetes
 Praktikum einmal wiederholen.
 
+1)
+
 10
+
+Fassung vom 2. März 2011, in Kraft seit 1. Mai 2011 (AGS 2011/2-3)
 
 423.332
 5.2.2. Fachmaturitätsarbeit
@@ -586,17 +582,29 @@ Fachmaturitätsarbeit
 Die Schülerinnen und Schüler müssen wahlweise alleine oder in einer Gruppe eine
 grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit erstellen,
 mündlich präsentieren und anschliessend an die Präsentation ein Fachgespräch
-führen. Bei Absolvierung des Fachmaturitätslehrgangs Kommunikation
-(Schwerpunkt Angewandte Linguistik) muss die Fachmaturitätsarbeit in einer
-Zweitsprache verfasst und präsentiert werden.
+führen. Vorbehalten bleibt Absatz 2. 1)
 2
-Die mündliche Präsentation und das Fachgespräch dauern in der Regel
-30 Minuten.
+Bei Absolvierung des Fachmaturitätslehrgangs Kommunikation (Schwerpunkt
+Angewandte Linguistik) muss die Fachmaturitätsarbeit in einer Zweitsprache
+verfasst und präsentiert werden. Bei Absolvierung des Fachmaturitätslehrgangs
+Gestaltung muss die Fachmaturitätsarbeit alleine verfasst und präsentiert werden. 1)
+3
+Die mündliche Präsentation und das Fachgespräch dauern in der Regel 30
+inuten. 2)
 § 40
 Thema, unredliche Handlungen und Wiederholung
+1
 Die Fachmaturitätsarbeit umfasst ein Thema, das in konkretem Bezug zum
-absolvierten Praktikum steht und zwischen Schule, Praktikumsbetrieb und Schülerin
-beziehungsweise Schüler vereinbart wurde.
+absolvierten
+Praktikum
+oder
+Bildungsgang
+respektive
+gestalterischen
+Propädeutikum steht und zwischen der Fachmittelschule, dem Praktikumsbetrieb
+oder der Höheren Fachschule Gesundheit und Soziales Aarau respektive der Schule
+für Gestaltung Aargau und der Schülerin beziehungsweise dem Schüler vereinbart
+wurde. 1)
 2
 Die Fachmaturitätsarbeit ist persönlich zu verfassen. Ist dies nachgewiesenermassen nicht der Fall, wird die Fachmaturitätsarbeit auf Antrag der
 Prüfungskommission FMS durch das Departement Bildung, Kultur und Sport als
@@ -604,20 +612,33 @@ ungültig und die Fachmaturität als nicht bestanden erklärt.
 3
 Die Fachmaturitätsarbeit kann im darauffolgenden Schuljahr einmal wiederholt
 werden.
-1
-
-§ 41
 Notengebung, Nachbesserung und Wiederholung
+§ 41
 Die Fachmaturitätsarbeit wird mit einer Note entsprechend § 15 bewertet.
 2
-Die Bewertung der Fachmaturitätsarbeit erfolgt durch eine Lehrperson der
-Fachmittelschule und eine Person des Praktikumsbetriebs, welche die Schülerin oder
-den Schüler betreuen, aufgrund des Arbeitsprozesses, der schriftlichen oder
-schriftlich kommentierten Arbeit und ihrer Präsentation.
+Die Fachmaturitätsarbeit wird durch eine Lehrperson der Fachmittelschule und
+eine Person des Praktikumsbetriebs oder eine Lehrperson der Höheren Fachschule
+Gesundheit und Soziales Aarau respektive der Schule für Gestaltung Aargau
+bewertet, welche die Schülerin oder den Schüler betreuen. Die Bewertung der
+Fachmaturitätsarbeit erfolgt aufgrund des Arbeitsprozesses, des Arbeitsergebnisses
+der schriftlichen oder schriftlich kommentierten Arbeit und aufgrund der
+durchgeführten Präsentation. 1)
 3
 Wird die Fachmaturitätsarbeit mit einer ungenügenden Note bewertet, muss diese
 nachgebessert werden und wird höchstens mit der Note 4 bewertet.
+1
+
+1)
+2)
+
+Fassung vom 2. März 2011, in Kraft seit 1. Mai 2011 (AGS 2011/2-3)
+Eingefügt am 2. März 2011, in Kraft seit 1. Mai 2011 (AGS 2011/2-3)
+
+11
+
+423.332
 4
+
 Wird die Fachmaturitätsarbeit nach der Nachbesserung erneut mit einer
 ungenügenden Note bewertet, kann im darauffolgenden Schuljahr eine neue
 Fachmaturitätsarbeit
@@ -628,7 +649,6 @@ Verfassen
 einer
 dritten
 Fachmaturitätsarbeit ist nicht gestattet.
-1
 
 5.2.3. Bestehen
 § 42
@@ -636,11 +656,7 @@ Antrag
 1
 Die Prüfungskommission FMS stellt dem Departement Bildung, Kultur und Sport
 Antrag auf Bestehen beziehungsweise Nichtbestehen der Fachmaturität.
-11
-
-423.332
 2
-
 Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet mit dem
 Hinweis, dass sie die Möglichkeit einer Stellungnahme an das Departement haben.
 § 43
@@ -648,9 +664,13 @@ Bestehensnorm
 Die Fachmaturität ist bestanden, wenn
 a)
 die Note der Fachmaturitätsarbeit mindestens 4 beträgt,
-b)
-das Praktikum, sofern es absolviert werden muss, mindestens mit dem
-Prädikat «genügend» bewertet wurde und
+b) 1) das Praktikum, sofern es absolviert werden muss, mindestens mit dem
+Prädikat «genügend» bewertet oder der Bildungsgang an der Höheren
+Fachschule Gesundheit und Soziales Aarau respektive das gestalterische
+Propädeutikum an der Schule für Gestaltung Aargau erfolgreich absolviert
+wurde oder im Fachmaturitätslehrgang Kommunikation (Schwerpunkt
+Angewandte Linguistik) ein international anerkanntes Sprachzertifikat auf
+mindestens Niveau C1 vorliegt und
 c)
 die berufsspezifischen Zusatzleistungen (Sprachaufenthalt, Einführungs- und
 Vertiefungsmodul), sofern sie absolviert werden müssen, erbracht wurden.
@@ -673,14 +693,24 @@ a)
 die Überschrift «Kanton Aargau» und die Bezeichnung der Schule,
 b)
 den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»,
+1
+
+1)
+
+12
+
+Fassung vom 2. März 2011, in Kraft seit 1. Mai 2011 (AGS 2011/2-3)
+
+423.332
 c)
+
 den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer:
 Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Absolventin
 oder des Absolventen,
-d)
-die Angabe der Zeit während der die Absolventin beziehungsweise der
-Absolvent das Praktikum, den Sprachaufenthalt oder die Sprachaufenthalte
-beziehungsweise den Fachmaturitätslehrgang Pädagogik absolviert hat,
+d) 1) die Angabe der Zeit, während der die Absolventin beziehungsweise der
+Absolvent das Praktikum, den Sprachaufenthalt oder die Sprachaufenthalte,
+den Fachmaturitätslehrgang Pädagogik beziehungsweise das gestalterische
+Propädeutikum absolviert hat,
 e)
 die Bewertung des Praktikums, sofern es absolviert wurde,
 f)
@@ -700,11 +730,7 @@ a)
 Fachmaturitätsnoten der Prüfungsfächer gemäss § 31,
 b)
 Auflistung der besuchten Fächer, die nicht geprüft wurden.
-1
 
-12
-
-423.332
 6. Schlussbestimmung
 § 46
 Publikation und Inkrafttreten
@@ -719,5 +745,9 @@ Landammann
 BEYELER
 Staatsschreiber
 DR. GRÜNENFELDER
+
+1)
+
+Fassung vom 2. März 2011, in Kraft seit 1. Mai 2011 (AGS 2011/2-3)
 
 13
