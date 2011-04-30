@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/171.1-071.html"
+version: "2011-05-01"
+source: "https://zh.odat.ch/cc/171.1-073.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -298,7 +298,7 @@ Die Mitglieder des Kantonsrates und der Regierungsrat sind berechtigt, ein Begeh
 
 <sup>2</sup> In der zweiten Sitzung des Kantonsrates nach Einreichung des Begehrens stellt das Präsidium fest, ob mindestens 60 anwesende Mitglieder das Begehren vorläufig unterstützen.
 
-<sup>3</sup> Kommt die vorläufige Unterstützung zu Stande, so überweist es der Rat einer Kommission zu Bericht und Antrag. Der Regierungsrat wird eingeladen, innert 30 Tagen nach dem Beschluss über die vorläufige Unterstützung zuhanden der zuständigen Kommission Stellung zu nehmen.
+<sup>3</sup> Kommt die vorläufige Unterstützung zustande, so überweist es der Rat einer Kommission zu Bericht und Antrag. Der Regierungsrat wird eingeladen, innert 30 Tagen nach dem Beschluss über die vorläufige Unterstützung zuhanden der zuständigen Kommission Stellung zu nehmen.
 
 ###### § 29c[^19] c. Begehren des Regierungsrates
 
@@ -629,6 +629,8 @@ Der Regierungsrat stellt an den Sitzungen des Rates den Weibeldienst sicher.
 
 <sup>2</sup> Sie prüft Aufsichtseingaben über die Justizverwaltung, die durch den Regierungsrat unterbreiteten Begnadigungsgesuche und weitere ihr zugewiesene Geschäfte.[^1]
 
+<sup>3</sup> Sie prüft die Richterkandidaturen der für das gesamte Kantonsgebiet zuständigen Gerichte gemäss Art. 75 Abs. 1 KV[^17].[^40]
+
 ###### § 49d[^6] Aufsichtskommissionen selbstständiger Anstalten
 
 <sup>1</sup> Für jede selbstständige Anstalt des Kantons ist eine Aufsichtskommission zu benennen.
@@ -637,7 +639,7 @@ Der Regierungsrat stellt an den Sitzungen des Rates den Weibeldienst sicher.
 
 <sup>3</sup> Bei der Ausübung der Aufsicht verfügt die Kommission gegenüber der Anstalt über die gleichen Rechte wie die Aufsichtskommissionen des Kantonsrates im Rahmen der Oberaufsicht gegenüber Regierung und Verwaltung.
 
-###### § 49e[^40] Vorstösse
+###### § 49e[^41] Vorstösse
 
 Geschäftsleitung und ständige Kommissionen können zu Gegenständen ihres Aufgabenbereichs wie Mitglieder des Rates Motionen und Postulate sowie Anträge für Stellungnahmen zu grundlegenden Plänen staatlicher Tätigkeit einreichen. Ein solcher Beschluss bedarf der Mehrheit aller Kommissionsmitglieder.
 
@@ -645,7 +647,7 @@ Geschäftsleitung und ständige Kommissionen können zu Gegenständen ihres Aufg
 
 <sup>1</sup> Jede ständige Kommission verfügt im Rahmen des Voranschlags für den Kantonsrat über ein eigenes Budget. Seine Höhe richtet sich nach den Aufgaben der Kommission und wird auf ihren Antrag von der Geschäftsleitung festgelegt.
 
-<sup>2</sup> Ausgaben im Zusammenhang mit der Aufsichtstätigkeit über eine selbstständige Anstalt werden der Anstalt belastet. §§ 49 g–i.[^41]
+<sup>2</sup> Ausgaben im Zusammenhang mit der Aufsichtstätigkeit über eine selbstständige Anstalt werden der Anstalt belastet. §§ 49 g–i.[^42]
 
 ###### § 50 Spezialkommissionen
 
@@ -661,11 +663,11 @@ Geschäftsleitung und ständige Kommissionen können zu Gegenständen ihres Aufg
 
 Gelangt eine Kommission zu wichtigen Bemerkungen oder Anträgen, hat sie vor dem Abschluss ihrer Beratungen der zuständigen Behörde die Möglichkeit zur Stellungnahme zu bieten.
 
-###### § 52[^42] Vertretung des Regierungsrates
+###### § 52[^43] Vertretung des Regierungsrates
 
 <sup>1</sup> Der Regierungsrat hat das Recht, seine Vorlagen in den Kommissionen durch ein Mitglied vertreten zu lassen.
 
-<sup>2</sup> Die Mitglieder des Regierungsrates können dafür auch Angestellte der Verwaltung und sachverständige Dritte zur Mitwirkung heranziehen.[^6]
+<sup>2</sup> Die Mitglieder des Regierungsrates können dafür auch Angestellte der Verwaltung und sachverständige Dritte zur Mitwirkung heranziehen.22
 
 ###### § 53 Öffentlichkeit
 
@@ -699,7 +701,7 @@ Die Interfraktionelle Konferenz besteht aus zwei Mitgliedern jeder Fraktion.
 
 ###### § 58 Änderung bisherigen Rechts
 
-Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten (Haftungsgesetz) vom 14. September 1969[^32] wird wie folgt geändert: . . .[^43]
+Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten (Haftungsgesetz) vom 14. September 1969[^32] wird wie folgt geändert: . . .[^44]
 
 ###### § 59 Aufhebung bisherigen Rechts
 
@@ -713,7 +715,7 @@ Vor Inkrafttreten dieses Gesetzes eingereichte parlamentarische Vorstösse werde
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens[^44].
+<sup>2</sup> Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens[^45].
 
 [^1]: Fassung gemäss G vom 19. März 2007 (OS 62, 186). In Kraft seit 20. Mai 2007.
 [^2]: OS 48, 158.
@@ -754,10 +756,11 @@ Vor Inkrafttreten dieses Gesetzes eingereichte parlamentarische Vorstösse werde
 [^37]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 [^38]: LS 611.
 [^39]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
-[^40]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. November 2007 (OS 62, 420).
-[^41]: Aufgehoben durch G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai 1999 (OS 55, 179).
-[^42]: Fassung gemäss G vom 8. Dezember 1991 (OS 52, 56). In Kraft seit 25. Juli 1992 (OS 52, 159).
-[^43]: Text siehe OS 48, 158.
-[^44]: In Kraft seit 1. Oktober 1981 (OS 48, 181).
-[^45]: Obsolet.
+[^40]: Eingefügt durch G vom 17. Januar 2011 (OS 66, 325; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
+[^41]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. November 2007 (OS 62, 420).
+[^42]: Aufgehoben durch G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai 1999 (OS 55, 179).
+[^43]: Fassung gemäss G vom 8. Dezember 1991 (OS 52, 56). In Kraft seit 25. Juli 1992 (OS 52, 159).
+[^44]: Text siehe OS 48, 158.
+[^45]: In Kraft seit 1. Oktober 1981 (OS 48, 181).
 [^46]: Obsolet.
+[^47]: Obsolet.
