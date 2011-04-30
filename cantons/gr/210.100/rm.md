@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "rm"
-version: "2011-04-18"
-source: "https://www.lexfind.ch/tolv/49357/rm"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/49359/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -1974,14 +1974,15 @@ tar la mesiraziun
 ziun funsila èn decisivas las prescripziuns federalas e chantunalas.
 funsila
 Art. 111
-1
 IV. Archivs
 ... 5 )
 publics 4 )
 2
 ... 6 )
 3
-Tras in'ordinaziun 7 ) po la regenza reglar l'administraziun d'archivs publics. Ella è autorisada da prender mesiras per render accessibels ils ar1) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+Tras in'ordinaziun 7 ) po la regenza reglar l'administraziun d'archivs publics. Ella è autorisada da prender mesiras per render accessibels ils ar1
+
+1) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
 
 vigur il 1. da schaner 2011
 2) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
@@ -2354,7 +2355,7 @@ chantun Grischun dals 6 da december 2004, DG 801.100; entrada en vigur il
 1. da november 2005
 3) DG 915.100
 4) versiun tenor l'art. 48 cifra 1 da la lescha davart l'assicuranza d'edifizis, DG
-850.100; entrà en vigur il 1. da schaner 2011
+830.100; entrà en vigur il 1. da schaner 2011
 1-7-2011
 
 39
@@ -2495,12 +2496,13 @@ VII. Responsabladad
 VIII. Disposiziuns executivas
 
 Art. 141
-1
 L'indriz dal register funsil succeda tenor vischnancas politicas, er sch'il
 circul da register funsil cumpiglia pliras vischnancas.
 2 2)
 La regenza è autorisada d'ordinar, en tge successiun ed entaifer tge tertermin che las singulas vischnancas ston far la mesiraziun ed endrizzar il
 register funsil. Las decisiuns da la regenza èn definitivas.
+1
+
 Art. 142
 La responsabladad da dretg civil sa drizza tenor l'artitgel 955 alineas 1 e 2 3).
 e 2 3).

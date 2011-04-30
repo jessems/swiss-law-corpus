@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2011-04-18"
-source: "https://www.lexfind.ch/tolv/49357/de"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/49359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -139,13 +139,12 @@ unverzüglich der kantonalen Steuerverwaltung zur Kenntnis. Bei der
 Gemeinde aufbewahrte letztwillige Verfügungen und Erbverträge sind
 dem Bezirksgericht weiterzuleiten. 6)
 Art. 15
+1
 3. Die Regierung
 Die Regierung ist in folgenden Fällen zuständig:
 1. Art. 30 Abs. 1, Bewilligung von Namensänderungen; 7)
 2. Art. 57 Abs. 3, 78 und 89 Abs. 1, Klage auf Aufhebung einer juristischen Person;
 3. 8)Art. 106 Abs. 1, Klage auf Ungültigerklärung der Ehe; 9)
-1
-
 1) Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 3
 2)
 
@@ -176,7 +175,7 @@ Zivilrecht delegiert; am 1. Januar 2009 in Kraft getreten.
 210.100
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-1)Art. 9 Abs. 2 PartG, Klage auf Ungültigkeit der eingetragenen Partnerschaft; 2)
+1)Art. 9 Abs. 2 PartG, Klage auf Ungültigkeit der eingetragenen PartPartnerschaft; 2)
 5. Art. 882, Überwachung der Auslösung von Gülten;
 6. Art. 885, Ermächtigung zur Annahme von Viehverpfändungen;
 7. Art. 907, Bewilligung zum Betrieb des Pfandleihgewerbes;
@@ -238,7 +237,8 @@ rechtspflegegesetzes 2).
 3 4)
 Entscheide der Regierung, der kantonalen Departemente und anderer
 kantonaler Instanzen auf dem Gebiete des Zivilrechtes können mit Berufung gemäss Zivilprozessordnung 5) an das Kantonsgericht weitergezogen
-werden, wenn nach übergeordnetem Recht eine letztinstanzliche Beurteilung durch ein kantonales Gericht erforderlich ist.
+weitergezogen werden, wenn nach übergeordnetem Recht eine
+letztinstanzliche Beurteilung durch ein kantonales Gericht erforderlich ist.
 1
 
 2.
@@ -431,7 +431,7 @@ c) hebt eine Stiftung auf, wenn deren Zweck unerreichbar geworden ist;
 d) klagt auf Aufhebung einer Stiftung, wenn der Zweck der Stiftung widerrechtlich oder unsittlich geworden ist.
 3 7)
 Die Regierung erlässt eine Verordnung betreffend die Aufsicht über die
-Stiftungen des privaten und des öffentlichen Rechts 8).
+die Stiftungen des privaten und des öffentlichen Rechts 8).
 
 1) Einfügung gemäss GRB vom 20. Oktober 2004, B vom 29. Juni 2004, 1027;
 
@@ -985,6 +985,13 @@ a) Ärztliche
 Einweisung
 b) Verfahren
 
+c) Prüfungs- und
+Orientierungspflicht der Anstalt
+
+4. Entscheid der
+Vormundschaftsbehörde
+a) Untersuchung
+
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 Art. 54
@@ -1014,21 +1021,13 @@ nach Rücksprache mit der Einweisungsinstanz.
 3
 Fällt der Grund für eine fürsorgerische Freiheitsentziehung erst später
 weg, beantragt die Klinik bei behördlicher Einweisung der Vormundschaftsbehörde die Entlassung. In den übrigen Fällen verfügt sie die Entlassung selbst.
-
-c) Prüfungs- und
-Orientierungspflicht der Anstalt
-
-1
-
-4. Entscheid der
-Vormundschaftsbehörde
-a) Untersuchung
-
 1
 
 Art. 57
 Der Vormundschaftspräsident trifft alle zur Abklärung des Falles sachdienlichen Erhebungen. Im Falle der Bevormundung wegen Geisteskrankheit oder Geistesschwäche sowie der fürsorgerischen Freiheitsentziehung
 holt er die von Gesetzes wegen notwendigen Gutachten der Sachverständigen ein (Art. 374, 397e Ziff. 5).
+
+1
 
 1) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
 
@@ -1727,7 +1726,8 @@ Vertiefungen eingelassen werden, die weiter als bis auf 5 cm an die Mittellinie 
 Im übrigen ist für die Unterhaltspflicht gemeinschaftlicher Brandmauern
 Artikel 698 massgebend.
 Art. 100
-1)Stützmauern zur Erhaltung des gewachsenen Bodens gehören dem
+1 1)
+Stützmauern zur Erhaltung des gewachsenen Bodens gehören dem
 Eigentümer des Grundstücks, auf welchem sie errichtet worden sind, und
 sind von ihm zu unterhalten.
 2
@@ -1739,7 +1739,6 @@ der Grenze zusteht, nach deren Erstellung bauliche Veränderungen trifft,
 welche für ihn die nachbarrechtliche Pflicht zur Erstellung einer Stützmauer begründen würden, kann von ihm die Erwerbung des Miteigentums
 an der bestehenden Stützmauer durch Einkauf verlangt werden. Artikel 98
 Absätze 3 bzw. 4 dieses Gesetzes ist sinngemäss anwendbar.
-1
 
 1) Fassung gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden
 
@@ -1842,6 +1841,7 @@ Holzes nötigenfalls durch Riesen zu verlangen.
 Das Riesen soll, wenn tunlich, im Winter und unter grösster Schonung
 der tiefer gelegenen Grundstücke geschehen.
 Art. 106
+1
 Wenn die beteiligten Grundeigentümer die Anlage eines Feld- und Waldweges mit Mehrheit nach Personen und nach der am Unternehmen
 beteiligten Bodenfläche beschliessen, ist jeder von ihnen verpflichtet, den
 dafür benötigten Boden gegen Entschädigung zur Verfügung zu stellen.
@@ -1854,8 +1854,6 @@ sind, verbunden. Weitere Grundeigentümer können die Mitberechtigung
 nachträglich durch Einkauf erwerben.
 3
 Vorbehalten bleiben die Bestimmungen über Bodenverbesserungen.
-1
-
 Art. 107
 Die üblichen Winterwege sollen, entgegenstehende Übungen oder Verträge vorbehalten, in der Regel nur bei Schlittbahn oder gefrorenem Boden benutzt werden. Wenn Dringlichkeit vorliegt und ein anderer geeigneter Weg nicht vorhanden ist, kann ausnahmsweise von Mitte Februar bis
 1. März auch über schneefreien und nicht gefrorenen Boden gefahren wer-
@@ -1900,13 +1898,6 @@ Art. 110
 Für die Vermarchung und Grenzbereinigung in der Grundbuchvermessung III. Vermarchung
 bei der Grundsind die eidgenössischen und kantonalen Vorschriften massgebend.
 buchvermessung
-Art.
-1
-... 5)
-
-111
-IV. Öffentliche
-Archive 4)
 
 1) Fassung gemäss Anhang Ziffer 1 EGzZPO, KA 2010, S. 2483 ff; am 1. Januar
 
@@ -1915,24 +1906,28 @@ Archive 4)
 
 2011 in Kraft getreten
 3) SR 272
-4) Fassung gemäss Art. 49 KNHG, BR 496.000; am 1. Mai 2011 in Kraft getreten
-5) Aufgehoben gemäss Art. 49 KNHG, BR 496.000; am 1. Mai 2011 in Kraft ge-
 
-treten
 1.07.2011
 
 33
 
 210.100
 
+IV. Öffentliche
+Archive 1)
+
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-... 1)
-Die Regierung kann auf dem Verordnungswege 2) die Verwaltung öffentlicher Archive regeln. Sie ist befugt, Massnahmen zu ergreifen, um die
+
+Art. 111
+1
+... 2)
+2
+... 3)
+3
+Die Regierung kann auf dem Verordnungswege 4) die Verwaltung öffentlicher Archive regeln. Sie ist befugt, Massnahmen zu ergreifen, um die
 Archive von Gemeinden, Korporationen und öffentlich-rechtlichen Institutionen der Forschung zugänglich zu machen.
 4
-... 3)
-2
-3
+... 5)
 
 E.
 I. Benutzung
@@ -1966,16 +1961,16 @@ einem grösseren Umkreis unentbehrlich ist;
 3. wenn dadurch der Wasserstand oder Wasserlauf eines öffentlichen
 Gewässers in erheblicher Weise nachteilig beeinflusst wird;
 4. wenn die Ableitung über die Kantonsgrenze erfolgen soll.
-2
-Aus Gründen des öffentlichen Wohles kann die Regierung die Bewilligung verweigern oder an sichernde Bedingungen knüpfen.
-3
-Dieser Artikel findet vorbehältlich abweichender Bestimmungen des öffentlichen Rechts auch auf die öffentlichen Gewässer Anwendung.
 
-1) Aufgehoben gemäss Art. 49 KNHG, BR 496.000; am 1. Mai 2011 in Kraft ge-
+1) Fassung gemäss Art. 49 KNHG, BR 496.000; am 1. Mai 2011 in Kraft getreten
+2) Aufgehoben gemäss Art. 49 KNHG, BR 496.000; am 1. Mai 2011 in Kraft ge-
 
 treten
-2) BR 490.150
 3) Aufgehoben gemäss Art. 49 KNHG, BR 496.000; am 1. Mai 2011 in Kraft ge-
+
+treten
+4) BR 490.150
+5) Aufgehoben gemäss Art. 49 KNHG, BR 496.000; am 1. Mai 2011 in Kraft ge-
 
 treten
 
@@ -1987,15 +1982,19 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
+2
+Aus Gründen des öffentlichen Wohles kann die Regierung die Bewilligung verweigern oder an sichernde Bedingungen knüpfen.
+3
+Dieser Artikel findet vorbehältlich abweichender Bestimmungen des öffentlichen Rechts auch auf die öffentlichen Gewässer Anwendung.
+
 Art. 114
+1
 Bäche, die nachweislich im Privateigentum stehen, gehören den Eigen- III. Private Bäche
 tümern der Grundstücke, welche sie berühren. Kein Eigentümer darf ihren
 Lauf zum Nachteil eines anderen Mitberechtigten verändern. Die Eigentümer sind verpflichtet, überschüssiges Wasser an Eigentümer anderer
 Grundstücke abzugeben, soweit es zu deren Bewirtschaftung, insbesondere auch Bewässerung, notwendig ist.
 2
 Bestehende, davon abweichende Rechtsverhältnisse bleiben vorbehalten.
-1
-
 Art. 115
 1
 Die Eigentümer von Heilquellen dürfen diese weder willkürlich verder- IV. Heilquellen
@@ -2028,13 +2027,6 @@ Die nicht nachweislich im Privateigentum stehenden Gewässer (Flüsse, IV. Öffe
 Seen, Bäche), Strassen und Plätze sind zum Gemeingebrauch bestimmte Sachen
 1. Eigentum
 Sachen.
-2
-Sie sind als Eigentum der politischen Gemeinde anzusehen, vorbehalten
-die dem Staate gehörenden Strassen.
-3
-Den Flüssen und Bächen sind Quellen von solcher Mächtigkeit, dass ihr
-Abfluss von Anfang an den Charakter eines Baches oder Flusses hat,
-gleichgestellt.
 
 1) Fassung gemäss Art. 49 KNHG, BR 496.000; am 1. Mai 2011 in Kraft getreten
 
@@ -2045,10 +2037,17 @@ gleichgestellt.
 210.100
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+Sie sind als Eigentum der politischen Gemeinde anzusehen, vorbehalten
+die dem Staate gehörenden Strassen.
+3
+Den Flüssen und Bächen sind Quellen von solcher Mächtigkeit, dass ihr
+Abfluss von Anfang an den Charakter eines Baches oder Flusses hat,
+gleichgestellt.
+4
 Wenn Gewässer oder Strassen das Gebiet von zwei Gemeinden trennen,
 wird vermutet, ihre Mitte bilde die Grenze zwischen dem Gebiet und dem
 Eigentum der beiden Gemeinden.
-4
+2
 
 2. Gemeingebrauch und Sondernutzung
 
@@ -2078,6 +2077,8 @@ I. Weidrechte
 2. Anspruch auf
 Ablösung
 
+36
+
 Dienstbarkeiten an Grundstücken und Gemeinatzung
 
 Art. 122
@@ -2092,13 +2093,8 @@ Schadenersatz verlangen.
 Art. 123
 Der Belastete ist berechtigt, das Weidrecht gegen volle Entschädigung
 abzulösen.
-2
-Vorbehalten bleiben die Bestimmungen der Forstgesetzgebung betreffend Ablösung aus forstpolizeilichen Gründen. 1)
+
 1
-
-1) Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
-
-36
 
 1.07.2011
 
@@ -2106,7 +2102,12 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
+Vorbehalten bleiben die Bestimmungen der Forstgesetzgebung betreffend Ablösung aus forstpolizeilichen Gründen. 1)
+
+2
+
 Art. 124
+1
 Wenn eine Gemeinde oder Genossenschaft auf Boden einer anderen Ge- 3. Ablösung
 meinde oder Genossenschaft ein Weidrecht hat, ist die berechtigte Korpo- gegen
 Bodenabtretung
@@ -2116,8 +2117,6 @@ abgetreten wird.
 2
 Denselben Anspruch haben auch private Alpeigentümer, welche für ihr
 Vieh einer Schneeflucht bedürfen.
-1
-
 Art. 125
 Das Beholzungsrecht darf nur innert den von der Forstwirtschaft gebote- II. Beholzungsnen Schranken ausgeübt werden. Wird es infolge Misswirtschaft nötig, die recht
 1. Ausübung
@@ -2130,11 +2129,11 @@ Der Belastete ist berechtigt, Beholzungsrechte abzulösen, indem er nach 2. Abl�
 Wahl des Berechtigten diesem den entsprechenden Wertbetrag zahlt oder
 ihm einen Teil des belasteten Waldes zu Eigentum abtritt.
 2
-Die Bestimmungen der Forstgesetzgebung sind vorbehalten. 1)
+Die Bestimmungen der Forstgesetzgebung sind vorbehalten. 2)
 Art. 127
 1
 Waldstreueberechtigungen dürfen nur im Rahmen der forstpolizeilichen III. Waldstreuerecht
-Vorschriften ausgeübt werden. 2)
+Vorschriften ausgeübt werden. 3)
 2
 Für die Ablösung dieser Berechtigung ist Artikel 126 dieses Gesetzes
 sinngemäss anwendbar.
@@ -2146,13 +2145,9 @@ werden. Durch Umstellung der Betriebsart darf die Beanspruchung der
 Gemeinatzung durch den einzelnen nicht unbillig ausgedehnt werden.
 Zum Erlass der für die Durchführung dieser Grundsätze erforderlichen
 Bestimmungen ist die Gemeinde zuständig.
-2
-Die Ablösung der Gemeinatzung auf privaten Grundstücken ist gewährleistet.
-3
-Jede Gemeinde kann den Loskauf der Gemeinatzung für ihr Gebiet oder,
-wo besondere Gründe hiefür vorliegen, auch nur für einen Teil desselben
 1) Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
 2) Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
+3) Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
 
 1.07.2011
 
@@ -2161,6 +2156,10 @@ wo besondere Gründe hiefür vorliegen, auch nur für einen Teil desselben
 210.100
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+Die Ablösung der Gemeinatzung auf privaten Grundstücken ist gewährleistet.
+3
+Jede Gemeinde kann den Loskauf der Gemeinatzung für ihr Gebiet oder,
+wo besondere Gründe hiefür vorliegen, auch nur für einen Teil desselben
 beschliessen. Solange der allgemeine Loskauf nicht erfolgte, ist es Sache
 der Losgekauften, ihre entlasteten Grundstücke durch Einfriedung oder
 Abhütung gegen den gemeinen Weidgang zu schützen.
@@ -2174,6 +2173,7 @@ dient, kann sie mit Bewilligung der Regierung eingeführt werden, wenn
 und soweit sie nicht durch Loskauf aufgehoben oder abgelöst worden ist.
 Der Entscheid der Regierung ist endgültig. Die Einführung kann nur mit
 Zustimmung von zwei Dritteln sämtlicher Grundeigentümer, welche mindestens zwei Drittel des der Atzung unterliegenden Bodens gehört, beschlossen werden.
+2
 
 H.
 I. Einseitige
@@ -2203,7 +2203,6 @@ Massgabe ihrer Entstehung.
 Art. 131
 1
 Ein gesetzliches Pfandrecht besteht:
-1. für die auf die Grundstücke entfallenden Wertzuwachs-, Handänderungs- und Liegenschaftssteuern von Kanton, Gemeinden und übrigen öffentlich-rechtlichen Körperschaften;
 
 1) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
 
@@ -2219,7 +2218,10 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 210.100
 
-1)für die Kosten der Ersatzvornahme der Gemeinde und des Kantons
+1.
+
+für die auf die Grundstücke entfallenden Wertzuwachs-, Handänderungs- und Liegenschaftssteuern von Kanton, Gemeinden und übrigen öffentlich-rechtlichen Körperschaften;
+2. 1)für die Kosten der Ersatzvornahme der Gemeinde und des Kantons
 gemäss Artikel 73 Absatz 3, Artikel 79 Absatz 4, Artikel 84 Absatz 3
 und Artikel 94 Absatz 3 des kantonalen Raumplanungsgesetzes 2).
 2
@@ -2230,9 +2232,6 @@ elektrische Anlagen, Quartierplanungen, Baulandumlegungen und
 dergleichen), unter Ausschluss der wiederkehrenden Benutzungsgebühren;
 3. für die vom Grundeigentümer geschuldeten Beiträge gemäss Artikel
 33 des Meliorationsgesetzes. 5)
-
-2.
-
 Art. 132
 1 6)
 Das gesetzliche Pfandrecht entsteht mit der öffentlich-rechtlichen For- 3. Entstehung und
@@ -2248,11 +2247,7 @@ Weise unter, erlischt in jedem Falle auch das Pfandrecht.
 4
 Pfandrechte, die noch nicht eingetragen sind, verwirken nach Ablauf von
 fünf Jahren seit Ende des Kalenderjahres, in welchem der forderungsbegründende Tatbestand eingetreten ist.
-Art. 133
-1
-Wer ein gesetzliches Pfandrecht geltend macht oder dessen Erlöschen 4. Verfahren
-durch Eintragung in das Grundbuch hindern will, hat eine anfechtbare
-Pfandrechtsverfügung zu erlassen.
+
 1) Fassung gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden
 
 vom 6. Dezember 2004; BR 801.100; am 1. November 2005 in Kraft getreten
@@ -2264,7 +2259,7 @@ vom 6. Dezember 2004; BR 801.100; am 1. November 2005 in Kraft getreten
 
 vom 6. Dezember 2004; BR 801.100; am 1. November 2005 in Kraft getreten
 5) BR 915.100
-6) Fassung gemäss Artikel 48 Ziffer 1 Gebäudeversicherungsgesetz; BR 850.100
+6) Fassung gemäss Artikel 48 Ziffer 1 Gebäudeversicherungsgesetz; BR 830.100
 
 am 1. Januar 2011 in Kraft getreten.
 1.07.2011
@@ -2273,7 +2268,19 @@ am 1. Januar 2011 in Kraft getreten.
 
 210.100
 
+4. Verfahren
+
+5. Löschung im
+Grundbuch
+
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
+
+Art. 133
+1
+Wer ein gesetzliches Pfandrecht geltend macht oder dessen Erlöschen
+durch Eintragung in das Grundbuch hindern will, hat eine anfechtbare
+Pfandrechtsverfügung zu erlassen.
+2
 Diese ist kurz zu begründen und hat insbesondere den Pfandeigentümer,
 den Pfandgegenstand, die pfandgesicherte Forderung samt Zinsen und
 Kosten, den Schuldner der öffentlichen Forderung, die Berechnungsgrundlagen der Forderung zu bezeichnen und eine Rechtsmittelbelehrung
@@ -2286,13 +2293,6 @@ vorläufigen Eintragung zu erlassen.
 4
 Die Pfandrechtsverfügung unterliegt den gleichen Einsprache- und Anfechtungsmöglichkeiten wie die gesicherte Forderung. Dem mit dem
 Schuldner nicht identischen Pfandeigentümer ist, soweit erforderlich, Akteneinsicht zu gewähren.
-2
-
-5. Löschung im
-Grundbuch
-
-I. Vollziehungsund Ausführungsverordnung
-
 Art. 134
 Die Vormerkung und die Eintragung des Pfandrechtes werden mit Bewilligung des Berechtigten oder auf Anordnung des Richters gelöscht.
 2
@@ -2309,7 +2309,8 @@ Fahrnispfand
 
 Art. 136
 1
-Der Grosse Rat ist zuständig zum Erlass einer Verordnung über die Viehverpfändung, 2) in der die Kreise und Beamten bezeichnet werden.
+I. VollziehungsDer Grosse Rat ist zuständig zum Erlass einer Verordnung über die Viehund Ausführungsverpfändung, 2) in der die Kreise und Beamten bezeichnet werden.
+verordnung
 2
 Die Regierung ist zuständig zum Erlass einer Verordnung über die Ausübung des Pfandleihe- und Trödlergewerbes. 3)
 
@@ -2379,9 +2380,9 @@ und Soziales zuständig
 210.100
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-1)Der Entscheid der Aufsichtsbehörde kann mit Grundbuchbeschwerde
+2 1)
+Der Entscheid der Aufsichtsbehörde kann mit Grundbuchbeschwerde
 innert 30 Tagen an das Kantonsgericht weitergezogen werden. Das Verfahren richtet sich nach der Zivilprozessordnung 2).
-2
 
 V. Gebühren
 

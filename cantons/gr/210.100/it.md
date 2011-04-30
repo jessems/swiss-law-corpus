@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "it"
-version: "2011-04-18"
-source: "https://www.lexfind.ch/tolv/49357/it"
+version: "2011-05-01"
+source: "https://www.lexfind.ch/tolv/49359/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -560,7 +560,6 @@ feb. 2008
 legali
 
 Legge d'introduzione al Codice civile svizzero
-
 Art. 25a 1)
 1 3)
 In virtù della legge sulla giustizia amministrativa 4) le decisioni dell'autorità di vigilanza e di modificazione possono essere impugnate dinanzi al
@@ -623,7 +622,6 @@ Legge d'introduzione al Codice civile svizzero
 210.100
 
 Art. 29
-1
 Per la validità di risoluzioni dell'assemblea sociale e della direzione è IV. Votazioni
 necessario, per legge, che per quanto possibile tutti i membri siano stati
 convocati alla rispettiva seduta. Le risoluzioni sono prese a maggioranza
@@ -633,6 +631,8 @@ Per i consorzi con diritto a quote è necessaria la maggioranza delle quote
 rappresentate per la validità delle risoluzioni dell'assemblea sociale. A
 ogni quota intera spetta un voto intero. Frazioni di una quota hanno un
 diritto di voto corrispondente alla rispettiva frazione.
+1
+
 Art. 30
 Ogni socio ha per legge il diritto di contestare le risoluzioni del consorzio V. Contestazioni
 di risoluzioni
@@ -883,7 +883,6 @@ Legge d'introduzione al Codice civile svizzero
 210.100
 
 Art. 45
-1
 Se la sfera delle competenze dell'autorità tutoria comprende più comuni, 3. Competenza
 è considerato sede dell'autorità tutoria e quindi anche domicilio del per territorio
 tutelato ai sensi dell'articolo 25 capoverso 2 quel comune:
@@ -899,6 +898,8 @@ Il Tribunale cantonale può decidere il trasferimento della tutela
 all'autorità tutoria del circolo di attinenza, se un cittadino del Cantone
 residente deve essere tutelato o è già tutelato fuori della sfera di
 competenza dell'autorità tutoria del circolo di attinenza.
+1
+
 Art. 46
 1
 Le autorità tutorie prelevano tasse dalle persone, per le quali viene 4. Copertura
@@ -1025,8 +1026,7 @@ concerpsichicamente malata, i medici abilitati nel Cantone possono disporre il s
 nenti la privaziocollocamento in uno stabilimento adeguato anche senza l'approvazione ne della libertà a
 scopo di assistendell'autorità tutoria.
 Art. 55
-1 1)
-Se lo stato della persona interessata lo consente, ogni istanza che
+1)Se lo stato della persona interessata lo consente, ogni istanza che
 dispone il collocamento deve spiegare alla stessa i motivi della misura e
 informarla in ogni caso per iscritto che tale misura può essere impugnata
 entro dieci giorni presso il tribunale distrettuale.
@@ -1036,6 +1036,7 @@ in questo caso la competente autorità tutoria deve inoltre essere informata
 immediatamente dopo il collocamento.
 3
 Per l'esecuzione si può all'occorrenza fare capo all'aiuto della polizia.
+1
 
 za
 a) Collocamento
@@ -1136,8 +1137,7 @@ Legge d'introduzione al Codice civile svizzero
 210.100
 
 Art. 60
-1 2)
-Laddove il diritto federale prevede il consenso dell'autorità tutoria di II. Procedura
+2)Laddove il diritto federale prevede il consenso dell'autorità tutoria di II. Procedura
 al
 vigilanza oppure le affida la decisione, per la procedura dinanzi al tribu- dinanzi
 tribunale
@@ -1154,6 +1154,8 @@ ha presentato una relativa proposta.
 Se si accetta la proposta dell'autorità tutoria, le spese sono di regola da
 addossare all'interessato; se la proposta è respinta le spese sono a carico
 della cassa del tribunale.
+1
+
 Art. 61
 1 5)
 Le decisioni dell'autorità tutoria possono essere impugnate entro dieci 2. Il tribunale
@@ -2052,7 +2054,6 @@ Legge d'introduzione al Codice civile svizzero
 210.100
 
 Art. 113
-1
 La deviazione o il cambiamento del deflusso di una sorgente o di un II. Deviazione di
 di altre
 altro corso d'acqua privato, come pure dell'acqua freatica necessita sorgenti,
@@ -2071,6 +2072,8 @@ o subordinarla a condizioni cautelari.
 3
 Il presente articolo è applicabile anche alle acque pubbliche, riservate le
 disposizioni diverse del diritto pubblico.
+1
+
 Art. 114
 I ruscelli che sono comprovatamente di proprietà privata, appartengono ai III. Ruscelli
 proprietari dei fondi che essi costeggiano. Nessun proprietario può privati
@@ -2288,13 +2291,13 @@ Art. 129
 Sono applicabili le prescrizioni del CC 2) concernenti la purgazione delle
 ipoteche (art. 828 e 829).
 Art. 130
-1
 Un'ipoteca legale a carico del fondo gravato per crediti di diritto
 pubblico sussiste soltanto se il diritto cantonale lo prevede. L'ipoteca
 legale prevale sugli altri pegni soltanto nei casi citati nella legge.
 2 3)
 I pegni che prevalgono su tutti gli altri, tra di loro occupano lo stesso
 rango. Le altre ipoteche legali ottengono il rango secondo la loro costituzione.
+1
 
 1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
@@ -2311,7 +2314,6 @@ Legge d'introduzione al Codice civile svizzero
 210.100
 
 Art. 131
-1
 2. Le singole
 Un'ipoteca legale sussiste:
 ipoteche
@@ -2331,6 +2333,8 @@ pubblica (correzioni di fiumi, arginamenti di torrenti, impianti viari,
 acquedotti, canalizzazioni, impianti elettrici, pianificazioni di quartiere, ricomposizioni particellari e simili) fatta eccezione per le periodiche tasse di utilizzazione;
 3. per i contributi dovuti dal proprietario del fondo giusta l'articolo 33
 della legge sulle bonifiche fondiarie. 5)
+1
+
 Art. 132
 6)L'ipoteca legale si costituisce con il credito di diritto pubblico, ma si 3. Costituzione e
 estingue se entro due anni dalla data di scadenza non viene iscritta a regi- durata
@@ -2362,7 +2366,7 @@ Grigioni del 6 dic. 2004; CSC 801.100; entrata in vigore il 1° nov. 2005
 5) CSC 915.100
 6) Testo giusta art. 48 n. 1 della legge concernente l'assicurazione fabbricati; CSC
 
-850.100; entrato in vigore il 1° gennaio 2011
+830.100; entrato in vigore il 1° gennaio 2011
 1.7.2011
 
 37
@@ -2776,12 +2780,13 @@ Art. 161
 Il Governo fissa la data dell'entrata in vigore 3) della presente legge dopo
 la sua accettazione da parte del Popolo.
 Art. 162
-1
 A tal data sono abrogati tutti gli atti legislativi in coraddizione alla presente legge, segnatamente la legge del 5 marzo 1944 4) d'introduzione al
 codice civile (LICC).
 2
 Se in atti legislativi vigenti è fatto riferimento a disposizioni abrogate
 dalla presente legge, vengono applicate le relative disposizioni della presente legge o dell'ordinanza emanata con la stessa.
+1
+
 Art. 163
 Le leggi qui di seguito elencate vengono adeguate alla legge d'introduzione al codice civile e modificate come segue:
 1. ... 5)
