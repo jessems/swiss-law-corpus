@@ -4,8 +4,8 @@ sr: "414.131.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853"
 title: "Verordnung des ETH-Rates vom 31. Mai 1995 über die Gebühren im Bereich der Eidgenössischen Technischen Hochschulen (Gebührenverordnung ETH-Bereich)"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20080801-de-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20110501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20110501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,10 @@ der Eidgenössischen Technischen Hochschulen
 414.131.7
 
 (Gebührenverordnung ETH-Bereich)1
-vom 31. Mai 1995 (Stand am 1. August 2008)
+vom 31. Mai 1995 (Stand am 1. Mai 2011)
 
 Der ETH-Rat,2
 gestützt auf Artikel 34d Absatz 3 des ETH-Gesetzes vom 4. Oktober 19913,4
-nach Anhören des Eidgenössischen Finanzdepartementes,
 verordnet:
 
 1. Abschnitt: Geltungsbereich
@@ -30,13 +29,16 @@ erbrachten Lehrveranstaltungen, Verwaltungshandlungen und Dienstleistungen
 sowie für die Gewährung von Parkplätzen im ETH-Bereich.
 
 2. Abschnitt: Schulgeld und andere Benutzungsgebühren
-Art. 2
+Art. 25
 
-Schulgeld für das Diplomstudium
+Schulgeld für das Bachelor- und das Masterstudium
 
-1 Die Studierenden entrichten für jedes Semester ein Schulgeld (Anhang 1). Darin
+1 Die Studierenden entrichten für jedes Semester im Bachelor- und im Masterstu-
 
-eingeschlossen sind die Leistungen für:
+dium sowie an der ETH Lausanne für jedes Semester des «cours de mathématiques
+spéciales» (CMS) ein Schulgeld. Dies gilt auch für jedes angefangene Semester.
+2 Im Schulgeld eingeschlossen sind die Leistungen für:
+
 a.
 
 den Besuch der angekündigten Lehrveranstaltungen;
@@ -50,10 +52,6 @@ c.
 
 das Ablegen von Prüfungen.
 
-2 Sofern das Diplomsemester in der ersten Semesterhälfte beendet wird, entrichten
-
-die Studierenden dafür das halbe Schulgeld.
-
 AS 1995 3853
 1
 Fassung gemäss Ziff. I der V des ETH-Rates vom 3. April 2008, in Kraft seit
@@ -64,8 +62,11 @@ Fassung gemäss Ziff. I der V des ETH-Rates vom 3. April 2008, in Kraft seit
 3
 SR 414.110
 4
-Fassung gemäss Ziff. I der V des ETH-Rates vom 3. April 2008, in Kraft seit
-1. Aug. 2008 (AS 2008 2263).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit
+1. Mai. 2011 (AS 2011 1201).
+5
+Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit
+1. Mai. 2011 (AS 2011 1201).
 
 1
 
@@ -75,40 +76,50 @@ Hochschule
 
 3 Beurlaubte Studierende, Gaststudierende sowie Hörerinnen und Hörer entrichten
 
-für jede belegte Semesterwochenstunde ein Schulgeld, höchstens jedoch das für die
-Studierenden geltende (Anhang 1).
+für jede belegte Semesterwochenstunde ein Schulgeld. Dieses beträgt höchstens so
+viel wie das für die Studierenden geltende Schulgeld.
 4 Mobilitätsstudierende anderer Hochschulen sind längstens für zwei Semester von
 
 der Bezahlung des Schulgeldes befreit.
-Art. 3
+5 Die
 
-Schulgeld für besondere Lehrveranstaltungen der ETHZ
-
-1 Die Studierenden der Abteilung für Turn- und Sportlehrer der ETH Zürich (ETHZ)
-
-entrichten:
+Schulleitungen befreien Studierende anderer schweizerischer universitärer
+Hochschulen von der Bezahlung des Schulgeldes, wenn sie:
 a.
 
-im Grundstudium ein Schulgeld, das dem Schulgeld der Studierenden der
-übrigen Abteilungen entspricht;
+an ihrer Heimhochschule ein reguläres Schulgeld entrichten; und
 
 b.
 
-im Fachstudium die Hälfte des Schulgeldes;
+im Rahmen einer institutionellen Zusammenarbeit an einer ETH Lehrveranstaltungen besuchen.
 
-c.
+6 Für Studiengänge, die gemeinsam mit anderen Hochschulen durchgeführt werden,
 
-im Komplementärstudium bei der erstmaligen Einschreibung und vor Antritt
-zur Prüfung je ein halbes Schulgeld.
+regeln die Partner, an welcher Hochschule das Schulgeld entrichtet wird. Ist dies
+eine ETH, so entspricht das Schulgeld demjenigen nach Absatz 1.
+7 Studierende, die sowohl in einem Bachelor- als auch im daran anschliessenden
 
-2 Personen, die während oder nach dem Studium eine ergänzende Ausbildung im
+Masterstudium immatrikuliert sind, entrichten das Schulgeld nur einmal.
+8 Für die Masterarbeit ist in demjenigen Semester, in dem die Arbeit mehrheitlich
 
-Hinblick auf den Erwerb des Didaktischen Ausweises der ETHZ absolvieren, entrichten bei der erstmaligen Einschreibung zum Studiengang Didaktische Ausbildung
-und vor Antritt der Prüfung je ein halbes Schulgeld.
-3 Personen,
+durchgeführt wird, ein Schulgeld nach Absatz 1 zu entrichten.
+9 Die Höhe des Schulgeldes ist im Anhang Ziffer 1 geregelt.
 
-die didaktische Fächer als im Studienplan vorgesehenes Nebenfach
-belegen und später den Didaktischen Ausweis der ETHZ erwerben wollen, entrichten vor Antritt der Prüfung ein ganzes Schulgeld.
+Art. 36
+
+Schulgeld für die didaktische Ausbildung an der ETH Zürich
+
+Personen, die während oder nach dem Studium eine ergänzende didaktische Ausbildung an der ETH Zürich absolvieren, entrichten dafür folgendes Schulgeld:
+a.
+
+für die gesamte Ausbildung zum Erwerb des Titels «Master of Advanced
+Studies in Secondary and Higher Education (MAS SHE)» oder des Lehrdiploms: ein Schulgeld, das dem Semesterschulgeld nach Artikel 2 Absatz 1
+entspricht (ganzes Semesterschulgeld);
+
+b.
+
+für die gesamte Ausbildung zum Erwerb des Didaktik-Zertifikats: ein Schulgeld, das der Hälfte des Semesterschulgeldes nach Artikel 2 Absatz 1 entspricht (halbes Semesterschulgeld).
+
 Art. 4
 
 Gebühr für selbständige Arbeiten der Gaststudierenden und der
@@ -118,119 +129,133 @@ Hörer
 
 durch welche die Infrastruktur der ETH in Anspruch genommen wird, setzen die
 Schulleitungen Gebühren fest und ziehen sie ein.
-2 Als selbständig gelten Arbeiten, die weder Semester- noch Diplom- oder Doktor-
+2 Nicht als selbstständige Arbeiten gelten Semester-, Bachelor-, Master- und Doktor-
 
-arbeiten sind.
-Art. 5
+arbeiten.7
+6
+7
 
-Schulgeld für das Doktorat
-
-Die Doktorierenden entrichten ein pauschales Schulgeld, das vor der Anmeldung zur
-mündlichen Prüfung zu bezahlen ist.
-Art. 6
-
-Schulgeld und weitere Gebühren für Lehrveranstaltungen der
-Weiterbildung
-
-1 Wer an Nachdiplomstudiengängen teilnimmt, entrichtet für den ganzen Studien-
-
-gang ein Schulgeld, das dem zweifachen Semesterschulgeld für das Diplomstudium
-entspricht.
-2 Wer an Nachdiplomkursen teilnimmt, entrichtet für den ganzen Kurs ein Schul-
-
-geld, das dem Semesterschulgeld für das Diplomstudium entspricht.
 2
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit
+1. Mai. 2011 (AS 2011 1201).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit
+1. Mai. 2011 (AS 2011 1201).
 
 Gebührenverordnung ETH-Bereich
 
+Art. 58
+
 414.131.7
 
-3 Werden nur Teile eines Nachdiplomstudiengangs oder Nachdiplomkurses besucht,
+Schulgeld für das Doktorat
 
-so wird eine Hörer-Gebühr erhoben.
-4 Je nach Nachdiplomstudiengang oder Nachdiplomkurs ist zudem ein Kostenbeitrag
+1 Die Doktorierenden entrichten ein einmaliges pauschales Schulgeld.
+2 Die Höhe des Schulgeldes ist im Anhang geregelt.
+3 Das Schulgeld ist im Zeitpunkt der Anmeldung zur Doktorprüfung zu bezahlen.
 
-zur Deckung des Mehraufwandes wie Unterrichtsmaterial, Exkursionen und zusätzliches Personal zu leisten. Werden nur Teile eines Nachdiplomstudiengangs oder
-Nachdiplomkurses besucht, so ist der Kostenbeitrag anteilsmässig zu entrichten.
-5 Für die Teilnahme an Fortbildungskursen setzen die Anstaltsleitungen Gebühren
+Art. 69
 
-fest, welche die entstehenden Kosten decken, und ziehen sie ein. Diese Gebühren
-setzen sich zusammen aus dem Kursgeld und einem Beitrag an die Referentenspesen
-sowie die Kosten für die Verpflegung der Kursteilnehmerinnen und Kursteilnehmer.
-6 Über die Höhe des Kostenbeitrages nach Absatz 4 entscheiden im Einzelfall die
+Teilnahmegebühren sowie andere Gebühren für Programme
+der universitären Weiterbildung und für Fortbildungskurse
 
-Schulleitungen.
+1 Wer an einem Masterprogramm der universitären Weiterbildung «Master of Ad-
+
+vanced Studies (MAS)», «Master of Business Administration (MBA)», «Executive
+Master (EM)» teilnimmt, entrichtet für den ganzen Studiengang ein Schulgeld;
+dieses entspricht dem zweifachen Semesterschulgeld nach Artikel 2 Absatz 1.
+2 Wer an einem Weiterbildungsprogramm teilnimmt, das zu einem Weiterbildungs-
+
+zertifikat «Certificate of Advanced Studies (CAS)» oder -diplom «Diploma of
+Advances Studies (DAS)» führt, entrichtet für das ganze Programm ein Schulgeld;
+dieses entspricht dem Semesterschulgeld nach Artikel 2 Absatz 1.
+3 Für
+
+Weiterbildungsprogramme ist zudem ein marktüblicher Kostenbeitrag zur
+Deckung des Mehraufwandes wie zusätzliches Lehrpersonal, besondere Infrastruktur, Unterrichtsmaterial, Labor- und Administrationskosten zu leisten. Über die
+Höhe des Kostenbeitrages entscheiden die Schulleitungen im Einzelfall.
+
+4 Für die Teilnahme an Fortbildungskursen und die Nutzung des Angebots von
+
+Distance Education setzen die Anstaltsleitungen marktübliche Gebühren fest und
+ziehen sie ein.
+5 Im Falle der nicht termingerechten Abmeldung von einem Weiterbildungsprogramm oder einem Fortbildungskurs sowie bei einem Studienabbruch werden die
+Gebühren ganz oder teilweise eingefordert. Die Anstaltsleitungen regeln die Einzelheiten.
+
 Art. 7
 
 Gebühren für die Benutzung besonderer Einrichtungen
 
 Für die Benutzung von besonderen Einrichtungen wie Bibliotheken, Rechenzentren,
 Sprachzentren und Räumlichkeiten können die Anstaltsleitungen Gebühren festsetzen und einziehen, soweit die Benutzung nicht bereits durch andere Gebühren abgegolten ist.
-Art. 85
+Art. 810
 
 Erlass von Schulgeld und anderen Benutzungsgebühren
 
 Die Anstaltsleitungen können bedürftigen Personen auf Gesuch hin das Schulgeld
 und andere Benutzungsgebühren ganz oder teilweise erlassen.
-Art. 9
+8
+9
+10
 
-Befreiung von der Zahlung des Schulgeldes
-
-Bedienstete des ETH-Bereiches, die an Lehrveranstaltungen der Weiterbildung teilnehmen, sind von der Bezahlung des Schulgeldes befreit, wenn die Weiterbildung
-von den Vorgesetzten bewilligt worden ist.
-
-3. Abschnitt: Verwaltungsgebühren
-Art. 10
-1 Verwaltungsgebühren (Anhang 1) sind zu entrichten für:
-
-5
-
-a.
-
-die Anmeldung als Studierende oder Doktorierende an eine ETH;
-
-b.
-
-die Aufnahmeprüfungen für Studierende und Zulassungsprüfungen für Doktorierende;
-
-c.
-
-Abteilungswechsel;
-
-d.
-
-die Nichtbeachtung einer vorgeschriebenen Frist;
-
+Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit
+1. Mai. 2011 (AS 2011 1201).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit
+1. Mai. 2011 (AS 2011 1201).
 Fassung gemäss Ziff. I der V des ETH-Rates vom 3. April 2008, in Kraft seit
 1. Aug. 2008 (AS 2008 2263).
 
 3
 
 414.131.7
+Art. 9
 
 Hochschule
 
+Befreiung von der Zahlung des Schulgeldes
+
+1 Bedienstete des ETH-Bereiches, die an Lehrveranstaltungen der Weiterbildung
+
+teilnehmen, sind von der Bezahlung des Schulgeldes befreit, wenn die Weiterbildung von den Vorgesetzten bewilligt worden ist.
+2 Bedienstete des ETH-Bereiches, die sich als Hörerinnen oder Hörer einschreiben,
+
+sind von der Bezahlung des Schulgeldes befreit.11
+
+3. Abschnitt: Verwaltungsgebühren
+Art. 1012
+1 Verwaltungsgebühren sind zu entrichten für:
+
+a.
+
+die Anmeldung als Studierende oder Doktorierende an einer ETH;
+
+b.
+
+die Aufnahmeprüfungen für Studierende und die Zulassungsprüfungen für
+Doktorierende;
+
+c.
+
+den Studiengangwechsel;
+
+d.
+
+die Nichtbeachtung einer vorgeschriebenen Frist;
+
 e.
-
-den Ersatz bei Verlust der Legitimationskarte, des Studienbelegs, des Einschreibebogens und des Personalien-Datenblattes;
-
-f.
 
 die Wiederaufnahme nach einer Exmatrikulation;
 
+f.
+
+Stipendienfonds-Beiträge;
+
 g.
 
-die nicht termingerechte Abmeldung nach erfolgter Zulassung zum Nachdiplomstudium;
+die Behandlung von Wiedererwägungsgesuchen.
 
-h.
-
-die Unfallversicherung;
-
-i.
-
-Stipendienfonds-Beiträge.
-
-2 Die Anstaltsleitungen können weitere Gebühren festsetzen für:
+2 Die Höhe der Verwaltungsgebühren ist im Anhang Ziffer 2 geregelt.
+3 Die Schulleitungen können weitere Gebühren festsetzen für:
 
 a.
 
@@ -238,7 +263,15 @@ einfache Tätigkeiten der Verwaltung ohne besonderen Aufwand (Kanzleigebühr);
 
 b.
 
-Mahnungen.
+den Ersatz der Legitimationskarte oder von Dokumenten nach Verlust;
+
+c.
+
+Mahnungen;
+
+d.
+
+Prämien für die freiwillige Unfallversicherung.
 
 4. Abschnitt: Gebühren für Dienstleistungen der Anstalten
 Art. 11
@@ -248,6 +281,20 @@ Begriff
 1 Dienstleistungen im Sinne dieser Verordnung sind wissenschaftliche und techni-
 
 sche Leistungen, die von den Anstalten im Rahmen ihres Leistungsauftrags zugunsten Dritter erbracht werden.
+11
+12
+
+4
+
+Eingefügt durch Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit
+1. Mai. 2011 (AS 2011 1201).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit
+1. Mai. 2011 (AS 2011 1201).
+
+Gebührenverordnung ETH-Bereich
+
+414.131.7
+
 2 Forschungsaufträge und Forschungsbeteiligungen sind keine Dienstleistungen im
 
 Sinne dieses Abschnitts.
@@ -262,11 +309,9 @@ Art. 12
 
 Gebührenpflicht
 
-1 Gebührenpflichtig
+1 Gebührenpflichtig ist, wer eine Dienstleistung nach Artikel 11 Absatz 1 in An-
 
-ist, wer eine Dienstleistung nach Artikel 11 Absatz 1 in
-
-Anspruch nimmt.
+spruch nimmt.
 2 Sind für eine Dienstleistung mehrere Personen oder Institutionen gebührenpflich-
 
 tig, so haften sie für die Bezahlung der Gebühr solidarisch.
@@ -276,27 +321,16 @@ Art und Bemessung
 
 1 Die Anstaltsleitungen legen Art und Höhe der Gebühren fest. Sie berücksichtigen
 
-dabei den Grundsatz der Kostendeckung.
+dabei die Grundsätze der Kostendeckung und der Äquivalenz.13
 2 Bei den Gebührenansätzen sind der Umfang und die Schwierigkeit der Dienstleis-
 
 tung zu berücksichtigen.
 3 Bei der Kostenberechnung sind insbesondere zu berücksichtigen:
 
-4
-
-Gebührenverordnung ETH-Bereich
-
-414.131.7
-
-a.
-
-die Kosten für den Arbeitsaufwand des aus Mitteln des Bundes besoldeten
-Personals, einschliesslich der Sozialversicherungsbeiträge;
-
+a.14 die Kosten für den Arbeitsaufwand des eingesetzten Personals, einschliesslich der Sozialversicherungsbeiträge;
 b.
 
-die Kosten für den Arbeitsaufwand des zusätzlichen Personals, das für die
-Erbringung der Dienstleistung eingesetzt wird, einschliesslich der Sozialversicherungsbeiträge;
+…15
 
 c.
 
@@ -322,7 +356,24 @@ sonal-, Material- und Zeitaufwand berechnet.
 
 wiederholte gleichartige Dienstleistungen können die Anstalten mit den
 Gebührenpflichtigen Vereinbarungen über Pauschalgebühren treffen.
+
+13
+14
+15
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit
+1. Mai. 2011 (AS 2011 1201).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit
+1. Mai. 2011 (AS 2011 1201).
+Aufgehoben durch Ziff. I der V des ETH-Rates vom 3. März 2011, mit Wirkung seit
+1. Mai. 2011 (AS 2011 1201).
+
+5
+
+414.131.7
 Art. 14
+
+Hochschule
 
 Gebührenzuschlag
 
@@ -334,24 +385,14 @@ Art. 15
 Auslagen
 
 Zu den Gebühren werden zusätzlich die Auslagen in Rechnung gestellt. Als Auslagen gelten Kosten, die für die einzelne Dienstleistung zusätzlich anfallen, namentlich:
-
-6
-
-a.
-
-Honorare nach der Verordnung vom 1. Oktober 19736 über Entschädigungen
-für Kommissionsmitglieder, Experten und Beauftragte;
-
+a.16 Honorare für Expertinnen und Experten sowie Beauftragte;
 b.
 
 Kosten, die durch Beweiserhebung, wissenschaftliche Untersuchungen,
 besondere Prüfungen oder für die Beschaffung von Unterlagen verursacht
 werden;
 
-c.
-
-Porti, Telefon-, Telegramm-, Telex- und Telefaxkosten;
-
+c.17 Porti, Telefon-, Telefax- und andere Übermittlungskosten;
 d.
 
 Reise- und Transportkosten;
@@ -365,14 +406,6 @@ f.
 
 Beschaffungs- oder Mietkosten von speziellen Maschinen oder Geräten, die
 zur Erfüllung der Dienstleistung eingesetzt werden müssen;
-[AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b].
-Siehe heute die Kommissionsverordnung vom 3. Juni 1996 (SR 172.31).
-
-5
-
-414.131.7
-
-Hochschule
 
 g.
 
@@ -408,62 +441,30 @@ veranlasst.
 2 Die Anstaltsleitungen können Hochschulen und gemeinnützige Organisationen von
 
 der Gebührenpflicht befreien.
+
+16
+17
+
+6
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit
+1. Mai. 2011 (AS 2011 1201).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit
+1. Mai. 2011 (AS 2011 1201).
+
+Gebührenverordnung ETH-Bereich
+
 Art. 17
+
+414.131.7
 
 Vorschuss
 
 Die Anstaltsleitungen können von den Gebührenpflichtigen einen Vorschuss verlangen.
-Art. 18
+Art. 18–2018
 
-Fälligkeit
-
-1 Die Gebühr wird mit der Rechnungsstellung an den Gebührenpflichtigen fällig.
-2 Die Zahlungsfrist beträgt 30 Tage ab Rechnungsstellung.
-
-Art. 19
-
-Gebührenverfügung; Rechtsmittel
-
-1 Wird die erhobene Gebühr nicht fristgerecht bezahlt, so erlässt die Anstaltsleitung
-
-eine Verfügung.
-2 Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen der
-
-Bundesverwaltungsrechtspflege.7
-Art. 20
-
-Verjährung
-
-1 Die Gebührenforderung verjährt fünf Jahre nach Eintritt der Fälligkeit.
-2 Die Verjährung wird durch jede Verwaltungshandlung unterbrochen, mit der die
-
-Gebührenforderung bei den Pflichtigen geltend gemacht wird.
-
-7
-
-6
-
-Fassung gemäss Ziff. I der V des ETH-Rates vom 3. April 2008, in Kraft seit
-1. Aug. 2008 (AS 2008 2263).
-
-Gebührenverordnung ETH-Bereich
-
-414.131.7
-
-5. Abschnitt:
-Beiträge für Dienstleistungen von Organisationen
-der Hochschulangehörigen
-Art. 21
-
-Zuständigkeit
-
-Der ETH-Rat entscheidet auf Antrag der Schulleitungen über die Art und die Höhe
-der Beiträge.
-Art. 22
-
-Höhe der Beiträge
-
-Die Höhe der Beiträge ist im Anhang 2 festgelegt.
+5. Abschnitt: …19
+Art. 21 und Art. 22
 
 6. Abschnitt: Parkplatzgebühren
 Art. 23
@@ -473,12 +474,12 @@ Zuständigkeit und anwendbare Bestimmungen
 1 Die Anstaltsleitungen erlassen für ihren Bereich eigene Parkordnungen.
 2 Soweit die Bestimmungen dieses Abschnittes nichts anderes vorschreiben, gilt die
 
-Verordnung vom 20. Mai 19928 über die Zuteilung von Parkplätzen in der Bundesverwaltung (Parkverordnung).
+Verordnung vom 20. Mai 199220 über die Zuteilung von Parkplätzen in der Bundesverwaltung (Parkverordnung).
 Art. 24
 
 Zuteilungskriterien
 
-1 Die Zuteilungskriterien nach Artikel 3 der Parkverordnung9 gelten sinngemäss.
+1 Die Zuteilungskriterien nach Artikel 3 der Parkverordnung21 gelten sinngemäss.
 
 Artikel 3 Absatz 3 Buchstabe a gilt auch für körperbehinderte Anstaltsangehörige
 ohne Dienstverhältnis, namentlich Studierende.
@@ -496,16 +497,17 @@ Abweichungen bei den Gebührenansätzen
 1 Die Anstalten können in begründeten Fällen, namentlich mit Rücksicht auf ört-
 
 liche, betriebliche und bauliche Gegebenheiten, von den in Artikel 5 Absatz 2 der
-Parkverordnung10 genannten Ansätzen abweichen.
-2 Massgebende Kriterien für solche Abweichungen sind insbesondere:
+Parkverordnung22 genannten Ansätzen abweichen.
+18
+19
+20
+21
+22
 
-a.
-8
-9
-10
-
-die ungenügende Erschliessung des Arbeits- bzw. des Studienortes durch
-öffentliche Verkehrsmittel;
+Aufgehoben durch Ziff. I der V des ETH-Rates vom 3. März 2011, mit Wirkung seit
+1. Mai. 2011 (AS 2011 1201).
+Aufgehoben durch Ziff. I der V des ETH-Rates vom 3. März 2011, mit Wirkung seit
+1. Mai. 2011 (AS 2011 1201).
 SR 172.058.41
 SR 172.058.41
 SR 172.058.41
@@ -513,9 +515,17 @@ SR 172.058.41
 7
 
 414.131.7
-b.
 
 Hochschule
+
+2 Massgebende Kriterien für solche Abweichungen sind insbesondere:
+
+a.
+
+die ungenügende Erschliessung des Arbeits- bzw. des Studienortes durch
+öffentliche Verkehrsmittel;
+
+b.
 
 der Zeitaufwand für den Standortwechsel mit öffentlichen oder privaten Verkehrsmitteln, wenn sich der Arbeits- bzw. der Studienort an mehreren Standorten befindet.
 
@@ -524,7 +534,26 @@ der Zeitaufwand für den Standortwechsel mit öffentlichen oder privaten Verkehr
 besonderen Veranstaltungen können Parkflächen gegen Gebühr vermietet
 werden.
 
-7. Abschnitt: Schlussbestimmungen
+7. Abschnitt:23 Fälligkeit, Gebührenverfügung und Verjährung
+Art. 25a
+1 Die Gebühr wird mit der Rechnungsstellung an den Gebührenpflichtigen fällig.
+2 Die Zahlungsfrist beträgt 30 Tage ab Rechnungsstellung.
+
+Art. 25b
+1 Bei Streitigkeiten über die erhobene Gebühr erlässt die Anstaltsleitung eine Verfü-
+
+gung. Diese kann auch zusätzlich angefallene Kosten für die entstandenen Umtriebe
+(Administrationsgebühren) beinhalten.
+2 Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen der
+
+Bundesverwaltungsrechtspflege.
+Art. 25c
+1 Die Gebührenforderung verjährt fünf Jahre nach Eintritt der Fälligkeit.
+2 Die Verjährung wird durch jede Verwaltungshandlung unterbrochen, mit der die
+
+Gebührenforderung bei den Pflichtigen geltend gemacht wird.
+
+8. Abschnitt:24 Schlussbestimmungen
 Art. 26
 
 Vollzug
@@ -535,128 +564,44 @@ Art. 27
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
+
+23
+24
+
+8
+
+Eingefügt durch Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit
+1. Mai. 2011 (AS 2011 1201).
+Ursprünglich: 7. Abschnitt
+
+Gebührenverordnung ETH-Bereich
+
+414.131.7
+
 a.
 
-die Verordnung vom 12. September 198411 über die Schulgelder der Hörer
+die Verordnung vom 12. September 198425 über die Schulgelder der Hörer
 und übrigen Benützer der Eidgenössischen Technischen Hochschulen;
 
 b.
 
-die Übergangsverordnung vom 31. März 199312 über das Schulgeld der Eidgenössischen Technischen Hochschulen.
+die Übergangsverordnung vom 31. März 199326 über das Schulgeld der Eidgenössischen Technischen Hochschulen.
 
-Art. 28
-
-Übergangsbestimmung
-
-Studierende und Doktorierende, die ihr Studium im Wintersemester 1995/96 aufnehmen, haben nachträglich eine Anmeldegebühr gemäss dieser Verordnung zu
-entrichten. Die bisherige Zulassungsgebühr entfällt.
+Art. 2827
 Art. 29
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
-11
-12
-
-8
+25
+26
+27
 
 [AS 1986 734]
 [AS 1993 1443]
-
-414.131.7
-
-Gebührenverordnung ETH-Bereich
-
-Anhang 113
-(Art. 2 Abs. 1 und 3, Art. 10 Abs. 1)
-
-Benutzungs- und Verwaltungsgebühren
-ETH Zürich ETH Lausanne
-(in Franken)
-(in Franken)
-
-1. Schulgeld
-a. semesterweise zu bezahlendes Schulgeld
-Studierende im Diplomstudium (inkl. Diplomsemester)
-
-580
-
-580
-
-Studierende im Diplomsemester, sofern es in der ersten
-Semesterhälfte beendigt wird
-
-290
-
-–
-
-Studierende im Urlaub mit Fächerbelegung
-– pro Semesterwochenstunde
-
-30
-
-30
-
-Studierende des Studienganges für Turn- und Sportlehrer
-– Grundstudium
-– Fachstudium
-
-580
-290
-
-–
-–
-
-Gaststudierende sowie Hörerinnen und Hörer
-– pro Semesterwochenstunde
-(Maximum 580 Fr. im Semester)
-
-30
-
-30
-
-Doktorierende
-(vor der Anmeldung zur mündlichen Prüfung)
-
-1200
-
-1200
-
-Didaktischer Ausweis und Komplementärstudium
-– bei erstmaliger Einschreibung
-– vor Antritt der Prüfung
-
-290
-290
-
-–
-–
-
-b. einmaliges Schulgeld
-
-Nachdiplomstudiengang
-(je zur Hälfte im 1. und 2. Semester zu entrichten)
-– Schulgeld
-– Kostenbeitrag
-Nachdiplomkurs
-(im 1. Semester zu entrichten)
-– Schulgeld
-– Kostenbeitrag
-
-13
-
-1160
-1160
-individuell je nach
-Studiengang
-
-580
-580
-individuell je nach Kurs
-
-Bereinigt durch Ziff. I der V des ETH-Rates vom 12. Mai 2004, in Kraft seit 1. Sept. 2004
-(AS 2004 3423).
+Aufgehoben durch Ziff. I der V des ETH-Rates vom 3. März 2011, mit Wirkung seit
+1. Mai. 2011 (AS 2011 1201).
 
 9
 
@@ -664,123 +609,192 @@ Bereinigt durch Ziff. I der V des ETH-Rates vom 12. Mai 2004, in Kraft seit 1. S
 
 Hochschule
 
-ETH Zürich ETH Lausanne
-(in Franken)
-(in Franken)
+Anhang 128
+(Art. 2 Abs. 9 und 10 Abs. 2)
 
-2. Andere Benutzungs- und Verwaltungsgebühren
-a. semesterweise zu bezahlende Gebühren
-Unfallversicherung
+Schulgeld sowie andere Benutzungs- und Verwaltungsgebühren
 
-Prämie nach dem Ansatz
-des jeweiligen
-Versicherungsvertrags
+1.
 
-Unfallversicherung für Hörerinnen und Hörer, die an
-Praktika und Exkursionen teilnehmen
+Schulgeld
 
-Prämie nach dem Ansatz
-des jeweiligen
-Versicherungsvertrags
+1.1
 
-Stipendienfonds-Beitrag für Studierende, beurlaubte
-Studierende, Doktorierende, Nachdiplomstudierende
+semesterweise zu bezahlendes Schulgeld
+
+1.1.1
+
+Studierende im Bachelor- und Masterstudium
+
+1.1.2
+
+Studierende im Urlaub mit Fächerbelegung,
+Gaststudierende sowie Hörerinnen und Hörer
+– pro Semesterwochenstunde (ETHZ)
+oder pro Einheit Kreditpunkte (EPFL)
+(Maximum CHF 580 im Semester)
+
+1.2
+
+einmaliges Schulgeld
+
+1.2.1
+
+Doktorierende (vor der Doktorprüfung)
+
+1.2.2
+
+Masterprogramm der universitären Weiterbildung
+– Schulgeld (je zur Hälfte im 1. und 2. Semester
+zu entrichten)
+– Kostenbeitrag individuell je nach Studiengang
+
+1.2.3
+
+28
+
+10
+
+Weiterbildungszertifikat oder -diplom
+– Schulgeld (im 1. Semester zu entrichten)
+– Kostenbeitrag individuell je nach Kurs
+
+ETHZ
+(in CHF)
+
+EPFL
+(in CHF)
+
+580
+
+580
+
+50
+
+50
+
+1200
+
+1200
+
+1160
+
+1160
+
+580
+
+580
+
+Fassung gemäss Ziff. II Abs. 1 der V des ETH-Rates vom 3. März 2011, in Kraft seit
+1. Mai. 2011 (AS 2011 1201).
+
+Gebührenverordnung ETH-Bereich
+
+414.131.7
+
+ETHZ
+(in CHF)
+
+EPFL
+(in CHF)
 
 7
 
-–
+9
 
 50
-110
+150
+150
+
+50
+150
+150
+
 50
 
 50
-110
-110
 
-50
+150
 
-–
+150
 
-110
+200
 
-–
+150
 
-380
+Aufnahmeprüfung
+(diese Gebühren sind vor der Prüfung zu entrichten)
+– umfassende Aufnahmeprüfung
+– reduzierte Aufnahmeprüfung
+– nur Prüfung Deutschkenntnisse
+
+800
+550
 250
-80
 
-380
-250
-80
-
-380
-80
-
-–
+800
+550
 –
 
-20
+2.2.3
+
+Zulassungsprüfung für Doktorierende
+– Zulassungsprüfung
+
+120
+
+–
+
+2.2.4
+
+Weitere Gebühren
+– Studiengangwechsel
+– Nichtbeachten einer vorgeschriebenen Frist
+– Wiederaufnahme nach einer Exmatrikulation
+– Gesuch um Erlass von Leistungskontrollen
+(Anrechnung von Kreditpunkten)
+– Behandlung von Wiedererwägungsgesuchen
+
 50
-20
+50
+50
 
 –
 50
-20
+50
 
-10
+50
+–
 
-10
+–
+100
 
-b. einmalige Gebühren
+2.
+2.1
+
+Andere Benutzungs- und Verwaltungsgebühren
+semesterweise zu bezahlende Gebühren
+Stipendienfonds-Beitrag für Studierende,
+beurlaubte Studierende, Doktorierende
+
+2.2
+
+einmalige Gebühren
+
+2.2.1
+
 Anmeldegebühr für die Bearbeitung von Bewerbungen
 (diese Gebühren sind bei der Anmeldung zu entrichten)
 – Studierende mit schweizerischem Ausweis
 – Studierende mit ausländischem Ausweis
 – Gaststudierende
-– Doktorierende mit Studienabschluss
-einer schweizerischen Universität
-– Doktorierende mit Studienabschluss
-einer ausländischen Universität
-Prüfungsgebühren
-(diese Gebühren sind vor der Prüfung zu entrichten)
-Studierende
-– umfassende Aufnahmeprüfung
-– reduzierte Aufnahmeprüfung ab drei Prüfungsfächern
-– reduzierte Aufnahmeprüfung bis zu zwei Prüfungsfächern
-Doktorierende
-– Zulassungsprüfung im Umfang
-einer Schlussdiplomprüfung
-– reduzierte Zulassungsprüfung
-Weitere Gebühren
-– Abteilungswechsel
-(exkl. Wechsel in die Abt. für Betriebsund Produktionswissenschaften der ETHZ)
-– Nichtbeachten einer vorgeschriebenen Frist
-– Ersatz der Legitimationskarte
-– Ersatz des Studienbeleges, des Einschreibebogens,
-des Personalien-Datenblattes
+– Doktorierende mit Studienabschluss einer
+schweizerischen Universität
+– Doktorierende mit Studienabschluss einer
+ausländischen Universität
+– Zuschlag für nicht termingerecht eingereichte Bewerbungen (sofern die Bearbeitung noch möglich ist)
 
-10
-
-414.131.7
-
-Gebührenverordnung ETH-Bereich
-
-ETH Zürich ETH Lausanne
-(in Franken)
-(in Franken)
-
-– Wiederaufnahme nach einer Exmatrikulation
-– nicht termingerechte Abmeldung nach erfolgter
-Zulassung zum Nachdiplomstudium
-
-50
-
-50
-
-200
-
-200
+2.2.2
 
 11
 
@@ -788,45 +802,11 @@ Zulassung zum Nachdiplomstudium
 
 Hochschule
 
-Anhang 214
-(Art. 22)
+Anhang 229
 
-Beiträge für Dienstleistungen von Organisationen
-der Hochschulangehörigen der ETH Zürich
-1. Obligatorische Beiträge pro Semester (in Franken)
-Akademischer Sportverband Zürich (ASVZ)
-– Studierende und beurlaubte Studierende
-– Doktorierende und Nachdiplomstudierende
-
-25
-25
-
-Verband der Studierenden an der ETH (VSETH)
-(für allgemeine Dienstleistungen)
-– Studierende und beurlaubte Studierende
-
-32
-
-2. Freiwillige Beiträge (in Franken)
-VSETH-Mitgliederbeitrag
-– Studierende und beurlaubte Studierende
-– Doktorierende, Hörer, Nachdiplomstudierende
-
-10
-35
-
-SOS-eth-Mitgliederbeitrag
-
-5
-
-Solidaritätsfonds für ausländische Studierende
-
-5
-
-14
+29
 
 12
 
-Fassung gemäss Ziff. I der V des ETH-Rates vom 1. Juli 2004 (AS 2004 3557).
-Bereinigt gemäss Ziff. I der V des ETH-Rates vom 23. Mai 2006, in Kraft seit
-23. Okt. 2006 (AS 2006 2939)
+Aufgehoben durch Ziff. II Abs. 2 der V des ETH-Rates vom 3. März 2011, mit Wirkung
+seit 1. Mai. 2011 (AS 2011 1201).
