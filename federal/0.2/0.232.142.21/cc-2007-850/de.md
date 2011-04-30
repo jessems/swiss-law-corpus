@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/850"
 title: "Ausführungsordnung vom 7. Dezember 2006 zum Europäischen Patentübereinkommen (AO EPÜ 2000) (mit Gebührenordnung)"
 short: "AO EPÜ 2000"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20110101-de-pdf-a.pdf"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20110501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20110501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ zum Europäischen Patentübereinkommen
 Angenommen vom Verwaltungsrat am 7. Dezember 2006
 In Kraft getreten für die Schweiz am 13. Dezember 2007
 
-(Stand am 1. Januar 2011)
+(Stand am 1. Mai 2011)
 
 Erster Teil
 Ausführungsvorschriften zum Ersten Teil des Übereinkommens
@@ -3682,12 +3682,11 @@ Regel 16139
 
 Änderung der Anmeldung
 
-(1) Ist das Europäische Patentamt für eine Euro-PCT-Anmeldung als Internationale
+1) Ist das Europäische Patentamt für eine Euro-PCT-Anmeldung als Internationale
 Recherchenbehörde und, wenn ein Antrag nach Artikel 31 PCT gestellt wurde, auch
 als mit der internationalen vorläufigen Prüfung beauftragte Behörde tätig gewesen,
-so gibt es dem Anmelder Gelegenheit, zum schriftlichen Bescheid der Internationalen Recherchenbehörde oder zum internationalen vorläufigen Prüfungsbericht Stellung zu nehmen, und fordert ihn gegebenenfalls auf, innerhalb eines Monats nach
-der entsprechenden Mitteilung die im schriftlichen Bescheid oder im internationalen
-37
+so gibt es dem Anmelder Gelegenheit, zum schriftlichen Bescheid der Internationalen Recherchenbehörde oder zum internationalen vorläufigen Prüfungsbericht
+Stellung zu nehmen, und fordert ihn gegebenenfalls auf, innerhalb von sechs Monaten nach der entsprechenden Mitteilung die im schriftlichen Bescheid oder im inter37
 38
 39
 
@@ -3695,8 +3694,8 @@ Fassung gemäss Art. 1 Ziff. 18 des Beschlusses vom 21. Okt. 2008, in Kraft seit
 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 Fassung gemäss Art. 1 Ziff. 19 des Beschlusses vom 21. Okt. 2008, in Kraft seit
 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-Fassung gemäss Art. 1 Ziff. 1 des Beschlusses vom 27. Okt. 2009, in Kraft seit
-1. April 2010 (AS 2010 1243). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+Fassung gemäss Art. 1 Ziff. 1 des Beschlusses vom 26. Okt. 2010, in Kraft seit 1. Mai
+2011 (AS 2011 1513). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 
 69
 
@@ -3704,26 +3703,27 @@ Fassung gemäss Art. 1 Ziff. 1 des Beschlusses vom 27. Okt. 2009, in Kraft seit
 
 Gewerblicher Rechtsschutz
 
-vorläufigen Prüfungsbericht festgestellten Mängel zu beseitigen und die Beschreibung, die Patentansprüche und die Zeichnungen zu ändern. Hat das Europäische
-Patentamt einen ergänzenden internationalen Recherchenbericht erstellt, ergeht die
-Aufforderung gemäss Satz 1 in Bezug auf die Erläuterungen nach Massgabe der
-Regel 45bis. 7 e) PCT. Wenn der Anmelder einer Aufforderung nach Satz 1 oder
-Satz 2 weder nachkommt noch zu ihr Stellung nimmt, gilt die Anmeldung als zurückgenommen.
-(2) Erstellt das Europäische Patentamt einen ergänzenden europäischen Recherchenbericht zu einer Euro-PCT-Anmeldung, so kann die Anmeldung innerhalb eines
-Monats nach einer entsprechenden Mitteilung an den Anmelder einmal geändert
-werden. Die geänderte Anmeldung wird der ergänzenden europäischen Recherche
-zugrunde gelegt.
-Regel 162
+nationalen vorläufigen Prüfungsbericht festgestellten Mängel zu beseitigen und die
+Beschreibung, die Patentansprüche und die Zeichnungen zu ändern. Hat das Europäische Patentamt einen ergänzenden internationalen Recherchenbericht erstellt,
+ergeht die Aufforderung gemäss erstem Satz in Bezug auf die Erläuterungen nach
+Massgabe der Regel 45bis.7 e) PCT. Wenn der Anmelder einer Aufforderung nach
+erstem oder zweitem Satz weder nachkommt noch zu ihr Stellung nimmt, gilt die
+Anmeldung als zurückgenommen.
+(2) Erstellt das Europäische Patentamt einen ergänzenden europäischen Recherchenbericht zu einer Euro-PCT-Anmeldung, so kann die Anmeldung innerhalb von
+sechs Monaten nach einer entsprechenden Mitteilung an den Anmelder einmal
+geändert werden. Die geänderte Anmeldung wird der ergänzenden europäischen
+Recherche zugrunde gelegt.
+Regel 16240
 
 Gebührenpflichtige Patentansprüche
 
 (1) Enthalten die Anmeldungsunterlagen, die dem europäischen Erteilungsverfahren
-zugrunde zu legen sind, mehr als fünfzehn Ansprüche, so sind für den sechzehnten
-und jeden weiteren Anspruch innerhalb der Frist nach Regel 159 Absatz 1 Anspruchsgebühren nach Maßgabe der Gebührenordnung zu entrichten.40
+zugrunde zu legen sind, mehr als fünfzehn Ansprüche, so sind für den sechzehnten und jeden weiteren Anspruch innerhalb der Frist nach Regel 159 Absatz 1
+Anspruchsgebühren nach Massgabe der Gebührenordnung zu entrichten.
 (2) Werden die Anspruchsgebühren nicht rechtzeitig entrichtet, so können sie noch
-innerhalb eines Monats nach einer Mitteilung über die Fristversäumung entrichtet
-werden. Werden innerhalb dieser Frist geänderte Ansprüche eingereicht, so werden
-die Anspruchsgebühren auf der Grundlage der geänderten Ansprüche berechnet.
+innerhalb von sechs Monaten nach einer Mitteilung über die Fristversäumung entrichtet werden. Werden innerhalb dieser Frist geänderte Ansprüche eingereicht, so
+werden die Anspruchsgebühren auf der Grundlage der geänderten Ansprüche
+berechnet.
 (3) Anspruchsgebühren, die innerhalb der Frist nach Absatz 1 entrichtet werden und
 die nach Absatz 2 zweiter Satz fälligen Gebühren übersteigen, werden zurückerstattet.
 (4) Wird eine Anspruchsgebühr nicht rechtzeitig entrichtet, so gilt dies als Verzicht
@@ -3739,21 +3739,19 @@ Frist nach Regel 159 Absatz 1 mitgeteilt worden, so fordert das Europäische Pat
 Aktenzeichen der früheren Anmeldung oder deren Abschrift nach Regel 52 Absatz 1
 und Regel 53 nicht innerhalb der Frist nach Regel 159 Absatz 1 eingereicht worden,
 so fordert das Europäische Patentamt den Anmelder auf, das Aktenzeichen oder die
-Abschrift innerhalb von zwei Monaten einzureichen. Regel 53 Absatz 2 ist anzuwenden.41
+
 40
-41
 
 70
 
-Fassung gemäss Art. 1 Ziff. 3 des Beschlusses vom 6. März 2008 (AS 2008 1745). Siehe
-auch die UeB dieser Änd. am Schluss dieses Textes.
-Fassung gemäss Art. 1 Ziff. 20 des Beschlusses vom 21. Okt. 2008, in Kraft seit
-1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+Fassung gemäss Art. 1 Ziff. 2 des Beschlusses vom 26. Okt. 2010, in Kraft seit 1. Mai
+2011 (AS 2011 1513). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 
 Europäisches Patentübereinkommen. Ausführungsordnung
 
 0.232.142.21
 
+Abschrift innerhalb von zwei Monaten einzureichen. Regel 53 Absatz 2 ist anzuwenden.41
 (3) Liegt dem Europäischen Patentamt bei Ablauf der in Regel 159 Absatz 1 genannten Frist ein dem Standard der Verwaltungsvorschriften zum PCT entsprechendes Sequenzprotokoll nicht vor, so wird der Anmelder aufgefordert, innerhalb von
 zwei Monaten ein Sequenzprotokoll einzureichen, das den vom Präsidenten des
 Europäischen Patentamts erlassenen Vorschriften entspricht. Regel 30 Absätze 2
@@ -3783,8 +3781,11 @@ ergänzenden internationalen Recherchenbericht bzw. im ergänzenden europäische
 Recherchenbericht nicht behandelt wurde, so fordert sie den Anmelder auf, die
 Anmeldung auf eine einzige Erfindung zu begrenzen, die im internationalen Recherchenbericht bzw. im ergänzenden internationalen Recherchenbericht oder im ergänzenden europäischen Recherchenbericht behandelt wurde.
 
+41
 42
 
+Fassung gemäss Art. 1 Ziff. 20 des Beschlusses vom 21. Okt. 2008, in Kraft seit
+1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 Fassung gemäss Art. 1 Ziff. 2 des Beschlusses vom 27. Okt. 2009, in Kraft seit
 1. April 2010 (AS 2010 1243). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 
@@ -3852,14 +3853,22 @@ werden.
 die mit Artikel 1 dieses Beschlusses neu gefasste Regel 36 Absatz 1 für ab dem
 1. April 2010 eingereichte Teilanmeldungen.
 
-Geltungsbereich der Ausführungsordnung48
+Übergangsbestimmungen der Änderung vom 26. Oktober 201048
+(1) Dieser Beschluss tritt am 1. Mai 2011 in Kraft.
+(2) Die mit Artikel 1 dieses Beschlusses neu gefassten Regeln 161 und 162 EPÜ
+gelten für Euro-PCT-Anmeldungen, für die bis 1. Mai 2011 keine Mitteilung nach
+den geltenden Regeln 161 und 162 EPÜ ergangen ist.
+
+Geltungsbereich der Ausführungsordnung49
 
 46
 47
 48
+49
 
 AS 2010 4443 Art. 2
 AS 2010 5923 Art. 2
+AS 2011 1513 Art. 2
 Siehe Geltungsbereich des Europäischen Patentübereinkommens (SR 0.232.142.2).
 
 73
