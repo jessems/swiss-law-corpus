@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.01.3"
 title: "RÈGLEMENT d'administration de l'ordre judiciaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fe9e5839-64bc-4b96-8424-a1a7c3acb643/html"
+version: "2011-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/654a03ad-6c5f-4191-8ca5-a997bfff2570/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21790"
 format: "portal-html"
 ---
@@ -548,7 +548,7 @@ arrête
 
 ###### Art. 77[^46]
 
-<sup>1</sup> Les vice-présidents et les juges du Tribunal des mineurs sont nommés sur préavis du premier président.
+<sup>1</sup> Les vice-présidents et les juges assesseurs du Tribunal des mineurs sont nommés sur préavis du premier président.
 
 ###### Art. 78
 
@@ -630,7 +630,7 @@ arrête
 
 <sup>1</sup> Un règlement régit la tenue aux audiences des magistrats et des collaborateurs de l'ordre judiciaire.
 
-<sup>2</sup> Lors d'audiences tenues dans les salles d'audience du Tribunal cantonal ou d'un tribunal d'arrondissement par ces autorités ou l'un de leurs membres, sauf en matière de poursuites et de faillites, les avocats et les stagiaires portent la robe ou un vêtement noir.
+<sup>2</sup> Lors d'audiences tenues dans les salles d'audience des autorités judiciaires, sauf en matière de poursuites et de faillites, les représentants du Ministère public, les avocats et les stagiaires portent la robe ou un vêtement noir.
 
 ###### Art. 93 Huissiers – a) Fonction
 
