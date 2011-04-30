@@ -1,0 +1,217 @@
+---
+jurisdiction: "CH"
+sr: "641.202.2"
+eli: "https://fedlex.data.admin.ch/eli/cc/2011/186"
+title: "Verordnung des EFD vom 24. März 2011 über die Steuerbefreiung von Inlandlieferungen von Gegenständen zwecks Ausfuhr im Reiseverkehr"
+lang: "de"
+version: "2011-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/186/20110501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-186-20110501-de-pdf-a.pdf"
+format: "pdf"
+---
+
+641.202.2
+Verordnung des EFD
+über die Steuerbefreiung von Inlandlieferungen
+von Gegenständen zwecks Ausfuhr im Reiseverkehr
+vom 24. März 2011 (Stand am 1. Mai 2011)
+
+Das Eidgenössische Finanzdepartement (EFD),
+gestützt auf Artikel 23 Absatz 5 des Mehrwertsteuergesetzes vom 12. Juni 20091,
+verordnet:
+Art. 1
+
+Voraussetzungen für die Steuerbefreiung
+
+Inlandlieferungen von Gegenständen zwecks Ausfuhr im Reiseverkehr sind von der
+Mehrwertsteuer befreit, wenn die folgenden Voraussetzungen erfüllt sind:
+a.
+
+Die Gegenstände sind für den privaten Gebrauch des Abnehmers oder der
+Abnehmerin oder für Geschenkzwecke bestimmt.
+
+b.
+
+Der Preis der Gegenstände beträgt je Ausfuhrdokument und Abnehmer oder
+Abnehmerin mindestens 300 Franken (mit Einschluss der Mehrwertsteuer).
+
+c.
+
+Der Abnehmer oder die Abnehmerin hat nicht im Inland Wohnsitz.
+
+d.
+
+Die Gegenstände werden innert 30 Tagen nach ihrer Übergabe an den
+Abnehmer oder die Abnehmerin ins Zollausland verbracht.
+
+Art. 2
+
+Nachweis für die Steuerbefreiung
+
+1 Die Voraussetzungen nach Artikel 1 gelten als erfüllt, wenn der Lieferant oder die
+
+Lieferantin der Eidgenössischen Steuerverwaltung (ESTV) vorlegt:
+a.
+
+ein bestätigtes Ausfuhrdokument nach den Artikeln 3–5; oder
+
+b.
+
+ein Ausfuhrdokument zusammen mit einer Einfuhrveranlagung nach Artikel 6.
+
+2 Für Reisegruppen gilt Artikel 7.
+
+Art. 3
+
+Ausfuhrdokument
+
+1 Das Ausfuhrdokument muss enthalten:
+
+a.
+
+Aufdruck «Ausfuhrdokument im Reiseverkehr»;
+
+b.
+
+Name und Ort des Lieferanten oder der Lieferantin, wie er oder sie im
+Geschäftsverkehr auftritt, sowie die Nummer, unter der er oder sie im
+Mehrwertsteuerregister eingetragen ist;
+
+c.
+
+Name und Anschrift des Abnehmers oder der Abnehmerin;
+
+AS 2011 1245
+1
+SR 641.20
+
+1
+
+641.202.2
+d.
+
+Steuer
+
+Nummer eines amtlichen Ausweises des Abnehmers oder der Abnehmerin
+und Art dieses Ausweises;
+
+e.
+
+Datum der Lieferung der Gegenstände;
+
+f.
+
+genaue Beschreibung und Preis der Gegenstände;
+
+g.
+
+Feld für die Bestätigung nach den Artikeln 4 und 5.
+
+2 Der Lieferant oder die Lieferantin sowie der Abnehmer oder die Abnehmerin
+
+müssen mit ihrer Unterschrift bestätigen, dass sie die Voraussetzungen für eine
+Steuerbefreiung kennen und dass die Angaben auf dem Dokument richtig sind.
+Art. 4
+
+Bestätigung durch die Eidgenössische Zollverwaltung
+bei der Ausfuhr
+
+1 Werden die im Ausfuhrdokument aufgeführten Gegenstände über eine besetzte
+
+Zollstelle ins Zollausland verbracht, so muss der Abnehmer oder die Abnehmerin sie
+unter Vorlage des Ausfuhrdokuments bei der Zollstelle mündlich anmelden.
+2 Die Zollstelle bestätigt die Ausfuhr auf dem Ausfuhrdokument.
+3 Der Abnehmer oder die Abnehmerin ist für die Zustellung des bestätigten Aus-
+
+fuhrdokuments an den Lieferanten oder die Lieferantin verantwortlich.
+Art. 5
+
+Nachträgliche Bestätigung
+
+1 Erfolgt die Ausfuhr nicht nach Artikel 4, so können die folgenden Stellen auf dem
+
+Ausfuhrdokument bestätigen, dass die Gegenstände im Ausland sind:
+a.
+
+eine ausländische Zollbehörde;
+
+b.
+
+eine schweizerische Botschaft oder ein schweizerisches Konsulat im Wohnsitzstaat des Abnehmers oder der Abnehmerin.
+
+2 Der Abnehmer oder die Abnehmerin muss dem Lieferanten oder der Lieferantin
+
+das bestätigte Ausfuhrdokument zustellen.
+Art. 6
+
+Einfuhrveranlagung
+
+1 Ist das Ausfuhrdokument nicht bestätigt, so kann es zusammen mit einer Einfuhr-
+
+veranlagung einer ausländischen Zollbehörde als Nachweis nach Artikel 2 Absatz 1
+eingereicht werden.
+2 Die Einfuhrveranlagung muss in einer Schweizer Landessprache oder in Englisch
+
+oder in einer beglaubigten Übersetzung in eine dieser Sprachen vorliegen.
+Art. 7
+
+Steuerbefreiung von Lieferungen an Reisegruppen
+
+1 Lieferanten und Lieferantinnen, die steuerfreie Inlandlieferungen an Teilnehmende
+
+von geführten Gruppenreisen im Inland erbringen wollen, benötigen eine Bewilligung der ESTV.
+
+2
+
+Steuerbefreiung von Inlandlieferungen von Gegenständen
+zwecks Ausfuhr im Reiseverkehr
+
+641.202.2
+
+2 Inlandlieferungen an Teilnehmende von geführten Gruppenreisen sind von der
+
+Mehrwertsteuer befreit, wenn die Voraussetzungen nach Artikel 1 erfüllt sind und
+der Lieferant oder die Lieferantin:
+a.
+
+über eine Liste der Reiseteilnehmenden mit Angaben zu Beginn und Ende
+der Reise, Reiseprogramm und Reiseroute sowie zum Zeitpunkt der Ein- und
+Ausreise verfügt;
+
+b.
+
+über eine durch die Unterschrift des Reiseveranstalters oder der Reiseveranstalterin bestätigte Erklärung verfügt, dass alle Reiseteilnehmenden
+Wohnsitz im Ausland haben, gemeinsam ins Inland eingereist sind und
+gemeinsam ausreisen werden; und
+
+c.
+
+für alle Abnehmer und Abnehmerinnen Ausfuhrdokumente nach Artikel 3
+ausstellt und sie um eine Kopie der amtlichen Ausweise der Abnehmer und
+Abnehmerinnen ergänzt.
+
+3 Der Lieferant oder die Lieferantin muss die Dokumente nach Absatz 2 in einem
+
+Dossier zusammenfassen und auf Verlangen der ESTV vorweisen.
+Art. 8
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung des EFD vom 11. Dezember 20092 über die Steuerbefreiung von
+Inlandlieferungen von Gegenständen zwecks Ausfuhr im Reiseverkehr wird aufgehoben.
+Art. 9
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Mai 2011 in Kraft.
+
+2
+
+[AS 2009 6813]
+
+3
+
+641.202.2
+
+4
+
+Steuer
