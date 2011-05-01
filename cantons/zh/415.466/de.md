@@ -1,18 +1,20 @@
 ---
 jurisdiction: "ZH"
 number: "415.466"
-title: "Habilitationsordnung der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich"
+title: "Habilitationsverordnung der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2003-01-01"
-source: "https://zh.odat.ch/cc/415.466-039.html"
+version: "2011-05-02"
+source: "https://zh.odat.ch/cc/415.466-073.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22948"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Habilitationsordnung der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich
+Habilitationsverordnung der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich
 
-(vom 25. November 2002)[^1]
+(vom 31. Januar 2011)[^1]
+
+Der Universitätsrat beschliesst:
 
 # 1. Teil: Allgemeine Bestimmungen
 
@@ -26,20 +28,20 @@ Das Habilitationsverfahren dient der Prüfung der Befähigung, ein Fachgebiet in
 
 ###### § 3 Grundlagen für die Habilitation
 
-Die Grundlagen für die Habilitation bilden eine Habilitationsschrift und eine Probevorlesung. Zusätzlich werden die wissenschaftlichen Qualifikationen der Habilitandin oder des Habilitanden (eigenständige wissenschaftliche Leistungen, angemessene Publikationstätigkeit) sowie die Lehrtätigkeit in die Beurteilung einbezogen.
+Grundlagen für die Habilitation sind die wissenschaftliche Qualifikation der Habilitandin oder des Habilitanden (eigenständige wissenschaftliche Leistungen, angemessene Publikationstätigkeit) sowie die bisherige Lehrtätigkeit. Die wissenschaftliche Qualifikation wird durch eine Habilitationsschrift, die Lehrbefähigung durch eine Probevorlesung überprüft.
 
 ###### § 4 Habilitationsschrift
 
 Die Habilitationsschrift ist ein selbstständiger wissenschaftlicher Beitrag zu einem Thema aus dem Fachgebiet, für das die Venia Legendi erteilt werden soll. Sie besteht aus
 
-- a) einer Monografie oder
-- b) einer Reihe wissenschaftlicher Abhandlungen, welche durch einen einleitenden und zusammenfassenden Text ergänzt wird.
+- a. einer Monografie oder
+- b. einer Reihe wissenschaftlicher Abhandlungen, welche durch einen einleitenden und zusammenfassenden Text ergänzt wird.
 
 ###### § 5 Probevorlesung
 
-Die Probevorlesung dient dem Nachweis der Befähigung der Habilitandin oder des Habilitanden, wissenschaftliche Sachverhalte in didaktisch-methodisch fundierter Weise zu vermitteln. Die Probevorlesung besteht aus einer Präsentation, welche 30 Minuten dauert, und einer anschliessenden Diskussion von maximal 15 Minuten über den Gegenstand der Vorlesung.
+<sup>1</sup> Die Probevorlesung dient dem Nachweis der Befähigung der Habilitandin oder des Habilitanden, wissenschaftliche Sachverhalte in didaktisch-methodisch fundierter Weise zu vermitteln. Die Probevorlesung besteht aus einer Präsentation, welche 30 Minuten dauert, und einer anschliessenden Diskussion von maximal 15 Minuten über den Gegenstand der Vorlesung.
 
-Die Probevorlesung wird in der Regel in deutscher, in Ausnahmefällen in englischer Sprache gehalten.
+<sup>2</sup> Die Probevorlesung wird in deutscher oder englischer Sprache gehalten.
 
 ###### § 6 Umhabilitation
 
@@ -49,44 +51,44 @@ Falls die Habilitandin oder der Habilitand sich bereits an einer anderen Univers
 
 ###### § 7 Habilitationsgesuch
 
-Habilitationsgesuche sind an die Dekanin oder den Dekan der Mathematisch-naturwissenschaftlichen Fakultät zu richten.
+<sup>1</sup> Habilitationsgesuche sind nach Rücksprache mit der Vorsteherin oder dem Vorsteher eines Institutes oder eines Fachbereiches an die Dekanin oder den Dekan der Mathematisch-naturwissenschaftlichen Fakultät zu richten.
 
-Im Gesuch ist das Fachgebiet zu bezeichnen, für das die Venia Legendi erteilt werden soll.
+<sup>2</sup> Im Gesuch ist das Fachgebiet zu bezeichnen, für das die Venia Legendi erteilt werden soll.
 
-Dem Gesuch sind folgende Unterlagen in je vier Exemplaren beizufügen:
+<sup>3</sup> Dem Gesuch sind folgende Unterlagen in je vier Exemplaren beizufügen:
 
-- 1. Habilitationsschrift,
-- 2. Lebenslauf,
-- 3. Publikationsverzeichnis,
-- 4. Nachweis bisheriger Lehrtätigkeit. Die Habilitandin oder der Habilitand ist berechtigt, mögliche Personen für die Begutachtung vorzuschlagen. Vor der Bewerbung soll die Habilitandin oder der Habilitand mit der Vorsteherin oder dem Vorsteher eines Institutes oder eines Fachbereiches der Mathematisch-naturwissenschaftlichen Fakultät Kontakt aufnehmen.
+- a. Habilitationsschrift,
+- b. Lebenslauf,
+- c. Publikationsverzeichnis,
+- d. Nachweis der bisherigen Lehrtätigkeit.
+
+<sup>4</sup> Die Habilitandin oder der Habilitand ist berechtigt, mögliche Personen für die Begutachtung vorzuschlagen.
 
 ###### § 8 Beurteilung der Habilitationsschrift und der wissenschaftlichen Qualifikation
 
-Die Fakultätsversammlung setzt eine Habilitationskommission zur Begutachtung der Habilitationsschrift und der wissenschaftlichen Qualifikation der Habilitandin oder des Habilitanden ein. Die Kommission nimmt Stellung zuhanden der Fakultätsversammlung. Sie stützt sich dabei auf ein Gutachten eines von der Fakultätsversammlung bezeichneten Fakultätsmitgliedes sowie auf mindestens zwei externe Gutachterinnen oder Gutachter, welche durch die Kommission bestimmt werden.
+<sup>1</sup> Die Fakultätsversammlung setzt eine Habilitationskommission zur Begutachtung der Habilitationsschrift und der wissenschaftlichen Qualifikation der Habilitandin oder des Habilitanden ein. Die Kommission nimmt Stellung zuhanden der Fakultätsversammlung. Sie stützt sich dabei auf ein Gutachten eines von der Fakultätsversammlung bezeichneten Fakultätsmitgliedes sowie auf mindestens zwei externe Gutachterinnen oder Gutachter, welche durch die Kommission bestimmt werden.
 
-Eine Arbeit, die an sich positiv beurteilt wurde, jedoch die Behebung von insgesamt nicht grundlegend ins Gewicht fallenden Mängeln erfordert, kann an die Habilitandin oder den Habilitanden zur Überarbeitung für eine angemessene Frist, jedoch nicht länger als sechs Monate, zurückgegeben werden, bevor die Arbeit zirkuliert.
+<sup>2</sup> Eine Arbeit, die an sich positiv beurteilt wurde, jedoch die Behebung von insgesamt nicht grundlegend ins Gewicht fallenden Mängeln erfordert, kann an die Habilitandin oder den Habilitanden zur Überarbeitung zurückgegeben werden. Diese muss innerhalb von maximal sechs Monaten erfolgen. Nach der Begutachtung zirkulieren die Habilitationsschrift und die Gutachten bei den dem Lehrgebiet der Kandidatin oder des Kandidaten nahestehenden Fachvertreterinnen und Fachvertretern zur Stellungnahme. Gleichzeitig wird den übrigen Fakultätsmitgliedern die Gelegenheit gegeben, die Akten im Dekanat einzusehen.
 
-Nach der Begutachtung zirkulieren die Habilitationsschrift und die Gutachten bei den dem Lehrgebiet der Kandidatin oder des Kandidaten nahe stehenden Fachvertreterinnen und Fachvertretern. Gleichzeitig wird den übrigen Fakultätsmitgliedern die Gelegenheit gegeben, die Akten im Dekanat einzusehen.
+<sup>3</sup> Nach erfolgter Zirkulation beschliesst die Kommission:
 
-Nach erfolgter Zirkulation beantragt die Dekanin oder der Dekan der Fakultätsversammlung
-
-- a) die Weiterführung des Verfahrens oder
-- b) Antragstellung auf Ablehnung des Habilitationsgesuches an die Erweiterte Universitätsleitung, ohne dass eine Probevorlesung gehalten wird.
+- a. die Weiterführung des Verfahrens oder
+- b. Antragstellung auf Ablehnung des Habilitationsgesuches an die Fakultätsversammlung, ohne dass eine Probevorlesung gehalten wird.
 
 ###### § 9 Beurteilung der Lehrfähigkeit
 
-Nach erfolgter Zirkulation fordert die oder der Vorsitzende der Habilitationskommission die Kandidatin oder den Kandidaten auf, innert einer Woche drei Vortragsthemen für eine allfällige Probevorlesung vorzuschlagen.
+<sup>1</sup> Bei Weiterführung des Verfahrens fordert die oder der Vorsitzende der Habilitationskommission die Kandidatin oder den Kandidaten auf, innert einer Woche drei Themen für eine Probevorlesung vorzuschlagen, die nicht direkt in der Habilitationsschrift behandelt werden. Die Kommission wählt eines davon aus und lädt die Kandidatin oder den Kandidaten zu einer Probevorlesung ein. Die Einladung und Mitteilung des gewählten Themas erfolgt mindestens drei Wochen vor dem Termin der Probevorlesung durch das Dekanat.
 
-Bei Weiterführung des Verfahrens wählt die Fakultätsversammlung eines der drei vorgeschlagenen Vortragsthemen aus und lädt die Kandidatin oder den Kandidaten zu einer Probevorlesung ein. Die Einladung und Mitteilung des gewählten Themas erfolgt durch das Dekanat innerhalb einer Woche nach der Fakultätsversammlung, mindestens aber drei Wochen vor dem Termin der Probevorlesung.
-
-Die Probevorlesung wird von den anwesenden Fakultätsmitgliedern bezüglich didaktischer Präsentation und wissenschaftlichem Gehalt bewertet. Wird die Probevorlesung insgesamt als ungenügend beurteilt, erhält die Habilitandin oder der Habilitand einmal Gelegenheit, im Rahmen des laufenden Habilitationsverfahrens eine neue Probevorlesung zu halten. Dazu hat sie oder er wiederum drei Themen vorzuschlagen, wobei das Thema der ungenügenden Probevorlesung nicht wieder genannt werden darf.
+<sup>2</sup> Die Probevorlesung wird von den anwesenden Fakultätsmitgliedern bezüglich didaktischer Präsentation und wissenschaftlichen Gehalts bewertet. Wird die Probevorlesung insgesamt als ungenügend beurteilt, erhält die Habilitandin oder der Habilitand einmal Gelegenheit, im Rahmen des laufenden Habilitationsverfahrens eine neue Probevorlesung zu halten. Dazu hat sie oder er wiederum drei Themen vorzuschlagen, wobei das Thema der ungenügenden Probevorlesung nicht wieder genannt werden darf.
 
 ###### § 10 Antrag
 
-Unter Berücksichtigung der vorliegenden Gutachten und Stellungnahmen sowie der Bewertung der Probevorlesung stellt die Fakultätsversammlung Antrag an die Erweiterte Universitätsleitung auf
+<sup>1</sup> Unter Berücksichtigung der vorliegenden Gutachten und Stellungnahmen sowie der Bewertung der Probevorlesung stellt die Fakultätsversammlung Antrag an die Erweiterte Universitätsleitung auf
 
-- a) Erteilung der Venia Legendi in einem von der Fakultätsversammlung bezeichneten Fachgebiet oder
-- b) Ablehnung des Habilitationsgesuches. Das Habilitationsverfahren in der Fakultät ist in der Regel spätestens ein Jahr nach Einreichen des Habilitationsgesuches abzuschliessen.
+- a. Erteilung der Venia Legendi in einem von der Fakultätsversammlung bezeichneten Fachgebiet oder
+- b. Ablehnung des Habilitationsgesuches.
+
+<sup>2</sup> Das Habilitationsverfahren in der Fakultät ist in der Regel spätestens ein Jahr nach Einreichen des Habilitationsgesuches abzuschliessen.
 
 ###### § 11 Entscheid
 
@@ -94,11 +96,11 @@ Die Erweiterte Universitätsleitung entscheidet über die Erteilung der Venia Le
 
 ###### § 12 Akteneinsichtsrecht
 
-Gesuche um Akteneinsicht sind an die zuständige Instanz zu richten. Bis zur Antragstellung an die Erweiterte Universitätsleitung auf Erteilung oder Nichterteilung der Venia Legendi ist die Fakultät, danach die Erweiterte Universitätsleitung zuständig.
+<sup>1</sup> Gesuche um Akteneinsicht sind an die zuständige Instanz zu richten. Bis zur Antragstellung an die Erweiterte Universitätsleitung auf Erteilung oder Nichterteilung der Venia Legendi ist die Fakultät, danach die Erweiterte Universitätsleitung zuständig.
 
-Die Akteneinsicht wird in der Regel erst nach Eröffnung des Entscheides der Erweiterten Universitätsleitung gewährt.
+<sup>2</sup> Die Akteneinsicht wird in der Regel erst nach Eröffnung des Entscheides der Erweiterten Universitätsleitung gewährt.
 
-Die zuständige Instanz kann bei Vorliegen von wichtigen Gründen die Akteneinsicht beschränken und die Bekanntgabe der Namen der Gutachterinnen und Gutachter verweigern.
+<sup>3</sup> Die zuständige Instanz kann bei Vorliegen von wichtigen Gründen die Akteneinsicht beschränken und die Bekanntgabe der Namen der Gutachterinnen und Gutachter verweigern.
 
 # 3. Teil: Wirkungen der Venia Legendi
 
@@ -122,8 +124,8 @@ Im Übrigen richtet sich die Stellung der Privatdozentinnen und Privatdozenten n
 
 ###### § 17 Inkrafttreten
 
-Diese Habilitationsordnung tritt am 1. Januar 2003 in Kraft.
+Diese Habilitationsverordnung tritt am 2. Mai 2011 in Kraft.
 
-[^1]: OS 57, 386. Vom Universitätsrat erlassen.
-[^2]: 415.111.
-[^3]: 415.21.
+[^1]: OS 66, 282; Begründung siehe ABl 2011, 489.
+[^2]: LS 415.111.
+[^3]: LS 415.21.
