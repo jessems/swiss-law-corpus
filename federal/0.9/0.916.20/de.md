@@ -4,8 +4,8 @@ sr: "0.916.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515"
 title: "Internationales Pflanzenschutzübereinkommen vom 6. Dezember 1951 (mit Anhang)"
 lang: "de"
-version: "2008-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20080513/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20080513-de-pdf-a.pdf"
+version: "2011-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20110503/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20110503-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 26. September 1996
 In Kraft getreten für die Schweiz am 26. September 1996
 
-(Stand am 13. Mai 2008)
+(Stand am 3. Mai 2011)
 
 Präambel
 Die Vertragsparteien – in Erkenntnis der Nützlichkeit internationaler Zusammenarbeit beim Kampf gegen Schadorganismen der Pflanzen und Pflanzenerzeugnisse
@@ -58,7 +58,7 @@ AS 1997 1514
 
 0.916.20
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaft
 
 (2) In diesem Übereinkommen bezeichnet der Ausdruck «Schadorganismus» jede
 Form pflanzlichen oder tierischen Lebens sowie jeden Krankheitserreger, die für
@@ -109,7 +109,7 @@ Flächen (einschliesslich Felder, Kulturen, Baumschulen, Gärten und
 Gewächshäuser) sowie von Pflanzen und Pflanzenerzeugnissen, die
 eingelagert sind oder sich auf dem Transport befinden, insbesondere um
 
-SR 910.5
+SR 0.910.5
 
 Pflanzenschutzübereinkommen
 
@@ -156,7 +156,7 @@ glaubwürdige Urkunden anerkennen können.
 
 0.916.20
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaft
 
 b)
 
@@ -267,14 +267,14 @@ werden.
 
 (3) Dieser Artikel findet auf den Transitverkehr durch das Hoheitsgebiet der Vertragsparteien keine Anwendung, es sei denn, dass diese Massnahmen zum Schutz
 ihrer eigenen Pflanzen erforderlich sind.
-(4) Die FAO übermittelt in kurzen Abständen allen Vertragsparteien und den regionalen Pflanzenschutzorganisationen die bei ihr eingegangenen Informationen (nach
 
 5
 
 0.916.20
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaft
 
+(4) Die FAO übermittelt in kurzen Abständen allen Vertragsparteien und den regionalen Pflanzenschutzorganisationen die bei ihr eingegangenen Informationen (nach
 Abs. 2 Bst. b), c) und d)) über Einfuhrbeschränkungen, -bedingungen, -verbote und
 -bestimmungen.
 Art. VII
@@ -291,7 +291,9 @@ dieses Dienstes der FAO zur Verteilung an die Vertragsparteien regelmässig
 folgende Informationen zu übermitteln:
 i) Berichte über Vorhandensein, Auftreten und Verbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse, die wirtschaftlich
 von Bedeutung sind und eine unmittelbare oder mögliche Gefahr bedeuten können;
-ii) Informationen über Verfahren, die sich bei der Bekämpfung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse als wirksam erwiesen haben.
+ii) Informationen über Verfahren, die sich bei der Bekämpfung von
+Schadorganismen der Pflanzen und Pflanzenerzeugnisse als wirksam
+erwiesen haben.
 
 b)
 
@@ -314,13 +316,14 @@ die dieser nach den Artikeln V und VI obliegen, insbesondere bezüglich der Grü
 eines Verbots oder einer Beschränkung der Einfuhr von Pflanzen oder Pflanzenerzeugnissen aus dem Hoheitsgebiet der ersten Vertragspartei, so kann die beteiligte
 Regierung oder so können die beteiligten Regierungen den Generaldirektor der FAO
 ersuchen, einen Ausschuss zur Prüfung der Streitigkeit einzusetzen.
-(2) Der Generaldirektor der FAO ernennt daraufhin im Benehmen mit den beteiligten Regierungen einen Sachverständigenausschuss, dem Vertreter dieser Regierun6
+
+6
 
 Pflanzenschutzübereinkommen
 
 0.916.20
 
-gen angehören. Dieser Ausschuss prüft die Streitigkeit unter Berücksichtigung aller
+(2) Der Generaldirektor der FAO ernennt daraufhin im Benehmen mit den beteiligten Regierungen einen Sachverständigenausschuss, dem Vertreter dieser Regierungen angehören. Dieser Ausschuss prüft die Streitigkeit unter Berücksichtigung aller
 von den beteiligten Regierungen vorgelegten sachdienlichen Unterlagen und Beweismittel. Der Ausschuss erstattet dem Generaldirektor der FAO Bericht; der Generaldirektor übermittelt diesen Bericht den beteiligten Regierungen und den Regierungen der anderen Vertragsparteien.
 (3) Die Vertragsparteien erkennen zwar den Empfehlungen dieses Ausschusses
 keinen verbindlichen Charakter zu, vereinbaren aber, dass die beteiligten Regierungen sie jeder neuerlichen Prüfung der Streitfrage zugrunde zu legen haben.
@@ -349,8 +352,6 @@ Ratifikation und Beitritt
 
 (1) Dieses Übereinkommen liegt für alle Staaten bis zum 1. Mai 1952 zur Unterzeichnung auf; es ist so bald wie möglich zu ratifizieren. Die Ratifikationsurkunden
 werden beim Generaldirektor der FAO hinterlegt; dieser benachrichtigt alle Unterzeichnerstaaten vom Zeitpunkt der Hinterlegung.
-(2) Die Staaten, welche dieses Übereinkommen nicht unterzeichnet haben, können
-ihm nach seinem Inkrafttreten gemäss Artikel XIV beitreten. Der Beitritt erfolgt
 4
 5
 
@@ -361,8 +362,10 @@ ihm nach seinem Inkrafttreten gemäss Artikel XIV beitreten. Der Beitritt erfolg
 
 0.916.20
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaft
 
+(2) Die Staaten, welche dieses Übereinkommen nicht unterzeichnet haben, können
+ihm nach seinem Inkrafttreten gemäss Artikel XIV beitreten. Der Beitritt erfolgt
 durch Hinterlegung einer Beitrittsurkunde beim Generaldirektor der FAO; dieser
 benachrichtigt alle Unterzeichnerstaaten und beitretenden Staaten.
 Art. XIII
@@ -415,9 +418,9 @@ von: ...........................................................................
 Beschreibung der Sendung
 Name und Adresse des Absenders: ...............................................................................................
 Name und Adresse des Empfängers: ............................................................................................
-Zahl und Beschreibung der Stücke:...............................................................................................
+Zahl und Beschreibung der Stücke: ...............................................................................................
 Unterscheidungsmerkmale: ...........................................................................................................
-Ursprung:.......................................................................................................................................
+Ursprung: .......................................................................................................................................
 Vorgesehenes Transportmittel ......................................................................................................
 Vorgesehener Grenzübertrittsort: .................................................................................................
 Name des Erzeugnisses und angegebene Menge:..........................................................................
@@ -444,13 +447,13 @@ Pflanzenschutzdienstes) oder seiner Organe übernommen.*
 
 0.916.20
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaft
 
 Muster eines pflanzensanitären Weiterversendungszeugnisses
 Pflanzenschutzdienst
 Nr.: .........................................................
-von:................................................................................
 (Weiterversandland)
+von:................................................................................
 an: Pflanzenschutzdienst(e)
 von:............................................................................. (Bestimmungsland/Bestimmungsländer)
 Beschreibung der Sendung
@@ -466,10 +469,10 @@ Botanischer Name der Pflanzen: .................................................
 ........................................................................................................................................................
 Hiermit wird bescheinigt, dass die oben beschriebenen Pflanzen oder Pflanzenerzeugnisse
 aus .................... (Ursprungsland) nach .................... (Weiterversandland) eingeführt worden
-sind und dass ihnen das Pflanzengesundheitszeugnis Nr. ........ dessen Original *) oder
-beglaubigte Kopie *) im Anhang vorliegt, beigefügt war; dass sie in ihrer ursprünglichen
-Verpackung *) in einer neuen Verpackung *) befördert werden; dass auf Grund des *)
-ursprünglichen Pflanzengesundheitszeugnisses *) und einer zusätzlichen Untersuchung *)
+sind und dass ihnen das Pflanzengesundheitszeugnis Nr. ........ dessen Original *) oder
+beglaubigte Kopie *) im Anhang vorliegt, beigefügt war; dass sie in ihrer ursprünglichen
+Verpackung *) in einer neuen Verpackung *) befördert werden; dass auf Grund des *)
+ursprünglichen Pflanzengesundheitszeugnisses *) und einer zusätzlichen Untersuchung *)
 die obgenannten Pflanzen oder Pflanzenerzeugnisse als den geltenden Pflanzenschutzvorschriften des Bestimmungslandes entsprechend befunden worden sind und während ihrer Einlagerung in .................... (Weiterversandland) keiner Gefahr eines Befalls oder einer Infizierung
 ausgesetzt waren.
 *) Zutreffendes jeweils ankreuzen.
@@ -482,8 +485,8 @@ Sonstige Angaben: ..............................................................
 ........................................................................................................................................................
 Zusätzliche Erklärung: ..................................................................................................................
 Ort der Ausstellung: ............................ Name des amtl. Beauftragten: ......................................
-Dienstsiegel
 Datum: ..........................................................................
+Dienstsiegel
 Unterschrift: .................................................................
 Mit diesem Zeugnis wird keine finanzielle Haftung seitens des ................................ (Name des
 Pflanzenschutzdienstes) oder seiner Organe übernommen.**
@@ -495,13 +498,12 @@ Pflanzenschutzdienstes) oder seiner Organe übernommen.**
 
 Pflanzenschutzübereinkommen
 
-Geltungsbereich am 13. Mai 20086
+Geltungsbereich am 3. Mai 20116
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -524,9 +526,11 @@ Barbados
 Belarus
 Belgien
 Belize
+Benin
 Bhutan
 Bolivien
 Bosnien und Herzegowina
+Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
@@ -542,8 +546,6 @@ Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
-Ecuador
-El Salvador
 
 22. Juli
 1953
@@ -579,12 +581,16 @@ El Salvador
 1952
 14. Mai
 1987 B
+12. Oktober
+2010 B
 20. Juni
 1994 B
 27. Oktober
 1960 B
 30. Juli
 2003 B
+30. Juni
+2009
 14. September 1961
 8. November 1991 B
 8. Juni
@@ -611,10 +617,6 @@ El Salvador
 1952 B
 25. März
 2008 B
-9. Mai
-1956
-12. Februar
-1953
 
 22. Juli
 1953
@@ -648,12 +650,16 @@ El Salvador
 1952
 14. Mai
 1987
+12. Oktober
+2010
 20. Juni
 1994
 27. Oktober
 1960
 30. Juli
 2003
+30. Juni
+2009
 14. September 1961
 8. November 1991
 8. Juni
@@ -680,34 +686,30 @@ El Salvador
 1952
 25. März
 2008
-9. Mai
-1956
-12. Februar
-1953
 
 6
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2007 599, 2008 41 4023 und 2011 2303. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 11
 
 0.916.20
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaft
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ecuador
+El Salvador
 Eritrea
 Estland
-Europäische Gemeinschaft
+Europäische Union
 Fidschi
 Finnland
 Frankreich
@@ -738,6 +740,7 @@ Kambodscha
 Kamerun
 Kanada
 Kap Verde
+Kasachstan
 Katar
 Kenia
 Kirgisistan
@@ -746,10 +749,11 @@ Komoren
 Kongo (Brazzaville)
 Korea (Nord-)
 Korea (Süd-)
-Kroatien
-Kuba
-Kuwait
 
+9. Mai
+1956
+12. Februar
+1953
 6. April
 2001 B
 7. Dezember 2000 B
@@ -808,6 +812,7 @@ Kuwait
 1953
 19. März
 1980 B
+13. September 2010 B
 8. Juni
 2006 B
 7. Mai
@@ -821,13 +826,11 @@ Kuwait
 25. August
 2003 B
 8. Dezember 1953 B
-14. Mai
-1999 B
-14. April
-1976
-7. März
-2006 B
 
+9. Mai
+1956
+12. Februar
+1953
 6. April
 2001
 7. Dezember 2000
@@ -886,6 +889,7 @@ Kuwait
 1953
 19. März
 1980
+13. September 2010
 8. Juni
 2006
 7. Mai
@@ -899,12 +903,6 @@ Kuwait
 25. August
 2003
 8. Dezember 1953
-14. Mai
-1999
-14. April
-1976
-7. März
-2006
 
 12
 
@@ -916,11 +914,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kroatien
+Kuba
+Kuwait
 Laos
 Lettland
 Libanon
@@ -941,6 +941,9 @@ Mazedonien
 Mexiko
 Mikronesien
 Moldau
+Mongolei
+Montenegro
+Mosambik
 Myanmar
 Namibia
 Nepal
@@ -959,13 +962,13 @@ Panama
 Papua-Neuguinea
 Paraguay
 Peru
-Philippinen
-Polen
-Portugal
-Rumänien*
-Russland
-Salomoninseln
 
+14. Mai
+1999 B
+14. April
+1976
+7. März
+2006 B
 28. Februar
 1955 B
 18. August
@@ -1006,6 +1009,12 @@ Salomoninseln
 25. Januar
 2001 B
 26. Mai
+2009 B
+27. Juli
+2009 B
+15. Mai
+2008 B
+26. Mai
 2006 B
 23. Februar
 2007 B
@@ -1039,17 +1048,13 @@ Salomoninseln
 1968 B
 1. Juli
 1975
-3. Dezember 1953
-29. Mai
-1996 B
-20. Oktober
-1955
-17. November 1971 B
-24. April
-1956 B
-18. Oktober
-1978 B
 
+14. Mai
+1999
+14. April
+1976
+7. März
+2006
 28. Februar
 1955
 18. August
@@ -1090,6 +1095,12 @@ Salomoninseln
 25. Januar
 2001
 26. Mai
+2009
+27. Juli
+2009
+15. Mai
+2008
+26. Mai
 2006
 23. Februar
 2007
@@ -1123,152 +1134,158 @@ Salomoninseln
 1968
 1. Juli
 1975
+13
+
+0.916.20
+
+Landwirtschaft
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien*
+Russland
+Salomoninseln
+Sambia
+Samoa
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Singapur
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
+Suriname
+Swasiland
+Syrien
+Tadschikistan
+Tansania
+Thailand
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Tuvalu
+Uganda
+Ukraine
+Ungarn
+
+3. Dezember 1953
+29. Mai
+1996 B
+20. Oktober
+1955
+26. August
+2008 B
+17. November 1971 B
+24. April
+1956 B
+18. Oktober
+1978 B
+24. Juni
+1986 B
+2. März
+2005 B
+7. April
+2006 B
+7. August
+2000
+30. Mai
+1952
+26. September 1996
+3. März
+1975 B
+11. Februar
+1955
+31. Oktober
+1996
+23. Juni
+1981 B
+18. August
+2010 B
+24. März
+2006 B
+27. Mai
+1998 B
+18. Februar
+1952
+3. April
+1952
+17. April
+1990 B
+23. Oktober
+2002 B
+15. November 2001 B
+21. September 1956
+16. Juli
+1971 B
+22. April
+1977 N
+12. Juli
+2005 B
+5. November 2003 B
+4. Oktober
+2010 B
+21. Februar
+2005 B
+16. August
+1978
+2. April
+1986 B
+23. November 2005 B
+30. Juni
+1970 B
+15. März
+2004 B
+6. April
+1994 N
+22. Juli
+1971 B
+29. Juli
+1988 B
+15. Dezember 2006 B
+29. August
+2007 B
+31. Mai
+2006 B
+17. Mai
+1960 B
+
 3. Dezember 1953
 29. Mai
 1996
 20. Oktober
 1955
+26. August
+2008
 17. November 1971
 24. April
 1956
 18. Oktober
 1978
-13
-
-0.916.20
-
-Vertragsstaaten
-
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Sambia
-24. Juni
-1986 B
-Samoa
-2. März
-2005 B
-São Tomé und Príncipe
-7. April
-2006 B
-Saudi-Arabien
-7. August
-2000
-Schweden
-30. Mai
-1952
-Schweiz
-26. September 1996
-Senegal
-3. März
-1975 B
-Serbien
-11. Februar
-1955
-Seychellen
-31. Oktober
-1996
-Sierra Leone
-23. Juni
-1981 B
-Slowakei
-24. März
-2006 B
-Slowenien
-27. Mai
-1998 B
-Spanien
-18. Februar
-1952
-Sri Lanka
-3. April
-1952
-St. Kitts und Nevis
-17. April
-1990 B
-St. Lucia
-23. Oktober
-2002 B
-St. Vincent und die Grenadinen
-15. November 2001 B
-Südafrika
-21. September 1956
-Sudan
-16. Juli
-1971 B
-Suriname
-22. April
-1977 N
-Swasiland
-12. Juli
-2005 B
-Syrien
-5. November 2003 B
-Tansania
-21. Februar
-2005 B
-Thailand
-16. August
-1978
-Togo
-2. April
-1986 B
-Tonga
-23. November 2005 B
-Trinidad und Tobago
-30. Juni
-1970 B
-Tschad
-15. März
-2004 B
-Tschechische Republik
-6. April
-1994 N
-Tunesien
-22. Juli
-1971 B
-Türkei
-29. Juli
-1988 B
-Tuvalu
-15. Dezember 2006 B
-Uganda
-29. August
-2007 B
-Ukraine
-31. Mai
-2006 B
-Ungarn
-17. Mai
-1960 B
-Uruguay
-15. Juli
-1970
-Vanuatu
-2. August
-2007 B
-Venezuela
-12. Mai
-1966 B
-Vereinigte Arabische Emirate
-2. April
-2001 B
-Vereinigte Staaten
-18. August
-1972
-Alle Gebiete, deren internationale
-Beziehungen von den
-Vereinigten Staaten wahrgenommen werden
-18. August
-1972
-14
-
-Inkrafttreten
-
 24. Juni
 1986
 2. März
@@ -1288,6 +1305,8 @@ Inkrafttreten
 1996
 23. Juni
 1981
+18. August
+2010
 24. März
 2006
 27. Mai
@@ -1308,6 +1327,8 @@ Inkrafttreten
 12. Juli
 2005
 5. November 2003
+4. Oktober
+2010
 21. Februar
 2005
 16. August
@@ -1332,18 +1353,8 @@ Inkrafttreten
 2006
 17. Mai
 1960
-15. Juli
-1970
-2. August
-2007
-12. Mai
-1966
-2. April
-2001
-18. August
-1972
 
-17. September 1972
+14
 
 0.916.20
 
@@ -1353,33 +1364,68 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
+
+Uruguay
+15. Juli
+1970
+Vanuatu
+2. August
+2007 B
+Venezuela
+12. Mai
+1966 B
+Vereinigte Arabische Emirate
+2. April
+2001 B
+Vereinigte Staaten
+18. August
+1972
+Alle Gebiete, deren internationale
+Beziehungen von den
+Vereinigten Staaten wahrgenommen werden
+18. August
+1972
+Vereinigtes Königreich
+7. September 1953
+Guernsey
+9. März
+1966
+Insel Man
+1. Oktober
+1953
+Jersey
+1. Oktober
+1953
+Vietnam
+22. Februar
+2005 B
+Zentralafrikanische Republik
+27. Oktober
+2004 B
+Zypern
+11. Februar
+1999 B
+*
+
+a
+b
 
 Inkrafttreten
 
-Vereinigtes Königreich
-Guernsey
-Insel Man
-Jersey
-Vietnam
-Zentralafrikanische Republik
-Zypern
+15. Juli
+2. August
+12. Mai
+2. April
+18. August
 
-7. September 1953
-9. März
-1966 B
-1. Oktober
-1953
-1. Oktober
-1953 B
-22. Februar
-2005 B
-27. Oktober
-2004 B
-11. Februar
-1999 B
+1970
+2007
+1966
+2001
+1972
 
+17. September 1972
 7. September 1953
 8. April
 1966
@@ -1394,16 +1440,10 @@ Zypern
 11. Februar
 1999
 
-*
-
-a
-b
-
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO): http://www.fao.org/legal eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
+und englischen Texte können auf der Internetseite der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO): http://www.fao.org/legal eingesehen oder bei
+der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. gilt nicht für die Besondere Verwaltungsregion (SAR) Hong Kong.
 Der geänderte Text des Übereink. (1997) gilt nicht für Grönland und die Färöer.
 
@@ -1413,4 +1453,4 @@ Der geänderte Text des Übereink. (1997) gilt nicht für Grönland und die Fär
 
 16
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaft
