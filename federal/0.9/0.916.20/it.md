@@ -4,13 +4,12 @@ sr: "0.916.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515"
 title: "Convenzione internazionale del 6 dicembre 1951 per la protezione dei vegetali (con all.)"
 lang: "it"
-version: "2008-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20080513/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20080513-it-pdf-a.pdf"
+version: "2011-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20110503/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20110503-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.916.20
-
 Traduzione1
 
 Convenzione internazionale
@@ -21,7 +20,7 @@ Approvata dall’Assemblea federale il 20 marzo 19962
 Ratificata dalla Svizzera con strumento depositato il 26 settembre 1996
 Entrata in vigore per la Svizzera il 26 settembre 1996
 
-(Stato 13 maggio 2008)
+(Stato 3 maggio 2011)
 
 Preambolo
 Le Parti contraenti, riconoscendo l’utilità di una cooperazione internazionale in
@@ -47,7 +46,7 @@ contemplate dalla definizione del termine «vegetali»), come anche i prodotti l
 che, per la loro natura o quella della loro trasformazione, possono costituire un
 rischio di diffusione dei nemici dei vegetali e prodotti vegetali.
 
-RU 1997 1515; FF 1997 IV 589
+RU 1997 1515; FF 1995 IV 589
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
@@ -58,10 +57,10 @@ RU 1997 1514
 
 0.916.20
 
-Produzione, importazione, esportazione e smercio
+Agricoltura
 
-(2) Ai fini della presente Convenzione, il termine «nemici» designa tutte le forme di
-vita vegetale o animale, come anche tutti gli agenti patogeni, nocivi o potenzialmente nocivi ai vegetali o ai prodotti vegetali, e l’espressione «nemici presi in considerazione dalla regolamentazione fitosanitaria» designa un nemico che ha un’importanza potenziale per l’economia nazionale del Paese esposto e che non è ancora
+(2) Ai fini della presente Convenzione, il termine «nemici» designa tutte le forme
+di vita vegetale o animale, come anche tutti gli agenti patogeni, nocivi o potenzialmente nocivi ai vegetali o ai prodotti vegetali, e l’espressione «nemici presi in considerazione dalla regolamentazione fitosanitaria» designa un nemico che ha un’importanza potenziale per l’economia nazionale del Paese esposto e che non è ancora
 presente in questo Paese, o che vi si trova già ma che non è largamente diffuso ed è
 attivamente combattuto.
 (3) Secondo le necessità, le disposizioni della presente Convenzione possono
@@ -111,7 +110,7 @@ vegetali e di lottare contro questi nemici,
 
 RS 0.910.5
 
-Protezione dei vegetali. Conv. internazionale
+Protezione dei vegetali
 
 0.916.20
 
@@ -167,7 +166,7 @@ le correzioni o soppressioni non validate renderanno nulli i certificati.
 
 0.916.20
 
-Produzione, importazione, esportazione e smercio
+Agricoltura
 
 (2) Ciascuna Parte contraente s’impegna a non esigere, per accompagnare gli invii
 di vegetali o prodotti vegetali importati dentro il proprio territorio, certificati fitosanitari non conformi ai modelli riprodotti in allegato alla presente Convenzione.
@@ -236,7 +235,7 @@ ciascuna Parte contraente che limita i punti di entrata per l’importazione di
 certi vegetali o prodotti vegetali deve scegliere i sopraccitati punti in modo
 da non intralciare senza necessità il commercio internazionale. La Parte con-
 
-Protezione dei vegetali. Conv. internazionale
+Protezione dei vegetali
 
 0.916.20
 
@@ -291,7 +290,7 @@ informazioni così di seguito specificate alle Parti contraenti:
 
 0.916.20
 
-Produzione, importazione, esportazione e smercio
+Agricoltura
 
 i)
 
@@ -336,7 +335,7 @@ effettuati dai governi interessati, della questione che è all’origine della c
 
 6
 
-Protezione dei vegetali. Conv. internazionale
+Protezione dei vegetali
 
 Art. X
 
@@ -390,7 +389,7 @@ Direttore generale della FAO deve essere sottoposta per approvazione alla Confe4
 
 0.916.20
 
-Produzione, importazione, esportazione e smercio
+Agricoltura
 
 renza della FAO, riunita in sessione ordinaria o speciale. Se l’emendamento implica
 importanti modifiche d’ordine tecnico o impone nuovi obblighi alle Parti contraenti,
@@ -427,7 +426,7 @@ della notifica da parte del Direttore generale della FAO.
 
 8
 
-Protezione dei vegetali. Conv. internazionale
+Protezione dei vegetali
 
 0.916.20
 Allegato
@@ -468,7 +467,7 @@ Il presente certificato non comporta nessuna responsabilità finanziaria per ...
 
 0.916.20
 
-Produzione, importazione, esportazione e smercio
+Agricoltura
 
 Modello di certificato fitosanitario per la riesportazione
 Organizzazione della protezione dei vegetali
@@ -493,14 +492,9 @@ Denominazione botanica dei vegetali ............................................
 ........................................................................................................................................................
 Si certifica che i vegetali o i prodotti vegetali sopra descritti sono stati importati in ....................
 (Paese di riesportazione) in provenienza da .................... (Paese d’origine) e corredati del
-certificato fitosanitario n. ........ il cui originale *) la copia certificata è allegata al presente
-certificato. Che sono imballati *)
-reimballati
-nell’imballaggio d’origine *)
-in nuovi
-imballaggi
-Che, in base al certificato fitosanitario originale *)
-e a un’ispezione supplementare la partita è giudicata conforme alla regolamentazione fitosanitaria vigente nel Paese
+certificato fitosanitario n. ........ il cui originale *)  la copia certificata  è allegata al presente
+certificato. Che sono imballati *)  reimballati  nell’imballaggio d’origine *)  in nuovi
+imballaggi  Che, in base al certificato fitosanitario originale *)  e a un’ispezione supplementare  la partita è giudicata conforme alla regolamentazione fitosanitaria vigente nel Paese
 importatore e che durante il deposito in .................... (Paese di riesportazione) essa non è stata
 esposta a rischi di contaminazione o d’infezione.
 * Mettere una x nella casella corrispondente.
@@ -524,9 +518,9 @@ Il presente certificato non comporta nessuna responsabilità finanziaria per ...
 
 0.916.20
 
-Protezione dei vegetali. Conv. internazionale
+Protezione dei vegetali
 
-Campo d’applicazione il 13 maggio 20087
+Campo d’applicazione il 3 maggio 20117
 Stati partecipanti
 
 Ratifica
@@ -552,9 +546,11 @@ Barbados
 Belarus
 Belgio
 Belize
+Benin
 Bhutan
 Bolivia
 Bosnia e Erzegovina
+Botswana
 Brasile
 Bulgaria
 Burkina Faso
@@ -570,8 +566,6 @@ Cinaa
 Macao
 Cipro
 Colombia
-Comore
-Comunità europea
 
 29 luglio
 1° ottobre
@@ -591,9 +585,11 @@ Comunità europea
 21 febbraio
 22 luglio
 14 maggio
+12 ottobre
 20 giugno
 27 ottobre
 30 luglio
+30 giugno
 14 settembre
 8 novembre
 8 giugno
@@ -609,8 +605,6 @@ Comunità europea
 20 ottobre
 11 febbraio
 26 gennaio
-17 gennaio
-6 ottobre
 
 7
 
@@ -634,9 +628,11 @@ Entrata in vigore
 2005 A
 1952
 1987 A
+2010 A
 1994 A
 1960 A
 2003 A
+2009
 1961
 1991 A
 1995 A
@@ -652,8 +648,6 @@ Entrata in vigore
 2005
 1999 A
 1970
-2007 A
-2005 A
 
 29 luglio
 1° ottobre
@@ -673,9 +667,11 @@ Entrata in vigore
 21 febbraio
 22 luglio
 14 maggio
+12 ottobre
 20 giugno
 27 ottobre
 30 luglio
+30 giugno
 14 settembre
 8 novembre
 8 giugno
@@ -691,8 +687,6 @@ Entrata in vigore
 20 ottobre
 11 febbraio
 26 gennaio
-17 gennaio
-6 ottobre
 
 1999
 1985
@@ -712,9 +706,11 @@ Entrata in vigore
 2005
 1952
 1987
+2010
 1994
 1960
 2003
+2009
 1961
 1991
 1995
@@ -730,9 +726,8 @@ Entrata in vigore
 2005
 1999
 1970
-2007
-2005
 
+RU 2007 599, 2008 41 4023 e 2011 2303.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -740,7 +735,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 
 0.916.20
 
-Produzione, importazione, esportazione e smercio
+Agricoltura
 
 Stati partecipanti
 
@@ -749,6 +744,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Comore
 Congo (Brazzaville)
 Corea (Nord)
 Corea (Sud)
@@ -793,6 +789,7 @@ Iran
 Iraq
 Irlanda
 
+17 gennaio
 14 dicembre
 25 agosto
 8 dicembre
@@ -841,6 +838,7 @@ Irlanda
 
 Entrata in vigore
 
+2007 A
 2004 A
 2003 A
 1953 A
@@ -885,6 +883,7 @@ Entrata in vigore
 1954 A
 1955
 
+17 gennaio
 14 dicembre
 25 agosto
 8 dicembre
@@ -929,6 +928,7 @@ Entrata in vigore
 1° luglio
 31 marzo
 
+2007
 2004
 2003
 1953
@@ -975,7 +975,7 @@ Entrata in vigore
 
 0.916.20
 
-Protezione dei vegetali. Conv. internazionale
+Protezione dei vegetali
 
 Stati partecipanti
 
@@ -988,6 +988,7 @@ Islanda
 Isole Cook
 Israele
 Italia
+Kazakistan
 Kenya
 Kirghizistan
 Kuwait
@@ -1011,6 +1012,9 @@ Maurizio
 Messico
 Micronesia
 Moldova
+Mongolia
+Montenegro
+Mozambico
 Myanmar
 Namibia
 Nepal
@@ -1024,14 +1028,12 @@ Oman
 Paesi Bassi
 Pakistan
 Palau
-Panama
-Papua Nuova Guinea
-Paraguay
 
 11 aprile
 2 dicembre
 3 settembre
 3 agosto
+13 settembre
 7 maggio
 11 dicembre
 12 settembre
@@ -1056,6 +1058,9 @@ Paraguay
 6 luglio
 25 gennaio
 26 maggio
+27 luglio
+15 maggio
+26 maggio
 23 febbraio
 8 maggio
 2 agosto
@@ -1068,9 +1073,6 @@ Paraguay
 29 ottobre
 10 novembre
 23 giugno
-14 febbraio
-1° giugno
-5 aprile
 
 Entrata in vigore
 
@@ -1078,6 +1080,7 @@ Entrata in vigore
 2004 A
 1956
 1955
+2010 A
 1974 A
 2003 A
 2007 A
@@ -1101,6 +1104,9 @@ Entrata in vigore
 1976 A
 2007 A
 2001 A
+2009 A
+2009 A
+2008 A
 2006 A
 2007 A
 2006 A
@@ -1114,14 +1120,12 @@ Entrata in vigore
 1954
 1954 A
 2006 A
-1968 A
-1976 A
-1968 A
 
 11 aprile
 2 dicembre
 3 settembre
 3 agosto
+13 settembre
 7 maggio
 11 dicembre
 12 settembre
@@ -1146,6 +1150,9 @@ Entrata in vigore
 6 luglio
 25 gennaio
 26 maggio
+27 luglio
+15 maggio
+26 maggio
 23 febbraio
 8 maggio
 2 agosto
@@ -1158,14 +1165,12 @@ Entrata in vigore
 29 ottobre
 10 novembre
 23 giugno
-14 febbraio
-1° giugno
-5 aprile
 
 2005
 2004
 1956
 1955
+2010
 1974
 2003
 2007
@@ -1189,6 +1194,9 @@ Entrata in vigore
 1976
 2007
 2001
+2009
+2009
+2008
 2006
 2007
 2006
@@ -1202,23 +1210,25 @@ Entrata in vigore
 1954
 1954
 2006
-1968
-1976
-1968
-
 13
 
 0.916.20
 
 Stati partecipanti
 
-Produzione, importazione, esportazione e smercio
+Agricoltura
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Panama
+14 febbraio
+Papua Nuova Guinea
+1° giugno
+Paraguay
+5 aprile
 Perù
 1° luglio
 Polonia
@@ -1239,6 +1249,8 @@ Rep. Centrafricana
 27 ottobre
 Romania*
 17 novembre
+Ruanda
+26 agosto
 Russia
 24 aprile
 Saint Kitts e Nevis
@@ -1261,6 +1273,8 @@ Serbia
 11 febbraio
 Sierra Leone
 23 giugno
+Singapore
+18 agosto
 Siria
 5 novembre
 Slovacchia
@@ -1289,25 +1303,19 @@ Svizzera
 26 settembre
 Swaziland
 12 luglio
+Tagikistan
+4 ottobre
 Tanzania
 21 febbraio
 Thailandia
 16 agosto
-Togo
-2 aprile
-Tonga
-23 novembre
-Trinidad e Tobago
-30 giugno
-Tunisia
-22 luglio
-Turchia
-29 luglio
-
 14
 
 Entrata in vigore
 
+1968 A
+1976 A
+1968 A
 1975
 1996 A
 1955
@@ -1318,6 +1326,7 @@ Entrata in vigore
 1953 A
 2004 A
 1971 A
+2008 A
 1956 A
 1990 A
 2002 A
@@ -1329,6 +1338,7 @@ Entrata in vigore
 1975 A
 1955
 1981 A
+2010 A
 2003 A
 2006 A
 1998 A
@@ -1336,6 +1346,9 @@ Entrata in vigore
 1952
 1972
 
+14 febbraio
+1° giugno
+5 aprile
 1° luglio
 29 maggio
 20 ottobre
@@ -1346,6 +1359,7 @@ Entrata in vigore
 31 ottobre
 27 ottobre
 17 novembre
+26 agosto
 24 aprile
 17 aprile
 23 ottobre
@@ -1357,6 +1371,7 @@ Entrata in vigore
 3 marzo
 11 febbraio
 23 giugno
+18 agosto
 5 novembre
 24 marzo
 27 maggio
@@ -1364,6 +1379,9 @@ Entrata in vigore
 3 aprile
 18 agosto
 
+1968
+1976
+1968
 1975
 1996
 1955
@@ -1374,6 +1392,7 @@ Entrata in vigore
 1953
 2004
 1971
+2008
 1956
 1990
 2002
@@ -1385,6 +1404,7 @@ Entrata in vigore
 1975
 1955
 1981
+2010
 2003
 2006
 1998
@@ -1399,13 +1419,9 @@ Entrata in vigore
 1952
 1996
 2005 A
+2010 A
 2005 A
 1978
-1986 A
-2005 A
-1970 A
-1971 A
-1988 A
 
 17 settembre
 21 settembre
@@ -1414,13 +1430,9 @@ Entrata in vigore
 30 maggio
 26 settembre
 12 luglio
+4 ottobre
 21 febbraio
 16 agosto
-2 aprile
-23 novembre
-30 giugno
-22 luglio
-29 luglio
 
 1972
 1956
@@ -1429,17 +1441,13 @@ Entrata in vigore
 1952
 1996
 2005
+2010
 2005
 1978
-1986
-2005
-1970
-1971
-1988
 
 0.916.20
 
-Protezione dei vegetali. Conv. internazionale
+Protezione dei vegetali
 
 Stati partecipanti
 
@@ -1448,10 +1456,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
 Tuvalu
 Ucraina
 Uganda
 Ungheria
+Unione europea
 Uruguay
 Vanuatu
 Venezuela
@@ -1459,10 +1473,16 @@ Vietnam
 Yemen
 Zambia
 
+2 aprile
+23 novembre
+30 giugno
+22 luglio
+29 luglio
 15 dicembre
 31 maggio
 29 agosto
 17 maggio
+6 ottobre
 15 luglio
 2 agosto
 12 maggio
@@ -1477,10 +1497,16 @@ b
 
 Entrata in vigore
 
+1986 A
+2005 A
+1970 A
+1971 A
+1988 A
 2006 A
 2006 A
 2007 A
 1960 A
+2005 A
 1970
 2007 A
 1966 A
@@ -1488,10 +1514,16 @@ Entrata in vigore
 1990 A
 1986 A
 
+2 aprile
+23 novembre
+30 giugno
+22 luglio
+29 luglio
 15 dicembre
 31 maggio
 29 agosto
 17 maggio
+6 ottobre
 15 luglio
 2 agosto
 12 maggio
@@ -1499,10 +1531,16 @@ Entrata in vigore
 20 dicembre
 24 giugno
 
+1986
+2005
+1970
+1971
+1988
 2006
 2006
 2007
 1960
+2005
 1970
 2007
 1966
@@ -1511,7 +1549,8 @@ Entrata in vigore
 1986
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito Internet dell’Organizzazione della Nazioni Unite per
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
+possono consultare sul sito Internet dell’Organizzazione della Nazioni Unite per
 l’alimentazione e l’agricoltura (FAO): http://www.fao.org/legal od ottenere presso la
 Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003
 Berna.
@@ -1524,4 +1563,4 @@ Il testo emendato della Conv. (1997) non vale per la Groenlandia e le Isole Fär
 
 16
 
-Produzione, importazione, esportazione e smercio
+Agricoltura
