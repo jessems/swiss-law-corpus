@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.03"
 title: "Contrat-type de travail pour les travailleurs de l ​ économie domestique à temps complet et à temps partiel"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/177790/fr"
+version: "2011-05-03"
+source: "https://www.lexfind.ch/tolv/177791/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31641"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ Tableau historique
 
 du 30 mars 2004 (a)
 (Entrée en vigueur : 1 erjuillet 2004)
-Etat au 1 er janvier 2011
+Etat au 3 mai 2011
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360 du Code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail et 20 de
@@ -379,7 +379,7 @@ les retenues faites sur le salaire brut (notamment AVS, assurances, impôt à la
 mois au travailleur.
 8 Les salaires globaux minima prévus à l​alinéa 1 ont un caractère impératif pour une durée de travail hebdomadaire de 46 heures. (2)
 9 Les salaires minima en espèces prévus à l​alinéa 2 ont un caractère impératif. (1)
-10 La validité des alinéas 8 et 9 est prorogée jusqu'au 2 mai 2011. (3)
+10 La validité des alinéas 8 et 9 est prorogée jusqu'au 2 mai 2015. (6)
 
 Art. 19
 
@@ -624,7 +624,7 @@ Juridictions compétentes
 Art. 35
 Le Tribunal des prud'hommes est compétent pour statuer sur les diﬀérends se rapportant à l'application du présent contrat-type, à l'exception des litiges
 relevant de la prévoyance professionnelle et des assurances sociales, qui sont du ressort de la chambre des assurances sociales de la Cour de
-justice(6).
+justice(7).
 
 Chapitre VIII
 
@@ -701,8 +701,10 @@ CT de travail pour les travailleurs de l’économie domestique à temps complet
 01.01.2008
 01.01.2010
 
+16.12.2010
 01.01.2011
 
+03.05.2011
 01.01.2011
 
 a. contrat-type édicté par la Chambre des relations collectives de travail
@@ -715,4 +717,5 @@ Modifications :
 4. n.t. : 18/1, 18/2, 18/4, note
 5. n. : 20/4;
 n.t. : 1/1, 12/1, 18/1, 18/2, 20/2, 20/3
-6. n.t. : rectification selon 7C/1, B 2 05 (35)
+6. n.t. : 18/10
+7. n.t. : rectification selon 7C/1, B 2 05 (35)
