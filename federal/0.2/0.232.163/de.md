@@ -4,8 +4,8 @@ sr: "0.232.163"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/527"
 title: "Internationales Übereinkommen vom 2. Dezember 1961 zum Schutz von Pflanzenzüchtungen, revidiert in Genf am 10. November 1972, 23. Oktober 1978 und 19. März 1991"
 lang: "de"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-527-20080901-de-pdf-a.pdf"
+version: "2011-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20110504/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-527-20110504-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 5. Oktober 20071
 Schweizerische Ratifikationsurkunde hinterlegt am 1. August 2008
 In Kraft getreten für die Schweiz am 1. September 2008
 
-(Stand am 1. September 2008)
+(Stand am 4. Mai 2011)
 
 Kapitel I: Begriffsbestimmungen
 Art. 1
@@ -49,12 +49,10 @@ v)
 
 Züchterrecht: das in diesem Übereinkommen vorgesehene Recht des Züchters;
 
-vi) Sorte: eine pflanzliche Gesamtheit innerhalb eines einzigen botanischen
-Taxons der untersten bekannten Rangstufe, die, unabhängig davon, ob sie
-voll den Voraussetzungen für die Erteilung eines Züchterrechts entspricht,
+vi) Sorte: eine pflanzliche Gesamtheit innerhalb eines einzigen botanischen Taxons der untersten bekannten Rangstufe, die, unabhängig davon, ob sie voll
+den Voraussetzungen für die Erteilung eines Züchterrechts entspricht,
 – durch die sich aus einem bestimmten Genotyp oder einer bestimmten
-Kombination von Genotypen ergebende Ausprägung der Merkmale
-definiert werden kann,
+Kombination von Genotypen ergebende Ausprägung der Merkmale definiert werden kann,
 
 AS 2008 3909; BBl 2004 4155
 1
@@ -131,7 +129,7 @@ ii)
 spätestens vom Ende einer Frist von zehn Jahren nach diesem Zeitpunkt an
 auf alle Pflanzengattungen und -arten.
 
-Schutz von Pflanzenzüchtungen – Revidiertes Übereink. 1991
+Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
 
 Art. 4
 
@@ -238,7 +236,7 @@ Behörde er den ersten Antrag auf Erteilung eines Züchterrechts einreichen will
 
 4
 
-Schutz von Pflanzenzüchtungen – Revidiertes Übereink. 1991
+Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
 
 0.232.163
 
@@ -277,8 +275,8 @@ Art. 12
 
 Prüfung des Antrags
 
-Die Entscheidung, ein Züchterrecht zu erteilen, bedarf einer Prüfung auf das Vorliegen der Voraussetzungen nach den Artikeln 5 bis 9. Bei der Prüfung kann die
-Behörde die Sorte anbauen oder die sonstigen erforderlichen Untersuchungen anstellen, den Anbau oder die Untersuchungen durchführen lassen oder Ergebnisse bereits
+Die Entscheidung, ein Züchterrecht zu erteilen, bedarf einer Prüfung auf das Vorliegen der Voraussetzungen nach den Artikeln 5 bis 9. Bei der Prüfung kann die Behörde die Sorte anbauen oder die sonstigen erforderlichen Untersuchungen anstellen,
+den Anbau oder die Untersuchungen durchführen lassen oder Ergebnisse bereits
 durchgeführter Anbauprüfungen oder sonstiger Untersuchungen berücksichtigen.
 5
 
@@ -295,12 +293,11 @@ Vorläufiger Schutz
 Jede Vertragspartei trifft Massnahmen zur Wahrung der Interessen des Züchters in
 der Zeit von der Einreichung des Antrags auf Erteilung eines Züchterrechts oder von
 dessen Veröffentlichung an bis zur Erteilung des Züchterrechts. Diese Massnahmen
-müssen zumindest die Wirkung haben, dass der Inhaber eines Züchterrechts
-Anspruch auf eine angemessene Vergütung gegen jeden hat, der in der genannten
-Zeit eine Handlung vorgenommen hat, für die nach der Erteilung des Züchterrechts
-die Zustimmung des Züchters nach Artikel 14 erforderlich ist. Eine Vertragspartei
-kann vorsehen, dass diese Massnahmen nur in Bezug auf solche Personen wirksam
-sind, denen der Züchter die Hinterlegung des Antrags mitgeteilt hat.
+müssen zumindest die Wirkung haben, dass der Inhaber eines Züchterrechts Anspruch auf eine angemessene Vergütung gegen jeden hat, der in der genannten Zeit
+eine Handlung vorgenommen hat, für die nach der Erteilung des Züchterrechts die
+Zustimmung des Züchters nach Artikel 14 erforderlich ist. Eine Vertragspartei kann
+vorsehen, dass diese Massnahmen nur in Bezug auf solche Personen wirksam sind,
+denen der Züchter die Hinterlegung des Antrags mitgeteilt hat.
 
 Kapitel V: Die Rechte des Züchters
 Art. 14
@@ -310,8 +307,7 @@ Inhalt des Züchterrechts
 (1) Handlungen in Bezug auf Vermehrungsmaterial:
 a)
 
-Vorbehaltlich der Artikel 15 und 16 bedürfen folgende Handlungen in
-Bezug auf Vermehrungsmaterial der geschützten Sorte der Zustimmung des
+Vorbehaltlich der Artikel 15 und 16 bedürfen folgende Handlungen in Bezug auf Vermehrungsmaterial der geschützten Sorte der Zustimmung des
 Züchters:
 i) die Erzeugung oder Vermehrung,
 ii) die Aufbereitung für Vermehrungszwecke,
@@ -338,7 +334,7 @@ den Nummern i bis vii erwähnten Handlungen in Bezug auf Erzeugnisse, die durch
 ungenehmigte Benutzung von Erntegut, das unter die Bestimmungen des Absatzes 2
 6
 
-Schutz von Pflanzenzüchtungen – Revidiertes Übereink. 1991
+Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
 
 0.232.163
 
@@ -367,8 +363,7 @@ von einer anderen Sorte («Ursprungssorte») abgeleitet angesehen, wenn sie:
 i) vorwiegend von der Ursprungssorte oder von einer Sorte, die selbst
 vorwiegend von der Ursprungssorte abgeleitet ist, unter Beibehaltung
 der Ausprägung der wesentlichen Merkmale, die sich aus dem Genotyp
-oder der Kombination von Genotypen der Ursprungssorte ergeben,
-abgeleitet ist,
+oder der Kombination von Genotypen der Ursprungssorte ergeben, abgeleitet ist,
 ii) sich von der Ursprungssorte deutlich unterscheidet und,
 iii) abgesehen von den sich aus der Ableitung ergebenden Unterschieden,
 in der Ausprägung der wesentlichen Merkmale, die sich aus dem Genotyp oder der Kombination von Genotypen der Ursprungssorte ergeben,
@@ -377,9 +372,7 @@ der Ursprungssorte entspricht;
 c)
 
 Im wesentlichen abgeleitete Sorten können beispielsweise durch die Auslese
-einer natürlichen oder künstlichen Mutante oder eines somaklonalen Abweichers, die Auslese eines Abweichers in einem Pflanzenbestand der
-Ursprungssorte, die Rückkreuzung oder die gentechnische Transformation
-gewonnen werden.
+einer natürlichen oder künstlichen Mutante oder eines somaklonalen Abweichers, die Auslese eines Abweichers in einem Pflanzenbestand der Ursprungssorte, die Rückkreuzung oder die gentechnische Transformation gewonnen werden.
 
 Art. 15
 
@@ -394,9 +387,7 @@ ii)
 
 Handlungen zu Versuchszwecken und
 
-iii) Handlungen zum Zweck der Schaffung neuer Sorten sowie in Artikel 14
-Absätze 1 bis 4 erwähnte Handlungen mit diesen Sorten, es sei denn, dass
-Artikel 14 Absatz 5 Anwendung findet.
+iii) Handlungen zum Zweck der Schaffung neuer Sorten sowie in Artikel 14 Absätze 1 bis 4 erwähnte Handlungen mit diesen Sorten, es sei denn, dass Artikel 14 Absatz 5 Anwendung findet.
 
 7
 
@@ -427,8 +418,7 @@ eine erneute Vermehrung der betreffenden Sorte beinhalten oder
 ii)
 
 eine Ausfuhr von Material der Sorte, das die Vermehrung der Sorte ermöglicht, in ein Land einschliessen, das die Sorten der Pflanzengattung oder -art,
-zu der die Sorte gehört, nicht schützt, es sei denn, dass das ausgeführte
-Material zum Endverbrauch bestimmt ist.
+zu der die Sorte gehört, nicht schützt, es sei denn, dass das ausgeführte Material zum Endverbrauch bestimmt ist.
 
 (2) Bedeutung von «Material»: Im Sinne des Absatzes 1 ist Material in Bezug auf
 eine Sorte
@@ -459,7 +449,7 @@ sind, dass der Züchter eine angemessene Vergütung erhält.
 
 8
 
-Schutz von Pflanzenzüchtungen – Revidiertes Übereink. 1991
+Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
 
 Art. 18
 
@@ -557,7 +547,7 @@ Gründen darf das Züchterrecht nicht für nichtig erklärt werden.
 
 10
 
-Schutz von Pflanzenzüchtungen – Revidiertes Übereink. 1991
+Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
 
 Art. 22
 
@@ -598,8 +588,7 @@ Rechtsstellung und Sitz
 (1) Rechtspersönlichkeit: Der Verband hat Rechtspersönlichkeit.
 (2) Geschäftsfähigkeit: Der Verband geniesst im Hoheitsgebiet jeder Vertragspartei
 gemäss den in diesem Hoheitsgebiet geltenden Gesetzen die zur Erreichung seines
-Zweckes und zur Wahrnehmung seiner Aufgaben erforderliche Rechts- und
-Geschäftsfähigkeit.
+Zweckes und zur Wahrnehmung seiner Aufgaben erforderliche Rechts- und Geschäftsfähigkeit.
 (3) Sitz: Der Sitz des Verbandes und seiner ständigen Organe ist in Genf.
 (4) Sitzabkommen: Der Verband hat mit der Schweizerischen Eidgenossenschaft ein
 Abkommen über den Sitz.
@@ -673,7 +662,7 @@ Jedes Verbandsmitglied, das eine zwischenstaatliche Organisation ist, kann
 in Angelegenheiten, für die es zuständig ist, die Stimmrechte seiner Mitgliedstaaten, die Verbandsmitglieder sind, ausüben. Eine solche zwischenstaatliche Organisation kann die Stimmrechte ihrer Mitgliedstaaten nicht
 ausüben, wenn ihre Mitgliedstaaten ihr jeweiliges Stimmrecht selbst ausüben, und umgekehrt.
 
-Schutz von Pflanzenzüchtungen – Revidiertes Übereink. 1991
+Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
 
 0.232.163
 
@@ -691,8 +680,7 @@ Aufgaben, die ihm der Rat zuweist. Es wird vom Generalsekretär geleitet.
 Haushaltsplan zur Genehmigung vor und sorgt für dessen Ausführung. Er legt dem
 Rat Rechenschaft über seine Geschäftsführung ab und unterbreitet ihm Berichte über
 die Tätigkeit und die Finanzlage des Verbandes.
-(3) Personal: Vorbehaltlich des Artikels 26 Absatz 5 Nummer iii werden die
-Bedingungen für die Einstellung und Beschäftigung des für die ordnungsgemässe
+(3) Personal: Vorbehaltlich des Artikels 26 Absatz 5 Nummer iii werden die Bedingungen für die Einstellung und Beschäftigung des für die ordnungsgemässe
 Erfüllung der Aufgaben des Verbandsbüros erforderlichen Personals in der Verwaltungs- und Finanzordnung festgelegt.
 Art. 28
 
@@ -758,9 +746,8 @@ Beginn des zweiten auf ihre Abgabe folgenden Kalenderjahrs wirksam.
 a)
 
 Für jede Haushaltsperiode wird der Betrag, der einer Beitragseinheit entspricht, dadurch ermittelt, dass der Gesamtbetrag der Ausgaben, die in dieser
-Periode aus Beiträgen der Verbandsstaaten zu decken sind, durch die
-Gesamtzahl der von diesen Verbandsstaaten aufzubringenden Einheiten
-geteilt wird.
+Periode aus Beiträgen der Verbandsstaaten zu decken sind, durch die Gesamtzahl der von diesen Verbandsstaaten aufzubringenden Einheiten geteilt
+wird.
 
 b)
 
@@ -778,8 +765,7 @@ sich aus diesem Übereinkommen ergebenden Rechte.
 b)
 
 Der Rat kann einem solchen Verbandsstaat jedoch gestatten, sein Stimmrecht weiter auszuüben, wenn und solange der Rat überzeugt ist, dass der
-Zahlungsrückstand eine Folge aussergewöhnlicher und unabwendbarer
-Umstände ist.
+Zahlungsrückstand eine Folge aussergewöhnlicher und unabwendbarer Umstände ist.
 
 (6) Rechnungsprüfung: Die Rechnungsprüfung des Verbandes wird nach Massgabe
 der Verwaltungs- und Finanzordnung von einem Verbandsstaat durchgeführt. Dieser
@@ -790,7 +776,7 @@ Ist es dennoch bereit, Beiträge zu zahlen, so gelten die Absätze 1 bis 4 entsp
 
 14
 
-Schutz von Pflanzenzüchtungen – Revidiertes Übereink. 1991
+Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
 
 0.232.163
 
@@ -827,8 +813,7 @@ den durch eine frühere Akte gebundenen Staaten
 Zwischen den Verbandsstaaten, die sowohl durch dieses Übereinkommen als auch
 durch eine frühere Akte des Übereinkommens gebunden sind, ist ausschliesslich
 dieses Übereinkommen anwendbar.
-(2) Möglichkeit von Beziehungen mit den durch dieses Übereinkommen nicht
-gebundenen Staaten: Jeder Verbandsstaat, der nicht durch dieses Übereinkommen
+(2) Möglichkeit von Beziehungen mit den durch dieses Übereinkommen nicht gebundenen Staaten: Jeder Verbandsstaat, der nicht durch dieses Übereinkommen
 gebunden ist, kann durch eine an den Generalsekretär gerichtete Notifikation erklären, dass er die letzte Akte dieses Übereinkommens, durch die er gebunden ist, in
 seinen Beziehungen zu jedem nur durch dieses Übereinkommen gebundenen Verbandsmitglied anwenden wird. Während eines Zeitabschnitts, der einen Monat nach
 dem Tag einer solchen Notifikation beginnt und mit dem Zeitpunkt endet, zu dem
@@ -890,7 +875,7 @@ kann die Beitrittsurkunde hinterlegt werden.
 
 16
 
-Schutz von Pflanzenzüchtungen – Revidiertes Übereink. 1991
+Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
 
 Art. 35
 
@@ -1008,7 +993,7 @@ zwischen Verbandsmitgliedern als dieses Übereinkommen erworben worden sind.
 
 18
 
-Schutz von Pflanzenzüchtungen – Revidiertes Übereink. 1991
+Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
 
 Art. 41
 
@@ -1029,8 +1014,7 @@ Verwahreraufgaben
 (1) Übermittlung von Abschriften: Der Generalsekretär übermittelt den Staaten und
 den zwischenstaatlichen Organisationen, die auf der Diplomatischen Konferenz, die
 dieses Übereinkommen angenommen hat, vertreten waren, sowie jedem anderen
-Staat und jeder anderen zwischenstaatlichen Organisation auf deren Ersuchen
-beglaubigte Abschriften dieses Übereinkommens.
+Staat und jeder anderen zwischenstaatlichen Organisation auf deren Ersuchen beglaubigte Abschriften dieses Übereinkommens.
 (2) Registrierung: Der Generalsekretär lässt dieses Übereinkommen beim Sekretariat der Vereinten Nationen registrieren.
 (Es folgen die Unterschriften)
 
@@ -1040,7 +1024,7 @@ beglaubigte Abschriften dieses Übereinkommens.
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich am 5. August 2008
+Geltungsbereich am 4. Mai 20115
 Vertragsstaaten
 
 Ratifikation
@@ -1053,12 +1037,14 @@ Aserbaidschan
 Australien
 Belarus
 Bulgarien
+Costa Rica
 Dänemarka
 Deutschland
 Dominikanische Republik
 Estland
-Europäische Gemeinschaft
+Europäische Union
 Finnland
+Georgien
 Island
 Israel
 Japan
@@ -1069,8 +1055,10 @@ Kroatien
 Lettland
 Litauen
 Marokko
+Mazedonien
 Moldau
 Niederlandeb
+Oman
 Österreich
 Polen
 Rumänien
@@ -1078,14 +1066,12 @@ Russland
 Schweden
 Schweiz
 Singapur
+Slowakei
 Slowenien
 Spanien
 Tschechische Republik
 Tunesien
 Türkei
-Ukraine
-Ungarn
-Usbekistan
 
 15. September 2005 B
 9. November 2004 B
@@ -1093,6 +1079,7 @@ Usbekistan
 5. Dezember 2002 B
 24. März
 1998 B
+12. Dezember 2008 B
 26. April
 1996
 25. Juni
@@ -1105,6 +1092,8 @@ Usbekistan
 2005 B
 20. Juni
 2001 B
+29. Oktober
+2008 B
 3. April
 2006 B
 3. Juni
@@ -1120,9 +1109,13 @@ Usbekistan
 2002 B
 10. November 2003 B
 8. September 2006 B
+4. April
+2011 B
 28. September 1998 B
 14. Oktober
 1996
+22. Oktober
+2009 B
 1. Juni
 2004 B
 15. Juli
@@ -1136,6 +1129,8 @@ Usbekistan
 2008
 30. Juni
 2004 B
+12. Mai
+2009 B
 29. Juni
 1999 B
 18. Juni
@@ -1146,10 +1141,6 @@ Usbekistan
 2003 B
 18. Oktober
 2007 B
-19. Dezember 2006 B
-1. Dezember 2002 B
-14. Oktober
-2004 B
 
 15. Oktober
 2005
@@ -1160,6 +1151,8 @@ Usbekistan
 2003
 24. April
 1998
+12. Januar
+2009
 24. April
 1998
 25. Juli
@@ -1171,6 +1164,7 @@ Usbekistan
 2005
 20. Juli
 2001
+29. November 2008
 3. Mai
 2006
 24. April
@@ -1188,10 +1182,13 @@ Usbekistan
 10. Dezember 2003
 8. Oktober
 2006
+4. Mai
+2011
 28. Oktober
 1998
 24. April
 1998
+22. November 2009
 1. Juli
 2004
 15. August
@@ -1205,6 +1202,8 @@ Usbekistan
 1. September 2008
 30. Juli
 2004
+12. Juni
+2009
 29. Juli
 1999
 18. Juli
@@ -1213,17 +1212,17 @@ Usbekistan
 31. August
 2003
 18. November 2007
-19. Januar
-2007
-1. Januar
-2003
-14. November 2004
+
+5
 
 20
 
+AS 2008 3928 und 2011 1923. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+
 0.232.163
 
-Schutz von Pflanzenzüchtungen – Revidiertes Übereink. 1991
+Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
 
 Vertragsstaaten
 
@@ -1232,15 +1231,27 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ukraine
+Ungarn
+Usbekistan
 Vereinigte Staaten*
 Vereinigtes Königreich
 Vietnam
 
+19. Dezember 2006 B
+1. Dezember 2002 B
+14. Oktober
+2004 B
 22. Januar
 1999
 3. Dezember 1998
 24. November 2006 B
 
+19. Januar
+2007
+1. Januar
+2003
+14. November 2004
 22. Februar
 1999
 3. Januar
