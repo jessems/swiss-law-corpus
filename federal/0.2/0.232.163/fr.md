@@ -4,8 +4,8 @@ sr: "0.232.163"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/527"
 title: "Convention internationale du 2 décembre 1961 pour la protection des obtentions végétales, révisée à Genève les 10 novembre 1972, 23 octobre 1978 et 19 mars 1991"
 lang: "fr"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-527-20080901-fr-pdf-a.pdf"
+version: "2011-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20110504/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-527-20110504-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 5 octobre 20071
 Instrument de ratification déposé par la Suisse le 1er août 2008
 Entrée en vigueur pour la Suisse le 1er septembre 2008
 
-(Etat le 1er septembre 2008)
+(Etat le 4
+
+mai 2011)
 
 Chapitre premier
 Définitions
@@ -134,7 +136,7 @@ ii)
 au plus tard à l’expiration d’un délai de dix ans à compter de cette date, à
 tous les genres et espèces végétaux.
 
-Protection des obtentions végétales. Conv. révisée en 1991
+Protection des obtentions végétales. Conv. internationale révisée en 1991
 
 Art. 4
 
@@ -241,7 +243,7 @@ de reproductions ou de multiplications, à la fin de chaque cycle.
 
 4
 
-Protection des obtentions végétales. Conv. révisée en 1991
+Protection des obtentions végétales. Conv. internationale révisée en 1991
 
 0.232.163
 
@@ -350,7 +352,7 @@ reproduction ou de multiplication de la variété protégée, à moins que l’o
 
 6
 
-Protection des obtentions végétales. Conv. révisée en 1991
+Protection des obtentions végétales. Conv. internationale révisée en 1991
 
 0.232.163
 
@@ -370,8 +372,7 @@ pour des actes autres que ceux mentionnés aux points i) à vii) du par. 1)a).
 a)
 
 Les dispositions des par. 1) à 4) s’appliquent également:
-i) aux variétés essentiellement dérivées de la variété protégée, lorsque
-celle-ci n’est pas elle-même une variété essentiellement dérivée,
+i) aux variétés essentiellement dérivées de la variété protégée, lorsque celle-ci n’est pas elle-même une variété essentiellement dérivée,
 ii) aux variétés qui ne se distinguent pas nettement de la variété protégée
 conformément à l’art. 7 et
 iii) aux variétés dont la production nécessite l’emploi répété de la variété
@@ -435,8 +436,7 @@ commercialisé d’une autre manière sur le territoire de la Partie contractant
 à moins que ces actes
 i)
 
-impliquent une nouvelle reproduction ou multiplication de la variété en
-cause; ou
+impliquent une nouvelle reproduction ou multiplication de la variété en cause; ou
 
 ii)
 
@@ -473,7 +473,7 @@ autrement que pour des raisons d’intérêt public.
 
 8
 
-Protection des obtentions végétales. Conv. révisée en 1991
+Protection des obtentions végétales. Conv. internationale révisée en 1991
 
 0.232.163
 
@@ -485,8 +485,9 @@ Art. 18
 
 Réglementation économique
 
-Le droit d’obtenteur est indépendant des mesures adoptées par une Partie contractante en vue de réglementer sur son territoire la production, le contrôle et la commercialisation du matériel des variétés, ou l’importation et l’exportation de ce matériel. En tout état de cause, ces mesures ne devront pas porter atteinte à l’application
-des dispositions de la présente Convention.
+Le droit d’obtenteur est indépendant des mesures adoptées par une Partie contractante en vue de réglementer sur son territoire la production, le contrôle et la commercialisation du matériel des variétés, ou l’importation et l’exportation de ce matériel. En
+tout état de cause, ces mesures ne devront pas porter atteinte à l’application des
+dispositions de la présente Convention.
 Art. 19
 
 Durée du droit d’obtenteur
@@ -515,8 +516,9 @@ relatif à la désignation enregistrée comme la dénomination de la variété
 n’entrave la libre utilisation de la dénomination en relation avec la variété,
 même après l’expiration du droit d’obtenteur.
 
-(2) Caractéristiques de la dénomination: La dénomination doit permettre d’identifier la variété. Elle ne peut se composer uniquement de chiffres sauf lorsque c’est
-une pratique établie pour désigner des variétés. Elle ne doit pas être susceptible
+(2) Caractéristiques de la dénomination: La dénomination doit permettre
+d’identifier la variété. Elle ne peut se composer uniquement de chiffres sauf lorsque
+c’est une pratique établie pour désigner des variétés. Elle ne doit pas être susceptible
 d’induire en erreur ou de prêter à confusion sur les caractéristiques, la valeur ou
 l’identité de la variété ou sur l’identité de l’obtenteur. Elle doit notamment être
 différente de toute dénomination qui désigne, sur le territoire de l’une quelconque
@@ -580,7 +582,7 @@ iii) que le droit d’obtenteur a été octroyé à une personne qui n’y avait
 à moins qu’il ne soit transféré à la personne qui y a droit.
 10
 
-Protection des obtentions végétales. Conv. révisée en 1991
+Protection des obtentions végétales. Conv. internationale révisée en 1991
 
 0.232.163
 
@@ -693,7 +695,7 @@ Toute Partie contractante qui est une organisation intergouvernementale
 peut, sur des questions de sa compétence, exercer les droits de vote de ses
 Etats membres qui sont membres de l’Union. Une telle organisation inter-
 
-Protection des obtentions végétales. Conv. révisée en 1991
+Protection des obtentions végétales. Conv. internationale révisée en 1991
 
 0.232.163
 
@@ -814,7 +816,7 @@ des par. 1) à 4) seront applicables par analogie.
 
 14
 
-Protection des obtentions végétales. Conv. révisée en 1991
+Protection des obtentions végétales. Conv. internationale révisée en 1991
 
 0.232.163
 
@@ -900,10 +902,11 @@ iii) si elle a été dûment autorisée, conformément à ses procédures intern
 à adhérer à la présente Convention.
 
 (2) Instrument d’accession: Tout Etat qui a signé la présente Convention devient
-partie à la présente Convention en déposant un instrument de ratification, d’acceptation ou d’approbation de la présente Convention. Tout Etat qui n’a pas signé la
-présente Convention ou toute organisation intergouvernementale devient partie à la
-présente Convention en déposant un instrument d’adhésion à la présente Convention. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion
-sont déposés auprès du Secrétaire général.
+partie à la présente Convention en déposant un instrument de ratification,
+d’acceptation ou d’approbation de la présente Convention. Tout Etat qui n’a pas
+signé la présente Convention ou toute organisation intergouvernementale devient
+partie à la présente Convention en déposant un instrument d’adhésion à la présente
+Convention. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont déposés auprès du Secrétaire général.
 (3) Avis du Conseil: Tout Etat qui n’est pas membre de l’Union ou toute organisation intergouvernementale demande, avant de déposer son instrument d’adhésion,
 l’avis du Conseil sur la conformité de sa législation avec les dispositions de la présente Convention. Si la décision faisant office d’avis est positive, l’instrument
 d’adhésion peut être déposé.
@@ -922,7 +925,7 @@ Nonobstant les dispositions de l’art. 3.1), tout Etat qui, au moment où il
 devient partie à la présente Convention, est partie à l’Acte de 1978 et qui, en
 ce qui concerne les variétés multipliées par voie végétative, prévoit la protection sous la forme d’un titre de propriété industrielle autre qu’un droit
 
-Protection des obtentions végétales. Conv. révisée en 1991
+Protection des obtentions végétales. Conv. internationale révisée en 1991
 
 0.232.163
 
@@ -1045,7 +1048,7 @@ japonaise et néerlandaise, et dans les autres langues que le Conseil peut dési
 
 18
 
-Protection des obtentions végétales. Conv. révisée en 1991
+Protection des obtentions végétales. Conv. internationale révisée en 1991
 
 Art. 42
 
@@ -1066,7 +1069,7 @@ auprès du Secrétariat de l’Organisation des Nations Unies.
 
 Propriété industrielle
 
-Champ d’application le 5 août 2008
+Champ d’application le 4 mai 20115
 Etats parties
 
 Ratification
@@ -1079,14 +1082,15 @@ Autriche
 Azerbaïdjan
 Bélarus
 Bulgarie
-Communauté européenne
 Corée (Sud)
+Costa Rica
 Croatie
 Danemarka
 Espagne
 Estonie
 Etats-Unis*
 Finlande
+Géorgie
 Hongrie
 Islande
 Israël
@@ -1095,8 +1099,10 @@ Jordanie
 Kirghizistan
 Lettonie
 Lituanie
+Macédoine
 Maroc
 Moldova
+Oman
 Ouzbékistan
 Pays-Basb
 Pologne
@@ -1106,10 +1112,8 @@ Roumanie
 Royaume-Uni
 Russie
 Singapour
+Slovaquie
 Slovénie
-Suède
-Suisse
-Tunisie
 
 15 septembre
 25 juin
@@ -1118,14 +1122,15 @@ Tunisie
 9 novembre
 5 décembre
 24 mars
-29 juin
 7 décembre
+12 décembre
 1er août
 26 avril
 18 juin
 24 août
 22 janvier
 20 juin
+29 octobre
 1er décembre
 3 avril
 3 juin
@@ -1134,8 +1139,10 @@ Tunisie
 26 mai
 30 juillet
 10 novembre
+4 avril
 8 septembre
 28 septembre
+22 octobre
 14 octobre
 14 octobre
 15 juillet
@@ -1145,10 +1152,10 @@ Tunisie
 3 décembre
 24 mars
 30 juin
+12 mai
 29 juin
-18 décembre
-1er août
-31 juillet
+
+5
 
 20
 
@@ -1161,14 +1168,15 @@ Entrée en vigueur
 2004 A
 2002 A
 1998 A
-2005 A
 2001 A
+2008 A
 2001 A
 1996
 2007
 2000 A
 1999
 2001 A
+2008 A
 2002 A
 2006 A
 1996
@@ -1177,8 +1185,10 @@ Entrée en vigueur
 2000 A
 2002 A
 2003 A
+2011 A
 2006 A
 1998 A
+2009 A
 2004 A
 1996
 2003 A
@@ -1188,10 +1198,8 @@ Entrée en vigueur
 1998
 1998 A
 2004 A
+2009 A
 1999 A
-1997
-2008
-2003 A
 
 15 octobre
 25 juillet
@@ -1200,14 +1208,15 @@ Entrée en vigueur
 9 décembre
 5 janvier
 24 avril
-29 juillet
 7 janvier
+12 janvier
 1er septembre
 24 avril
 18 juillet
 24 septembre
 22 février
 20 juillet
+29 novembre
 1er janvier
 3 mai
 24 avril
@@ -1216,8 +1225,10 @@ Entrée en vigueur
 26 juin
 30 août
 10 décembre
+4 mai
 8 octobre
 28 octobre
+22 novembre
 14 novembre
 24 avril
 15 août
@@ -1227,10 +1238,8 @@ Entrée en vigueur
 3 janvier
 24 avril
 30 juillet
+12 juin
 29 juillet
-24 avril
-1er septembre
-31 août
 
 2005
 1998
@@ -1239,53 +1248,64 @@ Entrée en vigueur
 2004
 2003
 1998
-2005
 2002
+2009
 2001
 1998
 2007
 2000
 1999
 2001
-2003
-2006
-1998
-1998
-2004
-2000
-2002
-2003
-2006
-1998
-2004
-1998
-2003
-2007
-2002
-2001
-1999
-1998
-2004
-1999
-1998
 2008
 2003
+2006
+1998
+1998
+2004
+2000
+2002
+2003
+2011
+2006
+1998
+2009
+2004
+1998
+2003
+2007
+2002
+2001
+1999
+1998
+2004
+2009
+1999
 
-0.232.163
+RO 2008 3928 et 2011 1923
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
-Protection des obtentions végétales. Conv. révisée en 1991
+Protection des obtentions végétales. Conv. internationale révisée en 1991
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Suède
+Suisse
+Tunisie
 Turquie
 Ukraine
+Union européenne
 Vietnam
 
+18 décembre
+1er août
+31 juillet
 18 octobre
 19 décembre
+29 juin
 24 novembre
 
 *
@@ -1293,22 +1313,36 @@ Vietnam
 a
 b
 
+0.232.163
+
 Entrée en vigueur
 
+1997
+2008
+2003 A
 2007 A
 2006 A
+2005 A
 2006 A
 
+24 avril
+1er septembre
+31 août
 18 novembre
 19 janvier
+29 juillet
 24 décembre
 
+1998
+2008
+2003
 2007
 2007
+2005
 2006
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes pourront être consultés
+Les réserves et déclarations ne sont pas publiées au RO. Les textes peuvent être consultés
 à l’adresse du site Internet de l’Union internationale pour la protection des obtentions
 végétales : www.upov.int ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.

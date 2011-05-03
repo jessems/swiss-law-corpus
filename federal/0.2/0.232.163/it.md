@@ -4,8 +4,8 @@ sr: "0.232.163"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/527"
 title: "Convenzione internazionale del 2 dicembre 1961 per la protezione delle novità vegetali, riveduta a Ginevra il 10 novembre 1972, il 23 ottobre 1978 e il 19 marzo 1991"
 lang: "it"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-527-20080901-it-pdf-a.pdf"
+version: "2011-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20110504/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-527-20110504-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 5 ottobre 20072
 Strumento di ratifica depositato dalla Svizzera il 1° agosto 2008
 Entrata in vigore per la Svizzera il 1° settembre 2008
 
-(Stato 1° settembre 2008)
+(Stato 4 maggio 2011)
 
 Capitolo I: Definizioni
 Art. 1
@@ -42,8 +42,9 @@ aggiuntivo del 10 novembre 19724;
 iii) si intende per «Atto del 1978» l’Atto del 23 ottobre 19785 della Convenzione internazionale per la protezione delle novità vegetali;
 iv) si intende per «costitutore»:
 – la persona che ha creato o che ha scoperto e messo a punto una varietà,
-– la persona che è il datore di lavoro della persona precitata o ne ha commissionato il lavoro, quando la legislazione della Parte contraente in
-causa preveda che il diritto di costitutore le appartenga, o
+– la persona che è il datore di lavoro della persona precitata o ne ha
+commissionato il lavoro, quando la legislazione della Parte contraente
+in causa preveda che il diritto di costitutore le appartenga, o
 – l’avente diritto o avente causa della prima o della seconda persona precitata, a seconda dei casi;
 v)
 
@@ -790,7 +791,8 @@ membro dai propri obblighi, nè lo priva degli altri diritti derivanti dalla pre
 b)
 
 Il Consiglio può autorizzare detto Stato membro dell’Unione a conservare
-l’esercizio del proprio diritto di voto finchè riterrà che il ritardo risulti da circostanze eccezionali ed inevitabili.
+l’esercizio del proprio diritto di voto finchè riterrà che il ritardo risulti da
+circostanze eccezionali ed inevitabili.
 
 Protezione delle novità vegetali. Conv. riveduta 1991
 
@@ -1049,7 +1051,7 @@ presso il Segretariato dell’Organizzazione delle Nazioni Unite.
 
 Proprietà industriale
 
-Campo d’applicazione il 5 agosto 2008
+Campo d’applicazione il 4 maggio 20116
 Stati partecipanti
 
 Ratifica
@@ -1062,13 +1064,14 @@ Azerbaigian
 Belarus
 Bulgaria
 Ceca, Repubblica
-Comunità europea
 Corea del Sud
+Costa Rica
 Croazia
 Danimarcaa
 Dominicana, Repubblica
 Estonia
 Finlandia
+Georgia
 Germania
 Giappone
 Giordania
@@ -1077,22 +1080,22 @@ Israele
 Kirghizistan
 Lettonia
 Lituania
+Macedonia
 Marocco
 Moldova
+Oman
 Paesi Bassib
 Polonia
 Regno Unito
 Romania
 Russia
 Singapore
+Slovacchia
 Slovenia
 Spagna
 Stati Uniti*
 Svezia
 Svizzera
-Tunisia
-Turchia
-Ucraina
 
 15 settembre
 20 dicembre
@@ -1101,13 +1104,14 @@ Ucraina
 5 dicembre
 24 marzo
 24 ottobre
-29 giugno
 7 dicembre
+12 dicembre
 1° agosto
 26 aprile
 16 maggio
 24 agosto
 20 giugno
+29 ottobre
 25 giugno
 24 novembre
 24 settembre
@@ -1116,22 +1120,24 @@ Ucraina
 26 maggio
 30 luglio
 10 novembre
+4 aprile
 8 settembre
 28 settembre
+22 ottobre
 14 ottobre
 15 luglio
 3 dicembre
 16 febbraio
 24 marzo
 30 giugno
+12 maggio
 29 giugno
 18 giugno
 22 gennaio
 18 dicembre
 1° agosto
-31 luglio
-18 ottobre
-19 dicembre
+
+6
 
 20
 
@@ -1144,13 +1150,14 @@ Entrata in vigore
 2002 A
 1998 A
 2002 A
-2005 A
 2001 A
+2008 A
 2001 A
 1996
 2007 A
 2000 A
 2001 A
+2008 A
 1998
 1998 A
 2004 A
@@ -1159,22 +1166,22 @@ Entrata in vigore
 2000 A
 2002 A
 2003 A
+2011 A
 2006 A
 1998 A
+2009 A
 1996
 2003 A
 1998
 2001 A
 1998 A
 2004 A
+2009 A
 1999 A
 2007
 1999
 1997
 2008
-2003 A
-2007 A
-2006 A
 
 15 ottobre
 20 gennaio
@@ -1183,13 +1190,14 @@ Entrata in vigore
 5 gennaio
 24 aprile
 24 novembre
-29 luglio
 7 gennaio
+12 gennaio
 1° settembre
 24 aprile
 16 giugno
 24 settembre
 20 luglio
+29 novembre
 25 luglio
 24 dicembre
 24 ottobre
@@ -1198,22 +1206,26 @@ Entrata in vigore
 26 giugno
 30 agosto
 10 dicembre
+4 maggio
 8 ottobre
 28 ottobre
+22 novembre
 24 aprile
 15 agosto
 3 gennaio
 16 marzo
 24 aprile
 30 luglio
+12 giugno
 29 luglio
 18 luglio
 22 febbraio
 24 aprile
 1° settembre
-31 agosto
-18 novembre
-19 gennaio
+
+RU 2008 3928 e 2011 1923.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 2005
 2000
@@ -1222,13 +1234,14 @@ Entrata in vigore
 2003
 1998
 2002
-2005
 2002
+2009
 2001
 1998
 2007
 2000
 2001
+2008
 1998
 1998
 2004
@@ -1237,22 +1250,22 @@ Entrata in vigore
 2000
 2002
 2003
+2011
 2006
 1998
+2009
 1998
 2003
 1999
 2001
 1998
 2004
+2009
 1999
 2007
 1999
 1998
 2008
-2003
-2007
-2007
 
 0.232.163
 
@@ -1263,11 +1276,19 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Tunisia
+Turchia
+Ucraina
 Ungheria
+Unione europea
 Uzbekistan
 Vietnam
 
+31 luglio
+18 ottobre
+19 dicembre
 1° dicembre
+29 giugno
 14 ottobre
 24 novembre
 
@@ -1278,22 +1299,35 @@ b
 
 Entrata in vigore
 
+2003 A
+2007 A
+2006 A
 2002 A
+2005 A
 2004 A
 2006 A
 
+31 agosto
+18 novembre
+19 gennaio
 1° gennaio
+29 luglio
 14 novembre
 24 dicembre
 
 2003
+2007
+2007
+2003
+2005
 2004
 2006
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
 può essere consultato sul sito Internet dell’Unione internazionale per la protezione delle
-novità vegetali: www.upov.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+novità vegetali: www.upov.int oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 La Conv. non si applica alle Isole Faeröer e alla Groenlandia.
 Per il Regno in Europa.
 
