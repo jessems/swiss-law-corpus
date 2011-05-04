@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 01.01"
 title: "Règlement de l'Assemblée constituante de la République et canton de Genève"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/179517/fr"
+version: "2011-05-05"
+source: "https://www.lexfind.ch/tolv/179518/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31828"
 format: "pdf"
 ---
@@ -67,7 +67,8 @@ Section 1 Groupes et cercles
 Art. 11 Groupes
 1 Les membres élus sur une même liste forment un groupe.
 2 Un membre qui démissionne de son groupe ne peut siéger ni au bureau ni dans une commission thématique.
-3 Un crédit permettant de financer l’engagement d’un assistant ou d’une assistante est alloué à chaque groupe.
+3 Un crédit permettant de financer l’engagement d’un assistant ou d’une assistante est alloué à chaque groupe. L'organe de révision de l'Etat s'assure de l'usage correct de ces
+fonds.(2)
 Art. 12 Cercles
 1 Les membres intéressés par un même sujet peuvent former des cercles indépendamment des groupes auxquels ils appartiennent.
 2 Les membres peuvent faire partie de plusieurs cercles.
@@ -86,8 +87,8 @@ Art. 15 Organisation
 1 La présidence s’organise librement.
 2 Elle définit, selon un tournus, qui parmi ses membres assume la présidence des séances de l’Assemblée.
 Art. 16 Compétences
-1 Avec le concours du bureau et du secrétariat général, la présidence exerce toutes les compétences qui lui sont conférées par le présent règlement, ainsi que celles qui lui ont été
 
+1 Avec le concours du bureau et du secrétariat général, la présidence exerce toutes les compétences qui lui sont conférées par le présent règlement, ainsi que celles qui lui ont été
 déléguées par le bureau.
 2 La présidence assume notamment les tâches suivantes :
 a) elle veille à l’observation du présent règlement;
@@ -243,8 +244,8 @@ Le débat sur un objet porte d’abord sur l’entrée en matière. Si celle-ci 
 Art. 47 Ordre de la discussion
 Le débat est ouvert par la présentation des rapports de majorité, puis de minorité de la commission. Reçoivent ensuite la parole les groupes et les membres.
 Art. 48 Interventions des membres
-1 Chaque membre peut demander la parole à la présidence de séance une fois le débat ouvert.
 
+1 Chaque membre peut demander la parole à la présidence de séance une fois le débat ouvert.
 2 La présidence de séance donne la parole dans l’ordre selon lequel celle-ci a été sollicitée.
 3 La parole est donnée aux membres rapporteurs des commissions dès qu’elle est demandée.
 Art. 49 Interventions des membres du Conseil d'Etat
@@ -323,8 +324,8 @@ communes, et leur demander des rapports sur des objets précis.
 Art. 63 Pétitions
 1 Toute personne ou groupement peut adresser à l’Assemblée, sous forme de pétition, une proposition ou un souhait concernant le projet de constitution.
 2 Le bureau prend connaissance de chaque pétition, l’enregistre dans la base de données des propositions et la transmet à la commission thématique compétente. Il peut confier cette
-tâche à la conférence de coordination.
 
+tâche à la conférence de coordination.
 3 Les commissions décident librement de la suite qu’elles entendent donner aux pétitions qui leur sont transmises.
 4 Le bureau peut renoncer à transmettre une pétition à une commission si celle-ci est tardive au vu de l’avancement des travaux de l’Assemblée ou si elle n’entre manifestement pas
 dans ses compétences. Dans ce dernier cas, le bureau transmet la pétition à l’autorité qui lui paraît compétente et en informe les pétitionnaires.
@@ -528,8 +529,11 @@ Entrée en vigueur
 02.02.2009
 
 31.08.2010
+05.05.2011
 
 31.08.2010
+05.05.2011
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (37/2)
+2. n. : 11/3 phr. 2
