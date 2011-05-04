@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convention relative aux transports internationaux ferroviaires dans la teneur du Protocole de modification du 3 juin 1999 (COTIF) (avec prot. et appendices)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20110101-fr-pdf-a.pdf"
+version: "2011-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20110505/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20110505-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -4824,7 +4824,7 @@ Modification de la conv. relative aux transports internationaux ferroviaires Pro
 
 Règlement concernant le transport international
 ferroviaire des marchandises dangereuses
-(RID – Appendice C à la Convention)6
+(RID – Appendice C à la Convention)
 
 Art. 1
 
@@ -4834,23 +4834,16 @@ Par. 1 Le présent Règlement s’applique:
 a)
 
 aux transports internationaux ferroviaires des marchandises dangereuses sur
-le territoire des Etats parties au RID;
+le territoire des Etats membres,
 
 b)
 
 aux transports en complément du transport ferroviaire auxquels les Règles
-uniformes CIM sont applicables, sous réserve des prescriptions internationales régissant les transports par un autre mode de transport;
+uniformes CIM sont applicables, sous réserve des prescriptions internationales régissant les transports par un autre mode de transport,
 
 ainsi qu’aux activités visées par l’Annexe du présent Règlement.
 Par. 2 Les marchandises dangereuses, dont l’Annexe exclut le transport, ne doivent
 pas faire l’objet d’un transport international.
-Art. 1bis
-
-Définitions
-
-Aux fins du présent Règlement et de son Annexe, le terme «Etat partie au RID»
-désigne tout Etat membre de l’Organisation n’ayant pas fait, conformément à
-l’art. 42, § 1, première phrase, de la Convention, de déclaration relative à ce Règlement.
 Art. 2
 
 Exemptions
@@ -4861,29 +4854,24 @@ Art. 3
 
 Restrictions
 
-Chaque Etat partie au RID conserve le droit de réglementer ou d’interdire le transport international des marchandises dangereuses sur son territoire pour des raisons
-autres que la sécurité durant le transport.
-
-6
-
-Nouvelle teneur selon les D de la Commission du 20 nov. 2009/ 20 mai 2010, en vigueur
-depuis le 1er janv. 2011 (RO 2011 2345).
-
-85
-
-0.742.403.12
+Chaque Etat membre conserve le droit de réglementer ou d’interdire le transport international des marchandises dangereuses sur son territoire pour des raisons autres
+que la sécurité durant le transport.
 Art. 4
-
-Chemin de fer
 
 Autres prescriptions
 
 Les transports auxquels s’applique le présent Règlement restent soumis aux prescriptions nationales ou internationales applicables de façon générale au transport
 ferroviaire de marchandises.
+
+85
+
+0.742.403.12
 Art. 5
 
-Type de trains admis. Transport comme colis à main,
-bagages enregistrés ou à bord des véhicules
+Chemin de fer
+
+Type de trains admis. Transport comme colis à main, bagages ou
+à bord des véhicules automobiles
 
 Par. 1 Les marchandises dangereuses ne peuvent être transportées que dans des
 trains marchandises, à l’exemption:
@@ -4896,27 +4884,26 @@ particulières de transport dans des trains autres que des trains marchandises;
 b)
 
 des marchandises dangereuses transportées aux conditions particulières de
-l’Annexe comme colis à main, bagages enregistrés ou dans ou sur des véhicules au sens de l’art. 12 des Règles uniformes CIV.
+l’Annexe comme colis à main, bagages ou dans ou sur des véhicules automobiles conformément à l’art. 12 des Règles uniformes CIV.
 
-Par. 2 Les marchandises dangereuses ne peuvent être emportées comme colis à
-main ou être expédiées ou transportées en tant que bagages enregistrés ou à bord des
-véhicules que lorsqu’elles répondent aux conditions particulières de l’Annexe.
+Par. 2 Le voyageur ne peut pas prendre avec lui des marchandises dangereuses
+comme colis à main ou les expédier en tant que bagages ou à bord des véhicules
+automobiles si elles ne répondent pas aux conditions particulières de l’Annexe.
 Art. 6
 
-Annexe7
+Annexe
 
 L’Annexe fait partie intégrante du présent Règlement.
 L’Annexe recevra la teneur que la Commission d’experts pour le transport des marchandises dangereuses aura arrêtée, au moment de l’entrée en vigueur du Protocole
-du 3 juin 1999 portant modification à la Convention relative aux transports internationaux ferroviaires (COTIF) du 9 mai 1980, selon l’art. 19, par. 4 de cette Convention.
+du 3 juin 1999 portant modification à la Convention relative aux transports internationaux ferroviaires (COTIF) du 9 mai 1980, selon l’art. 19, par. 4 de cette Convention. 6
 
-7
+6
 
 86
 
-L’Annexe et ses modifications ne sont publiés ni dans le RO ni dans le RS.
-Des tirés à part du RID incluant l’Annexe sont disponibles sur le site de l’Organisation
-intergouvernementale pour les transports internationaux ferroviaires (OTIF):
-http://www.otif.org/
+Le RID et ses modifications ne sont publiés ni dans le RO ni dans le RS. Des tirés à part
+sont disponibles sur demande à l’Office fédéral des constructions et de la logistique, vente
+des publications fédérales, 3003 Berne (voir RO 2009 1809).
 
 Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
@@ -5943,7 +5930,7 @@ Art. 10
 Abrogation de l’Unité Technique
 
 L’entrée en vigueur, dans tous les Etats parties à la Convention internationale sur
-l’Unité Technique des chemins de fer8, signée à Berne le 21 octobre 1882, dans sa
+l’Unité Technique des chemins de fer7, signée à Berne le 21 octobre 1882, dans sa
 teneur de 1938, des Annexes adoptées par la Commission d’experts techniques
 conformément à l’art. 8, par. 3, entraîne l’abrogation de ladite convention.
 Art. 11
@@ -5954,7 +5941,7 @@ Par. 1 Après l’entrée en vigueur des Annexes, adoptées par la Commission
 d’experts techniques conformément à l’art. 8, par. 3, les normes techniques et les
 prescriptions techniques uniformes, contenues dans ces Annexes, priment, dans les
 relations entre les Etats parties, sur les dispositions de la Convention internationale
-sur l’Unité Technique des chemins de fer9, signée à Berne le 21 octobre 1882, dans
+sur l’Unité Technique des chemins de fer8, signée à Berne le 21 octobre 1882, dans
 sa teneur de 1938.
 Par. 2 Après l’entrée en vigueur des Annexes, adoptées par la Commission
 d’experts techniques conformément à l’art. 8, par. 3, les présentes Règles uniformes
@@ -5970,8 +5957,8 @@ b)
 du Règlement pour l’emploi réciproque des wagons en trafic international
 (RIV).
 
+7
 8
-9
 
 104
 
@@ -6292,10 +6279,10 @@ Par. 1 Pour être admis à l’utilisation en trafic international les autres ma
 Annexes des Règles uniformes APTU.
 Par. 2 L’art. 7, par. 2 à 4, s’applique par analogie.
 Par. 3 Les obligations des Etats parties résultant pour eux de l’Accord européen sur
-les grandes lignes ferroviaires internationales10 (AGC) du 31 mai 1985 et de
-l’Accord européen sur les grandes lignes de transport international combiné et les
-installations connexes11 (AGTC) du 1er février 1991 auxquels ils sont également
-parties, restent applicables.
+les grandes lignes ferroviaires internationales9 (AGC) du 31 mai 1985 et de l’Accord
+européen sur les grandes lignes de transport international combiné et les installations
+connexes10 (AGTC) du 1er février 1991 auxquels ils sont également parties, restent
+applicables.
 Art. 9
 
 Prescriptions d’exploitation
@@ -6337,8 +6324,8 @@ La demande peut être faite auprès de toute autorité compétente, visée à l�
 l’un des Etats parties.
 Par. 3 Celui qui demande une admission à l’exploitation pour des véhicules ferroviaires selon la procédure simplifiée d’admission technique (art. 4, par. 1, let. b)),
 doit joindre à sa demande le certificat d’admission de type de construction, établi
-conformément à l’art. 11, par. 2, et prouver, d’une manière appropriée, que les véhi10
-11
+conformément à l’art. 11, par. 2, et prouver, d’une manière appropriée, que les véhi9
+10
 
 110
 
@@ -6614,7 +6601,7 @@ Convention, au tribunal arbitral.
 
 Chemin de fer
 
-Champ d’application le 5 mai 201112
+Champ d’application le 5 mai 201111
 Etats parties
 
 Ratification
@@ -6698,7 +6685,7 @@ Tunisie
 4 juillet
 31 août
 
-12
+11
 
 116
 

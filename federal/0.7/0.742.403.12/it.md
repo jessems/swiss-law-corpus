@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convenzione relativa ai trasporti internazionali ferroviari nel tenore del Protocollo di modifica del 3 giugno 1999 (COTIF) (con prot. e appendici)"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20110101-it-pdf-a.pdf"
+version: "2011-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20110505/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20110505-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -4739,105 +4739,89 @@ Modifica della COTIF. Prot.
 Regolamento
 concernente il trasporto internazionale ferroviario
 delle merci pericolose
-(RID – Appendice C alla Convenzione) 7
+(RID – Appendice C alla Convenzione)
 
 Art. 1
 
-Campo di applicazione
+Campo d’applicazione
 
 § 1 Il presente Regolamento si applica:
 a)
 
-al trasporto internazionale ferroviario delle merci pericolose sul territorio
-degli Stati contraenti il RID;
+ai trasporti internazionali ferroviari di merci pericolose sul territorio degli
+Stati membri;
 
 b)
 
-ai trasporti complementari al trasporto ferroviario al quale le Regole uniformi del CIM sono applicabili, fatte salve le prescrizioni internazionali che
-disciplinano il trasporto mediante un altro vettore;
+ai trasporti integrativi del trasporto ferroviario ai quali sono applicabili le
+Regole uniformi CIM, fatte salve le prescrizioni internazionali che disciplinano i trasporti con altra modalità di trasporto;
 
-così come alle attività a cui si fa riferimento nell’Allegato al presente Regolamento.
-§ 2 Le merci pericolose, che l’Allegato esclude dal trasporto, non devono essere
-accettate per il trasporto internazionale.
-Art. 1bis
-
-Definizioni
-
-Ai fini del presente Regolamento e del suo Allegato, per «Stato contraente il RID» si
-intende uno Stato Membro dell’Organizzazione che non ha fatto una dichiarazione
-riguardo a questo Regolamento conformemente all’Articolo 42 § 1, primo paragrafo,
-della Convenzione.
+come pure alle attività di cui all’Allegato del presente Regolamento.
+§ 2 Le merci pericolose di cui l’Allegato esclude il trasporto non devono essere
+oggetto di un trasporto internazionale.
 Art. 2
 
 Esenzioni
 
-Il Regolamento non si applica, in tutto o in parte, al trasporto di merci pericolose per
-le quali un’esenzione è prevista nell’Allegato. Possono essere previste esenzioni solo
-quando la quantità o la natura del trasporto in esenzione o l’imballaggio garantiscano la sicurezza del trasporto.
+Il presente Regolamento non si applica, in tutto in parte, ai trasporti di merci pericolose di cui nell’Allegato è prevista l’esenzione. Possono essere previste esenzioni
+unicamente quando la quantità, la natura dei trasporti esentati, o l’imballaggio garantiscono la sicurezza del trasporto.
 Art. 3
 
 Restrizioni
 
-Ogni Stato contraente il RID mantiene il diritto di disciplinare o di proibire il
-trasporto internazionale delle merci pericolose sul suo territorio per ragioni diverse
-dalla sicurezza durante il trasporto.
+Ciascuno Stato Membro conserva il diritto di regolamentare o di vietare il trasporto
+internazionale delle merci pericolose sul suo territorio per ragioni diverse dalla
+sicurezza durante il trasporto.
+Art. 4
 
-7
+Altre prescrizioni
 
-Nuovo testo giusta le Dec. della Commissione dei 20 nov. 2009/20 mag. 2010, in vigore
-dal 1° gen. 2011 (RU 2011 2345).
+I trasporti ai quali si applica il presente Regolamento rimangono sottoposti alle
+prescrizioni nazionali o internazionali, applicabili in linea generale al trasporto
+ferroviario di merci.
 
 85
 
 0.742.403.12
-Art. 4
+Art. 5
 
 Ferrovie
 
-Altre prescrizioni
+Tipo di treni ammessi. Trasporto come colli a mano, bagagli
+o a bordo di veicoli automobilistici
 
-I trasporti ai quali si applica il presente Regolamento sottostanno per il resto alle
-prescrizioni nazionali o internazionali che si applicano in generale al trasporto
-ferroviario di merci.
-Art. 5
-
-Tipi di treni ammessi. Trasporto come bagaglio a mano, bagaglio
-registrato o in o a bordo di veicoli
-
-§ 1 Le merci pericolose possono essere trasportate soltanto su treni merci, con
-l’eccezione di:
+§ 1 Le merci pericolose possono essere trasportate solo in treni merci, con l’esclusione:
 a)
 
-merci pericolose ammesse al trasporto conformemente all’Allegato nel
-rispetto delle pertinenti quantità massime e delle condizioni speciali di
+delle merci pericolose ammesse al trasporto in conformità all’Allegato nel
+rispetto delle quantità massime pertinenti e delle condizioni particolari di
 trasporto in treni diversi dai treni merci;
 
 b)
 
-merci pericolose trasportate alle condizioni speciali dell’Allegato, come
-bagaglio a mano, bagaglio registrato o in o a bordo di veicoli conformemente all’articolo 12 delle Regole Uniformi CIV.
+delle merci pericolose trasportate secondo le condizioni particolari dell’Allegato, come colli a mano, bagagli, dentro o sopra veicoli automobilistici, in
+conformità all’articolo 12 delle Regole uniformi CIV.
 
-§ 2 Le merci pericolose possono essere portate come bagaglio a mano o trasportate
-o presentate al trasporto come bagaglio registrato o in o a bordo di veicoli solo se
-rispettano le condizioni speciali dell’Allegato.
+§ 2 Il viaggiatore non può portare con sé merci pericolose come colli a mano o
+spedirle come bagaglio o a bordo di veicoli automobilistici se non corrispondono
+alle particolari condizioni dell’Allegato.
 Art. 6
 
-Allegato8
+Allegato7
 
 L’Allegato è parte integrante del presente Regolamento.
-Il testo dell’Allegato sarà quello redatto dalla Commissione degli Esperti per il
-Trasporto delle Merci Pericolose, al momento dell’entrata in vigore del Protocollo
-del 3 giugno 1999 che modifica la Convenzione relativa ai Trasporti Internazionali
-Ferroviari (COTIF) del 9 maggio 1980, conformemente all’articolo 19, § 4 della
-Convenzione stessa.
+L’Allegato avrà il tenore che la Commissione di esperti per il trasporto delle merci
+pericolose avrà stabilito, al momento dell’entrata in vigore del Protocollo del
+3 giugno 1999 recante modifica alla Convenzione sui trasporti internazionali ferroviari (COTIF) del 9 maggio 1980, secondo l’articolo 19 paragrafo 4 di detta Convenzione.
 
-8
+7
 
 86
 
-L’All. e le sue mod. non sono pubblicati né nella RU né nella RS. Il RID incluso il suo
-All. possono essere consultati sul sito Internet dell’Organizzazione intergovernativa per i
-trasporti internazionali per ferrovia (OTIF): http://www.otif.org/
+Il RID e le sue modifiche non sono pubblicati né nella RU né nella RS. Estratti
+dell’Allegato e delle sue modifiche possono essere ottenuti presso l’Ufficio federale
+delle costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna
+(vedi RU 2009 1809).
 
 Modifica della COTIF. Prot.
 
@@ -5826,11 +5810,11 @@ Art. 10
 Abrogazione dell’Unità Tecnica
 
 L’entrata in vigore, in tutti gli Stati parti della Convenzione internazionale sull’Unità
-Tecnica delle Ferrovie9 firmata a Berna il 21 ottobre 1882 secondo il suo tenore del
+Tecnica delle Ferrovie8 firmata a Berna il 21 ottobre 1882 secondo il suo tenore del
 1938, degli Allegati adottati dalla Commissione di esperti tecnici in conformità
 all’articolo 8 paragrafo 3 comporta l’abrogazione di detta Convenzione.
 
-9
+8
 
 Non pubblicata nella RU.
 
@@ -5847,7 +5831,7 @@ Prevalenza degli Allegati
 tecnici in conformità all’articolo 8 paragrafo 3, le norme tecniche e le prescrizioni
 tecniche uniformi contenute in questi Allegati prevalgono, nelle relazioni fra gli
 Stati parti, sulle disposizioni della Convenzione internazionale sull’Unità Tecnica
-delle Ferrovie10, firmata a Berna il 21 ottobre 1882, secondo il suo tenore del 1938.
+delle Ferrovie9, firmata a Berna il 21 ottobre 1882, secondo il suo tenore del 1938.
 § 2 Dopo l’entrata in vigore degli Allegati, adottati dalla Commissione di esperti
 tecnici in conformità all’articolo 8 paragrafo 3, le presenti Regole uniformi nonché
 le norme tecniche e le prescrizioni tecniche uniformi contenute nei loro Allegati
@@ -5861,7 +5845,7 @@ b)
 del Regolamento per l’impiego reciproco dei carri in traffico internazionale
 (RIV).
 
-10
+9
 
 104
 
@@ -6135,8 +6119,8 @@ ferroviari devono essere conformi alle prescrizioni di costruzione contenute neg
 Allegati alle Regole uniformi APTU.
 § 2 L’articolo 7 paragrafi da 2 a 4 si applica per analogia.
 § 3 Gli obblighi degli Stati parti risultanti per gli stessi dall’Accordo europeo sulle
-grandi linee ferroviarie internazionali (AGC) del 31 maggio 198511 e dall’Accordo
-europeo sulle grandi linee di trasporto internazionale combinato ed impianti connessi (AGTC)12 del 1° febbraio 1991 di cui sono altresì parti rimangono applicabili.
+grandi linee ferroviarie internazionali (AGC) del 31 maggio 198510 e dall’Accordo
+europeo sulle grandi linee di trasporto internazionale combinato ed impianti connessi (AGTC)11 del 1° febbraio 1991 di cui sono altresì parti rimangono applicabili.
 Art. 9
 
 Prescrizioni di esercizio
@@ -6177,8 +6161,8 @@ procedura semplificata di ammissione tecnica (art. 4 par. 1 lett. b)), deve alle
 alla sua domanda il certificato di ammissione del tipo di costruzione stabilito in
 conformità all’articolo 11 paragrafo 2 e provare, in modo appropriato, che i veicoli
 per i quali chiede l’ammissione all’esercizio corrispondono a questo tipo di costruzione.
+10
 11
-12
 
 110
 
@@ -6448,7 +6432,7 @@ al tribunale arbitrale.
 
 Ferrovie
 
-Campo d'applicazione il 5 maggio 201113
+Campo d'applicazione il 5 maggio 201112
 Stati partecipanti
 
 Ratifica
@@ -6530,7 +6514,7 @@ Tunisia
 7 maggio
 31 agosto
 
-13
+12
 
 116
 
