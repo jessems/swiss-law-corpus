@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Übereinkommen über den internationalen Eisenbahnverkehr in der Fassung des Änderungsprotokolls vom 3. Juni 1999 (COTIF) (mit Prot. und Anhängen)"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20110101-de-pdf-a.pdf"
+version: "2011-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20110505/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20110505-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -4733,33 +4733,28 @@ Artikeln 49 und 50 abweichen.
 Eisenbahnen
 
 Ordnung
-für die internationale Eisenbahnbeförderung gefährlicher Güter
-(RID ‒ Anhang C zum Übereinkommen)6
+für die internationale Eisenbahnbeförderung
+gefährlicher Güter
+(RID – Anhang C zum Übereinkommen)
 
 Art. 1
 
 Anwendungsbereich
 
-§ 1 Diese Ordnung gilt für:
+§ 1 Diese Ordnung gilt für
 a)
 
 die internationale Beförderung gefährlicher Güter auf der Schiene auf dem
-Gebiet der RID-Vertragsstaaten;
+Gebiet der Mitgliedstaaten,
 
 b)
 
 die Schienenbeförderung ergänzende Beförderungen, auf die die Einheitlichen Rechtsvorschriften CIM anzuwenden sind, vorbehaltlich der für Beförderungen mit einem anderen Verkehrsträger geltenden internationalen
-Vorschriften;
+Vorschriften,
 
 einschliesslich der in der Anlage zu dieser Ordnung erfassten Tätigkeiten.
 § 2 Gefährliche Güter, deren Beförderung gemäss der Anlage ausgeschlossen ist,
 dürfen im internationalen Verkehr nicht befördert werden.
-Art. 1bis
-
-Begriffsbestimmungen
-
-Für Zwecke dieser Ordnung und ihrer Anlage bezeichnet der Ausdruck «RIDVertragsstaat» jeden Mitgliedstaat der Organisation, der zu dieser Ordnung keine
-Erklärung gemäss Artikel 42 § 1 erster Satz des Übereinkommens abgegeben hat.
 Art. 2
 
 Freistellungen
@@ -4771,31 +4766,28 @@ Art. 3
 
 Einschränkungen
 
-Jeder RID-Vertragsstaat behält das Recht, die internationale Beförderung gefährlicher Güter auf seinem Gebiet aus anderen Gründen als denen der Sicherheit während der Beförderung zu regeln oder zu verbieten.
-
-6
-
-88
-
-Fassung gemäss Beschlüssen des Ausschusses vom 20. Nov. 2009 und 20. Mai 2010, in
-Kraft seit 1. Jan. 2011 (AS 2011 2345).
-
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
-
+Jeder Mitgliedstaat behält das Recht, die internationale Beförderung gefährlicher
+Güter auf seinem Gebiet aus anderen Gründen als denen der Sicherheit während der
+Beförderung zu regeln oder zu verbieten.
 Art. 4
-
-0.742.403.12
 
 Andere Vorschriften
 
 Die Beförderungen, für die diese Ordnung gilt, unterliegen im Übrigen den allgemeinen nationalen oder internationalen Vorschriften über die Schienenbeförderung
 von Gütern.
+
+88
+
+Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+
 Art. 5
 
-Zugelassene Zugart. Beförderung als Handgepäck, Reisegepäck oder
-in oder auf Fahrzeugen
+0.742.403.12
 
-§ 1 Gefährliche Güter dürfen nur in Güterzügen befördert werden, ausgenommen:
+Zugelassene Zugart. Beförderung als Handgepäck, Reisegepäck
+oder in Kraftfahrzeugen
+
+§ 1 Gefährliche Güter dürfen nur in Güterzügen befördert werden, ausgenommen
 a)
 
 gefährliche Güter, die gemäss der Anlage mit ihren jeweiligen Höchstmengen und unter besonderen Bedingungen zur Beförderung in anderen als
@@ -4803,26 +4795,26 @@ Güterzügen zugelassen sind;
 
 b)
 
-gefährliche Güter, die als Handgepäck, Reisegepäck oder in oder auf Fahrzeugen im Sinne von Artikel 12 der Einheitlichen Rechtsvorschriften CIV
-unter Beachtung der besonderen Bedingungen der Anlage befördert werden.
+gefährliche Güter, die als Handgepäck, Reisegepäck oder in oder auf Kraftfahrzeugen gemäss Artikel 12 der Einheitlichen Rechtsvorschriften CIV unter Beachtung der besonderen Bedingungen der Anlage befördert werden.
 
-§ 2 Gefährliche Güter dürfen als Handgepäck nur mitgeführt sowie als Reisegepäck
-oder in oder auf Fahrzeugen zur Beförderung aufgegeben oder befördert werden,
-wenn sie den besonderen Bedingungen der Anlage entsprechen.
+§ 2 Der Reisende darf gefährliche Güter nicht als Handgepäck mitführen sowie als
+Reisegepäck oder in Kraftfahrzeugen zur Beförderung aufgeben, wenn sie den
+besonderen Bedingungen der Anlage nicht entsprechen.
 Art. 6
 
-Anlage7
+Anlage
 
 Die Anlage ist Bestandteil dieser Ordnung.
 Die Anlage erhält die Fassung, die der Fachausschuss für die Beförderung gefährlicher Güter gemäss Artikel 19 § 4 des Übereinkommens über den internationalen
 Eisenbahnverkehr (COTIF) vom 9. Mai 1980 im Zeitpunkt des Inkrafttretens des
 Protokolls vom 3. Juni 1999 zur Änderung dieses Übereinkommens beschlossen
-haben wird.
+haben wird.6
 
-7
+6
 
-Die Anlage und ihre Änderungen werden weder in der AS noch in der SR veröffentlicht.
-Das RID mit Einschluss der Anlage ist auf der Internetseite der Zwischenstaatliche Organisation für den internationalen Eisenbahnverkehr (OTIF): http://www.otif.org/einsehbar.
+Das RID und seine Änderungen sind in der AS nicht veröffentlicht. Separatdrucke mit
+Einschluss der genannten Änderungen können beim Bundesamt für Bauten und Logistik,
+Verkauf Bundespublikationen, 3003 Bern bezogen werden (siehe AS 2009 1809).
 
 89
 
@@ -5822,7 +5814,7 @@ Art. 10
 Ausserkrafttreten der Technischen Einheit
 
 Mit Inkrafttreten der vom Fachausschuss für technische Fragen gemäss Artikel 8 § 3
-beschlossenen Anlagen in allen Vertragsstaaten der Fassung 1938 des Internationalen Übereinkommens über die Technische Einheit im Eisenbahnwesen8, unterzeichnet zu Bern am 21. Oktober 1882, tritt das genannte Übereinkommen ausser
+beschlossenen Anlagen in allen Vertragsstaaten der Fassung 1938 des Internationalen Übereinkommens über die Technische Einheit im Eisenbahnwesen7, unterzeichnet zu Bern am 21. Oktober 1882, tritt das genannte Übereinkommen ausser
 Kraft.
 Art. 11
 
@@ -5831,14 +5823,14 @@ Vorrang der Anlagen
 § 1 Mit Inkrafttreten der vom Fachausschuss für technische Fragen gemäss Artikel
 8 § 3 beschlossenen Anlagen haben die darin enthaltenen technischen Normen und
 einheitlichen technischen Vorschriften im Verhältnis zwischen den Vertragsstaaten
-Vorrang gegenüber den Bestimmungen der Fassung 1938 des Internationalen Übereinkommens über die Technische Einheit im Eisenbahnwesen9, unterzeichnet zu
+Vorrang gegenüber den Bestimmungen der Fassung 1938 des Internationalen Übereinkommens über die Technische Einheit im Eisenbahnwesen8, unterzeichnet zu
 Bern am 21. Oktober 1882.
 § 2 Mit Inkrafttreten der vom Fachausschuss für technische Fragen gemäss Artikel 8 § 3 beschlossenen Anlagen haben diese Einheitlichen Rechtsvorschriften sowie
 die in ihren Anlagen enthaltenen technischen Normen und einheitlichen technischen
 Vorschriften in den Vertragsstaaten Vorrang vor den technischen Regelungen des
 
+7
 8
-9
 
 a)
 
@@ -6118,7 +6110,7 @@ Rechtsvorschriften APTU entsprechen.
 § 2 Artikel 7 §§ 2 bis 4 gilt sinngemäss.
 § 3 Die Verpflichtungen der Vertragsstaaten, die sich für sie aus dem Europäischen
 Übereinkommen über die internationalen Haupteisenbahnstrecken (AGC) vom
-31. Mai 198510 und aus dem Europäischen Übereinkommen vom 1. Februar 199111
+31. Mai 19859 und aus dem Europäischen Übereinkommen vom 1. Februar 199110
 über wichtige Strecken und Einrichtungen des internationalen kombinierten Verkehrs (AGTC), deren Vertragspartei sie ebenfalls sind, ergeben, bleiben unberührt.
 Art. 9
 
@@ -6156,8 +6148,8 @@ der Eigentümer des Fahrzeugs.
 Der Antrag kann bei jeder gemäss Artikel 5 zuständigen Behörde eines Vertragsstaates gestellt werden.
 § 3 Ein Antragsteller, der für einzelne Eisenbahnfahrzeuge eine Betriebserlaubnis
 im Verfahren der vereinfachten technischen Zulassung (Artikel 4 § 1 Bst. b)) beantragt, hat seinem Antrag das gemäss Artikel 11 § 2 ausgestellte Zertifikat über die
-Bauartzulassung beizufügen und in geeigneter Weise nachzuweisen, dass die Fahr10
-11
+Bauartzulassung beizufügen und in geeigneter Weise nachzuweisen, dass die Fahr9
+10
 
 In der AS nicht veröffentlicht.
 SR 0.740.81
@@ -6425,7 +6417,7 @@ Schiedsgericht unterbreitet werden.
 
 0.742.403.12
 
-Geltungsbereich am 5. Mai 201112
+Geltungsbereich am 5. Mai 201111
 Vertragsstaaten
 
 Ratifikation
@@ -6507,7 +6499,7 @@ Türkei
 31. August
 3. April
 
-12
+11
 
 Inkrafttreten
 
