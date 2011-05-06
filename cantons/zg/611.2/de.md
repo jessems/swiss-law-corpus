@@ -1,47 +1,57 @@
 ---
 jurisdiction: "ZG"
 number: "611.2"
-title: "Kantonsratsbeschluss über die Bewilligung eines Rahmenkredits zur Beschaffung von Landreserven"
+title: "Kantonsratsbeschluss betreffend Rahmenkredit zur Beschaffung von Landreserven"
 lang: "de"
-version: "2002-06-08"
-source: "https://bgs.zg.ch/api/de/texts_of_law/611.2/versions/776/show_as_json"
+version: "2011-05-07"
+source: "https://bgs.zg.ch/api/de/texts_of_law/611.2/versions/2912/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20987"
 format: "lexwork"
 ---
 
 611.2
 
-Kantonsratsbeschluss über die Bewilligung eines Rahmenkredits zur Beschaffung von Landreserven
+Kantonsratsbeschluss betreffend Rahmenkredit zur Beschaffung von Landreserven
 
-Vom 28. März 2002 (Stand 8. Juni 2002)
+Vom 24. Februar 2011 (Stand 7. Mai 2011)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b der Kantonsverfassung[^1],
+gestützt auf § 41 Bst. b der Kantonsverfassung[^1] und § 28 Abs. 2 Bst. a des Finanzhaushaltgesetzes vom 31. August 2006[^2],
 
 beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Zur Beschaffung von Landreserven wird ein Kredit von 10 Mio. Franken bewilligt. Dieser Kredit ist ab dem Zeitpunkt des Inkrafttretens dieses Beschlusses auf eine Dauer von fünf Jahren befristet.
+<sup>1</sup> Zur Beschaffung von Landreserven wird ein Kredit von 14 Mio. Franken bewilligt.
+
+<sup>2</sup> Dieser Kredit ist ab dem Zeitpunkt des In-Kraft-Tretens dieses Beschlusses auf eine Dauer von fünf Jahren befristet.
 
 ###### § 2
 
-<sup>1</sup> Dieser Beschluss tritt nach unbenützter Referendumsfrist (§ 34 der Kantonsverfassung) oder nach der Annahme durch das Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft[^2].
+<sup>1</sup> Der Kantonsratsbeschluss betreffend die Bewilligung eines Rahmenkredites zur Beschaffung von Landreserven vom 28. Juni 2007[^3] wird aufgehoben.
 
-GS 27, 377
+###### § 3
+
+<sup>1</sup> Dieser Beschluss untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Er tritt nach unbenutztem Ablauf der Referendumsfrist oder nach der Annahme durch das Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft[^4].
+
+Der Regierungsrat stellt fest, dass das Referendum gegen den vorstehenden Beschluss vom 24. Februar 2011 nicht ergriffen wurde und dieser am Tage nach der Publikation im Amtsblatt, d.h. am 7. Mai 2011, in Kraft tritt.
+
+GS 31, 119
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 28.03.2002 | 08.06.2002 | Erlass | Erstfassung | GS 27, 377 |
+| 24.02.2011 | 07.05.2011 | Erlass | Erstfassung | GS 31, 119 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 28.03.2002 | 08.06.2002 | Erstfassung | GS 27, 377 |
+| Erlass | 24.02.2011 | 07.05.2011 | Erstfassung | GS 31, 119 |
 
 [^1]: BGS 111.1
-[^2]: Inkrafttreten am 8. Juni 2002
+[^2]: BGS 611.1
+[^3]: GS 29, 321
+[^4]: In-Kraft-Treten am 7. Mai 2011
