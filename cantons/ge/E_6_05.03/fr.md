@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05.03"
 title: "Règlement sur les émoluments des notaires"
 lang: "fr"
-version: "2003-09-04"
-source: "https://www.lexfind.ch/tolv/176158/fr"
+version: "2011-05-12"
+source: "https://www.lexfind.ch/tolv/176159/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31484"
 format: "pdf"
 ---
@@ -152,11 +152,9 @@ Pour une attestation de la qualité d’héritier, l’émolument est de 100 à 
 Art. 19A(5) Ouverture et communication des testaments
 1 L’ouverture de dispositions testamentaires donne lieu aux émoluments suivants :
 a)
-
-testament ou pacte successoral 250 F
-
 b)
 
+testament ou pacte successoral 250 F
 codicille
 
 100 F
@@ -230,11 +228,27 @@ Autre procès-verbal
 Chapitre IV Actes divers
 Art. 26 Cautionnement
 Pour un acte de cautionnement, l’émolument est fixé à 1‰ de la créance, au minimum 100 F et au maximum 500 F.
+Art. 26A(7) Etablissement et notification de titres authentiques exécutoires
+1 Pour les titres authentiques exécutoires, l'émolument est fixé en tenant compte de la valeur de la prestation énoncée dans l'acte, soit :
+4‰
+
+des premiers 100 000 F, au minimum 350 F
+
+2,5‰ de 100 001 à 400 000 F
+
+1,2‰ de 400 001 à 1 000 000 F
+0,75‰ de 1 000 001 à 5 000 000 F
+0,5‰ au-dessus de 5 000 000 F.
+2 L'émolument est majoré de 20% pour chaque clause exécutoire supplémentaire en rapport de réciprocité ou de subsidiarité, le total de l'émolument ne pouvant toutefois excéder
+140% de l'émolument de base.
+3 Pour une clause exécutoire insérée dans un acte pour lequel le présent règlement prévoit un émolument proportionnel, l'émolument est de 350 F, indépendamment de la valeur de la
+prestation.
+4 Pour la notification d'une copie certifiée conforme d'un titre exécutoire relatif à une prestation non pécuniaire, l'émolument est fixé à 1‰ de la valeur de la contre-prestation, au
+minimum 300 F et au maximum 1 000 F. Les débours et émoluments relatifs à l'établissement de la copie certifiée conforme sont comptés en supplément.
 Art. 27 Actes non prévus par le règlement
 Pour tous les autres actes authentiques non prévus par le règlement et ne présentant aucune analogie avec ceux mentionnés, l’émolument est de 100 à 2 000 F.
 Art. 28 Expéditions supplémentaires
 Pour les expéditions supplémentaires d’actes, l’émolument est de 50 à 100 F.
-
 Art. 29 Légalisation
 Pour la légalisation d’une signature avec ou sans attestations diverses ou pour l’authentification d’une copie ou pour l’attestation de la date, l’émolument est de 15 à 100 F.
 
@@ -266,6 +280,7 @@ Entrée en vigueur
 20.11.1996
 09.04.1997
 27.08.2003
+04.05.2011
 
 09.02.1989
 21.02.1991
@@ -273,6 +288,7 @@ Entrée en vigueur
 01.01.1997
 17.04.1997
 04.09.2003
+12.05.2011
 
 Modifications :
 1. n.t. : 1°cons., 9/1; a. : 1/2 phr. 2
@@ -281,3 +297,4 @@ Modifications :
 4. n.t. : 22
 5. n. : 19A; n.t. : 19, 22/1
 6. a. : 21
+7. n. : 26A
