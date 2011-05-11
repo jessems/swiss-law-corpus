@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2011-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110331/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110331-de-pdf-a.pdf"
+version: "2011-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110512/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110512-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 31. März 2011)
+vom 30. März 2011 (Stand am 12. Mai 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -91,11 +91,8 @@ nehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
 Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
 3 In Ausnahmefällen kann das SECO nach Rücksprache mit den zuständigen Stellen
 
-des EDA und des Eidgenössischen Finanzdepartements (EFD) sowie, soweit
-anwendbar, nach Meldung an das zuständige Komitee des UNO-Sicherheitsrates
-und in Übereinstimmung mit den Beschlüssen dieses Komitees, Zahlungen aus
-gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe
-gesperrter wirtschaftlicher Ressourcen bewilligen zur:
+des EDA und des Eidgenössischen Finanzdepartements (EFD) sowie, soweit anwendbar, nach Meldung an das zuständige Komitee des UNO-Sicherheitsrates und
+in Übereinstimmung mit den Beschlüssen dieses Komitees, Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen bewilligen zur:
 a.
 
 Vermeidung von Härtefällen;
@@ -354,7 +351,6 @@ Andere Explosivstoffe und dazugehörige Stoffe, wie folgt:
 a. Amatol;
 b. Nitrocellulose (mit mehr als 12,5 % Stickstoff)
 c. Nitroglykol;
-d. Pentaerythrittetranitrat (PETN);
 
 5
 6
@@ -369,6 +365,7 @@ Massnahmen gegenüber Libyen
 
 946.231.149.82
 
+d. Pentaerythrittetranitrat (PETN);
 e. Pikrylchlorid;
 f. 2,4,6-Trinitrotoluol (TNT).
 4
@@ -432,9 +429,7 @@ Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschlies
 vom Aussenrand einer Schelle zum Aussenrand der anderen Schelle,
 zwischen 150 und 280 mm beträgt und die nicht verändert wurden,
 um körperliche Schmerzen oder Leiden zu verursachen.
-11.3
-
-Daumenschellen und Daumenschrauben, einschliesslich gezackter
+11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter
 Daumenschellen.
 
 7
@@ -745,7 +740,7 @@ ist eine potenzielle Finanzierungsquelle für sein Regime.
 
 Aussenhandel
 
-Anhang 3
+Anhang 37
 (Art. 2 Abs. 1)
 
 Natürliche Personen, Unternehmen und
@@ -781,24 +776,60 @@ Al-Barrani
 
 ASHKAL, Omar
 
-Geburtsort: Sirte, Libyen
-
 6.
 
 AL-BAGHDADI,
 Dr. Abdulqader
 Mohammed
 
-Geburtsdatum: 1.7.1950
-Reisepass-Nr.: B010574
-
 7.
 
 DIBRI, Abdulqader
 Yusef
 
+Oberst
+Dritter Befehlshaber der Streitkräfte. Wichtige Rolle im Militärgeheimdienst.
+Geburtsjahr: 1952
+Leiter der Terrorismusbekämpfung,
+Organisation für äussere Sicherheit.
+Geburtsort: Tripolis,
+Libyen
+Führendes Mitglied des Revolutionskomitees. Enger Vertrauter
+von Moammar GADDAFI.
+Stellvertretender Leiter, Organisation für äussere Sicherheit. Führendes Mitglied des Regimes. Schwager von Moammar GADDAFI.
+Stellvertretender Direktor, Militärgeheimdienst. Ranghoher Angehöriger des Regimes.
+Geburtsort: Sirte, Libyen
+Chef, Bewegung der Revolutionskomitees. Die Revolutionskomitees
+sind an Gewalt gegen Demonstranten beteiligt.
+Geburtsdatum: 1. Juli 1950 Chef des Verbindungsbüros der
+Revolutionskomitees. Die RevoluReisepass-Nr.: B010574
+tionskomitees sind an Gewalt
+gegen Demonstranten beteiligt.
 Geburtsjahr: 1946
-Geburtsort: Houn, Libyen
+Chef der persönlichen SicherheitsGeburtsort: Houn, Libyen garde von Moammar GADDAFI.
+Verantwortlich für die Sicherheit
+des Regimes. Bereits in der Vergangenheit verantwortlich für
+Gewalt gegen Dissidenten.
+
+7
+
+12
+
+Funktion bzw. Gründe
+
+Fassung gemäss Ziff. I der V des EVD vom 9. Mai 2011, in Kraft seit 12. Mai 2011
+(AS 2011 1909).
+
+946.231.149.82
+
+Massnahmen gegenüber Libyen
+
+Name
+(und ggf. Aliasname)
+
+Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
+
+Funktion bzw. Gründe
 
 8.
 
@@ -809,31 +840,15 @@ Mohammed
 Geburtsjahr: 1952
 Geburtsort: Ägypten
 
-12
+9.
 
-Geburtsjahr: 1952
-Geburtsort: Tripolis,
-Libyen
+QADHAF
+AL-DAM, Sayyid
+Mohammed
 
-Funktion bzw. Gründe
+Geburtsjahr: 1948
+Geburtsort: Sirte, Libyen
 
-Oberst
-Dritter Befehlshaber der Streitkräfte. Wichtige Rolle im Militärgeheimdienst.
-Leiter der Terrorismusbekämpfung,
-Organisation für äussere Sicherheit.
-Führendes Mitglied des Revolutionskomitees. Enger Vertrauter von
-Moammar GADDAFI.
-Stellvertretender Leiter, Organisation für äussere Sicherheit. Führendes Mitglied des Regimes. Schwiegersohn von Moammar GADDAFI.
-Stellvertretender Direktor, Militärgeheimdienst. Ranghoher Angehöriger des Regimes.
-Chef, Bewegung der Revolutionskomitees. Die Revolutionskomitees
-sind an Gewalt gegen Demonstranten beteiligt.
-Chef des Verbindungsbüros der
-Revolutionskomitees. Die Revolutionskomitees sind an Gewalt
-gegen Demonstranten beteiligt.
-Chef der persönlichen Sicherheitsgarde von Moammar GADDAFI.
-Verantwortlich für die Sicherheit
-des Regimes. Bereits in der Vergangenheit verantwortlich für
-Gewalt gegen Dissidenten.
 Cousin von Moammar GADDAFI.
 Es wird angenommen, dass er seit
 1995 Befehlshaber eines für
@@ -843,19 +858,19 @@ eine Schlüsselstellung in der
 Organisation für äussere Sicherheit
 innehat. Er war an der Planung von
 Operationen gegen libysche Dissidenten im Ausland beteiligt und hat
-
-946.231.149.82
-
-Massnahmen gegenüber Libyen
-
-Name
-(und ggf. Aliasname)
-
-9.
-
-QADHAF
-AL-DAM, Sayyid
-Mohammed
+direkt an terroristischen Aktivitäten
+teilgenommen.
+Cousin von Moammar GADDAFI.
+In den Achtzigerjahren war Sayyid
+an der Kampagne zur Ermordung
+von Dissidenten beteiligt und
+mutmasslich für mehrere Tötungen
+in Europa verantwortlich. Es wird
+davon ausgegangen, dass er auch
+an Waffenbeschaffungen beteiligt
+war.
+Ehefrau von Moammar GADDAFI.
+Eng mit dem Regime verbunden.
 
 10. AL-BARASSI,
 Safia Farkash
@@ -871,37 +886,12 @@ ZOUAI, Mohamed
 Abou
 16. AL-MAHMOUDI,
 Baghdadi
-17. HIJAZI, Mohamad
-Mahmoud
-18. ZLITNI,
-Abdelhaziz
-
-Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
-
-Geburtsjahr: 1948
-Geburtsort: Sirte, Libyen
 
 Geburtsjahr: 1952
 Geburtsort: Al Bayda,
 Libyen
 Geburtsjahr: 1946
 Geburtsort: Traghen
-
-Funktion bzw. Gründe
-
-direkt an terroristischen Aktivitäten
-teilgenommen.
-Cousin von Moammar GADDAFI.
-In den achtziger Jahren war Sayyid
-an der Kampagne zur Ermordung
-von Dissidenten beteiligt und
-mutmasslich für mehrere Tötungen
-in Europa verantwortlich. Es wird
-davon ausgegangen, dass er auch
-an Waffenbeschaffungen beteiligt
-war.
-Ehefrau von Moammar GADDAFI.
-Eng mit dem Regime verbunden.
 
 Chef des Kabinetts des Revolutionsführers. Eng mit dem Regime
 verbunden.
@@ -920,10 +910,10 @@ Eng mit dem Regime verbunden;
 Stellvertretender Generaldirektor
 der «Libyan Investment Authority»
 österreichischer Staats(Staatsfonds Libyens), Vorstandsbürger
-mitglied der Nationalen ÖlgesellReisepass-Nr.: P1362998, schaft, Chef der Ölgesellschaft
+mitglied der Nationalen ÖlgesellReisepass-Nr.: P1362998, schaft und Vizepräsident der «First
 gültig vom 6. November
-«Tamoil» und Vizepräsident der
-2006 bis zum 5. November «First Energy Bank» in Bahrain
+Energy Bank» in Bahrain.
+2006 bis zum 5. November
 2016
 Generalsekretär des Allgemeinen
 Volkskongresses. Beteiligung an
@@ -931,15 +921,6 @@ der Repression gegen Demonstranten.
 Premierminister der Regierung von
 Oberst GADDAFI; Beteiligung an
 der Repression gegen Demonstranten.
-Minister für Gesundheit und
-Umwelt der Regierung von Oberst
-GADDAFI; Beteiligung an der
-Repression gegen Demonstranten.
-Geburtsjahr: 1935
-Minister für Planung und Finanzen
-der Regierung von Oberst
-GADDAFI; Beteiligung an der
-Repression gegen Demonstranten.
 
 13
 
@@ -948,42 +929,12 @@ Repression gegen Demonstranten.
 Name
 (und ggf. Aliasname)
 
+17. HIJAZI, Mohamad
+Mahmoud
+18. ZLITNI,
+Abdelhaziz
 19. HOUEJ, Mohamad
 Ali
-
-Aussenhandel
-
-Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
-
-Funktion bzw. Gründe
-
-Geburtsjahr: 1949
-Geburtsort: Al-Azizia
-(nahe Tripolis)
-
-Minister für Industrie, Wirtschaft
-und Handel der Regierung von
-Oberst GADDAFI; Beteiligung an
-der Repression gegen Demonstranten.
-Minister für Landwirtschaft,
-Tierressourcen und Meeresressourcen der Regierung von Oberst
-GADDAFI.
-Minister für Soziales der Regierung
-von Oberst GADDAFI; Beteiligung an der Repression gegen
-Demonstranten.
-Minister für Bildung, Hochschulwesen und Forschung der Regierung von Oberst GADDAFI;
-Beteiligung an der Repression
-gegen Demonstranten.
-Minister für Verkehr der Regierung
-von Oberst GADDAFI; Beteiligung an der Repression gegen
-Demonstranten.
-Minister für auswärtige Angelegenheiten der Regierung von
-Oberst GADDAFI; Beteiligung an
-der Repression gegen Demonstranten.
-Enger Mitarbeiter von Oberst
-GADDAFI, herausragende Rolle in
-den Sicherheitsdiensten und ehemaliger Direktor der Rundfunkund Fernsehanstalt; Beteiligung an
-der Repression gegen Demonstranten.
 
 20. AL-GAOUD,
 Abdelmajid
@@ -994,47 +945,83 @@ Abdelkebir
 Mohamad
 23. ZIDANE,
 Mohamad Ali
-24. KOUSSA, Moussa
-Mohamad
-
-25. MANSOUR,
+24. MANSOUR,
 Abdallah
 
-B. Unternehmen und Organisationen
+25. GADDAFI, Quren
+Salih Quren
 
-1.
+26. AL KUNI, Amid
+Husain
 
 14
 
-Name
+Aussenhandel
 
-der Identifizierung dienende
-Angaben
+Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
 
-Gründe
+Funktion bzw. Gründe
 
-Libyan Housing and
-Infrastructure Board
-(HIB) (staatliche
-Baubehörde Libyens)
-
-Tajora, Tripolis, Libyen,
-Nr. des Rechtsakts:
-60/2006 des libyschen
-Allgemeinen Volkskomitees,
-Tel.: +218 21 369 1840,
-Fax: +218 21 369 6447
-http://www.hib.org.ly
-
-Wird von Moammar GADDAFI
-und seiner Familie kontrolliert und
-ist eine potenzielle Finanzierungsquelle für sein Regime.
+Minister für Gesundheit und
+Umwelt der Regierung von Oberst
+GADDAFI; Beteiligung an der
+Repression gegen Demonstranten.
+Geburtsjahr: 1935
+Minister für Planung und Finanzen
+der Regierung von Oberst
+GADDAFI; Beteiligung an der
+Repression gegen Demonstranten.
+Geburtsjahr: 1949
+Minister für Industrie, Wirtschaft
+und Handel der Regierung von
+Geburtsort: Al-Azizia
+Oberst GADDAFI; Beteiligung an
+(nahe Tripolis)
+der Repression gegen Demonstranten.
+Geburtsjahr: 1943
+Minister für Landwirtschaft,
+Tierressourcen und Meeresressourcen der Regierung von Oberst
+GADDAFI.
+Minister für Soziales der Regierung
+von Oberst GADDAFI; Beteiligung an der Repression gegen
+Demonstranten.
+Minister für Bildung, HochschulGeburtsdatum: 4. Mai
+wesen und Forschung der Regie1963
+Reisepass-Nr. B/014965 rung von Oberst GADDAFI;
+Beteiligung an der Repression
+(läuft Ende 2013 ab)
+gegen Demonstranten.
+Minister für Verkehr der Regierung
+Geburtsjahr: 1958
+Reisepass-Nr. B/0105075 von Oberst GADDAFI; Beteiligung an der Repression gegen
+(läuft Ende 2013 ab)
+Demonstranten.
+Enger Mitarbeiter von Oberst
+Geburtsdatum: 8. Juli
+GADDAFI, herausragende Rolle in
+1954
+Reisepass-Nr. B/014924 den Sicherheitsdiensten und ehemaliger Direktor der Rundfunk(läuft Ende 2013 ab)
+und Fernsehanstalt; Beteiligung an
+der Repression gegen Demonstranten.
+Libyscher Botschafter in Tschad.
+Hat Tschad verlassen und hält sich
+nun in Sabha auf. Unmittelbar an
+der Anwerbung und Koordinierung
+von Söldnern für das Regime
+beteiligt.
+Oberst
+Gouverneur von Ghat (Südlibyen).
+Unmittelbar an der Anwerbung von
+Söldnern beteiligt.
 
 946.231.149.82
 
 Massnahmen gegenüber Libyen
 
+B. Unternehmen und Organisationen
 Name
+
+1.
 
 2.
 
@@ -1044,6 +1031,17 @@ Name
 
 5.
 
+der Identifizierung dienende
+Angaben
+
+Libyan Housing and Tajora, Tripolis, Libyen,
+Infrastructure Board Nr. des Rechtsakts:
+(HIB)
+60/2006 des libyschen
+Allgemeinen Volkskomitees,
+Tel.: +218 21 369 1840,
+Fax: +218 21 369 6447
+http://www.hib.org.ly
 Economic and
 Qaser Bin Ghasher Road
 Social Development Salaheddine Cross –
@@ -1061,20 +1059,20 @@ Unternehmen 1981
 gegründet
 76351 Janzour-Libyen
 81370 Tripolis-Libyen
-Tel.: 00 218 (21) 4890146
-– 4890586 – 4892613
-Fax: 00 218 (21) 4893800
-– 4891867
+Tel.: + 218 (21) 4890146 –
+4890586 – 4892613
+Fax: + 218 (21) 4893800 –
+4891867
 E-Mail: info@laaico.com
 Gaddafi Internatio- Verwaltungsanschrift:
 nal Charity and
 Hay Alandalus – Jian St. –
 Development
-Tripolis – PoBox: 1101 –
+Tripolis – P.O. Box 1101 –
 Foundation
 Libyen
-Tel.: (+218) 214778301 –
-Fax: (+218) 214778766;
+Tel.: +218 214778301 –
+Fax: +218 214778766;
 E-Mail: info@gicdf.org
 Waatassimou
 Sitz in Tripolis
@@ -1090,27 +1088,19 @@ Corporation)
 7.
 
 Korps der Revolutionsgarden
-National Commercial Bank
 
-8.
-
-der Identifizierung dienende
-Angaben
-
-Erreichbarkeit:
-Tel.: 00 218 21 444 59 26;
-00 21 444 59 00;
-Fax: 00 218 21 340 21 07
+Kontaktdaten:
+Tel.: + 218 21 444 59 26;
++ 21 444 59 00;
+Fax: + 218 21 340 21 07
 http://www.ljbc.net;
 E-Mail: info@ljbc.net
 
-Orouba Street,
-Al-Bayda, Libyen
-Tel.: +218 21-361-2429
-Fax: +218 21-446-705
-www.ncb.ly
-
 Gründe
+
+Wird von Moammar GADDAFI
+und seiner Familie kontrolliert und
+ist eine potenzielle Finanzierungsquelle für sein Regime.
 
 Untersteht der Kontrolle des
 Regimes von Moammar
@@ -1133,35 +1123,55 @@ GADDAFI und ist potenzielle
 Finanzierungsquelle von Gaddafi.
 Öffentliche Aufstachelung zu Hass
 und Gewalt durch Beteiligung an
-Desinformationskampagnen.
-
+Desinformationskampagnen im
+Zusammenhang mit Repressionen
+gegen Demonstranten.
 Beteiligung an der Repression
 gegen Demonstranten.
-Die National Commercial Bank ist
-eine Geschäftsbank in Libyen. Die
-Bank wurde 1970 gegründet und
-hat ihren Sitz in Al-Bayda, Libyen.
-Sie hat Büros in Tripolis und AlBayda und betreibt Zweigstellen in
-Libyen. Sie steht zu 100 % im
-Eigentum der Regierung.
 
 15
 
 946.231.149.82
 
-Name
+8.
 
-9.
+Aussenhandel
+
+Name
 
 der Identifizierung dienende
 Angaben
 
-Gumhouria Bank Building,
-Omar Al Mukhtar Avenue,
-Giaddal Omer Al Moukhtar
+National Commercial Bank
+
+Orouba Street,
+Al-Bayda, Libyen
+Tel.: +218 21-361-2429
+Fax: +218 21-446-705
+www.ncb.ly
+
+Gründe
+
+Die «National Commercial Bank»
+ist eine Geschäftsbank in Libyen.
+Die Bank wurde 1970 gegründet
+und hat ihren Sitz in Al-Bayda,
+Libyen. Sie hat Büros in Tripolis
+und Al-Bayda und betreibt Zweigstellen in Libyen. Sie steht zu
+100 % im Eigentum der Regierung
+und ist potenzielle Finanzierungsquelle des Regimes.
+9. Gumhouria Bank
+Gumhouria Bank Building, Die «Gumhouria Bank» ist eine
+Omar Al Mukhtar Avenue, Geschäftsbank in Libyen. Die Bank
+Giaddal Omer Al Moukh- entstand im Jahr 2008 durch den
+tar
+Zusammenschluss der «Al Ummah
+Bank» und der «Gumhouria Bank».
 P.O. Box 685
-Tarabulus,Tripolis, Libyen
+Sie steht zu 100 % im Eigentum
+Tarabulus,Tripolis, Libyen der Regierung und ist potenzielle
 Tel.: +218 21-333-4035
+Finanzierungsquelle des Regimes.
 +218 21-444-2541
 +218 21-444-2544
 +218 21-333-4031
@@ -1171,63 +1181,42 @@ E-Mail: info@gumhouriabank.com.ly
 Website: www.gumhouriabank.com.ly
 10. Sahara Bank
 Sahara Bank Building
+Die «Sahara Bank» ist eine
+Geschäftsbank in Libyen. Sie steht
 First of September Street
-P.O. Box 270
-Tarabulus, Tripolis,
+zu 81 % im Eigentum der RegieP.O. Box 270
+rung und ist potenzielle FinanzieTarabulus, Tripolis,
+rungsquelle des Regimes..
 Libyen
 Tel: +218 21-379-0022
 Fax: +218 21-333-7922
-Email:
+E-Mail:
 info@saharabank.com.ly
 Website:
 www.saharabank.com.ly
 11. Azzawia (Azawiya) P.O. Box 6451
+Untersteht der Kontrolle von
 Refining
+Moammar GADDAFI und ist
 Tripolis, Libyen
-Tel.: +218 023 7976 26778
+potenzielle Finanzierungsquelle
+Tel.: +218 023 7976 26778 seines Regimes.
 http://www.arc.com.ly
+Untersteht der Kontrolle von
 12. Ras Lanuf Oil and
 Ras Lanuf Oil and Gas
+Moammar GADDAFI und ist
 Gas Processing
 Processing
+potenzielle Finanzierungsquelle
 Company (RASCO) Company Building
+seines Regimes.
 Ras Lanuf City
 P.O. Box 2323
 Libyen
 Tel.: +218 21-360-5171
-+218 21-360-5177
-+218 21-360-5182
-Fax: +218 21-360-5174
-Email: info@raslanuf.ly
-Website: www.raslanuf.ly
 
 16
-
-Gumhouria Bank
-
-Aussenhandel
-
-Gründe
-
-Gumhouria Bank ist eine
-Geschäftsbank in Libyen. Sie steht
-zu 100 % im Eigentum der Regierung. Die Bank entstand im Jahr
-2008 durch den Zusammenschluss
-der Al Ummah Bank und der
-Gumhouria Bank.
-
-Die Sahara Bank ist eine
-Geschäftsbank in Libyen. Sie steht
-zu 81 % im Eigentum der Regierung.
-
-Untersteht der Kontrolle von
-Moammar GADDAFI und ist
-potenzielle Finanzierungsquelle
-seines Regimes.
-Untersteht der Kontrolle von
-Moammar GADDAFI und ist
-potenzielle Finanzierungsquelle
-seines Regimes.
 
 946.231.149.82
 
@@ -1241,17 +1230,31 @@ Name
 
 15. Waha Oil Company
 
+16. Libyan Agricultu-
+
+ral Bank (auch
+bekannt als Agricultural Bank;
+auch bekannt als
+Al Masraf Al Zirae
+Agricultural Bank;
+auch bekannt als
+Al Masraf Al
+Zirae)
+
 der Identifizierung dienende
 Angaben
 
-Gründe
-
++218 21-360-5177
++218 21-360-5182
+Fax: +218 21-360-5174
+E-Mail: info@raslanuf.ly
+Website: www.raslanuf.ly
 Head Office: Azzawia /
 coast road
 P.O. Box Azzawia 16649
 Tel.: 2 – 625021-023 /
 3611222
-Fax: 3610818
+Fax: +218 21 3610818
 Telex: 30460 / 30461 /
 30462
 Sirte Oil Company Building
@@ -1259,26 +1262,24 @@ Marsa Al Brega Area
 P.O. Box 385
 Tarabulus
 Tripolis, Libyen
-Tel.: +218 21-361-0376
-+218 21-361-0390
-Fax: +218 21-361-0604
-+218 21-360-5118
-Email: info@soc.com.ly
+Tel.: +218 21 361 0376
++218 21 361 0390
+Fax: +218 21 361 0604
++218 21 360 5118
+E-Mail: info@soc.com.ly
 Website: www.soc.com.ly
-Waha Oil Company Office
-Location: Off Airport
-Road Tripolis Tarabulus
+Waha Oil Company
+Office Location: Off
+Airport Road Tripolis
+Tarabulus
 Libyen
 Postal Address: P.O. Box
 395 Tripolis Libyen
-Tel.: +218 21-3331116
-Fax: +218 21-3337169
+Tel.: +218 21 3331116
+Fax: +218 21 3337169
 Telex: 21058
 
-Untersteht der Kontrolle von
-Moammar GADDAFI und ist
-potenzielle Finanzierungsquelle
-seines Regimes.
+Gründe
 
 Untersteht der Kontrolle von
 Moammar GADDAFI und ist
@@ -1289,8 +1290,393 @@ Untersteht der Kontrolle von
 Moammar GADDAFI und ist
 potenzielle Finanzierungsquelle
 seines Regimes.
+
+Untersteht der Kontrolle von
+Moammar GADDAFI und ist
+potenzielle Finanzierungsquelle
+seines Regimes.
+
+El Ghayran Area, Ganzor Libysche Tochtergesellschaft der
+El Sharqya, P.O. Box
+Zentralbank Libyens
+1100, Tripolis, Libyen;
+Al Jumhouria Street, East
+Junzour, Al Gheran,
+Tripolis, Libyen; E-Mail:
+agbank@agribankly.org;
+SWIFT/BIC
+AGRULYLT (Libya);
+Tel.: +218 214870586;
+Tel.: +218 214870714;
+Tel.: +218 214870745;
+Tel.: +218 213338366;
+Tel.: +218 213331533;
 
 17
+
+946.231.149.82
+
+Name
+
+Aussenhandel
+
+der Identifizierung dienende
+Angaben
+
+Gründe
+
+Tel.: +218 213333541;
+Tel.: +218 213333544;
+Tel.: +218 213333543;
+Tel.: +218 213333542;
+Fax: +218 214870747;
+Fax: +218 214870767;
+Fax: +218 214870777;
+Fax: +218 213330927;
+Fax: +218 213333545
+17. Tamoil Africa
+
+Holdings Limited
+(auch bekannt als
+Oil Libya Holding
+Company)
+18. Al-Inma Holding
+Co. for Services
+Investments
+19. Al-Inma Holding
+Co. For Industrial
+Investments
+20. Al-Inma Holding
+Company for
+Tourism Investment
+21. Libyan Holding
+
+Company for
+Development and
+Investment
+22. Al-Inma Holding
+Co. for Construction and Real
+Estate Developments
+23. First Gulf Libyan
+Bank
+
+24. LAP Green Net-
+
+works (auch
+bekannt als LAP
+Green Holding
+Company)
+
+18
+
+Libysche Tochtergesellschaft von
+Libyan Africa Investment Portfolio
+
+Hasan al-Mashay Street
+(off al-Zawiyah Street)
+Tel.: +218 21 334 5187
+Fax: +218 21 334 5188
+E-Mail: info@ethic.ly
+
+Libysche Tochtergesellschaft von
+Economic & Social Development
+Fund
+Libysche Tochtergesellschaft von
+Economic & Social Development
+Fund
+Libysche Tochtergesellschaft von
+Economic & Social Development
+Fund
+Libysche Tochtergesellschaft von
+Economic & Social Development
+Fund
+Libysche Tochtergesellschaft von
+Economic & Social Development
+Fund
+
+Libysche Tochtergesellschaft von
+The 7th of November
+Economic & Social Development
+Street, P.O. Box 81200,
+Fund
+Tripolis, Libyen;
+SWIFT/BIC FGLBLYLT
+(Libya);
+Tel.: (218) 213622262;
+Fax: (218) 213622205
+Libysche Tochtergesellschaft von
+Libyan Africa Investment Portfolio
+
+946.231.149.82
+
+Massnahmen gegenüber Libyen
+
+Name
+
+der Identifizierung dienende
+Angaben
+
+National Oil Wells
+Drilling and Workover
+Company Building,
+Omar Al Mokhtar Street,
+P.O. Box 1106, Tarabulus,Tripolis, Libyen
+Tel.: (218) 213332411
+Tel.: (218) 213368741
+Tel.: (218) 213368742
+Fax (218) 214446743
+E-Mail: info@nwdly.com
+Website: www.nwdly.com
+North African
+Airport Road, Ben
+Geophysical
+Ghasir 6.7 KM, Tripolis,
+Exploration Com- Libyen
+pany (auch beTel.: (218) 215634670/4
+kannt als
+Fax: (218) 215634676
+NAGECO; auch
+bekannt als North E-Mail: nageAfrican Geophysi- co@nageco.com
+cal Exploration)
+Website:
+www.nageco.com
+National Oil Fields Airport Road Km 3,
+and Terminals
+Tripolis, Libyen
+Catering Company
+Mabruk Oil Opera- Dat El-Emad 2, Ground
+tions
+Floor, P.O. Box 91171,
+Tripolis
+Zuietina Oil
+Zueitina Oil Building,
+Company (auch
+Sidi Issa Street, Al Dahra
+bekannt als ZOC;
+Area, P.O. Box 2134,
+auch bekannt als.
+Tripolis, Libyen
+Zueitina)
+Harouge Oil
+Al Magharba Street, P.O.
+Operations (auch
+Box 690, Tripolis, Libybekannt als Haen
+rouge; auch bekannt als Veba Oil
+Libya GMBH)
+Jawaby Property
+Cutlers Farmhouse,
+Investment LimiMarlow Road, Lane End,
+ted
+High Wycombe, Buckinghamshire, UK
+Weitere Informationen:
+Reg. Nr. 01612618 (UK)
+Tekxel Limited
+One Wood Street, London, UK
+Weitere Informationen:
+Reg. Nr. 02439691- UK
+
+Gründe
+
+25. National Oil Wells
+
+Libysche Tochtergesellschaft der
+National Oil Corporation (NOC)
+Die Gesellschaft wurde 2010
+durch die Fusion zwischen der
+National Drilling Co. und der
+National Company for Oil Wells
+Services gegründet.
+
+26.
+
+Libysche Tochtergesellschaft der
+National Oil Corporation. Seit
+2008 besitzt NOC NAGECO zu
+100 %.
+
+and Drilling and
+Workover Company (auch bekannt
+als National Oil
+Wells Chemical
+and Drilling and
+Workover Equipment Co.; auch
+bekannt als National Oil Wells
+Drilling And
+Workover Equipment Co.)
+
+27.
+28.
+29.
+
+30.
+
+31.
+
+32.
+
+Libysche Tochtergesellschaft der
+National Oil Corporation
+Joint Venture zwischen Total und
+der National Oil Corporation
+Joint Venture zwischen Occidental und der National Oil Corporation
+Joint Venture zwischen Petro
+Canada und der National Oil
+Corporation
+
+Tochtergesellschaft von National
+Oil Corporation in Grossbritannien
+
+Tochtergesellschaft von National
+Oil Corporation in Grossbritannien
+
+19
+
+946.231.149.82
+
+Name
+
+33. Sabtina Ltd
+
+34. Dalia Advisory
+
+Limited (LIA sub)
+
+35. Ashton Global
+
+Investments
+Limited
+
+36. Capitana Seas
+
+Limited
+
+37. Kinloss Property
+
+Limited
+
+38. Baroque Invest-
+
+ments Limited
+
+39. Mediterranean Oil
+
+Services Company
+(auch bekannt als
+Mediterranean Sea
+Oil Services
+Company)
+40. Mediterranean Oil
+Services GMBH
+(auch bekannt als
+MED OIL
+OFFICE
+DUESSELDORF,
+auch bekannt als
+MEDOIL)
+
+20
+
+Aussenhandel
+
+der Identifizierung dienende
+Angaben
+
+Gründe
+
+530-532 Elder Gate,
+Elder House, Milton
+Keynes, UK
+Weitere Informationen:
+Reg. Nr. 01794877 (UK)
+11 Upper Brook Street,
+London, UK
+Weitere Informationen:
+Reg. Nr. 06962288 (UK)
+Woodbourne Hall, P.O.
+Box 3162, Road Town,
+Tortola, British Virgin
+Islands
+Weitere Informationen:
+Reg. Nr. 1510484 (BVI)
+c/o Trident Trust Company (BVI) Ltd, Trident
+Chambers, PO Box 146,
+Road Town, Tortola,
+British Virgin Islands
+Weitere Informationen:
+Reg. Nr: 1526359 (BVI)
+Woodbourne Hall, PO
+Box 3162, Road Town,
+Tortola, British Virgin
+Islands
+Weitere Informationen:
+Reg. Nr. 1534407 (BVI)
+c/o ILS Fiduciaries
+(IOM) Ltd, First Floor,
+Millennium House,
+Victoria Road, Douglas,
+Isle of Man
+Weitere Informationen:
+Reg. Nr. 59058C (IOM)
+Bashir El Saadawy
+Street, P.O. Box 2655,
+Tripolis, Libyen
+
+Tochtergesellschaft der Libyan
+Investment Authority in Grossbritannien
+
+Werdener Strasse 8,
+40227 Düsseldorf,
+Nordrhein-Westfalen,
+Deutschland
+
+Im Besitz oder unter Kontrolle
+der National Oil Company
+
+Tochtergesellschaft der Libyan
+Investment Authority in Grossbritannien
+Tochtergesellschaft der Libyan
+Investment Authority auf den
+British Virgin Islands
+
+Organisation im Besitz von Saadi
+Gaddafi mit Sitz auf den British
+Virgin Islands
+
+Tochtergesellschaft der Libyan
+Investment Authority auf den
+British Virgin Islands
+
+Tochtergesellschaft der Libyan
+Investment Authority auf der Isle
+of Man
+
+Im Besitz oder unter der Kontrolle der National Oil Company
+
+946.231.149.82
+
+Massnahmen gegenüber Libyen
+
+Name
+
+41. Libyan Arab
+
+Airlines
+
+der Identifizierung dienende
+Angaben
+
+Gründe
+
+Steht zu 100 % im Eigentum der
+P.O. Box 2555, Haiti
+Regierung Libyens
+Street, Tripolis, Libyen
+Tel. Hauptsitz:+ 218 (21)
+602 093
+Fax Hauptsitz: + 218
+(22) 30970
+
+21
 
 946.231.149.82
 
@@ -1403,7 +1789,7 @@ war.
 Tochter von Moammar GADDAFI.
 Eng mit dem Regime verbunden.
 
-18
+22
 
 Sohn von Moammar GADDAFI.
 Eng mit dem Regime verbunden.
@@ -1509,7 +1895,7 @@ der Anwerbung und Koordinierung
 von Söldnern für das Regime
 beteiligt.
 
-19
+23
 
 946.231.149.82
 
@@ -1519,7 +1905,7 @@ Name
 18. AL KUNI, Amid
 Husain
 
-20
+24
 
 Aussenhandel
 
@@ -1536,13 +1922,15 @@ Söldnern beteiligt.
 
 Massnahmen gegenüber Libyen
 
-Anhang 5
+Anhang 58
 (Art. 4)
 
 Natürliche Personen, gegen die sich die Massnahmen nach
 Artikel 4 richten
 Name
 (und ggf. Aliasname)
+
+8
 
 Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
 
@@ -1586,26 +1974,13 @@ Geburtsort: Ägypten
 AL-BARASSI,
 Safia Farkash
 
-8.
-
-SALEH, Bachir
-
 Geburtsjahr: 1952
 Geburtsort: Al Bayda,
 Libyen
-Geburtsjahr: 1946
-Geburtsort: Traghen
-
-9.
-
-TOHAMI, Khaled
 
 Geburtsjahr: 1952
 Geburtsort: Tripolis,
 Libyen
-
-Geburtsjahr: 1946
-Geburtsort: Genzur
 
 Funktion bzw. Gründe
 
@@ -1613,9 +1988,9 @@ Oberst
 Dritter Befehlshaber der Streitkräfte. Wichtige Rolle im Militärgeheimdienst.
 Leiter der Terrorismusbekämpfung,
 Organisation für äussere Sicherheit.
-Führendes Mitglied des Revolutionskomitees. Enger Vertrauter von
-Moammar GADDAFI.
-Stellvertretender Leiter, Organisation für äussere Sicherheit. Führendes Mitglied des Regimes. Schwiegersohn von Moammar GADDAFI.
+Führendes Mitglied des Revolutionskomitees. Enger Vertrauter
+von Moammar GADDAFI.
+Stellvertretender Leiter, Organisation für äussere Sicherheit. Führendes Mitglied des Regimes. Schwager von Moammar GADDAFI.
 Stellvertretender Direktor, Militärgeheimdienst. Ranghoher Angehöriger des Regimes.
 Chef, Bewegung der Revolutionskomitees. Die Revolutionskomitees
 sind an Gewalt gegen Demonstranten beteiligt.
@@ -1632,18 +2007,31 @@ direkt an terroristischen Aktivitäten
 teilgenommen.
 Ehefrau von Moammar GADDAFI.
 Eng mit dem Regime verbunden.
-Chef des Kabinetts des Revolutionsführers. Eng mit dem Regime
-verbunden.
-General. Direktor des Internen
-Sicherheitsbüros. Eng mit dem
-Regime verbunden.
 
-21
+Fassung gemäss Ziff. I der V des EVD vom 9. Mai 2011, in Kraft seit 12. Mai 2011
+(AS 2011 1909).
+
+25
 
 946.231.149.82
 
+Aussenhandel
+
 Name
 (und ggf. Aliasname)
+
+Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
+
+8.
+
+SALEH, Bachir
+
+Geburtsjahr: 1946
+Geburtsort: Traghen
+
+9.
+
+TOHAMI, Khaled
 
 10. FARKASH,
 Mohammed
@@ -1669,17 +2057,18 @@ Abdelkebir
 Mohamad
 19. ZIDANE,
 Mohamad Ali
-20. KOUSSA, Moussa
-Mohamad
 
-22
-
-Aussenhandel
-
-Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
+26
 
 Funktion bzw. Gründe
 
+Chef des Kabinetts des Revolutionsführers. Eng mit dem Regime
+verbunden.
+Geburtsjahr: 1946
+General. Direktor des Internen
+Sicherheitsbüros. Eng mit dem
+Geburtsort: Genzur
+Regime verbunden.
 Geburtsdatum: 1. Juli 1949 Direktor des Geheimdienstes im
 Externen Sicherheitsbüro. Eng mit
 Geburtsort: Al-Bayda
@@ -1706,21 +2095,24 @@ Geburtsort: Al-Azizia
 Oberst GADDAFI; Beteiligung an
 (nahe Tripolis)
 der Repression gegen Demonstranten.
+Geburtsjahr: 1943
 Minister für Landwirtschaft,
 Tierressourcen und Meeresressourcen der Regierung von Oberst
 GADDAFI.
 Minister für Soziales der Regierung
 von Oberst GADDAFI; Beteiligung an der Repression gegen
 Demonstranten.
-Minister für Bildung, Hochschulwesen und Forschung der Regierung von Oberst GADDAFI;
+Minister für Bildung, HochschulGeburtsdatum: 4. Mai
+1963
+wesen und Forschung der RegieReisepass-Nr. B/014965 rung von Oberst GADDAFI;
 Beteiligung an der Repression
+(läuft Ende 2013 ab)
 gegen Demonstranten.
 Minister für Verkehr der Regierung
-von Oberst GADDAFI; Beteiligung an der Repression gegen
+Geburtsjahr: 1958
+Reisepass-Nr. B/0105075 von Oberst GADDAFI; Beteiligung an der Repression gegen
+(läuft Ende 2013 ab)
 Demonstranten.
-Minister für auswärtige Angelegenheiten der Regierung von
-Oberst GADDAFI; Beteiligung an
-der Repression gegen Demonstranten.
 
 946.231.149.82
 
@@ -1729,22 +2121,27 @@ Massnahmen gegenüber Libyen
 Name
 (und ggf. Aliasname)
 
-21. MANSOUR,
+20. MANSOUR,
 Abdallah
 
 Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
 
 Funktion bzw. Gründe
 
+Geburtsdatum: 8. Juli
+1954
+Reisepass-Nr. B/014924
+(läuft Ende 2013 ab)
+
 Enger Mitarbeiter von Oberst
 GADDAFI, herausragende Rolle in
 den Sicherheitsdiensten und ehemaliger Direktor der Rundfunkund Fernsehanstalt; Beteiligung an
 der Repression gegen Demonstranten.
 
-23
+27
 
 946.231.149.82
 
-24
+28
 
 Aussenhandel
