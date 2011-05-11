@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/380"
 title: "Convention du 19 octobre 1996 concernant la compétence, la loi applicable, la reconnaissance, l'exécution et la coopération en matière de responsabilité parentale et de mesures de protection des enfants (Convention HCCH Protection des enfants de 1996, CLaH 96)"
 short: "CLaH 96"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20090701-fr-pdf-a.pdf"
+version: "2011-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20110512/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20110512-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,20 +18,20 @@ Convention
 concernant la compétence, la loi applicable, la reconnaissance,
 l’exécution et la coopération en matière de responsabilité parentale
 et de mesures de protection des enfants
+(CLaH96)
 Conclue à La Haye le 19 octobre 1996
 Approuvée par l’Assemblée fédérale le 21 décembre 20071
 Instrument de ratification déposé par la Suisse le 27 mars 2009
 Entrée en vigueur pour la Suisse le 1er juillet 2009
 
-(Etat le 1er juillet 2009)
+(Etat le 12 mai 2011)
 
 Les Etats signataires de la présente Convention,
 considérant qu’il convient de renforcer la protection des enfants dans les situations à
 caractère international,
 désirant éviter des conflits entre leurs systèmes juridiques en matière de compétence,
 loi applicable, reconnaissance et exécution des mesures de protection des enfants,
-rappelant l’importance de la coopération internationale pour la protection des
-enfants,
+rappelant l’importance de la coopération internationale pour la protection des enfants,
 confirmant que l’intérêt supérieur de l’enfant doit être une considération primordiale,
 constatant la nécessité de reviser la Convention du 5 octobre 1961 concernant la
 compétence des autorités et la loi applicable en matière de protection des mineurs2,
@@ -46,8 +46,7 @@ Art. 1
 1. La présente Convention a pour objet:
 a.
 
-de déterminer l’Etat dont les autorités ont compétence pour prendre des
-mesures tendant à la protection de la personne ou des biens de l’enfant;
+de déterminer l’Etat dont les autorités ont compétence pour prendre des mesures tendant à la protection de la personne ou des biens de l’enfant;
 
 RO 2009 3085; FF 2007 2433
 1
@@ -222,8 +221,7 @@ son déplacement ou son non-retour, et
 
 b.
 
-que ce droit était exercé de façon effective, seul ou conjointement, au
-moment du déplacement ou du non-retour, ou l’eût été si de tels événements
+que ce droit était exercé de façon effective, seul ou conjointement, au moment du déplacement ou du non-retour, ou l’eût été si de tels événements
 n’étaient survenus.
 
 Le droit de garde visé à la lettre a peut notamment résulter d’une attribution de plein
@@ -285,8 +283,7 @@ supérieur de l’enfant, peuvent:
 
 soit demander à l’autorité compétente de l’Etat contractant de la résidence
 habituelle de l’enfant, directement ou avec le concours de l’Autorité centrale
-de cet Etat, de leur permettre d’exercer la compétence pour prendre les
-mesures de protection qu’elles estiment nécessaires;
+de cet Etat, de leur permettre d’exercer la compétence pour prendre les mesures de protection qu’elles estiment nécessaires;
 
 –
 
@@ -596,8 +593,7 @@ Droit des personnes, de la famille et des successions. Droits réels
 
 10 pour statuer sur le droit de visite devra, avant de se prononcer, prendre en considération ces renseignements, preuves ou conclusions.
 3. Une autorité compétente en vertu des art. 5 à 10 pour statuer sur le droit de visite
-peut suspendre la procédure jusqu’au terme de la procédure prévue au par. 2,
-notamment lorsqu’elle est saisie d’une demande tendant à modifier ou supprimer le
+peut suspendre la procédure jusqu’au terme de la procédure prévue au par. 2, notamment lorsqu’elle est saisie d’une demande tendant à modifier ou supprimer le
 droit de visite conféré par les autorités de l’Etat de l’ancienne résidence habituelle.
 4. Cet article n’empêche pas une autorité compétente en vertu des art. 5 à 10 de
 prendre des mesures provisoires jusqu’au terme de la procédure prévue au par. 2.
@@ -958,108 +954,211 @@ par la voie diplomatique, à chacun des Etats membres de la Conférence de La Ha
 de droit international privé lors de la Dix-huitième session.
 (Suivent les signatures)
 
-Champ d’application le 11 mai 2009
+19
+
+0.211.231.011
+
+Droit des personnes, de la famille et des successions. Droits réels
+
+Autorité centrale
+Suisse
+Office fédéral de la Justice
+Unité Droit international privé
+Bundesrain 20
+CH-3003 Berne
+Téléphone:0041 31 323 8864
+Faxe: 0041 31 322 7864
+e-mail: kindesschutz@bj.admin.ch
+
+20
+
+Compétence, loi applicable, reconnaissance, exécution et coopération
+en matière de responsabilité parentale et de mesures de protection
+des enfants. Conv.
+
+0.211.231.011
+
+Champ d’application le 12 mai 20116
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Albanie*
+Allemagne*
 Arménie*
 Australie
+Autriche*
 Bulgarie*
+Chypre*
+Croatie*
 Equateur
+Espagne*
 Estonie*
+Finlande*
+France*
 Hongrie*
+Irlande*
 Lettonie*
 Lituanie*
+Luxembourg*
 Maroc
 Monaco
+Pays-Bas*
+Curaçao
+Pologne*
+République dominicaine
 République tchèque*
+Roumanie*
 Slovaquie*
 Slovénie*
 Suisse*
 Ukraine*
+Uruguay
 
 18 mai
+17 septembre
 1er mars
 29 avril
+22 décembre
 8 mars
+21 juillet
+4 septembre
 5 novembre
+6 septembre
 6 août
+19 novembre
+15 octobre
 13 janvier
+30 septembre
 12 décembre
 29 octobre
+5 août
 22 août
 14 mai
+31 janvier
+31 janvier
+27 juillet
+14 décembre
 13 mars
+8 septembre
 21 septembre
 11 octobre
 27 mars
 3 avril
-
-*
+17 novembre
 
 Entrée en vigueur
 
 2006 A
+2010
 2007 A
 2003
+2010
 2006 A
+2010
+2009
 2002 A
+2010
 2002 A
+2010
+2010
 2006
+2010
 2002
 2003 A
+2010
 2002
 1997
+2011
+2011
+2010
+2009 A
 2000
+2010
 2001
 2004
 2009
 2007 A
+2009
 
 1er avril
+1er janvier
 1er mai
 1er août
+1er avril
 1er février
+1er novembre
+1er janvier
 1er septembre
+1er janvier
 1er juin
+1er mars
+1er février
 1er mai
+1er janvier
 1er avril
 1er septembre
 1er décembre
+1er décembre
+1er janvier
+1er mai
+1er mai
+1er novembre
+1er octobre
 1er janvier
 1er janvier
 1er janvier
 1er février
 1er juillet
 1er février
+1er mars
 
 2007
+2011
 2008
 2003
+2011
 2007
+2010
+2010
 2003
+2011
 2003
+2011
+2011
 2006
+2011
 2003
 2004
+2010
 2002
 2002
+2011
+2011
+2010
+2010
 2002
+2011
 2002
 2005
 2009
 2008
+2010
 
-Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les
-déclarations de tous les Etats parties concernant les autorités centrales, selon art. 29).
-Les réserves et déclarations, l’exception de celles de la Suisse, ne sont pas publiées au
+*
+
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-de la Conférence de la Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+de la Conférence de La Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
-19
+6
+
+RO 2009 3104 et 2011 2965. Une version du champ d’application mise à jour est publiée
+sur le site web du DFAE (http://www.dfae.admin.ch/traites).
+
+21
 
 0.211.231.011
 
@@ -1072,4 +1171,4 @@ la Suisse se réserve le droit de ne pas reconnaître une responsabilité parent
 mesure qui serait incompatible avec une mesure prise par ses autorités par rapport
 aux biens d'un enfant situés sur son territoire.
 
-20
+22

@@ -4,8 +4,8 @@ sr: "0.211.231.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/380"
 title: "Convenzione del 19 ottobre 1996 concernente la competenza, la legge applicabile, il riconoscimento, l'esecuzione e la cooperazione in materia di responsabilità genitoriale e di misure di protezione dei minori (Convenzione dell'Aia sulla protezione dei minori)"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20090701-it-pdf-a.pdf"
+version: "2011-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20110512/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20110512-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,13 @@ Convenzione
 concernente la competenza, la legge applicabile, il riconoscimento,
 l’esecuzione e la cooperazione in materia di responsabilità genitoriale
 e di misure di protezione dei minori
+(Convenzione dell’Aia sulla protezione dei minori)
 Conclusa all’Aia il 19 ottobre 1996
 Approvata dall’Assemblea federale il 21 dicembre 20072
 Ratificata dalla Svizzera con strumento depositato il 27 marzo 2009
 Entrata in vigore per la Svizzera il 1° luglio 2009
 
-(Stato 1° luglio 2009)
+(Stato 12 maggio 2011)
 
 Gli Stati firmatari della presente Convenzione,
 considerando che è opportuno rafforzare la protezione dei minori nelle situazioni a
@@ -192,15 +193,16 @@ siano trasferiti a livello internazionale, le autorità dello Stato contraente s
 territorio tali minori si verranno a trovare a causa del loro trasferimento eserciteranno la competenza prevista nell’articolo 5 paragrafo 1.
 2. Il paragrafo 1 si applica anche ai minori la cui residenza abituale non possa essere
 accertata.
-Art. 7
-1. In caso di trasferimento o di mancato ritorno illecito del minore, le autorità dello
-Stato contraente in cui il minore aveva la sua residenza abituale immediatamente
+
 3
 
 0.211.231.011
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
+Art. 7
+1. In caso di trasferimento o di mancato ritorno illecito del minore, le autorità dello
+Stato contraente in cui il minore aveva la sua residenza abituale immediatamente
 prima del suo trasferimento o del suo mancato ritorno conservano la competenza
 fino al momento in cui il minore abbia acquisito una residenza abituale in un altro
 Stato e:
@@ -255,8 +257,13 @@ l’autorità dell’altro Stato.
 
 2. Gli Stati contraenti una cui autorità può essere richiesta o adita alle condizioni
 stabilite nel paragrafo 1 sono:
-
 4
+
+Competenza, legge applicabile, riconoscimento, esecuzione e
+cooperazione in materia di responsabilità genitoriale
+e misure di protezione dei minori. Conv.
+
+0.211.231.011
 
 a.
 
@@ -265,12 +272,6 @@ uno Stato di cui il minore sia cittadino;
 b.
 
 uno Stato in cui si trovino beni del minore;
-
-Competenza, legge applicabile, riconoscimento, esecuzione e
-cooperazione in materia di responsabilità genitoriale
-e misure di protezione dei minori. Conv.
-
-0.211.231.011
 
 c.
 
@@ -318,15 +319,15 @@ la competenza di tale autorità ad adottare simili misure sia stata accettata da
 genitori, nonché da qualsiasi altra persona che abbia la responsabilità genitoriale nei confronti del minore, e se tale competenza sia conforme al superiore
 interesse del minore.
 
-2. La competenza di cui nel paragrafo 1 ad adottare misure di protezione del minore
-cessa non appena la decisione che accoglie o rigetta l’istanza di divorzio, separazione legale o annullamento del matrimonio sia divenuta definitiva o non appena la
-procedura sia stata terminata per un altro motivo.
 5
 
 0.211.231.011
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
+2. La competenza di cui nel paragrafo 1 ad adottare misure di protezione del minore
+cessa non appena la decisione che accoglie o rigetta l’istanza di divorzio, separazione legale o annullamento del matrimonio sia divenuta definitiva o non appena la
+procedura sia stata terminata per un altro motivo.
 Art. 11
 1. In tutti i casi di urgenza, saranno competenti ad adottare le misure di protezione
 necessarie le autorità di ogni Stato contraente sul cui territorio si trovino il minore o
@@ -358,11 +359,7 @@ non potranno esercitare tale competenza qualora, all’atto dell’introduzione 
 procedura, misure analoghe siano state chieste alle autorità di un altro Stato
 contraente allora competenti ai sensi degli articoli 5–10 e siano ancora in corso di
 esame.
-2. La disposizione del paragrafo 1 non si applica qualora le autorità alle quali sia
-stata inizialmente presentata la richiesta di misure abbiano rinunciato alla loro competenza.
-Art. 14
-Le misure adottate in applicazione degli articoli 5–10 resteranno in vigore nei limiti
-loro propri, anche quando un mutamento delle circostanze dovesse far scomparire
+
 6
 
 Competenza, legge applicabile, riconoscimento, esecuzione e
@@ -371,6 +368,11 @@ e misure di protezione dei minori. Conv.
 
 0.211.231.011
 
+2. La disposizione del paragrafo 1 non si applica qualora le autorità alle quali sia
+stata inizialmente presentata la richiesta di misure abbiano rinunciato alla loro competenza.
+Art. 14
+Le misure adottate in applicazione degli articoli 5–10 resteranno in vigore nei limiti
+loro propri, anche quando un mutamento delle circostanze dovesse far scomparire
 l’elemento sul quale si basava la competenza, fintantoché le autorità competenti ai
 sensi della Convenzione non le avranno modificate, sostituite o abrogate.
 
@@ -401,10 +403,6 @@ altro Stato.
 pieno diritto della responsabilità genitoriale ad una persona cui tale responsabilità
 non fosse già stata attribuita è disciplinata dalla legge dello Stato di nuova residenza
 abituale.
-Art. 17
-L’esercizio della responsabilità genitoriale è disciplinato dalla legge dello Stato di
-residenza abituale del minore. In caso di trasferimento della residenza abituale del
-minore, è retto dalla legge dello Stato di nuova residenza abituale.
 
 7
 
@@ -412,6 +410,10 @@ minore, è retto dalla legge dello Stato di nuova residenza abituale.
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
+Art. 17
+L’esercizio della responsabilità genitoriale è disciplinato dalla legge dello Stato di
+residenza abituale del minore. In caso di trasferimento della residenza abituale del
+minore, è retto dalla legge dello Stato di nuova residenza abituale.
 Art. 18
 La responsabilità genitoriale prevista nell’articolo 16 potrà essere revocata o le sue
 condizioni di esercizio potranno essere modificate da misure adottate in applicazione
@@ -442,12 +444,6 @@ La legge designata dalle disposizioni del presente capitolo può non essere appl
 solo se tale applicazione sia manifestamente contraria all’ordine pubblico, tenuto
 conto del superiore interesse del minore.
 
-Capitolo IV
-Riconoscimento ed esecuzione
-Art. 23
-1. Le misure adottate dalle autorità di uno Stato contraente saranno riconosciute di
-pieno diritto negli altri Stati contraenti.
-
 8
 
 Competenza, legge applicabile, riconoscimento, esecuzione e
@@ -456,6 +452,11 @@ e misure di protezione dei minori. Conv.
 
 0.211.231.011
 
+Capitolo IV
+Riconoscimento ed esecuzione
+Art. 23
+1. Le misure adottate dalle autorità di uno Stato contraente saranno riconosciute di
+pieno diritto negli altri Stati contraenti.
 2. Tuttavia, il riconoscimento potrà essere negato se:
 a.
 
@@ -497,16 +498,15 @@ Art. 26
 uno Stato contraente e in esso esecutive saranno dichiarate esecutive o registrate ai
 fini dell’esecuzione in quest’altro Stato, su richiesta di qualsiasi parte interessata,
 secondo la procedura stabilita dalla legge di questo Stato.
-2. Ogni Stato contraente si serve di una procedura semplice e rapida per la dichiarazione di exequatur o la registrazione.
-3. La dichiarazione di exequatur o la registrazione non possono essere negate se non
-per uno dei motivi di cui all’articolo 23 paragrafo 2.
-
 9
 
 0.211.231.011
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
+2. Ogni Stato contraente si serve di una procedura semplice e rapida per la dichiarazione di exequatur o la registrazione.
+3. La dichiarazione di exequatur o la registrazione non possono essere negate se non
+per uno dei motivi di cui all’articolo 23 paragrafo 2.
 Art. 27
 Salvo quanto necessario per l’applicazione degli articoli precedenti, l’autorità dello
 Stato richiesto non procederà ad alcuna revisione nel merito della misura adottata.
@@ -540,6 +540,12 @@ pubbliche o altri organismi, tutte le disposizioni idonee a:
 
 10
 
+Competenza, legge applicabile, riconoscimento, esecuzione e
+cooperazione in materia di responsabilità genitoriale
+e misure di protezione dei minori. Conv.
+
+0.211.231.011
+
 a.
 
 agevolare le comunicazioni e offrire l’assistenza di cui agli articoli 8 e 9 e al
@@ -549,13 +555,7 @@ b.
 
 agevolare con la mediazione, la conciliazione o qualsiasi altra modalità analoga, accordi amichevoli sulla protezione della persona o dei beni del minore, nelle situazioni in cui si applica la Convenzione;
 
-Competenza, legge applicabile, riconoscimento, esecuzione e
-cooperazione in materia di responsabilità genitoriale
-e misure di protezione dei minori. Conv.
-
 c.
-
-0.211.231.011
 
 aiutare, su richiesta di un’autorità competente di un altro Stato contraente, a
 localizzare il minore quando appare che questi sia presente sul territorio
@@ -591,12 +591,6 @@ autorità di un altro Stato contraente di comunicare loro le informazioni utili 
 protezione del minore.
 2. Ogni Stato contraente potrà dichiarare che le domande previste nel paragrafo 1
 potranno essere inoltrate solo tramite la propria Autorità centrale.
-Art. 35
-1. Le autorità competenti di uno Stato contraente potranno chiedere alle autorità di
-un altro Stato contraente di prestare la loro assistenza nell’attuazione di misure di
-protezione adottate in applicazione della Convenzione, in particolare per assicurare
-l’esercizio effettivo di un diritto di visita, nonché del diritto di mantenere regolari
-contatti diretti.
 
 11
 
@@ -604,6 +598,12 @@ contatti diretti.
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
+Art. 35
+1. Le autorità competenti di uno Stato contraente potranno chiedere alle autorità di
+un altro Stato contraente di prestare la loro assistenza nell’attuazione di misure di
+protezione adottate in applicazione della Convenzione, in particolare per assicurare
+l’esercizio effettivo di un diritto di visita, nonché del diritto di mantenere regolari
+contatti diretti.
 2. Le autorità di uno Stato contraente in cui il minore non abbia la residenza abituale potranno, su richiesta di un genitore residente in quello Stato e che voglia
 ottenere o conservare un diritto di visita, raccogliere informazioni o prove e pronunciarsi sull’idoneità di quel genitore ad esercitare il diritto di visita e sulle condizioni
 alle quali potrebbe esercitarlo. L’autorità competente a statuire sul diritto di visita ai
@@ -627,11 +627,6 @@ Art. 38
 Stati contraenti sosterranno le proprie spese dovute all’applicazione delle disposizioni del presente capitolo.
 2. Uno Stato contraente potrà concludere accordi con uno o più Stati contraenti sulla
 ripartizione delle spese.
-Art. 39
-Ogni Stato contraente potrà concludere, con uno o più Stati contraenti, accordi volti
-ad agevolare l’applicazione del presente capitolo nei loro rapporti reciproci. Gli Stati
-che abbiano concluso simili accordi ne trasmetteranno una copia al depositario della
-Convenzione.
 
 12
 
@@ -640,6 +635,12 @@ cooperazione in materia di responsabilità genitoriale
 e misure di protezione dei minori. Conv.
 
 0.211.231.011
+
+Art. 39
+Ogni Stato contraente potrà concludere, con uno o più Stati contraenti, accordi volti
+ad agevolare l’applicazione del presente capitolo nei loro rapporti reciproci. Gli Stati
+che abbiano concluso simili accordi ne trasmetteranno una copia al depositario della
+Convenzione.
 
 Capitolo VI
 Disposizioni generali
@@ -665,17 +666,17 @@ Ogni Stato contraente potrà designare le autorità alle quali devono essere pre
 le richieste di cui agli articoli 8, 9 e 33.
 Art. 45
 1. Le designazioni di cui agli articoli 29 e 44 sono comunicate all’Ufficio Permanente della Conferenza dell’Aia di diritto internazionale privato.
-2. La dichiarazione di cui all’articolo 34 paragrafo 2 è fatta al depositario della
-Convenzione.
-Art. 46
-Uno Stato contraente in cui vengano applicati ordinamenti giuridici o normative
-divergenti in materia di protezione del minore e dei suoi beni non è tenuto ad appli13
+13
 
 0.211.231.011
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
-care le norme della Convenzione ai conflitti riguardanti unicamente tali ordinamenti
+2. La dichiarazione di cui all’articolo 34 paragrafo 2 è fatta al depositario della
+Convenzione.
+Art. 46
+Uno Stato contraente in cui vengano applicati ordinamenti giuridici o normative
+divergenti in materia di protezione del minore e dei suoi beni non è tenuto ad applicare le norme della Convenzione ai conflitti riguardanti unicamente tali ordinamenti
 o normative divergenti.
 Art. 47
 Nei confronti di uno Stato nelle cui diverse unità territoriali vengano applicati due o
@@ -732,9 +733,6 @@ dell’unità territoriale in cui tale misura sia stata adottata;
 10. ogni riferimento alla legge, alla procedura o all’autorità dello Stato richiesto
 riguarda la legge, la procedura o l’autorità dell’unità territoriale in cui sia
 invocato il riconoscimento o l’esecuzione.
-Art. 48
-Per individuare la legge applicabile ai sensi del capitolo III, quando uno Stato comprende due o più unità territoriali di cui ciascuna abbia il proprio ordinamento giuridico o una normativa relativa alle questioni rette dalla presente Convenzione, si
-applicano le seguenti norme:
 
 14
 
@@ -744,6 +742,9 @@ e misure di protezione dei minori. Conv.
 
 0.211.231.011
 
+Art. 48
+Per individuare la legge applicabile ai sensi del capitolo III, quando uno Stato comprende due o più unità territoriali di cui ciascuna abbia il proprio ordinamento giuridico o una normativa relativa alle questioni rette dalla presente Convenzione, si
+applicano le seguenti norme:
 a.
 
 in presenza di norme vigenti in tale Stato che definiscano l’unità territoriale
@@ -781,12 +782,6 @@ delle misure adottate secondo la citata Convenzione del 5 ottobre 1961.
 Art. 52
 1. La Convenzione non deroga agli strumenti internazionali dei quali siano Parti gli
 Stati contraenti e che contengano disposizioni sulle materie rette dalla presente
-Convenzione, salvo che venga fatta una dichiarazione contraria da parte degli Stati
-vincolati da tali strumenti.
-2. La Convenzione non pregiudica la possibilità per uno o più Stati contraenti di
-concludere accordi che contengano, per quanto riguarda i minori abitualmente
-residenti in uno degli Stati Parti di tali accordi, disposizioni sulle materie rette dalla
-presente Convenzione.
 5
 6
 
@@ -799,6 +794,12 @@ RS 0.211.230.02
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
+Convenzione, salvo che venga fatta una dichiarazione contraria da parte degli Stati
+vincolati da tali strumenti.
+2. La Convenzione non pregiudica la possibilità per uno o più Stati contraenti di
+concludere accordi che contengano, per quanto riguarda i minori abitualmente
+residenti in uno degli Stati Parti di tali accordi, disposizioni sulle materie rette dalla
+presente Convenzione.
 3. Gli accordi conclusi da uno o più Stati contraenti su materie rette dalla presente
 Convenzione non pregiudicano l’applicazione delle disposizioni della presente
 Convenzione, nell’ambito dei rapporti di questi Stati con gli altri Stati contraenti.
@@ -958,7 +959,13 @@ ugualmente fede, in una sola copia, che sarà depositata negli archivi del Gover
 Regno dei Paesi Bassi e di cui una copia autenticata sarà consegnata, per via diplomatica, a ciascuno degli Stati membri della Conferenza dell’Aia di diritto internazionale privato in occasione della Diciottesima sessione.
 (Seguono le firme)
 
-Campo d’applicazione l’11 maggio 2009
+19
+
+0.211.231.011
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
+
+Campo d’applicazione il 12 maggio 20117
 Stati partecipanti
 
 Ratifica
@@ -967,112 +974,186 @@ Adesione (A)
 Albania*
 Armenia*
 Australia
+Austria*
 Bulgaria*
 Ceca, Repubblica*
+Cipro*
+Croazia*
+Dominicana, Repubblica
 Ecuador
 Estonia*
+Finlandia*
+Francia*
+Germania*
+Irlanda*
 Lettonia*
 Lituania*
+Lussemburgo*
 Marocco
 Monaco
+Paesi Bassi*
+Curaçao
+Polonia*
+Romania*
 Slovacchia*
 Slovenia*
+Spagna*
 Svizzera*
 Ucraina*
 Ungheria*
+Uruguay
 
 18 maggio
 1° marzo
 29 aprile
+22 dicembre
 8 marzo
 13 marzo
+21 luglio
+4 settembre
+14 dicembre
 5 novembre
 6 agosto
+19 novembre
+15 ottobre
+17 settembre
+30 settembre
 12 dicembre
 29 ottobre
+5 agosto
 22 agosto
 14 maggio
+31 gennaio
+31 gennaio
+27 luglio
+8 settembre
 21 settembre
 11 ottobre
+6 settembre
 27 marzo
 3 aprile
 13 gennaio
-
-*
+17 novembre
 
 Entrata in vigore
 
 2006 A
 2007 A
 2003
+2010
 2006 A
 2000
+2010
+2009
+2009 A
 2002 A
 2002 A
+2010
+2010
+2010
+2010
 2002
 2003 A
+2010
 2002
 1997
+2011
+2011
+2010
+2010
 2001
 2004
+2010
 2009
 2007 A
 2006
+2009
 
 1° aprile
 1° maggio
 1° agosto
+1° aprile
 1° febbraio
 1° gennaio
+1° novembre
+1° gennaio
+1° ottobre
 1° settembre
 1° giugno
+1° marzo
+1° febbraio
+1° gennaio
+1° gennaio
 1° aprile
 1° settembre
 1° dicembre
+1° dicembre
+1° gennaio
+1° maggio
+1° maggio
+1° novembre
 1° gennaio
 1° gennaio
 1° febbraio
+1° gennaio
 1° luglio
 1° febbraio
 1° maggio
+1° marzo
 
 2007
 2008
 2003
+2011
 2007
 2002
+2010
+2010
+2010
 2003
 2003
+2011
+2011
+2011
+2011
 2003
 2004
+2010
 2002
 2002
+2011
+2011
+2010
+2011
 2002
 2005
+2011
 2009
 2008
 2006
+2010
 
-Riserve e dichiarazioni (gli * del campo d’applicazione qui sopra non comprendono le
-dichiarazioni di tutti gli Stati partecipanti concernenti le Autorità centrali di cui
-all’art. 29).
-Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
-I testi in francese e in inglese possono essere consultati sul sito Internet della Conferenza
-dell’Aia: http://hcch.e-vision.nl/index_fr.php oppure ottenuti presso la Direzione del
+*
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
+dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
-19
+7
+
+RU 2009 3104 e 2011 2965.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+20
+
+Competenza, legge applicabile, riconoscimento, esecuzione e
+cooperazione in materia di responsabilità genitoriale
+e misure di protezione dei minori. Conv.
 
 0.211.231.011
-
-Stati partecipanti
-
-Diritto delle persone, di famiglia e successorio. Diritti reali
-
-Ratifica
-Adesione (A)
-
-Entrata in vigore
 
 Riserve e dichiarazioni
 Svizzera
@@ -1081,4 +1162,20 @@ la Svizzera si riserva il diritto di non riconoscere una responsabilità genitor
 misura che sia incompatibile con una misura adottata dalle sue autorità riguardo ai
 beni di un minore che si trovino sul suo territorio.
 
-20
+Autorità centrale
+Svizzera
+Ufficio federale di giustizia
+Settore Diritto internazionale privato
+Bundesrain 20
+CH-3003 Berna
+Telefono: 0041 31 323 8864
+Fax: 0041 31 322 7864
+e-mail: kindesschutz@bj.admin.ch
+
+21
+
+0.211.231.011
+
+22
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
