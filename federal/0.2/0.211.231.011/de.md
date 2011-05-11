@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/380"
 title: "Übereinkommen vom 19. Oktober 1996 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung, Vollstreckung und Zusammenarbeit auf dem Gebiet der elterlichen Verantwortung und der Massnahmen zum Schutz von Kindern (Haager Kindesschutzübereinkommen, HKsÜ)"
 short: "HKsÜ"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20090701-de-pdf-a.pdf"
+version: "2011-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20110512/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20110512-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,12 +18,13 @@ format: "pdf"
 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung,
 Vollstreckung und Zusammenarbeit auf dem Gebiet der elterlichen
 Verantwortung und der Massnahmen zum Schutz von Kindern
+(Haager Kindesschutzübereinkommen, HKsÜ)
 Abgeschlossen in Den Haag am 19. Oktober 1996
 Von der Bundesversammlung genehmigt am 21. Dezember 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 27. März 2009
 In Kraft getreten für die Schweiz am 1. Juli 2009
 
-(Stand am 1. Juli 2009)
+(Stand am 12. Mai 2011)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der Erwägung, dass der Schutz von Kindern im internationalen Bereich verbessert
@@ -38,11 +39,6 @@ Schutzes von Minderjährigen zu überarbeiten;
 in dem Wunsch, zu diesem Zweck unter Berücksichtigung des Übereinkommens der
 Vereinten Nationen vom 20. November 19894 über die Rechte des Kindes gemeinsame Bestimmungen festzulegen,
 haben die folgenden Bestimmungen vereinbart:
-
-Kapitel I
-Anwendungsbereich des Übereinkommens
-Art. 1
-(1) Ziel dieses Übereinkommens ist es:
 
 AS 2009 3085; BBl 2007 2595
 1
@@ -62,6 +58,10 @@ SR 0.107
 
 Personen-, Familien, Erb- und Sachenrecht
 
+Kapitel I
+Anwendungsbereich des Übereinkommens
+Art. 1
+(1) Ziel dieses Übereinkommens ist es:
 a)
 
 den Staat zu bestimmen, dessen Behörden zuständig sind, Massnahmen zum
@@ -81,8 +81,7 @@ die Anerkennung und Vollstreckung der Schutzmassnahmen in allen Vertragsstaaten 
 
 e)
 
-die zur Verwirklichung der Ziele dieses Übereinkommens notwendige
-Zusammenarbeit zwischen den Behörden der Vertragsstaaten einzurichten.
+die zur Verwirklichung der Ziele dieses Übereinkommens notwendige Zusammenarbeit zwischen den Behörden der Vertragsstaaten einzurichten.
 
 (2) Im Sinn dieses Übereinkommens umfasst der Begriff «elterliche Verantwortung» die elterliche Sorge5 und jedes andere entsprechende Sorgeverhältnis, das die
 Rechte, Befugnisse und Pflichten der Eltern, des Vormunds oder eines anderen
@@ -108,12 +107,19 @@ die Zuweisung, die Ausübung und die vollständige oder teilweise Entziehung der
 b)
 
 das Sorgerecht einschliesslich der Sorge für die Person des Kindes und insbesondere des Rechts, den Aufenthalt des Kindes zu bestimmen, sowie das
-Recht auf persönlichen Verkehr6 einschliesslich des Rechts, das Kind für
-eine begrenzte Zeit an einen anderen Ort als den seines gewöhnlichen Aufenthalts zu bringen;
+Recht auf persönlichen Verkehr6 einschliesslich des Rechts, das Kind für eine begrenzte Zeit an einen anderen Ort als den seines gewöhnlichen Aufenthalts zu bringen;
 
 c)
 
 die Vormundschaft, die Beistandschaft7 und entsprechende Einrichtungen;
+
+Österreich (AT): die Obsorge
+Deutschland (DE): das Recht zum persönlichen Umgang
+DE: die Pflegschaft; AT: die besondere Sachwalterschaft
+
+Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+
+0.211.231.011
 
 d)
 
@@ -130,15 +136,7 @@ f)
 die behördliche Aufsicht über die Betreuung eines Kindes durch jede Person,
 die für das Kind verantwortlich ist;
 
-Österreich (AT): die Obsorge
-Deutschland (DE): das Recht zum persönlichen Umgang
-DE: die Pflegschaft; AT: die besondere Sachwalterschaft
-
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
-
 g)
-
-0.211.231.011
 
 die Verwaltung und Erhaltung des Vermögens des Kindes oder die Verfügung darüber.
 
@@ -193,12 +191,6 @@ in dem das Kind seinen gewöhnlichen Aufenthalt hat, sind zuständig, Massnahmen
 zum Schutz der Person oder des Vermögens des Kindes zu treffen.
 (2) Vorbehaltlich des Artikels 7 sind bei einem Wechsel des gewöhnlichen Aufenthalts des Kindes in einen anderen Vertragsstaat die Behörden des Staates des neuen
 gewöhnlichen Aufenthalts zuständig.
-Art. 6
-(1) Über Flüchtlingskinder und Kinder, die infolge von Unruhen in ihrem Land in
-ein anderes Land gelangt sind, üben die Behörden des Vertragsstaats, in dessen
-Hoheitsgebiet sich die Kinder demzufolge befinden, die in Artikel 5 Absatz 1 vorgesehene Zuständigkeit aus.
-(2) Absatz 1 ist auch auf Kinder anzuwenden, deren gewöhnlicher Aufenthalt nicht
-festgestellt werden kann.
 
 3
 
@@ -206,6 +198,12 @@ festgestellt werden kann.
 
 Personen-, Familien, Erb- und Sachenrecht
 
+Art. 6
+(1) Über Flüchtlingskinder und Kinder, die infolge von Unruhen in ihrem Land in
+ein anderes Land gelangt sind, üben die Behörden des Vertragsstaats, in dessen
+Hoheitsgebiet sich die Kinder demzufolge befinden, die in Artikel 5 Absatz 1 vorgesehene Zuständigkeit aus.
+(2) Absatz 1 ist auch auf Kinder anzuwenden, deren gewöhnlicher Aufenthalt nicht
+festgestellt werden kann.
 Art. 7
 (1) Bei widerrechtlichem Verbringen oder Zurückhalten des Kindes bleiben die
 Behörden des Vertragsstaats, in dem das Kind unmittelbar vor dem Verbringen oder
@@ -243,6 +241,13 @@ Behörden des Vertragsstaats, in den das Kind verbracht oder in dem es zurückge
 Kindes erforderlichen dringenden Massnahmen treffen.
 Art. 8
 (1) Ausnahmsweise kann die nach Artikel 5 oder 6 zuständige Behörde eines Vertragsstaats, wenn sie der Auffassung ist, dass die Behörde eines anderen Vertragsstaats besser in der Lage wäre, das Wohl des Kindes im Einzelfall zu beurteilen:
+
+4
+
+Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+
+0.211.231.011
+
 –
 
 entweder diese Behörde unmittelbar oder mit Unterstützung der Zentralen
@@ -255,9 +260,6 @@ oder das Verfahren aussetzen und die Parteien einladen, bei der Behörde
 dieses anderen Staates einen solchen Antrag zu stellen.
 
 (2) Die Vertragsstaaten, deren Behörden nach Absatz 1 ersucht werden können, sind:
-
-4
-
 a)
 
 ein Staat, dem das Kind angehört;
@@ -265,10 +267,6 @@ ein Staat, dem das Kind angehört;
 b)
 
 ein Staat, in dem sich Vermögen des Kindes befindet;
-
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
-
-0.211.231.011
 
 c)
 
@@ -288,8 +286,7 @@ Auffassung, dass sie besser in der Lage sind, das Wohl des Kindes im Einzelfall 
 beurteilen, so können sie:
 –
 
-entweder die zuständige Behörde des Vertragsstaats des gewöhnlichen Aufenthalts des Kindes unmittelbar oder mit Unterstützung der Zentralen
-Behörde dieses Staates ersuchen, ihnen zu gestatten, die Zuständigkeit auszuüben, um die von ihnen für erforderlich gehaltenen Schutzmassnahmen zu
+entweder die zuständige Behörde des Vertragsstaats des gewöhnlichen Aufenthalts des Kindes unmittelbar oder mit Unterstützung der Zentralen Behörde dieses Staates ersuchen, ihnen zu gestatten, die Zuständigkeit auszuüben, um die von ihnen für erforderlich gehaltenen Schutzmassnahmen zu
 treffen;
 
 –
@@ -305,6 +302,13 @@ Ausübung ihrer Zuständigkeit für die Entscheidung über einen Antrag auf Sche
 das seinen gewöhnlichen Aufenthalt in einem anderen Vertragsstaat hat, sofern das
 Recht ihres Staates dies zulässt, Massnahmen zum Schutz der Person oder des
 Vermögens des Kindes treffen, wenn:
+
+5
+
+0.211.231.011
+
+Personen-, Familien, Erb- und Sachenrecht
+
 a)
 
 einer der Eltern zu Beginn des Verfahrens seinen gewöhnlichen Aufenthalt
@@ -319,13 +323,6 @@ Massnahmen anerkannt haben und diese Zuständigkeit dem Wohl des Kindes entspric
 
 (2) Die in Absatz 1 vorgesehene Zuständigkeit für das Ergreifen von Massnahmen
 zum Schutz des Kindes endet, sobald die stattgebende oder abweisende Entscheidung über den Antrag auf Scheidung, Trennung, Aufhebung oder Nichtigerklärung
-
-5
-
-0.211.231.011
-
-Personen-, Familien, Erb- und Sachenrecht
-
 der Ehe endgültig geworden ist oder das Verfahren aus einem anderen Grund beendet wurde.
 Art. 11
 (1) In allen dringenden Fällen sind die Behörden jedes Vertragsstaats, in dessen
@@ -351,6 +348,13 @@ Aufenthalt in einem Nichtvertragsstaat getroffen wurden, treten in dem Vertragss
 ausser Kraft, in dem sie getroffen worden sind, sobald dort die durch die Umstände
 gebotenen und von den Behörden eines anderen Staates getroffenen Massnahmen
 anerkannt werden.
+
+6
+
+Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+
+0.211.231.011
+
 Art. 13
 (1) Die Behörden eines Vertragsstaats, die nach den Artikeln 5–10 zuständig sind,
 Massnahmen zum Schutz der Person oder des Vermögens des Kindes zu treffen,
@@ -359,13 +363,6 @@ entsprechende Massnahmen bei den Behörden eines anderen Vertragsstaats beantrag
 und diese Massnahmen noch geprüft werden.
 (2) Absatz 1 ist nicht anzuwenden, wenn die Behörden, bei denen Massnahmen
 zuerst beantragt wurden, auf ihre Zuständigkeit verzichtet haben.
-
-6
-
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
-
-0.211.231.011
-
 Art. 14
 Selbst wenn durch eine Änderung der Umstände die Grundlage der Zuständigkeit
 wegfällt, bleiben die nach den Artikeln 5–10 getroffenen Massnahmen innerhalb
@@ -392,6 +389,13 @@ Vereinbarung oder ein einseitiges Rechtsgeschäft ohne Einschreiten eines Gerich
 oder einer Verwaltungsbehörde bestimmt sich nach dem Recht des Staates des
 gewöhnlichen Aufenthalts des Kindes in dem Zeitpunkt, in dem die Vereinbarung
 oder das einseitige Rechtsgeschäft wirksam wird.
+
+7
+
+0.211.231.011
+
+Personen-, Familien, Erb- und Sachenrecht
+
 (3) Die elterliche Verantwortung nach dem Recht des Staates des gewöhnlichen
 Aufenthalts des Kindes besteht nach dem Wechsel dieses gewöhnlichen Aufenthalts
 in einen anderen Staat fort.
@@ -402,12 +406,6 @@ Art. 17
 Die Ausübung der elterlichen Verantwortung bestimmt sich nach dem Recht des
 Staates des gewöhnlichen Aufenthalts des Kindes. Wechselt der gewöhnliche Aufenthalt des Kindes, so bestimmt sie sich nach dem Recht des Staates des neuen
 gewöhnlichen Aufenthalts.
-7
-
-0.211.231.011
-
-Personen-, Familien, Erb- und Sachenrecht
-
 Art. 18
 Durch Massnahmen nach diesem Übereinkommen kann die in Artikel 16 genannte
 elterliche Verantwortung entzogen oder können die Bedingungen ihrer Ausübung
@@ -431,6 +429,12 @@ Art. 21
 Nichtvertragsstaats, der sein eigenes Recht anwenden würde, so ist das Recht dieses
 anderen Staates anzuwenden. Betrachtet sich das Recht dieses anderen Nichtvertragsstaats als nicht anwendbar, so ist das nach Artikel 16 bestimmte Recht
 anzuwenden.
+8
+
+Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+
+0.211.231.011
+
 Art. 22
 Die Anwendung des in diesem Kapitel bestimmten Rechts darf nur versagt werden,
 wenn sie der öffentlichen Ordnung (ordre public) offensichtlich widerspricht, wobei
@@ -441,12 +445,6 @@ Anerkennung und Vollstreckung
 Art. 23
 (1) Die von den Behörden eines Vertragsstaats getroffenen Massnahmen werden
 kraft Gesetzes in den anderen Vertragsstaaten anerkannt.
-8
-
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
-
-0.211.231.011
-
 (2) Die Anerkennung kann jedoch versagt werden:
 a)
 
@@ -455,10 +453,8 @@ Kapitel II zuständig war;
 
 b)
 
-wenn die Massnahme, ausser in dringenden Fällen, im Rahmen eines
-Gerichts- oder Verwaltungsverfahrens getroffen wurde, ohne dass dem Kind
-die Möglichkeit eingeräumt worden war, gehört zu werden, und dadurch
-gegen wesentliche Verfahrensgrundsätze des ersuchten Staates verstossen
+wenn die Massnahme, ausser in dringenden Fällen, im Rahmen eines Gerichts- oder Verwaltungsverfahrens getroffen wurde, ohne dass dem Kind
+die Möglichkeit eingeräumt worden war, gehört zu werden, und dadurch gegen wesentliche Verfahrensgrundsätze des ersuchten Staates verstossen
 wurde;
 
 c)
@@ -468,14 +464,11 @@ eingeräumt worden war, gehört zu werden;
 
 d)
 
-wenn die Anerkennung der öffentlichen Ordnung (ordre public) des ersuchten Staates offensichtlich widerspricht, wobei das Wohl des Kindes zu
-berücksichtigen ist;
+wenn die Anerkennung der öffentlichen Ordnung (ordre public) des ersuchten Staates offensichtlich widerspricht, wobei das Wohl des Kindes zu berücksichtigen ist;
 
 e)
 
-wenn die Massnahme mit einer später im Nichtvertragsstaat des gewöhnlichen Aufenthalts des Kindes getroffenen Massnahme unvereinbar ist,
-sofern die spätere Massnahme die für ihre Anerkennung im ersuchten Staat
-erforderlichen Voraussetzungen erfüllt;
+wenn die Massnahme mit einer später im Nichtvertragsstaat des gewöhnlichen Aufenthalts des Kindes getroffenen Massnahme unvereinbar ist, sofern die spätere Massnahme die für ihre Anerkennung im ersuchten Staat erforderlichen Voraussetzungen erfüllt;
 
 f)
 
@@ -486,16 +479,6 @@ Unbeschadet des Artikels 23 Absatz 1 kann jede betroffene Person bei den zustän
 Nichtanerkennung einer in einem anderen Vertragsstaat getroffenen Massnahme
 entschieden wird. Das Verfahren bestimmt sich nach dem Recht des ersuchten
 Staates.
-Art. 25
-Die Behörde des ersuchten Staates ist an die Tatsachenfeststellungen gebunden, auf
-welche die Behörde des Staates, in dem die Massnahme getroffen wurde, ihre
-Zuständigkeit gestützt hat.
-Art. 26
-(1) Erfordern die in einem Vertragsstaat getroffenen und dort vollstreckbaren Massnahmen in einem anderen Vertragsstaat Vollstreckungshandlungen, so werden sie in
-diesem anderen Staat auf Antrag jeder betroffenen Partei nach dem im Recht dieses
-Staates vorgesehenen Verfahren für vollstreckbar erklärt oder zur Vollstreckung
-registriert.
-(2) Jeder Vertragsstaat wendet auf die Vollstreckbarerklärung oder die Registrierung ein einfaches und schnelles Verfahren an.
 
 9
 
@@ -503,6 +486,15 @@ registriert.
 
 Personen-, Familien, Erb- und Sachenrecht
 
+Art. 25
+Die Behörde des ersuchten Staates ist an die Tatsachenfeststellungen gebunden, auf
+welche die Behörde des Staates, in dem die Massnahme getroffen wurde, ihre Zuständigkeit gestützt hat.
+Art. 26
+(1) Erfordern die in einem Vertragsstaat getroffenen und dort vollstreckbaren Massnahmen in einem anderen Vertragsstaat Vollstreckungshandlungen, so werden sie in
+diesem anderen Staat auf Antrag jeder betroffenen Partei nach dem im Recht dieses
+Staates vorgesehenen Verfahren für vollstreckbar erklärt oder zur Vollstreckung
+registriert.
+(2) Jeder Vertragsstaat wendet auf die Vollstreckbarerklärung oder die Registrierung ein einfaches und schnelles Verfahren an.
 (3) Die Vollstreckbarerklärung oder die Registrierung darf nur aus einem der in
 Artikel 23 Absatz 2 vorgesehenen Gründe versagt werden.
 Art. 27
@@ -524,6 +516,13 @@ Staat, der aus autonomen Gebietseinheiten besteht, steht es frei, mehrere Zentra
 Behörden zu bestimmen und deren räumliche und persönliche Zuständigkeit festzulegen. Macht ein Staat von dieser Möglichkeit Gebrauch, so bestimmt er die
 Zentrale Behörde, an welche Mitteilungen zur Übermittlung an die zuständige
 Zentrale Behörde in diesem Staat gerichtet werden können.
+
+10
+
+Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+
+0.211.231.011
+
 Art. 30
 (1) Die Zentralen Behörden arbeiten zusammen und fördern die Zusammenarbeit
 der zuständigen Behörden ihrer Staaten, um die Ziele dieses Übereinkommens zu
@@ -535,14 +534,8 @@ Art. 31
 Die Zentrale Behörde eines Vertragsstaats trifft unmittelbar oder mit Hilfe staatlicher Behörden oder sonstiger Stellen alle geeigneten Vorkehrungen, um:
 a)
 
-10
-
 die Mitteilungen zu erleichtern und die Unterstützung anzubieten, die in den
 Artikeln 8 und 9 und in diesem Kapitel vorgesehen sind;
-
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
-
-0.211.231.011
 
 b)
 
@@ -577,6 +570,13 @@ Kindes in einer Pflegefamilie oder einem Heim oder seine Betreuung durch Kafala
 oder eine entsprechende Einrichtung und soll es in einem anderen Vertragsstaat
 untergebracht oder betreut werden, so zieht sie vorher die Zentrale Behörde oder
 eine andere zuständige Behörde dieses Staates zu Rate. Zu diesem Zweck übermittelt sie ihr einen Bericht über das Kind und die Gründe ihres Vorschlags zur Unterbringung oder Betreuung.
+
+11
+
+0.211.231.011
+
+Personen-, Familien, Erb- und Sachenrecht
+
 (2) Die Entscheidung über die Unterbringung oder Betreuung kann im ersuchenden
 Staat nur getroffen werden, wenn die Zentrale Behörde oder eine andere zuständige
 Behörde des ersuchten Staates dieser Unterbringung oder Betreuung zugestimmt hat,
@@ -589,12 +589,6 @@ Schutz des Kindes verfügt, ersuchen, sie ihnen mitzuteilen.
 Art. 35
 (1) Die zuständigen Behörden eines Vertragsstaats können die Behörden eines
 anderen Vertragsstaats ersuchen, ihnen bei der Durchführung der nach diesem
-11
-
-0.211.231.011
-
-Personen-, Familien, Erb- und Sachenrecht
-
 Übereinkommen getroffenen Schutzmassnahmen Hilfe zu leisten, insbesondere um
 die wirksame Ausübung des Rechts auf persönlichen Verkehr8 sowie des Rechts
 sicherzustellen, regelmässige unmittelbare Kontakte aufrechtzuerhalten.
@@ -613,16 +607,6 @@ Ergebnisses des in Absatz 2 vorgesehenen Verfahrens aussetzen, insbesondere wenn
 bei ihr ein Antrag auf Änderung oder Aufhebung des Rechts auf persönlichen Verkehr13 anhängig ist, das die Behörden des Staates des früheren gewöhnlichen Aufenthalts des Kindes eingeräumt haben.
 (4) Dieser Artikel hindert eine nach den Artikeln 5–10 zuständige Behörde nicht,
 bis zum Vorliegen des Ergebnisses des in Absatz 2 vorgesehenen Verfahrens vorläufige Massnahmen zu treffen.
-Art. 36
-Ist das Kind einer schweren Gefahr ausgesetzt, so benachrichtigen die zuständigen
-Behörden des Vertragsstaats, in dem Massnahmen zum Schutz dieses Kindes getroffen wurden oder in Betracht gezogen werden, sofern sie über den Wechsel des
-Aufenthaltsorts in einen anderen Staat oder die dortige Anwesenheit des Kindes
-unterrichtet sind, die Behörden dieses Staates von der Gefahr und den getroffenen
-oder in Betracht gezogenen Massnahmen.
-Art. 37
-Eine Behörde darf nach diesem Kapitel weder um Informationen ersuchen noch
-solche erteilen, wenn dadurch nach ihrer Auffassung die Person oder das Vermögen
-des Kindes in Gefahr geraten könnte oder die Freiheit oder das Leben eines Familienangehörigen des Kindes ernsthaft bedroht würde.
 
 8
 9
@@ -644,6 +628,16 @@ Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
 
 0.211.231.011
 
+Art. 36
+Ist das Kind einer schweren Gefahr ausgesetzt, so benachrichtigen die zuständigen
+Behörden des Vertragsstaats, in dem Massnahmen zum Schutz dieses Kindes getroffen wurden oder in Betracht gezogen werden, sofern sie über den Wechsel des
+Aufenthaltsorts in einen anderen Staat oder die dortige Anwesenheit des Kindes
+unterrichtet sind, die Behörden dieses Staates von der Gefahr und den getroffenen
+oder in Betracht gezogenen Massnahmen.
+Art. 37
+Eine Behörde darf nach diesem Kapitel weder um Informationen ersuchen noch
+solche erteilen, wenn dadurch nach ihrer Auffassung die Person oder das Vermögen
+des Kindes in Gefahr geraten könnte oder die Freiheit oder das Leben eines Familienangehörigen des Kindes ernsthaft bedroht würde.
 Art. 38
 (1) Unbeschadet der Möglichkeit, für die erbrachten Dienstleistungen angemessene
 Kosten zu verlangen, tragen die Zentralen Behörden und die anderen staatlichen
@@ -662,14 +656,6 @@ Art. 40
 der elterlichen Verantwortung oder jedem, dem der Schutz der Person oder des
 Vermögens des Kindes anvertraut wurde, auf dessen Antrag eine Bescheinigung
 über seine Berechtigung zum Handeln und die ihm übertragenen Befugnisse ausstellen.
-(2) Die Richtigkeit der Berechtigung zum Handeln und der Befugnisse, die bescheinigt sind, wird bis zum Beweis des Gegenteils vermutet.
-(3) Jeder Vertragsstaat bestimmt die für die Ausstellung der Bescheinigung zuständigen Behörden.
-Art. 41
-Die nach diesem Übereinkommen gesammelten oder übermittelten personenbezogenen Daten dürfen nur für die Zwecke verwendet werden, zu denen sie gesammelt
-oder übermittelt wurden.
-Art. 42
-Behörden, denen Informationen übermittelt werden, stellen nach dem Recht ihres
-Staates deren vertrauliche Behandlung sicher.
 
 14
 
@@ -681,6 +667,14 @@ DE: Verwahrer (so auch in den Artikeln 45, 57–60, 62 und 63)
 
 Personen-, Familien, Erb- und Sachenrecht
 
+(2) Die Richtigkeit der Berechtigung zum Handeln und der Befugnisse, die bescheinigt sind, wird bis zum Beweis des Gegenteils vermutet.
+(3) Jeder Vertragsstaat bestimmt die für die Ausstellung der Bescheinigung zuständigen Behörden.
+Art. 41
+Die nach diesem Übereinkommen gesammelten oder übermittelten personenbezogenen Daten dürfen nur für die Zwecke verwendet werden, zu denen sie gesammelt
+oder übermittelt wurden.
+Art. 42
+Behörden, denen Informationen übermittelt werden, stellen nach dem Recht ihres
+Staates deren vertrauliche Behandlung sicher.
 Art. 43
 Die nach diesem Übereinkommen übermittelten oder ausgestellten Schriftstücke
 sind von jeder Beglaubigung15 oder entsprechenden Förmlichkeit befreit.
@@ -695,13 +689,19 @@ Art. 46
 Ein Vertragsstaat, in dem verschiedene Rechtssysteme oder Gesamtheiten von
 Regeln für den Schutz der Person und des Vermögens des Kindes gelten, muss die
 Regeln dieses Übereinkommens nicht auf Kollisionen anwenden, die allein zwischen diesen verschiedenen Rechtssystemen oder Gesamtheiten von Regeln bestehen.
-Art. 47
-Gelten in einem Staat in Bezug auf die in diesem Übereinkommen geregelten Angelegenheiten zwei oder mehr Rechtssysteme oder Gesamtheiten von Regeln in verschiedenen Gebietseinheiten, so ist jede Verweisung:
 
 15
 
 14
 
+DE: Legalisation
+
+Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+
+0.211.231.011
+
+Art. 47
+Gelten in einem Staat in Bezug auf die in diesem Übereinkommen geregelten Angelegenheiten zwei oder mehr Rechtssysteme oder Gesamtheiten von Regeln in verschiedenen Gebietseinheiten, so ist jede Verweisung:
 1.
 
 auf den gewöhnlichen Aufenthalt in diesem Staat als Verweisung auf den
@@ -728,15 +728,9 @@ die engste Verbindung hat;
 
 auf den Staat, bei dessen Behörden ein Antrag auf Scheidung, Trennung,
 Aufhebung oder Nichtigerklärung der Ehe der Eltern des Kindes anhängig
-
-DE: Legalisation
-
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
-
-0.211.231.011
-
 ist, als Verweisung auf die Gebietseinheit zu verstehen, bei deren Behörden
 ein solcher Antrag anhängig ist;
+
 6.
 
 auf den Staat, mit dem das Kind eine enge Verbindung hat, als Verweisung
@@ -759,20 +753,23 @@ oder die Behörde der Gebietseinheit zu verstehen, in der diese Massnahme
 getroffen wurde;
 
 10. auf das Recht, das Verfahren oder die Behörde des ersuchten Staates als
-Verweisung auf das Recht, das Verfahren oder die Behörde der Gebietseinheit zu verstehen, in der die Anerkennung oder Vollstreckung geltend
-gemacht wird.
+Verweisung auf das Recht, das Verfahren oder die Behörde der Gebietseinheit zu verstehen, in der die Anerkennung oder Vollstreckung geltend gemacht wird.
 Art. 48
 Hat ein Staat zwei oder mehr Gebietseinheiten mit eigenen Rechtssystemen oder
 Gesamtheiten von Regeln für die in diesem Übereinkommen geregelten Angelegenheiten, so gilt zur Bestimmung des nach Kapitel III anzuwendenden Rechts Folgendes:
+15
+
+0.211.231.011
+
+Personen-, Familien, Erb- und Sachenrecht
+
 a)
 
-Sind in diesem Staat Regeln in Kraft, die das Recht einer bestimmten
-Gebietseinheit für anwendbar erklären, so ist das Recht dieser Einheit anzuwenden.
+Sind in diesem Staat Regeln in Kraft, die das Recht einer bestimmten Gebietseinheit für anwendbar erklären, so ist das Recht dieser Einheit anzuwenden.
 
 b)
 
-Fehlen solche Regeln, so ist das Recht der in Artikel 47 bestimmten
-Gebietseinheit anzuwenden.
+Fehlen solche Regeln, so ist das Recht der in Artikel 47 bestimmten Gebietseinheit anzuwenden.
 
 Art. 49
 Hat ein Staat zwei oder mehr Rechtssysteme oder Gesamtheiten von Regeln, die auf
@@ -785,20 +782,12 @@ anzuwenden ist, so ist dieses anzuwenden.
 
 b)
 
-Fehlen solche Regeln, so ist das Rechtssystem oder die Gesamtheit von
-Regeln anzuwenden, mit denen das Kind die engste Verbindung hat.
-
-15
-
-0.211.231.011
-
-Personen-, Familien, Erb- und Sachenrecht
+Fehlen solche Regeln, so ist das Rechtssystem oder die Gesamtheit von Regeln anzuwenden, mit denen das Kind die engste Verbindung hat.
 
 Art. 50
 Dieses Übereinkommen lässt das Übereinkommen vom 25. Oktober 198016 über die
 zivilrechtlichen Aspekte internationaler Kindesentführung im Verhältnis zwischen
-den Vertragsparteien beider Übereinkommen unberührt. Einer Berufung auf
-Bestimmungen dieses Übereinkommens zu dem Zweck, die Rückkehr eines widerrechtlich verbrachten oder zurückgehaltenen Kindes zu erwirken oder das Recht auf
+den Vertragsparteien beider Übereinkommen unberührt. Einer Berufung auf Bestimmungen dieses Übereinkommens zu dem Zweck, die Rückkehr eines widerrechtlich verbrachten oder zurückgehaltenen Kindes zu erwirken oder das Recht auf
 persönlichen Verkehr17 durchzuführen, steht jedoch nichts entgegen.
 Art. 51
 Im Verhältnis zwischen den Vertragsstaaten ersetzt dieses Übereinkommen das
@@ -811,18 +800,7 @@ Art. 52
 Vertragsstaaten als Vertragsparteien angehören und die Bestimmungen über die in
 diesem Übereinkommen geregelten Angelegenheiten enthalten, sofern die durch eine
 solche Übereinkunft gebundenen Staaten keine gegenteilige Erklärung abgeben.
-(2) Dieses Übereinkommen lässt die Möglichkeit unberührt, dass ein oder mehrere
-Vertragsstaaten Vereinbarungen treffen, die in Bezug auf Kinder mit gewöhnlichem
-Aufenthalt in einem der Staaten, die Vertragsparteien solcher Vereinbarungen sind,
-Bestimmungen über die in diesem Übereinkommen geregelten Angelegenheiten
-enthalten.
-(3) Künftige Vereinbarungen eines oder mehrerer Vertragsstaaten über Angelegenheiten im Anwendungsbereich dieses Übereinkommens lassen im Verhältnis zwischen solchen Staaten und anderen Vertragsstaaten die Anwendung der Bestimmungen des Übereinkommens unberührt.
-(4) Die Absätze 1–3 gelten auch für Einheitsrecht, das auf besonderen Verbindungen insbesondere regionaler Art zwischen den betroffenen Staaten beruht.
-Art. 53
-(1) Dieses Übereinkommen ist nur auf Massnahmen anzuwenden, die in einem
-Staat getroffen werden, nachdem das Übereinkommen für diesen Staat in Kraft
-getreten ist.
-(2) Dieses Übereinkommen ist auf die Anerkennung und Vollstreckung von Massnahmen anzuwenden, die getroffen wurden, nachdem es im Verhältnis zwischen
+
 16
 17
 18
@@ -837,6 +815,18 @@ Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
 
 0.211.231.011
 
+(2) Dieses Übereinkommen lässt die Möglichkeit unberührt, dass ein oder mehrere
+Vertragsstaaten Vereinbarungen treffen, die in Bezug auf Kinder mit gewöhnlichem
+Aufenthalt in einem der Staaten, die Vertragsparteien solcher Vereinbarungen sind,
+Bestimmungen über die in diesem Übereinkommen geregelten Angelegenheiten
+enthalten.
+(3) Künftige Vereinbarungen eines oder mehrerer Vertragsstaaten über Angelegenheiten im Anwendungsbereich dieses Übereinkommens lassen im Verhältnis zwischen solchen Staaten und anderen Vertragsstaaten die Anwendung der Bestimmungen des Übereinkommens unberührt.
+(4) Die Absätze 1–3 gelten auch für Einheitsrecht, das auf besonderen Verbindungen insbesondere regionaler Art zwischen den betroffenen Staaten beruht.
+Art. 53
+(1) Dieses Übereinkommen ist nur auf Massnahmen anzuwenden, die in einem
+Staat getroffen werden, nachdem das Übereinkommen für diesen Staat in Kraft
+getreten ist.
+(2) Dieses Übereinkommen ist auf die Anerkennung und Vollstreckung von Massnahmen anzuwenden, die getroffen wurden, nachdem es im Verhältnis zwischen
 dem Staat, in dem die Massnahmen getroffen wurden, und dem ersuchten Staat in
 Kraft getreten ist.
 Art. 54
@@ -859,6 +849,13 @@ vorbehalten, die elterliche Verantwortung oder eine Massnahme nicht anzuerkennen
 Vermögen getroffenen Massnahme unvereinbar ist.
 
 (2) Der Vorbehalt kann auf bestimmte Vermögensarten beschränkt werden.
+
+17
+
+0.211.231.011
+
+Personen-, Familien, Erb- und Sachenrecht
+
 Art. 56
 Der Generalsekretär der Haager Konferenz für Internationales Privatrecht beruft in
 regelmässigen Abständen eine Spezialkommission zur Prüfung der praktischen
@@ -872,13 +869,6 @@ Tagung der Haager Konferenz für Internationales Privatrecht Mitglied der Konfer
 (2) Es bedarf der Ratifikation, Annahme oder Genehmigung; die Ratifikations-,
 Annahme- oder Genehmigungsurkunden werden beim Ministerium für auswärtige
 Angelegenheiten des Königreichs der Niederlande, dem Depositar dieses Übereinkommens, hinterlegt.
-
-17
-
-0.211.231.011
-
-Personen-, Familien, Erb- und Sachenrecht
-
 Art. 58
 (1) Jeder andere Staat kann diesem Übereinkommen beitreten, sobald es nach
 Artikel 61 Absatz 1 in Kraft getreten ist.
@@ -891,13 +881,19 @@ Zeitpunkt erhoben werden, in dem er dieses Übereinkommen ratifiziert, annimmt
 oder genehmigt. Die Einsprüche werden dem Depositar notifiziert.
 Art. 59
 (1) Ein Staat, der aus zwei oder mehr Gebietseinheiten besteht, in denen für die in
-diesem Übereinkommen behandelten Angelegenheiten unterschiedliche Rechtssysteme gelten, kann bei der Unterzeichnung, der Ratifikation, der Annahme, der
-Genehmigung oder dem Beitritt erklären, dass das Übereinkommen auf alle seine
+diesem Übereinkommen behandelten Angelegenheiten unterschiedliche Rechtssysteme gelten, kann bei der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt erklären, dass das Übereinkommen auf alle seine
 Gebietseinheiten oder nur auf eine oder mehrere davon erstreckt wird; er kann diese
 Erklärung durch Abgabe einer neuen Erklärung jederzeit ändern.
 (2) Jede derartige Erklärung wird dem Depositar unter ausdrücklicher Bezeichnung
 der Gebietseinheiten notifiziert, auf die dieses Übereinkommen angewendet wird.
 (3) Gibt ein Staat keine Erklärung nach diesem Artikel ab, so ist dieses Übereinkommen auf sein gesamtes Hoheitsgebiet anzuwenden.
+
+18
+
+Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+
+0.211.231.011
+
 Art. 60
 (1) Jeder Staat kann spätestens bei der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt oder bei Abgabe einer Erklärung nach Artikel 59 einen der in
 Artikel 54 Absatz 2 und Artikel 55 vorgesehenen Vorbehalte oder beide anbringen.
@@ -912,16 +908,9 @@ der dritten Ratifikations-, Annahme- oder Genehmigungsurkunde folgt.
 (2) Danach tritt dieses Übereinkommen in Kraft:
 a)
 
-18
-
 für jeden Staat, der es später ratifiziert, annimmt oder genehmigt, am ersten
-Tag des Monats, der auf einen Zeitabschnitt von drei Monaten nach Hinter-
+Tag des Monats, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde folgt;
 
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
-
-0.211.231.011
-
-legung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde folgt;
 b)
 
 für jeden Staat, der ihm beitritt, am ersten Tag des Monats, der auf einen
@@ -935,13 +924,19 @@ der in jenem Artikel vorgesehenen Notifikation folgt.
 
 Art. 62
 (1) Jeder Vertragsstaat kann dieses Übereinkommen durch eine an den Depositar
-gerichtete schriftliche Notifikation kündigen. Die Kündigung kann sich auf
-bestimmte Gebietseinheiten beschränken, auf die das Übereinkommen angewendet
+gerichtete schriftliche Notifikation kündigen. Die Kündigung kann sich auf bestimmte Gebietseinheiten beschränken, auf die das Übereinkommen angewendet
 wird.
 (2) Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von zwölf Monaten nach Eingang der Notifikation beim Depositar folgt.
 Ist in der Notifikation für das Wirksamwerden der Kündigung ein längerer Zeitabschnitt angegeben, so wird die Kündigung nach Ablauf des entsprechenden Zeitabschnitts wirksam.
 Art. 63
 Der Depositar notifiziert den Mitgliedstaaten der Haager Konferenz für Internationales Privatrecht sowie den Staaten, die nach Artikel 58 beigetreten sind:
+
+19
+
+0.211.231.011
+
+Personen-, Familien, Erb- und Sachenrecht
+
 a)
 
 jede Unterzeichnung, Ratifikation, Annahme und Genehmigung nach Artikel 57;
@@ -970,12 +965,6 @@ g)
 
 jede Kündigung nach Artikel 62.
 
-19
-
-0.211.231.011
-
-Personen-, Familien, Erb- und Sachenrecht
-
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen in Den Haag am 19. Oktober 1996 in französischer und englischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
 Archiv der Regierung des Königreichs der Niederlande hinterlegt und von der jedem
@@ -988,7 +977,23 @@ Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
 
 0.211.231.011
 
-Geltungsbereich am 11. Mai 200919
+Zentrale Behörde
+Schweiz
+Bundesamt für Justiz
+Fachbereich Internationales Privatrecht
+Bundesrain 20
+3003 Bern
+Telefon: 0041 31 323 88 64
+Fax.: 0041 31 322 78 64
+E-Mail: kindesschutz@bj.admin.ch
+
+21
+
+0.211.231.011
+
+Personen-, Familien, Erb- und Sachenrecht
+
+Geltungsbereich am 12. Mai 201119
 Vertragsstaaten
 
 Ratifikation
@@ -1000,18 +1005,33 @@ Albanien*
 Armenien*
 Australien
 Bulgarien*
+Deutschland*
+Dominikanische Republik
 Ecuador
 Estland*
+Finnland*
+Frankreich*
+Irland*
+Kroatien*
 Lettland*
 Litauen*
+Luxemburg*
 Marokko
 Monaco
+Niederlande*
+Curaçao
+Österreich*
+Polen*
+Rumänien*
 Schweiz*
 Slowakei*
 Slowenien*
+Spanien*
 Tschechische Republik*
 Ukraine*
 Ungarn*
+Uruguay
+Zypern*
 
 18. Mai
 2006 B
@@ -1021,27 +1041,48 @@ Ungarn*
 2003
 8. März
 2006 B
+17. September 2010
+14. Dezember 2009 B
 5. November 2002 B
 6. August
 2002 B
+19. November 2010
+15. Oktober
+2010
+30. September 2010
+4. September 2009
 12. Dezember 2002
 29. Oktober
 2003 B
+5. August
+2010
 22. August
 2002
 14. Mai
 1997
+31. Januar
+2011
+31. Januar
+2011
+22. Dezember 2010
+27. Juli
+2010
+8. September 2010
 27. März
 2009
 21. September 2001
 11. Oktober
 2004
+6. September 2010
 13. März
 2000
 3. April
 2007 B
 13. Januar
 2006
+17. November 2009
+21. Juli
+2010
 
 1. April
 2007
@@ -1051,15 +1092,37 @@ Ungarn*
 2003
 1. Februar
 2007
+1. Januar
+2011
+1. Oktober
+2010
 1. September 2003
 1. Juni
 2003
+1. März
+2011
+1. Februar
+2011
+1. Januar
+2011
+1. Januar
+2010
 1. April
 2003
 1. September 2004
+1. Dezember 2010
 1. Dezember 2002
 1. Januar
 2002
+1. Mai
+2011
+1. Mai
+2011
+1. April
+2011
+1. November 2010
+1. Januar
+2011
 1. Juli
 2009
 1. Januar
@@ -1067,21 +1130,34 @@ Ungarn*
 1. Februar
 2005
 1. Januar
+2011
+1. Januar
 2002
 1. Februar
 2008
 1. Mai
 2006
+1. März
+2010
+1. November 2010
 
 *
 
-Vorbehalte und Erklärungen (die Erklärungen aller Vertragsstaaten über die zentralen
-Behörden, gemäss Art. 29, sind im oben erwähnten Geltungsbereich nicht mit *
-aufgeführt).
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+der Haager Konferenz: http://www.hcch.net/index_fr.php eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+19
+
+AS 2009 3105 und 2011 2965. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+
+22
+
+Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+
+0.211.231.011
 
 Vorbehalte und Erklärungen
 Schweiz
@@ -1089,15 +1165,10 @@ Vorbehalt zu Art. 55 Abs. 1 Bst. b, gemäss Art. 60:
 Die Schweiz behält sich das Recht vor, die elterliche Verantwortung oder eine
 Massnahme nicht anzuerkennen, soweit sie mit einer von ihren Behörden getroffenen Massnahme in Bezug auf das Vermögen eines auf ihrem Hoheitsgebiet befindlichen Kindes unvereinbar ist.
 
-19
-
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
-
-21
+23
 
 0.211.231.011
 
-22
+24
 
 Personen-, Familien, Erb- und Sachenrecht
