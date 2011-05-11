@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2011-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110331/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110331-it-pdf-a.pdf"
+version: "2011-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110512/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110512-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 31 marzo 2011)
+del 30 marzo 2011 (Stato 12 maggio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -771,11 +771,11 @@ del suo regime.
 
 Commercio con l’estero
 
-Allegato 3
+Allegato 37
 (art. 2 cpv. 1)
 
-Persone fisiche, imprese e organizzazioni alle quali si applicano i
-provvedimenti di cui all’articolo 2
+Persone fisiche, imprese e organizzazioni alle quali
+si applicano i provvedimenti di cui all’articolo 2
 A. Persone fisiche
 Nome (ed eventuali
 pseudonimi)
@@ -783,7 +783,7 @@ pseudonimi)
 1.
 
 ABDULHAFIZ,
-Mas’du
+Mas’ud
 
 2.
 
@@ -841,6 +841,8 @@ Mohammed
 Anno di nascita: 1952
 Luogo di nascita: Egitto
 
+7
+
 12
 
 Funzione o motivi
@@ -854,7 +856,7 @@ Membro di spicco del Comitato
 rivoluzionario. Stretto collaboratore di Muammar GHEDDAFI.
 Vicecapo dell’Organizzazione per
 la sicurezza esterna. Membro di
-spicco del regime. Genero di
+spicco del regime. Cognato di
 Muammar GHEDDAFI.
 Vicedirettore, Intelligence militare.
 Membro di alto livello del regime.
@@ -862,8 +864,8 @@ Capo del movimento dei comitati
 rivoluzionari. I comitati rivoluzionari sono coinvolti nelle violenze
 contro i dimostranti.
 Capo dell’Ufficio di collegamento
-dei comitati rivoluzionari. I comitati rivoluzionari sono coinvolti nelle
-violenze contro i dimostranti.
+dei comitati rivoluzionari. I comitati rivoluzionari sono coinvolti
+nelle violenze contro i dimostranti.
 Capo della sicurezza personale di
 Muammar GHEDDAFI. Responsabile della sicurezza del regime.
 Già in passato ha diretto azioni
@@ -876,48 +878,35 @@ sicurezza personale di Gheddafi e
 che svolga un ruolo chiave
 nell’Organizzazione per la sicurezza esterna. È stato coinvolto nella
 pianificazione delle operazioni
-contro i dissidenti libici all’estero e
-ha partecipato direttamente ad
-attività terroristiche.
+
+Nuovo testo giusta il n. I dell'O del DFE del 9 mag. 2011, in vigore dal 12 mag. 2011
+(RU 2011 1909).
 
 946.231.149.82
 
 Provvedimenti nei confronti della Libia
 
-9.
-
 Nome (ed eventuali
 pseudonimi)
 
-Informazioni sull’identità
-(data e luogo di nascita, numero
-di passaporto/carta d’identità, …)
-
-Funzione o motivi
+9.
 
 QADHAF
 AL-DAM, Sayyid
 Mohammed
 
-Anno di nascita: 1948
-Luogo di nascita: Sirte,
-Libia
-
-Cugino di Muammar GHEDDAFI.
-Negli anni ’80, Sayyid è stato
-coinvolto in una campagna di
-uccisioni di dissidenti e ritenuto
-responsabile di diverse morti in
-Europa. È inoltre sospettato di
-essere stato coinvolto
-nell’approvvigionamento di armi.
-Moglie di Muammar GHEDDAFI.
-Associazione stretta con il regime.
-
 10. AL-BARASSI,
 Safia Farkash
 11. SALEH, Bachir
 12. TOHAMI, Khaled
+
+Informazioni sull’identità
+(data e luogo di nascita, numero
+di passaporto/carta d’identità, …)
+
+Anno di nascita: 1948
+Luogo di nascita: Sirte,
+Libia
 
 Anno di nascita: 1952
 Luogo di nascita: Al
@@ -945,7 +934,6 @@ Cittadino austriaco
 Passaporto n: P1362998,
 valido dal 6 novembre
 2006 al 5 novembre 2016
-
 15. EL-KASSIM
 ZOUAI, Mohamed
 Abou
@@ -966,6 +954,21 @@ Luogo di nascita:
 Al-Azizia
 (vicino a Tripoli)
 
+Funzione o motivi
+
+contro i dissidenti libici all’estero e
+ha partecipato direttamente ad
+attività terroristiche.
+Cugino di Muammar GHEDDAFI.
+Negli anni ’80, Sayyid è stato
+coinvolto in una campagna di
+uccisioni di dissidenti e ritenuto
+responsabile di diverse morti in
+Europa. È inoltre sospettato di
+essere stato coinvolto
+nell’approvvigionamento di armi.
+Moglie di Muammar GHEDDAFI.
+Associazione stretta con il regime.
 Capo del gabinetto del Leader.
 Associazione stretta con il regime.
 Generale. Direttore dell’Ufficio per
@@ -979,10 +982,8 @@ Associazione stretta con il regime;
 vicedirettore generale della
 «Libyan Investment Authority»
 (Fondo statale della Libia), membro del Comitato della Società
-petrolifera nazionale, direttore della
-Compagnia petrolifera «Tamoil» e
-vicepresidente della «First Energy
-Bank» in Bahrain.
+petrolifera nazionale e vicepresidente della «First Energy Bank» in
+Bahrain.
 Segretario generale del Congresso
 generale del popolo. Coinvolto
 nella repressione dei manifestanti.
@@ -1010,16 +1011,35 @@ repressione dei manifestanti.
 Nome (ed eventuali
 pseudonimi)
 
+20. AL-GAOUD,
+Abdelmajid
+21. AL-CHARIF,
+Ibrahim Zarroug
+22. FAKHIRI, Abdelkebir Mohamad
+
+23. ZIDANE,
+Mohamad Ali
+
+24. MANSOUR,
+Abdallah
+
+25. GHEDDAFI, Quren
+Salih Quren
+
+26. AL KUNI, Amid
+Husain
+
+14
+
 Commercio con l’estero
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
 di passaporto/carta d’identità, …)
 
-20. AL-GAOUD,
-Abdelmajid
-
 Funzione o motivi
+
+Anno di nascita: 1943
 
 Ministro dell’agricoltura e delle
 risorse animali e marittime del
@@ -1029,36 +1049,45 @@ Ministro degli affari sociali del
 governo del colonnello
 GHEDDAFI; coinvolto nella
 repressione dei manifestanti.
-Ministro dell’istruzione,
+Data di nascita: 4.5.1963 Ministro dell’istruzione,
 dell’insegnamento superiore e della
-ricerca del governo del colonnello
+N. di passaporto:
+B/014965 (scadenza: fine ricerca del governo del colonnello
 GHEDDAFI; coinvolto nella
+2013)
 repressione dei manifestanti.
+Anno di nascita: 1958
 Ministro dei trasporti del governo
 del colonnello GHEDDAFI;
+N. di passaporto:
 coinvolto nella repressione dei
+B/0105075 (scadenza:
 manifestanti.
-Ministro degli affari esteri del
-governo del colonnello
-GHEDDAFI; coinvolto nella
-repressione dei manifestanti.
+fine 2013)
+
+Data di nascita: 8.7.1954
+N. di passaporto:
+B/014924 (scadenza: fine
+2013)
+
 Stretto collaboratore del colonnello
 GHEDDAFI, ruolo di primo piano
 nei servizi di sicurezza ed ex
 direttore della Radio-Televisione;
 coinvolto nella repressione dei
 manifestanti.
+Ambasciatore libico in Ciad. Ha
+lasciato il Ciad e si è stabilito a
+Sabha. Direttamente coinvolto nel
+reclutamento e coordinamento di
+mercenari per il regime.
+Colonnello
+Governatore di Ghat (Libia meridionale). Direttamente coinvolto
+nel reclutamento di mercenari
 
-21. AL-CHARIF,
-Ibrahim Zarroug
-22. FAKHIRI, Abdelkebir Mohamad
+946.231.149.82
 
-23. ZIDANE,
-Mohamad Ali
-24. KOUSSA, Moussa
-Mohamad
-25. MANSOUR,
-Abdallah
+Provvedimenti nei confronti della Libia
 
 B. Imprese e organizzazioni
 Nome
@@ -1067,18 +1096,22 @@ Nome
 
 2.
 
-14
+3.
 
-Libyan Housing and
-Infrastructure Board
-(HIB) (autorità
-edilizia statale della
-Libia)
+4.
+
+5.
+
+6.
+
+7.
+8.
 
 Informazioni identificative
 
-Tajora, Tripoli, Libia, Atto
-legislativo n.: 60/2006
+Libyan Housing and Tajora, Tripoli, Libia, Atto
+Infrastructure Board legislativo n.: 60/2006
+(HIB)
 del Comitato popolare
 generale libico,
 Tel.: +218 21 369 1840,
@@ -1092,6 +1125,47 @@ PB: 93599 Libia-Tripoli
 Tel.: +218 21 490 8893 –
 Fax: +218 21 491 8893
 E-mail: info@esdf.ly
+Libyan Arab
+Sito web:
+African Investment http://www.laaico.com
+Company –
+Società creata nel 1981
+LAAICO
+76351 Janzour-Libia
+81370 Tripoli-Libia
+Tel.: 00 218 (21) 4890146
+– 4890586 – 4892613
+Fax: 00 218 (21) 4893800
+– 4891867
+E-mail: info@laaico.com
+Gaddafi Internatio- Recapito dell’ammininal Charity and
+strazione: Hay Alandalus –
+Development
+Jian St. – Tripoli – PoBox:
+Foundation
+1101 – Libia
+Tel.: (+218) 214778301 –
+Fax: (+218) 214778766;
+E-mail: info@gicdf.org
+Fondazione
+Sede a Tripoli.
+Waatassimou
+Ufficio centrale
+della radio e della
+televisione libica
+(Libyan Jamahirya
+Broadcasting
+Corporation)
+Corpo delle guardie
+rivoluzionarie
+National Commercial Bank
+
+Recapito:
+Tel.: 00 218 21 444 59 26;
+00 21 444 59 00;
+Fax: 00 218 21 340 21 07
+http://www.ljbc.net;
+E-mail: info@ljbc.net
 
 Motivi
 
@@ -1105,117 +1179,10 @@ Muammar GHEDDAFI e fonte
 potenziale di finanziamento per
 quest’ultimo.
 
-946.231.149.82
-
-Provvedimenti nei confronti della Libia
-
-Nome
-
-Informazioni identificative
-
-Motivi
-
-3.
-
-Libyan Arab
-African Investment
-Company LAAICO
-
 Sotto il controllo del regime di
 Muammar GHEDDAFI e fonte
 potenziale di finanziamento per
 quest’ultimo.
-
-4.
-
-Gaddafi International Charity and
-Development
-Foundation
-
-5.
-
-Fondazione
-Waatassimou
-
-Sito web:
-http://www.laaico.com
-Società creata nel 1981
-76351 Janzour-Libia
-81370 Tripoli-Libia
-Tel.: 00 218 (21) 4890146
-– 4890586 – 4892613
-Fax: 00 218 (21) 4893800
-– 4891867
-E-mail: info@laaico.com
-Recapito
-dell’amministrazione: Hay
-Alandalus – Jian St. –
-Tripoli – PoBox: 1101 –
-Libia
-Tel.: (+218) 214778301 –
-Fax: (+218) 214778766;
-E-mail: info@gicdf.org
-Sede a Tripoli.
-
-6.
-
-Ufficio centrale
-della radio e della
-televisione libica
-(Libyan Jamahirya
-Broadcasting
-Corporation)
-
-Recapito:
-Tel.: 00 218 21 444 59 26;
-00 21 444 59 00;
-Fax: 00 218 21 340 21 07
-http://www.ljbc.net;
-E-mail: info@ljbc.net
-
-7.
-
-Corpo delle guardie
-rivoluzionarie
-National Commercial Bank
-
-Coinvolto nella repressione dei
-manifestanti.
-La National Commercial Bank è
-Orouba Street,
-una banca commerciale in Libia.
-Al-Bayda, Libia
-Essa è stata fondata nel 1970 e ha
-Tel.: +218 21-361-2429
-sede ad Al-Bayda, in Libia. Essa ha
-Fax: +218 21-446-705
-uffici a Tripoli e ad Al-Bayda e
-gestisce filiali in tutta la Libia.
-www.ncb.ly
-Questa banca è di proprietà dello
-Stato al 100 %.
-Gumhouria Bank Building, La Gumhouria Bank è una banca
-Omar Al Mukhtar Avenue, commerciale in Libia. Questa
-Giaddal Omer
-banca è di proprietà dello Stato al
-Al Moukhtar
-100 %. Essa è stata creata nel 2008
-dalla fusione delle banche Al
-P.O. Box 685
-Ummah Bank e Gumhouria Bank.
-Tarabulus,Tripoli, Libia
-Tel.: +218 21-333-4035
-+218 21-444-2541
-+218 21-444-2544
-+218 21-333-4031
-Fax: +218 21-444-2476
-+218 21-333-2505
-
-8.
-
-9.
-
-Gumhouria Bank
 
 Sotto il controllo del regime di
 Muammar GHEDDAFI e fonte
@@ -1229,12 +1196,30 @@ quest’ultimo.
 Istigazione pubblica all’odio e alla
 violenza mediante la partecipazione a campagne di disinformazione
 relative alla repressione dei manifestanti.
+Coinvolto nella repressione dei
+manifestanti.
+
+Orouba Street,
+Al-Bayda, Libia
+Tel.: +218 21-361-2429
+Fax: +218 21-446-705
+www.ncb.ly
+
+Banca commerciale libica,
+fondata nel 1970 e con sede a
+AlBayda, Libia. Ha sede a
+Tripoli e AlBayda, con filiali in
+tutta la Libia. Di proprietà dello
+Stato al 100 % e potenziale fonte
+di finanziamento del regime.
 
 15
 
 946.231.149.82
 
 Nome
+
+9.
 
 10.
 
@@ -1246,10 +1231,24 @@ Nome
 
 16
 
+Gumhouria Bank
+
 Commercio con l’estero
 
 Informazioni identificative
 
+Gumhouria Bank Building,
+Omar Al Mukhtar Avenue,
+Giaddal Omer
+Al Moukhtar
+P.O. Box 685
+Tarabulus,Tripoli, Libia
+Tel.: +218 21-333-4035
++218 21-444-2541
++218 21-444-2544
++218 21-333-4031
+Fax: +218 21-444-2476
++218 21-333-2505
 E-mail: info@gumhouriabank.com.ly
 Sito web:
 www.gumhouriabank.com.ly
@@ -1288,17 +1287,19 @@ Head Office:
 Azzawia / coast road
 P.O. Box Azzawia 16649
 Tel.: 2 – 625021-023 /
-3611222
-Fax: 3610818
-Telex:
-30460 / 30461 / 30462
 
 Motivi
 
-La Sahara Bank è una banca
-commerciale in Libia. Questa
-banca è di proprietà dello Stato
-all’81 %.
+Banca commerciale libica. Creata
+nel 2008 dalla fusione delle
+banche Al Ummah e Gumhouria.
+Di proprietà dello Stato al 100 %
+e potenziale fonte di finanziamento del regime.
+
+Banca commerciale libica. Di
+proprietà dello Stato all’81 % e
+potenziale fonte di finanziamento
+del regime.
 
 Sotto il controllo di Muammar
 GHEDDAFI e fonte potenziale di
@@ -1321,10 +1322,21 @@ Nome
 
 15. Waha Oil Company
 
+16. Libyan Agricultu-
+
+ral Bank (alias
+Agricultural Bank;
+alias Al Masraf Al
+Zirae Agricultural
+Bank; alias Al
+Masraf Al Zirae)
+
 Informazioni identificative
 
-Motivi
-
+3611222
+Fax: 3610818
+Telex:
+30460 / 30461 / 30462
 Sirte Oil Company
 Building
 Marsa Al Brega Area
@@ -1337,9 +1349,10 @@ Fax: +218 21-361-0604
 +218 21-360-5118
 E-mail: info@soc.com.ly
 Sito web: www.soc.com.ly
-Waha Oil Company Office
-Location: Off Airport
-Road Tripoli Tarabulus
+Waha Oil Company
+Office Location: Off
+Airport Road Tripoli
+Tarabulus
 Libia
 Recapito postale: P.O. Box
 395 Tripoli, Libia
@@ -1347,6 +1360,8 @@ Tel.: +218 21-3331116
 Fax: +218 21-3337169
 Telex: 21058
 
+Motivi
+
 Sotto il controllo di Muammar
 GHEDDAFI e fonte potenziale di
 finanziamento del suo regime.
@@ -1354,12 +1369,372 @@ finanziamento del suo regime.
 Sotto il controllo di Muammar
 GHEDDAFI e fonte potenziale di
 finanziamento del suo regime.
+
+El Ghayran Area, Ganzor Controllata libica della Central
+Bank of Libya
+El Sharqya, P.O. Box
+1100, Tripoli, Libia; Al
+Jumhouria Street, East
+Junzour, Al Gheran,
+Tripoli, Libia
+Email: agbank@agribankly.org;
+SWIFT/BIC
+AGRULYLT (Libia);
+Tel.: (218)214870586;
+Tel.: (218) 214870714;
+Tel.: (218) 214870745;
+Tel.: (218) 213338366;
+Tel.: (218) 213331533;
+Tel.: (218) 213333541;
+Tel.: (218) 213333544;
+Tel.: (218) 213333543;
+Tel.: (218) 213333542;
+Fax (218) 214870747;
+Fax: (218) 214870767;
+Fax: (218) 214870777;
+Fax: (218) 213330927;
+Fax: (218) 213333545
 
 17
 
 946.231.149.82
 
+Nome
+
 Commercio con l’estero
+
+Informazioni identificative
+
+17. Tamoil Africa
+
+Holdings Limited
+(alias Oil Libya
+Holding
+Company)
+18. Al-Inma Holding
+Co. for Services
+Investments
+19. Al-Inma Holding
+Co. For Industrial
+Investments
+20. Al-Inma Holding
+Company for
+Tourism Investmen
+
+Controllata libica della Lybian
+Africa Investment Portfolio
+
+Controllata libica dell’Economic
+& Social Development Fund
+Controllata libica dell’Economic
+& Social Development Fund
+Hasan al-Mashay Street
+(off al-Zawiyah Street)
+Tel.: (218) 213345187
+Fax: +218.21.334.5188
+e-mail: info@ethic.ly
+
+21. Libyan Holding
+
+Company for
+Development and
+Investment
+22. Al-Inma Holding
+Co. for Construction and Real
+Estate Developments
+23. First Gulf Libyan
+Bank
+
+18
+
+Controllata libica dell’Economic
+& Social Development Fund
+
+Controllata libica dell’Economic
+& Social Development Fund
+Controllata libica dell’Economic
+& Social Development Fund
+
+The 7th of November
+Street, P.O. Box 81200,
+Tripoli, Libia
+SWIFT/ BIC
+FGLBLYLT (Libia)
+Tel.: (218) 213622262;
+Fax: (218) 213622205
+
+24. LAP Green Ne-
+
+tworks (alias LAP
+Green Holding
+Company)
+25. National Oil Wells
+and Drilling and
+Workover
+Company (alias
+National Oil Wells
+Chemical and
+Drilling and
+Workover Equipment Co.; alias
+National Oil Wells
+Drilling And
+Workover Equipment Co.)
+
+Motivi
+
+Controllata libica dell’Economic
+& Social Development Fund
+
+Controllata libica della Libyan
+Africa Investment Portfolio
+National Oil Wells
+Drilling and Workover
+Company Building,
+Omar Al Mokhtar Street,
+P.O. Box 1106, Tarabulus,Tripoli, Libia
+Tel.: (218) 213332411;
+Tel.: (218) 213368741;
+Tel.: (218) 213368742
+Fax: (218) 214446743
+Email: info@nwd-ly.com
+Sito web: www.nwdly.com
+
+Controllata libica della National
+Oil Corporation (NOC). Società
+creata nel 2010 dalla fusione
+della National Drilling Co. e
+National Company for Oil Wells
+Services.
+
+946.231.149.82
+
+Provvedimenti nei confronti della Libia
+
+Nome
+
+Informazioni identificative
+
+Airport Road, Ben
+Ghasir 6.7 KM, Tripoli,
+Libia
+Tel.: (218) 215634670/4
+Fax: (218) 215634676
+Email: nageco@nageco.com
+Sito web:
+www.nageco.com
+National Oil Fields Airport Road Km 3,
+and Terminals
+Tripoli, Libia
+Catering Company
+Mabruk Oil Opera- Dat El-Emad 2, Ground
+tions
+Floor, PO Box 91171,
+Tripoli
+Zuietina Oil
+Zueitina Oil Building,
+Company (alias
+Sidi Issa Street, Al Dahra
+ZOC; alias Zueiti- Area, P.O. Box 2134,
+na)
+Tripoli, Libia
+Harouge Oil
+Al Magharba Street, P.O.
+Operations (alias
+Box 690, Tripoli, Libia
+Harouge; alias
+Veba Oil Libya
+GMBH)
+Jawaby Property
+Cutlers Farmhouse,
+Investment LimiMarlow Road, Lane End,
+ted
+High Wycombe, Buckinghamshire, UK
+Per informazioni: Reg. n.
+01612618 (UK)
+Tekxel Limited
+One Wood Street, Londra, UK
+Per informazioni: Reg. n.
+02439691
+Sabtina Ltd
+530-532 Elder Gate,
+Elder House, Milton
+Keynes, UK
+Per informazioni: Reg. n.
+01794877 (UK)
+Dalia Advisory
+11 Upper Brook Street,
+Limited (LIA sub) London, UK
+Per informazioni: Reg. n.
+06962288 (UK)
+Ashton Global
+Woodbourne Hall, PO
+Investments
+Box 3162, Road Town,
+Limited
+Tortola, Isole Vergini
+britanniche
+Per informazioni: Reg. n.
+1510484 (BVI)
+
+Motivi
+
+26. North African
+
+Controllata libica della National
+Oil Corporation. Nel 2008 la
+NOC ha acquisito la proprietà al
+100 % della NAGECO.
+
+27.
+
+Controllata libica della National
+Oil Corporation
+
+Geophysical
+Exploration
+Company (alias
+NAGECO; alias
+North African
+Geophysical
+Exploration)
+
+28.
+29.
+
+30.
+
+31.
+
+32.
+
+33.
+
+34.
+
+35.
+
+Joint Venture tra la Total e la
+National Oil Corporation
+Joint Venture tra l’Occidental e
+la National Oil Corporation
+Joint Venture tra la Petro Canada
+e la National Oil Corporation
+
+Controllata, registrata nel Regno
+Unito, della National Oil Corporation
+
+Controllata, registrata nel Regno
+Unito, della National Oil Corporation
+Controllata, registrata nel Regno
+Unito, della Libyan Investment
+Authority.
+
+Controllata, registrata nel Regno
+Unito, della Libyan Investment
+Authority.
+Controllata, registrata nelle Isole
+Vergini britanniche, della Libyan
+Investment Authority.
+
+19
+
+946.231.149.82
+
+Nome
+
+36. Capitana Seas
+
+Limited
+
+37. Kinloss Property
+
+Limited
+
+38. Baroque Inve-
+
+stments Limited
+
+39. Mediterranean Oil
+
+Services Company
+(alias Mediterranean Sea Oil
+Services
+Company)
+40. Mediterranean Oil
+Services GMBH
+(alias MED OIL
+OFFICE
+DUESSELDORF,
+alias MEDOIL)
+41. Libyan Arab
+Airlines
+
+20
+
+Commercio con l’estero
+
+Informazioni identificative
+
+Motivi
+
+c/o Trident Trust
+Company (BVI) Ltd,
+Trident Chambers, PO
+Box 146, Road Town,
+Tortola, Isole Vergini
+britanniche
+Per informazioni: Reg.
+n.: 1526359 (BVI)
+Woodbourne Hall, PO
+Box 3162, Road Town,
+Tortola, Isole Vergini
+britanniche
+Per informazioni: Reg. n.
+1534407 (BVI)
+c/o ILS Fiduciaries
+(IOM) Ltd, I piano,
+Millennium House,
+Victoria Road, Douglas,
+Isola di Man
+Per informazioni: Reg. n.
+59058C (IOM)
+Bashir El Saadawy
+Street, P.O. Box 2655,
+Tripoli, Libia.
+
+Entità, registrata nelle Isole
+Vergini britanniche, di proprietà
+di Saadi Gheddafi.
+
+Controllata, registrata nelle Isole
+Vergini britanniche, della Libyan
+Investment Authority.
+
+Controllata, registrata nell’Isola
+di Man, della Libyan Investment
+Authority.
+
+Di proprietà o sotto il controllo
+della National Oil Company.
+
+Werdener Strasse 8
+Di proprietà o sotto il controllo
+Duesseldorf, Renania
+della National Oil Company.
+settentrionale – Vestfalia,
+40227 Germania
+Di proprietà del governo libico al
+P.O.Box 2555, Haiti
+100 %.
+street Tripoli, Libia
+Tel. (sede centrale):+ 218
+(21) 602 093
+Fax (sede centrale): +
+218 (22) 30970
+
+946.231.149.82
+
+Provvedimenti nei confronti della Libia
 
 Allegato 4
 (art. 4)
@@ -1478,9 +1853,6 @@ essere stato coinvolto
 nell’approvvigionamento di armi.
 Figlia di Muammar GHEDDAFI.
 Associazione stretta con il regime.
-
-18
-
 Figlio di Muammar GHEDDAFI.
 Associazione stretta con il regime.
 
@@ -1489,9 +1861,9 @@ Associazione stretta con il regime.
 Comando di unità militari coinvolte
 nella repressione delle manifestazioni.
 
-946.231.149.82
+21
 
-Provvedimenti nei confronti della Libia
+946.231.149.82
 
 Nome (ed eventuali
 pseudonimi)
@@ -1503,6 +1875,8 @@ Muammar
 Muammar
 Mohammed Abu
 Minyar
+
+Commercio con l’estero
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
@@ -1557,6 +1931,8 @@ Salih Quren
 18. AL KUNI, Amid
 Husain
 
+22
+
 Anno di nascita: 1949
 Luogo di nascita: Sudan
 
@@ -1598,13 +1974,11 @@ Colonnello
 Governatore di Ghat (Libia meridionale). Direttamente coinvolto
 nel reclutamento di mercenari.
 
-19
-
 946.231.149.82
 
-Commercio con l’estero
+Provvedimenti nei confronti della Libia
 
-Allegato 5
+Allegato 58
 (art. 4)
 
 Persone fisiche interessate dai provvedimenti di cui all’articolo 4
@@ -1633,6 +2007,8 @@ Al-Barrani
 ASHKAL, Omar
 
 5.
+
+8
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
@@ -1675,17 +2051,6 @@ Luogo di nascita: Traghen
 Anno di nascita: 1946
 Luogo di nascita: Genzur
 
-10. FARKASH,
-Mohammed
-Boucharaya
-
-20
-
-Data di nascita: 1° luglio
-1949
-Luogo di nascita:
-Al Bayda
-
 Funzione o motivi
 
 Colonnello
@@ -1697,7 +2062,7 @@ Membro di spicco del Comitato
 rivoluzionario. Stretto collaboratore di Muammar GHEDDAFI.
 Vicecapo dell’Organizzazione per
 la sicurezza esterna. Membro di
-spicco del regime. Genero di
+spicco del regime. Cognato di
 Muammar GHEDDAFI.
 Vicedirettore, Intelligence militare.
 Membro di alto livello del regime.
@@ -1720,56 +2085,44 @@ Associazione stretta con il regime.
 Generale. Direttore dell’Ufficio per
 la sicurezza interna. Associazione
 stretta con il regime.
-Direttore dell’intelligence
-nell’Ufficio per la sicurezza
-esterna. Associazione stretta con il
-regime.
+
+Nuovo testo giusta il n. I dell'O del DFE del 9 mag. 2011, in vigore dal 12 mag. 2011
+(RU 2011 1909).
+
+23
 
 946.231.149.82
-
-Provvedimenti nei confronti della Libia
 
 Nome (ed eventuali
 pseudonimi)
 
+Commercio con l’estero
+
 Informazioni sull’identità
 (data e luogo di nascita, numero
 di passaporto/carta d’identità, …)
+
+Funzione o motivi
+
+10. FARKASH,
+Mohammed
+Boucharaya
+
+Data di nascita: 1° luglio
+1949
+Luogo di nascita:
+Al Bayda
+
+Direttore dell’intelligence
+nell’Ufficio per la sicurezza
+esterna. Associazione stretta con il
+regime.
 
 11. EL-KASSIM
 ZOUAI, Mohamed
 Abou
 12. AL-MAHMOUDI,
 Baghdadi
-13. HIJAZI, Mohamad
-Mahmoud
-14. ZLITNI,
-Abdelhaziz
-
-Anno di nascita: 1935
-
-15. HOUEJ, Mohamad
-Ali
-
-Anno di nascita: 1949
-Luogo di nascita:
-Al-Azizia (vicino a
-Tripoli)
-
-16. AL-GAOUD,
-Abdelmajid
-17. AL-CHARIF,
-Ibrahim Zarroug
-18. FAKHIRI, Abdelkebir Mohamad
-
-19. ZIDANE,
-Mohamad Ali
-20. KOUSSA, Moussa
-Mohamad
-21. MANSOUR,
-Abdallah
-
-Funzione o motivi
 
 Segretario generale del Congresso
 generale del popolo. Coinvolto
@@ -1781,15 +2134,21 @@ Ministro della sanità e
 dell’ambiente del governo del
 colonnello GHEDDAFI; coinvolto
 nella repressione dei manifestanti.
+Anno di nascita: 1935
 Ministro della programmazione e
 delle finanze del governo del
 colonnello GHEDDAFI; coinvolto
 nella repressione dei manifestanti.
+Anno di nascita: 1949
 Ministro dell’industria,
 dell’economia e del commercio del
+Luogo di nascita:
 governo del colonnello
+Al-Azizia (vicino a
 GHEDDAFI; coinvolto nella
+Tripoli)
 repressione dei manifestanti.
+Anno di nascita: 1943
 Ministro dell’agricoltura e delle
 risorse animali e marittime del
 governo del colonnello
@@ -1798,30 +2157,51 @@ Ministro degli affari sociali del
 governo del colonnello
 GHEDDAFI; coinvolto nella
 repressione dei manifestanti.
-Ministro dell’istruzione,
+Data di nascita: 4.5.1963 Ministro dell’istruzione,
 dell’insegnamento superiore e della
-ricerca del governo del colonnello
+N. di passaporto:
+B/014965 (scadenza: fine ricerca del governo del colonnello
 GHEDDAFI; coinvolto nella
+2013)
 repressione dei manifestanti.
+Anno di nascita: 1958
 Ministro dei trasporti del governo
 del colonnello GHEDDAFI;
+N. di passaporto:
 coinvolto nella repressione dei
+B/0105075 (scadenza:
 manifestanti.
-Ministro degli affari esteri del
-governo del colonnello
-GHEDDAFI; coinvolto nella
-repressione dei manifestanti.
+fine 2013)
+
+13. HIJAZI, Mohamad
+Mahmoud
+14. ZLITNI,
+Abdelhaziz
+15. HOUEJ, Mohamad
+Ali
+
+16. AL-GAOUD,
+Abdelmajid
+17. AL-CHARIF,
+Ibrahim Zarroug
+18. FAKHIRI, Abdelkebir Mohamad
+
+19. ZIDANE,
+Mohamad Ali
+
+20. MANSOUR,
+Abdallah
+
+24
+
+Data di nascita: 8.7.1954
+N. di passaporto:
+B/014924 (scadenza: fine
+2013)
+
 Stretto collaboratore del colonnello
 GHEDDAFI, ruolo di primo piano
 nei servizi di sicurezza ed ex
 direttore della Radio-Televisione;
 coinvolto nella repressione dei
 manifestanti.
-
-21
-
-946.231.149.82
-
-22
-
-Commercio con l’estero

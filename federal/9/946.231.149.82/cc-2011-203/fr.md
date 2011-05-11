@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2011-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110331/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110331-fr-pdf-a.pdf"
+version: "2011-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110512/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110512-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordonnance
 instituant des mesures à l’encontre de la Libye
-du 30 mars 2011 (Etat le 31 mars 2011)
+du 30 mars 2011 (Etat le 12 mai 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -792,7 +792,7 @@ régime.
 
 Commerce extérieur
 
-Annexe 3
+Annexe 37
 (art. 2, al. 1)
 
 Personnes physiques, entreprises et entités soumises
@@ -850,6 +850,8 @@ Année de naissance: 1946
 Lieu de naissance: Houn
 (Libye)
 
+7
+
 12
 
 Année de naissance: 1952
@@ -891,6 +893,9 @@ KADHAFI. Responsable de
 la sécurité du régime. A, par
 le passé, orchestré la violence contre les dissidents.
 
+Nouvelle teneur selon le ch. I de l’O du DFE du 9 mai 2011, en vigueur depuis le
+12 mai 2011 (RO 2011 1909).
+
 946.231.149.82
 
 Mesures à l’encontre de la Libye
@@ -907,7 +912,7 @@ QADHAF AL-DAM,
 Ahmed Mohammed
 
 Année de naissance: 1952
-Lieu de naissance: Égypte
+Lieu de naissance: Egypte
 
 9.
 
@@ -954,6 +959,11 @@ No. de passeport:
 P1362998, valable du
 6 novembre 2006 jusqu’au
 5 novembre 2016
+
+15.
+
+EL-KASSIM ZOUAI,
+Mohamed Abou
 
 Fonction resp. motifs
 
@@ -1003,10 +1013,11 @@ général de l’«Autorité
 libyenne d’investissement»,
 membre du Comité des
 opérateurs de la Compagnie
-nationale du pétrole, directeur du groupe pétrolier
-«Tamoil», et vice-président
-de la banque «First Energy
-Bank» à Bahrein.
+nationale du pétrole et viceprésident de la banque «First
+Energy Bank» à Bahrein.
+Secrétaire général du
+Congrès général du peuple;
+implication dans la répression contre les manifestants
 
 13
 
@@ -1019,11 +1030,6 @@ Nom (et alias éventuels)
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport /carte d’identité)
-
-15.
-
-EL-KASSIM ZOUAI,
-Mohamed Abou
 
 16.
 
@@ -1063,9 +1069,10 @@ Mohamad
 ZIDANE, Mohamad
 Ali
 
-Secrétaire général du
-Congrès général du peuple;
-implication dans la répression contre les manifestants
+24.
+
+MANSOUR, Abdallah
+
 Premier ministre du gouvernement du colonel
 KADHAFI; implication dans
 la répression contre les
@@ -1088,7 +1095,7 @@ Al-AZIZIA (près de Tripoli) du gouvernement du colonel
 KADHAFI; implication dans
 la répression contre les
 manifestants.
-Ministre de l’agriculture et
+Année de naissance: 1943 Ministre de l’agriculture et
 des ressources animales et
 maritimes du gouvernement
 du colonel KADHAFI.
@@ -1098,16 +1105,35 @@ KADHAFI; implication dans
 la répression contre les
 manifestants.
 Ministre de l’éducation, de
+Date de naissance: 4 mai
 l’enseignement supérieur et
-de la recherche du gouvernement du colonel
+1963
+de la recherche du gouverNuméro de passeport:
+nement du colonel
+B/014965 (expire fin
 KADHAFI; implication dans
+2013)
 la répression contre les
 manifestants.
-Ministre des transports du
+Année de naissance: 1958 Ministre des transports du
 gouvernement du colonel
+Numéro de passeport:
 KADHAFI; implication dans
+B/0105075 (expire fin
 la répression contre les
+2013)
 manifestants.
+Proche collaborateur du
+Date de naissance:
+colonel KADHAFI, rôle de
+8.7.1954
+premier plan dans les serviNuméro de passeport:
+ces de sécurité et ancien
+B/014924 (expire fin
+directeur de la Radio2013)
+Télévision; implication dans
+la répression contre les
+manifestants
 
 14
 
@@ -1119,14 +1145,15 @@ Mesures à l’encontre de la Libye
 
 Nom (et alias éventuels)
 
-24.
-
-KOUSSA, Moussa
-Mohamad
-
 25.
 
-MANSOUR, Abdallah
+KADHAFI, Quren
+Salih Quren
+
+26.
+
+AL KUNI, Amid
+Husain
 
 Informations d’identification
 (date et lieu de naissance, numéro
@@ -1134,15 +1161,16 @@ de passeport /carte d’identité)
 
 Fonction resp. motifs
 
-Ministre des affaires étrangères du gouvernement du
-colonel KADHAFI; implication dans la répression contre
-les manifestants.
-Proche collaborateur du
-colonel KADHAFI, rôle de
-premier plan dans les services de sécurité et ancien
-directeur de la RadioTélévision; implication dans
-la répression contre les
-manifestants
+Ambassadeur libyen au
+Tchad. A quitté le Tchad
+pour Sabha. Directement
+impliqué dans le recrutement
+et la coordination des mercenaires pour le régime.
+Colonel
+Gouverneur de Ghat (sud de
+la Libye). Directement
+impliqué dans le recrutement
+de mercenaires
 
 B. Entreprises et entités
 Nom
@@ -1175,6 +1203,12 @@ Libyan Arab African
 Investment Company –
 LAAICO
 
+4.
+
+Fondation KADHAFI
+pour les associations
+caritatives et le développement
+
 Tajora, Tripoli, Libye
 établi par le décret 60/2006
 du Comité général du
@@ -1198,6 +1232,16 @@ Tél. 00 218 (21) 4890146 –
 Fax 00 218 (21) 4893800 –
 4891867
 Courriel: info@laaico.com
+Coordonnées de l’administration: Hay Alandalus –
+Jian St. – Tripoli – P.O.
+Box: 1101 – LIBYE
+Tél. (+218) 214778301 –
+Fax (+218) 214778766;
+Courriel: info@gicdf.org
+
+Sous le contrôle du régime
+de Mouammar KADHAFI et
+source potentielle de financement pour ce dernier.
 
 Sous le contrôle du régime
 de Mouammar KADHAFI et
@@ -1219,28 +1263,10 @@ Informations d’identification
 
 Motifs
 
-4.
-
-Fondation KADHAFI
-pour les associations
-caritatives et le développement
-
-Sous le contrôle du régime
-de Mouammar KADHAFI et
-source potentielle de financement pour ce dernier.
-
 5.
 
 Fondation Waatassimou
 
-Coordonnées de
-l’administration: Hay
-Alandalus – Jian St. –
-Tripoli – P.O. Box: 1101 –
-LIBYE
-Tél. (+218) 214778301 –
-Fax (+218) 214778766;
-Courriel: info@gicdf.org
 Basée à Tripoli.
 
 6.
@@ -1248,6 +1274,21 @@ Basée à Tripoli.
 Office général de la
 radio et de la télévision
 libyenne
+
+Coordonnées:
+Tél. 00 218 21 444 59 26;
+00 21 444 59 00;
+Fax 00 218 21 340 21 07
+http://www.ljbc.net;
+Courriel: info@ljbc.net
+
+Sous le contrôle du régime
+de Mouammar KADHAFI et
+source potentielle de financement pour ce dernier.
+Incitation publique à la haine
+et à la violence par la participation à des campagnes de
+désinformation concernant la
+répression contre les manifestants.
 
 7.
 
@@ -1260,16 +1301,13 @@ Bank
 
 9.
 
-16
-
 Gumhouria Bank
 
-Coordonnées:
-Tél. 00 218 21 444 59 26;
-00 21 444 59 00;
-Fax 00 218 21 340 21 07
-http://www.ljbc.net;
-Courriel: info@ljbc.net
+10.
+
+Sahara Bank
+
+16
 
 Orouba Street,
 Al Bayda, Libye
@@ -1290,14 +1328,17 @@ Fax +218 21-444-2476
 +218 21-333-2505
 Courriel: info@gumhouriabank.com.ly
 http://www.gumhouriabank.com.ly
+Sahara Bank Building
+First of September Street
+P.O. Box 270
+Tarabulus, Tripoli, Libye
+Tél. +218 21-379-0022
+Fax +218 21-333-7922
+Courriel:
+info @sahara-bank.com.ly
+http://www.saharabank.
+com.ly
 
-Sous le contrôle du régime
-de Mouammar KADHAFI et
-source potentielle de financement pour ce dernier.
-Incitation publique à la haine
-et à la violence par la participation à des campagnes de
-désinformation concernant la
-répression contre les manifestants.
 Implication dans la répression contre les manifestants.
 La National Commercial
 Bank est une banque commerciale en Libye. Elle a été
@@ -1305,17 +1346,23 @@ fondée en 1970 et est basée à
 Al-Baïda, en Libye. Elle est
 implantée à Tripoli et à
 Al-Baïda et possède des
-succursales en Libye. Détenue par l’État à 100 % et
+succursales en Libye. Détenue par l’Etat à 100 % et
 source potentielle de financement pour le régime.
 La Gumhouria Bank est une
 banque commerciale en
 Libye. Elle est détenue par
-l’État à 100 %. Elle a été
+l’Etat à 100 %. Elle a été
 créée en 2008 à la suite de la
 fusion des banques Al
 Ummah et Gumhouria Bank.
-Détenue par l’État à 100 % et
+Détenue par l’Etat à 100 % et
 source potentielle de financement pour le régime.
+
+La Sahara Bank est une
+banque commerciale en
+Libye. Détenue par l’Etat à
+81 % et source potentielle de
+financement pour le régime.
 
 946.231.149.82
 
@@ -1327,20 +1374,14 @@ Informations d’identification
 
 Motifs
 
-10.
-
-Sahara Bank
-
-La Sahara Bank est une
-banque commerciale en
-Libye. Détenue par l’État à
-81 % et source potentielle de
-financement pour le régime.
-
 11.
 
 Azzawia (Azawiya)
 Refining
+
+Sous le contrôle du régime
+de Mouammar KADHAFI et
+source potentielle de financement pour ce dernier.
 
 12.
 
@@ -1356,16 +1397,10 @@ Brega
 
 Sirte Oil Company
 
-Sahara Bank Building
-First of September Street
-P.O. Box 270
-Tarabulus, Tripoli, Libye
-Tél. +218 21-379-0022
-Fax +218 21-333-7922
-Courriel:
-info @sahara-bank.com.ly
-http://www.saharabank.
-com.ly
+15.
+
+Waha Oil Company
+
 P.O. Box 6451
 Tripoli, Libye
 Tél. +218 023 7976 26778
@@ -1398,10 +1433,18 @@ Fax +218 21-361-0604
 +218 21-360-5118
 Courriel: info@soc.com.ly
 http://www.soc.com.ly
+Waha Oil Company
+Office Location: Off Airport
+Road Tripoli, Tarabulus,
+Libye Adresse postale: P.O.
+Box 395 Tripoli, Libye
+Tél. +218 21-3331116
+Fax +218 21
 
 Sous le contrôle du régime
 de Mouammar KADHAFI et
 source potentielle de financement pour ce dernier.
+
 Sous le contrôle du régime
 de Mouammar KADHAFI et
 source potentielle de financement pour ce dernier.
@@ -1418,10 +1461,6 @@ source potentielle de financement pour ce dernier.
 
 946.231.149.82
 
-15.
-
-18
-
 Commerce extérieur
 
 Nom
@@ -1430,23 +1469,408 @@ Informations d’identification
 
 Motifs
 
-Waha Oil Company
+16.
 
-Waha Oil Company Office
-Location: Off Airport Road
-Tripoli, Tarabulus, Libye
-Adresse postale: P.O. Box
-395 Tripoli, Libye
-Tél. +218 21-3331116
-Fax +218 21
+Libyan Agricultural
+Bank (également
+connue sous le nom
+de Agricultural Bank;
+également connue
+sous le nom de Al
+Masraf Al Zirae
+Agricultural Bank;
+également connue
+sous le nom de Al
+Masraf Al Zirae)
 
-Sous le contrôle du régime
-de Mouammar KADHAFI et
-source potentielle de financement pour ce dernier.
+El Ghayran Area, Ganzor
+El Sharqya, P.O. Box
+1100, Tripoli, Libye; Al
+Jumhouria Street, East
+Junzour, Al Gheran,
+Tripoli, Libye
+Courriel: agbank@ agribankly.org
+SWIFT/BIC AGRULYLT
+(Libya)
+Tél. (218)214870586; Tél.
+(218) 214870714; Tél.
+(218) 214870745; Tél.
+(218) 213338366; Tél.
+(218) 213331533; Tél.
+(218) 213333541; Tél.
+(218) 213333544; Tél.
+(218) 213333543; Tél.
+(218) 213333542; Fax
+(218) 214870747; Fax
+(218) 214870767; Fax
+(218) 214870777; Fax
+(218) 213330927; Fax
+(218) 213333545
+
+Filiale libyenne de la
+Banque centrale de Libye
+
+17.
+
+Tamoil Africa Holdings Limited (également connue sous le
+nom de Oil Libya
+Holding Company)
+Al-Inma Holding Co.
+for Services Investments
+Al-Inma Holding Co.
+For Industrial Investments
+Al-Inma Holding
+Hasan al-Mashay Street (à
+Company for Tourism proximité de al-Zawiyah
+Investment
+Street)
+Tél. (218) 213345187
+Fax +218.21.334.5188
+Courriel: info@ethic.ly
+Libyan Holding
+Company for Development and Investment
+Al-Inma Holding Co.
+for Construction and
+Real Estate Developments
+
+18.
+19.
+20.
+
+21.
+
+22.
+
+18
+
+Filiale libyenne du Libyan
+Africa Investment Portfolio
+
+Filiale libyenne du Fonds
+de développement économique et social
+Filiale libyenne du Fonds
+de développement économique et social
+Filiale libyenne du Fonds
+de développement économique et social
+
+Filiale libyenne du Fonds
+de développement économique et social
+Filiale libyenne du Fonds
+de développement économique et social
 
 946.231.149.82
 
 Mesures à l’encontre de la Libye
+
+Nom
+
+Informations d’identification
+
+Motifs
+
+23.
+
+First Gulf Libyan
+Bank
+
+The 7th of November
+Street, P.O. Box 81200,
+Tripoli, Libye
+SWIFT/BIC FGLBLYLT
+(Libya)
+Tél. (218) 213622262
+Fax (218) 213622205
+
+Filiale libyenne du Fonds
+de développement économique et social
+
+24.
+
+LAP Green Networks
+(également connue
+sous le nom de LAP
+Green Holding Company)
+National Oil Wells
+and Drilling and
+Workover Company
+(également connue
+sous le nom de National Oil Wells Chemical and Drilling and
+Workover Equipment
+Co.; également
+connue sous le nom
+de National Oil Wells
+Drilling And Workover Equipment Co.)
+
+25.
+
+26.
+
+27.
+28.
+29.
+
+National Oil Wells Drilling and Workover Company Building, Omar Al
+Mokhtar Street, P.O. Box
+1106, Tarabulus,Tripoli,
+Libye
+Tél. (218) 213332411;
+Tél. (218) 213368741;
+Tél. (218) 213368742
+Fax (218) 214446743
+Courriel: info@nwdly.com
+Site web: www.nwdly.com
+North African GeoAirport Road, Ben Ghasir
+physical Exploration
+6.7 KM, Tripoli, Libye
+Company (également Tél. (218) 215634670/4
+connue sous le nom
+de NAGECO; égale- Fax (218) 215634676
+ment connue sous le
+Courriel: nagenom de North African co@nageco.com
+Geophysical Explora- Site web:
+tion)
+www.nageco.com
+National Oil Fields
+Airport Road Km 3,
+and Terminals CateTripoli, Libye
+ring Company
+Mabruk Oil OperaDat El-Emad 2, Ground
+tions
+Floor, PO Box 91171,
+Tripoli.
+Zuietina Oil Compa- Zueitina Oil Building, Sidi
+ny (également connue Issa Street, Al Dahra Area,
+sous le nom de ZOC; P.O. Box 2134, Tripoli,
+également connue
+Libye
+sous le nom de Zueitina)
+
+Filiale libyenne du Libyan
+Africa Investment Portfolio
+
+Filiale libyenne de la
+National Oil Corporation
+(NOC). Cette société est
+née en 2010 de la fusion
+entre la National Drilling
+Co. et la National Company for Oil Wells Services.
+
+Filiale libyenne de la
+National Oil Corporation.
+En 2008, NOC a acquis
+100 % du capital de
+NAGECO
+
+Filiale libyenne de la
+National Oil Corporation
+Coentreprise entre Total et
+la National Oil Corporation
+Coentreprise entre Occidental et la National Oil
+Corporation
+
+19
+
+946.231.149.82
+
+30.
+
+31.
+
+Nom
+
+Informations d’identification
+
+Motifs
+
+Harouge Oil Operations (également
+connue sous le nom
+de Harouge; également connue sous le
+nom de Veba Oil
+Libya GMBH
+Jawaby Property
+Investment Limited
+
+Al Magharba Street, P.O.
+Box 690, Tripoli, Libye
+
+Coentreprise entre Petro
+Canada et la National Oil
+Corporation
+
+Cutlers Farmhouse, Marlow Road, Lane End, High
+Wycombe, Buckinghamshire, UK
+Autres informations: Reg
+no 01612618 (UK)
+One Wood Street, London,
+UK
+Autres informations: Reg
+no 02439691
+530-532 Elder Gate, Elder
+House, Milton Keynes,
+UK
+Autres informations: Reg
+no 01794877 (UK)
+11 Upper Brook Street,
+London, UK
+Autres informations: Reg
+no 06962288 (UK)
+Woodbourne Hall, PO
+Box 3162, Road Town,
+Tortola, British Virgin
+Islands
+Autres informations: Reg
+no 1510484 (BVI)
+c/o Trident Trust Company (BVI) Ltd, Trident
+Chambers, PO Box 146,
+Road Town, Tortola,
+British Virgin Islands
+Autres informations: Reg
+no 1526359 (BVI)
+Woodbourne Hall, PO
+Box 3162, Road Town,
+Tortola, British Virgin
+Islands
+Autres informations: Reg
+no 1534407 (BVI)
+
+Filiale de droit britannique
+de la National Oil Corporation
+
+32.
+
+Tekxel Limited
+
+33.
+
+Sabtina Ltd
+
+34.
+
+Dalia Advisory
+Limited (filiale de la
+LIA)
+
+35.
+
+Ashton Global Investments Limited
+(BVI)
+
+36.
+
+Capitana Seas Limited (BVI)
+
+37.
+
+Kinloss Property
+Limited (BVI)
+
+20
+
+Commerce extérieur
+
+Filiale de droit britannique
+de la National Oil Corporation
+Filiale de droit britannique
+de la Libyan Investment
+Authority (LIA – Autorité
+libyenne d’investissement).
+Filiale de droit britannique
+de la Libyan Investment
+Authority (Autorité libyenne d’investissement).
+Filiale de droit britannique
+de la Libyan Investment
+Authority
+(Autorité libyenne
+d’investissement).
+Entité de droit britannique
+appartenant à
+Saadi Kadhafi
+
+Filiale de droit britannique
+de la Libyan Investment
+Authority
+(Autorité libyenne
+d’investissement).
+
+946.231.149.82
+
+Mesures à l’encontre de la Libye
+
+Nom
+
+Informations d’identification
+
+Motifs
+
+38.
+
+Baroque Investments
+Limited (IOM)
+
+Filiale de droit britannique
+de la Libyan Investment
+Authority
+(Autorité libyenne
+d’investissement).
+
+39.
+
+Mediterranean Oil
+Services Company
+(également connue
+sous le nom de Mediterranean Sea Oil
+Services Company)
+Mediterranean Oil
+Services GMBH
+(également connue
+sous le nom de MED
+OIL OFFICE
+DUESSELDORF,
+également connue
+sous le nom de
+MEDOIL)
+Libyan Arab Airlines
+
+c/o ILS Fiduciaries (IOM)
+Ltd, First Floor, Millennium House, Victoria
+Road, Douglas, Isle of
+Man
+Autres informations: Reg
+no 59058C (IOM)
+Bashir El Saadawy Street,
+P.O. Box 2655, Tripoli,
+Libye.
+
+Werdener Strasse 8,
+Duesseldorf, Nordhein –
+Westfalen, 40227 Allemagne
+
+Propriété de la National Oil
+Company ou contrôlée par
+celle-ci.
+
+P.O.Box 2555, Haiti street
+Tripoli, Libye
+Tél. du siège: + 218 (21)
+602 093
+Fax du siège: + 218 (22)
+30970
+
+Détenue à 100 % par l’Etat
+libyen.
+
+40.
+
+41.
+
+Propriété de la NOC ou
+contrôlée par celle-ci.
+
+21
+
+946.231.149.82
+
+Commerce extérieur
 
 Annexe 4
 (art. 4)
@@ -1557,11 +1981,11 @@ Fille de Mouammar
 KADHAFI. Association
 étroite avec le régime.
 
-19
+22
 
 946.231.149.82
 
-Commerce extérieur
+Mesures à l’encontre de la Libye
 
 Nom (et alias éventuels)
 
@@ -1647,8 +2071,6 @@ B014995
 Lieu de naissance: Tripoli
 (Libye)
 
-20
-
 Année de naissance: 1970
 Lieu de naissance: Tripoli
 (Libye)
@@ -1693,9 +2115,11 @@ Déclarations publiques
 incendiaires incitant à la
 violence envers les manifestants.
 
+23
+
 946.231.149.82
 
-Mesures à l’encontre de la Libye
+Commerce extérieur
 
 Nom (et alias éventuels)
 
@@ -1746,21 +2170,26 @@ la Libye). Directement
 impliqué dans le recrutement
 de mercenaires.
 
-21
+24
 
 946.231.149.82
 
-Commerce extérieur
+Mesures à l’encontre de la Libye
 
-Annexe 5
+Annexe 58
 (art. 4)
 
 Personnes physiques soumises aux mesures prévues à l’art. 4
+
+8
+
 Nom (et alias éventuels)
 
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport /carte d’identité)
+
+Fonction resp. motifs
 
 1.
 
@@ -1826,7 +2255,7 @@ manifestants.
 Année de naissance: 1952
 Cousin de Mouammar
 KADHAFI. Soupçonné
-Lieu de naissance: Égypte
+Lieu de naissance: Egypte
 depuis 1995 d’avoir commandé une unité d’élite de
 l’armée chargée de la sécurité personnelle de Kadhafi et
 de jouer un rôle clé dans
@@ -1838,18 +2267,19 @@ libyens à l’étranger et a pris
 part directement à des
 activités terroristes.
 Année de naissance: 1952
-Épouse de Mouammar
+Epouse de Mouammar
 Lieu de naissance: Al Bayda KADHAFI. Association
 étroite avec le régime.
 (Libye)
 
-22
+Nouvelle teneur selon le ch. I de l’O du DFE du 9 mai 2011, en vigueur depuis le
+12 mai 2011 (RO 2011 1909).
 
-Fonction resp. motifs
+25
 
 946.231.149.82
 
-Mesures à l’encontre de la Libye
+Commerce extérieur
 
 Nom (et alias éventuels)
 
@@ -1949,7 +2379,7 @@ Al-AZIZIA (près de Tripoli) du gouvernement du colonel
 KADHAFI; implication dans
 la répression contre les
 manifestants.
-Ministre de l’agriculture et
+Année de naissance: 1943 Ministre de l’agriculture et
 des ressources animales et
 maritimes du gouvernement
 du colonel KADHAFI.
@@ -1959,40 +2389,50 @@ KADHAFI; implication dans
 la répression contre les
 manifestants.
 
-23
+26
 
 946.231.149.82
 
+Mesures à l’encontre de la Libye
+
 Nom (et alias éventuels)
-
-18.
-
-FAKHIRI, Abdelkebir
-Mohamad
-
-19.
-
-ZIDANE, Mohamad
-Ali
-
-20.
-
-KOUSSA, Moussa
-Mohamad
-
-21.
-
-MANSOUR, Abdallah
-
-24
-
-Commerce extérieur
 
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport /carte d’identité)
 
 Fonction resp. motifs
+
+18.
+
+FAKHIRI, Abdelkebir
+Mohamad
+
+Date de naissance: 4 mai
+1963
+Numéro de passeport:
+B/014965 (expire fin
+2013)
+
+19.
+
+ZIDANE, Mohamad
+Ali
+
+Année de naissance: 1958
+Numéro de passeport:
+B/0105075 (expire fin
+2013)
+
+20.
+
+MANSOUR, Abdallah
+
+Date de naissance:
+8.7.1954
+Numéro de passeport:
+B/014924 (expire fin
+2013)
 
 Ministre de l’éducation, de
 l’enseignement supérieur et
@@ -2005,11 +2445,16 @@ gouvernement du colonel
 KADHAFI; implication dans
 la répression contre les
 manifestants.
-Ministre des affaires étrangères du gouvernement du
-colonel KADHAFI; implication dans la répression contre
-les manifestants.
 Proche collaborateur du
 colonel KADHAFI, rôle de
 premier plan dans les services de sécurité et ancien
 directeur de la Radio-Télévision; implication dans la
 répression contre les manifestants
+
+27
+
+946.231.149.82
+
+28
+
+Commerce extérieur
