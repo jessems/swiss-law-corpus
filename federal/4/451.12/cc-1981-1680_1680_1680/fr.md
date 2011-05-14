@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680"
 title: "Ordonnance du 9 septembre 1981 concernant l'Inventaire fédéral des sites construits à protéger en Suisse (OISOS)"
 short: "OISOS"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1680_1680_1680-20100701-fr-pdf-a.pdf"
+version: "2011-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680/20110515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1680_1680_1680-20110515-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des sites construits à protéger en Suisse
 451.12
 
 (OISOS)
-du 9 septembre 1981 (Etat le 1er juillet 2010)
+du 9 septembre 1981 (Etat le 15 mai 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 5 de la loi fédérale du 1er juillet 1966 sur la protection de la nature
@@ -119,8 +119,8 @@ Mise à jour selon le ch. I des O du 18 janv. 1984 (RO 1984 175), du 16 déc. 19
 du 24 avril 1991 (RO 1991 1044) du 19 fév. 1992 (RO 1992 488), du 21 oct. 1992
 (RO 1992 1976), du 9 nov. 1994 (RO 1994 2726), du 24 mai 1995 (RO 1995 2612),
 du 25 juin 1997 (RO 1997 1628), du 19 avril 2000 (RO 2000 1383), du 2 nov. 2005,
-(RO 2005 5023), du 25 fév. 2009 (RO 2009 1015) et du 31 mars 2010, en vigueur depuis
-le 1er mai 2010 (RO 2010 1477).
+(RO 2005 5023), du 25 fév. 2009 (RO 2009 1015), du 31 mars 2010 (RO 2010 1477) et
+du 20 avril 2011, en vigueur depuis le 15 mai 2011 (RO 2011 1659).
 
 3
 
@@ -1799,18 +1799,18 @@ République et
 Canton du Jura:
 
 Alle considéré en tant que village urbanisé
+Beurnevésin considéré en tant que village
+Bonfol considéré en tant que village
 La Bosse (Le Bémont) considéré en tant que
 hameau
 Bourrignon considéré en tant que village
 Les Cerlatez (Saignelégier) considéré en tant
 que hameau
+Charmoille (La Baroche) considéré en tant que
+village
 La Chaux-des-Breuleux considéré en tant
 que hameau
 Chevenez considéré en tant que village
-Choindez (Courrendlin) considéré en tant
-que cas particulier
-Coeuve considéré en tant que village
-Corban considéré en tant que village
 
 33
 
@@ -1818,17 +1818,17 @@ Corban considéré en tant que village
 
 Protection de la nature et du paysage
 
+Choindez (Courrendlin) considéré en tant
+que cas particulier
+Coeuve considéré en tant que village
+Cornol considéré en tant que village
 Courcelon (Courroux) considéré en tant que
 hameau
-Delémont considéré en tant que petite ville
+Delémont considéré en tant que ville
 Fahy considéré en tant que village
-Les Forges (Undervelier) considéré en tant que
-cas particulier
-Grandgourt (Montignez) considéré en tant que
-cas particulier
+Les Enfers considéré en tant que village
 Löwenburg (Pleigne) considéré en tant que cas
 particulier
-La Maira (Buix) considéré en tant que hameau
 Miécourt considéré en tant que village
 Montenol considéré en tant que hameau
 Montignez considéré en tant que village
@@ -1836,10 +1836,15 @@ Muriaux considéré en tant que village
 Le Noirmont considéré en tant que village
 urbanisé
 Pleujouse considéré en tant que cas particulier
+Le Peuchapatte (Muriaux) considéré en tant que
+hameau
 Les Pommerats considéré en tant que village
-Porrentruy considéré en tant que petite ville
+Porrentruy considéré en tant que ville
 Rocourt considéré en tant que village
 Saint-Ursanne considéré en tant que petite ville
+Saignelégier considéré en tant que village urbanisé
 Soulce considéré en tant que village
+Cluses d’Undervelier (Undervelier) considéré en
+tant que cas particulier
 
 34

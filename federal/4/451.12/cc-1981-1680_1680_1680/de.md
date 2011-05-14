@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680"
 title: "Verordnung vom 9. September 1981 über das Bundesinventar der schützenswerten Ortsbilder der Schweiz (VISOS)"
 short: "VISOS"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1680_1680_1680-20100701-de-pdf-a.pdf"
+version: "2011-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680/20110515/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1680_1680_1680-20110515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der schützenswerten Ortsbilder der Schweiz
 451.12
 
 (VISOS)
-vom 9. September 1981 (Stand am 1. Juli 2010)
+vom 9. September 1981 (Stand am 15. Mai 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 5 des Bundesgesetzes vom 1. Juli 19661 über den Natur- und
@@ -112,8 +112,8 @@ Bereinigt gemäss Ziff. I der V vom 18. Jan. 1984 (AS 1984 175), 16. Dez. 1985
 (AS 1991 1044), 19. Febr. 1992 (AS 1992 488), 21. Okt. 1992 (AS 1992 1976),
 9. Nov. 1994 (AS 1994 2726), 24. Mai 1995 (AS 1995 2612), 25. Juni 1997
 (AS 1997 1628), 19. April 2000 (AS 2000 1383), 2. Nov. 2005 (AS 2005 5023),
-25. Febr. 2009 (AS 2009 1015) und 31. März 2010, in Kraft seit 1. Mai 2010
-(AS 2010 1477).
+25. Febr. 2009 (AS 2009 1015), 31. März 2010 (AS 2010 1477) und 20. April 2011, in
+Kraft seit 15. Mai 2011 (AS 2011 1659).
 
 3
 
@@ -1732,43 +1732,48 @@ Jura:
 
 Alle considéré en tant que village urbanisé
 La Bosse (Le Bémont) considéré en tant que hameau
+Beurnevésin considéré en tant que village
+Bonfol considéré en tant que village
 Bourrignon considéré en tant que village
 Les Cerlatez (Saignelégier) considéré en tant que
 hameau
+Charmoille (La Baroche) considéré en tant que
+village
 La Chaux-des-Breuleux considéré en tant que
 hameau
 Chevenez considéré en tant que village
 Choindez (Courrendlin) considéré en tant que cas
 particulier
 Coeuve considéré en tant que village
-Corban considéré en tant que village
+Cornol considéré en tant que village
 Courcelon (Courroux) considéré en tant que hameau
-Delémont considéré en tant que petite ville
-Fahy considéré en tant que village
-Les Forges (Undervelier) considéré en tant que cas
-particulier
 
 32
 
 VISOS
 
 451.12
-Grandgourt (Montignez) considéré en tant que cas
-particulier
+Delémont considéré en tant que ville
+Les Enfers considéré en tant que village
+Fahy considéré en tant que village
 Löwenburg (Pleigne) considéré en tant que cas
 particulier
-La Maira (Buix) considéré en tant que hameau
 Miécourt considéré en tant que village
 Montenol considéré en tant que hameau
 Montignez considéré en tant que village
 Muriaux considéré en tant que village
 Le Noirmont considéré en tant que village urbanisé
+Le Peuchapatte (Muriaux) considéré en tant que
+hameau
 Pleujouse considéré en tant que cas particulier
 Les Pommerats considéré en tant que village
-Porrentruy considéré en tant que petite ville
+Porrentruy considéré en tant que ville
 Rocourt considéré en tant que village
+Saignelégier considéré en tant que village urbanisé
 Saint-Ursanne considéré en tant que petite ville
 Soulce considéré en tant que village
+Cluses d’Undervelier (Undervelier) considéré en tant
+que cas particulier
 
 33
 

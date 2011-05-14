@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680"
 title: "Ordinanza del 9 settembre 1981 riguardante l'inventario degli insediamenti svizzeri da proteggere (OISOS)"
 short: "OISOS"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1680_1680_1680-20100701-it-pdf-a.pdf"
+version: "2011-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680/20110515/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1680_1680_1680-20110515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ da proteggere1
 451.12
 
 (OISOS)
-del 9 settembre 1981 (Stato 1° luglio 2010)
+del 9 settembre 1981 (Stato 15 maggio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 5 della legge federale del 1° luglio 19662 sulla protezione della natura
@@ -117,8 +117,8 @@ Aggiornata dal n. I delle O del 18 gen. 1984 (RU 1984 175), del 16 dic. 1985
 del 24 apr. 1991 (RU 1991 1044), del 19 feb. 1992 (RU 1992 488), del 21 ott. 1992
 (RU 1992 1976), del 9 nov. 1994 (RU 1994 2726), del 24 mag. 1995 (RU 1995 2612),
 del 25 giu. 1997 (RU 1997 1628), del 19 apr. 2000 (RU 2000 1383), del 2 nov. 2005
-(RU 2005 5023), del 25 feb. 2009(RU 2009 1015) e del 31 mar. 2010, in vigore dal
-1° mag. 2009 (RU 2010 1477).
+(RU 2005 5023), del 25 feb. 2009 (RU 2009 1015), del 31 mar. 2010 (RU 2010 1477) e
+del 20 apr. 2011, in vigore dal 15 mag. 2011 (RU 2011 1659).
 
 3
 
@@ -1731,42 +1731,47 @@ Soral considéré en tant que village
 Veyrier considéré en tant que village urbanisé
 
 République et Canton du Jura: Alle considéré en tant que village urbanisé
-La Bosse (Le Bémont) considéré en tant que hameau
+Beurnevésin considéré en tant que village
+Bonfol considéré en tant que village
 Bourrignon considéré en tant que village
-Les Cerlatez (Saignelégier) considéré en tant que
-hameau
-La Chaux-des-Breuleux considéré en tant que
-hameau
+Charmoille (La Baroche) considéré en tant que
+village
 Chevenez considéré en tant que village
 Choindez (Courrendlin) considéré en tant que cas
 particulier
+Cluses d’Undervelier (Undervelier) considéré en tant
+que cas particulier
 Coeuve considéré en tant que village
-Corban considéré en tant que village
+Cornol considéré en tant que village
 Courcelon (Courroux) considéré en tant que hameau
-Delémont considéré en tant que petite ville
 32
 
 Inventario federale degli abitati meritevoli di protezione
 
 451.12
 
+Delémont considéré en tant que ville
 Fahy considéré en tant que village
-Les Forges (Undervelier) considéré en tant que cas
-particulier
-Grandgourt (Montignez) considéré en tant que cas
-particulier
+La Bosse (Le Bémont) considéré en tant que hameau
+La Chaux-des-Breuleux considéré en tant que
+hameau
+Le Noirmont considéré en tant que village urbanisé
+Le Peuchapatte (Muriaux) considéré en tant que
+hameau
+Les Cerlatez (Saignelégier) considéré en tant que
+hameau
+Les Enfers considéré en tant que village
+Les Pommerats considéré en tant que village
 Löwenburg (Pleigne) considéré en tant que cas
 particulier
-La Maira (Buix) considéré en tant que hameau
 Miécourt considéré en tant que village
 Montenol considéré en tant que hameau
 Montignez considéré en tant que village
 Muriaux considéré en tant que village
-Le Noirmont considéré en tant que village urbanisé
 Pleujouse considéré en tant que cas particulier
-Les Pommerats considéré en tant que village
-Porrentruy considéré en tant que petite ville
+Porrentruy considéré en tant que ville
 Rocourt considéré en tant que village
+Saignelégier considéré en tant que village urbanisé
 Saint-Ursanne considéré en tant que petite ville
 Soulce considéré en tant que village
 
