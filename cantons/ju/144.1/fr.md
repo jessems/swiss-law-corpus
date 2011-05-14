@@ -3,237 +3,156 @@ jurisdiction: "JU"
 number: "144.1"
 title: "Ordonnance concernant l'intégration des étrangers et la lutte contre le racisme"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/48391/fr"
+version: "2011-05-15"
+source: "https://www.lexfind.ch/tolv/48395/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9127"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-144.1
+Ordonnance concernant l'intégration des étrangers et la lutte contre le racisme
 
-Ordonnance
-concernant l'intégration des étrangers et la lutte contre le
-racisme
-du 3 décembre 2002
+du 12 avril 2011
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 18, alinéa 3, de la Constitution cantonale1),
-vu l’article 13 de la loi d'organisation du Gouvernement et de l'administration
-cantonale du 26 octobre 19782),
+
+vu l'article 18, alinéa 3, de la Constitution cantonale[^1],
+
+vu l'article 13 de la loi d'organisation du Gouvernement et de l'administration cantonale du 26 octobre 1978[^2],
+
 arrête :
-Principes
 
-Article premier L'Etat et les communes favorisent l'intégration des étrangers
-dans le milieu social jurassien et participent à la lutte contre le racisme.
+###### Article premier Principe
 
-Terminologie
+L'Etat et les communes favorisent l'intégration des étrangers dans le milieu social jurassien et participent à la lutte contre le racisme.
 
-Art. 2 Les termes désignant des personnes s’appliquent indifféremment aux
-femmes et aux hommes.
+###### Art. 2 Terminologie
 
-Service de l'état
-civil et des
-habitants
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Art. 3 1 Le Service de l'état civil et des habitants est l'unité administrative
-cantonale chargée de l'intégration des étrangers et de la lutte contre le
-racisme.
-2
+###### Art. 3 Service de la population
 
-Une coopération régionale avec le Jura bernois peut être instituée.
+<sup>1</sup> Le Service de la population est l'unité administrative cantonale chargée de l'intégration des étrangers et de la lutte contre le racisme.
 
-3
+<sup>2</sup> Une coopération régionale avec le Jura bernois peut être instituée.
 
-Le Service de l'état civil et des habitants est l'interlocuteur de la Commission
-fédérale des étrangers avec laquelle il entretient des contacts réguliers.
-4
+<sup>3</sup> Le Service de la population est l'interlocuteur des organes fédéraux en matière de migration, d'intégration des étrangers et de lutte contre le racisme.
 
-Le Service de l'état civil et des habitants assume le lien avec la Commission
-fédérale contre le racisme.
-Centre
-d'intégration
+###### Art. 4 Bureau de l'intégration
 
-Art. 4 1 Un Centre d'intégration est créé afin de renforcer le Service de l'état
-civil et des habitants dans la réalisation des actions d'intégration et de la lutte
-contre le racisme.
-2
+<sup>1</sup> Le Bureau de l'intégration est rattaché administrativement au Service de la population.
 
-Il a pour mission :
+<sup>2</sup> Il a pour mission :
 
-− de coordonner et d'animer une structure d'accueil des étrangers permettant
-de les informer, de les accueillir au moment de leur arrivée sur le territoire
-cantonal, de les orienter en fonction de leurs besoins et de les accompagner
-si nécessaire;
-1
+- a) de proposer, susciter et coordonner les mesures d'intégration des étrangers et de prévention du racisme mises en œuvre dans le Canton;
+- b) de collaborer avec les acteurs cantonaux et communaux, les associations et les institutions publiques et privées actives dans le domaine de l'intégration des étrangers et de la lutte contre le racisme;
+- c) de fournir des informations et des conseils en matière d'intégration des étrangers, notamment dans la conduite de projets;
+- d) de participer au programme d'accueil des nouveaux arrivants dans le Canton;
+- e) d'appliquer les programmes fédéraux de promotion de l'intégration en collaboration avec l'Office fédéral des migrations.
 
-144.1
-− de développer un concept d'information auprès des Suisses, des étrangers,
-des milieux scolaires (écoles enfantines, primaires, secondaires, supérieures
-et de formation professionnelle, écoles privées) et des autres institutions
-publiques;
-− d'établir des relations avec toutes les organisations - suisses et étrangères directement concernées;
-− de participer à des activités fédérales, coordonnées par la Commission
-fédérale des étrangers et par la Commission fédérale contre le racisme;
-− de rendre compte de son activité sous forme de rapports, d'évaluations et de
-comptes annuels;
-− de présenter un programme d'action annuel en matière d'intégration des
-étrangers;
-− de présenter un programme d'action annuel en matière de lutte contre le
-racisme;
-− d'établir un budget annuel soumis à l'approbation du Gouvernement.
-Mandat général
-de la commission
-et tâches
+###### Art. 5 Tâches de la commission
 
-Art. 5 1 Il est institué une commission consultative chargée de l'intégration
-des étrangers et de la lutte contre le racisme (dénommée ci-après : "la
-commission"), dont le mandat est le suivant :
-a) proposer une politique cantonale d'intégration des étrangers dans le milieu
-social jurassien;
-b) proposer une politique cantonale de lutte contre le racisme;
-c) préaviser, à l'intention du Gouvernement et, le cas échéant, à l'intention de
-la Commission fédérale des étrangers, les demandes de subventions pour
-des projets d'intégration.
-2
+<sup>1</sup> Il est institué une commission consultative chargée de l'intégration des étrangers et de la lutte contre le racisme (dénommée ci-après : "la commission").
 
-La commission peut élaborer des propositions à l'intention du Gouvernement
-et des communes concernant l'amélioration du statut juridique et social des
-étrangers, et des mesures à prendre pour lutter contre le racisme.
-3
+<sup>2</sup> Son mandat est le suivant :
 
-La commission favorise la participation des étrangers à la vie de la
-communauté jurassienne en respectant les spécificités de chacun et en
-sauvegardant l'apport culturel de chaque groupe.
-4
+- a) proposer une politique cantonale d'intégration des étrangers dans le milieu social jurassien;
+- b) proposer une politique cantonale de lutte contre le racisme et de prévention contre la discrimination;
+- c) préaviser, à l'intention du Gouvernement, les demandes de subventions cantonales pour des projets d'intégration et de lutte contre le racisme;
+- d) évaluer les attentes des communautés étrangères en matière scolaire et de formation professionnelle et en informer le Service de l'enseignement de la préscolarité et de la scolarité obligatoire, le Service de la formation des niveaux secondaire II et tertiaire et le Centre jurassien d'enseignement et de formation.
 
-La commission examine tous les objets qui lui sont soumis par le
-Gouvernement ou le département auquel est rattaché le Service de l'état civil
-et des habitants, respectivement la commission.
-Information
+<sup>3</sup> La commission peut élaborer des propositions à l'intention du Gouvernement et des communes concernant l'amélioration du statut juridique et social des étrangers, et des mesures à prendre pour lutter contre le racisme.
 
-Art. 6 1 La commission est informée des modifications de la législation
-fédérale et cantonale sur les étrangers et sur les questions relatives à la lutte
-contre le racisme.
-2
+<sup>4</sup> En matière de scolarisation des enfants étrangers, la commission a principalement pour tâche de :
 
-Elle est régulièrement documentée sur tous ces sujets.
+- a) conseiller le Département de la Formation, de la Culture et des Sports quant à l'application des articles 3 à 7 de l'ordonnance scolaire3) et de recommandations d'organismes intercantonaux en matière de scolarisation d'enfants de langue étrangère;
+- b) proposer toute mesure utile pour améliorer les conditions d'enseignement des cours de langue et de culture organisés à l'intention des élèves étrangers;
+- c) élaborer des propositions tendant à développer des approches interculturelles dans les écoles jurassiennes.
 
-2
+<sup>5</sup> Les contacts éventuels de la commission avec les écoles ont lieu par l'intermédiaire des services concernés.
 
-144.1
-Neutralité
-politique et
-confessionnelle
+<sup>6</sup> La commission examine tous les objets qui lui sont soumis par le Gouvernement, par le département auquel est rattaché le Service de la population et par le Département de la Formation, de la Culture et des Sports.
 
-Art. 7 La commission est politiquement et confessionnellement neutre.
+###### Art. 6 Information
 
-Composition
+<sup>1</sup> La commission est informée des modifications de la législation fédérale et cantonale concernant les étrangers et sur les questions relatives à la lutte contre le racisme.
 
-Art. 8 1 La commission se compose de vingt-cinq membres, à savoir :
-a) un président;
-b) un représentant des milieux sociaux et caritatifs;
-c) un représentant des associations culturelles;
-d) un représentant des associations de parents d'élèves;
-e) un représentant des Eglises reconnues;
-f) treize représentants des communautés étrangères constituées ou
-collectivités étrangères non constituées;
-g) un représentant de l'Association jurassienne des demandeurs d'asile
-(AJADA);
-h) deux représentants des organisations syndicales;
-i) un représentant des organisations patronales;
-j) trois représentants d'autorités communales.
-2
+<sup>2</sup> Elle est régulièrement documentée sur ces sujets.
 
-Les services de l'administration cantonale participent aux séances de la
-commission en qualité de consultants, lorsque leur présence est nécessaire.
-3
+###### Art. 7 Neutralité politique et confessionnelle
 
-La composition de la commission respecte le principe d’une représentation
-équilibrée entre femmes et hommes.
-4
+La commission est politiquement et confessionnellement neutre.
 
-Les membres de la commission sont nommés par le Gouvernement sur
-proposition des associations et collectivités intéressées.
-5
+###### Art. 8 Composition
 
-Les membres de la commission sont nommés pour une période de quatre
-ans, correspondant à la législature cantonale.
-Présidence,
-secrétariat
+<sup>1</sup> La commission se compose de :
 
-Art. 9 1 La présidence de la commission est assumée par le chef du Service
-de l'état civil et des habitants. Pour le surplus, la commission nomme son
-vice-président et se constitue elle-même.
-2
+- a) un président;
+- b) douze représentants des communautés étrangères constituées ou de collectivités étrangères non constituées;
+- c) trois représentants d'autorités communales;
+- d) six représentants des milieux économiques, sociaux et culturels concernés par la problématique de l'intégration des étrangers et de la lutte contre le racisme;
+- e) deux représentants du Département de la Formation, de la Culture et des Sports;
+- f) un représentant des enseignants.
 
-Le secrétariat de la commission est assumé par le Service de l'état civil et
-des habitants.
-Convocations
+<sup>2</sup> Les services de l'administration cantonale participent aux séances de la commission en qualité de consultants, lorsque leur présence est nécessaire.
 
-Art. 10 Le président convoque la commission chaque fois qu'il le juge
-nécessaire, mais au moins deux fois par an, ou lorsque treize membres de la
-commission en font la demande.
+<sup>3</sup> La composition de la commission respecte le principe d'une représentation équilibrée entre femmes et hommes.
 
-Groupes de
-travail
+<sup>4</sup> Les membres de la commission sont nommés par le Gouvernement sur proposition des associations et collectivités intéressées.
 
-Art. 11 1 La commission peut constituer des groupes de travail pour l'étude
-de problèmes spécifiques.
+<sup>5</sup> Les membres de la commission sont nommés pour la durée de la législature cantonale.
 
-3
+###### Art. 9 Présidence, secrétariat
 
-144.1
+<sup>1</sup> La présidence de la commission est assumée par le chef du Service de la population. Pour le surplus, la commission nomme son vice-président et se constitue elle-même.
 
-2
+<sup>2</sup> Le secrétariat de la commission est assumé par le Bureau de l'intégration.
 
-Avec l'accord du département dont dépend le Service de l'état civil et des
-habitants, elle peut requérir l'avis d'experts, selon un mandat défini.
-3
+###### Art. 10 Convocation
 
-La commission peut déléguer certains de ses membres pour la représenter
-au sein d'autres institutions ou commissions.
-Prise de
-décisions
+Le président convoque la commission chaque fois qu'il le juge nécessaire, mais au moins deux fois par an, ou lorsque treize membres de la commission en font la demande.
 
-Art. 12 1 La commission ne peut délibérer et prendre des décisions que si au
-moins treize de ses membres, dont sept représentants des communautés ou
-collectivités étrangères, sont présents.
-2
+###### Art. 11 Groupe de travail
 
-Les décisions sont prises par vote à main levée à la majorité simple des
-membres présents. En cas d'égalité, le président départage.
-Décisions
-confidentielles
+<sup>1</sup> La commission peut constituer des groupes de travail pour l'étude de problèmes spécifiques, notamment pour les questions de scolarisation des enfants étrangers.
 
-Art. 13 Les séances de la commission ne sont pas publiques. Les travaux et
-les décisions de la commission donnent lieu à une information publique, selon
-les modalités que la commission définit.
+<sup>2</sup> Avec l'accord du Département dont dépend le Service de la population, elle peut requérir l'avis d'experts, selon un mandat défini.
 
-Procès-verbal
+<sup>3</sup> La commission peut déléguer certains de ses membres pour la représenter au sein d'autres institutions ou commissions.
 
-Art. 14 Les propositions présentées par les membres et les décisions prises
-par la commission sont consignées dans un procès-verbal.
+###### Art. 12 Prise de décision
 
-Abrogation
+<sup>1</sup> La commission ne peut délibérer et prendre des décisions que si au moins treize de ses membres, dont sept représentants des communautés ou collectivités étrangères, sont présents.
 
-Art. 15 L'ordonnance du 4 décembre 1984 concernant l'insertion des
-étrangers dans le milieu social jurassien est abrogée.
+<sup>2</sup> Les décisions sont prises par vote à main levée à la majorité simple des membres présents. En cas d'égalité, le président départage.
 
-Entrée en
-vigueur
+###### Art. 13 Information
 
-Art. 16 La présente ordonnance entre en vigueur le 1er janvier 2003.
-Delémont, le 3 décembre 2002
+Les séances de la commission ne sont pas publiques. La commission donne une information publique concernant ses travaux et ses décisions, selon les modalités qu'elle définit.
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-La présidente : Anita Rion
-Le chancelier : Sigismond Jacquod
+###### Art. 14 Procès-verbal
 
-1)
-2)
+Les propositions présentées par les membres et les décisions prises par la commission sont consignées dans un procès-verbal.
 
-RSJU 101
-RSJU 172.11
+###### Art. 15 Modification du droit en vigueur
 
-4
+L'ordonnance du 29 juin 1993 portant exécution de la loi scolaire (ordonnance scolaire)[^3] est modifiée comme il suit :
+
+Article 5
+
+(Abrogé.)
+
+###### Art. 16 Abrogation
+
+L'ordonnance du 3 décembre 2002 concernant l'intégration des étrangers et la lutte contre le racisme est abrogée.
+
+###### Art. 17 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 15 mai 2011.
+
+Delémont, le 12 avril 2011
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Philippe Receveur Le chancelier : Sigismond Jacquod
+
+[^1]: RSJU 101
+[^2]: RSJU 172.11
+[^3]: RSJU 410.111
