@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/47142/fr"
+version: "2011-05-15"
+source: "https://www.lexfind.ch/tolv/47144/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -101,20 +101,7 @@ obtenus par ces derniers figurent dans leur bulletin scolaire.
 
 Les communes mettent gratuitement à disposition les locaux et les
 fournitures scolaires.
-c) Commission
-consultative
-
-Art. 5 1 Le Département institue une commission consultative pour le
-conseiller sur les mesures à prendre.
-2
-
-Les communautés étrangères sont représentées dans la commission, en
-principe par des parents d'élèves.
-3
-
-La commission charge un enseignant de son secrétariat et du suivi des
-affaires.
-
+Art. 546)
 Accès à l'école
 (art. 6, al. 1, LS)
 
@@ -4781,6 +4768,9 @@ Nouvelle teneur selon le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis
 Introduit par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1er août 2010
 45)
 Abrogé(s) par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1er août 2010
+46)
+Abrogé par l'article 15 de l'ordonnance du 12 avril 2011 concernant l'intégration des
+étrangers et la lutte contre le racisme, en vigueur depuis le 15 mai 2011 (RSJU 144.1)
 
 79
 
@@ -4795,7 +4785,7 @@ Mesures préscolaires (art. 4 LS)...............................................
 Insertion des migrants (art. 5 LS)
 a) Principes d'insertion du nouvel arrivant ......................................................................3
 b) Maintien de la culture d'origine ...................................................................................4
-c) Commission consultative ............................................................................................5
+(article 5 abrogé)
 Accès à l'école (art. 6, al. 1, LS) .....................................................................................6
 Mesures expérimentales d'intégration (art. 4 et 5 LS) ....................................................7
 Passage de l'école publique à l'enseignement privé ......................................................8
@@ -4907,6 +4897,7 @@ Placement.......................................................................
 Qualification du personnel des institutions (art. 39, al. 2, LS) ......................................72
 Création de nouveaux emplois .....................................................................................73
 Traitements...................................................................................................................74
+
 82
 
 410.111
