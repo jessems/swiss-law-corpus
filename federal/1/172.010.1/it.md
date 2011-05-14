@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110101-it-pdf-a.pdf"
+version: "2011-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110515/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 1° gennaio 2011)
+del 25 novembre 1998 (Stato 15 maggio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43, 47 e 57g capoverso 1 della legge del 21 marzo 19971
@@ -1906,13 +1906,13 @@ Nessuna
 
 28
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
-Secondo il n. II cpv. 3 se l’attribuzione di un’unità amministrativa all’Amministrazione
-federale decentralizzata conformemente all’all. 1 ha ripercussioni sullo statuto della cassa
-pensioni di tale unità, queste hanno effetto soltanto con la modifica delle pertinenti
-disposizioni organizzative nella legge speciale.
-Aggiornato dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5047).
+Nuovo testo giusta il n. II cpv. 1 dell’O del 30 giu. 2010 (RU 2010 3175). Secondo il
+n. II cpv. 3 se l’attribuzione di un’unità amministrativa all’Amministrazione federale
+decentralizzata conformemente all’all. 1 ha ripercussioni sullo statuto della cassa pensioni
+di tale unità, queste hanno effetto soltanto con la modifica delle pertinenti disposizioni
+organizzative nella legge speciale. Aggiornato dal n. I dell’O del 27 ott. 2010 (RU 2010
+5047)e dall'art. 15 dell'O del 20 apr. 2011 sull’organizzazione del Dipartimento federale
+degli affari esteri, in vigore dal 15 mag. 2011 (RU 2011 1631).
 
 Organizzazione del Governo e dell’Amministrazione. O
 
@@ -1955,6 +1955,10 @@ Direcziun da svilup e da cooperaziun (DSC)
 Direction des ressources (DR)
 Direzione delle risorse (DR)
 Direcziun da resursas (DR)
+1.7 Konsularische Direktion (KD)
+Direction consulaire (DC)
+Direzione consolare (DC)
+Direcziun consulara (DC)
 
 2.
 
@@ -2166,7 +2170,6 @@ Organizzazione dell’Amministrazione federale
 2.3 Società anonime con una partecipazione maggioritaria della
 Confederazione:
 Nessuna
-
 IV. Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz
 und Sport (VBS)
 Département fédéral de la défense, de la protection de la population

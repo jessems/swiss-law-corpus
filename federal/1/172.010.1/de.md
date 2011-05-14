@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110101-de-pdf-a.pdf"
+version: "2011-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110515/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. Januar 2011)
+vom 25. November 1998 (Stand am 15. Mai 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47 und 57g Absatz 1 des Regierungs- und
@@ -38,14 +38,10 @@ Rahmen von Klausuren behandelt werden.
 
 gesamthaft verabschiedet oder in einem schriftlichen Beschlussverfahren erledigt
 werden. Präsidialentscheide nach Artikel 26 Absatz 4 RVOG bleiben vorbehalten.3
-4 Wenn
+4 Wenn es die Umstände erfordern und keine Zeit für die Durchführung einer Sit-
 
-es die Umstände erfordern und keine Zeit für die Durchführung einer
-Sitzung zur Verfügung steht, kann der Bundesrat auch einzelne Geschäfte nach
-Absatz 2 schriftlich oder mit anderen Mitteln verhandeln. Diese Beschlüsse sind
-denjenigen in den Sitzungen gleichgestellt. Präsidialentscheide nach Artikel 26
-Absätze 1–3 RVOG bleiben vorbehalten.4
-
+zung zur Verfügung steht, kann der Bundesrat auch einzelne Geschäfte nach Absatz 2 schriftlich oder mit anderen Mitteln verhandeln. Diese Beschlüsse sind denjenigen in den Sitzungen gleichgestellt. Präsidialentscheide nach Artikel 26 Absätze
+1–3 RVOG bleiben vorbehalten.4
 5 Die Beschlüsse werden für jedes Geschäft schriftlich festgehalten.
 
 Art. 2
@@ -184,8 +180,7 @@ Gesetz geschaffen worden sind und überwiegend Dienstleistungen mit Monopolchara
 unter den Bestand der dezentralen Bundesverwaltung.
 3 Externe Träger von Verwaltungsaufgaben im Sinne von Artikel 2 Absatz 4 RVOG,
 
-die überwiegend Dienstleistungen am Markt erbringen, fallen nicht unter den
-Bestand der Bundesverwaltung. Dies gilt auch für Organisationen und Personen des
+die überwiegend Dienstleistungen am Markt erbringen, fallen nicht unter den Bestand der Bundesverwaltung. Dies gilt auch für Organisationen und Personen des
 6
 7
 8
@@ -859,8 +854,7 @@ Voraussetzungen erfüllt sind:
 a.
 
 Die Aufgabe kann mittelfristig weder durch Auslagerung noch durch eine
-nicht mit FLAG geführte Einheit der zentralen Bundesverwaltung besser
-erfüllt werden.
+nicht mit FLAG geführte Einheit der zentralen Bundesverwaltung besser erfüllt werden.
 
 b.
 
@@ -968,8 +962,7 @@ Sie passen Prozesse und Organisation rechtzeitig neuen Bedürfnissen an.
 
 d.
 
-Sie nutzen ihre Handlungsspielräume und Entscheidkompetenzen und
-gewähren diese auch ihren Mitarbeitenden.
+Sie nutzen ihre Handlungsspielräume und Entscheidkompetenzen und gewähren diese auch ihren Mitarbeitenden.
 
 e.
 
@@ -1068,8 +1061,7 @@ des Bundesrates nach Artikel 19 als Sachplanungen sowie die Finanzplanungen nach
 
 b.
 
-Teilplanungen zu einzelnen Politikbereichen des Bundes oder zu Teilen
-davon;
+Teilplanungen zu einzelnen Politikbereichen des Bundes oder zu Teilen davon;
 
 c.
 
@@ -1124,8 +1116,7 @@ keit für das nächste Jahr, bestimmen Ziele und Massnahmen und bezeichnen die
 zuhanden der eidgenössischen Räte zu verabschiedenden Geschäfte.
 2 Die Jahresziele bilden eine Grundlage für die Geschäftsplanung des Bundesrates
 
-nach Artikel 2, für das Controlling nach Artikel 21, für die Aufsicht nach
-Abschnitt 5 sowie für die jährliche Geschäftsberichterstattung nach Artikel 45 des
+nach Artikel 2, für das Controlling nach Artikel 21, für die Aufsicht nach Abschnitt 5 sowie für die jährliche Geschäftsberichterstattung nach Artikel 45 des
 Geschäftsverkehrsgesetzes vom 23. März 196231 (GVG).
 Art. 20
 
@@ -1428,13 +1419,13 @@ Administrativuntersuchung sowie deren Anlass und Zweck sowie das Untersuchungsor
 
 Untersuchungsorgane sowie über die Auskunftspflicht der betroffenen Angestellten.
 Art. 27g
-1 Zur
 
 Durchführung
 
-Feststellung des Sachverhaltes bedient sich das Untersuchungsorgan der
-Beweismittel nach Artikel 12 VwVG40. In der Administrativuntersuchung findet
-jedoch keine Zeugeneinvernahme statt.
+1 Zur Feststellung des Sachverhaltes bedient sich das Untersuchungsorgan der Be-
+
+weismittel nach Artikel 12 VwVG40. In der Administrativuntersuchung findet jedoch
+keine Zeugeneinvernahme statt.
 
 39
 40
@@ -1552,9 +1543,7 @@ Art. 27m
 Genehmigung in nichtstreitigen Fällen
 (Art. 61b Abs. 2 RVOG)
 
-In nichtstreitigen Fällen erteilt das Departement die Genehmigung innert zwei
-Monaten nach der Einreichung. Es teilt die Genehmigung dem Kanton und der
-Bundeskanzlei mit.
+In nichtstreitigen Fällen erteilt das Departement die Genehmigung innert zwei Monaten nach der Einreichung. Es teilt die Genehmigung dem Kanton und der Bundeskanzlei mit.
 Art. 27n
 
 Genehmigung in streitigen Fällen
@@ -1731,8 +1720,7 @@ c.
 
 die Delegation von Unterschriften;
 
-d.45 der Beizug von externen Beraterinnen und Beratern durch Gruppen und
-Ämter.
+d.45 der Beizug von externen Beraterinnen und Beratern durch Gruppen und Ämter.
 2 Für departementsübergreifende Aufgaben können die zuständigen Departemente
 
 bzw. die Bundeskanzlei eine gemeinsame Geschäftsordnung erlassen.
@@ -1785,8 +1773,7 @@ Informatik und Logistik;
 
 h.
 
-die Zusammensetzung und Wahl, die Aufträge, das Verfahren und den
-Geschäftsverkehr von Stabs-, Planungs- und Koordinationsorganen;
+die Zusammensetzung und Wahl, die Aufträge, das Verfahren und den Geschäftsverkehr von Stabs-, Planungs- und Koordinationsorganen;
 
 i.
 
@@ -1813,8 +1800,7 @@ l.
 
 Organisation der Bundesverwaltung
 
-Ermächtigungen der Bundespräsidentin oder des Bundespräsidenten in
-Anwendung von Artikel 26 Absatz 4 RVOG;
+Ermächtigungen der Bundespräsidentin oder des Bundespräsidenten in Anwendung von Artikel 26 Absatz 4 RVOG;
 
 m. die Koordination der Information und Kommunikation.
 
@@ -1822,10 +1808,9 @@ m. die Koordination der Information und Kommunikation.
 Bewilligungen zur Vornahme von Handlungen für einen fremden Staat
 und für internationale Gerichte48
 Art. 31
-1 Die
+1 Die Departemente und die Bundeskanzlei entscheiden in ihrem Bereich über Be-
 
-Departemente und die Bundeskanzlei entscheiden in ihrem Bereich über
-Bewilligungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches49 zur Vornahme von
+willigungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches49 zur Vornahme von
 Handlungen für einen fremden Staat.
 1bis Ermächtigungen nach Artikel 22 des Bundesbeschlusses vom 21. Dezember
 199550 über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung
@@ -1895,9 +1880,7 @@ Wahlperiode den Bestimmungen der Änderung vom 27. November 2009 dieser
 Verordnung angepasst.
 
 Übergangsbestimmung zur Änderung vom 30. Juni 201059
-Ausserparlamentarische Kommissionen, die nicht nach Artikel 8 Absatz 2 im
-Anhang 2 aufgenommen sind, werden nach Artikel 57d RVOG im Rahmen der
-nächsten Gesamterneuerungswahl überprüft und im Anhang 2 aufgenommen.
+Ausserparlamentarische Kommissionen, die nicht nach Artikel 8 Absatz 2 im Anhang 2 aufgenommen sind, werden nach Artikel 57d RVOG im Rahmen der nächsten Gesamterneuerungswahl überprüft und im Anhang 2 aufgenommen.
 55
 56
 57
@@ -1961,8 +1944,8 @@ Gemäss Ziff. II Abs. 3 dieser Änd. gilt:
 Wirkt sich die Zuordnung einer Verwaltungseinheit nach Anhang 1 zur dezentralen Bundesverwaltung auf das Pensionskassenstatut der Verwaltungseinheit aus, so entfaltet sich
 diese Wirkung erst mit der Änderung der massgebenden Organisationsbestimmungen im
 Spezialgesetz.
-Bereinigt gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5047).
+Bereinigt gemäss Ziff. I der V vom 27. Okt. 2010 (AS 2010 5047) und Art. 15 der V vom
+20. April 2011, in Kraft seit 15. Mai 2011 (AS 2011 1631).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
@@ -2005,6 +1988,10 @@ Direcziun da svilup e da cooperaziun (DSC)
 Direction des ressources (DR)
 Direzione delle risorse (DR)
 Direcziun da resursas (DR)
+1.7 Konsularische Direktion (KD)
+Direction consulaire (DC)
+Direzione consolare (DC)
+Direcziun consulara (DC)
 
 2.
 
