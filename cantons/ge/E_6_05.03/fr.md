@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05.03"
 title: "Règlement sur les émoluments des notaires"
 lang: "fr"
-version: "2011-05-12"
-source: "https://www.lexfind.ch/tolv/176159/fr"
+version: "2011-05-17"
+source: "https://www.lexfind.ch/tolv/176160/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31484"
 format: "pdf"
 ---
@@ -288,7 +288,7 @@ Entrée en vigueur
 01.01.1997
 17.04.1997
 04.09.2003
-12.05.2011
+17.05.2011
 
 Modifications :
 1. n.t. : 1°cons., 9/1; a. : 1/2 phr. 2
