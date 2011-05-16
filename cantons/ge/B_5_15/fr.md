@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2010-09-21"
-source: "https://www.lexfind.ch/tolv/175942/fr"
+version: "2011-05-17"
+source: "https://www.lexfind.ch/tolv/175943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -859,7 +859,7 @@ Par diverses prestations, il faut entendre les prestations allouées aux membres
 
 Chapitre II Treizième salaire(29)
 Art. 16(29) Versement du 13 e salaire
-1 Le 13 e salaire est versé avec le traitement du mois de décembre.
+1 Le 13e salaire est versé en 2 mensualités, la moitié avec le traitement de juin et l'autre moitié avec le traitement de décembre. (37)
 2 Le 13 e salaire représente le 1/13 du traitement annuel fixé à l'article 2 de la présente loi.
 Art. 17(2) Calcul des années de service
 1 Les années de service sont comptées dès le moment où les membres du personnel ont exercé une activité régulière au service de l’Etat. Toutefois, le règlement détermine comment
@@ -954,7 +954,7 @@ Art. 44(2) Clause abrogatoire
 
 2 La loi accordant des allocations provisionnelles aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 26 mai 1973, est abrogée.
 3 La loi accordant une allocation de vie chère aux magistrats et au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 30 janvier 1970, est abrogée.
-4 Les articles 44 à 50, 56 et 57 de la loi sur l’université, du 26 mai 1975, sont abrogés.
+4 Les articles 44 à 50, 56 et 57 de la loi sur l’université, du 26 mai 1973, sont abrogés.
 5 La loi sur les augmentations annuelles dues aux membres du personnel de l'Etat ainsi que sur la progression de la prime de fidélité, du 26 juin 2004, est abrogée. (29)
 Art. 45(18) Entrée en vigueur
 La présente loi entre en vigueur le 1 er janvier 1974.
@@ -1067,6 +1067,7 @@ vigueur
 18.05.2010
 27.05.2010
 28.05.2010
+18.03.2011
 
 25.08.2009
 01.06.2010
@@ -1075,6 +1076,7 @@ vigueur
 18.05.2010
 01.06.2010
 21.09.2010
+17.05.2011
 
 Modifications :
 1. n. : (d. : chap. IV (15-18) >> chap. V (28-31) ) chap. IV (15-27), 32;
@@ -1125,3 +1127,4 @@ a. : 17/4, 19
 34. n.t. : rectification selon 7C/1, B 2 05 (25/1)
 35. n.t. : rectification selon 216A/3a, B 1 01 (1)
 36. n. : 46/5; n.t. : 14/2
+37. n.t. : 16/1
