@@ -1,150 +1,206 @@
 ---
 jurisdiction: "LU"
 number: "764"
-title: "Reglement über das Öffnen und Schliessen des Reusswehres in Luzern"
+title: "Reglement für die Regulierung des Vierwaldstättersees an der Reusswehranlage in Luzern"
 lang: "de"
-version: "1867-11-22"
-source: "https://www.lexfind.ch/tolv/59582/de"
+version: "2011-05-20"
+source: "https://www.lexfind.ch/tolv/237130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11277"
 format: "pdf"
 ---
 
 Nr. 764
 Reglement
-über das Öffnen und Schliessen des Reusswehres in
-Luzern
-vom 27. Juni 1867 (Stand 22. November 1867)
+für die Regulierung des Vierwaldstättersees an der
+Reusswehranlage in Luzern
+(Wehrreglement)
+vom 3. Juli 2007 (Stand 20. Mai 2011)
 
-In Vollziehung des Art. 7 des Vertrages betreffend Verbesserung des Seeabflusses in Luzern, vom 9. Oktober 1858, wird von der Regierung von Luzern in Übereinstimmung
-mit den Regierungen von Uri, Schwyz, Ob- und Nidwalden folgendes Reglement über
-das Öffnen und Schliessen des neuen Reusswehres aufgestellt:
+Der Regierungsrat des Kantons Luzern in Übereinstimmung mit den Regierungen der
+Kantone Uri, Schwyz, Obwalden und Nidwalden,
+gestützt auf Artikel 13 der Interkantonalen Vereinbarung über die Regulierung des Vierwaldstättersees (IVRV) vom 19. Oktober 20061,
+beschliesst:
 
-§ 1
+1. Zuständigkeit, Geltungsbereich
+Artikel 1
 1
 
-Das Öffnen und Schliessen des Reusswehres wird unter Aufsicht der Regierung von
-Luzern wie bis anhin durch den Stadtrat von Luzern besorgt.
-2
+Der Kanton Luzern, vertreten durch das Bau-, Umwelt- und Wirtschaftsdepartement
+und dieses durch die Dienststelle Verkehr und Infrastruktur (vif), ist für die Regulierung
+des Vierwaldstättersees gemäss diesem Reglement zuständig.
 
-Die Besorgung des Wehres hat nach folgenden Vorschriften stattzufinden:
-
-§ 2
-Der durch den Vertrag vom 9. Oktober 18581 bezeichnete niedrigste Wasserstand soll
-auch in Zukunft beibehalten werden. Als niedrigster Wasserstand gilt die Höhe des
-Schwellknopfes im ehemaligen Reusswehr, welcher laut Verbalprozess vom 21. Februar
-1860 7 Fuss 21 Linien2 über der Oberfläche der Wehrquader des neuen Wehres, und laut
-Expertengutachten vom 8. November 1866 um 7 Zoll und 9 Linien3 unter der Oberfläche des gegenwärtigen steinernen Wehrkopfes, worauf die Winde zum Aufziehen der Joche steht, sich befand und dem ein Stand des Pegels beim Theater von 49 Zoll und 4 Linien4 entspricht.
+Artikel 2
 1
 
-2
+Der Kanton Luzern kann den Betrieb und die Instandhaltung der Reusswehranlage in
+Übereinstimmung mit den Uferkantonen an einen Betreiber delegieren. Die Einzelheiten
+sind im diesbezüglichen Vertrag zwischen dem Kanton Luzern und dem Betreiber geregelt.
 
-Diese Minimal-Wasserhöhe ist an der Seitenfläche des Wehrkopfes durch eine Marke
-zu bezeichnen.
 1
-2
-
-3
-4
 
 *
 
-SR 721.313
-2 Meter 16 Centimeter 3 Millimeter. Die in den Fussnoten 3–8 und 10 angegebenen neuen Masse
-wurden der Zelgerschen Gesetzessammlung (Z) entnommen.
-23 Centimeter 7 Millimeter
-1 Meter 48 Centimeter 2 Millimeter
+SRL Nr. 763
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
-V III 113 | Z III 343
+G 2018-045
 
 2
 
 Nr. 764
 
-§ 3
+Artikel 3
 1
 
-Bei Regulierung der Schwellwerke soll als Regel gelten, die Seestände möglichst tief
-zu halten.
-2
+Die Reusswehrkommission übt die Aufsicht über den reglementsgemässen Betrieb der
+Reusswehranlage aus.
 
-Die Schleusen dürfen geschlossen bleiben, so lange der Wasserstand das Marchzeichen, welches 7 Zoll 9 Linien5 unterhalb der Oberfläche des steinernen Wehrkopfes angebracht sich befindet, nicht übersteigt, oder so lange der Pegel neben dem Stadttheater
-nicht weniger als 4 Fuss 94 Linien6 zeigt.
+Artikel 4
+1
+
+Gemäss Artikel 11 des Reglements wird der Abfluss aus dem See auch durch die beiden Turbinen des Kraftwerkes Mühlenplatz beeinflusst. Das Reglement ist daher auch
+für die Betreiberin des Kraftwerkes Mühlenplatz verbindlich. Einzelheiten sind im Konzessionsentscheid vom 24. November 1995 für den Neubau Kraftwerk Mühlenplatz der
+Stadt Luzern sowie im Vertrag zwischen der Kraftwerksbetreiberin und dem Kanton Luzern geregelt.
+
+2. Reguliervorschrift
+Artikel 5
+1
+
+Die Funktion und die Randbedingungen für die Regulierung des Seepegels sind im Anhang 1 beschrieben. Sie gewährleistet ein weitgehend natürliches Pegelregime des Sees
+innerhalb der Toleranzgrenzen (433,45 m ü.M. bis 434,00 m ü.M.) und verhindert im
+Normalfall, dass der Seepegel unter die Kote 433,25 m ü.M. fällt.
+
+Artikel 6
+1
+
+Die Regulierung erfolgt nach einem PID-Regler. Dieser setzt sich aus drei Komponenten (PID) zusammen:
+1.
+Der Proportionalanteil P definiert die funktionale Beziehung zwischen Seestand
+und Reussabfluss.
+2.
+Der lntegralanteil I bewirkt die mittel- und langfristige Einhaltung von definierten
+Toleranzgrenzen auch bei extremen Seezuflüssen. Er ermöglicht die Einhaltung
+von Mindestwasserständen und korrigiert länger anhaltende Seehochstände.
+3.
+Der Differenzialanteil D reagiert direkt auf rasche Änderungen im Seezufluss und
+gewährleistet damit eine schnelle Anpassung des Seeausflusses im Falle von
+Hochwasser.
+2
+Der am Wehr einzustellende Abfluss berechnet sich aus der Summe der Reglerkomponenten P, I und D. Die Wahl der Reglerparameter bestimmt damit das Pegelstandsregime im See. Die Parameter sind im Anhang 1 erläutert und festgelegt. Sie ergeben sich
+aus der optimierten Berücksichtigung der Interessen des Hochwasserschutzes sowie des
+Natur- und Landschaftsschutzes.
+
+Nr. 764
+
 3
 
-Sowie der Wasserstand das Marchzeichen am steinernen Wehrkopfe oder den vorhin
-bezeichneten Pegelstand zu übersteigen beginnt, wird zur Öffnung der Schleusen geschritten und damit fortgefahren, so lange als das Wasser noch die im Art. 2 festgesetzte
-Minimalhöhe übersteigt.
-Bei einer Pegelhöhe von 2 Fuss7 sollen auch sämtliche Schwelladen am Mühlenkanal 8
-und der Flossrechen in demselben beseitigt werden.
+Artikel 7
+1
+
+Das Stirnwehr wird grösstenteils von Hand bedient. Aus der Seepegelhöhe und den damit verbundenen Strömungskräften am Wehr ergeben sich Einschränkungen für das Setzen und Ziehen der Nadeln. Der verstärkte Abschnitt des Stirnwehrs (1/3 der Stirnwehrlänge) ist während dieser Einschränkungen durch den Einsatz des Nadelsetzgerätes so zu
+bedienen, dass beim Seeausfluss die Abweichung vom Sollwert möglichst gering bleibt.
+
+Artikel 8
+1
+
+Nach schneereichen Winterperioden wird der Seeabfluss vom 1. März bis am 1. Mai
+kontinuierlich erhöht, was zu einer vorsorglichen Pegelabsenkung führt. Die Erhöhung
+in Abhängigkeit von der Schneehöhe am 1. März bei der Station Trüebsee des Eidg. Institutes für Schnee- und Lawinenforschung (SLF) ist im Anhang 1 definiert.
+
+Artikel 9
+1
+
+Um in den Wintermonaten November bis Februar in der Reuss für laichende Fische eine ausreichende Wasserführung zu gewährleisten, wird der Seeabfluss vom 1. Juli bis
+am 1. November gemäss Beschrieb im Anhang 1 kontinuierlich reduziert und danach bis
+zum 1. März wieder kontinuierlich erhöht. Damit kann der Abfluss in der Reuss von November bis Februar um 1,0 m³/s erhöht werden.
+
+Artikel 10
+1
+
+Übersteigt der Abfluss der Reuss unterhalb der Einmündung der Kleinen Emme den
+Wert von 550 m³/s, werden das Seitenwehr geschlossen und das Kraftwerk ausser
+Betrieb genommen, solange mindestens eine der folgenden Bedingungen erfüllt ist:
+1.
+Der Seepegel liegt unter 434,00 m ü.M.
+2.
+Der Pegel der Kleinen Emme Littau ist steigend und der Seepegel ist fallend.
+3.
+Der Pegel der Kleinen Emme Littau ist steigend und der Pegel der Kleinen Emme
+Werthenstein ist fallend.
+
+3. Abflussaufteilung
+Artikel 11
+1
+
+Der Seeausfluss in die Reuss wird auf folgende Organe aufgeteilt (Anhang 2):
+1.
+Stirnwehr (Nadelwehr: Wehrkote 431,12 m ü.M., Breite variabel, max. 32 m)
+2.
+Längswehr (Nadelwehr: Wehrkote 431,50 m ü.M., Breite variabel, max. 85 m)
+3.
+Seitenwehr (Hydraulisches Wehr, Wehrkote variabel, min. 428,00 m ü.M., Breite
+12,50 m)
+4.
+Turbinen Kraftwerk Mühleplatz (max. 58 m³/s, im Hochwasserfall bei Segelbetrieb max. 10 m³/s)
+
 4
 
-§ 4
+Nr. 764
+
+Artikel 12
 1
 
-Im Falle, dass das aus dem See abfliessende Wasserquantum noch durch eine Anschwellung der Emme so wesentlich vermehrt wird, dass eine Gefährde für die untern
-Reussgegenden sichtlich zu besorgen ist, so soll – in Übereinstimmung mit der im Expertengutachten vom 18. September 1858 ausgesprochenen Ansicht – die Regierung von
-Luzern berechtigt sein, während der gewöhnlich kurzen Dauer der Hochwasserstände
-der Emme mittels des Wehres den Seeausfluss im erforderlichen Masse zu beschränken.
-Diese Einschränkung soll im Maximum jedoch 4000 Kubikfuss 9 pro Sekunde nicht
-überschreiten und jeweilen nicht länger als 24 Stunden dauern.
+Stirn- und Längswehr dienen zur Grobregulierung, das Seitenwehr und das Kraftwerk
+zur Feinregulierung. Die Details über die Abflussaufteilung sind im Anhang 1 geregelt.
 
-§ 5
+4. Sonderfälle
+Artikel 13
 1
 
-Dieses Reglement wird einstweilen für die Dauer von sechs Jahren aufgestellt, nach
-deren Ablauf dasselbe unter Berücksichtigung der inzwischen gemachten Erfahrungen
-einer nochmaligen Prüfung der beteiligten h. Stände unterworfen werden soll.
-2
+Über kurzfristige, betriebsbedingte oder durch unvorhersehbare Gründe erforderliche,
+von der theoretischen Pegel-Abfluss-Beziehung abweichende Abflusseinstellungen entscheidet der Betreiber der Reusswehranlage in Absprache mit dem Eigentümer. Abflusseinstellungen, die zu einem Mehrabfluss in der Reuss führen, werden nur in Absprache
+mit den Unterliegerkantonen Aargau, Zug und Zürich vorgenommen. Der Eigentümer
+meldet Ursache, Umfang und Dauer dieser Sonderfälle raschmöglichst an die Reusswehrkommission.
 
-5
-6
-7
-8
+5. Schlussbestimmung
+Artikel 14
+1
 
-9
-10
-
-Unter Vorbehalt ihrer Vollmachtgeber also vereinbart und unterzeichnet. 10
-
-23 Centimeter 7 Millimeter
-1 Meter 48 Centimeter 2 Millimeter
-60 Centimeter
-«Die Stadtmühlen sind unterm 11. Mai 1875 abgebrannt, an deren Stelle steht nun das 1888 von der
-Korporationsgemeinde erbaute Wasserwerk nebst Gewerbegebäude» (Z III 343).
-108 Kubikmeter
-Dieses Reglement wurde vom Regierungsrat des Kantons Luzern am 21. August 1867 genehmigt.
+Das Wehrreglement tritt nach Zustimmung aller Uferkantone und mit der Inbetriebnahme der ausgebauten Wehranlage in Kraft. Aufgrund der Erfahrungen bei der Anwendung und der Ergebnisse des Monitorings und auf Antrag der Reusswehrkommission
+entscheiden die Uferkantone über Anpassungen am Reglement. Vorbehalten bleibt bei
+allfälligen Anpassungen die Übereinstimmung mit den gesetzlichen Bestimmungen und
+die Durchführung der notwendigen Auflage- und Genehmigungsverfahren.
 
 Nr. 764
 
-3
+5
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
 
 Beschlussdatum
-27.06.1867
+03.07.2007
 
 Inkrafttreten
-22.11.1867
+20.05.2011
 
 Änderung
 Erstfassung
 
 Fundstelle G
-V III 113 | Z III 343
+G 2018-045
 
-4
+6
 
 Nr. 764
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
-27.06.1867
+03.07.2007
 
 Inkrafttreten
-22.11.1867
+20.05.2011
 
 Element
 Erlass
@@ -153,4 +209,35 @@ Erlass
 Erstfassung
 
 Fundstelle G
-V III 113 | Z III 343
+G 2018-045
+
+Anhang 1
+(Stand 20.05.2011)
+
+BEILAGE zum Wehrreglement
+
+Regulierung des Vierwaldstättersees in Luzern, Reusswehranlage in Luzern
+
+Übersicht der Wehrorgane
+
+mittlere
+Reussinsel
+
+Kraftwerk
+Mühleplatz
+Se
+it e
+nw
+
+eh
+r
+
+ss
+Reu
+
+Längswehr
+Stirnwehr
+
+Anhang 2
+
+(Stand 20.05.2011)
