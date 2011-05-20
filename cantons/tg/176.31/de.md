@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "176.31"
 title: "Verordnung des Obergerichts über den Anwaltstarif für Zivil- und Strafsachen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/92893/de"
+version: "2011-05-21"
+source: "https://www.lexfind.ch/tolv/92897/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18519"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ den 1. Januar 2007.
 
 2) Vom GR genehmigt am 5. November 1991.
 
-1/2011
+2/2011
 
 1
 
@@ -91,7 +91,7 @@ Prozess beteiligt;
 d. wenn vor oder während des Prozesses zeitraubende Vergleichsverhandlungen geführt wurden.
 § 4
 1)1 In Prozessen ohne bestimmten Streitwert beträgt die Grundgebühr in
-der Regel Fr. 1 000.– bis Fr. 6 000.–.
+der Regel Fr. 1'000.– -bis Fr. 6'000.–.
 2
 Sind in einem solchen Prozess geldwerte Ansprüche von gesamthaft
 mehr als Fr. 40 000.– streitig, bestimmt sich die Grundgebühr nach § 2.
@@ -102,13 +102,13 @@ die Hälfte reduziert werden.
 Sind mit einem solchen Prozess weitere geldwerte Ansprüche zu behandeln, wird zusätzlich zur Grundgebühr ein Zuschlag von 10 bis 80 Prozent
 der Gebühr gemäss § 2 berechnet.
 
-1) Fassung gemäss V vom 23. September 2010, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss V des Obergerichts vom 23. September 2010, in Kraft gesetzt
 
-2011.
+auf den 1. Januar 2011.
 
 2
 
-1/2011
+2/2011
 
 Anwaltstarif - V des Obergerichts
 
@@ -152,7 +152,7 @@ Rechtsmittelverfahren
 
 den 1. Januar 2007.
 
-1/2011
+2/2011
 
 3
 
@@ -198,9 +198,11 @@ verfahren.
 Im summarischen Verfahren beträgt die Gebühr 10 bis 50 Prozent der
 Gebühr gemäss §§ 2 bis 4.
 2
-Zu dieser Gebühr sind in Eheschutzverfahren ohne bestimmten Streitwert Zuschläge gemäss § 3 möglich.
+Zu dieser Gebühr sind in Eheschutzverfahren ohne bestimmten
+Streitwert Zuschläge gemäss § 3 möglich.
 3
-Für das Verfahren vor der zweiten Instanz gelten dieselben Gebührenansätze wie vor der ersten.
+Für das Verfahren vor der zweiten Instanz gelten dieselben
+Gebührenansätze wie vor der ersten.
 § 11
 Wo nicht ohne weiteres auf den Streitwert abgestellt oder dieser nicht
 leicht ermittelt werden kann, wie namentlich im summarischen Verfahren
@@ -209,13 +211,13 @@ Ansätzen auszugehen.
 § 12
 Die Gebühren umfassen alle Bemühungen mit Ausnahme jener im Vollstreckungsverfahren.
 
-1) Fassung gemäss V vom 23. September 2010, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss V des Obergerichts vom 23. September 2010, in Kraft gesetzt
 
-2011.
+auf den 1. Januar 2011.
 
 4
 
-1/2011
+2/2011
 
 Anwaltstarif - V des Obergerichts
 
@@ -233,6 +235,9 @@ nicht überschritten werden darf. Sie haben eine Schlussrechnung
 einzureichen, welche eine spezifizierte Aufstellung der mandatsbezogenen
 Tätigkeiten einschliesslich Barauslagen enthält. Der Honoraransatz
 beträgt Fr. 200.– pro Stunde.
+2)3 Wird seitens der Strafverfolgungsbehörde auf Wunsch des Beschuldigten ein Anwalt im Sinn von Artikel 159 der Strafprozessordnung 3) aus
+der Pikettliste des Anwaltsverbands beigezogen, übernimmt der Staat die
+Kosten für einen Einsatz von höchstens fünf Stunden gemäss Absatz 2.
 § 14
 Die Barauslagen sind zusätzlich zur Gebühr zu vergüten.
 
@@ -242,7 +247,7 @@ Offizialanwalt
 
 Barauslagen
 
-§ 15 2)
+§ 15 4)
 § 16
 In hängigen Verfahren gelten bis zum Abschluss eines Verfahrensabschnittes vor der betreffenden Instanz die bisherigen Bestimmungen.
 § 17
@@ -253,14 +258,19 @@ Kraft und ersetzt den Gebührentarif vom 7. September 1982.
 
 Schlussbestimmung
 
-1) Fassung gemäss V vom 23. September 2010, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss V des Obergerichts vom 23. September 2010, in Kraft gesetzt
 
-2011.
+auf den 1. Januar 2011.
 
-2) Fassung gemäss V des Obergerichts vom 24. Oktober 2006, in Kraft gesetzt auf
+2) Fassung gemäss V des Obergerichts vom 12. April 2011, in Kraft gesetzt auf
+
+den 21. Mai 2011.
+
+3) SR 312.0
+4) Fassung gemäss V des Obergerichts vom 24. Oktober 2006, in Kraft gesetzt auf
 
 den 1. Januar 2007.
 
-1/2011
+2/2011
 
 5
