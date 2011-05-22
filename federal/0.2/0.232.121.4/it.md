@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Atto di Ginevra del 2 luglio 1999 relativo all'Accordo dell'Aja concernente la registrazione internazionale dei disegni e modelli industriali"
 lang: "it"
-version: "2009-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20090423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20090423-it-pdf-a.pdf"
+version: "2011-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20110523/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20110523-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’11 giugno 20012
 Strumento di ratifica depositato dalla Svizzera l’11 settembre 2002
 Entrato in vigore per la Svizzera il 23 dicembre 2003
 
-(Stato 2 luglio 2009)
+(Stato 23 maggio 2011)
 
 Disposizioni preliminari
 Art. 1
@@ -112,9 +112,10 @@ addizionale all’Atto del 1934;
 
 2
 
-RS 0.232.121.1
+[CS 11 1005; RU 1971 270, 1975 1598, 1984 886, 1987 587, 2004 3885, 2009 3635.
+RU 2010 403]
 RS 0.232.121.2
-RS 0.232.121.11
+[RU 1962 1635, 1975 1598, 1977 225, 1979 157. RU 2010 403]
 
 Registrazione internazionale dei disegni e modelli industriali.
 Atto di Ginevra
@@ -164,7 +165,7 @@ contraente.
 
 RS 0.232.121.12
 RS 0.232.01
-RS 0.632.20, Allagato 1C
+RS 0.632.20, All. 1C
 
 3
 
@@ -1386,7 +1387,7 @@ Il Direttore generale è il depositario del presente Atto.
 
 Proprietà industriale
 
-Campo d’applicazione il 2 luglio 200911
+Campo d’applicazione il 23 maggio 201111
 Stati partecipanti
 
 Ratifica
@@ -1396,6 +1397,8 @@ Albania
 19 febbraio
 Armenia
 13 aprile
+Azerbaigian
+8 settembre
 Bosnia ed Erzegovina
 24 settembre
 Botswana
@@ -1408,16 +1411,22 @@ Croazia
 12 gennaio
 Danimarca
 9 settembre
+Groenlandia
+11 ottobre
 Egitto
 27 maggio
 Estonia
 21 marzo
+Finlandia
+1° febbraio
 Francia
 Dipartimenti e territori
 d’oltre mare
 18 dicembre
 Georgia
 6 maggio
+Germania
+13 novembre
 Ghana
 16 giugno
 Islanda
@@ -1434,33 +1443,30 @@ Macedonia
 22 dicembre
 Moldova*
 19 dicembre
+Monaco
+9 marzo
 Mongolia
 19 ottobre
 Namibia
 31 marzo
-Organisation africaine de
-la propriété intellectuelle (OAPI) 16 giugno
+Norvegia
+17 marzo
 Oman
 4 dicembre
+Organisation africaine de
+la propriété intellectuelle (OAPI) 16 giugno
 Polonia
 2 aprile
 Romania
 11 maggio
 São Tomé e Príncipe
 8 settembre
+Serbia
+9 settembre
 Singapore
 17 gennaio
 Siria
 7 febbraio
-Slovenia
-8 maggio
-Spagna*
-23 settembre
-Svizzera
-11 settembre
-Turchia
-1° ottobre
-
 11
 
 24
@@ -1469,39 +1475,49 @@ Entrata in vigore
 
 2007 A
 2007 A
+2010 A
 2008 A
 2006 A
 2008
 2007 A
 2004
 2008
+2010
 2004 A
 2002
+2011 A
 
 19 maggio
 13 luglio
+8 dicembre
 24 dicembre
 5 dicembre
 7 ottobre
 1° gennaio
 12 aprile
 9 dicembre
+11 gennaio
 27 agosto
 23 dicembre
+1° maggio
 
 2007
 2007
+2010
 2008
 2006
 2008
 2008
 2004
 2008
+2011
 2004
 2003
+2011
 
 2006
 2003
+2009
 2008 A
 2001 A
 2003 A
@@ -1510,11 +1526,15 @@ Entrata in vigore
 2008 A
 2005 A
 2001
+2011
 2007 A
 2004 A
+2010 A
+2008 A
 
 18 marzo
 23 dicembre
+13 febbraio
 16 settembre
 23 dicembre
 23 dicembre
@@ -1523,11 +1543,15 @@ Entrata in vigore
 26 settembre
 22 marzo
 23 dicembre
+9 giugno
 19 gennaio
 30 giugno
+17 giugno
+4 marzo
 
 2007
 2003
+2010
 2008
 2003
 2003
@@ -1536,45 +1560,37 @@ Entrata in vigore
 2008
 2006
 2003
+2011
 2008
 2004
+2010
+2009
 
-2008 A
 2008 A
 2009 A
 2001
 2008 A
+2009 A
 2005 A
 2008 A
-2002
-2003
-2002
-2004
 
 16 settembre
-4 marzo
 2 luglio
 23 dicembre
 8 dicembre
+9 dicembre
 17 aprile
 7 maggio
-23 dicembre
-23 dicembre
-23 dicembre
-1° gennaio
 
 2008
 2009
+2003
+2008
 2009
-2003
-2008
 2005
 2008
-2003
-2003
-2003
-2005
 
+RU 2004 864, 2005 3565, 2007 3841, 2008 4051, 2009 3153 e 2011 2969.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -1586,9 +1602,17 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Slovenia
+Spagna*
+Svizzera
+Turchia
 Ucraina
 Ungheria
 
+8 maggio
+23 settembre
+11 settembre
+1° ottobre
 28 maggio
 1° febbraio
 
@@ -1598,12 +1622,24 @@ Ungheria
 
 Entrata in vigore
 
+2002
+2003
+2002
+2004
 2002 A
 2004
 
 23 dicembre
+23 dicembre
+23 dicembre
+1° gennaio
+23 dicembre
 1° maggio
 
+2003
+2003
+2003
+2005
 2003
 2004
 
