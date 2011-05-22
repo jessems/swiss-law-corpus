@@ -4,8 +4,8 @@ sr: "0.232.112.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/532_532_532"
 title: "Arrangement de Nice concernant la classification internationale des produits et des services aux fins de l'enregistrement des marques, révisé à Genève le 13 mai 1977"
 lang: "fr"
-version: "2008-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20080617/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20080617-fr-pdf-a.pdf"
+version: "2011-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20110523/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20110523-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 16 septembre 19851
 Instrument de ratification déposé par la Suisse le 22 janvier 1986
 Entré en vigueur pour la Suisse le 22 avril 1986
 
-(Etat le 17 juin 2008)
+(Etat le 23 mai 2011)
 
 Art. 1
 
@@ -128,7 +128,7 @@ l’appréciation de l’étendue de la protection de la marque, ni quant à la 
 
 2
 
-Classification internationale des produits et des services –
+Classification internationale des produits et des service.
 Arrangement de Nice revisé à Genève
 
 0.232.112.9
@@ -170,8 +170,7 @@ décide des changements à apporter à la classification;
 
 ii)
 
-adresse aux pays de l’Union particulière des recommandations tendant à
-faciliter l’utilisation de la classification et à en promouvoir l’application uniforme,
+adresse aux pays de l’Union particulière des recommandations tendant à faciliter l’utilisation de la classification et à en promouvoir l’application uniforme,
 
 iii) prend toutes autres mesures qui, sans avoir d’incidences financières sur le
 budget de l’Union particulière ou pour l’Organisation, sont de nature à faciliter l’application de la classification par les pays en développement;
@@ -252,7 +251,7 @@ i) traite de toutes les questions concernant le maintien et le développement de
 
 4
 
-Classification internationale des produits et des services –
+Classification internationale des produits et des service.
 Arrangement de Nice revisé à Genève
 
 0.232.112.9
@@ -304,8 +303,7 @@ toutefois, les décisions de l’Assemblée, à l’exception de celles qui conc
 compter de la date de ladite communication, leur vote ou leur abstention. Si,
 à l’expiration de ce délai, le nombre des pays ayant ainsi exprimé leur vote
 ou leur abstention est au moins égal au nombre de pays qui faisait défaut
-pour que le quorum fût atteint lors de la session, lesdites décisions deviennent exécutoires, pourvu qu’en même temps la majorité nécessaire reste
-acquise.
+pour que le quorum fût atteint lors de la session, lesdites décisions deviennent exécutoires, pourvu qu’en même temps la majorité nécessaire reste acquise.
 
 Modification du 2 oct. 1979.
 
@@ -336,8 +334,7 @@ sont admis à ses réunions en qualité d’observateurs.
 4) a)
 
 L’Assemblée se réunit une fois tous les deux ans7 en session ordinaire sur
-convocation du Directeur général et, sauf cas exceptionnels, pendant la
-même période et au même lieu que l’Assemblée générale de l’Organisation.
+convocation du Directeur général et, sauf cas exceptionnels, pendant la même période et au même lieu que l’Assemblée générale de l’Organisation.
 
 b)
 
@@ -396,7 +393,7 @@ droit de vote, aux délibérations dans ces conférences.
 
 Modification du 2 oct. 1979.
 
-Classification internationale des produits et des services –
+Classification internationale des produits et des service.
 Arrangement de Nice revisé à Genève
 
 Art. 7
@@ -464,8 +461,7 @@ Un pays en retard dans le paiement de ses contributions ne peut exercer son
 droit de vote dans aucun des organes de l’Union particulière si le montant de
 son arriéré est égal ou supérieur à celui des contributions dont il est redevable pour les deux années complètes écoulées.
 Cependant, un tel pays peut être autorisé à conserver l’exercice de son droit
-de vote au sein dudit organe aussi longtemps que ce dernier estime que le
-retard résulte de circonstances exceptionnelles et inévitables.
+de vote au sein dudit organe aussi longtemps que ce dernier estime que le retard résulte de circonstances exceptionnelles et inévitables.
 
 7
 
@@ -500,8 +496,7 @@ de l’Organisation.
 7) a)
 
 L’Accord de siège conclu avec le pays sur le territoire duquel l’Organisation
-a son siège prévoit que, si le fonds de roulement est insuffisant, ce pays
-accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés
+a son siège prévoit que, si le fonds de roulement est insuffisant, ce pays accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés
 entre le pays en cause et l’Organisation.
 
 b)
@@ -530,7 +525,7 @@ quarts des pays qui étaient membres de l’Assemblée au moment où la modifica
 sont membres de l’Assemblée au moment où la modification entre en vigueur ou qui
 8
 
-Classification internationale des produits et des services –
+Classification internationale des produits et des service.
 Arrangement de Nice revisé à Genève
 
 0.232.112.9
@@ -643,7 +638,7 @@ Mondiale de la Propriété Intellectuelle11.
 RS 0.232.04
 RS 0.230
 
-Classification internationale des produits et des services –
+Classification internationale des produits et des service.
 Arrangement de Nice revisé à Genève
 
 c)
@@ -698,7 +693,7 @@ RS 0.232.01/.04
 
 Propriété industrielle
 
-Champ d'application le 17 juin 200813
+Champ d’application le 23 mai 201113
 Etats parties
 
 Ratification
@@ -736,7 +731,8 @@ Estonie
 Etats-Unis
 Finlande
 France
-Départements et territoires d'outre-mer
+Départements et territoires
+d’outre-mer
 Géorgie
 Grèce
 Guinée
@@ -744,7 +740,6 @@ Hongrie
 Irlande
 Islande
 Italie
-Jamaïque
 
 19 juin
 2003 A
@@ -861,7 +856,6 @@ Jamaïque
 31 octobre
 23 décembre
 18 novembre
-7 novembre
 
 22 avril
 28 février
@@ -871,7 +865,6 @@ Jamaïque
 6 février
 9 avril
 19 février
-7 février
 
 1980
 2003
@@ -881,7 +874,6 @@ Jamaïque
 1979
 1995
 1983
-2006
 
 13
 
@@ -895,12 +887,12 @@ Jamaïque
 1978
 1994 A
 1982
-2005 A
 
+RO 1986 543, 1987 702, 1990 797, 2003 3423, 2005 4947, 2008 4049 et 2011 2967.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
-Classification internationale des produits et des services –
+Classification internationale des produits et des service.
 Arrangement de Nice revisé à Genève
 
 0.232.112.9
@@ -914,7 +906,9 @@ succession (S)
 
 Entrée en vigueur
 
+Jamaïque
 Japon
+Jordanie
 Kazakhstan
 Kirghizistan
 Lettonie
@@ -941,6 +935,7 @@ Royaume-Uni
 Russie
 Saint-Kitts-et-Nevis
 Sainte-Lucie
+Serbie
 Singapour
 Slovaquie
 Slovénie
@@ -953,10 +948,11 @@ Tanzanie
 Trinité-et-Tobago
 Turkménistan
 Turquie
-Ukraine
-Uruguay
 
+7 novembre 2005 A
 17 novembre 1989 A
+14 août
+2008 A
 24 janvier
 2002 A
 10 septembre 1998 A
@@ -998,6 +994,7 @@ Uruguay
 27 juillet
 2005 A
 18 décembre 2000 A
+17 septembre 2010 A
 18 décembre 1998 A
 30 décembre 1992 S
 12 juin
@@ -1016,12 +1013,12 @@ Uruguay
 7 mars
 2006 A
 1er octobre 1995 A
-29 septembre 2000 A
-19 octobre
-1999 A
 
+7 février
+2006
 20 février
 1990
+14 novembre 2008
 24 avril
 2002
 10 décembre 1998
@@ -1068,6 +1065,7 @@ Uruguay
 2005
 18 mars
 2001
+17 décembre 2010
 18 mars
 1999
 1er janvier
@@ -1089,14 +1087,33 @@ Uruguay
 2006
 1er janvier
 1996
-29 décembre 2000
-19 janvier
-2000
 
 13
 
 0.232.112.9
 
+Propriété industrielle
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Ukraine
+Uruguay
+
+29 septembre 2000 A
+19 octobre
+1999 A
+
+29 décembre
+19 janvier
+
 14
 
-Propriété industrielle
+2000
+2000
