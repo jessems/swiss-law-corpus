@@ -4,8 +4,8 @@ sr: "0.232.112.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/532_532_532"
 title: "Abkommen von Nizza über die internationale Klassifikation von Waren und Dienstleistungen für die Eintragung von Marken, revidiert in Genf am 13. Mai 1977"
 lang: "de"
-version: "2008-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20080617/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20080617-de-pdf-a.pdf"
+version: "2011-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20110523/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20110523-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 16. September 19851
 Schweizerische Ratifikationsurkunde hinterlegt am 22. Januar 1986
 In Kraft getreten für die Schweiz am 22. April 1986
 
-(Stand am 17. Juni 2008)
+(Stand am 23. Mai 2011)
 
 Art. 1
 
@@ -48,8 +48,7 @@ i)
 die Klassifikation, die 1971 von dem im Übereinkommen zur Errichtung der
 Weltorganisation für geistiges Eigentum2 vorgesehenen Internationalen Büro
 für geistiges Eigentum (im folgenden als «Internationales Büro» bezeichnet)
-veröffentlicht wurde, wobei jedoch davon auszugehen ist, dass die der Klasseneinteilung in dieser Veröffentlichung beigefügten erläuternden Anmerkungen solange als vorläufig und als Empfehlungen anzusehen sind, bis
-erläuternde Anmerkungen zur Klasseneinteilung von dem in Artikel 3
+veröffentlicht wurde, wobei jedoch davon auszugehen ist, dass die der Klasseneinteilung in dieser Veröffentlichung beigefügten erläuternden Anmerkungen solange als vorläufig und als Empfehlungen anzusehen sind, bis erläuternde Anmerkungen zur Klasseneinteilung von dem in Artikel 3
 erwähnten Sachverständigenausschuss erstellt werden;
 
 ii)
@@ -82,9 +81,8 @@ Die in Absatz 3 Ziffer i) bezeichnete Klassifikation mit den in Absatz 3
 Ziffer ii) bezeichneten Änderungen und Ergänzungen, die vor dem Zeitpunkt, zu dem diese Fassung des Abkommens zur Unterzeichnung aufgelegt
 wird, in Kraft getreten sind, ist in einer beim Generaldirektor der Weltorganisation für geistiges Eigentum (im folgenden als «Generaldirektor» und als
 «Organisation» bezeichnet) hinterlegten Urschrift in französischer Sprache
-enthalten. Die in Absatz 3 Ziffer il) bezeichneten Änderungen und Ergänzungen, die nach dem Zeitpunkt, zu dem diese Fassung des Abkommens zur
-Unterzeichnung aufgelegt wird, in Kraft treten, werden ebenfalls in einer
-Urschrift in französischer Sprache beim Generaldirektor hinterlegt.
+enthalten. Die in Absatz 3 Ziffer ii) bezeichneten Änderungen und Ergänzungen, die nach dem Zeitpunkt, zu dem diese Fassung des Abkommens zur
+Unterzeichnung aufgelegt wird, in Kraft treten, werden ebenfalls in einer Urschrift in französischer Sprache beim Generaldirektor hinterlegt.
 
 b)
 
@@ -95,8 +93,7 @@ wird beim Generaldirektor hinterlegt.
 
 c)
 
-Die in Absatz 3 Ziffer iii) bezeichneten Abänderungen werden in einer
-Urschrift in englischer und französischer Sprache beim Generaldirektor hinterlegt.
+Die in Absatz 3 Ziffer iii) bezeichneten Abänderungen werden in einer Urschrift in englischer und französischer Sprache beim Generaldirektor hinterlegt.
 
 6) Amtliche Texte der Klassifikation werden vom Generaldirektor nach Beratung
 mit den beteiligten Regierungen entweder auf Grund einer von diesen Regierungen
@@ -108,8 +105,7 @@ Artikel 5 genannte Versammlung bestimmen kann.
 eine der Sprache, in der sie abgefasst ist, entsprechende Ordnungsnummer an sowie
 i)
 
-bei der in englischer Sprache abgefassten alphabetischen Liste die Ordnungsnummer, die dieselbe Bezeichnung in der in französischer Sprache
-abgefassten alphabetischen Liste hat, und umgekehrt;
+bei der in englischer Sprache abgefassten alphabetischen Liste die Ornungsnummer, die dieselbe Bezeichnung in der in französischer Sprache abgefassten alphabetischen Liste hat, und umgekehrt;
 
 ii)
 
@@ -152,15 +148,12 @@ zum Schutz des gewerblichen Eigentums5 sind, einladen, sich in den Sitzungen des
 
 b)
 
-Der Generaldirektor lädt die auf dem Gebiet der Marken spezialisierten zwischenstaatlichen Organisationen, von deren Mitgliedländern mindestens
-eines dem besonderen Verband angehört, ein, sich in den Sitzungen des
-Sachverständigenausschusses durch Beobachter vertreten zu lassen.
+Der Generaldirektor lädt die auf dem Gebiet der Marken spezialisierten zwischenstaatlichen Organisationen, von deren Mitgliedländern mindestens eines dem besonderen Verband angehört, ein, sich in den Sitzungen des Sachverständigenausschusses durch Beobachter vertreten zu lassen.
 
 c)
 
-Der Generaldirektor kann und, wenn der Sachverständigenausschuss es
-beantragt, wird Vertreter anderer zwischenstaatlicher und internationaler
-nichtstaatlicher Organisationen einladen, an den sie interessierenden Beratungen teilzunehmen.
+Der Generaldirektor kann und, wenn der Sachverständigenausschuss es beantragt, wird Vertreter anderer zwischenstaatlicher und internationaler nichtstaatlicher Organisationen einladen, an den sie interessierenden Beratungen
+teilzunehmen.
 
 3) Der Sachverständigenausschuss
 i)
@@ -209,13 +202,11 @@ b)
 Beschlüsse über die Annahme von Änderungen der Klassifikation bedürfen
 einer Mehrheit von vier Fünfteln der vertretenen und abstimmenden Länder
 des besonderen Verbandes. Als Änderung ist jede Überführung von Waren
-oder Dienstleistungen aus einer Klasse in eine andere oder jede Bildung
-einer neuen Klasse anzusehen.
+oder Dienstleistungen aus einer Klasse in eine andere oder jede Bildung einer neuen Klasse anzusehen.
 
 c)
 
-Die in Absatz 4 genannte Geschäftsordnung sieht, ausser in besonderen Fällen, vor, dass die Annahme von Änderungen der Klassifikation am Ende
-bestimmter Zeiträume erfolgt; die Länge jedes Zeitraums wird vom Sachverständigenausschuss festgesetzt.
+Die in Absatz 4 genannte Geschäftsordnung sieht, ausser in besonderen Fällen, vor, dass die Annahme von Änderungen der Klassifikation am Ende bestimmter Zeiträume erfolgt; die Länge jedes Zeitraums wird vom Sachverständigenausschuss festgesetzt.
 
 8) Stimmenthaltung gilt nicht als Stimmabgabe.
 Art. 4
@@ -276,29 +267,26 @@ zur Verwirklichung der Ziele des besonderen Verbandes für zweckdienlich hält;
 vii) bestimmt, welche Nichtmitgliedländer des besonderen Verbandes, welche zwischenstaatlichen und welche internationalen nichtstaatlichen
 Organisationen zu ihren Sitzungen als Beobachter zugelassen werden;
 viii) beschliesst Änderungen der Artikel 5 bis 8;
-ix) nimmt jede andere Handlung vor, die zur Erreichung der Ziele des
-besonderen Verbandes geeignet ist;
-x) nimmt alle anderen Aufgaben wahr, die sich aus diesem Abkommen
-ergeben.
+ix) nimmt jede andere Handlung vor, die zur Erreichung der Ziele des besonderen Verbandes geeignet ist;
+x) nimmt alle anderen Aufgaben wahr, die sich aus diesem Abkommen ergeben.
 
 b)
 
 Über Fragen, die auch für andere von der Organisation verwaltete Verbände
 von Interesse sind, entscheidet die Versammlung nach Anhörung des Koordinierungsausschusses der Organisation.
 
-3) a)
-
 6
-
-Jedes Mitgliedland der Versammlung verfügt über eine Stimme.
 
 Gemäss Beschluss der Versammlung vom 2. Okt. 1979.
 
 5
 
 0.232.112.9
+3) a)
 
 Gewerblicher Rechtsschutz
+
+Jedes Mitgliedland der Versammlung verfügt über eine Stimme.
 
 b)
 
@@ -313,11 +301,9 @@ als die Hälfte, aber mindestens ein Drittel der Mitgliedländer der Versammlung
 über das Verfahren der Versammlung nur dann wirksam, wenn die folgenden Bedingungen erfüllt sind: Das Internationale Büro teilt diese Beschlüsse
 den Mitgliedländern der Versammlung mit, die nicht vertreten waren, und
 lädt sie ein, innerhalb einer Frist von drei Monaten vom Zeitpunkt der Mitteilung an schriftlich ihre Stimme oder Stimmenthaltung bekanntzugeben.
-Entspricht nach Ablauf der Frist die Zahl der Länder, die auf diese Weise
-ihre Stimme oder Stimmenthaltung bekanntgegeben haben, mindestens der
+Entspricht nach Ablauf der Frist die Zahl der Länder, die auf diese Weise ihre Stimme oder Stimmenthaltung bekanntgegeben haben, mindestens der
 Zahl der Länder, die für die Erreichung des Quorums während der Tagung
-gefehlt hatte, so werden die Beschlüsse wirksam, sofern gleichzeitig die
-erforderliche Mehrheit noch vorhanden ist.
+gefehlt hatte, so werden die Beschlüsse wirksam, sofern gleichzeitig die erforderliche Mehrheit noch vorhanden ist.
 
 d)
 
@@ -329,8 +315,7 @@ Stimmenthaltung gilt nicht als Stimmabgabe.
 
 f)
 
-Ein Delegierter kann nur ein Land vertreten und nur in dessen Namen
-abstimmen.
+Ein Delegierter kann nur ein Land vertreten und nur in dessen Namen abstimmen.
 
 g)
 
@@ -340,8 +325,7 @@ sind, werden zu den Sitzungen der Versammlung als Beobachter zugelassen.
 4) a)
 
 Die Versammlung tritt nach Einberufung durch den Generaldirektor alle
-zwei7 Jahre einmal zu einer ordentlichen Tagung zusammen, und zwar,
-abgesehen von aussergewöhnlichen Fällen, zu derselben Zeit und an demselben Ort wie die Generalversammlung der Organisation.
+zwei7 Jahre einmal zu einer ordentlichen Tagung zusammen, und zwar, abgesehen von aussergewöhnlichen Fällen, zu derselben Zeit und an demselben Ort wie die Generalversammlung der Organisation.
 
 b)
 
@@ -355,30 +339,28 @@ Die Tagesordnung jeder Tagung wird vom Generaldirektor vorbereitet.
 
 5) Die Versammlung gibt sich eine Geschäftsordnung.
 Art. 6
-
-Internationales Büro
-
 1) a)
-
-Die Verwaltungsaufgaben des besonderen Verbandes werden vom Internationalen Büro wahrgenommen.
-
-b)
-
-Das Internationale Büro bereitet insbesondere die Sitzungen der Versammlung und des Sachverständigenausschusses sowie aller anderen Sachverständigenausschüsse und Arbeitsgruppen, die die Versammlung oder der Sachverständigenausschuss bilden kann, vor und besorgt das Sekretariat dieser
-Organe.
 
 7
 
 6
+
+Internationales Büro
+Die Verwaltungsaufgaben des besonderen Verbandes werden vom Internationalen Büro wahrgenommen.
 
 Gemäss Beschluss der Versammlung vom 2. Okt. 1979.
 
 Internationale Klassifikation von Waren und Dienstleistungen.
 Abk. von Nizza, revidiert in Genf
 
-c)
-
 0.232.112.9
+
+b)
+
+Das Internationale Büro bereitet insbesondere die Sitzungen der Versammlung und des Sachverständigenausschusses sowie aller anderen Sachverständigenausschüsse und Arbeitsgruppen, die die Versammlung oder der Sachverständigenausschuss bilden kann, vor und besorgt das Sekretariat dieser
+Organe.
+
+c)
 
 Der Generaldirektor ist der höchste Beamte des besonderen Verbandes und
 vertritt diesen Verband.
@@ -412,8 +394,7 @@ Der besondere Verband hat einen Haushaltsplan.
 b)
 
 Der Haushaltsplan des besonderen Verbandes umfasst die eigenen Einnahmen und Ausgaben des besonderen Verbandes, dessen Beitrag zum Haushaltsplan der gemeinsamen Ausgaben der Verbände sowie gegebenenfalls
-den dem Haushaltsplan der Konferenz der Organisation zur Verfügung
-gestellten Betrag.
+den dem Haushaltsplan der Konferenz der Organisation zur Verfügung gestellten Betrag.
 
 c)
 
@@ -424,11 +405,6 @@ Anteil des besonderen Verbandes an diesen gemeinsamen Ausgaben entspricht dem In
 2) Der Haushaltsplan des besonderen Verbandes wird unter Berücksichtigung der
 Notwendigkeit seiner Abstimmung mit den Haushaltsplänen der anderen von der
 Organisation verwalteten Verbände aufgestellt.
-3) Der Haushaltsplan des besonderen Verbandes umfasst folgende Einnahmen:
-i) Beiträge der Länder des besonderen Verbandes;
-ii) Gebühren und Beträge für Dienstleistungen des Internationalen Büros
-im Rahmen des besonderen Verbandes;
-iii) Verkaufserlöse und andere Einkünfte aus Veröffentlichungen des Internationalen Büros, die den besonderen Verband betreffen;
 
 7
 
@@ -436,6 +412,11 @@ iii) Verkaufserlöse und andere Einkünfte aus Veröffentlichungen des Internati
 
 Gewerblicher Rechtsschutz
 
+3) Der Haushaltsplan des besonderen Verbandes umfasst folgende Einnahmen:
+i) Beiträge der Länder des besonderen Verbandes;
+ii) Gebühren und Beträge für Dienstleistungen des Internationalen Büros
+im Rahmen des besonderen Verbandes;
+iii) Verkaufserlöse und andere Einkünfte aus Veröffentlichungen des Internationalen Büros, die den besonderen Verband betreffen;
 iv) Schenkungen, Vermächtnisse und Zuwendungen;
 v) Mieten, Zinsen und andere verschiedene Einkünfte.
 4) a)
@@ -466,9 +447,7 @@ Organ weiter auszuüben, wenn und solange es überzeugt ist, dass der Zahlungsr�
 
 e)
 
-Wird der Haushaltsplan nicht vor Beginn eines neuen Rechnungsjahres
-beschlossen, so wird der Haushaltsplan des Vorjahres nach Massgabe der
-Finanzvorschriften übernommen.
+Wird der Haushaltsplan nicht vor Beginn eines neuen Rechnungsjahres beschlossen, so wird der Haushaltsplan des Vorjahres nach Massgabe der Finanzvorschriften übernommen.
 
 5) Die Höhe der Gebühren und Beträge für Dienstleistungen des Internationalen
 Büros im Rahmen des besonderen Verbandes wird vom Generaldirektor festgesetzt,
@@ -488,6 +467,13 @@ c)
 
 Dieses Verhältnis und die Zahlungsbedingungen werden von der Versammlung auf Vorschlag des Generaldirektors und nach Äusserung des Koordinierungsausschusses der Organisation festgesetzt.
 
+8
+
+Internationale Klassifikation von Waren und Dienstleistungen.
+Abk. von Nizza, revidiert in Genf
+
+0.232.112.9
+
 7) a)
 
 Das Abkommen über den Sitz, das mit dem Land geschlossen wird, in
@@ -496,14 +482,7 @@ Land Vorschüsse gewährt, wenn der Betriebsmittelfonds nicht ausreicht. Die
 Höhe dieser Vorschüsse und die Bedingungen, unter denen sie gewährt werden, sind in jedem Fall Gegenstand besonderer Vereinbarungen zwischen
 diesem Land und der Organisation.
 
-8
-
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Genf
-
 b)
-
-0.232.112.9
 
 Das unter Buchstabe a) bezeichnete Land und die Organisation sind berechtigt, die Verpflichtung zur Gewährung von Vorschüssen durch schriftliche
 Notifikation zu kündigen. Die Kündigung wird drei Jahre nach Ablauf des
@@ -539,14 +518,6 @@ Ratifikation und Beitritt; Inkrafttreten
 1) Jedes Land des besonderen Verbandes kann diese Fassung des Abkommens
 ratifizieren, wenn es sie unterzeichnet hat, oder ihr beitreten, wenn es sie nicht
 unterzeichnet hat.
-2) Jedes dem besonderen Verband nicht angehörende Vertragsland der Pariser
-Verbandsübereinkunft zum Schutz des gewerblichen Eigentums8 kann dieser Fassung des Abkommens beitreten und dadurch ein Land des besonderen Verbandes
-werden.
-3) Die Ratifikations- und Beitrittsurkunden werden beim Generaldirektor hinterlegt.
-
-8
-
-SR 0.232.01/.04
 
 9
 
@@ -554,14 +525,17 @@ SR 0.232.01/.04
 
 Gewerblicher Rechtsschutz
 
+2) Jedes dem besonderen Verband nicht angehörende Vertragsland der Pariser
+Verbandsübereinkunft zum Schutz des gewerblichen Eigentums8 kann dieser Fassung des Abkommens beitreten und dadurch ein Land des besonderen Verbandes
+werden.
+3) Die Ratifikations- und Beitrittsurkunden werden beim Generaldirektor hinterlegt.
 4) a)
 
 Diese Fassung des Abkommens tritt drei Monate, nachdem die folgenden
 Bedingungen erfüllt sind, in Kraft:
 i) sechs oder mehr Länder haben ihre Ratifikations- oder Beitrittsurkunden hinterlegt;
 ii) mindestens drei dieser Länder sind Länder, die zu dem Zeitpunkt, zu
-dem diese Fassung zur Unterzeichnung aufgelegt wird, Länder des
-besonderen Verbandes sind.
+dem diese Fassung zur Unterzeichnung aufgelegt wird, Länder des besonderen Verbandes sind.
 
 b)
 
@@ -586,30 +560,31 @@ Art. 11
 
 Revision
 
-1) Dieses Abkommen kann von Zeit zu Zeit von Konferenzen der Länder des
-besonderen Verbandes Revisionen unterzogen werden.
+1) Dieses Abkommen kann von Zeit zu Zeit von Konferenzen der Länder des besonderen Verbandes Revisionen unterzogen werden.
 2) Die Einberufung einer Revisionskonferenz wird von der Versammlung beschlossen.
 3) Die Artikel 5 bis 8 können entweder durch eine Revisionskonferenz oder nach
 Artikel 8 geändert werden.
+
+8
+9
+
+10
+
+SR 0.232.01/.04
+SR 0.232.01/.04
+
+Internationale Klassifikation von Waren und Dienstleistungen.
+Abk. von Nizza, revidiert in Genf
+
 Art. 12
+
+0.232.112.9
 
 Kündigung
 
 1) Jedes Land kann diese Fassung des Abkommens durch eine an den Generaldirektor gerichtete Notifikation kündigen. Diese Kündigung bewirkt zugleich die
 Kündigung aller früheren Fassungen dieses Abkommens, die das kündigende Land
 ratifiziert hat oder denen es beigetreten ist, und hat nur Wirkung für das Land, das
-
-9
-
-10
-
-SR 0.232.01/.04
-
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Genf
-
-0.232.112.9
-
 sie erklärt hat; für die übrigen Länder des besonderen Verbandes bleibt das Abkommen in Kraft und wirksam.
 2) Die Kündigung wird ein Jahr nach dem Tag wirksam, an dem die Notifikation
 beim Generaldirektor eingegangen ist.
@@ -647,14 +622,9 @@ italienischer und portugiesischer Sprache sowie in anderen Sprachen erstellt,
 welche die Versammlung bestimmen kann.
 
 2) Diese Fassung des Abkommens liegt bis zum 31. Dezember 1977 zur Unterzeichnung auf.
-3) a)
 
 10
 11
-
-Der Generaldirektor übermittelt zwei von ihm beglaubigte Abschriften des
-unterzeichneten Textes dieser Fassung des Abkommens den Regierungen aller Länder des besonderen Verbandes sowie der Regierung jedes anderen
-Landes, die es verlangt.
 
 SR 0.232.04
 SR 0.230
@@ -663,9 +633,15 @@ SR 0.230
 
 0.232.112.9
 
-b)
-
 Gewerblicher Rechtsschutz
+
+3) a)
+
+Der Generaldirektor übermittelt zwei von ihm beglaubigte Abschriften des
+unterzeichneten Textes dieser Fassung des Abkommens den Regierungen aller Länder des besonderen Verbandes sowie der Regierung jedes anderen
+Landes, die es verlangt.
+
+b)
 
 Der Generaldirektor übermittelt zwei von ihm beglaubigte Abschriften jeder
 Änderung dieser Fassung des Abkommens den Regierungen aller Länder des
@@ -707,13 +683,12 @@ SR 0.232.01/.04
 Internationale Klassifikation von Waren und Dienstleistungen.
 Abk. von Nizza, revidiert in Genf
 
-Geltungsbereich am 17. Juni 200813
+Geltungsbereich am 23. Mai 201113
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -748,13 +723,11 @@ Island
 Italien
 Jamaika
 Japan
+Jordanien
 Kasachstan
 Kirgisistan
 Korea (Nord-)
 Korea (Süd-)
-Kroatien
-Kuba
-Lettland
 
 18. März
 2005 B
@@ -844,6 +817,8 @@ Lettland
 18. November 1982
 7. November 2005 B
 17. November 1989 B
+14. August
+2008 B
 24. Januar
 2002 B
 10. September 1998 B
@@ -851,10 +826,6 @@ Lettland
 1997 B
 8. Oktober
 1998 B
-28. Juli
-1992 N
-26. September 1995 B
-29. September 1994 B
 
 22. April
 1980
@@ -872,6 +843,7 @@ Lettland
 2006
 20. Februar
 1990
+14. November 2008
 24. April
 2002
 10. Dezember 1998
@@ -879,16 +851,12 @@ Lettland
 1997
 8. Januar
 1999
-8. Oktober
-1991
-26. Dezember 1995
-1. Januar
-1995
 
 13
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1986 544, 1987 702, 1990 797, 2003 3423, 2005 4947, 2008 4049 und 2011 2967.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 13
 
@@ -900,11 +868,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kroatien
+Kuba
+Lettland
 Liechtenstein
 Litauen
 Luxemburg
@@ -926,6 +896,7 @@ Rumänien
 Russland
 Schweden
 Schweiz
+Serbien
 Singapur
 Slowakei
 Slowenien
@@ -944,9 +915,11 @@ Ukraine
 Ungarn
 Uruguay
 Usbekistan
-Vereinigte Staaten
-Vereinigtes Königreich
 
+28. Juli
+1992 N
+26. September 1995 B
+29. September 1994 B
 14. November 1986 B
 22. November 1996 B
 16. September 1983
@@ -981,6 +954,7 @@ Vereinigtes Königreich
 6. November 1978
 22. Januar
 1986
+17. September 2010 B
 18. Dezember 1998 B
 30. Dezember 1992 N
 12. Juni
@@ -1010,10 +984,12 @@ Vereinigtes Königreich
 1999 B
 12. Oktober
 2001 B
-29. November 1983
-30. März
-1979
 
+8. Oktober
+1991
+26. Dezember 1995
+1. Januar
+1995
 14. Februar
 1987
 22. Februar
@@ -1051,6 +1027,7 @@ Vereinigtes Königreich
 1979
 22. April
 1986
+17. Dezember 2010
 18. März
 1999
 1. Januar
@@ -1083,9 +1060,39 @@ Vereinigtes Königreich
 2000
 12. Januar
 2002
-29. Februar
-1984
-3. Juli
-1979
 
 14
+
+0.232.112.9
+
+Internationale Klassifikation von Waren und Dienstleistungen.
+Abk. von Nizza, revidiert in Genf
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Vereinigte Staaten
+Vereinigtes Königreich
+
+29. November 1983
+30. März
+1979
+
+29. Februar
+3. Juli
+
+1984
+1979
+
+15
+
+0.232.112.9
+
+16
+
+Gewerblicher Rechtsschutz

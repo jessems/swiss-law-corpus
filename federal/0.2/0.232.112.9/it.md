@@ -4,13 +4,12 @@ sr: "0.232.112.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/532_532_532"
 title: "Accordo di Nizza sulla classificazione internazionale dei prodotti e dei servizi ai fini della registrazione dei marchi, riveduto a Ginevra il 13 maggio 1977"
 lang: "it"
-version: "2008-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20080617/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20080617-it-pdf-a.pdf"
+version: "2011-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20110523/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20110523-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.232.112.9
-
 Traduzione1
 
 Accordo di Nizza
@@ -22,7 +21,7 @@ Approvato dall’Assemblea federale il 16 settembre 19852
 Istrumenti di ratificazione depositati dalla Svizzera il 22 gennaio 1986
 Entrato in vigore per la Svizzera il 22 aprile 1986
 
-(Stato 17 giugno 2008)
+(Stato 23 maggio 2011)
 
 Art. 1
 
@@ -56,8 +55,6 @@ ii)
 
 le modificazioni e le aggiunte che sono entrate in vigore, conformemente
 all’articolo 4.1) dell’Accordo di Nizza del 15 giugno 19574 e dell’Atto di
-Stoccolma del 14 luglio 19675 di tale Accordo, prima dell’entrata in vigore
-del presente Atto;
 
 RU 1986 532; FF 1985 I 481
 1
@@ -69,8 +66,6 @@ RU 1986 531
 RS 0.230
 4
 RS 0.232.112.7
-5
-RS 0.232.112.8
 
 1
 
@@ -78,6 +73,8 @@ RS 0.232.112.8
 
 Proprietà industriale
 
+Stoccolma del 14 luglio 19675 di tale Accordo, prima dell’entrata in vigore
+del presente Atto;
 iii) i cambiamenti apportati successivamente in virtù dell’articolo 3 del presente
 Atto e che entrano in vigore conformemente all’articolo 4.1) del presente
 Atto.
@@ -115,6 +112,11 @@ Governi, sia facendo ricorso a qualsiasi altro mezzo che non abbia alcuna incide
 finanziaria sul bilancio dell’Unione particolare o per l’Organizzazione.
 7) La lista alfabetica menziona, per ciascuna indicazione di prodotto o di servizio,
 un numero d’ordine proprio alla lingua nella quale essa è preparata, accompagnato:
+
+5
+
+2
+
 i)
 
 se si tratta della lista alfabetica in lingua inglese, dal numero d’ordine che la
@@ -127,21 +129,20 @@ se si tratta di una lista alfabetica preparata conformemente al paragrafo 6, dal
 numero d’ordine che la stessa indicazione comporta nella lista alfabetica
 preparata in lingua francese o nella lista alfabetica preparata in lingua inglese.
 
+RS 0.232.112.8
+
+Classificazione internazionale dei prodotti e
+dei servizi. Acc. di Nizza riveduto a Ginevra
+
 Art. 2
+
+0.232.112.9
 
 Portata giuridica e applicazione della classificazione
 
 1) Fatti salvi gli obblighi imposti dal presente Accordo, la portata della classificazione è quella attribuitale da ciascun Paese dell’Unione particolare. In modo particolare, la classificazione non vincola i Paesi dell’Unione particolare né quanto alla
 valutazione della portata della protezione del marchio, né quanto al riconoscimento
 dei marchi di servizio.
-
-2
-
-Classificazione internazionale dei prodotti e
-dei servizi. Acc. di Nizza riveduto a Ginevra
-
-0.232.112.9
-
 2) Ciascun Paese dell’Unione particolare si riserva la facoltà di applicare la classificazione a titolo di sistema principale o di sistema ausiliario.
 3) Le Amministrazioni competenti dei Paesi dell’Unione particolare faranno figurare, nei titoli e nelle pubblicazioni ufficiali delle registrazioni dei marchi, i numeri
 delle classi della classificazione alle quali appartengono i prodotti o i servizi per i
@@ -174,6 +175,9 @@ rappresentanti d’altre organizzazioni intergovernative e di organizzazioni
 internazionali non governative a prendere parte alle discussioni che le interessano.
 
 3) Il Comitato d’esperti:
+
+6
+
 i)
 
 decide i cambiamenti da apportare alla classificazione;
@@ -183,16 +187,6 @@ ii)
 indirizza ai Paesi dell’Unione particolare raccomandazioni tendenti a facilitare l’utilizzazione della classificazione e a promuovere l’applicazione
 uniforme;
 
-iii) adotta ogni altra misura che, senza avere incidenza finanziaria sul bilancio
-dell’Unione particolare o per l’Organizzazione, sia di natura tale da facilitare
-l’applicazione della classificazione da parte dei Paesi in sviluppo;
-iv) è abilitato a istituire sottocomitati e gruppi di lavoro.
-4) Il Comitato d’esperti adotta il proprio regolamento interno. Quest’ultimo dà la
-possibilità alle organizzazioni intergovernative di cui al paragrafo 2 b) che possono
-apportare un contributo sostanziale allo sviluppo della classificazione di prendere
-parte alle riunioni dei sottocomitati e gruppi di lavoro del Comitato d’esperti.
-6
-
 RS 0.232.01/.04
 
 3
@@ -201,6 +195,14 @@ RS 0.232.01/.04
 
 Proprietà industriale
 
+iii) adotta ogni altra misura che, senza avere incidenza finanziaria sul bilancio
+dell’Unione particolare o per l’Organizzazione, sia di natura tale da facilitare
+l’applicazione della classificazione da parte dei Paesi in sviluppo;
+iv) è abilitato a istituire sottocomitati e gruppi di lavoro.
+4) Il Comitato d’esperti adotta il proprio regolamento interno. Quest’ultimo dà la
+possibilità alle organizzazioni intergovernative di cui al paragrafo 2 b) che possono
+apportare un contributo sostanziale allo sviluppo della classificazione di prendere
+parte alle riunioni dei sottocomitati e gruppi di lavoro del Comitato d’esperti.
 5) Le proposte di cambiamenti che devono essere apportate alla classificazione
 possono essere fatte dall’amministrazione competente di ogni Paese dell’Unione
 particolare, dall’Ufficio internazionale, dalle organizzazioni intergovernative rappresentate nel Comitato d’esperti in virtù del paragrafo 2 b) e da ogni Paese o organizzazione specialmente invitata dal Comitato d’esperti a formulare tali proposte. Le
@@ -239,7 +241,15 @@ adottato.
 2) L’Ufficio internazionale incorpora nella classificazione i cambiamenti entrati in
 vigore. Tali cambiamenti sono l’oggetto d’avvisi pubblicati nei periodici indicati
 dall’Assemblea contemplata all’articolo 5.
+
+4
+
+Classificazione internazionale dei prodotti e
+dei servizi. Acc. di Nizza riveduto a Ginevra
+
 Art. 5
+
+0.232.112.9
 
 Assemblea dell’Unione particolare
 
@@ -261,17 +271,7 @@ Le spese di ciascuna delegazione sono a carico del governo che l’ha designata.
 Fatte salve le disposizioni degli articoli 3 e 4, l’Assemblea:
 i) tratta di tutte le questioni concernenti il mantenimento e Io sviluppo
 dell’Unione particolare e l’applicazione del presente Accordo;
-
-4
-
-Classificazione internazionale dei prodotti e
-dei servizi. Acc. di Nizza riveduto a Ginevra
-
-0.232.112.9
-
-ii)
-
-impartisce all’Ufficio internazionale le direttive concernenti la preparazione delle conferenze di revisione, tenuto debito conto delle osservazioni dei Paesi dell’Unione particolare che non hanno ratificato il
+ii) impartisce all’Ufficio internazionale le direttive concernenti la preparazione delle conferenze di revisione, tenuto debito conto delle osservazioni dei Paesi dell’Unione particolare che non hanno ratificato il
 presente Atto o non vi hanno aderito;
 iii) esamina e approva i rapporti e le attività del Direttore generale
 dell’Organizzazione (denominato qui di seguito: «Direttore generale»)
@@ -288,12 +288,14 @@ viii) adotta le modificazioni degli articoli da 5 a 8;
 ix) intraprende ogni altra azione appropriata intesa al conseguimento degli
 scopi dell’Unione particolare;
 x) svolge ogni altro compito derivante dal presente Accordo.
-b)
 
-3) a)
+b)
 
 L’Assemblea statuisce su questioni che interessano anche altre Unioni
 amministrate dall’Organizzazione, dopo aver consultato il Comitato di coordinamento dell’Organizzazione.
+
+3) a)
+
 Ciascun Paese membro dell’Assemblea dispone di un voto.
 
 b)
@@ -306,6 +308,12 @@ Nonostante le disposizioni del comma b), qualora il numero dei Paesi rappresenta
 un terzo dei Paesi membri dell’Assemblea, questa può deliberare; tuttavia, le
 risoluzioni dell’Assemblea, eccettuate quelle concernenti la procedura,
 divengono esecutorie solo quando siano soddisfatte le condizioni seguenti:
+5
+
+0.232.112.9
+
+Proprietà industriale
+
 l’Ufficio internazionale comunica dette risoluzioni ai Paesi membri
 dell’Assemblea che non erano rappresentati, invitandoli a esprimere per
 iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro
@@ -313,7 +321,6 @@ astensione. Se, allo scadere del termine, il numero dei Paesi che hanno
 espresso il loro voto o la loro astensione risulta almeno uguale al numero dei
 Paesi mancanti per il conseguimento del quorum durante la sessione, le dette
 risoluzioni divengono esecutorie, purché nel contempo sia acquisita la maggioranza necessaria.
-
 d)
 
 Fatte salve le disposizioni dell’articolo 8.2), l’Assemblea decide con la
@@ -322,12 +329,6 @@ maggioranza dei due terzi dei voti espressi.
 e)
 
 L’astensione non è considerata come voto.
-
-5
-
-0.232.112.9
-
-Proprietà industriale
 
 f)
 
@@ -378,6 +379,14 @@ rappresenta.
 senza diritto di voto, a tutte le riunioni dell’Assemblea, del Comitato d’esperti e di
 qualsiasi altro comitato d’esperti o gruppo di lavoro che l’Assemblea o il Comitato
 d’esperti può creare. Il Direttore generale o un membro del personale da lui designato è, d’ufficio, segretario di questi organi.
+
+6
+
+Classificazione internazionale dei prodotti e
+dei servizi. Acc. di Nizza riveduto a Ginevra
+
+0.232.112.9
+
 3) a)
 
 L’Ufficio internazionale prepara, in base alle direttive dell’Assemblea, le
@@ -395,16 +404,8 @@ Il Direttore generale e le persone da lui designate intervengono, senza diritto
 di voto, alle discussioni di dette conferenze.
 
 4) L’Ufficio internazionale svolge gli altri compiti che gli sono affidati.
-
-6
-
-Classificazione internazionale dei prodotti e
-dei servizi. Acc. di Nizza riveduto a Ginevra
-
 Art. 7
 1) a)
-
-0.232.112.9
 
 Finanze
 L’Unione particolare ha un bilancio.
@@ -452,6 +453,11 @@ Il contributo annuale di ciascun Paese dell’Unione particolare consiste in un
 ammontare il cui rapporto con la somma totale dei contributi annuali di tutti
 i Paesi al bilancio dell’Unione particolare è lo stesso che il rapporto tra il
 numero delle unità della classe nella quale è assegnato e il numero totale delle unità dell’insieme dei Paesi.
+7
+
+0.232.112.9
+
+Proprietà industriale
 
 c)
 
@@ -469,11 +475,6 @@ e)
 
 Qualora il bilancio non sia stato ancora adottato all’inizio di un nuovo esercizio, dovranno essere osservati i limiti del bilancio dell’anno precedente
 secondo le modalità previste dal regolamento finanziario.
-7
-
-0.232.112.9
-
-Proprietà industriale
 
 5) L’ammontare delle tasse e somme dovute per servizi resi dall’Ufficio internazionale in relazione all’Unione particolare è stabilito dal Direttore generale, che ne fa
 rapporto all’Assemblea.
@@ -519,6 +520,13 @@ Questi comunica le proposte ai Paesi membri dell’Assemblea almeno sei mesi pri
 che vengano sottoposte all’esame della medesima.
 2) Ogni modificazione degli articoli elencati al paragrafo 1 deve essere adottata
 dall’Assemblea. La maggioranza richiesta è dei tre quarti dei voti espressi; tuttavia,
+8
+
+Classificazione internazionale dei prodotti e
+dei servizi. Acc. di Nizza riveduto a Ginevra
+
+0.232.112.9
+
 le modificazioni dell’articolo 5 e del presente paragrafo esigono la maggioranza dei
 quattro quinti dei voti espressi.
 3) Ogni modificazione degli articoli elencati al paragrafo I entra in vigore un mese
@@ -529,15 +537,7 @@ modificazione è stata adottata. Ogni modificazione di questi articoli, in tal m
 accettata, vincola tutti i Paesi che sono membri dell’Assemblea al momento in cui la
 modificazione stessa entra in vigore o che ne divengono membri più tardi; tuttavia,
 una modificazione che aumenti gli obblighi finanziari dei Paesi dell’Unione particolare vincola soltanto quelli che hanno notificato di accettarla.
-
-8
-
-Classificazione internazionale dei prodotti e
-dei servizi. Acc. di Nizza riveduto a Ginevra
-
 Art. 9
-
-0.232.112.9
 
 Ratifica e adesione; entrata in vigore
 
@@ -573,7 +573,13 @@ quest’ultimo caso, il presente Atto entra in vigore, nei confronti di detto Pa
 5) La ratifica o l’adesione implica, di pieno diritto, l’accettazione di tutte le disposizioni e l’ammissione a tutti i benefici previsti dal presente Atto.
 6) Dopo l’entrata in vigore del presente Atto, nessun Paese può ratificare un Atto
 dell’Accordo anteriore al presente o aderirvi.
+
+9
+
+0.232.112.9
 Art. 10
+
+Proprietà industriale
 
 Durata
 
@@ -588,16 +594,7 @@ conferenze dei Paesi dell’Unione particolare.
 2) La convocazione delle conferenze di revisione è decisa dall’Assemblea.
 3) Gli articoli da 5 a 8 possono essere modificati sia da una conferenza di revisione,
 sia in conformità all’articolo 8.
-7
-
-RS 0.232.01/.04
-
-9
-
-0.232.112.9
 Art. 12
-
-Proprietà industriale
 
 Denuncia
 
@@ -633,9 +630,23 @@ b)
 Testi ufficiali del presente Atto sono preparati a cura del Direttore generale,
 previa consultazione dei governi interessati e nei due mesi che seguono la
 firma del presente Atto, nelle altre due lingue, il russo e lo spagnolo, nelle
-quali, insieme alle lingue di cui al comma a), sono stati firmati i testi autentici della Convenzione istitutiva dell’Organizzazione Mondiale della Proprietà
-Intellettuale9.
+quali, insieme alle lingue di cui al comma a), sono stati firmati i testi autenti-
 
+7
+8
+
+10
+
+RS 0.232.01/.04
+RS 0.232.04
+
+Classificazione internazionale dei prodotti e
+dei servizi. Acc. di Nizza riveduto a Ginevra
+
+0.232.112.9
+
+ci della Convenzione istitutiva dell’Organizzazione Mondiale della Proprietà
+Intellettuale9.
 c)
 
 Testi ufficiali del presente Atto sono preparati a cura del Direttore generale,
@@ -644,25 +655,12 @@ previa consultazione dei governi interessati, nelle lingue araba, italiana, port
 2) Il presente Atto rimane aperto alla firma fino al 31 dicembre 1977.
 3) a)
 
-8
-9
-
-10
-
 Il Direttore generale certifica e trasmette due copie del testo firmato del
 presente Atto ai governi di tutti i Paesi dell’Unione particolare e al governo
 di ogni altro Paese che ne faccia domanda. b) Il Direttore generale certifica e
 trasmette due copie di ogni modificazione dei presente Atto ai governi di
 tutti i Paesi dell’Unione particolare e al governo di ogni altro Paese che ne
 faccia domanda.
-
-RS 0.232.04
-RS 0.230
-
-Classificazione internazionale dei prodotti e
-dei servizi. Acc. di Nizza riveduto a Ginevra
-
-0.232.112.9
 
 4) Il Direttore generale fa registrare il presente Atto presso il Segretariato
 dell’Organizzazione delle Nazioni Unite.
@@ -687,8 +685,10 @@ In fede di che i sottoscritti, debitamente autorizzati, hanno firmato il present
 Fatto a Ginevra il 13 maggio 1977.
 (Seguono le firme)
 
+9
 10
 
+RS 0.230
 RS 0.232.01/.04
 
 11
@@ -697,7 +697,7 @@ RS 0.232.01/.04
 
 Proprietà industriale
 
-Campo d'applicazione il 17 giugno 200811
+Campo d'applicazione il 23 maggio 201111
 Stati partecipanti
 
 Ratifica
@@ -739,13 +739,10 @@ Georgia
 Germania
 Giamaica
 Giappone
+Giordania
 Grecia
 Guinea
 Irlanda
-Islanda
-Italia
-Kazakstan
-Kirghizistan
 
 19 giugno
 2003 A
@@ -852,39 +849,30 @@ Kirghizistan
 28 settembre
 7 novembre
 17 novembre
+14 agosto
 7 agosto
 5 agosto
 31 ottobre
-23 dicembre
-18 novembre
-24 gennaio
-10 settembre
 
 22 aprile
 28 febbraio
 12 gennaio
 7 febbraio
 20 febbraio
+14 novembre
 7 novembre
 5 novembre
 6 febbraio
-9 aprile
-19 febbraio
-24 aprile
-10 dicembre
 
 1980
 2003
 1982
 2006
 1990
+2008
 1998
 1996
 1979
-1995
-1983
-2002
-1998
 
 11
 
@@ -895,14 +883,12 @@ Kirghizistan
 1981
 2005 A
 1989 A
+2008 A
 1998 A
 1996 A
 1978
-1994 A
-1982
-2002 A
-1998 A
 
+RU 1986 543, 1987 702, 1990 797, 2003 3423, 2005 4947, 2008 4049 e 2011 2967.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -918,6 +904,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Islanda
+Italia
+Kazakstan
+Kirghizistan
 Lettonia
 Liechtenstein
 Lituania
@@ -940,6 +930,7 @@ Romania
 Russia
 Saint Kitts e Nevis
 Saint Lucia
+Serbia
 Singapore
 Siria
 Slovacchia
@@ -954,11 +945,11 @@ Tanzania
 Trinidad e Tobago
 Turchia
 Turkmenistan
-Ucraina
-Ungheria
-Uruguay
-Uzbekistan
 
+23 dicembre
+18 novembre
+24 gennaio
+10 settembre
 29 settembre
 14 novembre
 22 novembre
@@ -981,6 +972,7 @@ Uzbekistan
 23 settembre
 27 luglio
 18 dicembre
+17 settembre
 18 dicembre
 28 dicembre
 30 dicembre
@@ -995,13 +987,13 @@ Uzbekistan
 20 dicembre
 1° ottobre
 7 marzo
-29 settembre
-19 maggio
-19 ottobre
-12 ottobre
 
 Entrata in vigore
 
+1994 A
+1982
+2002 A
+1998 A
 1994 A
 1986 A
 1996 A
@@ -1024,6 +1016,7 @@ Entrata in vigore
 1987
 2005 A
 2000 A
+2010 A
 1998 A
 2004 A
 1992 S
@@ -1038,11 +1031,11 @@ Entrata in vigore
 1995 A
 1995 A
 2006 A
-2000 A
-1982
-1999 A
-2001 A
 
+9 aprile
+19 febbraio
+24 aprile
+10 dicembre
 1° gennaio
 14 febbraio
 22 febbraio
@@ -1065,6 +1058,7 @@ Entrata in vigore
 30 dicembre
 27 ottobre
 18 marzo
+17 dicembre
 18 marzo
 28 marzo
 1° gennaio
@@ -1079,11 +1073,11 @@ Entrata in vigore
 20 marzo
 1° gennaio
 7 giugno
-29 dicembre
-21 agosto
-19 gennaio
-12 gennaio
 
+1995
+1983
+2002
+1998
 1995
 1987
 1997
@@ -1106,6 +1100,7 @@ Entrata in vigore
 1987
 2005
 2001
+2010
 1999
 2005
 1993
@@ -1120,15 +1115,45 @@ Entrata in vigore
 1996
 1996
 2006
-2000
-1982
-2000
-2002
 
 13
 
 0.232.112.9
 
+Proprietà industriale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Ucraina
+Ungheria
+Uruguay
+Uzbekistan
+
+29 settembre
+19 maggio
+19 ottobre
+12 ottobre
+
 14
 
-Proprietà industriale
+Entrata in vigore
+
+2000 A
+1982
+1999 A
+2001 A
+
+29 dicembre
+21 agosto
+19 gennaio
+12 gennaio
+
+2000
+1982
+2000
+2002
