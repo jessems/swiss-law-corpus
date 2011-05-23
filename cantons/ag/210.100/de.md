@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.100/versions/949/show_as_json"
+version: "2011-05-24"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.100/versions/1119/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/316"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz 
 
 (EG ZGB)
 
-Vom 27.03.1911 (Stand 01.01.2011)
+Vom 27.03.1911 (Stand 24.05.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -896,7 +896,13 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 138
 
-<sup>1</sup> Der Grundbuchverwalter muss als Notar, der Katasterführer als Geometer patentiert sein.
+<sup>1</sup> Die Grundbuchverwalterin oder der Grundbuchverwalter muss über \*
+
+- a) \* einen kantonalen oder ausserkantonalen Fähigkeitsausweis als Notarin oder Notar,
+- b) \* einen ausserkantonalen Fähigkeitsausweis als Grundbuchverwalterin oder Grundbuchverwalter oder
+- c) \* ein juristisches Masterdiplom oder ein juristisches Lizenziat einer schweizerischen Universität oder ein Masterdiplom einer schweizerischen Fachhochschule mit Fachrichtung Notariat verfügen.
+
+<sup>2</sup> Wer eine der Voraussetzungen gemäss Absatz 1 lit. c erfüllt, hat sich zusätzlich über ausreichende praktische Erfahrung auszuweisen. Diese muss sich auf die Rechtsgebiete beziehen, welche für eine fachlich qualifizierte Führung des Grundbuchs notwendig sind. \*
 
 ###### § 139 \* …
 
@@ -1334,6 +1340,11 @@ Bd. 1 S. 603
 | 23.03.2010 | 01.01.2011 | § 151 | aufgehoben | 2010/5-07 |
 | 23.03.2010 | 01.01.2011 | § 167 Abs. 1, lit. 4. | geändert | 2010/5-07 |
 | 23.03.2010 | 01.01.2011 | § 168 Abs. 1, lit. 1. | geändert | 2010/5-07 |
+| 24.05.2011 | 24.05.2011 | § 138 Abs. 1 | geändert | 2011/3-35 |
+| 24.05.2011 | 24.05.2011 | § 138 Abs. 1, lit. a) | eingefügt | 2011/3-35 |
+| 24.05.2011 | 24.05.2011 | § 138 Abs. 1, lit. b) | eingefügt | 2011/3-35 |
+| 24.05.2011 | 24.05.2011 | § 138 Abs. 1, lit. c) | eingefügt | 2011/3-35 |
+| 24.05.2011 | 24.05.2011 | § 138 Abs. 2 | eingefügt | 2011/3-35 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1526,6 +1537,11 @@ Bd. 1 S. 603
 | § 135 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 136 | 09.03.1999 | 01.08.1999 | totalrevidiert | 1999 S. 116 |
 | § 137 | 09.03.1999 | 01.08.1999 | aufgehoben | 1999 S. 116 |
+| § 138 Abs. 1 | 24.05.2011 | 24.05.2011 | geändert | 2011/3-35 |
+| § 138 Abs. 1, lit. a) | 24.05.2011 | 24.05.2011 | eingefügt | 2011/3-35 |
+| § 138 Abs. 1, lit. b) | 24.05.2011 | 24.05.2011 | eingefügt | 2011/3-35 |
+| § 138 Abs. 1, lit. c) | 24.05.2011 | 24.05.2011 | eingefügt | 2011/3-35 |
+| § 138 Abs. 2 | 24.05.2011 | 24.05.2011 | eingefügt | 2011/3-35 |
 | § 139 | 09.03.1999 | 01.08.1999 | aufgehoben | 1999 S. 116 |
 | § 141 | 02.02.1971 | 01.05.1972 | aufgehoben | Bd. 8 S. 196 |
 | § 141a | 09.03.1999 | 01.08.1999 | totalrevidiert | 1999 S. 116 |
