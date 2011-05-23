@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/1011/de"
+version: "2011-05-24"
+source: "https://www.lexfind.ch/tolv/1014/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/316"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 210.100
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-und Partnerschaftsgesetz 1)(EG ZGB)
-Vom 27. März 1911 (Stand 1. Januar 2011)
+und Partnerschaftsgesetz 1) (EG ZGB)
+Vom 27. März 1911 (Stand 24. Mai 2011)
 
 Der Grosse Rat des Kantons Aargau,
 in Vollziehung des Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches 2),
@@ -84,15 +84,8 @@ auch die Gemeindeschreiber öffentlich beurkunden, sofern sie auf Grund einer
 Prüfung das Fähigkeitszeugnis dazu erworben haben. Ihre Urkundsberechtigung
 erstreckt sich nur auf die in ihrer Gemeinde gelegenen Liegenschaften, vorbehältlich
 der Fälle, in denen der nämliche Vertrag Grundstücke betrifft, die in verschiedenen
-Gemeinden liegen. In einer Gemeinde, deren Gemeindeschreiber ein
-Fähigkeitszeugnis nicht besitzt, überträgt der Gemeinderat die Beurkundung für
-seine
-Gemeinde
-dem
-urkundsberechtigten
-Gemeindeschreiber
-einer
-Nachbargemeinde.
+Gemeinden liegen. In einer Gemeinde, deren Gemeindeschreiber ein Fähigkeitszeugnis nicht besitzt, überträgt der Gemeinderat die Beurkundung für seine
+Gemeinde dem urkundsberechtigten Gemeindeschreiber einer Nachbargemeinde.
 
 1)
 
@@ -435,12 +428,15 @@ Art. 89bis Abs. 6 ZGB) der kantonalen Aufsicht unterliegen.
 2
 Der Regierungsrat erlässt über die Ausübung der Aufsicht eine Verordnung und
 legt im Rahmen der massgebenden Dekrete 1) kostendeckende Gebühren fest.
+§ 39 4) …
 
 1)
 
 2)
 
 3)
+
+4)
 
 Dekret über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret,
 GGebD) vom 28. Oktober 1975 (SAR 661.710) und Dekret über die durch den Staat zu
@@ -449,23 +445,22 @@ Fassung gemäss § 3 Ziff. 4 des Gesetzes I zur Aufgabenteilung zwischen Kanton 
 Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS 2002 S. 386).
 Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom
 25. Juni 1982 (SR 831.40)
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
 
 9
 
 210.100
 
-§ 39 1) …
-
 2. Ausführungsvorschriften zum Familienrecht und
-Partnerschaftsrecht 2)
-2.1. Das Eherecht und das Recht der eingetragenen Partnerschaft 2)
-2.1.1. Das Eherecht 2)
-§ 40 1) …
+Partnerschaftsrecht 1)
+2.1. Das Eherecht und das Recht der eingetragenen Partnerschaft 1)
+2.1.1. Das Eherecht 1)
+§ 40 2) …
 § 41 3) …
-§ 42 1) …
+§ 42 2) …
 § 42bis 4) …
-§ 42a 1) …
-§ 42b 1) …
+§ 42a 2) …
+§ 42b 2) …
 § 43
 … 3)
 2
@@ -474,8 +469,8 @@ von Amtes wegen (106 Abs. 1). 5)
 1
 
 1)
-2)
 
+2)
 3)
 
 4)
@@ -484,10 +479,10 @@ von Amtes wegen (106 Abs. 1). 5)
 
 10
 
-Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
 Fassung gemäss Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen Gesetze an
 das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar 2008 (AGS 2007
 S. 319).
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
 Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 (AGS 2003 S. 165).
 Aufgehoben durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
@@ -499,24 +494,18 @@ S. 165).
 § 44 1)
 1
 Die Gemeinden sorgen dafür, dass sich die Ehegatten bei Eheschwierigkeiten
-gemeinsam
-oder
-einzeln
-an
-fachlich
-ausgewiesene
-Eheoder
-Familienberatungsstellen wenden können; sie arbeiten bei der Erfüllung dieser
-Aufgabe mit bewährten Beratungsstellen zusammen oder schaffen selber geeignete
-Stellen.
+gemeinsam oder einzeln an fachlich ausgewiesene Ehe- oder Familienberatungsstellen wenden können; sie arbeiten bei der Erfüllung dieser Aufgabe mit
+bewährten Beratungsstellen zusammen oder schaffen selber geeignete Stellen.
 § 45 2) …
 
 2.1.2. Das Recht der eingetragenen Partnerschaft 3)
 § 45a 4) …
 § 45b 3)
-1
 Die Staatsanwaltschaft ist zuständig zur Erhebung von Klagen auf Ungültigkeit der
 eingetragenen Partnerschaft von Amtes wegen (Art. 9 Abs. 2 PartG).
+
+1
+
 § 45c 4) …
 § 45d 3)
 1
@@ -667,8 +656,7 @@ weitergezogen werden.
 
 § 55d 1)
 1
-Der Grosse Rat legt die Gebühren für die Entgegennahme, Prüfung und
-Aufbewahrung des Inventars über das Kindesvermögen (318 Abs. 2) fest.
+Der Grosse Rat legt die Gebühren für die Entgegennahme, Prüfung und Aufbewahrung des Inventars über das Kindesvermögen (318 Abs. 2) fest.
 § 55e 2)
 1
 Zuständige Behörde für die Einrichtungen der Heimpflege gemäss Art. 13 Abs. 1
@@ -731,9 +719,9 @@ Vorkehrungen gegenüber geisteskranken oder geistesschwachen Hausgenossen
 1
 Vormundschaftsbehörde ist der Gemeinderat.
 2
-Die Aufgaben der Vormundschaftsbehörde können einer aus mindestens 5 Mitgliedern bestehenden Vormundschaftskommission übertragen werden. Ein Mitglied des
-Gemeinderates gehört ihr von Amtes wegen an. Sie konstituiert sich selbst. Das
-Aktuariat kann von einem Nichtmitglied geführt werden. 5)
+Die Aufgaben der Vormundschaftsbehörde können einer aus mindestens 5 Mitgliedern bestehenden Vormundschaftskommission übertragen werden.
+Ein Mitglied des Gemeinderates gehört ihr von Amtes wegen an. Sie konstituiert
+sich selbst. Das Aktuariat kann von einem Nichtmitglied geführt werden. 5)
 3
 Zwei oder mehr Gemeinden können die Bildung einer gemeinsamen
 Vormundschaftskommission vertraglich vereinbaren. Deren Zuständigkeit erstreckt
@@ -788,8 +776,7 @@ Die Entmündigung gemäss Art. 369 und 370 ZGB und deren Aufhebung (433,
 2
 In allen andern Fällen entscheidet über die Anordnung oder Aufhebung einer
 Vormundschaft oder einer Beistandschaft die Vormundschaftsbehörde, vorbehältlich
-der Anordnung oder Aufhebung der Familienvormundschaft durch die
-Aufsichtsbehörde (363 und 366).
+der Anordnung oder Aufhebung der Familienvormundschaft durch die Aufsichtsbehörde (363 und 366).
 1
 
 § 62
@@ -949,8 +936,7 @@ Heute: Departement Gesundheit und Soziales
 4
 
 Der Entscheid über den Einsatz von Zwangsmassnahmen kann innert 10 Tagen mit
-Beschwerde an das Verwaltungsgericht weitergezogen werden. § 67p gilt
-sinngemäss.
+Beschwerde an das Verwaltungsgericht weitergezogen werden. § 67p gilt sinngemäss.
 
 § 67f 1)
 1
@@ -958,8 +944,7 @@ Sobald der Zustand der betroffenen Person es erlaubt, hat die Anstalt
 a)
 wenn sie für den Entscheid selber zuständig ist, die Entlassung zu verfügen,
 b)
-in den übrigen Fällen bei der Einweisungsbehörde die definitive oder
-probeweise Entlassung zu beantragen.
+in den übrigen Fällen bei der Einweisungsbehörde die definitive oder probeweise Entlassung zu beantragen.
 § 67g 1)
 1
 Das Recht, die Entlassung zu beantragen, steht der betroffenen oder einer ihr nahe
@@ -970,8 +955,7 @@ Entlassungsgesuche sind an die Anstalt zu richten. Diese leitet sie, soweit sie 
 selber zuständig ist, mit eigenem Antrag an die Einweisungsbehörde weiter.
 3
 Liegt kein Entlassungsgesuch vor, prüft die Anstalt von Amtes wegen mindestens
-halbjährlich unter Kenntnisgabe an die Einweisungsbehörde, ob der weitere
-Aufenthalt in der Anstalt notwendig ist.
+halbjährlich unter Kenntnisgabe an die Einweisungsbehörde, ob der weitere Aufenthalt in der Anstalt notwendig ist.
 § 67h 1)
 Sind die Voraussetzungen für eine Entlassung nicht in allen Teilen erfüllt, kann die
 probeweise Entlassung, nötigenfalls mit Weisungen, angeordnet werden.
@@ -1016,8 +1000,7 @@ Entlassungsgesuch.
 1
 Der Entscheid über die Unterbringung oder Zurückbehaltung in einer Anstalt
 sowie über Entlassungsgesuche ist der betroffenen Person mündlich oder schriftlich
-zu eröffnen. Er ist in jedem Fall mit schriftlicher Begründung und
-Rechtsmittelbelehrung zuzustellen.
+zu eröffnen. Er ist in jedem Fall mit schriftlicher Begründung und Rechtsmittelbelehrung zuzustellen.
 2
 Wo die Umstände es erfordern, wird der Entscheid zusätzlich an eine dem
 Betroffenen nahe stehende Person zugestellt.
@@ -1140,9 +1123,8 @@ von der Vormundschaftsbehörde verwaltet.
 2
 Sie entscheidet über die Höhe, die Art, die Dauer und die Rückgabe der Sicherheit.
 3
-Die Vormundschaftsbehörde, die das Vermögen oder den Erbteil eines
-Verschwundenen verwaltet, kann, sobald die gesetzlichen Voraussetzungen
-zutreffen, die Verschollenerklärung verlangen (550).
+Die Vormundschaftsbehörde, die das Vermögen oder den Erbteil eines Verschwundenen verwaltet, kann, sobald die gesetzlichen Voraussetzungen zutreffen,
+die Verschollenerklärung verlangen (550).
 1
 
 1)
@@ -1310,8 +1292,7 @@ BauG) vom 10. März 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 258).
 3
 
 … 1)
-Gegenüber Rebland erhöhen sich diese Entfernungen für Bäume, die nicht
-Zwergbäume sind, um je 2 m. 2)
+Gegenüber Rebland erhöhen sich diese Entfernungen für Bäume, die nicht Zwergbäume sind, um je 2 m. 2)
 5
 Gegenüber Waldboden beträgt die Entfernung für alle Pflanzungen nur ½ m.
 6
@@ -1325,8 +1306,7 @@ Gegenüber Grundstücken in der Bauzone dürfen Gehölze, die nicht höher sind 
 1,80 m, bis auf 60 cm, ab Stockmitte gemessen, an die Grenze gesetzt und müssen
 so geschnitten werden, dass sie nicht über die Grenze wachsen.
 2
-Gegenüber Grundstücken in der Landwirtschaftszone müssen sie einen
-Grenzabstand von mindestens 60 cm ab Gehölzrand einhalten.
+Gegenüber Grundstücken in der Landwirtschaftszone müssen sie einen Grenzabstand von mindestens 60 cm ab Gehölzrand einhalten.
 3
 Mit schriftlicher Zustimmung der betroffenen Eigentümer können die Abstände
 reduziert oder aufgehoben werden.
@@ -1337,8 +1317,7 @@ bleiben in allen Fällen besondere gesetzliche Bestimmungen vorbehalten.
 § 91 2)
 Der Eigentümer darf das Nachbargrundstück nach Vorankündigung betreten, um
 Gehölze an der Grenze zu schneiden sowie Mauern, Zäune und dergleichen an oder
-auf der Grenze zu unterhalten oder wieder in Stand zu setzen. Für daraus
-entstehenden Schaden hat er Ersatz zu leisten.
+auf der Grenze zu unterhalten oder wieder in Stand zu setzen. Für daraus entstehenden Schaden hat er Ersatz zu leisten.
 
 1
 
@@ -1607,16 +1586,18 @@ geführt werden.
 § 137 4) …
 § 138
 1
-Der Grundbuchverwalter muss als Notar, der Katasterführer als Geometer
-patentiert sein.
-§ 139 4) …
-
+Die Grundbuchverwalterin oder der Grundbuchverwalter muss über 5)
+a) 6) einen kantonalen oder ausserkantonalen Fähigkeitsausweis als Notarin oder
+Notar,
 1)
 
 2)
 3)
 
 4)
+
+5)
+6)
 
 32
 
@@ -1627,50 +1608,53 @@ Fassung gemäss Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998 vom
 9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 116).
 Aufgehoben durch Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998 vom
 9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 116).
+Fassung vom 24. Mai 2011, in Kraft seit 24. Mai 2011 (AGS 2011/3-35)
+Eingefügt am 24. Mai 2011, in Kraft seit 24. Mai 2011 (AGS 2011/3-35)
 
 210.100
+b) 1) einen ausserkantonalen Fähigkeitsausweis als Grundbuchverwalterin oder
+Grundbuchverwalter oder
+c) 1) ein juristisches Masterdiplom oder ein juristisches Lizenziat einer
+schweizerischen Universität oder ein Masterdiplom einer schweizerischen
+Fachhochschule mit Fachrichtung Notariat verfügen.
+2
+Wer eine der Voraussetzungen gemäss Absatz 1 lit. c erfüllt, hat sich zusätzlich
+über ausreichende praktische Erfahrung auszuweisen. Diese muss sich auf die
+Rechtsgebiete beziehen, welche für eine fachlich qualifizierte Führung des
+Grundbuchs notwendig sind. 1)
+§ 139 2) …
 § 140
 1
 Die Gebühren, die für die Eintragungen in das Grundbuch und die damit
 verbundenen Vermessungsarbeiten erhoben werden dürfen (954), werden vom
 Grossen Rat festgesetzt und fallen in die Staatskasse.
-§ 141 1) …
-§ 141a 2)
+§ 141 3) …
+§ 141a 4)
 1
 Der Grosse Rat regelt Organisation und Verfahren der amtlichen Vermessung
 sowie die Kostenverteilung zwischen Kanton, Gemeinden und Grundeigentümern.
 2
 Der Regierungsrat regelt die Abgabe und Nutzung der Daten der amtlichen
-Vermessung und setzt die Verkaufspreise nach Massgabe der Fläche, der
-Datendichte und der Bestellmenge fest.
+Vermessung und setzt die Verkaufspreise nach Massgabe der Fläche, der Datendichte und der Bestellmenge fest.
 3
 Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und beschlossenen
 Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss
 Art. 2 Abs. 2 der Verordnung der Bundesversammlung über die Finanzierung der
-amtlichen Vermessung (FVAV) 3). 4)
-§ 142
-1
-Die Notare und Gemeindeschreiber haben die Verträge, die sie für das Grundbuch
-beurkunden, dem Grundbuchamt zur Eintragung anzumelden.
-2
-Die Beamten und Angestellten des Grundbuchamtes dürfen, auch wenn sie zur
-öffentlichen Beurkundung berechtigte Personen sind, diese Beurkundungen nicht
-selber vornehmen.
-§ 143 5)
-1
-Der Regierungsrat trifft Anordnungen, damit in den Gemeinden die zur Führung
-der Einwohner- und Objektregister und der Liegenschaftsbeurkundung
-erforderlichen Kontrollen nach den Angaben der Grundbuchämter durchgeführt
-werden.
-1)
+amtlichen Vermessung (FVAV) 5). 6)
 
+1)
 2)
 
 3)
+
 4)
 
 5)
+6)
 
+Eingefügt am 24. Mai 2011, in Kraft seit 24. Mai 2011 (AGS 2011/3-35)
+Aufgehoben durch Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998 vom
+9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 116).
 Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
 in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
 Fassung gemäss Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998 vom
@@ -1680,18 +1664,28 @@ Eingefügt durch Ziff. I./1. des Gesetzes zur Umsetzung der Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im Kanton
 Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit 1. Januar 2008
 (AGS 2007 S. 331).
-Fassung gemäss Ziff. II. des Gesetzes über die Einwohner- und Objektregister sowie das
-Meldewesen (Register- und Meldegesetz, RMG) vom 18. November 2008, in Kraft seit
-1. Mai 2009 (AGS 2009 S. 58).
 
 33
 
 210.100
-§ 144
+§ 142
 1
+Die Notare und Gemeindeschreiber haben die Verträge, die sie für das Grundbuch
+beurkunden, dem Grundbuchamt zur Eintragung anzumelden.
+2
+Die Beamten und Angestellten des Grundbuchamtes dürfen, auch wenn sie zur
+öffentlichen Beurkundung berechtigte Personen sind, diese Beurkundungen nicht
+selber vornehmen.
+§ 143 1)
+1
+Der Regierungsrat trifft Anordnungen, damit in den Gemeinden die zur Führung
+der Einwohner- und Objektregister und der Liegenschaftsbeurkundung erforderlichen Kontrollen nach den Angaben der Grundbuchämter durchgeführt werden.
+§ 144
 Die Grundbuchverwalter haben dem Staate Sicherheit (955) zu leisten im Betrage
-von Fr. 10'000.– bis Fr. 20'000.–. Das Nähere darüber bestimmt die
-Aufsichtsbehörde.
+von Fr. 10'000.– bis Fr. 20'000.–. Das Nähere darüber bestimmt die Aufsichtsbehörde.
+
+1
+
 § 145
 Die Aufsicht über die Grundbuchämter führt der Regierungsrat (956 und 957). Er
 erlässt darüber eine Verordnung.
@@ -1706,38 +1700,36 @@ dienenden Grundstücke sind in das Grundbuch einzutragen (944).
 2
 Für die Feststellung des Eigentümers sind die in diesem Gesetze enthaltenen
 Bestimmungen über das öffentliche Gut und das herrenlose Land massgebend.
-§ 147 1) …
-§ 148 1) …
-
-5. Anwendungs- und Einführungsbestimmungen
-5.1. Die Anwendung bisherigen und neuen Rechtes
-5.1.1. Eheliches Güterrecht
-§ 149 2)
-1
-Zuständige Behörde zur Entgegennahme von Erklärungen gemäss Art. 8b des
-Schlusstitels zum Zivilgesetzbuch ist das Departement des Innern 3).
-§ 150 1) …
+§ 147 2) …
+§ 148 2) …
 
 1)
-2)
 
-3)
+2)
 
 34
 
+Fassung gemäss Ziff. II. des Gesetzes über die Einwohner- und Objektregister sowie das
+Meldewesen (Register- und Meldegesetz, RMG) vom 18. November 2008, in Kraft seit
+1. Mai 2009 (AGS 2009 S. 58).
 Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
-Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
-S. 499).
-Heute: Departement Volkswirtschaft und Inneres
 
 210.100
-§ 151 1) …
-§ 151a 1)
+5. Anwendungs- und Einführungsbestimmungen
+5.1. Die Anwendung bisherigen und neuen Rechtes
+5.1.1. Eheliches Güterrecht
+§ 149 1)
+1
+Zuständige Behörde zur Entgegennahme von Erklärungen gemäss Art. 8b des
+Schlusstitels zum Zivilgesetzbuch ist das Departement des Innern 2).
+§ 150 3) …
+§ 151 3) …
+§ 151a 4)
 1
 Das auf den 31. Dezember 1987 abgeschlossene Güterrechtsregister (Art. 10e des
 Schlusstitels ZGB) und die Verzeichnisse gemäss Art. 9e Abs. 1 und 10b Abs. 1 des
 Schlusstitels zum Zivilgesetzbuch werden auf dem Handelsregisteramt aufbewahrt.
-§ 151b 2)
+§ 151b 4)
 Zuständig zur Entgegennahme von Erklärungen gemäss Art. 20 Abs. 1 des
 Bundesgesetzes vom 25. Juni 1891 betreffend die zivilrechtlichen Verhältnisse der
 Niedergelassenen und Aufenthalter, Fassung gemäss Ziff. II/1 des Bundesgesetzes
@@ -1746,7 +1738,28 @@ vom 5. Oktober 1984, in Kraft seit 1. Januar 1988, ist das Handelsregisteramt.
 1
 
 5.1.2. Sachenrecht
-§ 152 3) …
+§ 152 5) …
+
+1)
+
+2)
+3)
+4)
+
+5)
+
+Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 499).
+Heute: Departement Volkswirtschaft und Inneres
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+Eingefügt durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 499).
+Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
+in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
+
+35
+
+210.100
 § 153
 1
 Die bisherigen Pfand- und Kaufforderungstitel bleiben bestehen, ohne dass sie
@@ -1768,22 +1781,7 @@ Grundbuchwirkung, aber noch ohne Grundbuchwirkung zu Gunsten gutgläubiger
 Dritter (Art. 48 des Schlusstitels).
 1
 
-1)
-2)
-
-3)
-
-Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
-Eingefügt durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
-S. 499).
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
-
-35
-
-210.100
 § 155
-1
 Der Anlegung des Grundbuches hat die Bereinigung der bisherigen
 Fertigungsprotokolle voranzugehen. Dabei werden von Amtes wegen diejenigen
 Rechte in das Grundbuch und das Interimregister übertragen, die in der letzten zu
@@ -1794,6 +1792,8 @@ Wenn sich in der letzten Fertigung noch Überbindungen laufender Ansprachen
 vorfinden, die auf Grund der bis 1. Juli 1887 in Geltung gewesenen §§ 519 und 520
 des Aargauischen Bürgerlichen Gesetzbuches vorgenommen wurden, so erfolgt eine
 Übertragung dieser Ansprachen von Amtes wegen nicht mehr.
+1
+
 § 156
 Die bisherigen Fertigungsbehörden sind dem Staat dafür verantwortlich, dass ihre
 Mitteilungen an den Grundbuchführer mit dem Fertigungsprotokoll übereinstimmen.
@@ -1810,7 +1810,11 @@ Grundbuches (955 Abs. 2).
 
 1
 
+36
+
+210.100
 § 158
+1
 Der Staat ist den Beteiligten für den Schaden verantwortlich, der ihnen aus der
 Führung der Interimregister entsteht.
 2
@@ -1819,27 +1823,19 @@ Bereinigung der bisherigen Fertigungsprotokolle entsteht, jedoch nicht für den
 Schaden, der dadurch verursacht wird, dass beim öffentlichen Aufruf Rechte nicht
 angemeldet werden, deren Fortbestand durch die Eintragung im Grundbuch bedingt
 ist.
-1
-
 § 159
 1
 Die näheren Vorschriften über die Führung der Interimregister, über das bei der
 Bereinigung zu beobachtende Verfahren, über die Anlegung des Grundbuches und
 den Zeitpunkt seines Inkrafttretens erlässt der Grosse Rat.
-
-36
-
-210.100
 § 160
-1
 Die auf Grund der Verordnung vom 11. Juli 1887 patentierten Fertigungsaktuare,
 die Ende 1911 ihr Amt bekleiden, werden, sofern sie noch einen Kurs mit Erfolg
-bestehen und entweder als Gemeindeschreiber oder bis zur Einführung des
-Grundbuches als Fertigungsaktuare gewählt sind, hinsichtlich der öffentlichen
-Beurkundung von Liegenschaften den Gemeindeschreibern mit Fähigkeitsausweis
+bestehen und entweder als Gemeindeschreiber oder bis zur Einführung des Grundbuches als Fertigungsaktuare gewählt sind, hinsichtlich der öffentlichen Beurkundung von Liegenschaften den Gemeindeschreibern mit Fähigkeitsausweis
 gleichgestellt.
 2
 Die Kurse werden vom Regierungsrat veranstaltet.
+1
 
 5.1.3. Andere Übergangsbestimmungen 1)
 § 160a 1)
@@ -1852,28 +1848,21 @@ beträgt der Grenzabstand (§ 88), ab Stockmitte gemessen, 60 cm.
 § 161
 1
 Text im betreffenden Erlass eingefügt.
-§ 161a 2)
-1
-Das Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember
-1984 3) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
 
 1)
 
-2)
-
-3)
-
 Eingefügt durch Ziff. II./1. des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz,
 BauG) vom 10. März 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 258).
-Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378
-(SAR 221.100)
 
 37
 
 210.100
+§ 161a 1)
+1
+Das Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember
+1984 2) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+
 5.2.2. Änderung des Gesetzes über das Verfahren bei
 Verwaltungsstreitigkeiten vom 25. Juni 1841
 § 162
@@ -1894,6 +1883,18 @@ und der fruchtlosen Pfändung vom 28. Mai 1894
 1
 Text im betreffenden Erlass eingefügt.
 
+1)
+
+2)
+
+38
+
+Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
+S. 165).
+AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378
+(SAR 221.100)
+
+210.100
 5.2.5. Änderung des Einführungsgesetzes zum Schweizerischen
 Obligationenrecht vom 27. Dezember 1911 1)
 § 165a 1)
@@ -1902,22 +1903,10 @@ Das Einführungsgesetz zum Schweizerischen
 27. Dezember 1911 2) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 
-1)
-
-2)
-
-38
-
 Obligationenrecht
 
 vom
 
-Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387
-(SAR 210.200)
-
-210.100
 5.3. Aufhebung bisherigen Rechtes
 § 166
 1
@@ -1932,16 +1921,13 @@ das Allgemeine Bürgerliche Gesetzbuch des Kantons Aargau,
 das Gesetz vom 23. Mai 1867 zu teilweiser Abänderung des Allgemeinen
 Bürgerlichen Gesetzbuches betreffend die Legitimation unehelicher Kinder,
 3.
-das Gesetz vom 29. Wintermonat 1867 betreffend Abänderung der
-Bestimmungen des Allgemeinen Bürgerlichen Gesetzbuches über
-Bevormundung wegen Verschwendung und Verbeiständung der
-Weibspersonen und die Vollziehungsverordnung hiezu vom 17. Heumonat
-1868,
-4. 1) die Vollziehungsverordnung zum eidgenössischen Zivilstandsgesetz vom
+das Gesetz vom 29. Wintermonat 1867 betreffend Abänderung der Bestimmungen des Allgemeinen Bürgerlichen Gesetzbuches über Bevormundung
+wegen Verschwendung und Verbeiständung der Weibspersonen und die
+Vollziehungsverordnung hiezu vom 17. Heumonat 1868,
+4. 3) die Vollziehungsverordnung zum eidgenössischen Zivilstandsgesetz vom
 24. Christmonat 1874,
 5.
-die zwei Gesetze vom 16. Wintermonat 1880 als Grundlage zu einer
-Hypothekarordnung,
+die zwei Gesetze vom 16. Wintermonat 1880 als Grundlage zu einer Hypothekarordnung,
 6.
 das Gesetz über Aufstellung von Bauvorschriften für Erweiterung von
 Ortschaften vom 24. Hornung 1875,
@@ -1952,6 +1938,21 @@ die Regierungsverordnung vom 21. Christmonat 1847 betreffend
 Versicherung des Frauengutes.
 1
 
+1)
+
+2)
+
+3)
+
+Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
+S. 165).
+AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387
+(SAR 210.200)
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+
+39
+
+210.100
 § 168
 1
 Durch nachfolgende Erlasse werden aufgehoben:
@@ -1960,34 +1961,31 @@ Durch nachfolgende Erlasse werden aufgehoben:
 Notare betreffen, ferner die Verordnung über Prüfung der Fertigungsaktuare
 vom 11. Juli 1887, mit dem Inkrafttreten der in diesem Einführungsgesetz
 vorgesehenen grossrätlichen Verordnung betreffend Patentierung der Notare
-und der zur öffentlichen Beurkundung von Liegenschaftsverträgen
-berechtigten Gemeindeschreiber,
+und der zur öffentlichen Beurkundung von Liegenschaftsverträgen berechtigten Gemeindeschreiber,
 2.
-die Regierungsverordnung vom 16. Wintermonat 1846 betreffend
-Versiegelung, gerichtliche Vermögensverzeichnisse und erbschaftliche
-Schuldenrüfe mit dem Inkrafttreten der in diesem Einführungsgesetz
-vorgesehenen regierungsrätlichen Verordnung betreffend Siegelung und
-Inventare,
-1)
-
-Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
-
-39
-
-210.100
+die Regierungsverordnung vom 16. Wintermonat 1846 betreffend Versiegelung, gerichtliche Vermögensverzeichnisse und erbschaftliche Schuldenrüfe
+mit dem Inkrafttreten der in diesem Einführungsgesetz vorgesehenen
+regierungsrätlichen Verordnung betreffend Siegelung und Inventare,
 3.
-
 die Hypothekarordnung vom 1. März 1888, ferner die §§ 98–109 und 115 des
 Gemeindeorganisationsgesetzes vom 26. Wintermonat 1841 sowie die
 Bestimmung des Art. 47 lit. c der Staatsverfassung, wonach dem Gemeinderat
-das Fertigungs- und Hypothekarwesen zusteht, nach Massgabe der
-grossrätlichen Verordnung über die Einführung des Grundbuches.
+das Fertigungs- und Hypothekarwesen zusteht, nach Massgabe der grossrätlichen Verordnung über die Einführung des Grundbuches.
 
 5.4. Schlussbestimmung
 § 169
 1
 Der Regierungsrat hat dieses Gesetz der Volksabstimmung zu unterbreiten und
 dem Bundesrat zur Genehmigung vorzulegen.
+
+1)
+
+40
+
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+
+210.100
+
 § 170 1)
 1
 Der Regierungsrat regelt den Zeitpunkt und die Einzelheiten des Übergangs vom
@@ -2004,7 +2002,7 @@ Inkrafttreten: 1. Januar 1912
 
 1)
 
-40
-
 Eingefügt durch Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998 vom
 9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 116).
+
+41
