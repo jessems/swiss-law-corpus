@@ -1,0 +1,668 @@
+---
+jurisdiction: "CH"
+sr: "946.231.172.7"
+eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
+title: "Verordnung vom 18. Mai 2011 über Massnahmen gegenüber Syrien"
+lang: "de"
+version: "2011-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110525-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Verordnung
+über Massnahmen gegenüber Syrien
+
+946.231.172.7
+
+vom 18. Mai 2011 (Stand am 25. Mai 2011)
+
+Der Schweizerische Bundesrat,
+gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
+verordnet:
+
+1. Abschnitt: Zwangsmassnahmen
+Art. 1
+
+Verbot der Lieferung von Rüstungsgütern und
+Gütern zur internen Repression
+
+1 Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Rüstungsgütern
+
+aller Art, einschliesslich Waffen und Munition, Militärfahrzeugen und -ausrüstung,
+paramilitärischer Ausrüstung sowie Zubehör und Ersatzteilen dafür, nach Syrien
+oder zur Verwendung in Syrien sind verboten.
+2 Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Gütern nach
+
+Anhang 1, die zur internen Repression benützt werden können, nach Syrien oder zur
+Verwendung in Syrien sind verboten.
+3 Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleis-
+
+tungen, Vermittlungsdiensten und technischer Beratung, sowie die Gewährung von
+Finanzmitteln im Zusammenhang mit dem Verkauf, der Lieferung, der Ausfuhr, der
+Durchfuhr, der Herstellung oder der Verwendung von Gütern nach den Absätzen 1
+und 2 sind verboten.
+4 Das
+
+Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den
+zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) Ausnahmen von den Verboten der Absätze 1–3 bewilligen für:
+a.
+
+Güter und Dienstleistungen, die ausschliesslich zur Unterstützung der Beobachtertruppe der Vereinten Nationen für die Truppenentflechtung (UNDOF)
+oder zur Nutzung durch diese bestimmt sind;
+
+b.
+
+nicht letales militärisches Gerät, das ausschliesslich für humanitäre Zwecke
+oder Schutzzwecke oder für Programme der Vereinten Nationen, der Europäischen Union oder des Bundes zum Aufbau von Institutionen oder zur
+Krisenbewältigung bestimmt ist;
+
+c.
+
+Jagd- und Sportwaffen sowie Munition, Zubehör und Ersatzteile dafür.
+
+AS 2011 2193
+1
+SR 946.231
+
+1
+
+946.231.172.7
+
+Aussenhandel
+
+5 Die
+
+vorübergehende Ausfuhr von Schutzkleidung, einschliesslich kugelsicherer
+Westen und Helme, zur persönlichen Verwendung durch das Personal der Vereinten
+Nationen, der Europäischen Union oder des Bundes, durch Medienvertreter sowie
+durch humanitäres Personal ist von den Verboten der Absätze 1–3 ausgenommen.
+Art. 2
+
+Sperrung von Geldern und wirtschaftlichen Ressourcen
+
+1 Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder unter der Kon-
+
+trolle der natürlichen Personen, Unternehmen und Organisationen nach Anhang 2
+befinden, sind gesperrt.
+2 Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unter-
+
+nehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
+Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
+3 In Ausnahmefällen kann das SECO nach Rücksprache mit den zuständigen Stellen
+
+des EDA und des Eidgenössischen Finanzdepartements (EFD) Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe
+gesperrter wirtschaftlicher Ressourcen bewilligen zur:
+a.
+
+Vermeidung von Härtefällen;
+
+b.
+
+Erfüllung bestehender Verträge; oder
+
+c.
+
+Wahrung schweizerischer Interessen.
+
+Art. 3
+
+Begriffsbestimmungen
+
+In dieser Verordnung bedeuten:
+
+2
+
+a.
+
+Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
+Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel,
+Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine,
+Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder
+Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung,
+Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen;
+Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
+Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+
+b.
+
+Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
+
+c.
+
+wirtschaftliche Ressourcen: Vermögenswerte jeder Art, unabhängig davon,
+ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach
+Buchstabe a;
+
+Massnahmen gegenüber Syrien
+
+d.
+
+Art. 4
+
+946.231.172.7
+
+Sperrung wirtschaftlicher Ressourcen: die Verhinderung der Verwendung
+von wirtschaftlichen Ressourcen zum Erwerb von Geldern, Waren oder
+Dienstleistungen, einschliesslich des Verkaufs, des Vermietens oder des
+Verpfändens solcher Ressourcen.
+Ein- und Durchreiseverbot
+
+1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in
+
+Anhang 2 aufgeführten natürlichen Personen verboten.
+2 Das Bundesamt für Migration (BFM) kann Ausnahmen gewähren:
+
+a.
+
+aus erwiesenen humanitären Gründen;
+
+b.
+
+zwecks Teilnahme an internationalen Konferenzen oder an einem politischen Dialog betreffend Syrien; oder
+
+c.
+
+zur Wahrung schweizerischer Interessen.
+
+2. Abschnitt: Vollzug und Strafbestimmungen
+Art. 5
+
+Kontrolle und Vollzug
+
+1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1
+
+und 2.
+2 Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
+3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
+4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
+
+rung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die
+Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
+Art. 6
+
+Meldepflichten
+
+1 Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaft-
+
+lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
+nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
+2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
+
+der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+Art. 7
+
+Strafbestimmungen
+
+1 Wer gegen Artikel 1, 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.
+2 Wer gegen Artikel 6 verstösst, wird nach Artikel 10 EmbG bestraft.
+3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
+
+beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
+
+3
+
+946.231.172.7
+
+3. Abschnitt: Inkrafttreten
+Art. 8
+Diese Verordnung tritt am 19. Mai 2011 in Kraft.
+
+4
+
+Aussenhandel
+
+Massnahmen gegenüber Syrien
+
+946.231.172.7
+Anhang 1
+(Art. 1 Abs. 2)
+
+Güter, die zur internen Repression verwendet werden können
+1
+
+Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 19982 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 19973 (GKV) erfasst werden.
+
+2
+
+Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte
+Fahrzeuge, wie folgt:
+2.1
+mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders
+konstruiert oder geändert für die Bekämpfung von Ausschreitungen
+und Unruhen;
+2.2
+Fahrzeuge, besonders konstruiert oder geändert für die Abgabe von
+Stromstössen zur Abwehr von Angreifern;
+2.3
+Fahrzeuge, besonders konstruiert oder geändert für die Beseitigung
+von Barrikaden;
+2.4
+Fahrzeuge, besonders konstruiert für den Transport oder die
+Überstellung von Strafgefangenen und/oder inhaftierten Personen;
+2.5
+Fahrzeuge und Anhänger, besonders konstruiert für die Errichtung
+mobiler Absperrungen;
+2.6
+Bestandteile der in den Ziffern 2.1–2.5 aufgeführten Fahrzeuge,
+besonders konstruiert für die Bekämpfung von Ausschreitungen und
+Unruhen.
+
+3
+
+Explosivstoffe und dazugehörige Ausrüstung, die nicht von Anhang 1 KMV
+und nicht von Anhang 3 GKV erfasst werden, wie folgt:
+3.1
+Geräte und Ausrüstung, besonders konstruiert zum Auslösen
+von Explosionen durch elektrische oder nicht elektrische Mittel,
+einschliesslich Zündvorrichtungen, Sprengkapseln, Zündern, Zündverstärkern, Sprengschnüren, sowie besonders konstruierte Bestandteile hierfür.
+Ausgenommen sind Geräte und Ausrüstung, die in industriellen
+Produkten zur Anwendung kommen, zum Beispiel Anzünder für
+Airbags.
+
+2
+3
+
+SR 514.511
+SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse:
+www.seco.admin.ch > Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten.
+
+5
+
+946.231.172.7
+
+3.2
+
+Aussenhandel
+
+Andere Explosivstoffe und dazugehörige Stoffe, wie folgt:
+a. Amatol;
+b. Nitrocellulose (mit mehr als 12,5 % Stickstoff)
+c. Nitroglykol;
+d. Pentaerythrittetranitrat (PETN);
+e. Pikrylchlorid;
+f. 2,4,6-Trinitrotoluol (TNT).
+
+4
+
+Schutzausrüstung, die weder von Nummer ML 13 Anhang 3 GKV erfasst
+noch besonders konstruiert ist für den Sport oder als Arbeitsschutz,
+wie folgt:
+4.1
+Körperpanzer mit ballistischem Schutz und/oder Stichschutz;
+4.2
+Helme mit ballistischem Schutz und/oder Splitterschutz, Schutzhelme, Schutzschilde und ballistische Schutzschilde.
+
+5
+
+Andere Simulatoren als die von Nummer ML 14 Anhang 3 GKV erfassten
+für das Training im Gebrauch von Feuerwaffen und besonders entwickelte
+Software hierfür.
+
+6
+
+Andere Nachtsicht- und Wärmebildausrüstung sowie Bildverstärkerröhren
+als die von den Anhängen 3 und 5 GKV erfassten.
+
+7
+
+Bandstacheldraht.
+
+8
+
+Militärmesser, Kampfmesser und Bajonette mit einer Klingenlänge von
+mehr als 10 cm, die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
+
+9
+
+Güter, die für die Hinrichtung von Menschen konstruiert sind, wie folgt:
+9.1
+Galgen und Fallbeile;
+9.2
+elektrische Stühle;
+9.3
+hermetisch verschliessbare Kammern, zum Beispiel hergestellt aus
+Stahl oder Glas, konstruiert zur Hinrichtung von Menschen durch
+Verabreichung von tödlichen Gasen oder Substanzen;
+9.4
+automatische Injektionssysteme, konstruiert zur Hinrichtung von
+Menschen durch Verabreichung einer letalen chemischen Substanz.
+
+10
+
+Elektroschock-Gürtel, konstruiert, um durch Abgabe von Elektroschocks
+mit einer Leerlaufspannung von mehr als 10 000 Volt auf Menschen Zwang
+auszuüben.
+
+11
+
+Güter, konstruiert zur Fesselung von Menschen, wie folgt:
+11.1 Zwangsstühle und Fesselungsbretter. Nicht erfasst sind Stühle, die
+für behinderte Personen konstruiert sind;
+11.2 Fusseisen, Mehrpersonen-Fesseln, Fesseln und Einzelschellen oder
+Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschliesslich Kette, gemessen im geschlossenen Zustand
+vom Aussenrand einer Schelle zum Aussenrand der anderen Schelle,
+zwischen 150 und 280 mm beträgt und die nicht verändert wurden,
+um körperliche Schmerzen oder Leiden zu verursachen.
+
+6
+
+Massnahmen gegenüber Syrien
+
+11.3
+
+946.231.172.7
+
+Daumenschellen und Daumenschrauben, einschliesslich gezackter
+Daumenschellen.
+
+12
+
+Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
+Elektroschock-Schilden, Elektroschockern (Paralysern) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
+die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
+Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum persönlichen Schutz mitgeführt werden.
+
+13
+
+Substanzen zur Bekämpfung von Ausschreitungen und Unruhen oder zum
+Selbstschutz sowie dazugehörige tragbare Ausbringungsausrüstung,
+wie folgt:
+13.1 tragbare Geräte zur Bekämpfung von Ausschreitungen und Unruhen
+oder zum Selbstschutz durch Verabreichung oder Verbreitung einer
+handlungsunfähig machenden chemischen Substanz, die nicht von
+Ziffer 1 des Anhangs 5 GKV erfasst werden.
+Nicht erfasst sind einzelne tragbare Geräte mit oder ohne chemische
+Substanz, wenn diese zum persönlichen Schutz mitgeführt werden.
+13.2 Pelargonsäurevanillylamid (Nonivamid, PAVA)
+(CAS-Nr. 2444-46-4);
+13.3 Oleoresin Capsicum (OC) (CAS-Nr. 8023-77-6).
+
+14
+
+Ausrüstung, besonders konstruiert für die Herstellung der in dieser Liste
+aufgeführten Güter.
+
+15
+
+Spezifische Technologie zur Entwicklung, Herstellung oder Verwendung der
+in dieser Liste aufgeführten Güter.
+
+7
+
+946.231.172.7
+
+Aussenhandel
+
+Anhang 24
+(Art. 2 Abs. 1 und 4 Abs. 1)
+
+Natürliche Personen, Unternehmen und
+Organisationen, gegen die sich die Massnahmen nach
+den Artikeln 2 und 4 richten
+Name
+(und ggf. Aliasname)
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+Funktion bzw. Gründe
+
+1.
+
+Bashar Al-Assad
+
+Präsident der Republik, Befehlsgeber und Anführer der Repression
+gegen Demonstranten.
+
+2.
+
+Mahir (alias Maher)
+Al-Assad
+
+geboren am 11.9.1965 in
+Damaskus;
+Diplomatenpass Nr.
+D1903
+geboren am 8.12.1967;
+Diplomatenpass Nr. 4138
+
+3.
+
+Ali Mamluk (alias
+Mamlouk)
+
+4.
+
+Muhammad Ibrahim Al- Sha’ar
+(alias Mohammad
+Ibrahim Al-Chaar)
+Atej (alias Atef,
+Atif) Najib
+
+5.
+
+geboren am 19.2.1946 in
+Damaskus;
+Diplomatenpass Nr. 983
+
+6.
+
+Hafiz Makhluf
+(alias Hafez Makhlouf)
+
+geboren am 2.4.1971 in
+Damaskus;
+Diplomatenpass Nr. 2246
+
+7.
+
+Muhammad Dib
+Zaytun (alias
+Mohammed Dib
+Zeitoun)
+
+geboren am 20.5.1951 in
+Damaskus;
+Diplomatenpass Nr. D 000
+00 13 00
+
+4
+
+8
+
+Befehlshaber der 4. Panzerdivision
+des Heeres, Mitglied des Zentralkommandos der Baath-Partei, der
+starke Mann der republikanischen
+Garde; Bruder von Präsident
+Bashar Al-Assad; Hauptanführer
+des gewaltsamen Vorgehens gegen
+Demonstranten.
+Chef der syrischen Direktion
+Allgemeine Nachrichtengewinnung; Beteiligung am gewaltsamen
+Vorgehen gegen Demonstranten.
+Innenminister; Beteiligung am
+gewaltsamen Vorgehen gegen
+Demonstranten.
+Ehemaliger Leiter der Direktion für
+politische Sicherheit in Deraa;
+Cousin von Präsident Bashar
+Al-Assad; Beteiligung am gewaltsamen Vorgehen gegen Demonstranten.
+Oberst und Leiter einer Abteilung
+in der Direktion Allgemeine
+Nachrichtengewinnung (Aussenstelle Damaskus); Cousin von
+Präsident Bashar Al-Assad; Vertrauter von Mahir Al-Assad;
+Beteiligung am gewaltsamen
+Vorgehen gegen Demonstranten.
+Leiter der Direktion für politische
+Sicherheit; Beteiligung am gewaltsamen Vorgehen gegen Demonstranten.
+
+Fassung gemäss Ziff. I der V des EVD vom 24. Mai 2011, in Kraft seit 25. Mai 2011
+(AS 2011 2285).
+
+946.231.172.7
+
+Massnahmen gegenüber Syrien
+
+Name
+(und ggf. Aliasname)
+
+8.
+
+Amjad Al-Abbas
+
+9.
+
+Rami Makhlouf
+
+10. Abd Al-Fatah
+Qudsiyah
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+geboren am 10.7.1969 in
+Damaskus;
+Reisepass Nr. 454224
+
+geboren 1953 in Hama;
+Diplomatenpass Nr.
+D0005788
+
+11. Jamil Hassan
+
+12. Rustum Ghazali
+
+geboren am 3.5.1953 in
+Deraa;
+Diplomatenpass Nr. D 000
+000 887
+
+13. Fawwaz Al-Assad
+
+geboren am 18.6.1962 in
+Kerdala;
+Reisepass Nr. 88238
+geboren am 1.3.1961 in
+Lattakia;
+Reisepass Nr. 86449 und
+Nr. 842781
+geboren am 15.1.1950 in
+Al- Madehleh, Tartus
+
+14. Munzir Al-Assad
+
+15. Asif Shawkat
+
+16. Hisham Ikhtiyar
+
+geboren 1941
+
+17. Faruq Al Shar
+
+geboren am 10.12.1938
+
+18. Muhammad Nasif
+Khayrbik
+
+geboren am 10.4.1937
+(oder 20.5.1937) in Hama;
+Diplomatenpass Nr.
+0002250
+
+Funktion bzw. Gründe
+
+Leiter der politischen Sicherheit in
+Banyas; Beteiligung am gewaltsamen Vorgehen gegen Demonstranten in Baida.
+Syrischer Geschäftsmann; zählt
+zum engeren Kreis um Mahir
+Al-Assad; Cousin von Präsident
+Bashar Al-Assad; finanziert das
+Regime, wodurch das gewaltsame
+Vorgehen gegen Demonstranten
+ermöglicht wird.
+Leiter des syrischen militärischen
+Nachrichtendienstes; Beteiligung
+an der Repression gegen die
+Zivilbevölkerung.
+Leiter des Nachrichtendienstes der
+syrischen Luftwaffe; Beteiligung
+an der Repression gegen die
+Zivilbevölkerung.
+Leiter des syrischen militärischen
+Nachrichtendienstes im Umland
+von Damaskus; Beteiligung an der
+Repression gegen die Zivilbevölkerung.
+Als Mitglied der Shabiha-Miliz an
+der Repression gegen die Zivilbevölkerung beteiligt.
+Als Mitglied der Shabiha-Miliz an
+der Repression gegen die Zivilbevölkerung beteiligt.
+Stellvertretender Stabschef für
+Sicherheit und Aufklärung. Beteiligung an der Repression gegen die
+Zivilbevölkerung.
+Leiter des Nationalen Sicherheitsbüros Syriens, Beteiligung an der
+Repression gegen die Zivilbevölkerung.
+Vizepräsident Syriens. Beteiligung
+an der Repression gegen die
+Zivilbevölkerung.
+Vizepräsident Syriens mit Zuständigkeit für Angelegenheiten der
+nationalen Sicherheit. Beteiligung
+an der Repression gegen die
+Zivilbevölkerung.
+
+9
+
+946.231.172.7
+
+Name
+(und ggf. Aliasname)
+
+Aussenhandel
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+Funktion bzw. Gründe
+
+19. Mohamed Hamcho
+
+geboren am 20.5.1966;
+Reisepass Nr. 002954347
+
+20. Iyad (alias Eyad)
+Makhlouf
+
+geboren am 21.1.1973 in
+Damaskus;
+Reisepass Nr.
+N001820740
+
+Schwager von Mahir Al-Assad;
+Geschäftsmann und lokaler Vertreter mehrerer ausländischer Gesellschaften; finanziert das Regime,
+wodurch die Repression gegen
+Demonstranten ermöglicht wird.
+Bruder von Rami Makhlouf und
+Offizier in der Direktion Allgemeine Nachrichtengewinnung; Beteiligung an der Repression gegen die
+Zivilbevölkerung.
+Berater des Präsidenten für strategische Angelegenheiten; Beteiligung an der Repression gegen die
+Zivilbevölkerung.
+Stabschef der Streitkräfte, verantwortlich für die militärische Beteiligung an der Repression gegen
+friedliche Demonstranten.
+Vizepräsident von SyriaTel und
+Geschäftsführer von Rami Makhloufs US-amerikanischer Firma;
+finanziert das Regime, wodurch
+das gewaltsame Vorgehen gegen
+Demonstranten ermöglicht wird.
+
+21. Bassam Al Hassan
+
+22. Dawud Rajiha
+
+23. Ihab (alias Ehab,
+Iehab) Makhlouf
+
+10
+
+geboren am 21.1.1973 in
+Damaskus;
+Reisepass Nr.
+N002848852
