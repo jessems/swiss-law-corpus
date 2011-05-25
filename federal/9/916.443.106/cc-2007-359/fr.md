@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2011-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110512/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110512-fr-pdf-a.pdf"
+version: "2011-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110526/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110526-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 12 mai 2011)
+du 16 mai 2007 (Etat le 26 mai 2011)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -242,13 +242,13 @@ version du JO L 70 du 17.3.2011, p. 40.
 
 Nouvelle teneur selon le ch. I al. 1 de l'O de l'OVF du 9 nov. 2010 (RO 2010 5097). Mise
 à jour selon le ch. I des O de l'OVF du 25 nov. 2010 (RO 2010 5541), du 10 déc. 2010
-(RO 2010 6291), du 15 déc. 2010 (RO 2010 6397), le ch. I al. 1 de l'O de l'OVF du 2
-mars 2011 (RO 2011 947), le ch. I des O de l'OVF du 4 mars 2011 (RO 2011 955),
-du 24 mars 2011 (RO 2011 1267), du 30 mars 2011 (RO 2011 1301), du 14 avril 2011
-(RO 2011 1571 1575), du 28 avril 2011, la correction du règlement (UE) no 955/2010
-citée en marge au chap. 1 ch. 4 par. 2 et au chap. 3 ch. 7 par. 2 entre en vigueur le
-1er juillet 2011 (RO 2011 1765), du 6 mai 2011 (RO 2011 1791) et du 9 mai 2011,
-en vigueur depuis le 12 mai 2011 (RO 2011 1795).
+(RO 2010 6291), le ch. I al. 1 de l'O de l'OVF du 2 mars 2011 (RO 2011 947), le ch. I
+des O de l'OVF du 4 mars 2011 (RO 2011 955), du 24 mars 2011 (RO 2011 1267), du
+30 mars 2011 (RO 2011 1301), du 14 avril 2011 (RO 2011 1571), du 28 avril 2011, la
+correction du règlement (UE) no 955/2010 citée en marge au chap. 1 ch. 4 par. 2 et au
+chap. 3 ch. 7 par. 2 entre en vigueur le 1er juillet 2011 (RO 2011 1765), du 6 mai 2011
+(RO 2011 1791), du 9 mai 2011 (RO 2011 1795) et du 25 mai 2011, en vigueur depuis
+le 26 mai 2011 (RO 2011 2337).
 
 Ordonnance sur les contrôles OITE
 
@@ -559,13 +559,12 @@ exigences de certification applicables à la mise sur le marché et
 à l’importation dans la Communauté d’animaux d’aquaculture
 et de produits issus de ces animaux et établissant une liste des
 espèces vectrices, JO L 337 du 16.12.2008, p. 41;
-modifié en dernier lieu par le règlement (UE) no 1143/2010 de
-la Commission du 7 décembre 2010 modifiant le règlement
-(CE) no 1251/2008 en ce qui concerne la durée de la période
-d’application des dispositions transitoires relatives à certains
-animaux aquatiques ornementaux destinés à des installations
-fermées détenant des espèces d’ornement, JO L 322 du
-8.12.2010, p. 22.
+modifié en dernier lieu par le règlement (UE) no 350/2011 de la
+Commission du 11 avril 2011 modifiant le règlement (CE)
+no1251/2008 en ce qui concerne les exigences applicables à la
+mise sur le marché de lots d’huîtres creuses du Pacifique
+(Crassostrea gigas) destinés à des États membres ou parties
+d’États membres faisant l’objet de mesures nationales concernant l’herpès virus de l’huître 1 μνar (OsHV-1 μνar) approuvées par la décision 2010/221/UE, JO L 97 du 12.4.2011, p. 9.
 Décision 2008/946/CE de la Commission du 12 décembre 2008
 portant application de la directive 2006/88/CE du Conseil en ce
 qui concerne les exigences liées à la mise en quarantaine des
@@ -1341,13 +1340,12 @@ exigences de certification applicables à la mise sur le marché et
 à l’importation dans la Communauté d’animaux d’aquaculture
 et de produits issus de ces animaux et établissant une liste des
 espèces vectrices, JO L 337 du 16.12.2008, p. 41;
-modifié en dernier lieu par le règlement (UE) no 1143/2010 de
-la Commission du 7 décembre 2010 modifiant le règlement
-(CE) no 1251/2008 en ce qui concerne la durée de la période
-d’application des dispositions transitoires relatives à certains
-animaux aquatiques ornementaux destinés à des installations
-fermées détenant des espèces d’ornement, JO L 322 du
-8.12.2010, p. 22.
+modifié en dernier lieu par le règlement (UE) no 350/2011 de la
+Commission du 11 avril 2011 modifiant le règlement (CE)
+no1251/2008 en ce qui concerne les exigences applicables à la
+mise sur le marché de lots d’huîtres creuses du Pacifique
+(Crassostrea gigas) destinés à des États membres ou parties
+d’États membres faisant l’objet de mesures nationales concernant l’herpès virus de l’huître 1 μνar (OsHV-1 μνar) approuvées par la décision 2010/221/UE, JO L 97 du 12.4.2011, p. 9.
 Décision 2008/946/CE de la Commission du 12 décembre
 2008 portant application de la directive 2006/88/CE du Conseil
 en ce qui concerne les exigences liées à la mise en quarantaine
@@ -1489,6 +1487,8 @@ Commission du 29 octobre 2009 modifiant la décision
 2002/994/CE relative à certaines mesures de protection à
 l’égard des produits d’origine animale importés de Chine,
 JO L 285 du 31.10.2009, p. 42.
+Décision 2006/241/CE de la Commission du 24 mars 2006
+concernant certaines mesures de protection relatives à certains
 
 21
 
@@ -1500,8 +1500,6 @@ Agriculture
 
 Texte législatif de l’UE
 
-Décision 2006/241/CE de la Commission du 24 mars 2006
-concernant certaines mesures de protection relatives à certains
 produits d’origine animale, à l’exclusion des produits de la
 pêche, originaires de Madagascar, JO L 88 du 25.3.2006, p. 63;
 modifiée en dernier lieu par la décision 2010/611/UE de la
@@ -1514,13 +1512,12 @@ l’importation de denrées alimentaires et d’aliments pour
 animaux originaires ou en provenance du Japon à la suite de
 l’accident survenu à la centrale nucléaire de Fukushima,
 JO L 80 du 26.3.2011, p. 5;
-modifié en dernier lieu par le règlement d'exécution (UE)
-no 351/2011 de la Commission du 11 avril 2011 modifiant le
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 506/2011 de la Commission du 23 mai 2011 modifiant le
 règlement (UE) no 297/2011 imposant des conditions particulières à l’importation de denrées alimentaires et d’aliments
 pour animaux originaires ou en provenance du Japon à la suite
 de l’accident survenu à la centrale nucléaire de Fukushima,
-JO L 97 du 12.4.2011, p. 20,
-rectifié au JO L 98 du 13.4.2011, p. 16.
+JO L 136 du 24.5.2011, p. 52.
 2. viandes fraîches de
 volaille, de ratites et de
 gibier à plumes d’élevage et
