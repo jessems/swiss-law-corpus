@@ -4,8 +4,8 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protocollo del 26 giugno 1999 di emendamento della Convenzione internazionale del 18 maggio 1973 per la semplificazione e l'armonizzazione dei regimi doganali (appendici)"
 lang: "it"
-version: "2008-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20081208/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20081208-it-pdf-a.pdf"
+version: "2011-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20110526/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20110526-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dal Consiglio federale il 7 giugno 2004
 Ratificato con strumenti depositati dalla Svizzera il 26 giugno 2004
 Entrato in vigore per la Svizzera il 3 febbraio 2006
 
-(Stato 8 dicembre 2008)
+(Stato 26 maggio 2011)
 
 Le Parti contraenti della Convenzione internazionale per la semplificazione e
 l’armonizzazione dei regimi doganali (firmata a Kyoto il 18 maggio 19732 ed
@@ -4377,6 +4377,8 @@ Capitolo 5
 Invii di soccorso
 Definizione
 Ai fini del presente Capitolo s’intende:
+F1./E1.
+
 per «invii di soccorso»,
 – le merci, compresi i veicoli o altri mezzi di trasporto, le derrate
 alimentari, i medicamenti, i vestiti, le coperte, le tende, le case
@@ -4386,8 +4388,6 @@ vittime di catastrofi; e
 – tutto il materiale, i veicoli e altri mezzi di trasporto, gli animali
 addestrati a scopi particolari, i viveri, le forniture, gli effetti personali e altre merci destinate al personale di soccorso per permettergli di portare a termine la missione o d’aiutarlo a vivere e lavorare
 durante la durata della sua missione nel Paese colpito dalla catastrofe.
-
-F1./E1.
 
 Principi
 5.1
@@ -5306,7 +5306,7 @@ essere rilasciate, oltre al certificato, una o più copie di esso.
 
 Dogane
 
-Campo d’applicazione del Protocollo il 3 febbraio 2006
+Campo d’applicazione del Protocollo il 26 maggio 201110
 Stati partecipanti
 
 Ratifica
@@ -5315,20 +5315,22 @@ Firma senza riserva
 di ratifica (Fi)
 
 Algeria
+Arabia Saudita
 Australia
 Austria
 Azerbaigian
 Belgio
+Belarus
 Bulgaria
 Canada
 Ceca, Repubblica
 Cina
 Cipro
-Comunità europea
-(CE/UE/CEE)
-Corea del Sud
+Corea (Sud)
 Croazia
 Danimarca
+Emirati Arabi Uniti
+Filippine*
 Finlandia
 Francia
 Germania
@@ -5337,6 +5339,7 @@ Grecia
 India
 Irlanda
 Italia
+Kenya
 Lesotho
 Lettonia
 Lituania
@@ -5349,65 +5352,24 @@ Pakistan
 Polonia
 Portogallo
 Regno Unito
-Slovacchia
-Slovenia
-Spagna
-Stati Uniti
-Sudafrica
-Svezia
-Svizzera
 
 26 giugno
+4 maggio
 10 ottobre
 30 aprile
 3 febbraio
 30 aprile
+10 gennaio
 17 marzo
 9 novembre
 17 settembre
 15 giugno
 25 ottobre
-30 aprile
-
-1999 Fi
-2000
-2004 Fi
-2006 A
-2004 Fi
-2004 A
-2000 Fi
-2001
-2000 Fi
-2004
-2004 A
-
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-
 19 febbraio
 2 novembre
 30 aprile
+31 maggio
+25 giugno
 30 aprile
 22 luglio
 30 aprile
@@ -5416,6 +5378,7 @@ Svizzera
 3 novembre
 30 aprile
 30 aprile
+25 giugno
 15 giugno
 20 settembre
 27 aprile
@@ -5428,17 +5391,30 @@ Svizzera
 9 luglio
 15 aprile
 30 aprile
-19 settembre
-27 aprile
-30 aprile
-6 dicembre
-18 maggio
-30 aprile
-26 giugno
 
+10
+
+98
+
+Entrata in vigore
+
+1999 Fi
+2011 A
+2000
+2004 Fi
+2006 A
+2004 Fi
+2011 A
+2004 A
+2000 Fi
+2001
+2000 Fi
+2004
 2003 Fi
 2005 A
 2004 Fi
+2010 A
+2010 A
 2004 Fi
 2004 A
 2004 Fi
@@ -5447,6 +5423,7 @@ Svizzera
 2005 A
 2004 Fi
 2004 Fi
+2010 A
 2000 Fi
 2001
 2004 A
@@ -5459,15 +5436,14 @@ Svizzera
 2004
 2005 A
 2004 Fi
-2002
-2004 A
-2004 Fi
-2005 A
-2004 A
-2004 Fi
-2004
 
 3 febbraio
+4 agosto
+3 febbraio
+3 febbraio
+3 febbraio
+3 febbraio
+10 aprile
 3 febbraio
 3 febbraio
 3 febbraio
@@ -5476,6 +5452,8 @@ Svizzera
 3 febbraio
 3 febbraio
 3 febbraio
+31 agosto
+25 settembre
 3 febbraio
 3 febbraio
 3 febbraio
@@ -5484,7 +5462,7 @@ Svizzera
 3 febbraio
 3 febbraio
 3 febbraio
-3 febbraio
+25 settembre
 3 febbraio
 3 febbraio
 3 febbraio
@@ -5498,40 +5476,48 @@ Svizzera
 3 febbraio
 3 febbraio
 
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
+RU 2007 2466 e 2011 3551.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
-98
-
-Entrata in vigore
+2006
+2011
+2006
+2006
+2006
+2006
+2011
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2010
+2010
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2010
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
 
 0.631.21
 
@@ -5545,27 +5531,84 @@ Adesione (A)
 Firma senza riserva
 di ratifica (Fi)
 
+Romania
+Russia
+Slovacchia
+Slovenia
+Spagna
+Stati Uniti
+Sudafrica
+Svezia
+Svizzera
 Uganda
 Ungheria
+Unione europea
 Zimbabwe
 
+22 febbraio
+4 aprile
+19 settembre
+27 aprile
+30 aprile
+6 dicembre
+18 maggio
+30 aprile
+26 giugno
 27 giugno
 29 aprile
+30 aprile
 10 febbraio
+
+*
 
 Entrata in vigore
 
+2011 A
+2011 A
+2002
+2004 A
+2004 Fi
+2005 A
+2004 A
+2004 Fi
+2004
 2002 Fi
+2004 A
 2004 A
 2003
 
+22 maggio
+4 luglio
+3 febbraio
+3 febbraio
+3 febbraio
+3 febbraio
+3 febbraio
+3 febbraio
+3 febbraio
+3 febbraio
 3 febbraio
 3 febbraio
 3 febbraio
 
+2011
+2011
 2006
 2006
 2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 99
 

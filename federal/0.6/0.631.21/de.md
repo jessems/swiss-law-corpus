@@ -4,8 +4,8 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protokoll vom 26. Juni 1999 zur Änderung des internationalen Übereinkommens vom 18. Mai 1973 zur Vereinfachung und Harmonisierung der Zollverfahren (mit Anhängen)"
 lang: "de"
-version: "2008-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20081208/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20081208-de-pdf-a.pdf"
+version: "2011-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20110526/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20110526-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Vom Bundesrat genehmigt am 7. Juni 2004
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2004
 In Kraft getreten für die Schweiz am 3. Februar 2006
 
-(Stand am 8. Dezember 2008)
+(Stand am 26. Mai 2011)
 
 Die Vertragsparteien des Internationalen Übereinkommens zur Vereinfachung und
 Harmonisierung der Zollverfahren (geschehen am 18. Mai 19732 in Kyoto und in
@@ -62,11 +62,6 @@ verbindlich sind;
 
 dem Zoll leistungsfähige Verfahren mit angemessenen und wirksamen Kontrollmethoden an die Hand geben muss; und
 
-–
-
-eine weit gehende Vereinfachung und Harmonisierung der Zollverfahren
-und -praktiken ermöglichen wird, die ein wesentliches Ziel des Rates sind,
-
 AS 2007 2431
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden
@@ -80,6 +75,10 @@ SR 0.631.20
 
 Zollordnung im Allgemeinen
 
+–
+
+eine weit gehende Vereinfachung und Harmonisierung der Zollverfahren
+und -praktiken ermöglichen wird, die ein wesentliches Ziel des Rates sind,
 und damit erheblich zur Erleichterung des internationalen Handels beitragen
 wird –
 sind wie folgt übereingekommen:
@@ -118,8 +117,6 @@ Beitrittsurkunde hinterlegt hat.
 Art. 4
 Jede Vertragspartei des Übereinkommens kann bei der Bekundung ihrer Zustimmung, durch dieses Protokoll gebunden zu sein, Besondere Anlagen oder Kapitel aus
 Besonderen Anlagen in Anhang III annehmen und dem Generalsekretär des Rates
-notifizieren, welche Besonderen Anlagen oder Kapitel sie annimmt und zu welchen
-Empfohlenen Praktiken sie einen Vorbehalt macht.
 
 3
 
@@ -127,10 +124,12 @@ Empfohlenen Praktiken sie einen Vorbehalt macht.
 
 Die Schweiz hat die Besonderen Anlagen nicht ratifiziert.
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
+notifizieren, welche Besonderen Anlagen oder Kapitel sie annimmt und zu welchen
+Empfohlenen Praktiken sie einen Vorbehalt macht.
 Art. 5
 Nach Inkrafttreten dieses Protokolls nimmt der Generalsekretär des Rates keine
 Urkunde über die Ratifikation des Übereinkommens oder den Beitritt zum Übereinkommen mehr an.
@@ -219,7 +218,7 @@ die Anwendung der einschlägigen internationalen Normen,
 die Bereitstellung leicht zugänglicher Verfahren der Überprüfung durch
 Verwaltungsbehörden und Gerichte zugunsten der Betroffenen;
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -328,7 +327,7 @@ Normen, wobei die Allgemeine Anlage auch Übergangsnormen enthält.
 
 SR 0.631.121.2
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -423,7 +422,7 @@ Bei Fragen der Auslegung, Anwendung oder Änderung des Hauptteils und
 der Allgemeinen Anlage des Übereinkommens ist jede Vertragspartei
 stimmberechtigt.
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -513,7 +512,7 @@ Art. 12
 
 10
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -602,7 +601,7 @@ eine Vertragspartei teilt dem Generalsekretär des Rates mit, dass sie die
 empfohlene Änderung zwar anzunehmen beabsichtigt, die für die Annahme
 erforderlichen Voraussetzungen jedoch noch nicht erfüllt sind.
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -683,7 +682,7 @@ ist.
 
 14
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -754,7 +753,7 @@ Abschriften.
 
 SR 0.120
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 Anhang II
@@ -871,7 +870,7 @@ oder in ein anderes Zollverfahren übergeführt werden können;
 Nummerierung des Begriffs nach der alphabetischen Reihenfolge des englischen und
 französischen Originaltextes.
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -1010,7 +1009,7 @@ im Zusammenhang mit der Einfuhr, Ausfuhr, Beförderung oder Lagerung von Waren u
 
 20
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -1107,7 +1106,7 @@ abweichen, die bei sofortiger Abgabe einer vollständigen und richtigen Anmeldun
 gewährt worden wäre.
 22
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -1199,7 +1198,7 @@ die Abgabe einer einzigen Zollanmeldung für alle innerhalb eines bestimmten
 Zeitraums durchgeführten Ein- oder Ausfuhren in Fällen, in denen Waren
 häufig von ein und derselben Person ein- oder ausgeführt werden;
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -1304,7 +1303,7 @@ leistet.
 
 26
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -1391,7 +1390,7 @@ Für die Zwecke der Erhebung wird im innerstaatlichen Recht ein Mindestwert bzw.
 ein Mindestbetrag an Zöllen und Steuern festgelegt.
 28
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -1474,7 +1473,7 @@ Die zur Leistung einer Sicherheit verpflichtete Person kann die Form der Sicherh
 
 30
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -1557,7 +1556,7 @@ Methoden des elektronischen Geschäftsverkehrs als Alternative zur papiergebunde
 
 elektronische wie auch papiergebundene Authentifizierungsmethoden;
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 –
 
@@ -1631,7 +1630,7 @@ Gebühren auf die ungefähren Kosten der erbrachten Dienstleistungen zu beschrä
 
 34
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -1700,7 +1699,7 @@ schnell wie möglich an, sofern er nicht seinerseits ein Rechtsmittel gegen die 
 
 36
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 Anhang III8
@@ -1842,7 +1841,7 @@ festgelegt.
 
 38
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -1957,7 +1956,7 @@ gestattet sein.
 
 40
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -2079,7 +2078,7 @@ dem vorübergehenden Lager und ihren späteren Abtransport erleichtern.
 
 42
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -2176,7 +2175,7 @@ um die Wiedereinfuhr in unverändertem Zustand zu erleichtern;
 
 44
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -2302,7 +2301,7 @@ sichergestellt ist. Der Zoll berücksichtigt zu diesem Zweck insbesondere die Ar
 Waren und die betroffenen Interessen.
 46
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 2.13
 
@@ -2430,7 +2429,7 @@ von einer Person, die im Zeitpunkt des Ablebens einer verstorbenen Person
 ihren Hauptwohnsitz im Einfuhrland hat, durch Erbgang erworbene Vermögensgegenstände, sofern es sich um persönliche Gebrauchsgegenstände der
 verstorbenen Person handelt;
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -2516,7 +2515,7 @@ ausländischen Bestimmungsort.
 
 50
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 Besondere Anlage D
@@ -2643,7 +2642,7 @@ d)
 die eingelagerten Waren jeder anderen normalen Behandlung zu unterziehen,
 die der Verbesserung ihrer Aufmachung oder Handelsgüte oder ihrer Vorbereitung für den Transport dient, wie dem Teilen oder Zusammenstellen von
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -2760,7 +2759,7 @@ die öffentliche Moral, Ordnung, Sicherheit, Hygiene oder Gesundheit
 betreffen oder auf pflanzenschutzrechtlichen oder tierärztlichen Erwägungen
 beruhen; oder
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 –
 
@@ -2879,7 +2878,7 @@ freien Verkehr veranlagt werden können, sowie die Sätze für die Einfuhrzölle
 
 56
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 2.20
 
@@ -2970,7 +2969,7 @@ Der Zolltransit richtet sich nach den Bestimmungen dieses Kapitels und nach denj
 
 58
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -3129,7 +3128,7 @@ Fristen, die genau eingehalten werden müssen; oder
 
 durch die zollamtlich begleitete Beförderung.
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -3261,7 +3260,7 @@ und empfohlenen Praktiken im Rahmen von bilateralen oder multilateralen Abkommen
 
 62
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 Anhang
@@ -3338,7 +3337,7 @@ möglich sein.
 
 0.631.21
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 Besondere Anlage F
 
@@ -3451,7 +3450,7 @@ ein Erlass gewährt wurde.
 
 66
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 2.13
 
@@ -3568,7 +3567,7 @@ Die Verlängerung der Frist für Anträge auf Drawback sollte möglich sein, ins
 
 68
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -3660,7 +3659,7 @@ Die Waren dürfen während ihres Verbleibs im Zollgebiet den für ihre Erhaltung
 erforderlichen Behandlungen unterzogen werden.
 70
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -3785,7 +3784,7 @@ Einfuhrzollstelle nicht identisch ist.
 
 72
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -3911,7 +3910,7 @@ gewöhnlichen Wohnsitz hat, verlässt («ausreisender Inlandsbewohner») oder in
 
 74
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -4043,7 +4042,7 @@ Wenn immer möglich sollten Kredit- oder Bankkarten als Zahlungsmittel für Zoll
 
 76
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -4211,7 +4210,7 @@ Gebrauch normalerweise befindet, ist von Einfuhrzöllen und -steuern befreit.
 
 78
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 1.25
 
@@ -4332,7 +4331,7 @@ verfügbar sein.
 
 80
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -4481,7 +4480,7 @@ Verkehr übergeführt werden sollen.
 In diesen Fällen wird eine besondere Zollanmeldung verlangt.
 82
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -4585,7 +4584,7 @@ werden, sollten zoll- und steuerfrei eingeführt werden können und nicht mit Ei
 
 0.631.21
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 Besondere Anlage K
 
@@ -4725,7 +4724,7 @@ a)
 Behandlungen, die zur Erhaltung der Waren während ihres Transports oder
 ihrer Lagerung erforderlich sind;
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 b)
 
@@ -4846,7 +4845,7 @@ F5./E4.
 
 88
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -4973,7 +4972,7 @@ die Anträge für die von ihnen ausgestellten Ursprungszeugnisse oder die Kontro
 
 90
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -5108,7 +5107,7 @@ c)
 wird ergänzt mit dem Ursprungsnachweis, der geprüft werden muss, oder
 einer Fotokopie desselben, sowie allfälligen weiteren Papieren wie Rechnungen, Korrespondenz usw., welche die Prüfung erleichtern können.
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 3.6
 
@@ -5217,7 +5216,7 @@ Bruttogewicht
 
 7.
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 8. Other information
 Autres renseignements
@@ -5311,7 +5310,7 @@ den Transportweg usw. ergänzt werden.
 
 96
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
@@ -5387,9 +5386,9 @@ mehrere Kopien erstellt werden.
 
 0.631.21
 
-Vereinfachung und Harmonisierung der Zollverfahren - Prot.
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
-Geltungsbereich des Protokolls am 3. Februar 2006
+Geltungsbereich des Protokolls am 26. Mai 201110
 Vertragsstaaten
 
 Ratifikation
@@ -5397,16 +5396,18 @@ Beitritt (B)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Inkrafttreten
+
 Algerien
 Aserbaidschan
 Australien
+Belarus
 Belgien
 Bulgarien
 China
 Dänemark
 Deutschland
-Europäische Gemeinschaft
-(EG/EU/EWG)
+Europäische Union
 Finnland
 Frankreich
 Griechenland
@@ -5415,6 +5416,7 @@ Irland
 Italien
 Japan
 Kanada
+Kenia
 Korea (Süd-)
 Kroatien
 Lesotho
@@ -5427,55 +5429,29 @@ Neuseeland
 Niederlande
 Österreich
 Pakistan
+Philippinen*
 Polen
 Portugal
-Schweden
-Schweiz
-Simbabwe
-Slowakei
-Slowenien
-Spanien
-Südafrika
-Tschechische Republik
+Rumänien
 
 26. Juni
-3. Februar
-10. Oktober
-30. April
-17. März
-15. Juni
-30. April
-30. April
-
-Inkrafttreten
-
 1999 U
+3. Februar
 2006 B
+10. Oktober
 2000
+10. Januar
+2011 B
+30. April
 2004 U
+17. März
 2004 B
+15. Juni
 2000 U
+30. April
 2004 U
+30. April
 2004 U
-
-3. Februar
-3. Februar
-3. Februar
-3. Februar
-3. Februar
-3. Februar
-3. Februar
-3. Februar
-
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-
 30. April
 2004 B
 30. April
@@ -5492,6 +5468,8 @@ Inkrafttreten
 26. Juni
 2001 U
 9. November 2000 U
+25. Juni
+2010 B
 19. Februar
 2003 U
 2. November 2005 B
@@ -5514,88 +5492,89 @@ Inkrafttreten
 2004 U
 1. Oktober
 2004
+25. Juni
+2010 B
 9. Juli
 2004
 15. April
 2005 B
-30. April
-2004 U
-26. Juni
-2004
-10. Februar
-2003
-19. September 2002
-27. April
-2004 B
-30. April
-2004 U
-18. Mai
-2004 B
-17. September 2001
+22. Februar
+2011 B
 
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
+10. April
+2011
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
+25. September 2010
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
+25. September 2010
 3. Februar
+2006
 3. Februar
+2006
+22. Mai
+2011
 
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
+10
+
+Diese Veröffentlichung ergänzt die frühere in AS 2007 2467 und 2011 3551.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 99
 
@@ -5612,32 +5591,92 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Russland
+Saudi-Arabien
+Schweden
+Schweiz
+Simbabwe
+Slowakei
+Slowenien
+Spanien
+Südafrika
+Tschechische Republik
 Uganda
 Ungarn
+Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich
 Zypern
 
+4. April
+2011 B
+4. Mai
+2011 B
+30. April
+2004 U
+26. Juni
+2004
+10. Februar
+2003
+19. September 2002
+27. April
+2004 B
+30. April
+2004 U
+18. Mai
+2004 B
+17. September 2001
 27. Juni
 2002 U
 29. April
 2004 B
+31. Mai
+2010 B
 6. Dezember 2005 B
 30. April
 2004 U
 25. Oktober
 2004
 
+4. Juli
+4. August
 3. Februar
 3. Februar
 3. Februar
 3. Februar
 3. Februar
+3. Februar
+3. Februar
+3. Februar
+3. Februar
+3. Februar
+31. August
+3. Februar
+3. Februar
+3. Februar
+
+*
 
 100
 
+2011
+2011
 2006
 2006
 2006
 2006
 2006
+2006
+2006
+2006
+2006
+2006
+2010
+2006
+2006
+2006
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern, bezogen werden.
