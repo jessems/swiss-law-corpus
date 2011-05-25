@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2011-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110512/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110512-it-pdf-a.pdf"
+version: "2011-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110526/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110526-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 12 maggio 2011)
+del 16 maggio 2007 (Stato 26 maggio 2011)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -234,13 +234,13 @@ Consiglio, versione della GU L 70 del 17.3.2011, pag. 40.
 
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFV del 9 nov. 2010 (RU 2010 5097).
 Aggiornato dai n. I delle O dell’UFV del 25 nov. 2010 (RU 2010 5541), del 10 dic. 2010
-(RU 2010 6291), del 15 dic. 2010 (RU 2010 6397), dal n. I cpv. 1 dell’O dell’UFV del 2
-mar. 2011 (RU 2011 947), dai n. I delle O dell’UFV del 4 mar. 2011 (RU 2011 955), del
-24 mar. 2011 (RU 2011 1267), del 30 mar. 2011 (RU 2011 1301), del 14 apr. 2011
-(RU 2011 1571 1575), del 28 apr. 2011, la rettifica del regolamento (UE) n. 955/2010
-menzionata nel cap. 1 n. 4 par. 2 e nel cap. 3 n. 7 par. 2 entra in vigore il 1° lug 2011
-(RU 2011 1765), del 6 mag. 2011 (RU 2011 1791) e del 9 mag. 2011, in vigore dal 12
-mag. 2011 (RU 2011 1795).
+(RU 2010 6291), dal n. I cpv. 1 dell’O dell’UFV del 2 mar. 2011 (RU 2011 947), dai n. I
+delle O dell’UFV del 4 mar. 2011 (RU 2011 955), del 24 mar. 2011 (RU 2011 1267), del
+30 mar. 2011 (RU 2011 1301), del 14 apr. 2011 (RU 2011 1571), del 28 apr. 2011, la
+rettifica del regolamento (UE) n. 955/2010 menzionata nel cap. 1 n. 4 par. 2 e nel cap. 3
+n. 7 par. 2 entra in vigore il 1° lug 2011 (RU 2011 1765), del 6 mag. 2011 (RU 2011
+1791), del 9 mag. 2011 (RU 2011 1795) e del 25 mag. 2011, in vigore dal 26 mag. 2011
+(RU 2011 2337).
 
 916.443.106
 
@@ -460,11 +460,6 @@ Decisione 2003/812/CE della Commissione, del 17 novembre
 membri autorizzano l’importazione di determinati prodotti
 destinati al consumo umano disciplinati dalla direttiva
 92/118/CEE del Consiglio, GU L 305 del 22.11.2003, pag. 17;
-modificata in ultimo dalla decisione 2006/696/CE della Commissione, del 28 agosto 2006, che istituisce un elenco di Paesi
-terzi da cui sono consentiti le importazioni e il transito nella
-Comunità di pollame, uova da cova, pulcini di un giorno, carni
-di pollame, ratiti e selvaggina da penna selvatica, uova e
-ovoprodotti e uova esenti da organismi patogeni specifici,
 
 7
 
@@ -476,6 +471,11 @@ Agricoltura
 
 Testo normativo dell’UE
 
+modificata in ultimo dalla decisione 2006/696/CE della Commissione, del 28 agosto 2006, che istituisce un elenco di Paesi
+terzi da cui sono consentiti le importazioni e il transito nella
+Comunità di pollame, uova da cova, pulcini di un giorno, carni
+di pollame, ratiti e selvaggina da penna selvatica, uova e
+ovoprodotti e uova esenti da organismi patogeni specifici,
 definisce le condizioni di certificazione veterinaria applicabili e
 modifica le decisioni 93/342/CEE, 2000/585/CE e
 2003/812/CE, GU L 295 del 25.10.2006, pag. 1.
@@ -541,15 +541,18 @@ di questi animali e animali
 acquatici ornamentali
 
 Regolamento (CE) n. 1251/2008 della Commissione, del
-12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE del Consiglio per quanto riguarda le condizioni
-e le certificazioni necessarie per l’immissione sul mercato e
-l’importazione nella Comunità di animali d’acquacoltura e i
-relativi prodotti e che stabilisce un elenco di specie vettrici,
+12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE per quanto riguarda le condizioni e le certificazioni necessarie per l’immissione sul mercato e l’importazione
+nella Comunità di animali d’acquacoltura e i relativi prodotti e
+che stabilisce un elenco di specie vettrici,
 GU L 337 del 16.12.2008, pag. 41;
-modificato in ultimo dal regolamento (UE) n. 1143/2010 della
-Commissione, del 7 dicembre 2010, che modifica il regolamento (CE) n. 1251/2008 per quanto riguarda il periodo di applicazione delle disposizioni transitorie relativamente ad alcuni
-animali acquatici ornamentali destinati a impianti ornamentali
-chiusi, GU L 322 dell’8.12.2010, pag. 22.
+modificato in ultimo dal regolamento (UE) n. 350/2011 della
+Commissione, dell’11 aprile 2011, che modifica il regolamento
+(CE) n. 1251/2008 per quanto riguarda le prescrizioni relative
+all’immissione sul mercato di partite di ostriche giapponesi
+destinate agli Stati membri, o parti degli stessi, che applicano
+misure nazionali in relazione all’Ostreid herpesvirus 1 μνar
+(OsHV-1 μνar) approvate a norma della decisione
+2010/221/UE, GU L 97 del 12.4.2011, pag. 9.
 Decisione 2008/946/CE della Commissione, del 12 dicembre
 2008, recante modalità di applicazione della direttiva
 2006/88/CE del Consiglio per quanto riguarda le prescrizioni in
@@ -1264,15 +1267,17 @@ di questi animali e animali
 acquatici ornamentali
 
 Regolamento (CE) n. 1251/2008 della Commissione, del
-12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE del Consiglio per quanto riguarda le condizioni
-e le certificazioni necessarie per l’immissione sul mercato e
-l’importazione nella Comunità di animali d’acquacoltura e i
-relativi prodotti e che stabilisce un elenco di specie vettrici, GU
-L 337 del 16.12.2008, pag. 41;
-modificato in ultimo dal regolamento (UE) n. 1143/2010 della
-Commissione, del 7 dicembre 2010, che modifica il regolamento (CE) n. 1251/2008 per quanto riguarda il periodo di applicazione delle disposizioni transitorie relativamente ad alcuni
-animali acquatici ornamentali destinati a impianti ornamentali
-chiusi, GU L 322 dell’8.12.2010, pag. 22.
+12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE per quanto riguarda le condizioni e le certificazioni necessarie per l’immissione sul mercato e l’importazione nella Comunità di animali d’acquacoltura e i relativi
+prodotti e che stabilisce un elenco di specie vettrici, GU L 337
+del 16.12.2008, pag. 41;
+modificato in ultimo dal regolamento (UE) n. 350/2011 della
+Commissione, dell’11 aprile 2011, che modifica il regolamento
+(CE) n. 1251/2008 per quanto riguarda le prescrizioni relative
+all’immissione sul mercato di partite di ostriche giapponesi
+destinate agli Stati membri, o parti degli stessi, che applicano
+misure nazionali in relazione all’Ostreid herpesvirus 1 μνar
+(OsHV-1 μνar) approvate a norma della decisione
+2010/221/UE, GU L 97 del 12.4.2011, pag. 9.
 Decisione 2008/946/CE della Commissione, del 12 dicembre
 2008, recante modalità di applicazione della direttiva
 2006/88/CE del Consiglio per quanto riguarda le prescrizioni in
@@ -1438,11 +1443,10 @@ alimentari originari del Giappone o da esso provenienti, a
 seguito dell’incidente alla centrale nucleare di Fukushima,
 GU L 80 del 26.3.2011, pag. 5;
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 351/2011 della Commissione, dell’11 aprile 2011, che
+n. 506/2011 della Commissione, del 23 maggio 2011, che
 modifica il regolamento (UE) n. 297/2011 che impone condizioni speciali per l’importazione di alimenti per animali e
 prodotti alimentari originari del Giappone o da esso provenienti, a seguito dell’incidente alla centrale nucleare di
-Fukushima, GU L 97 del 12.4.2011, pag. 20, rettificato nella
-GU L 98 del 13.4.2011, pag. 16.
+Fukushima, GU L 136 del 24.5.2011, pag. 52.
 2. carni fresche di pollame,
 ratiti, selvaggina da penna
 selvatica e d’allevamento;
