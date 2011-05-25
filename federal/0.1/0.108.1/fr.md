@@ -4,8 +4,8 @@ sr: "0.108.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/44"
 title: "Protocole facultatif du 6 octobre 1999 se rapportant à la Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes"
 lang: "fr"
-version: "2009-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20090918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20090918-fr-pdf-a.pdf"
+version: "2011-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20110526/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20110526-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,7 @@ Approuvé par l’Assemblée fédérale le 20 mars 20081
 Instrument de ratification déposé par la Suisse le 29 septembre 2008
 Entré en vigueur pour la Suisse le 29 décembre 2008
 
-(Etat le 18
-
-septembre 2009)
+(Etat le 26 mai 2011)
 
 Les Etats Parties au présent Protocole,
 notant que la Charte des Nations Unies2 réaffirme la foi dans les droits fondamentaux de l’individu, dans la dignité et la valeur de la personne humaine et dans
@@ -59,7 +57,7 @@ RS 0.108
 
 0.108.1
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 Art. 2
 Des communications peuvent être présentées par des particuliers ou groupes de
@@ -108,7 +106,7 @@ article.
 
 2
 
-Elimination de toutes les formes de discrimination à l'égard des femmes.
+Elimination de toutes les formes de discrimination à l’égard des femmes.
 Prot. facultatif
 
 0.108.1
@@ -151,7 +149,7 @@ Etat.
 
 0.108.1
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 3. Après avoir étudié les résultats de l’enquête, le Comité les communique à l’Etat
 Partie intéressé, accompagnés, le cas échéant, d’observations et de recommandations.
@@ -186,7 +184,7 @@ concernant cet Etat Partie.
 
 4
 
-Elimination de toutes les formes de discrimination à l'égard des femmes.
+Elimination de toutes les formes de discrimination à l’égard des femmes.
 Prot. facultatif
 
 0.108.1
@@ -225,7 +223,7 @@ Parties au présent Protocole, conformément aux procédures prévues par leur c
 
 0.108.1
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 3. Lorsque les amendements entreront en vigueur, ils auront force obligatoire pour
 les Etats Parties qui les auront acceptés, les autres Etats Parties restant liés par les
@@ -262,7 +260,14 @@ certifiée conforme du présent Protocole à tous les Etats visés à l’art. 2
 Convention.
 (Suivent les signatures)
 
-Champ d’application le 18 septembre 20094
+6
+
+Elimination de toutes les formes de discrimination à l’égard des femmes.
+Prot. facultatif
+
+0.108.1
+
+Champ d’application le 26 mai 20114
 Etats parties
 
 Ratification
@@ -273,40 +278,6 @@ succession (S)
 Afrique du Sud
 Albanie
 Allemagne
-
-18 octobre
-23 juin
-15 janvier
-
-4
-
-6
-
-Entrée en vigueur
-
-2005 A
-2003 A
-2002
-
-18 janvier
-2006
-23 septembre 2003
-15 avril
-2002
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-Elimination de toutes les formes de discrimination à l'égard des femmes.
-Prot. facultatif
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
 Andorre
 Angola
 Antigua-et-Barbuda
@@ -325,6 +296,7 @@ Botswana
 Brésil
 Bulgarie
 Burkina Faso
+Cambodge
 Cameroun
 Canada
 Chypre
@@ -339,18 +311,12 @@ Finlande
 France
 Gabon
 Géorgie
+Ghana
 Grèce
-Guatemala
-Guinée-Bissau
-Hongrie
-Iles Cook
-Irlande
-Islande
-Italie
-Kazakhstan
-Kirghizistan
-Lesotho
 
+18 octobre
+23 juin
+15 janvier
 14 octobre
 1er novembre
 5 juin
@@ -369,11 +335,12 @@ Lesotho
 28 juin
 20 septembre
 10 octobre
+13 octobre
 7 janvier
 18 octobre
 26 avril
 23 janvier
-18 décembre
+18 octobre
 20 septembre
 7 mars
 31 mai
@@ -383,22 +350,16 @@ Lesotho
 9 juin
 5 novembre
 1er août
+3 février
 24 janvier
-9 mai
-5 août
-22 décembre
-27 novembre
-7 septembre
-6 mars
-22 septembre
-24 août
-22 juillet
-24 septembre
 
-0.108.1
+4
 
 Entrée en vigueur
 
+2005 A
+2003 A
+2002
 2002
 2007 A
 2006 A
@@ -417,6 +378,7 @@ Entrée en vigueur
 2002
 2006
 2005
+2010
 2005 A
 2002 A
 2002
@@ -431,18 +393,12 @@ Entrée en vigueur
 2000
 2004 A
 2002 A
+2011
 2002
-2002
-2009
-2000 A
-2007 A
-2000
-2001
-2000
-2001
-2002 A
-2004
 
+18 janvier
+23 septembre
+15 avril
 14 janvier
 1er février
 5 septembre
@@ -461,6 +417,7 @@ Entrée en vigueur
 28 septembre
 20 décembre
 10 janvier
+13 janvier
 7 avril
 18 janvier
 26 juillet
@@ -475,18 +432,12 @@ Entrée en vigueur
 22 décembre
 5 février
 1er novembre
+3 mai
 24 avril
-9 août
-5 novembre
-22 mars
-27 février
-22 décembre
-6 juin
-22 décembre
-24 novembre
-20 octobre
-24 décembre
 
+2006
+2003
+2002
 2003
 2008
 2006
@@ -505,6 +456,7 @@ Entrée en vigueur
 2002
 2006
 2006
+2011
 2005
 2003
 2002
@@ -519,22 +471,17 @@ Entrée en vigueur
 2000
 2005
 2002
+2011
 2002
-2002
-2009
-2001
-2008
-2000
-2001
-2000
-2001
-2002
-2004
+
+RO 2009 271 5373 et 2011 2963. Une version du champ d’application mise à jour est
+publiée sur le site web du DFAE (http://www.dfae.admin.ch/traites).
+
 7
 
 0.108.1
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 Etats parties
 
@@ -543,6 +490,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Guatemala
+Guinée-Bissau
+Guinée équatoriale
+Hongrie
+Iles Cook
+Irlande
+Islande
+Italie
+Kazakhstan
+Kirghizistan
+Lesotho
 Libye
 Liechtenstein
 Lituanie
@@ -564,9 +522,10 @@ Norvège
 Nouvelle-Zélandea
 Panama
 Paraguay
-Pays-Bas
-Antilles néerlandaises
+Pays-Basb
 Aruba
+Curaçao
+Sint Maarten
 Pérou
 Philippines
 Pologne
@@ -574,19 +533,18 @@ Portugal
 République dominicaine
 République tchèque
 Roumanie
-Royaume-Uni
-Ile de Man
-Iles Falkland
-Russie
-Rwanda
-Saint-Kitts-et-Nevis
-Saint-Marin
-Salomon, Iles
-Sénégal
-Serbie
-Slovaquie
-Slovénie
 
+9 mai
+5 août
+16 octobre
+22 décembre
+27 novembre
+7 septembre
+6 mars
+22 septembre
+24 août
+22 juillet
+24 septembre
 18 juin
 24 octobre
 5 août
@@ -611,6 +569,7 @@ Slovénie
 22 mai
 22 mai
 22 mai
+22 mai
 9 avril
 12 novembre
 22 décembre
@@ -618,23 +577,22 @@ Slovénie
 10 août
 26 février
 25 août
-17 décembre
-17 décembre
-17 décembre
-28 juillet
-15 décembre
-20 janvier
-15 septembre
-6 mai
-26 mai
-31 juillet
-17 novembre
-23 septembre
 
 8
 
 Entrée en vigueur
 
+2002
+2009
+2009 A
+2000 A
+2007 A
+2000
+2001
+2000
+2001
+2002 A
+2004
 2004 A
 2001
 2004
@@ -647,7 +605,7 @@ Entrée en vigueur
 2006 A
 2002
 2006 S
-2008
+2008 A
 2000
 2007
 2004 A
@@ -659,6 +617,7 @@ Entrée en vigueur
 2002
 2002
 2002
+2002
 2001
 2003
 2003 A
@@ -666,19 +625,18 @@ Entrée en vigueur
 2001
 2001
 2003
-2004 A
-2004
-2004
-2004
-2008 A
-2006 A
-2005 A
-2002 A
-2000
-2003 A
-2000
-2004
 
+9 août
+5 novembre
+16 janvier
+22 mars
+27 février
+22 décembre
+6 juin
+22 décembre
+24 novembre
+20 octobre
+24 décembre
 18 septembre
 24 janvier
 5 novembre
@@ -703,6 +661,7 @@ Entrée en vigueur
 22 août
 22 août
 22 août
+22 août
 9 juillet
 12 février
 22 mars
@@ -710,19 +669,18 @@ Entrée en vigueur
 10 novembre
 26 mai
 25 novembre
-17 mars
-17 décembre
-17 décembre
-28 octobre
-15 mars
-20 avril
-15 décembre
-6 août
-22 décembre
-31 octobre
-17 février
-23 décembre
 
+2002
+2009
+2010
+2001
+2008
+2000
+2001
+2000
+2001
+2002
+2004
 2004
 2002
 2004
@@ -745,7 +703,8 @@ Entrée en vigueur
 2001
 2001
 2002
-2005
+2002
+2002
 2002
 2001
 2004
@@ -754,20 +713,8 @@ Entrée en vigueur
 2001
 2001
 2003
-2005
-2004
-2004
-2004
-2009
-2006
-2005
-2002
-2000
-2003
-2001
-2004
 
-Elimination de toutes les formes de discrimination à l'égard des femmes.
+Elimination de toutes les formes de discrimination à l’égard des femmes.
 Prot. facultatif
 
 Etats parties
@@ -777,6 +724,19 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Royaume-Uni
+Ile de Man
+Iles Falkland
+Russie
+Rwanda
+Saint-Kitts-et-Nevis
+Saint-Marin
+Salomon, Iles
+Sénégal
+Serbie
+Seychelles
+Slovaquie
+Slovénie
 Sri Lanka
 Suède
 Suisse
@@ -791,6 +751,19 @@ Uruguay
 Vanuatu
 Venezuela
 
+17 décembre
+17 décembre
+17 décembre
+28 juillet
+15 décembre
+20 janvier
+15 septembre
+6 mai
+26 mai
+31 juillet
+1er mars
+17 novembre
+23 septembre
 15 octobre
 24 avril
 29 septembre
@@ -808,11 +781,25 @@ Venezuela
 *
 
 a
+b
 
 0.108.1
 
 Entrée en vigueur
 
+2004 A
+2004
+2004
+2004
+2008 A
+2006 A
+2005 A
+2002 A
+2000
+2003 A
+2011
+2000
+2004
 2002 A
 2003
 2008
@@ -827,6 +814,19 @@ Entrée en vigueur
 2007 A
 2002
 
+17 mars
+17 mars
+17 mars
+28 octobre
+15 mars
+20 avril
+15 décembre
+6 août
+22 décembre
+31 octobre
+1er juin
+17 février
+23 décembre
 15 janvier
 24 juillet
 29 décembre
@@ -841,6 +841,19 @@ Entrée en vigueur
 17 août
 13 août
 
+2005
+2005
+2005
+2004
+2009
+2006
+2005
+2002
+2000
+2003
+2011
+2001
+2004
 2003
 2003
 2008
@@ -861,6 +874,7 @@ anglais pourront être consultés à l’adresse du site Internet des Nations Un
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Le protocole ne s’applique pas aux Tokélaou.
+Pour le Royaume en Europe.
 
 9
 
@@ -868,4 +882,4 @@ Le protocole ne s’applique pas aux Tokélaou.
 
 10
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
