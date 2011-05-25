@@ -4,8 +4,8 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protocole d'amendement du 26 juin 1999 à la Convention internationale du 18 mai 1973 pour la simplification et l'harmonisation des régimes douaniers (avec appendices)"
 lang: "fr"
-version: "2008-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20081208/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20081208-fr-pdf-a.pdf"
+version: "2011-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20110526/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20110526-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,7 @@ Approuvé par le Conseil fédéral le 7 juin 2004
 Instrument de ratification déposé par la Suisse le 26 juin 2004
 Entré en vigueur pour la Suisse le 3 février 2006
 
-(Etat le 8
-
-décembre 2008)
+(Etat le 26 mai 2011)
 
 Les Parties contractantes à la Convention internationale pour la simplification et
 l’harmonisation des régimes douaniers (faite à Kyoto le 18 mai 1973 et entrée
@@ -5487,15 +5485,9 @@ en plus de l’original, une ou plusieurs copies.
 
 0.631.21
 
-100
-
 Régime général
 
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-0.631.21
-
-Champ d’application du Protocole le 3 février 2006
+Champ d’application du Protocole le 26 mai 20119
 Etats parties
 
 Ratification
@@ -5509,19 +5501,20 @@ Entrée en vigueur
 Afrique du Sud
 Algérie
 Allemagne
+Arabie Saoudite
 Australie
 Autriche
 Azerbaïdjan
+Bélarus
 Belgique
 Bulgarie
 Canada
 Chine
 Chypre
-Communauté européenne
-(CE/UE/CEE)
 Corée (Sud)
 Croatie
 Danemark
+Emirats arabes unis
 Espagne
 Etats-Unis
 Finlande
@@ -5532,6 +5525,7 @@ Inde
 Irlande
 Italie
 Japon
+Kenya
 Lesotho
 Lettonie
 Lituanie
@@ -5541,65 +5535,24 @@ Namibie
 Nouvelle-Zélande
 Ouganda
 Pakistan
-Pays-Bas
-Pologne
-Portugal
-République tchèque
-Royaume-Uni
-Slovaquie
 
 18 mai
 26 juin
 30 avril
+4 mai
 10 octobre
 30 avril
 3 février
+10 janvier
 30 avril
 17 mars
 9 novembre
 15 juin
 25 octobre
-
-2004 A
-1999 Si
-2004 Si
-2000
-2004 Si
-2006 A
-2004 Si
-2004 A
-2000 Si
-2000 Si
-2004
-
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-
-30 avril
 19 février
 2 novembre
 30 avril
+31 mai
 30 avril
 6 décembre
 30 avril
@@ -5610,6 +5563,7 @@ Slovaquie
 30 avril
 30 avril
 26 juin
+25 juin
 15 juin
 20 septembre
 27 avril
@@ -5619,17 +5573,66 @@ Slovaquie
 7 juillet
 27 juin
 1er octobre
-30 avril
-9 juillet
-15 avril
-17 septembre
-30 avril
-19 septembre
+
+3 février
+3 février
+3 février
+4 août
+3 février
+3 février
+3 février
+10 avril
+3 février
+3 février
+3 février
+3 février
+3 février
+3 février
+3 février
+3 février
+31 août
+3 février
+3 février
+3 février
+3 février
+3 février
+3 février
+3 février
+3 février
+3 février
+3 février
+25 septembre
+3 février
+3 février
+3 février
+3 février
+3 février
+3 février
+3 février
+3 février
+3 février
+
+9
+
+100
 
 2004 A
+1999 Si
+2004 Si
+2011 A
+2000
+2004 Si
+2006 A
+2011 A
+2004 Si
+2004 A
+2000 Si
+2000 Si
+2004
 2003 Si
 2005 A
 2004 Si
+2010 A
 2004 Si
 2005 A
 2004 Si
@@ -5640,6 +5643,7 @@ Slovaquie
 2004 Si
 2004 Si
 2001 Si
+2010 A
 2000 Si
 2001
 2004 A
@@ -5649,46 +5653,24 @@ Slovaquie
 2000 A
 2002 Si
 2004
-2004 Si
-2004
-2005 A
-2001
-2004 Si
-2002
-
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
 
 2006
 2006
 2006
+2011
+2006
+2006
+2006
+2011
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2010
 2006
 2006
 2006
@@ -5699,6 +5681,7 @@ Slovaquie
 2006
 2006
 2006
+2010
 2006
 2006
 2006
@@ -5708,18 +5691,14 @@ Slovaquie
 2006
 2006
 2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-101
+
+RO 2007 2468 et 2011 3551.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+Simplification et harmonisation des régimes douaniers - prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Etats parties
 
@@ -5731,29 +5710,92 @@ réserve de ratification
 
 Entrée en vigueur
 
+Pays-Bas
+Philippines*
+Pologne
+Portugal
+République tchèque
+Roumanie
+Royaume-Uni
+Russie
+Slovaquie
 Slovénie
 Suède
 Suisse
+Union européenne
 Zimbabwe
 
+30 avril
+25 juin
+9 juillet
+15 avril
+17 septembre
+22 février
+30 avril
+4 avril
+19 septembre
 27 avril
 30 avril
 26 juin
+30 avril
 10 février
 
 3 février
+25 septembre
+3 février
+3 février
+3 février
+22 mai
+3 février
+4 juillet
+3 février
+3 février
+3 février
 3 février
 3 février
 3 février
 
-102
+*
 
+2004 Si
+2010 A
+2004
+2005 A
+2001
+2011 A
+2004 Si
+2011 A
+2002
 2004 A
 2004 Si
 2004
+2004 A
 2003
 
 2006
+2010
 2006
 2006
 2006
+2011
+2006
+2011
+2006
+2006
+2006
+2006
+2006
+2006
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+
+101
+
+0.631.21
+
+102
+
+Régime général
