@@ -4,8 +4,8 @@ sr: "0.108.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/44"
 title: "Protocollo facoltativo del 6 ottobre 1999 alla Convenzione sull'eliminazione di ogni forma di discriminazione nei confronti della donna"
 lang: "it"
-version: "2009-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20090918/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20090918-it-pdf-a.pdf"
+version: "2011-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20110526/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20110526-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 20 marzo 20082
 Ratificato con strumenti depositati dalla Svizzera il 29 settembre 2008
 Entrato in vigore per la Svizzera il 29 dicembre 2008
 
-(Stato 18 settembre 2009)
+(Stato 26 maggio 2011)
 
 Gli Stati parte al presente Protocollo,
 visto lo Statuto delle Nazioni Unite3 che riafferma la fede nei diritti fondamentali
@@ -261,7 +261,7 @@ Prot. facoltativo
 
 0.108.1
 
-Campo d'applicazione il 18 settembre 20095
+Campo d'applicazione il 26 maggio 20115
 Stati partecipanti
 
 Ratifica
@@ -290,6 +290,7 @@ Botswana
 Brasile
 Bulgaria
 Burkina Faso
+Cambogia
 Camerun
 Canada
 Ceca, Repubblica
@@ -307,7 +308,6 @@ Francia
 Gabon
 Georgia
 Germania
-Grecia
 
 23 giugno
 2003 A
@@ -338,6 +338,8 @@ Grecia
 20 settembre 2006
 10 ottobre
 2005
+13 ottobre
+2010
 7 gennaio
 2005 A
 18 ottobre
@@ -348,7 +350,8 @@ Grecia
 2002
 23 gennaio
 2007
-18 dicembre 2006 A
+18 ottobre
+2006 A
 20 settembre 2001
 7 marzo
 2001
@@ -366,8 +369,6 @@ Grecia
 1° agosto
 2002 A
 15 gennaio
-2002
-24 gennaio
 2002
 
 23 settembre 2003
@@ -396,6 +397,8 @@ Grecia
 20 dicembre 2006
 10 gennaio
 2006
+13 gennaio
+2011
 7 aprile
 2005
 18 gennaio
@@ -425,11 +428,10 @@ Grecia
 1° novembre 2002
 15 aprile
 2002
-24 aprile
-2002
 
 5
 
+RU 2009 271 5373 e 2011 2963.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -446,7 +448,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ghana
+Grecia
 Guatemala
+Guinea Equatoriale
 Guinea-Bissau
 Irlanda
 Islanda
@@ -474,23 +479,23 @@ Niger
 Nigeria
 Norvegia
 Nuova Zelandaa
-Paesi Bassi
-Antille olandesi
+Paesi Bassib
 Aruba
+Curaçao
+Sint Maarten
 Panama
 Paraguay
 Perù
 Polonia
 Portogallo
 Regno Unito
-Isola di Man
-Isole Falkland
-Romania
-Ruanda
-Russia
-Saint Kitts e Nevis
+Falkland, Isole
+Man, Isola di
 
+3 febbraio
+24 gennaio
 9 maggio
+16 ottobre
 5 agosto
 7 settembre
 6 marzo
@@ -521,6 +526,7 @@ Saint Kitts e Nevis
 22 maggio
 22 maggio
 22 maggio
+22 maggio
 9 maggio
 14 maggio
 9 aprile
@@ -529,16 +535,15 @@ Saint Kitts e Nevis
 17 dicembre
 17 dicembre
 17 dicembre
-25 agosto
-15 dicembre
-28 luglio
-20 gennaio
 
 8
 
 Entrata in vigore
 
+2011
 2002
+2002
+2009 A
 2009
 2000
 2001
@@ -569,6 +574,7 @@ Entrata in vigore
 2002
 2002
 2002
+2002
 2001
 2001
 2001
@@ -577,12 +583,11 @@ Entrata in vigore
 2004 A
 2004
 2004
-2003
-2008 A
-2004
-2006 A
 
+3 maggio
+24 aprile
 9 agosto
+16 gennaio
 5 novembre
 22 dicembre
 6 giugno
@@ -613,20 +618,20 @@ Entrata in vigore
 22 agosto
 22 agosto
 22 agosto
+22 agosto
 9 agosto
 14 agosto
 9 luglio
 22 marzo
 26 luglio
 17 marzo
-17 dicembre
-17 dicembre
-25 novembre
-15 marzo
-28 ottobre
-20 aprile
+17 marzo
+17 marzo
 
+2011
 2002
+2002
+2010
 2009
 2000
 2001
@@ -655,7 +660,8 @@ Entrata in vigore
 2002
 2000
 2002
-2005
+2002
+2002
 2002
 2001
 2001
@@ -663,12 +669,8 @@ Entrata in vigore
 2004
 2002
 2005
-2004
-2004
-2003
-2009
-2004
-2006
+2005
+2005
 
 Eliminazione di ogni forma di discriminazione nei confronti della donna.
 Prot. facoltativo
@@ -680,8 +682,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
 Salomone, Isole
 San Marino
+Seicelle
 Senegal
 Serbia
 Slovacchia
@@ -703,8 +710,13 @@ Uruguay
 Vanuatu
 Venezuela
 
+25 agosto
+15 dicembre
+28 luglio
+20 gennaio
 6 maggio
 15 settembre
+1° marzo
 26 maggio
 31 luglio
 17 novembre
@@ -730,8 +742,13 @@ Venezuela
 
 Entrata in vigore
 
+2003
+2008 A
+2004
+2006 A
 2002 A
 2005 A
+2011
 2000
 2003 A
 2000
@@ -753,8 +770,13 @@ Entrata in vigore
 2007 A
 2002
 
+25 novembre
+15 marzo
+28 ottobre
+20 aprile
 6 agosto
 15 dicembre
+1° giugno
 22 dicembre
 31 ottobre
 17 febbraio
@@ -776,8 +798,13 @@ Entrata in vigore
 17 agosto
 13 agosto
 
+2003
+2009
+2004
+2006
 2002
 2005
+2011
 2000
 2003
 2001
@@ -805,6 +832,7 @@ può essere consultato sul sito Internet delle Nazioni unite: http://treaties.un
 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
 Sezione Trattati internazionali, 3003 Berna.
 a Il Prot. non si applica a Tokelau.
+b Al Regno in Europa.
 
 9
 
