@@ -4,8 +4,8 @@ sr: "0.108.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/44"
 title: "Fakultativprotokoll vom 6. Oktober 1999 zum Übereinkommen zur Beseitigung jeder Form von Diskriminierung der Frau"
 lang: "de"
-version: "2009-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20090918/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20090918-de-pdf-a.pdf"
+version: "2011-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20110526/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20110526-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 29. September 2008
 In Kraft getreten für die Schweiz am 29. Dezember 2008
 
-(Stand am 18. September 2009)
+(Stand am 26. Mai 2011)
 
 Die Vertragsstaaten dieses Protokolls,
 im Hinblick darauf, dass die Charta der Vereinten Nationen3 den Glauben an die
@@ -106,7 +106,7 @@ Entscheidung in der Sache selbst getroffen worden ist, dem betreffenden Vertrags
 vorläufigen Massnahmen zu treffen, die gegebenenfalls erforderlich sind, um einen
 2
 
-Beseitigung jeder Form von Diskriminierung der Frau – Fakultativprot.
+Beseitigung jeder Form von Diskriminierung der Frau. Fakultativprot.
 
 0.108.1
 
@@ -183,7 +183,7 @@ eine Zusammenfassung seiner Tätigkeit nach diesem Protokoll auf.
 
 4
 
-Beseitigung jeder Form von Diskriminierung der Frau – Fakultativprot.
+Beseitigung jeder Form von Diskriminierung der Frau. Fakultativprot.
 
 0.108.1
 
@@ -261,9 +261,9 @@ Vereinten Nationen hinterlegt.
 
 0.108.1
 
-Beseitigung jeder Form von Diskriminierung der Frau – Fakultativprot.
+Beseitigung jeder Form von Diskriminierung der Frau. Fakultativprot.
 
-Geltungsbereich am 18. September 20095
+Geltungsbereich am 26. Mai 20115
 Vertragsstaaten
 
 Ratifikation
@@ -276,6 +276,7 @@ Albanien
 Andorra
 Angola
 Antigua und Barbuda
+Äquatorialguinea
 Argentinien*
 Armenien
 Aserbaidschan
@@ -300,16 +301,15 @@ Finnland
 Frankreich
 Gabun
 Georgien
+Ghana
 Griechenland
 Guatemala
 Guinea-Bissau
 Irland
 Island
 Italien
+Kambodscha
 Kamerun
-Kanada
-Kasachstan
-Kirgisistan
 
 23. Juni
 2003 B
@@ -318,6 +318,8 @@ Kirgisistan
 1. November 2007 B
 5. Juni
 2006 B
+16. Oktober
+2009 B
 20. März
 2007
 14. September 2006 B
@@ -355,6 +357,8 @@ Kirgisistan
 5. November 2004 B
 1. August
 2002 B
+3. Februar
+2011
 24. Januar
 2002
 9. Mai
@@ -365,14 +369,10 @@ Kirgisistan
 6. März
 2001
 22. September 2000
+13. Oktober
+2010
 7. Januar
 2005 B
-18. Oktober
-2002 B
-24. August
-2001
-22. Juli
-2002 B
 
 23. September 2003
 14. Januar
@@ -380,6 +380,8 @@ Kirgisistan
 1. Februar
 2008
 5. September 2006
+16. Januar
+2010
 20. Juni
 2007
 14. Dezember 2006
@@ -415,6 +417,8 @@ Kirgisistan
 5. Februar
 2005
 1. November 2002
+3. Mai
+2011
 24. April
 2002
 9. August
@@ -424,18 +428,15 @@ Kirgisistan
 6. Juni
 2001
 22. Dezember 2000
+13. Januar
+2011
 7. April
 2005
-18. Januar
-2003
-24. November 2001
-20. Oktober
-2002
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2009 271 5373 und 2011 2963. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 7
 
@@ -451,6 +452,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kanada
+Kasachstan
+Kirgisistan
 Kolumbien*
 Korea (Süd-)
 Kroatien
@@ -471,9 +475,9 @@ Mosambik
 Namibia
 Nepal
 Neuseelanda
-Niederlande
-Aruba
-Niederländische Antillen
+Niederlandeb
+Curaçao
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -491,13 +495,17 @@ Salomoninseln
 San Marino
 Schweden
 Schweiz
-Senegal
-Serbien
-Slowakei
 
+18. Oktober
+2002 B
+24. August
+2001
+22. Juli
+2002 B
 23. Januar
 2007
-18. Dezember 2006 B
+18. Oktober
+2006 B
 7. März
 2001
 24. September 2004
@@ -526,7 +534,7 @@ Slowakei
 2006 N
 4. November 2008
 26. Mai
-2000
+2000 B
 15. Juni
 2007
 7. September 2000
@@ -562,12 +570,12 @@ Slowakei
 24. April
 2003
 29. September 2008
-26. Mai
-2000
-31. Juli
-2003 B
-17. November 2000
 
+18. Januar
+2003
+24. November 2001
+20. Oktober
+2002
 23. April
 2007
 18. Januar
@@ -607,7 +615,7 @@ Slowakei
 22. August
 2002
 22. August
-2005
+2002
 30. Dezember 2004
 22. Februar
 2005
@@ -637,17 +645,12 @@ Slowakei
 24. Juli
 2003
 29. Dezember 2008
-22. Dezember 2000
-31. Oktober
-2003
-17. Februar
-2001
 
 8
 
 0.108.1
 
-Beseitigung jeder Form von Diskriminierung der Frau – Fakultativprot.
+Beseitigung jeder Form von Diskriminierung der Frau. Fakultativprot.
 
 Vertragsstaaten
 
@@ -657,6 +660,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Senegal
+Serbien
+Seychellen
+Slowakei
 Slowenien
 Spanien
 Sri Lanka
@@ -679,6 +686,13 @@ Falklandinseln
 Insel Man
 Zypern
 
+26. Mai
+2000
+31. Juli
+2003 B
+1. März
+2011
+17. November 2000
 23. September 2004
 6. Juli
 2001
@@ -715,6 +729,13 @@ Zypern
 26. April
 2002
 
+22. Dezember 2000
+31. Oktober
+2003
+1. Juni
+2011
+17. Februar
+2001
 23. Dezember 2004
 6. Oktober
 2001
@@ -747,14 +768,17 @@ Zypern
 2002
 17. März
 2005
-17. Dezember 2004
-17. Dezember 2004
+17. März
+2005
+17. März
+2005
 26. Juli
 2002
 
 *
 
 a
+b
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
@@ -762,6 +786,7 @@ und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Protokoll ist nicht auf Tokelau anwendbar.
+Für das Königreich in Europa.
 
 9
 
