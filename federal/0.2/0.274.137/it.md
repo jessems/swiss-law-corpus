@@ -4,12 +4,12 @@ sr: "0.274.137"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2851_2851_2851"
 title: "Accordo europeo del 27 gennaio 1977 sulla trasmissione delle domande di assistenza giudiziaria"
 lang: "it"
-version: "2007-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2851_2851_2851/20070530/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2851_2851_2851-20070530-it-pdf-a.pdf"
+version: "2011-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2851_2851_2851/20110527/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2851_2851_2851-20110527-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.274.137
 
@@ -17,11 +17,11 @@ Accordo europeo
 sulla trasmissione delle domande
 di assistenza giudiziaria
 Concluso a Strasburgo il 27 gennaio 1977
-Approvato dall’Assemblea federale il 9 giugno 19942
+Approvato dall’Assemblea federale il 9 giugno 19941
 Istrumento di ratificazione depositato dalla Svizzera il 2 novembre 1994
 Entrato in vigore per la Svizzera il 2 gennaio 1995
 
-(Stato 30 maggio 2007)
+(Stato 27 maggio 2011)
 
 Gli Stati membri del Consiglio d’Europa,
 firmatari del presente accordo,
@@ -32,6 +32,7 @@ esercizio dei propri diritti negli Stati membri;
 ritenuto che la creazione di un appropriato sistema di trasmissione delle domande di
 assistenza in materia giudiziaria contribuirebbe al raggiungimento dello scopo,
 hanno concordato quanto segue:
+
 Art. 1
 Ogni persona che abbia la propria residenza abituale nel territorio di una delle Parti
 contraenti e che desideri fare richiesta di assistenza giudiziaria in materia civile,
@@ -43,22 +44,18 @@ più sotto indicata.
 2. Ciascuna Parte contraente deve inoltre designare un’autorità centrale incaricata
 della ricezione e della trattazione delle domande di assistenza giudiziaria pervenute
 da un’altra Parte contraente.
-
+Gli Stati federali e gli Stati con più di un sistema giuridico sono liberi di designare
+più di un’autorità.
 RU 1994 2851, 1995 967; FF 1993 III 1005
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
-Art. 4 cpv. 1 del DF del 9 giu. 1994 (RU 1994 2807)
+Art. 4 cpv. 1 del DF del 9 giu. 1994 (RU 1994 2807).
 
 1
 
 0.274.137
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
-Gli Stati federali e gli Stati con più di un sistema giuridico sono liberi di designare
-più di un’autorità.
 Art. 3
 1. L’autorità preposta alla trasmissione deve prestare al richiedente la propria assistenza accertando che l’istanza sia accompagnata da tutti i documenti che la predetta
 autorità sappia essere necessari affinché la domanda possa avere il suo corso.
@@ -93,17 +90,17 @@ sono accompagnate da una traduzione in una di tali lingue.
 2. Le comunicazioni provenienti dallo Stato dell’Autorità ricevente possono essere
 redatte nella lingua ufficiale o in una delle lingue ufficiali dello stesso Stato, oppure
 in inglese o francese.
-
-2
-
-Trasmissione delle domande di assistenza giudiziaria
-
-0.274.137
-
 Art. 7
 Allo scopo di facilitare l’applicazione del presente accordo, le autorità centrali delle
 Parti contraenti si impegnano a scambiarsi informazioni circa lo stato della propria
 legislazione in materia di assistenza giudiziaria.
+
+2
+
+Trasmissione delle domande di assistenza giudiziaria. Acc. europeo
+
+0.274.137
+
 Art. 8
 Le autorità di cui all’articolo 2 devono essere designate per mezzo di dichiarazione
 indirizzata al Segretario generale del Consiglio d’Europa quando lo Stato interessato
@@ -134,20 +131,21 @@ Art. 11
 1. Dopo l’entrata in vigore del presente accordo, il Comitato dei Ministri del Consiglio d’Europa può invitare qualsiasi Stato non membro ad aderirvi.
 2. Tale adesione ha effetto con il deposito, presso il Segretario generale del Consiglio d’Europa, di uno strumento di adesione che ha effetto un mese dopo la data del
 deposito.
-
-3
-
-0.274.137
-
-Procedura civile
-
 Art. 12
 1. Ogni Stato, all’atto della sottoscrizione o del deposito del proprio strumento di
 ratifica, accettazione, approvazione o adesione, può specificare il territorio o i territori di applicazione del presente accordo.
 2. Ogni Stato, all’atto del deposito del proprio strumento di ratifica, accettazione,
 approvazione o adesione, ovvero in un momento successivo, può, con dichiarazione
 indirizzata al Segretario generale del Consiglio d’Europa, estendere il presente
-accordo a qualsiasi territorio specificato nella dichiarazione e dei cui rapporti internazionali esso sia responsabile o per conto del quale esso sia autorizzato ad assumere impegni. Ogni estensione entra in vigore un mese dopo la ricezione della dichiarazione.
+accordo a qualsiasi territorio specificato nella dichiarazione e dei cui rapporti inter-
+
+3
+
+0.274.137
+
+Procedura civile e assistenza giudiziaria
+
+nazionali esso sia responsabile o per conto del quale esso sia autorizzato ad assumere impegni. Ogni estensione entra in vigore un mese dopo la ricezione della dichiarazione.
 3. Tutte le dichiarazioni presentate a norma del paragrafo che precede possono, con
 riferimento ai territori in esse indicati, essere ritirate per mezzo di atto notificato al
 Segretario generale del Consiglio d’Europa. Il ritiro ha effetto sei mesi dopo la data
@@ -174,20 +172,19 @@ modificata seguendo la stessa procedura.
 Art. 15
 1. Ciascuna Parte contraente può, per quanto la riguarda, denunciare il presente
 accordo per mezzo di atto notificato al Segretario generale del Consiglio d’Europa.
-4
-
-Trasmissione delle domande di assistenza giudiziaria
-
-0.274.137
-
 2. La denuncia ha effetto sei mesi dopo la data di ricezione della notificazione da
 parte del Segretario generale.
 Art. 16
 Il Segretario generale del Consiglio d’Europa deve comunicare agli Stati membri del
 Consiglio e a tutti gli Stati che hanno aderito al presente accordo:
 a)
+4
 
 tutte le sottoscrizioni senza riserva di ratifica, accettazione o approvazione;
+
+Trasmissione delle domande di assistenza giudiziaria. Acc. europeo
+
+0.274.137
 
 b)
 
@@ -239,9 +236,9 @@ abbia aderito.
 
 0.274.137
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
-Campo d'applicazione il 30 maggio 20073
+Campo d’applicazione il 27 maggio 20112
 Stati partecipanti
 
 Ratifica
@@ -255,6 +252,7 @@ Albania
 Austria*
 Azerbaigian*
 Belgio*
+Bosnia ed Erzegovina*
 Bulgaria*
 Ceca, Repubblica*
 Danimarca*
@@ -272,6 +270,8 @@ Macedonia*
 Montenegro
 Norvegia*
 Paesi Bassi*
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Polonia*
 Portogallo*
 Regno Unito*
@@ -280,13 +280,12 @@ Romania*
 Serbia*
 Spagna*
 Svezia*
-Svizzera*
-Turchia*
 
 17 maggio
 15 febbraio
 28 marzo
 10 maggio
+30 aprile
 31 maggio
 8 settembre
 11 ottobre
@@ -304,23 +303,12 @@ Turchia*
 6 giugno
 24 giugno
 12 marzo
-18 marzo
-16 giugno
-17 gennaio
-18 maggio
-15 febbraio
-9 febbraio
-29 novembre
-27 gennaio
-1° dicembre
-22 marzo
-
-Entrata in vigore
 
 2001
 1982
 2000 A
 1978
+2009
 1996
 2000
 1979 F
@@ -338,21 +326,12 @@ Entrata in vigore
 2006 S
 1977
 1992
-1997
-1986
-1978
-1995
-2006
-2005
-1985
-1977 F
-1994
-1983
 
 18 giugno
 16 marzo
 29 aprile
 11 giugno
+31 maggio
 1° luglio
 9 ottobre
 12 novembre
@@ -370,21 +349,12 @@ Entrata in vigore
 6 giugno
 25 luglio
 13 aprile
-19 aprile
-17 luglio
-18 febbraio
-19 giugno
-16 marzo
-10 marzo
-30 dicembre
-28 febbraio
-2 gennaio
-23 aprile
 
 2001
 1982
 2000
 1978
+2009
 1996
 2000
 1979
@@ -402,6 +372,38 @@ Entrata in vigore
 2006
 1977
 1992
+
+10 ottobre
+18 marzo
+16 giugno
+17 gennaio
+18 maggio
+15 febbraio
+9 febbraio
+29 novembre
+27 gennaio
+
+2010
+1997
+1986
+1978
+1995
+2006
+2005
+1985
+1977 F
+
+10 ottobre
+19 aprile
+17 luglio
+18 febbraio
+19 giugno
+16 marzo
+10 marzo
+30 dicembre
+28 febbraio
+
+2010
 1997
 1986
 1978
@@ -410,31 +412,54 @@ Entrata in vigore
 2005
 1985
 1977
-1995
-1983
 
-*
-
-Riserve e dichiarazioni.
-Eccetto quelle della Svizzera le riserve e le dichiarazioni, come anche le dichiarazioni
-secondo l’art. 8 dell’Acc., non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
-oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
-
-3
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+2
 
 6
 
-Trasmissione delle domande di assistenza giudiziaria
+Entrata in vigore
+
+RU 1995 967, 2004 3457, 2007 3849 e 2011 3307.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.274.137
 
+Trasmissione delle domande di assistenza giudiziaria. Acc. europeo
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
+Entrata in vigore
+
+Svizzera*
+Turchia*
+
+1° dicembre 1994
+22 marzo
+1983
+
+2 gennaio
+23 aprile
+
+1995
+1983
+
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, come anche le dichiarazioni secondo l’art. 8 dell’Acc., non
+sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può
+essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure
+ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
+
 Riserve e dichiarazioni
-Svizzera4
+Svizzera3
 1. Ad articolo 2
 Conformemente all’articolo 8, la Svizzera designa in qualità di autorità centrale
 incaricata della ricezione e della trasmissione ai sensi dell’articolo 2 dell’Accordo le
@@ -445,6 +470,7 @@ di competenza interna o alla successione interna delle istanze, devono svolgersi
 cospetto di autorità federali, il Dipartimento federale di giustizia e polizia trasmette
 le relative domande alle autorità federali competenti. Se tali domande sono presentate alle autorità centrali cantonali, esse le trasmettono d’ufficio al Dipartimento
 federale di giustizia e polizia.
+
 2. Ad articolo 6
 Conformemente agli articoli 13 e 14, la Svizzera dichiara che, per quanto riguarda
 l’articolo 6, la domanda di assistenza giudiziaria e la documentazione
@@ -453,26 +479,30 @@ lingua tedesca, francese o italiana, o accompagnate da una traduzione in una di 
 deve essere trattata (cfr. qui appresso la lista delle autorità svizzere). Le parti redatte
 in una lingua diversa da quella dell’autorità richiesta o accompagnate da una traduzione in una lingua diversa da quella della suddetta autorità possono essere respinte
 in ogni caso.
-Elenco delle autorità svizzere5
-a) Autorità centrali cantonali
-Una lista aggiornata delle autorità centrali cantonali con gli indirizzi completi può
-essere consultata all’indirizzo seguente:
-http://www.rhf.admin.ch/rhf/it/home/zivil/behoerden/zentral.html
-b) Autorità federali
-Dipartimento federale di giustizia e polizia, Ufficio federale di giustizia, 3003 Berna.
 
-4
-5
+3
 
-Art. 4 cpv. 3 del DF del 9 giu. 1994 (RU 1994 2807)
-La presente lista sostituisce quella pubblicata nella RU 1995 972 ed stata adeguata
-conformemente all’articolo 4a dell’Ordinanza del 15 giugno 1998 sulle pubblicazioni
-(RS 170.512.1).
+Art. 4 cpv. 3 del DF del 9 giu. 1994 (RU 1994 2807).
 
 7
 
 0.274.137
 
+Procedura civile e assistenza giudiziaria
+
+Elenco delle autorità svizzere4
+a) Autorità centrali cantonali
+Una lista aggiornata delle autorità centrali cantonali con gli indirizzi completi può
+essere consultata all’indirizzo seguente:
+http://www.rhf.admin.ch/rhf/it/home/zivil/behoerden/zentral.html
+
+b) Autorità federali
+Dipartimento federale di giustizia e polizia, Ufficio federale di giustizia, 3003 Berna.
+
+4
+
 8
 
-Procedura civile
+La presente lista sostituisce quella pubblicata nella RU 1995 972. È stata adattata in
+applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali
+(RS 170.512.1).
