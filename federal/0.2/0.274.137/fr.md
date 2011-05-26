@@ -4,8 +4,8 @@ sr: "0.274.137"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2851_2851_2851"
 title: "Accord européen du 27 janvier 1977 sur la transmission des demandes d'assistance judiciaire"
 lang: "fr"
-version: "2007-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2851_2851_2851/20070530/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2851_2851_2851-20070530-fr-pdf-a.pdf"
+version: "2011-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2851_2851_2851/20110527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2851_2851_2851-20110527-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,17 +20,18 @@ Approuvé par l’Assemblée fédérale le 9 juin 19941
 Instrument de ratification déposé par la Suisse le 1er décembre 1994
 Entré en vigueur pour la Suisse le 2 janvier 1995
 
-(Etat le 30 mai 2007)
+(Etat le 27 mai 2011)
 
 Préambule
 Les Etats membres du Conseil de l’Europe,
 signataires du présent Accord,
-Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses Membres;
-Considérant qu’il est souhaitable d’éliminer les obstacles économiques entravant
+considérant qu’il est souhaitable d’éliminer les obstacles économiques entravant
 l’accès à la justice civile et de permettre à des personnes économiquement défavorisées de mieux faire valoir leurs droits dans les Etats membres;
-Convaincus que l’instauration d’un système de transmission des demandes d’assistance judiciaire adéquat contribuerait à atteindre ce but,
-Sont convenus de ce qui suit:
+convaincus que l’instauration d’un système de transmission des demandes d’assistance judiciaire adéquat contribuerait à atteindre ce but,
+sont convenus de ce qui suit:
+
 Art. 1
 Toute personne, ayant sa résidence habituelle sur le territoire d’une des Parties Contractantes, qui désire demander l’assistance judiciaire en matière civile, commerciale
 ou administrative sur le territoire d’une autre Partie Contractante peut présenter sa
@@ -41,8 +42,6 @@ Art. 2
 étrangère désignée ci-après.
 2. Chaque Partie Contractante désigne également une autorité centrale réceptrice
 chargée de recevoir les demandes d’assistance judiciaire provenant d’une autre Partie Contractante et d’y donner suite.
-Les Etats fédéraux et les Etats dans lesquels plusieurs systèmes de droit sont en
-vigueur ont la faculté de désigner plusieurs autorités centrales.
 
 RO 1994 2851, 1995 967; FF 1993 III 1185
 1
@@ -52,8 +51,10 @@ Art. 4 al. 1 de l’AF du 9 juin 1994 (RO 1994 2807)
 
 0.274.137
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
+Les Etats fédéraux et les Etats dans lesquels plusieurs systèmes de droit sont en
+vigueur ont la faculté de désigner plusieurs autorités centrales.
 Art. 3
 1. L’autorité expéditrice assiste le demandeur afin que tous les documents qui, à la
 connaissance de cette autorité, sont nécessaires à l’appréciation de la demande soient
@@ -91,7 +92,7 @@ d’assistance judiciaire.
 
 2
 
-Transmission des demandes d'assistance judiciaire
+Transmission des demandes d'assistance judiciaire. Ac. européen
 
 0.274.137
 
@@ -138,7 +139,7 @@ territoires auxquels s’appliquera le présent Accord.
 
 0.274.137
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 relations internationales ou pour lequel il est habilité à stipuler. L’extension prend
 effet un mois après la date de la réception de la déclaration.
@@ -166,18 +167,17 @@ Art. 15
 1. Toute Partie Contractante pourra, en ce qui la concerne, dénoncer le présent
 Accord en adressant une notification au Secrétaire Général du Conseil de l’Europe.
 2. La dénonciation prendra effet six mois après la date de la réception de la notification par le Secrétaire Général.
-
-4
-
-Transmission des demandes d'assistance judiciaire
-
-0.274.137
-
 Art. 16
 Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil et à tout Etat ayant adhéré au présent Accord:
 a.
 
+4
+
 toute signature sans réserve de ratification, d’acceptation ou d’approbation;
+
+Transmission des demandes d'assistance judiciaire. Ac. européen
+
+0.274.137
 
 b.
 
@@ -231,9 +231,9 @@ l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera co
 
 0.274.137
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
-Champ d'application le 30 mai 20072
+Champ d’application le 27 mai 20112
 Etats parties
 
 Ratification
@@ -250,6 +250,7 @@ Albanie
 Autriche*
 Azerbaïdjan*
 Belgique*
+Bosnie et Herzégovine*
 Bulgarie*
 Danemark*
 Espagne*
@@ -267,6 +268,8 @@ Macédoine*
 Monténégro
 Norvège*
 Pays-Bas*
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pologne*
 Portugal*
 République tchèque*
@@ -275,11 +278,14 @@ Royaume-Uni*
 Ile de Man
 Serbie*
 Suède*
+Suisse*
+Turquie*
 
 17 mai
 15 février
 28 mars
 10 mai
+30 avril
 31 mai
 11 octobre
 29 novembre
@@ -297,53 +303,12 @@ Suède*
 6 juin
 24 juin
 12 mars
-18 mars
-16 juin
-8 septembre
-15 février
-17 janvier
-18 mai
-9 février
-27 janvier
-
-18 juin
-16 mars
-29 avril
-11 juin
-1er juillet
-12 novembre
-30 décembre
-17 janvier
-27 juillet
-22 janvier
-18 août
-28 février
-16 décembre
-7 juillet
-1er juillet
-17 novembre
-28 février
-16 février
-6 juin
-25 juillet
-13 avril
-19 avril
-17 juillet
-9 octobre
-16 mars
-18 février
-19 juin
-10 mars
-28 février
-
-2
-
-6
 
 2001
 1982
 2000 A
 1978
+2009
 1996
 1979 Si
 1985
@@ -361,19 +326,35 @@ Suède*
 2006 S
 1977
 1992
-1997
-1986
-2000
-2006
-1978
-1995
-2005
-1977 Si
+
+18 juin
+16 mars
+29 avril
+11 juin
+31 mai
+1er juillet
+12 novembre
+30 décembre
+17 janvier
+27 juillet
+22 janvier
+18 août
+28 février
+16 décembre
+7 juillet
+1er juillet
+17 novembre
+28 février
+16 février
+6 juin
+25 juillet
+13 avril
 
 2001
 1982
 2000
 1978
+2009
 1996
 1979
 1985
@@ -391,6 +372,44 @@ Suède*
 2006
 1977
 1992
+
+10 octobre
+18 mars
+16 juin
+8 septembre
+15 février
+17 janvier
+18 mai
+9 février
+27 janvier
+1er décembre
+22 mars
+
+2010
+1997
+1986
+2000
+2006
+1978
+1995
+2005
+1977 Si
+1994
+1983
+
+10 octobre
+19 avril
+17 juillet
+9 octobre
+16 mars
+18 février
+19 juin
+10 mars
+28 février
+2 janvier
+23 avril
+
+2010
 1997
 1986
 2000
@@ -399,13 +418,18 @@ Suède*
 1995
 2005
 1977
+1995
+1983
 
+2
+
+6
+
+RO 1995 967, 2004 3457, 2007 3849, 2011 3307.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/traites).
 
-0.274.137
-
-Transmission des demandes d'assistance judiciaire
+Transmission des demandes d'assistance judiciaire. Ac. européen
 
 Etats parties
 
@@ -417,24 +441,11 @@ Signature sans
 réserve de ratification
 (Si)
 
+0.274.137
+
 Entrée en vigueur
 
-Suisse*
-Turquie*
-
-1er décembre 1994
-22 mars
-1983
-
-2 janvier
-23 avril
-
-*
-
-1995
-1983
-
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves et déclarations, ainsi que les déclarations selon l’art. 8 de l’accord, à
 l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
@@ -448,9 +459,11 @@ Conformément à l’art. 8, la Suisse désigne les autorités cantonales énum�
 convention. Les demandes émanant de l’étranger pourront également être adressées
 au Département fédéral de justice et police à Berne, qui se chargera de les transmettre aux autorités centrales compétentes.
 Dans la mesure où l’assistance judiciaire concerne des procédures qui, en raison des
-règles de compétence interne ou de la succession interne d’instances, doivent se dérouler devant les autorités fédérales, le Département fédéral de justice et police
+règles de compétence interne ou de la succession interne d’instances, doivent se
+dérouler devant les autorités fédérales, le Département fédéral de justice et police
 transmet les demandes y relatives aux autorités fédérales compétentes. Si de telles
 demandes sont présentées aux autorités centrales cantonales, celles-ci les transmettent d’office au Département fédéral de justice et police.
+
 2. Ad art. 6
 Conformément aux art. 13 et 14, la Suisse déclare que, s’agissant de l’art. 6, la
 demande d’assistance judiciaire et ses annexes doivent être rédigées dans la langue
@@ -469,13 +482,14 @@ Art. 4 al. 3 de l’AF du 9 juin 1994 (RO 1994 2807)
 
 0.274.137
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Liste des autorités suisses4:
 a) Autorités centrales cantonales
 Une liste mise à jour des autorités centrales cantonales avec leurs coordonnées peut
 être consultée en ligne à l’adresse suivante:
-http://www.rhf.admin.ch/rhf/fr/home/zivil/behoerden/zentral.html
+www.rhf.admin.ch/rhf/fr/home/zivil/behoerden/zentral.html
+
 b) Autorité fédérale
 Département fédéral de Justice et Police, Office fédéral de la Justice, 3003 Berne
 

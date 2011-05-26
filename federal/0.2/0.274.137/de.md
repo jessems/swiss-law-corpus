@@ -4,12 +4,12 @@ sr: "0.274.137"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2851_2851_2851"
 title: "Europäisches Übereinkommen vom 27. Januar 1977 über die Übermittlung von Gesuchen um unentgeltliche Rechtspflege"
 lang: "de"
-version: "2007-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2851_2851_2851/20070530/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2851_2851_2851-20070530-de-pdf-a.pdf"
+version: "2011-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2851_2851_2851/20110527/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2851_2851_2851-20110527-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.274.137
 
@@ -17,11 +17,11 @@ Europäisches Übereinkommen
 über die Übermittlung von Gesuchen
 um unentgeltliche Rechtspflege
 Abgeschlossen in Strassburg am 27. Januar 1977
-Von der Bundesverwaltung genehmigt am 9. Juni 19942
+Von der Bundesverwaltung genehmigt am 9. Juni 19941
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Dezember 1994
 Inkrafttreten für die Schweiz am 2. Januar 1995
 
-(Stand am 30. Mai 2007)
+(Stand am 27. Mai 2011)
 
 Präambel
 Die Mitgliedstaaten des Europarates, die dieses Übereinkommen unterzeichnen,
@@ -32,6 +32,7 @@ zu machen,
 in der Überzeugung, dass die Einrichtung eines geeigneten Systems für die Übermittlung von Gesuchen um unentgeltliche Rechtspflege dazu beitragen würde, dieses
 Ziel zu erreichen,
 haben folgendes vereinbart:
+
 Art. 1
 Jede Person, die ihren gewöhnlichen Aufenthalt in einem Vertragsstaat hat und in
 einem anderen Vertragsstaat um unentgeltliche Rechtspflege in Zivil-, Handels- oder
@@ -42,23 +43,19 @@ Art. 2
 1. Jeder Vertragsstaat bestimmt eine oder mehrere Übermittlungsstellen, welche die
 Gesuche um unentgeltliche Rechtspflege unmittelbar der nachstehend bezeichneten
 ausländischen Stelle übermitteln.
-
+2. Jeder Vertragsstaat bestimmt ferner eine zentrale Empfangsstelle, welche die aus
+einem anderen Vertragsstaat kommenden Gesuche um unentgeltliche Rechtspflege
+entgegennimmt und das Weitere veranlasst.
 AS 1994 2851, 1995 967; BBl 1993 III 1261
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
-Art. 4 Abs. 1 des BB vom 9. Juni 1994 (AS 1994 2807).
+Art. 4 Abs. 1 des BB vom 9. Juni 1994 (AS 1994 2807)
 
 1
 
 0.274.137
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
-2. Jeder Vertragsstaat bestimmt ferner eine zentrale Empfangsstelle, welche die aus
-einem anderen Vertragsstaat kommenden Gesuche um unentgeltliche Rechtspflege
-entgegennimmt und das Weitere veranlasst.
 Bundesstaaten und Staaten mit mehreren Rechtssystemen steht es frei, mehrere zentrale Stellen zu bestimmen.
 Art. 3
 1. Die Übermittlungsstelle ist dem Gesuchsteller behilflich, damit dem Gesuch alle
@@ -81,10 +78,9 @@ Art. 6
 von Vertragsstaaten sowie der Artikel 13 und 14
 a.
 
-müssen das Gesuch um unentgeltliche Rechtspflege und die beigefügten
-Unterlagen sowie alle übrigen Mitteilungen in der Amtssprache oder einer
-der Amtssprachen der Empfangsstelle abgefasst oder von einer Übersetzung
-in diese Sprache begleitet sein;
+müssen das Gesuch um unentgeltliche Rechtspflege und die beigefügten Unterlagen sowie alle übrigen Mitteilungen in der Amtssprache oder einer der
+Amtssprachen der Empfangsstelle abgefasst oder von einer Übersetzung in
+diese Sprache begleitet sein;
 
 b.
 
@@ -98,7 +94,7 @@ abgefasst sein.
 
 2
 
-Übermittlung von Gesuchen um unentgeltliche Rechtspflege
+Übermittlung von Gesuchen um unentgeltliche Rechtspflege. Übereink.
 
 0.274.137
 
@@ -136,7 +132,7 @@ Art. 12
 
 0.274.137
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 2. Jeder Staat kann bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde oder jederzeit danach durch eine an den Generalsekretär des Europarates gerichtete Erklärung den Anwendungsbereich dieses Übereinkommens auf jedes weitere in der Erklärung bezeichnete Hoheitsgebiet ausdehnen,
 dessen internationale Beziehungen er wahrnimmt oder für das er Vereinbarungen
@@ -157,8 +153,7 @@ Artikels 6 Absatz 1 Buchstabe a durch eine Erklärung die Sprache bekanntgeben, 
 der das Gesuch und die beigefügten Unterlagen abgefasst oder in die sie übersetzt
 sein müssen, wenn sie in die in der Erklärung bezeichneten Teile seines Hoheitsgebietes übermittelt werden sollen.
 2. Die Erklärung nach Absatz 1 wird bei der Unterzeichnung des Übereinkommens
-durch den betreffenden Staat oder bei der Hinterlegung seiner Ratifikations-,
-Annahme-, Genehmigungs- oder Beitrittsurkunde an den Generalsekretär des Europarates gerichtet. Die Erklärung kann später jederzeit nach demselben Verfahren
+durch den betreffenden Staat oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde an den Generalsekretär des Europarates gerichtet. Die Erklärung kann später jederzeit nach demselben Verfahren
 zurückgezogen oder geändert werden.
 Art. 15
 1. Jeder Vertragsstaat kann, für sich selbst, dieses Übereinkommen durch eine an
@@ -167,7 +162,7 @@ den Generalsekretär des Europarates gerichtete Notifikation kündigen.
 
 4
 
-Übermittlung von Gesuchen um unentgeltliche Rechtspflege
+Übermittlung von Gesuchen um unentgeltliche Rechtspflege. Übereink.
 
 0.274.137
 
@@ -180,8 +175,7 @@ jede Unterzeichnung ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung;
 
 b.
 
-jede Unterzeichnung mit Vorbehalt der Ratifikation, der Annahme oder
-Genehmigung;
+jede Unterzeichnung mit Vorbehalt der Ratifikation, der Annahme oder Genehmigung;
 
 c.
 
@@ -225,9 +219,9 @@ ist, beglaubigte Abschriften.
 
 0.274.137
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
-Geltungsbereich am 30. Mai 20073
+Geltungsbereich am 27. Mai 20112
 Vertragsstaaten
 
 Ratifikation
@@ -237,67 +231,71 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
 Albanien
-Aserbaidschan*
-Belgien*
-Bulgarien*
-Dänemark*
-Estland*
-Finnland*
-Frankreich*
-Georgien*
-Griechenland*
-Irland*
-Italien*
-Lettland*
-Litauen*
-Luxemburg*
-Mazedonien*
-Montenegro
-Niederlande*
-Norwegen*
-Österreich*
-Polen*
-Portugal*
-Rumänien*
-Schweden*
-Schweiz*
-Serbien*
-Spanien*
-Tschechische Republik*
-Türkei*
-Vereinigtes Königreich*
-Insel Man
-
 17. Mai
+Aserbaidschan*
 28. März
+Belgien*
 10. Mai
+Bosnien und Herzegowina*
+30. April
+Bulgarien*
 31. Mai
+Dänemark*
 11. Oktober
+Estland*
 16. Dezember
+Finnland*
 26. Juni
+Frankreich*
 21. Dezember
+Georgien*
 17. Juli
+Griechenland*
 27. Januar
+Irland*
 15. November
+Italien*
 6. Juni
+Lettland*
 30. Mai
+Litauen*
 16. Oktober
+Luxemburg*
 27. Januar
+Mazedonien*
 15. Januar
+Montenegro
 6. Juni
+Niederlande*
 12. März
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+10. Oktober
+Norwegen*
 24. Juni
+Österreich*
 15. Februar
+Polen*
 18. März
+Portugal*
 16. Juni
+Rumänien*
 15. Februar
+Schweden*
 27. Januar
+Schweiz*
 1. Dezember
+Serbien*
 9. Februar
+Spanien*
 29. November
+Tschechische Republik*
 8. September
+Türkei*
 22. März
+Vereinigtes Königreich*
 17. Januar
+Insel Man
 18. Mai
 
 Inkrafttreten
@@ -305,6 +303,7 @@ Inkrafttreten
 2001
 2000 B
 1978
+2009
 1996
 1979 U
 1998
@@ -320,19 +319,6 @@ Inkrafttreten
 2003
 2006 N
 1992
-1977
-1982
-1997
-1986
-2006
-1977 U
-1994
-2005
-1985
-2000
-1983
-1978
-1995
 
 18. Juni
 2001
@@ -340,6 +326,8 @@ Inkrafttreten
 2000
 11. Juni
 1978
+31. Mai
+2009
 1. Juli
 1996
 12. November 1979
@@ -367,6 +355,24 @@ Inkrafttreten
 2006
 13. April
 1992
+
+2010
+1977
+1982
+1997
+1986
+2006
+1977 U
+1994
+2005
+1985
+2000
+1983
+1978
+1995
+
+10. Oktober
+2010
 25. Juli
 1977
 16. März
@@ -393,27 +399,22 @@ Inkrafttreten
 19. Juni
 1995
 
-*
-
-Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen, sowie die Erklärungen gemäss Artikel 8 des Übereinkommens werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz.
-Die französischen und englischen Texte können auf der Internet-Seite des Europarates:
-http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
-
-3
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des
+Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
+2
 
 6
 
-Übermittlung von Gesuchen um unentgeltliche Rechtspflege
+AS 1995 967, 2004 3457, 2007 3849 und 2011 3307. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+Übermittlung von Gesuchen um unentgeltliche Rechtspflege. Übereink.
 
 0.274.137
 
 Vorbehalte und Erklärungen
-Schweiz4
+Schweiz3
 1. Zu Artikel 2
 Gemäss Artikel 8 bezeichnet die Schweiz als zentrale Empfangs- und Übermittlungsstellen im Sinne von Artikel 2 des Übereinkommens die nachstehend genannten kantonalen Behörden. Aus dem Ausland stammende Gesuche um Erteilung der
 unentgeltlichen Rechtspflege werden nebst den genannten Zentralbehörden auch
@@ -432,21 +433,21 @@ einer Übersetzung in eine dieser Sprachen versehen sein müssen, je nachdem in 
 schweizerischen Behörden). Schriftstücke, die in einer anderen als der Sprache der
 ersuchten Behörde abgefasst oder von einer Übersetzung in eine andere als diese
 Sprache begleitet werden, können in jedem Fall zurückgewiesen werden.
-Liste der schweizerischen Behörden5
+Liste der schweizerischen Behörden4
 a) kantonale Zentralbehörden
-Eine aktualisierte Liste der kantonalen Zentralebehörden mit den vollständigen
+Eine aktualisierte Liste der kantonalen Zentralbehörden mit den vollständigen
 Adressen ist im Internet an folgender Adresse abrufbar:
 http://www.rhf.admin.ch/rhf/de/home/zivil/behoerden/zentral.html
 b) Bundesbehörden
 Eidgenössisches Justiz- und Polizeidepartement, EJPD, Bundesamt für Justiz,
 3003 Bern
 
+3
 4
-5
 
 Art. 4 Abs. 3 des BB vom 9. Juni 1994 (AS 1994 2807).
-Diese Liste ersetzt diejenige in AS 1995 971 und wurde in Anwendung von Art. 16 Abs.
-3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Diese Liste ersetzt diejenige in AS 1995 971 und wurde in Anwendung von Art. 16
+Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 7
 
@@ -454,4 +455,4 @@ Diese Liste ersetzt diejenige in AS 1995 971 und wurde in Anwendung von Art. 16 
 
 8
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
