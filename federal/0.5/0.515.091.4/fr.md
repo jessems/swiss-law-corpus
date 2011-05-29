@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocole du 28 novembre 2003 relatif aux restes explosifs de guerre à la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (Protocole V) (avec annexe)"
 lang: "fr"
-version: "2010-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20100323/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20100323-fr-pdf-a.pdf"
+version: "2011-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20110530/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20110530-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approuvé par l’Assemblée fédérale le 9 mai 20061
 Instrument de ratification déposé par la Suisse le 12 mai 2006
 Entré en vigueur pour la Suisse le 12 novembre 2006
 
-(Etat le 23 mars 2010)
+(Etat le 30 mai 2011)
 
 Les Hautes Parties contractantes,
 reconnaissant les graves problèmes humanitaires posés après les conflits par les
@@ -607,21 +607,26 @@ la plus haute fiabilité possible.
 
 Restes explosifs de guerre - Prot. V
 
-Champ d’application le 23 mars 20106
+Champ d’application le 30 mai 20116
 Etats parties
 
 Ratification
 
 Albanie
 Allemagne
+Arabie Saoudite
 Australie
 Autriche
 Bélarus
 Belgique
 Bosnie et Herzégovine
+Brésil
 Bulgarie
 Canada
 Chili
+Chine
+Hong Kong
+Macao
 Chypre
 Corée (Sud)
 Costa Rica
@@ -635,9 +640,11 @@ Estonie
 Etats-Unis*
 Finlande
 France
+Gabon
 Géorgie
 Guatemala
 Guinée-Bissau
+Honduras
 Hongrie
 Inde
 Irlande
@@ -645,25 +652,22 @@ Islande
 Italie
 Jamaïque
 Lettonie
-Libéria
-Liechtenstein
-Lituanie
-Luxembourg
-Macédoine
-Madagascar
-Mali
-Malte
 
 12 mai
 3 mars
+8 janvier
 4 janvier
 1er octobre
 29 septembre
 25 janvier
 28 novembre
+30 novembre
 7 novembre
 19 mai
 18 août
+10 juin
+10 juin
+10 juin
 11 mars
 23 janvier
 27 avril
@@ -677,9 +681,11 @@ Malte
 21 janvier
 23 mars
 31 octobre
+22 septembre
 22 décembre
 28 février
 6 août
+16 août
 13 novembre
 18 mai
 8 novembre
@@ -687,14 +693,6 @@ Malte
 11 février
 25 septembre
 16 septembre
-16 septembre
-12 mai
-29 septembre
-13 juin
-19 mars
-14 mars
-24 avril
-22 septembre
 
 6
 
@@ -702,14 +700,19 @@ Entrée en vigueur
 
 2006
 2005
+2010 A
 2007
 2007
 2008
 2010
 2007
+2010
 2005
 2009
 2009
+2010
+2010
+2010
 2010
 2008
 2009
@@ -723,9 +726,11 @@ Entrée en vigueur
 2009
 2005
 2006
+2010
 2008
 2008
 2008
+2010
 2006
 2005
 2006
@@ -733,25 +738,22 @@ Entrée en vigueur
 2010
 2008
 2009
-2005
-2006
-2004
-2005
-2007
-2008
-2009
-2006
 
 12 novembre
 12 novembre
+8 juillet
 4 juillet
 1er avril
 29 mars
 25 juillet
 28 mai
+30 mai
 12 novembre
 19 novembre
 18 février
+10 décembre
+10 décembre
+10 décembre
 11 septembre
 23 juillet
 27 octobre
@@ -765,9 +767,11 @@ Entrée en vigueur
 21 juillet
 12 novembre
 30 avril
+22 mars
 22 juin
 28 août
 6 février
+16 février
 13 mai
 12 novembre
 8 mai
@@ -775,24 +779,21 @@ Entrée en vigueur
 11 août
 25 mars
 16 mars
-12 novembre
-12 novembre
-12 novembre
-12 novembre
-19 septembre
-14 septembre
-24 octobre
-22 mars
 
 2006
 2006
+2010
 2007
 2008
 2009
 2010
 2008
+2011
 2006
 2009
+2010
+2010
+2010
 2010
 2010
 2008
@@ -807,9 +808,11 @@ Entrée en vigueur
 2009
 2006
 2007
+2011
 2009
 2008
 2009
+2011
 2007
 2006
 2007
@@ -817,15 +820,8 @@ Entrée en vigueur
 2010
 2009
 2010
-2006
-2006
-2006
-2006
-2007
-2008
-2009
-2007
 
+RO 2006 3883, 2007 3681, 2008 3757, 2009 3199, 2010 1563 et 2011 2981.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -839,12 +835,21 @@ Etats parties
 
 Ratification
 
+Libéria
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Madagascar
+Mali
+Malte
 Moldova
 Nicaragua
 Norvège
 Nouvelle-Zélande
 Tokelau
 Pakistan
+Panama
 Paraguay
 Pays-Basa
 Pérou
@@ -854,6 +859,7 @@ République tchèque
 Roumanie
 Russie
 Saint-Siège*
+Saint-Vincent-et-les Grenadines
 Sénégal
 Sierra Leone
 Slovaquie
@@ -865,12 +871,21 @@ Tunisie
 Ukraine
 Uruguay
 
+16 septembre
+12 mai
+29 septembre
+13 juin
+19 mars
+14 mars
+24 avril
+22 septembre
 21 avril
 15 septembre
 8 décembre
 2 octobre
 2 octobre
 3 février
+29 novembre
 3 décembre
 18 juillet
 29 mai
@@ -880,6 +895,7 @@ Uruguay
 29 janvier
 21 juillet
 13 décembre
+6 décembre
 6 novembre
 30 septembre
 23 mars
@@ -899,12 +915,21 @@ a
 
 Entrée en vigueur
 
+2005
+2006
+2004
+2005
+2007
+2008
+2009
+2006
 2008
 2005
 2005
 2007
 2007
 2009
+2010
 2008
 2005
 2009
@@ -914,6 +939,7 @@ Entrée en vigueur
 2008
 2008
 2005
+2010
 2008
 2004
 2006
@@ -925,12 +951,21 @@ Entrée en vigueur
 2005
 2007
 
+12 novembre
+12 novembre
+12 novembre
+12 novembre
+19 septembre
+14 septembre
+24 octobre
+22 mars
 21 octobre
 12 novembre
 12 novembre
 2 avril
 2 avril
 3 août
+29 mai
 3 juin
 12 novembre
 29 novembre
@@ -940,6 +975,7 @@ Entrée en vigueur
 29 juillet
 21 janvier
 12 novembre
+6 juin
 6 mai
 12 novembre
 12 novembre
@@ -951,12 +987,21 @@ Entrée en vigueur
 12 novembre
 7 février
 
+2006
+2006
+2006
+2006
+2007
+2008
+2009
+2007
 2008
 2006
 2006
 2008
 2008
 2009
+2011
 2009
 2006
 2009
@@ -966,6 +1011,7 @@ Entrée en vigueur
 2008
 2009
 2006
+2011
 2009
 2006
 2006
