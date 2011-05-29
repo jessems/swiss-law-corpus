@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protokoll vom 28. November 2003 über explosive Kriegsmunitionsrückstände zu dem Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (Protokoll V) (mit Anhang)"
 lang: "de"
-version: "2010-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20100323/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20100323-de-pdf-a.pdf"
+version: "2011-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20110530/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20110530-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 9. Mai 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 12. Mai 2006
 In Kraft getreten für die Schweiz am 12. November 2006
 
-(Stand am 23. März 2010)
+(Stand am 30. Mai 2011)
 
 Die Hohen Vertragsparteien,
 in der Erkenntnis, dass explosive Kriegsmunitionsrückstände nach Konflikten schwerwiegende humanitäre Probleme verursachen,
@@ -593,10 +593,11 @@ zu verbessern, die grösstmögliche Verlässlichkeit zu erreichen.
 
 Explosive Kriegsmunitionsrückstände. Prot. V
 
-Geltungsbereich am 23. März 20107
+Geltungsbereich am 30. Mai 20117
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
@@ -605,8 +606,12 @@ Australien
 Belarus
 Belgien
 Bosnien und Herzegowina
+Brasilien
 Bulgarien
 Chile
+China
+Hongkong
+Macau
 Costa Rica
 Dänemark
 Deutschland
@@ -615,10 +620,12 @@ El Salvador
 Estland
 Finnland
 Frankreich
+Gabun
 Georgien
 Guatemala
 Guinea-Bissau
 Heiliger Stuhl*
+Honduras
 Indien
 Irland
 Island
@@ -633,14 +640,6 @@ Liberia
 Liechtenstein
 Litauen
 Luxemburg
-Madagaskar
-Mali
-Malta
-Mazedonien
-Moldau
-Neuseeland
-Tokelau
-Nicaragua
 
 12. Mai
 2006
@@ -650,9 +649,16 @@ Nicaragua
 25. Januar
 2010
 28. November 2007
+30. November 2010
 7. November 2005
 18. August
 2009
+10. Juni
+2010
+10. Juni
+2010
+10. Juni
+2010
 27. April
 2009
 28. Juni
@@ -668,12 +674,15 @@ Nicaragua
 2005
 31. Oktober
 2006
+22. September 2010
 22. Dezember 2008
 28. Februar
 2008
 6. August
 2008
 13. Dezember 2005
+16. August
+2010
 18. Mai
 2005
 8. November 2006
@@ -696,20 +705,6 @@ Nicaragua
 29. September 2004
 13. Juni
 2005
-14. März
-2008
-24. April
-2009
-22. September 2006
-19. März
-2007
-21. April
-2008
-2. Oktober
-2007
-2. Oktober
-2007
-15. September 2005
 
 12. November 2006
 4. Juli
@@ -720,9 +715,14 @@ Nicaragua
 2010
 28. Mai
 2008
+30. Mai
+2011
 12. November 2006
 18. Februar
 2010
+10. Dezember 2010
+10. Dezember 2010
+10. Dezember 2010
 27. Oktober
 2009
 12. November 2006
@@ -734,6 +734,8 @@ Nicaragua
 12. November 2006
 30. April
 2007
+22. März
+2011
 22. Juni
 2009
 28. August
@@ -741,6 +743,8 @@ Nicaragua
 6. Februar
 2009
 12. November 2006
+16. Februar
+2011
 12. November 2006
 8. Mai
 2007
@@ -762,24 +766,12 @@ Nicaragua
 12. November 2006
 12. November 2006
 12. November 2006
-14. September 2008
-24. Oktober
-2009
-22. März
-2007
-19. September 2007
-21. Oktober
-2008
-2. April
-2008
-2. April
-2008
-12. November 2006
 
 7
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2006 3883, 2007 3681, 2008 3757, 2009 3199, 2010 1563 und 2011 2981. Eine
+aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 13
 
@@ -790,11 +782,61 @@ Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
+Madagaskar
+Mali
+Malta
+Mazedonien
+Moldau
+Neuseeland
+Tokelau
+Nicaragua
 Niederlandea
+Norwegen
+Österreich
+Pakistan
+Panama
+Paraguay
+Peru
+Portugal
+Rumänien
+Russland
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Sierra Leone
+Slowakei
+Slowenien
+Spanien
+St. Vincent und die Grenadinen
+Tadschikistan
+Tschechische Republik
+Tunesien
+Ukraine
+Ungarn
+Uruguay
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
+Zypern
 
+14. März
+2008
+24. April
+2009
+22. September 2006
+19. März
+2007
+21. April
+2008
+2. Oktober
+2007
+2. Oktober
+2007
+15. September 2005
 18. Juli
 2005
 8. Dezember 2005
@@ -802,6 +844,7 @@ Niederlandea
 2007
 3. Februar
 2009
+29. November 2010
 3. Dezember 2008
 29. Mai
 2009
@@ -811,6 +854,8 @@ Niederlandea
 2008
 21. Juli
 2008
+8. Januar
+2010 B
 2. Juni
 2004
 12. Mai
@@ -823,6 +868,7 @@ Niederlandea
 2007
 9. Februar
 2007
+6. Dezember 2010
 18. Mai
 2006
 6. Juni
@@ -841,12 +887,27 @@ Niederlandea
 11. März
 2010
 
+14. September 2008
+24. Oktober
+2009
+22. März
+2007
+19. September 2007
+21. Oktober
+2008
+2. April
+2008
+2. April
+2008
+12. November 2006
 12. November 2006
 12. November 2006
 1. April
 2008
 3. August
 2009
+29. Mai
+2011
 3. Juni
 2009
 29. November 2009
@@ -856,6 +917,8 @@ Niederlandea
 2008
 21. Januar
 2009
+8. Juli
+2010
 12. November 2006
 12. November 2006
 6. Mai
@@ -866,6 +929,8 @@ Niederlandea
 2007
 9. August
 2007
+6. Juni
+2011
 18. November 2006
 6. Dezember 2006
 7. September 2008
@@ -880,30 +945,6 @@ Niederlandea
 2009
 11. September 2010
 
-Norwegen
-Österreich
-Pakistan
-Paraguay
-Peru
-Portugal
-Rumänien
-Russland
-Schweden
-Schweiz
-Senegal
-Sierra Leone
-Slowakei
-Slowenien
-Spanien
-Tadschikistan
-Tschechische Republik
-Tunesien
-Ukraine
-Ungarn
-Uruguay
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
-Zypern
 *
 
 a
@@ -911,7 +952,6 @@ a
 14
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa.

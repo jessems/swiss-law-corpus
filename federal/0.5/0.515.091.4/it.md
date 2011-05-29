@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocollo del 28 novembre 2003 relativo ai residuati bellici esplosivi allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (Protocollo V) (con all.)"
 lang: "it"
-version: "2010-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20100323/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20100323-it-pdf-a.pdf"
+version: "2011-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20110530/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20110530-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approvato dall’Assemblea federale il 9 maggio 20062
 Ratificato con strumenti depositati dalla Svizzera il 12 maggio 2006
 Entrato in vigore per la Svizzera il 12 novembre 2006
 
-(Stato 23 marzo 2010)
+(Stato 30 maggio 2011)
 
 Le Alte Parti contraenti,
 riconoscendo i gravi problemi umanitari causati dopo i conflitti dai residuati bellici
@@ -599,21 +599,26 @@ esplosive che esso intende produrre o di cui intende dotarsi.
 
 Residuati bellici esplosivi. Prot. V
 
-Campo d'applicazione il 23 marzo 20107
+Campo d'applicazione il 30 maggio 20117
 Stati partecipanti
 
 Ratifica
 
 Albania
+Arabia Saudita
 Australia
 Austria
 Belarus
 Belgio
 Bosnia e Erzegovina
+Brasile
 Bulgaria
 Canada
 Ceca, Repubblica
 Cile
+Cina
+Hong Kong
+Macao
 Cipro
 Corea (Sud)
 Costa Rica
@@ -625,11 +630,13 @@ Emirati Arabi Uniti
 Estonia
 Finlandia
 Francia
+Gabon
 Georgia
 Germania
 Giamaica
 Guatemala
 Guinea-Bissau
+Honduras
 India
 Irlanda
 Islanda
@@ -637,25 +644,22 @@ Italia
 Lettonia
 Liberia
 Liechtenstein
-Lituania
-Lussemburgo
-Macedonia
-Madagascar
-Mali
-Malta
-Moldova
-Nicaragua
 
 12 maggio
+8 gennaio
 4 gennaio
 1° ottobre
 29 settembre
 25 gennaio
 28 novembre
+30 novembre
 7 novembre
 19 maggio
 6 giugno
 18 agosto
+10 giugno
+10 giugno
+10 giugno
 11 marzo
 23 gennaio
 27 aprile
@@ -667,11 +671,13 @@ Nicaragua
 18 dicembre
 23 marzo
 31 ottobre
+22 settembre
 22 dicembre
 3 marzo
 25 settembre
 28 febbraio
 6 agosto
+16 agosto
 18 maggio
 8 novembre
 22 agosto
@@ -679,29 +685,26 @@ Nicaragua
 16 settembre
 16 settembre
 12 maggio
-29 settembre
-13 giugno
-19 marzo
-14 marzo
-24 aprile
-22 settembre
-21 aprile
-15 settembre
 
 7
 
 Entrata in vigore
 
 2006
+2010 A
 2007
 2007
 2008
 2010
 2007
+2010
 2005
 2009
 2006
 2009
+2010
+2010
+2010
 2010
 2008
 2009
@@ -713,11 +716,13 @@ Entrata in vigore
 2006
 2005
 2006
+2010
 2008
 2005
 2008
 2008
 2008
+2010
 2005
 2006
 2008
@@ -725,25 +730,22 @@ Entrata in vigore
 2009
 2005
 2006
-2004
-2005
-2007
-2008
-2009
-2006
-2008
-2005
 
 12 novembre
+8 luglio
 4 luglio
 1° aprile
 29 marzo
 25 luglio
 28 maggio
+30 maggio
 12 novembre
 19 novembre
 6 dicembre
 18 febbraio
+10 dicembre
+10 dicembre
+10 dicembre
 11 settembre
 23 luglio
 27 ottobre
@@ -755,11 +757,13 @@ Entrata in vigore
 18 giugno
 12 novembre
 30 aprile
+22 marzo
 22 giugno
 12 novembre
 25 marzo
 28 agosto
 6 febbraio
+16 febbraio
 12 novembre
 8 maggio
 22 febbraio
@@ -767,24 +771,21 @@ Entrata in vigore
 16 marzo
 12 novembre
 12 novembre
-12 novembre
-12 novembre
-19 settembre
-14 settembre
-24 ottobre
-22 marzo
-21 ottobre
-12 novembre
 
 2006
+2010
 2007
 2008
 2009
 2010
 2008
+2011
 2006
 2009
 2006
+2010
+2010
+2010
 2010
 2010
 2008
@@ -797,27 +798,22 @@ Entrata in vigore
 2007
 2006
 2007
+2011
 2009
 2006
 2009
 2008
 2009
+2011
 2006
 2007
 2009
 2010
 2010
 2006
-2006
-2006
-2006
-2007
-2008
-2009
-2007
-2008
 2006
 
+RU 2006 3883, 2007 3681, 2008 3757, 2009 3199, 2010 1563 e 2011 2981.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -831,17 +827,27 @@ Stati partecipanti
 
 Ratifica
 
+Lituania
+Lussemburgo
+Macedonia
+Madagascar
+Mali
+Malta
+Moldova
+Nicaragua
 Norvegia
 Nuova Zelanda
 Tokelau
 Paesi Bassia
 Pakistan
+Panama
 Paraguay
 Perù
 Portogallo
 Qatar
 Romania
 Russia
+Saint Vincent e Grenadine
 Santa Sede*
 Senegal
 Sierra Leone
@@ -857,17 +863,27 @@ Ucraina
 Ungheria
 Uruguay
 
+29 settembre
+13 giugno
+19 marzo
+14 marzo
+24 aprile
+22 settembre
+21 aprile
+15 settembre
 8 dicembre
 2 ottobre
 2 ottobre
 18 luglio
 3 febbraio
+29 novembre
 3 dicembre
 29 maggio
 22 febbraio
 16 novembre
 29 gennaio
 21 luglio
+6 dicembre
 13 dicembre
 6 novembre
 30 settembre
@@ -891,17 +907,27 @@ a
 
 Entrata in vigore
 
+2004
+2005
+2007
+2008
+2009
+2006
+2008
+2005
 2005
 2007
 2007
 2005
 2009
+2010
 2008
 2009
 2008
 2009
 2008
 2008
+2010
 2005
 2008
 2004
@@ -918,16 +944,26 @@ Entrata in vigore
 2007
 
 12 novembre
+12 novembre
+19 settembre
+14 settembre
+24 ottobre
+22 marzo
+21 ottobre
+12 novembre
+12 novembre
 2 aprile
 2 aprile
 12 novembre
 3 agosto
+29 maggio
 3 giugno
 29 novembre
 22 agosto
 16 maggio
 29 luglio
 21 gennaio
+6 giugno
 12 novembre
 6 maggio
 12 novembre
@@ -944,16 +980,26 @@ Entrata in vigore
 7 febbraio
 
 2006
+2006
+2007
+2008
+2009
+2007
+2008
+2006
+2006
 2008
 2008
 2006
 2009
+2011
 2009
 2009
 2008
 2010
 2008
 2009
+2011
 2006
 2009
 2006
