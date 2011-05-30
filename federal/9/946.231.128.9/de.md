@@ -4,8 +4,8 @@ sr: "946.231.128.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/60"
 title: "Verordnung vom 19. Januar 2011 über Massnahmen gegen gewisse Personen aus Côte d'Ivoire"
 lang: "de"
-version: "2011-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110215-de-pdf-a.pdf"
+version: "2011-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110531/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110531-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ aus Côte d’Ivoire
 
 946.231.128.9
 
-vom 19. Januar 2011 (Stand am 15. Februar 2011)
+vom 19. Januar 2011 (Stand am 31. Mai 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -107,11 +107,9 @@ zum 10-fachen Betrag dieser Gelder oder wirtschaftlichen Ressourcen bestraft.
 2 Wer vorsätzlich oder fahrlässig die Meldepflichten verletzt, wird mit Busse bis zu
 
 20 000 Franken bestraft.
-3 Das
+3 Das Bundesgesetz vom 22. März 19742 über das Verwaltungsstrafrecht ist an-
 
-Bundesgesetz vom 22. März 19742 über das Verwaltungsstrafrecht ist
-anwendbar. Das Eidgenössische Finanzdepartement ist mit der Verfolgung und
-Beurteilung im Falle von Zuwiderhandlungen beauftragt.
+wendbar. Das Eidgenössische Finanzdepartement ist mit der Verfolgung und Beurteilung im Falle von Zuwiderhandlungen beauftragt.
 
 2
 
@@ -156,8 +154,7 @@ Präsident des Front Populaire Ivoirien (FPI): Blockierung des Friedens- und Aus
 Geb. am 6. Juni 1960
 Kommandant der Schutztruppe des Präsidenten der Republik (GSPR): Verantwortlich für
 schwere Verletzungen der Menschenrechte und des humanitären Völkerrechts in Côte d’Ivoire;
-Militär, der sich weigert, sich der Autorität des demokratisch gewählten Präsidenten zu
-unterstellen.
+Militär, der sich weigert, sich der Autorität des demokratisch gewählten Präsidenten zu unterstellen.
 
 3. Aké N’Gbo Gilbert Marie
 Geb. am 8. Oktober 1955 in Abidjan; Reisepass-Nr.: 08 AA 61107 (gültig bis 2. April 2014)
@@ -179,19 +176,19 @@ Geb. am 13. Juni 1974 in Abidjan; Reisepass-Nr.: PD - AE 061 FP 04
 Direktorin der Gruppe Cyclone, Herausgeberin der Zeitung Le temps: Blockierung des Friedens- und Aussöhnungsprozesses durch öffentliche Aufstachelung zu Hass und Gewalt und
 durch Beteiligung an Desinformationskampagnen im Zusammenhang mit den Präsidentschaftswahlen 2010.
 
-7. Kadet Bertin
-Geb. zirka 1957 in Mama
 3
 
 4
 
-Bereinigt gemäss Ziff. I der V des EDA vom 15. Febr. 2011, in Kraft seit 15. Febr. 2011
-(AS 2011 659).
+Bereinigt gemäss Ziff. I der V des EDA vom 15. Febr. 2011 (AS 2011 659) und vom
+31. Mai 2011, in Kraft seit 31. Mai 2011 (AS 2011 2421).
 
 Massnahmen gegen gewisse Personen aus Côte d’Ivoire
 
 946.231.128.9
 
+7. Kadet Bertin
+Geb. zirka 1957 in Mama
 Sicherheitsberater von Laurent Gbagbo: Blockierung des Friedens- und Aussöhnungsprozesses; weigert sich, sich der Autorität des demokratisch gewählten Präsidenten zu unterstellen;
 Anstifter der Unterdrückungs-und Einschüchterungsaktionen.
 
@@ -329,15 +326,14 @@ Geb. am 7. November 1950 in Dabou; Reisepass-Nr.: PD-AE/050GU08 (gültig bis 4. 
 Vorgeblich Ministerin für nationale Bildung: Blockierung des Friedens- und Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen durch Beteiligung an der
 unrechtmässigen Regierung von Laurent Gbagbo.
 
-31. Angèle Gnonsoa (auch: Zon Sahon)
-Geb. am 1. Januar 1940 in Taï; Reisepass-Nr.: PD-AE/040ER05 (gültig bis 28. Mai 2012)
-
 7
 
 946.231.128.9
 
 Aussenhandel
 
+31. Angèle Gnonsoa (auch: Zon Sahon)
+Geb. am 1. Januar 1940 in Taï; Reisepass-Nr.: PD-AE/040ER05 (gültig bis 28. Mai 2012)
 Vorgeblich Ministerin für den technischen Unterricht: Blockierung des Friedens- und Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen durch Beteiligung
 an der unrechtmässigen Regierung von Laurent Gbagbo.
 
@@ -374,16 +370,16 @@ Friedens- und Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsident
 Vorgeblich Minister für Kommunikation: Blockierung des Friedens- und Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen durch Beteiligung an der
 unrechtmässigen Regierung von Laurent Gbagbo.
 
-39. Alphonse Voho Sahi
-Geb. am 15. Juni 1958 in Gueyede; Reisepass-Nr.: PD-AE/066FP04 (gültig bis 1. April 2011)
-Vorgeblich Minister für Kultur: Blockierung des Friedens- und Aussöhnungsprozesses und
-Ablehnung des Ergebnisses der Präsidentschaftswahlen durch Beteiligung an der unrechtmässigen Regierung von Laurent Gbagbo.
-
 8
 
 Massnahmen gegen gewisse Personen aus Côte d’Ivoire
 
 946.231.128.9
+
+39. Alphonse Voho Sahi
+Geb. am 15. Juni 1958 in Gueyede; Reisepass-Nr.: PD-AE/066FP04 (gültig bis 1. April 2011)
+Vorgeblich Minister für Kultur: Blockierung des Friedens- und Aussöhnungsprozesses und
+Ablehnung des Ergebnisses der Präsidentschaftswahlen durch Beteiligung an der unrechtmässigen Regierung von Laurent Gbagbo.
 
 40. Kata Kéké (auch: Keke Joseph Kata)
 Geb. am 1. Januar 1951 in Daloa; Reisepass-Nr.: PD-AE/086FO02 (gültig bis 27. Februar
@@ -425,16 +421,16 @@ Hochschulwesen: Blockierung des Friedens- und Aussöhnungsprozesses und Ablehnun
 Ergebnisses der Präsidentschaftswahlen durch Beteiligung an der unrechtmäßigen Regierung
 von Laurent Gbagbo.
 
-48. Lago Daléba Loan Odette
-Geb. am 1. Januar 1955 in Floleu; Reisepass-Nr.: 08AA68945 (gültig bis 29. April 2014)
-Vorgeblich Staatssekretärin, zuständig für Schüler und Studenten: Blockierung des Friedensund Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen durch
-Beteiligung an der unrechtmässigen Regierung von Laurent Gbagbo
-
 9
 
 946.231.128.9
 
 Aussenhandel
+
+48. Lago Daléba Loan Odette
+Geb. am 1. Januar 1955 in Floleu; Reisepass-Nr.: 08AA68945 (gültig bis 29. April 2014)
+Vorgeblich Staatssekretärin, zuständig für Schüler und Studenten: Blockierung des Friedensund Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen durch
+Beteiligung an der unrechtmässigen Regierung von Laurent Gbagbo
 
 49. Georges Armand Alexis Ouégnin
 Geb. am 27. August 1953 in Bouaké; Reisepass-Nr.: 08AA59267 (gültig bis 24. März 2014)
@@ -477,17 +473,17 @@ Mitglied des Verfassungsrates: Blockierung des Friedens- und Aussöhnungsprozess
 Ablehnung des Ergebnisses der Präsidentschaftswahlen; weigert sich, sich der Autorität des
 demokratisch gewählten Präsidenten zu unterstellen.
 
-57. Joséphine Suzanne Touré
-Geb. am 28. Februar 1972 in Abidjan; Reisepass-Nr.: PD-AE/032GL12 (gültig bis 7. Dezember 2012); 08AA62264 (gültig bis 6. April 2014)
-Mitglied des Verfassungsrates: Blockierung des Friedens- und Aussöhnungsprozesses und
-Ablehnung des Ergebnisses der Präsidentschaftswahlen; weigert sich, sich der Autorität des
-demokratisch gewählten Präsidenten zu unterstellen.
-
 10
 
 Massnahmen gegen gewisse Personen aus Côte d’Ivoire
 
 946.231.128.9
+
+57. Joséphine Suzanne Touré
+Geb. am 28. Februar 1972 in Abidjan; Reisepass-Nr.: PD-AE/032GL12 (gültig bis 7. Dezember 2012); 08AA62264 (gültig bis 6. April 2014)
+Mitglied des Verfassungsrates: Blockierung des Friedens- und Aussöhnungsprozesses und
+Ablehnung des Ergebnisses der Präsidentschaftswahlen; weigert sich, sich der Autorität des
+demokratisch gewählten Präsidenten zu unterstellen.
 
 58. Konaté Navigué
 Geb. am 4. März 1974 in Tindara; Reisepass-Nr.: PD-AE/076FE06 (gültig bis 5. Juni 2010)
@@ -524,6 +520,12 @@ Geb. am 13. März 1953 in Grand Alepé; Reisepass-Nr.: PD-AE/072ER06 (gültig bi
 2012)
 Präsidentin der Patriotischen Frauen von Côte d’Ivoire: Blockierung des Friedens- und Aussöhnungsprozesses durch öffentliche Aufstachelung zu Hass und Gewalt.
 
+11
+
+946.231.128.9
+
+Aussenhandel
+
 65. Lorougnon Souhonon Marie Odette Geburtsname Gnabri
 Nationale Sekretärin der Frauenorganisation des FPI (Front Populaire Ivoirien): Blockierung
 des Friedens- und Aussöhnungsprozesses durch öffentliche Aufstachelung zu Hass und Gewalt.
@@ -531,15 +533,7 @@ des Friedens- und Aussöhnungsprozesses durch öffentliche Aufstachelung zu Hass
 66. Felix Nanihio
 Generalsekretär des CNCA (Nationaler Rat für audiovisuelle Kommunikation): Blockierung
 des Friedens- und Aussöhnungsprozesses durch öffentliche Aufstachelung zu Hass und Gewalt
-und durch Beteiligung an Desinformationskampagnen im Zusammenhang mit der Präsident-
-
-11
-
-946.231.128.9
-
-Aussenhandel
-
-schaftswahl von 2010; weigert sich, sich der Autorität des demokratisch gewählten Präsidenten
+und durch Beteiligung an Desinformationskampagnen im Zusammenhang mit der Präsidentschaftswahl von 2010; weigert sich, sich der Autorität des demokratisch gewählten Präsidenten
 zu unterstellen.
 
 67. Stéphane Kipré
@@ -559,8 +553,7 @@ Desinformationskampagnen im Zusammenhang mit der Präsidentschaftswahl von 2010.
 70. Generalleutnant Philippe Mangou
 Generalstabschef: Blockierung des Friedens- und Aussöhnungsprozesses; verantwortlich für
 schwere Verletzungen der Menschenrechte und des humanitären Völkerrechts in Côte d’Ivoire;
-Militär, der sich weigert, sich der Autorität des demokratisch gewählten Präsidenten zu
-unterstellen.
+Militär, der sich weigert, sich der Autorität des demokratisch gewählten Präsidenten zu unterstellen.
 
 71. General Affro (Gendarmerie)
 Stellvertretender Oberbefehlshaber der Gendarmerie: Blockierung des Friedens- und Aussöhnungsprozesses; verantwortlich für schwere Verletzungen der Menschenrechte und des humanitären Völkerrechts in Côte d’Ivoire; Militär, der sich weigert, sich der Autorität des demokratisch gewählten Präsidenten zu unterstellen.
@@ -577,18 +570,18 @@ Geb. am 7. Juni 1962 in Man; Reisepass-Nr.: 08AA57836 (gültig bis 1. April 2014
 Direktor von PETROCI: weigert sich, sich der Autorität des demokratisch gewählten Präsidenten zu unterstellen; trägt zur Finanzierung der unrechtmässigen Regierung von Laurent
 Gbagbo bei.
 
+12
+
+Massnahmen gegen gewisse Personen aus Côte d’Ivoire
+
+946.231.128.9
+
 74. Djédjé Mama Ohoua Simone
 Geb. am 1. Janaur 1957 in Zialegrehoa oder in Gagnoa; Reisepass-Nr.: 08AA23624 (gültig bis
 22. Oktober 2013); PD-AE/006FR05
 Generaldirektorin der Staatskasse: weigert sich, sich der Autorität des demokratisch gewählten
 Präsidenten zu unterstellen; trägt zur Finanzierung der unrechtmässigen Regierung von Laurent
 Gbagbo bei.
-
-12
-
-Massnahmen gegen gewisse Personen aus Côte d’Ivoire
-
-946.231.128.9
 
 75. Kessé Feh Lambert
 Geb. am 22. November 1948 in Gbonne; Reisepass-Nr.: PD-AE/047FP03 (gültig bis 26. März
@@ -626,6 +619,12 @@ Stützpunkt der Nationalmarine: Verantwortlich für schwere Verletzungen der Men
 und des humanitären Völkerrechts in Côte d’Ivoire; Militär, der sich weigert, sich der Autorität
 des demokratisch gewählten Präsidenten zu unterstellen.
 
+13
+
+946.231.128.9
+
+Aussenhandel
+
 83. Leutnant Ourigou Bawa
 Stützpunkt der Nationalmarine: Verantwortlich für schwere Verletzungen der Menschenrechte
 und des humanitären Völkerrechts in Côte d’Ivoire; Militär, der sich weigert, sich der Autorität
@@ -635,12 +634,6 @@ des demokratisch gewählten Präsidenten zu unterstellen.
 Einsatzleiter der Kommandozentrale für Sicherheitsoperationen (Centre de Commandement
 des Opérations de Sécurité (CECOS)): Verantwortlich für schwere Verletzungen der Menschenrechte und des humanitären Völkerrechts in Côte d’Ivoire; Militär, der sich weigert, sich
 der Autorität des demokratisch gewählten Präsidenten zu unterstellen.
-
-13
-
-946.231.128.9
-
-Aussenhandel
 
 85. Gilbert Anoh N’Guessan
 Präsident des Verwaltungskomitees der Kaffee- und Kakaogesellschaft (Comité de Gestion de
@@ -682,48 +675,14 @@ Generaldirektor der Nationalen Investitionsbank (Banque nationale d’investisse
 weigert sich, sich der Autorität des demokratisch gewählten Präsidenten zu unterstellen; trägt
 zur Finanzierung der unrechtmässigen Regierung von Laurent Gbagbo bei.
 
-B. Juristische Personen, Organisationen und Einrichtungen
-1. PETROCI (Nationale Erdölgesellschaft von Côte d’Ivoire)
-Abidjan Plateau, Gebäude «les Hévéas» – 14 boulevard Carde
-Trägt zur Finanzierung der unrechtmässigen Regierung von Laurent Gbagbo bei.
-
 14
 
 Massnahmen gegen gewisse Personen aus Côte d’Ivoire
 
 946.231.128.9
 
-2. SIR (Société Ivoirienne de Raffinage – Ivorische Raffineriegesellschaft)
-Abidjan Port Bouët, Route de Vridi – Boulevard de Petit Bassam
-Trägt zur Finanzierung der unrechtmässigen Regierung von Laurent Gbagbo bei.
-
-3. Autonomer Hafen von Abidjan
-Abidjan Vridi, Hafengebiet
-Trägt zur Finanzierung der unrechtmässigen Regierung von Laurent Gbagbo bei.
-
-4. Autonomer Hafen von San Pedro
-San Pedro, Hafengebiet Vertretung in Abidjan: Gebäude des früheren Monoprix, gegenüber
-dem Bahnhof «Sud Plateau» – 1. Etage, Seite Rue du Commerce
-Trägt zur Finanzierung der unrechtmässigen Regierung von Laurent Gbagbo bei.
-
-5. BNI (Banque Nationale d’Investissement – Nationale Investitionsbank)
-Abidjan Plateau, Avenue Marchand – Gebäude «SCIAM»
-Trägt zur Finanzierung der unrechtmässigen Regierung von Laurent Gbagbo bei.
-
-6. BFA (Banque pour le Financement de l’Agriculture – Bank für Landwirtschaftsfinanzierung)
-Abidjan Plateau, Rue Lecoeur – Gebäude «Alliance B», 2. – 4. Etage
-Trägt zur Finanzierung der unrechtmässigen Regierung von Laurent Gbagbo bei.
-
-7. Versus Bank
-Abidjan Plateau, Avenue Botreau Roussel – Gebäude «CRRAE UMOA», hinter der BCEAO,
-gegenüber der Rue des Banques
-Trägt zur Finanzierung der unrechtmässigen Regierung von Laurent Gbagbo bei.
-
-8. CGFCC (Comité de Gestion de la Filière Café et Cacao –
-Verwaltungskomitee der Kaffee- und Kakaogesellschaft)
-Abidjan Plateau – Gebäude «CAISTAB», 23. Etage
-Trägt zur Finanzierung der unrechtmässigen Regierung von Laurent Gbagbo bei.
-
+B. Juristische Personen, Organisationen und Einrichtungen
+1.–8. …
 9. APROCANCI (l’Association des Producteurs de Caoutchouc Naturel de Côte
 d’Ivoire – Vereinigung der Naturkautschuk-Erzeuger von Côte d’Ivoire)
 Cocody-II-Plateau Boulevard Latrille – Sicogi, Block A Gebäude D 1. Etage
@@ -739,22 +698,12 @@ Rundfunkanstalt)
 Cocody Boulevard des Martyrs, 08 – BP 883 – Abidjan 08 – Côte d’Ivoire
 Öffentliche Aufstachelung zu Hass und Gewalt durch Beteiligung an Desinformationskampagnen im Zusammenhang mit der Präsidentschaftswahl von 2010.
 
+12. und 13. …
+
 15
 
 946.231.128.9
 
-Aussenhandel
-
-12. Caisse d’Epargne de Côte d’Ivoire (Sparkasse von Côte d’Ivoire)
-GESELLSCHAFTSSITZ: Abidjan Plateau, Immeuble SMGL, 11 Avenue Joseph Anoma, 01
-BP 6889 Abidjan 01 RCI Tel.: +225 20 25 43 00 Fax: +225 20 25 53 11 SWIFT: CNCGCIAB
-– E-Mail: info@ caissepargne.ci
-Trägt zur Finanzierung der unrechtmässigen Regierung von Laurent Gbagbo bei.
-
-13. Banque de l’Habitat de Côte d’Ivoire (BHCI) (Wohnungsbaubank von Côte
-d’Ivoire)
-22 Avenue Joseph Anoma – 01 BP 2325 Abidjan 01 Côte d’Ivoire Tel.: +225 20 25 39 39
-Fax: +225 20 22 58 18
-Trägt zur Finanzierung der unrechtmässigen Regierung von Laurent Gbagbo bei.
-
 16
+
+Aussenhandel

@@ -4,8 +4,8 @@ sr: "946.231.128.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/60"
 title: "Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de certaines personnes originaires de la Côte d'Ivoire"
 lang: "fr"
-version: "2011-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110215-fr-pdf-a.pdf"
+version: "2011-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110531-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de certaines personnes
 originaires de la Côte d’Ivoire
-du 19 janvier 2011 (Etat le 15 février 2011)
+du 19 janvier 2011 (Etat le 31 mai 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -189,8 +189,8 @@ paix et de réconciliation par l’incitation publique à la haine et à la viol
 
 4
 
-Mise à jour selon le ch. I de l'O du DFAE du 15 fév. 2011, en vigueur depuis le
-15 fév. 2011 (RO 2011 659).
+Mise à jour selon le ch. I des O du DFAE du 15 fév. 2011 (RO 2011 659) et du
+31 mai 2011, en vigueur depuis le 31 mai 2011 (RO 2011 2421).
 
 Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
 
@@ -736,40 +736,7 @@ Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoir
 946.231.128.9
 
 B. Personnes morales, entités et organismes
-1. PETROCI (Société Nationale d’Opérations Pétrolières de la Côte d’Ivoire)
-Abidjan Plateau, Immeuble les Hévéas – 14 boulevard Carde
-Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
-
-2. SIR (Société Ivoirienne de Raffinage)
-Abidjan Port Bouët, Route de Vridi – Boulevard de Petit Bassam
-Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
-
-3. Port Autonome d’Abidjan
-Abidjan Vridi, Zone portuaire
-Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
-
-4. Port Autonome de San Pedro
-San Pedro, Zone portuaire Représentation à Abidjan: Immeuble Ancien Monoprix, face Gare
-Sud Plateau – 1er Etage côté Rue du Commerce
-Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
-
-5. BNI (Banque Nationale d’Investissement)
-Abidjan Plateau, Avenue Marchand – Immeuble SCIAM
-Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
-
-6. BFA (Banque pour le Financement de l’Agriculture)
-Abidjan Plateau, Rue Lecoeur – Immeuble Alliance B, 2ème – 4ème étage
-Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
-
-7. Versus Bank
-Abidjan Plateau, Avenue Botreau Roussel – Immeuble CRRAE UMOA, derrière la BCEAO,
-face à la rue des Banques
-Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
-
-8. CGFCC (Comité de Gestion de la Filière Café et Cacao)
-Abidjan Plateau – Immeuble CAISTAB, 23ème étage
-Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
-
+1 à 8 ...
 9. APROCANCI (l’Association des Producteurs de Caoutchouc Naturel de Côte
 d’Ivoire)
 Cocody II Plateau Boulevard Latrille – Sicogi, bloc A Bâtiment D 1er étage
@@ -779,25 +746,14 @@ Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
 Abidjan Plateau, Place de la République – Immeuble EECI, 15ème étage
 Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
 
-15
-
-946.231.128.9
-
-Commerce extérieur
-
 11. RTI (Radiodiffusion Télévision ivoirienne)
 Cocody Boulevard des Martyrs, 08 - BP 883 - Abidjan 08 - Côte d’Ivoire
 Incitation publique à la haine et à la violence par la participation à des campagnes de désinformation en rapport avec l’élection présidentielle de 2010.
 
-12. Caisse d’Epargne de Côte d’Ivoire
-SIEGE SOCIAL Abidjan-Plateau, Immeuble SMGL, 11 Avenue Joseph Anoma, 01 BP 6889
-Abidjan 01 RCI Tél.: +225 20 25 43 00 Fax: +225 20 25 53 11 SWIFT: CNCGCIAB – Email:
-info@ caissepargne.ci
-Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
+15
 
-13. Banque de l’Habitat de Côte d’Ivoire (BHCI)
-22 Avenue Joseph Anoma – 01 BP 2325 Abidjan 01 Côte d’Ivoire Tel.: +225 20 25 39 39
-Fax: +225 20 22 58 18
-Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
+946.231.128.9
 
 16
+
+Commerce extérieur

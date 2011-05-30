@@ -4,8 +4,8 @@ sr: "946.231.128.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/60"
 title: "Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Costa d'Avorio"
 lang: "it"
-version: "2011-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110215-it-pdf-a.pdf"
+version: "2011-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110531/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110531-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti di talune
 persone originarie della Costa d’Avorio
-del 19 gennaio 2011 (Stato 15 febbraio 2011)
+del 19 gennaio 2011 (Stato 31 maggio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -37,6 +37,9 @@ Art. 2
 Definizioni
 
 Nella presente ordinanza s’intende per:
+
+1
+
 a.
 
 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
@@ -51,7 +54,6 @@ l’utilizzazione degli averi, fatte salve le normali operazioni amministrative
 effettuate dagli istituti finanziari;
 
 RU 2011 367
-1
 RS 101
 
 1
@@ -180,8 +182,8 @@ movimenti repressivi e intimidatori.
 
 4
 
-Aggiornato dal n. I dell'O del DFAE del 15 feb. 2011, in vigore dal 15 feb. 2011
-(RU 2011 659).
+Aggiornato dai n. I delle O del DFAE del 15 feb. 2011 (RU 2011 659) e dal 31 mag.
+2011, in vigore dal 31 mag. 2011 (RU 2011 2421).
 
 Provvedimenti nei confronti di talune persone
 originarie della Costa d’Avorio
@@ -697,39 +699,8 @@ originarie della Costa d’Avorio
 946.231.128.9
 
 B. Persone giuridiche, entità e organismi
-1. PETROCI (Société Nationale d’Opérations Pétrolières de la Côte d’Ivoire)
-Abidjan Plateau, Palazzo les Hévéas – 14 boulevard Carde
-Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
-
-2. SIR (Société Ivoirienne de Raffinage)
-Abidjan Port Bouët, Route de Vridi – Boulevard de Petit Bassam
-Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
-
-3. Porto autonomo di Abidjan
-Abidjan Vridi, Zona portuale
-Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
-
-4. Porto autonomo di San Pedro
-San Pedro, Zona portuale. Rappresentanza ad Abidjan: Palazzo Ancien Monoprix, di fronte
-alla Gare Sud Plateau – 1° piano lato Rue du Commerce
-Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
-
-5. BNI (Banque Nationale d’Investissement)
-Abidjan Plateau, Avenue Marchand – Palazzo SCIAM
-Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
-
-6. BFA (Banque pour le Financement de l’Agriculture)
-Abidjan Plateau, Rue Lecoeur – Palazzo Alliance B, 2° – 4° piano
-Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
-
-7. Versus Bank
-Abidjan Plateau, Avenue Botreau Roussel – Palazzo CRRAE UMOA, dietro la BCEAO, di
-fronte alla rue des Banques
-Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
-
-8. CGFCC (Comité de Gestion de la Filière Café et Cacao)
-Abidjan Plateau – Palazzo CAISTAB, 23° piano
-Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
+1. a 8
+...
 
 9. APROCANCI (Association des Producteurs de Caoutchouc Naturel de Côte
 d’Ivoire)
@@ -742,24 +713,15 @@ Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
 
 11. RTI (Radio Televisione Ivoriana)
 Cocody Boulevard des Martyrs, 08 – BP 883 – Abidjan 08 – Costa d’Avorio
+Istigazione pubblica all’odio e alla violenza mediante implicazione in campagne di disinformazione sulle elezioni presidenziali del 2010.
+
+12. e 13
+...
 
 15
 
 946.231.128.9
 
-Commercio con l'estero
-
-Istigazione pubblica all’odio e alla violenza mediante implicazione in campagne di disinformazione sulle elezioni presidenziali del 2010.
-
-12. Caisse d’Epargne de Côte d’Ivoire
-SEDE SOCIALE Abidjan-Plateau, Palazzo SMGL, 11 Avenue Joseph Anoma, 01 BP 6889
-Abidjan 01 RCI Tel.: +225 20 25 43 00 Fax: +225 20 25 53 11 SWIFT: CNCGCIAB – Email:
-info@caissepargne.ci
-Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
-
-13. Banque de l’Habitat de Côte d’Ivoire (BHCI)
-22 Avenue Joseph Anoma – 01 BP 2325 Abidjan 01 Costa d’Avorio Tel.: +225 20 25 39 39
-Fax: +225 20 22 58 18
-Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
-
 16
+
+Commercio con l'estero
