@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.420"
 title: "Loi cantonale sur la mensuration officielle"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/62398/fr"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/226045/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11794"
 format: "pdf"
 ---
@@ -18,16 +18,12 @@ Loi cantonale
 sur la mensuration officielle (LCMO)
 
 Etat au
-er
-1 janvier 2011
+1er juin 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-1)
-
-vu l'article 52 du titre final du code civil suisse ;
+vu l'article 52 du titre final du code civil suisse1);
 vu l'arrêté fédéral concernant les indemnités fédérales dans le domaine de la
-2)
-mensuration officielle, du 20 mars 1992 ;
+mensuration officielle, du 20 mars 19922);
 vu l'ordonnance sur la mensuration officielle, du 18 novembre 19923);
 sur la proposition de la commission législative, du 13 février 1995,
 décrète:
@@ -45,8 +41,8 @@ La présente loi a pour but:
 a) d'assurer l'acquisition, la gestion, la mise à jour et la diffusion des données
 de la mensuration officielle sur l'ensemble du territoire cantonal
 conformément au droit fédéral;
-b) de permettre l'application dans le canton de la législation fédérale en
-matière de mensuration officielle.
+b) de permettre l'application dans le canton de la législation fédérale en matière
+de mensuration officielle.
 2
 
 Elle doit également contribuer à la constitution et à la gestion d'un système
@@ -55,35 +51,33 @@ officielle.
 Mensuration
 officielle
 
-Art. 2 1La mensuration officielle est constituée par les mensurations
-cantonales provisoirement approuvées par la Confédération et les
-mensurations cadastrales définitivement approuvées par la Confédération
-pour permettre l'établissement et la tenue du registre foncier.
+Art. 24) 1La mensuration officielle est constituée par les mensurations
+cantonales provisoirement approuvées par la Confédération et les mensurations
+cadastrales définitivement approuvées par la Confédération pour permettre
+l'établissement et la tenue du registre foncier.
 2
 
 Elle comprend:
 
 a) les points de repère et les signes de démarcation;
-b) le catalogue des données de la Confédération et les options cantonales;
-c) le plan du registre foncier et les autres extraits du catalogue des données
-établis en vue de la tenue du registre foncier;
+b) les données selon le modèle de données fédéral de la mensuration officielle
+complété par les extensions du canton;
+c) le plan du registre foncier et les autres extraits des données de la
+mensuration officielle établis en vue de la tenue du registre foncier;
 d) les documents techniques;
-e) les éléments et les documents des mensurations officielles exécutés selon
-les anciennes dispositions fédérales et cantonales.
 
-o
-
-FO 1995 N 70
-1)
-RS 210
-2)
-RS 211.432.27
-3)
-RS 211.432.2
+FO 1995 No 70
+1) RS 210
+2) RS 211.432.27
+3) RS 211.432.2
+4) Teneur selon L du 29 mars 2011 (RSN 751.0; FO 2011 N° 14) avec effet au 1er juin 2011
 
 1
 
 215.420
+e) les éléments et les documents des mensurations officielles exécutés selon
+les anciennes dispositions fédérales et cantonales.
+f) le plan de base de la mensuration officielle.
 Mensurations
 cantonales
 
@@ -98,23 +92,21 @@ Organisation
 Section 1: Autorités
 Conseil d'Etat
 
-Art. 44) Après avoir consulté les communes, le Conseil d’Etat conclut les
+Art. 45) Après avoir consulté les communes, le Conseil d’Etat conclut les
 conventions-programmes pluriannuelles avec la Confédération.
 
 Département
 
-Art. 4a5) 1Le département désigné par le Conseil d’Etat (ci-après: le
+Art. 4a6) 1Le département désigné par le Conseil d’Etat (ci-après: le
 département) est l’autorité cantonale compétente en matière de mensuration
 officielle.
+Il exerce ses attributions par l’intermédiaire du service compétent (ci-après: le
+service).
 2
 
-Il exerce ses attributions par l’intermédiaire du service de la géomatique et du
-registre foncier (ci-après: le service).
 Service
 
-6)
-
-Art. 5
+Art. 57)
 
 1
 
@@ -124,9 +116,8 @@ a) de gérer et de vérifier les éléments de la mensuration officielle et d'en
 assumer la mise à jour;
 b) de veiller à leur amélioration et à leur renouvellement conformément aux
 prescriptions fédérales;
-c) d’élaborer, sur la base de la stratégie définie avec la Confédération, les
-plans de mise en œuvre servant de fondement à la conclusion des
-conventions-programmes et d’en surveiller l’exécution;
+c) d’élaborer, sur la base de la stratégie définie avec la Confédération, les plans
+de mise en œuvre servant de fondement à la conclusion des conventionsprogrammes et d’en surveiller l’exécution;
 d) de définir les options cantonales sur le contenu de la mensuration officielle;
 e) d'assurer la coordination entre la mensuration officielle et les autres projets
 de mensuration du canton;
@@ -140,32 +131,34 @@ Il établit les directives nécessaires.
 Géomètre
 cantonal
 
-Art. 6 Le service est dirigé par un ingénieur géomètre titulaire du brevet
-fédéral, qui porte le titre de géomètre cantonal.
+5)
+6)
 
+7)
+
+2
+
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+Introduit par L du 6 novembre 2007 (FO 2007 N° 86) et modifié par L du 29 mars 2011 (RSN
+751.0; FO 2011 N° 14) avec effet au 1er juin 2011
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+
+215.420
+Art. 68) Le domaine de la mensuration officielle est dirigé par un ingénieur
+géomètre inscrit au registre des géomètres, qui porte le titre de géomètre
+cantonal.
 Ingénieurs
 géomètres
 brevetés
 
-Art. 7 1Dans le cadre du programme de mensuration, le département peut
+Art. 79) 1Dans le cadre du programme de mensuration, le département peut
 adjuger l'exécution de l'abornement, de la nouvelle mensuration et du
-renouvellement, en tout ou en partie, à un ingénieur géomètre titulaire du
-brevet fédéral.
-4)
-5)
-6)
-
-2
-
-Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
-Introduit par L du 6 novembre 2007 (FO 2007 N° 86)
-Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
-
-215.420
+renouvellement, en tout ou en partie, à un ingénieur géomètre inscrit au registre
+des géomètres.
 2
 
 Selon les besoins, le service peut également confier d'autres travaux à un
-ingénieur géomètre breveté.
+ingénieur géomètre inscrit au registre des géomètres.
 
 Section 2: Accès aux biens-fonds et ouverture en forêt
 Accès aux biensfonds
@@ -178,11 +171,11 @@ Autant que possible, les propriétaires des biens-fonds, ainsi que, le cas
 échéant, leurs locataires ou leurs fermiers, seront préalablement informés.
 Ouverture en forêt
 
-Art. 9 1Lorsque les visées entre les points de repère et les signes de
+Art. 910) 1Lorsque les visées entre les points de repère et les signes de
 démarcation nécessaires à l'établissement de la nouvelle mensuration ou à la
-mise à jour de la mensuration officielle exigent l'abattage ou l'élagage
-d'arbres, le service ou l'ingénieur géomètre adjudicataire y procède en
-collaboration avec l'inspecteur forestier d'arrondissement.
+mise à jour de la mensuration officielle exigent l'abattage ou l'élagage d'arbres,
+le service ou l'ingénieur géomètre adjudicataire y procède en collaboration avec
+l'ingénieur forestier d'arrondissement.
 2
 
 Le propriétaire touché a droit à une indemnité équitable.
@@ -190,23 +183,39 @@ Le propriétaire touché a droit à une indemnité équitable.
 Section 3: Fonds des mensurations officielles
 But
 
-Art. 10 Pour couvrir les frais consécutifs à l'abornement, à la nouvelle
-mensuration, au renouvellement et à la numérisation préalable, il est constitué
-un fonds des mensurations officielles.
+Art. 1011) Pour couvrir les frais consécutifs à l'abornement, à la nouvelle
+mensuration, au renouvellement, à des travaux considérés comme adaptations
+particulières qui présentent un intérêt national élevé et à la mise à jour
+périodique, il est constitué un fonds des mensurations officielles.
 
 Financement
 
-Art. 11 Le fonds est alimenté par:
+Art. 1112) Le fonds est alimenté par:
 a) les subventions fédérales versées pour l'abornement, la nouvelle
-mensuration, le renouvellement et la numérisation préalable;
+mensuration, le renouvellement, à des travaux considérés comme
+adaptations particulières qui présentent un intérêt national élevé et la mise à
+jour périodique;
 b) une attribution budgétaire annuelle;
 c) la participation des propriétaires fonciers et des communes aux frais
-consécutifs à l'abornement, à la nouvelle mensuration et au
-renouvellement;
+consécutifs à l'abornement, à la nouvelle mensuration et au renouvellement;
 d) toute autre somme consacrée à l'exécution de l'abornement, de la nouvelle
-mensuration, du renouvellement et de la numérisation préalable;
-e) le produit issu de la diffusion des données numériques.
+mensuration, du renouvellement, à des travaux considérés comme
 
+8)
+
+Teneur selon L du 29 mars 2011 (RSN 751.0; FO 2011 N° 14) avec effet au 1 er juin 2011
+Teneur selon L du 29 mars 2011 (RSN 751.0; FO 2011 N° 14) avec effet au 1 er juin 2011
+10) Teneur selon L du 29 mars 2011 (RSN 751.0; FO 2011 N° 14) avec effet au 1er juin 2011
+11) Teneur selon L du 29 mars 2011 (RSN 751.0; FO 2011 N° 14) avec effet au 1 er juin 2011
+12) Teneur selon L du 29 mars 2011 (RSN 751.0; FO 2011 N° 14) avec effet au 1 er juin 2011
+9)
+
+3
+
+215.420
+adaptations particulières qui présentent un intérêt national élevé, de la
+numérisation préalable et de la mise à jour périodique;
+e) le produit issu de la diffusion des données numériques.
 Gestion
 
 Art. 12
@@ -221,74 +230,20 @@ Le résumé de ses comptes est publié chaque année en annexe du compte
 général de l'Etat.
 
 Section 4: Système d'information du territoire
-Principe
-
-Art. 13 Afin d'assurer une maîtrise globale du développement du territoire
-cantonal dans ses multiples dimensions et d'offrir à l'administration cantonale
-et aux communes, ainsi qu'au secteur privé, un large ensemble d'information,
-d'outils d'analyse, d'instruments de gestion et d'aide à la décision, l'Etat
-contribue à la réalisation d'un système d'information du territoire neuchâtelois
-(ci-après: le SITN).
-
-3
-
-215.420
-Organe
-
-Art. 14 Les organes du SITN sont:
-a) le comité de direction;
-b) la commission technique.
-
-Comité de
-direction
-
-Art. 15 1Le comité de direction constitue l'organe de direction et de contrôle
-du SITN.
-2
-
-Il est présidé par le conseiller d'Etat, chef du département et comprend les
-représentants des principaux partenaires. Ces représentants sont nommés par
-le Conseil d'Etat au début de chaque période administrative.
-3
-
-Le Conseil d'Etat définit les tâches du comité de direction et arrête les
-dispositions nécessaires pour en assurer l'organisation et le fonctionnement.
-4
-
-Il désigne le secrétaire du comité.
-
-Commission
-technique
-
-Art. 16 1La commission technique reçoit son mandat du comité de direction
-et répond envers lui de son activité.
-2
-
-Elle est présidée par le secrétaire du comité et comprend des représentants
-des principaux partenaires. Ces représentants sont nommés par le comité de
-direction sur proposition des partenaires intéressés.
-Coordination
-
-Art. 17 Le service assure la coordination entre les différents partenaires du
-SITN.
+Art. 13 à 1713)
 
 CHAPITRE 3
 Exécution de la mensuration officielle
 Section 1: Points fixes
-Référence
+Système et cadre
+de référence
 
-Art. 18 1La nouvelle mensuration officielle se réfère au système de
-coordonnées planes rectangulaires et au nivellement de la mensuration
-nationale suisse.
-2
-
-Elle s'appuie sur les points fixes.
+Art. 1814) 1Le Conseil d'Etat arrête le système et le cadre de référence
+géodésique.
 
 Implantation
 
-1
-
-Art. 19 Le propriétaire est tenu de supporter gratuitement sur son fonds les
+Art. 19 1Le propriétaire est tenu de supporter gratuitement sur son fonds les
 points fixes nécessaires à l'établissement et à la mise à jour de la mensuration
 officielle.
 2
@@ -301,19 +256,12 @@ La mention ne peut être radiée sans le consentement du service.
 
 Maintenance
 
-1
-
-Art. 20 Il est interdit d'enlever, de déplacer, de dissimuler, d'endommager ou
+Art. 20 1Il est interdit d'enlever, de déplacer, de dissimuler, d'endommager ou
 de modifier sans droit les points fixes servant à la mensuration officielle.
 2
 
 Les frais consécutifs au rétablissement de ces points sont à la charge des
-contrevenants. Les sanctions prévues par le droit pénal sont en outre
-réservées.
-
-4
-
-215.420
+contrevenants. Les sanctions prévues par le droit pénal sont en outre réservées.
 3
 
 Le propriétaire du fonds sur lequel se trouve un point fixe, ainsi que, le cas
@@ -325,8 +273,8 @@ Art. 21 1Le propriétaire peut demander le déplacement des points fixes
 particulièrement gênants.
 2
 
-Le service procède au déplacement si l'opération est techniquement
-réalisable.
+Le service procède au déplacement si l'opération est techniquement réalisable.
+
 3
 
 Les frais sont à la charge de l'Etat.
@@ -337,6 +285,15 @@ Définition
 Art. 22 L'abornement comprend la détermination des limites et la pose des
 signes de démarcation.
 
+13)
+14)
+
+4
+
+Abrogés par L du 29 mars 2011 (RSN 751.0; FO 2011 N° 14) avec effet au 1er juin 2011
+Teneur selon L du 29 mars 2011 (RSN 751.0; FO 2011 N° 14) avec effet au 1 er juin 2011
+
+215.420
 Limites cantonales Art. 23
 a) démarcation
 
@@ -345,29 +302,23 @@ démarcation des limites cantonales.
 
 b) frais
 
-Art. 24 Les frais de démarcation des limites cantonales sont répartis
-d'entente entre les autorités compétentes des cantons concernés.
+Art. 24 Les frais de démarcation des limites cantonales sont répartis d'entente
+entre les autorités compétentes des cantons concernés.
 
 Limites
 communales
 a) révision
 
-Art. 25 La révision de l'abornement des limites communales est exécutée
-par le service ou par l'adjudicataire de la nouvelle mensuration.
-
-1
-
+Art. 25 1La révision de l'abornement des limites communales est exécutée par
+le service ou par l'adjudicataire de la nouvelle mensuration.
 2
 
 En cas de remaniement parcellaire, la démarcation et la révision des limites
 communales font partie de l'entreprise d'améliorations foncières.
 b) modification
-Art. 26
 conventionnelle
 
-1
-
-Les communes peuvent convenir de modifications de limites
+Art. 26 1Les communes peuvent convenir de modifications de limites
 territoriales.
 2
 
@@ -376,8 +327,8 @@ Les plans modificatifs sont soumis à l'approbation du Conseil d'Etat.
 c) modification
 d'office
 
-Art. 27 Lorsqu'une limite communale coïncide avec une limite naturelle et
-que celle-ci s'est déplacée, la limite communale est corrigée d'office en
+Art. 27 Lorsqu'une limite communale coïncide avec une limite naturelle et que
+celle-ci s'est déplacée, la limite communale est corrigée d'office en
 conséquence.
 
 d) contestations
@@ -397,8 +348,8 @@ démarcation des
 immeubles
 a) principes
 
-Art. 30 1L'abornement des immeubles précède la nouvelle mensuration. Il est
-exécuté par le service ou l'adjudicataire des travaux.
+Art. 3015) 1L'abornement des immeubles précède la nouvelle mensuration. Il
+est exécuté par le service ou l'adjudicataire des travaux.
 2
 
 En cas de remaniement parcellaire, la démarcation et la révision des limites
@@ -407,10 +358,10 @@ font partie de l'entreprise d'améliorations foncières.
 
 Le Conseil d'Etat règle les modalités de l'abornement. Il prend les mesures
 nécessaires pour en limiter les frais.
+4
 
-5
-
-215.420
+Toute contestation concernant la délimitation entre le domaine public cantonal
+et le domaine public communal est portée devant le Conseil d'Etat qui statue.
 b) redressement
 de limites
 
@@ -429,19 +380,25 @@ compris les titulaires des domaines publics et ferroviaires.
 
 L'Etat fait l'avance de ces frais.
 
+15)
+
+Teneur selon L du 29 mars 2011 (RSN 751.0; FO 2011 N° 14) avec effet au 1 er juin 2011
+
+5
+
+215.420
 3
 
-Les propriétaires intéressés sont tenus de lui rembourser leur part dans les
-trois mois suivant l'établissement du compte de répartition.
+Les propriétaires intéressés sont tenus de lui rembourser leur part dans les trois
+mois suivant l'établissement du compte de répartition.
 
 Section 3: Rectification de surface et de limite
 Rectification de
 surface
 
-Art. 33 Lorsque l'indication de la surface d'un immeuble figurant sur le plan
-du registre foncier ne correspond pas à la réalité, le service requiert le
-conservateur de procéder à la rectification et d'en informer les propriétaires
-intéressés.
+Art. 33 Lorsque l'indication de la surface d'un immeuble figurant sur le plan du
+registre foncier ne correspond pas à la réalité, le service requiert le conservateur
+de procéder à la rectification et d'en informer les propriétaires intéressés.
 
 Rectification de
 limite
@@ -451,22 +408,21 @@ moyen d'un plan de mutation.
 2
 
 L'inscription de la rectification dans les documents cadastraux ne peut être
-opérée que moyennant le consentement écrit de tous les intéressés ou en
-vertu d'un jugement définitif.
+opérée que moyennant le consentement écrit de tous les intéressés ou en vertu
+d'un jugement définitif.
 3
 
 Lorsque les intéressés, ou certains d'entre eux, refusent de consentir à la
 rectification, le service peut demander au juge de l'ordonner.
 Modification de
-minime
-importance
+Art. 35
+minime importance
 
 1
 
-Art. 35 Le service est compétent pour requérir l'inscription d'un
-redressement ou d'une autre modification de limite de minime importance,
-lorsque tous les propriétaires intéressés le demandent ou y consentent par
-écrit.
+Le service est compétent pour requérir l'inscription d'un redressement
+ou d'une autre modification de limite de minime importance, lorsque tous les
+propriétaires intéressés le demandent ou y consentent par écrit.
 2
 
 Le conservateur du registre foncier avise les créanciers hypothécaires de
@@ -491,18 +447,13 @@ Obligation du levé
 Art. 37 1La nouvelle mensuration et le renouvellement s'appliquent à
 l'ensemble du territoire cantonal.
 2
-
 Les mensurations approuvées provisoirement par la Confédération seront
 remplacées par de nouvelles mensurations selon les dispositions fédérales et
 cantonales.
-
-6
-
-215.420
 3
-
 Les nouvelles mensurations sont ordonnées par le département, qui peut
 prévoir une exécution par étapes.
+
 Avis aux
 propriétaires
 
@@ -520,14 +471,21 @@ Cette mention ne peut être radiée sans le consentement du service.
 
 Mise à l'enquête
 
-Art. 40 1Les plans du registre foncier, l'état descriptif et le registre des
+6
+
+215.420
+Art. 4016) 1Les plans du registre foncier, l'état descriptif et le registre des
 propriétaires de la nouvelle mensuration sont mis à l'enquête publique pendant
 trente jours au bureau du registre foncier.
 2
-
-L'avis de mise à l'enquête est publié dans la Feuille officielle. Il est en outre
-envoyé personnellement aux propriétaires intéressés dont l'adresse est
-connue.
+L'avis de mise à l'enquête est publié dans la Feuille officielle.
+3
+Les propriétaires fonciers dont l'adresse est connue sont en outre informés par
+courrier recommandé de l'ouverture de l'enquête et des voies de recours à leur
+disposition.
+4
+Une copie d'un extrait du plan du registre foncier est remise gratuitement au
+propriétaire foncier qui en fait la demande.
 Réclamations
 
 Art. 41 1Durant le délai d'enquête, les propriétaires intéressés peuvent
@@ -542,13 +500,12 @@ Les réclamations doivent être motivées.
 
 A défaut de réclamation, la nouvelle mensuration est tenue pour acceptée.
 
-Reconnaissance
-et approbation
+Approbation et
+reconnaissance
 
-Art. 42 Lorsque les réclamations sont liquidées sur le plan administratif, le
-département procède à la reconnaissance officielle de la nouvelle
-mensuration, qui entre en vigueur après son approbation par l'autorité
-fédérale.
+Art. 4217) Lorsque les réclamations sont liquidées sur le plan administratif, le
+département procède à l'approbation officielle de la nouvelle mensuration, qui
+entre en vigueur après sa reconnaissance par l'autorité fédérale.
 
 Mise en vigueur
 provisoire
@@ -560,10 +517,10 @@ de l'enquête publique.
 Frais
 a) en général
 
-Art. 447) 1Les frais consécutifs à la nouvelle mensuration, après déduction
-des subventions fédérales, sont à la charge:
-1. des propriétaires intéressés, y compris les titulaires des domaines publics
-et ferroviaires pour:
+Art. 4418) 1Les frais consécutifs à la nouvelle mensuration, après déduction des
+subventions fédérales, sont à la charge:
+1. des propriétaires intéressés, y compris les titulaires des domaines publics et
+ferroviaires pour:
 a) 24% dans les zones de localité (ZCI)
 b) 15% dans les zones agricoles et forestières (ZCII);
 c) 6% dans les zones de montagne (ZCIII).
@@ -572,34 +529,42 @@ a) 8% dans les zones de localité (ZCI);
 b) 5% dans les zones agricoles et forestières (ZCII);
 c) 2% dans les zones de montagne (ZCIII).
 3. de l’Etat:
-7)
+a) 53% dans les zones de localité (ZCI);
+b) 50% les zones agricoles et forestières (ZCII);
+c) 47% dans les zones de montagne (ZCIII).
+4. Le solde est pris en charge par la Confédération selon l'OFMO.
+2
 
-Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+L'Etat fait l'avance de ces frais.
+
+16)
+
+Teneur selon L du 29 mars 2011 (RSN 751.0; FO 2011 N° 14) avec effet au 1er juin 2011
+Teneur selon L du 29 mars 2011 (RSN 751.0; FO 2011 N° 14) avec effet au 1 er juin 2011
+18) Teneur selon L du 6 novembre 2007 (FO 2007 N° 86) et L du 29 mars 2011 (RSN 751.0; FO
+2011 N° 14) avec effet au 1er juin 2011
+17)
 
 7
 
 215.420
-a) 53% dans les zones de localité (ZCI);
-b) 50% les zones agricoles et forestières (ZCII);
-c) 47% dans les zones de montagne (ZCIII).
 3
-
-Les propriétaires intéressés, ainsi que la commune, sont tenus de lui
-rembourser leur part dans les trois mois suivant la reconnaissance définitive
-de la nouvelle mensuration par le département.
-4
 
 La répartition des frais entre les propriétaires intéressés s'effectue selon les
 critères fixés dans le règlement.
+4
+
+Les propriétaires intéressés, ainsi que la commune, sont tenus de lui
+rembourser leur part après la reconnaissance définitive de la nouvelle
+mensuration par la Confédération.
 b) en cas de
 remaniement
 parcellaire
 
-Art. 45 En cas de remaniement parcellaire, les frais sont pris en charge par
+Art. 4519) En cas de remaniement parcellaire, les frais sont pris en charge par
 le syndicat d'amélioration foncière et répartis entre les propriétaires concernés
-conformément aux dispositions de la loi sur les améliorations foncières, du 17
-8)
-décembre 1980 .
+conformément aux dispositions de la la loi sur les améliorations structurelles
+dans l'agriculture (LASA), du 10 novembre 199920).
 
 Renouvellement
 
@@ -618,81 +583,75 @@ Le contenu de la mensuration officielle est régulièrement mis à jour.
 
 2
 
-Les objets indiqués dans le règlement et pour lesquels un système
-d'annonces est organisé sont mis à jour sans retard.
+Les objets indiqués dans le règlement et pour lesquels un système d'annonces
+est organisé sont mis à jour sans retard.
 3
 
 Les autres objets de la mensuration officielle sont mis à jour de manière
 périodique.
+1
+
 Documents de
 mutation
 
-1
+Art. 48
 
-Art. 48 Tout partage ou réunion d'immeubles fait l'objet d'un plan de
-mutation.
+Constructions
+nouvelles et
+modifications
+
+Art. 49 1Les constructions nouvelles et leurs modifications sont immatriculées
+au registre foncier sur la base d'un plan de mutation établi à la demande des
+propriétaires ou d'office.
+2
+Le service requiert directement, aux frais des propriétaires intéressés,
+l'immatriculation des constructions nouvelles et de leurs modifications au
+registre foncier.
+
+Etablissement des
+documents
+
+Art. 5021) 1Le service établit les documents de mutation.
+2
+Il peut confier l'établissement des plans à ingénieur géomètre inscrit au registre
+des géomètres.
+
+Validité
+
+Art. 51 1Les documents de mutation qui ne sont pas déposés au registre
+foncier dans l'année qui suit leur établissement sont périmés.
+2
+Leur validité peut toutefois être prolongée si les circonstances le justifient.
+
+Démarcation des
+nouveaux
+immeubles
+
+Art. 52 1Le dépôt au registre foncier d'un plan de mutation avec fractionnement
+d'un immeuble est précédé par la pose des signes de démarcation.
+
+Tout partage ou réunion d'immeubles fait l'objet d'un plan de mutation.
+
 2
 
 Ce plan est accompagné d'une légende constatant les nouvelles désignations
 cadastrales ou les modifications à apporter aux désignations existantes, ainsi
 que le traitement des servitudes établi par l'inspection du registre foncier.
-Constructions
-nouvelles et
-modifications
 
-1
+19)
 
-Art. 49 Les constructions nouvelles et leurs modifications sont immatriculées
-au registre foncier sur la base d'un plan de mutation établi à la demande des
-propriétaires ou d'office.
-2
-
-Le service requiert directement, aux frais des propriétaires intéressés,
-l'immatriculation des constructions nouvelles et de leurs modifications au
-registre foncier.
-1
-
-Etablissement des
-documents
-
-Art. 50
-
-Validité
-
-Art. 51 Les documents de mutation qui ne sont pas déposés au registre
-foncier dans l'année qui suit leur établissement sont périmés.
-
-Le service établit les documents de mutation.
-
-2
-
-Il peut confier l'établissement des plans à un ingénieur géomètre breveté.
-1
-
-2
-
-Leur validité peut toutefois être prolongée si les circonstances le justifient.
-
-8)
+Teneur selon L du 29 mars 2011 (RSN 751.0; FO 2011 N° 14) avec effet au 1 er juin 2011
+RSN 913.1
+21) Teneur selon L du 29 mars 2011 (RSN 751.0; FO 2011 N° 14) avec effet au 1 er juin 2011
+20)
 
 8
 
-RSN 913.1
-
 215.420
-Démarcation des
-nouveaux
-immeubles
-
-1
-
-Art. 52 Le dépôt au registre foncier d'un plan de mutation avec
-fractionnement d'un immeuble est précédé par la pose des signes de
-démarcation.
 2
 
-Cette pose peut être différée lorsque des travaux d'aménagement sont en
-cours sur les biens-fonds en cause, ou pour d'autres raisons objectives.
+Cette pose peut être différée lorsque des travaux d'aménagement sont en cours
+sur les biens-fonds en cause, ou pour d'autres raisons objectives.
 3
 
 Elle doit toutefois être exécutée dès que les circonstances le permettent.
@@ -700,9 +659,7 @@ Elle doit toutefois être exécutée dès que les circonstances le permettent.
 Mention au
 registre foncier
 
-1
-
-Art. 53 Sur décision du service, les immeubles concernés font l'objet d'une
+Art. 53 1Sur décision du service, les immeubles concernés font l'objet d'une
 mention de matérialisation différée des limites, inscrite au registre foncier.
 2
 
@@ -728,7 +685,7 @@ intéressés.
 Section 6: Diffusion
 Publicité
 
-Art. 55
+Art. 5522)
 
 1
 
@@ -736,7 +693,7 @@ Les éléments de la mensuration officielle sont publics.
 
 2
 
-Ils sont disponibles uniquement auprès du service.
+Le service est seul compétent pour leur diffusion.
 
 Restrictions
 
@@ -750,12 +707,10 @@ répartissent en deux catégories:
 a) les utilisateurs permanents;
 b) les utilisateurs occasionnels.
 2
-
-Les utilisateurs permanents sont les personnes, les institutions et les
-services, publics ou privés, qui utilisent régulièrement certaines données dans
-les domaines de gestion et des buts définis à l'avance.
+Les utilisateurs permanents sont les personnes, les institutions et les services,
+publics ou privés, qui utilisent régulièrement certaines données dans les
+domaines de gestion et des buts définis à l'avance.
 3
-
 Les autres utilisateurs sont les utilisateurs occasionnels.
 
 Conditions
@@ -764,7 +719,6 @@ d'utilisation
 Art. 58 1Le Conseil d'Etat arrête les conditions générales d'utilisation des
 données cadastrales.
 2
-
 Selon les besoins, le service peut en outre subordonner l'utilisation des
 données à d'autres conditions ou obligations particulières.
 
@@ -776,25 +730,26 @@ d'exécution
 Art. 59 1Le Conseil d'Etat arrête les dispositions nécessaires à l'exécution de
 la présente loi.
 2
-
 Il établit le tarif des frais et fixe le montant des émoluments.
+
+Procédure
+
+22)
+
+Teneur selon L du 29 mars 2011 (RSN 751.0; FO 2011 N° 14) avec effet au 1er juin 2011
 
 9
 
 215.420
-Procédure
-
 Art. 60 Sauf disposition contraire de la présente loi ou de son règlement
 d'exécution, la procédure est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19799).
-
+administratives (LPJA), du 27 juin 197923).
 Voies de droit
 
-Art. 6110) 1Les décisions du service peuvent faire l'objet d'un recours au
-département, celles du département au Tribunal cantonal, conformément à la
-loi sur l'organisation du Conseil d'Etat et de l'administration cantonale (LCE),
-11)
-du 22 mars 1983 , et à la LPJA.
+Art. 6124) 1Les décisions du service peuvent faire l'objet d'un recours au
+département, celles du département au Tribunal cantonal, conformément à la loi
+sur l'organisation du Conseil d'Etat et de l'administration cantonale (LCE), du 22
+mars 198325), et à la LPJA.
 2
 
 En matière de contestation de la nouvelle mensuration ou du renouvellement,
@@ -803,12 +758,12 @@ Exécution forcée
 
 Art. 62 Les bordereaux de frais établis en application de la présente loi ont
 force exécutoire au sens de l'article 80, alinéa 2, de la loi fédérale sur la
-poursuite pour dette et de la faillite, du 11 avril 188912).
+poursuite pour dette et de la faillite, du 11 avril 188926).
 
 Réserves
 
-Art. 63 Les compétences de l'autorité judiciaire et du conservateur du
-registre foncier sont au surplus réservées.
+Art. 63 Les compétences de l'autorité judiciaire et du conservateur du registre
+foncier sont au surplus réservées.
 
 CHAPITRE 5
 Dispositions transitoires et finales
@@ -817,63 +772,21 @@ Numérisation
 préalable
 a) définition
 
-1
-
-Art. 64 La numérisation préalable est la transformation d'une mensuration
+Art. 6427) 1La numérisation préalable est la transformation d'une mensuration
 cantonale provisoirement approuvée par la Confédération en une mensuration
 complètement numérique qui ne remplit pas toutes les exigences d'une
 mensuration officielle conforme aux dispositions fédérales.
 2
+Abrogé
+Art. 65 à 6828)
 
-A terme, les zones couvertes par une numérisation préalable devront faire
-l'objet d'une nouvelle mensuration.
-b) exécution
-
-Art. 65 Dans la règle, la numérisation préalable est confiée à un ingénieur
-géomètre breveté.
-
-c) frais
-
-Art. 66 1Les frais de la numérisation préalable sont supportés, après
-déduction des subventions fédérales, par l'Etat.
-2
-
-Les utilisateurs participent aux frais d'investissement lorsqu'ils acquièrent des
-données numérisées.
-Plans d'ensemble
-a) établissement
-
-Art. 67 L'établissement des plans d'ensemble manquants est ordonné et
-adjugé par le département.
-
-b) mise à jour et
-reproduction
-
-Art. 68 Les plans d'ensemble existants seront mis à jour et reproduits par le
-service jusqu'à ce que les données provenant de la mensuration officielle
-nécessaires à leur remplacement soient disponibles.
-
-9)
-
-RSN 152.130
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-11)
-RSN 152.100
-12)
-RS 281.1
-10)
-
-10
-
-215.420
 Dispositions en
 vigueur
 
 Art. 69 Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les
 arrêtés et règlements déjà édictés par le Conseil d'Etat dans le domaine de la
-mensuration cadastrale demeureront en vigueur jusqu'à leur remplacement
-par de nouvelles dispositions.
+mensuration cadastrale demeureront en vigueur jusqu'à leur remplacement par
+de nouvelles dispositions.
 
 Section 2: Dispositions finales
 Référendum
@@ -882,23 +795,35 @@ Art. 70 La présente loi est soumise au référendum facultatif.
 
 Promulgation
 
-Art. 71 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
-l'exécution de la présente loi.
+Art. 71 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution
+de la présente loi.
 2
-
 Il fixe la date de son entrée en vigueur.
 
-Loi promulguée par le Conseil d'Etat, le 1er novembre 1995. L'entrée en
-vigueur est fixée avec effet au 1er janvier 1996.
+23)
 
-Dispositions transitoires de la modification du 6 novembre 200713)
-Pour les mensurations officielles, antérieures à l’entrée en vigueur de la
-réforme de la péréquation financière et de la répartition des tâches entre la
-Confédération et les cantons (RPT), dont les travaux ont été approuvés en
-vertu de l’article 39 du titre final du code civil, dans sa version du 10 décembre
-1907, la répartition des frais se fait conformément à l’ancien droit.
+RSN 152.130
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+25) RSN 152.100
+26) RS 281.1
+27) Teneur selon L du 29 mars 2011 (RSN 751.0; FO 2011 N° 14) avec effet au 1 er juin 2011
+28) Abrogés par L du 29 mars 2011 (RSN 751.0; FO 2011 N° 14) avec effet au 1 er juin 2011
+24)
 
-13)
+10
+
+215.420
+Loi promulguée par le Conseil d'Etat, le 1er novembre 1995. L'entrée en vigueur
+est fixée avec effet au 1er janvier 1996.
+
+Dispositions transitoires de la modification du 6 novembre 200729)
+Pour les mensurations officielles, antérieures à l’entrée en vigueur de la réforme
+de la péréquation financière et de la répartition des tâches entre la
+Confédération et les cantons (RPT), dont les travaux ont été approuvés en vertu
+de l’article 39 du titre final du code civil, dans sa version du 10 décembre 1907,
+la répartition des frais se fait conformément à l’ancien droit.
+
+29)
 
 FO 2007 N° 86
 
@@ -913,9 +838,9 @@ CHAPITRE PREMIER
 Article
 
 Dispositions générales
-But ......................................................................................................
-Mensuration officielle ..........................................................................
-Mensurations cantonales ....................................................................
+But .............................................................................................
+Mensuration officielle .................................................................
+Mensurations cantonales ...........................................................
 
 1
 2
@@ -924,11 +849,11 @@ Mensurations cantonales ........................................................
 CHAPITRE 2
 Organisation
 Section 1: Autorités
-Conseil d'Etat ......................................................................................
-Département .......................................................................................
-Service ................................................................................................
-Géomètre cantonal .............................................................................
-Ingénieurs géomètres brevetés ...........................................................
+Conseil d'Etat .............................................................................
+Département ..............................................................................
+Service .......................................................................................
+Géomètre cantonal ....................................................................
+Ingénieurs géomètres inscrits .....................................................
 
 4
 4a
@@ -937,41 +862,33 @@ Ingénieurs géomètres brevetés ..............................................
 7
 
 Section 2: Accès aux biens-fonds et ouverture en forêt
-Accès aux biens-fonds ........................................................................
-Ouverture en forêt ...............................................................................
+Accès aux biens-fonds ...............................................................
+Ouverture en forêt ......................................................................
 
 8
 9
 
 Section 3: Fonds des mensurations officielles
-But ......................................................................................................
-Financement .......................................................................................
-Gestion ...............................................................................................
+But .............................................................................................
+Financement ..............................................................................
+Gestion ......................................................................................
 
 10
 11
 12
 
 Section 4: Système d'information du territoire
-Principe ...............................................................................................
-Organe ................................................................................................
-Comité de direction .............................................................................
-Commission technique ........................................................................
-Coordination .......................................................................................
+Abrogés ......................................................................................
 
-13
-14
-15
-16
-17
+13 à 17
 
 CHAPITRE 3
 Exécution de la mensuration officielle
 Section 1: Points fixes
-Référence ...........................................................................................
-Implantation ........................................................................................
-Maintenance .......................................................................................
-Déplacement .......................................................................................
+Système et cadre de référence ..................................................
+Implantation ...............................................................................
+Maintenance ..............................................................................
+Déplacement ..............................................................................
 
 18
 19
@@ -979,14 +896,19 @@ Déplacement ...................................................................
 21
 
 Section 2: Abornement
-Définition .............................................................................................
-Limites cantonales ..............................................................................
-a) démarcation ...................................................................................
-b) frais ................................................................................................
-Limites communales ...........................................................................
-a) révision ...........................................................................................
-b) modification conventionnelle ...........................................................
-c) modification d'office ........................................................................
+Définition ....................................................................................
+Limites cantonales .....................................................................
+a) démarcation ..........................................................................
+b) frais .......................................................................................
+Limites communales ..................................................................
+a) révision ..................................................................................
+b) modification conventionnelle ..................................................
+c) modification d'office ...............................................................
+d) contestations entre communes ..............................................
+e) frais .......................................................................................
+Délimitation et démarcation des immeubles ...............................
+a) principes ................................................................................
+
 12
 
 22
@@ -997,27 +919,23 @@ c) modification d'office .......................................................
 25
 26
 27
-
-215.420
-d) contestations entre communes .......................................................
-e) frais ................................................................................................
-Délimitation et démarcation des immeubles ........................................
-a) principes .........................................................................................
-b) redressement de limites .................................................................
-c) frais ................................................................................................
-
 28
 29
 30
 30
+
+215.420
+b) redressement de limites ........................................................
+c) frais .......................................................................................
+
 31
 32
 
 Section 3: Rectification de surface et de limite
-Rectification de surface .......................................................................
-Rectification de limite ..........................................................................
-Modification de minime importance .....................................................
-Frais ....................................................................................................
+Rectification de surface ..............................................................
+Rectification de limite .................................................................
+Modification de minime importance ............................................
+Frais ...........................................................................................
 
 33
 34
@@ -1025,17 +943,17 @@ Frais ..........................................................................
 36
 
 Section 4: Nouvelle mensuration et renouvellement
-Obligation du levé ...............................................................................
-Avis aux propriétaires ..........................................................................
-Mention au registre foncier ..................................................................
-Mise à l'enquête ..................................................................................
-Réclamations ......................................................................................
-Reconnaissance et approbation ..........................................................
-Mise en vigueur provisoire ..................................................................
-Frais ....................................................................................................
-a) en général ......................................................................................
-b) en cas de remaniement parcellaire .................................................
-Renouvellement ..................................................................................
+Obligation du levé ......................................................................
+Avis aux propriétaires ................................................................
+Mention au registre foncier .........................................................
+Mise à l'enquête .........................................................................
+Réclamations .............................................................................
+Approbation et Reconnaissance ................................................
+Mise en vigueur provisoire .........................................................
+Frais ...........................................................................................
+a) en général .............................................................................
+b) en cas de remaniement parcellaire ........................................
+Renouvellement .........................................................................
 
 37
 38
@@ -1050,14 +968,14 @@ Renouvellement .................................................................
 46
 
 Section 5: Mise à jour
-Principes .............................................................................................
-Documents de mutation ......................................................................
-Constructions nouvelles et modifications ............................................
-Etablissement des documents ............................................................
-Validité ................................................................................................
-Démarcation des nouveaux immeubles ..............................................
-Mention au registre foncier ..................................................................
-Frais ....................................................................................................
+Principes ....................................................................................
+Documents de mutation .............................................................
+Constructions nouvelles et modifications ...................................
+Etablissement des documents ...................................................
+Validité .......................................................................................
+Démarcation des nouveaux immeubles .....................................
+Mention au registre foncier .........................................................
+Frais ...........................................................................................
 
 47
 48
@@ -1069,10 +987,10 @@ Frais ..........................................................................
 54
 
 Section 6: Diffusion
-Publicité ..............................................................................................
-Restrictions .........................................................................................
-Utilisateurs ..........................................................................................
-Conditions d'utilisation ........................................................................
+Publicité .....................................................................................
+Restrictions ................................................................................
+Utilisateurs .................................................................................
+Conditions d'utilisation ...............................................................
 
 55
 56
@@ -1081,11 +999,11 @@ Conditions d'utilisation .......................................................
 
 CHAPITRE 4
 Exécution et voies de droit
-Dispositions d'exécution ......................................................................
-Procédure ...........................................................................................
-Voies de droit ......................................................................................
-Exécution forcée .................................................................................
-Réserves .............................................................................................
+Dispositions d'exécution .............................................................
+Procédure ..................................................................................
+Voies de droit .............................................................................
+Exécution forcée ........................................................................
+Réserves ...................................................................................
 
 59
 60
@@ -1096,31 +1014,22 @@ Réserves ......................................................................
 CHAPITRE 5
 Dispositions transitoires et finales
 Section 1: Dispositions transitoires
-Numérisation préalable .......................................................................
+Numérisation préalable ..............................................................
+a) définition ................................................................................
+Abrogés .....................................................................................
+Dispositions en vigueur ..............................................................
 
 64
+64
+65 à 68
+69
+
 13
 
 215.420
-a) définition .........................................................................................
-b) exécution ........................................................................................
-c) frais ................................................................................................
-Plans d'ensemble ................................................................................
-a) établissement .................................................................................
-b) mise à jour et reproduction .............................................................
-Dispositions en vigueur .......................................................................
-
-64
-65
-66
-67
-67
-68
-69
-
 Section 2: Dispositions finales
-Référendum ........................................................................................
-Promulgation .......................................................................................
+Référendum ...............................................................................
+Promulgation ..............................................................................
 
 14
 
