@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GR"
 number: "170.500"
-title: "Verordnung über den Einsatz der Informatik in der Kantonalen Verwaltung Graubünden"
+title: "Verordnung über den Einsatz der Informatik in der Verwaltung Graubünden"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49762/it"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/49777/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9403"
 format: "pdf"
 ---
@@ -12,163 +12,217 @@ format: "pdf"
 170.500
 
 Ordinanza sull'impiego dell'informatica
-nell'Amministrazione cantonale dei Grigioni
-(Ordinanza sull'informatica, Oinf)
-emanata dal Governo il 26 giugno 2001
-ai sensi degli art. 1 e art. 25 n. 4 lett. A, e) del Regolamento organico del
-Governo 1).
+nell'Amministrazione cantonale dei Grigioni (Ordinanza
+sull'informatica, Oinf)
+del 3 maggio 2011 (stato 1 giugno 2011)
 
-I.
+emanata dal Governo il 3 maggio 2011
+visti l'art. 43 della Costituzione cantonale1) e gli art. 1 e 2 della legge sull'organizzazione del Governo e dell'Amministrazione 2)
 
-Disposizioni generali
-
+1. Disposizioni generali
 Art. 1
+Oggetto
 1
-La presente ordinanza regola i principi dell'organizzazione, della gestio- Oggetto
-ne e del coordinamento, nonché i compiti e le competenze della pianificazione e dell'impiego dell'informatica nell'Amministrazione cantonale.
+La presente ordinanza disciplina i principi dell'organizzazione, della direzione, del
+coordinamento e della sicurezza, nonché i compiti e le competenze nella pianificazione e nell'impiego dell'informatica nell'Amministrazione cantonale.
 2
-Dell'informatica ai sensi della presente ordinanza fanno parte tutte le
-tecnologie dell'informazione, segnatamente anche le telecomunicazioni.
+Dell'informatica ai sensi della presente ordinanza fanno parte tutte le tecnologie
+dell'informazione, segnatamente anche le telecomunicazioni.
 Art. 2
+Campo d'applicazione
 1
-La presente ordinanza si applica sostanzialmente a tutti i dipartimenti, Campo
-d'applicazione
-uffici ed esercizi dell'Amministrazione cantonale.
+La presente ordinanza si applica a tutti i Dipartimenti, i servizi ed le aziende
+dell'Amministrazione cantonale.
 2
-Non sottoposti alla presente ordinanza sono i tribunali cantonali e gli
-istituti indipendenti di diritto pubblico del Cantone.
+L'ordinanza non si applica ai Tribunali cantonali e agli istituti indipendenti di diritto pubblico del Cantone, nonché in riferimento a particolari sistemi informatici e sistemi tecnici di controllo e di gestione, segnatamente nel settore stradale cantonale.
 3
-In casi motivati possono essere autorizzate ulteriori eccezioni.
-4
-Non rientrano nella presente ordinanza sistemi informatici speciali, come
-quelli per l'insegnamento nelle scuole cantonali e per il settore stradale
-cantonale nonché speciali sistemi tecnici di controllo e di gestione.
+Sono esclusi anche gli strumenti informatici per l'insegnamento nelle scuole cantonali. A questo proposito, il Governo può decidere condizioni.
 Art. 3
-L'informatica funge da sostegno all'Amministrazione cantonale nel- Scopo
-l'adempimento dei suoi compiti. Essa mira ad un'amministrazione razio- dell‘informatica
-nale, economica e moderna e garantisce un scambio di informazioni moderno.
+Scopo dell'informatica
+1
+L'informatica permette un'attività amministrativa orientata agli utenti, razionale,
+economica, moderna e sicura.
+1)
+2)
 
-1) CSC 170.320
+CSC 110.100
+CSC 170.300
 
-1.7.2007
+* Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 170.500
+2
 
-O sull'impiego dell'informatica nell'Amministrazione cantonale
-
-II.
-Linee direttive
-
-Commissione
-informatica
-1. Competenza
-
-2. Composizione
-
-Fornitori di
-prestazioni
-informatiche
-
-Organizzazione
-
+Si mira alla standardizzazione e alla centralizzazione dell'informatica per permette re un'attuazione economica e moderna di progetti interdisciplinari nei settori
+dell'informatica e dell'e-government.
 Art. 4
-Il Governo emana le linee direttive e determina i principi per l‘informatica.
+Strategia e direttive
+1
+Il Governo decide la strategia informatica e le direttive informatiche di importanza
+strategica.
+2
+Le rimanenti direttive vengono emanate dall'Ufficio d'informatica.
+
+2. Organizzazione
 Art. 5
+
+Commissione informatica
+1. Competenza
 1
-La Commissione informatica tratta tutti gli affari in materia di informatica di importanza interdipartimentale o che riguardano gli interessi globali del Cantone.
+La Commissione informatica tratta tutte le questioni informatiche di importanza
+strategica o importanti per diversi servizi e che riguardano gli interessi globali del
+Cantone. Essa coordina l'impiego delle risorse informatiche cantonali, valuta proposte di progetto e fornisce raccomandazioni per la realizzazione.
 2
-La Commissione informatica persegue lo sviluppo nel settore informatico e può elaborare proposte in merito.
+La Commissione informatica segue lo sviluppo nel settore informatico. Essa presenta tempestivamente proposte al Dipartimento delle finanze e dei comuni.
 Art. 6
-1 1)
-La Commissione informatica è presieduta dalla direttrice o dal
-direttore del Dipartimento delle finanze e dei comuni. Entrano a far parte
-come ulteriori membri un rappresentante di ogni altro dipartimento e un
-rappresentante della Cancelleria dello Stato nonché il capo dell'Ufficio
-d'informatica.
-2
-I dipartimenti e la Cancelleria dello Stato designano autonomamente i
-loro membri.
-3
-Un rappresentante del Controllo delle finanze e un rappresentante dei
-tribunali cantonali partecipano alle sedute senza avere diritto di voto. La
-Commissione informatica può chiamare a partecipare altre persone con
-funzione consultiva.
-Art. 7
+2. Composizione
 1
-L'Ufficio d'informatica fornisce prestazioni informatiche per le unità
-amministrative cantonali.
+La Commissione informatica è presieduta dal segretario di concetto del Dipartimento delle finanze e dei comuni. Entrano a far parte quali ulteriori membri un rappresentante di ogni altro Dipartimento e un rappresentante della Cancelleria dello
+Stato, nonché il capo dell'Ufficio d'informatica.
 2
-Il Governo può designare ulteriori fornitori di prestazioni informatiche
-interni all'Amministrazione.
+I Dipartimenti e la Cancelleria dello Stato designano autonomamente il loro membro.
 3
-Nell'ambito della salvaguardia degli interessi globali del Cantone le prestazioni possono essere offerte in particolare anche ai tribunali cantonali,
-ai comuni e a servizi vicini all'Amministrazione nonché a terzi.
-
-1) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4281; entrato in vigore il
-
-1° gen. 2007
+Un rappresentante ciascuno del Controllo delle finanze e dei Tribunali cantonali,
+nonché il capo della gestione dell'informatica partecipano alle sedute senza avere diritto di voto. La Commissione informatica può ricorrere ad altre persone con funzione consultiva.
+Art. 7
+Gestione dell'informatica
+1
+La gestione dell'informatica è una sezione dell'Ufficio d'informatica. Essa:
+a)
+prepara gli affari della Commissione informatica, svolge i relativi lavori di segretariato e si occupa degli incarichi e dei progetti attribuiti;
+b)
+si assume la pianificazione informatica strategica e il controllo di progetti informatici interdisciplinari;
+c)
+coordina la modellizzazione e la standardizzazione delle applicazioni informatiche e dell'infrastruttura di base. Inoltre, offre aiuto nell'attuazione;
 
 2
 
-1.7.2007
+170.500
+d)
 
-O sull'impiego dell'informatica nell'Amministrazione cantonale
+con l'addetto e-government tiene un portfolio comune di applicazioni informatiche e di progetti a destinazione della Commissione informatica;
+e)
+verifica se le strategie informatiche dei servizi corrispondono alla strategia informatica cantonale e le sottopone alla Commissione informatica.
+2
+Il ruolo di responsabile della sicurezza informatica viene assunto dalla gestione
+dell'informatica.
+Art. 8
+Addetto e-government
+1
+La funzione di addetto e-government è integrata nella Cancelleria dello Stato.
+2
+L'addetto e-government provvede all'ulteriore sviluppo e all'attuazione coordinata
+della strategia di e-government.
+Art. 9
+Gestori di sistemi informatici
+1
+I gestori cantonali di sistemi informatici forniscono servizi nei settori implementa zione, gestione e supporto per le unità amministrative cantonali.
+2
+L'Ufficio d'informatica è il gestore di sistemi informatici centrale del Cantone.
+3
+Il Centro di competenze SIG del Cantone gestisce l'infrastruttura del sistema
+d'informazione geografica dei Grigioni ed è competente per la conservazione e la vi sualizzazione di informazioni spaziali (geodati). Il Centro di competenze SIG è una
+sezione dell'Ufficio per l'agricoltura e la geoinformazione.
+4
+Nell'ambito della salvaguardia degli interessi globali del Cantone, le prestazioni
+possono essere offerte in particolare anche ai Tribunali cantonali, ai comuni e agli
+uffici vicini all'Amministrazione, nonché a terzi, a prezzi che coprano almeno le spe se.
+Art. 10
+Unità amministrative
+1
+Ogni unità amministrativa dispone di una propria competenza informatica minima,
+in particolare nel settore delle applicazioni specifiche.
+2
+L'Amministrazione cantonale dispone di un limitato numero di unità amministrati ve con elevate competenze informatiche che forniscono determinate prestazioni per
+se stesse o per altri servizi. Un ampliamento di queste attività è ammesso soltanto
+con il consenso del Governo.
+3
+Se nelle unità amministrative ai sensi del capoverso 2 si delineano cambiamenti
+importanti nelle condizioni quadro, nei compiti o nel team di informatici, la Com missione informatica deve verificare un'integrazione della gestione informatica
+nell'Ufficio d'informatica.
+4
+I servizi devono motivare e sottoporre alla Commissione informatica nuovi acquisti
+e acquisti complementari più importanti di componenti infrastrutturali e applicazioni, qualora questi vadano gestiti dal team di informatici del servizio.
+
+3
+
+170.500
+3. Utilizzo di prestazioni informatiche e acquisto centrale
+Art. 11
+Utilizzo di prestazioni informatiche
+1
+In linea di principio è possibile utilizzare prestazioni informatiche fornite da offerenti interni o esterni all'Amministrazione. Determinanti per la selezione sono anzi tutto l'economicità globale, la sicurezza e la protezione dei dati.
+2
+Il Governo disciplina quali prestazioni devono offrire i gestori di sistemi informatici e per quali prestazioni vanno utilizzate le loro soluzioni.
+Art. 12
+Acquisto centrale
+1
+L'Ufficio d'informatica è l'autorità d'acquisto centrale ed esclusiva per strumenti e
+prestazioni informatici. Le eccezioni sono disciplinate dall'Ufficio d'informatica.
+
+4. Sicurezza informatica e protezione dei dati
+Art. 13
+Protezione
+1
+Strumenti informatici e dati per la cui confidenzialità, disponibilità, integrità e
+comprovabilità è responsabile il Cantone devono essere protetti dalla perdita e
+dall'abuso.
+2
+La verifica delle misure di protezione è un compito permanente delle unità ammi nistrative competenti e dei gestori di sistemi informatici.
+3
+Per il controllo del rispetto delle direttive sulla sicurezza informatica nell'Ammini strazione cantonale è competente l'incaricato della sicurezza informatica della ge stione dell'informatica.
+
+5. Disposizione finale
+Art. 14
+Abrogazione del diritto previgente, entrata in vigore
+1
+La presente ordinanza entra in vigore il 1° giugno 2011 e sostituisce l'ordinanza del
+1° luglio 20011).
+
+1)
+
+4
+
+AGS 2001; 2227
 
 170.500
 
-Art. 8
-1
-Ogni unità amministrativa dispone di una minima competenza informati- Competenza
-informatica delle
-ca propria.
-unità
-2 1)
-L'Amministrazione cantonale dispone di un limitato numero di unità amministrative
-amministrative con elevata competenza informatica che sono in grado di
-fornire autonomamente prestazioni definite. Il Dipartimento preposto determina queste unità amministrative d'intesa con il Dipartimento delle finanze e dei comuni e ne stabilisce i compiti.
-
-III.
-
-Utilizzo di prestazioni informatiche
-
-Art. 9
-1
-In linea di principio è possibile fare uso di prestazioni informatiche for- Utilizzo di
-nite da offerenti interni o esterni. Determinante per la selezione sono anzi- prestazioni
-informatiche
-tutto l'economicità globale, la sicurezza e la protezione dei dati.
-2
-Il Governo stabilisce quali prestazioni devono offrire i fornitori interni di
-prestazioni informatiche e per quali prestazioni di deve fare uso delle
-offerte dei prestatori interni di servizi informatici.
-
-IV.
-
-Sicurezza informatica e protezione dei dati
-
-Art. 10
-1
-Mezzi informatici e dati per la cui confidenzialità, disponibilità, integrità Protezione
-e comprovabilità è responsabile il Cantone, devono essere protetti dalla
-perdita e dall'abuso.
-2
-La verifica delle misure di protezione è un compito permanente delle
-unità amministrative competenti.
-
-V.
-
-Disposizione finale
-
-Art. 11
-La presente ordinanza entra in vigore il 1° luglio 2001.
+Tabella modifiche - Secondo decisione
+Decisione
+03.05.2011
 
 Entrata in vigore
+01.06.2011
 
-1) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4281; entrato in vigore il
+Elemento
+atto normativo
 
-1° gen. 2007
-1.7.2007
+Cambiamento
+prima versione
 
-3
+Rimando AGS
+-
+
+5
+
+170.500
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+
+6
+
+Decisione
+03.05.2011
+
+Entrata in vigore
+01.06.2011
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
