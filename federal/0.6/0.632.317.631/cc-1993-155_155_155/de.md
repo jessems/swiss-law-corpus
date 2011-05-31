@@ -4,8 +4,8 @@ sr: "0.632.317.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/155_155_155"
 title: "Abkommen vom 10. Dezember 1991 zwischen den EFTA-Ländern und der Türkei (mit Verständigungsprotokoll, Prot. und Anhängen)"
 lang: "de"
-version: "2010-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/155_155_155/20101130/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-155_155_155-20101130-de-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/155_155_155/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-155_155_155-20110601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 19. März 1992 2
 Schweizerische Ratifikationsurkunde hinterlegt am 2. April 1992
 In Kraft getreten für die Schweiz mit Wirkung ab 1. April 1992
 
-(Stand am 30. November 2010)
+(Stand am 1. Juni 2011)
 
 Präambel
 Die Republik Österreich, die Republik Finnland, die Republik Island,
@@ -797,51 +797,50 @@ und die namentlich in ihren Beziehungen mit der Europäischen Wirtschaftsgemeins
 Zollbehandlung EFTA
 
 Inhaltsverzeichnis
-Zielsetzung ..................................................................................... Art. 1
-Geltungsbereich ............................................................................. Art. 2
+Zielsetzung............................................................................................ Art. 1
+Geltungsbereich .................................................................................... Art. 2
 Ursprungsregeln und Zusammenarbeit auf dem Gebiet der
-Zollverwaltung ............................................................................... Art. 3
-Einfuhrzölle und Abgaben gleicher Wirkung ................................ Art. 4
-Fiskalzölle ...................................................................................... Art. 5
-Ausfuhrzölle und Abgaben gleicher Wirkung ............................... Art. 6
+Zollverwaltung ...................................................................................... Art. 3
+Einfuhrzölle und Abgaben gleicher Wirkung ....................................... Art. 4
+Fiskalzölle ............................................................................................. Art. 5
+Ausfuhrzölle und Abgaben gleicher Wirkung ...................................... Art. 6
 Mengenmässige Beschränkungen und Massnahmen
-gleicher Wirkung ........................................................................... Art. 7
-Nichtwirtschaftliche Gründe für Beschränkungen ........................ Art. 8
-Staatsmonopole .............................................................................. Art. 9
-Technische Regelungen ............................................................... Art. 10
-Handel mit landwirtschaftlichen Erzeugnissen ........................... Art. 11
-Interne Steuern ............................................................................. Art. 12
-Zahlungen .................................................................................... Art. 13
-Öffentliches Beschaffungswesen ................................................. Art. 14
-Schutz des geistigen Eigentums................................................... Art. 15
-Erfüllung von Verpflichtungen .................................................... Art. 16
-Wettbewerbsregeln betreffend Unternehmen .............................. Art. 17
-Staatliche Beihilfen ...................................................................... Art. 18
-Dumping ...................................................................................... Art. 19
+gleicher Wirkung .................................................................................. Art. 7
+Nichtwirtschaftliche Gründe für Beschränkungen ............................... Art. 8
+Staatsmonopole ..................................................................................... Art. 9
+Technische Regelungen ...................................................................... Art. 10
+Handel mit landwirtschaftlichen Erzeugnissen................................... Art. 11
+Interne Steuern .................................................................................... Art. 12
+Zahlungen ........................................................................................... Art. 13
+Öffentliches Beschaffungswesen ........................................................ Art. 14
+Schutz des geistigen Eigentums.......................................................... Art. 15
+Erfüllung von Verpflichtungen ........................................................... Art. 16
+Wettbewerbsregeln betreffend Unternehmen ..................................... Art. 17
+Staatliche Beihilfen ............................................................................. Art. 18
+Dumping ............................................................................................. Art. 19
 Dringlichkeitsmassnahmen für Einfuhren bestimmter
-Erzeugnisse .................................................................................. Art. 20
-Wiederausfuhr und ernster Versorgungsengpass......................... Art. 21
-Zahlungsbilanzschwierigkeiten ................................................... Art. 22
-Verfahren für die Anwendung von Schutzmassnahmen ............. Art. 23
-Ausnahmen aus Gründen der Sicherheit...................................... Art. 24
-Einsetzung des Gemischten Ausschusses .................................... Art. 25
-Verfahren des Gemischten Ausschusses ..................................... Art. 26
-Evolutivklausel ............................................................................ Art. 27
-Änderungen.................................................................................. Art. 28
-Protokolle und Anhänge .............................................................. Art. 29
-Handelsbeziehungen aufgrund anderer Vereinbarungen ............. Art. 30
-Räumlicher Anwendungsbereich ................................................. Art. 31
-Beitritt .......................................................................................... Art. 32
-Rücktritt und Beendigung ............................................................ Art. 33
+Erzeugnisse ......................................................................................... Art. 20
+Wiederausfuhr und ernster Versorgungsengpass ................................ Art. 21
+Zahlungsbilanzschwierigkeiten .......................................................... Art. 22
+Verfahren für die Anwendung von Schutzmassnahmen..................... Art. 23
+Ausnahmen aus Gründen der Sicherheit ............................................. Art. 24
+Einsetzung des Gemischten Ausschusses ........................................... Art. 25
+Verfahren des Gemischten Ausschusses............................................. Art. 26
+Evolutivklausel ................................................................................... Art. 27
+Änderungen......................................................................................... Art. 28
+Protokolle und Anhänge ..................................................................... Art. 29
+Handelsbeziehungen aufgrund anderer Vereinbarungen .................... Art. 30
+Räumlicher Anwendungsbereich ........................................................ Art. 31
+Beitritt ................................................................................................. Art. 32
+Rücktritt und Beendigung ................................................................... Art. 33
+Inkrafttreten ........................................................................................ Art. 34
+Depositar ............................................................................................. Art. 35
 
 18
 
 Abk. zwischen den EFTA-Ländern und der Türkei
 
 0.632.317.631
-
-Inkrafttreten ..................................................................................Art. 34
-Depositar.......................................................................................Art. 35
 
 Verständigungsprotokoll
 
@@ -900,9 +899,8 @@ Referred to in Paragraph 2 of Article 18 – Criteria for assessments in the app
 20
 
 Diese Dokumente und ihre Änderungen (teilweise publiziert in AS 1993 155, 2004 5169)
-werden (mit Ausnahme des Verständigungsprotokolls) weder in der AS noch der SR veröffentlicht (siehe AS 2010 5433). Sie sind nur in englischer Originalsprache verfügbar
-und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse:
-http://www.efta.int/legal-texts/free-trade-relations/turkey/
+werden (mit Ausnahme des Verständigungsprotokolls) weder in der AS noch der SR veröffentlicht (siehe AS 2010 5433, 2011 2233 2235). Sie sind nur in englischer Originalsprache verfügbar und auf folgender Internetseite der EFTA zu finden:
+http://www.efta.int/free-trade/free-trade-agreements/turkey/
 
 Abk. zwischen den EFTA-Ländern und der Türkei
 
