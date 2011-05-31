@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502"
 title: "Ordonnance du 2 novembre 1994 sur l'aménagement des cours d'eau (OACE)"
 short: "OACE"
 lang: "fr"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502/20110301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2502_2502_2502-20110301-fr-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2502_2502_2502-20110601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aménagement des cours d’eau
 721.100.1
 
 (OACE)
-du 2 novembre 1994 (Etat le 1er mars 2011)
+du 2 novembre 1994 (Etat le 1er juin 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 11 de la loi fédérale du 21 juin 19911 sur l’aménagement des cours d’eau
@@ -30,7 +30,7 @@ Prestations financières de la Confédération
 Disposition générale2
 
 Art. 13
-Des indemnités et des aides financières sont allouées lorsque:
+Des indemnités4 sont allouées lorsque:
 a.
 
 le canton participe aux mesures dans une proportion adéquate;
@@ -67,6 +67,9 @@ depuis le 1er janv. 2008 (RO 2007 5823).
 Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5823).
+4
+Nouvelle expression selon le ch. 1 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
+1er juin 2011 (RO 2011 1955). Il a été tenu de cette modification dans tout le présent texte.
 
 1
 
@@ -74,11 +77,11 @@ depuis le 1er janv. 2008 (RO 2007 5823).
 
 Travaux publics
 
-Section 24
+Section 25
 
 Mesures
 
-Art. 25
+Art. 26
 
 Indemnités pour des mesures d’aménagement des cours d’eau
 
@@ -141,9 +144,9 @@ des mesures.
 
 a.
 
-4
-
 5
+
+6
 
 2
 
@@ -166,50 +169,15 @@ des mesures visant à protéger des bâtiments et des installations touristiques
 telles que téléphériques, remontées mécaniques, pistes de ski ou sentiers
 pédestres qui se trouvent en dehors des zones habitées.
 
-Art. 3
-
-Aides financières destinées à la revitalisation des eaux
-
-1 Le montant des aides financières destinées à la revitalisation des eaux est fonction:
-
-a.
-
-de la longueur du cours d’eau revitalisé;
-
-b.
-
-de la longueur des remises à ciel ouvert;
-
-c.
-
-de la longueur du cours d’eau dans lequel la trame des habitats naturels est
-rétablie
-
-d.
-
-de l’importance des mesures pour la diversité biologique.
-
-2 Les aides financières pour les mesures n’engendrant pas de frais particuliers sont
-
-allouées sous forme globale. Le montant des aides financières est négocié entre
-l’office et le canton concerné.
-3 Les aides financières en faveur de projets onéreux dont les coûts dépassent un
-
-million de francs sont allouées au cas par cas. La contribution au financement des
-mesures est comprise entre de 35 % à 45 % des coûts imputables.
-4 Les mesures visant à rétablir la dynamique naturelle des eaux, la trame d’habitats
-
-naturels dignes de protection et les activités récréatives ont la priorité.
+Art. 37
 
 Section 3
-Procédure pour l’octroi d’indemnités ou d’aides financières globales6
-Art. 47
+Procédure pour l’octroi d’indemnités globales8
+Art. 49
 
 Demande
 
-1 Le canton présente la demande d’indemnités ou d’aides financières globales à
-
-l’office.
+1 Le canton présente la demande d’indemnités globales à l’office.
 2 La demande contient les informations relatives:
 
 a.
@@ -228,27 +196,9 @@ c.
 3 Pour les mesures dont les effets dépassent les frontières cantonales, le canton
 
 assure la coordination des demandes avec les autres cantons concernés.
-
-6
-
-7
-
-Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-
-3
-
-721.100.1
-
-Travaux publics
+Art. 510
 
 Convention-programme
-
-Art. 58
 
 1 L’office conclut la convention-programme avec l’autorité cantonale compétente.
 2 La convention-programme a notamment pour objets:
@@ -270,21 +220,47 @@ d.
 le controlling.
 
 3 La durée de la convention-programme est de quatre ans au plus.
+
+7
+8
+
+9
+
+10
+
+Abrogé par le ch. 1 de l’annexe à l’O du 4 mai 2011, avec effet au 1er juin 2011
+(RO 2011 1955).
+Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+
+3
+
+721.100.1
+
+Travaux publics
+
 4 L’office édicte des directives sur la procédure à suivre dans le cadre des conven-
 
 tions-programmes et sur les informations et documents relatifs aux objets de cellesci.
-Art. 69
+Art. 611
 
 Versement
 
-Les indemnités et aides financières globales sont versées par paiements échelonnés.
-Art. 710
+Les indemnités globales sont versées par paiements échelonnés.
+Art. 712
 
 Compte rendu et contrôle
 
-1 Le canton rend compte chaque année à l’office de l’utilisation des indemnités et
+1 Le canton rend compte chaque année à l’office de l’utilisation des indemnités
 
-aides financières globales.
+globales.
 2 L’office contrôle par sondages:
 
 a.
@@ -295,24 +271,13 @@ b.
 
 l’utilisation des subventions versées.
 
-Art. 811
+Art. 813
 
 Exécution imparfaite et désaffectation
 
 1 L’office retient tout ou partie des paiements échelonnés, pendant la durée du pro-
 
 gramme, si le canton:
-
-8
-
-9
-
-10
-
-11
-
-4
-
 a
 
 ne s’acquitte pas de son devoir de compte rendu (art. 7, al. 1);
@@ -321,36 +286,45 @@ b.
 
 entrave considérablement et par sa propre faute l’exécution de sa prestation.
 
-Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-
-Aménagement des cours d'eau - OACE
-
-721.100.1
-
 2 Si, après la durée du programme, il s’avère que la prestation a été fournie de
 
 manière imparfaite, l’office en exige l’exécution correcte par le canton; il lui fixe un
 délai raisonnable à cet effet.
-3 Si des installations ou des constructions qui ont bénéficié d’indemnités ou d’aides
+3 Si des installations ou des constructions qui ont bénéficié d’indemnités sont affec-
 
-financières sont affectées à un autre but, l’office peut exiger du canton qu’il renonce
-à cette désaffectation ou l’annule, dans un délai raisonnable.
+tées à un autre but, l’office peut exiger du canton qu’il renonce à cette désaffectation
+ou l’annule, dans un délai raisonnable.
 4 Si le canton n’exécute pas correctement la prestation malgré l’injonction de l’office
 
 ou s’il ne renonce pas à la désaffectation ou ne l’annule pas, la restitution est régie
-par les art. 28 et 29 de la loi du 5 octobre 1990 sur les subventions (LSu)12.
-Art. 8a13
+par les art. 28 et 29 de la loi du 5 octobre 1990 sur les subventions (LSu)14.
+
+11
+
+12
+
+13
+
+14
+
+4
+
+Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+RS 616.1
+
+Aménagement des cours d'eau - OACE
+
+Art. 8a15
+
+721.100.1
 
 Montant maximum
 
@@ -358,39 +332,53 @@ Les indemnités qui sont allouées au cas par cas et qui excèdent 3 millions de
 sont décidées par l’office en accord avec l’Administration fédérale des finances.
 
 Section 4
-Procédure pour l’octroi d’indemnités ou d’aides financières
-au cas par cas14
-Art. 915
+Procédure pour l’octroi d’indemnités16
+Art. 917
 
 Demande
 
-1 Le canton présente les demandes d’aides financières ou d’indemnités au cas par cas
-
-à l’office.
+1 Le canton présente les demandes d’indemnités au cas par cas à l’office.
 2 L’office
 
 édicte des directives sur les informations et documents relatifs à la
 
 demande.
-Art. 1016
+Art. 1018
 
 Octroi et versement des subventions
 
-1 L’office fixe le montant des indemnités ou des aides financières par voie de déci-
+1 L’office fixe le montant des indemnités par voie de décision ou conclut à cette fin
 
-sion ou conclut à cette fin un contrat avec le canton.
+un contrat avec le canton.
 2 Il verse les subventions en fonction de l’avancement du projet.
 
-12
-13
+Art. 1119
 
-14
+Exécution imparfaite des mesures et désaffectation
+
+1 Si,
+
+en dépit d’une mise en demeure, le canton bénéficiaire d’une indemnité
+n’exécute pas la mesure ou l’exécute de manière imparfaite, l’indemnité n’est pas
+versée ou est réduite.
+
+2 Si les indemnités ont été versées et que le canton, en dépit d’une mise en demeure,
+
+n’exécute pas la mesure ou l’exécute de manière imparfaite, la restitution est régie
+par l’art. 28 LSu20.
 
 15
 
 16
 
-RS 616.1
+17
+
+18
+
+19
+
+20
+
 Introduit par le ch. I 61 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences
 de décision dans l’administration fédérale (RO 1996 2243). Nouvelle teneur selon le ch. I
 2 de l’O du 2 fév. 2011 (Développement des conventions-programmes dans le domaine de
@@ -404,37 +392,29 @@ depuis le 1er janv. 2008 (RO 2007 5823).
 Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5823).
+Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+RS 616.1
 
 5
 
 721.100.1
-Art. 1117
 
 Travaux publics
 
-Exécution imparfaite des mesures et désaffectation
+3 Si des installations ou des constructions qui ont bénéficié d’indemnités sont affec-
 
-1 Si, en dépit d’une mise en demeure, le canton bénéficiaire d’une indemnité ou
-
-d’une aide financière n’exécute pas la mesure ou l’exécute de manière imparfaite,
-l’indemnité ou l’aide financière n’est pas versée ou est réduite.
-2 Si les indemnités ou aides financières ont été versées et que le canton, en dépit
-
-d’une mise en demeure, n’exécute pas la mesure ou l’exécute de manière imparfaite,
-la restitution est régie par l’art. 28 LSu18.
-3 Si des installations ou des constructions qui ont bénéficié d’indemnités ou d’aides
-
-financières sont affectées à un autre but, l’office fédéral peut exiger du canton qu’il
-renonce à cette désaffectation ou l’annule, dans un délai raisonnable.
+tées à un autre but, l’office fédéral peut exiger du canton qu’il renonce à cette désaffectation ou l’annule, dans un délai raisonnable.
 4 Si le canton ne renonce pas à la désaffectation ou ne l’annule pas, la restitution est
 
 régie par l’art. 29 LSu.
-Art. 1219
+Art. 1221
 
 Compte rendu et contrôle
 
 En matière de compte rendu et de contrôle, l’art. 7 s’applique par analogie.
-Art. 13 à 1520
+Art. 13 à 1522
 
 Chapitre 2
 
@@ -447,19 +427,8 @@ Avis sur les mesures de protection contre les crues
 1 Avant de prendre une décision sur les mesures de construction liées à la protection
 
 contre les crues prévues par l’art. 3, al. 2, de la loi, les cantons soumettent le projet à
-l’office, exception faite des mesures n’engendrant pas de frais particuliers.21
+l’office, exception faite des mesures n’engendrant pas de frais particuliers.23
 2 Les mesures doivent dans tous les cas faire l’objet d’un avis:
-
-17
-
-18
-19
-
-20
-
-21
-
-6
 
 a.
 
@@ -469,24 +438,6 @@ b.
 
 lorsqu’elles ont des effets sur la protection contre les crues dans d’autres
 cantons ou à l’étranger;
-
-Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-RS 616.1
-Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-Abrogés par le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et
-de la répartition des tâches entre la Confédération et les cantons, avec effet au
-1er janv. 2008 (RO 2007 5823).
-Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-
-Aménagement des cours d'eau - OACE
-
-721.100.1
 
 c.
 
@@ -503,7 +454,30 @@ inventaires fédéraux.
 4 Dans son avis, l’office peut également donner des indications sur le principe et le
 
 montant approximatif d’une indemnité éventuelle.
+
+21
+
+22
+
+23
+
+6
+
+Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+Abrogés par le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et
+de la répartition des tâches entre la Confédération et les cantons, avec effet au
+1er janv. 2008 (RO 2007 5823).
+Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+
+Aménagement des cours d'eau - OACE
+
 Art. 17
+
+721.100.1
 
 Documents
 
@@ -544,24 +518,12 @@ Les services fédéraux qui prévoient des mesures influant considérablement su
 l’écoulement des eaux, le transport solide, le régime des eaux et notamment les
 débits de pointe, ou qui participent à leur financement, doivent demander l’avis de
 l’office avant de prendre leur décision.
-Art. 18a22
+Art. 18a24
 
 Interdiction de mesures dangereuses
 
 L’office peut interdire des mesures susceptibles de menacer la protection contre les
 crues ou exiger qu’elles soient abandonnées.
-
-22
-
-Introduit par le ch. 5 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du Département
-fédéral de l’environnement, des transports, de l’énergie et de la communication
-(RO 2000 243).
-
-7
-
-721.100.1
-
-Travaux publics
 
 Chapitre 3
 Section 1
@@ -575,49 +537,56 @@ Encouragement
 
 L’office encourage la formation et le perfectionnement professionnel des personnes
 responsables de la protection contre les crues.
+
+24
+
+Introduit par le ch. 5 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du Département
+fédéral de l’environnement, des transports, de l’énergie et de la communication
+(RO 2000 243).
+
+7
+
+721.100.1
 Art. 20
+
+Travaux publics
 
 Directives
 
 L’office édicte des directives, notamment sur:
-a.
-
-les exigences liées à la protection contre les crues, aux mesures en la matière
-et à la revitalisation des eaux;
-
+a.25 les exigences liées à la protection contre les crues et aux mesures en la matière;
 b.
 
 l’établissement de cadastres et de cartes des dangers;
 
 c.
 
-l’établissement du décompte des indemnités et des aides financières.
+l’établissement du décompte des indemnités.
 
-Art. 20a23
+Art. 20a26
 
 Géoinformation
 
 L’office prescrit les modèles de géodonnées et les modèles de représentation
 minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il
 est désigné comme service spécialisé de la Confédération dans l’annexe 1 de
-l’ordonnance du 21 mai 2008 sur la géoinformation24.
+l’ordonnance du 21 mai 2008 sur la géoinformation27.
 
 Section 2
 
 Exécution par les cantons
 
-Art. 2125
+Art. 2128
 
 Zones dangereuses et espaces pour les cours d’eau
 
 1 Les cantons désignent les zones dangereuses.
-2 Ils déterminent l’espace minimal des cours d’eau nécessaire à la protection contre
+2 ...29
+3 Ils tiennent compte des zones dangereuses et de l’espace à réserver aux eaux
 
-les crues et à la préservation des fonctions écologiques.
-3 Ils tiennent compte des zones dangereuses et des besoins d’espace dans leurs plans
-
-directeurs et dans leurs plans d’affectation ainsi que dans d’autres activités ayant des
-effets sur l’organisation du territoire.
+conformément à l’art. 36a de la loi du 24 janvier 1991 sur la protection des eaux30
+dans leurs plans directeurs et dans leurs plans d’affectation ainsi que dans d’autres
+activités ayant des effets sur l’organisation du territoire.31
 Art. 22
 
 Surveillance
@@ -625,17 +594,28 @@ Surveillance
 Les cantons analysent périodiquement les dangers découlant des eaux et l’efficacité
 des mesures mises en œuvre pour se protéger des crues.
 
-23
-24
 25
+26
+27
+28
+29
+30
+31
 
 8
 
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
+1er juin 2011 (RO 2011 1955).
 Introduit par le ch. 4 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation,
 en vigueur depuis le 1er juillet 2008 (RO 2008 2809).
 RS 510.620
 Nouvelle teneur selon le ch. 2 de l’annexe 5 à l’O du 28 oct. 1998 sur la protection des
 eaux, en vigueur depuis le 1er janv. 1999 (RO 1998 2863).
+Abrogé par le ch. 1 de l’annexe à l’O du 4 mai 2011, avec effet au
+1er juin 2011 (RO 2011 1955).
+RS 814.20
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
+1er juin 2011 (RO 2011 1955).
 
 Aménagement des cours d'eau - OACE
 
@@ -676,7 +656,7 @@ particulier, il lève les profils des cours d’eau.
 
 et en assure l’exploitation. Dans la mesure où cela n’entrave pas son activité, il peut
 effectuer contre rémunération des travaux hydrologiques pour le compte d’autorités,
-de sociétés et de particuliers.26
+de sociétés et de particuliers.32
 3 L’office coordonne les inventaires des ouvrages et des installations qui sont impor-
 
 tants pour la sécurité en cas de crues, établis par les cantons.
@@ -689,7 +669,7 @@ Etudes de base effectuées par les cantons
 
 1 Les cantons:
 
-26
+32
 
 a.
 
@@ -731,7 +711,7 @@ contre les crues et en assurent l’exploitation.
 dération.
 3 Sur demande, ils mettent les données recueillies à la disposition de l’office et les
 
-rendent accessibles au public sous une forme adaptée.27
+rendent accessibles au public sous une forme adaptée.33
 
 Chapitre 5
 
@@ -741,15 +721,15 @@ Art. 28
 
 Abrogation du droit en vigueur
 
-Le règlement d’exécution du 8 mars 187928 pour la loi fédérale du 22 juin 1877 concernant la police des eaux dans les régions élevées est abrogé.
+Le règlement d’exécution du 8 mars 187934 pour la loi fédérale du 22 juin 1877 concernant la police des eaux dans les régions élevées est abrogé.
 Art. 29
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er décembre 1994.
 
-27
-28
+33
+34
 
 10
 
