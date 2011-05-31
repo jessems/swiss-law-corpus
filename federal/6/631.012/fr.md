@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110501-fr-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er mai 2011)
+du 4 avril 2007 (Etat le 1er juin 2011)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -779,8 +779,8 @@ de la DGD du 30 août 2010 (RO 2010 3979), du 28 sept. 2010 (RO 2010 4479), de l
 DFF du 14 oct. 2010 (RO 2010 4607), des O de la DGD du 28 oct. 2010 (RO 2010 5015),
 du 26 nov. 2010 (RO 2010 5831), de l’O du DFF du 13 déc. 2010 (RO 2010 6389), des O
 de la DGD du 29 déc. 2010 (RO 2011 111), du 31 janv. 2011 (RO 2011 489),
-du 24 fév. 2011 (RO 2011 837), du 29 mars 2011 (RO 2011 1243) et du 28 avril 2011,
-en vigueur depuis le 1er mai 2011 (RO 2011 1749).
+du 24 fév. 2011 (RO 2011 837), du 29 mars 2011 (RO 2011 1243), du 28 avril 2011,
+(RO 2011 1749) et du 27 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 2353).
 RS 632.10 annexe
 
 11
@@ -1296,7 +1296,7 @@ exempt
 2.—
 1.85
 —.50
-exempt
+1.50
 
 —.60
 
@@ -1306,7 +1306,7 @@ exempt
 
 4.—
 
-2.—
+3.—
 
 1.50
 
@@ -1545,7 +1545,7 @@ pour l’affouragement
 4.50
 
 10.—
-8.40
+9.60
 
 10.—
 
