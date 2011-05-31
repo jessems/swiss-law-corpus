@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire, et sur les bougies, les allumettes, les briquets et les articles de farces et attrapes (Ordonnance sur les objets destinés à entrer en contact avec le corps humain, OCCH)"
 lang: "fr"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20101101-fr-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20110601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ la peau ou le système pileux et capillaire, et sur les bougies,
 les allumettes, les briquets et les articles de farces et attrapes
 (Ordonnance sur les objets destinés à entrer en contact
 avec le corps humain)1
-du 23 novembre 2005 (Etat le 1er novembre 2010)
+du 23 novembre 2005 (Etat le 1er juin 2011)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 31, al. 5, 38 à 40, 41, al. 2, 42, al. 2 et 3, 43, al. 3, et 80, al. 9,
@@ -77,18 +77,17 @@ Objets contenant du nickel5
 
 d’oreilles, montures de lunettes, colliers, bracelets, chaînes, bagues, boîtiers de
 montres, bracelets de montres et leurs fermoirs, rivets et boutons-pression, fermetures à glissière, agrafes et garnitures métalliques pour habits, ainsi que boucles de
-ceinture, ne peuvent céder plus de 0,5 μg de nickel par cm2 et par semaine.
+ceinture, ne peuvent céder plus de 0,5 g de nickel par cm2 et par semaine.
 2 Si les objets visés à l’al. 1 sont munis d’un revêtement, ce dernier doit être de
 
 qualité telle que la valeur limite ne soit pas dépassée en cas d’utilisation normale
 pendant une période de deux ans. Cette exigence est contrôlée conformément à la
 norme technique fixée à l’annexe 1.6
-
 3 Les assemblages de tiges introduites, à titre temporaire ou non, dans les oreilles
-percées ou dans d’autres parties percées du corps humain ne doivent pas céder plus
-de 0,2 μg de nickel par cm2 et par semaine. Il en va de même pour les dispositifs de
-fermeture (poussettes). 7
 
+percées ou dans d’autres parties percées du corps humain ne doivent pas céder plus
+de 0,2 g de nickel par cm2 et par semaine. Il en va de même pour les dispositifs de
+fermeture (poussettes). 7
 Art. 2a8
 
 Objets contenant du cadmium
@@ -107,11 +106,11 @@ cadmium supérieure:
 
 a.
 
-à 100 μg, lorsqu’ils sont destinés à des adultes;
+à 100 g, lorsqu’ils sont destinés à des adultes;
 
 b.
 
-à 25 μg, lorsqu’ils sont destinés à des enfants.
+à 25 g, lorsqu’ils sont destinés à des enfants.
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4763).
@@ -140,7 +139,6 @@ Définitions
 1 Le piercing désigne le fait de percer une partie du corps, par exemple le lobe de
 
 l’oreille, pour y introduire un objet à fonction esthétique (bijou piercing).
-
 2 Le tatouage désigne le fait de graver la peau en pratiquant des microinjections de
 
 pigments dans le derme, à l’aide d’aiguilles et d’appareils spécialement développés à
@@ -225,7 +223,6 @@ des couleurs de maquillage permanent et des tiges de piercing13
 
 fabriquées et conditionnées de manière à ce que leur stérilité soit garantie jusqu’à la
 première utilisation. Une fois l’emballage ouvert, il faut prendre toutes les précautions nécessaires pour éviter toute contamination microbienne.14
-
 2 Les tiges de piercing doivent être stériles au moment de leur premier emploi.
 
 Art. 715
@@ -239,8 +236,9 @@ Art. 8
 
 Etiquetage des couleurs de tatouage, des couleurs de maquillage permanent et des bijoux piercing
 
-1 Les récipients contenant des couleurs de tatouage ou de maquillage permanent doivent porter au moins les indications suivantes:
+1 Les récipients contenant des couleurs de tatouage ou de maquillage permanent doi-
 
+vent porter au moins les indications suivantes:
 a.
 
 le nom et l’adresse de la personne ou de l’entreprise qui fabrique, importe,
@@ -424,7 +422,6 @@ Champ d’application et définition18
 1 Les dispositions de la présente section s’appliquent aux objets usuels destinés aux
 
 nourrissons et aux enfants en bas âge jusqu’à 36 mois.
-
 2 Les «articles de puériculture» au sens de la présente section sont des produits
 
 destinés à favoriser le sommeil, la détente, l’hygiène ou l’alimentation du nourrisson.19
@@ -532,7 +529,6 @@ Exigences
 1 Les produits textiles sont conçus de manière à ne pas présenter de risque accru du
 
 point de vue de l’inflammabilité et de la combustibilité.
-
 2 Les articles vestimentaires et les fils de confection sont conçus de manière à rendre
 
 impossible toute propagation rapide d’une flamme à la surface d’un matériau sans
@@ -561,9 +557,10 @@ Objets destinés à entrer en contact avec le corps humain
 
 817.023.41
 
-3 L’OFSP peut, à l’annexe 8a de la présente ordonnance, désigner les normes techniques propres à satisfaire aux exigence fixées aux al. 1 et 2. Dans la mesure du
-possible, il désigne des normes harmonisées au niveau international.
+3 L’OFSP peut, à l’annexe 8a de la présente ordonnance, désigner les normes tech-
 
+niques propres à satisfaire aux exigence fixées aux al. 1 et 2. Dans la mesure du
+possible, il désigne des normes harmonisées au niveau international.
 Art. 1934
 Art. 20
 
@@ -666,9 +663,11 @@ Section 742
 Cordons et cordons coulissants sur des vêtements d’enfants
 Art. 22a
 1 Les cordons et les cordons coulissants sur des vêtements destinés à des enfants
+
 jusqu’à l’âge de 14 ans doivent être conçus de telle sorte que le risque d’accrochage,
 d’étranglement ou de blessure soit le plus faible possible.
 2 Les cordons et les cordons coulissants visés à l’al. 1 sont présumés conformes aux
+
 exigences de sécurité lorsqu’ils satisfont aux normes mentionnées à l’annexe 8a.
 
 Chapitre 3
@@ -689,7 +688,9 @@ Art. 24
 Allumettes
 
 1 Il est interdit de remettre au consommateur des allumettes au phosphore blanc.
-2 Les allumettes ne peuvent être vendues qu’en emballages, paquets ou boîtes portant la raison sociale du fabricant ou sa marque déposée.
+2 Les allumettes ne peuvent être vendues qu’en emballages, paquets ou boîtes por-
+
+tant la raison sociale du fabricant ou sa marque déposée.
 40
 
 41
@@ -721,6 +722,7 @@ Briquets
 à partir d’étincelles provoquées par le frottement sur une pierre à briquet ou en
 utilisant les effets piézoélectriques. Ils servent en règle générale à allumer volontairement des articles pour fumeurs, tels que cigarettes, cigares ou pipes, ou des matériaux, tels que du papier ou des mèches.
 2 Les combustibles tels que l’essence ou du gaz liquide comme le propane ou le
+
 butane peuvent être utilisés.
 3 Les briquets doivent être pourvus d’une sécurité enfants conformément à l’al. 4.
 
@@ -751,8 +753,8 @@ nécessaire pour le faire fonctionner ou en raison de sa conception, de la prote
 de son mécanisme d’allumage, de la complexité ou de la succession des opérations
 nécessaires à son allumage.
 5 Les briquets qui ressemblent à un autre objet attrayant pour un enfant ne peuvent
-
 être fabriqués, importés et remis. Ce sont par exemple:
+
 a.
 
 43
@@ -901,11 +903,10 @@ l’ancien droit jusqu’au 31 décembre 2008.
 
 Dispositions transitoires de la modification du 13 octobre 201049
 1 Les objets non conformes à l’art. 2a dans la modification du 13 octobre 2010 de la
-
 présente ordonnance peuvent être fabriqués, importés et remis au consommateur
 selon l’ancien droit jusqu’au 31 octobre 2011 (un an après l’entrée en vigueur).
-
 2 Les objets non conformes à l’art. 22, al. 1ter, dans la modification du 13 octobre
+
 2010 de la présente ordonnance peuvent être fabriqués, importés et remis au
 consommateur selon l’ancien droit jusqu’au 31 décembre 2011.
 46
@@ -1279,10 +1280,10 @@ SN EN 1273-1:2005
 Articles de puériculture – Trotteurs – Exigences JO C 38 du
 de sécurité et méthodes d’essai
 17.2.2009, p. 12
-Articles de puériculture – Sucettes pour
 JO C 38 du
-nourrissons et jeunes enfants – Partie 1:
+Articles de puériculture – Sucettes pour
 17.2.2009, p. 12
+nourrissons et jeunes enfants – Partie 1:
 Exigences générales de sécurité et informations
 relatives au produit
 JO C 38 du
@@ -1290,29 +1291,29 @@ Articles de puériculture – Sucettes pour
 17.2.2009, p. 12
 nourrissons et jeunes enfants –
 Partie 2: Exigences mécaniques et essais
-Articles de puériculture – Sucettes pour
 JO C 38 du
-nourrissons et jeunes enfants – Partie 3:
+Articles de puériculture – Sucettes pour
 17.2.2009, p. 12
+nourrissons et jeunes enfants – Partie 3:
 Exigences chimiques et essais
 Articles de puériculture – Couffins et
 JO C 38 du
 supports – Exigences de sécurité et méthodes
 17.2.2009, p. 13
 d’essai
+JO C 38 du
 Articles de puériculture – Attache-sucette –
-JO C 38 du
-Exigences de sécurité et méthodes d’essai
 17.2.2009, p. 13
-JO C 38 du
+Exigences de sécurité et méthodes d’essai
 Articles de puériculture – Porte-enfants –
+JO C 38 du
 Exigences de sécurité et méthodes d’essai –
 17.2.2009, p. 13
 Partie 1: Porte-enfants dorsaux avec armature
-Articles de puériculture – Articles pour
 JO C 38 du
-l’alimentation liquide – Partie 1: Exigences
+Articles de puériculture – Articles pour
 17.2.2009, p. 14
+l’alimentation liquide – Partie 1: Exigences
 générales et mécaniques et essais
 
 SN EN 1400-1:2002
@@ -1470,14 +1471,52 @@ Substances
 615-05-4
 101-77-9
 
+10
+
+biphényl-4-ylamine
+4-aminobiphényl
+xenylamine
+benzidine
+4-chlor-o-toluidine
+2-naphtylamine
+o-aminoazotoluène
+4-amino-2’,3-diméthylazobenzène
+4-o-tolylazo-o-toluidine
+5-nitro-o-toluidine
+4-chloraniline
+4-méthoxy-m-phénylènediamine
+4,4’-méthylènedianiline
+4,4’-diaminodiphénylméthane
+3,3’-dichlorobenzidine
+3,3’-dichlorobiphényl4,4’-ylèndiamine
+3,3’-diméthoxybenzidine
+o-dianisidine
+3,3’-diméthylbenzidine
+4,4’-bi-o-toluidine
+4,4’-méthylènedi-o-toluidine
+6-méthoxy-m-toluidine
+p-crésidine
+4,4’-méthylène-bis-(2-chloroaniline)
+2,2’-dichloro-4,4’-méthylènedianiline
+4,4’-oxydianiline
+4,4’-thiodianiline
+o-toluidine
+2-aminotoluène
+4-méthyl-m-phénylènediamine
+2,4,5-triméthylaniline
+o-anisidine
+2-méthoxyaniline
+4-aminoazobenzène
+
+612-022-00-3
+611-006-00-3
+
 612-051-00-1
 
 202-765-8
 203-401-0
 210-406-1
 202-974-4
-
-10
 
 91-94-1
 
@@ -1556,45 +1595,7 @@ Substances
 
 200-453-6
 
-biphényl-4-ylamine
-4-aminobiphényl
-xenylamine
-benzidine
-4-chlor-o-toluidine
-2-naphtylamine
-o-aminoazotoluène
-4-amino-2’,3-diméthylazobenzène
-4-o-tolylazo-o-toluidine
-5-nitro-o-toluidine
-4-chloraniline
-4-méthoxy-m-phénylènediamine
-4,4’-méthylènedianiline
-4,4’-diaminodiphénylméthane
-3,3’-dichlorobenzidine
-3,3’-dichlorobiphényl4,4’-ylèndiamine
-3,3’-diméthoxybenzidine
-o-dianisidine
-3,3’-diméthylbenzidine
-4,4’-bi-o-toluidine
-4,4’-méthylènedi-o-toluidine
-6-méthoxy-m-toluidine
-p-crésidine
-4,4’-méthylène-bis-(2-chloroaniline)
-2,2’-dichloro-4,4’-méthylènedianiline
-4,4’-oxydianiline
-4,4’-thiodianiline
-o-toluidine
-2-aminotoluène
-4-méthyl-m-phénylènediamine
-2,4,5-triméthylaniline
-o-anisidine
-2-méthoxyaniline
-4-aminoazobenzène
-
 22
-
-612-022-00-3
-611-006-00-3
 
 612-137-00-9
 
@@ -1661,13 +1662,13 @@ Titre
 
 Réf. JOUE
 
-SN EN 14682:2004
+SN EN 14682:2007
 
 Sécurité des vêtements d’enfants – Cordons et
 cordons coulissants – Spécifications
 
-JO C 38 du
-17.2.2009, p. 14
+JO L 82 du
+30.3.2011, p. 8
 
 64
 
@@ -1676,8 +1677,8 @@ JO C 38 du
 24
 
 Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1161). Nouvelle
-teneur selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4763).
+teneur selon le ch. I de l’O de l’OFSP du 16 mai 2011, en vigueur depuis le
+1er juin 2011 (RO 2011 2149).
 Ces normes peuvent être commandées auprès du Centre suisse d’information pour les
 règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
 

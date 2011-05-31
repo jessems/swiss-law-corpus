@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Verordnung des EDI vom 23. November 2005 über Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie über Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel (Verordnung über Gegenstände für den Humankontakt, HKV)"
 lang: "de"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20101101-de-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20110601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Streichhölzer, Feuerzeuge und Scherzartikel
 817.023.41
 
 (Verordnung über Gegenstände für den Humankontakt)1
-vom 23. November 2005 (Stand am 1. November 2010)
+vom 23. November 2005 (Stand am 1. Juni 2011)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 31 Absatz 5, 38–40, 41 Absatz 2, 42 Absätze 2 und 3,
@@ -67,18 +67,18 @@ Nickelhaltige Gegenstände6
 1 Gegenstände, die während längerer Zeit unmittelbar mit der Haut in Berührung
 
 kommen, wie Ohrringe, Brillengestelle, Halsketten, Armbänder und -ketten, Fussund Fingerringe, Gehäuse von Armbanduhren, Uhrarmbänder und deren Schliessvorrichtungen, Nieten und -knöpfe, Reissverschlüsse, Spangen und Metallmarkierungen, die in Kleidungsstücken verwendet werden, sowie Gürtelschnallen dürfen
-nicht mehr als 0,5 μg Nickel pro cm2 und Woche abgeben.
+nicht mehr als 0,5 g Nickel pro cm2 und Woche abgeben.
 2 Sind Gegenstände nach Absatz 1 mit einem Überzug versehen, so muss dieser so
 
 beschaffen sein, dass der Grenzwert bei normaler Verwendung des Gegenstandes
 während eines Zeitraums von zwei Jahren nicht überschritten wird. Die Überprüfung
 erfolgt nach der in Anhang 1 festgelegten technischen Norm.7
-
 3 Erstlingsstecker
 
 und übrige Stecker, die in durchstochene Ohren oder andere
 durchstochene Körperteile eingeführt werden, dürfen nicht mehr als 0,2 μg Nickel
 pro cm2 und Woche abgeben. Dies gilt auch für die Verschlussteile.8
+
 Art. 2a9
 
 Cadmiumhaltige Gegenstände
@@ -97,11 +97,11 @@ Gegenstände nach Artikel 2 Absatz 1 dürfen pro Woche die folgende Menge Cadmiu
 
 a.
 
-Erwachsene: nicht mehr als 100 μg;
+Erwachsene: nicht mehr als 100 g;
 
 b.
 
-Kinder: nicht mehr als 25 μg.
+Kinder: nicht mehr als 25 g.
 
 Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
 (AS 2010 4763).
@@ -130,15 +130,16 @@ Definitionen
 1 Als Piercing wird das Durchstechen von Körperteilen, z.B. Ohrläppchen, zwecks
 
 Einführung eines Schmuckgegenstandes bezeichnet.
-
 2 Als Tätowierung wird das Einbringen (Mikroimplantieren) von Farbpigmenten in
 
 die Dermis-Schicht der Haut mittels speziellen Nadeln und dafür entwickelten Tätowiermaschinen verstanden. Die dabei entstehenden Bilder und Ornamente haben
 Bestand für die restliche Lebensdauer der tätowierten Person.
+3 Als Permanent-Make-up wird das Einbringen (Mikroimplantieren) von Farbpig-
 
-3 Als Permanent-Make-up wird das Einbringen (Mikroimplantieren) von Farbpigmenten in die Dermis-Schicht der Haut verstanden; die Beständigkeit der verwendeten Farbpigmente ist geringer als bei der Tätowierung.
-4 Als steril im Zusammenhang mit Produkten dieses Abschnittes wird die Abwesenheit von lebensfähigen Organismen, einschliesslich Viren, verstanden.
+menten in die Dermis-Schicht der Haut verstanden; die Beständigkeit der verwendeten Farbpigmente ist geringer als bei der Tätowierung.
+4 Als steril im Zusammenhang mit Produkten dieses Abschnittes wird die Abwesen-
 
+heit von lebensfähigen Organismen, einschliesslich Viren, verstanden.
 Art. 4
 
 Sorgfaltspflicht
@@ -212,22 +213,24 @@ Permanent-Make-up und Erstlingsstecker14
 packt werden, dass Keimfreiheit bis zum erstmaligen Gebrauch gewährleistet ist.
 Nach dem Öffnen der Packung sind alle Vorkehrungen zu treffen, damit jegliche
 mikrobielle Kontamination ausgeschlossen bleibt.15
-
 2 Erstlingsstecker müssen beim erstmaligen Einführen steril sein.
+
+Art. 716
 
 Anforderungen an Apparate und Instrumente für Piercing,
 Tätowierung und Permanent-Make-up
+
 Apparate und Instrumente für Piercing, Tätowierung und Permanent-Make-up oder
 Teile davon müssen, sofern sie in die Haut von Konsumentinnen und Konsumenten
 eindringen, steril sein.
-Art. 716
-
 Art. 8
 
 Kennzeichnung von Tätowier- und Permanent-Make-up-Farben
 sowie von Piercing-Schmuck
 
-1 Behälter von Tätowier- und Permanent-Make-up-Farben müssen mindestens
+1 Behälter
+
+von Tätowier- und Permanent-Make-up-Farben müssen mindestens
 folgende Angaben aufweisen:
 
 12
@@ -367,7 +370,6 @@ Konformitätsbescheinigung
 
 mitätsbescheinigung vorlegen können, aus welcher hervorgeht, dass das Produkt auf
 eine Übereinstimmung mit den Normen nach Anhang 3 geprüft worden ist.
-
 2 Die
 
 Konformitätsbescheinigung muss in einer Amtssprache oder in Englisch
@@ -398,7 +400,6 @@ Geltungsbereich und Definition17
 1 Dieser Abschnitt gilt für Gebrauchsgegenstände für Säuglinge und Kleinkinder bis
 
 36 Monate.
-
 17
 
 6
@@ -516,9 +517,9 @@ beschaffen sein, dass eine schnelle Flammenausbreitung auf der Oberfläche des
 Textils möglich ist, ohne dass die Grundstruktur des Materials zu diesem Zeitpunkt
 brennt («surface flash»).
 3 Das BAG kann in Anhang 8a dieser Verordnung technische Normen bezeichnen,
+
 die geeignet sind, die Anforderung nach den Absätzen 1 und 2 zu konkretisieren. Es
 bezeichnet soweit möglich international harmonisierte Normen.
-
 Art. 1933
 Art. 20
 
@@ -566,8 +567,8 @@ Spaltung einer oder mehrerer Azogruppen eines oder mehrere der in Anhang 7
 aufgeführten aromatischen Amine in einer Konzentration von mehr als 30 mg/kg
 freisetzen können.36
 2 Zur Bestimmung der aromatischen Amine nach Anhang 7 sind die in Anhang 8
-festgelegten technischen Normen anzuwenden.
 
+festgelegten technischen Normen anzuwenden.
 Art. 22
 
 Verbotene und begrenzt zulässige Stoffe
@@ -614,7 +615,9 @@ e.
 
 Damenhygieneartikel.39
 
-2 Die Zulässigkeit der Verwendung von weiteren Stoffen, insbesondere von Flammschutzmitteln, richtet sich nach der Chemikalien-Risikoreduktions-Verordnung vom
+2 Die Zulässigkeit der Verwendung von weiteren Stoffen, insbesondere von Flamm-
+
+schutzmitteln, richtet sich nach der Chemikalien-Risikoreduktions-Verordnung vom
 18. Mai 200540.
 
 35
@@ -650,7 +653,6 @@ und Zugbänder an Kleidungsstücken für Kinder bis zum Alter von
 Strangulation oder Verletzung so gering wie möglich gehalten wird.
 
 2 Von Kordeln und Zugbändern gemäss Absatz 1, die den in Anhang 8a genannten
-
 Normen entsprechen, wird vermutet, dass sie die Sicherheitsanforderungen erfüllen.
 
 3. Kapitel: Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel
@@ -705,9 +707,9 @@ Verordnung über Gegenstände für den Humankontakt
 817.023.41
 
 3 Feuerzeuge müssen mit einer Kindersicherung nach Absatz 4 versehen sein. Davon
+
 ausgenommen sind nachfüllbare Feuerzeuge, die die folgenden Voraussetzungen
 erfüllen:
-
 a.
 
 Für das Feuerzeug gilt eine Herstellergarantie von mindestens zwei Jahren
@@ -731,9 +733,9 @@ unter den üblichen oder vernünftigerweise vorhersehbaren Verwendungsbedingunge
 eines Schutzes des vorhandenen Zündmechanismus oder der Komplexität oder
 Ablauffolge in der Handhabung von Kindern unter 51 Monaten nicht betätigt werden kann.
 5 Feuerzeuge mit einem Unterhaltungseffekt dürfen nicht hergestellt, eingeführt oder
-
 abgegeben werden. Ein Feuerzeug hat insbesondere dann einen Unterhaltungseffekt,
 wenn es:
+
 a.
 
 die Form von Cartoonfiguren, Spielzeugen, Schusswaffen, Uhren, Telefonen, Musikinstrumenten, Fahrzeugen, Lebensmitteln, Tieren, menschlichen
@@ -774,10 +776,9 @@ ABl. L 171 vom 7.7.1999, S. 12
 11
 
 817.023.41
+d.
 
 Lebensmittel und Gebrauchsgegenstände
-
-d.
 
 Pulver aus der Wurzel des weissen Germer (Veratrum album) und des
 schwarzen Germer (Veratrum nigrum);
@@ -864,6 +865,7 @@ zum 31. März 2008 an Konsumentinnen und Konsumenten abgegeben werden.
 
 Übergangsbestimmungen der Änderung vom 7. März 200846
 1 Kinderbekleidung darf noch bis zum 31. September 2008 nach bisherigem Recht
+
 hergestellt und eingeführt werden. Sie darf noch bis zum 31. März 2009 an Konsumentinnen und Konsumenten abgegeben werden.
 2 Feuerzeuge dürfen noch bis zum 31. Dezember 2008 an Konsumentinnen und
 
@@ -871,9 +873,12 @@ Konsumenten nach bisherigem Recht abgegeben werden.
 
 Übergangsbestimmungen zur Änderung vom 13. Oktober 201047
 1 Gegenstände, die Artikel 2a in der Fassung der Änderung vom 13. Oktober 2010
+
 dieser Verordnung nicht entsprechen, dürfen noch bis zum 31. Oktober 2011 (1 Jahr
 nach Inkrafttreten) nach bisherigem Recht hergestellt, eingeführt und an Konsumentinnen und Konsumenten abgegeben werden.
-2 Gegenstände, die Artikel 22 Absatz 1ter in der Fassung der Änderung vom
+2 Gegenstände,
+
+die Artikel 22 Absatz 1ter in der Fassung der Änderung vom
 13. Oktober 2010 dieser Verordnung nicht entsprechen, dürfen noch bis zum
 31. Dezember 2011 nach bisherigem Recht hergestellt, eingeführt und an Konsumentinnen und Konsumenten abgegeben werden.
 
@@ -921,9 +926,8 @@ pendent
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1161).
 Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010, in Kraft seit
 1. Nov. 2010 (AS 2010 4763).
-Die Texte dieser Normen können beim Schweizerischen Informationszentrum für
-technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch, bezogen
-werden.
+Die Texte dieser Normen können bezogen werden beim Schweiz. Informationszentrum
+für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 817.023.41
 
@@ -1226,7 +1230,7 @@ SN EN 980:2008
 
 Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010, in Kraft seit
 1. Nov. 2010 (AS 2010 4763).
-Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 Verordnung über Gegenstände für den Humankontakt
 
@@ -1309,7 +1313,7 @@ ABl. C 38 vom
 
 Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010, in Kraft seit
 1. Nov. 2010 (AS 2010 4763).
-Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 19
 
@@ -1349,7 +1353,7 @@ SN EN 1103:2005
 
 Fassung gemäss Ziff. II der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5121).
-Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 817.023.41
 
@@ -1608,7 +1612,7 @@ ABl. L 57 vom
 
 Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010, in Kraft seit
 1. Nov. 2010 (AS 2010 4763).
-Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 23
 
@@ -1627,14 +1631,14 @@ Titel
 Fundstelle im
 Amtsblatt der EU
 
-SN EN 14682:2004
+SN EN 14682:2007
 
 Sicherheit von Kinderbekleidung – Kordeln
 und Zugbänder an Kinderbekleidung –
 Anforderungen
 
-ABl. C 38 vom
-17.2.2009, S. 14
+ABl. L 82 vom
+30.3.2011, S. 8
 
 62
 
@@ -1643,11 +1647,10 @@ ABl. C 38 vom
 24
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1161).
-Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010, in Kraft seit
-1. Nov. 2010 (AS 2010 4763).
-Die Texte dieser Normen können beim Schweizerischen Informationszentrum für
-technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch, bezogen
-werden.
+Fassung gemäss Ziff. I der V des BAG vom 16. Mai 2011, in Kraft seit 1. Juni 2011
+(AS 2011 2149).
+Die Texte dieser Normen können bezogen werden beim Schweiz. Informationszentrum
+für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 Verordnung über Gegenstände für den Humankontakt
 
@@ -1682,9 +1685,8 @@ ABl. L 198 vom
 
 Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010, in Kraft seit
 1. Nov. 2010 (AS 2010 4763).
-Die Texte dieser Normen können beim Schweizerischen Informationszentrum für
-technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch, bezogen
-werden.
+Die Texte dieser Normen können bezogen werden beim Schweiz. Informationszentrum
+für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 25
 

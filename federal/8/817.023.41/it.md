@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Ordinanza del DFI del 23 novembre 2005 sugli oggetti che vengono a contatto con le mucose, la pelle e i capelli nonché sulle candele, sui fiammiferi, sugli accendini e sugli articoli per scherzi (Ordinanza sugli oggetti che vengono a contatto con il corpo umano, OCCU)"
 lang: "it"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20101101-it-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20110601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ contatto con le mucose, la pelle e i capelli nonché
 sulle candele, sui fiammiferi, sugli accendini e sugli articoli
 per scherzi
 (Ordinanza sugli oggetti che vengono a contatto con il corpo umano)1
-del 23 novembre 2005 (Stato 1° novembre 2010)
+del 23 novembre 2005 (Stato 1° giugno 2011)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 31 capoverso 5, 38–40, 41 capoverso 2, 42 capoversi 2 e 3, 43
@@ -81,10 +81,10 @@ deve essere di qualità tale che il valore limite non sia superato durante un pe
 uso normale dell’oggetto di almeno due anni. Il controllo si svolge conformemente
 alle norme tecniche stabilite nell’allegato 1.7
 3 I perni destinati alla prima perforazione e altri perni introdotti nei lobi perforati
+
 degli orecchi o in altre parti del corpo perforate non devono cedere più di 0,2 µg di
 nichelio per cm2 e settimana. Questa regola si applica parimenti ai dispositivi di
 chiusura.8
-
 Art. 2a9
 
 Oggetti contenenti cadmio
@@ -93,11 +93,11 @@ Gli oggetti di cui all’articolo 2 capoverso 1 possono rilasciare la seguente q
 cadmio se sono destinati a:
 a.
 
-adulti: non più di 100 μg alla settimana;
+adulti: non più di 100 g alla settimana;
 
 b.
 
-bambini: non più di 25 μg alla settimana.
+bambini: non più di 25 g alla settimana.
 
 Sezione 2: Piercing, tatuaggi, trucco permanente e pratiche affini
 Art. 3
@@ -107,7 +107,6 @@ Definizioni
 1 Per piercing s’intende la perforazione di parti del corpo, ad esempio i lobi degli
 
 orecchi, allo scopo di introdurvi un oggetto ornamentale.
-
 4
 5
 6
@@ -138,7 +137,9 @@ Oggetti che vengono a contatto con il corpo umano
 strato dermico della pelle mediante speciali aghi e apposite macchine per tatuaggi.
 Le immagini e gli ornamenti così prodotti durano per tutta la vita della persona
 tatuata.
-3 Per trucco permanente s’intende l’introduzione (microimpianto) di pigmenti coloranti nello strato dermico della pelle; la stabilità dei pigmenti coloranti impiegati è
+3 Per trucco permanente s’intende l’introduzione (microimpianto) di pigmenti colo-
+
+ranti nello strato dermico della pelle; la stabilità dei pigmenti coloranti impiegati è
 inferiore rispetto a quella del tatuaggio.
 4 In relazione ai prodotti di cui alla presente sezione, per sterile s’intende l’assenza
 
@@ -157,6 +158,7 @@ per il trucco permanente
 
 1 I piercing non devono provocare colorazioni indelebili della pelle.
 2 In caso di impiego conforme alla destinazione, i colori per tatuaggi e i colori per il
+
 trucco permanente non devono mettere in pericolo la salute dei consumatori.
 3 I colori per tatuaggi e i colori per il trucco permanente non devono contenere
 
@@ -212,7 +214,9 @@ Derrate alimentari e oggetti d'uso
 Requisiti relativi all’igiene dei colori per tatuaggi, di colori per il
 trucco permanente e di perni destinati alla prima perforazione14
 
-1 I colori per tatuaggi e per il trucco permanente devono essere fabbricati e confezionati in modo da garantirne la sterilità fino al primo uso. Dopo l’apertura della
+1 I colori per tatuaggi e per il trucco permanente devono essere fabbricati e confe-
+
+zionati in modo da garantirne la sterilità fino al primo uso. Dopo l’apertura della
 confezione devono essere adottati tutti i provvedimenti volti ad escludere qualsiasi
 contaminazione microbica.15
 2 Al momento del primo impiego i perni destinati alla prima perforazione devono
@@ -286,8 +290,8 @@ Oggetti che vengono a contatto con il corpo umano
 817.023.41
 
 3 Le indicazioni di cui ai capoversi 1 e 2 nonché quelle relative alla composizione
-del materiale per i gioielli per il piercing devono essere rese accessibili ai consumatori su richiesta.
 
+del materiale per i gioielli per il piercing devono essere rese accessibili ai consumatori su richiesta.
 Art. 9
 
 Direttive professionali specifiche
@@ -363,8 +367,8 @@ estratte da imballaggi originali non aperti e non danneggiati.
 6.
 
 3 Le indicazioni di cui al capoverso 2 possono essere sostituite da pittogrammi
-riconosciuti a livello internazionale secondo l’allegato 3.
 
+riconosciuti a livello internazionale secondo l’allegato 3.
 Art. 12
 
 Certificato di conformità
@@ -520,17 +524,15 @@ Requisiti
 1 I materiali tessili devono essere confezionati in modo tale da non presentare un
 
 pericolo eccessivo sotto il profilo dell’infiammabilità e della combustibilità.
-
 2 Gli indumenti e i filati per la fabbricazione di indumenti devono essere confezio-
 
 nati in modo tale da impedire che la fiamma si propaghi rapidamente sulla superficie
 del tessuto senza che nel contempo bruci la struttura fondamentale di quest’ultimo
 («surface flash»).
-
 3 L’UFSP stabilisce, nell’allegato 8a della presente ordinanza, norme tecniche atte a
+
 concretizzare i requisiti di cui ai capoversi 1 e 2. Per quanto possibile, designa
 norme armonizzate a livello internazionale.
-
 Art. 1934
 Art. 20
 
@@ -604,7 +606,6 @@ para-ferilendiamina.
 1bis I materiali tessili, i prodotti di pelletteria e gli altri oggetti che vengono a contat-
 
 to con il corpo umano non devono contenere più di 0,1 mg/kg di dimetilfumarato38.39
-
 1ter Nei seguenti oggetti, la concentrazione di stagno proveniente da composti di
 
 dioctilstagno non deve superare lo 0,1 per cento in massa:
@@ -637,6 +638,7 @@ inerenti ai prodotti chimici.
 Sezione 7:42 Cordoncini e lacci nell’abbigliamento per bambini
 Art. 22a
 1 I cordoncini e i lacci nei vestiti per bambini fino all’età di 14 anni devono essere
+
 apposti in modo tale che il pericolo di rimanere impigliati, strangolati o feriti sia
 ridotto al minimo.
 
@@ -676,7 +678,6 @@ Candele, bastoncini fumiganti e oggetti simili
 
 processo di combustione, sostanze o miscele di sostanze unicamente in quantitativi
 che non mettano in pericolo la salute.
-
 2 Il tenore di piombo degli stoppini di candele non deve superare i 600 mg/kg.
 
 Art. 24
@@ -700,6 +701,7 @@ ottenute da uno sfregamento meccanico su una pietra focaia oppure utilizzando
 l’effetto piezo-elettrico. Di regola servono ad accendere di proposito articoli per
 fumatori come sigarette, sigari e pipe oppure materiali come carta e stoppini.
 2 Come combustibili possono essere impiegati benzina o gas liquidi quali propano o
+
 butano.
 3 Gli accendini devono essere provvisti di un dispositivo di sicurezza a prova di
 
@@ -886,7 +888,6 @@ Disposizioni transitorie della modifica del 13 ottobre 201048
 13 ottobre 2010 della presente ordinanza possono essere fabbricati, importati e
 consegnati ai consumatori secondo il diritto previgente fino al 31 ottobre 2011 (un
 anno dopo l’entrata in vigore).
-
 2 Gli oggetti che non corrispondono all’articolo 22 capoverso 1ter nella versione
 
 della modifica del 13 ottobre 2010 della presente ordinanza possono essere fabbricati, importati e consegnati ai consumatori secondo il diritto previgente fino al
@@ -1307,8 +1308,8 @@ GU C 38
 del 17.2.2009,
 pag. 14
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov.
-2010 (RU 2010 4763).
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010, in vigore dal
+1° nov. 2010 (RU 2010 4763).
 I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
 sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
 
@@ -1360,8 +1361,8 @@ SN EN 14350-1:2004
 2004/C 100/04
 2005/L 271/51
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov.
-2010 (RU 2010 4763).
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010, in vigore dal
+1° nov. 2010 (RU 2010 4763).
 I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
 sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
 
@@ -1488,14 +1489,52 @@ Nome della sostanza
 615-05-4
 101-77-9
 
+10
+
+bifenil-4-ammine
+4-aminobifenile
+xenilammina
+benzidina
+4-cloro-o-toluidina
+2-naftilammina
+o-ammino-azotoluene
+4-ammino-2’,3-dimetilazobenzene
+4-o-tolilazo-o-toluidina
+5-nitro-o-toluidina
+4-cloranilina
+4-metossi-m-fenilendiammina
+4,4’-metilendianilina
+4,4’-diamminodifenilmetano
+3,3’-diclorobenzidina
+3,3’-diclorodifenil4,4’-ilenediammina
+3,3’-dimetilbenzidina
+o-dianisidina
+3,3’-dimetilbenzidina
+4,4’-bi-o-toluidina
+4,4’-metilenedi-o-toluidina
+6-metossi-m-toluidina
+p-cresidina
+4,4’-metilene-bis-(2-cloro-anilina)
+2,2’-dicloro-4,4’-metilene-dianilina
+4,4’-ossidianilina
+4,4’-tiodianilina
+o-toluidina
+2-amminotoluene
+4-metil-m-fenilendiammina
+2,4,5-trimetilanilina
+o-anisidina
+2-metossianilina
+4-amminoazobenzene
+
+612-022-00-3
+611-006-00-3
+
 612-051-00-1
 
 202-765-8
 203-401-0
 210-406-1
 202-974-4
-
-10
 
 91-94-1
 
@@ -1560,6 +1599,7 @@ Nome della sostanza
 137-17-7
 90-04-0
 
+612-099-00-3
 612-035-00-4
 
 202-453-1
@@ -1574,49 +1614,9 @@ Nome della sostanza
 
 200-453-6
 
-bifenil-4-ammine
-4-aminobifenile
-xenilammina
-benzidina
-4-cloro-o-toluidina
-2-naftilammina
-o-ammino-azotoluene
-4-ammino-2’,3-dimetilazobenzene
-4-o-tolilazo-o-toluidina
-5-nitro-o-toluidina
-4-cloranilina
-4-metossi-m-fenilendiammina
-4,4’-metilendianilina
-4,4’-diamminodifenilmetano
-3,3’-diclorobenzidina
-3,3’-diclorodifenil4,4’-ilenediammina
-3,3’-dimetilbenzidina
-o-dianisidina
-3,3’-dimetilbenzidina
-4,4’-bi-o-toluidina
-4,4’-metilenedi-o-toluidina
-6-metossi-m-toluidina
-p-cresidina
-4,4’-metilene-bis-(2-cloro-anilina)
-2,2’-dicloro-4,4’-metilene-dianilina
-4,4’-ossidianilina
-4,4’-tiodianilina
-o-toluidina
-2-amminotoluene
-4-metil-m-fenilendiammina
-2,4,5-trimetilanilina
-o-anisidina
-2-metossianilina
-4-amminoazobenzene
-
 22
 
-612-022-00-3
-611-006-00-3
-
 612-137-00-9
-
-612-099-00-3
 
 Oggetti che vengono a contatto con il corpo umano
 
@@ -1660,8 +1660,8 @@ AC:2005
 GU L 57 del
 25.2.2004, pag. 5
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov.
-2010 (RU 2010 4763).
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010, in vigore dal
+1° nov. 2010 (RU 2010 4763).
 I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
 sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
 
@@ -1683,15 +1683,15 @@ Riferimento
 Gazzetta ufficiale
 UE
 
-SN EN 14682:2004
+SN EN 14682:2007
 
 Sicurezza dell’abbigliamento per bambini –
 Cordoncini e lacci nell’abbigliamento per
 bambini – Specifiche
 
-GU C 38
-del 17.2.2009,
-pag. 14
+GU L 82
+del 30.3.2011,
+pag. 8
 
 63
 
@@ -1700,10 +1700,10 @@ pag. 14
 24
 
 Introdotto dal n. II cpv. 2 dell’O del DFI del 7 mar. 2008 (RU 2008 1161). Nuovo testo
-giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
-(RU 2010 4763).
+giusta il n. I dell’O dell'UFSP del 16 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011
+2149).
 I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
-sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
+sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
 
 Oggetti che vengono a contatto con il corpo umano
 
@@ -1732,13 +1732,13 @@ GU C 38
 del 17.2.2009,
 pag. 13
 Accendini – Accendini di sicurezza bambini – GU L 198
-Requisiti in materia di sicurezza e metodi
 del 20.7.2006,
-di prova
+Requisiti in materia di sicurezza e metodi
 pag. 44
+di prova
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov.
-2010 (RU 2010 4763).
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010, in vigore dal
+1° nov. 2010 (RU 2010 4763).
 I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
 sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
 
