@@ -3,16 +3,16 @@ jurisdiction: "VD"
 number: "132.15.1"
 title: "TABLEAU des 19 districts et des 376 communes du Canton de Vaud"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/133109/fr"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/133113/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23710"
 format: "pdf"
 ---
 
-Adopté le 16.06.1952, entrée en vigueur le 16.06.1952 - Etat au 01.01.2011 (en vigueur)
+Adopté le 16.06.1952, entrée en vigueur le 16.06.1952 - Etat au 01.07.2012 (en vigueur)
 
 TABLEAU
-des 19 districts et des 339 communes du Canton de Vaud
+des 19 districts et des 326 communes du Canton de Vaud
 (TDiCom)
 
 132.15.1
@@ -31,11 +31,14 @@ Villette (décret du 02.02.2010), de Colombier, Echichens, Monnaz et Saint-Sapho
 de Fontanezier, Romairon, Vaugondry et Villars-Burquin (décret du 15.06.2010), d'Aubonne et Pizy (décret
 du 12.10.2010), d'Eclagnens, Goumoens-la-Ville et Goumoens-le-Jux (décret du 12.10.2010), de Montaubion-Chardonney,
 Peney-le-Jorat, Sottens, Villars-Mendraz et Villars-Tiercelin (décret du 12.10.2010), de Dommartin, Naz, Poliez-le-Grand
-et Sugnens (décret du 12.10.2010), de Bellerive, Chabrey, Constantine, Montmagny, Mur, Vallamand et Villard-le-Grand
+et Sugnens (décret du 12.10.2010), de Bellerive, Chabrey, Constantine, Montmagny, Mur, Vallamand et Villars-le-Grand
 (décret du 12.10.2010), de Gressy et Yverdon-les-Bains (décret du 12.10.2010), d'Avenches et Oleyres (décret
-du 09.11.2010), de Lucens et Oulens-sur-Lucens (décret du 09.11.2010) et de Cerniaz, Combremont-le-Grand,
-Combremont-le-Petit, Granges-près-Marnand, Marnand, Sassel, Seigneux et Villars-Bramard (décret du 09.11.2010), le
-tableau comporte actuellement 339 communes.
+du 09.11.2010), de Lucens et Oulens-sur-Lucens (décret du 09.11.2010). de Cerniaz, Combremont-le-Grand,
+Combremont-le-Petit, Granges-près-Marnand, Marnand, Sassel, Seigneux et Villars-Bramard (décret du 09.11.2010), de
+Bussigny-sur-Oron, Châtillens, Chesalles-sur-Oron, Ecoteaux, Oron-la-Ville, Oron-le-Châtel, Palézieux, Les Tavernes, Les
+Thioleyres et Vuibroye (décret du 05.04.2011), de Les Cullayes et Servion (décret du 05.04.2011), de Donneloye et Prahins
+(décret du 05.04 2011) et de Champvent, Essert-sous-Champvent et Villars-sous-Champvent (décret du 05.04.2011), le
+tableau comporte actuellement 326 communes.
 Les numéros indiqués sont les numéros d'archives, invariables. Suite à certaines fusions de communes, la numération n'est
 donc pas toujours consécutive.
 décrète
@@ -83,9 +86,7 @@ Art. 2
 
 Tableau des districts et des communes
 
-DISTRICT D'AUBONNE (16 communes)
-
-15
+DISTRICT D'AUBONNE (16 communes) 15
 
 1
 
@@ -124,7 +125,7 @@ Art. 3
 31
 32
 
-DISTRICT D'AVENCHES (4 communes)
+DISTRICT D'AVENCHES (4 communes) 5, 9, 19, 21
 
 1
 
@@ -132,21 +133,14 @@ Avenches
 Cudrefin
 Faoug
 Vully-les-Lacs
+Art. 4
 
 33
 38
 40
 34
 
-5, 9, 19, 21
-
-132.15.1
-
-Division du territoire
-
-Art. 4
-
-DISTRICT DE COSSONAY (32 communes)
+DISTRICT DE COSSONAY (32 communes) 4
 
 1
 
@@ -216,16 +210,13 @@ Vufflens-la-Ville
 76
 78
 
-4
-
 132.15.1
+
+Division du territoire
+
 Art. 5
 
-Tableau des districts et des communes
-
-DISTRICT D'ECHALLENS (22 communes)
-
-11, 16, 17, 18
+DISTRICT D'ECHALLENS (22 communes) 11, 16, 17, 18
 
 1
 
@@ -241,7 +232,7 @@ Etagnières
 Fey
 Froideville
 Goumoëns
-Montillez
+Montilliez
 Morrens (Vaud)
 Oulens-sous-Echallens
 Pailly
@@ -276,7 +267,7 @@ Art. 6
 104
 106
 
-DISTRICT DE GRANDSON (17 communes)
+DISTRICT DE GRANDSON (17 communes) 14
 
 1
 
@@ -297,6 +288,7 @@ Onnens (Vaud)
 Provence
 Sainte-Croix
 Tévenon
+Art. 7
 
 107
 108
@@ -315,14 +307,6 @@ Tévenon
 122
 124
 126
-
-14
-
-132.15.1
-
-Division du territoire
-
-Art. 7
 
 DISTRICT DE LAUSANNE (12 communes)
 
@@ -362,12 +346,17 @@ DISTRICT DE LA VALLEE (3 communes)
 L'Abbaye
 Le Chenit
 Le Lieu
-Art. 9
 
 139
 140
 141
-DISTRICT DE LAVAUX (8 communes)
+
+132.15.1
+Art. 9
+
+Tableau des districts et des communes
+
+DISTRICT DE LAVAUX (8 communes) 12
 
 1
 
@@ -379,6 +368,7 @@ Puidoux
 Rivaz
 Saint-Saphorin (Lavaux)
 Savigny
+Art. 10
 
 143
 142
@@ -389,14 +379,7 @@ Savigny
 151
 152
 
-12
-
-132.15.1
-Art. 10
-
-Tableau des districts et des communes
-
-DISTRICT DE MORGES (31 communes)
+DISTRICT DE MORGES (31 communes) 1, 13
 
 1
 
@@ -464,15 +447,13 @@ Yens
 187
 188
 
-1, 13
-
 132.15.1
 
 Division du territoire
 
 Art. 11
 
-DISTRICT DE MOUDON (28 communes)
+DISTRICT DE MOUDON (28 communes) 17, 22
 
 1
 
@@ -504,6 +485,7 @@ Syens
 Thierrens
 Villars-le-Comte
 Vucherens
+Art. 12
 
 190
 191
@@ -533,13 +515,6 @@ Vucherens
 218
 219
 221
-
-17, 22
-
-132.15.1
-Art. 12
-
-Tableau des districts et des communes
 
 DISTRICT DE NYON (32 communes)
 
@@ -612,14 +587,11 @@ Vich
 253
 
 132.15.1
-
-Division du territoire
-
 Art. 13
 
-DISTRICT D'ORBE (25 communes)
+Tableau des districts et des communes
 
-3
+DISTRICT D'ORBE (25 communes) 3
 
 1
 
@@ -676,66 +648,40 @@ Art. 14
 278
 279
 
-DISTRICT D'ORON (22 communes)
+DISTRICT D'ORON (12 communes) 6, 17, 26, 27
 
 1
 
-Bussigny-sur-Oron
 Carrouge (Vaud)
-Châtillens
-Chesalles-sur-Oron
 Corcelles-le-Jorat
-Ecoteaux
 Essertes
 Ferlens (Vaud)
 Jorat-Menthue
-Les Cullayes
-Les Tavernes
-Les Thioleyres
 Maracon
 Mézières (Vaud)
 Montpreveyres
-Oron-la-Ville
-Oron-le-Châtel
-Palézieux
+Oron
+Peney-le-Jorat
 Ropraz
 Servion
-Vuibroye
 Vulliens
+Art. 15
 
-280
 281
-282
-283
 284
-286
 287
 288
-295
-285
-299
-300
+216
 289
 290
 291
 292
-293
-294
+295
 297
 298
-301
 302
 
-6, 17
-
-132.15.1
-Art. 15
-
-Tableau des districts et des communes
-
-DISTRICT DE PAYERNE (11 communes)
-
-8, 23
+DISTRICT DE PAYERNE (11 communes) 8, 23
 
 1
 
@@ -761,7 +707,7 @@ Art. 16
 314
 319
 320
-306
+310
 322
 
 DISTRICT DU PAYS-D'ENHAUT (3 communes)
@@ -771,11 +717,16 @@ DISTRICT DU PAYS-D'ENHAUT (3 communes)
 Château-d'Oex
 Rossinière
 Rougemont
-Art. 17
 
 323
 324
 325
+
+132.15.1
+
+Division du territoire
+
+Art. 17
 
 DISTRICT DE ROLLE (13 communes)
 
@@ -810,7 +761,7 @@ Art. 18
 337
 338
 
-DISTRICT DE VEVEY (10 communes)
+DISTRICT DE VEVEY (10 communes) 2
 
 1
 
@@ -824,6 +775,7 @@ Montreux
 Saint-Légier-La Chiésaz
 Vevey
 Veytaux
+Art. 19
 
 339
 340
@@ -836,17 +788,7 @@ Veytaux
 348
 349
 
-2
-
-132.15.1
-
-Division du territoire
-
-Art. 19
-
-DISTRICT D'YVERDON (35 communes)
-
-7, 10, 20
+DISTRICT D'YVERDON (32 communes) 7, 10, 20, 24, 25
 
 1
 
@@ -864,7 +806,6 @@ Démoret
 Donneloye
 Ependes (Vaud)
 Essert-Pittet
-Essert-sous-Champvent
 Mathod
 Molondin
 Montagny-près-Yverdon
@@ -872,7 +813,6 @@ Oppens
 Orges
 Orzens
 Pomy
-Prahins
 Rovray
 Suchy
 Suscévaz
@@ -881,7 +821,6 @@ Ursins
 Valeyres-sous-Montagny
 Valeyres-sous-Ursins
 Villars-Epeney
-Villars-sous-Champvent
 Vugelles-La Mothe
 Yverdon-les-Bains
 Yvonand
@@ -900,7 +839,6 @@ Yvonand
 362
 363
 364
-365
 368
 370
 371
@@ -908,7 +846,6 @@ Yvonand
 373
 374
 375
-376
 377
 378
 379
@@ -917,10 +854,13 @@ Yvonand
 382
 383
 384
-385
 386
 387
 388
+
+132.15.1
+
+Tableau des districts et des communes
 
 Art. 20
 1
@@ -935,13 +875,10 @@ Tableau des modifications ( TDiCom )
 132.15.1
 
 en vigueur
-Etat au 01.01.2011
+Etat au 01.07.2012
 
-Tableau des 19 districts et des 339 communes du Canton de
+Tableau des 19 districts et des 326 communes du Canton de
 Vaud (TDiCom)
-
-132.15.1-01
-
 du 16.06.1952
 
 (RA/FAO 1952 446)
@@ -950,15 +887,19 @@ ev le 16.06.1952
 
 (RA/FAO 1952 446)
 
-modif. en
-
 (RA/FAO 1961 69)
 
 ev le 07.03.1961
 
 (RA/FAO 1961 69)
 
+Abrogé par arrêté du 20.06.2012
+
+132.15.1-01
+
+modif. en
 bloc le 20.02.1961
+
 Cette modiﬁcation résulte du décret du 20.02.1961 sur la fusion des Communes de Bussy-sur-Morges et Chardonney-sur-Morges, devenues BussyChardonney, dès le 01.04.1961
 Art.
 Alinéa(s)
@@ -1084,22 +1025,18 @@ ev le 21.09.2004
 
 Cette modification résulte du décret du 29.06.2004 sur la fusion des Communes d'Arrissoules et Rovray, devenues Rovray, dès le 01.01.2005
 Art.
-19
-
 Alinéa(s)
+En vigueur le
+Etat
+Modification
+historique
+19
 
 132.15.1-08
 
-En vigueur le
-
 modif. en
 
-Etat
-Modification
-
 (RA/FAO 31.05.2005)
-
-historique
 
 ev le 01.09.2005
 
@@ -1245,16 +1182,20 @@ ev le 01.09.2010
 bloc le 15.06.2010
 Cette modiﬁcation résulte du décret du 15.06.2010 sur la fusion des Communes de Fontanezier, Romairon, Vaugondry et Villars-Burquin, devenues
 Tévenon , dès le 01.07.2011
+
 Art.
+
 Alinéa(s)
+
 En vigueur le
-Etat
 
 Modification
 
 6
 
 132.15.1-15
+
+Etat
 
 modif. en
 
@@ -1396,6 +1337,7 @@ historique
 132.15.1-21
 
 modif. en
+bloc le 09.11.2010
 
 (RA/FAO 19.11.2010)
 
@@ -1403,28 +1345,21 @@ ev le 01.01.2011
 
 (RA/FAO 14.01.2011)
 
-bloc le 09.11.2010
 Actes liés
 Cette modification résulte du décret du 09.11.2010 sur la fusion des Communes d'Avenches et Oleyres, devenues Avenches, dès le 01.07.2011
-
 Art.
-
 Alinéa(s)
-
 En vigueur le
-
+Etat
+Modification
+historique
 3
 
 132.15.1-22
 
-modif. en
-
-Etat
-Modification
-
 (RA/FAO 19.11.2010)
 
-historique
+modif. en
 
 ev le 01.01.2011
 
@@ -1444,9 +1379,9 @@ historique
 
 132.15.1-23
 
-modif. en
-
 (RA/FAO 19.11.2010)
+
+modif. en
 
 ev le 01.01.2011
 
@@ -1463,6 +1398,108 @@ Modification
 historique
 15
 
+132.15.1-24
+
+(RA/FAO 19.04.2011)
+
+modif. en
+
+ev le 01.06.2011
+
+(RA/FAO 10.06.2011)
+
+bloc le 05.04.2011
+Cette modiﬁcation résulte du décret du 05.04.2011 sur la fusion des Communes de Champvent, Essert-sous-Champvent et Villars-sous-Champvent,
+devenues Champvent, dès le 01.01.2012
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+Modification
+historique
+19
+
+132.15.1-25
+
+(RA/FAO 19.04.2011)
+
+modif. en
+
+ev le 01.06.2011
+
+(RA/FAO 10.06.2011)
+
+bloc le 05.04.2011
+Cette modification résulte du décret du 05.04.2011 sur la fusion des Communes de Donneloye et Prahins, devenues Donneloye, dès le 01.01.2012
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+Modification
+historique
+19
+
+132.15.1-26
+
+(RA/FAO 19.04.2011)
+
+modif. en
+
+ev le 01.06.2011
+
+(RA/FAO 10.06.2011)
+
+bloc le 05.04.2011
+Cette modiﬁcation résulte du décret du 05.04.2011 sur la fusion des Communes de Bussigny-sur-Oron, Châtillens, Chesalles-sur-Oron, Ecoteaux,
+Oron-la-Ville, Oron-le-Châtel, Palézieux, Les Tavernes, Les Thioleyres et Vuibroye, devenues Oron, dès le 01.01.2012
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+Modification
+historique
+14
+
+132.15.1-27
+
+(RA/FAO 19.04.2011)
+
+modif. en
+
+ev le 01.06.2011
+
+(RA/FAO 10.06.2011)
+
+bloc le 05.04.2011
+Cette modification résulte du décret du 05.04.2011 sur la fusion des Communes de Les Cullayes et Servion, devenues Servion, dès le 01.01.2012
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+01.06.2010
+Modification
+historique
+14
+
+132.15.1-99
+
+(RA/FAO 29.06.2012)
+
+acte
+
+ev le 01.07.2012
+
+abrogé le 20.06.2012
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+
+(RA/FAO 29.06.2012)
+
 132.15.1
 
 Tableau des commentaires (TDiCom)
@@ -1471,5 +1508,5 @@ en vigueur
 
 lien vers acte en vigueur
 
-Tableau des 19 districts et des 339 communes du Canton de Vaud (TDiCom)
+Tableau des 19 districts et des 326 communes du Canton de Vaud (TDiCom)
 du 16.06.1952
