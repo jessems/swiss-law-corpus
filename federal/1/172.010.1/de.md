@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2011-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110515/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110515-de-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 15. Mai 2011)
+vom 25. November 1998 (Stand am 1. Juni 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47 und 57g Absatz 1 des Regierungs- und
@@ -2603,13 +2603,13 @@ Eidgenössische Fachkommission für biologische Sicherheit
 Eidgenössische Ethikkommission für die Biotechnologie im Ausserhumanbereich
 Eidgenössische Natur- und Heimatschutzkommission
 Eidgenössische Kommission für nukleare Sicherheit
+Fachkommission für Umwelttoxikologie
 
 61
 
-Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Fassung gemäss Ziff. II
-Abs. 1 der V vom 30. Juni 2010 (AS 2010 3175). Siehe auch die UeB dieser Änd. hievor.
-Bereinigt gemäss Ziff. I der V vom 20. Okt. 2010, in Kraft seit 1. Dez. 2010
-(AS 2010 4961).
+Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Fassung gemäss Ziff. II Abs.
+1 der V vom 30. Juni 2010 (AS 2010 3175). Siehe auch die UeB dieser Änd. hievor. Bereinigt gemäss Ziff. I der V vom 20. Okt. 2010 (AS 2010 4961) und vom 20. April 2011,
+in Kraft seit 1. Juni 2011 (AS 2011 1941).
 
 41
 
@@ -2622,7 +2622,6 @@ Organisation der Bundesverwaltung
 
 Ausserparlamentarische Kommission
 
-Fachkommission für Umwelttoxikologie
 Kommission Nukleare Entsorgung
 Kommission für Anschlussbedingungen für erneuerbare Energien
 VBS
@@ -2649,6 +2648,11 @@ Leitender Ausschuss für die eidgenössischen
 Lebensmittelinspektor-Prüfungen
 Prüfungskommission für die Lebensmittelchemiker-Prüfungen
 Prüfungskommission für die Lebensmittelinspektor-Prüfungen
+Prüfungskommission für Chiropraktik
+Prüfungskommission für Humanmedizin
+Prüfungskommission für Pharmazie
+Prüfungskommission für Veterinärmedizin
+Prüfungskommission für Zahnmedizin
 
 EFD
 
@@ -2667,7 +2671,18 @@ Vorschulung
 Eidgenössische Kommission für Ingenieur-Geometerinnen
 und -Geometer
 
+62
+
+42
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
 1.3
+
+172.010.1
 
 Einstufung G1, Taggeld 200 Franken
 
@@ -2680,24 +2695,8 @@ EDA
 
 Beratende Kommission für internationale
 Entwicklungszusammenarbeit
-
-62
-
-42
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-Zuständiges
-Departement
-
-172.010.1
-
-Ausserparlamentarische Kommission
-
 Schweizerische UNESCO-Kommission
+
 EDI
 
 Arbeitsgruppe Influenza
@@ -2734,12 +2733,6 @@ Kommission der Schweizerischen Nationalbibliothek
 Kommission für die Bundesstatistik
 Kommission für die Förderung der Ausbildung junger Auslandschweizerinnen und Auslandschweizer
 Kommission für die Statistik der Unfallversicherung
-Schweizerisches nationales Komitee des Codex Alimentarius
-
-EFD
-
-Kommission für die Harmonisierung der direkten Steuern des
-Bundes, der Kantone und der Gemeinden
 43
 
 172.010.1
@@ -2751,8 +2744,14 @@ Organisation der Bundesverwaltung
 
 Ausserparlamentarische Kommission
 
+Schweizerisches nationales Komitee des Codex Alimentarius
+EFD
+
+Kommission für die Harmonisierung der direkten Steuern des
+Bundes, der Kantone und der Gemeinden
 Schlichtungskommission nach Gleichstellungsgesetz
 MWST-Konsultativgremium
+
 EJPD
 
 Eidgenössische Kommission für das Messwesen
@@ -2789,12 +2788,6 @@ Landwirtschaftlicher Forschungsrat
 Schweizerisches FAO-Komitee
 Tripartite Kommission des Bundes im Rahmen der flankierenden
 Massnahmen zum freien Personenverkehr
-Zollexpertenkommission
-
-UVEK
-
-Eidgenössische Arbeitszeitgesetzkommission
-Eidgenössische Kommission für Lufthygiene
 
 44
 
@@ -2807,10 +2800,16 @@ Departement
 
 Ausserparlamentarische Kommission
 
+Zollexpertenkommission
+UVEK
+
+Eidgenössische Arbeitszeitgesetzkommission
+Eidgenössische Kommission für Lufthygiene
 Eidgenössische Kommission für Lärmbekämpfung
 Fachkommission für die VOC-Lenkungsabgabe
 Kommission für Forschung im Strassenwesen
 Nationale Plattform Naturgefahren
+
 VBS
 
 Ausschuss Telematik
