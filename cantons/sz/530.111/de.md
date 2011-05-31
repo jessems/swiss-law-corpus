@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "530.111"
 title: "Vollzugsverordnung zur Verordnung über die Schadenwehr"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/81845/de"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/81846/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16604"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ k) Spitäler, Kliniken und dergleichen, Internate, Kinder-, Alters- und Pflegehe
 l) Kirchen, Schulhäuser, Turn- und Sporthallen;
 m) Flüssiggas-Lager und Abfüllanlagen;
 n) Indoorfeuerwerke.
-SRSZ 1.2.2009
+SRSZ 1.2.2012
 
 1
 
@@ -163,7 +163,7 @@ B. Stützpunktfeuerwehren
 
 Als Stützpunktfeuerwehren des Types A werden die Feuerwehren der Gemeinden
 Schwyz und Freienbach, und als Stützpunktfeuerwehren des Types B die Feuerwehren der Bezirke Küssnacht und Einsiedeln bestimmt.
-SRSZ 1.2.2009
+SRSZ 1.2.2012
 
 3
 
@@ -172,17 +172,16 @@ SRSZ 1.2.2009
 
 2. Entschädigung
 
+1
 Der Kanton entschädigt die Gemeinden für die Betriebskosten der Stützpunktfeuerwehren anteilsmässig mit einer jährlichen Kostenpauschale. Diese richtet
 sich nach den Aufgaben und den im Durchschnitt über mehrere Jahre ausgewiesenen Mehrkosten der Stützpunktfeuerwehren.
 2
 Der Standortvorteil wird angemessen in Abzug gebracht.
-1
 
 § 14 8
 
 3. Kostentragung bei Einsätzen
 
-1
 Leisten die Stützpunktfeuerwehren den Feuerwehren anderer Gemeinden Hilfe,
 können sie den Einsatzgemeinden für die Kosten der Verpflegung und des
 Verbrauchsmaterials Rechnung stellen. Die übrigen Einsatzkosten sind durch die
@@ -190,6 +189,55 @@ Beitragsleistungen des Kantons nach § 13 und § 17 Abs. 2 Buchstabe c abgegolte
 2
 Vorbehalten bleibt die Überwälzung von Einsatzkosten an den Verursacher
 nach § 14 der Verordnung über die Schadenwehr.
+1
+
+C. Alarmierung 9
+§ 14a 10
+
+Geltungsbereich
+
+Die Alarmierung gilt für:
+a) alle Feuerwehren im Kanton Schwyz;
+b) alle weiteren Einsatzformationen, die von der Alarmzentrale des Kantons
+Schwyz aufgeboten werden.
+§ 14b 11
+
+Zuständigkeiten
+a) Amtsstellen
+
+Die Einsatzzentrale der Kantonspolizei ist die kantonale Alarmzentrale.
+Das Amt für Militär, Feuer- und Zivilschutz besorgt die weiteren Vollzugsaufgaben im Zusammenhang mit dem Betrieb der Alarmierung, soweit kein anderes
+Organ als zuständig erklärt wird.
+1
+2
+
+§ 14c 12
+
+b) Departement
+
+Das Sicherheitsdepartement erlässt Richtlinien über:
+a) den Betrieb der Alarmierung;
+b) das Alarmierungsaufgebot der Feuerwehren und der weiteren Einsatzformationen;
+c) die Kompetenzen, Abläufe und Mittel zur Übermittlung der Alarmmeldungen
+und Erreichbarkeit der Bereitschafts- und Einsatzdienste.
+2
+Die Anforderungen und die Beschaffung der Kommunikations- bzw. Alarmierungsmittel richten sich im Übrigen nach dem Raum- und Ausrüstungskonzept
+für die Feuerwehren.
+1
+
+4
+
+530.111
+§ 14d 13
+
+Finanzierung
+
+1
+Die Wartungs-, Unterhalts-, Alarmierungs- und Abonnementskosten für den
+Betrieb der Alarmierung auf der Einsatzzentrale werden nach Anzahl der einzelnen Anschlüsse auf die aufgeschalteten Organisationen verteilt.
+2
+Für die Beschaffung der Alarmierungsmittel werden Beiträge des Kantons
+gemäss dem Raum- und Ausrüstungskonzept für die Feuerwehren ausgerichtet.
 
 III. Kantonsbeiträge
 § 15
@@ -215,20 +263,16 @@ ist.
 Kleingeräte, Unterhalt und Betrieb sind nicht beitragsberechtigt.
 1
 
-§ 17 9
+§ 17 14
 
 3. Beitragshöhe
 
+1
 Der Grundbeitrag an beitragsberechtigte Bau- und Beschaffungsvorhaben der
 Gemeinden beträgt 25 % der Normkosten.
 2
 Zum Grundbeitrag wird ein Zusatzbeitrag zugesichert und ausgerichtet, wenn
 ein regionaler Nutzen erzielt werden kann. Der Zusatzbeitrag beträgt:
-1
-
-4
-
-530.111
 a) 10 % für jene Bau- und Beschaffungsvorhaben, die zufolge der vertraglichen
 Zusammenarbeit der Feuerwehren mehrerer Gemeinden einmalig erforderlich
 sind;
@@ -236,21 +280,28 @@ b) 20 % für jene Bau- und Beschaffungsvorhaben, die zufolge des Zusammenschluss
 sind;
 c) 25 % für die Bau- und Beschaffungsvorhaben von Stützpunktfeuerwehren,
 die sie für ihre besonderen Aufgaben benötigen.
-§ 18 10
+
+§ 18 15
 
 4. Beitragsverfahren
 a) Gesuch
 
 1
 Die Gesuche um Kantonsbeiträge sind dem Amt für Militär, Feuer- und Zivilschutz einzureichen.
-2
+
+SRSZ 1.2.2012
+
+5
+
+530.111
 Das Amt für Militär, Feuer- und Zivilschutz prüft die Gesuche und kann dazu
 die erforderlichen Unterlagen verlangen.
 3
 Eingabefrist für Beitragszusicherungen für das Folgejahr ist jeweils der
 31. März.
+2
 
-§ 19 11
+§ 19 16
 
 b) Beitragszusicherung
 
@@ -261,11 +312,10 @@ sichert die Kantonsbeiträge zu.
 Mit dem Bau darf erst begonnen und Beschaffungen dürfen erst vorgenommen
 werden, wenn die Zusicherung des Regierungsrates erfolgt ist. Wird diese Bedingung nicht eingehalten, entfällt die Beitragsberechtigung.
 
-§ 20 12
+§ 20 17
 
 c) Auszahlung
 
-1
 Das Amt für Militär, Feuer- und Zivilschutz weist nach der Inbetriebnahme des
 Baus, der Fahrzeuge oder Geräte die Auszahlung der Kantonsbeiträge an. Es
 kann zuvor eine Bauabnahme durchführen oder die Einhaltung von technischen
@@ -275,23 +325,19 @@ Die Auszahlung kann in Teilbeträgen erfolgen und richtet sich nach den verfügb
 3
 Zur Auszahlung gelangt der zugesicherte Kantonsbeitrag unabhängig davon, ob
 Mehr- oder Minderkosten entstanden sind.
+1
 
-§ 21 13
+§ 21 18
 
 d) Auflagen
 
-1
 Fahrzeuge und Geräte, an die Kantonsbeiträge ausgerichtet worden sind, müssen für kantonale Ausbildungskurse unentgeltlich zur Verfügung gestellt werden.
 2
 Das Amt für Militär, Feuer- und Zivilschutz darf Einblick in die Schlussabrechnungen von Bauten und Beschaffungen verlangen.
+1
 
-SRSZ 1.2.2009
-
-5
-
-530.111
 IV. Anerkennung von technischen Vorschriften
-§ 22 14
+§ 22 19
 
 Brandschutznorm
 
@@ -299,12 +345,15 @@ Die von der Interkantonalen Vereinigung zum Abbau technischer Handelshemmnisse (
 2004, werden als grundsätzlich verbindlich erklärt.
 
 V. Zuständigkeit
-§ 23 15
+§ 23 20
 
 1. Departement
 
 Das Sicherheitsdepartement ist zuständiges Departement.
-§ 24 16
+6
+
+530.111
+§ 24 21
 
 2. Amt
 
@@ -329,23 +378,20 @@ Die Feuerwehrreglemente der Gemeinden sind bis zum Inkrafttreten der Verordnung 
 
 2. Schlussbestimmungen
 
-1
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt auf den 1. Januar 1996 in Kraft.17
+Sie tritt auf den 1. Januar 1996 in Kraft.22
 3
 Mit dem Inkrafttreten dieser Vollzugsverordnung werden die Ausführungsvorschriften zur Verordnung über die Feuerpolizei und das Feuerwehrwesen im
-Kanton Schwyz vom 24. Februar 197518 aufgehoben.
+Kanton Schwyz vom 24. Februar 197523 aufgehoben.
+1
 
 1
-GS 19-30 mit Änderungen vom 30. März 1999 (GS 19-392), vom 5. November 2002 (GS 20337), vom 3. November 2004 (GS 20-602) und vom 17. Juni 2008 (GS 22-22u).
+GS 19-30 mit Änderungen vom 30. März 1999 (GS 19-392), vom 5. November 2002 (GS 20337), vom 3. November 2004 (GS 20-602), vom 17. Juni 2008 (GS 22-22u) und vom 17. Mai
+2011 (GS 23-5).
 2
 SRSZ 530.110.
-
-6
-
-530.111
 3
 Bst. a und b in der Fassung vom und Bst. n neu eingefügt am 3. November 2004; bisherige
 Bst. b bis l wurden zu Bst. c bis m.
@@ -360,28 +406,44 @@ Abs. 3 in der Fassung vom 17. Juni 2008.
 8
 Fassung vom 5. November 2002.
 9
-Fassung vom 5. November 2002.
+Neu eingefügt am 17. Mai 2011.
 10
-Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+Neu eingefügt am 17. Mai 2011.
 11
-Abs. 1 in der Fassung vom 17. Juni 2008.
+Neu eingefügt am 17. Mai 2011.
 12
-Abs. 1 in der Fassung vom 17. Juni 2008.
+Neu eingefügt am 17. Mai 2011.
 13
-Abs. 2 in der Fassung vom 17. Juni 2008.
+Neu eingefügt am 17. Mai 2011.
 14
-Fassung vom 3. November 2004.
+Fassung vom 5. November 2002.
 15
-Fassung vom 17. Juni 2008.
+Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
 16
-Fassung vom 17. Juni 2008.
+Abs. 1 in der Fassung vom 17. Juni 2008.
 17
-Die Änderungen vom 30. März 1999 sind am 1. Januar 1999, vom 5. November 2002 am
-15. November 2002 (Abl 2002 1892), vom 3. November 2004 am 1. Januar 2005 und vom 17.
-Juni 2008 am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
-18
-GS 16-663.
+Abs. 1 in der Fassung vom 17. Juni 2008.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2012
 
 7
+
+530.111
+18
+
+Abs. 2 in der Fassung vom 17. Juni 2008.
+Fassung vom 3. November 2004.
+20
+Fassung vom 17. Juni 2008.
+21
+Fassung vom 17. Juni 2008.
+22
+Die Änderungen vom 30. März 1999 sind am 1. Januar 1999, vom 5. November 2002 am
+15. November 2002 (Abl 2002 1892), vom 3. November 2004 am 1. Januar 2005, vom 17.
+Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 17. Mai 2011 am 1. Juni 2011 (Abl
+2011 1065) in Kraft getreten.
+23
+GS 16-663.
+19
+
+8
