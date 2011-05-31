@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/101796/de"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/101799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19802"
 format: "pdf"
 ---
@@ -32,31 +32,30 @@ b) trifft sie Massnahmen zur Verhinderung, Verfolgung und Aufklärung von
 Straftaten und wirkt bei der Strafuntersuchung mit;
 c) erfüllt sie andere ihr durch die Gesetzgebung übertragene Aufgaben.
 3
-Die Polizei vollzieht das Ordnungsbussengesetz des Bundes und die
-dazugehörende Ordnungsbussenverordnung.
-
+Die Polizei vollzieht3)
+a) das Ordnungsbussengesetz des Bundes und die dazugehörende Ordnungsbussenverordnung;
+GS 29, 11
+BGS 111.1
+3)
+Fassung gemäss Änderung vom 24. Febr. 2011 (GS 31, 131); in Kraft am 1. Juni 2011.
 1)
 2)
 
-GS 29, 11
-BGS 111.1
-
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2011 – 14
 
 512.1
+b) die Interkantonale Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009 (ViCLAS-Konkordat).
+4
 Zum Schutz privater Rechte wird die Polizei ausnahmsweise tätig, wenn
 a) es die Gesetzgebung vorsieht oder
 b) deren Bestand glaubhaft gemacht wird und
 c) der Schutz durch ein Gericht oder eine Verwaltungsbehörde nicht rechtzeitig zu erlangen ist und
 d) die Gefährdung oder Störung erheblich ist.
-4
-
 §2
 Subsidiaritätsprinzip
 Die Polizei wird im Rahmen ihres Aufgabenbereichs nur tätig, wenn nicht
 ein anderes Organ zuständig ist und dessen Vertreter im Einzelfall nicht erreichbar sind.
-
 2. Abschnitt
 
 Polizeiliches Handeln
@@ -77,8 +76,7 @@ Polizei nur diejenigen treffen, welche die einzelne Person oder die Allgemeinhei
 Eine Massnahme oder der polizeiliche Zwang darf nicht zu einem Nachteil führen, der zum angestrebten Erfolg vorher erkennbar in einem Missverhältnis steht.
 4
 Eine Massnahme ist aufzuheben oder polizeilicher Zwang zu beenden,
-wenn der Zweck erreicht ist oder es sich zeigt, dass er nicht erreicht werden
-kann.
+wenn der Zweck erreicht ist oder es sich zeigt, dass er nicht erreicht werden kann.
 5
 Grausame, erniedrigende oder beleidigende Behandlungen sind verboten.
 2
@@ -125,7 +123,7 @@ nicht überwiegende öffentliche oder private Interessen entgegenstehen.
 Die Information der Öffentlichkeit über hängige Strafverfahren richtet
 sich nach den Bestimmungen der Strafprozessordnung.
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2011 – 14
 
 512.1
 B. Polizeiliche Massnahmen
@@ -207,7 +205,7 @@ d) Zurückführung
 Die Polizei kann eine Person, die sie in Gewahrsam genommen hat und
 wieder entlässt, an ihre Wohnadresse zurückführen oder auf deren Kosten zurückführen lassen.
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2011 – 14
 
 512.1
 § 16
@@ -287,7 +285,7 @@ b) falls dieses Einverständnis nicht vorliegt und die Durchsuchung keinen
 Aufschub duldet in Anwesenheit einer medizinischen Fachperson mit
 gleichem Geschlecht wie die zu durchsuchende Person.
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2011 – 14
 
 512.1
 § 21
@@ -360,7 +358,7 @@ Sobald die Voraussetzungen für die Sicherstellung weggefallen sind,
 wird das Tier oder die Sache der Person herausgegeben, bei der das Tier oder
 die Sache sichergestellt wurde.
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2011 – 14
 
 512.1
 2
@@ -437,7 +435,7 @@ Tiere oder Sachen beschädigen;
 c) begründeten Fluchtverdacht erregt oder wenn zu befürchten ist, sie könnte befreit werden;
 d) gegen Anwesende Drohungen ausstösst, deren unmittelbare Verwirklichung zu befürchten ist;
 11
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2011 – 14
 
 512.1
 e) als gefährlich bekannt ist oder als gefährlich erscheint;
@@ -517,7 +515,7 @@ Soweit es sich nicht um die Ausfällung von Ordnungsbussen handelt,
 rapportiert die Polizei ihre Amtshandlungen und Abklärungen zuhanden der
 zuständigen Organe.
 13
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2011 – 14
 
 512.1
 § 40
@@ -595,7 +593,7 @@ oder auf Gesuch hin erteilt wird.
 GS 20, 693 (BGS 162.1)
 
 15
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2011 – 14
 
 512.1
 5. Abschnitt
