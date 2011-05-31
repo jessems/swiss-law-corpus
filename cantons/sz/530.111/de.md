@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "530.111"
 title: "Vollzugsverordnung zur Verordnung über die Schadenwehr"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/81845/de"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/81846/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16604"
 format: "pdf-layout"
 ---
@@ -130,6 +130,37 @@ Als Stützpunktfeuerwehren des Types A werden die Feuerwehren der Gemeinden Schw
 
 <sup>2</sup> Vorbehalten bleibt die Überwälzung von Einsatzkosten an den Verursacher nach § 14 der Verordnung über die Schadenwehr.
 
+## C. Alarmierung[^9]
+
+###### § 14a[^10] Geltungsbereich
+
+Die Alarmierung gilt für:
+
+- a) alle Feuerwehren im Kanton Schwyz;
+- b) alle weiteren Einsatzformationen, die von der Alarmzentrale des Kantons Schwyz aufgeboten werden.
+
+###### § 14b[^11] Zuständigkeiten – a) Amtsstellen
+
+<sup>1</sup> Die Einsatzzentrale der Kantonspolizei ist die kantonale Alarmzentrale.
+
+<sup>2</sup> Das Amt für Militär, Feuer- und Zivilschutz besorgt die weiteren Vollzugsaufgaben im Zusammenhang mit dem Betrieb der Alarmierung, soweit kein anderes Organ als zuständig erklärt wird.
+
+###### § 14c[^12] b) Departement
+
+<sup>1</sup> Das Sicherheitsdepartement erlässt Richtlinien über:
+
+- a) den Betrieb der Alarmierung;
+- b) das Alarmierungsaufgebot der Feuerwehren und der weiteren Einsatzformationen;
+- c) die Kompetenzen, Abläufe und Mittel zur Übermittlung der Alarmmeldungen und Erreichbarkeit der Bereitschafts- und Einsatzdienste.
+
+<sup>2</sup> Die Anforderungen und die Beschaffung der Kommunikations- bzw. Alarmierungsmittel richten sich im Übrigen nach dem Raum- und Ausrüstungskonzept für die Feuerwehren.
+
+###### § 14d[^13] Finanzierung
+
+<sup>1</sup> Die Wartungs-, Unterhalts-, Alarmierungs- und Abonnementskosten für den Betrieb der Alarmierung auf der Einsatzzentrale werden nach Anzahl der einzelnen Anschlüsse auf die aufgeschalteten Organisationen verteilt.
+
+<sup>2</sup> Für die Beschaffung der Alarmierungsmittel werden Beiträge des Kantons gemäss dem Raum- und Ausrüstungskonzept für die Feuerwehren ausgerichtet.
+
 # III. Kantonsbeiträge
 
 ###### § 15 1. Grundlage
@@ -144,7 +175,7 @@ Als Stützpunktfeuerwehren des Types A werden die Feuerwehren der Gemeinden Schw
 
 <sup>2</sup> Kleingeräte, Unterhalt und Betrieb sind nicht beitragsberechtigt.
 
-###### § 17[^9] 3. Beitragshöhe
+###### § 17[^14] 3. Beitragshöhe
 
 <sup>1</sup> Der Grundbeitrag an beitragsberechtigte Bau- und Beschaffungsvorhaben der Gemeinden beträgt 25 % der Normkosten.
 
@@ -154,7 +185,7 @@ Als Stützpunktfeuerwehren des Types A werden die Feuerwehren der Gemeinden Schw
 - b) 20 % für jene Bau- und Beschaffungsvorhaben, die zufolge des Zusammenschlusses der Feuerwehren mehrerer Gemeinden einmalig erforderlich sind;
 - c) 25 % für die Bau- und Beschaffungsvorhaben von Stützpunktfeuerwehren, die sie für ihre besonderen Aufgaben benötigen.
 
-###### § 18[^10] 4. Beitragsverfahren – a) Gesuch
+###### § 18[^15] 4. Beitragsverfahren – a) Gesuch
 
 <sup>1</sup> Die Gesuche um Kantonsbeiträge sind dem Amt für Militär, Feuer- und Zivilschutz einzureichen.
 
@@ -162,13 +193,13 @@ Als Stützpunktfeuerwehren des Types A werden die Feuerwehren der Gemeinden Schw
 
 <sup>3</sup> Eingabefrist für Beitragszusicherungen für das Folgejahr ist jeweils der 31. März.
 
-###### § 19[^11] b) Beitragszusicherung
+###### § 19[^16] b) Beitragszusicherung
 
 <sup>1</sup> Nach der Prüfung stellt das Sicherheitsdepartement Antrag. Der Regierungsrat sichert die Kantonsbeiträge zu.
 
 <sup>2</sup> Mit dem Bau darf erst begonnen und Beschaffungen dürfen erst vorgenommen werden, wenn die Zusicherung des Regierungsrates erfolgt ist. Wird diese Bedingung nicht eingehalten, entfällt die Beitragsberechtigung.
 
-###### § 20[^12] c) Auszahlung
+###### § 20[^17] c) Auszahlung
 
 <sup>1</sup> Das Amt für Militär, Feuer- und Zivilschutz weist nach der Inbetriebnahme des Baus, der Fahrzeuge oder Geräte die Auszahlung der Kantonsbeiträge an. Es kann zuvor eine Bauabnahme durchführen oder die Einhaltung von technischen Anforderungen kontrollieren.
 
@@ -176,7 +207,7 @@ Als Stützpunktfeuerwehren des Types A werden die Feuerwehren der Gemeinden Schw
 
 <sup>3</sup> Zur Auszahlung gelangt der zugesicherte Kantonsbeitrag unabhängig davon, ob Mehr- oder Minderkosten entstanden sind.
 
-###### § 21[^13] d) Auflagen
+###### § 21[^18] d) Auflagen
 
 <sup>1</sup> Fahrzeuge und Geräte, an die Kantonsbeiträge ausgerichtet worden sind, müssen für kantonale Ausbildungskurse unentgeltlich zur Verfügung gestellt werden.
 
@@ -184,17 +215,17 @@ Als Stützpunktfeuerwehren des Types A werden die Feuerwehren der Gemeinden Schw
 
 # IV. Anerkennung von technischen Vorschriften
 
-###### § 22[^14] Brandschutznorm
+###### § 22[^19] Brandschutznorm
 
 Die von der Interkantonalen Vereinigung zum Abbau technischer Handelshemmnisse (IVTH) beschlossenen Brandschutzvorschriften, Ausgabe vom 10. Juni 2004, werden als grundsätzlich verbindlich erklärt.
 
 # V. Zuständigkeit
 
-###### § 23[^15] 1. Departement
+###### § 23[^20] 1. Departement
 
 Das Sicherheitsdepartement ist zuständiges Departement.
 
-###### § 24[^16] 2. Amt
+###### § 24[^21] 2. Amt
 
 Das Amt für Militär, Feuer- und Zivilschutz ist zuständiges Amt.
 
@@ -212,11 +243,11 @@ Das Amt für Militär, Feuer- und Zivilschutz ist zuständiges Amt.
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt auf den 1. Januar 1996 in Kraft.[^17]
+<sup>2</sup> Sie tritt auf den 1. Januar 1996 in Kraft.[^22]
 
-<sup>3</sup> Mit dem Inkrafttreten dieser Vollzugsverordnung werden die Ausführungsvorschriften zur Verordnung über die Feuerpolizei und das Feuerwehrwesen im Kanton Schwyz vom 24. Februar 1975[^18] aufgehoben.
+<sup>3</sup> Mit dem Inkrafttreten dieser Vollzugsverordnung werden die Ausführungsvorschriften zur Verordnung über die Feuerpolizei und das Feuerwehrwesen im Kanton Schwyz vom 24. Februar 1975[^23] aufgehoben.
 
-[^1]: GS 19-30 mit Änderungen vom 30. März 1999 (GS 19-392), vom 5. November 2002 (GS 20-337), vom 3. November 2004 (GS 20-602) und vom 17. Juni 2008 (GS 22-22u).
+[^1]: GS 19-30 mit Änderungen vom 30. März 1999 (GS 19-392), vom 5. November 2002 (GS 20-337), vom 3. November 2004 (GS 20-602), vom 17. Juni 2008 (GS 22-22u) und vom 17. Mai 2011 (GS 23-5).
 [^2]: SRSZ 530.110.
 [^3]: Bst. a und b in der Fassung vom und Bst. n neu eingefügt am 3. November 2004; bisherige Bst. b bis l wurden zu Bst. c bis m.
 [^4]: Fassung vom 17. Juni 2008.
@@ -224,13 +255,18 @@ Das Amt für Militär, Feuer- und Zivilschutz ist zuständiges Amt.
 [^6]: Abs. 3 in der Fassung vom 17. Juni 2008.
 [^7]: Abs. 3 in der Fassung vom 17. Juni 2008.
 [^8]: Fassung vom 5. November 2002.
-[^9]: Fassung vom 5. November 2002.
-[^10]: Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
-[^11]: Abs. 1 in der Fassung vom 17. Juni 2008.
-[^12]: Abs. 1 in der Fassung vom 17. Juni 2008.
-[^13]: Abs. 2 in der Fassung vom 17. Juni 2008.
-[^14]: Fassung vom 3. November 2004.
-[^15]: Fassung vom 17. Juni 2008.
-[^16]: Fassung vom 17. Juni 2008.
-[^17]: Die Änderungen vom 30. März 1999 sind am 1. Januar 1999, vom 5. November 2002 am 15. November 2002 (Abl 2002 1892), vom 3. November 2004 am 1. Januar 2005 und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
-[^18]: GS 16-663.
+[^9]: Neu eingefügt am 17. Mai 2011.
+[^10]: Neu eingefügt am 17. Mai 2011.
+[^11]: Neu eingefügt am 17. Mai 2011.
+[^12]: Neu eingefügt am 17. Mai 2011.
+[^13]: Neu eingefügt am 17. Mai 2011.
+[^14]: Fassung vom 5. November 2002.
+[^15]: Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+[^16]: Abs. 1 in der Fassung vom 17. Juni 2008.
+[^17]: Abs. 1 in der Fassung vom 17. Juni 2008.
+[^18]: Abs. 2 in der Fassung vom 17. Juni 2008.
+[^19]: Fassung vom 3. November 2004.
+[^20]: Fassung vom 17. Juni 2008.
+[^21]: Fassung vom 17. Juni 2008.
+[^22]: Die Änderungen vom 30. März 1999 sind am 1. Januar 1999, vom 5. November 2002 am 15. November 2002 (Abl 2002 1892), vom 3. November 2004 am 1. Januar 2005, vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 17. Mai 2011 am 1. Juni 2011 (Abl 2011 1065) in Kraft getreten.
+[^23]: GS 16-663.
