@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.1"
 title: "Gesetz über die Organisation der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/161.1/versions/77/show_as_json"
+version: "2011-06-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/161.1/versions/479/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20357"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Zivil- und Strafrechtspflege
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 26. August 2010 (Stand 1. Januar 2011)
+Vom 26. August 2010 (Stand 1. Juni 2011)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -382,6 +382,8 @@ beschliesst:
 
 <sup>1</sup> Die Funktion des Zwangsmassnahmengerichts wird durch eine Einzelrichterin oder einen Einzelrichter des Strafgerichts wahrgenommen. Die Geschäftsordnung regelt die Einzelheiten.
 
+<sup>2</sup> Das Zwangsmassnahmengericht ist auch zuständig für die Verlängerung der Löschungsfrist in Fällen erheblicher Wiederholungsgefahr gemäss Art. 13 Abs. 1 Bst. b ViCLAS-Konkordat[^11]. \*
+
 ###### § 34 Jugendgericht
 
 <sup>1</sup> Das Strafgericht nimmt die Funktion des Jugendgerichts im Sinne von Art. 7 JStPO wahr. Es beurteilt erstinstanzlich alle Straftaten, die nicht in die Zuständigkeit anderer Behörden fallen.
@@ -426,7 +428,7 @@ beschliesst:
 
 ###### § 39 Ernennung, Zuständigkeit, Organisation
 
-<sup>1</sup> Für Streitigkeiten aus einem Arbeitsvertrag gemäss Schweizerischem Obligationenrecht (OR)[^11] besteht eine besondere Schlichtungsbehörde (Schlichtungsbehörde Arbeitsrecht) für das gesamte Kantonsgebiet. Die Mitglieder werden vom Obergericht gewählt.
+<sup>1</sup> Für Streitigkeiten aus einem Arbeitsvertrag gemäss Schweizerischem Obligationenrecht (OR)[^12] besteht eine besondere Schlichtungsbehörde (Schlichtungsbehörde Arbeitsrecht) für das gesamte Kantonsgebiet. Die Mitglieder werden vom Obergericht gewählt.
 
 <sup>2</sup> Die Schlichtungsbehörde Arbeitsrecht steht unter der Aufsicht des Obergerichts.
 
@@ -434,7 +436,7 @@ beschliesst:
 
 ###### § 40 Streitigkeiten nach dem Gleichstellungsgesetz
 
-<sup>1</sup> Für Streitigkeiten nach dem Gleichstellungsgesetz (GlG) vom 24. März 1995[^12] ernennt das Obergericht auf Vorschlag der Arbeitgeber- und Arbeitnehmerorganisationen je vier Vertreterinnen und Vertreter der Arbeitgeberund Arbeitnehmerseite.
+<sup>1</sup> Für Streitigkeiten nach dem Gleichstellungsgesetz (GlG) vom 24. März 1995[^13] ernennt das Obergericht auf Vorschlag der Arbeitgeber- und Arbeitnehmerorganisationen je vier Vertreterinnen und Vertreter der Arbeitgeberund Arbeitnehmerseite.
 
 <sup>2</sup> Die Schlichtungsbehörde handelt und beschliesst in diesen Fällen als Spruchkörper, bestehend aus einem Mitglied der Schlichtungsbehörde als Vorsitzende oder Vorsitzender und je einer Vertretung der Arbeitgeber- und Arbeitnehmerseite.
 
@@ -652,7 +654,7 @@ beschliesst:
 
 ###### § 60 Grundsatz
 
-<sup>1</sup> Das Finanz- und Rechnungswesen der Zivil- und Strafjustiz richtet sich grundsätzlich nach dem Finanzhaushaltgesetz (FHG)[^13].
+<sup>1</sup> Das Finanz- und Rechnungswesen der Zivil- und Strafjustiz richtet sich grundsätzlich nach dem Finanzhaushaltgesetz (FHG)[^14].
 
 ###### § 61 Zuständigkeit
 
@@ -704,7 +706,7 @@ beschliesst:
 - d) die Mitgliedschaft im Verwaltungsgericht;
 - e) die Funktionen mit staatsanwaltschaftlicher Befugnis;
 - f) die Funktion als Gerichtsschreiberin oder Gerichtsschreiber;
-- g) die Leitung der Ämter und Abteilungen gemäss dem Gesetz über die Organisation der Staatsverwaltung[^14];
+- g) die Leitung der Ämter und Abteilungen gemäss dem Gesetz über die Organisation der Staatsverwaltung[^15];
 - h) die Mitgliedschaft in einer Schlichtungsbehörde;
 - i) die Ausübung des Berufes einer Rechtsanwältin oder eines Rechtsanwalts im Sinne des BGFA;
 - j) die Tätigkeit in einem Schiedsgericht, welches in die Zuständigkeit der Zivilgerichtsbarkeit des Kantons Zug fällt oder fallen könnte.
@@ -782,7 +784,7 @@ beschliesst:
 
 <sup>1</sup> Die subsidiäre Aufsichtsbeschwerde ist zulässig gegen Amtspflichtverletzungen und ungebührliches Verhalten der Justizbehörden mit Ausnahme der Polizei, soweit nicht ein anderes Rechtsmittel oder ein Rechtsbehelf zulässig ist.
 
-<sup>2</sup> Die Zuständigkeit des Kantonsrats zur Behandlung von Oberaufsichtsbeschwerden bleibt vorbehalten[^15].
+<sup>2</sup> Die Zuständigkeit des Kantonsrats zur Behandlung von Oberaufsichtsbeschwerden bleibt vorbehalten[^16].
 
 ###### § 75 Beschwerdebefugnis
 
@@ -819,7 +821,7 @@ beschliesst:
 - c) Vollzugsverfügungen der Jugendanwältinnen und Jugendanwälte sowie der Gerichtskasse;
 - d) Verfügungen betreffend Kostenerlassgesuche.
 
-<sup>2</sup> Für das Verfahren gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes[^16].
+<sup>2</sup> Für das Verfahren gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes[^17].
 
 ### 3.5.4. Administrativuntersuchung
 
@@ -832,7 +834,7 @@ beschliesst:
 <sup>3</sup> Eine Administrativuntersuchung ist nicht zulässig, wenn
 
 - a) der Verdacht auf eine strafbare Handlung besteht; in diesem Fall reicht die Justizverwaltungsabteilung bei der Staatsanwaltschaft Strafanzeige ein oder beauftragt eine für diesen Fall als besondere Staatsanwältin oder besonderer Staatsanwalt ernannte Person mit der Durchführung einer Voruntersuchung;
-- b) in der gleichen Sache eine Beschwerde, eine subsidiäre Aufsichtsbeschwerde oder ein Verfahren nach dem Verantwortlichkeitsgesetz[^17] hängig ist.
+- b) in der gleichen Sache eine Beschwerde, eine subsidiäre Aufsichtsbeschwerde oder ein Verfahren nach dem Verantwortlichkeitsgesetz[^18] hängig ist.
 
 ###### § 81 Eröffnung, Durchführung
 
@@ -957,7 +959,7 @@ beschliesst:
 
 ###### § 90 Akteneinsicht im abgeschlossenen Verfahren
 
-<sup>1</sup> Nach Abschluss des Verfahrens richten sich die Auskunftserteilung und die Einsicht in die Akten nach der Datenschutzgesetzgebung. Die Einsicht in archivierte Akten richtet sich nach dem Archivgesetz vom 29. Januar 2004[^18].
+<sup>1</sup> Nach Abschluss des Verfahrens richten sich die Auskunftserteilung und die Einsicht in die Akten nach der Datenschutzgesetzgebung. Die Einsicht in archivierte Akten richtet sich nach dem Archivgesetz vom 29. Januar 2004[^19].
 
 ## 5.2. Informationsaustausch unter Zuger Behörden
 
@@ -970,7 +972,7 @@ beschliesst:
 
 <sup>2</sup> Die Behörden der Zivil- und Strafrechtspflege haben unter den gleichen Voraussetzungen Anspruch auf die Herausgabe von Akten und die Erteilung von Auskünften seitens der übrigen Behörden des Kantons und der Gemeinden.
 
-<sup>3</sup> In Zweifelsfällen wird die Ermächtigung zur Aktenedition und zur Auskunftserteilung gemäss § 29 Abs. 3 des Personalgesetzes[^19] bzw. gemäss § 13 des Gemeindegesetzes[^20] erteilt.
+<sup>3</sup> In Zweifelsfällen wird die Ermächtigung zur Aktenedition und zur Auskunftserteilung gemäss § 29 Abs. 3 des Personalgesetzes[^20] bzw. gemäss § 13 des Gemeindegesetzes[^21] erteilt.
 
 <sup>4</sup> Die Ermächtigung ist endgültig.
 
@@ -978,7 +980,7 @@ beschliesst:
 
 ###### § 92
 
-<sup>1</sup> Der vereinfachte Informationsaustausch mit Schengen Staaten zum Zwecke der Verhütung und Verfolgung von strafbaren Handlungen richtet sich sinngemäss nach den Bestimmungen des Bundesgesetzes über den Informationsaustausch zwischen den Strafverfolgungsbehörden des Bundes und denjenigen der anderen Schengen-Staaten vom 12. Juni 2009 (Schengen Informationsaustausch-Gesetz, SlaG)[^21].
+<sup>1</sup> Der vereinfachte Informationsaustausch mit Schengen Staaten zum Zwecke der Verhütung und Verfolgung von strafbaren Handlungen richtet sich sinngemäss nach den Bestimmungen des Bundesgesetzes über den Informationsaustausch zwischen den Strafverfolgungsbehörden des Bundes und denjenigen der anderen Schengen-Staaten vom 12. Juni 2009 (Schengen Informationsaustausch-Gesetz, SlaG)[^22].
 
 <sup>2</sup> Die Polizei nimmt die Aufgaben der kantonalen Anlaufstelle wahr. Sie nimmt alle Anfragen entgegen und leitet sie an die zuständige Strafverfolgungsbehörde zur direkten Beantwortung weiter.
 
@@ -1079,7 +1081,7 @@ beschliesst:
 
 ###### § 102
 
-<sup>1</sup> Die StPO findet auf die Verfolgung von Straftaten des Übertretungsstrafrechts Anwendung, das Behörden des Kantons Zug in Anwendung von Art. 335 StGB erlassen haben, insbesondere auf das Polizeistrafgesetz[^22]. Vorbehalten bleiben die Bestimmungen über das Ordnungsbussenverfahren.
+<sup>1</sup> Die StPO findet auf die Verfolgung von Straftaten des Übertretungsstrafrechts Anwendung, das Behörden des Kantons Zug in Anwendung von Art. 335 StGB erlassen haben, insbesondere auf das Polizeistrafgesetz[^23]. Vorbehalten bleiben die Bestimmungen über das Ordnungsbussenverfahren.
 
 ## 7.2. Ermächtigung zur Strafverfolgung
 
@@ -1097,7 +1099,7 @@ beschliesst:
 
 <sup>1</sup> Die Polizei ist zuständig für das Erheben von Ordnungsbussen
 
-- a) nach dem Ordnungsbussengesetz (OBG) vom 24. Juni 1970[^23] und den zugehörigen Verordnungen;
+- a) nach dem Ordnungsbussengesetz (OBG) vom 24. Juni 1970[^24] und den zugehörigen Verordnungen;
 - b) nach den Ordnungsbussenvorschriften in kantonalen Gesetzen oder in gemeindlichen Reglementen.
 
 <sup>2</sup> Die Ordnungsbussen für disziplinwidriges Verhalten im Verfahren gemäss ZPO, StPO und JStPO werden vom zuständigen Gericht oder von der Staatsanwaltschaft erhoben.
@@ -1140,7 +1142,7 @@ beschliesst:
 
 ###### § 111 Verfahren vor dem Kantonsrat
 
-<sup>1</sup> Das Verfahren vor dem Kantonsrat richtet sich nach der Geschäftsordnung des Kantonsrats[^24].
+<sup>1</sup> Das Verfahren vor dem Kantonsrat richtet sich nach der Geschäftsordnung des Kantonsrats[^25].
 
 ###### § 112 Widerruf
 
@@ -1195,7 +1197,7 @@ beschliesst:
 
 <sup>2</sup> Es kann das Konkursamt oder geeignete Dritte mit der Verwertung gemäss Abs. 1 Bst. c beauftragen.
 
-<sup>3</sup> Es ist zuständige kantonale Behörde nach dem Bundesgesetz über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 2004[^25].
+<sup>3</sup> Es ist zuständige kantonale Behörde nach dem Bundesgesetz über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 2004[^26].
 
 ###### § 117 Kostenteilung
 
@@ -1210,6 +1212,10 @@ beschliesst:
 ###### § 119 Vorzeitiger Massnahmenvollzug
 
 <sup>1</sup> Die Bewilligung des vorzeitigen Massnahmenvollzugs setzt die Zustimmung der Vollzugsbehörde voraus.
+
+###### § 119a \* ViCLAS-Konkordat: Meldung
+
+<sup>1</sup> Die Polizei meldet der Leitung der vom Regierungsrat bezeichneten Stelle jene Personen, die im ViCLAS verzeichnet sind und bei welchen eine Freiheitsstrafe oder stationäre Massnahme bevorsteht. Die Leitung meldet den ViCLAS-Koordinierenden der Polizei den Beginn und das Ende von Freiheitsstrafen oder stationären Massnahmen (Art. 13 Abs. 3 in Verbindung mit Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat[^27]).
 
 ## 7.7. Straf- und Massnahmenvollzug bei Jugendlichen
 
@@ -1233,7 +1239,7 @@ beschliesst:
 
 ###### § 123 Mitteilung an die Polizei
 
-<sup>1</sup> Die Strafjustizbehörden teilen der Polizei die rechtskräftige Erledigung von Strafverfahren betreffend Verbrechen und Vergehen mit.
+<sup>1</sup> Die Strafjustizbehörden teilen der Polizei die rechtskräftige Erledigung von Strafverfahren betreffend Vergehen und Verbrechen mit sowie betreffend Übertretungen gemäss ViCLAS-Konkordat. \*
 
 # 8. Schluss- und Übergangsbestimmungen
 
@@ -1259,7 +1265,7 @@ beschliesst:
 
 ## 8.2. Änderung bisherigen Rechts
 
-###### § 128 [^26]
+###### § 128 [^28]
 
 ## 8.3. Aufhebung bisherigen Rechts
 
@@ -1267,21 +1273,21 @@ beschliesst:
 
 <sup>1</sup> Die folgenden Erlasse werden aufgehoben:
 
-- a) Gesetz über die Organisation der Gerichtsbehörden vom 3. Oktober 1940[^27];
-- b) Zivilprozessordnung für den Kanton Zug vom 3. Oktober 1940[^28];
-- c) Strafprozessordung für den Kanton Zug vom 3. Oktober 1940[^29];
-- d) Einführungsgesetz zum Bundesgesetz über internationale Rechtshilfe in Strafsachen vom 31. Januar 1985[^30];
-- e) Einführungsgesetz über die Behörden und das Verfahren in Mietsachen vom 25. Januar 2001[^31];
-- f) Gesetz betreffend Ablösung von Dienstbarkeiten vom 21. Juni 1900[^32].
+- a) Gesetz über die Organisation der Gerichtsbehörden vom 3. Oktober 1940[^29];
+- b) Zivilprozessordnung für den Kanton Zug vom 3. Oktober 1940[^30];
+- c) Strafprozessordung für den Kanton Zug vom 3. Oktober 1940[^31];
+- d) Einführungsgesetz zum Bundesgesetz über internationale Rechtshilfe in Strafsachen vom 31. Januar 1985[^32];
+- e) Einführungsgesetz über die Behörden und das Verfahren in Mietsachen vom 25. Januar 2001[^33];
+- f) Gesetz betreffend Ablösung von Dienstbarkeiten vom 21. Juni 1900[^34].
 
 <sup>2</sup> Der Beitritt zu folgenden interkantonalen Verträgen wird aufgehoben bzw. gekündigt:
 
-- a) Konkordat über die Rechtshilfe und interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^33];
-- b) Konkordat betreffend die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten (cautio judicatum solvi) vom 5./20. November 1903[^34];
-- c) Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 26. April 1974 bzw. 8./9. November 1974[^35];
-- d) Konkordat über die Vollstreckung von Zivilurteilen vom 10. März 1977[^36];
-- e) Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche vom 28. Oktober 1971[^37];
-- f) Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969[^38].
+- a) Konkordat über die Rechtshilfe und interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^35];
+- b) Konkordat betreffend die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten (cautio judicatum solvi) vom 5./20. November 1903[^36];
+- c) Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 26. April 1974 bzw. 8./9. November 1974[^37];
+- d) Konkordat über die Vollstreckung von Zivilurteilen vom 10. März 1977[^38];
+- e) Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche vom 28. Oktober 1971[^39];
+- f) Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969[^40].
 
 ## 8.4. Inkrafttreten
 
@@ -1289,7 +1295,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 KV.
 
-<sup>2</sup> Es tritt zum gleichen Zeitpunkt wie die ZPO, StPO und JStPO in Kraft[^39].
+<sup>2</sup> Es tritt zum gleichen Zeitpunkt wie die ZPO, StPO und JStPO in Kraft[^41].
 
 GS 30, 619
 
@@ -1298,12 +1304,18 @@ GS 30, 619
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 26.08.2010 | 01.01.2011 | Erlass | Erstfassung | GS 30, 619 |
+| 24.02.2011 | 01.06.2011 | § 33 Abs. 2 | eingefügt | GS 31, 131 |
+| 24.02.2011 | 01.06.2011 | § 119a | eingefügt | GS 31, 131 |
+| 24.02.2011 | 01.06.2011 | § 123 Abs. 1 | geändert | GS 31, 131 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.08.2010 | 01.01.2011 | Erstfassung | GS 30, 619 |
+| § 33 Abs. 2 | 24.02.2011 | 01.06.2011 | eingefügt | GS 31, 131 |
+| § 119a | 24.02.2011 | 01.06.2011 | eingefügt | GS 31, 131 |
+| § 123 Abs. 1 | 24.02.2011 | 01.06.2011 | geändert | GS 31, 131 |
 
 [^1]: SR 312.0
 [^2]: SR 272
@@ -1315,32 +1327,34 @@ GS 30, 619
 [^8]: SR 0.275.11
 [^9]: SR 935.61
 [^10]: BGS 163.1
-[^11]: SR 220
-[^12]: SR 151.1
-[^13]: BGS 611.1
-[^14]: BGS 153.1
-[^15]: Kantonsratsbeschluss über die Behandlung von Oberaufsichtsbeschwerden durch den Kantonsrat vom 24. Februar 2005; BGS 141.3
-[^16]: BGS 162.1
-[^17]: BGS 154.11
-[^18]: BGS 152.4
-[^19]: BGS 154.21
-[^20]: BGS 171.1
-[^21]: SR 362.2
-[^22]: BGS 311.1
-[^23]: SR 741.03
-[^24]: BGS 141.1
-[^25]: SR 312.4
-[^26]: Die Änderungen sind in den entsprechenden Erlassen publiziert. Sie werden hier nicht abgedruckt.
-[^27]: GS 14, 187 (BGS 161.1)
-[^28]: GS 14, 219 (BGS 222.1)
-[^29]: GS 14, 297 (BGS 321.1)
-[^30]: GS 22, 633 (BGS 332.61)
-[^31]: GS 27, 81 (BGS 216.3)
-[^32]: GS 8, 249 (BGS 215.21)
-[^33]: GS 24, 359 (BGS 332.2)
-[^34]: SH III S. 286
-[^35]: GS 21, 439 (BGS 231.5)
-[^36]: GS 21, 433 (BGS 231.4)
-[^37]: GS 20, 307 (BGS 231.2)
-[^38]: GS 22, 73 (BGS 222.4)
-[^39]: In-Kraft-Treten am 1. Jan. 2011
+[^11]: BGS 511.2
+[^12]: SR 220
+[^13]: SR 151.1
+[^14]: BGS 611.1
+[^15]: BGS 153.1
+[^16]: Kantonsratsbeschluss über die Behandlung von Oberaufsichtsbeschwerden durch den Kantonsrat vom 24. Februar 2005; BGS 141.3
+[^17]: BGS 162.1
+[^18]: BGS 154.11
+[^19]: BGS 152.4
+[^20]: BGS 154.21
+[^21]: BGS 171.1
+[^22]: SR 362.2
+[^23]: BGS 311.1
+[^24]: SR 741.03
+[^25]: BGS 141.1
+[^26]: SR 312.4
+[^27]: BGS 511.2
+[^28]: Die Änderungen sind in den entsprechenden Erlassen publiziert. Sie werden hier nicht abgedruckt.
+[^29]: GS 14, 187 (BGS 161.1)
+[^30]: GS 14, 219 (BGS 222.1)
+[^31]: GS 14, 297 (BGS 321.1)
+[^32]: GS 22, 633 (BGS 332.61)
+[^33]: GS 27, 81 (BGS 216.3)
+[^34]: GS 8, 249 (BGS 215.21)
+[^35]: GS 24, 359 (BGS 332.2)
+[^36]: SH III S. 286
+[^37]: GS 21, 439 (BGS 231.5)
+[^38]: GS 21, 433 (BGS 231.4)
+[^39]: GS 20, 307 (BGS 231.2)
+[^40]: GS 22, 73 (BGS 222.4)
+[^41]: In-Kraft-Treten am 1. Jan. 2011
