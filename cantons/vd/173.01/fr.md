@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.01"
 title: "LOI d'organisation judiciaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/96863/fr"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/96875/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19064"
 format: "pdf"
 ---
 
-Adopté le 12.12.1979, entrée en vigueur le 01.01.1981 - Etat au 01.01.2011 (en vigueur)
+Adopté le 12.12.1979, entrée en vigueur le 01.01.1981 - Etat au 01.01.2013 (en vigueur)
 
 LOI
 d'organisation judiciaire
@@ -159,14 +159,13 @@ arrête le budget et les comptes de l'ordre judiciaire, pour les soumettre au Gr
 pourvoit aux locaux de l'ordre judiciaire, sous réserve des obligations des communes ;
 assure l'économat de l'ordre judiciaire.
 
-c) Grand Conseil
+c) Grand Conseil 31
 Art. 10
 1
-L'ordre judiciaire est placé sous la haute surveillance du Grand Conseil, à qui le Tribunal cantonal rend chaque année, par
-l'intermédiaire du Conseil d'Etat, un compte général et détaillé de toutes les parties de l'administration judiciaire.
+Le Tribunal cantonal est placé sous la haute surveillance du Grand Conseil.
 2
 
-L'indépendance des jugements est garantie.
+Celle-ci est réglée par une loi spéciale A.
 
 Siège des autorités et des offices judiciaires 13, 19
 a) Lieu
@@ -798,7 +797,7 @@ Si un fait paraissant constituer une infraction pénale est commis en audience, 
 plaintes éventuelles, et une copie de celui-ci est adressée sans délai au Ministère public.
 2
 
-Les dispositions du Code de procédure civile (CPC) Aet du CPP B relatives au faux témoignage sont réservées.
+Les dispositions du Code de procédure civile (CPC) Aet du CPP Brelatives au faux témoignage sont réservées.
 
 Art. 60
 Préséances
@@ -1431,12 +1430,12 @@ compétences. Pour le surplus, l'article 95 s'applique par analogie.
 Art. 110
 Attributions et composition de la justice de paix 19, 29
 1
-La justice de paix est l'autorité tutélaire au sens du Code civil suisse. Elle fonctionne en outre comme autorité compétente,
-sous réserve de recours au Tribunal cantonal :
+La justice de paix est l'autorité tutélaire au sens du Code civil suisse A. Elle fonctionne en outre comme autorité
+compétente, sous réserve de recours au Tribunal cantonal :
 1.
 
 pour prononcer l'interdiction ou pour désigner un tuteur ou un conseil légal, en vertu des articles 311, alinéa 2,
-369, 370, 395 et 397 CC Aet pour ordonner la mainlevée de ces mesures, art. 433 et 439, al. 3 CC ;
+369, 370, 395 et 397 CC et pour ordonner la mainlevée de ces mesures, art. 433 et 439, al. 3 CC ;
 2. pour désigner un tuteur à tout majeur condamné pour un an ou plus à une peine privative de liberté
 (art. 371 CC) et pour lever cette tutelle ;
 3. pour statuer sur les demandes d'interdiction volontaire, de curatelle volontaire ou de désignation volontaire d'un
@@ -1604,7 +1603,7 @@ Tableau des modifications ( LOJV )
 173.01
 
 en vigueur
-Etat au 01.01.2011
+Etat au 01.01.2013
 
 Loi d'organisation judiciaire (LOJV)
 du 12.12.1979
@@ -3509,17 +3508,16 @@ Art.
 42
 
 Alinéa(s)
+
+En vigueur le
+
 4bis
 2
 1
 
-En vigueur le
-02.01.2011
-02.01.2011
-02.01.2011
-02.01.2011
-02.01.2011
-02.01.2011
+173.01-31
+
+modif. en
 
 Etat
 Modification
@@ -3529,9 +3527,62 @@ Modification
 Modification
 Modification
 
+(RA/FAO 22.03.2010)
+
 historique
 historique
 historique
+historique
+historique
+historique
+
+ev le 01.06.2011
+
+(RA/FAO 17.05.2011)
+
+bloc le 08.03.2011
+Actes liés
+Art.
+10
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+173.01-32
+
+modif. en
+
+(RA/FAO 26.06.2012)
+
+ev le 01.01.2013
+
+(RA/FAO 21.08.2012)
+
+bloc le 29.05.2012
+Actes liés
+Art.
+67
+76
+110
+
+Alinéa(s)
+1e
+1
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+
 historique
 historique
 historique
@@ -3564,8 +3615,14 @@ Art. 8
 
 lien vers article
 
-Comm. A : Tarif du 04.12.1984 des frais judiciaires en matière civile ( RSV 270.11.5) et tarif du 07.10.2003
-des frais judiciaires pénaux ( RSV 312.03.1)
+Comm. A : Tarif du 28.09.2010 des frais judiciaires civils ( RSV 270.11.5) et tarif du 28.09.2010 des frais
+judiciaires pénaux ( RSV 312.03.1)
+
+Art. 10
+
+lien vers article
+
+Comm. A : Loi du 08.03.2011 sur la haute surveillance du Tribunal cantonal ( RSV 173.35)
 
 Art. 18a lien vers article
 Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
@@ -3671,12 +3728,12 @@ lien vers article
 Comm. A : Décret du 06.05.2008 ﬁxant le nombre de juges cantonaux et leur taux d'activité ainsi que le
 nombre d'assesseurs de la Cour de deroit administratif et public et de la Cour des assurances
 sociales du Tribunal cantonal pour la législature 2008-2012 (RI 173.01)
-
 Art. 71
 
 lien vers article
 
 Comm. A : Règlement organique du Tribunal cantonal du 13.11.2007 ( RSV 173.31.1)
+
 Art. 72
 
 lien vers article
@@ -3723,13 +3780,13 @@ Art. 83
 
 lien vers article
 
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 83b lien vers article
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 83c lien vers article
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 Comm. B : Règlement du 24.09.1986 sur les offices judiciaires ( RSV 173.01.1)
 
 Art. 84
@@ -3770,7 +3827,6 @@ Comm. B : Cette loi a été abrogée par décret du 25.07.2006 (FAO 25.07.2006),
 
 Art. 110 lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 Comm. B : Loi du 30.11.1910 d'introduction dans le canton de Vaud du Code civil suisse ( RSV 211.01)
 
 Art. 114 lien vers article
@@ -3778,10 +3834,6 @@ Comm. A : Loi du 30.11.1910 d'introduction dans le canton de Vaud du Code civil 
 Comm. B : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 Comm. C : Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour
 dettes et la faillite ( RSV 280.05)
-
-Art. 118 lien vers article
-Comm. A : Tarif du 04.12.1984 des frais judiciaires en matière civile ( RSV 270.11.5) et tarif du 07.10.2003
-des frais judiciaires pénaux ( RSV 312.03.1)
 
 Art. 123 lien vers article
 Comm. A : La loi du 05.12.2001 est entrée en vigueur le 01.10.2004 (FAO 20.08.2004)
@@ -3798,5 +3850,4 @@ Art. 125 lien vers article
 Comm. A : Votation populaire des 1/2.03.1980 (RA 1980 33)
 
 Art. 126 lien vers article
-
 Comm. A : RA 1947 461
