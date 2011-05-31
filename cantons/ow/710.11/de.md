@@ -3,14 +3,15 @@ jurisdiction: "OW"
 number: "710.11"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "1994-09-01"
-source: "https://www.lexfind.ch/tolv/66755/de"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/66756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12985"
 format: "pdf"
 ---
 
 710.11
-Verordnung zum Baugesetz
+Verordnung
+zum Baugesetz
 vom 7. Juli 19941
 
 Der Kantonsrat des Kantons Obwalden
@@ -80,7 +81,8 @@ alle wesentlichen Wirkungen abschliessend enthalten.
 2
 3
 
-LB XXIII, 88
+LB XXIII, 88, geändert durch Nachtrag vom 14. April 2011, in Kraft seit 1. Juni 2011
+(ABl 2011, 687 und 945)
 GDB 710.1
 SR 700
 
@@ -607,9 +609,18 @@ c. zeitlich befristete Bauten und Anlagen sowie Fahrnisbauten;
 d. Einfriedungen über 1.2 m Höhe;
 e. Terrainveränderungen mit einer Aufschüttung oder Abgrabung von
 höchstens 1.2 m und einer veränderten Kubatur von höchstens 1000 m3;
-f. Solaranlagen, Satellitenempfangsantennen und Aussenreklamen mit
-einer Fläche von mehr als 1.0 m2;
-g. unterirdische Werkleitungen.
+f. Parabolantennen
+sowie
+Solaranlagen
+ausgenommen
+in
+Ortsbildschutzgebieten, Umgebungsschutzgebieten oder an geschützten
+Kulturobjekten, sofern diese nicht gemäss Art. 26 Bst. f dieser
+Verordnung bewilligungsfrei sind;7
+g. Aussenreklamen mit einer Fläche von mehr als 1.0 m2, ausgenommen in
+Ortsbildschutzgebieten, Umgebungsschutzgebieten oder an geschützten
+Kulturobjekten;8
+h. unterirdische Werkleitungen.9
 Art. 26
 
 Bewilligungsfreie Bauvorhaben
@@ -627,9 +638,19 @@ e. geringfügige Terrainveränderungen mit einer Aufschüttung oder
 Abgrabung von höchstens 0.8 m und einer veränderten Kubatur von
 höchstens 200 m3, ausgenommen an Orten, wo Schutzinteressen berührt
 werden;
-f. Solaranlagen, Satellitenempfangsantennen und Aussenreklamen mit
-einer Fläche von kleiner als 1.0 m2, ausgenommen an geschützten
-Kulturobjekten und in Ortsbildschutzgebieten.
+f. der Gebäudehülle angepasste Parabolantennen bis zu 1.2 m
+Durchmesser sowie der gleichen Anforderung genügende, nicht
+reflektierende, in die Dachfläche oder das Balkongeländer integrierte
+oder der Dachneigung angepasste Solaranlagen bis zu 12 m2 Fläche,
+ausgenommen in Ortsbildschutzgebieten, Umgebungsschutzgebieten
+oder an geschützten Kulturobjekten;10
+g. Aussenreklamen mit einer Fläche von weniger als 1.0 m2, ausgenommen
+in
+Ortsbildschutzgebieten,
+Umgebungsschutzgebieten
+oder
+an
+geschützten Kulturobjekten.11
 Art. 27
 
 Baugesuch
@@ -638,10 +659,28 @@ Für bewilligungspflichtige Bauvorhaben ist vor Baubeginn ein vom
 Gesuchsteller, Projektverfasser und Grundeigentümer unterschriebenes
 Baugesuch auf amtlichem Formular in der vorgeschriebenen Anzahl
 einzureichen.
+
+7
+8
+9
+10
+11
+
+Geändert durch Nachtrag vom 14. April 2011
+Eingefügt durch Nachtrag vom 14. April 2011
+Bst. geändert durch Nachtrag vom 14. April 2011
+Geändert durch Nachtrag vom 14. April 2011
+Bst. g eingefügt durch Nachtrag vom 14. April 2011
+
+Verordnung zum Baugesetz
+
 Art. 28
-1
+
+710.11
 
 Beilagen
+
+1
 
 Dem Baugesuch sind in der vorgeschriebenen Anzahl beizulegen:
 a. ein Situationsplan (Auszug aus dem nachgeführten Grundbuchplan, ein
@@ -660,11 +699,6 @@ Bodenflächen, Zweckbestimmung der Räume, Energieerzeugungsanlagen und Kamine, 
 projektierten Terrainverlauf mit den wichtigsten Höhenkoten;
 c. ein Plan über die Umgebungsgestaltung im Massstab 1:100, in dem die
 Abstellflächen für Fahrzeuge, die Spielplätze und Freizeitanlagen sowie
-
-Verordnung zum Baugesetz
-
-710.11
-
 weitere für die Beurteilung wichtige Punkte, wie Gewässer, Wald usw.,
 eingezeichnet und vermasst sind;
 d. gegebenenfalls die detaillierte Berechnung der Dichteziffer mit
@@ -721,15 +755,19 @@ Baugesuche werden während zehn Tagen unter Hinweis auf die
 Zonenzuordnung bzw. allfällig benötigte Sonderbewilligungen öffentlich
 aufgelegt und gleichzeitig im Amtsblatt bekanntgemacht. Auf die
 Einsprachemöglichkeit wird hingewiesen.
+
 Art. 30
+1
 
 Vereinfachtes Verfahren
-
-1
 
 Beim vereinfachten Verfahren kann der Gemeinderat ein vereinfachtes
 Baugesuch gestatten, auf einzelne Beilagen und das Baugespann
 verzichten sowie von der öffentlichen Auflage absehen.
+
+Verordnung zum Baugesetz
+
+710.11
 
 2
 
@@ -746,7 +784,7 @@ werden.
 4
 
 Vorbehalten bleiben die bundesrechtlichen Vorschriften für Bauten und
-Anlagen ausserhalb der Bauzone7.
+Anlagen ausserhalb der Bauzone12.
 
 Art. 31
 
@@ -758,21 +796,11 @@ Einsprachen sind innert der Auflagefrist beim Gemeinderat einzureichen.
 Einsprachen, welche einen Sachverhalt in der Zuständigkeit des Kantons
 berühren, werden an die entsprechenden kantonalen Bewilligungsinstanzen
 weitergeleitet.
-
-7
-
-SR 700 (Art. 24 RPG); SR 700.1 (Art. 16 RPV)
-
-Verordnung zum Baugesetz
-
-710.11
-
 2
 
 Über öffentlich-rechtliche Einsprachen wird gleichzeitig mit dem Baugesuch
 entschieden. Der Entscheid ist mit schriftlicher Begründung und
 Rechtsmittelbelehrung zu eröffnen.
-
 3
 
 Privatrechtliche Einsprachen werden auf den Zivilrechtsweg verwiesen.
@@ -800,12 +828,10 @@ Auflagen können als öffentlich-rechtliche Eigentumsbeschränkung im
 Grundbuch angemerkt werden.
 
 4
-
 Die Gemeinden behandeln das Baugesuch in der Regel innert vier Wochen
 nach Abschluss der öffentlichen Auflage bzw. nach Vorliegen der
 kantonalen Bewilligungen. Die kantonalen Bewilligungen sind in der Regel
 innert vier Wochen zu erteilen.
-
 5
 
 Die Gemeinden stellen die Baubewilligung den mitwirkenden kantonalen
@@ -838,7 +864,16 @@ Beschwerden
 
 Baugesuchsteller und Einsprecher können gegen den Entscheid über das
 Baugesuch innert 20 Tagen beim Regierungsrat Beschwerde erheben.
+
+12
+
+SR 700 (Art. 24 RPG); SR 700.1 (Art. 16 RPV)
+
+Verordnung zum Baugesetz
+
 Art. 35
+
+710.11
 
 Baubeginn und Geltungsdauer der Baubewilligung
 
@@ -870,12 +905,7 @@ zweimal um je ein Jahr verlängert werden.
 Bei unvollendeten Bauten ist der Gemeinderat berechtigt, angemessene
 Fristen für die Fertigstellung der von aussen sichtbaren Bauteile
 festzusetzen.
-
-Verordnung zum Baugesetz
-
 Art. 36
-
-710.11
 
 Koordination des Baubewilligungsverfahrens
 
@@ -946,6 +976,11 @@ angefochtene Entscheid und die Beweismittel sind beizulegen.
 
 Genügt die Einsprache oder Beschwerde den Anforderungen nicht, so ist
 eine kurze Nachfrist zur Verbesserung anzusetzen. Die Nachfrist wird mit
+
+Verordnung zum Baugesetz
+
+710.11
+
 der Androhung verbunden, dass nach unbenutztem Fristablauf aufgrund der
 Akten entschieden oder, wenn Rechtsbegehren, Unterschrift oder
 Begründung fehlen, auf das Rechtsmittel nicht eingetreten werde.
@@ -977,16 +1012,12 @@ Bei Bedarf kann die Rechtsmittelinstanz oder das instruierende
 Departement weitere Akten verlangen und, soweit notwendig, einen
 Augenschein oder eine Verhandlung durchführen oder Personen befragen.
 
-Verordnung zum Baugesetz
-
-710.11
-
 IV. Übergangs- und Schlussbestimmungen
 Art. 39
 
 Änderung bisherigen Rechts
 
-Die Naturschutzverordnung vom 30. März 19908 wird wie folgt geändert:
+Die Naturschutzverordnung vom 30. März 199013 wird wie folgt geändert:
 a. Art. 19 und Art. 23:
 Der Begriff Schutzverordnung wird durch Schutzreglement ersetzt.
 b. Art. 29 Abs. 4 (neu):
@@ -1001,40 +1032,27 @@ Art. 40
 Aufhebung bisherigen Rechts
 
 Die dieser Verordnung widersprechenden Bestimmungen werden aufgehoben, namentlich:
-a. die Vollziehungsverordnung zum Baugesetz vom 18. April 19729;
+a. die Vollziehungsverordnung zum Baugesetz vom 18. April 197214;
 b. Art. 5, 6, 13 Abs. 1 sowie 15 bis 21 der Ausführungsbestimmungen zum
 Bundesgesetz
 über
 die
 Raumplanung
 (Übergangsrechtliche
-Schutzmassnahmen) vom 22. Dezember 198710;
+Schutzmassnahmen) vom 22. Dezember 198715;
 c. die Ausführungsbestimmungen über das Verfahren für die kantonale
 Richtplanung gemäss Raumplanungsgesetz (Übergangsrecht) vom
-17. April 198411;
+17. April 198416;
 d. Art. 7 bis 14 der Verordnung über das Reklamewesen vom 4. Januar
-193312;
-e. Art. 38 der Naturschutzverordnung vom 30. März 199013.
-Art. 41
-1
+193317;
+e. Art. 38 der Naturschutzverordnung vom 30. März 199018.
 
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.14
-
-2
-
-Art. 16 Abs. 4 und Art. 32 Abs. 3 dieser Verordnung bedürfen der
-Genehmigung des Bundes15.
-
-8
-9
-10
-11
-12
 13
 14
 15
+16
+17
+18
 
 GDB 786.11
 LB XIII, 364, und XIX, 53
@@ -1042,6 +1060,26 @@ LB XX, 125
 LB XIX, 16
 LB VII, 2, und ABl 1990, 1114
 LB XXI, 13
+
+Verordnung zum Baugesetz
+
+Art. 41
+1
+
+710.11
+
+Inkrafttreten
+
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.19
+
+2
+
+Art. 16 Abs. 4 und Art. 32 Abs. 3 dieser Verordnung bedürfen der
+Genehmigung des Bundes20.
+
+19
+20
+
 Vom Regierungsrat auf 1. September 1994 in Kraft gesetzt
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 20. Oktober
 1994
