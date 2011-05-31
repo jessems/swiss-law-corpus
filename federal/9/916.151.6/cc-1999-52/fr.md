@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Ordonnance de l'OFAG du 7 décembre 1998 sur le catalogue des variétés de céréales, de pommes de terre, de plantes fourragères, de plantes oléagineuses et à fibres ainsi que de betteraves (Ordonnance sur le catalogue des variétés)"
 lang: "fr"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20100601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20100601-fr-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20110601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur le catalogue des variétés de céréales, de pommes de terre,
 de plantes fourragères, de plantes oléagineuses et à fibres
 ainsi que de betteraves1
 (Ordonnance sur le catalogue des variétés)
-du 7 décembre 1998 (Etat le 1er juin 2010)
+du 7 décembre 1998 (Etat le 1er juin 2011)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 4, al. 3, de l’ordonnance du 7 décembre 1998 sur les semences2,
@@ -97,268 +97,313 @@ Catalogue des variétés de céréales
 Liste A:
 Variétés dont la production, la certification et
 la commercialisation des semences sont autorisées en Suisse
-Dénomination de
-la variété
+Dénomination
+de la variété
 
-Enregistrement
+Enregistre- Remarques
+ment
 
-Remarques
-
-Responsable de la sélection conservatrice
+Responsable de la
+sélection conservatrice
 
 1. Avoine/Avena sativa L.
-Avoine de printemps:
-Chantilly
-2001
+Chantilly1
 Ebène
+Expander
+Flämingstell1
+President
+
+2001
 1990
 1995
-Expander
-Flämingstell
 2001
-President
 2003
 
-Avoine à grain blanc 155
-Avoine à grain noir 134
-Avoine à grain jaune 79
-Avoine à grain jaune 84
-Avoine à grain blanc 156
+Avoine à grain blanc, forme de printemps 155
+Avoine à grain noir, forme de printemps 134
+Avoine à grain jaune, forme de printemps 79
+Avoine à grain jaune, forme de printemps 84
+Avoine à grain blanc, forme de printemps 156
 
 2. Orge/Hordeum vulgare L.
-Orge d’automne:
 Antonia
+Bacon
 Baretta
+Estana
 Estérel
+Eunova
 Hiberna
 Jasmin
 Landi
 Lomerit
-Ludmilla
 Plaisant
+Taiga
 
 1999
+1996
 1995
+2002
 1997
+2001
 1995
 1996
 1997
 2002
-2003
 1993
+1997
 
-2 rangs
-2 rangs
-6 rangs
-2 rangs
-2 rangs
-6 rangs
-6 rangs
-6 rangs
-6 rangs
+Forme d`automne, 2 rangs
+Forme de printemps, 2 rangs
+Forme d`automne, 2 rangs
+Forme de printemps, 2 rangs
+Forme d`automne, 6 rangs
+Forme de printemps, 2 rangs
+Forme d`automne, 2 rangs
+Forme d`automne, 2 rangs
+Forme d`automne, 6 rangs
+Forme d`automne, 6 rangs
+Forme d`automne, 6 rangs
+Forme de printemps, 2 rangs
 
 131
+139
 129
+79
 131
+154
 11
 120
 150
 151
-123
 54
-
-Orge de printemps:
-Bacon
-Célinka1
-Estana
-Eunova
-Taiga
-
-1996
-1998
-2002
-2001
-1997
-
-2 rangs
-2 rangs
-2 rangs
-2 rangs
-2 rangs
-
-139
-35
-79
-154
 11
 
-3. Seigle/Secale cereale L.
-Seigle d’automne:
-Matador
-Picasso
-
-6
-
-2002
-2000
+Forme d`automne
+Forme d`automne
 
 102
 84
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 17 mai 2010, en vigueur depuis le
-1er juin 2010 (RO 2010 2083).
+3. Seigle/Secale cereale L.
+Matador
+Picasso
+
+2002
+2000
+
+4. Blé tendre (blé)/Triticum aestivum L.
+Albis
+Aletsch
+Allalin
+Altare
+Arbola
+Arina
+Arolla
+Ataro
+Balmi
+Boval2
+6
+
+1983
+2004
+2004
+2010
+1994
+1981
+2003
+2004
+1994
+1990
+
+Forme de printemps
+Forme de printemps
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme de printemps
+Forme d`automne
+
+41
+41
+41
+41
+41
+41
+41
+56
+41
+41
+
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 11 mai 2011, en vigueur depuis le
+1er juin 2011 (RO 2011 2151).
 
 3
 
 916.151.6
 
-Dénomination de
-la variété
-
 Agriculture
 
-Enregistrement
+Dénomination
+de la variété
 
-Remarques
+Enregistre- Remarques
+ment
 
-Responsable de la sélection conservatrice
+Responsable de la
+sélection conservatrice
 
-4. Blé tendre (blé)/Triticum aestivum L.
-Blé d’automne:
-Allalin
-Arbola
-Arina
-Arolla
-Ataro
-Boval2
 Cambrena
-Camino
+Campanin
+Campioni
+Carasso
 Caroti
+Casana
 Cassia
+Cervino
 CH Camedo
+CH Campala
 CH Claro
 CH Combin
+CH Matro
 CH Nara
+CH Rubli
 Cimetta
 Clivio
 Delloro
+Digana
 Drifter
+Fiorina
 Fluela
 Forel
 Galaxie
+Greina
+Jazzi
 Laurin
 Levis
 Logia
 Lona
+Lorenzo
 Luteus
+Magno
 Mayen
+Molera
 Molinera
 Muretto
 Muveran
+Nadro
 Orsino
 Orzival
 Pegassos
 Piotta
+Pizol
 Pollux
+Prosa
 Rigi
 Runal
-Säntis
 Scaletta
 Scaro
 Segor
+Sella
 Sertori
 Siala
-Suretta
-Tamaro
-Taneda
-Tengri
-Terza
-Tirone
-Titlis
-Wiwa
-Zinal
+Simano
+Soliat
 
-4
-
-2004
-1994
-1981
-2003
-2004
-1990
 2009
-1993
 2010
+2011
+2005
+2010
+2006
+2007
+2011
+2007
+2008
+2007
+2007
+2009
 2007
 2007
 2007
 2007
 2007
-2007
-2007
-2007
+2011
 2002
+2001
 2006
 2007
 1991
+1994
+2011
 2006
 1997
 2006
 1994
+2011
 2010
+2011
 2007
+1997
 2010
 2007
 2004
+2002
 1997
 2010
 1998
 2004
+1997
 2004
+2011
 2004
 1995
-2003
 2005
 2006
 2003
-2009
-2005
-2009
-1992
-1997
 2007
-1996
-2002
-1996
+2009
 2005
-2003
+2011
+2010
 
 41
 41
 41
 41
-56
-41
-41
-41
 265
-56
-41
-41
-41
-41
 41
 56
+41
+41
+41
+41
+41
+41
+41
+41
+41
+56
+41
 41
 152
 41
 41
+41
 116
+41
+41
 56
 41
 41
 41
+41
 265
+41
+41
+41
 41
 41
 41
@@ -367,14 +412,8 @@ Zinal
 41
 121
 41
-56
-41
-41
-41
 41
 56
-41
-41
 41
 41
 41
@@ -383,74 +422,120 @@ Zinal
 41
 41
 41
-56
 41
+41
+41
+
+4
+
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme alternative
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme de printemps
 
 916.151.6
 
 Catalogue des variétés
 
-Dénomination de
-la variété
+Dénomination
+de la variété
 
-Enregistrement
+Enregistre- Remarques
+ment
 
-Blé de printemps:
-Albis
-Aletsch
-Altare
-Balmi
-Campanin
-Carasso
-Casana
-CH Campala
-CH Matro
-CH Rubli
-Fiorina
-Greina
-Lona
-Molera
-Nadro
-Pizol
-Sella
-Soliat
+Responsable de la
+sélection conservatrice
+
+Stanga
+Suretta
+Tamaro
+Taneda
+Tanelin
+Tengri
 Terri
+Terza
+Tirone
+Titlis
 Togano
 Toronit
 Trovat
+Wiwa
+Zinal
 
-1983
-2004
-2010
-1994
-2010
-2005
-2006
-2008
+2011
 2009
-2007
-2001
-1994
-1991
+1992
 1997
+2011
+2007
+2010
+1996
 2002
-1997
-2007
-2010
-2010
+1996
 2004
 1996
 2008
-
-Remarques
-
-Responsable de la sélection conservatrice
+2005
+2003
 
 41
 41
 41
 41
 41
+56
 41
 41
 41
@@ -458,29 +543,37 @@ Responsable de la sélection conservatrice
 41
 41
 41
+56
 41
-41
-41
-41
-41
-41
-41
-41
-41
-41
+
+Forme de printemps
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme de printemps
+Forme de printemps
+Forme de printemps
+Forme d`automne
+Forme d`automne
 
 5. Epeautre/Triticum spelta L.
 Alkor
 2002
-Balmegg
 1995
+Balmegg
 Hubel
 1992
-1990
 Lueg
+1990
 Oberkulmer Rotkorn 1948
-Ostar
 1995
+Ostar
 Ostro
 1978
 Sertel
@@ -505,31 +598,53 @@ Titan
 56
 
 6. Triticale/X Triticosecale Wittm.
-Triticale d’automne:
 Bedretto
-2003
 Blenio
-2003
 Brio
-1991
 Dorena
-2007
-1998
 Hybridel
 Lamberto
-2002
 Méridal
+Prader
+Sandro
+Sirius
+Timbo
+Trado
+Trado
+Trialdo
+Tridel
+
+2003
+2003
+1991
+2007
+1998
+2002
 1992
 1997
-Prader
-Sirius
+1992
 1995
-Timbo
 1998
-Trado
 1998
-Tridel
+1998
+2011
 1994
+
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme d`automne
+forme d`automne
+Forme de printemps
+Forme d`automne
+Forme d`automne
 
 41
 41
@@ -543,34 +658,21 @@ Tridel
 41
 41
 41
+41
+41
+41
 
 5
 
 916.151.6
 
-Dénomination de
-la variété
-
-Agriculture
-
-Enregistrement
-
-Remarques
-
-Responsable de la sélection conservatrice
-
-Triticale de printemps:
-Sandro
-1992
-Trado
-1998
 Dénomination
 de la variété
 
+Agriculture
+
 Inscription
 
-41
-41
 Type
 d’utilisation*
 
@@ -578,17 +680,18 @@ Région
 Précocité
 d’examen**
 
-Responsable de la sélection
-conservatrice
+Responsable de la
+sélection conservatrice
 
 M.G.
-M.G.
 M.E.
+M.G.
+M.G.
 M.G./M.E.
 M.G.
-M.G.
-M.G.
 M.E.
+ligne
+ligne
 ligne
 M.G.
 M.G.
@@ -596,7 +699,6 @@ M.E.
 M.E.
 M.G.
 M.G.
-M.G.
 M.E.
 M.E.
 M.E.
@@ -614,8 +716,9 @@ N
 S
 N
 N
-S
 N
+–
+–
 –
 N
 N
@@ -628,48 +731,48 @@ N
 N
 N
 N
-N
 S
 N
 N
 N
 N
 
-83
 132
 
 7. Maïs/Zea mays L.
-Alibi Anjou 2301
 Banguy
 
-1999
 1996
 
-Benicia
-Birko
+Birko1
+
 Cecilia
+Ceresia
+Delcampo
 Delizia
 DSP5145C1ms
-Eurostar
+DSP5145F3ms
+DSP5145X1ms
+Eurostar1
 Fjord2
 Gavott
-Justina
-Kuxxar
-LG 22221
+Justina1
+Kuxxar1
 LG 22752
 
-1999
-2001
 2001
 1995
+2011
+2011
 2009
 2010
+2011
+2011
 2001
 2000
 2002
 2001
 2001
-1999
 2000
 
 Maeva
@@ -699,21 +802,21 @@ Tiago
 
 6
 
-mi-précoce
 mi-tardive
 mi-précoce
+précoce
+tardive
 mi-précoce
 mi-tardive
 précoce
-tardive
-Précoe
+–
+–
 –
 mi-tardive
 mi-précoce
 mi-tardive
 précoce
 tardive
-mi-précoce
 mi-tardive
 mi-précoce
 précoce
@@ -726,9 +829,11 @@ précoce
 précoce
 précoce
 
-107
 116
 106
+41
+41
+41
 41
 41
 164
@@ -736,7 +841,6 @@ précoce
 78
 107
 116
-83
 83
 41
 163
@@ -754,8 +858,8 @@ N:
 aptitude à la culture principale testée au nord des Alpes
 S:
 aptitude à la culture principale testée au sud des Alpes
-Retirée: commercialisable jusqu’au 1er juin 2011
-Retirée: commercialisable jusqu’au 1er juin 2012
+retirée; commercialisable jusqu’au 1er juin 2013
+retirée; commercialisable jusqu’au 1er juin 2012
 
 916.151.6
 
@@ -768,10 +872,10 @@ Dénomination de la variété
 
 Enregistrement
 
-Responsable de la sélection conservatrice
+Responsable de la
+sélection conservatrice
 
 1. Blé tendre (blé)/Triticum aestivum L.
-Blé de printemps:
 Valbona
 Cornera
 Quantum
@@ -784,6 +888,28 @@ Toretta
 2006
 2008
 
+Forme de printemps
+Forme de printemps
+Forme de printemps
+Forme de printemps
+Forme de printemps
+
+41
+41
+41
+41
+41
+
+Forme de printemps
+Forme de printemps
+Forme d`automne
+Forme de printemps
+Forme d`automne
+Forme de printemps
+Forme de printemps
+
+41
+41
 41
 41
 41
@@ -791,20 +917,11 @@ Toretta
 41
 
 2. Triticale/X Triticosecale Wittm.
-Triticale d’automne:
-Fangio
-Granador
-
-2005
-2005
-
-41
-41
-
-Triticale de printemps:
 Abaco
 Activo
 Fangio
+Fangio
+Granador
 Granador
 Vidor
 
@@ -812,23 +929,19 @@ Vidor
 1998
 2005
 2005
+2005
+2005
 2007
 
-41
-41
-41
-41
-41
+3. Maïs/Zea mays L.
+DSP 5008C13
+DSP 2550D2
 
 2005
 2006
 
 41
 41
-
-3. Maïs/Zea mays L.
-DSP 5008C13
-DSP 2550D2
 
 7
 
@@ -847,35 +960,38 @@ Enregistrement
 
 Remarques
 
-Responsable de la sélection conservatrice
+Responsable de la
+sélection conservatrice
 
 Pommes de terre/Solanum tuberosum
-Variétés précoces:
-Agata
-2001
-Amandine1
-1999
-
-Variété potagère
-
-3
-55
-
-Variétés mi-précoces:
+Agata1
 Appell2
-2000
 Artis2
-2000
-Blaue St. Galler 2007
-Fontane
-2001
-Naturella
-2001
-2000
+Blaue St. Galler
+Fontane1
+Naturella1
 Sempra2
 Victoria2
+
+2001
+2000
+2000
+2007
+2001
+2001
+2000
 2000
 
+précoce
+mi-précoce
+mi-précoce
+mi-précoce
+mi-précoce
+mi-précoce
+mi-précoce
+mi-précoce
+
+3
 139
 141
 254
@@ -884,22 +1000,16 @@ Victoria2
 141
 33
 
-Variétés mi-tardives à tardives:
-1999
-Lady Rosetta1
-
-18
-
 1
 2
 
-Retirée: commercialisable jusqu’au 1er juin 2011
-Retirée: commercialisable jusqu’au 1er juin 2012
+retirée; commercialisable jusqu’au 1er juin 2013
+retirée; commercialisable jusqu’au 1er juin 2012
 
 7
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 17 mai 2010, en vigueur depuis le
-1er juin 2010 (RO 2010 2083).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 11 mai 2011, en vigueur depuis le
+1er juin 2011 (RO 2011 2151).
 
 8
 
@@ -921,7 +1031,8 @@ Enregistrement
 
 Remarques
 
-Responsable de la sélection conservatrice
+Responsable de la
+sélection conservatrice
 
 1. Graminées/Graminea
 Agrostide blanche/Agrostis gigantea Roth
@@ -942,16 +1053,8 @@ Bromus catharticus/Bromus catharticus Vahl
 Bromus sitchensis/Bromus sitchensis Trin.
 –
 Dactyle/Dactylis glomerata L.
-Variétés précoces et mi-précoces:
 Barexcel
 2004
-Reda
-1976
-
-193
-162
-
-Variétés mi-tardives et tardives:
 Beluga
 2008
 Foly
@@ -960,11 +1063,15 @@ Foly
 Greenly
 Prato
 1986
+Reda
+1976
 
-162
-116
-116
-196
+précoce et mi-précoce
+mi-tardive et tardive
+mi-tardive et tardive
+mi-tardive et tardive
+mi-tardive et tardive
+précoce et mi-précoce
 
 Fétuque élevée/Festuca arundinacea Schreber
 Barolex
@@ -973,24 +1080,30 @@ Belfine
 2005
 Dulcia
 2005
-Elfina
 1991
+Elfina1
 Molva
 2004
 Otaria
 2009
 
+8
+
+193
+162
+116
+116
+162
+162
 262
 162
 116
-196
+162
 162
 162
 
-8
-
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 17 mai 2010, en vigueur depuis le
-1er juin 2010 (RO 2010 2083).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 11 mai 2011, en vigueur depuis le
+1er juin 2011 (RO 2011 2151).
 
 9
 
@@ -1005,7 +1118,8 @@ Enregistrement
 
 Remarques
 
-Responsable de la sélection conservatrice
+Responsable de la
+sélection conservatrice
 
 Fétuque ovine/Festuca ovina L.
 –
@@ -1024,8 +1138,8 @@ Preval
 202
 162
 162
-196
-196
+162
+162
 
 Fétuque rouge/Festuca rubra L.
 –
@@ -1044,10 +1158,12 @@ Ellire
 Gemini
 Lipurus
 Meribel
+Midas
 Morunga
 Oryx
 Rangifer
 Vicugna
+Zebra
 Zebu
 
 2000
@@ -1057,10 +1173,12 @@ Zebu
 2000
 1995
 1995
+2011
 2010
 2000
 2000
 1995
+2011
 2000
 
 162
@@ -1070,6 +1188,8 @@ Zebu
 202
 162
 202
+162
+162
 162
 162
 162
@@ -1079,26 +1199,25 @@ Zebu
 Ray-grass Westerwold:
 Adrenalin
 2010
-Barcomet
 2001
-2
-2001
-Barspirit
+Barcomet1
+1
 Ducado
 2001
-Labelle
+Labelle1
 2001
+1
 2001
 Licherry
 Peleton
 2001
+1
 Sabroso
 2001
 2001
 Speedyl
 
 116
-193
 193
 147
 83
@@ -1108,35 +1227,41 @@ Speedyl
 116
 
 Ray-grass anglais/Lolium perenne L.
-Variétés précoces:
+2001
+tardive
+Acento1
+Alligator
+2001
+tardive
 Arara
-Arion
+2007
+précoce
+1991
+précoce
+Arion1
 Arolus
+2007
+précoce
 Artesia
+2006
+précoce
+précoce
 Arvella
+2001
 Arvicola
-Cavia
-Lacerta
+1996
+précoce
+
+147
+162
+162
+162
+162
+162
+162
+162
 
 10
-
-2007
-1991
-2007
-2006
-2001
-1996
-1996
-1996
-
-162
-162
-162
-162
-162
-162
-162
-162
 
 916.151.6
 
@@ -1149,52 +1274,54 @@ Enregistrement
 
 Remarques
 
-Responsable de la sélection conservatrice
+Responsable de la
+sélection conservatrice
 
+Barmetra1
+Calibra
+Cavia
+Fetione1
+Lacerta
 Lipresso
+Premium
+Proton
 Salamandra
 
 2001
 2001
-
-182
-162
-
-Variétés tardives:
-Acento
-Alligator
-Barmetra
-Calibra
-Fetione
-Premium
-Proton
-Vercade1
-
+1996
 2001
-2001
-2001
-2001
+1996
 2001
 2001
 2001
 2001
 
-147
-162
+tardive
+tardive
+précoce
+tardive
+précoce
+précoce
+tardive
+tardive
+précoce
+
 193
 192
+162
 194
+162
+182
 21
 192
-205
+162
 
 Ray-grass hybride/Lolium x boucheanum Kunth
-Antilope
 1995
-Barsilo
-2000
-2010
+Antilope
 Daboya
+2010
 Delicial
 2000
 Dorcas
@@ -1203,21 +1330,26 @@ Ibex
 2000
 Leonis
 2005
-Marmota
 2001
+Marmota1
 Ocadia
 2010
+Palmata
+2011
 Redunca
 1995
 Rusa
 2000
+Sorex
+2011
 Tirna
 2000
 
 162
-193
 162
 116
+162
+162
 162
 162
 162
@@ -1256,10 +1388,10 @@ Filla
 2001
 2001
 Fraver
-OS-88
+OS-881
 2001
-Vanda
 2001
+Vanda1
 
 116
 209
@@ -1280,20 +1412,22 @@ Enregistrement
 
 Remarques
 
-Responsable de la sélection conservatrice
+Responsable de la
+sélection conservatrice
 
 Esparcette/Onobrychis viciifolia Scop.
-1992
+Perdix
+2011
 Perly
+1992
 
-196
+162
+162
 
 Pois protéagineux/Pisum sativum L.
 2000
 Algarve2
 Athos2
-2000
-Baccara
 2000
 2
 2000
@@ -1314,15 +1448,15 @@ Faust2
 2
 2000
 Florette
-Inovert2
+2
+Inovert
+2000
+Javlo2
 2000
 2
-Javlo
 2000
-2000
-Laser2
-2
-Lumina
+Laser
+Lumina2
 2000
 2
 Major
@@ -1335,7 +1469,6 @@ Nitouche
 
 214
 215
-35
 35
 216
 21
@@ -1354,18 +1487,24 @@ Nitouche
 Trèfle d’Alexandrie/Trifolium alexandrinum L.
 Elite II
 2001
-219
 1980
-pour 1 seule coupe 222
+pour 1 seule coupe
 Tabor
 2001
-223
-Tigri
+Tigri1
 Winner
 2001
+
+219
+222
+223
 224
+
 Trèfle violet/Trifolium pratense L.
-Longue durée diploïde:
+1999
+Astur
+Carbo
+2010
 Corvus
 1999
 Dafila
@@ -1374,56 +1513,88 @@ Formica
 1993
 2008
 Fregata
-Lestris
-2009
-Merula
-2004
-Milvus
-1993
-Pavo
-2003
-Pica
-1999
-
-162
-162
-162
-162
-162
-162
-162
-162
-162
-
-Longue durée tétraploïde:
-1999
-Astur
 Larus
 1999
-Temara1
-1972
-
-162
-162
-162
-
-Courte durée diploïde:
-Merviot
-1988
-Mont Calme2
-1970
-
-202
-196
-
-Courte durée tétraploïde:
+Lestris
+2009
 Maro
 1998
+Merula
+2004
+Merviot
+1988
+Milvus
+1993
+Mont Calme2
+1970
+Pastor
+2011
+Pavo
+2003
 Tedi
 1998
 
+Longue durée, tétraploïde
+Longue durée, tétraploïde
+Longue durée, diploïde
+Longue durée, diploïde
+Longue durée, diploïde
+Longue durée, diploïde
+Longue durée, tétraploïde
+Longue durée, diploïde
+Courte durée, tétraploïde
+Longue durée, diploïde
+Courte durée, diploïde
+Longue durée, diploïde
+Courte durée, diploïde
+Longue durée, diploïde
+Longue durée, diploïde
+Courte durée, tétraploïde
+
+162
+162
+162
+162
+162
+162
+162
+162
 228
+162
+202
+162
+196
+162
+162
 193
+
+Trèfle blanc/Trifolium repens L.
+2000
+Apis
+Bombus
+2000
+Fiona
+2008
+Hebe
+2000
+Pepsi
+2009
+1987
+Regal
+
+grosses feuilles
+grosses feuilles
+grosses feuilles
+Feuilles petites à moyens
+Feuilles petites à moyen
+grosses feuilles
+
+162
+162
+162
+139
+192
+231
 
 12
 
@@ -1438,67 +1609,51 @@ Enregistrement
 
 Remarques
 
-Responsable de la sélection conservatrice
+Responsable de la
+sélection conservatrice
 
-Trèfle blanc/Trifolium repens L.
-Variétés à feuilles petites à moyennes:
-Hebe
-2000
+Seminole
 SW VK 86022
-2000
-2000
 Vysocan
 
-139
+1995
+2000
+2000
+
+grosses feuilles
+Feuilles petites à moyens
+Feuilles petites à moyens
+
+232
 139
 234
 
-Variétés à grosses feuilles:
-Alto1
-2000
-2000
-Apis
-Bombus
-2000
-Fiona
-2008
-1987
-Regal
-Seminole
-1995
-
-165
-162
-162
-162
-231
-232
-
 Trèfle de Perse/Trifolium resupinatum L.
-pour 1 seule coupe 223
-Ciro
 2001
+pour 1 seule coupe
+Ciro1
 Lightning
 2001
+
+223
 219
+
 Féverole/Vicia faba L.
 –
 
 3. Autres espèces de plantes fourragères
 Chou navet, rutabaga/Brassica napus L. var. napobrassica (L.) Rchb.
-Colano1
-1999
-228
-Chou fourrager/ Brassica oleracea L. convar. Acephala (DC) Alef var. medullosa Thell +
-var. viridis L.
+–
+Chou fourrager/Brassica oleracea L. convar. Acephala (DC) Alef var. medullosa Thell + var.
+viridis L.
 Nokonova2
 2000
 78
 1
 2
 
-Retirée: commercialisable jusqu’au 1er juin 2011
-Retirée: commercialisable jusqu’au 1er juin 2012
+retirée; commercialisable jusqu’au 1er juin 2013
+retirée; commercialisable jusqu’au 1er juin 2012
 
 13
 
@@ -1516,43 +1671,27 @@ de la variété
 Enregistrement
 
 1. Chanvre/Cannabis sativa
-Beniko1
-Fédora 17
-Fédrina 741
-Férimon 121
-Lovrin 1101
-USO 311
 
-1999
+Teneur en THC
+( 9-tétrahydrocannabinol)
+
+Responsable de la
+sélection conservatrice
+
+ 0,3 %
+
+170
+
+Fédora 17
+
 2002
-1999
-1999
-1999
-1999
 
 Dénomination de la variété
 
-Teneur en THC
-Responsable de la sélection conservatrice
-( 9-tétrahydrocannabinol)
-
- 0,3 %
- 0,3 %
- 0,3 %
- 0,3 %
- 0,3 %
- 0,3 %
-
-168
-170
-170
-170
-172
-174
-
 Enregistrement
 
-Responsable de la sélection conservatrice
+Responsable de la
+sélection conservatrice
 
 2000
 2005
@@ -1622,13 +1761,9 @@ Toliman
 Vanessa
 
 3. Colza/Brassica napus L. (partim)
-Elektra
+Elektra1
 V141OL
 Splendor
-
-9
-
-14
 
 2001
 2007
@@ -1638,36 +1773,28 @@ Splendor
 267
 167
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 17 mai 2010, en vigueur depuis le
-1er juin 2010 (RO 2010 2083).
-
-916.151.6
-
-Catalogue des variétés
-
-Dénomination de la variété
-
-Enregistrement
-
-Responsable de la sélection conservatrice
-
 4. Navette/Brassica rapa L. var. silvestris (Lam.) Briggs
 Saturna2
 1
 2
 
+9
+
+14
+
 2000
 
 224
 
-Retirée: commercialisable jusqu’au 1er juin 2011
-Retirée: commercialisable jusqu’au 1er juin 2012
+retirée; commercialisable jusqu’au 1er juin 2013
+retirée; commercialisable jusqu’au 1er juin 2012
 
-15
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 11 mai 2011, en vigueur depuis le
+1er juin 2011 (RO 2011 2151).
 
 916.151.6
 
-Agriculture
+Catalogue des variétés
 
 Annexe 510
 (art. 4a)
@@ -1680,14 +1807,13 @@ Enregistrement
 Responsable de la sélection conservatrice
 
 Betterave sucrière/Beta vulgaris L.
-Belinda
-Rayo1
-Risana1
+Belinda1
+Rayo2
+Risana2
 1
+2
 
 10
-
-16
 
 2001
 2000
@@ -1697,15 +1823,19 @@ Risana1
 121
 175
 
-Retirée: commercialisable jusqu’au 1er juin 2012
+retirée; commercialisable jusqu’au 1er juin 2013
+retirée; commercialisable jusqu`au 1er juin 2012
 
 Introduit par le ch. I de l’O de l’OFAG du 18 fév. 2000 (RO 2000 626). Nouvelle teneur
-selon le ch. I de l’O de l’OFAG du 17 mai 2010, en vigueur depuis le 1er juin 2010
-(RO 2010 2083).
+selon le ch. I de l’O de l’OFAG du 11 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 2151).
 
-Catalogue des variétés
+15
 
 916.151.6
+
+Agriculture
+
 Annexe 611
 (art. 4b)
 
@@ -1809,13 +1939,13 @@ PBI, UK-Cambridge CB2 ZLQ, GB
 101
 11
 
+16
+
 Introduit par le ch. I de l’O de l’OFAG du 19 mai 2004 (RO 2004 2711). Nouvelle teneur
-selon le ch. I de l’O de l’OFAG du 17 mai 2010, en vigueur depuis le 1er juin 2010
-(RO 2010 2083).
+selon le ch. I de l’O de l’OFAG du 11 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 2151).
 
-17
-
-916.151.6
+Catalogue des variétés
 
 No
 
@@ -1937,13 +2067,13 @@ Hempflax BV, Oude Pekela, NL
 Syngenta Seeds AB, Landskrona, SE
 Dairyland Seed Co, Sloughhouse, CA, US
 
-18
+916.151.6
 
-Agriculture
-
-Catalogue des variétés
+17
 
 916.151.6
+
+Agriculture
 
 No
 
@@ -2065,9 +2195,9 @@ Alabama Agricultural Experiment Station, Auburn, US
 Sacramento Valleymilling CO., Orbend, US
 Szarvas Research Institute, Szarvas, HU
 
-19
+18
 
-916.151.6
+Catalogue des variétés
 
 No
 
@@ -2146,6 +2276,12 @@ Monsanto SAS, St. Amand Longpré, FR
 Migros-Genossenschaftsbund, Zürich, CH
 Forschungsinstitut für Biologischen Landbau FiBL, Frick, CH
 Südwestsaat GbR, Rastatt, DE
+
+916.151.6
+
+19
+
+916.151.6
 
 20
 

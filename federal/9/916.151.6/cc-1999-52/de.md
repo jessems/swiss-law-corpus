@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Verordnung des BLW vom 7. Dezember 1998 über den Sortenkatalog für Getreide, Kartoffeln, Futterpflanzen, Öl- und Faserpflanzen sowie Betarüben (Sortenkatalog-Verordnung)"
 lang: "de"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20100601-de-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20110601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über den Sortenkatalog für Getreide, Kartoffeln,
 Futterpflanzen, Öl- und Faserpflanzen sowie Betarüben1
 (Sortenkatalog-Verordnung)
-vom 7. Dezember 1998 (Stand am 1. Juni 2010)
+vom 7. Dezember 1998 (Stand am 1. Juni 2011)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 4 Absatz 3 der Saatgut-Verordnung vom 7. Dezember 19982,
@@ -98,13 +98,14 @@ Registrierung
 
 Bemerkungen
 
-Verantwortliche für die Erhaltungszüchtung
+Verantwortliche
+für die Erhaltungszüchtung
 
-Weisshafer
-Schwarzhafer
-Gelbhafer
-Gelbhafer
-Weisshafer
+Weisshafer, Sommerform
+Schwarzhafer, Sommerform
+Gelbhafer, Sommerform
+Gelbhafer, Sommerform
+Weisshafer, Sommerform
 
 155
 134
@@ -112,12 +113,43 @@ Weisshafer
 84
 156
 
+zweizeilige Winterform
+zweizeilige Sommerform
+zweizeilige Winterform
+zweizeilige Sommerform
+mehrzeilige Winterform
+zweizeilige Sommerform
+zweizeilige Winterform
+zweizeilige Winterform
+mehrzeilige Winterform
+mehrzeilige Winterform
+mehrzeilige Winterform
+zweizeilige Sommerform
+
+131
+139
+129
+79
+131
+154
+11
+120
+150
+151
+54
+11
+
+Winterform
+Winterform
+
+102
+84
+
 1. Hafer/Avena sativa L.
-Sommerhafer:
-Chantilly
+Chantilly1
 Ebène
 Expander
-Flämingstell
+Flämingstell1
 President
 
 2001
@@ -127,238 +159,309 @@ President
 2003
 
 2. Gerste/Hordeum vulgare L.
-Wintergerste:
 Antonia
+Bacon
 Baretta
+Estana
 Estérel
+Eunova
 Hiberna
 Jasmin
 Landi
 Lomerit
-Ludmilla
 Plaisant
-
-1999
-1995
-1997
-1995
-1996
-1997
-2002
-2003
-1993
-
-zweizeilig
-zweizeilig
-mehrzeilig
-zweizeilig
-zweizeilig
-mehrzeilig
-mehrzeilig
-mehrzeilig
-mehrzeilig
-
-131
-129
-131
-11
-120
-150
-151
-123
-54
-
-Sommergerste:
-Bacon
-Célinka1
-Estana
-Eunova
 Taiga
 
+1999
 1996
-1998
+1995
 2002
+1997
 2001
+1995
+1996
+1997
+2002
+1993
 1997
 
-zweizeilig
-zweizeilig
-zweizeilig
-zweizeilig
-zweizeilig
-
-139
-35
-79
-154
-11
-
 3. Roggen/Secale cereale L.
-Winterroggen:
 Matador
 Picasso
-
-6
 
 2002
 2000
 
-102
-84
+4. Weichweizen (Weizen)/Triticum aestivum L.
+Albis
+Aletsch
+Allalin
+Altare
+Arbola
+Arina
+Arolla
+Ataro
+Balmi
+Boval2
+6
 
-Fassung gemäss Ziff. I der V der BLW vom 17. Mai 2010, in Kraft seit 1. Juni 2010
-(AS 2010 2083).
+1983
+2004
+2004
+2010
+1994
+1981
+2003
+2004
+1994
+1990
+
+Sommerform
+Sommerform
+Winterform
+Sommerform
+Winterform
+Winterform
+Winterform
+Winterform
+Sommerform
+Winterform
+
+41
+41
+41
+41
+41
+41
+41
+56
+41
+41
+
+Fassung gemäss Ziff. I der V der BLW vom 11. Mai 2011, in Kraft seit 1. Juni 2011
+(AS 2011 2151).
 
 3
 
 916.151.6
 
-Sortenbezeichnung
-
 Vermehrungsmaterial und Pflanzgut
+
+Sortenbezeichnung
 
 Registrierung
 
 Bemerkungen
 
-Verantwortliche für die Erhaltungszüchtung
+Verantwortliche
+für die Erhaltungszüchtung
 
-4. Weichweizen (Weizen)/Triticum aestivum L.
-Winterweizen:
-Allalin
-Arbola
-Arina
-Arolla
-Ataro
-Boval2
 Cambrena
-Camino
+Campanin
+Campioni
+Carasso
 Caroti
+Casana
 Cassia
+Cervino
 CH Camedo
+CH Campala
 CH Claro
 CH Combin
+CH Matro
 CH Nara
+CH Rubli
 Cimetta
 Clivio
 Delloro
+Digana
 Drifter
+Fiorina
 Fluela
 Forel
 Galaxie
+Greina
+Jazzi
 Laurin
 Levis
 Logia
 Lona
+Lorenzo
 Luteus
+Magno
 Mayen
+Molera
 Molinera
 Muretto
 Muveran
+Nadro
 Orsino
 Orzival
 Pegassos
 Piotta
+Pizol
 Pollux
+Prosa
 Rigi
 Runal
-Säntis
 Scaletta
 Scaro
 Segor
+Sella
 Sertori
 Siala
-Suretta
-Tamaro
-Taneda
-Tengri
-Terza
-Tirone
-Titlis
-Wiwa
-Zinal
+Simano
+Soliat
 
-4
-
-2004
-1994
-1981
-2003
-2004
-1990
 2009
-1993
 2010
+2011
+2005
+2010
+2006
+2007
+2011
+2007
+2008
+2007
+2007
+2009
 2007
 2007
 2007
 2007
 2007
-2007
-2007
-2007
+2011
 2002
+2001
 2006
 2007
 1991
+1994
+2011
 2006
 1997
 2006
 1994
+2011
 2010
+2011
 2007
+1997
 2010
 2007
 2004
+2002
 1997
 2010
 1998
 2004
+1997
 2004
+2011
 2004
 1995
-2003
 2005
 2006
 2003
-2009
-2005
-2009
-1992
-1997
 2007
-1996
-2002
-1996
+2009
 2005
-2003
+2011
+2010
+
+Winterform
+Sommerform
+Winterform
+Sommerform
+Winterform
+Sommerform
+Winterform
+Sommerform
+Winterform
+Sommerform
+Winterform
+Winterform
+Sommerform
+Winterform
+Sommerform
+Winterform
+Winterform
+Winterform
+Sommerform
+Winterform
+Sommerform
+Winterform
+Winterform
+Winterform
+Sommerform
+Winterform
+Winterform
+Winterform
+Winterform
+Wechselform
+Winterform
+Winterform
+Winterform
+Winterform
+Sommerform
+Winterform
+Winterform
+Winterform
+Sommerform
+Winterform
+Winterform
+Winterform
+Winterform
+Sommerform
+Winterform
+Sommerform
+Winterform
+Winterform
+Winterform
+Winterform
+Winterform
+Sommerform
+Winterform
+Winterform
+Winterform
+Sommerform
 
 41
 41
 41
 41
-56
-41
-41
-41
 265
-56
-41
-41
-41
-41
 41
 56
+41
+41
+41
+41
+41
+41
+41
+41
+41
+56
+41
 41
 152
 41
 41
+41
 116
+41
+41
 56
 41
 41
 41
+41
 265
+41
+41
+41
 41
 41
 41
@@ -367,14 +470,8 @@ Zinal
 41
 121
 41
-56
-41
-41
-41
 41
 56
-41
-41
 41
 41
 41
@@ -383,8 +480,11 @@ Zinal
 41
 41
 41
-56
 41
+41
+41
+
+4
 
 916.151.6
 
@@ -394,57 +494,65 @@ Sortenbezeichnung
 
 Registrierung
 
-Sommerweizen:
-Albis
-Aletsch
-Altare
-Balmi
-Campanin
-Carasso
-Casana
-CH Campala
-CH Matro
-CH Rubli
-Fiorina
-Greina
-Lona
-Molera
-Nadro
-Pizol
-Sella
-Soliat
+Bemerkungen
+
+Verantwortliche
+für die Erhaltungszüchtung
+
+Stanga
+Suretta
+Tamaro
+Taneda
+Tanelin
+Tengri
 Terri
+Terza
+Tirone
+Titlis
 Togano
 Toronit
 Trovat
+Wiwa
+Zinal
 
-1983
-2004
-2010
-1994
-2010
-2005
-2006
-2008
+2011
 2009
-2007
-2001
-1994
-1991
+1992
 1997
+2011
+2007
+2010
+1996
 2002
-1997
-2007
-2010
-2010
+1996
 2004
 1996
 2008
+2005
+2003
 
-Bemerkungen
+Sommerform
+Winterform
+Winterform
+Winterform
+Winterform
+Winterform
+Sommerform
+Winterform
+Winterform
+Winterform
+Sommerform
+Sommerform
+Sommerform
+Winterform
+Winterform
 
-Verantwortliche für die Erhaltungszüchtung
-
+41
+41
+41
+41
+41
+56
 41
 41
 41
@@ -452,31 +560,18 @@ Verantwortliche für die Erhaltungszüchtung
 41
 41
 41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
+56
 41
 
 5. Dinkel/Triticum spelta L.
 Alkor
 2002
-Balmegg
 1995
+Balmegg
 Hubel
 1992
-1990
 Lueg
+1990
 Oberkulmer Rotkorn 1948
 1995
 Ostar
@@ -504,7 +599,6 @@ Titan
 56
 
 6. Triticale/X Triticosecale Wittm.
-Wintertriticale:
 Bedretto
 Blenio
 Brio
@@ -513,9 +607,12 @@ Hybridel
 Lamberto
 Méridal
 Prader
+Sandro
 Sirius
 Timbo
 Trado
+Trado
+Trialdo
 Tridel
 
 2003
@@ -526,10 +623,29 @@ Tridel
 2002
 1992
 1997
+1992
 1995
 1998
 1998
+1998
+2011
 1994
+
+Winterform
+Winterform
+Winterform
+Winterform
+Winterform
+Winterform
+Winterform
+Winterform
+Sommerform
+Winterform
+Winterform
+Winterform
+Sommerform
+Winterform
+Winterform
 
 41
 41
@@ -543,14 +659,7 @@ Tridel
 41
 41
 41
-
-Sommertriticale:
-Sandro
-Trado
-
-1992
-1998
-
+41
 41
 41
 
@@ -574,13 +683,14 @@ Verantwortliche
 für die Erhaltungszüchtung
 
 K.M.
-K.M.
 S.M.
+K.M.
+K.M.
 K.M./S.M.
 K.M.
-K.M.
-K.M.
 S.M.
+Linie
+Linie
 Linie
 K.M.
 K.M.
@@ -588,7 +698,6 @@ S.M.
 S.M.
 K.M.
 K.M.
-K.M.
 S.M.
 S.M.
 S.M.
@@ -606,8 +715,9 @@ N
 S
 N
 N
-S
 N
+–
+–
 –
 N
 N
@@ -620,28 +730,27 @@ N
 N
 N
 N
-N
 S
 N
 N
 N
 N
 
-mittelfrüh
 mittelspät
 mittelfrüh
-mittelfrüh
-mittelspät
 früh
 spät
+mittelfrüh
+mittelspät
 früh
+–
+–
 –
 mittelspät
 mittelfrüh
 mittelspät
 früh
 spät
-mittelfrüh
 mittelspät
 mittelfrüh
 früh
@@ -654,41 +763,42 @@ früh
 früh
 früh
 
-83
 132
 
 7. Mais/Zea mays L.
-Alibi Anjou 2301
 Banguy
 
-1999
 1996
 
-Benicia1
-Birko
+Birko1
+
 Cecilia
+Ceresia
+Delcampo
 Delizia
 DSP5145C1ms
-Eurostar
+DSP5145F3ms
+DSP5145X1ms
+Eurostar1
 Fjord2
 Gavott
-Justina
-Kuxxar
-LG 22221
+Justina1
+Kuxxar1
 LG 22752
 
-1999
-2001
 2001
 1995
+2011
+2011
 2009
 2010
+2011
+2011
 2001
 2000
 2002
 2001
 2001
-1999
 2000
 
 Maeva
@@ -724,12 +834,15 @@ N:
 Nördlich der Alpen als Hauptkultur geprüfte Sorten
 S:
 Südlich der Alpen als Hauptkultur geprüfte Sorten
-gestrichen; handelbar bis 1. Juni 2011
+gestrichen; handelbar bis 1. Juni 2013
 gestrichen; handelbar bis 1. Juni 2012
 
-107
 116
 106
+41
+41
+41
+41
 41
 41
 164
@@ -737,7 +850,6 @@ gestrichen; handelbar bis 1. Juni 2012
 78
 107
 116
-83
 83
 41
 163
@@ -760,10 +872,12 @@ Sortenbezeichnung
 
 Registrierung
 
-Verantwortliche für die Erhaltungszüchtung
+Bemerkung
+
+Verantwortliche für die
+Erhaltungszüchtung
 
 1. Weichweizen (Weizen)/Triticum aestivum L.
-Sommerweizen:
 Valbona
 Cornera
 Quantum
@@ -776,6 +890,28 @@ Toretta
 2006
 2008
 
+Sommerform
+Sommerform
+Sommerform
+Sommerform
+Sommerform
+
+41
+41
+41
+41
+41
+
+Sommerform
+Sommerform
+Winterform
+Sommerform
+Winterform
+Sommerform
+Sommerform
+
+41
+41
 41
 41
 41
@@ -783,20 +919,11 @@ Toretta
 41
 
 2. Triticale/X Triticosecale Wittm.
-Wintertriticale:
-Fangio
-Granador
-
-2005
-2005
-
-41
-41
-
-Sommertriticale:
 Abaco
 Activo
 Fangio
+Fangio
+Granador
 Granador
 Vidor
 
@@ -804,23 +931,19 @@ Vidor
 1998
 2005
 2005
+2005
+2005
 2007
 
-41
-41
-41
-41
-41
+3. Mais/Zea mays L.
+DSP 5008C13
+DSP 2550D2
 
 2005
 2006
 
 41
 41
-
-3. Mais/Zea mays L.
-DSP 5008C13
-DSP 2550D2
 
 7
 
@@ -838,36 +961,38 @@ Registrierung
 
 Bemerkungen
 
-Verantwortliche für die Erhaltungszüchtung
-
-Gartensorte
-
-3
-55
+Verantwortliche
+für die Erhaltungszüchtung
 
 Kartoffel/Solanum tuberosum
-Frühe Sorten:
-Agata
-Amandine1
-
-2001
-1999
-
-Mittelfrühe Sorten:
+Agata1
 Appell2
-2000
-2000
 Artis2
-Blaue St. Galler 2007
-Fontane
-2001
-Naturella
-2001
+Blaue St. Galler
+Fontane1
+Naturella1
 Sempra2
-2000
 Victoria2
+
+2001
+2000
+2000
+2007
+2001
+2001
+2000
 2000
 
+früh
+mittelfrüh
+mittelfrüh
+mittelfrüh
+mittelfrüh
+mittelfrüh
+mittelfrüh
+mittelfrüh
+
+3
 139
 141
 254
@@ -876,22 +1001,16 @@ Victoria2
 141
 33
 
-Mittelspäte bis späte Sorten:
-Lady Rosetta1
-1999
-
-18
-
 1
 2
 
-gestrichen; handelbar bis 1. Juni 2011
+gestrichen; handelbar bis 1. Juni 2013
 gestrichen; handelbar bis 1. Juni 2012
 
 7
 
-Fassung gemäss Ziff. I der V der BLW vom 17. Mai 2010, in Kraft seit 1. Juni 2010
-(AS 2010 2083).
+Fassung gemäss Ziff. I der V der BLW vom 11. Mai 2011, in Kraft seit 1. Juni 2011
+(AS 2011 2151).
 
 8
 
@@ -908,20 +1027,19 @@ Sorten, wovon das Saatgut in der Schweiz produziert,
 anerkannt und in Verkehr gebracht werden kann
 Sortenbezeichnung
 
-Registrierung
+Registrierung Bemerkungen
 
-Bemerkungen
-
-Verantwortliche für die Erhaltungszüchtung
+Verantwortliche
+für die Erhaltungszüchtung
 
 1. Gräser/Graminea
 Fioringras/Agrostis gigantea Roth
 –
 Wiesenfuchsschwanz/Alopecurus pratensis L.
-2006
 Alopex
-Vulpera
+2006
 1988
+Vulpera
 
 162
 162
@@ -933,29 +1051,25 @@ Horntrespe/Bromus catharticus Vahl
 Sitkatrespe/Bromus sitchensis Trin.
 –
 Knaulgras/Dactylis glomerata L.
-Frühe bis mittelfrühe Sorten:
 Barexcel
 2004
-Reda
-1976
-
-193
-162
-
-Mittelspäte bis späte Sorten:
 2008
 Beluga
 Foly
 2005
-Greenly
 2005
+Greenly
 Prato
 1986
+Reda
+1976
 
-162
-116
-116
-196
+früh bis mittelfrüh
+mittelspät bis spät
+mittelspät bis spät
+mittelspät bis spät
+mittelspät bis spät
+früh bis mittelfrüh
 
 Rohrschwingel/Festuca arundinacea Schreber
 Barolex
@@ -964,24 +1078,32 @@ Belfine
 2005
 Dulcia
 2005
-Elfina
 1991
+Elfina1
 Molva
 2004
 Otaria
 2009
 
+193
+162
+116
+116
+162
+162
 262
 162
 116
-196
+162
 162
 162
 
+Schafschwingel/Festuca ovina L.
+–
 8
 
-Fassung gemäss Ziff. I der V der BLW vom 17. Mai 2010, in Kraft seit 1. Juni 2010
-(AS 2010 2083).
+Fassung gemäss Ziff. I der V der BLW vom 11. Mai 2011, in Kraft seit 1. Juni 2011
+(AS 2011 2151).
 
 9
 
@@ -991,14 +1113,8 @@ Sortenbezeichnung
 
 Vermehrungsmaterial und Pflanzgut
 
-Registrierung
+Registrierung Bemerkungen
 
-Bemerkungen
-
-Verantwortliche für die Erhaltungszüchtung
-
-Schafschwingel/Festuca ovina L.
-–
 Wiesenschwingel/Festuca pratensis Hudson
 Merifest
 1993
@@ -1011,11 +1127,14 @@ Pradel
 Preval
 1993
 
+Verantwortliche
+für die Erhaltungszüchtung
+
 202
 162
 162
-196
-196
+162
+162
 
 Rotschwingel/Festuca rubra L.
 –
@@ -1034,10 +1153,12 @@ Ellire
 Gemini
 Lipurus
 Meribel
+Midas
 Morunga
 Oryx
 Rangifer
 Vicugna
+Zebra
 Zebu
 
 2000
@@ -1047,10 +1168,12 @@ Zebu
 2000
 1995
 1995
+2011
 2010
 2000
 2000
 1995
+2011
 2000
 
 162
@@ -1060,6 +1183,8 @@ Zebu
 202
 162
 202
+162
+162
 162
 162
 162
@@ -1069,25 +1194,22 @@ Zebu
 Westerwoldisches Raigras:
 Adrenalin
 2010
-Barcomet
+2001
+Barcomet1
+Ducado1
+2001
+Labelle1
 2001
 2001
-Barspirit2
-Ducado
-2001
-Labelle
-2001
-2001
-Licherry
+Licherry1
 Peleton
 2001
-Sabroso
+Sabroso1
 2001
 2001
 Speedyl
 
 116
-193
 193
 147
 83
@@ -1097,35 +1219,59 @@ Speedyl
 116
 
 Englisches Raigras/Lolium perenne L.
-Frühe Sorten:
+2001
+spät
+Acento1
+Alligator
+2001
+spät
 Arara
-Arion
+2007
+früh
+1991
+früh
+Arion1
 Arolus
+2007
+früh
 Artesia
+2006
+früh
 Arvella
+2001
+früh
 Arvicola
+1996
+früh
+1
+2001
+spät
+Barmetra
+Calibra
+2001
+spät
 Cavia
-Lacerta
+1996
+früh
+1
+Fetione
+2001
+spät
+
+147
+162
+162
+162
+162
+162
+162
+162
+193
+192
+162
+194
 
 10
-
-2007
-1991
-2007
-2006
-2001
-1996
-1996
-1996
-
-162
-162
-162
-162
-162
-162
-162
-162
 
 916.151.6
 
@@ -1133,54 +1279,38 @@ Sortenkatalog-Verordnung
 
 Sortenbezeichnung
 
-Registrierung
+Registrierung Bemerkungen
 
-Bemerkungen
+Verantwortliche
+für die Erhaltungszüchtung
 
-Verantwortliche für die Erhaltungszüchtung
-
+Lacerta
 Lipresso
-Salamandra
-
-2001
-2001
-
-182
-162
-
-Späte Sorten:
-Acento
-Alligator
-Barmetra
-Calibra
-Fetione
 Premium
 Proton
-Vercade1
+Salamandra
 
-2001
-2001
-2001
-2001
+1996
 2001
 2001
 2001
 2001
 
-147
 162
-193
-192
-194
+182
 21
 192
-205
+162
+
+früh
+früh
+spät
+spät
+früh
 
 Bastard-Raigras/Lolium x boucheanum Kunth
 Antilope
 1995
-Barsilo
-2000
 2010
 Daboya
 Delicial
@@ -1191,21 +1321,26 @@ Ibex
 2000
 Leonis
 2005
-Marmota
 2001
+Marmota1
 Ocadia
 2010
+Palmata
+2011
 Redunca
 1995
 Rusa
 2000
+Sorex
+2011
 Tirna
 2000
 
 162
-193
 162
 116
+162
+162
 162
 162
 162
@@ -1216,10 +1351,10 @@ Tirna
 21
 
 Timothe/Phleum pratense L.
-2005
 Anjo
-Comer
+2005
 1998
+Comer
 Moverdi
 2004
 
@@ -1244,9 +1379,9 @@ Filla
 2001
 2001
 Fraver
-OS-88
+OS-881
 2001
-Vanda
+Vanda1
 2001
 
 116
@@ -1254,6 +1389,15 @@ Vanda
 209
 210
 207
+
+Esparsette/Onobrychis viciifolia Scop.
+Perdix
+2011
+Perly
+1992
+
+162
+162
 
 11
 
@@ -1263,24 +1407,15 @@ Sortenbezeichnung
 
 Vermehrungsmaterial und Pflanzgut
 
-Registrierung
+Registrierung Bemerkungen
 
-Bemerkungen
-
-Verantwortliche für die Erhaltungszüchtung
-
-Esparsette/Onobrychis viciifolia Scop.
-Perly
-1992
-
-196
+Verantwortliche
+für die Erhaltungszüchtung
 
 Futtererbse/Pisum sativum L.
+2000
 Algarve2
-2000
-2000
 Athos2
-Baccara
 2000
 Badminton2
 2000
@@ -1314,7 +1449,6 @@ Nitouche2
 214
 215
 35
-35
 216
 21
 35
@@ -1335,6 +1469,7 @@ Elite II
 1980
 einschnittig
 Tabor
+1
 Tigri
 2001
 2001
@@ -1346,68 +1481,112 @@ Winner
 224
 
 Rotklee/Trifolium pratense L.
-Diploider Mattenklee:
-Corvus
-Dafila
-Formica
-Fregata
-Lestris
-Merula
-Milvus
-Pavo
-Pica
-
 1999
-2008
-1993
-2008
-2009
-2004
-1993
-2003
-1999
-
-162
-162
-162
-162
-162
-162
-162
-162
-162
-
-Tetraploider Mattenklee:
 Astur
+Carbo
+2010
+Corvus
 1999
+Dafila
+2008
+Formica
+1993
+Fregata
+2008
 Larus
 1999
-1
-1972
-Temara
-
-162
-162
-162
-
-Diploider Ackerklee:
-Merviot
-Mont Calme2
-
-1988
-1970
-
-202
-196
-
-Tetraploider Ackerklee:
+Lestris
+2009
 Maro
 1998
+Merula
+2004
+Merviot
+1988
+Milvus
+1993
+1970
+Mont Calme2
+Pastor
+2011
+Pavo
+2003
 Tedi
 1998
 
+tetraploider Mattenklee
+tetraploider Mattenklee
+diploider Mattenklee
+diploider Mattenklee
+diploider Mattenklee
+diploider Mattenklee
+tetraploider Mattenklee
+diploider Mattenklee
+tetraploider Ackerklee
+diploider Mattenklee
+diploider Ackerklee
+diploider Mattenklee
+diploider Ackerklee
+diploider Mattenklee
+diploider Mattenklee
+tetraploider Ackerklee
+
+162
+162
+162
+162
+162
+162
+162
+162
 228
+162
+202
+162
+196
+162
+162
 193
+
+Weissklee/Trifolium repens L.
+2000
+Apis
+Bombus
+2000
+Fiona
+2008
+Hebe
+2000
+Pepsi
+2009
+Regal
+1987
+Seminole
+1995
+SW VK 86022
+2000
+Vysocan
+2000
+
+grossblättrig
+grossblättrig
+grossblättrig
+mittel- bis kleinblättrig
+mittel- bis kleinblättrig
+grossblättrig
+grossblättrig
+mittel- bis kleinblättrig
+mittel- bis kleinblättrig
+
+162
+162
+162
+139
+192
+231
+232
+139
+234
 
 12
 
@@ -1417,56 +1596,17 @@ Sortenkatalog-Verordnung
 
 Sortenbezeichnung
 
-Registrierung
-
-Bemerkungen
-
-Verantwortliche für die Erhaltungszüchtung
-
-Weissklee/Trifolium repens L.
-Mittel- bis kleinblättrige Sorten:
-Hebe
-2000
-2009
-Pepsi
-SW VK 86022
-2000
-2000
-Vysocan
-
-139
-192
-139
-234
-
-Grossblättrige Sorten:
-Alto1
-Apis
-Bombus
-Fiona
-Regal
-Seminole
-
-165
-162
-162
-162
-231
-232
-
-2000
-2000
-2000
-2008
-1987
-1995
+Registrierung Bemerkungen
 
 Perserklee/Trifolium resupinatum L.
-Ciro
 2001
 einschnittig
+Ciro1
 Lightning
 2001
+
+Verantwortliche
+für die Erhaltungszüchtung
 
 223
 219
@@ -1476,18 +1616,16 @@ Ackerbohne/Vicia faba L.
 
 3. Andere Arten von Futterpflanzen
 Kohlrübe, Futterraps/Brassica napus L. var. napobrassica (L.) Rchb.
-Colano1
-1999
-228
-Futterkohl/Brassica oleracea L. convar. Acephala (DC) Alef var. medullosa Thell +
-var. viridis L.
+–
+Futterkohl/Brassica oleracea L. convar. Acephala (DC) Alef var. medullosa Thell + var.
+viridis L.
 Nokonova2
 2000
 78
 1
 2
 
-gestrichen; handelbar bis 1. Juni 2011
+gestrichen; handelbar bis 1. Juni 2013
 gestrichen; handelbar bis 1. Juni 2012
 
 13
@@ -1505,43 +1643,27 @@ Sortenbezeichnung
 Registrierung
 
 1. Hanf/Cannabis sativa
-Beniko1
-Fédora 17
-Fédrina 741
-Férimon 121
-Lovrin 1101
-USO 311
 
- 0,3 %
- 0,3 %
- 0,3 %
- 0,3 %
- 0,3 %
- 0,3 %
-
-1999
-2002
-1999
-1999
-1999
-1999
-
-Sortenbezeichnung
-
-Verantwortliche für die Erhaltungszüchtung
 THC-Gehalt
 ( 9-Tetrahydrocannabinol)
 
-168
+Verantwortliche
+für die Erhaltungszüchtung
+
+ 0,3 %
+
 170
-170
-170
-172
-174
+
+Fédora 17
+
+2002
+
+Sortenbezeichnung
 
 Registrierung
 
-Verantwortliche für die Erhaltungszüchtung
+Verantwortliche
+für die Erhaltungszüchtung
 
 2000
 2005
@@ -1611,13 +1733,9 @@ Toliman
 Vanessa
 
 3. Raps/Brassica napus L. (partim)
-Elektra
+Elektra1
 V141OL
 Splendor
-
-9
-
-14
 
 2001
 2007
@@ -1627,36 +1745,28 @@ Splendor
 267
 167
 
-Fassung gemäss Ziff. I der V der BLW vom 17. Mai 2010, in Kraft seit 1. Juni 2010
-(AS 2010 2083).
-
-916.151.6
-
-Sortenkatalog-Verordnung
-
-Sortenbezeichnung
-
-Registrierung
-
-Verantwortliche für die Erhaltungszüchtung
-
 4. Rübsen/Brassica rapa L. var. silvestris (Lam.) Briggs
 Saturna2
 1
 2
 
+9
+
+14
+
 2000
 
 224
 
-gestrichen; handelbar bis 1. Juni 2011
+gestrichen; handelbar bis 1. Juni 2013
 gestrichen; handelbar bis 1. Juni 2012
 
-15
+Fassung gemäss Ziff. I der V der BLW vom 11. Mai 2011, in Kraft seit 1. Juni 2011
+(AS 2011 2151).
 
 916.151.6
 
-Vermehrungsmaterial und Pflanzgut
+Sortenkatalog-Verordnung
 
 Anhang 510
 (Art. 4a)
@@ -1666,17 +1776,17 @@ Sortenbezeichnung
 
 Registrierung
 
-Verantwortliche für die Erhaltungszüchtung
+Verantwortliche
+für die Erhaltungszüchtung
 
 Zuckerrüben/Beta vulgaris L.
-Belinda
-Rayo1
-Risana1
+Belinda1
+Rayo2
+Risana2
 1
+2
 
 10
-
-16
 
 2001
 2000
@@ -1686,15 +1796,17 @@ Risana1
 121
 175
 
+gestrichen; handelbar bis 1. Juni 2013
 gestrichen; handelbar bis 1. Juni 2012
 
-Eingefügt durch Ziff. II der V des BLW vom 18. Febr. 2000 (AS 2000 626). Fassung
-gemäss Ziff. I der V der BLW vom 17. Mai 2010, in Kraft seit 1. Juni 2010
-(AS 2010 2083).
+Eingefügt durch Ziff. II der V des BLW vom 18. Febr. 2000 (AS 2000 626). Fassung gemäss Ziff. I der V der BLW vom 11. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 2151).
 
-Sortenkatalog-Verordnung
+15
 
 916.151.6
+
+Vermehrungsmaterial und Pflanzgut
+
 Anhang 611
 (Art. 4b)
 
@@ -1798,15 +1910,13 @@ PBI, UK-Cambridge CB2 ZLQ, GB
 101
 11
 
+16
+
 Eingefügt durch Ziff. II Abs. 2 der V des BLW vom 19. Mai 2004 (AS 2004 2711).
-Fassung gemäss Ziff. I der V der BLW vom 17. Mai 2010, in Kraft seit 1. Juni 2010
-(AS 2010 2083).
+Fassung gemäss Ziff. I der V der BLW vom 11. Mai 2011, in Kraft seit 1. Juni 2011
+(AS 2011 2151).
 
-17
-
-916.151.6
-
-Vermehrungsmaterial und Pflanzgut
+Sortenkatalog-Verordnung
 
 Nr.
 
@@ -1928,11 +2038,13 @@ Hempflax BV, Oude Pekela, NL
 Syngenta Seeds AB, Landskrona, SE
 Dairyland Seed Co, Sloughhouse, CA, US
 
-18
+916.151.6
 
-Sortenkatalog-Verordnung
+17
 
 916.151.6
+
+Vermehrungsmaterial und Pflanzgut
 
 Nr.
 
@@ -2054,11 +2166,9 @@ Alabama Agricultural Experiment Station, Auburn, US
 Sacramento Valleymilling CO., Orbend, US
 Szarvas Research Institute, Szarvas, HU
 
-19
+18
 
-916.151.6
-
-Vermehrungsmaterial und Pflanzgut
+Sortenkatalog-Verordnung
 
 Nr.
 
@@ -2138,4 +2248,12 @@ Migros-Genossenschaftsbund, Zürich, CH
 Forschungsinstitut für Biologischen Landbau, Frick, CH
 Südwestsaat GbR, Rastatt, DE
 
+916.151.6
+
+19
+
+916.151.6
+
 20
+
+Vermehrungsmaterial und Pflanzgut
