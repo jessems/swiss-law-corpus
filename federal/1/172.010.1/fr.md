@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2011-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110515-fr-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 15 mai 2011)
+du 25 novembre 1998 (Etat le 1er juin 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43, 47 et 57g, al. 1, de la loi du 21 mars 1997 sur l’organisation
@@ -2098,16 +2098,16 @@ Uffizi federal da sanadad publica (UFSP)
 Office fédéral de la statistique (OFS)
 Ufficio federale di statistica (UST)
 Uffizi federal da statistica (UST)
+1.8 Bundesamt für Sozialversicherungen (BSV)
+Office fédéral des assurances sociales (OFAS)
+Ufficio federale delle assicurazioni sociali (UFAS)
+Uffizi federal d’assicuranzas socialas (UFAS)
 31
 
 172.010.1
 
 Organisation de l’administration fédérale
 
-1.8 Bundesamt für Sozialversicherungen (BSV)
-Office fédéral des assurances sociales (OFAS)
-Ufficio federale delle assicurazioni sociali (UFAS)
-Uffizi federal d’assicuranzas socialas (UFAS)
 1.9 Staatssekretariat für Bildung und Forschung (SBF)
 Secrétariat d’Etat à l’éducation et à la recherche (SER)
 Segreteria di Stato per l’educazione e la ricerca (SER)
@@ -2669,8 +2669,8 @@ Commission des produits radiopharmaceutiques
 
 Introduite par l'O du 27 nov. 2009 (RO 2009 6137). Nouvelle teneur selon le ch. II al. 1
 de l'O du 30 juin 2010 (RO 2010 3175). Voir aussi les disp. trans. de cette modification,
-ci-devant. Mise à jour selon le ch. I de l'O du 20 oct. 2010, en vigueur depuis le
-1er déc. 2010 (RO 2010 4961).
+ci-devant. Mise à jour selon le ch. I des O du 20 oct. 2010 (RO 2010 4961) et du
+20 avril 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1941).
 
 43
 
@@ -2730,19 +2730,11 @@ Commission de supervision des examens d’inspecteur des denrées
 alimentaires
 Commission de supervision des examens de chimiste pour l’analyse
 des denrées alimentaires
-
-1.3
-
-Type S1; indemnité journalière: 200 francs
-
-Département
-compétent
-
-Commission
-
-DDPS
-
-Commission de l’armement
+Commission d’examen de chiropratique
+Commission d’examen de médecine dentaire
+Commission d’examen de médecine humaine
+Commission d’examen de médecine vétérinaire
+Commission d’examen de pharmacie
 
 59
 
@@ -2753,7 +2745,11 @@ l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 Organisation du gouvernement et de l’administration. O
 
+1.3
+
 172.010.1
+
+Type S1; indemnité journalière: 200 francs
 
 Département
 compétent
@@ -2761,7 +2757,9 @@ compétent
 Commission
 
 DDPS
+DDPS
 
+Commission de l’armement
 Commission du service militaire sans arme pour raisons
 de conscience
 Commission fédérale de tir
@@ -2805,22 +2803,23 @@ Commission fédérale des écoles supérieures
 Commission fédérale des hautes écoles spécialisées
 Commission fédérale du logement
 Commission fédérale du travail
-Commission fédérale pour les affaires relatives à
-la Convention sur la conservation des espèces
-Commission fédérale pour les expériences sur animaux
+
 45
 
 172.010.1
 
-Organisation de l’administration fédérale
-
 Département
 compétent
 
-Commission
-
 DFE
 
+Organisation de l’administration fédérale
+
+Commission
+
+Commission fédérale pour les affaires relatives à
+la Convention sur la conservation des espèces
+Commission fédérale pour les expériences sur animaux
 Commission fédérale pour les responsables
 de la formation professionnelle
 Commission fédérale tripartite pour les affaires
@@ -2862,9 +2861,6 @@ Commission fédérale de la prévoyance professionnelle
 Commission fédérale des analyses, moyens et appareils
 Commission fédérale des beaux-arts
 Commission fédérale des bourses pour étudiants étrangers
-Commission fédérale des médicaments
-Commission fédérale des prestations générales et
-des principes
 
 46
 
@@ -2875,10 +2871,15 @@ Organisation du gouvernement et de l’administration. O
 Département
 compétent
 
-Commission
-
 DFI
 
+DFJP
+
+Commission
+
+Commission fédérale des médicaments
+Commission fédérale des prestations générales et
+des principes
 Commission fédérale du cinéma
 Commission fédérale du design
 Commission fédérale pour l’enfance et la jeunesse
@@ -2892,9 +2893,6 @@ Commission fédérale pour les vaccinations
 Commission pour l’encouragement de l’instruction
 des jeunes Suisses de l’étranger
 Groupe de travail Influenza
-
-DFJP
-
 Commission chargée d’examiner les demandes
 de subventions pour des projets pilotes
 Commission fédérale d’experts en matière de registre de commerce
@@ -2948,8 +2946,6 @@ M2/A
 
 150 000
 
-DFE
-
 Commission
 pour la technologie et l’innovation
 
@@ -2962,22 +2958,7 @@ M2/B
 135 000
 
 DETEC
-
-Autorité indépendante d’examen
-des plaintes en matière de radiotélévision
-Commission d’arbitrage
-
-M1
-
-200 000
-
-140 000
-
-120 000
-
-DETEC
-
-DETEC
+DFE
 
 47
 
@@ -2987,20 +2968,6 @@ Organisation de l’administration fédérale
 
 Département Commission
 compétent
-
-DETEC
-DFJP
-DFJP
-
-48
-
-dans le domaine des chemins de fer
-Commission Offices de poste
-Commission arbitrale fédérale
-pour la gestion de droits d’auteurs
-et de droits voisins
-Commission fédérale
-des maisons de jeu
 
 Type
 
@@ -3013,6 +2980,34 @@ Vice-président Membre
 (100%)
 en francs
 en francs
+
+DETEC
+
+M1
+
+200 000
+
+140 000
+
+DETEC
+DETEC
+DFJP
+DFJP
+
+48
+
+Autorité indépendante d’examen
+des plaintes en matière de radiotélévision
+Commission d’arbitrage
+dans le domaine des chemins de fer
+Commission Offices de poste
+Commission arbitrale fédérale
+pour la gestion de droits d’auteurs
+et de droits voisins
+Commission fédérale
+des maisons de jeu
+
+120 000
 
 Organisation du gouvernement et de l’administration. O
 

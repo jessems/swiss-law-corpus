@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2011-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110515/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110515-it-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 15 maggio 2011)
+del 25 novembre 1998 (Stato 1° giugno 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43, 47 e 57g capoverso 1 della legge del 21 marzo 19971
@@ -2565,9 +2565,9 @@ Commissione federale per la sicurezza nucleare
 Commissione di esperti in ecotossicologia
 
 Introdotto dall’O del 27 nov. 2009 (RU 2009 6137). Nuovo testo giusta il n. II cpv. 1
-dell’O del 30 giu. 2010 (RU 2010 3175). Aggiornato dal n. I dell’O del 20 nov. 2010, in
-vigore dal 1° dic. 2010 (RU 2010 4961). Vedi anche la disp. trans. della mod. del 30 giu.
-2010 qui avanti.
+dell’O del 30 giu. 2010 (RU 2010 3175). Aggiornato dai n. I delle O del 20 nov. 2010
+(RU 2010 4961) e dal 20 apr. 2011, in vigore dal 1° giu. 2011 (RU 2011 1941).
+Vedi anche la disp. trans. della mod. del 30 giu. 2010 qui avanti.
 
 41
 
@@ -2605,7 +2605,12 @@ alimentari
 Comitato direttivo per gli esami federali di ispettore delle derrate
 alimentari
 Commissione d’esame per gli esami di chimico delle derrate alimentari
-Commissione d’esame per gli esami di ispettore delle derrate alimenta
+Commissione d’esame per gli esami di ispettore delle derrate alimentari
+Commissione d’esame in chiropratica
+Commissione d’esame in farmacia
+Commissione d’esame in medicina umana
+Commissione d’esame in medicina veterinaria
+Commissione d’esame in odontoiatria
 
 DFF
 
@@ -2621,7 +2626,18 @@ DDPS
 Commissione federale di vigilanza sull’istruzione aeronautica preparatoria
 Commissione federale degli ingegneri geometri
 
+60
+
+42
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+
+Organizzazione del Governo e dell’Amministrazione. O
+
 1.3
+
+172.010.1
 
 Categoria S1, diaria 200 franchi
 
@@ -2635,22 +2651,6 @@ DFAE
 Commissione consultiva per la cooperazione internazionale allo
 sviluppo
 Commissione svizzera per l’UNESCO
-
-60
-
-42
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
-Dipartimento
-competente
-
-Commissione extraparlamentare
 
 DFI
 
@@ -2687,7 +2687,6 @@ Commissione della statistica federale
 Commissione per il promovimento dell’istruzione dei giovani Svizzeri all’estero
 Commissione delle statistiche dell’assicurazione contro gli infortuni
 Comitato nazionale svizzero del Codex Alimentarius
-
 43
 
 172.010.1
