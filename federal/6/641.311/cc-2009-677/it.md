@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/677"
 title: "Ordinanza del 14 ottobre 2009 sull'imposizione del tabacco (OImT)"
 short: "OImT"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20100101-it-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20110601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’imposizione del tabacco
 641.311
 
 (OImT)
-del 14 ottobre 2009 (Stato 1° gennaio 2010)
+del 14 ottobre 2009 (Stato 1° giugno 2011)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 21 marzo 19691 sull’imposizione del tabacco (LImT),
@@ -274,14 +274,21 @@ Domanda di rimborso
 1 Il contribuente deve presentare le domande di rimborso dell’imposta conforme-
 
 mente all’articolo 24 capoverso 1 LImT alla Direzione generale delle dogane utilizzando il modulo ufficiale e rispettando i seguenti termini:
+a.3 per i tabacchi manufatti esportati in territorio doganale estero, o introdotti in
+un negozio in zona franca di tasse in Svizzera ai sensi dell’articolo 17 capoverso 1bis della legge del 18 marzo 20054 sulle dogane, sotto vigilanza doganale, per il tramite degli uffici doganali designati dall’Amministrazione delle
+dogane, entro un anno dall’imposizione all’esportazione;
+3
+4
 
 4
 
-a.
+Nuovo testo giusta il n. I dell'O del 20 apr. 2011, in vigore dal 1° giu. 2011
+(RU 2011 1751).
+RS 631.0
 
-per i tabacchi manufatti esportati in territorio doganale estero, sotto vigilanza
-doganale, per il tramite degli uffici doganali designati dall’Amministrazione
-delle dogane, entro un anno dall’imposizione all’esportazione;
+Imposizione del tabacco. O
+
+641.311
 
 b.
 
@@ -289,11 +296,7 @@ per i tabacchi manufatti rimasti presso il fabbricante o l’importatore oppure
 ritirati dal mercato dal fabbricante, dall’importatore o dal gestore di un
 deposito fiscale autorizzato, entro due anni dal versamento dell’imposta;
 
-Imposizione del tabacco. O
-
 c.
-
-641.311
 
 per i tabacchi manufatti per i quali è provato che sono stati distrutti o resi
 inutilizzabili, accidentalmente o per forza maggiore, nell’azienda del fabbricante o dell’importatore, entro 30 giorni dalla determinazione del danno.
@@ -339,6 +342,12 @@ l’imposta pagata in eccesso o la compensa con i crediti in sospeso.
 
 rimborso o il condono è concesso solamente se non vi è alcun altro diritto di rimborso relativo all’imposta.
 
+5
+
+641.311
+
+Imposte
+
 Sezione 4: Depositi fiscali autorizzati
 Art. 14
 
@@ -348,13 +357,6 @@ Aziende di fabbricazione
 1 Le aziende di fabbricazione sono aziende nelle quali i tabacchi manufatti vengono
 
 prodotti, lavorati e gestiti in sospensione d’imposta.
-
-5
-
-641.311
-
-Imposte
-
 2 Dell’azienda di fabbricazione fanno parte, in particolare, gli impianti di produ-
 
 zione, lavorazione e gestione dei tabacchi manufatti nonché i luoghi di deposito per i
@@ -391,6 +393,8 @@ Domanda di autorizzazione
 autorizzazione per un deposito fiscale autorizzato.
 2 Alla domanda va allegata la documentazione necessaria ai fini della valutazione:
 
+6
+
 a.
 
 per le aziende di fabbricazione, in particolare:
@@ -408,7 +412,11 @@ per i depositi franchi, in particolare:
 2. la descrizione dell’azienda con il piano generale,
 3. la descrizione dell’attività.
 
+Imposizione del tabacco. O
+
 Art. 17
+
+641.311
 
 Autorizzazione
 (art. 26a cpv. 2 LImT)
@@ -416,11 +424,6 @@ Autorizzazione
 1 La Direzione generale delle dogane rilascia l’autorizzazione per un deposito fiscale
 
 autorizzato se:
-
-6
-
-Imposizione del tabacco. O
-
 a.
 
 le condizioni di cui agli articoli 14 o 15 sono adempiute;
@@ -432,8 +435,6 @@ la sicurezza fiscale è garantita; e
 c.
 
 per l’imposta e gli altri tributi è stata prestata una garanzia adeguata.
-
-641.311
 
 2 La Direzione generale delle dogane emana una decisione in merito alla domanda.
 3 L’autorizzazione non è trasmissibile.
@@ -495,19 +496,17 @@ a.
 
 i locali e gli impianti per l’esecuzione della vigilanza e le infrastrutture
 necessarie (riscaldamento, illuminazione e acqua corrente);
-
-b.
-
-il personale idoneo necessario per la cooperazione con l’Amministrazione
-delle dogane.
-
 7
 
 641.311
+b.
+
 Art. 22
 
 Imposte
 
+il personale idoneo necessario per la cooperazione con l’Amministrazione
+delle dogane.
 Bollettino di scorta
 (art. 26e LImT)
 
@@ -560,6 +559,8 @@ firmati.
 
 2 La procedura termina:
 
+8
+
 a.
 
 in caso di esportazione, nel momento in cui l’ufficio doganale conferma
@@ -570,7 +571,11 @@ b.
 negli altri casi, nel momento in cui la merce arriva al deposito fiscale autorizzato, la sua entrata è attestata sul bollettino di scorta o sui documenti
 commerciali ed essa è correttamente iscritta nella contabilità merci.
 
+Imposizione del tabacco. O
+
 Art. 24
+
+641.311
 
 Termini
 (art. 26e LImT)
@@ -578,19 +583,12 @@ Termini
 1 La procedura deve essere conclusa al più tardi dopo dieci giorni.
 2 In casi eccezionali, la Direzione generale delle dogane può fissare altri termini.
 
-8
-
-Imposizione del tabacco. O
-
 Art. 25
-
-641.311
 
 Irregolarità
 (art. 26e LImT)
 
 1 Il gestore deve notificare immediatamente alla Direzione generale delle dogane
-
 tutte le irregolarità in relazione con il trasporto di tabacchi manufatti non imposti.
 2 Se il gestore constata quantità mancanti all’atto dell’entrata di tabacchi manufatti
 non imposti, deve indicarlo sul bollettino di scorta e iscrivere nella contabilità merci
@@ -635,16 +633,16 @@ Depositi franchi doganali
 1 L’immagazzinamento di tabacchi manufatti in un deposito franco doganale deve
 
 essere previamente notificato per scritto alla Direzione generale delle dogane.
-2 La Direzione generale delle dogane può inoltre imporre l’obbligo di notifica anche
-
-al depositario.
-
 9
 
 641.311
-Art. 29
 
 Imposte
+
+2 La Direzione generale delle dogane può inoltre imporre l’obbligo di notifica anche
+
+al depositario.
+Art. 29
 
 Depositi doganali aperti
 (art. 16 cpv. 4 LImT)
@@ -705,17 +703,16 @@ due rappresentanti della SOTA.
 4 SwissTabac e la SOTA designano a turno un presidente, scelto tra questi rappre-
 
 sentanti.
-5 Se i membri delle commissioni non riescono ad accordarsi sulla tassazione, la
-
-decisione definitiva spetta al presidente.
-
 10
 
 Imposizione del tabacco. O
 
-Art. 34
-
 641.311
+
+5 Se i membri delle commissioni non riescono ad accordarsi sulla tassazione, la
+
+decisione definitiva spetta al presidente.
+Art. 34
 
 Bollettino di ritiro
 (art. 28 cpv. 1 LImT)
@@ -825,7 +822,7 @@ Art. 40
 
 Emolumenti
 
-La riscossione degli emolumenti si fonda sull’ordinanza del 4 aprile 20073 sugli
+La riscossione degli emolumenti si fonda sull’ordinanza del 4 aprile 20075 sugli
 emolumenti dell’Amministrazione federale delle dogane.
 Art. 41
 
@@ -839,7 +836,7 @@ alcun interesse di mora.
 richiesta, l’Amministrazione delle dogane può rinunciare alla riscossione
 dell’interesse di mora se per il fabbricante il pagamento è insostenibile.
 
-3
+5
 
 12
 
@@ -861,25 +858,13 @@ Art. 43
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 15 dicembre 19694 sull’imposizione del tabacco è abrogata.
+L’ordinanza del 15 dicembre 19696 sull’imposizione del tabacco è abrogata.
 Art. 44
 
 Modifica del diritto vigente
 
 Le ordinanze qui appresso sono modificate come segue:
-1. Ordinanza del 4 aprile 20075 sul trattamento dei dati nell’AFD
-a.
-
-Gli allegati A 22 e A 24 sono sostituiti dalla versione qui annessa.
-
-b.
-
-All’ordinanza sono aggiunti i nuovi allegati A 24a e A 24b conformemente
-alla versione qui annessa.
-
-2. Ordinanza del 5 marzo 20046 sul fondo per la prevenzione del tabagismo
-Art. 8 lett. a
-…
+...7
 Art. 45
 
 Disposizioni transitorie
@@ -898,14 +883,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-4
-5
 6
+7
 
 [RU 1969 1286, 1974 1021 art. 4 cpv. 1, 1987 2321, 1993 331 n. I 5, 1996 590, 1997 376,
 2003 2465, 2007 1469 all. 4 n. 25, 2008 3159].
-RS 631.061. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 641.316. La modifica qui appresso é inserita nell’O menzionata.
+Le mod. possono essere consultate alla RU 2009 5577.
 
 13
 

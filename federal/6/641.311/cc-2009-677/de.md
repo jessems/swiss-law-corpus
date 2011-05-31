@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/677"
 title: "Verordnung vom 14. Oktober 2009 über die Tabakbesteuerung (Tabaksteuerverordnung, TStV)"
 short: "TStV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20100101-de-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20110601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 641.311
 
 (Tabaksteuerverordnung, TStV)
-vom 14. Oktober 2009 (Stand am 1. Januar 2010)
+vom 14. Oktober 2009 (Stand am 1. Juni 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Tabaksteuergesetz vom 21. März 19691 (TStG),
@@ -267,13 +267,22 @@ Rückerstattungsgesuch
 
 Artikel 24 Absatz 1 TStG auf amtlichem Formular innerhalb folgender Fristen bei
 der Oberzolldirektion einreichen:
+a.3 für Tabakfabrikate, die unter Zollüberwachung über die von der Zollverwaltung bestimmten Zollstellen ins Zollausland ausgeführt oder in einen
+inländischen Zollfreiladen nach Artikel 17 Absatz 1bis des Zollgesetzes vom
+18. März 20054 verbracht werden, innerhalb eines Jahres nach der Ausfuhrveranlagung;
+
+3
+4
 
 4
 
-a.
+Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juni 2011
+(AS 2011 1751).
+SR 631.0
 
-für Tabakfabrikate, die unter Zollüberwachung über die von der Zollverwaltung bestimmten Zollstellen ins Zollausland ausgeführt werden, innerhalb
-eines Jahres nach der Ausfuhrveranlagung;
+Tabaksteuerverordnung
+
+641.311
 
 b.
 
@@ -281,15 +290,9 @@ für Tabakfabrikate, die sich noch beim Hersteller oder Importeur befinden
 oder die der Hersteller, der Importeur oder der Betreiber vom Tabakwarenhandel zurücknimmt, innerhalb von zwei Jahren nach der Entrichtung der
 Steuer;
 
-Tabaksteuerverordnung
-
 c.
 
-641.311
-
-für Tabakfabrikate, die nachweislich im Betrieb des Herstellers oder des
-Importeurs durch höhere Gewalt oder durch Zufall vernichtet worden oder
-unbrauchbar geworden sind, innerhalb von 30 Tagen ab der Feststellung des
+für Tabakfabrikate, die nachweislich im Betrieb des Herstellers oder des Importeurs durch höhere Gewalt oder durch Zufall vernichtet worden oder unbrauchbar geworden sind, innerhalb von 30 Tagen ab der Feststellung des
 Schadens.
 
 2 Die Oberzolldirektion kann die Rückerstattung ausnahmsweise auch Zwischen-
@@ -689,17 +692,17 @@ Taxierung durch regionale Kommissionen
 regionalen Kommissionen taxieren den angebotenen verarbeitungsfähigen
 Tabak (Tabakpartie) aufgrund der Produzentenpreise und der Qualität.
 
-2 Sie
-
-werden vom Verband der schweizerischen Tabakpflanzervereinigungen
-(SwissTabac) und von der Einkaufsgenossenschaft für Inlandtabak (SOTA) im
-Einvernehmen mit der Oberzolldirektion eingesetzt.
-
 10
 
 Tabaksteuerverordnung
 
 641.311
+
+2 Sie
+
+werden vom Verband der schweizerischen Tabakpflanzervereinigungen
+(SwissTabac) und von der Einkaufsgenossenschaft für Inlandtabak (SOTA) im
+Einvernehmen mit der Oberzolldirektion eingesetzt.
 
 3 Sie bestehen aus je zwei Personen als Vertretung der SwissTabac und der SOTA.
 4 Die SwissTabac und die SOTA bestimmen aus diesen Personen abwechslungsweise eine Vorsitzende oder einen Vorsitzenden.
@@ -759,10 +762,6 @@ Finanzierung
 
 Inlandmarkt leisten eine Abgabe von 0,13 Rappen je Zigarette oder Fr. 1.73 je
 Kilogramm Feinschnitttabak in den Finanzierungsfonds der SOTA.
-2 Die Abgabe wird aufgrund der in der Steuerdeklaration oder Einfuhrzollanmeldung
-
-ausgewiesenen Mengen berechnet und ist nach den gleichen Bestimmungen wie die
-Tabaksteuer zu entrichten.
 
 11
 
@@ -770,6 +769,10 @@ Tabaksteuer zu entrichten.
 
 Steuern
 
+2 Die Abgabe wird aufgrund der in der Steuerdeklaration oder Einfuhrzollanmeldung
+
+ausgewiesenen Mengen berechnet und ist nach den gleichen Bestimmungen wie die
+Tabaksteuer zu entrichten.
 3 Bei der Festsetzung der Fabrikantenpreise kann auf die mittleren Einfuhrpreise
 
 mehrerer Jahre für Rohtabake, die zur Herstellung von Zigaretten bestimmt sind,
@@ -814,10 +817,10 @@ Art. 40
 
 Gebühren
 
-Die Gebührenerhebung richtet sich nach der Verordnung vom 4. April 20073 über
+Die Gebührenerhebung richtet sich nach der Verordnung vom 4. April 20075 über
 die Gebühren der Zollverwaltung.
 
-3
+5
 
 12
 
@@ -851,40 +854,14 @@ Art. 43
 
 Aufhebung bisherigen Rechts
 
-Die Tabaksteuerverordnung vom 15. Dezember 19694 wird aufgehoben.
+Die Tabaksteuerverordnung vom 15. Dezember 19696 wird aufgehoben.
 Art. 44
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Datenbearbeitungsverordnung für die EZV vom 4. April 20075
-a.
-
-…
-
-b.
-
-…
-
-2. Verordnung vom 5. März 20046 über den Tabakpräventionsfonds
-Art. 8 Bst. a
-…
-
-4
-5
-6
-
-[AS 1969 1274, 1974 1021 Art. 4 Abs. 1, 1987 2474, 1993 331 Ziff. I 5, 1996 590,
-1997 376, 2003 2465, 2007 1469 Anhang 4 Ziff. 25, 2008 3159 Ziff. II]
-SR 631.061. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 641.316. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-
-13
-
-641.311
+…7
 Art. 45
-
-Steuern
 
 Übergangsbestimmungen
 (Art. 11 Abs. 3 TStG)
@@ -902,4 +879,17 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
+6
+7
+
+[AS 1969 1274, 1974 1021 Art. 4 Abs. 1, 1987 2474, 1993 331 Ziff. I 5, 1996 590,
+1997 376, 2003 2465, 2007 1469 Anhang 4 Ziff. 25, 2008 3159 Ziff. II]
+Die Änderungen können unter AS 2009 5577 konsultiert werden.
+
+13
+
+641.311
+
 14
+
+Steuern
