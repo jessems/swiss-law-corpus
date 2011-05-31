@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordonnance du 22 mai 2002 sur la libre circulation des personnes entre la Suisse et l'Union européenne et ses États membres, entre la Suisse et le Royaume-Uni, ainsi qu'entre les États membres de l'Association européenne de libre-échange (Ordonnance sur la libre circulation des personnes, OLCP)"
 short: "OLCP"
 lang: "fr"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20110501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20110501-fr-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20110601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ ainsi qu’entre les Etats membres de l’Association européenne
 de libre-échange
 (Ordonnance sur l’introduction de la libre circulation des personnes,
 OLCP)
-du 22 mai 2002 (Etat le 1er mai 2011)
+du 22 mai 2002 (Etat le 1er juin 2011)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)2,
@@ -51,7 +51,8 @@ des personnes, selon les dispositions de l’accord sur la libre circulation des
 RO 2002 1741
 1
 Nouvelle expression selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le
-1er mai 2011 (RO 2011 1371). Il a été tenu compte de cette modification dans tout le présent texte.
+1er mai 2011 (RO 2011 1371). Il a été tenu compte de cette modification dans tout le
+présent texte.
 2
 RS 142.20
 3
@@ -122,7 +123,8 @@ séjour et à l’exercice d’une activité lucrative (OASA)15.
 2
 
 Nouvelle expression selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le
-1er mai 2011 (RO 2011 1371). Il a été tenu compte de cette modification dans tout le présent texte.
+1er mai 2011 (RO 2011 1371). Il a été tenu compte de cette modification dans tout le
+présent texte.
 Les 27 Etats membres au moment de la signature du prot. du 27 mai 2008 relatif à
 l’extension de l’accord sur la libre circulation des personnes à la Bulgarie et la
 Roumanie, sauf indication contraire.
@@ -198,7 +200,8 @@ Communauté européenne.
 Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er mai 2011
 (RO 2011 1371).
 Nouvelle expression selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le
-1er mai 2011 (RO 2011 1371). Il a été tenu compte de cette modification dans tout le présent texte.
+1er mai 2011 (RO 2011 1371). Il a été tenu compte de cette modification dans tout le
+présent texte.
 Les zones frontalières sont déterminées dans les accords frontaliers conclus avec les pays
 voisins, cf. RS 0.142.113.498, 0.631.256.913.63, 0.631.256.916.33.
 Introduit par le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
@@ -610,7 +613,8 @@ Mühlenplatz 3, 3000 Berne 13.
 [RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017,
 1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6
 3371 annexe ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV.
-RO 2007 6055 art. 35]. Voir actuellement la loi du 6 oct. 2006 sur les prestations complémentaires (RS 831.30).
+RO 2007 6055 art. 35]. Voir actuellement la loi du 6 oct. 2006 sur les prestations
+complémentaires (RS 831.30).
 
 9
 
@@ -875,16 +879,20 @@ Droit de cité. Etablissement. Séjour
 
 3 … 85
 3bis …86
-4 Les dispositions transitoires afférentes à la priorité des travailleurs, aux contrôles
+4 Les dispositions transitoires afférentes à la priorité des travailleurs indigènes, au
 
-de qualification et des conditions de salaire et de travail, aux contingents progressifs,
-aux prescriptions spéciales régissant le statut des indépendants (période de mise en
-place et mobilité professionnelle), au renouvellement et à la transformation de
-l’autorisation, au droit de retour et aux zones frontalières figurant dans l’accord sur
-la libre circulation des personnes à l’égard de la Bulgarie et la Roumanie
-s’appliquent au plus durant les sept premières années qui suivent l’entrée en vigueur
-du protocole du 27 mai 2008 relatif à l’extension de l’accord sur la libre circulation
-des personnes à la Bulgarie et la Roumanie.87
+contrôle de qualification et des conditions de salaire et de travail, aux contingents
+progressifs, au renouvellement et à la transformation de l’autorisation, au droit de
+retour et aux zones frontalières figurant dans l’accord sur la libre circulation des
+personnes à l’égard de la Bulgarie et de la Roumanie s’appliquent au plus durant les
+sept premières années qui suivent l’entrée en vigueur du protocole du 27 mai 2008
+relatif à l’extension de l’accord sur la libre circulation des personnes à la Bulgarie et
+la Roumanie. 87
+5 Les dispositions transitoires afférentes aux zones frontalières figurant dans l’accord
+
+sur la libre circulation des personnes à l’égard des frontaliers ressortissants de Bulgarie et de Roumanie qui exercent une activité lucrative indépendante sur le territoire suisse s’appliquent au plus durant les sept premières années qui suivent l’entrée
+en vigueur du protocole du 27 mai 2008 relatif à l’extension de l’accord sur la libre
+circulation des personnes à la Bulgarie et la Roumanie.88
 
 Section 17
 
@@ -896,6 +904,7 @@ La présente ordonnance entre en vigueur le 1er juin 2002.
 85
 86
 87
+88
 
 14
 
@@ -903,5 +912,7 @@ Introduit par le ch. I de l’O du 2 nov. 2005 (RO 2006 923). Abrogé par le ch.
 30 mars 2011, avec effet au 1er mai 2011 (RO 2011 1371).
 Introduit par le ch. I de l’O du 2 mai 2007 (RO 2007 2231). Abrogé par le ch. I de l’O du
 30 mars 2011, avec effet au 1er mai 2011 (RO 2011 1371).
-Introduit par le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 1825).
+Introduit par le ch. I de l’O du 13 mars 2009 (RO 2009 1825). Nouvelle teneur selon le
+ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1371).
+Introduit par le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1371).

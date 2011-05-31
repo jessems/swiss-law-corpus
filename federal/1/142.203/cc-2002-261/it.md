@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordinanza del 22 maggio 2002 concernente la libera circolazione delle persone tra la Svizzera e l'Unione europea e i suoi Stati membri, tra la Svizzera e il Regno Unito e tra gli Stati membri dell'Associazione europea di libero scambio (Ordinanza sulla libera circolazione delle persone, OLCP)"
 short: "OLCP"
 lang: "it"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20110501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20110501-it-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20110601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ format: "pdf"
 Ordinanza
 
 concernente l’introduzione graduale della libera circolazione
-delle persone tra la Confederazione Svizzera e l’Unione europea1
+delle persone tra la Confederazione Svizzera e l'Unione europea1
 e i suoi Stati membri nonché gli Stati membri dell’Associazione europea
 di libero scambio
 (Ordinanza sull’introduzione della libera circolazione delle persone,
 OLCP)
-del 22 maggio 2002 (Stato 1° maggio 2011)
+del 22 maggio 2002 (Stato 1° giugno 2011)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20052 sugli stranieri (LStr);
@@ -74,11 +74,11 @@ Cittadinanza. Domicilio. Dimora
 
 Campo d’applicazione
 
-1 La presente ordinanza si applica ai cittadini degli Stati membri dell’Unione euro-
+1 La presente ordinanza si applica ai cittadini degli Stati membri dell'Unione europea
 
-pea (cittadini della UE9)10 nonché ai cittadini di Norvegia, Islanda e del Principato
-del Liechtenstein in quanto cittadini di Stati membri dell’Associazione europea di
-libero scambio (cittadini dell’AELS)11.12
+(cittadini della UE9)10 nonché ai cittadini di Norvegia, Islanda e del Principato del
+Liechtenstein in quanto cittadini di Stati membri dell’Associazione europea di libero
+scambio (cittadini dell’AELS)11.12
 2 Essa si applica parimenti, indipendentemente dalla cittadinanza, ai familiari auto-
 
 rizzati a soggiornare in Svizzera sulla base delle disposizioni dell’Accordo sulla
@@ -86,16 +86,16 @@ libera circolazione delle persone o della Convenzione AELS in materia di ricongi
 3 Essa si applica parimenti, indipendentemente dalla cittadinanza, alle persone invi-
 
 ate in Svizzera per una prestazione di servizio da società fondate conformemente al
-diritto di uno Stato membro dell’Unione europea (UE) o dell’Associazione europea
+diritto di uno Stato membro dell'Unione europea (UE) o dell’Associazione europea
 di libero scambio (AELS) la cui sede statutaria, amministrazione centrale o sede
-principale si trova nel territorio dell’UE o dell’AELS e che già prima erano state
-ammesse a titolo permanente sul mercato del lavoro regolare in uno Stato dell’UE o
+principale si trova nel territorio dell'UE o dell’AELS e che già prima erano state
+ammesse a titolo permanente sul mercato del lavoro regolare in uno Stato dell'UE o
 dell’AELS.13
 Art. 314
 
 Deroghe al campo d’applicazione
 
-1 La presente ordinanza non si applica ai cittadini dell’UE e dell’AELS e ai loro
+1 La presente ordinanza non si applica ai cittadini dell'UE e dell’AELS e ai loro
 
 familiari il cui statuto è disciplinato dall’articolo 43 capoversi 1 lettere a–d, 2 e 3
 dell’ordinanza del 24 ottobre 200715 sull’ammissione, il soggiorno e l’attività lucrativa (OASA).
@@ -152,7 +152,7 @@ dimora UE/AELS e permesso per frontalieri UE/AELS
 (art. 6, 7, 12, 13, 20, 24, 28 e 32 all. I dell’Acc. sulla libera circolazione delle persone e art. 6,
 7, 11, 12, 19 e 23 all. K appendice 1 della Conv. AELS)19
 
-1 Ai cittadini dell’UE e dell’AELS è rilasciato, giusta le disposizioni dell’Accordo
+1 Ai cittadini dell'UE e dell’AELS è rilasciato, giusta le disposizioni dell’Accordo
 
 sulla libera circolazione delle persone o della Convenzione AELS, un permesso di
 soggiorno di breve durata UE/AELS, un permesso di dimora UE/AELS o un permesso per frontalieri UE/AELS.
@@ -179,8 +179,7 @@ Art. 526
 
 Permesso di domicilio UE/AELS
 
-Ai cittadini dell’UE e dell’AELS e ai loro familiari è rilasciato un permesso di
-domicilio UE/AELS illimitato in virtù dell’articolo 34 LStr e gli articoli 60–63 della
+Ai cittadini dell'UE e dell’AELS e ai loro familiari è rilasciato un permesso di domicilio UE/AELS illimitato in virtù dell’articolo 34 LStr e gli articoli 60–63 della
 OASA27, nonché in conformità degli accordi di domicilio conclusi dalla Svizzera.
 
 18
@@ -221,7 +220,7 @@ Cittadinanza. Domicilio. Dimora
 
 Documenti di legittimazione
 
-1 Ai cittadini dell’UE e dell’AELS e ai loro familiari, nonché ai prestatori di servizi
+1 Ai cittadini dell'UE e dell’AELS e ai loro familiari, nonché ai prestatori di servizi
 
 secondo l’articolo 2 capoverso 3 titolari di un permesso secondo l’Accordo sulla
 libera circolazione delle persone o la Convenzione AELS, è rilasciata una carta di
@@ -242,9 +241,9 @@ Art. 730
 Procedura di rilascio del visto
 (art. 1 all. I dell’Acc. sulla libera circolazione delle persone e art. 1 all. K della Conv. AELS)
 
-Per i familiari di cittadini dell’UE o dell’AELS e per i prestatori di servizi di cui
+Per i familiari di cittadini dell'UE o dell’AELS e per i prestatori di servizi di cui
 all’articolo 2 capoverso 3, che non possiedono la cittadinanza di uno Stato membro
-dell’UE o dell’AELS, sono applicabili le disposizioni in materia di obbligo del visto
+dell'UE o dell’AELS, sono applicabili le disposizioni in materia di obbligo del visto
 degli articoli 4 e 5 dell’ordinanza del 22 ottobre 200831 concernente l’entrata e il
 rilascio del visto. Il visto è rilasciato allorquando sono adempiute le condizioni per il
 rilascio di un permesso di soggiorno di breve durata UE/AELS o di un permesso di
@@ -289,7 +288,7 @@ Art. 9
 
 Procedure di notificazione e di permesso35
 (all. I art. 2 par. 4 dell’Acc. sulla libera circolazione delle persone e all. K app. 1 art. 2 par. 4
-della Convenzione AELS)36
+della Conv. AELS)36
 
 1 Le procedure di notificazione e di permesso sono rette dagli articoli 10–15 LStr e
 
@@ -437,7 +436,7 @@ Prestazione di servizi nel contesto di un pertinente accordo
 (art. 5 dell’Acc. sulla libera circolazione delle persone e art. 5 all. K della Conv. AELS)
 
 Le persone che forniscono un servizio transfrontaliero nel contesto di un accordo di
-prestazione di servizi tra la Svizzera e l’UE59 o l’AELS non necessitano di un permesso di soggiorno di breve durata per i soggiorni fino a 90 giorni lavorativi per
+prestazione di servizi tra la Svizzera e l'UE59 o l’AELS non necessitano di un permesso di soggiorno di breve durata per i soggiorni fino a 90 giorni lavorativi per
 anno civile. Se il servizio supera i 90 giorni lavorativi, è rilasciato un permesso di
 soggiorno di breve durata UE/AELS o un permesso di dimora UE/AELS per la
 durata del servizio.
@@ -447,7 +446,7 @@ Prestazioni di servizi fino a 90 giorni lavorativi
 
 1 In
 
-assenza di un accordo sulla prestazione di servizi, i cittadini dell’UE e
+assenza di un accordo sulla prestazione di servizi, i cittadini dell'UE e
 dell’AELS e i prestatori di servizi giusta l’articolo 2 capoverso 3 non necessitano di
 un permesso di soggiorno di breve durata UE/AELS per la prestazione transfrontaliera di servizi fino a 90 giorni lavorativi per anno civile.
 
@@ -507,12 +506,12 @@ Art. 16
 Mezzi finanziari
 (art. 24 all. I dell’Acc. sulla libera circolazione delle persone e art. 23 all. K della Conv. AELS)
 
-1 I mezzi finanziari di cui dispongono un cittadino dell’UE o dell’AELS e i suoi
+1 I mezzi finanziari di cui dispongono un cittadino dell'UE o dell’AELS e i suoi
 
 familiari sono considerati sufficienti se superiori alle prestazioni d’assistenza concesse a un richiedente svizzero e se del caso ai suoi familiari, tenuto conto della loro
 situazione personale conformemente alle direttive CSIAS sull’impostazione e sul
 calcolo dell’aiuto sociale66.
-2 I mezzi finanziari a disposizione di un cittadino dell’UE o dell’AELS avente diritto
+2 I mezzi finanziari a disposizione di un cittadino dell'UE o dell’AELS avente diritto
 
 a una rendita o dei suoi familiari sono considerati sufficienti se superano l’importo
 che autorizzerebbe un richiedente svizzero e se del caso i suoi familiari a percepire
@@ -556,14 +555,14 @@ Soggiorni dedicati alla ricerca di un impiego
 (art. 2 all. I dell’Acc. sulla libera circolazione delle persone e art. 2 all. K appendice 1 della
 Conv. AELS)
 
-1 Per la ricerca di un impiego, i cittadini dell’UE e dell’AELS non necessitano di un
+1 Per la ricerca di un impiego, i cittadini dell'UE e dell’AELS non necessitano di un
 
 permesso se il soggiorno non supera tre mesi.
 2 Se il soggiorno per la ricerca di un impiego si protrae oltre i primi tre mesi è rila-
 
 sciato loro un permesso di soggiorno di breve durata UE/AELS della validità di tre
 mesi per anno civile.
-3 Questo permesso può essere prorogato fino a un anno purché i cittadini dell’UE e
+3 Questo permesso può essere prorogato fino a un anno purché i cittadini dell'UE e
 
 dell’AELS dimostrino i loro sforzi di ricerca e sussista una prospettiva reale di
 impiego.
@@ -572,7 +571,7 @@ Art. 19
 Destinatari di servizi
 (art. 23 all. I dell’Acc. sulla libera circolazione e art. 22 all. K appendice 1 della Conv. AELS)
 
-1 Se il soggiorno non supera tre mesi, i cittadini dell’UE e dell’AELS che entrano in
+1 Se il soggiorno non supera tre mesi, i cittadini dell'UE e dell’AELS che entrano in
 
 Svizzera onde ricevere una prestazione di servizi non necessitano di un permesso.
 2 Per le prestazioni di servizi di più lunga durata, è rilasciato loro un permesso di
@@ -610,7 +609,7 @@ Sezione 8: Diritto di rimanere in Svizzera
 (art. 4 all. I dell’Acc. sulla libera circolazione delle persone e art. 4 all. K appendice 1 della Conv. AELS)
 
 Art. 22
-Ai cittadini dell’UE e dell’AELS o ai loro familiari che possono prevalersi di un
+Ai cittadini dell'UE e dell’AELS o ai loro familiari che possono prevalersi di un
 diritto di rimanere in Svizzera giusta le disposizioni dell’Accordo sulla libera circolazione o della Convenzione AELS è rilasciato un permesso di dimora UE/AELS.
 
 Sezione 9:
@@ -619,7 +618,7 @@ Art. 23
 
 Cessazione delle condizioni per il diritto di soggiorno
 (all. I art. 6 par. 6 dell’Acc. sulla libera circolazione delle persone e all. K app. 1 art. 6 par. 6
-della Convenzione AELS)70
+della Conv. AELS)70
 
 1 I permessi di soggiorno di breve durata UE/AELS, i permessi di dimora UE/AELS
 
@@ -682,7 +681,7 @@ Art. 2875
 
 Controllo dei permessi
 
-Il controllo dei permessi dei cittadini dell’UE e dell’AELS da parte dell’UFM è retto
+Il controllo dei permessi dei cittadini dell'UE e dell’AELS da parte dell’UFM è retto
 dall’articolo 99 LStr e dagli articoli 83 e 85 OASA76.
 Art. 29
 
@@ -696,7 +695,7 @@ i casi giusta l’articolo 12 capoverso 1 non computati sui contingenti massimi;
 b.
 
 l’approvazione dei primi permessi di dimora e delle proroghe per i cittadini
-dell’UE e dell’AELS non esercitanti attività lucrativa secondo l’articolo 20;
+dell'UE e dell’AELS non esercitanti attività lucrativa secondo l’articolo 20;
 
 c.
 
@@ -796,17 +795,24 @@ Disciplinamento transitorio
 (art. 10 dell’Acc. sulla libera circolazione delle persone e art. 26–34 all. I Acc. sulla libera
 circolazione delle persone)84
 
-1 …85
-2 …86
-3 …87
-3bis …88
-4 Le norme transitorie relative alla priorità dei lavoratori indigeni, ai controlli della
-qualifica e delle condizioni salariali e lavorative, ai contingenti progressivi, alle prescrizioni speciali per i lavoratori indipendenti (periodo di preparazione e mobilità
-professionale), al rinnovo e alla trasformazione dei permessi, al diritto al ritorno
-nonché alle zone frontaliere, previste per la Bulgaria e la Romania dall’Accordo
-sulla libera circolazione delle persone, si applicano solo durante i primi sette anni
-dopo l’entrata in vigore del Protocollo del 27 maggio 2008 relativo all’estensione
-dell’Accordo sulla libera circolazione delle persone alla Bulgaria e alla Romania.89
+1 ...85
+2 ...86
+3 ...87
+3bis ...88
+4 Le disposizioni transitorie relative alla priorità dei lavoratori indigeni, al controllo
+
+della qualifica e delle condizioni salariali e lavorative, ai contingenti progressivi, al
+rinnovo e alla trasformazione dei permessi, al diritto al ritorno, nonché alle zone
+frontaliere, previste per la Bulgaria e la Romania dall’Accordo sulla libera circolazione delle persone, si applicano soltanto durante i primi sette anni dopo l’entrata in
+vigore del Protocollo del 27 maggio 2008 relativo all’estensione dell’Accordo sulla
+libera circolazione delle persone alla Bulgaria e alla Romania.89
+5 Le disposizioni transitorie relative alle zone frontaliere, previste dall’Accordo sulla
+
+libera circolazione delle persone per i frontalieri cittadini di Bulgaria e Romania che
+esercitano un’attività lucrativa indipendente sul territorio svizzero, si applicano
+soltanto durante i primi sette anni dopo l’entrata in vigore del Protocollo del
+27 maggio 2008 relativo all’estensione dell’Accordo sulla libera circolazione delle
+persone alla Bulgaria e alla Romania.90
 
 84
 85
@@ -814,6 +820,7 @@ dell’Accordo sulla libera circolazione delle persone alla Bulgaria e alla Roma
 87
 88
 89
+90
 
 Nuovo testo giusta il n. I dell’O del 2 mag. 2007 (RU 2007 2231).
 Abrogato dal n. I dell’O del 18 feb. 2004, con effetto dal 1° giu. 2004 (RU 2004 1569).
@@ -822,7 +829,9 @@ Introdotto dal n. I dell’O del 2 nov. 2005 (RU 2006 923). Abrogato dal n. I de
 mar. 2011, con effetto dal 1° mag. 2011 (RU 2011 1371).
 Introdotto dal n. I dell’O del 2 mag. 2007 (RU 2007 2231). Abrogato dal n. I dell’O del
 30 mar. 2011, con effetto dal 1° mag. 2011 (RU 2011 1371).
-Introdotto dal n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
+Introdotto dal n. I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta il n. I
+dell’O del 30 mar. 2011, in vigore dal 1° giu. 2011 (RU 2011 1371).
+Introdotto dal n. I dell’O del 30 mar. 2011, in vigore dal 1° giu. 2011 (RU 2011 1371).
 
 13
 
