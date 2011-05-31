@@ -3,371 +3,494 @@ jurisdiction: "GR"
 number: "872.150"
 title: "Verordnung über den öffentlichen Verkehr"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/40751/de"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/207363/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7844"
 format: "pdf"
 ---
 
 872.150
 
-Verordnung über den öffentlichen Verkehr (VöV) 1)
-Gestützt auf Art. 36 des Gesetzes über den öffentlichen Verkehr im Kanton Graubünden vom 7. März 1993 2)
+Verordnung über den öffentlichen Verkehr * (VöV)
+Vom 23. August 1994 (Stand 1. Juni 2011)
+
+Gestützt auf Art. 36 des Gesetzes über den öffentlichen Verkehr im Kanton Graubünden vom 7. März 19931)
 von der Regierung erlassen am 23. August 1994
 
-I.
+1. Allgemeine Bestimmungen
+Art. 1 *
+Beitragsgesuche
+1
+Beitragsgesuche für Massnahmen zur Förderung des öffentlichen Personen- und
+Güterverkehrs sind dem zuständigen Departement einzureichen.
+Art. 2 *
 
-Allgemeine Bestimmungen
+…
 
-Art. 1 3)
-Beitragsgesuche für Massnahmen zur Förderung des öffentlichen Perso- Beitragsgesuche
-nen- und Güterverkehrs sind dem zuständigen Departement einzureichen.
-Art. 2 4)
-1 Die Beitragszusicherung erfolgt im Rahmen der kantonalen Finanzord- Beitragszusicherung
-nung durch die Regierung oder das Departement.
-2 Das Departement ist für die Zusicherung von Beiträgen bis 100 000.–
-Franken zuständig.
 Art. 3
-1 Beiträge werden nur ausbezahlt, wenn diese zugesichert worden sind.
-Auszahlung und
-Abrechnung
-6
-)
-2 5)
-Die Abrechnungen sind der Fachstelle für den öffentlichen Verkehr
-einzureichen. Diese prüft die Belege und entrichtet die Beiträge.
-
-1) Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen
-
-an das Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5033; am 1. Januar
-2007 in Kraft getreten.
-2) BR 872.100
-3) Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen
-an das Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5033; am 1. Januar
-2007 in Kraft getreten.
-4) Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen
-an das Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5033; am 1. Januar
-2007 in Kraft getreten.
-5) Fassung gemäss RB vom 5. Mai 1998
-6) Ab 1. Januar 2008 Amt für Energie und Verkehr, vgl. RB-Nr. 630 vom 22. Mai
-2007
-1.01.2008
-
+Auszahlung und Abrechnung
 1
+Beiträge werden nur ausbezahlt, wenn diese zugesichert worden sind.
+2
+Die Abrechnungen sind der Fachstelle2) für den öffentlichen Verkehr einzureichen.
+Diese prüft die Belege und entrichtet die Beiträge. *
 
-872.150
-
-Verordnung über den öffentlichen Verkehr (VöV)
-
-II.
-Grundsatz
-
-Bahnanschluss
-
-Festsetzung des
-Angebotes und
-Abgrenzung der
-Regionen
-
-2. Anrechenbare
-Kosten
-
-Angebot der öffentlichen Strassentransportdienste
-
+2. Angebot der öffentlichen Strassentransportdienste
 Art. 4
+Grundsatz
 1
-Die Basis- und Zusatzerschliessung durch die öffentlichen Strassentransportdienste im überregionalen und regionalen Verkehr richtet sich nach
-der Einwohnerzahl und der Anzahl Arbeitsplätze. Zusätzlich sind insbesondere die Struktur der Bevölkerung, die Logiernächte, die unterschiedlichen Mobilitätsbedürfnisse sowie die Verkehrsbeziehungen zu zentralen
-Orten mitzuberücksichtigen.
-2 Die für die Basis- und Zusatzerschliessung massgebenden Erhebungen
-erfolgen innerhalb einer klar abgegrenzten Verkehrsregion. Diese Verkehrsregionen umfassen funktional zusammenhängende Räume (Zonen)
-und bestehen in der Regel aus mehreren Gemeinden im Einzugsgebiet einer Linie.
-Art. 5
-Werden Gemeinden gleichzeitig durch die Bahn und die öffentlichen
-Strassentransportdienste verkehrsmässig erschlossen, ist dies für die Ermittlung der Basis- und Zusatzerschliessung angemessen zu berücksichtigen.
-Art. 6
-Die Kriterien für die Bemessung des abgeltungsberechtigten Angebotes
-der öffentlichen Strassentransportdienste im überregionalen und regionalen Verkehr sowie die Abgrenzung der Verkehrsregionen sind in den Anhängen 1 und 2 aufgeführt.
+Die Basis- und Zusatzerschliessung durch die öffentlichen Strassentransportdienste
+im überregionalen und regionalen Verkehr richtet sich nach der Einwohnerzahl und
+der Anzahl Arbeitsplätze. Zusätzlich sind insbesondere die Struktur der Bevölkerung, die Logiernächte, die unterschiedlichen Mobilitätsbedürfnisse sowie die Verkehrsbeziehungen zu zentralen Orten mitzuberücksichtigen.
+1)
+2)
 
-III.
+BR 872.100
+Ab 1. Januar 2008 Amt für Energie und Verkehr, vgl. RB-Nr. 630 vom 22. Mai 2007
 
-Kantonsbeiträge an den Bau von Park-and-rideAnlagen und Anschlussgleisen
+* Änderungstabellen am Schluss des Erlasses
 
-Art.
-
-7 1)
-
-Art. 8 2)
-1 3)Anrechenbar sind die Kosten der für die Benützerinnen und Benützer
-der öffentlichen Verkehrsmittel bestimmten Parkplätze. Sie umfassen in
-der Regel die Kosten für den Landerwerb, die Projektierung, die Erschliessung und die Erstellung der Parkplätze sowie die Kosten der Einrichtungen für die Parkzeitkontrolle und Gebührenerhebung.
-1) Aufgehoben gemäss RB vom 27. November 2007; tritt am 1. Januar 2008 in
-
-Kraft.
-
-2) Fassung gemäss RB vom 5. Mai 1998
-
-3) Fassung gemäss RB vom 14. November 2000
-
-2
-
-1.01.2008
-
-Verordnung über den öffentlichen Verkehr (VöV)
+1
 
 872.150
-
-Das zuständige Departement bestimmt die anrechenbaren Kosten im
-Einzelfall.
 2
 
-Art. 8a 1)
-1 2)Die Betriebsinhaberinnen und Betriebsinhaber erlassen für die Benüt- 3. Betriebsund
-zung der Park-and-ride-Anlagen Betriebsreglemente, die dem zuständigen reglement
-Rückerstattung
-Departement zur Kenntnis zu bringen sind. Sie sorgen namentlich dafür, der Beiträge
-dass die für die Benützung der öffentlichen Verkehrsmittel bestimmten
-Parkplätze nicht von Unbefugten belegt werden.
-2
-Bei zweckwidriger Nutzung von Park-and-ride-Anlagen wird die Rückerstattung des gewährten Kantonsbeitrages unverzüglich fällig.
-Art. 9
-An den Bau oder die Erneuerung von Anschlussgleisen entrichtet der Anschlussgleise:
-WirtschaftlichKanton in der Regel nur Beiträge, wenn der anschliessenden Bahn aus der 1.
-keitsnachweis
-Bedienung des Anschlussgleises kein finanzieller Verlust entsteht.
-2 Besteht ein erhebliches öffentliches Interesse für den Bau oder die Erneuerung eines Anschlussgleises, können Beiträge auch gewährt werden,
-wenn der Wirtschaftlichkeitsnachweis nicht erbracht werden kann.
+Die für die Basis- und Zusatzerschliessung massgebenden Erhebungen erfolgen innerhalb einer klar abgegrenzten Verkehrsregion. Diese Verkehrsregionen umfassen
+funktional zusammenhängende Räume (Zonen) und bestehen in der Regel aus mehreren Gemeinden im Einzugsgebiet einer Linie.
+Art. 5
+Bahnanschluss
 1
+Werden Gemeinden gleichzeitig durch die Bahn und die öffentlichen Strassentransportdienste verkehrsmässig erschlossen, ist dies für die Ermittlung der Basis- und
+Zusatzerschliessung angemessen zu berücksichtigen.
+Art. 6
+Festsetzung des Angebotes und Abgrenzung der Regionen
+1
+Die Kriterien für die Bemessung des abgeltungsberechtigten Angebotes der öffentlichen Strassentransportdienste im überregionalen und regionalen Verkehr sowie die
+Abgrenzung der Verkehrsregionen sind in den Anhängen 1 und 2 aufgeführt.
 
+3. Kantonsbeiträge an den Bau von Park-and-ride-Anlagen und
+Anschlussgleisen
+Art. 7 *
+
+…
+
+Art. 8 *
+2. Anrechenbare Kosten
+1
+Anrechenbar sind die Kosten der für die Benützerinnen und Benützer der öffentlichen Verkehrsmittel bestimmten Parkplätze. Sie umfassen in der Regel die Kosten
+für den Landerwerb, die Projektierung, die Erschliessung und die Erstellung der
+Parkplätze sowie die Kosten der Einrichtungen für die Parkzeitkontrolle und Gebührenerhebung. *
+2
+Das zuständige Departement bestimmt die anrechenbaren Kosten im Einzelfall.
+Art. 8a
+3. Betriebsreglement und Rückerstattung der Beiträge 1)
+1
+Die Betriebsinhaberinnen und Betriebsinhaber erlassen für die Benützung der Parkand-ride-Anlagen Betriebsreglemente, die dem zuständigen Departement zur Kenntnis zu bringen sind. Sie sorgen namentlich dafür, dass die für die Benützung der öffentlichen Verkehrsmittel bestimmten Parkplätze nicht von Unbefugten belegt werden. *
+2
+Bei zweckwidriger Nutzung von Park-and-ride-Anlagen wird die Rückerstattung
+des gewährten Kantonsbeitrages unverzüglich fällig.
+
+1)
+
+2
+
+Bisher Artikel 8bis
+
+872.150
+Art. 9
+
+Anschlussgleise
+1. Wirtschaftlichkeitsnachweis
+1
+An den Bau oder die Erneuerung von Anschlussgleisen entrichtet der Kanton in der
+Regel nur Beiträge, wenn der anschliessenden Bahn aus der Bedienung des Anschlussgleises kein finanzieller Verlust entsteht.
+2
+Besteht ein erhebliches öffentliches Interesse für den Bau oder die Erneuerung eines Anschlussgleises, können Beiträge auch gewährt werden, wenn der Wirtschaftlichkeitsnachweis nicht erbracht werden kann.
 Art. 10
-1 Anrechenbar sind die Kosten für die Projektierung, die Vorbereitung und 2. Anrechenbare
-den Bau der Anschlussgleise sowie alle Aufwendungen für die feste eisen- Kosten
-bahntechnische Ausrüstung.
-2 Bei der Erneuerung bestehender Gleise ist nur die Gesamtsanierung eines Gleisabschnittes anrechenbar.
+2. Anrechenbare Kosten
+1
+Anrechenbar sind die Kosten für die Projektierung, die Vorbereitung und den Bau
+der Anschlussgleise sowie alle Aufwendungen für die feste eisenbahntechnische
+Ausrüstung.
+2
+Bei der Erneuerung bestehender Gleise ist nur die Gesamtsanierung eines Gleisabschnittes anrechenbar.
 Art. 11
-1 3)
-An die anrechenbaren Kosten für den Bau oder die Erneuerung von 3. Bemessung der
-Beiträge
-Anschlussgleisen werden folgende Beiträge entrichtet:
-a) Stammgleise
+3. Bemessung der Beiträge
+1
+An die anrechenbaren Kosten für den Bau oder die Erneuerung von Anschlussglei sen werden folgende Beiträge entrichtet: *
+a)
+Stammgleise
 30 Prozent
-b) Verbindungsgleise
+b)
+Verbindungsgleise
 15 – 30 Prozent
-c) Ladegleise
+c)
+Ladegleise
 15 – 30 Prozent
-2 Die Bemessung der Beitragssätze für Verbindungs- und Ladegleise richtet sich nach der durchschnittlichen Transportdistanz der Güter mit der
-Bahn auf Kantonsgebiet sowie nach den über das Anschlussgleise jährlich
-umgeschlagenen Tonnagen oder den umgeschlagenen Wagenladungen.
-3 ... 4)
-1) Bisher Artikel 8bis
-
-2) Fassung gemäss RB vom 14. November 2000
-3) Fassung gemäss RB vom 14. November 2000
-4) Aufgehoben gemäss RB vom 5. Mai 1998
-
-1.01.2008
+2
+Die Bemessung der Beitragssätze für Verbindungs- und Ladegleise richtet sich
+nach der durchschnittlichen Transportdistanz der Güter mit der Bahn auf Kantonsgebiet sowie nach den über das Anschlussgleise jährlich umgeschlagenen Tonnagen
+oder den umgeschlagenen Wagenladungen.
+3
+…*
+Art. 12
+Gemeinsame Bestimmungen
+1
+Soweit das Gesetz über den öffentlichen Verkehr oder diese Verordnung nichts
+anderes bestimmen, gelten für die kantonalen Beiträge an Park-and-ride-Anlagen
+und Anschlussgleise die Bestimmungen des Bundesrechtes.
+2
+Der Kanton kann seine Beiträge an zusätzliche Bedingungen und Auflagen knüpfen oder zu günstigeren Bedingungen gewähren.
 
 3
 
 872.150
-
-Gemeinsame
-Bestimmungen
-
-Verordnung über den öffentlichen Verkehr (VöV)
-Art. 12
-Soweit das Gesetz über den öffentlichen Verkehr oder diese Verordnung
-nichts anderes bestimmen, gelten für die kantonalen Beiträge an Park-andride-Anlagen und Anschlussgleise die Bestimmungen des Bundesrechtes.
-2
-Der Kanton kann seine Beiträge an zusätzliche Bedingungen und Auflagen knüpfen oder zu günstigeren Bedingungen gewähren.
-1
-
-IV.
-Fahrplanbehörden
-
-Fahrplanregionen
-
-Fahrplanverfahren
-
+4. Fahrplanverfahren
 Art. 13
-1 1)Kantonale Behörde im Rahmen des Fahrplanverfahrens ist das zuständige Departement. Es regelt namentlich die Einzelheiten für die Anhörung
-der interessierten Kreise und bestimmt die entsprechenden Fristen.
-2 2)Regionale Behörden im Rahmen des Fahrplanverfahrens sind die
-Präsidentinnen und Präsidenten der Fahrplanregionen. Diese werden von
-der Regierung für eine Amtsdauer von vier Jahren gewählt.
-Art. 14 3)
-1 Der Kanton wird in folgende Fahrplanregionen eingeteilt:
-a) Fahrplanregion 1:
-Stadt Chur, Kreise Fünf Dörfer und Maienfeld;
-b) Fahrplanregion 2:
-Prättigau und Landschaft Davos;
-c) Fahrplanregion 3:
-Schanfigg;
-d) Fahrplanregion 4:
-Stadt Chur, Kreis Rhäzüns, Gemeinden Felsberg und Tamins;
-e) Fahrplanregion 5:
-Heinzenberg-Domleschg und Hinterrhein;
-f) Fahrplanregion 6:
-Mesolcina und Calanca;
-g) Fahrplanregion 7:
-Mittelbünden;
-h) Fahrplanregion 8:
-Surselva;
+Fahrplanbehörden
+1
+Kantonale Behörde im Rahmen des Fahrplanverfahrens ist das zuständige Departement. Es regelt namentlich die Einzelheiten für die Anhörung der interessierten
+Kreise und bestimmt die entsprechenden Fristen. *
+2
+Regionale Behörden im Rahmen des Fahrplanverfahrens sind die Präsidentinnen
+und Präsidenten der Fahrplanregionen. Diese werden von der Regierung für eine
+Amtsdauer von vier Jahren gewählt. *
+Art. 14 *
+Fahrplanregionen
+1
+Der Kanton wird in folgende Fahrplanregionen eingeteilt:
+a)
+Fahrplanregion 1: Stadt Chur, Kreise Fünf Dörfer und Maienfeld;
+b)
+Fahrplanregion 2: Prättigau und Landschaft Davos;
+c)
+Fahrplanregion 3: Schanfigg;
+d)
+Fahrplanregion 4: Stadt Chur, Kreis Rhäzüns, Gemeinden Felsberg und Tamins;
+e)
+Fahrplanregion 5: Heinzenberg-Domleschg und Hinterrhein;
+f)
+Fahrplanregion 6: Mesolcina und Calanca;
+g)
+Fahrplanregion 7: Mittelbünden;
+h)
+Fahrplanregion 8: Surselva;
 i)
-Fahrplanregion 9:
-Engadin, Val Müstair, Bregaglia;
+Fahrplanregion 9: Engadin, Val Müstair, Bregaglia;
 j)
 Fahrplanregion 10: Poschiavo und Brusio.
-2 Für die Zuordnung der Gemeinden zu den Fahrplanregionen gilt Anhang 2 dieser Verordnung.
+2
+Für die Zuordnung der Gemeinden zu den Fahrplanregionen gilt Anhang 2 dieser
+Verordnung.
+Art. 15 *
 
-1) Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen
+…
 
-an das Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5033; am 1. Januar
-2007 in Kraft getreten.
-2) Fassung gemäss RB vom 14. November 2000
-3) Fassung gemäss RB vom 14. November 2000
+5. Personenbeförderungsregal *
+Art. 16 *
+Kantonale Aufsichts- und Bewilligungsbehörde
+1
+Kantonale Aufsichts- und Bewilligungsbehörde gemäss Artikel 36 der Bundesverordnung über die Personenbeförderungskonzession ist das zuständige Departement.
+Art. 17 *
+Bewilligungspflicht und kantonale Bewilligungen
+1
+Für die Bewilligungspflicht sowie für die Erteilung, die Erneuerung, die Übertragung, die Änderung, den Verzicht, den Widerruf und die Dauer von kantonalen Bewilligungen gelten die Bestimmungen des Bundesrechtes.
 
 4
 
-1.01.2008
-
-Verordnung über den öffentlichen Verkehr (VöV)
-Art.
-
-15 1)
-
-V.
-
-Personenbeförderungsregal 2)
-
 872.150
+Art. 18 *
+Gebühren
+1
+Das Departement kann für Amtshandlungen gemäss Artikel 16 und Artikel 17 dieser Verordnung Gebühren erheben. Die Kostenpflicht und die Bemessung der Gebühren richten sich nach dem Verwaltungsrechtspflegegesetz 1).
+Art. 19 *
 
-Art. 16 3)
-Kantonale Aufsichts- und Bewilligungsbehörde gemäss Artikel 36 der Kantonale
-und
-Bundesverordnung über die Personenbeförderungskonzession ist das zu- AufsichtsBewilligungsständige Departement.
-behörde
-Art. 17 4)
-Für die Bewilligungspflicht sowie für die Erteilung, die Erneuerung, die Bewilligungsund
-Übertragung, die Änderung, den Verzicht, den Widerruf und die Dauer pflicht
-kantonale Bevon kantonalen Bewilligungen gelten die Bestimmungen des Bundesrech- willigungen
-tes.
-Art. 18 5)
-Das Departement kann für Amtshandlungen gemäss Artikel 16 und Arti- Gebühren
-kel 17 dieser Verordnung Gebühren erheben. Die Kostenpflicht und die
-Bemessung der Gebühren richten sich nach dem Verwaltungsrechtspflegegesetz 6).
-Art.
+…
 
-19 7)
-
-VI.
-
-Schlussbestimmungen 8)
-
-Art. 20 9)
+6. Schlussbestimmungen *
+Art. 20 *
+Inkrafttreten
+1
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-Inkrafttreten
+1)
 
-1) Aufhebung gemäss RB vom 16. Februar 1999
-
-2) Einfügung gemäss RB vom 2. Juli 1996; am 15. Juli 1996 in Kraft getreten
-
-3) Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen
-
-an das Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5033; am 1. Januar
-2007 in Kraft getreten.
-4) Einfügung gemäss RB vom 2. Juli 1996; am 15. Juli 1996 in Kraft getreten
-5) Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen
-an das Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5034; am 1. Januar
-2007 in Kraft getreten.
-6) BR 370.100
-7) Aufgehoben gemäss Verordnung über die Anpassung von Regierungsverordnungen an das Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5034; am
-1. Januar 2007 in Kraft getreten.
-8) Einfügung gemäss RB vom 2. Juli 1996; am 15. Juli 1996 in Kraft getreten
-9) Neue Artikelnummer gemäss RB vom 2. Juli 1996; am 15. Juli 1996 in Kraft
-getreten; vormals Art. 16
-1.01.2008
+BR 370.100
 
 5
 
 872.150
 
-Verordnung über den öffentlichen Verkehr (VöV)
-
-Anhang 1
-Richtwerte für die Bemessung des abgeltungsberechtigten Angebotes der
-öffentlichen Strassentransportdienste im überregionalen und regionalen
-Verkehr
+Änderungstabelle - Nach Beschluss
+Beschluss
+23.08.1994
+02.07.1996
+02.07.1996
+02.07.1996
+02.07.1996
+05.05.1998
+05.05.1998
+05.05.1998
+16.02.1999
+14.11.2000
+14.11.2000
+14.11.2000
+14.11.2000
+14.11.2000
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+27.11.2007
+24.05.2011
 
 6
 
-Erschliessungsformen
-Abgrenzung der
-Nachfrage nach
-Einwohnern und
-Arbeitsplätzen in
-den Zonen
-Dünnbesiedeltes
-Gebiet =
-≤ 500 Einwohner oder Arbeitsplätze
-Ländliches Gebiet =
-501-2000 Einwohner oder Arbeitsplätze
-Dichtbesiedeltes
-Gebiet =
-> 2000 Einwohner oder Arbeitsplätze
-Zusätzliche Kriterien
+Inkrafttreten
+01.01.1995
+15.07.1996
+15.07.1996
+15.07.1996
+15.07.1996
+01.06.1998
+01.06.1998
+01.06.1998
+01.03.1999
+01.06.2001
+01.06.2001
+01.06.2001
+01.06.2001
+01.06.2001
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2008
+01.06.2011
 
-Basiserschliessung
+Element
+Erlass
+Titel 5.
+Art. 17
+Titel 6.
+Art. 20
+Art. 3 Abs. 2
+Art. 8
+Art. 11 Abs. 3
+Art. 15
+Art. 8 Abs. 1
+Art. 8a Abs. 1
+Art. 11 Abs. 1
+Art. 13 Abs. 2
+Art. 14
+Erlasstitel
+Art. 1
+Art. 13 Abs. 1
+Art. 16
+Art. 18
+Art. 19
+Art. 7
+Art. 2
 
-Zusatzerschliessung
+Änderung
+Erstfassung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
 
-Feinerschliessung
-
-4-5 Kurspaare
-
-bis 10 Kurspaare
-
-ab 11 Kurspaare
-
-6-10 Kurspaare
-
-bis 18 Kurspaare
-
-ab 19 Kurspaare
-
-11-18 Kurspaare
-
-bis 36 Kurspaare
-
-ab 37 Kurspaare
-
-–
-
-Abgeltungsberechtigung
-
-Ja
-
-–
-a) Struktur der
-Bevölkerung
-b) Anzahl Logiernächte
-c) Mobilitätsbedürfnisse
-d) Verkehrsbeziehungen zu
-zentralen Orten
-e) Bahnanschluss
-Ja
-Nein
-
-1.01.2008
-
-Verordnung über den öffentlichen Verkehr (VöV)
+AGS Fundstelle
+2006, 5033
+2006, 5033
+2006, 5033
+2006, 5033
+2006, 5034
+2006, 5034
+-
 
 872.150
 
-Anhang 2 1) (Art. 6 und Art. 14)
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+Erlasstitel
+Art. 1
+Art. 2
+Art. 3 Abs. 2
+Art. 7
+Art. 8
+Art. 8 Abs. 1
+Art. 8a Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 3
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 14
+Art. 15
+Titel 5.
+Art. 16
+Art. 17
+Art. 18
+Art. 19
+Titel 6.
+Art. 20
+
+Beschluss
+23.08.1994
+12.12.2006
+12.12.2006
+24.05.2011
+05.05.1998
+27.11.2007
+05.05.1998
+14.11.2000
+14.11.2000
+14.11.2000
+05.05.1998
+12.12.2006
+14.11.2000
+14.11.2000
+16.02.1999
+02.07.1996
+12.12.2006
+02.07.1996
+12.12.2006
+12.12.2006
+02.07.1996
+02.07.1996
+
+Inkrafttreten
+01.01.1995
+01.01.2007
+01.01.2007
+01.06.2011
+01.06.1998
+01.01.2008
+01.06.1998
+01.06.2001
+01.06.2001
+01.06.2001
+01.06.1998
+01.01.2007
+01.06.2001
+01.06.2001
+01.03.1999
+15.07.1996
+01.01.2007
+15.07.1996
+01.01.2007
+01.01.2007
+15.07.1996
+15.07.1996
+
+Änderung
+Erstfassung
+geändert
+totalrevidiert
+aufgehoben
+geändert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+totalrevidiert
+aufgehoben
+eingefügt
+totalrevidiert
+eingefügt
+totalrevidiert
+aufgehoben
+eingefügt
+eingefügt
+
+AGS Fundstelle
+2006, 5033
+2006, 5033
+2006, 5033
+2006, 5033
+2006, 5034
+2006, 5034
+-
+
+7
+
+872.150-A1
+
+Anhang 1: Richtwerte für die Bemessung des
+abgeltungsberechtigten Angebotes der öffentlichen
+Strassentransportdienste im überregionalen und regionalen
+Verkehr
+(Stand 1. Juni 2011)
+
+Erschliessungsformen Basiserschliessung Zusatzerschliessung Feinerschliessung
+Abgrenzung der Nachfrage nach Einwohnern
+und Arbeitsplätzen in
+den Zonen
+Dünnbesiedeltes Gebiet 4-5 Kurspaare
+bis 10 Kurspaare
+ab 11 Kurspaare
+=
+≤ 500 Einwohner oder
+Arbeitsplätze
+Ländliches Gebiet =
+6-10 Kurspaare
+bis 18 Kurspaare
+ab 19 Kurspaare
+501-2000 Einwohner
+oder Arbeitsplätze
+Dichtbesiedeltes Gebiet 11-18 Kurspaare
+bis 36 Kurspaare
+ab 37 Kurspaare
+=
+> 2000 Einwohner oder
+Arbeitsplätze
+Zusätzliche Kriterien
+–
+a) Struktur der Be- –
+völkerung
+b) Anzahl Logiernächte
+c) Mobilitätsbedürfnisse
+d) Verkehrsbeziehungen zu zentralen Orten
+e) Bahnanschluss
+AbgeltungsberechtiJa
+Ja
+Nein
+gung
+
+1
+
+872.150-A2
+
+Anhang 2: (Art. 6 und Art. 14)
+(Stand 1. Juni 2011)
+
 Zone
-1 2)
+1
 
 Fahrplanregion
 1
@@ -386,7 +509,7 @@ Fahrplanregion
 
 2
 
-6 3)
+6
 
 2
 
@@ -396,7 +519,7 @@ Fahrplanregion
 
 8
 9
-10 4)
+10
 
 2
 2
@@ -427,7 +550,7 @@ St. Antönien
 Fideris
 Furna
 Jenaz
-Klosters-Serneus
+Klosters
 Davos
 Calfreisen
 Castiel
@@ -436,22 +559,9 @@ Maladers
 Molinis
 St. Peter- Pagig
 
-1) Fassung gemäss RB vom 14. November 2000
+1
 
-2) Fassung gemäss RB vom 27. November 2007; tritt am 1. Januar 2008 in Kraft.
-
-3) Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen
-
-an das Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5034; am 1. Januar
-2007 in Kraft getreten.
-4) Fassung gemäss RB vom 27. November 2007; tritt am 1. Januar 2008 in Kraft.
-1.01.2008
-
-7
-
-872.150
-
-Verordnung über den öffentlichen Verkehr (VöV)
+872.150-A2
 11
 
 3
@@ -490,9 +600,11 @@ Siehe Zone 1
 
 5
 
-22 1)
+22
 
 5
+
+2
 
 Langwies
 Peist
@@ -535,25 +647,16 @@ Lohn
 Mathon
 Zillis-Reischen
 
-1) Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen
-
-an das Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5034; am 1. Januar
-2007 in Kraft getreten.
-
-8
-
-1.01.2008
-
-Verordnung über den öffentlichen Verkehr (VöV)
+872.150-A2
 23
 
 5
 
-24 1)
+24
 
 5
 
-25 2)
+25
 
 5
 
@@ -583,7 +686,13 @@ Verordnung über den öffentlichen Verkehr (VöV)
 
 7
 
-872.150
+33
+
+7
+
+34
+
+7
 
 Andeer
 Clugin
@@ -625,28 +734,14 @@ Alvaneu
 Brienz/Brinzauls
 Schmitten
 Wiesen
+Bergün/Bravuogn
+Filisur
+Cunter
+Riom-Parsonz
+Salouf
+3
 
-1) Fassung gemäss RB vom 27. November 2007; tritt am 1. Januar 2008 in Kraft.
-
-2) Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen
-
-an das Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5034; am 1. Januar
-2007 in Kraft getreten.
-
-1.01.2008
-
-9
-
-872.150
-
-Verordnung über den öffentlichen Verkehr (VöV)
-33
-
-7
-
-34
-
-7
+872.150-A2
 
 35
 
@@ -672,7 +767,7 @@ Verordnung über den öffentlichen Verkehr (VöV)
 
 8
 
-42 1)
+42
 
 8
 
@@ -682,11 +777,20 @@ Verordnung über den öffentlichen Verkehr (VöV)
 8
 8
 
-Bergün/Bravuogn
-Filisur
-Cunter
-Riom-Parsonz
-Salouf
+45
+
+8
+
+46
+
+8
+
+47
+
+8
+
+4
+
 Savognin
 Tinizong-Rona
 Bivio
@@ -723,29 +827,17 @@ Degen
 Morissen
 Vignogn
 Vella
+Vrin
+Lumbrein
+Flond
+Luven
+Obersaxen
+Surcuolm
+Andiast
+Breil/Brigels
+Waltensburg/Vuorz
 
-1) Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen
-
-an das Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5034; am 1. Januar
-2007 in Kraft getreten.
-
-10
-
-1.01.2008
-
-Verordnung über den öffentlichen Verkehr (VöV)
-45
-
-8
-
-46
-
-8
-
-47
-
-8
-
+872.150-A2
 48
 
 8
@@ -792,19 +884,16 @@ Verordnung über den öffentlichen Verkehr (VöV)
 9
 9
 
-1.01.2008
+62
 
-872.150
+9
 
-Vrin
-Lumbrein
-Flond
-Luven
-Obersaxen
-Surcuolm
-Andiast
-Breil/Brigels
-Waltensburg/Vuorz
+63
+64
+
+10
+10
+
 Schlans
 Sumvitg
 Trun
@@ -840,23 +929,6 @@ St. Moritz
 Pontresina
 Sils i.E./Segl
 Silvaplana
-11
-
-872.150
-
-12
-
-Verordnung über den öffentlichen Verkehr (VöV)
-62
-
-9
-
-63
-64
-
-10
-10
-
 Bondo
 Castasegna
 Soglio
@@ -865,4 +937,4 @@ Vicosoprano
 Poschiavo
 Brusio
 
-1.01.2008
+5

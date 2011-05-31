@@ -3,377 +3,502 @@ jurisdiction: "GR"
 number: "872.150"
 title: "Verordnung über den öffentlichen Verkehr"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/40751/it"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/207363/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7844"
 format: "pdf"
 ---
 
 872.150
 
-Ordinanza sui trasporti pubblici (OTPubb) 1)
+Ordinanza sui trasporti pubblici * (OTPubb)
+del 23 agosto 1994 (stato 1 giugno 2011)
+
 emanata dal Governo il 23 agosto 1994
-in virtù dell'art. 36 della legge del 7 marzo 1993 sui trasporti pubblici del
-Cantone dei Grigioni 2)
+in virtù dell'art. 36 della legge del 7 marzo 1993 sui trasporti pubblici del Cantone
+dei Grigioni1)
 
-I.
-
-Disposizioni generali
-
-Art. 1 3)
-Le domande di sussidio per provvedimenti di promovimento dei trasporti Domande di
-sussidio
-pubblici di persone e merci vanno inoltrate al Dipartimento competente.
-Art. 2 4)
+1. Disposizioni generali
+Art. 1 *
+Domande di sussidio
 1
-La garanzia di sussidiamento avviene nell'ambito del regime finanziario Garanzia di
-sussidiamento
-cantonale da parte del Governo o del Dipartimento.
-2
-Il Dipartimento è competente per garantire sussidi fino a 100 000
-franchi.
+Le domande di sussidio per provvedimenti di promovimento dei trasporti pubblici
+di persone e merci vanno inoltrate al Dipartimento competente.
+Art. 2 *
+
+…
+
 Art. 3
+Versamento e conteggio
 1
-Versamento e
 I sussidi sono versati soltanto se sono stati garantiti.
-conteggio
-6)
-2 5)
-I conteggi vanno inoltrati all'ufficio competente per i trasporti pubblici, che verifica le pezze giustificative ed eroga i sussidi.
+2
+I conteggi vanno inoltrati all'ufficio 2) competente per i trasporti pubblici, che verifica le pezze giustificative ed eroga i sussidi. *
 
-1) Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge
+2. Offerta dei servizi pubblici di trasporto su strada
+Art. 4
+Principio
+1
+L'allacciamento di base e complementare da parte dei servizi pubblici di trasporto
+nel traffico interregionale e regionale si conforma al numero degli abitanti e dei posti
+di lavoro. Vanno pure tenuti in considerazione in particolare la struttura della popolazione, il numero dei pernottamenti, le diverse esigenze di mobilità nonché i raccordi viari con le località centrali.
 
-sulla giustizia amministrativa; AGS 2006, FUC 2006_5033; entrato in vigore il
-1° gen. 2007
-2) CSC 872.100
-3) Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge
-sulla giustizia amministrativa; AGS 2006, FUC 2006_5033; entrato in vigore il
-1° gen. 2007
-4) Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge
-sulla giustizia amministrativa; AGS 2006, FUC 2006_5033; entrato in vigore il
-1° gen. 2007
-5) Testo giusta DG del 5 mag. 1998
-6) Dal 1° gen. 2008 Ufficio dell'energia e dei trasporti, cfr. DG n. 630 del 22 mag.
-2007
-1.1.2011
+1)
+2)
+
+CSC 872.100
+Dal 1° gen. 2008 Ufficio dell'energia e dei trasporti, cfr. DG n. 630 del 22 mag. 2007
+
+* Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 872.150
-
-Ordinanza sui trasporti pubblici (OTPubb)
-
-II.
-Principio
-
-Raccordo
-ferroviario
-
-Definizione
-dell'offerta e
-delimitazione
-delle regioni
-
-2. Costi
-computabili
-
-Offerta dei servizi pubblici di trasporto su strada
-
-Art. 4
-1
-L'allacciamento di base e complementare da parte dei servizi pubblici di
-trasporto nel traffico interregionale e regionale si conforma al numero
-degli abitanti e dei posti di lavoro. Vanno pure tenuti in considerazione in
-particolare la struttura della popolazione, il numero dei pernottamenti, le
-diverse esigenze di mobilità nonché i raccordi viari con le località centrali.
 2
-I rilevamenti determinanti per l'allacciamento di base e complementare
-avvengono all'interno di una regione chiaramente delimitata. Tali regioni
-comprendono territori funzionalmente correlati (zone) e sono
-generalmente composti da più comuni nel comprensorio di una linea.
+
+I rilevamenti determinanti per l'allacciamento di base e complementare avvengono
+all'interno di una regione chiaramente delimitata. Tali regioni comprendono territori
+funzionalmente correlati (zone) e sono generalmente composti da più comuni nel
+comprensorio di una linea.
 Art. 5
-Se i comuni dispongono parallelamente di un allacciamento ferroviario e
-di servizi pubblici di trasporto, tale fatto va adeguatamente tenuto in
-considerazione nell'accertamento dell'allacciamento di base e complementare.
+Raccordo ferroviario
+1
+Se i comuni dispongono parallelamente di un allacciamento ferroviario e di servizi
+pubblici di trasporto, tale fatto va adeguatamente tenuto in considerazione nell'accertamento dell'allacciamento di base e complementare.
 Art. 6
-I criteri per la valutazione dell'offerta sussidiabile di servizi pubblici di
-trasporto nel traffico interregionale e regionale nonché la delimitazione
-delle regioni sono elencati agli allegati 1 e 2.
+Definizione dell'offerta e delimitazione delle regioni
+1
+I criteri per la valutazione dell'offerta sussidiabile di servizi pubblici di trasporto
+nel traffico interregionale e regionale nonché la delimitazione delle regioni sono
+elencati agli allegati 1 e 2.
 
-III.
+3. Sussidi cantonali alla costruzione di impianti park-and-ride e
+binari di raccordo
+Art. 7 *
 
-Sussidi cantonali alla costruzione di impianti park-andride e binari di raccordo
+…
 
-Art.
-
-7 1)
-
-Art. 8 2)
-1 3)
-Sono computabili i costi per i parcheggi destinati alle e agli utenti dei
-mezzi di trasporto pubblici. Di regola essi comprendono i costi per l'acquisto di terreno, la progettazione, l'infrastruttura e la costruzione dei
-parcheggi nonché i costi delle attrezzature per il controllo temporale dei
-parcheggi e la riscossione delle tasse.
+Art. 8 *
+2. Costi computabili
+1
+Sono computabili i costi per i parcheggi destinati alle e agli utenti dei mezzi di trasporto pubblici. Di regola essi comprendono i costi per l'acquisto di terreno, la progettazione, l'infrastruttura e la costruzione dei parcheggi nonché i costi delle attrezzature per il controllo temporale dei parcheggi e la riscossione delle tasse. *
 2
 Il Dipartimento competente stabilisce i costi computabili dipendentemente dal singolo caso.
-
-1) Abrogazione giusta DG del 27 nov. 2007; entra in vigore il 1° gen. 2008
-2) Testo giusta DG del 5 maggio 1998
-3) Testo giusta DG del 14 nov. 2000
+Art. 8a
+3. Regolamento d'esercizio e rimborso dei sussidi
+1
+Le e i titolari degli esercizi emanano regolamenti d'esercizio per l'utilizzazione degli impianti park-and-ride che devono essere resi noti al competente Dipartimento.
+Essi fanno in particolare in modo che i parcheggi destinati all'utilizzazione da mezzi
+di trasporto pubblici non vengono occupati da persone non autorizzate. *
+2
+In caso di uso contrario allo scopo di impianti park-and-ride, il rimborso del sussidio cantonale concesso diventa immediatamente esigibile.
 
 2
-
-1.1.2011
-
-Ordinanza sui trasporti pubblici (OTPubb)
 
 872.150
-
-Art. 8a 1)
-1 2)
-Le e i titolari degli esercizi emanano regolamenti d'esercizio per 3. Regolamento
-e
-l'utilizzazione degli impianti park-and-ride che devono essere resi noti al d'esercizio
-rimborso dei
-competente Dipartimento. Essi fanno in particolare in modo che i par- sussidi
-cheggi destinati all'utilizzazione da mezzi di trasporto pubblici non vengono occupati da persone non autorizzate.
-2
-In caso di uso contrario allo scopo di impianti park-and-ride, il rimborso
-del sussidio cantonale concesso diventa immediatamente esigibile.
 Art. 9
-Di regola il Cantone eroga sussidi alla costruzione o al risanamento di Binari di raccorbinari di raccordo unicamente se l'esercizio del binario di raccordo non do:
-1. Comprova
-comporta perdite per la ferrovia.
-della redditività
-2
-Se sussiste un marcato interesse pubblico alla costruzione o al risanamento del binario di raccordo i sussidi possono essere erogati anche senza
-la comprova della redditività.
-1
 
-Art. 10
+Binari di raccordo:
+1. Comprova della redditività
 1
-Sono computabili i costi per la progettazione, la preparazione e la 2 Costi
-costruzione del binario di raccordo nonché le spese per l'infrastruttura computabili
-ferroviaria fissa.
+Di regola il Cantone eroga sussidi alla costruzione o al risanamento di binari di rac cordo unicamente se l'esercizio del binario di raccordo non comporta perdite per la
+ferrovia.
+2
+Se sussiste un marcato interesse pubblico alla costruzione o al risanamento del bi nario di raccordo i sussidi possono essere erogati anche senza la comprova della redditività.
+Art. 10
+2 Costi computabili
+1
+Sono computabili i costi per la progettazione, la preparazione e la costruzione del
+binario di raccordo nonché le spese per l'infrastruttura ferroviaria fissa.
 2
 In caso di rinnovamento di binari esistenti è computabile soltanto il risanamento totale di un tratto di binari.
 Art. 11
-3)Ai costi computabili per la costruzione o il rinnovamento di binari di 3. Calcolo dei
-sussidi
-raccordo si erogano i seguenti sussidi:
-a) Binari principali:
-30 %
-b) Binari di collegamento
-15-30 %
-c) Binari di carico:
-15-30 %
-2
-Il calcolo delle aliquote di sussidio per i binari di collegamento si basa
-sulla distanza media di trasporto ferroviario delle merci sul territorio cantonale nonché sul tonnellaggio annuo o carico trasportato su vagoni lungo
-i binari di raccordo.
-3
-... 4)
+3. Calcolo dei sussidi
 1
+Ai costi computabili per la costruzione o il rinnovamento di binari di raccordo si
+erogano i seguenti sussidi: *
+a)
+Binari principali:
+30%
+b)
+Binari di collegamento
+15-30%
+c)
+Binari di carico:
+15-30%
+2
+Il calcolo delle aliquote di sussidio per i binari di collegamento si basa sulla distan za media di trasporto ferroviario delle merci sul territorio cantonale nonché sul tonnellaggio annuo o carico trasportato su vagoni lungo i binari di raccordo.
+3
+…*
+Art. 12
+Disposizioni comuni
+1
+Per quanto la legge sui trasporti pubblici o la presente ordinanza non prevedano altrimenti, per i sussidi cantonali agli impianti park-and-ride valgono le disposizioni
+del diritto federale.
+2
+Il Cantone può subordinare i suoi sussidi ad ulteriori condizioni ed oneri oppure
+concederli a condizioni più vantaggiose.
 
-1) Finora articolo 8bis
-2) Testo giusta DG del 14 nov. 2000
-3) Testo giusta DG del 14 nov. 2000
-4) Abrogazione giusta DG del 5 mag. 1998
-
-1.1.2011
+4. Allestimento degli orari
+Art. 13
+Autorità
+1
+L'autorità cantonale responsabile dell'allestimento degli orari è il Dipartimento
+competente. Esso disciplina in particolare i dettagli per l'audizione degli ambienti interessati e stabilisce le relative scadenze. *
 
 3
 
 872.150
-
-Disposizioni
-comuni
-
-Ordinanza sui trasporti pubblici (OTPubb)
-
-Art. 12
-1
-Per quanto la legge sui trasporti pubblici o la presente ordinanza non
-prevedano altrimenti, per i sussidi cantonali agli impianti park-and-ride
-valgono le disposizioni del diritto federale.
 2
-Il Cantone può subordinare i suoi sussidi ad ulteriori condizioni ed oneri
-oppure concederli a condizioni più vantaggiose.
 
-IV.
-Autorità
-
-Regioni per le
-quali si allestisce
-un orario
-
-Allestimento degli orari
-
-Art. 13
-1 1)
-L'autorità cantonale responsabile dell'allestimento degli orari è il
-Dipartimento competente. Esso disciplina in particolare i dettagli per
-l'audizione degli ambienti interessati e stabilisce le relative scadenze.
-2 2)
-Le autorità regionali responsabili dell'allestimento degli orari sono le e
-i presidenti delle regioni per le quali essi vengono allestiti. Essi sono nominati dal Governo per la durata di quattro anni.
-Art. 14 3)
+Le autorità regionali responsabili dell'allestimento degli orari sono le e i presidenti
+delle regioni per le quali essi vengono allestiti. Essi sono nominati dal Governo per
+la durata di quattro anni. *
+Art. 14 *
+Regioni per le quali si allestisce un orario
 1
 Il Cantone viene suddiviso nelle seguenti regioni dell'orario:
-a) Regione 1:
-Città di Coira, Circoli Fünf Dörfer e Maienfeld:
-b) Regione 2:
-Prettigovia e Landschaft Davos;
-c) Regione 3:
-Schanfigg;
-d) Regione 4:
-Città di Coira, Circolo di Rhäzüns, Comuni di
-Felsberg e Tamins;
-e) Regione 5:
-Heinzenberg-Domigliasca e Hinterrhein;
-f) Regione 6:
-Mesolcina e Calanca;
-g) Regione 7:
-Mittelbünden;
-h) Regione 8:
-Surselva;
-i) Regione 9:
-Engadina, Val Monastero, Bregaglia;
-j) Regione 10:
-Poschiavo e Brusio.
+a)
+Regione 1: Città di Coira, Circoli Fünf Dörfer e Maienfeld:
+b)
+Regione 2: Prettigovia e Landschaft Davos;
+c)
+Regione 3: Schanfigg;
+d)
+Regione 4: Città di Coira, Circolo di Rhäzüns, Comuni di Felsberg e Tamins;
+e)
+Regione 5: Heinzenberg-Domigliasca e Hinterrhein;
+f)
+Regione 6: Mesolcina e Calanca;
+g)
+Regione 7: Mittelbünden;
+h)
+Regione 8: Surselva;
+i)
+Regione 9: Engadina, Val Monastero, Bregaglia;
+j)
+Regione 10: Poschiavo e Brusio.
 2
-Per l'assegnazione dei comuni alle regioni dell'orario fa stato l'allegato 2
-delle presenti disposizioni.
+Per l'assegnazione dei comuni alle regioni dell'orario fa stato l'allegato 2 delle pre senti disposizioni.
+Art. 15 *
 
-1) Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge
+…
 
-sulla giustizia amministrativa; AGS 2006, FUC 2006_5033; entrato in vigore il
-1° gen. 2007
-2) Testo giusta DG del 14 nov. 2000
-3) Testo giusta DG del 14 nov. 2000
+5. Privativa del trasporto di viaggiatori *
+Art. 16 *
+
+Autorità cantonale responsabile delle autorizzazioni e della sorveglianza
+1
+Il Dipartimento competente è l'autorità cantonale responsabile delle autorizzazioni
+e della sorveglianza ai sensi dell'articolo 36 dell'ordinanza sulle concessioni per automobili.
+Art. 17 *
+Obbligo all'autorizzazione e autorizzazioni cantonali
+1
+Per l'obbligo all'autorizzazione nonché per il rilascio, il rinnovo, il trasferimento, la
+modifica, la rinuncia, la revoca e la durata di autorizzazioni cantonali fanno stato le
+disposizioni del diritto federale.
+Art. 18 *
+Tasse
+1
+Il Dipartimento può riscuotere tasse per atti d'ufficio giusta gli articoli 16 e 17 della
+presente ordinanza. L'obbligo al versamento e la determinazione delle tasse si conformano alla legge sulla giustizia amministrativa 1).
+
+1)
 
 4
 
-1.1.2011
-
-Ordinanza sui trasporti pubblici (OTPubb)
-
-Art.
-
-15 1)
-
-V.
-
-Privativa del trasporto di viaggiatori 2)
+CSC 370.100
 
 872.150
+Art. 19 *
 
-Art. 16 3)
-Il Dipartimento competente è l'autorità cantonale responsabile delle Autorità
-autorizzazioni e della sorveglianza ai sensi dell'articolo 36 dell'ordinanza cantonale
-responsabile delle
-sulle concessioni per automobili.
-autorizzazioni e
+…
 
-della sorveglianza
-
-Art. 17 4)
-Per l'obbligo all'autorizzazione nonché per il rilascio, il rinnovo, il Obbligo
-trasferimento, la modifica, la rinuncia, la revoca e la durata di all'autorizzazione
-autorizzazioni cantonali fanno stato le disposizioni del diritto federale.
-Art. 18 5)
-Il Dipartimento può riscuotere tasse per atti d'ufficio giusta gli articoli 16 Tasse
-e 17 della presente ordinanza. L'obbligo al versamento e la
-determinazione delle tasse si conformano alla legge sulla giustizia
-amministrativa 6).
-Art.
-
-19 7)
-
-VI.
-
-Disposizioni finali 8)
-
-Art. 20 9)
-La presente ordinanza entra in vigore il 1o gennaio 1995.
-
+6. Disposizioni finali *
+Art. 20 *
 Entrata in vigore
-
-1) Abrogazione giusta DG del 16 feb. 1999
-2) Introduzione giusta DG del 2 lug. 1996; entrata in vigore il 15 lug. 1996
-3) Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge
-
-sulla giustizia amministrativa; AGS 2006, FUC 2006_5033; entrato in vigore il
-1° gen. 2007
-4) Introduzione giusta DG del 2 lug. 1996; entrata in vigore il 15 lug. 1996
-5) Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge
-sulla giustizia amministrativa; AGS 2006, FUC 2006_5034; entrato in vigore il
-1° gen. 2007
-6) CSC 370.100
-7) Abrogazione giusta ordinanza sull'adeguamento di ordinanze governative alla
-legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5034; entrata in
-vigore il 1° gen. 2007
-8) Introduzione giusta DG del 2 lug. 1996; entrata in vigore il 15 lug. 1996
-9) Nuovo numero di articolo giusta DG del 2 lug. 1996; entrato in vigore il 15 lug.
-1996; in precedenza art. 16
-1.1.2011
+1
+La presente ordinanza entra in vigore il 1o gennaio 1995.
 
 5
 
 872.150
 
-Ordinanza sui trasporti pubblici (OTPubb)
+Tabella modifiche - Secondo decisione
+Decisione
+23.08.1994
+02.07.1996
+02.07.1996
+02.07.1996
+02.07.1996
+05.05.1998
+05.05.1998
+05.05.1998
+16.02.1999
+14.11.2000
+14.11.2000
+14.11.2000
+14.11.2000
+14.11.2000
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+27.11.2007
+24.05.2011
 
-Allegato 1
-Valori indicativi per la valutazione dell'offerta sussidiabile di servizi
-pubblici di trasporto nel traffico interregionale e regionale
+6
+
+Entrata in vigore
+01.01.1995
+15.07.1996
+15.07.1996
+15.07.1996
+15.07.1996
+01.06.1998
+01.06.1998
+01.06.1998
+01.03.1999
+01.06.2001
+01.06.2001
+01.06.2001
+01.06.2001
+01.06.2001
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2008
+01.06.2011
+
+Elemento
+atto normativo
+Titolo 5.
+Art. 17
+Titolo 6.
+Art. 20
+Art. 3 cpv. 2
+Art. 8
+Art. 11 cpv. 3
+Art. 15
+Art. 8 cpv. 1
+Art. 8a cpv. 1
+Art. 11 cpv. 1
+Art. 13 cpv. 2
+Art. 14
+titolo dell'atto normativo
+Art. 1
+Art. 13 cpv. 1
+Art. 16
+Art. 18
+Art. 19
+Art. 7
+Art. 2
+
+Cambiamento
+prima versione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+revisione totale
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+modifica
+revisione totale
+modifica
+revisione totale
+modifica
+revisione totale
+revisione totale
+abrogazione
+abrogazione
+abrogazione
+
+Rimando AGS
+2006, 5033
+2006, 5033
+2006, 5033
+2006, 5033
+2006, 5034
+2006, 5034
+-
+
+872.150
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+titolo dell'atto normativo
+Art. 1
+Art. 2
+Art. 3 cpv. 2
+Art. 7
+Art. 8
+Art. 8 cpv. 1
+Art. 8a cpv. 1
+Art. 11 cpv. 1
+Art. 11 cpv. 3
+Art. 13 cpv. 1
+Art. 13 cpv. 2
+Art. 14
+Art. 15
+Titolo 5.
+Art. 16
+Art. 17
+Art. 18
+Art. 19
+Titolo 6.
+Art. 20
+
+Decisione
+23.08.1994
+12.12.2006
+12.12.2006
+24.05.2011
+05.05.1998
+27.11.2007
+05.05.1998
+14.11.2000
+14.11.2000
+14.11.2000
+05.05.1998
+12.12.2006
+14.11.2000
+14.11.2000
+16.02.1999
+02.07.1996
+12.12.2006
+02.07.1996
+12.12.2006
+12.12.2006
+02.07.1996
+02.07.1996
+
+Entrata in vigore
+01.01.1995
+01.01.2007
+01.01.2007
+01.06.2011
+01.06.1998
+01.01.2008
+01.06.1998
+01.06.2001
+01.06.2001
+01.06.2001
+01.06.1998
+01.01.2007
+01.06.2001
+01.06.2001
+01.03.1999
+15.07.1996
+01.01.2007
+15.07.1996
+01.01.2007
+01.01.2007
+15.07.1996
+15.07.1996
+
+Cambiamento
+prima versione
+modifica
+revisione totale
+abrogazione
+modifica
+abrogazione
+revisione totale
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+revisione totale
+abrogazione
+introduzione
+revisione totale
+introduzione
+revisione totale
+abrogazione
+introduzione
+introduzione
+
+Rimando AGS
+2006, 5033
+2006, 5033
+2006, 5033
+2006, 5033
+2006, 5034
+2006, 5034
+-
+
+7
+
+872.150-A1
+
+Allegato 1: Valori indicativi per la valutazione dell'offerta
+sussidiabile di servizi pubblici di trasporto nel traffico
+interregionale e regionale
+(stato 1° giugno 2011)
+
 Forme di
-Allacciamento
-Allacciamento
-Allacciamento
+Allacciamento di
 allacciamento
-di base
-complementare dettagliato
-Delimitazione
-della domanda
-secondo gli
-abitanti e i posti
-di lavoro per
-zona
-Zone a bassa
-4-5 corse doppie sino a 10 corse
-da 11 corse
-densità d'insedoppie
-doppie
-diamento =
+base
+Delimitazione della
+domanda secondo
+gli abitanti e i posti
+di lavoro per zona
+Zone a bassa densi- 4-5 corse doppie
+tà d'insediamento =
 ≤ 500 abitanti o
 posti di lavoro
+6-10 corse doppie
 Zone rurali =
-6-10 corse
-sino a 18 corse
-da 19 corse
-501-2 000
-doppie
-doppie
-doppie
-abitanti o posti
-di lavoro
-Zone
-11-18 corse
-sino a 36 corse
-da 37 corse
-densamente
-doppie
-doppie
-doppie
-popolate =
-> 2 000 abitanti
+501-2 000 abitanti
 o posti di lavoro
+Zone densamente 11-18 corse doppie
+popolate =
+> 2 000 abitanti o
+posti di lavoro
 Criteri ulteriori
 –
-a) Struttura
-–
-della
+
+Diritto
+d'indennizzo
+
+sì
+
+Allacciamento
+complementare
+
+Allacciamento
+dettagliato
+
+sino a 10 corse
+doppie
+
+da 11 corse doppie
+
+sino a 18 corse
+doppie
+
+da 19 corse doppie
+
+sino a 36 corse
+doppie
+
+da 37 corse doppie
+
+a) Struttura della
 popolazione
 b) Numero di
 pernottamenti
@@ -381,28 +506,24 @@ c) Esigenze di
 mobilità
 d) Allacciamento
 con i centri
-e) Raccordo
-ferroviario
-Diritto
+e) Raccordo ferroviario
 sì
-sì
+
+–
+
 no
-d'indennizzo
 
-6
-
-1.1.2011
-
-Ordinanza sui trasporti pubblici (OTPubb)
-
-872.150
-
-Allegato 2 1) (art. 6 e art. 14)
-Delimitazione delle regioni in zone
-Zona
-Regione dell'orario
-2)
 1
+
+872.150-A2
+
+Allegato 2: (Art. 6 e art. 14)
+(stato 1° giugno 2011)
+
+Zona
+1
+
+Regione dell'orario
 1
 
 2
@@ -419,7 +540,7 @@ Regione dell'orario
 
 2
 
-6 3)
+6
 
 2
 
@@ -429,10 +550,14 @@ Regione dell'orario
 
 8
 9
-10 4)
+10
 
 2
 2
+3
+
+11
+
 3
 
 Comuni
@@ -460,36 +585,25 @@ St. Antönien
 Fideris
 Furna
 Jenaz
-Klosters-Semeus
+Klosters
 Davos
 Calfreisen
 Castiel
 Lüen
 Maladers
 Molinis
+St. Peter-Pagig
+Langwies
+Peist
 
-1) Testo giusta DG del 14 nov. 2000
-2) Testo giusta DG del 27 nov. 2007; entra in vigore il 1° gen. 2008
-3) Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge
+1
 
-sulla giustizia amministrativa; AGS 2006, FUC 2006_5034; entrato in vigore il
-1° gen. 2007
-4) Testo giusta DG del 27 nov. 2007; entra in vigore il 1° gen. 2008
-1.1.2011
-
-7
-
-872.150
-
-Ordinanza sui trasporti pubblici (OTPubb)
-
-11
-
-3
-
+872.150-A2
+Zona
 12
 13
 
+Regione dell'orario
 3
 3
 
@@ -521,13 +635,17 @@ Vedi zona 1
 
 5
 
-22 1)
+22
 
 5
 
-St. Peter-Pagig
-Langwies
-Peist
+23
+
+5
+
+2
+
+Comuni
 Arosa
 Tschiertschen
 Praden
@@ -563,27 +681,21 @@ Mutten
 Sils i. D.
 Casti-Wergenstein
 Donat
+Lohn
+Mathon
+Zillis-Reischen
+Andeer
+Clugin
+Pignia
 
-1) Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge
+872.150-A2
+Zona
+24
 
-sulla giustizia amministrativa; AGS 2006, FUC 2006_5034; entrato in vigore il
-1° gen. 2007
-
-8
-
-1.1.2011
-
-Ordinanza sui trasporti pubblici (OTPubb)
-
-23
-
+Regione dell'orario
 5
 
-24 1)
-
-5
-
-25 2)
+25
 
 5
 
@@ -609,14 +721,15 @@ Ordinanza sui trasporti pubblici (OTPubb)
 
 7
 
-872.150
+32
 
-Lohn
-Mathon
-Zillis-Reischen
-Andeer
-Clugin
-Pignia
+7
+
+33
+
+7
+
+Comuni
 Avers
 Ferrera
 Hinterrhein
@@ -649,30 +762,21 @@ Alvaschein
 Mon
 Stierva
 Surava
+Tiefencastel
+Alvaneu
+Brienz/Brinzauls
+Schmitten
+Wiesen
+Bergün/Bravuogn
+Filisur
 
-1) Testo giusta DG del 27 nov. 2007; entra in vigore il 1° gen. 2008
-2) Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge
+3
 
-sulla giustizia amministrativa; AGS 2006, FUC 2006_5034; entrato in vigore il
-1° gen. 2007
-1.1.2011
-
-9
-
-872.150
-
-Ordinanza sui trasporti pubblici (OTPubb)
-
-32
-
-7
-
-33
-
-7
-
+872.150-A2
+Zona
 34
 
+Regione dell'orario
 7
 
 35
@@ -699,17 +803,23 @@ Ordinanza sui trasporti pubblici (OTPubb)
 
 8
 
-42 1)
+42
 
 8
 
-Tiefencastel
-Alvaneu
-Brienz/Brinzauls
-Schmitten
-Wiesen
-Bergün/Bravuogn
-Filisur
+43
+44
+
+8
+8
+
+45
+
+8
+
+4
+
+Comuni
 Cunter
 Riom-Parsonz
 Salouf
@@ -742,30 +852,21 @@ Sevgein
 Siat
 Duvin
 St. Martin
+Suraua
+Vals
+Cumbel
+Degen
+Morissen
+Vignogn
+Vella
+Vrin
+Lumbrein
 
-1) Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge
-
-sulla giustizia amministrativa; AGS 2006, FUC 2006_5034; entrato in vigore il
-1° gen. 2007
-
-10
-
-1.1.2011
-
-Ordinanza sui trasporti pubblici (OTPubb)
-
-43
-44
-
-8
-8
-
-45
-
-8
-
+872.150-A2
+Zona
 46
 
+Regione dell'orario
 8
 
 47
@@ -806,19 +907,17 @@ Ordinanza sui trasporti pubblici (OTPubb)
 
 9
 
-1.1.2011
+58
 
-872.150
+9
 
-Suraua
-Vals
-Cumbel
-Degen
-Morissen
-Vignogn
-Vella
-Vrin
-Lumbrein
+59
+60
+
+9
+9
+
+Comuni
 Flond
 Luven
 Obersaxen
@@ -852,24 +951,21 @@ Tschierv
 Valchava
 La Punt Chamues-ch
 Madulain
-11
+S-chanf
+Zuoz
+Bever
+Celerina/Schlarigna
+Samedan
+St. Moritz
+Pontresina
 
-872.150
+5
 
-12
-
-Ordinanza sui trasporti pubblici (OTPubb)
-
-58
-
-9
-
-59
-60
+872.150-A2
+Zona
 61
 
-9
-9
+Regione dell'orario
 9
 
 62
@@ -882,13 +978,9 @@ Ordinanza sui trasporti pubblici (OTPubb)
 10
 10
 
-S-chanf
-Zuoz
-Bever
-Celerina/Schlarigna
-Samedan
-St. Moritz
-Pontresina
+6
+
+Comuni
 Sils i.E./Segl
 Silvaplana
 Bondo
@@ -898,5 +990,3 @@ Stampa
 Vicosoprano
 Poschiavo
 Brusio
-
-1.1.2011
