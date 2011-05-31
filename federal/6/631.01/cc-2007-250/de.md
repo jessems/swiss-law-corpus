@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/250"
 title: "Zollverordnung vom 1. November 2006 (ZV)"
 short: "ZV"
 lang: "de"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20100301-de-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20110601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zollverordnung
 631.01
 
 (ZV)
-vom 1. November 2006 (Stand am 1. März 2010)
+vom 1. November 2006 (Stand am 1. Juni 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Zollgesetz vom 18. März 20051 (ZG)
@@ -70,7 +70,7 @@ SR 631.0
 2
 SR 172.220.1
 3
-SR 0.631.242.05; noch nicht publiziert.
+SR 0.631.242.05
 4
 Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6233).
@@ -238,7 +238,7 @@ SR 192.12
 SR 631.144.0
 SR 631.145.0
 Fassung gemäss Anhang Ziff. 7 der Gaststaatverordnung vom 7. Dez. 2007
-(SR 192.121).
+(AS 2007 6657).
 
 3
 
@@ -1072,16 +1072,13 @@ Gebrauch
 gehende Verwendung von ausländischen Beförderungsmitteln zum eigenen
 Gebrauch, die im Rahmen eines schriftlichen Vertrags gelegentlich bei einem im
 Zollausland ansässigen Vermietungsunternehmen gemietet werden.
-2
+2 Diese Beförderungsmittel müssen innerhalb von acht Tagen nach dem Wirksam-
 
-Diese Beförderungsmittel müssen innerhalb von acht Tagen nach dem Wirksamwerden des Vertrags wieder ausgeführt oder an das im Zollgebiet ansässige Vermietungsunternehmen zurückgegeben werden.
+werden des Vertrags wieder ausgeführt oder an das im Zollgebiet ansässige Vermietungsunternehmen zurückgegeben werden.
+3 Wird das Beförderungsmittel erst später als fünf Tage nach dem Wirksamwerden
 
-3
-
-Wird das Beförderungsmittel erst später als fünf Tage nach dem Wirksamwerden
 des Vertrags in das Zollgebiet eingeführt, so wird in jedem Fall eine Frist von drei
 Tagen für die Wiederausfuhr oder Rückgabe gewährt.
-
 4 Die Zollverwaltung kann im Zollgebiet ansässigen Vermietungsunternehmen die
 
 Vermietung von ausländischen Beförderungsmitteln bewilligen, wenn:
@@ -1256,11 +1253,9 @@ b.
 
 Zollbefreiung, wenn die Waren nach dem Nichterhebungsverfahren veranlagt worden sind.
 
-2
+2 Die Zollverwaltung kann vorschreiben, dass die Vernichtung durch eine Zollstelle
 
-Die Zollverwaltung kann vorschreiben, dass die Vernichtung durch eine Zollstelle
 überwacht wird.
-
 3 Bei Waren, die nicht unbedingt vernichtet werden müssen, kann die zollpflichtige
 
 Person beantragen, dass die Waren im Zollgebiet zur Tierfütterung, zur Düngung
@@ -1654,12 +1649,6 @@ Tabakwaren:
 
 2 Die Zollbefreiung für Personen unter 17 Jahren ist ausgeschlossen.
 
-22
-
-631.01
-
-Zollverordnung
-
 Art. 66
 
 Wertfreigrenze
@@ -1668,6 +1657,12 @@ Wertfreigrenze
 1 Waren des Reiseverkehrs sind bis zu einem Gesamtwert von 300 Franken pro
 
 Person zollfrei, wenn die reisende Person sie zu ihrem privaten Gebrauch oder zum
+22
+
+631.01
+
+Zollverordnung
+
 Verschenken einführt. Zollfreie Waren nach den Artikeln 63–65 sowie zollpflichtige
 alkoholische Getränke und Tabakwaren werden für die Berechnung des Gesamtwerts nicht berücksichtigt.
 2 Von der Wertfreigrenze ausgenommen sind alkoholische Getränke und Tabak-
@@ -1713,15 +1708,22 @@ ben bemessenen Abgaben.
 9. Abschnitt: Zollfreiläden und Bordbuffetdienste
 Art. 69
 
-Zollfreiläden
-(Art. 17 Abs. 1 ZG)
+Zollfreiläden im Flugverkehr
+(Art. 17 Abs. 1 und 1bis ZG)30
 
 1 In Zollfreiläden dürfen folgende Waren zollfrei an ins Zollausland abfliegende
 
-Reisende verkauft werden:
+oder aus dem Zollausland ankommende Reisende verkauft werden:31
+
 29
+30
+31
 
 SR 916.01
+Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juni 2011
+(AS 2011 1747).
+Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juni 2011
+(AS 2011 1747).
 
 23
 
@@ -1773,36 +1775,37 @@ Zolltarifarische Einreihung
 
 1 Grundlage für die zolltarifarische Einreihung ist Anhang 1 des Zolltarifgesetzes
 
-vom 9. Oktober 198630 (ZTG).
-2 Zur Auslegung von Anhang 1 des Zolltarifgesetzes vom 9. Oktober 1986 werden
+vom 9. Oktober 198632 (ZTG).
+2 Zur Auslegung von Anhang 1 ZTG werden die von der Zollverwaltung veröffent-
 
-die von der Zollverwaltung veröffentlichten Erläuterungen zum Zolltarif und Entscheide über Warentarifierungen herangezogen.
+lichten Erläuterungen zum Zolltarif und Entscheide über Warentarifierungen herangezogen.
 Art. 72
 
 Präferenzieller Ursprung
 (Art. 20 Abs. 1 ZG)
 
 Grundlage für die Bestimmung des präferenziellen Ursprungs sind:
-a.31 die in Anhang 1 der Freihandelsverordnung 1 vom 18. Juni 200832 und in
-Anhang 1 der Freihandelsverordnung 2 vom 27. Juni 199533 aufgeführten internationalen Abkommen;
+a.33 die in Anhang 1 der Freihandelsverordnung 1 vom 18. Juni 200834 und in
+Anhang 1 der Freihandelsverordnung 2 vom 27. Juni 199535 aufgeführten internationalen Abkommen;
 b.
 
-30
-31
 32
 33
 34
+35
+36
 
 24
 
-die Ursprungsregelnverordnung vom 17. April 199634.
+die Ursprungsregelnverordnung vom 17. April 199636.
 
 SR 632.10
 Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009
 (AS 2009 1661).
 SR 632.421.0
 SR 632.319
-SR 946.39
+[AS 1996 1540, 1998 2035, 2004 1451, 2008 1833 Anhang Ziff. 4. AS 2011 1415 Art.
+48]. Siehe heute: die V vom 30. März 2011 (SR 946.39).
 
 631.01
 
@@ -2229,7 +2232,7 @@ die Verwendungsverpflichtung nach Artikel 51 noch nicht bei der Oberzolldirektio
 
 c.
 
-die Zollbemessungsgrundlage im Sinne von Artikel 2 ZTG35 unbekannt oder
+die Zollbemessungsgrundlage im Sinne von Artikel 2 ZTG37 unbekannt oder
 nicht endgültig bestimmt ist;
 
 d.
@@ -2292,7 +2295,7 @@ Aufbewahrungspflichtige Personen
 Folgende Personen müssen die Daten und Dokumente nach Artikel 94 aufbewahren:
 a.
 
-35
+37
 
 30
 
@@ -2396,7 +2399,7 @@ die Datenträger regelmässig auf ihre Unversehrtheit und Lesbarkeit prüfen.
 2 Der Zugriff, die Lesbarmachung und die Auswertung der Daten und Dokumente
 
 im Zollgebiet oder im schweizerischen Zollausschlussgebiet müssen jederzeit gewährleistet bleiben.
-3 Die Artikel 9 und 10 der Geschäftsbücherverordnung vom 24. April 200236 gelten
+3 Die Artikel 9 und 10 der Geschäftsbücherverordnung vom 24. April 200238 gelten
 
 sinngemäss.
 Art. 99
@@ -2439,7 +2442,7 @@ von der Zollverwaltung ermächtigt ist, Waren direkt an ihrem Domizil oder an
 zugelassenen Orten zu empfangen, ohne dass die Waren der Bestimmungszollstelle
 zugeführt werden müssen.
 
-36
+38
 
 32
 
@@ -2523,16 +2526,14 @@ Entzug der Bewilligung
 
 Die Zollverwaltung entzieht die Bewilligung, wenn die Bewilligungsinhaberin oder
 der Bewilligungsinhaber:
+a.
 
+die Voraussetzungen für die Erteilung der Bewilligung nicht mehr erfüllt;
 33
 
 631.01
 
 Zollordnung im Allgemeinen
-
-a.
-
-die Voraussetzungen für die Erteilung der Bewilligung nicht mehr erfüllt;
 
 b.
 
@@ -2662,7 +2663,7 @@ die Waren als freigegeben.
 
 Zollordnung im Allgemeinen
 
-3a. Abschnitt:37 Bestimmungen über zugelassene Wirtschaftsbeteiligte
+3a. Abschnitt:39 Bestimmungen über zugelassene Wirtschaftsbeteiligte
 Art. 112a
 
 Zugelassene Wirtschaftsbeteiligte
@@ -2702,7 +2703,7 @@ Materielle Voraussetzungen
 Personen erhalten den AEO-Status, wenn sie die Kriterien nach den Artikeln 1–5
 von Anhang II des Abkommens über Zollerleichterungen und Zollsicherheit erfüllen. Die Kriterien umfassen:
 
-37
+39
 
 36
 
@@ -2752,7 +2753,7 @@ antragstellende Person:
 a.
 
 die Geschäftsbücher nach den anerkannten kaufmännischen Grundsätzen
-gemäss den Artikeln 662–670 und 957–963 des Obligationenrechts38 beziehungsweise nach der Geschäftsbücherverordnung vom 24. April 200239 ordnungsgemäss führt;
+gemäss den Artikeln 662–670 und 957–963 des Obligationenrechts40 beziehungsweise nach der Geschäftsbücherverordnung vom 24. April 200241 ordnungsgemäss führt;
 
 b.
 
@@ -2779,7 +2780,7 @@ ermöglicht, die übernommenen Pflichten zu erfüllen;
 b.
 
 während drei Jahren vor der Antragstellung kein Gesuch um einen Nachlassvertrag im Sinne von Artikel 293 des Bundesgesetzes vom 11. April
-188940 über Schuldbetreibung und Konkurs (SchKG) gestellt hat und wenn
+188942 über Schuldbetreibung und Konkurs (SchKG) gestellt hat und wenn
 gegen sie keine Konkursbegehren im Sinne der Artikel 166 und 190–193
 SchKG gestellt worden sind.
 
@@ -2789,9 +2790,9 @@ Sicherheitsstandards
 (Art. 2 Abs. 2 ZG)
 
 Die Sicherheitsstandards gelten als geeignet, wenn die antragstellende Person nachweist, dass sie die Voraussetzungen nach Artikel 1 Absatz 1 Buchstabe d und 5
-38
-39
 40
+41
+42
 
 SR 220
 SR 221.431
@@ -3102,7 +3103,7 @@ der einzelnen Kulturen.
 Erzeugnisse und Mengen gültig.
 4 Die bewirtschaftende Person muss jede Einfuhr von Waren in der von der Zoll-
 
-verwaltung vorgeschriebenen Form anmelden.41
+verwaltung vorgeschriebenen Form anmelden.43
 Art. 119
 
 Landwirtschaftliche Produktionsmittel
@@ -3144,7 +3145,7 @@ Unentgeltliche Beförderung
 
 Die Eisenbahnverkehrsunternehmen müssen das Personal der Zollverwaltung, das in
 Zügen seine Aufgaben vollzieht, unentgeltlich befördern.
-41
+43
 
 42
 
@@ -3347,19 +3348,21 @@ f.
 
 vorgesehene Umschlagsorte.
 
-45
-
-631.01
-
-Zollordnung im Allgemeinen
-
 Art. 137
 
 Transitverfahren bei Rheinschifffahrt
 (Art. 44 Abs. 1 ZG)
 
 Ausländische Waren müssen nicht zum Transitverfahren angemeldet werden, wenn
-sie ohne Zwischenlandung zwischen der Zollgrenze und einer der Schiffszolllandestellen, die sich zwischen der Zollgrenze und Rheinfelden befinden, oder in die
+sie ohne Zwischenlandung zwischen der Zollgrenze und einer der Schiffszolllande-
+
+45
+
+631.01
+
+Zollordnung im Allgemeinen
+
+stellen, die sich zwischen der Zollgrenze und Rheinfelden befinden, oder in die
 Gegenrichtung befördert werden.
 
 10. Abschnitt: Luftverkehr
@@ -3410,13 +3413,6 @@ Mitwirkungspflicht
 
 Das auf Zollflugplätzen tätige Personal muss das Personal der Zollverwaltung in der
 von diesem verlangten Weise beim Aufgabenvollzug unterstützen.
-
-46
-
-631.01
-
-Zollverordnung
-
 Art. 142
 
 Landung und Abflug
@@ -3429,6 +3425,12 @@ flugplätzen erfolgen. Die Zollverwaltung kann Landungen und Abflüge auch ander
 
 muss die Flugplatzleitung oder in deren Abwesenheit die Kommandantin oder der
 Kommandant die nächste Zollstelle benachrichtigen und deren Weisungen befolgen.
+46
+
+631.01
+
+Zollverordnung
+
 3 Muss ein Luftfahrzeug bei dringender Gefahr oder höherer Gewalt ausserhalb
 
 eines Flugplatzes landen, so muss die Kommandantin oder der Kommandant die
@@ -3464,7 +3466,7 @@ Transitverfahren
 (Art. 44 Abs. 1 ZG)
 
 Im Linienluftverkehr kann die Anmeldung zum Transitverfahren im Zollgebiet auf
-Grund des Manifests nach Artikel 111 des Übereinkommens vom 20. Mai 198742
+Grund des Manifests nach Artikel 111 des Übereinkommens vom 20. Mai 198744
 über ein gemeinsames Versandverfahren erfolgen.
 
 11. Abschnitt: Postverkehr
@@ -3474,21 +3476,10 @@ Geltungsbereich
 (Art. 44 Abs. 1 ZG)
 
 Dieser Abschnitt gilt für Briefpostsendungen und Pakete, die befördert werden:
-
-42
-
-SR 0.631.242.04
-
-47
-
-631.01
-
-Zollordnung im Allgemeinen
-
 a.
 
 von der Schweizerischen Post (Post) im Rahmen des Universaldienstes
-(Art. 3 und 4 des Postgesetzes vom 30. April 199743, PG);
+(Art. 3 und 4 des Postgesetzes vom 30. April 199745, PG);
 
 b.
 
@@ -3501,6 +3492,19 @@ Zollstatus
 (Art. 44 Abs. 1 ZG)
 
 Die Post oder die private Anbieterin bzw. der private Anbieter ist dafür verantwortlich, dass der Zollstatus einer Ware jederzeit ersichtlich ist.
+
+44
+45
+
+SR 0.631.242.04
+SR 783.0
+
+47
+
+631.01
+
+Zollordnung im Allgemeinen
+
 Art. 147
 
 Ausnahmen von der Anmeldepflicht
@@ -3556,16 +3560,6 @@ Zollveranlagungsverfahren
 Das Zollveranlagungsverfahren richtet sich im Übrigen nach dem Verfahren des
 zugelassenen Versands und Empfangs.
 
-43
-
-48
-
-SR 783.0
-
-631.01
-
-Zollverordnung
-
 12. Abschnitt: Passagier- und Warenlisten
 (Art. 44 Abs. 2 ZG)
 
@@ -3576,10 +3570,16 @@ die Zollgrenze, für die Bekämpfung und Verfolgung von Zollwiderhandlungen
 sowie für den Vollzug nichtzollrechtlicher Erlasse des Bundes müssen auf Verlangen der Zollverwaltung zur Verfügung stellen:
 a.
 
+48
+
 die Unternehmen, die im Eisenbahnverkehr, im Busverkehr, im Schiffsverkehr, im Flugverkehr sowie im Postverkehr grenzüberschreitend Personen
+
+631.01
+
+Zollverordnung
+
 oder Waren befördern: Passagier- und Warenlisten, soweit diese überhaupt
 geführt werden;
-
 b.
 
 die Flugplatzhalterin oder der Flugplatzhalter: Passagier- und Warenlisten,
@@ -3626,13 +3626,6 @@ Verschlüsse, die die Zollverwaltung als zweckdienlich erachtet.
 2 Die anmeldepflichtige Person muss Art und Anzahl der Verschlüsse in der Zoll-
 
 anmeldung vermerken.
-
-49
-
-631.01
-
-Zollordnung im Allgemeinen
-
 3 Die Zollverwaltung kann vom Verschluss absehen, wenn die Identität der Waren
 
 durch deren Beschreibung oder andere geeignete Massnahmen gesichert wird.
@@ -3643,6 +3636,12 @@ Transitfristen
 
 1 Die Transitfrist wird auf die für den Transit erforderliche Zeit festgesetzt.
 2 Aus wichtigen Gründen kann die Zollverwaltung die Gültigkeitsfrist verlängern.
+
+49
+
+631.01
+
+Zollordnung im Allgemeinen
 
 Art. 155
 
@@ -3688,11 +3687,8 @@ Entzug der Bewilligung
 
 Die Zollverwaltung entzieht die Bewilligung, wenn die Lagerhalterin oder der
 Lagerhalter:
+
 50
-
-631.01
-
-Zollverordnung
 
 a.
 
@@ -3707,6 +3703,10 @@ c.
 
 wiederholt Widerhandlungen gegen Bundesrecht begeht, soweit dessen
 Vollzug der Zollverwaltung obliegt.
+
+631.01
+
+Zollverordnung
 
 Art. 160
 
@@ -3761,12 +3761,6 @@ Identitätssicherung
 cherung.
 2 Die Identitätssicherung muss in der Zollanmeldung vermerkt werden.
 
-51
-
-631.01
-
-Zollordnung im Allgemeinen
-
 Art. 164
 
 Bewilligung für Beförderungsmittel
@@ -3779,6 +3773,13 @@ ersten Einfuhr bei der Zollverwaltung beantragt werden.
 2 Die Bewilligung zur vorübergehenden Verwendung eines ausländischen Beförde-
 
 rungsmittels zum eigenen Gebrauch im Zollgebiet nach Artikel 35 muss bei der
+
+51
+
+631.01
+
+Zollordnung im Allgemeinen
+
 ersten Einfuhr oder beim Erwerb im Inland bei der Zollverwaltung beantragt werden.
 3 Die Zollverwaltung kann Bewilligungen nach Artikel 35 Absätze 1 und 2 Buch-
 
@@ -3845,10 +3846,6 @@ e.
 
 Beschreibung der Veredelung;
 
-631.01
-
-Zollverordnung
-
 f.
 
 Ausmass der Zollermässigung oder die Zollbefreiung;
@@ -3863,6 +3860,10 @@ h.
 Auflagen, namentlich Fristen für die Ausfuhr der Veredelungserzeugnisse
 und für den Abschluss des Verfahrens der aktiven Veredelung, materielle
 Kontroll- und Verfahrensvorschriften sowie formelle Verfahrensvorschriften.
+
+631.01
+
+Zollverordnung
 
 Art. 167
 
@@ -3911,13 +3912,6 @@ Abfälle und Nebenprodukte
 gebiet verbleiben, müssen beim Abschluss des Verfahrens der aktiven Veredelung
 bei der überwachenden Stelle zur Überführung in den zollrechtlich freien Verkehr
 angemeldet werden.
-
-53
-
-631.01
-
-Zollordnung im Allgemeinen
-
 2 Die Erhebung der Zollabgaben für die Abfälle und Nebenprodukte richtet sich
 
 nach der zolltarifarischen Einreihung der zur Veredelung ins Zollgebiet verbrachten
@@ -3931,6 +3925,13 @@ und Grundstoffe
 1 Auf die nach Artikel 43 Absatz 2 bezeichneten landwirtschaftlichen Erzeugnisse
 
 und Grundstoffe sind die Bestimmungen der Artikel 165–168 nicht anwendbar.
+
+53
+
+631.01
+
+Zollordnung im Allgemeinen
+
 2 Die aktive Veredelung dieser Waren gilt als bewilligt.
 3 Das EFD regelt das Rückerstattungsverfahren.
 
@@ -3959,9 +3960,6 @@ Inhalt der Bewilligung
 (Art. 60 Abs. 2 ZG)
 
 Die Bewilligung der Oberzolldirektion enthält namentlich folgende Angaben:
-
-54
-
 a.
 
 anzuwendendes Verfahren für die passive Veredelung;
@@ -3997,10 +3995,6 @@ h.
 Auflagen, namentlich Fristen für die Verbringung der Veredelungserzeugnisse ins Zollgebiet und für den Abschluss des Verfahrens der passiven Veredelung, materielle Kontroll- und Verfahrensvorschriften sowie formelle
 Verfahrensvorschriften.
 
-631.01
-
-Zollverordnung
-
 Art. 173
 
 Abschluss des Verfahrens der passiven Veredelung
@@ -4014,6 +4008,13 @@ Bewilligungsinhaberin oder der Bewilligungsinhaber die in der Bewilligung festge
 
 Bewilligungsinhaberin oder der Bewilligungsinhaber muss bei der in der
 Bewilligung bezeichneten überwachenden Stelle:
+
+54
+
+631.01
+
+Zollverordnung
+
 a.
 
 innerhalb der vorgeschriebenen Frist das Gesuch um definitive Zollermässigung oder um Zollbefreiung einreichen;
@@ -4058,18 +4059,19 @@ Lagerhalterin oder Lagerhalter als Einlagererin oder Einlagerer
 
 Lagert die Lagerhalterin oder der Lagerhalter Waren auf eigene Rechnung, so gilt
 sie oder er als Einlagererin oder Einlagerer.
-55
-
-631.01
-
-Zollordnung im Allgemeinen
-
 Art. 177
 
 Bewilligung für Zollfreilager
 (Art. 64 Abs. 2 ZG)
 
 Der ordnungsgemässe Betrieb ist namentlich nicht gewährt, wenn die Gesuchstellerin oder der Gesuchsteller eine schwere Widerhandlung oder wiederholt Widerhandlungen gegen Bundesrecht begangen hat, soweit dessen Vollzug der Zollverwaltung obliegt.
+
+55
+
+631.01
+
+Zollordnung im Allgemeinen
+
 Art. 178
 
 Entzug der Bewilligung
@@ -4123,8 +4125,6 @@ Unzulässige Bearbeitungen
 
 1 Nicht zulässig sind Bearbeitungen, die:
 
-56
-
 a.
 
 eine Täuschungsgefahr schaffen; oder
@@ -4133,14 +4133,17 @@ b.
 
 zu einer Abgabenschmälerung oder zu einer Umgehung der nichtzollrechtlichen Erlasse des Bundes führen können.
 
-631.01
-
-Zollverordnung
-
 2 Die Zollverwaltung kann die Bearbeitung und Ausbesserung von Waren, welche
 
 die ordnungsgemässe Zollveranlagung im In- und Ausland gefährden könnten,
 verbieten.
+
+56
+
+631.01
+
+Zollverordnung
+
 Art. 182
 
 Pflichten der Lagerhalterin oder des Lagerhalters
@@ -4215,12 +4218,7 @@ h.
 
 Wert der eingelagerten Ware;
 
-57
-
-631.01
 i.
-
-Zollordnung im Allgemeinen
 
 Art des nachfolgenden Zolldokuments mit dem Datum der Annahme, der
 ausstellenden Zollstelle und der Nummer;
@@ -4232,13 +4230,17 @@ Zeichen, Nummern, Anzahl der Verpackungsstücke;
 k.
 
 Rohmasse;
+57
 
+631.01
 l.
+
+Zollordnung im Allgemeinen
 
 vorangegangener Ursprungsnachweis;
 
 m. gegebenenfalls Gemeinschaftscharakter T-2 im Sinne des Übereinkommens
-vom 20. Mai 198744 über ein gemeinsames Versandverfahren;
+vom 20. Mai 198746 über ein gemeinsames Versandverfahren;
 n.
 
 Behandlungen, denen die Waren unterzogen werden;
@@ -4281,16 +4283,6 @@ Waren nach ihrer Einlagerung innerhalb von sieben Tagen unverändert weitergesan
 
 Absatz 1 Buchstaben a–i enthalten.
 
-44
-
-58
-
-SR 0.631.242.04
-
-631.01
-
-Zollverordnung
-
 3. Titel: Erhebung der Zollabgaben
 1. Kapitel: Zollschuld
 Art. 186
@@ -4302,7 +4294,17 @@ Verzugszinspflicht
 
 a.
 
+46
+
+58
+
 bei der Bezahlung über das zentralisierte Abrechnungsverfahren der Zollverwaltung (ZAZ): mit dem Ablauf einer allenfalls eingeräumten Zahlungsfrist;
+
+SR 0.631.242.04
+
+631.01
+
+Zollverordnung
 
 b.
 
@@ -4359,14 +4361,15 @@ bei der Sicherstellung durch Bürgschaft von bedingt festgesetzten Zollforderung
 2. Zolllagerverfahren bei Lagern für Massengüter,
 3. Verfahren der vorübergehenden Verwendung;
 
+d.
+
+bei der Rückerstattung von Barhinterlagen, ausgenommen solcher bei provisorischen Veranlagungen von Amtes wegen durch die Zollverwaltung.
+
 59
 
 631.01
-d.
 
 Zollordnung im Allgemeinen
-
-bei der Rückerstattung von Barhinterlagen, ausgenommen solcher bei provisorischen Veranlagungen von Amtes wegen durch die Zollverwaltung.
 
 2. Kapitel: Sicherstellung von Zollforderungen
 1. Abschnitt: Grundsätze
@@ -4374,7 +4377,7 @@ Art. 189
 
 Massgebendes Recht
 
-Soweit die nachfolgenden Bestimmungen keine abweichenden Vorschriften enthalten, gilt Artikel 49 der Finanzhaushaltverordnung vom 5. April 200645.
+Soweit die nachfolgenden Bestimmungen keine abweichenden Vorschriften enthalten, gilt Artikel 49 der Finanzhaushaltverordnung vom 5. April 200647.
 Art. 190
 
 Barhinterlage
@@ -4413,8 +4416,14 @@ werden, so ist eine neue Sicherheit zu leisten.
 
 Höhe der erforderlichen Sicherheit entsprechen. Verlieren die hinterlegten Wertpapiere während der Aufbewahrungsfrist an Wert, so setzt sie eine Frist zur Leistung
 einer neuen Sicherheit. Wird keine neue Sicherheit geleistet, so werden die Wertpapiere verwertet.
+Art. 192
 
-45
+Sicherstellung bei ZAZ-Konten
+(Art. 76 ZG)
+
+Inhaberinnen und Inhaber von ZAZ-Konten müssen eine pauschale Sicherheit leisten, die 50 Prozent der durchschnittlichen Zollabgaben von zwei Wochen entspricht.
+
+47
 
 60
 
@@ -4424,12 +4433,6 @@ SR 611.01
 
 Zollverordnung
 
-Art. 192
-
-Sicherstellung bei ZAZ-Konten
-(Art. 76 ZG)
-
-Inhaberinnen und Inhaber von ZAZ-Konten müssen eine pauschale Sicherheit leisten, die 50 Prozent der durchschnittlichen Zollabgaben von zwei Wochen entspricht.
 Art. 193
 
 Sicherstellung bedingt entstandener Zollforderungen
@@ -4475,7 +4478,7 @@ Verzicht auf Sicherstellung
 
 Sicherheitsleistung ist erforderlich im Verfahren der vorübergehenden
 Verwendung nach Artikel 34 Absatz 2bis, im Nichterhebungsverfahren im Verfahren
-der aktiven Veredelung und im Verfahren der passiven Veredelung.46
+der aktiven Veredelung und im Verfahren der passiven Veredelung.48
 
 2 Die Zollverwaltung entscheidet, ob in weiteren Fällen auf die Sicherstellung ver-
 
@@ -4496,7 +4499,7 @@ den ihr oder ihm die hinterlegten Wertpapiere zurückgegeben.
 
 wertet.
 
-46
+48
 
 Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009
 (AS 2009 1661).
@@ -4517,7 +4520,7 @@ General- und Einzelbürgschaft
 
 a.
 
-eine unter der Aufsicht der Eidgenössischen Finanzmarktaufsicht47 stehende
+eine unter der Aufsicht der Eidgenössischen Finanzmarktaufsicht49 stehende
 Bank mit Sitz in der Schweiz; oder
 
 b.
@@ -4580,7 +4583,8 @@ Art. 201
 1 Die Zollverwaltung überwacht die finanzielle Situation der Bürgin oder des Bür-
 
 gen.
-47
+
+49
 
 62
 
@@ -4801,7 +4805,7 @@ für die Entgegennahme der Sicherheit zuständige Stelle;
 i.
 
 Hinweis, dass sich die Voraussetzungen der Schadenersatzpflicht der Zollverwaltung nach den Bestimmungen des Verantwortlichkeitsgesetzes vom
-14. März 195848 richten;
+14. März 195850 richten;
 
 j.
 
@@ -4814,8 +4818,6 @@ Verfahren
 
 1 Die Sicherstellungsverfügung richtet sich an:
 
-48
-
 a.
 
 die Zollschuldnerin oder den Zollschuldner;
@@ -4823,6 +4825,10 @@ die Zollschuldnerin oder den Zollschuldner;
 b.
 
 das für den Vollzug des Arrestbefehls zuständige Betreibungsamt am Arrestort.
+
+2 Die Sicherstellungsverfügung ist sofort vollstreckbar.
+
+50
 
 SR 170.32
 
@@ -4832,13 +4838,10 @@ SR 170.32
 
 Zollordnung im Allgemeinen
 
-2 Die Sicherstellungsverfügung ist sofort vollstreckbar.
 3 Die Zollverwaltung stellt innerhalb von zehn Tagen nach Zustellung der Arrest-
 
 urkunde beim zuständigen Betreibungsamt am Arrestort ein Betreibungsbegehren.
-4 Die entsprechenden Bestimmungen des Bundesgesetzes vom 11. April 188949 über
-
-Schuldbetreibung und Konkurs sind anwendbar.
+4 Die entsprechenden Bestimmungen des SchKG51 sind anwendbar.
 5 In besonderen Fällen kann auf die Verarrestierung von Vermögenswerten verzich-
 
 tet werden. Die Absätze 1 Buchstabe b, 3 und 4 sowie Artikel 209 Buchstaben f und
@@ -4890,21 +4893,23 @@ Gegenstand der Beschlagnahme
 
 1 Die Beschlagnahme kann auch erfolgen für Waren oder Sachen:
 
-a.
-49
+51
 
 66
 
+a.
+
 für die Eigentums- oder Pfandansprüche Dritter bestehen; oder
+
+b.
+
+die nach Massgabe des Schuldbetreibungsrechtes gepfändet, mit Arrest belegt oder in eine Konkursmasse einbezogen wurden.
+
 SR 281.1
 
 631.01
 
 Zollverordnung
-
-b.
-
-die nach Massgabe des Schuldbetreibungsrechtes gepfändet, mit Arrest belegt oder in eine Konkursmasse einbezogen wurden.
 
 2 Sind die Dritten bekannt, so setzt die Zollverwaltung sie von der Beschlagnahme in
 
@@ -4962,14 +4967,15 @@ Klage beim zuständigen Zivilgericht.
 3 Ist streitig, welcher von mehreren berechtigten Personen die Ware zurückzugeben
 
 sei, kann sich die Zollverwaltung durch gerichtliche Hinterlegung befreien.
+4 Die oder der von der Zollverwaltung anerkannte Eigentümerin oder Eigentümer
+
+übernimmt die alleinige Verantwortung gegenüber einer allfällig besser berechtigten
 67
 
 631.01
 
 Zollordnung im Allgemeinen
 
-4 Die oder der von der Zollverwaltung anerkannte Eigentümerin oder Eigentümer
-übernimmt die alleinige Verantwortung gegenüber einer allfällig besser berechtigten
 Person. Die Ware wird ihr oder ihm nur gegen Ausstellung einer entsprechenden
 Verpflichtung ausgehändigt.
 5 Die berechtigte Person einer gefundenen und beschlagnahmten Ware kann inner-
@@ -5019,6 +5025,8 @@ nächst der Deckung der Kosten für die Aufbewahrung und die Verwertung des
 Zollpfands und der Wertpapiere.
 2 Der Rest dient zur Befriedigung der Zollschuld. Dabei wird entweder die von der
 Zollschuldnerin oder dem Zollschuldner angegebene Reihenfolge, oder, sofern keine
+entsprechende Erklärung der Zollschuldnerin oder des Zollschuldners vorliegt, die in
+Artikel 200 genannte Reihenfolge angewendet. Ein allfälliger Überschuss des Erlöses wird der berechtigten Person zur Verfügung gestellt.
 
 68
 
@@ -5026,14 +5034,12 @@ Zollschuldnerin oder dem Zollschuldner angegebene Reihenfolge, oder, sofern kein
 
 Zollverordnung
 
-entsprechende Erklärung der Zollschuldnerin oder des Zollschuldners vorliegt, die in
-Artikel 200 genannte Reihenfolge angewendet. Ein allfälliger Überschuss des Erlöses wird der berechtigten Person zur Verfügung gestellt.
 3 Das EFD regelt das Verfahren der Zollpfandverwertung und der Verwertung von
 
 Wertpapieren.
 
 4. Titel: Zollverwaltung
-Art. 221a50
+Art. 221a52
 
 Zollkreise, Grenzwachtregionen sowie Funktionen und
 Grade des Grenzwachtkorps
@@ -5041,8 +5047,8 @@ Grade des Grenzwachtkorps
 
 1 Das Gebiet der Schweiz ist in Zollkreise und Grenzwachtregionen gegliedert.
 2 Das EFD legt die Zollkreise und die Grenzwachtregionen fest.
-3 Es regelt die Funktionen und Grade des Grenzwachtkorps.
 
+3 Es regelt die Funktionen und Grade des Grenzwachtkorps.
 Art. 222
 
 Durchsuchung von Fahrzeugen und Behältnissen
@@ -5078,8 +5084,6 @@ Anhalten
 
 1 Die angehaltene Person muss auf Verlangen:
 
-50
-
 a.
 
 ihre Personalien angeben;
@@ -5088,15 +5092,7 @@ b.
 
 mitgeführte Ausweise vorlegen;
 
-Eingefügt durch Anhang Ziff. 3 der Organisationsverordnung für das eidgenössische
-Finanzdepartement vom 17. Febr. 2010, in Kraft seit 1. März 2010 (SR 172.215.1).
-
-69
-
-631.01
 c.
-
-Zollordnung im Allgemeinen
 
 Gegenstände vorzeigen, die sie mit sich führt.
 
@@ -5104,10 +5100,18 @@ Gegenstände vorzeigen, die sie mit sich führt.
 
 stelle gebracht werden, wenn:
 a.
+52
 
 ihre Identität an Ort und Stelle nicht sicher festgestellt werden kann; oder
+Eingefügt durch Anhang Ziff. 3 der Organisationsverordnung für das eidgenössische
+Finanzdepartement vom 17. Febr. 2010, in Kraft seit 1. März 2010 (AS 2010 635).
 
+69
+
+631.01
 b.
+
+Zollordnung im Allgemeinen
 
 Zweifel an der Richtigkeit ihrer Angaben, an der Echtheit ihrer Ausweispapiere oder am rechtmässigen Besitz von Fahrzeugen oder anderen Sachen
 besteht.
@@ -5158,29 +5162,32 @@ die der Zollverwaltung übertragenen Aufgaben dies erfordern.
 
 Daten festhalten oder ergänzen:
 
-51
+53
+54
+55
 
 70
 
 a.
 
 in den Fällen von Artikel 103 Absatz 1 Buchstaben a und b ZG durch Finger- und Handballenabdrücke: die Bearbeitung der Daten richtet sich nach
-der Verordnung vom 21. November 200151 über die Bearbeitung erkennungsdienstlicher Daten;
+der Verordnung vom 21. November 200153 über die Bearbeitung erkennungsdienstlicher Daten;
 
 b.
 
 in den Fällen von Artikel 103 Absatz 1 Buchstabe a ZG durch:
+1. ein DNA-Profil: die Bearbeitung richtet sich nach dem DNA-ProfilGesetz vom 20. Juni 200354,
+55
+2. Gesichtsbilder: die Bearbeitung richtet sich nach der Datenbearbeitungsverordnung EZV vom 4. April 200756.
 
 SR 361.3
+SR 363
+Fassung gemäss Art. 14 der Datenbearbeitungsverordnung EZV vom 4. April 2007
+(AS 2007 1715).
 
 631.01
 
 Zollverordnung
-
-1.
-
-ein DNA-Profil: die Bearbeitung richtet sich nach dem DNA-ProfilGesetz vom 20. Juni 200352,
-2.53 Gesichtsbilder: die Bearbeitung richtet sich nach der Datenbearbeitungsverordnung EZV vom 4. April 200754.
 
 4 Sie muss die erhobenen Daten löschen, sobald:
 
@@ -5216,7 +5223,10 @@ c.
 
 Schusswaffen;
 
-d.55 nicht tödlich wirkende Destabilisierungsgeräte.
+d.57
+
+nicht tödlich wirkende Destabilisierungsgeräte.
+
 2 Als Selbstverteidigungs- und Zwangsmittel dürfen namentlich eingesetzt werden:
 
 a.
@@ -5250,23 +5260,8 @@ Personal der Zollverwaltung ausserhalb des Grenzwachtkorps
 
 Folgendes Personal der Zollverwaltung ausserhalb des Grenzwachtkorps darf Waffen, andere Selbstverteidigungs- und Zwangsmittel einsetzen:
 
-52
-53
-54
-55
-
-SR 363
-Fassung gemäss Art. 14 der Datenbearbeitungsverordnung EZV vom 4. April 2007
-(SR 631.061).
-SR 631.061
-Eingefügt durch Anhang Ziff. 2 der Zwangsanwendungsverordnung vom 12. Nov. 2008,
-in Kraft seit 1. Jan. 2009 (SR 364.3).
-
-71
-
-631.01
-
-Zollordnung im Allgemeinen
+56
+57
 
 a.
 
@@ -5279,6 +5274,16 @@ das im Reiseverkehr eingesetzte Personal;
 c.
 
 das Personal der mobilen Teams für Kontrollen im Zollgebiet oder am Domizil.
+
+SR 631.061
+Eingefügt durch Anhang Ziff. 2 der Zwangsanwendungsverordnung vom 12. Nov. 2008,
+in Kraft seit 1. Jan. 2009 (AS 2008 5475).
+
+71
+
+631.01
+
+Zollordnung im Allgemeinen
 
 Art. 229
 
@@ -5317,9 +5322,6 @@ Voraussetzungen für die Anwendung von Zwang
 Das Grenzwachtkorps und das Personal nach Artikel 228 dürfen zur Erfüllung ihrer
 Aufgaben und zur Aufrechterhaltung oder Herstellung eines rechtmässigen Zustands
 Zwang anwenden, namentlich:
-
-72
-
 a.
 
 zur Personenkontrolle;
@@ -5358,10 +5360,6 @@ i.
 
 wenn zu befürchten ist, dass sich die Person töten oder verletzen kann.
 
-631.01
-
-Zollverordnung
-
 Art. 232
 
 Voraussetzungen für den Schusswaffengebrauch
@@ -5370,6 +5368,13 @@ Voraussetzungen für den Schusswaffengebrauch
 1 Das Personal des Grenzwachtkorps kann im Sinne von Artikel 106 Absatz 1 Buch-
 
 stabe c ZG von der Schusswaffe Gebrauch machen:
+
+72
+
+631.01
+
+Zollverordnung
+
 a.
 
 wenn Personen, die eine schwere Widerhandlung begangen haben oder einer
@@ -5426,13 +5431,7 @@ Internationale Amtshilfe
 Weigert sich eine Person, auf die sich ein Ersuchen einer ausländischen Behörde um
 Amtshilfe bezieht, mitzuwirken, so erlässt die Zollverwaltung eine Verfügung über
 die Mitwirkungs- und Editionspflicht im Sinne von Artikel 115 Absatz 4 ZG.
-
-73
-
-631.01
 Art. 235
-
-Zollordnung im Allgemeinen
 
 Höhere Berufsbildung
 (Art. 130 ZG und Art. 37 Abs. 3 BPG)
@@ -5440,10 +5439,20 @@ Höhere Berufsbildung
 1 Die Oberzolldirektion gilt für die höhere Berufsbildung für das Personal der Zoll-
 
 verwaltung als Organisation der Arbeitswelt im Sinne von Artikel 28 Absatz 2 des
-Berufsbildungsgesetzes vom 13. Dezember 200256.
+Berufsbildungsgesetzes vom 13. Dezember 200258.
 2 Sie ist zuständig für den Erlass entsprechender Bestimmungen und regelt nament-
 
 lich hinsichtlich der eidgenössischen Berufsprüfungen und der eidgenössischen
+58
+
+SR 412.10
+
+73
+
+631.01
+
+Zollordnung im Allgemeinen
+
 höheren Fachprüfungen für das Personal der Zollverwaltung die Zulassungsbedingungen, Lerninhalte, Qualifikationsverfahren, Ausweise und Titel.
 Art. 236
 
@@ -5470,7 +5479,7 @@ Verfügung über die Leistungspflicht
 1 Sind die von einer Widerhandlung betroffenen Zollabgaben und Abgaben nach
 
 nichtzollrechtlichen Bundesgesetzen (Art. 90 ZG) nicht bereits anlässlich einer
-Zollveranlagung veranlagt worden, so wird über die Leistungspflicht nach den Artikeln 12 Absätze 1 und 2 sowie 63 des Bundesgesetzes vom 22. März 197457 über
+Zollveranlagung veranlagt worden, so wird über die Leistungspflicht nach den Artikeln 12 Absätze 1 und 2 sowie 63 des Bundesgesetzes vom 22. März 197459 über
 das Verwaltungsstrafrecht (VStrR) verfügt.
 2 Der oder dem Beschuldigten wird die Verfügung über die Leistungspflicht in der
 
@@ -5482,14 +5491,19 @@ Feststellungsverfügung
 
 1 Ist die oder der Beschuldigte nicht als leistungspflichtig gemäss Artikel 12 Absätze
 
-1 und 2 VStrR58 erklärt worden oder anerkennt er oder sie im Falle von blossem
-Bannbruch oder von blosser Ordnungswidrigkeit die im Schlussprotokoll angege56
-57
-58
+1 und 2 VStrR60 erklärt worden oder anerkennt er oder sie im Falle von blossem
+Bannbruch oder von blosser Ordnungswidrigkeit die im Schlussprotokoll angegebene zolltarifarische Einreihung, die Menge oder den Wert nicht, so kann sie oder er
+innerhalb der nach Artikel 61 Absatz 3 VStrR massgeblichen Frist eine Feststellungsverfügung beantragen.
+2 Fällt eine solidarische Leistungspflicht der oder des Beschuldigten nach Artikel 12
+
+Absatz 3 VStrR in Betracht, so wird von Amtes wegen eine Feststellungsverfügung
+erlassen.
+
+59
+60
 
 74
 
-SR 412.10
 SR 313.0
 SR 313.0
 
@@ -5497,12 +5511,6 @@ SR 313.0
 
 Zollverordnung
 
-bene zolltarifarische Einreihung, die Menge oder den Wert nicht, so kann sie oder er
-innerhalb der nach Artikel 61 Absatz 3 VStrR massgeblichen Frist eine Feststellungsverfügung beantragen.
-2 Fällt eine solidarische Leistungspflicht der oder des Beschuldigten nach Artikel 12
-
-Absatz 3 VStrR in Betracht, so wird von Amtes wegen eine Feststellungsverfügung
-erlassen.
 Art. 240
 
 Aufdeckung des Bannbruchs nach der Zollveranlagung
@@ -5517,48 +5525,58 @@ Art. 241
 
 Änderung von Anhängen, Anlagen und Beilagen völkerrechtlicher
 Verträge
-(Art. 48a Abs. 1 RVOG59)
+(Art. 48a Abs. 1 RVOG61)
 
 Das EFD ist ermächtigt, die Änderungen bestehender Anhänge, Anlagen und Beilagen folgender völkerrechtlicher Verträge zu genehmigen:
 
-59
-60
 61
 62
 63
 64
 65
 66
+67
+68
+69
+70
 
 1.
 
-Internationales Übereinkommen vom 21. Oktober 198260 zur Harmonisierung der Warenkontrollen an den Grenzen;
+Internationales Übereinkommen vom 21. Oktober 198262 zur Harmonisierung der Warenkontrollen an den Grenzen;
 
 2.
 
-Internationales Übereinkommen vom 18. Mai 197361 zur Vereinfachung und
+Internationales Übereinkommen vom 18. Mai 197363 zur Vereinfachung und
 Harmonisierung der Zollverfahren;
 
 3.
 
-Übereinkommen vom 26. Juni 199062 über die vorübergehende Verwendung;
+Übereinkommen vom 26. Juni 199064 über die vorübergehende Verwendung;
 
 4.
 
-Zollabkommen vom 6. Dezember 196163 über das Carnet A.T.A für die vorübergehende Einfuhr von Waren;
+Zollabkommen vom 6. Dezember 196165 über das Carnet A.T.A für die vorübergehende Einfuhr von Waren;
 
 5.
 
-Zollabkommen vom 2. Dezember 197264 über Behälter von 1972;
+Zollabkommen vom 2. Dezember 197266 über Behälter von 1972;
 
 6.
 
-Zollabkommen vom 4. Juni 195465 über die vorübergehende Einfuhr privater Strassenfahrzeuge;
+Zollabkommen vom 4. Juni 195467 über die vorübergehende Einfuhr privater Strassenfahrzeuge;
 
 7.
 
-Zollabkommen vom 18. Mai 195666 über die vorübergehende Einfuhr von
+Zollabkommen vom 18. Mai 195668 über die vorübergehende Einfuhr von
 Wasserfahrzeugen und Luftfahrzeugen zum eigenen Gebrauch;
+
+8.
+
+Zollabkommen vom 14. November 197569 über den internationalen Warentransport mit Carnets TIR;
+
+9.
+
+Zollabkommen vom 18. Mai 195670 über die vorübergehende Einfuhr gewerblicher Strassenfahrzeuge;
 
 Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (SR 172.010)
 SR 0.631.122
@@ -5568,6 +5586,8 @@ SR 0.631.244.57
 SR 0.631.250.112
 SR 0.631.251.4
 SR 0.631.251.7
+SR 0.631.252.512
+SR 0.631.252.52
 
 75
 
@@ -5575,63 +5595,59 @@ SR 0.631.251.7
 
 Zollordnung im Allgemeinen
 
-8.
-
-Zollabkommen vom 14. November 197567 über den internationalen Warentransport mit Carnets TIR;
-
-9.
-
-Zollabkommen vom 18. Mai 195668 über die vorübergehende Einfuhr gewerblicher Strassenfahrzeuge;
-
-10. Protokoll vom 26. Juni 199969 zur Änderung des internationalen Übereinkommens vom 18. Mai 1973 zur Vereinfachung und Harmonisierung der
+10. Protokoll vom 26. Juni 199971 zur Änderung des internationalen Übereinkommens vom 18. Mai 1973 zur Vereinfachung und Harmonisierung der
 Zollverfahren.
 Art. 242
 
 Genehmigung von Vereinbarungen über nebeneinander liegende
 Grenzabfertigungsstellen
-(Art. 48a Abs. 1 RVOG70)
+(Art. 48a Abs. 1 RVOG72)
 
 Das EFD ist ermächtigt, Vereinbarungen über nebeneinander liegende Grenzabfertigungsstellen gestützt auf die folgenden völkerrechtlichen Verträge zu genehmigen:
 1.
 
-Abkommen vom 1. Juni 196171 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Errichtung nebeneinander liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
+Abkommen vom 1. Juni 196173 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Errichtung nebeneinander liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
 
 2.
 
-Abkommen vom 2. September 196372 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Errichtung nebeneinander
+Abkommen vom 2. September 196374 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Errichtung nebeneinander
 liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
 
 3.
 
-Abkommen vom 28. September 196073 zwischen der Schweiz und Frankreich über die nebeneinander liegenden Grenzabfertigungsstellen und die
+Abkommen vom 28. September 196075 zwischen der Schweiz und Frankreich über die nebeneinander liegenden Grenzabfertigungsstellen und die
 Grenzabfertigung während der Fahrt;
 
 4.
 
-Abkommen vom 11. März 196174 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die nebeneinander liegenden
+Abkommen vom 11. März 196176 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die nebeneinander liegenden
 Grenzabfertigungsstellen und die Grenzabfertigung während der Fahrt.
 
-Art. 242a75
+Art. 242a77
 
 Vollzugsbestimmungen
 (Art. 130 ZG)
 
 Das EFD ist ermächtigt, Vollzugsbestimmungen zu dieser Verordnung zu erlassen.
+Art. 243
 
-67
-68
-69
-70
+Nachforderung des Bundesamtes für Landwirtschaft
+(Art. 130 ZG)
+
+Bei Einfuhren landwirtschaftlicher Erzeugnisse, für die Kontingentszollansätze
+festgelegt sind und die widerrechtlich zum Kontingentszollansatz oder einem reduzierten Ansatz eingeführt wurden, kann das Bundesamt für Landwirtschaft die
+Abgabendifferenz im Auftrag der Zollverwaltung in Rechnung stellen. Das Bundesamt für Landwirtschaft informiert die Zollverwaltung darüber.
+
 71
 72
 73
 74
 75
+76
+77
 
 76
 
-SR 0.631.252.512
-SR 0.631.252.52
 SR 0.631.21
 SR 172.010
 SR 0.631.252.913.690
@@ -5645,14 +5661,6 @@ Eingefügt durch Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009
 
 Zollverordnung
 
-Art. 243
-
-Nachforderung des Bundesamtes für Landwirtschaft
-(Art. 130 ZG)
-
-Bei Einfuhren landwirtschaftlicher Erzeugnisse, für die Kontingentszollansätze
-festgelegt sind und die widerrechtlich zum Kontingentszollansatz oder einem reduzierten Ansatz eingeführt wurden, kann das Bundesamt für Landwirtschaft die
-Abgabendifferenz im Auftrag der Zollverwaltung in Rechnung stellen. Das Bundesamt für Landwirtschaft informiert die Zollverwaltung darüber.
 Art. 244
 
 Aufhebung und Änderung bisherigen Rechts
@@ -5669,7 +5677,7 @@ landwirtschaftlichen Erzeugnissen und Grundstoffen
 1 Als landwirtschaftliche Erzeugnisse und Grundstoffe nach Artikel 132 Absatz 7
 
 ZG gelten im Zollgebiet produzierte verwertbare Erzeugnisse aus Pflanzenbau und
-Nutztierhaltung im Sinne von Artikel 3 Absatz 1 Buchstabe a des Landwirtschaftsgesetzes vom 29. April 199876.
+Nutztierhaltung im Sinne von Artikel 3 Absatz 1 Buchstabe a des Landwirtschaftsgesetzes vom 29. April 199878.
 2 Die Oberzolldirektion unterbreitet ein Gesuch um Erteilung einer Bewilligung den
 
 betroffenen Organisationen und Bundesstellen zur Stellungnahme, wenn es für die
@@ -5679,19 +5687,19 @@ Art. 246
 
 Übergangsbestimmung für die Schweizerische Post
 
-In Abweichung der Artikel 145–150 sind für reservierte und nicht reservierte Postsendungen nach den Artikeln 3 und 4 PG77, die von der Schweizerischen Post im
-Rahmen des Universaldienstes befördert werden, die Artikel 2–19 der Postzollordnung vom 2. Februar 197278 längstens bis zum 31. Dezember 2008 anwendbar.
+In Abweichung der Artikel 145–150 sind für reservierte und nicht reservierte Postsendungen nach den Artikeln 3 und 4 PG79, die von der Schweizerischen Post im
+Rahmen des Universaldienstes befördert werden, die Artikel 2–19 der Postzollordnung vom 2. Februar 197280 längstens bis zum 31. Dezember 2008 anwendbar.
 Art. 247
 
 Inkrafttreten
 
 Diese Verordnung tritt zusammen mit dem Zollgesetz vom 18. März 2005 in
-Kraft.79
+Kraft.81
 
-76
-77
 78
 79
+80
+81
 
 SR 910.1
 SR 783.0
@@ -5788,38 +5796,38 @@ Anhang 2
 Sensible Waren
 Als sensible Waren gelten:
 
-80
-81
-
 82
 83
+
 84
 85
 86
+87
+88
 
 80
 
 1.
 
-Waren, unabhängig von der Menge, mit erhöhtem Betrugsrisiko nach Anhang I des Übereinkommens vom 20. Mai 198780 über ein gemeinsames
+Waren, unabhängig von der Menge, mit erhöhtem Betrugsrisiko nach Anhang I des Übereinkommens vom 20. Mai 198782 über ein gemeinsames
 Versandverfahren
 
 2.
 
-Tiere, Pflanzen und Waren nach Artikel 1 Absätze 1 und 2 der Artenschutzverordnung vom 19. August 198181
+Tiere, Pflanzen und Waren nach Artikel 1 Absätze 1 und 2 der Artenschutzverordnung vom 19. August 198183
 
 3.
 
-Kriegsmaterial nach Artikel 5 des Kriegsmaterialgesetzes vom 13. Dezember 199682
+Kriegsmaterial nach Artikel 5 des Kriegsmaterialgesetzes vom 13. Dezember 199684
 
 4.
 
 Waffen, Waffenzubehör und Munition nach Artikel 4 des Waffengesetzes
-vom 20. Juni 199783
+vom 20. Juni 199785
 
 5.
 
-folgende Waren im Sinne des ZTG84:
+folgende Waren im Sinne des ZTG86:
 – Banknoten und Wertpapiere der Tarifnummer 4907
 – Münzen der Tarifnummer 7118
 – Perlen, Diamanten, Edelsteine, Schmucksteine, Edelmetalle und Edelmetallplattierungen sowie Waren daraus (ex Zolltarifkapitel 71)
@@ -5835,11 +5843,11 @@ Zur Ausfuhr veranlagte Waren nach Artikel 65 Absatz 2 ZG
 7.
 
 Nukleare Güter und radioaktive Abfälle nach Artikel 3 Buchstaben h und i
-des Kernenergiegesetzes vom 21. März 200385
+des Kernenergiegesetzes vom 21. März 200387
 
 8.
 
-Betäubungsmittel nach Artikel 1 des Betäubungsmittelgesetzes vom 3. Oktober 195186
+Betäubungsmittel nach Artikel 1 des Betäubungsmittelgesetzes vom 3. Oktober 195188
 
 SR 0.631.242.04
 [AS 1981 1248 2072, 1987 1480, 1988 517 Art. 20 Ziff. 1, 1990 867, 1991 1635,
@@ -5859,27 +5867,27 @@ Zollverordnung
 631.01
 
 Vorläuferchemikalien und andere Chemikalien nach den Artikeln 1 und 2
-der Vorläuferverordnung Swissmedic vom 8. November 199687
+der Vorläuferverordnung Swissmedic vom 8. November 199689
 
 10. Arzneimittel nach Artikel 4 Absatz 1 Buchstabe a des Heilmittelgesetzes
-vom 15. Dezember 200088
+vom 15. Dezember 200090
 11. Sprengstoffe, Zündmittel, pyrotechnische Gegenstände und Schiesspulver
 nach den Artikeln 5, 6, 7 und 7a des Sprengstoffgesetzes vom 25. März
-197789
-12. Güter nach Artikel 3 der Güterkontrollverordnung vom 25. Juni 199790
+197791
+12. Güter nach Artikel 3 der Güterkontrollverordnung vom 25. Juni 199792
 13. Waren, für die der Bundesrat Zwangsmassnahmen nach Artikel 184 Absatz
-3 der Bundesverfassung91 und nach Artikel 2 des Embargogesetzes vom
-22. März 200292 erlassen hat
+3 der Bundesverfassung93 und nach Artikel 2 des Embargogesetzes vom
+22. März 200294 erlassen hat
 14. Kulturgüter nach Artikel 2 Absatz 1 des Kulturgütertransfergesetzes vom
-20. Juni 200393
+20. Juni 200395
 
-87
-88
 89
 90
 91
 92
 93
+94
+95
 
 SR 812.121.31
 SR 812.21
@@ -5902,51 +5910,49 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 10. Juli 192694 zum Zollgesetz
+Verordnung vom 10. Juli 192696 zum Zollgesetz
 
 2.
 
-Verordnung vom 3. Februar 199995 über die Zollabfertigung mit elektronischer Datenübermittlung
+Verordnung vom 3. Februar 199997 über die Zollabfertigung mit elektronischer Datenübermittlung
 
 3.
 
-Bundesratsbeschlüsse vom 29. April 189296, 15. Juni 189297 und 3. März
-191198 über den Ausschluss von Samnaun und Sampuoir aus der Zollinie
+Bundesratsbeschlüsse vom 29. April 189298, 15. Juni 189299 und 3. März
+1911100 über den Ausschluss von Samnaun und Sampuoir aus der Zollinie
 
 4.
 
-Bundesratsbeschluss vom 21. Juli 194299 betreffend Ermächtigung des Eidgenössischen Finanz- und Zolldepartements zur Schaffung unterschiedlicher
+Bundesratsbeschluss vom 21. Juli 1942101 betreffend Ermächtigung des Eidgenössischen Finanz- und Zolldepartements zur Schaffung unterschiedlicher
 Ansätze für gewisse Waren
 
 5.
 
-Verordnung vom 13. Januar 1993100 über das Zollverfahren für zugelassene
+Verordnung vom 13. Januar 1993102 über das Zollverfahren für zugelassene
 Versender und Empfänger
 
 6.
 
-Verordnung vom 17. Mai 1995101 über das Zollverfahren für offene Zolllager
+Verordnung vom 17. Mai 1995103 über das Zollverfahren für offene Zolllager
 
 7.
 
-Verordnung vom 30. Januar 2002102 über Abgabenerleichterungen im Reisendenverkehr
+Verordnung vom 30. Januar 2002104 über Abgabenerleichterungen im Reisendenverkehr
 
 8.
 
-Verordnung vom 19. Juli 1960103 über die Zwischenabfertigung von Strassenfahrzeugen
+Verordnung vom 19. Juli 1960105 über die Zwischenabfertigung von Strassenfahrzeugen
 
 9.
 
-Eisenbahnzollordnung vom 6. Dezember 1926104
+Eisenbahnzollordnung vom 6. Dezember 1926106
 
-10. Schiffszollordnung vom 1. November 1940105
-11. Luftzollordnung vom 7. Juli 1950106
-12. Postzollordnung vom 2. Februar 1972107
+10. Schiffszollordnung vom 1. November 1940107
+11. Luftzollordnung vom 7. Juli 1950108
+12. Postzollordnung vom 2. Februar 1972109
 
-94
-
-95
 96
+
 97
 98
 99
@@ -5958,6 +5964,8 @@ Eisenbahnzollordnung vom 6. Dezember 1926104
 105
 106
 107
+108
+109
 
 82
 
@@ -5982,20 +5990,20 @@ Zollverordnung
 
 631.01
 
-13. Bundesratsbeschluss vom 28. September 1962108 über Zollerleichterungen
+13. Bundesratsbeschluss vom 28. September 1962110 über Zollerleichterungen
 für frische Milch aus der ausländischen Wirtschaftszone
-14. Bundesratsbeschluss vom 26. August 1958109 über die Einfuhr von Leuchtgas in die schweizerische Wirtschaftszone
-15. Bundesratsbeschluss vom 21. Februar 1968110 über die zinsfreie Transitlagerung von Waren in den Rheinhäfen
-16. Verordnung vom 9. Mai 1990111 über Vereinfachungen im Zollverfahren
-17. Verordnung vom 18. Mai 2005112 über die Zuständigkeit der Oberzolldirektion im Bereich der höheren Berufsbildung für das Personal der Zollverwaltung
-18. Bundesratsbeschluss vom 31. Mai 1966113 über die Zollfreiheit von Treibstoffen für nichtgewerbsmässige Auslandflüge
+14. Bundesratsbeschluss vom 26. August 1958111 über die Einfuhr von Leuchtgas in die schweizerische Wirtschaftszone
+15. Bundesratsbeschluss vom 21. Februar 1968112 über die zinsfreie Transitlagerung von Waren in den Rheinhäfen
+16. Verordnung vom 9. Mai 1990113 über Vereinfachungen im Zollverfahren
+17. Verordnung vom 18. Mai 2005114 über die Zuständigkeit der Oberzolldirektion im Bereich der höheren Berufsbildung für das Personal der Zollverwaltung
+18. Bundesratsbeschluss vom 31. Mai 1966115 über die Zollfreiheit von Treibstoffen für nichtgewerbsmässige Auslandflüge
 
-108
-109
 110
 111
 112
 113
+114
+115
 
 [AS 1962 1113]
 [AS 1958 590]
@@ -6015,1173 +6023,19 @@ Anhang 4
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
+…116
 
-1. Urheberrechtsverordnung vom 26. April 1993114
-Art. 18
-…
-Art. 19 Abs. 1
-…
-Art. 20 Abs. 1
-…
-
-2. Topographienverordnung vom 26. April 1993115
-Art. 16
-….
-
-3. Markenschutzverordnung vom 23. Dezember 1992116
-Art. 54
-….
-Art. 55 Abs. 1
-…
-Art. 56 Abs. 1
-…
-
-114
-115
 116
 
 84
 
-SR 231.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 231.21. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 232.111. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Zollverordnung
-
-631.01
-
-4. Designverordnung vom 8. März 2002117
-Art. 37 Bst. b
-…
-Art. 38 Abs. 1
-…
-Art. 39 Abs. 1
-…
-
-5. Verordnung vom 6. März 2000118 über das Informationssystem
-der Eidgenössischen Zollverwaltung für Strafsachen
-Ingress
-…
-Art. 2 Bst e
-…
-Art. 3 Abs. 1 Bst. f
-…
-Art. 5 Sachüberschrift und Einleitungssatz
-…
-
-6. Dopingkontrollverordnung vom 17. Oktober 2001119
-Art. 8 Abs. 3
-…
-
-117
-118
-119
-
-SR 232.121. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 313.041. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 415.052.2. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-
-85
-
-631.01
-
-Zollordnung im Allgemeinen
-
-7. Kulturgütertransferverordnung vom 13. April 2005120
-Gliederungstitel vor Artikel 23
-
-…
-Art. 23
-…
-Art. 25 Sachüberschrift, Abs. 1 Einleitungssatz sowie Abs. 2
-…
-Art. 26 Sachüberschrift und Abs. 1
-…
-
-8. Artenschutzverordnung vom 19. August 1981121
-Art. 1 Abs. 1 Einleitungssatz
-…
-Art. 3 Abs. 3
-…
-Art. 5 Bst. f
-…
-Art. 7a Abs. 8
-…
-Gliederungstitel vor Art. 9
-…
-Art. 9 und 10
-…
-120
-121
-
-86
-
-SR 444.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-[AS 1981 1248 2072, 1987 1480, 1988 517 Art. 20 Ziff. 1, 1990 867, 1991 1635,
-1993 879 Anhang 3 Ziff. 11, 1998 708 Ziff. II 1822 Art. 27, 2000 312, 2001 1191 Art. 51
-Ziff. 1, 2006 4705 Ziff. II 33. AS 2007 2661 Art. 42]
-
-Zollverordnung
-
-631.01
-
-Art. 11 Abs. 1, 2 und 2ter
-…
-Art. 12
-…
-Art. 13 Sachüberschrift und Abs. 2
-…
-Art. 16 Abs. 2
-…
-Art. 17 Abs. 3
-…
-Art. 21 Abs. 1
-…
-Art. 23 Abs. 1
-…
-
-9. Verordnung vom 26. März 2003122 über die Zoll- und
-Steuerbefreiung der Truppen im Rahmen des PfP-Truppenstatuts
-Ingress
-…
-
-10. Kriegsmaterialverordnung vom 25. Februar 1998123
-Art. 1 Abs. 2
-…
-Art. 9e Abs. 3
-…
-
-122
-123
-
-SR 510.81. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 514.511. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-87
-
-631.01
-
-Zollordnung im Allgemeinen
-
-Art. 11 Abs. 2
-…
-Art. 16
-…
-
-11. Waffenverordnung vom 21. September 1998124
-Art. 21
-…
-Art. 27 Sachüberschrift und Einleitungssatz
-…
-Art. 46 Abs. 1
-…
-
-12. Getreidepflichtlagerverordnung vom 25. April 2001125
-Art. 2 Abs. 3 Bst. b
-…
-Art. 5 Abs. 4
-…
-
-13. Verordnung vom 23. August 1989126 über Zollvorrechte
-der diplomatischen Missionen in Bern und der konsularischen Posten
-in der Schweiz
-Ingress
-…
-
-124
-
-[AS 1998 2549, 2001 1009, 2002 319 2671, 2003 5143, 2005 2695 Ziff. II 4, 2007 1469
-Anhang 4 Ziff. 11. AS 2008 5525 Anhang 4 Ziff. I 1]
-125 SR 531.215.17. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-126 SR 631.144.0. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-88
-
-Zollverordnung
-
-631.01
-
-Art. 1 Abs. 2
-…
-Art. 3
-…
-Art. 4
-Aufgehoben
-Art. 5
-…
-Art. 6 Abs. 4
-…
-Art. 7
-…
-Art. 8 Sachüberschrift und Abs. 1–3
-…
-Art. 9 Abs. 3
-…
-Art. 10 Abs. 1 und 3
-…
-Art. 11 Abs. 2
-…
-Art. 14
-…
-Art. 15
-Aufgehoben
-
-89
-
-631.01
-
-Zollordnung im Allgemeinen
-
-Art. 17 Abs. 3
-…
-Art. 18
-…
-Art. 19 Sachüberschrift und Abs. 1 Einleitungssatz, Bst. a und b
-…
-Art. 24 Abs. 3 und 4
-…
-Art. 25 Abs. 4
-…
-Art. 26 Abs. 1 und 2
-…
-Art. 27 Abs. 1 und 3
-1…
-3 Aufgehoben
-
-Art. 31
-…
-Art. 33 Abs. 2
-…
-Art. 33a
-…
-Art. 34
-…
-Art. 45
-…
-
-90
-
-Zollverordnung
-
-631.01
-
-14. Verordnung vom 13. November 1985127 über Zollvorrechte
-der internationalen Organisationen, der Staaten in ihren Beziehungen
-zu diesen Organisationen und der Sondermissionen fremder Staaten
-Ingress
-…
-Art. 1 Abs. 2
-…
-Art. 3
-…
-Art. 4
-Aufgehoben
-Art. 5
-…
-Art. 7
-…
-Art. 8 Sachüberschrift und Abs. 1–3
-…
-Art. 10 Abs. 3 und 4
-…
-Art. 11 Abs. 1 und 2
-…
-Art. 14 Abs. 1 und 2
-…
-Art. 19
-…
-
-127
-
-SR 631.145.0. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-91
-
-631.01
-
-Zollordnung im Allgemeinen
-
-Art. 22 Abs. 3 und 4
-…
-Art. 23 Abs. 4
-…
-Art. 24 Abs. 6
-Aufgehoben
-Art. 26 Abs. 1
-…
-Art. 29 Abs. 1 Einleitungssatz und Bst. b-d
-…
-Art. 31 Abs. 2
-…
-Art. 33–35
-…
-Art. 43 Abs. 1 Einleitungssatz und Bst. b-d
-…
-Art. 45
-…
-
-15. Verordnung vom 4. November 1987128 über die Inkraftsetzung
-des Zolltarifgesetzes
-Art. 2
-…
-
-128
-
-92
-
-[AS 1987 2309. AS 2007 4477 Ziff. I 51]
-
-Zollverordnung
-
-631.01
-
-16. Ausfuhrbeitragsverordnung vom 22. Dezember 2004129
-Art. 10 Abs. 2
-…
-Art. 12
-…
-
-17. Verordnung vom 17. Februar 1982130 über die zollfreie Einfuhr
-von auf Handwebstühlen hergestellten Geweben
-Art. 2 Abs. 1 Einleitungssatz und Bst. a
-…
-
-18. Taraverordnung vom 4. November 1987131
-Art. 2 Sachüberschrift und Abs. 1
-…
-Art. 3 Abs. 2 Einleitungssatz
-…
-Art. 4 Sachüberschrift und Einleitungssatz
-…
-Art. 5
-…
-Anhang Fussnote 11
-…
-
-129
-130
-131
-
-SR 632.111.723. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 632.115.01. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 632.13. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-93
-
-631.01
-
-Zollordnung im Allgemeinen
-
-19. Verordnung vom 5. Dezember 1988132 über die Statistik
-des Aussenhandels
-Ingress
-…
-Art. 1 Abs. 2
-…
-Art. 3–6
-…
-Art. 8 und 9
-…
-Art. 10 Abs. 1 Einleitungssatz und Abs. 5
-…
-Art. 11 Abs. 1
-…
-Art. 12 und 13
-…
-Art. 15 Abs. 2 Bst. a, b und ebis
-…
-
-20. Verordnung vom 27. Juni 1995133 über die Zollansätze für Waren
-im Verkehr mit Staaten, mit denen Freihandelsabkommen bestehen
-(ausgenommen EG und EFTA)
-Art. 1a Abs. 2 und 3
-…
-
-132
-133
-
-94
-
-SR 632.14. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 632.319. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Zollverordnung
-
-631.01
-
-Art. 4a
-…
-
-21. Verordnung vom 28. Mai 1997134 über die Ausstellung
-von Ursprungsnachweisen
-Ingress
-…
-Art. 5 Abs. 1
-…
-
-22. Freihandelsverordnung vom 8. März 2002135
-Art. 3 Abs. 2 und 3
-…
-Art. 4 Abs. 1
-…
-Art. 5 Sachüberschrift und Abs. 4
-…
-Art. 5a
-…
-
-23. Zollpräferenzenverordnung vom 29. Januar 1997136
-Art. 5
-…
-
-134
-135
-
-SR 632.411.3. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-[2002 1158, 2004 4599 4971, 2005 569, 2006 867 Anhang Ziff. 3 2901 2995 Anhang 4
-Ziff. II 8 4659, 2007 2273 3417. AS 2008 3519 Art. 7]
-136 [AS 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 Ziff. III 2,
-2004 1427 4707, 2005 581 2291, 2006 797 867 Anhang Ziff. 4 2995 Anhang
-Ziff. II 9 5751]
-
-95
-
-631.01
-
-Zollordnung im Allgemeinen
-
-24. Verordnung vom 29. März 2000137 zum Bundesgesetz
-über die Mehrwertsteuer
-Gliederungstitel vor Art. 19a
-
-…
-Art. 19a– 19f
-…
-
-25. Tabaksteuerverordnung vom 15. Dezember 1969138
-Art. 9 Abs. 2
-…
-Art. 10 Abs. 2
-…
-Gliederungstitel vor Artikel 13
-
-…
-Art. 13 Abs. 1 Einleitungssatz
-…
-Art. 14
-…
-Art. 15 Abs. 1 Bst. a, 3 und 4
-…
-Art. 24 Abs. 2
-…
-
-137
-
-[AS 2000 1347, 2001 3294 Ziff. II 4, 2003 4353, 2004 5387, 2006 2353 4705 Ziff. II 45,
-2007 6657 Anhang Ziff. 9. AS 2009 6743 Art. 163]
-138 [AS 1969 1274, 1974 1021 Art. 4 Abs. 1, 1987 2474, 1993 331 Ziff. I 5, 1996 590,
-1997 376, 2003 2465, 2008 3159 Ziff. II. AS 2009 5577 Art. 43]
-
-96
+Die Änderungen können unter AS 2007 1469 konsultiert werden.
 
 631.01
 
 Zollverordnung
 
-26. Bundesratsbeschluss vom 4. August 1934139 über die eidgenössische
-Getränkesteuer
-Art. 4 Abs. 2
-…
-Art. 7 Abs. 2
-…
-Art. 9 Abs. 4
-…
-
-27. Vollziehungsverordnung vom 27. November 1934140
-zum Bundesratsbeschluss vom 4. August 1934 über die eidgenössische
-Getränkesteuer
-Art. 9 Abs. 1
-…
-Art. 11
-…
-Art. 18 Abs. 2
-…
-Art. 23 Abs. 2
-…
-Art. 26 Abs. 2 und 3
-…
-Art. 27 Abs. 2, 3 und 4
-2 und 3 …
-4 Aufgehoben
-
-139
-140
-
-[BS 6 277. AS 2007 2893 Ziff. I 1]
-[BS 6 283; AS 1974 1955. AS 2007 2909 Art. 23 Ziff. 1]
-
-97
-
-631.01
-
-Zollordnung im Allgemeinen
-
-Art. 29 Abs. 2
-…
-Art. 39
-…
-Art. 40 Abs. 1
-…
-Art. 62
-…
-Art. 75
-Aufgehoben
-Art. 76
-…
-Art. 77
-Aufgehoben
-Art. 79 Abs. 2
-…
-Art. 83 Abs. 3
-…
-
-28. Automobilsteuerverordnung vom 20. November 1996141
-Art. 1 Abs. 2
-…
-Art. 6 Abs. 1 und 2
-…
-141
-
-98
-
-SR 641.511. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Zollverordnung
-
-631.01
-
-29. Mineralölsteuerverordnung vom 20. November 1996142
-Art. 33 Abs. 1 Einleitungssatz
-…
-Art. 38 Abs. 1
-…
-Art. 44 Abs. 1
-…
-Art. 80 Abs. 2 Bst. b
-…
-Art. 101 Abs. 3 Bst. a
-…
-Art. 102 Abs. 1 Bst. a und 2 Bst. a
-…
-Art. 104
-…
-
-30. Alkoholverordnung vom 12. Mai 1999143
-Art. 18 Bst. d
-…
-Art. 31 Abs. 3 und 4
-3…
-4 Aufgehoben
-
-142
-143
-
-SR 641.611. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 680.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-99
-
-631.01
-
-Zollordnung im Allgemeinen
-
-31. Kernenergieverordnung vom 10. Dezember 2004144
-Art. 17
-…
-
-32. Safeguardsverordnung vom 18. August 2004145
-Art. 3 Abs. 2
-…
-Art. 19
-…
-
-33. Verkehrsregelnverordnung vom 13. November 1962146
-Art. 16 Abs. 1
-…
-Art. 45 Abs. 2
-…
-Art. 56 Abs. 3
-…
-
-34. Verordnung vom 19. Juni 1995147 über die technischen
-Anforderungen an Strassenfahrzeuge
-Art. 110 Abs. 3 Bst. a
-…
-Art. 141 Abs. 2 Bst. a
-…
-
-144
-145
-146
-147
-
-100
-
-SR 732.11. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 732.12. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 741.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 741.41. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Zollverordnung
-
-631.01
-
-35. Verkehrszulassungsverordnung vom 27. Oktober 1976148
-Art. 71 Abs. 1 Bst. d
-…
-Art. 74 Abs. 1 Bst. b Ziff. 2
-…
-Art. 76
-…
-Art. 91 Abs. 1 Bst. c
-…
-Art. 92 Abs. 2
-…
-Art. 93 Abs. 1 und 2
-…
-Art. 122
-…
-
-36. Luftfahrtverordnung vom 14. November 1973149
-Art. 11 Abs. 1 Bst b 2. Lemma
-…
-Art. 18 Abs. 1 Bst. d
-…
-
-148
-149
-
-SR 741.51. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 748.01. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-101
-
-631.01
-
-Zollordnung im Allgemeinen
-
-37. Binnenschifffahrtsverordnung vom 8. November 1978150
-Art. 93 Abs. 1 Bst. b und 2 Einleitungssatz
-…
-Art. 95 Abs. 3
-…
-Art. 96 Abs. 1 Bst. c und 4
-…
-Art. 96a Abs. 3 Bst. c
-…
-Art. 157 Abs. 2
-…
-Anhang 1
-Ziff. 3 Bst. b
-…
-Anhang 7
-Ziff. 2.3
-…
-Muster 1, Titel
-
-…
-38. Betäubungsmittelverordnung vom 29. Mai 1996151
-Art. 29
-…
-
-150
-151
-
-102
-
-SR 747.201.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 812.121.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Zollverordnung
-
-631.01
-
-Art. 30 Sachüberschrift und Abs. 1 und 2
-…
-Art. 33 und 34
-…
-Art. 36 Abs. 1
-…
-Art. 39
-…
-Art. 54 Sachüberschrift und Abs. 1
-…
-Art. 68 Abs. 7
-…
-
-39. Vorläuferverordnung vom 29. Mai 1996152
-Art. 3 Ersatz von Definitionen
-…
-Gliederungstitel vor Art. 13
-
-…
-Art. 19 und 20
-…
-Art. 21 Abs. 1
-…
-Art. 27 Abs. 8
-…
-
-152
-
-SR 812.121.3. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-103
-
-631.01
-
-Zollordnung im Allgemeinen
-
-40. Arzneimittel-Bewilligungsverordnung vom 17. Oktober 2001153
-Art. 34 Abs. 3 und 4
-…
-Art. 35 Abs. 2
-…
-Art. 46 Abs. 1
-…
-
-41. Chemikalienverordnung vom 18. Mai 2005154
-Art. 97 Abs. 1 und 3
-…
-
-42. Biozidprodukteverordnung vom 18. Mai 2005155
-Art. 56 Abs. 1
-…
-
-43. Verordnung vom 12. November 1997156 über die Lenkungsabgabe
-auf flüchtigen organischen Verbindungen
-Art. 22a
-…
-
-44. Strahlenschutzverordnung vom 22. Juni 1994157
-Art. 78
-…
-
-153
-154
-155
-156
-157
-
-104
-
-SR 812.212.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 813.11. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 813.12. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 814.018. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 814.501. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Zollverordnung
-
-631.01
-
-Art. 138 Abs. 2 und 3
-…
-Art. 139 Abs. 1 Bst. g
-…
-Anhang 1
-Begriffsbestimmungen
-…
-
-45. Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005158
-Art. 1 Abs. 3 Bst. b
-…
-Art. 17 Abs. 1
-…
-Anhang 1.4
-Ziff. 1 Abs. 4 und 5
-…
-Ziff. 3.1.3.1 Abs. 4–6
-…
-Ziff. 4.3.1 Abs. 5 und 6
-…
-Ziff. 5 Abs. 3
-…
-
-158
-
-SR 814.81. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-105
-
-631.01
-
-Zollordnung im Allgemeinen
-
-46. PIC-Verordnung vom 10. November 2004159
-Art. 9 Abs. 3
-…
-Art. 17
-…
-
-47. Lebensmittel- und Gebrauchsgegenständeverordnung
-vom 23. November 2005160
-Art. 67 Sachüberschrift und Abs. 2–4
-…
-Art. 68 Abs. 2-4
-…
-Art. 70
-…
-
-48. Verordnung vom 17. Juni 1974161 über Transport und Beisetzung
-ansteckungsgefährlicher Leichen sowie Transport von Leichen vom
-und ins Ausland
-Art. 15 Abs. 4
-…
-
-49. Agrareinfuhrverordnung vom 7. Dezember 1998162
-Ingress
-…
-
-159
-160
-161
-162
-
-106
-
-SR 814.82. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 817.02. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 818.61. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 916.01. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Zollverordnung
-
-631.01
-
-Art. 1 Abs. 4
-…
-Art. 3
-Aufgehoben
-Art. 14 Abs. 3–5
-…
-Art. 24
-…
-Art. 25 Abs. 2 Einleitungssatz
-…
-Art. 26
-…
-Art. 29
-…
-Anhang 7
-Ersatz eines Ausdrucks:
-Im ganzen Anhang werden die Ausdrücke «verzollt» und «Verzollung» ersetzt durch
-«veranlagt»und «Veranlagung».
-Die mit der Begriffsänderung zusammenhängenden grammatikalischen Änderungen
-sind vorzunehmen.
-
-50. Landwirtschaftliche Begriffsverordnung vom 7. Dezember 1998163
-Art. 1
-…
-
-163
-
-SR 910.91. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-
-107
-
-631.01
-
-Zollordnung im Allgemeinen
-
-51. Verordnung vom 7. Dezember 1998164 über die Ein- und Ausfuhr
-von Gemüse, Obst und Gartenbauerzeugnissen
-Ingress
-…
-Art. 7 und 7a
-…
-Art. 19
-…
-Art. 23
-…
-
-52. Einfuhrverordnung Getreide und Futtermittel vom 7. Dezember
-1998165
-Ingress
-…
-Art. 1 Abs. 1 Bst. a und 2
-…
-Art. 3
-Aufgehoben
-Art. 4 Abs. 1
-…
-Art. 5
-…
-
-164
-165
-
-108
-
-SR 916.121.10. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-[AS 1998 3211, 1999 1724, 2001 326 2091 Anhang Ziff. 15, 2002 4060, 2003 2167
-Anhang Ziff. 11, 2004 3531, 2005 503 Anhang Ziff. 6, 2006 867 Anhang Ziff. 6 2521
-2995 Anhang 4 Ziff. II 12, 2007 4477 Ziff. IV 64 4975. AS 2007 6225 Ziff. II 2]
-
-Zollverordnung
-
-631.01
-
-53. Weinverordnung vom 7. Dezember 1998166
-Art. 21 Abs. 1
-…
-
-54. Pflanzenschutzmittelverordnung vom 18. Mai 2005167
-Art. 61 Abs. 4
-…
-Art. 62
-…
-
-55. Pflanzenschutzverordnung vom 28. Februar 2001168
-Art. 5 Abs. 6 Bst. a
-…
-Art. 8 Abs. 3
-…
-Art. 9
-…
-Art. 10 Abs. 1
-…
-Art. 12 Abs. 2 und 3 Bst. b
-…
-Art. 14 Abs. 1
-…
-
-166
-167
-168
-
-[AS 1999 86, 2002 1097, 2003 1757 4915, 2005 2159. AS 2007 6267 Art. 49]
-SR 916.161. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 916.20. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-109
-
-631.01
-
-Zollordnung im Allgemeinen
-
-Art. 48 Abs. 4
-…
-
-56. Pferdeeinfuhrverordnung vom 7. Dezember 1998169
-Art. 3 Abs. 2 Bst. a
-…
-
-57. Milchpreisstützungsverordnung vom 7. Dezember 1998170
-Art. 15 Abs. 4
-…
-
-58. Eierverordnung vom 26. November 2003171
-Art. 2 Abs. 1
-…
-Art. 4 Sachüberschrift und Abs. 1
-…
-Art. 5
-…
-Art. 6 Abs. 3
-…
-
-59. Tierseuchenverordnung vom 27. Juni 1995172
-Art. 24 Abs. 1
-…
-169
-
-[AS 1999 107, 2001 313 2511, 2006 2535, 2007 1469 Anhang 4 Ziff. 56. AS 2007 6225
-Ziff. II 1]
-170 [AS 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893.
-AS 2008 3839 Art. 15 Ziff. 1]
-171 SR 916.371. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-172 SR 916.401. Die Änderung ist gegenstandslos. Art. 24 ist aufgehoben.
-
-110
-
-Zollverordnung
-
-631.01
-
-60. Verordnung vom 20. April 1988173 über die Ein-, Durch- und
-Ausfuhr von Tieren und Tierprodukten
-Art. 6 Sachüberschrift und Abs. 1-3
-…
-Art. 9 Abs. 1
-…
-Art. 15
-…
-Art. 16 Abs. 1
-…
-Art. 17 Abs. 3 und 4
-…
-Art. 18
-…
-Art. 19 Abs. 3
-…
-Art. 20 Abs. 2
-…
-Art. 21 Abs. 2 und 3
-…
-Art. 22 Abs. 2 und 3
-…
-
-173
-
-[AS 1988 800, 1990 1357, 1993 920 Art. 29 Ziff. 5 3384 Anhang 4 Ziff. 6, 1995 2050
-Ziff. III 3716 Art. 314 Ziff. 2, 1997 1121 Ziff. III 2, 1998 1575 Anhang Ziff. 3, 1999 303
-Ziff. I 19, 2001 1337 Anhang Ziff. 5 3294 Ziff. II 16, 2002 1411 4065 Ziff. III 2,
-2003 1598, 2004 3113, 2005 5493 Anhang Ziff. II 4, 2006 3951 Ziff. III 4705
-Ziff. II 104, 2007 1847 Art. 53 Abs. 3. AS 2007 1847 Art. 50]
-
-111
-
-631.01
-Art. 23 Abs. 2
-…
-Art. 24
-…
-Art. 27 Abs. 3 und 4
-…
-Art. 29 Abs. 1
-…
-Art. 35
-…
-Art. 37 Abs. 1 Bst. d–f
-…
-Art. 41
-…
-Art. 48a Abs. 1
-…
-Art. 60 Abs. 1
-…
-Art. 61 Abs. 1bis
-…
-Art. 63 Sachüberschrift und Abs. 1, 3, 4 und 6
-…
-Art. 67 Abs. 1
-…
-
-112
-
-Zollordnung im Allgemeinen
-
-631.01
-
-Zollverordnung
-
-Art. 84 Abs. 1
-…
-Titel des Anhangs:
-
-…
-61. Verordnung vom 30. Oktober 1985174 über Gebühren
-des Bundesamtes für Veterinärwesen
-Art. 9 Abs. 2
-…
-Art. 10 Abs. 2
-…
-Art. 13 Abs. 2
-…
-
-62. Edelmetallkontrollverordnung vom 8. Mai 1934175
-Art. 82 Abs. 4
-…
-Art. 128 Bst. e
-…
-Art. 136
-…
-Art. 140 Abs. 2
-…
-Art. 141 Abs. 1
-…
-174
-175
-
-SR 916.472. Die Änderung ist gegenstandslos. Art. 9, 10 und 13 sind aufgehoben.
-SR 941.311. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-113
-
-631.01
-
-Zollordnung im Allgemeinen
-
-Art. 155 Abs. 4
-…
-Art. 180 Randtitel und Abs. 3
-…
-
-63. Güterkontrollverordnung vom 25. Juni 1997176
-Art. 1 Abs. 4
-…
-Art. 10 Abs. 1bis
-…
-Art. 15
-…
-Art. 19–21
-…
-Art. 23 Abs. 2
-…
-Art. 25 Abs. 5
-…
-
-64. Chemikalienkontrollverordnung vom 3. September 1997177
-Art. 16
-…
-Art. 17 Abs. 5
-…
-176
-177
-
-114
-
-SR 946.202.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-[AS 1997 2090, 2000 187 Art. 21 Ziff. 12, 2001 316. AS 2007 5057 Art. 44 Ziff. 1]
-
-Zollverordnung
-
-631.01
-
-65. Verordnung vom 22. Dezember 1993178 über die Güterausfuhr und
-die Güterdurchfuhr
-Art. 2c Abs. 2 und 3
-…
-Art. 3 Abs. 3
-…
-Art. 6
-…
-
-66. Diamantenverordnung vom 29. November 2002179
-Art. 1
-…
-Art. 6–9
-…
-
-67. Verordnung vom 19. Januar 2005180 über Massnahmen gegenüber
-Liberia
-Art. 4
-…
-
-178
-
-[AS 1994 426 2806, 1995 5651, 1997 1704 Art. 29, 2000 187 Art. 21 Ziff. 19.
-AS 2007 4477 Ziff. I 107]
-179 SR 946.231.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-180 SR 946.231.16. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-
-115
-
-631.01
-
-Zollordnung im Allgemeinen
-
-Anhang 5181
+Anhang 5117
 (Art. 112h Abs. 2)
 
 Entsprechung von Bestimmungen des schweizerischen und
@@ -7190,37 +6044,35 @@ schweizerisches Recht
 
 liechtensteinisches Recht
 
-Art. 662–670 Obligationenrecht182
+Art. 662–670 Obligationenrecht118
 
 Art. 1048–1121 Personen- und
-Gesellschaftsrecht183
+Gesellschaftsrecht119
 Art. 1045–1062a Personen- und
 Gesellschaftsrecht
 Art. 5–15 Verordnung zum Personen- und
-Gesellschaftsrecht185
-Art. 6–9 Konkursordnung187
-Art. 1–3 Nachlassvertragsgesetz188
-Art. 2a Kundmachungsgesetz189 i. V. m.
+Gesellschaftsrecht121
+Art. 6–9 Konkursordnung123
+Art. 1–3 Nachlassvertragsgesetz124
+Art. 2a Kundmachungsgesetz125 i. V. m.
 Art. 96–98 ZV
 
 Art. 957–963 Obligationenrecht
 Geschäftsbücherverordnung
-vom 24. April 2002184
-Art. 166 und 190–193 SchKG186
+vom 24. April 2002120
+Art. 166 und 190–193 SchKG122
 Art. 293 SchKG
 Art. 96–98 ZV
 
-181
-182
-183
-184
-185
-186
-187
-188
-189
-
-116
+117
+118
+119
+120
+121
+122
+123
+124
+125
 
 Eingefügt durch Ziff. II der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6233).
@@ -7232,3 +6084,11 @@ SR 281.1
 LR 282.0
 LR 284.0
 LR 170.550
+
+85
+
+631.01
+
+86
+
+Zollordnung im Allgemeinen
