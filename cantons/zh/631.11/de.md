@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/124544/de"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/124549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22362"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Erklärungen des Steuerpflichtigen oder eines Dritten festgehalten
 werden.
 2 Eingaben und Kopien der ausgehenden Mitteilungen an den
 Steuerpflichtigen werden geordnet aufbewahrt.
-1. 1. 11 - 71
+1. 7. 11 - 73
 
 1
 
@@ -127,28 +127,21 @@ am letzten Tag der Frist an die Behörde gelangt oder der Post übergeben sein.
 4 Trägt eine der Post übergebene Eingabe den Poststempel des auf
 den Ablauf der Frist folgenden Tages, ist die Frist verwirkt, sofern der
 Einsender nicht nachweist, dass er die Eingabe vor 24 Uhr des vorhergehenden Tages der Post übergeben hat.
-§ 13. In der Zeit vom 10. Juli bis und mit 20. August sowie vom 2. Stillstand
-20. Dezember bis und mit 8. Januar stehen die im Steuergesetz genann- der Rechtsten Rechtsmittelfristen mit Ausnahme der Revisionsfrist gemäss § 156 mittelfristen
-StG2 still.
+§ 13.12
+§ 14. Eingaben an eine unzuständige Amtsstelle werden von Am- 3. Eingaben an
+tes wegen an die zuständige Behörde überwiesen. Für die Einhaltung eine unrichtige
+der Fristen ist der Zeitpunkt der Einreichung bei der unzuständigen Amtsstelle
+Behörde massgebend.
 
-1. 1. 11 - 71
+1. 7. 11 - 73
 
 3
 
 631.11
-
-Verordnung zum Steuergesetz
-
-3. Eingaben an
-eine unrichtige
-Amtsstelle
-
-§ 14. Eingaben an eine unzuständige Amtsstelle werden von Amtes wegen an die zuständige Behörde überwiesen. Für die Einhaltung
-der Fristen ist der Zeitpunkt der Einreichung bei der unzuständigen
-Behörde massgebend.
-
 4. Wiederherstellung
 einer Frist
+
+Verordnung zum Steuergesetz
 
 § 15. 1 Hat ein Steuerpflichtiger eine Frist für die Geltendmachung
 eines Rechtes versäumt, ist Wiederherstellung zu gewähren, wenn er
@@ -188,21 +181,27 @@ die Kosten des Einspracheverfahrens dem Steuerpflichtigen auferlegt,
 wenn sich die Einsprache gegen eine Einschätzung oder Schätzung
 nach pflichtgemässem Ermessen richtet, die wegen schuldhafter Verletzung von Verfahrenspflichten vorgenommen werden musste.
 
+4. Rekursverfahren
+betreffend
+Schlussrechnung, Zahlungserleichterung
+und Steuererlass
+
+§ 19. In den Rekursverfahren gemäss §§ 178 Abs. 1 und 185 Abs. 1
+StG2 können dem unterliegenden Rekurrenten die Kosten auferlegt
+werden.
+
+5. Schriftliche
+Auskünfte
+
+§ 20. Übersteigen schriftliche Auskünfte an Steuerpflichtige das
+übliche Mass, können hiefür Kosten auferlegt werden.
+
 4
 
 Verordnung zum Steuergesetz
 
 631.11
 
-§ 19. In den Rekursverfahren gemäss §§ 178 Abs. 1 und 185 Abs. 1 4. RekursStG2 können dem unterliegenden Rekurrenten die Kosten auferlegt verfahren
-betreffend
-werden.
-Schlussrechnung, Zahlungserleichterung
-und Steuererlass
-
-§ 20. Übersteigen schriftliche Auskünfte an Steuerpflichtige das 5. Schriftliche
-Auskünfte
-übliche Mass, können hiefür Kosten auferlegt werden.
 § 21. 1 Können Kosten auferlegt werden, umfassen diese, vorbe- 6. Umfang der
 Kosten
 hältlich von Abs. 3, eine Staatsgebühr sowie die Barauslagen.
@@ -261,23 +260,21 @@ hen, kann ein angemessener Vorschuss verlangt werden.
 werden, soweit sie diese nicht durch offensichtlich unbegründete Be- wegen
 Bedürftigkeit
 gehren verursacht haben.
+§ 26. 1 Die Gebühr für das Ausstellen von Steuerausweisen beträgt 10. Kosten in
+Verfahren vor
+pro Ausweis und Steuerperiode zwischen Fr. 30 und Fr. 300.
+kommunalen
+2 Im Übrigen gelten die vorstehenden Bestimmungen, einschliessSteuerbehörden
+lich derjenigen über die Höhe der Gebühren, sinngemäss auch in Verfahren vor kommunalen Steuerbehörden.
+3 Die Gebühren fallen in die Kasse der politischen Gemeinde.
 
-1. 1. 11 - 71
+1. 7. 11 - 73
 
 5
 
 631.11
-10. Kosten in
-Verfahren vor
-kommunalen
-Steuerbehörden
 
 Verordnung zum Steuergesetz
-
-§ 26. 1 Die Gebühr für das Ausstellen von Steuerausweisen beträgt
-pro Ausweis und Steuerperiode zwischen Fr. 30 und Fr. 300.
-2 Im Übrigen gelten die vorstehenden Bestimmungen, einschliesslich derjenigen über die Höhe der Gebühren, sinngemäss auch in Verfahren vor kommunalen Steuerbehörden.
-3 Die Gebühren fallen in die Kasse der politischen Gemeinde.
 
 F. Meldepflichten
 1. Weisungen
@@ -303,24 +300,27 @@ alle Fälle, in denen die Gemeinde als Einschätzungsgemeinde in Betracht kommt,
 2 In das Register werden eingetragen:
 a. natürliche Personen, die zu Beginn der Steuerperiode in der Gemeinde steuerpflichtig sind. Später in die Steuerpflicht eintretende
 natürliche Personen werden nachgetragen,
-b. juristische Personen, die zu Beginn der Steuerperiode in der Gemeinde steuerpflichtig sind und deren Steuerperiode im Kalenderjahr endet. Nach dem 1. Januar in die Steuerpflicht eintretende
-juristische Personen werden nachgetragen; sie werden später jedoch in das Register des nachfolgenden Kalenderjahres übertragen, wenn das Geschäftsjahr erst im folgenden Kalenderjahr endet.
+b. juristische Personen, die zu Beginn der Steuerperiode in der Gemeinde steuerpflichtig sind und deren Steuerperiode im Kalenderjahr endet. Nach dem 1. Januar in die Steuerpflicht eintretende juristische Personen werden nachgetragen; sie werden später jedoch in
+das Register des nachfolgenden Kalenderjahres übertragen, wenn
+das Geschäftsjahr erst im folgenden Kalenderjahr endet.
 
 2. Taxationsregister
 
 § 30. Das kantonale Steueramt legt das Taxationsregister an.
+
+3. Informationsaustausch
+
+§ 31. Die Gemeindesteuerämter haben dem kantonalen Steueramt die von diesem zu bestimmenden Informationen über die persönlichen und wirtschaftlichen Verhältnisse der Steuerpflichtigen zu liefern
+sowie alle Tatsachen, die eine Änderung der Steuerpflicht verursachen,
+wie Wegzug aus der Gemeinde, Tod des Steuerpflichtigen, Auflösung
+und Liquidation einer juristischen Person, Aufgabe der steuerbaren
+Werte, sofort nach amtlicher Feststellung zu melden.
 
 6
 
 Verordnung zum Steuergesetz
 
 631.11
-
-§ 31. Die Gemeindesteuerämter haben dem kantonalen Steuer- 3. Informationsamt die von diesem zu bestimmenden Informationen über die per- austausch
-sönlichen und wirtschaftlichen Verhältnisse der Steuerpflichtigen zu
-liefern sowie alle Tatsachen, die eine Änderung der Steuerpflicht verursachen, wie Wegzug aus der Gemeinde, Tod des Steuerpflichtigen,
-Auflösung und Liquidation einer juristischen Person, Aufgabe der
-steuerbaren Werte, sofort nach amtlicher Feststellung zu melden.
 
 B. Das Steuererklärungsverfahren
 § 32. 1 Das Steuererklärungsverfahren wird durch eine vom kan- 1. Aufforderung
@@ -347,25 +347,22 @@ der Heirat für die auf diese folgende Steuerperiode wird den Ehegatten erstmals
 § 36. Zur Vornahme der getrennten Einschätzungen für die Steuer- d. Scheidung
 periode, in der eine Scheidung oder eine Trennung erfolgte, werden oder Trennung
 den Ehegatten im folgenden Kalenderjahr getrennte Steuererklärungen zugestellt.
-
-1. 1. 11 - 71
-
-7
-
-631.11
-
-Verordnung zum Steuergesetz
-
-e. Tod eines
-Ehegatten
-
-§ 37. 1 Bei Tod eines Ehegatten wird dem überlebenden Ehegatten für sich und zuhanden der Erben ein Steuererklärungsformular
+§ 37. 1 Bei Tod eines Ehegatten wird dem überlebenden Ehe- e. Tod eines
+gatten für sich und zuhanden der Erben ein Steuererklärungsformular Ehegatten
 für die laufende Steuerperiode zugestellt, wie wenn beide Ehegatten
 im Zeitpunkt des Todes des verstorbenen Ehegatten aus der Steuerpflicht ausgeschieden wären.
 2 Dem überlebenden Ehegatten wird zudem bis Ende Januar des
 folgenden Kalenderjahres ein Steuererklärungsformular zugestellt,
 wie wenn er im Zeitpunkt des Todes des verstorbenen Ehegattens neu
 in die Steuerpflicht eingetreten wäre.
+
+1. 7. 11 - 73
+
+7
+
+631.11
+
+Verordnung zum Steuergesetz
 
 3. Fehlende
 Zustellung
@@ -388,9 +385,8 @@ Vollständigkeit
 6. Mahnverfahren
 
 § 41. 1 Steuerpflichtige, welche die Steuererklärung nicht rechtzeitig eingereicht oder die vom Gemeindesteueramt zur Behebung
-formeller Mängel angesetzte Frist missachtet haben, werden vom Gemeindesteueramt unter Hinweis auf die Folgen der Unterlassung
-gemahnt, die Verfahrenspflichten innerhalb einer letzten Frist von
-zehn Tagen vollständig und richtig zu erfüllen.
+formeller Mängel angesetzte Frist missachtet haben, werden vom Gemeindesteueramt unter Hinweis auf die Folgen der Unterlassung gemahnt, die Verfahrenspflichten innerhalb einer letzten Frist von zehn
+Tagen vollständig und richtig zu erfüllen.
 2 Die Mahnfrist ist nicht erstreckbar.
 
 7. Weiterleitung
@@ -404,22 +400,27 @@ Steueramt zu melden.
 einen summarischen Einschätzungsantrag ein.
 4 Vorbehalten bleibt § 43 Abs. 1.
 
+8. Einschätzungen durch das
+Gemeindesteueramt
+
+§ 43. 1 Die Finanzdirektion erlässt Weisungen, in welchen Fällen
+das Gemeindesteueramt in Vertretung des kantonalen Steueramtes
+zur Einschätzung berechtigt und verpflichtet ist. Sie bestimmt zudem,
+innert welcher Frist diese Einschätzungen vorzunehmen sind. Vorbehalten bleibt § 45.
+2 Das kantonale Steueramt kann zur Mitwirkung des Gemeindesteueramtes weitere Weisungen erlassen. Es bestimmt auch in den Fällen, in denen die Einschätzung dem kantonalen Steueramt obliegt, den
+Termin für die Ablieferung der Steuererklärungen und Einschätzungsanträge.
+
 8
 
 Verordnung zum Steuergesetz
 
 631.11
 
-§ 43. 1 Die Finanzdirektion erlässt Weisungen, in welchen Fällen 8. Einschätzundas Gemeindesteueramt in Vertretung des kantonalen Steueramtes gen durch das
-zur Einschätzung berechtigt und verpflichtet ist. Sie bestimmt zudem, Gemeindesteueramt
-innert welcher Frist diese Einschätzungen vorzunehmen sind. Vorbehalten bleibt § 45.
-2 Das kantonale Steueramt kann zur Mitwirkung des Gemeindesteueramtes weitere Weisungen erlassen. Es bestimmt auch in den Fällen, in denen die Einschätzung dem kantonalen Steueramt obliegt, den
-Termin für die Ablieferung der Steuererklärungen und Einschätzungsanträge.
-
 C. Einschätzungsverfahren
-§ 44. Bei Abweichungen von der Steuererklärung erstellt das 1. Einschätkantonale oder kommunale Steueramt eine spezifizierte Aufstellung zungsvorschlag
-über steuerbares Einkommen und Vermögen oder Gewinn und Kapi- und -entscheid
-tal. Es unterbreitet sie dem Steuerpflichtigen als Einschätzungsvorschlag oder eröffnet sie als Einschätzungsentscheid.
+§ 44. Bei Abweichungen von der Steuererklärung erstellt das kan- 1. Einschättonale oder kommunale Steueramt eine spezifizierte Aufstellung über zungsvorschlag
+steuerbares Einkommen und Vermögen oder Gewinn und Kapital. Es und -entscheid
+unterbreitet sie dem Steuerpflichtigen als Einschätzungsvorschlag
+oder eröffnet sie als Einschätzungsentscheid.
 § 45. Die Erledigung der Einsprachen obliegt in allen Fällen dem 2. Erledigung
 der Einsprachen
 kantonalen Steueramt.
@@ -439,7 +440,16 @@ nungen fest.
 2 Will ein Gemeindesteueramt eigene Formulare verwenden, bedarf
 es hiefür der Genehmigung des kantonalen Steueramtes.
 
-1. 1. 11 - 71
+B. Periodische Steuern
+§ 49. 1 Als Verfalltag im Sinn von § 174 Abs. 1 lit. b StG2 gilt für 1. Verfalltag
+die Staatssteuer:
+a. wenn die Steuerpflicht schon vor dem 1. Januar bestanden hat, der
+30. September in der Steuerperiode, bei vom Kalenderjahr abweichenden Steuerperioden der 30. September im Kalenderjahr, in
+dem die Steuerperiode endet,
+b. bei Beginn der Steuerpflicht nach dem 31. Dezember des Vorjahres
+der 30. September gemäss lit. a, sofern bis zum 30. Juni eine provisorische Rechnung zugestellt wird; in den übrigen Fällen verschiebt
+sich der Verfalltag auf den 1. Januar des folgenden Kalenderjahres,
+1. 7. 11 - 73
 
 9
 
@@ -447,22 +457,10 @@ es hiefür der Genehmigung des kantonalen Steueramtes.
 
 Verordnung zum Steuergesetz
 
-B. Periodische Steuern
-1. Verfalltag
-
-§ 49. 1 Als Verfalltag im Sinn von § 174 Abs. 1 lit. b StG2 gilt für
-die Staatssteuer:
-a. wenn die Steuerpflicht schon vor dem 1. Januar bestanden hat, der
-30. September in der Steuerperiode, bei vom Kalenderjahr abweichenden Steuerperioden der 30. September im Kalenderjahr, in
-dem die Steuerperiode endet,
-b. bei Beginn der Steuerpflicht nach dem 31. Dezember des Vorjahres
-der 30. September gemäss lit. a, sofern bis zum 30. Juni eine provisorische Rechnung zugestellt wird; in den übrigen Fällen verschiebt sich der Verfalltag auf den 1. Januar des folgenden Kalenderjahres,
-c. bei Beendigung der Steuerpflicht vor dem 31. Dezember der
-30. September gemäss lit. a.
+c. bei Beendigung der Steuerpflicht vor dem 31. Dezember der 30. September gemäss lit. a.
 2 Bei Tod eines Ehegatten wird der Verfalltag so bestimmt, wie
 wenn die Steuerpflicht beider Ehegatten am Todestag enden und der
 überlebende Ehegatte am folgenden Tag neu in die Steuerpflicht eintreten würde.
-
 2. Bezug der
 provisorischen
 Rechnung
@@ -487,18 +485,21 @@ Abs. 1 StG2 Zinsen nachbezogen werden.
 
 § 52. Nachsteuern sind ab dem Verfalltag der jeweiligen Steuerperiode zu verzinsen.
 
+C. Nicht periodische Steuern
+1. Fälligkeit und
+Zahlungsfrist
+
+§ 53. 1 Vorbehältlich der besonderen Bestimmungen für die Grundsteuern werden nicht periodische Steuern (Kapitalleistungen aus
+Vorsorge, ergänzende Vermögenssteuer, gesonderte Besteuerung von
+Kapital- und Aufwertungsgewinnen, Auflösung von Arbeitsbeschaffungsreserven) mit der Zustellung der definitiven, auf der Einschätzung beruhenden Steuerrechnung fällig.
+2 Die Zahlungsfrist beträgt 30 Tage nach Eintritt der Fälligkeit. Allfällige Rechtsmittelverfahren hemmen die Zahlungsfrist nicht.
+
 10
 
 Verordnung zum Steuergesetz
 
 631.11
 
-C. Nicht periodische Steuern
-§ 53. 1 Vorbehältlich der besonderen Bestimmungen für die Grund- 1. Fälligkeit und
-steuern werden nicht periodische Steuern (Kapitalleistungen aus Zahlungsfrist
-Vorsorge, ergänzende Vermögenssteuer, gesonderte Besteuerung von
-Kapital- und Aufwertungsgewinnen, Auflösung von Arbeitsbeschaffungsreserven) mit der Zustellung der definitiven, auf der Einschätzung beruhenden Steuerrechnung fällig.
-2 Die Zahlungsfrist beträgt 30 Tage nach Eintritt der Fälligkeit. Allfällige Rechtsmittelverfahren hemmen die Zahlungsfrist nicht.
 § 54. 1 Für verspätete Zahlungen werden Verzugszinsen erhoben. 2. Zinsen
 2 Auf Zahlungen vor Eintritt der Fälligkeit sowie auf Steuerrückerstattungen werden Vergütungszinsen berechnet.
 
@@ -527,19 +528,18 @@ Art. 2 und 3 des Bundesgesetzes vom 17. Juni 2005 gegen die Schwarzarbeit6 bezog
 werden gemäss §§ 36 und 37 der Verordnung über die Quellensteuer für
 ausländische Arbeitnehmer (Quellensteuerverordnung I) vom 2. Februar 19943 auf Kanton und Gemeinden aufgeteilt.
 
-1. 1. 11 - 71
+Fünfter Abschnitt: Das Inventar
+§ 58. Das Zivilstandsamt meldet den Todesfall dem Gemeinde- 1. Todesfallsteueramt. Dieses leitet die Todesfallmeldung an das kantonale Steuer- meldung
+amt sowie in den Fällen, in denen eine andere Gemeinde als Einschätzungsgemeinde in Betracht kommt, an das Steueramt dieser
+Gemeinde weiter.
+
+1. 7. 11 - 73
 
 11
 
 631.11
 
 Verordnung zum Steuergesetz
-
-Fünfter Abschnitt: Das Inventar
-1. Todesfallmeldung
-
-§ 58. Das Zivilstandsamt meldet den Todesfall dem Gemeindesteueramt. Dieses leitet die Todesfallmeldung an das kantonale Steueramt sowie in den Fällen, in denen eine andere Gemeinde als Einschätzungsgemeinde in Betracht kommt, an das Steueramt dieser
-Gemeinde weiter.
 
 2. Bewilligungspflicht für
 Verfügungen
@@ -590,14 +590,15 @@ Teil
 § 65. Von erwerbsunfähigen Personen ohne Einkommen und
 Vermögen wird keine Personalsteuer erhoben.
 
+3. Kirchensteuern
+
+§ 66. Die Kirchensteuern werden in der Steuerrechnung gesondert ausgewiesen.
+
 12
 
 Verordnung zum Steuergesetz
 
 631.11
-
-§ 66. Die Kirchensteuern werden in der Steuerrechnung geson- 3. Kirchensteuern
-dert ausgewiesen.
 
 Zweiter Abschnitt: Grundsteuern
 § 67. 1 Die Notariate und Grundbuchämter melden den Gemeinde- 1. Melde- und
@@ -632,19 +633,17 @@ darauf aufmerksam, dass er mit amtlichem Formular beim Gemeindesteueramt Auskunf
 bezahlten Grundsteuern verlangen kann.
 3 Die Tatsache, dass die Hinweise erfolgt sind, muss in der Urkunde
 festgehalten werden.
-
-1. 1. 11 - 71
+4 Die Notariate und Grundbuchämter übergeben dem Erwerber auf
+dessen Verlangen das amtliche Formular für Auskünfte. Die Gemeindesteuerämter sind dem Erwerber zur Auskunft verpflichtet.
+5 Der Erwerber ist berechtigt, vom Veräusserer für den mutmasslichen Betrag der Grundstückgewinnsteuer Sicherstellung zu verlangen; die Notare sind verpflichtet, eine Sicherstellung auf Verlangen
+entgegenzunehmen.
+1. 7. 11 - 73
 
 13
 
 631.11
 
 Verordnung zum Steuergesetz
-
-4 Die Notariate und Grundbuchämter übergeben dem Erwerber auf
-dessen Verlangen das amtliche Formular für Auskünfte. Die Gemeindesteuerämter sind dem Erwerber zur Auskunft verpflichtet.
-5 Der Erwerber ist berechtigt, vom Veräusserer für den mutmasslichen Betrag der Grundstückgewinnsteuer Sicherstellung zu verlangen; die Notare sind verpflichtet, eine Sicherstellung auf Verlangen
-entgegenzunehmen.
 
 4. Steuererklärungsformular
 für die Grundstückgewinnsteuer
@@ -680,25 +679,27 @@ werden durch das Gemeindesteueramt bezogen und kommen der
 betreffenden Gemeinde zu.
 2 Alle übrigen Bussen wegen Verletzung von Verfahrenspflichten
 und Steuerhinterziehung werden durch das kantonale Steueramt bezogen und fallen in die Staatskasse.
-
-14
-
-Verordnung zum Steuergesetz
-
-631.11
-
 3 Die Bussen sind innert 30 Tagen nach Zustellung des Strafbescheids
 zu entrichten. Das Ergreifen eines ordentlichen Rechtsmittels hemmt
 die Zahlungsfrist.9
 4 Für verspätete Zahlungen werden Verzugszinsen erhoben. Auf
 vorzeitige Zahlungen sowie auf Rückerstattungen werden Vergütungszinsen berechnet.
 
-§ 76. 1 Besteht nach den Feststellungen einer Steuerbehörde der 2. Strafanzeige
-begründete Verdacht, dass ein Steuervergehen begangen worden ist, wegen Steuervergehen
+2. Strafanzeige
+wegen Steuervergehen
+
+§ 76. 1 Besteht nach den Feststellungen einer Steuerbehörde der
+begründete Verdacht, dass ein Steuervergehen begangen worden ist,
 sind die Akten der Strafuntersuchungsbehörde zu überweisen.
 2 Bezieht sich die strafbare Handlung gleichzeitig auf Staats- und
 Gemeindesteuern, erstattet das kantonale Steueramt die Strafanzeige
 und vertritt die Geschädigten im Strafverfahren.
+14
+
+Verordnung zum Steuergesetz
+
+631.11
+
 3 Bezieht sich die strafbare Handlung nur auf Gemeindesteuern,
 erstattet das Gemeindesteueramt die Strafanzeige und vertritt die
 Geschädigten im Strafverfahren.
@@ -715,18 +716,9 @@ pung bei juristiist; sie erfolgt in der Regel ohne Verzinsung in der Schlussrech
 Zweiter Abschnitt: Übergangsbestimmungen
 § 79. Die im Zeitpunkt des Inkrafttretens des neuen Rechts hän- 1. Übergangsgigen Verfahren werden verfahrensrechtlich nach den Bestimmungen recht
 des neuen Rechts fortgeführt, jedoch materiell nach den Bestimmungen des bisherigen Rechts erledigt. Im Übrigen gelten die Übergangsbestimmungen des Steuergesetzes sinngemäss.
-
-1. 1. 11 - 71
-
-15
-
-631.11
-2. Inkrafttreten
-
-Verordnung zum Steuergesetz
-
-§ 80. Die Verordnung tritt am 1. Januar 1999 in Kraft. Auf den
-gleichen Zeitpunkt wird die Vollziehungsverordnung zum Steuergesetz vom 26. November 1951 aufgehoben.
+§ 80. Die Verordnung tritt am 1. Januar 1999 in Kraft. Auf den 2. Inkrafttreten
+gleichen Zeitpunkt wird die Vollziehungsverordnung zum Steuergesetz
+vom 26. November 1951 aufgehoben.
 
 1
 
@@ -738,7 +730,19 @@ LS 631.1.
 6 SR 822.41.
 7 Fassung gemäss RRB vom 1. November 2000 (OS 56, 339). In Kraft seit
 1. Januar 2001.
-8 Eingefügt durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In
+2
+
+1. 7. 11 - 73
+
+15
+
+631.11
+
+8
+
+Verordnung zum Steuergesetz
+
+Eingefügt durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In
 Kraft seit 1. August 2010.
 9 Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft
 seit 1. August 2010.
@@ -746,6 +750,7 @@ seit 1. August 2010.
 Kraft seit 1. August 2010.
 11 Fassung gemäss RRB vom 3. November 2010 (OS 65, 805; ABl 2010, 2429). In
 Kraft seit 1. Januar 2011.
-2
+12 Aufgehoben durch RRB vom 2. Februar 2011 (OS 66, 329; ABl 2011, 392). In
+Kraft seit 1. Juni 2011.
 
 16
