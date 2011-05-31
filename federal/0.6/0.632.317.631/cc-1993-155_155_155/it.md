@@ -4,8 +4,8 @@ sr: "0.632.317.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/155_155_155"
 title: "Accordo del 10 dicembre 1991 tra i Paesi dell'AELS e la Turchia (con Prot. d'intesa, Prot. e All.)"
 lang: "it"
-version: "2010-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/155_155_155/20101130/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-155_155_155-20101130-it-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/155_155_155/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-155_155_155-20110601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 30 aprile 19762
 Ratificato dalla Svizzera con strumento depositato il 2 aprile 1992
 Entrato in vigore per la Svizzera con effetto dal 1° aprile 1992
 
-(Stato 30 novembre 2010)
+(Stato 1° giugno 2011)
 
 Preambolo
 La Repubblica d’Australia, la Repubblica di Finlandia, la Repubblica d’Islanda,
@@ -884,21 +884,22 @@ Turkey (deleted)
 Annex IX Referred to in Article 10 – Procedure for the notification of draft technical regulations (deleted)
 Annex X
 Referred to in Paragraph 2 of Article 18 – Criteria for assessments in the application of Article 18 (State Aid)
-Annex XI Referred to in Paragraph 4 of Article 18 – Transparency of State Aid measures
+
 17
 
 18
 
 Questi doc. e le loro mod. (in parte pubblicati nella RU 1993 155, 2004 5169) (con
 l’eccezione del Prot. d’intesa) non sono pubblicati né nella RU né nella RS (vedi
-RU 2010 5433). Sono disponibili solo in inglese e possono essere consultati sul sito
-Internet dell’AELS, all’indirizzo seguente:
-http://www.efta.int/legal-texts/free-trade-relations/turkey/
+RU 2010 5433, 2011 2233 2235). Sono disponibili solo in inglese e possono essere
+consultati sul sito Internet dell’AELS, all’indirizzo seguente:
+http://www.efta.int/free-trade/free-trade-agreements/turkey/
 
 Acc. tra gli Stati dell’AELS e la Turchia
 
 0.632.317.631
 
+Annex XI Referred to in Paragraph 4 of Article 18 – Transparency of State Aid measures
 Annex XII Referred to in Article 15 – Protection of _intellectual property
 Protocol C Concerning the treatment that may be applied by Liechtenstein and Switzerland to
 imports of certain products subject to the scheme for building up compulsory
@@ -938,7 +939,6 @@ No 3-96
 No 2-96
 No 1-96
 No 2-93
-No 1-93
 
 Joint Committee Decisions
 Introduction of a new Protocol E
@@ -976,18 +976,19 @@ Deletion of Annex VII
 Amendment to Annex VI (deleted by Decision No 9-98)
 Amendments to and corrections of technical errors in Annexes and Protocols to
 the Agreement
-State Aid – Rules for the implementation of Article 18 Paragraph 4
 
 19
 
 0.632.317.631
 
+No 1-93
 No 4-92
 No 2-92
 No 1-92
 
 Ordinamento tariffale AELS
 
+State Aid – Rules for the implementation of Article 18 Paragraph 4
 Amendments to Annex II on fish and other marine products
 Establishment of a Sub-Committee on customs and origin matters
 Rules of Procedure of the Joint Committee
