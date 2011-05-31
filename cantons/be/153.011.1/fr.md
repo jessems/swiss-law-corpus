@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/125871/fr"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/125874/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -2920,10 +2920,9 @@ conciliation.
 2008] ou par une personne désignée par elle. Le représentant ou la représentante peut s'y faire
 
 accompagner pour se faire conseiller.
-6 L'autorité d'engagement [Teneur du 15. 10. 2008] concernée informe l'Office du personnel dès qu'elle a
+6 L'autorité d'engagement concernée informe l'Office du personnel dès qu'elle a connaissance du dépôt
 
-connaissance du dépôt d'une requête d'ouverture de procédure de conciliation auprès de la Commission
-cantonale de conciliation contre les discriminations dans les rapports de travail.
+d'une requête de conciliation auprès de l'autorité cantonale de conciliation. [Teneur du 23. 3. 2011]
 7 La signature d'un arrangement (art. 16, al. 2 LiLEg) requiert l'accord de l'Office du personnel ou, lorsqu'il
 
 est conclu par une Direction ou par la Chancellerie d'Etat, l'accord de la Direction des finances, à
@@ -2957,8 +2956,8 @@ du traitement annuel. [Teneur du 2. 11. 2005]
 
 Art. 215
 Maternité
-
 Les agentes ayant donné naissance à un enfant le 13 mai 2005 ou plus tard ont droit à un congé de
+
 maternité de 16 semaines quel que soit leur nombre d’années de service.
 Art. 216
 Allocation d'entretien
@@ -3066,8 +3065,8 @@ CT Intitulé du poste
 29 Recteur/trice de la Haute école spécialisée bernoise (HESB)
 29 Recteur/trice de la Haute Ecole Pédagogique (HEP)
 29 Directeur administratif/directrice administrative de l'Université
-
 29 Vice-directeur de clinique I
+
 29 Chef(fe) de l'Office de l'économie bernoise
 29 Chef(fe) de l'Office de la privation de liberté et des mesures d'encadrement
 29 Chef(fe) de l'Office des immeubles et des constructions
@@ -3193,8 +3192,8 @@ CT Intitulé du poste
 23 Architecte I/Ingénieur(e) I
 23 Responsable de secteur d'établissement I
 23 Responsable de secteur de la pêche I
-23 Responsable de secteur de l'économie forestière
 
+23 Responsable de secteur de l'économie forestière
 23 Responsable de secteur de la chasse
 23 Responsable de secteur de la protection de la nature I
 23 Préposé(e) aux poursuites et faillites I
@@ -3236,8 +3235,8 @@ CT Intitulé du poste
 22 Inspecteur/trice des routes
 22 Administrateur/trice d'école I
 22 Collaborateur/trice scientifique II
-22 Chef(fe) des finances lV
 
+22 Chef(fe) des finances lV
 22 Responsable du controlling l
 22 Chef(fe) du service du personnel l
 22 Spécialiste des ressources humaines l
@@ -3278,9 +3277,9 @@ CT Intitulé du poste
 20 Médecin-assistant(e) II
 20 Chef(fe) de l'administration, Police
 20 Chef(fe) de service Formation et perfectionnement, Police
+
 20 Chef(fe) de service I
 20 Chef(fe) de service I d'établissement
-
 20 Chef(fe) de service II de la Police de sûreté
 20 Chef(fe) de service II de la Police territoriale/Police mobile
 20 Chef(fe) de service de la Centrale d'engagement régionale, Police
@@ -3321,8 +3320,8 @@ CT Intitulé du poste
 19 Psychologue IV
 19 Réviseur(euse) II
 19 Assistant(e) social(e) I
-19 Educateur/trice spécialisé(e) I
 
+19 Educateur/trice spécialisé(e) I
 19 Inspecteur/trice des routes suppléant(e) I
 19 Suppléant(e) de l'infirmier/ère chef(fe) de service
 19 Inspecteur/trice technique I
@@ -3449,8 +3448,8 @@ d'opération, etc.
 16 Spécialiste du personnel lll
 16 Informaticien(ne) VIII
 16 Expert(e) de la circulation lll
-
 16 Officier/officière de l'état civil II
+
 16 Enseignant(e)/Conseiller/ère dans un Inforama Vll
 15 Assistant(e) social(e) dans un établissement pénitentiaire I
 15 Infirmier/ère DN II
@@ -3492,8 +3491,8 @@ d'opération, etc.
 14 Chef(fe) de conciergerie I
 14 Directeur/trice de crèche II
 14 Chef(fe) de cuisine IV
-
 14 Laborantin(e) I
+
 14 Gardien(ne) d'animaux en chef
 14 Sous-chef(fe) d'hôtellerie IV
 14 Collaborateur/trice III avec fonctions spéciales, Police
@@ -3827,3 +3826,6 @@ ROB 10–41 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat
 CHA); en vigueur dès le 1. 8. 2010
 18.8.2010 O
 ROB 10–65; en vigueur dès le 1. 1. 2011
+23.3.2011 O
+ROB 11–33 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
+CHA); en vigueur dès le 1. 6. 2011

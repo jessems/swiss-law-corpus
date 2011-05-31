@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/125871/de"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/125874/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -2856,10 +2856,10 @@ verpflichtet.
 2008] oder durch eine von ihr bezeichnete Person vertreten. Die Vertreterin oder der Vertreter kann sich
 
 während der Verhandlung begleiten und beraten lassen.
-6 Die betroffene Anstellungsbehörde [Fassung vom 15. 10. 2008] erstattet dem Personalamt Meldung,
+6 Die betroffene Anstellungsbehörde erstattet dem Personalamt Meldung, sobald sie vom Eingang eines
 
-sobald sie vom Eingang eines Schlichtungsbegehrens bei der Schlichtungskommission gegen
-Diskriminierungen im Erwerbsleben Kenntnis erhalten hat.
+Schlichtungsgesuches bei der kantonalen Schlichtungsstelle Kenntnis erhalten hat. [Fassung vom 23. 3.
+2011]
 7 Ein Vergleich (Art. 16 Abs. 2 EG GlG) bedarf der Zustimmung des Personalamts oder, wenn er von
 
 einer Direktion oder der Staatskanzlei abgeschlossen wird, der Finanzdirektion. Ausgenommen sind
@@ -3356,8 +3356,8 @@ GK Stellenbezeichnung
 16 Bibliotheksleiter(in) I
 16 Buchhalter(in) II
 16 Chefpräparator(in)
-16 Dienstchef(in) V
 
+16 Dienstchef(in) V
 16 Dipl. Krankenschwester, -pfleger DN II, Gruppenleiter(in)
 16 Ergotherapeut(in) II
 16 Fischereiaufseher(in) II
@@ -4321,3 +4321,5 @@ Kraft am 1. 1. 2009
 über die Organisation und die Aufgaben der Staatskanzlei, BAG 10–41 (II.), in Kraft am 1. 8. 2010
 18.8.2010 V
 BAG 10–65, in Kraft am 1. 1. 2011
+23.3.2011 V
+über die Organisation und die Aufgaben der Staatskanzlei, BAG 11–33 (II.), in Kraft am 1. 6. 2011
