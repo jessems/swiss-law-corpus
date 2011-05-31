@@ -4,8 +4,8 @@ sr: "916.151.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/79"
 title: "Ordinanza dell'UFAG del 17 gennaio 2007 concernente il catalogo delle varietà di viti per la certificazione e la produzione di materiale standard nonché l'elenco dei vitigni (Ordinanza sulle varietà di viti)"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20090101-it-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20110601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente il catalogo delle varietà di viti per
 la certificazione e la produzione di materiale standard
 nonché l’elenco dei vitigni
 (Ordinanza sulle varietà di viti)
-del 17 gennaio 2007 (Stato 1° gennaio 2009)
+del 17 gennaio 2007 (Stato 1° giugno 2011)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 9 capoverso 3 dell’ordinanza del 7 dicembre 19981 sulle sementi;
@@ -23,12 +23,13 @@ visto l’articolo 7 capoverso 3 dell’ordinanza del 14 novembre 20072 sul vino
 ordina:
 
 Sezione 1: Catalogo delle varietà di viti
-Art. 1
+Art. 14
 
 Catalogo delle varietà ammesse alla certificazione
 
-Il catalogo delle varietà di cui all’allegato 1 contiene le varietà di viti e i cloni, il cui
+Il catalogo delle varietà di cui all’allegato 1 contiene le varietà di viti e i cloni il cui
 materiale può essere certificato.
+
 Art. 2
 
 Catalogo delle varietà ammesse alla produzione di materiale
@@ -44,12 +45,7 @@ Elenco dei vitigni
 
 Al fine della coltivazione in Svizzera sono raccomandati i vitigni menzionati
 nell’elenco dei vitigni di cui all’allegato 3 della presente ordinanza.
-Art. 4
 
-Ammissione di nuovi vitigni
-
-Le varietà che s’intende ammettere nell’elenco dei vitigni devono essere esaminate,
-quanto alla loro idoneità, dalla Stazione federale di ricerca Agroscope ChanginsWädenswil ACW di Changins (Stazione di ricerca).
 RU 2007 395
 1
 RS 916.151
@@ -58,13 +54,22 @@ RS 916.140
 3
 Nuovo testo del comma giusta il n. I dell'O dell'UFAG del 3 dic. 2008, in vigore dal
 1° gen. 2009 (RU 2008 6151).
+4
+Nuovo testo giusta il n. I dell'O dell'UFAG del 6 mag. 2011, in vigore dal 1° giu. 2011
+(RU 2011 2169).
 
 1
 
 916.151.7
-Art. 5
+Art. 4
 
 Agricoltura
+
+Ammissione di nuovi vitigni
+
+Le varietà che s’intende ammettere nell’elenco dei vitigni devono essere esaminate,
+quanto alla loro idoneità, dalla Stazione federale di ricerca Agroscope ChanginsWädenswil ACW di Changins (Stazione di ricerca).
+Art. 5
 
 Direttive concernenti l’esame
 
@@ -93,7 +98,7 @@ Art. 8
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 7 dicembre 19984 concernente l’elenco dei vitigni e l’esame delle
+L’ordinanza del 7 dicembre 19985 concernente l’elenco dei vitigni e l’esame delle
 varietà è abrogata.
 Art. 9
 
@@ -101,7 +106,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2007.
 
-4
+5
 
 2
 
@@ -111,10 +116,10 @@ La presente ordinanza entra in vigore il 1° marzo 2007.
 
 O sulle varietà di viti
 
-Allegato 1
+Allegato 16
 (art. 1)
 
-Catalogo delle varietà ammesse alla certificazione5
+Catalogo delle varietà ammesse alla certificazione7
 1. Portainnesti
 Varietà
 
@@ -124,6 +129,10 @@ Varietà
 3309 C
 
 5BB
+
+Gravesac
+
+7
 
 3
 5 Gm
@@ -139,9 +148,8 @@ RAC 1
 6-22 Gm
 
 Fercal
-Gravesac
 
-5
+6
 
 Sinonimo
 
@@ -169,6 +177,8 @@ ENTAV 264
 762
 FR 78
 
+Aggiornato dal n. II cpv. 1 dell'O dell'UFAG del 6 mag. 2011, in vigore dal 1° giu. 2011
+(RU 2011 2169).
 Le varietà del presente catalogo sono ammesse anche alla produzione di materiale
 standard.
 
@@ -181,7 +191,9 @@ Agricoltura
 2. Innesti
 Varietà
 
+Amigne B
 Arvine B
+Carminoir N
 Chardonnay B
 
 Charmont B
@@ -189,28 +201,29 @@ Chasselas B
 
 Diolinoir N
 Doral B
+Galotta N
 Gamaret N
 Gamay N
 
+Gamay de Chaudenay N
 Garanoir N
 Gewürztraminer RS
+Humagne blanc B
+Humagne rouge R
 Johanniter B
-Merlot N
-
-Müller-Thurgau B
-
-Pinot blanc B
 
 4
 
 Clone
 
-RAC 22
+Sinonimo/Osservazioni
 
-Sinonimo
+RAC 32
+RAC 22
 
 Petite Arvine
 
+RAC 30
 ENTAV 76
 RAC 17
 RAC 26
@@ -228,32 +241,23 @@ Gutedel
 RAC 16
 RMW 1
 RAC 13
+RAC 29
 RAC 14
 RAC 9
 RAC 10
 RAC 23
+RAC 37
+
+Färbertraube/Gamay teinturier
+
 RAC 15
 RAC 25
 RMW 97-43
+RAC 33
+RAC 38
+FR 340
 
 Roter Traminer/Savagnin rose aromatique/Traminer
-
-FR 340
-ENTAV 181
-RAC 19
-RAC 20
-RAC 21
-RMW 97-34
-FR1
-FR2
-FR3
-RMW 50/30
-FR 70
-RAC 28
-
-Rivaner
-
-Weissburgunder/Weisser Burgunder/Pinot bianco
 
 916.151.7
 
@@ -261,14 +265,32 @@ O sulle varietà di viti
 
 Varietà
 
+Clone
+
+Mara N
+RAC 31
+Marsanne B
+Merlot N
+
+Müller-Thurgau B
+
+Pinot blanc B
+
 Pinot gris G
 
-Clone
+RAC 35
+RAC 36
+
+FR1
+FR2
+FR3
+RMW 50/30
+FR 70
+RAC 28
 
 RAC 18
 RMW 95-8
 
-Pinot noir N
 FAW 1
 RAC 11
 RAC 12
@@ -277,23 +299,56 @@ RMW 89-3
 RMW Classic
 RMW M891
 RMW M903
-Pinotage N
-Rheinriesling B
-Solaris B
-Syrah N
 
-Sinonimo
+Rheinriesling B
+
+Savagnin blanc B
+Solaris B
+
+Ermitage/Hermitage/Marsanne blanche
+
+Rivaner
+
+Weissburgunder/Weisser Burgunder/Pinot bianco
 
 Grauburgunder/Pinot grigio/Malvoisie/Ruländer
-Blauburgunder/Blauer Burgunder/Blauer Spätburgunder/Clevner/Frühburgunder/Klevner/Pinot nero
+Blauburgunder/Blauer Burgunder/Blauer Spätburgunder/Clevner/Frühburgunder/Klevner/
+Pinot nero
 
 48C
 FR 52
 Gm 239-25
+RAC 34
 
 Weisser Riesling
 
+Heida/Païen/Weisser Traminer
+
 FR 240-75
+
+Sylvaner B
+RAC 39
+Syrah N
+
+Inserimento provvisorio ai sensi dell’art. 9 cpv. 6
+dell’ordinanza del DFE del 2 novembre 2006 sulle
+piante di vite (RS 916.151.3)
+
+ENTAV 181
+RAC 19
+RAC 20
+RAC 21
+RMW 97-34
+
+Pinot noir N
+
+Pinotage N
+
+Sinonimo/Osservazioni
+
+Gros Rhin/Grüner Sylvaner/
+Johannisberg/Rhin /Silvaner
+
 ENTAV 470
 
 5
@@ -302,7 +357,7 @@ ENTAV 470
 
 Agricoltura
 
-Allegato 26
+Allegato 28
 (art. 2)
 
 Catalogo delle varietà ammesse alla produzione
@@ -311,7 +366,6 @@ Varietà
 
 Aligoté B
 Altesse B
-Amigne B
 Ancelotta N
 Arneis B
 Aurora B
@@ -331,7 +385,6 @@ Cabernet Jura N
 Cabernet-Sauvignon N
 Cabertin N
 Cardinal RG
-Carminoir N
 Cascade N
 Chambourcin N
 Chasselas rose RS
@@ -349,12 +402,13 @@ Excelsior B
 Ferdinand de Lesseps B
 Freisa N
 Freisamer B
-Galotta N
 Gamay de Bouze N
-Gamay Chaudenay N
-Gamey Fréaux N
+Gamay Fréaux N
 Gf Ga 48-12 N
-6
+Gouais B
+Himbertscha B
+Isabella N
+8
 
 6
 
@@ -370,10 +424,11 @@ Landroter/Rouge du pays
 Freiburger
 Färbertraube/Gamay teinturier
 Färbertraube/Gamay teinturier
-Färbertraube/Gamay teinturier
+Gwäss
 
-Nuovo testo giusta il n. II dell'O dell'UFAG del 3 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6151).
+Nuovo testo giusta il n. II cpv. 2 dell'O dell'UFAG del 6 mag. 2011, in vigore dal
+1° giu. 2011
+(RU 2011 2169).
 
 916.151.7
 
@@ -381,13 +436,6 @@ O sulle varietà di viti
 
 Varietà
 
-Sinonimo
-
-Gouais B
-Himbertscha B
-Humagne blanc B
-Humagne rouge N
-Isabella N
 Kerner B
 Königliche Magdalenen B
 Lafnetscha B
@@ -397,21 +445,17 @@ Magliasina N
 Malbec N
 Maréchal Foch N
 Mariafeld N
-Marsanne blanche B
 Mondeuse N
-MRAC 3022 N
 Muscat à petits grains blancs B
 Muscat bleu N
 Muscat dit du Pays B
 Muscat Olivier B
-Muscat Valais B
 Nero N
 New York B
 Ontario N
 Orion B
 Petit Verdot N
 Perle von Csaba B
-Pinot Oberlin N
 Pinotin N
 Pirovano 15 N
 Porza B
@@ -423,17 +467,12 @@ Romulus B
 Roussanne B
 Sauvignon blanc B
 Sauvignon gris G
-Savagnin blanc B
 Savagnin rose RS
 Scheurebe B
 Seibel 5455 N
 Seidentraube N
 Sémillon B
 Seyval blanc B
-Sylvaner B
-
-Gwäss
-
 Triumph vom Elsass N
 Trollinger N
 Verdelet 91-10 B
@@ -441,23 +480,20 @@ Viognier B
 Zalagyöngye B
 Zweigelt N
 
+Sinonimo
+
 Blauer Lemberger/Blaufränkisch/Lemberger
 
-Ermitage/Hermitage
-Gamay x Reichensteiner C41
-Muscat blanc/Muscat en Valais/Moscato bianco
+Muscat blanc/Muscat en Valais
 Moscato giallo/Muscat en Valais
 
 VB 91-26-19
 
 Petit Rhin
 
-Weisser Traminer
 Klevner de Heiligenstein
 Plantet
 
-Gros Rhin/Grüner Sylvaner/
-Johannisberg/Rhin/Silvaner
 Blauer Trollinger/Schiava/Vernatsch
 Petit Viognier/Vionnier
 Zweigeltrebe
@@ -468,7 +504,7 @@ Zweigeltrebe
 
 Agricoltura
 
-Allegato 37
+Allegato 39
 (art. 3)
 
 Elenco dei vitigni
@@ -584,7 +620,7 @@ Freisa
 Gamaret
 Gamay
 
-7
+9
 
 Nuovo testo giusta il n. II dell'O dell'UFAG del 3 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6151).
