@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Verordnung vom 22. Mai 2002 über den freien Personenverkehr zwischen der Schweiz und der Europäischen Union und deren Mitgliedstaaten, zwischen der Schweiz und dem Vereinigten Königreich sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation (Verordnung über den freien Personenverkehr, VFP)"
 short: "VFP"
 lang: "de"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20110501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20110501-de-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20110601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Union1 und deren Mitgliedstaaten sowie unter den
 Mitgliedstaaten der Europäischen Freihandelsassoziation
 (Verordnung über die Einführung des freien Personenverkehrs, VEP)
-vom 22. Mai 2002 (Stand am 1. Mai 2011)
+vom 22. Mai 2002 (Stand am 1. Juni 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20052 über die Ausländerinnen
@@ -81,10 +81,9 @@ Europäischen Freihandelsassoziation (EFTA-Angehörige)11.12
 
 den Bestimmungen des Freizügigkeitsabkommens oder des EFTA-Übereinkommens
 über den Familiennachzug zum Aufenthalt in der Schweiz berechtigt sind.
-3 Sie
+3 Sie gilt unabhängig von der Staatsangehörigkeit für Personen, die von einer Ge-
 
-gilt unabhängig von der Staatsangehörigkeit für Personen, die von einer
-Gesellschaft, welche nach dem Recht eines Mitgliedstaates der Europäischen Union
+sellschaft, welche nach dem Recht eines Mitgliedstaates der Europäischen Union
 (EU) oder der Europäischen Freihandelsassoziation (EFTA) gegründet worden ist
 und ihren statutarischen Sitz, ihre Hauptverwaltung oder ihre Hauptniederlassung im
 Gebiet der EU oder EFTA hat, zur Erbringung einer Dienstleistung in die Schweiz
@@ -283,10 +282,9 @@ die Artikel 9, 10, 12, 13, 15 und 16 VZAE37.38
 Kalenderjahrs oder bei einer Dienstleistungserbringung durch eine selbstständige
 Dienstleistungserbringerin oder einen selbstständigen Dienstleistungserbringer bis
 zu 90 Arbeitstagen im Kalenderjahr gilt sinngemäss das Anmeldeverfahren (Meldepflicht, Verfahren, Angaben, Fristen) nach Artikel 6 des Bundesgesetzes vom
-8. Oktober 199939 über die in die Schweiz entsandten Arbeitnehmerinnen und
-Arbeitnehmer und nach Artikel 6 der Verordnung vom 21. Mai 200340 über die in
-die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer. Bei einem Stellenantritt in der Schweiz bis zu drei Monaten innerhalb eines Kalenderjahrs muss die
-Anmeldung jedoch spätestens am Tag vor Beginn der Tätigkeit erfolgen.41
+8. Oktober 199939 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und nach Artikel 6 der Verordnung vom 21. Mai 200340 über die in die
+Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer. Bei einem Stellenantritt
+in der Schweiz bis zu drei Monaten innerhalb eines Kalenderjahrs muss die Anmeldung jedoch spätestens am Tag vor Beginn der Tätigkeit erfolgen.41
 1ter Artikel 6 Absatz 4 des Bundesgesetzes vom 8. Oktober 1999 über die in die
 
 Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer gilt für die Weiterleitung
@@ -295,11 +293,9 @@ durch den allgemein verbindlich erklärten Gesamtarbeitsvertrag eingesetzte pari
 2 Für die Meldungen der Kantone und Gemeinden gilt Artikel 5 der ZEMIS-Ver-
 
 ordnung vom 12. April 200643.44
-3 Grenzgängerinnen
+3 Grenzgängerinnen und Grenzgänger haben einen Stellenwechsel bei der am Ar-
 
-und Grenzgänger haben einen Stellenwechsel bei der am
-Arbeitsort zuständigen Behörde zu melden.
-
+beitsort zuständigen Behörde zu melden.
 4 Grenzgängerinnen und Grenzgänger, die sich während der Woche in der Schweiz
 
 aufhalten, haben sich bei der an ihrem Aufenthaltsort zuständigen Behörde anzumelden. Absatz 1 gilt sinngemäss.
@@ -445,8 +441,7 @@ nehmer, die zur Erbringung einer grenzüberschreitenden Dienstleistung von einer
 Gesellschaft, welche ihren statutarischen Sitz, ihre Hauptverwaltung oder ihre
 Hauptniederlassung im Gebiet von Bulgarien oder Rumänien hat, in die Schweiz
 entsandt werden, benötigen eine Kurzaufenthaltsbewilligung EU/EFTA, wenn sie
-Dienstleistungen im Gartenbau, Bauwesen und zugehörigen Branchen, Sicherheitsgewerbe oder in der betrieblichen und industriellen Reinigung erbringen.62 Die
-55
+Dienstleistungen im Gartenbau, Bauwesen und zugehörigen Branchen, Sicherheitsgewerbe oder in der betrieblichen und industriellen Reinigung erbringen.62 Die Be55
 56
 57
 58
@@ -478,8 +473,8 @@ Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-Bewilligung wird erteilt, wenn der Vorrang der inländischen Arbeitskräfte, die
-Kontrolle der Lohn- und Arbeitsbedingungen sowie die Qualifikationsvoraussetzungen nach Artikel 23 AuG eingehalten werden.63
+willigung wird erteilt, wenn der Vorrang der inländischen Arbeitskräfte, die Kontrolle der Lohn- und Arbeitsbedingungen sowie die Qualifikationsvoraussetzungen
+nach Artikel 23 AuG eingehalten werden.63
 Art. 15
 
 Dienstleistungen über 90 Arbeitstagen
@@ -798,22 +793,23 @@ Art. 38
 4 Die
 
 für Bulgarien und Rumänien im Freizügigkeitsabkommen vorgesehenen
-Übergangsregelungen im Zusammenhang mit dem Vorrang der Arbeitskräfte, der
-Kontrolle der Qualifikationen und der Lohn- und Arbeitsbedingungen, den aufsteigenden Kontingenten, den Sondervorschriften für die selbstständig Erwerbstätigen
-(Einrichtungszeit, berufliche Mobilität), der Erneuerung und der Umwandlung der
+Übergangsregelungen im Zusammenhang mit dem Vorrang der inländischen Arbeitskräfte, der Kontrolle der Qualifikationen und der Lohn- und Arbeitsbedingungen, den aufsteigenden Kontingenten, der Erneuerung und der Umwandlung der
 Bewilligung, dem Rückkehrrecht sowie den Grenzzonen sind bis maximal sieben
 Jahre nach Inkrafttreten des Protokolls vom 27. Mai 2008 über die Ausdehnung des
 Freizügigkeitsabkommens auf Bulgarien und Rumänien anwendbar.90
 
-17. Abschnitt: Inkrafttreten
-Art. 39
-Diese Verordnung tritt am 1. Juni 2002 in Kraft.
+5 Für Staatsangehörige von Bulgarien und Rumänien, die in der Schweiz als Grenz-
+
+gängerinnen und Grenzgänger eine selbstständige Erwerbstätigkeit ausüben, sind die
+im Freizügigkeitsabkommen vorgesehenen Übergangsregelungen im Zusammenhang mit den Grenzzonen bis maximal sieben Jahre nach Inkrafttreten des Protokolls
+vom 27. Mai 2008 über die Ausdehnung des Freizügigkeitsabkommens auf Bulgarien und Rumänien anwendbar.91
 85
 86
 87
 88
 89
 90
+91
 
 Fassung gemäss Ziff. I der V vom 2. Mai 2007 (AS 2007 2231).
 Aufgehoben durch Ziff. I der V vom 18. Febr. 2004, mit Wirkung seit 1. Juni 2004
@@ -823,12 +819,18 @@ Eingefügt durch Ziff. I der V vom 2. Nov. 2005 (AS 2006 923). Aufgehoben durch 
 der V vom 30. März 2011, mit Wirkung seit 1. Mai 2011 (AS 2011 1371).
 Eingefügt durch Ziff. I der V vom 2. Mai 2007 (AS 2007 2231). Aufgehoben durch Ziff. I
 der V vom 30. März 2011, mit Wirkung seit 1. Mai 2011 (AS 2011 1371).
-Eingefügt durch Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009
-(AS 2009 1825).
+Eingefügt durch Ziff. I der V vom 13. März 2009 (AS 2009 1825). Fassung gemäss Ziff. I
+der V vom 30. März 2011, in Kraft seit 1. Juni 2011 (AS 2011 1371).
+Eingefügt durch Ziff. I der V vom 30. März 2011, in Kraft seit 1. Juni 2011
+(AS 2011 1371).
 
 13
 
 142.203
+
+17. Abschnitt: Inkrafttreten
+Art. 39
+Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 
 14
 
