@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110501-it-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° maggio 2011)
+del 4 aprile 2007 (Stato 1° giugno 2011)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -688,12 +688,12 @@ Impiego
 per la ricerca o la
 medicina
 
+0201.
+
 10 90
 91 90
 
 Animali della specie suina, vivi
-
-0201.
 
 Muscoli di manzo preparati, disossati,
 30 99 freschi o refrigerati
@@ -709,14 +709,10 @@ Frattaglie commestibili di animali delle
 49 91
 49 99
 90 90
-0206.
 
 13
 
 14
-
-Cotenna di maiale fresca, refrigerata o
-30 91 congelata
 
 per la fabbricazione di
 carne secca
@@ -731,8 +727,6 @@ equina, bovina, suina,
 ovina e caprina nonché i
 conigli e il pollame
 domestico)
-per la fabbricazione
-di gelatina
 
 Dazio di
 favore
@@ -742,8 +736,6 @@ peso lordo
 10.—
 1190.––
 1190.––
-—.10
-
 —.10
 
 Aggiornato dai n. I dell’O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD del 6
@@ -769,25 +761,29 @@ dell’O del DFF del 4 ago. 2010 (RU 2010 3503), dai n. I delle O del DGD del 30
 (RU 2010 4607), dai n. I delle O della DGD del 28 ott. 2010 (RU 2010 5015), del 26 nov.
 2010 (RU 2010 5831), delle O del DFF del 13 dic. 2010 (RU 2010 6389), dai n. I dell'O
 della DGD del 29 dic. 2010 (RU 2011 111), del 31 gen. 2011 (RU 2011 489), 24 feb.
-2011 (RU 2011 837), del 29 mar. 2011 (RU 2011 1243) e del 28 apr. 2011, in vigore dal
-1° mag. 2011 (RU 2011 1749).
+2011 (RU 2011 837), del 29 mar. 2011 (RU 2011 1243), del 28 apr. 2011 (RU 2011
+1749) e del 27 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 2353).
 RS 632.10 all.
 
 11
 
 631.012
 
-Ordinamento generale
-
-49 91
 Voce di tariffa
+
+Ordinamento generale
 
 Designazione della merce
 
-0207.
+0206.
 
-Carni e frattaglie commestibili di anima14 99 li di volatili della voce 0105, congelate
-27 99
+Cotenna di maiale fresca, refrigerata o
+30 91 congelata
+49 91
+0207.
+Carni e frattaglie commestibili di
+14 99 animali di volatili della voce 0105,
+27 99 congelate
 36 99
 
 0208.
@@ -830,14 +826,19 @@ favore
 Fr. / 100 kg
 peso lordo
 
+per la fabbricazione
+di gelatina
+
+—.10
+
 per la fabbricazione di
 foraggio per animali
 diversi da quelli da
 reddito (Sono considerati animali da reddito
 quelli delle specie
 equina, bovina, suina,
-ovina e caprina nonché i
-conigli e il pollame
+ovina e caprina nonché
+i conigli e il pollame
 domestico)
 per la fabbricazione di
 foraggio per animali
@@ -1142,7 +1143,7 @@ per taglio verde
 1002.
 1003.
 1005.
-1007.
+1007
 
 1008.
 
@@ -1155,6 +1156,8 @@ per taglio verde
 1008.
 
 1008.
+
+1102.
 
 90 38
 
@@ -1177,6 +1180,8 @@ per taglio verde
 
 90 59
 
+20 10
+
 Farro
 Segala da semina
 Segala
@@ -1195,6 +1200,8 @@ Scagliola
 Triticale
 
 Altri cereali
+
+Farina di granturco
 
 per la fabbricazione
 di succedanei del caffè
@@ -1231,6 +1238,9 @@ per la fabbricazione
 di derrate alimentari,
 con residui per il
 foraggiamento
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
 
 Dazio di
 favore
@@ -1244,7 +1254,7 @@ esenti
 2.—
 1.85
 —.50
-esente
+1.50
 
 —.60
 
@@ -1254,9 +1264,11 @@ esenti
 
 4.––
 
-2.––
+3.––
 
 1.50
+
+20.—
 
 15
 
@@ -1272,7 +1284,7 @@ Impiego
 
 1102.
 
-Farina di granturco
+Farina di riso
 
 per l’alimentazione
 umana, senza residui
@@ -1280,77 +1292,72 @@ per il foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
 
-20.—
-
-per la fabbricazione
-di paste alimentari
-per usi tecnici
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per la produzione di
-alcol o per usi tecnici
-
-8.50
-
-1102.
 1102.
 1103.
 
-20 10
+16
+
 90 51
 90 61
 
-Farina di riso
 Farine di altri cereali
 
 Semole, semolini e agglomerati in forma
 di pellets, di cereali
 – semole e semolini
+per la fabbricazione
 11 19 – – semolino di grano duro
+di paste alimentari
 11 19 – – semolino di grano duro
+per usi tecnici
+per usi tecnici
 11 99 – – altri
 13 90 – – di granoturco
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
 13 90 – – di granoturco
+per la produzione di
+alcol o per usi tecnici
 – – di altri cereali
 19 19 – – – di segala, di frumento segalato
+per l’alimentazione
 o di triticale
+umana, senza residui
+per il foraggiamento
 19 19 – – – di segala, di frumento segalato
+per usi tecnici
 o di triticale
 19 29 – – – di avena
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
 19 29 – – – di avena
+per usi tecnici
 19 39 – – – di riso
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
 19 39 – – – di riso
+per usi tecnici
 19 99 – – – di altri cereali
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
 19 99 – – – di altri cereali
+per usi tecnici
 – agglomerati in forma di pellets
 20 19 – – di frumento
+per usi tecnici
 20 29 – – di segala, di frumento segalato
+per usi tecnici
 o di triticale
 20 99 – – di altri cereali
-
-16
-
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
+20 99 – – di altri cereali
 per usi tecnici
 
 Dazio di
@@ -1361,6 +1368,7 @@ peso lordo
 20.—
 20.—
 
+8.50
 4.50
 40.—
 4.50
@@ -1374,17 +1382,9 @@ peso lordo
 4.50
 10.—
 10.—
-
-per usi tecnici
-per usi tecnici
-
 40.—
 40.—
-
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-
+10.—
 10.—
 
 631.012
@@ -1397,7 +1397,6 @@ Voce di tariffa
 
 Designazione della merce
 
-20 99 – – di altri cereali
 Cereali altrimenti lavorati (p. es.
 mondati, schiacciati, in fiocchi, perlati,
 tagliati o spezzati), escluso il riso della
@@ -1436,10 +1435,6 @@ favore
 Fr. / 100 kg
 peso lordo
 
-per usi tecnici
-
-10.—
-
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -1453,6 +1448,10 @@ per l’alimentazione
 umana, senza residui
 per il foraggiamento
 per usi tecnici
+
+10.—
+10.—
+10.—
 
 10.—
 
@@ -1473,16 +1472,7 @@ per il foraggiamento
 per la fabbricazione di
 corn-flakes
 
-10.—
-10.—
-
-10.—
-7.20
-
 —.60
-
-10.—
-4.50
 
 per usi tecnici
 
@@ -1500,6 +1490,11 @@ con residui per il
 foraggiamento
 
 1.—
+
+7.20
+
+10.—
+4.50
 
 17
 
@@ -1605,7 +1600,7 @@ Fr. / 100 kg
 peso lordo
 
 10.—
-8.40
+9.60
 
 10.—
 10.—
@@ -2209,6 +2204,11 @@ Frazioni dell’olio di palma
 
 Impiego
 
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
 per raffinazione successiva e poi fabbricazione
 di grassi ed oli
 commestibili
@@ -2222,14 +2222,7 @@ per la fabbricazione
 di grassi o di oli
 commestibili
 
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
 140.90
-
-144.90
 
 per la fabbricazione
 di grassi o di oli
@@ -2251,6 +2244,9 @@ decolorazione,
 deodorizzazione)
 
 10.––
+
+144.90
+
 ––.10
 
 631.012
@@ -2399,44 +2395,44 @@ la vendita al minuto, non basta.
 
 Impiego
 
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli
-commestibili
-(La raffinazione successiva comprende una o
-più delle seguenti fasi
-della raffinazione:
-desacidificazione,
-decolorazione,
-deodorizzazione)
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli
-commestibili
-(La raffinazione successiva comprende una o
-più delle seguenti fasi
-della raffinazione:
-desacidificazione,
-decolorazione,
-deodorizzazione)
-per la fabbricazione
-di grassi o di oli
-commestibili
-
-per la fabbricazione
-di grassi o di oli
-commestibili
-
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
 
+per raffinazione successiva e poi fabbricazione
+di grassi ed oli
+commestibili
+(La raffinazione successiva comprende una o
+più delle seguenti fasi
+della raffinazione:
+desacidificazione,
+decolorazione,
+deodorizzazione)
+per raffinazione successiva e poi fabbricazione
+di grassi ed oli
+commestibili
+(La raffinazione successiva comprende una o
+più delle seguenti fasi
+della raffinazione:
+desacidificazione,
+decolorazione,
+deodorizzazione)
+per la fabbricazione
+di grassi o di oli
+commestibili
+
 139.75
+
+per la fabbricazione
+di grassi o di oli
+commestibili
+
+146.15
 
 140.90
 
 144.90
-
-146.15
 
 631.012
 
@@ -2930,8 +2926,7 @@ per usi tecnici
 
 esente
 
-utilizzato come sostanza
-nutritiva per i batteri
+utilizzato come sostanza nutritiva per i batteri
 nell’ambito della
 fabbricazione di prodotti farmaceutici
 per la fabbricazione di
@@ -3470,11 +3465,6 @@ o di display
 
 ––.10
 
-—.10
-
-––.10
-––.10
-
 per la fabbricazione
 di cartone di imballaggi
 o di display
@@ -3487,6 +3477,11 @@ sigarette, cosiddetti
 «hinge lid (HL)»
 
 6.—
+
+—.10
+
+––.10
+––.10
 
 35
 
@@ -3954,10 +3949,12 @@ per la fusione e per il
 recupero dei metalli
 preziosi
 
+8.––
+
 5. —
 
 27.—
-8.––
+
 8.––
 8.––
 
