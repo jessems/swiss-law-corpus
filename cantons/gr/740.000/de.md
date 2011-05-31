@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.000"
 title: "Kantonales Jagdgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/42848/de"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/42851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8043"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ nicht etwas anderes ergibt.
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 3) Einfügung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-1.01.2011
+1.07.2011
 
 1
 
@@ -105,7 +105,7 @@ gesetzt.
 
 2
 
-1.01.2011
+1.07.2011
 
 Jagdgesetz
 
@@ -156,7 +156,7 @@ Bezugsvoraussetzungen wahrheitsgemäss Auskunft zu erteilen.
 Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP
 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft
 gesetzt.
-1.01.2011
+1.07.2011
 
 3
 
@@ -218,7 +218,7 @@ für Birkhahn und Schneehuhn erst ab 16. Oktober;
 
 4
 
-1.01.2011
+1.07.2011
 
 Jagdgesetz
 
@@ -267,7 +267,7 @@ Die Verwendung von Zielfernrohren ist gestattet.
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 4) Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-1.01.2011
+1.07.2011
 
 5
 
@@ -327,7 +327,7 @@ gust 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den
 
 6
 
-1.01.2011
+1.07.2011
 
 Jagdgesetz
 
@@ -370,7 +370,7 @@ a) wo Mensch oder Dritteigentum gefährdet ist;
 b) auf Friedhöfen;
 c) in Gebieten, die aus überwiegend öffentlichem Interesse von der Regierung gesperrt worden sind.
 
-1.01.2011
+1.07.2011
 
 7
 
@@ -424,7 +424,7 @@ Einnahmen aus der Jagd hat mindestens die Aufwendungen des Jagdwesens zu decken.
 
 8
 
-1.01.2011
+1.07.2011
 
 Jagdgesetz
 
@@ -433,14 +433,16 @@ Jagdgesetz
 Art. 21a 1)
 Patentgebühren
 Die Patentgebühr für die Hoch- und Niederjagd beträgt:
-1. Hoch-, Nieder1. 2)Für Schweizer Bürger und für niedergelassene Ausländer, welche und Sonderjagd,
-mindestens seit drei aufeinanderfolgenden Monaten ihren Wohnsitz Pass- und
+1. Hoch-, Nieder1. 2)Für Schweizer Bürger und für niedergelassene Ausländer, welche
+und Sonderjagd,
+Pass- und
+mindestens seit drei aufeinanderfolgenden Monaten ihren Wohnsitz
 Fallenjagd
 im Kanton Graubünden haben:
 a) Hochjagd
-Fr. 690.–
+Fr. 697.–
 b) Niederjagd
-Fr. 278.–
+Fr. 281.–
 2. Für Schweizer Bürger und für niedergelassene Ausländer ohne Wohnsitz im Kanton, welche jedoch früher während mindestens zehn Jahren ihren Wohnsitz im Kanton Graubünden hatten:
 a) Hochjagd mindestens Fr. 1 300.– und höchstens Fr. 2 000.–
 b) Niederjagd mindestens Fr. 500.– und höchstens
@@ -461,9 +463,9 @@ b) Niederjagd mindestens Fr. 6 000.– und höchstens Fr. 8 000.–
 6. 3)Für die Verwendung eines Jagdhundes:
 a) Schweizer Bürger und niedergelassene Ausländer
 mit Wohnsitz im Kanton
-Fr. 138.–
+Fr. 139.–
 b) Schweizer Bürger und Ausländer mit Wohnsitz ausserhalb des Kantons
-Fr. 414.–
+Fr. 418.–
 2
 Für die Ausübung der Sonderjagd hat der Jäger eine Patentgebühr von
 mindestens 50 Franken und höchstens 200 Franken sowie zusätzlich für
@@ -477,9 +479,9 @@ Jahr kein Hoch-, Steinwild- oder Niederjagdpatent gelöst hat.
 1) Einfügung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-2) Fassung gemäss RB vom 4. Mai 2010; am 1. Juni 2010 in Kraft getreten
-3) Fassung gemäss RB vom 4. Mai 2010; am 1. Juni 2010 in Kraft getreten
-1.01.2011
+2) Fassung gemäss RB vom 3. Mai 2011; am 1. Juni 2011 in Kraft getreten
+3) Fassung gemäss RB vom 3. Mai 2011; am 1. Juni 2011 in Kraft getreten
+1.07.2011
 
 9
 
@@ -542,7 +544,7 @@ Um den Ansprüchen des Wildes nach Nahrung, Deckung und Schutz zu
 
 10
 
-1.01.2011
+1.07.2011
 
 Jagdgesetz
 
@@ -586,7 +588,7 @@ Die kantonalen Wildschutzgebiete werden von der Regierung in der Regel für die 
 2) Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-1.01.2011
+1.07.2011
 
 11
 
@@ -628,10 +630,12 @@ Gefangene oder erlegte Tiere sind umgehend dem zuständigen Amt zu
 melden.
 3
 Die Regierung bezeichnet die Tierarten, gegen die Selbsthilfemassnahmen ergriffen werden dürfen.
-
 Art. 31
 Der Kanton entrichtet Beiträge an die Kosten von Abwehrmassnahmen
 zur Verhütung von Wildschaden.
+2 2)
+Das zuständige Amt kann zur Verhütung von Wildschäden jederzeit
+den Abschuss jagdbarer und wildlebender Tiere anordnen.
 1
 
 1) Fassung der Absätze 1 und 2 sowie Einfügung von Absatz 3 gemäss Volksbe-
@@ -639,23 +643,21 @@ zur Verhütung von Wildschaden.
 schluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP
 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft
 gesetzt.
+2) Fassung von Absatz 2 und Einfügung von Absatz 3 gemäss Volksbeschluss vom
+24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit
+RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 12
 
-1.01.2011
+1.07.2011
 
 Jagdgesetz
 
 740.000
 
-1)Das zuständige Amt kann zur Verhütung von Wildschäden jederzeit
-den Abschuss jagdbarer und wildlebender Tiere anordnen.
 3
 Die Bewilligung zum Abschuss geschützter Tiere, welche erheblichen
-Schaden anrichten, erteilt das zuständige Departement, sofern das
-Bundesrecht nichts anderes bestimmt. Das Departement kann diese
-Befugnisse teilweise oder vollständig dem zuständigen Amt übertragen.
-2
+Schaden anrichten, erteilt das zuständige Departement, sofern das Bundesrecht nichts anderes bestimmt. Das Departement kann diese Befugnisse teilweise oder vollständig dem zuständigen Amt übertragen.
 
 Art. 32
 1
@@ -669,13 +671,13 @@ Massnahmen, die zur Gewährleistung der Waldfunktionen erforderlich
 sind.
 3
 Bund und Kanton entschädigen den durch geschütztes Wild verursachten
-Schaden im Rahmen der Bundesgesetzgebung. 2)
+Schaden im Rahmen der Bundesgesetzgebung. 1)
 4
 Die Vergütung oder der Beitrag entfällt oder wird herabgesetzt, wenn der
 Geschädigte die ihm zumutbaren Abwehrmassnahmen nicht getroffen hat.
 Art. 33
 Der Grosse Rat regelt die Beitrags- und Entschädigungspflicht bei der VollziehungsVerhütung und Vergütung von Wildschaden in der Vollziehungsverord- verordnung
-nung. 3)
+nung. 2)
 
 VIII. Information, Ausbildung und Forschung
 Art. 34
@@ -686,13 +688,11 @@ Art. 35
 Das Departement sorgt für die Aus- und Weiterbildung der Jagdaufsichts- Aus- und
 Weiterbildung
 organe und fördert jene der Jäger.
-1) Fassung von Absatz 2 und Einfügung von Absatz 3 gemäss Volksbeschluss vom
 
-24. September 2006; B vom 29. August 2005, 1235, GRP 2005/2006, 930; mit
-RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-2) SR 922
-3) BR 740.010
-1.01.2011
+1) SR 922
+2) BR 740.010
+
+1.07.2011
 
 13
 
@@ -754,7 +754,7 @@ gesetzt.
 
 14
 
-1.01.2011
+1.07.2011
 
 Jagdgesetz
 
@@ -807,14 +807,16 @@ Aufsichtsorgane
 3) Fassung der Absätze 1 und 2 sowie Einfügung von Absatz 3 gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP
 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft
 gesetzt.
-1.01.2011
+1.07.2011
 
 15
 
 740.000
 
 Jagdgesetz
-f) die eidgenössischen Grenzwächter, soweit sie dazu dienstlich ermächtigt sind.
+f)
+
+die eidgenössischen Grenzwächter, soweit sie dazu dienstlich ermächtigt sind.
 2
 Der Vorsteher des zuständigen Amtes, die Wildhüter und Hauptfischereiaufseher, die Jagd- und Fischereiaufseher, die Nationalparkwächter und
 die Grenzwächter sind Organe der Strafverfolgungsbehörden. Bei Strafverfolgungen im Zusammenhang mit der Jagd und Fischerei haben sie die
@@ -827,10 +829,7 @@ Auskunftspflicht
 Fallwild
 
 Art. 45 1)
-Wer im Besitze von Wild, Wildtrophäen oder Wildbret ist, solches
-verkauft oder als Präparator entgegengenommen hat, ist verpflichtet, den
-zuständigen Behörden wahrheitsgetreu Aufschluss über die Herkunft zu
-erteilen. Vorbehalten bleibt das Zeugnisverweigerungsrecht gemäss Strafprozessordnung 2).
+Wer im Besitze von Wild, Wildtrophäen oder Wildbret ist, solches verkauft oder als Präparator entgegengenommen hat, ist verpflichtet, den zuständigen Behörden wahrheitsgetreu Aufschluss über die Herkunft zu erteilen. Vorbehalten bleibt das Zeugnisverweigerungsrecht gemäss Strafprozessordnung 2).
 Art. 46
 1
 Fallwild gehört dem Kanton.
@@ -866,7 +865,7 @@ in Kraft gesetzt
 
 16
 
-1.01.2011
+1.07.2011
 
 Jagdgesetz
 
@@ -874,8 +873,7 @@ Jagdgesetz
 
 2 1)
 Soweit das Bundesrecht oder dieses Gesetz nichts anderes bestimmt,
-richtet sich das Verfahren nach der Strafprozessordnung 2) und der
-kantonalen Einführungsgesetzgebung 3).
+richtet sich das Verfahren nach der Strafprozessordnung 2) und der kantonalen Einführungsgesetzgebung 3).
 
 Art. 47a 4)
 Übertretungen können im Ordnungsbussenverfahren nach kantonalem Ordnungsbussenverfahren
@@ -923,7 +921,7 @@ tungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004,
 2011 in Kraft getreten
 8) Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-1.01.2011
+1.07.2011
 
 17
 
@@ -950,15 +948,13 @@ vom zuständigen Amt im Ordnungsbussenverfahren nach kantonalem
 Recht mit Busse bis zu 200 Franken geahndet.
 Art. 51
 1
-Kann widerrechtlich erlegtes Wild nicht verwertet werden, hat der fehlbare Jäger dem Kanton Wertersatz zu leisten. Der Wertersatz für die
-einzelnen Wildarten wird von der Regierung festgelegt.
+Kann widerrechtlich erlegtes Wild nicht verwertet werden, hat der fehlbare Jäger dem Kanton Wertersatz zu leisten. Der Wertersatz für die einzelnen Wildarten wird von der Regierung festgelegt.
 2 3)
 Der fehlbare Jäger kann verpflichtet werden, das Tier ohne Haupt zu
 dem von der Regierung festgelegten Wildbretpreis zu übernehmen.
 Art. 52 4)
 1
-Kann widerrechtlich erlegtes Wild nicht verwertet werden, hat der fehlbare Jäger dem Kanton Wertersatz zu leisten. Der Wertersatz für die
-einzelnen Wildarten wird von der Regierung festgelegt.
+Kann widerrechtlich erlegtes Wild nicht verwertet werden, hat der fehlbare Jäger dem Kanton Wertersatz zu leisten. Der Wertersatz für die einzelnen Wildarten wird von der Regierung festgelegt.
 2
 Die Strafbehörde, welche die widerrechtliche Erlegung beurteilt, hat
 gleichzeitig auch über den Wertersatz zu befinden.
@@ -984,7 +980,7 @@ in Kraft gesetzt
 
 18
 
-1.01.2011
+1.07.2011
 
 Jagdgesetz
 
@@ -1028,6 +1024,6 @@ Auf diesen Zeitpunkt werden Art. 4, 17 lit. b), c), d), e) und 1) sowie Art. 40 
 4) Einfügung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 5) BR 760.100
-1.01.2011
+1.07.2011
 
 19

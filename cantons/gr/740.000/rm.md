@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.000"
 title: "Kantonales Jagdgesetz"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/42848/rm"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/42851/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8043"
 format: "pdf"
 ---
@@ -40,8 +40,8 @@ ils guauds e vi da las culturas agriculas;
 d) trair a niz adequatamain ils effectivs da selvaschina tras la chatscha
 grischuna da patenta.
 Art. 2a 3)
-Las indicaziuns davart las persunas, davart las funcziuns e davart las pro- Egualitad da las
-fessiuns en questa lescha sa refereschan ad omaduas schlattainas, schlattainas
+Las indicaziuns davart las persunas, davart las funcziuns e davart las Egualitad da las
+professiuns en questa lescha sa refereschan ad omaduas schlattainas, schlattainas
 uschenavant ch'i na resulta nagut auter or dal senn da questa lescha.
 
 1) versiun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
@@ -52,9 +52,9 @@ per il 1. da schaner 2007
 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006
 per il 1. da schaner 2007
 3) integraziun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29
-d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16
+d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 126 da
 d'october 2006 per il 1. da schaner 2007
-1-1-2011
+1-7-2011
 
 1
 
@@ -65,7 +65,6 @@ Lescha chantunala da chatscha
 II.
 Sistem da
 chatscha
-
 Geners da
 chatscha
 
@@ -99,20 +98,20 @@ vegliadetgna ed è abel da giuditgar;
 b) che po sa legitimar d'avair fatg l'examen grischun da qualificaziun;
 c) che ha fatg in'assicuranza da responsabladad che correspunda a las
 prescripziuns da la confederaziun;
-d) che na dat nagina raschun per l'exclusiun da la chatscha u per la
-refusa da la patenta.
+d) na dat nagina chaschun per vegnir exclus da la chatscha u per al
+vegnir refusà la patenta.
 3
 Il dretg da s'annunziar per la chatscha da capricorns premetta ch'il
-chatschader respectiv saja ì almain tschintg onns a la chatscha auta
-grischuna. Dal rest vala l'artitgel 11 alinea 5 da questa lescha confurm al
-senn.
+chatschader respectiv saja ì almain 5 onns a la chatscha auta grischuna.
+Dal rest vala l'artitgel 11 alinea 5 da questa lescha confurm al senn.
 4
 La patenta da chatscha auta, da chatscha da capricorns u da chatscha
-bassa autorisescha er il chatschader respectiv d'ir a chatscha da guetta ed a
+bassa autorisescha il chatschader respectiv er d'ir a chatscha da guetta ed a
 chatscha cun traplas. Chatschaders che n'èn betg en possess d'ina patenta
 da chatscha auta, da chatscha da capricorns u da chatscha bassa dastgan
 mo ir a chatscha da guetta ed a chatscha cun traplas, sch'els han prendì ina
 permissiun correspundenta.
+
 1) versiun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
 
 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006
@@ -124,7 +123,7 @@ schaner 2007
 
 2
 
-1-1-2011
+1-7-2011
 
 Lescha chantunala da chatscha
 
@@ -143,22 +142,23 @@ La patenta da chatscha autorisescha da princip d'ir a chatscha en l'entir
 chantun.
 Art. 7 2)
 1
-Motivs da refusa
+Motivs da
 La consegna da la patenta da chatscha vegn refusada a persunas:
+refusaziun
 a) che n'han betg ademplì lur obligaziuns da mantegniment e da sustegn
 fixadas legalmain u uffizialmain;
 b) che n'han betg pajà, malgrà admoniziuns, las taglias sin las entradas e
-sin la facultad ch'èn vegnidas taxadas legalmain u la taglia
-d'exemziun dal servetsch militar;
+sin la facultad ch'èn vegnidas taxadas legalmain u la taglia d'exemziun
+dal servetsch militar;
 c) che sa chattan en l'execuziun d'in chasti u da mesiras staziunaras;
 d) che èn sut avugadia, sch'i n'è betg avant maun in consentiment da
 l'avugà;
 e) che n'han betg pajà multas, custs, taxas u rembursaments da la valur
-ch'èn scadids, ils quals ellas han obtegnì pervi da violaziuns dal dretg
-da chatscha commessas en il chantun u che vegnan debitadas al
+ch'èn scadids, ils quals ellas han obtegnì pervia da violaziuns dal dretg
+da chatscha commessas en il chantun u ils quals ellas debiteschan al
 chantun a norma da la legislaziun federala u chantunala da chatscha;
 f) che na dastgan betg posseder, acquistar u purtar armas u da las qualas
-las armas èn vegnidas confiscadas pervi d'ina decisiun giudiziala u
+las armas èn vegnidas confiscadas pervia d'ina decisiun giudiziala u
 uffiziala prendida sin basa da la legislaziun davart las armas;
 g) ch'èn vegnidas exclusas da la chatscha tras il departament cumpetent
 per avair periclità la segirezza publica.
@@ -169,10 +169,7 @@ fin a lur dismessa.
 ...
 4
 ...
-Art. 8
-Ils candidats per ina patenta da chatscha han d'infurmar confurm a la Obligaziun da dar
-vardad davart ils motivs per ina refusa da la patenta e davart las premissas infurmaziuns
-per la retratga.
+
 1) versiun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
 
 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006
@@ -181,11 +178,21 @@ per il 1. da schaner 2007
 pievel dals 24 da settember 2006; M dals 29 d'avust 2005, 1235; PCG
 2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006 per il 1. da
 schaner 2007
-1-1-2011
+1-7-2011
 
 3
 
 740.000
+
+Lescha chantunala da chatscha
+
+Obligaziun da dar
+infurmaziuns
+
+Art. 8
+Ils candidats per ina patenta da chatscha han d'infurmar confurm a la
+vardad davart ils motivs per ina refusa da la patenta e davart las premissas
+per la retratga.
 
 Spezias
 permessas
@@ -199,8 +206,6 @@ preda
 Temps da
 chatscha, plans da
 prelevaziun
-
-Lescha chantunala da chatscha
 
 Art. 9
 1
@@ -236,45 +241,44 @@ Art. 11
 1
 La regenza fixescha ils temps da chatscha entaifer las periodas tenor
 l'alinea 2 uschia, ch'ils plans da prelevaziun pon vegnir ademplids entaifer
-in temp uschè curt sco pussaivel. Il temp da paregliament sto vegnir
-resguardà.
-
 1) versiun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
 
 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006
 per il 1. da schaner 2007
 2) integraziun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29
-d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16
+d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 126 da
 d'october 2006 per il 1. da schaner 2007
 
 4
 
-1-1-2011
+1-7-2011
 
 Lescha chantunala da chatscha
 
 740.000
 
+in temp uschè curt sco pussaivel. Il temp da paregliament sto vegnir
+resguardà.
 2 1)
 Ils temps da chatscha ston vegnir fixads entaifer las suandantas
 periodas:
 a) chatscha auta: il mais da settember, tut en tut maximalmain 21 dis
 cun la pussaivladad d'interrumper la chatscha per la durada d'almain
 trais dis in suenter l'auter;
-b) chatscha da capricorns: 1. dal 1. fin ils 31 d'october;
-c) chatscha bassa: 1. dal 1. d'october fin ils 30 da november,
-sin il cot da draussa e sin l'urblauna pir a partir dals 16 d'october;
-d) chatscha da guetta e chatscha cun traplas: 1. dal 1. d'october fin la fin
-da favrer,
-sin tais mo fin ils 15 da schaner, sin fiergnas noblas e sin fiergnas
-alvas mo fin ils 15 da favrer.
+b) chatscha da capricorns: dal 1. fin ils 31 d'october
+c) chatscha bassa: dal 1. d'october fin ils 30 da november, sin il cot da
+draussa e sin l'urblauna pir a partir dals 16 d'october;
+d) chatscha da guetta e chatscha cun traplas: dal 1. d'october fin la fin da
+favrer,
+tais mo fin ils 15 da schaner, fiergna nobla e fiergna alva mo fin ils 15
+da favrer.
 3
 Cun fixar ils asils da selvaschina e cun reglar la chatscha ston ins
 empruvar da cuntanscher ch'ils plans da prelevaziun vegnian ademplids
 sche pussaivel entaifer las periodas menziunadas en l'alinea 2.
 4 2)
-Sch'ils plans da prelevaziun na vegnan betg ademplids durant las
-periodas fixadas tenor l'alinea 2 da questa disposiziun, po la regenza
+Sch'ils plans da prelevaziun na vegnan betg ademplids durant ils temps
+da chatscha fixads tenor l'alinea 2 da questa disposiziun, po la regenza
 ordinar chatschas spezialas per regular ils effectivs da selvaschina che
 duran fin maximalmain ils 20 da december.
 5 3)
@@ -283,11 +287,10 @@ chatschas spezialas. Per quest intent po ella restrenscher la valaivladad da
 la patenta da chatscha sin tscherts territoris, e quai sin basa dal dumber da
 la selvaschina che sto vegnir sajettada sco er sin basa dal territori da
 chatscha. Medemamain po ella limitar il dumber da patentas da chatscha.
-
 Art. 12 4)
-Il di da la rogaziun federala, la festa grischuna d'engraziament per la Dis da schanetg
-racolta (la terza dumengia d'october) sco er en il temp dals 24 fin e cun ils
-26 da december è scumandada mintga chatscha.
+La rogaziun federala, la festa grischuna d'engraziament per la racolta (la Dis da schanetg
+terza dumengia d'october) sco er durant il temp dals 24 fin e cun ils 26 da
+december è scumandada mintga chatscha.
 
 1) versiun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
 
@@ -302,7 +305,7 @@ per il 1. da schaner 2007
 4) versiun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006
 per il 1. da schaner 2007
-1-1-2011
+1-7-2011
 
 5
 
@@ -326,7 +329,7 @@ Art. 13
 1
 Las suandantas armas da chatscha dastgan vegnir duvradas:
 a) 1)per la chatscha auta e per la chatscha da capricorns: schluppets
-d'ina chonna senza magasin e d'in caliber da minimalmain 10,2 mm;
+d'ina channa senza magasin e d'in caliber da minimalmain 10,2 mm;
 b) per la chatscha bassa e per la chatscha da guetta:
 flintas dublas, flintas dublas a chavallut u flintas cun ina chonna
 senza magasin. Flintas da spina n'èn betg permessas;
@@ -340,7 +343,7 @@ Las armas che vegnan duvradas per la chatscha ston funcziunar en urden
 ed ellas ston pudair vegnir segiradas; ellas ston esser controlladas ed
 inscrittas en il cudeschet per las patentas da chatscha.
 4
-… 2)
+... 2)
 Art. 13a 3)
 1
 Avant il cumenzament da la chatscha sto il chatschader exercitar sia
@@ -365,16 +368,16 @@ accessoris.
 
 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006
 per il 1. da schaner 2007
-2) aboliziun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29
-d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16
-d'october 2006 per il 1. da schaner 2007
+2) abolì tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
+2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006
+per il 1. da schaner 2007
 3) integraziun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29
 d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16
 d'october 2006 per il 1. da schaner 2007
 
 6
 
-1-1-2011
+1-7-2011
 
 Lescha chantunala da chatscha
 
@@ -386,8 +389,8 @@ d'auters meds auxiliars. La chatscha d'utschels d'aua dastga vegnir fatga
 mo cun in chaun examinà.
 3 1)
 Cunter il resultat d'examens da qualificaziun po vegnir fatg recurs
-entaifer diesch dis dapi la communicaziun tar l'uffizi cumpetent. En cas
-d'in recurs decida il departament definitivamain.
+entaifer 10 dis dapi la communicaziun tar l'uffizi cumpetent. En cas d'in
+recurs decida il departament definitivamain.
 
 Art. 14a 2)
 Per chatschaders cun in impediment po la regenza relaschar regulaziuns Chatschaders cun
@@ -411,8 +414,8 @@ Sch'il chatschader constatescha che l'animal sajettà na fiss betg stà
 permess tenor las prescripziuns, sto el far immediatamain ina denunzia da
 sasez. Sch'i dat dubis davart il permiss da sajettar in animal, sto el
 preschentar la preda immediatamain al guardiaselvaschina u al
-survegliader da chatscha cumpetent per la controlla. Igl è scumandà da
-midar la preda cun l'intent d'engianar.
+survegliader da chatscha ch'è cumpetent per la controlla. Igl è scumandà
+da midar la preda cun l'intent d'engianar.
 4
 La selvaschina sajettada sto vegnir tractada tenor ils princips da l'igiena
 da charn e sto vegnir duvrada confurm a l'urden.
@@ -429,12 +432,12 @@ sche la retratga provisorica resta vinavant en vigur.
 
 1) integraziun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
 
-(LGA); CUL 2006, FUC 3322; entrà en vigur il 1. da schaner 2007
+(LGA); CUL 2006, FUC 2006, 3322; entrà en vigur il 1. da schaner 2007
 2) integraziun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29
 
-d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16
+d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 126 da
 d'october 2006 per il 1. da schaner 2007
-1-1-2011
+1-7-2011
 
 7
 
@@ -489,7 +492,7 @@ lur influenza sin las culturas agriculas, sin il guaud, sin las pastgiras e sin
 autras spezias d'animals.
 3
 Sin fundament da questas retschertgas vegnan fatgs ils plans da
-prelevaziun. Quests plans fixeschan las quotas che ston vegnir prelevadas
+prelevaziun. Quests plans fixeschan las parts che ston vegnir prelevadas
 dals effectivs.
 4
 La regenza po fixar il contingent da prelevaziun dal singul chatschader.
@@ -499,12 +502,12 @@ per la planisaziun da la chatscha.
 
 1) versiun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
 
-2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006
-per il 1. da schaner 2007
+2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 126 da d'october
+2006 per il 1. da schaner 2007
 
 8
 
-1-1-2011
+1-7-2011
 
 740.000
 
@@ -520,16 +523,9 @@ ulteriuras entradas da la chatscha ha da cuvrir almain ils custs dals fatgs da c
 da chatscha.
 Art. 21a 2)
 1
-Taxas da patenta
 La taxa da patenta da la chatscha auta e da la chatscha bassa importa:
-1. chatscha auta,
-1. 3)per burgaisas svizras e per burgais svizzers e per esters domiciliads chatscha bassa,
-speziala,
-che han almain dapi trais mais successivs lur domicil en il chantun chatscha
-chatscha da
-Grischun:
-guetta e chatscha
-cun traplas
+1. 3)per burgais svizzers e per esters domiciliads che han almain dapi 3
+mais successivs lur domicil en il chantun Grischun:
 
 2.
 
@@ -542,36 +538,50 @@ cun traplas
 6.
 
 a) chatscha auta
-fr. 690.–
+fr. 697.–
 b) chatscha bassa
-fr. 278.–
-per burgaisas svizras e per burgais svizzers sco er per persunas estras
-domiciliadas en Svizra senza domicil en il chantun, che han dentant gì
-pli baud durant almain diesch onns lur domicil en il chantun
-Grischun:
-a) chatscha auta
-almain fr. 1 300.– e maximalmain fr. 2 000.–
-b) chatscha bassa almain fr. 500.– e maximalmain
-fr. 800.–
-per autras burgaisas svizras e per auters burgais svizzers sco er per
-persunas estras domiciliadas en Svizra senza domicil en il chantun:
-a) chatscha auta
-almain fr. 2 000.– e maximalmain fr. 3 500.–
-b) chatscha bassa almain fr. 800.– e maximalmain fr. 1 500.–
+fr. 281.–
+per burgais svizzers sco er per persunas estras domiciliadas en Svizra
+senza domicil en il chantun, che han dentant gì pli baud durant almain
+10 onns lur domicil en il chantun Grischun:
+a) chatscha auta almain
+fr. 300.– e maximalmain fr. 2 000.–
+b) chatscha bassa almain
+fr. 500.– e maximalmain fr. 800.–
+per auters burgais svizzers sco er per persunas estras domiciliadas en
+Svizra senza domicil en il chantun:
+a) chatscha auta almain
+fr. 2 000. – e maximalmain fr. 3 500.–
+b) chatscha bassa almain
+fr. 800.– e maximalmain fr. 1 500.–
 per persunas estras cun dimora en il chantun:
-a) chatscha auta
-almain fr. 4 000.– e maximalmain fr. 6 000.–
-b) chatscha bassa almain fr. 1 500.– e maximalmain fr. 2 500.–
+a) chatscha auta almain
+fr. 4 000.– e maximalmain fr. 6 000.–
+b) chatscha bassa almain
+fr. 1 500.– e maximalmain fr. 2 500.–
 per autras persunas estras:
-a) chatscha auta
-almain fr. 8 000.– e maximalmain fr. 13 000.–
-b) chatscha bassa almain fr. 6 000.– e maximalmain fr. 8 000.–
-4)
-per duvrar in chaun da chatscha:
-a) tar burgaisas svizras e tar burgais svizzers sco er tar
-esters domiciliads cun domicil en il chantun
+a) chatscha auta almain
+fr. 8 000.– e maximalmain fr. 13 000.–
+b) chatscha bassa almain
+fr. 6 000.– e maximalmain fr. 8 000.–
 
-fr. 138.–
+Taxas da patenta
+1. chatscha auta,
+chatscha bassa,
+chatscha speziala,
+chatscha da
+guetta e chatscha
+cun traplas
+
+4)per duvrar in chaun da chatscha:
+
+a) tar burgais svizzers sco er tar persunas estras
+domiciliadas cun domicil en il chantun
+b) tar burgais svizzers sco er tar persunas estras cun
+domicil ordaifer il chantun
+
+fr. 139.–
+fr. 418.–
 
 1) versiun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
 
@@ -580,19 +590,15 @@ per il 1. da schaner 2007
 2) integraziun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29
 d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16
 d'october 2006 per il 1. da schaner 2007
-3) versiun tenor CR dals 4 da matg 2010; entrada en vigur il 1. da zercladur 2010
-4) versiun tenor CR dals 4 da matg 2010; entrada en vigur il 1. da zercladur 2010
-1-1-2011
+3) versiun tenor CR dals 3 da matg 2011; entrà en vigur il 1. da zercladur 2011
+4) versiun tenor CR dals 3 da matg 2011; entrà en vigur il 1. da zercladur 2011
+1-7-2011
 
 9
 
 740.000
 
 Lescha chantunala da chatscha
-b) tar burgaisas svizras e tar burgais svizzers sco er tar
-esters cun domicil ordaifer il chantun
-fr. 414.–
-2
 Per ir a chatscha speziala ha il chatschader da pajar ina taxa da patenta
 d'almain 50 francs e da maximalmain 200 francs ed ultra da quai ha el da
 pajar ina taxa da prelevaziun per la selvaschina d'ungla sajettada. Questa
@@ -603,32 +609,29 @@ Per ir a chatscha da guetta ed a chatscha cun traplas ha il chatschader da
 pajar ina taxa da patenta da maximalmain 50 francs, sch'el n'ha betg
 prendì ina patenta da chatscha auta, da chatscha da capricorns u ina
 patenta da chatscha bassa l'onn respectiv.
-Art. 21b 1)
-Per ir a chatscha da capricorns ha il chatschader da pajar ina taxa da
-patenta d'almain 100 francs e da maximalmain 200 francs sco er ina taxa
-da prelevaziun.
 2
-La taxa da prelevaziun importa maximalmain 200 francs per ina chauracapricorn sco er per bucs d'in fin trais onns, maximalmain 400 francs per
-bucs da quatter e tschintg onns e maximalmain 700 francs per bucs da sis
-onns e passa.
 
-2. chatscha sin
+2. chatscha da
 capricorns
-
-1
 
 3. fixaziun ed
 adattaziun da las
 taxas
 
-1
-
 Taxas per
 servetschs
 
+Art. 21b 1)
 1
-
+Per ir a chatscha da capricorns ha il chatschader da pajar ina taxa da
+patenta d'almain 100 francs e da maximalmain 200 francs sco er ina taxa
+da prelevaziun.
+2
+La taxa da prelevaziun importa maximalmain 200 francs per ina chauracapricorn sco er per bucs dad 1 fin 3 onns, maximalmain 400 francs per
+bucs da 4 e da 5 onns e maximalmain 700 francs per bucs da 6 onns e
+passa.
 Art. 21c 2)
+1
 Las taxas da patenta e las taxas da prelevaziun tenor l'artitgel 21a alinea
 1 cifras 2 fin 5, tenor l'artitgel 21a alineas 2 e 3 sco er tenor l'artitgel 21b
 da questa lescha vegnan fixadas da la regenza.
@@ -640,29 +643,30 @@ Art. 21d 3)
 Per prestaziuns da servetsch da l'uffizi cumpetent en favur da terzas
 persunas po vegnir dumandada ina indemnisaziun da l'incumbensader, dal
 benefizià u dal chaschunader culpaivel.
+1
 
 1) integraziun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29
 
-d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16
+d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 126 da
 d'october 2006 per il 1. da schaner 2007
 2) integraziun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29
-d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16
+d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 126 da
 d'october 2006 per il 1. da schaner 2007
 3) integraziun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29
-d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16
+d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 126 da
 d'october 2006 per il 1. da schaner 2007
 
 10
 
-1-1-2011
+1-7-2011
 
 Lescha chantunala da chatscha
 
 740.000
 
-2
 L'indemnisaziun vegn calculada tenor il temp impundì e tenor ils custs
 reals.
+2
 
 VI.
 
@@ -682,8 +686,8 @@ che correspundan a la selvaschina e cumplettadas las premissas da pavel
 en vista a temps da mancanza.
 2
 Suenter avair consultà ils circuls interessads relascha la regenza in
-reglament da tgira 1) e regla en quel las mesiras da tgira, l'activitad da tgira
-sco er il diever dals meds da tgira. Il chantun metta a disposiziun
+reglament da tgira e regla en quel las mesiras da tgira, l'activitad da tgira
+sco er il diever dals meds da tgira 1). Il chantun metta a disposiziun
 annualmain ils meds da tgira necessaris.
 Art. 24
 La regenza prenda las mesiras necessarias per impedir e per cumbatter las Malsognas da la
@@ -709,7 +713,7 @@ bittadas giu.
 
 1) DG 740.300
 
-1-1-2011
+1-7-2011
 
 11
 
@@ -718,9 +722,9 @@ bittadas giu.
 Lescha chantunala da chatscha
 2 1)
 Surpassan ils disturbis en ils territoris nua che la selvaschina passenta
-l'enviern la dimensiun usitada al lieu e pregiuditgeschan els la vita e la
+l'enviern la dimensiun usitada al lieu e pregiuditgeschan quels la vita e la
 prosperitad da la selvaschina, pon las vischnancas limitar localmain e
-temporarmain il dretg d'access a quests lieus, sche l'intent da questa lescha
+temporalmain il dretg d'access a quests lieus, sche l'intent da questa lescha
 giustifitgescha quai. Ils interess cuntraris ston vegnir resguardads cun trair
 quella decisiun.
 
@@ -735,7 +739,7 @@ l'effectiv ed a proteger las spezias da selvaschina periclitadas cunter ils
 disturbis da la chatscha.
 2
 Ils asils da selvaschina chantunals vegnan fixads da la regenza per regla
-per la durada da tschintg onns. La vischnanca territoriala e las vischnancas
+per la durada da 5 onns. La vischnanca territoriala e las vischnancas
 territorialas che cunfineschan cun l'asil da selvaschina ston vegnir
 consultadas. Resalvada resta la cumpetenza dal cussegl federal per ils
 territoris federals scumandads per la chatscha.
@@ -744,11 +748,13 @@ Asils da selvaschina dastgan mo vegnir stgaffids e mantegnids, sche
 l'intent da la lescha giustifitgescha quai.
 4
 Asils da selvaschina pon vegnir midads u abolids avant ch'il termin fixà
-saja scrudà, sche la regulaziun dals effectivs da selvaschina, sche interess
+scroda, sche la regulaziun dals effectivs da selvaschina, sche interess
 forestals u agriculs pretendan quai.
 
 VII.
 Prevenziun
+
+Agid a sasez
 
 Donns da selvaschina
 
@@ -758,27 +764,31 @@ Il chantun procura – cun la chatscha, cun la tgira e cun l'utilisaziun dals
 spazis da viver – per effectivs da selvaschina che na chaschunan betg
 donns excessivs vi dal guaud e vi da las culturas agriculas.
 2
-Ils donns vi dal guaud na dastga betg periclitar il regiuvnament natiral
+Ils donns vi dal guaud na dastgan betg periclitar la regiuvinaziun natirala
 cun spezias da plantas che correspundan al lieu e che servan sco basa per
 ina cultivaziun persistenta.
+Art. 30 2)
+1
+Per proteger ils animals domestics, las immobiglias e las culturas
+agriculas èsi permess als proprietaris dals bains immobigliars ed als
+1)
 
-1) versiun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
-
+versiun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006
 per il 1. da schaner 2007
+2) versiun dals alineas 1 e 2 sco er integraziun da l'alinea 3 tenor il conclus dal
+pievel dals 24 da settember 2006; M dals 29 d'avust 2005, 1235; PCG
+2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006 per il 1. da
+schaner 2007
 
 12
 
-1-1-2011
+1-7-2011
 
 Lescha chantunala da chatscha
 
 740.000
 
-Art. 30 1)
-1
-Per proteger ils animals domestics, las immobiglias e las culturas Agid a sasez
-agriculas èsi permess als proprietaris dals bains immobigliars ed als
 fittadins da pigliar u da sajettar senza ina permissiun speziala singuls
 animals che fan donn. Igl è admess da transmetter quest dretg a persunas
 ch'èn autorisadas d'ir a chatscha.
@@ -793,7 +803,7 @@ Art. 31
 Il chantun paja contribuziuns vi dals custs da las mesiras da defensiun Mesiras da
 defensiun
 per evitar donns da selvaschina.
-2 2)
+2 1)
 Per prevegnir a donns da selvaschina po l'uffizi cumpetent ordinar da
 tut temp da sajettar animals selvadis e permess per la chatscha.
 3
@@ -806,45 +816,38 @@ Il chantun indemnisescha ils donns che vegnan chaschunads da la Indemnisaziun
 selvaschina permessa e da capricorns vi da las culturas agriculas e vi dals
 animals da niz. L'indemnisaziun scroda en cas da donns da bagatella.
 2
-Ils donns vi dals regiuvnaments natirals e vi da las plantaziuns en il
+Ils donns vi da las regiuvinaziuns natiralas e vi da las plantaziuns en il
 guaud ch'èn vegnids chaschunads da la selvaschina permessa e da
-capricorns vegnan indemnisads adequatamain. L'indemnisaziun succeda
-en furma da contribuziuns dal chantun per mesiras ch'èn necessarias per
-garantir las funcziuns dal guaud.
+capricorns vegnan indemnisads adequatamain. L'indemnisaziun vegn
+fatga en furma da contribuziuns dal chantun per mesiras ch'èn necessarias
+per garantir las funcziuns dal guaud.
 3
 La confederaziun ed il chantun indemniseschan ils donns che vegnan
 chaschunads da la selvaschina protegida en il rom da la legislaziun
-federala 3).
+federala 2).
+4
+L'indemnisaziun u la contribuziun scroda u vegn reducida, sch'il
+donnegià n'ha betg prendì las mesiras da defensiun che pudevan vegnir
+pretendidas dad el.
 1
 
-1) versiun dals alineas 1 e 2 sco er integraziun da l'alinea 3 tenor il conclus dal
+Art. 33
+Il cussegl grond regla en l'ordinaziun executiva l'obligaziun da Ordinaziun
+contribuziun e d'indemnisaziun per evitar e per indemnisar donns da executiva
+selvaschina. 3)
+1) versiun da l'alinea 2 ed integraziun da l'alinea 3 tenor il conclus dal pievel dals
 
-pievel dals 24 da settember 2006; M dals 29 d'avust 2005, 1235; PCG
-2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006 per il 1. da
-schaner 2007
-2) versiun da l'alinea 2 ed integraziun da l'alinea 3 tenor il conclus dal pievel dals
 24 da settember 2006; M dals 29 d'avust 2005, 1235; PCG 2005/2006, 930;
 mess en vigur cun CR dals 16 d'october 2006 per il 1. da schaner 2007
-3) CS 922
-1-1-2011
+2) CS 922
+
+1-7-2011
 
 13
 
 740.000
 
 Lescha chantunala da chatscha
-L'indemnisaziun u la contribuziun scroda u vegn reducida, sch'il
-donnegià n'ha betg prendì las mesiras da defensiun raschunaivlas.
-
-4
-
-Ordinaziun
-executiva
-
-Art. 33
-Il cussegl grond regla en l'ordinaziun executiva 1) l'obligaziun da
-contribuziun e d'indemnisaziun per evitar e per indemnisar donns da
-selvaschina.
 
 VIII. Infurmaziun, scolaziun e perscrutaziun
 Infurmaziun
@@ -855,7 +858,9 @@ supplementara
 
 Examen da
 qualificaziun
-1. princip
+1. Princip
+
+2. Excepziuns
 
 Art. 34
 Il departament procura che la populaziun vegnia infurmada
@@ -864,12 +869,12 @@ basegns e davart sia protecziun.
 Art. 35
 Il departament procura per la scolaziun e per la furmaziun supplementara
 dals organs da surveglianza da chatscha e per quella dals chatschaders.
-Art. 36 2)
+Art. 36 1)
 1
 Las persunas che accumpleschan l'onn chalendar almain il 18avel onn da
 vegliadetgna, che han ademplì la prestaziun da tgira prescritta, che n'èn
-betg vegnidas sentenziadas cun vigur legala ils ultims trais onns pervi da
-maltractament d'animals intenziunà, ed envers las qualas i na dat nagins
+betg vegnidas sentenziadas cun vigur legala ils ultims trais onns pervia da
+maltractament d'animals intenziunà, ed envers las qualas i n'existan nagins
 motivs da refusa tenor l'artitgel 7 da questa lescha, pon s'annunziar per
 l'examen da qualificaziun.
 2
@@ -878,35 +883,39 @@ l'examen da qualificaziun e fixescha tge pretensiuns ch'ils candidats ston
 ademplir per reussir l'examen.
 3
 Ella fixescha ina taxa d'examen da maximalmain 300 francs.
-
-1) DG 740.010
-2) versiun dals alineas 1 e 2 sco er integraziun da l'alinea 3 tenor il conclus dal
-
-pievel dals 24 da settember 2006; M dals 29 d'avust 2005, 1235; PCG
-2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006 per il 1. da
-schaner 2007
-
-14
-
-1-1-2011
-
-Lescha chantunala da chatscha
-
-740.000
-
-4 1)
+4 2)
 Cunter il resultat d'examens da qualificaziun po vegnir fatg recurs
-entaifer diesch dis dapi la communicaziun tar l'uffizi cumpetent. En cas
-d'in recurs decida il departament definitivamain.
-
-Art. 36a 2)
+entaifer 10 dis dapi la communicaziun tar l'uffizi cumpetent. En cas d'in
+recurs decida il departament definitivamain.
+Art. 36a 3)
 1
-Chatschaders che han fatg – en Svizra u a l'exteriur – in examen da tir 2. excepziuns
+Chatschaders che han fatg – en Svizra u a l'exteriur – in examen da tir
 equivalent a las pretensiuns dal chantun Grischun, pon vegnir dispensads
 da l'examen d'armas e da tir.
 2
 La cumprova correspundenta sto vegnir procurada dal chatschader
 respectiv.
+
+1)
+
+DG 740.010
+
+2) versiun dals alineas 1 e 2 sco er integraziun da l'alinea 3 tenor il conclus dal
+
+pievel dals 24 da settember 2006; M dals 29 d'avust 2005, 1235; PCG
+2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006 per il 1. da
+schaner 2007
+3) integrà tenor l'agiunta tar la lescha davart la giurisdicziun administrativa (LGA);
+CUL 2006, FUC 2006, 3322; entrà en vigur il 1. da schaner 2007
+
+14
+
+1-7-2011
+
+Lescha chantunala da chatscha
+
+740.000
+
 Art. 37
 1
 Il chantun paja contribuziuns vi da projects da perscrutaziun ch'èn Perscrutaziun
@@ -938,35 +947,27 @@ Ils circuls interessads han il dretg da far propostas. La perioda d'uffizi
 dals commembers dura maximalmain 12 onns.
 4
 La regenza regla las incumbensas da la cumissiun.
+Art. 41 1)
+L'uffizi cumpetent è il post chantunal spezialisà per dumondas da Uffizi cumpetent
+chatscha.
+Art. 42 2)
+Ils guardiaselvaschina adempleschan spezialmain funcziuns da la tgira, da Guardiaselvaschi
+la planisaziun e da la polizia da chatscha. Els èn suttamess a l'uffizi na
+cumpetent ed al gidan ad ademplir sias incumbensas.
 
-1) integraziun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+1) integraziun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29
 
-(LGA); CUL 2006, FUC 3322; entrà en vigur il 1. da schaner 2007
-2) integraziun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29
-
-d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16
+d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 126 da
 d'october 2006 per il 1. da schaner 2007
-1-1-2011
+2) versiun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
+2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006
+per il 1. da schaner 2007
+
+1-7-2011
 
 15
 
 740.000
-
-Lescha chantunala da chatscha
-
-Uffizi cumpetent
-
-Art. 41 1)
-L'uffizi cumpetent è il post chantunal spezialisà per dumondas da
-chatscha.
-
-Guardiaselvaschi
-na
-
-Art. 42 2)
-Ils guardiaselvaschina adempleschan spezialmain funcziuns da la tgira, da
-la planisaziun e da la polizia da chatscha. Els èn suttamess a l'uffizi
-cumpetent ed al gidan ad ademplir sias incumbensas.
 
 Survegliaders da
 chatscha
@@ -974,10 +975,18 @@ chatscha
 Organs da
 surveglianza
 
+Obligaziun da dar
+infurmaziuns
+
+Selvaschina
+disgraziada
+
+Lescha chantunala da chatscha
+
 Art. 43
 Ils survegliaders da chatscha lavuran sut la direcziun e sut la controlla dals
 guardiaselvaschina. Els als gidan ad ademplir lur incumbensas.
-Art. 44 3)
+Art. 44 1)
 1
 La surveglianza da chatscha vegn pratitgada:
 a) dal schef da l'uffizi cumpetent;
@@ -997,42 +1006,38 @@ obligaziuns sco la polizia chantunala.
 3
 La regenza regla las incumbensas e las cumpetenzas dals organs da
 surveglianza da chatscha.
+Art. 45 2)
+Tgi ch'è en possess da selvaschina, da trofeas u da charn da selvaschina,
+tgi che venda talas u tgi che ha survegnì talas sco preparatur, è obligà da
+dar infurmaziuns vardaivlas a las autoritads cumpetentas davart lur
+derivanza. Resalvà resta il dretg da refusar da dar perditga tenor il cudesch
+da procedura penala 3).
+Art. 46
+1
+La selvaschina disgraziada tutga al chantun.
+2
+Il chattader po disponer da la trofea, sch'el ha annunzià la selvaschina
+disgraziada confurm a l'urden ad in guardiaselvaschina u ad in
+survegliader da chatscha.
 
-1) Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
+1) versiun dals alineas 1 e 2 sco er integraziun da l'alinea 3 tenor il conclus dal
 
-2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt
-2) versiun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
-2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006
-per il 1. da schaner 2007
-3) versiun dals alineas 1 e 2 sco er integraziun da l'alinea 3 tenor il conclus dal
 pievel dals 24 da settember 2006; M dals 29 d'avust 2005, 1235; PCG
 2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006 per il 1. da
 schaner 2007
+2) versiun tenor la cifra 16 da l'agiunta tar la LItCPP, FUC 2010, 2440; entrà en
+vigur il 1. da schaner 2011
+3) CS 312.0
 
 16
 
-1-1-2011
+1-7-2011
 
 Lescha chantunala da chatscha
 
 740.000
 
-Art. 45 1)
-Tgi ch'è en possess da selvaschina, da trofeas u da charn da selvaschina, Obligaziun da dar
-tgi che venda talas u tgi che ha survegnì talas sco preparatur, è obligà da infurmaziuns
-dar infurmaziuns vardaivlas a las autoritads cumpetentas davart lur
-derivanza. Resalvà resta il dretg da refusar da dar perditga tenor il cudesch
-da procedura penala 2).
-Art. 46
-1
-Selvaschina
-La selvaschina disgraziada tutga al chantun.
-disgraziada
-2
-Il chattader po disponer da la trofea, sch'el ha annunzià la selvaschina
-disgraziada confurm a l'urden ad in guardiaselvaschina u ad in
-survegliader da chatscha.
-3 3)
+3 1)
 En cas motivads surlascha l'uffizi cumpetent la selvaschina disgraziada
 al chattader.
 
@@ -1040,7 +1045,7 @@ X.
 
 Disposiziuns penalas
 
-Art. 47 4)
+Art. 47 2)
 1
 Tgi che violescha sapientivamain u per negligientscha questa lescha u Surpassaments
 dretg
@@ -1048,59 +1053,66 @@ decrets e disposiziuns che sa basan sin quella, vegn chastià cun ina multa dal
 chantunal
 fin a 20 000 francs, sche la violaziun na vegn betg gia chastiada tenor
 dretg federal. L'emprova e la cumplicitad èn chastiablas.
-2
-Uschenavant ch'il dretg federal u che questa lescha na dispona betg
-insatge auter, sa drizza la procedura tenor la procedura penala
-chantunala 5).
+2 3)
+Uschenavant ch'il dretg federal u questa lescha na dispona betg
+autramain, sa drizza la procedura tenor il cudesch da procedura penala 4) e
+tenor la legislaziun introductiva chantunala 5).
+Art. 47a 6)
+Surpassaments pon vegnir chastiads en la procedura da multas Procedura da
+multas
+disciplinaras tenor il dretg chantunal.
+disciplinaras
+1. Princip
 
-1) versiun tenor la cifra 16 da l'agiunta tar la LItCPP, FUC 2010, 2439; entrà en
+Art.
 
-vigur il 1. da schaner 2011
-2) CS 312.0
-3) versiun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
+47b – 47c 7)
+
+1) versiun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
 
 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006
 per il 1. da schaner 2007
-4) versiun tenor CCG dals 20 d'avrigl 2004, 747; M pertutgant l'examinaziun da
+2) versiun tenor CCG dals 20 d'avrigl 2004, 747; M pertutgant l'examinaziun da
 las structuras e da las prestaziuns per sanar las finanzas dal chantun dals 13 da
 schaner 2004, 607; PCG 2003/2004, 766; mess en vigur cun CR dals 10 d'avust
 2004 per il 1. da settember 2004
-5) DG 350.000
-1-1-2011
+3) versiun tenor la cifra 16 da l'agiunta tar la LItCPP, FUC 2010, 2440; entrà en
+vigur il 1. da schaner 2011
+4) CS 312.0
+5) DG 350.100
+6) versiun tenor la cifra 16 da l'agiunta tar la LItCPP, FUC 2010, 2439; entrà en
+vigur il 1. da schaner 2011
+7) integraziun tenor CCG dals 20 d'avrigl 2004, 747; M pertutgant l'examinaziun
+da las structuras e da las prestaziuns per sanar las finanzas dal chantun dals 13
+da schaner 2004, 607; PCG 2003/2004, 766; mess en vigur cun CR dals 10
+d'avust 2004 per il 1. da settember 2004
+1-7-2011
 
 17
 
 740.000
 
-Procedura da
-multas
-disciplinaras
-1. princip
-
 Lescha chantunala da chatscha
 
-Art. 47a 1)
-Surpassaments pon vegnir chastiads en la procedura da multas
-disciplinaras tenor il dretg chantunal.
-Art.
-
-2. registers 4)
-
-Chasti accessoric
-
-47b – 47c 2)
-
-Art. 47d 3)
-1
+Art. 47d 1)
 Multas disciplinaras ch'èn vegnidas pronunziadas cun vigur legala sco er
 las persunalias da l'autur dal delict pon vegnir registradas en in register
 chantunal.
 2
 Las datas ston vegnir stizzadas il pli tard 5 onns suenter lur registraziun.
-Art. 48 5)
+
+2. Register 2)
+
+1
+
+Chasti accessoric
+
+1
+
+Art. 48 3)
 Sin fundament dal dretg chantunal privescha il derschader il chatschader
-dal dretg d'ir a chatscha per almain in onn e per maximalmain diesch
-onns, sch'il possessur da l'autorisaziun:
+dal dretg d'ir a chatscha per almain 1 onn e per maximalmain 10 onns,
+sch'il possessur da l'autorisaziun:
 a) ha maltractà sapientivamain animals sco autur, provocatur u cumplizi
 dal delict, ha laschà selvaschina sajettada sin il lieu u ha midà
 selvaschina cun l'intenziun d'engianar;
@@ -1109,56 +1121,62 @@ c) ha commess in grev surpassament intenziunà dal dretg da chatscha.
 2
 La privaziun dal dretg d'ir a chatscha tenor l'alinea 1 da questa
 disposiziun vala mo per il chantun.
+Art.
+
+Consegna
+tralaschada da la
+glista da
+prelevaziun
+
+Selvaschina
+sajettada
+illegalmain
+1. princip
+
+49 4)
+
+Art. 50 5)
+La consegna tralaschada u retardada da la glista da prelevaziun vegn
+chastiada da l'uffizi cumpetent en la procedura da multas disciplinaras
+tenor il dretg chantunal cun ina multa da fin a 200 francs.
+Art. 51
 1
+Sche la selvaschina sajettada illegalmain na po betg vegnir utilisada, ha
+il chatschader fallibel da prestar in rembursament da la valur al chantun. Il
 
-1) versiun tenor la cifra 16 da l'agiunta tar la LItCPP, FUC 2010, 2439; entrà en
+1) integraziun tenor CCG dals 20 d'avrigl 2004, 747; M pertutgant l'examinaziun
 
+da las structuras e da las prestaziuns per sanar las finanzas dal chantun dals 13
+da schaner 2004, 607; PCG 2003/2004, 766; mess en vigur cun CR dals 10
+d'avust 2004 per il 1. da settember 2004
+2) versiun tenor la cifra 16 da l'agiunta tar la LItCPP, FUC 2010, 2439; entrà en
 vigur il 1. da schaner 2011
-2) abolì tenor la cifra 16 da l'agiunta tar la LItCPP, FUC 2010, 2439; entrà en vigur
-
-il 1. da schaner 2011
-3) integrà tenor CCG dals 20 d'avrigl 2004, 747; M pertutgant l'examinaziun da las
-
+3) versiun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
+2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006
+per il 1. da schaner 2007
+4) abolì tenor CCG dals 20 d'avrigl 2004, 747; M pertutgant l'examinaziun da las
 structuras e da las prestaziuns per sanar las finanzas dal chantun dals 13 da
 schaner 2004, 607; PCG 2003/2004, 766; mess en vigur cun CR dals 10 d'avust
 2004 per il 1. da settember 2004
-4) versiun tenor la cifra 16 da l'agiunta tar la LItCPP, FUC 2010, 2439; entrà en
+5) versiun tenor la cifra 16 da l'agiunta tar la LItCPP, FUC 2010, 2439; entrà en
 vigur il 1. da schaner 2011
-5) versiun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29 d'avust
-2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16 d'october 2006
-per il 1. da schaner 2007
 
 18
 
-1-1-2011
+1-7-2011
 
 Lescha chantunala da chatscha
 
-Art.
-
 740.000
 
-49 1)
-
-Art. 50 2)
-La consegna tralaschada u retardada da la glista da prelevaziun vegn Consegna
-da la
-chastiada da l'uffizi cumpetent en la procedura da multas disciplinaras tralaschada
-glista da
-tenor il dretg chantunal cun ina multa da fin a 200 francs.
-prelevaziun
-Art. 51
-1
-Selvaschina sajettada illegalmein croda al chantun e vegn quintada tar in Selvaschina
-sajettada
-eventual contingent da prelevaziun.
-illegalmain
-2 3)
-Il chatschader fallibel po vegnir obligà da surpigliar l'animal senza 1. princip
+rembursament da la valur per las singulas spezias da selvaschina vegn fixà
+da la regenza.
+2 1)
+Il chatschader fallibel po vegnir obligà da surpigliar l'animal senza
 chau per il pretsch da charn da selvaschina fixà da la regenza.
-Art. 52 4)
+Art. 52 2)
 1
-Sche la selvaschina sajettada illegalmain na po betg vegnir utilisada, ha 2. rembursament
+Sche la selvaschina sajettada illegalmain na po betg vegnir utilisada, ha 2. Rembursament
 il chatschader fallibel da prestar in rembursament da la valur al chantun. Il da la valur
 rembursament da la valur per las singulas spezias da selvaschina vegn fixà
 da la regenza.
@@ -1166,89 +1184,82 @@ da la regenza.
 L'autoritad penala che giuditgescha la sajettada illegala ha da decider a
 medem temp er davart il rembursament da la valur.
 3
-… 5)
+... 3)
 
-1) abolì tenor CCG dals 20 d'avrigl 2004, 747; M pertutgant l'examinaziun da las
+XI.
 
-structuras e da las prestaziuns per sanar las finanzas dal chantun dals 13 da
-schaner 2004, 607; PCG 2003/2004, 766; mess en vigur cun CR dals 10 d'avust
-2004 per il 1. da settember 2004
-2) versiun tenor la cifra 16 da l'agiunta tar la LItCPP, FUC 2010, 2439; entrà en
-vigur il 1. da schaner 2011
-3) integraziun tenor CCG dals 20 d'avrigl 2004, 747; M pertutgant l'examinaziun
-da las structuras e da las prestaziuns per sanar las finanzas dal chantun dals 13
-da schaner 2004, 607; PCG 2003/2004, 766; mess en vigur cun CR dals 10
-d'avust 2004 per il 1. da settember 2004
-4) versiun tenor CCG dals 20 d'avrigl 2004, 747; M pertutgant l'examinaziun da
+Disposiziuns finalas e transitoricas
+
+Art. 53
+1
+Entrada en vigur,
+La regenza fixescha il termin da l'entrada en vigur da questa lescha. 4)
+aboliziun dal
+2
+Sin quest termin vegnan abolidas la lescha davart la chatscha e la dretg vertent
+protecziun da selvaschina e d'utschels en il chantun Grischun dals 4 da
+november 1962, revedida parzialmain ils 14 d'october 1973 5), sco er las
+
+1) versiun tenor CCG dals 20 d'avrigl 2004, 747; M pertutgant l'examinaziun da
+
 las structuras e da las prestaziuns per sanar las finanzas dal chantun dals 13 da
 schaner 2004, 607; PCG 2003/2004, 766; mess en vigur cun CR dals 10 d'avust
 2004 per il 1. da settember 2004
-5) abolì tenor CCG dals 20 d'avrigl 2004, 747; M pertutgant l'examinaziun da las
+2) versiun tenor CCG dals 20 d'avrigl 2004, 747; M pertutgant l'examinaziun da
+las structuras e da las prestaziuns per sanar las finanzas dal chantun dals 13 da
+schaner 2004, 607; PCG 2003/2004, 766; mess en vigur cun CR dals 10 d'avust
+2004 per il 1. da settember 2004
+3) abolì tenor CCG dals 20 d'avrigl 2004, 747; M pertutgant l'examinaziun da las
 structuras e da las prestaziuns per sanar las finanzas dal chantun dals 13 da
 schaner 2004, 607; PCG 2003/2004, 766; mess en vigur cun CR dals 10 d'avust
 2004 per il 1. da settember 2004
-1-1-2011
+4) La regenza ha reglà l'entrada en vigur sco suonda:
+1. La lescha davart la chatscha e la protecziun da selvaschina en il chantun
+Grischun dals 4 da zercladur 1989 vegn messa en vigur il 1. d'avrigl 1990 cun
+excepziun da las suandantas disposiziuns.
+2. Ils art. 7, 8, 13, 28, 46, 48 fin 52 e 54 vegnan mess en vigur gia il 1. da
+settember 1989.
+Sin quest termin vegnan abolids ils art. 4, 17 lit. b), c), d), e) ed 1) sco er ils art.
+40 fin 44 da la lescha davart la chatscha e la protecziun da selvaschina e
+d'utschels en il chantun Grischun dals 4 da november 1962, revedida
+parzialmain ils 14 d'october 1973
+5) CUL 1963, 257; CUL 1974, 439; CUL 1986, 1626
+1-7-2011
 
 19
 
 740.000
 
 Lescha chantunala da chatscha
-
-XI.
-Entrada en vigur,
-aboliziun dal
-dretg vertent
-
-Art. 53
-1
-La regenza fixescha il termin da l'entrada en vigur da questa lescha 1).
-2
-Sin quest termin vegnan abolidas la lescha davart la chatscha e la
-protecziun da selvaschina e d'utschels en il chantun Grischun dals 4 da
-november 1962, revedida parzialmain ils 14 d'october 1973 2), sco er las
 disposiziuns da tut ils auters relaschs che stattan en cuntradicziun cun
 questa lescha.
 Art.
 
-Midada dal dretg
-vertent
+Midada dal
+dretg vertent
 
-Disposiziuns finalas e transitoricas
+54 1)
 
-54 3)
-
-Art. 55 4)
-La lescha chantunala da pestga dals 26 da november 2000 5) vegn midada
+Art. 55 2)
+La lescha chantunala da pestga dals 26 da november 2000 3) vegn midada
 sco suonda:
-Remplazzament d'expressiuns
+Remplazzament d'ina expressiun
 En ils artitgels 19 alinea 1, 21, 28 alineas 1 e 2, 32 alineas 1 e 2 (er
 marginala), 35 alinea 1 e 36b vegn remplazzada l'expressiun "inspecturat
 da pestga" tras "uffizi cumpetent".
 En l'artitgel 33 alinea 1 litera a ed alinea 2 vegn remplazzada l'expressiun
 "inspectur da pestga" tras "schef da l'uffizi cumpetent".
 
-1) La regenza ha reglà l'entrada en vigur sco suonda:
+1) abolì tenor CCG dals 20 d'avrigl 2004, 747; M pertutgant l'examinaziun da las
 
-1. La lescha davart la chatscha e la protecziun da selvaschina en il chantun
-Grischun dals 4 da zercladur 1989 vegn messa en vigur il 1. d'avrigl 1990 cun
-excepziun da las suandantas disposiziuns
-2. Ils art. 7, 8, 13, 28, 46, 48 fin 52 e 54 vegnan mess en vigur gia il 1. da
-settember 1989
-Sin quest termin vegnan abolids ils art. 4, 17 lit. b), c), d), e) ed 1) sco er ils art.
-40 fin 44 da la lescha davart la chatscha e la protecziun da selvaschina e
-d'utschels en il chantun Grischun dals 4 da november 1962, revedida
-parzialmain ils 14 d'october 1973
-2) CUL 1963, 257; CUL 1974, 439; CUL 1986, 1626
-3) abolì tenor CCG dals 20 d'avrigl 2004, 747; M pertutgant l'examinaziun da las
 structuras e da las prestaziuns per sanar las finanzas dal chantun dals 13 da
 schaner 2004, 607; PCG 2003/2004, 766; mess en vigur cun CR dals 10 d'avust
 2004 per il 1. da settember 2004
-4) integraziun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29
-d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 16
+2) integraziun tenor il conclus dal pievel dals 24 da settember 2006; M dals 29
+d'avust 2005, 1235; PCG 2005/2006, 930; mess en vigur cun CR dals 126 da
 d'october 2006 per il 1. da schaner 2007
-5) DG 760.100
+3) DG 760.100
 
 20
 
-1-1-2011
+1-7-2011
