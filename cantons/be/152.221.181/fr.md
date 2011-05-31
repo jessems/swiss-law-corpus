@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "fr"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/126827/fr"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/126845/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -72,9 +72,9 @@ autonomes.
 
 Art. 4
 Conférences et commissions
-1 Les conférences et les commissions instituées en vertu de la législation spéciale sont attribuées à la
+1 Les conférences et les commissions instituées en vertu de la législation relative à la formation et à la
 
-Direction de l'instruction publique. Elles sont énumérées à l'annexe II.
+culture sont attribuées à la Direction de l'instruction publique. [Teneur du 25. 5. 2011]
 2 Le Conseil-exécutif ou la Direction de l'instruction publique peuvent instituer d'autres organes
 
 consultatifs.
@@ -96,13 +96,11 @@ Directeur ou directrice
 
 ci pour autant que la compétence de décision n'ait pas été déléguée au Secrétariat général, à un office ou
 à une autre unité administrative par la législation. [Teneur du 30. 6. 2004]
-2 Il ou elle règle les détails de l’organisation et de la gestion de la Direction, en particulier [Teneur du 30. 6.
-
-2004]
+2 Il ou elle règle les détails de l'organisation et de la gestion de la Direction, en particulier
 
 a
 
-la conférence de Direction,
+le comité directeur, [Teneur du 25. 5. 2011]
 
 b
 
@@ -131,14 +129,14 @@ la marche des affaires,
 
 h
 
-l'information interne et externe,
+la communication interne et la communication externe, [Teneur du 25. 5. 2011]
 
 i
 
 la délégation de compétences inhérente au bilinguisme du canton.
 
 3 Le directeur ou la directrice approuve les règlements du Secrétariat général et des offices.
-4 Le secrétaire général ou la secrétaire générale et les chefs et cheffes d’office sont subordonnés au
+4 Le secrétaire général ou la secrétaire générale et les chefs et cheffes d'office sont subordonnés au
 
 directeur ou à la directrice, qui édicte le descriptif de leur poste. [Teneur du 5. 3. 2008]
 Art. 7
@@ -165,8 +163,8 @@ Secrétaire général adjoint ou secrétaire générale adjointe de langue fran�
 1 Le secrétaire général adjoint ou la secrétaire générale adjointe de langue française est responsable de
 
 la coordination francophone et pourvoit à l'accomplissement des tâches dans ce domaine. Il ou elle
-
 collabore avec les unités administratives de la Direction et de l'administration ainsi qu'avec les services
+
 externes à celle-ci.
 2 Le secrétaire général adjoint ou la secrétaire générale adjointe de langue française dirige la conférence
 
@@ -204,12 +202,16 @@ l'établissement des corapports en collaboration avec les offices;
 
 f
 
-coordonne la communication d'informations au public sur l'activité de la Direction de l'instruction
-publique;
+fournit, en collaboration avec les autres unités administratives compétentes pour l'ensemble du
+canton, un soutien dans les domaines de la communication, de l'égalité, des processus relatifs
+aux finances et au controlling, de la gestion des ressources humaines, de la gestion des locaux,
+des relations extérieures du canton ainsi que dans les questions générales de planification et
+d'organisation de la Direction; [Teneur du 25. 5. 2011]
 
 g
 
-apporte soutien et conseils pour la mise en œuvre des objectifs d'égalité;
+met en œuvre le programme Education et culture et prend les décisions y afférentes; [Teneur du
+25. 5. 2011]
 
 h
 
@@ -218,8 +220,8 @@ service juridique;
 
 i
 
-instruit les procédures de recours à l’intention du Conseil-exécutif et de la Direction, représente
-ceux-ci dans les affaires relevant de la Direction de l’instruction publique devant les tribunaux et
+instruit les procédures de recours à l'intention du Conseil-exécutif et de la Direction, représente
+ceux-ci dans les affaires relevant de la Direction de l'instruction publique devant les tribunaux et
 devant les autorités de justice administrative cantonales et fédérales, et prépare en collaboration
 avec les services concernés les décisions de la Direction sur les prétentions contestées qui sont
 dirigées contre le canton et concernent des dommages-intérêts ou une indemnité à titre de
@@ -232,22 +234,22 @@ assure le service de traduction;
 
 l
 
-organise la représentation du canton au sein des organismes chargés de la coordination de la
-formation et de la culture et assure la liaison avec les autorités fédérales, pour autant que cette
-tâche ne soit pas déléguée à un office ou à une autre unité administrative; [Teneur du 17. 9. 2003]
+prépare la représentation du canton au sein des organismes chargés de la coordination de la
+formation et de la culture, pour autant que cette tâche ne soit pas déléguée à un office ou à une
+autre unité administrative; [Teneur du 25. 5. 2011]
 
-m organise la représentation du canton dans des entreprises, pour autant qu'elle relève du domaine
+m
+
+organise la représentation du canton dans des entreprises, pour autant qu'elle relève du domaine
 d'activité de la Direction;
+
 n
 
-est responsable, en collaboration avec les autres Directions du canton, de la planification
-financière et du budget, de la gestion des ressources humaines, de la planification des
-constructions et la coordination de l'utilisation des locaux ainsi que des questions générales de
-planification et d'organisation de la Direction;
+... [Abrogée le 25. 5. 2011]
 
 o
 
-dirige le controlling de la Direction;
+... [Abrogée le 25. 5. 2011]
 
 p
 
@@ -266,8 +268,7 @@ formation; [Teneur du 30. 6. 2004]
 
 s
 
-conduit des évaluations, pour autant que cette tâche ne soit pas déléguée à un office ou à une
-autre unité administrative; [Teneur du 30. 6. 2004]
+est responsable des évaluations; [Teneur du 25. 5. 2011]
 
 t
 
@@ -276,7 +277,7 @@ est responsable du monitoring de la formation et des statistiques sur la formati
 
 u
 
-assure l'information sur les questions d'intégration et la coordination des efforts d'intégration;
+... [Abrogée le 25. 5. 2011]
 
 v
 
@@ -286,13 +287,14 @@ w
 
 ... [Abrogée le 30. 6. 2004]
 
-2 Il administre la convention de prestation conclue avec le Centre interrégional de perfectionnement de
+2 Il administre les conventions de prestations conclues avec le Centre interrégional de perfectionnement
 
-Tramelan et assure le controlling. [Introduit le 30. 6. 2004]
+de Tramelan et assure le controlling. Il administre la Caisse d'assurance du corps enseignant bernois ainsi
+que la participation du canton dans la société Schulverlag plus AG. [Teneur du 25. 5. 2011]
 Art. 10
-Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation (OECO) [Teneur du 30. 6.
+Office de l'enseignement préscolaire et obligatoire, du conseil et de l'orientation (OECO) [Teneur du 30. 6.
 2004]
-1 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation [Teneur du 30. 6. 2004]
+1 L'Office de l'enseignement préscolaire et obligatoire, du conseil et de l'orientation [Teneur du 30. 6. 2004]
 
 a
 
@@ -311,7 +313,8 @@ scolarité obligatoire;
 
 d
 
-exerce la surveillance de l'Ecole cantonale de langue française de Berne;
+est responsable de l'exécution des tâches attribuées à la Direction de l'instruction publique dans
+le domaine de l'encouragement des écoles de musique; [Teneur du 25. 5. 2011]
 
 e
 
@@ -321,7 +324,7 @@ f
 
 surveille l'enseignement gymnasial de 9e année.
 
-2 Il administre la convention de prestations conclue avec l’Ecole cantonale de langue française. [Teneur
+2 Il administre la convention de prestations conclue avec l'Ecole cantonale de langue française. [Teneur
 
 du 28. 5. 2008]
 3 Les inspections scolaires et les services psychologiques pour enfants sont organisés régionalement.
@@ -335,42 +338,46 @@ Office de l'enseignement secondaire du 2e degré et de la formation professionne
 a
 
 est responsable de l'exécution des tâches attribuées à la Direction de l'instruction publique dans
-les domaines des écoles moyennes [Teneur du 7. 11. 2007] ainsi que de la formation
-professionnelle;
+le domaine de la formation en école moyenne, de la formation professionnelle initiale, de la
+formation professionnelle supérieure, de la formation continue et de l'orientation professionnelle;
+[Teneur du 25. 5. 2011]
 
 b
 
-développe, organise et surveille les écoles moyennes [Teneur du 7. 11. 2007] ainsi que la
-formation professionnelle, la formation continue et l’orientation professionnelle conformément aux
-prescriptions intercantonales et dans les conditions définies par la Confédération et le canton;
-[Teneur du 5. 3. 2008]
+développe, organise et surveille les écoles moyennes, la formation professionnelle initiale, la
+formation professionnelle supérieure, la formation continue et l'orientation professionnelle
+conformément aux prescriptions intercantonales et dans les conditions définies par la
+Confédération et le canton; [Teneur du 25. 5. 2011]
 
 c
 
-entretient une collaboration avec les associations d'employeurs et d'employés dans le domaine
-de la formation professionnelle et avec les services compétents d'autres cantons, de la
-Conférence suisse des directeurs cantonaux de l'instruction publique et de la Confédération dans
-l'ensemble de son domaine d'activité;
+entretient, dans le cadre de son domaine d'activité, une collaboration avec les organisations du
+monde du travail et les services compétents d'autres cantons, de la Conférence suisse des
+directeurs cantonaux de l'instruction publique et de la Confédération; [Teneur du 25. 5. 2011]
 
 d
 
-s’occupe des secrétariats du Conseil pour la formation professionnelle, de la Commission
+s'occupe des secrétariats du Conseil pour la formation professionnelle, de la Commission
 gymnase – haute école, de la Commission cantonale de maturité, de la Commission cantonale
-de maturité professionnelle et de la Commission cantonale d’examen pour les écoles de culture
+de maturité professionnelle et de la Commission cantonale d'examen pour les écoles de culture
 générale; [Teneur du 7. 11. 2007]
 
 e
 
-... [Abrogée le 5. 3. 2008]
+assure la mise à disposition des applications informatiques spécialisées dans son domaine
+d'activité; [Teneur du 25. 5. 2011]
 
 f
 
 ... [Abrogée le 9. 11. 2005]
 
-2 Il administre les conventions de prestations conclues avec des écoles et des institutions qui proposent
+2 Il administre les conventions de prestations et les contrats de prestations conclus avec les écoles et les
 
-principalement un enseignement général au cycle secondaire II ou une formation professionnelle et assure
-le controlling de la formation.
+institutions qui proposent principalement un enseignement général au degré secondaire II ou des offres
+dans le domaine de la formation professionnelle initiale, de la formation professionnelle supérieure ou de
+la formation continue, ainsi qu'avec la branche générale de la Swiss Jazz School et assure le controlling.
+[Teneur du 25. 5. 2011]
+
 3 ... [Abrogé le 30. 6. 2004]
 
 Art. 12
@@ -411,9 +418,10 @@ intégré et internationalement reconnu.
 
 2008]
 
-Art. 13
+Art. 13 [Teneur du 25. 5. 2011]
 Office de la culture (OC)
-L'Office de la culture
+1 L'Office de la culture
+
 a
 
 est responsable de l'exécution des tâches attribuées à la Direction de l'instruction publique dans
@@ -426,13 +434,15 @@ définies par la législation sur l'encouragement des activités culturelles;
 
 c
 
-exécute les tâches qui lui sont assignées par la législation sur la protection du patrimoine et
-l'archéologie (protection des biens culturels);
+assume les tâches qui lui sont assignées dans le domaine de la sauvegarde du patrimoine
+culturel;
 
 d
 
 constitue la documentation relative aux biens culturels à protéger en vertu des législations
 fédérale et cantonale.
+
+2 Il administre les contrats de prestations conclus avec les institutions culturelles et assure le controlling.
 
 Art. 14
 ... [Abrogé le 17. 9. 2003]
@@ -489,17 +499,18 @@ deux secrétaires généraux adjoints ou secrétaires générales adjointes,
 
 c
 
-... [Abrogée le 5. 3. 2008]
+un secrétaire général adjoint francophone ou une secrétaire générale adjointe francophone,
+[Teneur du 25. 5. 2011]
 
 d
 
 cinq chefs ou cheffes d'office. [Teneur du 17. 9. 2003]
 
-2 Le directeur ou la directrice [Teneur du 30. 6. 2004] précise les autres postes de cadre.
-3 Un poste au moins parmi ceux de secrétaire général ou secrétaire générale et de secrétaire général
+2 Le directeur ou la directrice précise les autres postes de cadre, dont au moins cinq doivent être occupés
 
-adjoint ou secrétaire générale adjointe et au moins cinq [Teneur du 17. 9. 2003] parmi les autres postes de
-cadre doivent être occupés par des agents ou des agentes de langue maternelle française.
+par des collaborateurs ou des collaboratrices de langue maternelle française. [Teneur du 25. 5. 2011]
+3 ... [Abrogé le 25. 5. 2011]
+
 6. Dispositions transitoires et dispositions finales
 Art. 17
 Transmission des affaires en suspens
@@ -590,150 +601,7 @@ I Organigramme de la Direction de l'instruction publique
 II Conférences et commissions de la Direction de l'instruction publique
 Annexe I [Teneur du 30. 6. 2004]
 
-Annexe II
-Conférences et commissions de la Direction de l'instruction publique
-1.
-
-Secrétariat général
-
-1.1 Conférence de coordination francophone [Teneur du 5. 3. 2008]
-1.2 ... [Abrogés le 5. 3. 2008]
-à
-1.4
-2. Office de l'enseignement préscolaire et obligatoire, du conseil et de l'orientation [Teneur
-du 5. 3. 2008]
-
-2.1 Kommission für Lehrplan- und Lehrmittelfragen – LPLMK [Teneur du 28. 5. 2008]
-2.2 Commission des moyens d'enseignement et des plans d'études de l'école obligatoire - COMEO
-2.3 Erziehungsberatungskommission für den deutschsprachigen Kantonsteil [Teneur du 28. 5. 2008]
-2.4 Commission de surveillance des services psychologiques pour enfants de la partie francophone
-du canton
-2.5 Commission de formation des conseillers/conseillères en éducation et psychologues scolaires
-[Teneur du 28. 5. 2008]
-
-2.6 Commission de l'Ecole cantonale de langue française de Berne [Teneur du 28. 5. 2008]
-2.7 Commission des congés de formation pour la partie francophone du canton [Teneur du 3. 3.
-2010]
-
-2.8 Commission des congés de formation pour la partie germanophone du canton [Teneur du 3. 3.
-2010]
-
-2.9 ... [Abrogé le 28. 5. 2008]
-2.10 ... [Abrogé le 28. 3. 2007]
-2.11 ... [Abrogé le 28. 3. 2007]
-3.
-
-Office de l'enseignement secondaire du 2e degré et de la formation professionnelle
-
-3.1 ... [Abrogé le 30. 6. 2004]
-3.2 ... [Abrogé le 7. 11. 2007]
-3.3 Commission du gymnase français [Teneur du 7. 11. 2007]
-3.4 Commission cantonale de maturité - CCM
-
-3.5 Commission cantonale d'examen pour les écoles de culture générale – CCECG [Teneur du 7.
-11. 2007]
-
-3.6 Kommission für das Seeland Gymnasium Biel [Teneur du 7. 11. 2007]
-3.7 Commission du gymnase de la rue des Alpes [Teneur du 7. 11. 2007]
-3.8 ... [Abrogé le 9. 11. 2005]
-3.9 Kommission für das Gymnasium Burgdorf
-3.10 Kommission für das Gymnasium Hofwil
-3.11 Kommission für das Gymnasium Interlaken
-3.12 Kommission für das Gymnasium Köniz-Lerbermatt [Teneur du 9. 11. 2005]
-3.13 ... [Abrogé le 9. 11. 2005]
-3.14 Kommission für das Gymnasium Thun-Schadau
-3.15 Kommission für das Gymnasium Seefeld [Teneur du 7. 11. 2007]
-3.16 Kommission für das Gymnasium Kirchenfeld [Teneur du 7. 11. 2007]
-3.17 Kommission für das Gymnasium Neufeld [Teneur du 7. 11. 2007]
-3.18 Kommission für das Bildungszentrum Sekundarstufe II Langenthal
-3.19 ... [Abrogé le 7. 11. 2007]
-3.20 Conférence des directions d'école de culture générale – CDECG [Teneur du 7. 11. 2007]
-3.21 Conférence des directions de gymnase – CDG [Teneur du 7. 11. 2007]
-3.22 Conseil pour la formation professionnelle - CFPr
-3.23 Conférence des écoles professionnelles du canton de Berne, CEPB [Teneur du 9. 11. 2005]
-3.24 Commission cantonale de maturité professionnelle - CCMP
-3.25 Schulrat [Teneur du 7. 11. 2007] der Gewerblich-Industriellen Berufsschule Bern
-3.26 Conseil d'école [Teneur du 7. 11. 2007] de l'Ecole d'arts visuels Berne et Bienne
-3.27 ... [Abrogé le 7. 11. 2007]
-3.28 Schulrat [Teneur du 7. 11. 2007] der Lehrwerkstätten der Stadt Bern
-3.29 ... [Abrogé le 9. 11. 2005]
-3.30 ... [Abrogé le 9. 11. 2005]
-3.31 Schulrat [Teneur du 7. 11. 2007] der Wirtschaftsmittelschule Bern
-3.32 Schulrat [Teneur du 7. 11. 2007] der Schule für Holzbildhauerei
-3.33 Conseil d'école [Teneur du 7. 11. 2007] du Centre de formation professionnelle de Bienne
-3.34 Schulrat [Teneur du 7. 11. 2007] der Gewerblich-Industriellen Berufsschule Burgdorf-Langnau
-3.35 Schulrat [Teneur du 7. 11. 2007] des Berufs- und Weiterbildungszentrums Lyss
-3.36 Schulrat [Teneur du 7. 11. 2007] der Gewerblich-Industriellen Berufsschule Thun
-3.37 Schulrat [Teneur du 7. 11. 2007] für die Schlossbergschule Spiez [Teneur du 9. 11. 2005]
-3.38 Conseil d'école [Teneur du 7. 11. 2007] du Centre professionnel artisanal et industriel du Jura
-bernois
-3.39 Conseil d'école [Teneur du 7. 11. 2007] du Centre professionnel Commercial du Jura bernois
-3.40 Conseil d'école [Teneur du 7. 11. 2007] de l'école supérieure de commerce de La Neuveville
-3.41 Conseil d'école [Teneur du 7. 11. 2007] de l'école supérieure de commerce de St-Imier
-3.42 Kantonale Prüfungskommission Oberland - KPK I
-3.43 Kantonale Prüfungskommission Bern-Mittelland - KPK II
-3.44 Kantonale Prüfungskommission Emmental/Oberaargau - KPK III
-3.45 Commission d'examen cantonale de Biel/Bienne-Seeland - CEC IV
-
-3.46 Commission d'examen cantonale du Jura bernois - CEC V
-3.47 Commission d'orientation professionnelle [Teneur du 5. 3. 2008]
-3.48 ... [Abrogés le 9. 11. 2005]
-à
-3.75
-4. Office de l'enseignement supérieur
-4.1 Commission de maturité pour les études de théologie [Teneur du 5. 3. 2008]
-4.2 Conférence de coordination Université - Direction de l'instruction publique - BEDUNI
-4.3 Conférence de coordination Haute école spécialisée bernoise – Direction de l'instruction
-publique – HES-BE/INS [Teneur du 5. 3. 2008]
-4.4 Koordinationskonferenz Pädagogische Hochschule – Erziehungsdirektion – PÄDHERZ [Teneur
-du 5. 3. 2008]
-
-4.5 ... [Abrogé le 3. 3. 2010]
-4.6 ... [Abrogé le 3. 3. 2010]
-4.7 ... [Abrogés le 28. 3. 2007]
-à
-4.11
-4.12 ... [Abrogé le 30. 6. 2004]
-4.13 ... [Abrogé le 30. 6. 2004]
-4.14 ... [Abrogés le 28. 3. 2007]
-et
-4.15
-4.16 ... [Abrogé le 30. 6. 2004]
-4.17 ... [Abrogé le 30. 6. 2004]
-4.18 ... [Abrogé le 30. 6. 2004]
-4.19 ... [Abrogé le 28. 3. 2007]
-4.20 ... [Abrogé le 30. 6. 2004]
-4.21 ... [Abrogé le 30. 6. 2004]
-4.22 ... [Abrogé le 28. 3. 2007]
-4.23 ... [Abrogés le 5. 3. 2008]
-et
-4.24
-4.25 ... [Abrogé le 30. 6. 2004]
-4.26 ... [Abrogé le 30. 6. 2004]
-4.27 ... [Abrogé le 5. 3. 2008]
-5.
-
-Office de la culture
-
-5.1 Commission francophone chargée des affaires culturelles générales
-5.2 Deutschsprachige Kommission für allgemeine kulturelle Fragen
-5.3 Commission de littérature de langue française
-5.4 Deutschsprachige Literaturkommission
-5.5 Commission du théâtre et de la danse
-5.6 Commission des beaux-arts et de l'architecture
-5.7 Commission de musique
-5.8 Commission de photographie et de cinéma
-5.9 Commission culturelle interjurassienne CCIJ [Teneur du 5. 3. 2008]
-5.10 Commission d'experts pour l'archéologie
-
-5.11 Commission d'experts pour la protection du patrimoine
-5.12 Commision d'experts pour l'étude la maison rurale
-5.13 Commission d'experts pour l'inventaire des monuments historiques
-5.14 Commission cantonale des bibliothèques scolaires et des bibliothèques communales
-6. à ... [Abrogés le 17. 9. 2003]
-6.2
-7. et ... [Abrogés le 5. 3. 2008]
-7.1
+Annexe II [Abrogée le 25. 5. 2011]
 Appendice
 27.11.2002 O
 ROB 03–5; en vigueur dès le 1. 1. 2003
@@ -765,6 +633,7 @@ ROB 05–136 (art. 151); O sur la formation professionnelle, la formation contin
 professionnelle (OFOP); en vigueur dès le 1. 1. 2006
 12.4.2006 O
 ROB 06–47 (II.); O sur le statut du personnel enseignant (OSE); en vigueur dès le 1. 8. 2006
+
 28.3.2007 O
 ROB 07–57 (art. 104); O sur le statut du corps enseignant (OSE); en vigueur dès le 1. 8. 2007
 7.11.2007 O
@@ -774,8 +643,9 @@ ROB 08–32; en vigueur dès le 1. 5. 2008
 28.5.2008 O
 ROB 08–63 (art. 29); O sur l'école obligatoire (OEO); en vigueur dès le 1. 8. 2008
 29.10.2008 O
-
 ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
 3.3.2010 O
 ROB 10–27 (II.); O sur le statut du corps enseignant (OSE); en vigueur dès le 1. 8. 2010
+25.5.2011 O
+ROB 11–53; en vigueur dès le 1. 6. 2011
