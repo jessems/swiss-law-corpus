@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.000"
 title: "Kantonales Jagdgesetz"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/42848/it"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/42851/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8043"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 1235, PGC 2005/2006, 930; posta in vigore il 1° gen. 2007 con DG del 16 ott.
 2006
-1.1.2011
+1.7.2011
 
 1
 
@@ -120,7 +120,7 @@ posti in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 2
 
-1.1.2011
+1.7.2011
 
 Legge sulla caccia
 
@@ -172,7 +172,7 @@ PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 decisione popolare del 24 sett. 2006; M del 29 ago. 2005, 1235, PGC
 2005/2006, 930; posti in vigore il 1° gen. 2007 con DG del 16 ott. 2006
-1.1.2011
+1.7.2011
 
 3
 
@@ -235,7 +235,7 @@ PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 4
 
-1.1.2011
+1.7.2011
 
 Legge sulla caccia
 
@@ -261,10 +261,10 @@ Le zone di protezione devono essere fissate e la caccia deve essere
 regolata di modo che i piani di abbattimento vengano realizzati possibilmente entro le date di cui al capoverso 2.
 4 2)
 Se i piani di abbattimento non vengono realizzati entro i periodi di cui
-al capoverso 2, il Governo può disporre caccie speciali per regolare gli
+al capoverso 2, il Governo può disporre cacce speciali per regolare gli
 effettivi di selvaggina fino al massimo al 20 dicembre.
 5 3)
-Il Governo emana le disposizioni necessarie per eseguire le caccie
+Il Governo emana le disposizioni necessarie per eseguire le cacce
 speciali. A seconda del numero di capi da abbattere e della grandezza della
 zona di caccia esso può limitare la validità della licenza di caccia a
 determinate zone. Esso può anche limitare il numero delle licenze di
@@ -288,7 +288,7 @@ PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 4) Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235,
 
 PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
-1.1.2011
+1.7.2011
 
 5
 
@@ -361,7 +361,7 @@ PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 6
 
-1.1.2011
+1.7.2011
 
 Legge sulla caccia
 
@@ -414,7 +414,7 @@ AGS 2006, FUC 3414; entrata in vigore il 1° gen. 2007
 
 1235, PGC 2005/2006, 930; posta in vigore il 1° gen. 2007 con DG del 16 ott.
 2006
-1.1.2011
+1.7.2011
 
 7
 
@@ -491,7 +491,7 @@ PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 8
 
-1.1.2011
+1.7.2011
 
 Legge sulla caccia
 
@@ -508,46 +508,46 @@ caccia d'agguato e
 consecutivi:
 con le trappole
 a) caccia alta
-Fr. 690.–
+fr. 697.–
 b) caccia bassa
-Fr. 278.–
+fr. 281.–
 2. Per i cittadini svizzeri e gli stranieri con permesso di domicilio che
 non sono domiciliati nel Cantone, che però sono stati domiciliati in
 passato per almeno dieci anni nel Cantone dei Grigioni:
 a) caccia alta minimo
-Fr. 1 300.– e massimo
-Fr. 2 000.–
+fr. 1 300.– e massimo
+fr. 2 000.–
 b) caccia bassa minimo
-Fr. 500.– e massimo
-Fr. 800.–
+fr. 500.– e massimo
+fr. 800.–
 3. Per altri cittadini svizzeri e per stranieri con permesso di domicilio
 che non sono domiciliati nel Cantone:
 a) caccia alta minimo
-Fr. 2 000.– e massimo
-Fr. 3 500.–
+fr. 2 000.– e massimo
+fr. 3 500.–
 b) caccia bassa minimo
-Fr. 800.– e massimo
-Fr. 1 500.–
+fr. 800.– e massimo
+fr. 1 500.–
 4. Per stranieri con dimora nel Cantone:
 a) caccia alta minimo
-Fr. 4 000.– e massimo
-Fr. 6 000.b) caccia bassa minimo
-Fr. 1 500.– e massimo
-Fr. 2 500.–
+fr. 4 000.– e massimo
+fr. 6 000.b) caccia bassa minimo
+fr. 1 500.– e massimo
+fr. 2 500.–
 5. Per altri stranieri:
 a) caccia alta minimo
-Fr. 8 000.– e massimo
-Fr. 13 000.–
+fr. 8 000.– e massimo
+fr. 13 000.–
 b) caccia bassa minimo
-Fr. 6 000.– e massimo
-Fr. 8 000.–
+fr. 6 000.– e massimo
+fr. 8 000.–
 6. 3)Per l'impiego di un cane da caccia:
 a) cittadini svizzeri e stranieri con permesso di
 domicilio che sono domiciliati nel Cantone
-Fr. 138.–
+fr. 139.–
 b) cittadini svizzeri e stranieri domiciliati fuori
 Cantone
-Fr. 414.–
+fr. 418.–
 2
 Per l'esercizio della caccia speciale il cacciatore deve versare una tassa di
 licenza compresa fra 50 franchi e 200 franchi, nonché una tassa di
@@ -563,9 +563,9 @@ stambecco o di caccia bassa.
 
 1235, PGC 2005/2006, 930; posta in vigore il 1° gen. 2007 con DG del 16 ott.
 2006
-2) Testo giusta DG del 4 maggio 2010; entrato in vigore il 1° giugno 2010
-3) Testo giusta DG del 4 maggio 2010; entrato in vigore il 1° giugno 2010
-1.1.2011
+2) Testo giusta DG del 3 maggio 2011; entrato in vigore il 1° giugno 2011
+3) Testo giusta DG del 3 maggio 2011; entrato in vigore il 1° giugno 2011
+1.7.2011
 
 9
 
@@ -635,7 +635,7 @@ selvaggina minacciate.
 
 10
 
-1.1.2011
+1.7.2011
 
 Legge sulla caccia
 
@@ -689,7 +689,7 @@ selvaggina dai disturbi causati dall'esercizio della caccia.
 2) Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235,
 
 PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
-1.1.2011
+1.7.2011
 
 11
 
@@ -751,7 +751,7 @@ posti in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 12
 
-1.1.2011
+1.7.2011
 
 Legge sulla caccia
 
@@ -801,7 +801,7 @@ del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posti in
 vigore il 1° gen. 2007 con DG del 16 ott. 2006
 2) RS 922
 3) CSC 740.010
-1.1.2011
+1.7.2011
 
 13
 
@@ -869,7 +869,7 @@ AGS 2006, FUC 3414; entrata in vigore il 1° gen. 2007
 
 14
 
-1.1.2011
+1.7.2011
 
 Legge sulla caccia
 
@@ -931,7 +931,7 @@ PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930;
 posti in vigore il 1° gen. 2007 con DG del 16 ott. 2006
-1.1.2011
+1.7.2011
 
 15
 
@@ -996,7 +996,7 @@ PGC 2003/2004, 766; posto in vigore il 1° set. 2004 con DG del 10 ago. 2004
 
 16
 
-1.1.2011
+1.7.2011
 
 Legge sulla caccia
 
@@ -1057,7 +1057,7 @@ delle prestazioni per il risanamento delle finanze cantonali del 13 gen. 2004,
 vigore il 1° gennaio 2011
 8) Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235,
 PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
-1.1.2011
+1.7.2011
 
 17
 
@@ -1125,7 +1125,7 @@ delle prestazioni per il risanamento delle finanze cantonali del 13 gen. 2004,
 
 18
 
-1.1.2011
+1.7.2011
 
 Legge sulla caccia
 
@@ -1176,6 +1176,6 @@ delle prestazioni per il risanamento delle finanze cantonali del 13 gen. 2004,
 1235, PGC 2005/2006, 930; posta in vigore il 1° gen. 2007 con DG del 16 ott.
 2006
 5) CSC 760.100
-1.1.2011
+1.7.2011
 
 19
