@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.31"
 title: "Justizgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/145.31/versions/479/show_as_json"
+version: "2011-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/145.31/versions/679/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2654"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Justizgesetz
 
-vom 13.09.2010 (Stand 01.01.2011)
+vom 13.09.2010 (Stand 01.06.2011)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -206,7 +206,7 @@ beschliesst:
 
 <sup>2</sup> Es sorgt für die ordnungsgemässe Abwicklung der Amtsübergaben bei den von ihm beaufsichtigten Behörden.
 
-###### Art. 23 f) Wählbarkeitsvoraussetzungen[^18]
+###### Art. 23 \* f) Wählbarkeitsvoraussetzungen
 
 <sup>1</sup> Wählbar als Präsident oder Präsidentin sowie Vizepräsident oder Vizepräsidentin ist, wer über eine abgeschlossene juristische Ausbildung an einer schweizerischen Universität (Lizentiat, Master) oder über eine gleichwertige Ausbildung sowie über das Anwaltspatent verfügt.
 
@@ -214,22 +214,22 @@ beschliesst:
 
 <sup>1</sup> Das Obergericht:
 
-- a) entscheidet in zivilrechtlichen Angelegenheiten, für die eine einzige kantonale Instanz zuständig ist;[^19]
-- b) ist unter Vorbehalt der Befugnisse des Einzelrichters oder der Einzelrichterin Berufungs- und Beschwerdeinstanz in der Zivilrechtspflege;[^20]
-- c) ist Beschwerde- und Revisionsinstanz in der Schiedsgerichtsbarkeit;[^21]
-- d) behandelt als Aufsichtsbehörde Beschwerden gemäss SchKG[^22] und gemäss dem Bundesgesetz über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts[^23].
+- a) entscheidet in zivilrechtlichen Angelegenheiten, für die eine einzige kantonale Instanz zuständig ist;[^18]
+- b) ist unter Vorbehalt der Befugnisse des Einzelrichters oder der Einzelrichterin Berufungs- und Beschwerdeinstanz in der Zivilrechtspflege;[^19]
+- c) ist Beschwerde- und Revisionsinstanz in der Schiedsgerichtsbarkeit;[^20]
+- d) behandelt als Aufsichtsbehörde Beschwerden gemäss SchKG[^21] und gemäss dem Bundesgesetz über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts[^22].
 
 ###### Art. 25 b) Einzelrichter, Einzelrichterin
 
 <sup>1</sup> Der Einzelrichter oder die Einzelrichterin des Obergerichtes:
 
 - a) ist Berufungs- und Beschwerdeinstanz gegenüber dem Einzelrichter oder der Einzelrichterin des Kantonsgerichtes;
-- b) erlässt vorsorgliche Massnahmen und entscheidet über den Rechtsschutz in klaren Fällen[^24] in den Streitsachen, für die das Bundesrecht eine einzige kantonale Instanz vorschreibt;
-- c) ist zuständig für die Entgegennahme des Schiedsspruchs zur Hinterlegung und die Bescheinigung der Vollstreckbarkeit.[^25]
+- b) erlässt vorsorgliche Massnahmen und entscheidet über den Rechtsschutz in klaren Fällen[^23] in den Streitsachen, für die das Bundesrecht eine einzige kantonale Instanz vorschreibt;
+- c) ist zuständig für die Entgegennahme des Schiedsspruchs zur Hinterlegung und die Bescheinigung der Vollstreckbarkeit.[^24]
 
 ###### Art. 26 Strafrechtspflege a) Rechtsmittelinstanz
 
-<sup>1</sup> Das Obergericht ist Berufungs- und Beschwerdeinstanz in der allgemeinen Strafrechtspflege und in Jugendstrafsachen[^26], unter Vorbehalt der Befugnisse des Einzelrichters oder der Einzelrichterin.
+<sup>1</sup> Das Obergericht ist Berufungs- und Beschwerdeinstanz in der allgemeinen Strafrechtspflege und in Jugendstrafsachen[^25], unter Vorbehalt der Befugnisse des Einzelrichters oder der Einzelrichterin.
 
 ###### Art. 27 b) Einzelrichter, Einzelrichterin
 
@@ -239,17 +239,17 @@ beschliesst:
 
 <sup>1</sup> Das Obergericht:
 
-- a) entscheidet verwaltungs- und staatsrechtliche Streitigkeiten in letzter Instanz;[^27]
-- b) ist kantonales Versicherungsgericht als einzige Instanz zur Beurteilung von Beschwerden aus dem Bereiche der Sozialversicherungen;[^28]
-- c) ist einzige kantonale Instanz für Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz über die Krankenversicherung[^29].[^30]
+- a) entscheidet verwaltungs- und staatsrechtliche Streitigkeiten in letzter Instanz;[^26]
+- b) ist kantonales Versicherungsgericht als einzige Instanz zur Beurteilung von Beschwerden aus dem Bereiche der Sozialversicherungen;[^27]
+- c) ist einzige kantonale Instanz für Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz über die Krankenversicherung[^28].[^29]
 
 ###### Art. 29 b) Einzelrichter, Einzelrichterin
 
 <sup>1</sup> Der Einzelrichter oder die Einzelrichterin des Obergerichtes entscheidet:
 
 - a) über Beschwerden und Klagen in vermögensrechtlichen Streitigkeiten bis zu einem Streitwert von Fr. 15 000.--, ausgenommen in Steuersachen;
-- b) über Beschwerden gegen die vorsorgliche Einweisung im Bereiche der fürsorgerischen Freiheitsentziehung;[^31]
-- c) über Zwangsmassnahmen im Ausländerrecht;[^32]
+- b) über Beschwerden gegen die vorsorgliche Einweisung im Bereiche der fürsorgerischen Freiheitsentziehung;[^30]
+- c) über Zwangsmassnahmen im Ausländerrecht;[^31]
 - d) über Beschwerden im öffentlichen Beschaffungswesen.
 
 ### (2.2.3.) III. Gemeinsame Bestimmungen
@@ -289,7 +289,7 @@ beschliesst:
 
 ###### Art. 34 Strafverfolgung
 
-<sup>1</sup> Die Kantonspolizei erfüllt in der Strafverfolgung die Aufgaben der Polizei.[^33]
+<sup>1</sup> Die Kantonspolizei erfüllt in der Strafverfolgung die Aufgaben der Polizei.[^32]
 
 <sup>2</sup> Sie untersteht dabei in fachlicher Hinsicht der Aufsicht und Weisungsbefugnis der Staatsanwaltschaft.
 
@@ -305,9 +305,9 @@ beschliesst:
 
 ###### Art. 37 Aufgaben
 
-<sup>1</sup> Die Staatsanwaltschaft ist für die Strafverfolgung verantwortlich.[^34]
+<sup>1</sup> Die Staatsanwaltschaft ist für die Strafverfolgung verantwortlich.[^33]
 
-<sup>2</sup> Im Strafverfahren gegen Jugendliche ist die Jugendanwaltschaft Untersuchungs- Anklage- und Vollzugsbehörde.[^35]
+<sup>2</sup> Im Strafverfahren gegen Jugendliche ist die Jugendanwaltschaft Untersuchungs- Anklage- und Vollzugsbehörde.[^34]
 
 <sup>3</sup> Jugendanwälte und Jugendanwältinnen können auch Verfahren gegen Erwachsene führen.
 
@@ -331,9 +331,9 @@ beschliesst:
 
 <sup>1</sup> Die Staatsanwälte und Staatsanwältinnen sind befugt
 
-- a) Beschwerden einzulegen,[^36]
-- b) Berufungen anzumelden,[^37]
-- c) Revisionsgesuche einzureichen.[^38]
+- a) Beschwerden einzulegen,[^35]
+- b) Berufungen anzumelden,[^36]
+- c) Revisionsgesuche einzureichen.[^37]
 
 <sup>2</sup> Diese Befugnisse stehen demjenigen Staats- oder Jugendanwalt oder derjenigen Staats- oder Jugendanwältin zu, der oder die mit dem Fall befasst ist oder zuletzt befasst war.
 
@@ -373,7 +373,7 @@ beschliesst:
 
 <sup>2</sup> Die Präsidien des Kantons- und des Obergerichtes werden mit Vollpensen ausgeübt.
 
-<sup>3</sup> Ein Teilpensum bei den Vizepräsidien umfasst mindestens 50 Stellenprozente.[^39]
+<sup>3</sup> Ein Teilpensum bei den Vizepräsidien umfasst mindestens 50 Stellenprozente. \*
 
 ###### Art. 46 Nebenbeschäftigung
 
@@ -381,7 +381,7 @@ beschliesst:
 
 ###### Art. 47 Ausstand
 
-<sup>1</sup> Ist ein Ausstandsgrund[^40] streitig, so entscheidet:
+<sup>1</sup> Ist ein Ausstandsgrund[^38] streitig, so entscheidet:
 
 - a) gegenüber einem Vermittler oder einer Vermittlerin und einem Einzelrichter oder einer Einzelrichterin des Kantonsgerichtes der Präsident oder die Präsidentin des Obergerichtes;
 - b) gegenüber einem Mitglied einer Schlichtungsstelle die Schlichtungsstelle unter Beizug eines Ersatzmitgliedes;
@@ -429,7 +429,7 @@ beschliesst:
 
 <sup>3</sup> Bleibt die Zuständigkeit unklar, tritt das Gericht auf die Streitsache nicht ein.
 
-<sup>4</sup> Für das Verfahren vor dem Obergericht in Verwaltungssachen gilt das Gesetz über die Verwaltungsrechtspflege[^41].
+<sup>4</sup> Für das Verfahren vor dem Obergericht in Verwaltungssachen gilt das Gesetz über die Verwaltungsrechtspflege[^39].
 
 ###### Art. 54 Verfahrenssprache
 
@@ -439,7 +439,7 @@ beschliesst:
 
 ###### Art. 55 Öffentlichkeit der Verhandlungen
 
-<sup>1</sup> Die Verhandlungen vor den Gerichten sind öffentlich.[^42]
+<sup>1</sup> Die Verhandlungen vor den Gerichten sind öffentlich.[^40]
 
 <sup>2</sup> Die Öffentlichkeit ist ausgeschlossen:
 
@@ -447,7 +447,7 @@ beschliesst:
 - b) in Prozessen aus Ehe-, Verwandtschafts-, Erwachsenenschutz- und Partnerschaftsrecht;
 - c) vor dem Zwangsmassnahmegericht;
 - d) bei Sexualdelikten auf Antrag des Opfers;
-- e) in der Jugendstrafrechtspflege; vorbehalten bleibt Art. 39 Abs. 2 des Jugendstrafgesetzes[^43];
+- e) in der Jugendstrafrechtspflege; vorbehalten bleibt Art. 39 Abs. 2 des Jugendstrafgesetzes[^41];
 - f) wenn ein überwiegendes öffentliches Interesse oder schutzwürdige Privatinteressen es erfordern.
 
 <sup>3</sup> Die Parteien können auf eine mündliche öffentliche Verhandlung verzichten.
@@ -486,35 +486,35 @@ beschliesst:
 
 <sup>2</sup> Die Gerichte machen Entscheide von allgemeinem Interesse in geeigneter Weise bekannt. Das Obergericht veröffentlicht jährlich Entscheide von grundsätzlicher Bedeutung.
 
-<sup>3</sup> Die Veröffentlichung eines Entscheids in Strafsachen obliegt der Behörde, die ihn angeordnet hat.[^44]
+<sup>3</sup> Die Veröffentlichung eines Entscheids in Strafsachen obliegt der Behörde, die ihn angeordnet hat.[^42]
 
 <sup>4</sup> Die Namen der Beteiligten werden in der Regel nicht genannt.
 
 ###### Art. 61 Öffentliche Bekanntmachungen
 
-<sup>1</sup> Die öffentlichen Bekanntmachungen erfolgen im kantonalen Amtsblatt.[^45]
+<sup>1</sup> Die öffentlichen Bekanntmachungen erfolgen im kantonalen Amtsblatt.[^43]
 
 ###### Art. 62 Unentgeltliche Rechtspflege, unentgeltliche Verbeiständung, amtliche Verteidigung
 
 <sup>1</sup> Parteien, Geschädigte und Privatklägerschaft haben Anspruch auf unentgeltliche Rechtspflege und unentgeltliche Verbeiständung nach Massgabe der Art. 117 ff. ZPO sowie Art. 136 ff. StPO. Die beschuldigte Person hat Anspruch auf amtliche Verteidigung im Sinne von Art. 132 ff. StPO.
 
-<sup>2</sup> Für das Verfahren vor dem Obergericht in Verwaltungssachen gelten Art. 25 des Gesetzes über die Verwaltungsrechtspflege[^46] und Art. 61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts[^47].
+<sup>2</sup> Für das Verfahren vor dem Obergericht in Verwaltungssachen gelten Art. 25 des Gesetzes über die Verwaltungsrechtspflege[^44] und Art. 61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts[^45].
 
 <sup>3</sup> Zuständig für deren Gewährung ist die jeweilige Verfahrensleitung.
 
 ###### Art. 63 Nachzahlungspflicht
 
-<sup>1</sup> Im Nachzahlungsverfahren[^48] sind die Parteien, die beschuldigte Person, der oder die Geschädigte, die Privatklägerschaft und die Eltern des oder der Jugendlichen zur Mitwirkung verpflichtet.
+<sup>1</sup> Im Nachzahlungsverfahren[^46] sind die Parteien, die beschuldigte Person, der oder die Geschädigte, die Privatklägerschaft und die Eltern des oder der Jugendlichen zur Mitwirkung verpflichtet.
 
 <sup>2</sup> Über die Nachzahlung entscheidet die Amtsstelle oder der Einzelrichter resp. die Einzelrichterin, welcher oder welche die unentgeltliche Rechtspflege, die unentgeltliche Verbeiständung oder die amtliche Verteidigung bewilligt hat. Wurde die unentgeltliche Rechtspflege, die unentgeltliche Verbeiständung oder die amtliche Verteidigung auch für das Beschwerde- oder Berufungsverfahren bewilligt, entscheidet der Einzelrichter oder die Einzelrichterin des Obergerichtes über die Rückerstattungsforderung in allen Instanzen.
 
 ###### Art. 64 Prozesskosten
 
-<sup>1</sup> Für die Verfahrenskosten gilt die Verordnung über die Rechtskosten und Entschädigungen in der Zivil- und Strafrechtspflege[^49]. Vorbehalten bleibt in der Verwaltungsrechtspflege vor Obergericht die Anwendung des Gesetzes über die Gebühren in Verwaltungssachen[^50].
+<sup>1</sup> Für die Verfahrenskosten gilt die Verordnung über die Rechtskosten und Entschädigungen in der Zivil- und Strafrechtspflege[^47]. Vorbehalten bleibt in der Verwaltungsrechtspflege vor Obergericht die Anwendung des Gesetzes über die Gebühren in Verwaltungssachen[^48].
 
 ###### Art. 65 Inkasso
 
-<sup>1</sup> Das Inkasso von finanziellen Leistungen, namentlich von Verfahrenskosten, Geldstrafen und Bussen[^51] obliegt der Gerichtskasse.
+<sup>1</sup> Das Inkasso von finanziellen Leistungen, namentlich von Verfahrenskosten, Geldstrafen und Bussen[^49] obliegt der Gerichtskasse.
 
 # (4.) 4. Kapitel: Besondere Zuständigkeits- und Verfahrensbestimmungen
 
@@ -522,7 +522,7 @@ beschliesst:
 
 ###### Art. 66 Unentgeltliche Mediation
 
-<sup>1</sup> Über das Gesuch um unentgeltliche Mediation in kindesrechtlichen Angelegenheiten nicht vermögensrechtlicher Art[^52] entscheidet das mit dem Verfahren befasste Gericht.
+<sup>1</sup> Über das Gesuch um unentgeltliche Mediation in kindesrechtlichen Angelegenheiten nicht vermögensrechtlicher Art[^50] entscheidet das mit dem Verfahren befasste Gericht.
 
 <sup>2</sup> Das mit dem Verfahren befasste Gericht oder der Einzelrichter oder die Einzelrichterin des Kantonsgerichtes bei Einreichung des Gesuchs vor Eintritt der Rechtshängigkeit können in anderen Angelegenheiten den Parteien auf gemeinsamen Antrag eine unentgeltliche Mediation bewilligen. Die Art. 117 ff. ZPO sind sinngemäss anwendbar.
 
@@ -534,13 +534,13 @@ beschliesst:
 
 <sup>1</sup> Der Einzelrichter oder die Einzelrichterin des Kantonsgerichtes leistet unter Vorbehalt anderer Regelung nationale und internationale Rechtshilfe in Zivilsachen.
 
-<sup>2</sup> Die Rechtshilfe zwischen der Schweiz und ausländischen Staaten richtet sich nach Art. 11 des Bundesgesetzes über das Internationale Privatrecht[^53].
+<sup>2</sup> Die Rechtshilfe zwischen der Schweiz und ausländischen Staaten richtet sich nach Art. 11 des Bundesgesetzes über das Internationale Privatrecht[^51].
 
 ###### Art. 68 Kantonalrechtliche Zedel
 
-<sup>1</sup> Die Kraftloserklärung von altrechtlichen kantonalen Zedeln erfolgt nach den Bestimmungen über die Kraftloserklärung von Schuldbrief und Gült.[^54]
+<sup>1</sup> Die Kraftloserklärung von altrechtlichen kantonalen Zedeln erfolgt nach den Bestimmungen über die Kraftloserklärung von Schuldbrief und Gült.[^52]
 
-<sup>2</sup> Ist der Gläubiger oder die Gläubigerin eines solchen Titels seit mindestens zehn Jahren unbekannt und sind während dieser Zeit keine Zinsen gefordert worden, so richtet sich die Auskündigung nach den Bestimmungen über die Verschollenerklärung.[^55]
+<sup>2</sup> Ist der Gläubiger oder die Gläubigerin eines solchen Titels seit mindestens zehn Jahren unbekannt und sind während dieser Zeit keine Zinsen gefordert worden, so richtet sich die Auskündigung nach den Bestimmungen über die Verschollenerklärung.[^53]
 
 ###### Art. 69 Zwangsmassnahmen im Vollstreckungsverfahren
 
@@ -560,35 +560,35 @@ beschliesst:
 
 ###### Art. 72 Mitteilung an andere Behörden
 
-<sup>1</sup> Die Strafbehörden können andere Behörden von Bund, Kantonen oder Gemeinden über Strafverfahren informieren, soweit diese zur Erfüllung einer gesetzlichen Aufgabe auf die Information angewiesen sind und das Interesse an der Information gegenüber den Persönlichkeitsrechten der Parteien überwiegt.[^56] Unter denselben Voraussetzungen können sie diesen Behörden rechtskräftige Strafentscheide zustellen.
+<sup>1</sup> Die Strafbehörden können andere Behörden von Bund, Kantonen oder Gemeinden über Strafverfahren informieren, soweit diese zur Erfüllung einer gesetzlichen Aufgabe auf die Information angewiesen sind und das Interesse an der Information gegenüber den Persönlichkeitsrechten der Parteien überwiegt.[^54] Unter denselben Voraussetzungen können sie diesen Behörden rechtskräftige Strafentscheide zustellen.
 
 <sup>2</sup> Ergibt ein Strafverfahren, dass andere als strafrechtliche Massnahmen notwendig sind, ist den zuständigen Behörden Mitteilung zu machen.
 
 ###### Art. 73 Einvernahmen
 
-<sup>1</sup> Einvernahmen werden von den Staatsanwälten und Staatsanwältinnen, den Jugendanwälten und Jugendanwältinnen und den Gerichten durchgeführt.[^57] Das zuständige Departement kann auf Antrag der Staatsanwaltschaft weitere Mitarbeiter und Mitarbeiterinnen der Staatsanwaltschaft bezeichnen, die Einvernahmen durchführen können.
+<sup>1</sup> Einvernahmen werden von den Staatsanwälten und Staatsanwältinnen, den Jugendanwälten und Jugendanwältinnen und den Gerichten durchgeführt.[^55] Das zuständige Departement kann auf Antrag der Staatsanwaltschaft weitere Mitarbeiter und Mitarbeiterinnen der Staatsanwaltschaft bezeichnen, die Einvernahmen durchführen können.
 
-<sup>2</sup> Das zuständige Departement kann auf Antrag der Staatsanwaltschaft Angehörige der Kriminalpolizei bestimmen, die Zeugen und Zeuginnen einvernehmen können.[^58]
+<sup>2</sup> Das zuständige Departement kann auf Antrag der Staatsanwaltschaft Angehörige der Kriminalpolizei bestimmen, die Zeugen und Zeuginnen einvernehmen können.[^56]
 
 <sup>3</sup> Zur Abklärung von Übertretungen sowie von Nebenumständen eines Verbrechens oder Vergehens genügt eine polizeiliche Befragung zu Protokoll.
 
 ###### Art. 74 Ausserprozessualer Personenschutz
 
-<sup>1</sup> Das zuständige Departement trifft für Personen im Sinne von Art. 149 Abs. 1 StPO, die nach Abschluss des Verfahrens noch gefährdet erscheinen, die geeigneten Schutzmassnahmen.[^59]
+<sup>1</sup> Das zuständige Departement trifft für Personen im Sinne von Art. 149 Abs. 1 StPO, die nach Abschluss des Verfahrens noch gefährdet erscheinen, die geeigneten Schutzmassnahmen.[^57]
 
 ###### Art. 75 Belohnung
 
-<sup>1</sup> Das zuständige Departement kann auf Antrag der Staatsanwaltschaft Privatpersonen für die erfolgreiche Mitwirkung bei der Aufklärung von Straftaten Belohnungen ausrichten.[^60]
+<sup>1</sup> Das zuständige Departement kann auf Antrag der Staatsanwaltschaft Privatpersonen für die erfolgreiche Mitwirkung bei der Aufklärung von Straftaten Belohnungen ausrichten.[^58]
 
 <sup>2</sup> Soll die Belohnung mehr als Fr. 10 000.-- betragen, ist die Zustimmung des Regierungsrates einzuholen.
 
 ###### Art. 76 Vorläufige Festnahmen wegen Übertretungen
 
-<sup>1</sup> Soll eine im Sinne von Art. 217 Abs. 3 StPO vorläufig festgenommene Person länger als drei Stunden festgehalten werden, ist dies vom Kommandopikett anzuordnen.[^61]
+<sup>1</sup> Soll eine im Sinne von Art. 217 Abs. 3 StPO vorläufig festgenommene Person länger als drei Stunden festgehalten werden, ist dies vom Kommandopikett anzuordnen.[^59]
 
 ###### Art. 77 Vollzug der Untersuchungs- und Sicherheitshaft
 
-<sup>1</sup> Rechte und Pflichten der Untersuchungs- und Sicherheitshäftlinge, ihre Beschwerdemöglichkeiten, die Disziplinarmassnahmen sowie die Aufsicht über die Haftanstalt[^62] richten sich nach der Verordnung über das kantonale Gefängnis sowie die übrigen Haftzellen[^63].
+<sup>1</sup> Rechte und Pflichten der Untersuchungs- und Sicherheitshäftlinge, ihre Beschwerdemöglichkeiten, die Disziplinarmassnahmen sowie die Aufsicht über die Haftanstalt[^60] richten sich nach der Verordnung über das kantonale Gefängnis sowie die übrigen Haftzellen[^61].
 
 ###### Art. 78 Feststellung der Fahrunfähigkeit
 
@@ -608,15 +608,15 @@ beschliesst:
 
 ###### Art. 81 Nachträgliche, nicht den Gerichten übertragene Entscheide
 
-<sup>1</sup> Für nachträgliche Entscheide, die nicht den Gerichten zustehen[^64], sind Sache des zuständigen Departementes.
+<sup>1</sup> Für nachträgliche Entscheide, die nicht den Gerichten zustehen[^62], sind Sache des zuständigen Departementes.
 
 ###### Art. 82 Bundesrechtliche Ordnungsbussen
 
-<sup>1</sup> In den durch die Gesetzgebung des Bundes vorgesehenen Fällen[^65] ist die Kantonspolizei befugt, selber eine Busse zu verhängen und einzuziehen.
+<sup>1</sup> In den durch die Gesetzgebung des Bundes vorgesehenen Fällen[^63] ist die Kantonspolizei befugt, selber eine Busse zu verhängen und einzuziehen.
 
 ###### Art. 83 Kantonalrechtliche Ordnungsbussen
 
-<sup>1</sup> Der Regierungsrat bestimmt die geringfügigen Übertretungen, bei denen eine feste Busse auf der Stelle erhoben werden kann, wenn der Fehlbare damit einverstanden ist.[^66] Die Busse darf nicht erhoben werden, wenn eine höhere Busse in Betracht kommt oder wenn der Fall rechtlich oder tatsächlich nicht klar ist.
+<sup>1</sup> Der Regierungsrat bestimmt die geringfügigen Übertretungen, bei denen eine feste Busse auf der Stelle erhoben werden kann, wenn der Fehlbare damit einverstanden ist.[^64] Die Busse darf nicht erhoben werden, wenn eine höhere Busse in Betracht kommt oder wenn der Fall rechtlich oder tatsächlich nicht klar ist.
 
 <sup>2</sup> Zur Bussenerhebung sind die Polizeibeamten des Kantons und die vom zuständigen Departement ermächtigten Personen befugt.
 
@@ -640,13 +640,13 @@ beschliesst:
 
 ###### Art. 87 Vollzug
 
-<sup>1</sup> Der Regierungsrat sorgt dafür, dass geeignete Einrichtungen für den Straf- und Massnahmenvollzug zur Verfügung stehen.[^67] Er ist befugt, mit andern Kantonen Vereinbarungen über die Benutzung oder über die gemeinsame Errichtung von Vollzugseinrichtungen zu treffen.[^68]
+<sup>1</sup> Der Regierungsrat sorgt dafür, dass geeignete Einrichtungen für den Straf- und Massnahmenvollzug zur Verfügung stehen.[^65] Er ist befugt, mit andern Kantonen Vereinbarungen über die Benutzung oder über die gemeinsame Errichtung von Vollzugseinrichtungen zu treffen.[^66]
 
-<sup>2</sup> Im Übrigen richtet sich der Straf- und Massnahmenvollzug nach dem Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen[^69], nach der Verordnung über den Vollzug von Strafen und Massnahmen[^70], nach der Verordnung für den Vollzug gemeinnütziger Arbeit[^71] und nach der Verordnung über den Vollzug der Halbgefangenschaft[^72].
+<sup>2</sup> Im Übrigen richtet sich der Straf- und Massnahmenvollzug nach dem Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen[^67], nach der Verordnung über den Vollzug von Strafen und Massnahmen[^68], nach der Verordnung für den Vollzug gemeinnütziger Arbeit[^69] und nach der Verordnung über den Vollzug der Halbgefangenschaft[^70].
 
 ###### Art. 88 Zuständigkeit
 
-<sup>1</sup> Der Vollzug von Strafen und Massnahmen an erwachsenen Personen[^73] steht unter der Aufsicht des zuständigen Departementes.
+<sup>1</sup> Der Vollzug von Strafen und Massnahmen an erwachsenen Personen[^71] steht unter der Aufsicht des zuständigen Departementes.
 
 <sup>2</sup> Es bezeichnet die für den Straf- und Massnahmenvollzug zuständige Amtsstelle.
 
@@ -723,7 +723,7 @@ beschliesst:
 
 <sup>1</sup> Gesuche um Entschädigung und Genugtuung sind innert fünf Jahren nach der Straftat schriftlich beim zuständigen Departement einzureichen.
 
-<sup>2</sup> Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^74].
+<sup>2</sup> Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^72].
 
 ###### Art. 98 c) Rechtsmittel
 
@@ -735,40 +735,40 @@ beschliesst:
 
 <sup>1</sup> Die nachstehenden Erlasse werden aufgehoben:
 
-- a) Zivilprozessordnung für den Kanton Appenzell A.Rh. vom 27. April 1980[^75];
-- b) Gesetz über den Strafprozess vom 30. April 1978[^76].
+- a) Zivilprozessordnung für den Kanton Appenzell A.Rh. vom 27. April 1980[^73];
+- b) Gesetz über den Strafprozess vom 30. April 1978[^74].
 
 ###### Art. 100 Änderung bisherigen Rechts
 
 <sup>1</sup> In der Ausserrhodischen Gesetzessammlung wird folgende begriffliche Änderung vorgenommen: Obergericht ersetzt Verwaltungsgericht.
 
-<sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:[^77]
+<sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:[^75]
 
-- 1. Gesetz vom 24. April 1988 über die politischen Rechte[^78];
-- 2. Gesetz vom 9. September 2002 über die Verwaltungsrechtspflege[^79];
-- 3. Gesetz vom 11. April 2005 über die Ausübung des Anwaltsberufs[^80];
-- 4. Gemeindegesetz vom 7. Juni 1998[^81];
-- 5. Gesetz vom 27. April 1969 über die Einführung des Schweizerischen Zivilgesetzbuches[^82];
-- 6. Gesetz vom 26. April 1987 über die Einführung des Bundesgesetzes vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland[^83];
-- 7. Gesetz vom 27. April 1997 über die Einführung des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs[^84];
-- 8. Gesetz vom 25. April 1982 über das kantonale Strafrecht[^85];
-- 9. Polizeigesetz vom 13. Mai 2002[^86];
-- 10. Finanzhaushaltsgesetz vom 30. April 1995[^87];
-- 11. Steuergesetz vom 21. Mai 2000[^88];
-- 12. Gesetz vom 24. September 2000 über das öffentliche Beschaffungswesen[^89];
-- 13. Gesetz vom 12. Mai 2003 über die Raumplanung und das Baurecht[^90];
-- 14. Gesetz vom 25. September 2006 über den Wasserbau und die Gewässernutzung[^91];
-- 15. Energiegesetz vom 24. September 2001[^92];
-- 16. Gesundheitsgesetz vom 25. November 2007[^93];
-- 17. Gesetz vom 14. September 2009 über die Einführung des Bundesgesetzes über die Krankenversicherung[^94];
-- 18. Gesetz vom 24. September 2007 über die öffentliche Sozialhilfe[^95];
-- 19. Gesetz über den Feuerschutz vom 30. April 1995[^96].
+- 1. Gesetz vom 24. April 1988 über die politischen Rechte[^76];
+- 2. Gesetz vom 9. September 2002 über die Verwaltungsrechtspflege[^77];
+- 3. Gesetz vom 11. April 2005 über die Ausübung des Anwaltsberufs[^78];
+- 4. Gemeindegesetz vom 7. Juni 1998[^79];
+- 5. Gesetz vom 27. April 1969 über die Einführung des Schweizerischen Zivilgesetzbuches[^80];
+- 6. Gesetz vom 26. April 1987 über die Einführung des Bundesgesetzes vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland[^81];
+- 7. Gesetz vom 27. April 1997 über die Einführung des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs[^82];
+- 8. Gesetz vom 25. April 1982 über das kantonale Strafrecht[^83];
+- 9. Polizeigesetz vom 13. Mai 2002[^84];
+- 10. Finanzhaushaltsgesetz vom 30. April 1995[^85];
+- 11. Steuergesetz vom 21. Mai 2000[^86];
+- 12. Gesetz vom 24. September 2000 über das öffentliche Beschaffungswesen[^87];
+- 13. Gesetz vom 12. Mai 2003 über die Raumplanung und das Baurecht[^88];
+- 14. Gesetz vom 25. September 2006 über den Wasserbau und die Gewässernutzung[^89];
+- 15. Energiegesetz vom 24. September 2001[^90];
+- 16. Gesundheitsgesetz vom 25. November 2007[^91];
+- 17. Gesetz vom 14. September 2009 über die Einführung des Bundesgesetzes über die Krankenversicherung[^92];
+- 18. Gesetz vom 24. September 2007 über die öffentliche Sozialhilfe[^93];
+- 19. Gesetz über den Feuerschutz vom 30. April 1995[^94].
 
 ###### Art. 101 Referendum und Inkrafttreten
 
-<sup>1</sup> Das Gesetz untersteht dem fakultativen Referendum.[^97];
+<sup>1</sup> Das Gesetz untersteht dem fakultativen Referendum.[^95];
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^98]
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^96]
 
 Lf. Nr. / Abl. 1173
 
@@ -777,12 +777,16 @@ Lf. Nr. / Abl. 1173
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 13.09.2010 | 01.01.2011 | Erlass | Erstfassung | 1173 |
+| 13.09.2010 | 01.06.2011 | Art. 45 Abs. 3 | eingefügt | 1173 / 2010, S. 1124, 1419 |
+| 13.09.2011 | 01.06.2011 | Art. 23 | eingefügt | 1173 / 2010, S. 1124, 1419 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 13.09.2010 | 01.01.2011 | Erstfassung | 1173 |
+| Art. 23 | 13.09.2011 | 01.06.2011 | eingefügt | 1173 / 2010, S. 1124, 1419 |
+| Art. 45 Abs. 3 | 13.09.2010 | 01.06.2011 | eingefügt | 1173 / 2010, S. 1124, 1419 |
 
 [^1]: Zivilprozessordnung (ZPO; SR 272)
 [^2]: Strafprozessordnung (StPO; SR 312.0)
@@ -801,84 +805,82 @@ Lf. Nr. / Abl. 1173
 [^15]: vgl. Art. 19 Abs. 2 lit. b StPO
 [^16]: SR 311.0
 [^17]: BGG (SR 173.110)
-[^18]: Art. 23 in Kraft ab 01.06.2011.
-[^19]: Art. 5–8 ZPO
-[^20]: Art. 308 ff., Art. 319 ff. ZPO
-[^21]: Art. 356 Abs. 1 lit. a ZPO
-[^22]: SR 281.1
-[^23]: SR 282.11
-[^24]: Art. 257 ZPO
-[^25]: Art. 356 Abs. 1 lit. b ZPO
-[^26]: Art. 393 ff. und Art. 398 ff. StPO, Art. 7 lit. c und d JStPO
-[^27]: Art. 94 Abs. 1 lit. d KV
-[^28]: Art. 57 BG über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG; SR 830.1), Art. 73 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG; SR 831.40)
-[^29]: KVG (SR 832.10)
-[^30]: Art. 7 ZPO
-[^31]: vgl. Art. 17 V über die fürsorgerische Freiheitsentziehung (bGS 212.42)
-[^32]: vgl. Art. 3 V zur Bundesgesetzgebung über Ausländerinnen und Ausländer (bGS 122.21)
-[^33]: Art. 12 lit. a StPO
-[^34]: Art. 16 StPO
-[^35]: Art. 6 Abs. 2 lit. b, Art. 33 Abs. 2 lit. b, Art. 42 Abs. 1 JStPO
-[^36]: Art. 396 Abs. 1 StPO
-[^37]: Art. 399 Abs. 1 StPO
-[^38]: Art. 411 Abs. 1 StPO
-[^39]: Art. 45 Abs. 3 in Kraft ab 01.06.2011.
-[^40]: vgl. Art. 45 ff. ZPO, Art. 56 ff. StPO, Art. 3 JStPO, Art. 8 G über die Verwaltungsrechtspflege (VRPG; bGS 143.1)
-[^41]: Art. 59 i.V.m. Art. 2 VRPG (bGS 143.1)
-[^42]: vgl. Art. 67 Abs. 3 KV
-[^43]: JStG (SR 311.1)
-[^44]: Art. 444 StPO
-[^45]: Art. 141 Abs. 2 ZPO, Art. 88 Abs. 2 StPO; vgl. V über die Herausgabe des Amtsblattes (bGS 112.2)
-[^46]: VRPG (bGS 143.1)
-[^47]: ATSG (SR 830.1)
-[^48]: Art. 123 ZPO, Art. 135 Abs. 4 StPO, Art. 25 Abs. 2 JStPO
-[^49]: Gebührenordnung (bGS 233.3)
-[^50]: bGS 233.2
-[^51]: Art. 442 Abs. 3 StPO
-[^52]: Art. 218 Abs. 2 ZPO
-[^53]: IPRG (SR 291)
-[^54]: Art. 870 ff. ZGB
-[^55]: Art. 871 ZGB
-[^56]: Art. 75 Abs. 4 StPO
-[^57]: Art. 142 Abs. 1 StPO
-[^58]: Art. 142 Abs. 2 StPO
-[^59]: Art. 156 StPO
-[^60]: Art. 211 Abs. 2 StPO
-[^61]: Art. 219 Abs. 5 StPO
-[^62]: Art. 235 Abs. 5 StPO
-[^63]: bGS 325.1
-[^64]: Art. 363 Abs. 3 StPO
-[^65]: Ordnungsbussengesetz (OBG; SR 741.03)
-[^66]: Bussenkatalog für die Bussenerhebung auf der Stelle durch die Kantonspolizei (bGS 323.1)
-[^67]: Vgl. V des Kantonsrates über die kantonale Strafanstalt Gmünden (bGS 342.1)
-[^68]: Vgl. insbesondere Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen (bGS 341.2)
-[^69]: bGS 341.2
-[^70]: bGS 341.3
-[^71]: bGS 341.4
-[^72]: bGS 341.5
-[^73]: Art. 439 Abs. 1 StPO
-[^74]: VRPG (bGS 143.1)
-[^75]: bGS 231.1
-[^76]: bGS 321.1
-[^77]: Die Änderungen wurden in den betreffenden Erlassen eingefügt.
-[^78]: bGS 131.12
-[^79]: VRPG (bGS 143.1)
-[^80]: Anwaltsgesetz (bGS 145.52)
-[^81]: bGS 151.11
-[^82]: EG zum ZGB (bGS 211.1)
-[^83]: EG zum BewG (bGS 213.121)
-[^84]: EG zum SchKG (bGS 241.1)
-[^85]: bGS 311
-[^86]: bGS 521.1
-[^87]: bGS 612.0
-[^88]: bGS 621.11
-[^89]: bGS 712.1
-[^90]: Baugesetz (bGS 721.1)
-[^91]: Wasserbaugesetz (WbauG; bGS 741.1)
-[^92]: bGS 750.1
-[^93]: bGS 811.1
-[^94]: EG zum KVG (bGS 833.14)
-[^95]: Sozialhilfegesetz (SHG; bGS 851.1)
-[^96]: Feuerschutzgesetz (bGS 861.0)
-[^97]: Die Referendumsfrist ist am 16. November 2010 unbenützt abgelaufen (RRB vom 26. November 2010; Abl. 2010, S. 1419)
-[^98]: 1. Januar 2011; Art. 23 und Art. 45 Abs. 3 am 1. Juni 2011 (RRB vom 23. November 2010; Abl. 2010, S. 1419)
+[^18]: Art. 5–8 ZPO
+[^19]: Art. 308 ff., Art. 319 ff. ZPO
+[^20]: Art. 356 Abs. 1 lit. a ZPO
+[^21]: SR 281.1
+[^22]: SR 282.11
+[^23]: Art. 257 ZPO
+[^24]: Art. 356 Abs. 1 lit. b ZPO
+[^25]: Art. 393 ff. und Art. 398 ff. StPO, Art. 7 lit. c und d JStPO
+[^26]: Art. 94 Abs. 1 lit. d KV
+[^27]: Art. 57 BG über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG; SR 830.1), Art. 73 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG; SR 831.40)
+[^28]: KVG (SR 832.10)
+[^29]: Art. 7 ZPO
+[^30]: vgl. Art. 17 V über die fürsorgerische Freiheitsentziehung (bGS 212.42)
+[^31]: vgl. Art. 3 V zur Bundesgesetzgebung über Ausländerinnen und Ausländer (bGS 122.21)
+[^32]: Art. 12 lit. a StPO
+[^33]: Art. 16 StPO
+[^34]: Art. 6 Abs. 2 lit. b, Art. 33 Abs. 2 lit. b, Art. 42 Abs. 1 JStPO
+[^35]: Art. 396 Abs. 1 StPO
+[^36]: Art. 399 Abs. 1 StPO
+[^37]: Art. 411 Abs. 1 StPO
+[^38]: vgl. Art. 45 ff. ZPO, Art. 56 ff. StPO, Art. 3 JStPO, Art. 8 G über die Verwaltungsrechtspflege (VRPG; bGS 143.1)
+[^39]: Art. 59 i.V.m. Art. 2 VRPG (bGS 143.1)
+[^40]: vgl. Art. 67 Abs. 3 KV
+[^41]: JStG (SR 311.1)
+[^42]: Art. 444 StPO
+[^43]: Art. 141 Abs. 2 ZPO, Art. 88 Abs. 2 StPO; vgl. V über die Herausgabe des Amtsblattes (bGS 112.2)
+[^44]: VRPG (bGS 143.1)
+[^45]: ATSG (SR 830.1)
+[^46]: Art. 123 ZPO, Art. 135 Abs. 4 StPO, Art. 25 Abs. 2 JStPO
+[^47]: Gebührenordnung (bGS 233.3)
+[^48]: bGS 233.2
+[^49]: Art. 442 Abs. 3 StPO
+[^50]: Art. 218 Abs. 2 ZPO
+[^51]: IPRG (SR 291)
+[^52]: Art. 870 ff. ZGB
+[^53]: Art. 871 ZGB
+[^54]: Art. 75 Abs. 4 StPO
+[^55]: Art. 142 Abs. 1 StPO
+[^56]: Art. 142 Abs. 2 StPO
+[^57]: Art. 156 StPO
+[^58]: Art. 211 Abs. 2 StPO
+[^59]: Art. 219 Abs. 5 StPO
+[^60]: Art. 235 Abs. 5 StPO
+[^61]: bGS 325.1
+[^62]: Art. 363 Abs. 3 StPO
+[^63]: Ordnungsbussengesetz (OBG; SR 741.03)
+[^64]: Bussenkatalog für die Bussenerhebung auf der Stelle durch die Kantonspolizei (bGS 323.1)
+[^65]: Vgl. V des Kantonsrates über die kantonale Strafanstalt Gmünden (bGS 342.1)
+[^66]: Vgl. insbesondere Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen (bGS 341.2)
+[^67]: bGS 341.2
+[^68]: bGS 341.3
+[^69]: bGS 341.4
+[^70]: bGS 341.5
+[^71]: Art. 439 Abs. 1 StPO
+[^72]: VRPG (bGS 143.1)
+[^73]: bGS 231.1
+[^74]: bGS 321.1
+[^75]: Die Änderungen wurden in den betreffenden Erlassen eingefügt.
+[^76]: bGS 131.12
+[^77]: VRPG (bGS 143.1)
+[^78]: Anwaltsgesetz (bGS 145.52)
+[^79]: bGS 151.11
+[^80]: EG zum ZGB (bGS 211.1)
+[^81]: EG zum BewG (bGS 213.121)
+[^82]: EG zum SchKG (bGS 241.1)
+[^83]: bGS 311
+[^84]: bGS 521.1
+[^85]: bGS 612.0
+[^86]: bGS 621.11
+[^87]: bGS 712.1
+[^88]: Baugesetz (bGS 721.1)
+[^89]: Wasserbaugesetz (WbauG; bGS 741.1)
+[^90]: bGS 750.1
+[^91]: bGS 811.1
+[^92]: EG zum KVG (bGS 833.14)
+[^93]: Sozialhilfegesetz (SHG; bGS 851.1)
+[^94]: Feuerschutzgesetz (bGS 861.0)
+[^95]: Die Referendumsfrist ist am 16. November 2010 unbenützt abgelaufen (RRB vom 26. November 2010; Abl. 2010, S. 1419)
+[^96]: 1. Januar 2011; Art. 23 und Art. 45 Abs. 3 am 1. Juni 2011 (RRB vom 23. November 2010; Abl. 2010, S. 1419)
