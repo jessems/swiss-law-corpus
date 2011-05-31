@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.1"
 title: "Gesetz über die Organisation der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/107595/de"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/107598/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20357"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 1. Teil
@@ -120,7 +120,7 @@ ihres Wohnsitzes, ihres gewöhnlichen Aufenthaltsorts oder ihres Sitzes sowie
 2
 Unterbleibt die Mitteilung, so gilt der Versuch der Zustellung an die bisherige Adresse als rechtswirksame Zustellung. Vorbehalten bleiben besondere Vorschriften über die Zustellung in den Prozessordnungen.
 3
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 §9
@@ -201,7 +201,7 @@ Das Obergericht besteht aus sieben Mitgliedern und sechs Ersatzmitgliedern.
 Der Kantonsrat legt die Zahl der Mitglieder und Ersatzmitglieder des
 Kantonsgerichts und des Strafgerichts fest.
 5
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 3
@@ -279,7 +279,7 @@ e) die Generalsekretärin oder den Generalsekretär;
 f) die Gerichtsschreiberinnen und Gerichtsschreiber;
 g) die Obergerichtskanzlei.
 7
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 2
@@ -359,7 +359,7 @@ SR 935.61
 BGS 163.1
 
 9
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 4
@@ -440,7 +440,7 @@ und der Beweisabnahme von Amtes wegen, der Verfahrensvereinigung (Art.
 73 Abs. 2 ZPO) sowie der Durchführung von Beweisverfahren und Instruktionsverhandlungen vor der Hauptverhandlung, der vorsorglichen Beweisführung (Art. 158 ZPO) und der Anordnung vorsorglicher Massnahmen (Art.
 261 ff. ZPO), obliegt den Einzelrichterinnen und Einzelrichtern. Die Geschäftsordnung regelt die Zuweisung der Fälle.
 11
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 2
@@ -514,7 +514,7 @@ erstinstanzlich alle Straftaten, die nicht in die Zuständigkeit anderer Behörd
 2
 Die Verfahrensleitung obliegt den Einzelrichterinnen und Einzelrichtern.
 Ihnen stehen alle Befugnisse zu, die nach der Strafprozessordnung der Präsi13
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 dentin oder dem Präsidenten des Gerichts zustehen (Art. 61 lit. c StPO). Die
@@ -524,7 +524,12 @@ Die Einzelrichterinnen und Einzelrichter beurteilen die Fälle nach Art.
 19 Abs. 2 lit. a und b StPO.
 § 33
 Zwangsmassnahmengericht
+1
 Die Funktion des Zwangsmassnahmengerichts wird durch eine Einzelrichterin oder einen Einzelrichter des Strafgerichts wahrgenommen. Die Geschäftsordnung regelt die Einzelheiten.
+2
+Das Zwangsmassnahmengericht ist auch zuständig für die Verlängerung
+der Löschungsfrist in Fällen erheblicher Wiederholungsgefahr gemäss Art. 13
+Abs. 1 Bst. b ViCLAS-Konkordat1).2)
 § 34
 Jugendgericht
 1
@@ -532,13 +537,10 @@ Das Strafgericht nimmt die Funktion des Jugendgerichts im Sinne von
 Art. 7 JStPO wahr. Es beurteilt erstinstanzlich alle Straftaten, die nicht in die
 Zuständigkeit anderer Behörden fallen.
 2
-Das Präsidium des Strafgerichts beurteilt Anklagen im Anschluss an
-Einsprachen gegen Strafbefehle, welche Übertretungen zum Gegenstand
-haben.
+Das Präsidium des Strafgerichts beurteilt Anklagen im Anschluss an Einsprachen gegen Strafbefehle, welche Übertretungen zum Gegenstand haben.
 § 35
 Kanzlei
 Die Kanzlei wird von einer Gerichtsschreiberin oder einem Gerichtsschreiber als Kanzleivorsteherin oder Kanzleivorsteher geleitet.
-
 2. Abschnitt
 Schlichtungsbehörden
 A. Allgemeine Bestimmungen
@@ -550,6 +552,12 @@ Art. 47 ZPO.
 2
 Über einen bestrittenen Ausstand entscheidet die Einzelrichterin bzw.
 der Einzelrichter des Kantonsgerichts.
+1)
+2)
+
+BGS 511.2
+Fassung gemäss Änderung vom 24. Febr. 2011 (GS 31, 131); in Kraft am 1. Juni 2011.
+
 14
 
 161.1
@@ -597,7 +605,7 @@ Die Schlichtungsbehörde Arbeitsrecht steht unter der Aufsicht des Obergerichts.
 SR 220
 
 15
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 3
@@ -681,7 +689,7 @@ den Bestimmungen der StPO. Soweit das Bundesrecht keine Regelungen enthält, fin
 1
 
 17
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 2
@@ -768,7 +776,7 @@ Staatsanwältinnen und Staatsanwälte
 Die Staatsanwältinnen und Staatsanwälte nehmen die ihnen durch das
 Bundesrecht zugewiesenen Aufgaben in der Strafrechtspflege wahr.
 19
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 § 50
@@ -843,7 +851,7 @@ a) Anträge und Berichte an den Kantonsrat;
 b) Stellungnahmen zu parlamentarischen Vorstössen;
 c) Rechenschaftsbericht;
 21
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 d) Erlass und Änderung der Geschäftsordnung;
@@ -923,7 +931,7 @@ Vorbehalten bleibt § 37 Bst. c FHG.
 BGS 611.1
 
 23
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 § 62
@@ -1008,7 +1016,7 @@ untersagt.
 BGS 153.1
 
 25
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 6
@@ -1083,7 +1091,7 @@ Das Obergericht erlässt Weisungen für Dienstreisen ins Ausland.
 Zustellung
 Die Polizei stellt im Auftrag von Justizbehörden Vorladungen, Verfügungen und Entscheide zu.
 27
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 5. Abschnitt
@@ -1162,7 +1170,7 @@ Für das Verfahren gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes1)
 BGS 162.1
 
 29
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 D. Administrativuntersuchung
@@ -1244,7 +1252,7 @@ d) die Sicherheitsfunktionäre der Gerichte und der Staatsanwaltschaft gemäss S
 Während Verhandlungen, Sitzungen und Einvernahmen übt die oder der
 Vorsitzende unmittelbar das Hausrecht aus.
 31
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 4
@@ -1329,7 +1337,7 @@ nach Abschluss des Verfahrens zurückgegeben.
 5
 Vorbehalten bleiben abweichende Vorschriften des Bundesrechts.
 33
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 § 88
@@ -1420,7 +1428,7 @@ SR 362.2
 2)
 
 35
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 werden, der Polizei oder Staatsanwaltschaft mit allen sachdienlichen Angaben anzeigen. Vorbehalten bleiben abweichende gesetzliche Regelungen.
@@ -1492,7 +1500,7 @@ Die Berichterstattung über Gerichtsverhandlungen durch die Medien
 muss wahrheitsgemäss und sachlich sein und darf niemanden unnötig blossstellen.
 2
 Als Medienschaffende tätige Personen können von der Justizverwaltungsabteilung des Obergerichts auf Gesuch hin als Gerichtsberichterstatte37
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 rinnen oder -berichterstatter allgemein oder in Einzelfällen zugelassen werden.
@@ -1568,7 +1576,7 @@ Diese Person muss die Wählbarkeitsvoraussetzungen (§ 67 Bst. c) erfüllen.
 BGS 311.1
 
 39
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 3. Abschnitt
@@ -1645,7 +1653,7 @@ des Kantonsrats1).
 BGS 141.1
 
 41
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 § 112
@@ -1726,7 +1734,7 @@ Kanton.
 SR 312.4
 
 43
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 161.1
 2
@@ -1743,6 +1751,14 @@ Staatsanwaltschaft bzw. den Vollzugsbehörden über den Zustand der Gefangenen p
 § 119
 Vorzeitiger Massnahmenvollzug
 Die Bewilligung des vorzeitigen Massnahmenvollzugs setzt die Zustimmung der Vollzugsbehörde voraus.
+§ 119a1)
+ViCLAS-Konkordat: Meldung
+Die Polizei meldet der Leitung der vom Regierungsrat bezeichneten
+Stelle jene Personen, die im ViCLAS verzeichnet sind und bei welchen eine
+Freiheitsstrafe oder stationäre Massnahme bevorsteht. Die Leitung meldet
+den ViCLAS-Koordinierenden der Polizei den Beginn und das Ende von
+Freiheitsstrafen oder stationären Massnahmen (Art. 13 Abs. 3 in Verbindung
+mit Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat2)).
 
 7. Abschnitt
 Straf- und Massnahmenvollzug bei Jugendlichen
@@ -1750,18 +1766,26 @@ Straf- und Massnahmenvollzug bei Jugendlichen
 Zuständigkeit
 1
 Für den Straf- und Massnahmenvollzug bei Jugendlichen ist vorbehältlich anderer gesetzlicher Regelungen die Jugendanwältin bzw. der Jugendanwalt zuständig. § 116 ist anwendbar.
+1)
+2)
+
+Fassung gemäss Änderung vom 24. Febr. 2011 (GS 31, 131); in Kraft am 1. Juni 2011.
+BGS 511.2
+
+44
+
+161.1
 2
 Das Obergericht übt die Aufsicht über die Vollstreckung von Schutzmassnahmen und Strafen gegenüber Jugendlichen aus.
 3
 Es erlässt die für den Vollzug erforderliche Verordnung. Es erlässt im
 Rahmen des Bundesrechts insbesondere Vorschriften über die Kostenbeteiligung der Verurteilten im Straf- und Massnahmenvollzug.
+
 § 121
 Kostenteilung
 Für die Kostenteilung findet § 117 Anwendung. Für die Kostendeckung
 können auch die Eltern herangezogen werden.
-44
 
-161.1
 8. Abschnitt
 Weitere Bestimmungen
 § 122
@@ -1773,8 +1797,17 @@ in Absprache mit der Finanzdirektion.
 § 123
 Mitteilung an die Polizei
 Die Strafjustizbehörden teilen der Polizei die rechtskräftige Erledigung
-von Strafverfahren betreffend Verbrechen und Vergehen mit.
+von Strafverfahren betreffend Vergehen und Verbrechen mit sowie betreffend
+Übertretungen gemäss ViCLAS-Konkordat.
 
+1)
+
+Fassung gemäss Änderung vom 24. Febr. 2011 (GS 31, 131); in Kraft am 1. Juni 2011.
+
+45
+2. A. – 1. 8. 2011 – 14
+
+161.1
 8. Teil
 
 Schluss- und Übergangsbestimmungen
@@ -1792,10 +1825,6 @@ keine Anwendung, auch nicht für die Wiederwahl.
 § 126
 Schlichtungsbehörden
 Hängige Schlichtungsgesuche werden von der neu zuständigen Schlichtungsbehörde behandelt.
-45
-2. A. – 1. 1. 2011 – 12
-
-161.1
 § 127
 Gerichtliche Verbote
 1
@@ -1807,74 +1836,78 @@ milder, gilt diese.
 2. Abschnitt
 Änderung bisherigen Rechts
 § 1281)
-
-3. Abschnitt
-Aufhebung bisherigen Rechts
-§ 129
-Die folgenden Erlasse werden aufgehoben:
-a) Gesetz über die Organisation der Gerichtsbehörden vom 3. Oktober 19402);
-b) Zivilprozessordnung für den Kanton Zug vom 3. Oktober 19403);
-c) Strafprozessordung für den Kanton Zug vom 3. Oktober 19404);
-d) Einführungsgesetz zum Bundesgesetz über internationale Rechtshilfe in
-Strafsachen vom 31. Januar 19855);
-e) Einführungsgesetz über die Behörden und das Verfahren in Mietsachen
-vom 25. Januar 20016);
-f) Gesetz betreffend Ablösung von Dienstbarkeiten vom 21. Juni 19007).
-1
+1)
 
 Die Änderungen sind in den entsprechenden Erlassen publiziert. Sie werden hier nicht abgedruckt.
-GS 14, 187 (BGS 161.1)
-3)
-GS 14, 219 (BGS 222.1)
-4)
-GS 14, 297 (BGS 321.1)
-5)
-GS 22, 633 (BGS 332.61)
-6)
-GS 27, 81 (BGS 216.3)
-7)
-GS 8, 249 (BGS 215.21)
-1)
-2)
 
 46
 
 161.1
+3. Abschnitt
+Aufhebung bisherigen Rechts
+§ 129
+Die folgenden Erlasse werden aufgehoben:
+a) Gesetz über die Organisation der Gerichtsbehörden vom 3. Oktober 19401);
+b) Zivilprozessordnung für den Kanton Zug vom 3. Oktober 19402);
+c) Strafprozessordung für den Kanton Zug vom 3. Oktober 19403);
+d) Einführungsgesetz zum Bundesgesetz über internationale Rechtshilfe in
+Strafsachen vom 31. Januar 19854);
+e) Einführungsgesetz über die Behörden und das Verfahren in Mietsachen
+vom 25. Januar 20015);
+f) Gesetz betreffend Ablösung von Dienstbarkeiten vom 21. Juni 19006).
 2
 Der Beitritt zu folgenden interkantonalen Verträgen wird aufgehoben
 bzw. gekündigt:
 a) Konkordat über die Rechtshilfe und interkantonale Zusammenarbeit in
-Strafsachen vom 5. November 19921);
+Strafsachen vom 5. November 19927);
 b) Konkordat betreffend die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten (cautio judicatum solvi) vom 5./20.
-November 19032);
+November 19038);
 c) Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen
-vom 26. April 1974 bzw. 8./9. November 19743);
-d) Konkordat über die Vollstreckung von Zivilurteilen vom 10. März 19774);
-e) Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche vom 28. Oktober 19715);
-f) Konkordat über die Schiedsgerichtsbarkeit vom 27. März 19696).
+vom 26. April 1974 bzw. 8./9. November 19749);
+d) Konkordat über die Vollstreckung von Zivilurteilen vom 10. März 197710);
+e) Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche vom 28. Oktober 197111);
+f) Konkordat über die Schiedsgerichtsbarkeit vom 27. März 196912).
+1
 
+GS 14, 187 (BGS 161.1)
+GS 14, 219 (BGS 222.1)
+3)
+GS 14, 297 (BGS 321.1)
+4)
+GS 22, 633 (BGS 332.61)
+5)
+GS 27, 81 (BGS 216.3)
+6)
+GS 8, 249 (BGS 215.21)
+7)
+GS 24, 359 (BGS 332.2)
+8)
+SH III S. 286
+9)
+GS 21, 439 (BGS 231.5)
+10)
+GS 21, 433 (BGS 231.4)
+11)
+GS 20, 307 (BGS 231.2)
+12)
+GS 22, 73 (BGS 222.4)
+1)
+2)
+
+47
+2. A. – 1. 8. 2011 – 14
+
+161.1
 4. Abschnitt
 Inkrafttreten
 § 130
 Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 KV.
 2
-Es tritt zum gleichen Zeitpunkt wie die ZPO, StPO und JStPO in Kraft7).
+Es tritt zum gleichen Zeitpunkt wie die ZPO, StPO und JStPO in Kraft1).
 1
 
-GS 24, 359 (BGS 332.2)
-SH III S. 286
-3)
-GS 21, 439 (BGS 231.5)
-4)
-GS 21, 433 (BGS 231.4)
-5)
-GS 20, 307 (BGS 231.2)
-6)
-GS 22, 73 (BGS 222.4)
-7)
-In-Kraft-Treten am 1. Jan. 2011
 1)
-2)
 
-47
-2. A. – 1. 1. 2011 – 12
+In-Kraft-Treten am 1. Jan. 2011
+
+48
