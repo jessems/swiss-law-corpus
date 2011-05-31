@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211"
 title: "Verordnung über die Organisation und die Aufgaben der Staatskanzlei"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/127715/de"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/127717/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22778"
 format: "pdf"
 ---
@@ -138,9 +138,7 @@ die Fachkommission für Gleichstellungsfragen,
 
 c
 
-die Schlichtungskommission gegen Diskriminierungen im Erwerbsleben (SKDE). [Eingefügt am 11. 8. 1999]
-[Neu ab 1.1.2011 Regionale Schlichtungsbehörde Bern-Mittelland (Art. 2 des Einführungsgesetzes vom 16.11.1998
-zum Bundesgesetz über die Gleichstellung von Frau und Mann [EG GlG; BSG 152.072])]
+... [Aufgehoben am 23. 3. 2011]
 
 2 Die Redaktionskommission ist durch das Gesetz über den Grossen Rat [BSG 151.21] eingesetzt.
 
@@ -281,6 +279,7 @@ Geschäftsordnung der Ergänzung bedarf.
 3 Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Stäben, Abteilungen und
 
 dezentralisierten Zweigstellen.
+
 IV. Aufgaben des Generalsekretariates und der Ämter [Titel Fassung vom 12. 5. 2010]
 Art. 10a [Eingefügt am 15. 11. 2006]
 Generalsekretariat (GS STA) [Fassung vom 12. 5. 2010]
@@ -392,7 +391,6 @@ bisherigen Buchstaben k und l]
 
 Art. 12 [Fassung vom 15. 11. 2006]
 Amt für Sprachen- und Rechtsdienste (ASR)
-
 1 Das Amt für Sprachen- und Rechtsdienste
 
 a
@@ -509,7 +507,6 @@ l
 ist verantwortlich für die Kantonsportale Internet und Intranet und für deren Inhalt; [Eingefügt am 12. 5. 2010]
 
 m betreut den Internet- und Intranetauftritt der Staatskanzlei; [Eingefügt am 12. 5. 2010]
-
 n
 
 berät und unterstützt die Direktionen und die Staatskanzlei hinsichtlich Gestaltung, Informationsarchitektur
@@ -575,11 +572,7 @@ k
 sie leistet Öffentlichkeitsarbeit und unterhält eine Dokumentationsstelle.
 
 3 Sie ist fachlich unabhängig.
-4 Sie führt die Sekretariate der kantonalen Fachkommission für Gleichstellungsfragen und der kantonalen
-
-Schlichtungskommission gegen Diskriminierungen im Erwerbsleben. [Eingefügt am 3. 11. 2004] [Die kantonale
-Schlichtungskommission gegen Diskriminierungen im Erwerbsleben besteht seit dem 1.1.2011 nicht mehr (vgl. Fussnote betr.
-Art. 5 Abs. 1, Bst.c).]
+4 Sie führt das Sekretariat der kantonalen Fachkommission für Gleichstellungsfragen. [Fassung vom 23. 3. 2011]
 
 Art. 16
 2. Zusammenarbeit
@@ -692,7 +685,6 @@ Art. 21
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 Bern, 18. Oktober 1995
-
 Im Namen des Regierungsrates
 Die Regierungspräsidentin: Schaer
 Der Staatsschreiber: Nuspliger
@@ -718,10 +710,12 @@ Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
 BAG 07–10, in Kraft am 1. 1. 2007
 16.5.2007 V
 BAG 07–61, in Kraft am 1. 8. 2007
-
 2.7.2008 V
 BAG 08–73, in Kraft am 1. 8. 2008
 4.11.2009 V
 über die Archivierung, BAG 09–137 (Art. 33), in Kraft am 1. 1. 2010
 12.5.2010 V
+
 BAG 10–41, in Kraft am 1. 8. 2010
+23.3.2011 R
+BAG 11–33, in Kraft am 1. 6. 2011
