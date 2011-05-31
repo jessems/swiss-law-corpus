@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/631.11-071.html"
+version: "2011-06-01"
+source: "https://zh.odat.ch/cc/631.11-073.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22362"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -103,9 +103,7 @@ Hat der Steuerpflichtige einen Vertreter bestimmt, sind Verfügungen und Entsche
 
 <sup>4</sup> Trägt eine der Post übergebene Eingabe den Poststempel des auf den Ablauf der Frist folgenden Tages, ist die Frist verwirkt, sofern der Einsender nicht nachweist, dass er die Eingabe vor 24 Uhr des vorhergehenden Tages der Post übergeben hat.
 
-###### § 13 2. Stillstand der Rechtsmittelfristen
-
-In der Zeit vom 10. Juli bis und mit 20. August sowie vom 20. Dezember bis und mit 8. Januar stehen die im Steuergesetz genannten Rechtsmittelfristen mit Ausnahme der Revisionsfrist gemäss § 156 StG[^3] still.
+###### § 13[^7]
 
 ###### § 14 3. Eingaben an eine unrichtige Amtsstelle
 
@@ -381,11 +379,11 @@ Zahlungen für Staats- und Gemeindesteuern werden anteilmässig auf Staat und Ge
 
 Missachtet eine Gemeinde trotz Mahnung die Bezugsvorschriften, kann die Finanzdirektion rückständige Arbeiten auf Kosten der Gemeinde durch das kantonale Steueramt ausführen lassen.
 
-### E. Vereinfachtes Abrechnungsverfahren für kleine Arbeitsentgelte[^7]
+### E. Vereinfachtes Abrechnungsverfahren für kleine Arbeitsentgelte[^8]
 
-###### § 57a[^7] Verteilung der Steuern
+###### § 57a[^8] Verteilung der Steuern
 
-Die Steuern, die von den AHV-Ausgleichskassen im vereinfachten Abrechnungsverfahren für kleine Arbeitsentgelte nach den Art. 2 und 3 des Bundesgesetzes vom 17. Juni 2005 gegen die Schwarzarbeit[^8] bezogen und an das kantonale Steueramt abgeliefert werden, werden gemäss §§ 36 und 37 der Verordnung über die Quellensteuer für ausländische Arbeitnehmer (Quellensteuerverordnung I) vom 2. Februar 1994[^9]
+Die Steuern, die von den AHV-Ausgleichskassen im vereinfachten Abrechnungsverfahren für kleine Arbeitsentgelte nach den Art. 2 und 3 des Bundesgesetzes vom 17. Juni 2005 gegen die Schwarzarbeit[^9] bezogen und an das kantonale Steueramt abgeliefert werden, werden gemäss §§ 36 und 37 der Verordnung über die Quellensteuer für ausländische Arbeitnehmer (Quellensteuerverordnung I) vom 2. Februar 1994[^10]
 
 auf Kanton und Gemeinden aufgeteilt.
 
@@ -474,13 +472,13 @@ Die Notariate und Grundbuchämter übergeben bei einer Handänderung oder einem 
 
 <sup>2</sup> Im Übrigen gilt § 54 sinngemäss. Rückerstattungen aus Verlustverrechnungen gemäss § 224 Abs. 3 StG[^3] sind jedoch nicht zu verzinsen.
 
-###### § 72[^10]
+###### § 72[^11]
 
 ###### § 73 6. Mitteilungspflicht der Grundsteuerbehörden
 
 Die für die Einschätzung zuständige Behörde stellt dem kantonalen Steueramt von allen Entscheiden, einschliesslich der Einspracheentscheide und Strafbescheide, für jeden Steuerpflichtigen je eine Ausfertigung zu.
 
-###### § 74[^10]
+###### § 74[^11]
 
 # Dritter Teil: Steuerstrafrecht
 
@@ -490,7 +488,7 @@ Die für die Einschätzung zuständige Behörde stellt dem kantonalen Steueramt 
 
 <sup>2</sup> Alle übrigen Bussen wegen Verletzung von Verfahrenspflichten und Steuerhinterziehung werden durch das kantonale Steueramt bezogen und fallen in die Staatskasse.
 
-<sup>3</sup> Die Bussen sind innert 30 Tagen nach Zustellung des Strafbescheids zu entrichten. Das Ergreifen eines ordentlichen Rechtsmittels hemmt die Zahlungsfrist.[^11]
+<sup>3</sup> Die Bussen sind innert 30 Tagen nach Zustellung des Strafbescheids zu entrichten. Das Ergreifen eines ordentlichen Rechtsmittels hemmt die Zahlungsfrist.[^12]
 
 <sup>4</sup> Für verspätete Zahlungen werden Verzugszinsen erhoben. Auf vorzeitige Zahlungen sowie auf Rückerstattungen werden Vergütungszinsen berechnet.
 
@@ -530,8 +528,9 @@ Die Verordnung tritt am 1. Januar 1999 in Kraft. Auf den gleichen Zeitpunkt wird
 [^4]: SR 272.
 [^5]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 805; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 [^6]: Fassung gemäss RRB vom 1. November 2000 (OS 56, 339). In Kraft seit 1. Januar 2001.
-[^7]: Eingefügt durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
-[^8]: SR 822.41.
-[^9]: LS 631.41.
-[^10]: Aufgehoben durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
-[^11]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^7]: Aufgehoben durch RRB vom 2. Februar 2011 (OS 66, 329; ABl 2011, 392). In Kraft seit 1. Juni 2011.
+[^8]: Eingefügt durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^9]: SR 822.41.
+[^10]: LS 631.41.
+[^11]: Aufgehoben durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^12]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
