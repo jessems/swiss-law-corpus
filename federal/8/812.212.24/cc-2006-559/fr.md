@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/559"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 22 juin 2006 sur l'autorisation simplifiée des médicaments complémentaires et des phytomédicaments (Ordonnance sur les médicaments complémentaires et les phytomédicaments, OAMédcophy)"
 short: "OAMédcophy"
 lang: "fr"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/559/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-559-20061001-fr-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/559/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-559-20110601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,9 +19,9 @@ complémentaires et des phytomédicaments
 
 (Ordonnance sur les médicaments complémentaires et
 les phytomédicaments, OAMédcophy)
-du 22 juin 2006 (Etat le 12 septembre 2006)
+du 22 juin 2006 (Etat le 1er juin 2011)
 
-Le Conseil de l’Institut suisse des produits thérapeutiques (institut),
+Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 vu les art. 11, al. 3 et 14, al. 1, let. b, de la loi du 15 décembre 2000
 sur les produits thérapeutiques (LPTh)1,
 vu l’art. 6 de l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut
@@ -1265,9 +1265,9 @@ etc.).
 2 Il convient d’indiquer comment les teintures-mères (le cas échéant, les solutions ou
 les premières triturations) sont fabriquées à partir des matières premières (que la
 fabrication soit effectuée par l’entreprise elle-même ou par un fournisseur) et comment les procédés de fabrication reconnus sont appliqués.
-3 Pour chaque teinture-mère, solution ou première trituration utilisée comme prin-
+3 Pour chaque teinture-mère, solution ou première trituration utilisée comme princi-
 
-cipe actif telle quelle ou après dynamisation, il faut remettre des protocoles de lots à
+pe actif telle quelle ou après dynamisation, il faut remettre des protocoles de lots à
 l’institut. La traçabilité jusqu’à la matière première doit être assurée dans tous les
 cas.
 4 Les teintures-mères, solutions et premières triturations doivent faire l’objet d’une
@@ -1630,8 +1630,8 @@ qu’il n’y a pas de confusion avec la phytothérapie ou l’allopathie.
 
 2 Le choix du degré de dilution des unitaires, de la posologie prévue, de la forme
 
-pharmaceutique, du mode d’administration et, pour autant que cela ait une importance pour le traitement, de sa durée, doit être justifié. Si les unitaires sont présents
-en quantités différentes, il convient d’en donner les raisons.
+pharmaceutique, du mode d’administration et, pour autant que cela ait une importance pour le traitement, de sa durée, doit être justifié. Si les unitaires sont présents en
+quantités différentes, il convient d’en donner les raisons.
 3 Pour les complexes homéopathiques qui ne satisfont pas ou que partiellement aux
 
 exigences stipulées aux al. 1 et 2, il est nécessaire de fournir des documents complémentaires qui démontrent le bénéfice thérapeutique de l’association pour le
@@ -1915,7 +1915,8 @@ Substances thérapeutiques
 
 2.
 
-documents relatifs à la sécurité et à l’innocuité du médicament, conformément au ch. 3 de la présente annexe, et
+documents relatifs à la sécurité et à l’innocuité du médicament,
+conformément au ch. 3 de la présente annexe, et
 documents relatifs à la tolérance, conformément au ch. 4 de la présente
 annexe;
 
@@ -1954,8 +1955,7 @@ annexe. Il est possible en général de remettre sous forme de dossier
 maître des preuves indépendantes du principe actif pour les dilutions à
 partir de D12/C6 ainsi que pour les substances qui peuvent faire l’objet
 d’une procédure d’annonce pour médicaments administrés par voie
-parentérale au sens de l’art. 19, à la condition que la fabrication respecte le procédé décrit dans le dossier maître. Toute renonciation à la
-présentation de documents doit être justifiée;
+parentérale au sens de l’art. 19, à la condition que la fabrication respecte le procédé décrit dans le dossier maître. Toute renonciation à la présentation de documents doit être justifiée;
 
 k.
 
@@ -2165,7 +2165,7 @@ les conditions standard définies dans la Pharmacopée.
 
 Substances thérapeutiques
 
-Annexe 3
+Annexe 322
 (art. 27, al. 2)
 
 Ouvrages de référence pour les associations médicamenteuses
@@ -2173,6 +2173,8 @@ fixes de la médecine asiatique, sans indication
 Dans le cadre d’une demande d’autorisation d’associations médicamenteuses fixes
 de la médecine asiatique sans indication , il est possible de se référer aux ouvrages
 de référence suivants, conformément à l’art. 27:
+
+22
 
 34
 
@@ -2184,7 +2186,7 @@ Barolet, 1996;
 b.
 
 Chinese Herbal Medicine: Formulas & Strategies by Bensky and Barolet,
-1990;
+2009;
 
 c.
 
@@ -2193,20 +2195,28 @@ Grand Formulaire de Pharmacopée Chinoise de E. Marié, 1991;
 d.
 
 Complete External Therapies of Chinese Drugs, Xu Xiangcai, Foreign
-Language Press, Beijing, 1998; ou
+Language Press, Beijing, 1998;
 
 e.
 
 Manual of Dermatology in Chinese Medicine, Shen Dehui, Wu Xiufen,
-Nissi Wang, Eastland Press, 1996.
+Nissi Wang, Eastland Press, 1996; ou
+
+f.
+
+Chinese Herbal Formulas and Applications: Chen, John K., Chen, Tina T.,
+2009.
+
+Mise à jour selon le ch. I de l'O du Conseil de l’institut du 15 avril 2011, en vigueur
+depuis le 1er juin 2011 (RO 2011 1787).
 
 Médicaments complémentaires et les phytomédicaments
 
 812.212.24
-Annexes 4 et 522
+Annexes 4 et 523
 (art. 19 et 20)
 
-22
+23
 
 Le texte de ces annexes et les révisions ne sont pas publiés dans le RO et ne paraissent
 donc pas dans le présent recueil. Le texte est téléchargeable sur Internet depuis le site
@@ -2220,10 +2230,10 @@ Des versions imprimées sont disponibles auprès de Swissmedic, Hallerstrasse 7,
 
 Substances thérapeutiques
 
-Annexe 623
+Annexe 624
 (art. 29, al. 1)
 
-23
+24
 
 36
 
@@ -2240,25 +2250,11 @@ Annexe 7
 (art. 32)
 
 Modification du droit en vigueur
-I
-L’ordonnance de l’Institut suisse des produits thérapeutiques du 9 novembre 2001
-concernant l’édiction de la pharmacopée24 est modifiée comme suit:
-Titre
-...
-Préambule
-...
-Art. 1a
-...
-II
-L’ordonnance de l’Institut suisse des produits thérapeutiques du 9 novembre 2001
-concernant l’édiction de la pharmacopée est complétée par l’annexe ci-jointe.
-Annexe
-...
+…25
 
-24
+25
 
-RS 812.214.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+Les modifications peuvent être consultées au RO 2006 3641.
 
 37
 

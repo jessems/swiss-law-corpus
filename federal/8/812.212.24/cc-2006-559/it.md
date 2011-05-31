@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/559"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 22 giugno 2006 concernente l'omologazione semplificata di medicamenti complementari e fitoterapeutici (Ordinanza sui medicamenti complementari e fitoterapeutici, OMCF)"
 short: "OMCF"
 lang: "it"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/559/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-559-20061001-it-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/559/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-559-20110601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ dell’Istituto svizzero per gli agenti terapeutici
 concernente l’omologazione semplificata di medicamenti
 complementari e fitoterapeutici
 (Ordinanza sui medicamenti complementari e fitoterapeutici, OMCF)
-del 22 giugno 2006 (Stato 12 settembre 2006)
+del 22 giugno 2006 (Stato 1° giugno 2011)
 
-Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Istituto),
+Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 visti gli articoli 11 capoverso 3 e 14 capoverso 1 lettera b della legge
 del 15 dicembre 20001 sugli agenti terapeutici (LATer);
 visto l’articolo 6 dell’ordinanza del 28 settembre 20012 concernente
@@ -141,7 +141,7 @@ RS 812.212.21
 RS 812.212.27
 RS 812.214.11
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
 812.212.24
@@ -298,7 +298,7 @@ le prove di applicazione;
 RS 812.212.22
 RS 812.212.27
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
 d.
@@ -420,7 +420,7 @@ di fabbricazione (GMP), anche le prescrizioni specifiche di fabbricazione ricono
 
 6
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
 Art. 14
@@ -561,7 +561,7 @@ i documenti di cui all’allegato 1.
 
 8
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
 Art. 18
@@ -715,7 +715,7 @@ possano figurare sui testi della confezione (etichette, imballaggio esterno).
 RS 812.121.1
 RS 812.212.22
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
 812.212.24
@@ -800,7 +800,8 @@ sono utilizzati esclusivamente per via orale o applicati esternamente; e
 c.
 
 la qualità può essere provata in qualsiasi momento su richiesta dell’Istituto
-in base a una documentazione sulla fabbricazione e sugli esami analitici, chimici e farmaceutici.
+in base a una documentazione sulla fabbricazione e sugli esami analitici,
+chimici e farmaceutici.
 
 2 Le combinazioni fisse di medicamenti possono essere notificate per l’omologa-
 
@@ -844,7 +845,7 @@ omologazione semplificata di cui all’articolo 26.
 
 RS 812.212.22
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
 Art. 29
@@ -952,7 +953,7 @@ La presente ordinanza entra in vigore il 1° ottobre 2006.
 
 14
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
 812.212.24
@@ -1099,7 +1100,7 @@ Ph.F., nelle prescrizioni di fabbricazione riconosciute della B.Hom.P o nella Fa
 
 RS 812.212.22
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
 Parte II B
@@ -1230,7 +1231,7 @@ capoversi 1–4.
 
 18
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
 II C 5
@@ -1375,7 +1376,7 @@ Questi risultati possono essere completati da quelli ottenuti dallo stress test.
 
 20
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
 812.212.24
@@ -1487,7 +1488,7 @@ in vitro dell’influsso di isoenzimi del citocromo nei microsomi epatici.
 
 22
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
 812.212.24
@@ -1639,7 +1640,7 @@ g.
 una documentazione elaborata scientificamente di case report in cui si deve
 mostrare, oltre il beneficio, anche tutti gli effetti indesiderati noti del medicamento;
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
 812.212.24
@@ -1767,7 +1768,7 @@ vettori usate per i medicamenti omeopatici e antroposofici, si può rinunciare a
 
 26
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
 Parte IV Z
@@ -1864,7 +1865,7 @@ numero 2 del presente allegato,
 
 RS 812.212.22
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
 812.212.24
@@ -2005,7 +2006,7 @@ e la non nocività. In casi giustificati, questa regola può essere inasprita.
 
 30
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
 4
@@ -2049,8 +2050,7 @@ sterilizzazione finale, fabbricazione asettica);
 b.
 
 la descrizione dettagliata del processo di fabbricazione compresi i dati delle
-dimensioni standard dei lotti. Devono essere inoltre acclusi i dati sulla preparazione di soluzioni di riempimento (compresa l’isotonizzazione) e il
-riempimento in contenitori primari; devono essere contenuti i seguenti dati:
+dimensioni standard dei lotti. Devono essere inoltre acclusi i dati sulla preparazione di soluzioni di riempimento (compresa l’isotonizzazione) e il riempimento in contenitori primari; devono essere contenuti i seguenti dati:
 1. una valutazione riguardo le fasi del processo determinanti e critiche dal
 punto di vista della qualità e le fasi che non sono ritenute critiche; vanno quindi giustificati i principi fondamentali su cui si basa la valutazione,
 2. la specifica dei parametri guida (critici) del processo (p.es. temperatura
@@ -2087,10 +2087,10 @@ condizioni di riferimento della Farmacopea.
 
 812.212.24
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
-Allegato 3
+Allegato 322
 (art. 27 cpv. 2)
 
 Opere di riferimento per le combinazioni fisse di medicamenti
@@ -2098,6 +2098,9 @@ della medicina asiatica senza indicazione
 Si può fare riferimento alle opere seguenti nell’ambito di una domanda per
 l’omologazione di combinazioni fisse di medicamenti della medicina asiatica senza
 indicazione conformemente all’articolo 27:
+
+22
+
 a.
 
 Chinesische Arzneimittelrezepte und Behandlungsstrategien: Bensky e
@@ -2106,7 +2109,7 @@ Barolet, 1996;
 b.
 
 Chinese Herbal Medicine: Formulas & Strategies by Bensky and Barolet,
-1990;
+2009;
 
 c.
 
@@ -2115,12 +2118,20 @@ Grand Formulaire de Pharmacopée Chinoise di E. Marié, 1991;
 d.
 
 Complete External Therapies of Chinese Drugs, Xu Xiangcai, Foreign
-Language Press, Beijing, 1998; oppure
+Language Press, Beijing, 1998;
 
 e.
 
 Manual of Dermatology in Chinese Medicine, Shen Dehui, Wu Xiufen,
-Nissi Wang, Eastland Press, 1996.
+Nissi Wang, Eastland Press, 1996; oppure
+
+f.
+
+Chinese Herbal Formulas and Applications: Chen, John K., Chen, Tina T.,
+2009.
+
+Aggiornato dal n. I dell'O del Consiglio dell'Istituto del 15 apr. 2011, in vigore
+dal 1° gen. 2011 (RU 2011 1787).
 
 33
 
@@ -2128,32 +2139,32 @@ Nissi Wang, Eastland Press, 1996.
 
 Sostanze terapeutiche
 
-Allegati 4 e 522
+Allegati 4 e 523
 (art. 19, 20)
 
-22
+23
 
 34
 
 Il testo di questi all. e le relative modifiche non sono pubblicati nella RU e, pertanto,
 non sono contenuti nella presente Raccolta.
-Il testo è consultabile all’indirizzo internet: http://www.swissmedic.ch.
+Il testo è consultabile all’indirizzo Internet: http://www.swissmedic.ch.
 Copie possono essere ottenute presso Swissmedic, Hallerstrasse 7, 3000 Berna.
 Fa fede solo la versione stampata.
 
-Omologazione semplificata di medicamenti complementari e fitoterapeutici –
+Omologazione semplificata di medicamenti complementari e fitoterapeutici.
 O dell’Istituto
 
 812.212.24
 
-Allegato 623
+Allegato 624
 (art. 29 cpv. 1)
 
-23
+24
 
 Il testo di questo all. e le relative modifiche non sono pubblicati nella RU e, pertanto,
 non sono contenuti nella presente Raccolta.
-Il testo è consultabile all’indirizzo internet: http://www.swissmedic.ch.
+Il testo è consultabile all’indirizzo Internet: http://www.swissmedic.ch.
 Copie possono essere ottenute presso Swissmedic, Hallerstrasse 7, 3000 Berna.
 Fa fede solo la versione stampata.
 
@@ -2167,24 +2178,10 @@ Allegato 7
 (art. 32)
 
 Modifica del diritto vigente
-I
-L’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 9 novembre 200124
-concernente l’emanazione della farmacopea è modificata come segue:
-Titolo
-...
-Ingresso
-...
-Art. 1a
-...
-II
-L’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 9 novembre 2001
-concernente l’emanazione della farmacopea è completata dal nuovo allegato qui
-annesso.
-Allegato
-...
+...25
 
-24
+25
 
 36
 
-RS 812.24.11. Le modifiche qui appresso sono inserite nell’O menzionata.
+Le mod. possono essere consultate alla RU 2006 3641.

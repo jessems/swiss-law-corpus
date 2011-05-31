@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/559"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 22. Juni 2006 über die vereinfachte Zulassung von Komplementär- und Phytoarzneimitteln (Komplementär- und Phytoarzneimittelverordnung, KPAV)"
 short: "KPAV"
 lang: "de"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/559/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-559-20061001-de-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/559/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-559-20110601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ des Schweizerischen Heilmittelinstituts
 über die vereinfachte Zulassung von Komplementär- und
 Phytoarzneimitteln
 (Komplementär- und Phytoarzneimittelverordnung, KPAV)
-vom 22. Juni 2006 (Stand am 12. September 2006)
+vom 22. Juni 2006 (Stand am 1. Juni 2011)
 
-Der Institutsrat des Schweizerischen Heilmittelinstituts (Institut),
+Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1 Buchstabe b des Heilmittelgesetzes
 vom 15. Dezember 20001 (HMG)
 und auf Artikel 6 der Organisationsverordnung vom 28. September 20012
@@ -521,7 +521,7 @@ Arzneimittel ohne Indikation
 
 1 Für die vereinfachte Zulassung eines homöopathischen oder anthroposophischen
 
-Arzneimittels, das ohne Angabe eines Anwendungsgebietes (ohne Indikation), d. h.
+Arzneimittels, das ohne Angabe eines Anwendungsgebietes (ohne Indikation), d.h.
 zur Individualtherapie, in Verkehr gebracht werden soll, ist dem Institut mit dem
 Zulassungsgesuch ein reduziertes Dossier mit den Unterlagen nach Anhang 2 einzureichen, wenn folgende Voraussetzungen erfüllt sind:
 a.
@@ -925,7 +925,7 @@ Rahmen eines Meldeverfahrens oder eines vereinfachten Zulassungsverfahrens
 erneuert werden. Dazu hat die Zulassungsinhaberin dem Institut einzureichen:
 a.
 
-bis 6 Monate nach Inkrafttreten dieser Verordnung im Rahmen des Meldeverfahrens ein Firmenbasisdossier gemäss Artikel 22 Absatz 1 Buchstaben a−c;
+bis 6 Monate nach Inkrafttreten dieser Verordnung im Rahmen des Meldeverfahrens ein Firmenbasisdossier gemäss Artikel 22 Absatz 1 Buchstaben ac;
 
 b.
 
@@ -2089,7 +2089,7 @@ Validierungsunterlagen der Verarbeitungsschritte, die nicht den Standardbedingun
 
 Komplementär- und Phytoarzneimittelverordnung
 
-Anhang 3
+Anhang 322
 (Art. 27 Abs. 2)
 
 Standardwerke für fixe Arzneimittelkombinationen
@@ -2097,6 +2097,9 @@ der asiatischen Medizin ohne Indikation
 Auf folgende Standardwerke kann im Rahmen eines Gesuchs um Zulassung von
 fixen Arzneimittelkombinationen der asiatischen Medizin ohne Indikation gemäss
 Artikel 27 Bezug genommen werden:
+
+22
+
 a.
 
 Chinesische Arzneimittelrezepte und Behandlungsstrategien: Bensky und
@@ -2105,7 +2108,7 @@ Barolet, 1996;
 b.
 
 Chinese Herbal Medicine: Formulas & Strategies by Bensky and Barolet,
-1990;
+2009;
 
 c.
 
@@ -2114,12 +2117,20 @@ Grand Formulaire de Pharmacopée Chinoise von E. Marié, 1991;
 d.
 
 Complete External Therapies of Chinese Drugs, Xu Xiangcai, Foreign
-Language Press, Beijing, 1998; oder
+Language Press, Beijing, 1998;
 
 e.
 
 Manual of Dermatology in Chinese Medicine, Shen Dehui, Wu Xiufen,
-Nissi Wang, Eastland Press, 1996.
+Nissi Wang, Eastland Press, 1996; oder
+
+f.
+
+Chinese Herbal Formulas and Applications: Chen, John K., Chen, Tina T.,
+2009.
+
+Bereinigt gemäss Ziff. I der V des Institutsrats vom 15. April 2011, in Kraft seit 1. Juni
+2011 (AS 2011 1787).
 
 33
 
@@ -2127,32 +2138,28 @@ Nissi Wang, Eastland Press, 1996.
 
 Heilmittel
 
-Anhänge 4 und 522
+Anhänge 4 und 523
 (Art. 19 und 20)
 
-22
+23
 
 34
 
-Der Text dieser Anhänge und seine Änderungen werden in der AS nicht veröffentlicht
-und sind daher in der vorliegenden Sammlung nicht enthalten.
-Der Text ist im Internet abrufbar unter: http://www.swissmedic.ch.
-Separatdrucke sind bei Swissmedic, Hallerstrasse 7, 3000 Bern erhältlich.
-Verbindlich ist einzig die gedruckte Fassung.
+Der Text dieser Anhänge und seine Änderungen werden in der AS nicht veröffentlicht. Er
+ist auf folgender Internetseite einsehbar: http://www.swissmedic.ch - Separatdrucke sind
+bei Swissmedic, Hallerstrasse 7, 3000 Bern erhältlich. Verbindlich ist einzig die gedruckte Fassung.
 
 Komplementär- und Phytoarzneimittelverordnung
 
 812.212.24
-Anhang 623
+Anhang 624
 (Art. 29 Abs. 1)
 
-23
+24
 
-Der Text dieses Anhangs und seine Änderungen werden in der AS nicht veröffentlicht
-und sind daher in der vorliegenden Sammlung nicht enthalten.
-Der Text ist im Internet abrufbar unter: http://www.swissmedic.ch.
-Separatdrucke sind bei Swissmedic, Hallerstrasse 7, 3000 Bern erhältlich.
-Verbindlich ist einzig die gedruckte Fassung.
+Der Text dieser Anhänge und seine Änderungen werden in der AS nicht veröffentlicht. Er
+ist auf folgender Internetseite einsehbar: http://www.swissmedic.ch - Separatdrucke sind
+bei Swissmedic, Hallerstrasse 7, 3000 Bern erhältlich. Verbindlich ist einzig die gedruckte Fassung.
 
 35
 
@@ -2164,23 +2171,10 @@ Anhang 7
 (Art. 32)
 
 Änderung bisherigen Rechts
-I
-Die Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 200124
-über den Erlass der Pharmakopöe wird wie folgt geändert:
-Titel
-...
-Ingress
-...
-Art. 1a
-...
-II
-Die Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001
-über den Erlass der Pharmakopöe erhält zusätzlich einen Anhang gemäss Beilage.
-Anhang
-...
+…25
 
-24
+25
 
 36
 
-SR 812.214.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2006 3641 konsultiert werden.
