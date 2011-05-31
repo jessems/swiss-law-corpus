@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV)"
 short: "GSchV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20110101-de-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20110601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ Gewässerschutzverordnung
 814.201
 
 (GSchV)
-vom 28. Oktober 1998 (Stand am 1. Januar 2011)
+vom 28. Oktober 1998 (Stand am 1. Juni 2011)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 9, 14 Absatz 7, 16, 19 Absatz 1, 27 Absatz 2, 46 Absatz 2, 47
-Absatz 1, 57 Absatz 4 und 62 Absatz 4 des Gewässerschutzgesetzes
-vom 24. Januar 19911 (GSchG),
+gestützt auf die Artikel 9, 14 Absatz 7, 16, 19 Absatz 1, 27 Absatz 2, 36a Absatz 2,
+46 Absatz 2, 47 Absatz 1 und auf 57 Absatz 4 des Gewässerschutzgesetzes
+vom 24. Januar 19911 (GSchG),2
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -68,9 +68,10 @@ g.
 
 die Sicherung angemessener Restwassermengen;
 
-h.
+h.3
 
-die Verhinderung anderer nachteiliger Einwirkungen auf Gewässer;
+die Verhinderung und Behebung anderer nachteiliger Einwirkungen auf
+Gewässer;
 
 i.
 
@@ -79,18 +80,23 @@ die Gewährung von Bundesbeiträgen.
 2 Für radioaktive Stoffe gilt die Verordnung, soweit diese Stoffe biologische Wir-
 
 kungen auf Grund ihrer chemischen Eigenschaften zur Folge haben. Soweit diese
-Stoffe biologische Wirkungen auf Grund ihrer Strahlung zur Folge haben, gelten die
-Strahlenschutz- und die Atomgesetzgebung.
 
 AS 1998 2863
 1
 SR 814.20
+2
+Fassung gemäss Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+3
+Fassung gemäss Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
 
 1
 
 814.201
 
 Schutz des ökologischen Gleichgewichts
+
+Stoffe biologische Wirkungen auf Grund ihrer Strahlung zur Folge haben, gelten die
+Strahlenschutz- und die Atomgesetzgebung.
 
 2. Kapitel: Abwasserbeseitigung
 1. Abschnitt:
@@ -116,15 +122,13 @@ a.
 das Abwasser wegen der bestehenden Belastung des Bodens oder des nicht
 wassergesättigten Untergrundes verunreinigt werden kann;
 
-b.
-
-das Abwasser im Boden oder im nicht wassergesättigten Untergrund ausreichend gereinigt wird;
-
+b.4 das Abwasser im Boden ausreichend gereinigt wird;
 c.
 
-die Richtwerte der Verordnung vom 1. Juli 19982 über Belastungen des Bodens (VBBo) langfristig eingehalten werden können, ausgenommen bei der
-Versickerung in einer dafür bestimmten Anlage oder an Verkehrswegen im
-Bereich der Böschungen und der Grünstreifen.
+die Richtwerte der Verordnung vom 1. Juli 19985 über Belastungen des
+Bodens (VBBo) langfristig eingehalten werden können, ausgenommen bei
+der Versickerung in einer dafür bestimmten Anlage oder an Verkehrswegen
+im Bereich der Böschungen und der Grünstreifen.
 
 3 Von bebauten oder befestigten Flächen abfliessendes Niederschlagswasser gilt in
 
@@ -133,25 +137,23 @@ a.
 
 von Dachflächen stammt;
 
-b.
-
-von Strassen, Wegen und Plätzen stammt, auf denen keine erheblichen Mengen von Stoffen, die Gewässer verunreinigen können, umgeschlagen, verarbeitet und gelagert werden, und wenn es bei der Versickerung im Boden
-oder im nicht wassergesättigten Untergrund ausreichend gereinigt wird; bei
-der Beurteilung, ob Stoffmengen erheblich sind, muss das Risiko von Unfällen berücksichtigt werden;
-
-c.3 von Gleisanlagen stammt, bei denen langfristig sichergestellt ist, dass auf
-den Einsatz von Pflanzenschutzmitteln verzichtet wird, oder wenn Pflanzenschutzmittel bei der Versickerung durch eine mikrobiell aktive Bodenschicht
+b.6 von Strassen, Wegen und Plätzen stammt, auf denen keine erheblichen Mengen von Stoffen, die Gewässer verunreinigen können, umgeschlagen, verarbeitet und gelagert werden, und wenn es bei der Versickerung im Boden ausreichend gereinigt wird; bei der Beurteilung, ob Stoffmengen erheblich sind,
+muss das Risiko von Unfällen berücksichtigt werden;
+c.7 von Gleisanlagen stammt, bei denen langfristig sichergestellt ist, dass auf
+den Einsatz von Pflanzenschutzmitteln verzichtet wird, oder wenn Pflanzenschutzmittel bei der Versickerung durch eine biologisch aktive Bodenschicht
 ausreichend zurückgehalten und abgebaut werden.
 
-2
-3
+4
+5
+6
+7
 
 2
 
+Fassung gemäss Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
 SR 814.12
-Fassung gemäss Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+Fassung gemäss Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+Fassung gemäss Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
 
 Gewässerschutzverordnung
 
@@ -185,10 +187,11 @@ c.
 die zentralen Abwasserreinigungsanlagen, bei denen die Anforderungen an
 die Einleitung verschärft oder ergänzt werden müssen.
 
-3 Die Behörde berücksichtigt bei der Erstellung des REP den Raumbedarf der Ge-
+3 Die
 
-wässer, den Hochwasserschutz und andere Massnahmen zum Schutz der Gewässer
-als die Abwasserbehandlung.
+Behörde berücksichtigt bei der Erstellung des REP den Raumbedarf der
+Gewässer, den Hochwasserschutz und andere Massnahmen zum Schutz der Gewässer als die Abwasserbehandlung.
+
 4 Der REP ist für die Planung und Festlegung der Gewässerschutzmassnahmen in
 
 den Gemeinden verbindlich.
@@ -224,21 +227,23 @@ Gewässer einzuleiten ist;
 
 e.
 
-die Massnahmen, mit denen nicht verschmutztes Abwasser, das stetig anfällt, von der zentralen Abwasserreinigungsanlage fernzuhalten ist;
+die Massnahmen, mit denen nicht verschmutztes Abwasser, das stetig
+anfällt, von der zentralen Abwasserreinigungsanlage fernzuhalten ist;
 
 f.
 
 wo, mit welchem Behandlungssystem und mit welcher Kapazität zentrale
 Abwasserreinigungsanlagen zu erstellen sind;
 
+g.
+
+die Gebiete, in denen andere Systeme als zentrale Abwasserreinigungsanlagen anzuwenden sind, und wie das Abwasser in diesen Gebieten zu
+beseitigen ist.
 3
 
 814.201
-g.
 
 Schutz des ökologischen Gleichgewichts
-
-die Gebiete, in denen andere Systeme als zentrale Abwasserreinigungsanlagen anzuwenden sind, und wie das Abwasser in diesen Gebieten zu beseitigen ist.
 
 3 Der GEP wird nötigenfalls angepasst:
 
@@ -270,7 +275,8 @@ ist; und
 
 b.
 
-auf Grund von Abklärungen (Art. 47) feststeht, dass die ungenügende Wasserqualität zu einem wesentlichen Teil auf die Einleitung des Abwassers zurückzuführen ist und die entsprechenden Massnahmen bei der Abwasserreinigungsanlage nicht unverhältnismässig sind.
+auf Grund von Abklärungen (Art. 47) feststeht, dass die ungenügende Wasserqualität zu einem wesentlichen Teil auf die Einleitung des Abwassers
+zurückzuführen ist und die entsprechenden Massnahmen bei der Abwasserreinigungsanlage nicht unverhältnismässig sind.
 
 3 Sie kann die Anforderungen verschärfen oder ergänzen, wenn die Wasserqualität
 
@@ -294,30 +300,29 @@ Einleitung in die öffentliche Kanalisation
 
 von anderem Abwasser nach Anhang 3.3 in die öffentliche Kanalisation, wenn die
 Anforderungen des entsprechenden Anhangs eingehalten sind.
-
-4
-
-Gewässerschutzverordnung
-
-814.201
-
 2 Sie verschärft oder ergänzt die Anforderungen, wenn durch die Einleitung des
 
 Abwassers:
 a.
 
+4
+
 der Betrieb der öffentlichen Kanalisation erschwert oder gestört werden
 kann;
 
+Gewässerschutzverordnung
+
 b.
+
+814.201
 
 beim Abwasser der zentralen Abwasserreinigungsanlage die Anforderungen
 an die Einleitung in ein Gewässer nicht oder nur mit unverhältnismässigen
 Massnahmen eingehalten werden können oder der Betrieb der Anlage in anderer Weise erschwert oder gestört werden kann;
 
-c.4 der Klärschlamm der zentralen Abwasserreinigungsanlage, der nach dem
+c.8 der Klärschlamm der zentralen Abwasserreinigungsanlage, der nach dem
 Klärschlamm-Entsorgungsplan (Art. 18) als Dünger verwendet werden soll,
-die Anforderungen nach Anhang 2.6 der Chemikalien-RisikoreduktionsVerordnung vom 18. Mai 20055 (ChemRRV) nicht erfüllt; oder
+die Anforderungen nach Anhang 2.6 der Chemikalien-RisikoreduktionsVerordnung vom 18. Mai 20059 (ChemRRV) nicht erfüllt; oder
 d.
 
 der Betrieb der Anlage, in der Klärschlamm verbrannt wird, erschwert oder
@@ -349,9 +354,10 @@ Versickerung
 anderem verschmutztem Abwasser vergleichbarer Zusammensetzung bewilligen,
 wenn:
 
-4
+8
 
-5
+9
+10
 
 a.
 
@@ -363,28 +369,29 @@ b.
 beim betroffenen Grundwasser die Anforderungen an die Wasserqualität
 nach Anhang 2 nach der Versickerung des Abwassers eingehalten werden;
 
-Fassung gemäss Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-SR 814.81
-
-5
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
-
 c.
 
 die Versickerung in einer dafür bestimmten Anlage erfolgt, die Richtwerte
-der VBBo6 auch langfristig nicht überschritten werden oder beim Fehlen von
-Richtwerten die Bodenfruchtbarkeit auch langfristig gewährleistet ist; und
+der VBBo10 auch langfristig nicht überschritten werden oder beim Fehlen
+von Richtwerten die Bodenfruchtbarkeit auch langfristig gewährleistet ist;
+und
 
 d.
 
 die Anforderungen eingehalten sind, die für den Betrieb von Abwasseranlagen, die Abwasser in ein Gewässer einleiten, gelten (Art. 13–17).
 
+Fassung gemäss Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes, in
+Kraft seit 1. Aug. 2005 (AS 2005 2695).
+SR 814.81
+SR 814.12
+
+5
+
+814.201
 Art. 9
+
+Schutz des ökologischen Gleichgewichts
 
 Abwasser besonderer Herkunft
 
@@ -441,17 +448,7 @@ Trennung des Abwassers bei Gebäuden
 Die Inhaber von Gebäuden müssen bei deren Erstellung oder bei wesentlichen
 Änderungen dafür sorgen, dass das Niederschlagswasser und das stetig anfallende
 nicht verschmutzte Abwasser bis ausserhalb des Gebäudes getrennt vom verschmutzten Abwasser abgeleitet werden.
-6
-
-6
-
-SR 814.12
-
-Gewässerschutzverordnung
-
 Art. 12
-
-814.201
 
 Kanalisationsanschluss
 
@@ -460,9 +457,15 @@ Kanalisationsanschluss
 serhalb von Bauzonen (Art. 11 Abs. 2 Bst. c GSchG) ist:
 a.
 
+6
+
 zweckmässig, wenn er sich einwandfrei und mit normalem baulichem Aufwand herstellen lässt;
 
+Gewässerschutzverordnung
+
 b.
+
+814.201
 
 zumutbar, wenn die Kosten des Anschlusses diejenigen für vergleichbare
 Anschlüsse innerhalb der Bauzone nicht wesentlich überschreiten.
@@ -525,12 +528,7 @@ b.
 
 bestimmte Abwasserproben während einer angemessenen Zeit aufbewahren;
 
-7
-
-814.201
 c.
-
-Schutz des ökologischen Gleichgewichts
 
 die Auswirkungen der Abwassereinleitung oder -versickerung auf die Wasserqualität ermitteln, wenn die Gefahr besteht, dass die Anforderungen an
 die Wasserqualität nach Anhang 2 nicht eingehalten werden.
@@ -545,6 +543,12 @@ Meldung über den Betrieb
 1 Die Inhaber von Betrieben, die Industrieabwasser in die öffentliche Kanalisation
 
 einleiten, und die Inhaber von Abwasserreinigungsanlagen, die Abwasser in die
+7
+
+814.201
+
+Schutz des ökologischen Gleichgewichts
+
 öffentliche Kanalisation oder in ein Gewässer einleiten, müssen der Behörde nach
 deren Anordnungen melden:
 a.
@@ -596,19 +600,26 @@ Massnahmen im Hinblick auf ausserordentliche Ereignisse
 1 Die Inhaber von Abwasserreinigungsanlagen, die Abwasser in ein Gewässer ein-
 
 leiten, und die Inhaber von Betrieben, die Industrieabwasser in eine Abwasserreinigungsanlage ableiten, müssen zur Verminderung des Risikos einer Gewässerverunreinigung durch ausserordentliche Ereignisse die geeigneten und wirtschaftlich tragbaren Massnahmen treffen.
-8
-
-Gewässerschutzverordnung
-
-814.201
-
 2 Ist das Risiko trotz dieser Massnahmen nicht tragbar, so ordnet die Behörde die
 
 erforderlichen zusätzlichen Massnahmen an.
-3 Weitergehende Vorschriften der Störfallverordnung vom 27. Februar 19917 und
+3 Weitergehende Vorschriften der Störfallverordnung vom 27. Februar 199111 und
 
-der Verordnung vom 20. November 19918 über die Sicherstellung der Trinkwasserversorgung in Notlagen bleiben vorbehalten.
+der Verordnung vom 20. November 199112 über die Sicherstellung der Trinkwasserversorgung in Notlagen bleiben vorbehalten.
+
+11
+12
+
+8
+
+SR 814.012
+SR 531.32
+
+Gewässerschutzverordnung
+
 Art. 17
+
+814.201
 
 Meldung ausserordentlicher Ereignisse
 
@@ -643,18 +654,6 @@ Klärschlamm-Entsorgungsplan
 fachlich gebotenen Zeitabständen den neuen Erfordernissen an.
 2 Der Entsorgungsplan legt mindestens fest:
 
-7
-8
-
-SR 814.012
-SR 531.32
-
-9
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
-
 a.
 
 wie der Klärschlamm der zentralen Abwasserreinigungsanlagen entsorgt
@@ -666,7 +665,12 @@ welche Massnahmen, einschliesslich der Erstellung und Änderung von Anlagen, die
 
 3 Er ist öffentlich zugänglich.
 
+9
+
+814.201
 Art. 19
+
+Schutz des ökologischen Gleichgewichts
 
 Lagereinrichtungen
 
@@ -677,8 +681,8 @@ sichergestellt ist.
 2 Wenn der Klärschlamm einer zentralen Abwasserreinigungsanlage nicht jederzeit
 
 umweltverträglich beseitigt werden kann, muss eine Lagerkapazität von mindestens
-zwei Monaten vorhanden sein.9
-3 …10
+zwei Monaten vorhanden sein.13
+3 …14
 
 Art. 20
 
@@ -688,13 +692,13 @@ Untersuchung und Meldepflichten
 
 die Qualität des Klärschlammes in den fachlich gebotenen Zeitabständen untersucht
 wird.
-2 …11
+2 …15
 3 Erfüllt
 
 Klärschlamm, der nach dem Klärschlamm-Entsorgungsplan als Dünger
 verwendet werden soll, die Anforderungen zur Abgabe nach Anhang 2.6
-ChemRRV12 nicht, so informiert die Behörde so rasch wie möglich das BLW über
-die bei den Verursachern getroffenen und vorgesehenen Massnahmen.13
+ChemRRV16 nicht, so informiert die Behörde so rasch wie möglich das BLW über
+die bei den Verursachern getroffenen und vorgesehenen Massnahmen.17
 
 Art. 21
 
@@ -705,12 +709,22 @@ Abgabe
 von Klärschlamm, die abgegebene Menge, die angegebene Entsorgung und den
 Zeitpunkt der Abgabe Buch führen, diese Angaben während mindestens zehn Jahren
 aufbewahren und der Behörde auf Verlangen zur Verfügung stellen.
+2 Geben sie Klärschlamm als Dünger ab, so gilt Anhang 2.6 ChemRRV18.19
+3 …20
+4 Sie dürfen den Klärschlamm nur mit Zustimmung der kantonalen Behörde auf
 
-9
-10
-11
-12
+andere Weise entsorgen, als dies der kantonale Klärschlamm-Entsorgungsplan vor-
+
 13
+14
+15
+16
+17
+
+18
+19
+
+20
 
 10
 
@@ -723,16 +737,18 @@ SR 814.81
 Fassung gemäss Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
 in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+SR 814.81
+Fassung gemäss Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+Aufgehoben durch Anhang 3 Ziff. II 4 der V vom 22. Juni 2005 über den Verkehr mit
+Abfällen, mit Wirkung seit 1. Jan. 2006 (AS 2005 4199).
 
 Gewässerschutzverordnung
 
 814.201
 
-2 Geben sie Klärschlamm als Dünger ab, so gilt Anhang 2.6 ChemRRV14.15
-3 …16
-4 Sie dürfen den Klärschlamm nur mit Zustimmung der kantonalen Behörde auf
-
-andere Weise entsorgen, als dies der kantonale Klärschlamm-Entsorgungsplan vorsieht. Soll der Klärschlamm in einem anderen Kanton entsorgt werden, hört die
+sieht. Soll der Klärschlamm in einem anderen Kanton entsorgt werden, hört die
 kantonale Behörde vorgängig die Behörde des Empfängerkantons an.
 
 4. Kapitel: Anforderungen an Betriebe mit Nutztierhaltung
@@ -774,25 +790,6 @@ Ausnahmen von den Anforderungen an die Nutzfläche
 
 lichen Interesse erfüllen, müssen nicht über eine eigene oder gepachtete Nutzfläche
 verfügen, auf der mindestens die Hälfte des im Betrieb anfallenden Hofdüngers
-
-14
-15
-
-16
-
-SR 814.81
-Fassung gemäss Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-Aufgehoben durch Anhang 3 Ziff. II 4 der V vom 22. Juni 2005 über den Verkehr mit
-Abfällen, mit Wirkung seit 1. Jan. 2006 (AS 2005 4199).
-
-11
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
-
 verwertet werden kann, wenn ihre vertraglich gesicherte Nutzfläche zur Verwertung
 des Hofdüngers ausreicht.
 2 Sie müssen über keine Nutzfläche verfügen, wenn sie ihren Hofdünger auf Grund
@@ -807,7 +804,13 @@ a.
 Betriebe, die Versuchs-, Forschungs- oder Entwicklungszwecken dienen
 (Forschungsanstalten, Betriebe von Hochschulinstituten, Leistungsprüfungsanstalten, Besamungsstationen usw.);
 
-b.17 Betriebe mit Schweinehaltung, die mindestens 25 Prozent des Energiebedarfs
+11
+
+814.201
+
+Schutz des ökologischen Gleichgewichts
+
+b.21 Betriebe mit Schweinehaltung, die mindestens 25 Prozent des Energiebedarfs
 der Schweine mit Nebenprodukten aus der Milchverarbeitung decken;
 c.
 
@@ -846,18 +849,11 @@ Kontrolle der Lagereinrichtungen für Hofdünger
 1 Die kantonale Behörde sorgt dafür, dass die Lagereinrichtungen für Hofdünger
 
 regelmässig kontrolliert werden; die Zeitabstände richten sich nach der Gewässergefährdung.
-17
+2 Kontrolliert wird, ob:
+
+21
 
 12
-
-Fassung gemäss Ziff. II der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5881).
-
-Gewässerschutzverordnung
-
-814.201
-
-2 Kontrolliert wird, ob:
 
 a.
 
@@ -874,6 +870,13 @@ die Einrichtungen funktionstüchtig sind;
 d.
 
 die Einrichtungen ordnungsgemäss betrieben werden.
+
+Fassung gemäss Ziff. II der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5881).
+
+Gewässerschutzverordnung
+
+814.201
 
 5. Kapitel: Planerischer Schutz der Gewässer
 Art. 29
@@ -902,7 +905,7 @@ geplanten, im öffentlichen Interesse liegenden Grundwasserfassungen, wenn
 das Wasser durch Stoffe verunreinigt ist, die nicht genügend abgebaut oder
 zurückgehalten werden, oder wenn die konkrete Gefahr einer Verunreinigung durch solche Stoffe besteht;
 
-d.18 den Zuströmbereich Zo zum Schutz der Wasserqualität oberirdischer Gewässer, wenn das Wasser durch abgeschwemmte Pflanzenschutzmittel oder
+d.22 den Zuströmbereich Zo zum Schutz der Wasserqualität oberirdischer Gewässer, wenn das Wasser durch abgeschwemmte Pflanzenschutzmittel oder
 Nährstoffe verunreinigt ist.
 2 Sie scheiden zum Schutz der im öffentlichen Interesse liegenden Grundwasserfas-
 
@@ -912,19 +915,6 @@ Grundwasserschutzzonen (Art. 20 GSchG) aus. Sie können Grundwasserschutzzonen a
 
 die in Anhang 4 Ziffer 13 umschriebenen Grundwasserschutzareale (Art. 21 GSchG)
 aus.
-
-18
-
-Fassung gemäss Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-
-13
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
-
 4 Sie stützen sich bei der Bezeichnung von Gewässerschutzbereichen sowie bei der
 
 Ausscheidung von Grundwasserschutzzonen und -arealen auf die vorhandenen
@@ -936,6 +926,9 @@ Gewässerschutzkarten
 1 Die Kantone erstellen Gewässerschutzkarten und passen diese nach Bedarf an. Die
 
 Gewässerschutzkarten enthalten mindestens:
+
+22
+
 a.
 
 die Gewässerschutzbereiche;
@@ -943,6 +936,16 @@ die Gewässerschutzbereiche;
 b.
 
 die Grundwasserschutzzonen;
+
+Fassung gemäss Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+
+13
+
+814.201
+
+Schutz des ökologischen Gleichgewichts
 
 c.
 
@@ -955,7 +958,7 @@ Wasserversorgung von Bedeutung sind.
 
 2 Die Gewässerschutzkarten sind öffentlich zugänglich. Die Kantone stellen dem
 
-Bundesamt für Umwelt (BAFU)19 und den betroffenen Nachbarkantonen je ein
+Bundesamt für Umwelt (BAFU)23 und den betroffenen Nachbarkantonen je ein
 Exemplar der Gewässerschutzkarten (einschliesslich der Änderungen) zu.
 Art. 31
 
@@ -978,10 +981,6 @@ erstellen.
 
 2 Die Behörde sorgt dafür, dass:
 
-19
-
-14
-
 a.
 
 bei bestehenden Anlagen in den Gebieten nach Absatz 1, bei denen die konkrete Gefahr einer Gewässerverunreinigung besteht, die nach den Umständen gebotenen Massnahmen zum Schutz der Gewässer, insbesondere diejenigen nach Anhang 4 Ziffer 2, getroffen werden;
@@ -993,22 +992,23 @@ Grundwasserfassung oder -anreicherungsanlage gefährden, innert angemessener Fri
 Massnahmen zum Schutz des Trinkwassers, insbesondere Entkeimung oder
 Filtration, getroffen werden.
 
-Ausdruck gemäss Ziff. I 13 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823). Die Anpassung wurde im ganzen Text vorgenommen.
-
-Gewässerschutzverordnung
-
 Art. 32
-
-814.201
 
 Bewilligungen für Anlagen und Tätigkeiten in den besonders
 gefährdeten Bereichen
 
-1 …20
+1 …24
 2 In den besonders gefährdeten Bereichen (Art. 29) ist eine Bewilligung nach Arti-
 
-kel 19 Absatz 2 GSchG insbesondere erforderlich für:21
+kel 19 Absatz 2 GSchG insbesondere erforderlich für:25
+
+23
+
+24
+25
+
+14
+
 a.
 
 Untertagebauten;
@@ -1016,6 +1016,17 @@ Untertagebauten;
 b.
 
 Anlagen, die Deckschichten oder Grundwasserstauer verletzen;
+
+Ausdruck gemäss Ziff. I 13 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823). Die Anpassung wurde im ganzen Text vorgenommen.
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4291).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4291).
+
+Gewässerschutzverordnung
+
+814.201
 
 c.
 
@@ -1033,12 +1044,12 @@ f.
 
 Bohrungen;
 
-g.22 Lageranlagen für flüssige Hofdünger;
-h.23 Lageranlagen für wassergefährdende Flüssigkeiten, die in kleinen Mengen
+g.26 Lageranlagen für flüssige Hofdünger;
+h.27 Lageranlagen für wassergefährdende Flüssigkeiten, die in kleinen Mengen
 Wasser verunreinigen können, mit einem Nutzvolumen von mehr als 2000 l
 je Lagerbehälter;
-i.24 Lageranlagen für wassergefährdende Flüssigkeiten in Grundwasserschutzzonen und -arealen mit einem Nutzvolumen von mehr als 450 l;
-j.25 Umschlagplätze für wassergefährdende Flüssigkeiten.
+i.28 Lageranlagen für wassergefährdende Flüssigkeiten in Grundwasserschutzzonen und -arealen mit einem Nutzvolumen von mehr als 450 l;
+j.29 Umschlagplätze für wassergefährdende Flüssigkeiten.
 3 Ist eine Bewilligung erforderlich, müssen die Gesuchsteller nachweisen, dass die
 
 Anforderungen zum Schutze der Gewässer erfüllt sind, und die dafür notwendigen
@@ -1047,33 +1058,7 @@ Unterlagen (gegebenenfalls hydrogeologische Abklärungen) beibringen.
 
 ausreichender Schutz der Gewässer gewährleistet werden kann; sie legt dabei auch
 die Anforderungen an die Stilllegung der Anlagen fest.
-
-20
-21
-22
-23
-24
-25
-
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 4291).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4291).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4291).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4291).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4291).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4291).
-
-15
-
-814.201
-Art. 32a26
-
-Schutz des ökologischen Gleichgewichts
+Art. 32a30
 
 Kontrolle von Lageranlagen für wassergefährdende Flüssigkeiten
 
@@ -1098,6 +1083,29 @@ gefährdende Flüssigkeiten ist von den Inhabern bei doppelwandigen Behältern u
 Rohrleitungen alle zwei Jahre, bei einwandigen Behältern und Rohrleitungen einmal
 jährlich kontrollieren zu lassen.
 
+26
+27
+28
+29
+30
+
+Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4291).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4291).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4291).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4291).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4291).
+
+15
+
+814.201
+
+Schutz des ökologischen Gleichgewichts
+
 6. Kapitel: Sicherung angemessener Restwassermengen
 Art. 33
 
@@ -1110,7 +1118,22 @@ erfüllt sein.
 2 Wenn das Gewässer am Ort der Wasserentnahme keine ständige Wasserführung
 
 aufweist, sorgt die Behörde dafür, dass die nach den Bundesgesetzen vom 1. Juli
-196627 über den Natur- und Heimatschutz und vom 21. Juli 199128 über die Fischerei erforderlichen Massnahmen getroffen werden.
+196631 über den Natur- und Heimatschutz und vom 21. Juli 199132 über die Fischerei erforderlichen Massnahmen getroffen werden.
+Art. 33a33
+
+Ökologisches Potenzial
+
+Bei der Festlegung des ökologischen Potenzials eines Gewässers sind zu berücksichtigen:
+a.
+
+die ökologische Bedeutung des Gewässers im heutigen Zustand;
+
+b.
+
+die mögliche ökologische Bedeutung des Gewässers im Zustand, in dem die
+vom Menschen verursachten Beeinträchtigungen so weit beseitigt sind, als
+dies mit verhältnismässigen Kosten machbar ist.
+
 Art. 34
 
 Schutz- und Nutzungsplanung
@@ -1119,12 +1142,6 @@ Schutz- und Nutzungsplanung
 
 nung (Art. 32 Bst. c GSchG) beim BAFU ein.
 2 Das Gesuch enthält:
-
-26
-27
-28
-
-16
 
 a.
 
@@ -1135,16 +1152,7 @@ b.
 die Begründung, weshalb die vorgesehenen Massnahmen einen genügenden
 Ausgleich für die tieferen Mindestrestwassermengen darstellen;
 
-Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4291).
-SR 451
-SR 923.0
-
-Gewässerschutzverordnung
-
 c.
-
-814.201
 
 die Angaben, wie die vorgesehenen Massnahmen während der Dauer der
 Konzession für alle verbindlich festgelegt werden sollen.
@@ -1153,7 +1161,22 @@ Konzession für alle verbindlich festgelegt werden sollen.
 
 geeignet, wenn sie dem Schutz der Gewässer oder der von ihnen abhängigen Lebensräume dienen. Massnahmen, die nach den Vorschriften des Bundes über den
 Schutz der Umwelt ohnehin erforderlich sind, werden nicht berücksichtigt.
+
+31
+32
+33
+
+16
+
+SR 451
+SR 923.0
+Eingefügt durch Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+
+Gewässerschutzverordnung
+
 Art. 35
+
+814.201
 
 Restwasserbericht
 
@@ -1213,12 +1236,6 @@ i.
 Angaben darüber, ob das Wasser aus einem Fliessgewässer entnommen
 wird, das sich in Landschaften oder Lebensräumen befindet, die in nationalen oder kantonalen Inventaren aufgeführt sind.
 
-17
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
-
 2 Für Entnahmen mit festen Einrichtungen, die nach Artikel 30 Buchstabe a GSchG
 
 bewilligt werden können und die nicht der Wasserkraftnutzung dienen, nennt das
@@ -1227,7 +1244,13 @@ Buchstaben a, b, d, h und i.
 3 Für Entnahmen mit festen Einrichtungen, die nach Artikel 30 Buchstabe b oder c
 
 GSchG bewilligt werden können und die nicht der Wasserkraftnutzung dienen, enthält das Inventar die Angaben nach Absatz 1 Buchstaben a und b.
+
+17
+
+814.201
 Art. 37
+
+Schutz des ökologischen Gleichgewichts
 
 Liste der im Inventar nicht aufgeführten Wasserentnahmen
 
@@ -1263,9 +1286,6 @@ die dem Gewässer in jedem Monat entnommene Wassermenge in m3/s, gemittelt über
 3 Für Wasserentnahmen, bei denen eine Sanierung notwendig ist, enthält der Bericht
 
 ausserdem Angaben über:
-
-18
-
 a.
 
 die Sanierungsmassnahmen, die ohne entschädigungsbegründenden Eingriff
@@ -1286,11 +1306,7 @@ d.
 
 die voraussichtlichen Termine für die Durchführung der Sanierung.
 
-Gewässerschutzverordnung
-
 Art. 39
-
-814.201
 
 Auskunftspflicht
 
@@ -1300,7 +1316,14 @@ Erstellung des Inventars und des Sanierungsberichts notwendig sind.
 2 Die Behörde kann vom Nutzungsberechtigten die Durchführung von Abflussmes-
 
 sungen verlangen.
+
+18
+
+Gewässerschutzverordnung
+
 Art. 40
+
+814.201
 
 Einreichen, Nachführen und Zugänglichkeit der Inventare,
 Listen und Sanierungsberichte
@@ -1319,10 +1342,337 @@ Konzession vor Inkrafttreten des Gewässerschutzgesetzes erteilt worden ist (Art
 GSchG).
 
 7. Kapitel:
-Verhinderung anderer nachteiliger Einwirkungen auf die Gewässer
+Verhinderung und Behebung anderer nachteiliger Einwirkungen
+auf Gewässer34
+1. Abschnitt:35 Gewässerraum und Revitalisierung der Gewässer
+Art. 41a
+
+Gewässerraum für Fliessgewässer
+
+1 Die Breite des Gewässerraums muss in Biotopen von nationaler Bedeutung, in
+
+kantonalen Naturschutzgebieten, in Moorlandschaften von besonderer Schönheit und
+nationaler Bedeutung, in Wasser- und Zugvogelreservaten von internationaler oder
+nationaler Bedeutung sowie, bei gewässerbezogenen Schutzzielen, in Landschaften
+von nationaler Bedeutung und kantonalen Landschaftsschutzgebieten mindestens
+betragen:
+a.
+
+für Fliessgewässer mit einer Gerinnesohle von weniger als 1 m natürlicher
+Breite: 11 m;
+
+b.
+
+für Fliessgewässer mit einer Gerinnesohle von 1–5 m natürlicher Breite: die
+6-fache Breite der Gerinnesohle plus 5 m;
+
+c.
+
+für Fliessgewässer mit einer Gerinnesohle von mehr als 5 m natürlicher
+Breite: die Breite der Gerinnesohle plus 30 m.
+
+2 In den übrigen Gebieten muss die Breite des Gewässerraums mindestens betragen:
+
+a.
+
+für Fliessgewässer mit einer Gerinnesohle von weniger als 2 m natürlicher
+Breite: 11 m;
+
+b.
+
+für Fliessgewässer mit einer Gerinnesohle von 2–15 m natürlicher Breite: die
+2,5-fache Breite der Gerinnesohle plus 7 m.
+
+3 Die nach den Absätzen 1 und 2 berechnete Breite des Gewässerraums muss erhöht
+
+werden, soweit dies erforderlich ist zur Gewährleistung:
+34
+35
+
+Fassung gemäss Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+Eingefügt durch Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+Siehe auch die UeB dieser Änd. am Schluss des Textes.
+
+19
+
+814.201
+
+Schutz des ökologischen Gleichgewichts
+
+a.
+
+des Schutzes vor Hochwasser;
+
+b.
+
+des für eine Revitalisierung erforderlichen Raumes;
+
+c.
+
+der Schutzziele von Objekten nach Absatz 1 sowie anderer überwiegender
+Interessen des Natur- und Landschaftsschutzes;
+
+d.
+
+einer Gewässernutzung.
+
+4 Die Breite des Gewässerraums kann in dicht überbauten Gebieten den baulichen
+
+Gegebenheiten angepasst werden, soweit der Schutz vor Hochwasser gewährleistet
+ist.
+5 Soweit keine überwiegenden Interessen entgegenstehen, kann auf die Festlegung
+
+des Gewässerraums verzichtet werden, wenn das Gewässer:
+a.
+
+sich im Wald oder in Gebieten, die im landwirtschaftlichen Produktionskataster gemäss der Landwirtschaftsgesetzgebung nicht dem Berg- oder Talgebiet zugeordnet sind, befindet;
+
+b.
+
+eingedolt ist; oder
+
+c.
+
+künstlich angelegt ist.
+
+Art. 41b
+
+Gewässerraum für stehende Gewässer
+
+1 Die Breite des Gewässerraums muss, gemessen ab der Uferlinie, mindestens 15 m
+
+betragen.
+2 Die Breite des Gewässerraums nach Absatz 1 muss erhöht werden, soweit dies
+
+erforderlich ist zur Gewährleistung:
+a.
+
+des Schutzes vor Hochwasser;
+
+b.
+
+des für eine Revitalisierung erforderlichen Raumes;
+
+c.
+
+überwiegender Interessen des Natur- und Landschaftsschutzes;
+
+d.
+
+der Gewässernutzung.
+
+3 Die Breite des Gewässerraums kann in dicht überbauten Gebieten den baulichen
+
+Gegebenheiten angepasst werden, soweit der Schutz vor Hochwasser gewährleistet
+ist.
+4 Soweit keine überwiegenden Interessen entgegenstehen, kann auf die Festlegung
+
+des Gewässerraums verzichtet werden, wenn das Gewässer:
+a.
+
+sich im Wald oder in Gebieten, die im landwirtschaftlichen Produktionskataster gemäss der Landwirtschaftsgesetzgebung nicht dem Berg- oder Talgebiet zugeordnet sind, befindet;
+
+b.
+
+eine Wasserfläche von weniger als 0,5 ha hat; oder
+
+c.
+
+künstlich angelegt ist.
+
+Art. 41c
+
+Extensive Gestaltung und Bewirtschaftung des Gewässerraums
+
+1 Im Gewässerraum dürfen nur standortgebundene, im öffentlichen Interesse lie-
+
+gende Anlagen wie Fuss- und Wanderwege, Flusskraftwerke oder Brücken erstellt
+20
+
+Gewässerschutzverordnung
+
+814.201
+
+werden. In dicht überbauten Gebieten kann die Behörde für zonenkonforme Anlagen
+Ausnahmen bewilligen, soweit keine überwiegenden Interessen entgegenstehen.
+2 Rechtmässig erstellte und bestimmungsgemäss nutzbare Anlagen im Gewässer-
+
+raum sind in ihrem Bestand grundsätzlich geschützt.
+3 Im
+
+Gewässerraum dürfen keine Dünger und Pflanzenschutzmittel ausgebracht
+werden. Einzelstockbehandlungen von Problempflanzen sind ausserhalb eines 3 m
+breiten Streifens entlang des Gewässers zulässig, sofern diese nicht mit einem
+angemessenen Aufwand mechanisch bekämpft werden können.
+
+4 Der Gewässerraum darf landwirtschaftlich genutzt werden, sofern er gemäss den
+
+Anforderungen der Direktzahlungsverordnung vom 7. Dezember 199836 als Streuefläche, Hecke, Feld- und Ufergehölz, extensiv genutzte Wiese, extensiv genutzte
+Weide oder Waldweide bewirtschaftet wird. Diese Anforderungen gelten auch für
+die entsprechende Bewirtschaftung von Flächen ausserhalb der landwirtschaftlichen
+Nutzfläche.
+5 Massnahmen gegen die natürliche Erosion der Ufer des Gewässers sind nur zuläs-
+
+sig, soweit dies für den Schutz vor Hochwasser oder zur Verhinderung eines unverhältnismässigen Verlustes an landwirtschaftlicher Nutzfläche erforderlich ist.
+6 Es gelten nicht:
+
+a.
+
+die Absätze 1–5 für den Teil des Gewässerraums, der ausschliesslich der
+Gewährleistung einer Gewässernutzung dient;
+
+b.
+
+die Absätze 3 und 4 für den Gewässerraum von eingedolten Gewässern.
+
+Art. 41d
+
+Planung von Revitalisierungen
+
+1 Die Kantone erarbeiten die Grundlagen, die für die Planung der Revitalisierungen
+
+der Gewässer notwendig sind. Die Grundlagen enthalten insbesondere Angaben
+über:
+a.
+
+den ökomorphologischen Zustand der Gewässer;
+
+b.
+
+die Anlagen im Gewässerraum;
+
+c.
+
+das ökologische Potenzial und die landschaftliche Bedeutung der Gewässer.
+
+2 Sie legen in einer Planung für einen Zeitraum von 20 Jahren die zu revitalisieren-
+
+den Gewässerabschnitte, die Art der Revitalisierungsmassnahmen und die Fristen
+fest, innert welcher die Massnahmen umgesetzt werden, und stimmen die Planung
+soweit erforderlich mit den Nachbarkantonen ab. Revitalisierungen sind vorrangig
+vorzusehen, wenn deren Nutzen:
+
+36
+
+a.
+
+für die Natur und die Landschaft gross ist;
+
+b.
+
+im Verhältnis zum voraussichtlichen Aufwand gross ist;
+
+c.
+
+durch das Zusammenwirken mit anderen Massnahmen zum Schutz der
+natürlichen Lebensräume oder zum Schutz vor Hochwasser vergrössert wird.
+
+SR 910.13
+
+21
+
+814.201
+
+Schutz des ökologischen Gleichgewichts
+
+3 Sie
+
+verabschieden die Planung nach Absatz 2 für Fliessgewässer bis zum
+31. Dezember 2014 und für stehende Gewässer bis zum 31. Dezember 2018. Sie
+unterbreiten die Planungen dem BAFU jeweils ein Jahr vor deren Verabschiedung
+zur Stellungnahme.
+
+4 Sie erneuern die Planung nach Absatz 2 alle 12 Jahre für einen Zeitraum von
+
+20 Jahren und unterbreiten diese dem BAFU jeweils ein Jahr vor deren Verabschiedung zur Stellungnahme.
+
+2. Abschnitt:37 Schwall und Sunk
+Art. 41e
+
+Wesentliche Beeinträchtigung durch Schwall und Sunk
+
+Eine wesentliche Beeinträchtigung der einheimischen Tiere und Pflanzen sowie von
+deren Lebensräumen durch Schwall und Sunk liegt vor, wenn:
+a.
+
+die Abflussmenge bei Schwall mindestens 1,5-mal grösser ist als bei Sunk;
+und
+
+b.
+
+die standortgerechte Menge, Zusammensetzung und Vielfalt der pflanzlichen
+und tierischen Lebensgemeinschaften nachteilig verändert werden, insbesondere weil regelmässig und auf unnatürliche Weise Fische stranden, Fischlaichplätze zerstört werden, Wassertiere abgeschwemmt werden, Trübungen
+entstehen oder die Wassertemperatur in unzulässiger Weise verändert wird.
+
+Art. 41f
+
+Planung der Massnahmen zur Sanierung bei Schwall und Sunk
+
+1 Die Kantone reichen dem BAFU eine Planung der Massnahmen zur Sanierung von
+
+Wasserkraftwerken, die Schwall und Sunk verursachen, nach den in Anhang 4a
+Ziffer 2 beschriebenen Schritten ein.
+2 Die
+
+Inhaber von Wasserkraftwerken müssen der für die Planung zuständigen
+Behörde Zutritt gewähren und die erforderlichen Auskünfte erteilen, insbesondere
+über:
+
+37
+
+22
+
+a.
+
+die Koordinaten und die Bezeichnung der einzelnen Anlagenteile;
+
+b.
+
+die Abflussmengen des betroffenen Gewässers mit Messwerten im Abstand
+von höchstens 15 Minuten (Ganglinie) über den Zeitraum der letzten fünf
+Jahre; liegen solche Messwerte nicht vor, kann die Ganglinie aus Angaben
+zur Produktion des Wasserkraftwerks und dem Abfluss im Gewässer
+berechnet werden;
+
+c.
+
+die durchgeführten und die geplanten Massnahmen zur Verminderung der
+Auswirkungen von Schwall und Sunk;
+
+d.
+
+die vorhandenen Untersuchungsergebnisse zu den Auswirkungen von
+Schwall und Sunk;
+
+e.
+
+die vorgesehenen baulichen und betrieblichen Veränderungen der Anlage.
+Eingefügt durch Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+
+Gewässerschutzverordnung
+
+Art. 41g
+
+814.201
+
+Massnahmen zur Sanierung bei Schwall und Sunk
+
+1 Die kantonale Behörde ordnet gestützt auf die Planung der Massnahmen die Sanie-
+
+rungen bei Schwall und Sunk an und verpflichtet die Inhaber von Wasserkraftwerken, zur Umsetzung der Planung verschiedene Varianten von Sanierungsmassnahmen zu prüfen.
+2 Bevor sie über das Sanierungsprojekt entscheidet, hört sie das BAFU an. Das
+
+BAFU prüft im Hinblick auf das Gesuch nach Artikel 17d Absatz 1 der Energieverordnung vom 7. Dezember 199838 (EnV), ob die Anforderungen nach Anhang 1.7
+Ziffer 2 EnV erfüllt sind.
+3 Die
+
+Inhaber von Wasserkraftwerken prüfen nach Anordnung der Behörde die
+Wirksamkeit der getroffenen Massnahmen.
+
+3. Abschnitt: Spülung und Entleerung von Stauräumen39
 Art. 42
 
-Spülung und Entleerung von Stauräumen
+…40
 
 1 Bevor eine Behörde eine Spülung oder Entleerung eines Stauraumes bewilligt,
 
@@ -1347,12 +1697,85 @@ oder Entleerung im Fliessgewässer abgelagertes Feinmaterial entfernt wird.
 
 ordentlicher Ereignisse (Art. 40 Abs. 3 GSchG).
 
-19
+4. Abschnitt: Geschiebehaushalt41
+Art. 42a42
+
+Wesentliche Beeinträchtigung durch veränderten Geschiebehaushalt
+
+Eine wesentliche Beeinträchtigung der einheimischen Tiere und Pflanzen sowie von
+deren Lebensräumen durch einen veränderten Geschiebehaushalt liegt vor, wenn
+38
+39
+40
+41
+42
+
+SR 730.01
+Eingefügt durch Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+Aufgehoben durch Ziff. I der V vom 4. Mai 2011, mit Wirkung seit 1. Juni 2011 (AS
+2011 1955).
+Eingefügt durch Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+Eingefügt durch Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+
+23
 
 814.201
-Art. 43
 
 Schutz des ökologischen Gleichgewichts
+
+Anlagen wie Wasserkraftwerke, Kiesentnahmen, Geschiebesammler oder Gewässerverbauungen die morphologischen Strukturen oder die morphologische Dynamik
+des Gewässers nachteilig verändern.
+Art. 42b43
+
+Planung der Massnahmen zur Sanierung des Geschiebehaushalts
+
+1 Die Kantone reichen dem BAFU eine Planung der Massnahmen zur Sanierung des
+
+Geschiebehaushalts nach den in Anhang 4a Ziffer 3 beschriebenen Schritten ein.
+2 Die Inhaber von Anlagen müssen der für die Planung zuständigen Behörde Zutritt
+
+gewähren und die erforderlichen Auskünfte erteilen, insbesondere über:
+a.
+
+die Koordinaten und die Bezeichnung der Anlagen und bei Wasserkraftwerken der einzelnen Anlagenteile;
+
+b.
+
+den Umgang mit Geschiebe;
+
+c.
+
+die durchgeführten und die geplanten Massnahmen zur Verbesserung des
+Geschiebehaushalts;
+
+d.
+
+die vorhandenen Untersuchungsergebnisse zum Geschiebehaushalt;
+
+e.
+
+die vorgesehenen baulichen und betrieblichen Veränderungen der Anlage.
+
+Art. 42c44
+
+Massnahmen zur Sanierung des Geschiebehaushalts
+
+1 Die Kantone erstellen für Anlagen, für die gemäss der Planung Massnahmen zur
+
+Sanierung des Geschiebehaushalts zu treffen sind, eine Studie über die Art und den
+Umfang der notwendigen Massnahmen.
+2 Die kantonale Behörde ordnet gestützt auf die Studie nach Absatz 1 die Sanierun-
+
+gen an. Bei Wasserkraftwerken muss das Geschiebe soweit möglich durch die Anlage durchgeleitet werden.
+3 Bevor sie bei Wasserkraftwerken über das Sanierungsprojekt entscheidet, hört sie
+
+das BAFU an. Das BAFU prüft im Hinblick auf das Gesuch nach Artikel 17d
+Absatz 1 EnV45, ob die Anforderungen nach Anhang 1.7 Ziffer 2 EnV erfüllt sind.
+4 Die
+
+Inhaber von Wasserkraftwerken prüfen nach Anordnung der kantonalen
+Behörde die Wirksamkeit der getroffenen Massnahmen.
+Art. 43
 
 Ausbeutung von Kies, Sand und anderem Material
 in Fliessgewässern
@@ -1363,7 +1786,20 @@ haushalt eines Fliessgewässers nicht nachteilig beeinflusst wird (Art. 44 Abs. 
 Bst. c GSchG), muss die Behörde insbesondere sicherstellen, dass:
 a.
 
+43
+44
+45
+
+24
+
 dem Fliessgewässer langfristig nicht mehr Geschiebe entnommen als natürlicherweise zugeführt wird;
+Eingefügt durch Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+Eingefügt durch Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+SR 730.01
+
+Gewässerschutzverordnung
+
+814.201
 
 b.
 
@@ -1382,9 +1818,11 @@ die Ausbeutung nicht zu einer erheblichen Veränderung der Korngrössenverteilun
 2 Ausbeutungen nach Absatz 1 dürfen nicht zu Trübungen führen, die Fischgewässer
 
 beeinträchtigen können.
+
+5. Abschnitt: Drainagewasser aus Untertagebauten46
 Art. 44
 
-Drainagewasser aus Untertagebauten
+…47
 
 1 Drainagewasser aus Untertagebauten muss so gefasst und abgeleitet werden, dass
 
@@ -1408,8 +1846,6 @@ Die Einleitung darf nicht dazu führen, dass die Wassertemperatur 25 °C
 
 3 Die Behörde legt entsprechend den örtlichen Verhältnissen fest:
 
-20
-
 a.
 
 Anforderungen an die Einleitung in Seen und an die Versickerung;
@@ -1418,18 +1854,31 @@ b.
 
 nötigenfalls weitere Anforderungen an die Einleitung in Fliessgewässer.
 
-Gewässerschutzverordnung
-
-814.201
-
 8. Kapitel: Vollzug
-Art. 4529
+Art. 4548
 
 Vollzug durch Kantone und Bund
 
 1 Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem
 
 Bund überträgt.
+
+46
+47
+48
+
+Eingefügt durch Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+Aufgehoben durch Ziff. I der V vom 4. Mai 2011, mit Wirkung seit 1. Juni 2011 (AS
+2011 1955).
+Fassung gemäss Ziff. II 12 der V vom 2. Febr. 2000 zum BG über die Koordination und
+Vereinfachung von Entscheidverfahren (AS 2000 703).
+
+25
+
+814.201
+
+Schutz des ökologischen Gleichgewichts
+
 2 Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinba-
 
 rungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des BAFU und der
@@ -1444,12 +1893,16 @@ die Bundesbehörden Verwaltungsverordnungen wie Richtlinien oder
 Weisungen, die den Gewässerschutz betreffen, so hören sie das BAFU an.
 Art. 46
 
-Koordination mit der Raumplanung und anderen Anforderungen
+Koordination49
 
-1 Die Kantone berücksichtigen bei der Erstellung der Richt- und Nutzungsplanung
+1 Die Kantone stimmen die Massnahmen nach dieser Verordnung soweit erforder-
 
-den REP und den GEP sowie die Gewässerschutzbereiche, Grundwasserschutzzonen
-und -areale.
+lich aufeinander und mit Massnahmen aus anderen Bereichen ab. Sie sorgen ausserdem für eine Koordination der Massnahmen mit den Nachbarkantonen.50
+1bis Sie
+
+berücksichtigen bei der Erstellung der Richt- und Nutzungsplanung die
+Planungen nach dieser Verordnung.51
+
 2 Bei der Erstellung der Versorgungsplanung für Trinkwasser erfassen sie die ge-
 
 nutzten und die zur Nutzung vorgesehenen Grundwasservorkommen und sorgen
@@ -1457,8 +1910,8 @@ dafür, dass Wasserentnahmen so aufeinander abgestimmt werden, dass keine überm
 genutzt werden.
 3 Bei der Erteilung von Bewilligungen für Einleitungen und Versickerungen nach
 
-den Artikeln 6–8 berücksichtigt die Behörde auch die Anforderungen des Umweltschutzgesetzes vom 7. Oktober 198330 an den Schutz der Bevölkerung vor Geruchsimmissionen sowie die Anforderungen des Arbeitsgesetzes vom 13. März 196431
-und des Unfallversicherungsgesetzes vom 20. März 198132 an den Schutz der Gesundheit des Personals von Abwasseranlagen.
+den Artikeln 6–8 berücksichtigt die Behörde auch die Anforderungen des Umweltschutzgesetzes vom 7. Oktober 198352 an den Schutz der Bevölkerung vor Geruchsimmissionen sowie die Anforderungen des Arbeitsgesetzes vom 13. März 196453
+und des Unfallversicherungsgesetzes vom 20. März 198154 an den Schutz der Gesundheit des Personals von Abwasseranlagen.
 Art. 47
 
 Vorgehen bei verunreinigten Gewässern
@@ -1468,22 +1921,14 @@ Vorgehen bei verunreinigten Gewässern
 nach Anhang 2 nicht erfüllt oder dass die besondere Nutzung des Gewässers nicht
 gewährleistet ist, so:
 
-29
-30
-31
-32
+49
+50
+51
+52
+53
+54
 
-Fassung gemäss Ziff. II 12 der V vom 2. Febr. 2000 zum BG über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 2000 703).
-SR 814.01
-SR 822.11
-SR 832.20
-
-21
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
+26
 
 a.
 
@@ -1497,7 +1942,18 @@ c.
 
 beurteilt sie die Wirksamkeit der möglichen Massnahmen;
 
+Fassung gemäss Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+Fassung gemäss Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+Eingefügt durch Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+SR 814.01
+SR 822.11
+SR 832.20
+
+Gewässerschutzverordnung
+
 d.
+
+814.201
 
 sorgt sie dafür, dass gestützt auf die entsprechenden Vorschriften die erforderlichen Massnahmen getroffen werden.
 
@@ -1510,7 +1966,7 @@ Untersuchungen und Ermittlungen
 
 1 Untersuchungen und Ermittlungen richten sich nach den anerkannten Regeln der
 
-Technik; als solche gelten insbesondere die entsprechenden Normen des CEN (Europäisches Komitee für Normung)33 oder andere Normen, die gleichwertige Ergebnisse liefern.
+Technik; als solche gelten insbesondere die entsprechenden Normen des CEN (Europäisches Komitee für Normung)55 oder andere Normen, die gleichwertige Ergebnisse liefern.
 2 Soweit diese Verordnung keine Vorschriften über die Art und Häufigkeit der Pro-
 
 benahmen und die Ermittlung der Einhaltung der Anforderungen enthält, legt dies
@@ -1527,32 +1983,15 @@ ihm die notwendigen Angaben zur Verfügung.
 2 Die Kantone informieren über den Zustand der Gewässer und den Gewässerschutz
 
 in ihrem Kanton; dabei informieren sie auch über die getroffenen Massnahmen und
-über Badeplätze, bei denen die Voraussetzungen für das Baden (Anh. 2 Ziff. 11
-Abs. 1 Bst. e) nicht erfüllt sind.
-Art. 49a34
+deren Wirksamkeit sowie über Badeplätze, bei denen die Voraussetzungen für das
+Baden (Anhang 2 Ziff. 11 Abs. 1 Bst. e) nicht erfüllt sind.56
+Art. 49a57
 
 Geoinformation
 
 Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200835 als Fachstelle des Bundes bezeichnet ist.
-
-33
-34
-35
-
-22
-
-Bezugsquelle: Schweizerische Normen-Vereinigung (SNV), Bürglistrasse 29,
-8400 Winterthur; www.snv.ch
-Eingefügt durch Anhang 2 Ziff. 7 der V vom 21. Mai 2008 über Geoinformation, in Kraft
-seit 1. Juli 2008 (AS 2008 2809).
-SR 510.620
-
-Gewässerschutzverordnung
-
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200858 als Fachstelle des Bundes bezeichnet ist.
 Art. 50
-
-814.201
 
 Verfahren für die Veröffentlichung und Bekanntgabe
 von Erhebungs- und Kontrollergebnissen
@@ -1563,6 +2002,24 @@ Erhebungen und Kontrollen über Ableitungen aus gewerblichen oder industriellen
 Betrieben, die von allgemeinem Interesse sind, gegen den Willen der Betroffenen
 veröffentlichen will, legt sie in einer Verfügung fest, bei welchen Daten das Interesse an der Veröffentlichung überwiegt. Sie darf die Daten erst veröffentlichen,
 wenn die Verfügung rechtskräftig ist.
+55
+56
+57
+58
+
+Bezugsquelle: Schweizerische Normen-Vereinigung (SNV), Bürglistrasse 29,
+8400 Winterthur; www.snv.ch
+Fassung gemäss Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+Eingefügt durch Anhang 2 Ziff. 7 der V vom 21. Mai 2008 über Geoinformation, in Kraft
+seit 1. Juli 2008 (AS 2008 2809).
+SR 510.620
+
+27
+
+814.201
+
+Schutz des ökologischen Gleichgewichts
+
 2 Bei Gesuchen Dritter um Bekanntgabe der Ergebnisse von Erhebungen und Kon-
 
 trollen hört sie vorher die Betroffenen an. Sind diese mit der Bekanntgabe nicht einverstanden, erlässt die Behörde eine Verfügung. Sie lehnt Gesuche ab, wenn:
@@ -1600,52 +2057,55 @@ führen könnte.
 
 Art. 51
 
-Internationale Beschlüsse, Empfehlungen und Kommissionen36
+Internationale Beschlüsse, Empfehlungen und Kommissionen59
 
 1 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
 tion (Departement) ist ermächtigt, Beschlüsse und Empfehlungen, die gestützt auf
 die folgenden völkerrechtlichen Vereinbarungen erfolgen, mit Zustimmung des Eidgenössischen Volkswirtschaftsdepartementes zu genehmigen:
-
-36
-37
-38
-
 a.
 
-Übereinkommen vom 22. September 199237 über den Schutz der Meeresumwelt des Nordost-Atlantiks (OSPAR-Übereinkommen);
+Übereinkommen vom 22. September 199260 über den Schutz der Meeresumwelt des Nordost-Atlantiks (OSPAR-Übereinkommen);
 
 b.
 
-Vereinbarung vom 29. April 196338 über die Internationale Kommission
+Vereinbarung vom 29. April 196361 über die Internationale Kommission
 zum Schutze des Rheins gegen Verunreinigung;
 
-Fassung gemäss Ziff. II 12 der V vom 2. Febr. 2000 zum BG über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 2000 703).
-BBl 1993 III 921
-[AS 1965 388, AS 1979 93. AS 2003 1934 Art. 19 Ziff. 2, 3]. Heute: Übereink. vom
-12. April 1999 zum Schutz des Rheins (SR 0.814.284).
-
-23
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
-
-Übereinkommen vom 3. Dezember 197639 zum Schutz des Rheins gegen
-chemische Verunreinigung.
-
 c.
+
+Übereinkommen vom 3. Dezember 197662 zum Schutz des Rheins gegen
+chemische Verunreinigung.
 
 2 Das BAFU stellt die genehmigten Beschlüsse und Empfehlungen Dritten auf Ver-
 
 langen zu.
 3 Das Departement wählt die Mitglieder der schweizerischen Delegationen in den
 
-zwischenstaatlichen Kommissionen für den Gewässerschutz.40
+zwischenstaatlichen Kommissionen für den Gewässerschutz.63
+59
+60
+61
+62
+63
+
+28
+
+Fassung gemäss Ziff. II 12 der V vom 2. Febr. 2000 zum BG über die Koordination und
+Vereinfachung von Entscheidverfahren (AS 2000 703).
+BBl 1993 III 921
+[AS 1965 388, AS 1979 93. AS 2003 1934 Art. 19 Ziff. 2, 3]. Heute: Übereink. vom
+12. April 1999 zum Schutz des Rheins (SR 0.814.284).
+[AS 1979 97, 1983 323, 1989 161. AS 2003 1934 Art. 19 Ziff. 2]
+Eingefügt durch Ziff. II 12 der V vom 2. Febr. 2000 zum BG über die Koordination und
+Vereinfachung von Entscheidverfahren (AS 2000 703).
+
+Gewässerschutzverordnung
+
+814.201
 
 9. Kapitel: Gewährung von Bundesbeiträgen
-1. Abschnitt:41 Massnahmen
+1. Abschnitt:64 Massnahmen
 Art. 52
 
 Abwasseranlagen
@@ -1684,24 +2144,99 @@ richtet sich die Höhe ausserdem nach den anrechenbaren Kosten.
 3 Die Höhe der globalen Abgeltungen wird zwischen dem BLW und dem betroffe-
 
 nen Kanton ausgehandelt.
+Art. 54a65
 
-39
-40
-41
+Planung von Massnahmen zur Revitalisierung
 
-24
+1 Die Höhe der globalen Abgeltungen an die Planung von Massnahmen zur Revitali-
 
-[AS 1979 97, 1983 323, 1989 161. AS 2003 1934 Art. 19 Ziff. 2]
-Eingefügt durch Ziff. II 12 der V vom 2. Febr. 2000 zum BG über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 2000 703).
+sierung von Gewässern (Art. 62b Abs. 1 GSchG) richtet sich nach der Länge der
+Gewässer, die in die Planung einbezogen werden.
+2 Die Höhe der globalen Abgeltungen wird zwischen dem BAFU und dem betroffe-
+
+nen Kanton ausgehandelt.
+
+64
+
+65
+
 Fassung gemäss Ziff. I 13 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
 1. Jan. 2008 (AS 2007 5823).
+Eingefügt durch Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
 
-Gewässerschutzverordnung
-
-Art. 55
+29
 
 814.201
+Art. 54b66
+
+Schutz des ökologischen Gleichgewichts
+
+Durchführung von Massnahmen zur Revitalisierung
+
+1 Die Höhe der globalen Abgeltungen an die Massnahmen zur Revitalisierung von
+
+Gewässern (Art. 62b Abs. 1 GSchG) richtet sich nach:
+a.
+
+der Länge des Gewässerabschnitts, der revitalisiert oder durch die Beseitigung von Hindernissen zusätzlich durchgängig wird;
+
+b.
+
+der Breite der Gerinnesohle des Gewässers;
+
+c.
+
+der Breite des Gewässerraums des Gewässers, das revitalisiert wird;
+
+d.
+
+dem Nutzen der Revitalisierung für die Natur und die Landschaft im Verhältnis zum voraussichtlichen Aufwand;
+
+e.
+
+dem Nutzen der Revitalisierung für die Erholung;
+
+f.
+
+der Qualität der Massnahmen.
+
+2 Die Höhe der globalen Abgeltungen wird zwischen dem BAFU und dem betroffe-
+
+nen Kanton ausgehandelt.
+3 Abgeltungen können einzeln gewährt werden, wenn die Massnahmen:
+
+a.
+
+mehr als fünf Millionen Franken kosten;
+
+b.
+
+einen kantonsübergreifenden Bezug aufweisen oder Landesgrenzgewässer
+betreffen;
+
+c.
+
+Schutzgebiete oder Objekte nationaler Inventare berühren;
+
+d.
+
+wegen der möglichen Alternativen oder aus anderen Gründen in besonderem
+Mass eine komplexe oder spezielle fachliche Beurteilung erfordern; oder
+
+e.
+
+unvorhersehbar waren.
+
+4 Der Beitrag an die anrechenbaren Kosten der Massnahmen nach Absatz 3 beträgt
+
+zwischen 35 und 80 Prozent und richtet sich nach den in Absatz 1 genannten Kriterien.
+5 Abgeltungen an Revitalisierungen werden nur gewährt, wenn der betroffene Kan-
+
+ton eine den Anforderungen von Artikel 41d entsprechende Planung von Revitalisierungen erstellt hat.
+6 Keine Abgeltungen nach Artikel 62b Absatz 1 GSchG werden gewährt für Mass-
+
+nahmen, die nach Artikel 4 des Bundesgesetzes vom 21. Juni 199167 über den Wasserbau erforderlich sind.
+Art. 55
 
 Grundlagenbeschaffung
 
@@ -1709,6 +2244,19 @@ Grundlagenbeschaffung
 
 eines wichtigen Gewässers im Hinblick auf die Sanierungsmassnahmen (Art. 64
 Abs. 1 GSchG) werden einzeln geleistet, soweit die Projekte den Zustand des Gewässers und dessen Zuflüsse betreffen.
+66
+67
+
+30
+
+Eingefügt durch Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+Siehe auch die UeB dieser Änd. am Schluss des Textes.
+SR 721.100
+
+Gewässerschutzverordnung
+
+814.201
+
 2 Die Abgeltungen für die Grundlagenbeschaffung betragen 30 Prozent und diejeni-
 
 gen für die Inventare über Wasserversorgungsanlagen und Grundwasservorkommen
@@ -1771,29 +2319,29 @@ Inhaber verursacht worden sind.
 nach Absatz 2.
 4 Für das Verfahren gelten die Artikel 61c und 61d sinngemäss.
 
-25
-
-814.201
-Art. 58
-
-Schutz des ökologischen Gleichgewichts
+Art. 5868
 
 Anrechenbare Kosten
 
-1 Anrechenbar sind die Kosten, die unmittelbar mit der Ausführung des beitrags-
+1 Anrechenbar sind nur Kosten, die tatsächlich entstanden sind und unmittelbar für
 
-berechtigten Vorhabens zusammenhängen. Dazu gehören auch Kosten für Pilotanlagen.
-2 Nicht anrechenbar sind insbesondere:
+die zweckmässige Erfüllung der beitragsberechtigten Aufgabe erforderlich sind.
 
-a.
+68
 
-Kosten für den Landerwerb;
+Fassung gemäss Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
 
-b.
+31
 
-Gebühren und Steuern.
+814.201
 
-2. Abschnitt:42 Verfahren bei der Gewährung globaler Abgeltungen
+Schutz des ökologischen Gleichgewichts
+
+Dazu gehören auch die Kosten für Pilotanlagen und, bei Revitalisierungen von
+Gewässern, die Kosten des erforderlichen Landerwerbs.
+2 Nicht anrechenbar sind insbesondere Gebühren und Steuern.
+
+2. Abschnitt:69 Verfahren bei der Gewährung globaler Abgeltungen
 Art. 59
 
 Gesuch
@@ -1823,10 +2371,8 @@ Programmvereinbarung
 
 1 Für den Abschluss der Programmvereinbarung ist zuständig:
 
-a.
-
-das BAFU für Abgeltungen an Abwasseranlagen;
-
+a.70 das BAFU für Abgeltungen an Abwasseranlagen sowie an die Planung und
+Durchführung von Massnahmen zur Revitalisierung von Gewässern;
 b.
 
 das BLW für Abgeltungen an Massnahmen der Landwirtschaft.
@@ -1834,11 +2380,6 @@ das BLW für Abgeltungen an Massnahmen der Landwirtschaft.
 2 Die Programmvereinbarung wird gebietsweise abgeschlossen. Gegenstand der Pro-
 
 grammvereinbarung sind insbesondere:
-
-42
-
-26
-
 a.
 
 die gemeinsam zu erreichenden strategischen Programmziele;
@@ -1855,15 +2396,32 @@ d.
 
 das Controlling.
 
-Fassung gesamter Abschn. gemäss Ziff. I 13 der V vom 7. Nov. 2007 über die
-Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und
-Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+3 Die Dauer der Programmvereinbarung beträgt für Abgeltungen an:
+
+69
+
+70
+71
+
+32
+
+a.
+
+Massnahmen der Landwirtschaft: in der Regel 6 Jahre;
+
+b.
+
+die übrigen Massnahmen: 4 Jahre.71
+
+Fassung gesamter Abschn. gemäss Ziff. I 13 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in
+Kraft seit 1. Jan. 2008 (AS 2007 5823).
+Fassung gemäss Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+Fassung gemäss Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
 
 Gewässerschutzverordnung
 
 814.201
 
-3 Die Dauer der Programmvereinbarung beträgt in der Regel sechs Jahre.
 4 Das zuständige Bundesamt erlässt Richtlinien über das Vorgehen bei Programm-
 
 vereinbarungen sowie über die Angaben und Unterlagen zu den Gegenständen der
@@ -1917,19 +2475,19 @@ der Zweckentfremdung erwirkt.
 4 Werden die Mängel nicht behoben oder wird die Zweckentfremdung nicht unter-
 
 lassen oder nicht rückgängig gemacht, so richtet sich die Rückforderung nach den
-Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 199043 (SuG).
+Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 199072 (SuG).
 
-43
+72
 
 SR 616.1
 
-27
+33
 
 814.201
 
 Schutz des ökologischen Gleichgewichts
 
-3. Abschnitt:44
+3. Abschnitt:73
 Verfahren bei der Gewährung von Abgeltungen oder Finanzhilfen
 im Einzelfall
 Art. 61c
@@ -1959,7 +2517,7 @@ Mangelhafte Erfüllung und Zweckentfremdung
 nahme trotz Mahnung nicht oder mangelhaft, so wird die Abgeltung oder Finanzhilfe nicht ausbezahlt oder gekürzt.
 2 Sind Abgeltungen oder Finanzhilfen ausbezahlt worden und erfüllt der Empfänger
 
-trotz Mahnung die Massnahme nicht oder mangelhaft, so richtet sich die Rückforderung nach Artikel 28 SuG45.
+trotz Mahnung die Massnahme nicht oder mangelhaft, so richtet sich die Rückforderung nach Artikel 28 SuG74.
 3 Werden Anlagen oder Einrichtungen, an die Abgeltungen oder Finanzhilfen geleis-
 
 tet wurden, ihrem Zweck entfremdet, so kann das BAFU vom Kanton verlangen,
@@ -1974,11 +2532,14 @@ Berichterstattung und Kontrolle
 Für die Berichterstattung und die Kontrolle bei Abgeltungen und Finanzhilfen im
 Einzelfall gilt Artikel 61a sinngemäss.
 
-44
+10. Kapitel: Inkrafttreten
+Art. 62
+Diese Verordnung tritt am 1. Januar 1999 in Kraft.
+73
 
-45
+74
 
-28
+34
 
 Eingefügt durch Ziff. I 13 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
 1. Jan. 2008 (AS 2007 5823).
@@ -1988,22 +2549,48 @@ Gewässerschutzverordnung
 
 814.201
 
-10. Kapitel: Inkrafttreten
-Art. 62
-Diese Verordnung tritt am 1. Januar 1999 in Kraft.
-
-Übergangsbestimmung zur Änderung vom 18. Oktober 200646
+Übergangsbestimmung zur Änderung vom 18. Oktober 200675
 Anlagen und Anlageteile, die vor Inkrafttreten dieser Änderung vorschriftsgemäss
 erstellt worden sind, dürfen weiterbetrieben werden, wenn sie funktionstüchtig sind
 und die Gewässer nicht konkret gefährden; erdverlegte einwandige Lagerbehälter für
 wassergefährdende Flüssigkeiten können längstens bis zum 31. Dezember 2014
 weiterbetrieben werden.
 
-46
+Übergangsbestimmungen zur Änderung vom 4. Mai 201176
+1 Die Kantone legen den Gewässerraum gemäss den Artikeln 41a und 41b bis zum
+
+31. Dezember 2018 fest.
+2 Solange sie den Gewässerraum nicht festgelegt haben, gelten die Vorschriften für
+
+Anlagen nach Artikel 41c Absätze 1 und 2 entlang von Gewässern auf einem beidseitigen Streifen mit einer Breite von je:
+a.
+
+8 m plus die Breite der bestehenden Gerinnesohle bei Fliessgewässern mit
+einer Gerinnesohle bis 12 m Breite;
+
+b.
+
+20 m bei Fliessgewässern mit einer bestehenden Gerinnesohle von mehr als
+12 m Breite;
+
+c.
+
+20 m bei stehenden Gewässern mit einer Wasserfläche von mehr als 0,5 ha.
+
+3 Anstelle der Kriterien nach Artikel 54b Absatz 1 Buchstaben a und b kann sich die
+
+Höhe der Abgeltungen an Revitalisierungen, die vor dem 31. Dezember 2015 durchgeführt werden, nach dem Umfang der Massnahmen richten.
+4 Artikel 54b Absatz 5 gilt nicht für Revitalisierungen, die vor dem 31. Dezember
+
+2015 durchgeführt werden.
+
+75
+76
 
 AS 2006 4291
+AS 2011 1955
 
-29
+35
 
 814.201
 
@@ -2037,7 +2624,7 @@ Gewässersohle sowie die Wechselwirkung mit der Umgebung uneingeschränkt
 gewährleisten.
 3 Die Wasserqualität soll so beschaffen sein, dass:
 
-30
+36
 
 a.
 
@@ -2105,13 +2692,13 @@ nicht vorkommen,
 – keine nachteiligen Einwirkungen auf die Nutzung des Grundwassers
 haben.
 
-31
+37
 
 814.201
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 247
+Anhang 277
 (Art. 6, 8, 13 und 47)
 
 Anforderungen an die Wasserqualität
@@ -2176,9 +2763,9 @@ Zusätzliche Anforderungen an Fliessgewässer
 
 a.
 
-47
+77
 
-32
+38
 
 sich in der Gewässersohle keine von blossem Auge sichtbaren Eisensulfidflecken bilden; besondere natürliche Verhältnisse bleiben vorbehalten;
 
@@ -2276,7 +2863,7 @@ Nickel (Ni)
 0,01 mg/l Ni (gesamt)1
 0,005 mg/l Ni (gelöst)
 
-33
+39
 
 814.201
 
@@ -2355,7 +2942,7 @@ hält, darf im Grundwasser nicht stetig zunehmen.
 
 oberirdische Gewässer nicht verunreinigt.
 
-34
+40
 
 814.201
 
@@ -2453,7 +3040,7 @@ bei anoxischen Verhältnissen: 0,4 mg/l N
 0,001 mg/l je Einzelstoff
 0,01 mg/l X
 
-35
+41
 
 814.201
 
@@ -2472,7 +3059,7 @@ mittel )
 Einzelstoffbeurteilungen im Rahmen des
 Zulassungsverfahrens.
 
-36
+42
 
 Anforderung
 
@@ -2484,7 +3071,7 @@ Anhang 3
 
 Anforderungen an die Ableitung von verschmutztem
 Abwasser
-Anhang 3.148
+Anhang 3.178
 (Art. 6 Abs. 1)
 
 Einleitung von kommunalem Abwasser in Gewässer
@@ -2504,7 +3091,7 @@ das von bebauten oder befestigten Flächen abfliessende und mit dem häuslichen 
 
 2 Die nachstehenden Anforderungen gelten für kommunales Abwasser aus Abwas-
 
-serreinigungsanlagen mit mehr als 200 Einwohnerwerten (EW49). Sie gelten am Ort
+serreinigungsanlagen mit mehr als 200 Einwohnerwerten (EW79). Sie gelten am Ort
 der Einleitung und für den Normalbetrieb der Anlage; vorbehalten sind Ausnahmesituationen wie extrem starke Niederschläge.
 3 Für kommunales Abwasser aus Abwasserreinigungsanlagen mit 200 oder weniger
 
@@ -2519,15 +3106,15 @@ fest, dass mit dem Abwasser gesamthaft nicht mehr Stoffe eingeleitet werden, die
 Gewässer verunreinigen können, als dies bei getrennter Behandlung und Einhaltung
 der Anforderungen der entsprechenden Anhänge der Fall wäre.
 
-48
-49
+78
+79
 
 Bereinigt gemäss Ziff. I der V vom 31. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3168).
 Ein EW entspricht einer organisch-biologisch abbaubaren Belastung mit einem
 biochemischen Sauerstoffbedarf in 5 Tagen von 60 g Sauerstoff pro Tag.
 
-37
+43
 
 814.201
 
@@ -2556,7 +3143,7 @@ Stoffe
 6
 7
 
-38
+44
 
 Anforderungen
 
@@ -2693,7 +3280,7 @@ oder einer Erweiterung der Anlage mindestens zwölf Proben. In den nachfolgenden
 Jahren mindestens vier Proben, wenn das
 Abwasser im ersten Jahr die Anforderungen
 eingehalten hat; wird ein Wert überschritten, sind im folgenden Jahr wieder mindestens zwölf Proben zu untersuchen.
-39
+45
 
 814.201
 
@@ -2811,13 +3398,13 @@ Abweichungen
 24
 25
 
-40
+46
 
 814.201
 
 Gewässerschutzverordnung
 
-Anhang 3.250
+Anhang 3.280
 (Art. 6 Abs. 1 und Art. 7 Abs. 1)
 
 Einleitung von Industrieabwasser in Gewässer
@@ -2878,12 +3465,12 @@ Behörde weniger strenge Werte fest.
 ermöglichen, strengere Anforderungen als diejenigen nach den Ziffern 2 und 3 einzuhalten, kann die Behörde aufgrund der Angaben des Betriebsinhabers und nach
 dessen Anhörung strengere Werte festlegen.
 
-50
+80
 
 Bereinigt gemäss Ziff. I der V vom 22. Okt. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4043).
 
-41
+47
 
 814.201
 
@@ -2946,7 +3533,7 @@ Chrom (Cr)
 14
 15
 
-42
+48
 
 Kolonne 2: Anforderungen an
 die Einleitung in die öffentliche
@@ -3030,12 +3617,12 @@ Besondere Anforderungen für bestimmte Stoffe
 aus bestimmten Branchen
 
 Zusätzlich zu den nachfolgenden Anforderungen gelten für die ganze Schweiz die
-international vereinbarten und vom Bundesrat oder vom Departement nach Artikel 51 genehmigten Beschlüsse und Empfehlungen.51
+international vereinbarten und vom Bundesrat oder vom Departement nach Artikel 51 genehmigten Beschlüsse und Empfehlungen.81
 
 31
 Nr.
 
-51
+81
 
 Lebensmittelverarbeitung
 Branche/Prozess
@@ -3080,7 +3667,7 @@ werden muss.
 
 Bezug beim Bundesamt für Umwelt, 3003 Bern
 
-43
+49
 
 814.201
 
@@ -3170,7 +3757,7 @@ Entfetten von Metallen
 – 0,1 mg/l im Monatsmittel
 – 0,2 mg/l im Tagesmittel
 
-44
+50
 
 814.201
 
@@ -3242,7 +3829,7 @@ Gesamtchrom, Blei, Kupfer, Nickel und Zink pro Tag),
 kann die Behörde höchstens 2 mg/l im Monatsmittel
 zulassen.
 
-45
+51
 
 814.201
 
@@ -3319,7 +3906,7 @@ Anforderung einen Wert von
 25 mg/l BSB5 im Tagesmittel
 zulassen.
 
-46
+52
 
 Parameter/Anforderungen
 an die Einleitung in die
@@ -3422,7 +4009,7 @@ Nickel (Ni):
 Zink (Zn):
 – 0,1 mg/l Zn1
 
-47
+53
 
 814.201
 
@@ -3525,7 +4112,7 @@ Herstellung von quecksil- Quecksilber (Hg):
 berhaltigen Primärbatterien – 0,05 mg/l Hg im Monatsmittel
 – 0,1 mg/l Hg im Tagesmittel
 
-48
+54
 
 Kolonne 2: Anforderungen
 an die Einleitung in die öffentliche
@@ -3585,7 +4172,7 @@ Amalgam:
 Die Behörde legt die
 Anforderungen im Einzelfall fest.
 
-49
+55
 
 814.201
 
@@ -3631,7 +4218,7 @@ me soweit möglich zurückgewonnen wird.
 (z.B. Biozide), sind für diese Stoffe Anforderungen an die Einleitung festzulegen.
 4 Für Einleitungen in Fliessgewässer und Flussstaue gilt zudem:
 
-50
+56
 
 a.
 
@@ -3721,7 +4308,7 @@ geleitet werden, wenn es keine Reinigungsmittel enthält und in einer Anlage aus
 wertung des Klärschlamms nicht erschwert wird und die Reinigungswirkung der
 Anlage ausreicht, um die Stoffe, die Gewässer verunreinigen können, zu eliminieren.
 
-51
+57
 
 814.201
 
@@ -3793,7 +4380,7 @@ Schwimmbecken
 Wasser aus Schwimmbecken darf nur in ein Gewässer eingeleitet werden, wenn es
 höchstens 0,05 mg/l (Richtwert) desinfizierende Wirkstoffe (z. B. Aktivchlor) enthält.
 
-52
+58
 
 814.201
 
@@ -3802,7 +4389,7 @@ Gewässerschutzverordnung
 Planerischer Schutz der Gewässer
 1
 
-Anhang 452
+Anhang 482
 (Art. 29 und 31)
 
 Bezeichnung der besonders gefährdeten
@@ -3850,15 +4437,13 @@ Zuströmbereich Zo
 
 Der Zuströmbereich Zo umfasst das Einzugsgebiet, aus dem der grösste Teil der
 Verunreinigung des oberirdischen Gewässers stammt.
-52
+82
 
-Bereinigt gemäss Anhang 2 Ziff. 4 der Pflanzenschutzmittel-Verordnung vom
-23. Juni 1999 (AS 1999 2045), Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung
-und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des
-Chemikaliengesetzes (AS 2005 2695) und Ziff. II der V vom 18. Okt. 2006, in Kraft seit
-1. Jan. 2007 (AS 2006 4291).
+Bereinigt gemäss Anhang 2 Ziff. 4 der Pflanzenschutzmittel-Verordnung vom 23. Juni
+1999 (AS 1999 2045), Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes (AS 2005 2695), Ziff. II der V vom 18. Okt. 2006 (AS 2006 4291) und Ziff. II Abs. 1
+der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
 
-53
+59
 
 814.201
 
@@ -3929,7 +4514,7 @@ Engere Schutzzone (Zone S2)
 
 a.
 
-54
+60
 
 Keime und Viren in die Grundwasserfassung oder -anreicherungsanlage gelangen;
 
@@ -3999,7 +4584,7 @@ Gewässerschutzbereiche Au und Ao
 1 In den Gewässerschutzbereichen Au und Ao dürfen keine Anlagen erstellt werden,
 
 die eine besondere Gefahr für ein Gewässer darstellen; nicht zulässig ist insbesondere das Erstellen von Lagerbehältern mit mehr als 250 000 l Nutzvolumen und mit
-55
+61
 
 814.201
 
@@ -4038,14 +4623,14 @@ der Abschwemmung und Auswaschung von Stoffen wie Pflanzenschutzmitteln oder
 Düngern Gewässer verunreinigt, so legen die Kantone die zum Schutz des Wassers
 erforderlichen Massnahmen fest. Als solche gelten beispielsweise:
 
-53
+83
 
-56
+62
 
 a.
 
 Verwendungseinschränkungen für Pflanzenschutzmittel und für Dünger,
-welche die Kantone nach den Anhängen 2.5 Ziffer 1.1 Absatz 4 und 2.6 Ziffer 3.3.1 Absatz 3 ChemRRV53 festlegen;
+welche die Kantone nach den Anhängen 2.5 Ziffer 1.1 Absatz 4 und 2.6 Ziffer 3.3.1 Absatz 3 ChemRRV83 festlegen;
 
 b.
 
@@ -4098,7 +4683,7 @@ Grundwasserleiters verringern;
 
 c.
 
-Versickerung von Abwasser, ausgenommen die Versickerung von nicht verschmutztem Abwasser von Dachflächen (Art. 3 Abs. 3 Bst. a) über eine bewachsene Bodenschicht;
+Versickerung von Abwasser, ausgenommen die Versickerung von nicht verschmutztem Abwasser (Art. 3 Abs. 3) über eine biologisch aktive Bodenschicht;
 
 d.
 
@@ -4106,7 +4691,7 @@ wesentliche Verminderung der schützenden Deckschicht;
 
 e.
 
-Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktober 196354 unterstehen; ausgenommen sind Gasleitungen;
+Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktober 196384 unterstehen; ausgenommen sind Gasleitungen;
 
 f.
 
@@ -4140,7 +4725,7 @@ Engere Schutzzone (Zone S2)
 
 Vorbehalt des Absatzes 2 nicht zulässig:
 
-54
+84
 
 a.
 
@@ -4160,7 +4745,7 @@ andere Tätigkeiten, die das Trinkwasser quantitativ und qualitativ beeinträcht
 
 SR 746.1
 
-57
+63
 
 814.201
 
@@ -4189,11 +4774,165 @@ die Anforderungen nach Ziffer 222 Absatz 1.
 kannt, so gelten für die entsprechenden Flächen die Anforderungen nach Ziffer 221
 Absatz 1.
 
-58
+64
+
+814.201
+
+Gewässerschutzverordnung
+
+Anhang 4a85
+(Art. 41f und 42b)
+
+Planung der Massnahmen zur Sanierung bei Schwall und Sunk
+sowie des Geschiebehaushalts
+1
+
+Begriff
+
+Besondere Verhältnisse liegen insbesondere vor, wenn:
+a.
+
+mehrere Anlagen im gleichen Einzugsgebiet die wesentliche Beeinträchtigung verursachen, und
+
+b.
+
+die Anteile der wesentlichen Beeinträchtigung den einzelnen Anlagen noch
+nicht zugerechnet werden können.
+
+2
+
+Planungsschritte bei der Sanierung von Schwall und Sunk
+
+1 Die Kantone reichen dem BAFU bis zum 30. Juni 2013 einen Zwischenbericht ein.
+
+Dieser enthält:
+
+85
+
+a.
+
+pro Einzugsgebiet eine Liste der bestehenden Wasserkraftwerke, die
+Abflussschwankungen verursachen können (Speicherkraftwerke und Flusskraftwerke);
+
+b.
+
+Angaben darüber, welche Wasserkraftwerke in welchen Gewässerabschnitten die einheimischen Tiere und Pflanzen sowie deren Lebensräume durch
+Schwall und Sunk wesentlich beeinträchtigen;
+
+c.
+
+eine Beurteilung des ökologischen Potenzials der wesentlich beeinträchtigten Gewässerabschnitte und des Grads der Beeinträchtigung;
+
+d.
+
+für jedes Wasserkraftwerk, bei dem die einheimischen Tiere und Pflanzen
+sowie deren Lebensräume durch Schwall und Sunk wesentlich beeinträchtigt
+werden: mögliche Sanierungsmassnahmen, deren Beurteilung und die Festlegung der voraussichtlich zu treffenden Massnahmen sowie Angaben über
+die Abstimmung dieser Massnahmen im Einzugsgebiet;
+
+e.
+
+für Wasserkraftwerke, bei denen die voraussichtlich zu treffenden Sanierungsmassnahmen nach Buchstabe d aufgrund von besonderen Verhältnissen
+noch nicht festgelegt werden können: eine Frist, innert welcher die Angaben
+nach Buchstabe d beim BAFU eingereicht werden.
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
+(AS 2011 1955).
+
+65
+
+814.201
+
+Schutz des ökologischen Gleichgewichts
+
+2 Die beschlossene Planung reichen sie dem BAFU bis zum 31. Dezember 2014 ein.
+
+Sie enthält:
+a.
+
+eine Liste der Wasserkraftwerke, deren Inhaber Massnahmen zur Beseitigung von wesentlichen Beeinträchtigungen der einheimischen Tiere und
+Pflanzen sowie von deren Lebensräumen durch Schwall und Sunk treffen
+müssen, mit Angabe der zu treffenden Sanierungsmassnahmen sowie der
+Fristen, innert welcher diese geplant und umgesetzt werden müssen. Die
+Fristen richten sich nach der Dringlichkeit der Sanierung;
+
+b.
+
+Angaben darüber, wie die Sanierungsmassnahmen im Einzugsgebiet des
+betroffenen Gewässers mit anderen Massnahmen zum Schutz der natürlichen
+Lebensräume und zum Schutz vor Hochwasser abgestimmt wurden;
+
+c.
+
+für Wasserkraftwerke, bei denen die zu treffenden Sanierungsmassnahmen
+aufgrund von besonderen Verhältnissen noch nicht festgelegt werden können: eine Frist, innert welcher der Kanton festlegt, ob und gegebenenfalls
+welche Sanierungsmassnahmen bis wann geplant und umgesetzt werden
+müssen.
+
+3
+
+Planungsschritte bei der Sanierung
+des Geschiebehaushalts
+
+1 Die Kantone reichen dem BAFU bis zum 31. Dezember 2013 einen Zwischen-
+
+bericht ein. Dieser enthält:
+a.
+
+die Bezeichnung der Gewässerabschnitte, bei denen die einheimischen Tiere
+und Pflanzen sowie deren Lebensräume, der Grundwasserhaushalt oder der
+Hochwasserschutz durch einen veränderten Geschiebehaushalt wesentlich
+beeinträchtigt sind;
+
+b.
+
+eine Beurteilung des ökologischen Potenzials der wesentlich beeinträchtigten Gewässerabschnitte und des Grads der Beeinträchtigung;
+
+c.
+
+eine Liste aller Wasserkraftwerke an den wesentlich beeinträchtigten
+Gewässerabschnitten sowie der übrigen Anlagen, welche die wesentliche
+Beeinträchtigung der Gewässerabschnitte nach Buchstabe a verursachen;
+
+d.
+
+eine Liste der Anlagen, deren Inhaber voraussichtlich Sanierungsmassnahmen treffen müssen, mit Angaben über die Machbarkeit von Sanierungsmassnahmen und über die Abstimmung dieser Massnahmen im Einzugsgebiet.
+
+2 Die beschlossene Planung reichen sie dem BAFU bis zum 31. Dezember 2014 ein.
+
+Sie enthält:
+a.
+
+66
+
+eine Liste der Anlagen, deren Inhaber Massnahmen zur Beseitigung von
+wesentlichen Beeinträchtigungen der einheimischen Tiere und Pflanzen
+sowie von deren Lebensräumen, des Grundwasserhaushaltes oder des Hochwasserschutzes durch einen veränderten Geschiebehaushalt treffen müssen
 
 Gewässerschutzverordnung
 
 814.201
+
+und die Fristen, innert welcher die Massnahmen geplant und umgesetzt werden müssen. Die Fristen richten sich nach der Dringlichkeit der Sanierung;
+b.
+
+Angaben darüber, wie bei der Sanierung des Geschiebehaushalts andere
+Massnahmen zum Schutz der natürlichen Lebensräume und zum Schutz vor
+Hochwasser berücksichtigt werden;
+
+c.
+
+für Anlagen, bei denen aufgrund von besonderen Verhältnissen noch nicht
+festgelegt werden kann, ob sie Sanierungsmassnahmen treffen müssen: eine
+Frist, innert welcher der Kanton festlegt, ob und gegebenenfalls bis wann
+Sanierungsmassnahmen geplant und umgesetzt werden müssen.
+
+67
+
+814.201
+
+Schutz des ökologischen Gleichgewichts
+
 Anhang 5
 (Art. 62)
 
@@ -4201,28 +4940,30 @@ Aufhebung und Änderung bisherigen Rechts
 1. Es werden aufgehoben:
 a.
 
-die Allgemeine Gewässerschutzverordnung vom 19. Juni 197255;
+die Allgemeine Gewässerschutzverordnung vom 19. Juni 197286;
 
 b.
 
-die Verordnung vom 8. Dezember 197556 über Abwassereinleitungen;
+die Verordnung vom 8. Dezember 197587 über Abwassereinleitungen;
 
 c.
 
-die Verordnung vom 22. Oktober 198157 über die Zonenkarten für den Gewässerschutz;
+die Verordnung vom 22. Oktober 198188 über die Zonenkarten für den Gewässerschutz;
 
 d.
 
-das Reglement vom 9. August 197258 für die Eidgenössische Gewässerschutzkommission.
+das Reglement vom 9. August 197289 für die Eidgenössische Gewässerschutzkommission.
 
 2.–5.
-…59
+…90
 
-55
-56
-57
-58
-59
+86
+87
+88
+89
+90
+
+68
 
 [AS 1972 967, 1980 48, 1986 1254 Ziff. II 2, 1991 370 Anhang Ziff. 6,
 1993 3022 Ziff. I, II]
@@ -4230,11 +4971,3 @@ das Reglement vom 9. August 197258 für die Eidgenössische Gewässerschutzkommi
 [AS 1981 1738]
 [AS 1972 1708]
 Die Änderungen können unter AS 1998 2863 konsultiert werden.
-
-59
-
-814.201
-
-60
-
-Schutz des ökologischen Gleichgewichts
