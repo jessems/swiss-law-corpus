@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.31"
 title: "Justizgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/9502/de"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/9506/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2654"
 format: "pdf"
 ---
@@ -12,13 +12,13 @@ format: "pdf"
 145.31
 
 Justizgesetz
-vom 13. September 2010 (Stand 1. Januar 2011)
+vom 13. September 2010 (Stand 1. Juni 2011)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf die Schweizerische Zivilprozessordnung vom 19. Dezember
 20081), die Schweizerische Strafprozessordnung vom 5. Oktober 20072), die
-Schweizerische Jugendstrafprozessordnung vom 20. März 20093) und Art.
-94 Abs. 2 der Verfassung des Kantons Appenzell A.Rh. vom 30. April
+Schweizerische Jugendstrafprozessordnung vom 20. März 20093) und
+Art. 94 Abs. 2 der Verfassung des Kantons Appenzell A.Rh. vom 30. April
 19954),
 beschliesst:
 
@@ -36,12 +36,14 @@ ZPO, zur StPO und zur JStPO.
 
 Vorbehalten bleiben die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege5) im Verfahren vor dem Obergericht in Verwaltungssachen
 sowie die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil
-des Sozialversicherungsrechts6) im Verfahren vor dem Obergericht als kantonalem Versicherungsgericht.
+des Sozialversicherungsrechts6) im Verfahren vor dem Obergericht als
+kantonalem Versicherungsgericht.
 
 1)
 
 Zivilprozessordnung (ZPO; SR 272)
 Strafprozessordnung (StPO; SR 312.0)
+3)
 Jugendstrafprozessordnung (JStPO; SR 312.1)
 4)
 KV (bGS 111.1)
@@ -49,10 +51,9 @@ KV (bGS 111.1)
 VRPG (bGS 143.1)
 6)
 ATSG (SR 830.1)
-2)
-3)
-
+* vgl. Änderungstabelle am Schluss des Erlasses
 1173
+2)
 
 1
 
@@ -269,8 +270,8 @@ i)
 die Aufsicht über die Gerichtskanzlei,
 die Erstellung des Voranschlages,
 die jährliche Erstattung des Rechenschaftsberichts und der Jahresstatistik an das Obergericht,
-die Ausübung der Funktion des Arbeitgebers im Sinne von Art. 9 Abs.
-2 des Personalgesetzes1),
+die Ausübung der Funktion des Arbeitgebers im Sinne von
+Art. 9 Abs. 2 des Personalgesetzes1),
 die Zuweisung der Geschäfte an die Abteilungen und die Einzelrichter
 und Einzelrichterinnen zur Sicherstellung einer ausgeglichenen Arbeitslast,
 die Leitung der Gesamtgerichtssitzungen,
@@ -405,8 +406,8 @@ c)
 übt die Funktion des Zwangsmassnahmengerichtes in Erwachsenenund Jugendstrafsachen aus;
 beurteilt Übertretungen sowie Verbrechen und Vergehen, mit Ausnahme derer, für welche die Staatsanwaltschaft eine Freiheitsstrafe von
 mehr als einem Jahr1), eine Verwahrung nach Art. 64 StGB2), eine Behandlung nach Art. 59 Abs. 3 StGB oder, bei gleichzeitig zu widerrufenden bedingten Sanktionen, einen Freiheitsentzug von mehr als einem Jahr beantragt;
-leitet die Aussonderung von Informationen im Sinne von Art. 271 Abs.
-1 StPO.
+leitet die Aussonderung von Informationen im Sinne von
+Art. 271 Abs. 1 StPO.
 
 II. Obergericht
 Art. 18
@@ -505,9 +506,9 @@ Das Obergericht übt die Aufsicht in der Zivil- und Strafrechtspflege aus.
 
 Es sorgt für die ordnungsgemässe Abwicklung der Amtsübergaben bei den
 von ihm beaufsichtigten Behörden.
-Art. 23
+Art. 23 *
 
-f) Wählbarkeitsvoraussetzungen1)
+f) Wählbarkeitsvoraussetzungen
 
 1
 
@@ -525,12 +526,12 @@ c)
 d)
 
 entscheidet in zivilrechtlichen Angelegenheiten, für die eine einzige
-kantonale Instanz zuständig ist;2)
-ist unter Vorbehalt der Befugnisse des Einzelrichters oder der Einzelrichterin Berufungs- und Beschwerdeinstanz in der Zivilrechtspflege;3)
-ist Beschwerde- und Revisionsinstanz in der Schiedsgerichtsbarkeit;4)
-behandelt als Aufsichtsbehörde Beschwerden gemäss SchKG5) und
+kantonale Instanz zuständig ist;1)
+ist unter Vorbehalt der Befugnisse des Einzelrichters oder der Einzelrichterin Berufungs- und Beschwerdeinstanz in der Zivilrechtspflege;2)
+ist Beschwerde- und Revisionsinstanz in der Schiedsgerichtsbarkeit;3)
+behandelt als Aufsichtsbehörde Beschwerden gemäss SchKG4) und
 gemäss dem Bundesgesetz über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen
-Rechts6).
+Rechts5).
 
 Art. 25
 1
@@ -549,17 +550,15 @@ oder der Einzelrichterin des Kantonsgerichtes;
 
 1)
 
-Art. 23 in Kraft ab 01.06.2011.
 Art. 5–8 ZPO
 Art. 308 ff., Art. 319 ff. ZPO
-4)
+3)
 Art. 356 Abs. 1 lit. a ZPO
-5)
+4)
 SR 281.1
-6)
+5)
 SR 282.11
 2)
-3)
 
 9
 
@@ -582,14 +581,15 @@ a) Rechtsmittelinstanz
 1
 
 Das Obergericht ist Berufungs- und Beschwerdeinstanz in der allgemeinen
-Strafrechtspflege und in Jugendstrafsachen3), unter Vorbehalt der Befugnisse des Einzelrichters oder der Einzelrichterin.
+Strafrechtspflege und in Jugendstrafsachen 3), unter Vorbehalt der Befugnisse des Einzelrichters oder der Einzelrichterin.
 Art. 27
 
 b) Einzelrichter, Einzelrichterin
 
 1
 
-Der Einzelrichter oder die Einzelrichterin des Obergerichtes ist Beschwerdeinstanz gegenüber dem Einzelrichter oder der Einzelrichterin des Kantonsgerichtes als Zwangsmassnahmegericht.
+Der Einzelrichter oder die Einzelrichterin des Obergerichtes ist Beschwerdeinstanz gegenüber dem Einzelrichter oder der Einzelrichterin des
+Kantonsgerichtes als Zwangsmassnahmegericht.
 Art. 28
 1
 
@@ -618,9 +618,8 @@ Art. 393 ff. und Art. 398 ff. StPO, Art. 7 lit. c und d JStPO
 4)
 Art. 94 Abs. 1 lit. d KV
 5)
-Art. 57 BG über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG; SR
-830.1), Art. 73 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-(BVG; SR 831.40)
+Art. 57 BG über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG;
+SR 830.1), Art. 73 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG; SR 831.40)
 6)
 KVG (SR 832.10)
 7)
@@ -935,17 +934,16 @@ Der Kantonsrat setzt nach Anhörung des Obergerichtes die Stellenprozente der Vi
 
 Die Präsidien des Kantons- und des Obergerichtes werden mit Vollpensen
 ausgeübt.
+3
+
+Ein Teilpensum bei den Vizepräsidien umfasst mindestens 50 Stellenprozente. *
 
 15
 
 145.31
+Art. 46
 
 Ausserrhodische Gesetzessammlung
-
-3
-
-Ein Teilpensum bei den Vizepräsidien umfasst mindestens 50 Stellenprozente.1)
-Art. 46
 
 Nebenbeschäftigung
 
@@ -957,7 +955,7 @@ Vermittlerinnen dürfen in Appenzell Ausserrhoden nicht als Anwalt oder Anwälti
 Art. 47
 1
 
-Ist ein Ausstandsgrund2) streitig, so entscheidet:
+Ist ein Ausstandsgrund1) streitig, so entscheidet:
 
 a)
 
@@ -991,22 +989,21 @@ Ordentliche Zusammensetzung
 1
 
 Die Gerichte haben in der ordentlichen Zusammensetzung Recht zu sprechen.
+2
+
+Lässt sich eine Abteilung mit den ihr zugeteilten Mitgliedern und Ersatzmitgliedern nicht oder nicht vollständig besetzen, so wird sie aus der Zahl der
+übrigen Richter oder Richterinnen bestellt oder ergänzt.
+
 1)
-2)
 
 16
 
-Art. 45 Abs. 3 in Kraft ab 01.06.2011.
 vgl. Art. 45 ff. ZPO, Art. 56 ff. StPO, Art. 3 JStPO, Art. 8 G über die Verwaltungsrechtspflege (VRPG; bGS 143.1)
 
 Ausserrhodische Gesetzessammlung
 
 145.31
 
-2
-
-Lässt sich eine Abteilung mit den ihr zugeteilten Mitgliedern und Ersatzmitgliedern nicht oder nicht vollständig besetzen, so wird sie aus der Zahl der
-übrigen Richter oder Richterinnen bestellt oder ergänzt.
 3
 
 Die Zusammensetzung des Gerichtes ist den Parteien nach Einleitung des
@@ -1059,6 +1056,10 @@ Unzuständiges Gericht
 
 Eingaben an ein unzuständiges Gericht werden an die zuständige Behörde
 überwiesen, sofern diese bekannt ist. Der Absender ist zu benachrichtigen.
+2
+
+Hat das Gericht Zweifel an seiner Zuständigkeit, so kann es einen Meinungsaustausch mit jenem Gericht oder jener Behörde pflegen, dessen oder
+deren Zuständigkeit in Frage kommen kann.
 
 17
 
@@ -1066,10 +1067,6 @@ Eingaben an ein unzuständiges Gericht werden an die zuständige Behörde
 
 Ausserrhodische Gesetzessammlung
 
-2
-
-Hat das Gericht Zweifel an seiner Zuständigkeit, so kann es einen Meinungsaustausch mit jenem Gericht oder jener Behörde pflegen, dessen oder
-deren Zuständigkeit in Frage kommen kann.
 3
 
 Bleibt die Zuständigkeit unklar, tritt das Gericht auf die Streitsache nicht
@@ -1106,8 +1103,8 @@ d)
 e)
 f)
 
-vor den Schlichtungsbehörden mit Ausnahme von Art. 203 Abs. 3
-ZPO;
+vor den Schlichtungsbehörden mit Ausnahme von
+Art. 203 Abs. 3 ZPO;
 in Prozessen aus Ehe-, Verwandtschafts-, Erwachsenenschutz- und
 Partnerschaftsrecht;
 vor dem Zwangsmassnahmegericht;
@@ -1124,6 +1121,7 @@ Die Parteien können auf eine mündliche öffentliche Verhandlung verzichten.
 
 Der oder die Vorsitzende kann im Falle des Ausschlusses der Öffentlichkeit
 einzelne Personen zulassen, wenn ein begründetes Interesse geltend gemacht wird und aus ihrer Anwesenheit keine Nachteile erwachsen.
+
 1)
 2)
 3)
@@ -1326,8 +1324,8 @@ Ausserrhodische Gesetzessammlung
 
 Das mit dem Verfahren befasste Gericht oder der Einzelrichter oder die
 Einzelrichterin des Kantonsgerichtes bei Einreichung des Gesuchs vor Eintritt der Rechtshängigkeit können in anderen Angelegenheiten den Parteien
-auf gemeinsamen Antrag eine unentgeltliche Mediation bewilligen. Die Art.
-117 ff. ZPO sind sinngemäss anwendbar.
+auf gemeinsamen Antrag eine unentgeltliche Mediation bewilligen. Die
+Art. 117 ff. ZPO sind sinngemäss anwendbar.
 3
 
 Die beauftragten Mediatoren oder Mediatorinnen haben über eine genügende Ausbildung zu verfügen. Das Obergericht legt die Kriterien der genügenden Ausbildung fest.
@@ -1532,8 +1530,8 @@ Anzeigerecht der Sozialhilfe- und weiterer Behörden
 
 Sozialhilfe- und weitere Behörden, welche Berechtigte unterstützen, und
 die Behörden des Erwachsenen- und Kindesschutzes sind zum Strafantrag
-wegen Vernachlässigung der Unterhaltspflichten im Sinne von Art. 217 Abs.
-2 StGB befugt.
+wegen Vernachlässigung der Unterhaltspflichten im Sinne von
+Art. 217 Abs. 2 StGB befugt.
 Art. 81
 
 Nachträgliche, nicht den Gerichten übertragene Entscheide
@@ -1547,7 +1545,7 @@ Bundesrechtliche Ordnungsbussen
 
 1
 
-In den durch die Gesetzgebung des Bundes vorgesehenen Fällen2) ist die
+In den durch die Gesetzgebung des Bundes vorgesehenen Fällen 2) ist die
 Kantonspolizei befugt, selber eine Busse zu verhängen und einzuziehen.
 
 1)
@@ -1656,7 +1654,9 @@ a) Vor nachträglichen Entscheiden des Gerichts
 1
 
 Die Vollzugsbehörde kann eine Person vor oder mit der Einleitung eines
-Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides gemäss Art. 363 ff. StPO in Sicherheitshaft setzen, wenn eine hinreichende Wahrscheinlichkeit besteht, dass es zur Rückversetzung in den Straf- oder Massnahmenvollzug oder zur Anordnung des Vollzugs einer freiheitsentziehenden Massnahme oder der Freiheitsstrafe kommt und
+Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides gemäss Art. 363 ff. StPO in Sicherheitshaft setzen, wenn eine hinreichende
+Wahrscheinlichkeit besteht, dass es zur Rückversetzung in den Straf- oder
+Massnahmenvollzug oder zur Anordnung des Vollzugs einer freiheitsentziehenden Massnahme oder der Freiheitsstrafe kommt und
 a)
 
 die Öffentlichkeit erheblich gefährdet ist,
@@ -1693,8 +1693,8 @@ Fluchtgefahr vorliegt.
 
 Soll eine Person in Haft bleiben, beantragt die Vollzugsbehörde spätestens
 innert fünf Tagen nach der Festnahme beim Zwangsmassnahmengericht die
-Anordnung von Sicherheitshaft. Für das Verfahren sind Art. 222 und 229 ff.
-StPO sinngemäss anwendbar.
+Anordnung von Sicherheitshaft. Für das Verfahren sind Art. 222 und
+229 ff. StPO sinngemäss anwendbar.
 3
 
 Erfährt die Vollzugsbehörde nach der Einleitung eines Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides von Haftgründen gemäss Abs. 1, beantragt sie der Verfahrensleitung die Anordnung von Sicherheitshaft.
@@ -2003,3 +2003,73 @@ Die Referendumsfrist ist am 16. November 2010 unbenützt abgelaufen (RRB vom
 2)
 
 32
+
+Ausserrhodische Gesetzessammlung
+
+145.31
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+13.09.2010
+
+Inkrafttreten
+01.06.2011
+
+Element
+Art. 45 Abs. 3
+
+Änderung
+eingefügt
+
+13.09.2011
+
+01.06.2011
+
+Art. 23
+
+eingefügt
+
+Lf. Nr. / Abl.
+1173 / Abl.
+2010, S. 1124,
+1419
+1173 / Abl.
+2010, S. 1124,
+1419
+
+33
+
+145.31
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 23
+
+Beschluss
+13.09.2011
+
+Inkrafttreten
+01.06.2011
+
+Änderung
+eingefügt
+
+Art. 45 Abs. 3
+
+13.09.2010
+
+01.06.2011
+
+eingefügt
+
+34
+
+Lf. Nr. / Abl.
+1173 / Abl.
+2010, S. 1124,
+1419
+1173 / Abl.
+2010, S. 1124,
+1419
