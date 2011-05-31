@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.1"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/120730/fr"
+version: "2011-06-01"
+source: "https://www.lexfind.ch/tolv/120742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21847"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ format: "pdf"
 Ordonnance cantonale
 sur la mensuration officielle (OCMO)
 Le Conseil-exécutif du canton de Berne,
-vu les articles 32, 4e alinéa, 44, 3e alinéa et 46 de la loi du 15 janvier 1996 sur la mensuration officielle
-[RSB 215.341] (LMO),
+vu les articles 32, 4e alinéa, 44, 3e alinéa et 46 de la loi du 15 janvier 1996 sur la mensuration officielle [RSB
+215.341] (LMO),
 sur proposition de la Direction des travaux publics, des transports et de l'énergie,
 arrête:
 I. Mise à jour permanente et gestion des données de la mensuration officielle
-Article premier
+Art. 1
 Tâches
 1 Le géomètre conservateur ou la géomètre conservatrice
 
@@ -30,13 +30,13 @@ assure la mise à jour permanente des éléments de la mensuration officielle;
 
 b
 
-exécute les mandats relatifs aux modifications des limites de biens-fonds et à la pose ou au
-rétablissement des signes de démarcation;
+exécute les mandats relatifs aux modifications des limites de biens-fonds et à la pose ou au rétablissement
+des signes de démarcation;
 
 c
 
-permet la consultation des données de la mensuration officielle et en remet, sur demande, des
-extraits et des restitutions;
+permet la consultation des données de la mensuration officielle et en remet, sur demande, des extraits et
+des restitutions;
 
 d
 
@@ -52,92 +52,88 @@ archive les extraits destinés à la tenue du registre foncier et la documentati
 
 g
 
-communique à l'Office de l'information géographique [Teneur du 26. 1. 2005] de la Direction des
-travaux publics, des transports et de l'énergie toute modification représentable dans le plan
-d'ensemble du catalogue des données ainsi que toute remise de données soumise à
-émoluments.
+communique à l'Office de l'information géographique [Teneur du 26. 1. 2005] de la Direction des travaux
+publics, des transports et de l'énergie toute modification représentable dans le plan d'ensemble du
+catalogue des données ainsi que toute remise de données soumise à émoluments.
 
-2 Il ou elle se procure les ressources personnelles et matérielles nécessaires à l'accomplissement de ses
+2 Il ou elle se procure les ressources personnelles et matérielles nécessaires à l'accomplissement de ses tâches.
 
-tâches. Les données numériques doivent pouvoir être reprises, traitées et remises par le biais de
-l'interface de la mensuration officielle.
-3 La commune met à la disposition du géomètre conservateur ou de la géomètre conservatrice les
+Les données numériques doivent pouvoir être reprises, traitées et remises par le biais de l'interface de la
+mensuration officielle.
+3 La commune met à la disposition du géomètre conservateur ou de la géomètre conservatrice les éléments de la
 
-éléments de la mensuration officielle qui lui sont nécessaires.
+mensuration officielle qui lui sont nécessaires.
 Art. 2
 Obligations du géomètre conservateur et de la géomètre conservatrice
 a Principe
-1 Le géomètre conservateur ou la géomètre conservatrice est tenue de s'acquitter de ses tâches
+1 Le géomètre conservateur ou la géomètre conservatrice est tenue de s'acquitter de ses tâches conformément aux
 
-conformément aux prescriptions et dans les délais.
-2 Il ou elle met à jour au moins une fois l'an les modifications de bâtiments relevant de la couche
+prescriptions et dans les délais.
+2 Il ou elle met à jour au moins une fois l'an les modifications de bâtiments relevant de la couche d'information
 
-d'information «couverture du sol».
+«couverture du sol».
 3 Il ou elle est tenue d'assumer les mandats portant sur des tâches qui relèvent de sa compétence.
-4 Il ou elle a le droit de refuser des mandats si l'avance de frais prévue par l'article 39 LMO [RSB 215.341]
+4 Il ou elle a le droit de refuser des mandats si l'avance de frais prévue par l'article 39 LMO [RSB 215.341] n'est pas
 
-n'est pas accordée.
+accordée.
 Art. 3
 b Obligation de se récuser
-1 Dans l'accomplissement de ses tâches, le géomètre conservateur ou la géomètre conservatrice se
+1 Dans l'accomplissement de ses tâches, le géomètre conservateur ou la géomètre conservatrice se récuse s'il ou
 
-récuse s'il ou elle a un intérêt personnel dans l'affaire ou pourrait apparaître comme prévenue pour
-d'autres raisons.
-
+elle a un intérêt personnel dans l'affaire ou pourrait apparaître comme prévenue pour d'autres raisons.
 2 Dans ces cas, il ou elle transmet le dossier à son suppléant ou à sa suppléante.
 
 Art. 4
 c Direction personnelle
-1 Le géomètre conservateur ou la géomètre conservatrice dirige personnellement les travaux. Leur
+1 Le géomètre conservateur ou la géomètre conservatrice dirige personnellement les travaux. Leur délégation à des
 
-délégation à des tiers indépendants nécessite l'accord de l'Office de l'information géographique [Teneur du
-26. 1. 2005].
-2 Il ou elle répond des activités des employés ou des tiers indépendants mandatés comme s'il s'agissait
+tiers indépendants nécessite l'accord de l'Office de l'information géographique [Teneur du 26. 1. 2005] .
+2 Il ou elle répond des activités des employés ou des tiers indépendants mandatés comme s'il s'agissait des siennes
 
-des siennes propres.
+propres.
 Art. 5
 d Suppléance
-En cas d'absence de plus de deux semaines, il convient de confier la suppléance à un ingénieur géomètre
-ou à une ingénieure géomètre brevetée.
+En cas d'absence de plus de deux semaines, il convient de confier la suppléance à un ingénieur géomètre ou à une
+ingénieure géomètre brevetée.
 Art. 6
 e Erreurs et lacunes du catalogue des données
-1 Le géomètre conservateur ou la géomètre conservatrice est tenue de rectifier à ses frais les erreurs qu'il
+1 Le géomètre conservateur ou la géomètre conservatrice est tenue de rectifier à ses frais les erreurs qu'il ou elle a
 
-ou elle a commises dans le catalogue des données. L'Office de l'information géographique [Teneur du 26.
-1. 2005] et la commune peuvent impartir des délais à cet effet.
-2 Le géomètre conservateur ou la géomètre conservatrice qui constate, dans le catalogue des données,
+commises dans le catalogue des données. L'Office de l'information géographique [Teneur du 26. 1. 2005] et la
+commune peuvent impartir des délais à cet effet.
+2 Le géomètre conservateur ou la géomètre conservatrice qui constate, dans le catalogue des données, des erreurs
 
-des erreurs qu'il ou elle n'a pas commises en avisera la commune et l'Office de l'information géographique
-[Teneur du 26. 1. 2005] .
-3 La suppression d'erreurs de la couche d'information «biens-fonds» nécessite toujours l'accord des
+qu'il ou elle n'a pas commises en avisera la commune et l'Office de l'information géographique [Teneur du 26. 1.
+2005].
+3 La suppression d'erreurs de la couche d'information «biens-fonds» nécessite toujours l'accord des propriétaires
 
-propriétaires fonciers concernés.
+fonciers concernés.
 Art. 7
 f Assurance responsabilité civile professionnelle
-Le géomètre conservateur ou la géomètre conservatrice est tenue de contracter une assurance
-responsabilité civile professionnelle.
+Le géomètre conservateur ou la géomètre conservatrice est tenue de contracter une assurance responsabilité civile
+professionnelle.
 Art. 8
 g Endommagement et destruction d'éléments de la mensuration officielle
-1 Le canton répond de l'endommagement et de la destruction d'éléments de la mensuration officielle suite
+1 Le canton répond de l'endommagement et de la destruction d'éléments de la mensuration officielle suite à un
 
-à un incendie ou à des sinistres causés par les éléments naturels. Il s'assure contre ces risques pour les
-frais de réparation.
-2 Le géomètre conservateur ou la géomètre conservatrice répond des autres dommages. Il ou elle peut
+incendie ou à des sinistres causés par les éléments naturels. Il s'assure contre ces risques pour les frais de
+réparation.
+2 Le géomètre conservateur ou la géomètre conservatrice répond des autres dommages. Il ou elle peut conclure
 
-conclure une assurance à cet effet.
+une assurance à cet effet.
 Art. 9
 h Remise de l'uvre cadastrale après expiration du contrat
-Une fois le contrat expiré, le géomètre conservateur ou la géomètre conservatrice transmet les éléments
-de l'œuvre cadastrale à son successeur ou à sa successeuse selon les instructions de l'Office de
-l'information géographique [Teneur du 26. 1. 2005] .
+Une fois le contrat expiré, le géomètre conservateur ou la géomètre conservatrice transmet les éléments de l'œuvre
+cadastrale à son successeur ou à sa successeuse selon les instructions de l'Office de l'information géographique
+[Teneur du 26. 1. 2005] .
 Art. 10
 Indemnités
 1 La commune indemnise le géomètre conservateur ou la géomètre conservatrice compétente pour
 
 a
 
-l'entretien des éléments de la mensuration officielle et la conservation des données (sans les
-points fixes planimétriques et altimétriques 1 et 2 ni le plan d'ensemble),
+l'entretien des éléments de la mensuration officielle et la conservation des données (sans les points fixes
+planimétriques et altimétriques 1 et 2 ni le plan d'ensemble),
 
 b
 
@@ -145,17 +141,17 @@ la fourniture de renseignements généraux,
 
 c
 
-les avis transmis à l'Office de l'information géographique [Teneur du 26. 1. 2005] concernant la
-mise à jour du plan d'ensemble,
+les avis transmis à l'Office de l'information géographique [Teneur du 26. 1. 2005] concernant la mise à jour
+du plan d'ensemble,
 
 d
 
 les dépenses causées par la remise des données en vue de la sauvegarde de ces dernières
 conformément à l'article 11, 3e alinéa.
 
-2 Au surplus, le géomètre conservateur ou la géomètre conservatrice est indemnisée par le biais des
+2 Au surplus, le géomètre conservateur ou la géomètre conservatrice est indemnisée par le biais des émoluments
 
-émoluments qu'il ou elle perçoit pour ses travaux.
+qu'il ou elle perçoit pour ses travaux.
 Art. 11
 Relations avec l'Office de l'information géographique [Teneur du 26. 1. 2005]
 1 Au mois de janvier, le géomètre conservateur ou la géomètre conservatrice fait un rapport à l'Office de
@@ -164,94 +160,94 @@ l'information géographique [Teneur du 26. 1. 2005] sur l'activité exercée dur
 2 Les éléments de la mensuration officielle sont en tout temps à la disposition de l'Office de l'information
 
 géographique [Teneur du 26. 1. 2005] et de ses organes pour être consultés.
-3 L'Office de l'information géographique [Teneur du 26. 1. 2005] peut sauvegarder périodiquement les
+3 L'Office de l'information géographique [Teneur du 26. 1. 2005] peut sauvegarder périodiquement les données de la
 
-données de la mensuration officielle.
+mensuration officielle.
 Art. 12
 Relations avec le bureau du registre foncier
-1 Le géomètre conservateur ou la géomètre conservatrice et le bureau du registre foncier se prêtent
+1 Le géomètre conservateur ou la géomètre conservatrice et le bureau du registre foncier se prêtent mutuellement
 
-mutuellement assistance. Ils fournissent gratuitement les renseignements nécessaires à
-l'accomplissement de leurs tâches.
-2 Le géomètre conservateur ou la géomètre conservatrice veille à ce que la couche d'information «biens-
+assistance. Ils fournissent gratuitement les renseignements nécessaires à l'accomplissement de leurs tâches.
+2 Le géomètre conservateur ou la géomètre conservatrice veille à ce que la couche d'information «biens-fonds»
 
-fonds» concorde avec le registre foncier. Les données de la première ne peuvent être modifiées à titre
-définitif qu'après avoir été inscrites au second.
-3 Au surplus, les relations entre le géomètre conservateur ou la géomètre conservatrice et le bureau du
+concorde avec le registre foncier. Les données de la première ne peuvent être modifiées à titre définitif qu'après
+avoir été inscrites au second.
+3 Au surplus, les relations entre le géomètre conservateur ou la géomètre conservatrice et le bureau du registre
 
-registre foncier sont régies par les instructions de la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques et de la Direction des travaux publics, des transports et de l'énergie.
-4 Le Conseil-exécutif tranche en dernière instance cantonale [Teneur du 29. 10. 2008] les litiges survenant
+foncier sont régies par les instructions de la Direction de la justice, des affaires communales et des affaires
+ecclésiastiques et de la Direction des travaux publics, des transports et de l'énergie.
+4 Le Conseil-exécutif tranche en dernière instance cantonale [Teneur du 29. 10. 2008] les litiges survenant entre le
 
-entre le géomètre conservateur ou la géomètre conservatrice et le bureau du registre foncier.
+géomètre conservateur ou la géomètre conservatrice et le bureau du registre foncier.
 Art. 12a [Introduit le 9. 8. 2000]
 Réquisition d'inscription et suppression des affaires en cours
-1 L'inscription au registre foncier des affaires en cours relevant de la couche d'information «biens-fonds»
+1 L'inscription au registre foncier des affaires en cours relevant de la couche d'information «biens-fonds» doit être
 
-doit être requise dans l'année qui suit l'établissement de l'acte de mutation. Le géomètre conservateur ou
-la géomètre conservatrice renseigne le mandant ou la mandante à ce sujet.
-2 Le bureau [Teneur du 14. 10. 2009] du registre foncier peut, pour de justes motifs, prolonger le délai de
+requise dans l'année qui suit l'établissement de l'acte de mutation. Le géomètre conservateur ou la géomètre
+conservatrice renseigne le mandant ou la mandante à ce sujet.
+2 Le bureau [Teneur du 14. 10. 2009] du registre foncier peut, pour de justes motifs, prolonger le délai de réquisition
 
-réquisition d'inscription sur demande du mandant ou de la mandante, ou, à défaut, du propriétaire foncier
-ou de la propriétaire foncière. La demande de prolongation doit être adressée par écrit au bureau [Teneur
-du 14. 10. 2009] du registre foncier compétent avant l'échéance du délai d'une année.
-3 Sur injonction du bureau [Teneur du 14. 10. 2009] du registre foncier, le géomètre conservateur ou la
+d'inscription sur demande du mandant ou de la mandante, ou, à défaut, du propriétaire foncier ou de la propriétaire
+foncière. La demande de prolongation doit être adressée par écrit au bureau [Teneur du 14. 10. 2009] du registre
+foncier compétent avant l'échéance du délai d'une année.
+3 Sur injonction du bureau [Teneur du 14. 10. 2009] du registre foncier, le géomètre conservateur ou la géomètre
 
-géomètre conservatrice annule les affaires en cours n'ayant fait l'objet d'aucune réquisition d'inscription
-dans le délai prescrit ou prolongé.
-4 Les frais d'annulation de la mutation et de rétablissement éventuel de l'abornement antérieur sont
+conservatrice annule les affaires en cours n'ayant fait l'objet d'aucune réquisition d'inscription dans le délai prescrit
+ou prolongé.
+4 Les frais d'annulation de la mutation et de rétablissement éventuel de l'abornement antérieur sont supportés par le
 
-supportés par le mandant ou la mandante.
+mandant ou la mandante.
 II. Communes disposant de leur propre service de mensuration
 Art. 13
 Dispositions applicables par analogie
-Les dispositions de la présente ordonnance s'appliquent par analogie aux communes disposant de leur
-propre service de mensuration.
+Les dispositions de la présente ordonnance s'appliquent par analogie aux communes disposant de leur propre
+service de mensuration.
 Art. 14
 Emoluments perçus pour les autorisations d'utilisation commerciale
-Les communes disposant de leur propre service de mensuration remettent annuellement à l'Office de
-l'information géographique [Teneur du 26. 1. 2005] , jusqu'au 15 janvier de l'année suivante, la moitié des
-émoluments perçus pour les autorisations d'utilisation commerciale d'extraits et de restitutions de la
+Les communes disposant de leur propre service de mensuration remettent annuellement à l'Office de l'information
+géographique [Teneur du 26. 1. 2005] , jusqu'au 15 janvier de l'année suivante, la moitié des émoluments perçus pour
+les autorisations d'utilisation commerciale d'extraits et de restitutions de la mensuration officielle (art. 44, 2e al. LMO
+[RSB 215.341]). Cette règle ne s'applique pas aux émoluments qui ne sont pas pris en compte pour déterminer le
+montant à verser à la Confédération.
+III. Emoluments pour les travaux exécutés par le géomètre conservateur ou la géomètre conservatrice
 
-mensuration officielle (art. 44, 2e al. LMO [RSB 215.341]). Cette règle ne s'applique pas aux émoluments
-qui ne sont pas pris en compte pour déterminer le montant à verser à la Confédération.
-III. Tarif des travaux exécutés par le géomètre conservateur ou la géomètre conservatrice
-Art. 15
+[Teneur du 2. 3. 2011]
+
+Art. 15 [Teneur du 2. 3. 2011]
 Calcul
-1 Les émoluments et les indemnités se calculent en multipliant le nombre de points conformément à
+1 Les émoluments pour les travaux exécutés par le géomètre conservateur ou la géomètre conservatrice sont
 
-l'annexe par la valeur du point.
-2 Le tarif constitue un maximum. Il convient de le baisser lorsque l'indemnité à verser est manifestement
+calculés en multipliant le nombre de points de l'annexe 1 par la valeur du point.
+2 Les émoluments calculés selon l'alinéa 1 doivent être réduits si leurs montants sont manifestement
 
-disproportionnée par rapport aux prestations fournies.
-3 Le tarif ne comprend pas la taxe sur la valeur ajoutée.
+disproportionnés par rapport au travail accompli effectivement pour fournir les prestations.
+3 Les émoluments ne comprennent pas la taxe sur la valeur ajoutée.
 
 Art. 16
 Valeur du point
 1 La valeur du point (P) se calcule comme suit:
 
-P = 1,10 *(0,2 + 0,8 *Indice national des prix à la consommation d'octobre de l'année écouléeIndice
-national des prix à la consommation d'octobre 1995 (102,8)) francs
-2 L'Office de l'information géographique [Teneur du 26. 1. 2005] communique chaque année au 1er janvier
+P = 1,10 *(0,2 + 0,8 *Indice national des prix à la consommation d'octobre de l'année écouléeIndice national des prix
+à la consommation d'octobre 1995 (102,8)) francs
+2 L'Office de l'information géographique [Teneur du 26. 1. 2005] communique chaque année au 1er janvier la valeur
 
-la valeur déterminante du point.
+déterminante du point.
 IV. Dispositions finales
 Art. 17
 Contrats de mise à jour existants
-L'entrée en vigueur de la présente ordonnance annule les contrats de mise à jour conclus entre les
-arrondissements de mise à jour et les géomètres d'arrondissement (art. 48 LMO [RSB 215.341]).
+L'entrée en vigueur de la présente ordonnance annule les contrats de mise à jour conclus entre les arrondissements
+de mise à jour et les géomètres d'arrondissement (art. 48 LMO [RSB 215.341]).
 Art. 18
 Abrogation de textes législatifs
 Les textes législatifs suivants sont abrogés:
 a
 
-ordonnance du 23 janvier 1974 sur le tarif des honoraires pour la conservation des documents
-cadastraux;
+ordonnance du 23 janvier 1974 sur le tarif des honoraires pour la conservation des documents cadastraux;
 
 b
 
-ordonnance du 6 juillet 1994 concernant la compétence d'autoriser l'utilisation commerciale des
-données de la mensuration officielle.
+ordonnance du 6 juillet 1994 concernant la compétence d'autoriser l'utilisation commerciale des données
+de la mensuration officielle.
 
 Art. 19
 Entrée en vigueur
@@ -260,11 +256,55 @@ Berne, 5 mars 1997
 Au nom du Conseil-exécutif,
 le président: Lauri
 le chancelier: Nuspliger
-Annexe
-(art. 15)
-Tarif applicable aux travaux des géomètres conservateurs et géomètres conservatrices
+Annexe 1 [Teneur du 2. 3. 2011]
+à l'article 15, alinéa 1
 1. Positions du tarif
 1.1 Unités de prix
+–
+
+A4/A3
+
+Format du plan: A4 ou A3
+
+–
+
+>A3
+
+Format du plan: supérieur à A3
+
+–
+
+BAT
+
+Bâtiment
+
+–
+
+CERTIF
+
+Certificat de conformité
+
+–
+
+COMM
+
+Commune
+
+–
+
+FICH
+
+Fichier informatique relatif à un
+extrait d'un seul tenant et aux
+spécifications uniformes sur le
+périmètre concerné
+
+–
+
+IMM
+
+Immeuble
+
 –
 
 MANDAT
@@ -273,11 +313,27 @@ Mandat
 
 –
 
+Mo
+
+Mégaoctet
+
+–
+
+NOM
+
+Nom
+
+–
+
+PCE
+
+Pièce
+
+–
+
 PF
 
 Point fixe
-
-–
 
 PL
 
@@ -291,27 +347,21 @@ Point limite auxiliaire
 
 –
 
-PT
-
-Point
-
-–
-
 PLAN
 
 Plan
 
 –
 
-PARC
+PT
 
-Parcelle
+Point
 
 –
 
-SPART
+REPERT
 
-Surface partielle
+Répertoire
 
 –
 
@@ -321,3019 +371,2923 @@ Surface de nature
 
 –
 
-PCE
+SPART
 
-Pièce
-
-FICH
-
-Fichier informatique relatif à un
-extrait d'un seul tenant et aux
-spécifications uniformes sur le
-périmètre concerné
-
-–
-
-A4/A3
-
-Format du plan: A4/A3
-
-–
-
->A3
-
-Format du plan: plus grand que
-A3
-
-–
-
-ATTEST
-
-Attestation d'exactitude
-
-–
-
-COMM
-
-Commune
-
-–
-
-SG
-
-Mensurations semi-graphiques
-
-–
-
-NP
-
-Mensurations partiellement
-numériques
-
-–
-
-CN
-
-Mensurations complètement
-numériques
+Surface partielle
 
 1.2 Points
-Position du
-tarif
+Unités
+de prix
+
+Positions du tarif
 
 Prestations
 
-331
+1
 
-Travaux de terrain
+MANDAT
 
-3311
+10
 
-Points fixes
-planimétriques 3
-(PFP3)
+Mutation de limite avec MANDAT
+travaux de terrain
+Préparatifs administratifs,
+travaux techniques
+préalables aux travaux de
+terrain et de bureau,
+travaux techniques et
+administratifs de clôture,
+actualisation du jeu de
+données GRUDA-MO.
 
-3311
+10.1
 
-.1
-
-PFP3 existants
-
-3311
-
-.11
-
-Recherche de PFP3
-existants ou détruits y
-compris signalisation
-comme visées de
-rattachement
-
-.111
-
-Recherche sans
-moyens auxiliaires
-
-Unités
-
-PF
-
-SG
-
-NP
-
-CN
-
-Points
-
-Points
-
-Points
-
-19.9
-
-19.9
-
-19.9
-
-3311
-
-3311
-
-.112
-
-Recherche par des
-PF
-moyens auxiliaires
-(ruban, instrument,
-etc.) Lorsqu'une
-recherche à
-l'instrument est
-nécessaire, la
-position 3311.14 est
-ajoutée. Les positions
-.111 et .112 ne
-peuvent pas être
-cumulées.
-
-39.9
-
-39.9
-
-39.9
-
-.12
-
-Rétablissement de
-PFP3 manquants y
-compris contrôle et
-évaluation des écarts
-éventuels; les
-stationnements
-nécessaires sont
-décomptés sous
-position 3311.14. Les
-positions .11 et .12 ne
-peuvent pas être
-cumulées.
-
-.121
-
-Implantation à
-l'instrument
-
-PF
-
-78.7
-
-78.7
-
-78.7
-
-.122
-
-A partir des
-repérages
-excentriques
-
-PF
-
-63
-
-63
-
-63
-
-.13
-
-Contrôle de PFP3
-existants
-
-.131
-
-Contrôle par des
-moyens simples
-
-PF
-
-31.5
-
-31.5
-
-31.5
-
-.132
-
-Contrôle à
-PF
-l'instrument à partir
-de points fixes voisins
-par PFP3 contrôlé.
-Les stationnements
-nécessaires sont
-décomptés sous
-position 3311.14.
-
-31.5
-
-31.5
-
-31.5
-
-.133
-
-Contrôle dans le
-cadre de visites
-périodiques y compris
-compléments ou
-nouveau dessin de la
-fiche signalétique
-– point avec ou sans PF
-repérage central
-
-37.7
-
-37.7
-
-37.7
-
-– point avec repérage PF
-excentrique
-
-63
-
-63
-
-63
-
-– levés
-PF
-tachéométriques pour
-la fiche signalétique
-
-63
-
-63
-
-63
-
-.134
-
-Contrôle par station
-libre Décompté sous
-position 3311.14,
-mise en station
-
-3311
-
-.14
-
-Mise en station y
-PF
-compris les mesures
-nécessaires pour
-levés de contrôle
-et/ou de détail ou
-implantation
-
-3311
-
-.15
-
-Détermination
-altimétrique (d'un
-PFP3 ayant subi une
-modification de
-l'altitude) y compris
-contrôle
-
-.151
-
-Par nivellement
-géométrique
-
-.152
-
-Par nivellement
-tachéométrique La
-mise en station est
-décomptée
-séparément selon la
-position 3311.14
-
-3311
-
-.2
-
-Nouveau PFP3
-
-3311
-
-.21
-
-Reconnaissance y
-compris piquetage,
-mise à jour de
-l'esquisse de
-mutation
-
-3311
-
-.22
-
-Mise en station y
-compris mesure
-(avec ou sans les
-altitudes) Mesures
-dans les 2 positions
-
-.221
-
-Sur un point de
-rattachement
-
-3311
-
-–
-
-–
-
-–
-
-59.8
-
-59.8
-
-59.8
-
-PF
-
-94.3
-
-94.3
-
-94.3
-
-PF
-
-19.9
-
-19.9
-
-19.9
-
-PF
-
-63
-
-63
-
-63
-
-PF
-
-79.7
-
-79.7
-
-79.7
-
-.222
-
-Sur un nouveau point PF
-
-79.7
-
-79.7
-
-79.7
-
-.23
-
-Mesure d'un repérage PF
-excentrique
-
-59.8
-
-59.8
-
-59.8
-
-12
-
-12
-
-12
-
-3312
-
-–
-
-Points limites (PL)
-
-3312
-
-.1
-
-PL existants
-
-3312
-
-.11
-
-Recherche de PL
-existants ou détruits
-
-.111
-
-Recherche sans
-moyens auxiliaires
-
-PL
-
-.112
-
-Recherche par des
-PL
-moyens auxiliaires
-(ruban, instrument,
-etc.) Lorsqu'une
-recherche à
-l'instrument est
-nécessaire, la
-position 3311.14 est
-ajoutée. Les positions
-.111 et .112 ne
-peuvent pas être
-cumulées.
-
-24
-
-24
-
-24
-
-3312
-
-.12
-
-Rétablissement de PL PL
-manquants
-y compris contrôle et
-évaluation des écarts
-éventuels
-Les positions .11 et
-.12 ne peuvent pas
-être cumulées.
-
-37.7
-
-37.7
-
-37.7
-
-3312
-
-.13
-
-Contrôle de PL
-PL
-existants (seulement
-s'ils sont nécessaires
-à la mutation) à l'aide
-de mesures de
-contrôle ou par
-implantation
-
-15.7
-
-15.7
-
-15.7
-
-3312
-
-.2
-
-Nouveaux PL
-
-3312
-
-.21
-
-Piquetage
-
-.211
-
-Détermination directe PL
-d'un PL, non liée à
-des conditions
-
-19.9
-
-19.9
-
-19.9
-
-.212
-
-Implantations liées à
-des conditions à
-l'aide de moyens
-simples, mais sans
-calcul
-
-PL
-
-47.8
-
-47.8
-
-47.8
-
-.213
-
-Implantation à partir
-d'éléments
-préalablement
-calculés y compris
-contrôle (un levé
-éventuel ne sert que
-de contrôle et est
-compris dans la
-position; pas de
-nouveau calcul).
-Le levé préalable de
-points d'ajustage,
-nécessaire à la
-réalisation de cette
-position, est
-décompté avec les
-positions
-correspondantes du
-tarif.
-
-PL
-
-37.7
-
-37.7
-
-37.7
-
-PLX
-
-79.7
-
-79.7
-
-79.7
-
-Levé des PL
-déterminés selon
-3312.211 et .212 y
-compris contrôle
-
-PL
-
-19.9
-
-19.9
-
-19.9
-
-.222
-
-Levé des points
-limites auxiliaires
-(PLX) y compris
-contrôle
-
-PLX
-
-19.9
-
-19.9
-
-19.9
-
-3312
-
-.3
-
-PL supprimés
-
-3312
-
-.31
-
-Evacuation des points –
-supprimés voir sous
-matérialisation
-
-–
-
-–
-
-–
-
-3312
-
-.214
-
-Détermination du
-tracé de la limite à
-l'intérieur des
-bâtiments (murs
-mitoyens)
-
-.22
-
-Mesures
-
-.221
-
-3313
-
-Situation (y compris
-bâtiments)
-
-3313
-
-.1
-
-Nouveaux éléments
-de situation
-
-3313
-
-.11
-
-Levé et mesurage
-
-.111
-
-Levé ou mesurage de PT
-points de situation
-et/ou de bâtiments y
-compris le relevé de
-la couverture du sol,
-du type de bâtiment
-et des numéros de
-police et d'assurance
-
-8
-
-8
-
-8
-
-.112
-
-Levé double de points PT
-de situation et/ou de
-bâtiments y compris
-le relevé de la
-couverture du sol, du
-type de bâtiment et
-des numéros de
-police et d'assurance
-
-12
-
-12
-
-12
-
-332
-
-Travaux de bureau
-
-3320
-
-Préparation
-
-3320
-
-.1
-
-Préparatifs
-administratifs
+Préparatifs administratifs MANDAT
 Réception, examen,
-clarification et
-confirmation du
-mandat ou de l'avis
-des services publics
+clarification et confirmation
+du mandat ou de l'avis des
+services publics
 (communes, registre
-foncier). Ouverture
-d'une fiche de travail,
-mise à jour du
-registre des
-mutations,
-organisation du
+foncier, etc.). Ouverture
+d'une fiche de travail, mise
+à jour du registre des
+mutations, organisation du
 travail.
 
-3320
+Points
+(détail)
 
-.11
+Points
+(cumul)
 
-Pour une mutation de MANDAT
-limite
-
-112.2
-
-112.2
+463.0
 
 112.2
 
-3320
+10.2
 
-.12
-
-Pour une mutation de MANDAT
-bâtiment (par
-parcelle)
-
-14.4
-
-14.4
-
-14.4
-
-3320
-
-.13
-
-Pour une mutation
-d'éléments de
-situation
-
-MANDAT
-
-36.1
-
-36.1
-
-36.1
-
-3320
-
-.14
-
-Pour un
-MANDAT
-rétablissement
-(PFP3, PL) Lors de la
-suppression d'un
-bâtiment et/ou de son
-numéro ou de
-l'attribution d'un
-nouveau numéro, ne
-compter que la moitié
-du mandat.
-Dans le cas de
-mutations mixtes, le
-prix le plus élevé est
-pris en considération.
-Pour les mutations de
-bâtiments, il sera
-compté un mandat
-par parcelle,
-indépendamment du
-nombre de bâtiments
-(lors de combinaisons
-avec une mutation
-aux limites,
-considérer le mandat
-de la mutation aux
-limites).
-
-49.8
-
-49.8
-
-49.8
-
-3320
-
-.2
-
-Préparatifs
-techniques
-
-3320
-
-.21
+10.3
 
 Travaux techniques
-préalables aux
-travaux de terrain
-Préparation et
-réunion des
-documents
-nécessaires, comme
-– esquisse de
+MANDAT
+préalables aux travaux de
+terrain
+Travaux préparatoires et
+réunion des documents
+nécessaires, tels que:
+–
+
+esquisses de
 mutation (plans
 nécessaires)
-– carnet de terrain
-(formules de levé)
-– liste de
+
+–
+
+registre des
 coordonnées,
-définitions des
+définition des
 surfaces, canevas
-– fenêtre TEI, etc.
 
-.211
+–
 
-Pour une mutation de MANDAT
-limite
-
-63.3
-
-63.3
-
-63.3
-
-.212
-
-Pour une mutation de MANDAT
-bâtiment (par
-parcelle)
-
-21.8
-
-21.8
-
-21.8
-
-3320
-
-.213
-
-Pour une mutation
-d'éléments de
-situation
-
-MANDAT
-
-36.2
-
-43.5
-
-43.5
-
-.214
-
-Pour un
-MANDAT
-rétablissement
-(PFP3, PL) Lors de la
-suppression d'un
-bâtiment et/ou de son
-numéro ou de
-l'attribution d'un
-nouveau numéro, ne
-compter que la moitié
-du mandat.
-Dans le cas de
-mutations mixtes, le
-prix le plus élevé est
-pris en considération.
-
-54.2
-
-54.2
-
-54.2
-
-.22
+préparation du jeu
+de données,
+transfert vers les
+instruments.
 
 Travaux techniques
-préalables aux
-travaux de bureau
-Préparation et
-réunion des
-documents
-nécessaires, comme
-– dossiers, plans,
-instruments
-(coordinatographe,
-planimètre,
-ordinateurs)
+MANDAT
+préalables aux travaux de
+bureau
+Travaux préparatoires et
+réunion des documents
+nécessaires tels que:
+–
 
-.221
-
-Pour une mutation de MANDAT
-limite
-
-62.7
-
-80.8
+63.3
 
 114.6
 
-.222
+dossiers, plans,
+instruments,
+équipements
+informatiques.
 
-Pour une mutation de MANDAT
-bâtiment (par
-parcelle)
+10.4
 
-27.1
+Travaux administratifs de MANDAT
+clôture
+Etablissement du
+décompte avec quotesparts des personnes
+privées et de la commune,
+expédition du dossier de
+mutation, encaissement
+Calcul des quotes-parts
+pour le récapitulatif des
+coûts, la facture annuelle
+et le rapport annuel.
 
-39.7
+65.7
 
-76.8
+10.5
 
-.223
-
-Pour une mutation
-d'éléments de
-situation
+Travaux techniques de
+clôture
+Contrôle des plans et du
+dossier de mutation et de
+mensuration, dépôt et
+archivage des dossiers
+utilisés et nouveaux.
 
 MANDAT
 
-27.1
+87.2
 
-39.7
+10.6
+
+Actualisation du jeu de
+données (GRUDA-MO).
+
+MANDAT
+
+20.0
+
+11
+
+Mutation de limite sans MANDAT
+travaux de terrain
+Préparatifs administratifs,
+travaux techniques
+préalables aux travaux de
+bureau, travaux
+techniques et
+administratifs de clôture,
+actualisation du jeu de
+données GRUDA-MO.
+
+11.1
+
+Préparatifs administratifs MANDAT
+Réception, examen,
+clarification et confirmation
+du mandat ou de l'avis des
+services publics
+(communes, registre
+foncier, etc.). Ouverture
+d'une fiche de travail, mise
+à jour du registre des
+mutations, organisation du
+travail.
+
+112.2
+
+11.2
+
+Travaux techniques
+MANDAT
+préalables aux travaux de
+bureau
+Travaux préparatoires et
+réunion des documents
+nécessaires, tels que:
+
+114.6
+
+–
+
+399.7
+
+dossiers, plans,
+instruments,
+équipements
+informatiques.
+
+11.3
+
+Travaux administratifs de MANDAT
+clôture
+Etablissement du
+décompte avec quotesparts des personnes
+privées et de la commune,
+expédition du dossier de
+mutation, encaissement
+Calcul des quotes-parts
+pour le récapitulatif des
+coûts, la facture annuelle
+et le rapport annuel.
+
+65.7
+
+11.4
+
+Travaux techniques de
+clôture
+Contrôle des plans et du
+dossier de mutation et de
+mensuration, dépôt et
+archivage des dossiers
+utilisés et nouveaux.
+
+MANDAT
+
+87.2
+
+11.5
+
+Actualisation du jeu de
+données (GRUDA-MO)
+
+MANDAT
+
+20.0
+
+12
+
+Mutation de bâtiment
+MANDAT
+(par immeuble)
+Préparatifs administratifs,
+travaux techniques
+préalables aux travaux de
+terrain et de bureau,
+travaux techniques et
+administratifs de clôture,
+actualisation du jeu de
+données GRUDA-MO.
+Dans le cas de mutations
+mixtes, le prix le plus élevé
+est appliqué.
+Pour les mutations de
+bâtiments, un mandat sera
+facturé par immeuble,
+indépendamment du
+nombre de bâtiments. En
+cas de combinaison avec
+une mutation de limite,
+facturer les prestations
+comme une mutation de
+limite.
+
+12.1
+
+Préparatifs administratifs MANDAT
+Réception, examen,
+clarification et confirmation
+du mandat ou de l'avis des
+services publics
+décisionnaires
+(communes, préfectures).
+Mise à jour du registre des
+annonces- bâtiments,
+ouverture d'une fiche de
+travail, mise à jour du
+registre des mutations,
+organisation du travail.
+
+14.4
+
+12.2
+
+Travaux techniques
+MANDAT
+préalables aux travaux de
+terrain
+Travaux préparatoires et
+réunion des documents
+nécessaires tels que:
+
+21.8
+
+–
+
+information aux
+propriétaires
+fonciers et
+propriétaires
+foncières
+
+–
+
+esquisse de
+mutation (plans
+nécessaires)
+
+–
+
+registre des
+coordonnées,
+définition des
+surfaces, canevas
+
+–
+
+préparation du jeu
+de données,
+transfert vers les
+instruments.
+
+197.5
+
+12.3
+
+Travaux techniques
+MANDAT
+préalables aux travaux de
+bureau
+Travaux préparatoires et
+réunion des documents
+nécessaires tels que:
+–
 
 76.8
 
-.224
+dossiers, plans,
+instruments,
+équipements
+informatiques.
 
-Pour un
+12.4
+
+Travaux administratifs de MANDAT
+clôture
+Etablissement du
+décompte avec quotesparts des personnes
+privées et de la commune,
+expédition du dossier de
+mutation, encaissement
+Calcul des quotes-parts
+pour le récapitulatif des
+coûts, la facture annuelle
+et le rapport annuel.
+
+37.4
+
+12.5
+
+Travaux techniques de
 MANDAT
-rétablissement
-(PFP3, PL) Lors de la
-suppression d'un
-bâtiment et/ou de son
-numéro ou de
-l'attribution d'un
-nouveau numéro, ne
-compter que la moitié
-du mandat.
-Dans le cas de
-mutations mixtes, le
-prix le plus élevé est
-pris en considération.
+clôture
+Contrôle des plans et du
+dossier de mutation et de
+mensuration, dépôt et
+archivage des dossiers
+utilisés et nouveaux.
+Etablissement d'une copie
+d'information.
 
 27.1
 
-39.7
+12.6
+
+Actualisation du jeu de
+données (GRUDA-MO)
+
+20.0
+
+13
+
+Rétablissement
+MANDAT
+Préparatifs administratifs,
+travaux techniques
+préalables aux travaux de
+terrain et de bureau,
+travaux techniques et
+administratifs de clôture.
+
+13.1
+
+Préparatifs administratifs MANDAT
+Réception, examen,
+clarification et confirmation
+du mandat. Ouverture
+d'une fiche de travail, mise
+à jour du registre des
+mutations, organisation du
+travail.
+
+MANDAT
+
+217.0
+
+49.8
+
+13.2
+
+13.3
+
+Travaux techniques
+MANDAT
+préalables aux travaux de
+terrain
+Travaux préparatoires et
+réunion des documents
+nécessaires tels que:
+–
+
+esquisse de
+mutation (plans
+nécessaires)
+
+–
+
+registre des
+coordonnées,
+définition des
+surfaces, canevas
+
+–
+
+préparation du jeu
+de données,
+transfert vers les
+instruments.
+
+Travaux techniques
+MANDAT
+préalables aux travaux de
+bureau
+Travaux préparatoires et
+réunion des documents
+nécessaires tels que:
+–
+
+54.2
 
 38.5
 
+dossiers, plans,
+instruments,
+équipements
+informatiques.
+
+13.4
+
+Travaux administratifs de MANDAT
+clôture
+Etablissement du
+décompte avec quotesparts des personnes
+privées et de la commune,
+expédition du dossier de
+mutation, encaissement
+Calcul des quotes-parts
+pour le récapitulatif des
+coûts, la facture annuelle
+et le rapport annuel.
+
+37.4
+
+13.5
+
+Travaux techniques de
+clôture
+Contrôle des plans et du
+dossier de mutation et de
+mensuration, dépôt et
+archivage des dossiers
+utilisés et nouveaux.
+
+MANDAT
+
 27.1
 
-18
+13.6
 
-18
+Actualisation du jeu de
+données (GRUDA-MO)
 
-3321
+MANDAT
+
+10.0
+
+14
+
+Saisie de bâtiments
+MANDAT
+projetés
+(par no de bâtiment)
+Travaux techniques
+préalables aux travaux de
+bureau, saisie dans le jeu
+de données GRUDA-MO.
+
+42.0
+
+14.1
+
+Travaux techniques
+MANDAT
+préalables aux travaux de
+bureau
+Préparation et réunion des
+documents nécessaires
+tels que:
+–
+
+dossiers, plans,
+équipements
+informatiques.
+
+14.2
+
+Saisie dans GRUDA-MO.
+
+2
+
+TRAVAUX DE TERRAIN
+
+20
 
 Points fixes
-planimétriques 3
-(PFP3)
+planimétriques (PFP)
 
-3321
+20.1
 
-.1
+PFP existants
 
-PFP3 existants
+20.11
 
-3321
+Recherche d'un PFP
+existant ou supprimé,
+y compris signalisation
+comme visée de
+rattachement.
+Les positions 20.111 et
+20.112 ne sont pas
+cumulables.
 
-.11
+20.111
 
-Calcul de l'orientation PF
-de direction
+20.112
 
-3321
-
-.12
-
-Calcul des altitudes à PF
-partir des PFP3
-environnants
-
-27.1
-
-18
-
-18
-
-3321
-
-.13
-
-Mise à jour des
-PF
-fichiers Registre des
-coordonnées, registre
-des mutations de
-PFP, base de
-données
-
-5.4
-
-9
-
-9
-
-3321
-
-.14
-
-Mise à jour des plans
-dans le cas d'une
-modification du type
-de matérialisation
-
-.141
-
-Plan original
-
-PF
-
-6.4
-
-6.4
-
-6.4
-
-.142
-
-Film (calque) original PF
-
-6.4
-
-6.4
+22.0
 
 –
 
-.143
-
-Croquis film (plan
-numéroté)
-
-PF
-
-6.4
-
-6.4
-
-6.4
-
-.144
-
-Croquis de repérage
-
-PF
-
-8.5
-
-8.5
-
-8.5
-
-.145
-
-Autres plans
-
-PF
-
-6.4
-
-6.4
-
-6.4
-
-3321
-
-.2
-
-Nouveaux PFP3
-
-3321
-
-.21
-
-Etude de la
-modification/du
-complément du
-canevas,
-éventuellement du
-genre de
-matérialisation
-
-PF
-
-32.5
-
-32.5
-
-32.5
-
-3321
-
-.22
-
-Calcul des
-coordonnées
-
-.221
-
-Avec altitude
-
-PF
-
-36.1
-
-18
-
-18
-
-.222
-
-Sans altitude
-
-PF
-
-27.1
-
-18
-
-18
-
-3321
-
-.23
-
-Mise à jour des
-PF
-fichiersRégistre des
-coordonnées, registre
-des mutations de
-PFP, base de
-données
-
-7.3
-
-9
-
-9
-
-3321
-
-.24
-
-Mise à jour des plans
-
-.241
-
-Plan original
-
-PF
-
-21.8
-
-21.8
-
-8.5
-
-.242
-
-Film (calque) original PF
-
-8.5
-
-8.5
+sans moyens
+auxiliaires
 
 –
 
-.243
+par des moyens
+auxiliaires (ruban,
+instrument, etc.)
 
-Croquis film (plan
-numéroté)
+MANDAT
 
-PF
-
-8.5
-
-8.5
-
-8.5
-
-.244
-
-Canevas
-polygonal/des points
-fixes
+20.0
 
 PF
 
-21.8
-
-21.8
-
-21.8
-
-.245
-
-Etablissement de la
-fiche signalétique
+19.9
 
 PF
 
-72.5
-
-72.5
-
-72.5
-
-.246
-
-Autres plans
+39.9
 
 PF
 
-8.5
-
-8.5
-
-8.5
-
-.3
-
-PFP3 supprimés
-
-3321
-
-3321
-
-.31
-
-Radiation des
-coordonnées y
-compris mise à jour
-des fichiers
+78.7
 
 PF
 
-9
-
-10.9
-
-10.9
-
-3321
-
-.32
-
-Mise à jour des plans
-
-.321
-
-Plan original
+63.0
 
 PF
 
-4.3
+31.5
 
-4.3
+Lorsqu'une recherche à
+l'instrument est nécessaire,
+la position 20.14 est ajoutée.
 
-4.3
+20.12
 
-.322
+20.121
 
-Film (calque) original PF
+20.122
 
-4.3
+20.13
+20.131
 
-4.3
+Rétablissement d'un PFP
+manquant,
+y compris contrôle et
+évaluation des écarts
+éventuels; les mises en
+station nécessaires sont
+décomptées sous position
+20.14.
+Les positions 20.121 et
+20.122 ne sont pas
+cumulables.
+–
+
+à l'instrument
 
 –
 
-.323
+à partir des
+repérages
+excentriques
 
-Croquis film (plan
-numéroté)
+Contrôle d'un PFP
+–
 
-PF
+par des moyens
+simples
 
-4.3
-
-4.3
-
-4.3
-
-.324
-
-Canevas
-polygonal/des points
-fixes
+20.132
 
 PF
 
-6.4
-
-6.4
-
-6.4
-
-.325
-
-Autres plans
+31.5
 
 PF
 
-4.3
+37.7
 
-4.3
+PF
 
-4.3
+63.0
 
-3322
+PF
+
+63.0
+
+20.14
+
+Mise en station: PFP
+PF
+existant,
+y compris les mesures
+nécessaires pour levés de
+contrôle et/ou de détail ou
+implantation.
+
+59.8
+
+20.15
+
+Station libre pour levé d'un PF
+PL
+
+111.6
+
+20.151
+
+Mise en station(par
+PF
+analogie avec pos. 20.14)
+
+59.8
+
+20.152
+
+Points de rattachement:2
+PFP (par analogie avec
+pos. 20.111)
+
+PF
+
+39.8
+
+20.153
+
+Point de rattachement: 1 PF
+PL (par analogie avec pos.
+21.111)
+
+12.0
+
+20.16
+
+Station libre pour levé de
+points de situation
+
+20.161
+
+Mise en station(par
+PF
+analogie avec pos. 20.14)
+
+59.8
+
+20.162
+
+Point de rattachement:3
+PF
+PL (par analogie avec pos.
+21.111)
+
+36.0
+
+–
+
+àl'instrument à partir
+de points fixes
+voisins
+
+par PFP contrôlé.
+Les mises en station
+nécessaires sont
+décomptées sous position
+20.14.
+
+20.133
+
+–
+
+dans le cadre d'une
+visite périodique,
+
+y compris compléments ou
+nouveau dessin de la fiche
+signalétique.
+
+20.1331
+
+20.1332
+
+20.1333
+
+20.134
+
+–
+
+point avec ou sans
+repérage central
+
+–
+
+point avec repérage
+excentrique
+
+–
+
+levé tachéométrique
+pour la fiche
+signalétique
+
+–
+
+par station libre
+
+décompté sous position
+20.14, mise en station.
+
+PF
+
+95.8
+
+20.17
+
+Détermination altimétrique PF
+(d'un PFP ayant subi une
+modification de l'altitude)
+–
+
+94.3
+
+par nivellement
+géométrique,
+
+y compris contrôle
+
+20.18
+
+Détermination altimétrique PF
+(d'un PFP ayant subi une
+modification de l'altitude)
+–
+
+19.9
+
+par méthode
+tachéométrique
+
+La mise en station est
+décomptée séparément
+selon la position 20.14.
+
+20.2
+
+PFP nouveaux
+
+20.21
+
+Reconnaissance, mise en PF
+station, y compris mesure
+sur le nouveau point (avec
+ou sans détermination de
+l'altitude)
+
+20.211
+
+–
+
+reconnaissance,
+
+142.7
+
+PF
+
+63.0
+
+PF
+
+79.7
+
+y compris piquetage, mise à
+jour de l'esquisse de
+mutation.
+
+20.212
+
+–
+
+mise en station, y
+compris mesure sur
+le nouveau point
+(avec ou sans
+détermination de
+l'altitude)
+
+Mesures dans les 2
+positions
+
+20.22
+
+Mise en station, y compris PF
+mesure sur point de
+rattachement (avec ou
+sans détermination de
+l'altitude)
+Mesures dans les 2
+positions
+
+79.7
+
+20.23
+
+Mesure d'un repérage
+excentrique
+
+PF
+
+59.8
+
+21
 
 Points limites (PL)
 
-3322
-
-.1
+21.1
 
 PL existants
+Les positions 20.11 et
+20.12, ainsi que les
+positions 21.111 et 21.112
+ne sont pas cumulables.
 
-3322
+21.11
 
-.11
-
-Calcul des éléments
-d'implantation
-nécessaires au
-rétablissement
+Recherche d'un PL existant
+ou supprimé
 
 PL
+
+12.0
+
+21.111
 
 –
 
-5.4
+sans moyens
+auxiliaires
 
-5.4
-
-3322
-
-.12
-
-Mise à jour des
-PL
-fichiers Registre des
-coordonnées, registre
-des mutations, base
-de données
+21.112
 
 –
 
-5.4
-
-5.4
-
-3322
-
-.13
-
-Mise à jour des plans
-Lors d'une
-modification du type
-de matérialisation
-
-.131
-
-Plan original
+par des moyens
+auxiliaires (ruban,
+instrument, etc.).
 
 PL
 
-10.7
+24.0
 
-10.7
+Lorsqu'une recherche à
+l'instrument est nécessaire,
+la position 20.14 est ajoutée.
 
-10.7
+21.12
 
-.132
-
-Film (calque) original PL
-
-10.7
-
-10.7
-
-–
-
-.133
-
-Croquis film (plan
-numéroté)
+Rétablissement d'un PL
+manquant,
+y compris contrôle et
+évaluation des écarts
+éventuels
 
 PL
 
-10.7
+37.7
 
-10.7
+21.13
 
-10.7
-
-.134
-
-Autres plans
+Contrôle d'un PL existant
+(seulement s'il est
+nécessaire à la mutation)
+à l'aide de mesures de
+contrôle ou par
+implantation.
 
 PL
 
-10.7
+15.7
 
-10.7
-
-10.7
-
-3322
-
-.2
+21.2
 
 Nouveaux PL
 
-3322
+21.21
 
-.21
-
-Calcul des
-coordonnées Calcul
-des coordonnées
-avec justification de
-précision, y compris
-la mise à jour des
-fichiers
-Les positions .211,
-.212 et .213 ne sont
-pas cumulables.
-
-.211
-
-Calcul d'un levé
+Piquetage
 PL
-contrôlé (double levé,
-mesures de contrôle)
 
-–
-
-12.7
-
-12.7
-
-.212
-
-Calcul d'un point
-aligné ou sur un arc
-de cercle
-
-–
-
-16.3
-
-16.3
+19.9
 
 PL
 
-–
-
-10.9
-
-5.8
+47.8
 
 PL
 
-10.9
-
-10.9
-
-10.9
-
-Ajustage, pour
-digitalisation
-
-PLAN
-
-24.6
-
-24.6
-
-24.6
-
-.223
-
-Détermination des
-coordonnées par
-digitalisation
-
-PL
-
-1.6
-
-1.6
-
-1.6
-
-.224
-
-Calcul des éléments
-d'implantation
-
-PL
-
-5.4
-
-5.4
-
-5.4
-
-.225
-
-Contrôle avec
-justificatifs de
-précision, après
-matérialisation
-
-PL
-
-7.3
-
-7.3
-
-7.3
-
-.23
-
-Autres calculs, y
-compris la mise à jour
-des fichiers
-
-.231
-
-Calcul de rayon de
-PLX
-cercle (par centre de
-cercle)
-
-7.3
-
-7.3
-
-5.8
-
-.232
-
-Calcul de
-coordonnées de
-points auxiliaires en
-relation avec la
-position 3322.22
+37.7
 
 PLX
 
-10.9
+79.7
 
-10.9
+21.211
 
-5.8
-
-.24
-
-Mise à jour des plans
-
-.241
-
-Plan original
-
-PL
-
-27.5
-
-27.5
-
-10.7
-
-.242
-
-Film (calque) original PL
-
-10.7
-
-10.7
+21.212
 
 –
 
-.243
+détermination
+directe non liée à
+des conditions, avec
+piquetage
 
-Croquis film (plan
-numéroté)
+–
 
-PL
+détermination liée à
+des conditions
 
-10.7
+à l'aide de moyens simples
+mais sans calcul.
 
-10.7
+21.213
 
-10.7
+–
 
-.244
+détermination à
+partir d'éléments
+préalablement
+calculés,
 
-Autres plans y
-PL
-compris plans voisins
+y compris contrôle (un levé
+éventuel ne sert que de
+contrôle et est compris dans
+la position; pas de nouveau
+calcul).
+Le levé préalable de points
+d'ajustage, nécessaire à la
+réalisation de cette position,
+est décompté avec les
+positions correspondantes
+du tarif.
 
-10.7
+21.214
 
-10.7
+21.22
 
-10.7
+–
 
-.25
+détermination de la
+limite à l'intérieur de
+bâtiments (mur
+mitoyen), montant
+par PLX
 
-Dossier de mutation
+Mesures
 
-.251
+21.221
 
-Confection du plan et PL
-du tableau de
-mutation
+–
 
-10.7
+levé d'un PL ou d'un
+PLX, y compris
+contrôle
 
-10.7
+PL/PLX
 
-14.6
+19.9
 
-3322
+PT
 
-.3
+8.0
+
+PT
+
+12.0
+
+Levé des PL déterminés
+selon 21.211 et 21.212, y
+compris contrôle
+
+21.23
+21.231
 
 PL supprimés
-
-3322
-
-.31
-
-Radiation des
-coordonnées y
-compris mise à jour
-des fichiers
-
 –
 
-6
+évacuation des PL
+supprimés, voir sous
+matérialisation.
 
-3
+22
 
-3322
-
-.32
-
-Mise à jour des plans
-
-3322
-
-3322
-
-3322
-
-3322
-
-.213
-
-Calcul lié à une
-PL
-condition
-géométrique (par
-exemple intersection,
-centre)
-
-.22
-
-PL projetés
-Détermination de PL
-projetés, y compris la
-mise à jour des
-fichiers
-
-.221
-
-Calcul des
-coordonnées de PL,
-selon projet
-
-.222
-
-PL
-
-3322
-
-.321
-
-Plan original
-
-PL
-
-10.7
-
-10.7
-
-8.5
-
-.322
-
-Film (calque) original PL
-
-8.5
-
-8.5
-
-–
-
-.323
-
-Croquis film (plan
-numéroté)
-
-PL
-
-8.5
-
-8.5
-
-8.5
-
-.324
-
-Autres plans
-
-PL
-
-8.5
-
-8.5
-
-8.5
-
-.33
-
-Dossier de mutation
-
-.331
-
-Confection du tableau PL
-de mutation
-
-2.1
-
-2.1
-
-5.8
-
-3323
-
-Situation (y compris
-bâtiments)
-
-3323
-
-.1
-
-Nouveaux éléments
-de situation
-
-3323
-
-.11
-
-Calcul des
-coordonnées des
-points de situation y
-compris mise à jour
-des fichiers
-
-.111
-
-A partir de
-levés/mesurages
-
-PT
-
-–
-
-5.8
-
-5.8
-
-.112
-
-A partir de levés
-doubles (pts de
-situation qualifiés)
-
-PT
-
-–
-
-10.1
-
-10.1
-
-.113
-
-Lié à une condition
-géométrique
-(distances, etc.)
-
-PT
-
-–
-
-8.7
-
-5.8
-
-.114
-
-Ajustage pour
-digitalisation
-
-PLAN
-
-19.8
-
-19.8
-
-19.8
-
-.115
-
-Par digitalisation
-
-PT
-
-0.8
-
-0.8
-
-0.8
-
-.12
-
-Mise à jour des plans
-
-.121
-
-Plan original
-
-PT
-
-5.3
-
-5.3
-
-3.2
-
-.122
-
-Film (calque) original PT
-
-3.2
-
-3.2
-
-–
-
-.123
-
-Croquis film (plan
-numéroté)
-
-PT
-
-3.2
-
-3.2
-
-3.2
-
-.124
-
-Autres plans
-
-PT
-
-3.2
-
-3.2
-
-3.2
-
-3323
-
-.2
-
-Situation supprimée
-
-3323
-
-.21
-
-Radiation des
-coordonnées y
-compris mise à jour
-des fichiers
-
-PT
-
-–
-
-2.9
-
-3
-
-3323
-
-.22
-
-Mise à jour des plans
-
-.221
-
-Plan original
-
-PT
-
-4.3
-
-4.3
-
-4.3
-
-.222
-
-Film (calque) original PT
-
-4.3
-
-4.3
-
-–
-
-.223
-
-Croquis film (plan
-numéroté)
-
-PT
-
-4.3
-
-4.3
-
-4.3
-
-.224
-
-Autres plans
-
-PT
-
-4.3
-
-4.3
-
-4.3
-
-3323
-
-3324
-
-Surfaces
-
-3324
-
-.1
-
-Surfaces de parcelles
-(nouvelles ou
-modifiées)
-
-3324
-
-.11
-
-Calcul des parcelles PARC
-nouvelles ou
-modifiées, y compris
-contrôle (par
-exemple: deuxième
-calcul de surface,
-dessin de contrôle,
-tests de consistance)
-y compris les
-éventuelles
-définitions de surface
-(également de
-parcelles voisines)
-
-36.2
-
-31.7
-
-29.2
-
-3324
-
-.12
-
-Calcul des surfaces SPART
-partielles
-(échangées), y
-compris les contrôles
-et calculs d'éventuels
-points d'intersection y
-compris les
-éventuelles
-définitions de surface
-
-28.9
-
-27.1
-
-14.6
-
-3324
-
-.13
-
-Mise à jour des
-PARC
-fichiers Registre des
-surfaces, descriptif,
-registre des
-mutations, statistique
-des surfaces
-
-27.1
-
-27.1
-
-27.1
-
-3324
-
-.14
-
-Dossier de mutation
-
-.141
-
-Confection du tableau PARC
-et du plan de
-mutation En cas de
-base insuffisante du
-plan: selon
-prescriptions
-cantonales
-
-17.4
-
-17.4
-
-14.5
-
-3324
-
-.2
-
-Surfaces de nature
-Surfaces de nature
-nouvelles ou
-modifiées, y compris
-surfaces des
+Points de situation, y
+compris points de
 bâtiments
-Le calcul du solde par
-soustraction ne
-constitue pas un
-calcul de surface.
 
-3324
+22.1
 
-.21
-
-Calcul des surfaces
-de nature nouvelles
-ou modifiées
-
-SNAT
-
-17.4
-
-17.4
-
-14.6
-
-3324
-
-.22
-
-Mise à jour des
-SNAT
-fichiers Registre des
-surfaces, descriptif,
-registre des
-mutations, statistique
-des surfaces
-
-27.1
-
-27.1
-
-27.1
-
-3325
-
-Travaux de clôture
-
-3325
-
-.1
-
-Travaux administratifs
-de clôture
-Etablissement du
-décompte, expédition
-du dossier de
-mutation
-
-3325
-
-.11
-
-Pour une mutation de MANDAT
-limite
-
-62.4
-
-62.4
-
-62.4
-
-3325
-
-.12
-
-Pour une mutation de MANDAT
-bâtiment (par
-parcelle)
-
-37.4
-
-37.4
-
-37.4
-
-3325
-
-.13
-
-Pour une mutation
-d'éléments de
+Nouveaux éléments de
 situation
 
-MANDAT
+22.11
 
-37.4
+Levé ou mesurage d'un
+point de situation et/ou
+d'un point de bâtiment
+et/ou d'une entrée de
+bâtiment,
+y compris le levé de la
+couverture du sol ou du
+genre de bâtiment, et du
+numéro de maison.
+Si la charge de travail liée
+au relevé du numéro est
+exceptionnelle, elle est
+décomptée en régie.
 
-37.4
+22.111
 
-37.4
+22.112
 
-3325
+–
 
-.14
+levé ou mesurage
+simple
 
-Pour un
-MANDAT
-rétablissement
-(PFP3, PL) Lors de la
-suppression d'un
-bâtiment et/ou de son
-numéro ou de
-l'attribution d'un
-nouveau numéro, ne
-compter que la moitié
-du mandat.
-Dans le cas de
-mutations mixtes, le
-prix le plus élevé est
-pris en considération.
+–
 
-37.4
+levé double
 
-37.4
+3
 
-37.4
+MATÉRIALISATION DES
+PFP ET DES PL
 
-3325
-
-.2
-
-Travaux techniques
-de clôture Contrôle
-des plans, dossier de
-mutation et de
-mensuration, dépôt et
-archivage des
-dossiers utilisés et
-nouveaux
-
-3325
-
-.21
-
-Pour une mutation de MANDAT
-limite
-
-87.2
-
-87.2
-
-87.2
-
-3325
-
-.22
-
-Pour une mutation de MANDAT
-bâtiment (par
-parcelle)
-
-27.1
-
-27.1
-
-27.1
-
-3325
-
-.23
-
-Pour une mutation
-d'éléments de
-situation
-
-27.1
-
-27.1
-
-27.1
-
-MANDAT
-
-3325
-
-.24
-
-Position du tarif
-
-Pour un
-MANDAT
-rétablissement
-(PFP3, PL) Lors de la
-suppression d'un
-bâtiment et/ou de son
-numéro ou de
-l'attribution d'un
-nouveau numéro, ne
-compter que la moitié
-du mandat.
-Dans le cas de
-mutations mixtes, le
-prix le plus élevé est
-pris en considération.
-Prestations
-
-27.1
-
-Unités
-
-333
-
-Matérialisation des
-PFP3 et des PL
-
-3331
+30
 
 Matériel
 Le matériel est facturé à
-125 % du prix d'achat (y
-compris un éventuel
-travail d'aide), sans
-TVA.
+125% du prix d'achat (y
+compris un éventuel travail
+fourni par des aides de
+terrain), hors TVA.
 
-3332
+31
 
 Travaux
 Les prix des travaux
 comprennent les
-matériaux accessoires
-tels que mortier, béton,
-bitume, etc.
+matériaux accessoires tels
+que mortier, béton, bitume,
+etc.
 
-3332
+31.1
 
-27.1
+Types standard
 
-27.1
+31.101
 
-Points
+Pose d'une nouvelle borne PCE
+(PL ou PFP)
 
-.1
+84.0
 
-Types standards
+31.102
 
-.101
-
-Pose d'une nouvelle
-borne (PL ou PFP)
+Redressement et calage
+d'une borne existante
 
 PCE
 
-84
+40.0
 
-.102
+31.103
 
-Redressement et
-calage d'une borne
+Surélévation d'une borne
 existante
 
 PCE
 
-40
+105.0
 
-.103
+31.104
 
-Surélévation d'une
-borne existante
+Abaissement d'une borne PCE
+existante
 
-PCE
+105.0
 
-105
-
-.104
-
-Abaissement d'une
-borne existante
-
-PCE
-
-105
-
-.105
+31.105
 
 Percement d'un trou et
 peinture sur PL
 
 PCE
 
-12
+12.0
 
-.106
+31.106
 
-Pose d'une cheville
-avec tampon
+Pose d'une petite cheville PCE
+en laiton avec tampon
 
-PCE
+19.0
 
-19
+31.107
 
-.107
-
-Scellement d'une
-cheville au moyen de
-ciment ou de mortier
-
-PCE
-
-32
-
-.108
-
-Scellement d'une
-PCE
-grosse cheville au
+Scellement d'une cheville
+en laiton normale au
 moyen de ciment ou de
-mortier
-
-60
-
-.109
-
-Bétonnage d'une
-cheville ou d'un tuyau
-avec une cheville
-scellée, dans un socle
-en béton d'environ
-30/30/30 cm
-
-60
+mortier synthétique
 
 PCE
 
-3332
+32.0
 
-.110
+31.108
 
-Enfoncement d'un petit PCE
-tuyau métallique de
-moins de 50 cm (avec
-ou sans cheville)
-
-24
-
-.111
-
-Enfoncement d'un gros PCE
-tuyau ou pieu de bois
-dur, d'au moins 1 mètre
-
-32
-
-.112
-
-Taille et peinture d'une
-petite croix (longueur
-des branches 4 cm)
+Scellement d'une grosse
+cheville en laiton au
+moyen de ciment ou de
+mortier synthétique
 
 PCE
 
-32
+60.0
 
-.113
+31.109
 
-Taille et peinture d'une
-grande croix (longueur
-des branches 8 cm)
+Bétonnage d'une cheville
+en laiton ou d'un tube en
+fer
+avec une cheville scellée
+dans un socle en béton
+d'environ 30/30/30 cm.
+Bétonnage d'un fer à
+béton, avec drainage.
 
 PCE
 
-46
+60.0
 
-.114
+31.110
+
+Battage d'un petit tube en PCE
+fer d'environ 50 cm de
+long (avec ou sans
+cheville)
+
+24.0
+
+31.111
+
+Battage d'un gros tube en PCE
+fer ou d'un pieu de bois
+dur, d'au moins 1 mètre de
+long
+
+32.0
+
+31.112
+
+Gravure et peinture d'une PCE
+petite croix (longueur des
+branches 4 cm)
+
+32.0
+
+31.113
+
+Gravure et peinture d'une PCE
+grande croix (longueur des
+branches 8 cm)
+
+46.0
+
+31.114
 
 Rénovation et peinture
 d'une croix existante
 
 PCE
 
-19
+19.0
 
-.115
+31.115
 
 Pose d'une borne
-synthétique (d'au moins
-60 cm de long)
-.1 par enfoncement
+synthétique (d'au moins 60
+cm de long)
+PCE
+
+19.0
 
 PCE
 
-19
-
-.2 par battage
+30.0
 
 PCE
 
-30
+37.0
 
-.3 par vissage
+31.1151
+
+31.1152
+31.1153
+
+–
+
+au maillet ou à la
+masse
+
+–
+
+par battage
+
+–
+
+par vissage
+
+31.1154
+
+–
+
+par forage et calage
 
 PCE
 
-37
+56.0
 
-.4 par forage et calage
+31.116
 
-PCE
-
-56
-
-.116
-
-Arrachage d'une borne PCE
-(PL ou PFP) de pierre
-ou synthétique
-
-25
-
-.117
-
-Arrachage d'une
-cheville et rhabillage
+Arrachage d'une borne
+(PL ou PFP) en pierre ou
+synthétique
 
 PCE
 
-19
+25.0
 
-.118
+31.117
 
-Suppression d'une croix PCE
+Arrachage d'une cheville PCE
+en laiton et rétablissement
+de l'état initial
 
-19
+19.0
 
-.2
+31.118
+
+Suppression d'une croix
+
+PCE
+
+19.0
+
+31.2
 
 Types complémentaires
 (suppléments)
 
-.201
+31.201
 
-Bétonnage d'une borne PCE
+Bétonnage d'une borne
 
-62
+PCE
 
-.202
+62.0
 
-Pose d'un regard de
-fonte ou de ciment sur
-un point, y compris
-creusement
+31.202
+
+Pose d'un regard en fonte PCE
+ou en ciment sur un point,
+y compris creusement
+pour profondeur
 supplémentaire
 
+52.0
+
+31.203
+
+Découpe et rhabillage d'un PCE
+revêtement de chaussée
+de plus de 3 cm
+d'épaisseur
+
+109.0
+
+31.204
+
+Extraction de pierres ou
 PCE
-
-52
-
-.203
-
-Découpe et rhabillage
-d'un revêtement de
-chaussée de plus de 3
-cm d'épaisseur
-
-PCE
-
-109
-
-.204
-
-Extraction de pierres ou PCE
-rocher en place sous la
-surface du sol, à l'aide
-d'une perforatrice,
+creusage d'un rocher sous
+la surface du sol
+à l'aide d'une perforatrice,
 jusqu'à la profondeur
-nécessaire à la pose
-d'une borne
+nécessaire à la pose d'une
+borne.
 
-62
+62.0
 
-Position du
-tarif
+31.205
 
-.205
+Abaissement d'une borne PCE
+(d'une profondeur d'au
+moins 15 cm) pour
+recouvrement de sécurité
 
-Pose d'une borne en
-profondeur (au moins
-15 cm) pour
-recouvrement de
-sécurité
+42.0
 
-PCE
+31.206
 
-42
+Pose centrée d'une dalle PCE
+souterraine, y compris
+creusement pour
+profondeur supplémentaire
 
-.206
+69.0
 
-Pose centrée d'une
-dalle souterraine, y
-compris creusement
-supplémentaire
+31.207
 
-PCE
-
-69
-
-.207
-
-Pose d'une cheville de PCE
+Pose d'une cheville de
 repérage excentrique, y
 compris mesure
 
-52
+PCE
 
-.208
+52.0
 
-Dégagement d'une
-dalle souterraine
+31.208
+
+Dégagement d'une dalle
+souterraine
 
 PCE
 
-55
+55.0
 
-.209
+31.209
 
-Arrachage d'un regard
-de fonte ou de béton
+Arrachage d'un regard de PCE
+fonte ou de béton
+
+42.0
+
+31.210
+
+Dépose et remise en état PCE
+d'un pavage de chaussée
+ou d'une bordure en pavés
+à emboîtement
+
+109.0
+
+31.211
+
+Remise en état d'un mur
+après arrachage d'une
+borne
+
+19.0
+
+4
+
+TRAVAUX DE BUREAU
+
+40
+
+Points fixes
+planimétriques (PFP)
 
 PCE
+
+40.1
+
+PFP existants
+
+40.11
+
+Calcul de la station
+(orientation, gisements)
+
+PF
+
+18.0
+
+40.12
+
+Calcul des altitudes
+à partir des PFP/PFA
+environnants
+
+PF
+
+18.0
+
+40.13
+
+Mise à jour des fichiers
+PF
+Registre des
+coordonnées, registre des
+mutations, jeu de données
+de la MO.
+
+9.0
+
+40.2
+
+Nouveaux PFP
+
+40.21
+
+Déterminationd'un
+nouveau PFP avec ou
+sans l'altitude
+
+40.211
+
+40.212
+
+40.213
+
+–
+
+étude de la
+modification ou du
+complément du
+canevas,
+éventuellement du
+genre de
+matérialisation
+
+–
+
+calcul des
+coordonnées avec
+ou sans l'altitude
+
+–
+
+mise à jour des
+fichiers
+
+PF
+
+101.3
+
+PF
+
+32.5
+
+PF
+
+18.0
+
+PF
+
+9.0
+
+PF
+
+10.0
+
+PF
+
+10.0
+
+PF
+
+21.8
+
+Registre des coordonnées,
+registre des mutations, jeu
+de données de la MO.
+
+40.214
+
+40.215
+
+–
+
+définition des
+positions d'une
+écriture
+
+–
+
+affectation des
+attributs
+
+IdentDN, précision
+planimétrique et altimétrique,
+fiabilité planimétrique et
+altimétrique, signe (code de
+genre), protocole, numéro.
+
+40.216
+
+40.22
+
+–
+
+mise à jour des
+plans des PFP
+
+Détermination d'un
+nouveau point
+planimétrique, sans
+matérialisation (PFP4)
+
+PF
+
+50.5
+
+40.221
+
+–
+
+étude de la
+modification ou du
+complément du
+canevas
+
+PF
+
+32.5
+
+PF
+
+18.0
+
+(par analogie avec pos.
+40.211)
+
+40.222
+
+–
+
+calcul des
+coordonnées avec
+ou sans l'altitude
+
+(par analogie avec pos.
+40.212)
+
+40.23
+40.231
+
+Station libre pour levé d'un PF
+PL
+–
+
+étude de la
+modification ou du
+complément du
+canevas
+
+52.3
+
+PF
+
+16.3
+
+PF
+
+18.0
+
+PF
+
+18.0
+
+(par analogie avec pos.
+40.211; ne retenir que la
+moitié du montant)
+
+40.232
+
+–
+
+calcul de la station
+(orientation,
+gisements)
+
+(par analogie avec pos.
+40.11)
+
+40.233
+
+–
+
+calcul des
+coordonnées sans
+l'altitude
+
+(par analogie avec pos.
+40.212)
+
+40.24
+40.241
+
+Station libre pour points de PF
+situation
+–
+
+calcul de la station
+(orientation,
+gisements)
+
+27.0
+
+PF
+
+18.0
+
+PF
+
+9.0
+
+(par analogie avec pos.
+40.11)
+
+40.242
+
+–
+
+calcul des
+coordonnées avec
+ou sans l'altitude
+
+(par analogie avec pos.
+40.212; ne retenir que la
+moitié du montant)
+
+40.3
+
+PFP supprimés
+
+40.31
+
+Suppression d'un PFP
+
+PF
+
+17.3
+
+40.311
+
+–
+
+radiation des
+coordonnées,
+
+PF
+
+10.9
+
+PF
+
+6.4
+
+y compris mise à jour des
+fichiers
+
+40.312
+
+–
+
+mise à jour des
+plans des PFP
+
+40.32
+
+Réaffectation d'un PFP en PF
+PL
+
+41
+
+Points limites (PL)
+
+41.1
+
+PL existants
+
+41.11
+
+Calcul des éléments
+PL
+d'implantation nécessaires
+au rétablissement
+
+5.4
+
+41.12
+
+Mise à jour des fichiers:
+PL
+rétablissement
+Registre des
+coordonnées, registre des
+mutations, jeu des
+données de la MO.
+
+21.0
+
+41.121
+
+41.122
+
+41.123
+
+–
+
+détermination des
+attributs (signe,
+qualité du point,
+précision, définition
+exacte)
+
+–
+
+mise au point
+d'informations
+graphiques
+concernant le
+numéro du point
+limite (position,
+orientation, direction
+et taille du texte)
+
+–
+
+mise au point
+d'informations
+graphiques
+concernant les
+signes (orientation
+des symboles de
+points limites)
+
+41.2
+
+Nouveaux PL
+
+41.21
+
+Calcul des coordonnées
+Calcul des coordonnées
+avec justification de
+précision, y compris la
+mise à jour des fichiers.
+Les positions 41.211 à
+41.213 ne sont pas
+cumulables.
+
+25.00
+
+PL
+
+7.0
+
+PL
+
+7.0
+
+PL
+
+7.0
+
+41.211
+
+–
+
+par un levé contrôlé
+
+PL
+
+12.7
+
+PL
+
+16.3
+
+PL
+
+5.8
+
+PL
+
+10.9
+
+PLAN
+
+24.6
+
+PL
+
+1.6
+
+PL
+
+5.4
+
+PL
+
+7.3
+
+PLX
+
+5.8
+
+PLX
+
+5.8
+
+PL
+
+31.7
+
+(double levé, mesures de
+contrôle)
+
+41.212
+
+41.213
+
+41.22
+
+41.221
+
+41.222
+
+41.223
+
+41.224
+
+41.225
+
+41.23
+41.231
+
+41.232
+
+41.24
+
+–
+
+par alignement ou
+inscription sur un arc
+de cercle
+
+–
+
+par application d'une
+condition
+géométrique (par
+exemple
+intersection, centre)
+
+Détermination d'un PL
+projeté,
+y compris la mise à jour
+des fichiers.
+–
+
+calcul des
+coordonnées du PL,
+selon projet
+
+–
+
+ajustage pour
+digitalisation
+
+–
+
+obtention des
+coordonnées par
+saisie sur plan
+
+–
+
+calcul des éléments
+d'implantation
+
+–
+
+contrôle avec
+justificatifs de
+précision, après
+matérialisation
+
+Autres calculs, y compris
+la mise à jour des fichiers
+–
+
+calcul de rayons de
+cercles (par centre
+de cercle)
+
+–
+
+calcul de
+coordonnées d'un
+point auxiliaire en
+relation avec la pos.
+41.22
+
+Mise à jour des fichiers:
+nouveau PL
+
+41.241
+
+–
+
+détermination des
+attributs (signe,
+qualité du point,
+précision, définition
+exacte)
+
+PL
+
+7.0
+
+PL
+
+7.0
+
+PL
+
+7.0
+
+PL
+
+10.7
+
+(par analogie avec pos.
+41.121)
+
+41.242
+
+–
+
+mise au point
+d'informations
+graphiques
+concernant le
+numéro du point
+limite (position,
+orientation, direction
+et taille du texte)
+
+(par analogie avec pos.
+41.122)
+
+41.243
+
+–
+
+mise au point
+d'informations
+graphiques
+concernant les
+signes (orientation
+des symboles de
+points limites)
+
+(par analogie avec pos.
+41.123)
+
+41.244
+
+–
+
+mise à jour de la
+définition des limites
+
+41.25
+
+Préparation du dossier de PL
+mutation
+Confection du plan et du
+document de mesures
+
+14.6
+
+41.26
+
+Mise à jour d'un nouveau PL
+point limite sur une limite
+territoriale (surcroît de
+travail)
+Lecture des coordonnées
+supplémentaires,
+adaptation de la définition
+des immeubles;
+vérification des données
+par l'analyseur CheckBE).
+
+30.0
+
+41.3
+
+PL supprimés
+
+41.31
+
+Radiation des
+coordonnées d'un PL,
+y compris la mise à jour
+des fichiers
+
+PL
+
+3.0
+
+41.32
+
+Mise à jour de la définition PL
+des limites
+
+8.5
+
+41.33
+
+Mise à jour des données
+de mutation
+(IdentDN, NomMut,
+TexteMut, état, date de
+début du traitement,
+Date1, Date2, type
+d'affaire GRUDA)
+
+PL
+
+14.3
+
+41.34
+
+Mise à jour des fichiers
+concernant une limite
+territoriale: radiation d'un
+PL (surcroît de travail)
+
+PL
+
+11.0
 
 42
 
-.210
+Couverture du sol,
+bâtiments compris
 
-Dépose et remise en
-état d'un pavage de
-chaussée ou d'une
-bordure en pierre
+42.1
 
-PCE
+Nouveaux éléments de
+situation
+Calcul des coordonnées
+des points de situation, y
+compris mise à jour des
+fichiers
 
-109
+42.11
 
-.211
+Saisie d'un bâtiment
+projeté
+PT
 
-Remise en état d'un
-mur après arrachage
-d'une borne
+5.8
 
-PCE
+PLAN
 
-19
+19.8
 
-Prestations
+PT
 
-Unités
+0.8
 
-334
+PT
+
+5.8
+
+42.115
+
+détermination de l'adresse BAT
+dans GRUDAMO: saisie
+du numéro (de maison),
+des identifiants de
+bâtiment (BE-GID, EGID)
+La charge de travail
+exceptionnelle liée au
+relevé des identifiants du
+bâtiment est décomptée
+en régie.
+
+16.0
+
+42.12
+
+Saisie d'un point de
+situation ou de bâtiment
+(nouveau ou modifié)
+
+42.111
+
+42.112
+
+42.113
+
+42.114
+
+42.121
+
+42.122
+
+–
+
+calcul d'un point de
+situation
+
+–
+
+ajustage pour
+digitalisation
+
+–
+
+obtention des
+coordonnées par
+saisie sur plan
+
+–
+
+saisie de la
+géométrie du
+bâtiment
+
+–
+
+calcul à partir d'un
+levé simple ou par
+mesurage
+
+–
+
+calcul à partir d'un
+levé double (point
+de situation qualifié)
+
+PT
+
+5.8
+
+PT
+
+10.1
+
+42.123
+
+42.124
+
+42.125
+
+42.126
+
+–
+
+calcul à partir de
+conditions
+géométriques
+(distances, etc.)
+
+–
+
+ajustage pour
+digitalisation
+
+–
+
+obtention des
+coordonnées par
+saisie sur plan
+
+–
+
+détermination de
+l'adresse dans le
+système de la MO:
+saisie du numéro
+(de maison), de
+l'entrée et des
+identifiants de
+bâtiment (BE-GID,
+EGID, EDID)
+
+PT
+
+5.8
+
+PLAN
+
+19.8
+
+PT
+
+0.8
+
+BAT
+
+16.0
+
+PT
+
+5.8
+
+PT
+
+5.8
+
+NOM
+
+5.0
+
+Exécution avec la mutation
+de bâtiment, positionnement
+compris.
+
+42.127
+
+–
+
+mise à jour de la
+localisation des
+adresses:
+géométrie, y
+compris le
+positionnement du
+nom
+
+Exécution en même temps
+que la mutation de bâtiment;
+par point d'axe, point de
+géométrie (noeud, points
+intermédiaires, périmètre).
+
+42.13
+42.131
+
+42.132
+
+Mise à jour du jeu de
+données de la MO
+–
+
+définition de la
+nouvelle géométrie,
+bâtiment et/ou
+couverture du sol
+et/ou objets divers
+
+–
+
+relevé et saisie d'un
+nom de bâtiment,
+qui fait partie
+intégrante de son
+adresse (ex. :
+Chalet des
+Gentianes, Poste).
+Le nom du bâtiment
+fait partie intégrante
+de l'entrée du
+bâtiment.
+
+42.133
+
+PT
+
+5.8
+
+42.2
+
+Situation supprimée
+
+42.21
+
+Radiation des
+PT
+coordonnées (y compris
+mise à jour des fichiers)
+comme de la géométrie et
+des fichiers
+
+3.0
+
+42.22
+
+Suppression de la
+PT
+géométrie pour bâtiments
+projetés
+
+3.0
+
+42.23
+
+Mise à jour des fichiers
+concernant une limite
+territoriale: points de
+situation supprimés
+(surcroît de travail)
+
+PT
+
+3.0
+
+43
+
+Surfaces
+
+43.1
+
+Surfaces d'immeubles
+
+43.11
+
+Détermination de la
+IMM
+surface d'un immeuble
+(nouveau ou modifié), plan
+compris
+
+76.8
+
+43.111
+
+–
+
+–
+
+mise à jour des
+fichiers concernant
+une limite
+territoriale:
+nouveaux points de
+situation (surcroît de
+travail)
+
+calcul d'un
+immeuble (nouveau
+ou modifié) et
+contrôle,
+
+y compris
+
+–
+
+la définition du
+périmètre de
+mutation (périmètre
+de mutation
+intérieur/ extérieur),
+
+–
+
+le relevé et la saisie
+des attributs
+(identifiant, IdentDN,
+numéro, numéro de
+parties d'immeuble)
+
+–
+
+le surcroît de travail
+inhérent à la
+détermination
+d'éventuelles
+surfaces de parties
+d'immeuble.
+
+IMM
+
+29.2
+
+43.112
+
+–
+
+mise à jour des
+fichiers dans la MO
+
+IMM
+
+27.1
+
+IMM
+
+6.0
+
+IMM
+
+14.5
+
+Registre des
+surfaces/descriptif des
+biens-fonds/ statistique de
+superficie.
+
+43.113
+
+–
+
+mise à jour des
+fichiers dans
+GRUDA-MO
+
+Registre des
+surfaces/descriptif des
+biens-fonds/ statistique de
+superficie.
+
+43.114
+
+–
+
+confection du
+tableau et du plan
+de mutation (1 ex.)
+
+Si les données fournies par
+le plan sont insuffisantes,
+procéder selon prescriptions
+cantonales.
+
+43.12
+
+Par plan supplémentaire
+(format A4 ou A3)
+
+PLAN
+
+7.5
+
+43.13
+
+Par plan supplémentaire
+(format > A3)
+
+PLAN
+
+17.0
+
+43.14
+
+Calcul des surfaces
+SPART
+partielles (échangées), y
+compris les contrôles et
+calculs d'éventuels points
+d'intersection,
+y compris les éventuelles
+définitions de surfaces.
+
+43.2
+
+Surfaces de nature
+
+43.21
+
+Détermination des
+SNAT
+surfaces de nature
+(nouvelles ou modifiées), y
+compris surfaces des
+bâtiments
+Le calcul du solde par
+soustraction ne constitue
+pas un calcul de surface.
+
+43.211
+
+43.212
+
+–
+
+calcul de la surface,
+y compris le relevé
+et la saisie des
+attributs (genre de la
+couverture du sol)
+
+–
+
+mise à jour des
+fichiers dans la MO
+
+Registre des
+surfaces/descriptif des
+biens-fonds/ registre des
+mutations/statistique de
+superficie.
+
+14.6
+
+47.7
+
+SNAT
+
+14.6
+
+SNAT
+
+27.1
+
+43.213
+
+–
+
+mise à jour des
+fichiers dans
+GRUDA-MO
+
+SNAT
+
+6.0
+
+Registre des
+surfaces/descriptif des
+biens-fonds/ registre des
+mutations/statistique de
+superficie.
+
+44
+
+Limites territoriales
+
+44.1
+
+Mise à jour d'une limite
+territoriale
+à la suite d'une mutation
+dans la commune voisine.
+
+45
 
 Exploitation des
 données
 
-3341
+45.1
 
-Diffusion des données
+Diffusion des plans,
 y compris établissement
-des documents,
-descriptif du produit,
-matériel (disquettes,
-etc.)
+des documents, descriptif
+du produit, matériel
 
-Repro.
-
-3341
-
-.1
+45.11
 
 Travail administratif
-MANDAT
 Réception du mandat,
-donnée des ordres
+fourniture des
+renseignements
 nécessaires, contrôle de
 l'exécution, facturation et
-expédition. Lors d'une
-commande simultanée
-de fichiers d'impression
-ou de fichiers de
-données concernant
-différents plans ou
-différents extraits du
-même plan, ne compter
-qu'un mandat.
+expédition.
 
-3341
-
-.2
+45.12
 
 Travail technique
 
-TEI
-Points
+45.121
 
-Points
+Livraison d'un produit
+graphique
+Extraits standard de:
 
-25
+45.1211
 
-25
+–
 
-3341
+plan du registre
+foncier
 
-.21
+–
 
-Produits graphiques
-(plan, données
-graphiques)
-Extraits standards de
-– plan du registre foncier
-–plan d'ensemble
-– plan spécial tel que
+plan d'ensemble
+
+–
+
+plan spécial tel que
 plan du réseau des
 points fixes, plan
-numéroté, plan de
-répartition des feuilles,
-plan de mutation
+numéroté
 
-.211
+–
 
-Préparatifs
-Par reproduction
-(seulement pour les
-copies de plans)
-Préparation du plan; les
-assemblages jusqu'au
-format A3 de parties de
-plan de même échelle
-sont inclus; autres
-prestations en régie.
-Lors d'une commande
-simultanée d'extraits de
-différents plans, il est
-compté un mandat par
-plan.
+plan de répartition
+des feuilles, plan de
+mutation
+
+–
+
+préparatifs
+
+En régie
 
 MANDAT
 
-8
+25.0
 
-–
+MANDAT
 
-–
-
-70
-
-A partir de données
-informatisées (avec
-supplément pour facteur
-de couche d'information,
-de zone et de surface):
-Calcul du facteur E par
-fichier
-– Premier fichier
-FICH
-Préparation du système
-avec le jeu de données
-nécessaire, sélection de
-l'extrait et des couches
-thématiques, introduction
-de l'échelle de
-représentation,
-corrections éventuelles,
-mise en place des titres
-et cadres, création des
-fichiers d'impression et
-de diffusion.
-
-– Fichiers suivants Lors FICH
-de la commande
-simultanée de différents
-extraits de même
-contenu thématique,
-issus du même jeu de
-données; sélection de
-l'extrait et des couches
-thématiques, introduction
-de l'échelle de
-représentation,
-corrections éventuelles,
-mise en place des titres
-et cadres, création des
-fichiers d'impression et
-de diffusion.
-.212
-
-–
-
-40
-
-Diffusion
-Par reproduction: y
-compris indications
-requises (commune,
-numéro de plan,
-direction du nord,
-échelle, mention
-d'autorisation, lieu, date,
-point de diffusion)
-– Héliographie,
-photocopie (par copie)
+8.0
 
 A4/A3
 
 7.5
 
+Mise à disposition du plan
+demandé
+
+45.1212
+
 –
 
-base de prix 150 g/m2
+diffusion par
+reproduction
+
+y compris indications
+requises (commune, numéro
+de plan, direction du nord,
+échelle, coordonnées,
+mention d'autorisation, lieu,
+date, organe de diffusion).
+
+45.1213
+
+–
+
+diffusion par
+reproduction
 
 >A3
 
 17
 
-–
-
-– Papier transparent
-(contre-calque)
-
-A4/A3
->A3
-
-14
-40
-
-–
-
-– Film transparent
-
 A4/A3
 
-18
+12
+
+y compris indications
+requises (commune, numéro
+de plan, direction du nord,
+échelle, coordonnées,
+mention d'autorisation, lieu,
+date, organe de diffusion).
+
+45.1214
 
 –
 
-base de prix film
-polyester 0.07 mm
+établissement d'une
+copie pour
+information (non
+certifiée)
 
->A3
+Délivrée sans traitement,
+payée comptant à l'emporter
 
-52
+45.2
 
-A partir d'un système
-informatique: Prix
-d'impression basés sur
-les tarifs des maisons de
-reproduction (données
-fournies sur disquette):
-tarif en vigueur de
-l'Association suisse des
-établissements
-d'héliographie et de
-reprographie, majoré de
-25 %. Prix pour
-installation et qualités
-spéciales de dessin
-selon barème des prix
-indicatifs: barème à
-adapter chaque année
-pour les installations
-spéciales de dessin qui
-ne sont pas proposées
-par les établissements
-de reprographie.
-– Dessin au moyen d'un
-traceur standard
+Diffusion de données
+électroniques,
+y compris établissement
+des documents, descriptif
+du produit, matériel,
+support de données.
 
-–
+45.21
 
-Service
-dessin
+Jeux de données
+existants, au format
+Interlis, datant de la
+dernière livraison
+périodique à l'OIG.
+Livraison par voie
+électronique ou sur un
+support de données. Unité
+= commune
+(arrondissement)
 
-– Dessin au moyen d'un
-traceur de précision
+45.211
 
-–
-
-Prix indicatif
-
-– Autre type
-
-–
-
-Prix indicatif
-
-–
-
-40
-
-– Diffusion sur support
-informatique,
-directement ou par
-télécommunication (avec
-supplément pour facteur
-de couche d'information,
-de zone et de surface)
-Calcul du facteur E par
-fichier
-Premier fichier
-Formatage du support,
-contrôle, établissement
-du descriptif du produit
-livré.
+Travail administratif
+Réception du mandat,
+fourniture des
+renseignements
+nécessaires, contrôle de
+l'exécution, facturation et
+expédition.
+Livraison du premier jeu
+de données
 
 FICH
 
-Fichiers suivants Lors de FICH
-la commande simultanée
-de différents extraits de
-même contenu
-thématique, issus du
-même jeu de données.
-3341
+115.0
 
-.22
+45.212
 
-Attestation d'exactitude
-– Attestation lors de la
-diffusion d'un plan
-pour plusieurs copies, à
-compter une seule fois
+Lors de la commande
+simultanée de plusieurs
+fichiers:
+Livraison des fichiers
+suivants
 
-ATTEST
+FICH
 
-– Attestation ultérieure
-avec
-3341
+51.0
 
-20
+45.22
 
-.23
+Génération de données au
+sein du système de
+production de la MO
+(parfaitement à jour).
+Production d'extraits,
+extraction de données (ex.
+AVR),
+création du fichier dans
+l'un des formats possibles
+(Interlis, DXF, DWG et
+DGN), y compris les
+compléments nécessaires
+pour des demandes de
+permis de construire.
+Réception du mandat,
+fourniture des
+renseignements
+nécessaires, contrôle de
+l'exécution, facturation et
+expédition.
 
-Produits numériques
-(listes, procès-verbaux)
-Edition standard de
-– listes de coordonnées
-– listes de parcelles
-– listes de propriétaires
-– procès-verbaux de
-station
-– fiches signalétiques
-– tableaux de mutation
-–statistiques des
-surfaces
+45.221
 
-.231
+Jeu de données excédant
+le format de dessin A3
+dans la gamme d'échelles
+1:500–1:2000.
 
-Préparation et diffusion
-Par reproduction
-A4/A3
-(photocopie)
-A partir d'un système
-informatique (diffusion
-imprimée ou support de
-données ou par
-télécommunication)
+45.2211
+
+FICH
+
+230.0
+
+FICH
+
+165.0
+
+45.222
+
+Jeu de données jusqu'au FICH
+format de dessin A3 dans
+la gamme d'échelles
+1:500– 1:2000.
+
+153.0
+
+45.3
+
+Livraison de listes et
+répertoires
+Extraits standard issus du
+jeu de données (diffusion
+imprimée, sur un support
+de données ou par
+télécommunication).
 Préparation du système,
 sélection des données,
-impression des
-données/transmission,
-formatage des supports
+impression des données,
+transmission des données,
+étiquetage des supports
+informatiques.
 
-10
+45.31
 
-10
+Répertoire des immeubles REPERT
+et des propriétaires extrait
+de GRUDA-MO avec 15
+inscriptions aumaximum
 
-En régie
+26.0
 
-En régie
+45.32
 
-1
-
-–
-
-– Jusqu'à 100 éléments PCE
-(coordonnées d'un point,
-parcelle, propriétaire,
-procès-verbal, tableau:
-sont considérés chacun
-comme 1 élément)
-
-–
-
-1.5
-
-– Plus de 100 éléments
-
-–
+Répertoire des immeubles
+et des propriétaires extrait
+de GRUDA-MO avec plus
+de 15 inscriptions
 
 En régie
 
-3341
+45.2212
 
-.3
+–
+
+premier fichier
+
+Lors de la commande
+simultanée de plusieurs
+fichiers:
+–
+
+par fichier suivant
+
+45.33
+
+Autres produits
+disponibles issus de la
+MO:
+–
+
+registres de
+coordonnées
+
+–
+
+protocoles de
+stations
+
+–
+
+fiches signalétiques
+
+–
+
+tableaux de
+mutation
+
+–
+
+tableaux de
+statistique de
+superficie
+
+En régie
+
+45.4
 
 Frais spéciaux
 
-3341
-
-.31
+45.41
 
 Saisie des données
 manquantes et
 compléments apportés
-aux données
-incomplètes
+aux données incomplètes
 
 En régie
 
-En régie
-
-3341
-
-.32
+45.42
 
 Plans, représentations,
 structures ou formats de
@@ -3341,284 +3295,188 @@ données spéciaux
 
 En régie
 
-En régie
+45.5
 
-3342
-3342
+Certificat de conformité
 
-Sécurité des données
-.1
+45.51
 
-Données informatisées
-Selon SN 612010, en
-particulier les mesures
-de protection des
-données contre
-– la perte des données
-– le vieillissement des
-supports de données
-– les dommages
-matériels
-– le vol et
-l'endommagement des
-supports de données
-– la falsification des
-données causées par
-des erreurs de logiciel
-– la falsification de
-manipulation
-– les pannes des
-mécanismes de lecture
-Sécurité périodique,
-basée sur le principe de
-plusieurs générations de
-copies
+Certificat délivré lors de la CERTIF
+diffusion d'un plan
+Si plusieurs copies, n'en
+compter qu'une seule.
 
-3342
+10.0
 
-.2
+45.52
 
-Données non
-numériques
-Selon prescriptions
-cantonales
+Certificat délivré
+ultérieurement avec
+contrôle a posteriori
 
-3343
+CERTIF
 
-Conservation
-Indemnité pour le
-mobilier et la location
-des locaux
-Les positions
-3342 Sécurité des
+39.0
+
+45.6
+
+Conservation des données
+Les frais de conservation
+des données sont
+supportés par la
+commune. Le mandant
+pour la mise à jour de la
+MO verse à la commune
+1,5% du «total des frais de
+mutation à charge du
+mandant». Les frais liés à
+la sécurité des données
+selon la norme SN 612010
+et à la conservation des
+données sont indemnisés
+annuellement comme suit:
+
+45.61
+
+Forfait de base par
+commune
+
+COMM
+
+300.0
+
+45.62
+
+Frais de conservation des Mo
 données
-3343 Conservation
+Le volume de données
+considéré, exprimé en Mo,
+correspond à la taille du
+fichier ITF généré dans le
+modèle MD.01 via Interlis,
+à partir des données de la
+MO de l'ensemble du
+territoire communal.
 
-sont indemnisées par un
-montant forfaitaire
-annuel.
-Catégorie
+46
 
-Indices
+Renseignements d'ordre
+général
 
-1
+46.1
 
-0–500
-
-400
-
-2
-
-501–1000
-
-600
-
-3
-
-1001–1500
-
-1000
-
-4
-
-1501–2500
-
-1500
-
-5
-
->2500
-
-2000
-
-Points
-
-Les communes sont
-attribuées aux catégories 1
-à 5 selon leurs indices.
-3344
-
-Délivrance de
-renseignements en relation
-avec la mensuration
-officielle
+Fourniture de
+COMM
+renseignements en
+relation avec la
+mensuration officielle
 Indemnité pour la
-délivrance de
+fourniture de
 renseignements, la
 correspondance avec
 l'autorité de surveillance et
 d'autres services qui ne
-sont pas liés à un mandat:
-4 % du chiffre d'affaires
-annuel total de mise à jour.
-[Teneur du 24. 10. 2001]
+sont pas liés à un mandat.
 
-1.3 Indice communal
-L'ampleur des travaux de mise à jour dépend de la structure de la commune. Pour chaque commune, un
-indice K est déterminé, qui tient compte de la surface construite, de la surface agricole et de la zone
-d'utilisation extensive de son territoire.
-Calcul de l'indice K:
-K = (FS * GS) + (FL * GL) + (FE * GE)
-Abréviations:
-FS = surface de la zone construite en ha
+3% du chiffre
+d'affaires annuel
+total de mise à jour
+de la MO
 
-Coefficient GS = 4
+46.2
 
-FL = surface agricole (exploitation intensive) en
-ha
+GRUDIS
+Indemnisation des frais
+pour l'accès au système
+d'information GRUDIS.
 
-Coefficient GL = 1
+1% du chiffre
+d'affaires annuel
+total de mise à jour
+de la MO
 
-FE = surface d'utilisation extensive en ha
+COMM
 
-Coefficient GE = 0.1
+350.0
 
-Les indices sont calculés par l'Office de l'information géographique [Teneur du 26. 1. 2005] .
-1.4 Suppléments pour les travaux de terrain
+1.3 Suppléments pour les travaux de terrain
 Des suppléments sont versés dans des conditions déterminées pour les travaux de terrain, y compris la
 matérialisation.
 Les suppléments suivants sont prévus:
-Zia:
-
-supplément de pente
-
-Zib:
-
-supplément pour difficultés de visibilité
-
-Zic:
-
-supplément pour le trafic
-
-Le supplément total Zi est la somme des suppléments ci-dessus. Les suppléments pour difficultés de
-visibilité ou de trafic ne peuvent être comptés que si ces difficultés sont inévitables, même avec une autre
-disposition des levés (par exemple station libre).
-Supplément de pente (Zia)
-
-L'ensemble des prix forfaitaires des travaux de terrain, matérialisation incluse, sont majorés d'un
-supplément de pente.
-Le supplément en pour cent est équivalent à la pente (10 % de déclivité = 10 % de supplément). Il ne peut
-être revendiqué que lorsque la pente du secteur concerné complique effectivement les travaux
-d'abornement et de mensuration.
-Supplément pour difficultés de visibilité (Zib)
-L'ensemble des prix forfaitaires des travaux de terrain, matérialisation incluse, sont majorés d'un
-supplément pour difficultés de visibilité.
+Zia: supplément de pente
+Zib: supplément pour difficultés de visibilité
+Zic: supplément pour le trafic
+Le supplément total Zi est la somme des suppléments ci-dessus.
+1.3.1 Supplément de pente (Zia)
+Tous les prix forfaitaires des travaux de terrain, matérialisation incluse, sont majorés d'un supplément de pente.
+Le supplément en pourcentage est équivalent à la pente (10% de déclivité = 10% de supplément). Il ne peut être
+revendiqué que lorsque la pente du secteur concerné complique effectivement les travaux d'abornement et de
+mensuration.
+1.3.2 Supplément pour difficultés de visibilité (Zib)
+Tous les prix forfaitaires des travaux de terrain, matérialisation incluse, sont majorés d'un supplément pour difficultés
+de visibilité.
 Le supplément se monte à
-10 pour de faibles difficultés
-%
-20 pour des difficultés moyennes
-%
-30 pour de fortes difficultés
-%
-40 pour de très fortes difficultés
-%
-Supplément pour le trafic (Zic)
-L'ensemble des prix forfaitaires des travaux de terrain, matérialisation incluse, sont majorés d'un
-supplément pour le trafic.
+10% pour de faibles difficultés
+20% pour des difficultés moyennes
+30% pour de grandes difficultés
+40% pour de très grandes difficultés
+Les suppléments pour difficultés de visibilité ne peuvent être revendiqués que s'il s'avère impossible d'éliminer les
+difficultés rencontrées en choisissant une structure de levé différente (recours à une station libre par exemple).
+1.3.3 Supplément pour le trafic (Zic)
+
+Tous les prix forfaitaires des travaux de terrain, matérialisation incluse, sont majorés d'un supplément pour le trafic.
 Le supplément se monte à
-10 pour des difficultés moyennes
-%
-20 pour de fortes difficultés
-%
-1.5 Indemnité de déplacement
-L'indemnité de déplacement sert à dédommager le temps de déplacement de l'équipe de terrain (aller et
-retour) du bureau à la zone de travail. Il n'est prévu aucun dédommagement pour le véhicule.
-L'ensemble des prix forfaitaires des travaux de terrain, matérialisation incluse, sont majorés d'un
-supplément pour déplacement.
-Calcul du temps de déplacement c (en minutes):
+10% pour des difficultés moyennes
+20% pour de très grandes difficultés
+Les suppléments pour le trafic ne peuvent être revendiqués que s'il s'avère impossible d'éliminer les difficultés
+rencontrées en choisissant une structure de levé différente (recours à une station libre par exemple).
+1.4 Indemnité de déplacement
+L'indemnité de déplacement sert à dédommager le temps de déplacement de l'équipe de terrain (aller et retour) au
+sein de la commune, jusqu'à la zone de travail où la mise à jour est conduite. Il n'est prévu aucun dédommagement
+pour le véhicule.
+Tous les prix forfaitaires des travaux de terrain, matérialisation incluse, sont majorés d'un supplément pour
+déplacement.
+U = périmètre du territoire communal exprimé en km
+r = U / 2π
+
+r = rayon moyen du territoire communal exprimé en km
+
+v = 40
+
+v = vitesse moyenne de déplacement exprimée en
+km/h
+
+a = r / v * 60
+
+a = temps de parcours de la distance r en minutes
+
+b = 25
+
+b = insertion dans le trafic, stationnement, décalage de
+la b = pause déjeuner en minutes
+
 c = 2a + b
 
-a = temps de déplacement (en minutes) bureaucommune de mise à jour
-b = intégration au trafic, stationnement,
-déplacement pause de midi (25 minutes)
+c = temps de déplacement exprimé en minutes
 
-Calcul du supplément pour déplacement D en pour cent:
-D = cjournée de travail
-Lorsqu'un bureau d'ingénieurs géomètres est compétent pour la mise à jour de plusieurs communes, le
-temps de déplacement cM est en règle générale pondéré en minutes:
-cM = somme (2a + B) * Ksomme K
-K = indice communal selon chiffre 1.3
-Calcul du supplément pondéré pour déplacement DM en pour cent:
-DM = cMjournée de travail
-Le calcul du supplément pour déplacement est fait par l'Office de l'information géographique [Teneur du
-26. 1. 2005].
-1.6 Suppléments pour la diffusion des données informatisées
-Lors de la diffusion de données informatisées, le travail technique de diffusion de produits graphiques (v.
-pos. 3341.211 et .212) donne droit à un supplément: les points sont multipliés par le facteur E.
-Les suppléments suivants sont prévus:
-Ef:
+z = 492
 
-facteur de couche d'information
+z = temps de travail quotidien exprimé en minutes
+(semaine de 41 heures)
 
-Ef:
+D = c / z * 100
 
-facteur de zone
+D = supplément pour déplacement exprimé en %
 
-Ef:
-
-facteur de surface
-
-Le facteur résultant E est le produit des facteurs ci-dessus.
-Facteur de couche d'information Ef
-Le facteur de couche d'information tient compte de la combinaison des couches et de la quantité des
-données. Il existe trois couches:
-Couches d'information
-
-Facteur Ef
-
-– Type 1:
-
-complètement numérique
-(plus de 4 couches)
-
-1.2
-
-– Type 2:
-
-partiellement numérique avec
-compléments, par exemple les
-bâtiments (2 à 4 couches)
-
-1.1
-
-– Type 3:
-
-partiellement numérique (1 à 2
-couches)
-
-1.0
-
-Facteur de zone Zf
-Le facteur de zone tient compte de la densité des différentes zones d'une commune. Il existe deux zones,
-qui se réfèrent aux niveaux de tolérance définis dans l'ordonnance technique sur la mensuration officielle
-(OTEMO).
-Zones
-
-Facteur de zone Zf
-
-– Type 1:
-
-niveau de tolérance 2
-
-1.1
-
-– Type 2:
-
-niveaux de tolérance 3 à 5
-
-1.0
-
-Facteur de surface Ff
-Le facteur de surface tient compte de la superficie du territoire diffusé.
-Il se calcule selon la formule suivante:
-Ff = 1 + 0.05 √F (F en ha)
+Le calcul du supplément pour déplacement est réalisé par l'Office de l'information géographique pour chaque
+commune.
 2. Tarif-temps
 2.1 Principes
-Les travaux suivants sont indemnisés au temps:
+Les travaux suivants sont indemnisés au temps consacré:
 2.1.1 Sur la base des salaires de fonction:
 –
 
-Opérations non décrites dans les positions relatives au travail.
+Opérations non décrites dans les positions répertoriant les travaux.
 
 –
 
@@ -3631,14 +3489,14 @@ Rétablissements mineurs de signes de démarcation (moins de 500 points).
 2.1.2 Sur la base du tarif-temps moyen:
 –
 
-Mutations simples de surfaces de nature.
+Mutations ne touchant que des surfaces de nature.
 
 –
 
 Mutations et rétablissements de grande envergure (plus de 25 000 points).
 
-2.2 Description des fonctions, des degrés et des prix horaires
-2.2.1 Fractions
+2.2 Description des fonctions, des degrés et des taux horaires
+2.2.1 Fonctions
 Catégories selon les
 degrés
 1
@@ -3647,18 +3505,20 @@ degrés
 
 3
 
+Personnel technique
+Responsable de l'entreprise
+
 –
 
 B
 
 A
 
-Personnel technique
-Responsable de l'entreprise
-
 Ingénieur/ingénieure
 responsable d'un département
-ou d'une succursale
+ou d'une succursale,
+suppléant/suppléante de la
+direction de l'entreprise
 
 D
 
@@ -3668,29 +3528,52 @@ B
 
 Spécialiste qualifié(e) et
 E
+indépendant(e) en génie rural,
+géomatique et informatique,
+photogrammètre qualifié(e),
+cartographe à fonction spéciale,
+responsable d'une section,
+chef/cheffe de l'équipe de
+terrain
+
+D
+
+C
+
+Spécialiste qualifié(e) et
+E
 indépendant(e) en mensuration
 
 D
 
 C
 
+Spécialiste en génie rural,
+géomatique et informatique,
+opérateur/opératrice
+indépendant(e) en
+photogrammétrie, cartographe,
+chef/cheffe de l'équipe de
+terrain
+
+F
+
 E
 
 D
 
-C
-
-F
-
-E
-
-D
+Géomaticien/géomaticienne,
+chef/cheffe de l'équipe de
+terrain (travaux simples),
+cartographe
 
 G
 
 F
 
-E
+F
+
+Personnel technique auxiliaire
 
 G
 
@@ -3698,7 +3581,9 @@ G
 
 F
 
+Personnel commercial,
 –
+personnel de secrétariat qualifié
 
 E
 
@@ -3737,51 +3622,19 @@ G
 
 F
 
-Remplaçant/remplaçante de la
-direction de l'entreprise
-
-Responsable d'une section
-Programmeur/programmeuse et
-analyste en TEI
-Photogrammètre qualifié(e)
-Spécialiste en mensuration,
-travaillant de manière
-indépendante
-Chef/cheffe de l'équipe de
-terrain
-Opérateur/opératrice
-indépendant(e) en TEI
-Opérateur/opératrice
-indépendant(e) en
-photogrammétrie
-Cartographe à fonction spéciale
-(chef/cheffe de groupe)
-Spécialiste en mensuration
-Chef/cheffe de l'équipe de
-terrain
-Opérateur/opératrice en TEI
-Opérateur/opératrice en
-photogrammétrie
-Cartographe
-Dessinateur/dessinatricegéomètre
-Chef/cheffe de l'équipe de
-terrain (travaux simples)
-Collaborateur/collaboratrice TEI,
-codificateur/codificatrice
-Cartographe
-Personnel technique auxiliaire
-Personnel administrativ
-Personnel commercial
-Personnel de secrétariat qualifié
+Personnel administratif
 
 Personnel auxiliaire de terrain
 
-Apprenti/apprentie
+Apprenti/apprentie de 1re et de
+2e année
 
-Estimation pour le prix
-horaire 1/2 G
+½G
 
-1/2 G
+Apprenti/apprentie de 3e et de
+4e année
+
+¾G
 
 2.2.2 Degrés
 Degré 1:
@@ -3792,70 +3645,127 @@ d'expérience.
 
 Degré 2:
 
-La personne considérée dispose d'un savoir-faire
-et d'une expérience qui lui permettent de traiter
-une mission de manière indépendante. Le degré 2
-sera attribué aux personnes qui ont prouvé leurs
-capacités, mais en principe après deux ans de
-pratique à compter de l'achèvement de leur
-apprentissage ou après cinq ans à compter de
-l'achèvement d'une formation professionnelle de
-rang supérieur.
+La personne considérée dispose d'un savoir-faire et
+d'une expérience qui lui permettent de traiter une
+mission de manière indépendante. Le degré 2 sera
+attribué aux personnes qui ont prouvé leurs capacités,
+mais en principe après deux ans de pratique à compter
+de l'achèvement de leur apprentissage ou après cinq
+ans à compter de l'achèvement d'une formation
+professionnelle supérieure.
 
 Degré 3:
 
 La personne considérée a acquis une grande
-expérience, un vaste savoir ou a reçu une
-formation spéciale, ce qui lui permet de traiter les
-problèmes les plus difficiles de manière
-indépendante. Le degré 3 sera attribué aux
-personnes ayant prouvé leurs capacités, mais en
-principe après dix ans de pratique.
+expérience, un vaste savoir ou a reçu une formation
+spéciale, ce qui lui permet de traiter les problèmes les
+plus difficiles de manière indépendante. Le degré 3
+sera attribué aux personnes ayant prouvé leurs
+capacités, mais en principe après dix ans de pratique.
 
-2.2.3 Prix horaires
-Catégories
-
-Points/heure
-
-A
-
-150 à 180
-
-B
-
-120 à 150
-
-C
-
-100 à 130
-
-D
-
-80 à 110
-
-E
-
-70 à 95
-
-F
-
-60 à 80
-
-G
-
-50 à 70
-
-2.3 Prix horaires et facteurs liés aux exigences pour le tarif-temps moyen
-Le tarif-temps moyen (TTM) est de 110 à 140 points par heure.
+2.2.3 Taux horaires
+Les taux horaires A à G correspondent aux valeurs fixées annuellement par la Conférence de coordination des
+services de la construction et des immeubles des maîtres d'ouvrages publics (KBOB) pour les honoraires d'après le
+temps consacré.
+2.3 Taux horaires et facteurs liés aux exigences pour le tarif-temps moyen
+Le taux horaire pour le tarif-temps moyen TTM correspond au taux moyen fixé annuellement par la KBOB.
 Facteurs liés aux exigences:
-Mutations simples de surfaces de nature
+Mutations ne touchant que des surfaces de nature
 
 Z = 0.7
 
-Mutations et rétablissements de grande
-envergure
+Mutations et rétablissements de grande envergure
 
 Z = 0.762
+
+Liste des abréviations utilisées
+Abréviation
+
+Description
+
+AVR
+
+Données réduites de la mensuration officielle
+(géoproduit)
+
+BE-GID
+
+Identifiant cantonal de bâtiment
+
+DXF, DWG, DGN
+
+Formats de données de logiciels de SIG courants du
+marché
+
+EDID
+
+Identifiant fédéral d'entrée
+
+EGID
+
+Identifiant fédéral de bâtiment
+
+GRUDA
+
+Banque de données des biens-fonds du canton de
+Berne
+
+GRUDA-MO
+
+GRUDA renouvelé, version 2010
+
+GRUDIS
+
+Système d'information sur les données relatives aux
+immeubles du canton de Berne
+
+IdentDN
+
+Numéro d'identification du domaine de numérotation
+
+ITF
+
+Format de données (Interlis)
+
+MD.01
+
+Modèle de données 2001 de la mensuration officielle
+
+MO
+
+Mensuration officielle
+
+NomMut
+
+Nom de la mutation
+
+OIG
+
+Office de l'information géographique
+
+PFA
+
+Point fixe altimétrique
+
+PFP4
+
+Point fixe planimétrique de 4e ordre
+
+SN 612010
+
+Norme suisse no 612 010
+
+TexteMut
+
+Texte de la mutation
+
+Annexe 2 [Introduite le 2. 3. 2011]
+à l'article 16
+Valeur du point
+La valeur du point (P) en francs se calcule comme suit:
+
+L'Office de l'information géographique communique chaque année au 1er janvier la valeur maximale autorisée du
+point.
 
 Appendice
 5.3.1997 O
@@ -3864,22 +3774,26 @@ Modifications
 9.8.2000 O
 ROB 00–61; en vigueur dès le 1. 10. 2000
 Dispositions transitoires
-Le conservateur ou la conservatrice du registre foncier impartit au mandant ou à la mandante, ou, à
-
-défaut, au propriétaire foncier ou à la propriétaire foncière, un délai approprié pour requérir l'inscription des
-affaires relevant de la couche d'information «biens-fonds» en cours mais non encore inscrites au registre
-foncier. Si ce délai expire sans avoir été utilisé, le géomètre conservateur ou la géomètre conservatrice les
-annule. Les frais d'annulation et de rétablissement éventuel de l'abornement antérieur sont supportés par
-le mandant ou la mandante, ou, à défaut, par la commune (art. 41 de la loi du 15 janvier 1996 sur la
-mensuration officielle [LMO] [RSB 215.341]). Celle-ci sera informée avant le début des travaux.
+Le conservateur ou la conservatrice du registre foncier impartit au mandant ou à la mandante, ou, à défaut, au
+propriétaire foncier ou à la propriétaire foncière, un délai approprié pour requérir l'inscription des affaires relevant de
+la couche d'information «biens-fonds» en cours mais non encore inscrites au registre foncier. Si ce délai expire sans
+avoir été utilisé, le géomètre conservateur ou la géomètre conservatrice les annule. Les frais d'annulation et de
+rétablissement éventuel de l'abornement antérieur sont supportés par le mandant ou la mandante, ou, à défaut, par
+la commune (art. 41 de la loi du 15 janvier 1996 sur la mensuration officielle [LMO] [RSB 215.341]). Celle-ci sera
+informée avant le début des travaux.
 24.10.2001 O
 ROB 01–73; en vigueur dès le 1. 1. 2002
 26.1.2005 O
-ROB 05–11 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et de
-l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 4. 2005
+ROB 05–11 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et de l'énergie
+(O d'organisation TTE, OO TTE); en vigueur dès le 1. 4. 2005
 29.10.2008 O
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
 14.10.2009 O
-ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
-en vigueur dès le 1. 1. 2010
+ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administration cantonale décentralisée; en vigueur
+dès le 1. 1. 2010
+2.3.2011 O
+ROB 11–28; en vigueur dès le 1. 6. 2011
+Dispositions transitoires
+1. L'article 16 s'applique dès le 1er janvier 2013.
+2. Jusqu'au 31 décembre 2012, la valeur du point est déterminée conformément à l'annexe 2.
