@@ -4,8 +4,8 @@ sr: "916.151.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/79"
 title: "Verordnung des BLW vom 17. Januar 2007 über die Liste von Rebsorten zur Anerkennung und zur Produktion von Standardmaterial und das Rebsortenverzeichnis (Rebsortenverordnung)"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20090101-de-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20110601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und das Rebsortenverzeichnis
 916.151.7
 
 (Rebsortenverordnung)
-vom 17. Januar 2007 (Stand am 1. Januar 2009)
+vom 17. Januar 2007 (Stand am 1. Juni 2011)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 9 Absatz 3 der Saatgutverordnung vom 7. Dezember 19981,
@@ -25,11 +25,12 @@ sowie auf Artikel 7 Absatz 3 der Weinverordnung vom 14. November 20072,3
 verordnet:
 
 1. Abschnitt: Rebsortenliste
-Art. 1
+Art. 14
 
 Liste der zur Anerkennung zugelassenen Sorten
 
-Die Sortenliste im Anhang 1 enthält die Rebsorten und Klone, deren Material anerkannt werden kann.
+Die Sortenliste in Anhang 1 enthält die Rebsorten sowie die Klone, deren Material
+anerkannt werden kann.
 Art. 2
 
 Liste der zur Produktion von Standardmaterial zugelassenen Sorten
@@ -43,12 +44,6 @@ Art. 3
 Rebsortenverzeichnis
 
 Zum Anbau in der Schweiz empfohlen sind die Rebsorten, die im Rebsortenverzeichnis im Anhang 3 dieser Verordnung aufgeführt sind.
-Art. 4
-
-Aufnahme neuer Rebsorten
-
-Sorten, die neu ins Rebsortenverzeichnis aufgenommen werden sollen, müssen von
-der Forschungsanstalt Agroscope Changins-Wädenswil ACW in Changins (Forschungsanstalt) auf ihre Eignung geprüft werden.
 
 AS 2007 395
 1
@@ -58,13 +53,22 @@ SR 916.140
 3
 Fassung des zweiten Satzes gemäss Ziff. I der V des BLW vom 3. Dez. 2008, in Kraft seit
 1. Jan. 2009 (AS 2008 6151).
+4
+Fassung gemäss Ziff. I der V des BLW vom 6. Mai 2011, in Kraft seit 1. Juni 2011 (AS
+2011 2169).
 
 1
 
 916.151.7
-Art. 5
+Art. 4
 
 Landwirtschaft
+
+Aufnahme neuer Rebsorten
+
+Sorten, die neu ins Rebsortenverzeichnis aufgenommen werden sollen, müssen von
+der Forschungsanstalt Agroscope Changins-Wädenswil ACW in Changins (Forschungsanstalt) auf ihre Eignung geprüft werden.
+Art. 5
 
 Richtlinien für die Prüfung
 
@@ -96,7 +100,7 @@ Art. 8
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 19984 über das Rebsortenverzeichnis und über
+Die Verordnung vom 7. Dezember 19985 über das Rebsortenverzeichnis und über
 die Prüfung der Rebsorten wird aufgehoben.
 Art. 9
 
@@ -104,7 +108,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2007 in Kraft.
 
-4
+5
 
 2
 
@@ -114,10 +118,10 @@ Diese Verordnung tritt am 1. März 2007 in Kraft.
 
 Rebsortenverordnung
 
-Anhang 1
+Anhang 16
 (Art. 1)
 
-Liste der zur Anerkennung zugelassenen Sorten5
+Liste der zur Anerkennung zugelassenen Sorten7
 1. Unterlagen
 Sorte
 
@@ -129,6 +133,10 @@ Klon
 3309 C
 
 5BB
+
+Gravesac
+
+7
 
 5 Gm
 198
@@ -143,9 +151,8 @@ RAC 1
 6-22 Gm
 
 Fercal
-Gravesac
 
-5
+6
 
 3
 
@@ -173,6 +180,8 @@ ENTAV 264
 762
 FR 78
 
+Bereinigt gemäss Ziff. II Abs. 1 der V des BLW vom 6. Mai 2011, in Kraft seit 1. Juni
+2011 (AS 2011 2169).
 Die Sorten dieser Liste sind ebenfalls zur Produktion von Standardmaterial zugelassen.
 
 3
@@ -181,10 +190,12 @@ Die Sorten dieser Liste sind ebenfalls zur Produktion von Standardmaterial zugel
 
 Landwirtschaft
 
-2. Edelreiser
+. Edelreiser
 Sorte
 
+Amigne B
 Arvine B
+Carminoir N
 Chardonnay B
 
 Charmont B
@@ -192,28 +203,29 @@ Chasselas B
 
 Diolinoir N
 Doral B
+Galotta N
 Gamaret N
 Gamay N
 
+Gamay de Chaudenay N
 Garanoir N
 Gewürztraminer RS
+Humagne blanc B
+Humagne rouge N
 Johanniter B
-Merlot N
-
-Müller-Thurgau B
-
-Pinot blanc B
 
 4
 
 Klon
 
-RAC 22
+Synonym/Bemerkungen
 
-Synonym
+RAC 32
+RAC 22
 
 Petite Arvine
 
+RAC 30
 ENTAV 76
 RAC 17
 RAC 26
@@ -231,32 +243,23 @@ Gutedel
 RAC 16
 RMW 1
 RAC 13
+RAC 29
 RAC 14
 RAC 9
 RAC 10
 RAC 23
+RAC 37
+
+Färbertraube/Gamay teinturier
+
 RAC 15
 RAC 25
 RMW 97-43
+RAC 33
+RAC 38
+FR 340
 
 Roter Traminer/Savagnin rose aromatique/Traminer
-
-FR 340
-ENTAV 181
-RAC 19
-RAC 20
-RAC 21
-RMW 97-34
-FR1
-FR2
-FR3
-RMW 50/30
-FR 70
-RAC 28
-
-Rivaner
-
-Weissburgunder/Weisser Burgunder/Pinot bianco
 
 916.151.7
 
@@ -264,14 +267,32 @@ Rebsortenverordnung
 
 Sorte
 
+Klon
+
+Mara N
+RAC 31
+Marsanne B
+Merlot N
+
+Müller-Thurgau B
+
+Pinot blanc B
+
 Pinot gris G
 
-Klon
+RAC 35
+RAC 36
+
+FR1
+FR2
+FR3
+RMW 50/30
+FR 70
+RAC 28
 
 RAC 18
 RMW 95-8
 
-Pinot noir N
 FAW 1
 RAC 11
 RAC 12
@@ -280,23 +301,53 @@ RMW 89-3
 RMW Classic
 RMW M891
 RMW M903
-Pinotage N
-Rheinriesling B
-Solaris B
-Syrah N
 
-Synonym
+Rheinriesling B
+Savagnin blanc B
+Solaris B
+
+Ermitage/Hermitage/Marsanne blanche
+
+Rivaner
+
+Weissburgunder/Weisser Burgunder/Pinot bianco
 
 Grauburgunder/Pinot grigio/Malvoisie/Ruländer
-Blauburgunder/Blauer Burgunder/Blauer Spätburgunder/Clevner/Frühburgunder/Klevner/Pinot nero
+Blauburgunder/Blauer Burgunder/Blauer Spätburgunder/Clevner/Frühburgunder/Klevner/
+Pinot nero
 
 48C
 FR 52
 Gm 239-25
+RAC 34
 
 Weisser Riesling
+Heida/Païen/Weisser Traminer
 
 FR 240-75
+
+Sylvaner B
+RAC 39
+Syrah N
+
+Provisorische Aufnahme nach Artikel 9 Absatz 6 der
+Rebenpflanzgutverordnung des EVD (SR 916.151.3)
+
+ENTAV 181
+RAC 19
+RAC 20
+RAC 21
+RMW 97-34
+
+Pinot noir N
+
+Pinotage N
+
+Synonym/Bemerkungen
+
+Gros Rhin/Grüner Sylvaner/
+Johannisberg/Rhin/Silvaner
+
 ENTAV 470
 
 5
@@ -305,7 +356,7 @@ ENTAV 470
 
 Landwirtschaft
 
-Anhang 26
+Anhang 28
 (Art. 2)
 
 Liste der zur Produktion von Standardmaterial
@@ -316,7 +367,6 @@ Synonym
 
 Aligoté B
 Altesse B
-Amigne B
 Ancelotta N
 Arneis B
 Aurora B
@@ -336,7 +386,6 @@ Cabernet Jura N
 Cabernet-Sauvignon N
 Cabertin N
 Cardinal RG
-Carminoir N
 Cascade N
 Chambourcin N
 Chasselas rose RS
@@ -354,12 +403,14 @@ Excelsior B
 Ferdinand de Lesseps B
 Freisa N
 Freisamer B
-Galotta N
 Gamay de Bouze N
-Gamay Chaudenay N
-Gamey Fréaux N
+Gamay Fréaux N
 Gf Ga 48-12 N
-6
+Gouais B
+Himbertscha B
+Isabella N
+Kerner B
+8
 
 6
 
@@ -373,10 +424,10 @@ Landroter/Rouge du pays
 Freiburger
 Färbertraube/Gamay teinturier
 Färbertraube/Gamay teinturier
-Färbertraube/Gamay teinturier
+Gwäss
 
-Fassung gemäss Ziff. II der V des BLW vom 3. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6151).
+Fassung gemäss Ziff. II Abs. 2 der V des BLW vom 6. Mai 2011, in Kraft seit 1. Juni
+2011 (AS 2011 2169).
 
 916.151.7
 
@@ -384,14 +435,6 @@ Rebsortenverordnung
 
 Sorte
 
-Synonym
-
-Gouais B
-Himbertscha B
-Humagne blanc B
-Humagne rouge N
-Isabella N
-Kerner B
 Königliche Magdalenen B
 Lafnetscha B
 Limberger N
@@ -400,21 +443,17 @@ Magliasina N
 Malbec N
 Maréchal Foch N
 Mariafeld N
-Marsanne blanche B
 Mondeuse N
-MRAC 3022 N
 Muscat à petits grains blancs B
 Muscat bleu N
 Muscat dit du Pays B
 Muscat Olivier B
-Muscat Valais B
 Nero N
 New York B
 Ontario N
 Orion B
 Petit Verdot N
 Perle von Csaba B
-Pinot Oberlin N
 Pinotin N
 Pirovano 15 N
 Porza B
@@ -426,17 +465,12 @@ Romulus B
 Roussanne B
 Sauvignon blanc B
 Sauvignon gris G
-Savagnin blanc B
 Savagnin rose RS
 Scheurebe B
 Seibel 5455 N
 Seidentraube N
 Sémillon B
 Seyval blanc B
-Sylvaner B
-
-Gwäss
-
 Triumph vom Elsass N
 Trollinger N
 Verdelet 91-10 B
@@ -444,10 +478,10 @@ Viognier B
 Zalagyöngye B
 Zweigelt N
 
+Synonym
+
 Blauer Lemberger/Blaufränkisch/Lemberger
 
-Ermitage/Hermitage
-Gamay x Reichensteiner C41
 Muscat blanc/Muscat en Valais
 Moscato giallo/Muscat en Valais
 
@@ -455,12 +489,9 @@ VB 91-26-19
 
 Petit Rhin
 
-Weisser Traminer
 Klevner de Heiligenstein
 Plantet
 
-Gros Rhin/Grüner Sylvaner/
-Johannisberg/Rhin/Silvaner
 Blauer Trollinger/Schiava/Vernatsch
 Petit Viognier/Vionnier
 Zweigeltrebe
@@ -471,7 +502,7 @@ Zweigeltrebe
 
 Landwirtschaft
 
-Anhang 37
+Anhang 39
 (Art. 3)
 
 Rebsortenverzeichnis
@@ -587,7 +618,7 @@ Freisa
 Gamaret
 Gamay
 
-7
+9
 
 Fassung gemäss Ziff. II der V des BLW vom 3. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6151).

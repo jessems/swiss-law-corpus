@@ -4,8 +4,8 @@ sr: "916.151.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/79"
 title: "Ordonnance de l'OFAG du 17 janvier 2007 concernant la liste des cépages admis à la certification et à la production de matériel standard et l'assortiment des cépages (Ordonnance sur les cépages)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20090101-fr-pdf-a.pdf"
+version: "2011-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20110601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernant la liste des cépages admis à la certification
 et à la production de matériel standard
 et l’assortiment des cépages
 (Ordonnance sur les cépages)
-du 17 janvier 2007 (Etat le 1er janvier 2009)
+du 17 janvier 2007 (Etat le 1er juin 2011)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 9, al. 3, de l’ordonnance du 7 décembre 1998 sur les semences1,
@@ -122,10 +122,10 @@ La présente ordonnance entre en vigueur le 1er mars 2007.
 
 Ordonnance sur les cépages
 
-Annexe 1
+Annexe 15
 (art. 1)
 
-Liste des variétés admises à la certification5
+Liste des variétés admises à la certification6
 1. Porte-greffes
 Variété
 
@@ -135,6 +135,10 @@ Variété
 3309 C
 
 5BB
+
+Gravesac
+
+6
 
 3
 5 Gm
@@ -150,7 +154,6 @@ RAC 1
 6-22 Gm
 
 Fercal
-Gravesac
 
 5
 
@@ -180,6 +183,8 @@ ENTAV 264
 762
 FR 78
 
+Mise à jour selon le ch. II de l’O de l’OFAG du 6 mai 2011, en vigueur depuis le
+1er juin 2011 (RO 2011 2169).
 Les variétés figurant dans la présente liste sont également admises à la production de
 matériel standard.
 
@@ -192,7 +197,14 @@ Agriculture
 2. Greffons
 Variété
 
+Clone
+
+Synonyme/Remarques
+
+Amigne B
+RAC 32
 Arvine B
+Carminoir N
 Chardonnay B
 
 Charmont B
@@ -200,28 +212,24 @@ Chasselas B
 
 Diolinoir N
 Doral B
+Galotta N
 Gamaret N
 Gamay N
 
+Gamay de Chaudenay N
 Garanoir N
 Gewürztraminer RS
+Humagne blanc B
+Humagne rouge N
 Johanniter B
-Merlot N
-
-Müller-Thurgau B
-
-Pinot blanc B
 
 4
 
-Clone
-
 RAC 22
-
-Synonyme
 
 Petite Arvine
 
+RAC 30
 ENTAV 76
 RAC 17
 RAC 26
@@ -239,32 +247,23 @@ Gutedel
 RAC 16
 RMW 1
 RAC 13
+RAC 29
 RAC 14
 RAC 9
 RAC 10
 RAC 23
+RAC 37
+
+Färbertraube/Gamay teinturier
+
 RAC 15
 RAC 25
 RMW 97-43
+RAC 33
+RAC 38
+FR 340
 
 Roter Traminer/Savagnin rose aromatique/Traminer
-
-FR 340
-ENTAV 181
-RAC 19
-RAC 20
-RAC 21
-RMW 97-34
-FR1
-FR2
-FR3
-RMW 50/30
-FR 70
-RAC 28
-
-Rivaner
-
-Weissburgunder/Weisser Burgunder/Pinot bianco
 
 916.151.7
 
@@ -272,14 +271,32 @@ Ordonnance sur les cépages
 
 Variété
 
+Clone
+
+Mara N
+RAC 31
+Marsanne B
+Merlot N
+
+Müller-Thurgau B
+
+Pinot blanc B
+
 Pinot gris G
 
-Clone
+RAC 35
+RAC 36
+
+FR1
+FR2
+FR3
+RMW 50/30
+FR 70
+RAC 28
 
 RAC 18
 RMW 95-8
 
-Pinot noir N
 FAW 1
 RAC 11
 RAC 12
@@ -288,25 +305,56 @@ RMW 89-3
 RMW Classic
 RMW M891
 RMW M903
-Pinotage N
-Rheinriesling B
-Solaris B
-Syrah N
 
-Synonyme
+Rheinriesling B
+
+Savagnin blanc B
+Solaris B
+
+Ermitage/Hermitage/Marsanne blanche
+
+Rivaner
+
+Weissburgunder/Weisser Burgunder/Pinot bianco
 
 Grauburgunder/Pinot grigio/Malvoisie/Ruländer
-Blauburgunder/Blauer Burgunder/Blauer
-Spätburgunder/Clevner/Frühburgunder/Klevner/Pinot
-nero
+Blauburgunder/Blauer Burgunder/Blauer Spätburgunder/Clevner/Frühburgunder/Klevner/
+Pinot nero
 
 48C
 FR 52
 Gm 239-25
+RAC 34
 
 Weisser Riesling
 
+Heida/Païen/Weisser Traminer
+
 FR 240-75
+
+Sylvaner B
+RAC 39
+Syrah N
+
+Admission provisoire selon art. 9, al. 6, de
+l’ordonnance du DFE du 2 novembre 2006 sur les
+plants de vigne (RS 916.151.3)
+
+ENTAV 181
+RAC 19
+RAC 20
+RAC 21
+RMW 97-34
+
+Pinot noir N
+
+Pinotage N
+
+Synonyme/Remarques
+
+Gros Rhin/Grüner Sylvaner /
+Johannisberg/Rhin/Sylvaner
+
 ENTAV 470
 
 5
@@ -315,7 +363,7 @@ ENTAV 470
 
 Agriculture
 
-Annexe 26
+Annexe 27
 (art. 2)
 
 Liste des variétés admises à la production de matériel standard
@@ -323,7 +371,6 @@ Variété
 
 Aligoté B
 Altesse B
-Amigne B
 Ancelotta N
 Arneis B
 Aurora B
@@ -343,7 +390,6 @@ Cabernet Jura N
 Cabernet-Sauvignon N
 Cabertin N
 Cardinal RG
-Carminoir N
 Cascade N
 Chambourcin N
 Chasselas rose RS
@@ -361,14 +407,16 @@ Excelsior B
 Ferdinand de Lesseps B
 Freisa N
 Freisamer B
-Galotta N
 Gamay de Bouze N
-Gamay Chaudenay N
-Gamey Fréaux N
+Gamay Fréaux N
 Gf Ga 48-12 N
 Gouais B
 Himbertscha B
-6
+Isabella N
+Kerner B
+Königliche Magdalenen B
+Lafnetscha B
+7
 
 6
 
@@ -384,11 +432,10 @@ Landroter/Rouge du pays
 Freiburger
 Färbertraube/Gamay teinturier
 Färbertraube/Gamay teinturier
-Färbertraube/Gamay teinturier
 Gwäss
 
-Nouvelle teneur selon le ch. II de l'O de l'OFAG du 3 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6151).
+Nouvelle teneur selon le ch. II de l'O de l'OFAG du 6 mai 2011, en vigueur depuis le
+1er juin 2011 (RO 2011 2169).
 
 916.151.7
 
@@ -396,33 +443,25 @@ Ordonnance sur les cépages
 
 Variété
 
-Humagne blanc B
-Humagne rouge N
-Isabella N
-Kerner B
-Königliche Magdalenen B
-Lafnetscha B
+Synonyme
+
 Limberger N
 Léon Millot N
 Magliasina N
 Malbec N
 Maréchal Foch N
 Mariafeld N
-Marsanne blanche B
 Mondeuse N
-MRAC 3022 N
 Muscat à petits grains blancs B
 Muscat bleu N
 Muscat dit du Pays B
 Muscat Olivier B
-Muscat Valais B
 Nero N
 New York B
 Ontario N
 Orion B
 Petit Verdot N
 Perle von Csaba B
-Pinot Oberlin N
 Pinotin N
 Pirovano 15 N
 Porza B
@@ -434,14 +473,12 @@ Romulus B
 Roussanne B
 Sauvignon blanc B
 Sauvignon gris G
-Savagnin blanc B
 Savagnin rose RS
 Scheurebe B
 Seibel 5455 N
 Seidentraube N
 Sémillon B
 Seyval blanc B
-Sylvaner B
 Triumph vom Elsass N
 Trollinger N
 Verdelet 91-10 B
@@ -449,12 +486,8 @@ Viognier B
 Zalagyöngye B
 Zweigelt N
 
-Synonyme
-
 Blauer Lemberger/Blaufränkisch/Lemberger
 
-Ermitage/Hermitage
-Gamay x Reichensteiner C41
 Muscat blanc/Muscat en Valais
 Moscato giallo/Muscat en Valais
 
@@ -462,12 +495,9 @@ VB 91-26-19
 
 Petit Rhin
 
-Weisser Traminer
 Klevner de Heiligenstein
 Plantet
 
-Gros Rhin/Grüner Sylvaner/
-Johannisberg/Rhin/Silvaner
 Blauer Trollinger/Schiava/Vernatsch
 Petit Viognier/Vionnier
 Zweigeltrebe
@@ -478,7 +508,7 @@ Zweigeltrebe
 
 Agriculture
 
-Annexe 37
+Annexe 38
 (art. 3)
 
 Assortiment des cépages
@@ -594,7 +624,7 @@ Freisa
 Gamaret
 Gamay
 
-7
+8
 
 Nouvelle teneur selon le ch. II de l'O de l'OFAG du 3 déc. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6151).
