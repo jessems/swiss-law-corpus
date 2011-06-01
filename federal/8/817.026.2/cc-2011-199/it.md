@@ -4,8 +4,8 @@ sr: "817.026.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/199"
 title: "Ordinanza dell'USAV del 30 marzo 2011 sull'importazione di derrate alimentari originarie o provenienti dal Giappone"
 lang: "it"
-version: "2011-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20110414/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20110414-it-pdf-a.pdf"
+version: "2011-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20110602/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20110602-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ o provenienti dal Giappone
 
 817.026.2
 
-del 30 marzo 2011 (Stato 14 aprile 2011)
+del 30 marzo 2011 (Stato 2 giugno 2011)
 
 L’Ufficio federale della sanità pubblica (UFSP),
 visto l’articolo 68 capoverso 1 dell’ordinanza del 23 novembre 20051 sulle derrate
@@ -47,7 +47,7 @@ Valori massimi
 
 1 Le derrate alimentari di cui all’articolo 1 non possono superare i valori massimi
 
-dell’allegato II del regolamento di esecuzione (UE) n. 297/20114.
+dell’allegato II del regolamento di esecuzione (UE) n. 297/20114.5
 2 Se superano i valori massimi, non possono essere immesse sul mercato.
 
 Art. 2
@@ -57,7 +57,7 @@ Dichiarazione
 1 Una derrata alimentare di cui all’articolo 1 può essere importata in Svizzera sol-
 
 tanto se accompagnata da una dichiarazione secondo l’allegato I del regolamento di
-esecuzione (UE) n. 297/20115.6
+esecuzione (UE) n. 297/20116.7
 RU 2011 1295
 1
 RS 817.02
@@ -68,14 +68,15 @@ Introdotto dal n. I dell'O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2
 (RU 2011 1569).
 4
 Regolamento di esecuzione (UE) n. 297/2011 della Commissione del 25 mar. 2011 che
-impone condizioni speciali per l’importazione di alimenti per animali e prodotti alimentari originari del Giappone o da esso provenienti, a seguito dell’incidente alla centrale
-nucleare di Fukushima, GU L 80, del 26.3.2011, pag. 5; modificato in ultimo dal
-regolamento (UE) n. 351/2011, GU L 97, del 12.4.2011, pag. 20.
+impone condizioni speciali per l’importazione di alimenti per animali e prodotti
+alimentari originari del Giappone o da esso provenienti, a seguito dell’incidente alla
+centrale nucleare di Fukushima, GU L 80, del 26.3.2011, pag. 5; modificato in ultimo dal
+regolamento (UE) n. 506/2011, GU L 136, del 24.5.2011, pag. 52.
 5
-Vedi nota all’art. 1a.
+Nuovo testo giusta il n. I dell'O dell’UFSP del 1° giu. 2011, in vigore dal 2 giu. 2011
+(RU 2011 2359).
 6
-Nuovo testo giusta il n. I dell'O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
-(RU 2011 1569).
+Vedi nota all’art. 1a.
 
 1
 
@@ -92,14 +93,15 @@ competente.
 colo 3, l’autorità di cui al capoverso 3 deve confermare che il tenore dei radionuclidi
 iodio 131, cesio 134 e cesio 137 non supera i valori massimi indicati nell’articolo 2
 paragrafo 3 del regolamento di esecuzione (UE) n. 297/2011.
-Art. 37
+Art. 38
 
 Rapporto d’analisi
 
 Se la derrata alimentare proviene dalle prefetture di Fukushima, Gunma, Ibaraki,
-Tochigi, Miyagi, Yamagata, Niigata, Nagano, Yamanashi, Saitama, Tokyo o Chiba,
-incluse le acque costiere di queste prefetture, alla dichiarazione deve essere allegato
-un rapporto d’analisi sul tenore dei radionuclidi iodio 131, cesio 134 e cesio 137.
+Tochigi, Miyagi, Yamagata, Niigata, Nagano, Yamanashi, Saitama, Tokyo, Chiba o
+Kanagawa, incluse le acque costiere di queste prefetture, alla dichiarazione deve
+essere allegato un rapporto d’analisi sul tenore dei radionuclidi iodio 131, cesio 134
+e cesio 137.
 Art. 4
 
 Codificazione della partita
@@ -111,47 +113,54 @@ un codice di identificazione.
 
 riassume i risultati del campionamento e dell’analisi, come pure su tutti i documenti
 che accompagnano la partita.
-Art. 58
+Art. 59
 
 Notifica agli uffici doganali
 
 Le partite contenenti derrate alimentari secondo l’articolo 1 devono essere notificate
-all’ufficio doganale interessato9.
+all’ufficio doganale interessato10.
 Art. 6
 
 Attività di controllo nell’ambito dell’importazione
 
 1 I controlli ufficiali eseguiti nell’ambito dell’importazione comprendono:
 
-7
-8
-9
-10
-
-2
-
 a.
 
 un esame sistematico dei documenti e un controllo d’identità;
 
-b.10
-
-un esame della merce, comprese le analisi di laboratorio per rilevare la presenza di iodio 131, cesio 134 e cesio 137 eseguite su:
+b.11 un esame della merce, comprese le analisi di laboratorio per rilevare la presenza di iodio 131, cesio 134 e cesio 137 eseguite su:
 1. almeno il 10 per cento delle partite di derrate alimentari provenienti
 dalle prefetture e dalle acque costiere di cui all’articolo 3,
-2. almeno il 20 per cento delle partite di derrate alimentari che non provengono da una delle prefetture o dalle acque costiere di cui all’articolo 3.
+7
+8
+9
+10
+11
+
+2
 
 Nuovo testo giusta il n. I dell'O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
 (RU 2011 1569).
+Nuovo testo giusta il n. I dell'O dell’UFSP del 1° giu. 2011, in vigore dal 2 giu. 2011
+(RU 2011 2359).
 Nuovo testo giusta il n. I dell'O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
 (RU 2011 1569).
 http://www.ezv.admin.ch/kontakt/01972/index.html?lang=it
-Nuovo testo giusta il n. I dell'O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
-(RU 2011 1569).
+Nuovo testo giusta il n. I dell'O dell’UFSP del 1° giu. 2011, in vigore dal 2 giu. 2011
+(RU 2011 2359).
 
 Importazione di derrate alimentari originarie o provenienti dal Giappone
 
+2.
+3.
+
 817.026.2
+
+almeno il 20 per cento delle partite di derrate alimentari che non provengono da una delle prefetture o dalle acque costiere di cui all’articolo 3,
+almeno il 20 per cento delle partite di derrate alimentari che sono state
+spedite da una delle prefetture di cui all’articolo 3, ma che non provengono da una di queste prefetture o dalle sue acque costiere e che
+durante il trasporto non sono state esposte a radioattività.
 
 2 L’autorità di esecuzione libera una partita soltanto se:
 
@@ -163,7 +172,7 @@ b.
 
 dall’esame della merce risulta che il tenore dei radionuclidi iodio 131,
 cesio 134 e cesio 137 non supera i valori massimi indicati nell’articolo 2
-paragrafo 3 del regolamento di esecuzione (UE) n. 297/201111.
+paragrafo 3 del regolamento di esecuzione (UE) n. 297/201112.
 
 3 L’autorità
 
@@ -180,7 +189,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 31 marzo 2011.
 
-11
+12
 
 Vedi nota all’art. 2 cpv. 1.
 
