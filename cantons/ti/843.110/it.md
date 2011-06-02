@@ -1,72 +1,72 @@
 ---
 jurisdiction: "TI"
 number: "843.110"
-title: "Regolamento sul lavoro a domicilio"
+title: "Regolamento sul lavoro nell’industria, nell’artigianato e nel commercio e sul lavoro a domicilio"
 lang: "it"
-version: "1995-02-14"
-source: "https://www.lexfind.ch/tolv/107540/it"
+version: "2011-06-03"
+source: "https://www.lexfind.ch/tolv/107566/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20351"
 format: "pdf"
 ---
 
-10.1.1.3.1: R sul lavoro a domicilio - 6 giugno 1984
-10.1.1.3.1
+843.110
+
 Regolamento
-sul lavoro a domicilio
-(del 6 giugno 1984)
+sul lavoro nell’industria, nell’artigianato e nel commercio
+e sul lavoro a domicilio
+(del 31 maggio 2011)
 IL CONSIGLIO DI STATO
-DELLA REPUBBLICA E CANTONE DEL TICINO
-[1]
-vista la Legge federale sul lavoro a domicilio
-del 20 marzo 1981 e relativa Ordinanza di esecuzione del
-20 dicembre 1982;
-vista la Legge di applicazione alla Legge federale sul lavoro a domicilio del 12 marzo 1984;
-d e c r e t a :
-Dipartimento competente (art. 2 LCLD)
-[2]
+DELLA REPUBBLICA E CANTONE TICINO
+vista la legge federale sul lavoro nell’industria, nell’artigianato e nel commercio (Legge sul lavoro,
+LL) del 13 marzo 1964;
+vista la legge federale sul lavoro a domicilio del 20 marzo 1981 (LLD);
+vista la legge di applicazione della legge federale sul lavoro nell’industria, nell’artigianato e nel
+commercio e della legge federale sul lavoro a domicilio del 14 marzo 2011,
+decreta:
+Autorità competente
+(art. 2 Legge)
 Art. 1
-Il Dipartimento delle Finanze e dell’ Economia e per esso l’ Uﬃcio amministrativo e della
-consulenza è incaricato di applicare la Legge federale e cantonale sul lavoro a domicilio.
-Tasse
+L’applicazione della legislazione federale e cantonale sul lavoro nell’industria,
+nell’artigianato e nel commercio e sul lavoro a domicilio è affidata all’Ufficio dell’ispettorato del
+lavoro (in seguito: UIL), in quanto determinate competenze non siano espressamente riservate ad
+altre autorità.
+Commissione cantonale paritetica del lavoro
+(art. 3 Legge)
+1La Commissione cantonale paritetica del lavoro è composta da 5 a 7 membri, di cui 2
 Art. 2
-
-Per le deroghe di cui all’ art. 7 cpv. 1 della LLD è percepita una tassa di fr. 70.- .
-
-Commissione del lavoro a domicilio (art. 4 LCLD)
-1La Commissione del lavoro a domicilio (denominata in seguito Commissione) è composta di
+in rappresentanza delle associazioni dei lavoratori e 2 in rappresentanza delle associazioni dei
+datori di lavoro.
+2La segreteria è assicurata dall’UIL.
+3Per il resto è applicabile il Regolamento concernente le commissioni, i gruppi di lavoro e le
+rappresentanze presso enti di nomina del Consiglio di Stato del 6 maggio 2008.
+Decisioni e provvedimenti amministrativi
+(art. 8 Legge)
+1Le decisioni e i provvedimenti amministrativi previsti dagli art. 50 e 53 LL sono di
 Art. 3
-sette membri nominati dal Consiglio di Stato, di cui tre rappresentanti dello Stato, due rappresentanti dei
-datori di lavoro e due rappresentanti dei lavoratori.
-2Essa è presieduta dal Direttore del Dipartimento.
-3Il periodo di nomina è quadriennale e scade nel mese di giugno dell’ anno successivo a quello dell’
-elezione del Consiglio di Stato.
-4Il segretariato della Commissione e affidato al Dipartimento.
-Norme abrogative
+competenza dell’UIL.
+2La decisione di chiusura di un’azienda per un tempo determinato è di competenza del
+Dipartimento delle finanze e dell’economia.
+Casi dubbi, deroghe e controlli
+(art. 10 Legge)
 Art. 4
-Sono abrogati:
-a.
-il Regolamento cantonale in applicazione della Legge federale sul lavoro a domicilio (del 24 marzo
-1942);
-b. il Decreto esecutivo istituente una Commissione cantonale per il lavoro a domicilio (del 3 agosto 1956).
-Entrata in vigore (art. 7 LCLD)
+La competenza per decidere i casi dubbi e la concessione di deroghe e per procedere
+a controlli e ad altre attribuzioni è affidata all’UIL.
+Perseguimento penale
+(art. 11 Legge)
 Art. 5
+Le infrazioni alla LLD sono perseguite dall’UIL.
+Tasse
+Art. 6
+100.–.
 
-Il presente Regolamento entra in vigore
+Per la concessione di deroghe di cui all’art. 7 cpv. 1 LLD è percepita una tassa di fr.
 
-[3]
+Entrata in vigore
+Art. 7
+Il presente regolamento, con il suo allegato, è pubblicato nel Bollettino ufficiale delle
+leggi e degli atti esecutivi ed entra immediatamente in vigore.1
+Pubblicato nel BU 2011, 339.
+1
 
-con la pubblicazione nel Bollettino uﬃciale delle leggi
-[4]
-e degli atti esecutivi dopo l’ approvazione da parte dell’ UFIAML dell’ art. 2 ai sensi dell’ art. 11 OLLD.
-
-Pubblicato nel BU 84, 256.
-
-[1]
-[2]
-[3]
-[4]
-
-RS 822.31
-Art. modificato dal R 7.2.1995; in vigore dal 14.2.1995 - BU 95, 94.
-Entrata in vigore: 9 novembre 1984.
-Approvato dall’ UFIAML il 19 ottobre 1984.
+Entrata in vigore: 3 giugno 2011 - BU 2011, 339.
+1
