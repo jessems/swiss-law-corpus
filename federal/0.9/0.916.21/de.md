@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Rotterdamer Übereinkommen vom 10. September 1998 über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien sowie Pestizide im internationalen Handel (mit Anlagen)"
 lang: "de"
-version: "2010-09-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20100916/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20100916-de-pdf-a.pdf"
+version: "2011-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20110606/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20110606-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 26. September 20012
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 2002
 In Kraft getreten für die Schweiz am 24. Februar 2004
 
-(Stand am 16. September 2010)
+(Stand am 6. Juni 2011)
 
 Die Vertragsparteien dieses Übereinkommens,
 im Bewusstsein der schädlichen Wirkungen bestimmter gefährlicher Chemikalien
@@ -218,7 +218,6 @@ sind, in ihrem Namen zu handeln und die nach diesem Übereinkommen erforderliche
 2 Jede Vertragspartei bemüht sich zu gewährleisten, dass dieser Behörde oder diesen
 
 Behörden ausreichende Mittel zur wirksamen Erfüllung ihrer Aufgaben zur Verfügung stehen.
-
 3 Jede Vertragspartei teilt dem Sekretariat spätestens bis zum Tag des Inkrafttretens
 
 des Übereinkommens für diese Vertragspartei Namen und Anschrift dieser Behörde(n) mit. Ausserdem teilt sie dem Sekretariat unverzüglich jede Änderung des
@@ -245,6 +244,7 @@ notifiziert diese dem Sekretariat schriftlich. Eine solche Notifikation erfolgt 
 wie möglich, jedoch spätestens neunzig Tage nach dem Zeitpunkt, zu dem die
 unmittelbar geltenden Rechtsvorschriften in Kraft getreten sind, und enthält, soweit
 verfügbar, auch die nach Anlage I erforderlichen Informationen.
+
 2 Jede Vertragspartei notifiziert dem Sekretariat zum Zeitpunkt des Inkrafttretens
 
 dieses Übereinkommens für diese Vertragspartei schriftlich ihre zu diesem Zeitpunkt
@@ -260,10 +260,8 @@ das Sekretariat allen Vertragsparteien unverzüglich eine Zusammenfassung der ih
 zugeleiteten Informationen. Enthält die Notifikation nicht die erforderlichen Informationen, lässt das Sekretariat der notifizierenden Vertragspartei eine entsprechende
 Mitteilung zukommen.
 4 Das Sekretariat übermittelt den Vertragsparteien alle sechs Monate eine kurze
-
 Zusammenfassung der ihr auf Grund der Absätze 1 und 2 zugeleiteten Informationen, einschliesslich Informationen über diejenigen Notifikationen, die nicht alle
 nach Anlage I erforderlichen Informationen enthalten.
-
 5 Sobald das Sekretariat aus zwei PIC-Regionen mindestens je eine Notifikation zu
 
 einer bestimmten Chemikalie erhalten hat, die nachweislich die Anforderungen der
@@ -300,19 +298,20 @@ Teil 1 erforderlichen Informationen enthält. Ist dies der Fall, übermittelt da
 Informationen. Enthält der Vorschlag nicht die erforderlichen Informationen, lässt
 das Sekretariat der vorschlagenden Vertragspartei eine entsprechende Mitteilung
 zukommen.
-3 Das Sekretariat sammelt die in Anlage IV Teil 2 vorgesehenen zusätzlichen Informationen zu den nach Absatz 2 übermittelten Vorschlägen.
+3 Das Sekretariat sammelt die in Anlage IV Teil 2 vorgesehenen zusätzlichen Infor-
+
+mationen zu den nach Absatz 2 übermittelten Vorschlägen.
 4 Sind die Anforderungen der Absätze 2 und 3 im Hinblick auf eine bestimmte
 
 sehr gefährliche Pflanzenschutz- bzw. Schädlingsbekämpfungsmittel-Formulierung
 erfüllt worden, leitet das Sekretariat den Vorschlag und die dazugehörigen Informationen an den Chemikalienprüfungsausschuss weiter.
-
 5 Der Chemikalienprüfungsausschuss überprüft die in dem Vorschlag enthaltenen
+
 Informationen und die gesammelten zusätzlichen Informationen und übermittelt der
 Konferenz der Vertragsparteien in Übereinstimmung mit den in Anlage IV Teil 3
 niedergelegten Kriterien Empfehlungen im Hinblick darauf, ob die betreffende sehr
 gefährliche Pflanzenschutz- bzw. Schädlingsbekämpfungsmittel-Formulierung dem
 Verfahren der vorherigen Zustimmung nach Inkenntnissetzung unterliegt und dementsprechend in Anlage III aufgenommen werden soll.
-
 Art. 7
 
 Aufnahme von Chemikalien in Anlage III
@@ -328,7 +327,6 @@ Dokuments zur Unterstützung des Entscheidungsprozesses der Konferenz der Vertra
 die Chemikalie dem Verfahren der vorherigen Zustimmung nach Inkenntnissetzung
 unterliegen soll, nimmt dementsprechend die Chemikalie in Anlage III auf und
 genehmigt den Entwurf des Dokuments zur Unterstützung des Entscheidungsprozesses.
-
 3 Ist eine Entscheidung über die Aufnahme einer Chemikalie in Anlage III getroffen
 
 und das dazugehörige Dokument zur Unterstützung des Entscheidungsprozesses von
@@ -366,14 +364,15 @@ Informationen. Für jede Chemikalie, in deren Fall er in Übereinstimmung mit de
 einschlägigen Kriterien in Anlage II beziehungsweise Anlage IV entschieden hat, sie
 für die Streichung aus Anlage III zu empfehlen, arbeitet er einen geänderten Entwurf
 eines Dokuments zur Unterstützung des Entscheidungsprozesses aus.
-3 Eine Empfehlung nach Absatz 2 wird der Konferenz der Vertragsparteien zusammen mit dem geänderten Entwurf des Dokuments zur Unterstützung des Entscheidungsprozesses zugeleitet. Die Konferenz der Vertragsparteien entscheidet darüber,
+3 Eine Empfehlung nach Absatz 2 wird der Konferenz der Vertragsparteien zusam-
+
+men mit dem geänderten Entwurf des Dokuments zur Unterstützung des Entscheidungsprozesses zugeleitet. Die Konferenz der Vertragsparteien entscheidet darüber,
 ob die Chemikalie aus Anlage III gestrichen und der geänderte Entwurf
 des Dokuments zur Unterstützung des Entscheidungsprozesses genehmigt werden
 soll.
-4 Ist eine Entscheidung über die Streichung einer Chemikalie aus Anlage III getrof-
-
-fen und das dazugehörige geänderte Dokument zur Unterstützung des Entscheidungsprozesses von der Konferenz der Vertragsparteien genehmigt worden, gibt das
+4 Ist eine Entscheidung über die Streichung einer Chemikalie aus Anlage III getroffen und das dazugehörige geänderte Dokument zur Unterstützung des Entscheidungsprozesses von der Konferenz der Vertragsparteien genehmigt worden, gibt das
 Sekretariat diese Informationen unverzüglich an alle Vertragsparteien weiter.
+
 Art. 10
 
 Verpflichtungen im Hinblick auf Einfuhren von in Anlage III
@@ -383,7 +382,6 @@ aufgenommenen Chemikalien
 
 eine frühzeitige Entscheidung über die Einfuhr von in Anlage III aufgenommenen
 Chemikalien zu gewährleisten.
-
 2 Jede Vertragspartei übermittelt dem Sekretariat so bald wie möglich, jedoch spä-
 
 testens neun Monate nach Absendung des in Artikel 7 Absatz 3 bezeichneten Dokuments zur Unterstützung des Entscheidungsprozesses, eine Antwort im Hinblick
@@ -401,7 +399,6 @@ Landwirtschaft
 Vertragspartei, die eine solche Antwort nicht erteilt hat, unverzüglich eine entsprechende schriftliche Aufforderung. Sollte die Vertragspartei keine Antwort erteilen
 können, hilft ihr das Sekretariat gegebenenfalls, innerhalb der in Artikel 11 Absatz 2
 letzter Satz genannten Frist eine Antwort vorzulegen.
-
 4 Eine Antwort nach Absatz 2 besteht entweder aus:
 
 a.
@@ -454,7 +451,6 @@ die Herstellung der Chemikalie im eigenen Land für den Inlandsverbrauch.
 10 Alle sechs Monate informiert das Sekretariat sämtliche Vertragsparteien über die
 
 ihr zugegangenen Antworten. Diese Information schliesst, soweit vorhanden, auch
-
 8
 
 Rotterdamer Übereinkommen
@@ -534,7 +530,9 @@ eine von einer Vertragspartei verbotene oder strengen Beschränkungen
 unterworfene Chemikalie aus dem Hoheitsgebiet dieser Vertragspartei ausgeführt, so
 notifiziert sie der einführenden Vertragspartei die Ausfuhr. Die Ausfuhrnotifikation
 muss die in Anlage V aufgeführten Informationen enthalten.
+
 2 Die Notifikation der Ausfuhr der betreffenden Chemikalie erfolgt vor der ersten
+
 Ausfuhr nach Erlass der entsprechenden unmittelbar geltenden Rechtsvorschriften.
 Danach erfolgt sie vor der ersten Ausfuhr eines jeden Kalenderjahres. Die bezeichnete nationale Behörde der einführenden Vertragspartei kann darauf verzichten, dass
 vor der Ausfuhr eine Notifikation zu erfolgen hat.
@@ -542,12 +540,15 @@ vor der Ausfuhr eine Notifikation zu erfolgen hat.
 
 erlassen hat, die zu wesentlichen Änderungen im Hinblick auf das Verbot oder die
 strenge Beschränkung der Chemikalie führen, legt sie eine aktualisierte Ausfuhrnotifikation vor.
-4 Die einführende Vertragspartei bestätigt den Empfang der ersten nach Erlass
+4 Die
+
+einführende Vertragspartei bestätigt den Empfang der ersten nach Erlass
 der unmittelbar geltenden Rechtsvorschriften bei ihr eingegangenen Ausfuhrnotifikation. Hat die ausführende Vertragspartei diese Bestätigung nicht binnen
 dreissig Tagen nach Absendung der Ausfuhrnotifikation erhalten, so legt sie eine
 zweite Ausfuhrnotifikation vor. Die ausführende Vertragspartei bemüht sich nach
 Kräften sicherzustellen, dass die einführende Vertragspartei die zweite Notifikation
 erhält.
+
 5 Die in Absatz 1 niedergelegten Verpflichtungen einer Vertragspartei entfallen,
 
 a.
@@ -593,6 +594,7 @@ Vertragspartei vorschreiben, dass für die in ihrem Hoheitsgebiet umwelt- oder
 gesundheitsbezogenen Kennzeichnungsvorschriften unterliegenden Chemikalien bei
 der Ausfuhr Kennzeichnungsvorschriften gelten, die unter Berücksichtigung der
 einschlägigen internationalen Normen gewährleisten, dass ausreichende Informationen über Risiken und/oder Gefahren für die menschliche Gesundheit oder die Umwelt zur Verfügung stehen.
+
 4 Für diejenigen der in Absatz 2 genannten Chemikalien, die als Arbeitsstoffe ver-
 
 wendet werden sollen, schreibt jede ausführende Vertragspartei vor, dass jedem
@@ -630,9 +632,9 @@ einschränken.
 2 Vertragsparteien, die im Rahmen dieses Übereinkommens Informationen austau-
 
 schen, schützen im gegenseitigen Einvernehmen alle vertraulichen Informationen.
+3 Folgende Informationen werden nicht als vertraulich im Sinne dieses Überein-
 
-3 Folgende Informationen werden nicht als vertraulich im Sinne dieses Übereinkommens angesehen:
-
+kommens angesehen:
 a.
 
 die in den Anlagen I und IV genannten Informationen, die nach Artikel 5
@@ -660,6 +662,7 @@ Landwirtschaft
 die Zusammenfassung der Ergebnisse der toxikologischen und ökotoxikologischen Prüfungen.
 
 4 Das Herstellungsdatum der Chemikalie wird im Allgemeinen nicht als vertraulich
+
 im Sinne dieses Übereinkommens angesehen.
 5 Eine Vertragspartei, die Informationen über den Transit von in Anlage III aufge-
 
@@ -688,6 +691,7 @@ c.
 die Förderung freiwilliger Vereinbarungen unter Berücksichtigung der Bestimmungen des Artikels 16.
 
 2 Jede Vertragspartei stellt im Rahmen des Möglichen sicher, dass die Öffentlichkeit
+
 angemessenen Zugang zu Informationen über die Handhabung von Chemikalien und
 das Verhalten bei Unfällen hat sowie über Alternativen, die für die menschliche
 Gesundheit oder die Umwelt unbedenklicher sind als die in Anlage III aufgenommenen Chemikalien.
@@ -731,7 +735,6 @@ Konferenz der Vertragsparteien
 
 1 Hiermit wird eine Konferenz der Vertragsparteien eingesetzt.
 2 Die erste Tagung der Konferenz der Vertragsparteien wird vom Exekutivdirektor
-
 des UNEP gemeinsam mit dem Generaldirektor der FAO spätestens ein Jahr nach
 Inkrafttreten dieses Übereinkommens einberufen. Danach finden ordentliche Tagungen der Konferenz der Vertragsparteien in regelmässigen Abständen statt, die von
 der Konferenz festgelegt werden.
@@ -787,7 +790,9 @@ c.
 bemüht sich der Ausschuss nach Kräften um eine Einigung durch Konsens
 über seine Empfehlungen. Sind alle Bemühungen um einen Konsens erschöpft und wird keine Einigung erzielt, so wird als letztes Mittel die Empfehlung mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder beschlossen.
 
-7 Die Vereinten Nationen, ihre Sonderorganisationen und die Internationale Atomenergie-Organisation sowie jeder Staat, der nicht Vertragspartei dieses Übereinkommens ist, können auf den Tagungen der Konferenz der Vertragsparteien als
+7 Die Vereinten Nationen, ihre Sonderorganisationen und die Internationale Atom-
+
+energie-Organisation sowie jeder Staat, der nicht Vertragspartei dieses Übereinkommens ist, können auf den Tagungen der Konferenz der Vertragsparteien als
 Beobachter vertreten sein. Andere nationale oder internationale, staatliche oder
 nichtstaatliche Stellen oder Einrichtungen, die in den vom Übereinkommen erfassten
 Angelegenheiten fachlich befähigt sind und die dem Sekretariat ihren Wunsch
@@ -795,7 +800,6 @@ mitgeteilt haben, auf einer Tagung der Konferenz der Vertragsparteien als Beobac
 der anwesenden Vertragsparteien widerspricht. Die Zulassung und Teilnahme von
 Beobachtern unterliegen der von der Konferenz der Vertragsparteien beschlossenen
 Geschäftsordnung.
-
 Art. 19
 
 Sekretariat
@@ -875,19 +879,17 @@ vorgesehenen Verfahren eine Erklärung mit gleicher Wirkung abgeben.
 
 enthaltenen Bestimmungen erlischt, oder bis zum Ablauf von drei Monaten nach
 Hinterlegung einer schriftlichen Rücknahmenotifikation beim Verwahrer.
-
 5 Das Erlöschen einer Erklärung, eine Rücknahmenotifikation oder eine neue Erklä-
 
 rung berührt nicht die bei einem Schiedsgericht oder beim Internationalen Gerichtshof anhängigen Verfahren, es sei denn, die Streitparteien vereinbaren etwas anderes.
-
 6 Haben die Streitparteien nicht demselben oder keinem Verfahren nach Absatz 2
+
 zugestimmt und konnten sie ihre Streitigkeit nicht binnen zwölf Monaten, nachdem
 eine Vertragspartei einer anderen notifiziert hat, dass eine Streitigkeit zwischen
 ihnen besteht, beilegen, so wird der Streitfall auf Ersuchen einer der Streitparteien
 einer Vergleichskommission vorgelegt. Die Vergleichskommission erstellt einen
 Bericht mit Empfehlungen. Weitere Verfahren in Bezug auf die Vergleichskommission werden in einer von der Konferenz der Vertragsparteien spätestens auf der
 zweiten Tagung der Konferenz zu beschliessenden Anlage aufgeführt.
-
 Art. 21
 
 Änderungen des Übereinkommens
@@ -895,10 +897,11 @@ Art. 21
 1 Änderungen dieses Übereinkommens können von jeder Vertragspartei vorgeschla-
 
 gen werden.
-2 Änderungen dieses Übereinkommens werden auf einer Tagung der Konferenz
+2 Änderungen
+
+dieses Übereinkommens werden auf einer Tagung der Konferenz
 der Vertragsparteien beschlossen. Der Wortlaut einer vorgeschlagenen Änderung
 wird den Vertragsparteien mindestens sechs Monate vor der Tagung, auf der die
-
 15
 
 0.916.21
@@ -909,6 +912,7 @@ Landwirtschaft
 Das Sekretariat übermittelt vorgeschlagene Änderungen auch den Unterzeichnern
 des Übereinkommens und zur Kenntnisnahme dem Verwahrer.
 3 Die Vertragsparteien bemühen sich nach Kräften um eine Einigung durch Konsens
+
 über eine vorgeschlagene Änderung des Übereinkommens. Sind alle Bemühungen
 um einen Konsens erschöpft und wird keine Einigung erzielt, so wird als letztes
 Mittel die Änderung mit Dreiviertelmehrheit der auf der Tagung anwesenden und
@@ -935,7 +939,6 @@ dieses Übereinkommen gleichzeitig eine Bezugnahme auf die Anlagen dar.
 2 Die Anlagen beschränken sich auf verfahrensmässige, wissenschaftliche, techni-
 
 sche und verwaltungsmässige Angelegenheiten.
-
 3 Folgendes Verfahren findet auf den Vorschlag weiterer Anlagen dieses Überein-
 
 kommens, die Beschlussfassung darüber und das Inkrafttreten derselben Anwendung:
@@ -1035,7 +1038,6 @@ durch alle Verpflichtungen aus dem Übereinkommen gebunden. Sind ein oder
 mehrere Mitgliedstaaten einer solchen Organisation Vertragspartei des Übereinkommens, so entscheiden die Organisation und ihre Mitgliedstaaten über ihre jeweiligen Verantwortlichkeiten hinsichtlich der Erfüllung ihrer Verpflichtungen aus dem
 Übereinkommen. In diesen Fällen sind die Organisation und die Mitgliedstaaten
 nicht berechtigt, Rechte auf Grund des Übereinkommens gleichzeitig auszuüben.
-
 3 In ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde gibt eine
 
 Organisation der regionalen Wirtschaftsintegration an, in welchem Umfang sie in
@@ -1055,7 +1057,6 @@ die nach Hinterlegung der fünfzigsten Ratifikations-, Annahme-, Genehmigungsode
 beitritt, tritt das Übereinkommen am neunzigsten Tag nach dem Zeitpunkt der
 Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde
 durch den betreffenden Staat oder die betreffende Organisation der regionalen Wirtschaftsintegration in Kraft.
-
 3 Für die Zwecke der Absätze 1 und 2 zählt eine von einer Organisation der regiona-
 
 len Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den
@@ -1609,7 +1610,7 @@ und legt den Streitparteien eine Schlussabrechnung vor.
 
 Landwirtschaft
 
-Geltungsbereich am 16. September 20105
+Geltungsbereich am 6. Juni 20115
 Vertragsstaaten
 
 Ratifikation
@@ -1722,8 +1723,8 @@ Georgien
 17. Februar
 2004
 18. Dezember 2003 B
-2002 B
 26. Februar
+2002 B
 27. Februar
 2007 B
 
@@ -1801,9 +1802,8 @@ Georgien
 
 32
 
-AS 2004 3492, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167 und 2010 4243.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2004 3492, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243 und
+2011 3559. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 0.916.21
 
@@ -1845,6 +1845,7 @@ Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
+Laos
 Lesotho
 Lettland
 Libanon
@@ -1858,9 +1859,8 @@ Malawi
 Malaysia
 Malediven
 Mali
+Marokko
 Marshallinseln
-Mauretanien
-Mauritius
 
 30. Mai
 2003
@@ -1914,6 +1914,7 @@ Mauritius
 2008
 12. Mai
 2006
+21. September 2010 B
 30. Mai
 2008 B
 23. April
@@ -1929,19 +1930,17 @@ Mauritius
 28. August
 2002
 22. September 2004
-2009 B
 27. Februar
+2009 B
 4. September 2002 B
 17. Oktober
 2006 B
 5. Juni
 2003
+25. April
+2011 B
 27. Januar
 2003 B
-22. Juli
-2005
-5. August
-2005 B
 
 24. Februar
 2004
@@ -1966,8 +1965,8 @@ Mauritius
 2006
 24. Februar
 2004
-2004
 24. Februar
+2004
 24. Februar
 2004
 30. Mai
@@ -1978,8 +1977,8 @@ Mauritius
 2005
 4. Mai
 2005
-2004
 24. Februar
+2004
 3. März
 2009
 11. Oktober
@@ -1996,6 +1995,7 @@ Mauritius
 2008
 10. August
 2006
+20. Dezember 2010
 28. August
 2008
 24. Februar
@@ -2017,13 +2017,12 @@ Mauritius
 2004
 15. Januar
 2007
-2004
-24. Februar
 24. Februar
 2004
-20. Oktober
-2005
-3. November 2005
+24. Juli
+2011
+24. Februar
+2004
 33
 
 0.916.21
@@ -2037,6 +2036,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Mauretanien
+Mauritius
 Mazedonien
 Mexiko
 Moldau*
@@ -2061,6 +2062,8 @@ Polen
 Portugal
 Ruanda
 Rumänien
+Russland
+Sambia
 Samoa
 Saudi-Arabien
 Schweden
@@ -2073,16 +2076,16 @@ Slowenien
 Somalia
 Spanien
 Sri Lanka
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Suriname
 Syrien*
-Tansania
-Thailand
-Togo
-Tonga
-Trinidad und Tobago
 
+22. Juli
+2005
+5. August
+2005 B
 12. August
 2010 B
 4. Mai
@@ -2126,11 +2129,15 @@ Trinidad und Tobago
 7. Januar
 2004 B
 2. September 2003 B
+28. April
+2011 B
+28. Januar
+2011 B
 30. Mai
 2002 B
 7. September 2000 B
-2003
 10. Oktober
+2003
 10. Januar
 2002
 20. Juli
@@ -2148,22 +2155,18 @@ Trinidad und Tobago
 2004
 19. Januar
 2006 B
+29. Oktober
+2010 B
 4. September 2002 B
 17. Februar
 2005 B
 30. Mai
 2000 B
 24. September 2003
-26. August
-2002
-19. Februar
-2002 B
-23. Juni
-2004
-31. März
-2010 B
-16. Dezember 2009 B
 
+20. Oktober
+2005
+3. November 2005
 10. November 2010
 2. August
 2005
@@ -2189,14 +2192,14 @@ Trinidad und Tobago
 2004
 24. Februar
 2004
-2004
 24. Februar
+2004
 12. Oktober
 2005
 24. Februar
 2004
-2004
 24. Februar
+2004
 13. Dezember 2005
 29. Oktober
 2006
@@ -2207,6 +2210,10 @@ Trinidad und Tobago
 2004
 24. Februar
 2004
+27. Juli
+2011
+28. April
+2011
 24. Februar
 2004
 24. Februar
@@ -2217,8 +2224,8 @@ Trinidad und Tobago
 2004
 24. Februar
 2004
-2009
 29. Oktober
+2009
 22. August
 2005
 26. April
@@ -2231,23 +2238,16 @@ Trinidad und Tobago
 2004
 19. April
 2006
+27. Januar
+2011
 24. Februar
 2004
 18. Mai
 2005
-2004
-24. Februar
 24. Februar
 2004
 24. Februar
 2004
-24. Februar
-2004
-21. September 2004
-29. Juni
-2010
-16. März
-2010
 
 34
 
@@ -2262,6 +2262,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Tansania
+Thailand
+Togo
+Tonga
+Trinidad und Tobago
 Tschad
 Tschechische Republik
 Uganda
@@ -2274,6 +2279,15 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
+26. August
+2002
+19. Februar
+2002 B
+23. Juni
+2004
+31. März
+2010 B
+16. Dezember 2009 B
 10. März
 2004
 12. Juni
@@ -2294,6 +2308,15 @@ Zypern
 2007 B
 17. Dezember 2004
 
+24. Februar
+2004
+24. Februar
+2004
+21. September 2004
+29. Juni
+2010
+16. März
+2010
 8. Juni
 2004
 24. Februar
@@ -2303,8 +2326,8 @@ Zypern
 2004
 24. Februar
 2004
-2004
 24. Februar
+2004
 18. Juli
 2005
 24. Februar
