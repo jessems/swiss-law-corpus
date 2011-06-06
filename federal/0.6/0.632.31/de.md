@@ -4,8 +4,8 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) (mit Anhängen, Schlussakte und Erkl.)"
 lang: "de"
-version: "2011-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20110331/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20110331-de-pdf-a.pdf"
+version: "2011-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20110607/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20110607-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 20013
 Schweizerische Ratifikationsurkunde hinterlegt am 12. April 2002
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 31. März 2011)
+(Stand am 4. Oktober 2011)
 
 Die Republik Island,
 das Fürstentum Liechtenstein,
@@ -37,13 +37,13 @@ Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbrita
 eingedenk der Assoziation der Republik Finnland und deren Beitritt am 1. Januar
 1986, sowie der Beitritte der Republik Island am 1. März 1970 und des Fürstentums
 Liechtenstein am 1. September 1991;
-eingedenk der sukzessiven Übereinkommensaustritte seitens des Königreichs Dänemark und des Vereinigten Königreichs am 1. Januar 1973; der Republik Portugal
-am 1. Januar 1986; der Republik Österreich, der Republik Finnland und des Königreichs Schweden am 1. Januar 1995;
+eingedenk der sukzessiven Übereinkommensaustritte seitens des Königreichs Dänemark und des Vereinigten Königreichs am 1. Januar 1973; der Republik Portugal am
+1. Januar 1986; der Republik Österreich, der Republik Finnland und des Königreichs
+Schweden am 1. Januar 1995;
 eingedenk der Freihandelsabkommen zwischen den Mitgliedstaaten einerseits und
 Drittparteien andererseits;
 in Bestätigung der hohen Priorität, welche den besonderen Beziehungen zwischen
-den EFTA-Staaten und der Erleichterung der Weiterführung ihrer guten Handelsbeziehungen mit der Europäischen Union, welche auf Annäherung, altbewährte
-gemeinsame Werte und europäische Identität gründen, beigemessen wird;
+den EFTA-Staaten und der Erleichterung der Weiterführung ihrer guten Handelsbeziehungen mit der Europäischen Union, welche auf Annäherung, altbewährte gemeinsame Werte und europäische Identität gründen, beigemessen wird;
 
 AS 1960 590; BBl 1960 I 841
 1
@@ -1320,8 +1320,10 @@ Methoden der Zusammenarbeit der Verwaltungen
 
 26
 
-Dieser Anhang wird zu einem späteren Zeitpunkt separat publiziert, sobald die konsolidierte Version des Ursprungsanhangs im Rahmen der paneuropäischen Kumulationszone
-in deutscher, französischer und italienischer Fassung vorliegt.
+Dieser Anhang und seine Änd. werden zu einem späteren Zeitpunkt separat publiziert,
+sobald die konsolidierte Version des Ursprungsanhangs im Rahmen der paneuropäischen
+Kumulationszone in deutscher, französischer und italienischer Fassung vorliegt
+(AS 2012 1235).
 
 0.632.31
 
@@ -1640,42 +1642,7 @@ auf die sich Artikel 8 Absatz 1 bezieht21
 Teil I
 Nummer des HS
 
-Warenbeschreibung
-
-ex 0403.
-
-Buttermilch, saure Milch und saurer Rahm, Joghurt, Kefir und andere Milch
-und anderer Rahm, fermentiert oder gesäuert, auch eingedickt oder mit Zusatz
-von Zucker oder anderen Süssstoffen oder aromatisiert oder mit Zusatz von
-Früchten oder Kakao:
-– Joghurt:
-– – kakaohaltig
-– andere:
-– – aromatisiert oder mit Zusatz von Früchten oder Kakao
-Gemüse, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren:
-– Zuckermais (Zea mays var. saccharata)
-Gemüse, vorläufig haltbar gemacht (z. B. durch Schwefeldioxid oder in
-Wasser mit Zusatz von Salz, Schwefeldioxid oder anderen vorläufig konservierenden Stoffen), jedoch in diesem Zustand zum unmittelbaren Genuss nicht
-geeignet:
-– andere Gemüse; Gemüsemischungen:
-– – Zuckermais (Zea mays var. saccharata)
-Pflanzensäfte und -auszüge; Pektinstoffe, Pektinate und Pektate; Agar-Agar
-und andere Schleime und Verdickungsstoffe von Pflanzen, auch modifiziert:
-– pflanzliche Schleime und Verdickungsstoffe von Pflanzen,
-auch modifiziert:
-– – Agar-Agar:
-– – – modifiziert
-– – Schleime und Verdickungsstoffe von Johannisbrot, Johannisbrotkernen
-oder von Guarkernen, auch modifiziert:
-– – – modifiziert
-– – andere:
-– – – modifiziert
-Andere Zucker, einschliesslich chemisch reine Lactose, Maltose, Glucose und
-Fructose (Lävulose), fest; Zuckersirupe ohne Zusatz von Aroma- oder Farbstoffen; Kunsthonig, auch mit natürlichem Honig vermischt; Zucker und
-Melassen, karamelisiert:
-– Fructose, chemisch rein
-Zuckerwaren ohne Kakaogehalt (einschliesslich weisse Schokolade)
-Schokolade und andere kakaohaltige Nahrungsmittelzubereitung
+0403.
 
 10
 10
@@ -1717,6 +1684,41 @@ ex
 20
 21
 
+Warenbeschreibung
+
+Buttermilch, saure Milch und saurer Rahm, Joghurt, Kefir und andere Milch
+und anderer Rahm, fermentiert oder gesäuert, auch eingedickt oder mit Zusatz
+von Zucker oder anderen Süssstoffen oder aromatisiert oder mit Zusatz von
+Früchten oder Kakao:
+– Joghurt:
+– – kakaohaltig
+– andere:
+– – aromatisiert oder mit Zusatz von Früchten oder Kakao
+Gemüse, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren:
+– Zuckermais (Zea mays var. saccharata)
+Gemüse, vorläufig haltbar gemacht (z. B. durch Schwefeldioxid oder in
+Wasser mit Zusatz von Salz, Schwefeldioxid oder anderen vorläufig konservierenden Stoffen), jedoch in diesem Zustand zum unmittelbaren Genuss nicht
+geeignet:
+– andere Gemüse; Gemüsemischungen:
+– – Zuckermais (Zea mays var. saccharata)
+Pflanzensäfte und -auszüge; Pektinstoffe, Pektinate und Pektate; Agar-Agar
+und andere Schleime und Verdickungsstoffe von Pflanzen, auch modifiziert:
+– pflanzliche Schleime und Verdickungsstoffe von Pflanzen,
+auch modifiziert:
+– – Agar-Agar:
+– – – modifiziert
+– – Schleime und Verdickungsstoffe von Johannisbrot, Johannisbrotkernen
+oder von Guarkernen, auch modifiziert:
+– – – modifiziert
+– – andere:
+– – – modifiziert
+Andere Zucker, einschliesslich chemisch reine Lactose, Maltose, Glucose und
+Fructose (Lävulose), fest; Zuckersirupe ohne Zusatz von Aroma- oder Farbstoffen; Kunsthonig, auch mit natürlichem Honig vermischt; Zucker und
+Melassen, karamelisiert:
+– Fructose, chemisch rein
+Zuckerwaren ohne Kakaogehalt (einschliesslich weisse Schokolade)
+Schokolade und andere kakaohaltige Nahrungsmittelzubereitung
+
 Fassung gemäss Ziff. 1 des EFTA-Ratsbeschlusses Nr. 12/1987 vom 25. Nov. 1987,
 in Kraft seit 1. Jan. 1988 (AS 1991 702).
 Anmerkung: HS-Nummern 0711, 2001, 2004: Zuckermais der unter diesen Nummern im
@@ -1732,7 +1734,10 @@ Nummer des HS
 
 1901.
 
+ex
+
 10
+
 ex
 
 10
@@ -1743,8 +1748,6 @@ ex
 20
 90
 90
-
-ex
 1902.
 
 11
@@ -1757,9 +1760,11 @@ ex
 30
 40
 1904.
+
 1905.
 20
-30
+31
+32
 40
 90
 90
@@ -1787,11 +1792,11 @@ Zollbehandlung EFTA
 
 Warenbeschreibung
 
-Malzextrakt; Nahrungsmittelzubereitungen aus Mehl, Griess, Stärke oder
-Malzextrakt, kein Kakaopulver enthaltend oder mit einem Gehalt an Kakaopulver von weniger als 50 Gewichtsprozent, anderweit weder genannt noch
-inbegriffen; Nahrungsmittelzubereitungen aus Waren der Nrn. 0401 bis 0404,
-kein Kakaopulver enthaltend oder mit einem Gehalt an Kakaopulver von
-weniger als 10 Gewichtsprozent, anderweit weder genannt noch inbegriffen:
+Malzextrakt; Nahrungsmittelzubereitungen aus Mehl, Grütze, Griess, Stärke
+oder Malzextrakt, keinen Kakao enthaltend oder mit einem Gehalt an Kakaovon weniger als 40 Gewichtsprozent, als vollständig entfetteteter Kakao
+berechnet, anderweit weder genannt noch inbegriffen; Nahrungsmittelzubereitungen aus Waren der Nrn. 0401 bis 0404, keinen Kakao enthaltend oder
+mit einem Gehalt an Kakao von weniger als 5 Gewichtsprozent,als vollständig
+entfetteter Kakao berechnet anderweit weder genannt noch inbegriffen:
 – Zubereitungen zur Ernährung von Kindern, in Aufmachungen für den
 Einzelverkauf:
 – – Waren der Nrn. 0401 bis 0404 enthaltend
@@ -1812,13 +1817,15 @@ Wurst, Fleisch, Schlachtnebenprodukte, Blut oder einer Kombination
 dieser Erzeugnisse enthalten
 – andere Teigwaren
 – Couscous
-Nahrungsmittel auf der Grundlage von Getreide, durch Aufblähen oder
-Rösten hergestellt (z.B. Corn Flakes); Getreidekörner, ausgenommen Mais,
-vorgekocht oder in anderer Weise zubereitet
+Nahrungsmittel auf der Grundlage von Getreide, durch Aufblähen oder Rösten
+hergestellt (z.B. Corn Flakes); Getreide (anderes als Mais) in Form von
+Körnern oder in Form von Flocken oder anders bearbeiteten Körnern (ausgenommen Mehl, Grütze und Griess), vorgekocht oder in anderer Weise zubereitet, anderweit weder genannt noch inbegriffen
 Back- oder Konditoreiwaren, auch Kakao enthaltend; Hostien, leere Oblatenkapseln der für Arzneiwaren verwendeten Art, Siegeloblaten, getrocknete
 Teigblätter aus Mehl oder Stärke und ähnliche Waren:
 – Lebkuchen
 – Biskuits mit Zusatz von Süssstoffen; Waffeln
+– – Biskuits mit Zusatz von Süssstoffen
+– – Waffeln
 – Zwieback, geröstetes Brot und ähnliche geröstete Waren
 – andere:
 – – andere als Brot ohne Zusatz von Honig, Eiern, Käse oder Früchten und
@@ -1829,11 +1836,11 @@ Essig oder Essigsäure zubereitet oder haltbar gemacht:
 – andere:
 – – Zuckermais (Zea mays var. saccharata)
 Andere Gemüse, in anderer Weise als mit Essig oder Essigsäure zubereitet
-oder haltbar gemacht, gefroren:
+oder haltbar gemacht, gefroren andere als Erzeugnisse der Nr. 20060
 – andere Gemüse und Gemüsemischungen:
 – – Zuckermais (Zea mays var. saccharata)
 Andere Gemüse, in anderer Weise als mit Essig oder Essigsäure zubereitet
-oder haltbar gemacht, nicht gefroren:
+oder haltbar gemacht, nicht gefroren andere als Erzeugnisse der Nr. 2006
 – Zuckermais (Zea mays var. saccharata)
 
 EFTA-Übereink.
@@ -1842,10 +1849,9 @@ Nummer des HS
 
 2101.
 
-10
 ex
 
-10
+12
 20
 
 ex
@@ -1853,12 +1859,10 @@ ex
 20
 30
 2103.
-
-2104.
-
 10
 20
 90
+2104.
 10
 20
 20
@@ -1877,8 +1881,6 @@ ex
 
 2203.
 2208.
-
-10
 ex
 
 20
@@ -1886,6 +1888,8 @@ ex
 30
 40
 50
+60
+70
 90
 
 0.632.31
@@ -1909,8 +1913,8 @@ Zubereitungen zum Herstellen von Gewürzsaucen und zubereitete Gewürzsaucen; zu
 – Sojasauce
 – Tomaten-Ketchup und andere Tomatensaucen
 – andere
-Zubereitungen zum Herstellen von Suppen oder Brühen; Suppen oder Brühen,
-zubereitet; zusammengesetzte homogenisierte Nahrungsmittelzubereitungen:
+Zubereitungen zum Herstellen von Suppen oder Brühen; Suppen oder
+Brühen, zubereitet; zusammengesetzte homogenisierte Nahrungsmittelzubereitungen:
 – Zubereitungen zum Herstellen von Suppen oder Brühen; Suppen oder
 Brühen, zubereitet
 – zusammengesetzte homogenisierte Nahrungsmittelzubereitungen:
@@ -1931,16 +1935,15 @@ Wasser, mit Zusatz von Zucker oder anderen Süssstoffen oder aromatisiert,
 und andere nicht alkoholische Getränke, ausgenommen Frucht- oder Gemüsesäfte der Nr. 2009
 Bier aus Malz
 Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von weniger als
-80 % Vol.; Branntwein, Likör und andere Spirituosen; zusammengesetzte
-alkoholische Zubereitungen der zum Herstellen von Getränken verwendeten
-Art:
-– zusammengesetzte alkoholische Zubereitungen der zum Herstellen von
-Getränken verwendeten Art
+80 % Vol.; Branntwein, Likör und andere Spirituosen
 – Branntwein aus Traubenwein oder Traubentrester:
 – – Branntweine, durch Destillation von Traubenwein hergestellt
 – Whisky
-– Rum und Taffia
+– Rum und andere Branntweine aus der Destillation von vergorenen Zucker
+rohrerzeugnissen
 – Gin und Genever
+– Wodka
+– Liköre
 – andere:
 
 35
@@ -1955,34 +1958,36 @@ Warenbeschreibung
 
 ex
 
-– – Trinkbranntweine aus Getreide; Trinkbranntweine aus Melasse; Aquavit,
-Kunstrum und Wodka; alkoholische Getränke auf der Grundlage der
+– – Trinkbranntweine aus Getreide; Trinkbranntweine aus Melasse; Aquavit
+undKunstrum; alkoholische Getränke auf der Grundlage der
 vorstehenden Trinkbranntweine oder auf der Grundlage von Whisky,
-Rum, Taffia, Gin und Genever; Feigenbranntwein; Liköre einschliesslich
-Magenliköre
+Rum, Taffia, Gin und Genever; Feigenbranntwein
 Acyclische Alkohole und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate:
 – andere Polyalkohole:
 – – Mannit
 – – D-Glucit (Sorbit)
-Chemisch reine Zucker, ausgenommen Saccharose, Lactose, Maltose,
-Glucose und Fructose (Lävulose); Zuckerether und Zuckerester und ihre
-Salze, ausgenommen Erzeugnisse der Nrn. 2937, 2938 oder 2939:
+Chemisch reine Zucker, ausgenommen Saccharose, Lactose, Maltose, Glucose
+und Fructose (Lävulose); Zuckerether, Zuckeracetale und Zuckerester und ihre
+Salze, ausgenommen Erzeugnisse der Nrn. 2937, 2938 und 2939
 – Sorbose, ihre Salze und Ester
 Drüsen und andere Organe zu organotherapeutischen Zwecken, getrocknet,
 auch in Pulverform; Auszüge aus Drüsen oder anderen Organen oder ihren
 Absonderungen zu organotherapeutischen Zwecken; Heparin und seine Salze;
 andere zu therapeutischen oder prophylaktischen Zwecken zubereitete
-menschliche oder tierische Stoffe, anderweit weder genannt noch
+menschliche oder tierische Stoffe, anderweit weder genannnt noch
 inbegriffen:
 – andere:
 – – Heparin und dessen Salze
 Kaseine, Kaseinate und andere Kaseinderivate; Kaseinleime:
 – andere:
 – – Kaseinleime
-Albumine, Albuminate und andere Albuminderivate:
+Albumine (einschliesslich Eiweisskonzentrate mehrerer Molkenproteine, mit
+einem auf die Trockensubstanz berechneten Gehalt an Molkenproteinen von
+mehr als 80 Gewichtsprozent), Albuminate und andere Albuminderivate
 – Eieralbumin
-– andere:
-– – Milchalbumin
+– – getrocknet
+– – anderes
+– – Milchalbumin, einschliesslich Konzentrate, die zwei oder mehr Molkenproteine enthalten
 Dextrine und andere modifizierte Stärken (z. B. vorgelatinierte oder veresterte
 Stärken); Leime auf der Grundlage von Stärken, Dextrinen oder anderen
 modifizierten Stärken
@@ -1995,13 +2000,13 @@ Schlichtemittel und zubereitete Beizmittel), der in der Textilindustrie, Papieri
 anderweit weder genannt noch inbegriffen:
 – auf der Grundlage von Stärke oder Stärkederivaten
 – andere:
-– – der in der Textilindustrie verwendeten Art:
+– – der in der Textilindustrie oder in ähnlichen Industrien verwendeten Art:
 – – – mit einem Gesamtgehalt von 30 Gewichtsprozent oder mehr an Stärke
 oder Stärkederivaten
-– – der in der Papierindustrie verwendeten Art:
+– – der in der Papierindustrie oder in ähnlichen Industrien verwendeten Art:
 – – – mit einem Gesamtgehalt von 30 Gewichtsprozent oder mehr an Stärke
 oder Stärkederivaten
-– – andere:
+– – der in der Lederindustrie oder in ähnlichen Industrien verwendeten Art
 – – – mit einem Gesamtgehalt von 30 Gewichtsprozent oder mehr an Stärke
 oder Stärkederivaten
 
@@ -2020,15 +2025,15 @@ ex 2940.
 ex
 3501.
 ex
+
+90
+90
+
 3502.
-ex
 
-90
-90
-10
-90
-90
-
+11
+19
+20
 3505.
 3507.
 ex
@@ -2051,8 +2056,8 @@ ex
 
 ex
 
-99
-99
+93
+93
 
 36
 
@@ -2060,7 +2065,7 @@ EFTA-Übereink.
 
 Nummer des HS
 
-3823.
+3824.
 
 ex
 
@@ -2086,7 +2091,7 @@ Warenbeschreibung
 Zubereitete Bindemittel für Giessereiformen oder -kerne; chemische
 Erzeugnisse und Zubereitungen der chemischen Industrie oder verwandter
 Industrien (einschliesslich Mischungen von Naturprodukten), anderweit weder
-genannt noch inbegriffen; Rückstände der chemischen Industrie oder verwandter Industrien, anderweit weder genannt noch inbegriffen:
+genannt noch inbegriffen:
 – zubereitete Bindemittel für Giessereiformen oder -kerne:
 – – auf der Grundlage von Stärke oder Dextrin oder mit einem Gesamtgehalt
 von 30 Gewichtsprozent oder mehr an Stärke oder Stärkederivaten
@@ -2095,11 +2100,11 @@ Sorbit, ausgenommen solches der Nr. 2905.44
 – – mit einem Gesamtgehalt von 30 Gewichtsprozent oder mehr an Zucker,
 Stärke, Stärkederivaten oder Waren der Nrn. 0401 bis 0404
 Natürliche Polymere (z. B. Alginsäure) und modifizierte natürliche Polymere
-(z. B gehärtete Eiweissstoffe, chemische Derivate von Naturkautschuk),
+(z.B gehärtete Eiweissstoffe, chemische Derivate von Naturkautschuk),
 anderweit weder genannt noch inbegriffen, in Primärformen:
 – andere:
-– – andere als gehärtete Eiweissstoffe oder chemische Derivate von
-Naturkautschuk
+– – andere als gehärtete Eiweissstoffe oder chemische Derivate von Natur
+kautschuk
 
 37
 
@@ -2120,11 +2125,11 @@ von Zucker oder anderen Süssstoffen oder aromatisiert oder mit Zusatz von
 Früchten oder Kakao:
 – Joghurt:
 – – aromatisiert oder mit Zusatz von Früchten aber ohne Zusatz von Kakao
-Malzextrakt; Nahrungsmittelzubereitungen aus Mehl, Griess, Stärke oder
-Malzextrakt, kein Kakaopulver enthaltend oder mit einem Gehalt an Kakaopulver von weniger als 50 Gewichtsprozent, anderweit weder genannt noch
-inbegriffen; Nahrungsmittelzubereitungen aus Waren der Nrn. 0401 bis 0404,
-kein Kakaopulver enthaltend oder mit einem Gehalt an Kakaopulver von
-weniger als 10 Gewichtsprozent, anderweit weder genannt noch inbegriffen:
+Malzextrakt; Nahrungsmittelzubereitungen aus Mehl, Grütze, Griess, Stärke
+oder Malzextrakt, keinen Kakao enthaltend oder mit einem Gehalt an Kakao
+von weniger als 40 Gewichtsprozent, als vollständig entfetteter Kakao berechnet, anderweit weder genannt noch inbegriffen; Nahrungsmittelzubereitungen
+aus Waren der Nrn. 0401 bis 0404, keinen Kakao enthaltend oder mit einem
+Gehalt an Kakao von weniger als 5 Gewichtsprozent, als vollständig entfetteter Kakao berechnet, anderweit weder genannt noch inbegriffen:
 – Zubereitungen zur Ernährung von Kindern, in Aufmachungen für den
 Einzelverkauf:
 – – Waren der Nrn. 0401 bis 0404 enthaltend
@@ -2143,11 +2148,11 @@ Teigblätter aus Mehl oder Stärke und ähnliche Waren:
 Zuckergehalt oder einem Fettgehalt in der Trockensubstanz von jeweils
 nicht mehr als 5 Gewichtsprozent
 Andere Gemüse, in anderer Weise als mit Essig oder Essigsäure zubereitet
-oder haltbar gemacht, gefroren:
+oder haltbar gemacht, gefroren, andere als Erzeugnisse der Nr. 2006:
 – Kartoffeln:
 – – in Form von Mehl, Griess oder Flocken
 Andere Gemüse, in anderer Weise als mit Essig oder Essigsäure zubereitet
-oder haltbar gemacht, nicht gefroren:
+oder haltbar gemacht, nicht gefroren, andere als Erzeugnisse der Nr. 2006:
 – Kartoffeln:
 – – in Form von Mehl, Griess oder Flocken
 Früchte und andere geniessbare Pflanzenteile, in anderer Weise zubereitet
@@ -2251,7 +2256,6 @@ ex
 29
 2205.
 2208.
-
 20
 20
 90
@@ -2271,8 +2275,7 @@ ex
 
 Warenbeschreibung
 
-Hefen (lebend oder nicht lebend); andere nicht lebende einzellige Mikroorganismen (ausgenommen Vaccine der Nr. 3002); zubereitete Backtriebmittel in
-Pulverform:
+Hefen (lebend oder nicht lebend); andere nicht lebende einzellige Mikroorganismen (ausgenommen Vaccine der Nr. 3002); zubereitete Backtriebmittel in Pulverform:
 – lebende Hefen:
 – – Presshefe
 Speiseeis, auch kakaohaltig:
@@ -2294,17 +2297,14 @@ mit einem Zusatz von Alkohol
 Wermutwein und andere Weine aus frischen Weintrauben, mit Pflanzen oder
 anderen Stoffen aromatisiert
 Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von weniger als
-80 % Vol.; Branntwein, Likör und andere Spirituosen; zusammengesetzte
-alkoholische Zubereitungen der zum Herstellen von Getränken verwendeten
-Art:
+80 % Vol.; Branntwein, Likör und andere Spirituosen:
 – Branntwein aus Traubenwein oder Traubentrester:
 – – Branntweine, durch Destillation von Traubentrester hergestellt
 – andere
 – – andere als: Trinkbranntweine aus Getreide; Trinkbranntweine aus
-Melasse; Aquavit, Kunstrum und Wodka; alkoholische Getränke auf der
+Melasse; Aquavit und Kunstrum; alkoholische Getränke auf der
 Grundlage der vorstehenden Trinkbranntweine oder auf der Grundlage
-von Whisky, Rum, Taffia, Gin und Genever; Feigenbranntwein; Liköre
-einschliesslich Magenliköre
+von Whisky, Rum, Taffia, Gin und Genever; Feigenbranntwein
 Kaseine, Kaseinate und andere Kaseinderivate; Kaseinleime:
 – Kaseine
 – andere:
@@ -2333,7 +2333,8 @@ Milch und Molkereiprodukte; Vogeleier; natürlicher Honig; geniessbare
 Waren tierischen Ursprungs, anderweit weder genannt noch inbegriffen:
 – andere als Produkte der Nr. 0403, aromatisiert oder mit Zusatz von
 Früchten oder Kakao
-Därme, Blasen und Magen von anderen Tieren als Fischen, ganz oder geteilt:
+Därme, Blasen und Magen von anderen Tieren als Fischen, ganz oder geteilt,
+frisch, gekühlt, gefroren, gesalzen oder in Salzlake, getrocknet oder geräuchert:
 – andere als folgende Waren: geniessbare Därme, Blasen und Magen,
 ganz oder in Stücken, von Schafen, Schweinen oder Rindern
 Waren tierischen Ursprungs, anderweit weder genannt noch inbegriffen;
@@ -2355,10 +2356,10 @@ Pflanzen für industrielle, gewerbliche oder medizinische Zwecke; Stroh und
 Futter; ausgenommen:
 – Samen von Nadelbäumen, zu Saatzwecken (ex 1209.99)
 – Algen (1212.20)
-Schweineschmalz; anderes Schweinefett und Geflügelfett, ausgeschmolzen,
-auch ausgepresst oder mit Lösungsmitteln ausgezogen
-Fette von Tieren der Rindvieh-, Schaf- oder Ziegengattung, roh oder
-ausgeschmolzen, auch ausgepresst oder mit Lösungsmitteln ausgezogen
+Schweinefett (einschliesslich Schweineschmalz) und Geflügelfett, anderes als
+solches der Nrn. 0209 oder 1503
+Fette von Tieren der Rindvieh-, Schaf- oder Ziegengattung, andere als solche
+der Nr. 1503
 Schmalzstearin, Schmalzöl, Oleostearin, Oleomargarin und Talgöl,
 weder emulgiert, vermischt noch in anderer Weise zubereitet
 Andere tierische Fette und Öle und ihre Fraktionen, auch raffiniert, aber nicht
@@ -2423,17 +2424,12 @@ ex 1603
 1701.
 1702.
 
-10
+11
+19
 20
 30
 40
 60
-90
-90
-
-ex
-1703.
-1801.
 
 0.632.31
 
@@ -2443,8 +2439,7 @@ Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, ganz oder
 teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert,
 jedoch nicht anders zubereitet:
 – tierische Fette und Öle und ihre Fraktionen:
-– – andere als solche, die ausschliesslich aus Fischen oder Meeressäugetieren
-hergestellt sind
+– – andere als solche, die ausschliesslich aus Fischen oder Meeressäugetieren hergestellt sind
 – pflanzliche Fette und Öle und ihre Fraktionen:
 – – andere als hydriertes Rizinusöl
 Margarine; geniessbare Mischungen oder Zubereitungen von tierischen oder
@@ -2477,18 +2472,19 @@ Andere Zucker, einschliesslich chemisch reine Lactose, Maltose, Glucose und
 Fructose (Lävulose), fest; Zuckersirupe ohne Zusatz von Aroma- oder Farbstoffen; Kunsthonig, auch mit natürlichem Honig vermischt; Zucker und
 Melassen, karamelisiert:
 – Lactose und Lactosesirup
+– – mit einem Lactosegehalt von 99 Gewichtsprozent oder mehr, als
+wasserfreie, auf die Trockensubstanz bezogene Lactose berechnet
+– – andere
 – Ahornzucker und Ahornsirup
 – Glucose und Glucosesirup, keine Fructose enthaltend oder mit einem
 Gehalt an Fructose, auf die Trockensubstanz bezogen, von weniger als
 20 Gewichtsprozent
-– Glucose und Glucosesirup, mit einem Gehalt an Fructose, auf die Trockensubstanz bezogen, von 20 Gewichtsprozent oder mehr, jedoch weniger als
-50 Gewichtsprozent
-– andere Fructose und Fructosesirup, mit einem Gehalt an Fructose, auf die
-Trockensubstanz bezogen, von mehr als 50 Gewichtsprozent
-– andere, einschliesslich Invertzucker:
-– – andere als Maltose, chemisch rein
-Melassen aus der Gewinnung oder Raffination von Zucker
-Kakaobohnen oder Kakaobohnenbruch, roh oder geröstet
+– Glucose und Glucosesirup, mit einem Gehalt an Fructose, auf die Trocken
+substanz bezogen, von 20 Gewichtsprozent oder mehr, jedoch weniger als
+50 Gewichtsprozent, ausgenommen Invertzucker
+– andere Fructose und Fructosesirup, mit einem Gehalt an Fructose, auf
+die Trockensubstanz bezogen, von mehr als 50 Gewichtsprozent,
+ausgenommen Invertzucker
 
 41
 
@@ -2496,6 +2492,12 @@ Kakaobohnen oder Kakaobohnenbruch, roh oder geröstet
 
 Nummer des HS
 
+90
+ex
+
+90
+1703.
+1801.
 1802.
 1902.
 20
@@ -2505,7 +2507,6 @@ ex
 2001.
 
 10
-20
 90
 90
 
@@ -2532,7 +2533,6 @@ ex
 10
 20
 20
-30
 40
 
 ex
@@ -2541,22 +2541,23 @@ ex
 59
 60
 70
-90
+91
+99
 2006.
 2007.
-2008.
-
-ex
 
 42
-
-11
-11
 
 Zollbehandlung EFTA
 
 Warenbeschreibung
 
+andere, einschliesslich Invertzucker und andere Zucker und Zuckersirupe mit
+einem Gehalt an Fructose, auf die Trockensubstanz bezogen, von
+50 Gewichtsprozent:
+– – andere als Maltose, chemisch rein
+Melassen aus der Gewinnung oder Raffination von Zucker
+Kakaobohnen oder Kakaobohnenbruch, roh oder geröstet
 Kakaoschalen, Kakaohäutchen und andere Kakaoabfälle
 Teigwaren, auch gekocht oder gefüllt (mit Fleisch oder anderen Stoffen) oder
 in anderer Weise zubereitet, wie Spaghetti, Makkaroni, Nudeln, Lasagne,
@@ -2566,7 +2567,6 @@ Gnocchi, Ravioli, Cannelloni; Couscous, auch zubereitet:
 Blut oder einer Kombination dieser Erzeugnisse enthaltend
 Gemüse, Früchte und andere geniessbare Pflanzenteile, mit Essig oder Essigsäure zubereitet oder haltbar gemacht:
 – Gurken und Cornichons:
-– Speisezwiebeln:
 – andere:
 – – andere als Zuckermais (Zea mays var. saccharata)
 Tomaten, in anderer Weise als mit Essig oder Essigsäure zubereitet oder
@@ -2580,17 +2580,16 @@ Salz oder anderen Konservierungs- oder Würzzusätzen
 Essbare Pilze und Trüffeln, in anderer Weise als mit Essig oder Essigsäure
 zubereitet oder haltbar gemacht
 Andere Gemüse, in anderer Weise als mit Essig oder Essigsäure zubereitet
-oder haltbar gemacht, gefroren:
+oder haltbar gemacht, gefroren, andere als Erzeugnisse der Nr. 2006:
 – Kartoffeln:
 – – anders als in Form von Mehl, Griess oder Flocken
 – andere Gemüse und Gemüsemischungen:
 – – andere als Zuckermais (Zea mays var. saccharata)
 Andere Gemüse, in anderer Weise als mit Essig oder Essigsäure zubereitet
-oder haltbar gemacht, nicht gefroren:
+oder haltbar gemacht, nicht gefroren, andere als Erzeugnisse der Nr. 2006:
 – homogenisierte Gemüse
 – Kartoffeln:
 – – anders als in Form von Mehl, Griess oder Flocken
-– Sauerkraut
 – Erbsen (Pisum sativum):
 – Bohnen (Vigna spp., Phaseolus spp.):
 – – Bohnen, ausgelöst
@@ -2598,21 +2597,21 @@ oder haltbar gemacht, nicht gefroren:
 – Spargeln
 – Oliven
 – andere Gemüse und Gemüsemischungen
-Früchte, Fruchtschalen und andere Pflanzenteile, mit Zucker haltbar gemacht
-(durchtränkt und abgetropft, glasiert oder kandiert)
+– – Bambussprossen
+– – andere
+Gemüse, Früchte, Fruchtschalen und andere Pflanzenteile, mit Zucker haltbar
+gemacht (durchtränkt und abgetropft, glasiert oder kandiert)
 Konfitüren, Fruchtgelees, Marmeladen, Fruchtmus und Fruchtpasten, durch
 Kochen hergestellt, auch mit Zusatz von Zucker oder anderen Süssstoffen
-Früchte und andere geniessbare Pflanzenteile, in anderer Weise zubereitet
-oder haltbar gemacht, auch mit Zusatz von Zucker oder anderen Süssstoffen
-oder von Alkohol, anderweit weder genannt noch inbegriffen:
-– Schalenfrüchte, Erdnüsse und andere Samen, auch untereinander gemischt:
-– – Erdnüsse:
-– – – andere als Erdnusspaste
 
 EFTA-Übereink.
 
 Nummer des HS
 
+2008.
+
+11
+11
 19
 19
 20
@@ -2623,6 +2622,7 @@ Nummer des HS
 70
 80
 
+ex
 ex
 
 91
@@ -2664,19 +2664,17 @@ ex
 29
 30
 2206.
-2208.
-
-90
-90
-
-ex
-2209.
-2302.
 
 0.632.31
 
 Warenbeschreibung
 
+Früchte und andere geniessbare Pflanzenteile, in anderer Weise zubereitet
+oder haltbar gemacht, auch mit Zusatz von Zucker oder anderen Süssstoffen
+oder von Alkohol, anderweit weder genannt noch inbegriffen:
+– Schalenfrüchte, Erdnüsse und andere Samen, auch untereinander gemischt:
+– – Erdnüsse:
+– – – andere als Erdnusspaste
 – – andere, einschliesslich Mischungen:
 – – – andere als Zubereitungen auf der Grundlage von Getreide
 – Ananas
@@ -2684,7 +2682,7 @@ Warenbeschreibung
 – Birnen
 – Aprikosen
 – Kirschen
-– Pfirsiche
+– Pfirsiche, einschliesslich Brugnolen und Nektarinen
 – Erdbeeren
 – andere, einschliesslich Mischungen, ausgenommen die der Unternummer
 2008.19:
@@ -2695,12 +2693,11 @@ Warenbeschreibung
 Fruchtsäfte (einschliesslich Traubenmost) oder Gemüsesäfte, nicht gegoren,
 ohne Zusatz von Alkohol, auch mit Zusatz von Zucker oder anderen
 Süssstoffen
-Hefen (lebend oder nicht lebend); andere nicht lebende einzellige Mikroorganismen (ausgenommen Vaccine der Nr. 3002); zubereitete Backtriebmittel in
-Pulverform:
+Hefen (lebend oder nicht lebend); andere nicht lebende einzellige Mikroorganismen (ausgenommen Vaccine der Nr. 3002); zubereitete Backtriebmittel in Pulverform:
 – nicht lebende Hefen; andere nicht lebende einzellige Mikroorganismen:
 – – andere nicht lebende einzellige Mikroorganismen, zu Futterzwecken
-Zubereitungen zum Herstellen von Suppen oder Brühen; Suppen oder Brühen,
-zubereitet; zusammengesetzte homogenisierte Nahrungsmittelzubereitungen:
+Zubereitungen zum Herstellen von Suppen oder Brühen; Suppen oder
+Brühen, zubereitet; zusammengesetzte homogenisierte Nahrungsmittelzubereitungen:
 – zusammengesetzte homogenisierte Nahrungsmittelzubereitungen:
 – – Fleisch oder Schlachtnebenprodukte enthaltend
 Nahrungsmittelzubereitungen, anderweit weder genannt noch inbegriffen:
@@ -2718,18 +2715,9 @@ Traubenmost, mit Zusatz von Alkohol
 – – – andere als nicht gegorener Traubensaft oder nicht gegorener
 Traubenmost, mit Zusatz von Alkohol
 – anderer Traubenmost
-Andere gegorene Getränke (z.B. Apfelwein, Birnenwein, Met)
-Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von weniger als
-80 % Vol.; Branntwein, Likör und andere Spirituosen; zusammengesetzte
-alkoholische Zubereitungen der zum Herstellen von Getränken verwendeten
-Art:
-– andere:
-– – Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von weniger
-als 80 % Vol.
-Speiseessig und Speiseessigersatz aus Essigsäure
-Kleie und andere Rückstände vom Sichten, Mahlen oder von anderen
-Bearbeitungen von Getreide oder Hülsenfrüchten, auch agglomeriert in Form
-von Pellets
+Andere gegorene Getränke (z.B. Apfelwein, Birnenwein, Met); Mischungen
+von gegorenen Getränken sowie Mischungen von gegorenen Getränken und
+nichtalkoholischen Getränken, anderweit weder genannt noch inbegriffen
 
 43
 
@@ -2737,6 +2725,13 @@ von Pellets
 
 Nummer des HS
 
+2208.
+90
+90
+
+ex
+2209.
+2302.
 2303.
 
 2304.
@@ -2757,6 +2752,15 @@ Zollbehandlung EFTA
 
 Warenbeschreibung
 
+Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von weniger als
+80 % Vol.; Branntwein, Likör und andere Spirituosen:
+– andere:
+– – Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von weniger
+als 80 % Vol.
+Speiseessig und Speiseessigersatz aus Essigsäure
+Kleie und andere Rückstände vom Sichten, Mahlen oder von anderen
+Bearbeitungen von Getreide oder Hülsenfrüchten, auch agglomeriert in Form
+von Pellets
 Rückstände von der Stärkegewinnung und ähnliche Rückstände, ausgelaugte
 Rübenschnitzel, Bagasse und andere Abfälle von der Zuckergewinnung,
 Treber und Abfälle aus Brauereien oder Brennereien, auch agglomeriert in
@@ -13635,21 +13639,23 @@ Gesellschaften
 
 1. Im Anwendungsbereich dieses Anhangs stehen nach dem Recht eines Mitgliedstaats gegründete Gesellschaften, die ihren satzungsmässigen Sitz, ihre Hauptverwaltung oder ihre Hauptniederlassung im Hoheitsgebiet eines Mitgliedstaats haben,
 natürlichen Personen gleich, die Staatsangehörige eines Mitgliedstaats sind.
-2. Als Gesellschaften gelten die Gesellschaften des bürgerlichen Rechts und des
-Handelsrechts einschliesslich der Genossenschaften und die sonstigen juristischen
 
 108
 
 248
 
-Bereinigt durch die Beschlüsse Nr. 3/2004 des Rates vom 5. Nov. 2004
-(AS 2005 1639 2201), Nr. 1/2006 des Rates vom 3. Febr. 2006 (AS 2009 297) und
-Nr. 5/2007 des Rates vom 13. Dez. 2007, in Kraft seit 13. Dez. 2007 (AS 2009 590).
+Bereinigt durch die Beschlüsse Nr. 3/2004 des Rates vom 5. Nov. 2004 (AS 2005 1639
+2201), Nr. 1/2006 des Rates vom 3. Febr. 2006 (AS 2009 297), Nr. 5/2007 des Rates
+vom 13. Dez. 2007 (AS 2009 590), Nr. 4/2009 des Rates vom 19. Nov. 2009
+(AS 2012 627) und Nr. 7/2011 des Rates vom 4. Okt. 2011, in Kraft getreten für die
+Schweiz am 4. Okt. 2011 (AS 2012 907).
 
 0.632.31
 
 EFTA-Übereink.
 
+2. Als Gesellschaften gelten die Gesellschaften des bürgerlichen Rechts und des
+Handelsrechts einschliesslich der Genossenschaften und die sonstigen juristischen
 Personen des öffentlichen und privaten Rechts mit Ausnahme derjenigen, die keinen
 Erwerbszweck verfolgen.
 Art. 5
@@ -13706,14 +13712,13 @@ Aufsicht
 Die zuständigen Behörden werden alle im betreffenden Mitgliedstaat bestehenden
 Beihilferegelungen fortlaufend prüfen. Jeder Mitgliedstaat trägt Sorge, dass die
 anderen Mitgliedstaaten über Verfahren in Kenntnis gesetzt werden, mit denen die
-Einhaltung der Regeln von Artikel 6 sichergestellt werden soll, und sich gegebenenfalls vor einer endgültigen Entscheidung äussern können. Auf Verlangen eines
-
-249
+Einhaltung der Regeln von Artikel 6 sichergestellt werden soll, und sich gegebenen249
 
 0.632.31
 
 Zollbehandlung EFTA
 
+falls vor einer endgültigen Entscheidung äussern können. Auf Verlangen eines
 Mitgliedstaats erörtert der Rat alle geeigneten Massnahmen, die im Hinblick auf den
 Zweck und das Funktionieren dieses Anhangs erforderlich sind.
 Art. 8
@@ -13776,9 +13781,29 @@ Mitgliedstaats die Berücksichtigung der nach dem 21. Juni 1999 ergangenen Recht
 1. Drittes Paket zur Liberalisierung des Luftverkehrs und sonstige Regeln für den
 Luftverkehr
 Nr. 2407/92
-Verordnung des Rates vom 23. Juli 1992 über die Erteilung von Betriebsgenehmigungen an Luftfahrtunternehmen
+Verordnung des Rates vom 23. Juli 1992 über den Zugang von Luftfahrtunternehmen der Gemeinschaft zu Strecken des innergemeinschaftlichen Flugverkehrs,
+geändert durch:
+–
+
+1 03 T: Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
+Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik
+Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge, geschehen am
+16. April 2003 (Abl. L 236 vom 23.9.2006, S. 33).
+(Art. 1–10, 12–15)
+Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
+Die Anhänge zur Verordnung umfassen ausschliesslich Flughäfen der
+EFTA-Staaten.
+
 (Art. 1–18. Im Hinblick auf die Anwendung von Art. 13 Absatz 3 ist der Verweis
-auf Art. 169 EG-Vertrag als Verweis auf die anwendbaren Verfahren dieses Anhangs zu verstehen)
+auf Artikel 226 EGV als Verweis auf die anwendbaren Verfahren dieses Anhangs zu
+verstehen)
+
+251
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Nr. 2408/92
 Verordnung des Rates vom 23. Juli 1992 über den Zugang von Luftfahrtunternehmen der Gemeinschaft zu Strecken des innergemeinschaftlichen Flugverkehrs
 (Art. 1–10, 12–15)
@@ -13787,13 +13812,6 @@ Die Anhänge der Verordnung beinhalten nur die Flughäfen in den EFTA-Staaten.
 Nr. 2409/92
 Verordnung des Rates vom 23. Juli 1992 über Flugpreise und Luftfrachtraten
 (Art. 1–11)
-
-251
-
-0.632.31
-
-Zollbehandlung EFTA
-
 Nr. 2299/89
 Verordnung des Rates vom 24. Juli 1989 über einen Verhaltenskodex im Zusammenhang mit computergesteuerten Buchungssystemen, geändert durch die Verordnung (EWG) Nr. 3089/93 des Rates und durch die Verordnung Nr. 323/1999 des
 Rates vom 8. Februar 1999
@@ -13801,38 +13819,37 @@ Rates vom 8. Februar 1999
 Nr. 2002/30
 Richtlinie des Europäischen Parlaments und des Rates vom 26. März 2002 über
 Regeln und Verfahren für lärmbedingte Betriebsbeschränkungen auf Flughäfen der
-Gemeinschaft (Art. 1–12, 14–18)
-Die Bestimmungen der Richtlinie sind für die Zwecke des Abkommens mit folgender Anpassung zu verstehen:
-Die Schweiz wendet die Richtlinie nach einer Übergangsfrist an, die genauso lang
-ist wie die Umsetzungsfrist, die in der Richtlinie für die Mitgliedstaaten der Gemeinschaft festgelegt wurde, das heisst ab 1. Juni 2004.
+Gemeinschaft, geändert durch:
+–
+
+1 03 T: Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
+Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik
+Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge, geschehen am
+16. April 2003 (Abl. L 236 vom 23.9.2006, S. 33).
+(Art. 1–12, 14–18)
+
 Nr. 2000/79
 Richtlinie des Rates vom 27. November 2000 über die Durchführung der von der
 Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European
 Regions Airline Association (ERA) und der International Air Carrier Association
 (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation
 für das fliegende Personal der Zivilluftfahrt.
-Die Bestimmungen der Richtlinie sind für die Zwecke des Abkommens mit folgender Anpassung zu verstehen:
-Die Schweiz wendet die Richtlinie nach einer Übergangsfrist an, die genauso lang
-ist wie die Umsetzungsfrist, die in der Richtlinie für die Mitgliedstaaten der Gemeinschaft festgelegt wurde, das heisst ab 1. Juni 2004.
-Nr. 93/104
-Richtlinie des Rates vom 23. November 1993 über bestimmte Aspekte der Arbeitszeitgestaltung, geändert durch die Richtlinie 2000/34/EG vom 22. Juni 2000.
-Die Bestimmungen der Richtlinie sind für die Zwecke des Abkommens mit folgender Anpassung zu verstehen:
-Die Schweiz wendet die Richtlinie nach einer Übergangsfrist an, die genauso lang
-ist wie die Umsetzungsfrist, die in der Richtlinie für die Mitgliedstaaten der Gemeinschaft festgelegt wurde, das heisst ab 22. April 2004.
-Nr. 89/629
-Richtlinie des Rates vom 4. Dezember 1989 zur Begrenzung der Schallemission von
-zivilen Unterschallstrahlflugzeugen
-(Art. 1–8)
+
 252
 
 EFTA-Übereink.
 
 0.632.31
 
-Nr. 92/14
-Richtlinie des Rates vom 2. März 1992 zur Einschränkung des Betriebs von Flugzeugen des Teils II Kapitel 2 Band 1 des Anhangs 16 zum Abkommen über die
-Internationale Zivilluftfahrt, 2. Ausgabe (1988)
-(Art. 1–11)
+Nr. 93/104
+Richtlinie des Rates vom 23. November 1993 über bestimmte Aspekte der Arbeitszeitgestaltung, geändert durch die Richtlinie 2000/34/EG vom 22. Juni 2000.
+Nr. 785/2004
+Verordnung des Europäischen Parlaments und des Rates vom 21. April 2004 über
+Versicherungsanforderungen an Luftfahrtunternehmen und Luftfahrzeugbetreiber.
+Nr. 89/629
+Richtlinie des Rates vom 4. Dezember 1989 zur Begrenzung der Schallemission von
+zivilen Unterschallstrahlflugzeugen
+(Art. 1–8)
 Nr. 91/670
 Richtlinie des Rates vom 16. Dezember 1991 zur gegenseitigen Anerkennung von
 Erlaubnissen für Luftfahrtpersonal zur Ausübung von Tätigkeiten in der Zivilluftfahrt
@@ -13853,11 +13870,6 @@ Verordnung des Rates vom 9. Oktober 1997 über die Haftung von Luftfahrtunterneh
 Nr. 889/2002
 Verordnung des Europäischen Parlaments und des Rates vom 13. Mai 2002 zur
 Änderung der Verordnung (EG) Nr. 2027/97 des Rates über die Haftung von Luftfahrtunternehmen bei Unfällen. (Art. 1–2)
-2. Technische Harmonisierung
-Nr. 3922/91
-Verordnung des Rates vom 16. Dezember 1991 zur Harmonisierung der technischen
-Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt
-(Art. 1–3, 4 Absätze 2, 5–11, 13)
 
 253
 
@@ -13865,11 +13877,52 @@ Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt
 
 Zollbehandlung EFTA
 
+Nr. 285/2010
+Verordnung der Kommission vom 6. April 2010 zur Änderung der Verordnung (EG)
+Nr. 785/2004 des Europäischen Parlaments und des Rates über Versicherungsanforderungen an Luftfahrtunternehmen und Luftfahrtzeugbetreiber.
+2. Technische Harmonisierung
+Nr. 3922/91
+Verordnung des Rates vom 16. Dezember 1991 zur Harmonisierung der technischen
+Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt
+(Art. 1–3, 4 Absätze 2, 5–11, 13)
+Nr. 1899/2006
+Verordnung des Europäischen Parlaments und des Rates vom 12. Dezember 2006
+zur Änderung der Verordnung (EWG) Nr. 3922/91 des Rates zur Harmonisierung
+der technischen Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt.
+Nr. 1900/2006
+Verordnung des Europäischen Parlaments und des Rates vom 20. Dezember 2006
+zur Änderung der Verordnung (EWG) Nr. 3922/91 des Rates zur Harmonisierung
+der technischen Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt.
+Nr. 8/2008
+Verordnung der Kommission vom 11. Dezember 2007 zur Änderung der Verordnung (EWG) Nr. 3922/91 des Rates in Bezug auf gemeinsame technische Vorschriften und Verwaltungsverfahren für den gewerblichen Luftverkehr mit Flächenflugzeugen.
+Nr. 859/2008
+Verordnung der Kommission vom 20. August 2008 zur Änderung der Verordnung
+3922/91 des Rates in Bezug auf gemeinsame technische Vorschriften und Verwaltungsverfahren für den gewerblichen Luftverkehr mit Flächenflugzeugen.
 3. Flugsicherheit
 Nr. 94/56
 Richtlinie des Rates vom 21. November 1994 über Grundsätze für die Untersuchung
 von Unfällen und Störungen in der Zivilluftfahrt
 (Art. 1–13)
+Nr. 2004/36
+Richtlinie des Europäischen Parlaments und des Rates vom 21. April 2004 über die
+Sicherheit von Luftfahrzeugen aus Drittstaaten, die Flughäfen in der Gemeinschaft
+anfliegen. (Art. 1–9, 11–14)
+
+254
+
+EFTA-Übereink.
+
+0.632.31
+
+Im Sinne dieser Konvention sind die Bestimmungen der Richtlinie folgendermassen
+zu verstehen:
+Die in dieser Richtlinie beschlossenen Massnahmen sind nicht anwendbar für die
+bestehende Infrastruktur der zivilen Luftfahrt auf dem Territorium Liechtensteins.
+Nr. 768/2006
+Verordnung der Kommission vom 19. Mai 2006 zur Umsetzung der Richtlinie
+2004/36/EG des Europäischen Parlaments und des Rates hinsichtlich der Erhebung
+und der Austauschs von Informationen über die Sicherheit von Luftfahrzeugen, die
+Flughäfen in der Gemeinschaft anfliegen, und der Verwaltung des Informationssystems.
 Nr. 1592/2002
 Verordnung (EG) des Europäischen Parlaments und des Rates vom 15. Juli 2002 zur
 Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer
@@ -13905,20 +13958,29 @@ Verordnung der Kommission vom 24. September 2003 zur Anpassung von Artikel 6
 der Verordnung (EG) Nr. 1592/2002 vom 15. Juli 2002 zur Festlegung gemeinsamer
 Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur
 für Flugsicherheit.
+
+255
+
+0.632.31
+
+Zollbehandlung EFTA
+
+Nr. 334/2007
+Verordnung der Kommission vom 28. März 2007 zur Änderung der Verordnung
+(EG) Nr. 1592/2002 des Europäischen Parlaments und des Rates zur Festlegung
+gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit.
+Nr. 103/2007
+Verordnung der Kommission vom 2. Februar 2007 zur Verlängerung der in Artikel
+53 Absatz 4 der Verordnung (EG) Nr. 1592/2002 vorgesehenen Übergangszeit.
 Nr. 104/2004
 Verordnung der Kommission vom 22. Januar 2004 zur Festlegung von Vorschriften
 für Organisation und Besetzung der Beschwerdekammer der Europäischen Agentur
 für Flugsicherheit.
-
-254
-
-EFTA-Übereink.
-
-0.632.31
-
-Nr. 488/2005
-Verordnung der Kommission vom 21. März 2005 über die von der Europäischen
+Nr. 593/2007
+Verordnung der Kommission vom 31. Mai 2007 über die von der Europäischen
 Agentur für Flugsicherheit erhobenen Gebühren und Entgelte.
+Nr. 736/2006
+Verordnung der Kommission vom 16. Mai 2006 über die Arbeitsweise der Europäischen Agentur für Flugsicherheit bei Inspektionen zur Kontrolle der Normung.
 Nr. 1702/2003
 Verordnung der Kommission vom 24. September 2003 zur Festlegung der Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für Luftfahrzeuge und zugehörige Erzeugnisse, Teile und Ausrüstungen sowie
 für die Zulassung von Entwicklungs- und Herstellungsbetrieben.
@@ -13929,61 +13991,9 @@ Nr. 381/2005
 Verordnung der Kommission vom 7. März 2005 zur Änderung der Verordnung (EG)
 Nr. 1702/2003 vom 24. September 2003 zur Festlegung der Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für Luftfahrtzeuge und zugehörige Erzeugnisse, Teile und Ausrüstungen sowie für die
 Zulassung von Entwicklungs- und Herstellungsbetrieben.
-Nr. 2042/2003
-Verordnung der Kommission vom 20. November 2003 über die Aufrechterhaltung
-der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen,
-Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen
-und Personen, die diese Tätigkeiten ausführen.
-Nr. 2003/42
-Richtlinie des Europäischen Parlaments und des Rates vom 13. Juni 2003 über die
-Meldung von Ereignissen in der Zivilluftfahrt. (Art. 1–12)
-4. Luftsicherheit
-Nr. 2320/2002
-Verordnung des Europäischen Parlaments und des Rates vom 16. Dezember 2002
-zur Festlegung gemeinsamer Vorschriften für die Sicherheit in der Zivilluftfahrt,
-geändert durch der Verordnung Nr. 849/2004 des Europäischen Parlaments und des
-Rates vom 29. April 2004. (Art. 1–8, 10–13)
-Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
-a)
-
-Die in dieser Verordnung beschlossenen Massnahmen sind nicht anwendbar
-für stationäre Dienstleistungen der Luftfahrt in den Flughäfen auf dem Territorium Liechtensteins.
-
-255
-
-0.632.31
-b)
-
-Zollbehandlung EFTA
-
-Die in dieser Verordnung beschlossenen Massnahmen sind nicht anwendbar
-für die Infrastruktur der zivilen Luftfahrt auf dem Territorium Liechtensteins.
-
-Nr. 622/2003
-Verordnung der Kommission vom 4. April 2003 zur Festlegung von Massnahmen
-für die Durchführung der gemeinsamen grundlegenden Normen für die Luftsicherheit,
-geändert durch der Verordnung Nr. 8/2004 der Kommission vom 15. Januar 2004.
-Nr. 781/2005
-Verordnung der Kommission vom 24. Mai 2005 zur Änderung der Verordnung (EG)
-Nr. 622/2003 zur Festlegung von Massnahmen für die Durchführung der gemeinsamen grundlegenden Normen für die Luftsicherheit. (Art. 1–2)
-Nr. 857/2005
-Verordnung der Kommission vom 24. Mai 2005 zur Änderung der Verordnung (EG)
-Nr. 622/2003 zur Festlegung von Massnahmen für die Durchführung der gemeinsamen grundlegenden Normen für die Luftsicherheit. (Art. 1–2)
-Nr. 1217/2003
-Verordnung der Kommission vom 4. April 2003 zur Festlegung gemeinsamer Spezifikationen für nationale Qualitätskontrollprogramme für die Sicherheit der Zivilluftfahrt.
-Nr. 1486/2003
-Verordnung der Kommission vom 22. August 2003 zur Festlegung von Verfahren
-für die Durchführung von Luftsicherheitsinspektionen der Kommission im Bereich
-der Zivilluftfahrt. (Art. 1–13, 15–18)
-Nr. 1138/2004
-Verordnung der Kommission vom 21. Juni 2004 zur Festlegung einer gemeinsamen
-Definition sensiblen Teile der Sicherheitsbereiche auf Flughäfen.
-5. Flugverkehrsmanagement
-Nr. 549/2004
-Verordnung des Europäischen Parlaments und des Rates vom 10. März 2004 zur
-Festlegung des Rahmens für die Schaffung eines einheitlichen europäischen Luftraums (Rahmenverordnung).
-Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
-Diese Verordnung findet keine Anwendung auf Liechtenstein.
+Nr. 706/2006
+Verordnung der Kommission vom 8. Mai 2006 zur Änderung der Verordnung (EG)
+Nr. 1702/2003 in Bezug auf den Zeitraum, in dem die Mitgliedstaaten Genehmigungen für einen begrenzten Zeitraum ausstellen können.
 
 256
 
@@ -13991,10 +14001,156 @@ EFTA-Übereink.
 
 0.632.31
 
+Nr. 335/2007
+Verordnung der Kommission vom 28. März 2007 zur Änderung der Verordnung
+(EG) Nr. 1702/2003 hinsichtlich der Durchführungsvorschriften für die Erteilung
+von Umweltzeugnissen für Luftfahrzeuge und zugehörige Erzeugnisse, Teile und
+Ausrüstungen.
+Nr. 375/2007
+Verordnung der Kommission vom 28. März 2007 zur Änderung der Verordnung
+(EG) Nr. 1702/2003 zur Festlegung der Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für Luftfahrzeuge und zugehörige
+Erzeugnisse, Teile und Ausrüstungen sowie für die Zulassung von Entwicklungsund Herstellungsbetrieben.
+Nr. 2042/2003
+Verordnung der Kommission vom 20. November 2003 über die Aufrechterhaltung
+der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen,
+Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen
+und Personen, die diese Tätigkeiten ausführen.
+Nr. 707/2006
+Verordnung der Kommission vom 8. Mai 2006 zur Änderung der Verordnung (EG)
+Nr. 2042/2003 in Bezug befristete Zulassungen und die Anhänge I und III.
+Nr. 376/2007
+Verordnung der Kommission vom 30. März 2007 zur Änderung der Verordnung
+(EG) Nr. 2042/2003 über die Aufrechthaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnische Erzeugnissen, Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen und Personen, die diese Tätigkeiten
+ausführen.
+Nr. 2003/42
+Richtlinie des Europäischen Parlaments und des Rates vom 13. Juni 2003 über die
+Meldung von Ereignissen in der Zivilluftfahrt. (Art. 1–12)
+Nr. 2111/2005
+Verordnung des Europäischen Parlaments und des Rates vom 14. Dezember 2005
+über die Erstellung einer gemeinschaftlichen Liste der Luftfahrtunternehmen, gegen
+die in der Gemeinschaft eine Betriebsuntersagung ergangen ist, sowie über die
+Unterrichtung von Fluggästen über die Identität des ausführenden Luftfahrtunternehmens und zur Aufhebung des Artikels 9 der Richtlinie 2004/36/EG.
+Nr. 473/2006
+Verordnung der Kommission vom 22. März 2006 zur Festlegung der Durchführungsbestimmungen bezüglich der in Kapitel II der Verordnung (EG) Nr. 2111/2005
+genannten gemeinschaftlichen Liste der Luftfahrtunternehmen, gegen die in der
+Gemeinschaft eine Betriebsuntersagung ergangen ist.
+257
+
+0.632.31
+
+Zollbehandlung EFTA
+
+Nr. 474/2006
+Verordnung der Kommission vom 22. März 2006 zur Festlegung von Durchführungsbestimmungen bezüglich der in Kapitel II der gemäss der Verordnung (EG) Nr.
+2111/2005 des Europäischen Parlaments und des Rates genannten gemeinschaftlichen Liste der Luftfahrtunternehmen, gegen die in der Gemeinschaft eine Betriebsuntersagung ergangen ist, zuletzt geändert durch Verordnung (EG) Nr. 715/2008 der
+Kommission vom 24. Juli 2008.
+Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
+Der Anhang dieser Verordnung ist anwendbar, solange sie in der EU in Kraft ist.
+Nr. 1330/2007
+Verordnung der Kommission vom 24. September 2007 zur Festlegung von Durchführungsbestimmungen für die Weitergabe von Informationen über Ereignisse in der
+Zivilluftfahrt an interessierte Kreise nach Artikel 7 Absatz 2 der Richtlinie
+2003/42/EG des Europäischen Parlaments und des Rates.
+Nr. 1321/2007
+Verordnung der Kommission vom 12. November 2007 zur Festlegung von Durchführungsbestimmungen für die Zusammenführung der gemäss der Richtlinie
+2003/42/EG des Europäischen Parlaments und des Rates ausgetauschten Informationen über Ereignisse in der Zivilluftfahrt in einem Zentralspeicher.
+Nr. 287/2008
+Verordnung der Kommission vom 28. März 2008 zur Verlängerung der im Artikel
+2c Absatz 3 der Verordnung (EG) Nr. 1702/2003 vorgesehenen Gültigkeitsdauer.
+Nr. 351/2008
+Verordnung der Kommission vom 16 April 2008 zur Anwendung der Richtlinie
+2004/36/EG des Europäischen Parlaments und des Rates hinsichtlich der Priorisierung der Vorfeldinspektion von Luftfahrzeugen, die Flughäfen in der Gemeinschaft
+anfliegen.
+Nr. 1056/2008
+Verordnung der Kommission vom 27. Oktober 2008 zur Änderung der Verordnung
+2042/2003 über die Aufrechterhaltung der Lufttüchtigkeit von Luftfahrzeugen und
+luftfahrttechnischen Erzeugnissen, Teilen und Ausrüstungen und die Erteilung von
+Genehmigungen für Organisationen und Personen, die diese Tätigkeiten ausführen.
+Nr. 1057/2008
+Verordnung der Kommission vom 27. Oktober 2008 zur Änderung von Anlage II
+des Anhangs der Verordnung 1702/2003 betreffend die Bescheinigung über die
+Prüfung der Lufttüchtigkeit (EASA-Formular 15a).
+
+258
+
+EFTA-Übereink.
+
+0.632.31
+
+Nr. 1356/2008
+Verordnung der Kommission vom 23. Dezember 2008 zur Änderung der Verordnung (EG) Nr. 593/2007 über die von der Europäischen Agentur für Flugsicherheit
+erhobenen Gebühren und Entgelte.
+Nr. 1071/2010
+Verordnung der Kommission vom 22. November 2010 zur Änderung der Verordnung (EG) Nr. 474/2006 zur Erstellung der gemeinschaftlichen Liste der Luftfahrtunternehmen, gegen die in der Gemeinschaft eine Betriebsuntersagung ergangen ist.
+Nr. 1194/2009
+Verordnung der Kommission vom 30. November 2009 zur Änderung der Verordnung (EG) Nr. 1702/2003 zur Festlegung der Durchführungsbestimmungen für die
+Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für Luftfahrzeuge und zugehörige Erzeugnisse, Teile und Ausrüstungen sowie für die Zulassung von Entwicklungs- und Herstellungsbetrieben.
+Nr. 2008/49/EG
+Richtlinie der Kommission vom 16. April 2008 zur Änderung von Anhang II der
+Richtlinie 2004/36/EG des Europäischen Parlaments und des Rates in Bezug auf die
+Durchführung von Flugfeldinspektionen an Luftfahrzeugen, die Flughäfen in der
+Gemeinschaft anfliegen.
+Nr. 127/2010
+Verordnung der Kommission vom 5. Februar 2010 zur Änderung der Verordnung
+(EG) Nr. 2042/2003 zur Aufrechthaltung der Lufttüchtigkeit von Luftfahrzeugen
+und luftfahrttechnischen Erzeugnissen, Teilen und Ausrüstungen und die Erteilung
+von Genehmigungen für Organisationen und Personen, die diese Tätigkeiten ausführen.
+4. Luftsicherheit
+Nr. 300/2008
+Verordnung 300/2008 des Europäischen Parlaments und des Rates vom 11. März
+2008 über gemeinsame Vorschriften für die Sicherheit in der Zivilluftfahrt und zur
+Aufhebung der Verordnung 2320/2002.
+Nr. 272/2009
+Verordnung der Kommission vom 2 April 2009 zur Ergänzung der im Anhang der
+Verordnung (EG) 300/2008 des Europäischen Parlaments und des Rates festgelegten
+gemeinsamen Grundstandards für die Sicherheit in der Zivilluftfahrt.
+Nr. 297/2010
+Verordnung der Kommission vom 9. April 2010 zur Änderung der Verordnung (EG)
+Nr. 272/2009 zur Ergänzung der gemeinsamen Grundstandards für die Sicherheit in
+der Zivilluftfahrt.
+259
+
+0.632.31
+
+Zollbehandlung EFTA
+
+Nr. 18/2010
+Verordnung vom 8. Januar 2010 zur Änderung der Verordnung (EG) 300/2008 des
+Europäischen Parlaments und des Rates in Bezug auf Spezifikationen für nationale
+Qualitätskontrollprogramme im Bereich der Luftsicherheit in der Zivilluftfahrt.
+Nr. 72/2010
+Verordnung der Kommission vom 26. Januar 2010 zur Festlegung von Verfahren für
+die Durchführung von Luftsicherheitsinspektionen.
+Nr. 1254/2010
+Verordnung der Kommission vom 18. Dezember 2009 zur Festlegung der Bedingungen, unter denen die Mitgliedstaaten von den gemeinsamen Grundnormen für die
+Luftsicherheit in der Zivilluftfahrt abweichen und alternative Sicherheitsmassnahmen treffen können.
+Nr. 185/2010
+Verordnung der Kommission vom 4. März 2010 zur Festlegung von detaillierten
+Massnahmen für die Durchführung der gemeinsamen Grundstandards in der Luftsicherheit.
+Nr. 357/2010
+Verordnung der Kommission vom 23. April 2010 zur Änderung der Verordnung
+(EU) Nr. 185/2010 vom 4. März 2010 zur Festlegung von detaillierten Massnahmen
+für die Durchführung der gemeinsamen Grundstandards für die Luftsicherheit.
+Nr. 358/2010
+Verordnung der Kommission vom 23. April 2010 zur Änderung der Verordnung
+(EU) Nr. 185/2010 vom 4. März 2010 zur Festlegung von Massnahmen für die
+Durchführung der gemeinsamen grundlegenden Normen für die Luftsicherheit.
+5. Flugverkehrsmanagement
+Nr. 549/2004
+Verordnung des Europäischen Parlaments und des Rates vom 10. März 2004 zur
+Festlegung des Rahmens für die Schaffung eines einheitlichen europäischen Luftraums (Rahmenverordnung).
+Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
+Diese Verordnung findet keine Anwendung auf Liechtenstein.
 Nr. 550/2004
 Verordnung des Europäischen Parlaments und des Rates vom 10. März 2004 über
 die Erbringung von Flugsicherungsdiensten im einheitlichen europäischen Luftraum
 (Flugsicherungsdienste-Verordnung).
+
+260
+
+EFTA-Übereink.
+
+0.632.31
+
 Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
 a)
 
@@ -14029,9 +14185,6 @@ Nr. 552/2004
 Verordnung des Europäischen Parlaments und des Rates vom 10. März 2004 über
 die Interoperabilität des europäischen Flugverkehrsmanagementnetzes (Interoperabilitäts-Verordnung).
 Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
-
-109
-
 a)
 
 In den Artikel 5, Absatz 2 und 7, Absatz 4 sowie nach dem ersten und letzen
@@ -14042,20 +14195,78 @@ b)
 
 Diese Verordnung findet keine Anwendung auf Liechtenstein.
 
+Nr. 2096/2005
+Verordnung der Kommission vom 20. Dezember 2005 zur Festlegung gemeinsamer
+Anforderungen bezüglich der Erbringung von Flugsicherungsdiensten.
+
+109
+
 SR 0.748.0
 
-257
+261
 
 0.632.31
 
 Zollbehandlung EFTA
 
-Nr. 2096/2005
-Verordnung der Kommission vom 20. Dezember 2005 zur Festlegung gemeinsamer
-Anforderungen bezüglich der Erbringung von Flugsicherungsdiensten.
 Nr. 2150/2005
 Verordnung (EG) Nr. 2150/2005 der Kommission vom 23. Dezember 2005 über
 gemeinsame Regeln für die flexible Luftraumnutzung.
+Nr. 2006/23
+Richtlinie des Europäischen Parlaments und des Rates vom 5. April 2006 über eine
+gemeinschaftliche Fluglotsenlizenz
+Nr. 730/2006
+Verordnung der Kommission vom 11. Mai 2006 über die Luftraumklassifizierung
+und den Zugang von Flügen nach Sichtflugregeln zum Luftraum oberhalb der Flugfläche 195.
+Nr. 1033/2006
+Verordnung der Kommission vom 4. Juli 2006 zur Festlegung der Anforderungen zu
+den Verfahren für Flugpläne bei der Flugvorbereitung im Rahmen des einheitlichen
+europäischen Luftraums.
+Nr. 1032/2006
+Verordnung der Kommission vom 6. Juli 2006 zur Festlegung der Anforderungen an
+automatische Systeme zum Austausch von Flugdaten für die Benachrichtigung,
+Koordinierung und Übergabe von Flügen zwischen Flugverkehrskontrollstellen.
+Nr. 633/2007
+Verordnung der Kommission vom 7. Juni 2007 zur Festlegung der Anforderungen
+an die Anwendung eines Flugnachrichten-Übertragungsprotokolls für die Benachrichtigung, Koordinierung und Übergabe von Flügen zwischen Flugverkehrskontrollstellen.
+Nr. 1265/2007
+Verordnung der Kommission vom 26. Oktober 2007 zur Festlegung der Anforderungen an den Luft-Boden-Sprachkanalabstand im einheitlichen europäischen Luftraum.
+Nr. 1315/2007
+Verordnung der Kommission vom 8. November 2007 über die Sicherheitsaufsicht
+im Bereich des Flugverkehrsmanagements und zur Änderung der Verordnung
+2096/2005 der Kommission.
+Nr. 482/2008
+Verordnung der Kommission vom 30. Mai 2008 über die Einrichtung eines Systems
+zur Gewährleistung der Software-Sicherheit durch Flugsicherungsorganisationen
+und zur Änderung von Anhang II der Verordnung 2096/2005 der Kommission.
+
+262
+
+EFTA-Übereink.
+
+0.632.31
+
+Nr. 668/2008
+Verordnung der Kommission vom 30. Juli 2008 zur Änderung der Anhänge II–V der
+Verordnung (EG) Nr. 2096/2005 der Kommission zur Festlegung gemeinsamer
+Anforderungen bezüglich der Erbringung von Flugsicherungsdiensten, betreffend
+Arbeitsmethoden und Betriebsverfahren.
+Nr. 29/2009
+Verordnung der Kommission vom 16. Januar 2009 zur Festlegung der Anforderungen der Anforderungen an Datalink-Dienste im einheitlichen europäischen Luftraum.
+Nr. 262/2009
+Verordnung der Kommission vom 30. März 2009 zur Festlegung der Anforderungen
+für die koordinierte Zuweisung und Nutzung von Modus-S-Abfragecodes im einheitlichen europäischen Luftraum.
+Nr. 2006/93
+Richtlinie des Europäischen Parlaments und des Rates vom 12. Dezember 2006 zur
+Regelung des Betriebs von Flugzeugen des Teils II Kapitel 3 Band 1 des Anhangs
+16 zum Abkommen über die Internationale Zivilluftfahrt, 2. Ausgabe (1988).
+Nr. 30/2009
+Verordnung der Kommission vom 16. Januar 2009 zur Änderung der Verordnung
+(EG) Nr. 1032/2006 hinsichtlich der Anforderungen an automatische Systeme zum
+Austausch von Flugdaten bezüglich der Unterstützung von Datalink-Diensten.
+Nr. 1794/2006
+Verordnung der Kommission vom 6. Dezember 2006 zur Einführung einer gemeinsamen Gebührenregelung für Flugsicherungsdienste (anwendbar für die Schweiz mit
+dem Inkrafttreten der entsprechenden schweizerischen Rechtsbestimmungen, spätestens aber am 1. Januar 2012).
 6. Sonstiges
 Nr. 90/314
 Richtlinie des Rates vom 13. Juni 1990 über Pauschalreisen
@@ -14063,16 +14274,217 @@ Richtlinie des Rates vom 13. Juni 1990 über Pauschalreisen
 Nr. 93/13
 Richtlinie des Rates vom 5. April 1993 über missbräuchliche Klauseln in Verbraucherverträgen
 (Art. 1–11)
+
+263
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Nr. 261/2004
 Verordnung des Europäischen Parlaments und des Rates vom 11. Februar 2004 über
 eine gemeinsame Regelung für Ausgleichs und Unterstützungsleistungen für Fluggäste im Fall der Nichtbeförderung und bei Annullierung oder großer Verspätung
 von Flügen und zur Aufhebung der Verordnung Nr. 295/91. (Art. 1–18)
+Nr. 1107/2006
+Verordnung des Europäischen Parlaments und des Rates vom 5. Juli 2006 über die
+Rechte von behinderten Flugreisenden und Flugreisenden mit eingeschränkter Mobilität.
+Nr. 437/2003
+Verordnung des Europäischen Parlaments und des Rates vom 27. Februar 2003 über
+die statistische Erfassung der Beförderung von Fluggästen, Fracht und Post im
+Luftverkehr.
+Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
+Diese Verordnung ist nicht anwendbar auf dem Territorium Liechtensteins.
+Nr. 1358/2003
+Verordnung der Kommission vom 31. Juli 2003 zur Durchführung der Verordnung
+Nr. 437/2003 des Europäischen Parlaments und des Rates über die statistische Erfassung der Beförderung von Fluggästen, Fracht und Post im Luftverkehr und zur
+Änderung der Anhänge I und II der Genannten Verordnung.
+Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
+a)
 
-258
+Diese Verordnung ist nicht anwendbar auf dem Territorium Liechtensteins.
+
+b)
+
+Für Island und Norwegen gilt folgende Tabelle:
+Island: Liste der gemeinschaftlichen Flughäfen
+
+264
+
+ICAO Code
+
+Name des Flughafens
+
+Airport category in 2007
+
+BIFK
+BIRK
+BIAR
+BIEG
+BIVM
+BIIS
+BIBA
+
+Keflavík Airport
+Reykjavík Airport
+Akureyri
+Egilsstaðir
+Vestmannaeyjar
+Ísafjörður
+Bakki
+
+3
+2
+2
+1
+1
+1
+1
 
 0.632.31
 
 EFTA-Übereink.
+
+Norwegen: Liste der gemeinschaftlichen Flughäfen
+ICAO Code
+
+Name des Flughafens
+
+Airport category in 2007
+
+ENAL
+ENAN
+ENAT
+ENBL
+ENBN
+ENBO
+ENBR
+ENBS
+ENCN
+ENDU
+ENEV
+ENFL
+ENGM
+ENHD
+ENHF
+ENHV
+ENKB
+ENKR
+ENLK
+ENMH
+ENML
+ENMS
+ENNA
+ENNK
+ENNM
+ENRA
+ENRM
+ENSB
+ENSD
+ENSG
+ENSH
+ENSK
+ENSN
+ENSO
+ENSR
+ENSS
+ENST
+ENTC
+ENTO
+ENVA
+ENVD
+ENZV
+
+Ålesund Vigra
+Andenes Andøya
+Alta
+Førde Bringeland
+Brønnøysund Brønnøy
+Bodø
+Bergen Flesland
+Båtsfjord
+Kristiansand Kjevik
+Bardufoss
+Harstad/Narvik Evenes
+Florø
+Oslo Gardermoen
+Haugesund Karmøy
+Hammerfest
+Honningsvåg
+Kristiansund Kvernberget
+Kirkenes Høybuktmoen
+Leknes
+Mehamn
+Molde Årø
+Mosjøen Kjærstad
+Lakselv Banak
+Narvik Framnes
+Namsos
+Mo i Rana Røssvold
+Rørvik Ryum
+Svalbard Longyear
+Sandane Anda
+Sogndal Haukåsen
+Svolvær Helle
+Stokmarknes Skagen
+Skien Geitryggen
+Stord Sørstokken
+Sørkjosen
+Vardø Svartnes
+Sandnessjøen
+Tromsø Langnes
+Sandefjord Torp
+Trondheim Værnes
+Vadsø
+Stavanger Sola
+
+2
+1
+2
+1
+1
+2
+3
+0
+2
+2
+2
+1
+3
+2
+1
+0
+2
+2
+1
+0
+2
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+0
+0
+1
+2
+2
+3
+1
+3
+
+265
+
+0.632.31
+
+Zollbehandlung EFTA
 
 Anhang R
 
@@ -14103,11 +14515,11 @@ Tätigkeit von einer zuständigen Behörde eines Mitgliedstaates gewährt wurden
 Verteilung von Gas oder Wärme oder die Versorgung dieser Netze mit
 Gas oder Wärme;
 
-259
+266
 
 0.632.31
 
-Zollbehandlung EFTA
+EFTA-Übereink.
 
 (ii) Nutzung eines geografisch abgegrenzten Gebietes zum Zwecke der Suche
 oder Förderung von Erdöl, Gas, Kohle oder anderen Festbrennstoffen110;
@@ -14147,11 +14559,11 @@ EFTA-Überwachungsbehörde zum Schluss gekommen war, dass Norwegen die Ratsricht
 Ausnahme ist.
 111 SR 0.632.231.422. Wie in Kraft am 21. Juni 2001
 
-260
+267
 
 0.632.31
 
-EFTA-Übereink.
+Zollbehandlung EFTA
 
 private Vergabestellen, die öffentliche Dienstleistungen erbringen, tätigen, sobald
 diese Sektoren für Aufträge liberalisiert sind, die diese Anbieter ausschliesslich in
@@ -14199,15 +14611,15 @@ nicht Massnahmen, die durch die Entwicklung des Binnenmarktes112 der Schweiz
 
 112
 
+268
+
 Diese Ausnahme deckt nur Rechtsmittelverfahren ab, die durch das BG vom 6. Okt. 1995
 über den Binnenmarkt (SR 943.02) für Beschaffungen unterhalb der Schwellenwerte eingeführt worden sind. Das Gesetz behandelt die Entwicklung des Binnenmarkts Schweiz,
 unter Berücksichtigung des bundesstaatlichen Aufbaus der Schweiz.
 
-261
-
 0.632.31
 
-Zollbehandlung EFTA
+EFTA-Übereink.
 
 erforderlich werden oder andere Massnahmen, die durch Mitgliedstaaten notifiziert
 und in Anlage 12 aufgelistet sind.
@@ -14242,11 +14654,11 @@ Anhangs sicherstellen soll.
 Anlagen vorschlagen.
 3. Der Rat kann Artikel 5 dieses Anhangs und die dazugehörigen Anlagen ändern.
 
-262
+269
 
 0.632.31
 
-EFTA-Übereink.
+Zollbehandlung EFTA
 
 Anhang R – Anlage 1
 
@@ -14265,11 +14677,11 @@ oder lokalem Recht oder auf Grund von Vereinbarungen, die in Übereinstimmung
 mit diesem Recht stehen, tätig sind.
 Beispiele: Wasserversorgung Zug AG, Wasserversorgung Düdingen.
 
-263
+270
 
 0.632.31
 
-Zollbehandlung EFTA
+EFTA-Übereink.
 
 Anhang R – Anlage 2
 
@@ -14302,15 +14714,15 @@ Beispiele: CKW, ATEL, EGL.
 114
 115
 
-264
-
 SR 734.0
 SR 721.80
 [AS 1979 816, 2001 283. AS 2004 4719 Anhang Ziff. I 2]. Siehe heute: das Kernenergiegesetz vom 21. März 2003 (SR 732.1).
 
+271
+
 0.632.31
 
-EFTA-Übereink.
+Zollbehandlung EFTA
 
 Anhang R – Anlage 3
 
@@ -14334,14 +14746,13 @@ AG, Cadbar SA.
 
 116
 
+272
+
 SR 746.1
 
-265
+EFTA-Übereink.
 
 0.632.31
-
-Zollbehandlung EFTA
-
 Anhang R – Anlage 4
 
 Schürfen und Gewinnung von Öl und Gas
@@ -14360,13 +14771,13 @@ Beispiel: Seag AG.
 
 117
 
-266
-
 AS 1957 158
+
+273
 
 0.632.31
 
-EFTA-Übereink.
+Zollbehandlung EFTA
 
 Anhang R – Anlage 5
 
@@ -14381,11 +14792,11 @@ Norwegen
 Schweiz
 –
 
-267
+274
 
 0.632.31
 
-Zollbehandlung EFTA
+EFTA-Übereink.
 
 Anhang R – Anlage 6
 
@@ -14406,15 +14817,15 @@ Beispiele: BLS, MthB, chemin de fer du Jura, RhB, FO, TPF.
 118
 119
 
-268
-
 SR 742.101
 Ausgenommen sind Finanzbeteiligungen und Beteiligungen an Unternehmen, die nicht
 unmittelbar im Verkehrsbereich tätig sind.
 
+275
+
 0.632.31
 
-EFTA-Übereink.
+Zollbehandlung EFTA
 
 Anhang R – Anlage 7
 
@@ -14452,12 +14863,11 @@ das BG vom 20. März 2009 (SR 745.1).
 4. Nov. 2009 über die Konzessionierung und Finanzierung der Eisenbahninfrastruktur
 (SR 742.120).
 
-269
+276
+
+EFTA-Übereink.
 
 0.632.31
-
-Zollbehandlung EFTA
-
 Anhang R – Anlage 8
 
 Beschaffungsstellen im Bereich der Flughäfen
@@ -14473,13 +14883,14 @@ Beispiele: Bern-Belp, Birrfeld, Grenchen, Samedan.
 
 124
 
-270
-
 SR 748.0
 
-EFTA-Übereink.
+277
 
 0.632.31
+
+Zollbehandlung EFTA
+
 Anhang R – Anlage 9
 
 Auftraggeber im Bereich des See- oder Binnenhafenverkehrs
@@ -14495,12 +14906,11 @@ Stellen gemäss Havneloven (LOV 1984-06-08 51).
 Schweiz
 –
 
-271
+278
+
+EFTA-Übereink.
 
 0.632.31
-
-Zollbehandlung EFTA
-
 Anhang R – Anlage 10
 
 Dienstleistungen
@@ -14562,21 +14972,17 @@ Verkauf und Übertragung von Wertpapieren oder anderen Finanzinstrumenten sowie
 Dienstleistungen der Zentralbanken.
 128 Ohne Schiedsgerichts- und Schlichtungsleistungen.
 
-272
-
-EFTA-Übereink.
+279
 
 0.632.31
+
+Zollbehandlung EFTA
 
 Die im Rahmen dieses Anhangs von den Mitgliedstaaten im Dienstleistungsbereich
 eingegangenen Verpflichtungen beschränken sich auf die anfänglichen Verpflichtungen, spezifiziert in den Verpflichtungslisten vom 15. April 1994, die von den
 Mitgliedstaaten im Rahmen des allgemeinen Abkommens über den Handel mit
 Dienstleistungen (GATS)129 unterbreitet worden sind.
 Dieser Anhang gilt nicht für:
-
-129
-130
-
 1.
 
 die Vergabe von öffentlichen Dienstleistungsaufträgen an eine Stelle, die ihrerseits öffentlicher Auftraggeber im Sinne dieses Abkommens und der Anhänge 1, 2 oder 3 des GPA130 ist und diese Aufträge auf Grund eines ausschliesslichen Rechts erhält, das sie gemäss veröffentlichter Rechts- oder
@@ -14606,14 +15012,17 @@ Arbeitsverträge;
 Verträge über Erwerb, Entwicklung, Produktion oder Koproduktion von
 Programmelementen durch Sendeanstalten sowie Verträge über Sendezeiten.
 
+129
+130
+
+280
+
 SR 0.632.20 Anhang 1B
 SR 0.632.231.422
 
-273
-
 0.632.31
 
-Zollbehandlung EFTA
+EFTA-Übereink.
 
 Anhang R – Anlage 11
 
@@ -14645,13 +15054,13 @@ Dienstleistungen (GATS)131 unterbreitet worden sind.
 
 131
 
-274
-
 SR 0.632.20 Anhang 1B
+
+281
 
 0.632.31
 
-EFTA-Übereink.
+Zollbehandlung EFTA
 
 Anhang R – Anlage 12
 
@@ -14661,17 +15070,17 @@ Von der Schweiz notifizierte Massnahmen:
 
 132
 
+282
+
 Die Rechtsmittel gemäss Artikel 9 des Anhangs, die auf der Grundlage des
 Bundesgesetzes über den Binnenmarkt vom 6. Oktober 1995132 in den Kantonen und Gemeinden für Aufträge unterhalb der Schwellenwerte eingeführt
 wurden.
 
 SR 943.02
 
-275
-
 0.632.31
 
-Zollbehandlung EFTA
+EFTA-Übereink.
 
 Anhang R – Anlage 13
 
@@ -14703,11 +15112,11 @@ Die Bestimmungen des Anhangs finden keine Anwendung auf Verträge oder Wettbewer
 Tätigkeiten gemäss Artikel 2 des Anhangs oder zu deren Ausübung ausserhalb jedes
 Mitgliedstaates vergeben, falls kein Netz oder das geografische Gebiet des entsprechenden Mitgliedstaates nicht benützt wird.
 
-276
-
-EFTA-Übereink.
+283
 
 0.632.31
+
+Zollbehandlung EFTA
 
 Weiterverkauf oder Vermietung an Dritte
 Die Bestimmungen des Anhangs sind nicht anwendbar auf Vergaben von Aufträgen
@@ -14738,12 +15147,11 @@ Besondere Bedeutung für Anbieter im Bereich des Schienenverkehrs
 Die Bestimmungen dieses Anhangs sind nicht anwendbar auf Verträge von Beschaffungsstellen, die eine Tätigkeit gemäss Artikel 2(a) des Anhangs ausüben, falls der
 Vertrag die Refinanzierung mittels «sale and lease back» eines gemäss den Bestimmungen dieses Abkommens vergebenen Lieferauftrages zum Gegenstand hat.
 
-277
+284
+
+EFTA-Übereink.
 
 0.632.31
-
-Zollbehandlung EFTA
-
 Anhang R – Anlage 14
 
 Beschaffungs- und Beschwerdeverfahren
@@ -14788,13 +15196,14 @@ Art. XXIV(6)(a & b) Schlussbestimmungen (Berichtigungen oder Änderungen)
 
 133
 
-278
-
 SR 0.632.231.422
 
-EFTA-Übereink.
+285
 
 0.632.31
+
+Zollbehandlung EFTA
+
 Anhang S
 
 Organe, Ausschüsse und andere Gremien,
@@ -14833,6 +15242,8 @@ Ausschüsse
 144
 145
 
+286
+
 Ratsentscheid Nr. 2/2010 vom 17. Mai 2010 (AS 2010 3531).
 Ratsentscheid Nr. 10/84, ergänzt durch die Ratsentscheide Nr. 8/88 und 4/94.
 Ratsentscheid Nr. 8/74, ergänzt durch den Ratsentscheid Nr. 4/92.
@@ -14847,11 +15258,9 @@ EFTA/C.SR 14/92 (EFTA/EEA 46/92 Abs. 14) und Ratsentscheid Nr. 6/98.
 Ratsentscheid Nr. 2/2010 vom 17. Mai 2010 (AS 2010 3531).
 Ratsentscheid Nr. 2/96.
 
-279
+EFTA-Übereink.
 
 0.632.31
-
-Zollbehandlung EFTA
 
 19. Ausschuss für öffentliches Beschaffungswesen (Anhang R)
 20. Ausschuss über Handelserleichterung146
@@ -14861,16 +15270,16 @@ Expertengruppen
 146
 147
 
-280
-
 …147
 
 Ratsentscheid Nr. 1/2010 vom 17. Mai 2010 (AS 2010 3989).
 Ratsentscheid Nr. 2/2010 vom 17. Mai 2010 (AS 2010 3531).
 
+287
+
 0.632.31
 
-EFTA-Übereink.
+Zollbehandlung EFTA
 
 Anhang T
 
@@ -14909,11 +15318,11 @@ höchstens drei Monate verlängert werden.
 10. Die Ausgaben des Schiedsgerichts inklusive die Entschädigung seiner Mitglieder
 werden von den Streitparteien zu gleichen Teilen getragen. An die Mitglieder eines
 unter diesen Artikeln eingesetzten Schiedsgerichtes ausgerichtete Honorare und
-281
+288
 
 0.632.31
 
-Zollbehandlung EFTA
+EFTA-Übereink.
 
 Spesen werden gemäss den im Zeitpunkt der Einsetzung des Schiedsgerichtes massgebenden Tabellen des Rates geregelt.
 Art. 2
@@ -14953,11 +15362,12 @@ gemäss Absatz 1 von gleichem Umfang sind.
 Ersuchen um Schiedsgerichtsbarkeit gemäss Absatz 2 oder innerhalb einer von den
 Streitparteien vereinbarten Frist bekannt.
 
-282
-
-EFTA-Übereink.
+289
 
 0.632.31
+
+Zollbehandlung EFTA
+
 Anhang U
 
 Territoriale Anwendung
@@ -14978,10 +15388,9 @@ im Folgenden die «EFTA-Staaten»,
 am 21. Juni 2001 in Vaduz zur Unterzeichnung des Abkommens zur Änderung des
 Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation versammelt, haben die folgenden Erlasse verabschiedet:
 1.
+2.
 
 das Abkommen zur Änderung des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation;
-
-2.
 
 die unten stehenden Erlasse, welche dem Abkommen zur Änderung des
 Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation
@@ -15001,9 +15410,9 @@ Anhang H des Übereinkommens – Notifikationsverfahren für
 Entwürfe von technischen Vorschriften und Vorschriften betreffend
 Dienste der Informationsgesellschaft
 
-283
+290
 
-0.632.31
+EFTA-Übereink.
 
 Anhang VI
 
@@ -15016,9 +15425,7 @@ Anhang XI
 Anhang XII
 Anhang XIII
 
-284
-
-Zollbehandlung EFTA
+0.632.31
 
 Anhang M des Übereinkommens – Gegenseitige Anerkennung von
 Konformitätsbewertungen
@@ -15076,10 +15483,11 @@ Verzeichnis der bilateralen Abkommen zwischen den
 Mitgliedstaaten, die vollständig oder teilweise
 Aufgaben betreffen, die in den materiellen Geltungsbereich des Anhangs fallen
 Beilage 10 Schweizer Grenzgebiet
-
-EFTA-Übereink.
+291
 
 0.632.31
+
+Zollbehandlung EFTA
 
 Anhang XIV
 
@@ -15145,11 +15553,11 @@ Gegenseitige Anerkennung der Konformitätsbewertungen;
 Gleichzeitige Anwendung des Anhangs I (konsolidierte Fassung) über die
 gegenseitige Anerkennung der Konformitätsbewertungen und des Abkommens über die gegenseitige Anerkennung zwischen der Schweiz und der EG;
 
-285
+292
 
 0.632.31
 
-Zollbehandlung EFTA
+EFTA-Übereink.
 
 5.
 
@@ -15187,8 +15595,6 @@ Schweiz
 8. März
 12. April
 
-286
-
 Inkrafttreten
 
 2002
@@ -15206,9 +15612,12 @@ Inkrafttreten
 2002
 2002
 
-EFTA-Übereink.
+293
 
 0.632.31
+
+Zollbehandlung EFTA
+
 Gemeinsame Erklärung
 
 Weiterentwicklung des Rechts
@@ -15221,12 +15630,11 @@ vom 21. Juni 2001 zur Ergänzung des EFTA-Übereinkommens das Übereinkommen
 mit den gemeinsamen Entwicklungen des EWR-Abkommens und der sektoriellen
 Abkommen Schweiz–EG in Übereinstimmung bringen.
 
-287
+294
+
+EFTA-Übereink.
 
 0.632.31
-
-Zollbehandlung EFTA
-
 Gemeinsame Erklärung
 
 Wettbewerb
@@ -15238,11 +15646,11 @@ Austausch von Informationen für die Erleichterung der wirksamen Umsetzung von
 Artikel 18 (ex-Artikel 15) des Übereinkommens. Soweit wünschbar kommt es zum
 Abschluss von Kooperationsabkommen.
 
-288
+295
 
 0.632.31
 
-EFTA-Übereink.
+Zollbehandlung EFTA
 
 Gemeinsame Erklärung
 
@@ -15252,12 +15660,11 @@ von Konformitätsbewertungen in das Übereinkommen aufzunehmen. Sie stimmen
 darin überein, dass die in Artikel 53 und 59 des Übereinkommens (konsolidierte
 Fassung) und Artikel 10 des Anhangs I getroffenen Lösungen das gute Funktionieren der Zusammenarbeit auf diesem Gebiet, einschliesslich derjenigen mit der Europäischen Gemeinschaft, nicht behindern wird. Bei Bedarf werden die Mitgliedstaaten diese Bestimmungen überprüfen.
 
-289
+296
+
+EFTA-Übereink.
 
 0.632.31
-
-Zollbehandlung EFTA
-
 Gemeinsame Erklärung
 
 Parallele Anwendung des Anhangs I (konsolidierte Fassung)
@@ -15277,13 +15684,14 @@ werden.
 
 148
 
-290
-
 SR 0.946.526.81
 
-EFTA-Übereink.
+297
 
 0.632.31
+
+Zollbehandlung EFTA
+
 Gemeinsame Erklärung
 
 Gegenseitige Anerkennung der Guten Klinischen Praxis (GCP)
@@ -15299,12 +15707,11 @@ bald als möglich detaillierte Vereinbarungen über die gegenseitige Anerkennung
 amtlichen Überwachung dieser Prüfungen erwogen und die praktischen Modalitäten
 in einem besonderen Kapitel festgelegt werden.
 
-291
+298
+
+EFTA-Übereink.
 
 0.632.31
-
-Zollbehandlung EFTA
-
 Gemeinsame Erklärung
 
 Kontingente für den Schwerverkehr
@@ -15314,11 +15721,11 @@ dass ihre Vereinbarungen im Lichte ihrer Erfahrungen und Bedürfnisse nochmals
 überdacht werden. Die Schweiz wird dem Rat regelmässig entsprechende Statistiken
 und Informationen über die tatsächliche Verwendung solcher Kontingente zukommen lassen.
 
-292
+299
 
 0.632.31
 
-EFTA-Übereink.
+Zollbehandlung EFTA
 
 Gemeinsame Erklärung
 
@@ -15326,12 +15733,11 @@ Investitionsschutz in Beziehung zu Drittländern
 Die Mitgliedstaaten sind bestrebt, sich auf gemeinsame Leitlinien zu einigen, um die
 Kapitalanlagen ihrer jeweiligen Investoren in Drittstaaten zu schützen.
 
-293
+300
+
+EFTA-Übereink.
 
 0.632.31
-
-Zollbehandlung EFTA
-
 Erklärung
 
 Erklärung von Norwegen und der Schweiz zu Protokoll 1 zur
@@ -15341,4 +15747,10 @@ Die in den Ziffern 1.2 und 1.3 des Protokolls zur Anlage 2 zu Anhang K des EFTA�
 der Beiträge an die Arbeitslosenversicherung sollen vor Inkrafttreten des Abkommens vom 21. Juni 2001 zur Änderung des Übereinkommens zur Errichtung der
 Europäischen Freihandelsassoziation zwischen den Arbeitsmarktbehörden Norwegens und der Schweiz festgelegt werden.
 
-294
+301
+
+0.632.31
+
+302
+
+Zollbehandlung EFTA
