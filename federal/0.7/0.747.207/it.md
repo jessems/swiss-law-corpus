@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/938"
 title: "Accordo europeo del 19 gennaio 1996 sulle grandi idrovie d'importanza internazionale (AGN) (con allegati)"
 short: "AGN"
 lang: "it"
-version: "2009-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20091015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20091015-it-pdf-a.pdf"
+version: "2011-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20110607/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20110607-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Adottato a Ginevra il 19 gennaio 1996
 Ratificazione depositata dalla Svizzera il 21 agosto 1997
 Entrato in vigore per la Svizzera il 26 luglio 1999
 
-(Stato 15 ottobre 2009)
+(Stato 7 giugno 2011)
 
 Le Parti contraenti,
 consce della necessità di facilitare e sviluppare il trasporto internazionale mediante
@@ -1832,246 +1832,282 @@ dovrebbero poter trasportare contenitori su due livelli.
 Tuttavia, per i tratti a monte dei corsi d’acqua naturali caratterizzati da livelli d’acqua
 variabili, direttamente e strettamente dipendenti dalle condizioni climatiche, si raccomanda di prendere come riferimento un periodo medio di almeno 300 giorni l’anno.
 
-1
+0.747.207
 
+Idrovie d’importanza nazionale. Acc. europeo
+
+Tabella 1
+Classifica delle idrovie interne d’importanza internazionale12
 Tipo
 di
 idrovia
 
+Classe
+di
+idrovie
+
+Semoventi e chiatte
+
+Convogli spinti
+
+Tipo di battello: caratteristiche generali
+
+Tipo di convoglio: caratteristiche generali
+
+Denominazione
+
+2
+
+d’importanza
+internazionale
+
+1
+
 25
+
+Lunghezza Larghezza
+massima
+massima
+
+Pescaggio6)
+
+Tonnellaggio
+
+Lunghezza
+
+Larghezza
+
+Pescaggio6)
+
+Tonnellaggio
+
+L (m)
+
+B (m)
+
+d (m)
+
+T (t)
+
+L (m)
+
+B (m)
+
+d (m)
+
+T (t)
+
+H (m)
+
+4
+
+5
+
+6
+
+7
+
+9
+
+10
+
+11
 
 12
 
-15,0
-
-3,90
-
-185–
-1951)
-
-Le classi I–III non figurano in questa tabella, poiché hanno importanza unicamente regionale.
-
-Vlb
-
-140
-
-11,4
-
-95–1101)
-
-22,8
-
-22,8
+13
 
 2,50–
 2,80
 
-85
+1250–
+1450
 
-2,50–
-4,50
-
-2,50–
-4,50
-
-2,50–
-4,50
-
-2,50–
-4,50
-
-11
-
-9,55)
-
-d (m)
-
-Pescaggio6)
-
-10
-
-9
-
-95–1101)
+5,25
+oppure
+7,004)
+5,25
+oppure
+7,00
+oppure
+9,104)
 
 8
 
-Vla
+IV
 
-1500–
-3000
+Johann
+Welker
+
+80–85
+
+9,5
+
+2,50
 
 1000–
 1500
 
-7
+85
 
-B (m)
+9,55)
 
-Larghezza
-
-11,4
-
-2,50–
-2,80
-
-2,50
-
-6
-
-L (m)
-
-Lunghezza
-
-172–
-1851)
-
-11,4
-
-9,5
-
-5
-
-T (t)
-
-Tonnellaggio
-
-Vb
-
-3)
+Va
 
 Grandi
 95–110
 battelli
 del Reno
 
-Va
+11,4
 
-80–85
+2,50–
+2,80
 
-Johann
-Welker
+1500–
+3000
 
-IV
+95–1101)
 
-4
+11,4
 
-d (m)
-
-L (m)
-
-B (m)
-
-Pescaggio6)
-
-Lunghezza Larghezza
-massima
-massima
-
-3
-
-Denominazione
-
-Convogli spinti
-Tipo di convoglio: caratteristiche generali
-
-Semoventi e chiatte
-
-Tipo di battello: caratteristiche generali
-
-2
-
-Classe
-di
-idrovie
-
-Classifica delle idrovie interne d’importanza internazionale12
-
-Idrovie d’importanza nazionale. Acc. europeo
-
-d’importanza
-internazionale
-
-6 400–
-12 000
-
-3 200–
-6 000
-
-3200–
-6000
+2,50–
+4,50
 
 1600–
 3000
 
-1250–
-1450
+Vb
+
+172–
+1851)
+
+11,4
+
+2,50–
+4,50
+
+3200–
+6000
+
+Vla
+
+95–1101)
+
+22,8
+
+2,50–
+4,50
+
+3 200–
+6 000
+
+7,00
+oppure
+9,104)
+
+185–
+1951)
+
+22,8
+
+2,50–
+4,50
+
+6 400–
+12 000
+
+7,00
+oppure
+9,104)
+
+Vlb
 
 12
 
-T (t)
-
-Tonnellaggio
-
-7,00
-oppure
-9,104)
-
-7,00
-oppure
-9,104)
-
-5,25
-oppure
-7,00
-oppure
-9,104)
-
-5,25
-oppure
-7,004)
-
-13
-
-H (m)
+3
 
 Altezza
 minima
 sotto i
 ponti2)
 
-14
+3)
+
+140
+
+15,0
+
+3,90
+
+Le classi I–III non figurano in questa tabella, poiché hanno importanza unicamente regionale.
 
 Simboli grafici
 sulle carte
 
-Tabella 1
+14
 
 0.747.207
 
-26
-
-2
-
-1
-
-VII
-
-Vlc
-
-Classe
-di
-idrovie
+Navigazione
 
 Tipo
 di
 idrovia
 
-Navigazione
+Classe
+di
+idrovie
+
+Semoventi e chiatte
+
+Convogli spinti
+
+Tipo di battello: caratteristiche generali
+
+Tipo di convoglio: caratteristiche generali
+
+Denominazione
+
+1
+
+2
 
 3
 
-Denominazione
+Lunghezza Larghezza
+massima
+massima
+
+Pescaggio6)
+
+Tonnellaggio
+
+Lunghezza
+
+Larghezza
+
+Pescaggio6)
+
+Tonnellaggio
+
+L (m)
+
+B (m)
+
+d (m)
+
+T (t)
+
+L (m)
+
+B (m)
+
+d (m)
+
+T (t)
+
+H (m)
 
 4
 
@@ -2079,115 +2115,79 @@ Denominazione
 
 6
 
-d (m)
-
-L (m)
-
-B (m)
-
-Pescaggio6)
-
-Lunghezza Larghezza
-massima
-massima
-
-Tonnellaggio
-
 7
-
-T (t)
-
-7)
-
-8
-
-33,0–
-34,21)
-
-2,50–
-4,50
-
-2,50–
-4,50
-
-33,0–
-34,21)
-
-195–
-2001)
-275–285
-
-2,50–
-4,50
-
-22,8
-
-270–
-2801)
-
-d (m)
-
-Pescaggio6)
-
-11
-
-B (m)
-
-Larghezza
-
-10
 
 9
 
-L (m)
+10
 
-Lunghezza
-
-Convogli spinti
-Tipo di convoglio: caratteristiche generali
-
-Semoventi e chiatte
-
-Tipo di battello: caratteristiche generali
-
-14 500–
-27 000
-
-9 600–
-18 000
-
-9 600–
-18 000
+11
 
 12
 
-T (t)
-
-Tonnellaggio
-
-9,104)
-
-9,104)
-
 13
 
-H (m)
+9,104)
+
+8
+
+Vlc
+
+VII
+
+26
 
 Altezza
 minima
 sotto i
 ponti2)
 
-14
+7)
+
+270–
+2801)
+
+22,8
+
+2,50–
+4,50
+
+9 600–
+18 000
+
+195–
+2001)
+
+33,0–
+34,21)
+
+2,50–
+4,50
+
+9 600–
+18 000
+
+275–285
+
+33,0–
+34,21)
+
+2,50–
+4,50
+
+14 500–
+27 000
+
+9,104)
 
 Simboli grafici
 sulle carte
 
-0.747.207
+14
+
+Idrovie d’importanza nazionale. Acc. europeo
 
 0.747.207
-
-27
 
 Note alla tabella 1
 1)
@@ -2210,7 +2210,7 @@ Il valore del tirante d’acqua per un’idrovia particolare dev’essere determ
 A volte, convogli composti di un numero maggiore di chiatte possono essere utilizzati su certe sezioni delle idrovie della classe VII. In tal caso, le dimensioni
 orizzontali possono superare i valori indicati nella tabella.
 
-Idrovie d’importanza nazionale. Acc. europeo
+27
 
 0.747.207
 
@@ -2304,63 +2304,75 @@ RS 0.740.81
 
 Navigazione
 
-Campo d’applicazione il 22 novembre 2007
+Campo d’applicazione il 7 giugno 201116
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Austria*
+Bielorussia
+Bosnia ed Erzegovina
 Bulgaria
-Croatia
+Ceca, Repubblica
+Croazia
 Italia
 Lituania
 Lussemburgo
 Moldova
-Paesi Bassi a
-Repubblica ceca
+Paesi Bassia
 Romania
 Russia
 Slovacchia
 Svizzera
+Ucraina
 Ungheria
 
+30 agosto
+26 marzo
+10 marzo
 28 aprile
+8 agosto
 27 aprile
 4 aprile
 28 aprile
 29 giugno
 23 marzo
 21 aprile
-8 agosto
 24 febbraio
 31 maggio
 2 febbraio
 21 agosto
+5 gennaio
 22 ottobre
 
-a
-
-30
-
-Per il Regno in Europa.
+*
 
 Entrata in vigore
 
+2010
+2008 A
+2008 A
 1999 A
-1999
-2000
-2000
-1999
-1998
-1998
 1997
+1999
+2000
+2000
+1999
+1998
+1998
 1999
 2002
 1998
 1997
+2010 A
 1997
 
+28 novembre
+24 giugno
+8 giugno
 27 luglio
+26 luglio
 26 luglio
 3 luglio
 27 luglio
@@ -2368,17 +2380,20 @@ Entrata in vigore
 26 luglio
 26 luglio
 26 luglio
-26 luglio
 29 agosto
 26 luglio
 26 luglio
+5 aprile
 26 luglio
 
+2010
+2008
+2008
+1999
 1999
 1999
 2000
 2000
-1999
 1999
 1999
 1999
@@ -2386,4 +2401,20 @@ Entrata in vigore
 2002
 1999
 1999
+2010
 1999
+
+a
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Applicabile al Regno in Europa
+
+16
+
+RU 2007 7176, 2011 3145.
+
+30

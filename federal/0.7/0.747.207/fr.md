@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/938"
 title: "Accord européen du 19 janvier 1996 sur les grandes voies navigables d'importance internationale (AGN) (avec annexes)"
 short: "AGN"
 lang: "fr"
-version: "2009-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20091015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20091015-fr-pdf-a.pdf"
+version: "2011-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20110607/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20110607-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Conclu à Genève le 19 janvier 1996
 Instrument de ratification déposé par la Suisse le 21 août 1997
 Entré en vigueur pour la Suisse le 26 juillet 1999
 
-(Etat le 15 octobre 2009)
+(Etat le 7
+
+juin 2011)
 
 Les Parties contractantes,
 conscientes de la nécessité de faciliter et de développer le transport international par
@@ -114,7 +116,7 @@ Accord amendé à la 50ème session du Groupe de travail des transports par voie
 de la Commission économique pour l’Europe des Nations Unies, tenue à Genève du 11 au
 13 octobre 2006, avec effet pour les Parties contractantes au 31 janvier 2008.
 
-Grandes voies navigables d'importance internationale - Ac. européen
+Grandes voies navigables d'importance internationale. Ac. européen
 
 Art. 6
 
@@ -224,7 +226,7 @@ Unies. Aux fins du présent article, une Partie contractante est considérée co
 directement intéressée si, dans le cas de l’inclusion d’une nouvelle voie navigable ou
 4
 
-Grandes voies navigables d'importance internationale - Ac. européen
+Grandes voies navigables d'importance internationale. Ac. européen
 
 0.747.207
 
@@ -235,8 +237,7 @@ des par. 2 et 3 du présent article est réputée acceptée si, dans les six moi
 date de sa communication par le dépositaire, aucune des Parties contractantes directement intéressées n’a notifié son objection à cette proposition d’amendement au
 Secrétaire général de l’Organisation des Nations Unies.
 5. Tout amendement ainsi accepté est communiqué par le Secrétaire général de
-l’Organisation des Nations Unies à toutes les Parties contractantes et entre en
-vigueur trois mois après la date de sa communication par le dépositaire.
+l’Organisation des Nations Unies à toutes les Parties contractantes et entre en vigueur trois mois après la date de sa communication par le dépositaire.
 6. Si une objection à l’amendement proposé a été notifiée conformément au par. 4
 du présent article, l’amendement est réputé rejeté et dénué d’effet.
 7. Le dépositaire est tenu informé sans délai par le secrétariat de la Commission
@@ -312,7 +313,7 @@ Fait à Genève, le 19 janvier 1996.
 
 RS 0.111
 
-Grandes voies navigables d'importance internationale - Ac. européen
+Grandes voies navigables d'importance internationale. Ac. européen
 
 0.747.207
 Annexe I6
@@ -469,7 +470,7 @@ E 11
 
 8
 
-Grandes voies navigables d'importance internationale - Ac. européen
+Grandes voies navigables d'importance internationale. Ac. européen
 
 Numéro de voie navigable E
 
@@ -658,7 +659,7 @@ Parcours côtier suivant le littoral oriental de la Suède y compris
 le lac Mälaren
 Stralsund-Peenemünde-Wolgast-Szczecin
 
-Grandes voies navigables d'importance internationale - Ac. européen
+Grandes voies navigables d'importance internationale. Ac. européen
 
 Numéro de voie navigable E
 
@@ -822,7 +823,7 @@ Les portions de voies navigables E qui n’existent pas actuellement mais qui fi
 des plans appropriés de développement des infrastructures sont indiquées entre crochets
 […].
 
-Grandes voies navigables d'importance internationale - Ac. européen
+Grandes voies navigables d'importance internationale. Ac. européen
 
 0.747.207
 Annexe II7
@@ -831,9 +832,8 @@ Ports de navigation intérieure d’importance internationale
 Numérotation des ports de navigation intérieure d’importance internationale
 A chaque port de navigation intérieure d’importance internationale (port E) est
 attribué un numéro composé du numéro de la voie navigable sur laquelle il se situe,
-suivi d’un tiret et d’un numéro à deux chiffres désignant le port sur cette voie navigable et allant en augmentant d’ouest en est et du nord au sud, l’ensemble du
-numéro étant précédé de la lettre «P». Les ports privés appartenant à des entreprises
-sont indiqués par un astérisque (*).
+suivi d’un tiret et d’un numéro à deux chiffres désignant le port sur cette voie navigable et allant en augmentant d’ouest en est et du nord au sud, l’ensemble du numéro étant précédé de la lettre «P». Les ports privés appartenant à des entreprises sont
+indiqués par un astérisque (*).
 Liste des ports de navigation intérieure d’importance internationale
 P 01-01
 P 01-02
@@ -993,7 +993,7 @@ Wiesbaden (Rhin, 500,0 km)
 Gernsheim (Rhin, 462,0 km)
 Worms (Rhin, 444,0 km)
 
-Grandes voies navigables d'importance internationale - Ac. européen
+Grandes voies navigables d'importance internationale. Ac. européen
 
 P 10-29
 P 10-30
@@ -1181,7 +1181,7 @@ Kostrzyn (Oder, 617,0 km)
 Wroclaw (Oder, 255,0 km)
 Kozle (Oder, 96,0 km)
 
-Grandes voies navigables d'importance internationale - Ac. européen
+Grandes voies navigables d'importance internationale. Ac. européen
 
 P 30-01-01
 P 40-01
@@ -1369,7 +1369,7 @@ P 70-08
 
 18
 
-Grandes voies navigables d'importance internationale - Ac. européen
+Grandes voies navigables d'importance internationale. Ac. européen
 
 P 70-09
 P 70-10
@@ -1557,7 +1557,7 @@ Pančevo (Danube, 1152,8 km)
 Smederevo (Danube, 1116,3 km)
 Orsova (Danube, 954,0 km)
 
-Grandes voies navigables d'importance internationale - Ac. européen
+Grandes voies navigables d'importance internationale. Ac. européen
 
 P 80-51
 P 80-52
@@ -1732,7 +1732,7 @@ Distance à partir du port Sud de Moskva.
 Construction prevue.
 En construction ou en prévision.
 
-Grandes voies navigables d'importance internationale - Ac. européen
+Grandes voies navigables d'importance internationale. Ac. européen
 
 0.747.207
 Annexe III8
@@ -1757,15 +1757,13 @@ sous les ponts (moins de 5,25 m) ne peuvent être admises que pour les voies
 navigables existantes et à titre d’exception;
 
 iii) Lors de la modernisation des voies navigables de la classe IV (ainsi que des
-voies navigables régionales plus petites), il est recommandé de veiller à
-satisfaire au moins aux paramètres de la classe V a);
+voies navigables régionales plus petites), il est recommandé de veiller à satisfaire au moins aux paramètres de la classe V a);
 iv) Toutefois, les nouvelles voies navigables E devraient au moins satisfaire
 aux conditions de la classe V b). A ce propos, un tirant d’eau minimum de
 2,80 m devrait être garanti;
 v)
 
-Lors de la modernisation des voies navigables existantes et lors de la construction de nouvelles voies, on devrait toujours prendre en compte un
-accroissement de la dimension des bateaux et des convois;
+Lors de la modernisation des voies navigables existantes et lors de la construction de nouvelles voies, on devrait toujours prendre en compte un accroissement de la dimension des bateaux et des convois;
 
 vi) Afin d’améliorer l’efficacité du transport par conteneurs, on devrait veiller à
 offrir la hauteur libre la plus grande possible sous les ponts conformément à
@@ -1773,8 +1771,7 @@ la note 4 du tableau 19;
 vii) Les voies navigables sur lesquelles on prévoit un important trafic conteneurisé ou transroulé devraient au moins satisfaire aux conditions de la classe
 Vb. On pourrait aussi envisager un accroissement de 7 à 10 % de la largeur
 de 11,4 m sur les bateaux naviguant exclusivement sur des voies navigables
-de la classe Va et au-dessus pour tenir compte de l’évolution future des
-dimensions des conteneurs et faciliter le transport des remorques;
+de la classe Va et au-dessus pour tenir compte de l’évolution future des dimensions des conteneurs et faciliter le transport des remorques;
 8
 
 9
@@ -1830,19 +1827,199 @@ sur deux hauteurs.
 24
 
 Cependant, pour les tronçons amont des cours d’eau naturels caractérisés par des niveaux
-d’eau variables dépendant étroitement et directement des conditions climatiques, il est
-recommandé de prendre pour référence une période moyenne d’au moins 300 jours par
-an.
+d’eau variables dépendant étroitement et directement des conditions climatiques, il est recommandé de prendre pour référence une période moyenne d’au moins 300 jours par an.
 
-25
+0.747.207
 
-11
+Grandes voies navigables d'importance internationale - Ac. européen
 
-1
-
+Tableau 1
+Classification des voies navigables européennes d’importance internationale11
 Type de
 voie
 navigable
+
+25
+
+Type de convoi : caractéristiques générales
+
+Hauteur
+minimale
+sous les
+ponts2)
+
+Longueur
+
+Largeur
+
+Tirant
+d’eau6)
+
+Tonnage
+
+L (m)
+
+B (m)
+
+d (m)
+
+T (t)
+
+H (m)
+
+9
+
+10
+
+11
+
+12
+
+13
+
+85
+
+9,55)
+
+2,50–
+2,80
+
+1250–
+1450
+
+5,25
+ou
+7,004)
+
+95–1101)
+
+11,4
+
+2,50–
+4,50
+
+1600–
+3000
+
+Vb
+
+172–
+1851)
+
+11,4
+
+2,50–
+4,50
+
+3200–
+6000
+
+5,25
+ou
+7,00
+ou
+9,104)
+
+Vla
+
+95–1101)
+
+22,8
+
+2,50–
+4,50
+
+3 200–
+6 000
+
+7,00
+ou
+9,104)
+
+185–
+1951)
+
+22,8
+
+2,50–
+4,50
+
+6 400–
+12 000
+
+7,00
+ou
+9,104)
+
+3
+
+L (m)
+
+B (m)
+
+d (m)
+
+T (t)
+
+4
+
+5
+
+6
+
+7
+
+IV
+
+Johann
+Welker
+
+80–85
+
+9,5
+
+2,50
+
+Va
+
+Gros
+bateaux
+du Rhin
+
+95–110
+
+11,4
+
+2,50– 1500–
+2,80 3000
+
+Vlb
+
+11
+
+Convois poussés
+
+Tonnage
+
+2
+
+d’importance
+internationale
+
+1
+
+Classes Automoteurs et chalands
+de
+voies
+Type de bateau: caractéristiques générales
+navigables Dénomina- Longueur Largeur
+Tirant
+tion
+max.
+max.
+d’eau6)
+
+3)
 
 140
 
@@ -1850,126 +2027,28 @@ navigable
 
 3,90
 
-11,4
-
-95–1101)
-
-185–
-1951)
-
-Les classes I à III, ayant seulement une importance régionale, ne figurent pas dans ce tableau.
-
-Vlb
-
-3)
-
-2,50–
-2,80
-
-85
-
-22,8
-
-2,50–
-4,50
-
-2,50–
-4,50
-
-2,50–
-4,50
-
-2,50–
-4,50
-
-11
-
-9,55)
-
-d (m)
-
-Tirant
-d’eau6)
-
-10
-
-9
-
-22,8
-
-2,50– 1500–
-2,80 3000
-
 1000–
 1500
 
 8
 
-B (m)
+Les classes I à III, ayant seulement une importance régionale, ne figurent pas dans ce tableau.
 
-95–1101)
+Symboles
+graphiques
+sur les cartes
 
-11,4
+14
 
-2,50
+0.747.207
 
-7
+Navigation
 
-L (m)
+Type de
+voie
+navigable
 
-Vla
-
-95–110
-
-9,5
-
-6
-
-T (t)
-
-Largeur
-
-11,4
-
-Gros
-bateaux
-du Rhin
-
-Va
-
-80–85
-
-5
-
-d (m)
-
-Longueur
-
-172–
-1851)
-
-Johann
-Welker
-
-IV
-
-4
-
-B (m)
-
-Tonnage
-
-Type de convoi : caractéristiques générales
-
-Convois poussés
-
-Vb
-
-3
-
-2
-
-L (m)
+1
 
 Classes Automoteurs et chalands
 de
@@ -1982,208 +2061,121 @@ max.
 max.
 d’eau6)
 
-Classification des voies navigables européennes d’importance internationale11
+2
 
-Grandes voies navigables d'importance internationale - Ac. européen
+3
 
-d’importance
-internationale
+Convois poussés
+Type de convoi : caractéristiques générales
+Tonnage
 
-6 400–
-12 000
+Longueur
 
-3 200–
-6 000
+Largeur
 
-3200–
-6000
-
-1600–
-3000
-
-1250–
-1450
-
-12
-
-T (t)
+Tirant
+d’eau6)
 
 Tonnage
 
-7,00
-ou
-9,104)
+L (m)
 
-7,00
-ou
-9,104)
+B (m)
 
-5,25
-ou
-7,00
-ou
-9,104)
+d (m)
 
-5,25
-ou
-7,004)
+T (t)
+
+H (m)
+
+9
+
+10
+
+11
+
+12
 
 13
 
-H (m)
+9,104)
+
+L (m)
+
+B (m)
+
+d (m)
+
+T (t)
+
+4
+
+5
+
+6
+
+7
+
+8
+
+Vlc
+
+VII
+
+26
 
 Hauteur
 minimale
 sous les
 ponts2)
 
-14
-
-Symboles
-graphiques
-sur les cartes
-
-Tableau 1
-
-0.747.207
-
-26
-
-1
-
-Type de
-voie
-navigable
-
-VII
-
-Vlc
-
-2
-
-3
-
-4
-
-L (m)
-
-5
-
-B (m)
-6
-
-d (m)
-
-Classes Automoteurs et chalands
-de
-voies
-Type de bateau: caractéristiques générales
-navigables Dénomina- Longueur Largeur
-Tirant
-tion
-max.
-max.
-d’eau6)
-
-Navigation
-
-7
-
-T (t)
-
-Tonnage
-
 7)
 
-8
+270–
+2801)
+
+22,8
+
+2,50–
+4,50
+
+9 600–
+18 000
+
+195–
+2001)
+
+33,0–
+34,21)
+
+2,50–
+4,50
+
+9 600–
+18 000
 
 275–285
 
 33,0–
 34,21)
 
-33,0–
-34,21)
-
-195–
-2001)
-
 2,50–
 4,50
-
-2,50–
-4,50
-
-2,50–
-4,50
-
-22,8
-
-270–
-2801)
-
-d (m)
-
-Tirant
-d’eau6)
-
-11
-
-B (m)
-
-Largeur
-
-10
-
-9
-
-L (m)
-
-Longueur
-
-Type de convoi : caractéristiques générales
-
-Convois poussés
 
 14 500–
 27 000
 
-9 600–
-18 000
-
-9 600–
-18 000
-
-12
-
-T (t)
-
-Tonnage
-
 9,104)
-
-9,104)
-
-13
-
-H (m)
-
-Hauteur
-minimale
-sous les
-ponts2)
-
-14
 
 Symboles
 graphiques
 sur les cartes
 
-0.747.207
+14
+
+Grandes voies navigables d'importance internationale - Ac. européen
 
 0.747.207
-
-27
 
 Notes du tableau 1
 1)
@@ -2208,7 +2200,7 @@ La valeur du tirant d’eau pour une voie navigable particulière doit être dé
 Parfois, des convois composés d’un nombre plus élevé de barges peuvent être utilisés sur certaines sections des voies navigables de la classe VII. Dans ce cas,
 les dimensions horizontales peuvent dépasser les valeurs indiquées dans le tableau.
 
-Grandes voies navigables d'importance internationale - Ac. européen
+27
 
 0.747.207
 
@@ -2224,12 +2216,11 @@ l’exception des interruptions mentionnées ci-après;
 
 ii)
 
-La période de navigation ne peut être inférieure à 365 jours que dans les
-régions présentant des conditions climatiques rigoureuses où il est impossible de maintenir les chenaux libres de glace pendant l’hiver, et où il faut
-donc interrompre la navigation. Dans ces cas, les dates d’ouverture et de
-fermeture de la navigation devraient être fixées. La durée des interruptions
-dues à des phénomènes naturels tels que gel, inondations, etc., devrait être
-limitée au strict minimum grâce à des mesures techniques et organisationnelles appropriées;
+La période de navigation ne peut être inférieure à 365 jours que dans les régions présentant des conditions climatiques rigoureuses où il est impossible
+de maintenir les chenaux libres de glace pendant l’hiver, et où il faut donc
+interrompre la navigation. Dans ces cas, les dates d’ouverture et de fermeture de la navigation devraient être fixées. La durée des interruptions dues à
+des phénomènes naturels tels que gel, inondations, etc., devrait être limitée
+au strict minimum grâce à des mesures techniques et organisationnelles appropriées;
 
 iii) La durée des interruptions pour cause d’entretien régulier des écluses et des
 autres ouvrages hydrauliques devrait être limitée au strict minimum. Les
@@ -2302,12 +2293,15 @@ RS 0.740.81
 
 Navigation
 
-Champ d’application le 22 novembre 2007
+Champ d’application le 7 juin 201115
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Autriche*
+Bélarus
+Bosnie et Herzégovine
 Bulgarie
 Croatie
 Hongrie
@@ -2321,7 +2315,11 @@ Roumanie
 Russie
 Slovaquie
 Suisse
+Ukraine
 
+30 août
+26 mars
+10 mars
 28 avril
 27 avril
 22 octobre
@@ -2335,15 +2333,21 @@ Suisse
 31 mai
 2 février
 21 août
+5 janvier
+
+*
 
 a
 
-30
+15
 
-Pour le Royaume en Europe.
+30
 
 Entrée en vigueur
 
+2010
+2008 A
+2008 A
 1999 A
 1999
 1997
@@ -2357,7 +2361,11 @@ Entrée en vigueur
 2002
 1998
 1997
+2010 A
 
+28 novembre
+24 juin
+8 juin
 27 juillet
 26 juillet
 26 juillet
@@ -2371,7 +2379,11 @@ Entrée en vigueur
 29 août
 26 juillet
 26 juillet
+5 avril
 
+2010
+2008
+2008
 1999
 1999
 1999
@@ -2385,3 +2397,15 @@ Entrée en vigueur
 2002
 1999
 1999
+2010
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
+
+RO 2007 7176 et 2011 3145 .
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
