@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/938"
 title: "Europäisches Übereinkommen vom 19. Januar 1996 über die grossen Wasserstrassen von internationaler Bedeutung (AGN) (mit Anhängen)"
 short: "AGN"
 lang: "de"
-version: "2009-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20091015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20091015-de-pdf-a.pdf"
+version: "2011-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20110607/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20110607-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Genf am 19. Januar 1996
 Ratifikationsurkunde von der Schweiz hinterlegt am 21. August 1997
 In Kraft getreten für die Schweiz am 26. Juli 1999
 
-(Stand am 15. Oktober 2009)
+(Stand am 7. Juni 2011)
 
 Die Vertragsparteien,
 im Bewusstsein der Notwendigkeit der Förderung und Entwicklung des internationalen Transportes auf den europäischen Wasserstrassen,
@@ -48,8 +48,8 @@ AS 2007 7147
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
-Übereink. geändert anlässlich der 49. Sitzung der Arbeitsgruppe für Wasserstrassentransport der Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom 18.–20.
-Okt. 2005, mit Wirkung für die Vertragsparteien am 1. Juni 2007.
+Übereink. geändert anlässlich der 49. Sitzung der Arbeitsgruppe für Wasserstrassentransport der Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom
+18.–20. Okt. 2005, mit Wirkung für die Vertragsparteien am 1. Juni 2007.
 
 1
 
@@ -99,12 +99,12 @@ zur Unterzeichnung auf.
 
 2
 
-Übereink. geändert anlässlich der 49. Sitzung der Arbeitsgruppe für Wasserstrassentransport der Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom 18.–20.
-Okt. 2005, mit Wirkung für die Vertragsparteien am 1. Juni 2007.
-Übereink. geändert anlässlich der 50. Sitzung der Arbeitsgruppe für Wasserstrassentransport der Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom 11.–13.
-Okt. 2006, mit Wirkung für die Vertragsparteien am 31. Jan. 2008.
+Übereink. geändert anlässlich der 49. Sitzung der Arbeitsgruppe für Wasserstrassentransport der Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom
+18.–20. Okt. 2005, mit Wirkung für die Vertragsparteien am 1. Juni 2007.
+Übereink. geändert anlässlich der 50. Sitzung der Arbeitsgruppe für Wasserstrassentransport der Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom
+11.–13. Okt. 2006, mit Wirkung für die Vertragsparteien am 31. Jan. 2008.
 
-Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
+Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 Art. 6
 
@@ -188,8 +188,8 @@ Art. 12
 4. Änderungsanträge, die gemäss den Bestimmungen in Absatz 3 des vorliegenden
 Artikels bekannt gegeben wurden, treten für alle Vertragsparteien drei Monate nach
 Ablauf eines Zeitraums von zwölf Monaten nach deren Bekanntgabe in Kraft, unter
-der Vorraussetzung, dass während des Zeitraums von zwölf Monaten kein Einspruch, seitens einer der Vertragsparteien gegen diesen Änderungsantrag beim
-Generalsekretär der Vereinten Nationen erhoben wurde.
+der Voraussetzung, dass während des Zeitraums von zwölf Monaten kein Einspruch,
+seitens einer der Vertragsparteien gegen diesen Änderungsantrag beim Generalsekretär der Vereinten Nationen erhoben wurde.
 5. Falls ein Einspruch gegen den Änderungsantrag nach den Bestimmungen in
 Absatz 4 des vorliegenden Artikels erhoben wurde, gilt der Änderungsantrag als
 abgelehnt und wirkungslos.
@@ -205,7 +205,7 @@ der Wirtschaftskommission für Europa der Vereinten Nationen geprüft.
 
 4
 
-Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
+Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 0.747.207
 
@@ -287,7 +287,7 @@ Geschehen zu Genf am 19. Januar 1996.
 
 SR 0.111
 
-Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
+Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 0.747.207
 Anhang I7
@@ -447,7 +447,7 @@ E 10-06
 
 8
 
-Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
+Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 Wasserstrassennummer E
 Hauptwasserstrassen
@@ -644,7 +644,7 @@ Küstenstrecke der schwedischen Ostküste entlang,
 Mälerensee inbegriffen
 Stralsund-Peenemünde-Wolgast-Szczecin
 
-Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
+Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 Wasserstrassennummer E
 
@@ -810,7 +810,7 @@ Po di Levante vom Po-Brondolo Kanal bis zur Adria
 Noch inexistente Wasserstrassen E, die jedoch in die entsprechenden Pläne für den
 Ausbau der Infrastrukturen miteinbezogen wurden, sind in Klammern […].
 
-Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
+Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 0.747.207
 Anhang II8
@@ -980,7 +980,7 @@ Wiesbaden (Rhein, 500,0 km)
 Gernsheim (Rhein, 462,0 km)
 Worms (Rhein, 444,0 km)
 
-Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
+Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 P 10-29
 P 10-30
@@ -1167,7 +1167,7 @@ Kostrzyn (Oder, 617,0 km)
 Wroclaw (Oder, 255,0 km)
 Kozle (Oder, 96,0 km)
 
-Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
+Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 P 30-01-01
 P 40-01
@@ -1355,7 +1355,7 @@ P 70-08
 
 18
 
-Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
+Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 P 70-09
 P 70-10
@@ -1542,7 +1542,7 @@ Pančevo (Donau, 1152,8 km)
 Smederevo (Donau, 1116,3 km)
 Orsova (Donau, 954,0 km)
 
-Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
+Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 P 80-51
 P 80-52
@@ -1719,7 +1719,7 @@ Entfernung ab Moskauer Südhafen.
 In Planung.
 Im Bau oder in Planung.
 
-Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
+Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 0.747.207
 Anhang III9
@@ -1809,32 +1809,133 @@ Bei Wasserstrassen, die oberhalb von natürlichen Gewässern liegen und die durc
 Verhältnisse beeinflusst werden, wird empfohlen, eine Referenzperiode von mindestens
 300 Tagen pro Jahr zu verwenden.
 
-2
+0.747.207
+
+Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
+
+Tabelle 1
+Auflistung der Wasserstrassen von internationaler Bedeutung12
+Art der
+Wasserstrasse
 
 1
 
+Klasse
+der
+Wasserstrasse
+
+Schubverbände
+Typ des Verbandes: allgemeine Merkmale
+
+Maximale
+Breite
+
+Tiefgang6)
+
+Tragfähigkeit
+
+Länge
+
+Breite
+
+Tiefgang6)
+
+Tragfähigkeit
+
+L (m)
+
+B (m)
+
+d (m)
+
+T (t)
+
+L (m)
+
+B (m)
+
+d (m)
+
+T (t)
+
+H (m)
+
+4
+
+5
+
+6
+
+7
+
+9
+
+10
+
+11
+
 12
 
-140
+13
 
-15,0
+85
 
-3,90
-
-Die Klassen I−III sind nicht aufgeführt, da sie nur von regionaler Bedeutung sind.
-
-Vlb
-
-3)
+9,55)
 
 2,50–
 2,80
 
-11,4
+1250–
+1450
 
-85
+5,25
+oder
+7,004)
 
 95–1101)
+
+11,4
+
+2,50–
+4,50
+
+1600–
+3000
+
+Vb
+
+172–
+1851)
+
+11,4
+
+2,50–
+4,50
+
+3200–
+6000
+
+5,25
+oder
+7,00
+oder
+9,104)
+
+Vla
+
+95–1101)
+
+22,8
+
+2,50–
+4,50
+
+3 200–
+6 000
+
+7,00
+oder
+9,104)
 
 185–
 1951)
@@ -1844,109 +1945,25 @@ Vlb
 2,50–
 4,50
 
-2,50–
-4,50
+6 400–
+12 000
 
-2,50–
-4,50
+7,00
+oder
+9,104)
 
-2,50–
-4,50
+2
 
-11
-
-9,55)
-
-d (m)
-
-Tiefgang6)
-
-10
-
-9
-
-22,8
-
-8
-
-B (m)
-
-Breite
-
-95–1101)
-
-2,50– 1500–
-2,80 3000
-
-1000–
-1500
-
-7
-
-L (m)
-
-Länge
-
-Vla
-
-11,4
-
-2,50
-
-6
-
-T (t)
-
-Tragfähigkeit
-
-11,4
-
-95–110
-
-Grosse
-Rheinschiffe
-
-9,5
-
-5
-
-d (m)
-
-Tiefgang6)
-
-172–
-1851)
-
-80–85
-
-4
-
-B (m)
-
-L (m)
-
-Johann
-Welker
-
-3
-
-Maximale
-Breite
-
-Maximale
-Länge
-
-Typ des Verbandes: allgemeine Merkmale
+Vlb
 
 Bezeichnung
 
-Schubverbände
+Mindestdurchfahrtshöhe
+unter
+Brücken2)
 
-Selbstfahrer und Schleppverbände
-
-Schiffstyp: allgemeine Merkmale
-
-Vb
+Maximale
+Länge
 
 von
 IV
@@ -1954,216 +1971,197 @@ internationaler
 Bedeu- Va
 tung
 
-Klasse
-der
-Wasserstrasse
-
-Art der
-Wasserstrasse
-
-Auflistung der Wasserstrassen von internationaler Bedeutung12
-
-Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
-
-6 400–
-12 000
-
-3 200–
-6 000
-
-3200–
-6000
-
-1600–
-3000
-
-1250–
-1450
-
 12
 
-T (t)
+Selbstfahrer und Schleppverbände
+Schiffstyp: allgemeine Merkmale
 
-Tragfähigkeit
+3
 
-7,00
-oder
-9,104)
+Johann
+Welker
 
-7,00
-oder
-9,104)
+80–85
 
-5,25
-oder
-7,00
-oder
-9,104)
+9,5
 
-5,25
-oder
-7,004)
+2,50
 
-13
+Grosse
+Rheinschiffe
 
-H (m)
+95–110
 
-Mindestdurchfahrtshöhe
-unter
-Brücken2)
+11,4
 
-14
+2,50– 1500–
+2,80 3000
+
+3)
+
+140
+
+15,0
+
+8
+
+1000–
+1500
+
+3,90
 
 Graphische
 Symbole auf
 den Karten
 
-25
+14
 
-Tabelle 1
+Die Klassen IIII sind nicht aufgeführt, da sie nur von regionaler Bedeutung sind.
+
+25
 
 0.747.207
 
-26
-
-2
+Art der
+Wasserstrasse
 
 1
-
-VII
-
-Vlc
 
 Klasse
 der
 Wasserstrasse
 
-Art der
-Wasserstrasse
+2
 
-0.747.207
+Schifffahrt
 
-3
+Selbstfahrer und Schleppverbände
 
-5
+Schubverbände
 
-B (m)
-
-L (m)
-
-4
-
-Maximale
-Breite
-
-Maximale
-Länge
-
-Tiefgang6)
-
-Tragfähigkeit
-
-6
-
-d (m)
-7
-
-T (t)
-
-7)
-
-8
-
-33,0–
-34,21)
-
-2,50–
-4,50
-
-2,50–
-4,50
-
-33,0–
-34,21)
-
-195–
-2001)
-275–285
-
-2,50–
-4,50
-
-22,8
-
-270–
-2801)
-
-d (m)
-
-Tiefgang6)
-
-11
-
-B (m)
-
-Breite
-
-10
-
-9
-
-L (m)
-
-Länge
+Schiffstyp: allgemeine Merkmale
 
 Typ des Verbandes: allgemeine Merkmale
 
 Bezeichnung
 
-Schubverbände
+3
 
-Selbstfahrer und Schleppverbände
+Maximale
+Länge
 
-Schiffstyp: allgemeine Merkmale
+Maximale
+Breite
 
-14 500–
-27 000
-
-9 600–
-18 000
-
-9 600–
-18 000
-
-12
-
-T (t)
+Tiefgang6)
 
 Tragfähigkeit
 
-9,104)
+Länge
 
-9,104)
+Breite
+
+Tiefgang6)
+
+Tragfähigkeit
+
+L (m)
+
+B (m)
+
+d (m)
+
+T (t)
+
+L (m)
+
+B (m)
+
+d (m)
+
+T (t)
+
+H (m)
+
+4
+
+5
+
+6
+
+7
+
+9
+
+10
+
+11
+
+12
 
 13
 
-H (m)
+9,104)
+
+8
+
+Vlc
+
+VII
+
+26
 
 Mindestdurchfahrtshöhe
 unter
 Brücken2)
 
-14
+7)
+
+270–
+2801)
+
+22,8
+
+2,50–
+4,50
+
+9 600–
+18 000
+
+195–
+2001)
+
+33,0–
+34,21)
+
+2,50–
+4,50
+
+9 600–
+18 000
+
+275–285
+
+33,0–
+34,21)
+
+2,50–
+4,50
+
+14 500–
+27 000
+
+9,104)
 
 Graphische
 Symbole auf
 den Karten
 
-Schifffahrt
+14
+
+Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 0.747.207
-
-27
 
 Notizen zur Tabelle 1
 1)
@@ -2187,7 +2185,7 @@ Der Tiefgang für eine bestimmte Wasserstrasse wird entsprechend den lokalen Bed
 7)
 In einzelnen Fällen kann ein Verband mit einer höheren Anzahl Schubleichter auf bestimmten Abschnitten der Wasserstrassen der Klasse VII eingesetzt werden. In diesem Fall, dürfen die horizontalen Abmessungen die in der Tabelle angegebenen Werte überschreiten.
 
-Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
+27
 
 0.747.207
 
@@ -2232,7 +2230,7 @@ ermöglichen, sofern dies aus wirtschaftlicher Sicht vertretbar ist. Ausnahmen k
 Gründen zugelassen werden. Die Schifffahrt muss ebenfalls an Feiertagen
 und Wochenenden durch vernünftige Betriebszeiten sichergestellt werden.
 
-Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
+Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 0.747.207
 
@@ -2281,12 +2279,14 @@ SR 0.740.81
 
 Schifffahrt
 
-Geltungsbereich am 22. November 2007
+Geltungsbereich am 7. Juni 201116
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Belarus
+Bosnien und Herzegowina
 Bulgarien
 Italien
 Kroatien
@@ -2294,13 +2294,17 @@ Litauen
 Luxemburg
 Moldau
 Niederlandea
+Österreich*
 Rumänien
 Russland
 Schweiz
 Slowakei
 Tschechische Republik
+Ukraine
 Ungarn
 
+26. März
+10. März
 28. April
 4. April
 27. April
@@ -2308,21 +2312,27 @@ Ungarn
 29. Juni
 23. März
 21. April
+30. August
 24. Februar
 31. Mai
 21. August
 2. Februar
 8. August
+5. Januar
 22. Oktober
+
+*
 
 a
 
-30
+16
 
-Für das Königreich in Europa.
+30
 
 Inkrafttreten
 
+2008 B
+2008 B
 1999 B
 2000
 1999
@@ -2330,13 +2340,19 @@ Inkrafttreten
 1999
 1998
 1998
+2010
 1999
 2002
 1997
 1998
 1997
+2010 B
 1997
 
+24. Juni
+2008
+8. Juni
+2008
 27. Juli
 1999
 3. Juli
@@ -2350,6 +2366,7 @@ Inkrafttreten
 1999
 26. Juli
 1999
+28. November 2010
 26. Juli
 1999
 29. August
@@ -2360,5 +2377,17 @@ Inkrafttreten
 1999
 26. Juli
 1999
+5. April
+2010
 26. Juli
 1999
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
+Für das Königreich in Europa.
+
+AS 2007 7177 und 2011 3145. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
