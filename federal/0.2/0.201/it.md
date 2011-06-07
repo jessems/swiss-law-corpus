@@ -4,8 +4,8 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statuto del 31 ottobre 1951 della Conferenza dell'Aia di diritto internazionale privato"
 lang: "it"
-version: "2009-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20090416/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20090416-it-pdf-a.pdf"
+version: "2011-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20110608/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20110608-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,7 @@ Approvato dagli Stati membri secondo l’articolo 12 il 30 settembre 2006
 Strumenti depositati dalla Svizzera il 29 marzo 2006
 Entrato in vigore 1° gennaio 2007
 
-(Stato 16 aprile 2009)
+(Stato 8 giugno 2011)
 
 I Governi dei Paesi di seguito specificati:
 Repubblica federale di Germania, Austria, Belgio, Danimarca, Spagna, Finlandia,
@@ -240,7 +240,7 @@ I testi in lingua francese e inglese del presente Statuto, modificato il primo g
 
 Statuto della Conferenza dell’Aia di Diritto Internazionale Privato
 
-Campo d'applicazione il 16 aprile 20096
+Campo d'applicazione l'8 giugno 20116
 Stati partecipanti
 
 Ratifica
@@ -265,13 +265,14 @@ Cile
 Cina
 Macao
 Cipro
-Comunità europea*
 Corea (Sud)
+Costa Rica
 Croazia
 Danimarca
 Ecuador
 Egitto
 Estonia
+Filippine
 Finlandia
 Francia
 Georgia
@@ -283,12 +284,6 @@ India
 Irlanda
 Islanda
 Israele
-Italia
-Lettonia
-Lituania
-Lussemburgo
-Macedonia
-Malaysia
 
 4 giugno
 2002
@@ -317,10 +312,10 @@ Malaysia
 1999
 8 ottobre
 1984
-3 aprile
-2007
 20 agosto
 1997
+27 gennaio
+2011
 1° ottobre
 1995 S
 26 febbraio
@@ -330,6 +325,8 @@ Malaysia
 1961
 13 maggio
 1998
+14 luglio
+2010
 2 dicembre 1955
 20 aprile
 1964
@@ -348,17 +345,6 @@ Malaysia
 1955
 14 novembre 2003
 24 settembre 1964
-26 giugno
-1957
-11 agosto
-1992
-23 ottobre
-2001
-12 marzo
-1956
-1° dicembre 1993 S
-2 ottobre
-2002
 
 4 giugno
 2002
@@ -388,10 +374,10 @@ Malaysia
 20 dicembre 1999
 8 ottobre
 1984
-3 aprile
-2007
 20 agosto
 1997
+27 gennaio
+2011
 12 giugno
 1995
 15 luglio
@@ -401,6 +387,8 @@ Malaysia
 1961
 13 maggio
 1998
+14 luglio
+2010
 2 dicembre 1955
 20 aprile
 1964
@@ -419,20 +407,11 @@ Malaysia
 1955
 14 novembre 2003
 24 settembre 1964
-26 giugno
-1957
-11 agosto
-1992
-23 ottobre
-2001
-12 marzo
-1956
-20 settembre 1993
-2 ottobre
-2002
 
 6
 
+RU 1972 1828, 1978 548, 1984 199, 1985 24, 1987 427, 1990 602, 1994 1154, 2003
+4083, 2006 3257, 2009 2649 e 2011 3293.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -449,16 +428,24 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Italia
+Lettonia
+Lituania
+Lussemburgo
+Macedonia
+Malaysia
 Malta
 Marocco
+Maurizio
 Messico
 Monaco
 Montenegro
 Norvegia
 Nuova Zelandaa
 Paesi Bassi
-Antille olandesi
 Aruba
+Curaçao
+Sint Maarten
 Panama
 Paraguay
 Perù
@@ -480,19 +467,26 @@ Svizzera
 Turchia
 Ucraina
 Ungheria
-Uruguay
-Venezuela
+Unione europea*
 
+26 giugno
+11 agosto
+23 ottobre
+12 marzo
+1° dicembre
+2 ottobre
 30 gennaio
 6 settembre
+19 gennaio
 18 marzo
 8 agosto
 1° marzo
 15 luglio
 5 febbraio
 25 settembre
-25 settembre
 29 gennaio
+25 settembre
+25 settembre
 29 maggio
 28 giugno
 29 gennaio
@@ -514,25 +508,30 @@ Venezuela
 26 agosto
 3 dicembre
 6 gennaio
-27 luglio
-25 luglio
-
-*
+3 aprile
 
 8
 
 Entrata in vigore
 
+1957
+1992
+2001
+1956
+1993 S
+2002
 1995
 1993
+2011
 1986
 1996
 2007 S
 1955
 2002
 1954
-1954
 1986
+1954
+1954
 2002
 2005
 2001
@@ -554,19 +553,26 @@ Entrata in vigore
 1955
 2003
 1987
-1983
-1979
+2007
 
+26 giugno
+11 agosto
+23 ottobre
+12 marzo
+20 settembre
+2 ottobre
 30 gennaio
 6 settembre
+19 gennaio
 18 marzo
 8 agosto
 3 giugno
 15 luglio
 5 febbraio
 15 luglio
-15 luglio
 1° gennaio
+15 luglio
+15 luglio
 29 maggio
 28 giugno
 29 gennaio
@@ -588,19 +594,26 @@ Entrata in vigore
 26 agosto
 3 dicembre
 6 gennaio
-27 luglio
-25 luglio
+3 aprile
 
+1957
+1992
+2001
+1956
+1993
+2002
 1995
 1993
+2011
 1986
 1996
 2006
 1955
 2002
 1955
-1955
 1986
+1955
+1955
 2002
 2005
 2001
@@ -622,6 +635,37 @@ Entrata in vigore
 1955
 2003
 1987
+2007
+
+0.201
+
+Statuto della Conferenza dell’Aia di Diritto Internazionale Privato
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Uruguay
+Venezuela
+
+27 luglio
+25 luglio
+
+*
+
+a
+
+Entrata in vigore
+
+1983
+1979
+
+27 luglio
+25 luglio
+
 1983
 1979
 
@@ -630,3 +674,12 @@ Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, in francese
 possono essere consultati sul sito Internet della Conferenza dell’Aja:
 http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Lo statuto non vale per Tokelau.
+
+9
+
+0.201
+
+10
+
+Organizzazioni
