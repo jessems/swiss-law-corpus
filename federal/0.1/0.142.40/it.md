@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convenzione del 28 settembre 1954 sullo statuto degli apolidi (con. All. e Modello)"
 lang: "it"
-version: "2009-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20090603/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20090603-it-pdf-a.pdf"
+version: "2011-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20110608/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20110608-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvata dall’Assemblea federale il 27 aprile 19722
 Istrumento di ratificazione depositato dalla Svizzera il 3 luglio 1972
 Entrata in vigore per la Svizzera il 1° ottobre 1972
 
-(Stato 3 giugno 2009)
+(Stato 8 giugno 2011)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -739,7 +739,7 @@ ipso facto, a questi rappresentanti, un diritto di protezione.
 Apolidi
 
 Modello del titolo di viaggio
-Si raccomanda che il titolo abbia la forma di un libretto (cm 15 × 10 circa), stampato
+Si raccomanda che il titolo abbia la forma di un libretto (cm 15  10 circa), stampato
 in modo da rendere facilmente individuabili la cancellature e le alterazioni fatte con
 mezzi chimici od altri, e che la frase «Convenzione del 28 settembre 1954» sia
 impressa ripetutamente su ogni pagina, nella lingua del paese che rilascia il titolo.
@@ -853,13 +853,6 @@ titolare (facoltativo)
 Firma dei titolare:
 .....................................................................
 (Il presente titolo consta di 32 pagine, copertina esclusa)
-
-18
-
-0.142.40
-
-Stato giuridico
-
 (4)
 1. Questo titolo è rilasciato per i paesi seguenti:
 .......................................................................................................................................
@@ -868,12 +861,59 @@ Stato giuridico
 2. Documento (i) sulla cui base il presente titolo è rilasciato:
 .......................................................................................................................................
 .......................................................................................................................................
-Rilasciato a ...................................................................................................................
+Rilasciato a ....................................................................................................................
 Data: ..............................................................................................................................
 Firma e sigillo dell’autorità che rilascia
 il titolo:
-....................................................................
+.....................................................................
 Tassa riscossa: .........................................
+(Il presente titolo consta di 32 pagine, copertina esclusa)
+
+18
+
+0.142.40
+
+Stato giuridico
+
+(5)
+Proroga
+Tassa riscossa: ...................................
+Fatto a ................................................
+
+dal
+
+........................................................
+
+al
+
+........................................................
+
+il
+
+........................................................
+Firma e sigillo dell’autorità
+di proroga:
+.........................................................
+
+Proroga
+Tassa riscossa: ...................................
+Fatto a ................................................
+
+dal
+
+........................................................
+
+al
+
+........................................................
+
+il
+
+........................................................
+Firma e sigillo dell’autorità
+di proroga:
+.........................................................
+
 (Il presente titolo consta di 32 pagine, copertina esclusa)
 
 19
@@ -882,7 +922,7 @@ Tassa riscossa: .........................................
 
 Apolidi
 
-(5)
+(6)
 Proroga
 Tassa riscossa: ....................................
 Fatto a ................................................
@@ -925,56 +965,9 @@ di proroga:
 
 20
 
-0.142.40
-
 Stato giuridico
 
-(6)
-Proroga
-Tassa riscossa: ...................................
-Fatto a ................................................
-
-dal
-
-........................................................
-
-al
-
-........................................................
-
-il
-
-........................................................
-Firma e sigillo dell’autorità
-di proroga:
-.........................................................
-
-Proroga
-Tassa riscossa: ...................................
-Fatto a ................................................
-
-dal
-
-........................................................
-
-al
-
-........................................................
-
-il
-
-........................................................
-Firma e sigillo dell’autorità
-di proroga:
-.........................................................
-
-(Il presente titolo consta di 32 pagine, copertina esclusa)
-
-21
-
 0.142.40
-
-Apolidi
 
 (7–32)
 Visti
@@ -985,13 +978,13 @@ Iscrivere in ogni visto il nome del titolare.
 .......................................................................................................................................
 .......................................................................................................................................
 
-22
+21
 
 0.142.40
 
-Stato giuridico
+Apolidi
 
-Campo d'applicazione il 3 giugno 20096
+Campo d'applicazione il 8 giugno 20116
 Stati partecipanti
 
 Ratifica
@@ -1017,7 +1010,7 @@ Brasile
 Ceca, Repubblica*
 Ciad
 Cina
-Cina-Hong Kong*
+Cina-Hong Kong* a
 Corea (Sud)
 Costa Rica
 Croazia
@@ -1036,8 +1029,6 @@ Italia*
 Kiribati*
 Lesotho*
 Lettonia*
-Liberia
-Libia
 
 23 giugno
 15 luglio
@@ -1121,8 +1112,6 @@ Libia
 29 novembre
 4 novembre
 5 novembre
-11 settembre
-16 maggio
 
 1997
 1962 A
@@ -1143,8 +1132,6 @@ Libia
 1983 S
 1974
 1999 A
-1964 A
-1989 A
 
 1° luglio
 20 novembre
@@ -1165,10 +1152,10 @@ Libia
 12 luglio
 4 ottobre
 3 febbraio
-10 dicembre
-14 agosto
 
 6
+
+22
 
 Entrata in vigore
 
@@ -1191,17 +1178,15 @@ Entrata in vigore
 1979
 1966
 2000
-1964
-1989
 
+RU 1972 2171, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266, 2004
+3219, 2006 4391, 2009 3181 e 2011 3289.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
-23
-
 0.142.40
 
-Apolidi
+Stato giuridico
 
 Stati partecipanti
 
@@ -1212,13 +1197,18 @@ successione (S)
 
 Entrata in vigore
 
+Liberia
+Libia
+Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
+Malawi
 Messico*
 Montenegro
 Norvegia
 Paesi Bassi*
+Panama
 Regno Unito*
 Romania*
 Ruanda
@@ -1239,12 +1229,18 @@ Uruguay
 Zambia*
 Zimbabwe
 
+11 settembre 1964 A
+16 maggio
+1989 A
+25 settembre 2009
 7 febbraio
 2000 A
 27 giugno
 1960
 18 gennaio
 1994 S
+7 ottobre
+2009 A
 7 giugno
 2000 A
 23 ottobre
@@ -1252,6 +1248,8 @@ Zimbabwe
 19 novembre 1956
 12 aprile
 1962
+2 giugno
+2011 A
 16 aprile
 1959
 27 gennaio
@@ -1286,13 +1284,18 @@ Zimbabwe
 1° novembre 1974
 1° dicembre 1998 S
 
+10 dicembre
+14 agosto
+24 dicembre
 7 maggio
 25 settembre
 17 novembre
+5 gennaio
 5 settembre
 3 giugno
 17 febbraio
 11 luglio
+31 agosto
 17 luglio
 27 aprile
 2 gennaio
@@ -1313,17 +1316,18 @@ Zimbabwe
 24 ottobre
 18 aprile
 
-*
-
-24
-
+1964
+1989
+2009
 2000
 1960
 1991
+2010
 2000
 2006
 1957
 1962
+2011
 1959
 2006
 2007
@@ -1344,8 +1348,22 @@ Zimbabwe
 1964
 1980
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
+
 Le riserve e le dichiarazioni non sono pubblicate nella RU.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
 delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Dal 19 mar. 1963 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a
+una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong
+è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
+virtù della dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS Hong
+Kong dal 1° lug. 1997.
+
+23
+
+0.142.40
+
+24
+
+Apolidi

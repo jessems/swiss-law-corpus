@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convention du 28 septembre 1954 relative au statut des apatrides (avec annexe et modèle)"
 lang: "fr"
-version: "2009-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20090603/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20090603-fr-pdf-a.pdf"
+version: "2011-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20110608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20110608-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 3 juillet 1972
 Entrée en vigueur pour la Suisse le 1er octobre 1972
 
-(Etat le 3 juin 2009)
+(Etat le 8 juin 2011)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -983,7 +983,7 @@ Reproduire dans chaque visa le nom du titulaire.
 
 Apatrides
 
-Champ d’application 3 juin 20095
+Champ d’application le 8 juin 20115
 Etats parties
 
 Ratification
@@ -1028,7 +1028,6 @@ Italie*
 Kiribati*
 Lesotho*
 Lettonie*
-Libéria
 
 23 juin
 15 juillet
@@ -1118,7 +1117,6 @@ Libéria
 29 novembre
 4 novembre
 5 novembre
-11 septembre
 
 1997
 1962 A
@@ -1140,7 +1138,6 @@ Libéria
 1983 S
 1974
 1999 A
-1964 A
 
 1er juillet
 20 novembre
@@ -1162,7 +1159,6 @@ Libéria
 12 juillet
 4 octobre
 3 février
-10 décembre
 
 1997
 1962
@@ -1184,7 +1180,6 @@ Libéria
 1979
 1966
 2000
-1964
 
 5
 
@@ -1192,6 +1187,8 @@ Libéria
 
 Entrée en vigueur
 
+RO 1972 2395, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266, 2004
+3219, 2006 4391, 2009 3181 et 2011 3289.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -1206,14 +1203,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Libéria
 Libye
-Lituanie
+Liechtenstein
 Luxembourg
 Macédoine
+Malawi
 Mexique*
 Monténégro
 Norvège
 Ouganda
+Lituanie
+Panama
 Pays-Bas*
 République tchèque*
 Roumanie*
@@ -1234,14 +1235,18 @@ Uruguay
 Zambie*
 Zimbabwe
 
+11 septembre
 16 mai
-7 février
+25 septembre
 27 juin
 18 janvier
+7 octobre
 7 juin
 23 octobre
 19 novembre
 15 avril
+7 février
+2 juin
 12 avril
 19 juillet
 27 janvier
@@ -1268,14 +1273,18 @@ a
 
 Entrée en vigueur
 
+1964 A
 1989 A
-2000 A
+2009
 1960
 1994 S
+2009 A
 2000 A
 2006 S
 1956
 1965 A
+2000 A
+2011 A
 1962
 2004 A
 2006 A
@@ -1296,14 +1305,18 @@ Entrée en vigueur
 1974
 1998 S
 
+10 décembre
 14 août
-7 mai
+24 décembre
 25 septembre
 17 novembre
+5 janvier
 5 septembre
 3 juin
 17 février
 14 juillet
+7 mai
+31 août
 11 juillet
 17 octobre
 27 avril
@@ -1324,14 +1337,18 @@ Entrée en vigueur
 24 octobre
 18 avril
 
+1964
 1989
-2000
+2009
 1960
 1991
+2010
 2000
 2006
 1957
 1965
+2000
+2011
 1962
 2004
 2006

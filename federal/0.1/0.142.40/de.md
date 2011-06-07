@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Übereinkommen vom 28. September 1954 über die Rechtsstellung der Staatenlosen (mit Anhang und Muster)"
 lang: "de"
-version: "2009-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20090603/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20090603-de-pdf-a.pdf"
+version: "2011-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20110608/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20110608-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 27. April 19722
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Juli 1972
 In Kraft getreten für die Schweiz am 1. Oktober 1972
 
-(Stand am 3. Juni 2009)
+(Stand am 8. Juni 2011)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -932,7 +932,7 @@ Der Name des Ausweisinhabers ist in jedem Visum zu wiederholen.
 
 Rechtsstellung
 
-Geltungsbereich am 3. Juni 20096
+Geltungsbereich am 8. Juni 20116
 Vertragsstaaten
 
 Ratifikation
@@ -975,9 +975,8 @@ Lesotho*
 Lettland*
 Liberia
 Libyen
+Liechtenstein
 Litauen
-Luxemburg
-Mazedonien
 
 23. Juni
 15. Juli
@@ -1060,9 +1059,8 @@ Mazedonien
 5. November
 11. September
 16. Mai
+25. September
 7. Februar
-27. Juni
-18. Januar
 
 1997
 1977
@@ -1085,9 +1083,8 @@ Mazedonien
 1999 B
 1964 B
 1989 B
+2009
 2000 B
-1960
-1994 N
 
 1. Juli
 31. Januar
@@ -1110,9 +1107,8 @@ Mazedonien
 3. Februar
 10. Dezember
 14. August
+24. Dezember
 7. Mai
-25. September
-17. November
 
 1997
 1978
@@ -1135,16 +1131,15 @@ Mazedonien
 2000
 1964
 1989
+2009
 2000
-1960
-1991
 
 6
 
 Inkrafttreten
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1972 2341, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266, 2004
+3219, 2006 4391, 2009 3181 und 2011 3289. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 23
 
@@ -1158,11 +1153,15 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Luxemburg
+Malawi
+Mazedonien
 Mexiko*
 Montenegro
 Niederlande*
 Norwegen
 Österreich*
+Panama
 Ruanda
 Rumänien*
 Sambia*
@@ -1186,11 +1185,15 @@ Ungarn*
 Uruguay
 Vereinigtes Königreich*
 
+27. Juni
+7. Oktober
+18. Januar
 7. Juni
 23. Oktober
 12. April
 19. November
 8. Februar
+2. Juni
 4. Oktober
 27. Januar
 1. November
@@ -1203,11 +1206,15 @@ Vereinigtes Königreich*
 6. Juli
 12. Mai
 
+1960
+2011 B
+1994 N
 2000 B
 2006 N
 1962
 1956
 2008 B
+2011 B
 2006 B
 2006 B
 1974
@@ -1220,11 +1227,15 @@ Vereinigtes Königreich*
 1992 N
 1997 B
 
+25. September
+5. Januar
+17. November
 5. September
 3. Juni
 11. Juli
 17. Februar
 8. Mai
+31. August
 2. Januar
 27. April
 24. Oktober
@@ -1237,11 +1248,15 @@ Vereinigtes Königreich*
 25. Juni
 10. August
 
+1960
+2011
+1991
 2000
 2006
 1962
 1957
 2008
+2011
 2007
 2006
 1964
@@ -1307,8 +1322,7 @@ a
 Inkrafttreten
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Vom 19. März 1963 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
