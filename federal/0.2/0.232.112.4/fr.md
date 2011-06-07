@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocole du 27 juin 1989 relatif à l'Arrangement de Madrid concernant l'enregistrement international des marques"
 lang: "fr"
-version: "2010-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20100325/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20100325-fr-pdf-a.pdf"
+version: "2011-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20110608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20110608-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvé par l’Assemblée fédérale le 1er octobre 19961
 Instrument de ratification déposé par la Suisse le 1er février 1997
 Entré en vigueur pour la Suisse le 1er mai 1997
 
-(Etat le 25
+(Etat le 8
 
-mars 2010)
+juin 2011)
 
 Liste des articles du Protocole
 Art. 1
@@ -954,12 +954,13 @@ notification de dénonciation et toute déclaration prévue dans le présent Pro
 
 Propriété industrielle
 
-Champ d’application le 25 mars 201013
+Champ d’application le 8 juin 201113
 Etats parties
 
 Ratification
 Adhésion (A)
-Sucession (S)
+Déclaration de
+succession (S)
 
 Albanie
 Allemagne
@@ -995,9 +996,10 @@ Hongrie
 Iran
 Irlande*
 Islande*
+Israël*
 Italie*
 Japon*
-Kenya*
+Kazakhstan
 
 30 avril
 20 décembre
@@ -1033,9 +1035,10 @@ Kenya*
 25 septembre
 19 juillet
 15 janvier
+31 mai
 17 janvier
 14 décembre
-26 mars
+8 septembre
 
 13
 
@@ -1077,9 +1080,10 @@ Entrée en vigueur
 2003 A
 2001
 1997 A
+2010 A
 2000
 1999 A
-1998 A
+2010 A
 
 30 juillet
 20 mars
@@ -1115,9 +1119,10 @@ Entrée en vigueur
 25 décembre
 19 octobre
 15 avril
+1er septembre
 17 avril
 14 mars
-26 juin
+8 décembre
 
 2003
 1996
@@ -1153,10 +1158,12 @@ Entrée en vigueur
 2003
 2001
 1997
+2010
 2000
 2000
-1998
+2010
 
+RO 1997 2366, 2003 3889, 2004 4131, 2007 1331, 2008 3703, 2010 1519 et 2011 3299.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -1168,8 +1175,10 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Sucession (S)
+Déclaration de
+succession (S)
 
+Kenya*
 Kirghizistan*
 Lesotho
 Lettonie
@@ -1191,6 +1200,8 @@ Oman
 Ouzbékistan*
 Pays-Bas*
 Antilles néerlandaises
+Curaçao
+Sint Maarten
 Pologne*
 Portugal
 République tchèque
@@ -1210,8 +1221,9 @@ Suède*
 Suisse*
 Swaziland
 Syrie*
-Turkménistan*
+Tadjikistan*
 
+26 mars
 17 mars
 12 novembre
 5 octobre
@@ -1233,6 +1245,8 @@ Turkménistan*
 27 septembre
 28 novembre
 28 janvier
+28 janvier
+28 janvier
 4 décembre
 20 décembre
 25 juin
@@ -1252,10 +1266,11 @@ Turkménistan*
 1er février
 14 septembre
 5 mai
-28 juin
+31 mars
 
 Entrée en vigueur
 
+1998 A
 2004 A
 1998 A
 1999 A
@@ -1277,6 +1292,8 @@ Entrée en vigueur
 2006 A
 1997
 2003
+2003
+2003
 1996 A
 1996
 1996 A
@@ -1296,8 +1313,9 @@ Entrée en vigueur
 1997
 1998 A
 2004 A
-1999 A
+2011 A
 
+26 juin
 17 juin
 12 février
 5 janvier
@@ -1319,6 +1337,8 @@ Entrée en vigueur
 27 décembre
 1er avril
 28 avril
+28 avril
+28 avril
 4 mars
 20 mars
 25 septembre
@@ -1338,8 +1358,9 @@ Entrée en vigueur
 1er mai
 14 décembre
 5 août
-28 septembre
+30 juin
 
+1998
 2004
 1999
 2000
@@ -1361,6 +1382,8 @@ Entrée en vigueur
 2006
 1998
 2003
+2003
+2003
 1997
 1997
 1996
@@ -1380,8 +1403,7 @@ Entrée en vigueur
 1997
 1998
 2004
-1999
-
+2011
 19
 
 0.232.112.4
@@ -1392,14 +1414,17 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Sucession (S)
+Déclaration de
+succession (S)
 
+Turkménistan*
 Turquie*
 Ukraine*
 Union européenne*
 Vietnam*
 Zambie
 
+28 juin
 1er octobre
 29 septembre
 1er juillet
@@ -1414,18 +1439,21 @@ c
 
 Entrée en vigueur
 
+1999 A
 1998 A
 2000 A
 2004 A
 2006 A
 2001 A
 
+28 septembre
 1er janvier
 29 décembre
 1er octobre
 11 juillet
 15 novembre
 
+1999
 1999
 2000
 2004
@@ -1440,7 +1468,7 @@ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Non applicable à la région administrative spéciale de Hong Kong et à la région
 administrative spéciale de Macao.
-Non applicable aux Iles Féroé ni au Groenland.
+Non applicable aux Iles Féroé.
 Applicable aux départements et territoires d'outre-mer.
 
 Réserves et déclarations

@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protokoll vom 27. Juni 1989 zum Madrider Abkommen über die internationale Registrierung von Marken"
 lang: "de"
-version: "2010-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20100325/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20100325-de-pdf-a.pdf"
+version: "2011-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20110608/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20110608-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Februar 1997
 In Kraft getreten für die Schweiz am 1. Mai 1997
 
-(Stand am 25. März 2010)
+(Stand am 8. Juni 2011)
 
 Verzeichnis der Artikel des Protokolls
 Artikel 1:
@@ -137,7 +137,7 @@ Wohnsitz oder eine tatsächliche und nicht nur zum Schein bestehende gewerbliche
 
 SR 0.232.112.3
 
-Internationale Registrierung von Marken – Protokoll
+Internationale Registrierung von Marken. Protokoll
 
 ii)
 
@@ -238,7 +238,7 @@ Gesuch um «territoriale Ausdehnung»
 
 4
 
-Internationale Registrierung von Marken – Protokoll
+Internationale Registrierung von Marken. Protokoll
 
 0.232.112.4
 
@@ -342,7 +342,7 @@ Frist von 18 Monaten eingelegt werden können, und
 
 SR 0.232.04
 
-Internationale Registrierung von Marken – Protokoll
+Internationale Registrierung von Marken. Protokoll
 
 0.232.112.4
 
@@ -431,7 +431,7 @@ i)
 
 ein Rechtsmittel gegen eine Entscheidung, welche die Wirkung des Basisgesuchs zurückweist,
 
-Internationale Registrierung von Marken – Protokoll
+Internationale Registrierung von Marken. Protokoll
 
 ii)
 
@@ -524,7 +524,7 @@ Betrag um die Einsparungen verringert wird, die sich aus dem internationalen Ver
 
 10
 
-Internationale Registrierung von Marken – Protokoll
+Internationale Registrierung von Marken. Protokoll
 
 i)
 ii)
@@ -637,7 +637,7 @@ Gebührenvorschriften entspricht.
 
 12
 
-Internationale Registrierung von Marken – Protokoll
+Internationale Registrierung von Marken. Protokoll
 
 Art. 9sexies 11
 
@@ -748,7 +748,7 @@ ausserordentlichen Tagung wird vom Generaldirektor vorbereitet.
 
 14
 
-Internationale Registrierung von Marken – Protokoll
+Internationale Registrierung von Marken. Protokoll
 
 Art. 11
 
@@ -856,7 +856,7 @@ auf sie nicht ausgedehnt werden kann.
 
 SR 0.232.04
 
-Internationale Registrierung von Marken – Protokoll
+Internationale Registrierung von Marken. Protokoll
 
 Art. 15
 
@@ -917,9 +917,9 @@ Notifikation einer Kündigung und jede in dem Protokoll vorgesehene Erklärung.
 
 0.232.112.4
 
-Internationale Registrierung von Marken – Protokoll
+Internationale Registrierung von Marken. Protokoll
 
-Geltungsbereich am 25. März 201014
+Geltungsbereich am 8. Juni 201114
 Vertragsstaaten
 
 Ratifikation
@@ -943,6 +943,7 @@ Botsuana
 Bulgarien*
 China* a
 Dänemark* b
+Grönland
 Deutschland
 Estland*
 Europäische Union*
@@ -954,18 +955,16 @@ Griechenland*
 Iran
 Irland*
 Island*
+Israel*
 Italien*
 Japan*
+Kasachstan
 Kenia*
 Kirgisistan*
 Korea (Nord-)
 Korea (Süd-)*
 Kroatien
 Kuba
-Lesotho
-Lettland
-Liberia
-Liechtenstein
 
 3. Juni
 2009
@@ -991,6 +990,8 @@ Liechtenstein
 2001 B
 1. September 1995 B
 10. November 1995
+11. Oktober
+2010
 20. Dezember 1995
 18. August
 1998 B
@@ -1010,9 +1011,12 @@ Liechtenstein
 2001
 15. Januar
 1997 B
+31. Mai
+2010 B
 17. Januar
 2000
 14. Dezember 1999 B
+8. September 2010 B
 26. März
 1998 B
 17. März
@@ -1024,11 +1028,6 @@ Liechtenstein
 23. Oktober
 2003 B
 26. September 1995 B
-12. November 1998 B
-5. Oktober
-1999 B
-11. September 2009 B
-17. Dezember 1997
 
 3. September 2009
 30. Juli
@@ -1056,6 +1055,8 @@ Liechtenstein
 1. Dezember 1995
 13. Februar
 1996
+11. Januar
+2011
 20. März
 1996
 18. November 1998
@@ -1074,10 +1075,12 @@ Liechtenstein
 2001
 15. April
 1997
+1. September 2010
 17. April
 2000
 14. März
 2000
+8. Dezember 2010
 26. Juni
 1998
 17. Juni
@@ -1089,16 +1092,10 @@ Liechtenstein
 23. Januar
 2004
 26. Dezember 1995
-12. Februar
-1999
-5. Januar
-2000
-11. Dezember 2009
-17. März
-1998
 
 14
 
+AS 1997 2366, 2003 3889, 2004 4131, 2007 1331, 2008 3703, 2010 1519 und 2011 3299.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
 
@@ -1116,6 +1113,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Lesotho
+Lettland
+Liberia
+Liechtenstein
 Litauen*
 Luxemburg*
 Madagaskar*
@@ -1128,7 +1129,8 @@ Montenegro
 Mosambik
 Namibia*
 Niederlande*
-Niederländische Antillen
+Curaçao
+Sint Maarten
 Norwegen*
 Oman
 Österreich
@@ -1150,16 +1152,16 @@ Spanien
 Sudan
 Swasiland
 Syrien*
+Tadschikistan*
 Tschechische Republik
 Türkei*
 Turkmenistan*
-Ukraine*
-Ungarn
-Usbekistan*
-Vereinigte Staaten*
-Vereinigtes Königreich*
-Insel Man*
 
+12. November 1998 B
+5. Oktober
+1999 B
+11. September 2009 B
+17. Dezember 1997
 15. August
 1997 B
 1. Januar
@@ -1181,6 +1183,8 @@ Insel Man*
 31. März
 2004 B
 28. November 1997
+28. Januar
+2003
 28. Januar
 2003
 29. Dezember 1995 B
@@ -1215,23 +1219,22 @@ Insel Man*
 14. September 1998 B
 5. Mai
 2004 B
+31. März
+2011 B
 25. Juni
 1996 B
 1. Oktober
 1998 B
 28. Juni
 1999 B
-29. September 2000 B
-3. Juli
-1997
-27. September 2006 B
-2. August
-2003 B
-6. April
-1995
-6. April
-1995
 
+12. Februar
+1999
+5. Januar
+2000
+11. Dezember 2009
+17. März
+1998
 15. November 1997
 1. April
 1998
@@ -1253,6 +1256,8 @@ Insel Man*
 2004
 1. April
 1998
+28. April
+2003
 28. April
 2003
 29. März
@@ -1289,23 +1294,18 @@ Insel Man*
 14. Dezember 1998
 5. August
 2004
+30. Juni
+2011
 25. September 1996
 1. Januar
 1999
 28. September 1999
-29. Dezember 2000
-3. Oktober
-1997
-27. Dezember 2006
-2. November 2003
-1. Dezember 1995
-1. Dezember 1995
 
 20
 
 0.232.112.4
 
-Internationale Registrierung von Marken – Protokoll
+Internationale Registrierung von Marken. Protokoll
 
 Vertragsstaaten
 
@@ -1313,11 +1313,42 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Ukraine*
+Ungarn
+Usbekistan*
+Vereinigte Staaten*
+Vereinigtes Königreich*
+Insel Man*
 Vietnam*
 Zypern
 
+29. September 2000 B
+3. Juli
+1997
+27. September 2006 B
+2. August
+2003 B
+6. April
+1995
+6. April
+1995
 11. April
+2006 B
 4. August
+2003 B
+
+29. Dezember 2000
+3. Oktober
+1997
+27. Dezember 2006
+2. November 2003
+1. Dezember 1995
+1. Dezember 1995
+11. Juli
+2006
+4. November 2003
 
 *
 
@@ -1325,23 +1356,14 @@ a
 b
 c
 
-Inkrafttreten
-
-2006 B
-2003 B
-
-11. Juli
-2006
-4. November 2003
-
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Weltorganisation für geistiges Eigentum: http://www.wipo.int/treaties/fr eingesehen
 oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
 werden.
 Nicht anwendbar auf die Sonderverwaltungsregionen Hongkong und Macao.
-Nicht anwendbar auf die Färöer und Grönland.
+Nicht anwendbar auf die Färöer.
 Anwendbar auf die Überseedepartemente und -territorien.
 
 Vorbehalte und Erklärungen

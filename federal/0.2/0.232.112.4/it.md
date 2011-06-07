@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocollo del 27 giugno 1989 relativo all'Accordo di Madrid per la registrazione internazionale dei marchi"
 lang: "it"
-version: "2010-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20100325/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20100325-it-pdf-a.pdf"
+version: "2011-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20110608/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20110608-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 1° ottobre 19962
 Ratificato dalla Svizzera con strumento depositato il 1° febbraio 1997
 Entrato in vigore per la Svizzera il 1° maggio 1997
 
-(Stato 25 marzo 2010)
+(Stato 8 giugno 2011)
 
 Elenco degli articoli del Protocollo
 Articolo 1:
@@ -911,29 +911,26 @@ diventa effettiva, e il cui titolare, a causa della denuncia, non è più abilit
 depositare domande internazionali in conformità dell’articolo 2.1).
 
 Art. 16
-
-Firma; lingue; funzioni del depositario
-
 1) a)
 
+16
+
+Firma; lingue; funzioni del depositario
 Il presente Protocollo è firmato in un solo esemplare nelle lingue francese,
 inglese e spagnola ed è depositato presso il Direttore generale quando il
 detto Protocollo non è più aperto alla firma a Madrid. I testi nelle tre lingue
 fanno ugualmente fede.
 
-b)
-
-Testi ufficiali del presente Protocollo saranno redatti dal Direttore generale,
-previa consultazione dei Governi e delle organizzazioni interessate, nelle lin-
-
-16
-
 Registrazione internazionale dei marchi. Prot. all’Acc. di Madrid
+
+b)
 
 0.232.112.4
 
-gue tedesca, araba, cinese, italiana, giapponese, portoghese e russa, e nelle
+Testi ufficiali del presente Protocollo saranno redatti dal Direttore generale,
+previa consultazione dei Governi e delle organizzazioni interessate, nelle lingue tedesca, araba, cinese, italiana, giapponese, portoghese e russa, e nelle
 altre lingue che l’Assemblea potrà indicare.
+
 2) Il presente Protocollo rimane aperto alla firma, a Madrid, fino al 31 dicembre
 1989.
 3) Il Direttore generale trasmette due copie, certificate conformi dal Governo della
@@ -954,7 +951,7 @@ ogni notificazione di denuncia e dichiarazione prevista nel presente Protocollo.
 
 Proprietà industriale
 
-Campo di applicazione il 25 marzo 201013
+Campo di applicazione l’8 giugno 201113
 Stati partecipanti
 
 Ratifica
@@ -981,7 +978,8 @@ Corea (Nord)
 Corea (Sud)*
 Croazia
 Cuba
-Danimarcab *
+Danimarca* b
+Groenlandia
 Egitto
 Estonia*
 Finlandia*
@@ -994,10 +992,11 @@ Grecia*
 Iran
 Irlanda*
 Islanda*
+Israele*
 Italia*
+Kazakistan
 Kenya*
 Kirghizistan*
-Lesotho
 
 30 aprile
 17 dicembre
@@ -1020,6 +1019,7 @@ Lesotho
 23 ottobre
 26 settembre
 10 novembre
+11 ottobre
 3 giugno
 18 agosto
 29 dicembre
@@ -1032,10 +1032,11 @@ Lesotho
 25 settembre
 19 luglio
 15 gennaio
+31 maggio
 17 gennaio
+8 settembre
 26 marzo
 17 marzo
-12 novembre
 
 13
 
@@ -1064,6 +1065,7 @@ Entrata in vigore
 2003 A
 1995 A
 1995
+2010
 2009
 1998 A
 1995
@@ -1076,10 +1078,11 @@ Entrata in vigore
 2003 A
 2001
 1997 A
+2010 A
 2000
+2010 A
 1998 A
 2004 A
-1998 A
 
 30 luglio
 17 marzo
@@ -1102,6 +1105,7 @@ Entrata in vigore
 23 gennaio
 26 dicembre
 13 febbraio
+11 gennaio
 3 settembre
 18 novembre
 1° aprile
@@ -1114,13 +1118,11 @@ Entrata in vigore
 25 dicembre
 19 ottobre
 15 aprile
+1° settembre
 17 aprile
+8 dicembre
 26 giugno
 17 giugno
-12 febbraio
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
 
 2003
 2000
@@ -1143,6 +1145,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2004
 1995
 1996
+2011
 2009
 1998
 1996
@@ -1155,10 +1158,15 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2003
 2001
 1997
+2010
 2000
+2010
 1998
 2004
-1999
+
+RU 1997 2366, 2003 3889, 2004 4131, 2007 1331, 2008 3703, 2010 1519 e 2011 3299.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 Registrazione internazionale dei marchi. Prot. all’Acc. di Madrid
 
@@ -1168,6 +1176,7 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Lesotho
 Lettonia
 Liberia
 Liechtenstein
@@ -1185,7 +1194,8 @@ Namibia*
 Norvegia*
 Oman
 Paesi Bassi*
-Antille olandesi
+Curaçao
+Sint Maarten
 Polonia*
 Portogallo
 Regno Unito*
@@ -1206,12 +1216,12 @@ Sudan
 Svezia*
 Svizzera*
 Swaziland
+Tagikistan*
 Turchia*
 Turkmenistan*
 Ucraina*
-Ungheria
-Unione euroepa*
 
+12 novembre
 5 ottobre
 11 settembre
 17 dicembre
@@ -1229,6 +1239,7 @@ Unione euroepa*
 29 dicembre
 16 luglio
 28 novembre
+28 gennaio
 28 gennaio
 4 dicembre
 20 dicembre
@@ -1250,16 +1261,16 @@ Unione euroepa*
 30 dicembre
 1° febbraio
 14 settembre
+31 marzo
 1° ottobre
 28 giugno
 29 settembre
-3 luglio
-1° luglio
 
 0.232.112.4
 
 Entrata in vigore
 
+1998 A
 1999 A
 2009 A
 1997
@@ -1277,6 +1288,7 @@ Entrata in vigore
 1995 A
 2007 A
 1997
+2003
 2003
 1996 A
 1996
@@ -1298,12 +1310,12 @@ Entrata in vigore
 1994
 1997
 1998 A
+2011 A
 1998 A
 1999 A
 2000 A
-1997
-2004
 
+12 febbraio
 5 gennaio
 11 dicembre
 17 marzo
@@ -1321,6 +1333,7 @@ Entrata in vigore
 29 marzo
 16 ottobre
 1° aprile
+28 aprile
 28 aprile
 4 marzo
 20 marzo
@@ -1342,12 +1355,12 @@ Entrata in vigore
 1° dicembre
 1° maggio
 14 dicembre
+30 giugno
 1° gennaio
 28 settembre
 29 dicembre
-3 ottobre
-1° ottobre
 
+1999
 2000
 2009
 1998
@@ -1365,6 +1378,7 @@ Entrata in vigore
 1996
 2007
 1998
+2003
 2003
 1997
 1997
@@ -1386,12 +1400,10 @@ Entrata in vigore
 1995
 1997
 1998
+2011
 1999
 1999
 2000
-1997
-2004
-
 19
 
 0.232.112.4
@@ -1404,44 +1416,48 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Ungheria
+Unione euroepa*
 Uzbekistan*
 Vietnam*
 Zambia
 
+3 luglio
+1° luglio
 27 settembre
 11 aprile
 15 agosto
 
-*
-
-a
-b
-c
-
 Entrata in vigore
 
+1997
+2004
 2006 A
 2006 A
 2001 A
 
+3 ottobre
+1° ottobre
 27 dicembre
 11 luglio
 15 novembre
 
+1997
+2004
 2006
 2006
 2001
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+* Riserve e dichiarazioni.
+
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/ oppure ottenuto
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
-Non applicabile alla Regione amministrativa speciale di Hong Kong e alla Regione
-amministrativa speciale di Macao.
-Non applicabile né alle Isole Faeröer né alla Groenlandia.
-Applicabile ai dipartimenti e territori d'oltremare.
+mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/ oppure ottenuto presso
+la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
+a Non applicabile alla Regione amministrativa speciale di Hong Kong e alla Regione amministrativa speciale di Macao.
+b Non applicabile né alle Isole Faeröer.
+c Applicabile ai dipartimenti e territori d'oltremare.
 
 Riserve e dichiarazioni
 Svizzera
