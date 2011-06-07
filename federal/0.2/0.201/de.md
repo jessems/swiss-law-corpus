@@ -4,8 +4,8 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statut vom 31. Oktober 1951 der Haager Konferenz für internationales Privatrecht"
 lang: "de"
-version: "2009-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20090416/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20090416-de-pdf-a.pdf"
+version: "2011-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20110608/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20110608-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Gemäss Art. 12 von den Vertragstaaten angenommen am 30. September 2006
 Schweizerische Annahmeurkunde hinterlegt am 29. März 2006
 In Kraft getreten am 1. Januar 2007
 
-(Stand am 16. April 2009)
+(Stand am 8. Juni 2011)
 
 Die Regierungen der nachstehend genannten Staaten:
 Bundesrepublik Deutschland, Österreich, Belgien, Dänemark, Spanien, Finnland,
@@ -78,20 +78,16 @@ sofern nicht ausdrücklich etwas anderes bestimmt ist. Die Zulassung wird mit de
 Annahme der Satzung durch die betreffende Organisation der regionalen Wirtschaftsintegration wirksam.
 2. Um die Mitgliedschaft in der Konferenz beantragen zu können, muss eine Organisation der regionalen Wirtschaftsintegration eine ausschliesslich von souveränen
 Staaten gebildete Organisation sein, der ihre Mitgliedstaaten die Zuständigkeit für
-eine Reihe von in den Zuständigkeitsbereich der Konferenz fallenden Angelegenheiten übertragen haben, einschliesslich der Befugnis, in diesen Angelegenheiten
-Beschlüsse zu fassen, die für ihre Mitgliedstaaten bindend sind.
+eine Reihe von in den Zuständigkeitsbereich der Konferenz fallenden Angelegenheiten übertragen haben, einschliesslich der Befugnis, in diesen Angelegenheiten Beschlüsse zu fassen, die für ihre Mitgliedstaaten bindend sind.
 3. Jede Organisation der regionalen Wirtschaftsintegration, welche die Mitgliedschaft beantragt, gibt bei der Antragstellung eine Zuständigkeitserklärung ab, in der
-die Angelegenheiten bezeichnet sind, für die ihr von ihren Mitgliedstaaten die
-Zuständigkeit übertragen wurde.
+die Angelegenheiten bezeichnet sind, für die ihr von ihren Mitgliedstaaten die Zuständigkeit übertragen wurde.
 4. Jede Mitgliedsorganisation und ihre Mitgliedstaaten gewährleisten, dass jede
 Änderung im Hinblick auf die Zuständigkeit der Mitgliedsorganisation oder auf ihre
 Zusammensetzung dem Generalsekretär notifiziert wird; dieser leitet derartige
 Informationen an die anderen Mitglieder der Konferenz weiter.
 5. Es wird davon ausgegangen, dass die Mitgliedstaaten der Mitgliedsorganisation
-für alle Angelegenheiten zuständig sind, bezüglich derer die Übertragung der
-Zuständigkeit nicht ausdrücklich erklärt oder notifiziert worden ist.
-6. Jedes Mitglied der Konferenz kann die Mitgliedsorganisation und ihre Mitgliedstaaten um Auskunft darüber ersuchen, ob die Mitgliedsorganisation für eine
-bestimmte Frage, mit der die Konferenz befasst ist, zuständig ist. Die Mitgliedsorganisation und ihre Mitgliedstaaten gewährleisten, dass die Auskunft auf solches
+für alle Angelegenheiten zuständig sind, bezüglich derer die Übertragung der Zuständigkeit nicht ausdrücklich erklärt oder notifiziert worden ist.
+6. Jedes Mitglied der Konferenz kann die Mitgliedsorganisation und ihre Mitgliedstaaten um Auskunft darüber ersuchen, ob die Mitgliedsorganisation für eine bestimmte Frage, mit der die Konferenz befasst ist, zuständig ist. Die Mitgliedsorganisation und ihre Mitgliedstaaten gewährleisten, dass die Auskunft auf solches
 Ersuchen hin erteilt wird.
 7. Die Mitgliedsorganisation übt ihre Mitgliedsrechte im Wechsel mit ihren Mitgliedstaaten, die Mitglieder der Konferenz sind, in den Bereichen ihrer jeweiligen
 Zuständigkeit aus.
@@ -243,13 +239,12 @@ Der französische und der englische Wortlaut dieser Satzung in der am 1. Januar
 
 Statut der Haager Konferenz für internationales Privatrecht
 
-Geltungsbereich am 16. April 20096
+Geltungsbereich am 8. Juni 20116
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -265,11 +260,12 @@ Bulgarien
 Chile
 China
 Macau
+Costa Rica
 Dänemark
 Deutschland
 Ecuador
 Estland
-Europäische Gemeinschaft*
+Europäische Union*
 Finnland
 Frankreich
 Georgien
@@ -287,10 +283,6 @@ Kroatien
 Lettland
 Litauen
 Luxemburg
-Malaysia
-Malta
-Marokko
-Mazedonien
 
 24. April
 1961
@@ -314,6 +306,8 @@ Mazedonien
 1987
 18. August
 1999
+27. Januar
+2011
 26. Februar
 1954
 14. Dezember 1955
@@ -353,12 +347,6 @@ Mazedonien
 2001
 12. März
 1956
-2. Oktober
-2002
-30. Januar
-1995
-6. September 1993
-1. Dezember 1993 N
 
 24. April
 1961
@@ -382,6 +370,8 @@ Mazedonien
 3. Juli
 1987
 20. Dezember 1999
+27. Januar
+2011
 15. Juli
 1955
 14. Dezember 1955
@@ -421,17 +411,13 @@ Mazedonien
 2001
 12. März
 1956
-2. Oktober
-2002
-30. Januar
-1995
-6. September 1993
-20. September 1993
 
 6
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1972 1624, 1978 548, 1984 199, 1985 24, 1987 427, 1990 602, 1994 1154,
+2003 4083, 2006 3257, 2009 2649 und 2011 3293.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 7
 
@@ -443,23 +429,29 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Malaysia
+Malta
+Marokko
+Mauritius
+Mazedonien
 Mexiko
 Monaco
 Montenegro
 Neuseelanda
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Sint Maarten
 Norwegen
 Österreich
 Panama
 Paraguay
 Peru
+Philippinen
 Polen
 Portugal
 Rumänien
@@ -480,9 +472,15 @@ Ungarn
 Uruguay
 Venezuela
 Vereinigte Staaten
-Vereinigtes Königreich
-Zypern
 
+2. Oktober
+2002
+30. Januar
+1995
+6. September 1993
+19. Januar
+2011
+1. Dezember 1993 N
 18. März
 1986
 8. August
@@ -495,6 +493,7 @@ Zypern
 29. Januar
 1986
 25. September 1954
+25. September 1954
 15. Juli
 1955
 16. September 1954
@@ -504,6 +503,8 @@ Zypern
 2005
 29. Januar
 2001
+14. Juli
+2010
 29. Mai
 1984
 8. Dezember 1953
@@ -537,11 +538,15 @@ Zypern
 1979
 15. Oktober
 1964
-3. Januar
-1955
-8. Oktober
-1984
 
+2. Oktober
+2002
+30. Januar
+1995
+6. September 1993
+19. Januar
+2011
+20. September 1993
 18. März
 1986
 8. August
@@ -560,12 +565,16 @@ Zypern
 1955
 15. Juli
 1955
+15. Juli
+1955
 29. Mai
 2002
 28. Juni
 2005
 29. Januar
 2001
+14. Juli
+2010
 29. Mai
 1984
 15. Juli
@@ -603,19 +612,51 @@ Zypern
 1979
 15. Oktober
 1964
-15. Juli
-1955
+
+8
+
+0.201
+
+Statut der Haager Konferenz für internationales Privatrecht
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Vereinigtes Königreich
+Zypern
+
+3. Januar
 8. Oktober
-1984
 
 *
 
 a
 
-8
+Inkrafttreten
+
+1955
+1984
+
+15. Juli
+8. Oktober
+
+1955
+1984
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz:
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Haager Konferenz:
 http://www.hcch.net/index_fr.php?act=conventions.listing eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Statut gilt nicht für Tokelau.
+
+9
+
+0.201
+
+10
+
+Organisationen
