@@ -4,8 +4,8 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statut du 31 octobre 1951 de la Conférence de La Haye de droit international privé"
 lang: "fr"
-version: "2009-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20090416/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20090416-fr-pdf-a.pdf"
+version: "2011-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20110608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20110608-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,7 @@ Approuvé par les Etats membres selon art. 12 le 30 septembre 2006
 Instrument d’acceptation déposé par la Suisse le 29 mars 2006
 Entré en vigueur le 1er janvier 2007
 
-(Etat le 16 avril 2009)
+(Etat le 8 juin 2011)
 
 Les Gouvernements des Pays ci-après énumérés:
 la République Fédérale d’Allemagne, l’Autriche, la Belgique, le Danemark,
@@ -248,7 +248,7 @@ Les textes français et anglais du Statut, tel qu’amendé le premier janvier 2
 
 Statut de la Conférence de La Haye de droit international privé
 
-Champ d’application le 16 avril 20095
+Champ d’application le 8 juin 20115
 Etats parties
 
 Ratification
@@ -272,8 +272,8 @@ Chili
 Chine
 Macao
 Chypre
-Communauté européenne*
 Corée (Sud)
+Costa Rica
 Croatie
 Danemark
 Egypte
@@ -293,8 +293,6 @@ Israël
 Italie
 Japon
 Jordanie
-Lettonie
-Lituanie
 
 14 février
 4 juin
@@ -312,8 +310,8 @@ Lituanie
 3 juillet
 18 août
 8 octobre
-3 avril
 20 août
+27 janvier
 1er octobre
 26 février
 24 avril
@@ -333,8 +331,6 @@ Lituanie
 26 juin
 27 juin
 13 juin
-11 août
-23 octobre
 
 5
 
@@ -356,8 +352,8 @@ Entrée en vigueur
 1987
 1999
 1984
-2007
 1997
+2011
 1995 S
 1954
 1961
@@ -377,8 +373,6 @@ Entrée en vigueur
 1957
 1957
 2001
-1992
-2001
 
 14 février
 4 juin
@@ -396,8 +390,8 @@ Entrée en vigueur
 3 juillet
 20 décembre
 8 octobre
-3 avril
 20 août
+27 janvier
 12 juin
 15 juillet
 24 avril
@@ -417,8 +411,6 @@ Entrée en vigueur
 26 juin
 27 juin
 13 juin
-11 août
-23 octobre
 
 2002
 2002
@@ -436,8 +428,8 @@ Entrée en vigueur
 1987
 1999
 1984
-2007
 1997
+2011
 1995
 1955
 1961
@@ -457,9 +449,9 @@ Entrée en vigueur
 1957
 1957
 2001
-1992
-2001
 
+RO 1972 1654, 1978 548, 1984 199, 1985 24, 1987 427, 1990 602, 1994 1154, 2003
+4083, 2006 3257, 2009 2649 et 2011 3293.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -476,11 +468,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Lettonie
+Lituanie
 Luxembourg
 Macédoine
 Malaisie
 Malte
 Maroc
+Maurice
 Mexique
 Monaco
 Monténégro
@@ -491,7 +486,10 @@ Paraguay
 Pays-Bas
 Antilles néerlandaises
 Aruba
+Curaçao
+Sint Maarten
 Pérou
+Philippines
 Pologne
 Portugal
 République tchèque
@@ -507,14 +505,15 @@ Suisse
 Suriname
 Turquie
 Ukraine
-Uruguay
-Venezuela
 
+11 août
+23 octobre
 12 mars
 1er décembre
 2 octobre
 30 janvier
 6 septembre
+19 janvier
 18 mars
 8 août
 1er mars
@@ -525,7 +524,10 @@ Venezuela
 25 septembre
 25 septembre
 29 janvier
+25 septembre
+25 septembre
 29 janvier
+14 juillet
 29 mai
 8 décembre
 1er avril
@@ -541,22 +543,19 @@ Venezuela
 7 octobre
 26 août
 3 décembre
-27 juillet
-25 juillet
-
-*
-
-a
 
 8
 
 Entrée en vigueur
 
+1992
+2001
 1956
 1993 S
 2002
 1995
 1993
+2011
 1986
 1996
 2007 S
@@ -567,7 +566,10 @@ Entrée en vigueur
 1954
 1954
 1986
+1954
+1954
 2001
+2010
 1984
 1953
 1993 S
@@ -583,14 +585,15 @@ Entrée en vigueur
 1977
 1955
 2003
-1983
-1979
 
+11 août
+23 octobre
 12 mars
 20 septembre
 2 octobre
 30 janvier
 6 septembre
+19 janvier
 18 mars
 8 août
 3 juin
@@ -601,7 +604,10 @@ Entrée en vigueur
 15 juillet
 15 juillet
 1er janvier
+15 juillet
+15 juillet
 29 janvier
+14 juillet
 29 mai
 15 juillet
 28 janvier
@@ -617,14 +623,15 @@ Entrée en vigueur
 7 octobre
 26 août
 3 décembre
-27 juillet
-25 juillet
 
+1992
+2001
 1956
 1993
 2002
 1995
 1993
+2011
 1986
 1996
 2006
@@ -635,7 +642,10 @@ Entrée en vigueur
 1955
 1955
 1986
+1955
+1955
 2001
+2010
 1984
 1955
 1993
@@ -651,6 +661,41 @@ Entrée en vigueur
 1977
 1955
 2003
+
+0.201
+
+Statut de la Conférence de La Haye de droit international privé
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Union européenne*
+Uruguay
+Venezuela
+
+3 avril
+27 juillet
+25 juillet
+
+*
+
+a
+
+Entrée en vigueur
+
+2007
+1983
+1979
+
+3 avril
+27 juillet
+25 juillet
+
+2007
 1983
 1979
 
@@ -660,3 +705,11 @@ anglais pourront être consultés à l’adresse du site Internet de la Confére
 http://hcch.e-vision.nl/index_fr.php?act=conventions.listing ou obtenus à la Direction du
 droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 Le statut ne s’applique pas au Tokélaou.
+
+9
+
+0.201
+
+10
+
+Organisations
