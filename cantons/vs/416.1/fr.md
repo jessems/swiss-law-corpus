@@ -1,305 +1,323 @@
 ---
 jurisdiction: "VS"
 number: "416.1"
-title: "Gesetz betreffend die Gewährung von Stipendien und Ausbildungsdarlehen"
+title: "Gesetz über die Ausbildungsbeiträge"
 lang: "fr"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/94599/fr"
+version: "2011-06-08"
+source: "https://lex.vs.ch/api/fr/texts_of_law/416.1/versions/1760/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18759"
-format: "pdf"
+format: "lexwork"
 ---
 
 416.1
--1-
 
-Loi
-concernant l'octroi de bourses
-et de prêts d'honneur
-du 14 mai 1986
+Loi<br>sur les allocations de formation
+
+(LAF)
+
+du 18.11.2010 (état 08.06.2011)
 
 Le Grand Conseil du canton du Valais
-vu les articles 62 à 65 de la loi du 4 juillet 1962 sur l'instruction publique
+
+vu les articles 31 alinéa 1 lettre a et 42 alinéa 1 de la Constitution cantonale;
+
+vu la loi fédérale sur les contributions aux cantons pour l’octroi de bourses et de prêts d’études dans le domaine de la formation du degré tertiaire du 6 octobre 2006;
+
+sur la proposition du Conseil d’Etat,
+
 ordonne:
-Article premier Principe
-1
-Le canton alloue des subsides, sous forme de bourses ou de prêts d'honneur,
-pour les frais de formation et d'entretien occasionnés par la préparation à la
-formation, la formation elle-même et le perfectionnement. Il peut également
-accorder une aide pour des recyclages professionnels.
-2
-Le financement d'une formation incombe en premier lieu aux parents,
-subsidiairement aux autres responsables légaux et au requérant. Dans la
-mesure où les possibilités financières des personnes précitées sont
-insuffisantes, des subsides sont alloués par l'Etat.
-Art. 1bis1 Réserve de la loi sur les subventions
-Les dispositions de la loi cantonale sur les subventions du 13 novembre 1995
-sont applicables directement et dans leur intégralité aux subventions prévues
-par le présent texte légal. Les dispositions de ce dernier demeurent applicables
-dans la mesure où elles ne sont pas contraires à la loi sur les subventions.
-Art. 2
-Types de subsides
-1
-Les bourses sont des allocations accordées à fonds perdu. Le bénéficiaire
-n'est pas tenu légalement de les rembourser.
-2
-Les prêts d'honneur sont accordés sans aucune garantie personnelle ou réelle
-de la part du requérant, ou de son représentant légal. Ils sont remboursables.
-Art. 3
 
-Préparation, formation et perfectionnement
-donnant droit à des subsides
-1
-L'instruction préparatoire exigée pour une formation donne droit à des
-subsides pour autant qu'elle débute à la fin de la fréquentation du cycle
-d'orientation.
-2
-La fréquentation d'écoles ou de cours de formation, après la fin du cycle
-d'orientation, donne droit à des subsides dans la mesure où elle est exigée pour
+# 1 Dispositions générales
 
-416.1
--2atteindre le but professionnel visé et à la condition que la qualité de la
-formation soit suffisante.
-3
-Il faut considérer comme perfectionnement donnant droit à des subsides, la
-fréquentation d'établissements ou de cours de formation reconnus permettant
-d'accéder à un degré plus élevé dans la profession acquise préalablement.
-4
-Des subsides peuvent être accordés pour des recyclages professionnels dans
-la mesure où les frais afférents ne sont pas couverts par des prestations de
-l'assurance sociale.
-5
-Les subsides sont accordés pour la fréquentation des écoles publiques. Ils
-peuvent également être alloués pour la fréquentation d'écoles privées.
-6
-Le Département de l'instruction publique établit la liste des écoles,
-institutions et cours reconnus au sens du présent article.
-Art. 4
-Ayants droit
-Ont droit aux subsides:
-a) les citoyens suisses, y compris les Suisses de l'étranger qui remplissent les
-conditions requises quant au domicile juridique en matière de bourses;
-b) les étrangers titulaires d'un permis cantonal d'établissement;
-c) les réfugiés et les apatrides qui sont au bénéfice du droit d'asile en Suisse;
-d) les requérants qui, au début de la formation, n'ont pas encore l'âge de 30
-ans. Dans les cas exceptionnels, l'autorité compétente statue. L'octroi de
-prêts d'honneur n'est pas visé par cette disposition.
-Art. 5
-Définition du domicile en matière de subsides
-1
-Est considéré comme domicile juridique en matière de subsides de
-formation, le domicile de droit civil des parents, du requérant ou celui des
-autorités tutélaires compétentes en dernier lieu.
-2
-Pour les citoyens suisses dont les parents ne sont pas domiciliés en Suisse ou
-qui sont orphelins et demeurent à l'étranger (Suisses de l'étranger), le domicile
-juridique en matière de bourses est celui de leur canton d'origine.
-3
-Pour les réfugiés et les apatrides majeurs, bénéficiant du droit d'asile en
-Suisse et dont les parents sont domiciliés à l'étranger, le domicile juridique en
-matière de bourses est assimilé au domicile de droit civil.
-4
-Après avoir achevé une première formation, les requérants majeurs
-constituent leur propre domicile juridique en matière de bourses dans le
-canton où ils sont établis pendant deux ans et où ils ont assuré leur
-indépendance financière en exerçant une activité rémunérée régulière avant
-d'entamer la formation pour laquelle ils demandent une bourse.
-5
-Une fois acquis, le domicile juridique en matière de bourse le demeure tant
-qu'un nouveau n'a pas été constitué.
-Art. 6
-Conditions financières déterminantes
-1
-Pour la détermination du droit aux subsides et du montant de ces derniers,
-les éléments suivants sont pris en considération:
-a) les possibilités matérielles (revenu, prestations sociales, fortune) du
-requérant et de son conjoint;
+###### Art. 1 Objet et champ d'application
 
-416.1
--3b) les possibilités matérielles des parents et des autres responsables légaux;
-c) les prestations d'autres provenances;
-d) les frais de formation et d'entretien directement imputables à la formation;
-e) l'éloignement du domicile ou les communications difficiles qui rendent
-nécessaire la vie en internat ou en pension dans le canton, ou à l'extérieur
-du canton.
-2
-Pour l'étudiant marié, la situation financière des parents n'est que
-partiellement prise en considération.
-3
-Pour les requérants qui ont terminé une première formation professionnelle
-et acquis une indépendance financière par l'exercice d'une activité lucrative
-régulière durant trois ans au moins, il n'est plus tenu compte de la situation
-financière des parents pour le calcul de l'aide. Celle-ci servira toutefois à en
-déterminer la nature.
-Art. 7
-Montants maximums
-1
-Le Conseil d'Etat fixe pour chaque catégorie de requérants les montants
-maximums qui pourront être alloués ainsi que le mode de calculs.
-2
-Il les adapte régulièrement aux conditions particulières découlant du coût de
-la vie et des études.
-3
-Dans les cas exceptionnels, la commission peut dépasser les normes fixées.
-Art. 8
-Répartition des subsides
-En règle générale les subsides sont accordés de la manière suivante:
-a) sous forme de bourses aux apprentis, aux élèves des écoles secondaires du
-deuxième degré et écoles assimilées;
-b) sous forme de bourses et de prêts d'honneur aux élèves et étudiants des
-écoles préparant à l'enseignement, des écoles de service social, des écoles
-administratives, des écoles préparant aux professions paramédicales,
-artistiques et ecclésiastiques, des écoles techniques, des écoles techniques
-supérieures, des hautes écoles y compris le doctorat, pour les deuxièmes
-formations, les recyclages, le perfectionnement professionnel à plein
-temps;
-c) sous forme de prêts d'honneur pour le perfectionnement professionnel en
-cours d'emploi, les formations tardives et pour une deuxième formation
-universitaire.
-Art. 9
-Cas particuliers
-La commission peut accorder des prêts d'honneur avec intérêts lorsqu'il est
-prouvé qu'un requérant ne reçoit aucune aide de ses parents ou n'en bénéficie
-que de façon insuffisante, alors que, théoriquement, ceux-ci auraient les
-moyens de financer sa formation et si la formation professionnelle et les
-études apparaissent compromises sans cette contribution. De tels prêts peuvent
-également être accordés si d'autres circonstances particulières le justifient.
-Art. 10
-Durée de l'octroi des subsides
-1
-En règle générale, les subsides sont accordés tant que le bénéficiaire satisfait
-aux exigences de son établissement de formation, jusqu'au moment où celle-ci
+<sup>1</sup> La présente loi règle l’octroi de bourses et de prêts d’études (ci-après: allocations) aux personnes en formation dont les ressources financières sont insuffisantes au sens de la présente loi.
 
-416.1
--4peut normalement être achevée, exceptionnellement pour une durée
-supérieure.
-2
-Lorsque l'orientation de la formation est modifiée, l'octroi des subsides peut
-être refusé, limité, assorti de conditions particulières ou, lors de circonstances
-spéciales, prolongé de façon adéquate.
-3
-Les subsides ne sont pas accordés pour une durée de formation inférieure à
-un semestre.
-Art. 11
-Restitution
-1
-Les subsides doivent être restitués:
-a) s'ils ont été obtenus sur la base d'indications inexactes ou de faits
-dissimulés;
-b) s'ils n'ont pas été utilisés en vue de la formation pour laquelle ils avaient
-été accordés.
-2
-Au cas où le bénéficiaire interrompt prématurément sa formation sans motifs
-valables, il pourra être contraint de restituer tout ou partie des subsides qui lui
-ont été octroyés.
-3
-Demeurent réservées les dispositions de droit pénal.
-Art. 12
-Remboursement des prêts d'honneur
-1
-Les prêts d'honneur sont remboursables dans un délai maximum de dix ans
-dès le début de la troisième année suivant la fin des études.
-2
-Ils portent un intérêt dès le début de l'obligation de rembourser.
-3
-Le Conseil d'Etat précise dans un règlement le mode de remboursement,
-ainsi que le taux d'intérêt des prêts d'honneur.
-Art. 13
-Facilités de remboursement et remise de prêts d'honneur
-1
-La commission peut accorder des facilités de remboursement si des
-circonstances le justifient.
-2
-Sur proposition de la commission, le Conseil d'Etat peut remettre aux
-bénéficiaires tout ou partie des prêts d'honneur.
-Art. 14
-Commission des bourses et des prêts d'honneur
-1
-La commission des bourses et des prêts d'honneur est composée de neuf à
-onze membres nommés par le Conseil d'Etat.
-2
-Elle a notamment les attributions suivantes:
-a) statuer sur les requêtes présentées et allouer les bourses et les prêts
-d'honneur;
-b) accorder des facilités de remboursement et proposer au Conseil d'Etat la
-remise d'un prêt si les circonstances le justifient;
-c) vouer une attention particulière au problème de la coordination des
-diverses mesures d'encouragement aux études et à la formation
-professionnelle.
-3
-Les membres de la commission sont tenus par le secret de fonction.
-4
-Le Département de l'instruction publique, par son service compétent, assure
-le secrétariat de la commission.
+<sup>2</sup> Les dispositions de la loi cantonale sur les subventions du 13 novembre 1995 sont applicables directement et dans leur intégralité aux subventions prévues par le présent texte légal. Les dispositions de ce dernier demeurent applicables dans la mesure où elles ne sont pas contraires à la loi sur les subventions.
 
-416.1
--5Art. 15
-Information
-1
-Le Département de l’instruction publique, par son service compétent, est
-l'organe officiel d'information, de coordination et l'administration en matière
-de bourses et de prêts d'honneur.
-2
-Il veille particulièrement à ce que les intéressés soient informés sur les
-possibilités d'obtention des subsides, les conditions à remplir et les délais à
-respecter.
-3
-Les offices d'orientation scolaire et professionnelle, ainsi que les directions
-d'écoles et les autorités scolaires communales peuvent être appelés à
-collaborer à cette tâche.
-Art. 16
-Présentation des demandes
-1
-Les demandes de subsides doivent être adressées sur formulaire ad hoc au
-Département de l'instruction publique, à l'intention de la commission, avant le
-début de la formation. Le Conseil d'Etat fixe par le règlement les délais pour
-la présentation des requêtes.
-2
-Selon les cas, les pièces suivantes seront jointes au dossier:
-a) une déclaration officielle attestant l'inscription à l'école ou à l'établissement
-fréquenté;
-b) le contrat d'apprentissage;
-c) un plan financier.
-3
-La commission peut exiger d'autres pièces justificatives et requérir, si
-nécessaire, l'avis d'un expert en matière d'orientation professionnelle.
-Art. 17
-Renouvellement de l'aide
-La requête doit être renouvelée annuellement. Elle sera accompagnée d'un
-certificat d'études ou de travail et d'une attestation officielle établissant que le
-requérant est en mesure de poursuivre, dans des conditions normales, ses
-études ou son apprentissage.
-Art. 18
-Recours
-Les décisions relatives à l'octroi ou au refus d'un subside sont susceptibles de
-recours, dans les trente jours, auprès du Conseil d'Etat.
-La procédure de recours est réglée par la loi sur la procédure et la juridiction
-administratives.
-Demeure réservé le recours auprès du Tribunal administratif cantonal.
-Art. 19
-Règlement
-Un règlement du Conseil d'Etat fixe les modalités d'application de la présente
-loi, notamment le mode de calcul, les modalités de remboursement des prêts et
-les délais pour la présentation des demandes.
-Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le 14 mai
-1986.
-La présidente du Grand Conseil: Monique Paccolat
-Les secrétaires: A. Burrin, P. Amherd
+###### Art. 2 Objectifs
 
-416.1
--6Intitulé et modification
+<sup>1</sup> L’octroi d’allocations doit améliorer la fréquentation des filières de formation à disposition, dans l’ensemble de la Suisse, en vue notamment:
 
-Publication
+- a) de promouvoir l'égalité des chances;
+- b) de faciliter l'accès à la formation;
+- c) de contribuer à assurer les conditions de vie minimales durant la formation;
+- d) de garantir le libre choix de la formation et de l'institution formatrice au sens de la présente loi;
+- e) d'encourager la mobilité.
 
-L concernant l'octroi de bourses et de prêts
-d'honneur du 14 mai 1986
-RO/VS 1986, 62
-1
-L sur les subventions du 13 novembre 1995:
-n.: art. 1bis
-RO/VS 1996, 54
-a.: abrogé, n.: nouveau, n.t.: nouvelle teneur
+###### Art. 3 Subsidiarité
 
-Entrée
-en vigueur
-1.7.1986
-1.5.1996
+<sup>1</sup> Le financement d’une formation incombe en premier lieu aux parents, subsidiairement aux autres responsables légaux et au requérant. Dans la mesure où les possibilités financières des personnes précitées sont insuffisantes, des allocations sont allouées par l’Etat.
+
+###### Art. 4 Egalité
+
+<sup>1</sup> Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l’homme ou la femme.
+
+# 2 Droit à une allocation
+
+###### Art. 5 Ayants droit
+
+<sup>1</sup> Les personnes ayant droit à une allocation de formation sont les suivantes:
+
+- a) les personnes de nationalité suisse et domiciliées en Suisse, sous réserve de la lettre b;
+- b) les citoyens suisses dont les parents vivent à l'étranger ou ceux qui vivent à l'étranger sans leurs parents, pour des formations en Suisse, si ces personnes n'y ont pas droit en leur lieu de domicile étranger par défaut de compétence;
+- c) les personnes de nationalité étrangère bénéficiaires d'un permis d'établissement ou les personnes titulaires d'un permis de séjour si elles séjournent légalement en Suisse depuis cinq ans;
+- d) les personnes domiciliées en Suisse et reconnues comme réfugiées ou apatrides par la Suisse;
+- e) les ressortissants des Etats membres de l'UE/AELE dans la mesure où, conformément à l'accord de libre circulation entre la Confédération suisse et la Communauté européenne et ses Etats membres ou à la convention AELE, ils sont traités à égalité avec les citoyens suisses en matière d'allo-cations, ainsi que les citoyens d'Etats avec lesquels la Suisse a conclu des accords internationaux à ce sujet.
+
+<sup>2</sup> Les personnes séjournant en Suisse à des fins exclusives de formation n’ont pas droit à des allocations.
+
+<sup>3</sup> La demande d’octroi d’une allocation doit être déposée dans le canton dans lequel la personne en formation a son domicile déterminant pour l’octroi d’une allocation.
+
+###### Art. 6 Domicile déterminant le droit à une allocation
+
+<sup>1</sup> Vaut domicile déterminant le droit à une allocation:
+
+- a) le domicile civil des parents ou le siège de la dernière autorité tutélaire compétente, sous réserve de la lettre d;
+- b) le canton d'origine, sous réserve de la lettre d, pour les citoyens suisses dont les parents ne sont pas domiciliés en Suisse ou qui sont établis à l'étranger sans leurs parents;
+- c) le domicile civil, sous réserve de la lettre d, pour les personnes réfugiées et les personnes apatrides majeures reconnues par la Suisse et dont les parents ont leur domicile à l'étranger, ou encore qui sont orphelines; cette règle s'applique aux personnes réfugiées pour autant que leur prise en charge incombe à un canton signataire de l'accord intercantonal sur l'harmonisation des régimes de bourses d'études;
+- d) le canton dans lequel les personnes majeures ont élu domicile pendant au moins deux ans et où elles ont exercé une activité lucrative garantissant leur indépendance financière, après avoir terminé une première formation donnant accès à un métier et avant de commencer la formation pour laquelle elles sollicitent une allocation.
+
+<sup>2</sup> Lorsque les parents n’ont pas leur domicile civil dans le même canton, on retient le domicile civil de celui des deux qui exerce l’autorité parentale, le cas échéant le domicile du dernier détenteur de l’autorité parentale, et lorsque celle-ci est exercée conjointement, le domicile du parent qui exerce principalement la garde de la personne en formation ou de celui qui l’a exercée en dernier. Si les parents élisent leur domicile dans des cantons différents après la majorité de la personne sollicitant une allocation, on retient le canton dans lequel est domicilié le parent chez lequel celle-ci réside principalement.
+
+<sup>3</sup> S’il y a plusieurs cantons d’origine, on retient celui du droit de cité le plus récent.
+
+<sup>4</sup> Une fois acquis, le domicile déterminant reste valable tant qu’un nouveau domicile n’est pas constitué.
+
+###### Art. 7 Formations donnant droit à des allocations
+
+<sup>1</sup> Des allocations peuvent être accordées pour:
+
+- a) la préparation à la formation, à la condition qu'elle débute après l'achèvement de la scolarité obligatoire;
+- b) la fréquentation d'une classe de l'enseignement secondaire I dans une autre région linguistique ou d'une structure sport-arts-formation;
+- c) l'apprentissage;
+- d) la formation secondaire du deuxième degré;
+- e) la formation tertiaire;
+- f) les deuxièmes formations et la formation continue;
+- g) toute formation complémentaire permettant la réinsertion ou la réorientation professionnelle ou l'accès à un niveau plus élevé.
+
+###### Art. 8 Formations reconnues
+
+<sup>1</sup> Une formation est reconnue lorsqu’elle se termine par un diplôme reconnu au plan suisse par la Confédération et/ou par le canton.
+
+<sup>2</sup> Une formation qui prépare à un diplôme reconnu à l’échelon fédéral ou cantonal peut être reconnue par le canton.
+
+<sup>3</sup> Une formation dans un établissement privé en Suisse est reconnue, dans la mesure où elle conduit à un diplôme reconnu par la Confédération ou le canton.
+
+<sup>4</sup> Une formation à l’étranger est reconnue, pour autant qu’elle soit reconnue par l’Etat étranger ou par un organisme international.
+
+<sup>5</sup> Le canton peut reconnaître, pour ses ayants droit, d’autres formations donnant droit à une allocation.
+
+<sup>6</sup> Le Département de l’éducation, de la culture et du sport (ci-après: le Département) établit la liste des écoles, institutions et cours reconnus au sens du présent article.
+
+###### Art. 9 Conditions requises concernant la formation
+
+<sup>1</sup> Est réputé satisfaire au droit à une allocation quiconque fournit la preuve qu’il remplit les conditions d’admission et de promotion relatives à cette filière de formation.
+
+###### Art. 10 Formations à structures particulières
+
+<sup>1</sup> Si les filières d’études comportent des particularités quant à leur organisation dans le temps ou à leur contenu, il convient d’en tenir dûment compte lors de l’octroi des allocations.
+
+<sup>2</sup> Lorsque la formation ne peut être suivie qu’à temps partiel pour des raisons sociales, familiales ou de santé, la durée des études donnant droit à une allocation peut être prolongée.
+
+# 3 Allocations de formation
+
+###### Art. 11 Types d'allocations
+
+<sup>1</sup> Les allocations de formation se composent:
+
+- a) de bourses d'études, contributions financières uniques ou périodiques versées comme allocations et non remboursables, et
+- b) de prêts d'études uniques ou périodiques versés comme allocations et remboursables.
+
+###### Art. 12 Répartition de l'allocation
+
+<sup>1</sup> Les allocations sont accordées sous forme:
+
+- a) de bourses d'études aux élèves de l'enseignement secondaire I scolarisés dans une autre région linguistique ou dans une structure sport-arts-formation, aux apprentis, aux élèves des écoles secondaires du deuxième degré et écoles assimilées;
+- b) de bourses et de prêts d'études pour les formations initiales du degré tertiaire. Le master fait partie de la formation initiale. Les bourses d'études représentent, en moyenne annuelle, les deux tiers au moins des allocations de formation;
+- c) de prêts d'études pour le temps de formation dépassant la durée de l'allocation prévue à l'article 13 alinéa 1, pour le perfectionnement professionnel en cours d'emploi, pour les deuxièmes formations universitaires.
+
+<sup>2</sup> L’ordonnance fixe les modalités d’attribution pour les élèves fréquentant des écoles privées.
+
+###### Art. 13 Durée du droit à l'allocation
+
+<sup>1</sup> L’allocation est en principe accordée pour la durée de la formation et si nécessaire pendant deux semestres au-delà de la durée réglementaire.
+
+<sup>2</sup> Lorsque l’orientation de la formation est modifiée, l’octroi d’allocations peut être refusé, limité, assorti de conditions particulières ou, lors de circonstances spéciales, prolongé de façon adéquate.
+
+<sup>3</sup> Les allocations ne sont pas accordées pour une durée de formation inférieure à un semestre.
+
+<sup>4</sup> Pour les formations débutant après l’âge de 35 ans, l’allocation est accordée uniquement sous forme de prêt.
+
+###### Art. 14 Libre choix de la formation et de l'institution formatrice
+
+<sup>1</sup> Le libre choix de la formation et de l’institution formatrice est garanti sous réserve de l’article 8.
+
+<sup>2</sup> Si la formation est poursuivie hors du canton, les allocations peuvent être limitées au montant qui serait alloué pour l’accomplissement de cette voie d’études dans un établissement de formation du canton.
+
+<sup>3</sup> Lorsque la formation poursuivie à l’étranger est également dispensée en Suisse, les allocations ne peuvent être supérieures au montant qui serait alloué pour cette même formation en Suisse.
+
+# 4 Calcul des allocations
+
+###### Art. 15 Principe
+
+<sup>1</sup> Les allocations sont mises à la disposition d’une personne en formation en vue d’une participation à ses besoins financiers.
+
+###### Art. 16 Calcul des besoins financiers
+
+<sup>1</sup> L’allocation vise à contribuer aux frais d’entretien et de formation nécessaires dans la mesure où ils dépassent la prestation propre raisonnablement exigible du requérant, la prestation de ses parents, celle d’autres personnes légalement tenues et/ou celle d’autres tiers. Dans le calcul du montant de l’allocation, les principes suivants sont applicables:
+
+- a) les frais d'entretien et de formation peuvent être calculés sur la base de forfait avec la prise en compte, le cas échéant, du loyer et du transport;
+- b) le calcul de la prestation propre minimale tient compte du mode de formation ainsi que de la fortune disponible. Il peut prendre en compte un salaire d'apprenti;
+- c) la prestation des parents est calculée exclusivement sur le solde disponible du revenu après couverture financière des besoins de base de la famille et sur la fortune. Ces besoins ne peuvent pas être inférieurs aux normes admises par le canton;
+- d) pour les familles où plusieurs enfants suivent des formations donnant droit à ces allocations, selon le nombre d'enfants, le revenu donnant droit à des allocations est adapté vers le haut à partir du deuxième enfant déjà.
+
+<sup>2</sup> Le montant de l’allocation résultant du calcul effectué conformément à l’alinéa 1 peut être diminué en fonction d’un revenu complémentaire de la personne en formation si la somme des allocations et des autres recettes dépasse les coûts de formation et d’entretien admis.
+
+###### Art. 17 Montants annuels d'une allocation complète
+
+<sup>1</sup> Les montants annuels d’une allocation complète sont fixés par l’ordonnance.
+
+###### Art. 18 Calcul partiellement indépendant des prestations parentales
+
+<sup>1</sup> Les prestations raisonnablement exigibles des parents ne sont plus que partiellement prises en compte lorsque la personne en formation a atteint l’âge de 25 ans, qu’elle a déjà terminé une première formation donnant accès à un métier et qu’elle était financièrement indépendante pendant deux ans avant de commencer sa nouvelle formation.
+
+<sup>2</sup> Quatre années d’exercice d’une activité professionnelle assurant l’indépendance financière de la personne sollicitant une allocation sont équivalentes à une première formation donnant accès à un métier. Les autres conditions de l’alinéa 1 sont applicables.
+
+<sup>3</sup> Sont aussi équivalents à une activité professionnelle au sens des alinéas précédents la tenue de son ménage avec des mineurs ou des personnes nécessitant des soins, le service militaire, le service civil et le chômage.
+
+<sup>4</sup> Le Conseil d'Etat fixe par ordonnance les modalités d'application de l'alinéa 1 et en particulier la limite de revenu à partir de laquelle aucune allocation n’est allouée même aux personnes qui satisfont aux exigences dudit alinéa.
+
+###### Art. 19 Obligations de la personne en formation
+
+<sup>1</sup> La personne en formation est tenue:
+
+- a) de fournir les indications et les documents nécessaires à l'examen de sa demande;
+- b) d'utiliser l'allocation perçue dans le seul but de la formation envisagée et de signaler tout changement dans sa situation personnelle ou financière.
+
+###### Art. 20 Restitution
+
+<sup>1</sup> La restitution totale ou partielle des allocations est exigée:
+
+- a) si elles ont été obtenues à tort, sur la base d'indications inexactes, incomplètes ou qui se sont modifiées;
+- b) si elles n'ont pas été utilisées en vue de la formation pour laquelle elles avaient été accordées;
+- c) si la personne en formation interrompt sa formation avant la fin de la période pour laquelle une allocation a déjà été versée.
+
+###### Art. 21 Remboursement des prêts et paiement des intérêts
+
+<sup>1</sup> Les prêts sont remboursables dans un délai maximum de dix ans dès le début de la troisième année civile suivant la fin des études.
+
+<sup>2</sup> Ils portent un intérêt dès le début de l’obligation de rembourser. L’intérêt est calculé à la fin de chaque année et communiqué à l’intéressé. Les intérêts courus sont exigibles à chaque échéance de cinq ans à compter du début de l’obligation de rembourser mais au plus tard à l’échéance du contrat de prêt.
+
+<sup>3</sup> Le Conseil d’Etat précise dans une ordonnance le mode de remboursement, il y fixe le montant minimal remboursable annuellement ainsi que le taux d’intérêt des prêts. Celui-ci ne doit pas être supérieur aux taux pratiqués par les banques pour les crédits de formation.
+
+###### Art. 22 Facilités de remboursement et remise des prêts
+
+<sup>1</sup> Le Département peut accorder des facilités de remboursement pour les prêts et/ou pour le paiement des intérêts si des circonstances le justifient.
+
+<sup>2</sup> Le Département peut remettre aux bénéficiaires tout ou partie des prêts et des intérêts.
+
+###### Art. 23 Cas particuliers
+
+<sup>1</sup> Des prêts peuvent être accordés lorsqu’il est prouvé, le cas échéant par une décision de justice, qu’un requérant ne reçoit aucune aide de ses parents ou n’en bénéficie que de façon insuffisante, alors que ceux-ci auraient les moyens de financer sa formation et si la formation professionnelle et les études apparaissent compromises sans cette contribution. De tels prêts peuvent également être accordés si d’autres circonstances particulières le justifient.
+
+# 5 Organisation
+
+###### Art. 24 Commission des bourses et des prêts
+
+<sup>1</sup> La commission des bourses et des prêts est composée de neuf à onze membres nommés par le Conseil d’Etat. Il est tenu compte, dans la composition d’une juste représentation des sexes, des régions et des divers milieux intéressés.
+
+<sup>2</sup> Elle a notamment les attributions suivantes:
+
+- a) statuer sur les requêtes présentées;
+- b) évaluer périodiquement la pertinence des outils à sa disposition et des diverses mesures d'encouragement aux études et à la formation professionnelle et formuler, cas échéant, les propositions d'optimisation.
+
+<sup>3</sup> Les membres de la commission sont tenus par le secret de fonction.
+
+<sup>4</sup> Le Département, par son service compétent, assure le secrétariat de la commission.
+
+###### Art. 25 Information
+
+<sup>1</sup> Le Département par son service compétent est l’organe officiel d’information, de coordination et d’administration en matière d’allocations.
+
+<sup>2</sup> Il veille particulièrement à ce que les intéressés soient informés sur les possibilités d’obtention des allocations, les conditions à remplir et les délais à respecter.
+
+<sup>3</sup> Les offices d’orientation scolaire et professionnelle, ainsi que les directions d’écoles et les autorités scolaires communales collaborent à cette tâche.
+
+###### Art. 26 Présentation des demandes
+
+<sup>1</sup> Les demandes d’allocations doivent être adressées au service compétent du Département avant le début de la formation. Le Conseil d’Etat fixe par ordonnance les délais pour la présentation des requêtes.
+
+<sup>2</sup> Selon les cas, les pièces suivantes sont jointes au dossier:
+
+- a) une déclaration officielle attestant l'inscription à l'école ou à l'établissement à fréquenter;
+- b) le contrat d'apprentissage;
+- c) un plan financier.
+
+<sup>3</sup> L’organe compétent peut exiger d’autres pièces justificatives et requérir, si nécessaire, l’avis d’un expert en matière d’orientation professionnelle.
+
+<sup>4</sup> Les requêtes doivent être renouvelées annuellement.
+
+###### Art. 27 Financement des allocations
+
+<sup>1</sup> Le financement des bourses d’études est assuré par:
+
+- a) les montants prévus chaque année au budget de l'Etat;
+- b) les subventions fédérales;
+- c) les remboursements volontaires, les legs et les dons.
+
+<sup>2</sup> Le financement des prêts est assuré par:
+
+- a) les montants prévus chaque année au budget de l'Etat;
+- b) les subventions fédérales;
+- c) les remboursements.
+
+###### Art. 28 Voies de droit
+
+<sup>1</sup> Les décisions relatives à l’octroi ou au refus d’une allocation peuvent faire l’objet d’une réclamation écrite et motivée auprès de la commission.
+
+<sup>2</sup> Les décisions sur réclamation de la commission sont susceptibles de recours, dans les trente jours, auprès du Conseil d’Etat.
+
+<sup>3</sup> La procédure de recours est régie par la loi sur la procédure et la juridiction administratives.
+
+###### Art. 29 Ordonnance
+
+<sup>1</sup> Une ordonnance du Conseil d’Etat fixe les modalités d’application de la présente loi, notamment les modalités d’attribution, les modalités de remboursement des prêts d’études et les délais pour le dépôt des demandes et la notification des décisions.
+
+# 6 Dispositions finales
+
+###### Art. 30 Droit transitoire
+
+<sup>1</sup> Les formations reconnues sous l’ancien droit le restent jusqu’à la fin réglementaire de la formation.
+
+<sup>2</sup> Le remboursement des prêts accordés avant l’entrée en vigueur de la loi est soumis à l’ancien droit.
+
+<sup>3</sup> Les procédures pendantes lors de l’entrée en vigueur de la loi sont poursuivies conformément à l’ancien droit.
+
+###### Art. 31 Abrogation
+
+<sup>1</sup> Sont abrogés:
+
+- a) les articles 62 à 65 de la loi sur l'instruction publique du 4 juillet 1962;
+- b) la loi concernant l'octroi de bourses et de prêts d'honneur du 14 mai 1986;
+- c) le règlement pour le calcul des bourses et des prêts d'honneur du 16 juin 2000.
+
+###### Art. 32 Référendum et entrée en vigueur
+
+<sup>1</sup> La présente loi est soumise au référendum facultatif.
+
+<sup>2</sup> Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
+
+RCV BO/Abl. 27/2011
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 18.11.2010 | 08.06.2011 | Acte législatif | première version | BO/Abl. 27/2011 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 18.11.2010 | 08.06.2011 | première version | BO/Abl. 27/2011 |
