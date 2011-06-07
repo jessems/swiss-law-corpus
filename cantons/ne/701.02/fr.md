@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.02"
 title: "Règlement d'exécution de la loi cantonale sur l'aménagement du territoire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/56695/fr"
+version: "2011-06-08"
+source: "https://www.lexfind.ch/tolv/56696/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10728"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'exécution de la loi cantonale sur l'aménagement du
 territoire (RELCAT)
 
 Etat au
-er
-1 janvier 2011
+8 juin 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur l'aménagement du territoire (LCAT), du 2 octobre
@@ -888,15 +887,16 @@ l'échelle 1:500.
 
 CHAPITRE 8
 Zone réservée et interdiction de bâtir
-Zone réservée
 
 18
+
+701.02
+Zone réservée
 
 Art. 64 La création d'une zone réservée au sens de l'article 57 LCAT suit la
 procédure relative aux plans d'aménagement. Il n'est toutefois pas nécessaire
 que le plan soit signé par une personne autorisée.
 
-701.02
 Interdiction
 Art. 65
 temporaire de bâtir
@@ -917,7 +917,7 @@ grand volume bâtissable selon le plan de quartier.
 
 Exigibilité
 
-Art. 67 La participation des propriétaires aux frais est exigible dès l'entrée
+Art. 67 1La participation des propriétaires aux frais est exigible dès l'entrée
 en force du plan de quartier. La commune peut demander des avances en
 proportion des travaux entrepris ou, dans des cas particuliers, différer la
 perception de la participation aux frais.
@@ -925,8 +925,6 @@ perception de la participation aux frais.
 Intérêt moratoire
 
 2
-
-1
 
 Lorsque la perception de la participation aux frais est différée, un intérêt
 moratoire dont le taux est fixé par le règlement d'exécution de la loi sur les
@@ -958,22 +956,18 @@ Equipement de la
 zone
 d'urbanisation
 
-Art. 69 La zone d'urbanisation est équipée en fonction du principe de
+Art. 69 1La zone d'urbanisation est équipée en fonction du principe de
 l'utilisation mesurée du sol.
 
 Les contributions qui ne sont pas payées à l'échéance du délai de paiement
 ou qui sont différées sont soumises à un intérêt moratoire dont le taux est celui
 fixé par le règlement d'exécution de la loi sur les contributions directes, du 30
 novembre 196526).
-1
 
 2
 
 Les voies d'accès sont aménagées de manière à tenir compte:
 
-a) de la sécurité de tous les usagers;
-b) de la lutte contre le bruit et la pollution de l'air;
-c) des particularités du site et de la topographie;
 26)
 
 er
@@ -983,6 +977,9 @@ RLN III 612; actuellement R du 1 novembre 2000 (RSN 631.01)
 19
 
 701.02
+a) de la sécurité de tous les usagers;
+b) de la lutte contre le bruit et la pollution de l'air;
+c) des particularités du site et de la topographie;
 d) de la modération de la circulation;
 e) des transports publics.
 Largeur des
@@ -1025,8 +1022,7 @@ b) plans de
 quartier
 
 Art. 71b29) 1La taxe d'administration est calculée à raison d'une taxe de base
-2
-d'un montant de 500 francs par dossier et de 0,40 franc par m de surface
+d'un montant de 500 francs par dossier et de 0,40 franc par m2 de surface
 constructible comprise dans le plan de quartier.
 2
 
@@ -1045,16 +1041,12 @@ c) plans spéciaux
 Art. 71c30) 1La taxe d'administration est calculée à raison d'une taxe de base
 d'un montant de 500 francs par dossier à laquelle s'ajoute un montant
 correspondant à:
-
 27)
 
 Teneur selon A du 20 février 2006 (FO 2006 N° 15) et A du 24 mai 2006 (FO 2006 N° 39)
 Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO
 2006 N° 39)
 29)
-Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO
-2006 N° 39)
-30)
 Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO
 2006 N° 39)
 28)
@@ -1110,33 +1102,29 @@ Expropriation
 matérielle
 a) principe
 
-1Les dépenses imposées aux communes dans le cadre des
-Art. 72a
+Art. 72a32) 1Les dépenses imposées aux communes dans le cadre des
 procédures d'expropriation matérielle, au sens des articles 38, 39 et 41, lettre
-a LCAT, peuvent être prises en charge lorsque :
-
-32)
-
+a LCAT, peuvent être prises en charge lorsque:
 a) la demande d'indemnité pour expropriation matérielle adressée à la
 commune a été transmise au Conseil d'Etat dès réception;
-b) la demande ne concerne pas des parcelles pour lesquelles l'Etat avait
-exclu sa participation en cas d'expropriation matérielle;
+b) la demande ne concerne pas des parcelles pour lesquelles l'Etat avait exclu
+sa participation en cas d'expropriation matérielle;
 2La subvention couvre 20% à 50% des dépenses imposées aux communes et
 
-dépend :
+dépend:
 a) de la capacité économique des communes et de la péréquation financière;
 b) du dimensionnement de la zone à bâtir de la commune;
-c)
+c) de la politique cantonale en matière de développement territorial.
 
-de la politique cantonale en matière de développement territorial.
+30)
 
+Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO
+2006 N° 39)
 31)
-
 Introduit par A du 20 février 2006 (FO 2006 N° 15)
+32)
 er
 Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-
-32)
 
 21
 
@@ -1162,7 +1150,7 @@ Conditions de
 l'aide
 a) quant à l'objet
 
-Art. 7334) Les intérêts peuvent être pris en charge, au sens de l'article 41,
+Art. 7334) 1Les intérêts peuvent être pris en charge, au sens de l'article 41,
 lettre b, LCAT, lorsque:
 a) l'achat de biens-fonds, situés dans le rayon usuel d'exploitation, permet de
 consolider l'entreprise agricole, sans compromettre les objectifs du droit
@@ -1173,10 +1161,17 @@ rendement établie selon la loi fédérale sur le droit foncier rural (LDFR) du 
 octobre 1991.
 c) le requérant engage ses propres ressources financières autant qu'on peut
 l'attendre de lui;
-d) la requête est introduite auprès du service avant la conclusion de la
-transaction immobilière, puis elle est préavisée par le service de
-l'agriculture.
+d) abrogé.
+2
 
+La requête est introduite auprès du service de l'agriculture avant la conclusion
+de la transaction immobilière, puis elle est transmise au service de
+l'aménagement du territoire pour préavis avant que le Conseil d'Etat arrête le
+montant de la subvention et fixe les modalités de son versement.
+3
+
+Le service de l'agriculture informe régulièrement le service de l'aménagement
+du territoire des sommes engagées pour la prise en charge d'intérêts.
 b) quant à
 l'emprunt
 
@@ -1207,6 +1202,22 @@ En cas d'amélioration sensible de la situation financière du bénéficiaire, l
 peut être dénoncée prématurément et des intérêts aux taux usuels peuvent lui
 être réclamés en tout ou partie pour la durée pendant laquelle il a bénéficié de
 l'aide.
+
+33)
+
+er
+
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+Teneur selon R du 22 juin 2009 (FO 2009 N°25), A du 15 décembre 2010 (FO 2010 N° 50)
+er
+avec effet au 1 janvier 2011 et A du 8 juin 2011 (FO 2011 N° 23) avec effet au 8 juin 2011
+35)
+RS 211.412.11
+34)
+
+22
+
+701.02
 Gestion
 
 Art. 7636) Le fonds est géré par le service.
@@ -1214,36 +1225,17 @@ Art. 7636) Le fonds est géré par le service.
 
 La fortune du fonds est administrée par le service financier.
 
-33)
-
-er
-
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-Teneur selon R du 22 juin 2009 (FO 2009 N°25) et A du 15 décembre 2010 (FO 2010 N° 50)
-er
-avec effet au 1 janvier 2011
-35)
-RS 211.412.11
-36)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 15 décembre 2010 (FO 2010 N°
-er
-50) avec effet au 1 janvier 2011
-34)
-
-22
-
-701.02
 Subventionnement Art. 7737) Les
 études relatives aux plans directeurs régionaux,
 des mesures
-intercommunaux ou de communes fusionnées peuvent faire l'objet d'une
+intercommunaux
+ou de communes fusionnées peuvent faire l'objet d'une
 d'aménagement
 subvention jusqu'à 50% des frais engagés par les communes, mais au
 communales
 a) plans directeurs maximum 50.000 francs par projet.
-38)
 b) plans
-Art. 77a
+Art. 77a38)
 d'aménagement
 
 1
@@ -1263,10 +1255,7 @@ Dans les cas exceptionnels, comme en cas de fusion de communes, l'aide
 peut être portée à 50.000 francs.
 c) procédure
 
-39)
-
-1Les demandes de subvention pour les cas visés aux articles 77 et
-Art. 78
+Art. 7839) 1Les demandes de subvention pour les cas visés aux articles 77 et
 77a doivent être adressées au service accompagnées d'un budget et d'une
 pré-étude effectuée par un mandataire professionnel qualifié avant le début
 des études proprement dites.
@@ -1294,6 +1283,28 @@ Le Conseil d'Etat fixe les autres modalités du versement de la subvention et
 notamment le délai dans lequel la révision du plan d'aménagement doit lui être
 soumise pour sanction. Le non respect du délai fixé par le Conseil d'Etat peut
 entraîner la révocation de la subvention.
+
+36)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 15 décembre 2010 (FO 2010 N°
+er
+50) avec effet au 1 janvier 2011
+37)
+er
+Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+38)
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+39)
+er
+Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+40)
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+
+23
+
+701.02
 Subventionnement Art. 78b41) 1Les concours, au sens de l'article 15 de la loi cantonale sur les
 des concours et
 marchés publics, du 23 mars 1999, ainsi que les mandats d'études parallèles
@@ -1306,33 +1317,9 @@ valorisation de l'espace urbain.
 2Dans des cas exceptionnels, l'aide peut faire l'objet d'un accord et être plus
 
 élevée.
-37)
-
-er
-
-Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-er
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-39)
-er
-Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-40)
-er
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-41)
-er
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-38)
-
-23
-
-701.02
 b) procédure
 
-42)
-
-1Les montants arrêtés par le Conseil d'Etat sont versés
-Art. 78c
+Art. 78c42) 1Les montants arrêtés par le Conseil d'Etat sont versés
 uniquement sur présentation des factures acquittées par le requérant de la
 subvention et après la remise du rapport final du jury ou de la commission
 d'experts.
@@ -1378,23 +1365,23 @@ Le présent règlement entre en vigueur le 1 janvier 1997.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise
 
-Disposition transitoire à la modification du 30 mars 2009
-
-44)
-
+Disposition transitoire à la modification du 30 mars 200944)
 La hauteur au faîte du règlement d'exécution de la loi cantonale sur
 l'aménagement du territoire du 16 octobre 1996 reste applicable aux plans de
 quartier et plans spéciaux entrés en vigueur avant l'adoption du présent arrêté.
 
-42)
+41)
 
 er
 
 Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+43)
 RLN XVI 314
 44)
 FO 2009 N° 13
-43)
+42)
 
 24
 
