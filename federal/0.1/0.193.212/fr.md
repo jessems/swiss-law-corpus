@@ -4,8 +4,8 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Convention du 18 octobre 1907 pour le règlement pacifique des conflits internationaux (avec acte final)"
 lang: "fr"
-version: "2009-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20090511/fr/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20090511-fr-pdf-a.pdf"
+version: "2011-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20110609/fr/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20110609-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 4 avril 19101
 Instrument de ratification déposé par la Suisse le 12 mai 1910
 Entrée en vigueur pour la Suisse le 11 juillet 1910
 
-(Etat le 11 mai 2009)
+(Etat le 9 juin 2011)
 
 Sa Majesté l’Empereur d’Allemagne, Roi de Prusse; le Président des Etats-Unis
 d’Amérique; le Président de la République Argentine; Sa Majesté l’Empereur
@@ -775,7 +775,7 @@ contractantes.
 
 Règlements des conflits internationaux
 
-Champ d’application le 11 mai 20094
+Champ d’application le 9 juin 20114
 Etats parties
 
 Ratification
@@ -820,8 +820,6 @@ Ethiopie
 Finlande
 France
 Guatemala
-Guyana
-Haïti
 
 22 octobre
 27 novembre
@@ -860,8 +858,6 @@ Haïti
 10 avril
 7 octobre
 15 mars
-26 novembre
-2 février
 
 4
 
@@ -906,8 +902,6 @@ Entrée en vigueur
 1922 A
 1910
 1911
-1997 A
-1910
 
 21 décembre
 26 janvier
@@ -946,8 +940,6 @@ Entrée en vigueur
 9 juin
 6 décembre
 14 mai
-25 janvier
-3 avril
 
 1998
 1910
@@ -986,9 +978,9 @@ Entrée en vigueur
 1922
 1910
 1911
-1998
-1910
 
+RO 1971 1813, 1977 1466, 1982 2260, 1987 796, 1994 1118, 2004 2009, 2006 749,
+2009 3145 et 2011 3291.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -1003,6 +995,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Guyana
+Haïti
 Honduras
 Iraq
 Irlande
@@ -1021,6 +1015,7 @@ Liechtenstein*
 Lituanie*
 Luxembourg
 Macédoine
+Madagascar
 Malaisie
 Malte
 Maroc
@@ -1028,11 +1023,15 @@ Mexique
 Nicaragua
 Nigéria
 Norvège
+Nouvelle-Zélandea
 Ouganda
 Panama
 Paraguay
 Pays-Bas
 Antilles néerlandaises
+Curaçao
+Sint Maarten
+Philippines
 Pologne
 Portugal
 Qatar
@@ -1040,14 +1039,9 @@ Roumanie*
 Royaume-Uni*
 Anguilla
 République dominicaine
-République tchèque
-Russie
-Sénégal
-Singapour
-Slovaquie
-Slovénie
-Soudan
 
+26 novembre
+2 février
 1er décembre
 31 août
 7 mai
@@ -1066,6 +1060,7 @@ Soudan
 10 novembre
 5 septembre
 19 décembre
+7 octobre
 7 mars
 9 juillet
 5 avril
@@ -1073,11 +1068,15 @@ Soudan
 16 décembre
 18 décembre
 19 septembre
+13 avril
 1er mars
 11 septembre
 25 avril
 27 novembre
 27 novembre
+27 novembre
+27 novembre
+14 juillet
 27 mars
 13 avril
 3 octobre
@@ -1085,16 +1084,11 @@ Soudan
 13 août
 13 août
 9 juillet
-11 octobre
-7 mars
-1er août
-13 juillet
-26 avril
-23 janvier
-3 octobre
 
 Entrée en vigueur
 
+1997 A
+1910
 1961 A
 1970 A
 2002 A
@@ -1113,6 +1107,7 @@ Entrée en vigueur
 2004 A
 1912
 2000 A
+2009 A
 2002 A
 1968 A
 2001 A
@@ -1120,11 +1115,15 @@ Entrée en vigueur
 1909 A
 1986 A
 1910
+2010
 1966 A
 1911
 1933
 1909
 1909
+1909
+1909
+2010 A
 1922 A
 1911
 2005 A
@@ -1132,14 +1131,9 @@ Entrée en vigueur
 1970
 1970
 1958
-1993 S
-1955 A
-1977 A
-1993 A
-1993 S
-2004 A
-1966 A
 
+25 janvier
+3 avril
 30 janvier
 30 octobre
 6 juillet
@@ -1158,6 +1152,7 @@ Entrée en vigueur
 9 janvier
 4 novembre
 17 février
+6 décembre
 6 mai
 7 septembre
 4 juin
@@ -1165,11 +1160,15 @@ Entrée en vigueur
 14 février
 16 février
 18 novembre
+12 juin
 30 avril
 10 novembre
 24 juin
 26 janvier
 26 janvier
+26 janvier
+26 janvier
+12 septembre
 26 mai
 12 juin
 2 décembre
@@ -1177,14 +1176,9 @@ Entrée en vigueur
 12 octobre
 12 octobre
 7 septembre
-1er janvier
-7 mars
-30 septembre
-11 septembre
-1er janvier
-29 mars
-2 décembre
 
+1998
+1910
 1962
 1970
 2002
@@ -1203,6 +1197,7 @@ Entrée en vigueur
 2005
 1912
 2001
+2009
 2002
 1968
 2001
@@ -1210,11 +1205,15 @@ Entrée en vigueur
 1910
 1987
 1910
+2010
 1966
 1911
 1933
 1910
 1910
+1910
+1910
+2010
 1922
 1911
 2005
@@ -1222,13 +1221,6 @@ Entrée en vigueur
 1970
 1970
 1958
-1993
-1955
-1977
-1993
-1993
-2004
-1966
 23
 
 0.193.212
@@ -1242,6 +1234,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+République tchèque
+Russie
+Rwanda
+Sénégal
+Singapour
+Slovaquie
+Slovénie
+Soudan
 Suède
 Suisse*
 Suriname
@@ -1251,6 +1251,14 @@ Togo
 Ukraine
 Zambie
 
+11 octobre
+7 mars
+29 avril
+1er août
+13 juillet
+26 avril
+23 janvier
+3 octobre
 27 novembre
 12 mai
 28 octobre
@@ -1262,11 +1270,21 @@ Zambie
 
 *
 
+a
+
 Suisse5
 Sous réserve de l’art. 53, ch. 2.
 
 24
 
+1993 S
+1955 A
+2011 A
+1977 A
+1993 A
+1993 S
+2004 A
+1966 A
 1909
 1910
 1992 A
@@ -1276,6 +1294,14 @@ Sous réserve de l’art. 53, ch. 2.
 1962 A
 1999 A
 
+1er janvier
+7 mars
+28 juin
+30 septembre
+11 septembre
+1er janvier
+29 mars
+2 décembre
 26 janvier
 11 juillet
 27 décembre
@@ -1285,6 +1311,14 @@ Sous réserve de l’art. 53, ch. 2.
 4 avril
 31 décembre
 
+1993
+1955
+2011
+1977
+1993
+1993
+2004
+1966
 1910
 1910
 1992
@@ -1298,6 +1332,7 @@ Réserves et déclarations
 Les réserves et déclarations, à l’exception de la réserve de la Suisse, ne sont pas publiées
 au RO. Les textes pourront être obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
+La convention ne s’applique pas à Tokelau.
 
 Réserve
 

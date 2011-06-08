@@ -4,8 +4,8 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Convenzione del 18 ottobre 1907 per la risoluzione pacifica dei conflitti internazionali (con Atto finale)"
 lang: "it"
-version: "2009-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20090511/it/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20090511-it-pdf-a.pdf"
+version: "2011-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20110609/it/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20110609-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 4 aprile 19102
 Istrumento di ratificazione depositato dalla Svizzera il 12 maggio 1910
 Entrata in vigore per la Svizzera l’11 luglio 1910
 
-(Stato 11 maggio 2009)
+(Stato 9 giugno 2011)
 
 Sua Maestà l’Imperatore di Germania, Re di Prussia; il Presidente degli Stati Uniti
 d’America; il Presidente della Repubblica Argentina; Sua Maestà l’Imperatore
@@ -787,7 +787,7 @@ conformi saranno rimesse nelle vie diplomatiche alle Potenze contraenti.
 
 Componimento dei conflitti internazionale
 
-Campo d'applicazione l'11 maggio 20096
+Campo d'applicazione il 9 giugno 20116
 Stati partecipanti
 
 Ratifica
@@ -827,13 +827,11 @@ Emirati Arabi Uniti
 Eritrea
 Estonia
 Etiopia
+Filippine
 Finlandia
 Francia
 Germania
 Giappone*
-Giordania
-Guatemala
-Guyana
 
 21 novembre
 23 dicembre
@@ -867,13 +865,11 @@ Guyana
 5 agosto
 3 luglio
 30 luglio
+14 luglio
 10 aprile
 7 ottobre
 27 novembre
 13 dicembre
-28 novembre
-15 marzo
-26 novembre
 
 6
 
@@ -913,13 +909,11 @@ Entrata in vigore
 1997 A
 2003 A
 2003 A
+2010 A
 1922 A
 1910
 1909
 1911
-1991 A
-1911
-1997 A
 
 20 gennaio
 21 febbraio
@@ -953,16 +947,11 @@ Entrata in vigore
 4 ottobre
 1° settembre
 28 settembre
+12 settembre
 9 giugno
 6 dicembre
 26 gennaio
 11 febbraio
-27 gennaio
-14 maggio
-25 gennaio
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
 
 2002
 1997
@@ -996,13 +985,16 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1997
 2003
 2003
+2010
 1922
 1910
 1910
 1912
-1992
-1911
-1998
+
+RU 1971 1813, 1977 1466, 1982 2260, 1987 796, 1994 1118, 2004 2009, 2006 749, 2009
+3145 e 2011 3291.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.193.212
 
@@ -1015,8 +1007,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Giordania
+Guatemala
+Guyana
 Haiti
 Honduras
 Iraq
@@ -1034,6 +1027,7 @@ Liechtenstein*
 Lituania*
 Lussemburgo
 Macedonia
+Madagascar
 Malaysia
 Malta
 Marocco
@@ -1041,9 +1035,10 @@ Messico
 Nicaragua
 Nigeria
 Norvegia
+Nuova Zelandaa
 Paesi Bassi
-Antille olandesi
-Aruba
+Curaçao
+Sint Maarten
 Panama
 Paraguay
 Polonia
@@ -1052,16 +1047,14 @@ Qatar
 Regno Unito
 Anguilla
 Romania*
+Ruanda
 Russia
 Senegal
 Singapore
-Slovacchia
-Slovenia
-Spagna
-Stati Uniti*
-Sudafrica
-Sudan
 
+28 novembre
+15 marzo
+26 novembre
 2 febbraio
 1° dicembre
 31 agosto
@@ -1079,6 +1072,7 @@ Sudan
 10 novembre
 5 settembre
 19 dicembre
+7 ottobre
 7 marzo
 9 luglio
 5 aprile
@@ -1086,9 +1080,28 @@ Sudan
 16 dicembre
 18 dicembre
 19 settembre
+13 aprile
 27 novembre
 27 novembre
+27 novembre
+11 settembre
+25 aprile
+27 marzo
+13 aprile
+3 ottobre
+13 agosto
+13 agosto
+1° marzo
+29 aprile
+27 novembre
+1° agosto
+13 luglio
 
+Entrata in vigore
+
+1991 A
+1911
+1997 A
 1910
 1961 A
 1970 A
@@ -1106,6 +1119,7 @@ Sudan
 2004 A
 1912
 2000 A
+2009 A
 2002 A
 1968 A
 2001 A
@@ -1113,27 +1127,10 @@ Sudan
 1909 A
 1986 A
 1910
+2010
 1909
 1909
-
-11 settembre
-25 aprile
-27 marzo
-13 aprile
-3 ottobre
-13 agosto
-13 agosto
-1° marzo
-27 novembre
-1° agosto
-13 luglio
-26 aprile
-23 gennaio
-18 marzo
-27 novembre
-22 ottobre
-3 ottobre
-
+1909
 1911
 1933
 1922 A
@@ -1142,16 +1139,14 @@ Sudan
 1970
 1970
 1912
+2011 A
 1909
 1977 A
 1993 A
-1993 S
-2004 A
-1913
-1909
-1998 A
-1966 A
 
+27 gennaio
+14 maggio
+25 gennaio
 3 aprile
 30 gennaio
 30 ottobre
@@ -1169,6 +1164,7 @@ Sudan
 9 gennaio
 4 novembre
 17 febbraio
+6 dicembre
 6 maggio
 7 settembre
 4 giugno
@@ -1176,9 +1172,10 @@ Sudan
 14 febbraio
 16 febbraio
 18 novembre
+12 giugno
 26 gennaio
 26 gennaio
-1° gennaio
+26 gennaio
 10 novembre
 24 giugno
 26 maggio
@@ -1187,16 +1184,14 @@ Sudan
 12 ottobre
 12 ottobre
 30 aprile
+28 giugno
 26 gennaio
 30 settembre
 11 settembre
-1° gennaio
-29 marzo
-17 maggio
-26 gennaio
-21 dicembre
-2 dicembre
 
+1992
+1911
+1998
 1910
 1962
 1970
@@ -1214,6 +1209,7 @@ Sudan
 2005
 1912
 2001
+2009
 2002
 1968
 2001
@@ -1221,9 +1217,10 @@ Sudan
 1910
 1987
 1910
+2010
 1910
 1910
-1986
+1910
 1911
 1933
 1922
@@ -1232,15 +1229,10 @@ Sudan
 1970
 1970
 1912
+2011
 1910
 1977
 1993
-1993
-2004
-1913
-1910
-1998
-1966
 23
 
 0.193.212
@@ -1256,6 +1248,12 @@ successione (S)
 
 Entrata in vigore
 
+Slovacchia
+Slovenia
+Spagna
+Stati Uniti*
+Sudafrica
+Sudan
 Suriname
 Svezia
 Svizzera*
@@ -1266,6 +1264,17 @@ Ucraina
 Uganda
 Zambia
 
+26 aprile
+1993 S
+23 gennaio
+2004 A
+18 marzo
+1913
+27 novembre 1909
+22 ottobre
+1998 A
+3 ottobre
+1966 A
 28 ottobre
 1992 A
 27 novembre 1909
@@ -1283,6 +1292,12 @@ Zambia
 1966 A
 1° novembre 1999 A
 
+1° gennaio
+29 marzo
+17 maggio
+26 gennaio
+21 dicembre
+2 dicembre
 27 dicembre
 26 gennaio
 11 luglio
@@ -1295,10 +1310,13 @@ Zambia
 
 *
 
+a
+
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni, ad eccezione della riserva della Svizzera, non sono
 pubblicate nella RU. I testi si possono ottenere presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+La Conv. non si applica a Tokelau.
 
 Riserva
 Svizzera7
@@ -1310,6 +1328,12 @@ Con riserva dell’articolo 53 numero 2.
 
 N. I del DF del 4 apr. 1910 (CS 11 217).
 
+1993
+2004
+1913
+1910
+1998
+1966
 1992
 1910
 1910
