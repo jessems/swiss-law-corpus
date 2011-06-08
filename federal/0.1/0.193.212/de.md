@@ -4,8 +4,8 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Abkommen vom 18. Oktober 1907 zur friedlichen Erledigung internationaler Streitfälle (mit Schlussakte)"
 lang: "de"
-version: "2009-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20090511/de/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20090511-de-pdf-a.pdf"
+version: "2011-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20110609/de/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20110609-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 4. April 19102
 Schweizerische Ratifikationsurkunde hinterlegt am 12. Mai 1910
 In Kraft getreten für die Schweiz am 11. Juli 19 10
 
-(Stand am 11. Mai 2009)
+(Stand am 9. Juni 2011)
 
 Seine Majestät der Deutsche Kaiser, König von Preussen; der Präsident der
 Vereinigten Staaten von Amerika; der Präsident der Argentinischen Republik;
@@ -844,7 +844,7 @@ bleiben soll und wovon beglaubigte Abschriften den Vertragsmächten auf diplomat
 
 Haager Abkommen von 1907
 
-Geltungsbereich am 11. Mai 20095
+Geltungsbereich am 9. Juni 20115
 Vertragsstaaten
 
 Ratifikation
@@ -891,7 +891,6 @@ Kambodscha
 Kamerun
 Kanada
 Katar
-Kenia
 
 5. September 1968 B
 30. Juli
@@ -953,8 +952,6 @@ Kenia
 1994
 3. Oktober
 2005 B
-12. April
-2006 B
 
 4. November 1968
 28. September 2003
@@ -1022,13 +1019,12 @@ Kenia
 9. Juli
 1994
 2. Dezember 2005
-11. Juni
-2006
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1971 1808, 1977 1466, 1982 2260, 1987 796, 1994 1118, 2004 2009, 2006 749, 2009
+3145 und 2011 3291. Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der
+Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 23
 
@@ -1045,6 +1041,7 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Kenia
 Kirgisistan
 Kolumbien
 Kongo (Kinshasa)
@@ -1058,20 +1055,26 @@ Libyen
 Liechtenstein*
 Litauen*
 Luxemburg
+Madagaskar
 Malaysia
 Malta
 Marokko
 Mazedonien
 Mexiko
 Nicaragua
+Neuseelanda
 Niederlande
+Curaçao
+Sint Maarten
 Nigeria
 Norwegen
 Österreich
 Panama
 Paraguay
+Philippinen
 Polen
 Portugal
+Ruanda
 Rumänien*
 Russland
 Sambia
@@ -1082,13 +1085,9 @@ Senegal
 Singapur
 Slowakei
 Slowenien
-Spanien
-Südafrika
-Sudan
-Suriname
-Swasiland
-Thailand
 
+12. April
+2006 B
 4. Juni
 1992 N
 16. Januar
@@ -1112,6 +1111,8 @@ Thailand
 1994 B
 10. November 2004 B
 5. September 1912
+7. Oktober
+2009 B
 7. März
 2002 B
 9. Juli
@@ -1121,6 +1122,10 @@ Thailand
 19. Dezember 2000 B
 27. November 1909
 16. Dezember 1909 B
+13. April
+2010
+27. November 1909
+27. November 1909
 27. November 1909
 18. Dezember 1986 B
 19. September 1910
@@ -1128,10 +1133,14 @@ Thailand
 11. September 1911
 25. April
 1933
+14. Juli
+2010 B
 27. März
 1922 B
 13. April
 1911
+29. April
+2011 B
 1. März
 1912
 27. November 1909
@@ -1148,19 +1157,9 @@ Thailand
 1993 N
 23. Januar
 2004 B
-18. März
-1913
-22. Oktober
-1998 B
-3. Oktober
-1966 B
-28. Oktober
-1992 B
-26. Oktober
-1970 B
-12. März
-1910
 
+11. Juni
+2006
 31. August
 1991
 17. März
@@ -1183,6 +1182,7 @@ Thailand
 9. Januar
 2005
 4. November 1912
+6. Dezember 2009
 6. Mai
 2002
 7. September 1968
@@ -1194,6 +1194,12 @@ Thailand
 1910
 14. Februar
 1910
+12. Juni
+2010
+26. Januar
+1910
+26. Januar
+1910
 26. Januar
 1910
 16. Februar
@@ -1204,10 +1210,13 @@ Thailand
 10. November 1911
 24. Juni
 1933
+12. September 2010
 26. Mai
 1922
 12. Juni
 1911
+28. Juni
+2011
 30. April
 1912
 26. Januar
@@ -1225,14 +1234,6 @@ Thailand
 1993
 29. März
 2004
-17. Mai
-1913
-21. Dezember 1998
-2. Dezember 1966
-27. Dezember 1992
-25. Dezember 1970
-11. Mai
-1910
 
 24
 
@@ -1249,6 +1250,12 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Spanien
+Südafrika
+Sudan
+Suriname
+Swasiland
+Thailand
 Togo
 Tschechische Republik
 Uganda
@@ -1258,6 +1265,18 @@ Vereinigte Staaten*
 Vereinigtes Königreich*
 Zypern
 
+18. März
+1913
+22. Oktober
+1998 B
+3. Oktober
+1966 B
+28. Oktober
+1992 B
+26. Oktober
+1970 B
+12. März
+1910
 18. Oktober
 2004 B
 11. Oktober
@@ -1272,6 +1291,14 @@ Zypern
 1970
 13. September 1993 B
 
+17. Mai
+1913
+21. Dezember 1998
+2. Dezember 1966
+27. Dezember 1992
+25. Dezember 1970
+11. Mai
+1910
 17. Dezember 2004
 1. Januar
 1993
@@ -1287,12 +1314,15 @@ Zypern
 1970
 12. November 1993
 
+a
+
 *
 
+Das Abkommen gilt nicht für Tokelau.
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 der Schweiz. Die Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
-3003 Bern, bezogen werden.
+3003 Bern bezogen werden.
 
 Vorbehalt
 Schweiz6
