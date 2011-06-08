@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.24"
 title: "Règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale"
 lang: "fr"
-version: "2011-03-10"
-source: "https://www.lexfind.ch/tolv/170132/fr"
+version: "2011-06-09"
+source: "https://www.lexfind.ch/tolv/170133/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30913"
 format: "pdf"
 ---
@@ -227,23 +227,21 @@ Art. 11 Frais de représentation
 3 Pour les cadres supérieurs de l'administration cantonale, le Conseil d’Etat peut, en sus des remboursements prévus à l'alinéa 1, fixer une indemnité forfaitaire annuelle au titre de frais
 de représentation, pour tenir compte de contraintes particulières inhérentes à la fonction. (1)
 Art. 12 Frais de réception
-1 Sont concernés les apéritifs organisés dans le cadre d’un événement particulier ou d’une cérémonie officielle réunissant des collaborateurs et collaboratrices et des tiers externes à
-l’administration.
+1 Sont concernés les apéritifs organisés dans le cadre d’un événement particulier, notamment le départ d'un collaborateur, ou d’une cérémonie officielle réunissant des collaborateurs et
+des tiers externes à l’administration.(4)
 2 Le montant maximum admis est de 35 F par personne, selon les frais effectifs et la note de frais détaillée. (3)
-Art. 13(3) Montant supérieur
-Le dépassement du montant admis à l'article 11, alinéa 2, peut être validé jusqu'à un maximum de 50 F par personne par le secrétaire général ou les directeurs généraux. Au-delà de
-50 F, l'autorisation préalable du secrétaire général est requise.
-Art. 14 Frais liés aux apéritifs ou repas de fin d'année
-et aux départs (3)
-1 Une fois par année, un apéritif ou un repas peut être organisé par les services, avec prise en charge par l'Etat d’un montant maximum par personne pour l’une ou l’autre de ces
-occasions.
-2 Pour les départs, un apéritif peut être organisé par le service. (3)
-3 Le montant pris en charge par l’Etat ne doit pas dépasser 35 F par personne. (3)
+Art. 13(4) Frais de repas de fin d'année ou liés à des séminaires
+1 Sont concernés les repas pris lors des séminaires organisés par le département ou les services, les repas de fin d'année ou liés à tout autre événement sortant de l'ordinaire.
+2 Le montant pris en charge par l'Etat est de 35 F par personne.
+Art. 14(4) Montant supérieur
+Le dépassement du montant admis aux articles 11, alinéa 2, et 13, alinéa 2, peut être validé jusqu'à un maximum de 50 F par personne par le secrétaire général ou les directeurs
+généraux. Au-delà de 50 F, l'autorisation préalable du secrétaire général est requise.
 Art. 15 Attentions faites à des membres du personnel
 1 Le département ou la chancellerie d'Etat prend en charge l'envoi de fleurs à un membre du personnel hospitalisé des suites d'une maladie ou d'un accident ou absent de longue date.
 2 Le département ou la chancellerie d'Etat prend en charge une couronne mortuaire lors du décès d'un membre du personnel en activité, de son conjoint ou d'un de ses enfants.
 
 Chapitre IV Modalités de remboursement
+
 Art. 16 Modalités de remboursement
 1 Les indemnités sont payées par l'office du personnel de l'Etat, au cours du mois qui suit celui à la fin duquel le décompte des kilomètres parcourus a été fourni par le collaborateur.
 Les indemnités annuelles forfaitaires sont versées à raison de 12 mensualités dans le courant de l'année civile.
@@ -288,8 +286,13 @@ personnel de l’administration cantonale
 01.02.2009
 10.03.2011
 
+01.06.2011
+
+09.06.2011
+
 Modifications :
 1. n. : 5/6, 11/3; n.t. : 1/1, 2/3, 2/5, 13
 2. n.t. : 3/1, 5/1, 5/3
 3. n. : 16/7, 16/8;
 n.t. : 1/3, 2/1, 9/1, 10/2, 11/2, 12/2, 13, 14 (note), 14/2, 14/3, 16/2, 16/3, 16/4, 16/5, 16/6
+4. n.t. : 12/1, 13, 14
