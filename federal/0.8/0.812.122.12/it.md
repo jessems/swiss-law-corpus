@@ -4,8 +4,8 @@ sr: "0.812.122.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/50"
 title: "Protocollo aggiuntivo del 12 settembre 2002 alla Convenzione contro il doping"
 lang: "it"
-version: "2007-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20070424/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-50-20070424-it-pdf-a.pdf"
+version: "2011-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20110609/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-50-20110609-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 7 giugno 20042
 Ratificato con strumenti depositati dalla Svizzera il 4 ottobre 2004
 Entrato in vigore per la Svizzera il 1° febbraio 2005
 
-(Stato 1° ottobre 2007)
+(Stato 9 giugno 2011)
 
 Le Parti
 del presente Protocollo aggiuntivo alla Convenzione contro il doping (STE n° 135),
@@ -114,7 +114,7 @@ quest’ultimi possono esprimere il loro accordo ad essere vincolati mediante:
 
 2
 
-Conv. contro il doping – Prot. aggiuntivo
+Conv. contro il doping. Prot. aggiuntivo
 
 0.812.122.12
 
@@ -225,9 +225,9 @@ aderire alla Convenzione.
 
 0.812.122.12
 
-Conv. contro il doping – Prot. aggiuntivo
+Conv. contro il doping. Prot. aggiuntivo
 
-Campo d'applicazione il 1° ottobre 20074
+Campo d'applicazione il 9 giugno 20114
 Stati partecipanti
 
 Ratifica
@@ -238,16 +238,19 @@ di ratificazione (F)
 Armenia
 Austria
 Azerbaigian
+Bosnia ed Erzegovina
 Bulgaria
 Ceca, Repubblica
 Cipro
 Danimarca
 Estonia
+Germania
 Islanda
 Lettonia
 Liechtenstein
 Lituania
 Lussemburgo
+Moldova*
 Monaco
 Norvegia
 Polonia
@@ -262,16 +265,19 @@ Ungheria
 14 settembre
 3 febbraio
 11 febbraio
+30 marzo
 13 giugno
 12 gennaio
 15 dicembre
 12 settembre
 26 novembre
+15 gennaio
 30 marzo
 9 dicembre
 8 febbraio
 9 novembre
 18 dicembre
+27 gennaio
 28 novembre
 12 settembre
 18 giugno
@@ -283,23 +289,24 @@ Ungheria
 4 novembre
 21 giugno
 
-4
-
 Entrata in vigore
 
 2006
 2004
 2004
+2009
 2005
 2005
 2004
 2002 F
 2004 F
+2008
 2004 F
 2003
 2006
 2004
 2006
+2009
 2003
 2002 F
 2004
@@ -314,16 +321,19 @@ Entrata in vigore
 1° gennaio
 1° giugno
 1° giugno
+1° luglio
 1° ottobre
 1° maggio
 1° aprile
 1° aprile
 1° marzo
+1° maggio
 1° luglio
 1° aprile
 1° giugno
 1° marzo
 1° aprile
+1° maggio
 1° aprile
 1° aprile
 1° ottobre
@@ -338,16 +348,19 @@ Entrata in vigore
 2007
 2004
 2004
+2009
 2005
 2005
 2005
 2004
 2005
+2008
 2004
 2004
 2006
 2005
 2007
+2009
 2004
 2004
 2004
@@ -359,8 +372,19 @@ Entrata in vigore
 2005
 2007
 
+*
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
+
+4
+
+RU 2005 421 1633, 2007 4467 e 2011 3635.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/trattati).
 
 5
 

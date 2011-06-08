@@ -4,8 +4,8 @@ sr: "0.812.122.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/50"
 title: "Zusatzprotokoll vom 12. September 2002 zum Übereinkommen gegen Doping"
 lang: "de"
-version: "2007-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20070424/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-50-20070424-de-pdf-a.pdf"
+version: "2011-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20110609/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-50-20110609-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 7. Juni 20042
 Schweizerische Ratifikationsurkunde hinterlegt am 4. Oktober 2004
 Inkrafttreten für die Schweiz am 1. Februar 2005
 
-(Stand am 1. Oktober 2007)
+(Stand am 9. Juni 2011)
 
 Die Vertragsparteien
 dieses Zusatzprotokolls zum Übereinkommen gegen Doping (Europäisches Übereinkommen Nr. 135), welches am 16. November 19893 in Strassburg unterzeichnet
@@ -90,7 +90,7 @@ verabschiedeten Reglement festgelegt.
 
 2
 
-Übereinkommen gegen Doping - Zusatzprot.
+Übereinkommen gegen Doping. Zusatzprot.
 
 Art. 3
 
@@ -196,7 +196,7 @@ e.
 jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem Protokoll.
 
-Übereinkommen gegen Doping - Zusatzprot.
+Übereinkommen gegen Doping. Zusatzprot.
 
 0.812.122.12
 
@@ -212,7 +212,7 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-Geltungsbereich am 1. Oktober 20074
+Geltungsbereich am 9. Juni 20114
 Vertragsstaaten
 
 Ratifikation
@@ -224,14 +224,17 @@ Inkrafttreten
 
 Armenien
 Aserbaidschan
+Bosnien und Herzegowina
 Bulgarien
 Dänemark
+Deutschland
 Estland
 Island
 Lettland
 Liechtenstein
 Litauen
 Luxemburg
+Moldau*
 Monaco
 Norwegen
 Österreich
@@ -249,9 +252,13 @@ Zypern
 14. September 2006
 11. Februar
 2004
+30. März
+2009
 13. Juni
 2005
 12. September 2002 U
+15. Januar
+2008
 26. November 2004 U
 30. März
 2004 U
@@ -260,6 +267,8 @@ Zypern
 2006
 9. November 2004
 18. Dezember 2006
+27. Januar
+2009
 28. November 2003
 12. September 2002 U
 3. Februar
@@ -286,10 +295,14 @@ Zypern
 2007
 1. Juni
 2004
+1. Juli
+2009
 1. Oktober
 2005
 1. April
 2004
+1. Mai
+2008
 1. März
 2005
 1. Juli
@@ -302,6 +315,8 @@ Zypern
 2005
 1. April
 2007
+1. Mai
+2009
 1. April
 2004
 1. April
@@ -328,9 +343,16 @@ Zypern
 1. April
 2005
 
+*
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite des Europarates:
+http://conventions.coe.int eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
 4
 
-6
+AS 2005 421 1633, 2007 4467 und 2011 3635. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+6
