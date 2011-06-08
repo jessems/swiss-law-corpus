@@ -4,8 +4,8 @@ sr: "0.812.122.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/50"
 title: "Protocole additionnel du 12 septembre 2002 à la Convention contre le dopage"
 lang: "fr"
-version: "2007-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20070424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-50-20070424-fr-pdf-a.pdf"
+version: "2011-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20110609/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-50-20110609-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvé par l’Assemblée fédérale le 7 juin 20041
 Instrument de ratification déposé par la Suisse le 4 octobre 2004
 Entré en vigueur pour la Suisse le 1er février 2005
 
-(Etat le 1er octobre 2007)
+(Etat le 9
+
+juin 2011)
 
 Les Etats parties
 au présent Protocole à la Convention contre le dopage2 (STE n° 135), signée à Strasbourg le 16 novembre 1989 (ci-après dénommée «la Convention»),
@@ -107,7 +109,7 @@ b.
 signature, sous réserve de ratification, d’acceptation ou d’approbation, suivie
 de ratification, d’acceptation ou d’approbation.
 
-Convention contre le dopage - Prot. add.
+Convention contre le dopage. Prot. add.
 
 0.812.122.12
 
@@ -204,9 +206,9 @@ adhérer à la Convention.
 
 0.812.122.12
 
-Convention contre le dopage - Prot. add.
+Convention contre le dopage. Prot. add.
 
-Champ d'application le 1er octobre 20073
+Champ d'application le 9 juin 20113
 Etats parties
 
 Ratification
@@ -215,9 +217,11 @@ Signature sans
 réserve de ratification
 (Si)
 
+Allemagne
 Arménie
 Autriche
 Azerbaïdjan
+Bosnie et Herzégovine
 Bulgarie
 Chypre
 Danemark
@@ -228,6 +232,7 @@ Lettonie
 Liechtenstein
 Lituanie
 Luxembourg
+Moldova*
 Monaco
 Norvège
 Pologne
@@ -239,9 +244,11 @@ Suisse
 Tunisie
 Ukraine
 
+15 janvier
 14 septembre
 3 février
 11 février
+30 mars
 13 juin
 15 décembre
 12 septembre
@@ -252,6 +259,7 @@ Ukraine
 8 février
 9 novembre
 18 décembre
+27 janvier
 28 novembre
 12 septembre
 18 juin
@@ -263,13 +271,13 @@ Ukraine
 26 février
 4 novembre
 
-3
-
 Entrée en vigueur
 
+2008
 2006
 2004
 2004
+2009
 2005
 2004
 2002 Si
@@ -280,6 +288,7 @@ Entrée en vigueur
 2006
 2004
 2006
+2009
 2003
 2002 Si
 2004
@@ -291,34 +300,40 @@ Entrée en vigueur
 2004 A
 2004
 
+1er mai
+2008
 1er janvier
 2007
 1er juin
 2004
-2004
 1er juin
+2004
+1er juillet
+2009
 1er octobre 2005
 1er avril
 2005
-2004
 1er avril
+2004
 1er mars
 2005
 1er octobre 2007
-2004
 1er juillet
+2004
 1er avril
 2004
 1er juin
 2006
-2005
 1er mars
+2005
 1er avril
 2007
+1er mai
+2009
 1er avril
 2004
-2004
 1er avril
+2004
 1er octobre 2004
 1er mai
 2005
@@ -334,8 +349,19 @@ Entrée en vigueur
 1er mars
 2005
 
+*
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
+http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+
+3
+
+RO 2005 421 1633, 2007 4467 et 2011 3635.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 5
 
