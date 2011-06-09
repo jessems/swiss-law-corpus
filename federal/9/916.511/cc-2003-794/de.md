@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Verordnung des BLW vom 2. Dezember 2003 über die von der Deklarationspflicht befreiten Länder nach landwirtschaftlicher Deklarationsverordnung (LDV-Länderliste)"
 lang: "de"
-version: "2008-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20080201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20080201-de-pdf-a.pdf"
+version: "2011-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20110610/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20110610-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,9 +14,9 @@ Verordnung des BLW
 über die von der Deklarationspflicht befreiten Länder
 nach landwirtschaftlicher Deklarationsverordnung
 (LDV-Länderliste)
-vom 2. Dezember 2003 (Stand am 1. Februar 2008)
+vom 2. Dezember 2003 (Stand am 10. Juni 2011)
 
-Das Bundesamt für Landwirtschaft,
+Das Bundesamt für Landwirtschaft (BLW),
 gestützt auf Artikel 7 Absatz 1 der landwirtschaftlichen Deklarationsverordnung
 vom 26. November 20031,
 verordnet:
@@ -109,8 +109,8 @@ Hormone
 des europäischen Parlaments
 Ziege, Schwein, Haus- und AML
 und des Rates vom
-geflügel, Haus22. September 2003 über Zusatz- kaninchen, Zuchtstoffe zur Verwendung in der
-Schalenwild
+geflügel, Hauskanin22. September 2003 über Zusatz- chen, Zucht-Schalenstoffe zur Verwendung in der
+wild
 Tierernährung
 
 Argentinien
@@ -149,7 +149,7 @@ National Registration Authority
 Statutory Instrument
 No. 103 of 1987
 
-Pferd, ZuchtSchalenwild
+Pferd, Zucht-Schalenwild
 
 Hormone
 und AML
@@ -179,8 +179,8 @@ Hormone
 
 Bereinigt gemäss Ziff. I der V des BLW vom 1. Juni 2004 (AS 2004 2977), 1. Juli 2004
 (AS 2004 3533), 29. Juli 2004 (AS 2004 3647), 29. Okt. 2004 (AS 2004 4547),
-1. Dez. 2005 (AS 2005 5653), 20. Dez. 2005 (AS 2006 65) und vom 17. Jan. 2007
-(AS 2007 229).
+1. Dez. 2005 (AS 2005 5653), 20. Dez. 2005 (AS 2006 65), 17. Jan. 2007 (AS 2007 229)
+und vom 9. Mai 2011, in Kraft seit 10. Juni 2011 (AS 2011 2175).
 
 916.511
 
@@ -324,8 +324,8 @@ Zucht-Schalenwild
 Hormone und
 AML
 
-Schwein,
 Hormone
+Schwein,
 Hausgeflügel, Hauskaninchen, Ziegen
 
 3
@@ -355,13 +355,23 @@ Zucht-Schalenwild
 
 Hormone
 
+Simbabwe
+
+Control of Goods (Livestock
+Rind, Schaf, Ziege,
+Hormones) Regulations 1988
+Hausgeflügel
+[Statutory instrument 24 of 1988]
+
+Hormone
+
 Südafrika
 
 Fertilizers, farm feeds,
 agricultural remedies and stock
 remedies act 36 of 1947
 
-Pferd, ZuchtSchalenwild
+Pferd, Zucht-Schalenwild
 
 Hormone
 und AML
@@ -391,30 +401,25 @@ Uruguay
 
 Decree 915/988
 Decree 328/93
+Decree G/ 194
 
-Pferd
+Rind, Pferd, Schaf
 
 Hormone
 und AML
 
 Decree 915/988
 
-Rind, Schaf, Ziege,
+Ziege, Schwein,
+Hausgeflügel, Hauskaninchen, ZuchtSchalenwild
+
 Hormone
-Schwein, Hausgeflügel,
-Hauskaninchen, ZuchtSchalenwild
-
-USA
-
-Zimbabwe
-
-4
 
 Center for Veterinary Medicine, Ziegen, Pferd,
-FDA «Green Book»;
 Hauskaninchen,
-http://dil.vetmed.vt.edu/
+FDA «Green Book»;
 Zucht-Schalenwild
+http://dil.vetmed.vt.edu/
 NADA/NADA.cfm
 Schwein,
 Hausgeflügel
@@ -422,13 +427,9 @@ Hausgeflügel
 Hormone
 und AML
 
-Control of Goods (Livestock
-Rind, Schaf, Ziege,
-Hormones) Regulations 1988
-Hausgeflügel
-[Statutory instrument 24 of 1988]
+USA
 
-Hormone
+4
 
 Hormone
 
