@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Ordinanza dell'UFAG del 2 dicembre 2003 concernente i Paesi esentati dall'obbligo di dichiarazione in virtù dell'ordinanza sulle dichiarazioni agricole (Elenco dei Paesi ODAgr)"
 lang: "it"
-version: "2008-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20080201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20080201-it-pdf-a.pdf"
+version: "2011-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20110610/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20110610-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,9 +14,9 @@ Ordinanza dell’UFAG
 concernente i Paesi esentati dall’obbligo di dichiarazione
 in virtù dell’ordinanza sulle dichiarazioni agricole
 (Elenco dei Paesi ODAgr)
-del 2 dicembre 2003 (Stato 1° febbraio 2008)
+del 2 dicembre 2003 (Stato 10 giugno 2011)
 
-L’Ufficio federale dell’agricoltura,
+L’Ufficio federale dell’agricoltura (UFAG),
 visto l’articolo 7 capoverso 1 dell’ordinanza del 26 novembre 20031 sulle
 dichiarazioni agricole,
 ordina:
@@ -86,32 +86,35 @@ equiparabile per
 Austria
 Regolamento (CE) n. 1831/2003 Bovini, Equini, ovini, Ormoni e ASAM
 Belgio
-del Parlamento europeo e del
 caprini, suini, pollame
+del Parlamento europeo e del
 Bulgaria
 Consiglio, del 22 settembre 2003, domestico, conigli
 Cipro
-sugli additivi destinati all’alimen- domestici, selvaggina da
+domestici, selvaggina da
+sugli additivi destinati
 Danimarca
-tazione animale
 allevamento biungulata
+all’alimentazione animale
 Estonia
 Finlandia
 Direttiva 96/22/CEE del
 Francia
 Consiglio, del 29 aprile 1996
 Germania
-concernente il divieto d’utilizzaGran Bretagna
-zione di talune sostanze ad azione
+concernente il divieto
+Gran Bretagna
+d’utilizzazione di talune sostanze
 Grecia
-ormonale, tireostatica e delle
+ad azione ormonale, tireostatica e
 Irlanda
-sostanze β-agoniste nelle produItalia
-zioni animali e che abroga le
+delle sostanze β-agoniste nelle
+produzioni animali e che abroga
+Italia
+le direttive 81/602/CEE,
 Lettonia
-direttive 81/602/CEE,
-Lituania
 88/146/CEE e 88/299/CEE
+Lituania
 Lussemburgo
 Malta
 Paesi Bassi
@@ -152,8 +155,8 @@ Ormoni
 
 Aggiornato dai n. I delle O dell’UFAG del 1° giu. 2004 (RU 2004 2977),
 del 1° lug. 2004 (RU 2004 3533), del 29 lug. 2004 (RU 2004 3647), del 29 ott. 2004
-(RU 2004 4547), del 1° dic. 2005 (RU 2005 5653), del 20 dic. 2005 (RU 2006 65) e del
-17 gen. 2007 (RU 2007 229).
+(RU 2004 4547), del 1° dic. 2005 (RU 2005 5653), del 20 dic. 2005 (RU 2006 65), del 17
+gen. 2007 (RU 2007 229) e del 9 mag. 2011, in vigore dal 10 giu. 2011 (RU 2011 2175).
 
 916.511
 
@@ -207,12 +210,17 @@ english/anima/feebetib/
 cmibe.shtml
 
 Equini, caprini, conigli Ormoni e ASAM
-domestici, selvaggina
-da allevamento biungulata
+domestici, selvaggina da
+allevamento biungulata
+
+Canada
+
 Ovini, suini, pollame
 domestico
 
 Ormoni
+
+ASAM
 
 Cile
 
@@ -222,8 +230,6 @@ Agricola y Ganadero
 
 Equini, caprini,
 selvaggina da allevamento biungulata
-
-ASAM
 
 Cina
 
@@ -271,8 +277,6 @@ caprini, suini, pollame
 domestico, conigli
 domestici, selvaggina da
 allevamento biungulata
-
-Canada
 
 Ormoni
 
@@ -364,17 +368,16 @@ Uruguay
 
 Decree 915/988
 Decree 328/93
+Decree G/ 194
 
-Equini
+Bovini, equini, ovini
 
 Decree 915/988
 
-Bovini, ovini, caprini, Ormoni
-suini, pollame
+Caprini, suini, pollame Ormoni
 domestico, conigli
 domestici, selvaggina da
-allevamento
-biungulata
+allevamento biungulata
 
 Center for Veterinary Medicine,
 FDA «Green Book»;
@@ -395,8 +398,8 @@ pollame domestico
 
 4
 
-Ormoni e
-ASAM
+Ormoni
+e ASAM
 
 Ormoni
 
@@ -412,8 +415,8 @@ Categoria di animali
 
 Zimbabwe
 
-Control of Goods (Livestock
 Bovini, ovini, caprini,
+Control of Goods (Livestock
 Hormones) Regulations 1988
 pollame domestico
 [Statutory instrument 24 of 1988]
@@ -440,26 +443,26 @@ Categoria di animali
 Divieto
 equiparabile per
 
-Austria
-Regolamento (CEE) 2092/91
-Galline domestiche
 Allevamento
-Belgio
+Regolamento (CEE) 2092/91
+Austria
+Galline domestiche
 del Consiglio, del 24 giugno
+Belgio
 (Gallus domesticus) di in batteria
-Bulgaria
-1991 relativo al metodo di
 produzione biologica
-Cipro
+1991 relativo al metodo di
+Bulgaria
 produzione biologico di prodotti
-Danimarca
+Cipro
 agricoli e all’indicazione
-Estonia
+Danimarca
 di tale metodo sui prodotti
-Finlandia
+Estonia
 agricoli e sulle derrate
-Francia
+Finlandia
 alimentari
+Francia
 Germania
 Gran Bretagna
 Grecia
