@@ -4,8 +4,8 @@ sr: "0.515.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439"
 title: "Übereinkommen vom 10. April 1972 über das Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer (biologischer) Waffen und von Toxinwaffen sowie über die Vernichtung solcher Waffen"
 lang: "de"
-version: "2008-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20080415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20080415-de-pdf-a.pdf"
+version: "2011-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20110614/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20110614-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 26. Juni 19732
 Schweizerische Ratifikationsurkunde hinterlegt am 4. Mai 1976
 In Kraft getreten für die Schweiz am 4. Mai 1976
 
-(Stand am 15. April 2008)
+(Stand am 14. Juni 2011)
 
 Die Vertragsstaaten dieses Übereinkommens
 entschlossen zu handeln, um wirksame Fortschritte auf dem Wege zur allgemeinen
@@ -131,7 +131,7 @@ ausgesetzt worden ist.
 Art. VIII
 Keine Bestimmung dieses Übereinkommens ist so auszulegen, als begrenze oder
 mindere sie in irgendeiner Weise die von einem Staat aufgrund des in Genf am
-17. Juni 19254 unterzeichneten Protokolls über das Verbot der Verwendung von
+17. Juni 19254 unterzeichneten Protokolls über das Verbot der Verwendung von er-
 
 4
 
@@ -143,7 +143,7 @@ SR 0.515.105
 
 Kriegsverhütung
 
-erstickenden, giftigen oder ähnlichen Gasen und von bakteriologischen Mitteln im
+stickenden, giftigen oder ähnlichen Gasen und von bakteriologischen Mitteln im
 Kriege übernommenen Verpflichtungen.
 Art. IX
 Jeder Vertragsstaat dieses Übereinkommens bekräftigt das anerkannte Ziel des
@@ -227,13 +227,12 @@ Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer Waffen
 
 0.515.07
 
-Geltungsbereich am 15. April 20085
+Geltungsbereich am 14. Juni 20115
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -266,15 +265,11 @@ Burkina Faso
 Chile
 China
 Hongkong
+Cook-Inseln
 Costa Rica
 Dänemark
 Deutschland
 Dominikanische Republik
-Ecuador
-El Salvador
-Estland
-Fidschi
-Finnland
 
 26. März
 1975
@@ -330,6 +325,7 @@ Finnland
 15. November 1984 B
 20. Juni
 1997
+4. Dezember 2008 B
 17. Dezember 1973
 1. März
 1973
@@ -337,14 +333,6 @@ Finnland
 1983
 23. Februar
 1973
-12. März
-1975
-31. Dezember 1991
-7. Juni
-1993 B
-4. September 1973
-4. Februar
-1974
 
 26. März
 1975
@@ -399,6 +387,7 @@ Finnland
 15. November 1984
 26. März
 1975
+4. Dezember 2008
 26. März
 1975
 26. März
@@ -407,18 +396,11 @@ Finnland
 1983
 26. März
 1975
-12. März
-1975
-31. Dezember 1991
-7. Juni
-1993
-26. März
-1975
-26. März
-1975
 
 5
 
+AS 1976 1444, 1979 956, 1981 80, 1982 1316, 1983 1196, 1985 747, 1987 872,
+1991 1031, 2004 1381, 2007 4771, 2008 3755 und 2011 3549.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
 
@@ -432,11 +414,15 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ecuador
+El Salvador
+Estland
+Fidschi
+Finnland
 Frankreich
 Gabun
 Gambia
@@ -476,12 +462,15 @@ Laos
 Lesotho
 Lettland
 Libanon
-Libyen
-Liechtenstein
-Litauen
-Luxemburg
-Madagaskar
 
+12. März
+1975
+31. Dezember 1991
+7. Juni
+1993 B
+4. September 1973
+4. Februar
+1974
 27. September 1984 B
 16. August
 2007
@@ -553,17 +542,16 @@ Madagaskar
 1997 B
 26. März
 1975
-19. Januar
-1982 B
-30. Mai
-1991 B
-10. Februar
-1998 B
-23. März
-1976
-7. März
-2008
 
+12. März
+1975
+31. Dezember 1991
+7. Juni
+1993
+26. März
+1975
+26. März
+1975
 27. September 1984
 16. August
 2007
@@ -637,16 +625,6 @@ Madagaskar
 1997
 26. März
 1975
-19. Januar
-1982
-30. Mai
-1991
-10. Februar
-1998
-23. März
-1976
-7. März
-2008
 
 8
 
@@ -658,11 +636,15 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Libyen
+Liechtenstein
+Litauen
+Luxemburg
+Madagaskar
 Malaysia
 Malediven
 Mali
@@ -675,9 +657,13 @@ Moldau
 Monaco
 Mongolei
 Montenegro
+Mosambik
 Neuseeland
 Nicaragua
 Niederlande
+Aruba
+Curaçao
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -697,17 +683,17 @@ Rumänien
 Russland
 Salomoninseln
 Sambia
-San Marino
-São Tomé und Príncipe
-Saudi-Arabien
-Schweden
-Schweiz*
-Senegal
-Serbien
-Seychellen
-Sierra Leone
-Simbabwe
 
+19. Januar
+1982 B
+30. Mai
+1991 B
+10. Februar
+1998 B
+23. März
+1976
+7. März
+2008
 6. September 1991
 1. Juli
 1993 B
@@ -728,9 +714,17 @@ Simbabwe
 5. September 1972
 9. Januar
 2007 N
+29. März
+2011 B
 13. Dezember 1972
 7. August
 1975
+22. Juni
+1981
+1. Januar
+1986
+22. Juni
+1981
 22. Juni
 1981
 23. Juni
@@ -770,26 +764,17 @@ Simbabwe
 1981 N
 15. Januar
 2008 B
-11. März
-1975
-24. August
-1979 B
-24. Mai
-1972
-5. Februar
-1976
-4. Mai
-1976
-26. März
-1975
-13. Juni
-2001
-11. Oktober
-1979 B
-29. Juni
-1976
-5. November 1990 B
 
+19. Januar
+1982
+30. Mai
+1991
+10. Februar
+1998
+23. März
+1976
+7. März
+2008
 6. September 1991
 1. Juli
 1993
@@ -811,10 +796,18 @@ Simbabwe
 1975
 3. Juni
 2006
+29. März
+2011
 26. März
 1975
 7. August
 1975
+22. Juni
+1981
+22. Juni
+1981
+22. Juni
+1981
 22. Juni
 1981
 26. März
@@ -855,6 +848,138 @@ Simbabwe
 1978
 15. Januar
 2008
+
+9
+
+0.515.07
+
+Kriegsverhütung
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+San Marino
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
+Schweiz*
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Simbabwe
+Singapur
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
+Suriname
+Swasiland
+Tadschikistan
+Taiwan (Chinesisches Taipei)
+Thailand
+Timor-Leste
+Togo
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+
+11. März
+1975
+24. August
+1979 B
+24. Mai
+1972
+5. Februar
+1976
+4. Mai
+1976
+26. März
+1975
+13. Juni
+2001 N
+11. Oktober
+1979 B
+29. Juni
+1976
+5. November 1990 B
+2. Dezember 1975
+17. Mai
+1993 N
+7. April
+1992 N
+20. Juni
+1979
+18. November 1986
+2. April
+1991 B
+26. November 1986 N
+13. Mai
+1999 N
+3. November 1975
+17. Oktober
+2003 B
+6. Januar
+1993 B
+18. Juni
+1991 B
+27. Juni
+2005
+9. Februar
+1973
+28. Mai
+1975
+5. Mai
+2003 B
+10. November 1976
+28. September 1976 B
+19. Juli
+2007 B
+24. März
+1993 N
+18. Mai
+1973
+25. Oktober
+1974
+11. Januar
+1996 B
+12. Mai
+1992 B
+26. März
+1975
+27. Dezember 1972
+6. April
+1981 B
+2. Januar
+1996 B
+18. Oktober
+1978
+19. Juni
+2008
+26. März
+1975
+
 26. März
 1975
 24. August
@@ -874,125 +999,6 @@ Simbabwe
 29. Juni
 1976
 5. November 1990
-9
-
-0.515.07
-
-Vertragsstaaten
-
-Kriegsverhütung
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Singapur
-2. Dezember 1975
-Slowakei
-17. Mai
-1993 N
-Slowenien
-7. April
-1992 N
-Spanien
-20. Juni
-1979
-Sri Lanka
-18. November 1986
-St. Kitts und Nevis
-2. April
-1991 B
-St. Lucia
-26. November 1986 N
-St. Vincent und die Grenadinen
-13. Mai
-1999 N
-Südafrika
-3. November 1975
-Sudan
-17. Oktober
-2003 B
-Suriname
-6. Januar
-1993 B
-Swasiland
-18. Juni
-1991 B
-Tadschikistan
-27. Juni
-2005
-Taiwan (Chinesisches Taipei)
-9. Februar
-1973
-Thailand
-28. Mai
-1975
-Timor-Leste
-5. Mai
-2003 B
-Togo
-10. November 1976
-Tonga
-28. September 1976 B
-Trinidad und Tobago
-19. Juli
-2007 B
-Tschechische Republik
-24. März
-1993 N
-Tunesien
-18. Mai
-1973
-Türkei
-25. Oktober
-1974
-Turkmenistan
-11. Januar
-1996 B
-Uganda
-12. Mai
-1992 B
-Ukraine
-26. März
-1975
-Ungarn
-27. Dezember 1972
-Uruguay
-6. April
-1981 B
-Usbekistan
-2. Januar
-1996 B
-Venezuela
-18. Oktober
-1978
-Vereinigte Staaten
-26. März
-1975
-Vereinigtes Königreich
-26. März
-1975
-Gebiete unter territorialer Souveränität des Vereinigten Königreichs
-26. März
-1975 B
-Neue Hebriden (Kondominium
-Frankreichs und des Vereinigten Königreichs)
-26. März
-1975 B
-Vietnam
-20. Juni
-1980 B
-Zypern
-6. November 1973
-*
-
-10
-
-Vorbehalte und Erklärungen siehe hiernach.
-
-Inkrafttreten
-
 2. Dezember 1975
 1. Januar
 1993
@@ -1046,13 +1052,56 @@ Inkrafttreten
 1996
 18. Oktober
 1978
+19. Juni
+2008
 26. März
 1975
-26. März
-1975
+
+10
+
+Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer Waffen
+
+0.515.07
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Vereinigtes Königreich
+Gebiete unter territorialer
+Souveränität des Vereinigten
+Königreichs
+Neue Hebriden (Kondominium
+Frankreichs und des
+Vereinigten Königreichs)
+Vietnam
+Zypern
+
 26. März
 
 1975
+
+26. März
+
+1975
+
+26. März
+
+1975 B
+
+26. März
+
+1975
+
+26. März
+1975 B
+20. Juni
+1980 B
+6. November 1973
 
 26. März
 20. Juni
@@ -1062,9 +1111,7 @@ Inkrafttreten
 1980
 1975
 
-Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer Waffen
-
-0.515.07
+* Vorbehalte und Erklärungen siehe hiernach.
 
 Vorbehalte und Erklärungen
 Österreich
