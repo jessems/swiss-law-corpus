@@ -4,8 +4,8 @@ sr: "0.515.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439"
 title: "Convention du 10 avril 1972 sur l'interdiction de la mise au point, de la fabrication et du stockage des armes bactériologiques (biologiques) ou à toxines et sur leur destruction"
 lang: "fr"
-version: "2008-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20080415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20080415-fr-pdf-a.pdf"
+version: "2011-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20110614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20110614-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 26 juin 19731
 Instrument de ratification déposé par la Suisse le 4 mai 1976
 Entrée en vigueur pour la Suisse le 4 mai 1976
 
-(Etat le 15 avril 2008)
+(Etat le 14 juin 2011)
 
 Les Etats parties à la présente Convention,
 Résolus à travailler en vue de la réalisation de progrès effectifs sur la voie du désarmement général et complet, y compris l’interdiction et la suppression de tous les types d’armes de destruction massive, et étant convaincus que l’interdiction de la mise
@@ -55,7 +55,7 @@ RS 0.120
 
 0.515.07
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Reconnaissant qu’une entente sur l’interdiction des armes bactériologiques (biologiques) ou à toxines représente une première étape possible vers la réalisation d’un
 accord sur des mesures efficaces tendant à interdire également la mise au point, la
@@ -139,7 +139,7 @@ signé à Genève le 17 juin 1925.
 
 0.515.07
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Art. IX
 Chaque Etat partie à la présente Convention affirme l’objectif reconnu d’une interdiction efficace des armes chimiques et, à cet effet, s’engage à poursuivre, dans un
@@ -215,7 +215,7 @@ qui y auront adhéré.
 
 0.515.07
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 En fois de quoi, les soussignés, dûment habilités à cet effet, ont signé la présente
 Convention.
@@ -230,7 +230,7 @@ des armes bactériologiques
 
 0.515.07
 
-Champ d’application le 15 avril 20084
+Champ d’application le 14 juin 20114
 Etats parties
 
 Ratification
@@ -274,8 +274,6 @@ Chine
 Hong Kong
 Chypre
 Colombie
-Congo (Brazzaville)
-Congo (Kinshasa)
 
 26 mars
 3 novembre
@@ -313,8 +311,6 @@ Congo (Kinshasa)
 20 juin
 6 novembre
 19 décembre
-23 octobre
-16 septembre
 
 4
 
@@ -356,8 +352,6 @@ Entrée en vigueur
 1997
 1973
 1983
-1978 A
-1975
 
 26 mars
 3 novembre
@@ -395,8 +389,6 @@ Entrée en vigueur
 26 mars
 26 mars
 19 décembre
-23 octobre
-16 septembre
 
 1975
 1975
@@ -434,9 +426,9 @@ Entrée en vigueur
 1975
 1975
 1983
-1978
-1975
 
+RO 1976 1444, 1979 956, 1981 80, 1982 1316, 1983 1196, 1985 747, 1987 872, 1991
+1031, 2004 1381, 2007 4771, 2008 3755 et 2011 3549.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -444,7 +436,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.515.07
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Etats parties
 
@@ -453,6 +445,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
@@ -460,6 +454,7 @@ Croatie
 Cuba
 Danemark
 El Salvador
+Emirats arabes unis
 Equateur
 Espagne
 Estonie
@@ -479,6 +474,7 @@ Guinée équatoriale
 Guinée-Bissau
 Honduras
 Hongrie
+Iles Cook
 Inde
 Indonésie
 Iran
@@ -493,11 +489,9 @@ Kenya
 Koweït
 Laos
 Lesotho
-Lettonie
-Liban
-Libye
-Liechtenstein
 
+23 octobre
+16 septembre
 13 mars
 25 juin
 17 décembre
@@ -505,6 +499,7 @@ Liechtenstein
 21 avril
 1er mars
 31 décembre
+19 juin
 12 mars
 20 juin
 7 juin
@@ -524,6 +519,7 @@ Liechtenstein
 20 août
 14 mars
 27 décembre
+4 décembre
 15 juillet
 19 février
 22 août
@@ -538,15 +534,13 @@ Liechtenstein
 18 juillet
 20 mars
 6 septembre
-6 février
-26 mars
-19 janvier
-30 mai
 
 8
 
 Entrée en vigueur
 
+1978 A
+1975
 1987 A
 1987
 1973
@@ -554,6 +548,7 @@ Entrée en vigueur
 1976
 1973
 1991
+2008
 1975
 1979
 1993 A
@@ -573,6 +568,7 @@ Entrée en vigueur
 1976 A
 1979
 1972
+2008 A
 1974
 1992
 1973
@@ -587,11 +583,9 @@ Entrée en vigueur
 1972
 1973
 1977
-1997 A
-1975
-1982 A
-1991 A
 
+23 octobre
+16 septembre
 13 mars
 25 juin
 26 mars
@@ -599,6 +593,7 @@ Entrée en vigueur
 21 avril
 26 mars
 31 décembre
+19 juin
 12 mars
 20 juin
 7 juin
@@ -618,6 +613,7 @@ Entrée en vigueur
 20 août
 14 mars
 26 mars
+4 décembre
 26 mars
 19 février
 26 mars
@@ -632,11 +628,9 @@ Entrée en vigueur
 26 mars
 26 mars
 6 septembre
-6 février
-26 mars
-19 janvier
-30 mai
 
+1978
+1975
 1987
 1987
 1975
@@ -644,6 +638,7 @@ Entrée en vigueur
 1976
 1975
 1991
+2008
 1975
 1979
 1993
@@ -663,6 +658,7 @@ Entrée en vigueur
 1976
 1979
 1975
+2008
 1975
 1992
 1975
@@ -677,10 +673,6 @@ Entrée en vigueur
 1975
 1975
 1977
-1997
-1975
-1982
-1991
 
 0.515.07
 
@@ -696,6 +688,19 @@ succession (S)
 
 Entrée en vigueur
 
+Lettonie
+
+6 février
+
+1997 A
+
+6 février
+
+1997
+
+Liban
+Libye
+Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
@@ -711,6 +716,7 @@ Moldova
 Monaco
 Mongolie
 Monténégro
+Mozambique
 Nicaragua
 Niger
 Nigéria
@@ -725,20 +731,18 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
+Aruba
+Curaçao
+Sint Maarten
 Pérou
 Philippines
 Pologne
 Portugal
 Qatar
-République dominicaine
-République tchèque
-Roumanie
-Royaume-Uni
-Nouvelles-Hébrides (condominium franco-britannique)
-Territoires sous la souveraineté
-territoriale du Royaume-Uni
-Russie
 
+26 mars
+19 janvier
+30 mai
 10 février
 23 mars
 26 décembre
@@ -754,6 +758,7 @@ Russie
 30 avril
 5 septembre
 9 janvier
+29 mars
 7 août
 23 juin
 3 juillet
@@ -768,16 +773,18 @@ Russie
 27 octobre
 9 juin
 22 juin
+1er janvier
+22 juin
+22 juin
 5 juin
 21 mai
 25 janvier
 15 mai
 17 avril
-23 février
-24 mars
-25 juillet
-26 mars
 
+1975
+1982 A
+1991 A
 1998 A
 1976
 1996 S
@@ -793,6 +800,7 @@ Russie
 1999 S
 1972
 2007 S
+2011 A
 1975
 1972
 1973
@@ -807,16 +815,18 @@ Russie
 1980 A
 1976 A
 1981
+1986
+1981
+1981
 1985
 1973
 1973
 1975
 1975
-1973
-1993 S
-1979
-1975
 
+26 mars
+19 janvier
+30 mai
 10 février
 23 mars
 17 septembre
@@ -832,6 +842,7 @@ Russie
 30 avril
 26 mars
 3 juin
+29 mars
 7 août
 26 mars
 26 mars
@@ -846,16 +857,18 @@ Russie
 27 octobre
 9 juin
 22 juin
+22 juin
+22 juin
+22 juin
 5 juin
 26 mars
 26 mars
 15 mai
 17 avril
-26 mars
-1er janvier
-26 juillet
-26 mars
 
+1975
+1982
+1991
 1998
 1976
 1991
@@ -871,6 +884,7 @@ Russie
 1999
 1975
 2006
+2011
 1975
 1975
 1975
@@ -885,40 +899,19 @@ Russie
 1980
 1976
 1981
+1981
+1981
+1981
 1985
 1975
 1975
-1975
-1975
-1975
-1993
-1979
-1975
-
-26 mars
-
-1975 A
-
-26 mars
-
-1975
-
-26 mars
-26 mars
-
-1975 A
-1975
-
-26 mars
-26 mars
-
 1975
 1975
 9
 
 0.515.07
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Etats parties
 
@@ -927,6 +920,23 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+République dominicaine
+
+23 février
+
+1973
+
+26 mars
+
+1975
+
+République tchèque
+Roumanie
+Royaume-Uni
+Nouvelles-Hébrides (condominium franco-britannique)
+Territoires sous la souveraineté
+territoriale du Royaume-Uni
+Russie
 Rwanda
 Saint Kitts et Nevis
 Sainte-Lucie
@@ -936,7 +946,7 @@ Saint-Vincent-et-les Grenadines
 Salomon, Iles
 Sao Tomé-et-Principe
 Sénégal
-Sérbie
+Serbie
 Seychelles
 Sierra Leone
 Singapour
@@ -960,12 +970,33 @@ Turkménistan
 Turquie
 Ukraine
 Uruguay
-Venezuela
-Vietnam
-Yémen
-Zambie
-Zimbabwe
 
+24 mars
+25 juillet
+26 mars
+
+1993 S
+1979
+1975
+
+1er janvier
+26 juillet
+26 mars
+
+1993
+1979
+1975
+
+26 mars
+
+1975 A
+
+26 mars
+
+1975
+
+26 mars
+26 mars
 20 mai
 2 avril
 26 novembre
@@ -999,20 +1030,9 @@ Zimbabwe
 25 octobre
 26 mars
 6 avril
-18 octobre
-20 juin
-1er juin
-15 janvier
-5 novembre
 
-*
-
-10
-
-Réserves et déclarations, voir ci-après.
-
-Entrée en vigueur
-
+1975 A
+1975
 1975
 1991 A
 1986 S
@@ -1046,12 +1066,9 @@ Entrée en vigueur
 1974
 1975
 1981 A
-1978
-1980 A
-1979
-2008 A
-1990 A
 
+26 mars
+26 mars
 20 mai
 2 avril
 22 février
@@ -1085,12 +1102,9 @@ Entrée en vigueur
 26 mars
 26 mars
 6 avril
-18 octobre
-20 juin
-1er juin
-15 janvier
-5 novembre
 
+1975
+1975
 1975
 1991
 1979
@@ -1124,16 +1138,58 @@ Entrée en vigueur
 1975
 1975
 1981
+
+10
+
+Entrée en vigueur
+
+Interdiction de la mise au point, de la fabrication et du stockage
+des armes bactériologiques
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Venezuela
+Vietnam
+Yémen
+Zambie
+Zimbabwe
+
+18 octobre
+20 juin
+1er juin
+15 janvier
+5 novembre
+
+*
+
+0.515.07
+
+Entrée en vigueur
+
+1978
+1980 A
+1979
+2008 A
+1990 A
+
+18 octobre
+20 juin
+1er juin
+15 janvier
+5 novembre
+
 1978
 1980
 1979
 2008
 1990
 
-Interdiction de la mise au point, de la fabrication et du stockage
-des armes bactériologiques
-
-0.515.07
+Réserves et déclarations, voir ci-après.
 
 Réserves et déclarations
 Autriche
@@ -1161,4 +1217,4 @@ dans un autre arrangement).
 
 12
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
