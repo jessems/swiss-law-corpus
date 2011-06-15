@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/169605/fr"
+version: "2011-06-16"
+source: "https://www.lexfind.ch/tolv/169606/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -98,9 +98,7 @@ d) dans une entreprise privée.
 2 Les buts, l’orientation, la doctrine générale, ainsi que les modalités financières du perfectionnement professionnel sont définis paritairement; il en est de même de la désignation des
 responsables des cours et des stages.
 3 L’organisation pratique des cours et des stages incombe à l’office du personnel.
-4 Dans les 30 jours qui suivent la fin des cours ou du stage, celui qui les a suivis et le responsable désigné font un rapport à l’office du personnel; ce dernier en donne connaissance à
-l’organe paritaire compétent, aux départements et aux membres du personnel intéressés.
-5 Le traitement n’est pas modifié durant le stage. Les indemnités éventuelles allouées au stagiaire sont acquises à l’Etat.
+4 Le traitement n’est pas modifié durant le stage. Les indemnités éventuelles allouées au stagiaire sont acquises à l’Etat. (22)
 Art. 13 Responsabilité civile
 La responsabilité pour actes illicites commis par un membre du personnel est régie par la loi sur la responsabilité de l’Etat et des communes, du 24 février 1989.
 Art. 14 Responsabilité pénale
@@ -177,9 +175,9 @@ compromet ni n'entrave l'activité professionnelle ou celle du service, qu'elle 
 décence.
 3 Toute propagande politique ou religieuse est interdite.
 4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
-
 5 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
 un accès à la liste des appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département ou son secrétaire
+
 général. Ces mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(18)
 6 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les membres du personnel et les mesures de contrôle y relatives. (18)
 Art. 24 Absences
@@ -374,10 +372,9 @@ cette période.
 Chapitre III Assurances
 Art. 42(7)
 Art. 43 Assurance-accidents
-1 L’Etat pourvoit à l’assurance des membres du personnel contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur l’assurance-
-
-accidents, du 20 mars 1981.
+1 L’Etat pourvoit à l’assurance des membres du personnel contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur l’assuranceaccidents, du 20 mars 1981.
 2 La prime d’assurance contre les accidents non professionnels est à la charge du membre du personnel.
+
 3 Les prestations sont celles prévues par la loi fédérale sur l’assurance-accidents, du 20 mars 1981, et, le cas échéant, par le règlement concernant les prestations complémentaires
 aux magistrats et aux membres du personnel de l’Etat en cas d’accidents, du 21 décembre 1983.
 
@@ -409,11 +406,11 @@ permanentes restent réservées.
 3 Le fonctionnaire peut être chargé, dans le cadre de son horaire, de travaux étrangers à sa fonction dans la mesure où l’activité exigée de lui est en rapport avec ses aptitudes, ses
 connaissances professionnelles et sa situation.
 Art. 46 Entretiens individuels après la période probatoire
-1 En règle générale, des entretiens individuels réunissant le chef ou le responsable du service et le membre du personnel ont lieu une fois tous les deux ans.
+1 En règle générale, des entretiens individuels réunissant le chef ou le responsable du service et le membre du personnel ont lieu une fois tous les 2 ans.
 2 Les entretiens portent sur les tâches dévolues au membre du personnel et sur leur réalisation en rapport avec les objectifs de service, ainsi que sur les besoins et les moyens à
 disposition.
-3 La date de l’entretien est arrêtée au moins deux semaines à l’avance.
-4 Un protocole d’entretien est signé par les deux parties. Les divergences éventuelles peuvent y figurer ou faire l’objet d’une note rédigée par l’intéressé.
+3 La date de l’entretien est arrêtée au moins 2 semaines à l’avance.
+4 Un protocole d’entretien est signé par les 2 parties. Les divergences éventuelles peuvent y figurer ou faire l’objet d’une note rédigée par l’intéressé.
 5 Un recours auprès de l’autorité hiérarchique supérieure est ouvert. Le membre du personnel peut se faire accompagner d’une personne de son choix.
 Art. 46A(11) Reclassement
 1 Lorsque les éléments constitutifs d'un motif fondé de résiliation sont dûment établis lors d'entretiens de service, un reclassement selon l'article 21, alinéa 3, de la loi est proposé pour
@@ -456,6 +453,7 @@ Art. 52 Choix
 2 Les candidats sont informés de la décision. (15)
 
 Chapitre IV Traitement
+
 Art. 53 Principe
 1 Le traitement du fonctionnaire est fixé dans les limites des lois et règlements. (15)
 2 Le fonctionnaire a droit à son traitement dès le jour où il occupe sa fonction et jusqu’au jour où il cesse de l’occuper, pour cause de démission ou pour toute autre cause.
@@ -533,7 +531,6 @@ exerçant une activité régulière faisant l’objet d’une rétribution mensu
 2 Dans ce cas, les articles 41 et 59 s’appliquent.
 
 Chapitre III Assurances
-
 Art. 65(7)
 
 Titre IX Dispositions relatives aux apprentis
@@ -609,8 +606,8 @@ Chapitre IV Assurances
 Art. 81(7)
 
 Chapitre V Fin des rapports de service
-
 Art. 82 Résiliation des rapports de service
+
 1 Pendant toute la durée du stage, l’Etat et le stagiaire peuvent l’un et l’autre résilier les rapports de service.
 2 Si le stage a duré moins d’un an, le délai de résiliation est d’un mois pour la fin d’un mois.
 3 S’il a duré un an ou plus, il est de 2 mois pour la fin d’un mois.
@@ -756,10 +753,12 @@ vigueur
 31.08.2010
 02.03.2011
 06.04.2011
+08.06.2011
 
 31.08.2010
 15.03.2011
 14.04.2011
+16.06.2011
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -794,3 +793,4 @@ n.t. : 23A (note), 23A/1, 23A/5, 23A/6
 19. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, cons.)
 20. n. : 44/6, 44/7; n.t. : 44/3, 44/5
 21. a. : 4
+22. a. : 12/4 (d. : 12/5 >> 12/4)
