@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 1 12"
 title: "Loi relative aux organismes de coopération transfrontalière"
 lang: "fr"
-version: "2009-01-13"
-source: "https://www.lexfind.ch/tolv/179417/fr"
+version: "2011-06-16"
+source: "https://www.lexfind.ch/tolv/179418/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31812"
 format: "pdf"
 ---
@@ -55,14 +55,14 @@ i) les critères selon lesquels les membres doivent contribuer aux besoins finan
 j) les conditions de modification des statuts, notamment l'adhésion et le retrait des membres;
 k) sa durée et les conditions de sa dissolution;
 l) les conditions de sa liquidation après dissolution.
-3 Lorsque les statuts ont été approuvés par tous les membres signataires, ils sont transmis au Conseil d'Etat. Les statuts entrent en vigueur le jour de l'approbation de la création de
-l’organisme de coopération transfrontalière, par voie d'arrêté du Conseil d'Etat.
+3 Lorsque les statuts ont été adoptés par tous les membres signataires, ils sont transmis au Conseil d'Etat. Les statuts sont approuvés par le Grand Conseil et entrent en vigueur
+simultanément à la loi portant approbation de la création de l'organisme de coopération transfrontalière. (1)
 4 Les statuts déterminent les modalités de leur modification, y inclus les conditions relatives à l'adhésion de nouveaux membres et au retrait des membres.
-5 Toute modification des statuts doit être transmise au Conseil d'Etat, pour approbation par voie d'arrêté.
-6 Si les conséquences d'une modification des statuts adoptée par les membres sont telles que l’organisme de coopération transfrontalière ne satisfait plus aux conditions de la présente
-loi, le Conseil d'Etat en refuse l'approbation.
+5 Toute modification des statuts doit être transmise au Conseil d'Etat et approuvée sans délai par le Grand Conseil. (1)
+6 Si les conséquences d'une modification des statuts adoptée par les membres sont telles que l'organisme de coopération transfrontalière ne satisfait plus aux conditions de la présente
+loi, le Grand Conseil en refuse l’approbation.(1)
 Art. 4 Personnalité et capacité juridiques
-1 L'arrêté du Conseil d'Etat qui approuve la création de l’organisme de coopération transfrontalière confère à ce dernier le caractère de corporation de droit public.
+1 La loi du Grand Conseil qui approuve la création de l'organisme de coopération transfrontalière confère à ce dernier le caractère de corporation de droit public. (1)
 2 L’organisme de coopération transfrontalière jouit de la capacité juridique nécessaire à l'accomplissement de ses missions.
 
 Chapitre III Fonctionnement de l’organisme de coopération transfrontalière
@@ -113,8 +113,8 @@ fédéral.
 2 Rien dans la présente loi ne peut être invoqué pour altérer la portée et l'exercice de recours qu'un droit national prévoit dans le cadre des relations entre une entité membre d'un
 organisme de coopération transfrontalière et un administré de cette dernière.
 Art. 11 Dissolution et liquidation
-1 La dissolution de l’organisme de coopération transfrontalière s'opère conformément aux dispositions de ses statuts. La décision ou l'acte de dissolution est transmis au Conseil d'Etat
-qui l'entérine par un arrêté.
+1 La dissolution de l’organisme de coopération transfrontalière s'opère conformément aux dispositions de ses statuts. La décision ou l'acte de dissolution est transmis au Conseil d'Etat,
+qui le soumet pour approbation au Grand Conseil.(1)
 2 La liquidation est faite par les organes de l’organisme de coopération transfrontalière.
 3 En cas d'insuffisance des avoirs de l’organisme de coopération transfrontalière au moment de la liquidation, ses membres sont responsables des dettes contractées avant que ne soit
 prononcée la dissolution jusqu'à l'extinction de celles-ci, aux conditions de l'article 9, alinéa 3, ci-dessus.
@@ -134,10 +134,17 @@ A 1 12
 
 L relative aux organismes de coopération transfrontalière
 
-Modification : néant
-
 Date d'adoption
-14.11.2008
 
 Entrée en vigueur
+
+14.11.2008
+
 13.01.2009
+
+14.04.2011
+
+16.06.2011
+
+Modifications :
+1. n.t. : 3/3, 3/5, 3/6, 4/1, 11/1
