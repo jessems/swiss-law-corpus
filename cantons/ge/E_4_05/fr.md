@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 05"
 title: "Loi pénale genevoise"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174353/fr"
+version: "2011-06-16"
+source: "https://www.lexfind.ch/tolv/174354/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31323"
 format: "pdf"
 ---
@@ -23,9 +23,10 @@ décrète ce qui suit :
 
 Titre I Dispositions générales
 Art. 1 Application du droit fédéral
-Sauf prescription contraire de la loi, les dispositions suivantes s'appliquent à titre de droit cantonal supplétif aux infractions prévues par la législation genevoise :
+1 Sauf prescription contraire de la loi, les dispositions suivantes s'appliquent à titre de droit cantonal supplétif aux infractions prévues par la législation genevoise :
 a) les articles 1 à 110 du code pénal suisse;
 b) les articles 1 à 43 de la loi fédérale régissant la condition pénale des mineurs, hormis l’article 1, alinéa 2, lettres m à o.
+2 En matière de contraventions, la tentative et la complicité sont punissables. (3)
 Art. 1A (2)
 Art. 2 Conditions de lieu
 La présente loi s'applique également aux infractions commises dans un autre canton suisse ou à l'étranger contre :
@@ -62,6 +63,10 @@ Celui qui fait usage d'un titre universitaire dont il n'est pas titulaire, ou d'
 Art. 11A(1) Mendicité
 1 Celui qui aura mendié sera puni de l'amende.
 2 Si l’auteur organise la mendicité d’autrui ou s’il est accompagné d’une ou plusieurs personnes mineures ou dépendantes, l’amende sera de 2 000 F au moins.
+Art. 11B(3) Bonneteau et jeux analogues
+Sera puni de l'amende celui qui aura organisé sur le domaine public ou en un lieu accessible au public une partie de bonneteau ou tout jeu donnant l'apparence d'offrir des chances de
+réaliser un gain en argent ou d'obtenir un autre avantage matériel, à moins que ce comportement ne tombe sous le coup d'une disposition de droit fédéral prévoyant une peine plus
+sévère.
 
 Titre III Dispositions finales et transitoires
 Art. 12 Adaptation des clauses punitives
@@ -98,10 +103,13 @@ Entrée en vigueur
 
 30.11.2007
 26.09.2010
+14.04.2011
 
 29.01.2008
 01.01.2011
+16.06.2011
 
 Modifications :
 1. n. : 1A, 11A
 2. a. : 1A
+3. n. : 1/2, 11B
