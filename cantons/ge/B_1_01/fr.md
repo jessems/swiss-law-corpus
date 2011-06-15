@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2011-04-12"
-source: "https://www.lexfind.ch/tolv/174670/fr"
+version: "2011-06-16"
+source: "https://www.lexfind.ch/tolv/174671/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ k) créer ou dissoudre des fondations de droit public;
 l) élire les magistrats du pouvoir judiciaire dans l’intervalle des élections générales, ainsi que, aux conditions fixées par les lois qui les instituent, les membres des commissions
 officielles et le préposé cantonal à la protection des données et à la transparence ainsi que son suppléant; (84)
 m) recevoir le serment des conseillers d’Etat, des magistrats du pouvoir judiciaire et de ceux de la Cour des comptes; (58)
-n) (83)
+n) approuver la création et la dissolution des organismes de coopération transfrontalière, ainsi que leurs statuts et la modification de ceux-ci; (97)
 o) se prononcer sur les pétitions;
 p) se prononcer sur les demandes de levée du secret dans les cas où la présente loi impose une obligation de secret aux députés ou à d’autres personnes, à moins que la loi
 n’attribue cette compétence au bureau ou à une commission du Grand Conseil; (46)
@@ -1629,7 +1629,8 @@ c) la commission est informée par le Conseil d'Etat de la suite donnée à ses 
 demander au Conseil d'Etat que cette information lui soit communiquée avant la clôture de ses travaux, et formuler le cas échéant de nouvelles propositions;
 d) en cas d'urgence, le Conseil d'Etat consulte la présidence de la commission qui en informe la commission;
 e) en cas d'impossibilité pour la commission d'assumer les tâches prévues au présent article, le bureau y supplée. (69)
-6 La commission est consultée par le Conseil d'Etat préalablement à la création d'organismes de coopération transfrontalière. (85)
+6 La commission est régulièrement informée par le Conseil d’Etat des développements dans le domaine de la coopération transfrontalière, en particulier en ce qui concerne les
+organismes de coopération transfrontalière.(97)
 
 Section 19(13) Commission de l’environnement et de l’agriculture
 Art. 230B(13) Composition et attributions
@@ -1651,9 +1652,9 @@ Art. 230D(35) Composition et attributions
 2 Du seul point de vue des Droits de l’Homme, elle est chargée, en permanence :
 a) d’examiner le contenu de la législation genevoise;
 b) de s’exprimer sur l’activité des administrations tant cantonales que communales;
+
 c) de s’exprimer sur l’activité des établissements de droit public et des institutions subventionnées par l’Etat;
 d) de veiller au respect des Droits de l’Homme;
-
 e) d’examiner les moyens permettant de promouvoir les Droits de l’Homme dans le canton.
 3 Dans son domaine de compétence, la commission est habilitée à rédiger, à l’intention du Grand Conseil, des projets de motions et de résolutions.
 4 Elle examine en outre les objets que le Grand Conseil décide de lui renvoyer, en rapport avec les Droits de l’Homme, à Genève, en Suisse ou à l’étranger.
@@ -1924,7 +1925,8 @@ n.t. : 95/3, 97/3
 n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2, 44/3, 45
 94. n.t. : section 3 du chap. II du titre IV, 200
 95. n. : 47/6; n.t. : 47/5
-96. n. : 26A, 32B, 91/5; n.t. 32A; a. : 92
+96. n. : 26A, 32B, 91/5; n.t. : 32A; a. : 92
+97. n. : 2/n; n.t. : 230A/6
 
 14.06.2007 28.08.2007
 
@@ -1957,3 +1959,4 @@ n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2, 44/3, 45
 19.11.2010 18.01.2011
 27.01.2011 29.03.2011
 10.02.2011 12.04.2011
+14.04.2011 16.06.2011
