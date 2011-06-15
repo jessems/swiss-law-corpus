@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178748/fr"
+version: "2011-06-16"
+source: "https://www.lexfind.ch/tolv/178749/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 22 août 2006
 (Entrée en vigueur : 1 er septembre 2006)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur la santé, du 7 avril 2006 (ci-après : la loi),
 arrête :
 
@@ -262,88 +262,94 @@ Si des faits venus à sa connaissance le justifient, le pharmacien cantonal peut
 qualité des analyses pratiquées.
 
 Chapitre V Services d’ambulances
-Section 1 Autorisation
-Art. 39 Droit applicable aux transports sanitaires
+Section 1(8) Dispositions générales
+Art. 39 Champ d’application (8)
 1 Sont soumis au présent règlement, tous les services d'ambulances établis dans le canton de Genève, effectuant des transports sanitaires cantonaux, intercantonaux ou
 internationaux.
-2 Les transports sanitaires urgents sont régis par le présent règlement, par la loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents, du 29 octobre 1999, et
-son règlement d'exécution.
-3 Les autres transports sanitaires sont régis par le présent règlement.
+2 Sont également soumis au présent règlement les services d’ambulances n'étant pas établis dans le canton de Genève et exerçant une activité dont le lieu de prise en charge et le lieu
+de destination se situent tous deux sur le territoire du canton de Genève.(8)
+3 Les transports sanitaires urgents sont régis par le présent règlement, par la loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents, du 29 octobre 1999, et
+son règlement d'exécution.(8)
 Art. 40 Autorisation d’exploiter un service ou une entreprise d’ambulance
-L’autorisation d’exploiter un service public ou une entreprise privée d’ambulances prévue à l’article 3 est délivrée à tout service ou entreprise qui :
-a) a nommé un médecin responsable compétent;
+L'autorisation d'exploiter un service d'ambulances prévue à l'article 3 est délivrée à tout service qui : (8)
+a) a nommé un médecin responsable au bénéfice d’une autorisation de pratique dans le canton de Genève et d'une formation de médecine d’urgence conformément aux
+directives sur la reconnaissance des services de sauvetage de l’interassociation de sauvetage (ci-après : directives IAS);(8)
 b) dispose du personnel nécessaire à l’exercice de son activité, ayant reçu une formation professionnelle adéquate;
-c) dispose au moins d’un véhicule fonctionnel et autorisé à intervenir en tant que tel;
-d) dispose des locaux et équipements nécessaires à l’exercice de son activité, notamment les moyens de transmission adéquats avec les organismes responsables et les autres
-ambulances. La direction générale de la santé définit régulièrement ces derniers de concert avec les services ou entreprises d’ambulances concernés;
-e) est affiliée à la centrale d'appels urgents 144.
+c) dispose au moins d'une ambulance d’urgence équipée et autorisée à intervenir en tant que telle, conformément à l'article 45; (8)
+d) dispose des locaux et équipements nécessaires à l'exercice de son activité, notamment les moyens de transmission adéquats; (8)
+e) est au bénéfice d’un contrat de collaboration avec la centrale urgences santé 144. (8)
 
 Section 2 Personnel et types de transports
-Art. 41 Médecin responsable
-1 Les services d’ambulance doivent disposer d’un médecin responsable inscrit au registre de sa profession.
-2 Le médecin responsable doit s'assurer que :
+Art. 41(8) Médecin responsable
+1 Le médecin responsable doit s'assurer que :
 a) en son absence, son remplaçant est disponible;
-b) les personnes exerçant dans l'établissement l'une des professions visées à l'article 1 du règlement sur les professions de santé, du 22 août 2006, sont inscrites dans le registre
-de leur profession, conformément à l'article 79 de la loi;
-c) les locaux et installations ainsi que l'aménagement et l'équipement des ambulances sont conformes aux règles en vigueur.
-3 Le médecin responsable signale immédiatement au médecin cantonal toute infraction à la loi survenue dans l'institution.
-4 Tous les 2 ans, le médecin responsable remet à la direction générale de la santé une attestation stipulant que les ambulanciers et les techniciens ambulanciers de l’entreprise ont
-suivi la formation continue répondant aux critères établis par la direction générale de la santé, durant la période bisannuelle écoulée.
-Art. 42 Types d’interventions
-Les interventions sont de 2 types :
-a) intervention primaire : première prise en charge d’un patient sur le lieu même de l’événement, et le cas échéant, son transport vers un lieu approprié de soins;
-b) intervention secondaire : prise en charge d’un patient dans un établissement hospitalier et son transport vers un autre établissement hospitalier dans un but de continuité du
-traitement déjà initié.
-Art. 43 Niveaux de priorité
-1 Les interventions aussi bien primaires que secondaires sont définies par trois niveaux de priorité :
-a) priorité 1 : engagement immédiat, signaux prioritaires enclenchés pour une intervention avec probabilité d’atteinte des fonctions vitales;
-b) priorité 2 : engagement sans délai, signaux prioritaires enclenchés seulement si nécessaire à la progression, pour une intervention sans probabilité d’atteinte des fonctions
-vitales;
-c) priorité 3 : engagement sans signaux prioritaires sur demande programmée ou autorisant un délai.
-2 Les interventions de priorité 1 et de priorité 2 sont considérées comme urgentes. Les interventions de priorité 3 sont considérées comme non urgentes.
+b) les personnes du service d’ambulances exerçant l'une des professions visées à l'article 1 du règlement sur les professions de la santé, du 22 août 2006, sont inscrites dans le
+registre de leur profession, conformément à l'article 79 de la loi;
+c) les ambulanciers et les techniciens ambulanciers du service d’ambulances suivent la formation continue prescrite par les directives IAS;
+d) l'enseignement, l'évaluation et la délégation des actes médicaux sont conformes aux directives IAS;
+e) la composition des équipages est conforme aux dispositions de l'article 44;
+f) les locaux et installations ainsi que l'aménagement et l'équipement des ambulances sont conformes aux règles en vigueur;
+g) l'achat des médicaments, leur stockage et leur utilisation respectent les dispositions en vigueur.
+2 Le médecin responsable signale immédiatement au médecin cantonal toute infraction à la loi survenue dans le service d’ambulances.
+Art. 42(8) Types d’interventions
+Les interventions sont de deux types :
+a) intervention primaire (P) : premiers soins d’un patient sur le lieu même de l'événement avec, le cas échéant, son transport vers un établissement de soins;
+b) intervention secondaire (S) : prise en charge d’un patient dans un établissement de soins et son transport, dans le but de continuité du traitement déjà initié.
+Art. 43(8) Niveaux de priorité
+Les interventions primaires (P) et secondaires (S) sont différenciées par 3 niveaux de priorité, qui sont définis par les directives IAS.
 Art. 44 Composition des équipages ambulanciers
 1 La composition des équipages peut différer selon que le transport sanitaire effectué est urgent ou non.
-2 Chaque ambulance est desservie au minimum par deux personnes au bénéfice de formations reconnues par l’autorité fédérale compétente.
-3 En cas de transport urgent (priorité 1 ou priorité 2), le personnel d’une ambulance comprend deux ambulanciers diplômés.
-4 Lorsqu’un transport est planifié ou réputé non urgent (priorité 3) et que le médecin responsable du service d’ambulance donne son agrément, l’équipe soignante peut être composée
-de deux techniciens ambulanciers certifiés.
-5 La direction générale de la santé peut exceptionnellement, sur préavis favorable du médecin responsable du service d’ambulance et du directeur de l’école, autoriser un ambulancier
-ou un technicien ambulancier en formation à faire partie d’un équipage en tant qu’équipier. Ce dernier s’occupe de conduire le véhicule alors qu’un ambulancier diplômé s’occupe du
-patient durant le transport.
-6 La commission consultative de l’aide sanitaire urgente détermine le niveau de formation requis de cet équipier sur la base du cursus de formation suivi.
+2 En cas de transport primaire en priorité 1 ou 2, le personnel d'une ambulance comprend deux ambulanciers, sous réserve des dérogations prévues à l’alinéa 7. (8)
+3 En cas de transport primaire en priorité 3, le personnel comprend un ambulancier et un technicien ambulancier, sous réserve des dérogations prévues à l’alinéa 7. (8)
+4 En cas de transport secondaire en priorité 1, le personnel comprend deux ambulanciers, sous réserve des dérogations prévues à l’alinéa 7, ou un ambulancier, un technicien
+ambulancier et un infirmier spécialisé dans les soins d’urgence, l’anesthésie ou la médecine intensive provenant de l'établissement de soins.(8)
+5 En cas de transport secondaire en priorité 2, le personnel comprend un ambulancier et un technicien ambulancier, sous réserve des dérogations prévues à l’alinéa 7. (8)
+6 En cas de transport secondaire en priorité 3, le personnel comprend un technicien ambulancier et un chauffeur au bénéfice d’une formation de base dans le domaine du sauvetage
+BLS/AED (réanimation cardio-pulmonaire de base / défibrillation semi-automatique). (8)
+7 Le médecin responsable du service d’ambulances, en accord avec le directeur de l’école d’ambulanciers, peut accepter dans un équipage un étudiant ambulancier qui travaille sous
+le contrôle et la responsabilité d’un ambulancier. (8)
 
-Section 3 Locaux et équipements
-Art. 45 Aménagement et équipement des ambulances
-1 Est considéré comme ambulance, tout véhicule ou moyen de transport des services publics et des entreprises privées, destiné à assurer les secours et le transport de personnes
+Section 3(8) Autorisation et surveillance
+Art. 45(8) Ambulances
+1 L'approbation du médecin cantonal est nécessaire pour qu’un véhicule soit utilisé comme ambulance.
+2 Est considéré comme ambulance tout véhicule ou moyen de transport des services publics et des entreprises privées, destiné à assurer les secours et le transport de personnes
 malades ou accidentées, ainsi que de parturientes.
-2 La cellule sanitaire de l’ambulance est aménagée de telle sorte qu’il soit possible de faire face à toute éventualité pouvant survenir au cours du transport du patient.
-3 L’équipement des ambulances doit permettre l’application des mesures d’urgence destinées à sauver la vie du patient ou à maintenir son aptitude au transport.
-4 Le matériel minimal requis pour qu’un véhicule puisse fonctionner en tant qu’ambulance doit répondre aux directives de la direction générale de la santé selon le type de transport
-effectué.
-5 Le type de transport attribué à chaque ambulance doit être prédéfini et ne peut être modifié sans approbation de la direction générale de la santé.
-Art. 46 Autorisation et inspection annuelle
-1 Après avoir contrôlé que l’équipement sanitaire du véhicule est conforme aux règles en vigueur, la direction générale de la santé autorise pour un an son utilisation comme ambulance,
-soit pour les transports de type urgent soit pour les transports de type non urgent. Cette autorisation est notée sur la formule fournie par l’office cantonal des automobiles et de la
-navigation(4).
-2 Le renouvellement annuel de l’autorisation est subordonné à une inspection préalable de l’ambulance par la direction générale de la santé ou par une entreprise qu'elle aura
-mandatée.
-3 Lors de l’inspection, la direction générale de la santé s’assure que les appareils médicaux ont fait l’objet des contrôles de maintenance réguliers requis par l'article 20 de l’ordonnance
-sur les dispositifs médicaux, du 17 octobre 2001.
+3 La cellule sanitaire de l’ambulance est aménagée de telle sorte qu’il soit possible de faire face à toute éventualité pouvant survenir au cours du transport du patient.
+4 L’équipement des ambulances doit permettre l’application des mesures d’urgence destinées à sauver la vie du patient ou à maintenir son aptitude au transport.
+5 Le matériel minimal embarqué dans les ambulances doit répondre aux directives du médecin cantonal selon la catégorie de véhicule : type A, B ou C, correspondant aux normes
+européennes EN 1789.
+6 La catégorie de véhicule attribuée à chaque ambulance doit être prédéfinie et ne peut être modifiée sans approbation du médecin cantonal.
+Art. 46(8) Surveillance des services d’ambulances
+1 Afin de s’assurer que les conditions dont dépend l’autorisation d’exploitation sont remplies, le médecin cantonal effectue, aussi souvent que nécessaire, mais en principe une fois par
+année, une inspection du service d’ambulances.
+2 Les visites sont en principe annoncées. Elles peuvent être inopinées si la situation le requiert.
+3 Lors de l’inspection, le médecin cantonal peut contrôler, notamment, que :
+a) l’aménagement des véhicules, le matériel sanitaire et les médicaments correspondent aux directives prévues à l’article 45, alinéa 5;
+b) la composition et la qualification des équipages ambulanciers répondent aux missions qui leur sont confiées, conformément à l’article 44;
+c) les directives IAS sont respectées.
 
 Section 4 Exploitation
-Art. 47 Service de garde
-1 Tout service public ou entreprise privée d’ambulances est soumis à l’obligation d’assurer un service de garde conformément à l'article 93 de la loi.
-2 Les modalités de garde concernant les services publics et entreprises privées d’ambulances effectuant les transports sanitaires urgents sont définies par la loi relative à la qualité, la
-rapidité et l’efficacité des transports sanitaires urgents, du 29 octobre 1999.
-Art. 48 Dossier du patient
-Tout service public ou entreprise privée d’ambulances est tenu de conserver un document relatif à la prise en charge de chaque patient pour une période de dix ans, dont il fournira une
-copie non nominative à la direction générale de la santé à des fins statistiques.
+Art. 47(8) Service de garde
+1 Tout service d'ambulances est soumis à l'obligation d'assurer un service de garde conformément à l'article 93 de la loi.
+2 Les modalités de garde concernant les services d'ambulances effectuant les transports sanitaires urgents sont définies par la loi relative à la qualité, la rapidité et l'efficacité des
+transports sanitaires urgents, du 29 octobre 1999.
+Art. 48(8) Dossier du patient
+1 Tout service d’ambulances est tenu de remplir pour chaque prise en charge de patient, une fiche d’intervention pré-hospitalière IAS qui constitue le dossier du patient.
+2 Une copie anonymisée de la fiche d’intervention pré-hospitalière IAS doit être systématiquement transmise au médecin cantonal pour l’enregistrement, l'analyse et le contrôle, dans
+un délai maximum d’un mois à partir de la date d’intervention, en vue notamment de l'application de l'article 6 du règlement d'application de la loi relative à la qualité, la rapidité et
+l'efficacité des transports sanitaires urgents, du 13 juin 2001.
+
+Art. 48A(8) Médicaments
+1 Le médecin cantonal établit, tous les 2 ans, la liste des médicaments pouvant être utilisés par les services d'ambulances.
+2 Les services d'ambulances peuvent acquérir ces médicaments auprès d'un commerce de gros.
+3 Pour l'acquisition des stupéfiants, les dispositions de l'article 41 de l'ordonnance fédérale sur les stupéfiants et les substances psychotropes, du 29 mai 1996, sont applicables.
+4 Les services d'ambulances doivent produire en tout temps un document attestant l'acquisition de stupéfiants et l'usage qui en est fait, conformément à l'article 62 de l'ordonnance
+fédérale sur les stupéfiants et les substances psychotropes, du 29 mai 1996. Une comptabilité doit être tenue.
 
 Chapitre VI Institutions de lutte contre les dépendances
 Art. 49 Autorisation
 L'autorisation d'exploiter est délivrée à toute organisation de lutte contre les dépendances dont les prestations sont prises en charge par la loi fédérale sur l’assurance-maladie, du 18
 mars 1994.
-
 Art. 50 Conditions
 Une institution spécialisée dans la lutte contre les dépendances peut être autorisée :
 a) si elle est dirigée par un professionnel de la santé inscrit au registre de sa profession et qui dispose d'une formation spécifique dans ce domaine;
@@ -413,6 +419,7 @@ f) des vestiaires, des sanitaires, un deuxième lavabo. (5)
 4 Les pharmacies qui entendent procéder à des analyses médicales doivent en outre disposer d'un local pour le prélèvement et d'un local pour les analyses, qui sont munis des
 installations appropriées.
 5 Le pharmacien cantonal fixe par directive le matériel minimum à acquérir pour l'exploitation du laboratoire.
+
 Art. 61 Conditions de stockage
 Les pharmacies doivent être équipées de façon à garantir un stockage adéquat des médicaments permettant de respecter les conditions de conservation prescrites, notamment de
 température.
@@ -425,7 +432,6 @@ remise des médicaments.
 Section 4 Exploitation
 Art. 63 Service de garde
 1 L'Association des pharmacies du canton de Genève établit un plan de garde annuel et en adresse copie au pharmacien cantonal avant le début de l'année.
-
 2 Si tout pharmacien est tenu d'assurer le service de garde, seules les pharmacies faciles d'accès sont inclues dans le plan de garde.
 Art. 64 Examen et validation des ordonnances
 1 Seules des ordonnances originales peuvent être honorées.
@@ -496,6 +502,7 @@ a) dispose des locaux et des installations prévus à l’article 60, alinéa 4;
 b) compte dans son personnel un professionnel de la santé habilité à effectuer des prélèvements de sang;
 c) peut justifier d’un contrôle de qualité régulier.
 2 La requête doit être adressée au pharmacien cantonal.
+
 Art. 78 Activités relevant d'autres professions et pratiques complémentaires
 1 Il n'est pas autorisé d'exercer, dans la pharmacie, des activités relevant d'une autre profession de la santé, sauf dispositions contraires du présent règlement et l'exploitation de
 rayons d'optique et de droguerie.
@@ -507,7 +514,6 @@ Art. 79 Définition
 dispensation pour la durée du traitement.
 2 Une pharmacie d’hospitalisation à domicile ne peut pas être simultanément une pharmacie ouverte au public.
 3 Les dispositions relatives aux pharmacies sont applicables par analogie à l’exception des articles 59, 60, 63, 67, 72, 74, 76, 77 et 78.
-
 Art. 80 Conditions de l’autorisation
 L’autorisation d’exploiter une pharmacie d’hospitalisation à domicile est subordonnée aux conditions suivantes :
 a) la pharmacie est dirigée par un pharmacien responsable inscrit dans le registre des pharmaciens, qui possède soit une expérience appropriée en pharmacie hospitalière de
@@ -584,6 +590,7 @@ a) aux législations fédérales et cantonales en vigueur dans sa sphère d'acti
 b) à des documentations scientifiques récentes relatives à son activité, y compris la pharmacopée.
 
 Section 4 Exploitation
+
 Art. 90 Remise de médicaments
 1 Les droguistes peuvent remettre les médicaments dont la vente en droguerie est admise par l'institut suisse des produits thérapeutiques, soit la liste D. Ils ne peuvent pas honorer une
 ordonnance.
@@ -595,7 +602,6 @@ Art. 92(5) Contenants et étiquetage
 Tous les contenants dans lesquels des substances ou des préparations sont remises au public, ainsi que leur étiquetage, doivent être conformes aux dispositions de la pharmacopée.
 Art. 93 Stockage des produits thérapeutiques
 1 Les produits thérapeutiques sont stockés de façon à éviter toute méprise et à garantir leur qualité. Les médicaments doivent être stockés séparément de toute autre marchandise.
-
 2 Le droguiste responsable doit s’assurer de l’état de conservation des produits thérapeutiques qu’il vend ou qu’il utilise. A ce titre, il doit éliminer tout produit périmé.
 Art. 94 Limitation du libre-service
 1 La présentation en libre-service de médicaments dont la dispensation au public est réservée aux drogueries est autorisée.
@@ -656,12 +662,24 @@ celle de médecin ophtalmologue.
 Art. 106 Stockage des dispositifs médicaux
 L'opticien responsable doit s'assurer de l'état de conservation des dispositifs médicaux qu'il vend ou qu'il utilise. A ce titre, il doit éliminer tout produit périmé.
 
-Chapitre XII Dispositions finales et transitoires
-Art.107 Entrée en vigueur
+Chapitre XII(8) Sanctions
+Art. 107 (8) Sanctions
+Toute infraction au présent règlement peut faire l'objet de sanctions prévues dans la loi.
+
+Chapitre XIII(8) Dispositions finales et transitoires
+Art.108(8) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 2006.
-Art. 108 Dispositions transitoires
-Les institutions de santé au sens de l'article 100 de la loi, dont les activités n'étaient pas réglementées jusqu'alors, mais qui entendent les poursuivre, sont assujetties aux dispositions
+
+Art. 109 (8) Dispositions transitoires
+1 Les institutions de santé au sens de l'article 100 de la loi, dont les activités n'étaient pas réglementées jusqu'alors, mais qui entendent les poursuivre, sont assujetties aux dispositions
 du présent règlement dès son entrée en vigueur.
+Modifications du 8 juin 2011
+
+2 Les nouveaux services d'ambulances sont assujettis aux dispositions du présent règlement dès l'entrée en vigueur des modifications du 8 juin 2011. (8)
+3 Les médecins responsables des services d'ambulances qui sont entrés en fonction avant l'entrée en vigueur des modifications du 8 juin 2011 disposent d'un délai de 2 ans pour
+s'adapter aux nouvelles exigences.(8)
+4 Jusqu'à fin 2012, le personnel requis pour les transports secondaires en priorité 3 peut comprendre un technicien ambulancier en formation et un chauffeur au bénéfice d’une
+formation de base dans le domaine du sauvetage BLS/AED (réanimation cardio-pulmonaire de base / défibrillation semi-automatique).(8)
 
 RSG
 
@@ -671,19 +689,36 @@ K 2 05.06
 
 R sur les institutions de santé
 
-Date d'adoption
+Date
+d'adoption
 
-Entrée en vigueur
+Entrée en
+vigueur
 
 22.08.2006
 
 01.09.2006
 
+1. n.t. : 11/1c
 13.06.2007
+2. n. : 24A, 24B; n.t. : 24/b
 27.06.2007
+3. n. : (d. : 57/2 >> 57/3) 57/2; a. : 108/2
 29.09.2008
+4. n.t. : rectification selon 7C/1, B 2 05 (46/1)
 11.11.2008
+5. n. : 26/f, 26A, 34A;
 17.06.2009
+n.t. : 25/3, 27/3, 29/2, 60/3b, 70, 76/3, 92;
+a. : 60/3e (d. : 60/3f-g >> 60/3e-f)
+6. n.t. : 22
+16.03.2010
+7. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+18.05.2010
+8. n. : (d. : 39/2 >> 39/3) 39/2, 44/7, 48A, ( d. : chap. XII du titre II >> chap. XIII du titre II) chap. XII du titre II, ( d. : 107-108 >> 108-109) 107, 109/2, 109/3, 109/4; 08.06.2011
+n.t. : section 1 du chap. V du titre II, 39 (note), 40 phr. 1, 40/a, 40/c, 40/d, 40/e, 41, 42, 43, 44/2, 44/3, 44/4, 44/5, 44/6, section 3 du chap. V du titre II, 45, 46, 47,
+48;
+a. : 39/3
 
 01.07.2007
 05.07.2007
@@ -691,19 +726,8 @@ Entrée en vigueur
 11.11.2008
 25.06.2009
 
-16.03.2010
-18.05.2010
+Modifications :
 
 01.04.2010
 18.05.2010
-
-Modifications :
-1. n.t. : 11/1c
-2. n. : 24A, 24B; n.t. : 24/b
-3. n. : (d. : 57/2 >> 57/3) 57/2; a. : 108/2
-4. n.t. : rectification selon 7C/1, B 2 05 (46/1)
-5. n. : 26/f, 26A, 34A;
-n.t. : 25/3, 27/3, 29/2, 60/3b, 70, 76/3, 92;
-a. : 60/3e (d. : 60/3f-g >> 60/3e-f)
-6. n.t. : 22
-7. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+16.06.2011
