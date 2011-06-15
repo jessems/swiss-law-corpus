@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 21"
 title: "Loi sur la restauration, le débit de boissons et l’hébergement"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/173305/fr"
+version: "2011-06-16"
+source: "https://www.lexfind.ch/tolv/173306/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31228"
 format: "pdf"
 ---
@@ -54,8 +54,9 @@ Art. 4 Principe
 l'économie et de la santé(16) (ci-après : département).
 2 Cette autorisation doit être requise lors de chaque création, changement de catégorie, agrandissement et transformation d’établissement, changement d’exploitant ou modification
 des conditions de l’autorisation antérieure.
-3 Elle doit également être requise pour l’exploitation, sur domaine public ou privé, d’une terrasse saisonnière ou permanente, en plein air, couverte ou fermée, accessoire à un
-établissement. L’accord de la commune, pour les terrasses situées sur domaine public, et celui du propriétaire du terrain, pour les terrasses situées sur domaine privé, sont réservés.(4)
+3 L'exploitation, sur domaine public ou privé, d'une terrasse saisonnière ou permanente, en plein air, couverte ou fermée, accessoire à un établissement, nécessite l'accord de la
+commune concernée pour les terrasses situées sur domaine public, respectivement l'accord du propriétaire du terrain pour les terrasses situées sur domaine privé. Les communes
+fixent les horaires des terrasses dans le respect des horaires prévus par la présente loi. (17)
 Art. 5 Conditions relatives à l’exploitant
 1 L’autorisation d’exploiter est délivrée à condition que le requérant :
 a) soit de nationalité suisse ou bénéficie d’un permis d’établissement;
@@ -94,7 +95,6 @@ d’une catégorie et d’une superficie déterminées à l’endroit d’implan
 charges et conditions.
 
 Chapitre III Certificat de capacité
-
 Art. 9 Principe
 1 L’obtention du certificat de capacité prévue à l’article 5, alinéa 1, lettre c, est subordonnée à la réussite d’examens organisés par le département, aux fins de vérifier que les candidats
 à l’exploitation d’établissements possèdent les connaissances nécessaires au regard des buts poursuivis par la loi.
@@ -165,9 +165,9 @@ d’exploitation jusqu’à 2 h dans les nuits du vendredi au samedi et du samed
 Sur demande de l’exploitant, le département peut prolonger l’horaire d’exploitation jusqu’à 2 h, quel que soit le jour de la semaine, pour autant que l’établissement assure un
 service de restauration chaude.
 Les autorisations de prolongation d’horaire sont annuelles, trimestrielles, mensuelles ou ponctuelles.
+
 B Les cantines sont soumises à un horaire d’exploitation fixé de cas en cas par le département en fonction des périodes d’activité de l’entreprise ou de la collectivité dont elles
 dépendent.
-
 C Les cercles sont soumis à un horaire fixé de cas en cas par le département en fonction du but de l’association et des intérêts de ses membres.
 D Les clubs sportifs sont soumis à un horaire fixé de cas en cas par le département en fonction des intérêts des utilisateurs des installations sportives, dans les limites de 6 h à 1 h.
 Des dérogations à ces limites peuvent être accordées si les intérêts des utilisateurs des installations sportives le commandent.
@@ -241,9 +241,9 @@ Art. 32 Nom et enseigne
 3 Il ne peut être donné par l’établissement qu’un seul nom et qu’une seule enseigne, qui ne doivent pas être susceptibles d’induire le public en erreur sur la catégorie à laquelle
 appartient l’établissement. Les dispositions fédérales sur les enseignes sont en outre réservées.
 4 Tout changement de nom ou d’enseigne doit être annoncé au département.
+
 Art. 33 Noms du propriétaire et de l’exploitant
 Le propriétaire et l’exploitant sont tenus de faire figurer leurs noms sur la porte de l’établissement.
-
 Art. 34 Accès et communications intérieures
 1 Toutes les salles d’un même établissement doivent être aisément accessibles à la clientèle et présenter les caractéristiques de la catégorie à laquelle il appartient.
 2 En principe, il ne doit pas y avoir de communications intérieures accessibles à la clientèle entre les établissements de même catégorie ou de catégorie différente. Le cas
@@ -316,7 +316,6 @@ Art. 54(4) Renvoi
 Le propriétaire est soumis aux obligations prévues par les articles 19, 20 et 20A de la présente loi.
 
 Chapitre III Obligations de l’exploitant
-
 Art. 55 Renvoi
 1 L’exploitant est soumis aux obligations prévues par les articles 21, 22, 24, 25, 26, 27, 33, 35, 36, 48 et 49 de la présente loi.
 2 Tout établissement voué à l’hébergement doit avoir un nom et une enseigne auxquels s’appliquent l’article 32, alinéas 3 et 4 de la présente loi.
@@ -391,7 +390,6 @@ l’ordre public, notamment la sécurité, la moralité et la tranquillité publ
 
 Chapitre II Sanctions administratives
 Art. 70 Suspension et retrait de l’autorisation d’exploiter
-
 1 En cas d’infraction à la législation ou aux conditions particulières de l’autorisation, le département peut, en tenant compte de la gravité de l’infraction ou de sa réitération, prononcer
 les sanctions suivantes à l’encontre de l’exploitant :
 a) la suspension de l’autorisation d’exploiter pour une durée de 10 jours à 6 mois;
@@ -595,6 +593,7 @@ a. : section 1 du chap. V du titre II (39-47), section 2 du chap. V du titre II,
 14. n.t. : 5/2, 7/2a
 15. a. : 49/1c
 16. n.t. : rectification selon 7C/1, B 2 05 (4/1)
+17. n.t. : 4/3
 
 01.01.1997
 
@@ -610,6 +609,7 @@ a. : section 1 du chap. V du titre II (39-47), section 2 du chap. V du titre II,
 24.01.2008
 27.08.2009
 18.05.2010
+18.03.2011
 
 25.06.1994
 01.01.1996
@@ -623,3 +623,4 @@ a. : section 1 du chap. V du titre II (39-47), section 2 du chap. V du titre II,
 01.07.2008
 01.01.2011
 18.05.2010
+16.06.2011
