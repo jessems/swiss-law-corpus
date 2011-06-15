@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 12"
 title: "Loi instituant une Cour des comptes"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/178643/fr"
+version: "2011-06-16"
+source: "https://www.lexfind.ch/tolv/178646/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31726"
 format: "pdf"
 ---
@@ -51,8 +51,8 @@ h) le secrétariat général de l’Assemblée constituante. (4)
 
 Chapitre II Organisation
 Art. 4 Composition
-1 La Cour des comptes est une institution autonome et indépendante composée de 3 magistrats à plein tempset de 3 suppléants élus par le Conseil général pour des périodes de 6 ans.
-Avant d’entrer en fonction, ils prêtent le serment suivant devant le Grand Conseil :
+1 La Cour des comptes est une institution autonome et indépendante composée de 3 magistrats à plein temps et de 3 suppléants élus par le Conseil général pour des périodes de 6
+ans. Avant d’entrer en fonction, ils prêtent le serment suivant devant le Grand Conseil :
 « Je jure ou je promets solennellement d’être fidèle à la République et canton de Genève, de prendre pour seuls guides dans l’exercice de mes fonctions les intérêts de la
 République selon les lumières de ma conscience, de rester strictement attaché aux prescriptions de la constitution et des lois et de ne jamais perdre de vue que mes attributions
 ne sont qu’une délégation de la suprême autorité du peuple; de remplir avec dévouement les devoirs de la charge à laquelle je suis appelé;
@@ -107,6 +107,12 @@ e) se rendre dans les locaux de l’entité contrôlée pour procéder à des in
 2 La Cour des comptes informe le conseiller d’Etat, en tant qu’autorité hiérarchique ou de surveillance de l’une des entités mentionnées à l’article 3, de l’ouverture d’une procédure de
 contrôle au sein de celle-ci.
 3 Les personnes astreintes au secret de fonction sont déliées de celui-ci à l'égard de la Cour des comptes.
+Art. 7A (7) Obligation de collaborer et de renseigner
+1 Tout magistrat, fonctionnaire ou collaborateur des entités contrôlées, quel que soit son niveau hiérarchique et son statut, doit prêter appui à la Cour des comptes lors des contrôles
+effectués, en particulier en lui fournissant tous les renseignements ou documents, ainsi qu’en accordant un droit d’accès aux données, sous réserve des dispositions relatives à la
+protection des données (LIPAD).
+2 Tout collaborateur des entités contrôlées qui ne respecte pas l’obligation de collaborer avec la Cour des comptes est réputé avoir failli à ses devoirs de fonction et s’expose à des
+sanctions en fonction des dispositions légales qui lui sont applicables.
 Art. 8 Contrôle
 1 Le contrôle des entités concernées est exercé conformément aux dispositions de l'article 174A, alinéa 1, de la constitution de la République et canton de Genève, du 24 mai 1847, de
 manière à vérifier :
@@ -159,6 +165,7 @@ Entrée en vigueur
 29.01.2010
 31.08.2010
 26.09.2010
+14.04.2011
 
 01.01.2006
 —
@@ -167,6 +174,7 @@ Entrée en vigueur
 19.10.2010
 31.08.2010
 01.01.2011
+16.06.2011
 
 Modifications et commentaire :
 1. n.t. : 3/g
@@ -176,3 +184,4 @@ a. ad 4/2a : refus de la garantie par l’Assemblée fédérale, selon arrêté 
 4. n. : 3/h; n.t. : 1/1 phr. 1
 5. n.t. : rectification selon 7C/1, B 2 05 (6/4a, 6/5)
 6. n.t. : 10/1
+7. n. : 7A
