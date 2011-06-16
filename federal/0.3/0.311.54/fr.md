@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convention des Nations Unies du 15 novembre 2000 contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2010-03-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20100317/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20100317-fr-pdf-a.pdf"
+version: "2011-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20110617/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20110617-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Entrée en vigueur pour la Suisse le 26 novembre 2006
 
 Art. 1
 
-mars 2010)
+juin 2011)
 
 Objet
 
@@ -1707,7 +1707,7 @@ gouvernements respectifs, ont signé la présente Convention.
 
 Répression de certains délits
 
-Champ d’application le 17 mars 20102
+Champ d’application le 17 juin 20112
 Etats parties
 
 Ratification
@@ -1906,6 +1906,7 @@ Entrée en vigueur
 2004
 2003
 
+RO 2006 5892, 2007 3751 5193, 2008 4057, 2010 1525 et 2011 3309.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -1939,16 +1940,22 @@ France
 Gabon
 Gambie
 Géorgie
+Grèce*
 Grenade
 Guatemala
 Guinée
 Guinée-Bissau
 Guinée équatoriale
 Guyana
+Haïti
 Honduras
 Hongrie
+îles Marshall
+Inde*
 Indonésie*
 Iraq
+Irlande
+Islande
 Israël*
 Italie
 Jamaïque
@@ -1957,9 +1964,6 @@ Kazakhstan
 Kenya
 Kirghizistan
 Kiribati
-Koweït
-Laos*
-Lesotho
 
 28 octobre
 24 juillet
@@ -1980,16 +1984,22 @@ Lesotho
 15 décembre
 5 mai
 5 septembre
+11 janvier
 21 mai
 25 septembre
 9 novembre
 10 septembre
 7 février
 14 septembre
+19 avril
 2 décembre
 22 décembre
+5 novembre
+5 mai
 20 avril
 17 mars
+17 juin
+13 mai
 27 décembre
 2 août
 29 septembre
@@ -1998,9 +2008,6 @@ Lesotho
 16 juin
 2 octobre
 15 septembre
-12 mai
-26 septembre
-24 septembre
 
 Entrée en vigueur
 
@@ -2023,16 +2030,22 @@ Entrée en vigueur
 2004 A
 2003
 2006
+2011
 2004 A
 2003
 2004 A
 2007
 2003
 2004 A
+2011
 2003
 2006
+2010 A
+2011
 2009
 2008 A
+2010
+2010
 2006
 2006
 2003
@@ -2041,9 +2054,6 @@ Entrée en vigueur
 2004 A
 2003
 2005 A
-2006
-2003 A
-2003
 
 27 novembre
 29 septembre
@@ -2064,16 +2074,22 @@ Entrée en vigueur
 14 janvier
 29 septembre
 5 octobre
+10 février
 20 juin
 25 octobre
 9 décembre
 10 octobre
 29 septembre
 14 octobre
+19 mai
 1er janvier
 21 janvier
+5 décembre
+4 juin
 20 mai
 16 avril
+17 juillet
+12 juin
 26 janvier
 1er septembre
 29 octobre
@@ -2082,9 +2098,6 @@ Entrée en vigueur
 16 juillet
 1er novembre
 15 octobre
-11 juin
-26 octobre
-24 octobre
 
 2005
 2003
@@ -2105,16 +2118,22 @@ Entrée en vigueur
 2005
 2003
 2006
+2011
 2004
 2003
 2004
 2007
 2003
 2004
+2011
 2004
 2007
+2010
+2011
 2009
 2008
+2010
+2010
 2007
 2006
 2003
@@ -2123,9 +2142,6 @@ Entrée en vigueur
 2004
 2003
 2005
-2006
-2003
-2003
 
 33
 
@@ -2140,6 +2156,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Koweït
+Laos*
+Lesotho
 Lettonie
 Liban
 Libéria
@@ -2179,9 +2198,11 @@ Panama*
 Paraguay
 Pays-Basc
 Aruba
-Pérou
-Philippines
+Curaçao
 
+12 mai
+26 septembre
+24 septembre
 7 décembre
 5 octobre
 22 septembre
@@ -2221,13 +2242,15 @@ Philippines
 22 septembre
 26 mai
 18 janvier
-23 janvier
-28 mai
+9 septembre
 
 34
 
 Entrée en vigueur
 
+2006
+2003 A
+2003
 2001
 2005
 2004 A
@@ -2267,9 +2290,11 @@ Entrée en vigueur
 2004
 2004
 2007
-2002
-2002
+2010
 
+11 juin
+26 octobre
+24 octobre
 29 septembre
 4 novembre
 22 octobre
@@ -2309,9 +2334,11 @@ Entrée en vigueur
 22 octobre
 25 juin
 18 janvier
-29 septembre
-29 septembre
+9 septembre
 
+2006
+2003
+2003
 2003
 2005
 2004
@@ -2351,8 +2378,7 @@ Entrée en vigueur
 2004
 2004
 2007
-2003
-2003
+2010
 
 0.311.54
 
@@ -2365,6 +2391,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Sint Maarten
+Pérou
+Philippines
 Pologne
 Portugal
 Qatar*
@@ -2377,6 +2406,8 @@ Iles Falkland
 Russie*
 Rwanda
 Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Vincent-et-les Grenadines
 Sao Tomé-et-Principe
 Sénégal
 Serbie
@@ -2403,8 +2434,10 @@ Ukraine*
 Union européenne
 Uruguay
 Vanuatu
-Venezuela*
 
+9 septembre
+23 janvier
+28 mai
 12 novembre
 10 mai
 10 mars
@@ -2417,6 +2450,8 @@ Venezuela*
 26 mai
 26 septembre
 21 mai
+20 juillet
+29 octobre
 12 avril
 27 octobre
 6 septembre
@@ -2443,10 +2478,12 @@ Venezuela*
 21 mai
 4 mars
 4 janvier
-13 mai
 
 Entrée en vigueur
 
+2010
+2002
+2002
 2001
 2004
 2008 A
@@ -2459,6 +2496,8 @@ Entrée en vigueur
 2004
 2003
 2004
+2010
+2010
 2006 A
 2003
 2001
@@ -2485,8 +2524,10 @@ Entrée en vigueur
 2004
 2005
 2006 A
-2002
 
+9 septembre
+29 septembre
+29 septembre
 29 septembre
 9 juin
 9 avril
@@ -2499,6 +2540,8 @@ Entrée en vigueur
 25 juin
 26 octobre
 20 juin
+19 août
+28 novembre
 12 mai
 26 novembre
 29 septembre
@@ -2525,8 +2568,10 @@ Entrée en vigueur
 20 juin
 3 avril
 3 février
-29 septembre
 
+2010
+2003
+2003
 2003
 2004
 2008
@@ -2539,6 +2584,8 @@ Entrée en vigueur
 2004
 2003
 2004
+2010
+2010
 2006
 2003
 2003
@@ -2565,7 +2612,6 @@ Entrée en vigueur
 2004
 2005
 2006
-2003
 
 35
 
@@ -2580,10 +2626,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Venezuela*
 Yémen*
 Zambie
 Zimbabwe
 
+13 mai
 8 février
 24 avril
 12 décembre
@@ -2596,14 +2644,17 @@ c
 
 Entrée en vigueur
 
+2002
 2010
 2005 A
 2007
 
+29 septembre
 10 mars
 24 mai
 11 janvier
 
+2003
 2010
 2005
 2008
