@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Convention du 29 mai 1993 sur la protection des enfants et la coopération en matière d'adoption internationale (avec liste)"
 lang: "fr"
-version: "2010-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20100210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20100210-fr-pdf-a.pdf"
+version: "2011-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20110621/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20110621-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 22 juin 20011
 Instrument de ratification déposé par la Suisse le 24 septembre 2002
 Entrée en vigueur pour la Suisse le 1er janvier 2003
 
-(Etat le 10
+(Etat le 21
 
-février 2010)
+juin 2011)
 
 Les Etats signataires de la présente Convention,
 reconnaissant que, pour l’épanouissement harmonieux de sa personnalité, l’enfant
@@ -114,7 +114,7 @@ requis pour l’adoption ont été entourées des conseils nécessaires et
 dûment informées sur les conséquences de leur consentement, en particulier sur le maintien ou la rupture, en raison d’une adoption, des liens
 de droit entre l’enfant et sa famille d’origine,
 
-Protection des enfants et coopération en matière d’adoption – Conv.
+Protection des enfants et coopération en matière d’adoption. Conv.
 
 2.
 3.
@@ -226,7 +226,7 @@ Peuvent seuls bénéficier de l’agrément et le conserver les organismes qui d
 
 4
 
-Protection des enfants et coopération en matière d’adoption – Conv.
+Protection des enfants et coopération en matière d’adoption. Conv.
 
 0.211.221.311
 
@@ -338,7 +338,7 @@ conditions de l’art. 17 ont été remplies.
 s’effectue en toute sécurité, dans des conditions appropriées et, si possible, en compagnie des parents adoptifs ou des futurs parents adoptifs.
 6
 
-Protection des enfants et coopération en matière d’adoption – Conv.
+Protection des enfants et coopération en matière d’adoption. Conv.
 
 0.211.221.311
 
@@ -448,7 +448,7 @@ des droits équivalents à ceux résultant d’une adoption produisant cet effet
 chacun de ces Etats.
 8
 
-Protection des enfants et coopération en matière d’adoption – Conv.
+Protection des enfants et coopération en matière d’adoption. Conv.
 
 0.211.221.311
 
@@ -543,7 +543,7 @@ de cet Etat vise le système de droit désigné par le droit de celui-ci.
 
 10
 
-Protection des enfants et coopération en matière d’adoption – Conv.
+Protection des enfants et coopération en matière d’adoption. Conv.
 
 0.211.221.311
 
@@ -626,7 +626,7 @@ adressée par écrit au dépositaire.
 
 12
 
-Protection des enfants et coopération en matière d’adoption – Conv.
+Protection des enfants et coopération en matière d’adoption. Conv.
 
 0.211.221.311
 
@@ -738,7 +738,7 @@ Telefax 061 267 84 94
 
 Droit civil
 
-Protection des enfants et coopération en matière d’adoption – Conv.
+Protection des enfants et coopération en matière d’adoption. Conv.
 
 0.211.221.311
 
@@ -839,7 +839,7 @@ Telefax 052 632 77 85
 
 Droit civil
 
-Protection des enfants et coopération en matière d’adoption – Conv.
+Protection des enfants et coopération en matière d’adoption. Conv.
 
 0.211.221.311
 
@@ -929,11 +929,11 @@ Telefax 043 259 96 08
 
 Droit civil
 
-Protection des enfants et coopération en matière d’adoption – Conv.
+Protection des enfants et coopération en matière d’adoption. Conv.
 
 0.211.221.311
 
-Champ d’application le 10 février 20104
+Champ d’application le 21 juin 20114
 Etats parties
 
 Ratification
@@ -943,7 +943,7 @@ Afrique du Sud
 Albanie
 Allemagne*
 Andorre*
-Arméniea *
+Arménie *
 Australie*
 Autriche*
 Azerbaïdjan*
@@ -955,8 +955,9 @@ Brésil*
 Bulgarie*
 Burkina Faso*
 Burundi
-Cambodgeb
+Cambodgea
 Canada*
+Cap-Vert
 Chili
 Chine*
 Chypre*
@@ -975,10 +976,8 @@ Finlande
 France*
 Géorgie
 Grèce*
-Guatemalac
-Guinéed
-Hongrie*
-Inde
+Guatemalab
+Guinéec
 
 21 août
 12 septembre
@@ -998,6 +997,7 @@ Inde
 15 octobre
 6 avril
 19 décembre
+4 septembre
 13 juillet
 16 septembre
 20 février
@@ -1018,8 +1018,6 @@ Inde
 2 septembre
 26 novembre
 21 octobre
-6 avril
-6 juin
 
 4
 
@@ -1043,6 +1041,7 @@ Entrée en vigueur
 1998 A
 2007 A
 1996
+2009 A
 1999
 2005
 1995
@@ -1063,8 +1062,6 @@ Entrée en vigueur
 2009
 2002 A
 2003 A
-2005
-2003
 
 1er décembre
 1er janvier
@@ -1084,6 +1081,7 @@ Entrée en vigueur
 1er février
 1er août
 1er avril
+1er janvier
 1er novembre
 1er janvier
 1er juin
@@ -1104,8 +1102,6 @@ Entrée en vigueur
 1er janvier
 1er mars
 1er février
-1er août
-1er octobre
 
 2003
 2001
@@ -1125,6 +1121,7 @@ Entrée en vigueur
 1999
 2007
 1997
+2010
 1999
 2006
 1995
@@ -1145,9 +1142,8 @@ Entrée en vigueur
 2010
 2003
 2004
-2005
-2003
 
+RO 2006 1655, 2008 1635, 2010 937 et 2011 3297.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -1162,9 +1158,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Hongrie*
+Inde
+Irlande
 Islande
 Israël
 Italie*
+Kazakhstan
 Kenya
 Lettonie*
 Liechtenstein*
@@ -1202,9 +1202,13 @@ Suède*
 Suisse*
 Thaïlande
 
+6 avril
+6 juin
+28 juillet
 17 janvier
 3 février
 18 janvier
+9 juillet
 12 février
 9 août
 26 janvier
@@ -1246,9 +1250,13 @@ Thaïlande
 
 Entrée en vigueur
 
+2005
+2003
+2010
 2000 A
 1999
 2000
+2010 A
 2007 A
 2002
 2009 A
@@ -1286,9 +1294,13 @@ Entrée en vigueur
 2002
 2004
 
+1er août
+1er octobre
+1er novembre
 1er mai
 1er juin
 1er mai
+1er novembre
 1er juin
 1er décembre
 1er mai
@@ -1326,9 +1338,13 @@ Entrée en vigueur
 1er janvier
 1er août
 
+2005
+2003
+2010
 2000
 1999
 2000
+2010
 2007
 2002
 2009
@@ -1366,17 +1382,19 @@ Entrée en vigueur
 2003
 2004
 
-Protection des enfants et coopération en matière d’adoption – Conv.
+Protection des enfants et coopération en matière d’adoption. Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Togo
 Turquie
 Uruguay
 Venezuela*
 
+12 octobre
 27 mai
 3 décembre
 10 janvier
@@ -1386,20 +1404,24 @@ Venezuela*
 a
 b
 c
-d
 
 0.211.221.311
 
 Entrée en vigueur
 
+2009 A
 2004
 2003
 1997
 
-1er septembre 2004
+1er février
+1er septembre
 1er avril
-2004
 1er mai
+
+2010
+2004
+2004
 1997
 
 Réserves et déclarations.
@@ -1408,7 +1430,6 @@ RO. Les textes en français et en anglais pourront être consultés à l’adres
 de la Conférence de la Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la
 Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
-L’adhésion de l’Arménie n’a pas été acceptée par les Pays-Bas.
 L’adhésion du Cambodge n’a pas été accéptée par l’Allemagne, les Pay-Bas et
 le Royaume-Uni.
 L’adhésion du Guatemala n’a pas été acceptée par l’Allemagne, le Canada, l’Espagne,

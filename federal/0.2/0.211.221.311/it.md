@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Convenzione del 29 maggio 1993 sulla protezione dei minori e sulla cooperazione in materia di adozione internazionale (Elenco)"
 lang: "it"
-version: "2010-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20100210/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20100210-it-pdf-a.pdf"
+version: "2011-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20110621/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20110621-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 22 giugno 20012
 Ratificata dalla Svizzera con strumento depositato il 24 settembre 2002
 Entrata in vigore per la Svizzera il 1° gennaio 2003
 
-(Stato 10 febbraio 2010)
+(Stato 21 giugno 2011)
 
 Gli Stati firmatari della presente Convenzione,
 riconoscendo che, per lo sviluppo armonioso della sua personalità, il minore deve
@@ -925,7 +925,7 @@ Diritto civile
 Protezione dei minori e cooperazione
 in materia di adozione internazionale. Conv.
 
-Campo di applicazione il 10 febbraio 20105
+Campo di applicazione il 21 giugno 20115
 Stati partecipanti
 
 Ratifica
@@ -933,7 +933,7 @@ Adesione (A)
 
 Albania
 Andorra*
-Armeniaa *
+Armenia*
 Australia*
 Austria*
 Azerbaigian*
@@ -945,8 +945,9 @@ Brasile*
 Bulgaria*
 Burkina Faso*
 Burundi
-Cambogiab
+Cambogiaa
 Canada*
+Capo Verde
 Ceca, Repubblica
 Cile
 Cina*
@@ -955,8 +956,8 @@ Colombia*
 Costa Rica
 Cuba
 Danimarca*
-Isole Faeröer
 Groenlandia
+Isole Faeröer
 Dominicana, Repubblica
 Ecuador
 El Salvador*
@@ -966,8 +967,8 @@ Finlandia
 Francia*
 Georgia
 Germania*
-Guatemalac
 Grecia*
+Guatemalab
 
 12 settembre
 3 gennaio
@@ -985,6 +986,7 @@ Grecia*
 15 ottobre
 6 aprile
 19 dicembre
+4 settembre
 11 febbraio
 13 luglio
 16 settembre
@@ -993,8 +995,8 @@ Grecia*
 30 ottobre
 20 febbraio
 2 luglio
-15 dicembre
 4 settembre
+15 dicembre
 22 novembre
 7 settembre
 17 novembre
@@ -1004,8 +1006,8 @@ Grecia*
 30 giugno
 9 aprile
 22 novembre
-26 novembre
 2 settembre
+26 novembre
 
 5
 
@@ -1027,6 +1029,7 @@ Entrata in vigore
 1998 A
 2007 A
 1996
+2009 A
 2000
 1999
 2005
@@ -1035,8 +1038,8 @@ Entrata in vigore
 1995
 2007
 1997
-2006
 2009
+2006
 2006 A
 1995
 1998
@@ -1046,8 +1049,8 @@ Entrata in vigore
 1998
 1999 A
 2001
-2002 A
 2009
+2002 A
 
 1° gennaio 2001
 1° maggio
@@ -1074,6 +1077,7 @@ Entrata in vigore
 2007
 1° aprile
 1997
+1° gennaio 2010
 1° giugno
 2000
 1° novembre 1999
@@ -1085,9 +1089,9 @@ Entrata in vigore
 1° giugno
 2007
 1° novembre 1997
+1° gennaio 2010
 1° aprile
 2007
-1° gennaio 2010
 1° marzo
 2007
 1° gennaio 1996
@@ -1104,10 +1108,11 @@ Entrata in vigore
 1999
 1° marzo
 2002
+1° gennaio 2010
 1° marzo
 2003
-1° gennaio 2010
 
+RU 2006 1655, 2008 1635, 2010 937 e 2011 3297.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -1122,11 +1127,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Guinead
+Guineac
 India
+Irlanda
 Islanda
 Israele
 Italia*
+Kazakistan
 Kenya
 Lettonia*
 Liechtenstein*
@@ -1163,13 +1170,16 @@ Sudafrica
 Svezia*
 Svizzera*
 Thailandia
+Togo
 Turchia
 
 21 ottobre
 6 giugno
+28 luglio
 17 gennaio
 3 febbraio
 18 gennaio
+9 luglio
 12 febbraio
 9 agosto
 26 gennaio
@@ -1206,6 +1216,7 @@ Turchia
 28 maggio
 24 settembre
 29 aprile
+12 ottobre
 27 maggio
 
 22
@@ -1214,9 +1225,11 @@ Entrata in vigore
 
 2003 A
 2003
+2010
 2000 A
 1999
 2000
+2010 A
 2007 A
 2002
 2009 A
@@ -1253,17 +1266,20 @@ Entrata in vigore
 1997
 2002
 2004
+2009 A
 2004
 
 1° febbraio 2004
 1° ottobre
 2003
+1° novembre 2010
 1° maggio
 2000
 1° giugno
 1999
 1° maggio
 2000
+1° novembre 2010
 1° giugno
 2007
 1° dicembre 2002
@@ -1319,6 +1335,7 @@ Entrata in vigore
 1° gennaio 2003
 1° agosto
 2004
+1° febbraio 2010
 1° settembre 2004
 
 0.211.221.311
@@ -1344,7 +1361,6 @@ Venezuela*
 a
 b
 c
-d
 
 Entrata in vigore
 
@@ -1365,12 +1381,11 @@ Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della
 Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
 dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-L’adesione dell’Armenia non è stata accettata dai Paesi Bassi.
 L’adesione della Cambogia non è stata accettata dalla Germania, dai Paesi Bassi e dal
 Regno Unito.
 L’adesione del Guatemala non è stata accettata dal Canada, dalla Germania, dai Paesi
 Bassi, dal Regno Unito e dalla Spagna.
-L’adesione della Guinea non è stata accettata dalla Germania
+L’adesione della Guinea non è stata accettata dalla Germania.
 
 Dichiarazioni
 Svizzera
