@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Übereinkommen vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der Internationalen Adoption (mit Verzeichnis)"
 lang: "de"
-version: "2010-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20100210/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20100210-de-pdf-a.pdf"
+version: "2011-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20110621/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20110621-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20012
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. September 2002
 In Kraft getreten für die Schweiz am 1. Januar 2003
 
-(Stand am 10. Februar 2010)
+(Stand am 21. Juni 2011)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der Erkenntnis, dass das Kind zur vollen und harmonischen Entfaltung seiner
@@ -717,7 +717,7 @@ Telefax 071 353 64 59
 5
 
 Die Übersicht über die zentralen und die zuständigen Behörden wird in der AS nicht
-veröffentlicht. Die französische und englische Übersicht kann auf der Internet-Seite der
+veröffentlicht. Die französische und englische Übersicht kann auf der Internetseite der
 Haager Konferenz:
 http://www.hcch.net/index_fr.php?act=conventions.authorities&cid=69 eingesehen oder
 bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
@@ -948,7 +948,7 @@ der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
-Geltungsbereich am 10. Februar 20106
+Geltungsbereich am 21. Juni 20116
 Vertragsstaaten
 
 Ratifikation
@@ -958,7 +958,7 @@ Inkrafttreten
 
 Albanien
 Andorra*
-Armenien* a
+Armenien*
 Aserbaidschan*
 Australien*
 Belarus*
@@ -984,17 +984,16 @@ Finnland
 Frankreich*
 Georgien
 Griechenland*
-Guatemalab
-Guineac
+Guatemalaa
+Guineab
 Indien
+Irland
 Island
 Israel
 Italien*
-Kambodschad
+Kambodschac
 Kanada*
-Kenia
-Kolumbien*
-Kuba
+Kap Verde
 
 12. September 2000
 3. Januar
@@ -1047,6 +1046,8 @@ Kuba
 2003 B
 6. Juni
 2003
+28. Juli
+2010
 17. Januar
 2000 B
 3. Februar
@@ -1056,12 +1057,7 @@ Kuba
 6. April
 2007 B
 19. Dezember 1996
-12. Februar
-2007 B
-13. Juli
-1998
-20. Februar
-2007 B
+4. September 2009 B
 
 1. Januar
 2001
@@ -1119,6 +1115,7 @@ Kuba
 2004
 1. Oktober
 2003
+1. November 2010
 1. Mai
 2000
 1. Juni
@@ -1129,14 +1126,12 @@ Kuba
 2007
 1. April
 1997
-1. Juni
-2007
-1. November 1998
-1. Juni
-2007
+1. Januar
+2010
 
 6
 
+AS 2006 1655, 2008 1635, 2010 937 und 2011 3297.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
 
@@ -1153,6 +1148,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kasachstan
+Kenia
+Kolumbien*
+Kuba
 Lettland*
 Liechtenstein*
 Litauen
@@ -1160,8 +1159,8 @@ Luxemburg*
 Madagaskar
 Mali
 Malta
-Mazedonien
 Mauritius
+Mazedonien
 Mexiko*
 Moldau
 Monaco
@@ -1187,6 +1186,7 @@ Spanien*
 Sri Lanka*
 Südafrika
 Thailand
+Togo
 Tschechische Republik
 Türkei
 Ungarn*
@@ -1194,6 +1194,14 @@ Uruguay
 Venezuela*
 Vereinigte Staaten*
 
+9. Juli
+2010 B
+12. Februar
+2007 B
+13. Juli
+1998
+20. Februar
+2007 B
 9. August
 2002
 26. Januar
@@ -1208,8 +1216,8 @@ Vereinigte Staaten*
 2006 B
 13. Oktober
 2004 B
-23. Dezember 2008 B
 28. September 1998 B
+23. Dezember 2008 B
 14. September 1994
 10. April
 1998 B
@@ -1253,6 +1261,8 @@ Vereinigte Staaten*
 2003 B
 29. April
 2004
+12. Oktober
+2009 B
 11. Februar
 2000
 27. Mai
@@ -1264,6 +1274,12 @@ Vereinigte Staaten*
 1997
 12. Dezember 2007
 
+1. November 2010
+1. Juni
+2007
+1. November 1998
+1. Juni
+2007
 1. Dezember 2002
 1. Mai
 2009
@@ -1274,10 +1290,10 @@ Vereinigte Staaten*
 1. September 2006
 1. Februar
 2005
-1. April
-2009
 1. Januar
 1999
+1. April
+2009
 1. Mai
 1995
 1. August
@@ -1322,6 +1338,8 @@ Vereinigte Staaten*
 1. Dezember 2003
 1. August
 2004
+1. Februar
+2010
 1. Juni
 2000
 1. September 2004
@@ -1357,7 +1375,6 @@ Zypern*
 a
 b
 c
-d
 
 0.211.221.311
 
@@ -1375,10 +1392,9 @@ Inkrafttreten
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Der Beitritt Armeniens wurde durch die Niederlande nicht angenommen.
 Der Beitritt Guatemalas wurde durch Kanada, Deutschland, den Niederlande, Spanien
 und Vereinigtes Königreich nicht angenommen.
 Der Beitritt Guineas wurde durch Deutschland nicht angenommen.
