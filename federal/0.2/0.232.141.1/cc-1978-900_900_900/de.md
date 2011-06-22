@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/900_900_900"
 title: "Vertrag vom 19. Juni 1970 über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (PCT)"
 short: "PCT"
 lang: "de"
-version: "2009-03-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20090330/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20090330-de-pdf-a.pdf"
+version: "2011-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20110623/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20110623-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 29. November 19762
 Schweizerische Ratifikationsurkunde hinterlegt am 14. September 1977
 In Kraft getreten für die Schweiz am 24. Januar 1978
 
-(Stand am 6. Juni 2009)
+(Stand am 23. Juni 2011)
 
 Die Vertragsstaaten,
 In dem Wunsch, einen Beitrag für den Fortschritt von Wissenschaft und Technik zu
@@ -107,7 +107,7 @@ Anmeldung;
 SR 0.232.01/.04
 SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -208,7 +208,7 @@ betreffenden Vertrag seine Anmeldung nicht auf einzelne der Vertragsstaaten des 
 
 SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -312,7 +312,7 @@ SR 0.232.01/.04
 SR 0.232.01
 SR 0.232.01/.04
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -421,7 +421,7 @@ Bestimmte Mängel der internationalen Anmeldung
 SR 0.232.01/.04
 SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 i)
 ii)
@@ -528,7 +528,7 @@ Recherchenbehörden.
 
 SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -630,7 +630,7 @@ einmal die Ansprüche der internationalen Anmeldung durch Einreichung von Ände1
 
 SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -727,7 +727,7 @@ Fassung gemäss Ziff. I der Änderung vom 3. Okt. 2001, in Kraft seit 1. April 2
 (AS 2005 1507).
 Bestimmung geändert am 1. Jan. 1985 (AS 1984 1538).
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 Art. 23
 
@@ -840,7 +840,7 @@ SR 0.232.141.11
 SR 0.232.141.11
 SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -928,7 +928,7 @@ veröffentlichten internationalen Anmeldung erhalten hat. Das genannte Amt verö
 
 SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 Art. 30
 
@@ -1018,7 +1018,7 @@ benachrichtigen.
 
 SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 Art. 32
 
@@ -1123,7 +1123,7 @@ Kommt der Anmelder der in Buchstabe a genannten Aufforderung nicht innerhalb der
 
 SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -1222,7 +1222,7 @@ Das Internationale Büro unterrichtet jedes betroffene ausgewählte Amt und
 die mit der internationalen vorläufigen Prüfung beauftragte Behörde von der
 Zurücknahme.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -1328,7 +1328,7 @@ von Unterlagen zur Verfügung stellt, die sich auf die Prüfung der gleichen int
 
 SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -1439,7 +1439,7 @@ internationalen Recherchenbehörde und der zuständigen mit der internationalen 
 SR 0.232.141.11
 SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -1532,7 +1532,7 @@ Die Regierung jedes Vertragsstaats wird durch einen Delegierten vertreten,
 der von Stellvertretern, Beratern und Sachverständigen unterstützt werden
 kann.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -1638,7 +1638,7 @@ der Zahl der Mitgliedstaaten der Versammlung. Bei der Berechnung der zu ver-
 Bestimmung geändert am 3. Mai 1984 (AS 1984 566).
 Ursprünglich Bst. c.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -1757,7 +1757,7 @@ Stimmrecht an den Beratungen der Revisionskonferenzen teil.
 
 SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -1870,7 +1870,7 @@ Defizits zu leisten.
 
 36
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -1990,7 +1990,7 @@ Vertrags den Vorrang.
 
 SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -2100,7 +2100,7 @@ gemacht wird, durch einen anderen Vertragsstaat in sich schliesst.
 SR 0.232.01/.04
 SR 0.232.04
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 Art. 63
 
@@ -2216,7 +2216,7 @@ gelten. Diese Erklärung kann jederzeit durch Notifikation an den Generaldirekto
 
 SR 0.232.1.04
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -2324,7 +2324,7 @@ SR 0.232.141.11
 SR 0.232.01/.04
 SR 0.232.01/.04
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -2345,7 +2345,7 @@ Geschehen in Washington am neunzehnten Juni tausendneunhundertsiebzig.
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich am 6. Juni 200957
+Geltungsbereich am 23. Juni 201157
 Vertragsstaaten
 
 Ratifikation
@@ -2375,7 +2375,7 @@ Brasilien
 Bulgarien
 Burkina Faso
 Chile*
-China
+Chinaa
 Hongkong
 Costa Rica
 Côte d’Ivoire
@@ -2390,8 +2390,6 @@ Finnland*
 Frankreich*
 Überseeische Departemente und
 Gebiete*
-Gabun
-Gambia
 
 6. Juni
 2003
@@ -2512,26 +2510,24 @@ Gambia
 1978
 
 25. November 1977
-6. März
-1975 B
-9. September 1997 B
 
 25. Februar
-1978
-24. Januar
-1978
-9. Dezember 1997
 
 57
 
 46
 
+1978
+
+AS 1978 1027, 1979 160 1124, 1981 79 1755, 1982 1291, 1984 566, 1985 1469,
+1987 706, 1988 1832, 1989 633, 1990 851, 1991 966, 1995 4044, 2004 2587, 2005 1507,
+2006 2113, 2007 1335, 2009 2537 und 2011 3545.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
 
 0.232.141.1
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 Vertragsstaaten
 
@@ -2541,6 +2537,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Gabun
+Gambia
 Georgien*
 Ghana
 Grenada
@@ -2559,6 +2557,7 @@ Japan
 Kamerun
 Kanada
 Kasachstan*
+Katar*
 Kenia
 Kirgisistan*
 Kolumbien
@@ -2582,10 +2581,10 @@ Malaysia*
 Mali
 Malta*
 Marokko
-Mauretanien
-Mazedonien
-Mexiko
 
+6. März
+1975 B
+9. September 1997 B
 18. Januar
 1994 N
 26. November 1996 B
@@ -2617,6 +2616,8 @@ Mexiko
 1989
 16. Februar
 1993 N
+3. Mai
+2011 B
 8. März
 1994 B
 14. Februar
@@ -2660,13 +2661,10 @@ Mexiko
 1. Dezember 2006 B
 8. Juli
 1999 B
-13. Januar
-1983 B
-10. Mai
-1995 B
-1. Oktober
-1994 B
 
+24. Januar
+1978
+9. Dezember 1997
 25. Dezember 1991
 26. Februar
 1997
@@ -2697,6 +2695,8 @@ Mexiko
 2. Januar
 1990
 25. Dezember 1991
+3. August
+2011
 8. Juni
 1994
 25. Dezember 1991
@@ -2740,12 +2740,6 @@ Mexiko
 2007
 8. Oktober
 1999
-13. April
-1983
-10. August
-1995
-1. Januar
-1995
 47
 
 0.232.141.1
@@ -2760,6 +2754,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Mauretanien
+Mazedonien
+Mexiko
 Moldau*
 Monaco
 Mongolei
@@ -2770,7 +2767,8 @@ Neuseeland
 Nicaragua
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Sint Maarten
 Niger
 Nigeria
 Norwegen*
@@ -2781,11 +2779,9 @@ Peru
 Philippinen
 Polen*
 Portugal
+Ruanda
 Rumänien*
 Russland*
-St. Kitts und Nevis
-St. Lucia*
-St. Vincent und die Grenadinen
 Sambia
 San Marino
 São Tomé und Príncipe
@@ -2801,17 +2797,21 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
-Südafrika*
-Sudan
-Swasiland
+St. Kitts und Nevis
 
+13. Januar
+1983 B
+10. Mai
+1995 B
+1. Oktober
+1994 B
 14. Februar
 1994 N
 22. März
 1979
 27. Februar
 1991 B
-1. November 1996 B
+4. Dezember 2006 N
 18. Februar
 2000 B
 1. Oktober
@@ -2820,7 +2820,66 @@ Swasiland
 6. Dezember 2002 B
 10. April
 1979
+23. Dezember 1985
+10. April
+1979
+10. April
+1979
+21. Dezember 1992 B
+8. Februar
+2005 B
+1. Oktober
+1979
+26. Juli
+2001 B
+23. Januar
+1979
+14. März
+2003 B
+6. März
+2009 B
+17. Mai
+2001
+25. September 1990 B
+24. August
+1992 B
+31. Mai
+2011 B
+23. April
+1979
+29. Dezember 1977
+15. August
+2001 B
+14. September 2004 B
+3. April
+2008 B
+17. Februar
+1978
+14. September 1977
+8. März
+1972
+1. November 1996
+7. August
+2002 B
+17. März
+1997 B
+11. März
+1997 B
+23. November 1994 B
+30. Dezember 1992 N
+1. Dezember 1993 B
+16. August
+1989 B
+26. November 1981 B
+27. Juli
+2005 B
 
+13. April
+1983
+10. August
+1995
+1. Januar
+1995
 25. Dezember 1991
 22. Juni
 1979
@@ -2841,6 +2900,8 @@ Swasiland
 1986
 10. Juli
 1979
+10. Juli
+1979
 21. März
 1993
 8. Mai
@@ -2859,16 +2920,12 @@ Swasiland
 2001
 25. Dezember 1990
 24. November 1992
+31. August
+2011
 23. Juli
 1979
 29. März
 1978
-27. Oktober
-2005
-30. August
-1996
-6. August
-2002
 15. November 2001
 14. Dezember 2004
 3. Juli
@@ -2895,75 +2952,14 @@ Swasiland
 16. November 1989
 26. Februar
 1982
-16. März
-1999
-16. April
-1984
-20. September 1994
+27. Oktober
+2005
 
 48
 
-10. April
-1979
-21. Dezember 1992 B
-8. Februar
-2005 B
-1. Oktober
-1979
-26. Juli
-2001 B
-23. Januar
-1979
-14. März
-2003 B
-6. März
-2009 B
-17. Mai
-2001
-25. September 1990 B
-24. August
-1992 B
-23. April
-1979
-29. Dezember 1977
-27. Juli
-2005 B
-30. Mai
-1996 B
-6. Mai
-2002 B
-15. August
-2001 B
-14. September 2004 B
-3. April
-2008 B
-17. Februar
-1978
-14. September 1977
-8. März
-1972
-1. November 1996
-7. August
-2002 B
-17. März
-1997 B
-11. März
-1997 B
-23. November 1994 B
-30. Dezember 1992 N
-1. Dezember 1993 B
-16. August
-1989 B
-26. November 1981 B
-16. Dezember 1998 B
-16. Januar
-1984 B
-20. Juni
-1994 B
-
 0.232.141.1
 
-Zusammenarbeit auf dem Gebiet des Patentwesens – Vertrag
+Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 Vertragsstaaten
 
@@ -2973,9 +2969,15 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+St. Lucia*
+St. Vincent und die Grenadinen
+Südafrika*
+Sudan
+Swasiland
 Syrien
 Tadschikistan*
 Tansania
+Thailand*
 Togo
 Trinidad und Tobago
 Tschad
@@ -2988,19 +2990,29 @@ Ukraine*
 Ungarn*
 Usbekistan*
 Vereinigte Arabische Emirate
-Vereinigte Staaten* **
+Vereinigte Staaten*
 Vereinigtes Königreich*
 Insel Man
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
+30. Mai
+1996 B
+6. Mai
+2002 B
+16. Dezember 1998 B
+16. Januar
+1984 B
+20. Juni
+1994 B
 26. März
 2003
 14. Februar
 1994 N
 14. Juni
 1999 B
+24. September 2009 B
 28. Januar
 1975
 10. Dezember 1993 B
@@ -3029,10 +3041,20 @@ Zypern
 1. Januar
 1998 B
 
+30. August
+1996
+6. August
+2002
+16. März
+1999
+16. April
+1984
+20. September 1994
 26. Juni
 2003
 25. Dezember 1991
 14. September 1999
+24. Dezember 2009
 24. Januar
 1978
 10. März
@@ -3067,13 +3089,15 @@ Zypern
 1998
 
 *
-**
+
+a
 
 Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite der Weltorganisation für geistiges Eigentum: http://www.wipo.int/treaties/fr eingesehen oder bei
-der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Weltorganisation für geistiges
+Eigentum: http://www.wipo.int/treaties/fr eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Dieser Vertrag gilt nicht für Macau.
 
 49
 
