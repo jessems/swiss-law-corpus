@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protocollo del 1978 relativo alla Convenzione internazionale del 1973 per la prevenzione dell'inquinamento da parte delle navi, del 17 febbraio 1978 (con allegati)"
 lang: "it"
-version: "2008-12-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20081224/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20081224-it-pdf-a.pdf"
+version: "2011-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20110623/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20110623-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 9 marzo 19872
 Strumento d’adesione depositato dalla Svizzera il 15 dicembre 1987
 Entrato in vigore per la Svizzera il 15 marzo 1988
 
-(Stato 24 dicembre 2008)
+(Stato 23 giugno 2011)
 
 Le Parti contraenti del presente Protocollo,
 Riconoscendo il significativo contributo che può essere dato, dalla Convenzione
@@ -49,6 +49,11 @@ a)
 al presente Protocollo ed al suo Annesso3 allegato che ne costituisce parte
 integrante; e
 
+b)
+
+alla Convenzione internazionale del 1973 per la prevenzione dell’inquinamento da parte delle navi (da qui in avanti indicata come «la Convenzione»)
+con le modifiche e le aggiunte stabilite nel presente Protocollo.
+
 RU 1988 1652; FF 1986 II 541
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -63,12 +68,8 @@ essere ottenuti presso l’UFCL, vendita di pubblicazioni ufficiali, 3003 Berna 
 1
 
 0.814.288.2
-b)
 
 Protezione dell’equilibrio ecologico
-
-alla Convenzione internazionale del 1973 per la prevenzione dell’inquinamento da parte delle navi (da qui in avanti indicata come «la Convenzione»)
-con le modifiche e le aggiunte stabilite nel presente Protocollo.
 
 2. Le disposizioni della Convenzione e del presente Protocollo devono essere lette e
 interpretate come un unico strumento.
@@ -108,19 +109,14 @@ Firma, ratifica, accettazione, approvazione e adesione
 1. Il presente Protocollo sarà aperto presso la sede dell’Organizzazione, per la firma,
 dal 1° giugno 1978 al 1° maggio 1979 e rimarrà indi aperto per l’adesione. Gli Stati
 possono divenire Parti contraenti del presente Protocollo mediante:
-a)
+
 4
 
 2
 
+a)
+
 firma senza riserva per ratifica, accettazione o approvazione; oppure
-
-Dopo il 22 mag. 1982, l’Organizzazione porta il nome di: «Organizzazione Marittima
-Internazionale».
-
-Inquinamento da parte delle navi . Conv.
-
-0.814.288.2
 
 b)
 
@@ -130,6 +126,13 @@ accettazione o approvazione; oppure
 c)
 
 adesione.
+
+Dopo il 22 mag. 1982, l’Organizzazione porta il nome di: «Organizzazione Marittima
+Internazionale».
+
+Inquinamento da parte delle navi. Conv.
+
+0.814.288.2
 
 2. Ratifica, accettazione, approvazione o adesione saranno effettuate mediante
 deposito di uno strumento a tale effetto presso la Segreteria generale dell’Organizzazione.
@@ -170,6 +173,11 @@ Depositario
 
 1. Il presente Protocollo sarà depositato presso la Segreteria generale dell’Organizzazione (da qui in avanti indicata come «il Depositario»).
 2. Il Depositario deve:
+a)
+
+informare tutti gli Stati che hanno firmato il presente Protocollo o che vi
+hanno aderito su:
+i) ogni nuova firma o nuovo deposito di uno strumento di ratifica, accettazione, approvazione o adesione, insieme con la relativa data;
 
 3
 
@@ -177,17 +185,11 @@ Depositario
 
 Protezione dell’equilibrio ecologico
 
-a)
-
-informare tutti gli Stati che hanno firmato il presente Protocollo o che vi
-hanno aderito su:
-i) ogni nuova firma o nuovo deposito di uno strumento di ratifica, accettazione, approvazione o adesione, insieme con la relativa data;
 ii) data di entrata in vigore del presente Protocollo;
 iii) deposito di ogni strumento di denuncia del presente Protocollo insieme
 con la data in cui esso è stato ricevuto e la data alla quale la denuncia ha
 effetto;
 iv) ogni decisione presa secondo l’articolo II paragrafo 1 del presente Protocollo;
-
 b)
 
 trasmettere copie autentiche legalizzate del presente Protocollo a tutti gli
@@ -214,7 +216,7 @@ Fatto a Londra il 7 febbraio 1978.
 
 RS 0.120
 
-Inquinamento da parte delle navi . Conv.
+Inquinamento da parte delle navi. Conv.
 
 0.814.288.2
 
@@ -324,7 +326,7 @@ RS 0.814.287
 Dopo il 22 maggio 1982, l’Organizzazione porta il nome d’«Organizzazione Marittima
 Internazionale».
 
-Inquinamento da parte delle navi . Conv.
+Inquinamento da parte delle navi. Conv.
 
 Art. 3
 
@@ -431,7 +433,7 @@ nocive contravvenendo alle disposizioni contenute nelle norme. Nel caso in cui l
 rendiconto all’Autorità affinché questa adotti delle misure appropriate.
 8
 
-Inquinamento da parte delle navi . Conv.
+Inquinamento da parte delle navi. Conv.
 
 0.814.288.2
 
@@ -547,7 +549,7 @@ un elenco degli impianti di raccolta comprendente la loro ubicazione, capacità,
 
 Vedi anche l’art. III del Prot. del 1978 all’inizio.
 
-Inquinamento da parte delle navi . Conv.
+Inquinamento da parte delle navi. Conv.
 
 0.814.288.2
 
@@ -654,7 +656,7 @@ efficacia tre mesi dopo la data del deposito dello strumento.
 
 Vedi anche l’art. II del Prot. del 1978 all’inizio.
 
-Inquinamento da parte delle navi . Conv.
+Inquinamento da parte delle navi. Conv.
 
 0.814.288.2
 
@@ -769,7 +771,7 @@ viene trattata come non Parte ai soli fini dell’applicazione di tale emendamen
 
 14
 
-Inquinamento da parte delle navi . Conv.
+Inquinamento da parte delle navi. Conv.
 
 0.814.288.2
 
@@ -860,7 +862,7 @@ Fatto a Londra il 2 novembre 1973.
 
 RS 0.120
 
-Inquinamento da parte delle navi . Conv.
+Inquinamento da parte delle navi. Conv.
 
 0.814.288.2
 
@@ -977,7 +979,7 @@ nocive.
 
 18
 
-Inquinamento da parte delle navi . Conv.
+Inquinamento da parte delle navi. Conv.
 
 0.814.288.2
 
@@ -1063,7 +1065,7 @@ b)
 danno al tribunale la possibilità di entrare sul loro territorio, di ascoltare dei
 testimoni o degli esperti e di esaminare i luoghi.
 
-Inquinamento da parte delle navi . Conv.
+Inquinamento da parte delle navi. Conv.
 
 0.814.288.2
 
@@ -1083,8 +1085,8 @@ del tribunale che l’ha resa o, se quest’ultimo non può esserne investito, d
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione del protocollo del 1978 e della convenzione del
-1973 il 24 dicembre 200814
+Campo d’applicazione del Protocollo del 1978 e della Convenzione del
+1973, il 23 giugno 201114
 Stati partecipanti
 
 Ratifica
@@ -1116,18 +1118,18 @@ Brasile* a
 Bruneie
 Bulgaria* a
 Cambogiaa
+Cameruna
 Canada* f
 Capo Verdea
 Ceca, Repubblicaa
 Cilea g
-Cinab c
+Cinaa
 Hong Kongh i
 Macaoj k
 Ciproa
 Colombiaa
 Comorea
 Congo (Kinshasa)a
-Cook, Isole
 
 9 gennaio
 31 gennaio
@@ -1151,18 +1153,18 @@ Cook, Isole
 23 ottobre
 12 dicembre
 28 novembre
+18 settembre
 16 novembre
 4 luglio
 19 ottobre
 10 ottobre
-1 luglio
+1° luglio
 20 giugno
 10 dicembre
 22 giugno
 27 luglio
 22 novembre
 7 settembre
-12 marzo
 
 14
 
@@ -1192,6 +1194,7 @@ Entrata in vigore
 1986 A
 1984 A
 1994 A
+2009 A
 1992 A
 2003 A
 1993 S
@@ -1203,7 +1206,6 @@ Entrata in vigore
 1981 A
 2000 A
 2004 A
-2007 A
 
 9 aprile
 1° maggio
@@ -1227,6 +1229,7 @@ Entrata in vigore
 23 gennaio
 12 marzo
 28 febbraio
+18 dicembre
 16 febbraio
 4 ottobre
 1° gennaio
@@ -1238,8 +1241,8 @@ Entrata in vigore
 2 ottobre
 22 febbraio
 7 dicembre
-12 giugno
 
+RU 2005 1665, 2007 5199, 2009 619 e 2011 3557.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -1265,6 +1268,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1987
 1985
 1995
+2009
 1993
 2003
 1993
@@ -1276,11 +1280,10 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1983
 2001
 2004
-2007
 
 0.814.288.2
 
-Inquinamento da parte delle navi . Conv.
+Inquinamento da parte delle navi. Conv.
 
 Stati partecipanti
 
@@ -1293,8 +1296,9 @@ di ratificazione (F)
 
 Entrata in vigore
 
+Cook, Isole
 Corea (Nord)a
-Corea (Sud) a
+Corea (Sud)a
 Côte d’Ivoirea
 Croaziaa
 Cubal
@@ -1302,7 +1306,7 @@ Danimarca* a
 Groenlandiam
 Isole Faeröern
 Dominicab
-Dominicana, Repubblica a
+Dominicana, Repubblicaa
 Ecuadora
 Egittoa
 El Salvadora
@@ -1315,7 +1319,8 @@ Gabona
 Gambiaa
 Georgiaa
 Germania** a
-Ghanae
+Ghanaa
+Ghanaa
 Giamaicaa
 Giappone* a
 Gibutie
@@ -1325,15 +1330,16 @@ Guatemalaa
 Guineaa
 Guinea equatorialea
 Guyanaa
-Hondurasl d
+Hondurasd l
 Indiaa
 Indonesia* e
-Iranl d
+Irana
 Irlandaa
 Islandab c
 Isole Marshalla
-Israele* f
 
+12 marzo
+2007 A
 1° maggio
 1985 A
 23 luglio
@@ -1371,6 +1377,8 @@ Israele* f
 1982
 3 giugno
 1991 A
+3 giugno
+1991 A
 13 marzo
 1991 A
 9 giugno
@@ -1399,9 +1407,8 @@ Israele* f
 1985 A
 26 aprile
 1988 A
-31 agosto
-1983 A
 
+12 giugno
 1° agosto
 23 ottobre
 5 gennaio
@@ -1425,6 +1432,7 @@ Israele* f
 8 febbraio
 2 ottobre
 3 settembre
+3 settembre
 13 giugno
 2 ottobre
 1° giugno
@@ -1441,8 +1449,8 @@ Israele* f
 6 aprile
 25 settembre
 26 luglio
-2 ottobre
 
+2007
 1985
 1984
 1988
@@ -1467,6 +1475,7 @@ Israele* f
 1983
 1991
 1991
+1991
 1983
 1990
 2006
@@ -1482,7 +1491,6 @@ Israele* f
 1995
 1985
 1988
-1983
 
 23
 
@@ -1499,6 +1507,7 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Israele* f
 Italia** a
 Kazakstana
 Kenyaa
@@ -1506,19 +1515,20 @@ Kiribatia
 Kuwaita
 Lettoniaa
 Libanoa
-Liberiab c
+Liberiaa
 Libiaa
 Lituaniaa
 Lussemburgoa
 Madagascara
 Malawia
-Malaysial d
+Malaysiaa
 Maldived
-Maltab c
+Maltaa
+Maltaa
 Maroccoa
 Mauritaniaa
 Maurizioa
-Messicol d
+Messicod l
 Moldovaa
 Monacoa
 Mongoliaa
@@ -1532,14 +1542,14 @@ Norvegia** a c
 Nuova Zelandab o
 Oman* a
 Paesi Bassi* ** a
-Antille olandesip
-Arubaq
+Arubap q
+Curaçao p r
+Sint Maartenp r
 Pakistana
 Panamaa
 Papua Nuova Guineaa
-Perùa
-Poloniaa
 
+31 agosto
 1° ottobre
 7 marzo
 15 dicembre
@@ -1555,6 +1565,7 @@ Poloniaa
 17 dicembre
 31 gennaio
 20 maggio
+21 giugno
 21 giugno
 12 ottobre
 24 novembre
@@ -1573,18 +1584,18 @@ Poloniaa
 25 settembre
 13 marzo
 30 giugno
-30 giugno
 1° gennaio
+30 giugno
+30 giugno
 22 novembre
 20 febbraio
 25 ottobre
-25 aprile
-1° aprile
 
 24
 
 Entrata in vigore
 
+1983 A
 1982 A
 1994 A
 1992 A
@@ -1600,6 +1611,7 @@ Entrata in vigore
 2001 A
 1997 A
 2005 A
+1991 A
 1991 A
 1993 A
 1997 A
@@ -1618,14 +1630,14 @@ Entrata in vigore
 1998 A
 1984 A
 1983
-1983
 1986
+1983
+1983
 1994 A
 1985 A
 1993 A
-1980 A
-1986
 
+2 ottobre
 2 ottobre
 7 giugno
 15 marzo
@@ -1641,6 +1653,7 @@ Entrata in vigore
 17 marzo
 1° maggio
 20 agosto
+21 settembre
 21 settembre
 12 gennaio
 24 febbraio
@@ -1659,14 +1672,14 @@ Entrata in vigore
 25 dicembre
 13 giugno
 2 ottobre
-2 ottobre
 1° gennaio
+2 ottobre
+2 ottobre
 22 febbraio
 20 maggio
 25 gennaio
-2 ottobre
-1° luglio
 
+1983
 1983
 1994
 1993
@@ -1682,6 +1695,7 @@ Entrata in vigore
 2002
 1997
 2005
+1991
 1991
 1994
 1998
@@ -1700,17 +1714,16 @@ Entrata in vigore
 1998
 1984
 1983
-1983
 1986
+1983
+1983
 1995
 1985
 1994
-1983
-1986
 
 0.814.288.2
 
-Inquinamento da parte delle navi . Conv.
+Inquinamento da parte delle navi. Conv.
 
 Stati partecipanti
 
@@ -1723,15 +1736,17 @@ di ratificazione (F)
 
 Entrata in vigore
 
-Portogallo* a
+Perùa
+Poloniaa
+Portogalloa
 Qatara
 Regno Unito* a
-Bermudar
-Gibilterrar
-Isola di Mans
-Isole Caimaner
-Isole Falklandr
-Romaniat u
+Bermudas
+Gibilterras
+Isola di Mant
+Isole Caimanes
+Isole Falklands
+Romaniau v
 Russiaa
 Saint Kitts e Nevis* a
 Saint Luciaa
@@ -1741,11 +1756,11 @@ Samoaa
 São Tomé e Príncipea
 Seicellee
 Senegala
-Serbiaa v
+Serbiaa w
 Sierra Leonea
 Singaporea
 Siria* a
-Slovacchia* a
+Slovacchiaa
 Sloveniaa
 Spagnaa
 Sri Lankaa
@@ -1753,17 +1768,20 @@ Stati Uniti* b c
 Sudafricab c
 Surinamea
 Svezia** a
-Svizzeraa w
+Svizzeraa x
 Tanzaniaa
 Thailandiae
 Togoa
 Tongaa
 Trinidad e Tobagoa
 Tunisiaa
-Turchial d
-Tuvalua
-Ucrainaa
+Turchiad l
+Turkmenistana
 
+25 aprile
+1980 A
+1° aprile
+1986
 22 ottobre
 1987
 8 marzo
@@ -1827,11 +1845,11 @@ Ucrainaa
 1980 A
 10 ottobre
 1990 A
-22 agosto
-1985 A
-25 ottobre
-1993 A
+4 febbraio
+2009 A
 
+2 ottobre
+1° luglio
 22 gennaio
 8 giugno
 2 ottobre
@@ -1870,9 +1888,10 @@ Ucrainaa
 6 giugno
 2 ottobre
 10 gennaio
-22 novembre
-25 gennaio
+4 maggio
 
+1983
+1986
 1988
 2006
 1983
@@ -1911,8 +1930,7 @@ Ucrainaa
 2000
 1983
 1991
-1985
-1994
+2009
 
 25
 
@@ -1929,47 +1947,24 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Tuvalua
+Ucrainaa
 Ungheriab
 Uruguaya
 Vanuatua
 Venezuelaa
 Vietname
 
+22 agosto
+25 ottobre
 14 gennaio
 30 aprile
 13 aprile
 29 luglio
 29 maggio
 
-Entrata in vigore
-
-1985 A
-1979 F
-1989 A
-1994 A
-1991 A
-
-14 aprile
-2 ottobre
-13 luglio
-29 ottobre
-29 agosto
-
-1985
-1983
-1989
-1994
-1991
-
 *
 **
-
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni e le obiezioni, non sono pubblicate nella RU. Il testo, inglese,
-può essere consultato sul sito Internet dell’Organizzazione internazionale marittima
-(IMO): http://www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 a
 b
@@ -1981,52 +1976,99 @@ g
 h
 i
 
-Questo Stato ha accettato gli All. III, IV e V della Conv.
-Questo Stato ha accettato gli All. III e V della Conv.
-Questo Stato non ha accettato l’All. IV della Conv.
-Questo Stato ha accettato l’All. V della Conv.
-Questo Stato non ha accettato gli All. III, IV e V della Conv.
-Questo Stato non ha accettato gli All. IV e V della Conv.
-Questo Stato ha accettato gli All. III e IV della Conv.
-Gli All. III, IV e V si applicano a Hong Kong.
-Dall’11 aprile 1985 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
-dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è
+Entrata in vigore
+
+1985 A
+1993 A
+1985 A
+1979 F
+1989 A
+1994 A
+1991 A
+
+22 novembre
+25 gennaio
+14 aprile
+2 ottobre
+13 luglio
+29 ottobre
+29 agosto
+
+1985
+1994
+1985
+1983
+1989
+1994
+1991
+
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni e le obiezioni, non sono pubblicate nella RU. Il testo, inglese,
+può essere consultato sul sito Internet dell’Organizzazione internazionale marittima
+(IMO): http://www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+Questo Stato ha accettato gli all. III, IV e V della Conv.
+Questo Stato ha accettato gli all. III e V della Conv.
+Questo Stato non ha accettato l’all. IV della Conv.
+Questo Stato ha accettato l’all. V della Conv.
+Questo Stato non ha accettato gli all. III, IV e V della Conv.
+Questo Stato non ha accettato gli all. IV e V della Conv.
+Questo Stato ha accettato gli all. III e IV della Conv.
+Gli all. III, IV e V della Conv. valgono per Hong Kong.
+Dall’11 apr. 1985 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
-In virtù della dichiarazione cinese del 20 giu. 1997 la Conv. è applicabile dal 1° lug. 1997
-anche alla RAS Hong Kong.
-Gli All. III, IV e V si applicano a Macao.
-Dal 24 ago. al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione
-d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione
-amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 dic. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS
-Macao.
-Questo Stato non ha accettato gli All. III e IV della Conv.
-Gli All. III e V si applicano anche alla Groenlandia.
-Gli All. III, IV e V si applicano anche alle Isole Faeröer.
-Questo Stato non ha accettato l’All. IV, salvo per l’Antartide.
-Gli All. III e V si applicano anche alle Antille Olandesi.
-L'All. IV si applica anche ad Aruba.
-La ratifica vale soltanto per gli All. I, II, III e V della Conv.
-Gli All. I, II, III e V della Conv. si applicano anche all’Isola di Man.
-Questo Stato ha accettato gli allegati IV e V della Convenzione.
-Questo Stato non ha accettato l’allegato III della Convenzione.
-31.10.1980: adesione dalla Repubblica federale socialista di Jugoslavia. 4.2.2003:
-la Repubblica federativa di Jugoslavia diventa Serbia e Montenegro.
-L’All. IV è entrato in vigore per la Svizzera il 27 set. 2003 (RU 2003 3229)
+In virtù della dichiarazione cinese del 20 giu. 1997, la Conv. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
+j Gli all. III, IV e V della Conv. valgono per Macao.
+k Dal 24 ago. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una
+Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 10 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal
+20 dic. 1999.
+l Questo Stato non ha accettato gli all. III e IV della Conv.
+m Gli all. III e V della Conv. valgono anche per la Groenlandia.
+n Gli all. III, IV e V della Conv. valgono anche per le Isole Faeröe.
+o Questo Stato non ha accettato l’all. IV della Conv., salvo per l’Antartide.
+p Gli all. III e V della Conv. valgono anche per Curaçao, Sint Maarten e Aruba.
+q L’all. IV della Conv. vale anche per Aruba dal 20 apr. 2006.
+r L’all. IV della Conv. vale anche per Curaçao e Sint Maarten dal 14 set. 2009.
+s La ratifica vale soltanto per gli all. I, II, III e V della Conv.
+t Gli all. I, II, III e V della Conv. si applicano anche all’Isola di Man.
 
-j
-k
+26
 
-l
-m
-n
-o
-p
-q
-r
-s
-t
+0.814.288.2
+
+Inquinamento da parte delle navi. Conv.
+
+Stati partecipanti
+
 u
 v
 w
+x
 
-26
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
+Entrata in vigore
+
+Questo Stato ha accettato gli all. IV e V della Conv.
+Questo Stato non ha accettato l’all. III della Conv.
+31 ott. 1980: Adesione dalla Repubblica socialista federale di Jugoslavia.
+4 feb.2003: La Repubblica federativa di Jugoslavia diventa Serbia e Montenegro.
+L’ all. IV della Conv. entra in vigore per la Svizzera il 27 set. 2003 (RU 2003 3229).
+
+27
+
+0.814.288.2
+
+28
+
+Protezione dell’equilibrio ecologico

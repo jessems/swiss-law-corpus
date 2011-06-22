@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protokoll von 1978 zu den Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe, vom 17. Februar 1978 (mit Anlagen)"
 lang: "de"
-version: "2008-12-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20081224/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20081224-de-pdf-a.pdf"
+version: "2011-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20110623/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20110623-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 19872
 Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987
 In Kraft getreten für die Schweiz am 15. März 1988
 
-(Stand am 24. Dezember 2008)
+(Stand am 23. Juni 2011)
 
 Die Vertragsparteien dieses Protokolls,
 in Erkenntnis des wichtigen Beitrags, den das Internationale Übereinkommen von
@@ -205,7 +205,7 @@ Geschehen zu London am 17. Februar 1978.
 
 SR 0.120
 
-Verhütung der Meeresverschmutzung durch Schiffe – Prot. von 1978
+Verhütung der Meeresverschmutzung durch Schiffe. Prot. von 1978
 
 0.814.288.2
 
@@ -302,25 +302,27 @@ Plattformen.
 
 Der Ausdruck «Verwaltung» bezeichnet die Regierung des Staates, unter
 dessen Hoheitsgewalt das Schiff betrieben wird. Bei einem Schiff, das berechtigt ist, die Flagge eines Staates zu führen, ist die Verwaltung die Regierung dieses Staates. Bei festen oder schwimmenden Plattformen, die zur Erforschung und Ausbeutung des an die Küste angrenzenden Meeresbodens
-und Meeresuntergrunds eingesetzt sind, über die der Küstenstaat Hoheitsrechte in Bezug auf die Erforschung und Ausbeutung ihrer Naturschätze ausübt, ist die Verwaltung die Regierung des betreffenden Küstenstaats.
+und Meeresuntergrunds eingesetzt sind, über die der Küstenstaat Hoheitsrechte in Bezug auf die Erforschung und Ausbeutung ihrer Naturschätze
+ausübt, ist die Verwaltung die Regierung des betreffenden Küstenstaats.
+
+SR 0.814.287
+
+Verhütung der Meeresverschmutzung durch Schiffe. Prot. von 1978
+
+0.814.288.2
 
 6.
 
 Der Ausdruck «Ereignis» bezeichnet einen Vorfall, bei dem ein Schadstoff
 oder einen solchen Stoff enthaltende Ausflüsse tatsächlich oder wahrscheinlich ins Meer gelangen.
 
-SR 0.814.287
-
-Verhütung der Meeresverschmutzung durch Schiffe – Prot. von 1978
-
 7.
-
-Art. 3
-
-0.814.288.2
 
 Der Ausdruck «Organisation» bezeichnet die Zwischenstaatliche Beratende
 Seeschiffahrts-Organisation9.
+
+Art. 3
+
 Anwendung
 
 1. Dieses Übereinkommen gilt für
@@ -356,6 +358,9 @@ veranlasst sie, dass ein solches Verfahren so bald wie möglich nach ihrem Recht
 eingeleitet wird.
 2. Jeder Verstoss gegen die Vorschriften dieses Übereinkommens im Hoheitsbereich einer Vertragspartei ist verboten und wird im Recht der betreffenden Vertragspartei unter Strafe gestellt. Sobald ein derartiger Verstoss begangen wird, wird die
 betreffende Vertragspartei
+
+9
+
 a)
 
 entweder veranlassen, dass ein Verfahren nach ihrem Recht eingeleitet wird,
@@ -367,10 +372,6 @@ der für das Schiff zuständigen Verwaltung alle in ihrem Besitz befindlichen
 Informationen und Beweise dafür vorlegen, dass ein Verstoss begangen
 worden ist.
 
-3. Werden der für ein Schiff zuständigen Verwaltung Informationen oder Beweise
-hinsichtlich eines Verstosses gegen dieses Übereinkommen durch das Schiff vorgelegt, so unterrichtet sie die Vertragspartei, welche die Informationen oder Beweise
-9
-
 Die Organisation führt ab 22. Mai 1982 den Namen «Internationale
 Seeschiffahrts-Organisation».
 
@@ -380,6 +381,8 @@ Seeschiffahrts-Organisation».
 
 Schutz des ökologischen Gleichgewichts
 
+3. Werden der für ein Schiff zuständigen Verwaltung Informationen oder Beweise
+hinsichtlich eines Verstosses gegen dieses Übereinkommen durch das Schiff vorgelegt, so unterrichtet sie die Vertragspartei, welche die Informationen oder Beweise
 vorgelegt hat, und die Organisation umgehend über die von ihr getroffenen Massnahmen.
 4. Die im Recht einer Vertragspartei nach Massgabe dieses Artikels festgelegten
 Strafen müssen so streng sein, dass sie von Verstössen gegen dieses Übereinkommen abschrecken; sie müssen für jeden Ort, an dem ein Verstoss begangen wird,
@@ -412,18 +415,19 @@ bevor sie das Anlaufen verweigert oder derartige Massnahmen trifft. Die Verwaltu
 mitführt.
 4. Bei Schiffen von Nichtvertragsparteien wenden die Vertragsparteien die Vorschriften dieses Übereinkommens an, soweit dies notwendig ist, um sicherzustellen,
 dass diesen Schiffen keine günstigere Behandlung gewährt wird.
+
+8
+
+Verhütung der Meeresverschmutzung durch Schiffe. Prot. von 1978
+
 Art. 6
+
+0.814.288.2
 
 Aufdeckung von Verstössen und Durchführung
 des Übereinkommens
 
 1. Die Vertragsparteien arbeiten bei der Aufdeckung von Verstössen und der Durchführung dieses Übereinkommens zusammen, indem sie alle geeigneten und durchführbaren Massnahmen der Aufdeckung und der Umweltüberwachung sowie alle
-8
-
-Verhütung der Meeresverschmutzung durch Schiffe – Prot. von 1978
-
-0.814.288.2
-
 angemessenen Verfahren der Nachrichtenübermittlung und des Sammelns von
 Beweisen anwenden.
 2. Ein Schiff, auf das dieses Übereinkommen Anwendung findet, kann in jedem
@@ -454,7 +458,13 @@ Unangemessene Verzögerung für Schiffe
 1. Es ist soweit wie möglich zu vermeiden, dass ein Schiff in Anwendung des
 Artikels 4, 5 oder 6 in unangemessener Weise fest- oder aufgehalten wird.
 2. Wird ein Schiff infolge der Anwendung des Artikels 4, 5 oder 6 in unangemessener Weise fest- oder aufgehalten, so hat es Anspruch auf Ersatz des erlittenen Verlusts oder Schadens.
+
+9
+
+0.814.288.2
 Art. 8
+
+Schutz des ökologischen Gleichgewichts
 
 Meldungen über Ereignisse, die Schadstoffe betreffen
 
@@ -466,12 +476,7 @@ a)
 trifft alle erforderlichen Vorkehrungen, damit eine zuständige Person oder
 Stelle alle Meldungen über Ereignisse entgegennimmt und bearbeitet, und
 
-9
-
-0.814.288.2
 b)
-
-Schutz des ökologischen Gleichgewichts
 
 teilt der Organisation derartige Vorkehrungen in allen Einzelheiten zur Weiterleitung an die anderen Vertragsparteien und Mitgliedstaaten der Organisation mit.
 
@@ -515,7 +520,7 @@ nach Protokoll II unterworfen.
 
 10
 
-Verhütung der Meeresverschmutzung durch Schiffe – Prot. von 1978
+Verhütung der Meeresverschmutzung durch Schiffe. Prot. von 1978
 
 Art. 11
 
@@ -631,7 +636,7 @@ dem Tag, an dem eine fakultative Anlage nach Absatz 2 in Kraft tritt.
 
 Siehe jedoch Art. II des Prot. von 1978, hiervor.
 
-Verhütung der Meeresverschmutzung durch Schiffe – Prot. von 1978
+Verhütung der Meeresverschmutzung durch Schiffe. Prot. von 1978
 
 0.814.288.2
 
@@ -738,7 +743,7 @@ Jede von einer solchen Konferenz mit Zweidrittelmehrheit der anwesenden
 und abstimmenden Vertragsparteien beschlossene Änderung wird vom
 Generalsekretär der Organisation allen Vertragsparteien zur Annahme zugeleitet.
 
-Verhütung der Meeresverschmutzung durch Schiffe – Prot. von 1978
+Verhütung der Meeresverschmutzung durch Schiffe. Prot. von 1978
 
 0.814.288.2
 
@@ -845,7 +850,7 @@ Geschehen zu London am 2. November 1973.
 
 SR 0.120
 
-Verhütung der Meeresverschmutzung durch Schiffe – Prot. von 1978
+Verhütung der Meeresverschmutzung durch Schiffe. Prot. von 1978
 
 0.814.288.2
 
@@ -957,7 +962,7 @@ der Meldung von Ereignissen in Verbindung mit Schadstoffen aufstellen oder aufst
 
 18
 
-Verhütung der Meeresverschmutzung durch Schiffe – Prot. von 1978
+Verhütung der Meeresverschmutzung durch Schiffe. Prot. von 1978
 
 0.814.288.2
 
@@ -1029,7 +1034,7 @@ Ausschlag.
 
 20
 
-Verhütung der Meeresverschmutzung durch Schiffe – Prot. von 1978
+Verhütung der Meeresverschmutzung durch Schiffe. Prot. von 1978
 
 0.814.288.2
 
@@ -1062,13 +1067,13 @@ ursprüngliche Gericht für diesen Zweck errichteten Gericht zur Entscheidung vo
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich des Protokolls von 1978 und des durch das Protokoll geänderten Übereinkommens am 24. Dezember 200814
+Geltungsbereich am 23. Juni 2011 des Protokolls von 1978 und
+des durch das Protokoll geänderten Übereinkommens14
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
@@ -1093,10 +1098,10 @@ Belizea
 Benina
 Boliviena
 Brasilien* a
-Brunei* e
+Bruneie
 Bulgarien* a
-Chile* f
-China b c
+Chile a f
+Chinaa
 Hongkongg h
 Macaui j
 Cook-Inseln
@@ -1107,8 +1112,7 @@ Grönlandl
 Deutschland** a
 Dominicab
 Dominikanische Republika
-Dschibuti* e
-Ecuadora
+Dschibuti e
 
 7. August
 1986 B
@@ -1174,8 +1178,6 @@ Ecuadora
 1999 B
 1. März
 1990 B
-18. Mai
-1990 B
 
 7. November 1986
 9. April
@@ -1239,55 +1241,55 @@ Ecuadora
 24. September 1999
 1. Juni
 1990
-18. August
-1990
 
 14
 
 22
 
+AS 2005 1665, 2007 5199, 2009 619 und 2011 3557.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
 
 0.814.288.2
 
-Verhütung der Meeresverschmutzung durch Schiffe – Prot. von 1978
+Verhütung der Meeresverschmutzung durch Schiffe. Prot. von 1978
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Ecuadora
 El Salvadora
-Estland* a
+Estlanda
 Finnlanda
 Frankreich* a
 Gabuna
 Gambiaa
 Georgiena
-Ghanae
+Ghanaa
 Griechenlanda
 Guatemalaa
 Guineaa
 Guyanaa
-Hondurasm d
-Indien* a
+Hondurasd m
+Indiena
 Indonesien* e
-Iranm d
+Irana
 Irlanda
-Island* b c
-Israel* n
-Italiena
+Islandb c
+Israeln
+Italien** a
 Jamaikaa
 Japan* a
 Jordanienb
 Kambodschaa
+Kameruna
 Kanada* n
 Kap Verdea
 Kasachstana
@@ -1298,15 +1300,15 @@ Kolumbiena
 Komorena
 Kongo (Kinshasa)a
 Korea (Nord-)a
-Korea (Süd-)* a
+Korea (Süd-)a
 Kroatiena
 Kubam
 Kuwaita
 Lettlanda
 Libanona
-Liberia* b c
-Libyena
 
+18. Mai
+1990 B
 24. September 2008 B
 16. Dezember 1991 B
 20. September 1983 B
@@ -1344,6 +1346,7 @@ Libyena
 2. Juni
 2000 B
 28. November 1994 B
+18. September 2009 B
 16. November 1992 B
 4. Juli
 2003 B
@@ -1371,11 +1374,9 @@ Libyena
 1992 B
 18. Juli
 1983 B
-28. Oktober
-1980
-28. April
-2005 B
 
+18. August
+1990
 24. Dezember 2008
 16. März
 1992
@@ -1418,6 +1419,7 @@ Libyena
 2. September 2006
 28. Februar
 1995
+18. Dezember 2009
 16. Februar
 1993
 4. Oktober
@@ -1448,10 +1450,6 @@ Libyena
 1992
 2. Oktober
 1983
-2. Oktober
-1983
-28. Juli
-2005
 23
 
 0.814.288.2
@@ -1462,39 +1460,41 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Liberiaa
+Libyena
 Litauena
 Luxemburga
 Madagaskara
 Malawia
-Malaysia* m d
+Malaysiaa
 Maledivend
-Maltab c
+Maltaa
 Marokkoa
 Marshallinselna
 Mauretaniena
 Mauritiusa
-Mexiko* m d
+Mexikod m
 Moldaua
 Monacoa
 Mongoleia
 Montenegroa
 Mosambika
-Myanmar* e
+Myanmare
 Namibiab c
-Neuseeland* b o
+Neuseelandb o
 Nicaraguaa
-Niederlande* ** a b c
-Arubap
-Niederländische Antillenq
+Niederlande* ** a
+Arubap q
+Curaçaop r
+Sint Maartenp r
 Nigeriaa
-Norwegen* a c
+Norwegen** a c
 Oman* a
 Österreicha
 Pakistana
@@ -1503,15 +1503,16 @@ Papua-Neuguineaa
 Perua
 Philippinena
 Polena
-Portugal* a
-Rumänienr s
-Russland* a
+Portugala
+Rumäniens t
+Russlanda
 Salomoninselna
 Samoaa
-São Tomé und Príncipea
-Saudi-Arabiena
-Schwedena
 
+28. Oktober
+1980
+28. April
+2005 B
 4. Dezember 1991 B
 14. Februar
 1991 B
@@ -1554,6 +1555,8 @@ Schwedena
 1986
 30. Juni
 1983
+30. Juni
+1983
 24. Mai
 2002 B
 15. Juli
@@ -1582,13 +1585,11 @@ Schwedena
 2004 B
 7. Februar
 2002 B
-29. Oktober
-1998 B
-23. Mai
-2005 B
-9. Juni
-1980
 
+2. Oktober
+1983
+28. Juli
+2005
 4. März
 1992
 14. Mai
@@ -1633,6 +1634,8 @@ Schwedena
 1986
 2. Oktober
 1983
+2. Oktober
+1983
 24. August
 2002
 2. Oktober
@@ -1661,44 +1664,40 @@ Schwedena
 30. September 2004
 7. Mai
 2002
-29. Januar
-1999
-23. Mai
-2005
-2. Oktober
-1983
 
 24
 
 0.814.288.2
 
-Verhütung der Meeresverschmutzung durch Schiffe – Prot. von 1978
+Verhütung der Meeresverschmutzung durch Schiffe. Prot. von 1978
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
-Schweiza t
+São Tomé und Príncipea
+Saudi-Arabiena
+Schwedena
+Schweiza u
 Senegala
-Serbiena u
+Serbiena v
 Seychellene
 Sierra Leonea
-Singapura b c
-Slowakei* a
+Singapura
+Slowakeia
 Sloweniena
-Spanien* a
+Spaniena
 Sri Lankaa
 St. Kitts und Nevis* a
 St. Luciaa
 St. Vincent und die Grenadinena
-Südafrika* b c
+Südafrikab c
 Surinamea
 Syrien* a
 Tansaniaa
@@ -1708,23 +1707,29 @@ Tongaa
 Trinidad und Tobagoa
 Tschechische Republika
 Tunesiena
-Türkei* m d
+Türkeid m
+Turkmenistana
 Tuvalua
 Ukrainea
 Ungarnb
 Uruguaya
 Vanuatua
-Venezuela* a
+Venezuelaa
 Vereinigte Arabische Emiratea
 Vereinigte Staaten* b c
 Vereinigtes Königreich* a
-Bermudasv
-Falklandinselnv
-Gibraltarv
-Insel Manw
-Kaimaninselnv
-Vietname
+Bermudasw
+Falklandinselnw
+Gibraltarw
+Insel Manx
+Kaimaninselnw
 
+29. Oktober
+1998 B
+23. Mai
+2005 B
+9. Juni
+1980
 15. Dezember 1987 B
 16. Januar
 1997 B
@@ -1764,6 +1769,8 @@ Vietname
 1980 B
 10. Oktober
 1990 B
+4. Februar
+2009 B
 22. August
 1985 B
 25. Oktober
@@ -1790,9 +1797,13 @@ Vietname
 1986
 9. Mai
 1988
-29. Mai
-1991 B
 
+29. Januar
+1999
+23. Mai
+2005
+2. Oktober
+1983
 15. März
 1988
 16. April
@@ -1839,6 +1850,8 @@ Vietname
 1983
 10. Januar
 1991
+4. Mai
+2009
 22. November 1985
 25. Januar
 1994
@@ -1864,9 +1877,6 @@ Vietname
 1986
 23. Juni
 1988
-29. August
-1991
-
 25
 
 0.814.288.2
@@ -1877,21 +1887,25 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Vietname
 Zyperna
 
+29. Mai
 22. Juni
 
 *
 
 Inkrafttreten
 
+1991 B
 1989 B
 
+29. August
+1991
 22. September 1989
 
 Vorbehalte und Erklärungen siehe hiernach.
@@ -1900,38 +1914,48 @@ Vorbehalte und Erklärungen siehe hiernach.
 
 der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/ eingesehen oder bei der
 DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a Dieser Staat hat die Anlagen III, IV und V des Übereink. angenommen.
-b Dieser Staat hat die Anlagen III und V des Übereink. angenommen.
-c Dieser Staat hat die Anlage IV des Übereink. nicht angenommen.
-d Dieser Staat hat die Anlage V des Übereinkommens angenommen.
-e Dieser Staat hat die Anlagen III, IV und V des Übereink. nicht angenommen.
-f Dieser Staat hat die Anlagen III und IV des Übereink. angenommen.
-g Die Anlagen III, IV und V gelten für Hong Kong.
-h Vom 11. April 1985 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1.
-Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
+Dieser Staat hat die Anlagen III, IV und V des Übereink. angenommen.
+Dieser Staat hat die Anlagen III und V des Übereink. angenommen.
+Dieser Staat hat die Anlage IV des Übereink. nicht angenommen.
+Dieser Staat hat die Anlage V des Übereinkommens angenommen.
+Dieser Staat hat die Anlagen III, IV und V des Übereink. nicht angenommen.
+Dieser Staat hat die Anlagen III und IV des Übereink. angenommen.
+Die Anlagen III, IV und V gelten für Hong Kong.
+Vom 11. April 1985 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
 China. Auf Grund der chinesischen Erklärung vom 20. Juni 1997 ist das Übereinkommen
 seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 i Die Anlagen III, IV und V gelten für Macau.
-j Vom 24. August 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund
-einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
-bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
-Grund der chinesischen Erklärung vom 10. Dezember 1999 ist das Übereinkommen seit
-dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
+j Vom 24. Aug. 1999 bis zum 19. Dez. 1999 war das Übereinkommen auf Grund einer
+Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
+Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
+der chinesischen Erklärung vom 10. Dezember 1999 ist das Übereinkommen seit dem
+20. Dez. 1999 auch in der SAR Macau anwendbar.
 k Die Anlagen III, IV und V gelten auch für die Färöer.
 l Die Anlagen III und V gelten auch für Grönland.
 m Dieser Staat hat die Anlagen III und IV des Übereink. nicht angenommen.
 n Dieser Staat hat die Anlagen IV und V des Übereink. nicht angenommen.
 o Dieser Staat hat die Anlage IV nicht angenommen, davon ausgenommen ist die Antarktis.
-p Die Anlage IV gilt auch für Aruba.
-q Die Anlagen III und V gelten auch für die Niederländischen Antillen.
-r Dieser Staat hat die Anlagen IV und V des Übereink. angenommen.
-s Dieser Staat hat die Anlage III des Übereink. nicht angenommen.
-t Die Anlage IV ist am 27. September 2003 für die Schweiz in Kraft getreten (AS 2003
-3229).
-u 31.10.1980: Beitritt Sozialistische Föderative Republik Jugoslawien. 04.02.2003: Die
+p Die Anlagen III und V gelten auch für Aruba, Curaçao und Sint Maarten.
+q Die Anlage IV gilt auch für Aruba.
+r Anlage IV zum Übereinkommen gilt auch für Curaçao und Sint Maarten mit Wirkung ab
+14. Sept. 2009.
+s Dieser Staat hat die Anlagen IV und V des Übereink. angenommen.
+t Dieser Staat hat die Anlage III des Übereink. nicht angenommen.
+u Die Anlage IV ist am 27. Sept. 2003 für die Schweiz in Kraft getreten
+(AS 2003 3229).
+v 31.10.1980: Beitritt Sozialistische Föderative Republik Jugoslawien. 04.02.2003: Die
 Bundesrepublik Jugoslawien wird zu Serbien und Montenegro.
-v Die Ratifikation gilt nur für die Anlagen I, II, III und V des Übereinkommens.
-w Die Anlagen I, II, III und V des Übereink. gelten auch für die Insel Man.
+w Die Ratifikation gilt nur für die Anlagen I, II, III und V des Übereink.
+x Die Anlagen I, II, III und V des Übereink. gelten auch für die Insel Man.
+a
+b
+c
+d
+e
+f
+g
+h
 
 26
