@@ -4,8 +4,8 @@ sr: "0.232.142.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/252"
 title: "Accord du 17 octobre 2000 sur l'application de l'article 65 de la Convention sur la délivrance de brevets européens (Accord sur les langues)"
 lang: "fr"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/252/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-252-20080501-fr-pdf-a.pdf"
+version: "2011-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/252/20110623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-252-20110623-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,9 @@ Approuvé par l’Assemblée fédérale le 16 décembre 20051
 Instrument de ratification déposé par la Suisse le 12 juin 2006
 Entré en vigueur pour la Suisse le 1er mai 2008
 
-(Etat le 1er mai 2008)
+(Etat le 23
+
+juin 2011)
 
 Préambule
 Les Etats parties au présent Accord;
@@ -191,7 +193,7 @@ pleins pouvoirs, reconnus en bonne et due forme, ont signé le présent Accord.
 Fait à Londres le dix-sept octobre deux mille en un exemplaire original, en allemand, anglais et français, tous les textes faisant également foi.
 (Suivent les signatures)
 
-Champ d’application le 28 mars 2008
+Champ d’application le 23 juin 20114
 Etats parties
 
 Ratification
@@ -201,29 +203,37 @@ Allemagne
 Croatie
 Danemark
 France
+Hongrie
 Islande
 Lettonie
 Liechtenstein
+Lituanie
 Luxembourg
 Monaco
 Pays-Bas
 Royaume-Uni
 Slovénie
+Suède
 Suisse
 
 19 février
 31 octobre
 18 janvier
 29 janvier
+28 septembre
 31 août
 5 avril
 23 novembre
+22 janvier
 18 septembre
 12 novembre
 5 octobre
 15 août
 18 septembre
+29 avril
 12 juin
+
+4
 
 4
 
@@ -233,20 +243,26 @@ Entrée en vigueur
 2007 A
 2008
 2008
+2010 A
 2004 A
 2005 A
 2006
+2009 A
 2007
 2003
 2006
 2005
 2002 A
+2008
 2006
 
 1er mai
 1er mai
 1er mai
 1er mai
+1er janvier
+1er mai
+1er mai
 1er mai
 1er mai
 1er mai
@@ -261,6 +277,11 @@ Entrée en vigueur
 2008
 2008
 2008
+2011
+2008
+2008
+2008
+2009
 2008
 2008
 2008
@@ -268,5 +289,7 @@ Entrée en vigueur
 2008
 2008
 2008
-2008
-2008
+
+RO 2008 1744 et 2011 3301.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
