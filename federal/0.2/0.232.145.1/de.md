@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Budapester Vertrag vom 28. April 1977 über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren"
 lang: "de"
-version: "2009-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20090127/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20090127-de-pdf-a.pdf"
+version: "2011-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20110623/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20110623-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 10. März 19812
 Schweizerische Ratifikationsurkunde hinterlegt am 19. Mai 1981
 In Kraft getreten für die Schweiz am 19. August 1981
 
-(Stand am 27. Januar 2009)
+(Stand am 23. Juni 2011)
 
 Einleitende Bestimmungen
 Art. 1
@@ -114,7 +114,7 @@ Buchstabe a verlangen.
 
 SR 0.232.145.11
 
-Hinterlegung von Mikroorganismen – Budapester Vertrag
+Hinterlegung von Mikroorganismen. Budapester Vertrag
 
 0.232.145.1
 
@@ -215,7 +215,7 @@ vi) nach Massgabe der Ausführungsordnung dem Hinterleger eine Empfangsbestätig
 
 4
 
-Hinterlegung von Mikroorganismen – Budapester Vertrag
+Hinterlegung von Mikroorganismen. Budapester Vertrag
 
 0.232.145.1
 
@@ -310,7 +310,7 @@ und deren sämtliche Mitgliedstaaten dem Internationalen (Pariser) Verband
 zum Schutz des gewerblichen Eigentums angehören, kann beim Generaldirektor eine Erklärung einreichen, dass sie die in Artikel 3 Absatz 1 Buchstabe a vorgesehene Anerkennungsverpflichtung, die Verpflichtung betreffend die in Artikel 3 Absatz 2 vorgesehenen Erfordernisse sowie alle
 Wirkungen der auf zwischenstaatliche Organisationen für gewerbliches Eigentum anwendbaren Bestimmungen dieses Vertrags und der Ausführungsordnung anerkennt. Wird die in Satz 1 bezeichnete Erklärung vor Inkrafttre6
 
-Hinterlegung von Mikroorganismen – Budapester Vertrag
+Hinterlegung von Mikroorganismen. Budapester Vertrag
 
 0.232.145.1
 
@@ -404,7 +404,7 @@ zweckdienlich sind.
 
 8
 
-Hinterlegung von Mikroorganismen – Budapester Vertrag
+Hinterlegung von Mikroorganismen. Budapester Vertrag
 
 b)
 
@@ -531,7 +531,7 @@ Vertrags den Vorrang.
 
 10
 
-Hinterlegung von Mikroorganismen – Budapester Vertrag
+Hinterlegung von Mikroorganismen. Budapester Vertrag
 
 0.232.145.1
 
@@ -635,7 +635,7 @@ Unterzeichnung und Sprachen des Vertrags
 
 12
 
-Hinterlegung von Mikroorganismen – Budapester Vertrag
+Hinterlegung von Mikroorganismen. Budapester Vertrag
 
 0.232.145.1
 
@@ -714,9 +714,9 @@ Geschehen zu Budapest am achtundzwanzigsten April neunzehnhundertsiebenundsiebzi
 
 0.232.145.1
 
-Hinterlegung von Mikroorganismen – Budapester Vertrag
+Hinterlegung von Mikroorganismen. Budapester Vertrag
 
-Geltungsbereich am 27. Januar 20096
+Geltungsbereich am 23. Juni 20116
 Vertragsstaaten
 
 Afrikanische Regionale
@@ -730,6 +730,7 @@ Belarus
 Belgien
 Bosnien und Herzegowina
 Bulgarien
+Chile
 China
 Costa Rica
 Dänemark
@@ -754,16 +755,12 @@ Israel
 Italien
 Japan
 Jordanien
-Kanada
-Kasachstan
-Kirgisistan
-Korea (Nord-)
+
 6
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -783,6 +780,8 @@ Inkrafttreten
 2008 B
 19. Juli
 1978
+5. Mai
+2011
 1. April
 1995 B
 30. Juni
@@ -813,6 +812,8 @@ Inkrafttreten
 2009
 19. August
 1980
+5. August
+2011
 1. Juli
 1995
 30. September 2008
@@ -856,13 +857,6 @@ Inkrafttreten
 1980 B
 14. August
 2008 B
-21. Juni
-1996 B
-24. Januar
-2002 B
-17. Februar
-2003 B
-21. November 2001 B
 
 2000
 
@@ -888,14 +882,9 @@ Inkrafttreten
 19. August
 1980
 14. November 2008
-21. September 1996
-24. April
-2002
-17. Mai
-2003
-21. Februar
-2002
 
+AS 1981 1293, 1984 221 609, 1985 1470, 1987 818, 1990 912 1604, 2003 3785,
+2005 4951, 2007 1337, 2009 601 und 2011 3547.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
 
@@ -909,17 +898,22 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kanada
+Kasachstan
+Kirgisistan
+Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
 Lettland
 Liechtenstein
 Litauen
+Luxemburg
+Marokko
 Mazedonien
 Mexiko
 Moldau
@@ -928,7 +922,8 @@ Montenegro
 Nicaragua
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Sint Maarten
 Norwegen
 Oman
 Österreich
@@ -951,11 +946,14 @@ Trinidad und Tobago
 Tschechische Republik
 Tunesien
 Türkei
-Ukraine
-Ungarn
-Usbekistan
-Vereinigte Staaten
 
+21. Juni
+1996 B
+24. Januar
+2002 B
+17. Februar
+2003 B
+21. November 2001 B
 28. Dezember 1987 B
 25. November 1999 B
 19. November 1993 B
@@ -964,6 +962,10 @@ Vereinigte Staaten
 1981 B
 9. Februar
 1998 B
+29. April
+2010
+20. April
+2011 B
 30. Mai
 2002 B
 21. Dezember 2000 B
@@ -971,9 +973,11 @@ Vereinigte Staaten
 1994 N
 23. Oktober
 1998 B
-25. November 1993 B
+4. Dezember 2006 N
 10. Mai
 2006 B
+2. April
+1987
 2. April
 1987
 2. April
@@ -1017,14 +1021,14 @@ Vereinigte Staaten
 2004 B
 31. August
 1998 B
-2. April
-1997 B
-11. Juli
-1978
-12. Oktober
-2001 B
-24. September 1979
 
+21. September 1996
+24. April
+2002
+17. Mai
+2003
+21. Februar
+2002
 28. März
 1988
 25. Februar
@@ -1036,6 +1040,10 @@ Vereinigte Staaten
 1981
 9. Mai
 1998
+29. Juli
+2010
+20. Juli
+2011
 30. August
 2002
 21. März
@@ -1050,6 +1058,9 @@ Vereinigte Staaten
 2. Juli
 1987
 2. Juli
+1987
+2. Juli
+1987
 2. Juli
 1987
 1. Januar
@@ -1092,6 +1103,36 @@ Vereinigte Staaten
 23. Mai
 2004
 30. November 1998
+
+16
+
+0.232.145.1
+
+Hinterlegung von Mikroorganismen. Budapester Vertrag
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Ukraine
+Ungarn
+Usbekistan
+Vereinigte Staaten
+Vereinigtes Königreich
+
+2. April
+1997 B
+11. Juli
+1978
+12. Oktober
+2001 B
+24. September 1979
+29. September 1980
+
 2. Juli
 1997
 19. August
@@ -1100,26 +1141,6 @@ Vereinigte Staaten
 2002
 19. August
 1980
-
-16
-
-0.232.145.1
-
-Hinterlegung von Mikroorganismen – Budapester Vertrag
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Inkrafttreten
-
-Vereinigtes Königreich
-
-29. September 1980
-
 29. Dezember 1980
 
 *
