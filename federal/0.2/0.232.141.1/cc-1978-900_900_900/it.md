@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/900_900_900"
 title: "Trattato di cooperazione del 19 giugno 1970 in materia di brevetti (PCT)"
 short: "PCT"
 lang: "it"
-version: "2009-03-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20090330/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20090330-it-pdf-a.pdf"
+version: "2011-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20110623/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20110623-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 29 novembre 19762
 Istrumento di ratificazione depositato dalla Svizzera il 14 settembre 1977
 Entrato in vigore per la Svizzera il 24 gennaio 1978
 
-(Stato 6 giugno 2009)
+(Stato 23 giugno 2011)
 
 Gli Stati contraenti,
 Desiderosi di contribuire allo sviluppo della scienza e della tecnica,
@@ -2474,7 +2474,7 @@ Fatto a Washington il diciannove giugno millenovecentosettanta.
 
 Cooperazione in materia di brevetti. Trattato
 
-Campo d'applicazione il 6 giugno 200956
+Campo d'applicazione il 23 giugno 201156
 Stati partecipanti
 
 Ratifica
@@ -2505,9 +2505,9 @@ Camerun
 Canada
 Ceca, Repubblica
 Ciad
+Cile*
 Cinaa
 Hong Kong
-Cile*
 Cipro
 Colombia
 Comore
@@ -2518,9 +2518,6 @@ Costa Rica
 Côte d'Ivoire
 Croazia
 Cuba*
-Danimarca
-Dominica
-Dominicana, Repubblica
 
 4 luglio
 8 dicembre
@@ -2545,6 +2542,7 @@ Dominicana, Repubblica
 2 ottobre
 18 dicembre
 12 febbraio
+2 marzo
 
 1995 A
 1999
@@ -2569,6 +2567,7 @@ Dominicana, Repubblica
 1989
 1992 S
 1974 A
+2009 A
 
 4 ottobre
 8 marzo
@@ -2593,6 +2592,7 @@ Dominicana, Repubblica
 2 gennaio
 1° gennaio
 24 gennaio
+2 giugno
 
 1995
 2000
@@ -2617,9 +2617,9 @@ Dominicana, Repubblica
 1990
 1993
 1978
+2009
 
 6 giugno
-2 marzo
 1° gennaio
 29 novembre
 3 gennaio
@@ -2630,12 +2630,8 @@ Dominicana, Repubblica
 31 gennaio
 1° aprile
 16 aprile
-1° settembre
-7 maggio
-28 febbraio
 
 1997
-2009 A
 1998 A
 2000 A
 2005 A
@@ -2646,12 +2642,8 @@ Dominicana, Repubblica
 1991
 1998 A
 1996 A
-1978
-1999 A
-2007 A
 
 1° luglio
-2 giugno
 1° aprile
 28 febbraio
 3 aprile
@@ -2662,12 +2654,8 @@ Dominicana, Repubblica
 30 aprile
 1° luglio
 16 luglio
-1° dicembre
-7 agosto
-28 maggio
 
 1997
-2009
 1998
 2001
 2005
@@ -2678,14 +2666,14 @@ Dominicana, Repubblica
 1991
 1998
 1996
-1978
-1999
-2007
 
 56
 
 Entrata in vigore
 
+RU 1978 1026, 1979 159 1124, 1981 79 1755, 1982 1291, 1984 566, 1985 1469, 1987
+706, 1988 1832, 1989 633, 1990 851, 1991 966, 1995 4044, 2004 2587, 2005 1507, 2006
+2113, 2007 1335, 2009 2537 e 2011 3545.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -2702,6 +2690,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Danimarca
+Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -2710,7 +2701,7 @@ Estonia
 Filippine
 Finlandia*
 Francia*
-Dipartimenti e territori d'oltra
+Dipartimenti e territori d'oltre
 mare*
 Gabon
 Gambia
@@ -2743,10 +2734,10 @@ Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
-Madagascar
-Malawi
-Malaysia*
 
+1° settembre
+7 maggio
+28 febbraio
 7 febbraio
 6 giugno
 17 maggio
@@ -2756,6 +2747,9 @@ Malaysia*
 1° luglio
 25 novembre
 
+1978
+1999 A
+2007 A
 2001 A
 2003
 2006 A
@@ -2765,6 +2759,9 @@ Malaysia*
 1980
 1977
 
+1° dicembre
+7 agosto
+28 maggio
 7 maggio
 6 settembre
 17 agosto
@@ -2774,6 +2771,9 @@ Malaysia*
 1° ottobre
 25 febbraio
 
+1978
+1999
+2007
 2001
 2003
 2006
@@ -2815,9 +2815,6 @@ Malaysia*
 5 aprile
 31 gennaio
 10 maggio
-27 marzo
-16 maggio
-16 maggio
 
 1977
 1975 A
@@ -2851,9 +2848,6 @@ Malaysia*
 1994 A
 1978
 1995 A
-1972
-1972 A
-2006 A
 
 25 febbraio
 24 gennaio
@@ -2887,9 +2881,6 @@ Malaysia*
 5 luglio
 30 aprile
 10 agosto
-24 gennaio
-24 gennaio
-16 agosto
 
 1978
 1978
@@ -2923,17 +2914,14 @@ Malaysia*
 1994
 1978
 1995
-1978
-1978
-2006
 
 44
 
 Entrata in vigore
 
-Cooperazione in materia di brevetti. Trattato
-
 0.232.141.1
+
+Cooperazione in materia di brevetti. Trattato
 
 Stati partecipanti
 
@@ -2942,8 +2930,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Madagascar
+Malawi
+Malaysia*
 Mali
 Malta*
 Marocco
@@ -2962,16 +2951,19 @@ Norvegia*
 Nuova Zelanda
 Oman
 Paesi Bassi
-Antille olandesi
 Aruba
+Curaçao
+Sint Maarten
 Papua Nuova Guinea
 Perù
 Polonia*
 Portogallo
+Qatar*
 Regno Unito*
 Isola di Man
 Rep. Centrafricana
 Romania*
+Ruanda
 Russia*
 Saint Kitts e Nevis
 Saint Lucia*
@@ -2982,55 +2974,72 @@ Seicelle
 Senegal
 Serbia
 Sierra Leone
-Singapore
-Siria
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
 
+27 marzo
+16 maggio
+16 maggio
 19 luglio
-1984 A
-1° dicembre 2006 A
+1° dicembre
 8 luglio
-1999 A
 13 gennaio
-1983 A
 1° ottobre
-1994 A
 14 febbraio
-1994 S
 22 marzo
-1979
 27 febbraio
-1991 A
-1° novembre 1996 A
+4 dicembre
 18 febbraio
-2000 A
 1° ottobre
-2003 A
-6 dicembre 2002 A
-21 dicembre 1992 A
+6 dicembre
+21 dicembre
 8 febbraio
-2005 A
 1° ottobre
-1979
-1° settembre 1992 A
+1° settembre
 26 luglio
-2001 A
 10 aprile
-1979
+23 dicembre
 10 aprile
-1979
-23 dicembre 1985
+10 aprile
 14 marzo
-2003 A
 6 marzo
-2009 A
-25 settembre 1990 A
+25 settembre
 24 agosto
-1992 A
+3 maggio
 
+Entrata in vigore
+
+1972
+1972 A
+2006 A
+1984 A
+2006 A
+1999 A
+1983 A
+1994 A
+1994 S
+1979
+1991 A
+2006 S
+2000 A
+2003 A
+2002 A
+1992 A
+2005 A
+1979
+1992 A
+2001 A
+1979
+1985
+1979
+1979
+2003 A
+2009 A
+1990 A
+1992 A
+2011 A
+
+24 gennaio
+24 gennaio
+16 agosto
 19 ottobre
 1° marzo
 8 ottobre
@@ -3049,13 +3058,18 @@ Sri Lanka
 1° dicembre
 26 ottobre
 10 luglio
-10 luglio
 1° gennaio
+10 luglio
+10 luglio
 14 giugno
 6 giugno
 25 dicembre
 24 novembre
+3 agosto
 
+1978
+1978
+2006
 1984
 2007
 1999
@@ -3074,18 +3088,22 @@ Sri Lanka
 1992
 2001
 1979
-1979
 1986
+1979
+1979
 2003
 2009
 1990
 1992
+2011
 
 27 luglio
 1983
 15 settembre 1971 A
 23 aprile
 1979
+31 maggio
+2011 A
 29 dicembre 1977
 27 luglio
 2005 A
@@ -3103,18 +3121,11 @@ Sri Lanka
 1° novembre 1996
 17 marzo
 1997 A
-23 novembre 1994 A
-26 marzo
-2003
-30 dicembre 1992 S
-1° dicembre 1993 A
-16 agosto
-1989 A
-26 novembre 1981 A
 
 29 ottobre
 24 gennaio
 23 luglio
+31 agosto
 29 marzo
 27 ottobre
 30 agosto
@@ -3125,16 +3136,11 @@ Sri Lanka
 24 gennaio
 1° febbraio
 17 giugno
-23 febbraio
-26 giugno
-1° gennaio
-1° marzo
-16 novembre
-26 febbraio
 
 1983
 1978
 1979
+2011
 1978
 2005
 1996
@@ -3145,12 +3151,6 @@ Sri Lanka
 1978
 1997
 1997
-1995
-2003
-1993
-1994
-1989
-1982
 45
 
 0.232.141.1
@@ -3164,6 +3164,18 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Singapore
+23 novembre
+Siria
+26 marzo
+Slovacchia
+30 dicembre
+Slovenia
+1° dicembre
+Spagna
+16 agosto
+Sri Lanka
+26 novembre
 Stati Uniti*
 26 novembre
 Tutti i territori di cui gli Stati
@@ -3184,6 +3196,8 @@ Tagikistan*
 14 febbraio
 Tanzania
 14 giugno
+Thailandia*
+24 settembre
 Togo
 28 gennaio
 Trinidad e Tobago
@@ -3210,14 +3224,34 @@ Zimbabwe
 11 marzo
 *
 
+a
+
 46
 
 Entrata in vigore
 
+1994 A
+2003
+1992 S
+1993 A
+1989 A
+1981 A
 1975
 
+23 febbraio
+26 giugno
+1° gennaio
+1° marzo
+16 novembre
+26 febbraio
 24 gennaio
 
+1995
+2003
+1993
+1994
+1989
+1982
 1978
 
 1975
@@ -3228,6 +3262,7 @@ Entrata in vigore
 1994 A
 1994 S
 1999 A
+2009 A
 1975
 1993 A
 2001 A
@@ -3249,6 +3284,7 @@ Entrata in vigore
 20 settembre
 25 dicembre
 14 settembre
+24 dicembre
 24 gennaio
 10 marzo
 10 dicembre
@@ -3270,6 +3306,7 @@ Entrata in vigore
 1994
 1991
 1999
+2009
 1978
 1994
 2001
@@ -3284,8 +3321,8 @@ Entrata in vigore
 1997
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/ oppure ottenuto
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà
+intellettuale: http://www.wipo.int/treaties/fr/ oppure ottenuto presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Il trattato non s'applica al Macao.

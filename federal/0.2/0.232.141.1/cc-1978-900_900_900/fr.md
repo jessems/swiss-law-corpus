@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/900_900_900"
 title: "Traité de coopération du 19 juin 1970 en matière de brevets (PCT)"
 short: "PCT"
 lang: "fr"
-version: "2009-03-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20090330/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20090330-fr-pdf-a.pdf"
+version: "2011-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20110623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20110623-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 29 novembre 19761
 Instrument de ratification déposé par la Suisse le 14 septembre 1977
 Entré en vigueur pour la Suisse le 24 janvier 1978
 
-(Etat le 6 juin 2009)
+(Etat le 23 juin 2011)
 
 Les Etats contractants,
 Désireux de contribuer au développement de la science et de la technologie,
@@ -2499,7 +2499,7 @@ RS 0.232.01/.04
 
 Propriété industrielle
 
-Champ d’application le 6 juin 200956
+Champ d’application le 23 juin 201156
 Etats parties
 
 Ratification
@@ -2543,9 +2543,6 @@ Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba*
-Danemark
-Dominique
-Egypte
 
 16 décembre
 4 juillet
@@ -2583,9 +2580,6 @@ Egypte
 31 janvier
 1er avril
 16 avril
-1er septembre
-7 mai
-6 juin
 
 56
 
@@ -2629,9 +2623,6 @@ Entrée en vigueur
 1991
 1998 A
 1996 A
-1978
-1999 A
-2003
 
 16 mars
 4 octobre
@@ -2669,9 +2660,6 @@ Entrée en vigueur
 30 avril
 1er juillet
 16 juillet
-1er décembre
-7 août
-6 septembre
 
 1999
 1995
@@ -2709,10 +2697,10 @@ Entrée en vigueur
 1991
 1998
 1996
-1978
-1999
-2003
 
+RO 1978 1026, 1979 159 1124, 1981 79 1755, 1982 1291, 1984 566, 1985 1469, 1987
+706, 1988 1832, 1989 633, 1990 851, 1991 966, 1995 4044, 2004 2587, 2005 1507, 2006
+2113, 2007 1335, 2009 2537 et 2011 3545.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -2729,12 +2717,15 @@ succession (S)
 
 Entrée en vigueur
 
+Danemark
+Dominique
+Egypte
 El Salvador
 Emirats arabes unis
 Equateur
 Espagne
 Estonie
-Etats-Unis* **
+Etats-Unis*
 Finlande*
 France*
 Départements et territoires
@@ -2770,10 +2761,10 @@ Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
-Madagascar
-Malaisie*
-Malawi
 
+1er septembre
+7 mai
+6 juin
 17 mai
 10 décembre
 7 février
@@ -2783,6 +2774,9 @@ Malawi
 1er juillet
 25 novembre
 
+1978
+1999 A
+2003
 2006 A
 1998 A
 2001 A
@@ -2792,6 +2786,9 @@ Malawi
 1980
 1977
 
+1er décembre
+7 août
+6 septembre
 17 août
 10 mars
 7 mai
@@ -2801,6 +2798,9 @@ Malawi
 1er octobre
 25 février
 
+1978
+1999
+2003
 2006
 1999
 2001
@@ -2842,9 +2842,6 @@ Malawi
 5 avril
 31 janvier
 10 mai
-27 mars
-16 mai
-16 mai
 
 1977
 1975 A
@@ -2878,9 +2875,6 @@ Malawi
 1994 A
 1978
 1995 A
-1972
-2006 A
-1972 A
 
 25 février
 24 janvier
@@ -2914,9 +2908,6 @@ Malawi
 5 juillet
 30 avril
 10 août
-24 janvier
-16 août
-24 janvier
 
 1978
 1978
@@ -2950,9 +2941,6 @@ Malawi
 1994
 1978
 1995
-1978
-2006
-1978
 43
 
 0.232.141.1
@@ -2966,8 +2954,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Madagascar
+Malaisie*
+Malawi
 Mali
 Malte*
 Maroc
@@ -2989,12 +2978,14 @@ Ouganda
 Ouzbékistan*
 Papouasie-Nouvelle-Guinée
 Pays-Bas
-Antilles néerlandaises
 Aruba
+Curaçao
+Sint Maarten
 Pérou
 Philippines
 Pologne*
 Portugal
+Qatar*
 République centrafricaine
 République dominicaine
 République tchèque
@@ -3002,56 +2993,109 @@ Roumanie*
 Royaume-Uni*
 Ile de Man
 Russie*
+Rwanda
 Sainte-Lucie*
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
-Sao Tomé-et-Principe
-Sénégal
-Serbie
-Seychelles
-Sierra Leone
-Singapour
 
+27 mars
+16 mai
+16 mai
 19 juillet
-1984 A
-1er décembre 2006 A
+1er décembre
 8 juillet
-1999 A
 13 janvier
-1983 A
 1er octobre
-1994 A
 14 février
-1994 S
 22 mars
-1979
 27 février
-1991 A
-1er novembre 1996 A
+4 décembre
 18 février
-2000 A
 1er octobre
-2003 A
-6 décembre 2002 A
-21 décembre 1992 A
+6 décembre
+21 décembre
 8 février
-2005 A
 1er octobre
-1979
-1er septembre 1992 A
+1er septembre
 26 juillet
-2001 A
-9 novembre 1994 A
+9 novembre
 18 août
-1993 S
 14 mars
-2003 A
 10 avril
-1979
+23 décembre
 10 avril
-1979
+10 avril
+6 mars
+17 mai
+25 septembre
+24 août
+3 mai
+15 septembre
+28 février
+18 décembre
+23 avril
+24 octobre
+27 juillet
+29 décembre
+31 mai
+30 mai
+27 juillet
+14 septembre
+6 mai
 
+44
+
+Entrée en vigueur
+
+1972
+2006 A
+1972 A
+1984 A
+2006 A
+1999 A
+1983 A
+1994 A
+1994 S
+1979
+1991 A
+2006 S
+2000 A
+2003 A
+2002 A
+1992 A
+2005 A
+1979
+1992 A
+2001 A
+1994 A
+1993 S
+2003 A
+1979
+1985
+1979
+1979
+2009 A
+2001
+1990 A
+1992 A
+2011 A
+1971 A
+2007 A
+1992 S
+1979
+1977
+1983
+1977
+2011 A
+1996 A
+2005 A
+2004 A
+2002 A
+
+24 janvier
+16 août
+24 janvier
 19 octobre
 1er mars
 8 octobre
@@ -3073,12 +3117,14 @@ Singapour
 25 décembre
 14 juin
 10 juillet
-10 juillet
 1er janvier
+10 juillet
+10 juillet
 6 juin
 17 août
 25 décembre
 24 novembre
+3 août
 24 janvier
 28 mai
 1er janvier
@@ -3086,63 +3132,15 @@ Singapour
 24 janvier
 29 octobre
 29 mars
+31 août
 30 août
 27 octobre
 14 décembre
 6 août
-3 juillet
-24 janvier
-1er février
-7 novembre
-17 juin
-23 février
 
-44
-
-6 mars
-17 mai
-25 septembre
-24 août
-15 septembre
-28 février
-18 décembre
-23 avril
-24 octobre
-27 juillet
-29 décembre
-30 mai
-27 juillet
-14 septembre
-6 mai
-3 avril
-8 mars
-1er novembre
-7 août
-17 mars
-23 novembre
-
-2009 A
-2001
-1990 A
-1992 A
-1971 A
-2007 A
-1992 S
-1979
-1977
-1983
-1977
-1996 A
-2005 A
-2004 A
-2002 A
-2008 A
-1972
-1996
-2002 A
-1997 A
-1994 A
-
+1978
+2006
+1978
 1984
 2007
 1999
@@ -3164,12 +3162,14 @@ Singapour
 1991
 2003
 1979
-1979
 1986
+1979
+1979
 2009
 2001
 1990
 1992
+2011
 1978
 2007
 1993
@@ -3177,16 +3177,11 @@ Singapour
 1978
 1983
 1978
+2011
 1996
 2005
 2004
 2002
-2008
-1978
-1997
-2002
-1997
-1995
 
 0.232.141.1
 
@@ -3199,6 +3194,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour
 Slovaquie
 Slovénie
 Soudan
@@ -3210,6 +3211,7 @@ Syrie
 Tadjikistan*
 Tanzanie
 Tchad
+Thaïlande*
 Togo
 Trinité-et-Tobago
 Tunisie*
@@ -3220,6 +3222,12 @@ Vietnam
 Zambie
 Zimbabwe
 
+3 avril
+8 mars
+1er novembre
+7 août
+17 mars
+23 novembre
 30 décembre
 1er décembre
 16 janvier
@@ -3231,6 +3239,7 @@ Zimbabwe
 14 février
 14 juin
 12 février
+24 septembre
 28 janvier
 10 décembre
 10 septembre
@@ -3242,10 +3251,15 @@ Zimbabwe
 11 mars
 
 *
-**
 
 Entrée en vigueur
 
+2008 A
+1972
+1996
+2002 A
+1997 A
+1994 A
 1992 S
 1993 A
 1984 A
@@ -3257,6 +3271,7 @@ Entrée en vigueur
 1994 S
 1999 A
 1974 A
+2009 A
 1975
 1993 A
 2001 A
@@ -3267,6 +3282,12 @@ Entrée en vigueur
 2001 A
 1997 A
 
+3 juillet
+24 janvier
+1er février
+7 novembre
+17 juin
+23 février
 1er janvier
 1er mars
 16 avril
@@ -3278,6 +3299,7 @@ Entrée en vigueur
 25 décembre
 14 septembre
 24 janvier
+24 décembre
 24 janvier
 10 mars
 10 décembre
@@ -3288,6 +3310,12 @@ Entrée en vigueur
 15 novembre
 11 juin
 
+2008
+1978
+1997
+2002
+1997
+1995
 1993
 1994
 1984
@@ -3299,6 +3327,7 @@ Entrée en vigueur
 1991
 1999
 1978
+2009
 1978
 1994
 2001
@@ -3310,12 +3339,10 @@ Entrée en vigueur
 1997
 
 Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation
-mondiale de la propriété intellectuelle: http://www.wipo.int/treaties/fr ou obtenus à la
-Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
+la propriété intellectuelle: http://www.wipo.int/treaties/fr ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 45
 
