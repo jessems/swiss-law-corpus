@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2011-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20110523/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20110523-it-pdf-a.pdf"
+version: "2011-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20110623/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20110623-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 23 maggio 2011)
+del 2 ottobre 2000 (Stato 23 giugno 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -290,8 +290,8 @@ http://www.un.org/sc/committees/1267/removed.shtml
 
 6
 
-Nuovo testo giusta il n. I dell'O del DFE del 6 mag. 2011, in vigore dal 23 mag. 2011
-(RU 2011 1797).
+Nuovo testo giusta il n. I dell'O del DFE del 6 mag. 2011 (RU 2011 1797). Vedi anche la
+mod. del 21 giu. 2011, in vigore dal 23 giu. 2011 (RU 2011 2933).
 L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU. Il testo completo
 dell’all. 2 nella sua ultima versione aggiornata e le modifiche successive possono
 essere ottenuti presso la Segreteria di Stato dell’economia (SECO), Sanzioni, Holzikofenweg 36, 3003 Berna. L’all. 2 e le sue modifiche si possono consultare anche all’indirizzo
@@ -2459,14 +2459,14 @@ Title: na Designation: na DOB: 24 Aug. 1962 POB: Kuwait Good quality a.k.a.:
 a) Al-Fauwaz, Khaled b) Al-Fauwaz, Khaled A. c) Al-Fawwaz, Khalid d) Al Fawwaz, Khalik e) Al-Fawwaz, Khaled f) Al Fawwaz, Khaled g) Khalid Abdulrahman
 H. Al Fawaz Low quality a.k.a.: na Nationality: Saudi Arabian Passport no.:
 Passport number 456682, issued on 6 Nov. 1990, expired on 13 Sep. 1995 National
+identification no.: na Address: London, United Kingdom Listed on: 24 Apr. 2002
+(amended on 26 Nov. 2004, 23 Apr. 2007, 21 Oct. 2010) Other information: In
 49
 
 946.203
 
 Commercio con l’estero
 
-identification no.: na Address: London, United Kingdom Listed on: 24 Apr. 2002
-(amended on 26 Nov. 2004, 23 Apr. 2007, 21 Oct. 2010) Other information: In
 custody in the United Kingdom as at October 2009. Review pursuant to Security
 Council resolution 1822 (2008) was concluded on 22 Apr. 2010.
 QI.A.228.06. Name: 1: MOHAMMED 2: AL GHABRA 3: na 4: na
@@ -2506,6 +2506,8 @@ b) Via Plebiscito 3, Cremona, Italy Listed on: 12 Nov. 2003 (amended on 20 Dec.
 2005, 31 Jul. 2006, 21 Dec. 2007) Other information: Sentenced to three years and
 four months of imprisonment in Brescia on 13 Jul. 2005. Subject to a decree of
 expulsion, suspended on 17 Apr. 2007 by the European Court of Human Rights.
+Free as of Sep. 2007. Review pursuant to Security Council resolution 1822 (2008)
+was concluded on 6 May 2010.
 50
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
@@ -2513,8 +2515,6 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-Free as of Sep. 2007. Review pursuant to Security Council resolution 1822 (2008)
-was concluded on 6 May 2010.
 QI.A.254.08. Name: 1: ABD AL-RAHMAN 2: MUHAMMAD 3: JAFFAR 4: ’ALI
 Title: na Designation: na DOB: 15 Jan. 1968 POB: Muharraq, Bahrain Good
 quality a.k.a.: a) Abd al-Rahman Muhammad Jaffir b) Abd al-Rahman Muhammad
@@ -2550,15 +2550,15 @@ Passport no.: na National identification no.: na Address: May be living in Pakis
 pursuant to Security Council resolution 1822 (2008) was concluded on 1 Jun. 2010.
 QI.A.176.04. Name: 1: IMAD 2: BEN BECHIR 3: BEN HAMDA 4: ALJAMMALI
 Title: na Designation: na DOB: 25 Jan. 1968 POB: Menzel Temine, Tunisia Good
+quality a.k.a.: na Low quality a.k.a.: na Nationality: Tunisian Passport no.:
+Tunisian passport number K693812, issued on 23 Apr. 1999, expired on 22 Apr.
+2004 National identification no.: na Address: via Dubini, n. 3, Gallarate, Varese,
 51
 
 946.203
 
 Commercio con l’estero
 
-quality a.k.a.: na Low quality a.k.a.: na Nationality: Tunisian Passport no.:
-Tunisian passport number K693812, issued on 23 Apr. 1999, expired on 22 Apr.
-2004 National identification no.: na Address: via Dubini, n. 3, Gallarate, Varese,
 Italy Listed on: 23 Jun. 2004 (amended on 20 Dec. 2005, 31 Jul. 2006, 17 Oct.
 2007) Other information: Fiscal Code: JMM MDI 68A25 Z352D. Currently imprisoned in Tunis (Tunisia). Italian Judicial Authorities have issued a warrant of
 arrest against him, which had not been executed as of Sep. 2007. Review pursuant to
@@ -2597,6 +2597,9 @@ Ahmed k) Azzarkaoui Abou Moussab l) El Zarquawi Abu Musaab m) Zarkaoui
 Abou Moussaab Low quality a.k.a.: a) Abu Ahmad b) Abu Ibrahim Nationality:
 na Passport no.: Jordanian passport number Z 264958 issued in Al Zarqaa, Jordan,
 issued on 4 Apr. 1999 National identification no.: Jordanian identity card number
+1433038, issued in Al Zarqaa, Jordan, issued on 4 Apr. 1999 Address: na Listed
+on: 23 Sep. 2003 (amended on 2 Jul. 2007, 18 Jul. 2007, 13 Aug. 2007) Other
+
 52
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
@@ -2604,8 +2607,6 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-1433038, issued in Al Zarqaa, Jordan, issued on 4 Apr. 1999 Address: na Listed
-on: 23 Sep. 2003 (amended on 2 Jul. 2007, 18 Jul. 2007, 13 Aug. 2007) Other
 information: Reportedly deceased in June 2006. Review pursuant to Security
 Council resolution 1822 (2008) was concluded on 29 Jul. 2010.
 QI.A.233.07. Name: 1: FAHD 2: MUHAMMAD 3: ’ABD AL-’AZIZ 4: ALKHASHIBAN
@@ -2644,14 +2645,14 @@ QI.A.74.02. Name: 1: TAREK 2: BEN HABIB 3: BEN AL-TOUMI 4: ALMAAROUFI
 Title: na Designation: na DOB: 23 Nov. 1965 POB: Ghardimaou, Tunisia Good
 quality a.k.a.: a) Abu Ismail b) Abou Ismail el Jendoubi c) Abou Ismail Al
 Djoundoubi Low quality a.k.a.: na Nationality: Tunisian Passport no.: Tunisian
+passport number E590976, issued on 19 Jun. 1987 expired on 18 Jun. 1992 National
+identification no.: na Address: Rue Léon Théodore Number 107/1, 1090 Jette,
 53
 
 946.203
 
 Commercio con l’estero
 
-passport number E590976, issued on 19 Jun. 1987 expired on 18 Jun. 1992 National
-identification no.: na Address: Rue Léon Théodore Number 107/1, 1090 Jette,
 Brussels, Belgium Listed on: 3 Sep. 2002 (amended on 26 Nov. 2004, 20 Dec.
 2005, 31 Jul. 2006, 3 Jul. 2007, 10 Aug. 2009, 25 Jan. 2010, 23 Dec. 2010) Other
 information: Belgian nationality withdrawn on 26 Jan. 2009. In detention in Nivelles, Belgium, as of Oct. 2010. Review pursuant to Security Council resolution
@@ -2691,14 +2692,14 @@ QI.A.273.09. Name: 1: FAZEEL-A-TUL 2: SHAYKH ABU MOHAMMED
 Title: na Designation: na DOB: a) Approximately 1967 b) Approximately 1961
 c) Approximately 1973 POB: Konar Province, Afghanistan Good quality a.k.a.:
 a) Shaykh Aminullah b) Sheik Aminullah c) Abu Mohammad Aminullah Peshawari
-54
+d) Abu Mohammad Amin Bishawri e) Abu Mohammad Shaykh Aminullah AlBishauri f) Shaykh Abu Mohammed Ameen al-Peshawari g) Shaykh Aminullah Al54
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-d) Abu Mohammad Amin Bishawri e) Abu Mohammad Shaykh Aminullah AlBishauri f) Shaykh Abu Mohammed Ameen al-Peshawari g) Shaykh Aminullah AlPeshawari Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: Ganj District, Peshawar, Pakistan Listed on: 29 Jun.
+Peshawari Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: Ganj District, Peshawar, Pakistan Listed on: 29 Jun.
 2009 Other information: Associated with Al-Qaida (QE.A.4.01.). In detention as at
 June 2009.
 QI.A.281.10. Name: 1: NAYIF 2: BIN-MUHAMMAD 3: AL-QAHTANI 4: na
@@ -2733,13 +2734,13 @@ Security Council resolution 1822 (2008) was concluded on 22 Apr. 2010.
 QI.A.282.10. Name: 1: QASIM 2: YAHYA 3: MAHDI 4: AL-RIMI
 Title: na Designation: na DOB: 5 Jun. 1978 POB: Sanaa, Yemen Good quality
 a.k.a.: a) Qasim Al-Rimi b) Qasim al-Raymi c) Qassim al-Raymi d) Qasim al-Rami
+Low quality a.k.a.: a) Qasim Yahya Mahdi ’Abd al-Rimi b) Abu Hurayah alSana’ai c) Abu ’Ammar Nationality: Yemeni Passport no.: Yemeni passport
 55
 
 946.203
 
 Commercio con l’estero
 
-Low quality a.k.a.: a) Qasim Yahya Mahdi ’Abd al-Rimi b) Abu Hurayah alSana’ai c) Abu ’Ammar Nationality: Yemeni Passport no.: Yemeni passport
 number 00344994, issued on 3 Jul. 1999 National identification no.: na Address:
 Yemen Listed on: 11 May 2010 Other information: Interpol Red Notice file for
 AL RIMI (f/n) Qassim Yahya Mahdi # 2006/6496, Control # A-478/3-2009.
@@ -2781,6 +2782,7 @@ Arabian passport number C102432, issued on 22 Apr. 2000, expired on 26 Feb.
 17/01/1426. National identification no.: Saudi Arabian national identification
 number 1008168450 Address: na Listed on: 19 Jan. 2010 Other information:
 Since Jan. 2009, deputy to Nasir ’abd-al-Karim ’Abdullah al-Wahishi
+(QI.A.274.10.), leader of Al-Qaida in the Arabian Peninsula (QE.A.129.10.) operating in Yemen and Saudi Arabia. Associated with senior Al-Qaida (QE.A.4.01.)
 56
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
@@ -2788,7 +2790,6 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-(QI.A.274.10.), leader of Al-Qaida in the Arabian Peninsula (QE.A.129.10.) operating in Yemen and Saudi Arabia. Associated with senior Al-Qaida (QE.A.4.01.)
 leadership. Was in custody of the United States of America between 2001–2007,
 detainee number 372. Fugitive in Saudi Arabia among the 85 most wanted persons.
 Located in Yemen as at Jan. 2010.
@@ -2826,14 +2827,14 @@ Italy Listed on: 3 Sep. 2002 (amended on 20 Dec. 2005, 31 Jul. 2006, 7 Jun. 2007
 TLLLHR69C26Z352G. Extradited from France to Italy on 6 Sep. 2006. Released
 from prison in Italy on 15 Jan. 2007. Sentenced in absentia in Tunisia to twenty
 years of imprisonment. Mother’s name is Essayda Bint Salih Al-Tlili. Review pursuant to Security Council resolution 1822 (2008) was concluded on 21 Apr. 2010.
+QI.A.178.04. Name: 1: CHABAANE 2: BEN MOHAMED 3: BEN MOHAMED
+4: AL-TRABELSI
 57
 
 946.203
 
 Commercio con l’estero
 
-QI.A.178.04. Name: 1: CHABAANE 2: BEN MOHAMED 3: BEN MOHAMED
-4: AL-TRABELSI
 Title: na Designation: na DOB: 1 May 1966 POB: Menzel Temime, Nabeul,
 Tunisia Good quality a.k.a.: Chabaane Ben Mohamed Trabelsi Low quality a.k.a.:
 na Nationality: Tunisian Passport no.: Tunisian passport number L945660, issued
@@ -2874,7 +2875,8 @@ National identification no.: na Address: Via unica Borighero n. 1, San Donato
 M.se (MI), Italy Listed on: 3 Sep. 2002 (amended on 20 Dec. 2005, 31 Jul. 2006)
 Other information: Italian Fiscal Code: WDDHBB70H10Z352O. Review pursuant
 to Security Council resolution 1822 (2008) was concluded on 29 Jul. 2010.
-
+QI.A.274.10. Name: 1: NASIR 2: ’ABD-AL-KARIM 3: ’ABDULLAH 4: ALWAHISHI
+Title: na Designation: na DOB: a) 1 Oct. 1976 b) 08/10/1396 (Hijri Calendar)
 58
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
@@ -2882,8 +2884,6 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-QI.A.274.10. Name: 1: NASIR 2: ’ABD-AL-KARIM 3: ’ABDULLAH 4: ALWAHISHI
-Title: na Designation: na DOB: a) 1 Oct. 1976 b) 08/10/1396 (Hijri Calendar)
 POB: Yemen Good quality a.k.a.: a) Nasir al-Wahishi b) Abu Basir Nasir alWahishi c) Naser Abdel Karim al-Wahishi d) Nasir Abd al-Karim al-Wuhayshi
 e) Abu Basir Nasir Al-Wuhayshi f) Nasser Abdul-karim Abdullah al-Wouhichi
 g) Abu Baseer al-Wehaishi h) Abu Basir Nasser al-Wuhishi i) Abdul Kareem
@@ -2921,15 +2921,15 @@ Vallecrosia (IM), Italy (Domicilie) Listed on: 12 Nov. 2003 (amended on 20 Dec.
 2005, 31 Jul. 2006, 10 Aug. 2009) Other information: Detained in Italy since
 11 Apr. 2008 for his implication in a case related to terrorism. Review pursuant to
 Security Council resolution 1822 (2008) was concluded on 6 May 2010.
+QI.A.6.01. Name: 1: AIMAN 2: MUHAMMED 3: RABI 4: AL-ZAWAHIRI
+Title: a) Doctor b) Dr. Designation: na DOB: 19 Jun. 1951 POB: Giza, Egypt
+Good quality a.k.a.: a) Ayman Al-Zawahari b) Ahmed Fuad Salim c) Al Zawahry
 59
 
 946.203
 
 Commercio con l’estero
 
-QI.A.6.01. Name: 1: AIMAN 2: MUHAMMED 3: RABI 4: AL-ZAWAHIRI
-Title: a) Doctor b) Dr. Designation: na DOB: 19 Jun. 1951 POB: Giza, Egypt
-Good quality a.k.a.: a) Ayman Al-Zawahari b) Ahmed Fuad Salim c) Al Zawahry
 Aiman Mohamed Rabi Abdel Muaz d) Al Zawahiri Ayman e) Abdul Qader Abdul
 Aziz Abdul Moez Al Doctor f) Al Zawahry Aiman Mohamed Rabi g) Al Zawahry
 Aiman Mohamed Rabie h) Al Zawahry Aiman Mohamed Robi i) Dhawahri Ayman
@@ -2970,6 +2970,7 @@ c) Mohamed Ben Belgacem Awani Low quality a.k.a.: a) Mohamed Abu Abda
 b) Abu Obeida Nationality: Tunisian Passport no.: na National identification no.:
 na Address: na Listed on: 24 Apr. 2002 (amended on 26 Nov. 2004, 9 Sep. 2005,
 31 Jul. 2006, 23 Dec. 2010) Other information: Professor of Chemistry. Deported
+from Italy to Tunisia on 27 Aug. 2006. Review pursuant to Security Council resolution 1822 (2008) was concluded on 22 Apr. 2010.
 
 60
 
@@ -2978,7 +2979,6 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-from Italy to Tunisia on 27 Aug. 2006. Review pursuant to Security Council resolution 1822 (2008) was concluded on 22 Apr. 2010.
 QI.A.184.05. Name: 1: MUHSIN 2: FADHIL 3: AYED 4: ASHOUR AL-FADHLI
 Title: na Designation: na DOB: 24 Apr. 1981 POB: Kuwait Good quality a.k.a.:
 a) Muhsin Fadhil ’Ayyid al Fadhli b) Muhsin Fadil Ayid Ashur al Fadhli c) Abu
@@ -3015,14 +3015,14 @@ sanctions measures set out in Security Council resolution 1844 (2008) concerning
 Somalia and Eritrea (see the «Consolidated List» section of the relevant Committee’s website at the following URL: http://www.un.org/sc/committees/751/index.shtml). Review pursuant to Security Council resolution 1822 (2008) was concluded on 22 Jun. 2010.
 QI.A.248.08. Name: 1: RICARDO 2: PEREZ 3: AYERAS 4: na
 Title: na Designation: na DOB: 15 Sep. 1973 POB: 24 Paraiso Street, Barangay
+Poblacion, Mandaluyong City, Philippines Good quality a.k.a.: a) Abdul Kareem
+Ayeras b) Abdul Karim Ayeras Low quality a.k.a.: a) Jimboy b) Isaac Jay Galang
 61
 
 946.203
 
 Commercio con l’estero
 
-Poblacion, Mandaluyong City, Philippines Good quality a.k.a.: a) Abdul Kareem
-Ayeras b) Abdul Karim Ayeras Low quality a.k.a.: a) Jimboy b) Isaac Jay Galang
 Perez c) Abdul Mujib d) Ricky Ayeras Nationality: Filipino Passport no.: na
 National identification no.: na Address: a) Barangay Mangayao, Tagkawayan,
 Quezon, Philippines b) Barangay Tigib, Ayungon, Negros Oriental, Philippines
@@ -3061,6 +3061,8 @@ on: 30 Sep. 2002 (amended on 26 Nov. 2004, 9 Sep. 2005, 2 Jul. 2007, 23 Dec.
 QI.B.266.08. Name: 1: MAHMOUD 2: MOHAMMAD 3: AHMED 4: BAHAZIQ
 Title: na Designation: na DOB: a) 17 Aug. 1943 b) 1943 c) 1944 POB: India
 Good quality a.k.a.: a) Bahaziq Mahmoud b) Abu Abd al-’Aziz c) Abu Abdul Aziz
+d) Shaykh Sahib Low quality a.k.a.: na Nationality: Saudi Arabian Passport
+no.: na National identification no.: Saudi Arabian national identification number
 62
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
@@ -3068,8 +3070,6 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-d) Shaykh Sahib Low quality a.k.a.: na Nationality: Saudi Arabian Passport
-no.: na National identification no.: Saudi Arabian national identification number
 4-6032-0048-1 Address: na Listed on: 10 Dec. 2008 Other information: Financier
 of Lashkar-e-Tayyiba (listed under permanent reference number QE.L.118.05.). Has
 served as the leader of Lashkar-e-Tayyiba in Saudi Arabia.
@@ -3110,14 +3110,14 @@ Mali Listed on: 22 Apr. 2010 Other information: Convicted in absentia by Algeria
 6 Jun. 2009 issued by the Tribunal of Sidi Mhamed, Algiers, Algeria. Algerian
 extradition request number 2307/09 of 3 Sep. 2009, presented to Malian authorities.
 INTERPOL File No. 19231/2009 of 26 June 2009; Control No. A-1819/6-2009.
+Father’s name is Ali Belkalem. Mother’s name is Fatma Saadoudi. Member of The
+Organization of Al-Qaida in the Islamic Maghreb (QE.T.14.01.)
 63
 
 946.203
 
 Commercio con l’estero
 
-Father’s name is Ali Belkalem. Mother’s name is Fatma Saadoudi. Member of The
-Organization of Al-Qaida in the Islamic Maghreb (QE.T.14.01.)
 QI.B.136.03. Name: 1: MOKHTAR 2: BELMOKHTAR 3: na 4: na
 Title: na Designation: na DOB: 1 Jun. 1972 POB: Ghardaia, Algeria Good quality
 a.k.a.: a) Abou Abbes Khaled b) Belaouar Khaled Abou El Abass c) Belaouer
@@ -3160,6 +3160,8 @@ Midlands, United Kingdom Listed on: 7 Feb. 2006 (amended on 22 Feb. 2006,
 1822 (2008) was concluded on 22 Dec. 2009.
 QI.B.68.02. Name: 1: ADEL 2: BEN AL-AZHAR 3: BEN YOUSSEF 4: BEN
 SOLTANE
+Title: na Designation: na DOB: 14 Jul. 1970 POB: Tunis, Tunisia Good quality
+a.k.a.: na Low quality a.k.a.: Zakariya Nationality: Tunisian Passport no.: Tunisian passport number M408665, issued on 4 Oct. 2000, expired 3 Oct. 2005
 64
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
@@ -3167,8 +3169,6 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-Title: na Designation: na DOB: 14 Jul. 1970 POB: Tunis, Tunisia Good quality
-a.k.a.: na Low quality a.k.a.: Zakariya Nationality: Tunisian Passport no.: Tunisian passport number M408665, issued on 4 Oct. 2000, expired 3 Oct. 2005
 National identification no.: na Address: Tunisia Listed on: 3 Sep. 2002 (amended
 on 20 Dec. 2005, 7 Jun. 2007, 23 Dec. 2010) Other information: Italian Fiscal
 Code: BNSDLA70L14Z352B. Deported from Italy to Tunisia on 28 February 2004.
@@ -3205,15 +3205,15 @@ Address: na Listed on: 25 Jan. 2001 Other information: Senior lieutenant of
 UBL. Review pursuant to Security Council resolution 1822 (2008) was concluded
 on 21 Jun. 2010.
 QI.B.117.03. Name: 1: ZULKEPLI 2: BIN MARZUKI 3: na 4: na
-Title: na Designation: na DOB: 3 Jul. 1968 POB: Selangor, Malaysia Good qual65
+Title: na Designation: na DOB: 3 Jul. 1968 POB: Selangor, Malaysia Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Malaysian Passport no.: A
+5983063 National identification no.: 680703-10-5821 Address: Taman Puchong
+Perdana, State of Selangor, Malaysia Listed on: 9 Sep. 2003 (amended on 3 May
+65
 
 946.203
 
 Commercio con l’estero
 
-ity a.k.a.: na Low quality a.k.a.: na Nationality: Malaysian Passport no.: A
-5983063 National identification no.: 680703-10-5821 Address: Taman Puchong
-Perdana, State of Selangor, Malaysia Listed on: 9 Sep. 2003 (amended on 3 May
 2004, 23 Feb. 2009, 10 Aug. 2009) Other information: Detained by Malaysian
 authorities on 3 Feb. 2007 and remained in custody as at Apr. 2009. Review pursuant to Security Council resolution 1822 (2008) was concluded on 19 Jun. 2009.
 QI.B.63.02. Name: 1: AL-MOKHTAR 2: BEN MOHAMED 3: BEN ALMOKHTAR 4: BOUCHOUCHA
@@ -3252,6 +3252,9 @@ BOYASSEER
 Title: na Designation: na DOB: 1961 POB: Benghazi, Libyan Arab Jamahiriya
 Good quality a.k.a.: a) Abu Al-Banaan b) Ibrahim Bouisir c) Ibrahim Buisir Low
 quality a.k.a.: na Nationality: a) Libyan b) Irish Passport no.: na National identification no.: na Address: Ireland Listed on: 4 Feb. 2009 (amended on 13 Mar.
+2009) Other information: A close associate of Usama Muhammed Awad Bin
+Laden (listed under permanent reference number QI.B.8.01.). Involved in supporting
+Al-Qaida (QE.A.4.01.) and Al-Qaida associated groups, including the Libyan
 66
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
@@ -3259,9 +3262,6 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-2009) Other information: A close associate of Usama Muhammed Awad Bin
-Laden (listed under permanent reference number QI.B.8.01.). Involved in supporting
-Al-Qaida (QE.A.4.01.) and Al-Qaida associated groups, including the Libyan
 Islamic Fighting Group (QE.L.11.01.) and Egyptian Islamic Jihad (QE.A.3.01.),
 through funding and media relations.
 QI.B.239.08. Name: 1: SUHAYL 2: FATILLOEVICH 3: BURANOV 4: na
@@ -3297,15 +3297,15 @@ QI.D.26.01. Name: 1: MAMOUN 2: DARKAZANLI 3: na 4: na
 Title: na Designation: na DOB: 4 Aug. 1958 POB: Damascus, Syrian Arab Republic Good quality a.k.a.: na Low quality a.k.a.: a) Abu Ilyas b) Abu Ilyas Al Suri
 c) Abu Luz d) Abu Al Loh e) Abu Ylias Nationality: a) Syrian b) German Passport no.: German passport number 1310636262, expired on 29 Oct. 2005 National
 identification no.: German identity card number 1312072688, expired on 29 Oct.
-67
+2005 Address: Uhlenhorster Weg 34, Hamburg, 22085 Germany Listed on: 17 Oct.
+2001 (amended on 10 Apr. 2003, 26 Nov. 2004, 2 Jul. 2007, 16 Dec. 2010) Other
+information: Father’s name is Mohammed Darkazanli. Mother’s name is Nur Al67
 
 946.203
 
 Commercio con l’estero
 
-2005 Address: Uhlenhorster Weg 34, Hamburg, 22085 Germany Listed on: 17 Oct.
-2001 (amended on 10 Apr. 2003, 26 Nov. 2004, 2 Jul. 2007, 16 Dec. 2010) Other
-information: Father’s name is Mohammed Darkazanli. Mother’s name is Nur AlHuda Sheibani Altgelbi. Review pursuant to Security Council resolution 1822
+Huda Sheibani Altgelbi. Review pursuant to Security Council resolution 1822
 (2008) was concluded on 15 Jun. 2010.
 QI.D.174.04. Name: 1: KAMAL 2: BEN MOHAMED 3: BEN AHMED 4:
 DARRAJI
@@ -3343,6 +3343,8 @@ e) Jolo, Sulu, Philippines, (previous address) f) Pollok, Cotabato, Philippines,
 Movement (QE.R.128.08.) and linked to the Abu Sayyaf Group (QE.A.1.01.).
 Arrested by the Philippine authorities on 30 March 2004. As at Jun. 2008 under trial
 at the Philippines Regional Trial Court Branch 261, Pasig City. Father’s name is
+Fernando Rafael Dellosa. Mother’s name is Editha Parado Cain. Review pursuant to
+Security Council resolution 1822 (2008) was concluded on 13 May 2010.
 
 68
 
@@ -3351,8 +3353,6 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-Fernando Rafael Dellosa. Mother’s name is Editha Parado Cain. Review pursuant to
-Security Council resolution 1822 (2008) was concluded on 13 May 2010.
 QI.D.243.08. Name: 1: FELICIANO 2: SEMBORIO 3: DELOS REYES JR. 4: na
 Title: Ustadz Designation: na DOB: 4 Nov. 1963 POB: Arco, Lamitan, Basilan,
 Philippines Good quality a.k.a.: a) Abubakar Abdillah b) Abdul Abdillah Low
@@ -3389,13 +3389,14 @@ QI.D.167.04. Name: 1: KAMEL 2: DJERMANE 3: na 4: na
 Title: na Designation: na DOB: 12 Oct. 1965 POB: Oum el Bouaghi, Algeria
 Good quality a.k.a.: a) Bilal b) Adel c) Fodhil d) Abou Abdeljalil Low quality
 a.k.a.: na Nationality: Algerian Passport no.: na National identification no.: na
-Address: Algeria Listed on: 3 May 2004 (amended on 7 Apr. 2008) Other infor69
+Address: Algeria Listed on: 3 May 2004 (amended on 7 Apr. 2008) Other information: Arrested in Libya on 30 Jun. 2004 and extradited to Algeria on 14 Jul.
+
+69
 
 946.203
 
 Commercio con l’estero
 
-mation: Arrested in Libya on 30 Jun. 2004 and extradited to Algeria on 14 Jul.
 2004. Review pursuant to Security Council resolution 1822 (2008) was concluded
 on 27 Jul. 2010.
 QI.D.249.08. Name: 1: YAHIA 2: DJOUADI 3: na 4: na
@@ -3438,6 +3439,7 @@ license number 04DFA8802 issued by the Ministry of Interior of the Central Bosni
 Canton, Travnik, Bosnia and Herzegovina Address: 175 Bosanska Street, Travnik,
 Bosnia and Herzegovina Listed on: 26 Dec. 2003 (amended on 16 Sep. 2008,
 24 Mar. 2009) Other information: Father’s name: Ekrem. Founder and head of AlHaramain Islamic Foundation (listed under permanent reference number
+QE.A.71.02.) from 1998 until 2002. Reportedly located in Bosnia and Herzegovina
 70
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
@@ -3445,7 +3447,6 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-QE.A.71.02.) from 1998 until 2002. Reportedly located in Bosnia and Herzegovina
 as at Dec. 2008. Also reported to travel often in the area of Kosovo. Working as a
 teacher at Elci Ibrahim Pasha’s Madrasah, Travnik, Bosnia and Herzegovina since
 Oct. 1994 to the present day (as at Dec. 2008). Review pursuant to Security Council
@@ -3484,15 +3485,14 @@ Title: na Designation: na DOB: 31 May 1963 POB: Sidi Kacem, Morocco Good
 quality a.k.a.: Abu Katada Low quality a.k.a.: na Nationality: Moroccan Passport no.: na National identification no.: na Address: vicolo S. Rocco, n. 10 –
 Casalbuttano, Cremona, Italy Listed on: 29 Jul. 2005 (amended on 21 Dec. 2007)
 Other information: Fiscal code: LBHHMD63E31Z330M. Acquitted by the Cremona Court of assizes on 15 Jul. 2006. Review pursuant to Security Council resolution 1822 (2008) was concluded on 21 Jun. 2010.
-
+QI.E.7.01. Name: 1: SOBHI 2: ABD AL AZIZ 3: MOHAMED 4: EL GOHARY
+ABU SINNA
 71
 
 946.203
 
 Commercio con l’estero
 
-QI.E.7.01. Name: 1: SOBHI 2: ABD AL AZIZ 3: MOHAMED 4: EL GOHARY
-ABU SINNA
 Title: na Designation: na DOB: 17 Jan. 1958 POB: El Behira, Egypt Good quality
 a.k.a.: a) Mohamed Atef b) Sheik Taysir Abdullah Low quality a.k.a.: a) Abu Hafs
 Al Masri b) Abu Hafs Al Masri El Khabir c) Taysir Nationality: Thought to be an
@@ -3534,6 +3534,7 @@ accessory to murder and of membership in a terrorist organization and sentenced 
 15 years of imprisonment on 8 Jan. 2007. Father’s name is Brahim Brik. Mother’s
 name is Habiba Abbes. Review pursuant to Security Council resolution 1822 (2008)
 was concluded on 20 May 2010.
+
 72
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
