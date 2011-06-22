@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/179745/fr"
+version: "2011-06-23"
+source: "https://www.lexfind.ch/tolv/179746/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -168,7 +168,8 @@ o) la commission consultative chargée d’évaluer les titres étrangers en mé
 p) la commission consultative chargée d’évaluer les formations de psychologues;
 q) la commission de contrôle du fonds des épizooties;
 r) la commission consultative en matière de gestion des chiens;
-s) la commission cantonale consultative pour la protection des animaux.
+s) la commission cantonale pour la protection des animaux; (6)
+t) la commission cantonale pour les expériences sur les animaux. (6)
 
 Chapitre II Nomination des membres des commissions
 Art. 9 Procédure en général
@@ -198,9 +199,9 @@ Une commission peut édicter un règlement interne de fonctionnement lorsque la 
 Art. 15 Présidence
 La présidence de la commission :
 a) assure la planification des tâches et leur suivi;
+
 b) convoque les séances, fixe l’ordre du jour et dirige les débats;
 c) traite les affaires courantes;
-
 d) représente, cas échéant, la commission.
 Art. 16 Secrétariat
 Le département auquel la commission est rattachée pourvoit aux besoins en matière de secrétariat.
@@ -255,7 +256,7 @@ ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dos
 établi et signé par l’intéressé.
 2 L’indemnité est calculée au tarif fixé à l’article 24.
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect du cadre budgétaire.
-4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 5.
+4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 6.
 Art. 26 Correction d’examens écrits; examens oraux
 La correction d’examens écrits respectivement la participation comme juré à des examens oraux sont rémunérées au tarif fixé à l’article 24.
 Art. 27 Calcul de la durée
@@ -279,8 +280,8 @@ Art. 31 Conseil d’Etat
 1 Conformément à l’article 4, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les arrêtés de nomination des membres des commissions officielles.
 2 Conformément à l’article 14, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les rapports annuels d’activité des commissions, dans les 4 semaines qui suivent
 leur réception.
-Art. 32 Chancellerie d’Etat et départements
 
+Art. 32 Chancellerie d’Etat et départements
 1 La chancellerie d’Etat établit la liste des commissions officielles, disponible par voie électronique.
 2 A cet effet, la chancellerie d’Etat gère une base de données contenant :
 a) le nom de chaque commission officielle et le département auquel elle est rattachée;
@@ -328,9 +329,11 @@ Entrée en vigueur
 
 12.01.2011
 06.04.2011
+15.06.2011
 
 20.01.2011
 14.04.2011
+23.06.2011
 
 Modifications :
 1. n. : 7/k
@@ -339,3 +342,4 @@ Modifications :
 a. : 6/k (d. : 6/l-w >> 6/k-v)
 4. n. : 3/y
 5. a. : 4/j, 4/k
+6. n. : 8/t; n.t. : 8/s
