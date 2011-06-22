@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protocole de 1978 relatif à la Convention internationale de 1973 pour la prévention de la pollution par les navires, du 17 février 1978 (avec annexes)"
 lang: "fr"
-version: "2008-12-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20081224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20081224-fr-pdf-a.pdf"
+version: "2011-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20110623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20110623-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 9 mars 19871
 Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 Entré en vigueur pour la Suisse le 15 mars 1988
 
-(Etat le 24 décembre 2008)
+(Etat le 23
+
+juin 2011)
 
 Les Parties au présent Protocole,
 reconnaissant que la Convention internationale de 1973 pour la prévention de la pollution par les navires peut contribuer de manière appréciable à la protection du
@@ -301,8 +303,7 @@ ou vidange.
 i) l’immersion au sens de la Convention sur la prévention de la pollution des mers résultant de l’immersion de déchets faite à Londres
 le 29 décembre 19727; ni
 ii) les déversements de substances nuisibles qui résultent directement
-de l’exploration, de l’exploitation et du traitement connexe au
-large des côtes des ressources minérales du fond des mers et des
+de l’exploration, de l’exploitation et du traitement connexe au large des côtes des ressources minérales du fond des mers et des
 océans; ni
 iii) les déversements de substances nuisibles effectués aux fins de recherches scientifiques légitimes visant à réduire ou à combattre la
 pollution.
@@ -637,10 +638,11 @@ par l’une quelconque des Annexes dans son intégralité.
 moment accepter cette Annexe en déposant auprès de l’Organisation un instrument
 du type visé au paragraphe 2 de l’article 13.
 3. Un Etat qui fait une déclaration en vertu du paragraphe 1 du présent article au
-sujet d’une Annexe facultative, et qui n’accepte pas cette Annexe par la suite conformément au paragraphe 2 du présent article n’assume aucune obligation et n’a le droit
-de se prévaloir d’aucun bénéfice découlant de la Convention en ce qui concerne les
-questions relevant de cette Annexe; dans la présente Convention, toutes les références aux Parties ne constituent pas de référence à cet Etat en ce qui concerne les
-questions qui relèvent de cette Annexe.
+sujet d’une Annexe facultative, et qui n’accepte pas cette Annexe par la suite
+conformément au paragraphe 2 du présent article n’assume aucune obligation et n’a
+le droit de se prévaloir d’aucun bénéfice découlant de la Convention en ce qui
+concerne les questions relevant de cette Annexe; dans la présente Convention, toutes
+les références aux Parties ne constituent pas de référence à cet Etat en ce qui concerne les questions qui relèvent de cette Annexe.
 4. L’Organisation informe les Etats qui ont signé le présente Convention ou qui y
 ont adhéré de toute déclaration faite en vertu du présent article ainsi que de la réception de tout instrument déposé conformément aux dispositions du paragraphe 2 du
 présent article.
@@ -1107,7 +1109,7 @@ constitué à cet effet de la même manière que le premier.
 Protection de l’équilibre écologique
 
 Champ d’application du protocole de 1978 et de la convention de 1973
-le 24 décembre 200811
+le 23 juin 201111
 Etats parties
 
 Ratification
@@ -1144,17 +1146,17 @@ Brésil* c
 Brunéi e
 Bulgarie* c
 Cambodge c
+Cameroun c
 Canada* f
 Cap-Vert c
-Chili g
-Chine a b
+Chili c g
+Chine c
 Hong Kong h i
 Macao j k
 Chypre c
 Colombie c
 Comores c
 Congo (Kinshasa) c
-Corée (Nord) c
 
 28 novembre
 9 janvier
@@ -1180,6 +1182,7 @@ Corée (Nord) c
 23 octobre
 12 décembre
 28 novembre
+18 septembre
 16 novembre
 4 juillet
 10 octobre
@@ -1190,7 +1193,6 @@ Corée (Nord) c
 27 juillet
 22 novembre
 7 septembre
-1er mai
 
 28 février
 1985
@@ -1238,6 +1240,7 @@ Corée (Nord) c
 1985
 28 février
 1995
+18 décembre 2009
 16 février
 1993
 4 octobre
@@ -1255,8 +1258,6 @@ Corée (Nord) c
 22 février
 2001
 7 décembre 2004
-1er août
-1985
 
 11
 
@@ -1286,6 +1287,7 @@ Corée (Nord) c
 1986 A
 1984 A
 1994 A
+2009 A
 1992 A
 2003 A
 1994 A
@@ -1296,8 +1298,8 @@ Corée (Nord) c
 1981 A
 2000 A
 2004 A
-1985 A
 
+RO 2005 1665, 2007 5199, 2009 619 et 2011 3557.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -1317,7 +1319,8 @@ réserve de ratification
 
 Entrée en vigueur
 
-Corée (Sud)* c
+Corée (Nord) c
+Corée (Sud) c
 Côte d’Ivoire c
 Croatie c
 Cuba l
@@ -1338,7 +1341,7 @@ France* c
 Gabon c
 Gambie c
 Géorgie c
-Ghana e
+Ghana c
 Grèce c
 Guatemala c
 Guinée c
@@ -1350,16 +1353,17 @@ Iles Cook
 Iles Marshall c
 Inde c
 Indonésie* e
-Iran d l
+Iran c
 Irlande c
 Islande a b
 Israël f
-Italie ** c
+Italie** c
 Jamaïque c
 Japon* c
 Jordanie a
-Kazakhstan c
 
+1er mai
+1985 A
 23 juillet
 1984 A
 5 octobre
@@ -1429,9 +1433,8 @@ Kazakhstan c
 1983 A
 2 juin
 2000 A
-7 mars
-1994 A
 
+1er août
 23 octobre
 5 janvier
 8 octobre
@@ -1473,8 +1476,8 @@ Kazakhstan c
 13 juin
 2 octobre
 2 septembre
-7 juin
 
+1985
 1984
 1988
 1991
@@ -1516,7 +1519,6 @@ Kazakhstan c
 1991
 1983
 2006
-1994
 23
 
 0.814.288.2
@@ -1535,20 +1537,21 @@ réserve de ratification
 
 Entrée en vigueur
 
+Kazakhstan c
 Kenya c
 Kiribati c
 Koweït c
 Lettonie c
 Liban c
-Libéria a b
+Libéria c
 Libye c
 Lituanie c
 Luxembourg c
 Madagascar c
-Malaisie d l
+Malaisie c
 Malawi c
 Maldives d
-Malte a b
+Malte c
 Maroc c
 Maurice c
 Mauritanie c
@@ -1562,22 +1565,22 @@ Myanmar e
 Namibie a b
 Nicaragua c
 Nigéria c
-Norvège** c b
+Norvège** b c
 Nouvelle-Zélande a o
 Oman* c
 Pakistan c
 Panama c
 Papouasie-Nouvelle-Guinée c
 Pays-Bas* ** c
-Antilles néerlandaises p
-Aruba q
+Aruba p q
+Curaçao p r
+Sint Maarten p r
 Pérou c
 Philippines c
 Pologne c
 Portugal c
-Qatar c
-République dominicaine c
 
+7 mars
 15 décembre
 5 février
 7 août
@@ -1612,15 +1615,15 @@ République dominicaine c
 20 février
 25 octobre
 30 juin
-30 juin
 1er janvier
+30 juin
+30 juin
 25 avril
 15 juin
 1er avril
 22 octobre
-8 mars
-24 juin
 
+7 juin
 15 mars
 5 mai
 7 novembre
@@ -1655,17 +1658,17 @@ République dominicaine c
 20 mai
 25 janvier
 2 octobre
-2 octobre
 1er janvier
+2 octobre
+2 octobre
 2 octobre
 15 septembre
 1er juillet
 22 janvier
-8 juin
-24 septembre
 
 24
 
+1994 A
 1992 A
 2007 A
 2007 A
@@ -1700,15 +1703,15 @@ République dominicaine c
 1985 A
 1993 A
 1983
-1983
 1986
+1983
+1983
 1980 A
 2001 A
 1986
 1987
-2006 A
-1999 A
 
+1994
 1993
 2007
 2007
@@ -1743,14 +1746,13 @@ République dominicaine c
 1985
 1994
 1983
-1983
 1986
+1983
+1983
 1983
 2001
 1986
 1988
-2006
-1999
 
 Prévention de la pollution par les navires – prot. de 1978
 
@@ -1768,14 +1770,16 @@ réserve de ratification
 
 Entrée en vigueur
 
+Qatar c
+République dominicaine c
 République tchèque c
-Roumanie r s
+Roumanie s t
 Royaume-Uni* c
-Bermudes t
-Gibraltar t
-Ile de Man u
-Iles Cayman t
-Iles Falkland t
+Bermudes u
+Gibraltar u
+Ile de Man v
+Iles Cayman u
+Iles Falkland u
 Russie c
 Sainte-Lucie c
 Saint-Kitts-et-Nevis* c
@@ -1784,7 +1788,7 @@ Salomon, Iles c
 Samoa c
 Sao Tomé-et-Principe c
 Sénégal c
-Serbie c v
+Serbie c w
 Seychelles e
 Sierra Leone c
 Singapour c
@@ -1792,20 +1796,27 @@ Slovaquie c
 Slovénie c
 Sri Lanka c
 Suède** c
-Suisse c w
+Suisse c x
 Suriname c
 Syrie* c
 Tanzanie c
-Thaïlande c
+Thaïlande e
 Togo c
 Tonga c
 Trinité-et-Tobago c
 Tunisie c
+Turkménistan c
 Turquie d l
 Tuvalu c
 Ukraine c
 Uruguay c
+Vanuatu c
+Venezuela c
 
+8 mars
+2006 A
+24 juin
+1999 A
 19 octobre
 1993 S
 15 avril
@@ -1861,6 +1872,8 @@ Uruguay c
 2000 A
 10 octobre
 1980 A
+4 février
+2009 A
 10 octobre
 1990 A
 22 août
@@ -1869,7 +1882,14 @@ Uruguay c
 1993 A
 30 avril
 1979 Si
+13 avril
+1989 A
+29 juillet
+1994 A
 
+8 juin
+2006
+24 septembre 1999
 1er janvier
 1993
 15 juillet
@@ -1931,6 +1951,8 @@ Uruguay c
 2000
 2 octobre
 1983
+4 mai
+2009
 10 janvier
 1991
 22 novembre 1985
@@ -1938,7 +1960,10 @@ Uruguay c
 1994
 2 octobre
 1983
-
+13 juillet
+1989
+29 octobre
+1994
 25
 
 0.814.288.2
@@ -1955,12 +1980,8 @@ Signature sans
 réserve de ratification
 (Si)
 
-Vanuatu c
-Venezuela c
 Vietnam e
 
-13 avril
-29 juillet
 29 mai
 
 *
@@ -1991,21 +2012,16 @@ t
 u
 v
 w
+x
 
 26
 
 Entrée en vigueur
 
-1989 A
-1994 A
 1991 A
 
-13 juillet
-29 octobre
 29 août
 
-1989
-1994
 1991
 
 Réserves et déclarations.
@@ -2014,7 +2030,7 @@ Les réserves, déclarations et objections ne sont pas publiées au RO. Les text
 peuvent être consultés sous: www.untreaty.un.org/ ou obtenus à la DDIP/DFAE,
 Section des traités internationaux, 3003 Berne.
 Cet Etat a accepté les annexes III et V de la convention.
-Cet Etat n’a pas accepté l’annexe IV de la convention.
+Cet Etat n'a pas accepté l'annexe IV de la convention.
 Cet Etat a accepté les annexes III, IV et V de la convention.
 Cet Etat a accepté l’annexe V de la convention.
 Cet Etat n’a pas accepté les annexes III, IV et V de la convention.
@@ -2036,12 +2052,14 @@ Cet Etat n’a pas accepté les annexes III et IV de la convention.
 Les annexes III et V s’appliquent également au Groenland.
 Les annexes III, IV et V s’appliquent également aux Iles Féroé.
 Cet Etat n’a pas accepté l’annexe IV de la convention, sauf pour l’Antarctique.
-Les annexes III et V s’appliquent également aux Antilles néerlandaises.
-L’Annexe IV s’applique également à Aruba.
-Cet Etat n’a pas accepté l’annexe III de la convention
+Les annexes III et V s’appliquent également à Aruba, Curaçao et Sint Maarten.
+L’annexe IV s’applique également à Aruba.
+L’annexe IV à la convention s’applique à Curaçao et Sint Maarten à partir du
+14 sept. 2009.
+Cet Etat n'a pas accepté l'annexe III de la convention.
 Cet Etat a accepté les annexes IV et V de la convention.
 La ratification ne vaut que pour les annexes I, II, III et V de la convention.
 Les annexes I, II, III et V de la convention sont applicables également à l’Ile de Man.
-31.10.1980: Adhésion par la République fédérative socialiste de Yougoslavie.
-04.02.2003: La République fédérative de Yougoslavie devient la Serbie et Monténégro.
-L’Annexe IV est entrée en vigueur pour la Suisse le 27 sept. 2003 (RO 2003 3229).
+31.10.1980: Adhésion par la République fédérative socialiste de Yougoslavie. 04.02.2003:
+La République fédérative de Yougoslavie devient la Serbie et Monténégro.
+L’annexe IV est entrée en vigueur pour la Suisse le 27 sept. 2003 (RO 2003 3229).
