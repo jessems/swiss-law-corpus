@@ -4,8 +4,8 @@ sr: "0.232.142.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/252"
 title: "Accordo del 17 ottobre 2000 relativo all'applicazione dell'articolo 65 della Convenzione sul brevetto europeo (Accordo sulle lingue)"
 lang: "it"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/252/20080501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-252-20080501-it-pdf-a.pdf"
+version: "2011-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/252/20110623/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-252-20110623-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 16 dicembre 20052
 Ratificato con strumenti depositati dalla Svizzera il 12 giugno 2006
 Entrato in vigore per la Svizzera il 1° maggio 2008
 
-(Stato 1° maggio 2008)
+(Stato 23 giugno 2011)
 
 Preambolo
 Gli Stati contraenti del presente Accordo,
@@ -201,7 +201,7 @@ inglese e francese, i tre testi facenti ugualmente fede.
 
 Accordo sulle lingue
 
-Campo d’applicazione il 28 marzo 2008
+Campo d’applicazione il 23 giugno 20115
 Stati partecipanti
 
 Ratifica
@@ -214,12 +214,15 @@ Germania
 Islanda
 Lettonia
 Liechtenstein
+Lituania
 Lussemburgo
 Monaco
 Paesi Bassi
 Regno Unito
 Slovenia
+Svezia
 Svizzera
+Ungheria
 
 31 ottobre
 18 gennaio
@@ -228,12 +231,17 @@ Svizzera
 31 agosto
 5 aprile
 23 novembre
+22 gennaio
 18 settembre
 12 novembre
 5 ottobre
 15 agosto
 18 settembre
+29 aprile
 12 giugno
+28 settembre
+
+5
 
 Entrata in vigore
 
@@ -244,12 +252,15 @@ Entrata in vigore
 2004 A
 2005 A
 2006
+2009 A
 2007
 2003
 2006
 2005
 2002 A
+2008
 2006
+2010 A
 
 1° maggio
 1° maggio
@@ -264,6 +275,9 @@ Entrata in vigore
 1° maggio
 1° maggio
 1° maggio
+1° maggio
+1° maggio
+1° gennaio
 
 2008
 2008
@@ -272,12 +286,19 @@ Entrata in vigore
 2008
 2008
 2008
+2009
 2008
 2008
 2008
 2008
 2008
 2008
+2008
+2011
+
+RU 2008 1744 e 2011 3301.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 5
 
