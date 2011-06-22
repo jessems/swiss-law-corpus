@@ -4,13 +4,12 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Trattato di Budapest del 28 aprile 1977 sul riconoscimento internazionale del deposito dei microrganismi ai fini della procedura in materia di brevetti"
 lang: "it"
-version: "2009-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20090127/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20090127-it-pdf-a.pdf"
+version: "2011-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20110623/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20110623-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.232.145.1
-
 Traduzione1
 
 Trattato di Budapest
@@ -22,7 +21,7 @@ Approvato dall’Assemblea federale il 10 marzo 19812
 Istrumento di ratificazione depositato dalla Svizzera il 19 maggio 1981
 Entrato in vigore per la Svizzera il 19 agosto 1981
 
-(Stato 27 gennaio 2009)
+(Stato 23 giugno 2011)
 
 Disposizioni introduttive
 Art. 1
@@ -59,7 +58,6 @@ brevetto;
 iv) si deve intendere per «pubblicazione ai fini della procedura in materia di
 brevetti» la pubblicazione ufficiale, o la messa a disposizione ufficiale del
 pubblico per ispezione, di una domanda di brevetto o di un brevetto;
-
 RU 1981 1262; FF 1980 III 293
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -114,7 +112,7 @@ internazionale di deposito. Questo riconoscimento comprende il riconoscimento de
 
 RS 0.232.145.11
 
-Deposito dei microrganismi – Trattato di Budapest
+Deposito dei microrganismi. Trattato di Budapest
 
 b)
 
@@ -224,7 +222,7 @@ Regolamento d’esecuzione;
 viii) consegnare, alle condizioni e secondo la procedura prescritte nel Regolamento d’esecuzione, campioni di qualsiasi microrganismo depositato.
 4
 
-Deposito dei microrganismi – Trattato di Budapest
+Deposito dei microrganismi. Trattato di Budapest
 
 0.232.145.1
 
@@ -342,7 +340,7 @@ effetto tre mesi dopo la sua presentazione, a meno che una data ulteriore sia
 indicata nella dichiarazione. In quest’ultimo caso, la dichiarazione prende
 effetto alla data in tal modo indicata.
 
-Deposito dei microrganismi – Trattato di Budapest
+Deposito dei microrganismi. Trattato di Budapest
 
 b)
 
@@ -457,7 +455,7 @@ b)
 
 L’astensione non è considerata voto.
 
-Deposito dei microrganismi – Trattato di Budapest
+Deposito dei microrganismi. Trattato di Budapest
 
 0.232.145.1
 
@@ -604,7 +602,7 @@ richiede i tre quarti dei voti espressi.
 
 10
 
-Deposito dei microrganismi – Trattato di Budapest
+Deposito dei microrganismi. Trattato di Budapest
 
 0.232.145.1
 
@@ -722,7 +720,7 @@ presentare una dichiarazione in virtù dell’articolo 9.1) a).
 
 RS 0.230
 
-Deposito dei microrganismi – Trattato di Budapest
+Deposito dei microrganismi. Trattato di Budapest
 
 Art. 20
 
@@ -762,7 +760,7 @@ Fatto a Budapest, il ventotto aprile millenovecentosettantasette.
 
 Proprietà industriale
 
-Campo d'applicazione il 27 gennaio 20096
+Campo d'applicazione il 23 giugno 20116
 Stati partecipanti
 
 Ratifica
@@ -781,6 +779,7 @@ Bosnia e Erzegovina
 Bulgaria
 Canada
 Ceca, Repubblica
+Cile
 Cina
 Corea (Nord)
 Corea (Sud)
@@ -818,6 +817,7 @@ Italia
 19 luglio
 21 giugno
 18 dicembre
+5 maggio
 1° aprile
 21 novembre
 28 dicembre
@@ -861,6 +861,7 @@ Entrata in vigore
 1978
 1996 A
 1992 S
+2011
 1995 A
 2001 A
 1987 A
@@ -898,6 +899,7 @@ Entrata in vigore
 19 agosto
 21 settembre
 1° gennaio
+5 agosto
 1° luglio
 21 febbraio
 28 marzo
@@ -924,9 +926,6 @@ Entrata in vigore
 26 aprile
 23 marzo
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-
 2003
 2005
 1987
@@ -938,6 +937,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1980
 1996
 1993
+2011
 1995
 2002
 1988
@@ -964,9 +964,14 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1996
 1986
 
+RU 1981 1292, 1984 221 609, 1985 1470, 1987 818, 1990 912 1604, 2003 3785, 2005
+4951, 2007 1337 e 2009 601 e 2011 3547.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 0.232.145.1
 
-Deposito dei microrganismi – Trattato di Budapest
+Deposito dei microrganismi. Trattato di Budapest
 
 Stati partecipanti
 
@@ -985,8 +990,12 @@ Liechtenstein
 19 maggio
 Lituania
 9 febbraio
+Lussemburgo
+29 aprile
 Macedonia
 30 maggio
+Marocco
+20 aprile
 Messico
 21 dicembre
 Moldova
@@ -994,7 +1003,7 @@ Moldova
 Monaco
 23 ottobre
 Montenegro
-25 novembre
+4 dicembre
 Nicaragua
 10 maggio
 Norvegia
@@ -1002,8 +1011,8 @@ Norvegia
 Oman
 16 giugno
 Organisation eurasienne des brevets
-5 gennaio
 (OEAB)*
+5 gennaio
 Organisation européenne des brevets
 (OEB)*
 26 agosto
@@ -1013,9 +1022,11 @@ la propriété intellectuelle
 10 agosto
 Paesi Bassi
 2 aprile
-Antille olandesi
-2 aprile
 Aruba
+2 aprile
+Curaçao
+2 aprile
+Sint Maarten
 2 aprile
 Perù
 20 ottobre
@@ -1053,8 +1064,6 @@ Trinidad e Tobago
 10 dicembre
 Tunisia
 23 febbraio
-Turchia
-31 agosto
 
 Entrata in vigore
 
@@ -1063,11 +1072,13 @@ Entrata in vigore
 1994 A
 1981 A
 1998 A
+2010
 2002 A
+2011 A
 2000 A
 1994 S
 1998 A
-1993 A
+2006 S
 2006 A
 1985
 2007 A
@@ -1077,7 +1088,9 @@ Entrata in vigore
 29 dicembre
 19 agosto
 9 maggio
+29 luglio
 30 agosto
+20 luglio
 21 marzo
 25 dicembre
 23 gennaio
@@ -1091,7 +1104,9 @@ Entrata in vigore
 1994
 1981
 1998
+2010
 2002
+2011
 2001
 1991
 1999
@@ -1116,6 +1131,7 @@ Entrata in vigore
 1987
 1987
 1987
+1987
 2008 A
 1993 A
 1997 A
@@ -1134,9 +1150,9 @@ Entrata in vigore
 1994 S
 1993 A
 2004 A
-1998 A
 
 10 novembre
+2 luglio
 2 luglio
 2 luglio
 2 luglio
@@ -1158,9 +1174,9 @@ Entrata in vigore
 25 dicembre
 10 marzo
 23 maggio
-30 novembre
 
 1998
+1987
 1987
 1987
 1987
@@ -1182,8 +1198,6 @@ Entrata in vigore
 1991
 1994
 2004
-1998
-
 15
 
 0.232.145.1
@@ -1197,10 +1211,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Turchia
 Ucraina
 Ungheria
 Uzbekistan
 
+31 agosto
 2 aprile
 11 luglio
 12 ottobre
@@ -1209,14 +1225,17 @@ Uzbekistan
 
 Entrata in vigore
 
+1998 A
 1997 A
 1978
 2001 A
 
+30 novembre
 2 luglio
 19 agosto
 12 gennaio
 
+1998
 1997
 1980
 2002

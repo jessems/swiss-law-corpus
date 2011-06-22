@@ -4,13 +4,12 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Traité de Budapest du 28 avril 1977 sur la reconnaissance internationale du dépôt des micro-organismes aux fins de la procédure en matière de brevets"
 lang: "fr"
-version: "2009-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20090127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20090127-fr-pdf-a.pdf"
+version: "2011-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20110623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20110623-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.232.145.1
-
 Texte original
 
 Traité de Budapest
@@ -22,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 10 mars 19811
 Instrument de ratification déposé par la Suisse le 19 mai 1981
 Entré en vigueur pour la Suisse le 19 août 1981
 
-(Etat le 27 janvier 2009)
+(Etat le 23
+
+juin 2011)
 
 Dispositions introductives
 Art. 1
@@ -176,8 +177,7 @@ e)
 Lorsque le sous-alinéa b) i) s’applique et que le déposant ne reçoit pas la
 notification visée au sous-alinéa a) dans un délai de six mois à compter de la
 date à laquelle la cessation, la limitation ou l’arrêt de l’exercice des fonctions, visés au sous-alinéa b) i), a été publié par le Bureau international, le
-délai de trois mois visé au sous-alinéa d) est calculé à partir de la date de
-cette publication.
+délai de trois mois visé au sous-alinéa d) est calculé à partir de la date de cette publication.
 
 2) Le droit visé à l’al. 1) a) n’existe pas lorsque le micro-organisme déposé a été
 transféré à une autre autorité de dépôt internationale aussi longtemps que cette autorité est en mesure de remettre des échantillons de ce micro-organisme.
@@ -785,7 +785,7 @@ Fait à Budapest, le vingt-huit avril mil neuf cent soixante-dix-sept.
 
 Propriété industrielle
 
-Champ d’application le 27 janvier 20095
+Champ d’application le 23 juin 20115
 Etats parties
 
 Ratification
@@ -805,6 +805,7 @@ Belgique
 Bosnie et Herzégovine
 Bulgarie
 Canada
+Chili
 Chine
 Corée (Nord)
 Corée (Sud)
@@ -829,9 +830,6 @@ Islande
 Israël
 Italie
 Japon
-Jordanie
-Kazakhstan
-Kirghizistan
 
 14 avril
 19 juin
@@ -845,6 +843,7 @@ Kirghizistan
 27 octobre
 19 juillet
 21 juin
+5 mai
 1er avril
 21 novembre
 28 décembre
@@ -869,9 +868,6 @@ Kirghizistan
 26 janvier
 23 décembre
 19 mai
-14 août
-24 janvier
-17 février
 
 5
 
@@ -891,6 +887,7 @@ Entrée en vigueur
 2008 A
 1978
 1996 A
+2011
 1995 A
 2001 A
 1987 A
@@ -915,9 +912,6 @@ Entrée en vigueur
 1996 A
 1985
 1980 A
-2008 A
-2002 A
-2003 A
 
 14 juillet
 19 septembre
@@ -931,6 +925,7 @@ Entrée en vigueur
 27 janvier
 19 août
 21 septembre
+5 août
 1er juillet
 21 février
 28 mars
@@ -955,9 +950,6 @@ Entrée en vigueur
 26 avril
 23 mars
 19 août
-14 novembre
-24 avril
-17 mai
 
 1997
 2003
@@ -971,6 +963,7 @@ Entrée en vigueur
 2009
 1980
 1996
+2011
 1995
 2002
 1988
@@ -995,10 +988,9 @@ Entrée en vigueur
 1996
 1986
 1980
-2008
-2002
-2003
 
+RO 1981 1292, 1984 221 609, 1985 1470, 1987 818, 1990 912 1604, 2003 3785, 2005
+4951, 2007 1337, 2009 601 et 2011 3547.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -1013,14 +1005,24 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Jordanie
+14 août
+Kazakhstan
+24 janvier
+Kirghizistan
+17 février
 Lettonie
 29 septembre
 Liechtenstein
 19 mai
 Lituanie
 9 février
+Luxembourg
+29 avril
 Macédoine
 30 mai
+Maroc
+20 avril
 Mexique
 21 décembre
 Moldova
@@ -1028,7 +1030,7 @@ Moldova
 Monaco
 23 octobre
 Monténégro
-25 novembre
+4 décembre
 Nicaragua
 10 mai
 Norvège
@@ -1039,8 +1041,8 @@ Organisation eurasienne des brevets
 (OEAB)*
 5 janvier
 Organisation européenne des brevets
-26 août
 (OEB)*
+26 août
 Organisation régionale africaine de
 la propriété industrielle
 (ARIPO)*
@@ -1049,9 +1051,11 @@ Ouzbékistan
 12 octobre
 Pays-Bas
 2 avril
-Antilles néerlandaises
-2 avril
 Aruba
+2 avril
+Curaçao
+2 avril
+Sint Maarten
 2 avril
 Pérou
 20 octobre
@@ -1085,27 +1089,35 @@ Suisse
 19 mai
 Tadjikistan
 14 février
-Trinité-et-Tobago
-10 décembre
 
 Entrée en vigueur
 
+2008 A
+2002 A
+2003 A
 1994 A
 1981 A
 1998 A
+2010
 2002 A
+2011 A
 2000 A
 1994 S
 1998 A
-1993 A
+2006 S
 2006 A
 1985
 2007 A
 
+14 novembre
+24 avril
+17 mai
 29 décembre
 19 août
 9 mai
+29 juillet
 30 août
+20 juillet
 21 mars
 25 décembre
 23 janvier
@@ -1114,10 +1126,15 @@ Entrée en vigueur
 1er janvier
 16 octobre
 
+2008
+2002
+2003
 1994
 1981
 1998
+2010
 2002
+2011
 2001
 1991
 1999
@@ -1143,6 +1160,7 @@ Entrée en vigueur
 1987
 1987
 1987
+1987
 2008 A
 1981 A
 1993 A
@@ -1159,10 +1177,10 @@ Entrée en vigueur
 1983
 1981
 1994 S
-1993 A
 
 10 novembre
 12 janvier
+2 juillet
 2 juillet
 2 juillet
 2 juillet
@@ -1182,10 +1200,10 @@ Entrée en vigueur
 1er octobre
 19 août
 25 décembre
-10 mars
 
 1998
 2002
+1987
 1987
 1987
 1987
@@ -1205,8 +1223,6 @@ Entrée en vigueur
 1983
 1981
 1991
-1994
-
 15
 
 0.232.145.1
@@ -1220,6 +1236,16 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Trinité-et-Tobago
+
+10 décembre
+
+1993 A
+
+10 mars
+
+1994
+
 Tunisie
 Turquie
 Ukraine
@@ -1227,10 +1253,6 @@ Ukraine
 23 février
 31 août
 2 avril
-
-*
-
-Entrée en vigueur
 
 2004 A
 1998 A
@@ -1243,6 +1265,10 @@ Entrée en vigueur
 2004
 1998
 1997
+
+*
+
+Entrée en vigueur
 
 Déclarations, voir ci-après.
 
