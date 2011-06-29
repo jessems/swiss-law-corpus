@@ -4,8 +4,8 @@ sr: "0.730.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/623_622_622"
 title: "Übereinkommen vom 18. November 1974 über ein Internationales Energieprogramm (mit Anlage)"
 lang: "de"
-version: "2008-01-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20080116/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20080116-de-pdf-a.pdf"
+version: "2011-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20110630/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20110630-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 19751
 Schweizerische Ratifikationsurkunde hinterlegt am 8. Dezember 1975
 In Kraft getreten für die Schweiz am 19. Januar 1976
 
-(Stand am 16. Januar 2008)
+(Stand am 30. Juni 2011)
 
 Die Regierungen des Königreichs Belgien, des Königreichs Dänemark,
 der Bundesrepublik Deutschland, Irlands, der Italienischen Republik, Japans,
@@ -28,8 +28,7 @@ Kanadas, des Grossherzogtums Luxemburg, des Königreichs der Niederlande,
 der Republik Österreich, des Königreichs Schweden, der Schweizerischen
 Eidgenossenschaft, Spaniens, der Republik Türkei, des Vereinigten Königreichs
 Grossbritannien und Nordirland und der Vereinigten Staaten von Amerika,
-In dem Wunsch, eine gesicherte Ölversorgung zu vernünftigen und gerechten
-Bedingungen zu fördern;
+In dem Wunsch, eine gesicherte Ölversorgung zu vernünftigen und gerechten Bedingungen zu fördern;
 Entschlossen, gemeinsame wirksame Massnahmen zu treffen, um Notständen in der
 Ölversorgung durch den Aufbau einer Selbstversorgung mit Öl in Notständen, durch
 Nachfragedrosselung und durch Zuteilung des verfügbaren Öls an ihre Länder auf
@@ -177,10 +176,8 @@ Art. 7
 1. Wird die Zuteilung von Öl nach Artikel 13, 14 oder 15 vorgenommen, so hat
 jeder Teilnehmerstaat einen Versorgungsanspruch, der seinem zulässigen Verbrauch
 abzüglich seiner Pflicht zum Abbau der Notstandsreserven entspricht.
-2. Ein Teilnehmerstaat, dessen Versorgungsanspruch seine gesamte normale
-Inlandproduktion und seine während eines Notstands zur Verfügung stehenden
-tatsächlichen Nettoeinfuhren übersteigt, hat ein Zuteilungsrecht, auf Grund dessen
-ihm zusätzliche Nettoeinfuhren in Höhe dieses Überschusses zustehen.
+2. Ein Teilnehmerstaat, dessen Versorgungsanspruch seine gesamte normale Inlandproduktion und seine während eines Notstands zur Verfügung stehenden tatsächlichen Nettoeinfuhren übersteigt, hat ein Zuteilungsrecht, auf Grund dessen ihm
+zusätzliche Nettoeinfuhren in Höhe dieses Überschusses zustehen.
 3. Ein Teilnehmerstaat, dessen gesamte normale Inlandsproduktion und dessen
 während eines Notstands zur Verfügung stehende tatsächliche Nettoeinfuhren seinen
 Versorgungsanspruch übersteigen, unterliegt einer Zuteilungspflicht, auf Grund
@@ -201,8 +198,7 @@ Internationales Energieprogramm
 0.730.1
 
 6. Der Ausdruck «Versorgungsdefizit der Gruppe» bezeichnet das Defizit der Gruppe, gemessen nach dem gesamten zulässigen Verbrauch der Gruppe abzüglich der
-Tagesrate der der Gruppe während eines Notstands zur Verfügung stehenden
-Ölmengen.
+Tagesrate der der Gruppe während eines Notstands zur Verfügung stehenden Ölmengen.
 7. Der Ausdruck «der Gruppe zur Verfügung stehende Ölmengen» bezeichnet
 –
 
@@ -324,9 +320,8 @@ Teilnehmerstaat an die Stelle von Massnahmen zur Drosselung der Nachfrage die
 Verwendung der Notstandsreserven treten lassen, die er über seine in dem Programm vorgesehenen Pflicht-Notstandsreserven hinaus besitzt.
 Art. 17
 1. Sobald ein Teilnehmerstaat eine Kürzung der Tagesrate seiner Ölversorgung
-erleidet oder begründeterweise zu erwarten hat, die zu einer Kürzung seiner täglichen Endverbrauchsrate um eine Menge führt, die 7 Prozent seiner durchschnittlichen täglichen Endverbrauchsrate während des Grundzeitraums übersteigt, erfolgt
-die Zuteilung des verfügbaren Öls an diesen Teilnehmerstaat nach den Artikeln 8 bis
-11.
+erleidet oder begründeterweise zu erwarten hat, die zu einer Kürzung seiner täglichen Endverbrauchsrate um eine Menge führt, die 7 Prozent seiner durchschnittlichen täglichen Endverbrauchsrate während des Grundzeitraums übersteigt, erfolgt die
+Zuteilung des verfügbaren Öls an diesen Teilnehmerstaat nach den Artikeln 8 bis 11.
 2. Eine Zuteilung des verfügbaren Öls erfolgt auch, wenn die Bedingungen des
 Absatzes 1 in einem grösseren Gebiet eines Teilnehmerstaats erfüllt sind, dessen
 Ölmarkt unvollständig integriert ist. In diesem Fall wird die Zuteilungspflicht der
@@ -394,8 +389,7 @@ unterrichtet die Teilnehmerstaaten. Der Bericht enthält auch Informationen übe
 Öllage.
 2. Der Geschäftsführende Ausschuss tritt innerhalb von 72 Stunden nach Mitteilung
 der Beurteilung durch das Sekretariat zusammen, um die zusammengestellten Daten
-und die vorgelegten Informationen zu überprüfen. Auf Grund der verfügbaren
-Informationen erstattet der Ausschuss dem Verwaltungsrat innerhalb weiterer
+und die vorgelegten Informationen zu überprüfen. Auf Grund der verfügbaren Informationen erstattet der Ausschuss dem Verwaltungsrat innerhalb weiterer
 48 Stunden Bericht, wobei er Massnahmen vorschlägt, die notwendig sind, um den
 Erfordernissen der Lage gerecht zu werden, darunter die etwa erforderliche Verstärkung der obligatorischen Nachfragedrosselung. Der Bericht legt die von den Mitgliedern des Ausschusses zum Ausdruck gebrachten Ansichten dar.
 3. Der Verwaltungsrat tritt innerhalb von 48 Stunden nach Erhalt des Berichts und
@@ -512,8 +506,7 @@ Bedingungen von Vereinbarungen über den Zugang zu grösseren Rohölquellen;
 
 e)
 
-derzeitige Produktionsraten und voraussichtliche Veränderungen dieser
-Raten;
+derzeitige Produktionsraten und voraussichtliche Veränderungen dieser Raten;
 
 f)
 
@@ -841,14 +834,13 @@ Die Teilnehmerstaaten werden im Rahmen des Programms
 
 unter Berücksichtigung ihrer laufenden Überprüfung der Entwicklung der
 internationalen Energielage und ihrer Auswirkung auf die Weltwirtschaft
-nach Möglichkeiten und Methoden der Förderung eines stabilen internationalen Ölhandels und einer gesicherten Ölversorgung zu vernünftigen und
-gerechten Bedingungen für jeden Teilnehmerstaat suchen;
+nach Möglichkeiten und Methoden der Förderung eines stabilen internationalen Ölhandels und einer gesicherten Ölversorgung zu vernünftigen und gerechten Bedingungen für jeden Teilnehmerstaat suchen;
 
 –
 
-unter Berücksichtigung der in anderen internationalen Organisationen aufgenommenen Arbeiten andere mögliche Gebiete der Zusammenarbeit prüfen, einschliesslich der Aussichten für eine Zusammenarbeit bei der
-beschleunigten Industrialisierung und sozialen und wirtschaftlichen Entwicklung in den wichtigsten Fördergebieten sowie ihrer Auswirkungen auf
-den internationalen Handel und die internationale Investitionstätigkeit,
+unter Berücksichtigung der in anderen internationalen Organisationen aufgenommenen Arbeiten andere mögliche Gebiete der Zusammenarbeit prüfen, einschliesslich der Aussichten für eine Zusammenarbeit bei der beschleunigten Industrialisierung und sozialen und wirtschaftlichen
+Entwicklung in den wichtigsten Fördergebieten sowie ihrer Auswirkungen
+auf den internationalen Handel und die internationale Investitionstätigkeit,
 
 –
 
@@ -1272,8 +1264,7 @@ bis 60 Tage nach Eingang einer Notifikation bei der Regierung des Königreichs B
 
 –
 
-bis zum Ablauf der in Artikel 67 genannten Frist für die Notifikation der
-Zustimmung durch den betreffenden Staat.
+bis zum Ablauf der in Artikel 67 genannten Frist für die Notifikation der Zustimmung durch den betreffenden Staat.
 
 Art. 69
 1. Dieses Übereinkommen bleibt vom Tag seines Inkrafttretens an zehn Jahre und
@@ -1326,8 +1317,7 @@ Energie
 
 Art. 75
 Die Regierung des Königreichs Belgien notifiziert allen Teilnehmerstaaten die
-Hinterlegung jeder in Artikel 67 vorgesehenen Notifikation der Zustimmung,
-gebunden zu sein, und jeder Beitrittsurkunde, das Inkrafttreten dieses Übereinkommens oder jede Änderung desselben, jede Kündigung des Übereinkommens und den
+Hinterlegung jeder in Artikel 67 vorgesehenen Notifikation der Zustimmung, gebunden zu sein, und jeder Beitrittsurkunde, das Inkrafttreten dieses Übereinkommens oder jede Änderung desselben, jede Kündigung des Übereinkommens und den
 Eingang jeder sonstigen Erklärung oder Notifikation.
 Art. 76
 Die Urschrift dieses Übereinkommens, dessen deutscher, englischer und französischer Wortlaut gleichermassen verbindlich ist, wird bei der Regierung des Königreichs Belgien hinterlegt, diese übermittelt jedem anderen Teilnehmerstaat eine
@@ -1345,8 +1335,7 @@ Anlage
 
 Notstandsreserven
 Art. 1
-1. Die gesamten Ölvorräte werden nach den OECD- und EWG4-Definitionen
-gemessen, die wie folgt revidiert werden:
+1. Die gesamten Ölvorräte werden nach den OECD- und EWG4-Definitionen gemessen, die wie folgt revidiert werden:
 A.
 
 Vorräte, die einbezogen werden:
@@ -1360,8 +1349,7 @@ Rohöl, Haupterzeugnisse und Halbfertigfabrikate, gelagert
 – in Bunkern für Binnenschiffe
 – als Tankbodenbestand
 – in Betriebsvorräten
-– von Grossverbrauchern auf Grund gesetzlicher Vorschriften oder
-anderweitig unter staatlicher Kontrolle.
+– von Grossverbrauchern auf Grund gesetzlicher Vorschriften oder anderweitig unter staatlicher Kontrolle.
 
 B.
 
@@ -1469,8 +1457,7 @@ im Notstand innerhalb des Selbstversorgungszeitraums in Betrieb genommen werden 
 2. Die Ständige Gruppe für Notstandsfragen prüft und berichtet dem Geschäftsführenden Ausschuss über
 a)
 
-die Konzeption und Methoden zur Messung der in Absatz 1 genannten
-bereitgehaltenen zusätzlichen Ölförderung,
+die Konzeption und Methoden zur Messung der in Absatz 1 genannten bereitgehaltenen zusätzlichen Ölförderung,
 
 b)
 
@@ -1517,14 +1504,13 @@ bestimmt.
 
 Internationales Energieprogramm
 
-Geltungsbereich am 16. Januar 20085
+Geltungsbereich am 30. Juni 20115
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
 Australien
 Belgien
@@ -1540,8 +1526,9 @@ Kanada
 Korea (Süd-)
 Luxemburg
 Neuseeland
-Niederlande*
+Niederlandea
 Österreich*
+Polen
 Portugal
 Schweden*
 Schweiz*
@@ -1571,6 +1558,7 @@ Insel Man
 29. Dezember
 30. März
 30. Juni
+15. September
 29. Juni
 18. Dezember
 8. Dezember
@@ -1583,8 +1571,6 @@ Insel Man
 30. Oktober
 15. Februar
 15. Februar
-
-*
 
 Inkrafttreten
 
@@ -1604,6 +1590,7 @@ Inkrafttreten
 1976 B
 1976
 1976
+2008 B
 1981 B
 1975
 1975
@@ -1633,6 +1620,7 @@ Inkrafttreten
 8. Januar
 9. April
 10. Juli
+25. September
 9. Juli
 19. Januar
 19. Januar
@@ -1662,6 +1650,7 @@ Inkrafttreten
 1977
 1976
 1976
+2008
 1981
 1976
 1976
@@ -1675,16 +1664,18 @@ Inkrafttreten
 1980
 1980
 
-Vorbehalte und Erklärungen siehe hiernach.
+*
 
-Erklärungen
-Niederlande
-Das Übereinkommen gilt nur für das Königsreich in Europa.
+Vorbehalte und Erklärungen siehe hiernach.
+Für das Königreich in Europa.
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1976 655, 1977 2153, 1980 378, 1983 152, 2002 4104, 2008 667 und 2011 3613.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
+
+a
 
 33
 
@@ -1692,6 +1683,7 @@ EDA (http://www.eda.admin.ch/vertraege).
 
 Energie
 
+Erklärungen
 Österreich
 Bei der Vertragsunterzeichnung gab der Vertreter Österreichs folgende Erklärung
 ab:

@@ -4,8 +4,8 @@ sr: "0.730.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/623_622_622"
 title: "Accord du 18 novembre 1974 relatif à un programme international de l'énergie (avec annexe)"
 lang: "fr"
-version: "2008-01-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20080116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20080116-fr-pdf-a.pdf"
+version: "2011-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20110630/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20110630-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvé par l’Assemblée fédérale le 12 mars 19751
 Instrument de ratification déposé par la Suisse le 8 décembre 1975
 Entré en vigueur pour la Suisse le 19 janvier 1976
 
-(Etat le 16 janvier 2008)
+(Etat le 30
+
+juin 2011)
 
 Les Gouvernements de la République fédérale d’Allemagne, de la République
 d’Autriche, du Royaume de Belgique, du Canada, du royaume de Danemark,
@@ -193,10 +195,8 @@ Programme international de l’énergie
 
 0.730.1
 
-6. Par «déficit d’approvisionnement du groupe», il faut entendre le déficit du
-groupe, tel qu’il résulte de la consommation autorisée globale du groupe, diminuée
-du taux quotidien des approvisionnements en pétrole dont il dispose pendant une
-période d’urgence.
+6. Par «déficit d’approvisionnement du groupe», il faut entendre le déficit du groupe, tel qu’il résulte de la consommation autorisée globale du groupe, diminuée du
+taux quotidien des approvisionnements en pétrole dont il dispose pendant une période d’urgence.
 7. Par «approvisionnements en pétrole dont dispose le groupe», il faut entendre:
 –
 
@@ -208,8 +208,7 @@ la totalité des produits pétroliers importés de l’extérieur du groupe, et
 
 –
 
-la totalité des produits finis et des approvisionnements des raffineries, obtenus par l’utilisation de gaz naturel et du pétrole brut, et dont dispose le
-groupe.
+la totalité des produits finis et des approvisionnements des raffineries, obtenus par l’utilisation de gaz naturel et du pétrole brut, et dont dispose le groupe.
 
 8. Par «consommation finale», il faut entendre la consommation intérieure totale de
 tous les produits pétroliers finis.
@@ -594,11 +593,9 @@ manière à assurer la comparabilité des données;
 
 Art. 31
 1. Le Groupe Permanent sur le marché pétrolier vérifie en permanence le fonctionnement de la section générale.
-2. En cas de modification de la situation du marché pétrolier international, le
-Groupe Permanent sur le marché pétrolier fait rapport au Comité de Gestion.
-Celui-ci soumet au Conseil de Direction des propositions sur les modifications
-appropriées; le Conseil de Direction prend à la majorité une décision au sujet de ces
-propositions.
+2. En cas de modification de la situation du marché pétrolier international, le Groupe Permanent sur le marché pétrolier fait rapport au Comité de Gestion. Celui-ci
+soumet au Conseil de Direction des propositions sur les modifications appropriées;
+le Conseil de Direction prend à la majorité une décision au sujet de ces propositions.
 
 Section spéciale
 Art. 32
@@ -621,15 +618,15 @@ b)
 
 Mesures de restriction de la demande;
 
+c)
+
+Niveaux des réserves d’urgence;
+
 13
 
 0.730.1
 
 Energie
-
-c)
-
-Niveaux des réserves d’urgence;
 
 d)
 
@@ -677,14 +674,14 @@ Chapitre VI
 Cadre de consultation avec les compagnies pétrolières
 Art. 37
 1. Les Pays Participants établissent au sein de l’Agence un cadre permanent de consultation dans lequel un ou plusieurs Pays Participants peuvent, de façon appropriée,
-consulter individuellement des compagnies pétrolières et leur demander des infor14
+consulter individuellement des compagnies pétrolières et leur demander des informations sur tous les aspects importants de l’industrie pétrolière, et dans lequel les
+Pays Participants peuvent mettre en commun les résultats de ces consultations.
+14
 
 Programme international de l’énergie
 
 0.730.1
 
-mations sur tous les aspects importants de l’industrie pétrolière, et dans lequel les
-Pays Participants peuvent mettre en commun les résultats de ces consultations.
 2. Le cadre de consultation est placé sous les auspices du Groupe Permanent sur le
 marché pétrolier.
 3. Dans les 60 jours suivant le premier jour de l’application provisoire du présent
@@ -714,18 +711,19 @@ Le Groupe Permanent sur le marché pétrolier présente chaque année au Comité
 Gestion un rapport général relatif au fonctionnement du cadre de consultation avec
 les compagnies pétrolières.
 
-15
-
-0.730.1
-
-Energie
-
 Chapitre VII
 Coopération à long terme dans le domaine de l’énergie
 Art. 41
 1. Les Pays Participants sont résolus à réduire à plus long terme leur dépendance à
 l’égard des importations de pétrole en vue de couvrir la totalité de leurs besoins
 énergétiques.
+
+15
+
+0.730.1
+
+Energie
+
 2. A cette fin, et dans les domaines définis à l’Art. 42, les Pays Participants entreprendront des programmes nationaux et favoriseront l’adoption de programmes de
 coopération y compris, s’il y a lieu, le partage des moyens et des efforts, tout en se
 concertant sur leurs politiques nationales.
@@ -766,31 +764,32 @@ programmes de coopération dans les domaines suivants
 – production d’hydrogène à partir de l’eau;
 – sécurité nucléaire;
 – utilisation des rejets thermiques;
+– conservation de l’énergie;
+– utilisation des déchets urbains et industriels aux fins de conservation de
+l’énergie;
+– analyse du système énergétique global et études de caractère général.
+
+d)
+
+Enrichissement de l’uranium et, notamment, programmes de coopération
+visant
+– à surveiller l’évolution de l’approvisionnement en uranium naturel et
+enrichi;
 
 Programme international de l’énergie
 
 –
 –
 –
-d)
 
 0.730.1
 
-conservation de l’énergie;
-utilisation des déchets urbains et industriels aux fins de conservation de
-l’énergie;
-analyse du système énergétique global et études de caractère général.
-
-Enrichissement de l’uranium et, notamment, programmes de coopération
-visant
-– à surveiller l’évolution de l’approvisionnement en uranium naturel et
-enrichi;
-– à faciliter le développement des ressources en uranium naturel et des
+à faciliter le développement des ressources en uranium naturel et des
 services d’enrichissement;
-– à encourager les consultations qui peuvent être nécessaires pour régler
+à encourager les consultations qui peuvent être nécessaires pour régler
 les problèmes internationaux que peut soulever l’accroissement des
 approvisionnements en uranium enrichi;
-– à organiser les opérations nécessaires de collecte, d’analyse et de diffusion de données relatives à la planification des services d’enrichissement.
+à organiser les opérations nécessaires de collecte, d’analyse et de diffusion de données relatives à la planification des services d’enrichissement.
 
 2. Pour examiner les domaines d’action à entreprendre en coopération, le Groupe
 Permanent tient dûment compte des activités poursuivies ailleurs.
@@ -811,13 +810,6 @@ notamment les pays en développement. Ils suivront l’évolution de la situatio
 le domaine de l’énergie en vue de déterminer les possibilités d’établir et en vue de
 promouvoir un dialogue constructif ainsi que d’autres formes de coopération avec
 les pays producteurs et avec les autres pays consommateurs.
-
-17
-
-0.730.1
-
-Energie
-
 Art. 45
 Pour atteindre les objectifs définis à l’Art. 44, les Pays Participants prendront pleinement en considération les besoins et les intérêts d’autres pays consommateurs et,
 en particulier, des pays en développement.
@@ -825,6 +817,13 @@ Art. 46
 Les Pays Participants procéderont, dans le cadre du Programme, à des échanges de
 vues sur leurs relations avec les pays producteurs de pétrole. A cette fin, les Pays
 Participants devraient s’informer mutuellement des actions qu’ils ont entreprises en
+
+17
+
+0.730.1
+
+Energie
+
 coopération avec les pays producteurs et qui présentent un intérêt au regard des
 objectifs du Programme.
 Art. 47
@@ -858,17 +857,13 @@ rapport à ce sujet au Comité de Gestion.
 des propositions d’action appropriée à entreprendre en coopération; le Conseil de
 Direction prend une décision sur lesdites propositions.
 
-18
-
-Programme international de l’énergie
-
-0.730.1
-
 Chapitre IX
 Dispositions institutionnelles et générales
 Art. 49
 1. L’Agence comprend les organes suivants:
 –
+
+18
 
 un Conseil de Direction
 
@@ -887,6 +882,10 @@ les questions urgentes
 –
 
 le marché pétrolier
+
+Programme international de l’énergie
+
+0.730.1
 
 –
 
@@ -915,18 +914,17 @@ Art. 51
 pétrole d’un ou de plusieurs Pays Participants, ainsi que les conséquences économiques et monétaires qui en découlent; il prend les mesures appropriées. Dans ses activités se rapportant aux conséquences économiques et monétaires de l’évolution de la
 situation énergétique internationale, le Conseil de Direction tient compte des compétences et des activités des institutions internationales responsables des questions
 économiques et monétaires générales.
+3. Le Conseil de Direction, se prononçant à la majorité, peut déléguer l’une quelconque de ses fonctions à tout autre organe de l’Agence.
+Art. 52
+1. Sous réserve de l’Art. 61, al. 2, et de l’Art. 65, les décisions adoptées conformément au présent Accord par le Conseil de Direction, ou par tout autre organe ayant à
+cet effet reçu délégation de ce Conseil, ont force obligatoire pour les Pays Participants.
+2. Les recommandations n’ont pas force obligatoire.
 
 19
 
 0.730.1
 
 Energie
-
-3. Le Conseil de Direction, se prononçant à la majorité, peut déléguer l’une quelconque de ses fonctions à tout autre organe de l’Agence.
-Art. 52
-1. Sous réserve de l’Art. 61, al. 2, et de l’Art. 65, les décisions adoptées conformément au présent Accord par le Conseil de Direction, ou par tout autre organe ayant à
-cet effet reçu délégation de ce Conseil, ont force obligatoire pour les Pays Participants.
-2. Les recommandations n’ont pas force obligatoire.
 
 Comité de Gestion
 Art. 53
@@ -950,13 +948,6 @@ Art. 55
 1. Le Groupe Permanent sur les questions urgentes exerce les fonctions qui lui sont
 assignées par les Chap. I à V et par l’Annexe, ainsi que toute autre fonction qui lui
 est déléguée par le Conseil de Direction.
-
-20
-
-Programme international de l’énergie
-
-0.730.1
-
 2. Le Groupe Permanent peut examiner toute question entrant dans le champ
 d’application des Chap. I à V et de l’Annexe et faire rapport au Comité de Gestion à
 ce sujet.
@@ -968,6 +959,13 @@ assignées par les Chap. V et VI, ainsi que toute autre fonction qui lui est dé
 par le Conseil de Direction.
 2. Le Groupe Permanent peut examiner toute question entrant dans le champ
 d’application des Chap. V et VI et faire rapport au Comité de Gestion à ce sujet.
+
+20
+
+Programme international de l’énergie
+
+0.730.1
+
 3. Le Groupe Permanent peut consulter les compagnies pétrolières sur tout sujet
 relevant de sa compétence.
 Art. 57
@@ -992,18 +990,17 @@ Art. 59
 3. Dans l’exercice des fonctions qui leur sont assignées par le présent Accord, le
 Directeur exécutif et le personnel sont responsables envers les organes de l’Agence
 auxquels ils font rapport.
+4. Le Conseil de Direction prend à la majorité toutes les décisions nécessaires à la
+création et au fonctionnement du Secrétariat.
+Art. 60
+Le Secrétariat exerce les fonctions qui lui sont assignées par le présent Accord et
+toute autre fonction que lui assigne le Conseil de Direction.
 
 21
 
 0.730.1
 
 Energie
-
-4. Le Conseil de Direction prend à la majorité toutes les décisions nécessaires à la
-création et au fonctionnement du Secrétariat.
-Art. 60
-Le Secrétariat exerce les fonctions qui lui sont assignées par le présent Accord et
-toute autre fonction que lui assigne le Conseil de Direction.
 
 Procédure de vote
 Art. 61
@@ -1040,9 +1037,43 @@ votants. Les pays qui s’abstiennent sont comptés comme non votants.
 2. Lorsque la majorité ou la majorité spéciale est requise, les droits de vote des Pays
 Participants sont pondérés comme suit:
 
+Droits de vote
+généraux
+
+Allemagne
+Autriche
+Belgique
+Canada
+Danemark
 2
 
 22
+
+3
+3
+3
+3
+3
+
+Droits de vote
+afférents
+à la consommation
+de pétrole
+
+8
+1
+2
+5
+1
+
+Droits de vote
+combinés
+
+11
+4
+5
+8
+4
 
 Le 5 fév. 1975, le Conseil de Direction a décidé d’inviter la Nouvelle-Zélande à adhérer
 à l’accord et d’amender, par conséquent, les al. 2, 4a et 4b de l’art. 62 de l’accord.
@@ -1064,11 +1095,6 @@ de pétrole
 Droits de vote
 combinés
 
-Allemagne
-Autriche
-Belgique
-Canada
-Danemark
 Espagne
 Etats-Unis
 Irlande
@@ -1094,17 +1120,7 @@ Turquie
 3
 3
 3
-3
-3
-3
-3
-3
 
-8
-1
-2
-5
-1
 2
 48
 0
@@ -1118,11 +1134,6 @@ Turquie
 1
 1
 
-11
-4
-5
-8
-4
 5
 51
 3
@@ -1168,22 +1179,19 @@ droits de vote généraux pour:
 mesures d’urgence prévues par l’Art. 17;
 – les décisions visées à l’Art. 23, al. 3, de maintenir les mesures
 d’urgence prévues par l’Art. 17;
-
-23
-
-0.730.1
-
-Energie
-
-–
-
-les décisions visées à l’Art. 24 de lever les mesures d’urgence prévues
+– les décisions visées à l’Art. 24 de lever les mesures d’urgence prévues
 par l’Art. 17.
 
 5. Le Conseil de Direction décide à l’unanimité de l’accroissement, de la réduction
 et de la redistribution nécessaires dont les droits de vote mentionnés à l’al. 2 font
 l’objet ainsi que des amendements à apporter aux conditions de vote stipulées aux
 al. 3 et 4 dans le cas où
+23
+
+0.730.1
+
+Energie
+
 –
 
 un pays adhère au présent Accord conformément à l’Art. 71, ou
@@ -1218,6 +1226,10 @@ contributions et décidera à l’unanimité de toute modification appropriée, 
 conformément à l’Art. 65 sont réparties entre les Pays Participants qui prennent part
 à ces activités spéciales dans les proportions que ces pays conviennent à l’unanimité
 d’appliquer entre eux.
+3. Le Directeur exécutif soumet au Conseil de Direction, conformément au règlement financier adopté par celui-ci, le 1er octobre de chaque année au plus tard, un
+projet de budget comprenant les besoins en personnel. Le Conseil de Direction
+adopte le budget à la majorité.
+4. Le Conseil de Direction adopte à la majorité toute autre décision nécessaire relative à l’administration financière de l’Agence.
 
 24
 
@@ -1225,10 +1237,6 @@ Programme international de l’énergie
 
 0.730.1
 
-3. Le Directeur exécutif soumet au Conseil de Direction, conformément au règlement financier adopté par celui-ci, le 1er octobre de chaque année au plus tard, un
-projet de budget comprenant les besoins en personnel. Le Conseil de Direction
-adopte le budget à la majorité.
-4. Le Conseil de Direction adopte à la majorité toute autre décision nécessaire relative à l’administration financière de l’Agence.
 5. L’exercice financier commence le 1er janvier et se termine le 31 décembre de
 chaque année. A la fin de chaque exercice financier, les recettes et les dépenses sont
 soumises à vérification comptable.
@@ -1258,6 +1266,11 @@ Art. 67
 1. Chaque Etat Signataire notifiera, au plus tard le 1er mai 1975, au Gouvernement
 du Royaume de Belgique que, s’étant conformé à ses procédures constitutionnelles,
 il consent à être lié par le présent Accord.
+2. Le dixième jour suivant le dépôt de cette notification ou d’un instrument
+d’adhésion par six Etats au moins détenant 60 % au moins des droits de vote combinés auxquels se réfère l’Art. 62, le présent Accord entrera en vigueur à l’égard de
+ces Etats.
+3. Pour chaque Etat Signataire qui dépose son instrument de notification ultérieurement, le présent Accord entrera en vigueur le dixième jour suivant la date du
+dépôt.
 
 25
 
@@ -1265,11 +1278,6 @@ il consent à être lié par le présent Accord.
 
 Energie
 
-2. Le dixième jour suivant le dépôt de cette notification ou d’un instrument
-d’adhésion par six Etats au moins détenant 60 % au moins des droits de vote combinés auxquels se réfère l’Art. 62, le présent Accord entrera en vigueur à l’égard de
-ces Etats.
-3. Pour chaque Etat Signataire qui dépose son instrument de notification ultérieurement, le présent Accord entrera en vigueur le dixième jour suivant la date du
-dépôt.
 4. A la demande de tout Etat Signataire, le Conseil de Direction peut décider à la
 majorité de proroger le délai de notification au-delà du 1er mai 1975 en ce qui concerne cet Etat.
 Art. 68
@@ -1307,17 +1315,19 @@ Belgique que le présent Accord s’applique à l’ensemble ou à l’un des te
 il est chargé d’assurer les relations internationales ou à tout territoire situé à
 l’intérieur de ses frontières et dont l’approvisionnement en pétrole lui incombe
 légalement.
+2. Toute déclaration faite en vertu de l’al. 1 peut, pour tout territoire mentionné dans
+ladite déclaration, être retirée conformément aux dispositions de l’Art. 69, al. 2.
+Art. 71
+1. Le présent Accord est ouvert à l’adhésion de tout Membre de l’Organisation de
+Coopération et de développement Economiques en mesure d’observer les obliga-
+
 26
 
 Programme international de l’énergie
 
 0.730.1
 
-2. Toute déclaration faite en vertu de l’al. 1 peut, pour tout territoire mentionné dans
-ladite déclaration, être retirée conformément aux dispositions de l’Art. 69, al. 2.
-Art. 71
-1. Le présent Accord est ouvert à l’adhésion de tout Membre de l’Organisation de
-Coopération et de développement Economiques en mesure d’observer les obligations du Programme et disposé à le faire. Le Conseil de Direction décide à la majorité de la suite à donner à toute demande d’adhésion.
+tions du Programme et disposé à le faire. Le Conseil de Direction décide à la majorité de la suite à donner à toute demande d’adhésion.
 2. Le présent Accord entrera en vigueur à l’égard de tout Etat dont la demande
 d’adhésion a été agréée le dixième jour suivant le dépôt par cet Etat de son instrument d’adhésion auprès du Gouvernement du Royaume de Belgique ou à la date
 d’entrée en vigueur de l’Accord en vertu de l’Art. 67, al. 2, si celle-ci est postérieure.
@@ -1338,6 +1348,10 @@ Le Gouvernement du Royaume de Belgique notifiera à tous les Pays Participants l
 dépôt de chaque instrument notifiant le consentement à être lié par l’Accord conformément à l’Art. 67 et de chaque instrument d’adhésion, l’entrée en vigueur du
 présent Accord ou de tout amendement qui lui serait apporté, toute dénonciation du
 présent Accord et toute autre déclaration ou notification reçues.
+Art. 76
+L’original du présent Accord, dont les textes en allemand, en anglais et en français
+font également foi, sera déposé auprès du Gouvernement du Royaume de Belgique,
+qui en communiquera une copie certifiée conforme à chacun des autres Pays Participants.
 
 27
 
@@ -1345,10 +1359,6 @@ présent Accord et toute autre déclaration ou notification reçues.
 
 Energie
 
-Art. 76
-L’original du présent Accord, dont les textes en allemand, en anglais et en français
-font également foi, sera déposé auprès du Gouvernement du Royaume de Belgique,
-qui en communiquera une copie certifiée conforme à chacun des autres Pays Participants.
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs gouvernements
 respectifs, ont signé le présent Accord.
 Fait à Paris, le dix-huit novembre mil neuf cent soixante-quatorze.
@@ -1554,7 +1564,7 @@ de l’Art. 7, al. 2, de la présente Annexe.
 
 Programme international de l’énergie
 
-Champ d'application le 16 janvier 20083
+Champ d'application le 30 juin 20113
 Etats parties
 
 Ratification
@@ -1583,7 +1593,8 @@ Italie
 Japon
 Luxembourg
 Nouvelle-Zélande
-Pays-Basa
+Pays-Bas a
+Pologne
 Portugal
 République tchèque
 Royaume-Uni
@@ -1613,6 +1624,7 @@ Turquie
 24 avril
 29 décembre
 30 mars
+15 septembre
 29 juin
 26 janvier
 30 octobre
@@ -1642,6 +1654,7 @@ Turquie
 19 janvier
 8 janvier
 9 avril
+25 septembre
 9 juillet
 5 février
 19 janvier
@@ -1671,6 +1684,7 @@ Turquie
 1975
 1976 A
 1976
+2008 A
 1981 A
 2001 A
 1975
@@ -1700,6 +1714,7 @@ Turquie
 1976
 1977
 1976
+2008
 1981
 2001
 1976
@@ -1717,6 +1732,7 @@ Pour le Royaume en Europe
 
 3
 
+RO 1976 655, 1977 2153, 1980 378, 1983 152, 2002 4104, 2008 667 et 2011 3613.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
