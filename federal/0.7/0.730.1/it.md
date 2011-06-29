@@ -4,8 +4,8 @@ sr: "0.730.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/623_622_622"
 title: "Accordo del 18 novembre 1974 istitutivo di un programma internazionale dell'energia (con All.)"
 lang: "it"
-version: "2008-01-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20080116/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20080116-it-pdf-a.pdf"
+version: "2011-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20110630/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20110630-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 12 marzo 19752
 Istrumenti di ratificazione depositati dalla Svizzera l’8 dicembre 1975
 Entrato in vigore per la Svizzera il 19 gennaio 1976
 
-(Stato 16 gennaio 2008)
+(Stato 30 giugno 2011)
 
 I Governi della Repubblica d’Austria, del Regno del Belgio, del Canada,
 del Regno di Danimarca, della Repubblica federale di Germania, del Giappone,
@@ -1459,7 +1459,7 @@ fatto salvo quanto previsto nell’Articolo 7 paragrafo 2 del presente Allegato.
 
 Programma internazionale dell'energia
 
-Campo d'applicazione il 16 gennaio 20084
+Campo d'applicazione il 30 giugno 20114
 Stati partecipanti
 
 Ratifica
@@ -1483,7 +1483,8 @@ Irlanda
 Italia
 Lussemburgo
 Nuova Zelanda
-Paesi Bassi*
+Paesi Bassia
+Polonia
 Portogallo
 Regno Unito
 Guernesey
@@ -1513,6 +1514,7 @@ Ungheria
 24 aprile
 29 dicembre
 30 marzo
+15 settembre
 29 giugno
 30 ottobre
 15 febbraio
@@ -1526,6 +1528,7 @@ Ungheria
 23 maggio
 
 *
+a
 
 4
 
@@ -1548,6 +1551,7 @@ Entrata in vigore
 1975
 1976 A
 1976
+2008 A
 1981 A
 1975
 1980
@@ -1577,6 +1581,7 @@ Entrata in vigore
 19 gennaio
 8 gennaio
 9 aprile
+25 settembre
 9 luglio
 19 gennaio
 15 febbraio
@@ -1606,6 +1611,7 @@ Entrata in vigore
 1976
 1977
 1976
+2008
 1981
 1976
 1980
@@ -1619,7 +1625,9 @@ Entrata in vigore
 1997
 
 Riserve e dichiarazioni, vedi qui appresso.
+L’accordo s’applica unicamente al Regno in Europa.
 
+RU 1976 655, 1977 2153, 1980 378, 1983 152, 2002 4104, 2008 667 e 2011 3613.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -1635,8 +1643,6 @@ Firmando l’accordo, il rappresentante austriaco ha dichiarato:
 Il Governo austriaco afferma che la partecipazione all’accordo sul programma
 internazionale dell’energia non impedisce l’Austria d’agire come riterrà necessario
 all’osservanza del proprio statuto di neutralità permanente, universalmente riconosciuto.
-Paesi Bassi
-L’accordo s’applica unicamente al Regno in Europa.
 Svezia
 Firmando l’accordo, il rappresentante ha dichiarato che il Governo svedese approva
 la partecipazione della Svezia all’accordo, tenendo fermo che tale partecipazione
