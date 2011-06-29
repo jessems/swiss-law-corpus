@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.24"
 title: "Règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale"
 lang: "fr"
-version: "2011-06-09"
-source: "https://www.lexfind.ch/tolv/170133/fr"
+version: "2011-06-30"
+source: "https://www.lexfind.ch/tolv/170134/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30913"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Art. 2 Principes
 peuvent déléguer cette compétence aux directeurs et chefs de service.(3)
 2 Lorsque les nécessités du service l'exigent, les membres du personnel ont droit à des indemnités de déplacement, à l'exclusion de toutes vacations.
 3 Les déplacements professionnels doivent en principe être effectués avec les transports publics. Les déplacements en taxi ne sont remboursés qu’en présence de circonstances
-particulières et moyennant justificatifs. (1)
+particulières et moyennant justificatifs. Les déplacements en avion ne sont autorisés, à titre exceptionnel, que si la distance et le gain en temps le justifient.(5)
 4 Les déplacements doivent être effectués sur la base des tarifs les plus avantageux; à cet effet, les départements ou la chancellerie d'Etat mettront à disposition des membres du
 personnel :
 a) des cartes multiparcours au porteur sur le réseau de transport public genevois, délivrées par le service autorisé;
@@ -53,6 +53,7 @@ financièrement plus avantageux, les membres du personnel peuvent, avec l'accord
 particulier et ont droit à une indemnité kilométrique fixée par application des articles 3 à 8 du présent règlement.
 7 Les frais de déplacement par avion sont remboursés sur la base d'un billet en classe économique. Exceptionnellement, des dérogations peuvent être admises. Elles requièrent
 l'autorisation préalable du département ou de la chancellerie d'Etat.
+8 Les émissions de gaz à effet de serre dues au déplacement par avion sont compensées par l’achat de crédits carbone proposés par les compagnies aériennes. (5)
 Art. 3 Usage occasionnel d'un véhicule privé
 1 Les membres du personnel qui font un usage occasionnel de leur voiture automobile ou de leur motocycle à des fins professionnelles, au sens de l'article 2, alinéa 6, reçoivent une
 indemnité correspondant à :
@@ -287,8 +288,10 @@ personnel de l’administration cantonale
 10.03.2011
 
 01.06.2011
+22.06.2011
 
 09.06.2011
+30.06.2011
 
 Modifications :
 1. n. : 5/6, 11/3; n.t. : 1/1, 2/3, 2/5, 13
@@ -296,3 +299,4 @@ Modifications :
 3. n. : 16/7, 16/8;
 n.t. : 1/3, 2/1, 9/1, 10/2, 11/2, 12/2, 13, 14 (note), 14/2, 14/3, 16/2, 16/3, 16/4, 16/5, 16/6
 4. n.t. : 12/1, 13, 14
+5. n. : 2/8; n.t. : 2/3
