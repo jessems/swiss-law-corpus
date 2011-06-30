@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/731"
 title: "Ordinanza del 26 novembre 2003 concernente gli effettivi massimi per la produzione di carne e di uova (Ordinanza sugli effettivi massimi, OEmax)"
 short: "OEmax"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20110101-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di carne e di uova
 916.344
 
 (Ordinanza sugli effettivi massimi, OEmax)
-del 26 novembre 2003 (Stato 1° gennaio 2011)
+del 26 novembre 2003 (Stato 1° luglio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 46 capoversi 1 e 3, 47 capoverso 2 e 177 capoverso 1 della legge del
@@ -42,7 +42,7 @@ condo l’articolo 70 capoverso 2 LAgr o che la forniscono solo cedendo concime
 aziendale a terzi devono attenersi ai seguenti effettivi massimi:
 a.
 
-250 scrofe da allevamento, in lattazione e non in lattazione, di oltre 6 mesi
+250 scrofe da allevamento, in lattazione e non in lattazione, di oltre sei mesi
 (produzione tradizionale);
 
 b.
@@ -159,17 +159,34 @@ Effettivi massimi per la produzione di carne e di uova
 Sezione 3:
 Aziende che forniscono la prova di rispettare le esigenze ecologiche
 senza cedere concime aziendale a terzi
-Art. 7
+Art. 74
 1 Per le aziende che forniscono la prova di rispettare le esigenze ecologiche senza
 
-cedere concime aziendale a terzi, il limite superiore dell’effettivo di animali consentito è calcolato in funzione delle prestazioni richieste secondo l’allegato 1 numero 2.1 capoversi 2 e 3 dell’ordinanza del 7 dicembre 19984 sui pagamenti diretti.
-2 Se il limite superiore supera gli effettivi di cui agli articoli 2–4, le aziende in que-
+cedere concime aziendale a terzi, l’effettivo massimo è calcolato in funzione della
+prova che le esigenze ecologiche sono rispettate secondo l’allegato 1 numero 2.1
+capoversi 2 e 3 dell’ordinanza del 7 dicembre 19985 sui pagamenti diretti.
+2 Se l’effettivo massimo supera i limiti di cui agli articoli 2–4 e se gli effettivi di cui
 
-stione devono presentare all’autorità cantonale competente, mediante l’apposito modulo, una domanda di registrazione dell’effettivo massimo loro applicabile.
-3 L’autorità cantonale competente verifica i dati e inoltra la domanda all’Ufficio federale dell’agricoltura (Ufficio federale).
-4 L’Ufficio federale registra l’effettivo massimo applicabile all’azienda e la super-
+agli articoli 2–4 sono realmente superati, l’azienda deve presentare all’autorità
+cantonale competente, mediante l’apposito modulo, una domanda per determinare i
+valori limite applicabili ad essa.
+3 L’autorità cantonale competente verifica i dati e inoltra la domanda all’Ufficio
+
+federale dell’agricoltura (Ufficio federale).
+4 L’Ufficio federale determina l’effettivo massimo applicabile all’azienda e la super-
 
 ficie utile disponibile.
+5 L’effettivo massimo è valido per 15 anni. Almeno entro sei mesi prima della
+
+scadenza occorre presentare una nuova domanda.
+6 In caso di modifiche importanti delle condizioni, l’Ufficio federale può adeguare
+
+l’effettivo massimo prima della scadenza del termine.
+7 Se le prescrizioni concernenti la prova che le esigenze ecologiche sono rispettate,
+
+la protezione degli animali e la protezione delle acque non sono state osservate e non
+è stato posto rimedio alle irregolarità entro il termine impartito, l’effettivo massimo
+può essere adeguato in qualsiasi momento
 
 Sezione 4: Autorizzazioni eccezionali
 Art. 8
@@ -177,6 +194,10 @@ Art. 8
 Disposizioni generali
 
 Autorizzazioni eccezionali secondo gli articoli 9 e 10 sono concesse soltanto se:
+
+4
+5
+
 a.
 
 l’azienda da cui provengono i sottoprodotti dimostra che il loro smaltimento
@@ -194,13 +215,23 @@ i sottoprodotti non sono già ritirati da altre aziende esistenti;
 d.
 
 il ritiro dei sottoprodotti è stato convenuto mediante contratto per una durata
-di almeno 5 anni;
+di almeno cinque anni;
+
+Nuovo testo giusta il n. I dell'O del 25 mag. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2407).
+RS 910.13
+
+3
+
+916.344
+
+Agricoltura
 
 e.
 
 l’autorità cantonale competente attesta che nell’azienda suinicola la protezione delle acque è garantita dal profilo edilizio e del materiale.
 
-Art. 95
+Art. 96
 
 Valorizzazione di sottoprodotti provenienti dalla trasformazione
 del latte
@@ -208,27 +239,14 @@ del latte
 L’Ufficio federale rilascia su domanda un’autorizzazione eccezionale alle aziende di
 allevamento di suini che valorizzano sottoprodotti provenienti dalla trasformazione
 del latte, se tali sottoprodotti coprono almeno il 25 per cento del fabbisogno energetico dei suini.
-4
-5
+Art. 107
 
-RS 910.13
-Nuovo testo giusta il n. I dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5881).
-
-3
-
-916.344
-Art. 10
-
-Agricoltura
-
-Valorizzazione di sottoprodotti di macelli, di macellerie o di altre
-derrate alimentari
+Valorizzazione di sottoprodotti
+non provenienti dalla trasformazione del latte
 
 1 L’Ufficio federale rilascia su domanda un’autorizzazione eccezionale alle aziende
-di allevamento di suini che valorizzano sottoprodotti di macelli, di macellerie o di
-altre derrate alimentari se:
 
+di allevamento di suini che valorizzano sottoprodotti non provenienti dalla trasformazione del latte se:
 a.
 
 lo smaltimento di questi sottoprodotti è un compito d’interesse pubblico
@@ -236,22 +254,24 @@ regionale;
 
 b.
 
-impianti eventualmente esistenti per il trattamento e la preparazione dei sottoprodotti adempiono le esigenze dell’ordinanza del 3 febbraio 19936 concernente l’eliminazione dei rifiuti di origine animale e degli articoli 40–47
-dell’ordinanza del 27 giugno 19957 sulle epizoozie;
-
-c.
-
 i sottoprodotti utilizzati coprono almeno il 40 per cento del fabbisogno energetico dei suini.
 
-2 Per verificare se la valorizzazione dei sottoprodotti è un compito di interesse pub-
+2 Per verificare se la valorizzazione dei sottoprodotti è un compito di interesse
 
-blico regionale, l’Ufficio federale sente i Cantoni interessati.
-3 Sono considerati sottoprodotti di altre derrate alimentari i prodotti ad alto conte-
+pubblico regionale, l’Ufficio federale sente i Cantoni interessati.
+3 In caso di impiego concomitante di sottoprodotti secondo il presente articolo e di
 
-nuto d’acqua che senza aggiunta di conservanti deperiscono nell’arco di 10 giorni.
-4 In caso di impiego concomitante di sottoprodotti secondo gli articoli 9 e 10, questi
+quelli secondo l’articolo 9, tali sottoprodotti devono coprire almeno il 40 per cento
+del fabbisogno energetico dei suini.
+Art. 10a8
 
-devono coprire almeno il 40 per cento del fabbisogno energetico dei suini.
+Elenco dei sottoprodotti
+
+1 I sottoprodotti presi in considerazione per il rilascio di un’autorizzazione eccezio-
+
+nale secondo gli articoli 9 e 10 sono elencati nell’allegato.
+2 L’Ufficio federale può adeguare l’allegato.
+
 Art. 11
 
 Attività sperimentale e di ricerca
@@ -259,7 +279,24 @@ Attività sperimentale e di ricerca
 Alle aziende sperimentali e alle stazioni di ricerca della Confederazione,
 all’Aviforum di Zollikofen e al Centro degli esami funzionali d’ingrasso e di macellazione di Sempach sono concesse le autorizzazioni eccezionali necessarie per
 l’esecuzione di esperimenti e prove.
+
+6
+7
+8
+
+4
+
+Nuovo testo giusta il n. I dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5881).
+Nuovo testo giusta il n. I dell'O del 25 mag. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2407).
+Introdotto dal n. I dell'O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2407).
+
+Effettivi massimi per la produzione di carne e di uova
+
 Art. 12
+
+916.344
 
 Effettivo massimo di animali
 
@@ -278,21 +315,6 @@ Autorizzazione eccezionale
 1 L’Ufficio federale rilascia un’autorizzazione eccezionale in funzione della quantità
 
 di sottoprodotti valorizzati.
-6
-
-7
-
-4
-
-[RU 1993 920, 1996 1215 n. II, 1998 1575 all. n. 2, 1999 1523 all. n. 2, 2001 259 n. II
-1337 all. n. 4, 2002 4325 art. 5. RU 2004 3079 art. 43 cpv. 1]. Vedi ora l'O del 23 giu.
-2004 concernente l'eliminazione dei sottoprodotti di origine animale (RS 916.441.22).
-RS 916.401
-
-Effettivi massimi per la produzione di carne e di uova
-
-916.344
-
 2 L’autorizzazione è limitata a cinque anni. Al più tardi tre mesi prima della sca-
 
 denza occorre domandarne il rinnovo; in caso d’omissione, il rinnovo può essere
@@ -311,12 +333,22 @@ bestiame o cessato l’esercizio aziendale
 Art. 15
 1 Le aziende che negli anni 1993 e 1994 hanno ricevuto contributi in virtù dell’ordi-
 
-nanza del 13 gennaio 19938 concernente i contributi per la cessazione dell’esercizio
+nanza del 13 gennaio 19939 concernente i contributi per la cessazione dell’esercizio
 aziendale, non possono, durante i 20 anni successivi, aumentare l’effettivo di
 bestiame o riprendere la produzione senza l’autorizzazione dell’Ufficio federale.
 2 L’Ufficio federale può autorizzare un’azienda ad aumentare l’effettivo di bestiame
 
 o a riprendere la produzione non appena i contributi ricevuti sono rimborsati proporzionalmente. In tal caso è accordato un condono del 5 per cento per ogni anno trascorso dal versamento.
+
+9
+
+[RU 1993 865 1598 all. 2 n. 5, 1994 784. RU 1995 217 n. I 2]
+
+5
+
+916.344
+
+Agricoltura
 
 Sezione 6: Tasse
 Art. 16
@@ -324,9 +356,6 @@ Art. 16
 Riscossione della tassa
 
 L’Ufficio federale riscuote una tassa se sono tenuti più animali di quelli:
-
-8
-
 a.
 
 corrispondenti all’effettivo complessivo massimo autorizzato;
@@ -340,14 +369,7 @@ c.
 stabiliti dall’Ufficio federale dopo una riduzione dell’effettivo di animali nel
 quadro di un’azione di cessazione dell’esercizio aziendale.
 
-[RU 1993 865 1598 all. 2 n. 5, 1994 784. RU 1995 217 n. I 2]
-
-5
-
-916.344
 Art. 17
-
-Agricoltura
 
 Ammontare della tassa
 
@@ -402,11 +424,12 @@ h.
 polli da ingrasso (periodo d’ingrasso fino a 35 giorni)
 
 3.80
-3.40
 
 i.
 
 polli da ingrasso (periodo d’ingrasso fino a 28 giorni)
+
+3.40
 
 j.
 
@@ -442,7 +465,13 @@ Controllo degli effettivi di bestiame
 
 L’Ufficio federale può incaricare le competenti autorità cantonali del controllo degli
 effettivi di bestiame.
+6
+
+Effettivi massimi per la produzione di carne e di uova
+
 Art. 20
+
+916.344
 
 Autorizzazione per nuovi edifici e lavori di trasformazione
 
@@ -450,18 +479,11 @@ Le autorità cantonali competenti autorizzano la costruzione o la trasformazione
 edifici soltanto per un effettivo massimo giusta gli articoli 2–4, eccetto che l’Ufficio
 federale abbia precedentemente garantito un effettivo più elevato in conformità degli
 articoli 7–12.
-
-6
-
-Effettivi massimi per la produzione di carne e di uova
-
 Art. 21
-
-916.344
 
 Diritto previgente: abrogazione
 
-L’ordinanza sugli effettivi massimi del 7 dicembre 19989 è abrogata.
+L’ordinanza sugli effettivi massimi del 7 dicembre 199810 è abrogata.
 Art. 22
 
 Disposizioni transitorie
@@ -469,7 +491,7 @@ Disposizioni transitorie
 1 Le menzioni nel registro fondiario concernenti la limitazione dell’effettivo di be-
 
 stiame, iscritte come restrizioni di diritto pubblico della proprietà e limitate a 20 anni
-secondo l’ordinanza del 13 gennaio 199310 concernente i contributi per la cessazione
+secondo l’ordinanza del 13 gennaio 199311 concernente i contributi per la cessazione
 dell’esercizio aziendale, rimangono in vigore.
 2 L’Ufficio del registro fondiario competente radia d’ufficio una siffatta menzione se
 
@@ -478,22 +500,161 @@ dell’effettivo di bestiame o sulla cessazione d’attività è scaduto.
 3 Prima della scadenza del termine di cui al capoverso 1, la menzione può essere ra-
 
 diata soltanto con il consenso dell’Ufficio federale.
+Art. 22a12
+
+Disposizione transitoria relativa alla modifica del 25 maggio 2011
+
+1 Le autorizzazioni eccezionali concesse alle aziende che possono tenere un effettivo
+
+superiore a quello previsto dall’articolo 2, poiché usano sottoprodotti di macelli o di
+macellerie e resti alimentari a scopo foraggero, restano valide fino alla loro scadenza.
+2 Le aziende che, a causa del divieto di usare sottoprodotti di macelli o di macellerie
+
+e resti alimentari a scopo foraggero, non possono procurarsi sottoprodotti di cui
+all’allegato in quantità sufficiente per ottenere una nuova autorizzazione eccezionale
+devono riportare l’effettivo di animali entro il 31 dicembre 2015 agli effettivi massimi o ai limiti determinati nella nuova autorizzazione eccezionale.
+3 Le registrazioni degli effettivi massimi e della superficie utile effettuate secondo il
+diritto in vigore per ogni azienda sono valide per 15 anni dal momento della registrazione.
+
 Art. 23
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-9
 10
+11
+12
 
 [RU 1999 452, 2000 403]
 [RU 1993 865 1598 all. 2 n. 5, 1994 784. RU 1995 217 n. I 2]
+Introdotto dal n. I dell'O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2407).
 
 7
 
 916.344
 
+Agricoltura
+
+Allegato13
+(art. 10a e 22a cpv. 2)
+
+Elenco dei sottoprodotti secondo gli articoli 9 e 10
+Denominazione
+
+Sottoprodotto della …
+
+Sottoprodotti provenienti dalla trasformazione del latte (art. 9):
+Latticello
+Fabbricazione del burro
+Latticello 20 %
+Fabbricazione del burro
+Latticello 30 %
+Fabbricazione del burro
+Latte scremato
+Centrifugazione della panna
+Scarti di formaggio
+Fabbricazione del formaggio
+Siero di latte (=siero)
+Fabbricazione del formaggio
+– formaggio a pasta dura
+– formaggio a pasta molle
+– ricotta
+– concentrato di siero di latte
+12 %
+18 %
+25 %
+Permeato
+Produzione di proteine
+a partire da latte scremato
+o siero di latte
+
+SS
+(g/kg)
+
+EDS
+(MJ/kg)
+
+65
+200
+300
+85
+700
+
+1,1
+3,4
+5,1
+1,4
+17,5
+
+60
+53
+60
+
+0,9
+0,8
+0,9
+
+120
+180
+250
+40
+
+1,8
+2,6
+3,7
+0,6
+
+Sottoprodotti non provenienti dalla trasformazione del latte (art. 10):
+Amido di frumento liquido
+Produzione di amido
+250
+Sottoprodotto della
+Fabbricazione di tofu
+200
+fabbricazione di tofu
+Trebbie di birra fresche
+Produzione di birra
+220
+Zuppa di scarti vegetali
+Fabbricazione di conserve
+120
+vegetali
+Melassa
+Produzione di zucchero
+760
+Sottoprodotti della pasta
+Produzione di pasta e pane
+850
+e della panetteria
+Barbabietole da zucchero
+Produzione di zucchero
+190
+Trebbie di mele e di pere
+Produzione di succhi di frutta 280
+Scarti delle bucce di patata
+Trasformazione delle patate
+150
+Lieviti
+Produzione di birra/Panetteria 100
+
+4,2
+2,6
+2,1
+1,7
+10,3
+14,5
+2,5
+2,1
+1,9
+1,4
+
+SS
+= sostanza secca
+EDS = energia digeribile suini
+
+13
+
 8
 
-Agricoltura
+Introdotto dal n. II dell'O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2407).

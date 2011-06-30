@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/731"
 title: "Verordnung vom 26. November 2003 über Höchstbestände in der Fleisch- und Eierproduktion (Höchstbestandesverordnung, HBV)"
 short: "HBV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20110101-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Fleisch- und Eierproduktion
 916.344
 
 (Höchstbestandesverordnung, HBV)
-vom 26. November 2003 (Stand am 1. Januar 2011)
+vom 26. November 2003 (Stand am 1. Juli 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 46 Absätze 1 und 3, 47 Absatz 2 und 177 Absatz 1
@@ -184,21 +184,33 @@ Höchstbestandesverordnung
 3. Abschnitt:
 Betriebe, die den ökologischen Leistungsnachweis erbringen,
 ohne dass sie Hofdünger abgeben
-Art. 7
+Art. 74
 1 Für die Betriebe, die den ökologischen Leistungsnachweis erbringen, ohne dass sie
 
-Hofdünger an Dritte abgeben, ergibt sich die Obergrenze des erlaubten Tierbestandes aus den Anforderungen des ökologischen Leistungsnachweises nach Anhang 1
-Ziffer 2.1 Absätze 2 und 3 der Direktzahlungsverordnung vom 7. Dezember 19984.
-2 Liegt die Obergrenze über den Beständen nach den Artikeln 2–4, so müssen die
+Hofdünger an Dritte abgeben, ergibt sich die Höchstbestandesgrenze aus den
+Anforderungen des ökologischen Leistungsnachweises nach Anhang 1 Ziffer 2.1
+Absätze 2 und 3 der Direktzahlungsverordnung vom 7. Dezember 19985.
+2 Liegt die Höchstbestandesgrenze über den Grenzen nach den Artikeln 2–4 und
 
-Betriebe, mit dem dafür vorgesehenen Formular bei der zuständigen kantonalen
-Behörde, ein Gesuch um Registrierung des für sie geltenden Höchstbestandes einreichen.
+werden die Bestände nach den Artikel 2–4 effektiv überschritten, so muss der
+Betrieb mit dem dafür vorgesehenen Formular bei der zuständigen kantonalen
+Behörde ein Gesuch um Feststellung des für ihn geltenden Grenzwertes einreichen.
 3 Die zuständige kantonale Behörde überprüft die Angaben und leitet das Gesuch an
 
 das Bundesamt für Landwirtschaft (Bundesamt) weiter.
-4 Das Bundesamt registriert die für den Betrieb geltende Höchstbestandesgrenze und
+4 Das Bundesamt legt die für den Betrieb geltende Höchstbestandesgrenze und die
 
-die vorhandene Nutzfläche.
+vorhandene Nutzfläche fest.
+5 Die Höchstbestandesgrenze gilt für 15 Jahre. Spätestens sechs Monate vor Ablauf
+
+dieser Frist ist ein neues Gesuch einzureichen.
+6 Haben sich die Voraussetzungen wesentlich verändert, so kann das Bundesamt die
+
+Höchstbestandesgrenze vor Ablauf der Frist anpassen.
+7 Werden Vorschriften für den ökologischen Leistungsnachweis, den Tier- oder den
+
+Gewässerschutz missachtet und die Missstände nicht innert der gesetzten Frist
+behoben, so kann die Höchstbestandesgrenze jederzeit angepasst werden.
 
 4. Abschnitt: Ausnahmebewilligungen
 Art. 8
@@ -208,6 +220,7 @@ Allgemeine Bestimmungen
 Ausnahmebewilligungen nach den Artikeln 9 und 10 werden nur erteilt, wenn:
 
 4
+5
 
 a.
 
@@ -227,43 +240,42 @@ d.
 die Abnahme der Nebenprodukte vertraglich für eine Dauer von mindestens
 5 Jahren vereinbart wurde;
 
-e.
-
-die zuständige kantonale Behörde bestätigt, dass der bauliche und stoffliche
-Gewässerschutz auf dem Schweinehaltungsbetrieb erfüllt ist.
-
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2407).
 SR 910.13
 
 3
 
 916.344
-Art. 95
 
 Landwirtschaft
+
+e.
+
+die zuständige kantonale Behörde bestätigt, dass der bauliche und stoffliche
+Gewässerschutz auf dem Schweinehaltungsbetrieb erfüllt ist.
+
+Art. 96
 
 Verwertung von Nebenprodukten aus der Milchverarbeitung
 
 Das Bundesamt erteilt Schweinehaltungsbetrieben, die Nebenprodukte aus der
 Milchverarbeitung verwerten, auf Gesuch hin eine Ausnahmebewilligung, wenn die
 eingesetzten Nebenprodukte mindestens 25 Prozent des Energiebedarfs der Schweine decken.
-Art. 10
+Art. 107
 
-Verwertung von Schlacht-, Metzgerei- oder andern
-Nahrungsmittelnebenprodukten
+Verwertung von Nahrungsmittelnebenprodukten,
+die nicht aus der Milchverarbeitung stammen
 
-1 Das Bundesamt erteilt Schweinehaltungsbetrieben, welche Schlacht-, Metzgerei-
+1 Das Bundesamt erteilt Schweinehaltungsbetrieben, die Nahrungsmittelnebenpro-
 
-oder andere Nahrungsmittelnebenprodukte verwerten, auf Gesuch hin eine Ausnahmebewilligung, wenn:
+dukte verwerten, die nicht aus der Milchverarbeitung stammen, auf Gesuch hin eine
+Ausnahmebewilligung, wenn:
 a.
 
-die Entsorgungsaufgabe im regionalen öffentlichen Interesse liegt;
+die Entsorgung im regionalen öffentlichen Interesse liegt;
 
 b.
-
-allfällig vorhandene Anlagen für die Behandlung und Aufbereitung der Nebenprodukte die Anforderungen der Verordnung vom 3. Februar 19936 über
-die Entsorgung tierischer Abfälle und der Artikel 40–47 der Tierseuchenverordnung vom 27. Juni 19957 erfüllen;
-
-c.
 
 die eingesetzten Nebenprodukte mindestens 40 Prozent des Energiebedarfes
 der Schweine decken.
@@ -271,12 +283,18 @@ der Schweine decken.
 2 Zur Überprüfung des regionalen öffentlichen Interesses an der Nebenproduktever-
 
 wertung holt das Bundesamt die Stellungnahme der betroffenen Kantone ein.
-3 Als andere Nahrungsmittel-Nebenprodukte gelten stark wasserhaltige Produkte,
+3 Bei gleichzeitigem Einsatz von Nebenprodukten nach diesem Artikel und solchen
 
-die ohne Konservierungszusatz innerhalb von zehn Tagen verderben.
-4 Bei gleichzeitigem Einsatz von Nebenprodukten nach den Artikeln 9 und 10 müs-
+nach Artikel 9 müssen die Nebenprodukte mindestens 40 Prozent des Energiebedarfes der Schweine decken.
+Art. 10a8
 
-sen mindestens 50 Prozent des Energiebedarfes der Schweine mit diesen Nebenprodukten gedeckt werden.
+Liste der Nahrungsmittelnebenprodukte
+
+1 Die Nahrungsmittelnebenprodukte, die für die Erteilung einer Ausnahmebewilli-
+
+gung nach den Artikeln 9 und 10 berücksichtigt werden, sind im Anhang aufgeführt.
+2 Das Bundesamt kann den Anhang anpassen.
+
 Art. 11
 
 Versuchs- und Forschungstätigkeit
@@ -284,31 +302,31 @@ Versuchs- und Forschungstätigkeit
 Für Versuchsbetriebe und die Forschungsanstalten des Bundes, das Aviforum in
 Zollikofen sowie die Mast- und Schlachtleistungsprüfungsanstalt in Sempach werden Ausnahmebewilligungen erteilt, soweit diese zur Durchführung der Versuche
 und Prüfungen erforderlich sind.
-Art. 12
 
-Maximaler Tierbestand
-
-Bewilligungen nach den Artikeln 8–11 werden in jedem Fall höchstens für
-200 Prozent des einfachen Höchstbestandes erteilt.
-5
 6
-
 7
+8
 
 4
 
 Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5881).
-[AS 1993 920, 1996 1215 Ziff. II, 1998 1575 Anhang Ziff. 2, 1999 1523 Anhang Ziff. 2,
-2001 259 Ziff. II 1337 Anhang Ziff. 4, 2002 4325 Art. 5. AS 2004 3079 Art. 43 Abs. 1].
-Siehe heute: die V vom 23. Juni 2004 über die Entsorgung von tierischen Nebenprodukten (SR 916.441.22).
-SR 916.401
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2407).
+Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2407).
 
 Höchstbestandesverordnung
 
-Art. 13
+Art. 12
 
 916.344
+
+Maximaler Tierbestand
+
+Bewilligungen nach den Artikeln 8–11 werden in jedem Fall höchstens für
+200 Prozent des einfachen Höchstbestandes erteilt.
+Art. 13
 
 Gesuchseinreichung
 
@@ -336,11 +354,11 @@ behoben werden.
 5. Abschnitt:
 Wiederaufstockung von abgebauten oder stillgelegten Betrieben
 Art. 15
-1 Betriebe,
+1 Betriebe, die in den Jahren 1993 und 1994 Beiträge nach der Betriebs-Stillle-
 
-die in den Jahren 1993 und 1994 Beiträge nach der BetriebsStilllegungsverordnung vom 13. Januar 19938 erhalten haben, dürfen, ohne Bewilligung des Bundesamtes während 20 Jahren nach dem Abbau oder der Stilllegung,
-den Tierbestand nicht wieder aufstocken bzw. die Produktion nicht wieder aufnehmen.
-
+gungsverordnung vom 13. Januar 19939 erhalten haben, dürfen, ohne Bewilligung
+des Bundesamtes während 20 Jahren nach dem Abbau oder der Stilllegung, den
+Tierbestand nicht wieder aufstocken bzw. die Produktion nicht wieder aufnehmen.
 2 Das Bundesamt kann eine Bewilligung zur Wiederaufstockung des Tierbestandes
 
 oder zur Wiederaufnahme der Produktion erteilen, sobald der bei der Stilllegung
@@ -354,11 +372,8 @@ Art. 16
 Abgabenerhebung
 
 Das Bundesamt erhebt eine Abgabe, wenn mehr Tiere gehalten werden als:
-a.
 
-8
-
-dies dem höchstzulässigen Gesamtbestand entspricht;
+9
 
 [AS 1993 865 1598 Anhang 2 Ziff. 5, 1994 784. AS 1995 217 Ziff. I 2]
 
@@ -367,6 +382,10 @@ dies dem höchstzulässigen Gesamtbestand entspricht;
 916.344
 
 Landwirtschaft
+
+a.
+
+dies dem höchstzulässigen Gesamtbestand entspricht;
 
 b.
 
@@ -488,12 +507,12 @@ Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Höchstbestandesverordnung vom 7. Dezember 19989 wird aufgehoben.
+Die Höchstbestandesverordnung vom 7. Dezember 199810 wird aufgehoben.
 Art. 22
 
 Übergangsbestimmungen
 
-1 Die nach der Betriebs-Stilllegungsverordnung vom 13. Januar 199310 auf 20 Jahre
+1 Die nach der Betriebs-Stilllegungsverordnung vom 13. Januar 199311 auf 20 Jahre
 
 befristeten und als öffentlich-rechtliche Eigentumsbeschränkungen im Grundbuch
 eingetragenen Anmerkungen über die Begrenzungen der Tierbestände bleiben
@@ -504,22 +523,159 @@ wenn seit Erlass der Verfügung über den Abbau oder die Stilllegung eines Tierb
 3 Vor Ablauf der Frist nach Absatz 1 darf die Anmerkung nur mit Zustimmung des
 
 Bundesamtes gelöscht werden.
+Art. 22a12
+
+Übergangsbestimmung zur Änderung vom 25. Mai 2011
+
+1 Die Ausnahmebewilligungen von Betrieben, die aufgrund der Verfütterung von
+
+Schlacht- und Metzgereinebenprodukten sowie Speiseresten einen Bestand halten
+dürfen, der höher ist als derjenige nach Artikel 2, bleiben bis zu ihrem Ablauf gültig.
+2 Betriebe, die aufgrund des Verbots der Fütterung von Schlacht- und Metzgerei-
+
+nebenprodukten sowie Speiseresten nicht genügend Nebenprodukte gemäss Anhang
+für die Erteilung einer neuen Ausnahmebewilligung im bisherigen Umfang beschaffen können, müssen den Tierbestand bis zum 31. Dezember 2015 auf die Höchstbestände oder auf die Limiten einer neuen Ausnahmebewilligung abbauen.
+3 Nach bisherigem Recht vorgenommene Registrierungen von Höchstbeständen und
+
+Nutzflächen für einzelne Betriebe gelten für 15 Jahre ab dem Zeitpunkt der Registrierung.
 Art. 23
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-9
 10
+11
+12
 
 [AS 1999 452, 2000 403]
 [AS 1993 865 1598 Anhang 2 Ziff. 5, 1994 784. AS 1995 217 Ziff. I 2]
+Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2407).
 
 7
 
 916.344
 
+Landwirtschaft
+
+Anhang13
+(Art. 10a und 22a Abs. 2)
+
+Liste der Nahrungsmittelnebenprodukte
+nach den Artikeln 9 und 10
+Bezeichnung
+
+Nebenprodukt der …
+
+Nebenprodukte der Milchverarbeitung (Art. 9):
+Buttermilch
+Butterherstellung
+Buttermilch 20 %
+Butterherstellung
+Buttermilch 30 %
+Butterherstellung
+Magermilch
+Rahmzentrifugation
+Käseabfälle
+Käseherstellung
+Molke (=Schotte)
+Käseherstellung
+– Hartkäse
+– Weichkäse
+– Ziger
+– Schottekonzentrat
+12 %
+18 %
+25 %
+Permeat
+Proteingewinnung aus
+Magermilch oder Molke
+
+TS
+(g/kg)
+
+VES
+(MJ/kg)
+
+65
+200
+300
+85
+700
+
+1,1
+3,4
+5,1
+1,4
+17,5
+
+60
+53
+60
+
+0,9
+0,8
+0,9
+
+120
+180
+250
+40
+
+1,8
+2,6
+3,7
+0,6
+
+Nahrungsmittelnebenprodukte, die nicht aus der Milchverarbeitung stammen
+(Art. 10):
+Weizenstärke flüssig
+Stärkeproduktion
+250
+4,2
+Nebenprodukt der
+Tofu-Herstellung
+200
+2,6
+Tofu-Herstellung
+Biertreber frisch
+Brauerei
+220
+2,1
+Gemüseabfallsuppe
+Gemüsekonservenherstellung 120
+1,7
+Melasse
+Zuckerherstellung
+760
+10,3
+Teigwaren- und BäckereiTeigwaren/Brotherstellung
+850
+14,5
+nebenprodukte
+Zuckerrübenschnitzel
+Zuckerherstellung
+190
+2,5
+Apfel- und Birnentrester
+Fruchtsaftherstellung
+280
+2,1
+Kartoffelschälabfälle
+Kartoffelverarbeitung
+150
+1,9
+Hefen
+Brauerei/Bäckerei
+100
+1,4
+TS = Trockensubstanz
+VES = Verdauliche Energie Schwein
+
+13
+
 8
 
-Landwirtschaft
+Eingefügt durch Ziff. II der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2407).

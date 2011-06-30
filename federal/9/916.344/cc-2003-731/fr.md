@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/731"
 title: "Ordonnance du 26 novembre 2003 sur les effectifs maximums dans la production de viande et d'ufs (Ordonnance sur les effectifs maximums, OEM)"
 short: "OEM"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20110101-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans la production de viande et d’œufs
 916.344
 
 (Ordonnance sur les effectifs maximums, OEM)
-du 26 novembre 2003 (Etat le 1er janvier 2011)
+du 26 novembre 2003 (Etat le 1er juillet 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 46, al. 1 et 3, 47, al. 2, et 177, al. 1, de la loi du 29 avril 1998 sur
@@ -193,22 +193,32 @@ Art. 63
 Section 3
 Exploitations fournissant les prestations écologiques requises
 sans livrer de l’engrais de ferme à des tiers
-Art. 7
-1 Pour les exploitations qui fournissent les prestations écologiques requises sans li-
+Art. 74
+1 Pour les exploitations qui fournissent les prestations écologiques requises sans
 
-vrer de l’engrais de ferme à des tiers, le plafond de l’effectif autorisé est calculé
+livrer de l’engrais de ferme à des tiers, l’effectif maximum autorisé est calculé
 compte tenu des prestations requises en vertu de l’annexe 1, ch. 2.1, al. 2 et 3, de
-l’ordonnance du 7 décembre 1998 sur les paiements directs4.
-2 Si ce plafond dépasse les effectifs prévus aux art. 2 à 4, les exploitations doivent
+l’ordonnance du 7 décembre 1998 sur les paiements directs5.
+2 Si l’effectif maximum autorisé dépasse les effectifs prévus aux art. 2 à 4, l’exploi-
 
-adresser, sur un formulaire ad hoc, une demande d’enregistrement de leur effectif à
-l’autorité cantonale compétente.
-3 L’autorité cantonale compétente vérifie les indications et transmet la demande à
+tation doit demander à l’autorité cantonale compétente, au moyen d’un formulaire ad
+hoc, de fixer le plafond valable pour elle, lorsque les effectifs prévus aux art. 2 à 4
+sont effectivement dépassés.
+3 L’autorité cantonale compétente examine les indications et transmet la demande à
 
-l’office fédéral de l’agriculture (office).
-4 L’office enregistre l’effectif maximum valable pour l’exploitation, ainsi que la sur-
+l’Office fédéral de l’agriculture (office).
+4 L’office fixe l’effectif maximum valable pour l’exploitation, ainsi que la surface
 
-face utile de cette dernière.
+utile de cette dernière.
+5 L’effectif maximum fixé est valable quinze ans. Une nouvelle demande doit être
+
+déposée, au plus tard six mois avant l’échéance du délai.
+6 En cas de modification importante des conditions, l’office peut adapter l’effectif
+
+maximum avant l’échéance du délai.
+7 L’effectif maximum peut en tout temps être adapté si les prescriptions dans le
+
+domaine des prestations écologiques requises ou en matière de protection des animaux ou de protection des eaux sont violées et qu’il n’est pas remédié aux dysfonctionnements dans le délai imparti.
 
 Section 4
 
@@ -222,6 +232,7 @@ Des autorisations d’exception au sens des art. 9 et 10 ne sont accordées que 
 
 3
 4
+5
 
 a.
 
@@ -231,6 +242,17 @@ b.
 
 la distance de l’exploitation d’où sont issus les sous-produits, est de 75 km
 au plus, par la route;
+
+Abrogé par le ch. I de l’O du 27 oct. 2010, avec effet au 1er janv. 2011 (RO 2010 5881).
+Nouvelle teneur selon le ch. I de l'O du 25 mai 2011, en vigueur depuis le
+1er juillet 2011 (RO 2011 2407).
+RS 910.13
+
+3
+
+916.344
+
+Agriculture
 
 c.
 
@@ -245,42 +267,28 @@ e.
 
 l’autorité cantonale compétente confirme que la protection des eaux (réservoirs de stockage en nombre suffisant et contrats de prise en charge d’engrais de ferme) est garantie dans l’exploitation élevant des porcs.
 
-Abrogé par le ch. I de l’O du 27 oct. 2010, avec effet au 1er janv. 2011 (RO 2010 5881).
-RS 910.13
-
-3
-
-916.344
-Art. 95
-
-Agriculture
+Art. 96
 
 Mise en valeur des sous-produits issus de la transformation du lait
 
 Sur demande, l’office accorde une autorisation d’exception aux exploitations élevant
 des porcs qui mettent en valeur les sous-produits issus de la transformation du lait, si
 ces sous-produits couvrent au moins 25 % des besoins énergétiques des porcs.
-Art. 10
+Art. 107
 
-Mise en valeur des sous-produits d’abattage, de boucherie ou
-d’autres denrées alimentaires
+Mise en valeur des sous-produits alimentaires,
+non issus de la transformation du lait
 
-1 Sur demande, l’office accorde une autorisation d’exception aux exploitations éle-
+1 Sur
 
-vant des porcs qui mettent en valeur les sous-produits d’abattage, de boucherie ou
-d’autres denrées alimentaires, si:
+demande, l’office accorde une autorisation d’exception aux exploitations
+élevant des porcs qui mettent en valeur les sous-produits alimentaires non issus de la
+transformation du lait, si:
 a.
 
 l’élimination de ces sous-produits est une tâche d’utilité publique d’importance régionale;
 
 b.
-
-si les installations de traitement et de conditionnement des sous-produits,
-éventuellement existantes, satisfont aux exigences de l’ordonnance du
-3 février 1993 concernant l’élimination des déchets animaux6 et des art. 40 à
-47 de l’ordonnance du 27 juin 1995 sur les épizooties7;
-
-c.
 
 les sous-produits utilisés couvrent au moins 40 % des besoins énergétiques
 des porcs.
@@ -288,13 +296,36 @@ des porcs.
 2 Pour vérifier si la mise en valeur des déchets est une tâche d’utilité publique,
 
 l’office consulte les cantons concernés.
-3 Sont considérés comme autres sous-produits de denrées alimentaires les produits à
+3 En cas d’emploi simultané des sous-produits visés au présent article et de ceux
 
-forte teneur en eau qui, sans additif conservateur, s’avarient en l’espace de dix jours.
-4 En cas d’emploi simultané des sous-produits visés aux art. 9 et 10, les besoins
+visés à l’art. 9, les sous-produits doivent couvrir 40 % au moins des besoins énergétiques des porcs.
+Art. 10a8
 
-énergétiques des porcs doivent être couverts à raison de 50 % au moins.
+Liste des sous-produits alimentaires
+
+1 Les sous-produits alimentaires pris en compte pour l’octroi d’une autorisation
+
+d’exception au sens des art. 9 et 10 sont mentionnés dans l’annexe.
+2 L’office peut adapter l’annexe.
+
+6
+7
+8
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5881).
+Nouvelle teneur selon le ch. I de l'O du 25 mai 2011, en vigueur depuis le
+1er juillet 2011 (RO 2011 2407).
+Introduit par le ch. I de l'O du 25 mai 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 2407).
+
+Effectifs maximums dans la production de viande et d’œufs
+
 Art. 11
+
+916.344
 
 Essais et recherches
 
@@ -308,26 +339,7 @@ Effectif maximum
 
 Les autorisations prévues en vertu des art. 8 à 11 portent au plus sur 200 % de
 l’effectif maximum de la catégorie d’animaux concernée.
-
-5
-6
-
-7
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5881).
-[RO 1993 920, 1996 1215 ch. II, 1998 1575 annexe ch. 2, 1999 1523 annexe ch. 2,
-2001 259 ch. II 1337 annexe ch. 4, 2002 4325 art. 5. RO 2004 3079 art. 43 al. 1]. Voir actuellement l’O du 23 juin 2004 concernant l’élimination des sous-produits animaux
-(RS 916.441.22).
-RS 916.401
-
-Effectifs maximums dans la production de viande et d’œufs
-
 Art. 13
-
-916.344
 
 Demande
 
@@ -358,7 +370,7 @@ leurs effectifs ou cessé leur activité
 Art. 15
 1 Les exploitations qui, dans les années 1993 et 1994, ont reçu des contributions en
 
-vertu de l’ordonnance du 13 janvier 1993 sur l’abandon d’exploitations8 n’ont pas le
+vertu de l’ordonnance du 13 janvier 1993 sur l’abandon d’exploitations9 n’ont pas le
 droit, durant 20 ans après la réduction des effectifs ou la cessation de leur activité, de
 les accroître à nouveau ou de reprendre la production.
 2 L’office peut autoriser une exploitation à accroître à nouveau ses effectifs ou à re-
@@ -366,6 +378,15 @@ les accroître à nouveau ou de reprendre la production.
 prendre sa production dès que le montant versé à l’époque a été proportionnellement
 remboursé. En outre, une remise de 5 % par an est accordée à compter de la date du
 versement.
+9
+
+[RO 1993 865 1598 annexe 2 ch. 5, 1994 784. RO 1995 217 ch. I 2]
+
+5
+
+916.344
+
+Agriculture
 
 Section 6
 
@@ -376,9 +397,6 @@ Art. 16
 Prélèvement d’une taxe
 
 L’office prélève une taxe lorsque le nombre d’animaux gardés dépasse:
-
-8
-
 a.
 
 l’effectif maximum autorisé;
@@ -387,14 +405,7 @@ b.
 
 l’effectif fixé par autorisation d’exception ou lors d’un enregistrement;
 
-[RO 1993 865 1598 annexe 2 ch. 5, 1994 784. RO 1995 217 ch. I 2]
-
-5
-
-916.344
 c.
-
-Agriculture
 
 l’effectif autorisé par l’office après une réduction du cheptel, à l’occasion
 d’une campagne de désaffectation.
@@ -473,25 +484,25 @@ Art. 19
 Contrôle des effectifs
 
 L’office peut charger les autorités cantonales compétentes de contrôler les effectifs.
+
+6
+
+Effectifs maximums dans la production de viande et d’œufs
+
 Art. 20
+
+916.344
 
 Autorisation de construction et de transformation de bâtiments
 
 Les autorités cantonales compétentes autorisent la construction et la transformation
 de bâtiments pour les effectifs maximums visés aux art. 2 à 4 à moins que l’office
 n’ait préalablement garanti un effectif plus élevé en vertu des art. 7 à 12.
-
-6
-
-Effectifs maximums dans la production de viande et d’œufs
-
 Art. 21
-
-916.344
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur les effectifs maximums9 est abrogée.
+L’ordonnance du 7 décembre 1998 sur les effectifs maximums10 est abrogée.
 Art. 22
 
 Dispositions transitoires
@@ -499,7 +510,7 @@ Dispositions transitoires
 1 La
 
 mention relative au plafonnement des effectifs dans le temps selon
-l’ordonnance du 13 janvier 1993 sur l’abandon d’exploitations10, qui a été inscrite au
+l’ordonnance du 13 janvier 1993 sur l’abandon d’exploitations11, qui a été inscrite au
 registre foncier en tant que restriction de la propriété fondée sur le droit public, reste
 valable pendant une durée de 20 ans.
 
@@ -510,22 +521,170 @@ le délai fixé à l’al. 1 est échu.
 3 Avant l’échéance du délai fixé à l’al. 1, la mention ne peut être radiée qu’avec
 
 l’assentiment de l’office.
+Art. 22a12
+
+Disposition transitoire de la modification du 25 mai 2011
+
+1 Les autorisations d’exception accordées aux exploitations qui peuvent élever un
+
+effectif supérieur à celui visé à l’art. 2, du fait que celles-ci utilisent des sousproduits d’abattage, de boucherie, des déchets de cuisine et restes de repas, restent
+valables jusqu’à leur échéance.
+2 Les exploitations qui, en raison de l’interdiction d’utiliser des sous-produits d’abat-
+
+tage, de boucherie, des déchets de cuisine et restes de repas ne peuvent pas acquérir
+de sous-produits visés à l’annexe en quantité suffisante pour obtenir une nouvelle
+autorisation d’exception portant sur un effectif au niveau actuel, doivent réduire
+l’effectif d’ici au 31 décembre 2015, jusqu’à atteindre l’effectif maximum ou
+l’effectif limite fixé dans l’autorisation d’exception.
+3 Les enregistrements des effectifs maximum et de la surface utile effectués selon le
+
+droit en vigueur pour les exploitations individuelles sont valables pendant 15 ans à
+partir de la date de l’enregistrement.
 Art. 23
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-9
 10
+11
+12
 
 [RO 1999 452, 2000 403]
 [RO 1993 865 1598 annexe 2 ch. 5, 1994 784. RO 1995 217 ch. I 2]
+Introduit par le ch. I de l'O du 25 mai 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 2407).
 
 7
 
 916.344
 
+Agriculture
+
+Annexe13
+(art. 10a et 22a, al. 2)
+
+Liste des sous-produits alimentaires visés aux art. 9 et 10
+Dénomination
+
+Sous-produit de …
+
+Sous-produits issus de la transformation du lait (art. 9)
+Babeurre
+Fabrication du beurre
+Babeurre 20 %
+Fabrication du beurre
+Babeurre 30 %
+Fabrication du beurre
+Lait écrémé
+Centrifugation de la crème
+Déchets de fromage
+Fabrication du fromage
+Lactosérum (= petit-lait
+Fabrication du fromage
+– Fromage à pâte dure
+– Fromage à pâte molle
+– Sérac
+– Lactosérum concentré
+12 %
+18 %
+25 %
+Perméat
+Production de protéines
+à partir de lait crémé ou
+de lactosérum
+
+MS
+(g/kg)
+
+EDP
+(MJ/kg)
+
+65
+200
+300
+85
+700
+
+1,1
+3,4
+5,1
+1,4
+17,5
+
+60
+53
+60
+
+0,9
+0,8
+0,9
+
+120
+180
+250
+40
+
+1,8
+2,6
+3,7
+0,6
+
+Sous-produits alimentaires non issus de la transformation du lait (art. 10):
+Amidon de blé liquide
+Production d’amidon
+250
+Sous-produit de la production
+Production de tofu
+200
+de tofu
+Drêches de brasserie fraîches
+Brasserie
+220
+Soupe de déchets de légumes
+Production de conserves
+120
+de légumes
+Mélasse
+Production de sucre
+760
+Sous-produits des pâtes
+Fabrication de pâtes
+850
+alimentaires et de pain
+alimentaires et des articles
+de boulangerie
+Pulpes de betteraves sucrières
+Production de sucre
+190
+Marcs de pommes et de poires
+Production de jus de fruits
+280
+Déchets de pelures
+Transformation des pommes
+150
+de pommes de terre
+de terre
+Levures
+Brasserie/Boulangerie
+100
+MS = Matière sèche
+EDP = Energie digestible porc
+
+13
+
 8
 
-Agriculture
+Introduite par le ch. II de l'O du 25 mai 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 2407).
+
+4,2
+2,6
+2,1
+1,7
+10,3
+14,5
+2,5
+2,1
+1,9
+1,4
