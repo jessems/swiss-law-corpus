@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "730.200"
 title: "Gesetz über den interkommunalen Finanzausgleich"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/51409/it"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/51410/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9755"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ d'acqua annuo spettante ai comuni secondo le norme legali
 2) Testo giusta decreto popolare del 7 feb. 1999; M dell'11 ago. 1998, 139; PGC
 
 1998/99, 382
-1.1.2008
+1.7.2011
 
 1
 
@@ -118,7 +118,7 @@ comprensorio.
 
 2
 
-1.1.2008
+1.7.2011
 
 Legge sul conguaglio finanziario intercomunale (LCF)
 
@@ -174,7 +174,7 @@ ascoltato il comune può decretare un tasso d'imposta adeguatamente ridotto.
 1) Testo giusta decreto popolare del 7 feb. 1999; M dell'11 ago. 1998, 139; PGC
 
 1998/99, 382
-1.1.2008
+1.7.2011
 
 3
 
@@ -247,7 +247,7 @@ Al comune viene concesso di consultare gli atti fiscali.
 
 4
 
-1.1.2008
+1.7.2011
 
 Legge sul conguaglio finanziario intercomunale (LCF)
 
@@ -280,19 +280,18 @@ avvicinare alla media la loro efficienza.
 Il conguaglio della capacità fiscale relativa avviene gradualmente con
 un contributo base e un contributo sotto il titolo di dotazione minima.
 3 4)
-In una prima fase il contributo base compensa in misura minima la
-mancata capacità fiscale relativa.
+In una prima fase il contributo base compensa la mancata capacità fiscale relativa fino a un'aliquota di compensazione compresa tra il 60 e il
+65 percento della media cantonale.
 4 5)
-In una seconda fase la capacità fiscale relativa viene ulteriormente
-compensata con la dotazione minima. Hanno diritto a contributo i comuni
-dei gruppi di capacità finanziaria quattro e cinque con un tasso d'imposta
-di almeno il 120 percento dell'imposta cantonale semplice. La dotazione
-minima può essere limitata e ridotta sulla base del numero di abitanti.
+In una seconda fase la dotazione minima compensa la capacità fiscale
+relativa fino a un'aliquota di compensazione tra il 75 e il 100 percento
+della media cantonale. Hanno diritto a contributo i comuni con un tasso
+d'imposta di almeno il 120 percento dell'imposta cantonale semplice. La
+dotazione minima viene limitata a 1 000 abitanti e per i comuni con meno
+di 1 000 abitanti viene ridotta al massimo della metà.
 5 6)
-Il Gran Consiglio stabilisce i limiti per il conguaglio della capacità
-fiscale relativa, nonché il numero di abitanti per la limitazione e la
-riduzione della dotazione minima. Esso può vincolare a ulteriori
-condizioni il diritto a conguaglio.
+Il Governo stabilisce ogni anno le aliquote di compensazione.
+
 1) Testo giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set. 2005, 997;
 
 posto in vigore il 1° gen. 2007 con DG del 23 mag. 2006
@@ -302,27 +301,32 @@ AGS 2006, FUC 3414, entrata in vigore il 1° gennaio 2007
 3) Testo giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set. 2005, 997;
 
 posto in vigore il 1° gen. 2007 con DG del 23 mag. 2006
-4) Testo giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set. 2005, 997;
+4) Testo giusta DGC del 16 febbraio 2011; M del 26 ottobre 2010, 589; PGC
 
-posto in vigore il 1° gen. 2007 con DG del 23 mag. 2006
-5) Testo giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set. 2005, 997;
+2010/2011, 518; posto in vigore il 1° luglio 2011 con DG del 14 giugno 2011
+5) Testo giusta DGC del 16 febbraio 2011; M del 26 ottobre 2010, 589; PGC
 
-posto in vigore il 1° gen. 2007 con DG del 23 mag. 2006
-6) Introduzione giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set.
+2010/2011, 518; posto in vigore il 1° luglio 2011 con DG del 14 giugno 2011
+6) Testo giusta DGC del 16 febbraio 2011; M del 26 ottobre 2010, 589; PGC
 
-2005, 997; posta in vigore il 1° gen. 2007 con DG del 23 mag. 2006
-1.1.2008
+2010/2011, 518; posto in vigore il 1° luglio 2011 con DG del 14 giugno 2011
+1.7.2011
 
 5
 
 730.200
 
+Legge sul conguaglio finanziario intercomunale (LCF)
+6 1)
+Nel quadro di aggregazioni di comuni, il Governo può ridurre il tasso
+d'imposta richiesto per la dotazione minima al 90 percento dell'imposta
+cantonale semplice per un periodo transitorio di al massimo 15 anni e
+stabilire caso per caso il limite di abitanti, nonché la riduzione dei contributi.
+
 Capacità fiscale
 
-Legge sul conguaglio finanziario intercomunale (LCF)
-
 Art. 17
-1 1)
+1 2)
 La capacità fiscale risulta dal gettito delle imposte sul reddito e sulla
 sostanza delle persone fisiche e delle imposte sull'utile e sul capitale delle
 persone giuridiche sulla base del tasso cantonale e dei canoni d'acqua
@@ -333,8 +337,10 @@ abitante del comune.
 3
 La media cantonale corrisponde alla capacità fiscale relativa di tutti i
 comuni.
+
 Art. 18
-I comuni a debole capacità finanziaria ricevono dei contributi per le
+Contributi a opere I comuni a debole capacità finanziaria ricevono dei contributi per le
+pubbliche
 opere pubbliche, se essi non possono coprire le spese d'investimento
 necessarie, nonostante prestazioni proprie accettabili e un eventuale conguaglio della capacità fiscale.
 2
@@ -350,15 +356,9 @@ limitare il diritto a contributi per singole opere.
 Il Gran Consiglio designa le opere pubbliche, disciplina il genere e il
 volume dei costi computabili e stabilisce l'ammontare dei contributi e
 della franchigia.
-
-Contributi a opere
-pubbliche
-
 1
 
-2)Conguaglio del
-
-1
+3)Conguaglio del
 
 fabbisogno
 straordinario
@@ -367,32 +367,35 @@ Art. 19
 Il Governo su richiesta può concedere ulteriori contributi a comuni a
 debole capacità finanziaria, i quali da soli non possono mantenere in
 equilibrio la propria gestione finanziaria, nonostante un eventuale conguaglio della capacità fiscale e contributi a opere pubbliche.
-2
-… 3)
+1
 
-1) Testo giusta l’art. 184 cpv. 2 della legge sulle imposte, CSC 720.000
-2) Testo giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set. 2005, 997;
+1) Introduzione giusta DGC del 16 febbraio 2011; M del 26 ottobre 2010, 589;
 
+PGC 2010/2011, 518; posta in vigore il 1° luglio 2011 con DG del 14 giugno
+2011
+2) Testo giusta l’art. 184 cpv. 2 della legge sulle imposte, CSC 720.000
+3) Testo giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set. 2005, 997;
 posto in vigore il 1° gen. 2007 con DG del 23 mag. 2006
-3) Abrogazione giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set.
-
-2005, 997; posta in vigore il 1° gen. 2007 con DG del 23 mag. 2006
 
 6
 
-1.1.2008
+1.7.2011
 
 Legge sul conguaglio finanziario intercomunale (LCF)
 
-Art. 19a 1)
+2
+
+730.200
+
+… 1)
+
+Art. 19a 2)
 1
 I comuni che si aggregano ricevono contributi promozionali.
 2
 Tali contributi possono venire versati anche a progetti e studi.
 3
 Il Governo stabilisce i criteri e l'ammontare dei contributi promozionali.
-
-730.200
 
 Contributi per la
 promozione di
@@ -411,7 +414,7 @@ II.
 
 Conguaglio finanziario indiretto
 
-Art. 21 2)
+Art. 21 3)
 I comuni vengono suddivisi secondo la loro capacità finanziaria in diversi Gruppi di
 gruppi fissati dal Gran Consiglio. Ogni due anni il Governo assegna i capacità
 finanziaria
@@ -421,7 +424,7 @@ Art. 22
 Per determinare la capacità finanziaria si tiene conto dei seguenti dati Basi di calcolo
 indicativi:
 a) della capacità fiscale risultante dal gettito
-aa) 3)delle imposte sul reddito e sulla sostanza delle persone fisiche
+aa) 4)delle imposte sul reddito e sulla sostanza delle persone fisiche
 e delle imposte sull'utile e sul capitale delle persone giuridiche
 sulla base del tasso cantonale;
 bb) dei canoni d'acqua netti sulla base del 25 percento;
@@ -429,29 +432,31 @@ cc) delle prestazioni d'indennità per le perdite dell'utilizzazione delle
 forze idriche sulla base del 25 percento;
 b) dell'onere fiscale calcolato sulla base del tasso comunale d'imposta in
 percentuale dell'imposta cantonale semplice;
-c) 4)del fabbisogno finanziario che scaturisce
+c) 5)del fabbisogno finanziario che scaturisce
 aa) da un fabbisogno base;
-bb) dal numero di allieve e allievi;
-cc) dalla superficie.
-
-1) Introduzione giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set.
+1) Abrogazione giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set.
 
 2005, 997; posta in vigore il 1° gen. 2007 con DG del 23 mag. 2006
-2) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+2) Introduzione giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set.
+
+2005, 997; posta in vigore il 1° gen. 2007 con DG del 23 mag. 2006
+3) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3414, entrato in vigore il 1° gennaio 2007
-3) Testo giusta l’art. 184 cpv. 2 della legge sulle imposte, CSC 720.000
-4) Testo giusta decreto popolare del 7 feb. 1999; vedi nota all'art. 3
+4) Testo giusta l’art. 184 cpv. 2 della legge sulle imposte, CSC 720.000
+5) Testo giusta decreto popolare del 7 feb. 1999; vedi nota all'art. 3
 
-1.1.2008
+1.7.2011
 
 7
 
 730.200
 
-Esecuzioni
-
 Legge sul conguaglio finanziario intercomunale (LCF)
+bb) dal numero di allieve e allievi;
+cc) dalla superficie.
+
+Esecuzioni
 
 Art. 23 1)
 In deroga alle disposizioni di cui sopra il Governo può assegnare un
@@ -465,10 +470,6 @@ Esecuzione
 Sostituzione di
 beni
 
-Entrata in vigore
-
-Disposizioni transitorie e finali
-
 Art. 24
 Il Gran Consiglio emana un'ordinanza d'esecuzione. 2)
 Art. 25
@@ -478,9 +479,21 @@ sostitutivo acquistato tuttavia solo dopo l'entrata in vigore della legge,
 viene applicata la presente legge.
 Art.
 
+Assegnazione
+unica al fondo
+
 26 3)
 
+Al fondo di conguaglio finanziario viene attribuita un'assegnazione unica
+di mezzi cantonali pari a 220 milioni di franchi. Questi mezzi servono al
+finanziamento di aggregazioni di comuni, nonché di progetti per la nuova
+impostazione della perequazione finanziaria. Il Gran Consiglio concede di
+propria competenza il credito necessario.
 Art.
+
+Entrata in vigore
+
+Disposizioni transitorie e finali
 
 27 4)
 
@@ -492,10 +505,12 @@ legge del 12 marzo 1967. 5)
 
 2006, FUC 3414, entrato in vigore il 1° gennaio 2007
 2) CSC 730.210
-3) Abrogato giusta decreto popolare del 7 feb. 1999; vedi nota all'art. 3
+3) Testo giusta DGC del 16 febbraio 2011; M del 26 ottobre 2010, 589; PGC
+
+2010/2011, 518; posto in vigore il 1° luglio 2011 con DG del 14 giugno 2011
 4) Abrogato giusta decreto popolare del 7 feb. 1999; vedi nota all'art. 3
 5) RC 1967, 314 e modifiche giusta l'indice alfabetico della CSC
 
 8
 
-1.1.2008
+1.7.2011

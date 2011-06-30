@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "730.200"
 title: "Gesetz über den interkommunalen Finanzausgleich"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/51409/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/51410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9755"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ nach den gesetzlichen beziehungsweise konzessionsvertraglichen Bestimmungen zust
 2) Fassung gemäss Volksbeschluss vom 7. Februar 1999; B vom 11. August1998,
 
 139; GRP 1998/99, 382
-1.01.2008
+1.07.2011
 
 1
 
@@ -84,8 +84,7 @@ Steuerpflichtig sind:
 a) die nach kantonalem Steuergesetz steuerpflichtigen juristischen Personen;
 b) 6)die Anlagefonds mit direktem Grundbesitz;
 c) .... 7)
-d) die Gemeinden, Kreise und deren Anstalten sowie die Gemeindeverbände für die ausserhalb des eigenen Gebietes ausgeübte
-unternehmerische Tätigkeit.
+d) die Gemeinden, Kreise und deren Anstalten sowie die Gemeindeverbände für die ausserhalb des eigenen Gebietes ausgeübte unternehmerische Tätigkeit.
 
 Art. 6 8)
 Steuerberechnung 1 Die Zuschlagssteuer wird in Prozenten der einfachen Kantonssteuer erhoben.
@@ -103,7 +102,7 @@ Steuerberechnung 1 Die Zuschlagssteuer wird in Prozenten der einfachen Kantonsst
 
 2
 
-1.01.2008
+1.07.2011
 
 Gesetz über den interkommunalen Finanzausgleich (FAG)
 
@@ -128,8 +127,8 @@ Zahl zuschlagssteuerpflichtiger juristischer Personen.
 Massgebend ist der am Ende der Steuerperiode geltende Steuerfuss.
 Art. 8
 1
-Die Zuschlagssteuer wird gemäss den Ausscheidungsregeln des inter- Gemeindekantonalen Doppelbesteuerungsrechts auf die steuerberechtigten Gemein- treffnisse
-den aufgeteilt.
+Die Zuschlagssteuer wird gemäss den Ausscheidungsregeln des interkan- Gemeindetonalen Doppelbesteuerungsrechts auf die steuerberechtigten Gemeinden treffnisse
+aufgeteilt.
 2
 Das Steuertreffnis einer Gemeinde wird aufgrund des kommunalen Steuerfusses in Prozenten der einfachen Kantonssteuer ermittelt.
 3
@@ -144,8 +143,8 @@ uss
 Jahr bis zum 31. Dezember des laufenden Jahres der Kantonalen Steuerverwaltung mitzuteilen.
 2
 Erscheint der Gemeindesteuerfuss wegen Finanzierung gemeindefremder Aufgaben, ungenügender Ausschöpfung der Finanzierungsquellen,
-fehlender Verursacherfinanzierung oder aufgrund der Finanzlage als
-überhöht, kann die Regierung nach Anhören der Gemeinde die Anrechnung eines angemessenen tieferen Steuerfusses verfügen.
+fehlender Verursacherfinanzierung oder aufgrund der Finanzlage als überhöht, kann die Regierung nach Anhören der Gemeinde die Anrechnung
+eines angemessenen tieferen Steuerfusses verfügen.
 3
 Der für den direkten Finanzausgleich anrechenbare Steuerfuss gilt auch
 für den indirekten Finanzausgleich.
@@ -153,7 +152,7 @@ Art. 10
 1
 Werden nach Inkrafttreten dieses Gesetzes durch eine interkommunale ErsatzErsatzbeschaffung stille Reserven in eine andere Gemeinde transferiert beschaffung
 
-1.01.2008
+1.07.2011
 
 3
 
@@ -209,7 +208,7 @@ Der Gemeinde wird Einsicht in die Steuerakten gewährt.
 
 4
 
-1.01.2008
+1.07.2011
 
 Gesetz über den interkommunalen Finanzausgleich (FAG)
 
@@ -242,13 +241,13 @@ Sockelbeitrag und einem Beitrag unter dem Titel Mindestausstattung.
 2
 
 4)In einer ersten Stufe gleicht der Sockelbeitrag die fehlende relative
-Steuerkraft in einem minimalen Umfang aus.
-3
-
+Steuerkraft bis zu einem Ausgleichssatz zwischen 60 und 65 Prozent des
+kantonalen Mittels aus.
 4 5)
-
-In einer zweiten Stufe wird die relative Steuerkraft mit der Mindestausstattung zusätzlich ausgeglichen. Beitragsberechtigt dafür sind Gemeinden der Finanzkraftgruppen vier und fünf mit einem Steuerfuss von
-mindestens 120 Prozent der einfachen Kantonssteuer. Die Mindestausstattung kann aufgrund der Einwohnerzahl begrenzt und gekürzt werden.
+In einer zweiten Stufe gleicht die Mindestausstattung die relative
+Steuerkraft bis zu einem Ausgleichssatz zwischen 75 und 100 Prozent des
+kantonalen Mittels aus. Beitragsberechtigt dafür sind Gemeinden mit einem Steuerfuss von mindestens 120 Prozent der einfachen Kantonssteuer.
+Die Mindestausstattung wird auf 1 000 Einwohner begrenzt und für Ge3
 
 1) Fassung gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom 6.
 
@@ -259,45 +258,38 @@ Kraft gesetzt.
 3) Fassung gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom 6.
 September 2005, 997; mit RB vom 23. Mai 2006 auf den 1. Januar 2007 in
 Kraft gesetzt.
-4) Fassung gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom 6.
-September 2005, 997; mit RB vom 23. Mai 2006 auf den 1. Januar 2007 in
-Kraft gesetzt.
-5) Fassung gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom 6.
-September 2005, 997; mit RB vom 23. Mai 2006 auf den 1. Januar 2007 in
-Kraft gesetzt.
-1.01.2008
+4) Fassung gemäss GRB vom 16. Februar 2011; B vom 26. Oktober 2010, 589;
+GRP 2010/2011, 518; mit RB vom 14. Juni 2011 auf den 1. Juli 2011 in Kraft
+gesetzt.
+5) Fassung gemäss GRB vom 16. Februar 2011; B vom 26. Oktober 2010, 589;
+GRP 2010/2011, 518; mit RB vom 14. Juni 2011 auf den 1. Juli 2011 in Kraft
+gesetzt.
+1.07.2011
 
 5
 
 730.200
 
 Gesetz über den interkommunalen Finanzausgleich (FAG)
+meinden mit weniger als 1 000 Einwohner um maximal die Hälfte gekürzt.
 5 1)
+Die Regierung legt die Ausgleichssätze jährlich fest.
+6 2)
+Im Rahmen von Gemeindezusammenschlüssen kann die Regierung
+den für die Mindestausstattung erforderlichen Steuerfuss für eine Übergangsfrist von maximal 15 Jahren auf 90 Prozent der einfachen Kantonssteuer herabsetzen und die Einwohnerbegrenzung sowie die Beitragskürzung im Einzelfall festlegen.
 
-Der Grosse Rat bestimmt die Bandbreiten für den Ausgleich der relativen Steuerkraft sowie die Einwohnerzahl für die Begrenzung und Kürzung der Mindestausstattung. Er kann die Berechtigung an weitere Bedingungen knüpfen.
+Steuerkraft
+
+Beiträge an
+öffentliche Werke
 
 Art. 17
+1 3)
 Die Steuerkraft ergibt sich aus dem Ertrag der Einkommens- und Vermögenssteuer der natürlichen Personen und der Gewinn- und Kapitalsteuer der juristischen Personen zum kantonalen Ansatz sowie der NettoWasserzinsen.
 2
 Die relative Steuerkraft entspricht der Steuerkraft je Einwohner der Gemeinde.
 3
 Das kantonale Mittel entspricht der relativen Steuerkraft aller Gemeinden.
-
-Steuerkraft
-
-1 2)
-
-Beiträge an
-öffentliche Werke
-
-1
-
-3)Sonderbedarfs-
-
-1
-
-ausgleich
-
 Art. 18
 Beiträge an öffentliche Werke erhalten finanzschwache Gemeinden,
 wenn sie notwendige Investitionsausgaben, trotz zumutbarer Eigenleistungen und eines allfälligen Steuerkraftausgleichs, nicht decken können.
@@ -312,33 +304,34 @@ beschränken.
 4
 Der Grosse Rat bezeichnet die öffentlichen Werke, regelt Art und Umfang der anrechenbaren Kosten und setzt die Höhe der Beiträge und des
 Selbstbehaltes fest.
-Art. 19
-Die Regierung kann auf Gesuch hin an finanzschwache Gemeinden, die
-ihren Finanzhaushalt trotz eines allfälligen Steuerkraftausgleichs und
-Beiträgen an öffentliche Werke aus eigener Kraft nicht im Gleichgewicht
-halten können, weitere Beiträge ausrichten.
-1) Einfügung gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom
+1
 
-6. September 2005, 997; mit RB vom 23. Mai 2006 auf den 1. Januar 2007 in
-Kraft gesetzt.
-2) Fassung gemäss Art. 184 Abs. 2 Steuergesetz, BR 720.000
-3) Fassung gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom 6.
-September 2005, 997; mit RB vom 23. Mai 2006 auf den 1. Januar 2007 in
-Kraft gesetzt.
+1) Fassung gemäss GRB vom 16. Februar 2011; B vom 26. Oktober 2010, 589;
+
+GRP 2010/2011, 518; mit RB vom 14. Juni 2011 auf den 1. Juli 2011 in Kraft
+gesetzt.
+2) Einfügung gemäss GRB vom 16. Februar 2011; B vom 26. Oktober 2010, 589;
+GRP 2010/2011, 518; mit RB vom 14. Juni 2011 auf den 1. Juli 2011 in Kraft
+gesetzt.
+3) Fassung gemäss Art. 184 Abs. 2 Steuergesetz, BR 720.000
 
 6
 
-1.01.2008
+1.07.2011
 
 Gesetz über den interkommunalen Finanzausgleich (FAG)
 
-2
-
 730.200
 
-… 1)
+Art. 19
+Die Regierung kann auf Gesuch hin an finanzschwache Gemeinden, die 1)Sonderbedarfsihren Finanzhaushalt trotz eines allfälligen Steuerkraftausgleichs und ausgleich
+Beiträgen an öffentliche Werke aus eigener Kraft nicht im Gleichgewicht
+halten können, weitere Beiträge ausrichten.
+2
+… 2)
+1
 
-Art. 19a 2)
+Art. 19a 3)
 1
 Gemeinden, welche sich zusammenschliessen, erhalten Förderbeiträge. Beiträge zur
 Förderung von
@@ -359,47 +352,47 @@ II.
 
 Indirekter Finanzausgleich
 
-Art. 21 3)
+Art. 21 4)
 Die Gemeinden werden nach ihrer Finanzkraft in verschiedene Finanz- Finanzkraftkraftgruppen eingeteilt, die der Grosse Rat bestimmt. Die Regierung teilt gruppen
 alle zwei Jahre die Gemeinden den einzelnen Finanzkraftgruppen zu. Gegen den Entscheid der Regierung ist kein ordentliches kantonales Rechtsmittel zulässig.
 Art. 22
 Für die Ermittlung der Finanzkraft werden folgende Masszahlen berück- Berechnungsgrundlagen
 sichtigt:
 a) die Steuerkraft, die sich ergibt aus dem Ertrag
-aa) 4)der Einkommens- und Vermögenssteuer der natürlichen Personen und der Gewinn- und Kapitalsteuer der juristischen
-Personen zum kantonalen Ansatz;
-bb) der Netto-Wasserzinsen zu 25 Prozent;
-cc) 5)der Abgeltungsleistungen für Einbussen der Wasserkraftnutzung zu 25 Prozent;
-1) Aufgehoben gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B
+1) Fassung gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom 6.
 
+September 2005, 997; mit RB vom 23. Mai 2006 auf den 1. Januar 2007 in
+Kraft gesetzt.
+2) Aufgehoben gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B
 vom 6. September 2005, 997; mit RB vom 23. Mai 2006 auf den 1. Januar 2007
 in Kraft gesetzt
-2) Einfügung gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom
+3) Einfügung gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom
 6. September 2005, 997; mit RB vom 23. Mai 2006 auf den 1. Januar 2007 in
 Kraft gesetzt
-3) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
+4) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
 AGS 2006, KA 3321, am 1. Januar 2007 in Kraft getreten.
-4) Fassung gemäss Art. 184 Abs. 2 Steuergesetz, BR 720.000
-5) Einfügung gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 3
-1.01.2008
+1.07.2011
 
 7
 
 730.200
 
 Gesetz über den interkommunalen Finanzausgleich (FAG)
-b)
-
-die Steuerbelastung gemessen am Gemeindesteuerfuss in Prozenten
+1)der Einkommens- und Vermögenssteuer der natürlichen Personen und der Gewinn- und Kapitalsteuer der juristischen Personen zum kantonalen Ansatz;
+bb) der Netto-Wasserzinsen zu 25 Prozent;
+cc) 2)der Abgeltungsleistungen für Einbussen der Wasserkraftnutzung zu 25 Prozent;
+b) die Steuerbelastung gemessen am Gemeindesteuerfuss in Prozenten
 der einfachen Kantonssteuer;
-c) 1) der Finanzbedarf, der sich ableitet aus
+c) 3) der Finanzbedarf, der sich ableitet aus
 aa) einem Grundbedarf;
 bb) der Schülerzahl,
 cc) der Fläche.
 
+aa)
+
 Ausnahmen
 
-Art. 23 2)
+Art. 23 4)
 Die Regierung kann in Abweichung der vorstehenden Bestimmungen eine
 Gemeinde einer anderen Gruppe zuweisen, wenn besondere Verhältnisse
 oder ihre allgemeine finanzielle Lage dies erfordern. Gegen den Entscheid
@@ -408,39 +401,56 @@ der Regierung ist kein ordentliches kantonales Rechtsmittel zulässig.
 III.
 Vollzug
 
-Ersatzbeschaffung
-
-Inkrafttreten
-
 Übergangs- und Schlussbestimmungen
 
 Art. 24
-Der Grosse Rat erlässt eine Vollziehungsverordnung. 3)
+Der Grosse Rat erlässt eine Vollziehungsverordnung. 5)
+
+Ersatzbeschaffung
+
 Art. 25
 Wurde bei einer Ersatzbeschaffung das Anlageobjekt vor Inkrafttreten dieses Gesetzes veräussert, das Ersatzobjekt jedoch erst nach Inkrafttreten
 des Gesetzes beschafft, findet dieses Gesetz Anwendung.
-Art.
 
-26 4)
+Einmalige
+Fondseinlage
 
-Art.
+Art. 26 6)
+Dem Finanzausgleichsfonds werden einmalig kantonale Mittel im Umfang von 220 Millionen Franken zugewiesen. Diese Mittel dienen der Finanzierung von Gemeindezusammenschlüssen sowie von Projekten zur
 
-27 5)
-
-Art. 28
-Dieses Gesetz tritt am 1. Januar 1994 in Kraft. Es ersetzt das Gesetz vom
-12. März 1967. 6)
-
-1) Fassung gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 3
-2) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
+1) Fassung gemäss Art. 184 Abs. 2 Steuergesetz, BR 720.000
+2) Einfügung gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 3
+3) Fassung gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 3
+4) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 
 (VRG),
 AGS 2006, KA 3322, am 1. Januar 2007 in Kraft getreten.
-3) BR 730.210
-4) Aufhebung gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 3
-5) Aufhebung gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 3
-6) AGS 1967, 314 und Änderungen gemäss Sachwortregister Bündner Rechtsbuch
+5) BR 730.210
+6) Fassung gemäss GRB vom 16. Februar 2011; B vom 26. Oktober 2010, 589;
+GRP 2010/2011, 518; mit RB vom 14. Juni 2011 auf den 1. Juli 2011 in Kraft
+gesetzt.
 
 8
 
-1.01.2008
+1.07.2011
+
+Gesetz über den interkommunalen Finanzausgleich (FAG)
+
+730.200
+
+Neugestaltung des Finanzausgleichs. Der Grosse Rat gewährt den
+erforderlichen Kredit in eigener Kompetenz.
+Art.
+
+27 1)
+
+Art. 28
+Dieses Gesetz tritt am 1. Januar 1994 in Kraft. Es ersetzt das Gesetz vom Inkrafttreten
+12. März 1967. 2)
+
+1) Aufhebung gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 3
+2) AGS 1967, 314 und Änderungen gemäss Sachwortregister Bündner Rechtsbuch
+
+1.07.2011
+
+9
