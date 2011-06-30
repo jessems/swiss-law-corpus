@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.710"
 title: "Dekret über Gebühren für Amtshandlungen der Gemeinden"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/661.710/versions/766/show_as_json"
+version: "2011-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/661.710/versions/1091/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/920"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Dekret<br>über Gebühren für Amtshandlungen der Gemeinden \*
 
 (Gemeindegebührendekret, GGebD)
 
-Vom 28.10.1975 (Stand 01.01.2010)
+Vom 28.10.1975 (Stand 01.07.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf § 30 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^1], § 118a Abs. 2 des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^2] und § 128 der Kantonsverfassung, \*
+gestützt auf die §§ 21 Abs. 2 und 76a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^1] sowie § 41 Abs. 1 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^2], \*
 
 beschliesst:
 
@@ -31,7 +31,13 @@ beschliesst:
 
 ###### § 2
 
-<sup>1</sup> Für Inventarisationen, Ausfertigung von Erbsteuerausweisen, Anwesenheit bei Steigerungen, Augenscheinen, Hausdurchsuchungen sind die Gemeinden berechtigt, Entschädigungen pro Stunde von Fr. 20.– in Rechnung zu stellen.
+<sup>1</sup> Für die Anwesenheit bei Steigerungen, Augenscheinen und Hausdurchsuchungen sind die Gemeinden berechtigt, Entschädigungen von Fr. 20.– pro Stunde in Rechnung zu stellen. \*
+
+###### § 2a \*
+
+<sup>1</sup> Für die Inventarisation von Erbschaften sind die Gemeinden berechtigt, Entschädigungen von Fr. 60.– pro Stunde in Rechnung zu stellen.
+
+<sup>2</sup> Sie sind zudem berechtigt, Auslagen für die Inventarisation nach dem tatsächlichen Aufwand in Rechnung zu stellen.
 
 # 2. Gemeinderat
 
@@ -49,7 +55,7 @@ beschliesst:
 
 ###### § 7
 
-<sup>1</sup> Für die Sicherung von Hinterlassenschaften wird eine Gebühr von 0,5 ‰ des Reinvermögens, mindestens aber Fr. 20.–, im Maximum Fr. 500.– bezogen, sofern dieses mehr als Fr. 10'000.– (exkl. Frauengutsansprüche) beträgt.
+<sup>1</sup> Für die Sicherung des Nachlasses wird eine Gebühr von 0,5 ‰ des Reinvermögens, mindestens aber Fr. 60.–, maximal Fr. 500.– bezogen, sofern dieses mehr als Fr. 10'000.– beträgt. \*
 
 ###### § 8 \*
 
@@ -66,9 +72,9 @@ beschliesst:
 <sup>1</sup> An Gebühren werden erhoben: \*
 
 - a) \* …
-- b) für Erbenverzeichnisse und Erbgangsurkunden Fr. 10.– bis Fr. 50.–.
+- b) \* für Erbenverzeichnisse Fr. 30.– bis Fr. 150.–.
 
-<sup>2</sup> Steht bei längerer Inanspruchnahme der Aufwand in einem offensichtlichen Missverhältnis zur Gebühr, so ist nach vorgängiger Anzeige an die gebührenpflichtige Person eine Stundenentschädigung gemäss § 2 in Rechnung zu stellen. \*
+<sup>2</sup> Steht bei längerer Inanspruchnahme der Aufwand in einem offensichtlichen Missverhältnis zur Gebühr, ist nach vorgängiger Anzeige an die gebührenpflichtige Person eine Stundenentschädigung gemäss § 2a in Rechnung zu stellen. \*
 
 # 5. Zivilstandsamt \*
 
@@ -82,14 +88,14 @@ beschliesst:
 
 ###### § 14
 
-<sup>1</sup> Die Betreibungsämter beziehen für ihre Verrichtungen bei rechtlichen Aufforderungen und Anzeigen, Kapital- und Mietkündigungen (§ 21 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 27. März 1911[^4] und § 8 Ziff. 2 des Einführungsgesetzes zum Schweizerischen Obligationenrecht vom 27. Dezember 1911[^5]) folgende Gebühren:
+<sup>1</sup> Für die Zustellung aussergerichtlicher Vorkehren, wie Kündigungen, Aufforderungen und Anzeigen, die auf amtlichem Wege durch die Betreibungsämter vorgenommen werden, findet sinngemäss die Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG) vom 23. September 1996[^4] Anwendung. \*
 
-- a) doppelte Ausfertigung der Aufforderung, Anzeige, Kapital- oder Mietkündigung
-- b) Eintragung in die Kontrolle
-- c) Zustellung an die Gegenpartei mit Bescheinigung
-- d) Zustellung des Doppels an den Gesuchsteller und allfällige Protokollierung einer Erklärung (Rechtsvorschlag) der Gegenpartei
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
 
-<sup>2</sup> Für Verrichtungen ausserhalb der gewöhnlichen Zeit, Ersatz der Portoauslagen und Reiseentschädigung finden die Art. 6, 12, 13 und 14 des eidgenössischen Gebührentarifs vom 7. Juli 1971 zum Bundesgesetz über Schuldbetreibung und Konkurs[^6] sinngemäss Anwendung.
+<sup>2</sup> … \*
 
 # 7. Einwohnerkontrolle
 
@@ -117,7 +123,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Dekret tritt acht Tage nach der Veröffentlichung in der Gesetzessammlung in Kraft.
 
-<sup>2</sup> Der Gebührentarif für die Amtshandlungen der Gemeindebehörden, ihrer Beamten, Angestellten und Kommissionen vom 26. September 1967[^7] ist aufgehoben.
+<sup>2</sup> Der Gebührentarif für die Amtshandlungen der Gemeindebehörden, ihrer Beamten, Angestellten und Kommissionen vom 26. September 1967[^5] ist aufgehoben.
 
 Aarau, den 28. Oktober 1975
 
@@ -158,6 +164,18 @@ Bd. 9 S. 221
 | 18.11.2008 | 01.05.2009 | § 15 | aufgehoben | 2009 S. 60 |
 | 24.11.2009 | 01.01.2010 | Ingress | geändert | 2009 S. 501 |
 | 24.11.2009 | 01.01.2010 | § 8 | totalrevidiert | 2009 S. 501 |
+| 03.05.2011 | 01.07.2011 | Ingress | geändert | 2011/3-25 |
+| 03.05.2011 | 01.07.2011 | § 2 Abs. 1 | geändert | 2011/3-25 |
+| 03.05.2011 | 01.07.2011 | § 2a | eingefügt | 2011/3-25 |
+| 03.05.2011 | 01.07.2011 | § 7 Abs. 1 | geändert | 2011/3-25 |
+| 03.05.2011 | 01.07.2011 | § 10 Abs. 1, lit. b) | geändert | 2011/3-25 |
+| 03.05.2011 | 01.07.2011 | § 10 Abs. 2 | geändert | 2011/3-25 |
+| 03.05.2011 | 01.07.2011 | § 14 Abs. 1 | geändert | 2011/3-25 |
+| 03.05.2011 | 01.07.2011 | § 14 Abs. 1, lit. a) | aufgehoben | 2011/3-25 |
+| 03.05.2011 | 01.07.2011 | § 14 Abs. 1, lit. b) | aufgehoben | 2011/3-25 |
+| 03.05.2011 | 01.07.2011 | § 14 Abs. 1, lit. c) | aufgehoben | 2011/3-25 |
+| 03.05.2011 | 01.07.2011 | § 14 Abs. 1, lit. d) | aufgehoben | 2011/3-25 |
+| 03.05.2011 | 01.07.2011 | § 14 Abs. 2 | aufgehoben | 2011/3-25 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -166,19 +184,31 @@ Bd. 9 S. 221
 | Erlass | 28.10.1975 | 30.12.1975 | Erstfassung | Bd. 9 S. 221 |
 | Erlasstitel | 16.11.1999 | 01.01.2000 | geändert | 1999 S. 374 |
 | Ingress | 24.11.2009 | 01.01.2010 | geändert | 2009 S. 501 |
+| Ingress | 03.05.2011 | 01.07.2011 | geändert | 2011/3-25 |
 | § 1 | 16.11.1999 | 01.01.2000 | totalrevidiert | 1999 S. 374 |
+| § 2 Abs. 1 | 03.05.2011 | 01.07.2011 | geändert | 2011/3-25 |
+| § 2a | 03.05.2011 | 01.07.2011 | eingefügt | 2011/3-25 |
 | § 4 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 398 |
 | § 5 | 06.12.1988 | 01.02.1989 | aufgehoben | Bd. 12 S. 733 |
 | § 6 | 06.12.1988 | 01.02.1989 | totalrevidiert | Bd. 12 S. 733 |
+| § 7 Abs. 1 | 03.05.2011 | 01.07.2011 | geändert | 2011/3-25 |
 | § 8 | 24.11.2009 | 01.01.2010 | totalrevidiert | 2009 S. 501 |
 | § 9 | 11.11.1997 | 01.03.1998 | aufgehoben | 1997 S. 374 |
 | § 10 Abs. 1 | 06.12.1988 | 01.02.1989 | geändert | Bd. 12 S. 733 |
 | § 10 Abs. 1, lit. a) | 22.12.1992 | 01.01.1994 | aufgehoben | Bd. 14 S. 508 |
+| § 10 Abs. 1, lit. b) | 03.05.2011 | 01.07.2011 | geändert | 2011/3-25 |
 | § 10 Abs. 2 | 16.11.1999 | 01.01.2000 | geändert | 1999 S. 374 |
+| § 10 Abs. 2 | 03.05.2011 | 01.07.2011 | geändert | 2011/3-25 |
 | Titel 5. | 06.12.1988 | 01.02.1989 | geändert | Bd. 12 S. 733 |
 | § 11 | 23.02.2005 | 01.05.2005 | aufgehoben | 2005 S. 113 |
 | § 12 | 16.11.1999 | 01.01.2000 | aufgehoben | 1999 S. 374 |
 | § 13 | 06.12.1988 | 01.02.1989 | aufgehoben | Bd. 12 S. 733 |
+| § 14 Abs. 1 | 03.05.2011 | 01.07.2011 | geändert | 2011/3-25 |
+| § 14 Abs. 1, lit. a) | 03.05.2011 | 01.07.2011 | aufgehoben | 2011/3-25 |
+| § 14 Abs. 1, lit. b) | 03.05.2011 | 01.07.2011 | aufgehoben | 2011/3-25 |
+| § 14 Abs. 1, lit. c) | 03.05.2011 | 01.07.2011 | aufgehoben | 2011/3-25 |
+| § 14 Abs. 1, lit. d) | 03.05.2011 | 01.07.2011 | aufgehoben | 2011/3-25 |
+| § 14 Abs. 2 | 03.05.2011 | 01.07.2011 | aufgehoben | 2011/3-25 |
 | § 15 | 18.11.2008 | 01.05.2009 | aufgehoben | 2009 S. 60 |
 | § 16 | 16.11.1999 | 01.01.2000 | aufgehoben | 1999 S. 374 |
 | Titel 8<sup>bis</sup>. | 16.11.1999 | 01.01.2000 | eingefügt | 1999 S. 374 |
@@ -186,9 +216,7 @@ Bd. 9 S. 221
 | § 17 | 11.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 395 |
 
 [^1]: SAR 210.100
-[^2]: SAR 251.100
+[^2]: SAR 251.200
 [^3]: SR 210
-[^4]: SAR 210.100
-[^5]: SAR 210.200
-[^6]: SR 281.35
-[^7]: AGS Bd. 6 S. 685
+[^4]: SR 281.35
+[^5]: AGS Bd. 6 S. 685
