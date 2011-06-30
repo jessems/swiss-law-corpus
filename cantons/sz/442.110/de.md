@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "442.110"
 title: "Strassenverordnung"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/83863/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/83865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16983"
 format: "pdf"
 ---
@@ -47,6 +47,12 @@ Der Strassenraum umfasst die Fahrbahnen samt Rad- und Gehwegen mit den
 technisch notwendigen Anlagen, wie Kunstbauten, Anlagen zur Entwässerung
 und für den Immissionsschutz, ferner die Haltestellen für den öffentlichen Verkehr, trennende Grünstreifen und bauliche Verkehrsberuhigungsmassnahmen
 sowie öffentliche Parkplätze entlang der Fahrbahn.
+§ 3a 4
+
+Benennung der Strassen
+
+Die Gemeinden sind zuständig für die Festlegung und regionale Harmonisierung
+der Strassennamen.
 II. Einteilung, Trägerschaft und Hoheit
 
 1. Einteilung und Trägerschaft
@@ -55,23 +61,21 @@ II. Einteilung, Trägerschaft und Hoheit
 Grundsatz
 
 Das Strassennetz besteht aus Nationalstrassen, Hauptstrassen, Verbindungsstrassen und Nebenstrassen.
-§5
-
-Hauptstrassen
-
-1
-Hauptstrassen im Sinne dieser Verordnung sind Strassen mit Durchgangsfunktion von kantonaler oder interkantonaler Bedeutung.
-
-SRSZ 1.2.2009
+SRSZ 1.2.2012
 
 1
 
 442.110
-2
-3
+§5
 
+Hauptstrassen
+
+Hauptstrassen im Sinne dieser Verordnung sind Strassen mit Durchgangsfunktion von kantonaler oder interkantonaler Bedeutung.
+2
 Träger der Hauptstrassen ist der Kanton.
+3
 Hauptstrassen sind die im Anhang erwähnten Strassenzüge.
+1
 
 §6
 
@@ -125,17 +129,19 @@ Begriff und Zuständigkeit
 
 Strassenhoheit bedeutet Zuständigkeit für die Projektierung, den Bau, den
 Unterhalt und die Verwaltung der Strassen.
-2
-Die Strassenhoheit wird durch die Exekutive des Strassenträgers ausgeübt. Der
-Regierungsrat kann seine Zuständigkeit einem Departement oder einer kantonalen Amtsstelle übertragen.
-3
-Für Strassen von Genossenschaften des öffentlichen Rechts und Privaten ist
-der Gemeinderat Aufsichts- und Bewilligungsbehörde.
+
 1
 
 2
 
 442.110
+Die Strassenhoheit wird durch die Exekutive des Strassenträgers ausgeübt. Der
+Regierungsrat kann seine Zuständigkeit einem Departement oder einer kantonalen Amtsstelle übertragen.
+3
+Für Strassen von Genossenschaften des öffentlichen Rechts und Privaten ist
+der Gemeinderat Aufsichts- und Bewilligungsbehörde.
+2
+
 § 11
 
 Unterhaltspflicht
@@ -187,6 +193,11 @@ dem PBG und ist das für die Umweltverträglichkeitsprüfung massgebliche Verfah
 Alle für das Bauprojekt erforderlichen Bewilligungen sind in diesem Verfahren
 einzuholen.
 
+SRSZ 1.2.2012
+
+3
+
+442.110
 § 16
 
 Auflage
@@ -196,11 +207,6 @@ Auflagepflichtig sind Projekte für den Neubau, den Ausbau oder den Wiederaufbau
 2
 Das Verfahren nach den §§ 78 und 79 PBG gilt sinngemäss.
 
-SRSZ 1.2.2009
-
-3
-
-442.110
 § 17
 
 Einsprachen
@@ -225,7 +231,7 @@ Er integriert den Entscheid über unerledigte Einsprachen und die weiteren erfor
 
 Beschwerde
 
-Gegen den Projektbeschluss, die integrierten weiteren Bewilligungen und Entscheide über die Einsprachen kann nach der Verordnung über die Verwaltungsrechtspflege 4 Beschwerde erhoben werden.
+Gegen den Projektbeschluss, die integrierten weiteren Bewilligungen und Entscheide über die Einsprachen kann nach der Verordnung über die Verwaltungsrechtspflege5 Beschwerde erhoben werden.
 § 20
 
 Kantonsrat
@@ -256,32 +262,26 @@ Begriffe
 
 Der Strassenbau umfasst den Neubau sowie die baulichen Massnahmen an
 einer bestehenden Strassenanlage.
-2
-Als Neubau gilt die Neuerstellung einer Strasse.
-3
-Als bauliche Massnahme gelten der Ausbau oder andere bauliche Änderungen
-zur:
 1
 
 4
 
 442.110
-a)
-b)
-c)
-d)
-
-Anpassung an ein gesteigertes Verkehrsaufkommen,
-Verbesserung der Verkehrssicherheit,
-Trennung der Verkehrsteilnehmer,
-Schutz der Bevölkerung und der Umwelt vor übermässigen Auswirkungen
+Als Neubau gilt die Neuerstellung einer Strasse.
+Als bauliche Massnahme gelten der Ausbau oder andere bauliche Änderungen
+zur:
+a) Anpassung an ein gesteigertes Verkehrsaufkommen,
+b) Verbesserung der Verkehrssicherheit,
+c) Trennung der Verkehrsteilnehmer,
+d) Schutz der Bevölkerung und der Umwelt vor übermässigen Auswirkungen
 des Strassenverkehrs.
+2
+3
 
 § 23
 
 Vorbereitende Handlungen
 
-1
 Zur Projektierung von Strassen, zur Vornahme vorbereitender Handlungen und
 für Bauinstallationen dürfen öffentliche und private Grundstücke betreten oder
 vorübergehend beansprucht werden.
@@ -289,6 +289,7 @@ vorübergehend beansprucht werden.
 Das Grundeigentum ist zu schonen; die Grundeigentümer sind vorher zu benachrichtigen.
 3
 Entstandener Schaden ist zu ersetzen.
+1
 
 § 24
 
@@ -307,8 +308,7 @@ Die erforderlichen dinglichen Rechte werden freihändig oder im Enteignungsverfa
 
 Enteignung
 
-Es gilt das Expropriationsgesetz des Kantons Schwyz.5
-
+Es gilt das Expropriationsgesetz des Kantons Schwyz.6
 V. Strassenbenutzung
 
 1. Gemeingebrauch
@@ -316,14 +316,14 @@ V. Strassenbenutzung
 
 Begriff
 
-1
 Gemeingebrauch ist die Benutzung einer öffentlichen Strasse in dem Mass,
 dass die Strasse gleichzeitig grundsätzlich allen Benutzungswilligen offen
 steht.
 2
 Der Gemeingebrauch der Strassen ist im Rahmen der Widmung und der geltenden Rechtsordnung unbeschränkt zulässig.
+1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2012
 
 5
 
@@ -443,7 +443,7 @@ Verkehrsanordnungen von Gemeinden und Bezirken bedürfen der Genehmigung des vom
 Der Genehmigungsbeschluss wird vom Amt während 20 Tagen öffentlich aufgelegt. Während der Auflagefrist kann beim Regierungsrat Beschwerde erhoben
 werden.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2012
 
 7
 
@@ -555,7 +555,7 @@ Die zwangsweise Entfernung einer rechtmässigen, aber verkehrsstörenden
 Baute oder Anlage hat gegen volle Entschädigung zu erfolgen.
 
 3. Reklamen
-§ 46 6
+§ 46 7
 
 Bewilligungspflicht
 
@@ -563,7 +563,7 @@ Bewilligungspflicht
 Das Anbringen von Reklamen, Ankündigungen und Wegweisern im Bereich von
 Strassen bedarf einer Bewilligung.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2012
 
 9
 
@@ -640,8 +640,8 @@ benutzt werden muss.
 
 Lärmsanierung
 
-Die Kosten für die Lärmsanierung der Strassen sind nach Massgabe der eidgenössischen Lärmschutz-Verordnung 7 vom Strassenträger zu tragen.
-§ 53a 8
+Die Kosten für die Lärmsanierung der Strassen sind nach Massgabe der eidgenössischen Lärmschutz-Verordnung 8 vom Strassenträger zu tragen.
+§ 53a 9
 
 Programmvereinbarungen mit dem Bund
 
@@ -685,7 +685,7 @@ Die Kostenaufteilung trägt den bestehenden Verkehrsarten des zu umfahrenden Geb
 67 Prozent und der Binnenverkehr zu 100 Prozent angerechnet.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2012
 
 11
 
@@ -802,7 +802,7 @@ Beiträge an Belagskosten und die Erstellungskosten für Strassenbeleuchtungen
 sowie zwei Jahre für Beiträge an Ausbaukosten.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2012
 
 13
 
@@ -830,13 +830,13 @@ Aufhebung und Änderung bisherigen Rechts
 1
 Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 a) die Verordnung über den Bau und Unterhalt der Strassen vom 2. April
-1964;9
+1964;10
 b) die Verordnung über Staatsbeiträge an öffentliche Strassen und Wege vom
-17. September 1981;10
+17. September 1981;11
 c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zur
-Aufnahme einer Strassenbauanleihe, vom 30. Oktober 1957.11
+Aufnahme einer Strassenbauanleihe, vom 30. Oktober 1957.12
 2
-Das Planungs- und Baugesetz 12 wird wie folgt geändert:
+Das Planungs- und Baugesetz 13 wird wie folgt geändert:
 
 § 68 Abs. 3, 2. Satz
 wird aufgehoben
@@ -855,7 +855,7 @@ Kantonsverfassung unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.13
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.14
 1
 
 14
@@ -863,7 +863,7 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.13
 442.110
 Anhang
 Als Hauptstrassen im Sinne von § 5 gelten:
-- Luzern-Küssnacht-Arth-Seewen-Ibach-Brunnen-Göschenen (Nr. 2)14
+- Luzern-Küssnacht-Arth-Seewen-Ibach-Brunnen-Göschenen (Nr. 2)15
 - Küssnacht-Weggis-Vitznau-Gersau-Brunnen (Nr. 2b)
 - Zürich-Wädenswil-Pfäffikon-Näfels (Nr. 3)
 - Rapperswil-Pfäffikon-Sattel-Schwyz-Ibach-Ingenbohl (Nr. 8)
@@ -884,36 +884,39 @@ Als Hauptstrassen im Sinne von § 5 gelten:
 - Biberbrugg-Raten (Zugergrenze)
 
 1
-GS 19-422 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115f) und vom 19.
-September 2007 (PBG; GS 21-146g).
+GS 19-422 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115f), vom 19.
+September 2007 (PBG; GS 21-146g) und vom 24. Juni 2010 (KVGeoi, GS 22-110b).
 2
 SRSZ 100.000.
 3
 SRSZ 400.100.
 4
-SRSZ 234.110
+Neu eingefügt am 24. Juni 2010.
 5
-SRSZ 470.100.
+SRSZ 234.110
 6
-Abs. 2 in der Fassung vom 19. September 2007.
+SRSZ 470.100.
 7
-SR 814.41.
+Abs. 2 in der Fassung vom 19. September 2007.
 8
-Neu eingefügt am 28. März 2007.
+SR 814.41.
 9
-GS 14-851.
+Neu eingefügt am 28. März 2007.
 10
-GS 17-321.
+GS 14-851.
 11
-GS 14-48.
+GS 17-321.
 12
-SRSZ 400.100.
+GS 14-48.
 13
-1. Januar 2000 (Abl 2000 76). Änderungen vom 28. März 2007 sind am 1. Januar 2008 (Abl
-2007 2398) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) in Kraft getreten.
+SRSZ 400.100.
 14
+1. Januar 2000 (Abl 2000 76). Änderungen vom 28. März 2007 sind am 1. Januar 2008 (Abl
+2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 24. Juni
+2010 am 1. Juli 2011 (Abl 2011 1234) in Kraft getreten.
+15
 Nummerierung gemäss Eidgenössischer Durchgangsstrassenverordnung, SR 741.272.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2012
 
 15
