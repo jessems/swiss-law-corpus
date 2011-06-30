@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Loi fédérale du 5 octobre 2001 sur la protection des designs (Loi sur les designs, LDes)"
 short: "LDes"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20110101-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des designs
 232.12
 
 (Loi sur les designs, LDes)
-du 5 octobre 2001 (Etat le 1er janvier 2011)
+du 5 octobre 2001 (Etat le 1er juillet 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 122 et 123 de la Constitution1,
@@ -272,15 +272,16 @@ Section 4
 Représentation
 
 Art. 184
-Quiconque est partie à une procédure administrative prévue dans la présente loi et
-qui n’a en Suisse ni domicile ni siège doit désigner un représentant établi en Suisse.
+Quiconque participe à une procédure administrative prévue dans la présente loi sans
+avoir de domicile ou de siège en Suisse doit indiquer un domicile de notification en
+Suisse.
 
 4
 
 4
 
-Nouvelle teneur selon le ch. II 11 de l'annexe 1 au code de procédure civile du
-19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+Nouvelle teneur selon le ch. 2 de l'annexe à la loi du 20 mars 2009 sur les conseils en
+brevets, en vigueur depuis le 1er juillet 2011 (RO 2011 2259; FF 2008 327).
 
 232.12
 
