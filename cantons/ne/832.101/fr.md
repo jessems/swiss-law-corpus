@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.101"
 title: "Règlement d'exécution de la loi sur l'aide financière aux établissements spécialisés pour enfants et adolescents du canton"
 lang: "fr"
-version: "2011-04-20"
-source: "https://www.lexfind.ch/tolv/61078/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/61080/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11553"
 format: "pdf"
 ---
@@ -14,13 +14,14 @@ format: "pdf"
 mars
 1989
 
-Règlement d'exécution
-de la loi sur l'aide financière
-aux établissements spécialisés
-pour enfants et adolescents du canton
+Règlement
+d'exécution de la loi sur l'aide financière aux
+établissements spécialisés pour enfants et adolescents
+du canton
 
 Etat au
-20 avril 2011
+er
+1 juillet 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide financière aux établissements spécialisés pour enfants et
@@ -55,10 +56,8 @@ Reconnaissance
 
 Art. 24) La décision de reconnaissance est rendue par le Conseil d'Etat, sur
 requête de l'établissement ou service, après enquête du service des
-établissements spécialisés (ci-après: SDES) et préavis:
-– de la commission cantonale des établissements spécialisés pour enfants et
-adolescents, pour les établissements spécialisés pour enfants et
-adolescents et les services d'action éducative en milieu ouvert;
+institutions pour adultes et mineurs (ci-après: SIAM) et préavis:
+
 RLN XIV 113
 1)
 RSN 832.10
@@ -67,11 +66,16 @@ RLN VI 265
 3)
 RLN XIII 35
 4)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 
 1
 
 832.101
+– de la commission cantonale des établissements spécialisés pour enfants et
+adolescents, pour les établissements spécialisés pour enfants et
+adolescents et les services d'action éducative en milieu ouvert;
 – de la commission cantonale de lutte contre la drogue, pour les centres de
 traitement et d'information pour toxicomanes.
 Chambre
@@ -89,17 +93,15 @@ a) conformément à la loi et au présent règlement, s'il s'agit de frais de
 construction, d'agrandissement ou de rénovation;
 b) conformément à la loi, au présent règlement et aux directives du
 Département de la santé et des affaires sociales (ci-après: le département)
-et du SDES, s'il s'agit de frais d'exploitation.
+et du SIAM, s'il s'agit de frais d'exploitation.
 2
 
 L’aide financière s’étend également aux placements ordonnés par voie
 judiciaire.
-7)
-
 Ecoles
 spécialisées
 
-Art. 3a Pour les écoles spécialisées transférées au Département de
+Art. 3a7) Pour les écoles spécialisées transférées au Département de
 l’éducation, de la culture et des sports, à savoir le Centre pédagogique de
 Malvilliers, le secteur «enfance et adolescence» du Centre régional
 d’apprentissages spécialisés Berne, Jura, Neuchâtel (CERAS) et le secteur
@@ -114,7 +116,9 @@ domaine social
 
 Art. 3b8) Le département soutient financièrement, sous forme d'indemnités
 au sens de l'article 3, alinéa 1, lettre a de la loi sur les subventions (LSub), du
-1er février 19999), l'organisation neuchâteloise du monde du travail santé-social
+er
+9)
+1 février 1999 , l'organisation neuchâteloise du monde du travail santé-social
 (OrTra santé-social), en vue de promouvoir et de soutenir les professions du
 domaine social.
 
@@ -131,17 +135,12 @@ Directeur
 Art. 4
 Le directeur doit posséder la formation, l'expérience et les aptitudes
 nécessaires à la bonne marche de l'établissement.
-2
-
-Il doit être muni:
-
-a) du titre requis par la législation cantonale en matière d'enseignement
-public, si l'établissement dispense à ses pensionnaires un enseignement
-assimilé à celui qu'ils recevraient dans une école publique;
 5)
 
 Introduit par A du 6 février 2008 (FO 2008 N° 12)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 7)
 Introduit par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
 8)
@@ -150,12 +149,21 @@ Introduit par A du 20 avril 2011 (FO 2011 N° 17) avec effet rétroactif au 1 ja
 9)
 RSN 601.8
 10)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 6)
 
 2
 
 832.101
+2
+
+Il doit être muni:
+
+a) du titre requis par la législation cantonale en matière d'enseignement
+public, si l'établissement dispense à ses pensionnaires un enseignement
+assimilé à celui qu'ils recevraient dans une école publique;
 b) du diplôme d'éducateur spécialisé ou du brevet
 l'établissement ne dispense pas ledit enseignement.
 
@@ -165,7 +173,7 @@ si
 
 3
 
-En cas de nécessité, le SDES peut déroger exceptionnellement aux
+En cas de nécessité, le SIAM peut déroger exceptionnellement aux
 dispositions du présent article; il peut subordonner sa décision à
 l'accomplissement de certaines conditions, notamment à la fréquentation de
 cours.
@@ -178,14 +186,8 @@ législation cantonale en matière d'enseignement public.
 
 Educateurs
 
-Art. 6
-Les personnes chargées de l'éducation des enfants ou des
+Art. 611) 1Les personnes chargées de l'éducation des enfants ou des
 adolescents doivent avoir la formation et les aptitudes nécessaires.
-
-11)
-
-1
-
 2
 
 Sont considérés comme possédant la formation nécessaire:
@@ -194,7 +196,7 @@ a) les porteurs d'un diplôme d'éducateur spécialisé;
 b) les porteurs d'un diplôme ou d'un certificat de pédagogie délivré par une
 école non spécialisée;
 c) les personnes dotées d'une formation d'éducateur spécialisé, de maître
-socioprofessionnel ou d'une formation reconnue équivalente par le SDES,
+socioprofessionnel ou d'une formation reconnue équivalente par le SIAM,
 après consultation des organes paritaires compétents.
 Engagement
 a) personnel
@@ -203,9 +205,7 @@ Art. 712)
 
 b) stagiaires
 
-Art. 8
-
-13)
+Art. 813)
 
 B. Des centres de traitement et d'information pour toxicomanes
 Personnel
@@ -229,8 +229,25 @@ médicaux
 psychologues,
 
 b) les porteurs d'un diplôme d'éducateur spécialisé ou d'assistant social;
-c) les porteurs d'une formation reconnue équivalente par le SDES.
+c) les porteurs d'une formation reconnue équivalente par le SIAM.
 
+11)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 avec effet rétroactif au 1 juillet 2011 (FO 2011 N° 27)
+12)
+Abrogé par A du 20 février 2006 (FO 2006 N° 15)
+13)
+Abrogé par A du 20 février 2006 (FO 2006 N° 15)
+14)
+Teneur selon A du 20 février 2006 (FO 2006 N° 15), A du 15 août 2007 (FO 2007 N° 61) et
+er
+A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+
+3
+
+832.101
 C. Dispositions communes
 Secret de fonction
 
@@ -238,20 +255,6 @@ Art. 10 1Il est interdit aux personnes travaillant, à quelque titre que ce soit
 dans un établissement ou service de divulguer des faits dont elles ont eu
 connaissance dans l'exercice de leurs fonctions et qui doivent rester secrets
 en raison de leur nature, des circonstances ou d'instructions spéciales.
-11)
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-Abrogé par A du 20 février 2006 (FO 2006 N° 15)
-13)
-Abrogé par A du 20 février 2006 (FO 2006 N° 15)
-14)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 20 février 2006 (FO 2006 N° 15)
-et A du 15 août 2007 (FO 2007 N° 61)
-12)
-
-3
-
-832.101
 2
 
 Il est également interdit, dans les mêmes limites, de communiquer à un tiers
@@ -259,7 +262,7 @@ ou de conserver des documents de service en original ou en copie.
 3
 
 Il ne peut être dérogé aux dispositions du présent article qu'en faveur de tiers
-justifiant d'une intérêt légitime et moyennant une autorisation réglementaire de
+justifiant d'un intérêt légitime et moyennant une autorisation réglementaire de
 l'établissement, au sens de la loi cantonale sur la protection de la personnalité
 (LCPP).
 4
@@ -270,7 +273,12 @@ TITRE III
 Pensionnaires ou personnes suivies
 Dossier
 
-Art. 1115) 1Les établissements et services doivent constituer, pour chacun de
+15)
+
+1
+
+Art. 11
+Les établissements et services doivent constituer, pour chacun de
 leurs pensionnaires ou personnes suivies, un dossier contenant les
 informations nécessaires sur la situation personnelle et familiale, et l'évolution
 de l'intéressé.
@@ -290,13 +298,15 @@ TITRE IV
 Gestion
 Documents
 
-Art. 1216)
+16)
+
+Art. 12
 
 1
 
 Les établissements et services doivent établir chaque année:
 
-a) un budget, lequel fait l'objet d'un examen par le SDES et est dûment
+a) un budget, lequel fait l'objet d'un examen par le SIAM et est dûment
 approuvé par le département;
 b) des comptes, selon le plan comptable élaboré par le Conseil d'Etat pour les
 établissements spécialisés pour enfants et adolescents, et s'en inspirant
@@ -308,13 +318,6 @@ qui ne sont pas des cas ambulatoires, mentionnant expressément les
 noms, prénoms, date de naissance, commune de domicile légal, période de
 placement et nombre de journées passées par chacun d'eux dans
 l'institution;
-d) pour les services d'action éducative en milieu ouvert, la liste des enfants et
-adolescents suivis, mentionnant les noms, prénoms, date de naissance,
-commune de domicile légal et période;
-e) un rapport d'activité.
-2
-
-Un exemplaire de ces documents doit être adressé au SDES.
 
 15)
 16)
@@ -322,9 +325,19 @@ Un exemplaire de ces documents doit être adressé au SDES.
 4
 
 Teneur selon A du 15 août 2007 (FO 2007 N° 61)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 avec effet rétroactif au 1 juillet 2011 (FO 2011 N° 27)
 
 832.101
+d) pour les services d'action éducative en milieu ouvert, la liste des enfants et
+adolescents suivis, mentionnant les noms, prénoms, date de naissance,
+commune de domicile légal et période;
+e) un rapport d'activité.
+2
+
+Un exemplaire de ces documents doit être adressé au SIAM.
+
 3
 
 La comptabilité doit être tenue régulièrement à jour et adaptée à la nature et à
@@ -333,11 +346,11 @@ Obligation de
 renseigner
 
 Art. 1317) 1Les établissements ou services sont tenus de fournir en tout temps
-au SDES tous renseignements et tous documents sur leur activité, leur
+au SIAM tous renseignements et tous documents sur leur activité, leur
 personnel et leurs pensionnaires.
 2
 
-Ils doivent informer le SDES de tout changement apporté à leurs statuts, à
+Ils doivent informer le SIAM de tout changement apporté à leurs statuts, à
 leur organisation ou à leur activité.
 
 TITRE V
@@ -358,57 +371,58 @@ présent règlement.
 Si une personne morale ou une corporation de droit public exploite plusieurs
 établissements, la participation de l'Etat fait l'objet d'un calcul spécial pour
 chacun d'eux.
+19)
+
 Aide au-delà de
 l'âge de 20 ans
 
-Art. 1519) Le subside d'exploitation est versé pour chaque pensionnaire en
+Art. 15
+Le subside d'exploitation est versé pour chaque pensionnaire en
 principe jusqu'à l'âge de 20 ans révolus. Sur demande dûment motivée,
-renouvelable annuellement, le SDES peut déroger à ce principe pour autant
+renouvelable annuellement, le SIAM peut déroger à ce principe pour autant
 que le pensionnaire poursuive notamment un apprentissage ou des études.
 
 Charges prises en
 considération
 
-Art. 16
-Sont prises en considération les charges réelles occasionnées par
+Art. 1620) 1Sont prises en considération les charges réelles occasionnées par
 une gestion judicieuse et économique et dûment comptabilisée, qu'elles soient
 couvertes par l'établissement lui-même ou par un fonds qui en dépend.
-
-20)
-
-1
-
 2
 
 Sont notamment pris en considération:
 
 a) les salaires versés au personnel:
+
+17)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+18)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+19)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+20)
+Teneur selon A du 3 septembre 1997 (FO 1997 N° 68), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+
+5
+
+832.101
 – en totalité, s'ils sont fixés par l'Etat ou en fonction d'une convention
 collective de travail dûment approuvée par lui;
 – jusqu'à concurrence de la rétribution accordée par l'Etat, à qualifications
 égales, à son personnel pour les mêmes fonctions, dans les autres cas;
 b) les prestations ordinaires versées à des institutions d'assurance ou de
 prévoyance en faveur du personnel, mais au maximum jusqu'à concurrence
-17)
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-19)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-20)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 3 septembre 1997 ( FO 1997 N°
-68) et A du 15 août 2007 (FO 2007 N° 61)
-18)
-
-5
-
-832.101
-de 20% des salaires pris en considération; exceptionnellement, le SDES
+de 20% des salaires pris en considération; exceptionnellement, le SIAM
 peut élever ce taux lorsque les salaires sont particulièrement bas;
 c) les prestations extraordinaires versées à des institutions d'assurance ou de
 prévoyance en faveur du personnel sous la forme de contribution d'entrée
 ou de rappels de cotisations, dans la mesure où ces prestations ont été
-préalablement admises par le SDES;
+préalablement admises par le SIAM;
 d) les rentes et allocations versées à d'anciens employés;
 e) la valeur des denrées fournies par une exploitation agricole annexe, mais
 au maximum jusqu'à concurrence des prix du marché;
@@ -422,7 +436,7 @@ dont les immeubles ne sont pas ou plus hypothéqués;
 – jusqu'à concurrence de l'amortissement effectif des hypothèques, dans
 les autres cas. Toutefois, est alors également compris dans ce montant
 l'amortissement des biens mobiliers autres que les véhicules à moteur;
-– jusqu'à concurrence du montant annuel convenu avec le SDES en
+– jusqu'à concurrence du montant annuel convenu avec le SIAM en
 s'inspirant des normes précitées pour les établissements dépendant de
 collectivités publiques;
 i) les frais d'entretien des bâtiments nécessaires au bon maintien des
@@ -430,7 +444,7 @@ immeubles, mais jusqu'à concurrence de 2% de la valeur d'assurance
 incendie, y compris le supplément d'un avenant éventuel.
 Les frais occasionnés par des travaux de réparation et d'entretien
 extraordinaire dépassant les normes admises peuvent, moyennant entente
-préalable avec le SDES, être amortis sur un nombre d'exercices limité (5
+préalable avec le SIAM, être amortis sur un nombre d'exercices limité (5
 ans par exemple), ou être activés au bilan dans la mesure où ils entraînent
 une plus-value des bâtiments;
 j) les frais d'aménagement extérieurs des bâtiments, dans la mesure où ils
@@ -439,19 +453,19 @@ k) l'amortissement des véhicules à moteur jusqu'à concurrence de 20% de
 leur prix d'acquisition, déduction faite des subventions fédérales ou
 cantonales éventuelles, des dons et du montant de reprise des anciens
 véhicules;
-Demeurent réservés les cas spéciaux qui sont négociés avec le SDES;
+Demeurent réservés les cas spéciaux qui sont négociés avec le SIAM;
 l) l'amortissement des biens mobiliers autres que les véhicules à moteur
 jusqu'à concurrence de 10% de la valeur résiduelle au bilan, sous réserve
 des dispositions prévues à la lettre h, deuxième tiret;
+
+6
+
+832.101
 m) les frais d'acquisition de biens mobiliers autres que les véhicules à moteur,
 dans la mesure où ils n'ont pas entraîné une augmentation de la valeur au
 bilan;
 n) les frais effectifs d'entretien et de réparation des biens mobiliers;
 o) les intérêts versés effectivement à des tiers.
-
-6
-
-832.101
 p) le solde des frais de l'aumônerie spécialisée organisée dans certaines
 institutions, après versement de la contribution des églises.
 Charges non
@@ -503,6 +517,14 @@ en cas d'accident, de maladie ou de service militaire.
 
 Demeure réservé l'article 19.
 
+21)
+
+Teneur selon A du 15 août 2007 (FO 2007 N° 61)
+
+7
+
+832.101
+
 Recettes non
 prises en
 considération
@@ -511,15 +533,9 @@ Art. 19 Ne sont pas pris en considération:
 a) les bénéfices réalisés lors de la vente de titres;
 b) le capital et le revenu des fonds spéciaux constitués par les libéralités de
 tiers et affectés à des buts déterminés;
-21)
-
-Teneur selon A du 15 août 2007 (FO 2007 N° 61)
-
-7
-
-832.101
 c) le produit des collectes et autres recettes de même nature;
 d) les dons et legs.
+
 Disposition
 commune
 
@@ -567,18 +583,13 @@ spécialisées d'enfants, d'adolescents et d'adultes placés hors de leur canton
 de domicile.
 Durée
 
-24)
-
-1
-
-Art. 22
-Le forfait est versé pour une durée limitée dont le maximum est
-fixé d'entente avec le service des mineurs et des tutelles, et en principe
-jusqu'à l'âge de 20 ans révolus.
+Art. 2224) 1Le forfait est versé pour une durée limitée dont le maximum est
+fixé d'entente avec le service de protection de l'adulte et de la jeunesse, et en
+principe jusqu'à l'âge de 20 ans révolus.
 2
 
 Sur demande dûment motivée, renouvelable selon les modalités définies par
-le SDES, celui-ci peut accorder des prolongations.
+le SIAM, celui-ci peut accorder des prolongations.
 Charges et
 recettes prises en
 considération
@@ -586,6 +597,19 @@ considération
 Art. 23 Les articles 16 à 19 du présent règlement sont applicables par
 analogie.
 
+22)
+
+Teneur selon A du 11 novembre 1992 (RLN XVI 584) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 11 novembre 1992 (RLN XVI 584) et A du 15 août 2007 (FO 2007 N° 61)
+24)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+23)
+
+8
+
+832.101
 C. Pour les centres de traitement et d'information pour toxicomanes
 Montant
 
@@ -596,20 +620,6 @@ Art. 2425)
 La participation de l'Etat représente:
 
 a) pour les centres d'information: l'excédent de charges d'exploitation annuel;
-
-22)
-
-Teneur selon A du 11 novembre 1992 (RLN XVI 584) et A du 15 août 2007 (FO 2007 N° 61)
-Teneur selon A du 11 novembre 1992 (RLN XVI 584) et A du 15 août 2007 (FO 2007 N° 61)
-24)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-25)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-23)
-
-8
-
-832.101
 b) pour les centres de traitement: la différence entre la part du prix de pension
 facturée aux toxicomanes ou répondants et l'excédent de charges
 d'exploitation annuel.
@@ -634,69 +644,81 @@ analogie.
 Demande
 a) ordinaire
 
-Art. 2626) 1Les établissements, services d'action éducative en milieu ouvert et
+Art. 26
+Les établissements, services d'action éducative en milieu ouvert et
 centres de traitement ou d'information pour toxicomanes ne peuvent prétendre
 à une participation aux frais d'exploitation enregistrés pendant un exercice
-déterminé que s'ils adressent à cet effet une requête au SDES dans les six
+déterminé que s'ils adressent à cet effet une requête au SIAM dans les six
 mois qui suivent la clôture de cet exercice.
 
 TITRE VI
 Procédure
+26)
+
+1
 
 2
 
 La demande de participation doit être rédigée sur une formule spéciale
-délivrée par le SDES et être accompagnées de toutes les pièces justificatives
+délivrée par le SIAM et être accompagnées de toutes les pièces justificatives
 exigées.
-27)
-
 b) extraordinaire
 
-Art. 27
-Si un établissement, service d'action éducative en milieu ouvert,
+Art. 2727) Si un établissement, service d'action éducative en milieu ouvert,
 centre de traitement ou d'information pour toxicomanes, éprouve des
-difficultés de trésorerie et qu'il est à même de l'établir, il peut obtenir du SDES
+difficultés de trésorerie et qu'il est à même de l'établir, il peut obtenir du SIAM
 un ou des acomptes provisoires.
 
 Recours
 
-Art. 2828) Les décisions du SDES peuvent faire l'objet d'un recours au
+Art. 2828) Les décisions du SIAM peuvent faire l'objet d'un recours au
 département, puis au Tribunal cantonal, conformément à la loi sur
 l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
 198329), et à la loi sur la procédure et la juridiction administratives, du 27 juin
 197930).
 
-TITRE VII
-Octroi de subsides en cas de placement dans des établissements
-ou prise en charge par des services extérieurs au canton
-Art. 2931) 1Les placements hors canton sont régis par la CIIS ainsi que par le
-concordat sur l’exécution de la détention pénale des personnes mineures des
-cantons romands (et partiellement du Tessin)), du 24 mars 2005, (ci-après: le
-concordat) en cas de placement ordonné par voie judiciaire.
-26)
+25)
 
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
 er
-et A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+27)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+28)
+Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 décembre 2010 (FO 2010 N° 51)
+er
+er
+avec effet au 1 janvier 2011 et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet
+2011
 29)
 RSN 152.100
 30)
 RSN 152.130
-31)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-27)
-28)
+26)
 
 9
 
 832.101
+TITRE VII
+Octroi de subsides en cas de placement dans des établissements
+ou prise en charge par des services extérieurs au canton
+31)
+
+1
+
+Art. 29
+Les placements hors canton sont régis par la CIIS ainsi que par le
+concordat sur l’exécution de la détention pénale des personnes mineures des
+cantons romands (et partiellement du Tessin), du 24 mars 2005, (ci-après: le
+concordat) en cas de placement ordonné par voie judiciaire.
 2
 
 La demande de garantie financière doit, conformément à la CIIS, parvenir au
-SDES par l’intermédiaire de l’office de liaison compétent du canton dans
-lequel se trouve l’établissement.
+SIAM par l’intermédiaire de l’office de liaison compétent du canton dans lequel
+se trouve l’établissement.
 3
 
 Les dispositions des articles 14, 15, 21, 22 et 24 sont applicables.
@@ -709,7 +731,7 @@ milieu ouvert ou des centres de traitement et d’information pour toxicomanes
 sis hors du canton qui ne font pas partie de la liste établie par la CIIS ou du
 concordat, mais pour lesquels un subside cantonal est versé en cas de
 placement d’enfants ou d’adolescents domiciliés dans le canton, ordonné par
-voie judiciaire ou, à défaut, agréé au préalable par le SDES.
+voie judiciaire ou, à défaut, agréé au préalable par le SIAM.
 
 TITRE VIII
 Frais de construction
@@ -736,7 +758,7 @@ dans l'octroi des subventions fédérales.
 Procédure
 
 Art. 3132) 1Les demandes de subventions à la construction doivent parvenir
-au SDES avant d'engager les dépenses.
+au SIAM avant d'engager les dépenses.
 
 Documents
 accompagnant la
@@ -748,6 +770,20 @@ L'institution doit, dans ce but, constituer un dossier complet comprenant:
 
 a) un rapport à l'appui des motifs justifiant la nécessité du projet;
 b) un descriptif détaillé du projet architectural et pédagogique;
+
+31)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+32)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+
+10
+
+832.101
 c) un plan de situation (1:500 ou 1:1000) avec indication des constructions et
 des limites du terrain;
 d) un jeu de plans (avec indication de l'affectation des locaux, des surfaces et
@@ -758,13 +794,6 @@ f) un devis détaillé selon le code fédéral des frais de construction (CFC);
 g) en cas d'acquisition d'immeuble: année de construction, valeur d'assurance
 incendie et valeur de rendement, prix du mètre carré usuel dans la région,
 extrait du registre foncier;
-32)
-
-10
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-
-832.101
 h) en cas de droit de superficie, la copie du contrat;
 i) en cas de location, la copie du contrat.
 Octroi
@@ -791,8 +820,7 @@ applicable aux demandes de subventions relatives à l'exercice 1988.
 2
 
 Il abroge le règlement d'exécution de la loi sur l'aide financière aux
-er
-établissements spécialisés pour enfants et adolescents du canton, du 1
+établissements spécialisés pour enfants et adolescents du canton, du 1er
 33)
 novembre 1968 .
 Exécution
