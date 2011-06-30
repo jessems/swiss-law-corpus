@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.02"
 title: "Règlement d'organisation du Département de la santé et des affaires sociales"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/64045/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/64047/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12243"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ sociales
 
 Etat au
 er
-1 janvier 2011
+1 juillet 2011
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -40,12 +40,12 @@ mineurs et des adultes et de l'accueil extrafamilial des enfants.
 
 Organisation
 
-Art. 2 Le département comprend les services suivants:
+Art. 23) Le département comprend les services suivants:
 a) le secrétariat général;
 b) le service de la santé publique;
 c) le service de l'action sociale;
-d) le service des établissements spécialisés;
-e) le service des mineurs et des tutelles.
+d) le service des institutions pour adultes et mineurs;
+e) le service de protection de l'adulte et de la jeunesse.
 
 Structures et
 compétences
@@ -56,7 +56,9 @@ présent règlement.
 
 L'attribution de tâches ou de mandats spéciaux est réservée.
 
-Secrétariat général Art. 41
+Secrétariat général Art. 4
+
+1
 
 Le secrétariat général du département est chargé des tâches de
 coordination, de planification, de conseil et d'information.
@@ -68,7 +70,6 @@ a) de conseiller et assister la cheffe ou le chef de département;
 b) de gérer et administrer le secrétariat de la cheffe ou du chef de
 département;
 c) d'assurer la coordination des activités internes au département;
-
 o
 
 FO 2010 N 12
@@ -76,6 +77,9 @@ FO 2010 N 12
 RSN 152.100
 2)
 RSN 152.100.0
+3)
+er
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 
 1
 
@@ -89,7 +93,7 @@ Service de la
 santé publique
 1. Généralités
 
-Art. 5)3 1Le service de la santé publique est l'organe d'exécution du
+Art. 54) 1Le service de la santé publique est l'organe d'exécution du
 département en matière de santé publique.
 2
 
@@ -136,37 +140,44 @@ b) l'office de recouvrement et d'avances des contributions d'entretien;
 c) l'office des bourses;
 d) l'office cantonal de l'assurance-maladie.
 Service des
-établissements
-spécialisés
+institutions pour
+adultes et mineurs
 
-Art. 8 1Le service des établissements spécialisés est l'organe du département
-chargé de la surveillance des établissements spécialisés.
+Art. 85) 1Le service des institutions pour adultes et mineurs est l'organe du
+département chargé de la surveillance des établissements spécialisés.
 2
 
 Il assume les tâches qui lui sont confiées par la législation dans le domaine
 des établissements pour enfants et adolescents, des mesures en faveur des
 invalides et du traitement des addictions.
-Service des
-mineurs et des
-tutelles
+Service de
+protection de
+l'adulte et de la
+jeunesse
 
-Art. 9 1Le service des mineurs et des tutelles assure la protection des
-enfants, des adolescents et des adultes en difficulté et gère le dispositif
-cantonal de l’accueil extrafamilial des enfants.
+Art. 96) 1Le service de protection de l'adulte et de la jeunesse assure la
+protection des enfants, des adolescents et des adultes en difficulté et gère le
+dispositif cantonal de l’accueil extrafamilial des enfants.
 2
 
 Il comprend:
 
-a) l'office des mineurs de La Chaux-de-Fonds;
-3)
+4)
+5)
+6)
 
 2
 
 er
 
-Modifié par A du 19 janvier 2011 (FO 2011 N°3) avec effet au 1 janvier 2011
+Teneur selon A du 19 janvier 2011 (FO 2011 N° 3) avec effet au 1 janvier 2011
+er
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+er
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 
 152.100.02
+a) l'office des mineurs de La Chaux-de-Fonds;
 b) l’office des mineurs de Neuchâtel;
 c) l'office des tutelles;
 d) l'office de l'accueil extrafamilial.
