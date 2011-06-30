@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174448/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/174449/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ a) d’office :
 2° le secrétaire général du département,
 3° le recteur de l’université ou un membre du rectorat,
 4° le directeur général de l’office pour l’orientation, la formation professionnelle et continue ou son représentant;
-b) 2 directeurs de l’enseignement primaire, désignés par le département; (126)
+b) 2 directeurs d'établissement scolaire de l'enseignement primaire, désignés par le département; (129)
 c) 2 directeurs d’écoles secondaires, désignés par le département;
 d) 6 membres du corps enseignant dont 2 appartenant à l’enseignement primaire et 4 à l’enseignement secondaire; parmi ces derniers, un au moins enseignant au cycle
 d’orientation et un au moins dans l’enseignement secondaire professionnel. Les représentants du corps enseignant sont désignés par leurs associations respectives;
@@ -141,6 +141,8 @@ a) de renforcer la cohérence du cursus des élèves à travers l’enseignement
 b) de favoriser les échanges, en particulier entre filières de formation générale et professionnelle;
 c) de faciliter le passage des élèves entre filières de formation, compte tenu de leur orientation scolaire et professionnelle;
 d) de regrouper certaines activités dans un cadre géographique régional.
+Art. 7E(129) Personne morale
+Chaque établissement scolaire constitue une personne morale capable de recevoir des dons ou des legs, avec l’autorisation du Conseil d’Etat.
 Art. 8 Période scolaire (59)
 1 L’année scolaire primaire et secondaire s’étend, dans la règle, sur quarante semaines d’études, de septembre à fin juin.
 2 Les années secondaire et universitaire ont un semestre d’hiver et un semestre d’été.
@@ -172,9 +174,9 @@ Art. 12(112) Instruction conforme (43)
 Les parents, les tuteurs et les tiers chez qui demeurent les enfants sont tenus, sur demande de l'autorité compétente, de justifier que lesdits enfants reçoivent l'instruction fixée par la loi.
 Art. 13 Contraventions
 1 Ces personnes, si elles contreviennent à la présente loi ou à ses règlements, seront punies de l'amende. (107)
+
 2 Les contrevenants aux prescriptions sur l'enseignement professionnel, y compris l'abus d'un titre, sont passibles des peines prévues par la loi fédérale sur la formation
 professionnelle.(107)
-
 3 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (107)
 4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (120)
 
@@ -258,10 +260,10 @@ supérieur, chaque corps enseignant désignant son délégué;
 e) 4 représentants du département de la sécurité, de la police et de l’environnement (124);
 f) 1 représentant des autorités communales désigné par l’Association des communes genevoises;
 g) 2 spécialistes des problèmes de circulation désignés par le Conseil d’Etat;
+
 h) 3 représentants des associations de parents à raison de :
 1° 1 parent d’élève de l’enseignement primaire,
 2° 1 parent d’élève du cycle d’orientation,
-
 3° 1 parent d’élève de l’enseignement secondaire postobligatoire. (73)
 3 La commission peut prendre l’avis de personnes capables de la renseigner sur un objet spécial.
 4 Les membres de la commission ne sont pas rémunérés. (126)
@@ -343,9 +345,9 @@ Art. 21(53)
 L’enseignement primaire comprend :
 a) les écoles enfantines;
 b) les écoles primaires;
+
 c) les classes et institutions spécialisées.
 Art. 22(53)
-
 L’instruction et la fourniture du matériel scolaire sont gratuites dans l’enseignement primaire.
 Art. 23(53)
 Les programmes d’étude et, d’une façon générale, les détails de l’enseignement, sont fixés par le règlement.
@@ -419,9 +421,9 @@ Chaque commune doit avoir au moins une école enfantine et une école primaire. 
 Art. 35
 Les élèves de l’école enfantine ou primaire doivent, dans la règle, fréquenter l’école de leur commune ou de leur quartier. Exceptionnellement, le département peut autoriser leur
 inscription dans une école plus rapprochée.
+
 Art. 36
 1 Les communes doivent fournir les bâtiments, les terrains accessoires et le mobilier nécessaires à l’enseignement et à la gymnastique.
-
 2 L’emplacement, les plans et le mobilier doivent être approuvés par le département.
 3 Une allocation peut être accordée aux communes pour l’achat des terrains et pour la construction des bâtiments.
 Art. 37
@@ -483,10 +485,7 @@ rattachées aux centres de formation professionnelle.
 Art. 45(112) Direction générale
 La direction de l'enseignement secondaire II (art. 44A) et tertiaire ne relevant pas des hautes écoles (art. 44B) organisé par le département est placée sous la responsabilité d'un
 directeur général ou d’une directrice générale dont le mandat est fixé dans un cahier des charges.
-Art. 46(53) Personne morale
-1 Chaque établissement scolaire ou centre de formation professionnelle constitue une personne morale capable de recevoir des dons ou des legs, avec l'autorisation du Conseil
-d'Etat.(112)
-2 L’administration et l’emploi de ces fonds sont confiés, sous la surveillance du Conseil d’Etat, à des commissions spéciales.
+Art. 46(129)
 Art. 47(112) Conditions d'admission, de promotion et d'obtention des titres
 1 Les conditions d'admission, de promotion et, aux niveaux secondaire II et tertiaire, d’obtention des titres, sont fixées ou précisées par voie règlementaire.
 2 La répétition d'une année scolaire ne constitue pas un droit. Les conditions de son autorisation sont fixées par règlement.
@@ -502,9 +501,9 @@ a) attestation fédérale de formation et attestation cantonale de formation au 
 b) certificat fédéral de capacité;
 c) certificat fédéral de maturité professionnelle délivré par les centres.
 3 Les centres de formation professionnelle peuvent délivrer des diplômes d’école supérieure au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002. Ils
-
 peuvent également assurer des cours préparatoires à un examen professionnel fédéral ou professionnel fédéral supérieur conduisant à un brevet ou à un diplôme. Ils peuvent être
 autorisés par voie règlementaire à offrir des formations reconnues par le canton conduisant à l'obtention d'un brevet cantonal.
+
 Art. 49A(112)
 Art. 50(53) Taxes
 1 Les taxes scolaires sont fixées par règlements.
@@ -579,9 +578,9 @@ Art. 53G(119) Epreuves communes
 2 Les résultats des épreuves communes entrent dans les moyennes annuelles.
 
 Section 3(119) Orientation, soutien, aides et passerelles
-
 Art. 54(119) Orientation
 1 L'orientation desélèvesest continue au cours des 3 années du cycle d'orientation. Elle est notamment assurée par une information scolaire et professionnelle adéquate dès la première
+
 année, l'observation directe, les notes scolaires, les épreuves communes, les tests de raisonnement, ainsi que par des entretiens avec l'élève et ses parents ou ses responsables
 légaux.
 2 Une réorientation de l'élève d'un regroupement à un autre ou d'une section à une autre peut avoir lieu à la fin de chaque année ou au cours de celle-ci, aux conditions fixées par le
@@ -615,7 +614,7 @@ destination des élèves pour toutes les questions relatives à leur projet d'é
 
 Section 4(119) Promotion et redoublement
 Art. 54D(119) Conditions
-1 Dans le cadre fixé par l'article 53F, les conditions de promotion à la fin de chaque année du cycle d'orientation et les tolérances par rapport à ces conditions sont définies par le
+1 Dans le cadre fixé par l'article 53F, les conditions de promotionàla fin de chaque année du cycle d'orientation et les tolérances par rapport à ces conditions sont définies par le
 règlement.
 2 Les normes d'admission dans chacune des sections de l'année suivante sont définies par le règlement, sous réserve des dispositions suivantes :
 a) un élève promu peut demander à redoubler son année dans un autre regroupement ou dans une autre section, à condition qu'il n'ait pas déjà redoublé une année au cycle
@@ -665,9 +664,9 @@ Sous-section 1(112) Collège de Genève
 Art. 56(93) Définition, formation et organisation
 1 Le collège de Genève est une école de formation générale au sens de l'article 44A. (112)
 2 Il dispense la formation gymnasiale permettant aux élèves d’acquérir durant 4 années, correspondant aux dixième, onzième, douzième et treizième degrés de scolarité, la culture
-
 générale nécessaire à l’entrée dans une haute école universitaire, conformément à l’ordonnance fédérale/règlement de la conférence suisse des directeurs cantonaux de l’instruction
 publique sur la reconnaissance des certificats de maturité gymnasiale, du 15 janvier/25 février 1995.
+
 3 Les établissements du collège de Genève peuvent être regroupés en régions. Un règlement en précise le cadre d’organisation et la délégation de compétences. (112)
 Art. 57(93) Direction
 1 La direction de chaque établissement scolaire est en principe confiée à un directeur.
@@ -738,9 +737,9 @@ Les classes d'accueil et les classes d'insertion scolaire et professionnelle dé
 coordonne les classes d'accueil et les classes d'insertion scolaire et professionnelle destinées aux jeunes filles et jeunes gens de 15 à 20 ans qui ont la volonté de poursuivre leur
 formation.
 Art. 74E (95) Classes d’accueil
-
 1 Les classes d’accueil sont destinées aux jeunes filles et jeunes gens non francophones qui désirent poursuivre leur formation dans l’enseignement secondaire, général ou
 professionnel, dès le 10e degré.
+
 2 Elles ont pour but de dispenser un enseignement intensif du français, d’assurer l’acquisition des connaissances générales et de faciliter l’insertion sociale.
 Art. 74F(103) Classes d'insertion scolaire et professionnelle
 1 Les classes d'insertion scolaire et professionnelle sont en principe destinées aux jeunes filles et aux jeunes gens libérés de la scolarité obligatoire après le cycle d'orientation, qui
@@ -811,9 +810,9 @@ européen des langues et à la politique des langues fixée par l'accord interca
 Art. 123 (98) Engagement (109)
 1 Le Conseil d’Etat engage les membres du corps enseignant. Pour les membres du corps enseignant non nommés ou non stabilisés, il peut déléguer cette compétence aux directions
 d’établissement scolaire agissant d’entente avec le service du personnel compétent du département.(109)
-
 2 Jusqu'à la nomination, le cas échéant la stabilisation, l'engagement des membres du corps enseignant porte sur une année scolaire ou sur une durée inférieure dûment précisée.
 Art. 124 (109) Affectation(40)
+
 1 La nomination ou la stabilisation d'un fonctionnaire fixe le traitement et les augmentations, mais ne limite pas le droit du département de lui confier une fonction ou un enseignement
 dans une autre école ou un autre niveau d'enseignement que celui pour lequel il a été nommé ou stabilisé.
 2 Un changement d'affectation ne peut entraîner de diminution de traitement.
@@ -893,10 +892,10 @@ personnelles requises pour occuper le nouveau poste,
 Art. 130A(109) Procédure pour sanctions disciplinaires
 1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l'établissement des faits (art. 18 et suivants).
 2 Le Conseil d'Etat peut en tout temps ordonner l'ouverture d'une enquête administrative qu'il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses
-
 visées à l'article 130, alinéa 1, lettre c.
 3 L'intéressé est informé de l'enquête dès son ouverture et il peut se faire assister d'un conseil de son choix.
 4 L'enquête doit être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi
+
 que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.
 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport.
 6 Le Conseil d'Etat statue à bref délai.
@@ -967,14 +966,10 @@ Art. 142
 Les instituteurs ne peuvent, sans l’autorisation du Conseil d’Etat, remplir les fonctions de secrétaire de commune ni exercer une industrie ou un commerce quelconque.
 
 Section 3 Direction des écoles
-Art. 143 (1)
-1 Le directeur de l’enseignement primaire a la direction générale des écoles enfantines, des écoles primaires ainsi que des classes et institutions spécialisées. (53)
-2 Il est assisté dans sa tâche par un secrétaire administratif, par un directeur des études chargé de la préparation des candidats, par l’inspectrice des écoles enfantines, par les
-
-inspecteurs et inspectrices des écoles primaires et par les inspecteurs et inspectrices des branches spéciales (gymnastique, dessin, chant, couture).
-Art. 144
-1 Dans chaque école, le département désigne un instituteur chargé d’assurer la bonne marche de l’école. (1)
-2 Dans les écoles enfantines ayant plusieurs classes, la maîtresse chargée de ces fonctions porte le titre de maîtresse principale.
+Art. 143 (129) Direction générale
+La direction générale de l'ensemble des établissements scolaires est confiée à un directeur général ou à une directrice générale.
+Art. 144 (129) Direction d’établissement scolaire
+La direction de chaque établissement scolaire est confiée à un directeur ou à une directrice.
 [Art. 145, 145A, 146, 147, 148, 149, 150, 151, 152](56)
 
 Chapitre III Fonctionnaires de l’enseignement secondaire
@@ -1397,6 +1392,7 @@ n.t. : 3B/2b, 3C (note);
 a. : 3C/1 (d. : 3C/2-5 >> 3C/1-4), 139
 127. n.t. : rectification selon 7C/1, B 2 05 (120A/1, 129/6, 161/1)
 128. n.t. : rectification selon 7C/1, B 2 05 (131A (note), 131A/1, 131A/2, 131A/3)
+129. n. : 7E; n.t. : 3B/2b, 143, 144; a. : 46
 
 02.07.2010 31.08.2010
 02.07.2010 31.08.2010
@@ -1406,3 +1402,4 @@ a. : 3C/1 (d. : 3C/2-5 >> 3C/1-4), 139
 
 31.08.2010 31.08.2010
 01.01.2011 01.01.2011
+15.04.2011 01.07.2011
