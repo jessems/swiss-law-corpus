@@ -1,290 +1,202 @@
 ---
 jurisdiction: "AI"
 number: "211.600"
-title: "Vermessungsgesetz"
+title: "Geodatengesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/5450/de"
+version: "2011-07-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.600/versions/1160/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1456"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-1
-
 211.600
 
-Vermessungsgesetz (VermG)
-vom 24. April 19941
+Geodatengesetz
 
-Die Landsgemeinde des Kantons Appenzell I. Rh.,
-in Vollzug der Verordnung über die amtliche Vermessung vom 18. November 1992
-(VAV) sowie gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+(GeoDG)
+
+vom 01.05.2011 (Stand 01.07.2011)
+
+Die Landsgemeinde des Kantons Appenzell I.Rh.,
+
+in Vollzug der Art. 1 und Art. 46 Abs. 4 des Bundesgesetzes über Geoinformation vom 5. Oktober 2007 (GeoIG) sowie gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
 
-l. Allgemeine Bestimmungen
-Art. 1
-1
+# I. Allgemeines
 
-Als amtliche Vermessungen gelten die zur Anlage und Führung des Grundbuches
-vom Bund anerkannten Vermessungen.
+###### Art. 1 Zweck
 
-Begriff und
-Zweck
+<sup>1</sup> Dieses Gesetz bezweckt, den Behörden auf nationaler und kantonaler Ebene, der Wirtschaft, der Wissenschaft und der Öffentlichkeit Geodaten zur Verfügung zu stellen.
 
-2
+###### Art. 2 Regelungsumfang
 
-Die Daten der amtlichen Vermessung dienen als Grundlage für den Aufbau und
-Betrieb von Landinformationssystemen (LIS) und können für öffentliche und private
-Zwecke verwendet werden.
-Art. 2
-1
+<sup>1</sup> Dieses Gesetz regelt
 
-Die Standeskommission bestimmt das Departement, welches für Organisation,
-Konzepte und finanzielle Angelegenheiten bei der Ausführung der amtlichen Vermessung zuständig ist.
+- a) den Vollzug der Bundesgesetzgebung zur Geoinformation;
+- b) die Erhebung, Nachführung, Verwaltung und Verwendung von Geodaten des Kantons und der kommunalen Körperschaften;
+- c) die kantonale Geodaten-Infrastruktur.
 
-Zuständigkeiten
+<sup>2</sup> Es gilt für die Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons und der kommunalen Körperschaften.
 
-2
+<sup>3</sup> Die Bestimmungen für die Geobasisdaten gelten auch für die Geobasisdaten des Bundesrechts, sofern dieses oder das übrige kantonale Recht nichts Abweichendes vorschreibt.
 
-Die weiteren Zuständigkeiten und die Aufgaben des Departementes werden auf
-dem Verordnungswege geregelt.
-Art. 3
-Die Nutzniesser* der Daten der amtlichen Vermessung sind Dauerbenützer und
-gelegentliche Benützer.
+###### Art. 3 Begriffe
 
-1
+<sup>1</sup> Die Begriffsbestimmungen des Bundesgesetzes über Geoinformation vom 5. Oktober 2007 und der Bundesverordnung über Geoinformation vom 21. Mai 2008 gelten sinngemäss.
 
-2
+###### Art. 4 Zuständige Fachstelle
 
-Dauerbenützer sind Kanton, Bezirke und Feuerschaugemeinde Appenzell, öffentlichrechtliche Körperschaften und ähnliche Organisationen sowie juristische oder
-natürliche Personen, welche regelmässig und grossflächig Daten der amtlichen
-Vermessung nutzen und/oder zur Dokumentation eigenwirtschaftlicher Tätigkeiten
-benützen.
+<sup>1</sup> Zuständig für das Erheben, Nachführen und Verwalten von Geodaten ist jene kantonale Fachstelle, die für den Sachbereich, auf den sich die Geobasisdaten beziehen, verantwortlich ist. Sie gewährleistet die Verfügbarkeit der Geobasisdaten.
 
-1 Mit Revisionen vom 30. April 2000, 27. April 2003 und 25. April 2010.
-2 Titel und Ingress abgeändert durch LdsgB vom 27. April 2003.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+<sup>2</sup> Die Standeskommission sorgt für die Koordination unter den Fachstellen und kann abweichende Zuständigkeiten festlegen.
 
-Nutzniesser der
-Daten der amtlichen Vermessung
+###### Art. 5 Standeskommission
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+<sup>1</sup> Die Standeskommission ist verantwortlich für den Vollzug des Gesetzes. Sie veranlasst die erforderlichen Vorkehrungen und erlässt die notwendigen Ausführungsbestimmungen, insbesondere betreffend
 
-211.600
+- a) die Festlegung geografischer Namen;
+- b) die Geodienste von kantonalem Interesse;
+- c) die Festlegung der Geobasisdaten des kantonalen und kommunalen Rechts sowie die qualitativen und technischen Anforderungen an diese;
+- d) den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss Art. 16 GeoIG; sie kann namentlich dem Kataster die Funktion als amtliches Publikationsorgan zusprechen oder dessen Führung Dritten übertragen;
+- e) die Archivierung und Historisierung der Geobasisdaten des kantonalen und kommunalen Rechts.
 
-2
+<sup>2</sup> Sie kann die kommunalen Körperschaften und die Werke verpflichten, an kantonale Stellen Daten zu liefern und kann die Form und den Inhalt der Lieferung näher regeln.
 
-3
+# II. Zugang und Nutzung
 
-Gelegentliche Benützer sind öffentlich-rechtliche Körperschaften und ähnliche Organisationen sowie juristische oder natürliche Personen, welche gelegentlich Auszüge der amtlichen Vermessung für den Geschäftsverkehr mit der öffentlichen Verwaltung oder für gewerbliche Zwecke benützen.
-Art. 4
-Vermessungsaufsicht
+###### Art. 6 Grundsatz
 
-Die Standeskommission legt zusammen mit der vom Bund vorgesehenen Dienststelle fest, welche Aufgaben gemäss Art. 42 VAV und gemäss Art. 2 dieses Gesetzes vom Bund übernommen werden.
+<sup>1</sup> Geodaten des kantonalen Rechts sind öffentlich zugänglich und können von jeder Person genutzt werden, sofern dem keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen oder nicht das übrige kantonale Recht anderes vorschreibt.
 
-Zutritt; Entfernung von Gegenständen;
-Schutz der Fixpunkte
+<sup>2</sup> Zugang und Nutzung unterliegen, soweit das Gesetz keine besondere Vorschrift enthält, dem Gesetz über den Datenschutz. Sie können an Bedingungen und Auflagen geknüpft werden.
 
-1
+###### Art. 7 Austausch unter Behörden
 
-Art. 5
-Die mit der amtlichen Vermessung beauftragten Personen können Liegenschaften
-und Gebäude betreten, sowie Pflanzen oder andere Gegenstände vorübergehend
-versetzen oder entfernen.
-2
+<sup>1</sup> Die Behörden im Kanton gewähren sich gegenseitig einfachen und direkten Zugang zu den Geobasisdaten und den übrigen Geodaten. Die Standeskommission kann den Austausch näher regeln.
 
-Ihnen stehen nötigenfalls die Polizeiorgane des Bezirks oder des Kantons zur Verfügung.
-3
+###### Art. 8 Gebühren
 
-Die Grundeigentümer sind verpflichtet, die Errichtung, die Sicherung und den Unterhalt von Fixpunkten auf ihrem Grundeigentum unentgeltlich zu gestatten. Die Fixpunkte dürfen weder beseitigt noch verrückt oder beschädigt werden.
-4
+<sup>1</sup> Für die Abgabe und Nutzung von Geodaten sowie für die Nutzung von Geodiensten können Gebühren erhoben werden.
 
-Wer Fixpunkte widerrechtlich beseitigt, verrückt oder beschädigt, hat die Wiederherstellung zu veranlassen und haftet für jeden Schaden. Der Nachführungsgeometer erlässt die Kostenverfügung.
-II. Erneuerung und Nachführung
-Art. 61
-Aufgaben des
-Kantons
+<sup>2</sup> Unter Behörden gelangen die Kosten für die Bearbeitung zur Verrechnung, für den Privatgebrauch wird zusätzlich ein Betriebskostenanteil und für den gewerblichen Gebrauch zusätzlich ein Betriebs- und Investitionskostenanteil verrechnet. Es können Pauschalen vorgesehen werden.
 
-1
+<sup>3</sup> Die Standeskommission regelt das Nähere.
 
-Dem Departement obliegt die Durchführung der öffentlichen Auflage im Sinne von
-Art. 28 VAV.
-2
+# III. Dienste und amtliche Vermessung
 
-Die Standeskommission erlässt besondere Regelungen für den Geschäftsverkehr
-zwischen amtlicher Vermessung und Grundbuch.
-Art. 7
-Nachführungsgeometer
+###### Art. 9 Geodienste
 
-1
+<sup>1</sup> Die für das Erheben, Nachführen und Verwalten der Geobasisdaten des Bundesrechts und des kantonalen Rechts zuständige Stelle ist für den Aufbau und Betrieb der Geodienste verantwortlich.
 
-Der Kanton bildet für die Nachführung einen Vermessungskreis.
+<sup>2</sup> Die Standeskommission kann abweichende Zuständigkeiten festlegen und den Aufbau oder Betrieb Dritten übertragen.
 
-2
+###### Art. 10 Räumliches Managementsystem
 
-Die Standeskommission bestimmt den patentierten Ingenieur-Geometer für die
-Nachführung der amtlichen Vermessung und schliesst mit ihm einen Nachführungsvertrag ab.
+<sup>1</sup> Der Kanton kann ein räumliches Managementsystem, das namentlich dazu dient, der Öffentlichkeit Geobasisdaten im Darstellungs- oder Abrufverfahren elektronisch verfügbar zu machen, selber betreiben oder sich an einem solchen beteiligen.
 
-1 Aufgehoben (Abs. 3) durch VerwVG vom 30. April 2000. Abgeändert durch LdsgB vom 27. April
-2003.
+<sup>2</sup> Der Betrieb eines räumlichen Managementsystems durch andere Körperschaften oder durch nicht beauftragte Dritte bedarf der Bewilligung der Standeskommission.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-3
+<sup>3</sup> Die Standeskommission regelt das Nähere und kann die erforderlichen Verträge abschliessen.
 
-211.600
+###### Art. 11 Gewerbliche Leistungen
 
-III. Kostentragung
-Art. 8
-Die Eigentümer der Liegenschaften tragen die Kosten der Vermarkung.
+<sup>1</sup> Die Standeskommission kann Stellen des Kantons ermächtigen, Geodaten und Leistungen im Bereich der Geoinformation gewerblich anzubieten.
 
-Vermarkung
+<sup>2</sup> Die ermächtigte Stelle bietet die gewerblichen Leistungen wie ein Privater insgesamt mindestens kostendeckend und nach marktwirtschaftlichen Bedingungen an. Die Ansätze sind zu veröffentlichen. Erträge aus dem Grundangebot der Stelle dürfen für diesen Leistungsbereich nicht herangezogen werden.
 
-Art. 9
-1
+<sup>3</sup> Die Standeskommission kann das Nähere regeln, insbesondere zur Anwendung von Privatrecht.
 
-Die Kosten der laufenden Nachführung tragen unter solidarischer Haftbarkeit der
-Verursacher oder der Eigentümer einer Liegenschaft. Der Nachführungsgeometer
-erlässt die Kostenverfügung.
+###### Art. 12 Amtliche Vermessung
 
-Nachführung
+<sup>1</sup> Die amtliche Vermessung ist Sache des Kantons.
 
-2
+<sup>2</sup> Die Standeskommission gewährleistet die amtliche Vermessung und ist verantwortlich für die Genehmigung der Daten der amtlichen Vermessung und der daraus erstellten Auszüge, namentlich der Pläne für das Grundbuch. Sie legt das Programm der Vermessungsvorhaben fest.
 
-Sofern der Eigentümer nicht kostenpflichtig ist, trägt der Kanton nach Abzug der
-Bundesbeiträge die Kosten für die Nachführung der Lage- und Höhenfixpunkte 2
-sowie der periodischen Nachführung (Art. 24 VAV).
-3
+<sup>3</sup> Sie regelt das Nähere zur amtlichen Vermessung und kann den bundesrechtlichen Mindestinhalt für diese bei Bedarf erweitern oder ergänzende Anforderungen vorschreiben.
 
-Die Kompetenz im Sinne von Art. 23 Abs. 2 VAV fällt der Standeskommission zu.
-Art. 101
+<sup>4</sup> Sie bestimmt die Organisation und bezeichnet insbesondere
 
-Die Kosten für die Erneuerung und den Unterhalt der amtlichen Vermessung trägt
-der Kanton, unter Vereinnahmung der Bundesbeiträge.
+- a) die kantonale Vermessungsaufsicht nach Art. 42 der Bundesverordnung über die amtliche Vermessung vom 18. November 1992;
+- b) die zuständige Stelle für die amtliche Vermessung und legt ihre Aufgaben fest;
+- c) die zuständige Stelle für die Festlegung der geografischen Namen der amtlichen Vermessung;
+- d) die Tätigkeiten der amtlichen Vermessung, die Dritten übertragen werden.
 
-Erneuerung und
-Unterhalt
+# IV. Weitere Bestimmungen
 
-Art. 11
-Die Kosten für die Sicherung und Haltung der Daten der amtlichen Vermessung
-trägt der Kanton.
+###### Art. 13 Mitwirkung
 
-Datensicherung
-und Datenhaltung
+<sup>1</sup> An Grund und Boden Berechtigte sind verpflichtet, die Aufnahme von Daten nach diesem Gesetz zu dulden und die Behörden, Amtspersonen und Beauftragten beim Erheben und Nachführen der sie betreffenden Daten zu unterstützen.
 
-IV. Datenabgabe und Gebührenordnung
-Art. 12
-1
+<sup>2</sup> Sie sind verpflichtet, die Errichtung, die Sicherung und den Unterhalt von Fixpunkten, Grenzzeichen und ähnlichen Punkten auf ihrem Grund unentgeltlich zu dulden.
 
-Die Standeskommission bestimmt, wer Auszüge und Auswertungen der amtlichen
-Vermessung abgeben darf und erlässt die diesbezüglichen Modalitäten. Vorbehalten bleibt die Verordnung des Bundes über die gesteigerte Nutzung (Art. 39 VAV).
-2
+<sup>3</sup> Wer solche Zeichen oder Punkte widerrechtlich beseitigt, verschiebt oder beschädigt, hat für die Wiederherstellung zu sorgen und haftet für jeden Schaden.
 
-Für den Bezug von EDV-Daten der amtlichen Vermessung wird eine Gebühr erhoben. Diese beträgt im Rahmen der durch den Grossen Rat zu erlassenden Verordnung bis Fr. 500.— pro ha, wobei die Verordnung für Dauerbenützer und gelegentliche Benützer unterschiedliche Tarife vorsehen kann.
-3
+###### Art. 14 Orts- und Strassennamen
 
-Die Standeskommission bestimmt, welche grafischen Auswertungen nach einem
-speziellen Tarif abgegeben werden. Das Departement legt die diesbezüglichen Modalitäten fest.
+<sup>1</sup> Ortsnamen werden durch die Standeskommission festgelegt. Die Standeskommission sorgt für einen angemessenen Einbezug der betroffenen Bevölkerung und der Behörden.
 
-1 Abgeändert durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+<sup>2</sup> Namen von Strassen und Plätzen des Kantons werden durch die Standeskommission festgelegt, Namen von anderen Strassen und Plätzen durch die Bezirke.
 
-Abgabe der Daten der amtlichen
-Vermessung
+<sup>3</sup> Flur- und Liegenschaftsnamen werden durch die Nomenklaturkommission festgelegt.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+<sup>4</sup> Über Beanstandungen an den von den Bezirken oder der Nomenklaturkommission festgelegten Namen entscheidet die Standeskommission endgültig.
 
-211.600
+###### Art. 15 Digitaler Leitungskataster
 
-4
+<sup>1</sup> Der Kanton legt einen digitalen Kataster für ober- und unterirdische Leitungen an.
 
-V. Übergangsbestimmungen
-1. Übergangsmassnahmen
-Art. 13
-Begriff und Verantwortung
+<sup>2</sup> Die Eigentümer der Hauptleitungen müssen dem Kanton die erforderlichen Leitungsdaten in digitaler Form unentgeltlich zur Verfügung stellen.
 
-1
+<sup>3</sup> Sie melden auch die Leitungen ab ihren Hauptleitungen zu den einzelnen Häusern. Die Hauseigentümer sind zur Mitwirkung gegenüber den Hauptleitungseigentümern verpflichtet.
 
-Als Übergangsmassnahmen gelten Vorkehrungen, welche nicht den Anforderungen
-des Eidgenössischen Justiz- und Polizeidepartementes genügen, jedoch für den
-raschen Aufbau von Landinformationssystemen nötig sind.
-2
+<sup>4</sup> Die Standeskommission kann Form und Inhalt der Datenlieferung näher regeln.
 
-Das Departement ist verantwortlich für die Durchführung von Übergangsmassnahmen. Über die Durchführung entscheidet die Standeskommission.
-Art. 14
-Geltungsbereich
+###### Art. 16 Kosten
 
-1
+<sup>1</sup> Der Kanton trägt die Kosten für seine Aufgaben und Angebote, unter Vorbehalt der Gebührenpflicht Privater und der Beitragsleistung des Bundes.
 
-Übergangsmassnahmen erstrecken sich jeweils auf ein abgeschlossenes Gebiet.
+<sup>2</sup> Die Bezirke und die Feuerschaugemeinde tragen die Kosten für kommunal erhobene Daten, unter Vorbehalt der Gebührenpflicht Privater.
 
-2
+<sup>3</sup> Die Kosten der Nachführung der amtlichen Vermessung gehen zu Lasten der natürlichen oder juristischen Person, welche sie verursacht; kann diese nicht festgestellt werden, trägt die Grundeigentümerin oder der Grundeigentümer die Kosten.
 
-Handelt es sich bei den Übergangsmassnahmen um die Numerisierung des bestehenden Vermessungswerkes, so müssen sie in Ergänzung zu den laufenden Arbeiten der Erneuerung und der provisorischen Numerisierung nach Bundesverordnung
-durchgeführt werden.
-3
+###### Art. 17 Strafbestimmung
 
-Übergangsmassnahmen dürfen das mit dem Bund vereinbarte langfristige Programm der Vermessungsvorhaben nicht beeinträchtigen.
-Art. 15
-Kosten der Übergangsmassnahmen
+<sup>1</sup> Mit bis Fr. 5'000.-- wird gebüsst, wer
 
-1
+- a) sich oder Dritten widerrechtlich Zugang zu Geodaten verschafft;
+- b) Geodaten oder Geodienste unrechtmässig nutzt;
+- c) Geodaten unrechtmässig weitergibt;
+- d) Vorschriften über die Nutzung missachtet.
 
-Die Kosten allfälliger Übergangsmassnahmen werden durch die beteiligten Dauerbenützer getragen.
-2
+# V. Schlussbestimmungen
 
-Bevor Übergangsmassnahmen getroffen werden, stellt das Departement deren
-Finanzierung durch die beteiligten Nutzniesser sicher.
-2. Automationsgerechter Übersichtsplan
-Art. 16
+###### Art. 18 Aufhebung bisherigen Rechts
 
-Übergangsmassnahmen für den
-Übersichtsplan
+<sup>1</sup> Das Vermessungsgesetz vom 24. April 1994 wird aufgehoben.
 
-Das Departement kann Übergangsmassnahmen treffen, um den bestehenden Übersichtsplan in eine automationsgerechte Form zu überführen.
-Art. 17
+###### Art. 19 Übergangsbestimmung
 
-Kostenträger des
-Übersichtsplanes
+<sup>1</sup> Hängige Verfahren richten sich nach neuem Recht.
 
-1
+<sup>2</sup> Die Standeskommission legt im gesamten Kantonsgebiet für die amtliche Vermessung sowie die übrigen Geobasisdaten ein einheitliches Lagebezugssystem mit Lagebezugsrahmen fest. Sie bestimmt den Zeitpunkt der Einführung im Kantonsgebiet. Die Kosten für die Umstellung gehen zu Lasten der für das Erheben, Nachführen und Verwalten der betreffenden Geodaten zuständigen Stellen.
 
-Die Dauerbenützer tragen die Kosten beim allfälligen Erstellen eines automationsgerechten Übersichtsplanes.
-2
+<sup>3</sup> Arbeiten, die zur Umsetzung der Bundesvorgaben betreffend die Erneuerung der amtlichen Vermessung ausgeführt werden, werden noch bis Ende 2015 nach der Regelung finanziert, die bis Ende 2010 galt. Gleiches gilt für Beiträge, die das Jahr 2010 oder ein früheres Jahr betreffen.
 
-Das Departement ist verantwortlich, die Kostenträgerschaft unter den Dauerbenützern für einen automationsgerechten Übersichtsplan sicherzustellen.
+###### Art. 20 Inkrafttreten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-5
+<sup>1</sup> Dieses Gesetz tritt am 1. Juli 2011 in Kraft.
 
-211.600
+cGS -
 
-VI. Ausführungs- und Schlussbestimmungen
-Art. 18
-Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
-Art. 18a1
+# Änderungstabelle – Nach Beschluss
 
-Ausführungsbestimmungen
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 01.05.2011 | 01.07.2011 | Erlass | Erstfassung | - |
 
-1
+# Änderungstabelle – Nach Artikel
 
-Übergang Entflechtung der
-Finanzströme
-
-Arbeiten, die zur Umsetzung der Bundesvorgaben betreffend die Erneuerung der
-amtlichen Vermessung ausgeführt werden, werden noch bis Ende 2015 nach altem
-Recht finanziert.
-2
-
-Beiträge, die das Jahr 2010 oder ein früheres Jahr betreffen, werden noch nach
-altem Recht bezahlt.
-Art. 192
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde auf den 1. Januar
-1995 in Kraft. Mit dem Inkrafttreten werden alle diesem Gesetz widersprechenden
-Bestimmungen aufgehoben.
-Vom Eidg. Justiz- und Polizeidepartement genehmigt am 5. Juli 1994.
-
-1 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Aufgehoben (letzter Teilsatz) durch LdsgB vom 27. April 2003.
-
-Inkrafttreten und
-Aufhebung bisherigen Rechts
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 01.05.2011 | 01.07.2011 | Erstfassung | - |
