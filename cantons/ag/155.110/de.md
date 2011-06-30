@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.110"
 title: "Dekret über die Organisation des Obergerichts, des Handelsgerichts, des Versicherungsgerichts und des Verwaltungsgerichts"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/1423/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/1424/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/519"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Dekret
 über die Organisation des Obergerichts, des
 Handelsgerichts, des Versicherungsgerichts und des
 Verwaltungsgerichts (Gerichtsorganisationsdekret, GOD)
-Vom 23. Juni 1987 (Stand 1. Januar 2011)
+Vom 23. Juni 1987 (Stand 1. Juli 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 78 Abs. 2 der Kantonsverfassung und §§ 49 Abs. 2, 50 Abs. 2, 51
@@ -116,65 +116,50 @@ Der Leiter Justizverwaltung amtet als Sekretär.
 Das Gesamtgericht erledigt alle Geschäfte, für die nicht die Verwaltungskommission, eine andere Kommission oder eine Kammer zuständig ist.
 2
 Es bezeichnet die Mitglieder und die Ersatzmitglieder der Verwaltungskommission.
+§ 8 2)
 
-1)
+…
 
-Fassung gemäss Ziff. 1 des Dekrets über Massnahmen zur Erneuerung der Justiz vom
-11. November 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 366).
+§ 9 2)
 
-3
+…
 
-155.110
-§ 8 1)
-
-...
-
-§ 9 1)
-
-...
-
-§ 10 1) ...
-§ 11 1) ...
-§ 12 1) ...
-§ 13 1) ...
-§ 14 1) ...
-§ 15 1) ...
-§ 16 1) ...
-
-1.3. Die Zivilkammern
-§ 17
-a) Besetzung
-1
-Die Zivilkammern urteilen mit drei Richtern.
-§ 18 2) b) Zuständigkeit
-1
-Die Zivilkammern entscheiden über die dem Obergericht gemäss Einführungsgesetz zur Schweizerischen Zivilprozessordnung (EG ZPO) vom 23. März
-2010 3) zugewiesenen Geschäfte. 4)
-2
-... 5)
+§ 10 2) …
+§ 11 2) …
+§ 12 2) …
+§ 13 2) …
+§ 14 2) …
+§ 15 2) …
+§ 16 2) …
 
 1)
 
 2)
 
-3)
-4)
-5)
-
-4
-
-Aufgehoben durch Ziff. 1 des Dekrets über Massnahmen zur Erneuerung der Justiz vom
-11. November 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 366).
 Fassung gemäss Ziff. 1 des Dekrets über Massnahmen zur Erneuerung der Justiz vom
 11. November 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 366).
-SAR 221.200
-Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
+Aufgehoben durch Ziff. 1 des Dekrets über Massnahmen zur Erneuerung der Justiz vom
+11. November 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 366).
+
+3
 
 155.110
+1.3. Die Zivilkammern
+§ 17
+a) Besetzung
+1
+Die Zivilkammern urteilen mit drei Richtern.
+§ 18 1) b) Zuständigkeit
+Die Zivilkammern entscheiden über die dem Obergericht gemäss Einführungsgesetz zur Schweizerischen Zivilprozessordnung (EG ZPO) vom 23. März
+2010 2) zugewiesenen Geschäfte. 3)
+2
+… 4)
+
+1
+
 1.4. Die Strafabteilung
-§ 19 1) ...
-§ 20 1) ...
+§ 19 5) …
+§ 20 5) …
 
 1.5. Die Strafkammern
 § 21
@@ -187,13 +172,31 @@ Die Strafkammern entscheiden über Berufungen und Wiederaufnahmegesuche.
 
 1
 
+1)
+
+2)
+3)
+4)
+5)
+
+4
+
+Fassung gemäss Ziff. 1 des Dekrets über Massnahmen zur Erneuerung der Justiz vom
+11. November 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 366).
+SAR 221.200
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
+Aufgehoben durch Ziff. 1 des Dekrets über Massnahmen zur Erneuerung der Justiz vom
+11. November 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 366).
+
+155.110
 1.6. Die Jugendstrafkammer
 § 23
 Zuständigkeit
 1
 Die aus drei Richtern bestehende Jugendstrafkammer beurteilt die Beschwerden
 und Berufungen, für die sie gemäss der Verordnung über die Jugendstrafrechtspflege
-vom 27. Oktober 1959 2) zuständig ist.
+vom 27. Oktober 1959 1) zuständig ist.
 
 1.7. Die Beschwerdekammer in Strafsachen
 § 24
@@ -204,18 +207,27 @@ Die Beschwerdekammer in Strafsachen entscheidet mit drei Richtern.
 b) Zuständigkeit
 Die Beschwerdekammer in Strafsachen kann die Zuständigkeit im innerkantonalen
 Verhältnis abweichend von Art. 343 und 344 des Schweizerischen
-Strafgesetzbuches 3) regeln (§ 32 Abs. 2 StPO). 4)
-
+Strafgesetzbuches 2) regeln (§ 32 Abs. 2 StPO). 3)
+2
+Sie beurteilt Beschwerden gemäss § 213 StPO, namentlich gegen eine
+durchgeführte Überwachung des Post-, Telegramm- und Telefonverkehrs (§ 88
+Abs. 5 StPO) und gegen eine Einstellung des Verfahrens (§ 141 StPO), soweit nicht
+die Jugendstrafkammer zuständig ist.
+3
+Der Präsident der Beschwerdekammer erledigt die ihm in der Strafprozessordnung
+übertragenen Geschäfte.
 1
 
-1)
+1.8. Die Kammer für Vormundschaftswesen
+§ 26
+a) Besetzung
+1
+Die Kammer für Vormundschaftswesen entscheidet mit drei Richtern.
 
+1)
 2)
 3)
-4)
 
-Aufgehoben durch Ziff. 1 des Dekrets über Massnahmen zur Erneuerung der Justiz vom
-11. November 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 366).
 Heute: Dekret über die Jugendstrafrechtspflege vom 27. Oktober 1959 (SAR 251.130).
 SR 311.0
 Fassung gemäss Ziff. 1 des Dekrets über die Umsetzung der neuen Bundesgesetzgebung im
@@ -225,23 +237,9 @@ Strafrecht und Strafprozessrecht vom 14. November 2006, in Kraft seit 1. Januar 
 5
 
 155.110
-2
-
-Sie beurteilt Beschwerden gemäss § 213 StPO, namentlich gegen eine
-durchgeführte Überwachung des Post-, Telegramm- und Telefonverkehrs (§ 88 Abs.
-5 StPO) und gegen eine Einstellung des Verfahrens (§ 141 StPO), soweit nicht die
-Jugendstrafkammer zuständig ist.
-3
-Der Präsident der Beschwerdekammer erledigt die ihm in der Strafprozessordnung
-übertragenen Geschäfte.
-
-1.8. Die Kammer für Vormundschaftswesen
-§ 26
-a) Besetzung
-1
-Die Kammer für Vormundschaftswesen entscheidet mit drei Richtern.
 § 27
 b) Zuständigkeit
+1
 Die Kammer für Vormundschaftswesen ist die Aufsichtsbehörde zweiter Instanz in
 Vormundschaftssachen (§ 59 Abs. 4 des Einführungsgesetzes zum Schweizerischen
 Zivilgesetzbuch und Partnerschaftsgesetz [EG ZGB] vom 27. März 1911 1)) und
@@ -249,7 +247,6 @@ entscheidet über Beschwerden gegen Verfügungen des Bezirksamts in
 Vormundschaftssachen (§ 2 Abs. 2 lit. c EG ZGB), namentlich auch gegen
 Entscheide über die Entziehung der elterlichen Sorge (§ 55c Abs. 4 EG ZGB) sowie
 über Streitigkeiten gemäss § 10 lit. b EG ZPO. 2)
-1
 
 1.9. Die Schuldbetreibungs- und Konkurskommission
 § 28
@@ -264,20 +261,9 @@ Stellvertreter (§§ 7 Abs. 1 und 10 Abs. 2 AGSchKG 3)).
 
 1
 
-1)
-2)
-3)
-
-6
-
-SAR 210.100
-Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-SAR 231.100
-
-155.110
 1.10. Die Geschäftsagentenkommission
-§ 30 1) ...
-§ 31 1) ...
+§ 30 4) …
+§ 31 4) …
 
 1.11. Die Inspektionskommission
 § 32
@@ -290,7 +276,22 @@ Oberaufsicht über die Friedensrichter aus (§§ 68 Abs. 2, 75–77 GOG; § 22 S
 2
 Sie nimmt die Gerichtspräsidenten, die Bezirksrichter und die Ersatzrichter der
 Bezirksgerichte in Pflicht (§ 6 Abs. 1 GOG).
+1)
+2)
+3)
+4)
+
+6
+
+SAR 210.100
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
+SAR 231.100
+Aufgehoben durch Ziff. 1 des Dekrets über Massnahmen zur Erneuerung der Justiz vom
+11. November 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 366).
+
+155.110
 3
+
 Sie kann verbindliche Weisungen über die Geschäftsführung der
 Gerichtspräsidenten, der Bezirksgerichte, der Arbeitsgerichte und der
 Jugendgerichte erlassen (§ 78 GOG). Soweit Budgetfragen betroffen sind, erlässt sie
@@ -314,97 +315,71 @@ dem Zirkulationswege fassen, sofern nicht mindestens ein Richter die Beratung
 verlangt.
 § 33
 b) Besondere Geschäfte
-Die Inspektionskommission entscheidet mit drei Richterninnen oder Richtern 2)
+Die Inspektionskommission entscheidet mit drei Richterninnen oder Richtern 1)
 a)
 über das Gesuch eines Gerichtspräsidenten oder Bezirksrichters um
 Beurlaubung (§ 10 Abs. 1 GOG);
-1
-
-1)
-
-2)
-
-Aufgehoben durch Ziff. 1 des Dekrets über Massnahmen zur Erneuerung der Justiz vom
-11. November 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 366).
-Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-
-7
-
-155.110
 b)
-
 über die Entbindung der Gerichtspräsidenten, Richter, Gerichtsschreiber und
 des Kanzleipersonals der Bezirksgerichte vom Amtsgeheimnis (§ 17 GOG,
 Art. 320 Ziff. 2 StGB);
-c) 1) über Disziplinarmassnahmen gegen Gerichtspräsidenten und Richter, soweit
+c) 2) über Disziplinarmassnahmen gegen Gerichtspräsidenten und Richter, soweit
 nicht die Verwaltungskommission zuständig ist (§ 81 GOG);
-d) 2) ...
+d) 3) …
 e)
 über die Übertragung eines Geschäfts auf ein anderes Bezirksgericht (§ 39
 GOG);
-f) 3) über Aufsichtsbeschwerden, insbesondere wegen Amtspflichtverletzung;
+f) 1) über Aufsichtsbeschwerden, insbesondere wegen Amtspflichtverletzung;
 g)
 über Kostenbeschwerden gemäss § 94 Abs. 1 GOG.
 2
 Der Präsident der Inspektionskommission regelt die Vertretung verhinderter
 Gerichtspräsidenten, Richter und Gerichtsschreiber eines Bezirksgerichts, soweit das
 Obergericht dafür zuständig ist (§§ 28 Abs. 2, 29 Abs. 1, 38 und 42 Abs. 1 GOG).
-§ 34
-c) Mitteilungen an die Inspektionskommission 3)
-Das Obergericht stellt der Inspektionskommission nach Rechtskraft zu: 3)
-a) 4) Beschwerdeentscheide in Rechtsverzögerungssachen;
-b) 4) gutheissende Entscheide über den Ausstand eines Bezirksgerichts oder
-gutheissende
-Beschwerdeentscheide
-über
-den
-Ausstand
-einer
-Bezirksgerichtspräsidentin beziehungsweise eines Bezirksgerichtspräsidenten.
-2
-... 2)
-
 1
 
+1)
+2)
+3)
+
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
+Fassung gemäss Dekret vom 27. März 2001, in Kraft seit 1. April 2001 (AGS 2001 S. 133).
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
+
+7
+
+155.110
+§ 34
+c) Mitteilungen an die Inspektionskommission 1)
+1
+Das Obergericht stellt der Inspektionskommission nach Rechtskraft zu: 1)
+a) 2) Beschwerdeentscheide in Rechtsverzögerungssachen;
+b) 2) gutheissende Entscheide über den Ausstand eines Bezirksgerichts oder gutheissende Beschwerdeentscheide über den Ausstand einer Bezirksgerichtspräsidentin beziehungsweise eines Bezirksgerichtspräsidenten.
+2
+… 3)
+
 1.12. Die Verwaltungskommission
-§ 35 5) a) Bestand
+§ 35 4) a) Bestand
 1
 Die Verwaltungskommission besteht aus fünf bis sieben Mitgliedern. Ihr gehören
 der Präsident und der Vizepräsident des Obergerichts als Präsident und
 Vizepräsident sowie drei bis fünf weitere Oberrichter an.
 2
 Der Leiter Justizverwaltung amtet als Sekretär.
-§ 36 5) b) Zuständigkeit
+§ 36 4) b) Zuständigkeit
 Die Verwaltungskommission erledigt die Geschäfte der Justizverwaltung, soweit
 nicht eine andere Kommission oder eine Kammer zuständig ist.
-
-1
-
-1)
-2)
-3)
-4)
-5)
-
-8
-
-Fassung gemäss Dekret vom 27. März 2001, in Kraft seit 1. April 2001 (AGS 2001 S. 133).
-Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Eingefügt am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Fassung gemäss Ziff. 1 des Dekrets über Massnahmen zur Erneuerung der Justiz vom
-11. November 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 366).
-
-155.110
 2
-
 Sie entscheidet
-a) 1) ...
+a) 3) …
+abis) 5) über den Ausstand der Mehrzahl der Richterinnen und Richter des Spezialverwaltungsgerichts beziehungsweise einer Kammer oder Kommission des
+Obergerichts, des Handelsgerichts, des Versicherungsgerichts oder des
+Verwaltungsgerichts;
 b)
 über die Entbindung der Oberrichter sowie der Gerichtsschreiber und des
 Kanzleipersonals des Obergerichts vom Amtsgeheimnis (§ 17 GOG, Art. 320
 Ziff. 2 StGB);
-c) 1) ...
+c) 3) …
 d)
 über den Ausschluss von Gerichtsberichterstattern (§ 15 Abs. 3 GOG);
 e)
@@ -412,9 +387,29 @@ e)
 Einstellung im Amt oder Amtsenthebung lauten (§ 74 Abs. 3 GOG);
 f)
 über Zuständigkeitsstreitigkeiten zwischen Kammern und Kommissionen.
+1
+
+1)
+2)
+3)
+4)
+
+5)
+
+8
+
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
+Eingefügt am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
+Fassung gemäss Ziff. 1 des Dekrets über Massnahmen zur Erneuerung der Justiz vom
+11. November 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 366).
+Eingefügt am 10. Mai 2011, in Kraft seit 1. Juli 2011 (AGS 2011/3-26)
+
+155.110
 3
+
 Sie ist insbesondere zuständig für
-a) 1) ...
+a) 1) …
 b)
 den Erlass des Reglements über die Verteilung der Geschäfte (§ 51 Abs. 2
 GOG), das der Justizkommission des Grossen Rates zur Kenntnisnahme
@@ -447,8 +442,7 @@ m) den Erlass von verbindlichen Weisungen für die Geschäftsführung der
 richterlichen Behörden (§ 78 GOG);
 n) 2) die vorübergehende Einstellung im Amt sowie die Amtsenthebung von
 Gerichtspräsidenten und Richtern (§ 81 GOG);
-o)
-die Berichterstattung an den Grossen Rat über den Gang der Rechtspflege
+o) 2) die Berichterstattung an den Grossen Rat über den Gang der Rechtspflege
 (§ 83 GOG);
 p)
 die Erstellung des Voranschlages aller richterlichen Behörden und der
@@ -456,29 +450,35 @@ Konkursämter (§ 88 GOG);
 q)
 die Prüfung der vom Rechnungsführer vorgelegten Jahresrechnungen (§ 92
 Abs. 1 GOG);
+r) 3) die Wahl der Mitglieder und der Ersatzmitglieder der Anwaltskommission auf
+eine Amtsdauer von vier Jahren (§ 3 des Anwaltsgesetzes [AnwG] vom
+18. Dezember 1984 4));
+s)
+die regelmässige Veröffentlichung der wichtigsten Entscheide in der
+Sammlung der aargauischen Gerichts- und Verwaltungsentscheide;
+t) 5) die Festlegung der Aufgaben und Zuständigkeiten der Anstellungsbehörden
+für sämtliches Personal der Gerichte.
 
 1)
 2)
+3)
+4)
+5)
 
 Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
 Fassung gemäss Dekret vom 27. März 2001, in Kraft seit 1. April 2001 (AGS 2001 S. 133).
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
+SAR 291.100
+Eingefügt durch Dekret vom 27. März 2001, in Kraft seit 1. April 2001 (AGS 2001 S. 133).
 
 9
 
 155.110
-r)
-
-die Wahl der Mitglieder und der Ersatzmitglieder der Anwaltskommission auf
-eine Amtsdauer von vier Jahren (§ 3 des Anwaltsgesetzes [AnwG] vom
-18. Dezember 1984 1));
-s)
-die regelmässige Veröffentlichung der wichtigsten Entscheide in der
-Sammlung der aargauischen Gerichts- und Verwaltungsentscheide;
-t) 2) die Festlegung der Aufgaben und Zuständigkeiten der Anstellungsbehörden
-für sämtliches Personal der Gerichte.
 4
+
 Die Verwaltungskommission kann die Erledigung bestimmter Geschäfte einer
 anderen Kommission oder einer Kammer übertragen.
+
 § 37
 c) Geschäftserledigung
 Die Verwaltungskommission kann Beschlüsse auf dem Zirkulationswege fassen,
@@ -487,16 +487,16 @@ sofern nicht mindestens ein Richter eine Beratung verlangt.
 Soweit Bezirksgerichte betroffen sind, stellt die Inspektionskommission der
 Verwaltungskommission Antrag.
 3
-Im Übrigen bereitet der Leiter Justizverwaltung die Geschäfte der Verwaltungskommission vor und stellt in der Regel Antrag. 3)
+Im Übrigen bereitet der Leiter Justizverwaltung die Geschäfte der Verwaltungskommission vor und stellt in der Regel Antrag. 1)
 4
 Er erledigt die ihm übertragenen Geschäfte der Justizverwaltung.
 1
 
 2. Das Handelsgericht
-§ 38 4) ...
+§ 38 2) …
 
 3. Das Versicherungsgericht
-§ 39 3) a) Bestand
+§ 39 1) a) Bestand
 1
 Das Versicherungsgericht besteht aus voll- oder teilamtlichen Oberrichtern sowie
 vier Ersatzrichtern. Aus dem Kreis der Oberrichter wählt der Grosse Rat den
@@ -506,22 +506,6 @@ In den Kammern des Versicherungsgerichts können die Versicherungsrichter durch
 andere voll- oder teilamtliche Oberrichter, Ersatzrichter des Obergerichts oder
 nebenamtliche Richter sowie Ersatzrichter des Verwaltungsgerichts, sofern sie
 Juristen sind, vertreten werden.
-
-1)
-2)
-3)
-
-4)
-
-10
-
-SAR 291.100
-Eingefügt durch Dekret vom 27. März 2001, in Kraft seit 1. April 2001 (AGS 2001 S. 133).
-Fassung gemäss Ziff. 1 des Dekrets über Massnahmen zur Erneuerung der Justiz vom
-11. November 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 366).
-Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-
-155.110
 § 40
 b) Kanzlei
 1
@@ -530,16 +514,30 @@ Das Obergericht stellt die Gerichtsschreiber und die Kanzlei des Versicherungsge
 c) Geschäftserledigung
 Das Versicherungsgericht bildet für die Erledigung der ihm zugewiesenen
 Geschäfte die nötige Anzahl Kammern mit je drei Richtern, die endgültig
-entscheiden. 1)
+entscheiden. 3)
+1
+
+1)
+
+2)
+3)
+
+10
+
+Fassung gemäss Ziff. 1 des Dekrets über Massnahmen zur Erneuerung der Justiz vom
+11. November 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 366).
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
+Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 1. April 1997 (AGS 1997 S. 87).
+
+155.110
 2
+
 Das Gesamtversicherungsgericht setzt sich aus den voll- oder teilamtlichen
-Oberrichtern mit Einsatz am Versicherungsgericht zusammen. 2)
+Oberrichtern mit Einsatz am Versicherungsgericht zusammen. 1)
 3
 Das Gesamtversicherungsgericht teilt die Richter den Kammern zu und wählt
 deren Präsidenten und Vizepräsidenten.
-1
-
-§ 42 1) d) Geschäftsverteilung
+§ 42 2) d) Geschäftsverteilung
 1
 Die Zuteilung der Geschäfte auf die Kammern wird durch ein Reglement des
 Versicherungsgerichts geordnet, welches der Justizkommission des Grossen Rates
@@ -552,31 +550,14 @@ Vorschriften über die Organisation des Obergerichts.
 1
 
 4. Das Verwaltungsgericht
-§ 44 2) a) Bestand
+§ 44 1) a) Bestand
 1
 Das Verwaltungsgericht besteht aus 3 bis 5 voll- oder teilamtlichen Oberrichtern
-mit Einsatz am Verwaltungsgericht und 10 bis 15 nebenamtlichen
-Verwaltungsrichtern sowie 8 bis 12 Ersatzrichtern, von denen mindestens einer
-Psychiater ist. 3)
+mit Einsatz am Verwaltungsgericht und 10 bis 15 nebenamtlichen Verwaltungsrichtern sowie 8 bis 12 Ersatzrichtern, von denen mindestens einer Psychiater ist. 3)
 2
 Das Gesamtverwaltungsgericht setzt sich aus den voll- oder teilamtlichen
 Oberrichtern mit Einsatz am Verwaltungsgericht und den nebenamtlichen
 Verwaltungsrichtern zusammen.
-
-1)
-2)
-
-3)
-
-Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 1. April 1997 (AGS 1997 S. 87).
-Fassung gemäss Ziff. 1 des Dekrets über Massnahmen zur Erneuerung der Justiz vom
-11. November 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 366).
-Fassung gemäss Dekret vom 28. November 2000, in Kraft seit 1. Januar 2001 (AGS 2001
-S. 8).
-
-11
-
-155.110
 § 45 1) b) Bildung von Kammern
 1
 Das Verwaltungsgericht bildet für die Erledigung der ihm zugewiesenen Geschäfte
@@ -588,20 +569,35 @@ Verwaltungsgericht als Präsident vor.
 Das Gesamtverwaltungsgericht bestimmt die Zuteilung der Richter zu den
 einzelnen Kammern. Die voll- oder teilamtlichen Oberrichter mit Einsatz am
 Verwaltungsgericht können nach Bedarf in jeder Kammer eingesetzt werden.
+
+1)
+
+2)
+3)
+
+Fassung gemäss Ziff. 1 des Dekrets über Massnahmen zur Erneuerung der Justiz vom
+11. November 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 366).
+Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 1. April 1997 (AGS 1997 S. 87).
+Fassung gemäss Dekret vom 28. November 2000, in Kraft seit 1. Januar 2001 (AGS 2001
+S. 8).
+
+11
+
+155.110
 § 46 1) c) Besetzung der Kammern
 1
 Die Kammern urteilen in der Besetzung mit drei Richtern oder, wenn es die
 Bedeutung des Falles erfordert, mit fünf Richtern. Bei einer Besetzung mit fünf
 Richtern dürfen höchstens drei voll- oder teilamtliche Richter beteiligt sein.
-§ 47 2) ...
+§ 47 2) …
 § 48 1) e) Geschäftsverteilung
 1
 Die Zuteilung der Geschäfte auf die Kammern wird durch ein Reglement des
 Verwaltungsgerichts geordnet, das der Justizkommission des Grossen Rates zur
 Kenntnisnahme zuzustellen ist.
-§ 49 1) ...
-§ 50 1) ...
-§ 51 1) ...
+§ 49 2) …
+§ 50 2) …
+§ 51 2) …
 
 6. Schlussbestimmungen
 § 52
@@ -609,6 +605,10 @@ a) Änderung bisherigen Rechts
 1
 Die Verordnung über die Rechtspflege in Sozialversicherungssachen vom
 22. Dezember 1964 3) wird wie folgt geändert:
+§2
+Aufgehoben.
+§31
+Text im betreffenden Erlass eingefügt.
 
 1)
 
@@ -625,10 +625,6 @@ Aufgehoben durch Ziff. 1 des Dekrets über Massnahmen zur Erneuerung der Justiz 
 SAR 271.131
 
 155.110
-§2
-Aufgehoben.
-§31
-Text im betreffenden Erlass eingefügt.
 § 53
 b) Aufhebung von Organisationserlassen
 1
@@ -647,30 +643,8 @@ d)
 das Dekret über die Festsetzung der Zahl der Mitglieder und Ersatzmitglieder
 des Obergerichts vom 10. Juni 1986 4).
 § 53a 5) bbis) Übergangsbestimmung
-Für die laufende Amtsperiode finden Ergänzungswahlen statt. 6)
-
 1
-
-1)
-2)
-3)
-4)
-5)
-
-6)
-
-AGS Bd. 8 S. 285
-AGS Bd. 8 S. 484
-AGS Bd. 10 S. 67
-AGS Bd. 12 S. 63
-Eingefügt durch Dekret vom 17. Juni 2008, in Kraft seit 25. August 2008 (AGS 2008
-S. 282).
-Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-
-13
-
-155.110
-
+Für die laufende Amtsperiode finden Ergänzungswahlen statt. 6)
 § 54
 c) Inkrafttreten
 1
@@ -684,10 +658,24 @@ WÜRGLER
 Staatsschreiber
 i.V. SALM
 
-Inkrafttreten: 1. Januar 1988 1)
+Inkrafttreten: 1. Januar 1988 7)
 
 1)
+2)
+3)
+4)
+5)
 
-14
+6)
+7)
 
+AGS Bd. 8 S. 285
+AGS Bd. 8 S. 484
+AGS Bd. 10 S. 67
+AGS Bd. 12 S. 63
+Eingefügt durch Dekret vom 17. Juni 2008, in Kraft seit 25. August 2008 (AGS 2008
+S. 282).
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
 RRB vom 23. November 1987 (AGS Bd. 12 S. 401).
+
+13
