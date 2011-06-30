@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/101268/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/101281/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "pdf"
 ---
 
-Adopté le 08.05.2007, entrée en vigueur le 01.07.2007 - Etat au 01.01.2011 (en vigueur)
+Adopté le 08.05.2007, entrée en vigueur le 01.07.2007 - Etat au 01.07.2011 (en vigueur)
 
 LOI
 sur le Grand Conseil
@@ -85,34 +85,32 @@ Cérémonie d'assermentation
 1
 La vérification des pouvoirs terminée, il est procédé à l'installation des députés au cours d'une cérémonie organisée par le
 Secrétariat général du Grand Conseil, en collaboration avec la Chancellerie d'Etat.
+2
+
+Après le service religieux à la Cathédrale, l'assemblée se lève et le président du Bureau provisoire donne lecture de la
+formule du serment en ces termes :
+"Vous promettez d'être fidèle à la Constitution fédérale Aet à la Constitution du Canton de Vaud B.
+"Vous promettez de maintenir et de défendre, en toute occasion et de tout votre pouvoir, les droits, la liberté et
+l'indépendance de votre pays ; de procurer et d'avancer son honneur et profit, comme aussi d'éviter ou d'empêcher tout
+ce qui pourrait lui porter perte ou dommage.
+"Vous promettez aussi d'exercer en toute conscience la charge importante à laquelle vos concitoyens vous ont appelé ;
+de ne donner votre assentiment qu'aux projets de lois qui vous paraîtront justes, utiles et conformes aux principes de la
+religion et aux bonnes moeurs ; de donner, dans toutes les élections auxquelles vous concourrez, votre voix à celui que
 
 171.01
 
 L. Grand Conseil
 
-2
-
-Après le service religieux à la Cathédrale, l'assemblée se lève et le président du Bureau provisoire donne lecture de la
-formule du serment en ces termes :
-– «Vous promettez d'être fidèle à la Constitution fédérale Aet à la Constitution du Canton de Vaud B.
-– «Vous promettez de maintenir et de défendre, en toute occasion et de tout votre pouvoir, les droits, la liberté et
-l'indépendance de votre pays; de procurer et d'avancer son honneur et profit, comme aussi d'éviter ou
-d'empêcher tout ce qui pourrait lui porter perte ou dommage.
-– «Vous promettez aussi d'exercer en toute conscience la charge importante à laquelle vos concitoyens vous ont
-appelé; de ne donner votre assentiment qu'aux projets de lois qui vous paraîtront justes, utiles et conformes aux
-principes de la religion et aux bonnes moeurs; de donner, dans toutes les élections auxquelles vous concourrez,
-votre voix à celui que vous croirez le plus honnête et le plus propre à l'emploi dont il s'agira; de ne pas
-divulguer les faits dont vous aurez connaissance dans l'exercice de vos fonctions et qui ne doivent se révéler, si
-ce n'est en temps et lieu convenables; enfin, de n'excéder jamais les attributions que la Constitution donne au
-Grand Conseil.»
-– A l'appel de son nom, chaque député lève la main droite et dit : «Je le promets.»
+vous croirez le plus honnête et le plus propre à l'emploi dont il s'agira ; de ne pas divulguer les faits dont vous aurez
+connaissance dans l'exercice de vos fonctions et qui ne doivent se révéler, si ce n'est en temps et lieu convenables ;
+enfin, de n'excéder jamais les attributions que la Constitution donne au Grand Conseil."
+A l'appel de son nom, chaque député lève la main droite et dit : "Je le promets."
 3
-
 Les membres absents à la cérémonie d'installation solennisent la promesse de la même manière à la première séance à
 laquelle ils assistent. Ils peuvent aussi être assermentés par le Bureau seul.
 4
 
-Dans la formule du serment, les mots «aux principes de la religion» sont supprimés pour le député qui en fait la demande
+Dans la formule du serment, les mots "aux principes de la religion" sont supprimés pour le député qui en fait la demande
 écrite.
 
 Chapitre III
@@ -127,16 +125,18 @@ Art. 8
 Obligation de signaler les liens d'intérêts
 1
 En entrant au Grand Conseil, chaque député indique au Secrétariat général :
-a. ses activités professionnelles;
-b. les fonctions qu'il assume au sein d'organes d'administration, de direction et de surveillance de fondations, de
-sociétés, d'associations ou d'établissements importants, suisses ou étrangers, de droit privé ou de droit public;
+a.
+b.
+
+ses activités professionnelles ;
+les fonctions qu'il assume au sein d'organes d'administration, de direction et de surveillance de fondations, de
+sociétés, d'associations ou d'établissements importants, suisses ou étrangers, de droit privé ou de droit public ;
 c. les fonctions permanentes de direction qu'il assume pour le compte de groupes d'intérêts importants, suisses ou
-étrangers;
+étrangers ;
 d. les fonctions qu'il assume au sein de commissions ou d'autres organes de la Confédération, de l'Etat et des
-communes vaudoises;
+communes vaudoises ;
 e. les fonctions politiques importantes qu'il exerce.
 2
-
 Les modifications intervenues sont communiquées d'office au Secrétariat général, au moins au début de chaque année
 civile.
 3
@@ -144,7 +144,7 @@ civile.
 Le secret professionnel est réservé.
 
 Art. 9
-Publication et registre des liens d' intérêts
+Publication et registre des liens d'intérêts
 1
 Le Bureau tient à jour le registre des indications mentionnées à l'article 8. Celui-ci est public.
 2
@@ -152,65 +152,80 @@ Le Bureau tient à jour le registre des indications mentionnées à l'article 8.
 Les députés qui ont des intérêts personnels et directs dans un objet traité par le Grand Conseil sont tenus de les signaler
 quand ils s'expriment à son sujet lors d'une séance du Grand Conseil ou d'une de ses commissions.
 Art. 10
-Droit à l'information des députés
+Droit à l'information des députés 7
 1
-Tout député dispose de l'information nécessaire à l'exercice de son mandat parlementaire. Au sein de l'ordre exécutif, la
-compétence de renseigner les députés est déterminée par le Conseil d'Etat par voie d'arrêté A.
+Tout député est en droit d'obtenir du Conseil d'Etat les informations utiles à l'exercice de son mandat parlementaire. Il
+peut également obtenir les renseignements de nature technique directement des collaborateurs de l'administration. En cas de
+doute, le collaborateur en avise sa hiérarchie qui, si ce dernier n'est pas autorisé à donner les renseignements demandés,
+désignera la ou les personnes chargées de le faire.
+1bis
+
+En cas de refus opposé par un collaborateur de l'administration, le député s'adresse au chef de service, qui désignera la
+ou les personnes chargées de donner les informations.
 2
 
 Un député peut se voir refuser les informations suivantes :
-– les documents internes sur lesquels le Conseil d'Etat s'est directement fondé pour prendre une décision;
-– les informations qui relèvent de la sécurité de l'Etat;
-– les informations qui doivent rester confidentielles pour des motifs prépondérants tenant à la protection de la
+–
+–
+–
+
+les documents internes sur lesquels le Conseil d'Etat s'est directement fondé pour prendre une décision ;
+les informations qui relèvent de la sécurité de l'Etat ;
+les informations qui doivent rester confidentielles pour des motifs prépondérants tenant à la protection de la
 personnalité ou d'un secret protégé par la loi.
-
 3
-
-En cas de divergence entre un député et le Conseil d'Etat quant à l'étendue du droit à l'information, le député peut saisir le
-Bureau, qui conduit la médiation entre le député et le Conseil d'Etat.
+En cas de refus fondé sur l'alinéa 1 ou 2, le Conseil d'Etat adresse une détermination écrite et motivée au député. Celui-ci
+peut alors saisir le Bureau, qui conduit la médiation entre le député et le Conseil d'Etat.
 4
 
-Le Bureau statue définitivement lorsqu'un député et le Conseil d'Etat sont en désaccord sur l'utilité de disposer d'une
-information pour l'exercice du mandat parlementaire.
+Dans le cadre de sa médiation, le Bureau entend le député et le Conseil d'Etat. Il a accès à tous les documents du Conseil
+d'Etat et de l'administration cantonale qui sont utiles à la médiation.
 5
 
-Le Conseil d'Etat peut présenter un rapport plutôt que d'ouvrir ses dossiers si, fondé sur l'alinéa 2, il est en désaccord avec
-un député sur son droit à être informé et si la médiation du Bureau reste sans succès.
+En cas d'échec de la médiation, le Bureau statue définitivement si le refus du Conseil d'Etat est fondé sur l'alinéa premier.
+Si le refus est fondé sur l'alinéa 2, le Conseil d'Etat peut soit signifier au député le maintien de son refus ou lui présenter un
+rapport.
 6
 
-Pour préparer sa médiation, le Bureau peut consulter tous dossiers utiles du Conseil d'Etat et de l'administration cantonale.
+Les dispositions particulières relatives au droit à l'information des commissions sont réservées.
 
-Art. 11
-Droit à l'information des commissions et de leurs membres
-1
-L'article 10 de la présente loi régit le droit à l'information des commissions et de leurs membres sous réserve des
-dispositions particulières de la présente loi ou d'autres lois.
+Art. 11 7
 
-171.01
-
-Parlement
+…
 
 Art. 12
-Secret de fonction
+Secret de fonction 7
 1
 Les députés sont soumis au secret de fonction en leur qualité de député et de membre de commission.
 2
 
 A ce titre, ils doivent traiter de manière confidentielle tout fait ou renseignement dont ils ont eu connaissance dans
 l'exercice de leur mandat et dont la divulgation :
-a. est limitée en vertu de la loi ou d'une décision de l'autorité compétente;
-b. pourrait léser un intérêt public ou privé prépondérant ou les droits de la personnalité;
-c. interférerait dans une procédure en cours;
+a.
+
+est limitée en vertu de la loi ou d'une décision de l'autorité compétente ;
+
+171.01
+
+Parlement
+
+b. pourrait léser un intérêt public ou privé prépondérant ou les droits de la personnalité ;
+c. interférerait dans une procédure en cours ;
 d. est prohibée en vertu du huis clos prononcé par le Grand Conseil.
+2bis
+Les députés qui, à titre personnel ou en tant que membres du Bureau ou d'une commission, ont connaissance
+d'informations visées par l'article 10, alinéa 2 de la présente loi, ne peuvent les communiquer à d'autres députés ou à des
+tiers.
 3
 
-Lorsqu'il constate que des faits couverts par le secret de fonction ont été divulgués, le Bureau ordonne sans délai une
-enquête. La procédure est fixée par le règlement A.
+Lorsqu'il constate que des faits couverts par le secret de fonction ont été divulgués, le Bureau saisit l'autorité pénale
+compétente.
 Art. 13
-Secret de fonction des commissions et de leurs membres
+Secret de fonction des commissions et de leurs membres 7
 1
-L'article 12 de la présente loi régit le secret de fonction des commissions et de leurs membres sous réserve des alinéas 2, 3
-et 4 ci-dessous.
+L'article 12, alinéa 3 de la présente loi est applicable sans réserve au secret de fonction des commissions. Pour le surplus,
+l'article 12 de la présente loi régit le secret de fonction des commissions et de leurs membres sous réserve des alinéas 2, 3,
+4 et 5 ci-dessous.
 2
 
 Les commissions peuvent décider que tout ou partie de leurs travaux sont confidentiels, notamment pour le bon exercice
@@ -221,6 +236,10 @@ Les documents de travail des commissions, de même que tous documents ou renseig
 cadre de leur mandat, ne sont pas confidentiels, sauf indication contraire de leurs auteurs. Dans ce dernier cas, les
 documents ou renseignements confidentiels ne peuvent être communiqués ou leur contenu révélé qu'à des membres du
 Grand Conseil avec l'autorisation de la commission.
+3bis
+
+Les renseignements obtenus par les commissions en matière de gestion et de finances sont confidentiels. Ils ne peuvent
+être communiqués à des députés non membres des commissions qu'avec l'autorisation de ces dernières.
 4
 
 Tous les documents destinés à reproduire ou résumer les déclarations ou propos tenus en commission, telles que les notes
@@ -228,8 +247,8 @@ de séances, sont confidentiels ; de tels documents ne peuvent être transmis qu
 fonction, aux conditions et dans les limites fixées par le règlement A.
 5
 
-Le secret de fonction des commissions d'enquête parlementaires et de leurs membres est régi par l'article 76, alinéas 2 et 3
-de la présente loi.
+Le secret de fonction des commissions d'enquête parlementaires et de leurs membres est régi par l'article 76 de la présente
+loi.
 Art. 14
 Immunité 3
 1
@@ -333,8 +352,11 @@ Art. 20
 Indemnités aux groupes politiques
 1
 Chaque groupe politique reçoit une fois par an une somme comprenant :
-– un montant égal pour tous les groupes;
-– un montant au prorata du nombre de députés du groupe.
+–
+–
+
+un montant égal pour tous les groupes ;
+un montant au prorata du nombre de députés du groupe.
 
 Chapitre IV
 
@@ -351,7 +373,7 @@ Le Bureau, représentatif des forces politiques du Grand Conseil, est composé d
 les deux vice-présidents.
 2
 
-Le secrétaire général participe aux séances avec voix consultative; le chancelier peut être invité.
+Le secrétaire général participe aux séances avec voix consultative ; le chancelier peut être invité.
 
 3
 
@@ -368,7 +390,7 @@ Le président et les deux vice-présidents, membres du Bureau, exercent leurs fo
 l'issue de son année présidentielle, le président est réputé démissionnaire du Bureau.
 3
 
-L'élection des membres du Bureau a lieu au scrutin de liste; l'élection chaque année du président et des deux
+L'élection des membres du Bureau a lieu au scrutin de liste ; l'élection chaque année du président et des deux
 vice-présidents au scrutin individuel.
 4
 
@@ -394,7 +416,7 @@ Attributions 3
 Le Bureau veille au bon déroulement des travaux du Grand Conseil.
 2
 
-Il contrôle le fonctionnement du secrétariat général. Le secrétaire général lui est subordonné, par l'intermédiaire du
+Il contrôle le fonctionnement du Secrétariat général. Le secrétaire général lui est subordonné, par l'intermédiaire du
 président du Grand Conseil.
 3
 
@@ -437,19 +459,23 @@ SECTION II
 PRÉSIDENCE
 
 Art. 26
-Attribution
+Attributions
 1
 Le président du Grand Conseil :
-a. veille à l'observation de la présente loi;
-b. dirige les débats du Grand Conseil et les travaux du Bureau;
-c. représente le Grand Conseil dans les manifestations ou réceptions officielles ou protocolaires;
-d. fixe, après concertation avec le Bureau et le Conseil d'Etat, la date des séances et la liste des matières qui seront
-mises en délibération;
-e. établit l'ordre du jour, après concertation avec le Conseil d'Etat;
-f. assure l'ordre et la sécurité dans la salle avec l'appui des huissiers et de la police cantonale;
+a.
+b.
+c.
+d.
+
+veille à l'observation de la présente loi ;
+dirige les débats du Grand Conseil et les travaux du Bureau ;
+représente le Grand Conseil dans les manifestations ou réceptions officielles ou protocolaires ;
+fixe, après concertation avec le Bureau et le Conseil d'Etat, la date des séances et la liste des matières qui seront
+mises en délibération ;
+e. établit l'ordre du jour, après concertation avec le Conseil d'Etat ;
+f. assure l'ordre et la sécurité dans la salle avec l'appui des huissiers et de la police cantonale ;
 g. signe les pièces officielles.
 2
-
 Le président prend part aux votes qui ont lieu au scrutin secret. Dans les autres cas, il ne donne sa voix qu'en cas d'égalité
 des suffrages, pour déterminer la majorité.
 
@@ -491,10 +517,10 @@ vacance, un successeur est désigné jusqu'à la fin de la période en cours.
 La désignation est nominative et intervient à la majorité absolue au premier tour, relative, au second.
 
 Art. 31
-Statut du secrétaire général
+Statut du secrétaire général 7
 1
-La loi sur le personnel Aest applicable au secrétaire général du Grand Conseil, sous réserve des dispositions particulières
-prévues par la présente loi.
+La loi sur le personnel Aest applicable par analogie au secrétaire général du Grand Conseil, sous réserve des dispositions
+particulières prévues par la présente loi.
 
 SECTION IV
 
@@ -546,7 +572,7 @@ SECTION VI
 BUDGET DU GRAND CONSEIL
 
 Art. 35
-Budget, investissement personnel
+Budget, investissement, personnel 7
 1
 Le Grand Conseil dispose pour ses besoins propres de ressources financières inscrites au budget.
 2
@@ -571,9 +597,9 @@ La possibilité pour le Bureau de proposer des crédits d'investissement est ré
 
 7
 
-Après consultation du Conseil d'Etat, le Bureau du Grand Conseil se détermine sur les ressources en personnel nécessaires
-au Secrétariat général du Grand Conseil et propose le budget correspondant. Il fixe l'effectif du personnel du service en
-concertation avec le Conseil d'Etat.
+Sur proposition du secrétaire général et après consultation du Conseil d'Etat, le Bureau fixe l'effectif du personnel et les
+moyens à disposition du Secrétariat général pour accomplir ses missions. Il propose le budget correspondant au Grand
+Conseil.
 Art. 36
 Crédits supplémentaires au budget du Grand Conseil
 1
@@ -601,27 +627,27 @@ SECTION I
 GÉNÉRALITÉS
 
 Art. 37
-Type de commissions
+Type de commissions 7
 1
 Il existe, au sein du Grand Conseil, différents types de commissions. Il s'agit des commissions de surveillance,
-thématiques ou extraordinaires. Il est en outre institué une commission de rédaction.
+thématiques ou ad hoc. Il est en outre institué une commission de rédaction.
 2
 
 Dans des cas exceptionnels, une commission d'enquête parlementaire peut être instituée.
 
 Art. 38
-Tâches générales des commissions
+Tâches générales des commissions 7
 1
 Les Commissions de gestion et des finances sont des commissions de surveillance.
 2
 
-Les commissions thématiques et extraordinaires préavisent sur les divers actes législatifs, les rapports, les motions et les
-postulats. Exceptionnellement, le Grand Conseil peut charger de cette tâche l'une des commissions en matière de gestion et
-de finances.
+Les commissions thématiques et ad hoc préavisent sur les divers actes législatifs, les rapports, les motions et les postulats.
+Exceptionnellement, le Grand Conseil peut charger de cette tâche l'une des commissions en matière de gestion et de
+finances.
 3
 
-En outre, elles exécutent les mandats que le Bureau du Grand Conseil leur confie en vertu de l'article 133 de la présente
-loi aux fins d'élaborer un projet de loi ou de décret requis par une initiative législative.
+En outre, elles exécutent les mandats que le Bureau du Grand Conseil leur confie en vertu de l'article 126a de la présente
+loi aux fins d'élaborer un projet de loi ou de décret requis par une motion.
 4
 
 Le traitement des pétitions et des grâces est confié à une commission de type thématique et est régi par les dispositions
@@ -632,12 +658,33 @@ particulières de la présente loi.
 Parlement
 
 Art. 39
-Moyens généraux des commissions
+Moyens généraux des commissions 7
 1
-Dans les limites de l'article 10 de la présente loi, les commissions mentionnées à l'article 38 peuvent, dans le cadre de
-l'exécution de leur mission, solliciter toutes informations des départements ou avis de tiers qui sont utiles à leurs travaux et,
-le cas échéant, mandater des experts. Dans ce dernier cas, le chef du département intéressé est préalablement entendu et
-l'accord du Bureau du Grand Conseil requis.
+Les commissions mentionnées à l'article 38 sont en droit d'obtenir du Conseil d'Etat les informations utiles à
+l'accomplissement de leur mission. Elles peuvent également obtenir les renseignements de nature technique directement des
+collaborateurs de l'administration ou, par l'intermédiaire du Conseil d'Etat, des personnes exerçant des tâches publiques
+déléguées par l'Etat. En cas de doute, le collaborateur en avise sa hiérarchie qui, si ce dernier n'est pas autorisé à donner les
+renseignements demandés, désignera la ou les personnes chargées de le faire.
+2
+
+En cas de refus opposé par un collaborateur de l'administration, les commissions s'adressent au chef de service, qui
+désignera la ou les personnes chargées de donner les informations.
+3
+
+Dans les cas prévus à l'article 10, alinéa 2, le Conseil d'Etat peut refuser des informations aux commissions.
+
+4
+
+En cas de refus du Conseil d'Etat ou de la personne requise de fournir des informations aux commissions, l'article 10,
+alinéas 3 à 5 est applicable par analogie.
+5
+
+Avec l'accord du Bureau et après avoir entendu le chef du département concerné, les commissions peuvent mandater des
+experts.
+6
+
+Les moyens des commissions de surveillance sont réservés.
+
 Art. 40
 Vote du président
 1
@@ -659,7 +706,7 @@ Art. 43
 Participation du Conseil d'Etat et du chancelier d'Etat
 1
 Sous réserve de dispositions particulières ci-après, les membres du Conseil d'Etat assistent, à titre consultatif, aux séances
-des commissions traitant d'objets relevant de leur département; ils peuvent être accompagnés par des collaborateurs de
+des commissions traitant d'objets relevant de leur département ; ils peuvent être accompagnés par des collaborateurs de
 l'administration. Le chancelier d'Etat peut également assister aux séances.
 2
 
@@ -677,7 +724,7 @@ l'ordre du jour, sous réserve de l'article 84, alinéa 2. Dans ce dernier cas, 
 2
 
 Cinq jours au moins avant les débats portant sur l'objet, le rapport écrit de la commission est distribué aux députés.
-Exceptionnellement, le rapport peut être présenté oralement, avec l'autorisation du Bureau; toutefois, les conclusions du
+Exceptionnellement, le rapport peut être présenté oralement, avec l'autorisation du Bureau ; toutefois, les conclusions du
 rapport doivent toujours être écrites et distribuées.
 3
 
@@ -707,6 +754,10 @@ Elles sont élues par le Grand Conseil lors de la première réunion de chaque l
 
 Les groupes politiques doivent y être représentés.
 
+171.01
+
+L. Grand Conseil
+
 Art. 47
 Nominations
 1
@@ -721,44 +772,88 @@ Réunion des présidents
 1
 Chaque fois qu'il l'estime nécessaire, mais une fois par an au moins, le Bureau réunit la conférence des présidents des
 commissions en matière de gestion et de finances et thématiques pour organiser et coordonner leurs travaux.
-
-171.01
-
-L. Grand Conseil
-
-Art. 49
-Présence du Conseil d'Etat
+Présence du Conseil d'Etat 7
+a) En général
 1
 Les membres du Conseil d'Etat n'assistent aux séances des commissions en matière de gestion et de finances que s'ils y
-sont appelés.
-2
+sont appelés. Cette règle s'applique aux commissions thématiques mandatées par les commissions de surveillance, dans
+l'exercice dudit mandat.
+Art. 49
 
-A leur demande, ils peuvent être présents lors de la discussion de la gestion, du budget et des comptes de leur
-département.
-Art. 50
-Moyens
-1
-Les commissions en matière de gestion et de finances ont le droit, dans le cadre de leur mandat, de procéder à toutes les
-investigations qu'elles jugent utiles, dans les départements et services, dans les établissements administrés par l'Etat et
-auprès des personnes physiques ou morales bénéficiaires de subventions.
 2
-
-Après avoir informé le Bureau du Grand Conseil et le Conseil d'Etat, elles peuvent confier une mission à une commission
-thématique. Elles peuvent également mandater directement le Contrôle cantonal des finances, conformément aux
-dispositions de la loi sur les finances A.
-3
 
 Si, durant leur activité, elles traitent d'affaires importantes ou découvrent des éléments importants, elles doivent entendre
-le chef du département intéressé avant de clore leurs travaux.
+le chef de département intéressé avant de clore leurs travaux.
+b) Commission de gestion 7
+Art. 49a
+1
+A leur demande, les membres du Conseil d'Etat sont entendus avant la rédaction finale du rapport de gestion.
+c) Commission des finances 7
+Art. 49b
+1
+Le chef du département en charge des finances assiste aux séances de la Commission des finances sur les objets relevant
+de la compétence de cette dernière en vertu de la loi sur les finances.
+2
+
+A leur demande, les membres du Conseil d'Etat peuvent être présents lors de la discussion du budget, des comptes et des
+crédits supplémentaires de leur département.
+3
+
+Avant les délibérations finales sur les recommandations de la commission et les votes y relatifs, la commission peut
+demander à siéger temporairement hors la présence des membres du Conseil d'Etat ou de leurs collaborateurs.
 4
 
-Elles sont saisies de tous les rapports du Contrôle cantonal des finances et de la Cour des comptes.
+L'article 43 est applicable aux autres objets traités par la Commission des finances.
 
+Art. 50
+Droit à l'information et moyens 7
+1
+Les commissions en matière de gestion et de finances ont le droit, dans le cadre de leur mandat, de procéder à toutes les
+investigations, et notamment aux auditions, qu'elles jugent utiles.
+2
+
+A cette fin, elles sont en droit d'obtenir du Conseil d'Etat, ou de l'administration cantonale ou des personnes exerçant des
+tâches publiques déléguées par l'Etat, les informations utiles à l'accomplissement de leur mission.
+3
+
+Lorsqu'elles s'adressent directement à l'administration cantonale ou à des personnes exerçant des tâches publiques
+déléguées par l'Etat, elles en informent au préalable le chef du département concerné. Celui-ci peut demander à être
+entendu avant que les commissions ne procèdent à l'investigation envisagée et, exceptionnellement, à y participer, sous
+réserve des visites-surprises.
+4
+
+L'article 10, alinéas 2 à 6 est applicable aux commissions en matière de gestion et de finances.
+
+5
+
+Après en avoir informé le Bureau et le Conseil d'Etat, les commissions en matière de gestion et de finances peuvent en
+outre :
+–
+
+mandater directement le Contrôle cantonal des finances, conformément aux dispositions de la loi sur les
+finances A ;
+– confier une mission à une commission thématique ;
+– mandater des experts, l'accord du Bureau étant requis dans ce cas ;
+– demander des renseignements à des tiers ; la législation sur la procédure civile relative au refus de témoigner
+est applicable par analogie.
+6
+Lorsque l'obtention d'informations visées par l'article 10, alinéa 2 de la présente loi est indispensable à l'exercice de leurs
+missions, les commissions de gestion et de finances désignent des délégations habilitées à obtenir ces informations du
+Conseil d'Etat. Ce dernier détermine la forme de la communication en fonction de la nature des informations requises.
+7
+
+Les commissions en matière de gestion et de finances sont saisies de tous les rapports du Contrôle cantonal des finances et
+de la Cour des comptes.
 Art. 51
 Interférences
 1
 Sauf urgence, avant de prendre une décision relevant de leurs attributions et relative au domaine particulier d'une autre
 commission, les commissions en matière de gestion et de finances consultent la commission concernée.
+
+171.01
+
+Parlement
+
 Art. 52
 Observations sur la gestion et sur les comptes
 1
@@ -784,13 +879,14 @@ Rapport sur la gestion et les comptes - Rapports spécifiques
 1
 Les commissions de surveillance établissent chacune un rapport annuel, qui sont communiqués aux députés et au Conseil
 d'Etat dans des délais permettant :
-– aux membres du Grand Conseil d'en prendre connaissance et de les traiter lors des séances des groupes
-politiques;
+–
+
+aux membres du Grand Conseil d'en prendre connaissance et de les traiter lors des séances des groupes
+politiques ;
 – au Conseil d'Etat d'en prendre connaissance et d'adresser aux députés ses réponses aux observations dans des
 délais permettant à ces derniers d'en prendre connaissance et de les traiter lors des séances des groupes
 politiques.
 2
-
 Les commissions en matière de gestion et de finances établissent également des rapports spécifiques chaque fois que le
 Grand Conseil leur confie des mandats particuliers dans le cadre de leur mission.
 3
@@ -798,30 +894,34 @@ Grand Conseil leur confie des mandats particuliers dans le cadre de leur mission
 Elles peuvent établir de tels rapports de leur propre initiative dans le cadre de leur mission, après en avoir informé le
 Conseil d'Etat.
 
-171.01
-
-Parlement
-
 Sous-section II
 
 Commission de gestion
 
 Art. 54
-Compétences
+Compétences 6
 1
 La Commission de gestion :
-– examine la gestion actuelle et passée du Conseil d'Etat et par son intermédiaire celle du Tribunal cantonal, ainsi
-que celle du Secrétariat général du Grand Conseil; elle accorde une grande importance à la détection précoce
-des problèmes;
-– présente au Grand Conseil un rapport sur la gestion de l'année précédente et, cas échéant, sur des faits de
-l'année en cours dans la mesure où ils sont en relation avec la gestion de l'année précédente;
-– contrôle l'application des lois et l'exécution des interventions parlementaires adoptées;
-– contrôle l'efficacité et l'efficience de l'administration cantonale et des mesures qu'elle a prises;
-– contrôle la mise en oeuvre des objectifs stratégiques et financiers que le Conseil d'Etat a fixés aux
-participations de l'Etat;
-– examine le rapport annuel du Conseil d'Etat et vérifie s'il a été tenu compte des observations précédemment
-présentées;
-– exécute les mandats spécifiques que le Grand Conseil lui confie.
+–
+–
+–
+–
+–
+–
+–
+
+examine la gestion actuelle et passée du Conseil d'Etat, ainsi que celle du Secrétariat général du Grand
+Conseil ; elle accorde une grande importance à la détection précoce des problèmes ;
+présente au Grand Conseil un rapport sur la gestion de l'année précédente et, cas échéant, sur des faits de
+l'année en cours dans la mesure où ils sont en relation avec la gestion de l'année précédente ;
+contrôle l'application des lois et l'exécution des interventions parlementaires adoptées ;
+contrôle l'efficacité et l'efficience de l'administration cantonale et des mesures qu'elle a prises ;
+contrôle la mise en oeuvre des objectifs stratégiques et financiers que le Conseil d'Etat a fixés aux
+participations de l'Etat ;
+examine le rapport annuel du Conseil d'Etat et vérifie s'il a été tenu compte des observations précédemment
+présentées ;
+exécute les mandats spécifiques que le Grand Conseil lui confie.
+
 Art. 55
 Communication
 1
@@ -843,13 +943,23 @@ Art. 56
 Compétence
 1
 La Commission des finances exerce ses compétences propres conformément à la loi sur les finances A. Notamment, elle :
-– préavise sur le budget, la planification financière, le rapport sur l'endettement, les crédits supplémentaires, les
+–
+–
+–
+–
+
+préavise sur le budget, la planification financière, le rapport sur l'endettement, les crédits supplémentaires, les
 comptes de l'Etat, les plafonds d'emprunts, la loi annuelle d'impôt et, le cas échéant, sur les propositions de
 mesures d'assainissement, conformément à l'article 165 de la Constitution cantonale B;
-– est un organe consultatif et de préavis; elle peut être consultée par le Conseil d'Etat ou l'un de ses membres sur
-toute proposition ayant des conséquences financières;
-– s'assure qu'il a été tenu compte des observations présentées précédemment;
-– exécute les mandats spécifiques que le Grand Conseil lui confie.
+est un organe consultatif et de préavis ; elle peut être consultée par le Conseil d'Etat ou l'un de ses membres sur
+toute proposition ayant des conséquences financières ;
+s'assure qu'il a été tenu compte des observations présentées précédemment ;
+exécute les mandats spécifiques que le Grand Conseil lui confie.
+
+171.01
+
+L. Grand Conseil
+
 Art. 56a 2
 1
 
@@ -875,6 +985,31 @@ La Commission des finances informe régulièrement le Grand Conseil des décisio
 
 L'article 55 est applicable par analogie.
 
+SECTION IIBIS
+
+COMMISSION DE HAUTE SURVEILLANCE 6
+
+Art. 58a
+Commission de haute surveillance 6
+1
+La Commission de haute surveillance est chargée d'exercer pour le Grand Conseil la haute surveillance sur le Tribunal
+cantonal.
+2
+
+La commission est composée de 7 membres, sans suppléants.
+
+3
+
+Pour le surplus, les articles 46 et 47 de la présente loi sont applicables à la composition, à l'élection et au fonctionnement
+de la Commission de haute surveillance.
+4
+
+Pour le surplus, les tâches et moyens de la Commission de haute surveillance sont définis par une loi spéciale.
+
+5
+
+Un député ne peut siéger à la fois dans la Commission de présentation et dans la Commission de haute surveillance.
+
 SECTION III
 
 COMMISSIONS THÉMATIQUES
@@ -890,11 +1025,6 @@ Parlement.
 
 La liste des commissions thématiques est arrêtée par le Grand Conseil au début de la législature et pour la durée de
 celle-ci. A titre exceptionnel, cette liste peut toutefois être modifiée en cours de législature.
-
-171.01
-
-L. Grand Conseil
-
 3
 
 Les membres des commissions thématiques sont nommés par le Grand Conseil, sur proposition des groupes politiques, au
@@ -922,15 +1052,19 @@ postulats et les initiatives portant sur les relations extérieures du canton.
 2
 
 Elle préavise en particulier :
+
 a. en matière d'exercice par le canton des droits réservés par les articles 141 et 160 de la Constitution fédérale A;
 b. sur le rapport annuel du Conseil d'Etat sur la politique extérieure du canton.
-
 3
-
 Elle peut être consultée par le Conseil d'Etat ou l'un de ses membres sur tout objet relatif aux relations extérieures du
 canton.
+
+171.01
+
+Parlement
+
 Art. 61
-Conclusion de traités et concordats
+Conclusion de traités et concordats 5
 1
 Avant de conclure ou d'amender un traité avec l'étranger ou une convention intercantonale auquel sont associés plusieurs
 cantons, et dont l'approbation ou la modification est soumise au référendum obligatoire ou facultatif, le Conseil d'Etat
@@ -966,13 +1100,13 @@ questions particulières.
 
 SECTION V
 
-COMMISSIONS EXTRAORDINAIRES
+COMMISSIONS AD HOC
 
 Art. 64
-Composition, compétence, convocation
+Composition, compétence, convocation 7
 1
-Les commissions extraordinaires sont composées de cinq députés au moins désignés par le Bureau sur proposition des
-groupes politiques.
+Les commissions ad hoc sont composées de sept députés au moins désignés par le Bureau sur proposition des groupes
+politiques.
 2
 
 Elles traitent d'objets spécifiques qui ne sont pas transmis à des commissions thématiques ou de surveillance.
@@ -982,10 +1116,10 @@ Elles traitent d'objets spécifiques qui ne sont pas transmis à des commissions
 Elles sont convoquées par le premier membre désigné, qui fonctionne comme président rapporteur sauf décision contraire
 de la commission.
 Art. 65
-Dissolution
+Dissolution 7
 1
-Le mandat des commissions extraordinaires cesse de plein droit dès que le Grand Conseil a statué définitivement sur
-l'objet dont elles étaient saisies.
+Le mandat des commissions ad hoc cesse de plein droit dès que le Grand Conseil a statué définitivement sur l'objet dont
+elles étaient saisies.
 
 SECTION VI
 
@@ -996,17 +1130,18 @@ Commission de rédaction
 1
 Tout projet de loi ou de décret, une fois adopté définitivement, peut être soumis par le Bureau à une commission de
 rédaction qui en revoit uniquement l'ordonnance et la forme.
-
-171.01
-
-Parlement
 2
 
 Cette commission est composée :
-a. du rapporteur de majorité;
-b. de deux membres permanents désignés par le Bureau pour cinq ans au début de la législature;
-c. du chef du département concerné ou d'un de ses chefs de service;
-d. du secrétaire général du Grand Conseil.
+a.
+b.
+c.
+d.
+
+du rapporteur de majorité ;
+de deux membres permanents désignés par le Bureau pour cinq ans au début de la législature ;
+du chef du département concerné ou d'un de ses chefs de service ;
+du secrétaire général du Grand Conseil.
 
 SECTION VII
 
@@ -1031,6 +1166,11 @@ Constitution et désignation des membres
 La commission d'enquête est instituée sur requête de vingt députés, après que le Conseil d'Etat aura été entendu, par une
 décision du Grand Conseil qui en définit le mandat. Cette décision nécessite la majorité absolue des membres du Grand
 Conseil.
+
+171.01
+
+L. Grand Conseil
+
 2
 
 Les membres de la commission sont désignés par le Bureau sur proposition des groupes politiques qui doivent tous être
@@ -1088,11 +1228,6 @@ Art. 73
 Obligation de témoigner et de produire
 1
 Chacun est tenu de témoigner et de produire les documents requis.
-
-171.01
-
-L. Grand Conseil
-
 2
 
 Les conseillers d'Etat et les collaborateurs et collaboratrices de l'administration cantonale sont tenus de donner à la
@@ -1123,19 +1258,22 @@ commission d'enquête, sera puni conformément à l'article 307 du Code pénal s
 Celui qui, sans motif légal, refuse de faire une déclaration ou de remettre des documents encourra les sanctions prévues à
 l'article 292 du Code pénal suisse.
 Art. 76
-Secret de fonction
+Secret de fonction 7
 1
-Les conseillers d'Etat ainsi que les collaborateurs et collaboratrices de l'Etat concernés par les articles précédents sont
-libérés du secret de fonction pour les faits en rapport avec l'enquête menée.
-2
+L'article 12, alinéa 3 de la présente loi est applicable à la commission d'enquête et à ses membres.
 
-Les membres de la commission d'enquête sont tenus au secret de fonction en ce qui concerne les documents secrets et
-confidentiels qui ont été produits et les déclarations qui étaient soumises au secret de fonction en vertu de l'article 12.
-3
+171.01
+
+Parlement
+2
 
 S'il existe des indices sérieux qu'un membre de la commission a violé le secret de fonction, le Bureau peut le suspendre de
 la commission, après l'avoir entendu. Il pourvoit alors à son remplacement pour la durée de la suspension, et saisit le juge
 pénal.
+3
+
+Les personnes participant à l'enquête sont soumises au même secret de fonction que les membres de la commission.
+
 Art. 77
 Personnes concernées
 1
@@ -1183,23 +1321,18 @@ Art. 81
 Séances
 1
 Le Grand Conseil se réunit en principe en dehors des périodes de vacances scolaires :
-– en séances ordinaires hebdomadaires;
-– en séances supplémentaires s'il y a lieu;
-
-171.01
-
-Parlement
+– en séances ordinaires hebdomadaires ;
+– en séances supplémentaires s'il y a lieu.
 2
-
 En outre, il se réunit en séances extraordinaires si trente de ses membres ou le Conseil d'Etat le demandent, en indiquant
 l'objet de la convocation.
 Art. 82
-Convocation, liste des matières
+Convocation, liste des matières 7
 1
 Le Bureau convoque le Grand Conseil par voie officielle.
 2
 
-Le dernier vendredi de chaque mois, la liste de répartition des matières par commission est publiée.
+La liste de répartition des matières par commission fait l'objet d'une publication.
 
 Art. 83
 Jours de séance
@@ -1220,7 +1353,7 @@ Il peut être modifié par une décision souveraine du Grand Conseil.
 
 3
 
-Un député, soutenu par vingt autres, peut demander l'introduction, dans l'ordre du jour, d'une intervention personnelle; le
+Un député, soutenu par vingt autres, peut demander l'introduction, dans l'ordre du jour, d'une intervention personnelle ; le
 président choisit le moment de la journée pour lequel la parole est donnée au député. Son intervention, d'une durée
 maximale de trois minutes, ne donne pas lieu à un débat.
 Art. 85
@@ -1228,10 +1361,15 @@ Ouverture de la séance
 1
 A l'heure fixée dans la convocation, le président ouvre la séance. Il fait référence au serment. Il peut invoquer au nom du
 Grand Conseil la bénédiction divine sur les travaux de l'assemblée.
+
+171.01
+
+L. Grand Conseil
+
 Art. 86
-Liste de présence
+Présences des députés 7
 1
-Une liste de présence des députés est établie.
+Le Secrétariat général du Grand Conseil est chargé d'enregistrer les présences des députés.
 Art. 87
 Discipline
 1
@@ -1280,29 +1418,26 @@ une attaque personnelle.
 Par voie règlementaire, d'autres dispositions générales peuvent être prévues dans la stricte mesure nécessaire au bon
 déroulement et à l'efficacité des travaux de l'assemblée.
 Art. 91
-Motion d'ordre
+Motion d'ordre 7
 1
-Toute opération du Grand Conseil peut être interrompue par une motion d'ordre qui intéresse le débat sans toucher à son
-fond même.
+Toute opération du Grand Conseil peut être interrompue par une motion d'ordre.
 2
 
-La motion d'ordre peut viser au renvoi d'un vote ou au renvoi de l'objet en discussion à la commission qui l'a examiné ou
-au Conseil d'Etat pour informations complémentaires ou nouvelles propositions.
+La motion d'ordre n'est prise en considération que si elle est appuyée par vingt députés au moins.
+
 3
 
-Elle peut aussi être l'objet d'une demande de passer immédiatement au vote.
-
-171.01
+La motion d'ordre ne peut porter que sur des questions touchant à la procédure devant le Grand Conseil, à l'exclusion du
+fond des objets traités.
 4
 
-L. Grand Conseil
-
-Dans tous les cas, le représentant du Conseil d'Etat doit avoir pu s'exprimer avant le vote sur la motion d'ordre.
-
+Elle peut notamment viser au renvoi d'un vote ou au renvoi d'un objet en discussion à la commission qui l'a examiné ou au
+Conseil d'Etat pour informations complémentaires ou nouvelles propositions. Elle peut également viser à un nouveau vote
+sur un objet si le premier a été entaché d'un vice de procédure.
 5
 
-Cette motion d'ordre ne peut émaner que d'un député qui ne s'exprime plus sur le fond. Elle doit être mise immédiatement
-en discussion, et soumise au vote.
+Elle peut viser le passage immédiat au vote sur un objet. Dans ce cas, le représentant du Conseil d'Etat doit pouvoir
+s'exprimer sur le fond avant le vote sur la motion d'ordre.
 
 SECTION II
 
@@ -1334,6 +1469,10 @@ Tout projet de loi ou de décret fait l'objet d'un débat et d'un vote d'entrée
 2
 
 Si l'entrée en matière est refusée, le projet est rejeté.
+
+171.01
+
+Parlement
 
 Art. 95
 Premier débat
@@ -1383,12 +1522,12 @@ l'immunité parlementaire d'un député.
 Si le nombre des bulletins recueillis est supérieur à celui des bulletins délivrés, le vote est nul.
 
 Art. 100
-Deuxième débat
+Deuxième débat 7
 1
 Tout projet de révision constitutionnelle, de loi ou de décret doit faire l'objet de deux débats au moins.
 2
 
-Le deuxième débat ne peut avoir lieu avant la séance suivante, sauf décision contraire prise à une majorité des deux tiers
+Le deuxième débat ne peut avoir lieu avant la séance suivante, sauf décision contraire prise à une majorité des trois quarts
 présents.
 3
 
@@ -1399,14 +1538,10 @@ Il est voté séparément sur chaque article du projet adopté en premier débat
 Sauf décision contraire de l'assemblée, le président peut, le cas échéant, faire voter par chapitre.
 
 Art. 101
-Troisième débat
+Troisième débat 7
 1
-Un troisième débat, qui ne peut avoir lieu dans la même séance sauf décision contraire prise à une majorité des deux tiers
+Un troisième débat, qui ne peut avoir lieu dans la même séance sauf décision contraire prise à une majorité des trois quarts
 présents, est nécessaire lorsque des amendements ou des sous-amendements ont été présentés et admis en second débat.
-
-171.01
-
-Parlement
 2
 
 Dans ce cas, le vote porte exclusivement sur eux en opposition aux décisions correspondantes du premier débat. Aucun
@@ -1419,14 +1554,14 @@ l'assemblée se prononce à son sujet par un vote définitif.
 2
 
 La majorité absolue des membres du Grand Conseil est exigée pour l'adoption de :
-– toute loi ou décret entraînant une dépense d'investissement de plus de deux millions de francs ou une dépense
-annuelle de plus de 200 000 francs engagée pour dix ans et plus;
-– décrets accordant la garantie de l'Etat pour plus de deux millions de francs;
-– un budget de fonctionnement déficitaire;
+–
+
+toute loi ou décret entraînant une dépense d'investissement de plus de deux millions de francs ou une dépense
+annuelle de plus de 200'000 francs engagée pour dix ans et plus ;
+– décrets accordant la garantie de l'Etat pour plus de deux millions de francs ;
+– un budget de fonctionnement déficitaire ;
 – toute loi ou décret entraînant une dépense qui excède les propositions du Conseil d'Etat.
-
 3
-
 L'ordre du jour doit mentionner cette exigence.
 
 SECTION III
@@ -1442,6 +1577,11 @@ demande qui lui est présentée.
 
 La commission ou l'un de ses membres peuvent seuls proposer un décret de grâce si le préavis du Conseil d'Etat est
 négatif.
+
+171.01
+
+L. Grand Conseil
+
 3
 
 Le rapport de la commission est distribué à chaque député cinq jours au moins avant la décision sur la grâce. Il n'est pas lu
@@ -1472,7 +1612,7 @@ La décision du Grand Conseil est transmise sans délai au Conseil d'Etat pour e
 Art. 105
 Pétitions : principes
 1
-Le Grand Conseil examine les pétitions qui lui sont adressées; il est tenu d'y répondre (art. 31 Cst-VD A). Les pétitions
+Le Grand Conseil examine les pétitions qui lui sont adressées ; il est tenu d'y répondre (art. 31 Cst-VD A). Les pétitions
 sont traitées conformément aux dispositions qui suivent.
 2
 
@@ -1486,7 +1626,7 @@ Art. 106
 Annonce et examen préalable
 1
 Tout dépôt d'une pétition est annoncé lors de la prochaine séance du Grand Conseil. Dès cette annonce, les pétitions sont
-tenues à la disposition des députés au secrétariat du Grand Conseil.
+tenues à la disposition des députés au Secrétariat général du Grand Conseil.
 2
 
 Après examen par le Bureau, les pétitions conçues en termes inconvenants ou injurieux ne sont pas renvoyées à la
@@ -1496,10 +1636,9 @@ Traitement par la commission
 1
 Les pétitions retenues sont transmises à la commission chargée des pétitions. Celle-ci détermine l'objet de la pétition et
 arrête ses conclusions :
-– en recueillant tous renseignements utiles, notamment en sollicitant l'avis de l'autorité concernée;
+– en recueillant tous renseignements utiles, notamment en sollicitant l'avis de l'autorité concernée ;
 – en entendant en règle générale le ou les pétitionnaires ou leurs représentants.
 2
-
 Si la commission fait sienne la demande des pétitionnaires, elle recommande au Grand Conseil la prise en considération
 de la pétition.
 3
@@ -1507,11 +1646,6 @@ de la pétition.
 Si l'objet d'une pétition est de nature législative, la commission chargée des pétitions rapporte au Grand Conseil en
 proposant soit de prendre la pétition en considération, totale ou partielle, avec renvoi éventuel à une commission de
 surveillance ou thématique, soit de la classer purement ou simplement.
-
-171.01
-
-L. Grand Conseil
-
 4
 
 Si l'objet d'une pétition est d'une autre nature ou concerne notamment la gestion d'une autorité, cantonale ou communale,
@@ -1539,6 +1673,10 @@ considération.
 
 Une pétition peut être retirée par son auteur, jusqu'à sa prise en considération par le Grand Conseil.
 
+171.01
+
+Parlement
+
 Chapitre VIII
 
 Droits institutionnels des députés
@@ -1551,14 +1689,13 @@ Art. 109
 Interventions parlementaires
 1
 Les interventions parlementaires, déposées auprès du président du Grand Conseil, sont :
-– les questions, qui portent sur une compétence propre ou déléguée du Conseil d'Etat;
-– les interpellations et les déterminations, qui portent sur une compétence propre ou déléguée du Conseil d'Etat;
-– les postulats, qui portent sur une compétence propre ou déléguée du Conseil d'Etat;
-– les motions, qui touchent à une compétence propre du Grand Conseil;
-– les initiatives, qui touchent à une compétence propre du Grand Conseil;
+– les questions, qui portent sur une compétence propre ou déléguée du Conseil d'Etat ;
+– les interpellations et les déterminations, qui portent sur une compétence propre ou déléguée du Conseil d'Etat ;
+– les postulats, qui portent sur une compétence propre ou déléguée du Conseil d'Etat ;
+– les motions, qui touchent à une compétence propre du Grand Conseil ;
+– les initiatives, qui touchent à une compétence propre du Grand Conseil ;
 – les résolutions.
 2
-
 Chaque commission et chaque groupe peuvent être les auteurs d'interventions parlementaires. Dans ce cas, un membre est
 alors désigné par la commission ou par le groupe concerné pour représenter celle-ci ou celui-ci dans l'exercice des droits
 que la présente loi accorde aux auteurs des interventions parlementaires.
@@ -1608,30 +1745,26 @@ députés présents.
 
 Le règlement Afixe les modalités pratiques.
 
-171.01
-
-Parlement
-
 SECTION III
 
 SIMPLE QUESTION
 
 Art. 113
-Objet et forme de la question
+Objet et forme de la question 7
 1
 La simple question consiste en une demande de renseignement écrite sur un objet déterminé du Gouvernement ou de son
-administration.
+administration, ou sur des sujets d'actualité.
 Art. 114
-Réponse du Conseil d'Etat
+Réponse du Conseil d'Etat 7
 1
-Le Conseil d'Etat répond par écrit, dans le mois suivant la réception de la question.
+Le Conseil d'Etat répond par écrit, dans les quatre semaines suivant la réception de la question.
 2
 
 Le Conseil d'Etat peut charger un département de répondre à la question.
 
 3
 
-La réponse, précédée du texte intégral de la question, est envoyée aux députés; elle ne donne pas lieu à discussion.
+La réponse, précédée du texte intégral de la question, est envoyée aux députés ; elle ne donne pas lieu à discussion.
 
 SECTION IV
 
@@ -1642,6 +1775,11 @@ Objet de l'interpellation
 1
 L'interpellation consiste en une demande d'explications adressée au Conseil d'Etat sur un fait du Gouvernement ou de son
 administration.
+
+171.01
+
+L. Grand Conseil
+
 Art. 116
 Forme de l'interpellation
 1
@@ -1652,7 +1790,7 @@ Portée à l'ordre du jour, l'interpellation n'est développée que sur demande 
 demande, le développement consiste alors en une brève présentation des éléments principaux de l'interpellation.
 3
 
-Le Conseil d'Etat y répond dans un délai de trois mois au plus tard; est réservée la réponse donnée séance tenante et qui
+Le Conseil d'Etat y répond dans un délai de trois mois au plus tard ; est réservée la réponse donnée séance tenante et qui
 est lue. La parole est donnée à l'auteur puis la discussion est ouverte. Si l'interpellateur est d'accord, la réponse est tenue
 pour définitive.
 Art. 117
@@ -1679,78 +1817,101 @@ Objet
 Le postulat charge le Conseil d'Etat d'étudier l'opportunité de prendre une mesure ou de légiférer dans un domaine
 particulier, et de dresser un rapport. Un rapport peut aussi être demandé sur toute autre question.
 Art. 119
-Forme et effet
+Forme et effet 7
 1
 Motivé, le postulat expose la mesure souhaitée ou l'objet du rapport demandé.
 2
 
-Le postulat est traité par analogie selon la même procédure qu'une motion (art. 120, al. 3, 123 et 125).
+Sous réserve des alinéas qui suivent, les articles 120a à 122, 124 et 125 sont applicables au traitement du postulat.
 
 3
 
 Il n'a pas d'effet contraignant, si ce n'est l'obligation pour le Conseil d'Etat d'analyser une situation et de rédiger un
 rapport.
+4
+
+En cas de prise en considération, le Grand Conseil ne peut renvoyer le postulat qu'au Conseil d'Etat.
+
+5
+
+En cas de refus du rapport du Conseil d'Etat par le Grand Conseil, l'objet est renvoyé au Conseil d'Etat pour complément
+d'analyse et nouveau rapport, qui devient définitif.
 
 SECTION VI
 
 MOTION
+7
 
 Art. 120
-Forme et procédure
+Objet
 1
-La motion est une proposition soumise au Grand Conseil chargeant le Conseil d'Etat de présenter un projet de loi ou de
-décret. Elle est motivée et expose le sens de la législation souhaitée.
+La motion est une proposition soumise au Grand Conseil chargeant le Conseil d'Etat ou une commission parlementaire de
+présenter un projet de loi ou de décret. Elle est motivée et expose le sens de la législation souhaitée.
 2
 
-Sous réserve de l'article 121, la motion est adressée aux députés avant d'être mise à l'ordre du jour d'une prochaine séance.
-Lors du développement oral, l'auteur de la motion présente brièvement ses conclusions et une synthèse de ses arguments.
+…
+
 3
 
-Sur demande d'un député, le Grand Conseil peut décider d'un renvoi de la motion à l'examen d'une commission chargée de
-préaviser sur la prise en considération et le renvoi au Conseil d'Etat. L'alinéa 4 est réservé.
+…
+
 4
 
-Au terme de la discussion, le Grand Conseil décide soit de la prise en considération immédiate et du renvoi au Conseil
-d'Etat, éventuellement assorti d'un délai, soit du classement de la motion. Si, lors du vote conduisant au classement, vingt
-députés au moins ont soutenu la prise en considération, la motion est transmise à l'examen d'une commission.
+…
 
-171.01
-
-L. Grand Conseil
-
-Art. 121
-Renvoi immédiat à une commission
+Art. 120a
+Procédure 7
 1
-Si l'auteur de la motion le demande expressément dans son développement écrit et moyennant que celui-ci soit signé par
-au moins vingt députés, la motion est renvoyée directement à l'examen d'une commission chargée de préaviser sur la prise
-en considération et le renvoi au Conseil d'Etat.
+La motion est adressée aux députés avant d'être mise à l'ordre du jour d'une prochaine séance. Lors du développement
+oral, l'auteur de la motion présente brièvement ses conclusions et une synthèse de ses arguments.
+2
+
+Si l'auteur de la motion souhaite à titre exceptionnel que celle-ci soit traitée par une commission parlementaire après sa
+prise en considération, il doit l'indiquer expressément dans son développement écrit, adressé au président.
+Art. 121
+Renvoi immédiat à une commission 7
+1
+La motion est renvoyée à une commission chargée de préaviser sur sa prise en considération :
+a.
+
+si le motionnaire le demande expressément dans son développement écrit, qui doit alors être signé par vingt
+députés au moins ; dans ce cas, il n'y a pas de débat ;
+b. par décision du Grand Conseil à la demande d'un député ou du Conseil d'Etat.
+1bis
+Dans les autres cas, le Grand Conseil débat et statue immédiatement sur la prise en considération de la motion.
 2
 
 La décision par laquelle le Bureau charge une commission de l'examen et du préavis de cette motion est communiquée à
 tous les députés.
 Art. 122
-Commission
+Commission 7
 1
 L'auteur de la motion fait partie de droit de la commission, sauf si la motion est renvoyée à l'examen d'une commission
-thématique dont il n'est pas membre; dans ce dernier cas, il est invité aux travaux de la commission avec voix consultative.
+thématique dont il n'est pas membre ; dans ce dernier cas, il est invité aux travaux de la commission avec voix consultative.
+
+171.01
+
+Parlement
 2
 
 La commission conclut :
-– à la prise en considération totale ou partielle de la motion, avec invitation au Conseil d'Etat à présenter,
-immédiatement en cas d'urgence, un projet de loi ou de décret dans le sens de la motion et éventuellement des
-conclusions du rapport;
-– à la non-prise en considération;
-– à la transformation de la motion en postulat.
 
+a. à la prise en considération totale ou partielle de la motion ;
+b. à la non-prise en considération ;
+c. à la transformation de la motion en postulat.
+3
+Si l'auteur de la motion a requis son traitement par une commission parlementaire, la commission doit, si elle conclut à la
+prise en considération, également indiquer si elle préavise en faveur d'un renvoi au Conseil d'Etat ou à titre exceptionnel à
+une commission, conformément à l'article 126a.
 Art. 123
-Transformation en postulat
+Transformation en postulat 7
 1
 Sur proposition d'un député, de la commission ou du Conseil d'Etat, le Grand Conseil peut, jusqu'à sa prise en
 considération, transformer une motion en un postulat.
 2
 
 Une telle transformation est subordonnée à l'accord de l'auteur de la motion lorsqu'elle précède le renvoi en commission
-ou le renvoi direct au Conseil d'Etat.
+pour examen ou le renvoi direct au Conseil d'Etat ou à titre exceptionnel à une commission après sa prise en considération.
 3
 
 L'auteur de la motion peut transformer celle-ci en un postulat jusqu'à la décision sur la prise en considération. Toutefois,
@@ -1760,85 +1921,99 @@ Retrait
 1
 L'auteur de la motion peut la retirer jusqu'au moment où le Grand Conseil prend sa décision sur sa prise en considération.
 Art. 125
-Prise en considération
+Prise en considération 7
 1
 Lorsqu'il statue sur la prise en considération, le Grand Conseil peut :
-– prendre la motion en considération, totalement ou partiellement;
-– ne pas prendre la motion en considération;
+– prendre la motion en considération, totalement ou partiellement ;
+– ne pas prendre la motion en considération ;
 – fixer un délai particulier pour la réponse.
 2
-
-Dans tous les cas, l'article 110 de la présente loi est réservé.
-
+Lorsqu'il prend la motion en considération, le Grand Conseil décide s'il la renvoie au Conseil d'Etat ou à titre exceptionnel
+à une commission, si l'auteur a requis expressément cette dernière possibilité.
 Art. 126
-Effet d'une motion renvoyée au Conseil d'Etat
+Effet d'une motion renvoyée au Conseil d'Etat 7
 1
 Une fois acceptée, la motion est impérative pour le Conseil d'Etat, qui doit présenter un projet de loi ou de décret dans le
 sens demandé.
 2
 
-Le Conseil d'Etat peut accompagner celui-ci d'un contre-projet, auquel cas la procédure de l'article 128 As'applique.
+Le Conseil d'Etat peut accompagner celui-ci d'un contre-projet, auquel cas la procédure de l'article 132 s'applique.
+
+Art. 126a
+Procédure de traitement de la motion par une commission 7
+1
+Lorsque la motion prise en considération est renvoyée à une commission, le Bureau du Grand Conseil met en oeuvre cette
+dernière.
+2
+
+La commission est chargée de présenter directement au Grand Conseil dans le délai fixé par ce dernier un rapport et un
+projet de loi ou de décret. Elle dispose à cet effet des appuis techniques nécessaires qui peuvent lui être fournis, notamment
+par l'administration, sous réserve, dans ce cas, d'un refus motivé du Conseil d'Etat. Elle requiert les avis extérieurs qui lui
+paraissent nécessaires.
+3
+
+La commission peut consulter les milieux intéressés sur son projet de loi ou de décret. Elle consulte d'office le Conseil
+d'Etat. Celui-ci remet son avis dans le délai fixé par la commission, qui est de deux mois au moins.
+4
+
+L'avis du Conseil d'Etat est transmis au Grand Conseil. Le cas échéant, le Conseil d'Etat peut adresser des déterminations
+complémentaires au Grand Conseil, en vue des débats.
 
 SECTION VII
 
 INITIATIVE
+7
 
 Art. 127
 Objet
 1
-L'initiative consiste à proposer un projet de loi, de décret ou de révision constitutionnelle partielle en vertu des articles
-101, 111 et 174 de la Constitution A.
+L'initiative consiste à :
+–
+–
+
+proposer un projet de loi, de décret ou de révision constitutionnelle partielle rédigé de toutes pièces ;
+proposer d'exercer le droit d'initiative du canton auprès de l'Assemblée fédérale (art. 134).
+
 Art. 128
-Procédure
+Procédure 7
 1
-Dans son développement écrit, adressé au président, l'auteur de l'initiative indique expressément s'il demande que l'objet
-soit traité selon la procédure applicable à la motion ou par le Grand Conseil conformément à l'article 111, alinéa 2 de la
-Constitution A.
-2
-
-L'initiative est adressée aux députés avant d'être mise à l'ordre du jour d'une prochaine séance. Au terme de la discussion,
-le Grand Conseil statue sur sa prise en considération ou décide s'il la renvoie à l'examen préalable d'une commission.
-Art. 129
-1
-
-Si l'auteur de l'initiative le demande expressément dans son développement écrit et moyennant que celui-ci soit signé par
-au moins dix députés, l'initiative est renvoyée directement à l'examen d'une commission chargée de préaviser sur la prise en
-considération et le renvoi au Conseil d'Etat ou à une commission.
-2
-
-La décision par laquelle le Bureau charge une commission de l'examen et du préavis de cette initiative est communiquée à
-tous les députés.
-
-171.01
-
-Parlement
-
-Art. 130
-Commission chargée de l'examen préalable de la prise en considération
-1
-L'article 122 règle le mode de procéder de la commission.
+Sous réserve des alinéas qui suivent, les articles 120a à 122, 124 et 125 sont applicables au traitement de l'initiative.
 2
 
 L'initiative ne peut être transformée en postulat.
 
-Art. 131
-Prise en considération
-1
-S'il prend en considération totalement ou partiellement l'initiative, le Grand Conseil décide entre les deux voies suivantes :
-– renvoyer l'objet au Conseil d'Etat;
-– traiter l'objet conformément à l'article 111, alinéa 2 de la Constitution Aet le transmettre à une commission.
+3
+
+En cas de prise en considération, le Grand Conseil ne peut renvoyer l'initiative à une commission.
+
+171.01
+
+L. Grand Conseil
+
+Art. 129 7
+
+…
+
+Art. 130 7
+
+…
+
+Art. 131 7
+
+…
+
 Art. 132
-Effet du renvoi au Conseil d'Etat
+Effet de la prise en considération 7
 1
-Lorsque l'initiative prise en considération est renvoyée au Conseil d'Etat, celui-ci en est saisi pour préavis dans le délai
-que fixe le Grand Conseil. Le projet ne peut cependant pas être transformé en postulat.
+Lorsque l'initiative est prise en considération, elle est renvoyée au Conseil d'Etat pour préavis dans le délai que fixe le
+Grand Conseil.
 2
 
 Le Conseil d'Etat peut, en même temps que son préavis, déposer un contre-projet à l'initiative ou proposer des
 amendements.
 3
 
-Le Grand Conseil se prononce définitivement sur le rapport d'une commission.
+L'initiative et le préavis du Conseil d'Etat sont soumis à une commission qui rapporte au Grand Conseil.
 
 4
 
@@ -1849,42 +2024,25 @@ celui-ci est, en vote final, refusé par le Grand Conseil, il est alors procéd�
 l'initiative.
 5
 
-L'auteur de l'initiative peut toujours le retirer jusqu'à son acceptation définitive. Un autre député, une commission ou un
-groupe peut déclarer le reprendre, auquel cas la procédure se poursuit purement et simplement.
-Art. 133
-Effet du renvoi à une commission
-1
-Lorsque l'initiative prise en considération est renvoyée à une commission, le Bureau du Grand Conseil met en oeuvre cette
-dernière.
-2
+L'auteur de l'initiative peut toujours la retirer jusqu'à son acceptation définitive. Un autre député, une commission ou un
+groupe peut déclarer la reprendre, auquel cas la procédure se poursuit.
+Art. 133 7
 
-La commission est chargée de présenter au Grand Conseil dans le délai fixé par ce dernier un rapport et un projet de loi ou
-de décret, le cas échéant en amendant le texte de l'initiative, ou en le rédigeant de manière précise et complète si celle-ci a
-été rédigée en termes généraux. Elle dispose à cet effet des appuis techniques nécessaires, qui peuvent lui être fournis,
-notamment par l'administration, sous réserve, dans ce cas, d'un refus motivé du Conseil d'Etat. Elle requiert les avis
-extérieurs qui lui paraissent nécessaires.
-3
+…
 
-La commission peut consulter les milieux intéressés sur son projet de loi ou de décret. Elle consulte d'office le Conseil
-d'Etat. Celui-ci remet son avis formel dans le délai fixé par cette dernière, qui est de deux mois au moins.
-4
-
-Au terme de ses travaux, la commission transmet au Grand Conseil un rapport et un projet de loi ou de décret. Le Grand
-Conseil est également nanti de l'avis formel du Conseil d'Etat. Le cas échéant, ce dernier peut adresser au Grand Conseil, en
-vue des débats, ses déterminations complémentaires.
 Art. 134
-Autres applications
+Initiative du canton auprès de l'Assemblée fédérale 7
 1
 La procédure prévue à l'article 132, alinéas 1 et 3 est applicable à l'exercice des droits attribués au Grand Conseil par
-l'article 109, alinéa 2 de la Constitution A, sous réserve des dispositions ci-après.
+l'article 109, alinéa 2 de la Constitution, sous réserve des dispositions ci-après.
 2
 
-Le projet de décret, accompagné de la détermination du Conseil d'Etat, est soumis à l'examen de la commission
-compétente.
+Le projet de décret, accompagné de la détermination du Conseil d'Etat, est soumis à l'examen d'une commission
+parlementaire.
 3
 
-Le Grand Conseil se prononce définitivement sur le rapport de la commission en un seul débat, par une décision non
-soumise à référendum.
+…
+
 Art. 135
 Droit de référendum fédéral
 1
@@ -1900,7 +2058,7 @@ SECTION VIII
 RÉSOLUTION
 
 Art. 136
-Objet et procédure
+Objet et procédure 7
 1
 Chaque député, chaque commission ou chaque groupe peut proposer au Grand Conseil de formuler une déclaration ou un
 voeu sous la forme d'une résolution, si vingt députés au moins les soutiennent. Elle est en relation avec un objet traité ou
@@ -1911,19 +2069,16 @@ Elle est portée à l'ordre du jour et mise en discussion avant d'être soumise 
 
 3
 
-L'article 117 est réservé.
+L'article 117, alinéa 3 est réservé.
 
-171.01
 Chapitre IX
-
-L. Grand Conseil
 
 Relations entre le Grand Conseil et le Conseil d'Etat
 
 Art. 137
 Participation du Conseil d'Etat
 1
-Le Conseil d'Etat a, dans ses relations avec le Grand Conseil, les droits et les devoirs résultant de la Constitution Aet de la
+Le Conseil d'Etat a, dans ses relations avec le Grand Conseil, les droits et les devoirs résultant de la Constitution A et de la
 présente loi.
 2
 
@@ -1941,6 +2096,11 @@ des amendements et sous-amendements en séance plénière.
 
 Sous réserve de l'article 84, alinéa 2 de la présente loi, l'ordre du jour du Grand Conseil n'est pas modifié suite à l'absence
 de l'un ou l'autre des membres du Conseil d'Etat.
+
+171.01
+
+Parlement
+
 Art. 138
 Déclarations du Conseil d'Etat
 1
@@ -1958,15 +2118,16 @@ Art. 139
 Documents émanant du Conseil d'Etat
 1
 Sauf cas exceptionnels ou urgents admis par le Bureau, le Conseil d'Etat remet au Grand Conseil :
-– ses projets de lois et de décrets ainsi que ses rapports ou tout autre document analogue quatre semaines au
-moins avant la première séance de la commission, au cours de laquelle ils seront examinés;
+–
+
+ses projets de lois et de décrets ainsi que ses rapports ou tout autre document analogue quatre semaines au
+moins avant la première séance de la commission, au cours de laquelle ils seront examinés ;
 – les textes des réponses du Conseil d'Etat aux interpellations au moins 15 jours avant la séance au cours de
-laquelle il en sera délibéré;
+laquelle il en sera délibéré ;
 – son rapport de gestion et les comptes de l'Etat pour l'année écoulée le 31 mai au plus tard, accompagnés, le cas
 échéant, de propositions de mesures d'assainissement conformément à l'article 165 de la Constitution cantonale
 A.
 2
-
 Si le caractère exceptionnel ou urgent n'est pas admis, les objets sont traités conformément aux délais respectifs
 susmentionnés.
 Art. 140
@@ -2009,11 +2170,7 @@ Dans cette éventualité, toute personne qui n'occupe pas une fonction officiell
 réservées au public et aux médias sont évacuées.
 3
 
-Les personnes présentes sont tenues au secret des délibérations; aucune prise de vue ou de son n'est autorisée.
-
-171.01
-
-Parlement
+Les personnes présentes sont tenues au secret des délibérations ; aucune prise de vue ou de son n'est autorisée.
 
 Art. 144
 Remise de documentation
@@ -2037,6 +2194,11 @@ s'obstinent à troubler les délibérations. Il dispose pour ce faire de la forc
 
 En cas de perturbation persistante et de manifestations bruyantes, le président suspend la séance et fait évacuer la tribune
 du public.
+
+171.01
+
+L. Grand Conseil
+
 Art. 146
 Politique d'information au public
 1
@@ -2055,42 +2217,53 @@ Publication et archives
 Art. 148
 Bulletin des séances
 1
-Les débats du Parlement sont relatés intégralement, sur la base d'un enregistrement, dans un bulletin rédigé par le
+Les débats du Parlement sont relatés intégralement, sur la base d'un enregistrement, dans un Bulletin rédigé par le
 Secrétariat général du Grand Conseil qui veille également à son impression et à sa diffusion sur les supports appropriés.
 2
 
-En matière de grâce, seules les conclusions du rapport et le résultat du vote figurent dans le bulletin.
+En matière de grâce, seules les conclusions du rapport et le résultat du vote figurent dans le Bulletin.
 
 3
 
-La relation des débats ayant donné lieu à huis clos ne figure pas dans le bulletin des séances; elle est conservée aux
+La relation des débats ayant donné lieu à huis clos ne figure pas dans le Bulletin des séances ; elle est conservée aux
 archives du Secrétariat général du Grand Conseil.
 Art. 149
-Rédaction du bulletin
+Rédaction du Bulletin
 1
 Le Secrétariat général soumet à chaque orateur le texte de ses interventions et lui fixe un bref délai pour en modifier
 éventuellement le style, à l'exclusion du fond.
 2
 
-Il est tenu de reproduire exactement dans le bulletin les idées émises dans les discours; il ne doit ni les modifier ni les
+Il est tenu de reproduire exactement dans le Bulletin les idées émises dans les discours ; il ne doit ni les modifier ni les
 interpréter, même sur demande de l'intéressé.
 Art. 150
 Autre contenu du Bulletin
 1
-Outre le compte rendu intégral des débats du Parlement, le bulletin contient notamment :
-– les projets de lois et de décrets, les exposés des motifs, les lois et décrets votés;
-– les rapports du Conseil d'Etat;
-– les rapports des commissions;
-– le texte des questions et des interpellations déposées par les députés, ainsi que la réponse du Gouvernement;
-– le texte des postulats, des motions et des initiatives;
-– le texte des résolutions;
-– les résultats des votes et des élections;
-– les documents lus, projetés ou distribués officiellement en séance;
-– les réactions de l'assemblée.
+Outre le compte rendu intégral des débats du Parlement, le Bulletin contient notamment :
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+les projets de lois et de décrets, les exposés des motifs, les lois et décrets votés ;
+les rapports du Conseil d'Etat ;
+les rapports des commissions ;
+le texte des questions et des interpellations déposées par les députés, ainsi que la réponse du Gouvernement ;
+le texte des postulats, des motions et des initiatives ;
+le texte des résolutions ;
+les résultats des votes et des élections ;
+les documents lus, projetés ou distribués officiellement en séance ;
+les réactions de l'assemblée.
+
 Art. 151
 Procès-verbal
 1
-Le secrétariat général établit un procès-verbal des décisions du Grand Conseil. Il devient document officiel, après avoir
+Le Secrétariat général établit un procès-verbal des décisions du Grand Conseil. Il devient document officiel, après avoir
 été signé par le président et le secrétaire général.
 Art. 152
 Enregistrement et classement des actes législatifs
@@ -2107,10 +2280,6 @@ Le Secrétariat général veille à l'organisation et au classement des dossiers
 2
 
 Il prend les dispositions utiles s'agissant des documents confidentiels.
-
-171.01
-
-L. Grand Conseil
 
 Chapitre XII
 
@@ -2130,27 +2299,42 @@ préavis de la Commission de présentation.
 Le préavis de la Commission de présentation est également requis en cas de réélection d'un juge ou d'un juge suppléant au
 Tribunal cantonal.
 3
+4
 
 L'élection se déroule au scrutin de liste et séparément pour les juges et les juges suppléants.
 
-4
-
 L'élection porte d'abord sur les juges et juges suppléants sortant de charge et se représentant. Les sièges vacants sont
 repourvus par élection complémentaire.
+
+171.01
+
+Parlement
 5
 
 Il n'y a qu'un seul tour de scrutin. Le candidat qui a recueilli plus de la moitié des suffrages valables est élu. Celui qui n'a
 pas recueilli cette majorité peut être candidat à l'élection complémentaire subséquente.
 Art. 155
-Election complémentaire
+Election complémentaire 7
 1
 Lorsque le siège d'un juge ou d'un juge suppléant devient vacant en cours de législature, le Grand Conseil procède à une
 élection complémentaire sur préavis de la Commission de présentation.
 2
 
 Lorsque l'élection complémentaire ne porte que sur un seul siège, l'élection a lieu au scrutin individuel, dans les autres cas
-au scrutin de liste, mais toujours à la majorité absolue au premier tour, relative au second.
+au scrutin de liste.
+2bis
+
+L'élection a lieu en quatre tours de scrutin. Les deux premiers ont lieu le même jour. Si aucun candidat n'est élu, les
+candidatures sont rouvertes, conformément à l'article 156 de la présente loi. Les troisième et quatrième tours ont lieu sur la
+base d'un nouveau rapport de la Commission de présentation.
+2ter
+
+Lors des trois premiers tours, est élu le candidat qui a obtenu la majorité absolue des voix des députés présents. Lors du
+quatrième tour, est élu le candidat qui a obtenu le plus de voix.
+2quater
 3
+
+Les bulletins blancs sont pris en compte pour le calcul de la majorité absolue.
 
 Dans tous les cas, l'élection a lieu séparément pour les juges et les juges suppléants.
 
@@ -2160,31 +2344,31 @@ Si les candidats qui obtiennent la majorité des voix sont plus nombreux qu'il n
 surnombre qui ont recueilli le moins de voix sont éliminés.
 5
 
-En cas d'égalité des voix, un scrutin de ballottage a lieu; s'il ne donne pas de résultat, le tirage au sort décide.
+En cas d'égalité des voix, un scrutin de ballottage a lieu ; s'il ne donne pas de résultat, le tirage au sort décide.
 
 6
 
 Exceptionnellement, lorsqu'il n'y a pas de compétition et en cas d'assentiment unanime de l'assemblée, l'élection peut
 avoir lieu à mains levées.
 Art. 156
-Publicité de l'élection et inscription
+Publicité de l'élection et inscription 7
 1
 L'élection complémentaire est annoncée par au moins une publication dans la Feuille des avis officiels.
 2
 
-L'inscription des candidatures est ouverte au secrétariat soixante jours avant la séance au cours de laquelle a lieu l'élection
-et close trente jours avant cette dernière.
+Les candidatures sont ouvertes auprès du Secrétariat général du Grand Conseil pendant 30 jours suivant la publication.
+
 3
 
-Les candidats sont tenus de s'inscrire eux-mêmes ou par l'intermédiaire d'un ou de plusieurs députés; ils déposent leur
-curriculum vitae, un extrait du casier judiciaire ainsi qu'un extrait des poursuites et actes de défauts de biens.
+Les candidats sont tenus de s'inscrire eux-mêmes ; ils déposent leur curriculum vitae, un extrait du casier judiciaire ainsi
+qu'un extrait des poursuites et actes de défauts de biens.
 4
 
 Les dossiers sont remis à la Commission de présentation, puis tenus à disposition des députés.
 
-SECTION IBIS
-
 ELECTION DU PROCUREUR GÉNÉRAL 3
+
+SECTION IBIS
 
 Art. 156a
 Procureur général 3
@@ -2199,67 +2383,48 @@ SECTION II
 ELECTION DES MEMBRES DE LA COUR DES COMPTES
 
 Art. 157
-Membres de la Cour des comptes
+Membres de la Cour des comptes 7
 1
 Le Grand Conseil élit pour six ans les membres de la Cour des comptes, sur préavis de la Commission de présentation.
 2
 
-Le préavis de la Commission de présentation est également requis en cas de réélection d'un membre de la Cour des
-comptes.
+Les articles 154 à 156 sont pour le surplus applicables par analogie à l'élection des membres de la Cour des comptes.
+
 3
 
-L'élection se déroule à bulletins secrets, séparément pour chacun des membres.
+…
 
 4
 
-L'élection porte d'abord sur les candidats sortant de charge et se représentant. Les sièges vacants sont repourvus par
-élection complémentaire.
+…
+
 5
 
-Il n'y a qu'un seul tour de scrutin. Le candidat qui a recueilli plus de la moitié des suffrages valables est élu. Celui qui n'a
-pas recueilli cette majorité peut être candidat à l'élection complémentaire subséquente.
-Art. 158
-Election complémentaire
-1
-Une élection complémentaire a lieu lorsque le siège d'un membre devient vacant.
-2
+…
 
-L'élection complémentaire s'effectue sur le préavis de la Commission de présentation et conformément aux conditions
-posées par l'article 156.
+Art. 158 7
+
+…
+
+Art. 159 7
+
+…
+
+SECTION IIBIS
+
+ELECTION DES ASSESSEURS 7
+
+Art. 159a 7
+1
+
+Les articles 154 à 156 sont applicables par analogie à l'élection des assesseurs à la Cour de droit administratif et public
+ainsi qu'à la Cour des assurances sociales du Tribunal cantonal ; le préavis des experts de la Commission de présentation
+n'est toutefois pas requis.
 
 171.01
-
-Parlement
-3
-
-Si les candidats qui obtiennent la majorité des voix sont plus nombreux qu'il n'y a de sièges vacants, les candidats en
-surnombre qui ont recueilli le moins de voix sont éliminés.
-4
-
-En cas d'égalité des voix, le candidat est tiré au sort.
-
-5
-
-Exceptionnellement, lorsqu'il n'y a pas de compétition et en cas d'assentiment unanime de l'assemblée, l'élection peut
-avoir lieu à mains levées.
-Art. 159
-1
-
-L'élection est annoncée par au moins une publication dans la Feuille des avis officiels.
-
-2
-
-L'inscription des candidatures est ouverte au secrétariat soixante jours avant la séance au cours de laquelle a lieu l'élection
-et close trente jours avant cette dernière.
-3
-
-Les candidats sont tenus de s'inscrire eux-mêmes ou par l'intermédiaire d'un ou de plusieurs députés; ils déposent leur
-curriculum vitae, un extrait du casier judiciaire ainsi qu'un extrait des poursuites et actes de défauts de biens.
-4
-
-Les dossiers sont remis à la Commission de présentation, puis tenus à la disposition des députés.
-
 SECTION III
+
+L. Grand Conseil
 
 COMMISSION DE PRÉSENTATION
 
@@ -2267,7 +2432,7 @@ Art. 160
 Nomination 3
 1
 La Commission de présentation est composée de neuf députés et quatre experts indépendants. Les experts ne sont pas les
-mêmes selon qu'il s'agisse d'une part de l'élection des juges cantonaux et du procureur général et d’autre part de l'élection
+mêmes selon qu'il s'agisse d'une part de l'élection des juges cantonaux et du procureur général et d'autre part de l'élection
 des membres de la Cour des comptes.
 2
 
@@ -2332,11 +2497,6 @@ Généralisation des commissions thématiques
 1
 D'ici au 1er juillet 2008, le Bureau du Grand Conseil soumet un projet de décret instaurant la généralisation des
 commissions thématiques prévues dans la présente loi.
-
-171.01
-
-L. Grand Conseil
-
 Art. 167
 1
 
@@ -2354,7 +2514,7 @@ Tableau des modifications ( LGC )
 171.01
 
 en vigueur
-Etat au 01.01.2011
+Etat au 01.07.2011
 
 Loi sur le Grand Conseil (LGC)
 du 08.05.2007
@@ -2525,14 +2685,354 @@ Actes liés
 Art.
 61
 
+171.01-06
+
 Alinéa(s)
 5
 
 En vigueur le
 
+modif. en
+
 Etat
 Modification
 
+(RA/FAO 17.05.2011)
+
+historique
+
+ev le 01.06.2011
+
+(RA/FAO 17.05.2011)
+
+bloc le 08.03.2011
+Actes liés
+
+Art.
+
+Alinéa(s)
+
+C5a, S2a
+54
+58a
+
+1 tt1
+
+171.01-07
+
+En vigueur le
+
+Etat
+Introduction
+Modification
+Introduction
+
+modif. en
+
+(RA/FAO 22/26.04.2011)
+
+historique
+historique
+historique
+
+ev le 01.07.2011
+
+(RA/FAO 21.06.2011)
+
+bloc le 05.04.2011
+Actes liés
+Art.
+Alinéa(s)
+C12bis, S2bis
+1,3-6
+10
+1bis
+10
+11
+3
+12
+2bis
+12
+1,5
+13
+3bis
+13
+1
+31
+7
+35
+1
+37
+2-3
+38
+1
+39
+2-6
+39
+49
+49a
+49b
+50
+1
+64
+1
+65
+1-3
+76
+2
+82
+86
+1-5
+91
+2
+100
+1
+101
+1
+113
+1
+114
+2
+119
+4-5
+119
+t,1
+120
+2-4
+120
+120a
+1
+121
+1bis
+121
+2
+122
+3
+122
+2
+123
+2
+125
+2
+126
+126a
+1
+127
+1-2
+128
+3
+128
+129
+130
+131
+t,1,3,5
+132
+133
+t,2
+134
+3
+134
+3
+136
+2
+155
+2bis-2quater
+155
+2-3
+156
+157
+157
+
+2
+3-5
+
+En vigueur le
+
+Etat
+Introduction
+Modification
+Introduction
+Abrogation
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Introduction
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Abrogation
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+Modification
+Abrogation
+Modification
+Modification
+Introduction
+Modification
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+Modification
+Abrogation
+
+historique
+historique
+
+Abrogation
+Abrogation
+Introduction
+
+158
+159
+159a
+
+171.01-08
+
+modif. en
+
+(RA/FAO 21.02.2012)
+
+historique
+historique
+historique
+
+ev le 01.07.2012
+
+(RA/FAO 27.04.2012)
+
+bloc le 07.02.2012
+Actes liés
+Art.
+Alinéa(s)
+C5bis, S4bis
+63a
+63b
+63c
+63d
+63e
+63f
+63g
+63h
+63i
+63j
+63k
+
+En vigueur le
+
+Etat
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 historique
 
 Tableau des commentaires (LGC)
@@ -2565,20 +3065,6 @@ lien vers article
 Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
 Comm. B : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
 
-Art. 10
-
-lien vers article
-
-Comm. A : Voir art. 7 du règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
-( RSV 171.01.1)
-
-Art. 12
-
-lien vers article
-
-Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
-RSV 171.01.1)
-
 Art. 13
 
 lien vers article
@@ -2590,7 +3076,7 @@ Art. 14
 
 lien vers article
 
-Comm. A : Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (RSV 312.01)
+Comm. A : Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( RSV 312.01)
 
 Art. 15
 
@@ -2624,7 +3110,8 @@ Art. 23
 
 lien vers article
 
-Comm. A : Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (RSV 312.01)
+Comm. A : Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( RSV 312.01)
+
 Comm. B : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
 RSV 171.01.1)
 
@@ -2632,7 +3119,7 @@ Art. 31
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
 
 Art. 35
 
@@ -2673,12 +3160,15 @@ lien vers article
 
 Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
 
+Art. 63d lien vers article
+Comm. A : Loi fédérale du 16.12.2005 sur les étrangers (RS 142.20)
+
 Art. 71
 
 lien vers article
 
 Comm. A : Loi du 20.09.2005 sur les finances ( RSV 610.11)
-Comm. B : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
+Comm. B : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 74
 
@@ -2699,23 +3189,11 @@ Art. 112 lien vers article
 Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
 RSV 171.01.1)
 
-Art. 126 lien vers article
-Comm. A : Il s'agit en fait de la procédure prévue à l'article 132.
-
-Art. 127 lien vers article
-Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
-
-Art. 128 lien vers article
-Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
-
-Art. 131 lien vers article
-Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
-
 Art. 134 lien vers article
-Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
+Comm. A : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
 
 Art. 137 lien vers article
-Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
+Comm. A : Actuellement Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
 
 Art. 139 lien vers article
 Comm. A : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
