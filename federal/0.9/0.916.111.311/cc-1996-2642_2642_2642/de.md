@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Internationales Getreideabkommen von 1995"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20100701-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Internationales Getreide-Abkommen
 von 1995
-(Stand am 1. Juli 2010)
+(Stand am 1. Juli 2011)
 
 Präambel
 Die Unterzeichnerstaaten dieses Abkommens,
@@ -869,8 +869,9 @@ nimmt alle Aufgaben wahr, die für diesen Zweck erforderlich sind.
 
 Verlängert durch den Beschluss des Internationalen Getreiderats vom 13./14. Juni 2005
 (AS 2005 2597) bis zum 30. Juni 2007, durch den Beschluss vom 11. Juni 2007
-(AS 2007 3349) bis zum 30. Juni 2009 und durch den Beschluss vom 8. Juni 2009
-(AS 2009 5385) bis zum 30. Juni 2010.
+(AS 2007 3349) bis zum 30. Juni 2009, durch den Beschluss vom 8. Juni 2009
+(AS 2009 5385) bis zum 30. Juni 2011 und durch den Beschluss vom 6. Juni 2011
+(AS 2011 3313) bis zum 30. Juni 2013.
 
 17
 
@@ -2141,8 +2142,9 @@ Verlängert durch den Beschluss des Nahrungsmittelhilfe-Ausschusses vom 13./14. 
 2005 (AS 2005 2597) bis zum 30. Juni 2007, durch den Beschluss vom 11. Juni 2007
 (AS 2007 3349) bis zum 30. Juni 2008, durch den Beschluss vom 6. Juni 2008
 (AS 2008 3763) bis zum 30. Juni 2009, durch den Beschluss vom 5. Juni 2009
-(AS 2009 5385) bis zum 30. Juni 2010 und durch den Beschluss vom 4. Juni 2010
-(AS 2010 3171) bis zum 30. Juni 2011.
+(AS 2009 5385) bis zum 30. Juni 2010, durch den Beschluss vom 4. Juni 2010
+(AS 2010 3171) bis zum 30. Juni 2011 und durch den Beschluss vom 18. Mai 2011
+(AS 2011 3313) bis zum 30. Juni 2012.
 
 Internationales Getreide-Abkommen
 
