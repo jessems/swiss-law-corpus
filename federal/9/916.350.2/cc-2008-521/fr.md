@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Ordonnance du 25 juin 2008 concernant les suppléments et l'enregistrement des données dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL)"
 short: "OSL"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20110101-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant les suppléments et l’enregistrement des données
 dans le domaine du lait
 (Ordonnance sur le soutien du prix du lait, OSL)
-du 25 juin 2008 (Etat le 1er janvier 2011)
+du 25 juin 2008 (Etat le 1er juillet 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 28, al. 2, 38, al. 2, 39, al. 2, 43, al. 1, et 177 de la loi du 29 avril 1998
@@ -386,6 +386,9 @@ Agriculture
 2 Il effectue des inspections par sondage, ouvre une enquête s’il soupçonne des
 
 infractions et arrête les mesures administratives qui s'imposent. 13
+3 Il surveille la mise en œuvre de l’art. 36b LAgr et arrête les mesures administra-
+
+tives y relatives. 14
 Art. 15
 
 Abrogation du droit en vigueur
@@ -393,13 +396,13 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-l’ordonnance du 7 décembre 1998 sur le soutien du prix du lait14,
+l’ordonnance du 7 décembre 1998 sur le soutien du prix du lait15,
 
 2.
 
 l’ordonnance du DFE du 7 décembre 1998 concernant le montant des aides
 pour les produits laitiers et les dispositions relatives à l’importation de
-poudre de lait entier15.
+poudre de lait entier16.
 
 Art. 16
 
@@ -411,11 +414,14 @@ Entrée en vigueur
 13
 14
 15
+16
 
 6
 
 Nouvelle teneur selon le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
 (RO 2009 2603).
+Introduit par le ch. I de l'O du 25 mai 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 2411).
 [RO 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893,
 2007 1469 annexe 4 ch. 57]
 [RO 1999 1220, 2002 1100, 2003 5495, 2004 4979, 2007 6433]
