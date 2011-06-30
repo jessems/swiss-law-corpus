@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.71"
 title: "Geschäftsreglement des Obergerichts des Kantons Solothurn und der ihm angegliederten Spezialgerichte"
 lang: "de"
-version: "2005-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.71/versions/3566/show_as_json"
+version: "2011-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.71/versions/3817/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14937"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäftsreglement des Obergerichts des Kantons Solothurn und der ihm angegliederten Spezialgerichte
 
-Vom 11.09.1998 (Stand 01.08.2005)
+Vom 11.09.1998 (Stand 01.07.2011)
 
 Das Obergericht des Kantons Solothurn
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>1</sup> Die Kompetenzen des Gesamtgerichts sind im Gesetz über die Gerichtsorganisation geregelt.
 
-<sup>2</sup> Das Gesamtgericht ist beschlussfähig, wenn 7 Mitglieder mitwirken.
+<sup>2</sup> Das Gesamtgericht ist beschlussfähig, wenn mindestens 7 Mitglieder mitwirken.\*
 
 ###### § 4 2. Obergerichtspräsidium
 
@@ -52,7 +52,8 @@ beschliesst:
 - a) vertritt das Gericht nach aussen;
 - b) führt den Vorsitz im Gesamtgericht;
 - c) sorgt für die organisatorische Koordination der verschiedenen Kammern und der angegliederten Spezialgerichte;
-- d) bereitet die Beschlüsse des Gesamtgerichts und der Geschäftsleitung vor und vollzieht diese.
+- d)\* bereitet die Beschlüsse des Gesamtgerichts und der Geschäftsleitung vor und vollzieht diese,
+- e)\* ist IKS-Delegierter oder –Delegierte.
 
 <sup>2</sup> Der Vizepräsident oder die Vizepräsidentin wird bei Verhinderung vom amtsältesten Mitglied des Obergerichts vertreten.
 
@@ -75,6 +76,22 @@ beschliesst:
 - g)\* Vorbereitung und Voranschlag zuhanden der Gerichtsverwaltungskommission;
 - h) die Zuteilung von Krediten;
 - i) alle weiteren Verwaltungsgeschäfte, die nicht einem andern Organ übertragen sind.
+
+###### § 5<sup>bis</sup>\* 4. Finanzkompetenzen
+
+<sup>1</sup> Verpflichtungen im Zusammenhang mit Fällen (wie Expertisen, Zeugengelder, Übersetzungshonorare) begründet der zuständige Referent, beziehungsweise der Instruktionsrichter. Über den Beizug von Ersatzrichtern entscheidet der Kammerpräsident, beziehungsweise die Kammerpräsidentin.
+
+<sup>2</sup> Verpflichtungen im Zusammenhang mit Weiterbildungsanlässen begründet der jeweilige Kammerpräsident, beziehungsweise die Kammerpräsidentin, oder deren Stellvertreter, im Rahmen des zugewiesenen Budgets.
+
+<sup>3</sup> Über Bücheranschaffungen entscheidet die Bibliothekskommission (§ 36 Abs. 2).
+
+<sup>4</sup> Andere Verpflichtungen bis zum Wert von Fr. 300.- begründet der Obergerichtspräsident, über diesen Wert hinausgehende Verpflichtungen die Geschäftsleitung.
+
+<sup>5</sup> Visa auf Buchungsbelegen oder Rechnungen im Zusammenhang mit Fällen leisten der zuständige Gerichtsschreiber mit dem zuständigen Referenten, beziehungsweise deren Stellvertreter.
+
+<sup>6</sup> Visa auf anderen Rechnungen oder Buchungsbelegen: Kanzleimitarbeiter oder Gerichtsschreiber mit Obergerichtsschreiber oder Obergerichtspräsident, beziehungsweise deren Stellvertreter.
+
+<sup>7</sup> Die Geschäftsleitung erlässt zuhanden der Gerichtskasse jeweils aktuelle Listen der Zeichnungsberechtigten für Kreditoren- und Buchungsbelege, Zulagen und Abzugsmeldungen sowie für deren Freigaben, mitsamt Unterschriftsmustern.
 
 ## 2.2. Organisation der Rechtspflege
 
@@ -100,7 +117,9 @@ beschliesst:
 
 <sup>1</sup> Der Kammerpräsident oder die Kammerpräsidentin besorgt die Prozessleitung und bestimmt für jeden Fall ein referierendes Mitglied. Diesem kann die Prozessleitung übertragen werden.
 
-<sup>2</sup> Der Referent oder die Referentin stellt einen begründeten Urteilsantrag. In schwierigen oder komplexen Geschäften ist dieser schriftlich zu begründen.
+<sup>2</sup> Der Referent oder die Referentin stellt einen begründeten Urteilsantrag. In schwierigen oder komplexen Geschäften ist dieser schriftlich abzufassen.\*
+
+<sup>3</sup> Der Referent kann einen schriftlichen Entwurf eines Gerichtsschreibers oder einer Gerichtsschreiberin zum Antrag erklären.\*
 
 ###### § 10 3. Stellvertretung der Kammermitglieder
 
@@ -114,7 +133,7 @@ beschliesst:
 
 ###### § 12 b) geheime Beratung
 
-<sup>1</sup> Ist die Beratung geheim, dürfen neben den Mitgliedern der Kammer und dem Gerichtsschreiber bzw. der Gerichtsschreiberin nur beim Obergericht tätige Rechtspraktikanten und-praktikantinnen anwesend sein.\*
+<sup>1</sup> Ist die Beratung geheim, dürfen neben den Mitgliedern der Kammer und dem Gerichtsschreiber oder der Gerichtsschreiberin nur beim Obergericht tätige Rechtspraktikanten und –praktikantinnen anwesend sein.\*
 
 <sup>2</sup> Diesen Personen ist jegliche Äusserung über die Voten, das Stimmenverhältnis und die Stimmabgabe untersagt.
 
@@ -126,6 +145,10 @@ beschliesst:
 
 <sup>3</sup> Stimmen nicht alle Mitglieder zu, wird das Geschäft in mündlicher Verhandlung entschieden.
 
+###### § 13<sup>bis</sup>\* 5. bis Akteneinsicht von Dritten
+
+<sup>1</sup> Über Gesuche Dritter um Gewährung von Akteneinsicht entscheidet die Verfahrensleitung, nach Abschluss eines Verfahrens der Präsident oder die Präsidentin der entsprechenden Kammer.
+
 ###### § 14 6. Kontakte mit Parteien und Drittpersonen
 
 <sup>1</sup> Die Mitglieder des Obergerichts haben sich grundsätzlich jeder Meinungsäusserung über hängige Prozesse gegenüber Dritten zu enthalten. Es ist ihnen untersagt, Mitteilungen und Empfehlungen zu hängigen Verfahren entgegenzunehmen.
@@ -134,9 +157,9 @@ beschliesst:
 
 <sup>3</sup> Vorbehalten bleiben auch Empfehlungen, die Klage oder das Rechtsmittel zurückzuziehen, wenn diese aussichtslos sind und die Rechtslage vollständig klar ist.
 
-###### § 15 7. Information der Medien a) Grundsatz
+###### § 15 7. Information der Medien und der Öffentlichkeit a) Grundsatz\*
 
-<sup>1</sup> Die Kammern und die Spezialgerichte informieren die Medien über ihre Rechtsprechung, soweit ein öffentliches Interesse besteht und nicht schutzwürdige Interessen der Beteiligten entgegenstehen.
+<sup>1</sup> Die Kammern informieren die Medien über ihre Rechtsprechung, soweit ein öffentliches Interesse besteht und nicht schutzwürdige Interessen der Beteiligten entgegenstehen.\*
 
 ###### § 16 b) Richtlinien
 
@@ -146,17 +169,23 @@ beschliesst:
 
 <sup>1</sup> Informationsstelle des Obergerichts ist der Obergerichtsschreiber oder die Obergerichtsschreiberin.
 
-<sup>2</sup> Informationsstellen der Kammern und der Spezialgerichte sind die leitenden Gerichtsschreiber und Gerichtsschreiberinnen.
+<sup>2</sup> Informationsstellen der Kammern sind die leitenden Gerichtsschreiber und Gerichtsschreiberinnen.\*
 
 ###### § 18 d) Bekanntmachung öffentlicher Gerichtsverhandlungen
 
 <sup>1</sup> Die Termine öffentlicher Gerichtsverhandlungen werden grundsätzlich veröffentlicht. Die Richtlinien können, insbesondere aus Gründen des Persönlichkeitsschutzes, Ausnahmen vorsehen. Die Richtlinien regeln die Form der Bekanntmachung.
 
+###### § 18<sup>bis</sup>\* e) Publikation der grundsätzlichen Entscheide
+
+<sup>1</sup> Das Obergericht publiziert ausgewählte Entscheide solothurnischer Gerichte.
+
+<sup>2</sup> Die Kammern können wichtige Entscheide im Internet zugänglich machen.
+
 ###### § 19 8. Saalordnung a) Ordnungsdienst
 
-<sup>1</sup> Der Weibeldienst sorgt für Ruhe und Ordnung.
+<sup>1</sup> Der oder die Vorsitzende sorgt für Ruhe und Ordnung.\*
 
-<sup>2</sup> Die Kantonspolizei kann für den Ordnungsdienst beigezogen werden.
+<sup>2</sup> Er oder sie kann den Weibeldienst oder die Kantonspolizei beiziehen.\*
 
 ###### § 20 b) Bild und Tonaufnahmen
 
@@ -164,7 +193,9 @@ beschliesst:
 
 <sup>2</sup> Der oder die Vorsitzende kann das Verbot auf das ganze Gerichtsgebäude (Korridore usw.) ausdehnen. Das Verbot kann auch für Augenscheine und auswärtige Verhandlungsräume angeordnet werden.
 
-<sup>3</sup> Ausnahmen sind zulässig, soweit dadurch nicht Persönlichkeitsrechte verletzt werden.
+<sup>3</sup> Der oder die Vorsitzende kann Ausnahmen bewilligen, soweit dadurch nicht Persönlichkeitsrechte verletzt werden.\*
+
+<sup>4</sup> In Strafverfahren gilt Art. 71 StPO.\*
 
 ###### § 21 c) Kleidung
 
@@ -174,15 +205,13 @@ beschliesst:
 
 <sup>1</sup> Während der Verhandlungen besteht Rauchverbot.
 
-###### § 23\* Rechenschaftsbericht
+###### § 23\* 9. Aufsicht und Rechenschaftsbericht\*
 
 <sup>1</sup> Das Gesamtgericht verabschiedet den Rechenschaftsbericht zuhanden der Gerichtsverwaltungskommission.
 
 <sup>2</sup> Die Oberrichter und Oberrichterinnen unterstützen die Gerichtsverwaltungskommission bei ihrer Aufsicht über die erstinstanzlichen Gerichte (Inspektionen, Rechenschaftsbericht).
 
-###### § 24 10. Sammlung der grundsätzlichen Entscheide
-
-<sup>1</sup> Das Obergericht publiziert ausgewählte Entscheide solothurnischer Gerichte.
+###### § 24\* …
 
 # 3. Spezialgerichte
 
@@ -210,8 +239,8 @@ beschliesst:
 
 - a) gehört dem Gesamtgericht und der Geschäftsleitung mit beratender Stimme an;
 - b)\* besorgt die Sekretariatsarbeiten für das Gesamtgericht, die Geschäftsleitung und das Obergerichtspräsidium;
-- c) bereitet die Geschäfte zusammen mit dem Präsidenten oder der Präsidentin vor;
-- d) leitet die Kanzleien.
+- c)\* bereitet die Geschäfte des Obergerichts und der Geschäftsleitung zusammen mit dem Präsidenten oder der Präsidentin vor;
+- d)\* sorgt für die Koordination unter den Kanzleien der Kammern und der Spezialgerichte.
 
 ###### § 30 b) Dokumentationswesen
 
@@ -220,9 +249,7 @@ beschliesst:
 - a) ist für das Dokumentationswesen verantwortlich,
 - b) stellt die interne Information über die Rechtsprechung der Kammern und der Spezialgerichte sicher.
 
-###### § 31 c) Stundung und Erlass von Gerichtskostenforderungen
-
-<sup>1</sup> Der Obergerichtsschreiber oder die Obergerichtsschreiberin entscheidet über Stundung oder Erlass von Gerichtsgebühren und Auslagenersatz, soweit nicht nach dem kantonalen Gebührentarif das Finanzdepartement zuständig ist.
+###### § 31\* …
 
 ###### § 32 d) Stellvertretung
 
@@ -230,27 +257,37 @@ beschliesst:
 
 ###### § 33 3. Leitende Gerichtsschreiber und Gerichtsschreiberinnen
 
-<sup>1</sup> Die leitenden Gerichtsschreiber und Gerichtsschreiberinnen unterstützen das Präsidium und führen ihre Kanzlei.
+<sup>1</sup> Die leitenden Gerichtsschreiber und Gerichtsschreiberinnen unterstützen das Präsidium der zugeteilten Kammer oder des Spezialgerichts und führen ihre Kanzlei.\*
 
-<sup>2</sup> Sie sind im Rahmen ihres Geschäftskreises für die Protokollführung, die Motivierung und Ausfertigung der vom Gericht gefällten Urteile und Beschlüsse und für deren Zustellung an die Parteien verantwortlich. Sie haben für die Ausführung der vom Gericht oder dessen Mitgliedern getroffenen Anordnungen zu sorgen.
+<sup>2</sup> Sie sorgen für die Ausführung der vom Gericht oder dessen Mitgliedern getroffenen Anordnungen.\*
 
-<sup>3</sup> Ihnen obliegen die Ausfertigung von Rechtskraftbescheinigungen, die Gewährung von Akteneinsicht und die Aktenherausgabe, sowie die Anleitung der ihnen zugeteilten Rechtspraktikanten und -praktikantinnen.\*
+<sup>3</sup> Sie sind im Rahmen ihres Geschäftskreises für die Protokollführung, die Motivierung und Ausfertigung der vom Gericht gefällten Urteile und Beschlüsse und für deren Zustellung an die Parteien verantwortlich.\*
 
-<sup>4</sup> Sie sorgen für die Stellvertretung während ihrer Abwesenheit.
+<sup>4</sup> Ihnen obliegt die Ausfertigung von Rechtskraftbescheinigungen.\*
+
+<sup>5</sup> Sie sind verantwortlich für die Anleitung der ihnen zugeteilten Rechtspraktikanten und -praktikantinnen sowie die Ausstellung des Praktikumsnachweises.\*
+
+<sup>6</sup> Sie sind Informationsstelle für die Medien.\*
+
+<sup>7</sup> Sie sorgen für die Stellvertretung während ihrer Abwesenheit.\*
 
 ###### § 34 4. Aufgaben aller Gerichtsschreiber und Gerichtsschreiberinnen
 
-<sup>1</sup> Der Obergerichtsschreiber oder die Obergerichtsschreiberin, die leitenden Gerichtsschreiber und Gerichtsschreiberinnen sowie die übrigen Gerichtsschreiber und Gerichtsschreiberinnen können in allen Kammern und Spezialgerichten, denen sie zugeteilt sind, zur Protokollierung, Instruktion, Urteilsbegründung und das Verfassen von Urteilsentwürfen eingesetzt sowie mit gerichtsinternen Aufgaben betraut werden.
+<sup>1</sup> Die Gerichtsschreiber und Gerichtsschreiberinnen besorgen in allen Kammern und Spezialgerichten, denen sie zugeteilt sind, die Instruktion, die Protokollierung und die Urteilsbegründung.\*
 
-###### § 35\* 5. Rechtspraktikanten und -praktikantinnen
+<sup>2</sup> Sie können mit dem Verfassen von Urteilsentwürfen betraut werden.\*
 
-<sup>1</sup> Der Obergerichtsschreiber oder die Obergerichtsschreiberin ist verantwortlich für die Ausbildung der Rechtspraktikanten und -praktikantinnen und stellt den Praktikumsnachweis aus.
+<sup>3</sup> Das Präsidium der Kammer oder des Spezialgerichts kann sie mit weiteren gerichtsinternen Aufgaben beauftragen.\*
+
+###### § 35\* \*
+
+<sup>1</sup> …\*
 
 # 5. Obergerichtsbibliothek
 
 ###### § 36 1. Bibliothekskommission
 
-<sup>1</sup> Das Gesamtgericht wählt eine Bibliothekskommission bestehend aus drei Mitgliedern des Obergerichts und einem Gerichtsschreiber oder einer Gerichtsschreiberin. Die Kommission konstituiert sich selbst.
+<sup>1</sup> Das Gesamtgericht wählt eine Bibliothekskommission bestehend aus drei Mitgliedern des Obergerichts und dem Obergerichtsschreiber oder der Obergerichtsschreiberin. Die Kommission konstituiert sich selbst.\*
 
 <sup>2</sup> Die Bibliothekskommission entscheidet über die Bücheranschaffung und erlässt Weisungen über die Führung und über die Benutzung der Bibliothek.
 
@@ -294,6 +331,40 @@ GS 94, 555
 | 07.04.2005 | 01.08.2005 | § 29 Abs. 1, b) | geändert | - |
 | 07.04.2005 | 01.08.2005 | § 33 Abs. 3 | geändert | - |
 | 07.04.2005 | 01.08.2005 | § 35 | totalrevidiert | - |
+| 02.05.2011 | 01.07.2011 | § 3 Abs. 2 | geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 4 Abs. 1, d) | geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 4 Abs. 1, e) | eingefügt | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 5<sup>bis</sup> | eingefügt | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 9 Abs. 2 | geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 9 Abs. 3 | eingefügt | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 12 Abs. 1 | geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 13<sup>bis</sup> | eingefügt | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 15 | Sachüberschrift geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 15 Abs. 1 | geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 17 Abs. 2 | geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 18<sup>bis</sup> | eingefügt | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 19 Abs. 1 | geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 19 Abs. 2 | geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 20 Abs. 3 | geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 20 Abs. 4 | eingefügt | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 23 | Sachüberschrift geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 24 | aufgehoben | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 29 Abs. 1, c) | geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 29 Abs. 1, d) | geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 31 | aufgehoben | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 33 Abs. 1 | geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 33 Abs. 2 | geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 33 Abs. 3 | geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 33 Abs. 4 | geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 33 Abs. 5 | eingefügt | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 33 Abs. 6 | eingefügt | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 33 Abs. 7 | eingefügt | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 34 Abs. 1 | geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 34 Abs. 2 | eingefügt | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 34 Abs. 3 | eingefügt | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 35 | Sachüberschrift geändert | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 35 Abs. 1 | aufgehoben | GS 2011,16 |
+| 02.05.2011 | 01.07.2011 | § 36 Abs. 1 | geändert | GS 2011,16 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -303,14 +374,48 @@ GS 94, 555
 | § 1 | 07.04.2005 | 01.08.2005 | totalrevidiert | - |
 | § 2 Abs. 1 | 07.04.2005 | 01.08.2005 | geändert | - |
 | § 2 Abs. 3 | 07.04.2005 | 01.08.2005 | geändert | - |
+| § 3 Abs. 2 | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
+| § 4 Abs. 1, d) | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
+| § 4 Abs. 1, e) | 02.05.2011 | 01.07.2011 | eingefügt | GS 2011,16 |
 | § 5 Abs. 4, g) | 07.04.2005 | 01.08.2005 | geändert | - |
+| § 5<sup>bis</sup> | 02.05.2011 | 01.07.2011 | eingefügt | GS 2011,16 |
 | § 7 | 07.04.2005 | 01.08.2005 | totalrevidiert | - |
+| § 9 Abs. 2 | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
+| § 9 Abs. 3 | 02.05.2011 | 01.07.2011 | eingefügt | GS 2011,16 |
 | § 12 Abs. 1 | 07.04.2005 | 01.08.2005 | geändert | - |
+| § 12 Abs. 1 | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
+| § 13<sup>bis</sup> | 02.05.2011 | 01.07.2011 | eingefügt | GS 2011,16 |
+| § 15 | 02.05.2011 | 01.07.2011 | Sachüberschrift geändert | GS 2011,16 |
+| § 15 Abs. 1 | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
+| § 17 Abs. 2 | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
+| § 18<sup>bis</sup> | 02.05.2011 | 01.07.2011 | eingefügt | GS 2011,16 |
+| § 19 Abs. 1 | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
+| § 19 Abs. 2 | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
+| § 20 Abs. 3 | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
+| § 20 Abs. 4 | 02.05.2011 | 01.07.2011 | eingefügt | GS 2011,16 |
 | § 23 | 07.04.2005 | 01.08.2005 | totalrevidiert | - |
+| § 23 | 02.05.2011 | 01.07.2011 | Sachüberschrift geändert | GS 2011,16 |
+| § 24 | 02.05.2011 | 01.07.2011 | aufgehoben | GS 2011,16 |
 | § 27 | 07.04.2005 | 01.08.2005 | aufgehoben | - |
 | § 29 Abs. 1, b) | 07.04.2005 | 01.08.2005 | geändert | - |
+| § 29 Abs. 1, c) | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
+| § 29 Abs. 1, d) | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
+| § 31 | 02.05.2011 | 01.07.2011 | aufgehoben | GS 2011,16 |
+| § 33 Abs. 1 | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
+| § 33 Abs. 2 | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
 | § 33 Abs. 3 | 07.04.2005 | 01.08.2005 | geändert | - |
+| § 33 Abs. 3 | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
+| § 33 Abs. 4 | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
+| § 33 Abs. 5 | 02.05.2011 | 01.07.2011 | eingefügt | GS 2011,16 |
+| § 33 Abs. 6 | 02.05.2011 | 01.07.2011 | eingefügt | GS 2011,16 |
+| § 33 Abs. 7 | 02.05.2011 | 01.07.2011 | eingefügt | GS 2011,16 |
+| § 34 Abs. 1 | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
+| § 34 Abs. 2 | 02.05.2011 | 01.07.2011 | eingefügt | GS 2011,16 |
+| § 34 Abs. 3 | 02.05.2011 | 01.07.2011 | eingefügt | GS 2011,16 |
 | § 35 | 07.04.2005 | 01.08.2005 | totalrevidiert | - |
+| § 35 | 02.05.2011 | 01.07.2011 | Sachüberschrift geändert | GS 2011,16 |
+| § 35 Abs. 1 | 02.05.2011 | 01.07.2011 | aufgehoben | GS 2011,16 |
+| § 36 Abs. 1 | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
 
 [^1]: BGS 125.12.
 [^2]: GS 90, 554 (BGS 125.71).
