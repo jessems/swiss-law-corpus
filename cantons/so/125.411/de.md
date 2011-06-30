@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.411"
 title: "Reglement über die Geschäftsführung und Organisation des Richteramtes Solothurn-Lebern"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/80802/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/80804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16358"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Reglement über die Geschäftsführung
 und Organisation des Richteramtes
 Solothurn-Lebern
-Vom 29. August 2006 (Stand 1. Oktober 2006)
+Vom 29. August 2006 (Stand 1. Juli 2011)
 
 Die Geschäftsleitung des Richteramtes Solothurn-Lebern
 gestützt auf § 60sexies des Gesetzes über die Gerichtsorganisation vom
@@ -190,14 +190,20 @@ Sie vertreten sich in besonderen Fällen gegenseitig.
 3. Finanzkompetenzen
 § 8
 1
-Über Auslagen in den Prozessen (Zeugengelder, Expertisen, Übersetzungshonorare) entscheidet der jeweils zuständige Vorsitzende oder die
-Vorsitzende. § 155 des Gebührentarifs vom 24. Oktober 19791) bleibt vorbehalten.
+Verpflichtungen im Zusammenhang mit Fällen (wie Expertisen, Zeugengelder, Übersetzungshonorare) begründet der zuständige Gerichtspräsident oder die zuständige Gerichtspräsidentin.*
 2
-Für alle übrigen Ausgaben ist der Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin im Rahmen des Voranschlages und der seiner oder ihrer
-Abteilung durch den geschäftsleitenden Amtsgerichtspräsidenten oder die
-geschäftsleitende Amtsgerichtspräsidentin zugewiesenen Mittel zuständig.
+Andere Verpflichtungen bis zum Wert von Fr. 300.- begründet der leitende Gerichtspräsident oder die leitende Gerichtspräsidentin, über diesen
+Wert hinausgehende Verpflichtungen die Geschäftsleitung.*
 3
-Der Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin visiert sämtliche Buchungsbelege.
+Visa auf Rechnungen für Gutachten und andere Beweismassnahmen leistet der zuständige Gerichtsschreiber oder der Amtsgerichtsschreiber mit
+dem zuständigen Präsidenten, beziehungsweise deren Stellvertreter, Visa
+auf den übrigen Rechnungen und Buchungsbelegen ein Kanzleimitarbeiter
+oder Gerichtsschreiber mit dem Amtsgerichtsschreiber oder dem leitendem
+Gerichtspräsidenten, beziehungsweise deren Stellvertreter.*
+4
+Die Geschäftsleitung erlässt zuhanden der Gerichtskasse jeweils aktuelle
+Listen der Zeichnungsberechtigten für Kreditoren- und Buchungsbelege,
+Zulagen- und Abzugsmeldungen sowie für deren Freigabe, mitsamt Unterschriftsmustern.*
 
 4. Information
 § 9
@@ -206,7 +212,7 @@ Der im Prozess zuständige Vorsitzende oder die Vorsitzende und die Einzelrichte
 Medien und der Öffentlichkeit.
 2
 Der Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin ist Informationsstelle im Sinne von § 9 des Informations- und Datenschutzgesetzes vom
-21. Februar 20012).
+21. Februar 20011).
 
 5. Inkrafttreten
 § 10
@@ -219,9 +225,75 @@ Die Einspruchsfrist ist am 30. November 2005 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 8. Dezember 2006.
 
 1)
-2)
 
 4
 
-BGS 615.11.
 BGS 114.1.
+
+125.411
+Änderungstabelle - Nach Beschluss
+Beschluss
+26.04.2011
+26.04.2011
+26.04.2011
+26.04.2011
+
+Inkrafttreten
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+Element
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 8 Abs. 4
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2011,15
+GS 2011,15
+GS 2011,15
+GS 2011,15
+
+5
+
+125.411
+Änderungstabelle - Nach Artikel
+Element
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 8 Abs. 4
+
+6
+
+Beschluss
+26.04.2011
+26.04.2011
+26.04.2011
+26.04.2011
+
+Inkrafttreten
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2011,15
+GS 2011,15
+GS 2011,15
+GS 2011,15
