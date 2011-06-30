@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AR"
 number: "122.21"
-title: "Verordnung zur Bundesgesetzgebung über Ausländerinnen und Ausländer"
+title: "Verordnung zur Bundesgesetzgebung über die Ausländerinnen und Ausländer"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/8570/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/8571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2353"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 122.21
 
 Verordnung
-zur Bundesgesetzgebung über
-Ausländerinnen und Ausländer
-vom 29. Oktober 2007 (Stand 1. Januar 2008)
+zur Bundesgesetzgebung über die
+Ausländerinnen und Ausländer *
+vom 29. Oktober 2007 (Stand 1. Juli 2011)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen
@@ -29,12 +29,11 @@ Departement Sicherheit und Justiz
 Der Vollzug der Bundesgesetzgebung über die Ausländerinnen und Ausländer steht unter Aufsicht des Departements Sicherheit und Justiz.
 Art. 2
 
-Amt für Ausländerfragen
+Migrationsamt *
 
 1
 
-Das Amt für Ausländerfragen vollzieht die Bundesgesetzgebung über die
-Ausländerinnen und Ausländer, soweit diese Verordnung fremdenpolizeiliche Aufgaben nicht einer anderen Behörde zuweist.
+Das Migrationsamt vollzieht die Bundesgesetzgebung über die Ausländerinnen und Ausländer, soweit diese Verordnung ausländerrechtliche Aufgaben nicht einer anderen Behörde zuweist. *
 2
 
 Es ordnet nötigenfalls die im Bundesrecht vorgesehenen Zwangsmassnahmen3) an.
@@ -51,6 +50,7 @@ bGS 111.1
 Vgl. Art. 73 ff. AuG, SR 142.20
 2)
 
+* vgl. Änderungstabelle am Schluss des Erlasses
 997
 
 1
@@ -65,17 +65,25 @@ Richterliche Behörde
 1
 
 Zuständige richterliche Behörde für Zwangsmassnahmen im Sinne des
-Bundesgesetzes ist die Einzelrichterin oder der Einzelrichter des Verwaltungsgerichts1).
+Bundesgesetzes ist die Einzelrichterin oder der Einzelrichter des Obergerichtes1). *
 Art. 4
 
-Gemeinderat
+Gemeinde *
 
 1
 
-Der Gemeinderat ist zuständig für die Kontrolle des Aufenthaltsverhältnisses.
+Die Gemeinden legen fest, welche Stellen für die Entgegennahme der Anund Abmeldung sowie der Gesuchsunterlagen zuständig sind. *
 2
 
-Er nimmt Stellung zu den Gesuchen um Einreise, Aufenthalt und Niederlassung.
+Die zuständige Stelle nimmt Stellung zu den Gesuchen um Einreise, Aufenthalt und Niederlassung. *
+Art. 4a *
+
+Adressänderungen innerhalb der Gemeinde
+
+1
+
+Die Ausländerinnen und Ausländer müssen Adressänderungen innerhalb
+der Gemeinde innert 14 Tagen bei der zuständigen Stelle ihrer Wohngemeinde melden.
 Art. 5
 
 Gebühren
@@ -102,7 +110,7 @@ Die Verordnung tritt am 1. Januar 2008 in Kraft.
 
 1)
 
-Vgl. Art. 47 Abs. 1 lit. c Gesetz über die Verwaltungsrechtspflege (bGS 143.1)
+Vgl. Art. 29 Abs. 1 lit. c Justizgesetz (bGS 145.31)
 bGS 122.22
 bGS 122.21 (lf. Nr. 972)
 
@@ -110,3 +118,189 @@ bGS 122.21 (lf. Nr. 972)
 3)
 
 2
+
+Ausserrhodische Gesetzessammlung
+
+122.21
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+06.06.2011
+
+Inkrafttreten
+01.07.2011
+
+Element
+Erlasstitel
+
+Änderung
+geändert
+
+06.06.2011
+
+01.07.2011
+
+Art. 2
+
+Titel geändert
+
+06.06.2011
+
+01.07.2011
+
+Art. 2 Abs. 1
+
+geändert
+
+06.06.2011
+
+01.07.2011
+
+Art. 3 Abs. 1
+
+geändert
+
+06.06.2011
+
+01.07.2011
+
+Art. 4
+
+Titel geändert
+
+06.06.2011
+
+01.07.2011
+
+Art. 4 Abs. 1
+
+geändert
+
+06.06.2011
+
+01.07.2011
+
+Art. 4 Abs. 2
+
+geändert
+
+06.06.2011
+
+01.07.2011
+
+Art. 4a
+
+eingefügt
+
+Lf. Nr. / Abl.
+1189/Abl.
+2011, S. 664
+1189/Abl.
+2011, S. 664
+1189/Abl.
+2011, S. 664
+1189/Abl.
+2011, S. 664
+1189/Abl.
+2011, S. 664
+1189/Abl.
+2011, S. 664
+1189/Abl.
+2011, S. 664
+1189/Abl.
+2011, S. 664
+
+3
+
+122.21
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Erlasstitel
+
+Beschluss
+06.06.2011
+
+Inkrafttreten
+01.07.2011
+
+Änderung
+geändert
+
+Art. 2
+
+06.06.2011
+
+01.07.2011
+
+Titel geändert
+
+Art. 2 Abs. 1
+
+06.06.2011
+
+01.07.2011
+
+geändert
+
+Art. 3 Abs. 1
+
+06.06.2011
+
+01.07.2011
+
+geändert
+
+Art. 4
+
+06.06.2011
+
+01.07.2011
+
+Titel geändert
+
+Art. 4 Abs. 1
+
+06.06.2011
+
+01.07.2011
+
+geändert
+
+Art. 4 Abs. 2
+
+06.06.2011
+
+01.07.2011
+
+geändert
+
+Art. 4a
+
+06.06.2011
+
+01.07.2011
+
+eingefügt
+
+4
+
+Lf. Nr. / Abl.
+1189/Abl.
+2011, S. 664
+1189/Abl.
+2011, S. 664
+1189/Abl.
+2011, S. 664
+1189/Abl.
+2011, S. 664
+1189/Abl.
+2011, S. 664
+1189/Abl.
+2011, S. 664
+1189/Abl.
+2011, S. 664
+1189/Abl.
+2011, S. 664
