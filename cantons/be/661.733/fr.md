@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/109362/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/109371/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -392,49 +392,61 @@ en matière de remise au canton.
 Art. 42
 ... [Abrogé le 2. 6. 2010]
 Art. 42a [Introduit le 17. 10. 2007]
-Déduction spéciale selon l’article 41 LI
-1 Le revenu imposable est fixé à zéro dans les cas suivants:
+Déduction spéciale selon l'article 41 LI
+1 Le revenu imposable de toute personne bénéficiaire de rentes vivant selon toute vraisemblance
 
+durablement dans un home médicalisé, un établissement médico-social ou la division médicalisée d'une
+maison de retraite est fixé à zéro dans les conditions cumulatives suivantes: [Teneur du 6. 4. 2011]
 a
 
-pour les personnes bénéficiaires de rentes vivant selon toute vraisemblance durablement dans
-un home médicalisé, un établissement médico-social ou la division médicalisée d’une maison de
-retraite, à condition qu’après déduction des frais socio-hôteliers la somme de leurs revenus soit
-inférieure au montant servant à couvrir les dépenses personnelles fixé par le Conseil-exécutif;
+la somme de ses revenus, déduction faite des frais socio-hôteliers, est inférieure au montant de
+couverture des dépenses personnelles fixé par le Conseil-exécutif;
 
 b
 
-pour les autres personnes, à condition que la somme de leurs revenus soit selon toute
-vraisemblance durablement inférieure ou égale au minimum vital prévu par le droit des
-poursuites et que ces personnes ne perçoivent aucune aide sociale.
+la personne allocataire de rentes n'est ni propriétaire, ni usufruitière de biens immobiliers;
 
-2 Les revenus visés à l’alinéa 1 incluent les revenus non imposables.
-3 La déduction spéciale est exclue
+c
+
+la fortune qu'elle a déclarée dans sa déclaration d'impôt de l'année fiscale considérée ne
+dépasse pas les limites de fortune de l'article 11, alinéa 1, lettre c de la loi fédérale du 6 octobre
+2006 sur les prestations complémentaires à l'AVS et à l'AI (LPC) [RS 831.30].
+
+2 Le revenu imposable de toute autre personne est fixé à zéro dans les conditions cumulatives suivantes:
+
+[Teneur du 6. 4. 2011]
 
 a
 
-si la fortune déclarée l’année pour laquelle la déduction est demandée est supérieure à 25 000
-francs pour les personnes seules et 40 000 francs pour les couples mariés ou
+la personne ne perçoit aucune aide sociale, et la somme de ses revenus est, selon toute
+vraisemblance, durablement inférieure ou égale au minimum vital selon le droit des poursuites;
 
 b
 
-si la personne contribuable est propriétaire ou usufruitière d’immeubles.
+elle n'est ni propriétaire, ni usufruitière de biens immobiliers;
 
+c
+
+elle n'a pas déclaré de fortune dans sa déclaration d'impôt de l'année fiscale considérée ou, si
+elle est allocataire de rentes, la fortune qu'elle a déclarée ne dépasse pas les limites de fortune
+visées à l'alinéa 1, lettre c.
+
+3 Les revenus visés aux alinéas 1 et 2 incluent les revenus non imposables. [Teneur du 6. 4. 2011]
 4 La commune compétente examine la légitimité de la déduction et dépose une demande auprès de
 
-l’Intendance cantonale des impôts.
-5 La déduction selon l’article 41, alinéa 1 LI [RSB 661.11] reste acquise les années suivantes si les
+l'Intendance cantonale des impôts.
+5 La déduction selon l'article 41, alinéa 1 LI [RSB 661.11] reste acquise les années suivantes si les
 
 revenus et la fortune déclarés chaque année sont inchangés.
-6 En cas de refus de la déduction spéciale, l’examen des conditions de remise au cours d’une éventuelle
+6 En cas de refus de la déduction spéciale, l'examen des conditions de remise au cours d'une éventuelle
 
 procédure de remise est réservé. Toute contestation dans le cadre de la taxation est exclue.
+
 Art. 43 [Teneur du 2. 6. 2010]
 Impôt sur les gains immobiliers, impôt sur les successions et donations
 Les conditions plus strictes de remise des impôts sur les gains immobiliers, sur les successions et sur les
 donations (Art. 240b, al. 2 LI [RSB 661.11]) peuvent être réunies en cas d'assainissement ou de donation
 équivalant à une prestation d'assistance visant à assurer la subsistance.
-
 Art. 44
 Obligations
 Les remises partielles d'impôt peuvent être assorties d'obligations concernant le paiement des montants
@@ -467,6 +479,9 @@ concordat extrajudiciaire.
 3 Le concordat extrajudiciaire doit pouvoir assainir durablement la situation économique de la personne
 
 contribuable. [Introduit le 29. 10. 2003]
+4 Le dividende concordataire est en général versé dans les 30 jours qui suivent l'établissement du
+
+concordat extrajudiciaire. [Introduuit le 17. 10. 2007]
 Art. 49
 Rachat d'actes de défaut de biens
 1 L'autorité de perception est compétente pour le rachat d'actes de défaut de biens. Les principes de la
@@ -481,6 +496,7 @@ Notification
 1 Les décisions relatives aux impôts cantonal, communal et paroissial font l'objet d'une notification unique.
 
 L'Intendance cantonale des impôts édicte les instructions nécessaires.
+
 2 Lorsque les décisions de remise d'impôt concordent, les motifs valent pour l'impôt cantonal et l'impôt
 
 communal.
@@ -490,7 +506,6 @@ qu'elle lui en fournisse les motifs par écrit.
 Art. 51 [Teneur du 20. 2. 2008]
 Réexamen de la demande de remise [Teneur du 20. 2. 2008]
 Toute modification a posteriori de la taxation fondant la remise d’impôt engendre un nouvel examen de la
-
 demande de remise.
 7. Eliminations de créances irrécouvrables
 Art. 52
@@ -569,13 +584,13 @@ indemnisées sous forme d'un montant forfaitaire variant selon les cas.
 Art. 55
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
+
 1. ordonnance du 28 octobre 1981 sur le calcul de l'intérêt moratoire et de la bonification d'intérêt
 (OCI) (RSB 661.733),
 2. ordonnance du 19 octobre 1994 concernant la remise et le sursis des impôts (ORSI) (RSB
 661.741.1).
 Art. 56
 Entrée en vigueur
-
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 Berne, le 18 octobre 2000
 Au nom du Conseil-exécutif,
@@ -652,6 +667,7 @@ perception]
 
 2003 de l'ordonnance sur la
 perception]
+
 sur les intérêts moratoires et les
 intérêts rémunératoires en matière
 d'impôts directs (RSB 661.738.2),
@@ -675,14 +691,6 @@ valable pour l'année fiscale 2003]
 
 –
 
-4,00
-
-–
-
-4,50
-
-–
-
 l'année fiscale 2002]
 
 2001 [ACE du 20.12.2000 pour
@@ -695,6 +703,15 @@ l'année fiscale 2000]
 l'année fiscale 1999]
 
 1998 [ACE du 22.10.1997 pour
+
+4,00
+
+–
+
+4,50
+
+–
+
 l'année fiscale 1998]
 
 1997 [ACE du 13.11.1996 pour
@@ -703,7 +720,6 @@ l'année fiscale 1997]
 Appendice
 18.10.2000 O
 ROB 00–101; en vigueur dès le 1. 1. 2001
-
 Modifications
 29.10.2003 O
 ROB 03–107; en vigueur dès le 1. 1. 2004
@@ -728,3 +744,5 @@ ROB 10–2; en vigueur dès le 1. 1. 2010
 ROB 10–49; en vigueur dès le 1. 1. 2011
 8.12.2010 O
 ROB 11–2; en vigueur dès le 1. 1. 2011
+6.4.2011 O
+ROB 11–39; en vigueur dès le 1. 7. 2011

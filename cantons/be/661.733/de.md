@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/109362/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/109371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -412,34 +412,48 @@ Art. 42
 ... [Aufgehoben am 2. 6. 2010]
 Art. 42a [Eingefügt am 17. 10. 2007]
 Besonderer Abzug nach Artikel 41 StG
-1 In den folgenden Fällen wird das steuerbare Einkommen auf Null gesetzt:
+1 Das steuerbare Einkommen wird bei rentenberechtigten Personen, die voraussichtlich dauerhaft in
 
+einem Pflege- oder Krankenheim oder in der Pflegeabteilung eines Altersheims leben, auf Null gesetzt,
+sofern [Fassung vom 6. 4. 2011]
 a
 
-bei rentenberechtigten Personen, die voraussichtlich dauerhaft in einem Pflege- oder
-Krankenheim oder in der Pflegeabteilung eines Altersheims leben, sofern die gesamten Einkünfte
-nach Abzug der Heimkosten weniger als die vom Regierungsrat festgesetzte freie Quote zur
-Bestreitung der persönlichen Auslagen betragen;
+die gesamten Einkünfte nach Abzug der Heimkosten weniger als die vom Regierungsrat
+festgesetzte freie Quote zur Bestreitung der persönlichen Auslagen betragen,
 
 b
 
-bei den übrigen Personen, wenn die gesamten Einkünfte das betreibungsrechtliche
-Existenzminimum voraussichtlich dauerhaft nicht übersteigen und keine Sozialhilfeleistungen
-bezogen werden.
+weder Eigentum noch Nutzniessung an Grundstücken vorliegt und
 
-2 Zu den Einkünften nach Absatz 1 zählen auch die steuerfreien Einkünfte.
-3 Der besondere Abzug ist ausgeschlossen, wenn
+c
+
+das in der Steuererklärung des betreffenden Jahres ausgewiesene Vermögen die
+Vermögensfreibeträge gemäss Artikel 11 Absatz 1 Buchstabe c des Bundesgesetzes vom 6.
+Oktober 2006 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung (ELG) [SR 831.30] nicht übersteigt.
+
+2 Das steuerbare Einkommen wird bei den übrigen Personen auf Null gesetzt, sofern [Fassung vom 6. 4.
+
+2011]
 
 a
 
-das in der Steuererklärung ausgewiesene Vermögen im Steuerjahr, für das der Abzug geltend
-gemacht wird, bei Alleinstehenden mehr als 25 000 Franken und bei Verheirateten mehr als 40
-000 Franken beträgt oder
+die gesamten Einkünfte das betreibungsrechtliche Existenzminimum voraussichtlich dauerhaft
+nicht übersteigen und keine Sozialhilfeleistungen bezogen werden,
 
 b
 
-Eigentum oder Nutzniessung an Grundstücken vorliegt.
+weder Eigentum noch Nutzniessung an Grundstücken vorliegt und
 
+c
+
+in der Steuererklärung des betreffenden Steuerjahres kein Vermögen ausgewiesen wird, wobei
+bei rentenberechtigten Personen das ausgewiesene Vermögen die Vermögensfreibeträge nach
+Absatz 1 Buchstabe c nicht übersteigen darf.
+
+3 Zu den Einkünften nach den Absätzen 1 und 2 zählen auch die steuerfreien Einkünfte. [Fassung vom 6.
+
+4. 2011]
 4 Die zuständige Gemeinde prüft die Berechtigung zum Abzug und stellt bei der kantonalen
 
 Steuerverwaltung Antrag.
@@ -490,6 +504,7 @@ dem aussergerichtlichen Nachlassvertrag erreicht werden können. [Eingefügt am 
 4 In der Regel erfolgt die Zahlung der Nachlassdividende innerhalb von 30 Tagen nach Zustandekommen
 
 des aussergerichtlichen Nachlasses. [Eingefügt am 17. 10. 2007]
+
 Art. 49
 Rückkauf von Verlustscheinen
 1 Für den Rückkauf von Verlustscheinen ist die Bezugsbehörde zuständig. Die Erlassgrundsätze finden
@@ -577,6 +592,7 @@ vorstehenden Bestimmungen sinngemäss.
 2 Für den Erlass gelten die Artikel 240, 240a bis 240c StG [BSG 661.11] und die vorstehenden
 
 Bestimmungen sinngemäss. Vorbehalten bleiben spezialgesetzliche Sondernormen.
+
 9. Entschädigung
 Art. 54
 1 Bei gegenseitiger Aufgabenerfüllung im Bezugsbereich durch Kanton und Gemeinden wird der Aufwand
@@ -665,6 +681,16 @@ Bezugsverordnung vom
 
 –
 
+Bezugsverordnung vom 29.
+Oktober 2003]
+
+2003 [Verordnung vom 27.
+November 2002 über Verzugs- und
+Vergütungszins bei den direkten
+Steuern für das Steuerjahr 2003]
+
+2002 [RRB vom 19.12.2001 für
+
 3,75
 
 –
@@ -676,25 +702,6 @@ Bezugsverordnung vom
 4,00
 
 –
-
-Bezugsverordnung vom 29.
-Oktober 2003]
-
-2003 [Verordnung vom 27.
-November 2002 über Verzugs- und
-Vergütungszins bei den direkten
-Steuern für das Steuerjahr 2003]
-
-2002 [RRB vom 19.12.2001 für
-das Steuerjahr 2002]
-
-2001 [RRB vom 20.12.2000 für
-das Steuerjahr 2001]
-
-2000 [RRB vom 14.12.1999 für
-das Steuerjahr 2000]
-
-1999 [RRB vom 20.12.1998 für
 
 4,00
 
@@ -708,6 +715,15 @@ das Steuerjahr 2000]
 
 –
 
+das Steuerjahr 2002]
+
+2001 [RRB vom 20.12.2000 für
+das Steuerjahr 2001]
+
+2000 [RRB vom 14.12.1999 für
+das Steuerjahr 2000]
+
+1999 [RRB vom 20.12.1998 für
 das Steuerjahr 1999]
 
 1998 [RRB vom 22.10.1997 für
@@ -742,3 +758,5 @@ BAG 10–2, in Kraft am 1. 1. 2010
 BAG 10–49, in Kraft am 1. 1. 2011
 8.12.2010 V
 BAG 11–2, in Kraft am 1. 1. 2011
+6.4.2011 V
+BAG 11–39, in Kraft am 1. 7. 2011
