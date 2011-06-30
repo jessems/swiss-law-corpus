@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50"
 title: "Loi sur l’organisation et le personnel de la prison"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/171069/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/171070/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31004"
 format: "pdf"
 ---
@@ -141,7 +141,7 @@ Art. 15A(14)Prestations spéciales
 lorsque celle-ci est la conséquence de lésions subies dans l'accomplissement du service.
 2 Le Conseil d’Etat peut déléguer cette compétence au chef du département agissant d’entente avec l’office du personnel de l’Etat.
 Art. 16(21) Age de la retraite et limite d'âge
-1 L'âge de la retraite des fonctionnaires de la prison est fixé à 58 ans.
+1 Les fonctionnaires de la prison peuvent prendre leur retraite dès l'âge de 58 ans. (23)
 2 La limite d'âge pour les fonctionnaires de la prison est fixée à 65 ans.
 Art. 17 Peines disciplinaires
 1 Les peines disciplinaires qui peuvent être infligées au personnel de la prison sont, suivant la gravité du cas :
@@ -179,7 +179,8 @@ fonctionnaire auquel est reproché un manquement incompatible avec les devoirs d
 5 Les statuts de la caisse de prévoyance sont réservés.
 Art. 20(15) Recours hiérarchique
 Le Conseil d'Etat peut instaurer un recours préalable hiérarchique pour les décisions concernant les membres du personnel soumis à la présente loi.
-Art. 20A(15) Proposition de réintégration par la chambre administrative de la Cour de justice (22)
+Art. 20A(15) Proposition de réintégration par la chambre administrative
+de la Cour de justice (22)
 1 La chambre administrative de la Cour de justice (22) qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit peut proposer à
 l'autorité compétente la réintégration.
 2 En cas de décision négative de l'autorité compétente, la chambre administrative de la Cour de justice (22) fixe une indemnité dont le montant ne peut être inférieur à 1 mois et
@@ -291,6 +292,7 @@ Entrée en vigueur
 31.08.2010
 03.12.2010
 01.01.2011
+15.04.2011
 
 01.01.2009
 01.01.2009
@@ -300,6 +302,7 @@ Entrée en vigueur
 31.08.2010
 01.01.2011
 01.01.2011
+01.07.2011
 
 Modifications :
 1. n.t. : 1/2
@@ -326,3 +329,4 @@ a. : 30, 31
 20. n.t. : rectification selon 7C/1, B 2 05 (1/2, 9/1, 14A/4, 21)
 21. n.t. : 16
 22. n.t. : rectification selon 7C/1, B 2 05 (20A (note), 20A/1, 20A/2, 20A/3)
+23. n.t. : 16/1
