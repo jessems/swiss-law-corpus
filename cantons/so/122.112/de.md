@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.112"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/76344/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/76351/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Organisation des
 Regierungsrates und der Verwaltung
 (RVOV)
-Vom 11. April 2000 (Stand 1. Januar 2011)
+Vom 11. April 2000 (Stand 1. Juli 2011)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Gesetz über die Organisation des Regierungsrates und der
@@ -164,7 +164,7 @@ Das Finanzdepartement führt die Amtschreibereien (einschliesslich die Betreibun
 1
 Das Finanzdepartement lädt die Amtschreiber und die Amtschreiberinnen
 zur Sicherstellung der Führung der Amtschreibereien und des kantonalen
-Konkursamtes nach § 18bis Absatz 2 bei Bedarf zu einer Konferenz ein. Die
+Konkursamtes nach § 18 bis Absatz 2 bei Bedarf zu einer Konferenz ein. Die
 Einladung ist dem Obergericht und dem Amtschreiberei-Inspektorat zur
 Kenntnis zu bringen.
 
@@ -179,7 +179,7 @@ Das Amtschreiberei-Inspektorat führt zur Sicherstellung der Fachaufsicht
 nach § 22 Absatz 2 des Gesetzes über die Organisation des Regierungsrates
 und der Verwaltung1) sowie zur Sicherstellung der Fachausbildung nach Bedarf Fach-Amtschreiberkonferenzen durch. Grundlage bildet das Pflichtenheft des Obergerichtes für den Amtschreiberei-Inspektor oder die Amtschreiberei-Inspektorin. In der Regel nehmen auch die übrigen Notare und
 Notarinnen der Amtschreibereien und des kantonalen Konkursamtes an
-diesen Konferenzen teil. Die Einladung ist dem Obergericht und dem Finanzdepartement zur Kenntnis zu bringen.
+diesen Konferenzen teil. Die Einladung ist dem Obergericht und dem Fi nanzdepartement zur Kenntnis zu bringen.
 3
 Zur Erledigung von Aufträgen aus den Amtschreiberkonferenzen nach
 den Absätzen 1 und 2 sowie zur Besprechung von fachlichen und betrieblichen Problemen aus der Praxis der Amtschreibereien und des kantonalen
@@ -199,7 +199,7 @@ a)
 Verzeichnis der Kern-Departemente und der Sachgebietszuteilung
 vom 11. Dezember 19902);
 b)
-Reglement für die Staatskanzlei vom 19. April 19683);
+Reglement für die Staatskanzlei vom 19. April 1968 3);
 c)
 Verordnung über die Reorganisation des Volkswirtschaftsdepartementes4).
 § 20
@@ -233,7 +233,7 @@ Teilrevision vom 20. März 2006*
 1
 Der Sitz des Konkursamtes Olten für die Amteien Olten-Gösgen sowie
 Thal-Gäu und des Konkursamtes Dornach für die Amtei Dorneck-Thierstein
-befindet sich ab 1. Juli 2006 in Oensingen. Die beiden Konkursämter werden vom 1. Juli 2006 bis am 31. Dezember 2006 vom Chef des Konkursamtes Olten geführt und per 1. Januar 2007 in das kantonale Konkursamt integriert.
+befindet sich ab 1. Juli 2006 in Oensingen. Die beiden Konkursämter werden vom 1. Juli 2006 bis am 31. Dezember 2006 vom Chef des Konkursamtes Olten geführt und per 1. Januar 2007 in das kantonale Konkursamt in tegriert.
 2
 Das Konkursamt Solothurn wird per 1. Januar 2007 nach Oensingen verlegt und in das kantonale Konkursamt integriert.
 § 23*
@@ -428,35 +428,29 @@ GS Fundstelle
 7
 
 122.112
+Anhang zur RVOV
 Departemente und ihre Aufgaben
 (§ 16 Abs. 2 RVOG, § 9 Abs. 1 RVOV)
-
-Anhang zur RVOV
-
 DEPARTEMENT
 
 Aufgaben
 
 STAATSKANZLEI (STK)
 
-- Planung und Controlling, Koordination und Dokumentation
-auf Regierungs- und Kantonsratsebene
+- Planung und Controlling, Koordination und Dokumentation auf
+Regierungs- und Kantonsratsebene
 - Organisation der Sitzungen und Anlässe des Regierungsrates
 und des Kantonsrates, Protokollführung
-- Ausfertigung und Versand von Beschlüssen und Schreiben,
-Geschäftskontrolle
+- Ausfertigung und Versand von Beschlüssen und Schreiben, Geschäftskontrolle
 - Information, Datenschutz und Kommunikation1)
 - Legalisationen
 - Politische Rechte, Wahlen und Abstimmungen
 - Gesetzessammlung und amtliche Publikationen
 - Vorprüfung und redaktionelle Bereinigung von Erlassen und
 Erlassänderungen2)
-- Koordination, Beratung und Schulung im Bereich der Recht­
-setzung3)
-- Rechtsanwälte und Notare (inkl. Ausbildung und Aufsicht), ju­
-ristische Grundausbildung4)
-- Gerichtsorganisation, Zivil-, Straf- und Verwaltungsverfah­
-rensrecht5)
+- Koordination, Beratung und Schulung im Bereich der Rechtsetzung3)
+- Rechtsanwälte und Notare (inkl. Ausbildung und Aufsicht), juristische Grundausbildung4)
+- Gerichtsorganisation, Zivil-, Straf- und Verwaltungsverfahrensrecht5)
 - Staatshaftung, Regress und Schadenersatzverfahren gegen
 Staatsbedienstete gemäss Verantwortlichkeitsgesetz6)
 - Öffentliches Beschaffungsrecht7)
@@ -465,23 +459,14 @@ Staatsbedienstete gemäss Verantwortlichkeitsgesetz6)
 - Beschaffung von Lehrmitteln, Büchern und Büromaterial
 - Aufbewahrung und Pflege von Archivgut
 
-1
-2
-3
-4
-5
-6
-7
-8
-
-)
-)
-)
-)
-)
-)
-)
-)
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
 
 STK Lemma 4 Fassung vom 21. Oktober 2003.
 STK Lemma 8 eingefügt am 28. September 2010.
@@ -495,11 +480,6 @@ STK Lemma 14 eingefügt am 28. September 2010.
 1
 
 122.112
-Departemente und ihre Aufgaben
-(§ 16 Abs. 2 RVOG, § 9 Abs. 1 RVOV)
-
-Anhang zur RVOV
-
 DEPARTEMENT
 
 Aufgaben
@@ -508,12 +488,10 @@ BAU- UND JUSTIZDEPARTEMENT (BJD)
 
 - Raumplanung
 - Natur-, Heimat- und Landschaftsschutz
-- Bau- und Verwaltung staatlicher Liegenschaften (inkl. Büro­
-mobiliar)
+- Bau- und Verwaltung staatlicher Liegenschaften (inkl. Büromobiliar)
 - Wohnbauförderung
 - Bau, Betrieb und Unterhalt der Kantons- und Nationalstrassen
-- Planung, Bestellung und Abgeltung der Leistungen des öf­
-fentlichen Verkehrs
+- Planung, Bestellung und Abgeltung der Leistungen des öffentlichen Verkehrs
 - Wasserbau und Wassernutzung
 - Umweltschutz1)
 - Geologie und Bergbauregal
@@ -525,54 +503,42 @@ fentlichen Verkehrs
 - ...7)
 - Amtliche Vermessung; SO!GIS-Koordination8)
 - Denkmalpflege, Archäologie, Kulturgüterschutz9)
+- Verkehrssicherheit bei Strassen10)
 
 DEPARTEMENT FÜR
 BILDUNG UND KULTUR
 (DBK)
 
--
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-
-2
-
-)
-)
-)
-)
-)
-)
-)
-)
-)
-)
-)
-
-Schulrecht und Schulkoordination
-Förderung der Chancengleichheit (Stipendien und Darlehen)
-Kindergartenwesen
-Volksschulwesen
-Beratungsdienste (Schulpsychologischer Dienst, Berufs- und
+- Schulrecht und Schulkoordination
+- Förderung der Chancengleichheit (Stipendien und Darlehen)
+- Kindergartenwesen
+- Volksschulwesen
+- Beratungsdienste (Schulpsychologischer Dienst, Berufs- und
 Studienberatung)
-Aus- und Weiterbildung der Lehrkräfte
-Mittelschulwesen
-Berufsbildung
-Fachschul-, Fachhochschul- und Hochschulwesen
-Kulturpflege
-...10)
-Kirchenwesen
-Sport
-Bildungswesen im Bereich der Gesundheitsberufe11)
+- Aus- und Weiterbildung der Lehrkräfte
+- Mittelschulwesen
+- Berufsbildung
+- Fachschul-, Fachhochschul- und Hochschulwesen
+- Kulturpflege
+- ...11)
+- Kirchenwesen
+- Sport
+- Bildungswesen im Bereich der Gesundheitsberufe12)
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+
+2
 
 BJD Inkrafttreten der Neuorg. 'Umweltschutz unter einem Dach': 1. Januar 2001.
 BJD Lemma 10 Fassung vom 12. Juli 2005.
@@ -583,12 +549,11 @@ BJD Lemma 14 aufgehoben am 28. September 2010.
 BJD Lemma 15 aufgehoben am 28. September 2010.
 BJD Lemma 16 angefügt am 12. Juli 2005.
 BJD Lemma 17 Fassung vom 28. September 2010.
+BJD Lemma 18 angefügt am 5. April 2011.
 DBK Lemma 11 aufgehoben am 12. Juli 2005.
 DBK Lemma 14 angefügt am 12. Juli 2005.
 
 122.112
-Departemente und ihre Aufgaben
-(§ 16 Abs. 2 RVOG, § 9 Abs. 1 RVOV)
 DEPARTEMENT
 
 Aufgaben
@@ -596,47 +561,32 @@ Aufgaben
 FINANZDEPARTEMENT
 (FD)
 
--
-
--
-
-1
-2
-3
-4
-5
-
-)
-)
-)
-)
-)
-
-Anhang zur RVOV
-
-Finanzen und Controlling
-Rechnungswesen
-...1)
-Statistik
-Personal (inkl. Personal- und Organisationsentwicklung)
-Steuern (ohne Motorfahrzeug- und Schiffsteuer)
-Gebühren
-Erlass von Steuern und Gebühren
-Informatik/Telekommunikation
-Organisation und Arbeitsrationalisierung
-Büromaschinen
-Versicherungen
-Bewilligung von Grundstückerwerb durch Personen im Aus­
-land
-Aufsicht über den Erwerb von landwirtschaftlichen Gewerben
+- Finanzen und Controlling
+- Rechnungswesen
+- ...1)
+- Statistik
+- Personal (inkl. Personal- und Organisationsentwicklung)
+- Steuern (ohne Motorfahrzeug- und Schiffsteuer)
+- Gebühren
+- Erlass von Steuern und Gebühren
+- Informatik/Telekommunikation
+- Organisation und Arbeitsrationalisierung
+- Büromaschinen
+- Versicherungen
+- Bewilligung von Grundstückerwerb durch Personen im Ausland
+- Aufsicht über den Erwerb von landwirtschaftlichen Gewerben
 und Grundstücken
-Finanzkontrolle (personell)2)
-Grundbuch, Erbschaften, Betreibungen, Konkurse, Handelsund Güterrechtsregister, Notariat (finanziell; personell; orga­
-nisatorisch3)
-Amtschreiberei-Inspektorat (finanziell; personell; organisato­
-risch)4)
-Kantonale Pensionskasse Solothurn (personell)5)
-Salzregal
+- Finanzkontrolle (personell)2)
+- Grundbuch, Erbschaften, Betreibungen, Konkurse, Handelsund Güterrechtsregister, Notariat (finanziell; personell; organisatorisch3)
+- Amtschreiberei-Inspektorat (finanziell; personell; organisatorisch)4)
+- Kantonale Pensionskasse Solothurn (personell)5)
+- Salzregal
+
+1)
+2)
+3)
+4)
+5)
 
 FD Lemma 3 aufgehoben am 12. Juli 2005.
 FD Lemma 15 Fassung vom 12. Juli 2005.
@@ -647,11 +597,6 @@ FD Lemma 18 Fassung vom 12. Juli 2005.
 3
 
 122.112
-Departemente und ihre Aufgaben
-(§ 16 Abs. 2 RVOG, § 9 Abs. 1 RVOV)
-
-Anhang zur RVOV
-
 DEPARTEMENT
 
 Aufgaben
@@ -660,30 +605,25 @@ DEPARTEMENT DES
 INNERN (DDI)
 
 - Gesundheitsvorsorge
-- Aufsicht über Medizinalpersonen und andere Berufe im Ge­
-sundheitswesen sowie über Privatspitäler und andere statio­
-näre, teilstationäre und ambulante Einrichtungen des Ge­
-sundheitswesens
+- Aufsicht über Medizinalpersonen und andere Berufe im Gesundheitswesen sowie über Privatspitäler und andere stationäre, teilstationäre und ambulante Einrichtungen des Gesundheitswesens
 - Ausserkantonale Spitalbehandlungen
 - ...1)
 - Spitalführung, Spitalplanung, Spitalfinanzierung, Spitaltaxen
 und -tarife
 - ...2)
 - Soziale Sicherheit (Sozial- und Krankenversicherung, soziale
-Dienste, Sozialhilfe, Sozialprojekte und soziale Dienstleistun­
-gen)
+Dienste, Sozialhilfe, Sozialprojekte und soziale Dienstleistungen)
 - Freiheitsentziehung und Betreuung
-- Administrative und technische Verkehrssicherheit
+- Verkehrssicherheit bei Motorfahrzeugen und Führern3)
 - Ausländerwesen
 - Aufrechterhaltung der öffentlichen Sicherheit und Ordnung
 - Verhütung und Verfolgung von Straftaten
-- ...3)
+- ...4)
 
-VOLKSWIRTSCHAFTSDEPARTEMENT
-(VWD)
+VOLKSWIRTSCHAFTSDEPARTEMENT (VWD)
 
-- Interkantonale und grenzüberschreitendende Zusammenar­
-beit - Europafachstelle
+- Interkantonale und grenzüberschreitendende Zusammenarbeit
+- Europafachstelle
 - Jagd und Fischerei
 - Arbeitslosenversicherung und Arbeitsvermittlung
 - Ausländische Arbeitnehmer
@@ -695,29 +635,24 @@ beit - Europafachstelle
 - Bäuerliches Bildungszentrum Wallierhof
 - Schutz und Nutzung Wald und Staatsforstbetriebe
 - Verteidigung
-- Bevölkerungsschutz4)
+- Bevölkerungsschutz5)
 - Sozialversicherungen (AHV/IV/EL/EO/FAK/IPV)
 - Gebäudeversicherung, Feuerwehr, Brandschutz
-- Aufsicht über berufliche Vorsorge und Stiftungen5)
+- Aufsicht über berufliche Vorsorge und Stiftungen6)
 - Gemeinden (inkl. Zivilstand und Bürgerrecht, Finanzausgleich
 
-1
-2
-3
-4
-5
+1)
+2)
+3)
+4)
+5)
+6)
 
 4
-
-)
-)
-
-)
-)
-)
 
 DDI Lemma 4 aufgehoben am 12. Juli 2005.
 DDI Lemma 6 aufgehoben am 12. Juli 2005.
+DDI Lemma 9 Fassung vom 5. April 2011.
 DDI Lemma 13 aufgehoben am 12. Juli 2005.
 VWD Lemma 13 Fassung vom 28. September 2010.
 VWD Lemma 16 angefügt am 21. Oktober 2003.
