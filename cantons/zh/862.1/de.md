@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "862.1"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/862.1-069.html"
+version: "2011-07-01"
+source: "https://zh.odat.ch/cc/862.1-073.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22539"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -293,7 +293,7 @@ Gebäude, welche zum Abbruch bestimmt oder wegen Zerfalls nicht mehr benützbar 
 
 In Ausführung begriffene Bauten oder wesentliche Änderungen an bestehenden Bauten sind entsprechend dem Baufortschritt versichert.
 
-###### § 38 Pflichten des Versicherten – a. Gefahr-erhöhung und-verminderung
+###### § 38 Pflichten des Versicherten – a. Gefahr-erhöhung und -verminderung
 
 <sup>1</sup> Der Versicherte hat der Anstalt alle Gefahrerhöhungen, die für das Versicherungsverhältnis von Bedeutung sein können, innert Monatsfrist zu melden.
 
@@ -535,19 +535,11 @@ Im Strafverfahren gegen den Verursacher des Schadens hat die Anstalt die Stellun
 
 # IX. Rechtsschutz
 
-###### § 75[^3] Rekurskommission der Gebäudeversicherung
+###### § 75[^7]
 
-<sup>1</sup> Der Rekurskommission der Gebäudeversicherung gehören fünf Mitglieder und zwei Ersatzmitglieder an.
+###### § 76[^8] Versicherungsbereich
 
-<sup>2</sup> Der Regierungsrat wählt die Mitglieder und die Ersatzmitglieder auf Amtsdauer der kantonalen Behörden.
-
-<sup>3</sup> Die Rekurskommission erledigt Streitigkeiten in Dreierbesetzung.
-
-<sup>4</sup> Die Rekurskommission ist in ihrer Rechtsprechung unabhängig.
-
-###### § 76[^3] Rekurs Rekursrecht
-
-Gegen die Anordnungen der Anstalt im Versicherungsbereich kann Rekurs erhoben werden.
+Gegen Anordnungen der Anstalt im Versicherungsbereich kann Rekurs beim Baurekursgericht[^9] erhoben werden.
 
 ###### § 77[^1] Personalrecht; administrative Belange
 
@@ -559,13 +551,13 @@ Gegen die Anordnungen der Anstalt im Versicherungsbereich kann Rekurs erhoben we
 
 # X. Schluss- und Übergangsbestimmungen
 
-###### § 79[^7] Vollzugsverordnung
+###### § 79[^10] Vollzugsverordnung
 
 ###### § 80 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Durch dieses Gesetz werden die §§ 1–20, 21 Abs. 2, 22–30, 33–39, 42–61 und 75–76 des Gesetzes über die Gebäudeversicherung vom 28. Januar 1934 mit den seitherigen Änderungen aufgehoben.
 
-<sup>2</sup> Die §§ 31, 32, 40 und 41 werden auf einen vom Regierungsrat zu bestimmenden Zeitpunkt aufgehoben.[^8]
+<sup>2</sup> Die §§ 31, 32, 40 und 41 werden auf einen vom Regierungsrat zu bestimmenden Zeitpunkt aufgehoben.[^11]
 
 ###### § 81 Änderung bisherigen Rechts
 
@@ -585,9 +577,9 @@ Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wir
 
 ###### § 83 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^9].
+<sup>1</sup> Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^12].
 
-<sup>2</sup> Der Regierungsrat ist ermächtigt, die §§ 31 und 46 gesondert auf einen späteren Zeitpunkt in Kraft zu setzen[^10].
+<sup>2</sup> Der Regierungsrat ist ermächtigt, die §§ 31 und 46 gesondert auf einen späteren Zeitpunkt in Kraft zu setzen[^13].
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 45, 418 und GS VI, 655.
@@ -595,8 +587,11 @@ Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wir
 [^4]: Eingefügt durch G vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
 [^5]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^6]: SR 210.
-[^7]: Aufgehoben durch G vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
-[^8]: Aufgehoben seit 1. Januar 1982 (OS 48, 252).
-[^9]: In Kraft seit 1. Januar 1976, mit Ausnahme der §§ 31 und 46.
-[^10]: In Kraft seit 1. Januar 1982 (OS 48, 252).
-[^11]: LS 175.2.
+[^7]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2011.
+[^8]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2011.
+[^9]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Juli 2011.
+[^10]: Aufgehoben durch G vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
+[^11]: Aufgehoben seit 1. Januar 1982 (OS 48, 252).
+[^12]: In Kraft seit 1. Januar 1976, mit Ausnahme der §§ 31 und 46.
+[^13]: In Kraft seit 1. Januar 1982 (OS 48, 252).
+[^14]: LS 175.2.
