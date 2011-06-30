@@ -1,653 +1,169 @@
 ---
 jurisdiction: "AR"
 number: "731.111.2"
-title: "Verzeichnis der Staatsstrassen"
+title: "Verzeichnis der Kantonsstrassen"
 lang: "de"
-version: "1993-08-17"
-source: "https://www.lexfind.ch/tolv/7275/de"
+version: "2011-07-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/731.111.2/versions/552/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2013"
-format: "pdf"
+format: "lexwork"
 ---
 
-453
-
-Ausserrhodische Gesetzessammlung
-
 731.111.2
 
-Verzeichnis der Staatsstrassen
-vom 17. August 1993
+Verzeichnis<br>der Kantonsstrassen
 
-Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 1 der Verordnung1) vom 26. Februar 1973 zum Gesetz2) vom
-30. April 1972 über die Staatsstrassen,
+vom 31.05.2011 (Stand 01.07.2011)
+
+Der Regierungsrat von Appenzell Ausserrhoden,
+
+gestützt auf Art. 8 des Strassengesetzes vom 26. Oktober 2009[^1],
+
 beschliesst:
 
-1. Die Staatsstrassen werden wie folgt in die Klassen gemäss Art. 3 des
-Strassengesetzes2) eingeteilt:
+###### Ziff. 1
+
+<sup>1</sup> Die Kantonsstrassen werden wie folgt in die Klassen gemäss Art. 6 des Strassengesetzes eingeteilt:
+
+# (A.) Hochleistungsstrassen (HLS)
+
+###### Ziff. 2 Hochleistungsstrassen
+
+<sup>1</sup>
+
+- 80 Herisau, Durchgangsstrasse (inkl. Rampen) (Kreuzweg–Schwänliplatz–Industriestrasse) 1289 m
+- 90 Umfahrung Teufen (inkl. Rampen) (Lustmühle–Hinterbüel–Schönenbüel–Sammelbüel) 4970 m
+
+Total 6259 m.
+
+# (B.) Hauptverkehrsstrassen (HVS)
+
+###### Ziff. 3 Hauptverkehrsstrassen
+
+<sup>1</sup>
+
+- 1 Herisau–Winkeln (Platz–Obstmarkt–"Migros-Kreisel"–Heinrichtsbad–Kantonsgrenze SG) 2085 m
+- 2 Herisau–Waldstatt (Platz–Poststrasse–Kreuzung Poststrasse–Alpsteinstrasse–Mooshalde) 2628 m
+- 3 Herisau–Gossau ("Pomodoro"–Alte Bahnhofstrasse–Spittel–Kath. Kirche–Kreuzweg–Kantonsgrenze SG) 2004 m
+- 4.1 Herisau, Bahnhofstrasse (Obstmarkt–"Pomodoro"–Kreuzung Bahnhofstrasse) 554 m
+- 4.2 Herisau, obere Güterstrasse (Kath. Kirche–Kreuzung Bahnhofstrasse) 100 m
+- 5 Herisau, Mühlestrasse (Bahnhof–Schwänliplatz) 668 m
+- 6 St. Gallen–Herisau (Kantonsgrenze SG–Alter Zoll–St.Gallerstrasse–"Fluora"–Kreuzweg–Cilanderstrasse–Schwänliplatz– Industriestrasse–Kreuzung Poststrasse) 3371 m
+- 7 Waldstatt–Schönengrund (Mosshalde–Hirschenkreuzung Waldstatt–Kirche–Brisig–Tüfi–Kantonsgrenze SG) 6071 m
+- 8 Waldstatt–Urnäsch (Hirschenkreuzung Waldstatt–Schulhaus–Zürchersmühle–Kronenkreuzung Urnäsch) 6196 m
+- 9 Waldstatt–Hundwil (Mooshalde–Auherhof–Hundwil–Sonderau) 3604 m
+- 9.1 Waldstatt, Hirschenkreuzung–Auerhof 592 m
+- 10 Hundwil–Stein (Sonderau– Hagtobel–"Schaukäsi") 2421 m
+- 11 Stein–Teufen ("Schaukäsi"–Gmündertobel–ARA Teufen–Hinterbüel–"Sternen" Niederteufen) 4006 m
+- 12 St. Gallen–Teufen–Bühler–Gais (Kantonsgrenze SG–Lustmühle–"Sternen" Niederteufen–Bahnhof–Sammelbüel–Bühler–Käsgaden–Weier-Kreisel) 10635 m
+- 13 Appenzell–Gais–Altstätten(Kantonsgrenze Al–Weier-Kreisel–Gais–Kantonsgrenze SG) 5069 m
+- 14 Teufen–Speicher (Bahnhof–Gählern–Steinegg–Almenweg–Brugg) 5049 m
+- 15 St. Gallen–Speicher–Trogen (Kantonsgrenze SG–Speicher–Brugg–Landsgemeindeplatz) 4135 m
+- 16 Trogen–Wald–Heiden (Landsgemeindeplatz Trogen–Wald–Kaien–Heiden–Werdstrasse–Freihof) 10115 m
+- 17 Heiden–Eggersriet (Freihof–Poststrasse –Lindenplatz–Grub–Kantonsgrenze SG) 3610 m
+- 18 Heiden–Rheineck (Werdstrasse–Rosentalstrasse–Hinterergeten–Wolfhalden–Unterlindenberg–Bruggmühle–"Hohe Lust"–Schneggentöbeli–Kantonsgrenze SG) 5561 m
+- 25 Hundwil–Appenzell (Sonderau–Hargarten–Kantonsgrenze AI) 2376 m
+
+Total 80839 m.
+
+# (C.) Regionalverbindungsstrassen (RVS)
+
+###### Ziff. 4 Regionalverbindungsstrassen
+
+<sup>1</sup>
+
+- 20.2 Herisau–Degersheim (Schwänliplatz–"Huber+Suhner"–"Friedeck"–Schachen–Kantonsgrenze SG) 5844 m
+- 22 Herisau–Schwellbrunn ("Huber+Suhner"–Ifang–Ädelswil–Kirche Schwellbrunn) 4621 m
+- 23 Waldstatt, Schulstrasse (Kirche–Schulhaus) 90 m
+- 24 Urnäsch–Appenzell (Kronenkreuzung Urnäsch–Chronbach–Bömmeli–Kantonsgrenze Al) 2263 m
+- 26 Urnäsch–Schwägalp (Kronenkreuzung Urnäsch–Hofbach–Rossfall–Kantonsgrenze SG [Passhöhe]) 10313 m
+- 27 Teufen, ARA–Lustmühle (ARA Teufen–Battenhaus-Lustmühle) 1842 m
+- 30 St.Gallen–Rehetobel (Kantonsgrenze SG–Speicherschwendi–Tiefenschwendi –Zweibrücken) 2182 m
+- 31 Heiden, Asylstrasse (Werdstrasse–Kohlplatz) 307 m
+- 32 Heiden–Oberegg (Rosentalstrasse–Schwimmbad–Kohlplatz–Bissau–Kantonsgrenze Al) 1645 m
+- 33 Reute–Berneck (Kantonsgrenze AI–Schachen–Reute–Kantonsgrenze Al) 2719 m
+- 34 Lutzenberg–Walzenhausen–Berneck (Schneggentöbeli–Brenden– Alte Post Walzenhausen–Platz–Bild–Kantonsgrenze Al) 5731 m
+- 35 Rehetobel, Zweibrücke–Kaien (Zweibrücken–Robach–Rehetobel–Kaien) 6244 m
+- 37 Thal–Lutzenberg (Kantonsgrenze SG–Hof–Schneggentöbeli) 673 m
+- 43 Zürchersmühle–Gonten (Zürchersmühle–Zürchersmühlebrücke–Lehnen–Chronbach)1265 m
+- 45 Stein–Appenzell ("Schaukäsli"–Sägehüsli–Kantonsgrenze AI) 3060 m
+- 46 Teufen–Haslen (Schönenbüel–Lochmühle–Kantonsgrenze AI) 1372 m
+- 48 Speicher–Speicherschwendi (Brugg–Halden–Tüfenschwendi) 2931 m
+
+Total 53102 m.
+
+# (D.) Lokalverbindungsstrassen (LVS)
+
+###### Ziff. 5 Lokalverbindungsstrassen
+
+<sup>1</sup>
+
+- 4.3 Herisau, Güterstrasse (Kreuzung Bahnhofstrasse–Busdepot–"Fluora") 688 m
+- 19 Heiden, Freihof–Hinterergeten (Freihof–Freihofstrasse–Poststrasse–Kirchplatz–Bahnhofstrasse–Bahnhof–Brunnhalde–Hinterergeten) 751 m
+- 19.1 Heiden, Freihof–Poststrasse (Freihof–Poststrasse) 97 m
+- 20.1 Herisau, Schmiedgasse–neue Steig (Platz–Schmiedgasse–neue Steig–Schwänliplatz) 597 m
+- 21.1 Herisau, Buchenstrasse ("Migros-Kreisel"–Buchenstrasse–Ebnet) 359 m
+- 21.2 Herisau, Schützenstrasse (Ebnet–Schützenstrasse–Alter Zoll) 1184 m
+- 21.3 Herisau, Waisenhausstrasse (Ebnet–Busdepot) 599 m
+- 29 Trogen-Altstätten (Landsgemeindeplatz Trogen–Neuschwendi–Kantonsgrenze AI, [Landmark]) 5063 m
+- 34.1 Walzenhausen, Bahnhof–Kreuzung Dorf 97 (Bahnhof Walzenhausen–Kreuzung Dorf 97) 146 m
+- 38 Schwellbrunn–Dicken (Risi–Landscheidi–Kantonsgrenze SG) 2932 m
+- 39 Schwellbrunn–Schönengrund (Rank–Risi–Tobelacker–Tüfi) 2551 m
+- 40 Herisau, Huebstrasse ("Friedeck"–Hueb–Stuel–Schachen) 2554 m
+- 41 Schwellbrunn–Degersheim (Brisig–Säntisblick–Rank–Kirche Schwellbrunn–Gass–Untere Mühle–Kantonsgrenze SG) 6208 m
+- 42 Schönengrund–Hemberg (Kantonsgrenze SG [Teufenbachbrücke]–Schönengrund–Kantonsgrenze SG) 1527 m
+- 43.1 Hundwil–Zürchersmühle (Hundwil–Örtlismühli– Zürchersmühlebrücke) 5481 m
+- 44 Urnäsch–Hemberg (Hofbach–Schönau–Kantonsgrenze SG) 5943 m
+- 47 Bühler–Trogen (Bühler–Wissegg–Landsgemeindeplatz Trogen) 5577 m
+- 49 Grub–Rehetobel (Kantonsgrenze SG–Riemen–Robach) 2572 m
+- 50 Kaien–Oberegg (Kaien–Gstalden–Kantonsgrenze Al) 2818 m
+- 51.1 Grub AR–Grub SG (Grub–Kirche–Kantonsgrenze SG) 169 m
+- 51.2 Wienacht, Kantonsgrenze SG–Rorschach (Kantonsgrenze SG–Landegg–Kantonsgrenze SG) 974 m
+- 51.3 Wienacht, Landegg–Tobel–Thal (Landegg–Wienacht–Tobel–Kantonsgrenze SG [Thal]) 2544 m
+- 52 Heiden–Thal (Bahnhof–Stöckli–Engi–Kantonsgrenze SG) 2363 m
+- 53 Wald–Haggen (Wald–Nüret–Kantonsgrenze Al) 3725 m
+- 54 Wolfhalden–Lachen–Walzenhausen (Wolfhalden–Schönenbüel–Lachen–Nord) 6605 m
+- 55 Wolfhalden–Thal (Unterlindenberg–Hasli–Kantonsgrenze SG) 1897 m
+- 56 Walzenhausen–St. Margrethen (Platz–Gaismoos–Kantonsgrenze SG) 1385 m
+- 57 Reute–Altstätten (Reute–Mohren–Hard–Bruggtobel–Kantonsgrenze SG) 4799 m
+- 57.1 Reute–Rebstein (Hard [Abzweigung nach Rebstein]–Kantonsgrenze SG) 181 m
+- 58 Wolfhalden–Zelg–Walzenhausen (Bruggmühle–Mühltobel–Zelg–Nord–Bahnhof–Kreuzung Dorf 65) 4067 m
+- 59 Lutzenberg, Haufen–Brenden ("Hohe Lust"–Fuchsacker–Brenden) 1022 m
+- 60 Walzenhausen–Au (Bild–Wilen–Leuchen–Kantonsgrenze SG) 1244 m
+- 61 Walzenhausen, Leuchen–Gaismoss (Leuchen–Heldstadel–Gaismoos) 685 m
+- 62 Reute–Berneck (Schachen–Rohnen–Kantonsgrenze Al) 711 m
+- 63 Reute–Walzenhausen (Schachen–Kantonsgrenze Al [Büriswilen]) 919 m
+- 64 Urnäsch–Schönengrund (Kronenkreuzung Urnäsch–Teufenberg–Schönengrund) 5498 m
+- 65 Stein–Haslen (Sägehüsli–List–Kantonsgrenze Al) 648 m
 
-A.
+Total 87083 m.
 
-Hochleistungsstrassen
+###### Ziff. 6
 
-Nr.
-80
+<sup>1</sup> Gesamtlänge Kantonsstrassennetz:
 
-90
+- 1. Hochleistungsstrassen
+- 2. Hauptverkehrsstrassen
+- 3. Regionalverbindungsstrassen
+- 4. Lokalverbindungsstrassen
 
-92
+Total 227283 m.
 
-m
-Durchgangsstrasse A8 (Ausfahrt aus St.Gallerstrasse–
-Einmündung in Industriestrasse)
-80.1 Anschlüsse Kreuzweg und Schwänliplatz
+<sup>2</sup> Dieses Verzeichnis tritt am 1. Juli 2011 in Kraft. Es ersetzt das Verzeichnis der Staatsstrassen vom 17. August 1993[^2].
 
-956
-324
+Lf. Nr. / Abl. 1192/2011, S. 700
 
-Umfahrung Teufen (Lustmühle–Einlenker Bühlerstrasse, Teufen)
-90.1 Anschlussrampen Hinterbüel
+# Änderungstabelle - Nach Beschluss
 
-4270
-626
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 31.05.2011 | 01.07.2011 | Erlass | Erstfassung | 1192/2011, S. 700 |
 
-Umfahrung Gais (Käsgaden–Appenzellerstrasse)
+# Änderungstabelle - Nach Artikel
 
-488
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 31.05.2011 | 01.07.2011 | Erstfassung | 1192/2011, S. 700 |
 
-m
-
-6664
-
-B. Strassen I. Klasse
-1
-2
-3
-
-Herisau–Winkeln (Platz–Kasernenstrasse–Kantonsgrenze SG)
-
-2091
-
-Herisau–Waldstatt (Platz, Herisau–Scheidweg,
-Waldstatt)
-
-2628
-
-Herisau–Gossau (Spittel–Rietwies/Kantonsgrenze SG)
-
-1896
-
-————————————
-1)
-2)
-
-bGS 731.111
-bGS 731.11
-
-1
-
-731.111.2
-
-453
-
-Verzeichnis der Staatsstrassen
-
-Nr.
-
-m
-
-m
-
-Herisau–Dorf: 4.1 Bahnhofstrasse (Obstmarkt–
-Bahnhofbrücke)
-4.2 Alte Bahnhofstrasse
-(Bahnhofstrasse–Spittel)
-4.3 Güterstrasse (Kath. Kirche–
-BT-Unterführung)
-
-775
-
-5
-
-Herisau: Mühlestrasse (Bahnhof–Schwänliplatz)
-
-655
-
-6
-
-Herisau: Alter Zoll–St.Gallerstrasse–Cilanderstrasse–
-Industriestrasse–Einlenker Poststrasse
-
-3388
-
-Waldstatt–Schönengrund (Scheidweg, Waldstatt–
-Kantonsgrenze SG, Wald)
-
-6091
-
-Waldstatt–Urnäsch (Hirschenkreuzung, Waldstatt–
-Dorfkreuzung, Urnäsch)
-
-6220
-
-Waldstatt–Hundwil (Scheidweg, Waldstatt–
-Sonderau, Hundwil)
-9.1 Waldstatt: Hirschenkreuzung–Kreuzung Auerhof
-
-3638
-575
-
-Hundwil–Stein (Sonderau, Hundwil–Einlenker
-Hargartenstrasse, Stein)
-
-2421
-
-Stein–Teufen (Einlenker Hargartenstrasse, Stein–
-Einlenker Ortsdurchfahrt, Teufen)
-
-4005
-
-St.Gallen–Gais (Kantonsgrenze SG–Watt–Teufen–
-Bühler–Käsgaden, Gais)
-
-10177
-
-Appenzell–Gais–Stoss (Kantonsgrenze Al–Gais–
-Stoss–Kantonsgrenze SG)
-
-5072
-
-14
-
-Teufen–Speicher (Bahnhof Teufen–Kreuzung Brugg,
-Speicher)
-
-5025
-
-15
-
-Speicher–Trogen (Kantonsgrenze SG–Vögelinsegg–
-Landsgemeindeplatz)
-
-4143
-
-16
-
-Trogen–Heiden (Landsgemeindeplatz–Wald–
-Einlenker Werd-/Poststrasse, Heiden)
-
-10124
-
-17
-
-Heiden–Eggersriet (Einlenker Freihof-/Poststrasse–
-Grub–Kantonsgrenze SG)
-
-3733
-
-18
-
-Heiden–Rheineck (Einlenker Werd-/Rosentalstrasse–
-Wolfhalden–Schneggentöbeli–Kantonsgrenze SG)
-
-5608
-
-19
-
-Heiden–Dorf: (Einlenker Werd-/Freihofstrasse–Poststrasse–Bahnhofstrasse–Schlachthaus)
-
-788 79717
-
-4
-
-7
-8
-9
-
-10
-11
-12
-13
-
-2
-
-556
-108
-
-453
-
-Verzeichnis der Staatsstrassen
-
-Nr.
-
-731.111.2
-m
-
-m
-
-C. Strassen II. Klasse
-20
-
-Herisau–Degersheim (Schwänliplatz–Ramsen–
-Schachen–Wolfenswil–Kantonsgrenze SG)
-
-21
-
-Herisau-Dorf: 21.1
-21.2
-21.3
-
-22
-
-Buchenstrasse (Migroskreuzung–
-Kreuzstrasse)
-Schützenstrasse (Kreuzstrasse–
-St.Gallerstrasse)
-Waisenhausstrasse (Schützenstrasse–Güterstrasse)
-
-Herisau–Schwellbrunn (Verzweigung Degersheimerstrasse, Herisau–Dorf Schwellbrunn, Abzweiger
-nach Degersheim)
-
-5888
-260
-1285
-576
-
-4640
-
-23
-
-Waldstatt–Dorf: 23.1 (Kirche–Schulhaus)
-
-24
-
-Urnäsch–Gonten (Dorfkreuzung, Urnäsch–Bömmeli–
-Kantonsgrenze Al)
-
-95
-2272
-
-25
-
-Hundwil–Hargarten (Sonderau–Kantonsgrenze Al)
-
-2372
-
-26
-
-Urnäsch–Schwägalp (Dorfkreuzung, Urnäsch–
-Passhöhe/Kantonsgrenze SG)
-
-10390
-
-27
-
-ARA Teufen–Lustmühle (Abzweigung Steinerstrasse–
-Battenhaus-Lustmühle)
-
-1818
-
-29
-
-Trogen–Altstätten (Landsgemeindeplatz–Landmark–
-Kantonsgrenze Al)
-
-5047
-
-30
-
-St.Gallen–Rehetobel (Kantonsgrenze SG–Speicherschwendi–Zweibrücken)
-
-2181
-
-31
-
-Heiden-Dorf: 31.1
-
-Seeallee (Einlenker Bahnhofstrasse–Lindenplatz)
-Asylstrasse (Spital–Kohlplatz)
-
-453
-306
-
-Heiden–Oberegg (Einlenker Rosentalstrasse–
-Schwimmbad–Kohlplatz–Bissau–Kantonsgrenze Al)
-
-1645
-
-33
-
-Reute–Berneck (Kantonsgrenze AI/Oberegg–
-Schachen–Mitte Reutetobelbrücke/Kantonsgrenze Al)
-
-2740
-
-34
-
-Lutzenberg–Walzenhausen (Schneggentöbeli–
-Walzenhausen–Wilen–Kantonsgrenze Al)
-
-5775
-
-34.1 Dorf Walzenhausen: (Bahnhof–alte Post)
-
-218
-
-31.3
-32
-
-3
-
-731.111.2
-
-453
-
-Verzeichnis der Staatsstrassen
-
-Nr.
-
-m
-
-m
-
-35
-
-Zweibrücken–Rehetobel–Kaien
-
-6274
-
-36
-
-Dorf Speicher: (Reutenen–Alte Post)
-
-279 54514
-
-D. Strassen III. Klasse (A)
-37
-
-Thal–Lutzenberg (Kantonsgrenze SG–Hof–
-Schneggentöbeli)
-
-644
-
-38
-
-Schwellbrunn–Dicken (Risi–Moosegg–Kantonsgrenze SG)
-
-2931
-
-39
-
-Schwellbrunn–Schönengrund (Abzweiger Ortsdurchfahrt Schwellbrunn–Risi–Tüfi)
-
-2535
-
-41
-
-Schwellbrunn–Degersheim (Brisig–Dorf Schwellbrunn–
-Mühle–Kantonsgrenze SG)
-
-6220
-
-42
-
-Schönengrund–Hemberg (Teufenbachbrücke–
-Kantonsgrenze SG)
-
-1528
-
-43
-
-Hundwil–Zürchersmühle (Kirche Hundwil–Station
-Zürchersmühle)
-43.1 Zürchersmühle–Gonten (Zürchersmühlebrücke–
-Kronbachbrücke)
-
-5745
-994
-
-44
-
-Urnäsch–Hemberg (Hofbach–Tell–Kantonsgrenze SG)
-
-5948
-
-45
-
-Stein–Hargarten (Abzweiger Hargartenstrasse, Stein–
-Kantonsgrenze Al)
-
-3060
-
-46
-
-Teufen–Haslen (Ausfahrt aus Umfahrung–Mitte
-Haslenbrücke/Kantonsgrenze Al)
-
-1368
-
-47
-
-Bühler–Trogen (Dorf Bühler–Landsgemeindeplatz,
-Trogen)
-
-5590
-
-48
-
-Speicher–Speicherschwendi (Kreuzung Brugg–
-Kohlhalde–Speicherschwendi)
-
-2940
-
-49
-
-Grub–Rehetobel (Kantonsgrenze SG–Riemen–
-Robach–Kühloch)
-
-2578
-
-50
-
-Kaien–Oberegg (Kaien–Gstalden–Kantonsgrenze Al)
-
-2828
-
-51
-
-Grub–Wienacht–Thal (Kantonsgrenze SG–Landegg–
-Unter Wienacht–Kantonsgrenze SG) exkl. 172 m
-Unterbrüche SG bei der Landegg
-51.1 Grub–Wienacht (Grub AR–Grub SG) 171
-51.2 Grub–Wienacht (Abzweigung Landegg nach
-Rorschach–Kantonsgrenze SG)
-
-4
-
-3260
-
-75
-
-453
-
-Verzeichnis der Staatsstrassen
-
-Nr.
-
-731.111.2
-m
-
-Heiden–Thal (Bahnhof–Engi–Kantonsgrenze SG)
-
-2355
-
-53
-
-Wald–Haggen (Dorf Wald–Loch–Kantonsgrenze Al)
-
-3723
-
-54
-
-Wolfhalden–Walzenhausen (Kirche, Wolfhalden–
-Lachen–Dorf Walzenhausen)
-exkl. 216 m Unterbruch Al
-
-6404
-
-52
-
-m
-
-55
-
-Wolfhalden–Thal (Unter Lindenberg–Hasli–Kantonsgrenze SG)
-
-1891
-
-56
-
-Walzenhausen–St.Margrethen (Platz–Gaismoos)
-
-1370
-
-57
-
-Reute–Altstätten (Reute–Mohren–Kantonsgrenze SG)
-57.1 Reute, Mohren (Abzweigung nach Rebstein–
-Kantonsgrenze SG)
-
-4797
-
-58
-
-Wolfhalden–Walzenhausen (Bruggmühle–Mühltobel–
-Bahnhof, Walzenhausen)
-
-3945
-
-59
-
-Lutzenberg (Hohe Lust–Brenden)
-
-1017
-
-60
-
-Walzenhausen–Au (Bild–Leuchen–Kantonsgrenze SG)
-
-1245
-
-61
-
-Walzenhausen (Leuchen–Heldstadel–Gaismoos)
-
-690
-
-62
-
-Reute–Berneck (Schachen–Rohnen–Kantonsgrenze Al)
-
-707
-
-63
-
-Reute–Walzenhausen (Schachen–Schwendi–Kantonsgrenze Al)
-
-914
-
-64
-
-Urnäsch–Schönengrund (Dorfkreuzung Urnäsch–
-Teufenberg-Einmündung in Bächlistrasse)
-
-5460
-
-65
-
-Stein–Haslen: Liststrasse (Sägehüsli–Mitte Listbrücke/
-Kantonsgrenze Al)
-
-647 83760
-
-180
-
-E. Strassen III. Klasse (B)
-Lokalverbindungsstrassen/Sammelstrassen gemäss
-VSS-Norm SN 640 044
-3.1
-
-Dorf Herisau: Obere Gossauerstrasse (Platz–Spittel)
-
-268
-
-20
-
-Dorf Herisau: Schmiedgasse (Abzweiger Poststrasse–
-Schwänliplatz)
-
-582
-
-23.2 Dorf Waldstatt: Kirche–Bahnhof
-28
-
-Dorf Gais: Gaiseraustrasse (Grüt–Gaiserau–Atzgras)
-
-126
-908
-
-5
-
-731.111.2
-Nr.
-
-m
-
-31.2 Dorf Heiden: Badstrasse (Kursaal–Spital)
-40
-
-453
-
-Verzeichnis der Staatsstrassen
-
-372
-
-Herisau–Degersheim: Huebstrasse (Abzweiger Degersheimerstrasse–Schulhaus Schachen)
-2571
-
-48.1 Dorf Speicher: Kalabinthstrasse (Moos–Hinterdorf–
-Kohlhalde)
-
-842
-
-Bühler–Gais (Einlenker Lochmühle–Zweibruggen–
-Einlenker Appenzellerstrasse)
-
-460
-
-66
-
-m
-
-Hochleistungsstrassen
-Strassen I. Klasse
-Strassen II. Klasse
-Strassen III. Klasse (A)
-Strassen III. Klasse (B)
-
-6,664 km
-79,717 km
-54,514 km
-83,760 km
-6,129 km
-
-Total
-
-230,784 km
-
-6129
-
-2. Dieses Verzeichnis tritt sofort in Kraft. Es ersetzt dasjenige vom
-29. März 1976.
-
-6
+[^1]: StrG (bGS 731.111)
+[^2]: lf. Nr. 453/Abl. 1993, S. 669
