@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/861"
 title: "Ordonnance du 7 décembre 2007 relative à la loi fédérale sur les privilèges, les immunités et les facilités, ainsi que sur les aides financières accordés par la Suisse en tant qu'État hôte (Ordonnance sur l'État hôte, OLEH)"
 short: "OLEH"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/861/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-861-20080101-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/861/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-861-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi fédérale sur les privilèges, les immunités et
 les facilités, ainsi que sur les aides financières accordés par
 la Suisse en tant qu’Etat hôte*
 (Ordonnance sur l’Etat hôte, OLEH)
-du 7 décembre 2007 (Etat le 1er janvier 2008)
+du 7 décembre 2007 (Etat le 1er juillet 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 33 de la loi du 22 juin 2007 sur l’Etat hôte (LEH)1,
@@ -53,7 +53,8 @@ les modalités d’octroi des aides financières et des autres mesures de soutie
 
 2 Les conditions d’entrée sur le territoire suisse, de séjour et de travail des domesti-
 
-ques privés sont réglées dans une ordonnance séparée.
+ques privés sont réglées dans l’ordonnance du 6 juin 2011 sur les domestiques
+privés2.3
 Art. 2
 
 Notion de mission permanente ou autre représentation auprès des
@@ -61,6 +62,23 @@ organisations intergouvernementales
 
 On entend par mission permanente ou autre représentation auprès des organisations
 intergouvernementales notamment:
+
+RO 2007 6657
+*
+Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+1
+RS 192.12
+2
+RS 192.126
+3
+Nouvelle teneur selon l’annexe à l’O du 6 juin 2011 sur les domestiques privés, en vigueur depuis le 1er juillet 2011 (RO 2011 2425).
+
+1
+
+192.121
+
+Organisations internationales
+
 a.
 
 les missions permanentes auprès de l’Office des Nations Unies ou d’autres
@@ -70,18 +88,6 @@ auprès de l’Organisation mondiale du commerce;
 b.
 
 les représentations permanentes auprès de la Conférence du désarmement;
-
-RO 2007 6657
-*
-Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
-1
-RS 192.12
-
-1
-
-192.121
-
-Organisations internationales
 
 c.
 
@@ -97,7 +103,7 @@ Art. 3
 Notion de mission spéciale
 
 On entend par mission spéciale au sens de la Convention du 8 décembre 1969 sur les
-missions spéciales2:
+missions spéciales4:
 a.
 
 les missions temporaires composées de représentants d’un Etat envoyées
@@ -126,19 +132,19 @@ Notion de membres du personnel local
 
 On entend par membres du personnel local les personnes qui sont engagées par un
 Etat pour accomplir des fonctions officielles au sens de la Convention de Vienne du
-18 avril 1961 sur les relations diplomatiques3, de la Convention de Vienne du
-24 avril 1963 sur les relations consulaires4 ou de la Convention du 8 décembre 1969
-sur les missions spéciales5, mais qui ne font pas partie du personnel transférable de
+18 avril 1961 sur les relations diplomatiques5, de la Convention de Vienne du
+24 avril 1963 sur les relations consulaires6 ou de la Convention du 8 décembre 1969
+sur les missions spéciales7, mais qui ne font pas partie du personnel transférable de
 l’Etat accréditant ou de l’Etat d’envoi. Ces personnes peuvent être des ressortissants
 de l’Etat accréditant ou de l’Etat d’envoi ou des ressortissants d’un autre Etat. Elles
 accomplissent généralement les fonctions attribuées au personnel de service au sens
 des conventions précitées, mais peuvent également se voir confier d’autres fonctions
 prévues par lesdites conventions.
 
-2
-3
 4
 5
+6
+7
 
 2
 
@@ -213,14 +219,14 @@ les tribunaux arbitraux.
 2 Les missions diplomatiques et les missions permanentes ou autres représentations
 
 auprès des organisations intergouvernementales se voient en particulier appliquer la
-Convention de Vienne du 18 avril 1961 sur les relations diplomatiques6.
+Convention de Vienne du 18 avril 1961 sur les relations diplomatiques8.
 3 Les postes consulaires se voient en particulier appliquer la Convention de Vienne
 
-du 24 avril 1963 sur les relations consulaires7.
+du 24 avril 1963 sur les relations consulaires9.
 4 Les
 
 missions spéciales se voient en particulier appliquer la Convention du
-8 décembre 1969 sur les missions spéciales8.
+8 décembre 1969 sur les missions spéciales10.
 
 5 Les privilèges, les immunités et les facilités sont accordés aux commissions indé-
 
@@ -234,9 +240,9 @@ Organisations internationales quasi gouvernementales
 
 Les organisations internationales quasi gouvernementales se voient accorder tout ou
 partie des privilèges et des immunités suivants:
-6
-7
 8
+9
+10
 
 RS 0.191.01
 RS 0.191.02
@@ -295,7 +301,8 @@ Principes
 1 Les privilèges, les immunités et les facilités octroyés aux personnes bénéficiaires
 
 sont accordés en faveur du bénéficiaire institutionnel concerné et non pas à titre
-individuel. Ils n’ont pas pour but d’avantager des individus, mais d’assurer l’accomplissement efficace des fonctions du bénéficiaire institutionnel.
+individuel. Ils n’ont pas pour but d’avantager des individus, mais d’assurer
+l’accomplissement efficace des fonctions du bénéficiaire institutionnel.
 2 Les privilèges, les immunités et les facilités dépendent de l’exercice effectif d’une
 
 fonction officielle constaté par le DFAE, s’agissant des personnes mentionnées à
@@ -494,8 +501,9 @@ présente ordonnance (chap. 3).
 3 Les
 
 privilèges, les immunités et les facilités accordés aux domestiques privés
-prennent fin un mois après que les rapports de service ont cessé, même s’il subsiste
-un litige de travail avec leur ancien employeur.
+prennent fin à l’échéance du délai dont ceux-ci disposent pour chercher un autre
+employeur au sens de l’art. 13 de l’ordonnance du 6 juin 2011 sur les domestiques
+privés11.12
 
 4 Le DFAE décide dans chaque cas particulier s’il y a lieu d’accorder une prolonga-
 
@@ -529,9 +537,12 @@ et les différents types de cartes de légitimation.
 
 du droit ordinaire, conformément à la législation en vigueur, aux personnes appelées
 en qualité officielle qui bénéficient uniquement d’exemptions fiscales et aux personnes autorisées à les accompagner.
-3 La carte de légitimation du DFAE sert de titre de séjour en Suisse, atteste des
 
-privilèges et des immunités dont jouit son titulaire et exempte ce dernier de l’obligation du visa pour la durée de ses fonctions.
+11
+12
+
+RS 192.126
+Nouvelle teneur selon l’annexe à l’O du 6 juin 2011 sur les domestiques privés, en vigueur depuis le 1er juillet 2011 (RO 2011 2425).
 
 7
 
@@ -539,6 +550,10 @@ privilèges et des immunités dont jouit son titulaire et exempte ce dernier de 
 
 Organisations internationales
 
+3 La carte de légitimation du DFAE sert de titre de séjour en Suisse, atteste des
+
+privilèges et des immunités dont jouit son titulaire et exempte ce dernier de
+l’obligation du visa pour la durée de ses fonctions.
 4 Les
 
 personnes bénéficiaires qui sont titulaires d’une carte de légitimation du
@@ -560,9 +575,11 @@ que dans le cadre défini par le droit suisse.
 
 res, des missions permanentes ou autres représentations auprès des organisations
 intergouvernementales et des missions spéciales sont soumis au droit du travail
-suisse, quelle que soit leur nationalité et le lieu de leur recrutement. Une élection de
-droit pour l’application d’une législation étrangère n’est possible que dans le cadre
-défini par le droit suisse.
+suisse, quel que soit le lieu de leur recrutement. Une élection de droit pour
+l’application d’une législation étrangère est possible dans le cadre défini par le droit
+suisse. En particulier, lorsque le membre du personnel local a la nationalité de l’Etat
+accréditant ou de l’Etat d’envoi et a été recruté dans ledit Etat, les relations de travail
+peuvent être soumises au droit dudit Etat. 13
 Art. 19
 
 Prévoyance sociale
@@ -582,7 +599,15 @@ Personnes autorisées à accompagner
 bénéficient des mêmes privilèges, immunités et facilités que lui lorsqu’elles font
 ménage commun avec lui:
 
+13
+
 8
+
+Nouvelle teneur selon l’annexe à l’O du 6 juin 2011 sur les domestiques privés, en vigueur depuis le 1er juillet 2011 (RO 2011 2425).
+
+Ordonnance sur l'Etat hôte
+
+192.121
 
 a.
 
@@ -604,11 +629,7 @@ d.
 
 les enfants célibataires du titulaire principal jusqu’à l’âge de 25 ans;
 
-Ordonnance sur l'Etat hôte
-
 e.
-
-192.121
 
 les enfants célibataires, jusqu’à l’âge de 25 ans, du conjoint, du partenaire ou
 du concubin du titulaire principal lorsque le conjoint, le partenaire ou le
@@ -655,11 +676,16 @@ d’autres personnes qui sont entièrement à la charge du titulaire principal, 
 titre exceptionnel, lorsqu’elles ne peuvent pas être confiées à des tiers dans
 leur Etat d’origine (cas de force majeure).
 
+9
+
+192.121
+
+Organisations internationales
+
 3 Les domestiques privés peuvent être autorisés par le DFAE à accompagner le
 
-titulaire principal s’ils remplissent les conditions prévues dans l’ordonnance séparée
-sur les conditions d’entrée sur le territoire suisse, de séjour et de travail mentionnée
-à l’art. 1, al. 2.
+titulaire principal s’ils remplissent les conditions prévues dans l’ordonnance du 6
+juin 2011 sur les domestiques privés14.15
 4 Les demandes visant à autoriser les personnes mentionnées dans le présent article à
 
 accompagner le titulaire principal doivent être présentées avant l’entrée en Suisse de
@@ -669,13 +695,7 @@ ces personnes.
 titulaire principal remplit les conditions requises au sens du présent article. Toute
 question pouvant se poser à ce sujet se règle entre le DFAE et le bénéficiaire institutionnel concerné, conformément aux usages diplomatiques, à l’exclusion de toute
 intervention de la personne bénéficiaire.
-
-9
-
-192.121
 Art. 21
-
-Organisations internationales
 
 Accès au marché du travail des personnes appelées en qualité
 officielle
@@ -683,7 +703,7 @@ officielle
 1 Les personnes appelées en qualité officielle auprès d’un bénéficiaire institutionnel
 doivent en principe exercer leurs fonctions officielles à plein temps. Sont réservées
 les dispositions particulières applicables aux consuls honoraires en vertu de la
-Convention de Vienne du 24 avril 1963 sur les relations consulaires9, ainsi que
+Convention de Vienne du 24 avril 1963 sur les relations consulaires16, ainsi que
 celles qui s’appliquent aux personnes dont les fonctions sont limitées à un mandat
 particulier, telles que les avocats participant aux procédures devant les tribunaux
 internationaux ou les tribunaux arbitraux.
@@ -698,12 +718,29 @@ compétente rend sa décision en accord avec le DFAE.
 être considéré comme une activité lucrative accessoire acceptable. Sont en revanche
 considérées comme incompatibles avec les fonctions officielles, notamment, toutes
 les activités de nature commerciale.
-4 La personne appelée en qualité officielle qui exerce une activité lucrative accessoire ne bénéficie pas de privilèges ni d’immunités pour ce qui concerne cette activité. Elle ne bénéficie notamment pas de l’immunité de juridiction pénale, civile ou
+4 La personne appelée en qualité officielle qui exerce une activité lucrative accessoi-
+
+re ne bénéficie pas de privilèges ni d’immunités pour ce qui concerne cette activité.
+Elle ne bénéficie notamment pas de l’immunité de juridiction pénale, civile ou
 administrative ni de l’immunité d’exécution lorsqu’il s’agit d’une action concernant
 l’activité lucrative accessoire. La personne appelée en qualité officielle est soumise
+
+14
+15
+16
+
+10
+
+RS 192.126
+Nouvelle teneur selon l’annexe à l’O du 6 juin 2011 sur les domestiques privés, en vigueur depuis le 1er juillet 2011 (RO 2011 2425).
+RS 0.191.02
+
+Ordonnance sur l'Etat hôte
+
+192.121
+
 au droit suisse pour ce qui concerne l’activité lucrative accessoire; elle est en particulier soumise, pour ce qui concerne cette activité lucrative accessoire, à la législation suisse de sécurité sociale et les revenus de l’activité lucrative accessoire sont
 imposables en Suisse, sous réserve de dispositions contraires de conventions bilatérales de double imposition ou de conventions de sécurité sociale.
-
 Art. 22
 
 Accès facilité au marché du travail des personnes autorisées à
@@ -714,11 +751,6 @@ accompagner le titulaire principal
 la durée des fonctions du titulaire principal, si elles sont autorisées à accompagner le
 titulaire principal conformément à l’art. 20, al. 1, de la présente ordonnance, si elles
 résident en Suisse et si elles font ménage commun avec le titulaire principal:
-
-9
-
-10
-
 a.
 
 le conjoint du titulaire principal au sens de l’art. 20, al. 1, let. a;
@@ -727,12 +759,6 @@ b.
 
 le partenaire de même sexe du titulaire principal au sens de l’art. 20, al. 1,
 let. b;
-
-RS 0.191.02
-
-Ordonnance sur l'Etat hôte
-
-192.121
 
 c.
 
@@ -771,6 +797,12 @@ compétente en échange de leur carte de légitimation, sur simple présentation
 contrat de travail ou d’une proposition de travail ou sur déclaration de vouloir exercer une activité indépendante avec description de cette dernière. L’activité indépendante ne peut être effectivement exercée que si le titulaire du permis Ci a obtenu des
 autorités compétentes les autorisations nécessaires pour exercer la profession ou
 l’activité en question.
+11
+
+192.121
+
+Organisations internationales
+
 4 Les personnes visées à l’al. 1 qui exercent une activité lucrative en Suisse sont
 
 soumises au droit suisse pour cette activité. Elles ne bénéficient en particulier pas de
@@ -781,12 +813,6 @@ conventions de sécurité sociale.
 5 Le DFAE règle pour le surplus les modalités de mise en œuvre, d’entente avec
 
 l’Office fédéral des migrations.
-
-11
-
-192.121
-
-Organisations internationales
 
 Chapitre 4
 Modalités d’octroi des privilèges, des immunités et des facilités
@@ -824,6 +850,8 @@ s’établir en Suisse.
 personnes autorisées à accompagner ces dernières par la conclusion d’un accord
 entre le Conseil fédéral et le bénéficiaire institutionnel:
 
+12
+
 a.
 
 les organisations intergouvernementales;
@@ -840,6 +868,8 @@ d.
 
 les secrétariats ou autres organes créés par un traité international;
 
+Ordonnance sur l'Etat hôte
+
 e.
 
 les tribunaux internationaux;
@@ -848,12 +878,12 @@ f.
 
 les tribunaux arbitraux.
 
+192.121
+
 3 Les privilèges, les immunités et les facilités sont accordés aux bénéficiaires institutionnels suivants, aux personnes appelées en qualité officielle auprès d’eux et
 aux personnes autorisées à accompagner ces dernières par décision unilatérale du
 Conseil fédéral ou du DFAE, ou par la conclusion d’un accord entre le Conseil
 fédéral ou le DFAE et le bénéficiaire institutionnel:
-
-12
 
 a.
 
@@ -863,8 +893,6 @@ b.
 
 les conférences internationales;
 
-Ordonnance sur l'Etat hôte
-
 c.
 
 les commissions indépendantes;
@@ -872,8 +900,6 @@ les commissions indépendantes;
 d.
 
 les autres organismes internationaux.
-
-192.121
 
 4 Les privilèges, les immunités et les facilités sont accordés aux personnalités exer-
 
@@ -922,17 +948,17 @@ doit pas, en règle générale, dépasser 200 m2.
 ment exiger la réciprocité si l’acquisition est effectuée par un Etat étranger pour les
 besoins officiels de sa mission diplomatique, de ses postes consulaires ou de ses
 missions permanentes auprès des organisations intergouvernementales en Suisse.
-Art. 26
-
-Décision
-
-Le DFAE rend une décision après avoir reçu le préavis du canton concerné.
 
 13
 
 192.121
+Art. 26
 
 Organisations internationales
+
+Décision
+
+Le DFAE rend une décision après avoir reçu le préavis du canton concerné.
 
 Chapitre 6
 
@@ -975,9 +1001,8 @@ Modalités
 déterminées, pour chaque crédit, dans le cadre de la procédure d’octroi des crédits.
 2 Les modalités d’octroi de l’indemnité équitable versée aux cantons pour les tâches
 
-qu’ils accomplissent en exécution de l’art. 20, let. f, LEH font l’objet d’un arrangement à conclure avec chaque canton concerné. Le DFAE est compétent pour
-conclure ces arrangements. Il réserve, le cas échéant, l’octroi des crédits y relatifs
-par les Chambres fédérales.
+qu’ils accomplissent en exécution de l’art. 20, let. f, LEH font l’objet d’un arrangement à conclure avec chaque canton concerné. Le DFAE est compétent pour conclure ces arrangements. Il réserve, le cas échéant, l’octroi des crédits y relatifs par les
+Chambres fédérales.
 
 Chapitre 7
 
@@ -986,11 +1011,11 @@ Organisations internationales non gouvernementales
 Art. 29
 Les organisations internationales non gouvernementales (OING) qui souhaitent
 bénéficier des mesures prévues par la législation fédérale, en particulier des exonérations fiscales mentionnées dans la loi fédérale du 14 décembre 1990 sur l’impôt
-fédéral direct10 et des facilités d’engagement de personnel étranger prévues par la
+fédéral direct17 et des facilités d’engagement de personnel étranger prévues par la
 législation suisse, doivent remplir les conditions posées par la loi applicable et
 adresser leur demande à l’autorité compétente désignée par la loi applicable.
 
-10
+17
 
 14
 
@@ -1086,185 +1111,16 @@ Annexe
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
+…18
 
-1. Ordonnance du 27 juin 2001 sur la sécurité relevant de la
-compétence fédérale11
-Art. 6, al. 1, let. d
-...
+18
 
-2. Ordonnance du 24 octobre 2007 sur les émoluments perçus en
-application de la loi fédérale sur les étrangers12
-Art. 13, al. 1, let. b
-...
-
-3. Ordonnance du 24 octobre 2007 sur la procédure d’entrée et de
-visas13
-Art. 21, al. 1, let. c
-...
-
-4. Ordonnance du 3 juillet 2001 sur le personnel de la Confédération14
-Art. 88, al. 2
-...
-
-11
-12
-13
-14
-
-RS 120.72. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 142.209. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 142.204. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 172.220.111.3. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Les modifications peuvent être consultées au RO 2007 6657.
 
 17
 
 192.121
 
-Organisations internationales
-
-5. Ordonnance du 1er octobre 1984 sur l’acquisition d’immeubles par
-des personnes à l’étranger15
-Art. 5, al. 3, let. a
-...
-Art. 15, al. 2
-...
-
-6. Ordonnance du 7 juin 2004 relative au système d’information
-Ordipro du Département fédéral des affaires étrangères16
-Art. 1, al. 2
-...
-Art. 3, let. v et w
-...
-Art. 4, al. 1
-...
-Art. 5, al. 2, let g
-...
-
-7. Ordonnance du 1er novembre 2006 sur les douanes17
-Art. 6, al. 2
-...
-
-15
-16
-17
-
 18
-
-RS 211.412.411. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 235.21. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-RS 631.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-
-Ordonnance sur l'Etat hôte
-
-192.121
-
-8. Ordonnance du 13 novembre 1985 concernant les privilèges
-douaniers des organisations internationales, des Etats dans leurs
-relations avec ces organisations et des Missions spéciales d’Etats
-étrangers18
-Remplacement d’une expression
-...
-Art. 1, al. 1bis
-...
-Art. 18a
-...
-
-9. Ordonnance du 29 mars 2000 relative à la loi sur la TVA19
-Remplacement d’une expression
-...
-Art. 19a, let. a
-...
-Titre précédant l’art. 20
-...
-Art. 20, al. 1 et 1bis
-...
-Art. 21
-Abrogé
-Art. 23, al. 2
-...
-
-18
-19
-
-RS 631.145.0. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-RS 641.201. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-
-19
-
-192.121
-
-Organisations internationales
-
-Art. 27a
-...
-
-10. Ordonnance du 20 novembre 1996 sur l’imposition des huiles
-minérales20
-Art. 26, al. 1, let. b, c et d
-...
-
-11. Ordonnance du 27 octobre 1976 réglant l’admission des personnes
-et des véhicules à la circulation routière21
-Art. 42, al. 3ter
-...
-Art. 86, al. 1, let. b et c
-...
-
-12. Ordonnance du 14 juin 2002 sur les installations de
-télécommunication22
-Art. 16, let. j
-...
-
-20
-21
-22
-
-20
-
-RS 641.611. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-RS 741.51. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-RS 784.101.2. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-
-Ordonnance sur l'Etat hôte
-
-192.121
-
-13. Ordonnance du 9 mars 2007 sur la radio et la télévision23
-Art. 63, let. d et e
-...
-
-14. Règlement du 31 octobre 1947 sur l’assurance-vieillesse et
-survivants24
-Art. 1b, let. a, b et c
-...
-Art. 33, let a et b
-...
-
-15. Ordonnance du 27 juin 1995 sur l’assurance-maladie25
-Art. 6
-...
-Art. 7, al. 6
-...
-
-16. Ordonnance du 20 décembre 1982 sur l’assurance-accidents26
-Art. 3, al. 1, 3 et 5
-...
-
-23
-24
-25
-26
-
-RS 784.401. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-RS 831.101. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-RS 832.102. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-RS 832.202. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-
-21
-
-192.121
-
-22
 
 Organisations internationales
