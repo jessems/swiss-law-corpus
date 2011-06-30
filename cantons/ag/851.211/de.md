@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.211"
 title: "Sozialhilfe- und Präventionsverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/260/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/261/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/49"
 format: "pdf"
 ---
@@ -12,20 +12,22 @@ format: "pdf"
 851.211
 
 Sozialhilfe- und Präventionsverordnung (SPV)
-Vom 28. August 2002 (Stand 1. Januar 2009)
+Vom 28. August 2002 (Stand 1. Juli 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 10, 11 Abs. 2, 17 Abs. 2, 18 Abs. 4, 19 Abs. 1 und 5, 20 Abs. 2,
-24, 27 Abs. 1 lit. d, 31 Abs. 3, 33 lit. d und 63 des Gesetzes über die öffentliche
+24, 27 Abs. 1 lit. d, 31 Abs. 3, 33 lit. d, 41b und 63 des Gesetzes über die öffentliche
 Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG)
-vom 6. März 2001 1), 2)
+vom 6. März 2001 1) und § 13 Abs. 2 des Gesetzes über die Organisation des
+Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom
+26. März 1985 2), 3)
 beschliesst:
 
 1. Allgemeine Bestimmungen
 § 1
 
-Mitwirkungs- und Meldepflicht sowie einzureichende Unterlagen (§ 2
-SPG)
+Mitwirkungs- und Meldepflicht sowie einzureichende Unterlagen
+(§ 2 SPG)
 1
 Die Mitwirkungs- und Meldepflicht umfasst sowohl die persönlichen als auch die
 wirtschaftlichen Verhältnisse.
@@ -42,13 +44,13 @@ persönlichen und wirtschaftlichen Verhältnisse enthalten. Insbesondere sind
 Unterlagen vorzulegen über Einkünfte, Vermögen, Forderungen, Schulden,
 Unterhaltsverpflichtungen, Versicherungs-, Wohn- und Gesundheitskosten sowie
 über weitere wirtschaftlich und persönlich relevante Sachverhalte.
-
 1)
 2)
+3)
 
 SAR 851.200
-Fassung gemäss Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
-S. 137).
+SAR 153.100
+Fassung vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AGS 2011/3-36)
 
 AGS 2002 S. 276
 
@@ -60,9 +62,8 @@ AGS 2002 S. 276
 Werden die erforderlichen Unterlagen und Auskünfte nicht innert einer gesetzten
 Frist beigebracht, kann die zuständige Behörde unter Mitteilung an die pflichtige
 Person die für den Vollzug erforderlichen Auskünfte und Unterlagen direkt
-einholen. § 23 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1) bleibt
-vorbehalten. 2)
+einholen. § 23 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1) bleibt vorbehalten. 2)
+
 § 2
 Unrechtmässiger Bezug (§ 3 SPG)
 1
@@ -189,8 +190,8 @@ zu stellen. Absatz 3 bleibt vorbehalten.
 3
 Bei ambulanter ärztlicher Behandlung oder bei Einweisung in ein Spital ist das
 Gesuch um Kostengutsprache, sofern eine vorgängige Gesuchstellung nicht möglich
-ist, spätestens innert 60 Tagen seit Behandlungsbeginn oder Eintritt einzureichen.
-§ 14 Abs. 2 SPG bleibt vorbehalten.
+ist, spätestens innert 60 Tagen seit Behandlungsbeginn oder Eintritt einzureichen. §
+14 Abs. 2 SPG bleibt vorbehalten.
 4
 Ohne Kostengutsprache oder bei verspäteter Gesuchstellung besteht keine Pflicht
 zur Kostenübernahme bereits erbrachter Leistungen.
@@ -443,13 +444,18 @@ für Kinder bis zum vollendeten 6. Altersjahr
 Fr. 5.–
 2
 Erwachsene, Jugendliche und Kinder ab vollendetem 6. Altersjahr erhalten darüber
-hinaus ein Taschengeld von Fr. 1.– pro tatsächlichem Anwesenheitstag. 3)
+hinaus ein Taschengeld von Fr. 1.– pro tatsächlichem Anwesenheitstag. 2)
 2bis
 Notwendige Bekleidung wird als Sachleistung gewährt oder es wird ein
-Kleidergeld von Fr. 60.– pro Quartal und Person ausgerichtet. 4)
+Kleidergeld von Fr. 60.– pro Quartal und Person ausgerichtet. 3)
 3
 Verpflegungsgeld und Taschengeld werden für die Zukunft und in der Regel
 wöchentlich ausgerichtet. Rückwirkende Zahlungen sind ausgeschlossen.
+4
+Liegen Kürzungsgründe gemäss Art. 83 des Asylgesetzes (AsylG) vom 26. Juni
+1998 4) vor, darf Erwachsenen neben dem Entzug des Taschengeldes das
+Verpflegungsgeld soweit gekürzt werden, dass mindestens Fr. 7.50 ausbezahlt
+werden.
 
 1)
 
@@ -465,34 +471,28 @@ Fassung gemäss Ziff. 106 der Verordnung 1 über die Umsetzung der Regierungsref
 vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 447).
 Fassung gemäss Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
 S. 137).
-Fassung gemäss Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
-S. 137).
 Eingefügt durch Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
 S. 137).
+SR 142.31
 
 851.211
-4
-
-Liegen Kürzungsgründe gemäss Art. 83 des Asylgesetzes (AsylG) vom 26. Juni
-1998 1) vor, darf Erwachsenen neben dem Entzug des Taschengeldes das
-Verpflegungsgeld soweit gekürzt werden, dass mindestens Fr. 7.50 ausbezahlt
-werden.
 5
+
 Unterkunftskosten, Krankheitskosten gemäss dem Bundesgesetz über die
-Krankenversicherung (KVG) vom 18. März 1994 2) und weitere Aufwändungen
-werden direkt abgerechnet. 3)
+Krankenversicherung (KVG) vom 18. März 1994 1) und weitere Aufwändungen
+werden direkt abgerechnet. 2)
 6
 Eigene Mittel, insbesondere Einkünfte aus Erwerbstätigkeit, sind gemäss den
 Bundesvorschriften anzurechnen.
-§ 18a 4) Unterbringung; Verteilschlüssel und Entschädigung (§§ 18 und 19 SPG)
+§ 18a 3) Unterbringung; Verteilschlüssel und Entschädigung (§§ 18 und 19 SPG)
 Die Gemeinden haben pro Einwohnerin oder Einwohner 0,025 Plätze
 bereitzustellen.
 2
 Für die von ihnen betreuten Personen erhalten die Gemeinden folgende Abgeltung
 pro Person und Tag:
 a)
-für die Verpflegung und das Taschengeld die Ansätze gemäss § 18 Abs. 1 und
-2,
+für die Verpflegung und das Taschengeld die Ansätze gemäss § 18 Abs. 1
+und 2,
 b)
 für die Kosten für den weiteren Lebensunterhalt
 Fr. 7.50
@@ -508,8 +508,7 @@ rechtskräftig abgewiesenem Asylgesuch, die sich seit über sieben Jahren in der
 Schweiz aufhalten und vorläufig aufgenommen sind.
 1
 
-§ 18b 5) Sonderbestimmungen
-1
+§ 18b 3) Sonderbestimmungen
 Die Versicherung nach KVG wird vom Kanton sichergestellt (Bewirtschaftung und
 Kostenübernahme).
 2
@@ -524,31 +523,9 @@ für den Besuch von Beschäftigungsprogrammen,
 für die vom Kanton angebotenen Deutschkurse,
 3.
 zur Arbeitssuche und bei Erwerbstätigkeit für den Arbeitsweg.
-
-1)
-2)
-3)
-
-4)
-
-5)
-
-SR 142.31
-SR 832.10
-Fassung gemäss Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
-S. 137).
-Eingefügt durch Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
-S. 137).
-Eingefügt durch Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
-S. 137).
-
-9
-
-851.211
 c)
-
-für allgemeine Erwerbsunkosten wird eine Pauschale gemäss § 21 Abs. 1–
-1quater gewährt.
+für allgemeine Erwerbsunkosten wird eine Pauschale gemäss § 21
+Abs. 1–1quater gewährt.
 3
 Für folgende situationsbedingte Leistungen ist beim Kantonalen Sozialdienst
 vorgängig ein schriftliches Gesuch um Kostengutsprache einzureichen:
@@ -557,7 +534,24 @@ einfache und zweckmässige Zahnbehandlungen, Brillen und andere
 medizinische Hilfsmittel,
 b)
 sozialpädagogische Familienbegleitung.
+1
+
+1)
+2)
+
+3)
+
+SR 832.10
+Fassung gemäss Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
+S. 137).
+Eingefügt durch Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
+S. 137).
+
+9
+
+851.211
 4
+
 Der Kanton trägt die Kosten für
 a)
 vom zuständigen Organ beschlossene Heimunterbringungen, soweit sie nicht
@@ -566,6 +560,7 @@ b)
 Elternbeiträge gemäss § 54 Abs. 1 der Verordnung über die Einrichtungen für
 Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsverordnung)
 vom 8. November 2006 1).
+
 § 18c 2) Abrechnungsmodalitäten und Höhe der Ersatzabgabe (§ 19 SPG)
 1
 Auf der Basis der vorhandenen Erfahrungszahlen und den voraussehbaren
@@ -588,15 +583,25 @@ Die Ersatzabgabe pro nicht aufgenommene Person beträgt Fr. 7.– pro Tag.
 § 19
 Zahlungen
 1
-... 3)
+3)
+…
 2
 Für den Zahlungsverkehr gelten die Bundesvorschriften; die zuständige kantonale
 Stelle ist der Kantonale Sozialdienst.
-
+§ 19a 4) Ausreisepflichtige Personen; Nothilfe
+1
+Personen mit einem rechtskräftigen Wegweisungsentscheid gemäss Asylrecht,
+denen eine Ausreisefrist angesetzt wurde, erhalten lediglich die für ein
+menschenwürdiges Dasein unerlässlichen Mittel in Form von Natural- und
+Sachleistungen (Nahrung, Kleidung, Obdach, medizinische Notversorgung), sofern
+sie nicht in der Lage sind, anderweitig für sich zu sorgen, und keine
+Leistungsverpflichtungen von Drittpersonen bestehen.
 1)
 2)
 
 3)
+
+4)
 
 10
 
@@ -605,29 +610,22 @@ Eingefügt durch Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 200
 S. 137).
 Aufgehoben durch Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
 S. 137).
+Fassung gemäss Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
+S. 137).
 
 851.211
-§ 19a 1) Ausreisepflichtige Personen; Nothilfe
+§ 19b 1) Voraussetzungen und Umfang
 1
-Personen mit einem rechtskräftigen Wegweisungsentscheid gemäss Asylrecht,
-denen eine Ausreisefrist angesetzt wurde, erhalten lediglich die für ein
-menschenwürdiges Dasein unerlässlichen Mittel in Form von Natural- und
-Sachleistungen (Nahrung, Kleidung, Obdach, medizinische Notversorgung), sofern
-sie nicht in der Lage sind, anderweitig für sich zu sorgen, und keine
-Leistungsverpflichtungen von Drittpersonen bestehen.
-§ 19b 2) Voraussetzungen und Umfang
 Voraussetzungen für die Ausrichtung der Natural- und Sachleistungen gemäss
 § 19a sind das Vorliegen eines ausdrücklichen Gesuchs sowie die Identifizierung der
 gesuchstellenden Person durch amtliche Dokumente oder allenfalls mit Hilfe der
 Daktyloskopie. Hievon kann nur abgesehen werden, wenn eine Person nicht
 handlungsfähig ist und sich in einer lebensbedrohlichen Situation befindet.
 2
-... 3)
+… 2)
+§ 19c 1) Verfahren
 1
-
-§ 19c 4) Verfahren
-1
-Das Nothilfegesuch ist schriftlich beim Kantonalen Sozialdienst einzureichen. 5)
+Das Nothilfegesuch ist schriftlich beim Kantonalen Sozialdienst einzureichen. 3)
 2
 Wird das Gesuch bei einer unzuständigen kantonalen oder kommunalen Stelle
 eingereicht, so verweist diese die gesuchstellende Person an den Kantonalen
@@ -635,40 +633,11 @@ Sozialdienst. Für nicht durch den Kantonalen Sozialdienst ausgerichtete Nothilf
 leistet der Kanton keine Abgeltung.
 3
 Stellt sich heraus, dass eine Person gemäss § 27 Abs. 3 des Asylgesetzes (AsylG)
-vom 26. Juni 1998 6) einem andern Kanton zugewiesen ist oder für den Vollzug der
+vom 26. Juni 1998 4) einem andern Kanton zugewiesen ist oder für den Vollzug der
 Wegweisung ein anderer Kanton für zuständig erklärt worden ist, verweist der
 Kantonale Sozialdienst die gesuchstellende Person an die Sozialbehörden des
 betreffenden Kantons.
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-Fassung gemäss Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
-S. 137).
-Eingefügt durch Verordnung vom 4. August 2004, in Kraft seit 1. September 2004
-(AGS 2004 S. 104).
-Aufgehoben durch Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
-S. 137).
-Eingefügt durch Verordnung vom 4. August 2004, in Kraft seit 1. September 2004
-(AGS 2004 S. 105).
-Fassung gemäss Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
-S. 137).
-SR 142.31
-
-11
-
-851.211
 § 19d 1) Zuständigkeit
-1
 Der Kantonale Sozialdienst veranlasst die Ausrichtung der Natural- und
 Sachleistungen gemäss § 19a.
 2
@@ -682,7 +651,28 @@ wenn berechtigte Zweifel an der Altersangabe bestehen.
 Der Kantonale Sozialdienst sorgt insbesondere für die Gewährung der
 medizinischen Notversorgung und veranlasst die Zuweisung in die geeignete
 medizinische Einrichtung. Er prüft den Abschluss einer Krankenversicherung.
-§ 19e 2) Zusammenarbeit, Datenerhebung
+1
+
+1)
+
+2)
+
+3)
+
+4)
+
+Eingefügt durch Verordnung vom 4. August 2004, in Kraft seit 1. September 2004
+(AGS 2004 S. 104).
+Aufgehoben durch Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
+S. 137).
+Fassung gemäss Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
+S. 137).
+SR 142.31
+
+11
+
+851.211
+§ 19e 1) Zusammenarbeit, Datenerhebung
 1
 Der Kantonale Sozialdienst, das Migrationsamt und die Kantonspolizei arbeiten
 eng zusammen und informieren einander gegenseitig rechtzeitig über die für den
@@ -692,7 +682,7 @@ Sachverhalte.
 Der Kantonale Sozialdienst, das Migrationsamt und die Polizei sind befugt, die für
 die Erhebungen des Bundesamtes für Migration notwendigen Daten zu erheben und
 dorthin weiterzuleiten. Sie können gestützt auf die Daten Auswertungen zum Zweck
-der Planung und Prüfung ihrer Tätigkeiten vornehmen. 3)
+der Planung und Prüfung ihrer Tätigkeiten vornehmen. 2)
 
 3. Rückerstattung
 § 20
@@ -702,6 +692,20 @@ Voraussetzungen, Umfang und Ausnahmen
 1
 Bessere wirtschaftliche Verhältnisse liegen vor, wenn Vermögen vorhanden ist,
 Vermögen gebildet wird oder Vermögen gebildet werden könnte.
+2
+Ein Vermögensfreibetrag von Fr. 5'000.– für eine Person, jedoch höchstens Fr.
+15'000.– für eine Unterstützungseinheit im Sinne von § 32 Abs. 1 dieser Verordnung
+ist zu gewähren. Bei Leistungen aus Genugtuung und Integritätsentschädigungen ist
+eine Rückerstattung nur soweit zulässig, als die in Art. 11 Abs. 1 lit. c ELG
+enthaltenen Vermögensfreigrenzen überschritten werden. 3)
+3
+Die Rückerstattung aus Einkommen erfolgt auf der Basis des sozialen
+Existenzminimums (Grundbedarf I gemäss § 10 Abs. 2, Grundbedarf II gemäss § 10
+Abs. 3, situationsbedingte Leistungen) mit einem Zuschlag von 20 % und erweitert
+um die Auslagen für Steuern, Unterhaltsverpflichtungen und Darlehenstilgung.
+4
+Die an Unmündige und Mündige in Ausbildung bis zum vollendeten 20. Altersjahr
+ausgerichteten Leistungen unterliegen nicht der Rückerstattungspflicht.
 
 1)
 
@@ -713,49 +717,46 @@ Vermögen gebildet wird oder Vermögen gebildet werden könnte.
 
 Eingefügt durch Verordnung vom 4. August 2004, in Kraft seit 1. September 2004
 (AGS 2004 S. 105).
-Eingefügt durch Verordnung vom 4. August 2004, in Kraft seit 1. September 2004
-(AGS 2004 S. 105).
 Fassung von Satz 1 gemäss Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008
 (AGS 2008 S. 137).
+Fassung gemäss Verordnung vom 26. November 2008, in Kraft seit 1. Januar 2009
+(AGS 2008 S. 572).
 
 851.211
-2
-
-Ein Vermögensfreibetrag von Fr. 5'000.– für eine Person, jedoch höchstens
-Fr. 15'000.– für eine Unterstützungseinheit im Sinne von § 32 Abs. 1 dieser
-Verordnung ist zu gewähren. Bei Leistungen aus Genugtuung und
-Integritätsentschädigungen ist eine Rückerstattung nur soweit zulässig, als die in
-Art. 11 Abs. 1 lit. c ELG enthaltenen Vermögensfreigrenzen überschritten
-werden. 1)
-3
-Die Rückerstattung aus Einkommen erfolgt auf der Basis des sozialen
-Existenzminimums (Grundbedarf I gemäss § 10 Abs. 2, Grundbedarf II gemäss § 10
-Abs. 3, situationsbedingte Leistungen) mit einem Zuschlag von 20 % und erweitert
-um die Auslagen für Steuern, Unterhaltsverpflichtungen und Darlehenstilgung.
-4
-Die an Unmündige und Mündige in Ausbildung bis zum vollendeten 20. Altersjahr
-ausgerichteten Leistungen unterliegen nicht der Rückerstattungspflicht.
-
 4. Massnahmen der sozialen Prävention
 4.1. Massnahmen zur wirtschaftlichen Verselbstständigung
 § 21
-Pauschale für allgemeine Erwerbsunkosten 2)
-1
+Pauschale für allgemeine Erwerbsunkosten 1)
 Die Pauschale für allgemeine Erwerbsunkosten wird nach Massgabe des
 Arbeitspensums gewährt. Bei einer Vollzeitbeschäftigung beträgt sie Fr. 300.– pro
-Monat. 3)
+Monat. 1)
 1bis
 Die Pauschale für allgemeine Erwerbsunkosten von Lehrlingen sowie von
-Mittelschülerinnen und Mittelschülern beträgt Fr. 150.– pro Monat. 4)
+Mittelschülerinnen und Mittelschülern beträgt Fr. 150.– pro Monat. 2)
 1ter
 Die Pauschale für allgemeine Erwerbsunkosten von Personen, die an einem
 Beschäftigungsprogramm teilnehmen, wird nach Massgabe des Arbeitspensums
-gewährt. Bei einer Vollzeitbeschäftigung beträgt sie Fr. 150.– pro Monat. 5)
+gewährt. Bei einer Vollzeitbeschäftigung beträgt sie Fr. 150.– pro Monat. 2)
 1quater
 Die Pauschale für allgemeine Erwerbsunkosten beträgt maximal Fr. 400.– pro
 Unterstützungseinheit. Sind Personen gemäss Absatz 1bis Teil der
 Unterstützungseinheit, beträgt die Pauschale maximal Fr. 500.– pro
-Unterstützungseinheit. 6)
+Unterstützungseinheit. 2)
+2
+Bei Neuaufnahme einer auf Erwerb ausgerichteten Tätigkeit durch eine
+unterstützte Person mit einem Pensum von mindestens 40 % wird im ersten Monat
+die Erwerbsunkostenpauschale gemäss Absatz 1 einmalig verdoppelt. Dieser Anreiz
+kann innerhalb eines Jahres nur einmal gewährt werden. Ausgeschlossen bleiben der
+Besuch von Beschäftigungsprogrammen oder therapeutisch ausgerichteter
+Programme sowie die Arbeitseinsätze im Straf- und Massnahmenvollzug.
+3
+… 3)
+4
+… 3)
+1
+
+§ 21a 4) …
+
 1)
 
 2)
@@ -764,40 +765,19 @@ Unterstützungseinheit. 6)
 
 4)
 
-5)
-
-6)
-
-Fassung gemäss Verordnung vom 26. November 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 572).
-Fassung gemäss Verordnung vom 22. November 2006, in Kraft seit 1. Januar 2007
-(AGS 2006 S. 306).
 Fassung gemäss Verordnung vom 22. November 2006, in Kraft seit 1. Januar 2007
 (AGS 2006 S. 306).
 Eingefügt durch Verordnung vom 22. November 2006, in Kraft seit 1. Januar 2007
 (AGS 2006 S. 306).
-Eingefügt durch Verordnung vom 22. November 2006, in Kraft seit 1. Januar 2007
-(AGS 2006 S. 306).
-Eingefügt durch Verordnung vom 22. November 2006, in Kraft seit 1. Januar 2007
+Aufgehoben durch Verordnung vom 26. Mai 2004, in Kraft seit 1. Juli 2004 (AGS 2004
+S. 79).
+Aufgehoben durch Verordnung vom 22. November 2006, in Kraft seit 1. Januar 2007
 (AGS 2006 S. 306).
 
 13
 
 851.211
-2
-
-Bei Neuaufnahme einer auf Erwerb ausgerichteten Tätigkeit durch eine
-unterstützte Person mit einem Pensum von mindestens 40 % wird im ersten Monat
-die Erwerbsunkostenpauschale gemäss Absatz 1 einmalig verdoppelt. Dieser Anreiz
-kann innerhalb eines Jahres nur einmal gewährt werden. Ausgeschlossen bleiben der
-Besuch von Beschäftigungsprogrammen oder therapeutisch ausgerichteter
-Programme sowie die Arbeitseinsätze im Straf- und Massnahmenvollzug.
-3
-... 1)
-4
-... 2)
-§ 21a 3) ...
-§ 21b 4) Beiträge für die Betreuung Angehöriger
+§ 21b 1) Beiträge für die Betreuung Angehöriger
 1
 Die Ausrichtung von monatlichen Beiträgen für die Betreuung pflegebedürftiger
 naher Angehöriger unterstützter Personen ist beschränkt auf Grosseltern, Eltern und
@@ -819,34 +799,11 @@ Der Beitrag wird bei der Unterstützung nicht angerechnet.
 § 22
 Anspruchsberechtigung; Einkünfte und Grenzbeträge (§ 27 SPG)
 1
-Für die Berechnung der voraussichtlichen Halbjahreseinkünfte gilt § 11
-sinngemäss.
-
-1)
-
-2)
-
-3)
-
-4)
-
-14
-
-Aufgehoben durch Verordnung vom 26. Mai 2004, in Kraft seit 1. Juli 2004 (AGS 2004
-S. 79).
-Aufgehoben durch Verordnung vom 26. Mai 2004, in Kraft seit 1. Juli 2004 (AGS 2004
-S. 79).
-Aufgehoben durch Verordnung vom 22. November 2006, in Kraft seit 1. Januar 2007
-(AGS 2006 S. 306).
-Eingefügt durch Verordnung vom 26. Mai 2004, in Kraft seit 1. Juli 2004 (AGS 2004
-S. 79).
-
-851.211
+Für die Berechnung der voraussichtlichen Halbjahreseinkünfte gilt § 11 sinngemäss.
 2
-
 Für die Berechnung des Grenzbetrags für die Halbjahreseinkünfte gelten die
 jeweils gültigen Ansätze gemäss Art. 10 Abs. 1 ELG. Für Kinder gilt jedoch durchwegs der Ansatz des Ergänzungsleistungsgesetzes für den Lebensbedarf ab dem
-dritten Kind. 1)
+dritten Kind. 2)
 3
 Der Grenzbetrag für das Vermögen ist überschritten, wenn steuerbares Vermögen
 vorhanden ist.
@@ -859,15 +816,27 @@ Bezugsdauer;
 b)
 die letzte rechtskräftige Steuerveranlagung;
 c)
-Angaben zu den familiären und persönlichen Verhältnissen der
-Anspruchsberechtigten;
+Angaben zu den familiären und persönlichen Verhältnissen der Anspruchsberechtigten;
 d)
 Angaben über die Betreuungssituation des Kindes.
 
 1
 
+1)
+
+2)
+
+14
+
+Eingefügt durch Verordnung vom 26. Mai 2004, in Kraft seit 1. Juli 2004 (AGS 2004
+S. 79).
+Fassung gemäss Verordnung vom 26. November 2008, in Kraft seit 1. Januar 2009
+(AGS 2008 S. 572).
+
+851.211
 § 24
 Härtefall (§ 28 SPG)
+1
 Als Härtefall, der eine Verlängerung der Leistungen bis zu maximal 24 Monaten
 auslöst, gelten:
 a)
@@ -887,8 +856,6 @@ und hat vor Ablauf dieser Zeitspanne zu erfolgen.
 Die Härtefallsituation ist zu begründen. In den Fällen von Absatz 1 lit. b und c ist
 ein fachärztliches Zeugnis einzureichen, im Fall von Absatz 1 lit. b jedoch nur, wenn
 keine IV-Bestätigung vorliegt.
-1
-
 § 25
 Information (§ 29 SPG)
 Der Kantonale Sozialdienst stellt den Gemeinden das für die generelle und
@@ -896,14 +863,6 @@ individuelle Information zweckdienliche Informationsmaterial zur Verfügung.
 
 1
 
-1)
-
-Fassung gemäss Verordnung vom 26. November 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 572).
-
-15
-
-851.211
 4.3. Inkassohilfe
 § 26
 Kostenbeteiligung und Gebühr (§ 31 SPG)
@@ -921,13 +880,25 @@ geringfügig, kann die Gebühr angemessen reduziert werden. 2)
 3
 Die Kosten des betreibungsrechtlichen Verfahrens sind von der unterhaltsbeitragsberechtigten Person zu tragen.
 
+1)
+
+2)
+
+Fassung gemäss Verordnung vom 22. November 2006, in Kraft seit 1. Januar 2007
+(AGS 2006 S. 306).
+Fassung gemäss Verordnung vom 26. November 2008, in Kraft seit 1. Januar 2009
+(AGS 2008 S. 572).
+
+15
+
+851.211
 4.4. Bevorschussung von Unterhaltsbeiträgen für Kinder
 § 27
-Anspruchsberechtigung; Grenzbeträge (§ 33 SPG) 3)
+Anspruchsberechtigung; Grenzbeträge (§ 33 SPG) 1)
 1
 Anspruch auf Bevorschussung von Unterhaltsbeiträgen besteht, wenn sowohl das
 Reinvermögen gemäss steuerrechtlichen Vorgaben als auch die voraussichtlichen
-Jahreseinkünfte unter den folgenden Grenzbeträgen liegen: 4)
+Jahreseinkünfte unter den folgenden Grenzbeträgen liegen: 2)
 a)
 Beim nicht unterhaltsbeitragspflichtigen, allein stehenden Elternteil:
 1.
@@ -945,49 +916,19 @@ Reinvermögen: Fr. 103'689.– zuzüglich Fr. 10'369.– für jedes
 unterhaltsberechtigte Kind, Fr. 10'369.– für jedes Kind des Eheteils
 bzw. der Partnerin oder des Partners, wenn es unter dessen oder deren
 Obhut steht
-
-1)
-
-2)
-
-3)
-
-4)
-
-16
-
-Fassung gemäss Verordnung vom 22. November 2006, in Kraft seit 1. Januar 2007
-(AGS 2006 S. 306).
-Fassung gemäss Verordnung vom 26. November 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 572).
-Fassung gemäss Verordnung vom 22. November 2006, in Kraft seit 1. Januar 2007
-(AGS 2006 S. 306).
-Fassung gemäss Verordnung vom 26. November 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 572).
-
-851.211
 2.
-
-c)
-
-d)
-
 Voraussichtliche Jahreseinkünfte: Fr. 56'651.– zuzüglich Fr. 10'691.–
 für jedes unterhaltsberechtigte Kind, Fr. 10'691.– für jedes Kind des
 Eheteils bzw. der Partnerin oder des Partners, wenn es unter dessen oder
 deren Obhut steht, oder bei geleisteten Unterhaltszahlungen
-Beim
-nicht
-unterhaltsbeitragspflichtigen,
-in
-Wohnund
-Wirtschaftsgemeinschaft lebenden Elternteil:
+c)
+Beim nicht unterhaltsbeitragspflichtigen, in Wohn- und Wirtschaftsgemeinschaft lebenden Elternteil:
 1.
-Reinvermögen: Fr. 51'844.– zuzüglich Fr. 10'369.– für jedes
-unterhaltsberechtigte Kind
+Reinvermögen: Fr. 51'844.– zuzüglich Fr. 10'369.– für jedes unterhaltsberechtigte Kind
 2.
 Voraussichtliche Jahreseinkünfte: Fr. 32'076.– zuzüglich Fr. 10'691.–
 für jedes unterhaltsberechtigte Kind
+d)
 Beim unmündigen Kind, wenn es nicht im Haushalt des obhutsberechtigten
 Elternteils wohnt, sowie beim mündigen Kind, wenn es nicht bei einem
 Elternteil wohnt:
@@ -995,28 +936,44 @@ Elternteil wohnt:
 Reinvermögen: Fr. 20'738.–
 2.
 Voraussichtliche Jahreseinkünfte: Fr. 16'038.–
-
 2
+… 3)
 
-... 1)
+1)
+
+2)
+
+3)
+
+16
+
+Fassung gemäss Verordnung vom 22. November 2006, in Kraft seit 1. Januar 2007
+(AGS 2006 S. 306).
+Fassung gemäss Verordnung vom 26. November 2008, in Kraft seit 1. Januar 2009
+(AGS 2008 S. 572).
+Aufgehoben durch Verordnung vom 22. November 2006, in Kraft seit 1. Januar 2007
+(AGS 2006 S. 306).
+
+851.211
 3
+
 Die Grenzbeträge gemäss Absatz 1 beruhen auf einem Indexstand der
 Konsumentenpreise des Bundesamtes für Statistik von 104,0 Punkten (Stand
-September 2008; Basis Dezember 2005 = 100,0 Punkte). Sie verändern sich per
-1. Januar des folgenden Jahres aufgrund der Veränderung des Landesindexes der
+September 2008; Basis Dezember 2005 = 100,0 Punkte). Sie verändern sich per 1.
+Januar des folgenden Jahres aufgrund der Veränderung des Landesindexes der
 Konsumentenpreise des laufenden Jahres, sofern diese mindestens 1 % beträgt.
 Grundlage für die Berechnung bildet der September-Index des laufenden Jahres. Das
 Departement Gesundheit und Soziales teilt den Gemeinden jeweils die
-massgebenden Grenzbeträge mit. 2)
+massgebenden Grenzbeträge mit. 1)
 4
 Zu den Jahreseinkünften gehören namentlich das Erwerbseinkommen abzüglich
 geleisteter Sozialversicherungsbeiträge des Elternteils, des Eheteils und des Kindes,
 Kinderzulagen, Leistungen von privaten und öffentlich-rechtlichen Versicherungen
-des Elternteils, des Eheteils und des Kindes, Ergänzungsleistungen,
-Vermögenserträge sowie erhältliche familienrechtliche Unterhaltsbeiträge ohne die
-Kinderunterhaltsbeiträge, um deren Bevorschussung nachgesucht wird. Nicht zu
-berücksichtigen sind öffentliche Sozialhilfeleistungen, andere Leistungen nach dem
-SPG, freiwillige Zuwendungen Dritter und Stipendien.
+des Elternteils, des Eheteils und des Kindes, Vermögenserträge sowie erhältliche
+familienrechtliche Unterhaltsbeiträge ohne die Kinderunterhaltsbeiträge, um deren
+Bevorschussung nachgesucht wird. Nicht zu berücksichtigen sind öffentliche
+Sozialhilfeleistungen, andere Leistungen nach dem SPG, freiwillige Zuwendungen
+Dritter und Stipendien. 2)
 5
 Ist das Kind in einem Heim, einer Anstalt oder einer Pflegefamilie untergebracht,
 erfolgt die Bevorschussung innerhalb der in Absatz 1 festgelegten Grenzen nur bis
@@ -1026,19 +983,6 @@ Nebenauslagen notwendig ist.
 Auf mündige Kinder bis zum vollendeten 20. Altersjahr, die im Haushalt des nicht
 unterhaltsbeitragspflichtigen Elternteiles leben, finden Absatz 1 lit. a, b oder c
 Anwendung.
-
-1)
-
-2)
-
-Aufgehoben durch Verordnung vom 22. November 2006, in Kraft seit 1. Januar 2007
-(AGS 2006 S. 306).
-Fassung gemäss Verordnung vom 26. November 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 572).
-
-17
-
-851.211
 § 28
 Höhe der Bevorschussung (§ 35 SPG)
 1
@@ -1059,7 +1003,19 @@ zur Verfügung. Dem Gesuch sind zwingend beizulegen:
 a)
 der Rechtstitel mit einer Vollstreckbarkeitsbescheinigung der zuständigen
 Stelle;
+1)
+
+2)
+
+Fassung gemäss Verordnung vom 26. November 2008, in Kraft seit 1. Januar 2009
+(AGS 2008 S. 572).
+Fassung vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AGS 2011/3-36)
+
+17
+
+851.211
 b)
+
 eine auf Kosten der gesuchstellenden Person beglaubigte Übersetzung des
 ausländischen Rechtstitels;
 c)
@@ -1092,15 +1048,52 @@ Die Finanzierung der Teilnahme an einem Beschäftigungsprogramm setzt voraus,
 dass es die Lebensqualität durch eine geordnete Tagesstruktur verbessert und ein
 erwünschtes soziales Verhalten unterstützt. Soweit möglich ist eine erneute
 berufliche Eingliederung anzustreben.
-
-18
-
-851.211
 2
-
 Von der Rückerstattungspflicht sind nebst den Programmkosten auch die
 Sozialversicherungsbeiträge und die während der Programmdauer als Lohn
 ausgerichtete Sozialhilfe ausgenommen.
+§ 30a 1) Einarbeitungszuschüsse; Dauer und Höhe, Modalitäten (§ 41b SPG)
+1
+Einarbeitungszuschüsse werden für längstens sechs Monate ausgerichtet, in
+begründeten Ausnahmefällen für längstens zwölf Monate.
+2
+Die Einarbeitungszuschüsse betragen für den 1. und 2. Monat maximal 60 %, für
+den 3. und 4. Monat maximal 40 % und ab dem 5. Monat maximal 20 % des
+Bruttolohns.
+3
+Das Gesuch um Einarbeitungszuschüsse ist durch die Sozialhilfe beziehende
+Person zusammen mit einer Bestätigung des Arbeitgebers auf den vom Kantonalen
+Sozialdienst zur Verfügung gestellten Formularen vor Antritt des
+Arbeitsverhältnisses bei der Gemeinde einzureichen.
+
+1)
+
+18
+
+Eingefügt am 25. Mai 2011, in Kraft seit 1. Juli 2011 (AGS 2011/3-36)
+
+851.211
+4
+
+Die Gemeinden können Sozialhilfe beziehende Personen, welche sie als
+arbeitsmarktfähig erachten, mit deren Zustimmung dem Kantonalen Sozialdienst zur
+Vermittlung anmelden. Dieser stellt den Gemeinden entsprechende Formulare zur
+Verfügung. Mit der Anmeldung leisten die Gemeinden Kostengutsprache für
+Einarbeitungszuschüsse für den Fall, dass die gemeldete Person vermittelt werden
+kann.
+5
+Einarbeitungszuschüsse werden an Arbeitgebende ausbezahlt. Diese entrichten den
+Arbeitnehmenden von Anfang an einen branchen- und marktüblichen Lohn.
+Einarbeitungszuschüsse werden nur für unbefristet abgeschlossene Arbeitsverträge
+gewährt.
+6
+Einarbeitungszuschüsse sind nicht rückerstattungspflichtig.
+7
+Der Kantonale Sozialdienst und die Gemeinden führen eine Statistik über die von
+ihnen ausgerichteten Einarbeitungszuschüsse. Die Gemeinden melden
+Einarbeitungszuschüsse, welche nicht in Zusammenarbeit mit dem Kanton gemäss
+Absatz 4 ausgerichtet wurden, dem Kantonalen Sozialdienst auf dem von ihm zur
+Verfügung gestellten Formular.
 
 5. Behörden
 § 31
@@ -1108,7 +1101,37 @@ Auskunft und Aktenherausgabe (§ 46 SPG)
 1
 Mit der Auskunftserteilung im Rahmen der Amtshilfe können die entsprechenden
 Unterlagen in Kopie herausgegeben werden.
+§ 31a 1) Kanton; Aufgaben der Gemeinden (§ 42 Abs. 3 SPG)
+1
+Der Kantonale Sozialdienst übernimmt im Auftrag und auf Gesuch einer
+Gemeinde
+a)
+die
+Prüfung
+und
+Geltendmachung
+von
+Ansprüchen
+aus
+Verwandtenunterstützungspflicht gemäss § 7 SPG,
+b)
+die Prüfung und Geltendmachung von Rückerstattungsforderungen gemäss
+§§ 20 und 21 SPG.
+2
+Der Kantonale Sozialdienst übernimmt diese Tätigkeiten nach Massgabe seiner
+Ressourcen. Er kann über den Zeitpunkt der Übernahme bestimmen.
+3
+Der Kantonale Sozialdienst schliesst mit der Gemeinde, welche einen
+entsprechenden Auftrag erteilt, eine Leistungsvereinbarung gegen kostendeckende
+Entschädigung ab.
 
+1)
+
+Eingefügt am 25. Mai 2011, in Kraft seit 1. Juli 2011 (AGS 2011/3-36)
+
+19
+
+851.211
 6. Kostentragung und Kostenteilung
 § 32
 Definitionen (§ 48 SPG)
@@ -1141,9 +1164,6 @@ definitiv fest, wird die letzte Quartalszahlung wiederholt und die Differenz mit
 nachfolgenden Akontozahlungen ausgeglichen.
 1
 
-19
-
-851.211
 § 34
 
 Kostentragung durch den Kanton; Verfahren
@@ -1163,14 +1183,24 @@ ein entsprechendes Formular zur Verfügung. Meldepflichtig sind insbesondere
 geleistete Unterstützungen an:
 a)
 Personen ohne Unterstützungswohnsitz;
+1)
+
+20
+
+Fassung gemäss Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
+S. 137).
+
+851.211
 b)
+
 Personen, die in den Anwendungsbereich des Bundesgesetzes über die
 Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG)
-vom 24. Juni 1977 2) oder internationaler Abkommen fallen.
+vom 24. Juni 1977 1) oder internationaler Abkommen fallen.
+
 § 35
 
-Kantonsbeteiligung an Institutionen der Tagesbetreuung von Kindern (§ 51
-SPG) 3)
+Kantonsbeteiligung an Institutionen der Tagesbetreuung von Kindern
+(§ 51 SPG) 2)
 1
 Die Kostenbeteiligung des Kantons gemäss § 51 Abs. 2 SPG setzt voraus, dass die
 Leistungsvereinbarung sich an schweizerischen oder kantonalen Qualitätsstandards
@@ -1190,31 +1220,11 @@ a)
 die Kostgelder und Elternbeiträge;
 b)
 Vermögenserträgnisse;
-c) 4) Betriebsbeiträge öffentlicher und privater Körperschaften, mit Ausnahme der
+c) 2) Betriebsbeiträge öffentlicher und privater Körperschaften, mit Ausnahme der
 Betriebsbeiträge der Gemeinden;
 d)
 übrige Betriebseinnahmen und nicht zweckgebundene Spenden.
-
-1)
-
-2)
-3)
-
-4)
-
-20
-
-Fassung gemäss Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
-S. 137).
-SR 851.1
-Fassung gemäss Verordnung vom 24. November 2004, in Kraft seit 1. Januar 2005
-(AGS 2004 S. 340).
-Fassung gemäss Verordnung vom 24. November 2004, in Kraft seit 1. Januar 2005
-(AGS 2004 S. 340).
-
-851.211
 5
-
 Als anrechenbare Ausgaben gelten alle nach Betriebskonzept nötigen Ausgaben
 mit Ausnahme von Amortisationen der Bauschuld, Abschreibungen auf Mobilien,
 Rückstellungen und wertvermehrenden Anlagen.
@@ -1222,7 +1232,7 @@ Rückstellungen und wertvermehrenden Anlagen.
 Die Ausrichtung des Kantonsbeitrages erfolgt aufgrund der definitiven
 Jahresrechnung. An den voraussichtlichen Kantonsbeitrag des laufenden Jahres wird
 aufgrund des Voranschlages Mitte des Rechnungsjahres eine Akontozahlung
-geleistet. 1)
+geleistet. 3)
 6
 Im Fall einer Überdeckung wird der Kantonsbeitrag entsprechend reduziert.
 7
@@ -1230,11 +1240,25 @@ Gesuche sind dem Kantonalen Sozialdienst einzureichen. Dieser entscheidet nach
 Vorliegen der definitiven Jahresrechnung über den effektiven Kantonsbeitrag.
 Zuviel geleistete Beiträge sind zurückzuzahlen. 2)
 
+1)
+2)
+
+3)
+
+SR 851.1
+Fassung gemäss Verordnung vom 24. November 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 340).
+Eingefügt durch Verordnung vom 24. November 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 340).
+
+21
+
+851.211
 7. Weitere Bestimmungen
 § 36
 
-Beiträge an Institutionen der Sozialhilfe und der sozialen Prävention (§ 54
-SPG)
+Beiträge an Institutionen der Sozialhilfe und der sozialen Prävention
+(§ 54 SPG)
 
 1
 Betriebsbeiträge des Kantons an ambulante private Institutionen der Sozialhilfe
@@ -1243,68 +1267,18 @@ und der sozialen Prävention erfolgen subsidiär.
 Beiträge können gewährt werden, wenn
 a)
 ein öffentliches Interesse und Bedürfnis nachgewiesen sind,
-b)
-die Bedingungen für die Erteilung einer Betriebsbewilligung gemäss § 57
-Abs. 3 SPG sinngemäss erfüllt sind, und
+b) 1) …
 c)
 die Finanzierung unter Einbezug von Ansprüchen gegenüber Dritten
 anderweitig nicht gesichert werden kann.
 3
 Für jährlich wiederkehrende Beiträge ist mit dem Departement Gesundheit und
-Soziales ein Leistungsvertrag abzuschliessen. 3)
+Soziales ein Leistungsvertrag abzuschliessen. 2)
 4
 Gesuche sind dem Kantonalen Sozialdienst einzureichen.
 
-1)
-
-2)
-
-3)
-
-Eingefügt durch Verordnung vom 24. November 2004, in Kraft seit 1. Januar 2005
-(AGS 2004 S. 340).
-Fassung gemäss Verordnung vom 24. November 2004, in Kraft seit 1. Januar 2005
-(AGS 2004 S. 340).
-Fassung gemäss Ziff. 106 der Verordnung 1 über die Umsetzung der Regierungsreform
-vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 447).
-
-21
-
-851.211
-§ 37 1) Stationäre Einrichtungen mit sozialer Zweckbestimmung (§ 57 SPG);
-zuständige kantonale Behörde
-1
-Zuständige kantonale Bewilligungs- und Aufsichtsbehörde bei stationären
-Einrichtungen mit sozialer Zweckbestimmung ist das Departement Gesundheit und
-Soziales.
-2
-Einrichtungen mit Bewilligung werden vom Departement mindestens alle drei
-Jahre auf die Einhaltung der gesetzlichen Bewilligungsvoraussetzungen überprüft.
-3
-Das Departement kann die sofortige Schliessung einer Einrichtung mit oder ohne
-Bewilligung verfügen, wenn für die darin lebenden Personen eine ernsthafte Gefahr
-besteht.
-§ 38
-Aufsicht durch besondere Organe
-1
-Die Aufsicht im Sinne von § 57 Abs. 2 SPG gilt als gewährleistet, wenn es sich um
-von der Einrichtung unabhängige Trägerschaftsorgane von Körperschaften oder
-Anstalten des öffentlichen oder privaten Rechts handelt, deren Zweck gemeinnützig
-ist und im öffentlichen Interesse liegt.
-2
-Bei der Aufsicht ist insbesondere zu prüfen, ob
-a)
-die fachkundige Leitung sichergestellt ist,
-b)
-die fachliche, adäquate, dem Zweck entsprechende Betreuung der in der
-stationären Einrichtung lebenden Personen durch geeignetes und genügendes
-Personal gewährleistet ist, und
-c)
-die baulichen und betrieblichen Verhältnisse der vorgesehenen Verwendung
-entsprechen.
-3
-Ist die Aufsicht durch besondere Organe nicht oder nicht mehr gewährleistet, trifft
-die zuständige kantonale Behörde die notwendigen Massnahmen.
+§ 37 1) …
+§ 38 1) …
 
 8. Rechtsschutz
 § 39
@@ -1325,31 +1299,38 @@ e)
 Streitigkeiten zwischen Kanton und Gemeinde im Bereich des Kostenersatzes;
 f)
 Zuweisungen gemäss § 5 Abs. 4 dieser Verordnung.
+g) 3) Streitigkeiten zwischen Kanton und Gemeinde im Vollzugsbereich der
+§§ 18a–18c.
+
 1)
+2)
+
+3)
 
 22
 
-Fassung gemäss Ziff. II./3. der Verordnung über die Einrichtungen für Menschen mit
-besonderen Betreuungsbedürfnissen (Betreuungsverordnung) vom 8. November 2006, in
-Kraft seit 1. Januar 2007 (AGS 2006 S. 215).
+Aufgehoben am 25. Mai 2011, in Kraft seit 1. Juli 2011 (AGS 2011/3-36)
+Fassung gemäss Ziff. 106 der Verordnung 1 über die Umsetzung der Regierungsreform
+vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 447).
+Eingefügt durch Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
+S. 137).
 
 851.211
-g) 1) Streitigkeiten zwischen Kanton und Gemeinde im Vollzugsbereich der
-§§ 18a–18c.
 2
+
 Über Entbindungen von der Schweigepflicht im Sinne von § 45 SPG entscheidet
 erstinstanzlich das Bezirksamt am Ort der Berufsausübung.
 3
-... 2)
+… 1)
 § 40
-Mitteilungspflicht (§ 58 SPG) 3)
-4)
-...
+Mitteilungspflicht (§ 58 SPG) 2)
+3)
+…
 2
 Das Verwaltungsgericht, der Regierungsrat sowie die Bezirksämter übermitteln
 dem Departement Gesundheit und Soziales und dem Kantonalen Sozialdienst je eine
 Ausfertigung ihrer Entscheide, die gestützt auf die Bestimmungen des SPG und der
-SPV ergehen. 5)
+SPV ergehen. 4)
 
 1
 
@@ -1368,6 +1349,10 @@ die Akten der jeweils zuständigen Gemeinde. Verfahren, in denen der Kantonale
 Sozialdienst im Zeitpunkt des Übergangs bereits verfügt hat beziehungsweise die
 prozessual rechtshängig, aber noch nicht rechtskräftig sind, werden vom Kantonalen
 Sozialdienst zu Ende betreut.
+§ 41a 5) Übergangsrecht der Änderung vom 4. August 2004
+1
+Die §§ 19a–19e gelten auch für die Nothilfe an Personen, auf deren Asylgesuch
+vor dem Inkrafttreten dieser Bestimmungen nicht eingetreten wurde.
 
 1)
 
@@ -1379,8 +1364,6 @@ Sozialdienst zu Ende betreut.
 
 5)
 
-Eingefügt durch Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
-S. 137).
 Aufgehoben durch Ziff. II./3. der Verordnung zum Gesetz über die Information der
 Öffentlichkeit, den Datenschutz und das Archivwesen (VIDAG) vom 26. September 2008,
 in Kraft seit 1. Juli 2008 (AGS 2008 S. 86).
@@ -1392,33 +1375,31 @@ Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft sei
 1. Januar 2009 (AGS 2008 S. 470).
 Fassung gemäss Ziff. 106 der Verordnung 1 über die Umsetzung der Regierungsreform
 vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 448).
+Eingefügt durch Verordnung vom 4. August 2004, in Kraft seit 1. September 2004
+(AGS 2004 S. 106).
 
 23
 
 851.211
-§ 41a 1) Übergangsrecht der Änderung vom 4. August 2004
-1
-Die §§ 19a–19e gelten auch für die Nothilfe an Personen, auf deren Asylgesuch
-vor dem Inkrafttreten dieser Bestimmungen nicht eingetreten wurde.
 § 42
 Aufhebung bisherigen Rechts (§ 61 SPG)
+1
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 a)
 die Verordnung zum Sozialhilfegesetz (Sozialhilfeverordnung) vom 18. April
-1983 2) mit Ausnahme der §§ 42 bis 59;
+1983 1) mit Ausnahme der §§ 42 bis 59;
 b)
 die Vollziehungsverordnung zum Gesetz über die unentgeltliche Geburtshilfe
 und die gesundheitliche Vorsorge für vorschulpflichtige Kinder
-(Säuglingsfürsorgegesetz) vom 26. Juni 1947 3).
-1
-
+(Säuglingsfürsorgegesetz) vom 26. Juni 1947 2).
 § 43
 Änderung bisherigen Rechts (§ 61 SPG)
 Die Verordnung über die Gebühren auf dem Gebiete des Gesundheits- und
-Zivilschutzwesens vom 10. Juni 1991 4) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
+Zivilschutzwesens vom 10. Juni 1991 3) wird wie folgt geändert:
+
 1
 
+Text im betreffenden Erlass eingefügt.
 § 44
 Publikation und Inkrafttreten
 1
@@ -1436,14 +1417,10 @@ PFIRTER
 1)
 
 2)
-
 3)
-4)
 
 24
 
-Eingefügt durch Verordnung vom 4. August 2004, in Kraft seit 1. September 2004
-(AGS 2004 S. 106).
 AGS Bd. 11 S. 29; Bd. 12 S. 16, 157; Bd. 13 S. 426; Bd. 14 S. 91, 219, 539, 662; 1996
 S. 51, 73; 1998 S. 367; 2000 S. 30, 314, 2002 S. 7 (SAR 851.111)
 AGS Bd. 3 S. 536, Bd. 5 S. 332; Bd. 6 S. 315. 697; Bd. 7 S. 401
