@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.401"
 title: "Règlement d'exécution de la loi sur le cinéma"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54655/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/54657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10279"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement d'exécution
 de la loi sur le cinéma
 
 Etat au
-24 mai 2006
+er
+1 juillet 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le cinéma, du 28 janvier 20031);
@@ -64,8 +65,8 @@ département) est l'autorité compétente pour statuer au sens de l'article 8,
 alinéa 1, de la loi sur le cinéma.
 2
 
-Pour l'exécution de ses tâches, il dispose du service des mineurs et des
-tutelles.
+Pour l'exécution de ses tâches, il dispose du service de protection de l'adulte
+et de la jeunesse.
 3
 
 Le département se réfère aux décisions prises sur le plan romand.
@@ -81,11 +82,15 @@ Art. 4 Les directeurs de salles ont l'obligation d'indiquer dans leur publicité
 ainsi que sur un placard affiché visiblement à l'entrée de leur établissement, la
 catégorie de personnes qui est autorisée à assister au spectacle.
 
-FO 2003 No 28
+o
+
+FO 2003 N 28
 1)
 RSN 933.40
 2)
-Teneur selon A du 10 août 2005 (FO 2005 N° 62)
+Teneur selon A du 10 août 2005 (FO 2005 N° 62) et A du 22 juin 2011 (FO 2011 N° 27) avec
+er
+effet au 1 juillet 2011
 
 1
 
