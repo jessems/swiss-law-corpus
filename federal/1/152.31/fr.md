@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/356"
 title: "Ordonnance du 24 mai 2006 sur le principe de la transparence dans l'administration (Ordonnance sur la transparence, OTrans)"
 short: "OTrans"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-356-20060701-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-356-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur le principe de la transparence dans l’administration
 (Ordonnance sur la transparence, OTrans)
-du 24 mai 2006 (Etat le 20 juin 2006)
+du 24 mai 2006 (Etat le 1er juillet 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 3, 10, al. 2 et 4, 17, al. 3 et 21 de la loi fédérale du
@@ -119,7 +119,7 @@ Protection de la sphère privée de tiers et prépondérance de
 l’intérêt public
 (art. 7, al. 2, LTrans)
 
-1 S’il appert dans le cadre de l’examen d’une demande d’accès que des intérêts
+1 S’il apparaît dans le cadre de l’examen d’une demande d’accès que des intérêts
 
 publics à la transparence s’opposent au droit du tiers à la protection de sa sphère
 privée, l’autorité compétente peut exceptionnellement accorder l’accès, après avoir
@@ -169,8 +169,7 @@ le document demandé. Le demandeur doit, pour autant qu’il soit en mesure de l
 faire, indiquer:
 a.
 
-les données courantes permettant d’identifier clairement un document
-comme sa date, son titre ou une référence;
+les données courantes permettant d’identifier clairement un document comme sa date, son titre ou une référence;
 
 b.
 
@@ -272,6 +271,75 @@ mine si la façon dont la demande d’accès a été traitée est conforme à la
 saire, des propositions. La procédure peut se dérouler oralement ou par écrit.
 3 Il constate le résultat de la médiation et le communique par écrit aux parties.
 
+4
+
+Ordonnance sur la transparence
+
+Art. 12a3
+
+152.31
+
+Demandes en médiation nécessitant un surcroît important de travail
+(art. 10, al. 4, let. c, 13 et 14 LTrans)
+
+1 Une demande en médiation nécessite un surcroît important de travail pour le pré-
+
+posé, notamment:
+a.
+
+lorsqu’elle porte sur des documents particulièrement nombreux ou complexes;
+
+b.
+
+lorsqu’elle pose des questions juridiques, techniques ou politiques particulièrement ardues.
+
+2 Lorsqu’une demande en médiation nécessite un surcroît important de travail pour
+
+le préposé, celui-ci peut prolonger d’une durée raisonnable le délai pour mener à
+terme la médiation ou établir la recommandation.
+Art. 12b4
+
+Obligation de collaborer à la médiation
+(art. 13 et 20 LTrans)
+
+1 Dès qu’il est saisi de la demande en médiation, le préposé en informe l’autorité et
+
+lui impartit un délai:
+a.
+
+pour compléter si nécessaire la motivation de sa prise de position;
+
+b.
+
+pour lui transmettre les documents requis;
+
+c.
+
+pour lui communiquer le nom de la personne habilitée à agir dans la médiation.
+
+2 Les parties sont tenues:
+
+a.
+
+de faire en sorte que le délai dans lequel doit se dérouler la médiation soit
+respecté;
+
+b.
+
+de collaborer à la recherche d’un accord;
+
+c.
+
+de prendre part à la médiation; l’autorité participe par l’intermédiaire de la
+personne qu’elle a habilitée à agir.
+
+3 Si le demandeur ne prend pas part à la médiation, la requête est considérée comme
+
+retirée et l’affaire est classée.
+4 Lorsque les parties refusent de prêter le concours nécessaire à l’aboutissement d’un
+
+accord ou qu’elles retardent abusivement la médiation, le préposé peut constater
+qu’elle n’a pas abouti.
 Art. 13
 
 Recommandation
@@ -281,11 +349,19 @@ Recommandation
 
 notamment attentives au droit de demander que l’autorité rende une décision selon
 l’art. 15 LTrans et au délai dans lequel cette demande doit être présentée.
+3
 4
 
-Ordonnance sur la transparence
+Introduit par le ch. I de l’O du 20 avril 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 1741).
+Introduit par le ch. I de l’O du 20 avril 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 1741).
+
+5
 
 152.31
+
+Droits fondamentaux
 
 2 Il veille à ce que sa recommandation ne contienne aucune information susceptible
 
@@ -296,6 +372,13 @@ garantir la protection des données personnelles des parties à la procédure de
 4 Lorsque la protection visée à l’al. 3 ne peut pas être garantie, le préposé renonce à
 
 publier sa recommandation.
+Art. 13a5
+
+Information du préposé par l’autorité
+(art. 15 et 16 LTrans)
+
+Les unités de l’administration fédérale centrale communiquent au préposé leur
+décision et, le cas échéant, celles des autorités de recours.
 
 Section 5
 
@@ -305,7 +388,7 @@ Art. 14
 
 Principe
 
-L’ordonnance générale sur les émoluments du 8 septembre 20043 est applicable,
+L’ordonnance générale sur les émoluments du 8 septembre 20046 est applicable,
 sous réserve des dispositions spéciales de la présente ordonnance.
 Art. 15
 
@@ -334,15 +417,18 @@ tant prévisible de l’émolument. Si ce dernier ne confirme pas sa demande d�
 dans un délai de dix jours, elle est considérée comme retirée. L’autorité rend le
 demandeur attentif aux conséquences du non respect du délai.
 
-3
+5
+6
 
+6
+
+Introduit par le ch. I de l’’O du 20 avril 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 1741).
 RS 172.041.1
 
-5
+Ordonnance sur la transparence
 
 152.31
-
-Droits fondamentaux
 
 Section 6
 Gestion et publication des documents officiels, information relative
@@ -354,7 +440,7 @@ Gestion des documents officiels
 
 La gestion et notamment l’enregistrement des documents officiels sont régis par
 l’art. 22 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement
-et de l’administration4 et par les dispositions édictées par le département compétent
+et de l’administration7 et par les dispositions édictées par le département compétent
 en application de la législation fédérale relative à l’archivage.
 Art. 18
 
@@ -395,9 +481,7 @@ Art. 20
 La Chancellerie fédérale et chaque département désignent au minimum un conseiller
 à la transparence. Ce dernier a pour tâche:
 
-4
-
-6
+7
 
 a.
 
@@ -415,11 +499,13 @@ de concourir à l’application de la législation sur la transparence.
 
 RS 172.010.1
 
-Ordonnance sur la transparence
-
-Section 8
+7
 
 152.31
+
+Droits fondamentaux
+
+Section 8
 
 Evaluation
 (art. 19 LTrans)
@@ -447,18 +533,28 @@ Art. 22
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée dans l’annexe 2.
+Art. 22a8
+
+Disposition transitoire de la modification du 20 avril 2011
+
+L’ancien droit s’applique aux demandes en médiation déposées avant l’entrée en
+vigueur de la présente modification.
 Art. 23
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2006.
 
-7
+8
+
+8
+
+Introduit par le ch. I de l’’O du 20 avril 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 1741).
+
+Ordonnance sur la transparence
 
 152.31
-
-Droits fondamentaux
-
 Annexe 1
 (art. 16)
 
@@ -516,58 +612,23 @@ Travail consacré à l’examen et à la préparation des documents
 officiels
 – par heure
 
-8
-
 100.—
 
-Ordonnance sur la transparence
+9
 
 152.31
+
+Droits fondamentaux
+
 Annexe 2
 (art. 22)
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-
-1. Ordonnance du 25 novembre 1998 sur l’organisation
-du gouvernement et de l’administration5
-Art. 5, al. 1bis et 2
-...
-
-2. Ordonnance du 23 décembre 1992 sur la protection des marques6
-Art. 38, al. 1 et 2
-...
-
-3. Ordonnance du 14 juin 1993 relative à la loi fédérale
-sur la protection des données7
-Remplacement de dénominations:
-A l’art. 3, al. 1 et dans les titres précédant les art. 28 et 30, l’expression «Préposé
-fédéral à la protection des données» est remplacée par «Préposé fédéral à la protection des données et à la transparence».
-Aux art. 3, al. 1 et 2, 7, al. 3, 8, al. 4, 10, al. 1, 16, al. 1, 17, al. 4, 19, al. 1, 20, al. 2
-et 3, 28, al. 1 et 2, 29, al. 1 à 3, 30, al. 1 et 2, 31, al. 1 et 2, 32, al. 1 à 3, 33. al. 1,
-34, al. 1 et 2, 35, al. 2, 37, al. 1, l’expression «préposé fédéral» est remplacée par le
-terme «préposé».
-A l’art. 32, al. 3 et dans les titres précédant les art. 28 et 35, l’expression «Commission fédérale de la protection des données» est remplacée par «Commission
-fédérale de la protection des données et de la transparence».
-Art. 14, al. 1
-...
-5
-6
-7
-
-RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 232.111. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 235.11. Les modification mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+...9
 
 9
 
-152.31
-Art. 31, al. 2
-...
-Art. 32, al. 1
-...
-
 10
 
-Droits fondamentaux
+Les modifications peuvent être consultées au RO 2006 2331.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/356"
 title: "Verordnung vom 24. Mai 2006 über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsverordnung, VBGÖ)"
 short: "VBGÖ"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-356-20060701-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-356-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 152.31
 
 (Öffentlichkeitsverordnung, VBGÖ)
-vom 24. Mai 2006 (Stand am 20. Juni 2006)
+vom 24. Mai 2006 (Stand am 1. Juli 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 3, 10 Absätze 2 und 4, 17 Absatz 3 und 21
@@ -127,6 +127,8 @@ Zugang dem Recht einer Drittperson auf Schutz ihrer Privatsphäre entgegen, so k
 die zuständige Behörde ausnahmsweise nach einer Interessenabwägung den Zugang
 gewähren.
 
+2 Das öffentliche Interesse am Zugang kann namentlich überwiegen, wenn:
+
 2
 
 2
@@ -136,8 +138,6 @@ SR 172.010
 Öffentlichkeitsverordnung
 
 152.31
-
-2 Das öffentliche Interesse am Zugang kann namentlich überwiegen, wenn:
 
 a.
 
@@ -206,15 +206,14 @@ der Schweiz im Ausland
 
 den Europäischen Gemeinschaften und bei internationalen Organisationen übermitteln Gesuche um Zugang zu amtlichen Dokumenten, die von ihnen erstellt oder als
 Hauptadressatinnen empfangen wurden, dem Eidgenössischen Departement für
-
+auswärtige Angelegenheiten (Departement) zur weiteren Durchführung des
+Zugangsverfahrens.
 3
 
 152.31
 
 Grundrechte
 
-auswärtige Angelegenheiten (Departement) zur weiteren Durchführung des
-Zugangsverfahrens.
 2 Das
 
 Departement regelt die Zuständigkeiten, die Bearbeitungsfristen und die
@@ -259,17 +258,11 @@ stellt das Einvernehmen mit den übrigen beteiligten Behörden her.
 4 Hat eine Behörde ein Dokument auf Ersuchen einer andern Behörde ausgearbeitet,
 
 so muss sie die ersuchende Behörde vor der Stellungnahme anhören.
-5 Bezieht sich das Gesuch auf klassifizierte Dokumente, so richten sich die Zustän-
+5 Bezieht sich das Gesuch auf klassifizierte Dokumente, so richten sich die Zuständig-
 
-digkeit und das Vorgehen nach den Vorschriften über den Informationsschutz und die
+keit und das Vorgehen nach den Vorschriften über den Informationsschutz und die
 Klassifizierung. Die zuständige Stelle prüft, ob das Dokument entklassifiziert werden
 kann.
-
-4
-
-Öffentlichkeitsverordnung
-
-152.31
 
 4. Abschnitt: Schlichtung und Empfehlung
 Art. 12
@@ -281,6 +274,12 @@ Schlichtung
 
 der Beauftragte) klärt ab, ob die Behörde das Zugangsgesuch rechtmässig und
 angemessen bearbeitet hat.
+4
+
+Öffentlichkeitsverordnung
+
+152.31
+
 2 Sie oder er hört die am Schlichtungsverfahren Beteiligten an und strebt zwischen
 
 ihnen eine Einigung an. Falls notwendig unterbreitet sie oder er Vorschläge. Das
@@ -288,7 +287,81 @@ Verfahren kann mündlich oder schriftlich durchgeführt werden.
 3 Die oder der Beauftragte stellt das Ergebnis des Schlichtungsverfahrens fest und
 
 teilt es den Beteiligten schriftlich mit.
+Art. 12a3
+
+Schlichtungsanträge, die eine besonders aufwändige Bearbeitung
+erfordern
+(Art. 10 Abs. 4 Bst. c sowie 13 und 14 BGÖ)
+
+1 Ein Schlichtungsantrag erfordert namentlich eine besonders aufwändige Bearbei-
+
+tung durch die Beauftragte oder den Beauftragten, wenn er:
+a.
+
+besonders viele oder besonders komplexe Dokumente betrifft;
+
+b.
+
+besonders schwierige juristische, technische oder politische Fragen aufwirft.
+
+2 Erfordert ein Schlichtungsantrag eine besonders aufwändige Bearbeitung durch die
+
+Beauftragte oder den Beauftragten, so kann diese oder dieser die Frist für das Schlichtungsverfahren oder den Erlass einer Empfehlung angemessen verlängern.
+Art. 12b4
+
+Pflicht zur Mitwirkung am Schlichtungsverfahren
+(Art. 13 und 20 BGÖ)
+
+1 Sobald ein Schlichtungsantrag eingereicht ist, informiert die oder der Beauftragte
+
+die Behörde und räumt ihr eine Frist ein, um:
+a.
+
+die Begründung ihrer Stellungnahme wenn nötig zu ergänzen;
+
+b.
+
+ihr oder ihm die erforderlichen Dokumente zuzustellen;
+
+c.
+
+ihr oder ihm die Person zu nennen, die sie im Schlichtungsverfahren vertritt.
+
+2 Die Parteien sind verpflichtet:
+
+a.
+
+zur Einhaltung der Frist, innert welcher das Schlichtungsverfahren stattzufinden hat, beizutragen;
+
+b.
+
+an der Suche nach einer Schlichtung mitzuwirken;
+
+c.
+
+an der Schlichtungsverhandlung teilzunehmen; die Behörde nimmt an der
+Schlichtungsverhandlung durch die von ihr zur Vertretung ermächtigte Person teil.
+
+3 Nimmt die Gesuchstellerin oder der Gesuchsteller nicht an der Schlichtungsver-
+
+handlung teil, so gilt der Schlichtungsantrag als zurückgezogen und erledigt.
+4 Weigern sich die Parteien, an der Suche nach einer Schlichtung mitzuwirken oder
+
+verzögern sie das Schlichtungsverfahren missbräuchlich, so kann die oder der
+Beauftragte feststellen, dass die Schlichtung nicht zustande gekommen ist.
+
+3
+4
+
+Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
+Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
+
+5
+
+152.31
 Art. 13
+
+Grundrechte
 
 Empfehlung
 (Art. 14 BGÖ)
@@ -308,6 +381,13 @@ Beteiligten sicherzustellen.
 4 Ist der Schutz von Personendaten nicht möglich, so verzichtet die oder der Beauf-
 
 tragte auf die Veröffentlichung der Empfehlung.
+Art. 13a5
+
+Information der oder des Beauftragten durch die Behörde
+(Art. 15 und 16 BGÖ)
+
+Die Verwaltungseinheiten der zentralen Bundesverwaltung stellen der oder dem
+Beauftragten eine Kopie ihrer Verfügung und allfällige Entscheide der Beschwerdeinstanzen zu.
 
 5. Abschnitt: Gebühren
 Art. 14
@@ -315,7 +395,7 @@ Art. 14
 Grundsatz
 
 Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die
-Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20043.
+Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20046.
 Art. 15
 
 Erlass oder Reduktion der Gebühren
@@ -325,17 +405,6 @@ Erlass oder Reduktion der Gebühren
 
 Gebührenerhebung den Gebührenbetrag übersteigen. Eine Gebühr von weniger als
 100 Franken wird nicht verrechnet.
-
-3
-
-SR 172.041.1
-
-5
-
-152.31
-
-Grundrechte
-
 2 Kosten, die sich ausschliesslich aus der Berücksichtigung besonderer Bedürfnisse
 
 von Menschen mit Behinderungen ergeben, werden bei der Festlegung der Gebühren
@@ -343,7 +412,20 @@ nicht berücksichtigt.
 3 Die Behörde kann auf die Gebührenerhebung verzichten oder die Gebühr reduzie-
 
 ren, wenn sie das Zugangsgesuch ablehnt oder den Zugang nur teilweise gewährt.
+
+5
+6
+
+6
+
+Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
+SR 172.041.1
+
+Öffentlichkeitsverordnung
+
 Art. 16
+
+152.31
 
 Gebührentarif und Information über voraussichtliche Kosten
 (Art. 17 Abs. 3 BGÖ)
@@ -366,7 +448,7 @@ Bewirtschaftung amtlicher Dokumente
 
 Die Bewirtschaftung amtlicher Dokumente, namentlich ihre Registrierung, richtet
 sich nach Artikel 22 der Regierungs- und Verwaltungsorganisationsverordnung vom
-25. November 19984 sowie den vom zuständigen Departement in Ausführung der
+25. November 19987 sowie den vom zuständigen Departement in Ausführung der
 Archivierungsgesetzgebung erlassenen Bestimmungen.
 Art. 18
 
@@ -393,15 +475,8 @@ Publikation amtlicher Dokumente
 
 Die zuständige Behörde macht wichtige amtliche Dokumente so schnell wie möglich
 im Internet verfügbar, soweit dies:
-4
 
-6
-
-SR 172.010.1
-
-Öffentlichkeitsverordnung
-
-152.31
+7
 
 a.
 
@@ -410,6 +485,14 @@ keinen unangemessenem Aufwand verursacht; und
 b.
 
 der Veröffentlichung im Internet keine gesetzlichen Bestimmungen entgegenstehen.
+
+SR 172.010.1
+
+7
+
+152.31
+
+Grundrechte
 
 7. Abschnitt:
 Beraterin oder Berater für die Umsetzung des Öffentlichkeitsprinzips
@@ -449,6 +532,13 @@ c.
 den Gesamtbetrag der für den Zugang zu amtlichen Dokumenten nach dem
 Öffentlichkeitsgesetz einverlangten Gebühren.
 
+Art. 22a8
+
+Übergangsbestimmung zur Änderung vom 20. April 2011
+
+Für Schlichtungsanträge, die vor dem Inkrafttreten der Änderung vom 20. April 2011
+eingereicht wurden, gilt das bisherige Recht.
+
 9. Abschnitt: Schlussbestimmungen
 Art. 22
 
@@ -461,12 +551,15 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2006 in Kraft.
 
-7
+8
+
+8
+
+Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
+
+Öffentlichkeitsverordnung
 
 152.31
-
-Grundrechte
-
 Anhang 1
 (Art. 16)
 
@@ -523,62 +616,23 @@ Arbeitsaufwand für die Prüfung und die Vorbereitung von amtlichen
 Dokumenten
 – pro Stunde
 
-8
-
 100.—
 
-Öffentlichkeitsverordnung
+9
 
 152.31
+
+Grundrechte
+
 Anhang 2
 (Art. 22)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-
-1. Regierungs- und Verwaltungsorganisationsverordnung
-vom 25. November 19985
-Art. 5 Abs. 1bis und Abs. 2
-...
-
-2. Markenschutzverordnung vom 23. Dezember 19926
-Art. 38 Abs. 1 und 2
-...
-2 Betrifft nur den französischen Text.
-
-3. Verordnung vom 14. Juni 19937 zum Bundesgesetz
-über den Datenschutz
-Ersatz von Ausdrücken
-In Artikel 3 Absatz 1 und im Gliederungstitel vor Artikel 28 wird der Ausdruck
-«eidgenössischer Datenschutzbeauftragter» durch «...» ersetzt. Im Gliederungstitel
-vor Artikel 30 wird der Ausdruck «Eidgenössischer Datenschutzbeauftragter» durch
-«...» ersetzt.
-In den Artikeln 3 Absätze 1 und 2, 7 Absatz 3, 8 Absatz 4, 10 Absatz 1, 16 Absatz 1, 17
-Absatz 4, 19 Absatz 1, 20 Absätze 2 und 3, 28 Absätze 1 und 2, 29 Absätze 1–3, 30
-Absätze 1 und 2, 31 Absatz 1, 32 Absätze 2 und 3, 33 Absatz 1, 34 Absätze 1 und 2, 35
-Absatz 2, 37 Absatz 1 wird der Ausdruck «Datenschutzbeauftragter» durch «...»
-ersetzt.
-In Artikel 32 Absatz 3 und in den Gliederungstiteln vor den Artikeln 28 und 35 wird
-der Ausdruck «Eidgenössische Datenschutzkommission» durch «...» ersetzt.
-
-5
-6
-7
-
-SR 172.010.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 232.111. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 235.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+...9
 
 9
 
-152.31
-Art. 14 Abs. 1
-...
-Art. 31 Abs. 2
-...
-Art. 32 Abs. 1
-...
-
 10
 
-Grundrechte
+Die Änderungen können unter AS 2006 2331 konsultiert werden.
