@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.106"
 title: "Directive réglant les exigences en matière de révision comptable concernant les établissements neuchâtelois spécialisés pour enfants, adolescents et adultes"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63798/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/63800/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12184"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ pour enfants, adolescents et adultes
 
 Etat au
 er
-1 janvier 2011
+1 juillet 2011
 
 La conseillère d’Etat, cheffe du Département de la santé et des affaires
 sociales,
@@ -100,14 +100,14 @@ réglementations y relatives et les règles admises par le service.
 Plan comptable
 officiel
 
-Art. 6 L'organe de révision vérifie l'utilisation du plan comptable défini par le
+Art. 5 L'organe de révision vérifie l'utilisation du plan comptable défini par le
 service et s'assure que la comptabilité couvre une année civile.
 
 Cahier des
 charges minimum
 a) bilan
 
-Art. 7 L'organe de révision:
+Art. 6 L'organe de révision:
 a) analyse la gestion des fonds propres, réserve et provisions (qui doivent faire
 l'objet d'un accord avec le service), capital et comptes privés;
 b) contrôle la gestion des débiteurs et du contentieux;
@@ -121,7 +121,7 @@ cantonales, hors canton et fédérales, ainsi que des subventions.
 
 b) pertes et profits
 
-Art. 8
+Art. 7
 
 1
 
@@ -137,7 +137,7 @@ c) dans les comptes de revenus, en examinant notamment les bases de
 facturation, l'intégralité et le respect des tarifs facturés aux répondants-es
 neuchâtelois-es et hors canton, selon circulaires et/ou décisions du service
 ainsi que le rendement adéquat du patrimoine et de la trésorerie.
-c) autres contrôles Art. 9
+c) autres contrôles Art. 8
 
 L'organe de révision:
 
@@ -149,6 +149,7 @@ c) examine l'informatique de gestion;
 d) vérifie la correspondance de la dotation en personnel au budget et dans les
 comptes;
 e) analyse la justification des écarts par rapport au budget;
+
 2
 
 832.106
@@ -158,7 +159,7 @@ g) contrôle périodiquement les contrats d'entretien d'assurance et de leasing.
 Présentation du
 rapport
 
-Art. 10 1Dans son rapport adressé à l'organe juridiquement responsable de
+Art. 9 1Dans son rapport adressé à l'organe juridiquement responsable de
 l'établissement (comité, conseil, commission de surveillance), l'organe de
 révision:
 a) joint et atteste les comptes annuels résumés par nature de charges et
@@ -188,34 +189,38 @@ Délai pour la
 remise des
 rapports
 
-Art. 11 L'organe de révision procède chaque année au contrôle des comptes
+Art. 10 L'organe de révision procède chaque année au contrôle des comptes
 de l’établissement; un exemplaire de son rapport est joint à la demande de
 subventions, laquelle doit être déposée jusqu'au 30 juin suivant l'exercice
 contrôlé.
 
 Refus du rapport
 
-Art. 12 En cas de non-respect de la présente directive, le service peut refuser
+Art. 11 En cas de non-respect de la présente directive, le service peut refuser
 le rapport de révision présenté et exiger qu'il soit corrigé. Cette exigence
 devient une condition au versement de la subvention.
 
 Responsabilité
 
-Art. 13 La responsabilité de l'établissement des comptes annuels incombe à
+Art. 12 La responsabilité de l'établissement des comptes annuels incombe à
 l'organe décisionnel de l’établissement.
+
+Abrogation
+
+Art. 13 La présente directive abroge et remplace la directive aux organes de
+contrôle des établissements spécialisés dépendants du service des
+établissements spécialisés, du 16 décembre 20088).
+
+8)
+
+FO 2009 N° 2
 
 3
 
 832.106
-Abrogation
-
-Art. 14 La présente directive abroge et remplace la directive aux organes de
-contrôle des établissements spécialisés dépendants du service des
-établissements spécialisés, du 16 décembre 2008.
-
 Entrée en vigueur
 
-Art. 15 1La présente directive entre en vigueur le 1er janvier 2011 et
+Art. 14 1La présente directive entre en vigueur le 1er janvier 2011 et
 s'applique dès la révision des comptes 2010.
 2
 
