@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.09"
 title: "Arrêté concernant l'application de la législation fédérale sur l'asile"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/62744/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/62745/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11885"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ l'asile
 
 Etat au
 er
-1 janvier 2011
+1 juillet 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'asile (LAsi), du 26 juin 19981), et ses ordonnances
@@ -230,15 +230,16 @@ président.
 
 En cas d'égalité des voix, la présidente ou le président tranche.
 
-d) appels à des
-tiers
-
 3
 
 132.09
+d) appels à des
+tiers
+
 Art. 12 La commission peut faire appel à des représentants d'autres services
 ou entités administratives, voire à des personnes externes pour l'étude de
 questions particulières.
+
 e) indemnisation
 
 Art. 13 Les membres de la commission, à l'exception des représentants de
@@ -288,9 +289,10 @@ durée de la procédure d'asile et de renvoi.
 Suivi des mineurs
 non accompagnés
 
-Art. 19 Le suivi des mineurs non accompagnés est assuré, en collaboration
+Art. 1917) Le suivi des mineurs non accompagnés est assuré, en collaboration
 avec l'office administratif de l'asile et des réfugiés, par l'équipe socio-éducative
-MNA rattachée administrativement au service des mineurs et des tutelles.
+MNA rattachée administrativement au service de protection de l'adulte et de la
+jeunesse.
 
 CHAPITRE 4
 Activité lucrative, formation et occupation
@@ -300,14 +302,20 @@ Art. 20 L'exercice d'une activité lucrative ne peut être autorisé qu'après u
 délai de carence de trois mois dès le dépôt de la demande d'asile pour les
 requérants d'asile et dès leur entrée en Suisse pour les personnes à protéger.
 
+17)
+
+4
+
+er
+
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+
+132.09
 Transmission
 
 Art. 21 Le service des étrangers transmet au service de l'asile et des réfugiés
 une copie de toute décision concernant l'exercice d'une activité lucrative.
 
-4
-
-132.09
 Cessation
 d'activité lucrative
 
@@ -381,20 +389,16 @@ a) principe
 
 Art. 27 1L'aide matérielle aux requérants d'asile, aux personnes admises à
 titre provisoire ou aux personnes à protéger est allouée sur la base de l'arrêté
-fixant les normes pour le calcul de l'aide matérielle versée aux demandeurs
-d'asile et personnes admises provisoirement, du 4 novembre 199817).
-
-17)
-
-RSN 831.03
 
 5
 
 132.09
+fixant les normes pour le calcul de l'aide matérielle versée aux demandeurs
+d'asile et personnes admises provisoirement, du 4 novembre 199818).
 2
 
 Celle allouée aux réfugiés statutaires l'est en vertu de l'arrêté fixant les
-normes pour le calcul de l'aide matérielle, du 4 novembre 199818).
+normes pour le calcul de l'aide matérielle, du 4 novembre 199819).
 b) décompte
 
 Art. 28 Le service de l'asile et des réfugiés établit, sur demande écrite et
@@ -413,7 +417,7 @@ Assurancemaladie
 a) restriction de la
 liberté de choix
 
-Art. 3019) 1Les requérants d'asile, les personnes admises à titre provisoire ou
+Art. 3020) 1Les requérants d'asile, les personnes admises à titre provisoire ou
 les personnes à protéger séjournant dans le canton sont affiliés à la caissemaladie ou aux caisses-maladie avec lesquelles l'Etat a signé une convention
 et un contrat ad hoc qui fixent les modalités d'affiliation.
 2
@@ -424,7 +428,7 @@ plusieurs assureurs autorisés à pratiquer dans le canton au sens de l'article 
 LAMal.
 b) modalités
 
-Art. 30a20) Le Département de l'économie fixe, dans des directives, les
+Art. 30a21) Le Département de l'économie fixe, dans des directives, les
 modalités d'affiliation et de répartition des requérants d'asile, des personnes
 admises à titre provisoire et des personnes à protéger, et le choix du montant
 de la franchise.
@@ -451,15 +455,13 @@ Collaboration
 Art. 33 Le requérant d'asile, la personne admise à titre provisoire ou la
 personne à protéger est tenu de collaborer à la constatation des faits et de se
 tenir à la disposition des autorités cantonales.
-
-Changement
-d'adresse
-
 18)
 
+RSN 831.03
 RSN 831.02
-Teneur selon A du 23 octobre 2002 (FO 2002 N° 81)
 20)
+Teneur selon A du 23 octobre 2002 (FO 2002 N° 81)
+21)
 Introduit par A du 23 octobre 2002 (FO 2002 N° 81) et modifié par A du 24 mai 2006 (FO
 2006 N° 39)
 19)
@@ -467,9 +469,13 @@ Introduit par A du 23 octobre 2002 (FO 2002 N° 81) et modifié par A du 24 mai 
 6
 
 132.09
+Changement
+d'adresse
+
 Art. 34 Le requérant d'asile, la personne admise à titre provisoire ou la
 personne à protéger doit communiquer immédiatement à l'office de la
 procédure d'asile son adresse ainsi que tout changement de celle-ci.
+
 Assignation d'un
 logement ou d'un
 lieu de séjour
@@ -490,7 +496,7 @@ CHAPITRE 7
 Provision
 Principe
 
-Art. 3721) 1L'excédent éventuel de recettes lié aux forfaits versés par la
+Art. 3722) 1L'excédent éventuel de recettes lié aux forfaits versés par la
 Confédération dans le domaine de l'asile est constitué en une provision
 destinée à couvrir les engagements contractuels et les risques découlant de la
 prise en charge des personnes relevant de la législation sur l'asile et dont le
@@ -517,7 +523,7 @@ d'assistance
 
 Art. 39 1L'accès aux documents cantonaux, notamment concernant
 l'assistance, est régi par la loi cantonale sur la protection de la personnalité, du
-14 décembre 198222).
+14 décembre 198223).
 2
 
 La demande d'autorisation d'accès doit être présentée au service de l'asile et
@@ -528,24 +534,25 @@ a) fédéral
 
 Art. 40 La consultation du dossier dans le cadre de la procédure d'asile est
 régie par la loi fédérale sur la procédure administrative, du 20 décembre
-196823).
+196824).
 
-b) cantonal
-
-21)
+22)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 RSN 150.30
-23)
+24)
 RS 172.021
-22)
+23)
 
 7
 
 132.09
+b) cantonal
+
 Art. 41 La consultation du dossier cantonal par l'intéressé ou son mandataire
 est régie par la loi cantonale sur la procédure et la juridiction administratives,
-du 27 juin 197924).
+du 27 juin 197925).
+
 Consultation par
 des tiers
 
@@ -601,15 +608,18 @@ CHAPITRE 9
 Voies de droit
 Recours
 
-Art. 4725) Les décisions prises par les services de l'asile et des réfugiés, des
+Art. 4726) Les décisions prises par les services de l'asile et des réfugiés, des
 étrangers et de l'action sociale peuvent faire l'objet d'un recours auprès de leur
 département respectif, puis au Tribunal cantonal, conformément à la loi sur la
 procédure et la juridiction administratives, du 27 juin 1979.
 
-24) RSN 152.130
-25)Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
+25)
+26)
 
 8
+
+RSN 152.130
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 
 132.09
 CHAPITRE 10
@@ -617,7 +627,7 @@ Dispositions finales
 Modification
 
 Art. 48 L'article 2, lettre b, de l'arrêté d'exécution de la loi d'introduction de la
-loi sur le séjour et l'établissement des étrangers, du 3 juin 199826), est modifié
+loi sur le séjour et l'établissement des étrangers, du 3 juin 199827), est modifié
 comme suit:
 b) pour les requérants d'asile, les requérants d'asile déboutés, les personnes
 admises à titre provisoire et les personnes à protéger, le service de l'asile et
@@ -627,16 +637,16 @@ Abrogation
 
 Art. 49 Le présent arrêté abroge:
 a) l'arrêté portant ouverture d'un centre d'accueil pour requérants d'asile, du 5
-novembre 198627);
+novembre 198628);
 b) l'arrêté concernant l'application de la législation fédérale sur l'asile, du 6
-mars 198928);
+mars 198929);
 c) l'arrêté instituant une commission consultative concernant les requérants
-d'asile, du 21 février 199029);
+d'asile, du 21 février 199030);
 d) l'arrêté concernant les obligations des employeurs (et instances assimilées)
 de demandeurs d'asile et de personnes admises à titre provisoire à l'égard
-des autorités d'assistance, du 8 juillet 199630);
+des autorités d'assistance, du 8 juillet 199631);
 e) l'arrêté nommant les membres du groupe de contact interdépartemental en
-matière d'asile, du 2 octobre 199731).
+matière d'asile, du 2 octobre 199732).
 
 Entrée en vigueur
 et publication
@@ -652,18 +662,18 @@ Le présent arrêté entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-26)
+27)
 
 RSN 132.025
 RLN XII 129
-28)
-RLN XIV 107
 29)
-RLN XIV 430
+RLN XIV 107
 30)
-FO 1996 N° 51
+RLN XIV 430
 31)
+FO 1996 N° 51
+32)
 Non publié
-27)
+28)
 
 9
