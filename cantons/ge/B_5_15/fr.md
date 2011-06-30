@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2011-05-17"
-source: "https://www.lexfind.ch/tolv/175943/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/175945/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -49,9 +49,7 @@ Classe
 7
 
 Pos.
-Augmentations
 1 à 3 et
-annuelles
 12 à 22
 
 564
@@ -65,100 +63,248 @@ annuelles
 Pos.
 4 à 11
 
-1'493 1'490 1'498 1'565
+1'493
 
-Position
+1'490
+
+1'498
+
+1'565
+
 0
 
-50'734 53'016 55'402 57'896
+50'734
+
+53'016
+
+55'402
+
+57'896
 
 1
 
-51'298 53'578 55'968 58'487
+51'298
+
+53'578
+
+55'968
+
+58'487
 
 2
 
-51'862 54'140 56'534 59'078
+51'862
+
+54'140
+
+56'534
+
+59'078
 
 3
 
-52'426 54'702 57'100 59'669
+52'426
+
+54'702
+
+57'100
+
+59'669
 
 4
 
-53'919 56'192 58'598 61'234
+53'919
+
+56'192
+
+58'598
+
+61'234
 
 5
 
-55'412 57'682 60'096 62'799
+55'412
+
+57'682
+
+60'096
+
+62'799
 
 6
 
-56'905 59'172 61'594 64'364
+56'905
+
+59'172
+
+61'594
+
+64'364
 
 7
 
-58'398 60'662 63'092 65'929
+58'398
+
+60'662
+
+63'092
+
+65'929
 
 8
 
-59'891 62'152 64'590 67'494
+59'891
+
+62'152
+
+64'590
+
+67'494
 
 9
 
-61'384 63'642 66'088 69'059
+61'384
+
+63'642
+
+66'088
+
+69'059
 
 10
 
-62'877 65'132 67'586 70'624
+62'877
+
+65'132
+
+67'586
+
+70'624
 
 11
 
-64'370 66'622 69'084 72'189
+64'370
+
+66'622
+
+69'084
+
+72'189
 
 12
 
-64'934 67'184 69'650 72'780
+64'934
+
+67'184
+
+69'650
+
+72'780
 
 13
 
-65'498 67'746 70'216 73'371
+65'498
+
+67'746
+
+70'216
+
+73'371
 
 14
 
-66'062 68'308 70'782 73'962
+66'062
+
+68'308
+
+70'782
+
+73'962
 
 15
 
-66'626 68'870 71'348 74'553
+66'626
+
+68'870
+
+71'348
+
+74'553
 
 16
 
-67'190 69'432 71'914 75'144
+67'190
+
+69'432
+
+71'914
+
+75'144
 
 17
 
-67'754 69'994 72'480 75'735
+67'754
+
+69'994
+
+72'480
+
+75'735
 
 18
 
-68'318 70'556 73'046 76'326
+68'318
+
+70'556
+
+73'046
+
+76'326
 
 19
 
-68'882 71'118 73'612 76'917
+68'882
+
+71'118
+
+73'612
+
+76'917
 
 20
 
-69'446 71'680 74'178 77'508
+69'446
+
+71'680
+
+74'178
+
+77'508
 
 21
 
-70'010 72'242 74'744 78'099
+70'010
+
+72'242
+
+74'744
+
+78'099
 
 22
 
-70'574 72'804 75'310 78'690
+70'574
+
+72'804
+
+75'310
+
+78'690
+
+Augmentations
+annuelles
+
+Position
 
 Classe
 
@@ -196,7 +342,9 @@ annuelles
 
 788
 
-1'636 1'676 1'751 1'830 1'912 1'998
+1'636 1'676 1'751 1'830 1'912
+
+1'998
 
 2'088
 
@@ -334,6 +482,8 @@ annuelles
 Pos.
 4 à 11
 
+2'182
+
 2'280
 
 2'383
@@ -345,8 +495,6 @@ Pos.
 2'719
 
 2'842
-
-2'182
 
 Position
 0
@@ -476,6 +624,8 @@ annuelles
 Pos.
 4 à 11
 
+2'970
+
 3'103
 
 3'243
@@ -485,8 +635,6 @@ Pos.
 3'541
 
 3'701
-
-2'970
 
 Position
 0
@@ -616,6 +764,8 @@ annuelles
 Pos.
 4 à 11
 
+3'867
+
 4'041
 
 4'223
@@ -625,8 +775,6 @@ Pos.
 4'611
 
 4'819
-
-3'867
 
 Position
 0
@@ -784,11 +932,11 @@ Art. 10(2) Droit au traitement
 1 Le droit au traitement prend naissance le jour de l’entrée en fonctions et s’éteint le jour de la cessation des rapports de service.
 2 Le traitement est payé en 13 mensualités égales. (29)
 Art. 11(7) Traitement initial
+
 1 Durant une période probatoire, le traitement initial peut se situer au-dessous de celui fixé pour la fonction.
 2 L’autorité ou l’organe d’engagement ou de nomination fixe la durée de la période probatoire. Il détermine également le traitement initial en tenant compte, notamment, de l’âge de la
 personne candidate, des années consacrées à l’éducation des enfants, de l’absence de qualifications professionnelles requises ou, à l’inverse, de l’expérience professionnelle
 antérieure à l’engagement. (19)
-
 3 A l’échéance de la période probatoire et s’il donne satisfaction, le membre du personnel accède à sa classe de fonction. Les conséquences de l’absence de qualification
 professionnelle sont réservées.
 Art. 12(2) Augmentations annuelles
@@ -859,7 +1007,7 @@ Par diverses prestations, il faut entendre les prestations allouées aux membres
 
 Chapitre II Treizième salaire(29)
 Art. 16(29) Versement du 13 e salaire
-1 Le 13e salaire est versé en 2 mensualités, la moitié avec le traitement de juin et l'autre moitié avec le traitement de décembre. (37)
+1 Le 13 e salaire est versé en 2 mensualités, la moitié avec le traitement de juin et l'autre moitié avec le traitement de décembre. (37)
 2 Le 13 e salaire représente le 1/13 du traitement annuel fixé à l'article 2 de la présente loi.
 Art. 17(2) Calcul des années de service
 1 Les années de service sont comptées dès le moment où les membres du personnel ont exercé une activité régulière au service de l’Etat. Toutefois, le règlement détermine comment
@@ -874,10 +1022,10 @@ temporis.
 Art. 19(29)
 
 Chapitre III Autres prestations
+
 Art. 20(2) Gratification pour années de service
 1 Les membres du personnel reçoivent, après 25 ans de service, une gratification de 2 000 F. Une nouvelle gratification de 2 000 F leur est versée après 30 ans de service. (13)
 2 Les années de service sont comptées conformément aux dispositions de l’article 17.
-
 3 Au 1 er janvier 1990, tous les membres du personnel qui ont plus de 25 ans de service reçoivent une gratification de 2 000 F. (13)
 Art. 21(30) Allocation à la naissance
 Les membres du personnel reçoivent une allocation de 500 F lors de la naissance ou de l’adoption de chacun de leurs enfants, sans préjudice des prestations prévues par la loi sur les
@@ -894,7 +1042,7 @@ de l'échelle des traitements. Le Conseil d'Etat fixe par règlement la liste de
 
 Chapitre IV Dispositions spéciales
 Art. 24(2) Magistrats
-1 Les articles 16 à 18 et 22 sont applicables aux magistrats du pouvoir judiciaire et au chancelier d’Etat. (29)
+1 Les articles 16 à 18 et 22 sont applicables au chancelier d’Etat. (38)
 2 L’article 22 est applicable aux survivants des conseillers d’Etat.
 
 Titre IV(2) Corps enseignant primaire et secondaire
@@ -948,10 +1096,10 @@ ou de conserver la collaboration d’une professeure éminente ou d’un profess
 Titre VI(2) Dispositions finales et transitoires
 Art. 42(18)
 Art. 43(2) Règlements d’application
+
 Le Conseil d’Etat prend, par voie de règlements, les dispositions d’exécution de la présente loi.
 Art. 44(2) Clause abrogatoire
 1 La loi accordant diverses prestations aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 7 juin 1968, est abrogée.
-
 2 La loi accordant des allocations provisionnelles aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 26 mai 1973, est abrogée.
 3 La loi accordant une allocation de vie chère aux magistrats et au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 30 janvier 1970, est abrogée.
 4 Les articles 44 à 50, 56 et 57 de la loi sur l’université, du 26 mai 1973, sont abrogés.
@@ -1068,6 +1216,7 @@ vigueur
 27.05.2010
 28.05.2010
 18.03.2011
+23.06.2011
 
 25.08.2009
 01.06.2010
@@ -1077,6 +1226,7 @@ vigueur
 01.06.2010
 21.09.2010
 17.05.2011
+01.07.2011
 
 Modifications :
 1. n. : (d. : chap. IV (15-18) >> chap. V (28-31) ) chap. IV (15-27), 32;
@@ -1128,3 +1278,4 @@ a. : 17/4, 19
 35. n.t. : rectification selon 216A/3a, B 1 01 (1)
 36. n. : 46/5; n.t. : 14/2
 37. n.t. : 16/1
+38. n.t. : 24/1
