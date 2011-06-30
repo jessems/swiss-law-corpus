@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20110601-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. Juni 2011)
+vom 7. Dezember 1998 (Stand am 1. Juli 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -1220,19 +1220,19 @@ und fett gedruckt
 Fassung gemäss Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628). Bereinigt gemäss
 Ziff. I der V vom 13. Dez. 1999 (AS 1999 3622), Ziff. II Abs. 1 der V des BLW vom
 1. Nov. 2000 (AS 2000 2838), Anhang Ziff. 14 der V vom 3. Juli 2001 (AS 2001 2091),
-Ziff. I der V vom 26. Juni 2002 (AS 2002 2506), Anhang Ziff. 6 der V vom
-26. Febr. 2003 (AS 2003 529), Ziff. II 1 der V vom 26. Nov. 2003 (AS 2003 5397),
-Ziff. II Abs. 1 der V vom 23. Juni 2004 (AS 2004 3055), Anhang Ziff. 5 der V vom
-22. Dez. 2004 über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom 26. Okt. 2004 zwischen der Schweiz
-und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Ziff. I der
-V vom 1. März 2006 (AS 2006 889), Ziff. II Abs. 1 der V vom 9. Juni 2006
-(AS 2006 2507), Ziff. II 11 der V vom 28. Juni 2006 (AS 2006 2995), Ziff. II Abs. 1 der
-V vom 16. Mai 2007 (AS 2007 2327), Ziff. III Abs. 1 der V vom 14. Nov. 2007
-(AS 2007 6225), Ziff. IV Abs. 1 der V vom 25. Juni 2008 (AS 2008 3559), Ziff. I der V
-vom 6. Mai 2009 (AS 2009 2585), Ziff. I der V des EVD vom 18. Juni 2009
-(AS 2009 3141), vom 23. Nov. 2010 (AS 2010 5539), vom 23. März 2011
-(AS 2011 1209) und der V des BLW vom 23. Mai 2011, in Kraft seit 1. Juni 2011
-(AS 2011 2333).
+Ziff. I der V vom 26. Juni 2002 (AS 2002 2506), Anhang Ziff. 6 der V vom 26. Febr.
+2003 (AS 2003 529), Ziff. II 1 der V vom 26. Nov. 2003 (AS 2003 5397), Ziff. II Abs. 1
+der V vom 23. Juni 2004 (AS 2004 3055), Anhang Ziff. 5 der V vom 22. Dez. 2004 über
+die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom 26. Okt. 2004 zwischen der Schweiz und der EG über
+landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Ziff. I der V vom 1. März
+2006 (AS 2006 889), Ziff. II Abs. 1 der V vom 9. Juni 2006 (AS 2006 2507), Ziff. II 11
+der V vom 28. Juni 2006 (AS 2006 2995), Ziff. II Abs. 1 der V vom 16. Mai 2007
+(AS 2007 2327), Ziff. III Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. IV
+Abs. 1 der V vom 25. Juni 2008 (AS 2008 3559), Ziff. I der V vom 6. Mai 2009
+(AS 2009 2585), Ziff. I der V des EVD vom 23. Nov. 2010 (AS 2010 5539), vom
+23. März 2011 (AS 2011 1209), der V vom 25. Mai 2011 (AS 2011 2395), der V des
+EVD vom 21. Juni 2011 (AS 2011 2923) und der V des BLW vom 21. Juni 2011, in Kraft
+seit 1. Juli 2011 (AS 2011 3159).
 
 20
 
@@ -1947,22 +1947,24 @@ brutto
 2081
 2082
 
-500.00
-500.00
+450.00
+300.00
 350.00
-350.00
-400.00
-400.00
+300.00
+300.00
+300.00
 0.00
 0.00
 170.00
 90.00
-70.00
-70.00
+40.00
+40.00
+
+[1]
 
 Ergänzender Text
 
-[1] Vom Generaltarif abweichende Zollansätze sind kursiv
+Vom Generaltarif abweichende Zollansätze sind kursiv
 und fett gedruckt
 
 8. Marktordnung Schnittblumen
@@ -2466,7 +2468,8 @@ gedruckt
 
 13. Marktordnungen Saatgetreide, Futtermittel und Ölsaaten
 13.1 Zollansätze
-Tarif-Nr. Zollansatz
+Tarif-Nr Zollansatz
+
 [1]
 
 0505.9011
@@ -2507,17 +2510,17 @@ Tarif-Nr. Zollansatz
 
 6.00
 5.00
-2.00 *
+4.00 *
 4.85
-2.00 *
+4.00 *
 0.35
-0.10 *
-1.00 *
+0.30 *
+3.00 *
 4.85
-1.00 *
+3.00 *
 0.35
-0.10 *
-2.00 *
+0.30 *
+4.00 *
 4.85
 0.00
 0.00
@@ -2533,15 +2536,16 @@ Tarif-Nr. Zollansatz
 45.90
 0.00
 0.00
-3.00 *
+3.00
 0.15
 0.95
 28.35
-3.00
-9.00
+7.00 *
+13.00 *
 3.00
 
-Tarif-Nr. Zollansatz
+Tarif-Nr Zollansatz
+
 [1]
 
 0508.0091
@@ -2581,42 +2585,43 @@ Tarif-Nr. Zollansatz
 1102.9062
 
 6.00
-1.00 *
-0.20 *
-2.00 *
+3.00 *
+0.40 *
+4.00 *
 4.85
-1.00 *
+3.00 *
 1.25
-0.10 *
-1.00 *
+0.30 *
+3.00 *
 4.85
-1.00 *
+3.00 *
 0.35
-0.20 *
+0.40 *
 0.00
 0.00
 0.00
 0.00
 5.00
-3.00
-3.00
-4.00
-4.00 *
+7.00 *
+7.00 *
 8.00 *
+4.00
+8.00
 0.00
 43.00
 1.00
 0.95
 3.35
-0.10 *
+0.10
 0.95
 8.00
-6.00 *
-0.10
-7.00
-8.00
+10.00 *
+0.20 *
+11.00 *
+12.00 *
 
 Tarif-Nr. Zollansatz
+
 [1]
 
 0511.9110
@@ -2658,26 +2663,26 @@ Tarif-Nr. Zollansatz
 0.00
 1.00
 1.25
-0.20 *
-1.00 *
+0.40 *
+3.00 *
 4.85
-1.00 *
+3.00 *
 1.25
-0.10 *
-1.00 *
+0.30 *
+3.00 *
 4.85
-1.00 *
+3.00 *
 0.35
 0.00
 2.00
 2.00
 5.00
 0.00
-0.30
-0.30
-0.40
-0.25 *
-1.20 *
+0.70 *
+0.70 *
+0.80 *
+0.25
+1.20
 45.90
 0.85
 0.10
@@ -2686,12 +2691,13 @@ Tarif-Nr. Zollansatz
 0.95
 0.00
 0.25
-0.60 *
-8.00
+1.00 *
+12.00 *
 3.00
 4.85
 
-Tarif-Nr. Zollansatz
+Tarif-Nr Zollansatz
+
 [1]
 
 0511.9911
@@ -2732,17 +2738,17 @@ Tarif-Nr. Zollansatz
 
 5.00
 1.00
-2.00 *
+4.00 *
 0.35
-0.10 *
-1.00 *
+0.30 *
+3.00 *
 4.85
-1.00 *
+3.00 *
 1.25
-0.10 *
-1.00 *
+0.30 *
+3.00 *
 4.85
-2.00 *
+4.00 *
 0.00
 0.00
 0.00
@@ -2751,7 +2757,7 @@ Tarif-Nr. Zollansatz
 40.00
 55.00
 51.50
-1.85 *
+1.85
 42.00
 0.00
 0.25
@@ -2762,9 +2768,9 @@ Tarif-Nr. Zollansatz
 0.00
 57.00
 0.95
-5.00
 9.00 *
-8.00
+13.00 *
+12.00 *
 
 31
 
@@ -2772,7 +2778,8 @@ Tarif-Nr. Zollansatz
 
 Landwirtschaft
 
-Tarif-Nr. Zollansatz
+Tarif-Nr Zollansatz
+
 [1]
 
 1103.1191
@@ -2845,7 +2852,7 @@ Tarif-Nr. Zollansatz
 10.35
 10.35
 10.35
-5.00 *
+7.00 *
 3.00
 5.00
 0.00
@@ -2876,7 +2883,7 @@ Tarif-Nr. Zollansatz
 57.15
 6.00
 0.10
-54.50 *
+60.35 *
 10.00
 0.10
 35.75
@@ -2891,7 +2898,8 @@ Tarif-Nr. Zollansatz
 7.00
 0.00
 
-Tarif-Nr. Zollansatz
+Tarif-Nr Zollansatz
+
 [1]
 
 1103.1192
@@ -2951,17 +2959,17 @@ Tarif-Nr. Zollansatz
 1504.1091
 1505.0091
 
-8.00
-10.00
+12.00 *
+14.00 *
 1.00
-8.00
-10.00
-8.00
-14.00
+12.00 *
+14.00 *
+12.00 *
+18.00 *
 6.00
 2.00
-13.00
-0.00 *
+17.00 *
+0.00
 1.00
 0.00
 0.00
@@ -2993,7 +3001,7 @@ Tarif-Nr. Zollansatz
 50.05
 0.10
 0.10
-46.80 *
+53.20 *
 0.10
 0.10
 28.65
@@ -3009,6 +3017,7 @@ Tarif-Nr. Zollansatz
 12.00
 
 Tarif-Nr. Zollansatz
+
 [1]
 
 1103.1310
@@ -3077,7 +3086,7 @@ Tarif-Nr. Zollansatz
 10.35
 37.00
 10.35
-4.00 *
+4.00
 10.00
 11.00
 4.00
@@ -3125,7 +3134,8 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 
-Tarif-Nr. Zollansatz
+Tarif-Nr Zollansatz
+
 [1]
 
 1103.1320
@@ -3187,14 +3197,14 @@ Tarif-Nr. Zollansatz
 
 6.00
 9.00
-10.00
-10.00
+14.00 *
+14.00 *
 12.00
-16.00 *
+16.00
 12.00
-7.00
-16.00 *
-4.00 *
+11.00 *
+16.00
+4.00
 12.00
 0.00
 0.00
@@ -3236,7 +3246,7 @@ Tarif-Nr. Zollansatz
 15.00
 7.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 0.00
@@ -3246,7 +3256,8 @@ Tarif-Nr. Zollansatz
 
 Agrareinfuhrverordnung
 
-Tarif-Nr. Zollansatz
+Tarif-Nr Zollansatz
+
 [1]
 
 1506.0019
@@ -3301,7 +3312,8 @@ Tarif-Nr. Zollansatz
 0.00
 5.00
 
-Tarif-Nr. Zollansatz
+Tarif-Nr Zollansatz
+
 [1]
 
 1507.1010
@@ -3345,18 +3357,19 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 10.00
-4.00
+0.00 *
 0.00
 0.00
 1.00
 0.00
 2.00
 2.00
-162.90 *
+162.05 *
 13.00
 0.00
 
 Tarif-Nr. Zollansatz
+
 [1]
 
 1507.9011
@@ -3409,7 +3422,8 @@ Tarif-Nr. Zollansatz
 3.10 *
 19.00
 
-Tarif-Nr. Zollansatz
+Tarif-Nr Zollansatz
+
 [1]
 
 1507.9091
@@ -3453,10 +3467,10 @@ Tarif-Nr. Zollansatz
 0.00
 19.00
 8.00
-11.00
+9.00 *
 0.00
 0.00
-2.00 *
+2.00
 0.00
 3.10 *
 3.10 *
@@ -3639,52 +3653,52 @@ brutto
 (Fr.)
 
 1.00
-10.30
-10.30
-10.30
-10.30
-10.30
-10.30
-10.30
-46.70
-38.70
-38.70
+14.10
+14.10
+14.10
+14.10
+14.10
+14.10
+14.10
+53.90
+43.70
+43.70
 23.60
-38.70
+43.70
 25.60
-38.70
+43.70
 23.40
-38.70
+43.70
 25.00
-38.70
+43.70
 21.80
 26.10
-38.70
-38.70
-38.70
-38.70
-38.70
+43.70
+43.70
+43.70
+43.70
+43.70
 21.80
-38.70
+43.70
 25.90
-38.70
-38.70
+43.70
+43.70
 21.70
 26.90
-40.00
-38.70
-38.70
+45.40
+43.70
+43.70
 25.90
-38.70
-38.70
-38.70
-38.70
-38.70
-38.70
-38.70
-38.70
-38.70
-38.70
+43.70
+43.70
+43.70
+43.70
+43.70
+43.70
+43.70
+43.70
+43.70
+43.70
 –.10
 –.10
 –.10
