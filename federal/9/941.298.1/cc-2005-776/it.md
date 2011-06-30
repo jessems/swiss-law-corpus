@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/776"
 title: "Ordinanza del 23 novembre 2005 sugli emolumenti di verificazione e di controllo in materia di metrologia (Ordinanza sugli emolumenti di verificazione, OEm-V)"
 short: "OEm-V"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20110101-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ materia di metrologia
 941.298.1
 
 (Ordinanza sugli emolumenti di verificazione, OEm-V1)
-del 23 novembre 2005 (Stato 1° gennaio 2011)
+del 23 novembre 2005 (Stato 1° luglio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 20 della legge federale del 9 giugno 19772 sulla metrologia,
@@ -361,10 +361,11 @@ Emolumenti per i singoli strumenti di misurazione
 1
 
 Misure di lunghezza
-il pezzo fr.
-
 Gli emolumenti di verificazione sono stabiliti come segue:
+
 1.1
+
+il pezzo fr.
 
 Misure di lunghezza
 fino a 1 m
@@ -411,25 +412,27 @@ Emolumento di base
 
 2.2.2
 
-10 per cento
-15 per cento
-
 in base al tempo impiegato
 per commissione
-
-Emolumento supplementare:
-categoria in dm3
 
 fino a
 oltre 50 fino a
 oltre 100 fino a
 oltre 200 fino a
 oltre 300 fino a
-11
 
 6
 
 fr. 94.60
+
+Emolumento supplementare:
+categoria in dm3
+
+11
+
+10 per cento
+15 per cento
+
 il pezzo fr.
 
 50
@@ -438,14 +441,14 @@ il pezzo fr.
 300
 400
 
-Nuovo testo giusta il n. II dell'O dell'11 set. 2009, in vigore dal 1° gen. 2011
-(RU 2009 4787).
-
 9.90
 13.––
 17.30
 21.60
 25.90
+
+Nuovo testo giusta il n. II dell'O dell'11 set. 2009 (RU 2009 4787). Aggiornato dal n. I
+dell'O del 4 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2191).
 
 941.298.1
 
@@ -1821,52 +1824,53 @@ Parte per ogni strumento verificato
 di verificazione
 13.7.2 Strumenti d’esame in conformità a 13.6
 Parte per ogni apparecchio verificato
+14
 
 10 % dell’emolumento
 di verificazione
 
-17
-
-941.298.1
-
-14
-
-Commercio
-
-Strumenti di misurazione dei gas di scarico di impianti di combustione
+Strumenti di misurazione dei gas di scarico di impianti a combustione
 Gli emolumenti di verificazione sono stabiliti come segue:
 
 14.1
 
-14.2
-
-18
-
 Prova generale
-Test di tenuta
-Termometro per i gas di scarico
-Termometro per l’aria di combustione
-Volume campione per la determinazione dell’indice
-di fuliggine
-O2
-CO
-NO
-CO/H2O
-NO2
-Parte da devolvere al METAS:
+Controllo dell’ermeticità
 
 per ogni prova
 effettuata fr.
 
-49.50
-11.—
-33.—
-27.50
-27.50
-27.50
-27.50
-27.50
-22.—
-22.—
+42.—
+9.—
+17
+
+941.298.1
+
+Commercio
+
+Termometro per i gas di scarico
+Termometro per l’aria di combustione
+Volume campione per la determinazione dell’indice di
+fuliggine
+O2
+CO
+NO
+CO/H2
+NO2
+14.2
+
+18
+
+Parte da devolvere al METAS
+
+28.—
+23.—
+23.—
+23.—
+23.—
+23.—
+19.—
+19.—
+
 10 % dell’emolumento
 di verificazione
