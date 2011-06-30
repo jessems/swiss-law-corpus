@@ -3,102 +3,173 @@ jurisdiction: "BE"
 number: "661.113"
 title: "Verordnung über die Vergütung von Dienstleistungen im Steuerverfahren"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/109741/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/109753/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20582"
 format: "pdf"
 ---
 
+1
+
 661.113
-28 octobre 2009
 
 Ordonnance
 sur la rémunération des prestations de services en procédure fiscale
 (ORPS)
+du 28.10.2009 (état au 01.07.2011)
+
 Le Conseil-exécutif du canton de Berne,
-vu l'article 150, alinéa 3 de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11],
+vu l’article 150, alinéa 3 de la loi du 21 mai 2000 sur les impôts (LI) 1),
 sur proposition de la Direction des finances,
 arrête:
-1. Objet et principes
+
+1 Objet et principes
 Art. 1
-1 La présente ordonnance règle la rémunération des prestations de services que le canton et les
+1
+La présente ordonnance règle la rémunération des prestations de services
+que le canton et les communes fournissent dans le domaine fiscal.
+2
 
-communes fournissent dans le domaine fiscal.
-2 Les rémunérations dues pour l'année considérée sont facturées ou virées en milieu d'année.
-3 Les rémunérations sont calculées en fonction de la situation à la fin de l'année précédente (31.12).
-4 Les rémunérations visées à l'article 2 ne sont facturées qu'au milieu de l'année suivante. Elles sont
+Les rémunérations dues pour l’année considérée sont facturées ou virées en
+milieu d’année.
+3
 
-calculées en fonction de la situation à la fin de l'année (31.12.). [Teneur du 22.12.2010]
-5 La présente ordonnance assimile le partenariat enregistré au mariage. [Ancien alinéa 4]
-6 Lorsque la rémunération est fonction du nombre de personnes physiques contribuables, les personnes
+Les rémunérations sont calculées en fonction de la situation à la fin de
+l’année précédente (31.12).
+4
 
-dont les éléments de revenu et de fortune s'ajoutent conformément aux articles 10 et 10a LI (époux,
-partenaires enregistrés, parents avec enfants mineurs) comptent pour une seule personne contribuable.
-[Ancien alinéa 5]
+Les rémunérations visées à l’article 2 ne sont facturées qu’au milieu de
+l’année suivante. Elles sont calculées en fonction de la situation à la fin de
+l’année (31.12.). *
+5
 
-2. Rémunération en procédure ordinaire
+La présente ordonnance assimile le partenariat enregistré au mariage. 2)
+
+6
+
+Lorsque la rémunération est fonction du nombre de personnes physiques
+contribuables, les personnes dont les éléments de revenu et de fortune
+s’ajoutent conformément aux articles 10 et 10a LI (époux, partenaires
+enregistrés, parents avec enfants mineurs) comptent pour une seule personne
+contribuable.3)
+
+1)
+
+RSB 661.11
+Ancien alinéa 4
+3)
+Ancien alinéa 5
+* Tableaux des modifications à la fin du document
+09-132
+2)
+
+661.113
+
+2
+
+2 Rémunération en procédure ordinaire
 Art. 2
 Emolument de base
-1 Chaque commune verse au canton la somme de 13 francs 50 par personne morale et par personne
+1
+Chaque commune verse au canton la somme de 13 francs 50 par personne
+morale et par personne physique contribuables.
+2
 
-physique contribuables.
-2 Les communes auxquelles le canton a confié des fonctions de coordination particulières (communes à
-
-attributions spéciales) versent au canton la somme de 12 francs 50 par personne morale et par personne
-physique contribuables.
+Les communes auxquelles le canton a confié des fonctions de coordination
+particulières (communes à attributions spéciales) versent au canton la somme
+de 12 francs 50 par personne morale et par personne physique contribuables.
 Art. 3
 Tenue du registre
-Les communes qui confient au canton ou à une autre commune la tenue du registre de l’impôt des
-personnes physiques paient trois francs par personne physique contribuable.
+1
+Les communes qui confient au canton ou à une autre commune la tenue du
+registre de l’impôt des personnes physiques paient trois francs par personne
+physique contribuable.
 Art. 4
 Saisie des déclarations d’impôt
-Les communes qui procèdent à la saisie des déclarations d’impôt en qualité de communes à attributions
-spéciales reçoivent des communes qui leur sont rattachées la somme de cinq francs par personne
-physique contribuable.
+1
+Les communes qui procèdent à la saisie des déclarations d’impôt en qualité
+de communes à attributions spéciales reçoivent des communes qui leur sont
+rattachées la somme de cinq francs par personne physique contribuable.
 Art. 5
 Perception
-En rémunération de la perception de ses impôts, le canton verse à chacune des communes de Berne,
-Bienne et Thoune la somme de 28 francs par personne morale et par personne physique contribuables.
+1
+En rémunération de la perception de ses impôts, le canton verse à chacune
+des communes de Berne, Bienne et Thoune la somme de 28 francs par
+personne morale et par personne physique contribuables.
 Art. 6
-
 Remise
-Le canton verse la somme de 83 francs aux communes qui exercent la fonction de commune de remise
-pour chaque décision de remise de l’impôt cantonal et chaque décision de remise de l’impôt fédéral direct.
-3. Rémunération en procédure d'imposition à la source
+1
+Le canton verse la somme de 83 francs aux communes qui exercent la
+fonction de commune de remise pour chaque décision de remise de l’impôt
+cantonal et chaque décision de remise de l’impôt fédéral direct.
+
+3 Rémunération en procédure d’imposition à la source
 Art. 7
 Tenue du registre
-En rémunération de la tenue du registre, le canton verse à chaque commune la somme de trois francs par
-personne imposée à la source sur son territoire durant la période de rémunération.
+1
+En rémunération de la tenue du registre, le canton verse à chaque commune
+la somme de trois francs par personne imposée à la source sur son territoire
+durant la période de rémunération.
+
+3
+
+661.113
+
 Art. 8
 Suivi des débiteurs et débitrices de prestations imposables
-Le canton verse la somme de cinq francs à chacune des communes de Berne, Bienne et Thoune par
-débiteur ou débitrice de prestations imposables dont elles assurent le suivi.
+1
+Le canton verse la somme de cinq francs à chacune des communes de
+Berne, Bienne et Thoune par débiteur ou débitrice de prestations imposables
+dont elles assurent le suivi.
 Art. 9
 Activité de relevé
-Le canton verse à chacune des communes de Berne, Bienne et Thoune la somme de 6 francs 25 par
-poste de relevé. Un poste correspond au relevé de l’impôt à la source mensuel d’une personne imposée à
-la source.
-4. Rémunération en procédure d'évaluation officielle
-Art. 10
-Modifications immobilières
-1 Chaque commune verse au canton un montant fixe spécifique à chaque modification immobilière.
-2 La somme due par modification immobilière est de 6 francs 20 multipliée par un coefficient variant entre
+1
+Le canton verse à chacune des communes de Berne, Bienne et Thoune la
+somme de 6 francs 25 par poste de relevé. Un poste correspond au relevé de
+l’impôt à la source mensuel d’une personne imposée à la source.
 
-0 et 3 selon le type de modification. Le barème applicable figure dans l’annexe.
-5. Dispositions finales
+4 Rémunération en procédure d’évaluation officielle *
+Art. 10 *
+1
+Chaque commune verse au canton un montant fixe spécifique à chaque
+modification immobilière.
+2
+
+La somme due par modification immobilière est de 6 francs 20 multipliée par
+un coefficient variant entre 0 et 3 selon le type de modification. Le barème
+applicable figure dans l'annexe.
+
+4a Rémunération liée à la taxe immobilière, taxe des digues
+comprise *
+Art. 10a *
+1
+Chaque commune verse au canton une participation fixe de 1 franc 30 par
+bordereau de taxe immobilière édité (taxe des digues comprise).
+
+5 Dispositions finales
 Art. 11
 Abrogation d’un acte législatif
-L’ordonnance du 12 décembre 2001 sur la rémunération des prestations de services en procédure fiscale
-(ORPS) [RSB 661.113] est abrogée.
+1
+L’ordonnance du 12 décembre 2001 sur la rémunération des prestations de
+services en procédure fiscale (ORPS)1) est abrogée.
 Art. 12
 Entrée en vigueur
+1
 La présente ordonnance entre en vigueur le 1er janvier 2010.
-Berne, le 28 octobre 2009
-Au nom du Conseil-exécutif,
-le président: Käser
-le chancelier: Nuspliger
-Annexe
-Barème des modifications immobilières (art. 10, al. 2)
+
+1)
+
+RSB 661.113
+
+661.113
+
+4
+
+A1 Annexe 1: Annexe Barème des modifications immobilières (art.
+10, al. 2)
+Art. A1-1
+1
+
 Code
 
 Motif de modification
@@ -157,11 +228,17 @@ installations
 
 08
 
-Démolition (aussi cas d'incendie) 3
+Démolition (aussi cas
+d'incendie)
+
+3
 
 09
 
-Démolition partielle/reconstruction 3
+Démolition
+partielle/reconstruction
+
+3
 
 10
 
@@ -196,26 +273,41 @@ Changement de zone à bâtir
 
 15
 
-Changement du degré de viabilité 3
+Changement du degré de
+viabilité
+
+3
+
+5
+
+661.113
+
+Code
+
+Motif de modification
+
+Coefficient
 
 16
 
-Changement d'évaluation selon
-art. 57 LI
+Changement d'évaluation
+selon art. 57 LI
 
 3
 
 17
 
-Changement d'après art. 183 al.
-2 LI
+Changement d'après art. 183
+al. 2 LI
 
 3
 
 20
 
-Changement de la désignation de 0
-l'objet
+Changement de la désignation
+de l'objet
+
+0
 
 21
 
@@ -239,15 +331,17 @@ Changement du code-genre
 
 24
 
-Changement des superficies de
-détail
+Changement des superficies
+de détail
 
 0
 
 25
 
-Nouvelle attribution de numéro de 0
-bâtiment
+Nouvelle attribution de numéro
+de bâtiment
+
+0
 
 26
 
@@ -276,9 +370,11 @@ Radiation de servitude
 
 30
 
-Affectation d'immeuble (immeuble 1
-faisant l'objet d'une mention au
-registre foncier)
+Affectation d'immeuble
+(immeuble faisant l'objet d'une
+mention au registre foncier)
+
+1
 
 31
 
@@ -295,9 +391,20 @@ Constitution de propriété par
 
 33
 
-Radiation de propriété par étage
+Radiation de propriété par
+étage
 
 3
+
+661.113
+
+6
+
+Code
+
+Motif de modification
+
+Coefficient
 
 34
 
@@ -322,15 +429,18 @@ l'immeuble
 
 37
 
-Changement de nom (sans droit
-de réclamation)
+Changement de nom (sans
+droit de réclamation)
 
 1
 
 38
 
-Changement dans le registre des 0
-impôts (sans droit de réclamation)
+Changement dans le registre
+des impôts (sans droit de
+réclamation)
+
+0
 
 39
 
@@ -347,7 +457,10 @@ Parcellisation
 
 42
 
-Radiation du numéro de bâtiment 0
+Radiation du numéro de
+bâtiment
+
+0
 
 43
 
@@ -358,8 +471,8 @@ l'exploitation
 
 44
 
-Changement d'évaluation selon
-art. 58 al. 2 LI
+Changement d'évaluation
+selon art. 58 al. 2 LI
 
 3
 
@@ -393,10 +506,20 @@ d'évaluation
 
 1
 
+7
+
+661.113
+
+Code
+
+Motif de modification
+
+Coefficient
+
 50
 
-Nouvelle évaluation d'après art.
-181 ou 183 LI
+Nouvelle évaluation d'après
+art. 181 ou 183 LI
 
 3
 
@@ -409,7 +532,8 @@ cadastral
 
 52
 
-Changement des droits/charges
+Changement des
+droits/charges
 
 1
 
@@ -435,8 +559,8 @@ registre, sans impression
 
 60
 
-Assainissement/rénovation sans
-réévaluation
+Assainissement/rénovation
+sans réévaluation
 
 1
 
@@ -448,28 +572,36 @@ Révision générale
 
 71
 
-Fusion de communes (sans droit 0
-de réclamation)
+Fusion de communes (sans
+droit de réclamation)
+
+0
 
 76
 
 Nouvel immeuble
 
+3
+
 77
 
-Transfert de propriété (sans droit 1
-de réclamation)
+Transfert de propriété (sans
+droit de réclamation)
+
+1
 
 78
 
-Changement de technique TED
-sans influence sur la valeur
+Changement de technique
+TED sans influence sur la
+valeur
 
 0
 
 79
 
-Décision d'après art. 181 al. 4 LI
+Décision d'après art. 181 al. 4
+LI
 
 3
 
@@ -485,8 +617,6 @@ Décision sur recours
 
 3
 
-3
-
 82
 
 Jugement du Tribunal
@@ -494,16 +624,27 @@ administratif
 
 3
 
+661.113
+
+8
+
+Code
+
+Motif de modification
+
+Coefficient
+
 83
 
-Changement de technique TED,
-sans impression
+Changement de technique
+TED, sans impression
 
 0
 
 89
 
-Nouvelle décision d'après LPJA
+Nouvelle décision d'après
+LPJA
 
 0
 
@@ -516,18 +657,21 @@ Arrêt du Tribunal fédéral
 91
 
 Décision sur réclamation,
-nouvelle décision d'après LPJA
-
 0
+nouvelle décision d'après LPJA
 
 93
 
-Dissociation de la valeur locative 1
+Dissociation de la valeur
+locative
+
+1
 
 94
 
 Changement d'adresse avec
-dissociation de la valeur locative
+dissociation de la valeur
+locative
 
 1
 
@@ -549,9 +693,107 @@ Saisie/radiation du code loué
 
 0
 
-Appendice
-28.10.2009 O
-ROB 09–132; en vigueur dès le 1. 1. 2010
+Berne, le 28 octobre 2009
+
+Au nom du Conseil-exécutif,
+le président: Käser
+le chancelier: Nuspliger
+
+9
+
+661.113
+
+Tableau des modifications par date de décision
+Décision
+28.10.2009
+22.12.2010
+06.04.2011
+06.04.2011
+06.04.2011
+06.04.2011
+
+Entrée en
+vigueur
+01.01.2010
+01.01.2010
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+Elément
+
 Modification
-22.12.2010 O
-ROB 11–9; en vigueur dès le 1. 1. 2010
+
+Référence ROB
+
+Texte législatif
+Art. 1 al. 4
+Titre 4
+Art. 10
+Titre 4a
+Art. 10a
+
+première version
+modifié
+introduit
+modifié
+introduit
+introduit
+
+09-132
+11-9
+11-38
+11-38
+11-38
+11-38
+
+661.113
+
+10
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+Art. 1 al. 4
+Titre 4
+Art. 10
+Titre 4a
+Art. 10a
+
+28.10.2009
+22.12.2010
+06.04.2011
+06.04.2011
+06.04.2011
+06.04.2011
+
+Entrée en
+vigueur
+01.01.2010
+01.01.2010
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+introduit
+modifié
+introduit
+introduit
+
+09-132
+11-9
+11-38
+11-38
+11-38
+11-38

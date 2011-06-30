@@ -3,107 +3,148 @@ jurisdiction: "BE"
 number: "661.113"
 title: "Verordnung über die Vergütung von Dienstleistungen im Steuerverfahren"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/109741/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/109753/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20582"
 format: "pdf"
 ---
 
+1
+
 661.113
-28. Oktober 2009
 
 Verordnung
 über die Vergütung von Dienstleistungen im Steuerverfahren (DStV)
+vom 28.10.2009 (Stand 01.07.2011)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 150 Absatz 3 des Steuergesetzes vom 21. Mai 2000 (StG [BSG 661.11]),
+gestützt auf Artikel 150 Absatz 3 des Steuergesetzes vom 21. Mai 2000 (StG 1)),
 auf Antrag der Finanzdirektion,
 beschliesst:
-1. Gegenstand und Grundsätze
+
+1 Gegenstand und Grundsätze
 Art. 1
-1 Diese Verordnung regelt die Vergütung von Dienstleistungen, welche der Kanton und die Gemeinden im
+1
+Diese Verordnung regelt die Vergütung von Dienstleistungen, welche der
+Kanton und die Gemeinden im Bereich der Steuern erbringen.
+2
 
-Bereich der Steuern erbringen.
-2 Die Vergütungen für das betreffende Jahr werden jeweils Mitte des Jahres in Rechnung gestellt bzw.
+Die Vergütungen für das betreffende Jahr werden jeweils Mitte des Jahres in
+Rechnung gestellt bzw. überwiesen.
+3
 
-überwiesen.
-3 Für die Berechnung der Vergütungen sind die Verhältnisse am Ende des Vorjahres (31.12.)
+Für die Berechnung der Vergütungen sind die Verhältnisse am Ende des Vorjahres (31.12.) massgeblich.
+4
 
-massgeblich.
-4 Vergütungen nach Artikel 2 werden erst Mitte des Folgejahres in Rechnung gestellt. Für die Berechnung
+Vergütungen nach Artikel 2 werden erst Mitte des Folgejahres in Rechnung
+gestellt. Für die Berechnung dieser Vergütungen sind die Verhältnisse am
+Ende des Jahres (31.12.) massgeblich. *
+5
 
-dieser Vergütungen sind die Verhältnisse am Ende des Jahres (31.12.) massgeblich. [Fassung vom 22. 12.
-2010]
-5 Die Stellung eingetragener Partnerinnen oder Partner entspricht in dieser Verordnung derjenigen von
+Die Stellung eingetragener Partnerinnen oder Partner entspricht in dieser Verordnung derjenigen von Ehegatten.2)
+6
 
-Ehegatten. [Die Absätze 5 und 6 entsprechen den bisherigen Absätzen 4 und 5]
-6 Wo sich die Vergütung nach der Anzahl steuerpflichtiger natürlicher Personen bemisst, zählen
+Wo sich die Vergütung nach der Anzahl steuerpflichtiger natürlicher Personen
+bemisst, zählen Personen, deren Einkommen und Vermögen nach den Artikeln
+10 und 10a StG zusammengerechnet werden (Ehegatten, eingetragene Partnerinnen und Partner, Eltern mit minderjährigen Kindern), nur als eine einzige
+steuerpflichtige Person.3)
 
-Personen, deren Einkommen und Vermögen nach den Artikeln 10 und 10a StG zusammengerechnet
-werden (Ehegatten, eingetragene Partnerinnen und Partner, Eltern mit minderjährigen Kindern), nur als
-eine einzige steuerpflichtige Person. [Die Absätze 5 und 6 entsprechen den bisherigen Absätzen 4 und 5]
-2. Vergütungen im ordentlichen Verfahren
+1)
+
+BSG 661.11
+Die Absätze 5 und 6 entsprechen den bisherigen Absätzen 4 und 5
+3)
+Die Absätze 5 und 6 entsprechen den bisherigen Absätzen 4 und 5
+* Änderungstabellen am Schluss des Erlasses
+09-132
+2)
+
+661.113
+
+2
+
+2 Vergütungen im ordentlichen Verfahren
 Art. 2
 Grundgebühr
-1 Die Gemeinden bezahlen dem Kanton pro steuerpflichtige juristische oder natürliche Person einen
+1
+Die Gemeinden bezahlen dem Kanton pro steuerpflichtige juristische oder natürliche Person einen Betrag von 13.50 Franken.
+2
 
-Betrag von 13.50 Franken.
-2 Gemeinden, welche vom Kanton mit besonderen Koordinationsaufgaben betraut werden
-
-(Kompetenzgemeinden), bezahlen dem Kanton pro steuerpflichtige juristische oder natürliche Person
-einen Betrag von 12.50 Franken.
+Gemeinden, welche vom Kanton mit besonderen Koordinationsaufgaben
+betraut werden (Kompetenzgemeinden), bezahlen dem Kanton pro steuerpflichtige juristische oder natürliche Person einen Betrag von 12.50 Franken.
 Art. 3
 Registerführung
-Gemeinden, welche die Steuerregisterführung für natürliche Personen durch den Kanton oder eine
-andere Gemeinde vornehmen lassen, bezahlen pro steuerpflichtige natürliche Person 3 Franken.
+1
+Gemeinden, welche die Steuerregisterführung für natürliche Personen durch
+den Kanton oder eine andere Gemeinde vornehmen lassen, bezahlen pro steuerpflichtige natürliche Person 3 Franken.
 Art. 4
 Erfassung von Steuererklärungen
-Gemeinden, welche in der Funktion einer Kompetenzgemeinde die Erfassung von eingereichten
-Steuererklärungen vornehmen, erhalten von den ihnen zugewiesenen Gemeinden 5 Franken pro
-steuerpflichtige natürliche Person.
+1
+Gemeinden, welche in der Funktion einer Kompetenzgemeinde die Erfassung
+von eingereichten Steuererklärungen vornehmen, erhalten von den ihnen zugewiesenen Gemeinden 5 Franken pro steuerpflichtige natürliche Person.
 Art. 5
 Bezug
-Die Gemeinden Bern, Biel und Thun erhalten für den Steuerbezug vom Kanton pro steuerpflichtige
-
-juristische oder natürliche Person 28 Franken.
+1
+Die Gemeinden Bern, Biel und Thun erhalten für den Steuerbezug vom
+Kanton pro steuerpflichtige juristische oder natürliche Person 28 Franken.
 Art. 6
 Erlass
-Gemeinden, welche die Funktion einer Erlassgemeinde ausüben, erhalten vom Kanton pro
-Erlassentscheid für die Kantonssteuer und pro Erlassentscheid für die direkte Bundessteuer je 83
-Franken.
-3. Vergütungen im Quellensteuerverfahren
+1
+Gemeinden, welche die Funktion einer Erlassgemeinde ausüben, erhalten
+vom Kanton pro Erlassentscheid für die Kantonssteuer und pro Erlassentscheid für die direkte Bundessteuer je 83 Franken.
+
+3 Vergütungen im Quellensteuerverfahren
 Art. 7
 Registerführung
-Jede Gemeinde erhält für die Registerführung vom Kanton pro quellenbesteuerte Person, welche in der
-Vergütungsperiode in ihrer Gemeinde steuerpflichtig gewesen ist, 3 Franken.
+1
+Jede Gemeinde erhält für die Registerführung vom Kanton pro quellenbesteuerte Person, welche in der Vergütungsperiode in ihrer Gemeinde steuerpflichtig
+gewesen ist, 3 Franken.
 Art. 8
 Betreuung des Schuldners der steuerbaren Leistung
-Die Gemeinden Bern, Biel und Thun erhalten vom Kanton pro Schuldner der steuerbaren Leistung,
-welcher durch die Gemeinde betreut wird, 5 Franken.
+1
+Die Gemeinden Bern, Biel und Thun erhalten vom Kanton pro Schuldner der
+steuerbaren Leistung, welcher durch die Gemeinde betreut wird, 5 Franken.
+
+3
+
+661.113
+
 Art. 9
 Abrechnungstätigkeit
-Die Gemeinden Bern, Biel und Thun erhalten vom Kanton pro abgerechnete Position 6.25 Franken. Als
-Position gilt die Quellensteuerabrechnung einer quellenbesteuerten Person pro Monat.
-4. Vergütungen im amtlichen Bewertungsverfahren
-Art. 10
-Grundstückmutationen
-1 Die Gemeinden bezahlen dem Kanton einen festen Betrag pro Grundstückmutation.
-2 Der Betrag pro Grundstückmutation beträgt das Null- bis Dreifache von 6.20 Franken. Massgeblich sind
+1
+Die Gemeinden Bern, Biel und Thun erhalten vom Kanton pro abgerechnete
+Position 6.25 Franken. Als Position gilt die Quellensteuerabrechnung einer
+quellenbesteuerten Person pro Monat.
 
-die Ansätze im Anhang.
-5. Schlussbestimmungen
+4 Vergütungen im amtlichen Bewertungsverfahren *
+Art. 10 *
+1
+Die Gemeinden bezahlen dem Kanton einen festen Betrag pro Grundstückmutation.
+2
+
+Der Betrag pro Grundstückmutation beträgt das Null- bis Dreifache von 6.20
+Franken. Massgeblich sind die Ansätze im Anhang.
+
+4a Vergütungen für Liegenschaftssteuern inkl. Schwellentelle *
+Art. 10a *
+1
+Die Gemeinden bezahlen dem Kanton einen festen Betrag von 1.30 Franken
+pro produzierte Liegenschaftssteuerrechnung (inkl. Schwellentelle).
+
+5 Schlussbestimmungen
 Art. 11
 Aufhebung eines Erlasses
-Die Verordnung vom 12. Dezember 2001 über die Vergütung von Dienstleistungen im Steuerverfahren
-(DStV [BSG 661.113]) wird aufgehoben.
+1
+Die Verordnung vom 12. Dezember 2001 über die Vergütung von Dienstleistungen im Steuerverfahren (DStV1)) wird aufgehoben.
 Art. 12
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
-Bern, 28. Oktober 2009
-Im Namen des Regierungsrates
-Der Präsident: Käser
-Der Staatsschreiber: Nuspliger
-Anhang 1
-Ansätze für Grundstückmutationen (Art. 10 Abs. 2)
+
+A1 Anhang 1: Ansätze für Grundstückmutationen (Art. 10 Abs. 2)
+Art. A1-1
+1
+
 Code
 
 Mutationsgrund
@@ -121,6 +162,20 @@ Allgemeine Neubewertung
 Neubau
 
 3
+
+1)
+
+BSG 661.113
+
+661.113
+
+4
+
+Code
+
+Mutationsgrund
+
+Ansätze
 
 02
 
@@ -184,8 +239,7 @@ Nutzungsänderung
 
 12
 
-Nutzungsänderung
-Landwirtschaft/Nichtlandwirtschaft
+Nutzungsänderung Landwirtschaft/Nichtlandwirtschaft
 
 3
 
@@ -203,16 +257,21 @@ Landwirtschaft/Nichtlandwirtschaft
 
 15
 
-Änderung des Erschliessungsgrades 3
+Änderung des Erschliessungsgrades
+
+3
 
 16
 
-Bewertungsänderung nach Art. 57
-StG
+Bewertungsänderung nach Art. 3
+57 StG
 
 17
 
-Änderung nach Art. 183 Abs. 2 StG 3
+Änderung nach Art. 183 Abs. 2
+StG
+
+3
 
 20
 
@@ -228,7 +287,18 @@ StG
 
 22
 
-Vereinigung von Gebäudenummern 0
+Vereinigung von Gebäudenum- 0
+mern
+
+5
+
+661.113
+
+Code
+
+Mutationsgrund
+
+Ansätze
 
 23
 
@@ -244,13 +314,13 @@ Vereinigung von Gebäudenummern 0
 
 25
 
-Neuaufnahme der Gebäudenummer 0
+Neuaufnahme der Gebäudenummer
+
+0
 
 26
 
-Vereinigung von Grundstücken
-
-0
+Vereinigung von Grundstücken 0
 
 27
 
@@ -272,8 +342,7 @@ Dienstbarkeitslöschung
 
 30
 
-Grundstück-Widmung
-(Anmerkungsgrundstück)
+Grundstück-Widmung (Anmerkungsgrundstück)
 
 1
 
@@ -285,44 +354,42 @@ Grundstückentwidmung
 
 32
 
-Begründung von
-Stockwerkeigentum
+Begründung von Stockwerkeigentum
 
 3
 
 33
 
-Aufhebung von Stockwerkeigentum 3
+Aufhebung von Stockwerkeigentum
+
+3
 
 34
 
-Errichtung von Miteigentum
-(indexiert)
-
-1
+Errichtung von Miteigentum (in- 1
+dexiert)
 
 35
 
-Löschung von Miteigentum
-(indexiert)
-
-1
+Löschung von Miteigentum (in- 1
+dexiert)
 
 36
 
-Änderung des Grundstückverteilers 1
+Änderung des Grundstückverteilers
+
+1
 
 37
 
-Namensänderung (kein
-Einspracherecht)
+Namensänderung (kein Einspracherecht)
 
 1
 
 38
 
-Änderung im Steuerregister (kein
-Einspracherecht)
+Änderung im Steuerregister
+(kein Einspracherecht)
 
 0
 
@@ -332,13 +399,21 @@ Einspracherecht)
 
 0
 
-3
-
 41
 
 Parzellierung
 
 1
+
+661.113
+
+6
+
+Code
+
+Mutationsgrund
+
+Ansätze
 
 42
 
@@ -354,37 +429,34 @@ Löschen der Gebäudenummer
 
 44
 
-Bewertungsänderung nach Art. 58
-Abs. 2 StG
-
-3
+Bewertungsänderung nach Art. 3
+58 Abs. 2 StG
 
 45
 
-Handänderung interner Anteile (kein 1
-Einspracherecht)
+Handänderung interner Anteile
+(kein Einspracherecht)
 
 46
 
-Änderung der Miteigentumsanteile
-(kein Einspracherecht)
-
-1
+Änderung der Miteigentumsan- 1
+teile (kein Einspracherecht)
 
 47
 
-Änderung von Stockwerkeigentum
-
-3
+Änderung von Stockwerkeigen- 3
+tum
 
 49
 
-Bewertungstechnische Änderungen 1
+Bewertungstechnische Änderungen
+
+1
 
 50
 
-Neubewertung nach Art. 181 bzw.
-183 StG
+Neubewertung nach Art. 181
+bzw. 183 StG
 
 3
 
@@ -414,8 +486,9 @@ Noch zu bewerten
 
 56
 
-Grundbuchmeldung/Registerereignis 0
-ohne Ausdruck
+Grundbuchmeldung/Registerereignis ohne Ausdruck
+
+0
 
 60
 
@@ -432,34 +505,44 @@ Hauptrevision
 
 71
 
-Gemeindefusion (kein
-Einspracherecht)
-
-0
+Gemeindefusion (kein Einspra- 0
+cherecht)
 
 76
 
 Grundstück-Neuzugang
 
+1
+
 3
+
+7
+
+661.113
+
+Code
+
+Mutationsgrund
+
+Ansätze
 
 77
 
-Handänderung (kein
-Einspracherecht)
+Handänderung (kein Einspracherecht)
 
 1
 
 78
 
-EDV-technische Änderung ohne
-Werteinfluss
+EDV-technische Änderung
+ohne Werteinfluss
 
 0
 
 79
 
-Verfügung nach Art. 181 Abs. 4 StG 3
+Verfügung nach Art. 181 Abs. 4 3
+StG
 
 80
 
@@ -481,8 +564,8 @@ Verwaltungsgerichtsentscheid
 
 83
 
-EDV-technische Änderung ohne
-Ausdruck
+EDV-technische Änderung
+ohne Ausdruck
 
 0
 
@@ -513,8 +596,7 @@ Mietwertausscheidung
 
 94
 
-Adressänderung mit
-Mietwertausscheidung
+Adressänderung mit Mietwertausscheidung
 
 1
 
@@ -536,9 +618,98 @@ Erfassen/Löschen Code vermietet
 
 0
 
-Anhang 2
-28.10.2009 V
-BAG 09–132, in Kraft am 1. 1. 2010
-Änderungen
-22.12.2010 V
-BAG 11–9, in Kraft am 1. 1. 2011
+Bern, 28. Oktober 2009
+
+Im Namen des Regierungsrates
+Der Präsident: Käser
+Der Staatsschreiber: Nuspliger
+
+661.113
+
+8
+
+Änderungstabelle - nach Beschluss
+Beschluss
+28.10.2009
+22.12.2010
+06.04.2011
+06.04.2011
+06.04.2011
+06.04.2011
+
+Inkrafttreten
+01.01.2010
+01.01.2010
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+Element
+Erlass
+Art. 1 Abs. 4
+Titel 4
+Art. 10
+Titel 4a
+Art. 10a
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+09-132
+11-9
+11-38
+11-38
+11-38
+11-38
+
+9
+
+661.113
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 1 Abs. 4
+Titel 4
+Art. 10
+Titel 4a
+Art. 10a
+
+Beschluss
+28.10.2009
+22.12.2010
+06.04.2011
+06.04.2011
+06.04.2011
+06.04.2011
+
+Inkrafttreten
+01.01.2010
+01.01.2010
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+09-132
+11-9
+11-38
+11-38
+11-38
+11-38
