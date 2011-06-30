@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.222"
 title: "Directive concernant le prix de pension journalier à charge des pensionnaires dans les établissements spécialisés"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63430/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/63431/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12088"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ pensionnaires dans les établissements spécialisés
 
 Etat au
 er
-1 janvier 2011
+1 juillet 2011
 
 La conseillère d’Etat, cheffe du Département de la santé et des affaires
 sociales,
@@ -32,16 +32,15 @@ vu la loi sur l'aide financière aux établissements spécialisés pour enfants 
 adolescents du canton (LESEA), du 22 novembre 19673);
 vu le règlement d'exécution de la loi sur l'aide financière aux établissements
 spécialisés pour enfants et adolescents du canton, du 29 mars 19894);
-sur la proposition du service des établissements spécialisés;
+sur la proposition du service des établissements spécialisés,
 décide:
 
 TITRE PREMIER
 Généralités
 Compétences
 
-Article premier Le service des établissements spécialisés (ci-après: SDES)
-est chargé de déterminer le prix de pension journalier à charge des
-pensionnaires au sein des établissements spécialisés (ci-après: les
+Article premier5) Le service des institutions pour adultes et mineurs (ciaprès: SIAM) est chargé de déterminer le prix de pension journalier à charge
+des pensionnaires au sein des établissements spécialisés (ci-après: les
 établissements) reconnus au sens de la loi sur les mesures en faveur des
 invalides (LMFI), du 11 décembre 1972, et de la loi sur l'aide financière aux
 établissements spécialisés pour enfants et adolescents du canton (LESEA), du
@@ -70,6 +69,9 @@ RSN 820.221
 RSN 832.10
 4)
 RSN 832.101
+5)
+er
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 
 1
 
@@ -83,9 +85,9 @@ TITRE 2
 Pensionnaires rentiers
 Principe
 
-Art. 3 1Le pensionnaire rentier qui séjourne en établissement doit s'acquitter
+Art. 36) 1Le pensionnaire rentier qui séjourne en établissement doit s'acquitter
 du prix de pension coûtant fixé annuellement par l'établissement dans lequel il
-séjourne et avalisé par le SDES, déduction faite de la subvention journalière
+séjourne et avalisé par le SIAM, déduction faite de la subvention journalière
 OFAS conformément au contrat TAEP 2007. L'article 12 est réservé.
 2
 
@@ -101,7 +103,7 @@ au montant de la taxe journalière précitée.
 Réduction du prix
 de pension
 
-Art. 4 1Sur demande du pensionnaire, le SDES détermine le montant du prix
+Art. 47) 1Sur demande du pensionnaire, le SIAM détermine le montant du prix
 de pension réduit à charge du pensionnaire, lorsque:
 a) la situation financière de ce dernier, malgré un droit aux PC, ne lui permet
 pas de s'acquitter du montant de la taxe journalière fixée par arrêté du CE
@@ -115,32 +117,43 @@ Fr. 2'300.- par année.
 2
 
 Demeurent réservées les situations particulières qui seront examinées par le
-SDES.
+SIAM.
 Critères et
 principes de calcul
 
-Art. 5 Pour calculer la réduction du prix de pension au sens de l'article 4, les
+Art. 58) Pour calculer la réduction du prix de pension au sens de l'article 4, les
 critères et principes servant au calcul du droit aux PC sont applicables, à
 l'exception:
 a) du montant maximum du salaire laissé à disposition des pensionnaires, fixé
 à 9'600 francs par année;
 b) du montant des dépenses personnelles pour les pensionnaires handicapés
 relativement autonomes séjournant dans un lieu de vie, sur présentation
-d'un budget détaillé soumis par le pensionnaire au SDES.
+d'un budget détaillé soumis par le pensionnaire au SIAM.
 
 Participation
 minimale
 
 Art. 6 1La participation minimale du pensionnaire est de 102 francs; elle
 correspond au montant fixé dans la circulaire OFAS no 318.507.201.
+6)
+7)
+8)
+
+2
+
+er
+
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+er
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+er
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+
+820.222
 2
 
 Cette participation est également due lors d'une suspension de rente du
 pensionnaire qui subit une mesure judiciaire ou une peine privative de liberté.
-
-2
-
-820.222
 Allocation pour
 impotent
 
@@ -182,14 +195,14 @@ lit, mais au maximum durant 14 jours par année; l'API n'est pas due. A partir
 du 15e jour, l'article 8 est applicable.
 c) hospitalisation
 
-Art. 10 1Lorsque le pensionnaire est hospitalisé, la participation au prix de
+Art. 109) 1Lorsque le pensionnaire est hospitalisé, la participation au prix de
 pension est réduite de 20 francs par jour, pour une durée maximale de 3 mois
 continus.
 2
 
 Les situations particulières qui nécessitent une hospitalisation au-delà de trois
 mois ainsi que la réservation de la chambre en établissement seront étudiées
-de cas en cas par le SDES et l'établissement.
+de cas en cas par le SIAM et l'établissement.
 Accueil d'urgence
 
 Art. 11 1Lorsque le pensionnaire est accueilli en urgence, la participation
@@ -205,16 +218,21 @@ durée
 Art. 12 1Conformément à l'arrêté fixant la liste des établissements médicosociaux du canton de Neuchâtel admis à pratiquer à charge de l'assurance
 obligatoire des soins, du 15 décembre 2010, les Foyers Handicap de La
 Chaux-de-Fonds et de Neuchâtel sont admis à fournir des soins de longue
+9)
+
+er
+
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+
+3
+
+820.222
 durée à la charge de l'assurance obligatoire des soins au sens de l'article 25a
 LAMal.
 2
 
 La part du coût des soins qui incombe au pensionnaire correspond au 20% de
 la contribution maximale fixée par le Conseil fédéral. Elle doit être payée en
-
-3
-
-820.222
 sus de la participation due au sens de l'article 3, alinéa 3, de l'article 4, de
 l'article 13, alinéa 1 et de l'article 22, alinéas 2 et 3.
 3
@@ -230,7 +248,7 @@ Pensionnaire avec
 appartement à
 charge et PC
 
-Art. 13 1Lorsque le pensionnaire effectue un séjour de courte durée en
+Art. 1310) 1Lorsque le pensionnaire effectue un séjour de courte durée en
 établissement et dispose encore d'un appartement à charge et des PC y
 relatives, la participation de Fr. 102.- lui est facturée et peut être prise en
 charge par la Caisse cantonale neuchâteloise de compensation (ci-après:
@@ -243,22 +261,22 @@ charge par la CCNC par le biais de la quotité disponible des frais médicaux.
 3
 
 Demeurent réservées les situations particulières qui seront examinées par le
-SDES.
+SIAM.
 Révision du prix
 de pension réduit
 
-Art. 14 1Le prix de pension réduit au sens de l'article 4 est revu lors de
+Art. 1411) 1Le prix de pension réduit au sens de l'article 4 est revu lors de
 chaque nouvelle décision PC et/ou API, ainsi que lors de changement
 significatif dans les revenus et/ou la fortune du pensionnaire. Au minimum, il
 est revu tous les deux ans en fonction du renchérissement des rentes AI/AVS,
 sur la base des décisions de la CCNC pour ce qui a trait à la rente AI, aux PC
 et à l'API. Toute autre modification de ressources doit impérativement être
-annoncée au SDES jusqu'au 15 février de chaque année.
+annoncée au SIAM jusqu'au 15 février de chaque année.
 2
 
 Le pensionnaire qui répond aux critères fixés par l'article 4, alinéa 1, lettre b,
 doit remplir le questionnaire qui se trouve sur le site www.ne.ch/sdes et le
-retourner au SDES jusqu'au 15 février de chaque année.
+retourner au SIAM jusqu'au 15 février de chaque année.
 Fugues
 
 Art. 15 Les journées de fugue étant comptées comme journées d'absence
@@ -278,16 +296,24 @@ Repas
 
 Art. 17 Les repas pris dans l'institution sont facturés aux usagers, au
 minimum de la manière suivante:
-a) Petit déjeuner
-b) Repas de midi
-c) Repas du soir
+10)
+11)
 
 4
 
-Fr. 4.Fr. 12.Fr. 8.-
+er
+
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+er
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 
 820.222
+a) Petit déjeuner
+b) Repas de midi
+c) Repas du soir
 Transports
+
+Fr. 4.Fr. 12.Fr. 8.-
 
 Art. 18 Les frais de transport du lieu de domicile au lieu de l'institution sont à
 charge de l'usager. Lorsque les transports sont effectués par l'institution, ils
@@ -311,17 +337,18 @@ Prestations
 sociales
 spécifiques
 
-Art. 21 Des prestations sociales spécifiques, conformément à celles agréées
-par le SDES, peuvent être facturées à l'usager selon un forfait journalier ou
-mensuel, défini par l'institution.
+Art. 2112) Des prestations sociales spécifiques, conformément à celles
+agréées par le SIAM, peuvent être facturées à l'usager selon un forfait
+journalier ou mensuel, défini par l'institution.
 
 TITRE 4
 Pensionnaires non rentiers
 Participation au
 prix de pension
 
-Art. 22 1Le pensionnaire non rentier qui séjourne en établissement et dont le
-séjour est financé par l'aide sociale, doit s'acquitter du prix de pension suivant:
+Art. 2213) 1Le pensionnaire non rentier qui séjourne en établissement et dont
+le séjour est financé par l'aide sociale, doit s'acquitter du prix de pension
+suivant:
 a) Le montant dû est de 60 francs par jour; il correspond au montant fixé dans
 la circulaire OFAS no 318.507.201.
 b) Lorsque le pensionnaire est absent au minimum une journée entière de 24
@@ -333,7 +360,7 @@ c) Lorsque le pensionnaire est hospitalisé, la participation au prix de pension
 est réduite de 20 francs par jour, pour une durée maximale de trois mois.
 Les situations particulières qui nécessitent une hospitalisation au-delà de
 trois mois ainsi que la réservation de la chambre en établissement seront
-étudiées par le SDES et l'établissement.
+étudiées par le SIAM et l'établissement.
 d) Lorsque le pensionnaire prend son repas à l'extérieur pour des raisons
 professionnelles ou dûment motivées, moyennant une annonce préalable,
 la valeur des repas principaux peut lui être restituée selon les tarifs
@@ -345,6 +372,19 @@ Le pensionnaire en attente de rente ou qui se voit refuser une rente AI pour
 des raisons administratives est assimilé à un pensionnaire non rentier.
 Lorsqu'il se voit accorder une rente AI à titre rétroactif, il est assimilé à un
 pensionnaire rentier au jour où il perçoit rétroactivement cette rente.
+
+12)
+13)
+
+er
+
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+er
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+
+5
+
+820.222
 3
 
 Le pensionnaire non rentier qui séjourne en établissement et dont le séjour
@@ -352,12 +392,8 @@ n'est pas financé par l'aide sociale, mais qui perçoit des revenus d'une autre
 source (APG, pont AVS, retraite anticipée, etc..) et qui n'a pas les ressources
 financières suffisantes pour payer le prix de pension coûtant au sens de
 l'article 3 alinéa 1, doit s'acquitter d'une participation journalière calculée par le
-SDES conformément aux critères fixés à l'article 5. La participation minimale
+SIAM conformément aux critères fixés à l'article 5. La participation minimale
 reste fixée à 60 francs par jour.
-
-5
-
-820.222
 4
 
 Pour l'usager externe, aucune participation n'est demandée à l'exception des
@@ -388,7 +424,7 @@ Dispositions finales
 Abrogation
 
 Art. 25 La présente directive abroge et remplace la DIPPPES, du 10
-décembre 2007.
+décembre 200714).
 
 Entrée en vigueur
 
@@ -398,4 +434,8 @@ Art. 26 1La présente directive entre en vigueur le 1er janvier 2011.
 Elle sera publiée dans la Feuille officielle et insérée au Recueil de la
 législation neuchâteloise.
 
+14)
+
 6
+
+FO 2007 N° 95
