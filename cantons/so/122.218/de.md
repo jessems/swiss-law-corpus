@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/3283/show_as_json"
+version: "2011-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/3851/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.01.2011)
+Vom 25.05.2004 (Stand 01.07.2011)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -62,6 +62,7 @@ beschliesst:
   -  Gesetzgebung über die Rechte am Wasser;
   -  Strassengesetz und Einführungsgesetz zum Bundesgesetz über die Nationalstrassen;
   -  Umweltschutzgesetzgebung;
+  -  Verordnung über den Strassenverkehr.
 - b)\* vom Departementssekretär oder von der Departementssekretärin
   -  Leistungsvereinbarungen mit Unternehmen des öffentlichen Verkehrs;
   -  Verfügungen nach § 30 Absatz 2 Buchstabe b des Submissionsgesetzes.
@@ -96,44 +97,56 @@ beschliesst:
 - d) vom Leiter oder von der Leiterin Rechtsdienst oder vom juristischen Sekretär oder von der juristischen Sekretärin:
   -  Entbindungen von der ärztlichen Schweigepflicht;
 - e)\* …
-- f)\* vom Chef oder der Chefin des Amtes für soziale Sicherheit:
+- f)\* vom Chef oder der Chefin des Amtes für soziale Sicherheit
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
-  -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen;
-- g)\* vom Leiter oder von der Leiterin der Abteilung Vormundschaft: Verfügungen und Anordnugen nach der Gesetzgebung über
-  -  die Adoption;
-  -  den Kindesschutz;
-  -  die Vormundschaft, einschliesslich der fürsorgerischen Freiheitsentziehung;
-- h)\* vom Leiter oder von der Leiterin der Abteilung soziale Dienste: Verfügungen und Anordnungen nach der Gesetzgebung über
+  -  der Abschluss von Leistungsvereinbarungen;
+  -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen.
+- g)\* vom Leiter oder von der Leiterin Sozialintegration und Prävention Verfügungen und Anordnungen nach der Gesetzgebung über
+  -  die Prävention (insbesondere Sucht und Gewalt);
   -  die Familie;
+  -  Kinderbetreuung;
   -  die Pflegekinder;
+  -  die Adoption;
+  -  den Kinderschutz;
   -  die Jugendhilfe und -förderung;
+  -  die Gleichstellung, soweit nicht an die Oberämter delegiert;
   -  das Alter;
   -  die Integration;
-  -  Miete und Pacht, soweit nicht an die Oberämter delegiert;
-  -  die Gleichstellung, soweit nicht an die Oberämter delegiert;
-  -  die Opferhilfe;
-  -  die Suchthilfe;
+  -  die Vormundschaft (neu Erwachsenenschutz), einschliesslich der fürsorgerischen Freiheitsentziehung (neu fürsorgerische Unterbringung).
+- h)\* vom Leiter oder von der Leiterin der Abteilung Sozialinstitutionen und Organisationen Verfügungen und Anordnungen nach der Gesetzgebung über
   -  Menschen mit Behinderungen;
+  -  die interkantonale Vereinbarung über soziale Institutionen IVSE;
   -  die ambulante Pflege (Spitex);
   -  die Langzeitpflege (Alters- und Pflegeheime);
   -  Friedhöfe und Bestattungen;
-- i)\* vom Leiter oder von der Leiterin der Abteilung Sozialprävention und Sozialversicherungen:
-  -  Verfügungungen und Anordnungen nach der Gesetzgebung über die Krankenversicherung;
-- j) vom Leiter oder von der Leiterin der Abteilung Sozialhilfe und Asyl: Verfügungen und Anordnungen nach der Gesetzgebung über
-  -  Asyl;
+  -  Fonds und Sammlungen;
+  -  die Opferhilfe.
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+- i)\* vom Leiter oder von der Leiterin der Abteilung Sozialleistungen und Existenzsicherung Verfügungen und Anordnungen nach der Gesetzgebung über
+  -  die Sozialversicherungen und Ergänzungshilfen, soweit nicht an Oberämter oder Ausgleichskasse delegiert;
+  -  die Krankenversicherung;
   -  die Sozialhilfe;
-- k) vom Vorsteher oder von der Vorsteherin des Oberamtes: Verfügungen und Anordnungen nach der Gesetzgebung über
+  -  Asyl und Flüchtlinge.
+- j)\* vom Vorsteher oder von der Vorsteherin des Oberamtes Verfügungen und Anordnungen nach der Gesetzgebung über
   -  die Alimentenbevorschussung und das Alimenteninkasso;
   -  Miete und Pacht;
-  -  die Vormundschaft, einschliesslich der fürsorgerischen Freiheitsentziehung;
+  -  die Vormundschaft (neu Erwachsenenschutz), einschliesslich der fürsorgerischen Freiheitsentziehung (neu fürsorgerische Unterbringung);
+  -  Vollstreckungen;
+  -  die Hundehaltung.
+- k)\* …
 - l) vom Chef oder von der Chefin des Amtes für öffentliche Sicherheit:
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
   -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen;
   -  Verfügungen in Anwendung von § 5 Verordnung über die Schifffahrt[^3];
-  -  Verfügungen in Anwendung von §§ 4 und 10 Verordnung über den Strassenverkehr[^4];
-  -  Verfügungen in Anwendung von § 45 - 48 Gesetz über die Kantonspolizei (Bewilligungen für Privatdetektive und private Sicherheitsunternehmen[^5]);
-  -  Verfügungen in Anwendung von § 3 ff. Verordnung über das Filmwesen[^6];
-  -  Verfügungen in Anwendung von § 4 Absatz 7 Verordnung über den Ladenschluss[^7].
+  -  Verfügungen in Anwendung von § 4 Verordnung über den Strassenverkehr;
+  -  Verfügungen in Anwendung von § 45 - 48 Gesetz über die Kantonspolizei (Bewilligungen für Privatdetektive und private Sicherheitsunternehmen[^4]);
+  -  Verfügungen in Anwendung von § 3 ff. Verordnung über das Filmwesen[^5];
+  -  Verfügungen in Anwendung von § 4 Absatz 7 Verordnung über den Ladenschluss[^6].
 - m)\* …
 - n) vom Leiter oder von der Leiterin der Administrativmassnahmen im Strassenverkehr:
   -  Verfügungen betreffend Entzug des Führerausweises;
@@ -143,6 +156,11 @@ beschliesst:
 - p)\* vom Chef oder von der Chefin Amt für Justizvollzug
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
   -  Verfügungen in Anwendung von § 3 Buchstabe a Gesetz über den Vollzug von Freiheitsstrafen.
+  -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen.
+- q)\* vom Direktor oder von der Direktorin der Justizvollzugsanstalt Solothurn, vom Verwalter oder von der Verwalterin der Untersuchungsgefängnisse oder vom Abteilungleiter oder von der Abteilungsleiterin Bewährungshilfe
+  -  Strafanträge wegen Sachbeschädigung
+- r)\* vom Kommandanten oder von der Kommandantin, vom Leiter oder von der Leiterin der Sicherheitsabteilung, vom Leiter oder von der Leiterin der Kriminalabteilung oder vom Leiter oder von der Leiterin der Kommandoabteilung der Polizei Kanton Solothurn
+  -  Strafanträge wegen Sachbeschädigung
 
 ### 2.2.3. Geschäftskreis des Departementes für Bildung und Kultur
 
@@ -152,12 +170,12 @@ beschliesst:
 
 - a)\* …
 - b)\* vom Vorsteher oder von der Vorsteherin des Amtes für Volksschule und Kindergarten:
-  -  Befreiung von der Schulpflicht (§ 20 Abs. 2 VSG);
-  -  Vorzeitige Entlassung aus der Schulpflicht (§ 35 Abs. 2 VSG);
-  -  Dispensationen vom Schulunterricht (§ 22 VSG);
+  -  Befreiung von der Schulpflicht (§ 20 VSG);
+  -  …
+  -  …
   -  Bewilligung des Schulbesuchs in einer anderen Gemeinde (§§ 45 und 46 VSG);
   -  Beurlaubungen von Lehrpersonen an der Volksschule (§ 63 VSG);
-  -  Einsatz von Stellvertretungen an der Volksschule (§ 53 Abs. 2 VSG);
+  -  …
   -  Einsetzung von Arbeitsgruppen im Aufgabenbereich des Amtes für Volksschule und Kindergarten;
   -  Beschwerdeentscheide, die das Departement ihm oder ihr zur Erledigung zuweist;
   -  Genehmigungen von Statutenänderungen bestehender Zweckverbände;
@@ -165,16 +183,11 @@ beschliesst:
   -  Genehmigungen von Musikschul- und Kindergartenreglementen;
   -  Einsatz von Stellvertretungen für Kursleiter oder Kursleiterinnen und Teilnehmer oder Teilnehmerinnen von Weiterbildungen;
   -  Entlastung und Beurlaubung von Kursleitern oder Kursleiterinnen.
-- c)\* vom Leiter oder von der Leiterin der Abteilung Berufslehren namens des Amtes für Berufsbildung, Mittel- und Hochschulen (ABMH):
-  -  Erteilung der Bewilligung, Lernende auszubilden;
-  -  Verfügung für die Bewilligung eines zusätzlichen Lehrverhältnisses;
-  -  Genehmigung von Lehrverträgen;
-  -  Verkürzung der vertraglichen Lehrzeitdauer;
-  -  Auflösung von Lehrverträgen;
-  -  Verfügung über die Zulassung zu Qualifikationsverfahren nach Artikel 33 in Verbindung mit Artikel 34 Absatz 2 und Artikel 40 Absatz 1 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002;
-- d)\* vom Vorsteher oder von der Vorsteherin des Amtes für Berufsbildung, Mittel- und Hochschulen:
-  -  Zuweisung des Schulortes von Lernenden in ausserordentlichen Fällen;
-  -  Bewilligung des auswärtigen Schulbesuches im Bereich der Berufsbildung.
+  -  Ausnahmen von der Gestaltung der Blockzeiten (§ 10<sup>bis</sup> Abs. 3 VSG);
+  -  Sonderschulmassnahmen (§ 37<sup>ter</sup> Abs. 2 VSG);
+  -  pädagogisch-therapeutische Massnahmen (§ 37<sup>octies</sup> Abs. 2 VSG).
+- c)\* …
+- d)\* …
 
 ### 2.2.4. Geschäftskreis des Finanzdepartementes
 
@@ -187,7 +200,7 @@ beschliesst:
   -  Beschwerdeentscheide betreffend Gebührenforderungen;
   -  Zulassung zur Prüfung von Fachpersonen der Amtschreibereien;
 - b)\* …
-- c) vom Leiter oder von der Leiterin Rechtsdienst der Steuerverwaltung:
+- c)\* vom Leiter oder von der Leiterin Rechtsdienst des Steueramtes:
   -  Genehmigung von Steuerreglementen der Gemeinden;
 - d)\* vom Leiter oder von der Leiterin der Erlassabteilung oder vom Departementsekretär oder von der Departementssekretärin:
   -  Erlass von Steuern und Gebühren.
@@ -199,19 +212,19 @@ beschliesst:
 <sup>1</sup> Namens des Departementes werden unterzeichnet:
 
 - a) vom Departementssekretär oder von der Departementssekretärin oder vom Amtsvorsteher oder von der Amtsvorsteherin:
-  -  Verfügungen nach der Verordnung zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel;
+  -  Verfügungen nach dem Einführungsgesetz zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel;
   -  Verfügungen nach dem Energiegesetz;
   -  Verfügungen nach der Bundesgesetzgebung über die Energie;
-  -  Verfügungen nach der Waldgesetzgebung;
+  -  …
   -  Verfügungen nach der Gesetzgebung über das Militär und den Bevölkerungsschutz;
-- b)\* vom Departementssekretär oder von der Departementssekretärin oder vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei oder vom Jagd- und Fischereiverwalter oder von der Jagd- und Fischereiverwalterin:
-  -  Verfügungen nach der Jagd- und Fischereigesetzgebung;
+- b)\* vom Departementssekretär oder von der Departementssekretärin oder vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei:
+  -  Verfügungen nach der Wald-, Jagd- und Fischereigesetzgebung;
 - c)\* vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei oder vom Kantonsoberförster oder von der Kantonsoberförsterin oder vom Kreisförster oder von der Kreisförsterin:
   -  Verfügungen nach § 16 Absatz 3 der Verordnung über die Abfälle;
-- d) vom Departementssekretär oder von der Departementssekretärin, vom Amtsvorsteher oder von der Amtsvorsteherin oder vom Stellvertreter oder von der Stellvertreterin:
+- d)\* vom Departementssekretär oder von der Departementssekretärin, vom Amtsvorsteher oder von der Amtsvorsteherin:
   -  Verfügungen nach der Verordnung über das Bodenverbesserungswesen;
   -  Verfügungen nach der Landwirtschaftsgesetzgebung;
-- e) vom Kantonstierarzt oder von der Kantonstierärztin oder vom Stellvertreter oder von der Stellvertreterin:
+- e)\* vom Kantonstierarzt oder von der Kantonstierärztin:
   -  Erteilung der Viehhandelspatente;
   -  Erteilung der Fähigkeitsausweise für Tierpfleger und Tierpflegerinnen;
   -  Erteilung der Fähigkeitsausweise für Bieneninspektoren und Bieneninspektorinnen;
@@ -247,7 +260,7 @@ beschliesst:
 
 ###### § 8
 
-<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^8]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^7]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
 Die Einspruchsfrist ist am 12. August 2004 unbenutzt abgelaufen.
 
@@ -299,6 +312,68 @@ GS 99, 156
 | 28.09.2010 | 01.01.2011 | § 3 Abs. 1, d) | aufgehoben | - |
 | 28.09.2010 | 01.01.2011 | Titel 2.2.6. | eingefügt | - |
 | 28.09.2010 | 01.01.2011 | § 7<sup>bis</sup> | eingefügt | - |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, f) | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, f), 2. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, f), 3. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, g) | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, g), 1. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, g), 2. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, g), 3. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, g), 4. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, g), 5. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, g), 6. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, g), 7. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, g), 8. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, g), 9. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, g), 10. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, g), 11. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, h) | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, h), 1. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, h), 2. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, h), 3. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, h), 4. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, h), 5. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, h), 6. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, h), 7. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, h), 8. | aufgehoben | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, h), 9. | aufgehoben | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, h), 10. | aufgehoben | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, h), 11. | aufgehoben | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, h), 12. | aufgehoben | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, h), 13. | aufgehoben | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, i) | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, i), 1. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, i), 2. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, i), 3. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, i), 4. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, j) | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, j), 1. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, j), 2. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, j), 3. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, j), 4. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, j), 5. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, k) | aufgehoben | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, p), 3. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, q) | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 4 Abs. 1, r) | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 5 Abs. 1, b), 1. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 5 Abs. 1, b), 2. | aufgehoben | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 5 Abs. 1, b), 3. | aufgehoben | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 5 Abs. 1, b), 6. | aufgehoben | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 5 Abs. 1, b), 14. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 5 Abs. 1, b), 15. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 5 Abs. 1, b), 16. | eingefügt | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 5 Abs. 1, c) | aufgehoben | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 5 Abs. 1, d) | aufgehoben | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 6 Abs. 1, c) | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 7 Abs. 1, a), 1. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 7 Abs. 1, a), 4. | aufgehoben | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 7 Abs. 1, b) | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 7 Abs. 1, b), 1. | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 7 Abs. 1, d) | geändert | GS 2011,6 |
+| 21.03.2011 | 01.07.2011 | § 7 Abs. 1, e) | geändert | GS 2011,6 |
+| 05.04.2011 | 01.07.2011 | § 3 Abs. 1, a), 7. | eingefügt | GS 2011,12 |
+| 05.04.2011 | 01.07.2011 | § 4 Abs. 1, l), 4. | geändert | GS 2011,12 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -306,6 +381,7 @@ GS 99, 156
 |---|---|---|---|---|
 | Erlass | 25.05.2004 | 01.08.2004 | Erstfassung | GS 99, 156 |
 | § 2 Abs. 1, b), 2. | 01.04.2008 | 01.08.2008 | geändert | - |
+| § 3 Abs. 1, a), 7. | 05.04.2011 | 01.07.2011 | eingefügt | GS 2011,12 |
 | § 3 Abs. 1, b) | 28.09.2010 | 01.01.2011 | geändert | - |
 | § 3 Abs. 1, d) | 28.09.2010 | 01.01.2011 | aufgehoben | - |
 | § 4 Abs. 1, a), 1. | 01.04.2008 | 01.08.2008 | geändert | - |
@@ -313,33 +389,94 @@ GS 99, 156
 | § 4 Abs. 1, c), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, e) | 06.06.2006 | 01.08.2006 | aufgehoben | - |
 | § 4 Abs. 1, f) | 12.07.2005 | 01.08.2005 | geändert | - |
+| § 4 Abs. 1, f) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, f), 2. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, f), 3. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, g) | 06.06.2006 | 01.08.2006 | geändert | - |
+| § 4 Abs. 1, g) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, g), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, g), 2. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, g), 3. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, g), 4. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, g), 5. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, g), 6. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, g), 7. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, g), 8. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, g), 9. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, g), 10. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, g), 11. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, h) | 06.06.2006 | 01.08.2006 | geändert | - |
+| § 4 Abs. 1, h) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, h), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, h), 2. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, h), 3. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, h), 4. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, h), 5. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, h), 6. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, h), 7. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, h), 8. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
+| § 4 Abs. 1, h), 9. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
+| § 4 Abs. 1, h), 10. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
+| § 4 Abs. 1, h), 11. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
+| § 4 Abs. 1, h), 12. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
+| § 4 Abs. 1, h), 13. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 4 Abs. 1, i) | 06.06.2006 | 01.08.2006 | geändert | - |
+| § 4 Abs. 1, i) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, i), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, i), 2. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, i), 3. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, i), 4. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, j) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, j), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, j), 2. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, j), 3. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, j), 4. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, j), 5. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, k) | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 4 Abs. 1, l), 3. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, l), 4. | 21.09.2010 | 01.01.2011 | eingefügt | - |
+| § 4 Abs. 1, l), 4. | 05.04.2011 | 01.07.2011 | geändert | GS 2011,12 |
 | § 4 Abs. 1, l), 5. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, l), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, l), 7. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, m) | 21.09.2010 | 01.01.2011 | aufgehoben | - |
 | § 4 Abs. 1, p) | 21.09.2010 | 01.01.2011 | eingefügt | - |
+| § 4 Abs. 1, p), 3. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, q) | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, r) | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 5 Abs. 1, a) | 01.04.2008 | 01.08.2008 | aufgehoben | - |
 | § 5 Abs. 1, b) | 06.06.2006 | 01.08.2006 | geändert | - |
+| § 5 Abs. 1, b), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 5 Abs. 1, b), 2. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
+| § 5 Abs. 1, b), 3. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 5 Abs. 1, b), 4. | 01.04.2008 | 01.08.2008 | geändert | - |
+| § 5 Abs. 1, b), 6. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 5 Abs. 1, b), 8. | 01.04.2008 | 01.08.2008 | eingefügt | - |
 | § 5 Abs. 1, b), 9. | 01.04.2008 | 01.08.2008 | eingefügt | - |
 | § 5 Abs. 1, b), 10. | 01.04.2008 | 01.08.2008 | eingefügt | - |
 | § 5 Abs. 1, b), 11. | 01.04.2008 | 01.08.2008 | eingefügt | - |
 | § 5 Abs. 1, b), 12. | 01.04.2008 | 01.08.2008 | eingefügt | - |
 | § 5 Abs. 1, b), 13. | 01.04.2008 | 01.08.2008 | eingefügt | - |
+| § 5 Abs. 1, b), 14. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 5 Abs. 1, b), 15. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 5 Abs. 1, b), 16. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 5 Abs. 1, c) | 01.04.2008 | 01.08.2008 | geändert | - |
+| § 5 Abs. 1, c) | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 5 Abs. 1, d) | 01.04.2008 | 01.08.2008 | geändert | - |
+| § 5 Abs. 1, d) | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 6 Abs. 1, a), 3. | 01.04.2008 | 01.08.2008 | geändert | - |
 | § 6 Abs. 1, b) | 01.04.2008 | 01.08.2008 | aufgehoben | - |
+| § 6 Abs. 1, c) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 6 Abs. 1, d) | 01.04.2008 | 01.08.2008 | geändert | - |
+| § 7 Abs. 1, a), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 7 Abs. 1, a), 4. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 7 Abs. 1, a), 5. | 06.06.2006 | 01.08.2006 | eingefügt | - |
 | § 7 Abs. 1, b) | 06.06.2006 | 01.08.2006 | geändert | - |
+| § 7 Abs. 1, b) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 7 Abs. 1, b), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 7 Abs. 1, c) | 06.06.2006 | 01.08.2006 | geändert | - |
+| § 7 Abs. 1, d) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 7 Abs. 1, e) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 7 Abs. 1, g), 2. | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 7 Abs. 1, g), 3. | 06.06.2006 | 01.08.2006 | eingefügt | - |
 | Titel 2.2.6. | 28.09.2010 | 01.01.2011 | eingefügt | - |
@@ -348,8 +485,7 @@ GS 99, 156
 [^1]: BGS 111.1.
 [^2]: BGS 122.11.
 [^3]: BGS 736.12.
-[^4]: BGS 733.11.
-[^5]: BGS 511.11.
-[^6]: BGS 434.54.
-[^7]: BGS 513.431.
-[^8]: GS 93, 734 (BGS 122.218).
+[^4]: BGS 511.11.
+[^5]: BGS 434.54.
+[^6]: BGS 513.431.
+[^7]: GS 93, 734 (BGS 122.218).
