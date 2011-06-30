@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "126.21"
 title: "Tarif der Verwaltungsgebühren"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/23176/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/23179/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5274"
 format: "pdf"
 ---
@@ -38,21 +38,22 @@ Fr.
 4.
 5.
 
-Concession ou autorisation d’utilisation
-du domaine public des eaux
+Concession ou autorisation d’utilisation du
+domaine public des eaux
 100–5000
 Concession de fouilles et d’exploitation de
 mines et carrières, gravières, exploitation
 de matériaux de cours d’eau
 100–5000
-Octroi ou renouvellement des diverses patentes prévues par
-la législation sur les établissements publics :
+Octroi ou renouvellement des diverses patentes prévues par la
+législation sur les établissements publics :
 a)...
 b)...
 c)...
 …
 Autorisations accordées aux communes et
 personnes morales de droit public placées
+sous la surveillance de l’Etat (autorisations
 1
 
 Emoluments administratifs – T
@@ -62,13 +63,7 @@ Fr.
 
 6.
 
-sous
-la
-surveillance
-de
-l’Etat
-(autorisations de financement ou à
-caractère financier)
+de financement ou à caractère financier)
 a)
 Examen et approbation de plans
 d’aménagement, d’alignement, des
@@ -123,6 +118,7 @@ par
 conduites
 de
 combustibles ou carburants liquides
+ou gazeux
 
 150–3500
 
@@ -138,6 +134,7 @@ combustibles ou carburants liquides
 
 50–3000
 
+500–5000
 2
 
 Emoluments administratifs – T
@@ -145,7 +142,12 @@ Emoluments administratifs – T
 126.21
 Fr.
 
-ou gazeux
+l)
+
+7.
+
+8.
+
 Décision en matière de gestion de
 déchets (autorisation d’aménager et
 d’exploiter
@@ -164,14 +166,11 @@ b)
 c)
 ...
 d)
-Inhumation dans un cimetière
-privé :
-religieux
-autres défunts
+…
 e)
-Exhumation
+…
 f)
-Concession pour cimetière privé
+…
 Autorisation concernant la propriété privée :
 a)
 Délégation du droit d’exproprier ou
@@ -197,21 +196,11 @@ construire, démolir, exploiter des
 matériaux). Examen et décision
 Pour le Service des constructions et
 de l’aménagement :
-
-500–5000
-
-l)
-
-7.
-
-8.
+– Emolument de base par dossier
+– Emolument en fonction du
+montant des travaux projetés,
 
 100–5 000
-
-30
-60
-100
-100–500
 
 100–500
 50–2000
@@ -219,6 +208,8 @@ l)
 50–1300
 
 50–1300
+
+80
 
 3
 
@@ -229,9 +220,6 @@ Fr.
 
 9.
 
-– Emolument de base par dossier
-– Emolument en fonction du
-montant des travaux projetés,
 • jusqu’à 2 000 000 de francs
 • de 2 000 000 à 5 000 000 de
 francs
@@ -268,10 +256,8 @@ i)
 Approbation
 de
 plans
-d’aménagements
-de
-forêts
-publiques ou privées
+d’aménagements de forêts publiques
+ou privées
 Autorisations diverses :
 a)
 Déclaration
@@ -287,8 +273,13 @@ d)
 e)
 Autorisation de pratiquer le prêt sur
 engagement du bétail
-
-80
+f)
+Approbation de statuts et de
+règlements
+ou
+de
+leurs
+modifications
 
 2‰
 1‰
@@ -304,6 +295,7 @@ engagement du bétail
 50–300
 
 100
+50–3000
 
 4
 
@@ -312,20 +304,12 @@ Emoluments administratifs – T
 126.21
 Fr.
 
-f)
-
 g)
 
 h)
 i)
 j)
 
-Approbation de statuts et de
-règlements
-ou
-de
-leurs
-modifications
 Reconnaissance
 d’exploitation
 agricole
@@ -337,15 +321,13 @@ d’exploitation
 et
 d’élevage
 ...
-...
-Autorisation d’exploitation d’un
-cimetière
-
-50–3000
+Autorisation d’accueillir des enfants
+en milieu d’accueil extrafamilial
+…
 
 150–250
 
-100–500
+50–500
 
 Naturalisation et renonciation à la nationalité
 10.
@@ -354,58 +336,10 @@ Naturalisation et renonciation à la nationalité
 ...
 Patentes
 12.
-Autorisation
-de
-pratique
-à
-titre
-indépendant de chiropraticien/ne, de
-médecin, de médecin dentiste, de médecin
-vétérinaire ou de pharmacien/ne
-Autorisation de pratique à titre dépendant
 12bis.
-de chiropraticien/ne, de médecin, de
-médecin dentiste, de médecin vétérinaire
-ou de pharmacien/ne
-Autorisation de pratique en qualité
 12ter.
-d’assistant/e
-des
-professions
-de
-chiropraticien/ne, de médecin, de médecin
-dentiste, de médecin vétérinaire ou de
-pharmacien/ne
 13.
-Autorisation
-de
-pratique
-à
-titre
-indépendant d’ambulancier/ière,
-audioprothésiste, bandagiste orthopédiste,
-diététicien/ne, droguiste, ergothérapeute,
-hygiéniste dentaire, infirmier/ière,
-logopédiste orthophoniste, masseur/euse
-médical/e,
-opticien/ne,
-ostéopathe,
-
-600
-
-100–200
-
-50–200
-
-5
-
-Emoluments administratifs – T
-
-126.21
-Fr.
-
 13bis.
-
 14.
 15.
 16.
@@ -413,21 +347,14 @@ Fr.
 18.
 19.
 
-physiothérapeute, podologue,
-psychologue-psychothérapeute,
-sagefemme, technicien/ne pour dentiste
-Autorisation
-de
-pratique
-à
-titre
-indépendant ou à titre dépendant pour un
-ou une professionnel/le de la santé déjà au
-bénéfice d’une autorisation de pratique
-dans un autre canton
-Autorisation de remplacement
-...
-...
+…
+…
+…
+…
+…
+…
+…
+…
 Nomination et octroi d’une patente de
 notaire
 Autorisation pour le stage de notaire
@@ -439,30 +366,8 @@ Légalisations
 Légalisation d’actes d’origine et d’état
 civil
 21.
-Légalisation
-d’actes
-notariés,
-procurations, déclarations, etc.
-Pour la copie, l’émolument est réduit de
-moitié
-Déclarations
-22.
-Etablissement d’un certificat de coutume,
-de nationalité, etc.
-23.
-Autres déclarations ou attestations des
-services administratifs ou de la
-Chancellerie d’Etat
-24.
-Préavis auprès d’autres autorités en faveur
-de communes, de paroisses et personnes
-morales de droit public placées sous la
-surveillance de l’Etat, ou de particuliers
-
-100–200
-
-0–600
-50–200
+Légalisation d’actes notariés, procurations,
+déclarations, etc.
 
 600
 100
@@ -471,43 +376,43 @@ surveillance de l’Etat, ou de particuliers
 
 5
 
-10–200
-
-50–200
-
-50–400
-
-50–1500
-
-6
-
-126.21
+5
 
 Emoluments administratifs – T
 
+126.21
 Fr.
 
+Pour la copie, l’émolument est réduit de
+moitié
+Déclarations
+22.
+Etablissement d’un certificat de coutume,
+de nationalité, etc.
+23.
+Autres déclarations ou attestations des
+services
+administratifs ou
+de la
+Chancellerie d’Etat
+24.
+Préavis auprès d’autres autorités en faveur
+de communes, de paroisses et personnes
+morales de droit public placées sous la
+surveillance de l’Etat, ou de particuliers
 25.
-
-26.
-
-27.
-
-28.
-
-29.
-30.
-
 Délivrance de copies et d’extraits de
 procès-verbaux, par page
 par copie (double)
 Photocopie, par page de format A4
+26.
 Démarches
 entreprises
 par
 l’administration cantonale en faveur de
 communes ou pour le service d’intérêts
 privés et consultations du même genre
+27.
 a)
 Remise de caisse d’une commune
 b)
@@ -529,17 +434,16 @@ Etablissement d’un avis de droit
 sollicité par une commune ou une
 association de communes
 (participation aux frais)
+28.
 Décision prise par le Conseil d’Etat, une
-Direction ou un service administratif dans
-l’intérêt d’une personne physique ou
-morale, ou d’une corporation de droit
-public en tenant compte des dépenses
-spéciales (frais d’études, d’inspections, de
-déplacements, d’impression, d’expédition,
-de ports, de téléphone, etc.)
-...
-Traduction officielle, par page
 
+10–200
+
+50–200
+
+50–400
+
+50–1500
 3–5
 1
 0.50
@@ -554,67 +458,81 @@ Traduction officielle, par page
 
 150–3500
 
-50–5000
-
-Surveillance des institutions de prévoyance et des fondations
-31.
-Ouverture du dossier
-32.
-Examen d’un acte de fondation, de statuts
-
-50–100
-
-50
-
-7
+6
 
 Emoluments administratifs – T
 
 126.21
 Fr.
 
-33.
-34.
-35.
-36.
-37.
-38.
-39.
-40.
+29.
+30.
 
+Direction ou un service administratif dans
+l’intérêt d’une personne physique ou
+morale, ou d’une corporation de droit
+public en tenant compte des dépenses
+spéciales (frais d’études, d’inspections, de
+déplacements, d’impression, d’expédition,
+de ports, de téléphone, etc.)
+...
+Traduction officielle, par page
+
+50–5000
+50–100
+
+Surveillance des institutions de prévoyance et des fondations
+31.
+Ouverture du dossier
+50
+32.
+Examen d’un acte de fondation, de statuts
 ou règlement, d’acte constitutif d’une
 institution de prévoyance
 50–500
+33.
 Examen des comptes, bilan et rapport
 50–2000
 annuel
+34.
 Enregistrement
 provisoire
 d’une
 institution de prévoyance
 150
+35.
 Enregistrement définitif
 150–2000
+36.
 Modification ou radiation d’une mention
 du registre
 100
+37.
 Extrait du registre
 30
+38.
 Affiliation d’office d’un employeur
 50–300
+39.
 Actes divers relatifs à la gestion ou à la
 liquidation, rappel
 50–2000
+40.
 Expertise comptable ou actuarielle
 prix facturé par
 l’expert
-
 Art. 2
 L’émolument qui varie du minimum au maximum est proposé,
-respectivement fixé par les Directions intéressées ou la Chancellerie
-d’Etat. Ces mêmes autorités peuvent réduire ou remettre les émoluments
-dans les cas prévus par le code de procédure et de juridiction
-administrative.
+respectivement fixé par les Directions intéressées ou la Chancellerie d’Etat.
+Ces mêmes autorités peuvent réduire ou remettre les émoluments dans les
+cas prévus par le code de procédure et de juridiction administrative.
+
+7
+
+Emoluments administratifs – T
+
+126.21
+
 Art. 3
 Les émoluments fixés par le présent tarif sont payés respectivement à la
 Chancellerie d’Etat, à la Préfecture, aux Services financiers ou à la
@@ -626,12 +544,6 @@ Une avance de frais peut être demandée au requérant conformément au
 code de procédure et de juridiction administrative.
 Art. 5
 Sont réservés les tarifs spéciaux des Directions.
-8
-
-Emoluments administratifs – T
-
-126.21
-
 Art. 6
 Le tarif des droits et émoluments administratifs du 24 décembre 1963 est
 abrogé.
@@ -639,4 +551,4 @@ Art. 7
 Le présent tarif qui entre immédiatement en vigueur, sera publié dans la
 Feuille officielle, inséré au Bulletin des lois et imprimé en livrets.
 
-9
+8

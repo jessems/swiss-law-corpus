@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "126.21"
 title: "Tarif der Verwaltungsgebühren"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/23176/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/23179/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5274"
 format: "pdf"
 ---
@@ -36,6 +36,7 @@ Fr.
 3.
 
 4.
+5.
 
 Wasserrechtskonzession
 oder
@@ -53,7 +54,8 @@ a) ...
 b) ...
 c) ...
 …
-
+Bewilligung an Gemeinden und juristische
+Personen des öffentlichen Rechts, die der
 1
 
 Verwaltungsgebühren – T
@@ -61,12 +63,8 @@ Verwaltungsgebühren – T
 126.21
 Fr.
 
-5.
-
 6.
 
-Bewilligung an Gemeinden und juristische
-Personen des öffentlichen Rechts, die der
 staatlichen Aufsicht unterstehen (Bewilligungen
 für Finanzierungen oder für Geschäfte mit
 Finanzcharakter)
@@ -122,6 +120,12 @@ Stellungnahme für die Erstellung oder
 den Betrieb von Rohrleitungsanlagen zur
 Beförderung flüssiger oder gasförmiger
 Brenn- oder Treibstoffe
+l)
+Entscheid zur Abfallbewirtschaftung
+(Bewilligung
+zum
+Erstellen
+und
 
 150–3500
 
@@ -145,17 +149,10 @@ Verwaltungsgebühren – T
 126.21
 Fr.
 
-l)
-
 7.
 
 8.
 
-Entscheid zur Abfallbewirtschaftung
-(Bewilligung
-zum
-Erstellen
-und
 Betreiben von Deponien, Betrieb von
 Entsorgungsanlagen,
 Transport
@@ -170,13 +167,11 @@ b)
 c)
 ...
 d)
-Bestattung in einem privaten Friedhof:
-Religiöse
-Private
+…
 e)
-Ausgrabung einer Leiche
+…
 f)
-Konzession für Privatfriedhof
+…
 Bewilligungen betreffend das Privateigentum:
 a)
 Übertragung des Enteignungsrechts oder
@@ -187,7 +182,9 @@ Entscheid über Einsprachen gegen die
 Enteignung
 c)
 Erstellung, Wiedererstellung und Umbau
-eines Gebäudes in ungesetzlicher
+eines Gebäudes
+in
+ungesetzlicher
 Entfernung
 von
 öffentlichen
@@ -196,7 +193,9 @@ d)
 Strassenpolizeiliche Bewilligung für eine
 dauernde oder zeitweilige Einrichtung
 e)
-Bewilligungsgesuch (Standort, Bau,
+Bewilligungsgesuch
+(Standort,
+Bau,
 Abbruch, Materialabbau), Prüfung und
 Entscheid
 Für das Bau- und Raumplanungsamt:
@@ -204,13 +203,11 @@ Für das Bau- und Raumplanungsamt:
 – Gebühr nach Betrag der projektierten
 Arbeiten:
 • bis 2 000 000 Franken
+• von 2 000 000 bis 5 000 000
+Franken
+• feste Gebühr für projektierte
 
 100–5 000
-
-30
-60
-100
-100–500
 
 100–500
 50–2000
@@ -221,6 +218,7 @@ Arbeiten:
 80
 
 2‰
+1‰
 
 3
 
@@ -229,13 +227,8 @@ Verwaltungsgebühren – T
 126.21
 Fr.
 
-•
-
 9.
 
-von 2 000 000 bis 5 000 000
-Franken
-• feste Gebühr für projektierte
 Arbeiten über 5 000 000 Franken
 Werden mehrere gleiche Projekte
 gleichzeitig unterbreitet, so wird die
@@ -283,11 +276,11 @@ Betriebe, Sömmerungsbetriebe, Betriebsund Tierhaltungsgemeinschaften
 h)
 ...
 i)
-...
+Bewilligung für die Aufnahme von
+Kindern in einer familienergänzenden
+Betreuungseinrichtung
 j)
-Bewilligung zum Betrieb eines Friedhofs
-
-1‰
+…
 
 7000
 
@@ -304,7 +297,8 @@ Bewilligung zum Betrieb eines Friedhofs
 
 150–250
 
-100–500
+50–500
+
 4
 
 Verwaltungsgebühren – T
@@ -319,77 +313,30 @@ Einbürgerung und Bürgerrechtsentlassung
 ...
 Patente
 12.
-Bewilligung zur selbständigen Ausübung des
-Arzt-, Zahnarzt-, Tierarzt-, Apotheker- oder
-Chiropraktorenberufs
-Bewilligung zur unselbständigen Ausübung des
-12bis.
-Arzt-, Zahnarzt-, Tierarzt-, Apotheker- oder
-Chiropraktorenberufs
-ter
-Bewilligung zur Ausübung des Arzt-, Zahnarzt12 .
-, Tierarzt-, Apotheker- oder Chiropraktorenberufs als Assistentin oder Assistent
-13.
-Bewilligung zur selbständigen Berufsausübung
-als Augenoptikerin/Augenoptiker, BandagistinOrthopädistin/Bandagist-Orthopädist,
-Dentalhygienikerin/Dentalhygieniker,
-Drogistin/Drogist,
-Ergotherapeutin/Ergotherapeut,
-Ernährungsberaterin/Ernährungsberater,
-Hebamme, Hörgeräte-Akustikerin/HörgeräteAkustiker, Krankenschwester/Krankenpfleger,
-Logopädin-Orthophonistin/LogopädeOrthophonist, medizinische
-Masseurin/medizinischer Masseur,
-Osteopathin/Osteopath,
-Physiotherapeutin/Physiotherapeut,
-Podologin/Podologe, PsychologinPsychotherapeutin/PsychologePsychotherapeut,
-Rettungssanitäterin/Rettungssanitäter,
-Zahntechnikerin/ Zahntechniker
+…
 bis
-Bewilligung
-zur
-selbständigen
-oder
-13 .
-unselbständigen
-Berufsausübung
-für
-Gesundheitsfachleute,
-die
-schon
-eine
-Bewilligung in einem anderen Kanton haben
-
-600
-
-100–200
-
-50–200
-
-100–200
-
-0–600
-5
-
-Verwaltungsgebühren – T
-
-126.21
-Fr.
-
+12 .
+…
+ter
+12 .
+…
+13.
+…
+13bis.
+…
 14.
+…
 15.
+...
 16.
+...
 17.
-18.
-19.
-
-Stellvertretungsbewilligung
-...
-...
 Ernennung zum Notar und Notariatspatent
+18.
 Bewilligung für ein Notariatspatent
 Erneuerung der Bewilligung
+19.
 Geometerpatent
-
 Beglaubigungen
 20.
 Beglaubigung
@@ -412,27 +359,6 @@ Bescheinigungen
 der
 Verwaltungsstellen
 oder der Staatskanzlei
-24.
-Gutachten
-gegenüber
-andern
-Behörden
-zugunsten von Gemeinden, Pfarreien und
-juristischen Personen des öffentlichen Rechts,
-die der staatlichen Aufsicht unterstehen, sowie
-von Privaten
-25.
-Ausfertigung von Abschriften und Auszügen
-von
-Protokollen, pro Seite
-Für Doppel, pro Seit
-Fotokopie, pro A-4-Seite
-26.
-Verrichtungen der kantonalen Verwaltung im
-Interesse von Gemeinden oder Privaten und
-Konsultationen ähnlicher Natur
-
-50–200
 
 600
 100
@@ -445,19 +371,18 @@ Konsultationen ähnlicher Natur
 50–200
 50–400
 
-50–1500
-3–5
-1
-0.50
-
-50–1500
-
-6
+5
 
 Verwaltungsgebühren – T
 
 126.21
 Fr.
+
+24.
+
+25.
+
+26.
 
 27.
 
@@ -466,12 +391,27 @@ Fr.
 29.
 30.
 
+Gutachten
+gegenüber
+andern
+Behörden
+zugunsten von Gemeinden, Pfarreien und
+juristischen Personen des öffentlichen Rechts,
+die der staatlichen Aufsicht unterstehen, sowie
+von Privaten
+Ausfertigung von Abschriften und Auszügen
+von
+Protokollen, pro Seite
+Für Doppel, pro Seit
+Fotokopie, pro A4-Seite
+Verrichtungen der kantonalen Verwaltung im
+Interesse von Gemeinden oder Privaten und
+Konsultationen ähnlicher Natur
 a)
-b)
-
 Übergabe einer Gemeindekasse
-Finanzplanung einer Gemeinde oder
-eines Gemeindeverbandes
+b)
+Finanzplanung einer Gemeinde oder eines
+Gemeindeverbandes
 c)
 Steuer- oder Buchführungsexpertisen
 d)
@@ -497,11 +437,16 @@ Berücksichtigung der besonderen Auslagen
 (Studien,
 Augenschein,
 Reisespesen,
-Drucklegung, Ausfertigung, Porti, Telefon
-usw.)
+Drucklegung, Ausfertigung, Porti, Telefon usw.)
 ...
 Amtliche Übersetzung, je Seite
 
+50–1500
+3–5
+1
+0.50
+
+50–1500
 200–3000
 200–6000
 200–50 000
@@ -512,8 +457,14 @@ Amtliche Übersetzung, je Seite
 150–3500
 
 50–5000
-
 50–100
+
+6
+
+Verwaltungsgebühren – T
+
+126.21
+Fr.
 
 Aufsicht über die Vorsorgeeinrichtungen und die Stiftungen
 31.
@@ -539,44 +490,30 @@ Definitive Registrierung
 150–2000
 36.
 Änderung oder Löschung eines Vermerks im
-
-7
-
-Verwaltungsgebühren – T
-
-126.21
-Fr.
-
-37.
-38.
-39.
-
-40.
-
 Register
 100
+37.
 Auszug aus dem Register
 30
+38.
 Mitgliedschaft von Amtes wegen eines
 Arbeitgebers
 50–300
-Diverse
-Verwaltungshandlungen
-die
-Verwaltung
-50–2000
+39.
+Diverse Verwaltungshandlungen die Verwaltung
 oder Liquidation betreffend, Mahnung
+50–2000
+40.
 Buchhaltungsoder
 versicherungs- vom
 mathematische Expertise
 Experten
 fakturierter
 Betrag
-
 Art. 2
 Die Gebühren mit Mindest- oder Höchstansatz werden von der Direktion
-oder von der Staatskanzlei vorgeschlagen, bzw. festgesetzt. Diese
-Behörden können die Gebühren in den Fällen, die im Gesetz über die
+oder von der Staatskanzlei vorgeschlagen, bzw. festgesetzt. Diese Behörden
+können die Gebühren in den Fällen, die im Gesetz über die
 Verwaltungsrechtspflege vorgesehen sind, ermässigen oder erlassen.
 Art. 3
 Die im gegenwärtigen Tarif festgesetzten Gebühren werden bei der
@@ -590,6 +527,13 @@ erstellen
 allvierteljährlich
 die
 Einnahmenausweise.
+
+7
+
+Verwaltungsgebühren – T
+
+126.21
+
 Art. 4
 Vom Gesuchsteller kann nach Massgabe des Gesetzes über die
 Verwaltungsrechtspflege ein Kostenvorschuss verlangt werden.
@@ -598,16 +542,9 @@ Die besondern Tarife der Direktionen bleiben vorbehalten.
 Art. 6
 Der Tarif der Verwaltungsabgaben und -gebühren vom 24. Dezember 1963
 ist aufgehoben.
-
-8
-
-Verwaltungsgebühren – T
-
-126.21
-
 Art. 7
 Dieser Tarif, der sofort in Kraft tritt, ist im Amtsblatt zu veröffentlichen, in
 die Amtliche Gesetzessammlung aufzunehmen und im Sonderdruck
 herauszugeben.
 
-9
+8
