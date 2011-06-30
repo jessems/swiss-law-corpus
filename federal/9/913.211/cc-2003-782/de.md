@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/782"
 title: "Verordnung des BLW vom 26. November 2003 über Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft (IBLV)"
 short: "IBLV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20080101-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLW
 über Investitionshilfen und soziale Begleitmassnahmen
 in der Landwirtschaft
 (IBLV)
-vom 26. November 2003 (Stand am 1. Januar 2008)
+vom 26. November 2003 (Stand am 1. Juli 2011)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf die Artikel 3 Absatz 2, 3a Absatz 2, 16a Absatz 3, 19 Absatz 4,
@@ -286,31 +286,30 @@ Landwirtschaft
 Anhang 19
 (Art. 1)
 
-Zuschläge und zusätzliche Faktoren für die Berechnung
-der Standardarbeitskräfte (SAK)
+Zusätzliche Faktoren für die Berechnung
+der Standardarbeitskräfte (SAK) für spezielle Betriebszweige
 Betriebszweig
 
 Einheit
 
-Zuschlag: Kartoffeln
-ha
-Zuschlag: Beeren, Heil- und Gewürzpflanzen
-ha
-Zuschlag: Rebbau mit eigener Kelterei
-ha
-Zuschlag: Christbaumkulturen
-ha
-Zuschlag: Gewächshaus mit festen Fundamenten ha
-Zuschlag: Hochtunnel oder Treibbeet
-ha
-Betriebseigener Wald
-ha
-Milchkühe auf Sömmerungsbetrieb
-Normalstoss (NS)
-Nutztiere auf Sömmerungsbetrieb
-Normalstoss (NS)
+SAK
+pro Einheit
 
-SAK pro Einheit
+A. Zuschläge für spezielle Betriebszweige zu den Faktoren nach Artikel 3
+Absatz 2 Landwirtschaftliche Begriffsverordnung vom 7. Dezember 199810:
+Kartoffeln
+Beeren, Heil- und Gewürzpflanzen
+Rebbau mit eigener Kelterei
+Christbaumkulturen
+Gewächshaus mit festen Fundamenten
+Hochtunnel oder Treibbeet
+
+ha
+ha
+ha
+ha
+ha
+ha
 
 0,045
 0,300
@@ -318,20 +317,51 @@ SAK pro Einheit
 0,045
 0,900
 0,450
+
+B. Weitere Faktoren für spezielle Betriebszweige:
+Betriebseigener Wald
+ha
+Milchkühe auf Sömmerungsbetrieb
+Normalstoss (NS)
+Nutztiere auf Sömmerungsbetrieb
+Normalstoss (NS)
+Pilzproduktion in Hochtunnel oder Gebäuden
+a (Produktionsfläche)
+Champignonproduktion in Gebäuden
+a (Produktionsfläche)
+Brüsselerproduktion in Gebäuden (Witloofzapfen) a (Produktionsfläche)
+Sprossenproduktion in Gebäuden
+a (Produktionsfläche)
+Produzierender Gartenbau: Gewächshaus
+ha
+mit festen Fundamenten und Hochtunnel
+für Pflanzen in Behältern (Topf)
+
 0,012
 0,015
 0,010
+0,060
+0,250
+0,250
+1,000
+2,400
 
 Auf Sömmerungsbetrieben können eigene und fremde Tiere nur dann angerechnet
-werden, wenn der zum Gewerbe gehörende Sömmerungsbetrieb auf eigene Rechnung und Gefahr bewirtschaftet wird.
-Für Kulturen des produzierenden Gartenbaus sind die SAK-Werte sinngemäss anwendbar.
-
+werden, wenn der zum Betrieb gehörende Sömmerungsbetrieb auf eigene Rechnung
+und Gefahr bewirtschaftet wird.
+Die Produktionsfläche innerhalb von Bauten bezieht sich auf den Flächenbedarf der
+Kulturen. Bei mehrstöckigen Produktionsanlagen wird die effektiv belegte Fläche
+berücksichtigt.
+Für Kulturen des produzierenden Gartenbaus im Freilandanbau sind die SAK-Faktoren nach Artikel 3 Absatz 2 der Landwirtschaftlichen Begriffsverordnung vom
+7. Dezember 1998 sowie die Zuschläge nach Buchstabe A sinngemäss anwendbar.
 9
+10
 
 6
 
-Fassung gemäss Ziff. II der V des BLW vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6201).
+Fassung gemäss Ziff. I Abs. 1 der V des BLW vom 25. Mai 2011, in Kraft seit 1. Juli
+2011 (AS 2011 2391).
+SR 910.91
 
 913.211
 
@@ -359,7 +389,7 @@ Gemeinde
 
 Kopfquote der
 direkten Bundessteuer in %
-des CH-∅
+des CH-
 Prozent der
 letzten 10 Jahre
 
@@ -500,9 +530,9 @@ Punkte
 
 Total Punkte (maximale Punktzahl = 39)
 Minimal notwendige Punktzahl für die Unterstützung eines Betriebes nach
-Artikel 80 Absatz 2 und 89 Absatz 2 LwG10
+Artikel 80 Absatz 2 und 89 Absatz 2 LwG11
 
-10
+11
 
 26
 
@@ -514,7 +544,7 @@ SR 910.1
 
 Landwirtschaft
 
-Anhang 311
+Anhang 312
 (Art. 3)
 
 Beitragsberechtigte Kosten für die
@@ -563,7 +593,7 @@ Geeignetes Material für Trag- und/oder Deckschicht nicht in Wegnähe vorhanden.
 Grosse technische Schwierigkeiten liegen vor, wenn mindestens drei der folgenden
 Kriterien erfüllt sind:
 
-11
+12
 
 8
 
@@ -595,7 +625,7 @@ Fassung gemäss Ziff. II der V des BLW vom 14. Nov. 2007, in Kraft seit 1. Jan. 
 
 Investitionshilfen und soziale Begleitmassnahmen
 
-Anhang 412
+Anhang 413
 (Art. 5)
 
 Abstufung der pauschalen Ansätze für Investitionshilfen
@@ -621,7 +651,7 @@ Pauschalen in Franken
 4,25–4,49
 4,50–4,74
 4,75–4,99
-≥5,00
+5,00
 
 90 000
 100 000
@@ -649,11 +679,13 @@ gewährt.
 Bei einer Übernahme eines Betriebes innerhalb einer anerkannten Betriebs- oder
 Betriebszweiggemeinschaft berechnet sich die Starthilfe im Verhältnis der Beteiligung des Betriebes an der Gemeinschaft.
 
-12
+13
+
 3
 
-Fassung gemäss Ziff. II der V des BLW vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6201).
+Fassung gemäss Ziff. II der V des BLW vom 14. Nov. 2007 (AS 2007 6201).
+Bereinigt gemäss Ziff. I Abs. 2 der V des BLW vom 25. Mai 2011, in Kraft seit
+1. Juli 2011 (AS 2011 2391).
 SR 910.91
 
 9
@@ -750,6 +782,8 @@ Sockelbetrag
 
 7 000
 
+Bau einzelner Elemente
+Stall
 Stall ohne BTS
 
 GVE
@@ -789,9 +823,6 @@ m2
 25,00
 
 35,00
-
-Bau einzelner Elemente
-Stall
 
 11
 
@@ -992,8 +1023,8 @@ Pro Milchkuh wird höchstens ein Mastschweineplatz unterstützt.
 
 Landwirtschaft
 
-V. Investitionskredite für Ökonomiegebäude für
-Schweine und Geflügel
+V. Investitionskredite für Ökonomiegebäude
+für Schweine und Geflügel
 Neubau von Stall, Futterlager und Hofdüngeranlage
 Tiergattung
 
@@ -1011,34 +1042,35 @@ Nachzucht und Eber
 
 GVE
 
-5 600
+5600
 
-6 600
+6600
 
-Mastschweine
+Mastschweine und
+abgesetzte Ferkel
 
 GVE
 
-2 700
+2700
 
-3 200
+3200
 
 Legehennen
 
 GVE
 
-4 050
+4050
 
-4 800
+4800
 
 Aufzucht- und Mastgeflügel
 sowie Truten
 
 GVE
 
-4 800
+4800
 
-5 700
+5700
 
 14
 
@@ -1126,13 +1158,16 @@ Landwirte.
 
 2 400
 
-NormalBodenverbesserungen im Sömmerungsgebiet:
-stoss (NS) mittlere Bestossung der beteiligten Betriebe.
+Normalstoss Bodenverbesserungen im Sömmerungsgebiet:
+(NS)
+mittlere Bestossung der beteiligten Betriebe.
 
 33 000
 
-Anschluss Wasser- und Elektrizitätsversorgungen im Berggebiet:
-Anzahl Anschlüsse, welche der Dimensionierung
-zu Grunde liegt.
+Anschluss
 
 16
+
+Wasser- und Elektrizitätsversorgungen im Berggebiet:
+Anzahl Anschlüsse, welche der Dimensionierung
+zu Grunde liegt.
