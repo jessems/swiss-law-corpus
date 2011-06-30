@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
 title: "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)"
 short: "RPG"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20080801-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 700
 
 (Raumplanungsgesetz, RPG)1
-vom 22. Juni 1979 (Stand am 1. August 2008)
+vom 22. Juni 1979 (Stand am 1. Juli 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 22quater und 34sexies der Bundesverfassung2,3
@@ -61,13 +61,13 @@ die Gesamtverteidigung zu gewährleisten.
 AS 1979 1573
 1
 Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 965 966; BBl 1994 III 1075).
+(AS 1996 965; BBl 1994 III 1075).
 2
 [AS 1969 1249, 1972 1481]. Den genannten Bestimmungen entsprechen heute die Art. 41,
 75, 108 und 147 der BV vom 18. April 1999 (SR 101).
 3
 Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 965 966; BBl 1994 III 1075).
+(AS 1996 965; BBl 1994 III 1075).
 4
 BBl 1978 I 1006
 
@@ -162,9 +162,10 @@ Bevölkerung gut erreichbar sein;
 
 c.
 
-nachteilige Auswirkungen auf die natürlichen Lebensgrundlagen, die Bevölkerung und die Wirtschaft vermieden oder gesamthaft gering gehalten werden.
+nachteilige Auswirkungen auf die natürlichen Lebensgrundlagen, die Bevölkerung und die Wirtschaft vermieden oder gesamthaft gering gehalten
+werden.
 
-Raumplanung – BG
+Raumplanung. BG
 
 Art. 4
 
@@ -175,9 +176,9 @@ Information und Mitwirkung
 1 Die mit Planungsaufgaben betrauten Behörden unterrichten die Bevölkerung über
 
 Ziele und Ablauf der Planungen nach diesem Gesetz.
-2 Sie sorgen dafür, dass die Bevölkerung bei Planungen in geeigneter Weise mitwir-
+2 Sie sorgen dafür, dass die Bevölkerung bei Planungen in geeigneter Weise mit-
 
-ken kann.
+wirken kann.
 3 Die Pläne nach diesem Gesetz sind öffentlich.
 
 Art. 5
@@ -257,7 +258,8 @@ Art. 8
 
 Mindestinhalt der Richtpläne
 
-Richtpläne zeigen mindestens
+1 Richtpläne zeigen mindestens
+
 a.
 
 wie die raumwirksamen Tätigkeiten im Hinblick auf die anzustrebende Entwicklung aufeinander abgestimmt werden;
@@ -265,6 +267,24 @@ wie die raumwirksamen Tätigkeiten im Hinblick auf die anzustrebende Entwicklung
 b.
 
 in welcher zeitlichen Folge und mit welchen Mitteln vorgesehen ist, die Aufgaben zu erfüllen.
+
+2 Sie bezeichnen die Gebiete, in denen besondere Massnahmen ergriffen werden
+
+müssen, um ein ausgewogenes Verhältnis zwischen Erst- und Zweitwohnungen
+sicherzustellen.5
+3 Die zu ergreifenden Massnahmen bezwecken insbesondere:
+
+a.
+
+eine Beschränkung der Zahl neuer Zweitwohnungen;
+
+b.
+
+die Förderung von Hotellerie und preisgünstigen Erstwohnungen;
+
+c.
+
+eine bessere Auslastung der Zweitwohnungen.6
 
 Art. 9
 
@@ -285,10 +305,31 @@ Zuständigkeit und Verfahren
 2 Sie regeln, wie die Gemeinden, andere Träger raumwirksamer Aufgaben sowie die
 
 beschwerdeberechtigten Umwelt-, Natur- und Heimatschutzorganisationen nach
-Artikel 55 des Umweltschutzgesetzes vom 7. Oktober 19835 und nach Artikel 12 des
-Bundesgesetzes vom 1. Juli 19666 über den Natur- und Heimatschutz beim Erarbeiten
-der Richtpläne mitwirken.7
+Artikel 55 des Umweltschutzgesetzes vom 7. Oktober 19837 und nach Artikel 12 des
+Bundesgesetzes vom 1. Juli 19668 über den Natur- und Heimatschutz beim Erarbeiten
+der Richtpläne mitwirken.9
+5
+6
+7
+8
+9
+
+4
+
+Eingefügt durch Ziff. I des BG vom 17. Dez. 2010, in Kraft seit 1. Juli 2011
+(AS 2011 2913; BBl 2007 5765).
+Eingefügt durch Ziff. I des BG vom 17. Dez. 2010, in Kraft seit 1. Juli 2011
+(AS 2011 2913; BBl 2007 5765).
+SR 814.01
+SR 451
+Fassung gemäss Ziff. II 2 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
+(AS 2007 2701; BBl 2005 5351 5391)
+
+Raumplanung. BG
+
 Art. 11
+
+700
 
 Genehmigung des Bundesrates
 
@@ -306,21 +347,6 @@ Bereinigung
 1 Kann der Bundesrat Richtpläne oder Teile davon nicht genehmigen, so ordnet er
 
 nach Anhören der Beteiligten eine Einigungsverhandlung an.
-5
-6
-7
-
-4
-
-SR 814.01
-SR 451
-Fassung gemäss Ziff. II 2 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
-(AS 2007 2701 2709; BBl 2005 5351 5391)
-
-Raumplanung – BG
-
-700
-
 2 Für die Dauer der Einigungsverhandlung verfügt er, dass nichts unternommen wird,
 
 was ihren Ausgang nachteilig beeinflussen könnte.
@@ -362,7 +388,13 @@ b.
 
 voraussichtlich innert 15 Jahren benötigt und erschlossen wird.
 
-Art. 168
+5
+
+700
+
+Landes-, Regional- und Ortsplanung
+
+Art. 1610
 
 Landwirtschaftszonen
 
@@ -379,22 +411,10 @@ b.
 im Gesamtinteresse landwirtschaftlich bewirtschaftet werden soll.
 
 2 Soweit möglich werden grössere zusammenhängende Flächen ausgeschieden.
-
-8
-
-Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
-(AS 2000 2042 2046; BBl 1996 III 513).
-
-5
-
-700
-
-Landes-, Regional- und Ortsplanung
-
 3 Die Kantone tragen in ihren Planungen den verschiedenen Funktionen der Land-
 
 wirtschaftszone angemessen Rechnung.
-Art. 16a9
+Art. 16a11
 
 Zonenkonforme Bauten und Anlagen in der Landwirtschaftszone
 
@@ -406,18 +426,39 @@ engere Umschreibung der Zonenkonformität im Rahmen von Artikel 16 Absatz 3.
 1bis Bauten und Anlagen, die zur Gewinnung von Energie aus Biomasse oder für damit
 im Zusammenhang stehende Kompostanlagen nötig sind, können auf einem Landwirtschaftsbetrieb als zonenkonform bewilligt werden, wenn die verarbeitete Biomasse einen engen Bezug zur Landwirtschaft sowie zum Standortbetrieb hat. Die
 Bewilligungen sind mit der Bedingung zu verbinden, dass die Bauten und Anlagen nur
-zum bewilligten Zweck verwendet werden dürfen. Der Bundesrat regelt die Einzelheiten.10
+zum bewilligten Zweck verwendet werden dürfen. Der Bundesrat regelt die Einzelheiten.12
 2 Bauten und Anlagen, die der inneren Aufstockung eines landwirtschaftlichen oder
 
-eines dem produzierenden Gartenbau zugehörigen Betriebs dienen, sind zonenkonform. Der Bundesrat regelt die Einzelheiten.11
+eines dem produzierenden Gartenbau zugehörigen Betriebs dienen, sind zonenkonform. Der Bundesrat regelt die Einzelheiten.13
 3 Bauten und Anlagen, die über eine innere Aufstockung hinausgehen, können als
 
 zonenkonform bewilligt werden, wenn sie in einem Gebiet der Landwirtschaftszone
 erstellt werden sollen, das vom Kanton in einem Planungsverfahren dafür freigegeben
 wird.
-Art. 16b12
 
-Benutzungsverbot und Beseitigung13
+10
+11
+12
+13
+
+6
+
+Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
+(AS 2000 2042; BBl 1996 III 513).
+Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
+(AS 2000 2042; BBl 1996 III 513).
+Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3637; BBl 2005 7097).
+Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3637; BBl 2005 7097).
+
+Raumplanung. BG
+
+Art. 16b14
+
+700
+
+Benutzungsverbot und Beseitigung15
 
 1Bauten und Anlagen, die nicht mehr zonenkonform verwendet werden und für die
 
@@ -427,35 +468,8 @@ können.
 2 Wurde die Bewilligung befristet oder mit einer auflösenden Bedingung erteilt, so
 
 sind die Bauten und Anlagen bei Wegfall der Bewilligung zu beseitigen, und der
-frühere Zustand ist wiederherzustellen.14
-
-9
-10
-11
-12
-13
-14
-
-6
-
-Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
-(AS 2000 2042 2046; BBl 1996 III 513).
-Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
-Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
-Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
-(AS 2000 2042 2046; BBl 1996 III 513).
-Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
-Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
-
-Raumplanung – BG
-
+frühere Zustand ist wiederherzustellen.16
 Art. 17
-
-700
 
 Schutzzonen
 
@@ -491,13 +505,34 @@ Weitere Zonen und Gebiete
 oder in denen eine bestimmte Nutzung erst später zugelassen wird.
 3 Das Waldareal ist durch die Forstgesetzgebung umschrieben und geschützt.
 
-Art. 18a15
+Art. 18a17
 
 Solaranlagen
 
 In Bau- und Landwirtschaftszonen sind sorgfältig in Dach- und Fassadenflächen
 integrierte Solaranlagen zu bewilligen, sofern keine Kultur- und Naturdenkmäler von
 kantonaler oder nationaler Bedeutung beeinträchtigt werden.
+
+14
+15
+16
+17
+
+Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
+(AS 2000 2042; BBl 1996 III 513).
+Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3637; BBl 2005 7097).
+Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3637; BBl 2005 7097).
+Eingefügt durch Ziff. II des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6095 6107; BBl 2006 6337).
+
+7
+
+700
+
+Landes-, Regional- und Ortsplanung
+
 Art. 19
 
 Erschliessung
@@ -508,30 +543,12 @@ besteht und die erforderlichen Wasser-, Energie- sowie Abwasserleitungen so nahe
 heranführen, dass ein Anschluss ohne erheblichen Aufwand möglich ist.
 2 Bauzonen werden durch das Gemeinwesen innerhalb der im Erschliessungspro-
 
-gramm vorgesehenen Frist erschlossen.16 Das kantonale Recht regelt die Beiträge der
+gramm vorgesehenen Frist erschlossen.18 Das kantonale Recht regelt die Beiträge der
 Grundeigentümer.
 3 Erschliesst das Gemeinwesen Bauzonen nicht fristgerecht, so ist den Grundeigen-
 
 tümern zu gestatten, ihr Land nach den vom Gemeinwesen genehmigten Plänen selber
-zu erschliessen oder die Erschliessung durch das Gemeinwesen nach den Bestimmungen des kantonalen Rechts zu bevorschussen.17
-
-15
-16
-17
-
-Eingefügt durch Ziff. II des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095 6107; BBl 2006 6337).
-Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. April 1996
-(AS 1996 965 966; BBl 1994 III 1075).
-Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. April 1996
-(AS 1996 965 966; BBl 1994 III 1075).
-
-7
-
-700
-
-Landes-, Regional- und Ortsplanung
-
+zu erschliessen oder die Erschliessung durch das Gemeinwesen nach den Bestimmungen des kantonalen Rechts zu bevorschussen.19
 Art. 20
 
 Landumlegung
@@ -573,16 +590,26 @@ Art. 23
 Ausnahmen innerhalb der Bauzonen
 
 Ausnahmen innerhalb der Bauzonen regelt das kantonale Recht.
-Art. 2418
+
+18
+19
+
+8
+
+Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. April 1996
+(AS 1996 965; BBl 1994 III 1075).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. April 1996
+(AS 1996 965; BBl 1994 III 1075).
+
+Raumplanung. BG
+
+Art. 2420
+
+700
 
 Ausnahmen für Bauten und Anlagen ausserhalb der Bauzonen
 
 Abweichend von Artikel 22 Absatz 2 Buchstabe a können Bewilligungen erteilt werden, Bauten und Anlagen zu errichten oder ihren Zweck zu ändern, wenn:
-
-18
-
-8
-
 a.
 
 der Zweck der Bauten und Anlagen einen Standort ausserhalb der Bauzonen
@@ -592,14 +619,7 @@ b.
 
 keine überwiegenden Interessen entgegenstehen.
 
-Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
-(AS 2000 2042 2046; BBl 1996 III 513).
-
-Raumplanung – BG
-
-Art. 24a19
-
-700
+Art. 24a21
 
 Zweckänderungen ohne bauliche Massnahmen ausserhalb
 der Bauzonen
@@ -620,53 +640,44 @@ sie nach keinem anderen Bundeserlass unzulässig ist.
 2 Die Ausnahmebewilligung ist unter dem Vorbehalt zu erteilen, dass bei veränderten
 
 Verhältnissen von Amtes wegen neu verfügt wird.
-Art. 24b20
+Art. 24b22
 
 Nichtlandwirtschaftliche Nebenbetriebe ausserhalb der Bauzonen
 
 1 Können landwirtschaftliche Gewerbe im Sinne des Bundesgesetzes vom 4. Oktober
 
-1991 21 über das bäuerliche Bodenrecht ohne ein Zusatzeinkommen nicht weiter
+1991 23 über das bäuerliche Bodenrecht ohne ein Zusatzeinkommen nicht weiter
 bestehen, so können bauliche Massnahmen zur Einrichtung eines betriebsnahen
-nichtlandwirtschaftlichen Nebenbetriebs in bestehenden Bauten und Anlagen bewilligt werden.22 Die Anforderung nach Artikel 24 Buchstabe a muss nicht erfüllt sein.
+nichtlandwirtschaftlichen Nebenbetriebs in bestehenden Bauten und Anlagen bewilligt werden.24 Die Anforderung nach Artikel 24 Buchstabe a muss nicht erfüllt sein.
 1bis Unabhängig vom Erfordernis eines Zusatzeinkommens können Nebenbetriebe mit
 einem engen sachlichen Bezug zum landwirtschaftlichen Gewerbe bewilligt werden;
 dafür können massvolle Erweiterungen zugelassen werden, sofern in den bestehenden
-Bauten und Anlagen kein oder zu wenig Raum zur Verfügung steht.23
+Bauten und Anlagen kein oder zu wenig Raum zur Verfügung steht.25
 1ter Bei temporären Betriebszentren können bauliche Massnahmen nur in den beste-
 
 henden Bauten und Anlagen und nur für gastwirtschaftliche Nebenbetriebe bewilligt
-werden.24
-1quater Um Wettbewerbsverzerrungen zu vermeiden, müssen nichtlandwirtschaftliche
-Nebenbetriebe den gleichen gesetzlichen Anforderungen und Rahmenbedingungen
-genügen wie Gewerbebetriebe in vergleichbaren Situationen in den Bauzonen.25
-2 Der Nebenbetrieb darf nur vom Bewirtschafter oder von der Bewirtschafterin des
-
-landwirtschaftlichen Gewerbes beziehungsweise von der Lebenspartnerin oder dem
-Lebenspartner geführt werden. Personal, das überwiegend oder ausschliesslich für den
-Nebenbetrieb tätig ist, darf nur für Nebenbetriebe nach Absatz 1bis angestellt werden.
-
-19
+werden.26
 20
 21
 22
 23
 24
 25
+26
 
+Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
+(AS 2000 2042; BBl 1996 III 513).
 Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
-(AS 2000 2042 2046; BBl 1996 III 513).
+(AS 2000 2042; BBl 1996 III 513).
 Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
-(AS 2000 2042 2046; BBl 1996 III 513).
+(AS 2000 2042; BBl 1996 III 513).
 SR 211.412.11
 Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
+(AS 2007 3637; BBl 2005 7097).
 Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
+(AS 2007 3637; BBl 2005 7097).
 Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
-Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
+(AS 2007 3637; BBl 2005 7097).
 
 9
 
@@ -674,17 +685,25 @@ Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
 
 Landes-, Regional- und Ortsplanung
 
+1quater Um Wettbewerbsverzerrungen zu vermeiden, müssen nichtlandwirtschaftliche
+Nebenbetriebe den gleichen gesetzlichen Anforderungen und Rahmenbedingungen
+genügen wie Gewerbebetriebe in vergleichbaren Situationen in den Bauzonen.27
+2 Der Nebenbetrieb darf nur vom Bewirtschafter oder von der Bewirtschafterin des
+
+landwirtschaftlichen Gewerbes beziehungsweise von der Lebenspartnerin oder dem
+Lebenspartner geführt werden. Personal, das überwiegend oder ausschliesslich für den
+Nebenbetrieb tätig ist, darf nur für Nebenbetriebe nach Absatz 1bis angestellt werden.
 In jedem Fall muss die in diesem Betriebsteil anfallende Arbeit zum überwiegenden
-Teil durch die Bewirtschafterfamilie geleistet werden.26
+Teil durch die Bewirtschafterfamilie geleistet werden.28
 3 Die Existenz des Nebenbetriebs ist im Grundbuch anzumerken.
 4 Nichtlandwirtschaftliche Nebenbetriebe bilden Bestandteile des landwirtschaftlichen Gewerbes und unterstehen dem Realteilungs- und Zerstückelungsverbot nach
-den Artikeln 58–60 des Bundesgesetzes vom 4. Oktober 199127 über das bäuerliche
+den Artikeln 58–60 des Bundesgesetzes vom 4. Oktober 199129 über das bäuerliche
 Bodenrecht.
 5 Die Bestimmungen des Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche
 
 Bodenrecht betreffend die nichtlandwirtschaftlichen Nebengewerbe finden auf die
 Nebenbetriebe keine Anwendung.
-Art. 24c28
+Art. 24c30
 
 Bestehende zonenwidrige Bauten und Anlagen ausserhalb
 der Bauzonen
@@ -696,52 +715,52 @@ nicht mehr zonenkonform sind, werden in ihrem Bestand grundsätzlich geschützt.
 
 erneuert, teilweise geändert, massvoll erweitert oder wiederaufgebaut werden, sofern
 sie rechtmässig erstellt oder geändert worden sind. In jedem Fall bleibt die Vereinbarkeit mit den wichtigen Anliegen der Raumplanung vorbehalten.
-Art. 24d29
+Art. 24d31
 
 Landwirtschaftsfremde Wohnnutzung, hobbymässige Tierhaltung und
-schützenswerte Bauten und Anlagen30
+schützenswerte Bauten und Anlagen32
 
 1 In landwirtschaftlichen Wohnbauten, die in ihrer Substanz erhalten sind, können
-landwirtschaftsfremde Wohnnutzungen zugelassen werden.31
-1bis Bauliche Massnahmen können zugelassen werden in unbewohnten Gebäuden oder
-Gebäudeteilen, wenn sie Bewohnern oder Bewohnerinnen einer nahe gelegenen
-Wohnbaute zur hobbymässigen Tierhaltung dienen und eine besonders tierfreundliche
-Haltung gewährleisten. Neue Aussenanlagen können zugelassen werden, soweit sie
-für eine tiergerechte Haltung notwendig sind. Der Bundesrat legt fest, in welchem
-Verhältnis die Änderungsmöglichkeiten nach diesem Absatz zu denjenigen nach
-Absatz 1 und nach Artikel 24c stehen.32
+landwirtschaftsfremde Wohnnutzungen zugelassen werden.33
 
-26
 27
 28
 29
 30
 31
 32
+33
 
 10
 
+Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3637; BBl 2005 7097).
 Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
+(AS 2007 3637; BBl 2005 7097).
 SR 211.412.11
 Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
-(AS 2000 2042 2046; BBl 1996 III 513).
+(AS 2000 2042; BBl 1996 III 513).
 Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
-(AS 2000 2042 2046; BBl 1996 III 513).
+(AS 2000 2042; BBl 1996 III 513).
 Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
+(AS 2007 3637; BBl 2005 7097).
 Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
-Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
+(AS 2007 3637; BBl 2005 7097).
 
-Raumplanung – BG
+Raumplanung. BG
 
 700
 
+1bis Bauliche Massnahmen können zugelassen werden in unbewohnten Gebäuden oder
+Gebäudeteilen, wenn sie Bewohnern oder Bewohnerinnen einer nahe gelegenen
+Wohnbaute zur hobbymässigen Tierhaltung dienen und eine besonders tierfreundliche
+Haltung gewährleisten. Neue Aussenanlagen können zugelassen werden, soweit sie
+für eine tiergerechte Haltung notwendig sind. Der Bundesrat legt fest, in welchem
+Verhältnis die Änderungsmöglichkeiten nach diesem Absatz zu denjenigen nach
+Absatz 1 und nach Artikel 24c stehen.34
 2 Die vollständige Zweckänderung von als schützenswert anerkannten Bauten und
 
-Anlagen kann zugelassen werden, wenn:33
+Anlagen kann zugelassen werden, wenn:35
 a.
 
 diese von der zuständigen Behörde unter Schutz gestellt worden sind; und
@@ -750,7 +769,7 @@ b.
 
 ihre dauernde Erhaltung nicht anders sichergestellt werden kann.
 
-3 Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn:34
+3 Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn:36
 
 a.
 
@@ -785,27 +804,22 @@ Kantonale Zuständigkeiten
 
 1 Die Kantone ordnen Zuständigkeiten und Verfahren.
 1bis Sie legen für alle Verfahren zur Errichtung, Änderung oder Zweckänderung von
-Bauten und Anlagen Fristen und deren Wirkungen fest.35
-2 Die zuständige kantonale Behörde entscheidet bei allen Bauvorhaben ausserhalb der
+Bauten und Anlagen Fristen und deren Wirkungen fest.37
 
-Bauzonen, ob sie zonenkonform sind oder ob für sie eine Ausnahmebewilligung erteilt
-werden kann.36
-
-33
 34
 35
-
 36
+37
 
+Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3637; BBl 2005 7097).
 Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
+(AS 2007 3637; BBl 2005 7097).
 Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
+(AS 2007 3637; BBl 2005 7097).
 Eingefügt durch Ziff. I des BG vom 6. Okt. 1995 (AS 1996 965; BBl 1994 III 1075).
 Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
-(AS 2000 2042 2046; BBl 1996 III 513).
-Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
-(AS 2000 2042 2046; BBl 1996 III 513).
+(AS 2000 2042; BBl 1996 III 513).
 
 11
 
@@ -813,7 +827,11 @@ Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
 
 Landes-, Regional- und Ortsplanung
 
-Art. 25a37
+2 Die zuständige kantonale Behörde entscheidet bei allen Bauvorhaben ausserhalb der
+
+Bauzonen, ob sie zonenkonform sind oder ob für sie eine Ausnahmebewilligung erteilt
+werden kann.38
+Art. 25a39
 
 Grundsätze der Koordination
 
@@ -864,7 +882,22 @@ Innerhalb der Planungszonen darf nichts unternommen werden, was die Nutzungsplan
 2 Planungszonen dürfen für längstens fünf Jahre bestimmt werden; das kantonale
 
 Recht kann eine Verlängerung vorsehen.
-Art. 27a38
+
+38
+39
+
+12
+
+Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
+(AS 2000 2042; BBl 1996 III 513).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 965; BBl 1994 III 1075).
+
+Raumplanung. BG
+
+Art. 27a40
+
+700
 
 Einschränkende Bestimmungen der Kantone zum Bauen ausserhalb
 der Bauzonen
@@ -872,22 +905,8 @@ der Bauzonen
 Auf dem Weg der kantonalen Gesetzgebung können einschränkende Bestimmungen
 erlassen werden zu den Artikeln 16a Absatz 2, 24b, 24c Absatz 2 und 24d.
 
-37
-38
-
-12
-
-Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 965 966; BBl 1994 III 1075).
-Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
-
-Raumplanung – BG
-
-700
-
 3. Titel: Bundesbeiträge
-Art. 2839
+Art. 2841
 Art. 29
 
 Beiträge an Entschädigungen für Schutzmassnahmen
@@ -912,7 +931,7 @@ Art. 32
 
 Fachstelle des Bundes
 
-Fachstelle des Bundes ist das Bundesamt für Raumentwicklung40.
+Fachstelle des Bundes ist das Bundesamt für Raumentwicklung42.
 
 5. Titel: Rechtsschutz
 Art. 33
@@ -924,22 +943,15 @@ Kantonales Recht
 
 Nutzungspläne, die sich auf dieses Gesetz und seine kantonalen und eidgenössischen
 Ausführungsbestimmungen stützen.
-3 Es gewährleistet
 
-a.41 die Legitimation mindestens im gleichen Umfang wie für die Beschwerde in
-öffentlich-rechtlichen Angelegenheiten an das Bundesgericht;
-b.
-
-39
 40
 41
+42
 
-die volle Überprüfung durch wenigstens eine Beschwerdebehörde.
-
+Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3637; BBl 2005 7097).
 Aufgehoben durch Ziff. I des BG vom 13. Dez. 2002 (AS 2003 1021; BBl 2002 6965).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 17. Mai 2000.
-Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 13
 
@@ -947,10 +959,18 @@ in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 Landes-, Regional- und Ortsplanung
 
-4 Für die Anfechtung von Verfügungen kantonaler Behörden, auf welche Artikel 25a
-Absatz 1 Anwendung findet, sind einheitliche Rechtsmittelinstanzen vorzusehen.42
+3 Es gewährleistet
 
-Art. 3443
+a.43 die Legitimation mindestens im gleichen Umfang wie für die Beschwerde in
+öffentlich-rechtlichen Angelegenheiten an das Bundesgericht;
+b.
+
+die volle Überprüfung durch wenigstens eine Beschwerdebehörde.
+
+4 Für die Anfechtung von Verfügungen kantonaler Behörden, auf welche Artikel 25a
+
+Absatz 1 Anwendung findet, sind einheitliche Rechtsmittelinstanzen vorzusehen.44
+Art. 3445
 
 Bundesrecht
 
@@ -970,67 +990,68 @@ die Zonenkonformität von Bauten und Anlagen ausserhalb der Bauzonen;
 
 c.
 
-Bewilligungen im Sinne der Artikel 24–24d und 37a.44
+Bewilligungen im Sinne der Artikel 24–24d und 37a.46
 
 6. Titel: Schlussbestimmungen
 Art. 35
 
-Fristen für Nutzungspläne45
+Fristen für Nutzungspläne47
 
 1 Die Kantone sorgen dafür, dass
 
 a.
 
-...46
+…48
 
 b.
 
 die Nutzungspläne rechtzeitig erstellt werden, spätestens jedoch acht Jahre
 nach Inkrafttreten dieses Gesetzes vorliegen.
 
-2 ...47
+2 …49
 3 Nutzungspläne, die beim Inkrafttreten dieses Gesetzes gültig sind, bleiben nach
 
-kantonalem Recht in Kraft bis zur Genehmigung durch die zuständige Behörde.48
-Art. 36
-
-Einführende Massnahmen der Kantone
-
-1 Die Kantone erlassen die für die Anwendung dieses Gesetzes nötigen Vorschriften.
-2 Solange das kantonale Recht keine anderen Behörden bezeichnet, sind die Kantons-
-
-regierungen ermächtigt, vorläufige Regelungen zu treffen, insbesondere Planungs-
-
-42
+kantonalem Recht in Kraft bis zur Genehmigung durch die zuständige Behörde.50
 43
 44
 45
 46
 47
 48
+49
+50
 
 14
 
-Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 965 966; BBl 1994 III 1075).
 Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 965; BBl 1994 III 1075).
+Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
+(AS 2007 3637; BBl 2005 7097).
 Fassung gemäss Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 Fassung gemäss Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 
-Raumplanung – BG
+Raumplanung. BG
+
+Art. 36
 
 700
 
-zonen (Art. 27) zu bestimmen und einschränkende Bestimmungen zum Bauen ausserhalb der Bauzonen (Art. 27a) zu erlassen.49
+Einführende Massnahmen der Kantone
+
+1 Die Kantone erlassen die für die Anwendung dieses Gesetzes nötigen Vorschriften.
+2 Solange das kantonale Recht keine anderen Behörden bezeichnet, sind die Kantons-
+
+regierungen ermächtigt, vorläufige Regelungen zu treffen, insbesondere Planungszonen (Art. 27) zu bestimmen und einschränkende Bestimmungen zum Bauen ausserhalb der Bauzonen (Art. 27a) zu erlassen.51
 3 Solange keine Bauzonen bestehen und das kantonale Recht nichts anderes vorsieht,
 
 gilt das weitgehend überbaute Gebiet als vorläufige Bauzone.
@@ -1048,7 +1069,7 @@ könnte.
 2 Sobald Nutzungspläne vorliegen, hebt der Bundesrat vorübergehende Nutzungs-
 
 zonen auf.
-Art. 37a50
+Art. 37a52
 
 Zonenfremde gewerbliche Bauten und Anlagen ausserhalb
 von Bauzonen
@@ -1056,7 +1077,7 @@ von Bauzonen
 Der Bundesrat regelt, unter welchen Voraussetzungen Zweckänderungen gewerblich
 genutzter Bauten und Anlagen zulässig sind, die vor dem 1. Januar 1980 erstellt wurden oder seither als Folge von Änderungen der Nutzungspläne zonenwidrig geworden
 sind.
-Art. 3851
+Art. 3853
 Art. 39
 
 Referendum und Inkrafttreten
@@ -1064,25 +1085,41 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 198052
+Datum des Inkrafttretens: 1. Januar 198054
 
-49
-50
 51
 52
+53
+54
 
 Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
+(AS 2007 3637; BBl 2005 7097).
 Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
-(AS 2000 2042 2046; BBl 1996 III 513).
+(AS 2000 2042; BBl 1996 III 513).
 Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 BRB vom 14. Nov. 1979 (AS 1979 1582)
 
 15
 
 700
 
+Landes-, Regional- und Ortsplanung
+
+Übergangsbestimmungen zur Änderung vom 17. Dezember 201055
+1 Die betroffenen Kantone passen ihre Richtpläne innerhalb einer Frist von drei Jahren
+
+nach dem Inkrafttreten dieser Änderung an deren Anforderungen an und sorgen dafür,
+dass die betroffenen Gemeinden innerhalb der gleichen Frist geeignete Massnahmen
+treffen, insbesondere die Festlegung jährlicher Kontingente, die Festlegung von
+Erstwohnanteilen, die Ausscheidung spezieller Nutzungszonen oder die Erhebung von
+Lenkungsabgaben.
+2 Nach Ablauf dieser Frist dürfen so lange keine Zweitwohnungen bewilligt werden,
+
+bis die Kantone und Gemeinden die nötigen Vorkehrungen getroffen haben.
+
+55
+
 16
 
-Landes-, Regional- und Ortsplanung
+AS 2011 2913; BBl 2007 5765
