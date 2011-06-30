@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.120"
 title: "Dekret über die Mittelschulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.120/versions/320/show_as_json"
+version: "2011-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.120/versions/1081/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1489"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Mittelschulen
 
 (Mittelschuldekret)
 
-Vom 20.10.2009 (Stand 01.08.2010)
+Vom 20.10.2009 (Stand 01.07.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -317,9 +317,7 @@ beschliesst:
 - b) Androhung der Wegweisung durch die Schulleitung,
 - c) Wegweisung aus der Schule durch das Departement Bildung, Kultur und Sport auf Antrag der Schulleitung.
 
-###### § 49 Rechtsmittel
-
-<sup>1</sup> Gegen Aufnahme-, Disziplinar- und Promotionsentscheide kann innert 30 Tagen seit der Zustellung beim Departement Bildung, Kultur und Sport Beschwerde geführt werden.
+###### § 49 \* …
 
 # 6. Schluss- und Übergangsbestimmungen
 
@@ -356,12 +354,14 @@ i.V. Ommerli
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 20.10.2009 | 01.08.2010 | Erlass | Erstfassung | 2010 S. 61 |
+| 01.03.2011 | 01.07.2011 | § 49 | aufgehoben | 2011/3-18 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.10.2009 | 01.08.2010 | Erstfassung | 2010 S. 61 |
+| § 49 | 01.03.2011 | 01.07.2011 | aufgehoben | 2011/3-18 |
 
 [^1]: SAR 401.100
 [^2]: Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV) vom 15. Februar 1995 (SR 413.11) und Verordnung des Bundesrats/Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen (MAR) vom 16. Januar / 15. Februar 1995 (SAR 400.710)
