@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "213.231"
 title: "Règlement d'application de l'ordonnance réglant le placement d'enfants à des fins d'entretien et en vue d'adoption"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/58922/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/58924/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11151"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ novembre
 2002
 
 Règlement d'application
-de l'ordonnance réglant le placement d'enfants
-à des fins d'entretien et en vue d'adoption (RAOPEE)
+de l'ordonnance réglant le placement d'enfants à des fins
+d'entretien et en vue d'adoption (RAOPEE)
 
 Etat au
 er
-1 janvier 2011
+1 juillet 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’article 316 du code civil suisse1);
@@ -56,14 +56,9 @@ l’application de la législation fédérale et cantonale réglant le placement
 d’enfants.
 2
 
-Le service des mineurs et des tutelles est l’autorité compétente (ci-après:
-l’autorité).
+Le service de protection de l'adulte et de la jeunesse est l’autorité compétente
+(ci-après: l’autorité).
 
-CHAPITRE 2
-Lieux de placement chez des particuliers
-Champ
-d’application et
-principes
 o
 
 FO 2002 N 8
@@ -76,11 +71,19 @@ RSN 211.1
 4)
 RSN 213.31
 5)
-Teneur selon A du 24 mai 2006 (FO 2006 N°39)
+Teneur selon A du 24 mai 2006 (FO 2006 N°39) et A du 22 juin 2011 (FO 2011 N° 27) avec
+er
+effet au 1 juillet 2011
 
 1
 
 213.231
+CHAPITRE 2
+Lieux de placement chez des particuliers
+Champ
+d’application et
+principes
+
 Art. 46) 1Les lieux de placement chez des particuliers, autres que les père et
 mère, ainsi que les conditions d’autorisation et de surveillance sont définis aux
 articles 4 à 12 de l’ordonnance.
@@ -134,11 +137,6 @@ aux membres d’une association.
 
 Les bâtiments abritant des camps et colonies de vacances ne sont pas
 soumis à autorisation.
-4
-
-Les institutions non soumises à autorisation, au sens du présent règlement,
-sont tenues de prendre toutes mesures utiles et nécessaires au respect et à la
-protection de l’enfant.
 
 6)
 7)
@@ -151,6 +149,11 @@ RSN 832.10
 RSN 820.22
 
 213.231
+4
+
+Les institutions non soumises à autorisation, au sens du présent règlement,
+sont tenues de prendre toutes mesures utiles et nécessaires au respect et à la
+protection de l’enfant.
 Surveillance
 
 Art. 7 1Les institutions soumises à autorisation font l’objet d’une surveillance
@@ -219,11 +222,6 @@ Le personnel doit correspondre en tout temps au taux d’encadrement.
 
 Les stagiaires, les apprenantes et les apprenants ne sont pas pris en compte
 pour déterminer le taux d’encadrement des enfants.
-5
-
-La direction de l’institution doit assurer selon les activités proposées un
-encadrement des enfants adapté à leur âge et à leur autonomie.
-Dérogations
 
 9)
 10)
@@ -234,9 +232,16 @@ Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
 3
 
 213.231
+5
+
+La direction de l’institution doit assurer selon les activités proposées un
+encadrement des enfants adapté à leur âge et à leur autonomie.
+Dérogations
+
 Art. 12 Exceptionnellement, et selon l’âge des enfants accueillis, l’autorité
 peut accorder des dérogations relatives au taux d’encadrement ou à l’espace
 intérieur prévu.
+
 Mesures de
 sécurité
 
@@ -294,10 +299,6 @@ Les titulaires d’un certificat fédéral de capacité d'assistant socio-éduca
 d'assistante socio-éducative (CFC ASE) sont intégrés au personnel
 d’encadrement des enfants.
 
-Section 4: Exigences spécifiques aux lieux d’accueil à temps d’ouverture
-restreint
-Définition
-
 11)
 
 4
@@ -305,8 +306,14 @@ Définition
 Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
 
 213.231
+Section 4: Exigences spécifiques aux lieux d’accueil à temps d’ouverture
+restreint
+
+Définition
+
 Art. 1912) Sont des lieux d’accueil à temps d’ouverture restreint les institutions
 qui ne sont pas ouvertes en continu.
+
 Concept
 institutionnel
 
@@ -371,19 +378,6 @@ d’autorisation
 
 Art. 29 Le retrait de l’autorisation est régi par l’ordonnance.
 
-Surveillance
-
-Art. 30
-
-1
-
-La surveillance s’exerce conformément à l’article 19 de l’ordonnance.
-
-2
-
-Le rapport est communiqué à la direction du lieu d’accueil concerné.
-
-Emolument
 12)
 
 Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
@@ -399,8 +393,23 @@ Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
 5
 
 213.231
+Surveillance
+
+Art. 30
+
+1
+
+La surveillance s’exerce conformément à l’article 19 de l’ordonnance.
+
+2
+
+Le rapport est communiqué à la direction du lieu d’accueil concerné.
+
+Emolument
+
 Art. 3117) Un émolument de 700 francs est perçu à chaque demande
 d’enquête sociale en vue d’adoption.
+
 Voies de droit
 
 Art. 3218) 1Les décisions de l’autorité peuvent faire l’objet d’un recours auprès
