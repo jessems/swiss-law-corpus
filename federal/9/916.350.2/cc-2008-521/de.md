@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Verordnung vom 25. Juni 2008 über die Zulagen und die Datenerfassung im Milchbereich (Milchpreisstützungsverordnung, MSV)"
 short: "MSV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20110101-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zulagen und die Datenerfassung im Milchbereich
 (Milchpreisstützungsverordnung, MSV)
-vom 25. Juni 2008 (Stand am 1. Januar 2011)
+vom 25. Juni 2008 (Stand am 1. Juli 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 28 Absatz 2, 38 Absatz 2, 39 Absatz 2, 43 Absatz 1 und 177
@@ -299,8 +299,7 @@ Gesuche und zur Auszahlung benötigt.
 
 c.
 
-Sie erstellt je Gesuchsperiode zuhanden jedes Gesuchstellers und jeder
-Gesuchstellerin eine detaillierte Abrechnung über die auszuzahlenden Zulagen.
+Sie erstellt je Gesuchsperiode zuhanden jedes Gesuchstellers und jeder Gesuchstellerin eine detaillierte Abrechnung über die auszuzahlenden Zulagen.
 
 d.
 
@@ -356,6 +355,9 @@ Landwirtschaft
 2 Es führt stichprobenweise Inspektionen durch, eröffnet bei Verdacht auf Wider-
 
 handlungen eine Untersuchung und verfügt Verwaltungsmassnahmen.13
+3 Es kontrolliert die Umsetzung von Artikel 36b LwG und verfügt in diesem Zusam-
+
+menhang die Verwaltungsmassnahmen.14
 Art. 15
 
 Aufhebung bisherigen Rechts
@@ -363,11 +365,11 @@ Aufhebung bisherigen Rechts
 Die folgenden Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 7. Dezember 199814 über Zulagen und Beihilfen im Milchbereich,
+Verordnung vom 7. Dezember 199815 über Zulagen und Beihilfen im Milchbereich,
 
 2.
 
-Verordnung des EVD vom 7. Dezember 199815 über die Höhe der Beihilfen
+Verordnung des EVD vom 7. Dezember 199816 über die Höhe der Beihilfen
 für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver.
 
 Art. 16
@@ -380,10 +382,13 @@ Inkrafttreten
 13
 14
 15
+16
 
 6
 
 Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2603).
+Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2411).
 [AS 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893,
 2007 1469 Anhang 4 Ziff. 57]
 [AS 1999 1220, 2002 1100, 2003 5495, 2004 4979, 2007 6433]
