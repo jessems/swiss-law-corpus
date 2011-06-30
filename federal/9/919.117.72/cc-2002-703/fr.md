@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordonnance du 30 octobre 2002 sur l'extension des mesures d'entraide des interprofessions et des organisations de producteurs (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)"
 short: "OIOP"
 lang: "fr"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20100301-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’extension des mesures d’entraide
 des interprofessions et des organisations de producteurs
 (Ordonnance sur les interprofessions
 et les organisations de producteurs, OIOP)
-du 30 octobre 2002 (Etat le 1er mars 2010)
+du 30 octobre 2002 (Etat le 1er juillet 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 9 et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -758,7 +758,8 @@ l’administration, dans le rapport annuel visé à l’art. 13.
 Nouvelle teneur selon le ch. II al. 2 de l’O du 23 nov. 2005 (RO 2005 5581). Mise à jour
 selon le ch. I de l'O du 12 sept. 2007 (RO 2007 4665), le ch. II de l'O du 14 nov. 2007
 (RO 2007 6465), le ch. I des O du 25 fév. 2009 (RO 2009 883), du 18 nov. 2009
-(RO 2009 5883) et du 17 fév. 2010, en vigueur depuis le 1er mars. 2010 (RO 2010 677).
+(RO 2009 5883), du 17 fév. 2010 (RO 2010 677) et du 25 mai 2011, en vigueur depuis le
+1er juillet 2011 (RO 2011 2417).
 
 Interprofessions et organisations de producteurs
 
@@ -1027,32 +1028,34 @@ Interprofessions et organisations de producteurs
 919.117.72
 
 F. …
-G. Organisation de producteurs Producteurs suisses de bétail bovin
-PSBB
-1. Montant des contributions
-Les non-membres doivent verser, pour chaque animal de l’espèce bovine détenu,
-une contribution annuelle de quatre francs à la Fédération des producteurs suisses de
+G. Organisation de producteurs Producteurs suisses
+de bétail bovin PSBB
+1. Montant de la contribution
+Les non-membres versent, pour chaque animal de l’espèce bovine détenu, une
+contribution de 1.50 fr. pour l’année 2011 à la Fédération des producteurs suisses de
 bétail bovin (PSBB), en tant qu’organisation de producteurs au sens de l’art. 2, al. 2.
 Est déterminant le nombre moyen d’animaux. Les non-membres sont libérés de
-l’obligation de payer des contributions lorsque la caisse cantonale des épizooties
-prélève une cotisation annuelle ordinaire supérieure à quatre francs par animal de
-l’espèce bovine et qu’elle prend à sa charge la contribution pour les non-membres.
+l’obligation de payer la contribution lorsque la caisse cantonale des épizooties
+prélève une cotisation annuelle ordinaire supérieure à 1.50 fr par animal de l’espèce
+bovine et le canton prend à sa charge la contribution requise.
 2. Utilisations des contributions
 Les contributions versées conformément au ch. 1 doivent être utilisées pour l’éradication de la diarrhée virale bovine (DVB). Au terme d’une année les moyens non
 utilisés peuvent être reportés sur l’année suivante pour les mêmes mesures.
-3. Transmission de données
-L’exploitant de la banque de données sur le trafic des animaux transmet sur demande aux PSBB les données suivantes:
+3. Transmission des données
+L’exploitant de la banque de données sur le trafic des animaux transmet sur
+demande aux PSBB les données suivantes:
 a.
 
 l’adresse des détenteurs de bétail bovin;
 
 b.
 
-le nombre moyen d’animaux de l’espèce bovine détenu par détenteur de bétail bovin.
+le nombre moyen d’animaux de l’espèce bovine détenu par détenteur de
+bétail bovin du 1er mai 2010 au 30 avril 2011.
 
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2010.
+31 décembre 2011.
 
 H. Interprofession du lait
 1. Montant des contributions
@@ -1096,9 +1099,6 @@ le 1er mai 2010 et le 31 août 2010.
 
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique:
-
-18
-
 a.
 
 à la contribution au sens du ch. 1, let. a, du 1er mai 2010 au 31 août 2010;
@@ -1106,3 +1106,54 @@ a.
 b.
 
 à la contribution au sens du ch. 1, let. b, jusqu’au 30 avril 2010.
+
+I. Interprofession de la vigne et des vins suisses IVVS
+1. Montant des contributions
+1.1 Les producteurs non-membres versent, par mètre carré de surface inscrit au
+cadastre viticole, une contribution annuelle de 0.455 centime à l’Interprofession de
+la vigne et des vins suisses IVVS en tant qu’interprofession au sens de l’art. 2, al. 2.
+Est déterminante la surface de l’année 2009 inscrite au cadastre viticole.
+1.2 Les encaveurs non-membres versent, par kilogramme de raisin encavé, une
+contribution annuelle de 0.55 centime à l’IVVS en tant qu’interprofession au sens de
+l’art. 2, al. 2. Est déterminante la déclaration d’encavage de l’année 2009 selon
+l’art. 29, al. 6, de l’ordonnance du 14 novembre 2007 sur le vin12.
+1.3 Les non-membres sont libérés de l’obligation de payer la contribution lorsque le
+canton, une interprofession ou une organisation cantonale perçoit des contributions
+en faveur de la promotion auprès de tous les acteurs et prend à sa charge la contribution requise des non-membres.
+1.4 L’IVVS peut déléguer la perception de la cotisation aux interprofessions cantonales et supra-cantonales membres de l’IVVS.
+1.5 Les producteurs qui cultivent une surface totale égale ou inférieur à 400 m2 et
+les encaveurs qui transforment un volume de raisin total inférieur ou égal à 500 kg
+sont exemptés du versement de la contribution selon les points 1.1 et 1.2.
+
+12
+
+18
+
+RS 916.140
+
+Interprofessions et organisations de producteurs
+
+919.117.72
+
+2. Mesure d’entraide
+La contribution requise conformément au ch. 1 ne peut être utilisée que pour la
+campagne de promotion des vins suisses 2011. Les moyens non utilisés au terme de
+l’année 2011 peuvent être reportés à compte nouveau pour financer les mêmes
+mesures.
+3. Transmission des données
+3.1 Les organes cantonaux en charge de la vitiviniculture et du contrôle de la vendange transmettent sur demande à l’IVVS ou aux interprofessions cantonales ou
+supra-cantonales membres de l’IVVS, les données concernant les surfaces et la
+quantité d’encavage par producteur ou par encaveur.
+3.2 Les organes cantonaux en charge de la vitiviniculture et du contrôle de la vendange transmettent sur demande à l’IVVS ou aux interprofessions cantonales ou
+supra-cantonales membres de l’IVVS, les adresses des producteurs et encaveurs.
+4. Durée de validité
+L’obligation des non-membres de payer des contributions s’applique jusqu’au
+31 décembre 2011.
+
+19
+
+919.117.72
+
+20
+
+Agriculture
