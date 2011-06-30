@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128579/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/128582/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "pdf"
 ---
@@ -29,13 +29,16 @@ c. als Direktion: die Direktionen des Regierungsrates und die Staatskanzlei.
 § 2. 1 Soweit keine besonderen gesetzlichen Vorschriften beste- Behörden
 hen, gelten das Personalgesetz2 und seine Ausführungsbestimmungen im Nebenamt
 auch für16
-a. die Mitglieder und Ersatzmitglieder der Bezirksräte,
-b. nicht vollamtliche Bezirksrichterinnen und Bezirksrichter sowie
+a.
+die Mitglieder und Ersatzmitglieder der Bezirksräte,
+b.
+nicht vollamtliche Bezirksrichterinnen und Bezirksrichter sowie
 Ersatzmitglieder der Bezirksgerichte,
-c. die Mitglieder des Bildungsrates und des Verkehrsrates,
-d. die Mitglieder des Handelsgerichts, die Beisitzenden der Arbeitsgerichte und der Mietgerichte sowie die Mitglieder und Ersatzmitglieder des Landwirtschaftsgerichts,
-e. die Ersatzmitglieder des Steuerrekursgerichts und die Mitglieder
-und Ersatzmitglieder des Baurekursgerichts.
+c.16, 17 die Mitglieder des Verkehrsrates,
+d.
+die Mitglieder des Handelsgerichts, die Beisitzenden der Arbeitsgerichte und der Mietgerichte sowie die Mitglieder und Ersatzmitglieder des Landwirtschaftsgerichts,
+e.
+die Ersatzmitglieder des Steuerrekursgerichts und die Mitglieder und Ersatzmitglieder des Baurekursgerichts.
 2 Die Bestimmungen des Personalgesetzes2 über die Beendigung
 des Arbeitsverhältnisses durch Kündigung sind nicht anwendbar.
 3 Das Personalgesetz2 und seine Ausführungserlasse gelten ferner
@@ -385,9 +388,8 @@ der betreffenden Behörde fest.16
 denten gemäss Lohnklasse 24 entlöhnt.
 2 Das Verwaltungsgericht legt die Höhe der besonderen Entschädigungen für Referententätigkeit, Teilnahme an Augenscheinen, schriftliche Fachberichte und für weitere besondere Leistungen sowie die
 jährlichen Zulagen für die Gerichtspräsidentin oder den Gerichtspräsidenten und die Gerichtsvizepräsidentin oder den Gerichtsvizepräsidenten fest.
-§ 32. 1 Die Mitglieder des Bildungsrates und des Verkehrsrates Bildungsrat,
-Verkehrsrat
-werden gemäss Lohnklasse 24 entlöhnt.16
+§ 32. 1 Die Mitglieder des Verkehrsrates werden gemäss Lohn- Verkehrsrat
+klasse 24 entlöhnt.16, 17
 2 Für jede Sitzung wird ihnen ausserdem das gleiche Taggeld wie
 den Mitgliedern der Kommissionen des Kantonsrates ausgerichtet,
 ausgenommen die Vertreterinnen oder Vertreter des Kantons im Verkehrsrat.
@@ -470,8 +472,7 @@ ihrem Aufgabenkreis gehört oder während der Arbeitszeit erfolgt. Die
 von Dritten ausgerichteten festen Vergütungen für die Abordnungen
 als Vertreterin oder Vertreter des Regierungsrates oder von Direktionen fallen in die Staatskasse.
 3 Der Regierungsrat und die obersten kantonalen Gerichte regeln
-für ihren Zuständigkeitsbereich die Taggelder und Vergütungen weiterer nebenamtlich beschäftigter Behördemitglieder sowie die Vergütung
-für andere nebenamtlich ausgeübte Funktionen.
+für ihren Zuständigkeitsbereich die Taggelder und Vergütungen weiterer nebenamtlich beschäftigter Behördenmitglieder sowie die Vergütung für andere nebenamtlich ausgeübte Funktionen.
 
 D. Teuerungszulagen, Reallohnerhöhung14, Familienzulagen11
 1. Teuerungszulagen
@@ -669,6 +670,8 @@ seit 1. Januar 2010.
 In Kraft seit 1. Januar 2011.
 16 Fassung gemäss RRB vom 3. November 2010 (OS 66, 322; ABl 2010, 2407). In
 Kraft seit 1. Januar 2011.
+17 Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In
+Kraft seit 1. Juli 2011.
 2
 
 1. 7. 11 - 73
