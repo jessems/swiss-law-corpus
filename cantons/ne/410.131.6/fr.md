@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131.6"
 title: "Règlement transitoire d'exécution de la loi fédérale concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT) en matière de formation scolaire spéciale"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/63328/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/63329/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12068"
 format: "pdf"
 ---
@@ -22,7 +22,8 @@ Confédération et les cantons (RPT) en matière de
 formation scolaire spéciale (REFOSCOS)
 
 Etat au
-1er avril 2008
+er
+1 juillet 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’arrêté fédéral concernant la réforme de la péréquation financière et de la
@@ -57,7 +58,9 @@ Art. 2 Les conditions d’octroi des prestations sont liées aux critères médi
 définis par l’ancien droit, ainsi qu’aux dispositions réglant le lieu de
 scolarisation des élèves.
 
-FO 2007 No 97
+o
+
+FO 2007 N 97
 1)
 RS 151.3
 2)
@@ -156,7 +159,7 @@ collaboration dans le domaine de la pédagogie spécialisée de la Conférence
 suisse des directeurs cantonaux de l’instruction publique (CDIP).
 2. En général
 
-Art. 5
+Art. 57)
 
 1
 
@@ -179,8 +182,9 @@ collaboration avec le centre de psychomotricité et les psychomotriciens;
 e) la coordination des mesures et des prestations d’éducation précoce
 spécialisée avec le service éducatif itinérant;
 f) la coordination avec les services partenaires, notamment le service médicopsychologique pour enfants et adolescents (SMPea), le service des
-établissements spécialisés (SES), le service des mineurs et tutelles (SMT),
-et le service de l’orientation scolaire et professionnelle (SOSP);
+institutions pour adultes et mineurs (SIAM), le service des mineurs et
+tutelles (SMT), et le service de l’orientation scolaire et professionnelle
+(SOSP);
 g) la conduite et la gestion de la structure spécialisée pour le soutien itinérant
 aux élèves sourds et malentendants;
 h) le lien fonctionnel avec le soutien itinérant pour les élèves malvoyants;
@@ -201,6 +205,15 @@ des rencontres intercantonales en lien avec l’enseignement spécialisé.
 
 Il représente l’Etat dans les conseils de fondation qui lui sont attribués.
 
+7)
+
+er
+
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+
+3
+
+410.131.6
 TITRE III
 Mesures pédago-thérapeutiques ambulatoires
 CHAPITRE PREMIER
@@ -212,9 +225,6 @@ Art. 6 Le présent titre régit les modalités d’octroi des traitements
 d’orthophonie et de psychomotricité, de l’éducation précoce spécialisée, ainsi
 que du soutien pédagogique spécialisé intégralement financés par le canton.
 
-3
-
-410.131.6
 CHAPITRE 2
 Organisation et procédure
 Section 1: Premiers bilans
@@ -240,7 +250,6 @@ Les demandes de premier bilan, qui émanent des parents ou de toute
 autre personne ou autorité en relation avec l’enfant, sont transmises
 directement au centre cantonal de psychomotricité ou à un prestataire reconnu
 par le canton.
-
 2
 
 Celui-ci procède aux examens nécessaires à l’établissement d’un premier
@@ -276,6 +285,10 @@ complémentaire
 Art. 12 1Lorsqu’il estime qu’un avis complémentaire de nature médicale est
 nécessaire, l’office en informe les représentants légaux de l’enfant, à charge
 pour ces derniers de requérir un tel avis auprès du spécialiste ad hoc.
+
+4
+
+410.131.6
 2
 
 L’office prend en charge les frais d’établissement des avis qui ne sont pas
@@ -291,9 +304,6 @@ Prise en charge
 Art. 14 Seuls les traitements entrepris après réception de la décision positive
 de l’office sont pris en charge par le canton.
 
-4
-
-410.131.6
 Recours
 
 Art. 15 1Les décisions rendues par l’office sont susceptibles de recours dans
@@ -301,7 +311,7 @@ un délai de trente jours.
 2
 
 Pour le reste, la procédure est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19797).
+administratives (LPJA), du 27 juin 19798).
 
 Section 3: Soutien pédagogique spécialisé pour les enfants sourds,
 malentendants, malvoyants ou atteints de graves troubles de l’élocution
@@ -340,6 +350,13 @@ b) le secteur "enfance et adolescence" du Centre régional d’apprentissages
 spécialisés Berne, Jura, Neuchâtel (CERAS); et
 c) le secteur "enfance et adolescence" de la fondation Les Perce-Neige.
 
+8)
+
+RSN 152.130
+
+5
+
+410.131.6
 CHAPITRE 2
 Organisation et procédure
 Section 1: Signalements et indications
@@ -357,14 +374,6 @@ l’office.
 
 Pour les enfants en âge préscolaire, le signalement est adressé directement à
 l’office, accompagné d’un rapport médical.
-
-7)
-
-RSN 152.130
-
-5
-
-410.131.6
 Indication
 1. Notion
 
@@ -419,8 +428,11 @@ Les modalités de recours sont régies par l’article 15 du présent règlement
 Section 3: Communication de données
 Communication de Art. 27 Lors du dépôt d’une demande de prise en charge pour une formation
 données
-
 professionnelle initiale auprès de l’office de l’assurance-invalidité compétent, le
+
+6
+
+410.131.6
 dossier de l’intéressé est transmis à cet office, ainsi que toutes les données
 nécessaires au traitement de la demande.
 
@@ -436,10 +448,6 @@ la culture et des sports (ci-après: le département), et composée des personne
 suivantes:
 a) un-e représentant-e par école spécialisée au sens de l’article 18;
 b) deux représentants des directions de l’enseignement obligatoire;
-
-6
-
-410.131.6
 c) un-e représentant-e de la filière 4 de l’ANMEA (Association neuchâteloise
 des maisons d’éducation pour enfants, adolescents et adultes);
 d) un-e représentant-e du service éducatif itinérant;
@@ -455,6 +463,7 @@ m) un membre de l’association neuchâteloise de pédiatrie;
 n) deux représentants des associations de parents siégeant au sein de la
 commission cantonale d’intégration scolaire;
 o) le-la chef-fe de l’office, qui en assure la présidence.
+
 Tâches
 
 Art. 29 La commission a pour tâches de prendre connaissance et d’examiner
@@ -482,6 +491,10 @@ son
 
 Art. 31 1La commission désigne les membres de son bureau, également
 présidé par le-la chef-fe d’office.
+
+7
+
+410.131.6
 2
 
 Le bureau, dont le nombre de membres est inférieur à celui de la commission,
@@ -507,9 +520,7 @@ Art. 33 1Les membres de la commission, du bureau et leurs invités sont tenus
 
 Les dispositions particulières applicables en matière de secret de fonction et
 de secret médical demeurent réservées.
-7
 
-410.131.6
 TITRE VI
 Dispositions financières
 CHAPITRE PREMIER
@@ -543,13 +554,22 @@ surveillance financière et pédagogique de l’office.
 Participation des
 parents
 
-Art. 378) 1Le montant de la participation équitable des parents aux frais de
+Art. 379) 1Le montant de la participation équitable des parents aux frais de
 pension d’un interne s’élève à 16 francs par jour, et à 8 francs par repas
 principal pour un externe.
 2
 
 En outre, lorsqu’un interne perçoit une allocation pour impotent (API) ainsi que
 la contribution aux frais de pension de la part de l’assurance-invalidité, les
+9)
+
+8
+
+er
+
+Teneur selon A du 2 avril 2008 (FO 2008 N° 20) avec effet rétroactif au 1 avril 2008
+
+410.131.6
 représentants légaux en versent l’intégralité à l’établissement qui l’accueille, au
 pro rata du nombre de jours de présence effectifs de l’enfant en internat.
 
@@ -568,49 +588,74 @@ transitoire
 Art. 39 L’office de l’assurance-invalidité assure le financement de la part des
 traitements effectués avant le 1er janvier 2008, le solde étant pris en charge par
 l’office.
-8)
 
-8
-
-Teneur selon A du 2 avril 2008 (FO 2008 N° 20) avec effet rétroactif au 1er avril 2008
-
-410.131.6
 Modification du
 droit antérieur
 
 Art. 40 1Le règlement d’organisation du Département de l’éducation, de la
-culture et des sports, du 18 octobre 20069), est modifié comme suit:
-Art. 4, al. 4 et 5, let. c10)
-Art. 5, al. 4, let. c (nouvelle)11)
-Art. 7a (nouveau)12)
+culture et des sports, du 18 octobre 200610), est modifié comme suit:
+Art. 4, al. 4 et 5, let. c11)
+Art. 5, al. 4, let. c (nouvelle)12)
+Art. 7a (nouveau)13)
 2
 
 Le règlement d’exécution de la loi sur l’aide financière aux établissements
-spécialisés pour enfants et adolescents du canton, du 29 mars 198913), est
+spécialisés pour enfants et adolescents du canton, du 29 mars 198914), est
 modifié comme suit:
-Article 3a (nouveau)14)
+Article 3a (nouveau)15)
 3
 
 Le règlement d’exécution de la loi sur les mesures en faveur des invalides, du
-29 mars 198915), est modifié comme suit:
-Article 4a (nouveau)16)
+29 mars 198916), est modifié comme suit:
+Article 4a (nouveau)17)
 4
 
-L’arrêté concernant l’orthophonie, du 2 février 200517), est modifié comme suit:
-Article premier18)
-Art. 219)
-Art. 3, note marginale (nouvelle)20)
-Art. 421)
+L’arrêté concernant l’orthophonie, du 2 février 200518), est modifié comme suit:
+Article premier19)
+Art. 220)
+Art. 3, note marginale (nouvelle)21)
+Art. 422)
 
+10)
+
+RSN 152.100.05
+Abrogés dans ledit R
+12)
+Texte inséré dans ledit R
+13)
+Texte inséré dans ledit R
+14)
+RSN 832.101
+15)
+Texte inséré dans ledit R
+16)
+RSN 820.221
+17)
+Texte inséré dans ledit R
+18)
+RSN 410.840
+19)
+Texte inséré dans ledit A
+20)
+Texte inséré dans ledit A
+21)
+Texte inséré dans ledit A
+22)
+Texte inséré dans ledit A
+11)
+
+9
+
+410.131.6
 5
 
 Le règlement concernant l’exercice des professions médicales et des autres
-professions de la santé, du 2 mars 199822), est modifié comme suit:
-Art. 41, al. 223)
+professions de la santé, du 2 mars 199823), est modifié comme suit:
+Art. 41, al. 224)
 Abrogation
 
 Art. 41 L’article 6 de l’arrêté fixant les modalités de subventionnement des
-dépenses scolaires (scolarité obligatoire), du 20 décembre 200024), est abrogé.
+dépenses scolaires (scolarité obligatoire), du 20 décembre 200025), est abrogé.
 
 Publication et
 entrée en vigueur
@@ -626,38 +671,12 @@ Le présent règlement entre en vigueur le 1er janvier 2008.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-9)
-
-RSN 152.100.05
-Abrogés dans ledit R
-11)
-Texte inséré dans ledit R
-12)
-Texte inséré dans ledit R
-13)
-RSN 832.101
-14)
-Texte inséré dans ledit R
-15)
-RSN 820.221
-16)
-Texte inséré dans ledit R
-17)
-RSN 410.840
-18)
-Texte inséré dans ledit A
-19)
-Texte inséré dans ledit A
-20)
-Texte inséré dans ledit A
-21)
-Texte inséré dans ledit A
-22)
-RSN 801.100
 23)
-Texte inséré dans ledit R
-24)
-RSN 410.106
-10)
 
-9
+RSN 801.100
+Texte inséré dans ledit R
+25)
+RSN 410.106
+24)
+
+10
