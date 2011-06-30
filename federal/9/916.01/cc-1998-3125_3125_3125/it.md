@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20110601-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 1° giugno 2011)
+del 7 dicembre 1998 (Stato 1° luglio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -1235,22 +1235,23 @@ dalla tariffa generale
 
 61
 
-Nuovo testo giusta il n. II dell’O del 17 nov. 1999 (RU 1999 3628). Aggiornato dal n. I
-dell’O del 13 dic. 1999 (RU 1999 3622), dal n. II, cpv. 1, dell’O del 1° nov. 2000
+Nuovo testo giusta il n. II dell’O del 17 nov. 1999 (RU 1999 3628). Aggiornato dal
+n. I dell’O del 13 dic. 1999 (RU 1999 3622), dal n. II cpv. 1 dell’O del 1° nov. 2000
 (RU 2000 2838), dal n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), dal n. I dell’O
 del 26 giu. 2002 (RU 2002 2506), dal n. 6 dell’all. all’O del 26 feb. 2003 (RU 2003 529),
-dal n. II cpv. 1 delle O del 26 nov. 2003 (RU 2003 5397), del 23 giu. 2004
-(RU 2004 3055), dal n. 5 dell’all. all’O del 22 dic. 2004 concernente la modifica della
-tariffa doganale allegata alla L sulla tariffa delle dogane e altri decreti in correlazione con
-l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasformati
+dal n. II cpv. 1 delle O del 26 nov. 2003 (RU 2003 5397), del 23 giu. 2004 (RU 2004
+3055), dal n. 5 dell’all. all’O del 22 dic. 2004 concernente la modifica della tariffa
+doganale allegata alla L sulla tariffa delle dogane e altri decreti in correlazione con l’Acc.
+del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasformati
 (RU 2005 503), dal n. I dell’O del 1° mar. 2006 (RU 2006 889), dal n. II cpv. 1 dell’O
 del 9 giu. 2006 (RU 2006 2507), dal n. II 11 dell’all. 4 all’O del 28 giu. 2006 (RU 2006
 2995), dal n. II cpv. 1 dell’O del 16 mag. 2007 (RU 2007 2327), dal n. III cpv. 1 dell’O
 del 14 nov. 2007 (RU 2007 6225), dal n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 2008
-3559), dal n. I dell’O del 6 mag. 2009 (RU 2009 2585), dai n. I delle O del DFE del 18
-giu. 2009 (RU 2009 3141), del 23 nov. 2010 (RU 2010 5539), del 23 mar. 2011 (RU 2011
-1209) e dal n. I dell’O dell’UFAG del 23 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011
-2333).
+3559), dal n. I dell’O del 6 mag. 2009 (RU 2009 2585), dai n. I delle O del DFE del 23
+nov. 2010 (RU 2010 5539), del 23 mar. 2011 (RU 2011 1209), dal n. I dell’O del 25 mag.
+2011 (RU 2011 2395), dal n. I dell’O del DFE del 21 giu. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2923) e dal n. I dell'O dell'UFAG del 21 giu. 2011, in vigore dal 1° lug. 2011
+(RU 20113159).
 
 19
 
@@ -1961,22 +1962,24 @@ lordi
 2081
 2082
 
-500.00
-500.00
+450.00
+300.00
 350.00
-350.00
-400.00
-400.00
+300.00
+300.00
+300.00
 0.00
 0.00
 170.00
 90.00
-70.00
-70.00
+40.00
+40.00
+
+[1]
 
 Testo complementare
 
-[1] In corsivo e grassetto le aliquote di dazio che divergono
+In corsivo e grassetto le aliquote di dazio che divergono
 dalla tariffa generale
 
 8. Disciplinamento del mercato: fiori recisi
@@ -2546,17 +2549,17 @@ di dazio
 
 6.00
 5.00
-2.00 *
+4.00 *
 4.85
-2.00 *
+4.00 *
 0.35
-0.10 *
-1.00 *
+0.30 *
+3.00 *
 4.85
-1.00 *
+3.00 *
 0.35
-0.10 *
-2.00 *
+0.30 *
+4.00 *
 4.85
 0.00
 0.00
@@ -2572,12 +2575,12 @@ di dazio
 45.90
 0.00
 0.00
-3.00 *
+3.00
 0.15
 0.95
 28.35
-3.00
-9.00
+7.00 *
+13.00 *
 3.00
 38.00
 38.00
@@ -2590,7 +2593,7 @@ di dazio
 10.35
 10.35
 10.35
-5.00 *
+7.00 *
 3.00
 5.00
 0.00
@@ -2654,51 +2657,51 @@ di dazio
 [1]
 
 6.00
-1.00 *
-0.20 *
-2.00 *
+3.00 *
+0.40 *
+4.00 *
 4.85
-1.00 *
+3.00 *
 1.25
-0.10 *
-1.00 *
+0.30 *
+3.00 *
 4.85
-1.00 *
+3.00 *
 0.35
-0.20 *
+0.40 *
 0.00
 0.00
 0.00
 0.00
 5.00
-3.00
-3.00
-4.00
-4.00 *
+7.00 *
+7.00 *
 8.00 *
+4.00
+8.00
 0.00
 43.00
 1.00
 0.95
 3.35
-0.10 *
+0.10
 0.95
 8.00
-6.00 *
-0.10
-7.00
-8.00
-8.00
-10.00
+10.00 *
+0.20 *
+11.00 *
+12.00 *
+12.00 *
+14.00 *
 1.00
-8.00
-10.00
-8.00
-14.00
+12.00 *
+14.00 *
+12.00 *
+18.00 *
 6.00
 2.00
-13.00
-0.00 *
+17.00 *
+0.00
 1.00
 0.00
 0.00
@@ -2765,26 +2768,26 @@ di dazio
 0.00
 1.00
 1.25
-0.20 *
-1.00 *
+0.40 *
+3.00 *
 4.85
-1.00 *
+3.00 *
 1.25
-0.10 *
-1.00 *
+0.30 *
+3.00 *
 4.85
-1.00 *
+3.00 *
 0.35
 0.00
 2.00
 2.00
 5.00
 0.00
-0.30
-0.30
-0.40
-0.25 *
-1.20 *
+0.70 *
+0.70 *
+0.80 *
+0.25
+1.20
 45.90
 0.85
 0.10
@@ -2793,8 +2796,8 @@ di dazio
 0.95
 0.00
 0.25
-0.60 *
-8.00
+1.00 *
+12.00 *
 3.00
 4.85
 4.85
@@ -2806,7 +2809,7 @@ di dazio
 10.35
 37.00
 10.35
-4.00 *
+4.00
 10.00
 11.00
 4.00
@@ -2873,17 +2876,17 @@ di dazio
 
 5.00
 1.00
-2.00 *
+4.00 *
 0.35
-0.10 *
-1.00 *
+0.30 *
+3.00 *
 4.85
-1.00 *
+3.00 *
 1.25
-0.10 *
-1.00 *
+0.30 *
+3.00 *
 4.85
-2.00 *
+4.00 *
 0.00
 0.00
 0.00
@@ -2892,7 +2895,7 @@ di dazio
 40.00
 55.00
 51.50
-1.85 *
+1.85
 42.00
 0.00
 0.25
@@ -2903,19 +2906,19 @@ di dazio
 0.00
 57.00
 0.95
-5.00
 9.00 *
-8.00
+13.00 *
+12.00 *
 6.00
 9.00
-10.00
-10.00
+14.00 *
+14.00 *
 12.00
-16.00 *
+16.00
 12.00
-7.00
-16.00 *
-4.00 *
+11.00 *
+16.00
+4.00
 12.00
 0.00
 0.00
@@ -3017,7 +3020,7 @@ di dazio
 57.15
 6.00
 0.10
-54.50 *
+60.35 *
 10.00
 0.10
 35.75
@@ -3138,7 +3141,7 @@ di dazio
 50.05
 0.10
 0.10
-46.80 *
+53.20 *
 0.10
 0.10
 28.65
@@ -3177,6 +3180,10 @@ di dazio
 
 Voce di
 tariffa
+
+Aliquota
+di dazio
+[1]
 
 1108.1420
 1108.1992
@@ -3349,10 +3356,6 @@ tariffa
 2102.2011
 2301.1019
 
-Aliquota
-di dazio
-[1]
-
 6.35
 10.35
 24.35
@@ -3389,7 +3392,7 @@ di dazio
 15.00
 7.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 0.00
@@ -3463,14 +3466,14 @@ Aliquota
 di dazio
 [1]
 
-4.00
+0.00 *
 0.00
 0.00
 1.00
 0.00
 2.00
 2.00
-162.90 *
+162.05 *
 13.00
 0.00
 
@@ -3519,10 +3522,10 @@ di dazio
 [1]
 
 8.00
-11.00
+9.00 *
 0.00
 0.00
-2.00 *
+2.00
 0.00
 3.10 *
 3.10 *
@@ -3640,22 +3643,41 @@ Importazione di prodotti agricoli
 14. Disciplinamento del mercato: cereali per l’alimentazione umana
 Voce di tariffa
 
-1001. 1032
+1001.
+1001.
+1002.
+1007.
+1008.
+
+1101.
+1102.
+
+1103.
+
+1104.
+
+1107.
+
+1201.
+1202.
+1202.
+
+1032
 9032
-1002. 0032
-1007. 0021
-1008. 1021
+0032
+0021
+1021
 2021
 9022
 9051
-1101. 0043
+0043
 0048
-1102. 1049
+1049
 2010
 9011
 9051
 9061
-1103. 1119
+1119
 1199
 1390
 1919
@@ -3666,7 +3688,7 @@ Voce di tariffa
 2019
 2029
 2099
-1104. 1290
+1290
 1919
 1929
 1992
@@ -3680,16 +3702,16 @@ Voce di tariffa
 2992
 2999
 3089
-1107. 1012
+1012
 1092
 1093
 2012
 2092
 2093
 2099
-1201. 0099
-1202. 1099
-1202. 2099
+0099
+1099
+2099
 
 Aliquota di
 dazio per
@@ -3699,52 +3721,52 @@ lordi
 (Fr.)
 
 1.00
-10.30
-10.30
-10.30
-10.30
-10.30
-10.30
-10.30
-46.70
-38.70
-38.70
+14.10
+14.10
+14.10
+14.10
+14.10
+14.10
+14.10
+53.90
+43.70
+43.70
 23.60
-38.70
+43.70
 25.60
-38.70
+43.70
 23.40
-38.70
+43.70
 25.00
-38.70
+43.70
 21.80
 26.10
-38.70
-38.70
-38.70
-38.70
-38.70
+43.70
+43.70
+43.70
+43.70
+43.70
 21.80
-38.70
+43.70
 25.90
-38.70
-38.70
+43.70
+43.70
 21.70
 26.90
-40.00
-38.70
-38.70
+45.40
+43.70
+43.70
 25.90
-38.70
-38.70
-38.70
-38.70
-38.70
-38.70
-38.70
-38.70
-38.70
-38.70
+43.70
+43.70
+43.70
+43.70
+43.70
+43.70
+43.70
+43.70
+43.70
+43.70
 –.10
 –.10
 –.10
@@ -3975,6 +3997,7 @@ Voce di tariffa
 2190
 2991
 2999
+1513 1190
 
 Aliquota di
 dazio per
@@ -4034,6 +4057,7 @@ Testo complementare
 134.05
 145.50
 156.95
+128.15
 
 35
 
@@ -4042,8 +4066,6 @@ Testo complementare
 Agricoltura
 
 Voce di tariffa
-
-1513
 
 1514
 
@@ -4055,7 +4077,6 @@ Voce di tariffa
 
 36
 
-1190
 1918
 1919
 1998
@@ -4106,6 +4127,9 @@ Voce di tariffa
 1093
 1098
 9020
+9063
+9068
+9071
 
 Aliquota di
 dazio per
@@ -4114,7 +4138,6 @@ lordi
 [1]
 (Fr.)
 
-128.15
 164.50
 175.95
 152.50
@@ -4165,6 +4188,9 @@ lordi
 82.65
 85.45
 1.00
+245.05
+244.40
+225.50
 
 Testo complementare
 
@@ -4174,9 +4200,6 @@ Importazione di prodotti agricoli
 
 Voce di tariffa
 
-9063
-9068
-9071
 9079
 9081
 9089
@@ -4192,9 +4215,6 @@ lordi
 
 Testo complementare
 
-245.05
-244.40
-225.50
 239.00
 204.20
 216.10
@@ -4372,13 +4392,11 @@ lordi
 
 2202. 9019
 9049
-
-430.00
-354.00
-
 2204. 2129
 2139
 
+430.00
+354.00
 300.00
 242.00
 
@@ -4405,7 +4423,6 @@ lordi
 Testo complementare
 
 (Fr.)
-(per hl)
 
 2149
 2150
@@ -4437,11 +4454,11 @@ preferenziale n. 115
 19. Preparazioni dei tipi utilizzati per l’alimentazione degli animali
 Voce di tariffa
 
+Testo complementare
+
 Aliquota di dazio
 per 100 kg lordi
 [1]
-
-Testo complementare
 (Fr.)
 
 2309. 1021
