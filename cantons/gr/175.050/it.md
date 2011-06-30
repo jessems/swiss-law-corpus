@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "175.050"
 title: "Gemeindegesetz des Kantons Graubünden"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49567/it"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/49569/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9354"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
 23 mag. 2006
-1.1.2011
+1.7.2011
 
 1
 
@@ -127,7 +127,7 @@ PGC 1999/2000, 939
 
 2
 
-1.1.2011
+1.7.2011
 
 Legge sui comuni
 
@@ -185,7 +185,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 4) Testo della nota marginale e delle lettere a ed e, nonché introduzione delle
 lettere i e k giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 2005/2006, 749; posti in vigore il 1° lug. 2006 con DG del 23 mag. 2006
-1.1.2011
+1.7.2011
 
 3
 
@@ -252,7 +252,7 @@ del 23 mag. 2006
 
 4
 
-1.1.2011
+1.7.2011
 
 Legge sui comuni
 
@@ -307,7 +307,7 @@ giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 6) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 7) CSC 150.100
-1.1.2011
+1.7.2011
 
 5
 
@@ -381,7 +381,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 6
 
-1.1.2011
+1.7.2011
 
 Legge sui comuni
 
@@ -432,7 +432,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 4) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
 
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
-1.1.2011
+1.7.2011
 
 7
 
@@ -496,7 +496,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 8
 
-1.1.2011
+1.7.2011
 
 Legge sui comuni
 
@@ -561,7 +561,7 @@ aventi diritto un'adeguata partecipazione alle spese.
 6) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 7) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
-1.1.2011
+1.7.2011
 
 9
 
@@ -630,7 +630,7 @@ comune patriziale o per i quali è necessario il consenso del comune patriziale 
 
 10
 
-1.1.2011
+1.7.2011
 
 Legge sui comuni
 
@@ -674,7 +674,7 @@ mune.
 5) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 6) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
-1.1.2011
+1.7.2011
 
 11
 
@@ -759,7 +759,7 @@ giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 
 12
 
-1.1.2011
+1.7.2011
 
 Legge sui comuni
 
@@ -808,7 +808,7 @@ giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 del 23 mag. 2006
 5) Introduzione
 
-1.1.2011
+1.7.2011
 
 13
 
@@ -871,7 +871,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 14
 
-1.1.2011
+1.7.2011
 
 Legge sui comuni
 
@@ -922,7 +922,7 @@ La corporazione e i comuni compartecipanti devono essere sentiti preventivamente
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 3) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
-1.1.2011
+1.7.2011
 
 15
 
@@ -1000,7 +1000,7 @@ del 23 mag. 2006
 
 16
 
-1.1.2011
+1.7.2011
 
 Legge sui comuni
 
@@ -1063,7 +1063,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 4) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 5) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
-1.1.2011
+1.7.2011
 
 17
 
@@ -1133,7 +1133,7 @@ del municipio (della sovrastanza). Esso(a) decide in prima istanza su ricorsi av
 
 18
 
-1.1.2011
+1.7.2011
 
 Legge sui comuni
 
@@ -1193,7 +1193,7 @@ stabilisca norme speciali.
 2006, FUC 3404; entrato in vigore il 1° gen. 2007
 5) Cfr. l'art. 40 cpv. 9 Cost., CSC 110.100
 
-1.1.2011
+1.7.2011
 
 19
 
@@ -1247,7 +1247,7 @@ menti e ai servizi, CSC 170.340, la competenza per l'approvazione dell'emanazion
 
 20
 
-1.1.2011
+1.7.2011
 
 Legge sui comuni
 
@@ -1300,7 +1300,7 @@ giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 2005/2006, 749; posta in vigore il 1° gen. 2006 con DG del 23 mag. 2006
 2) Introduzione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 2005/2006, 749; posta in vigore il 1° gen. 2006 con DG del 23 mag. 2006
-1.1.2011
+1.7.2011
 
 21
 
@@ -1374,7 +1374,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 22
 
-1.1.2011
+1.7.2011
 
 Legge sui comuni
 
@@ -1413,9 +1413,11 @@ Governo è definitiva.
 3
 Se i comuni non riescono a trovare un'intesa, il Governo decide definitivamente.
 Art. 92 7)
-Nel quadro di progetti e trattative su un'aggregazione di comuni è possi- 6. Consultazioni
-popolari
-bile procedere a consultazioni popolari.
+Nel quadro di progetti e trattative su un'aggregazione di comuni è 6. Consultazioni
+popolari e
+possibile procedere a consultazioni popolari e a votazioni con quorum.
+votazioni con
+quorum
 
 1) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 2) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
@@ -1430,9 +1432,9 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 6) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 2006, FUC 3404; entrato in vigore il 1° gen. 2007
-7) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
-posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
-1.1.2011
+7) Testo giusta DGC del 16 febbraio 2011; M del 26 ottobre 2010, 589; PGC
+2010/2011, 518; posto in vigore il 1° luglio 2011 con DG del 14 giugno 2011
+1.7.2011
 
 23
 
@@ -1501,7 +1503,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 24
 
-1.1.2011
+1.7.2011
 
 Legge sui comuni
 
@@ -1560,7 +1562,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG
 del 23 mag. 2006
 6) CSC 730.200
-1.1.2011
+1.7.2011
 
 25
 
@@ -1612,7 +1614,7 @@ PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 26
 
-1.1.2011
+1.7.2011
 
 Legge sui comuni
 
@@ -1668,7 +1670,7 @@ appartiene al comune politico.
 6) PDG, 137 (per la LICC vedi CSC 210.100)
 7) RC 1962, 186; (per la LEDP vedi CSC 150.100)
 
-1.1.2011
+1.7.2011
 
 27
 
@@ -1705,4 +1707,4 @@ AGS 2006, FUC 3404; entrata in vigore il 1° gen. 2007
 
 28
 
-1.1.2011
+1.7.2011

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "175.050"
 title: "Gemeindegesetz des Kantons Graubünden"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49567/rm"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/49569/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9354"
 format: "pdf"
 ---
@@ -41,9 +41,8 @@ Art. 3 4)
 Las vischnancas exequeschan las incumbensas che resultan per il bain- III. Incumbensas
 star public e che na vegnan betg ademplidas unicamain da la confederaziun u dal chantun. Ellas promovan il svilup cultural, social ed economic e
 relaschan las disposiziuns legalas necessarias.
-2
-En il rom da la collavuraziun intercommunala transcunfinala èn las
-vischnancas autorisadas da far – en chaussas localas – contracts cun visch1) M dals 28 da zercladur 1973, 121; PCG 1973/74, 221, 237, 246 (emprima lectu-
+
+1) M dals 28 da zercladur 1973, 121; PCG 1973/74, 221, 237, 246 (emprima lectu-
 
 ra), 489 (segunda lectura); cf. latiers l'art. 40 da la constituziun chantunala, DG
 110.100
@@ -56,23 +55,28 @@ fanadur 2006
 4) versiun ed integraziun da l'al. 2 tenor CCG dals 7 da december 2005; M dals 6
 da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da
 matg 2006 per il 1. da fanadur 2006
-1-1-2011
+1-7-2011
 
 1
 
 175.050
 
 Lescha da vischnancas
-nancas vischinas extrachantunalas ed estras. Quests contracts ston vegnir
+En il rom da la collavuraziun intercommunala transcunfinala èn las
+vischnancas autorisadas da far – en chaussas localas – contracts cun vischnancas vischinas extrachantunalas ed estras. Quests contracts ston vegnir
 communitgads a la regenza.
+
+2
+
 Art.
 
 3 )IV. Utilisaziun
+
 da terren public
 
-V. Pussanza
+4 )V. Pussanza
+
 penala
-4)
 
 4 1)
 
@@ -115,15 +119,15 @@ vigur il 1. da schaner 2011
 
 2
 
-1-1-2011
+1-7-2011
 
 Lescha da vischnancas
 
 175.050
 
 Art. 5a 1)
-Las indicaziuns davart las persunas e davart las funcziuns en questa lescha Egualitad da
-sa refereschan ad omaduas schlattainas uschenavant ch'i na resulta nagut las schlattainas
+Las indicaziuns davart las persunas e davart las funcziuns en questa lescha Egualitad da las
+sa refereschan ad omaduas schlattainas uschenavant ch'i na resulta nagut schlattainas
 auter or dal senn da questa lescha.
 
 II.
@@ -132,9 +136,9 @@ Organs communals
 
 Art. 6 2)
 1
-Las persunas cun dretg da votar furman en lur totalitad l'organ com- I. Disposiziuns
-munal suprem. Ellas exerciteschan lur dretgs en la radunanza communala generalas
-u – uschenavant che la constituziun communala prevesa quai – a l'urna.
+Las persunas cun dretg da votar furman en lur totalitad l'organ commu- I. Disposiziuns
+nal suprem. Ellas exerciteschan lur dretgs en la radunanza communala u – generalas
+uschenavant che la constituziun communala prevesa quai – a l'urna.
 2
 Ulteriurs organs communals ordinaris èn la suprastanza communala sco
 er la cumissiun da gestiun. Las vischnancas pon prevair ulteriurs organs
@@ -172,7 +176,7 @@ fanadur 2006
 4) versiun ed integraziun da l'al. 2 tenor CCG dals 7 da december 2005; M dals 6
 da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da
 matg 2006 per il 1. da fanadur 2006
-1-1-2011
+1-7-2011
 
 3
 
@@ -206,10 +210,7 @@ da la concessiun en il senn da la legislaziun davart il dretg da las
 auas 3);
 g) conceder expensas e spesas che n'èn betg previsas en il preventiv e
 che surpassan las cumpetenzas finanzialas d'auters organs;
-h) conceder emprests da daners, sche quai surpassa la cumpetenza
-finanziala da la suprastanza e sche l'utilisaziun da daners da fond
-confurm a l'intent na sa chatta betg entaifer il rom da l'autoritad
-cumpetenta;
+h) conceder emprests da daners, sche quai surpassa la cumpetenza finanziala da la suprastanza e sche l'utilisaziun da daners da fond confurm a l'intent na sa chatta betg entaifer il rom da l'autoritad cumpetenta;
 i) deliberar la furmaziun d'ina corporaziun da vischnancas u d'ina corporaziun regiunala u la participaziun ad ina tala;
 k) deliberar la fusiun cun autras vischnancas.
 
@@ -224,7 +225,7 @@ per construir ovras idraulicas, DG 810.100, e la OECG respectiva, DG 810.110
 
 4
 
-1-1-2011
+1-7-2011
 
 Lescha da vischnancas
 
@@ -245,7 +246,7 @@ c) conceder expensas che surpassan ina summa che sto vegnir fixada en
 il dretg communal;
 d) 3)dar e midar essenzialmain concessiuns per utilisar las auas, conceder auters dretgs d'utilisaziun speziala cun ina durada da passa 30
 onns sco er exequir il dretg da scadenza da la concessiun en il senn
-da la legislaziun davart il dretg da las auas 4);
+da la legislaziun davart il dretg da las auas. 4)
 e) deliberar la furmaziun d'ina corporaziun da vischnancas u d'ina corporaziun regiunala u la participaziun ad ina tala;
 f) deliberar la fusiun cun autras vischnancas.
 2
@@ -275,7 +276,7 @@ per construir ovras idraulicas, DG 810.100, e la OECG respectiva, DG 810.110
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
 6) DG 150.100
-1-1-2011
+1-7-2011
 
 5
 
@@ -342,7 +343,7 @@ fanadur 2006
 
 6
 
-1-1-2011
+1-7-2011
 
 Lescha da vischnancas
 
@@ -381,7 +382,6 @@ In emploià communal stabel na dastga betg appartegnair a l'autoritad, a IX. Inc
 la quala el è suttamess directamain. El po dentant vegnir convocà cun bilitad
 communals
 vusch consultativa a las tractativas.
-
 1) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
@@ -394,7 +394,7 @@ fanadur 2006
 5) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
-1-1-2011
+1-7-2011
 
 7
 
@@ -434,12 +434,11 @@ senn da l'artitgel 22.
 En il sectur da la giurisdicziun sa drizza la recusaziun tenor las
 disposiziuns da la lescha davart la giurisdicziun administrativa 4).
 
-XII. Responsabladad dals organs
-communals
-
 Art. 24
-La responsabladad dals organs communals per donns ch'els chaschunan
-exequind lur uffizi sa drizza tenor la lescha chantunala davart la responsabladad da las autoritads, dals funcziunaris e da las corporaziuns da dretg
+XII. Responsabla- La responsabladad dals organs communals per donns ch'els chaschunan
+dad dals organs
+exequind lur uffizi sa drizza tenor la lescha chantunala davart la responsacommunals
+bladad da las autoritads, dals funcziunaris e da las corporaziuns da dretg
 public 5).
 
 XIII. Protocols
@@ -447,7 +446,7 @@ XIII. Protocols
 
 Art. 25
 Per la radunanza communala, per la suprastanza communala e per mintga
-ulteriura autoritad communala ston vegnir fatgs protocols separads che infurmeschan almain davart ils conclus e davart ils resultats da las elec1) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
+ulteriura autoritad communala ston vegnir fatgs protocols separads che in1) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
@@ -461,13 +460,13 @@ vigur il 1. da schaner 2011
 
 8
 
-1-1-2011
+1-7-2011
 
 Lescha da vischnancas
 
 175.050
 
-ziuns. Ils protocols ston vegnir suttascrits dal protocollist e – suenter l'approvaziun – dal parsura.
+furmeschan almain davart ils conclus e davart ils resultats da las elecziuns. Ils protocols ston vegnir suttascrits dal protocollist e – suenter l'approvaziun – dal parsura.
 Art. 26
 1 1)
 Ils protocols da la radunanza communala e da las sesidas publicas dal 2. invista
@@ -504,13 +503,7 @@ ils princips renconuschids da l'economia da finanzas.
 2
 Tras amortisaziuns sistematicas sto il quint da facultad vegnir mess sin
 ina basa solida.
-Art. 30
-1
-A norma da las relaziuns localas serva la facultad d'utilisaziun da la IV. Facultad
-vischnanca a garantir il provediment da la populaziun cun laina e la culti- d'utilisaziun
-1. intent e dretg
-vaziun da las pastgiras tras ils manaschis agriculs.
-d'utilisaziun
+
 1) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
@@ -519,22 +512,30 @@ fanadur 2006
 5a
 3) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 5a
-1-1-2011
+1-7-2011
 
 9
 
 175.050
 
-Lescha da vischnancas
-Ils burgais communals che abitan en la vischnanca ed ils burgais svizzers
-ch'èn domiciliads en la vischnanca han ils medems dretgs d'utilisaziun.
-
-2
+IV. Facultad
+d'utilisaziun
+1. intent e dretg
+d'utilisaziun
 
 2. utilisaziun
 da las pastgiras
 en spezial
 
+Lescha da vischnancas
+
+Art. 30
+1
+A norma da las relaziuns localas serva la facultad d'utilisaziun da la
+vischnanca a garantir il provediment da la populaziun cun laina e la cultivaziun da las pastgiras tras ils manaschis agriculs.
+2
+Ils burgais communals che abitan en la vischnanca ed ils burgais svizzers
+ch'èn domiciliads en la vischnanca han ils medems dretgs d'utilisaziun.
 Art. 31
 Per l'utilisaziun da dretgs da pastgira è decisiv il dumber dals animals
 che l'usufructuari ha envernà cun il pavel racoltà sin il territori communal.
@@ -569,10 +570,6 @@ Bains immobigliars che appartegnan a la facultad d'utilisaziun da la
 vischnanca na duain betg vegnir alienads, sche quai restrenscha considerablamain la totalitad da las utilisaziuns publicas da medem gener.
 2
 Resalvadas da questa restricziun èn alienaziuns per ademplir incumbensas publicas u per realisar ovras d'interess public.
-3 7)
-Disposiziuns, per las qualas i basegna il consentiment da la vischnanca
-vischnanca burgaisa tenor l'artitgel 81 litera d, dastgan vegnir registradas
-en il register funsil pir 30 dis suenter ch'igl è vegnì dà il consentiment.
 1
 
 1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
@@ -587,30 +584,33 @@ en il register funsil pir 30 dis suenter ch'igl è vegnì dà il consentiment.
 5a
 5) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
 6) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
-7) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
-
-5a
 
 10
 
-1-1-2011
+1-7-2011
 
 Lescha da vischnancas
 
 175.050
 
+1)Disposiziuns, per las qualas i basegna il consentiment da la vischnanca
+burgaisa tenor l'artitgel 81 litera d, dastgan vegnir registradas en il register
+funsil pir 30 dis suenter ch'igl è vegnì dà il consentiment.
+
+3
+
 Art. 35
 La medema posiziun sco l'alienaziun ha la constituziun da dretgs da con- 6. dretgs d'utilisastrucziun e da funtauna sco er d'auters dretgs d'utilisaziun reals u persu- ziun permanents
 nals cun ina durada da 30 onns u passa.
 Art. 36
-1 1)
+1 2)
 Per constituir dretgs da pegn vi da la facultad d'utilisaziun da la visch- 7. impegnaziun
 nanca politica e da la vischnanca burgaisa basegni la permissiun da la regenza. La decisiun da la regenza è definitiva. Impegnaziuns senza permissiun èn nunvalaivlas.
 2
-Resalvadas restan las disposiziuns da la lescha federala davart la scussiun cunter vischnancas ed autras corporaziuns da dretg public chantunal 2).
+Resalvadas restan las disposiziuns da la lescha federala davart la scussiun cunter vischnancas ed autras corporaziuns da dretg public chantunal 3).
 Art.
 
-37 3)
+37 4)
 
 Art. 38
 1
@@ -620,7 +620,7 @@ retgav or da la vendita da terren; quest conto è per regla destinà per procu- 
 vendita da terren
 rar per ina cumpensaziun reala e per meglierar alps, pastgiras e manaschis
 da chasa.
-2 4)
+2 5)
 Meds finanzials che derivan d'alienaziuns da facultad d'utilisaziun da
 la vischnanca burgaisa u per ils quals i basegna il consentiment da la
 vischnanca burgaisa tenor l'artitgel 81 litera d, dastgan vegnir retratgs dal
@@ -631,90 +631,80 @@ vischnanca burgaisa.
 Il conto per il retgav or da la vendita da terren vegn administrà da la
 vischnanca politica.
 
-IV.
+1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 
-Lavur cumina, taglias ed autras taxas
-
-Art. 39
-1 5)
-La vischnanca cuvra ses basegn finanzial en spezial cun taglias, cun I. Princip
-retgavs da facultad sco er cun contribuziuns e cun taxas.
-1) versiun
-
-tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3309; entrà en vigur il 1. da schaner 2007
-2) CS 282.11
-3) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
-4) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 5a
+2) versiun
+
+tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 3309; entrà en vigur il 1. da schaner 2007
+3) CS 282.11
+4) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
 5) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 5a
-1-1-2011
+1-7-2011
 
 11
 
 175.050
 
 Lescha da vischnancas
-2 1)
+
+IV.
+I. Princip
+
+Art. 39
+1 1)
+La vischnanca cuvra ses basegn finanzial en spezial cun taglias, cun
+retgavs da facultad sco er cun contribuziuns e cun taxas.
+2 2)
 Las taglias ston vegnir fixadas uschia che las finanzas communalas restan a la lunga en equiliber. Prestaziuns spezialas ston – uschenavant che
 quai è pussaivel e raschunaivel – vegnir finanziadas tenor il princip dal
 chaschunader tras taxas causalas. Expensas dastgan vegnir fatgas mo
 uschenavant ch'ellas èn necessarias, economicas e supportablas.
 3
-... 2)
-4
 ... 3)
-
+4
+... 4)
 Art.
 
 2. regulaziun
 
-40 4)
+Lavur cumina, taglias ed autras taxas
+
+40 5)
 
 Art. 41
 1
 Igl è chaussa da la vischnanca d'introducir e da reglar la lavur cumina.
 2
-... 5)
+... 6)
 Art.
 
-42 6)
-
-Art.
-
-43 7)
+42 7)
 
 Art.
 
-44 8)
+43 8)
 
 Art.
 
-44a 9)
+44 9)
 
 Art.
 
-45 10)
-
-Art.
-
-46 11)
-
-Art.
-
-47 12)
+44a 10)
 
 1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 
 5a
-2) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
+2) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
+
+5a
 3) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
 4) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
 5) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
-6) abolì tenor l'art. 32 da la lescha davart las taglias communalas e davart las ta-
-
-glias da baselgia, DG 720.200; entrà en vigur il 1. da schaner 2009
+6) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
 7) abolì tenor l'art. 32 da la lescha davart las taglias communalas e davart las ta-
 
 glias da baselgia, DG 720.200; entrà en vigur il 1. da schaner 2009
@@ -724,19 +714,31 @@ glias da baselgia, DG 720.200; entrà en vigur il 1. da schaner 2009
 9) abolì tenor l'art. 32 da la lescha davart las taglias communalas e davart las ta-
 
 glias da baselgia, DG 720.200; entrà en vigur il 1. da schaner 2009
-10) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
-11) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
-12) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
+10) abolì tenor l'art. 32 da la lescha davart las taglias communalas e davart las ta-
+
+glias da baselgia, DG 720.200; entrà en vigur il 1. da schaner 2009
 
 12
 
-1-1-2011
+1-7-2011
 
 Lescha da vischnancas
 
 Art.
 
-48 1)
+45 1)
+
+Art.
+
+46 2)
+
+Art.
+
+47 3)
+
+Art.
+
+48 4)
 
 V.
 
@@ -745,96 +747,109 @@ Finanzas
 175.050
 
 Art. 49
-1 2)
+1 5)
 Las vischnancas èn obligadas da manar ina contabilitad davart tut lur Contabilitad
 e quint annual
 finanzas e da render quint mintga onn.
-2 3)
+2 6)
 La contabilitad vegn fatga tenor las normas renconuschidas per las finanzas publicas.
-3 4)
+3 7)
 Entaifer in onn suenter la finiziun da l'onn da gestiun ston vegnir tramess al departament il quint annual ch'è vegnì approvà da la radunanza
 communala u dal parlament communal ed il rapport da la cumissiun da
 gestiun.
 
-VI.
-
-Collavuraziun intercommunala
-
-Art. 50 5)
-1
-Per ademplir tschertas incumbensas pon vischnancas s'unir sco suonda:
-a) 7)sco corporaziun regiunala;
-b) 8)sco corporaziun da vischnancas;
-c) sco colliaziun da vischnancas senza persunalitad giuridica;
-d) sco instituziun communabla;
-e) sco colliaziun da vischnancas da dretg privat.
-
-6 )I. Princip,
-furmas e dretg
-applitgabel
-
 1) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
-2) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
-
-5a
-3) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
-
-PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
-fanadur 2006
-4) integraziun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005,
-997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il
-1. da fanadur 2006
+2) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
+3) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
+4) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
 5) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
+
 5a
 6) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
+
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
-7) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
-PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
-fanadur 2006
-8) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
-PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
-fanadur 2006
-1-1-2011
+7) integraziun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005,
+997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il
+1. da fanadur 2006
+1-7-2011
 
 13
 
 175.050
 
 Lescha da vischnancas
+
+VI.
+2 )I. Princip,
+furmas e dretg
+applitgabel
+
+Collavuraziun intercommunala
+
+Art. 50 1)
+1
+Per ademplir tschertas incumbensas pon vischnancas s'unir sco suonda:
+a) 3)sco corporaziun regiunala;
+b) 4)sco corporaziun da vischnancas;
+c) sco colliaziun da vischnancas senza persunalitad giuridica;
+d) sco instituziun communabla;
+e) sco colliaziun da vischnancas da dretg privat.
+2
 Las vischnancas pon delegar tschertas incumbensas al circul.
-1)Incumbensas d'impurtanza regiunala ston vegnir ademplidas d'ina corporaziun regiunala.
-4 2)
+3 5)
+Incumbensas d'impurtanza regiunala ston vegnir ademplidas d'ina corporaziun regiunala.
+4 6)
 En il rom da lur agen champ da cumpetenza pon ultra da quai s'unir
 vischnancas burgaisas tranter ellas u cun vischnancas politicas.
 5
 Las prescripziuns da questa lescha vegnan applitgadas confurm al senn
 per las furmas da las colliaziuns da vischnancas.
-2
-3
 
-II. Colliaziuns
+1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
+
+5a
+2) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
+
+PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
+fanadur 2006
+3) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
+PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
+fanadur 2006
+4) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
+PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
+fanadur 2006
+5) integraziun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005,
+997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il
+1. da fanadur 2006
+6) nova numeraziun dals al. 4 e 5 tenor CCG dals 7 da december 2005; M dals 6
+da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da
+matg 2006 per il 1. da fanadur 2006
+
+14
+
+1-7-2011
+
+Lescha da vischnancas
+
+175.050
+
+Art. 51 1)
+1
+Corporaziuns regiunalas e corporaziuns da vischnancas èn corporaziuns II. Colliaziuns
 da vischnancas
-cun persunalitad
-giuridica
-1. disposiziuns
-communablas
-a) noziun
-e furmaziun
-
-b) statuts
-
-Art. 51 3)
-1
-Corporaziuns regiunalas e corporaziuns da vischnancas èn corporaziuns
 da dretg public.
-2 4)
-Ellas survegnan la persunalitad giuridica cun l'approvaziun da la
-regenza, suenter che las vischnancas commembras han acceptà ils statuts.
-Er tut las midadas posteriuras ston vegnir approvadas da la regenza. La
+cun persunalitad
+2 2)
+Ellas survegnan la persunalitad giuridica cun l'approvaziun da la giuridica
+1. disposiziuns
+regenza, suenter che las vischnancas commembras han acceptà ils statuts. communablas
+Er tut las midadas posteriuras ston vegnir approvadas da la regenza. La a) noziun
+e furmaziun
 decisiun da la regenza è definitiva.
-Art. 52 5)
+Art. 52 3)
 1
+b) statuts
 Ils statuts cuntegnan disposiziuns davart:
 a) il num, la sedia e l'intent da la corporaziun;
 b) ils organs necessaris e lur cumpetenzas;
@@ -846,34 +861,7 @@ spezial da natira finanziala per fixar il preventiv ed il quint sco er per
 controllar tals;
 f) la finanziaziun da las incumbensas, en spezial tras las prestaziuns che
 ston vegnir furnidas da las vischnancas;
-
-1) integraziun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005,
-
-997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il
-1. da fanadur 2006
-2) nova numeraziun dals al. 4 e 5 tenor CCG dals 7 da december 2005; M dals 6
-da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da
-matg 2006 per il 1. da fanadur 2006
-3) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
-PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
-fanadur 2006
-4) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3309; entrà en vigur il 1. da schaner 2007
-5) versiun ed integraziun da l'al. 2 tenor CCG dals 7 da december 2005; M dals 6
-da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da
-matg 2006 per il 1. da fanadur 2006
-
-14
-
-1-1-2011
-
-Lescha da vischnancas
-
-175.050
-
-g)
-
-la participaziun e l'extrada da vischnancas sco er la procedura per
+g) la participaziun e l'extrada da vischnancas sco er la procedura per
 constatar dretgs ed obligaziuns d'ina vischnanca extranta envers la
 corporaziun;
 h) la responsabladad per obligaziuns da la corporaziun;
@@ -885,13 +873,31 @@ cunter conclus da la radunanza regiunala u da la radunanza da delegads, en spezi
 2
 Ils statuts pon dal rest cuntegnair ulteriuras prescripziuns che servan ad
 ademplir l'intent da la corporaziun.
+
+1) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
+
+PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
+fanadur 2006
+2) versiun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 2006, 3309; entrà en vigur il 1. da schaner 2007
+3) versiun ed integraziun da l'al. 2 tenor CCG dals 7 da december 2005; M dals 6
+da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da
+matg 2006 per il 1. da fanadur 2006
+1-7-2011
+
+15
+
+175.050
+
+Lescha da vischnancas
+
 Art. 53 1)
 1
-Las suandantas cumpetenzas na dastgan betg vegnir privadas da la totali- c) cumpetenzas
-intransmissiblas
+c) cumpetenzas
+Las suandantas cumpetenzas na dastgan betg vegnir privadas da la totaliintransmissiblas
 tad da las persunas cun dretg da votar:
 da las persunas
-a) relaschar ils statuts, sche quai basegna il consentiment da tut las cun dretg da votar
+cun dretg da votar a) relaschar ils statuts, sche quai basegna il consentiment da tut las
 vischnancas;
 b) midar ils statuts. Per quest intent èsi necessari – areguard l'intent ed
 areguard las incumbensas da la corporaziun – che tut las vischnancas
@@ -904,11 +910,26 @@ d'auters organs. En quest connex pon ils statuts er prevair il referendum facult
 Relaschs sin il stgalim da lescha ston vegnir suttamess almain al referendum facultativ.
 3
 Per auters relaschs e conclus pon ils statuts prevair in'autra procedura.
+
+d) posiziun
+giuridica
+
+e) disposiziun
+da participaziun
+
 Art. 54 2)
 1
-En la dimensiun da lur incumbensas entran las corporaziuns regiunalas e d) posiziun
-las corporaziuns da vischnancas en la posiziun dal chantun u dal circul re- giuridica
-spectivamain da las vischnancas associadas ed han lur dretgs e lur obliga-
+En la dimensiun da lur incumbensas entran las corporaziuns regiunalas e
+las corporaziuns da vischnancas en la posiziun dal chantun u dal circul respectivamain da las vischnancas associadas ed han lur dretgs e lur obligaziuns en quest sectur, inclusiv il dretg d'incassar taxas e contribuziuns e da
+pretender eventualas subvenziuns.
+2
+Ellas relaschan ils decrets generals abstracts ch'èn necessaris per ademplir las incumbensas e fan ils contracts necessaris.
+Art. 55 3)
+Sche la soluziun da las incumbensas publicas ch'èn delegadas ad ina corporaziun regiunala u ad ina corporaziun da vischnancas è mo pussaivla,
+sche er vischnancas coopereschan che na fan betg part da questa corporaziun, po la regenza ordinar lur participaziun, premess che dus terzs da las
+vischnancas appartegnian gia a questa corporaziun.
+
+1
 
 1) versiun ed integraziun da l'al. 3 tenor CCG dals 7 da december 2005; M dals 6
 
@@ -917,80 +938,50 @@ matg 2006 per il 1. da fanadur 2006
 2) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
-1-1-2011
-
-15
-
-175.050
-
-Lescha da vischnancas
-ziuns en quest sectur, inclusiv il dretg d'incassar taxas e contribuziuns e da
-pretender eventualas subvenziuns.
-2
-Ellas relaschan ils decrets generals abstracts ch'èn necessaris per ademplir las incumbensas e fan ils contracts necessaris.
-
-e) disposiziun
-da participaziun
-
-Art. 55 1)
-1
-Sche la soluziun da las incumbensas publicas ch'èn delegadas ad ina corporaziun regiunala u ad ina corporaziun da vischnancas è mo pussaivla,
-sche er vischnancas coopereschan che na fan betg part da questa corporaziun, po la regenza ordinar lur participaziun, premess che dus terzs da las
-vischnancas appartegnian gia a questa corporaziun.
-2
-Medemamain po la regenza ordinar la participaziun d'ina vischnanca,
-sche quella vegn refusada da la corporaziun senza motivs suffizients.
-3
-La corporaziun e las vischnancas pertutgadas ston l'emprim vegnir tadladas.
-4 2)
-La disposiziun da participaziun da la regenza è definitiva.
-
-Art. 56 3)
-f) quint annual e 1 Mintga onn ston las corporaziuns regiunalas e las corporaziuns da vischrapport da gestiun
-nancas render quint davart tut lur finanzas e suttametter in rapport da gestiun davart lur activitad.
-2
-Il preventiv, il quint ed il rapport da gestiun ston vegnir exponids publicamain.
-3
-Entaifer in onn suenter la finiziun da l'onn da gestiun ston il quint annual
-ed il rapport da gestiun vegnir tramess al departament.
-
-2. corporaziuns
-regiunalas
-a) commembranza, cunfinaziun
-
-Art. 57 4)
-Mintga vischnanca sto appartegnair ad ina corporaziun regiunala. Exceptadas da quai èn vischnancas che adempleschan en moda autonoma las incumbensas regiunalas.
-2
-Tranter auter tenor il dumber da las vischnancas e da lur abitants, tenor
-l'extensiun territoriala sco er resguardond las relaziuns localas ed econo1
-
-1) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
-
-PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
-fanadur 2006
-2) integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3309; entrà en vigur il 1. da schaner 2007
-3) versiun ed integraziun dals al. 2 e 3 tenor CCG dals 7 da december 2005; M
-dals 6 da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals
-23 da matg 2006 per il 1. da fanadur 2006
-4) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
+3) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
 
 16
 
-1-1-2011
+1-7-2011
 
 Lescha da vischnancas
 
 175.050
 
-micas sto ina corporaziun regiunala vegnir cunfinada uschia, ch'ella po
+2
+Medemamain po la regenza ordinar la participaziun d'ina vischnanca,
+sche quella vegn refusada da la corporaziun senza motivs suffizients.
+3
+La corporaziun e las vischnancas pertutgadas ston l'emprim vegnir tadladas.
+4 1)
+La disposiziun da participaziun da la regenza è definitiva.
+
+Art. 56 2)
+1
+Mintga onn ston las corporaziuns regiunalas e las corporaziuns da visch- f) quint annual e
+nancas render quint davart tut lur finanzas e suttametter in rapport da ge- rapport da gestiun
+stiun davart lur activitad.
+2
+Il preventiv, il quint ed il rapport da gestiun ston vegnir exponids publicamain.
+3
+Entaifer in onn suenter la finiziun da l'onn da gestiun ston il quint annual
+ed il rapport da gestiun vegnir tramess al departament.
+Art. 57 3)
+1
+Mintga vischnanca sto appartegnair ad ina corporaziun regiunala. Excep- 2. corporaziuns
+tadas da quai èn vischnancas che adempleschan en moda autonoma las in- regiunalas
+a) commembrancumbensas regiunalas.
+za, cunfinaziun
+2
+Tranter auter tenor il dumber da las vischnancas e da lur abitants, tenor
+l'extensiun territoriala sco er resguardond las relaziuns localas ed economicas sto ina corporaziun regiunala vegnir cunfinada uschia, ch'ella po
 ademplir sias incumbensas en moda adequata e raziunala.
 3
 En cas excepziunals po ina vischnanca s'unir cun in'autra corporaziun regiunala per ademplir tschertas incumbensas, e quai cun ils dretgs e cun las
 obligaziuns che sa restrenschan a quest champ d'incumbensas.
-Art. 58 1)
+Art. 58 4)
 1
 Ils statuts reglan la collavuraziun cun autras corporaziuns regiunalas sco b) collavuraziun
 integraziun
@@ -998,11 +989,35 @@ er ils detagls en connex cun l'integraziun da colliaziuns da vischnancas e ed
 d'organisaziuns
 d'autras instituziuns ch'èn responsablas per incumbensas publicas.
 existentas
-2
+
+1) integraziun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+
+(LGA); CUL 2006, FUC 2006, 3309; entrà en vigur il 1. da schaner 2007
+2) versiun ed integraziun dals al. 2 e 3 tenor CCG dals 7 da december 2005; M
+
+dals 6 da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals
+23 da matg 2006 per il 1. da fanadur 2006
+3) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
+PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
+fanadur 2006
+4) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
+PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
+fanadur 2006
+1-7-2011
+
+17
+
+175.050
+
+Lescha da vischnancas
 Ils statuts da differentas corporaziuns ston eventualmain vegnir accordads in cun l'auter.
-Art. 59 2)
-1
+
+2
+
 c) organisaziun
+
+Art. 59 1)
+1
 Ils organs ordinaris da la corporaziun èn:
 a) la totalitad dals abitants da la corporaziun cun dretg da votar;
 b) la radunanza regiunala;
@@ -1023,150 +1038,113 @@ totalitad dals abitants da la corporaziun cun dretg da votar.
 Tar l'elecziun dals organs da la corporaziun ston ils differents territoris
 parzials vegnir resguardads adequatamain.
 
-1) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
-
-PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
-fanadur 2006
-2) versiun ed integraziun dals al. 3, 4 e 5 tenor CCG dals 7 da december 2005; M
-dals 6 da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals
-23 da matg 2006 per il 1. da fanadur 2006
-1-1-2011
-
-17
-
-175.050
-
-Lescha da vischnancas
-
-Art. 60 1)
-III. Colliaziuns da Per colliaziuns da vischnancas senza persunalitad giuridica valan las divischnancas sensposiziuns davart la relaziun da dretg civil correspundenta sco dretg
+Art. 60 2)
+III. Colliaziuns da Per colliaziuns da vischnancas senza persunalitad giuridica valan las divischnancas sen- sposiziuns davart la relaziun da dretg civil correspundenta sco dretg
 za persunalitad
 public subsidiar.
 giuridica
 
 IV. Circuls
 
-I. Instituziuns
-responsablas
-excorporadas
-1. furmas
-
-2. statuts
-
-Art. 61 2)
+Art. 61 3)
 La constituziun cirquitala regla la cumposiziun dal cussegl cirquital.
 Art.
 
-62 3)
+62 4)
+
+1) versiun ed integraziun dals al. 3, 4 e 5 tenor CCG dals 7 da december 2005; M
+
+dals 6 da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals
+23 da matg 2006 per il 1. da fanadur 2006
+2) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
+PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
+fanadur 2006
+3) versiun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 3309; entrà en vigur il 1. da schaner 2007
+4) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
+
+18
+
+1-7-2011
+
+Lescha da vischnancas
 
 VII.
 
-Excorporaziun d'incumbensas communalas 4)
+175.050
 
-Art. 63 5)
+Excorporaziun d'incumbensas communalas 1)
+
+Art. 63 2)
 1
-La vischnanca po delegar l'adempliment da tschertas incumbensas a corporaziuns da dretg public u da dretg privat, ad instituts, a fundaziuns u a
+La vischnanca po delegar l'adempliment da tschertas incumbensas a cor- I. Instituziuns
+poraziuns da dretg public u da dretg privat, ad instituts, a fundaziuns u a responsablas
+excorporadas
 persunas privatas.
+1. furmas
 2
 Las parts da la facultad ch'èn colliadas cun l'incumbensa delegada po ella
 delegar a l'instituziun responsabla excorporada en las furmas dal dretg public u dal dretg privat.
 3
 Las incumbensas pon vegnir attribuidas u delegadas tras in relasch, tras
 ina disposiziun u tras in contract.
-Art. 64 6)
+Art. 64 3)
 Ils statuts da l'instituziun responsabla excorporada ston reglar en spezial:
 a) il gener e la dimensiun da la prestaziun che sto vegnir furnida;
 b) ils tratgs fundamentals da l'organisaziun;
 c) ils princips da la finanziaziun.
 
-1) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
+2. statuts
 
-PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
-fanadur 2006
-2) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3309; entrà en vigur il 1. da schaner 2007
-3) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
-4) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
-5a
-5) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
-5a
-6) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
-5a
-
-18
-
-1-1-2011
-
-Lescha da vischnancas
-
-175.050
-
-Art. 65 1)
+Art. 65 4)
 Las instituziuns responsablas excorporadas respectivamain l'adempliment 3. surveglianza
 da lur incumbensas vegnan survegliads da la vischnanca.
 Art.
 
-66 2)
+66 5)
 
 Art.
 
-67 3)
+67 6)
 
 Art.
 
-68 4)
+68 7)
 
 Art.
 
-69 5)
-
-Art.
-
-70 6)
-
-Art. 71
-1
-Sche la constituziun communala na fixescha nagut auter, èn las fracziuns 2. furmas e posiziun giuridica
-organisaziuns administrativas communalas senza persunalitad giuridica.
-2 7)
-Ellas pon dentant furmar corporaziuns da dretg public en il senn da
-questa lescha.
-3 8)
-Excepziunalmain pon fracziuns vegnir constituidas er sco corporaziuns
-corporaziuns territorialas.
-4
-La proprietad che appartegna cumprovadamain ad ina fracziun e la persunalitad giuridica ch'è colliada cun quella vegnan renconuschidas.
-Art. 72 9)
-1
-L'administraziun da la fracziun vegn survegliada e controllada da la su- 3. surveglianza
-prastanza communala. Quella decida en emprima instanza davart recurs
-cunter la radunanza da la fracziun e cunter la suprastanza da la fracziun.
-2
-Per esser valaivels ston tut ils relaschs da las fracziuns vegnir approvads
-da la vischnanca.
+69 8)
 
 1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 
 5a
-2) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
-3) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
-4) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
+2) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
+
+5a
+3) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
+
+5a
+4) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
+
+5a
 5) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
 6) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
-7) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
+7) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
+8) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
 
-5a
-8) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
-
-5a
-9) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
-
-5a
-1-1-2011
+1-7-2011
 
 19
 
 175.050
+
+Lescha da vischnancas
+
+Art.
+
+2. furmas e posiziun giuridica
+
+3. surveglianza
 
 4. fracziuns sco
 corporaziuns
@@ -1174,117 +1152,117 @@ territorialas
 a) obligaziun
 da la vischnanca
 
-Lescha da vischnancas
+70 1)
 
+Art. 71
+1
+Sche la constituziun communala na fixescha nagut auter, èn las fracziuns
+organisaziuns administrativas communalas senza persunalitad giuridica.
+2 2)
+Ellas pon dentant furmar corporaziuns da dretg public en il senn da
+questa lescha.
+3 3)
+Excepziunalmain pon fracziuns vegnir constituidas er sco corporaziuns
+corporaziuns territorialas.
+4
+La proprietad che appartegna cumprovadamain ad ina fracziun e la persunalitad giuridica ch'è colliada cun quella vegnan renconuschidas.
+Art. 72 4)
+1
+L'administraziun da la fracziun vegn survegliada e controllada da la suprastanza communala. Quella decida en emprima instanza davart recurs
+cunter la radunanza da la fracziun e cunter la suprastanza da la fracziun.
+2
+Per esser valaivels ston tut ils relaschs da las fracziuns vegnir approvads
+da la vischnanca.
 Art. 73
-1 1)
-Sche fracziuns existan en ina vischnanca sco corporaziuns territorialas,
+5)Sche fracziuns existan en ina vischnanca sco corporaziuns territorialas,
 territorialas, sto la legislaziun communala fixar en spezial lur
 incumbensas sco er la moda da finanziar l'adempliment da quellas
 incumbensas.
 2
 Las prescripziuns da questa lescha da vischnancas vegnan applitgadas
 per las fracziuns confurm al senn.
+1
+
 Art.
 
-c) furmaziun da
-novas fracziuns
+74 6)
 
-d) schliaziun
-
-74 2)
-
-Art. 75 3)
-Igl è mo admess da furmar novas fracziuns sco corporaziuns territorialas
-en cas d'ina fusiun da vischnancas. Quai sto vegnir approvà da la regenza.
-La decisiun da la regenza è definitiva.
-Art. 76
-Sch'i n'èn avant maun nagins motivs suffizients per mantegnair ina fracziun u sch'ina fracziun n'ademplescha betg endretg sias incumbensas, po
-ella vegnir schliada:
-a) tras conclus concordants da la vischnanca e da la fracziun; u
-b) 4)tras la regenza sin proposta da la suprastanza da la vischnanca u da
-la fracziun; la decisiun da la regenza è definitiva.
-
-VIII. Vischnanca burgaisa e corporaziuns burgaisas 5)
-I. Vischnanca
-burgaisa
-1. posiziun
-giuridica
-
-Art. 77
-1
-La vischnanca burgaisa è ina corporaziun da dretg public.
-2
-Per la vischnanca burgaisa pon vegnir applitgadas confurm al senn las
-disposiziuns da questa lescha da vischnancas, uschenavant che questa part
-na cuntegna naginas prescripziuns spezialas.
-
-1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
+1) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
+2) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 
 5a
-2) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
-3) versiun
+3) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 
-tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3310; entrà en vigur il 1. da schaner 2007
-4) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3310; entrà en vigur il 1. da schaner 2007
-5) cf. latiers l'art 40 al. 9 da la constituziun chantunala, DG 110.100
+5a
+4) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
+
+5a
+5) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
+
+5a
+6) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
 
 20
 
-1-1-2011
+1-7-2011
 
 Lescha da vischnancas
 
 175.050
 
-3 1)
-En vischnancas cun in parlament communal èn las vischnancas burgaisas autorisadas da relaschar disposiziuns che divergeschan da l'artitgel 9
-litera e.
-4 2)
-Ils statuts da la vischnanca burgaisa ston vegnir approvads da la regenza. La decisiun da la regenza è definitiva. 3)
+Art. 75 1)
+Igl è mo admess da furmar novas fracziuns sco corporaziuns territorialas c) furmaziun da
+en cas d'ina fusiun da vischnancas. Quai sto vegnir approvà da la regenza. novas fracziuns
+La decisiun da la regenza è definitiva.
+Art. 76
+Sch'i n'èn avant maun nagins motivs suffizients per mantegnair ina frac- d) schliaziun
+ziun u sch'ina fracziun n'ademplescha betg endretg sias incumbensas, po
+ella vegnir schliada:
+a) tras conclus concordants da la vischnanca e da la fracziun; u
+b) 2)tras la regenza sin proposta da la suprastanza da la vischnanca u da
+la fracziun; la decisiun da la regenza è definitiva.
 
-Art. 78
+VIII. Vischnanca burgaisa e corporaziuns burgaisas 3)
+Art. 77
 1
-Ils organs da la vischnanca burgaisa èn la radunanza da burgais, la supra- 2. organisaziun
-stanza da burgais ed ils revisurs da quints.
+I. Vischnanca
+La vischnanca burgaisa è ina corporaziun da dretg public.
+burgaisa
 2
-Sch'ils commembers da la suprastanza communala èn burgais communals, pon els vegnir designads tras ils statuts sco commembers da la suprastanza da la vischnanca burgaisa.
-3
-Sch'i mancan las premissas ch'èn enumeradas en l'artitgel 81 per exequir
-las cumpetenzas da la vischnanca burgaisa, vegn quella represchentada –
-tras lescha – tras ils organs da la vischnanca politica. Resalvadas restan las
-disposiziuns spezialas davart la concessiun dal dretg da burgais 4).
-Art. 79
-3. proprietad
-La vischnanca burgaisa è proprietaria:
-a) 5)dals bains immobigliars e dals instituts che servan a l'agid social
-dals burgais, sche la vischnanca burgaisa ademplescha sezza las incumbensas dal provediment dals burgais u paja contribuziuns correspundentas a la vischnanca politica;
-b) da las sorts dals burgais ch'èn vegnidas distribuidas gia il 1. da settember 1874;
-c) dals bains immobigliars ch'ella ha acquistà dapi il 1. da settember
-1874 cun agens meds;
-d) da la facultad d'utilisaziun, sche la vischnanca burgaisa è gia inscritta
-en il register funsil federal sco proprietaria da tala u sche sia proprietad vi da tala è stada renconuschida ed incontestada dapi 30 onns en
-moda giuridicamain suffizienta.
+Per la vischnanca burgaisa pon vegnir applitgadas confurm al senn las 1. posiziun
+disposiziuns da questa lescha da vischnancas, uschenavant che questa part giuridica
+na cuntegna naginas prescripziuns spezialas.
+3 4)
+En vischnancas cun in parlament communal èn las vischnancas burgaiburgaisas autorisadas da relaschar disposiziuns che divergeschan da
+l'artitgel 9 litera e.
+4 5)
+Ils statuts da la vischnanca burgaisa ston vegnir approvads da la regenregenza. La decisiun da la regenza è definitiva. 6)
 
-1) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
+1) versiun
 
+tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 3310; entrà en vigur il 1. da schaner 2007
+2) versiun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 3310; entrà en vigur il 1. da schaner 2007
+3) cf. latiers l'art 40 al. 9 da la constituziun chantunala, DG 110.100
+4) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
-2) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+5) versiun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3310; entrà en vigur il 1. da schaner 2007
-3) tras l'art. 2 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza
+6) tras l'art. 2 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza
 als departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza
 d'approvar il relasch e la midada dals statuts da las vischnancas burgaisas
 delegada al departament; entrà en vigur il 1. da schaner 2009
-4) vesair l'art. 19 da la lescha dal dretg da burgais, DG 130.100
-5) versiun tenor il conclus dal pievel dals 12 da zercladur 1994; vesair A tar l'art. 4
-1-1-2011
+1-7-2011
 
 21
 
 175.050
+
+2. organisaziun
+
+3. proprietad
 
 4. utilisaziun
 da las sorts
@@ -1294,6 +1272,26 @@ dals burgais
 
 Lescha da vischnancas
 
+Art. 78
+1
+Ils organs da la vischnanca burgaisa èn la radunanza da burgais, la suprastanza da burgais ed ils revisurs da quints.
+2
+Sch'ils commembers da la suprastanza communala èn burgais communals, pon els vegnir designads tras ils statuts sco commembers da la suprastanza da la vischnanca burgaisa.
+3
+Sch'i mancan las premissas ch'èn enumeradas en l'artitgel 81 per exequir
+las cumpetenzas da la vischnanca burgaisa, vegn quella represchentada –
+tras lescha – tras ils organs da la vischnanca politica. Resalvadas restan las
+disposiziuns spezialas davart la concessiun dal dretg da burgais. 1)
+Art. 79
+La vischnanca burgaisa è proprietaria:
+a) 2)dals bains immobigliars e dals instituts che servan a l'agid social
+dals burgais, sche la vischnanca burgaisa ademplescha sezza las incumbensas dal provediment dals burgais u paja contribuziuns correspundentas a la vischnanca politica;
+b) da las sorts dals burgais ch'èn vegnidas distribuidas gia il 1. da settember 1874;
+c) dals bains immobigliars ch'ella ha acquistà dapi il 1. da settember
+1874 cun agens meds;
+d) da la facultad d'utilisaziun, sche la vischnanca burgaisa è gia inscritta
+en il register funsil federal sco proprietaria da tala u sche sia proprietad vi da tala è stada renconuschida ed incontestada dapi 30 onns en
+moda giuridicamain suffizienta.
 Art. 80
 1
 Uschenavant ch'i vegn fatg diever da las sorts dals burgais, è l'utilisaziun
@@ -1308,31 +1306,50 @@ e sch'els èn organisads sco vischnanca burgaisa en il senn da l'artitgel 78,
 decida quella davart:
 a) la recepziun en il dretg da burgais communal;
 b) l'administraziun dals bains burgais poverils e da las sorts dals burgais;
-c) l'alienaziun, l'impegnaziun e la grevezza permanenta da la facultad
+
+1) vesair l'art. 19 da la lescha dal dretg da burgais, DG 130.100
+2) versiun tenor il conclus dal pievel dals 12 da zercladur 1994; vesair A tar l'art. 4
+
+22
+
+1-7-2011
+
+Lescha da vischnancas
+c)
+d)
+
+e)
+f)
+
+175.050
+
+l'alienaziun, l'impegnaziun e la grevezza permanenta da la facultad
 ch'è en sia proprietad;
-d) il consentiment per alienar, per impegnar e per engrevgiar permanentamain bains immobigliars che han appartegnì gia il 1. da settember
+il consentiment per alienar, per impegnar e per engrevgiar permanentamain bains immobigliars che han appartegnì gia il 1. da settember
 1874 a la facultad d'utilisaziun da la vischnanca u ch'èn vegnids acquistads sco cumpensaziun reala per tals bains immobigliars;
-e) la fixaziun da las taxas per la congiudida da la facultad d'utilisaziun
+la fixaziun da las taxas per la congiudida da la facultad d'utilisaziun
 da la vischnanca;
-f) 1)la fusiun cun la vischnanca politica.
+1)la fusiun cun la vischnanca politica.
 
 Art. 81a 2)
-6. quint annual e 1 Mintga onn ston las vischnancas burgaisas render quint davart tut lur firapport da gestiun
+1
+Mintga onn ston las vischnancas burgaisas render quint davart tut lur fi- 6. quint annual e
+rapport da gestiun
 nanzas, sche quai na vegn betg fatg da la vischnanca politica.
 2
 Entaifer in onn suenter la finiziun da l'onn da gestiun ston vegnir tramess
 al departament il quint annual ed il rapport da la cumissiun da gestiun.
-
-II. Corporaziuns
-burgaisas
-
 Art. 82
-Nua ch'igl existan – entaifer la vischnanca burgaisa – corporaziuns burgaisas cun atgna facultad, han quellas da duvrar questa facultad unicamain
+Nua ch'igl existan – entaifer la vischnanca burgaisa – corporaziuns bur- II. Corporaziuns
+gaisas cun atgna facultad, han quellas da duvrar questa facultad unicamain burgaisas
 per ademplir incumbensas publicas da la vischnanca politica u da la vischnanca burgaisa.
 2
 Ellas èn obligadas d'administrar questa facultad confurm a la
 destinaziun, e quai en medema moda sco la vischnanca politica e sco la
 vischnanca burgaisa. Mintga repartiziun da summas da daners tranter ils
+commembers – che quai sajan renditas dal chapital u retgavs da la vendita
+da bains immobigliars u d'autras valurs da facultad – è scumandada ad
+ellas gist uschia sco a las vischnancas burgaisas.
 1
 
 1) integraziun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005,
@@ -1342,160 +1359,162 @@ vischnanca burgaisa. Mintga repartiziun da summas da daners tranter ils
 2) integraziun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005,
 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il
 1. da fanadur 2006
+1-7-2011
 
-22
-
-1-1-2011
-
-Lescha da vischnancas
+23
 
 175.050
 
-commembers – che quai sajan renditas dal chapital u retgavs da la vendita
-da bains immobigliars u d'autras valurs da facultad – è scumandada ad
-ellas gist uschia sco a las vischnancas burgaisas.
+Lescha da vischnancas
 
 IX.
+I. Cunfins
+communals
+1. obligaziun
+da cunfinaziun
+e da termaziun
 
-Cunfins communals e fusiun da vischnancas politicas 1)
+2. cunvegna
+da cunfin
 
 Art. 83
 1
-Las vischnancas han da cunfinar ina cun l'autra lur territori e da termar I. Cunfins
-communals
+Las vischnancas han da cunfinar ina cun l'autra lur territori e da termar
 ils cunfins 2).
-1. obligaziun
 2
-Sin dumonda da la vischnanca vischina è mintga vischnanca obligada da da cunfinaziun
-e da termaziun
+Sin dumonda da la vischnanca vischina è mintga vischnanca obligada da
 cooperar per quest intent.
 3 3)
 Sch'ina vischnanca n'ademplescha betg questa obligaziun, fixescha la
 regenza ils cunfins communals, sch'ina tala fixaziun s'impona per motivs
 impurtants. La decisiun da la regenza è definitiva.
 Art. 84
-Cunvegnas da las vischnancas davart la fixaziun e davart la midada da lur 2. cunvegna
-cunfins territorials ston vegnir approvadas da la regenza per esser valai- da cunfin
-vlas.
+Cunvegnas da las vischnancas davart la fixaziun e davart la midada da lur
+cunfins territorials ston vegnir approvadas da la regenza per esser valaivlas.
 Art.
+
+4. dispitas
+
+II. Fusiun
+1. noziun
+
+2. entrada
+en vigur
+
+Cunfins communals e fusiun da vischnancas politicas
+
+1)
 
 85 4)
 
 Art. 86
-Sche las vischnancas na pon betg sa cunvegnir davart la lingia da lur cun- 4. dispitas
-fins territorials, decida la dretgira administrativa.
+Sche las vischnancas na pon betg sa cunvegnir davart la lingia da lur cunfins territorials, decida la dretgira administrativa.
 Art. 87 5)
-Tras conclus concordants da las vischnancas participadas pon quellas fu- II. Fusiun
-1. noziun
-siunar, sa schliar u midar lur territori.
+Tras conclus concordants da las vischnancas participadas pon quellas fusiunar, sa schliar u midar lur territori.
+Art. 88 6)
+La fusiun entra en vigur tras il conclus dal cussegl grond. Il conclus è
+definitiv.
 
 1) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
 2) cf. latiers ils art. 26 ss. da l'ordinaziun davart la mesiraziun uffiziala en il chantun Grischun, DG 217.250
-3) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+3) versiun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3310; entrà en vigur il 1. da schaner 2007
 4) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 5a
 5) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
-1-1-2011
+6) versiun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 2006, 3310; entrà en vigur il 1. da schaner 2007
 
-23
+24
+
+1-7-2011
+
+Lescha da vischnancas
 
 175.050
 
-2. entrada
-en vigur
-
-3. vischnanca
+Art. 89 1)
+1 2)
+Sche duas u sche pliras vischnancas fusiuneschan, vala la fusiun er per 3. vischnanca
 burgaisa e dretg
-da burgais
-
-4. appartegnientscha a circuls
-ed a corporaziuns
-regiunalas
-
-5. cunvegna
-
-Lescha da vischnancas
-Art. 88 1)
-La fusiun entra en vigur tras il conclus dal cussegl grond. Il conclus è
-definitiv.
-Art. 89 2)
-1 3)
-Sche duas u sche pliras vischnancas fusiuneschan, vala la fusiun er per
 las vischnancas burgaisas.
+da burgais
 2
 Dal rest reglan las vischnancas pertutgadas il dretg da burgais.
-Art. 90 4)
-En cas d'ina fusiun da vischnancas che chaschuna ina midada da la repartiziun dal territori dals circuls e da las corporaziuns regiunalas, ston
-l'emprim vegnir tadlads ils circuls pertutgads respectivamain las corporaziuns regiunalas pertutgadas.
+Art. 90 3)
+1
+En cas d'ina fusiun da vischnancas che chaschuna ina midada da la re- 4. appartegniena circuls
+partiziun dal territori dals circuls e da las corporaziuns regiunalas, ston tscha
+ed a corporaziuns
+l'emprim vegnir tadlads ils circuls pertutgads respectivamain las corpora- regiunalas
+ziuns regiunalas pertutgadas.
 2
 Sch'i na s'opponan nagins motivs impurtants per la nova vischnanca respectivamain per la vischnanca ch'è vegnida engrondida tras la fusiun, è
 decisiva l'appartegnientscha cirquitala respectivamain regiunala vertenta
 da la vischnanca cun il dumber d'abitants il pli grond.
 3
 Sch'i na dat naginas cunvegnas, decida la regenza definitivamain.
-1
-
-Art. 91 5)
-1 6)
-Las vischnancas participadas reglan las novas relaziuns giuridicas en
+Art. 91 4)
+1 5)
+Las vischnancas participadas reglan las novas relaziuns giuridicas en 5. cunvegna
 ina cunvegna.
-2 7)
+2 6)
 Quella sto vegnir approvada da la regenza. La decisiun da la regenza è
 è definitiva.
 3
 Sche las vischnancas na pon betg sa cunvegnir, decida la regenza definitivamain.
-1) versiun
 
-tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3310; entrà en vigur il 1. da schaner 2007
-2) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
+1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
+
 5a
-3) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
+2) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
+
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
-4) versiun ed integraziun da l'al. 3 tenor CCG dals 7 da december 2005; M dals 6
+3) versiun ed integraziun da l'al. 3 tenor CCG dals 7 da december 2005; M dals 6
 da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da
 matg 2006 per il 1. da fanadur 2006
-5) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
+4) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 5a
-6) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
+5) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
-7) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3310; entrà en vigur il 1. da schaner 2007
+6) versiun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 2006, 3310; entrà en vigur il 1. da schaner 2007
+1-7-2011
 
-24
-
-1-1-2011
-
-Lescha da vischnancas
+25
 
 175.050
 
-Art. 92 1)
-En il rom da projects e da tractativas davart ina fusiun da vischnancas pon 6. votaziuns
+6. votaziuns
 consultativas
-er vegnir fatgas votaziuns consultativas.
+e votaziuns
+da quorum
+7. promoziun
+tras il chantun
+
+Lescha da vischnancas
+
+Art. 92 1)
+En il rom da projects e da tractativas davart ina fusiun da vischnancas pon
+er vegnir fatgas votaziuns consultativas e votaziuns da quorum.
 Art. 93 2)
 1
-7. promoziun
 Il chantun promova la fusiun da vischnancas.
-tras il chantun
 2
 El sustegna la fusiun cun ina contribuziun da promoziun. Il gener e la dimensiun vegnan reglads en la legislaziun davart la gulivaziun da finanzas.
 3
 Nua che las relaziuns giustifitgeschan quai, po il chantun garantir a singulas da las vischnancas pertutgadas il gener e la dimensiun da prestaziuns vertentas per in temp transitoric adequat u furnir prestaziuns ad investiziuns supplementaras.
 4 3)
 La decisiun davart la contribuziun da promoziun è definitiva.
+
 Art. 94 4)
-1
-Il cussegl grond po disponer la fusiun d'ina vischnanca cun ina u cun pli- 8. disposiziun tras
-il cussegl grond
+8. disposiziun tras 1 Il cussegl grond po disponer la fusiun d'ina vischnanca cun ina u cun pliil cussegl grond
 ras vischnancas, sche:
 a) ina vischnanca n'è permanentamain betg en cas da satisfar a las pretensiuns da la lescha e d'ademplir sias incumbensas pervia d'in pitschen dumber d'abitants e pervia da forzas persunalas mancantas u
 pervia d'atgnas forzas finanzialas (resursas) insuffizientas;
@@ -1507,60 +1526,60 @@ Las vischnancas pertutgadas ston l'emprim vegnir tadladas.
 3 5)
 Il conclus dal cussegl grond è definitiv.
 
-1) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
+1) versiun tenor CCG dals 16 da favrer 2011; M dals 26 d'october 2010, 589; PCG
 
-PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
-fanadur 2006
+2010/2011, 518; mess en vigur cun CR dals 14 da zercladur 2011 per il
+1. fanadur 2011
 2) versiun ed integraziun dals al. 2 e 3 tenor CCG dals 7 da december 2005; M
 dals 6 da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals
 23 da matg 2006 per il 1. da fanadur 2006
-3) integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3310; entrà en vigur il 1. da schaner 2007
+3) integraziun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 2006, 3310; entrà en vigur il 1. da schaner 2007
 4) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
-5) integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3310; entrà en vigur il 1. da schaner 2007
-1-1-2011
+5) integraziun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 2006, 3310; entrà en vigur il 1. da schaner 2007
 
-25
+26
 
-175.050
+1-7-2011
 
 Lescha da vischnancas
 
 X.
-I. Princip
 
-II. Cumpetenzas
-spezialas da surveglianza
-1. approvaziun
-da relaschs
-communals
+175.050
 
-2. surveglianza
-da las finanzas
+Surveglianza
 
-Surveglianza 1)
+1)
 
 Art. 95 2)
-En il senn da la constituziun chantunala surveglia la regenza las vischnancas e las instituziuns ch'èn responsablas per la collavuraziun intercommunala.
+En il senn da la constituziun chantunala surveglia la regenza las vischnan- I. Princip
+cas e las instituziuns ch'èn responsablas per la collavuraziun intercommunala.
 2 3)
 Decisiuns da la regenza tenor questa part èn definitivas cun resalva da
 las decisiuns tenor l'artitgel 100 alinea 1.
 Art. 96
 1 4)
-Il relasch e la midada da constituziuns communalas ston vegnir suttamess a la regenza per l'approvaziun.
+Il relasch e la midada da constituziuns communalas ston vegnir sutta- II. Cumpetenzas
+spezialas da surmess a la regenza per l'approvaziun.
+veglianza
+5)
 2
-... 5)
+1. approvaziun
+...
+da relaschs
 3
-Resalvadas restan prescripziuns spezialas da la legislaziun chantunala
+Resalvadas restan prescripziuns spezialas da la legislaziun chantunala communals
 davart l'approvaziun da relaschs communals 6).
 4
 L'approvaziun n'excluda betg ch'ina prescripziun possia vegnir contestada tras in recurs.
 Art. 97 7)
 1
-La regenza deleghescha la surveglianza da l'administraziun finanziala da
+La regenza deleghescha la surveglianza da l'administraziun finanziala da 2. surveglianza
+da las finanzas
 vischnancas al departament.
 2
 En il rom da la surveglianza da las finanzas vegn controllà en spezial,
@@ -1568,7 +1587,6 @@ sch'ils princips dals artitgels 29, 39 ss. e 49 da questa lescha vegnan observad
 3
 Sch'ils princips d'ina administraziun finanziala confurma a l'urden na vegnan betg observads, ordinescha il departament cumpetent las retschertgas
 necessarias e propona a la regenza las mesiras necessarias.
-
 1) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
@@ -1576,8 +1594,8 @@ fanadur 2006
 2) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
-3) integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3310; entrà en vigur il 1. da schaner 2007
+3) integraziun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 2006, 3310; entrà en vigur il 1. da schaner 2007
 4) versiun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005, 997;
 PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 fanadur 2006
@@ -1586,24 +1604,29 @@ fanadur 2006
 7) versiun ed integraziun dals al. 3 e 4 tenor CCG dals 7 da december 2005; M
 dals 6 da settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals
 23 da matg 2006 per il 1. da fanadur 2006
+1-7-2011
 
-26
-
-1-1-2011
-
-Lescha da vischnancas
+27
 
 175.050
 
+Lescha da vischnancas
 A vischnancas en la gulivaziun da finanzas po la regenza far ulteriuras
 pretensiuns.
+
 4
 
-Art. 98
-1
-Sche ordinaziuns da la regenza u sche cundiziuns e pretensiuns sin basa 3. curatella,
-da la lescha davart la gulivaziun da finanzas intercommunala 1) na bastan premissa,
+3. curatella,
+premissa,
 consequenzas
+
+4. delegaziun
+d'in cumissari
+da la regenza
+
+Art. 98
+Sche ordinaziuns da la regenza u sche cundiziuns e pretensiuns sin basa
+da la lescha davart la gulivaziun da finanzas intercommunala 1) na bastan
 betg u na vegnan betg observadas, po la regenza metter ina vischnanca per
 in tschert temp sut curatella.
 2 2)
@@ -1616,12 +1639,12 @@ da curatella che vegn nominada da la regenza.
 La regenza surveglia il curatur u la cumissiun da curatella.
 5 5)
 La vischnanca sto restituir al chantun ils custs da la curatella.
+1
+
 Art. 99
 1
-La regenza po delegar in cumissari da la regenza per exequir singulas 4. delegaziun
-cumissari
-mesiras da controlla, per liquidar dispitas a la buna, per restabilir l'urden d'in
-da la regenza
+La regenza po delegar in cumissari da la regenza per exequir singulas
+mesiras da controlla, per liquidar dispitas a la buna, per restabilir l'urden
 disturbà, per sclerir in fatg dispitaivel sco er per sustegnair e per cussegliar autoritads communalas concernent la liquidaziun da fatschentas difficilas.
 2 6)
 Sch'ina autoritad communala n'è betg abla da decider u betg abla d'agir
@@ -1645,54 +1668,51 @@ fanadur 2006
 6) integraziun tenor CCG dals 7 da december 2005; M dals 6 da settember 2005,
 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg 2006 per il
 1. da fanadur 2006
-1-1-2011
 
-27
+28
 
-175.050
+1-7-2011
 
 Lescha da vischnancas
 
 3
 
-5. sancziuns
-
-III. Agid
-d'execuziun
+175.050
 
 1)Ils custs pon vegnir adossads a la vischnanca.
 
 Art. 100
 1
-La regenza po relaschar sias ordinaziuns a las autoritads communalas
+La regenza po relaschar sias ordinaziuns a las autoritads communalas 5. sancziuns
 cun renviar a la smanatscha penala da l'artitgel 292 CP 2).
 2
 En cas che l'obligaziun d'uffizi vegn violada grevamain u en cas ch'i
 vegn refusà permanentamain d'observar ordinaziuns da las instanzas chantunalas da surveglianza, ha la regenza il dretg da destituir commembers
 d'autoritads communalas da lur uffizi.
 Art. 101
-Sin dumonda da las vischnancas conceda il chantun – sche necessari –
+1
+Sin dumonda da las vischnancas conceda il chantun – sche necessari – III. Agid
+d'execuziun
 agid d'execuziun a quellas.
 2 3)
 En spezial pon ils organs da la polizia chantunala vegnir mess a disposiziun a las vischnancas.
-1
 
 XI.
-I. Dretg abolì
 
 Disposiziuns finalas
 
 Art. 102
-Cun l'entrada en vigur da questa lescha vegnan abolidas tut las disposiziuns dal dretg chantunal che stattan en cuntradicziun cun quella, en spezial:
+Cun l'entrada en vigur da questa lescha vegnan abolidas tut las disposi- I. Dretg abolì
+ziuns dal dretg chantunal che stattan en cuntradicziun cun quella, en spezial:
 a) ils artitgels 12, 13 e 14 da la lescha davart il domicil da burgais svizzers dals 12 da zercladur 1874 4) e las disposiziuns executivas respecrespectivas dals 2 d'october 1919 5) e dals 27 da matg 1958 6);
 b) l'artitgel 160 da la lescha introductiva tar il cudesch civil svizzer dals
 5 da mars 1944 7);
 c) l'artitgel 5 da la lescha davart il diever dals dretgs politics en il chantun Grischun dals 7 d'october 1962 8).
 
-1) nov numer da l'alinea tenor CCG dals 7 da december 2005; M dals 6 da settem-
+1) nova numeraziun da l'al. tenor CCG dals 7 da december 2005; M dals 6 da
 
-ber 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg
-2006 per il 1. da fanadur 2006
+settember 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da
+matg 2006 per il 1. da fanadur 2006
 2) CS 311.0
 3) versiun tenor l'art. 37 da la lescha da polizia, DG 613.000
 4) DG 130.200
@@ -1700,19 +1720,28 @@ ber 2005, 997; PCG 2005/2006, 749; mess en vigur cun CR dals 23 da matg
 6) CUL 1958, 86 (§§ 2 e 3)
 7) vDG 260 (LItCCS vesair DG 210.100)
 8) CUL 1962, 186 (lescha vesair DG 150.100)
+1-7-2011
 
-28
-
-1-1-2011
-
-Lescha da vischnancas
+29
 
 175.050
 
+II. Zavrada
+da la proprietad
+
+III. Disposiziuns
+transitoricas tar la
+revisiun parziala
+dals 31 d'avust
+2006
+IV. Entrada
+en vigur 3 )
+
+Lescha da vischnancas
+
 Art. 103
 1
-La zavrada giuridicamain suffizienta da la proprietad che appartegna te- II. Zavrada
-nor l'artitgel 79 a la vischnanca burgaisa sto vegnir fatga entaifer 10 onns da la proprietad
+La zavrada giuridicamain suffizienta da la proprietad che appartegna tenor l'artitgel 79 a la vischnanca burgaisa sto vegnir fatga entaifer 10 onns
 suenter l'entrada en vigur da questa lescha.
 2
 La proprietad che na vegn betg attribuida a la vischnanca burgaisa entaifer quest termin appartegna a la vischnanca politica.
@@ -1722,29 +1751,22 @@ instituts che servan a l'agid social dals burgais van en la proprietad da la
 vischnanca politica, sche la vischnanca burgaisa n'ademplescha betg sezza
 las incumbensas dal provediment dals burgais u na paja naginas contribuziuns correspundentas a la vischnanca politica.
 Art. 103a 2)
-Entaifer dus onns a partir da l'entrada en vigur da questa lescha ston ils III. Disposiziuns
-transitoricas tar la
+Entaifer dus onns a partir da l'entrada en vigur da questa lescha ston ils
 circuls reglar en la constituziun la cumposiziun dal cussegl cirquital.
-revisiun parziala
 Art. 104
-La regenza fixescha il termin da l'entrada en vigur 4).
-
-dals 31 d'avust
-2006
-IV. Entrada
-en vigur 3 )
+La regenza fixescha il termin da l'entrada en vigur. 4)
 
 1) integraziun tenor il conclus dal pievel dals 12 da zercladur 1994; vesair A tar
 
 l'art. 4
-2) integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+2) integraziun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
 
-(LGA); CUL 2006, FUC 3310; entrà en vigur il 1. da schaner 2007
-tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 2006, 3310; entrà en vigur il 1. da schaner 2007
+tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3311; entrà en vigur il 1. da schaner 2007
 4) messa en vigur cun CR dals 10 da zercladur 1974 per il 1. da fanadur 1974
 3) versiun
 
-1-1-2011
+30
 
-29
+1-7-2011
