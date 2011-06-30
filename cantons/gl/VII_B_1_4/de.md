@@ -1,72 +1,250 @@
 ---
 jurisdiction: "GL"
 number: "VII B/1/4"
-title: "Verordnung über Bauten ausserhalb der Bauzone"
+title: "Vollzugsverordnung zur Bauverordnung"
 lang: "de"
-version: "1989-10-01"
-source: "https://www.lexfind.ch/tolv/33523/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/33525/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6830"
 format: "pdf"
 ---
 
-Kanton Glarus
-1995
-
 VII B/1/4
+Vollzugsverordnung zur Bauverordnung
+Vom 7. Juni 2011 (Stand 1. Juli 2011)
 
-Verordnung über Bauten ausserhalb der Bauzone
-(Vom 26. April 1989)
-(Genehmigt vom Bundesrat am 1. März 1990)
+Der Regierungsrat,
+gestützt auf die Artikel 60 Absatz 3, 62 Absatz 2, 67 Absatz 2, 68 Absatz 4,
+70 Absatz 3 des Raumentwicklungs- und Baugesetzes vom 2. Mai 2010
+(RBG)1) sowie die Artikel 65 Absatz 1, 72, 81 Absatz 1, 87 und 90 der Bauverordnung vom 23. Februar 20112),
+verordnet:
 
-Der Landrat,
-gestützt auf Artikel 35 Absatz 2 und Artikel 36 Absatz 2 des Raumplanungsund Baugesetzes vom 1. Mai 19881),
-erlässt folgende Verordnung:
+1. Zuständigkeiten
 Art. 1
-Grundsatz
-Ausnahmebewilligungen dürfen nur aufgrund einer umfassenden Interessenabwägung erteilt werden. Ueberwiegende Interessen stehen einer Ausnahmebewilligung in der Regel entgegen, wenn durch die vorgesehenen
-Bauten und Anlagen
-a. zusätzliche Erschliessungen notwendig werden;
-b. das Landschaftsbild beeinträchtigt wird;
-c. zusätzliche Umweltbelastungen zu erwarten sind oder
-d. die zonengemässe Nutzung beeinträchtigt wird.
+
+Zuständiges Departement, Fachstelle
+
+1
+
+Zuständiges Departement für den Bereich Raumentwicklung ist das Departement Bau und Umwelt (Departement).
+2
+Kantonale Fachstelle für Raumplanung ist die kantonale Fachstelle für
+Raumentwicklung (Fachstelle).
 Art. 2
-Sichernde Bestimmungen; Anmerkung im Grundbuch
-An Ausnahmebewilligungen können sichernde Bestimmungen, wie Nutzungsänderungsverbote und Abparzellierungsverbote, geknüpft werden.
-Diese sind im Grundbuch anzumerken. Die Anmeldung solcher Anmerkungen erfolgt durch die Bewilligungsbehörde.
+
+Koordination (Zentrale kantonale Stelle)
+
+1
+
+Zentrale kantonale Stelle nach Artikel 68 Absatz 4 RBG und der Bauverordnung ist die Fachstelle für Raumentwicklung.
 Art. 3
-Standortgebundene Bauten
-In Gebieten mit bestehender Streubauweise gelten auch Bauten und Anlagen als standortgebunden, welche die Versorgung der ansässigen Bevölkerung mit Gütern und Dienstleistungen des täglichen Bedarfs bezwecken.
 
-1) GS VII B/1/1
+Bauten ausserhalb der Bauzonen
 
-1. 7.1991–16
+1
+
+Zuständig für die Zustimmung bei Bauvorhaben ausserhalb Bauzonen gemäss den Artikeln 62 und 67 Absatz 2 RBG ist das Departement.
+Art. 4
+
+Waldabstand und Gewässerabstand
+
+1
+
+Zuständig für die Genehmigung von Baulinien betreffend besonderer Waldund Gewässerabstände gemäss den Artikeln 53 Absatz 2 und 54 Absatz 3
+RBG und für die Zustimmung für Ausnahmen zum Waldabstand bzw.
+Gewässerabstand gemäss Artikel 60 Absatz 3 RBG ist das Departement.
+
+1)
+2)
+
+GS VII B/1/1
+GS VII B/1/2
+
+SBE XII/2 140
 
 1
 
 VII B/1/4
-
-Bauten ausserhalb der Bauzone – V
-
-Art. 4
-Teilweise Aenderung
-Ausserhalb der Bauzonen, der Schutzzonen und der landwirtschaftlichen
-Vorranggebiete sind Aenderungen mit den wichtigen Anliegen der Raumplanung vereinbar, wenn
-a. die Baute oder Anlage zur Versorgung der ansässigen Bevölkerung mit
-Gütern und Dienstleistungen des täglichen Bedarfs notwendig ist oder
-b. die Baute oder Anlage erhaltenswert und Teil eines schützenswerten
-charakteristischen Landschaftsbildes ist.
+2. Baugesuchsunterlagen
 Art. 5
-Wiederaufbau
-Wiederaufbau bedeutet, dass Standort, Nutzungszweck und Umfang der
-abgegangenen Baute oder Anlage grundsätzlich mit der Ersatzbaute oder
-Ersatzanlage übereinstimmen.
-Art. 6
-Inkrafttreten
-Der Regierungsrat bestimmt das Inkrafttreten dieser Verordnung.
-Datum des Inkrafttretens: 1. Oktober 19891)
 
-1)
+Baugesuchsunterlagen allgemein
+
+1
+
+Das Baugesuch hat alle Unterlagen zu enthalten, welche zur sachgemässen Beurteilung des Bauvorhabens notwendig sind. Diese Unterlagen bestehen grundsätzlich aus einem aktuellen Grundbuchauszug, Plänen, Beschrieben und Berichten.
+2
+Die Bewilligungsbehörde kann vom Gesuchsteller weitere Unterlagen wie
+Modelle, Fotomontagen, Fotografien, Materialproben und Farbmuster oder
+Lärm- und Energienachweis verlangen, wenn es für die Beurteilung unerlässlich ist.
+3
+Bei geringfügigen Vorhaben können die Baubewilligungsbehörden die Eingabe vereinfachter Unterlagen gestatten.
+Art. 6
+1
+
+Pläne
+
+Mit dem Baugesuch sind folgende Pläne einzureichen:
+a.
+aktueller, vom Geometer unterzeichneter Katasterplan;
+b.
+der Situationsplan im Massstab des Grundbuchplans, aus welchem
+die Stellung und der Abstand der Baute oder der Anlage zum öffentlichen Grund und zu den anstossenden Gebäuden und Grundstücken
+ersichtlich ist;
+c.
+die Grundrisse aller Stockwerke, des Kellers und des Dachgeschosses
+und die zur Klarlegung erforderlichen Schnitte im Massstab 1:100;
+d.
+die Fassadenpläne im Massstab 1:100 mit genauer Angabe der Höhenlage des Erdgeschossbodens gegenüber dem bestehenden Terrain, Schnittplan mit dem Terrain sowie der neue Terrainverlauf mit Anschüttungen und Abgrabungen.
+In Absprache mit der Baubehörde können auch Pläne im Massstab 1:200
+eingereicht werden.
+2
+Bei Änderung von Bauten und Anlagen ist der Zustand vor und nach der
+beabsichtigten Änderung darzustellen.
+3
+Bei Bauten und Anlagen in Kernzonen oder in Schutzzonen ist bei den
+Fassadenplänen die unmittelbare Umgebung, insbesondere die benachbarten Gebäude, mit abzubilden. Zudem können die Gemeinden und die zuständigen Fachstellen Perspektiven oder Fotomontagen verlangen.
+4
+Aus den Plänen müssen ersichtlich sein: Konstruktionsstärken, Stockwerkskoten, Raumhöhen, Treppen- und Korridorbreiten, Innenmasse und
+Zweckbestimmung der einzelnen Räume, Fenstergrössen, Umgebung bzw.
+Umgebungsgestaltung sowie notwendige temporäre Zufahrten, Umschlagsund Arbeitsplätze bei Bauvorhaben ausserhalb der Bauzone.
 
 2
 
-B des RR vom 6. Juni 1989
+VII B/1/4
+Art. 7
+
+Beschriebe
+
+1
+
+Der Baubeschrieb enthält in Ergänzung der Pläne Angaben über die Art der
+Fundierung, der Konstruktionsteile und der Baumaterialien, im Weiteren Angaben über die technischen Anlagen wie Heizungen, sanitäre Einrichtungen,
+Antennen, Energienachweis, Entsorgungsnachweis, Gebäudeenergienachweis (sofern vorhanden) usw.
+Art. 8
+
+Naturgefahrennachweis Bauvorhaben ausserhalb der Bauzonen
+
+1
+
+Für Bauten und Anlagen ausserhalb der Bauzonen ist der Nachweis zu erbringen, dass am gewählten Standort keine Naturgefahren zu erwarten sind
+oder dass solche durch geeignete bauliche Massnahmen abgewendet werden können.
+Art. 9
+
+Anzahl und Form der Unterlagen
+
+1
+
+Alle Unterlagen sind grundsätzlich dreifach einzureichen, wobei je ein Exemplar der Unterlagen mit dem Entscheid über die Baubewilligung dem
+Bauherrn zurückgegeben wird.
+2
+Die Einforderung von mehr als drei Exemplaren der Unterlagen aufgrund
+spezieller Vorschriften oder von Vorschriften der Gemeinden bleibt vorbehalten.
+3
+Pläne, Berichte und Nachweise sind zu datieren und vom Bauherrn, Grundeigentümer sowie vom Architekten oder Ingenieur zu unterzeichnen.
+Art. 10
+
+Baugesuchsformular; Nummerierung
+
+1
+
+Für alle Baugesuche sind die durch das Departement genehmigten Baugesuchsformulare zu verwenden. Diese Formulare können bei den Gemeindekanzleien bezogen werden.
+2
+Die Baugesuche sind gemäss ihrem Eintreffen bei der Gemeinde pro Jahr
+fortlaufend zu nummerieren; die entsprechenden Entscheide über die Baubewilligung erhalten die gleichen Nummern wie das Baugesuch.
+Art. 11
+
+Archivierung
+
+1
+
+Baubewilligungen und Baugesuchsakten sind bei der Gemeinde während
+mindestens zehn Jahren aufzubewahren und anschliessend im Landesarchiv zu archivieren.
+
+3. Kontrollpflichtige Baustadien
+Art. 12
+1
+
+Die Kontrollpflicht gilt mindestens für folgende Baustadien:
+a.
+schriftliche Meldung an die zuständige Gemeindebaubehörde:
+1.
+tatsächlicher Baubeginn,
+3
+
+VII B/1/4
+
+b.
+c.
+
+2.
+Erstellung des Schnurgerüstes,
+3.
+Fertigstellung des Rohbaus nach erfolgter Raumunterteilung,
+4.
+Fertigstellung der Rohplanie,
+5.
+Fertigstellung der Bauarbeiten vor Bezug oder Inbetriebnahme;
+mündliche Meldung an die zuständige Gemeindebaubehörde:
+1.
+alle Kanalisationsleitungen vor dem Eindecken;
+mündliche Meldung an die Brandschutzbehörde:
+1.
+Erstellung der Kamine und Feuerstätten.
+
+4. Verbindliche Normen von Fachorganisationen
+Art. 13
+
+Angemessene Erschliessung durch den öffentlichen Verkehr
+(Baureife)
+
+1
+
+In den Hauptsiedlungsgebieten ist eine öV-Erschliessung der Güteklasse D
+gemäss Schweizer Norm (SN 640 290) zu gewährleisten. In den übrigen Gebieten ist mindestens ein öV-Angebot (Bahn, Postauto, Bus usw.) bereitzustellen, welches in den Spitzenstunden am Morgen, Mittag und Abend mit
+einem mindestens stündlichen Kursintervall fährt und die Haltestellen-Erreichbarkeit max. 800 m beträgt. Vergleichbare Angebote wie Ruftaxi o. ä.
+bleiben vorbehalten.
+Art. 14
+
+Aufzugsanlagen
+
+1
+
+Bei Aufzugsanlagen sind die Norm EN 81- 80 und die SIA Norm 370.080 zu
+berücksichtigen.
+2
+Bei den ordentlichen periodischen Kontrollen und bei Umbauten von bestehenden Aufzügen sind zur Erhöhung der Sicherheit von den Aufzugsbenutzenden folgende sieben Punkte zu verbessern:
+a.
+Antriebssystem mit schlechter Anhaltegenauigkeit,
+b.
+Kabinen ohne Türen,
+c.
+fehlende oder unzulängliche Notrufeinrichtungen,
+d.
+ungeeignetes Glas in Schachttüren,
+e.
+kritisches Verhältnis von Nutzfläche zur Nennlast,
+f.
+fehlende oder unzulängliche Notbeleuchtung in der Kabine,
+g.
+fehlende oder unzulängliche Puffer
+
+5. Schlussbestimmungen
+Art. 15
+1
+
+Aufhebung des bisherigen Rechts
+
+Diese Verordnung hebt die widersprechenden Bestimmungen früherer Erlasse auf.
+
+4
+
+VII B/1/4
+Art. 16
+1
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Juli 2011 in Kraft.
+
+5
