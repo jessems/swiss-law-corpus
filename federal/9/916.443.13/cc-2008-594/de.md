@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/594"
 title: "Verordnung vom 27. August 2008 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr (EDTpV)"
 short: "EDTpV"
 lang: "de"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/594/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-594-20090501-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/594/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-594-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ aus Drittstaaten im Luftverkehr
 916.443.13
 
 (EDTpV)
-vom 27. August 2008 (Stand am 1. Mai 2009)
+vom 27. August 2008 (Stand am 1. Juli 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Lebensmittelgesetzes vom 9. Oktober 19921,
@@ -403,8 +403,8 @@ Einzelhandelsbetrieben direkt an die Konsumentinnen und Konsumenten abgegeben
 werden.
 7 Teile und Abschnitte, die nicht nach den Absätzen 5 und 6 verwendet werden,
 
-müssen gestützt auf die Verordnung vom 23. Juni 200412 über die Entsorgung von
-tierischen Nebenprodukten (VTNP) als Material der Kategorie III entsorgt werden.
+müssen gestützt auf die Verordnung vom 25. Mai 201112 über die Entsorgung von
+tierischen Nebenprodukten (VTNP) als Material der Kategorie 3 entsorgt werden.13
 8 Fleisch, das nach Absatz 1 eingeführt wurde, darf nicht in Mitgliedstaaten der
 
 Europäischen Union verbracht werden.
@@ -420,11 +420,14 @@ Gemeinschaft anerkannte Bescheinigung beiliegt.
 
 11
 12
+13
 
 6
 
 SR 631.012
 SR 916.441.22
+Fassung gemäss Anhang 8 Ziff. II 7 der V vom 25. Mai 2011 über die Entsorgung von
+tierischen Nebenprodukten, in Kraft seit 1. Juli 2011 (AS 2011 2699).
 
 Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
 
@@ -439,9 +442,10 @@ Wiedereinfuhr zurückgewiesener Sendungen
 einem Drittstaat zurückgewiesen worden sind, wenn:
 a.
 
-eine Bescheinigung der zurückweisenden Behörde als Original oder als
-beglaubigte Kopie vorliegt, welche die Rückweisung begründet und bestätigt, dass die Bedingungen für die Lagerung und den Transport der Tierprodukte eingehalten worden sind und dass die Tierprodukte nicht behandelt
-worden sind; oder
+eine Bescheinigung der zurückweisenden Behörde als Original oder als beglaubigte Kopie vorliegt, welche die Rückweisung begründet und bestätigt,
+dass die Bedingungen für die Lagerung und den Transport der Tierprodukte
+eingehalten worden sind und dass die Tierprodukte nicht behandelt worden
+sind; oder
 
 b.
 
@@ -460,7 +464,7 @@ Lebensmittel von Bordbuffets
 tierischer Herkunft, die zur Verpflegung des Personals oder der
 Reisenden in Luftfahrzeugen im grenzüberschreitenden Verkehr bestimmt sind,
 sowie Lebensmittelabfälle müssen mit dem gleichen Luftfahrzeug weiterbefördert
-oder nach Artikel 13 VTNP13 entsorgt werden.
+oder nach Artikel 13 VTNP14 entsorgt werden.
 
 2 Die Kontrolle der Einhaltung der Vorschriften gemäss VTNP liegt bei den zustän-
 
@@ -492,12 +496,12 @@ Ernährung ist verboten.
 3 Das BVET legt nach Rücksprache mit der zuständigen kantonalen Behörde die
 
 Bedingungen für die Wiederausfuhr in einen Drittstaat oder für die Entsorgung nach
-den Bestimmungen der VTNP14 fest.
+den Bestimmungen der VTNP15 fest.
 
-13
 14
+15
 
-SR 916.441.22
+SR 916.441.22. Siehe heute: Art. 21.
 SR 916.441.22
 
 7
@@ -515,7 +519,7 @@ Einfuhr im Reiseverkehr
 
 1 Das EVD legt die Einfuhrbedingungen für Tierprodukte aus Drittstaaten im Reise-
 
-verkehr fest.15
+verkehr fest.16
 2 Das BVET sorgt für die Information der Reisenden.
 
 Art. 16
@@ -559,7 +563,7 @@ gungsunternehmen dies dem grenztierärztlichen Dienst nach dessen Vorgaben
 unverzüglich mitzuteilen. Verbleibt die Sendung länger als 48 Stunden auf dem
 Flughafen, so hat eine zweite Mitteilung zu erfolgen.
 
-15
+16
 
 8
 
@@ -591,14 +595,12 @@ die Sendung aus einem Drittstaat stammt, aus dem die Einfuhr aus seuchenpolizeil
 
 b.
 
-sich die anmeldepflichtige Person verpflichtet, die Sendung bei einer
-Zurückweisung zu übernehmen und zurückzusenden; und
+sich die anmeldepflichtige Person verpflichtet, die Sendung bei einer Zurückweisung zu übernehmen und zurückzusenden; und
 
 c.
 
 erforderlichenfalls eine Bescheinigung mit tierseuchenrechtlichen Garantien
-vorliegt; das BVET veröffentlicht die notwendigen Bescheinigungen im
-Internet.
+vorliegt; das BVET veröffentlicht die notwendigen Bescheinigungen im Internet.
 
 4 Die Sendungen müssen dem grenztierärztlichen Dienst nicht zur physischen Kon-
 
@@ -652,7 +654,7 @@ Landwirtschaft
 
 solche Sendungen zu erfolgen hat.
 
-4. Abschnitt:16
+4. Abschnitt:17
 Zolllager, Zollfreilager sowie Betreiber, die im Seeverkehr eingesetzte
 Beförderungsmittel direkt mit Bordverpflegung versorgen
 Art. 20
@@ -664,7 +666,7 @@ grenztierärztlichen Dienst in den zollrechtlich freien Verkehr überführt werd
 2 Für Sendungen, die zur Einlagerung in eine Freizone, ein Freilager oder ein Zoll-
 
 lager in einem Mitgliedstaat der Europäischen Union bestimmt sind, gilt Artikel 12
-der Richtlinie 97/78/EG des Rates vom 18. Dezember 199717 zur Festlegung von
+der Richtlinie 97/78/EG des Rates vom 18. Dezember 199718 zur Festlegung von
 Grundregeln für die Veterinärkontrollen von aus Drittländern in die Gemeinschaft
 eingeführten Erzeugnissen.
 3 Für Sendungen, die für einen nach Artikel 13 Absatz 1 Buchstabe a der Richtlinie
@@ -684,14 +686,14 @@ grenztierärztlichen Dienst an dem von diesem bezeichneten Ort zur Kontrolle vor
 
 2 Das BVET kann für die Einfuhr von Tierprodukten in Übereinstimmung mit der
 
-Entscheidung 94/360/EG18 die Häufigkeit der physischen Kontrollen reduzieren.
+Entscheidung 94/360/EG19 die Häufigkeit der physischen Kontrollen reduzieren.
 3 Sendungen, die den Einfuhr- oder Durchfuhrbestimmungen entsprechen, werden
 
 vom grenztierärztlichen Dienst freigegeben.
 
-16
 17
 18
+19
 
 10
 
@@ -831,11 +833,11 @@ Art. 26
 
 Kontrolle von Wild
 
-Nicht enthäutetes Haarwild und Wildgeflügel im Gefieder müssen im Bestimmungsbetrieb nach den Bestimmungen der Verordnung vom 23. November 200519
+Nicht enthäutetes Haarwild und Wildgeflügel im Gefieder müssen im Bestimmungsbetrieb nach den Bestimmungen der Verordnung vom 23. November 200520
 über das Schlachten und die Fleischkontrolle im Rahmen der Selbstkontrolle und
 amtlich überwacht werden.
 
-19
+20
 
 12
 
@@ -849,16 +851,14 @@ Art. 27
 
 Kontrollen durch die Zollstelle
 
-1 Stellen
+1 Stellen die Zollstellen Sendungen nach den Artikeln 15 und 16 fest, die den Be-
 
-die Zollstellen Sendungen nach den Artikeln 15 und 16 fest, die den
-Bestimmungen von Anhang 4 der EDAV-Kontrollverordnung vom 16. Mai 200720
-nicht entsprechen, so ziehen sie diese Sendungen ein.21
-
+stimmungen von Anhang 4 der EDAV-Kontrollverordnung vom 16. Mai 200721
+nicht entsprechen, so ziehen sie diese Sendungen ein.22
 2 Das
 
 BVET organisiert die Entsorgung der eingezogenen Sendungen nach den
-Bestimmungen der VTNP22.23
+Bestimmungen der VTNP23.24
 
 Art. 28
 
@@ -904,10 +904,10 @@ Mitgliedstaaten der Europäischen Union, durch die der Transport führen sollte.
 
 päischen Union über eine für das Einfuhrgebiet bestimmte Sendung ein, so bestätigen ihr die Kontrollbehörden die Ankunft der Sendung und den Kontrollbefund.
 
-20
 21
 22
 23
+24
 
 SR 916.443.106
 Fassung gemäss Ziff. I der V vom 8. April 2009, in Kraft seit 1. Mai 2009
@@ -978,11 +978,9 @@ tigen Person unter.
 oder gibt die Sendung frei. Bevor er verfügt, hört er die anmeldepflichtige Person
 an; bei Rückweisungen muss das Bestimmungsland sein Einverständnis geben,
 sofern es nicht das Herkunftsland ist.
-4 Er
+4 Er kann in begründeten Fällen der zuständigen kantonalen Behörde oder der Be-
 
-kann in begründeten Fällen der zuständigen kantonalen Behörde oder der
-Behörde des Bestimmungslandes Meldung über bereits freigegebene Sendungen
-erstatten und die Beschlagnahme verlangen.
+hörde des Bestimmungslandes Meldung über bereits freigegebene Sendungen erstatten und die Beschlagnahme verlangen.
 Art. 32
 
 Rückweisung
@@ -1005,8 +1003,7 @@ Behandlung
 
 a.
 
-eine Behandlung oder Verarbeitung mit dem Ziel, dass das Tierprodukt
-danach den Bestimmungen des Tierseuchen- und Lebensmittelrechts entspricht; oder
+eine Behandlung oder Verarbeitung mit dem Ziel, dass das Tierprodukt danach den Bestimmungen des Tierseuchen- und Lebensmittelrechts entspricht; oder
 
 b.
 
@@ -1053,15 +1050,14 @@ Art. 36
 
 Vollzug
 
-Die kantonalen Lebensmittelkontrollbehörden vollziehen Artikel 11 nach der
-Lebensmittelgesetzgebung, soweit nicht eine andere Vollzugsbehörde zuständig ist.
+Die kantonalen Lebensmittelkontrollbehörden vollziehen Artikel 11 nach der Lebensmittelgesetzgebung, soweit nicht eine andere Vollzugsbehörde zuständig ist.
 Art. 37
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. April 200724 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr wird aufgehoben.
+Die Verordnung vom 18. April 200725 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr wird aufgehoben.
 
-24
+25
 
 [AS 2007 2755, 2008 2275 Ziff. II 5]
 
@@ -1086,9 +1082,9 @@ Diese Verordnung tritt am 1. Oktober 2008 in Kraft.
 Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
 
 916.443.13
-Anhang 125
+Anhang 126
 
-25
+26
 
 Aufgehoben durch Ziff. II der V vom 8. April 2009, mit Wirkung seit 1. Mai 2009
 (AS 2009 1569).
@@ -1103,15 +1099,10 @@ Anhang 2
 (Art. 38)
 
 Änderung bisherigen Rechts
-Die landwirtschaftliche Deklarationsverordnung vom 26. November 200326 wird
-wie folgt geändert:
-Art. 2 Abs. 4
-…
-Art. 7a
-…
+…27
 
-26
+27
 
 18
 
-SR 916.51. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Die Änderung kann unter AS 2008 4173 konsultiert werden.
