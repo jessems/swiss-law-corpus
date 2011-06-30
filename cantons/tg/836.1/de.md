@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/88255/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/88258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17874"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ Familienausgleichskasse
 1) In Kraft gesetzt auf den 1. Januar 2009.
 2) SR 836.2
 
-1/2009
+1/2012
 
 1
 
@@ -120,7 +120,7 @@ Jede Familienausgleichskasse kontrolliert periodisch, ob die ihr angeschlossenen
 2
 Die Kontrolle kann einer vom Bundesamt für Sozialversicherungen anerkannten Revisionsstelle übertragen werden.
 
-1/2009
+1/2012
 
 Familienzulagen - G
 
@@ -153,25 +153,34 @@ einer Familienausgleichskasse erfasst sind, welche von einer AHV-Ausgleichskasse
 2
 Die Familienausgleichskassen sind insbesondere für die Festsetzung,
 Ausrichtung und allfällige Rückforderung der Zulagen sowie für die Beitragserhebung zuständig.
-§ 15
-Nichterwerbstätige haben einen Anteil von 20 Prozent ihrer AHV-Beiträge zu leisten, sofern diese den Mindestbeitrag nach Artikel 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung 1) übersteigen.
-2
-Der Kanton trägt die übrigen Kosten, einschliesslich der Verwaltungskosten.
-1
+
+1/2012
 
 Vollzug
-
-Finanzierung
-
-1) SR 831.10
-
-1/2009
 
 3
 
 836.1
 
+Zusätzliche
+Unterstellungen
+
+Finanzierung
+
 Familienzulagen - G
+
+§ 14a 1)
+Den Bestimmungen über die Familienzulagen für Nichterwerbstätige sind
+zusätzlich unterstellt:
+1. Arbeitnehmerinnen und Arbeitnehmer, die nach Artikel 13 Absatz 3
+Satz 2 des Bundesgesetzes 2) keinen Anspruch auf Familienzulagen
+haben;
+2. nichterwerbstätige Versicherte, die vor dem 1. Januar nach Vollendung des 20. Altersjahres keine Beiträge an die AHV schulden.
+§ 15
+1
+Nichterwerbstätige haben einen Anteil von 20 Prozent ihrer AHV-Beiträge zu leisten, sofern diese den Mindestbeitrag nach Artikel 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung 3) übersteigen.
+1)2 Der Regierungsrat kann den Anteil der Beiträge der Nichterwerbstätigen reduzieren, wenn ein tieferer Ansatz ausreicht.
+1)3 Der Kanton trägt allfällige weitere Kosten.
 
 IV. Übergangs- und Schlussbestimmungen
 Übergangsbestimmung
@@ -179,8 +188,6 @@ IV. Übergangs- und Schlussbestimmungen
 Aufhebung bisherigen Rechtes
 
 Inkrafttreten
-
-4
 
 § 16
 Die Anerkennung bestehender beruflicher oder zwischenberuflicher Familienausgleichskassen wird widerrufen, wenn sie die Voraussetzungen gemäss § 2 Absatz 1 nicht innert drei Jahren nach Inkrafttreten dieses Gesetzes erfüllen.
@@ -191,4 +198,10 @@ Das Gesetz über die Kinder- und Ausbildungszulagen vom 29. September
 Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden
 Zeitpunkt in Kraft.
 
-1/2009
+1) Fassung gemäss G vom 29. Juni 2011, in Kraft gesetzt auf den 1. Juli 2011.
+2) SR 836.2
+3) SR 831.10
+
+4
+
+1/2012
