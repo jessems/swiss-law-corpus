@@ -1,620 +1,507 @@
 ---
 jurisdiction: "VS"
 number: "172.4"
-title: "Gesetz betreffend die Besoldung der Beamten und Angestellten des Staates Wallis"
+title: "Gesetz betreffend die Besoldung der Angestellten des Staates Wallis"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/97045/fr"
+version: "2011-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.4/versions/1635/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19098"
-format: "pdf"
+format: "lexwork"
 ---
 
 172.4
--1-
 
-Loi
-fixant le traitement des fonctionnaires et employés
-de l'Etat du Valais
-du 12 novembre 1982
-______________________________________________________________
-vu les articles 41, chiffre 4 et 42 de la Constitution cantonale;
-vu l'article 23 de la loi fixant le statut des fonctionnaires et employés de l'Etat
-du Valais (loi sur le statut des fonctionnaires);
+Loi<br>fixant le traitement des employés de l'Etat du Valais
+
+du 12.11.1982 (état 01.07.2011)
+
+vu les articles 41 alinéa 1 lettre d et 42 de la Constitution cantonale;
+
+vu l'article 23 de la loi fixant le statut des fonctionnaires et employés de l'Etat du Valais (Loi sur le statut des fonctionnaires);
+
 sur la proposition du Conseil d'Etat,
+
 ordonne:
 
-Chapitre 1: Dispositions générales
-Article premier4 Champ d'application
-La présente loi régit, sous réserve de dispositions spéciales, le traitement de
-tous les fonctionnaires et employés (ci-après fonctionnaire) titulaires de l'une
-des fonctions énumérées dans l'organigramme de l'administration cantonale, des
-établissements de l'Etat et du personnel administratif des tribunaux.
+# 1 Dispositions générales
 
-Chapitre 2: Traitement des fonctionnaires
-Art. 22,4,6 Droit
-1
-Le fonctionnaire a droit à un traitement. Celui-ci, à l'exception du treizième
-salaire, est versé à la fin de chaque mois et se compose des postes suivants:
-1. Traitement de base
-2. Augmentation progressive liée à la prestation
-3. Treizième salaire
-4. Prime de performance
-5. Allocations sociales
-6. Frais de déplacement et autres indemnités
-2
-Le fonctionnaire engagé à temps partiel obtient un traitement correspondant
-au prorata de cet engagement.
-3
-Le cumul des traitements est interdit. Il n'est pas servi de supplément au
-fonctionnaire qui est appelé, pour une raison quelconque, à fournir une activité
-dans plusieurs services de l'administration cantonale. Demeure réservé l'octroi
-d'une indemnité à fixer par le Conseil d'Etat, si cette activité a un caractère
-provisoire.
+###### Art. 1 Champ d'application
 
-172.4
--2Art. 31, 4 Echelle des traitements
-1
-Le traitement de base est fixé dans une échelle des traitements, laquelle fait
-partie intégrante de la présente loi (annexe 1).
-2
-Le Conseil d'Etat peut, à l'intérieur de cette échelle, instituer des demi-classes,
-lorsque cette mesure répond à des besoins structurels manifestes.
-3
-Si le marché du travail le demande, et la situation financière et économique du
-canton le permet, le Conseil d'Etat peut, par voie d'ordonnance, augmenter
-d'une manière adéquate le traitement de base jusqu'à un maximum de 5%.
-Art. 44
-Abrogé.
-Art. 52
-Classement et nouvelle évaluation d'une fonction existante
-1
-Chaque fonction est classée dans une chaîne de fonctions selon son degré de
-difficulté. Les modalités d'application de cette classification sont fixées dans
-un règlement d'exécution du Conseil d'Etat.
-2
-La classification se détermine selon la formation et l'expérience requises, les
-exigences intellectuelles, la responsabilité liée à la fonction, les exigences et
-sollicitations psychiques et physiques qu'elle comporte pour le fonctionnaire
-ainsi que les influences de l'environnement auxquelles celui-ci est exposé.
-3
-Une nouvelle évaluation est établie, si les éléments déterminant le classement
-d'une fonction existante se modifient de façon notable.
-Art. 6
-Compétences pour le classement des fonctions
-Le Conseil d'Etat range les nouvelles fonctions ainsi que celles faisant l'objet
-d'une nouvelle évaluation, dans les classes de traitement correspondantes, sur
-le préavis de la commission de classification.
-Art. 7
-Commission de classification
-1
-La commission de classification est constituée par le Conseil d'Etat au début
-de chaque période administrative, les milieux concernés entendus. Le Conseil
-d'Etat nomme le président de la commission. Elle comprend sept membres et a
-la composition suivante:
-– le chef de l'Office du personnel;
-– deux membres du personnel désignés par le Conseil d'Etat;
-– deux représentants des associations de personnel dont un de la Fédération
-des magistrats, enseignants et fonctionnaires de l'Etat du Valais;
-– un membre de la commission des finances du Grand Conseil et
-– un membre de la commission de gestion du Grand Conseil.
-2
-Les différentes catégories de fonctions doivent être représentées de façon
-équitable.
-3
-Le secrétariat de la commission est assuré par l'Office du personnel.
-Art. 7bis4 Paliers d'attente
-1
-Par voie d'ordonnance, le Conseil d'Etat peut instituer pour les premières
-années de service des paliers d'attente entraînant une réduction de 6% au
-maximum du traitement fixé par les dispositions légales ordinaires.
+<sup>1</sup> La présente loi régit, sous réserve de dispositions spéciales, le traitement de tous les employés titulaires de l'une des fonctions énumérées dans l'organigramme de l'administration cantonale, des établissements de l'Etat et du personnel administratif des tribunaux. \*
 
-172.4
--32
+# 2 Traitement des employés
 
-L'aménagement de ces paliers pourra tenir compte des prestations et du
-comportement du fonctionnaire.
-Art. 82, 4 Augmentation progressive liée à la prestation
-1
-La différence entre le traitement minimal et le traitement maximal est de 40%.
-2
-Chaque année, le Conseil d’Etat attribue au fonctionnaire, dans la mesure où
-ses prestations et son comportement le justifient, une augmentation pouvant
-aller jusqu’à 3%.
-3
-Par voie d’ordonnance, le Conseil d’Etat peut prévoir que cette évolution
-n’intervienne qu’après épuisement des paliers d’attente.
-4
-Pour le fonctionnaire nouvellement nommé qui bénéficie d'une expérience
-professionnelle ou autre déjà acquise, le Conseil d'Etat fixe l’augmentation
-initiale, compte tenu de la nature et de la durée de l’activité antérieure.
-5
-Lors de toute nouvelle classification, le fonctionnaire conserve en principe,
-les augmentations acquises.
-6
-En fonction de la situation du ménage financier de l’Etat, le Conseil d’Etat
-peut appliquer au barème de l’alinéa 2 un coefficient de 0,6 à 1,4. Sauf décision
-contraire, le coefficient déterminant est 1.
-Art. 92, 4 Prime de performance
-1
-Une fois le traitement maximum atteint, le fonctionnaire peut bénéficier d'une
-prime de performance sur la base de ses prestations et de son comportement
-(qualification).
-2
-Les prestations et le comportement du fonctionnaire sont évalués notamment
-d'après les critères suivants:
-– résultat qualitatif du travail
-– résultat quantitatif du travail
-– comportement économique
-– comportement social
-– respect des prescriptions, directives et conventions.
-3
-Par voie d’ordonnance, le Conseil d’Etat peut instituer d’autres critères en
-complément ou en remplacement des critères précités.
-4
-La prime de performance est calculée selon un barème allant jusqu’à 7% du
-traitement de base et de l’augmentation progressive.
-5
-En fonction de la situation du ménage financier de l’Etat, le Conseil d’Etat
-peut appliquer à ce barème un coefficient allant de 0,6 à 1,4. Sauf décision
-contraire, le coefficient déterminant est 1.
-6
-L’attribution de la prime de performance évaluée chaque année ne constitue
-pas un droit acquis.
-Art. 9bis2, 4
-Abrogé.
-Art. 9ter2 Droit à la prime de performance
-1
-Le fonctionnaire peut recevoir, après l'obtention de la dixième part
-d'exp érience, une prime de performance correspondant à sa qualification.
-2
-Les modalités d'application de la prime de performance sont fixées dans un
+###### Art. 2 Droit
 
-172.4
--4règlement d'exécution du Conseil d'Etat.
-Art. 102, 4 Treizième salaire
-1
-En sus de son traitement annuel, le fonctionnaire a droit à un treizième salaire.
-2
-Ce dernier est égal au douzième du traitement annuel composé du traitement
-de base et de l'augmentation progressive. Il est versé au mois de décembre.
-3
-Abrogé.
-4
-Les modalités d'introduction et d'application sont fixées dans un règlement du
-Conseil d'Etat.
-Art. 11
-Imputation des prestations en nature - Appartement de service
-1
-Les imputations des prestations en nature sont fixées par le Conseil d'Etat.
-Les normes de l'AVS sont applicables à ce sujet.
-2
-Le fonctionnaire au bénéfice d'un appartement de service s'acquitte d'une
-location conforme aux conditions du marché.
-3
-Le Conseil d'Etat arrête les principes selon lesquels certains avantages
-peuvent être institués dans des services. Une réduction de ces avantages ne
-donne pas droit à un dédommagement.
-Art. 12
-Traitement versé en cas de maladie
-1
-Les absences pour cause de maladie doivent être justifiées par une déclaration
-de maladie (déclaration médicale après trois jours d'absence).
-2
-Il n'y a pas de réduction de traitement pour le fonctionnaire en activité au
-moins depuis trois ans si la maladie dure douze mois au plus, samedis,
-dimanches et jours fériés compris. Ce laps de temps écoulé, le traitement est
-réduit de la moitié et versé encore pendant trois mois. Dès un an et trois mois
-ou treize mois et demi, il n'est plus servi de rétribution.
-3
-Pour tous les autres cas, une indemnité inférieure est fixée comme il suit:
-la première année: rétribution totale pendant six mois;
-la deuxième année: pendant huit mois;
-la troisième année: pendant douze mois.
-4
-Après la fin des prestations salariales prévues dans les alinéas 2 et 3, les
-dispositions correspondantes de la caisse de prévoyance sont applicables.
-Art. 13
-Traitement versé en cas d'accident
-1
-En cas d'accident d'ordre professionnel survenu à un fonctionnaire sans qu'il y
-ait faute grave de sa part, l'Etat sert à celui-ci son traitement intégral jusqu'à
-guérison, sous réserve de l'article 32, alinéa 2, de la loi fixant le statut des
-fonctionnaires et employés. Si le fonctionnaire est assuré obligatoirement, les
-prestations d'assurances reviennent à l'Etat.
-2
-Les cas de maladie professionnelle sont traités selon les dispositions de
-l'alinéa 1.
-3
-En cas d'accident non professionnel, le fonctionnaire bénéficie du même
-traitement qu'en cas de maladie. Lorsque le fonctionnaire est assuré
-obligatoirement, les prestations d'assurances reviennent à l'Etat durant la
-période où celui-ci lui sert son traitement. Pour la période durant laquelle le
-fonctionnaire bénéficie des 50% de son traitement, les prestations de
+<sup>1</sup> L'employé a droit à un traitement. Celui-ci, à l'exception du treizième salaire, est versé à la fin de chaque mois et se compose des postes suivants: \*
 
-172.4
--5l'assurance accident lui sont acquises jusqu'à concurrence de son traitement
-intégral. Le bénéficiaire des prestations servies par l'assurance militaire ou
-l'assurance invalidité est considéré comme fonctionnaire assuré
-obligatoirement.
-4
-En cas de faute grave du fonctionnaire sinistré, celui-ci ne touche aucun
-traitement et perçoit directement les indemnités d'assurance, s'il est assuré
-obligatoirement; s'il n'est pas assuré obligatoirement, les prestations versées au
-titre de l'article 12 peuvent être réduites par le Conseil d'Etat.
-5
-Quand un fonctionnaire est victime d'un accident, l'Etat est subrogé d'office
-aux prétentions de celui-ci à l'encontre du tiers responsable ou de la compagnie
-d'assurance couvrant le risque jusqu'à concurrence des prestations directes
-(traitements, allocations diverses, etc.) ou indirectes (part d'employeur aux
-caisses de prévoyance, au livret d'épargne, à l'AVS, à l'AI et à l'APG, etc.) ainsi
-que les indemnités qu'il sert au fonctionnaire durant l'incapacité de travail. Ces
-dispositions sont également applicables aux cas de maladie.
-Art. 141
-Traitement versé en cas de maternité et d'adoption
-1
-En cas de maternité, le droit au traitement court durant seize semaines, pour
-autant que les rapports de service se poursuivent au moins six mois après
-l'accouchement.
-2
-Si les rapports de service cessent au moment de l'accouchement, le droit au
-traitement court pendant huit semaines au maximum.
-3
-Si les rapports de service cessent dans les six mois qui suivent
-l'accouchement, le droit au traitement sera réduit pro rata temporis.
-4
-En cas d'accueil en vue d'adoption d'enfants non encore soumis à la scolarité
-obligatoire, le fonctionnaire est mis au bénéfice du congé d'adoption; le Conseil
-d'Etat règle les dispositions d'application.
-Art. 15 Traitement versé en cas de service militaire et de protection civile
-1
-En temps de paix, l'Etat doit le traitement entier au fonctionnaire durant son
-absence pour l'accomplissement d'un service militaire et de protection civile
-obligatoire ou non s'il est depuis plus d'une année au service de l'Etat.
-2
-Les indemnités pour perte de gain servies par la Caisse cantonale de
-compensation reviennent toutefois à l'Etat.
-3
-En cas de service militaire de plus d'un mois dans l'année, et si la durée de
-l'engagement est inférieure à une année, le fonctionnaire reçoit le traitement au
-prorata de son activité. Dans ce cas, l'indemnité servie par la Caisse cantonale
-de compensation reste acquise au fonctionnaire jusqu'à concurrence de son
-traitement entier.
-4
-Le fonctionnaire est tenu de remettre à l'administration des finances la carte
-d'allocation pour perte de gain dans les cinq jours suivant l'accomplissement de
-chaque service obligatoire ou non.
-5
-En temps de service actif, le Conseil d'Etat édicte des prescriptions spéciales.
-Art. 16
-Réduction de traitement
-Le Département des finances opère, après audition du fonctionnaire concerné,
-les réductions qui s'imposent sur le traitement des fonctionnaires qui ne se
-conforment pas aux dispositions en tant qu'elles concernent les avis de congé,
+- a) traitement de base;
+- b) \* augmentation progressive liée à la prestation;
+- c) \* treizième salaire;
+- d) \* prime de performance;
+- e) \* allocations sociales;
+- f) frais de déplacement et autres indemnités.
 
-172.4
--6de service extérieur, de maladie ou de service militaire.
-Art. 175
-Abrogé
-Art. 18
-Naissance et fin de droit au traitement
-Le droit au traitement prend naissance le jour de l'entrée en fonctions et s'éteint
-le jour de la cessation des rapports de service.
-Art. 18bis4 Indemnité en capital
-1
-Par voie d'ordonnance, le Conseil d'Etat peut prévoir le versement par l'Etat
-d'une indemnité en capital aux fonctionnaires qui prennent une retraite
-anticipée.
-2
-Le montant de cette indemnité ne pourra dépasser celui du traitement annuel
-assuré.
-Art. 19
-Prestations aux survivants
-Lorsqu'un fonctionnaire, soutien de famille, décède pendant qu'il est au service
-de l'Etat, le traitement est versé à sa famille pendant trois mois sous déduction
-des prestations de la Caisse de prévoyance.
-Art. 19bis4,6 Renchérissement
-1
-Les éléments du traitement, à l'exception des allocations sociales et des
-indemnités, sont adaptés au renchérissement une fois par an, le 1er janvier, sur
-la base de l'indice suisse des prix à la consommation du mois de décembre
-précédent.
-2
-Si la situation du ménage financier de l'Etat l'exige, le Conseil d'Etat peut
-décider, à titre exceptionnel, de ne pas verser tout ou partie de l'allocation de
-renchérissement.
-3
-L'adaptation au renchérissement non effectuée peut, selon la situation
-financière de l'Etat, faire l'objet d'un rattrapage en tout ou en partie, sans
-compensation.
+<sup>2</sup> L'employé engagé à temps partiel obtient un traitement correspondant au prorata de cet engagement.
 
-Chapitre 3: Allocations sociales
-Art. 204,6
-Allocations familiales
-Les allocations familiales sont régies par les dispositions de la législation
-fédérale et cantonale, spéciale.
-Art. 214,6
+<sup>3</sup> Le cumul des traitements est interdit. Il n'est pas servi de supplément à l'employé qui est appelé, pour une raison quelconque, à fournir une activité dans plusieurs services de l'administration cantonale. Demeure réservé l'octroi d'une indemnité à fixer par le Conseil d'Etat, si cette activité a un caractère provisoire. \*
 
-Allocation sociale pour enfant incapable d'exercer une activité
-lucrative
-1
-Le fonctionnaire reçoit une allocation sociale pour l'enfant âgé de plus de 20
-ans révolus et donnant droit à la déduction pour personne nécessiteuse au sens
-de l'article 213 alinéa 1 lettre b de la loi fédérale du 14 décembre 1990 sur
-l'impôt fédéral direct.
+###### Art. 3 Echelle des traitements
 
-172.4
--72
+<sup>1</sup> Le traitement de base est fixé dans une échelle des traitements, laquelle fait partie intégrante de la présente loi (annexe 1). \*
 
-Le montant de cette allocation correspond à celui de l'allocation pour enfant
-prévue par la législation cantonale sur les allocations familiales.
-Art. 22 à 244
-Abrogé.
+<sup>2</sup> Le Conseil d'Etat peut, à l'intérieur de cette échelle, instituer des demi-classes, lorsque cette mesure répond à des besoins structurels manifestes. \*
 
-Chapitre 4: Frais de déplacements et autres indemnités
-Art. 25
-Frais de déplacements
-Les frais afférents au service extérieur d'un fonctionnaire lui donnent droit à
-des indemnités de déplacements. Les modalités d'application sont fixées par
-arrêté spécial du Conseil d'Etat, les associations de personnel entendues.
-Art. 26
-Autres indemnités
-1
-Le Conseil d'Etat édicte les dispositions concernant le paiement des
-indemnités, en particulier pour les heures supplémentaires, service de nuit, de
-dimanche et de piquet, à verser aux fonctionnaires qui sont tenus, de par leur
-fonction, à de telles prestations.
-2
-Les indemnités sont accordées seulement si elles ne sont pas déjà prises en
-considération dans le traitement de base. Elles ne sont notamment pas allouées
-pour des tâches supplémentaires qui sont de nature temporaire.
+<sup>3</sup> Si le marché du travail le demande, et la situation financière et économique du canton le permet, le Conseil d'Etat peut, par voie d'ordonnance, augmenter d'une manière adéquate le traitement de base jusqu'à un maximum de 5 pour cent. \*
 
-Chapitre 5: Durée du travail
-Art. 27
-Temps de travail
-La durée hebdomadaire de travail est de 43¾ heures. Le Conseil d'Etat est
-compétent pour réduire la durée du temps de travail jusqu'à 42 heures
-hebdomadaires, pour autant que la situation économique et les finances
-cantonales le permettent et sous réserve de l'octroi par le Grand Conseil des
-crédits correspondants pour les unités de personnel dont la réduction d'horaire
-nécessiterait l'engagement.
-Art. 27bis4 Réduction d'activité
-1
-Par voie d'ordonnance, le Conseil d'Etat peut prévoir la possibilité pour le
-fonctionnaire de réduire, à sa demande, son taux d'activité de 20% au maximum
-dans les cinq ans précédant l'âge de la retraite statutaire.
-2
-Cette réduction entraîne une diminution correspondante du traitement.
-3
-L'Etat prend à sa charge au moins le versement des cotisations de prévoyance
-professionnelle de l'employeur afférentes à la part d'activité réduite, et
-permettant de maintenir le traitement assuré à son niveau antérieur.
+###### Art. 4 \* …
 
-Chapitre 6: Vacances
-Art. 28
-Droit aux vacances
-Le droit aux vacances annuelles payées de chaque fonctionnaire s'établit
-comme suit:
+###### Art. 5 Classement et nouvelle évaluation d'une fonction existante
 
-172.4
--8a) quatre semaines: jusqu'à 44 ans;
-b) cinq semaines: dès 45 ans.
-Art. 294
-Jours chômés
-1
-Outre les jours fériés cantonaux, sont considérés comme jours fériés:
-Vendredi-Saint, lundi de Pâques, 1er mai (demi-journée), lundi de Pentecôte,
-1er Août, veille de Noël (demi-journée), le 26 décembre ou le premier jour
-ouvrable qui suit la fête de Noël, ainsi que la veille du Nouvel-An (demijournée).
-2
-Le Conseil d'Etat établit les directives pour les congés spéciaux.
-3
-Le Conseil d'Etat peut accorder aux fonctionnaires jusqu'à quatre jours
-chômés supplémentaires. Cette mesure peut être assortie d'incidences
-salariales.
+<sup>1</sup> Chaque fonction est classée dans une chaîne de fonctions selon son degré de difficulté. Les modalités d'application de cette classification sont fixées dans un règlement d'exécution du Conseil d'Etat. \*
 
-Chapitre 7: Dispositions transitoires et finales
-Art. 304
-Abrogation du droit antérieur
-1
-Avec l'entrée en vigueur de la présente loi sont abrogées toutes les
-dispositions cantonales contraires, en particulier celles du règlement du 19 avril
-1968 fixant le statut des fonctionnaires, employés et ouvriers de l'Etat du
-Valais avec toutes ses modifications et ses dispositions d'application ainsi que
-le règlement du 19 mai 1976 concernant le traitement des fonctionnaires.
-2
-La loi du 11 mai 1983 fixant le statut des fonctionnaires et employés de l'Etat
-du Valais est modifiée comme suit:
-Art. 9
-La durée du travail hebdomadaire est fixée par la loi. Le fonctionnaire est tenu
-de respecter la durée du travail fixée dans la décision d'engagement.
-Art. 23 al. 2
-La loi fixe le minimum et le maximum des traitements de base dans le cadre
-d'une échelle des traitements et arrête les dispositions concernant les éléments
-du traitement liés à la personne du fonctionnaire, ainsi que les allocations
-familiales, de renchérissement et autres.
-Art. 30bis4 Treizième salaire
-1
-Le versement du dernier sixième du treizième salaire est suspendu.
-2
-Par voie de décision, le Grand Conseil peut lever cette mesure si la situation
-du ménage financier de l'Etat le permet.
-Art. 313
-Abrogé.
-Art. 324
-Entrée en vigueur
-Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
-Ainsi donné en seconds débats en séance du Grand Conseil, à Sion, le
-12 novembre 1982.
-Le président du Grand Conseil: A. Arlettaz
-Les secrétaires: A. Burrin, P. Amherd
+<sup>2</sup> La classification se détermine selon la formation et l'expérience requises, les exigences intellectuelles, la responsabilité liée à la fonction, les exigences et sollicitations psychiques et physiques qu'elle comporte pour l'employé ainsi que les influences de l'environnement auxquelles celui-ci est exposé. \*
 
-172.4
--9Intitulé et modifications
-L fixant le traitement des fonctionnaires
-et employés de l’Etat du Valais du 12
-novembre 1982
-1
-modification du 18 novembre 1988: n.t.: art.
-3, 14
-2
-modification du 20 juin 1990: n.t.: art. 2, 5,
-8, 9, 10, 31 ; n.: art. 9bis, 9ter
-3
-modification du 12 novembre 1993: a.: art.
-31
-4
-modification du 20 juin 1995: titre, n.t.: art.
-1, 2, 3, 8, 9, 10, 21, 29, 30, 32; n.: art. 7bis,
-18bis, 19bis, 27bis, 30bis ; a.: art. 4, 20, 9bis,
-20, 22-24
-5
-modification du 12 octobre 2006: a.: art. 17
-6
-modification du 11 septembre 2008: a.:
-annexe 2; n.t.: art. 2, 19bis, 20, 21
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+<sup>3</sup> Une nouvelle évaluation est établie, si les éléments déterminant le classement d'une fonction existante se modifient de façon notable. \*
 
-Publication
+###### Art. 6 Compétences pour le classement des fonctions
 
-Entrée
-en
-vigueur
+<sup>1</sup> Le Conseil d'Etat range les nouvelles fonctions ainsi que celles faisant l'objet d'une nouvelle évaluation, dans les classes de traitement correspondantes, sur le préavis de la commission de classification.
 
-RO/VS 1982, 65
+###### Art. 7 Commission de classification
 
-1.1.1983
+<sup>1</sup> La commission de classification est constituée par le Conseil d'Etat au début de chaque période administrative, les milieux concernés entendus. Le Conseil d'Etat nomme le président de la commission. Elle comprend sept membres et a la composition suivante:
 
-RO/VS 1988, 107
+- a) le chef de l'Office du personnel;
+- b) deux membres du personnel désignés par le Conseil d'Etat;
+- c) deux représentants des associations de personnel dont un de la Fédération des magistrats, enseignants et du personnel de l'Etat du Valais;
+- d) un membre de la commission des finances du Grand Conseil, et
+- e) un membre de la commission de gestion du Grand Conseil.
 
-1.1.1989
+<sup>2</sup> Les différentes catégories de fonctions doivent être représentées de façon équitable.
 
-RO/VS 1990, 57
-RO/VS 1993, 33
+<sup>3</sup> Le secrétariat de la commission est assuré par l'Office du personnel.
 
-1.9.1990
-1.1.1994
+###### Art. 7a \* Paliers d'attente
 
-RO/VS 1995, 34
+<sup>1</sup> Par voie d'ordonnance, le Conseil d'Etat peut instituer pour les premières années de service des paliers d'attente entraînant une réduction de 6 pour cent au maximum du traitement fixé par les dispositions légales ordinaires.
 
-1.1.1996
-1.1.1999
+<sup>2</sup> L'aménagement de ces paliers pourra tenir compte des prestations et du comportement de l'employé.
 
-RO/VS 2006, 54
+###### Art. 8 \* Augmentation progressive liée à la prestation
 
-1.1.2007
+<sup>1</sup> La différence entre le traitement minimal et le traitement maximal est de 40 pour cent. \*
 
-BO No 39/2008
+<sup>2</sup> Chaque année, le Conseil d'Etat attribue à l'employé, dans la mesure où ses prestations et son comportement le justifient, une augmentation pouvant aller jusqu'à 3 pour cent. \*
 
-1.1.2009
+<sup>3</sup> Par voie d'ordonnance, le Conseil d'Etat peut prévoir que cette évolution n'intervienne qu'après épuisement des paliers d'attente. \*
 
-Annexe 1
-Echelle des traitements de l'administration cantonale
-Traitement annuel indice 118,4 points (état au 1.1.1990)
-Classes Minimum
-Maximum
-1a
-94 379.–
-132 131.–
-1b
-92 528.–
-129 539.–
-1c
-90 715.–
-127 001.–
-1d
-88 936.–
-124 510.–
-1
-87 192.–
-122 069.–
-2
-84 324.–
-118 054.–
-3
-81 551.–
-114 171.–
-4
-78 871.–
-110 419.–
-5
-76 277.–
-106 788.–
-6
-73 769.–
-103 277.–
-7
-71 343.–
-99 880.–
-8
-68 998.–
-96 597.–
-9
-66 729.–
-93 421.–
-10
-63 611.–
-89 055.–
-10,5
-62 125.–
-86 975.–
-11
-60 640.–
-84 896.–
-12
-57 808.–
-80 931.–
-12,5
-56 457.–
-79 040.–
-13
-55 107.–
-77 150.–
-13,5
-53 820.–
-75 348.–
-14
-52 533.–
-73 546.–
-15
-50 079.–
-70 111.–
-16
-47 739.–
-66 835.–
-17
-45 510.–
-63 714.–
+<sup>4</sup> Pour l'employé nouvellement nommé qui bénéficie d'une expérience professionnelle ou autre déjà acquise, le Conseil d'Etat fixe l'augmentation initiale, compte tenu de la nature et de la durée de l'activité antérieure. \*
 
-172.4
-- 10 18
-19
-20
-21
-22
-23
-24
-25
-26
+<sup>5</sup> Lors de toute nouvelle classification, l'employé conserve en principe, les augmentations acquises. \*
 
-43 384.–
-41 357.–
-39 425.–
-37 584.–
-35 828.–
-34 154.–
-32 559.–
-31 039.–
-29 589.–
+<sup>6</sup> En fonction de la situation du ménage financier de l'Etat, le Conseil d'Etat peut appliquer au barème de l'alinéa 2 un coefficient de 0.6 à 1.4. Sauf décision contraire, le coefficient déterminant est 1. \*
 
-Annexe 26
-Allocations familiales
+###### Art. 9 Prime de performance \*
 
-60 738.–
-57 900.–
-55 195.–
-52 618.–
-50 159.–
-47 816.–
-45 583.–
-43 455.–
-41 425.–
+<sup>1</sup> Une fois le traitement maximum atteint, l'employé peut bénéficier d'une prime de performance sur la base de ses prestations et de son comportement (qualification). \*
+
+<sup>2</sup> Les prestations et le comportement de l'empoyé sont évalués notamment d'après les critères suivants: \*
+
+- a) résultat qualitatif du travail;
+- b) résultat quantitatif du travail;
+- c) comportement économique;
+- d) comportement social;
+- e) respect des prescriptions, directives et conventions.
+
+<sup>3</sup> Par voie d'ordonnance, le Conseil d'Etat peut instituer d'autres critères en complément ou en remplacement des critères précités. \*
+
+<sup>4</sup> La prime de performance est calculée selon un barème allant jusqu'à 7 pour cent du traitement de base et de l'augmentation progressive. \*
+
+<sup>5</sup> En fonction de la situation du ménage financier de l'Etat, le Conseil d'Etat peut appliquer à ce barème un coefficient allant de 0.6 à 1.4. Sauf décision contraire, le coefficient déterminant est 1. \*
+
+<sup>6</sup> L'attribution de la prime de performance évaluée chaque année ne constitue pas un droit acquis. \*
+
+###### Art. 9a \* …
+
+###### Art. 9b \* Droit à la prime de performance
+
+<sup>1</sup> L'employé peut recevoir, après l'obtention de la dixième part d'expérience, une prime de performance correspondant à sa qualification.
+
+<sup>2</sup> Les modalités d'application de la prime de performance sont fixées dans un règlement d'exécution du Conseil d'Etat.
+
+###### Art. 10 \* Treizième salaire
+
+<sup>1</sup> En sus de son traitement annuel, l'employé a droit à un treizième salaire.
+
+<sup>2</sup> Ce dernier est égal au douzième du traitement annuel composé du traitement de base et de l'augmentation progressive. Il est versé au mois de décembre. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> Les modalités d'introduction et d'application sont fixées dans un règlement du Conseil d'Etat.
+
+###### Art. 11 Imputation des prestations en nature - Appartement de service
+
+<sup>1</sup> Les imputations des prestations en nature sont fixées par le Conseil d'Etat. Les normes de l'AVS sont applicables à ce sujet.
+
+<sup>2</sup> L'employé au bénéfice d'un appartement de service s'acquitte d'une location conforme aux conditions du marché.
+
+<sup>3</sup> Le Conseil d'Etat arrête les principes selon lesquels certains avantages peuvent être institués dans des services. Une réduction de ces avantages ne donne pas droit à un dédommagement.
+
+###### Art. 12 Traitement versé en cas de maladie
+
+<sup>1</sup> Les absences pour cause de maladie doivent être justifiées par une déclaration de maladie (déclaration médicale après trois jours d'absence).
+
+<sup>2</sup> Il n'y a pas de réduction de traitement pour l'employé en activité au moins depuis trois ans si la maladie dure douze mois au plus, samedis, dimanches et jours fériés compris. Ce laps de temps écoulé, le traitement est réduit de la moitié et versé encore pendant trois mois. Dès un an et trois mois ou treize mois et demi, il n'est plus servi de rétribution.
+
+<sup>3</sup> Pour tous les autres cas, une indemnité inférieure est fixée comme il suit:
+
+- a) la première année: rétribution totale pendant six mois;
+- b) la deuxième année: pendant huit mois;
+- c) la troisième année: pendant douze mois.
+
+<sup>4</sup> Après la fin des prestations salariales prévues dans les alinéas 2 et 3, les dispositions correspondantes de la caisse de prévoyance sont applicables.
+
+###### Art. 13 Traitement versé en cas d'accident
+
+<sup>1</sup> En cas d’accident d’ordre professionnel survenu à un employé sans qu’il y ait faute grave de sa part, l’Etat sert à celui-ci son traitement intégral pendant l’incapacité de travail, jusqu’à la mise au bénéfice d’une rente de l’assurance-invalidité, mais au plus pendant deux ans. \*
+
+<sup>2</sup> Les cas de maladie professionnelle sont traités selon les dispositions de l'alinéa 1.
+
+<sup>3</sup> En cas d'accident non professionnel, l'employé bénéficie du même traitement qu'en cas de maladie. Lorsque l'employé est assuré obligatoirement, les prestations d'assurances reviennent à l'Etat durant la période où celui-ci lui sert son traitement. Pour la période durant laquelle l'employé bénéficie des 50 pour cent de son traitement, les prestations de l'assurance accident lui sont acquises jusqu'à concurrence de son traitement intégral. Le bénéficiaire des prestations servies par l'assurance militaire ou l'assurance invalidité est considéré comme employé assuré obligatoirement.
+
+<sup>4</sup> En cas de faute grave de l'employé sinistré, celui-ci ne touche aucun traitement et perçoit directement les indemnités d'assurance, s'il est assuré obligatoirement; s'il n'est pas assuré obligatoirement, les prestations versées au titre de l'article 12 peuvent être réduites par le Conseil d'Etat.
+
+<sup>5</sup> Quand un employé est victime d'un accident, l'Etat est subrogé d'office aux prétentions de celui-ci à l'encontre du tiers responsable ou de la compagnie d'assurance couvrant le risque jusqu'à concurrence des prestations directes (traitements, allocations diverses, etc.) ou indirectes (part d'employeur aux caisses de prévoyance, au livret d'épargne, à l'AVS, à l'AI et à l'APG, etc.) ainsi que les indemnités qu'il sert à l'employé durant l'incapacité de travail. Ces dispositions sont également applicables aux cas de maladie.
+
+###### Art. 14 \* Traitement versé en cas de maternité et d'adoption
+
+<sup>1</sup> En cas de maternité, le droit au traitement court durant seize semaines, pour autant que les rapports de service se poursuivent au moins six mois après l'accouchement.
+
+<sup>2</sup> Si les rapports de service cessent au moment de l'accouchement, le droit au traitement court pendant huit semaines au maximum.
+
+<sup>3</sup> Si les rapports de service cessent dans les six mois qui suivent l'accouchement, le droit au traitement sera réduit prorata temporis.
+
+<sup>4</sup> En cas d'accueil en vue d'adoption d'enfants non encore soumis à la scolarité obligatoire, l'employé est mis au bénéfice du congé d'adoption; le Conseil d'Etat règle les dispositions d'application.
+
+###### Art. 15 Traitement versé en cas de service militaire et de protection civile
+
+<sup>1</sup> En temps de paix, l'Etat doit le traitement entier à l'employé durant son absence pour l'accomplissement d'un service militaire et de protection civile obligatoire ou non s'il est depuis plus d'une année au service de l'Etat.
+
+<sup>2</sup> Les indemnités pour perte de gain servies par la Caisse cantonale de compensation reviennent toutefois à l'Etat.
+
+<sup>3</sup> En cas de service militaire de plus d'un mois dans l'année, et si la durée de l'engagement est inférieure à une année, l'employé reçoit le traitement au prorata de son activité. Dans ce cas, l'indemnité servie par la Caisse cantonale de compensation reste acquise à l'employé jusqu'à concurrence de son traitement entier.
+
+<sup>4</sup> L'employé est tenu de remettre à l'administration des finances la carte d'allocation pour perte de gain dans les cinq jours suivant l'accomplissement de chaque service obligatoire ou non.
+
+<sup>5</sup> En temps de service actif, le Conseil d'Etat édicte des prescriptions spéciales.
+
+###### Art. 16 Réduction de traitement
+
+<sup>1</sup> Le Département des finances opère, après audition de l'employé concerné, les réductions qui s'imposent sur le traitement des employés qui ne se conforment pas aux dispositions en tant qu'elles concernent les avis de congé, de service extérieur, de maladie ou de service militaire.
+
+###### Art. 17 \* …
+
+###### Art. 18 Naissance et fin de droit au traitement
+
+<sup>1</sup> Le droit au traitement prend naissance le jour de l'entrée en fonctions et s'éteint le jour de la cessation des rapports de service.
+
+###### Art. 18a \* Indemnité en capital
+
+<sup>1</sup> Par voie d'ordonnance, le Conseil d'Etat peut prévoir le versement par l'Etat d'une indemnité en capital aux employés qui prennent une retraite anticipée.
+
+<sup>2</sup> Le montant de cette indemnité ne pourra dépasser celui du traitement annuel assuré.
+
+###### Art. 19 Prestations aux survivants
+
+<sup>1</sup> Lorsqu'un employé, soutien de famille, décède pendant qu'il est au service de l'Etat, le traitement est versé à sa famille pendant trois mois sous déduction des prestations de la Caisse de prévoyance.
+
+###### Art. 19a \* Renchérissement
+
+<sup>1</sup> Les éléments du traitement, à l'exception des allocations sociales et des indemnités, sont adaptés au renchérissement une fois par an, le 1<sup>er</sup> janvier, sur la base de l'indice suisse des prix à la consommation du mois de décembre précédent. \*
+
+<sup>2</sup> Si la situation du ménage financier de l'Etat l'exige, le Conseil d'Etat peut décider, à titre exceptionnel, de ne pas verser tout ou partie de l'allocation de renchérissement.
+
+<sup>3</sup> L'adaptation au renchérissement non effectuée peut, selon la situation financière de l'Etat, faire l'objet d'un rattrapage en tout ou en partie, sans compensation.
+
+# 3 Allocations sociales
+
+###### Art. 20 \* Allocations familiales
+
+<sup>1</sup> Les allocations familiales sont régies par les dispositions de la législation fédérale et cantonale, spéciale. \*
+
+###### Art. 21 \* Allocation sociale pour enfant incapable d'exercer une activité lucrative
+
+<sup>1</sup> L'employé reçoit une allocation sociale pour l'enfant âgé de plus de 20 ans révolus et donnant droit à la déduction pour personne nécessiteuse au sens de l'article 213 alinéa 1 lettre b de la loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct.
+
+<sup>2</sup> Le montant de cette allocation correspond à celui de l'allocation pour enfant prévue par la législation cantonale sur les allocations familiales.
+
+###### Art. 22 \* …
+
+###### Art. 23 \* …
+
+###### Art. 24 \* …
+
+# 4 Frais de déplacements et autres indemnités
+
+###### Art. 25 Frais de déplacements
+
+<sup>1</sup> Les frais afférents au service extérieur d'un employé lui donnent droit à des indemnités de déplacements. Les modalités d'application sont fixées par arrêté spécial du Conseil d'Etat, les associations de personnel entendues.
+
+###### Art. 26 Autres indemnités
+
+<sup>1</sup> Le Conseil d'Etat édicte les dispositions concernant le paiement des indemnités, en particulier pour les heures supplémentaires, service de nuit, de dimanche et de piquet, à verser aux employés qui sont tenus, de par leur fonction, à de telles prestations.
+
+<sup>2</sup> Les indemnités sont accordées seulement si elles ne sont pas déjà prises en considération dans le traitement de base. Elles ne sont notamment pas allouées pour des tâches supplémentaires qui sont de nature temporaire.
+
+# 5 Durée du travail
+
+###### Art. 27 \* …
+
+###### Art. 27a \* Réduction d'activité
+
+<sup>1</sup> Par voie d'ordonnance, le Conseil d'Etat peut prévoir la possibilité pour l'employé de réduire, à sa demande, son taux d'activité de 20 pour cent au maximum dans les cinq ans précédant l'âge de la retraite statutaire.
+
+<sup>2</sup> Cette réduction entraîne une diminution correspondante du traitement.
+
+<sup>3</sup> L'Etat prend à sa charge au moins le versement des cotisations de prévoyance professionnelle de l'employeur afférentes à la part d'activité réduite, et permettant de maintenir le traitement assuré à son niveau antérieur.
+
+# 6 Vacances
+
+###### Art. 28 \* …
+
+###### Art. 29 Jours chômés
+
+<sup>1</sup> Outre les jours fériés cantonaux, sont considérés comme jours fériés:
+
+Vendredi-Saint, lundi de Pâques, 1<sup>er</sup> mai (demi-journée), lundi de Pentecôte, 1<sup>er</sup> Août, veille de Noël (demi-journée), le 26 décembre ou le premier jour ouvrable qui suit la fête de Noël, ainsi que la veille du Nouvel-An (demi-journée).
+
+<sup>2</sup> Le Conseil d'Etat établit les directives pour les congés spéciaux.
+
+<sup>3</sup> Le Conseil d'Etat peut accorder aux employés jusqu'à quatre jours chômés supplémentaires. Cette mesure peut être assortie d'incidences salariales. \*
+
+# 7 Dispositions transitoires et finales
+
+###### Art. 30 Abrogation du droit antérieur
+
+<sup>1</sup> Avec l'entrée en vigueur de la présente loi sont abrogées toutes les dispositions cantonales contraires, en particulier celles du règlement fixant le statut des fonctionnaires, employés et ouvriers de l'Etat du Valais du 19 avril 1968 avec toutes ses modifications et ses dispositions d'application ainsi que le règlement concernant le traitement des fonctionnaires du 19 mai 1976.
+
+<sup>2</sup> … \*
+
+###### Art. 30a \* Treizième salaire
+
+<sup>1</sup> Le versement du dernier sixième du treizième salaire est suspendu.
+
+<sup>2</sup> Par voie de décision, le Grand Conseil peut lever cette mesure si la situation du ménage financier de l'Etat le permet.
+
+###### Art. 31 \* …
+
+###### Art. 32 \* Entrée en vigueur
+
+<sup>1</sup> Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
+
+# A1 Annexe 1 à l'article 3 alinéa 1
+
+###### Art. A1-1 \* Echelle des traitements de l'administration cantonale
+
+<sup>1</sup> Traitement annuel indice: 118.4 (état au 01.01.1990)
+
+| Classe | Minimum | Maximum |
+|---|---|---|
+| 1a | Fr. 94'379 | Fr. 132'131 |
+| 1b | Fr. 92'528 | Fr. 129'539 |
+| 1c | Fr. 90'715 | Fr. 127'001 |
+| 1d | Fr. 88'936 | Fr. 124'510 |
+| 1 | Fr. 87'192 | Fr. 122'069 |
+| 2 | Fr. 84'324 | Fr. 118'054 |
+| 3 | Fr. 81'551 | Fr. 114'171 |
+| 4 | Fr. 78'871 | Fr. 110'419 |
+| 5 | Fr. 76'277 | Fr. 106'788 |
+| 6 | Fr. 73'769 | Fr. 103'277 |
+| 7 | Fr. 71'343 | Fr. 99'880 |
+| 8 | Fr. 68'998 | Fr. 96'597 |
+| 9 | Fr. 66'729 | Fr. 93'421 |
+| 10 | Fr. 63'611 | Fr. 89'055 |
+| 10.5 | Fr. 62'125 | Fr. 86'975 |
+| 11 | Fr. 60'640 | Fr. 84'896 |
+| 12 | Fr. 57'808 | Fr. 80'931 |
+| 12.5 | Fr. 56'457 | Fr. 79'040 |
+| 13 | Fr. 55'107 | Fr. 77'150 |
+| 13.5 | Fr. 53'820 | Fr. 75'348 |
+| 14 | Fr. 52'533 | Fr. 73'546 |
+| 15 | Fr. 50'079 | Fr. 70'111 |
+| 16 | Fr. 47'739 | Fr. 66'835 |
+| 17 | Fr. 45'510 | Fr. 63'714 |
+| 18 | Fr. 43'384 | Fr. 60'738 |
+| 19 | Fr. 41'357 | Fr. 57'900 |
+| 20 | Fr. 39'425 | Fr. 55'195 |
+| 21 | Fr. 37'584 | Fr. 52'618 |
+| 22 | Fr. 35'828 | Fr. 50'159 |
+| 23 | Fr. 34'154 | Fr. 47'816 |
+| 24 | Fr. 32'559 | Fr. 45'583 |
+| 25 | Fr. 31'039 | Fr. 43'455 |
+| 26 | Fr. 29'589 | Fr. 41'425 |
+
+# A2 … \*
+
+###### Art. A2-1 \* …
+
+RCV RO/AGS 1982 f 65 | d 67
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 12.11.1982 | 01.01.1983 | Acte législatif | première version | RO/AGS 1982 f 65 \| d 67 |
+| 18.11.1988 | 01.01.1989 | Art. 3 al. 1 | modifié | RO/AGS 1988 f 107 \| d 103 |
+| 18.11.1988 | 01.01.1989 | Art. 3 al. 2 | introduit | RO/AGS 1988 f 107 \| d 103 |
+| 18.11.1988 | 01.01.1989 | Art. 14 | révisé totalement | RO/AGS 1988 f 107 \| d 103 |
+| 18.11.1988 | 01.01.1989 | Art. A1-1 | révisé totalement | RO/AGS 1988 f 107 \| d 103 |
+| 20.06.1990 | 01.09.1990 | Art. 2 al. 1 | modifié | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 2 al. 1, b) | modifié | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 2 al. 1, c) | modifié | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 2 al. 1, d) | modifié | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 2 al. 3 | modifié | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 5 al. 1 | modifié | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 5 al. 2 | modifié | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 5 al. 3 | modifié | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 8 | révisé totalement | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 9 | titre modifié | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 9 al. 1 | modifié | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 9 al. 2 | modifié | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 9 al. 3 | modifié | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 9 al. 4 | abrogé | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 9a | introduit | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 9b | introduit | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 10 | révisé totalement | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. 31 al. 1 | modifié | RO/AGS 1990 f 57 \| 58 |
+| 20.06.1990 | 01.09.1990 | Art. A1-1 | révisé totalement | RO/AGS 1990 f 57 \| 58 |
+| 12.11.1993 | 01.01.1994 | Art. 20 al. 1 | modifié | RO/AGS 1993 f 33 \| d 38 |
+| 12.11.1993 | 01.01.1994 | Art. 31 | abrogé | RO/AGS 1993 f 33 \| d 38 |
+| 12.11.1993 | 01.01.1994 | Art. A2-1 | révisé totalement | RO/AGS 1993 f 33 \| d 38 |
+| 20.06.1995 | 01.01.1999 | Art. 1 al. 1 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1999 | Art. 2 al. 1, b) | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 2 al. 1, e) | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 3 al. 1 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 3 al. 3 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 4 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 7a | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1999 | Art. 8 al. 1 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1999 | Art. 8 al. 2 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1999 | Art. 8 al. 3 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1999 | Art. 8 al. 4 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1999 | Art. 8 al. 5 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1999 | Art. 8 al. 6 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1999 | Art. 9 al. 1 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1998 | Art. 9 al. 2 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1998 | Art. 9 al. 3 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1999 | Art. 9 al. 4 | remis en vigueur | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1999 | Art. 9 al. 5 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1999 | Art. 9 al. 6 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1999 | Art. 9a | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 10 al. 2 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 10 al. 3 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 18a | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 19a | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 20 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 21 | révisé totalement | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 22 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 23 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 24 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 27a | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 29 al. 3 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 30 al. 2 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 30a | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. 32 | révisé totalement | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. A1-1 | révisé totalement | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 20.06.1995 | 01.01.1996 | Art. A2-1 | révisé totalement | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| 12.10.2006 | 01.01.2007 | Art. 17 | abrogé | RO/AGS 2007 f 54, 423 \| d 54, 435 |
+| 11.09.2008 | 01.01.2009 | Art. 2 al. 1, e) | modifié | BO/Abl. 39/2008, 41/2008 |
+| 11.09.2008 | 01.01.2009 | Art. 19a al. 1 | modifié | BO/Abl. 39/2008, 41/2008 |
+| 11.09.2008 | 01.01.2009 | Art. 20 | remis en vigueur | BO/Abl. 39/2008, 41/2008 |
+| 11.09.2008 | 01.01.2009 | Art. 21 | révisé totalement | BO/Abl. 39/2008, 41/2008 |
+| 11.09.2008 | 01.01.2009 | Titre A2 | abrogé | BO/Abl. 39/2008, 41/2008 |
+| 11.09.2008 | 01.01.2009 | Art. A2-1 | abrogé | BO/Abl. 39/2008, 41/2008 |
+| 19.11.2010 | 01.07.2011 | Art. 13 al. 1 | modifié | BO/Abl. 48/2010, 26/2011 |
+| 19.11.2010 | 01.07.2011 | Art. 27 | abrogé | BO/Abl. 48/2010, 26/2011 |
+| 19.11.2010 | 01.07.2011 | Art. 28 | abrogé | BO/Abl. 48/2010, 26/2011 |
+| 19.11.2010 | 01.07.2011 | Art. 30 al. 2 | abrogé | BO/Abl. 48/2010, 26/2011 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 12.11.1982 | 01.01.1983 | première version | RO/AGS 1982 f 65 \| d 67 |
+| Art. 1 al. 1 | 20.06.1995 | 01.01.1999 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 2 al. 1 | 20.06.1990 | 01.09.1990 | modifié | RO/AGS 1990 f 57 \| 58 |
+| Art. 2 al. 1, b) | 20.06.1990 | 01.09.1990 | modifié | RO/AGS 1990 f 57 \| 58 |
+| Art. 2 al. 1, b) | 20.06.1995 | 01.01.1999 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 2 al. 1, c) | 20.06.1990 | 01.09.1990 | modifié | RO/AGS 1990 f 57 \| 58 |
+| Art. 2 al. 1, d) | 20.06.1990 | 01.09.1990 | modifié | RO/AGS 1990 f 57 \| 58 |
+| Art. 2 al. 1, e) | 20.06.1995 | 01.01.1996 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 2 al. 1, e) | 11.09.2008 | 01.01.2009 | modifié | BO/Abl. 39/2008, 41/2008 |
+| Art. 2 al. 3 | 20.06.1990 | 01.09.1990 | modifié | RO/AGS 1990 f 57 \| 58 |
+| Art. 3 al. 1 | 18.11.1988 | 01.01.1989 | modifié | RO/AGS 1988 f 107 \| d 103 |
+| Art. 3 al. 1 | 20.06.1995 | 01.01.1996 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 3 al. 2 | 18.11.1988 | 01.01.1989 | introduit | RO/AGS 1988 f 107 \| d 103 |
+| Art. 3 al. 3 | 20.06.1995 | 01.01.1996 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 4 | 20.06.1995 | 01.01.1996 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 5 al. 1 | 20.06.1990 | 01.09.1990 | modifié | RO/AGS 1990 f 57 \| 58 |
+| Art. 5 al. 2 | 20.06.1990 | 01.09.1990 | modifié | RO/AGS 1990 f 57 \| 58 |
+| Art. 5 al. 3 | 20.06.1990 | 01.09.1990 | modifié | RO/AGS 1990 f 57 \| 58 |
+| Art. 7a | 20.06.1995 | 01.01.1996 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 8 | 20.06.1990 | 01.09.1990 | révisé totalement | RO/AGS 1990 f 57 \| 58 |
+| Art. 8 al. 1 | 20.06.1995 | 01.01.1999 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 8 al. 2 | 20.06.1995 | 01.01.1999 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 8 al. 3 | 20.06.1995 | 01.01.1999 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 8 al. 4 | 20.06.1995 | 01.01.1999 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 8 al. 5 | 20.06.1995 | 01.01.1999 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 8 al. 6 | 20.06.1995 | 01.01.1999 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 9 | 20.06.1990 | 01.09.1990 | titre modifié | RO/AGS 1990 f 57 \| 58 |
+| Art. 9 al. 1 | 20.06.1990 | 01.09.1990 | modifié | RO/AGS 1990 f 57 \| 58 |
+| Art. 9 al. 1 | 20.06.1995 | 01.01.1999 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 9 al. 2 | 20.06.1990 | 01.09.1990 | modifié | RO/AGS 1990 f 57 \| 58 |
+| Art. 9 al. 2 | 20.06.1995 | 01.01.1998 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 9 al. 3 | 20.06.1990 | 01.09.1990 | modifié | RO/AGS 1990 f 57 \| 58 |
+| Art. 9 al. 3 | 20.06.1995 | 01.01.1998 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 9 al. 4 | 20.06.1990 | 01.09.1990 | abrogé | RO/AGS 1990 f 57 \| 58 |
+| Art. 9 al. 4 | 20.06.1995 | 01.01.1999 | remis en vigueur | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 9 al. 5 | 20.06.1995 | 01.01.1999 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 9 al. 6 | 20.06.1995 | 01.01.1999 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 9a | 20.06.1990 | 01.09.1990 | introduit | RO/AGS 1990 f 57 \| 58 |
+| Art. 9a | 20.06.1995 | 01.01.1999 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 9b | 20.06.1990 | 01.09.1990 | introduit | RO/AGS 1990 f 57 \| 58 |
+| Art. 10 | 20.06.1990 | 01.09.1990 | révisé totalement | RO/AGS 1990 f 57 \| 58 |
+| Art. 10 al. 2 | 20.06.1995 | 01.01.1996 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 10 al. 3 | 20.06.1995 | 01.01.1996 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 13 al. 1 | 19.11.2010 | 01.07.2011 | modifié | BO/Abl. 48/2010, 26/2011 |
+| Art. 14 | 18.11.1988 | 01.01.1989 | révisé totalement | RO/AGS 1988 f 107 \| d 103 |
+| Art. 17 | 12.10.2006 | 01.01.2007 | abrogé | RO/AGS 2007 f 54, 423 \| d 54, 435 |
+| Art. 18a | 20.06.1995 | 01.01.1996 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 19a | 20.06.1995 | 01.01.1996 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 19a al. 1 | 11.09.2008 | 01.01.2009 | modifié | BO/Abl. 39/2008, 41/2008 |
+| Art. 20 | 20.06.1995 | 01.01.1996 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 20 | 11.09.2008 | 01.01.2009 | remis en vigueur | BO/Abl. 39/2008, 41/2008 |
+| Art. 20 al. 1 | 12.11.1993 | 01.01.1994 | modifié | RO/AGS 1993 f 33 \| d 38 |
+| Art. 21 | 20.06.1995 | 01.01.1996 | révisé totalement | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 21 | 11.09.2008 | 01.01.2009 | révisé totalement | BO/Abl. 39/2008, 41/2008 |
+| Art. 22 | 20.06.1995 | 01.01.1996 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 23 | 20.06.1995 | 01.01.1996 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 24 | 20.06.1995 | 01.01.1996 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 27 | 19.11.2010 | 01.07.2011 | abrogé | BO/Abl. 48/2010, 26/2011 |
+| Art. 27a | 20.06.1995 | 01.01.1996 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 28 | 19.11.2010 | 01.07.2011 | abrogé | BO/Abl. 48/2010, 26/2011 |
+| Art. 29 al. 3 | 20.06.1995 | 01.01.1996 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 30 al. 2 | 20.06.1995 | 01.01.1996 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 30 al. 2 | 19.11.2010 | 01.07.2011 | abrogé | BO/Abl. 48/2010, 26/2011 |
+| Art. 30a | 20.06.1995 | 01.01.1996 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 31 | 12.11.1993 | 01.01.1994 | abrogé | RO/AGS 1993 f 33 \| d 38 |
+| Art. 31 al. 1 | 20.06.1990 | 01.09.1990 | modifié | RO/AGS 1990 f 57 \| 58 |
+| Art. 32 | 20.06.1995 | 01.01.1996 | révisé totalement | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. A1-1 | 18.11.1988 | 01.01.1989 | révisé totalement | RO/AGS 1988 f 107 \| d 103 |
+| Art. A1-1 | 20.06.1990 | 01.09.1990 | révisé totalement | RO/AGS 1990 f 57 \| 58 |
+| Art. A1-1 | 20.06.1995 | 01.01.1996 | révisé totalement | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Titre A2 | 11.09.2008 | 01.01.2009 | abrogé | BO/Abl. 39/2008, 41/2008 |
+| Art. A2-1 | 12.11.1993 | 01.01.1994 | révisé totalement | RO/AGS 1993 f 33 \| d 38 |
+| Art. A2-1 | 20.06.1995 | 01.01.1996 | révisé totalement | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. A2-1 | 11.09.2008 | 01.01.2009 | abrogé | BO/Abl. 39/2008, 41/2008 |
