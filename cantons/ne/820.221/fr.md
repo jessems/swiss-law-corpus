@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.221"
 title: "Règlement d'exécution de la loi sur les mesures en faveur des invalides"
 lang: "fr"
-version: "2011-04-20"
-source: "https://www.lexfind.ch/tolv/56135/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/56136/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10571"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement d'exécution
 de la loi sur les mesures en faveur des invalides
 
 Etat au
-20 avril 2011
+er
+1 juillet 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 1)
@@ -74,8 +75,8 @@ RSN 832.30
 Reconnaissance
 
 Art. 3 La décision de reconnaissance est rendue par le Conseil d’Etat, sur
-requête de l’établissement, après enquête du service des établissements
-spécialisés (ci-après: SDES).
+requête de l’établissement, après enquête du service le service des institutions
+pour adultes et mineurs (ci-après: SIAM).
 
 Aide financière
 
@@ -132,14 +133,15 @@ si
 
 2
 
-En cas de nécessité, le SDES peut déroger exceptionnellement aux
+En cas de nécessité, le SIAM peut déroger exceptionnellement aux
 dispositions du présent article; il peut subordonner sa décision à
-l'accomplissement de certaines conditions, notamment à la fréquentation de
-cours.
 
 5)
 
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+6)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 7)
 Introduit par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
@@ -149,12 +151,15 @@ Introduit par A du 20 avril 2011 (FO 2011 N° 17) avec effet rétroactif au 1 ja
 9)
 RSN 601.8
 10)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-6)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 
 2
 
 820.221
+l'accomplissement de certaines conditions, notamment à la fréquentation de
+cours.
 Enseignants
 
 Art. 6 Si l'établissement dispense à ses pensionnaires un enseignement
@@ -164,8 +169,14 @@ législation cantonale en matière d'enseignement public.
 
 Educateurs
 
-Art. 711) 1Les personnes chargées de l'éducation des enfants ou des
+Art. 7
+Les personnes chargées de l'éducation des enfants ou des
 adolescents doivent avoir la formation et les aptitudes nécessaires.
+
+11)
+
+1
+
 2
 
 Sont considérés comme possédant la formation nécessaire:
@@ -174,11 +185,16 @@ a) les porteurs d'un diplôme d'éducateur spécialisé;
 b) les porteurs d'un diplôme ou d'un certificat de pédagogie délivrés par une
 école non spécialisée;
 c) les personnes dotées d'une formation d'éducateur spécialisé, de maître
-socio-professionnel ou d'une formation reconnue équivalente par le SDES,
+socio-professionnel ou d'une formation reconnue équivalente par le SIAM,
 après consultation des organismes paritaires concernés.
 
 B. Des homes pour invalides
-Art. 812) 1La direction ainsi que le personnel éducatif et d'encadrement
+12)
+
+1
+
+Art. 8
+La direction ainsi que le personnel éducatif et d'encadrement
 doivent posséder la formation, l'expérience et les aptitudes nécessaires à la
 bonne marche de tels homes.
 2
@@ -187,7 +203,7 @@ Sont notamment considérés comme possédant la formation nécessaire:
 
 a) les porteurs d'un diplôme d'éducateur spécialisé ou d'assistant social;
 b) les personnes bénéficiant d'une formation reconnue équivalente par le
-SDES.
+SIAM.
 
 C. Des ateliers d'occupation permanente et centres de réadaptation
 Art. 9 1La direction et les cadres responsables de l'atelier doivent posséder la
@@ -207,30 +223,31 @@ a) personnel
 
 Art. 1013)
 
-b) stagiaires
-
-Art. 1114)
-
-Secret de fonction
-
-Art. 12 Il est interdit aux personnes travaillant, à quelque titre que ce soit,
-dans un établissement de divulguer des faits dont elles ont eu connaissance
-
-1
-
 11)
 
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+12)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 13)
 Abrogé par A du 20 février 2006 (FO 2006 N° 15)
-14)
-Abrogé par A du 20 février 2006 (FO 2006 N° 15)
-12)
 
 3
 
 820.221
+14)
+
+b) stagiaires
+
+Art. 11
+
+Secret de fonction
+
+Art. 12 1Il est interdit aux personnes travaillant, à quelque titre que ce soit,
+dans un établissement de divulguer des faits dont elles ont eu connaissance
 dans l'exercice de leurs fonctions et qui doivent rester secrets en raison de
 leur nature, des circonstances ou d'instructions spéciales.
 2
@@ -267,7 +284,7 @@ Art. 1415)
 
 Les établissements doivent établir chaque année:
 
-a) un budget, lequel fait l'objet d'un examen par le SDES et est dûment
+a) un budget, lequel fait l'objet d'un examen par le SIAM et est dûment
 approuvé par le département;
 b) des comptes, selon le plan comptable élaboré par le Conseil d'Etat pour les
 établissements spécialisés pour enfants et adolescents et les homes pour
@@ -280,7 +297,7 @@ domicile légal, période de placement;
 d) un rapport d'activité.
 2
 
-Un exemplaire de ces documents doit être adressé au SDES.
+Un exemplaire de ces documents doit être adressé au SIAM.
 
 3
 
@@ -288,41 +305,55 @@ La comptabilité doit être tenue régulièrement à jour et adaptée à la natu
 l'importance de l'établissement et, pour les ateliers d'occupation, à l'étendue
 des affaires.
 
+14)
+15)
+
+4
+
+Abrogé par A du 20 février 2006 (FO 2006 N° 15)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+
+820.221
 B. Etablissements spécialisés pour enfants et adolescents, homes pour
 invalides et centres de réadaptation
 Obligation de
 renseigner
 
-Art. 1516) 1Les établissements ou homes sont tenus de fournir en tout temps
-au SDES tous renseignements et tous documents sur leur activité, leur
+16)
+
+1
+
+Art. 15
+Les établissements ou homes sont tenus de fournir en tout temps
+au SIAM tous renseignements et tous documents sur leur activité, leur
 personnel et leurs pensionnaires.
-15)
-
-4
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-
-820.221
 2
 
-Ils doivent informer le SDES de tout changement apporté à leurs statuts, à
+Ils doivent informer le SIAM de tout changement apporté à leurs statuts, à
 leur organisation ou à leur activité.
 
 C. Ateliers d'occupation
-Art. 1617) 1Le SDES doit pouvoir, en tout temps, examiner le fonctionnement
+17)
+
+1
+
+Art. 16
+Le SIAM doit pouvoir, en tout temps, examiner le fonctionnement
 des ateliers d'occupation. Sur demande, les directions sont tenues de fournir
 en tout temps renseignements, rapports et dossiers.
 2
 
 Les organes responsables des ateliers sont tenus d'informer immédiatement
-le SDES de tout événement spécial tel qu'une interruption d'exploitation de
+le SIAM de tout événement spécial tel qu'une interruption d'exploitation de
 longue durée, un changement d'orientation, etc.
 3
 
 La modification des statuts, le déménagement d'un atelier dans d'autres
 bâtiments, les transformations immobilières, ainsi que tous changements
 importants survenus dans l'organisation générale ou le fonctionnement des
-ateliers, doivent être immédiatement portés à la connaissance du SDES.
+ateliers, doivent être immédiatement portés à la connaissance du SIAM.
 
 TITRE V
 Participation aux frais d'exploitation
@@ -338,7 +369,7 @@ différence entre:
 l'assistance publique ou à d'autres répondants, fixée en fonction des
 prescriptions de l'Office fédéral des assurances sociales et, pour les
 rentiers AI dès 18 ans, en fonction de leurs ressources par décision du
-SDES, sur la base des dispositions édictées par le département,
+SIAM, sur la base des dispositions édictées par le département,
 et
 – l'excédent de dépenses calculé conformément aux articles 23 à 27 du
 présent règlement, après déduction des subventions de l'assuranceinvalidité à l'exploitation.
@@ -346,32 +377,35 @@ présent règlement, après déduction des subventions de l'assuranceinvalidité
 B. Pour les centres de réadaptation
 Art. 1819) Les frais d'exploitation pris en charge par l'Etat représentent
 l'excédent de dépenses calculé conformément aux articles 23 à 27 du présent
+16)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+18)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+19)
+Teneur selon A du 15 août 2007 (FO 2007 N° 61)
+17)
+
+5
+
+820.221
 règlement, après déduction des subventions de l'assurance-invalidité à
 l'exploitation.
 
 C. Pour les homes pour invalides
 Art. 1920) Les frais d'exploitation pris en charge par l'Etat représentent la
 différence entre:
-
-16)
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-18)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-19)
-Teneur selon A du 15 août 2007 (FO 2007 N° 61)
-20)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-17)
-
-5
-
-820.221
 – la part du prix de pension facturée au pensionnaire ou à ses parents,
 subsidiairement à l'assistance publique ou à d'autres répondants, fixée en
 fonction des ressources du pensionnaire (rente AI, allocation d'impotence,
-prestations complémentaires, revenus de titres, etc.) par le SDES, sur la
+prestations complémentaires, revenus de titres, etc.) par le SIAM, sur la
 base des directives du département,
 et
 – l'excédent de dépenses calculé conformément aux articles 23 à 27 du
@@ -380,7 +414,10 @@ Art. 20 Le subside d'exploitation est versé pour chaque pensionnaire jusqu'à
 l'âge légal AVS au plus tard.
 
 D. Pour les ateliers d'occupation
-Art. 2121) Les frais d'exploitation pris en charge par l'Etat représentent
+21)
+
+Art. 21
+Les frais d'exploitation pris en charge par l'Etat représentent
 l'excédent de dépenses calculé conformément aux articles 23 à 27 du présent
 règlement, après déduction des subventions de l'assurance-invalidité à
 l'exploitation.
@@ -395,12 +432,7 @@ pour chacun d'eux.
 Charges prises en
 considération
 
-23)
-
-1
-
-Art. 23
-Sont prises en considération les charges réelles occasionnées par
+Art. 2323) 1Sont prises en considération les charges réelles occasionnées par
 une gestion judicieuse et économique et dûment comptabilisées, qu'elles
 soient couvertes par l'établissement lui-même ou par un fonds qui en dépend.
 2
@@ -412,27 +444,33 @@ a) les salaires versés au personnel:
 collective de travail dûment approuvée par lui;
 – jusqu'à concurrence de la rétribution accordée par l'Etat, à qualification
 égales, à son personnel pour les mêmes fonctions, dans les autres cas;
-b) les prestations ordinaires versées à des institutions d'assurance ou de
-prévoyance en faveur du personnel, mais au maximum jusqu'à concurrence
-du 20% des salaires pris en considération; exceptionnellement, le SDES
-peut élever ce taux lorsque les salaires sont particulièrement bas;
-c) les prestations extraordinaires versées à des institutions d'assurance ou de
-prévoyance en faveur du personnel sous la forme de contribution d'entrée
-ou de rappels de cotisations, dans la mesure où ces prestations ont été
-préalablement admises par le SDES;
-d) les rentes et allocations versées à d'anciens employés;
-21)
 
+20)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+21)
 Teneur selon A du 15 août 2007 (FO 2007 N° 61)
+22)
 Teneur selon A du 15 août 2007 (FO 2007 N° 61)
 23)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 3 septembre 1997 (FO 1997 N°
-68) et A du 15 août 2007 (FO 2007 N° 61)
-22)
+Teneur selon A du 3 septembre 1997 (FO 1997 N° 68), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 
 6
 
 820.221
+b) les prestations ordinaires versées à des institutions d'assurance ou de
+prévoyance en faveur du personnel, mais au maximum jusqu'à concurrence
+du 20% des salaires pris en considération; exceptionnellement, le SIAM
+peut élever ce taux lorsque les salaires sont particulièrement bas;
+c) les prestations extraordinaires versées à des institutions d'assurance ou de
+prévoyance en faveur du personnel sous la forme de contribution d'entrée
+ou de rappels de cotisations, dans la mesure où ces prestations ont été
+préalablement admises par le SIAM;
+d) les rentes et allocations versées à d'anciens employés;
 e) la valeur des denrées fournies par une exploitation agricole annexe, mais
 au maximum jusqu'à concurrence des prix du marché;
 f) les frais d'acquisition du linge de maison et des vêtements professionnels, à
@@ -445,14 +483,14 @@ dont les immeubles ne sont pas ou plus hypothéqués;
 – jusqu'à concurrence de l'amortissement effectif des hypothèques dans
 les autres cas. Toutefois, est alors également compris dans ce montant
 l'amortissement des biens mobiliers autres que les véhicules à moteur;
-– jusqu'à concurrence du montant annuel convenu avec le SDES en
+– jusqu'à concurrence du montant annuel convenu avec le SIAM en
 s'inspirant des normes précitées, pour les établissements dépendant de
 collectivités publiques;
 i) les frais d'entretien des bâtiments nécessaires à la bonne maintenance des
 immeubles, mais jusqu'à concurrence de 2% de la valeur d'assuranceincendie, y compris le supplément d'un avenant éventuel.
 Les frais occasionnés par des travaux de réparation et d'entretien
 extraordinaires dépassant les normes admises peuvent, moyennant entente
-préalable avec le SDES, être amortis sur un nombre d'exercices limité (5
+préalable avec le SIAM, être amortis sur un nombre d'exercices limité (5
 ans par exemple), ou être activés au bilan dans la mesure où ils entraînent
 une plus value des bâtiments;
 j) les frais d'aménagements extérieurs des bâtiments, dans la mesure où ils
@@ -461,14 +499,18 @@ k) l'amortissement des véhicules à moteur jusqu'à concurrence de 20% de
 leur prix d'acquisition, déduction faite des subventions fédérales ou
 cantonales éventuelles, des dons et du montant de reprise des anciens
 véhicules.
-Demeurent réservés les cas spéciaux qui sont négociés avec le SDES;
+Demeurent réservés les cas spéciaux qui sont négociés avec le SIAM;
 l) l'amortissement des biens mobiliers autres que les véhicules à moteur
 jusqu'à concurrence de 10% de la valeur résiduelle au bilan, sous réserve
 des dispositions prévues à la lettre h, deuxième tiret.
 Pour les ateliers d'occupation à vocation industrielle, cet amortissement
 peut être pris en considération jusqu'à concurrence de 20% de la valeur
-résiduelle au bilan, le SDES étant toutefois autorisé à déroger à cette
-norme en cas de nécessité;
+résiduelle au bilan, le SIAM étant toutefois autorisé à déroger à cette norme
+en cas de nécessité;
+
+7
+
+820.221
 m) les frais d'acquisition de biens immobiliers autres que les véhicules à
 moteur, dans la mesure où ils n'ont pas entraîné une augmentation de la
 valeur au bilan;
@@ -476,10 +518,6 @@ n) les frais effectifs d'entretien et de réparation des biens mobiliers;
 o) les intérêts versés effectivement à des tiers;
 p) le solde des frais de l'aumônerie spécialisée organisée dans certaines
 institutions, après versement de la contribution des églises.
-
-7
-
-820.221
 Charges non
 prises en
 considération
@@ -528,6 +566,9 @@ en cas d'accident, de maladie ou de service militaire.
 
 Demeure réservé l'article 26.
 
+8
+
+820.221
 Recettes non
 prises en
 considération
@@ -540,10 +581,6 @@ c) le produit des collectes et autres recettes de même nature;
 d) les dons et legs.
 Art. 27 Les charges et recettes des exploitations agricoles annexes ne sont
 prises en considération, dans la mesure prévue aux articles 23 à 26, que si
-
-8
-
-820.221
 ces exploitations servent principalement à l'approvisionnement de
 l'établissement ou si elles revêtent une grande importance pour l'application de
 mesures éducatives ou pédagogiques.
@@ -555,8 +592,8 @@ a) ordinaire
 
 Art. 2824) 1Un établissement ou atelier d'occupation ne peut prétendre à une
 participation aux frais d'exploitation enregistrés pendant un exercice déterminé
-que s'il adresse à cet effet une requête au SDES dans les 6 mois qui suivent
-la clôture de cet exercice.
+que s'il adresse à cet effet une requête au SIAM dans les 6 mois qui suivent la
+clôture de cet exercice.
 2
 
 La demande de participation doit être rédigée sur une formule spéciale
@@ -565,29 +602,43 @@ toutes les pièces justificatives exigées.
 b) extraordinaire
 
 Art. 2925) Si un établissement ou atelier d'occupation éprouve des difficultés
-de trésorerie et qu'il est à même de l'établir, il peut obtenir du SDES un ou des
+de trésorerie et qu'il est à même de l'établir, il peut obtenir du SIAM un ou des
 acomptes provisoires.
 
 Recours
 
-Art. 3026) Les décisions prises par le SDES peuvent faire l'objet d'un recours
+Art. 3026) Les décisions prises par le SIAM peuvent faire l'objet d'un recours
 au département, puis au Tribunal cantonal, conformément à la loi sur
 l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
-27)
-1983 , et à la loi sur la procédure et la juridiction administratives, du 27 juin
-28)
-1979 .
+198327), et à la loi sur la procédure et la juridiction administratives, du 27 juin
+197928).
 
+24)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+25)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+26)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+27)
+RSN 152.100
+28)
+RSN 152.130
+
+9
+
+820.221
 TITRE VII
 Octroi de subsides en cas de placement dans des établissements
 ou ateliers, homes, sis hors du canton, d'enfants, d'adolescents,
 d'invalides adultes domiciliés dans le canton
-29)
-
-1
-
-Art. 31
-Les placements hors du canton dans un établissement ou un
+Art. 3129) 1Les placements hors du canton dans un établissement ou un
 home d’enfants, d’adolescents ou d’adultes invalides domiciliés dans le
 canton, ou la fréquentation d’ateliers d’occupation hors du canton par ces
 mêmes personnes sont régis par la convention intercantonale relative aux
@@ -606,37 +657,16 @@ lequel se trouve l’établissement, le home ou l’atelier d’occupation.
 Le Conseil d’Etat peut reconnaître par voie d’arrêté des établissements,
 homes ou ateliers sis hors du canton qui ne font pas partie de la liste établie
 par la CIIS, mais pour lesquels un subside cantonal est versé en cas de
-24)
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
-er
-et A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-27)
-RSN 152.100
-28)
-RSN 152.130
-29)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-25)
-26)
-
-9
-
-820.221
 placement d’enfants, d’adolescents ou d’adultes invalides domiciliés dans le
-canton, agréé au préalable par le SDES.
+canton, agréé au préalable par le SIAM.
 
 TITRE VIII
 Frais de construction
 Frais considérés
 
-1
-
-Art. 32 Sont considéré comme frais de construction au sens de la loi, et
-pour autant qu'il concernent des immeubles nécessaires au fonctionnement de
-l'institution, les dépenses pour:
+Art. 32 1Sont considérés comme frais de construction au sens de la loi, et
+pour autant qu'ils concernent des immeubles nécessaires au fonctionnement
+de l'institution, les dépenses pour:
 a) la construction, l'agrandissement ou la transformation de bâtiments, y
 compris les logements du personnel qui sont indispensables à
 l'établissement;
@@ -650,15 +680,10 @@ Sont en outre applicables, par analogie et lorsque les projets sont également
 subventionnés par l'assurance-invalidité, les directives de l'office des
 constructions fédérales concernant le calcul de la part du coût de construction
 à considérer dans l'octroi des subventions fédérales.
-30)
-
-1
-
 Procédure
 
-Art. 33
-Les demandes de subventions à la construction doivent parvenir
-au SDES avant d'engager les dépenses.
+Art. 3330) 1Les demandes de subventions à la construction doivent parvenir
+au SIAM avant d'engager les dépenses.
 
 Document
 accompagnant la
@@ -669,6 +694,19 @@ demande
 L'institution doit, dans ce but, constituer un dossier complet comprenant:
 
 a) un rapport à l'appui des motifs justifiant la nécessité du projet;
+29)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+30)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+
+10
+
+820.221
 b) un descriptif détaillé du projet architectural et pédagogique;
 c) un plan de situation (1:500 ou 1:1000) avec indication des constructions et
 des limites du terrain;
@@ -682,22 +720,11 @@ incendie et valeur de rendement, prix du m2 usuel dans la région, extrait du
 registre foncier;
 h) en cas de droit de superficie, la copie du contrat;
 i) en cas de location, la copie du contrat.
-
 Octroi
 
 Art. 34 Les décisions de subventions sont rendues conformément à la loi et
 au présent règlement.
-
-30)
-
-10
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-
-820.221
-1
-
-Art. 35 Les subventions doivent être restituées si l'institution s'écarte du but
+Art. 35 1Les subventions doivent être restituées si l'institution s'écarte du but
 qui a justifié leur octroi ou interrompt son exploitation.
 2
 
@@ -714,7 +741,12 @@ applicable aux demandes de subventions relatives à l'exercice 1988.
 
 Il abroge le règlement d'exécution de la loi sur les mesures en faveur des
 invalides, du 30 avril 197431).
-Art. 3732) 1Le département est chargé de veiller à l'exécution du présent
+32)
+
+1
+
+Art. 37
+Le département est chargé de veiller à l'exécution du présent
 règlement.
 2
 
