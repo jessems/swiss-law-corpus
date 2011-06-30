@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "440.11"
 title: "Kulturförderungsverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/129687/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/129691/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23076"
 format: "pdf"
 ---
@@ -19,9 +19,8 @@ Der Regierungsrat,
 gestützt auf § 5 des Kulturförderungsgesetzes vom 1. Februar 1970
 (KFG)2,
 beschliesst:
-§ 1. 1 Die kantonale Kulturförderung bezweckt ein vielfältiges Ziele der
-kulturelles Leben und wahrt die Unabhängigkeit des kulturellen Schaf- Kulturförderung
-fens.
+§ 1. 1 Die kantonale Kulturförderung bezweckt ein vielfältiges kul- Ziele der
+turelles Leben und wahrt die Unabhängigkeit des kulturellen Schaffens. Kulturförderung
 2 Es werden in erster Linie Institutionen, Veranstaltungen, Werke
 und kulturell Schaffende gefördert, die zum Kanton in einer engen
 Beziehung stehen.
@@ -44,8 +43,10 @@ kommission
 2 Der Regierungsrat wählt auf Antrag der Direktion die weiteren,
 a. Bestand
 höchstens 20 Mitglieder der Kommission.
-3 Die Amtsdauer beträgt vier Jahre. Wiederwahl ist einmal möglich.
-1. 7. 10 - 69
+3 Die Mitglieder werden der Amtsdauer des Regierungsrates folgend
+gewählt. Sie können längstens acht Jahre der Kommission angehören.3
+
+1. 7. 11 - 73
 
 1
 
@@ -70,10 +71,7 @@ unterbreiten.
 
 d. Fachgruppen
 
-§ 7. 1 Die Direktion bildet aus dem Kreis der Mitglieder der
-Kulturförderungskommission ständige Fachgruppen. Zur Behandlung
-einzelner Geschäfte kann die Fachstelle Kultur weitere Fachgruppen
-bilden.
+§ 7. 1 Die Direktion bildet aus dem Kreis der Mitglieder der Kulturförderungskommission ständige Fachgruppen. Zur Behandlung einzelner Geschäfte kann die Fachstelle Kultur weitere Fachgruppen bilden.
 2 Die Fachstelle lädt die Fachgruppen zu Sitzungen ein und nimmt
 daran mit beratender Stimme teil.
 3 Die Fachgruppen geben zu Gesuchen und Geschäften, die ihnen
@@ -95,9 +93,11 @@ nicht ein.
 Inkrafttreten
 
 1
-2
-
-2
 
 OS 65, 339; Begründung siehe ABl 2010, 1187.
 LS 440.1.
+3 Fassung gemäss RRB vom 30. März 2011 (OS 66, 398; ABl 2011, 1015). In
+Kraft seit 1. Juli 2011.
+2
+
+2
