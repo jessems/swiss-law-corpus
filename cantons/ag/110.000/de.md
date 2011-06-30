@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2011-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/1028/show_as_json"
+version: "2011-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/1067/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Aargau
 
-Vom 25.06.1980 (Stand 01.03.2011)
+Vom 25.06.1980 (Stand 01.07.2011)
 
 Das Aargauer Volk,
 
@@ -834,7 +834,7 @@ gibt sich nachstehende Verfassung:
 
 <sup>1</sup> Der Kanton wird in die Bezirke Aarau, Baden, Bremgarten, Brugg, Kulm, Laufenburg, Lenzburg, Muri, Rheinfelden, Zofingen und Zurzach eingeteilt.
 
-<sup>2</sup> Grenzänderungen können durch Gesetz vorgenommen werden. Die betroffenen Gemeinden sind vorgängig anzuhören.
+<sup>2</sup> Die Zuteilung der Gemeinden zu den Bezirken sowie Grenzänderungen erfolgen nach Anhörung der betroffenen Gemeinden durch Dekret. Lehnt eine Gemeinde die Zuteilung ab, unterliegt der Beschluss des Grossen Rates der fakultativen Volksabstimmung. \*
 
 ## 6.2. Die Gemeinden
 
@@ -1154,6 +1154,7 @@ Bd. 10 S. 561
 | 23.03.2010 | 01.01.2011 | § 98 Abs. 1, lit. c) | geändert | 2010/5-06 |
 | 23.03.2010 | 01.01.2011 | § 98 Abs. 1, lit. c<sup>bis</sup>) | eingefügt | 2010/5-06 |
 | 23.03.2010 | 01.01.2011 | § 98 Abs. 2 | geändert | 2010/5-06 |
+| 21.09.2010 | 01.07.2011 | § 103 Abs. 2 | geändert | 2011/3-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1217,6 +1218,7 @@ Bd. 10 S. 561
 | § 99 Abs. 1, lit. a<sup>bis</sup>) | 25.06.2002 | 01.01.2003 | eingefügt | 2002 S. 353 |
 | § 99 Abs. 3 | 22.12.1998 | 01.01.2001 | eingefügt | 2000 S. 279 |
 | § 100 Abs. 3 | 24.03.2009 | 01.03.2010 | eingefügt | 2010 S. 9 |
+| § 103 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-03 |
 | § 108 | 20.05.2003 | 01.01.2004 | Titel geändert | 2003 S. 288 |
 | § 108 Abs. 1 | 20.05.2003 | 01.01.2004 | geändert | 2003 S. 288 |
 | § 126a | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 195 |
