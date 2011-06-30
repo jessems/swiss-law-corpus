@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "212.221"
 title: "Beschluss des Kantonsrates über die Zahl der Mitglieder des Bezirksgerichts Dietikon"
 lang: "de"
-version: "2006-03-27"
-source: "https://www.lexfind.ch/tolv/124012/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/124015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22292"
 format: "pdf"
 ---
@@ -17,15 +17,18 @@ Dietikon
 Der Kantonsrat,
 nach Einsichtnahme in die Anträge des Obergerichts vom 14. Dezember 20052 und der Justizkommission vom 8. März 2006,
 beschliesst:
-I. Die Zahl der Stellenprozente des auf 1. Juli 2008 zu installierenden Bezirksgerichts Dietikon wird auf 450 und die Zahl der Mitglieder dieses Gerichts auf mindestens sechs festgesetzt.
+I.3 Die Zahl der Stellenprozente des Bezirksgerichts Dietikon
+wird auf 550 und die Zahl der Mitglieder dieses Gerichts auf mindestens sieben festgesetzt.
 II. Veröffentlichung in der Gesetzessammlung.
 
 1
-2
 
 OS 61, 121.
 ABl 2006, 123.
+3 Fassung gemäss KRB vom 29. März 2010 (OS 65, 234; ABl 2009, 2083). In
+Kraft seit 1. Juli 2011.
+2
 
-1. 7. 06 - 53
+1. 7. 11 - 73
 
 1
