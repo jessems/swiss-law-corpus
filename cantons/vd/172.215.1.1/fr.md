@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.215.1.1"
 title: "ARRÊTÉ sur la composition des départements et les noms des services de l'administration"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/124539/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/124543/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22358"
 format: "pdf"
 ---
@@ -19,37 +19,26 @@ du 1 juillet 2007
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu l’article 14 du règlement du 1er juillet 2007 sur les départements de l’administration
-
-A
-
+vu l’article 14 du règlement du 1er juillet 2007 sur les départements de l’administration A
 vu le préavis de la Chancellerie d’Etat
 arrête
 
-Art. 1
+Art. 1 1
 1
 
-Le Département de la sécurité et de l’environnement comprend les services suivants :
-
-
-
-
-
-
-
-
-
+Le Département de la sécurité et de l'environnement comprend les services suivants :
 
-Secrétariat général
-Police cantonale
-Service des automobiles et de la navigation
-Service de la sécurité civile et militaire
-Service des eaux, sols et assainissement
-Service des forêts, de la faune et de la nature
-Service de l’environnement et de l’énergie
-Service de la consommation et des affaires vétérinaires
-Bureau de l’égalité entre femmes et hommes.
-
+– Secrétariat général
+– Police cantonale
+– Service des automobiles et de la navigation
+– Service de la sécurité civile et militaire
+– Service des eaux, sols et assainissement
+– Service des forêts, de la faune et de la nature
+– Service de l'environnement et de l'énergie
+– Service de la consommation et des affaires vétérinaires
+– ...
+1bis
+Ce département comprend l'entité stratégique suivante : Bureau de l'égalité entre femmes et hommes.
 2
 
 Ce département est chargé des relations avec l’Etablissement d’assurance contre l’incendie et les éléments naturels du
@@ -58,13 +47,13 @@ Art. 2
 1
 
 Le Département de la formation, de la jeunesse et de la culture comprend les services suivants :
-
-
-
-
-
-
-
+–
+–
+–
+–
+–
+–
+–
 
 Secrétariat général
 Direction générale de l’enseignement obligatoire
@@ -78,55 +67,47 @@ Art. 3
 1
 
 Le Département de l’intérieur comprend les services suivants :
-
-
-
-
-
 
+– Secrétariat général
+– Service juridique et législatif
+– Service de la population
+– Service pénitentiaire
+– Service des communes et des relations institutionnelles.
 2
-
-Secrétariat général
-Service juridique et législatif
-Service de la population
-Service pénitentiaire
-Service des communes et des relations institutionnelles.
-
 Le Ministère public est administrativement rattaché à ce département.
-
 Art. 4
 1
 
 Le Département de la santé et de l’action sociale comprend les services et institutions suivants :
-
-
-
-
+–
+–
+–
+–
+–
 
 Secrétariat général
 Service des assurances sociales et de l’hébergement
 Service de prévoyance et d’aide sociales
 Service de la santé publique
-
-172.215.1.1
-
-
-A. composition des départements et noms des services
-
 Hospices cantonaux.
 
 Art. 5
 1
 
 Le Département de l’économie comprend les services suivants :
-
-
-
-
-
-
+–
 
 Secrétariat général
+
+172.215.1.1
+–
+–
+–
+–
+–
+
+A. composition des départements et noms des services
+
 Service de l’emploi
 Service de l’agriculture
 Service de l’éducation physique et du sport
@@ -137,11 +118,11 @@ Art. 6
 1
 
 Le Département des infrastructures comprend les services suivants :
-
-
-
-
-
+–
+–
+–
+–
+–
 
 Secrétariat général
 Service des routes
@@ -153,22 +134,14 @@ Art. 7
 1
 
 Le Département des finances et des relations extérieures comprend les services suivants :
-
-
-
-
-
 
+– Secrétariat général
+– Administration cantonale des impôts
+– Service d’analyse et de gestion financières
+– Service du personnel de l’Etat de Vaud
+– Service de recherche et d’information statistiques.
 2
-
-Secrétariat général
-Administration cantonale des impôts
-Service d’analyse et de gestion financières
-Service du personnel de l’Etat de Vaud
-Service de recherche et d’information statistiques.
-
 La Chancellerie d’Etat et le Contrôle cantonal des finances sont rattachés administrativement à ce département.
-
 Art. 8
 1
 
@@ -180,15 +153,18 @@ Art. 9
 Le Département des finances et des relations extérieures est chargé de l’exécution du présent arrêté qui entre en vigueur
 le 1er juillet 2007.
 
-172.215.1.1
-
 Tableau des modifications ( AdésA )
+
+172.215.1.1
 
 en vigueur
 Etat au 01.07.2007
 
 Arrêté sur la composition des départements et les noms des
 services de l’administration (AdésA)
+
+172.215.1.1-01
+
 du 01.07.2007
 
 (RA/FAO 13.07.2007)
@@ -196,6 +172,33 @@ du 01.07.2007
 ev le 01.07.2007
 
 (RA/FAO 13.07.2007)
+
+modif. en
+
+(RA/FAO 15.07.2011)
+
+ev le 01.07.2011
+
+(RA/FAO 15.07.2011)
+
+bloc le 29.06.2011
+Actes liés
+Art.
+1
+1
+
+Alinéa(s)
+1
+1bis
+
+En vigueur le
+
+Etat
+Modification
+Introduction
+
+historique
+historique
 
 172.215.1.1
 
