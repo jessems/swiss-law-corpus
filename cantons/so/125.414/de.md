@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.414"
 title: "Reglement über die Geschäftsführung und Organisation des Richteramtes Olten-Gösgen"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/80825/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/80827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16361"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Reglement über die Geschäftsführung
 und Organisation des Richteramtes
 Olten-Gösgen
-Vom 29. August 2006 (Stand 1. Oktober 2006)
+Vom 29. August 2006 (Stand 1. Juli 2011)
 
 Die Geschäftsleitung des Richteramts Olten-Gösgen
 gestützt auf § 60sexies des Gesetzes über die Gerichtsorganisation vom
@@ -114,7 +114,7 @@ e)
 ist Vorgesetzter oder Vorgesetzte der Amtsgerichtsschreiber oder
 Amtsgerichtsschreiberinnen;
 f)
-ist Informationsstelle im Sinne des Informations- und Datenschutzgesetzes vom 21. Februar 20011) und stellt die Information gegenüber der Gerichtsverwaltungskommission und gegen innen sicher;
+ist Informationsstelle im Sinne des Informations- und Datenschutzgesetzes vom 21. Februar 2001 1) und stellt die Information gegenüber der Gerichtsverwaltungskommission und gegen innen sicher;
 
 1)
 
@@ -167,15 +167,25 @@ die Geschäftsleitung übertragenen Aufgaben.
 3. Finanzkompetenzen
 § 8
 1
-Über Auslagen im Prozess wie Zeugengelder, Expertisen oder Übersetzungshonorare entscheidet der Amtsgerichtspräsident oder die Amtsgerichtspräsidentin bzw. dessen oder deren Stellvertretung.
+Verpflichtungen im Zusammenhang mit Fällen (wie Expertisen, Zeugengelder, Übersetzungshonorare) begründet der zuständige Gerichtspräsident oder die zuständige Gerichtspräsidentin.*
 2
-Für alle übrigen Ausgaben des Richteramtes ist der geschäftsleitende
-Amtsgerichtspräsident oder die geschäftsleitende Amtsgerichtspräsidentin
-zuständig, soweit das übergeordnete Recht die Zuständigkeit nicht anderweitig regelt.
+Andere Verpflichtungen bis zum Wert von Fr. 300.- begründet der leitende Gerichtspräsident oder die leitende Gerichtspräsidentin, über diesen
+Wert hinausgehende Verpflichtungen die Geschäftsleitung.*
 
 3
 
 125.414
+Visa auf Rechnungen für Gutachten und andere Beweismassnahmen leistet der zuständige Gerichtsschreiber oder der Amtsgerichtsschreiber mit
+dem zuständigen Präsidenten, beziehungsweise deren Stellvertreter, Visa
+auf den übrigen Rechnungen und Buchungsbelegen ein Kanzleimitarbeiter
+oder Gerichtsschreiber mit dem Amtsgerichtsschreiber oder dem leitendem
+Gerichtspräsidenten, beziehungsweise deren Stellvertreter.*
+4
+Die Geschäftsleitung erlässt zuhanden der Gerichtskasse jeweils aktuelle
+Listen der Zeichnungsberechtigten für Kreditoren- und Buchungsbelege,
+Zulagen- und Abzugsmeldungen sowie für deren Freigabe, mitsamt Unterschriftsmustern.*
+3
+
 4. Information
 § 9
 1
@@ -196,3 +206,71 @@ Die Einspruchsfrist ist am 30. November 2006 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 8. Dezember 2006.
 
 4
+
+125.414
+Änderungstabelle - Nach Beschluss
+Beschluss
+26.04.2011
+26.04.2011
+26.04.2011
+26.04.2011
+
+Inkrafttreten
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+Element
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 8 Abs. 4
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2011,15
+GS 2011,15
+GS 2011,15
+GS 2011,15
+
+5
+
+125.414
+Änderungstabelle - Nach Artikel
+Element
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 8 Abs. 4
+
+6
+
+Beschluss
+26.04.2011
+26.04.2011
+26.04.2011
+26.04.2011
+
+Inkrafttreten
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2011,15
+GS 2011,15
+GS 2011,15
+GS 2011,15
