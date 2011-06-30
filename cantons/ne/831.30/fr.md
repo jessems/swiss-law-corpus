@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.30"
 title: "Règlement du fonds de désendettement et de prévention à l'endettement"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61030/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/61032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11548"
 format: "pdf"
 ---
@@ -15,15 +15,17 @@ août
 1999
 
 Règlement
-du fonds de désendettement et
-de prévention à l'endettement
+du fonds de désendettement et de prévention à
+l'endettement
 
 Etat au
-24 mai 2006
+er
+1 juillet 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide au désendettement et à la prévention de l'endettement, du
-29 septembre 19981);
+1)
+29 septembre 1998 ;
 sur la proposition du conseiller d'Etat, chef du Département des finances et
 des affaires sociales,
 arrête:
@@ -63,20 +65,17 @@ Il est présidé par le conseiller d'Etat, chef du Département de la santé et 
 affaires sociales.
 c) fonctionnement
 
-Art. 4 1Le Conseil de fondation prend ses décisions à la majorité des
+1
+
+Art. 4 Le Conseil de fondation prend ses décisions à la majorité des
 membres présents.
 2
 
 En cas d'égalité, la voix du président est prépondérante.
 
-Comité de
-direction
-a) composition
+o
 
-Art. 5 1Le comité de direction est l'organe exécutif du fonds. Il est composé
-de 5 membres nommés par le Conseil d'Etat qui en désigne également le
-président.
-FO 1999 No 63
+FO 1999 N 63
 1)
 RSN 831.3
 2)
@@ -85,6 +84,16 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 1
 
 831.30
+1
+
+Comité de
+direction
+a) composition
+
+Art. 5 Le comité de direction est l'organe exécutif du fonds. Il est composé
+de 5 membres nommés par le Conseil d'Etat qui en désigne également le
+président.
+
 b) attributions
 
 2
@@ -114,8 +123,8 @@ En cas d'égalité, la voix du président est prépondérante.
 
 Secrétariat
 
-Art. 7 Le secrétariat du fonds est assuré par le service des mineurs et des
-tutelles.
+Art. 73) Le secrétariat du fonds est assuré par le service de protection de
+l'adulte et de la jeunesse.
 
 Gestion
 
@@ -127,24 +136,26 @@ Le service financier de l'Etat tient la comptabilité du fonds.
 
 2
 
-Il est également chargé de ses placements, ainsi que du recouvrement de ses
-prêts.
+Il est également chargé de ses placements, ainsi que du recouvrement de
+ses prêts.
 Contrôle des
 comptes
 
-Art. 93) Les comptes du fonds sont contrôlés par l'Inspection des finances.
+Art. 94) Les comptes du fonds sont contrôlés par l'Inspection des finances.
 
 CHAPITRE 2
 Aide au désendettement et à la prévention de l'endettement
 Ayant droit
 
-Art. 10 1Des prêts préventifs de l'endettement ou de désendettement peuvent
+1
+
+Art. 10 Des prêts préventifs de l'endettement ou de désendettement peuvent
 être accordés à toute famille suisse ou au bénéfice d'une autorisation
 d'établissement, domiciliée dans le canton depuis une année au moins.
 2
 
-Aux mêmes conditions, des prêts peuvent être exceptionnellement accordés à
-des personnes seules.
+Aux mêmes conditions, des prêts peuvent être exceptionnellement accordés
+à des personnes seules.
 But des prêts
 
 Art. 11 Les prêts ont pour but l'assainissement total de la situation financière
@@ -158,10 +169,24 @@ Remboursement
 Art. 12 Les prêts sont en principe remboursables dans un délai maximum de
 cinq ans selon un plan établi préalablement.
 
-Conditions d'octroi
+Conditions d'octroi Art. 13
 
-Art. 13 1L'aide au désendettement et à la prévention de l'endettement revêt
+1
+
+L'aide au désendettement et à la prévention de l'endettement revêt
 un caractère subsidiaire.
+
+3)
+4)
+
+2
+
+er
+
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+831.30
 2
 
 Elle n'intervient que dans la mesure où, sans elle, l'endettement menace,
@@ -171,13 +196,6 @@ existe et est difficile, voire impossible à éliminer.
 Elle suppose, en outre, que la famille ou la personne qui en fait la demande
 soit, avec le suivi et sous la surveillance du service agréé qui a présenté le
 dossier, en mesure d'exécuter le plan de remboursement prévu.
-3)
-
-2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-831.30
 Demande
 
 Art. 14 1La demande de prêt doit être adressée sur formule officielle au
@@ -187,7 +205,8 @@ liste dressée par le Conseil de fondation.
 
 Exceptionnellement le comité de direction, s'il le juge utile, peut entrer en
 matière sur une demande de prêt présentée par un service social ne figurant
-pas sur la liste de ceux reconnus mais offrant toutes les garanties nécessaires.
+pas sur la liste de ceux reconnus mais offrant toutes les garanties
+nécessaires.
 3
 
 La demande de prêt fournit des indications sur:
@@ -216,8 +235,8 @@ Il décide ensuite de l'octroi ou du refus du prêt sollicité.
 
 3
 
-Il peut en assortir l'octroi au respect de certaines conditions, notamment en ce
-qui concerne les modalités de remboursement et l'engagement de ne pas
+Il peut en assortir l'octroi au respect de certaines conditions, notamment en
+ce qui concerne les modalités de remboursement et l'engagement de ne pas
 contracter de nouvelles dettes.
 4
 
@@ -247,29 +266,29 @@ conditions fixées, le comité de direction peut, en tout temps, révoquer sa
 décision et réclamer le remboursement immédiat du prêt, au besoin par voie
 de poursuites.
 
+3
+
+831.30
 CHAPITRE 3
 Dispositions transitoires et finales
 Entrée en vigueur
 
-Art. 184) Le Département de la santé et des affaires sociales est chargé de
+Art. 185) Le Département de la santé et des affaires sociales est chargé de
 l'exécution du présent règlement, qui entre en vigueur immédiatement et qui
 s'applique aux dossiers en cours.
 
-4)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-3
-
-831.30
 Abrogation
 
-Art. 19 Le règlement du fonds de désendettement et de prévention sociale en
-faveur de la famille, du 6 juin 1994, est abrogé.
+Art. 19 Le règlement du fonds de désendettement et de prévention sociale
+en faveur de la famille, du 6 juin 1994, est abrogé.
 
 Publication
 
 Art. 20 Le présent règlement sera publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
+5)
+
 4
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
