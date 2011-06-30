@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "730.200"
 title: "Gesetz über den interkommunalen Finanzausgleich"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/51409/rm"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/51410/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9755"
 format: "pdf"
 ---
@@ -54,11 +54,12 @@ c) 2) ina quota da solidaritad da las vischnancas da 6 pertschient dal
 tschains d'aua che pervegn ad ellas annualmain tenor las disposiziuns
 legalas respectivamain concessiunaras e che pervegn ad ellas da lur
 taxas da concessiun annualas per implants da pumpadi;
+
 1) M dals 16 da november 1992, 663; PCG 1992/93, 859
 2) versiun tenor il conclus dal pievel dals 7 da favrer 1999; M dals 11 d'avust
 
 1998, 139; PCG 1998/99, 382
-1-1-2008
+1-7-2011
 
 1
 
@@ -108,7 +109,9 @@ Art. 6 8)
 1
 La taglia supplementara vegn incassada en pertschients da la taglia
 chantunala simpla.
-
+2
+Las persunas giuridicas ch'èn suttamessas a la taglia tenor l'artitgel 5
+litera d ston far ina contabilitad separada per lur activitad d'interpresa.
 1) versiun tenor il conclus dal pievel dals 7 da favrer 1999; M dals 11 d'avust
 
 1998, 139; PCG 1998/99, 382
@@ -122,21 +125,17 @@ chantunala simpla.
 
 2
 
-1-1-2008
+1-7-2011
 
 Lescha davart la gulivaziun da finanzas intercommunala (LGF)
 
 730.200
 
-Las persunas giuridicas ch'èn suttamessas a la taglia tenor l'artitgel 5
-litera d ston far ina contabilitad separada per lur activitad d'interpresa.
 Questa contabilitad è er decisiva per fixar la tariffa. Sch'igl existan plirs
 manaschis, vegn la calculaziun da la taglia fatga per la tariffa totala.
 3
 Las disposiziuns da la lescha chantunala da taglia vegnan applitgadas
 confurm al senn.
-2
-
 Art. 7
 1
 Il cussegl grond fixescha a medem temp cun il pe da taglia per la taglia Pe da taglia
@@ -179,14 +178,24 @@ Il pe da taglia che po vegnir imputà per la gulivaziun da finanzas directa
 vala er per la gulivaziun da finanzas indirecta.
 1
 
-1-1-2008
+Art. 10
+Sch'i vegnan transferidas suenter l'entrada en vigur da questa lescha – Acquisiziun da
+tras in'acquisiziun da cumpensaziun intercommunala – reservas zuppadas cumpensaziun
+en in'autra vischnanca e sche quellas vegnan alura realisadas, ha
+l'emprima vischnanca il dretg da pretender ina taglia supplementara.
+1
+
+1-7-2011
 
 3
 
 730.200
 
-Acquisiziun da
-cumpensaziun
+Lescha davart la gulivaziun da finanzas intercommunala (LGF)
+La summa da la pretensiun vegn calculada sin fundament da las reservas
+zuppadas ch'èn vegnidas transferidas a l'autra vischnanca, sch'ellas èn er
+propi vegnidas realisadas.
+2
 
 Surpli da la taglia
 supplementara
@@ -199,18 +208,6 @@ d'incassament
 
 Procedura
 
-Lescha davart la gulivaziun da finanzas intercommunala (LGF)
-
-Art. 10
-1
-Sch'i vegnan transferidas suenter l'entrada en vigur da questa lescha –
-tras in'acquisiziun da cumpensaziun intercommunala – reservas zuppadas
-en in'autra vischnanca e sche quellas vegnan alura realisadas, ha
-l'emprima vischnanca il dretg da pretender ina taglia supplementara.
-2
-La summa da la pretensiun vegn calculada sin fundament da las reservas
-zuppadas ch'èn vegnidas transferidas a l'autra vischnanca, sch'ellas èn er
-propi vegnidas realisadas.
 Art. 11
 1
 Quella part da la taglia supplementara che na vegn betg bunifitgada a las
@@ -243,25 +240,30 @@ da taxaziun en il senn da la lescha chantunala da taglia.
 4
 La vischnanca survegn invista en las actas da taglia.
 
-1) versiun tenor il conclus dal pievel dals 7 da favrer 1999; vesair A tar l'art. 3
-2) DG 720.000
-
-4
-
-1-1-2008
-
-Lescha davart la gulivaziun da finanzas intercommunala (LGF)
-
 2.
-
-730.200
+Princip
 
 DIEVER DALS MEDS FINANZIALS
 
-Art. 15 1)
+Art. 15 3)
 1
-Ils meds finanzials che stattan a disposiziun per la gulivaziun da finanzas Princip
+Ils meds finanzials che stattan a disposiziun per la gulivaziun da finanzas
 ston vegnir applitgads per contribuziuns da gulivaziun a vischnancas
+1) versiun tenor il conclus dal pievel dals 7 da favrer 1999; vesair A tar l'art. 3
+2) DG 720.000
+3) versiun tenor CCG dals 7 da december 2005; PCG 2005/2006, 749; M dals 6 da
+
+settember 2005, 997; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
+schaner 2007
+
+4
+
+1-7-2011
+
+Lescha davart la gulivaziun da finanzas intercommunala (LGF)
+
+730.200
+
 finanzialmain deblas e per contribuziuns per promover fusiuns da
 vischnancas.
 2
@@ -269,54 +271,65 @@ Las contribuziuns da gulivaziun a vischnancas vegnan impundidas:
 a) per la gulivaziun da la forza fiscala;
 b) per contribuziuns ad ovras publicas;
 c) per la gulivaziun dal basegn spezial.
-3 2)
+3 1)
 Davart la garanzia respectivamain davart la refusa da contribuziuns,
 per las qualas i n'exista nagin dretg legal, decida la regenza definitivamain.
 Art. 16
-1
 Vischnancas ch'èn finanzialmain deblas e che han ina forza fiscala Gulivaziun da la
 relativa ch'è pli bassa che las contribuziuns dal fond ch'èn idas en media a forza fiscala
-lur favur survegnan contribuziuns or dal fond, per che lur capacitad
+lur favur, survegnan contribuziuns or dal fond, per che lur capacitad
 finanziala s'avischinia a la media chantunala.
-2 3)
+1
+
+2 2)
 La gulivaziun da la forza fiscala relativa ha lieu pass per pass cun ina
 contribuziun da basa e cun ina contribuziun sut il titel da la dotaziun
 minimala.
-3 4)
-En in emprim pass gulivescha la contribuziun da basa la forza fiscala
-relativa che manca, e quai en ina dimensiun minimala.
-4 5)
-En in segund pass vegn la forza fiscala relativa gulivada supplementarmain cun la dotaziun minimala. Il dretg da survegnir contribuziuns per
-quai han las vischnancas da las gruppas da forza finanziala quatter e
-tschintg cun in pe da taglia da minimalmain 120 pertschient da la taglia
-1) versiun tenor CCG dals 7 da december 2005; PCG 2005/2006, 749; M dals 6 da
+3
+
+3)En in emprim pass gulivescha la contribuziun da basa la forza fiscala
+
+relativa mancanta fin ad ina tariffa da gulivaziun da 60 fin 65 pertschient
+da la media chantunala.
+4 4)
+En in segund pass gulivescha la dotaziun minimala la forza fiscala
+relativa fin ad ina tariffa da gulivaziun da 75 fin 100 pertschient da la
+media chantunala. Il dretg da survegnir contribuziuns per quai han las
+vischnancas cun in pe da taglia da minimalmain 120 pertschient da la
+taglia chantunala simpla. La dotaziun minimala vegn limitada a 1 000
+abitantas ed abitants e reducida per maximalmain la mesadad per
+vischnancas cun main che 1 000 abitantas ed abitants.
+5 5)
+La regenza fixescha annualmain las tariffas da gulivaziun.
+1) integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+
+(LGA); CUL 2006, FUC 3321; entrà en vigur il 1. da schaner 2007
+2) versiun tenor CCG dals 7 da december 2005; PCG 2005/2006, 749; M dals 6 da
 
 settember 2005, 997; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
 schaner 2007
-2) integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3321; entrà en vigur il 1. da schaner 2007
-3) versiun tenor CCG dals 7 da december 2005; PCG 2005/2006, 749; M dals 6 da
-settember 2005, 997; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
-schaner 2007
-4) versiun tenor CCG dals 7 da december 2005; PCG 2005/2006, 749; M dals 6 da
-settember 2005, 997; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
-schaner 2007
-5) versiun tenor CCG dals 7 da december 2005; PCG 2005/2006, 749; M dals 6 da
-settember 2005, 997; mess en vigur cun CR dals 23 da matg 2006 per il 1. da
-schaner 2007
-1-1-2008
+3) versiun tenor CCG dals 16 da favrer 2011; M dals 26 d'october 2010, 589; PCG
+2010/2011, 518; mess en vigur cun CR dals 14 da zercladur 2011 per il 1. da
+fanadur 2011
+4) versiun tenor CCG dals 16 da favrer 2011; M dals 26 d'october 2010, 589; PCG
+2010/2011, 518; mess en vigur cun CR dals 14 da zercladur 2011 per il 1. da
+fanadur 2011
+5) versiun tenor CCG dals 16 da favrer 2011; M dals 26 d'october 2010, 589; PCG
+2010/2011, 518; mess en vigur cun CR dals 14 da zercladur 2011 per il 1. da
+fanadur 2011
+1-7-2011
 
 5
 
 730.200
 
 Lescha davart la gulivaziun da finanzas intercommunala (LGF)
-chantunala simpla. La dotaziun minimala po vegnir limitada e reducida
-sin basa dal dumber d'abitantas e d'abitants.
-5 1)
-Il cussegl grond fixescha las dimensiuns per gulivar la forza fiscala
-relativa sco er il dumber d'abitantas e d'abitants per limitar e per reducir la
-dotaziun minimala. El po colliar ils dretgs cun ulteriuras cundiziuns.
+6 1)
+En il rom da fusiuns da vischnancas po la regenza reducir il pe da
+taglia ch'è necessari per la dotaziun minimala durant in termin transitoric
+da maximalmain 15 onns a 90 pertschient da la taglia chantunala simpla e
+fixar la limita d'abitantas e d'abitants sco er la reducziun da las
+contribuziuns en il cas singul.
 
 Forza fiscala
 
@@ -357,15 +370,15 @@ dimensiun dals custs imputabels e fixescha l'import da las contribuziuns e
 da la resalva persunala.
 1
 
-1) integraziun tenor CCG dals 7 da december 2005; PCG 2005/2006, 749; M dals
+1) versiun tenor CCG dals 16 da favrer 2011; M dals 26 d'october 2010, 589; PCG
 
-6 da settember 2005, 997; mess en vigur cun CR dals 23 da matg 2006 per il
-1. da schaner 2007
+2010/2011, 518; mess en vigur cun CR dals 14 da zercladur 2011 per il 1. da
+fanadur 2011
 2) versiun tenor l'art. 184 al. 2 da la lescha da taglia; DG 720.000
 
 6
 
-1-1-2008
+1-7-2011
 
 Lescha davart la gulivaziun da finanzas intercommunala (LGF)
 
@@ -427,7 +440,7 @@ schaner 2007
 1. da schaner 2007
 4) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3321; entrà en vigur il 1. da schaner 2007
-1-1-2008
+1-7-2011
 
 7
 
@@ -485,29 +498,40 @@ tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 
 8
 
-1-1-2008
+1-7-2011
 
 Lescha davart la gulivaziun da finanzas intercommunala (LGF)
 
 Art.
 
-26 1)
+26 1
 
+730.200
+
+)
+
+Pajament unic al
+
+Al fond da gulivaziun da finanzas vegnan assegnads meds finanzials fond
+chantunals unics en la dimensiun da 220 milliuns francs. Quests meds
+finanzials servan a finanziar fusiuns da vischnancas sco er projects per
+restructurar la gulivaziun da finanzas. Il cussegl grond conceda il credit
+necessari en atgna cumpetenza.
 Art.
 
 27 2)
-
-730.200
 
 Art. 28
 Questa lescha entra en vigur il 1. da schaner 1994. Ella remplazza la Entrada en vigur
 lescha dals 12 da mars 1967 3).
 
-1) abolì tenor il conclus dal pievel dals 7 da favrer 1999; vesair A tar l'art. 3
+1) versiun tenor CCG dals 16 da favrer 2011; M dals 26 d'october 2010, 589; PCG
+
+2010/2011, 518; mess en vigur cun CR dals 14 da zercladur 2011 per il 1. da
+fanadur 2011
 2) abolì tenor il conclus dal pievel dals 7 da favrer 1999; vesair A tar l'art. 3
 3) CUL 1967, 314 e midadas tenor il register da materias dal cudesch da dretg
-
 grischun
-1-1-2008
+1-7-2011
 
 9
