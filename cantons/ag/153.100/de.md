@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/3077/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/3079/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der
 kantonalen Verwaltung (Organisationsgesetz )
-Vom 26. März 1985 (Stand 1. Januar 2011)
+Vom 26. März 1985 (Stand 1. Juli 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 94 Abs. 1 der Kantonsverfassung,
@@ -59,8 +59,8 @@ Körperschaften mitwirken, die einen Erwerb bezwecken. Vorbehalten bleiben
 Mandate in öffentlichen oder gemeinnützigen Unternehmungen, die der
 Wahrnehmung besonderer öffentlicher Interessen von Kanton oder Bund dienen.
 
-§ 3
 Zugehörigkeit zur Bundesversammlung
+§ 3
 Nicht mehr als ein Mitglied des Regierungsrates darf der Bundesversammlung
 angehören.
 2
@@ -95,17 +95,19 @@ Departemente und die Zuteilung der freien Aufgaben, veränderten Voraussetzungen
 an.
 § 5a 1) …
 § 5b 2) Organisation der beruflichen Vorsorge
-1
 Der Grosse Rat kann für die Pensionskassen des kantonalen Personals und der
 Lehrkräfte der Volksschulen selbstständige öffentliche Anstalten mit eigener
 Rechtspersönlichkeit schaffen.
+
+1
+
 1)
 
 2)
 
 2
 
-Aufgehoben durch § 40 AbS. 1 des Gesetzes über die wirkungsorientierte Steuerung von
+Aufgehoben durch § 40 Abs. 1 des Gesetzes über die wirkungsorientierte Steuerung von
 Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft seit 1. August 2005
 (AGS 2005 S. 226).
 Eingefügt durch Ziff. 1 des Gesetzes zur Anpassung der Führungsstrukturen vom
@@ -144,8 +146,8 @@ als selbständige öffentliche Anstalt mit eigener Rechtspersönlichkeit schaffe
 
 1
 
-§ 6
 Sitz der Verwaltung
+§ 6
 Sitz der kantonalen Verwaltung ist Aarau.
 2
 Der Regierungsrat kann einzelne betrieblich geeignete Verwaltungseinheiten und
@@ -209,13 +211,13 @@ endgültigen Abschluss ermächtigt.
 
 4
 
-Fassung gemäss § 40 AbS. 1 des Gesetzes über die wirkungsorientierte Steuerung von
+Fassung gemäss § 40 Abs. 1 des Gesetzes über die wirkungsorientierte Steuerung von
 Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft seit 1. August 2005
 (AGS 2005 S. 226).
 Fassung gemäss Ziff. 1 des Gesetzes zur Anpassung der Führungsstrukturen vom
 16. September 1997, in Kraft seit 1. Januar 1998 (AGS 1997 S. 346).
 Submissionsdekret (SubmD) vom 26. November 1996 (SAR 150.910)
-Aufgehoben durch § 40 AbS. 1 des Gesetzes über die wirkungsorientierte Steuerung von
+Aufgehoben durch § 40 Abs. 1 des Gesetzes über die wirkungsorientierte Steuerung von
 Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft seit 1. August 2005
 (AGS 2005 S. 226).
 
@@ -227,6 +229,7 @@ Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das
 Archivwesen (IDAG) vom 24. Oktober 2006 2) zu informieren.
 § 13
 Vollzug und Rechtspflege
+1
 Der Regierungsrat erledigt jene Geschäfte selber, die auf Grund von Verfassung
 und Gesetz oder wegen ihrer Bedeutung nicht nachgeordneten Stellen zugewiesen
 werden können.
@@ -240,7 +243,6 @@ sicher und regelt den Erlass von Richtlinien und Weisungen. 3)
 Bearbeitung, Archivierung und Schutz von Akten und Daten der kantonalen
 Verwaltung erfolgen nach den Vorschriften des Gesetzes über die Information der
 Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG). 1)
-1
 
 1.2. Der Regierungsrat als Kollegium
 § 14
@@ -275,7 +277,7 @@ Fassung gemäss Ziff. II./3. des Gesetzes über die Information der Öffentlichk
 Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006, in Kraft seit 1. Juli 2008
 (AGS 2008 S. 66).
 SAR 150.700
-Fassung gemäss § 40 AbS. 1 des Gesetzes über die wirkungsorientierte Steuerung von
+Fassung gemäss § 40 Abs. 1 des Gesetzes über die wirkungsorientierte Steuerung von
 Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft seit 1. August 2005
 (AGS 2005 S. 226).
 
@@ -383,7 +385,7 @@ einzelnen Mitgliedern.
 
 2)
 
-Fassung gemäss § 40 AbS. 1 des Gesetzes über die wirkungsorientierte Steuerung von
+Fassung gemäss § 40 Abs. 1 des Gesetzes über die wirkungsorientierte Steuerung von
 Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft seit 1. August 2005
 (AGS 2005 S. 227).
 Eingefügt durch Ziff. II./5. des Gesetzes über die Verwaltungsrechtspflege
@@ -445,7 +447,7 @@ Unterzeichnung ermächtigen.
 
 8
 
-Fassung gemäss § 40 AbS. 1 des Gesetzes über die wirkungsorientierte Steuerung von
+Fassung gemäss § 40 Abs. 1 des Gesetzes über die wirkungsorientierte Steuerung von
 Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft seit 1. August 2005
 (AGS 2005 S. 227).
 
@@ -489,12 +491,15 @@ höchstens 20 Jahren und bis zum 70. Altersjahr angehören.
 Diese Regelung gilt für Regierungsräte während ihrer Amtszeit nicht.
 1
 
+9
+
+153.100
+
 4. Bezirksorganisation
 § 36
 Bezirke; Bestand, Änderungen und Bezirkshauptorte
 1
-Bestand und Änderungen der Bezirke richten sich nach § 103 der
-Kantonsverfassung.
+… 1)
 2
 Bezirkshauptorte sind:
 Bezirk
@@ -512,13 +517,6 @@ Baden
 Bremgarten
 
 Bremgarten
-
-9
-
-153.100
-Bezirk
-
-Gemeinde
 
 Brugg
 
@@ -550,23 +548,35 @@ Zofingen
 
 Zurzach
 
-Zurzach 1)
+Bad Zurzach 2)
 
 § 37
 Kreise
 1
-Der Regierungsrat teilt die Bezirke in Kreise ein.
+… 1)
 2
-Den betroffenen Gemeinden steht das Beschwerderecht an den Grossen Rat zu.
+Die Zuteilung der Gemeinden zu Kreisen erfolgt nach Anhörung der betroffenen
+Gemeinden durch Dekret. 2)
 § 38
 Bezirksverwaltung
+1
 In jedem Bezirk besteht ein Bezirksamt. Der Grosse Rat legt die Anzahl der
-Grundbuchämter und der Nachführungsgeometer fest. 2)
+Grundbuchämter und der Nachführungsgeometer fest. 3)
 2
 Die Bezirksverwaltungsstellen erfüllen die ihnen durch die Rechtsetzung
 übertragenen Aufgaben.
-1
+1)
+2)
+3)
 
+10
+
+Aufgehoben am 21. September 2010, in Kraft seit 1. Juli 2011 (AGS 2011/3-4)
+Fassung vom 21. September 2010, in Kraft seit 1. Juli 2011 (AGS 2011/3-4)
+Fassung gemäss Ziff. 1 des Gesetzes über Massnahmen des Finanzpakets 1998 vom
+9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 115).
+
+153.100
 § 39
 Organisation der Bezirksverwaltungsstellen
 1
@@ -579,26 +589,14 @@ in Anspruch nehmen und bei den zuständigen Gemeindebehörden Gemeindepolizei
 anfordern.
 3
 Im Übrigen regelt der Regierungsrat die Organisation der Bezirksverwaltungsstellen.
-§ 40
 Sitz der Bezirksverwaltungsstellen
+§ 40
 Das Bezirksamt hat seinen Sitz am Bezirkshauptort.
-
-1
-
-1)
-2)
-
-10
-
-Heute: Bad Zurzach
-Fassung gemäss Ziff. 1 des Gesetzes über Massnahmen des Finanzpakets 1998 vom
-9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 115).
-
-153.100
 2
-
 Der Regierungsrat kann die übrigen Bezirksverwaltungsstellen an andere Orte
 verlegen.
+1
+
 § 40a 1) Stellvertretung Bezirksämter
 Die Bezirksamtmänner sowie ihre Stellvertreterinnen und Stellvertreter können
 sich bei der Erfüllung ihrer Aufgaben bezirksübergreifend vertreten.
@@ -631,56 +629,68 @@ Projektleitungen einsetzen.
 2
 In die Koordinationsstellen können auch Mitglieder berufen werden, die der
 Verwaltung nicht angehören.
-
-6. Übergangs- und Schlussbestimmungen
-§ 44
-Verwaltungsrechtspflegegesetz
-1
-Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 2) wird wie folgt
-ergänzt:
-Text im betreffenden Erlass eingefügt.
-
 1)
-2)
 
 Eingefügt am 16. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-3)
-AGS Bd. 7 S. 199
 
 11
 
 153.100
+6. Übergangs- und Schlussbestimmungen
+§ 44
+Verwaltungsrechtspflegegesetz
+1
+Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 1) wird wie folgt
+ergänzt:
+Text im betreffenden Erlass eingefügt.
 § 45
 Inkrafttreten, Vollzug
 1
 Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Der Regierungsrat
 bestimmt den Zeitpunkt des Inkrafttretens und erlässt die zur Ausführung dieses
 Gesetzes erforderlichen Bestimmungen.
-
-12
-
-153.100
-
-§ 46
 Aufhebung bisherigen Rechts
+§ 46
 1
-Die §§ 1 und 3 des Gesetzes über die Bezirks- und Kreiseinteilung vom 6. Mai
-1840 1) sind aufgehoben. § 2 des genannten Gesetzes wird auf den Zeitpunkt des
-Inkrafttretens der gestützt auf § 37 des vorliegenden Gesetzes durch den
-Regierungsrat zu erlassenden Verordnung aufgehoben.
+… 2)
 2
-Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854 2) ist
+Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854 3) ist
 aufgehoben.
 3
 Das Dekret über die Zugehörigkeit eines Mitgliedes des Regierungsrates zur
-Bundesversammlung vom 25. Februar 1969 3) ist aufgehoben.
+Bundesversammlung vom 25. Februar 1969 4) ist aufgehoben.
 4
 Die Bestimmungen des Dekretes über die Organisation und Geschäftsführung des
-Regierungsrates und seiner Departemente vom 17. März 1969 4) sind mit Ausnahme
-von § 23 5) aufgehoben.
+Regierungsrates und seiner Departemente vom 17. März 1969 5) sind mit Ausnahme
+von § 23 6) aufgehoben.
 5
 Die Verordnung über die Finanzverwaltung der Landeskirchen und der
-Kirchgemeinden vom 9. Januar 1929 6) ist aufgehoben.
-§ 47 7) …
+Kirchgemeinden vom 9. Januar 1929 7) ist aufgehoben.
+
+1)
+2)
+3)
+4)
+5)
+6)
+
+7)
+
+12
+
+AGS Bd. 7 S. 199
+Aufgehoben am 21. September 2010, in Kraft seit 1. Juli 2011 (AGS 2011/3-4)
+AGS Bd. 1 S. 121
+AGS Bd. 7 S. 171
+AGS Bd. 7 S. 229, 795
+§ 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons Aargau
+(Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993,
+aufgehoben. (AGS Bd. 14 S. 421)
+AGS Bd. 2 S. 407
+
+153.100
+
+§ 47 1) …
 
 Aarau, den 26. März 1985
 
@@ -690,27 +700,12 @@ Staatsschreiber
 i.V. SALM
 
 Angenommen in der Volksabstimmung vom 22. September 1985.
-Inkrafttreten: 1. Januar 1986 8)
+Inkrafttreten: 1. Januar 1986 2)
 
 1)
+
 2)
-3)
-4)
-5)
 
-6)
-7)
-
-8)
-
-SAR 117.100
-AGS Bd. 1 S. 121
-AGS Bd. 7 S. 171
-AGS Bd. 7 S. 229, 795
-§ 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons Aargau
-(Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993,
-aufgehoben. (AGS Bd. 14 S. 421)
-AGS Bd. 2 S. 407
 Aufgehoben durch Gesetz vom 26. Februar 2002, in Kraft seit 1. Januar 2003 (AGS 2002
 S. 351).
 RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
