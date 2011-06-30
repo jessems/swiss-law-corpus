@@ -3,22 +3,22 @@ jurisdiction: "SO"
 number: "733.11"
 title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/77478/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/77479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15543"
 format: "pdf"
 ---
 
 733.11
 Verordnung über den Strassenverkehr
-Vom 3. März 1978 (Stand 1. Januar 1997)
+Vom 3. März 1978 (Stand 1. Juli 2011)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 106 Absätze 2 und 3, Artikel 3 Absatz 2 des Bundesgesetzes über den Strassenverkehr vom 19. Dezember 1958 1), Artikel 4 des
 Bundesgesetzes über Ordnungsbussen im Strassenverkehr vom 24. Juni
-19702), Artikel 702 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 19073), Artikel 37 Absatz 2 und 38 Ziffern 1 und 6 der Kantonsverfassung vom 22. Oktober 18874), § 2 des Gesetzes über die Gerichtsorganisation vom 13. März 19775), § 30 des Gesetzes über den Bau und Unterhalt der
+19702), Artikel 702 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 19073), Artikel 37 Absatz 2 und 38 Ziffern 1 und 6 der Kantonsverfassung vom 22. Oktober 1887 4), § 2 des Gesetzes über die Gerichtsorganisation vom 13. März 19775), § 30 des Gesetzes über den Bau und Unterhalt der
 Strassen vom 2. Dezember 19286), § 86 des Volksschulgesetzes vom 14. September 19697), §§ 241, 246 und 262 Absätze 3 und 4 des Gesetzes über die
-Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 19548)
+Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954 8)
 beschliesst:
 
 1. Allgemeines
@@ -86,9 +86,8 @@ Das Departement des Innern ist insbesondere zuständig für:
 a)*
 die Bewilligung motorsportlicher Veranstaltungen nach Anhören
 des Bau- und Justizdepartementes, der Kantonspolizei, der Motorfahrzeugkontrolle und der betroffenen Gemeinde;
-b)
-die Behandlung der Einsprachen gegen unrichtige oder fehlende Signale oder Markierungen nach Artikel 106 der Verordnung über die
-Stras-sensignalisation vom 31. Mai 1963 (SSV)2);
+b)*
+…
 c)*
 …
 § 5
@@ -111,36 +110,39 @@ f)
 die Bekanntgabe der Verkehrsbedingungen nach Artikel 110 Absatz
 5 SSV, nach Rücksprache mit der Kantonspolizei;
 g)*
-der Vollzug von § 23 dieser Verordnung bei Kantonsstrassen.
+der Vollzug von § 23 dieser Verordnung bei Kantonsstrassen;
+h)*
+die Behandlung der Einsprachen gegen unrichtige oder fehlende Signale oder Markierungen nach Art. 106 der Verordnung über die
+Strassensignalisation vom 31. Mai 1963 (SSV);
+i)*
+die Anordnung der Signalisation sowie die Aufsicht im Rahmen von
+Artikel 105 SSV.
 § 6
 Kantonspolizei
 1
 Die Kantonspolizei ist insbesondere zuständig für:
 a)
 die Kontrolle über die gewerbsmässige Vermietung von Motorfahrzeugen im Rahmen von Artikel 70 der Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr vom 27.
-Oktober 1976 (VZV)3);
+Oktober 1976 (VZV)2);
 b)
 die Meldung der Strassenverkehrsunfälle nach Artikel 128 Absatz
 3 VZV;
-c)
-die Durchführung der Verkehrskontrollen nach den Artikeln
-130 ff. VZV;
-d)
-die Anordnung der Signalisation sowie die Aufsicht im Rahmen von
-Artikel 105 SSV;
+
 1)
 2)
-3)
 
 2
 
 Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
-SR 741.21.
 SR 741.51.
 
 733.11
-e)*
+c)
 
+die Durchführung der Verkehrskontrollen nach den Artikeln
+130 ff. VZV;
+d)* …
+e)*
 die Gewährung von Parkierungserleichterungen an Ärzte, Gemeindekrankenschwestern, Gehbehinderte und an Führer von Transportfahrzeugen für Behinderte;
 f)*
 …
@@ -192,8 +194,6 @@ die Erteilung von Ausnahmebewilligungen für die Benützung von
 Strassen oder die Verwendung von Motorfahrzeugen;
 k)
 die Erteilung der Bewilligung zur Ausbildung von LastwagenführerLehrlingen nach Artikel 17 VZV;
-l)
-die Erteilung eines Führerausweises für Motorfahrräder vor Erreichen des vierzehnten Altersjahres nach Artikel 28 VZV;
 1)
 2)
 3)
@@ -205,6 +205,7 @@ BGS 511.55.
 3
 
 733.11
+l)
 m)
 n)
 o)
@@ -217,6 +218,7 @@ u)
 v)
 w)*
 
+die Erteilung eines Führerausweises für Motorfahrräder vor Erreichen des vierzehnten Altersjahres nach Artikel 28 VZV;
 die Bewilligung zur Durchführung von Versuchsfahrten im Sinne von
 Artikel 53 SVG;
 die Bewilligung zur Überführung eines Fahrzeuges durch Vorladung
@@ -226,18 +228,19 @@ die Bewilligung zur Verwendung von Ersatzfahrzeugen nach Artikel
 67 Absatz 4 SVG;
 die Bekanntgabe der Namen von Fahrzeughaltern und ihrer Versicherer nach Artikel 104 Absatz 5 SVG;
 Ausnahmebewilligungen für Personentransporte;
-Bewilligungen nach VRV, soweit nicht ausdrücklich eine andere Behörde zuständig erklärt wird, nötigenfalls nach Anhören der Kantonspolizei oder des Bau- und Justizdepartementes;
+Bewilligungen nach VRV, soweit nicht ausdrücklich eine andere Behörde zuständig erklärt wird, nötigenfalls nach Anhören der
+Kantonspolizei oder des Bau- und Justizdepartementes;
 die Überwachung der Versicherungspflicht nach der Verordnung
 über Haftpflicht und Versicherungen im Strassenverkehr vom 20. November 19591);
 den Vollzug der Verordnung über Bau und Ausrüstung der Strassenfahrzeuge vom 27. August 19692);
-den Vollzug der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer vom 6. Mai 19813), in Zusammenarbeit mit den Polizeiorganen;
+den Vollzug der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer vom 6. Mai 1981 3), in Zusammenarbeit mit den Polizeiorganen;
 die Bezeichnung der Vertrauensärzte und der zur summarischen Prüfung des Gehörs und des Sehvermögens ermächtigten Stellen im Sinne von Artikel 7 VZV.
 
 3. Massnahmen gegenüber Fahrzeugführern
 § 8
 Abteilung Administrativmassnahmen im Strassenverkehr
 1
-Die Abteilung Administrativmassnahmen im Strassenverkehr4) ist zuständig zum Erlass von Administrativmassnahmen, insbesondere:
+Die Abteilung Administrativmassnahmen im Strassenverkehr 4) ist zuständig zum Erlass von Administrativmassnahmen, insbesondere:
 a)
 Verwarnung;
 b)
@@ -255,7 +258,6 @@ Verbot des Führens von Motorfahrzeugen, für die ein Führerausweis
 nicht erforderlich ist;
 g)
 Verbot des Radfahrens oder des Führens von Tierfuhrwerken;
-
 1)
 2)
 3)
@@ -290,53 +292,46 @@ Das Departement des Innern ist zuständig für den Entzug des Führerausweises.
 Zuständigkeit
 1
 Verkehrsmassnahmen im Sinne von Artikel 3 Absätze 2-5 SVG werden für
-Kantonsstrassen durch das Departement des Innern, für Gemeindestrassen
-und andere öffentliche Strassen durch den Einwohnergemeinderat erlassen; die Gemeinden können ein anderes Organ als zuständig erklären. Die
-Polizeikorps der Gemeinden (§ 23 Gesetz über die Kantonspolizei1)) erlassen die Verkehrsmassnahmen in eigener Kompetenz. Die Genehmigungspflicht durch das Departement des Innern nach § 10 Absatz 2 dieser Verordnung entfällt. Treffen Kantonsstrassen mit Gemeindestrassen zusammen, so verfügt das Departement des Innern alle Verkehrsmassnahmen im
-Bereich der Verzweigung. Der Erlass von Verkehrsmassnahmen auf Waldstrassen richtet sich nach der Waldgesetzgebung.*
+Kantonsstrassen durch das Bau- und Justizdepartement, für Gemeindestrassen und andere öffentliche Strassen durch den Einwohnergemeinderat
+erlassen; die Gemeinden können ein anderes Organ als zuständig erklären.
+Die Polizeikorps der Gemeinden (§ 23 Gesetz über die Kantonspolizei) erlassen die Verkehrsmassnahmen in eigener Kompetenz. Die Genehmigungspflicht durch das Bau- und Justizdepartement nach § 10 Absatz 2 dieser Verordnung entfällt. Treffen Kantonsstrassen mit Gemeindestrassen zusammen, so verfügt das Bau- und Justizdepartement alle Verkehrsmassnahmen im Bereich der Verzweigung. Der Erlass von Verkehrsmassnahmen auf
+Waldstrassen richtet sich nach der Waldgesetzgebung.*
 2
-Die von den Gemeinden erlassenen Verkehrsmassnahmen sind nach Veröffentlichung im Publikationsorgan der Gemeinde dem Departement des
-Innern zur Genehmigung vorzulegen. Gegen die Massnahmen kann innert
-10 Tagen seit der Veröffentlichung beim Departement des Innern Beschwerde geführt werden. Gemeindebeschlüsse über andere Verkehrsanordnungen sind dem Departement des Innern mitzuteilen.*
+Die von den Gemeinden erlassenen Verkehrsmassnahmen sind nach Veröffentlichung im Publikationsorgan der Gemeinde dem Bau- und Justizdepartement zur Genehmigung vorzulegen. Gegen die Massnahmen kann innert 10 Tagen seit der Veröffentlichung beim Bau- und Justizdepartement
+Beschwerde geführt werden. Gemeindebeschlüsse über andere Verkehrsanordnungen sind dem Bau- und Justizdepartement mitzuteilen.*
 3
-Vor dem Erlass oder der Genehmigung einer Verkehrsmassnahme auf
-Kantonsstrassen ist das Bau- und Justizdepartement anzuhören, soweit die
-Massnahme nicht im Ausschuss der Verkehrskommission behandelt wurde
-und dabei ein Vertreter des Bau- und Justizdepartementes mitwirkte.*
+…*
 4
-Gegen die vom Departement des Innern für Kantonsstrassen erlassenen
-Verkehrsmassnahmen kann beim Departement des Innern innert 10 Tagen
-seit der Veröffentlichung im Amtsblatt Einsprache erhoben werden. Einspracheentscheide des Departementes des Innern können innert 10 Tagen
-durch Beschwerde an das Verwaltungsgericht weitergezogen werden.
+Gegen die vom Bau- und Justizdepartement für Kantonsstrassen erlassenen Verkehrsmassnahmen kann beim Bau- und Justizdepartement innert
+10 Tagen seit der Veröffentlichung im Amtsblatt Einsprache erhoben werden. Einspracheentscheide des Bau- und Justizdepartements können innert
+10 Tagen durch Beschwerde an das Verwaltungsgericht weitergezogen
+werden.*
 5
-Verkehrsmassnahmen auf Strassen im privaten Eigentum bedürfen ebenfalls der Genehmigung durch das Departement des Innern, soweit nicht ein
-richterliches Verbot erwirkt wird.
+Verkehrsmassnahmen auf Strassen im privaten Eigentum bedürfen ebenfalls der Genehmigung durch das Bau- und Justizdepartement, soweit nicht
+ein gerichtliches Verbot erwirkt wird.*
 6
 Die Gemeinden können das Aufstellen von Betriebswegweisern bewilligen.*
 7
 Der Strasseneigentümer kann Ausnahmebewilligungen erteilen; die Signalisation richtet sich nach der SSV. Die Kantonspolizei erteilt Ausnahmebewilligungen in Zusammenhang mit den Kantonsstrassen.*
-1)
-
-BGS 511.11.
-
-5
-
-733.11
 § 11
 Verfahren
 1
-Das Departement des Innern verfügt und genehmigt die Verkehrsmassnahmen auf Antrag des Präsidenten der Verkehrskommission.*
-2
+Das Bau- und Justizdepartement verfügt und genehmigt die Verkehrsmassnahmen auf Antrag des Präsidenten der Verkehrskommission.*
+5
+
+733.11
 Der Präsident kann zur Prüfung und Vorbereitung der Verkehrsmassnahmen den Ausschuss der Verkehrskommission beiziehen.*
 3
 Der Vollzug der Verkehrsmassnahmen obliegt dem Amt für Verkehr und
 Tiefbau und den Gemeinden.*
+2
+
 § 12
 Verkehrskommission
 1
 Zur Bearbeitung grundsätzlicher Probleme des Strassenverkehrs, insbesondere der Verkehrssicherheit und zur Behandlung von Fragen der Verkehrserziehung, wählt der Regierungsrat eine Verkehrskommission bestehend aus 15 Mitgliedern. Ihr gehören insbesondere an:*
-a)
-der Sachbearbeiter des Departementes des Innern für Verkehrsmassnahmen, als Präsident;
+a)*
+der Sachbearbeiter des Bau- und Justizdepartements für Verkehrsmassnahmen, als Präsident;
 b)
 je ein Vertreter der Departemente Bau und Justiz und Inneres;
 c)
@@ -364,7 +359,7 @@ als Ombudsperson für Belange der Sicherheit im Strassenverkehr tätig ist*
 Grundsatz
 1
 Der Vollzug des Bundesgesetzes über Ordnungsbussen im Strassenverkehr
-vom 24. Juni 19701) und der Verordnung des Bundesrates über Ordnungsbussen im Strassenverkehr vom 22. März 19722) obliegt der Kantonspolizei
+vom 24. Juni 19701) und der Verordnung des Bundesrates über Ordnungsbussen im Strassenverkehr vom 22. März 1972 2) obliegt der Kantonspolizei
 und den Polizeikorps der Städte Grenchen, Olten und Solothurn.
 § 14
 Zuständige Polizeiorgane
@@ -372,6 +367,10 @@ Zuständige Polizeiorgane
 Zur Erhebung von Bussen auf der Strasse im Kantonsgebiet sind die Organe der Kantonspolizei ermächtigt.
 2
 Die zuständigen Gemeindebehörden bezeichnen die auf den Gemeindegebieten Grenchen, Olten und Solothurn zur Erhebung von Ordnungsbussen ermächtigten Polizeiorgane.
+3
+Im übrigen gelten die Vereinbarungen des Regierungsrates mit den Einwohnergemeinden der Städte Grenchen, Olten und Solothurn über die
+Kompetenzausscheidung zwischen der Kantonspolizei und den städtischen
+Polizeikorps.
 1)
 2)
 
@@ -381,11 +380,6 @@ SR 741.03.
 SR 741.031.
 
 733.11
-Im übrigen gelten die Vereinbarungen des Regierungsrates mit den Einwohnergemeinden der Städte Grenchen, Olten und Solothurn über die
-Kompetenzausscheidung zwischen der Kantonspolizei und den städtischen
-Polizeikorps.
-3
-
 § 15
 Uniformpflicht, Ausnahmen
 1
@@ -437,6 +431,7 @@ Bei Kurven, Einmündungen sowie Ein- und Ausfahrten sind Einfriedigungen, Bäume
 Bäume und Sträucher, deren Äste über die Grenze von Kantonsstrassen
 hinausreichen, sind vom Eigentümer bis auf die Höhe von 4,20 m aufzuschneiden. Die Gemeinden können eine ähnliche Reglementsbestimmung
 aufstellen.
+
 7
 
 733.11
@@ -454,7 +449,8 @@ Beiträge an die ausserordentlichen Reinigungsarbeiten erheben.
 Veranstaltungen längs Kantonsstrassen
 1
 Veranstaltungen, die auf das Verkehrsgeschehen Kantonsstrassen einen
-unmittelbaren Einfluss haben, bedürfen auf einer Bewilligung der Kantonspolizei oder der zuständigen Stadtpolizei. Soweit nach andern Bestimmungen eine Bewilligungspflicht besteht, ist die Polizei von der Bewilligungsbehörde zu orientieren.
+unmittelbaren Einfluss haben, bedürfen auf einer Bewilligung der
+Kantonspolizei oder der zuständigen Stadtpolizei. Soweit nach andern Bestimmungen eine Bewilligungspflicht besteht, ist die Polizei von der Bewilligungsbehörde zu orientieren.
 § 27
 Verkaufswagen
 1
@@ -561,12 +557,12 @@ eine andere Strafbestimmung anwendbar ist, mit Haft oder Busse bestraft.
 Rechtsmittel
 1
 Verfügungen der Motorfahrzeugkontrolle, der Kantonspolizei und der
-Abteilung Administrativmassnahmen im Strassenverkehr1) können innert
+Abteilung Administrativmassnahmen im Strassenverkehr 1) können innert
 10 Tagen mit Beschwerde an das Departement des Innern weitergezogen
 werden.
 2
-Verfügungen der Departemente können innert 10 Tagen durch Beschwerde an das Verwaltungsgericht weitergezogen werden. Bei Verfügungen
-des Bau- und Justizdepartementes bleibt § 50 Absatz 2 litera d des Gesetzes über die Gerichtsorganisation vom 13. März 19772) vorbehalten.
+Verfügungen der Departemente können innert 10 Tagen durch Beschwerde an das Verwaltungsgericht weitergezogen werden. Bei Verfügungen des Bau- und Justizdepartementes bleibt § 50 Absatz 2 litera d des
+Gesetzes über die Gerichtsorganisation vom 13. März 1977 2) vorbehalten.
 § 39
 Aufhebung bisherigen Rechts
 1
@@ -578,7 +574,7 @@ die Verordnung über den Motorfahrzeug- und Fahrradverkehr vom
 19. Juni 19333);
 b)
 die Verordnung über die Zuständigkeit und das Verfahren für den
-Erlass von Verkehrsmassnahmen vom 1. März 19744);
+Erlass von Verkehrsmassnahmen vom 1. März 1974 4);
 c)
 die Verordnung zum Bundesgesetz vom 24. Juni 1970 und zur Verordnung vom 22. März 1972 über Ordnungsbussen im Strassenverkehr vom 14. November 19725);
 d)
@@ -680,8 +676,6 @@ Beschluss
 07.05.1996
 02.07.1996
 
-12
-
 Inkrafttreten
 15.05.1986
 15.05.1986
@@ -760,6 +754,44 @@ Element
 § 22
 §9
 
+05.04.2011
+05.04.2011
+05.04.2011
+05.04.2011
+05.04.2011
+05.04.2011
+05.04.2011
+05.04.2011
+05.04.2011
+05.04.2011
+05.04.2011
+
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+§ 4 Abs. 1, b)
+§ 5 Abs. 1, g)
+§ 5 Abs. 1, h)
+§ 5 Abs. 1, i)
+§ 6 Abs. 1, d)
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 10 Abs. 4
+§ 10 Abs. 5
+§ 11 Abs. 1
+
+12
+
 Änderung
 geändert
 geändert
@@ -799,19 +831,63 @@ aufgehoben
 aufgehoben
 Sachüberschrift
 geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 
 GS Fundstelle
--
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+
+733.11
+Beschluss
+05.04.2011
+
+Inkrafttreten
+01.07.2011
+
+Element
+§ 12 Abs. 1, a)
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2011,12
+
+13
 
 733.11
 Änderungstabelle - Nach Artikel
 Element
 § 3 Abs. 1, e)
 § 4 Abs. 1, a)
+§ 4 Abs. 1, b)
 § 4 Abs. 1, c)
 § 5 Abs. 1, a)
 § 5 Abs. 1, b)
 § 5 Abs. 1, g)
+§ 5 Abs. 1, g)
+§ 5 Abs. 1, h)
+§ 5 Abs. 1, i)
+§ 6 Abs. 1, d)
 § 6 Abs. 1, e)
 § 6 Abs. 1, f)
 § 6 Abs. 1, l)
@@ -825,10 +901,15 @@ Element
 Beschluss
 06.05.1986
 28.09.1993
+05.04.2011
 08.03.1994
 06.05.1986
 07.05.1996
 06.05.1986
+05.04.2011
+05.04.2011
+05.04.2011
+05.04.2011
 06.05.1986
 08.03.1994
 08.03.1994
@@ -842,10 +923,15 @@ Beschluss
 Inkrafttreten
 15.05.1986
 01.01.1994
+01.07.2011
 01.07.1994
 15.05.1986
 01.01.1997
 15.05.1986
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
 15.05.1986
 01.07.1994
 01.07.1994
@@ -857,14 +943,21 @@ Inkrafttreten
 27.09.1996
 
 § 10 Abs. 1
+§ 10 Abs. 1
+§ 10 Abs. 2
 § 10 Abs. 2
 § 10 Abs. 3
+§ 10 Abs. 3
+§ 10 Abs. 4
+§ 10 Abs. 5
 § 10 Abs. 6
 § 10 Abs. 7
+§ 11 Abs. 1
 § 11 Abs. 1
 § 11 Abs. 2
 § 11 Abs. 3
 § 12 Abs. 1
+§ 12 Abs. 1, a)
 § 12 Abs. 3
 § 12 Abs. 4
 § 19
@@ -877,17 +970,23 @@ Inkrafttreten
 § 34
 § 34 Abs. 3
 § 35
-§ 36
 
 08.03.1994
+05.04.2011
 06.05.1986
+05.04.2011
 06.05.1986
+05.04.2011
+05.04.2011
+05.04.2011
 08.03.1994
 08.03.1994
 06.05.1986
+05.04.2011
 06.05.1986
 08.03.1994
 08.03.1994
+05.04.2011
 08.03.1994
 08.03.1994
 07.05.1996
@@ -900,17 +999,23 @@ Inkrafttreten
 27.10.1987
 06.05.1986
 06.05.1986
-08.03.1994
 
 01.07.1994
+01.07.2011
 15.05.1986
+01.07.2011
 15.05.1986
+01.07.2011
+01.07.2011
+01.07.2011
 01.07.1994
 01.07.1994
 15.05.1986
+01.07.2011
 15.05.1986
 01.07.1994
 01.07.1994
+01.07.2011
 01.07.1994
 01.07.1994
 01.01.1997
@@ -923,15 +1028,21 @@ Inkrafttreten
 12.11.1987
 15.05.1986
 15.05.1986
-01.07.1994
+
+14
 
 Änderung
 geändert
 geändert
 aufgehoben
+aufgehoben
 geändert
 aufgehoben
 geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -945,8 +1056,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -963,9 +1081,36 @@ aufgehoben
 totalrevidiert
 geändert
 totalrevidiert
+
+GS Fundstelle
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+-
+
+733.11
+Element
+§ 36
+
+Beschluss
+08.03.1994
+
+Inkrafttreten
+01.07.1994
+
+Änderung
 aufgehoben
 
 GS Fundstelle
 -
 
-13
+15
