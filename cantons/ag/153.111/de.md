@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.111"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrates"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.111/versions/997/show_as_json"
+version: "2011-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.111/versions/1132/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1110"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Delegation von Kompetenzen des Regierungsrates
 
-Vom 08.11.1982 (Stand 01.01.2011)
+Vom 08.11.1982 (Stand 01.07.2011)
 
 Der Regierungsrat des Kantons Aargau
 
@@ -84,7 +84,7 @@ beschliesst:
   -  Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der AEW Energie AG, der Axpo Holding AG und der BDWM Transport AG,
   -  Vertretung des Kantons im A-Welle-Rat des Tarifverbunds A-Welle, bezüglich der Abnahme der Jahresrechnung des Tarifverbunds A-Welle im Einvernehmen mit dem Departement Finanzen und Ressourcen,
   -  Vertretung des Kantons in der Konsortialversammlung der Sondermülldeponie Kölliken, bezüglich der Abnahme der Jahresrechnung der Sondermülldeponie Kölliken im Einvernehmen mit dem Departement Finanzen und Ressourcen;
-- g) an das zuständige Departement, unter Vorbehalt der Zustimmung der Finanzverwaltung:
+- g) an das zuständige Departement, unter Vorbehalt der Zustimmung der Finanzverwaltung[^9]:
   -  Bewilligung von unbezahltem Urlaub an Beamte und Lehrer, Gewährung einer Entschädigung an Beamte für Überzeitarbeit,
   -  Besoldungsbezug während Krankheit und Unfall;
   -  …
@@ -92,7 +92,7 @@ beschliesst:
   -  Wahl von Mitgliedern in bestehende regierungsrätliche Kommissionen mit beratender Funktion,
   -  Einsetzung von Kommissionen gemäss § 34 Abs. 3 des Organisationsgesetzes;
 - i) \* an die Staatskanzlei:
-  -  Bewilligung zur vorzeitigen Urnenöffnung gemäss § 20 Abs. 4 des Gesetzes über die politischen Rechte (GPR) vom 10. März 1992[^9];
+  -  Bewilligung zur vorzeitigen Urnenöffnung gemäss § 20 Abs. 4 des Gesetzes über die politischen Rechte (GPR) vom 10. März 1992[^10];
 - k) \* an den Kantonalen Führungsstab (KFS):
   -  Stellen von Hilfsbegehren für militärische Katastrophenhilfe an die Armee.
 
@@ -102,12 +102,12 @@ beschliesst:
 
 ###### § 2
 
-<sup>1</sup> Gemäss § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^10] und § 13 Abs. 2 des Organisationsgesetzes delegiert der Regierungsrat seine Kompetenz zur Beurteilung von Beschwerden in den nachfolgenden Fällen an die Departemente; wo die angefochtenen Verfügungen und Entscheide auf verbindlichen Weisungen oder Teilverfügungen von Organen des betreffenden Departements beruhen, bleibt es bei der Zuständigkeit des Regierungsrats. Soweit die Departemente erstinstanzlich zuständig sind, verzichtet der Regierungsrat auf seine Entscheidkompetenz als Beschwerdeinstanz. \*
+<sup>1</sup> Gemäss § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^11] und § 13 Abs. 2 des Organisationsgesetzes delegiert der Regierungsrat seine Kompetenz zur Beurteilung von Beschwerden in den nachfolgenden Fällen an die Departemente; wo die angefochtenen Verfügungen und Entscheide auf verbindlichen Weisungen oder Teilverfügungen von Organen des betreffenden Departements beruhen, bleibt es bei der Zuständigkeit des Regierungsrats. Soweit die Departemente erstinstanzlich zuständig sind, verzichtet der Regierungsrat auf seine Entscheidkompetenz als Beschwerdeinstanz. \*
 
 - a) Departement Volkswirtschaft und Inneres:
-  -  Beurteilung von Verwaltungsbeschwerden und Gemeindebeschwerden gemäss § 109 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^11],
-  -  Beschwerden gegen die von den Gemeinden festgelegten Gebühren gemäss § 17 des Dekrets über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975[^12],
-  -  Beschwerden gegen die Kostenverfügung des Vermessungsamts und des Nachführungsgeometers gemäss § 33 Abs. 2 des Dekrets über die Grundbuchvermessung vom 5. März 1915[^13],
+  -  Beurteilung von Verwaltungsbeschwerden und Gemeindebeschwerden gemäss § 109 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^12],
+  -  Beschwerden gegen die von den Gemeinden festgelegten Gebühren gemäss § 17 des Dekrets über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975[^13],
+  -  Beschwerden gegen die Kostenverfügung des Vermessungsamts und des Nachführungsgeometers gemäss § 33 Abs. 2 des Dekrets über die Grundbuchvermessung vom 5. März 1915[^14],
   -  Beschwerden gegen Verfügungen der Grundbuchämter,
   -  Verfügungen betreffend Entlassung und Rückversetzung im Straf- und Massnahmenvollzug,
   -  Verfügungen betreffend Kosten des Straf- und Massnahmenvollzugs,
@@ -116,7 +116,7 @@ beschliesst:
   -  Beschwerden gegen Verfügungen und Entscheide betreffend Immissionen, soweit weder das Departement Gesundheit und Soziales noch das Departement Bau, Verkehr und Umwelt zuständig sind,
   -  Beschwerden gegen Verfügungen des Gemeinderats betreffend die Verlängerung der Öffnungszeiten eines Gastgewerbebetriebs für einen bestimmten Anlass;
 - b) Departement Bildung, Kultur und Sport:
-  -  Beschwerden gegen Disziplinar- und Promotionsentscheide nach § 23 des Dekrets über die Organisation der Mittelschulen (Mittelschuldekret) vom 20. August 1991[^14];
+  -  Beschwerden gegen Aufnahme-, Disziplinar- und Promotionsentscheide der Schulleitungen der Mittelschulen;
 - c) \* Departement Gesundheit und Soziales:
   -  Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden, der Amtsärztinnen und Amtsärzte und Amtstierärztinnen und Amtstierärzte im Vollzugsbereich der kantonalen Gesundheitsgesetzgebung
 - d) \* Departement Bau, Verkehr und Umwelt:
@@ -191,6 +191,7 @@ Bd. 10 S. 734
 | 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. a), 19. | eingefügt | 2010/5-12 |
 | 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. a), 20. | eingefügt | 2010/5-12 |
 | 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. a), 21. | eingefügt | 2010/5-12 |
+| 11.05.2011 | 01.07.2011 | § 2 Abs. 1, lit. b), 1. | geändert | 2011/3-29 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -227,6 +228,7 @@ Bd. 10 S. 734
 | § 1 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 448 |
 | § 1 Abs. 3 | 29.04.1998 | 01.05.1998 | eingefügt | 1998 S. 161 |
 | § 2 Abs. 1 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 448 |
+| § 2 Abs. 1, lit. b), 1. | 11.05.2011 | 01.07.2011 | geändert | 2011/3-29 |
 | § 2 Abs. 1, lit. c) | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 412 |
 | § 2 Abs. 1, lit. d) | 23.09.2009 | 01.01.2010 | geändert | 2009 S. 334 |
 | § 2 Abs. 2 | 21.05.2008 | 01.01.2009 | aufgehoben | 2008 S. 448 |
@@ -240,12 +242,12 @@ Bd. 10 S. 734
 [^6]: SAR 787.350
 [^7]: SAR 761.530
 [^8]: SAR 751.100
-[^9]: SAR 131.100
-[^10]: SAR 271.200
-[^11]: SAR 171.100
-[^12]: SAR 661.710
-[^13]: SAR 723.110
-[^14]: AGS Bd. 13 S. 581; aufgehoben (AGS 2010 S. 71)
+[^9]: Heute: Abteilung Finanzen
+[^10]: SAR 131.100
+[^11]: SAR 271.200
+[^12]: SAR 171.100
+[^13]: SAR 661.710
+[^14]: SAR 723.110
 [^15]: Sammlung der Amtsblattbeilagen 1968/71 Nr. 69
 [^16]: Sammlung der Amtsblattbeilagen 1972/75 Nr. 53
 [^17]: Sammlung der Amtsblattbeilagen 1976/79 Nr. 6
