@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "953.311"
 title: "Vollziehungsverordnung zum Bundesgesetz über den Konsumkredit"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/2930/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/2932/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/931"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Vollziehungsverordnung zum Bundesgesetz über den
 Konsumkredit (VV KKG)
-Vom 19. November 2003 (Stand 1. Januar 2009)
+Vom 19. November 2003 (Stand 1. Juli 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 39 des Bundesgesetzes über den Konsumkredit (KKG) vom
@@ -23,15 +23,14 @@ beschliesst:
 § 1
 Gegenstand
 1
-Diese Verordnung regelt das Verfahren zur Bewilligungserteilung für die
-Kreditgewährung und Kreditvermittlung gemäss der Bundesgesetzgebung über den
-Konsumkredit.
+Diese Verordnung regelt das Verfahren zur Bewilligungserteilung für die Kreditgewährung und Kreditvermittlung gemäss der Bundesgesetzgebung über den Konsumkredit.
 § 2
 Zuständigkeit
-1
 Der Vollzug obliegt dem Amt für Wirtschaft und Arbeit (AWA).
 2
 Dieses kann zur Mitwirkung weitere staatliche Organe beiziehen.
+1
+
 § 3
 Anerkennung von Bewilligungen
 1
@@ -41,8 +40,7 @@ erteilte Bewilligung bis zu deren Ablauf anerkannt.
 Gesuche
 Die Gesuche sind mit den erforderlichen Beilagen dem AWA einzureichen.
 2
-Ein Gesuch um Erneuerung der Bewilligung ist dem AWA mindestens drei
-Monate vor Ablauf der gültigen Bewilligung einzureichen.
+Ein Gesuch um Erneuerung der Bewilligung ist dem AWA mindestens drei Monate vor Ablauf der gültigen Bewilligung einzureichen.
 1
 
 1)
@@ -51,6 +49,7 @@ Monate vor Ablauf der gültigen Bewilligung einzureichen.
 SR 221.214.1
 SAR 661.110
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2003 S. 365
 
 1
@@ -60,7 +59,7 @@ AGS 2003 S. 365
 Einzureichende Unterlagen
 1
 Einem Gesuch um eine Bewilligung für die Gewährung oder Vermittlung von
-Konsumkrediten sind beizulegen: 1)
+Konsumkrediten sind beizulegen: *
 a)
 Auszug aus dem Strafregister;
 b)
@@ -71,76 +70,52 @@ für juristische Personen ein Auszug aus dem Handelsregister;
 d)
 für natürliche Personen die Kopie eines rechtsgültigen Personenausweises
 inkl. Fotografie;
-e)
-Auszüge, welche den Stand des Eigenkapitals der juristischen Person
-beziehungsweise das Nettovermögen der natürlichen Person belegen;
-f) 2) Belege über die Erfüllung der fachlichen Voraussetzungen nach Art. 6 der
-Verordnung zum Konsumkreditgesetz (VKKG) vom 6. November 2002 3);
-4)
-der Nachweis, dass für die Dauer der Bewilligung eine ausreichende
-g)
-Berufshaftpflichtversicherung oder eine gleichgestellte Sicherheit gemäss
-Art. 7 VKKG vorhanden ist.
+e) * …
+f) * Belege über die Erfüllung der fachlichen Voraussetzungen nach Art. 6 der
+Verordnung zum Konsumkreditgesetz (VKKG) vom 6. November 2002 1);
+g) * der Nachweis, dass für die Dauer der Bewilligung eine ausreichende Berufshaftpflichtversicherung oder eine gleichgestellte Sicherheit gemäss Art. 7
+VKKG vorhanden ist.
+1bis
+Einem Gesuch um eine Bewilligung für die Gewährung von Konsumkrediten
+sind zudem Auszüge beizulegen, die den Stand des Eigenkapitals der juristischen
+Person beziehungsweise das Nettovermögen der natürlichen Person belegen. *
 2
-... 5)
+…*
 3
-... 6)
+…*
 4
-... 7)
+…*
 § 6
 Gebühren
-1
 Das AWA erhebt für die Behandlung von Gesuchen um eine Bewilligung gemäss
 § 4 und für die Abnahme einer Prüfung gemäss § 5 Abs. 3 eine aufwandgemässe
 Gebühr von mindestens Fr. 500.–. Pro Stunde Aufwand werden Fr. 120.– berechnet.
 2
 Besondere Aufwendungen und Auslagen werden in Rechnung gestellt.
+1
+
 § 7
 Kostenvorschuss
-Bei Gesuchseinreichung ist ein Kostenvorschuss von Fr. 500.– zu leisten. Der
-Kostenvorschuss wird an die definitive Gebühr angerechnet.
+Bei Gesuchseinreichung ist ein Kostenvorschuss von Fr. 500.– zu leisten. Der Kostenvorschuss wird an die definitive Gebühr angerechnet.
 
 1
 
+§ 8
+Folgen der Nichtbezahlung
+Nichtbezahlung der ausstehenden Bewilligungsgebühr zieht den Entzug der Bewilligung nach sich.
+1
+
+§ 9*
+Verfahren und Rechtsschutz
+1
+Für die Verfahren und den Rechtsschutz gelten die Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege.
 1)
-
-2)
-
-3)
-4)
-
-5)
-
-6)
-
-7)
 
 2
 
-Fassung des Einleitungssatzes gemäss Verordnung vom 22. März 2006, in Kraft seit 1. Mai
-2006 (AGS 2006 S. 25).
-Fassung gemäss Verordnung vom 22. März 2006, in Kraft seit 1. Mai 2006 (AGS 2006
-S. 25).
 SR 221.214.11
-Fassung gemäss Verordnung vom 22. März 2006, in Kraft seit 1. Mai 2006 (AGS 2006
-S. 25).
-Aufgehoben durch Verordnung vom 22. März 2006, in Kraft seit 1. Mai 2006 (AGS 2006
-S. 25).
-Aufgehoben durch Verordnung vom 22. März 2006, in Kraft seit 1. Mai 2006 (AGS 2006
-S. 25).
-Aufgehoben durch Verordnung vom 22. März 2006, in Kraft seit 1. Mai 2006 (AGS 2006
-S. 25).
 
 953.311
-§ 8
-Folgen der Nichtbezahlung
-1
-Nichtbezahlung der ausstehenden Bewilligungsgebühr zieht den Entzug der
-Bewilligung nach sich.
-§ 9 1) Verfahren und Rechtsschutz
-1
-Für die Verfahren und den Rechtsschutz gelten die Bestimmungen der
-Gesetzgebung über die Verwaltungsrechtspflege.
 § 10
 Information
 1
@@ -161,10 +136,124 @@ BEYELER
 Staatsschreiber
 PFIRTER
 
-1)
-
-Fassung gemäss Ziff. 50. der Verordnung über die Anpassung der kantonalen
-Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit
-1. Januar 2009 (AGS 2008 S. 474).
-
 3
+
+953.311
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+22.03.2006
+22.03.2006
+22.03.2006
+22.03.2006
+22.03.2006
+22.03.2006
+21.05.2008
+11.05.2011
+11.05.2011
+
+4
+
+Inkrafttreten
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.01.2009
+01.07.2011
+01.07.2011
+
+Element
+§ 5 Abs. 1
+§ 5 Abs. 1, lit. f)
+§ 5 Abs. 1, lit. g)
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 4
+§9
+§ 5 Abs. 1, lit. e)
+§ 5 Abs. 1bis
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+aufgehoben
+eingefügt
+
+AGS Fundstelle
+AGS 2006 S. 25
+AGS 2006 S. 25
+AGS 2006 S. 25
+AGS 2006 S. 25
+AGS 2006 S. 25
+AGS 2006 S. 25
+AGS 2008 S. 474
+AGS 2011/3-34
+AGS 2011/3-34
+
+953.311
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 5 Abs. 1
+§ 5 Abs. 1, lit. e)
+§ 5 Abs. 1, lit. f)
+§ 5 Abs. 1, lit. g)
+§ 5 Abs. 1bis
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 4
+§9
+
+Beschluss
+22.03.2006
+11.05.2011
+22.03.2006
+22.03.2006
+11.05.2011
+22.03.2006
+22.03.2006
+22.03.2006
+21.05.2008
+
+Inkrafttreten
+01.05.2006
+01.07.2011
+01.05.2006
+01.05.2006
+01.07.2011
+01.05.2006
+01.05.2006
+01.05.2006
+01.01.2009
+
+Änderung
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+
+AGS Fundstelle
+AGS 2006 S. 25
+AGS 2011/3-34
+AGS 2006 S. 25
+AGS 2006 S. 25
+AGS 2011/3-34
+AGS 2006 S. 25
+AGS 2006 S. 25
+AGS 2006 S. 25
+AGS 2008 S. 474
+
+5
