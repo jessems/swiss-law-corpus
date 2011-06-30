@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "142.1"
 title: "Datenschutzgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/83339/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/83345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16872"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ h) öffentliches Organ: Organ, Behörde oder Dienststelle von:
 3. Gemeinde;
 4. selbständigem öffentlich-rechtlichem Gemeindeunternehmen;
 5. Gemeindeverband und Zweckverband.
-2 Dem öffentlichen Organ sind Private gleichgestellt, wenn sie Staatsaufgaben
+Dem öffentlichen Organ sind Private gleichgestellt, wenn sie Staatsaufgaben
 erfüllen.
 i) Empfängerin oder Empfänger: natürliche oder juristische Person, die vom
 öffentlichen Organ Personendaten erhält;
@@ -70,10 +70,10 @@ Dem Gesetz sind die Gemeindeordnung sowie das rechtsetzende
 Reglement und die rechtsetzende Vereinbarung gleichgestellt.
 Geltungsbereich
 Art. 2.
-1
-Dieser Erlass regelt die Bearbeitung von Personendaten durch öffentliche
+1 Dieser Erlass regelt die Bearbeitung von Personendaten durch öffentliche
 Organe.
-2 Er wird nicht angewendet:
+2
+Er wird nicht angewendet:
 
 a) wenn das öffentliche Organ am wirtschaftlichen Wettbewerb teilnimmt
 und dabei nicht hoheitlich handelt;
@@ -180,13 +180,15 @@ eingehalten wird. Stellt es die Nichteinhaltung von Auflagen nach Abs. 2
 dieser Bestimmung oder Verstösse gegen andere Datenschutzvorschriften
 fest, macht es die Übertragung rückgängig.
 Archivierung und Vernichtung
-Art. 10.
-1
-Das öffentliche Organ bietet dem zuständigen Archiv von Kanton oder
-Gemeinde die Personendaten an, die es nicht mehr benötigt. Vorbehalten
+Art. 10.5
+1 Das öffentliche Organ bietet dem zuständigen Archiv von Kanton oder
+Gemeinde die Personaldaten an, die es nicht mehr benötigt. Vorbehalten
 bleiben besondere Bestimmungen über die Archivierung.
-2 Das öffentliche Organ vernichtet die vom zuständigen Archiv als nicht
-archivierungswürdig bezeichneten Personendaten.
+2
+Das öffentliche Organ vernichtet die vom zuständigen Archiv als nicht
+archivwürdig bezeichneten Personendaten. Ausgenommen sind
+Personendaten, deren Vernichtung schutzwürdige Interessen der betroffenen
+Person verletzen könnte.
 3
 Auf die Vernichtung kann verzichtet werden, wenn die Personendaten:
 a) anonymisiert sind;
@@ -209,7 +211,8 @@ Interesse der betroffenen Person an der Geheimhaltung der Personendaten
 e) Empfängerin oder Empfänger ein schutzwürdiges Interesse glaubhaft
 macht, welches das schutzwürdige Interesse der betroffenen Person an der
 Geheimhaltung der Personendaten überwiegt.
-2 Das öffentliche Organ gibt Personendaten einer Behörde des Bundes, eines
+2
+Das öffentliche Organ gibt Personendaten einer Behörde des Bundes, eines
 anderen Kantons oder einem anderen öffentlichen Organ bekannt, wenn die
 Empfängerin oder der Empfänger die Personendaten zur Erfüllung einer
 gesetzlichen Aufgabe benötigt.
@@ -220,11 +223,10 @@ Das öffentliche Organ schränkt die Bekanntgabe von Personendaten ein
 oder verbindet sie mit Auflagen, wenn:
 a) besondere Bestimmungen über den Datenschutz es verlangen oder
 b) öffentliche oder schutzwürdige private Interessen es verlangen.
+
 Besonders schützenswerte Personendaten und Persönlichkeitsprofile
 Art. 13.
-
 1
-
 Die Bekanntgabe von besonders schützenswerten Personendaten und
 Persönlichkeitsprofilen ist zulässig, wenn:
 a) das Gesetz die Bekanntgabe vorsieht oder
@@ -237,7 +239,6 @@ Persönlichkeitsprofile einer Behörde des Bundes, eines anderen Kantons oder
 einem anderen öffentlichen Organ bekannt, wenn die Personendaten für die
 Empfängerin oder den Empfänger zur Erfüllung einer ihr oder ihm
 übertragenen gesetzlichen Aufgabe unentbehrlich sind.
-
 Besondere Fälle
 a) Bekanntgabe für gemeinnützige und schutzwürdige ideelle Zwecke
 Art. 14.
@@ -299,13 +300,14 @@ Die Behandlung des Gesuchs um Auskunft und Einsicht ist in der Regel
 unentgeltlich.
 Unrichtige und widerrechtlich bearbeitete Personendaten
 Art. 20.
-1
-Die betroffene Person hat Anspruch darauf, dass das öffentliche Organ
-unrichtige Personendaten berichtigt. Kann weder Richtigkeit noch
 
+1 Die betroffene Person hat Anspruch darauf, dass das öffentliche Organ
+
+unrichtige Personendaten berichtigt. Kann weder Richtigkeit noch
 Unrichtigkeit bewiesen werden, bringt das öffentliche Organ bei den
 Personendaten einen entsprechenden Vermerk an.
-2 Die betroffene Person hat Anspruch darauf, dass das öffentliche Organ:
+2
+Die betroffene Person hat Anspruch darauf, dass das öffentliche Organ:
 a) die widerrechtliche Bearbeitung von Personendaten unterlässt;
 b) widerrechtlich bearbeitete Personendaten vernichtet.
 3
@@ -344,7 +346,8 @@ tätig ist.
 2
 Die Gemeinde setzt die Gemeindefachstelle für Datenschutz ein, die für die
 Verwaltungsstellen der Gemeinde und die selbständigen öffentlichrechtlichen Gemeindeunternehmen tätig ist.
-3 Sie kann durch Vereinbarung mit einer anderen Gemeinde deren
+3
+Sie kann durch Vereinbarung mit einer anderen Gemeinde deren
 Gemeindefachstelle für Datenschutz als für sie zuständig bezeichnen.
 Gemeinsame Fachstelle für Datenschutz für mehrere Gemeinden
 Art. 25.
@@ -353,8 +356,7 @@ Die Gemeinde kann durch Vereinbarung mit anderen Gemeinden eine
 gemeinsame Gemeindefachstelle einsetzen. Die Vereinbarung bestimmt:
 a) die für die administrative Zuordnung zuständige Sitzgemeinde;
 b) den Schlüssel für die Finanzierung der Ausgaben der Gemeindefachstelle.
-2
-Die Regierung kann Gemeinden verpflichten, eine gemeinsame
+2 Die Regierung kann Gemeinden verpflichten, eine gemeinsame
 Gemeindefachstelle einzusetzen, wenn eine wirksame Aufgabenerfüllung und
 ein wirtschaftlicher Mitteleinsatz es verlangen. Sie legt die Sitzgemeinde und
 den Schlüssel für die Finanzierung der Ausgaben der Gemeindefachstelle fest,
@@ -368,16 +370,17 @@ Art. 26.
 1
 Die Fachstelle für Datenschutz erfüllt ihre Aufgaben unabhängig und
 selbständig.
-2
-Sie ist administrativ zugeordnet:
+2 Sie ist administrativ zugeordnet:
 a) im Kanton dem von der Regierung durch Verordnung bezeichneten
 Departement oder der Staatskanzlei;
 b) in der Gemeinde dem Rat der Gemeinde oder der Sitzgemeinde.
 Aufsicht
 Art. 27.
-1 Die Aufsicht übt aus:
-a) die für die Aufsicht von Regierung und Staatsverwaltung zuständige
 
+1
+
+Die Aufsicht übt aus:
+a) die für die Aufsicht von Regierung und Staatsverwaltung zuständige
 Kommission des Kantonsrates über die kantonale Fachstelle für
 Datenschutz;
 b) die kantonale Fachstelle für Datenschutz über die Gemeindefachstelle für
@@ -391,7 +394,8 @@ für Datenschutz. Sie kann ihr oder sein Dienstverhältnis bei
 Amtspflichtverletzung oder fachlichem Ungenügen auflösen. Wahl und
 Auflösung des Dienstverhältnisses bedürfen der Genehmigung durch das
 Präsidium des Kantonsrates.
-2 Der Rat ernennt die Leiterin oder den Leiter der Gemeindefachstelle für
+2
+Der Rat ernennt die Leiterin oder den Leiter der Gemeindefachstelle für
 Datenschutz. Er kann die Ernennung bei Amtspflichtverletzung oder
 fachlichem Ungenügen widerrufen. Ernennung und Widerruf bedürfen der
 Genehmigung durch die Geschäftsprüfungskommission.
@@ -399,17 +403,15 @@ Genehmigung durch die Geschäftsprüfungskommission.
 regeln sie das Verfahren und die Zuständigkeit für die Ernennung der Leiterin
 oder des Leiters und für den Widerruf sowie die Genehmigung durch ein
 unabhängiges Organ in der Vereinbarung.
-4
-Die Leiterin oder der Leiter der Fachstelle für Datenschutz stellt im Rahmen
+4 Die Leiterin oder der Leiter der Fachstelle für Datenschutz stellt im Rahmen
 des Voranschlags die Mitarbeitenden an und erlässt die das Dienstverhältnis
 betreffenden Verfügungen.
 5 Das Dienstverhältnis der Leiterin oder des Leiters sowie der Mitarbeitenden
 der kantonalen Fachstelle für Datenschutz richtet sich nach dem
-Staatsverwaltungsgesetz vom 16. Juni 19945.
+Staatsverwaltungsgesetz vom 16. Juni 19946.
 Voranschlag
 Art. 29.
-1
-Die Fachstelle für Datenschutz erstellt ihren Abschnitt des Voranschlags
+1 Die Fachstelle für Datenschutz erstellt ihren Abschnitt des Voranschlags
 selbständig.
 2 Die Regierung, in der Gemeinde der Rat, gibt im Voranschlagsentwurf
 zuhanden des Kantonsrates, in Gemeinden zuhanden des
@@ -420,7 +422,8 @@ wurde. Abweichungen werden begründet.
 2. Zuständigkeit
 Aufgaben
 Art. 30.
-1 Die Fachstelle für Datenschutz:
+1
+Die Fachstelle für Datenschutz:
 a) überprüft auf Anzeige betroffener Personen und nach dem von ihr
 aufgestellten Prüfprogramm die Einhaltung der Bestimmungen über den
 Datenschutz. Kantonsrat und Regierung sowie Gemeindeparlament und
@@ -440,28 +443,26 @@ Die kantonale Fachstelle für Datenschutz berät die Gemeindefachstellen für
 Datenschutz.
 Einsicht in Daten
 Art. 31.
-1
-Die Fachstelle für Datenschutz ist berechtigt, die für die Erfüllung ihrer
+1 Die Fachstelle für Datenschutz ist berechtigt, die für die Erfüllung ihrer
 Aufgaben unentbehrlichen Daten einschliesslich besonders geschützter
 Personendaten aus den Datensammlungen des öffentlichen Organs
 einzusehen.
 Unterstützung durch Dienststellen
 Art. 32.
-1
-Das öffentliche Organ unterstützt die Fachstelle für Datenschutz bei der
+1 Das öffentliche Organ unterstützt die Fachstelle für Datenschutz bei der
 Erfüllung ihrer Aufgaben, indem es auf deren Verlangen insbesondere:
+
 a) Auskünfte erteilt;
 b) Unterlagen vorlegt und Einsicht in Unterlagen gewährt;
-
 c) das Vorgehen bei der Bearbeitung von Personendaten erläutert;
 d) die Bearbeitung von Personendaten vorführt;
 e) Fachinformationen vermittelt.
-2 Es ist vom Amtsgeheimnis entbunden.
+2
+Es ist vom Amtsgeheimnis entbunden.
 
 Empfehlungen
 Art. 33.
-1
-Die Fachstelle für Datenschutz gibt Empfehlungen ab und unterbreitet diese
+1 Die Fachstelle für Datenschutz gibt Empfehlungen ab und unterbreitet diese
 dem öffentlichen Organ zur schriftlichen Stellungnahme:
 a) wenn sie Mängel bei der Bearbeitung von Personendaten feststellt;
 b) bei beabsichtigter Bearbeitung von Personendaten mit besonderen Risiken
@@ -469,64 +470,65 @@ für den Schutz der Grundrechte.
 Massnahmen
 a) im Kanton
 Art. 34.
-1 Die kantonale Fachstelle für Datenschutz kann beim zuständigen
+1
+Die kantonale Fachstelle für Datenschutz kann beim zuständigen
 Departement oder bei der Staatskanzlei die Anordnung von Massnahmen
 beantragen, wenn das öffentliche Organ die Empfehlungen nicht oder nur
 teilweise umsetzen will oder innert angesetzter Frist keine Stellungnahme
 abgibt. Handelt das zuständige Departement, die Staatskanzlei oder eine
 selbständige öffentlich-rechtliche Anstalt des Kantons als öffentliches Organ,
 ist der Antrag an die Regierung zu richten.
-2 Das zuständige Departement, die Staatskanzlei oder die Regierung verfügt
+2
+Das zuständige Departement, die Staatskanzlei oder die Regierung verfügt
 Massnahmen, ausgenommen in Fällen, in denen das öffentliche Organ eine
 Verfügung gegenüber der betroffenen Person erlässt.
-3 Der Rechtsschutz richtet sich nach der Gesetzgebung über die
+3
+Der Rechtsschutz richtet sich nach der Gesetzgebung über die
 Verwaltungsrechtspflege. Die kantonale Fachstelle für Datenschutz ist
 beschwerdeberechtigt.
 b) in der Gemeinde
 Art. 35.
-1 Die Gemeindefachstelle für Datenschutz kann beim Rat die Anordnung von
+1
+Die Gemeindefachstelle für Datenschutz kann beim Rat die Anordnung von
 Massnahmen beantragen, wenn das öffentliche Organ die Empfehlungen nicht
 oder nur teilweise umsetzen will oder innert angesetzter Frist keine
 Stellungnahme abgibt. Handelt der Rat, ein Gemeinde- oder Zweckverband
 oder ein selbständiges öffentlich-rechtliches Gemeindeunternehmen als
 öffentliches Organ, ist der Antrag an das zuständige Departement zu richten.
-2
-Der Rat oder das zuständige Departement verfügt Massnahmen,
+2 Der Rat oder das zuständige Departement verfügt Massnahmen,
 ausgenommen in Fällen, in denen das öffentliche Organ eine Verfügung
 gegenüber der betroffenen Person erlässt.
-3
-Der Rechtsschutz richtet sich nach der Gesetzgebung über die
+3 Der Rechtsschutz richtet sich nach der Gesetzgebung über die
 Verwaltungsrechtspflege. Die Gemeindefachstelle für Datenschutz ist rekursund beschwerdeberechtigt.
 Berichterstattung
 Art. 36.
-1
-Die Fachstelle für Datenschutz erstattet der Regierung, in Gemeinden dem
+1 Die Fachstelle für Datenschutz erstattet der Regierung, in Gemeinden dem
 Rat oder bei der gemeinsam eingesetzten Gemeindefachstelle den beteiligten
 Räten, jährlich Bericht über:
 a) die Anwendung des Datenschutzrechts und die Einhaltung des
 Datenschutzes;
 b) Umfang und Schwerpunkte der Prüftätigkeit;
 c) Feststellungen und deren Beurteilung.
-2 Die kantonale Fachstelle für Datenschutz berichtet dem Kantonsrat jährlich
+2
+Die kantonale Fachstelle für Datenschutz berichtet dem Kantonsrat jährlich
 über ihre Tätigkeit. Der Kantonsrat nimmt vom Bericht Kenntnis.
 
 VI. Register über Datensammlungen
 Führung
 Art. 37.
-1
-Die Fachstelle für Datenschutz führt das Register über die in ihrem
+1 Die Fachstelle für Datenschutz führt das Register über die in ihrem
 Zuständigkeitsbereich vorhandenen Datensammlungen.
-2
-Für die Führung des Registers über Datensammlungen bei Privaten, die
+2 Für die Führung des Registers über Datensammlungen bei Privaten, die
 Staatsaufgaben erfüllen, ist zuständig:
 a) die kantonale Fachstelle für Datenschutz bei Erfüllung von kantonalen
 Aufgaben;
 b) die Gemeindefachstelle für Datenschutz bei Erfüllung von
 Gemeindeaufgaben.
-Inhalt
 
+Inhalt
 Art. 38.
-1 Das Register informiert insbesondere über:
+1
+Das Register informiert insbesondere über:
 a) Rechtsgrundlage und Zweck;
 b) Mittel der Bearbeitung;
 c) Art und Herkunft der Personendaten;
@@ -534,15 +536,15 @@ d) Dritte, die Daten eingeben und verändern dürfen;
 e) regelmässige Empfängerinnen und Empfänger.
 2 Das Register über Datensammlungen ist periodisch, wenigstens jedoch
 jährlich zu aktualisieren.
-3
-Es ist öffentlich.
+3 Es ist öffentlich.
 Meldung von Änderungen
 Art. 39.
 1 Das öffentliche Organ meldet der zuständigen Fachstelle für Datenschutz
 Änderungen:
 a) im Bestand der von ihm geführten Datensammlungen;
 b) von für den Inhalt des Registers massgeblichen Sachverhalten.
-2 Es meldet:
+2
+Es meldet:
 1. neue Datensammlungen vor deren Eröffnung;
 2. übrige Änderungen jährlich auf Beginn des nächsten Kalenderjahres.
 
@@ -558,12 +560,12 @@ weitergibt.
 Änderung bisherigen Rechts
 a) Staatsverwaltungsgesetz
 Art. 41.
-Das Staatsverwaltungsgesetz vom 16. Juni 1994 6 wird wie folgt geändert:
+Das Staatsverwaltungsgesetz vom 16. Juni 1994 7 wird wie folgt geändert:
 
 Art. 8 bis 11 werden aufgehoben.
 Aufsichtsbereich
 
-Art. 42b.7
+Art. 42b.8
 1
 Der Finanzaufsicht durch die Finanzkontrolle unterliegen
 vorbehältlich besonderer gesetzlicher Vorschriften:
@@ -573,8 +575,7 @@ b bis)die kantonale Fachstelle für Datenschutz;
 c)die Gerichte und andere Justizbehörden;
 d)die selbständigen öffentlich-rechtlichen Anstalten des
 Kantons.
-2
-Die Finanzkontrolle übt die Finanzaufsicht auch dort aus, wo
+2 Die Finanzkontrolle übt die Finanzaufsicht auch dort aus, wo
 nach Gesetz oder Statuten eine eigene Revisionsstelle beauftragt
 ist. Sie stimmt ihre Tätigkeit mit anderen Organen ab, die
 Prüfungsaufgaben wahrnehmen.
@@ -584,29 +585,30 @@ sind, in Absprache mit dem zuständigen Departement Prüfungen
 durchführen.
 Verordnungen
 
-Art. 95.8
-1 Die Regierung erlässt durch Verordnung nähere Vorschriften
+Art. 95.9
+1
+Die Regierung erlässt durch Verordnung nähere Vorschriften
 insbesondere über:
 a)ihre Geschäftsordnung;
 b)Organisation und Zuständigkeit der Staatsverwaltung;
 c)Planung und Steuerung der Staatstätigkeit;
 d)...;
 e)Archivierung der Akten;
-f)Finanzhaushalt, Rechnungsführung und Finanzkontrolle;
 
-g)den Staatsdienst und die Mitwirkung.
+f)Finanzhaushalt, Rechnungsführung und Finanzkontrolle;
+g)... .
 
 b) Gemeindegesetz
 Art. 42.
-Das Gemeindegesetz vom 23. August 1979 9 wird wie folgt geändert:
+Das Gemeindegesetz vom 23. August 1979 10 wird wie folgt geändert:
 
 Art. 9bis wird aufgehoben.
 c) Sozialhilfegesetz
 Art. 43.
-Das Sozialhilfegesetz vom 27. September 1998 10 wird wie folgt geändert:
+Das Sozialhilfegesetz vom 27. September 1998 11 wird wie folgt geändert:
 Amtshilfe
 
-Art. 6bis.11
+Art. 6bis.12
 1 Die Verwaltungs- und Rechtspflegebehörden von Kanton und
 Gemeinden geben den mit dem Vollzug dieses Gesetzes
 betrauten Organen auf schriftliche und begründete Anfrage im
@@ -620,47 +622,43 @@ die auf einen unberechtigten Bezug von Sozialhilfeleistungen
 schliessen lassen.
 d) Polizeigesetz
 Art. 44.
-Das Polizeigesetz vom 10. April 1980 12 wird wie folgt geändert:
+Das Polizeigesetz vom 10. April 1980 13 wird wie folgt geändert:
 
 Art. 37 wird aufgehoben.
 cc) ergänzende Vorschriften
 
-Art. 39.13
+Art. 39.14
 1 Die Regierung erlässt durch Verordnung ergänzende
 Vorschriften über:
 a)Art und Umfang der gespeicherten Daten;
 b)die Löschung von Daten.
 e) Gesetz über die Niederlassung der Schweizer
 Art. 45.
-Das Gesetz über die Niederlassung der Schweizer vom 5. April 197914 wird
-wie folgt geändert:15
+Das Gesetz über die Niederlassung der Schweizer vom 5. April 197915 wird
+wie folgt geändert:16
 
 Art. 13 wird aufgehoben.
 Vollzugsvorschriften
 
 Art. 16.
-1
-Die Regierung erlässt die zum Vollzug dieses Gesetzes
+1 Die Regierung erlässt die zum Vollzug dieses Gesetzes
 erforderlichen Vorschriften, insbesondere über:
 a)die Registerführung;
 b)die Erhebung von Daten.
 f) Gerichtsgesetz
 Art. 46.
-Das Gerichtsgesetz vom 2. April 1987 16 wird wie folgt geändert:
+Das Gerichtsgesetz vom 2. April 1987 17 wird wie folgt geändert:
 Andere Gesetze
 
-Art. 2.17
-1
-Die Zuständigkeit der Gerichte und die Verfahrensarten sind
+Art. 2.18
+1 Die Zuständigkeit der Gerichte und die Verfahrensarten sind
 Gegenstand der Gesetzgebung über die Zivil-, die Straf- und die
 Verwaltungsrechtspflege.
-2
-Organisation, Zuständigkeit und Verfahren der Untersuchungsund Anklagebehörden richten sich nach der Gesetzgebung über
+2 Organisation, Zuständigkeit und Verfahren der Untersuchungsund Anklagebehörden richten sich nach der Gesetzgebung über
+
 die Strafrechtspflege.
-
 3
-
-Das Datenschutzgesetz vom 20. Januar 2009 18 wird
+Das Datenschutzgesetz vom 20. Januar 2009 19 wird
 sachgemäss angewendet auf:
 a)rechtskräftig abgeschlossene Verfahren der Zivil-, Straf- und
 Verwaltungsrechtspflege;
@@ -675,10 +673,10 @@ Thomas Ammann
 Der Vizestaatssekretär:
 Georg Wanner
 Die Regierung des Kantons St.Gallen
-erklärt:19
+erklärt:20
 Das Datenschutzgesetz wurde am 20. Januar 2009 rechtsgültig, nachdem
 innerhalb der Referendumsfrist vom 9. Dezember 2008 bis 19. Januar 2009
-kein Begehren um Anordnung einer Volksabstimmung gestellt worden ist.20
+kein Begehren um Anordnung einer Volksabstimmung gestellt worden ist.21
 Der Erlass wird wie folgt angewendet:
 - durch Kanton und selbständige öffentlich-rechtliche Anstalt des Kantons ab
 1. Januar 2009;
@@ -696,23 +694,26 @@ Referendumsfrist rechtsgültig geworden am 20. Januar 2009; in Vollzug ab
 1. Januar 2009 für Kanton und selbständige öffentlich-rechtliche Anstalt des
 Kantons, ab 1. Januar 2010 für Gemeinde, selbständiges öffentlich-rechtliches
 Gemeindeunternehmen sowie Gemeindeverband und Zweckverband.
+Geändert durch Art. 28 des Gesetzes über Aktenführung und Archivierung
+vom 19. April 2011, nGS 46-68 (sGS 147.1).
 2 ABl 2008, 2299 ff.
 3 sGS 111.1.
 4 sGS 111.1.
-5 sGS 140.1.
+5 Geändert durch G über Aktenführung und Vernichtung.
 6 sGS 140.1.
-7 Geändert durch Datenschutzgesetz.
+7 sGS 140.1.
 8 Geändert durch Datenschutzgesetz.
-9 sGS 151.2.
-10 sGS 381.1.
-11 Eingefügt durch Datenschutzgesetz.
-12 sGS 451.1.
-13 Geändert durch Datenschutzgesetz.
-14 sGS 453.1.
-15 Überholt durch Art. 22 der V über Niederlassung und Aufenthalt, sGS
+9 Geändert durch Personalgesetz.
+10 sGS 151.2.
+11 sGS 381.1.
+12 Eingefügt durch Datenschutzgesetz.
+13 sGS 451.1.
+14 Geändert durch Datenschutzgesetz.
+15 sGS 453.1.
+16 Überholt durch Art. 22 der V über Niederlassung und Aufenthalt, sGS
 453.10.
-16 sGS 941.1.
-17 Geändert durch EG-ZPO.
-18 sGS 142.1.
-19 Siehe ABl 2008, 231 f.
-20 Referendumsvorlage siehe ABl 2008, 3773 ff.
+17 sGS 941.1.
+18 Geändert durch EG-ZPO.
+19 sGS 142.1.
+20 Siehe ABl 2008, 231 f.
+21 Referendumsvorlage siehe ABl 2008, 3773 ff.
