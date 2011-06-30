@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20110601-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 1er juin 2011)
+du 27 janvier 2005 (Etat le 1er juillet 2011)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -154,13 +154,13 @@ MMP
 VMP
 BUT
 
-92,00
-187,10
-535,00
+115,90
+215,25
+546,80
 
-92,00
-200,35
-594,70
+111,65
+246,30
+613,35
 
 0,00
 0,00
@@ -168,9 +168,9 @@ BUT
 
 eUE  cUE  d 
 
-92,00
-187,10
-535,00
+115,90
+215,25
+546,80
 
 e monde  c monde  d 
 Somme
@@ -179,9 +179,9 @@ Suisse – autres pays et
 aide intérieure
 fr./100 kg
 
-92,00
-200,35
-594,70
+111,65
+246,30
+613,35
 
 3. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est inférieur à 1,04:
@@ -219,14 +219,14 @@ par 100 kg
 
 =
 
-465,50
+507,00
 
 =
 
-264,20
+333,70
 
 Mise à jour selon le ch. I des O du DFF du 2 avril 2011 (RO 2011 1289) et du
-18 juin 2011, en vigueur depuis le 1er juin 2011 (RO 2011 3153).
+4 juillet 2011, en vigueur depuis le 1er juillet 2011 (RO 2011 3371).
 RS 632.10 annexe
 
 632.111.723.1
@@ -262,11 +262,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-517,00
+639,70
 
 =
 
-263,70
+319,90
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -297,11 +297,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-651,60
+664,80
 
 =
 
-70,80
+169,60
 
 Autres exportations7
 
@@ -328,11 +328,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-724,70
+745,40
 
 =
 
-47,80
+210,00
 
 5. Les taux des contributions à l’exportation calculés sont réduits du montant des
 aides intérieures et réduits de 10 %.
@@ -434,14 +434,14 @@ vers les autres pays
 74.65a
 141.05a
 38.90a
-35.90
-35.90c
-35.90c
-35.90c
-35.90c
-35.90c
-35.90c
-35.90c
+36.50
+36.50c
+36.50c
+36.50c
+36.50c
+36.50c
+36.50c
+36.50c
 25.90e
 0.00
 0.00
@@ -469,14 +469,14 @@ vers les autres pays
 74.65a, b
 141.05a
 38.90a
-36.40d
-36.40d
-36.40d
-36.40d
-36.40d
-36.40d
-36.40d
-36.40d
+36.50d
+36.50d
+36.50d
+36.50d
+36.50d
+36.50d
+36.50d
+36.50d
 25.90e
 0.00
 0.00
