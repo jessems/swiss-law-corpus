@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "313.320"
 title: "Dekret über die Entschädigung von nebenamtlich tätigen Personen im Gesundheitswesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/313.320/versions/1101/show_as_json"
+version: "2011-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/313.320/versions/1306/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/369"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Entschädigung von nebenamtlich tätigen Personen im Gesundh
 
 (DEPG)
 
-Vom 15.03.2005 (Stand 01.01.2011)
+Vom 15.03.2005 (Stand 01.07.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -55,22 +55,9 @@ beschliesst:
 
 <sup>2</sup> Die Pikettentschädigung ist das Entgelt für die an den Pikettdienst-Tagen gewährleistete jederzeitige Erreichbarkeit für amtsärztliche Tätigkeiten sowie für die jederzeitige Bereitschaft zu einem Einsatz im Rahmen des aargauischen sanitätsdienstlichen Katastrophenbewältigungskonzepts. \*
 
-###### § 5 Bezirkstierärztinnen und -tierärzte; a) Jahresentschädigung
+###### § 5 \* …
 
-<sup>1</sup> Die Bezirkstierärztinnen und -tierärzte erhalten eine Jahresentschädigung von Fr. 4'500.–.
-
-<sup>2</sup> Die Jahresentschädigung ist das Entgelt für:
-
-- a) die generelle Bereitschaft zu amtlichen Verrichtungen;
-- b) allgemeine Auskunfts-, Beratungs- und Überwachungstätigkeit;
-- c) nicht einzelfallbezogene administrative Tätigkeiten;
-- d) Berichterstattung.
-
-###### § 6 b) Übrige Verrichtungen
-
-<sup>1</sup> Die übrigen Verrichtungen im Auftrag des Kantons werden mit Fr. 150.– pro Stunde entschädigt.
-
-<sup>2</sup> Besteht eine objektive Notwendigkeit zu einem Tätigwerden ausserhalb der ordentlichen Arbeitszeit, d.h. an Werktagen zwischen 20.00 Uhr und 7.00 Uhr sowie an Sonn- und Feiertagen, wird ein Zuschlag von 50 % ausgerichtet.
+###### § 6 \* …
 
 ###### § 7 Kontrolltierärztinnen und -tierärzte
 
@@ -183,11 +170,32 @@ beschliesst:
 
 <sup>4</sup> Bezirksärztinnen und -ärzte sowie deren Stellvertreterinnen und Stellvertreter werden für Dienstfahrten gemäss Tarmed zu dem gemäss § 3 des Dekrets anwendbaren Taxpunktwert entschädigt.
 
-# 4. Schlussbestimmungen
+# 4. Übergangs- und Schlussbestimmungen \*
 
 ###### § 17 Anpassung der Entschädigungen
 
 <sup>1</sup> Der Regierungsrat kann die in diesem Dekret aufgeführten Entschädigungen im Rahmen der allgemeinen Kostenentwicklung entsprechend anpassen und dabei auch allfällige Veränderungen im Aufgabenbereich angemessen berücksichtigen.
+
+###### § 17a \* Übergangsrecht der Änderung vom 10. Mai 2011
+
+<sup>1</sup> Die amtlichen Tierärztinnen und Tierärzte, die über keine Festanstellung verfügen, erhalten eine Jahresentschädigung von Fr. 4'500.–.
+
+<sup>2</sup> Die Jahresentschädigung ist das Entgelt für:
+
+- a) die generelle Bereitschaft zu amtlichen Verrichtungen;
+- b) allgemeine Auskunfts-, Beratungs- und Überwachungstätigkeit;
+- c) nicht einzelfallbezogene administrative Tätigkeiten;
+- d) Berichterstattung.
+
+<sup>3</sup> Die Regelung gemäss Absatz 1 und 2 gilt bis zum 31. März 2012. § 17a ist auf diesen Zeitpunkt hin aufgehoben.
+
+###### § 17b \* Übergangsrecht der Änderung vom 10. Mai 2011
+
+<sup>1</sup> Die übrigen Verrichtungen der amtlichen Tierärztinnen und Tierärzte ohne Festanstellung werden mit Fr. 150.– pro Stunde entschädigt.
+
+<sup>2</sup> Besteht eine objektive Notwendigkeit zu einem Tätigwerden ausserhalb der ordentlichen Arbeitszeit, d.h. an Werktagen zwischen 20.00 Uhr und 7.00 Uhr sowie an Sonn- und Feiertagen, wird ein Zuschlag von 50 % ausgerichtet.
+
+<sup>3</sup> Die Regelung gemäss Absatz 1 und 2 gilt bis zum 31. März 2012. § 17b ist auf diesen Zeitpunkt hin aufgehoben.
 
 ###### § 18 Aufhebung bisherigen Rechts
 
@@ -237,6 +245,11 @@ i.V. Meier
 | 10.05.2011 | 01.01.2011 | § 2 Abs. 1 | geändert | 2011/3-27 |
 | 10.05.2011 | 01.01.2011 | § 4 Abs. 1 | geändert | 2011/3-27 |
 | 10.05.2011 | 01.01.2011 | § 4 Abs. 2 | geändert | 2011/3-27 |
+| 10.05.2011 | 01.07.2011 | § 5 | aufgehoben | 2011/3-27 |
+| 10.05.2011 | 01.07.2011 | § 6 | aufgehoben | 2011/3-27 |
+| 10.05.2011 | 01.07.2011 | Titel 4. | geändert | 2011/3-27 |
+| 10.05.2011 | 01.07.2011 | § 17a | eingefügt | 2011/3-27 |
+| 10.05.2011 | 01.07.2011 | § 17b | eingefügt | 2011/3-27 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -247,6 +260,8 @@ i.V. Meier
 | § 2 Abs. 1 | 10.05.2011 | 01.01.2011 | geändert | 2011/3-27 |
 | § 4 Abs. 1 | 10.05.2011 | 01.01.2011 | geändert | 2011/3-27 |
 | § 4 Abs. 2 | 10.05.2011 | 01.01.2011 | geändert | 2011/3-27 |
+| § 5 | 10.05.2011 | 01.07.2011 | aufgehoben | 2011/3-27 |
+| § 6 | 10.05.2011 | 01.07.2011 | aufgehoben | 2011/3-27 |
 | § 8 Abs. 1, lit. b) | 04.07.2007 | 01.09.2007 | aufgehoben | 2007 S. 136 |
 | § 8 Abs. 1, lit. c) | 04.07.2007 | 01.09.2007 | geändert | 2007 S. 136 |
 | § 8 Abs. 1, lit. c) | 17.11.2010 | 01.01.2011 | geändert | 2010/5-31 |
@@ -266,6 +281,9 @@ i.V. Meier
 | § 8 Abs. 5 | 04.07.2007 | 01.09.2007 | eingefügt | 2007 S. 137 |
 | § 8 Abs. 6 | 04.07.2007 | 01.09.2007 | eingefügt | 2007 S. 137 |
 | § 9 | 04.07.2007 | 01.09.2007 | aufgehoben | 2007 S. 137 |
+| Titel 4. | 10.05.2011 | 01.07.2011 | geändert | 2011/3-27 |
+| § 17a | 10.05.2011 | 01.07.2011 | eingefügt | 2011/3-27 |
+| § 17b | 10.05.2011 | 01.07.2011 | eingefügt | 2011/3-27 |
 
 [^1]: Heute: Amt für Verbraucherschutz
 [^2]: Heute: Amt für Verbraucherschutz
