@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordinanza del 30 ottobre 2002 concernente l'estensione delle misure di solidarietà delle organizzazioni di categoria e delle organizzazioni di produttori (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni di produttori, OOCOP)"
 short: "OOCOP"
 lang: "it"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20100301-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle organizzazioni di categoria e delle organizzazioni
 di produttori
 (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
 di produttori, OOCOP)
-del 30 ottobre 2002 (Stato 1° marzo 2010)
+del 30 ottobre 2002 (Stato 1° luglio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9 e 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -138,8 +138,7 @@ le regioni nelle quali è prodotto o trasformato il prodotto o il gruppo di prod
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6465).
 
-Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
-di produttori
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 919.117.72
 
@@ -284,8 +283,7 @@ riferirsi a una durata massima di due anni. Le organizzazioni di categoria e le
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6465).
 
-Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
-di produttori
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 919.117.72
 
@@ -344,6 +342,9 @@ contributivo dei non membri, il contributo dei non membri è ridotto in modo cor
 modifiche dei contributi. Il Dipartimento federale dell’economia adegua l’allegato in
 modo corrispondente. 6
 
+3 Essi non devono in alcun caso essere destinati al finanziamento di misure i cui
+
+benefici sono riservati ai membri delle organizzazioni di categoria e delle organizzazioni di produttori.
 4
 5
 6
@@ -360,9 +361,6 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 200
 
 Agricoltura
 
-3 Essi non devono in alcun caso essere destinati al finanziamento di misure i cui
-
-benefici sono riservati ai membri delle organizzazioni di categoria e delle organizzazioni di produttori.
 4 Le organizzazioni di categoria e le organizzazioni di produttori tengono un conto
 
 separato il cui controllo è affidato ad un organo di revisione indipendente.
@@ -413,14 +411,14 @@ Disposizioni transitorie
 
 Il nuovo diritto si applica alle domande pendenti al momento dell’entrata in vigore
 della presente ordinanza.
+
 7
 
 6
 
 [RU 1999 459, 2000 2239, 2001 3574, 2002 3577].
 
-Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
-di produttori
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 Art. 17
 
@@ -490,8 +488,7 @@ Aggiornato dal n. I dell’O del 26 nov. 2003 (RU 2003 4983), dal n. II cpv. 1 d
 23 nov. 2005 (RU 2005 5581), dal n. II dell’O del 14 nov. 2007 (RU 2007 6465) e dal
 n. I dell'O del 17 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 677).
 
-Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
-di produttori
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 919.117.72
 
@@ -592,8 +589,7 @@ essere contrattato nella borsa del latte (piattaforma commerciale).
 
 10
 
-Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
-di produttori
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 919.117.72
 
@@ -711,8 +707,7 @@ b.
 
 il quantitativo di latte commercializzato nell’anno lattiero 2008/09 per organizzazione di produttori e per organizzazione di produttori-valorizzatore.
 
-Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
-di produttori
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 919.117.72
 
@@ -779,11 +774,11 @@ dell’Amministrazione i mezzi impiegati per ogni singola azienda.
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 23 nov. 2005 (RU 2005 5581). Aggiornato dal
 n. I dell’O del 12 set. 2007 (RU 2007 4665), dal n. II dell’O del 14 nov. 2007 (RU 2007
-6465), dal n. I delle O del 25 feb. 2009 (RU 2009 883), del 18 nov. 2009 (RU 2009 5883)
-e del 17 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 677).
+6465), dal n. I delle O del 25 feb. 2009 (RU 2009 883), del 18 nov. 2009 (RU 2009 5883),
+del 17 feb. 2010 (RU 2010 677) e del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011
+2417).
 
-Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
-di produttori
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 919.117.72
 
@@ -912,8 +907,7 @@ rispettivi quantitativi importati.
 19]. Vedi ora l’O del 9 giu. 2006 concernente il sostegno alla promozione dello smercio
 di prodotti agricoli (RS 916.010).
 
-Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
-di produttori
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 919.117.72
 
@@ -1043,21 +1037,20 @@ L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
 
 18
 
-Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
-di produttori
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 919.117.72
 
 F. …
 G. Organizzazione di produttori Produttori svizzeri di bestiame bovino
 PSBB
-1. Importo dei contributi
-I non membri devono versare alla Federazione Produttori svizzeri di bestiame
-bovino (PSBB), quale organizzazione di produttori ai sensi dell’articolo 2 capoverso 2, un contributo di 4 franchi per animale della specie bovina detenuto. È
-determinante il numero medio di animali. I non membri sono esentati dall’obbligo
-contributivo se la cassa cantonale delle epizoozie riscuote una quota annua ordinaria
-superiore a 4 franchi per ogni animale della specie bovina e si prende a carico il
-contributo per i non membri.
+1. Importo del contributo
+I non membri devono versare per il 2011 alla Federazione Produttori svizzeri di
+bestiame bovino (PSBB), quale organizzazione di produttori ai sensi dell’articolo 2
+capoverso 2, un contributo di 1,5 franchi per ogni animale della specie bovina detenuto. È determinante il numero medio di animali. I non membri sono esentati
+dall’obbligo contributivo se la cassa cantonale delle epizoozie riscuote una quota
+annua ordinaria superiore a 1,5 franchi per ogni animale della specie bovina e il
+Cantone si prende a carico il contributo per i non membri.
 2. Utilizzazione dei contributi
 Il contributo versato conformemente al numero 1 deve essere utilizzato per eradicare
 la diarrea virale bovina (DVB). Alla fine dell’anno, i mezzi non impiegati possono
@@ -1071,10 +1064,10 @@ gli indirizzi dei detentori di bovini;
 
 b.
 
-il numero di animali della specie bovina detenuto mediamente da un detentore di bovini.
+il numero di animali della specie bovina detenuto mediamente da un detentore di bovini nel periodo dal 1° maggio 2010 al 30 aprile 2011.
 
 4. Validità
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2010.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
 
 H. Organizzazione di categoria Interprofessione Latte
 1. Importo dei contributi
@@ -1115,9 +1108,6 @@ periodo dal 1° maggio 2010 al 31 agosto 2010.
 
 4. Validità
 L’obbligo contributivo per i non membri si applica:
-
-20
-
 a.
 
 per il contributo di cui al numero 1 lettera a, dal 1° maggio 2010 al 31 agosto
@@ -1126,3 +1116,55 @@ per il contributo di cui al numero 1 lettera a, dal 1° maggio 2010 al 31 agosto
 b.
 
 per il contributo di cui al numero 1 lettera b, fino al 30 aprile 2010.
+
+I. Organizzazione di categoria Interprofessione della vite
+e del vino svizzeri
+1. Importo dei contributi
+1.1 I produttori che non sono membri devono versare allʼInterprofessione della vite
+e del vino svizzeri, quale organizzazione di categoria ai sensi dell’articolo 2 capoverso 2, un contributo annuale di 0,455 centesimi per metro quadrato di superficie
+iscritta nel catasto viticolo. È determinante la superficie iscritta nel catasto viticolo
+nel 2009.
+1.2 I vinificatori che non sono membri devono versare allʼInterprofessione della vite
+e del vino svizzeri, quale organizzazione di categoria ai sensi dell’articolo 2 capoverso 2, un contributo annuale di 0,55 centesimi per kilogrammo di uva incantinata.
+È determinante la dichiarazione di incantinamento presentata per il 2009 secondo
+l’articolo 29 capoverso 6 dell’ordinanza del 14 novembre 200712 sul vino.
+1.3 I non membri sono esentati dall’obbligo contributivo se il Cantone, un’organizzazione di categoria o un’organizzazione cantonale riscuote contributi d’incentivazione presso tutti gli attori e si prende a carico i contributi dei non membri.
+1.4 Lʼorganizzazione di categoria Interprofessione della vite e del vino svizzeri può
+delegare la riscossione dei contributi alle organizzazioni di categoria cantonali o
+sovracantonali che non sono suoi membri.
+
+12
+
+20
+
+RS 916.140
+
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
+
+919.117.72
+
+1.5 I produttori che gestiscono una superficie complessiva pari o inferiore a 400 m2
+e i vinificatori che trattano una quantità complessiva di uva pari o inferiore a 500 kg
+sono esentati dall’obbligo contributivo secondo i numeri 1.1 e 1.2.
+2. Misure di solidarietà
+Il contributo da versare secondo il numero 1 può essere impiegato solo per le campagne pubblicitarie del 2011 di promozione dei vini svizzeri. I fondi non utilizzati
+nel 2011 possono essere riportati a nuovo per finanziare le stesse misure.
+3. Trasmissione di dati
+3.1 Su domanda, i servizi cantonali competenti della vitivinicoltura e del controllo
+della vendemmia trasmettono all’Interprofessione della vite e del vino svizzeri o alle
+organizzazioni di categoria cantonali o sovracantonali che sono suoi membri dati
+sulle superfici e sulle quantità incantinate per produttore o per vinificatore.
+3.2 Su domanda, i servizi cantonali competenti della vitivinicoltura e del controllo
+della vendemmia trasmettono all’Interprofessione della vite e del vino svizzeri o alle
+organizzazioni di categoria cantonali o sovracantonali che sono suoi membri gli
+indirizzi dei produttori e dei vinificatori.
+4. Validità
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
+
+21
+
+919.117.72
+
+22
+
+Agricoltura
