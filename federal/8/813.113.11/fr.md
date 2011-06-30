@@ -4,8 +4,8 @@ sr: "813.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/495"
 title: "Ordonnance du DFI du 28 juin 2005 relative à la personne de contact pour les produits chimiques"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/495/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-495-20050801-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/495/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-495-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ les produits chimiques
 
 813.113.11
 
-du 28 juin 2005 (Etat le 26 juillet 2005)
+du 28 juin 2005 (Etat le 1er juillet 2011)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 74, al. 2 et 3, de l’ordonnance du 18 mai 2005 sur les produits
@@ -36,8 +36,7 @@ services responsables de l’entreprise ou de l’établissement d’enseignemen
 
 b.
 
-les autorités d’exécution compétentes reçoivent tous les renseignements
-nécessaires à l’exécution de la législation sur les produits chimiques.
+les autorités d’exécution compétentes reçoivent tous les renseignements nécessaires à l’exécution de la législation sur les produits chimiques.
 
 Art. 2
 
@@ -61,7 +60,8 @@ titres 2 et 3 OChim;
 
 b.
 
-chap. 5 de l’ordonnance du 18 mai 2005 sur les produits biocides (OPBio)3;
+chap. 5 de l’ordonnance du 18 mai 2005 sur les produits biocides
+(OPBio)3;
 
 RO 2005 3401
 1
@@ -77,13 +77,10 @@ RS 813.12
 
 Produits chimiques
 
-c.
-
-chap. 5 de l’ordonnance du 18 mai 2005 sur les produits phytosanitaires4;
-
+c.4 chap. 6 de l’ordonnance du 12 mai 2010 sur les produits phytosanitaires5;
 d.
 
-section 2 de l’ordonnance PIC du 10 novembre 20045.
+section 2 de l’ordonnance PIC du 10 novembre 20046.
 
 4 Si l’entreprise ou l’établissement d’enseignement doit satisfaire à des obligations
 
@@ -102,7 +99,7 @@ qui sont chargées de consigner les données visées à l’art. 80, al. 3, OChi
 
 activités en relation avec des substances ou des préparations soumises au régime du
 permis au sens de l’art. 7, al. 1 et 2, de l’ordonnance du 18 mai 2005 sur la réduction
-des risques liés aux produits chimiques6, la personne de contact doit être en mesure
+des risques liés aux produits chimiques7, la personne de contact doit être en mesure
 d’indiquer quelles personnes sont titulaires des permis correspondants.
 Art. 3
 
@@ -115,6 +112,7 @@ ment la personne de contact aux autorités cantonales d’exécution:
 4
 5
 6
+7
 
 2
 
@@ -147,6 +145,8 @@ préparations suivantes:
 préservation ou le traitement du bois dans les immeubles d’habitation
 (étages en toiture),
 
+Nouvelle teneur selon l'art. 85 ch. 1 de l'O du 12 mai 2010 sur les produits
+phytosanitaires, en vigueur depuis le 1er juillet 2011 (RO 2010 2331).
 RS 916.161
 RS 814.82
 RS 814.81
@@ -160,7 +160,7 @@ Personne de contact pour les produits chimiques
 
 les produits biocides des types de produits 14 (rodenticides) et 18
 (insecticides, acaricides et produits utilisés pour lutter contre les autres
-arthropodes) au sens de l’annexe 10 OPBio7 sur mandat de tiers, ou
+arthropodes) au sens de l’annexe 10 OPBio8 sur mandat de tiers, ou
 les agents désinfectants servant au traitement de l’eau des piscines
 publiques.
 
@@ -212,7 +212,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2005.
 
-7
+8
 
 RS 813.12
 
