@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "158.12"
 title: "Verordnung über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/11727/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/11728/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3008"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Mai 2011
+1. Juli 2011
 
 > Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 
@@ -95,10 +95,15 @@ GS 33.1248, SGS 150.1
 
 158.12
 
+3
+
 deckende Entschädigung verlangen, wenn Einrichtungen oder Personal des
 Kantons zur Ausübung in Anspruch genommen werden.
 4
 Die Mitarbeitenden sind verpflichtet, die Anstellungsbehörde über die Inanspruchnahme von Einrichtungen oder Personal des Kantons zu informieren.
+
+2
+
 §4
 Auslagenersatz
 Es gelten die Bestimmungen der Verordnung vom 15. Juni 1999 1 über den
@@ -110,7 +115,7 @@ Auslagenersatz.
 
 §5
 Vergütung von Pikettdienst
-Es gelten die Bestimmungen der Verordnung vom 4. Januar 20002 zur Arbeitszeit. § 16 Absätze 2 und 3 bleiben vorbehalten.
+Es gelten die Bestimmungen der Verordnung vom 4. Januar 2000 2 zur Arbeitszeit. § 16 Absätze 2 und 3 bleiben vorbehalten.
 2
 § 11 Absatz 1 gilt sinngemäss.
 
@@ -120,11 +125,22 @@ Es gelten die Bestimmungen der Verordnung vom 4. Januar 20002 zur Arbeitszeit. �
 Ferien
 In der Vergütung ist der Ferienanspruch abgegolten.
 
+B.
+
+Die Vergütung nach Absatz 1 wird vom Regierungsrat im Rahmen des W ahlbeschlusses festgelegt.
 3
+Die Vergütung für die ausserordentlichen Staatsanwältinnen und die ausserordentlichen Staatsanwälte, welche die Funktion unselbständig erwerbend
+wahrnehmen, richtet sich nach § 7.
+C.
+I.
 
-158.12
+Kommissionen
+Allgemeines
 
-nung der Vergütungen, der Entschädigung von Pikettdienst und des Auslagenersatzes verantwortlich.
+§9
+Abrechnung
+1
+Die Vorsitzenden der Kommissionen und Arbeitsgruppen sind für die Abrechnung der Vergütungen, der Entschädigung von Pikettdienst und des Auslagenersatzes verantwortlich.
 2
 Die Abrechnung der Vergütung erfolgt in der Regel jährlich.
 3
@@ -133,6 +149,41 @@ stundenweise abgerechnet.
 4
 Die Abrechnung von stundenweisen Vergütungen erfolgt auf die halbe Stunde
 genau.
+
+Nebenamt als Einzelmandat
+
+§7
+Vergütung
+Die Vergütung für die Ausübung eines kantonalen Nebenamtes in Form eines
+Einzelmandats richtet sich nach den Grundsätzen des im Dekret vom 8. Juni
+20003 zum Personalgesetz festgelegten Lohnsystems.
+§8
+Friedensrichterinnen und Friedensrichter
+Friedensrichterinnen und Friedensrichter erhalten für die Teilnahme an einer
+Tagung eine Pauschalvergütung von 140 Fr. pro halben Tag.
+§ 8a4
+
+Ausserordentliche Staatsanwältinnen und ausserordentliche
+Staatsanwälte
+1
+Die Vergütung für die ausserordentlichen Staatsanwältinnen und die ausserordentlichen Staatsanwälte, welche selbständig erwerbend im Auftragsverhältnis
+tätig sind, orientiert sich am Ansatz für die unentgeltliche Verbeiständung und
+amtliche Verteidigung gemäss der Tarifordnung vom 17. November 2003 5 für die
+Anwältinnen und Anwälte.
+1
+2
+3
+4
+5
+
+158.12
+
+GS 33.691, SGS 153.15
+GS 33.1033, SGS 153.11
+GS 33.1248, SGS 150.1
+Ergänzung vom 24. Mai 2011 (GS 37.554), in Kraft seit 1. Juli 2011.
+GS 34.1303, SGS 178.112
+
 § 10
 Allgemeine Vergütung
 Mitglieder von Kommissionen, die in der Verordnung nicht besonders bezeichnet
@@ -153,59 +204,10 @@ Tätigkeit nicht ganzjährig ausgeübt wird.
 
 1
 
-B.
-
-Nebenamt als Einzelmandat
-
-§7
-Vergütung
-Die Vergütung für die Ausübung eines kantonalen Nebenamtes in Form eines
-Einzelmandats richtet sich nach den Grundsätzen des im Dekret vom 8. Juni
-20003 zum Personalgesetz festgelegten Lohnsystems.
-§8
-Friedensrichterinnen und Friedensrichter
-Friedensrichterinnen und Friedensrichter erhalten für die Teilnahme an einer
-Tagung eine Pauschalvergütung von 140 Fr. pro halben Tag.
-
-C.
-I.
-
-Kommissionen
-
 § 12
 Zirkulationsbeschlüsse
 W erden die Geschäfte auf dem Zirkulationsweg erledigt, so wird eine Vergütung
 nach dem effektiven Zeitaufwand ausgerichtet.
-§ 13
-Entschädigung des Verdienstausfalls
-Die Wahlbehörde kann in Härtefällen Mitgliedern, die wegen der Tätigkeit in einer
-Kommission oder Arbeitsgruppe einen nachgewiesenen Verdienstausfall erleiden, eine zusätzliche Vergütung pro Stunde oder pauschal ausrichten.
-
-Allgemeines
-
-§9
-Abrechnung
-1
-Die Vorsitzenden der Kommissionen und Arbeitsgruppen sind für die Abrech-
-
-II.
-
-Besondere Vergütung
-
-§ 14
-Schlichtungskommission für Mietangelegenheiten
-Mitglieder der Schlichtungskommission für Mietangelegenheiten erhalten
-folgende Vergütungen:
-
-1
-
-1
-2
-3
-
-GS 33.691, SGS 153.15
-GS 33.1033, SGS 153.11
-GS 33.1248, SGS 150.1
 
 87 - 1.9.2011
 
@@ -215,10 +217,25 @@ GS 33.1248, SGS 150.1
 
 5
 
+§ 13
+Entschädigung des Verdienstausfalls
+Die W ahlbehörde kann in Härtefällen Mitgliedern, die wegen der Tätigkeit in einer
+Kommission oder Arbeitsgruppe einen nachgewiesenen Verdienstausfall erleiden, eine zusätzliche Vergütung pro Stunde oder pauschal ausrichten.
+
+3
+
+II.
+
+Besondere Vergütung
+
+§ 14
+Schlichtungskommission für Mietangelegenheiten
+Mitglieder der Schlichtungskommission für Mietangelegenheiten erhalten
+folgende Vergütungen:
 a. für Sitzungen, Augenscheine und sonstige Verrichtungen 60 Fr. pro Stunde;
 b. für das Aktenstudium 120 Fr. pro Sitzung.
 
-2
+1
 
 2
 
@@ -258,7 +275,9 @@ Das Präsidium erhält für Plenarsitzungen 70 Fr. pro Stunde vergütet.
 2
 Das Präsidium erhält als Pauschalabgeltung pro Kalenderjahr 2'500 Fr. sowie
 120 Fr. pro Klasse vergütet.
-3
+
+158.12
+
 Das protokollführende Mitglied erhält für die Protokollführung von Plenarsitzungen 52.50 Fr. pro Stunde vergütet.
 4
 Die Mitglieder erhalten für Plenarsitzungen sowie für Sitzungen von Subkommissionen im Auftrag und im Rahmen des gesetzlichen Auftrags des Schulrates
@@ -268,11 +287,8 @@ Das Aktenstudium sowie alle anderen Verrichtungen der Mitglieder werden mit
 70 Fr. pro Plenarsitzung vergütet.
 § 18
 Schulräte der Sekundarstufe II
-1
 Das Präsidium erhält für Plenarsitzungen 70 Fr. pro Stunde vergütet.
-
-158.12
-
+2
 Das Präsidium erhält als Pauschalabgeltung pro Kalenderjahr 2'500 Fr. vergütet.
 3
 Das Präsidium erhält für Subkommissionssitzungen im Auftrag und im Rahmen
@@ -282,6 +298,8 @@ Die Mitglieder erhalten für Plenarsitzungen sowie für Sitzungen von Subkommiss
 5
 Das Aktenstudium sowie alle anderen Verrichtungen der Mitglieder werden mit
 70 Fr. pro Plenarsitzung vergütet.
+1
+
 § 19
 
 Vertretungen der Lehrerinnen und Lehrer und der Schülerinnen
@@ -307,20 +325,6 @@ Die Vertreterinnen und Vertreter der Arbeitgebenden- und Arbeitnehmendenorganisa
 und sonstige Verrichtungen von 60 Fr. pro angebrochene Stunde. Damit sind
 insbesondere sämtliche Auslagen und sämtliche Vorbereitungshandlungen, wie
 etwa das Aktenstudium, abgegolten. § 4 findet keine Anwendung.
-§ 22
-Baurekurskommission
-1
-Mitglieder der Baurekurskommission erhalten folgende Vergütungen:
-a. für Sitzungen, Augenscheine und sonstige Verrichtungen 60 Fr. pro Stunde;
-b. für das Aktenstudium 120 Fr. pro Sitzung.
-2
-
-Die Festsetzung der Vergütung für den Vorsitz erfolgt im Rahmen des W ahlbeschlusses.
-§ 23
-Anwaltsprüfungskommission
-Die prüfenden Mitglieder erhalten pro Kandidatin oder Kandidat folgende Vergütungen:
-
-1
 
 87 - 1.9.2011
 
@@ -328,6 +332,35 @@ Die prüfenden Mitglieder erhalten pro Kandidatin oder Kandidat folgende Vergüt
 
 158.12
 
+§ 22
+Baurekurskommission
+Mitglieder der Baurekurskommission erhalten folgende Vergütungen:
+a. für Sitzungen, Augenscheine und sonstige Verrichtungen 60 Fr. pro Stunde;
+b. für das Aktenstudium 120 Fr. pro Sitzung.
+
+1
+
+2
+
+Die Festsetzung der Vergütung für den Vorsitz erfolgt im Rahmen des W ahlbeschlusses.
+
+7
+
+158.12
+
+a. als Sitzungsgeld 60 Fr. pro Stunde;
+b. für Aufträge im Sinne von § 45 der kantonalen Waldverordnung vom 22.
+Dezember 1998 1 60 Fr. pro Stunde.
+2
+
+Die vorsitzende und die protokollführende Person erhalten einen Zuschlag von
+140 Fr. pro Sitzung bzw. für Aufträge im Sinne von § 45 der Kantonalen W aldverordnung vom 22. Dezember 1998 2 .
+§ 27
+
+§ 23
+Anwaltsprüfungskommission
+1
+Die prüfenden Mitglieder erhalten pro Kandidatin oder Kandidat folgende Vergütungen:
 a. 500 Fr. für Aufgabenstellung und Bewertung einer 5-tägigen Hausarbeit;
 b. 400 Fr. für Aufgabenstellung, Bewertung und Gegenlesen einer Klausurarbeit, wobei die Anwaltsprüfungskommission über die Aufteilung zwischen
 aufgabenstellender und gegenlesender Person beschliesst;
@@ -338,7 +371,6 @@ oder Kandidat eine Vergütung von 40 Fr. für eine mündliche Prüfung.
 
 § 24
 Anwaltsaufsichtskommission
-1
 Die Mitglieder erhalten für Sitzungen, Anhörungen, Aktenstudium, Mitwirkung
 bei Zirkulationsbeschlüssen und sonstigen amtlichen Verrichtungen eine Vergütung von 60 Fr. pro Stunde.
 2
@@ -349,26 +381,6 @@ Die Übernahme des Referates wird mit einem durch das Präsidium festzusetzenden
 4
 In ausserordentlichen Fällen kann das Präsidium die Vergütung für das Referat
 entsprechend der Beanspruchung angemessen erhöhen.
-§ 25
-Notariatsprüfungskommission
-Die prüfenden Mitglieder erhalten pro Kandidatin oder Kandidat folgende Vergütungen:
-a. 300 Fr. für Aufgabenstellung und Bewertung einer Klausurarbeit;
-b. 60 Fr. für Aufgabenstellung und Bewertung einer mündlichen Prüfung;
-c. für das Aktenstudium bei Zirkulationsbeschlüssen und die Sitzungszeit 60 Fr.
-pro Stunde.
-Lehrlingskommission für Forstwartinnen und Forstwarte und
-Forstliche Investitionskommission
-1
-Die Mitglieder erhalten folgende Vergütungen:
-a. als Sitzungsgeld 60 Fr. pro Stunde;
-b. für Aufträge im Sinne von § 45 der kantonalen Waldverordnung vom 22.
-Dezember 1998 1 60 Fr. pro Stunde.
-
-7
-
-158.12
-
-§ 27
 
 Beratende Kommission zum Schutz der sexuellen Integrität am
 Arbeitsplatz
@@ -378,13 +390,30 @@ a. für Sitzungen, Augenscheine und sonstige Verrichtungen 140 Fr. pro halben
 Tag sowie 35 Fr. für jede weitere Stunde;
 b. für das Aktenstudium 35 Fr. pro Stunde.
 2
-Die Festsetzung der Vergütung für die vorsitzende Person sowie deren Stellvertretung erfolgt im Rahmen des Wahlbeschlusses.
 
+Die Festsetzung der Vergütung für die vorsitzende Person sowie deren Stellvertretung erfolgt im Rahmen des Wahlbeschlusses.
 § 28
 Zentrale Aufsichtskommission für Familienzulagen
 Die Mitglieder erhalten für die Prüfung der Geschäfts- und Revisionsberichte der
 zugelassenen Familienausgleichskassen eine pauschale Jahresvergütung von
 430 Fr.
+
+1
+
+§ 25
+Notariatsprüfungskommission
+Die prüfenden Mitglieder erhalten pro Kandidatin oder Kandidat folgende Vergütungen:
+a. 300 Fr. für Aufgabenstellung und Bewertung einer Klausurarbeit;
+b. 60 Fr. für Aufgabenstellung und Bewertung einer mündlichen Prüfung;
+c. für das Aktenstudium bei Zirkulationsbeschlüssen und die Sitzungszeit 60 Fr.
+pro Stunde.
+§ 26
+
+Lehrlingskommission für Forstwartinnen und Forstwarte und
+Forstliche Investitionskommission
+1
+Die Mitglieder erhalten folgende Vergütungen:
+
 § 29
 Expertenkommission für Meliorationen
 Die Präsidentin oder der Präsident erhält für Sitzungen, das Aktenstudium
@@ -404,32 +433,15 @@ Sitzung.
 
 1
 
-§ 26
-
-2
-
-Die vorsitzende und die protokollführende Person erhalten einen Zuschlag von
-140 Fr. pro Sitzung bzw. für Aufträge im Sinne von § 45 der Kantonalen W aldverordnung vom 22. Dezember 1998 2 .
-
-1
-2
-
-GS 33.505, SGS 570.11
-GS 33.505, SGS 570.11
-
 § 30
 Finanzstrukturkommission
 Die Vergütung der externen Expertinnen und Experten erfolgt im Rahmen eines
 Auftragsverhältnisses. Die Höhe der Vergütung wird im Rahmen des W ahlbeschlusses festgelegt.
-§ 31
-Weitere Kommissionen
-Die Mitglieder der folgenden Kommissionen erhalten eine Vergütung von 60 Fr.
-pro Stunde:
-a. Prüfungskommission für Komplementärmedizin
-b. Fachkommission für Psychotherapeuten beider Basel
-c. Kommission zur Beurteilung von Risikoermittlungen
-
 1
+2
+
+GS 33.505, SGS 570.11
+GS 33.505, SGS 570.11
 
 87 - 1.9.2011
 
@@ -437,6 +449,14 @@ c. Kommission zur Beurteilung von Risikoermittlungen
 
 158.12
 
+§ 31
+Weitere Kommissionen
+1
+Die Mitglieder der folgenden Kommissionen erhalten eine Vergütung von 60 Fr.
+pro Stunde:
+a. Prüfungskommission für Komplementärmedizin
+b. Fachkommission für Psychotherapeuten beider Basel
+c. Kommission zur Beurteilung von Risikoermittlungen
 d. Arealbaukommission
 e. Nomenklaturkommission
 f.1 Fachkommission Aufsicht über die Staatsanwaltschaft und die Jugendanwaltschaft.
