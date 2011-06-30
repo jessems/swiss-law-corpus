@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.100"
 title: "Strassengesetz des Kantons Graubünden"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/41884/it"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/41889/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7951"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ questo settore.
 
 all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 1655; entrata in vigore il 1° gen. 2008
-1.1.2011
+1.1.2012
 
 1
 
@@ -121,7 +121,7 @@ I comuni provvedono affinché gli impianti possano essere utilizzati possibilmen
 
 2
 
-1.1.2011
+1.1.2012
 
 Legge stradale del Cantone dei Grigioni (LStra)
 
@@ -138,22 +138,27 @@ Art. 7
 Diritto ad una
 Il Cantone collega ogni comune con una strada cantonale.
 strada cantonale
-2
-Lo stesso diritto vale anche per il collegamento di una frazione di un comune se essa conta almeno 30 persone con domicilio permanente.
-3
+2 1)
+Se in seguito a un'aggregazione un comune diventa frazione di un
+nuovo comune, il suo diritto a un collegamento permane per il precedente
+insediamento principale.
+3 2)
+Lo stesso diritto vale anche per il collegamento di una frazione di un
+comune se essa conta almeno 30 persone con domicilio permanente.
+4 3)
 Per frazione si intende un gruppo di case chiaramente isolato dall'insediamento principale del comune, sviluppatosi nel corso del tempo, o un
 insediamento sparso lungo un collegamento principale comune.
-4
+5 4)
 Il collegamento ad una strada cantonale arriva per un comune fino alla
 fine dell'insediamento principale e per una frazione fino al punto entro il
 quale viene garantito il collegamento della maggioranza delle e degli abitanti della frazione.
-5
+6 5)
 In caso di realizzazione di una circonvallazione locale il comune deve
 rilevare il collegamento esistente. Esso ha diritto ad un unico collegamento cantonale fino all'inizio della località, che viene stabilito dal Governo dopo aver sentito il comune.
-6
-Il collegamento consiste di principio in una strada transitabile per veicoli
-a motore. In via eccezionale possono essere previste altre soluzioni, in
-particolare funivie.
+7 6)
+Il collegamento consiste di principio in una strada transitabile per
+veicoli a motore. In via eccezionale possono essere previste altre
+soluzioni, in particolare funivie.
 1
 
 Art. 8
@@ -161,40 +166,54 @@ Art. 8
 Il riconoscimento quale strada cantonale presuppone l'esistenza del di- Riconoscimento
 ritto ad un collegamento cantonale disciplinato nell'articolo 7.
 2
-Il numero minimo di abitanti secondo l'articolo 7 capoverso 2 deve essere comprovato per tre anni consecutivi.
-3
-La strada viene rilevata dal Cantone nello stato in cui si trova. Il comune
-non ha diritto ad un indennizzo.
-4
-Il riconoscimento avviene ad opera del Governo.
-Art. 9
-1
-Il disconoscimento di una strada cantonale presuppone che sia venuto Disconoscimento
-meno il diritto ad un collegamento cantonale secondo l'articolo 7 o che la
-strada abbia perso il suo scopo quale strada cantonale.
-2
-Per tre anni consecutivi il numero di abitanti deve essere inferiore al numero minimo stabilito nell'articolo 7 capoverso 2.
-3
-La strada deve essere rilevata dal comune nello stato in cui si trova. Il
-Cantone non ha diritto ad un indennizzo.
-1.1.2011
+Il numero minimo di abitanti secondo l'articolo 7 capoverso 3 deve essere comprovato per tre anni consecutivi.
+
+1) Introduzione giusta DGC del 16 febbraio 2011; M del 26 ottobre. 2010, 589;
+
+PGC 2010/2011, 518; posta in vigore il 1° luglio 2011 con DG del 14 giugno
+2011
+2) Nuova numerazione in seguito all'introduzione del capoverso 2
+3) Nuova numerazione in seguito all'introduzione del capoverso 2
+4) Nuova numerazione in seguito all'introduzione del capoverso 2
+5) Nuova numerazione in seguito all'introduzione del capoverso 2
+6) Nuova numerazione in seguito all'introduzione del capoverso 2
+1.1.2012
 
 3
 
 807.100
 
 Legge stradale del Cantone dei Grigioni (LStra)
-Nel caso in cui il numero minimo di abitanti secondo l'articolo 7 capoverso 2 non venga raggiunto, si rinuncia al disconoscimento se ciò comporterebbe un aggravio sproporzionato per il comune.
+La strada viene rilevata dal Cantone nello stato in cui si trova. Il comune
+non ha diritto ad un indennizzo.
+4
+Il riconoscimento avviene ad opera del Governo.
+3
+
+Disconoscimento
+
+Autorizzazione
+di un altro
+collegamento
+
+Art. 9
+Il disconoscimento di una strada cantonale presuppone che sia venuto
+meno il diritto ad un collegamento cantonale secondo l'articolo 7 o che la
+strada abbia perso il suo scopo quale strada cantonale.
+2 1)
+Per tre anni consecutivi il numero di abitanti deve essere inferiore al
+numero minimo stabilito nell'articolo 7 capoverso 3.
+3
+La strada deve essere rilevata dal comune nello stato in cui si trova. Il
+Cantone non ha diritto ad un indennizzo.
+4 2)
+Nel caso in cui il numero minimo di abitanti secondo l'articolo 7 capoverso 3 non venga raggiunto, si rinuncia al disconoscimento se ciò comporterebbe un aggravio sproporzionato per il comune.
 5
 Nell'ambito di fusioni comunali, il Governo può stabilire contrattualmente il collegamento cantonale.
 6
 Il disconoscimento avviene ad opera del Governo, dopo aver sentito il
 comune.
-4
-
-Autorizzazione
-di un altro
-collegamento
+1
 
 Art. 10
 Se in un comune o in una frazione gli interessi al collegamento e quelli
@@ -210,16 +229,6 @@ Governo.
 II.
 Uso pubblico
 
-Uso pubblico
-accresciuto,
-utilizzo
-eccezionale
-
-Messa in pericolo
-e responsabilità
-
-4
-
 Utilizzo delle strade
 
 Art. 11
@@ -230,27 +239,41 @@ all'uso pubblico.
 L'uso pubblico di strade cantonali può venire limitato dal Cantone, in
 particolare per la sicurezza e per la protezione degli utenti della strada,
 della strada stessa, nonché degli abitanti.
+1) Testo giusta DGC del 16 febbraio 2011; M del 26 ottobre 2010, 589; PGC
+
+2010/2011, 518; posto in vigore il 1° luglio 2011 con DG del 14 giugno 2011
+2) Testo giusta DGC del 16 febbraio 2011; M del 26 ottobre 2010, 589; PGC
+
+2010/2011, 518; posto in vigore il 1° luglio 2011 con DG del 14 giugno 2011
+
+4
+
+1.1.2012
+
+Legge stradale del Cantone dei Grigioni (LStra)
+
+807.100
+
 Art. 12
 1
-Qualsiasi utilizzo delle strade cantonali che eccede l'uso pubblico necessita di un'autorizzazione dell'Ufficio tecnico.
+Qualsiasi utilizzo delle strade cantonali che eccede l'uso pubblico neces- Uso pubblico
+accresciuto,
+sita di un'autorizzazione dell'Ufficio tecnico.
+utilizzo
 2
-Una concessione del Governo è necessaria per utilizzi della strada particolarmente intensi a lungo termine.
+Una concessione del Governo è necessaria per utilizzi della strada parti- eccezionale
+colarmente intensi a lungo termine.
 3
 I titolari di un'autorizzazione o di una concessione devono rimborsare
 tutte le spese risultanti al Cantone da un utilizzo della strada. Essi possono
 essere obbligati ad anticipi e prestazioni di garanzia.
 Art. 13
-È vietato qualsiasi comportamento che metta in pericolo l'integrità della
+È vietato qualsiasi comportamento che metta in pericolo l'integrità della Messa in pericolo
+e responsabilità
 strada cantonale o la circolazione.
 2
 Chiunque crea o tollera uno stato illegale, risponde di tutti i danni risultanti al Cantone o a terzi.
 1
-
-1.1.2011
-
-Legge stradale del Cantone dei Grigioni (LStra)
-
-807.100
 
 Art. 14
 1
@@ -282,6 +305,13 @@ Art. 16
 Dopo aver sentito i comuni interessati il Governo può emanare zone ri- Zone riservate
 servate per assicurare la disponibilità dell'area stradale per la costruzione
 di strade cantonali. Queste devono essere pubblicate nel Foglio ufficiale
+1.1.2012
+
+5
+
+807.100
+
+Legge stradale del Cantone dei Grigioni (LStra)
 cantonale e contemporaneamente dai comuni secondo i loro mezzi usuali
 di pubblicazione.
 2
@@ -292,18 +322,8 @@ viene rilasciata se il progetto di costruzione non ostacola oppure non rincara l
 Le zone riservate perdono la loro validità con la notificazione del progetto d'esposizione, al più tardi però dopo tre anni dalla loro pubblicazione. Per motivi importanti detto termine può venire prorogato al massimo di due anni. La proroga del termine deve essere resa pubblica ai
 sensi del capoverso 1.
 Art. 17
-Nel progetto di esposizione possono essere stabilite delle linee di arretra- Linee di
-mento. Esse servono a mantenere liberi spazi in superficie o sottoterra arretramento
+Nel progetto di esposizione possono essere stabilite delle linee di arretramento. Esse servono a mantenere liberi spazi in superficie o sottoterra
 lungo le strade cantonali, in particolare per la sicurezza della circolazione,
-1
-
-1.1.2011
-
-5
-
-807.100
-
-Legge stradale del Cantone dei Grigioni (LStra)
 per la protezione della salute e in vista del futuro ampliamento delle
 strade.
 2
@@ -311,8 +331,15 @@ Se i comuni stabiliscono delle linee di arretramento o di allineamento
 nell'area di strade cantonali, essi devono prima concordarle con l'Ufficio
 tecnico.
 
+Linee di
+arretramento
+
+1
+
 Autorizzazioni
 d'eccezione
+
+1
 
 Progetto di
 esposizione
@@ -320,13 +347,13 @@ esposizione
 Esposizione
 pubblica
 
+6
+
 Art. 18
 Possono essere autorizzate eccezioni al rispetto delle linee di arretramento se non vengono lesi interessi pubblici.
 2
 Le autorizzazioni d'eccezione possono essere provviste di una clausola
 sul plusvalore o di eliminazione.
-1
-
 Art. 19
 Il Governo stabilisce le componenti necessarie per i progetti d'esposizione
 relativi a strade cantonali.
@@ -342,37 +369,32 @@ visibili i livelli dell'asse stradale e le linee di arretramento.
 4
 Su richiesta degli interessati, opere d'arte, edifici e modifiche importanti
 del terreno vengono indicate per quanto possibile mediante modine.
+
+1.1.2012
+
+Legge stradale del Cantone dei Grigioni (LStra)
+
 Art.
 
-Restrizione
-della facoltà di
-disporre, obbligo
-di notifica
-
-Legittimazione
-a presentare
-opposizione
-
-6
+807.100
 
 21
 
-A partire dal giorno in cui viene resa pubblica l'esposizione, in una procedura semplificata dopo la comunicazione scritta, i progetti di costruzione previsti nell'area interessata dal progetto necessitano di un'autorizzazione del Dipartimento. Questa viene rilasciata se il progetto di costruzione non ostacola l'acquisto dei terreni o l'esecuzione del progetto.
+A partire dal giorno in cui viene resa pubblica l'esposizione, in una pro- Restrizione
+della facoltà di
+cedura semplificata dopo la comunicazione scritta, i progetti di costru- disporre, obbligo
+zione previsti nell'area interessata dal progetto necessitano di un'autorizza- di notifica
+zione del Dipartimento. Questa viene rilasciata se il progetto di costruzione non ostacola l'acquisto dei terreni o l'esecuzione del progetto.
 2
 I comuni devono notificare per iscritto all'Ufficio tecnico relativi progetti
 di costruzione.
 1
 
 Art. 22
-Oltre al comune interessato è legittimato a presentare opposizione chi è
-interessato dal progetto d'esposizione e chi è in grado di far valere un interesse degno di protezione.
-
-1.1.2011
-
-Legge stradale del Cantone dei Grigioni (LStra)
-
-807.100
-
+Oltre al comune interessato è legittimato a presentare opposizione chi è Legittimazione
+presentare
+interessato dal progetto d'esposizione e chi è in grado di far valere un inte- aopposizione
+resse degno di protezione.
 Art. 23
 1
 Le opposizioni devono essere presentate al Dipartimento per iscritto, en- Termine e oggetto
@@ -408,30 +430,14 @@ Se dopo la decisione di approvazione si rendono necessarie modifiche
 sostanziali del progetto, deve essere applicata la stessa procedura.
 1
 
-Art. 26
-In caso di progetti limitati territorialmente o modifiche di progetto limi- Procedura
-tate territorialmente che interessano un numero esiguo e chiaramente iden- semplificata
-tificabile di proprietari dei fondi, non toccano interessi di terzi degni di
-protezione e non hanno conseguenze per lo spazio e l'ambiente, si può rinunciare all'esposizione pubblica.
-2
-In tali casi l'Ufficio tecnico comunica per iscritto il progetto o la modifica del progetto ai proprietari dei fondi, nonché a terzi interessati che entro 30 giorni possono prendere visione della documentazione relativa al
-progetto presso l'Ufficio tecnico e presentare opposizione.
-3
-Il comune deve essere informato del progetto o della modifica del progetto.
-4
-Per la procedura di opposizione e la procedura di approvazione si applicano per analogia gli articoli 22, 23, 24 e 27.
-1
-
-1.1.2011
+1.1.2012
 
 7
 
 807.100
 
-Legge stradale del Cantone dei Grigioni (LStra)
-L'approvazione del progetto viene meno se tutti i proprietari dei fondi
-rinunciano all'opposizione e dichiarano per iscritto il loro consenso al progetto rispettivamente alla modifica del progetto.
-5
+Procedura
+semplificata
 
 Effetto
 dell'approvazione
@@ -445,9 +451,24 @@ Acquisto dei
 terreni, compenso
 in natura
 
-Ampliamento
-anticipato
+8
 
+Legge stradale del Cantone dei Grigioni (LStra)
+
+Art. 26
+1
+In caso di progetti limitati territorialmente o modifiche di progetto limitate territorialmente che interessano un numero esiguo e chiaramente identificabile di proprietari dei fondi, non toccano interessi di terzi degni di
+protezione e non hanno conseguenze per lo spazio e l'ambiente, si può rinunciare all'esposizione pubblica.
+2
+In tali casi l'Ufficio tecnico comunica per iscritto il progetto o la modifica del progetto ai proprietari dei fondi, nonché a terzi interessati che entro 30 giorni possono prendere visione della documentazione relativa al
+progetto presso l'Ufficio tecnico e presentare opposizione.
+3
+Il comune deve essere informato del progetto o della modifica del progetto.
+4
+Per la procedura di opposizione e la procedura di approvazione si applicano per analogia gli articoli 22, 23, 24 e 27.
+5
+L'approvazione del progetto viene meno se tutti i proprietari dei fondi
+rinunciano all'opposizione e dichiarano per iscritto il loro consenso al progetto rispettivamente alla modifica del progetto.
 Art. 27
 1
 Una volta approvato, il progetto di esposizione è vincolante per chiunque.
@@ -472,37 +493,33 @@ base alle disposizioni del diritto sull'espropriazione e sulla pianificazione
 territoriale.
 2
 Qualora strade, sentieri, accessi carrabili o pedonali debbano essere modificati, spostati oppure soppressi, il Cantone provvede per quanto possibile ad un adeguato compenso in natura.
-Art. 30
-Con il consenso del Governo i comuni possono anticipare senza interessi
-le spese per misure edilizie concernenti le strade cantonali, se comprovano
-la necessità del progetto.
 
-IV.
-Concetti
-
-8
-
-Manutenzione
-
-Art. 31
-1
-Rientrano nella manutenzione tutte le misure volte a conservare la sostanza, nonché a garantire la sicurezza della gestione e della circolazione
-delle strade cantonali.
-2
-La manutenzione edilizia comprende tutti i lavori necessari alla manutenzione della strada tra cui rientrano in particolare ripristini e rinnovi.
-
-1.1.2011
+1.1.2012
 
 Legge stradale del Cantone dei Grigioni (LStra)
 
 807.100
 
+Art. 30
+Con il consenso del Governo i comuni possono anticipare senza interessi Ampliamento
+le spese per misure edilizie concernenti le strade cantonali, se comprovano anticipato
+la necessità del progetto.
+
+IV.
+
+Manutenzione
+
+Art. 31
+1
+Rientrano nella manutenzione tutte le misure volte a conservare la so- Concetti
+stanza, nonché a garantire la sicurezza della gestione e della circolazione
+delle strade cantonali.
+2
+La manutenzione edilizia comprende tutti i lavori necessari alla manutenzione della strada tra cui rientrano in particolare ripristini e rinnovi.
+3
 La manutenzione d'esercizio comprende tutti i lavori necessari alla permanente prontezza operativa e alla sicurezza della strada, in particolare il
 servizio invernale, i lavori di pulizia, di controllo, di manutenzione e di
 cura, nonché l'apertura e la preparazione delle strade dopo eventi straordinari.
-
-3
-
 Art. 32
 L'Ufficio tecnico può delegare totalmente o parzialmente ai comuni la Delega ai comuni
 manutenzione di singoli tratti di strade cantonali.
@@ -532,28 +549,15 @@ questi tratti.
 Il Governo può autorizzare terzi a mantenere aperte strade cantonali,
 purché essi garantiscano una manutenzione e un esercizio ineccepibili,
 nonché una sicurezza sufficiente della circolazione.
-Art. 35
-1
-Il Cantone provvede allo sgombero della neve sulle strade cantonali Servizio
-invernale
-all'interno e all'esterno dell'abitato.
-2
-Sui tratti interni all'abitato competono ai comuni:
-a) il servizio di spargimento del sale e di rimozione del ghiaietto dalla
-strada e accanto ad essa;
-b) la rimozione e lo smaltimento della neve e del ghiaccio che risultano
-dallo sgombero.
-3
-Dietro indennizzo il Cantone può assumere per i comuni il servizio di
-spargimento sui tratti interni all'abitato.
-4
-Lo sgombero degli accessi carrabili e pedonali pubblici alle strade cantonali all'interno e all'esterno dell'abitato compete ai comuni.
 
-1.1.2011
+1.1.2012
 
 9
 
 807.100
+
+Servizio
+invernale
 
 Pulizia della
 carreggiata, isole
@@ -568,21 +572,34 @@ demarcazione
 
 Illuminazione
 
-Evacuazione
-delle acque
-
 10
 
 Legge stradale del Cantone dei Grigioni (LStra)
 
-Art. 36
+Art. 35
 1
+Il Cantone provvede allo sgombero della neve sulle strade cantonali
+all'interno e all'esterno dell'abitato.
+2
+Sui tratti interni all'abitato competono ai comuni:
+a) il servizio di spargimento del sale e di rimozione del ghiaietto dalla
+strada e accanto ad essa;
+b) la rimozione e lo smaltimento della neve e del ghiaccio che risultano
+dallo sgombero.
+3
+Dietro indennizzo il Cantone può assumere per i comuni il servizio di
+spargimento sui tratti interni all'abitato.
+4
+Lo sgombero degli accessi carrabili e pedonali pubblici alle strade cantonali all'interno e all'esterno dell'abitato compete ai comuni.
+Art. 36
 I comuni provvedono, all'interno dell'abitato, alla pulizia della carreggiata delle strade cantonali. Dietro indennizzo il Cantone può assumere
 questo compito.
 2
 I comuni devono provvedere alla manutenzione delle superfici delle
 isole spartitraffico all'interno dell'abitato, in particolare di quelle vicine a
 rotonde.
+1
+
 Art. 37
 1
 Per la lotta antincendio, nonché per la difesa dalla fuoriuscita di idrocarburi e di sostanze chimiche su strade cantonali possono essere create delle
@@ -602,11 +619,21 @@ sono a carico dei comuni.
 Art. 39
 1
 L'installazione e la manutenzione dell'illuminazione delle strade cantonali interne all'abitato competono ai comuni.
-2
+
+1.1.2012
+
+Legge stradale del Cantone dei Grigioni (LStra)
+
+807.100
+
 Se il Cantone installa delle illuminazioni stradali fuori dall'abitato, gli
 compete anche la loro manutenzione.
+2
+
 Art. 40
-I comuni e le corporazioni sono tenuti a far defluire senza alcun indennizzo nella loro rete idrica le acque di superficie delle strade cantonali
+1
+I comuni e le corporazioni sono tenuti a far defluire senza alcun inden- Evacuazione
+nizzo nella loro rete idrica le acque di superficie delle strade cantonali delle acque
 nelle zone abitate.
 2
 Il Cantone posa le caditoie per le acque di superficie, nonché le condotte
@@ -614,14 +641,6 @@ di scarico fino alla condotta principale e provvede anche alla manutenzione edil
 3
 La manutenzione d'esercizio delle caditoie e delle condotte di scarico
 nelle zone abitate competono ai comuni e alle corporazioni.
-1
-
-1.1.2011
-
-Legge stradale del Cantone dei Grigioni (LStra)
-
-807.100
-
 Art. 41
 1
 Per quanto disponibile, i comuni e le corporazioni devono cedere gratui- Prelievo di acqua
@@ -653,13 +672,35 @@ Se dagli impianti all'interno e all'esterno della sede stradale risultano
 vantaggi a terzi, questi possono venire obbligati a versare dei contributi
 alle spese di costruzione e di manutenzione.
 
+1.1.2012
+
+11
+
+807.100
+
+Legge stradale del Cantone dei Grigioni (LStra)
+
 V.
+Fondi confinanti
+
+Obbligo di
+tolleranza
+
+Costruzioni ed
+impianti lungo le
+strade cantonali
+
+Adeguamento di
+costruzioni ed
+impianti esistenti
+
+12
 
 Strada e area confinante
 
 Art. 43
 1
-Chi possiede un fondo confinante con la strada cantonale non può farne Fondi confinanti
+Chi possiede un fondo confinante con la strada cantonale non può farne
 derivare diritti particolari.
 2
 Nella progettazione, nonché nella costruzione e nella manutenzione delle
@@ -667,31 +708,18 @@ strade cantonali si deve tenere adeguatamente conto degli interessi dei
 fondi confinanti, in particolare per quanto riguarda l'urbanizzazione.
 Art. 44
 1
-I fondi confinanti devono accogliere l'acqua, la neve, il ghiaccio e il Obbligo di
-tolleranza
+I fondi confinanti devono accogliere l'acqua, la neve, il ghiaccio e il
 ghiaietto della strada cantonale.
 2
 Per la realizzazione di percorsi di deviazione, sentieri d'accesso e installazioni edili, nonché per depositi di materiale e simili, i fondi appartenenti
 a terzi possono essere utilizzati temporaneamente dietro indennizzo.
 3
 Per la progettazione, nonché per la costruzione e la manutenzione delle
-strade cantonali devono essere tollerate, di regola senza indennizzo, le ne1.1.2011
-
-11
-
-807.100
-
-Legge stradale del Cantone dei Grigioni (LStra)
-cessarie azioni preparatorie, come sopralluoghi, rilievi topografici, sondaggi, picchettamenti e misurazioni.
+strade cantonali devono essere tollerate, di regola senza indennizzo, le necessarie azioni preparatorie, come sopralluoghi, rilievi topografici, sondaggi, picchettamenti e misurazioni.
 4
 I fondi confinanti possono essere utilizzati per le installazioni necessarie
 alla gestione e alla sicurezza della circolazione. Si deve tenere conto degli
 interessi legittimi degli interessati.
-
-Costruzioni ed
-impianti lungo le
-strade cantonali
-
 Art. 45
 1
 Per la realizzazione, nonché per trasformazioni o modifiche di utilizzazione sostanziali di costruzioni ed impianti lungo le strade cantonali devono essere osservate distanze adeguate. Il Governo disciplina i dettagli.
@@ -707,42 +735,30 @@ dell'utilizzazione sostanziali, devono essere arretrati insieme ad eventuali
 costruzioni annesse fino alla distanza prescritta.
 3
 Non possono più venire ricostruiti nello stesso posto dopo la loro demolizione o la loro distruzione.
-
-Adeguamento di
-costruzioni ed
-impianti esistenti
-
 1
 
-Autorizzazioni
-d'eccezione
+1.1.2012
 
-1
+Legge stradale del Cantone dei Grigioni (LStra)
 
-Requisiti edilizi
-
-1
-
-12
+807.100
 
 Art. 47
-Il Dipartimento può autorizzare eccezioni al rispetto delle distanze prescritte. Le eccezioni sono possibili in modo particolare nel caso di località
+1
+Il Dipartimento può autorizzare eccezioni al rispetto delle distanze pre- Autorizzazioni
+scritte. Le eccezioni sono possibili in modo particolare nel caso di località d'eccezione
 ad architettura chiusa, di salvaguardia di pregevoli parti di un luogo, di altre condizioni particolari o in casi di rigore, qualora non compromettano
 la sicurezza della circolazione.
 2
 Le autorizzazioni d'eccezione possono essere provviste di una clausola
 sul plusvalore o di eliminazione.
 Art. 48
-Le costruzioni e gli impianti lungo le strade cantonali devono essere costruiti e mantenuti in modo da resistere alle immissioni della strada, nonché al traffico e alla manutenzione della stessa.
+1
+Le costruzioni e gli impianti lungo le strade cantonali devono essere co- Requisiti edilizi
+struiti e mantenuti in modo da resistere alle immissioni della strada, nonché al traffico e alla manutenzione della stessa.
 2
 Nella misura in cui la sicurezza della circolazione lo richieda, può essere
 pretesa dietro indennizzo dai proprietari dei fondi confinanti l'adeguamento o la rimozione di costruzioni, impianti e piantagioni costruiti rispettivamente realizzati in base al vecchio diritto.
-1.1.2011
-
-Legge stradale del Cantone dei Grigioni (LStra)
-
-807.100
-
 Art. 49
 1
 Se le strade cantonali subiscono modifiche edilizie, il Cantone deve ese- Lavori di
@@ -770,9 +786,28 @@ del raccordo da parte di terzi dietro adeguato indennizzo.
 3
 Se la sicurezza della circolazione lo esige, si deve pretendere dai proprietari dei fondi interessati l'adozione a proprie spese di misure relative
 all'ubicazione, al tipo e alla configurazione del raccordo.
+
+1.1.2012
+
+13
+
+807.100
+
+Autorizzazione
+di raccordi
+
+Obbligo di
+adeguamento
+
+Limitazione e
+soppressione
+
+Legge stradale del Cantone dei Grigioni (LStra)
+
 Art. 52
-La realizzazione e la modifica di accessi pedonali e carrabili alle strade Autorizzazione
-cantonali necessitano, oltre che della licenza edilizia, di un'autorizzazione di raccordi
+1
+La realizzazione e la modifica di accessi pedonali e carrabili alle strade
+cantonali necessitano, oltre che della licenza edilizia, di un'autorizzazione
 dell'Ufficio tecnico.
 2
 Un'autorizzazione è necessaria anche quando un raccordo esistente deve
@@ -782,25 +817,14 @@ Il rilascio dell'autorizzazione può essere subordinato alla presentazione
 di un piano di urbanizzazione.
 4
 L'autorizzazione deve essere negata se il raccordo compromette notevolmente la sicurezza della circolazione della strada cantonale.
-1
-
 Art. 53
-Se un raccordo esistente alla strada cantonale deve sopportare molto più Obbligo di
-traffico in seguito a nuove costruzioni o modifiche dell'utilizzazione, il adeguamento
+Se un raccordo esistente alla strada cantonale deve sopportare molto più
+traffico in seguito a nuove costruzioni o modifiche dell'utilizzazione, il
 Cantone può pretendere dai proprietari dei fondi interessati che essi adeguino il raccordo alle mutate condizioni a proprie spese.
 Art. 54
 1
 Il Dipartimento può limitare o sopprimere raccordi alle strade cantonali.
-1.1.2011
-
-Limitazione e
-soppressione
-
-13
-
-807.100
-
-Legge stradale del Cantone dei Grigioni (LStra)
+2
 Se due o più raccordi sono presenti in uno spazio ristretto, le possibilità
 di raccordo possono venire limitate per motivi di sicurezza della circolazione.
 3
@@ -809,15 +833,12 @@ avvenire solo per motivi importanti e dietro adeguato indennizzo.
 4
 Prima della disposizione di una limitazione o di una soppressione di un
 raccordo devono essere sentite le parti interessate.
-2
 
 VI.
 Finanziamento
 speciale,
 competenze,
 limitazioni
-
-Entrate
 
 Finanziamento
 
@@ -830,33 +851,31 @@ Il Gran Consiglio decide di propria competenza le spese annuali nell'ambito del 
 3 1)
 Esso stabilisce con il preventivo il sussidio ordinario dai fondi pubblici
 destinato al conto stradale. Questo sussidio ammonta almeno al 75 e al
-massimo al 125 percento delle imposte sulla circolazione. In caso di chiusura positiva del consuntivo il Gran Consiglio può concedere sussidi supplementari per ridurre il debito stradale.
-4
-Il debito stradale è limitato a 250 milioni di franchi.
-Art. 56
-Le spese del conto stradale vengono finanziate segnatamente mediante:
-a) sussidi e quote vincolate allo scopo provenienti da ricavi della Confederazione;
-b) 2)tasse di circolazione, nonché altri tributi, dedotte le spese per l'Ufficio della circolazione e per i compiti della Polizia cantonale legati
-alla circolazione;
-c) sussidi ordinari e straordinari provenienti da fondi pubblici.
-
-1) Testo giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo all'attua-
+massimo al 125 percento delle imposte sulla circolazione. In caso di chiu1) Testo giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo all'attua-
 
 zione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007, 1655; entrato in vigore il 1° gen. 2008
-2) Testo giusta numero 20 dell'appendice alla LACPP, FUC 2010, 2470; entrato in
-vigore il 1° gennaio 2011
 
 14
 
-1.1.2011
+1.1.2012
 
 Legge stradale del Cantone dei Grigioni (LStra)
 
-Art.
-
 807.100
 
-57 1)
+sura positiva del consuntivo il Gran Consiglio può concedere sussidi supplementari per ridurre il debito stradale.
+4
+Il debito stradale è limitato a 250 milioni di franchi.
+Art. 56
+Entrate
+Le spese del conto stradale vengono finanziate segnatamente mediante:
+a) sussidi e quote vincolate allo scopo provenienti da ricavi della Confederazione;
+b) 1)tasse di circolazione, nonché altri tributi, dedotte le spese per l'Ufficio della circolazione e per i compiti della Polizia cantonale legati
+alla circolazione;
+c) sussidi ordinari e straordinari provenienti da fondi pubblici.
+Art.
+
+57 2)
 
 Art. 58
 1
@@ -876,39 +895,46 @@ h) per basi per la lotta antincendio e la difesa dalla fuoriuscita di idrocarbur
 2
 Il Governo fissa l'importo dei sussidi tenendo conto degli interessi del
 Cantone e della capacità finanziaria dei comuni.
-3
-Se prevale l'interesse del Cantone alla realizzazione di un impianto, il
-Governo può aumentare nel singolo caso i sussidi conformemente al capoverso 1.
-Art. 59
-1
-I comuni versano contributi tra il 40 e il 70 percento per la costruzione e Contributi dei
-la manutenzione della pavimentazione delle strade cantonali all'interno comuni
-dell'abitato.
-2
-Il Governo fissa l'importo dei contributi tenendo conto degli interessi del
-Cantone e della capacità finanziaria dei comuni.
-Art. 60
-In relazione ad altri miglioramenti strutturali, la costruzione di strade di Mezzi dal fondo
-bonifica
-collegamento può essere cofinanziata con mezzi dal fondo di bonifica fon- di
-fondiaria
-diaria.
 
-1) Abrogazione
+1) Testo giusta numero 20 dell'appendice alla LACPP, FUC 2010, 2470; entrato in
 
+vigore il 1° gennaio 2011
 giusta art. 22 LA della LF sulla circolazione stradale
 CSC 870.100; entrata in vigore il 1° gennaio 2009
 
-1.1.2011
+2) Abrogazione
+
+1.1.2012
 
 15
 
 807.100
 
+Legge stradale del Cantone dei Grigioni (LStra)
+Se prevale l'interesse del Cantone alla realizzazione di un impianto, il
+Governo può aumentare nel singolo caso i sussidi conformemente al capoverso 1.
+3
+
+Contributi dei
+comuni
+
+Mezzi dal fondo
+di bonifica
+fondiaria
+
 Tasse
 
-Legge stradale del Cantone dei Grigioni (LStra)
-
+Art. 59
+1
+I comuni versano contributi tra il 40 e il 70 percento per la costruzione e
+la manutenzione della pavimentazione delle strade cantonali all'interno
+dell'abitato.
+2
+Il Governo fissa l'importo dei contributi tenendo conto degli interessi del
+Cantone e della capacità finanziaria dei comuni.
+Art. 60
+In relazione ad altri miglioramenti strutturali, la costruzione di strade di
+collegamento può essere cofinanziata con mezzi dal fondo di bonifica fondiaria.
 Art. 61
 1
 Il Cantone riscuote tasse da 50 a 25 000 franchi per:
@@ -926,10 +952,6 @@ VII.
 Disposizioni
 penali
 
-Provvedimenti
-amministrativi ed
-esecutivi
-
 Procedura e protezione giuridica
 
 Art. 62
@@ -943,48 +965,48 @@ Nei casi di lieve entità si può prescindere da una pena.
 Al posto di una persona giuridica, di una società in nome collettivo o in
 accomandita, di una ditta individuale o di una collettività senza
 personalità giuridica sono punibili le persone fisiche che hanno agito o
+1) Abrogazione
+
+giusta art. 22 LA della LF sulla circolazione stradale
+CSC 870.100; entrata in vigore il 1° gennaio 2009
+
+16
+
+1.1.2012
+
+Legge stradale del Cantone dei Grigioni (LStra)
+
+807.100
+
 avrebbero dovuto agire al loro posto. La persona giuridica, la società o la
 collettività risponde solidalmente per le multe e le spese.
-4 2)
+4 1)
 La competenza e la procedura si conformano alle disposizioni concernenti la procedura penale dinanzi ad autorità amministrative.
 Art. 63
-In caso di comportamenti o stati che contravvengono alla presente legge
-o ad atti normativi e decisioni basate su di essa, i responsabili possono essere obbligati a ripristinare lo stato legale.
+In caso di comportamenti o stati che contravvengono alla presente legge Provvedimenti
+ed
+o ad atti normativi e decisioni basate su di essa, i responsabili possono es- amministrativi
+esecutivi
+sere obbligati a ripristinare lo stato legale.
 2
 In caso di mancato adempimento da parte dei responsabili il ripristino
 dello stato legale viene ordinato ed eseguito a spese di questi ultimi.
 3
 Le decisioni emanate in caso di pericolo incombente per la strada e la
 circolazione diventano subito esecutive.
-1
-
-1) Abrogazione
-
-giusta art. 22 LA della LF sulla circolazione stradale
-CSC 870.100; entrata in vigore il 1° gennaio 2009
-2) Testo giusta numero 20 dell'appendice alla LACPP, FUC 2010, 2471; entrato in
-vigore il 1° gennaio 2011
-
-16
-
-1.1.2011
-
-Legge stradale del Cantone dei Grigioni (LStra)
-
-807.100
-
-4 1)
+4 2)
 Per il resto l'esecuzione si conforma alla legge sulla giustizia amministrativa.
+1
 
 Art.
 
-64 2)
+64 3)
 
 VIII. Disposizioni finali
 Art. 65
 Con l'emanazione della presente legge viene abrogata la legge stradale del Abrogazione del
 diritto previgente
-Cantone dei Grigioni del 10 marzo 1985 3).
+Cantone dei Grigioni del 10 marzo 1985 4).
 Art. 66
 1
 Per procedure pendenti al momento dall'entrata in vigore della presente Disposizioni
@@ -993,26 +1015,40 @@ legge si applica il nuovo diritto.
 2
 Per le strade cantonali esistenti al momento dell'entrata in vigore della
 presente legge che collegano frazioni di comuni, un adeguamento della
-fine delle strade cantonali secondo l'articolo 7 capoverso 4 avviene soltanto se il tratto da disconoscere è lungo almeno 500 m.
+fine delle strade cantonali secondo l'articolo 7 capoverso 5 avviene soltanto se il tratto da disconoscere è lungo almeno 500 m.
 Art. 67
 1
 La presente legge è soggetta a referendum facoltativo.
-2
-Il Governo stabilisce l'entrata in vigore 4) della presente legge.
 
 Entrata in vigore
 
-1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+1) Testo giusta numero 20 dell'appendice alla LACPP, FUC 2010, 2471; entrato in
+
+vigore il 1° gennaio 2011
+2) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3416; entrato in vigore il 1° gen. 2007
-2) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
+3) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
 
 AGS 2006, FUC 3416; entrata in vigore il 1° gen. 2007
-3) AGS 1985, 1440, AGS 1998, 4156 e AGS 2005, FUC 850
-4) Il termine di referendum è scaduto inutilizzato il 7 dic. 2005. Posta in vigore per
+4) AGS 1985, 1440, AGS 1998, 4156 e AGS 2005, FUC 850
+
+1.1.2012
+
+17
+
+807.100
+
+Legge stradale del Cantone dei Grigioni (LStra)
+
+2
+
+Il Governo stabilisce l'entrata in vigore 1) della presente legge.
+
+1) Il termine di referendum è scaduto inutilizzato il 7 dic. 2005. Posta in vigore per
 
 il 1° gen. 2006 con DG del 20 dic. 2005
 
-1.1.2011
+18
 
-17
+1.1.2012
