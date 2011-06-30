@@ -1,19 +1,19 @@
 ---
 jurisdiction: "AR"
 number: "122.21"
-title: "Verordnung zur Bundesgesetzgebung über Ausländerinnen und Ausländer"
+title: "Verordnung zur Bundesgesetzgebung über die Ausländerinnen und Ausländer"
 lang: "de"
-version: "2008-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/122.21/versions/253/show_as_json"
+version: "2011-07-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/122.21/versions/551/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2353"
 format: "lexwork"
 ---
 
 122.21
 
-Verordnung<br>zur Bundesgesetzgebung über Ausländerinnen und Ausländer
+Verordnung<br>zur Bundesgesetzgebung über die Ausländerinnen und Ausländer \*
 
-vom 29.10.2007 (Stand 01.01.2008)
+vom 29.10.2007 (Stand 01.07.2011)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -25,9 +25,9 @@ verordnet:
 
 <sup>1</sup> Der Vollzug der Bundesgesetzgebung über die Ausländerinnen und Ausländer steht unter Aufsicht des Departements Sicherheit und Justiz.
 
-###### Art. 2 Amt für Ausländerfragen
+###### Art. 2 Migrationsamt \*
 
-<sup>1</sup> Das Amt für Ausländerfragen vollzieht die Bundesgesetzgebung über die Ausländerinnen und Ausländer, soweit diese Verordnung fremdenpolizeiliche Aufgaben nicht einer anderen Behörde zuweist.
+<sup>1</sup> Das Migrationsamt vollzieht die Bundesgesetzgebung über die Ausländerinnen und Ausländer, soweit diese Verordnung ausländerrechtliche Aufgaben nicht einer anderen Behörde zuweist. \*
 
 <sup>2</sup> Es ordnet nötigenfalls die im Bundesrecht vorgesehenen Zwangsmassnahmen[^3] an.
 
@@ -35,13 +35,17 @@ verordnet:
 
 ###### Art. 3 Richterliche Behörde
 
-<sup>1</sup> Zuständige richterliche Behörde für Zwangsmassnahmen im Sinne des Bundesgesetzes ist die Einzelrichterin oder der Einzelrichter des Verwaltungsgerichts[^4].
+<sup>1</sup> Zuständige richterliche Behörde für Zwangsmassnahmen im Sinne des Bundesgesetzes ist die Einzelrichterin oder der Einzelrichter des Obergerichtes[^4]. \*
 
-###### Art. 4 Gemeinderat
+###### Art. 4 Gemeinde \*
 
-<sup>1</sup> Der Gemeinderat ist zuständig für die Kontrolle des Aufenthaltsverhältnisses.
+<sup>1</sup> Die Gemeinden legen fest, welche Stellen für die Entgegennahme der An- und Abmeldung sowie der Gesuchsunterlagen zuständig sind. \*
 
-<sup>2</sup> Er nimmt Stellung zu den Gesuchen um Einreise, Aufenthalt und Niederlassung.
+<sup>2</sup> Die zuständige Stelle nimmt Stellung zu den Gesuchen um Einreise, Aufenthalt und Niederlassung. \*
+
+###### Art. 4a \* Adressänderungen innerhalb der Gemeinde
+
+<sup>1</sup> Die Ausländerinnen und Ausländer müssen Adressänderungen innerhalb der Gemeinde innert 14 Tagen bei der zuständigen Stelle ihrer Wohngemeinde melden.
 
 ###### Art. 5 Gebühren
 
@@ -62,16 +66,32 @@ Lf. Nr. / Abl. 997
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 29.10.2007 | 01.01.2008 | Erlass | Erstfassung | 997 |
+| 06.06.2011 | 01.07.2011 | Erlasstitel | geändert | 1189/2011, S. 664 |
+| 06.06.2011 | 01.07.2011 | Art. 2 | Titel geändert | 1189/2011, S. 664 |
+| 06.06.2011 | 01.07.2011 | Art. 2 Abs. 1 | geändert | 1189/2011, S. 664 |
+| 06.06.2011 | 01.07.2011 | Art. 3 Abs. 1 | geändert | 1189/2011, S. 664 |
+| 06.06.2011 | 01.07.2011 | Art. 4 | Titel geändert | 1189/2011, S. 664 |
+| 06.06.2011 | 01.07.2011 | Art. 4 Abs. 1 | geändert | 1189/2011, S. 664 |
+| 06.06.2011 | 01.07.2011 | Art. 4 Abs. 2 | geändert | 1189/2011, S. 664 |
+| 06.06.2011 | 01.07.2011 | Art. 4a | eingefügt | 1189/2011, S. 664 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 29.10.2007 | 01.01.2008 | Erstfassung | 997 |
+| Erlasstitel | 06.06.2011 | 01.07.2011 | geändert | 1189/2011, S. 664 |
+| Art. 2 | 06.06.2011 | 01.07.2011 | Titel geändert | 1189/2011, S. 664 |
+| Art. 2 Abs. 1 | 06.06.2011 | 01.07.2011 | geändert | 1189/2011, S. 664 |
+| Art. 3 Abs. 1 | 06.06.2011 | 01.07.2011 | geändert | 1189/2011, S. 664 |
+| Art. 4 | 06.06.2011 | 01.07.2011 | Titel geändert | 1189/2011, S. 664 |
+| Art. 4 Abs. 1 | 06.06.2011 | 01.07.2011 | geändert | 1189/2011, S. 664 |
+| Art. 4 Abs. 2 | 06.06.2011 | 01.07.2011 | geändert | 1189/2011, S. 664 |
+| Art. 4a | 06.06.2011 | 01.07.2011 | eingefügt | 1189/2011, S. 664 |
 
 [^1]: AuG (SR 142.20)
 [^2]: bGS 111.1
 [^3]: Vgl. Art. 73 ff. AuG, SR 142.20
-[^4]: Vgl. Art. 47 Abs. 1 lit. c Gesetz über die Verwaltungsrechtspflege (bGS 143.1)
+[^4]: Vgl. Art. 29 Abs. 1 lit. c Justizgesetz (bGS 145.31)
 [^5]: bGS 122.22
 [^6]: bGS 122.21 (lf. Nr. 972)
