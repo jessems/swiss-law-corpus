@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Loi fédérale du 28 août 1992 sur la protection des marques et des indications de provenance (Loi sur la protection des marques, LPM)"
 short: "LPM"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20110101-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de provenance
 232.11
 
 (Loi sur la protection des marques, LPM)
-du 28 août 1992 (Etat le 1er janvier 2011)
+du 28 août 1992 (Etat le 1er juillet 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 64 et 64bis de la constitution1,2
@@ -813,8 +813,9 @@ Section 7
 Représentation
 
 Art. 4227
-Quiconque est partie à une procédure administrative prévue dans la présente loi et
-qui n’a en Suisse ni domicile ni siège doit désigner un représentant établi en Suisse.
+Quiconque participe à une procédure administrative prévue dans la présente loi sans
+avoir de domicile ou de siège en Suisse doit indiquer un domicile de notification en
+Suisse.
 
 Section 8
 
@@ -839,10 +840,7 @@ rangement de Madrid du 14 juillet 196730 concernant l’enregistrement internati
 des marques (Arrangement de Madrid) et du Protocole à l’Arrangement de Madrid
 concernant l’enregistrement international des marques du 27 juin 198931 (Protocole
 de Madrid) effectués par l’intermédiaire de l’institut ou ayant effet en Suisse.
-2 Les autres dispositions de la présente loi sont applicables à moins que l’Arrange-
 
-ment de Madrid ou le Protocole de Madrid et le présent chapitre n’en disposent
-autrement.
 26
 27
 28
@@ -854,8 +852,8 @@ autrement.
 
 Introduite par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
 1er juillet 2008 (RO 2008 2551; FF 2006 1).
-Nouvelle teneur selon le ch. II 10 de l'annexe 1 au code de procédure civile du
-19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+Nouvelle teneur selon le ch. 1 de l'annexe à la loi du 20 mars 2009 sur les conseils en
+brevets, en vigueur depuis le 1er juillet 2011 (RO 2011 2259; FF 2008 327).
 Abrogé par le ch. 2 de l’annexe à la LF du 24 mars 1995 sur le statut et les tâches de
 l’Institut fédéral de la Propriété intellectuelle (RO 1995 5050; FF 1994 III 951).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er mai 1997
@@ -865,9 +863,13 @@ RS 0.232.112.4
 
 Protection des marques et des indications de provenance – LF
 
-Art. 4532
-
 232.11
+
+2 Les autres dispositions de la présente loi sont applicables à moins que l’Arrange-
+
+ment de Madrid ou le Protocole de Madrid et le présent chapitre n’en disposent
+autrement.
+Art. 4532
 
 Demandes d’enregistrement au registre international
 
@@ -931,16 +933,6 @@ b.
 
 l’enregistrement international et la demande d’enregistrement national concernent la même marque;
 
-c.
-
-les produits et services mentionnés dans la demande sont couverts de fait par
-l’enregistrement international ayant effet en Suisse;
-
-d.
-
-la demande d’enregistrement national remplit toutes les conditions prescrites
-par la présente loi.
-
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 1028; FF 1996 II 1393).
 RS 0.232.112.3
@@ -955,6 +947,16 @@ Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er mai 199
 232.11
 
 Propriété industrielle
+
+c.
+
+les produits et services mentionnés dans la demande sont couverts de fait par
+l’enregistrement international ayant effet en Suisse;
+
+d.
+
+la demande d’enregistrement national remplit toutes les conditions prescrites
+par la présente loi.
 
 2 Les oppositions formées contre l’enregistrement de marques qui ont été déposées
 
@@ -1012,11 +1014,14 @@ Provenance des services
 
 1 La provenance des services est déterminée par l’un des critères suivants:
 
+a.
 14
 
-a.
-
 le siège social de la personne qui fournit les services;
+
+Protection des marques et des indications de provenance – LF
+
+232.11
 
 b.
 
@@ -1027,10 +1032,6 @@ c.
 
 le domicile des personnes qui exercent le contrôle effectif de la politique
 commerciale et de la direction.
-
-Protection des marques et des indications de provenance – LF
-
-232.11
 
 2 Des conditions supplémentaires peuvent être requises, telle l’observation des prin-
 
@@ -1079,23 +1080,16 @@ consentement.
 
 le juge ordonne la cession, les licences ou autres droits accordés dans
 l’intervalle à des tiers tombent; ceux-ci ont toutefois droit à l’octroi d’une licence
-non exclusive lorsqu’ils ont déjà, de bonne foi, utilisé la marque professionnellement
-en Suisse ou s’ils ont fait des préparatifs particuliers à cette fin.37
-
-4 Les demandes en dommages-intérêts sont réservées.38
-37
-38
-
-Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
-Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
 
 15
 
 232.11
 
 Propriété industrielle
+
+non exclusive lorsqu’ils ont déjà, de bonne foi, utilisé la marque professionnellement
+en Suisse ou s’ils ont fait des préparatifs particuliers à cette fin.37
+4 Les demandes en dommages-intérêts sont réservées.38
 
 Art. 5439
 
@@ -1134,16 +1128,9 @@ règlement constitue aussi une atteinte au droit à la marque.
 damment de l’inscription de la licence au registre, pour autant que le contrat de
 licence ne l’exclue pas explicitement. Tout preneur de licence peut intervenir dans
 une procédure en contrefaçon pour faire valoir le dommage qu’il a subi.43
-Art. 56
 
-Qualité pour agir des associations et organisations
-de consommateurs
-
-1 Les actions prévues aux art. 52 et 55, al. 1, peuvent en outre être intentées en
-
-matière d’indications de provenance par:
-a.
-
+37
+38
 39
 40
 41
@@ -1152,9 +1139,10 @@ a.
 
 16
 
-les associations professionnelles ou économiques que leurs statuts autorisent
-à défendre les intérêts économiques de leurs membres;
-
+Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
+Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
 1er juillet 2008 (RO 2008 2551; FF 2006 1).
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
@@ -1167,9 +1155,22 @@ Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis
 
 Protection des marques et des indications de provenance – LF
 
-b.
+Art. 56
 
 232.11
+
+Qualité pour agir des associations et organisations
+de consommateurs
+
+1 Les actions prévues aux art. 52 et 55, al. 1, peuvent en outre être intentées en
+
+matière d’indications de provenance par:
+a.
+
+les associations professionnelles ou économiques que leurs statuts autorisent
+à défendre les intérêts économiques de leurs membres;
+
+b.
 
 les organisations d’importance nationale ou régionale qui se consacrent statutairement à la protection des consommateurs.
 

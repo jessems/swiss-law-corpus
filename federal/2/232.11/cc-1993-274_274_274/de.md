@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Bundesgesetz vom 28. August 1992 über den Schutz von Marken und Herkunftsangaben (Markenschutzgesetz, MSchG)"
 short: "MSchG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20110101-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 232.11
 
 (Markenschutzgesetz, MSchG)
-vom 28. August 1992 (Stand am 1. Januar 2011)
+vom 28. August 1992 (Stand am 1. Juli 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 64 und 64bis der Bundesverfassung1,2
@@ -463,8 +463,8 @@ geltendes Recht verstossen.
 
 Aufgehoben durch Ziff. II 11 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-Ausdruck gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Mai 1997 (AS 1997
-1028; BBl 1996 II 1425). Diese Änd. wird im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 1028; BBl 1996 II 1425). Diese Änd. wird im ganzen Erlass berücksichtigt.
 
 7
 
@@ -768,8 +768,8 @@ Absatz 3.
 7. Abschnitt: Vertretung
 Art. 4228
 Wer an einem Verwaltungsverfahren nach diesem Gesetz beteiligt ist und in der
-Schweiz keinen Wohnsitz oder Sitz hat, muss eine hier niedergelassene Vertretung
-bestellen.
+Schweiz keinen Wohnsitz oder Sitz hat, muss ein Zustellungsdomizil in der Schweiz
+bezeichnen.
 
 8. Abschnitt: Gebühren
 Art. 43
@@ -791,8 +791,8 @@ des Eidgenössischen Instituts für Geistiges Eigentum, in Kraft seit 1. Jan. 19
 (AS 1995 5050; BBl 1994 III 964).
 Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008
 (AS 2008 2551; BBl 2006 1).
-Fassung gemäss Anhang 1 Ziff. II 10 der Zivilprozessordnung vom 19. Dez. 2008, in
-Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Fassung gemäss Anhang Ziff. 1 des Patentanwaltsgesetz vom 20. März 2009, in Kraft seit
+1. Juli 2011 (AS 2011 2259; BBl 2008 407).
 Aufgehoben durch Anhang Ziff. 2 des BG vom 24. März 1995 über Statut und Aufgaben
 des Eidgenössischen Instituts für Geistiges Eigentum (AS 1995 5050; BBl 1994 III 964).
 
@@ -1114,10 +1114,9 @@ b.
 Organisationen von gesamtschweizerischer oder regionaler Bedeutung, die
 sich nach den Statuten dem Konsumentenschutz widmen.
 
-2 Die
+2 Die gleichen Verbände und Organisationen sind zu Klagen nach Artikel 52 berech-
 
-gleichen Verbände und Organisationen sind zu Klagen nach Artikel 52
-berechtigt, die eine Garantie- oder Kollektivmarke betreffen.
+tigt, die eine Garantie- oder Kollektivmarke betreffen.
 Art. 57
 
 Einziehung im Zivilverfahren
@@ -1151,9 +1150,6 @@ b.
 
 zur Ermittlung der Herkunft widerrechtlich mit der Marke oder der Herkunftsangabe versehener Gegenstände;
 
-c.
-
-zur Wahrung des bestehenden Zustandes; oder
 Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008
 (AS 2008 2551; BBl 2006 1).
 Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008
@@ -1166,9 +1162,14 @@ Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 17
 
 232.11
-d.
 
 Gewerblicher Rechtsschutz
+
+c.
+
+zur Wahrung des bestehenden Zustandes; oder
+
+d.
 
 zur vorläufigen Vollstreckung von Unterlassungs- und Beseitigungsansprüchen.
 
@@ -1213,6 +1214,12 @@ Betrügerischer Markengebrauch
 1 Auf Antrag des Verletzten wird mit Freiheitsstrafe bis zu einem Jahr oder Geld-
 
 strafe bestraft, wer:46
+
+45
+46
+
+18
+
 a.
 
 Waren oder Dienstleistungen zum Zwecke der Täuschung widerrechtlich mit
@@ -1225,14 +1232,6 @@ widerrechtlich mit der Marke eines anderen gekennzeichnete Waren oder
 Dienstleistungen als Originalwaren anbietet oder in Verkehr setzt oder als
 Originaldienstleistungen anbietet oder erbringt.
 
-2 Handelt der Täter gewerbsmässig, so wird er von Amtes wegen verfolgt. Die Strafe
-ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine
-Geldstrafe zu verbinden.47
-45
-46
-
-18
-
 Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008
 (AS 2008 2551; BBl 2006 1).
 Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008
@@ -1242,6 +1241,9 @@ Markenschutzgesetz
 
 232.11
 
+2 Handelt der Täter gewerbsmässig, so wird er von Amtes wegen verfolgt. Die Strafe
+ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine
+Geldstrafe zu verbinden.47
 3 Wer Waren, von denen er weiss, dass sie zur Täuschung im geschäftlichen Verkehr
 
 dienen sollen, ein-, aus-, durchführt oder lagert, wird auf Antrag des Verletzten mit
@@ -1271,6 +1273,13 @@ Gebrauch unzutreffender Herkunftsangaben
 1 Auf Antrag des Verletzten wird mit Freiheitsstrafe bis zu einem Jahr oder Geld-
 
 strafe bestraft, wer vorsätzlich:51
+
+47
+48
+49
+50
+51
+
 a.
 
 eine unzutreffende Herkunftsangabe gebraucht;
@@ -1286,19 +1295,6 @@ eine Täuschungsgefahr schafft, indem er einen Namen, eine Adresse oder
 eine Marke im Zusammenhang mit Waren oder Dienstleistungen fremder
 Herkunft gebraucht.
 
-2 Handelt der Täter gewerbsmässig, so wird er von Amtes wegen verfolgt. Die Strafe
-ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine
-Geldstrafe zu verbinden.52
-
-47
-48
-49
-50
-51
-52
-
-Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
 Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008
 (AS 2008 2551; BBl 2006 1).
 Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008
@@ -1313,9 +1309,14 @@ Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008
 19
 
 232.11
-Art. 65
 
 Gewerblicher Rechtsschutz
+
+2 Handelt der Täter gewerbsmässig, so wird er von Amtes wegen verfolgt. Die Strafe
+ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine
+Geldstrafe zu verbinden.52
+
+Art. 65
 
 Widerhandlungen betreffend das Produzentenkennzeichen
 
@@ -1360,6 +1361,7 @@ Zuständigkeit der kantonalen Behörden
 
 Die Strafverfolgung ist Sache der Kantone.
 
+52
 53
 54
 55
@@ -1367,6 +1369,8 @@ Die Strafverfolgung ist Sache der Kantone.
 
 20
 
+Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008
+(AS 2008 2551; BBl 2006 1).
 Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008
 (AS 2008 2551; BBl 2006 1).
 SR 313.0

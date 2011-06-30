@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Legge federale del 28 agosto 1992 sulla protezione dei marchi e delle indicazioni di provenienza (Legge sulla protezione dei marchi, LPM)"
 short: "LPM"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20110101-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di provenienza
 232.11
 
 (Legge sulla protezione dei marchi, LPM)
-del 28 agosto 1992 (Stato 1° gennaio 2011)
+del 28 agosto 1992 (Stato 1° luglio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 64 e 64bis della Costituzione federale1,2
@@ -60,8 +60,8 @@ i segni in contrasto con l’ordine pubblico, i buoni costumi o il diritto vigen
 
 RU 1993 274
 1
-[CS 1 3]. A queste disposizioni corrispondono ora gli art. 122 e 123 della Cost. federale
-del 18 apr. 1999 (RS 101).
+[CS 1 3]. A queste disp. corrispondono ora gli art. 122 e 123 della Cost. del 18 apr. 1999
+(RS 101).
 2
 Nuovo testo giusta il n. 10 dell'all. alla L del 24 mar. 2000 sul foro, in vigore dal
 1° gen. 2001 (RU 2000 2355; FF 1999 2437).
@@ -206,7 +206,7 @@ RS 0.232.01/.04
 Nuovo testo giusta il n. 2 dell’appendice alla LF del 24 mar. 1995 sullo statuto e sui
 compiti dell’Istituto federale della proprietà intellettuale, in vigore dal 1° gen. 1996
 (RU 1995 5050; FF 1994 III 873).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° maggio 1997
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997
 (RU 1997 1028; FF 1996 II 1273).
 Abrogato dal n. 2 dell’appendice alla LF del 24 mar. 1995 sullo statuto e sui compiti
 dell’Istituto federale della proprietà intellettuale (RU 1995 5050; FF 1994 III 873).
@@ -410,7 +410,7 @@ un’azienda che gli è strettamente connessa sul piano economico.
 
 6
 
-Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° maggio 1997 (RU 1997 1028;
+Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997 (RU 1997 1028;
 FF 1996 II 1273).
 Abrogato dal n. II 11 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
@@ -472,9 +472,8 @@ Per essere validi, il trasferimento del marchio di garanzia o del marchio collet
 la concessione di licenze su marchi collettivi devono essere iscritti nel registro.
 17
 
-Nuovo termine giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° maggio 1997
-(RU 1997 1028; FF 1996 II 1273). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
+Nuovo termine giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997
+(RU 1997 1028; FF 1996 II 1273). Di detta mod. è tenuto conto in tutto il presente testo.
 
 7
 
@@ -736,11 +735,16 @@ del termine per presentare l’opposizione giusta l’articolo 31 capoverso 2;
 d.27 del termine per presentare la richiesta di proroga ai sensi dell’articolo 10
 capoverso 3.
 
+Sezione 7: Rappresentanza
+Art. 4228
+Chi è parte in una procedura amministrativa secondo la presente legge e non ha né
+domicilio né sede in Svizzera deve designare un recapito in Svizzera.
 24
 25
 26
 
 27
+28
 
 RS 172.021
 Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
@@ -750,17 +754,14 @@ compiti dell’Istituto federale della proprietà intellettuale, in vigore dal 1
 (RU 1995 5050; FF 1994 III 873).
 Introdotta dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
+Nuovo testo giusta il n. 1 dell'all. alla LF del 20 mar. 2009 sui consulenti in brevetti, in
+vigore dal 1° lug. 2011 (RU 2011 2259; FF 2008 305).
 
 11
 
 232.11
 
 Proprietà industriale
-
-Sezione 7: Rappresentanza
-Art. 4228
-Chi è parte in una procedura amministrativa secondo la presente legge e non ha né
-sede né domicilio in Svizzera deve designare un rappresentante residente in Svizzera.
 
 Sezione 8: Tasse
 Art. 43
@@ -790,35 +791,8 @@ Domande di registrazione nel registro internazionale
 
 a.
 
-28
-29
-30
-31
-32
-33
-34
-35
-
-12
-
 la registrazione internazionale di un marchio, se la Svizzera è il Paese d’origine ai sensi dell’articolo 1 capoverso 3 dell’Accordo di Madrid34 oppure
 dell’articolo 2 capoverso 1 del Protocollo di Madrid35;
-Nuovo testo giusta il n. II 10 dell'all. 1 al codice di procedura civile del 19 dic. 2008,
-in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Abrogato dal n. 2 dell’appendice alla LF del 24 mar. 1995 sullo statuto e sui compiti
-dell’Istituto federale della proprietà intellettuale (RU 1995 5050; FF 1994 III 873).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° maggio 1997
-(RU 1997 1028; FF 1996 II 1273).
-RS 0.232.112.3
-RS 0.232.112.4
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° maggio 1997
-(RU 1997 1028; FF 1996 II 1273).
-RS 0.232.112.3
-RS 0.232.112.4
-
-Protezione dei marchi e delle indicazioni di provenienza. LF
-
-232.11
 
 b.
 
@@ -834,7 +808,33 @@ d’origine ai sensi dell’articolo 2 capoverso 1 del Protocollo di Madrid.
 2 Per la registrazione internazionale di un marchio o di una domanda di registrazione
 
 o di modifica di una registrazione internazionale devono essere pagate le tasse previste nell’Accordo di Madrid, nel Protocollo di Madrid e nell’ordinanza pertinente.
+
+29
+30
+31
+32
+33
+34
+35
+
+12
+
+Abrogato dal n. 2 dell’appendice alla LF del 24 mar. 1995 sullo statuto e sui compiti
+dell’Istituto federale della proprietà intellettuale (RU 1995 5050; FF 1994 III 873).
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997
+(RU 1997 1028; FF 1996 II 1273).
+RS 0.232.112.3
+RS 0.232.112.4
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997
+(RU 1997 1028; FF 1996 II 1273).
+RS 0.232.112.3
+RS 0.232.112.4
+
+Protezione dei marchi e delle indicazioni di provenienza. LF
+
 Art. 46
+
+232.11
 
 Effetto della registrazione internazionale in Svizzera
 
@@ -883,24 +883,13 @@ Principio
 
 geografica dei prodotti o dei servizi, compresi i riferimenti alle caratteristiche o alle
 qualità in rapporto con la provenienza.
-36
-37
-
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° maggio 1997
-(RU 1997 1028; FF 1996 II 1273).
-Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° maggio 1997 (RU 1997 1028;
-FF 1996 II 1273).
-
-13
-
-232.11
-
-Proprietà industriale
-
 2 Non sono indicazioni di provenienza ai sensi del capoverso 1 i nomi o segni geo-
 
 grafici che non sono considerati dalle cerchie interessate un riferimento alla provenienza dei prodotti o servizi.
 3 È vietato l’uso di:
+
+36
+37
 
 a.
 
@@ -911,7 +900,17 @@ b.
 designazioni che possono essere confuse con un’indicazione di provenienza
 non pertinente;
 
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° maggio 1997
+(RU 1997 1028; FF 1996 II 1273).
+Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997 (RU 1997 1028;
+FF 1996 II 1273).
+
+13
+
+232.11
 c.
+
+Proprietà industriale
 
 un nome, un indirizzo o un marchio in rapporto con prodotti o servizi di altra
 provenienza, se ne risulta un rischio di inganno.
@@ -966,13 +965,6 @@ Disposizioni particolari
 
 Nell’interesse dell’economia in generale o di un singolo settore, il Consiglio federale
 può precisare le condizioni alle quali un’indicazione di provenienza svizzera può
-
-14
-
-Protezione dei marchi e delle indicazioni di provenienza. LF
-
-232.11
-
 essere usata per prodotti o servizi determinati. Esso sente dapprima il parere dei
 Cantoni e delle associazioni professionali e economiche interessati.
 Art. 51
@@ -981,6 +973,12 @@ Segno d’identificazione del produttore
 
 Se lo esigono gli interessi di un settore economico, il Consiglio federale può prescrivere l’obbligo d’apporre un segno d’identificazione del produttore sui prodotti di
 tale settore.
+
+14
+
+Protezione dei marchi e delle indicazioni di provenienza. LF
+
+232.11
 
 Titolo 3: Protezione giuridica
 Capitolo 1: Protezione di diritto civile
@@ -1021,14 +1019,26 @@ Azione d’esecuzione di una prestazione
 
 un’indicazione di provenienza può chiedere al giudice:
 a.
+
+di proibire una violazione imminente;
+
+b.
+
+di fare cessare una violazione attuale;
+
+c.41 di ingiungere al convenuto d’indicare la provenienza e la quantità degli
+oggetti in suo possesso muniti illecitamente di un marchio o di un’indicazione di provenienza, nonché i destinatari e l’entità delle loro ulteriori forniture ad acquirenti commerciali.
+
 38
 39
 40
+41
 
-di proibire una violazione imminente;
 Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
@@ -1036,14 +1046,9 @@ Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1
 15
 
 232.11
-b.
 
 Proprietà industriale
 
-di fare cessare una violazione attuale;
-
-c.41 di ingiungere al convenuto d’indicare la provenienza e la quantità degli
-oggetti in suo possesso muniti illecitamente di un marchio o di un’indicazione di provenienza, nonché i destinatari e l’entità delle loro ulteriori forniture ad acquirenti commerciali.
 2 Sono fatte salve le azioni secondo il Codice delle obbligazioni42 volte a ottenere il
 
 risarcimento, la riparazione del torto morale o la restituzione di un utile, giusta le
@@ -1079,26 +1084,7 @@ delle organizzazioni d’importanza nazionale o regionale che secondo gli statut
 2 Le stesse associazioni e organizzazioni sono legittimate ad intentare l’azione prevista dall’articolo 52 qualora questa riguardi un marchio di garanzia o un marchio
 collettivo.
 
-41
-42
-43
-44
-
-16
-
-Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-RS 220
-Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-
-Protezione dei marchi e delle indicazioni di provenienza. LF
-
 Art. 57
-
-232.11
 
 Confisca nella procedura civile
 
@@ -1110,6 +1096,26 @@ degli altri mezzi che servono prevalentemente alla loro fabbricazione.45
 
 irriconoscibili o se gli oggetti debbano essere resi inutilizzabili, distrutti o utilizzati
 in un determinata maniera.
+
+42
+43
+44
+45
+
+16
+
+RS 220
+Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+
+Protezione dei marchi e delle indicazioni di provenienza. LF
+
+232.11
+
 Art. 5846
 Art. 5947
 
@@ -1152,28 +1158,9 @@ una pena pecuniaria chiunque intenzionalmente viola il diritto al marchio di un
 terzo, nel senso che:
 a.
 
-45
-46
-47
-48
-
 usurpa, contraffà o imita il marchio altrui;
 
-Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-Abrogato dal n. II 9 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Nuovo testo giusta il n. II 9 dell'all. 1 al codice di procedura civile del 19 dic. 2008,
-in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-
-17
-
-232.11
 b.
-
-Proprietà industriale
 
 usa il marchio usurpato, contraffatto o imitato per immettere sul mercato
 prodotti o fornire servizi oppure per offrire, importare, esportare o far transitare tali prodotti o servizi o per fare loro pubblicità.
@@ -1187,7 +1174,23 @@ commerciali.
 pena detentiva fino a cinque anni o con una pena pecuniaria. Con la pena detentiva è
 cumulata una pena pecuniaria.
 
+46
+47
+48
+
+Abrogato dal n. II 9 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Nuovo testo giusta il n. II 9 dell'all. 1 al codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+
+17
+
+232.11
 Art. 62
+
+Proprietà industriale
 
 Uso fraudolento del marchio
 
@@ -1223,11 +1226,19 @@ marchio collettivo in modo contrario al regolamento.52
 2 Se agisce per mestiere, l’autore del reato è perseguito d’ufficio. È punito con una
 pena detentiva fino a cinque anni o con una pena pecuniaria. Con la pena detentiva è
 cumulata una pena pecuniaria.
+3 Se sono toccate disposizioni poco importanti del regolamento, il giudice può rinun-
+
+ciare a qualsiasi pena.
+4 Se agisce per mestiere, l’autore del reato è perseguito d’ufficio. È punito con una
+
+pena detentiva fino a cinque anni o con una pena pecuniaria. Con la pena detentiva è
+cumulata una pena pecuniaria.53
 
 49
 50
 51
 52
+53
 
 18
 
@@ -1239,19 +1250,14 @@ Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1
 (RU 2008 2551; FF 2006 1).
 Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
 
 Protezione dei marchi e delle indicazioni di provenienza. LF
 
-232.11
-
-3 Se sono toccate disposizioni poco importanti del regolamento, il giudice può rinun-
-
-ciare a qualsiasi pena.
-4 Se agisce per mestiere, l’autore del reato è perseguito d’ufficio. È punito con una
-
-pena detentiva fino a cinque anni o con una pena pecuniaria. Con la pena detentiva è
-cumulata una pena pecuniaria.53
 Art. 64
+
+232.11
 
 Uso di indicazioni di provenienza non pertinenti
 
@@ -1297,32 +1303,32 @@ penale, il giudice gli può impartire un termine ragionevole per fare accertare 
 nullità in un procedimento civile.
 3 La prescrizione è interrotta durante la sospensione del procedimento.
 
-53
+Art. 67
+
+Infrazioni commesse nell’azienda
+
+Gli articoli 6 e 7 della legge federale del 22 marzo 197457 sul diritto penale amministrativo si applicano alle infrazioni commesse nella gestione di un’azienda, da un
+subordinato, da un mandatario o da un rappresentante.
+
 54
 55
 56
+57
 
-Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
 Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
+RS 313.0
 
 19
 
 232.11
-Art. 67
+Art. 6858
 
 Proprietà industriale
-
-Infrazioni commesse nell’azienda
-
-Gli articoli 6 e 7 della legge federale del 22 marzo 197457 sul diritto penale amministrativo si applicano alle infrazioni commesse nella gestione di un’azienda, da un
-subordinato, da un mandatario o da un rappresentante.
-Art. 6858
 
 Confisca nel procedimento penale
 
@@ -1359,8 +1365,13 @@ economica legittimata ad agire in virtù dell’articolo 56, che abbia indizi co
 ritenere imminente l’importazione, l’esportazione o il transito di merce munita
 illecitamente di un marchio o di un’indicazione di provenienza, può chiedere per
 scritto all’Amministrazione delle dogane di negare lo svincolo della merce.61
+2 Il richiedente deve fornire tutte le informazioni utili di cui dispone e che sono
 
-57
+necessarie all’Amministrazione delle dogane per decidere in merito alla sua domanda; le rimetterà in particolare una descrizione esatta dei prodotti.
+3 L’Amministrazione delle dogane decide definitivamente. Può riscuotere una tassa
+
+per coprire le spese amministrative.
+
 58
 59
 60
@@ -1368,7 +1379,6 @@ scritto all’Amministrazione delle dogane di negare lo svincolo della merce.61
 
 20
 
-RS 313.0
 Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 RS 311.0
@@ -1379,15 +1389,9 @@ Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1
 
 Protezione dei marchi e delle indicazioni di provenienza. LF
 
-232.11
-
-2 Il richiedente deve fornire tutte le informazioni utili di cui dispone e che sono
-
-necessarie all’Amministrazione delle dogane per decidere in merito alla sua domanda; le rimetterà in particolare una descrizione esatta dei prodotti.
-3 L’Amministrazione delle dogane decide definitivamente. Può riscuotere una tassa
-
-per coprire le spese amministrative.
 Art. 7262
+
+232.11
 
 Ritenzione della merce
 
@@ -1431,11 +1435,21 @@ l’ispezione al fine di tutelare i propri segreti di fabbricazione o d’affari
 3 L’Amministrazione delle dogane può, su richiesta motivata del dichiarante, deten-
 
 tore o proprietario, rifiutare la consegna di campioni.
+Art. 72c65
+
+Domanda di distruzione della merce
+
+1 Insieme con la domanda secondo l’articolo 71 capoverso 1, il richiedente può
+
+chiedere per scritto all’Amministrazione delle dogane di distruggere la merce.
 62
 63
 64
+65
 
 Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
@@ -1445,15 +1459,9 @@ Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug.
 21
 
 232.11
-Art. 72c65
 
 Proprietà industriale
 
-Domanda di distruzione della merce
-
-1 Insieme con la domanda secondo l’articolo 71 capoverso 1, il richiedente può
-
-chiedere per scritto all’Amministrazione delle dogane di distruggere la merce.
 2 Se è presentata una domanda di distruzione della merce, l’Amministrazione delle
 
 dogane ne avvisa il dichiarante, detentore o proprietario della merce nella comunicazione di cui all’articolo 72 capoverso 1.
@@ -1494,11 +1502,18 @@ Spese
 
 decide il giudice nell’ambito del giudizio relativo alle pretese di risarcimento dei
 danni secondo l’articolo 72f capoverso 1.
-65
+Art. 72h70
+
+Dichiarazione di responsabilità e risarcimento
+
+1 Se vi è da temere un danno dovuto alla ritenzione della merce, l’Amministrazione
+
+delle dogane può subordinare la ritenzione a una dichiarazione di responsabilità da
 66
 67
 68
 69
+70
 
 22
 
@@ -1515,15 +1530,8 @@ Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug.
 
 Protezione dei marchi e delle indicazioni di provenienza. LF
 
-Art. 72h70
-
 232.11
 
-Dichiarazione di responsabilità e risarcimento
-
-1 Se vi è da temere un danno dovuto alla ritenzione della merce, l’Amministrazione
-
-delle dogane può subordinare la ritenzione a una dichiarazione di responsabilità da
 parte del richiedente. Al posto di tale dichiarazione, l’Amministrazione delle dogane
 può, in casi motivati, chiedere al richiedente un’adeguata garanzia.
 2 Se non vengono ordinati provvedimenti cautelari o se i provvedimenti presi si
@@ -1560,23 +1568,10 @@ Marchi depositati o registrati
 1 I marchi già depositati o ancora registrati al momento dell’entrata in vigore della
 
 presente legge sono retti a partire da tale data dal nuovo diritto.
+2 In deroga al capoverso 1, sono tuttavia applicabili le disposizioni seguenti:
 
-70
 71
 72
-
-Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-[CS 2 829; RU 1951 931 art. 1, 1971 1617, 1988 1776 all. n. I lett. e]
-Le modifiche possono essere consultate alla RU 1993 274.
-
-23
-
-232.11
-
-Proprietà industriale
-
-2 In deroga al capoverso 1, sono tuttavia applicabili le disposizioni seguenti:
 
 a.
 
@@ -1589,6 +1584,14 @@ i motivi che giustificano il rigetto delle domande di registrazione, ad eccezion
 c.
 
 le opposizioni alla registrazione di marchi già depositati al momento dell’entrata in vigore della presente legge sono irricevibili;
+[CS 2 829; RU 1951 931 art. 1, 1971 1617, 1988 1776 all. n. I lett. e]
+Le modifiche possono essere consultate alla RU 1993 274.
+
+23
+
+232.11
+
+Proprietà industriale
 
 d.
 
@@ -1627,20 +1630,6 @@ Gli articoli 55 capoverso 4 e 59 capoverso 5 sono applicabili unicamente ai cont
 di licenza conclusi o confermati dopo l’entrata in vigore della modifica del
 22 giugno 2007 della presente legge.
 
-73
-74
-
-24
-
-Abrogato dal n. II 11 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007 sui brevetti, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-
-Protezione dei marchi e delle indicazioni di provenienza. LF
-
-232.11
-
 Capitolo 4: Referendum ed entrata in vigore
 Art. 79
 1 La presente legge sottostà al referendum facoltativo.
@@ -1649,16 +1638,16 @@ Art. 79
 Data dell’entrata in vigore: 1° aprile 199375
 Art. 36: 1° gennaio 199476
 
+73
+74
 75
 76
 
+24
+
+Abrogato dal n. II 11 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007 sui brevetti, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
 DCF del 23 dic. 1992.
-O del 26 aprile 1993 (RU 1993 1839).
-
-25
-
-232.11
-
-26
-
-Proprietà industriale
+O del 26 apr. 1993 (RU 1993 1839).
