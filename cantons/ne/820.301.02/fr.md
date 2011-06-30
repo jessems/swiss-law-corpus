@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.301.02"
 title: "Arrêté fixant les taxes journalières des établissements spécialisés et le montant laissé à disposition des pensionnaires pour leurs dépenses personnelles"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63439/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/63442/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12090"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ pensionnaires pour leurs dépenses personnelles
 
 Etat au
 er
-1 janvier 2011
+1 juillet 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI (LPC),
@@ -127,19 +127,26 @@ Les montants des taxes journalières subissent le même renchérissement que
 les rentes AI et AVS.
 Art. 3 Le montant laissé à la disposition des pensionnaires pour leurs
 dépenses personnelles est fixé à 4'800 francs par année.
-Art. 4 Lors de séjours de courte durée (un mois au maximum par année) de
+Art. 48) Lors de séjours de courte durée (un mois au maximum par année) de
 personnes qui ont un appartement à charge, le prix coûtant de l’institution
-validé par le Service des établissements spécialisés pourra être pris en
+validé par le service des institutions pour adultes et mineurs pourra être pris en
 considération dans le cadre du remboursement par la quotité disponible des
 frais médicaux.
 Art. 5
-2
 
 1
 
 Le présent arrêté entre en vigueur le 1er janvier 2011.
 
+2
+
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise
 
+8)
+
 2
+
+er
+
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
