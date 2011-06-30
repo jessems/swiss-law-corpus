@@ -4,8 +4,8 @@ sr: "910.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordinanza del 16 giugno 2006 concernente le tasse dell'Ufficio federale dell'agricoltura (Ordinanza sulle tasse UFAG)"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20110101-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente le tasse dell’Ufficio federale dell’agricoltura
 (Ordinanza sulle tasse UFAG)
-del 16 giugno 2006 (Stato 1° gennaio 2011)
+del 16 giugno 2006 (Stato 1° luglio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46a della legge federale del 21 marzo 19971 sull’organizzazione
@@ -141,7 +141,7 @@ Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2
 
 910.11
 
-Ordinanza sulle tasse UFAG
+O sulle tasse UFAG
 
 Allegato 114
 (art. 4 cpv. 1)
@@ -229,24 +229,18 @@ del mosto d’uva parzialmente fermentato (art. 2 cpv. 1 lett. b)
 
 250
 
-Analisi supplementari (art. 2 cpv. 2)
-a. acido sorbico, HPLC;
-b. cenere sola, gravimetria.
-
-150
-80
-
 3.2
-3.3
 
 14
+
 15
 16
 17
 18
 
-Aggiornato dall’art. 61 n. 2 dell’O del 27 ott. 2010 sulla protezione dei vegetali, in vigore
-dal 1° gen. 2011 (RU 2010 6167).
+Aggiornato dall’art. 85 n. 2 dell’O del 12 mag. 2010 sui prodotti fitosanitari
+(RU 2010 2331) e dall’art. 61 n. 2 dell’O del 27 ott. 2010 sulla protezione dei vegetali,
+in vigore dal 1° lug. 2011 (RU 2010 6167).
 RS 910.18
 RS 910.181
 RS 912.1
@@ -259,6 +253,15 @@ RS 916.145.211
 Agricoltura
 
 Franchi
+
+3.3
+
+Analisi supplementari (art. 2 cpv. 2)
+a. acido sorbico, HPLC;
+b. cenere sola, gravimetria.
+
+150
+80
 
 4
 
@@ -330,30 +333,22 @@ Controllo colturale, per campione
 
 6
 
-Ordinanza del 18 maggio 200521 sui prodotti fitosanitari:
+Ordinanza del 12 maggio 201021 sui prodotti fitosanitari
 
 6.1
 
 Trattamento di una domanda di autorizzazione di un prodotto
 fitosanitario per il quale devono essere presentati i documenti
-secondo gli allegati 2 e 3 (art. 11 cpv. 3 e 4)
+secondo gli allegati 5 e 6
 
 2500
 
-6.2
-
 Trattamento di una domanda di autorizzazione di un prodotto
-fitosanitario per il quale devono essere presentati tutti i documenti secondo l’allegato 3
+fitosanitario per il quale devono essere presentati tutti i documenti secondo l’allegato 6
 
 1400
 
-Trattamento di una domanda di autorizzazione di un prodotto
-fitosanitario per il quale deve essere presentata solo una parte
-dei documenti secondo l’allegato 3
-
-400–1000
-
-6.3
+6.2
 
 19
 20
@@ -367,22 +362,30 @@ RS 916.161
 
 910.11
 
-Ordinanza sulle tasse UFAG
+O sulle tasse UFAG
 
 Franchi
 
+6.3
+
+Trattamento di una domanda di autorizzazione di un prodotto
+fitosanitario per il quale deve essere presentata solo una parte
+dei documenti secondo l’allegato 6
+
 6.4
 
-Concessione di un’autorizzazione con l’impiego di dati
-di un precedente richiedente, previo consenso di quest’ultimo,
-per un prodotto fitosanitario identico
+Concessione di un’autorizzazione con l’impiego di dati di un
+precedente richiedente, previo consenso di quest’ultimo, per un
+prodotto fitosanitario identico
 
 6.5
 
-Esperimenti nell’ambito dell’esame di una domanda
-(art. 13 cpv. 3) e analisi di controllo (art. 64 cpv. 1):
+Esperimenti nell’ambito dell’esame di una domanda (art. 24
+cpv. 3) e analisi di controllo (art. 80 cpv. 1):
 a. analisi chimiche e fisico-chimiche
 b. analisi biologiche
+
+400–1000
 
 400
 
@@ -391,13 +394,13 @@ b. analisi biologiche
 
 6.6
 
-Rilascio di un certificato d’esportazione (art. 18)
+Rilascio di un certificato d’esportazione (art. 20)
 
 60
 
 6.7
 
-Concessione di un permesso di vendita (art. 30)
+Concessione di un permesso di vendita (art. 43)
 
 200
 
@@ -411,6 +414,8 @@ Trattamento di una domanda d’iscrizione di un tipo di concime
 nella relativa lista (art. 7)
 
 200
+
+7.2
 
 Trattamento di una domanda di autorizzazione di un concime
 (art. 10)
@@ -431,16 +436,13 @@ Cd, Cr, Cu, Hg, Ni, Pb, Zn
 
 570
 
-7.2
-
 analisi dei fanghi
 di depurazione
 
-TS, OS, N, NH4+, P, Ca, Mg, Cd, Co,
-
-Cr, Cu, Hg, Mo, Ni, Pb, Zn
-
 590
+
+TS, OS, N, NH4+, P, Ca, Mg, Cd, Co,
+Cr, Cu, Hg, Mo, Ni, Pb, Zn
 
 8
 
@@ -454,37 +456,33 @@ dietetici omologati (art. 5 e 7)
 
 100
 
+8.2
+
 Trattamento di una domanda d’iscrizione nella lista
 degli alimenti OGM per animali (art. 6)
 
 1400
+
+8.3
 
 Trattamento di una domanda di autorizzazione di un alimento
 per animali (art. 8)
 
 1400
 
+8.4
+
 Concessione di una seconda autorizzazione con il consenso
 del titolare della prima autorizzazione (art. 9)
 
 700
 
+8.5
+
 Trattamento di una domanda per la seconda autorizzazione
 senza il consenso del titolare della prima autorizzazione (art. 9)
 
 1400
-
-Controllo degli alimenti per animali (art. 25) a condizione che
-il prodotto sia in ordine; in caso contrario, la tassa è calcolata
-secondo l’articolo 4 capoverso 2
-
-70
-
-8.2
-8.3
-8.4
-8.5
-8.6
 
 22
 23
@@ -499,6 +497,14 @@ RS 916.307
 Agricoltura
 
 Franchi
+
+8.6
+
+Controllo degli alimenti per animali (art. 25) a condizione che
+il prodotto sia in ordine; in caso contrario, la tassa è calcolata
+secondo l’articolo 4 capoverso 2
+
+70
 
 9
 
@@ -530,7 +536,7 @@ RS 916.20
 
 910.11
 
-Ordinanza sulle tasse UFAG
+O sulle tasse UFAG
 
 Allegato 225
 (art. 4 cpv. 1 e 5a)
