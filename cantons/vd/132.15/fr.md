@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "132.15"
 title: "LOI sur le découpage territorial"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/133433/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/133446/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23776"
 format: "pdf"
 ---
 
-Adopté le 30.05.2006, entrée en vigueur le 01.09.2006 - Etat au 01.09.2006 (en vigueur)
+Adopté le 30.05.2006, entrée en vigueur le 01.09.2006 - Etat au 01.01.2013 (en vigueur)
 
 LOI
 sur le découpage territorial
@@ -21,174 +21,128 @@ du 30 mai 2006
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu les articles 158, 160 et 179, chiffre 5 de la Constitution du Canton de Vaud du 14 avril 2003
-
-A
-
+vu les articles 158, 160 et 179, chiffre 5 de la Constitution du Canton de Vaud du 14 avril 2003 A
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 TITRE I
-Art. 1
-1
 
 LIMITES DES DISTRICTS
-Les districts
 
+Art. 1
+Les districts
+1
 Le Canton de Vaud est divisé en dix districts, soit les districts de :
 Aigle, Broye-Vully, Gros-de-Vaud, Jura-Nord vaudois, Lausanne, Lavaux-Oron, Morges, Nyon, Ouest lausannois et
 Riviera-Pays-d'Enhaut.
-
 Art. 2
-1
-
 District d'Aigle
-
+1
 Le district d'Aigle comprend les communes de :
 Aigle, Bex, Chessel, Corbeyrier, Gryon, Lavey-Morcles, Leysin, Noville, Ollon, Ormont-Dessous, Ormont-Dessus,
 Rennaz, Roche, Villeneuve et Yvorne.
-
 2
-
 Le chef-lieu du district est Aigle.
-
 Art. 3
+District de la Broye-Vully 3
 1
-
-District de la Broye-Vully
-
 Le district de la Broye-Vully comprend les communes de :
-Avenches, Bellerive, Brenles, Bussy-sur-Moudon, Carrouge, Cerniaz, Chabrey, Champtauroz, Chavannes-sur-Moudon,
-Chesalles-sur-Moudon, Chevroux, Combremont-le-Grand, Combremont-le-Petit, Constantine, Corcelles-le-Jorat,
-Corcelles-près-Payerne, Cremin, Cudrefin, Curtilles, Dompierre, Faoug, Forel-sur-Lucens, Grandcour,
-Granges-près-Marnand, Henniez, Hermenches, Lovatens, Lucens, Marnand, Missy, Montmagny, Moudon, Mur,
-Oleyres, Oulens-sur-Lucens, Payerne, Prévonloup, Ropraz, Rossenges, Sarzens, Sassel, Seigneux, Syens, Trey,
-Treytorrens (Payerne), Vallamand, Villars-Bramard, Villars-le-Comte, Villars-le-Grand, Villarzel, Vucherens et
-Vulliens.
-
+Avenches, Brenles, Bussy-sur-Moudon, Carrouge, Champtauroz, Chavannes-sur-Moudon, Chesalles-sur-Moudon,
+Chevroux, Corcelles-le-Jorat, Corcelles-près-Payerne, Cremin, Cudrefin, Curtilles, Dompierre, Faoug,
+Forel-sur-Lucens, Grandcour, Henniez, Hermenches, Lovatens, Lucens, Missy, Moudon, Payerne, Prévonloup, Ropraz,
+Rossenges, Sarzens, Syens, Trey, Treytorrens (Payerne), Valbroye, Villars-le-Comte, Villarzel, Vucherens, Vulliens et
+Vully-les-Lacs.
 2
-
 Le chef-lieu du district est Payerne.
-
 Art. 4
-1
-
 District du Gros-de-Vaud
-
+1
 Le district du Gros-de-Vaud comprend les communes de :
 Assens, Bercher, Bettens, Bioley-Orjulaz, Bottens, Boulens, Bournens, Boussens, Bretigny-sur-Morrens,
-Chapelle-sur-Moudon, Correvon, Cugy, Daillens, Denezy, Dommartin, Echallens, Eclagnens, Essertines-sur-Yverdon,
-Etagnières, Fey, Froideville, Goumoens-la-Ville, Goumoens-le-Jux, Lussery-Villars, Malapalud, Martherenges, Mex,
-Montaubion-Chardonney, Morrens, Naz, Neyruz-sur-Moudon, Ogens, Oppens, Oulens-sous-Echallens, Pailly,
-Peney-le-Jorat, Penthalaz, Penthaz, Penthéréaz, Peyres-Possens, Poliez-le-Grand, Poliez-Pittet, Rueyres,
-Saint-Barthélemy, Saint-Cierges, Sottens, Sugnens, Sullens, Thierrens, Villars-le-Terroir, Villars-Mendraz,
-Villars-Tiercelin, Vuarrens et Vufflens-la-Ville.
-
+Chapelle-sur-Moudon, Correvon, Cugy, Daillens, Denezy, Echallens, Essertines-sur-Yverdon, Etagnières, Fey,
+Froideville, Goumoëns, Jorat-Menthue, Lussery-Villars, Martherenges, Mex, Montilliez, Morrens, Neyruz-sur-Moudon,
+Ogens, Oppens, Oulens-sous-Echallens, Pailly, Penthalaz, Penthaz, Penthéréaz, Peyres-Possens, Poliez-Pittet, Rueyres,
+Saint-Barthélemy, Saint-Cierges, Sullens, Thierrens, Villars-le-Terroir, Vuarrens et Vufflens-la-Ville.
 2
-
 Le chef-lieu du district est Echallens.
-
-132.15
 Art. 5
+District du Jura-Nord vaudois 3
 1
-
-L. découpage territorial
-
-District du Jura-Nord vaudois
-
 Le district du Jura-Nord vaudois comprend les communes de :
 L'Abbaye, L'Abergement, Agiez, Arnex-sur-Orbe, Ballaigues, Baulmes, Bavois, Belmont-sur-Yverdon,
 Bioley-Magnoux, Bofflens, Bonvillars, Bretonnières, Bullet, Chamblon, Champagne, Champvent, Chanéaz,
 Chavannes-le-Chêne, Chavornay, Chêne-Pâquier, Le Chenit, Cheseaux-Noréaz, Les Clées, Concise,
 Corcelles-près-Concise, Corcelles-sur-Chavornay, Cronay, Croy, Cuarny, Démoret, Donneloye, Ependes, Essert-Pittet,
-Essert-sous-Champvent, Fiez, Fontaines-sur-Grandson, Fontanezier, Giez, Gossens, Grandevent, Grandson, Gressy,
-Juriens, Le Lieu, Lignerolle, Mathod, Mauborget, Mézery-près-Donneloye, Molondin, Montagny-près-Yverdon,
-Montcherand, Mutrux, Novalles, Onnens, Orbe, Orges, Orzens, Pomy, Prahins, La Praz, Premier, Provence, Rances,
-Romainmôtier-Envy, Romairon, Rovray, Sainte-Croix, Sergey, Suchy, Suscévaz, Treycovagnes, Ursins,
+Essert-sous-Champvent, Fiez, Fontaines-sur-Grandson, Giez, Grandevent, Grandson, Juriens, Le Lieu, Lignerolle,
+Mathod, Mauborget, Molondin, Montagny-près-Yverdon, Montcherand, Mutrux, Novalles, Onnens, Orbe, Orges,
+Orzens, Pomy, Prahins, La Praz, Premier, Provence, Rances, Romainmôtier-Envy, Rovray, Sainte-Croix, Sergey,
+Suchy,
+Suscévaz,
+Tévenon,
+Treycovagnes,
+Ursins,
 Valeyres-sous-Montagny,
 Valeyres-sous-Rances,
-Valeyres-sous-Ursins,
-Vallorbe,
-Vaugondry,
-Vaulion,
-Villars-Burquin, Villars-Epeney, Villars-sous-Champvent, Vugelles-La Mothe, Vuiteboeuf, Yverdon-les-Bains et
-Yvonand.
-
+Valeyres-sous-Ursins, Vallorbe, Vaulion, Villars-Epeney, Villars-sous-Champvent, Vugelles-La Mothe, Vuiteboeuf,
+Yverdon-les-Bains et Yvonand.
 2
-
 Le chef-lieu du district est Yverdon-les-Bains.
 
+132.15
+
+L. découpage territorial
+
 Art. 6
-1
-
 District de Lausanne
-
+1
 Le district de Lausanne comprend les communes de :
-Cheseaux-sur-Lausanne, Epalinges, Jouxtens-Mézery, Lausanne, Le Mont-sur-Lausanne et Romanel-sur-Lausanne.
-
 2
 
+Cheseaux-sur-Lausanne, Epalinges, Jouxtens-Mézery, Lausanne, Le Mont-sur-Lausanne et Romanel-sur-Lausanne.
 Le chef-lieu du district est Lausanne.
 
 Art. 7
+District de Lavaux-Oron 1
 1
-
-District de Lavaux-Oron
-
 Le district de Lavaux-Oron comprend les communes de :
-Belmont-sur-Lausanne, Bussigny-sur-Oron, Châtillens, Chesalles-sur-Oron, Chexbres, Les Cullayes, Cully, Ecoteaux,
-Epesses, Essertes, Ferlens, Forel (Lavaux), Grandvaux, Lutry, Maracon, Mézières, Montpreveyres, Oron-la-Ville,
-Oron-le-Châtel, Palézieux, Paudex, Puidoux, Pully, Riex, Rivaz, Saint-Saphorin (Lavaux), Savigny, Servion, Les
-Tavernes, Les Thioleyres, Villette (Lavaux) et Vuibroye.
-
+Belmont-sur-Lausanne, Bourg-en-Lavaux, Bussigny-sur-Oron, Châtillens, Chesalles-sur-Oron, Chexbres, Les Cullayes,
+Ecoteaux, Essertes, Ferlens, Forel (Lavaux), Lutry, Maracon, Mézières, Montpreveyres, Oron-la-Ville, Oron-le-Châtel,
+Palézieux, Paudex, Puidoux, Pully, Rivaz, Saint-Saphorin (Lavaux), Savigny, Servion, Les Tavernes, Les Thioleyres et
+Vuibroye.
 2
-
-Le chef-lieu du district est Cully.
-
+Le chef-lieu du district est Bourg-en-Lavaux.
 Art. 8
+District de Morges 2, 3
 1
-
-District de Morges
-
 Le district de Morges comprend les communes de :
 Aclens, Allaman, Apples, Aubonne, Ballens, Berolle, Bière, Bougy-Villars, Bremblens, Buchillon, Bussy-Chardonney,
-La Chaux (Cossonay), Chavannes-le-Veyron, Chevilly, Chigny, Clarmont, Colombier, Cossonay, Cottens, Cuarnens,
-Denens, Denges, Dizy, Echandens, Echichens, Eclépens, Etoy, Féchy, Ferreyres, Gimel, Gollion, Grancy, L'Isle,
-Lavigny, Lonay, Lully, Lussy-sur-Morges, Mauraz, Moiry, Mollens, Monnaz, Montherod, Mont-la-Ville, Montricher,
-Morges, Orny, Pampigny, Pizy, Pompaples, Préverenges, Reverolle, Romanel-sur-Morges, Saint-Livres, Saint-Oyens,
-Saint-Prex, Saint-Saphorin-sur-Morges, La Sarraz, Saubraz, Senarclens, Sévery, Tolochenaz, Vaux-sur-Morges,
-Villars-sous-Yens, Vufflens-le-Château, Vullierens et Yens.
-
+La Chaux (Cossonay), Chavannes-le-Veyron, Chevilly, Chigny, Clarmont, Cossonay, Cottens, Cuarnens, Denens,
+Denges, Dizy, Echandens, Echichens, Eclépens, Etoy, Féchy, Ferreyres, Gimel, Gollion, Grancy, L'Isle, Lavigny,
+Lonay, Lully, Lussy-sur-Morges, Mauraz, Moiry, Mollens, Montherod, Mont-la-Ville, Montricher, Morges, Orny,
+Pampigny, Pompaples, Préverenges, Reverolle, Romanel-sur-Morges, Saint-Livres, Saint-Oyens, Saint-Prex, La Sarraz,
+Saubraz, Senarclens, Sévery, Tolochenaz, Vaux-sur-Morges, Villars-sous-Yens, Vufflens-le-Château, Vullierens et
+Yens.
 2
-
 Le chef-lieu du district est Morges.
-
 Art. 9
-1
-
 District de Nyon
-
+1
 Le district de Nyon comprend les communes de :
 Arnex-sur-Nyon, Arzier, Bassins, Begnins, Bogis-Bossey, Borex, Bursinel, Bursins, Burtigny, Chavannes-de-Bogis,
 Chavannes-des-Bois, Chéserex, Coinsins, Commugny, Coppet, Crans-près-Céligny, Crassier, Duillier, Dully,
 Essertines-sur-Rolle, Eysins, Founex, Genolier, Gilly, Gingins, Givrins, Gland, Grens, Longirod, Luins, Marchissy,
 Mies, Mont-sur-Rolle, Nyon, Perroy, Prangins, La Rippe, Rolle, Saint-Cergue, Saint-George, Signy-Avenex, Tannay,
 Tartegnin, Trélex, Le Vaud, Vich et Vinzel.
-
 2
-
 Le chef-lieu du district est Nyon.
-
 Art. 10
-1
-
 District de l'Ouest lausannois
-
+1
 Le district de l'Ouest lausannois comprend les communes de :
-Bussigny-près-Lausanne,
+Bussigny-près-Lausanne, Chavannes-près-Renens,
 Villars-Sainte-Croix.
-
-Chavannes-près-Renens,
+2
+Le chef-lieu du district est Renens.
 
 Crissier,
 
@@ -202,54 +156,41 @@ Saint-Sulpice
 
 et
 
-132.15
-
-Division du territoire
-2
-
-Le chef-lieu du district est Renens.
-
 Art. 11
-1
-
 District de la Riviera-Pays-d'Enhaut
-
+1
 Le district de la Riviera-Pays-d'Enhaut comprend les communes de :
 Blonay, Chardonne, Château-d'Oex, Corseaux, Corsier-sur-Vevey, Jongny, Montreux, Rossinière, Rougemont,
 Saint-Légier-La Chiésaz, La Tour-de-Peilz, Vevey et Veytaux.
-
 2
-
 Le chef-lieu du district est Vevey.
 
 TITRE II
-Art. 12
 
 PROCEDURE DE RATTACHEMENT
+
+Art. 12
 Conditions
-
 1
-
 Une commune peut demander son rattachement à un autre district si une partie de son territoire a une frontière commune
 avec les limites de ce district.
 Art. 13
-
 Procédure au niveau communal
-
 1
-
 La demande de rattachement à un autre district fait l'objet d'un préavis de la municipalité soumis au conseil communal ou
 général ou d'une initiative populaire.
 2
 
 La décision positive du conseil communal ou général ou l'initiative populaire qui a abouti est soumise au vote du corps
 électoral communal.
+
+132.15
+
+Division du territoire
+
 Art. 14
-
 Procédure au niveau cantonal
-
 1
-
 Si le corps électoral communal accepte la demande de rattachement à un autre district, la municipalité la transmet sans
 délai au Conseil d'Etat.
 2
@@ -261,64 +202,43 @@ présente loi.
 Si plusieurs communes souhaitent être rattachées à un même district, le Conseil d'Etat peut joindre les demandes dans une
 procédure unique.
 Art. 15
-
 Critères
-
 1
-
-Le Grand Conseil statue sur la demande de rattachement en tenant compte de l'équilibre démographique et de la cohérence
-territoriale entre les districts.
+Le Grand Conseil statue sur la demande de rattachement en tenant compte de l'équilibre démographique et de la
+cohérence territoriale entre les districts.
 Art. 16
-1
-
 Délai
-
+1
 Une modification des frontières d'un district ne peut entrer en vigueur dans les 12 mois précédant la fin de la législature.
 
 TITRE III
-Art. 17
 
 DISPOSITIONS TRANSITOIRES ET FINALES
+
+Art. 17
 Arrondissements électoraux
-
 1
-
 Les districts au sens de la présente loi constituent les arrondissements électoraux au sens de la loi sur l'exercice des droits
-A
-politiques pour les élections du Grand Conseil et du Conseil d'Etat de 2007. La loi sur l'exercice des droits politiques
+politiques Apour les élections du Grand Conseil et du Conseil d'Etat de 2007. La loi sur l'exercice des droits politiques
 définit les sous-arrondissements.
 Art. 18
-
 Districts de 1803
-
 1
-
 Dans l'attente de l'adaptation des dispositions légales ou réglementaires concrétisant le nouveau découpage, mais au plus
-A
-tard d'ici au 30 juin 2012, les districts tels que définis par la loi du 14 juin 1803 sur la division du canton en districts et par
-B
-la loi du 8 juin 1803 sur la division du canton en cercles restent déterminants pour tous les cas où la législation vaudoise se
+tard d'ici au 30 juin 2012, les districts tels que définis par la loi du 14 juin 1803 sur la division du canton en districts Aet par
+la loi du 8 juin 1803 sur la division du canton en cercles Brestent déterminants pour tous les cas où la législation vaudoise se
 réfère aux districts et aux chefs-lieux.
 Art. 19
-1
-
 Procédure de rattachement
-
+1
 Une commune ne peut déposer une demande de rattachement au sens des articles 12 et suivants de la présente loi qu'au
 moins un an après l'entrée en vigueur de cette dernière.
-
-132.15
 Art. 20
-
-L. découpage territorial
-
 Exécution
-
 1
-
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1,
 lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Le canton compte 375 communes au 1er janvier 2009.
+Pour information : Le canton compte 339 communes au 1er juillet 2011.
 Entrée en vigueur : 01.09.2006
 
 Tableau des fusions de communes
@@ -414,12 +334,44 @@ Gressy et Yverdon-les-Bains
 
 01.07.2011
 
+Champvent
+
+Champvent, Essert-sous-Champvent et Villars-sous-Champvent
+
+01.01.2012
+
+Donneloye
+
+Donneloye et Prahins
+
+01.01.2012
+
+Oron
+
+Bussigny-sur-Oron, Châtillens, Chesalles-sur-Oron, Ecoteaux, Oronla-Ville, Oron-le-Châtel, Palézieux, Les Tavernes, Les Thioleyres et
+Vuibroye
+
+01.01.2012
+
+Servion
+
+Les Cullayes et Servion
+
+01.01.2012
+
+Montanaire
+
+Chanéaz, Chapelle-sur-Moudon, Correvon, Denezy, Martherenges,
+Neyruz-sur-Moudon, Peyres-Possens, Saint-Cierges et Thierrens
+
+01.01.2013
+
 Tableau des modifications ( LDecTer )
 
 132.15
 
 en vigueur
-Etat au 01.09.2006
+Etat au 01.01.2013
 
 Loi sur le découpage territorial (LDecTer)
 du 30.05.2006
@@ -451,10 +403,10 @@ ev le 01.07.2011
 bloc le 02.02.2010
 Actes liés
 Art.
-8
+7
 
 Alinéa(s)
-1
+1-2
 
 132.15-02
 
@@ -476,16 +428,82 @@ ev le 01.07.2011
 bloc le 02.02.2010
 Actes liés
 Art.
-7
+8
 
 Alinéa(s)
-1-2
+1
+
+132.15-03
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 21.06.2011)
+
+historique
+
+ev le 01.07.2011
+
+(RA/FAO 23.08.2011)
+
+bloc le 07.06.2011
+Actes liés
+Art.
+3
+4
+5
+8
+
+Alinéa(s)
+1
+1
+1
+1
+
+132.15-04
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+Modification
+Modification
+Modification
+
+(RA/FAO 29.06.2012)
+
+historique
+historique
+historique
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 21.08.2012)
+
+bloc le 12.06.2012
+Actes liés
+Art.
+4
+5
+
+Alinéa(s)
+1
+1
 
 En vigueur le
 
 Etat
 Modification
+Modification
 
+historique
 historique
 
 Tableau des commentaires (LDecTer)
@@ -614,3 +632,35 @@ Yverdon-les-Bains
 Gressy et Yverdon-les-Bains
 
 01.07.2011
+
+Champvent
+
+Champvent, Essert-sous-Champvent et Villars-sous-Champvent
+
+01.01.2012
+
+Donneloye
+
+Donneloye et Prahins
+
+01.01.2012
+
+Oron
+
+Bussigny-sur-Oron, Châtillens, Chesalles-sur-Oron, Ecoteaux, Oronla-Ville, Oron-le-Châtel, Palézieux, Les Tavernes, Les Thioleyres et
+Vuibroye
+
+01.01.2012
+
+Servion
+
+Les Cullayes et Servion
+
+01.01.2012
+
+Montanaire
+
+Chanéaz, Chapelle-sur-Moudon, Correvon, Denezy, Martherenges,
+Neyruz-sur-Moudon, Peyres-Possens, Saint-Cierges et Thierrens
+
+01.01.2013
