@@ -3,192 +3,351 @@ jurisdiction: "FR"
 number: "836.3"
 title: "Gesetz über die Mutterschaftsbeiträge"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/24057/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/24059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5414"
 format: "pdf"
 ---
 
 836.3
 Gesetz
-vom 6. Juni 1991
+vom 9. September 2010
 
-über die Mutterschaftsbeiträge
+über die Mutterschaftsbeiträge (MBG)
 
 Der Grosse Rat des Kantons Freiburg
-nach Einsicht in die Botschaft des Staatsrates vom 9. April 1991;
+gestützt auf die Artikel 33 und 148 der Verfassung des Kantons Freiburg
+vom 16. Mai 2004;
+nach Einsicht in die Botschaft des Staatsrates vom 17. Mai 2010;
 auf Antrag dieser Behörde,
 
 beschliesst:
-1. Allgemeine Bestimmungen
+1. Allgemeine Bestimmung
 Art. 1
-Zweck und Anwendungsbereich
-Dieses Gesetz bezweckt, Mutterschaftsbeiträge für Frauen einzuführen, die
-in wirtschaftlich bescheidenen Verhältnissen leben und bei der Geburt
-eines Kindes seit mindestens einem Jahr im Kanton Freiburg Wohnsitz
-haben.
+Es wird ein Beitragssystem geschaffen mit dem Zweck, die materielle
+Sicherheit bei der Geburt oder Adoption eines Kindes zu gewährleisten.
+Folgende Beiträge werden ausgerichtet:
+a) ein
+ergänzender
+Mutterschaftsbeitrag
+zur
+eidgenössischen
+Mutterschaftsversicherung;
+b) ein Mutterschaftsbeitrag im Bedarfsfall;
+c) ein Adoptionsbeitrag.
+2. Ergänzender Mutterschaftsbeitrag
 Art. 2
-Anspruchsberechtigte
-Als Frauen in wirtschaftlich bescheidenen Verhältnissen gelten diejenigen,
-deren anrechenbare persönliche oder Familieneinkommen und -vermögen
-die anwendbaren Grenzen nicht erreichen.
-Art. 3
-
-Berechnung des anrechenbaren Einkommens und Vermögens
-und anwendbare Grenzen
-Die Bestimmungen für die Berechnung des anrechenbaren Einkommens
-und Vermögens und die anwendbaren Grenzen werden im
-Ausführungsreglement festgesetzt.
+Grundsätze
+1 Der ergänzende Mutterschaftsbeitrag ist eine Geldleistung, die während
+98 Tagen nach der Geburt des Kindes ausgerichtet wird. Bei einer
+Mehrlingsgeburt wird nur ein Beitrag ausgerichtet.
+2 Der Beitrag ist unabtretbar, unpfändbar und der Zwangsvollstreckung
+entzogen. Der Artikel 20 bleibt vorbehalten.
 
 1
 
 Mutterschaftsbeiträge – G
 
+Art. 3
+
 836.3
 
-2. Mutterschaftsbeiträge
+Anspruchsberechtigte
+
+1 Frauen, die bei der Geburt ihres Kindes seit mindestens einem Jahr ihren
+
+Wohnsitz im Kanton haben und sich hier aufhalten (Datum der Anmeldung
+bei der Einwohnerkontrolle), haben Anspruch auf einen ergänzenden
+Mutterschaftsbeitrag, wenn sie:
+a) keine Leistungen der eidgenössischen Mutterschaftsversicherung oder
+anderer Sozialversicherungen erhalten;
+b) von der eidgenössischen Mutterschaftsversicherung oder anderen
+Sozialversicherungen Leistungen erhalten, die unter dem Betrag nach
+Artikel 4 liegen.
+2 Frauen in wirtschaftlich bescheidenen Verhältnissen haben nur Anspruch
+auf einen Mutterschaftsbeitrag im Bedarfsfall nach den Artikeln 6–10.
 Art. 4
-Art
-1 Der Mutterschaftsbeitrag ist eine soziale Geldleistung, die während einer
-begrenzten Zeit jeweils monatlich ausgerichtet wird.
-2 Er ist unabtretbar, unpfändbar und jeder Zwangsvollstreckung entzogen.
-Der Artikel 10 bleibt vorbehalten.
-Art. 5
-
-Dauer des Anspruchs
-
-1 Der Anspruch auf den Mutterschaftsbeitrag beginnt am ersten Tag des
-
-Monats, in dem die wirtschaftlichen Voraussetzungen erfüllt sind,
-frühestens aber am ersten Tag des Geburtsmonats des Kindes.
-2 Der Anspruch erlischt am Ende des Monats, in dem die wirtschaftlichen
-Voraussetzungen nicht mehr erfüllt sind, spätestens aber am Ende des 11.
-Monats nach dem Geburtsmonat des Kindes.
-3 Stirbt das Kind vor Ablauf der maximalen Beitragsdauer von 12
-Monaten, so erhält die Anspruchsberechtigte den Beitrag bis Ende des
-Monats, in dem das Kind gestorben ist.
-4 Nimmt die Anspruchsberechtigte oder ihre Familie in einem andern
-Kanton oder im Ausland Wohnsitz, so erlischt der Beitragsanspruch am
-Ende des Monats des Wohnsitzwechsels.
-Art. 6
 
 Höhe des Beitrags
 
-1 Die Höhe des Mutterschaftsbeitrags entspricht der Differenz zwischen der
+1 Die Höhe des ergänzenden Mutterschaftsbeitrags wird durch den Staatsrat
 
-anwendbaren Einkommensgrenze und dem anrechenbaren Einkommen.
-2 Das Ausführungsreglement setzt einen Mindest- und einen Höchstbetrag
-fest.
+festgelegt.
+2 Frauen, die Leistungen der eidgenössischen Mutterschaftsversicherung
+oder anderer Sozialversicherungen beziehen, die unter dem Betrag nach
+Absatz 1 liegen, erhalten die Differenz.
 
+Art. 5
+Erlöschen des Anspruchs
+Der Anspruch auf den ergänzenden Mutterschaftsbeitrag erlischt am 98.
+Tag nach dem Tag seiner Gewährung. Er endet vorher, wenn die Mutter aus
+dem Kanton wegzieht oder wenn die Leistungen der eidgenössischen
+Mutterschaftsversicherung den Betrag nach Artikel 4 überschreiten.
+3. Mutterschaftsbeitrag im Bedarfsfall
+Art. 6
+Grundsätze
+1 Der Mutterschaftsbeitrag im Bedarfsfall wird während höchstens einem
+Jahr ausgerichtet.
+2 Der Beitrag ist unabtretbar, unpfändbar und der Zwangsvollstreckung
+entzogen. Der Artikel 20 bleibt vorbehalten.
 Art. 7
-Geltendmachen des Anspruchs
-1
-Der Anspruch auf den Mutterschaftsbeitrag kann von der
-Anspruchsberechtigten oder ihrem gesetzlichen Vertreter, ihrem Ehegatten
-oder ihrer eingetragenen Partnerin sowie von der in Artikel 10
-bezeichneten Drittperson oder Behörde geltend gemacht werden.
-2 Um diesen Anspruch geltend zu machen, muss der Gesuchsteller dem in
-Artikel 13 bezeichneten Durchführungsorgan ein vollständig ausgefülltes
-Antragsformular zustellen.
-
+Anspruchsberechtigte
+1 Anspruch auf einen Mutterschaftsbeitrag im Bedarfsfall haben Frauen, die
+bei der Geburt ihres Kindes seit mindestens einem Jahr ihren Wohnsitz im
+Kanton haben und sich hier aufhalten (Datum der Anmeldung bei der
+Einwohnerkontrolle), wenn sie in wirtschaftlich bescheidenen
+Verhältnissen leben, d.h. wenn ihr massgebendes Einkommen und
 2
 
 Mutterschaftsbeiträge – G
 
 836.3
 
+Vermögen – sowohl das eigene als auch das der Familie – unter den
+anwendbaren Grenzen liegt.
+2
+Der Anspruch auf den Mutterschaftsbeitrag im Bedarfsfall entsteht am
+ersten Tag des Monats, in dem die wirtschaftlichen Voraussetzungen erfüllt
+sind, frühestens jedoch am ersten Tag des Geburtsmonats des Kindes.
 Art. 8
-Auskunftspflicht
-1 Der Gesuchsteller hat dem Durchführungsorgan alle zur Prüfung seines
-Gesuches notwendigen Auskünfte zu erteilen und alle erforderlichen
-Belege einzureichen.
-2 Er hat jede Änderung sofort zu melden, die einen Einfluss auf den
-Beitragsanspruch haben kann.
+
+Berechnung des massgebenden Einkommens und Vermögens
+und der anwendbaren Grenzen
+Die Berechnung des Einkommens und Vermögens zur Bestimmung von
+wirtschaftlich bescheidenen Verhältnissen und die anwendbaren Grenzen
+werden im Ausführungsreglement geregelt.
 Art. 9
-Auszahlung des Beitrags
-Der Mutterschaftsbeitrag wird der Anspruchsberechtigten in der Regel am
-Ende des Monats ausbezahlt.
-Art. 10
-Gewährleistung einer bestimmungsgemässen Verwendung
-Auf begründetes Gesuch hin kann der Beitrag einer Drittperson oder einer
-Behörde ausbezahlt werden, wenn die Anspruchsberechtigte ihn nicht oder
-voraussichtlich nicht für ihren eigenen Unterhalt und den Unterhalt der mit
-ihr zusammenlebenden Personen verwendet.
-Art. 11
-Verjährung
-Der Anspruch auf Auszahlung des Mutterschaftsbeitrags erlischt nach
-sechs Monaten seit Ende des Monats, für den er geschuldet war.
-Art. 12
-Rückerstattung unrechtmässig bezogener Beiträge
-Unrechtmässig bezogene Beiträge sind vom Begünstigten oder von
-seinen Erben zurückzuerstatten.
-2 Der Anspruch auf Rückerstattung erlischt ein Jahr, nachdem das
-Durchführungsorgan davon Kenntnis erhalten hat, spätestens aber fünf
-Jahre nach der Auszahlung der Beiträge. Entsteht der Anspruch auf
-Rückerstattung aus einer strafbaren Handlung, für die das Strafrecht eine
-längere Verjährungsfrist festsetzt, so ist diese Frist massgebend.
-3 Verursacht die Rückerstattung harte finanzielle Folgen für den
-Begünstigten und war dieser in gutem Glauben, so kann auf die
-Rückforderung verzichtet werden.
+
+Höhe des Beitrags
+
 1
 
-3. Organisation
-Art. 13
-Durchführungsorgan / Zuständigkeiten / Ersetzung der Kosten
-1 Die Anwendung der Regelung über die Mutterschaftsbeiträge ist Sache
-der kantonalen AHV-Ausgleichskasse.
+Die Höhe des Mutterschaftsbeitrags im Bedarfsfall entspricht der
+Differenz zwischen der anwendbaren Einkommensgrenze und dem
+massgebenden Einkommen.
+2 Das Ausführungsreglement setzt einen Mindest- und einen Höchstbetrag
+fest.
+Art. 10
+
+Erlöschen des Anspruchs
+
+1 Der Anspruch auf den Mutterschaftsbeitrag im Bedarfsfall erlischt am
+
+Ende des Monats, in dem die wirtschaftlichen Voraussetzungen nicht mehr
+erfüllt sind, spätestens aber am Ende des elften Monats nach dem
+Geburtsmonat des Kindes.
+2 Zieht die anspruchsberechtigte Person aus dem Kanton weg, so erlischt
+der Beitragsanspruch am Ende des Monats des Wohnsitzwechsels.
+3 Stirbt das Kind vor Ablauf der maximalen Beitragsdauer von zwölf
+Monaten, so erhält die anspruchsberechtigte Person den Beitrag bis zum
+Ende des auf den Todestag folgenden Monats. Stirbt die Mutter, so wird der
+Beitrag zugunsten des Kindes bis zum Ende des ursprünglichen Anspruchs
+ausgerichtet.
+4. Adoptionsbeitrag
+Art. 11
+Grundsätze
+1 Der Adoptionsbeitrag ist eine Geldleistung, die während 98 Tagen
+ausgerichtet wird. Wird ein Kind gemeinschaftlich adoptiert oder werden
+mehrere Kinder gleichzeitig adoptiert, so kann die Adoptivmutter den
+Anspruch auf den Beitrag nur einmal geltend machen.
+
 3
 
 Mutterschaftsbeiträge – G
 
 836.3
 
-2 Diese prüft die Gesuche, fällt die Entscheide und stellt sie zu, führt die
-
-Auszahlungen durch und fordert die unrechtmässig bezogenen Beiträge
-zurück.
-3 Die Kosten, die durch diese Aufgaben entstehen, werden vom Kanton
-ersetzt.
-Art. 14
-Auskunftspflicht
-Die Verwaltungs- und Rechtspflegebehörden erteilen kostenlos die zur
-Anwendung dieses Gesetzes notwendigen Angaben und Dokumente.
-Art. 15
-Schweigepflicht
-Die Personen, die mit der Durchführung dieses Gesetzes betraut sind,
-haben über ihre Wahrnehmungen gegenüber Dritten Verschwiegenheit zu
-bewahren.
-4. Finanzierung
-Art. 16
-Finanzielle Deckung
-Die Finanzierung der Mutterschaftsbeiträge und der Kosten, die der
-kantonalen AHV-Ausgleichskasse bei der Anwendung dieses Gesetzes
-entstehen, wird durch den Kanton gewährleistet.
-5. Rechtsmittel
-Art. 17
-Einsprache und Beschwerde
-Bei der kantonalen AHV-Ausgleichskasse kann innert dreissig Tagen
-nach Mitteilung gegen deren Verfügungen Einsprache erhoben werden.
-Die Einsprache muss schriftlich eingelegt und kurz begründet werden
-sowie die Anträge des Einsprechers enthalten. Die Einsprache kann auch
-im Protokoll eines persönlichen Gesprächs, das vom Einsprecher
-unterzeichnet werden muss, festgehalten werden.
 2
-Gegen die Einspracheentscheide ist die Beschwerde an das
-Kantonsgericht zulässig.
-1
 
+Der Beitrag ist unabtretbar, unpfändbar und der Zwangsvollstreckung
+entzogen. Der Artikel 20 bleibt vorbehalten.
+Art. 12
+
+Anspruchsberechtigte
+
+Anspruch auf einen Adoptionsbeitrag haben Adoptivmütter, die bei der
+Aufnahme des Kindes zur Adoption seit mindestens einem Jahr ihren
+Wohnsitz im Kanton haben und sich hier aufhalten (Datum der Anmeldung
+bei der Einwohnerkontrolle).
+Art. 13
+Voraussetzungen
+Bei der Adoption eines Kindes wird der Beitrag Adoptivmüttern gewährt,
+wenn zum Zeitpunkt der Aufnahme des Kindes die folgenden
+Voraussetzungen erfüllt sind:
+a) das Kind ist unter 8 Jahre alt oder es bedarf besonderer erzieherischer
+Massnahmen;
+b) das Kind ist nicht dasjenige des Ehegatten;
+c) die Mutter, die den Beitrag beantragt, ist nicht erwerbstätig bzw. hat
+kein Einkommen, oder ihr Erwerbseinkommen liegt unter dem Betrag
+nach Artikel 14.
+Art. 14
+
+Höhe des Beitrags
+
+1 Die Höhe des Adoptionsbeitrags wird durch den Staatsrat festgelegt.
+2 Im Falle von Artikel 13 Bst. c entspricht der Beitrag der Differenz
+zwischen den beiden Beträgen.
+
+Art. 15
+
+Beginn des Anspruchs
+
+Der Beitragsanspruch entsteht am Tag der Aufnahme des Kindes zur
+Adoption.
+Art. 16
+
+Erlöschen des Anspruchs
+
+Der Anspruch auf den Beitrag erlischt am 98. Tag nach dem Tag seiner
+Gewährung. Er endet vorher, wenn die Mutter aus dem Kanton wegzieht,
+der begünstigten Person das Sorgerecht entzogen wird oder sie ein höheres
+Erwerbseinkommen erzielt als in Artikel 14 vorgesehen.
+5. Verfahren, Organisation und Finanzierung
+Art. 17
+Geltendmachen des Anspruchs
+1 Der Anspruch auf die Mutterschafts- und Adoptionsbeiträge kann von der
+anspruchsberechtigten Person oder ihrer gesetzlichen Vertretung, ihrem
 4
 
 Mutterschaftsbeiträge – G
 
 836.3
 
-6. Schlussbestimmungen
+Ehegatten sowie von der Drittperson oder Behörde nach Artikel 20 geltend
+gemacht werden.
+2 Um den Anspruch geltend zu machen, muss die gesuchstellende Person
+dem Vollzugsorgan nach Artikel 22 ein vollständig ausgefülltes
+Antragsformular zustellen.
 Art. 18
-Vollzug und Inkrafttreten
-Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
-bestimmt den Zeitpunkt des Inkrafttretens. 1)
-1) Datum des Inkrafttretens: 1. Juli 1992 (StRB 1.10.1991).
+Auskunftspflicht
+1 Personen, die den Anspruch geltend machen können, müssen dem
+Ausführungsorgan alle Auskünfte und Belege geben, die für die Prüfung
+des
+Gesuchs
+notwendig
+sind.
+Das
+Verfahren
+wird
+im
+Ausführungsreglement geregelt.
+2 Sie müssen diesem Organ jegliche Änderung, die den Anspruch auf die
+Leistungen beeinflussen könnte, unverzüglich mitteilen.
+Art. 19
+Auszahlung des Beitrages
+Die
+Mutterschaftsund
+Adoptionsbeiträge
+werden
+der
+anspruchsberechtigten Person in der Regel am Ende des Monats ausbezahlt.
+Art. 20
+Gewährleisten einer bestimmungsgemässen Verwendung
+Auf begründetes Gesuch namentlich des Vormunds, des Friedensgerichts
+oder eines regionalen Sozialdienstes hin kann der Beitrag einer anderen
+Person oder einer Behörde ausbezahlt werden, wenn die
+anspruchsberechtigte Person ihn nicht oder voraussichtlich nicht für ihren
+eigenen Unterhalt oder den Unterhalt der mit ihr zusammenlebenden
+Personen verwendet.
+Art. 21
+
+Verjährung
+
+Der Anspruch auf die Auszahlung von Mutterschafts- und
+Adoptionsbeiträgen verjährt sechs Monate nach Ablauf des Monats, für den
+sie geschuldet waren.
+Art. 22
+
+Ausführungsorgan, Zuständigkeiten, Vergütung der Kosten
+
+1
+
+Die Bestimmungen über die Mutterschafts- und Adoptionsbeiträge
+werden von der kantonalen AHV-Ausgleichskasse vollzogen.
+2 Diese prüft die Gesuche, fällt und übermittelt die Entscheide, tätigt die
+Auszahlungen und fordert unrechtmässig bezogene Beiträge zurück.
+3 Die Kosten, die durch den Vollzug dieser Aufgaben entstehen, werden
+vom Staat vergütet.
 
 5
+
+Mutterschaftsbeiträge – G
+
+Art. 23
+
+836.3
+
+Auskunftspflicht, Schweigepflicht
+
+1
+
+Die zum Vollzug dieses Gesetzes nötigen Angaben und Dokumente
+werden von den Verwaltungs- und Justizbehörden kostenlos zur Verfügung
+gestellt.
+2 Die mit der Ausführung dieses Gesetzes betrauten Personen sind
+verpflichtet, über ihre Erkenntnisse und Beobachtungen gegenüber Dritten
+Stillschweigen zu bewahren.
+Art. 24
+
+Finanzielle Deckung
+
+Die ausbezahlten Mutterschafts- und Adoptionsbeiträge sowie die Kosten,
+die der kantonalen AHV-Ausgleichskasse durch den Vollzug dieses
+Gesetzes entstehen, werden vom Staat übernommen.
+6. Gemeinsame Bestimmungen und Strafbestimmungen
+Art. 25
+Rückerstattung unrechtmässig bezogener Leistungen
+1 Unrechtmässig bezogene Leistungen müssen von der begünstigten Person
+oder ihren Erben rückerstattet werden.
+2 Der Anspruch auf Rückerstattung erlischt ein Jahr nachdem das
+Ausführungsorgan Kenntnis vom Tatbestand erlangt hat, spätestens aber
+fünf Jahre nach Auszahlung der Leistungen. Entsteht der Anspruch auf
+Rückerstattung aus einer strafbaren Handlung, für die das Strafrecht eine
+längere Verjährungsfrist festsetzt, so ist diese Frist massgebend.
+3
+Eine Rückerstattung kann nicht verlangt werden, wenn sie
+schwerwiegende finanzielle Folgen für die begünstigte Person hätte und
+diese gutgläubig war.
+Art. 26
+
+Strafbestimmungen
+
+1 Wer gegen die Bestimmungen dieses Gesetzes verstösst, wird mit Busse
+
+bestraft.
+2 Verstösse werden nach dem Justizgesetz verfolgt und beurteilt.
+7. Rechtsmittel
+
+Art. 27
+1 Gegen die Entscheide der kantonalen AHV-Ausgleichskasse kann
+innerhalb von 30 Tagen seit Mitteilung Einsprache erhoben werden. Die
+Einsprache muss schriftlich eingereicht werden; sie muss kurz begründet
+werden und Rechtsbegehren enthalten. Die Einsprache kann auch im
+
+6
+
+Mutterschaftsbeiträge – G
+
+836.3
+
+Protokoll eines persönlichen Gesprächs, das von der einsprechenden Person
+unterzeichnet werden muss, festgehalten werden.
+2 Die Einspracheentscheide können mit Beschwerde beim Kantonsgericht
+angefochten werden.
+8. Schlussbestimmungen
+Art. 28
+Aufhebung bisherigen Rechts
+Das Gesetz vom 6. Juni 1991 über die Mutterschaftsbeiträge (SGF 836.3)
+wird aufgehoben.
+Art. 29
+
+Inkrafttreten und Referendum
+
+1 Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes. 1)
+2 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht zudem
+
+dem fakultativen Finanzreferendum.
+
+1) Datum des Inkrafttretens: 1. Juli 2011 (StRB 26.10.2010).
+
+7
