@@ -4,8 +4,8 @@ sr: "916.307"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/287"
 title: "Ordonnance du 26 mai 1999 sur la production et la mise en circulation des aliments pour animaux (Ordonnance sur les aliments pour animaux)"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20090701-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,17 +16,17 @@ des aliments pour animaux
 916.307
 
 (Ordonnance sur les aliments pour animaux)
-du 26 mai 1999 (Etat le 1er juillet 2009)
+du 26 mai 1999 (Etat le 1er juillet 2011)
 
 Le Conseil fédéral suisse,
-vu les art. 27a, al. 2, 148a, al. 3, 158, al. 2, 160, al. 1 à 5, 161, 164 et 177 de la loi
-du 29 avril 1998 sur l’agriculture (LAgr)1,
+vu les art. 27a, al. 2, 148a, al. 3, 158, al. 2, 159a, 160, al. 1 à 5, 161, 164 et 177,
+de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
 vu l’art. 29 de la loi du 7 octobre 1983 sur la protection de l’environnement (LPE)2,
 vu les art. 16, al. 2, et 17 de la loi du 21 mars 2003 sur le génie génétique (LGG)3,
-vu l’art. 9, al. 2, let. c, de la loi fédérale du 24 janvier 1991 sur la protection
-des eaux (LEaux)4,
-vu la loi fédérale du 6 octobre 1995 sur les entraves techniques
-au commerce (LETC)5, 6
+vu l’art. 9, al. 2, let. c, de la loi fédérale du 24 janvier 1991
+sur la protection des eaux4,
+en application de la loi fédérale du 6 octobre 1995 sur les entraves
+techniques au commerce5,6
 arrête:
 
 Chapitre 1
@@ -60,8 +60,8 @@ RS 814.20
 5
 RS 946.51
 6
-Nouvelle teneur selon le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005
-(RO 2005 973).
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 2405).
 7
 Nouvelle teneur selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4065).
@@ -305,27 +305,29 @@ agricoles, y compris notamment la culture, la récolte, la traite, l’élevage
 d’animaux (avant leur abattage), aboutissant exclusivement à des produits
 qui ne subissent aucune autre opération après la récolte ou la collecte, à
 l’exception du simple traitement physique.
+Art. 2a26
 
-Chapitre 226 Homologation d’aliments pour animaux
-Section 127 Dispositions générales
-Art. 3
+Prescriptions de l’Office fédéral de l’agriculture
+quand il y a nécessité d’agir rapidement
 
-Importation et mise en circulation
+1 Dans des situations qui demandent d’agir rapidement, l’Office fédéral de l’agricul-
 
-1 Les aliments pour animaux ne peuvent être importés ou mis en circulation que s’ils
+ture (office) peut, en accord avec les services concernés, interdire l’importation, la
+mise en circulation et l’utilisation d’aliments pour animaux qui mettent en danger la
+santé des êtres humains et des animaux ou qui présentent un risque pour l’environnement.
+2 Il peut fixer pour ces aliments pour animaux des valeurs maximales qui ne doivent
 
-sont homologués.
-2 Lors de leur importation ou de leur mise en circulation, les aliments pour animaux
+pas être dépassées. Les valeurs maximales se fondent sur des valeurs standard internationales, sur les valeurs maximales en vigueur dans le pays exportateur ou sont
+scientifiquement fondées.
+3 Il peut fixer quels aliments pour animaux doivent être importés ou mis en circula-
 
-homologués doivent être sûrs, loyaux, de qualité marchande et étiquetés conformément aux prescriptions.28
-
+tion uniquement accompagnés d’une déclaration des autorités compétentes du pays
+exportateur ou d’un service accrédité.
 22
 23
 24
 25
 26
-27
-28
 
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
 (RO 2008 3655).
@@ -335,18 +337,35 @@ Introduite par le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars
 (RO 2005 973).
 Introduite par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5555).
-Anciennement avant art. 5.
-Introduite par le ch. I de l’O du 16 oct. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4065).
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5555).
+Introduit par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 2405).
 
 5
 
 916.307
-Art. 4
 
 Agriculture
+
+4 Il établit quelles indications la déclaration doit comprendre et si des documents
+
+doivent être joints à la déclaration.
+5 Les lots pour lesquels les documents visés à l’al. 4 ne peuvent pas être présentés
+
+lors de l’importation sont refoulés ou détruits s’ils présentent un risque.
+
+Chapitre 227 Homologation d’aliments pour animaux
+Section 128 Dispositions générales
+Art. 3
+
+Importation et mise en circulation
+
+1 Les aliments pour animaux ne peuvent être importés ou mis en circulation que s’ils
+
+sont homologués.
+2 Lors de leur importation ou de leur mise en circulation, les aliments pour animaux
+
+homologués doivent être sûrs, loyaux, de qualité marchande et étiquetés conformément aux prescriptions.29
+Art. 4
 
 Conditions générales d’homologation
 
@@ -382,8 +401,28 @@ b.
 ne pas avoir d’effets négatifs sur la qualité des produits issus des animaux de
 rente;
 
-c.29 ne pas rendre dangereuses pour la consommation humaine les denrées alimentaires issues des animaux de rente.
-Art. 4a30
+c.30 ne pas rendre dangereuses pour la consommation humaine les denrées alimentaires issues des animaux de rente.
+
+27
+28
+29
+30
+
+6
+
+Anciennement avant art. 5.
+Introduite par le ch. I de l’O du 16 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4065).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5555).
+Introduite par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5555).
+
+Ordonnance sur les aliments pour animaux
+
+Art. 4a31
+
+916.307
 
 Mesures de précaution
 
@@ -391,40 +430,19 @@ Mesures de précaution
 
 de l’économie (département) peut refuser l’inscription d’un aliment pour animaux
 dans les listes visées aux art. 5 et 7 ou l’assortir de conditions ou de charges.
-2 Si les conditions définies à l’art. 148a LAgr sont remplies, l’Office fédéral de
-l’agriculture (office) peut:
+2 Si les conditions définies à l’art. 148a LAgr sont remplies, l’office peut: 32
 
-a.31 annuler l’homologation d’une matière première, d’un additif ou d’un aliment
+a.33 annuler l’homologation d’une matière première, d’un additif ou d’un aliment
 diététique inscrit dans les listes visées aux art. 5 et 7 ou fixer des exigences
 supplémentaires;
-b.32 refuser d’inscrire une matière première génétiquement modifiée dans la liste
+b.34 refuser d’inscrire une matière première génétiquement modifiée dans la liste
 des aliments OGM pour animaux visée à l’art. 6;
 c.
-
-29
-30
-31
-32
-
-6
 
 refuser de délivrer l’autorisation visée à l’art. 8, la retirer ou l’assortir de
 conditions ou de charges.
 
-Introduite par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5555).
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4927).
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3655).
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3655).
-
-Ordonnance sur les aliments pour animaux
-
-Art. 4b33
-
-916.307
+Art. 4b35
 
 Mesures en cas de non-respect des exigences de mise en circulation
 
@@ -453,7 +471,30 @@ appartenant au lot ou au chargement pour lequel les exigences ne sont pas rempli
 présente ordonnance, un aliment pour animaux est dangereux, l’office peut prendre
 des mesures visées à l’al. 1.
 
-Section 1a34 Matières premières35
+31
+32
+33
+34
+35
+
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4927).
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 2405).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3655).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3655).
+Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5555).
+
+7
+
+916.307
+
+Agriculture
+
+Section 1a36 Matières premières37
 Art. 5
 
 Liste des aliments pour animaux
@@ -461,10 +502,10 @@ Liste des aliments pour animaux
 1 Les matières premières sont homologuées si elles figurent dans la liste des matières
 
 premières pour animaux (liste des aliments pour animaux) et si elles présentent les
-propriétés requises.36
+propriétés requises.38
 2 La liste arrête les propriétés requises pour chaque matière première, en particu-
 
-lier:37
+lier:39
 a.
 
 la désignation spécifique;
@@ -482,17 +523,35 @@ la description.
 sur demande de nouveaux aliments pour animaux.
 4 L’office peut homologuer provisoirement, pour six mois au maximum, des matiè-
 
-res premières lorsqu’elles remplissent les exigences fixées à l’art. 3, al. 2.38
+res premières lorsqu’elles remplissent les exigences fixées à l’art. 3, al. 2.40
+5 S’il est établi ultérieurement que, malgré une utilisation conforme aux prescrip-
 
-33
-34
-35
-36
+tions, l’aliment a d’importants effets secondaires nuisibles, ou encore qu’il présente
+des risques pour l’homme, les animaux ou l’environnement, l’office peut fixer temporairement des exigences supplémentaires pour un produit sur la liste des aliments
+pour animaux ou annuler l’homologation41.
+6 L’office peut homologuer des matières premières ne figurant pas dans la liste des
+
+aliments pour animaux lorsqu’elles sont mises en circulation en faible quantité ou
+dans un périmètre limité.42
+Art. 6
+
+Liste des matières premières génétiquement modifiés43
+
+1 Les matières premières qui consistent en organismes génétiquement modifiés, qui
+contiennent de tels organismes ou qui ont été produites à partir de ceux-ci sont
+homologuées si elles figurent dans la liste des matières premières génétiquement
+modifiées (liste I des aliments OGM pour animaux) et si elles remplissent les condi36
 37
 38
+39
+40
+41
 
-Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5555).
+42
+43
+
+8
+
 Anciennement section 1.
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
 (RO 2008 3655).
@@ -502,32 +561,20 @@ Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1e
 (RO 2008 3655).
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
 (RO 2008 3655).
+Nouvelle expression selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 4065). Il a été tenu compte de cette modification dans tout le
+présent texte.
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3655).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3655).
 
-7
+Ordonnance sur les aliments pour animaux
 
 916.307
 
-Agriculture
-
-5 S’il est établi ultérieurement que, malgré une utilisation conforme aux prescrip-
-
-tions, l’aliment a d’importants effets secondaires nuisibles, ou encore qu’il présente
-des risques pour l’homme, les animaux ou l’environnement, l’office peut fixer temporairement des exigences supplémentaires pour un produit sur la liste des aliments
-pour animaux ou annuler l’homologation39.
-6 L’office peut homologuer des matières premières ne figurant pas dans la liste des
-
-aliments pour animaux lorsqu’elles sont mises en circulation en faible quantité ou
-dans un périmètre limité.40
-Art. 6
-
-Liste des matières premières génétiquement modifiés41
-
-1 Les matières premières qui consistent en organismes génétiquement modifiés, qui
-
-contiennent de tels organismes ou qui ont été produites à partir de ceux-ci sont
-homologuées si elles figurent dans la liste des matières premières génétiquement
-modifiées (liste I des aliments OGM pour animaux) et si elles remplissent les conditions requises. Ces conditions s’appliquent aussi aux aliments pour animaux figurant
-déjà sur la liste des aliments pour animaux visée à l’art. 5.42
+tions requises. Ces conditions s’appliquent aussi aux aliments pour animaux figurant
+déjà sur la liste des aliments pour animaux visée à l’art. 5.44
 2 Les matières premières génétiquement modifiées sont portées dans la liste I des
 
 aliments OGM pour animaux lorsqu’elles:
@@ -537,56 +584,17 @@ remplissent les conditions fixées à l’art. 4;
 
 b.
 
-satisfont aux exigences de l’ordonnance du 10 septembre 2008 sur la dissémination dans l'environnement43 44, dans la mesure où les matières premières consistent en des organismes génétiquement modifiés ou en contiennent.45
+satisfont aux exigences de l’ordonnance du 10 septembre 2008 sur la dissémination dans l'environnement45 46, dans la mesure où les matières premières consistent en des organismes génétiquement modifiés ou en contiennent.47
 
 3 L’office publie la liste I des aliments OGM pour animaux. Il accepte, généralement
 
-sur demande, d’y porter de nouveaux aliments pour animaux.46
+sur demande, d’y porter de nouveaux aliments pour animaux.48
 4 L’homologation est limitée à 10 ans. Sur demande, sa validité est prolongée chaque
 
-fois de 10 ans si les conditions visées à l’al. 2 sont toujours remplies.47
-
-39
-
-40
-41
-42
-43
-44
-
-45
-46
-47
-
-8
-
-Nouvelle expression selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 4065). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3655).
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3655).
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3655).
-RS 814.911
-Nouvelle expression selon le ch. 14 de l’annexe 5 à l’O du 10 sept. 2008 sur la
-dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
-Il a été tenu compte de cette modification dans tout le présent texte.
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3655).
-Nouvelle teneur selon le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005
-(RO 2005 973).
-Nouvelle teneur selon le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005
-(RO 2005 973).
-
-Ordonnance sur les aliments pour animaux
-
-916.307
-
+fois de 10 ans si les conditions visées à l’al. 2 sont toujours remplies.49
 5 L’office peut homologuer par procédure simplifiée les matières premières pour
 
-animaux déjà homologuées à l’étranger, comprenant ou consistant en des organismes génétiquement modifiés qui ne peuvent se multiplier.48
+animaux déjà homologuées à l’étranger, comprenant ou consistant en des organismes génétiquement modifiés qui ne peuvent se multiplier.50
 6 L’office peut exiger des données supplémentaires après l’homologation et en tout
 
 temps limiter ou annuler l’homologation, lorsque l’aliment a d’importants effets
@@ -603,12 +611,46 @@ Liste des additifs et des aliments diététiques homologués
 
 1 Les additifs, à l’exception des additifs selon l’art. 8, al. 1, et les aliments diététi-
 
-ques sont homologués49 lorsqu’ils figurent sur la liste des additifs et des aliments
+ques sont homologués51 lorsqu’ils figurent sur la liste des additifs et des aliments
 diététiques homologués et qu’ils présentent les propriétés requises.
+
+44
+45
+46
+
+47
+48
+49
+50
+51
+
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3655).
+RS 814.911
+Nouvelle expression selon le ch. 14 de l’annexe 5 à l’O du 10 sept. 2008 sur la
+dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+Il a été tenu compte de cette modification dans tout le présent texte.
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3655).
+Nouvelle teneur selon le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005
+(RO 2005 973).
+Nouvelle teneur selon le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005
+(RO 2005 973).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3655).
+Nouvelle expression selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 4065).
+
+9
+
+916.307
+
+Agriculture
+
 2 Le département publie la liste des additifs et des aliments diététiques. La liste fixe
 
 les propriétés requises pour chaque additif et aliment diététique et les prescriptions
-d’utilisation. Le département y intègre, en général sur demande, de nouveaux additifs et aliments diététiques pour animaux.50
+d’utilisation. Le département y intègre, en général sur demande, de nouveaux additifs et aliments diététiques pour animaux.52
 3 S’il est établi ultérieurement pour un additif ou un aliment diététique que, malgré
 
 une utilisation conforme aux prescriptions, l’aliment a d’importants effets secondaires nuisibles, ou encore qu’il présente des risques pour l’homme, les animaux ou
@@ -621,29 +663,8 @@ et des aliments diététiques lorsqu’ils remplissent les exigences fixées aux
 5 Aucune homologation spécifique n’est requise pour les mélanges d’additifs desti-
 
 nés à être vendus directement à l’utilisateur final si les conditions d’utilisation fixées
-dans l’homologation délivrée pour chacun de ces additifs sont respectées.51
-
-48
-49
-50
-51
-
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3655).
-Nouvelle expression selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 4065).
-Nouvelle teneur selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4065).
-Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3655).
-
-9
-
-916.307
-
-Agriculture
-
-Art. 7a52
+dans l’homologation délivrée pour chacun de ces additifs sont respectées.53
+Art. 7a54
 
 Liste des additifs et des aliments diététiques génétiquement modifiés
 
@@ -662,7 +683,7 @@ remplissent les conditions fixées à l’art. 4;
 
 b.
 
-satisfont aux exigences de l’ordonnance du 10 septembre 2008 sur la dissémination dans l'environnement53, dans la mesure où ils consistent en des
+satisfont aux exigences de l’ordonnance du 10 septembre 2008 sur la dissémination dans l'environnement55, dans la mesure où ils consistent en des
 organismes génétiquement modifiés ou en contiennent.
 
 3 L’office publie la liste II des aliments OGM pour animaux. Il accepte, générale-
@@ -671,14 +692,34 @@ ment sur demande, d’y porter de nouveaux aliments pour animaux.
 4 L’homologation est limitée à 10 ans. Sur demande, sa validité est prolongée chaque
 
 fois de 10 ans si les conditions visées à l’al. 2 sont toujours remplies.
+
+52
+53
+54
+55
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4065).
+Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3655).
+Introduit par le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005
+(RO 2005 973).
+RS 814.911
+
+Ordonnance sur les aliments pour animaux
+
 Art. 8
+
+916.307
 
 Autorisation
 
 1 Les additifs pour l’ensilage, les coccidiostatiques, les histomonostatiques et les
 
 additifs zootechniques sont homologués s’ils font l’objet d’une autorisation de
-l’office; ils doivent remplir les exigences requises.54
+l’office; ils doivent remplir les exigences requises.56
 1bis Les additifs visés à l’al. 1 qui consistent en organismes génétiquement modifiés,
 qui contiennent de tels organismes ou qui ont été produits à partir de ceux-ci sont
 autorisés seulement lorsque, en plus, ils:
@@ -689,35 +730,13 @@ remplissent les conditions fixées à l’art. 4;
 
 b.
 
-satisfont aux exigences de l’ordonnance du 10 septembre 2008 sur la dissémination dans l'environnement55, dans la mesure où ils consistent en des
-organismes génétiquement modifiés ou en contiennent.56
+satisfont aux exigences de l’ordonnance du 10 septembre 2008 sur la dissémination dans l'environnement57, dans la mesure où ils consistent en des
+organismes génétiquement modifiés ou en contiennent.58
 
 2 L’autorisation est personnelle et incessible.
 3 L’office peut limiter la durée de validité d’une autorisation, l’assortir de charges et
 
 de conditions et exiger des désignations particulières.
-
-52
-53
-54
-55
-56
-
-10
-
-Introduit par le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005
-(RO 2005 973).
-RS 814.911
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5555).
-RS 814.911
-Introduit par le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005
-(RO 2005 973).
-
-Ordonnance sur les aliments pour animaux
-
-916.307
-
 4 Si les propriétés d’un additif ou d’un agent conservateur d’ensilage soumis à auto-
 
 risation ne sont pas encore confirmées définitivement, et que pour des raisons indépendantes du requérant il est à prévoir que l’examen de la demande se prolongera,
@@ -726,7 +745,7 @@ maximum, à condition que le produit paraisse au moins se prêter à l’usage p
 ne présente pas de risques pour l’homme, les animaux ou pour l’environnement.
 5 Les commerçants en aval n’ont pas besoin d’une nouvelle autorisation si un additif
 
-ou un agent conservateur d’ensilage a été importé ou mis en circulation57 avec une
+ou un agent conservateur d’ensilage a été importé ou mis en circulation59 avec une
 autorisation.
 6 Même après l’octroi de l’autorisation, les nouvelles connaissances concernant le
 
@@ -740,10 +759,30 @@ Art. 9
 
 Nouvelle autorisation
 
-1 Quiconque veut importer ou mettre en circulation58 un additif ou un agent conser-
+1 Quiconque veut importer ou mettre en circulation60 un additif ou un agent conser-
 
 vateur d’ensilage déjà autorisés, sans être lui-même titulaire de l’autorisation, doit
 déposer une demande conformément à l’art. 17.
+
+56
+57
+58
+59
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5555).
+RS 814.911
+Introduit par le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005
+(RO 2005 973).
+Nouvelle expression selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 4065).
+
+11
+
+916.307
+
+Agriculture
+
 2 L’office peut renoncer aux indications et moyens de preuve de la part du deuxième
 
 requérant et se fonder sur ceux du premier titulaire dans la mesure où le deuxième
@@ -771,25 +810,9 @@ d’aliments diététiques déjà homologués à l’étranger
 
 dans un pays dont les exigences en la matière sont reconnues comme équivalentes à
 celles fixées en Suisse, les résultats des examens effectués sont pris en compte pour
-
-57
-58
-
-Nouvelle expression selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 4065).
-Nouvelle expression selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 4065). Il a été tenu compte de cette modification dans tout le
-présent texte.
-
-11
-
-916.307
-
-Agriculture
-
 autant que soient présentés, outre le dossier accompagnant la demande selon
 l’art. 17, le certificat d’homologation de ce pays et une copie des pièces du dossier
-d’homologation.59
+d’homologation.61
 2 L’office publie une liste des pays dont les exigences en matière d’homologation
 
 sont reconnues comme équivalentes.
@@ -803,6 +826,13 @@ ristiques des aliments, sur la production animale ou sur la qualité des denrée
 2 Les agents conservateurs d’ensilage doivent favoriser la conservation de l’ensilage
 
 par au moins l’un des effets suivants:
+
+60
+
+61
+
+12
+
 a.
 
 obtention d’une concentration optimale en ions hydrogène;
@@ -826,8 +856,17 @@ inhibition de la croissance des micro-organismes nuisibles par l’augmentation 
 f.
 
 augmentation du nombre de micro-organismes utiles.
+Nouvelle expression selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 4065). Il a été tenu compte de cette modification dans tout le
+présent texte.
+Nouvelle teneur selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4065).
 
-3 et 4 …60
+Ordonnance sur les aliments pour animaux
+
+916.307
+
+3 et 4 …62
 5 Le département fixe les autres conditions pour l’homologation d’additifs et d’ali-
 
 ments diététiques.
@@ -837,36 +876,16 @@ Mise en circulation
 
 1 Les additifs, les agents d’ensilage et les aliments diététiques ne peuvent faire
 
-l’objet de réclame, être importé ou mis en circulation61 qu’après l’octroi d’une
+l’objet de réclame, être importé ou mis en circulation63 qu’après l’octroi d’une
 homologation définitive ou provisoire.
 2 Les additifs, les agents d’ensilage et les aliments diététiques ne peuvent être impor-
 
 tés ou mis en circulation que pour l’usage prévu et uniquement s’ils présentent les
-propriétés mentionnées dans l’homologation.62
-
-59
-60
-61
-62
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4065).
-Abrogés par le ch. I de l’O du 16 oct. 2002 (RO 2002 4065).
-Nouvelle expression selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 4065).
-Nouvelle teneur selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4065).
-
-Ordonnance sur les aliments pour animaux
-
-916.307
-
+propriétés mentionnées dans l’homologation.64
 3 Quiconque veut importer ou mettre en circulation un additif ou un aliment diététi-
 
 que déjà homologué selon l’art. 7 doit l’annoncer à l’office. Le département règle les
-modalités de la procédure d’annonce.63
+modalités de la procédure d’annonce.65
 4 Le département peut restreindre la vente et l’utilisation de certains additifs et de
 
 certains prémélanges.
@@ -881,13 +900,38 @@ Art. 14
 Les aliments composés et les prémélanges ne peuvent être importés ou mis en circulation que s’ils sont composés exclusivement de substances ou d’organismes figurant sur la liste des aliments pour animaux selon l’art. 5, sur la liste I des aliments
 OGM pour animaux selon l’art. 6, sur la liste des additifs et des aliments diététiques
 selon l’art. 7, ou sur la liste II des aliments OGM pour animaux selon l’art. 7a, ou
-encore ont été autorisés selon l’art. 8.64
+encore ont été autorisés selon l’art. 8.66
 2 Le département règle les exigences relatives aux teneurs des aliments composés et
 
 des prémélanges.
 3 Quiconque importe ou met en circulation des prémélanges est tenu de les annoncer
 
-à l’office. Le département établit la procédure d’annonce.65
+à l’office. Le département établit la procédure d’annonce.67
+
+62
+63
+64
+65
+66
+67
+
+Abrogés par le ch. I de l’O du 16 oct. 2002 (RO 2002 4065).
+Nouvelle expression selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 4065).
+Nouvelle teneur selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4065).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3655).
+Nouvelle teneur selon le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005
+(RO 2005 973).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3655).
+
+13
+
+916.307
+
+Agriculture
 
 Section 4
 
@@ -911,35 +955,18 @@ Demandes d’homologation d’un aliment pour animaux
 Des demandes en vue de faire figurer un aliment pour animaux sur une liste peuvent
 être présentées par des personnes et des maisons dont le domicile ou le siège social
 se trouve en Suisse.
-
-63
-64
-65
-
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3655).
-Nouvelle teneur selon le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005
-(RO 2005 973).
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3655).
-
-13
-
-916.307
 Art. 17
-
-Agriculture
 
 Procédure d’homologation
 
-1 Toute demande adressée à l’office doit être accompagnée d’un dossier complet.66
+1 Toute demande adressée à l’office doit être accompagnée d’un dossier complet.68
 2 L’office soumet la demande d’homologation, pour avis, à d’autres services fédé-
 
-raux et à la Commission spéciale de l’institut si leurs champs d’activité sont touchés.67
+raux et à la Commission spéciale de l’institut si leurs champs d’activité sont touchés.69
 3 Les aliments pour animaux qui consistent en organismes génétiquement modifiés
 
 ou qui en contiennent ne peuvent être homologués que si les exigences de la présente
-ordonnance ainsi que celles de l’ordonnance du 10 septembre 2008 sur la dissémination dans l'environnement68 sont remplies.69
+ordonnance ainsi que celles de l’ordonnance du 10 septembre 2008 sur la dissémination dans l'environnement70 sont remplies.71
 4 Le département peut régler d’autres détails concernant la procédure d’homologa-
 
 tion, en particulier les exigences relatives au dossier accompagnant la demande.
@@ -951,6 +978,14 @@ Dossiers accompagnant la demande
 
 exigence spéciale n’est posée, les dossiers doivent contenir au
 moins les indications ci-après:
+
+68
+69
+70
+71
+
+14
+
 a.
 
 nom et adresse du requérant;
@@ -964,49 +999,33 @@ c.
 désignation sous laquelle il est prévu de mettre l’aliment pour animaux en
 circulation;
 
-d.
-
-renseignements précis et complets sur la composition, les propriétés et
-l’adéquation à l’usage prévu de l’aliment pour animaux;
-
-e.70 preuve que l’aliment pour animaux, s’il est utilisé conformément aux prescriptions, ne produit pas d’effets secondaires nuisibles intolérables, ni ne risque de mettre en danger l’homme, les animaux ou l’environnement.
-2 Pour les aliments pour animaux consistant en des organismes génétiquement modi-
-
-fiés ou contenant de tels organismes, le dossier de demande doit remplir les exigences de la présente ordonnance ainsi que celles de l’art. 28 de l’ordonnance du
-10 septembre 2008 sur la dissémination dans l’environnement71.72
-
-66
-67
-68
-69
-70
-71
-72
-
-14
-
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
 (RO 2008 3655).
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
 (RO 2008 3655).
 RS 814.911
 Nouvelle teneur selon le ch. 6 de l’annexe 5 à l’O du 25 août 1999 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er nov. 1999 [RO 1999 2748].
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3655).
-RS 814.911
-Nouvelle teneur selon le ch. 14 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+dans l’environnement, en vigueur depuis le 1er nov. 1999 (RO 1999 2748).
 
 Ordonnance sur les aliments pour animaux
 
+d.
+
 916.307
 
+renseignements précis et complets sur la composition, les propriétés et
+l’adéquation à l’usage prévu de l’aliment pour animaux;
+
+e.72 preuve que l’aliment pour animaux, s’il est utilisé conformément aux prescriptions, ne produit pas d’effets secondaires nuisibles intolérables, ni ne risque de mettre en danger l’homme, les animaux ou l’environnement.
+2 Pour les aliments pour animaux consistant en des organismes génétiquement modi-
+
+fiés ou contenant de tels organismes, le dossier de demande doit remplir les exigences de la présente ordonnance ainsi que celles de l’art. 28 de l’ordonnance du
+10 septembre 2008 sur la dissémination dans l’environnement73.74
 2bis En ce qui concerne les aliments pour animaux, qui consistent en organismes
 génétiquement modifiés, qui contiennent de tels organismes ou qui ont été produits à
 partir de ceux-ci, le dossier de demande doit satisfaire aux exigences de la présente
 ordonnance et contenir les indications prévues dans l’annexe 1 de l’ordonnance du
-DFI du 23 novembre 2005 sur les denrées alimentaires génétiquement modifiées73.74
+DFI du 23 novembre 2005 sur les denrées alimentaires génétiquement modifiées75.76
 3 Le requérant est tenu de mentionner dans sa demande ou d’y joindre, les moyens
 
 de preuve tels que publications scientifiques, procès-verbaux d’essais, rapports
@@ -1014,9 +1033,9 @@ d’expertises, communications officielles; ces indications ne sont pas requises
 qui concerne les demandes relatives aux aliments diététiques.
 4 Si la demande ne satisfait pas aux exigences, l’office impartit au requérant un délai
 pour la compléter. Si les indications requises ne sont pas fournies dans ce délai, la
-demande n’est pas examinée.75
+demande n’est pas examinée.77
 
-Art. 1976
+Art. 1978
 
 Examen de la demande
 
@@ -1029,27 +1048,24 @@ des pièces justificatives disponibles lorsque le requérant:
 
 a.
 
+72
+73
+74
+75
+76
+77
+78
+
 ne coopère pas, en refusant par exemple de fournir gratuitement pour des
 essais ou des investigations la quantité nécessaire de l’aliment pour animaux
 ou, en cas d’essais sortant du cadre habituel, le personnel, les instruments,
 les installations requises, etc.;
 
-b.
-
-refuse d’assumer la responsabilité des dommages que pourraient occasionner
-les essais ou les investigations, sans qu’il y ait eu faute de la part de l’office
-ou d’un tiers.
-
-3 L’office prend en considération les faits notoires concernant l’aliment pour ani-
-
-maux.
-4 Il examine la demande à la lumière des principes régissant l’analyse du risque.
-
-73
-74
-75
-76
-
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3655).
+RS 814.911
+Nouvelle teneur selon le ch. 14 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 RS 817.022.51
 Introduit par le ch. I de l’O du 26 janv. 2005 (RO 2005 973). Nouvelle teneur selon le
 ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008 (RO 2008 3655).
@@ -1061,20 +1077,30 @@ Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1e
 15
 
 916.307
+b.
 
 Agriculture
 
+refuse d’assumer la responsabilité des dommages que pourraient occasionner
+les essais ou les investigations, sans qu’il y ait eu faute de la part de l’office
+ou d’un tiers.
+
+3 L’office prend en considération les faits notoires concernant l’aliment pour ani-
+
+maux.
+4 Il examine la demande à la lumière des principes régissant l’analyse du risque.
+
 Chapitre 3
 Enregistrement et agrément des producteurs et des personnes
-procédant à la mise en circulation77
-Art. 2078
+procédant à la mise en circulation79
+Art. 2080
 
 Enregistrement obligatoire
 
 1 Quiconque produit, y compris pour ses propres besoins, importe, entrepose, trans-
 
 porte ou met en circulation des aliments pour animaux doit faire enregistrer son
-activité à l’office. Cette obligation ne s’applique pas à la vente au détail au consommateur final d’aliments pour animaux de compagnie.79
+activité à l’office. Cette obligation ne s’applique pas à la vente au détail au consommateur final d’aliments pour animaux de compagnie.81
 2 Les personnes qui produisent, également pour leur propres besoins, ou à titre
 
 d’intermédiaire mettent en circulation les aliments composés contenant certains
@@ -1085,40 +1111,28 @@ l’office. Le département désigne ces additifs.
 
 animaux, l’enregistrement obligatoire et la procédure de notification sont régies par
 les dispositions de l’art. 3 de l’ordonnance du 23 novembre 2005 sur la production
-primaire80.
+primaire82.
 5 Lors de la procédure d’enregistrement, un numéro d’enregistrement est attribué au
 
 producteur ou à l’intermédiaire.
 5bis Les enregistrements effectués par des pays avec lesquels la Suisse a conclu un
 
 accord de reconnaissance mutuelle des dispositions législatives sur les aliments pour
-animaux sont réputés équivalents aux enregistrements effectués en Suisse.81
+animaux sont réputés équivalents aux enregistrements effectués en Suisse.83
 6 L’office
 
 peut retirer l’enregistrement, provisoirement ou définitivement, ou
 l’assortir de conditions ou de charges si les exigences de la présente ordonnance ne
 sont plus remplies.
-Art. 20a82
 
-Agrément
-
-1 Quiconque fabrique ou, à titre d’intermédiaire, met en circulation un des aliments
-
-pour animaux ci-après doit être agréé par l’office:
-a.
-
-77
-78
 79
 80
 81
 82
+83
 
 16
 
-additifs et certains produits destinés à l’alimentation animale:
-1. additifs nutritionnels,
-2. additifs zootechniques,
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5555).
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
@@ -1128,25 +1142,31 @@ Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1e
 RS 916.020
 Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
 (RO 2008 3655).
-Introduit par le ch. I de l’O du 16 oct. 2002 (RO 2002 4065). Nouvelle teneur selon le
-ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5555).
 
 Ordonnance sur les aliments pour animaux
 
-3.
-4.
-5.
-6.
-b.
+Art. 20a84
 
 916.307
 
-additifs technologiques du groupe des antioxygènes pour lesquels est
+Agrément
+
+1 Quiconque fabrique ou, à titre d’intermédiaire, met en circulation un des aliments
+
+pour animaux ci-après doit être agréé par l’office:
+a.
+
+additifs et certains produits destinés à l’alimentation animale:
+1. additifs nutritionnels,
+2. additifs zootechniques,
+3. additifs technologiques du groupe des antioxygènes pour lesquels est
 fixée une teneur maximale ou une autre limitation d’emploi,
-caroténoïdes et xanthophylles,
-protéines obtenues à partir de micro-organismes appartenant au groupe
+4. caroténoïdes et xanthophylles,
+5. protéines obtenues à partir de micro-organismes appartenant au groupe
 des bactéries, des levures, des algues et des champignons inférieurs,
-coproduits de la fabrication d’acides aminés obtenus par fermentation;
+6. coproduits de la fabrication d’acides aminés obtenus par fermentation;
+
+b.
 
 prémélanges contenant les additifs suivants:
 1. coccidiostatiques et histomonostatiques,
@@ -1167,38 +1187,25 @@ b.
 facteurs de croissance.
 
 3 L’office agrée les établissements si une visite préalable sur place a démontré qu’ils
-
 respectent les exigences de la présente ordonnance.
 4 Lors de la procédure d’agrément, un numéro d’agrément est attribué au producteur
 
 ou à l’intermédiaire.
 4bis Les agréments obtenus dans les pays avec lesquels la Suisse a conclu un accord
 
-de reconnaissance mutuelle des dispositions législatives sur les aliments pour animaux sont réputés équivalents aux agréments accordés en Suisse.83
+de reconnaissance mutuelle des dispositions législatives sur les aliments pour animaux sont réputés équivalents aux agréments accordés en Suisse.85
 5 L’office peut retirer l’agrément, provisoirement ou définitivement, ou l’assortir de
 
 conditions ou de charges, si les conditions d’agrément ou si les exigences de la
 présente ordonnance ne sont plus remplies.
 
-Chapitre 3a
-Obligations des producteurs et des personnes procédant à la mise
-en circulation84
-Art. 20b85
-
-Autocontrôle
-
-Quiconque produit, importe ou met en circulation des aliments pour animaux doit
-prendre des mesures appropriées dans le cadre de son activité pour que les aliments
-pour animaux satisfassent aux exigences légales, qu’ils soient de qualité irréprocha83
 84
 85
 
-Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3655).
-Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5555).
 Introduit par le ch. I de l’O du 16 oct. 2002 (RO 2002 4065). Nouvelle teneur selon le
 ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5555).
+Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3655).
 
 17
 
@@ -1206,16 +1213,25 @@ ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 555
 
 Agriculture
 
-ble et qu’ils ne soient pas altérés en raison de conditions hygiéniques inappropriées
+Chapitre 3a
+Obligations des producteurs et des personnes procédant à la mise
+en circulation86
+Art. 20b87
+
+Autocontrôle
+
+Quiconque produit, importe ou met en circulation des aliments pour animaux doit
+prendre des mesures appropriées dans le cadre de son activité pour que les aliments
+pour animaux satisfassent aux exigences légales, qu’ils soient de qualité irréprochable et qu’ils ne soient pas altérés en raison de conditions hygiéniques inappropriées
 ou d’emballages inadéquats. Les contrôles officiels ne le libèrent pas de son devoir
 d’autocontrôle.
-Art. 20c86
+Art. 20c88
 
 Obtention d’aliments pour animaux
 
 Les producteurs ne peuvent se procurer que des aliments pour animaux provenant
 d’établissements enregistrés ou agréés selon les dispositions des art. 20 et 20a.
-Art. 20d87
+Art. 20d89
 
 Obligation de tenir un registre
 
@@ -1226,8 +1242,8 @@ traçabilité des aliments pour animaux.
 2 Le département peut fixer des exigences relatives au registre.
 3 Les indications visées à l’al. 1 doivent être conservées pendant au moins trois ans
 
-et remises à l’office sur demande.88
-Art. 20e89
+et remises à l’office sur demande.90
+Art. 20e91
 
 Système d’analyse des risques et de maîtrise des points critiques
 (HACCP)
@@ -1236,19 +1252,41 @@ Système d’analyse des risques et de maîtrise des points critiques
 
 animaux, doit disposer d’une procédure écrite fondée sur les principes HACCP
 (Hazard Analysis Critical and Control Point). Cette obligation ne s’applique pas à la
-vente au détail au consommateur final d’aliments pour animaux de compagnie.90
-2 L’al. 1 ne s’applique pas à la production primaire d’aliments pour animaux, à leur
-
-entreposage dans l’exploitation agricole et à leur transport vers une autre entreprise.
-3 Les principes HACCP consistent:
+vente au détail au consommateur final d’aliments pour animaux de compagnie.92
 
 86
 87
 88
 89
 90
+91
+92
 
 18
+
+Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5555).
+Introduit par le ch. I de l’O du 16 oct. 2002 (RO 2002 4065). Nouvelle teneur selon le
+ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5555).
+Anciennement art. 21. Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur
+depuis le 1er janv. 2006 (RO 2005 5555).
+Introduit par le ch. I de l’O du 26 janv. 2005 (RO 2005 973). Nouvelle teneur selon le
+ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5555).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3655).
+Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5555).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3655).
+
+Ordonnance sur les aliments pour animaux
+
+916.307
+
+2 L’al. 1 ne s’applique pas à la production primaire d’aliments pour animaux, à leur
+
+entreposage dans l’exploitation agricole et à leur transport vers une autre entreprise.
+3 Les principes HACCP consistent:
 
 a.
 
@@ -1267,21 +1305,6 @@ l’élimination ou la réduction des risques identifiés;
 d.
 
 à surveiller les points critiques;
-
-Anciennement art. 21. Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur
-depuis le 1er janv. 2006 (RO 2005 5555).
-Introduit par le ch. I de l’O du 26 janv. 2005 (RO 2005 973). Nouvelle teneur selon le
-ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5555).
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3655).
-Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5555).
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3655).
-
-Ordonnance sur les aliments pour animaux
-
-916.307
 
 e.
 
@@ -1326,7 +1349,7 @@ b.
 
 s’ils tiennent compte des codes d’usages pertinents du Codex Alimentarius.
 
-Art. 20f91
+Art. 20f93
 
 Retrait du marché d’aliments pour animaux
 
@@ -1336,6 +1359,17 @@ raisons de penser qu’un aliment pour animaux importé, produit ou mis en circu
 ne répond pas aux prescriptions relatives à la sécurité des aliments pour animaux,
 doivent immédiatement retirer du marché l’aliment en question et en informer les
 autorités compétentes. Ils informent les utilisateurs de l’aliment pour animaux des
+93
+
+Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5555).
+
+19
+
+916.307
+
+Agriculture
+
 raisons du retrait et, au besoin, rappellent les aliments pour animaux produits déjà
 fournis lorsque les autres mesures sont insuffisantes pour atteindre un niveau élevé
 de protection de la santé.
@@ -1346,18 +1380,7 @@ retrait du marché des produits qui ne répondent pas aux prescriptions relative
 sécurité des aliments pour animaux. Ils transmettent les informations nécessaires
 pour retracer le cheminement d’un aliment pour animaux et coopèrent aux mesures
 prises par les producteurs ou l’office.
-
-91
-
-Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5555).
-
-19
-
-916.307
-Art. 20g92
-
-Agriculture
+Art. 20g94
 
 Exigences particulières envers les producteurs et les commerçants
 d’aliments pour animaux
@@ -1399,28 +1422,39 @@ mélanges d’aliments pour animaux dans une exploitation agricole en vue de leu
 utilisation dans cette dernière, lorsque des additifs ou des prémélanges d’additifs
 sont utilisés.
 
-Chapitre 3b93
+Chapitre 3b95
 Dispositions spéciales concernant l’utilisation d’organismes
-génétiquement modifiés94
-Art. 2195
+génétiquement modifiés96
+Art. 2197
 
 Séparation du flux des marchandises
 
 1 Quiconque importe, produit ou met en circulation des aliments pour animaux qui
 
 consistent en organismes génétiquement modifiés ou qui contiennent de tels organismes est tenu de fixer des directives et de prendre des mesures pour séparer les
+94
+95
+96
+97
+
+20
+
+Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5555).
+Anciennement ch. 3a.
+Introduit par le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005
+(RO 2005 973).
+Introduit par le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005
+(RO 2005 973).
+
+Ordonnance sur les aliments pour animaux
+
+916.307
+
 flux des marchandises et empêcher les mélanges avec des organismes non génétiquement modifiés.
 2 A cet effet, il doit se doter d’un système d’assurance qualité propre à garantir
 
 notamment:
-
-92
-93
-94
-95
-
-20
-
 a.
 
 l’identification des points critiques du flux des marchandises où des mélanges indésirables peuvent survenir;
@@ -1433,17 +1467,6 @@ indésirables aux points critiques visés à la let. a;
 c.
 
 la mise en œuvre des mesures prévues;
-Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5555).
-Anciennement ch. 3a.
-Introduit par le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005
-(RO 2005 973).
-Introduit par le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005
-(RO 2005 973).
-
-Ordonnance sur les aliments pour animaux
-
-916.307
 
 d.
 
@@ -1461,7 +1484,7 @@ la consignation des directives et des mesures visées aux let. a à e.
 3 L’office a un droit de regard sur toutes les mesures prises en matière d’assurance
 
 qualité.
-Art. 21a96
+Art. 21a98
 
 Obligations d’informer et de tenir un registre
 
@@ -1470,7 +1493,7 @@ Obligations d’informer et de tenir un registre
 importe ou qui met en circulation des matières premières, des agents conservateurs
 d’ensilage, des aliments diététiques, des additifs ou des aliments composés consistant en organismes génétiquement modifiés ou contenant de tels organismes ou
 encore des matières premières, des agents conservateurs d’ensilage, des aliments
-diététiques ou des aliments composés ayant été produits à partir d’organismes génétiquement modifiés, doit au moment de la mise en circulation:97
+diététiques ou des aliments composés ayant été produits à partir d’organismes génétiquement modifiés, doit au moment de la mise en circulation:99
 a.
 
 informer l’acquéreur, par écrit, que le produit contient des organismes génétiquement modifiés, consiste en de tels organismes ou a été fabriqué à partir
@@ -1487,37 +1510,31 @@ transmises à l’acquéreur par écrit.
 3 Toute personne ou producteur soumis à l’enregistrement obligatoire qui importe ou
 
 qui met en circulation des aliments pour animaux consistant en organismes génétiquement modifiés, contenant de tels organismes ou ayant été produits à partir de
-ceux-ci, a l’obligation de tenir un registre conformément à l’art. 20d.98
-4 Les indications visées aux al. 1 à 3 doivent être conservées pendant au moins cinq
-
-ans et remises, sur demande, à l’office.99
-5 Les obligations figurant dans le présent article ne s’appliquent pas aux aliments
-
-pour animaux qui ne sont pas touchés par la déclaration obligatoire en vertu de
-l’art. 23, al. 2.100
-
-96
+ceux-ci, a l’obligation de tenir un registre conformément à l’art. 20d.100
+98
 
 Introduit par le ch. I de l’O du 16 oct. 2002 (RO 2002 4065). Nouvelle teneur selon
 le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005 (RO 2005 973).
-97
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3655).
-98
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3655).
 99
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
 (RO 2008 3655).
-100 Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5555).
+100 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3655).
 
 21
 
 916.307
-Art. 21b101
 
 Agriculture
+
+4 Les indications visées aux al. 1 à 3 doivent être conservées pendant au moins cinq
+
+ans et remises, sur demande, à l’office.101
+5 Les obligations figurant dans le présent article ne s’appliquent pas aux aliments
+
+pour animaux qui ne sont pas touchés par la déclaration obligatoire en vertu de
+l’art. 23, al. 2.102
+Art. 21b103
 
 Aliments pour animaux contenant des traces d’organismes
 génétiquement modifiés
@@ -1541,16 +1558,26 @@ c.
 si ces organismes génétiquement modifiés peuvent être mis en circulation
 conformément au règlement 1829/2003 du Parlement européen et du Conseil
 du 22 septembre 2003 concernant les denrées alimentaires et les aliments
-pour animaux génétiquement modifiés102, si des traces de ces organismes
+pour animaux génétiquement modifiés104, si des traces de ces organismes
 génétiquement modifiés sont tolérées dans la CE, ou si ces organismes sont
 tolérés conformément à l’art. 23 de l’ordonnance du 23 novembre 2005 sur
-les denrées alimentaires et les objets usuels (ODAlOUs)103.
+les denrées alimentaires et les objets usuels (ODAlOUs)105.
 
 2 Lorsqu’un
 
 lot de matière première importée présente des traces fortuites
 d’organismes génétiquement modifiés non homologués autres que ceux mentionnés
 à l’al. 1, l’office peut autoriser exceptionnellement, sur demande, la mise en circulation d’aliments pour animaux contenant ces traces à condition que:
+
+101
+102
+103
+104
+
+105
+
+22
+
 a.
 
 le taux de contamination n’excède pas 0,5 %;
@@ -1569,7 +1596,22 @@ d.
 le demandeur peut exclure par des mesures appropriées toute contamination
 de denrées alimentaires; et
 
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3655).
+Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5555).
+Introduit par le ch. I de l’O du 26 janv. 2005 (RO 2005 973). Nouvelle teneur selon le
+ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008 (RO 2008 3655).
+JO no L 268 du 18.10.2003, p. 1; modifié en dernier lieu par le règlement (CE)
+no 298/2008 du Parlement européen et du Conseil du 11 mars 2008, JO no L 97 du
+9.4.2008, p. 64.
+RS 817.02
+
+Ordonnance sur les aliments pour animaux
+
 e.
+
+916.307
 
 le demandeur fournit les informations permettant de vérifier si les conditions
 visées aux let. a à d sont remplies.
@@ -1577,19 +1619,6 @@ visées aux let. a à d sont remplies.
 3 L’office décide des dispositions concernant le traitement des traces d’organismes
 
 génétiquement modifiés dont l’homologation en Suisse a été radiée.
-
-101
-
-Introduit par le ch. I de l’O du 26 janv. 2005 (RO 2005 973). Nouvelle teneur selon le
-ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008 (RO 2008 3655).
-102 JO no L 268 du 18.10.2003, p. 1; modifié en dernier lieu par le règlement (CE)
-no 298/2008 du Parlement européen et du Conseil du 11 mars 2008, JO no L 97 du
-9.4.2008, p. 64.
-103 RS 817.02
-
-22
-
-Ordonnance sur les aliments pour animaux
 
 Chapitre 4
 
@@ -1599,8 +1628,6 @@ Art. 22
 
 Prescriptions générales en matière de désignation
 
-916.307
-
 1 La désignation et l’emballage des aliments pour animaux ne doivent porter aucune
 
 indication inexacte ou incomplète. On ne passera pas sous silence des faits qui
@@ -1608,7 +1635,7 @@ pourraient tromper les acheteurs quant à la nature et au type de la composition
 aux possibilités d’utilisation d’un aliment pour animaux. La désignation et
 l’emballage ne doivent pas attribuer à l’aliment des effets ou des propriétés qu’il ne
 posséderait pas ni suggérer qu’il possède des caractéristiques particulières alors que
-tous les aliments similaires ont les mêmes caractéristiques. La publicité et la présentation des aliments pour animaux sont soumises aux mêmes règles.104
+tous les aliments similaires ont les mêmes caractéristiques. La publicité et la présentation des aliments pour animaux sont soumises aux mêmes règles.106
 2 Les indications ci-après doivent figurer au moins sur les emballages ou sur les
 
 étiquettes fixées à ceux-ci, sur les documents d’accompagnement lorsqu’il s’agit de
@@ -1633,12 +1660,12 @@ et les conditions liées à sa consommation, sauf pour les matières premières;
 e.
 
 la désignation du lot, ou toute autre indication assurant la traçabilité de la
-matière première.105
+matière première.107
 
 2bis Si un lot fait l’objet d’un fractionnement au cours de sa mise en circulation, les
 indications mentionnées sur le lot initial en vertu de l’al. 2 doivent être reprises sur
 l’emballage, sur le récipient ou dans le document d’accompagnement de chacune des
-fractions du lot et faire référence au lot initial.106
+fractions du lot et faire référence au lot initial.108
 3 Les données au sens de cet article doivent être bien lisibles, indélébiles et rédigées
 
 dans au moins une langue officielle.
@@ -1646,19 +1673,19 @@ dans au moins une langue officielle.
 
 différentes catégories d’aliments pour animaux.
 
-104
+106
 
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
 (RO 2008 3655).
-105 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+107 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
 (RO 2008 3655).
-106 Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+108 Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
 (RO 2008 3655).
 
 23
 
 916.307
-Art. 23107
+Art. 23109
 
 Agriculture
 
@@ -1668,7 +1695,7 @@ dans les aliments pour animaux
 1 Les matières premières, les agents conservateurs d’ensilage, les aliments diététi-
 
 ques et les aliments composés qui consistent en organismes génétiquement modifiés,
-qui contiennent de tels organismes ou qui ont été produits à partir de ceux-ci, doivent porter sur l’étiquette la mention «produit à partir de X génétiquement modifié».108
+qui contiennent de tels organismes ou qui ont été produits à partir de ceux-ci, doivent porter sur l’étiquette la mention «produit à partir de X génétiquement modifié».110
 2 Ne sont pas soumis à cette obligation les matières premières, les agents conserva-
 
 teurs d’ensilage et les aliments diététiques qui contiennent fortuitement des organismes génétiquement modifiés homologués, ou qui ont été produits à partir de tels
@@ -1680,7 +1707,7 @@ si le pourcentage de ces organismes ne dépasse pas 0,9 % en masse, et
 b.
 
 s’il peut être prouvé que des mesures appropriées ont été prises visant à
-empêcher la présence d’impuretés indésirables.109
+empêcher la présence d’impuretés indésirables.111
 
 3 Les additifs qui consistent en organismes génétiquement modifiés ou qui contien-
 
@@ -1690,8 +1717,8 @@ nent de tels organismes doivent être désignés conformément aux al. 1 et 2.
 obligatoire selon l’al. 1, ce composant doit être déclaré en conséquence.
 
 Chapitre 4a
-Dispositions concernant l’utilisation d’aliments pour animaux110
-Art. 23a111
+Dispositions concernant l’utilisation d’aliments pour animaux112
+Art. 23a113
 
 Interdiction d’utilisation
 
@@ -1703,11 +1730,11 @@ aliments pour animaux.
 l’art. 8, il peut interdire avec effet immédiat l’utilisation du produit concerné s’il y a
 lieu de s’attendre à des effets secondaires aux conséquences graves.
 
-107
-108
 109
 110
 111
+112
+113
 
 24
 
@@ -1724,7 +1751,7 @@ Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 
 
 Ordonnance sur les aliments pour animaux
 
-Art. 23b112
+Art. 23b114
 
 916.307
 
@@ -1746,7 +1773,7 @@ b.
 
 à l’utilisation d’aliments pour animaux.
 
-Art. 23c113
+Art. 23c115
 
 Autorisation limitée à des fins scientifiques
 
@@ -1774,21 +1801,21 @@ analyses.
 
 pour animaux et, au-dessous des teneurs maximales, des seuils d’intervention; il peut
 déterminer également les véhicules et récipients dans lesquels des aliments pour
-animaux ne doivent pas être transportés.114
+animaux ne doivent pas être transportés.116
 
-112
+114
 
 Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5555).
-113 Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+115 Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
 (RO 2008 3655).
-114 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+116 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
 (RO 2008 3655).
 
 25
 
 916.307
-Art. 25115
+Art. 25117
 
 Agriculture
 
@@ -1810,26 +1837,26 @@ ou d’une personne le justifie, aux frais de l’entreprise ou de la personne q
 fabrique, importe, réemballe, transforme ou conditionne les aliments pour animaux.
 5 L’office publie la liste des producteurs et des intermédiaires agréés et enregis-
 
-trés.116
+trés.118
 6 L’office peut, après consultation des offices concernés, fixer provisoirement des
 
 teneurs maximales en substances indésirables dans les aliments pour animaux. Il
 présente ensuite la proposition d’adaptation de l’annexe 10 au département.
 7 Il peut adapter les annexes de l’ordonnance du 10 juin 1999 sur le Livre des
 
-aliments pour animaux117 au droit européen modifié, lorsque les modifications sont
-de portée limitée.118
-Art. 25a119
+aliments pour animaux119 au droit européen modifié, lorsque les modifications sont
+de portée limitée.120
+Art. 25a121
 
 Exigences relatives aux contrôles
 
 1 Lors de l’exécution de la présente ordonnance, l’office veille notamment:
 
-115
-116
 117
 118
 119
+120
+121
 
 26
 
@@ -1886,14 +1913,14 @@ officiels de manière efficace et effective.
 prend les mesures appropriées à la lumière de leurs résultats pour s’assurer que les
 objectifs fixés par la présente ordonnance sont atteints. Ces audits font l’objet d’un
 examen indépendant et sont exécutés de manière transparente.
-Art. 25b120
+Art. 25b122
 
 Exigences relatives aux laboratoires
 
 Les laboratoires chargés de l’analyse officielle des aliments pour animaux doivent
 être accrédités et exercer leurs activités conformément à la norme européenne EN
 ISO/CEI 17025 «Prescriptions générales concernant la compétence des laboratoires
-d’étalonnage et d’essais»121.
+d’étalonnage et d’essais»123.
 Art. 26
 
 Collaboration entre autorités
@@ -1902,19 +1929,19 @@ Collaboration entre autorités
 2 S’agissant de l’application des dispositions relatives aux aliments pour animaux
 
 consistant en des organismes génétiquement modifiés ou contenant de tels organismes, l’office dirige et coordonne la procédure en y associant l’Office fédéral de
-l’environnement (OFEV)122 et l’Office fédéral de la santé publique (OFSP). L’office
-émet ses décisions en accord avec l’OFEV et l’OFSP.123
+l’environnement (OFEV)124 et l’Office fédéral de la santé publique (OFSP). L’office
+émet ses décisions en accord avec l’OFEV et l’OFSP.125
 
-120
+122
 
 Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5555).
-121 Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
+123 Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
 Bürglistrasse 29, 8400 Winterthour; (www.snv.ch); téléphone: 052 224 54 82,
 télécopie: 052 224 54 74, courriel: verkauf@snv.ch.
-122 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
+124 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
-123 Abrogé par le ch. I de l’O du 26 janv. 2005 (RO 2005 973). Nouvelle teneur selon
+125 Abrogé par le ch. I de l’O du 26 janv. 2005 (RO 2005 973). Nouvelle teneur selon
 le ch. II 19 de l’O du 18 mai 2005 sur l’abrogation et la modification du droit en
 vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le 1er août 2005
 (RO 2005 2695).
@@ -1929,13 +1956,13 @@ Agriculture
 
 autres que ceux visés à l’al. 1, la collaboration de l’OFEV est régie par les art. 62a et
 62b de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration124.125
+l’administration126.127
 Art. 27
 
-Consultation de l’Institut suisse des produits thérapeutiques126
+Consultation de l’Institut suisse des produits thérapeutiques128
 
 Dans le domaine des additifs définis à l’art. 2, al. 1, let. d, en particulier des coccidiostatiques, des histomonostatiques et des probiotiques, l’institut doit être entendu à
-titre consultatif:127
+titre consultatif:129
 a.
 
 à propos des questions fondamentales touchant aux conditions liées à l’octroi
@@ -1946,14 +1973,14 @@ b.
 à propos des questions portant sur la délimitation entre de tels additifs et les
 substances médicamenteuses.
 
-Art. 27a128
+Art. 27a130
 
 Coopération avec des organismes de contrôle
 
 1 L’office peut déléguer les contrôles prévus par la présente ordonnance à des orga-
 
 nismes de contrôle accrédités conformément à la norme européenne ISO/IEC 17020
-«Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection»129 ou à toute autre norme ayant un rapport plus étroit avec les
+«Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection»131 ou à toute autre norme ayant un rapport plus étroit avec les
 tâches déléguées en question.
 2 Il veille à ce que ces organismes:
 
@@ -1971,13 +1998,13 @@ transmettent de manière adéquate les résultats de ces contrôles.
 
 ves aux organismes et aux contrôles.
 
-124
-125
-
 126
 127
+
 128
 129
+130
+131
 
 28
 
@@ -2005,14 +2032,14 @@ audit ou d’une inspection qu’ils ne s’acquittent pas correctement des tâc
 ont été déléguées, la délégation peut être retirée. Le cas échéant, la délégation est
 retirée sans délai si l’organisme de contrôle ne prend pas en temps utile des mesures
 correctives adéquates.
-Art. 28130
+Art. 28132
 
 Statistique de commercialisation
 
 Sur demande de l’office, toute maison ou personne fabriquant, mettant en circulation
 ou important des aliments pour animaux est tenue de fournir des renseignements sur
 les quantités d’aliments pour animaux mises en circulation.
-Art. 28a131
+Art. 28a133
 
 Traitement confidentiel des données
 
@@ -2066,11 +2093,11 @@ h.
 les méthodes d’analyse permettant de déterminer le risque d’exposition pour
 l’être humain et le risque de dispersion dans l’environnement.
 
-130
+132
 
 Nouvelle teneur selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4065).
-131 Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+133 Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
 (RO 2008 3655).
 
 29
@@ -2092,8 +2119,8 @@ Art. 29
 Abrogation du droit en vigueur
 
 L’ordonnance du 26 janvier 1994 sur la production et la mise dans le commerce des
-aliments pour animaux132 est abrogée.
-Art. 30133
+aliments pour animaux134 est abrogée.
+Art. 30135
 
 Dispositions transitoires relatives à la modification du
 23 novembre 2005
@@ -2106,20 +2133,20 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1999.
 
-Disposition finale de la modification du 26 janvier 2005134
-Disposition transitoire de la modification du 25 juin 2008135
+Disposition finale de la modification du 26 janvier 2005136
+Disposition transitoire de la modification du 25 juin 2008137
 Les aliments pour animaux peuvent être mis en circulation aux conditions prévues
 par l’ancien droit jusqu’au 31 décembre 2008 et affouragés jusqu’à la date de
 péremption, mais au plus tard jusqu’au 31 mai 2009.
 
-132
-133
+134
+135
 
 [RO 1994 708, 1999 303 ch. I 18]
 Abrogé par le ch. I de l’O du 16 oct. 2002 (RO 2002 4065). Nouvelle teneur selon le
 ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5555).
-134 RO 2005 973. Abrogée par le ch. IV 70 de l’O du 22 août 2007 relative à la mise à jour
+136 RO 2005 973. Abrogée par le ch. IV 70 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-135 RO 2008 3655
+137 RO 2008 3655
 
 30
