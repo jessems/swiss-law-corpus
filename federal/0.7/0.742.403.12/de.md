@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Übereinkommen über den internationalen Eisenbahnverkehr in der Fassung des Änderungsprotokolls vom 3. Juni 1999 (COTIF) (mit Prot. und Anhängen)"
 lang: "de"
-version: "2011-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20110505/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20110505-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 20011
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Mai 2002
 Für die Schweiz in Kraft getreten am 1. Juli 2006
 
-(Stand am 5. Mai 2011)
+(Stand am 1. Juli 2011)
 
 In Anwendung der Artikel 6 und 19 § 2 des Übereinkommens über den internationalen Eisenbahnverkehr, unterzeichnet in Bern am 9. Mai 19802, im Folgenden
 «COTIF 1980» genannt, wurde vom 26. Mai bis 3. Juni 1999 in Vilnius die fünfte
@@ -126,7 +126,7 @@ beim vorläufigen Depositar beitreten.
 
 SR 0.111
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -237,7 +237,7 @@ Anwendung.
 
 4
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 7
 
@@ -304,7 +304,7 @@ einheitliche Rechtsordnungen für folgende Rechtsbereiche aufstellen:
 einzigen Vertrages sind;
 2. Vertrag über die Verwendung von Wagen als Beförderungsmittel im internationalen Eisenbahnverkehr;
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 3.
 4.
@@ -430,7 +430,7 @@ b)
 die «Einheitlichen Rechtsvorschriften für den Vertrag über die internationale
 Eisenbahnbeförderung von Gütern (CIM)», Anhang B zum Übereinkommen,
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -538,7 +538,7 @@ Mitteilungen zur Kenntnis.
 
 SR 0.979.1
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 11
 
@@ -679,7 +679,7 @@ k)
 
 beschliesst, die Durchführung der Rechnungsprüfung einem anderen Mitgliedstaat als dem Sitzstaat anzuvertrauen (Art. 27 § 1);
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 l)
 
@@ -809,7 +809,7 @@ k)
 stimmt der Übernahme von Verwaltungsaufgaben durch die Organisation zu
 (Art. 4 § 3) und setzt die besonderen Beiträge fest, die der betreffende Mitgliedstaat zu entrichten hat;
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 l)
 
@@ -930,7 +930,7 @@ einsetzen.
 § 10 Die Ausschüsse geben sich eine Geschäftsordnung.
 16
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 17
 
@@ -1065,7 +1065,7 @@ i)
 die Finanzen der Organisation im Rahmen des genehmigten Voranschlages
 zu führen;
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -1182,7 +1182,7 @@ Linien zur See und auf Binnengewässern wird nur die Hälfte ihrer Längen berec
 
 20
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -1285,7 +1285,7 @@ Buchungsbelegen und sonstigen Informationen, die er als notwendig erachtet.
 erscheint, damit dieser die nötigen Massnahmen ergreifen kann.
 § 6 Der Rechnungsprüfer legt eine Bestätigung über die Finanzausweise mit folgendem Wortlaut vor und unterschreibt sie: «Ich habe die Finanzausweise der Orga22
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -1388,7 +1388,7 @@ unterbreitet werden. Die Parteien bestimmen die Zusammensetzung des Schiedsgeric
 § 2 Andere Streitigkeiten über die Auslegung oder Anwendung dieses Übereinkommens oder anderer gemäss Artikel 2 § 2 im Rahmen der Organisation ausgearbeiteter Übereinkommen können, wenn sie nicht gütlich beigelegt oder der Entscheidung der ordentlichen Gerichte unterbreitet worden sind, im Einverständnis der
 24
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -1498,7 +1498,7 @@ Anhänge zum Übereinkommen steht. In diesem Fall sowie in den Fällen der §§ 
 6, jeweils zweiter Satz, ist die Generalversammlung auch für die Entscheidung über
 26
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -1603,7 +1603,7 @@ sechsten Monats nach dem Monat in Kraft, in dem der Generalsekretär sie den
 Mitgliedstaaten mitgeteilt hat.
 28
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -1704,7 +1704,7 @@ assoziiertes Mitglied der Organisation werden. Artikel 37 §§ 2 bis 5 findet en
 
 30
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -1795,7 +1795,7 @@ Mitgliedstaaten erarbeitet.
 
 32
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -1907,7 +1907,7 @@ Immunität von der Gerichtsbarkeit, auch nach Beendigung ihres Auftrages,
 hinsichtlich der von ihnen bei der Wahrnehmung ihrer Aufgaben vorgenommenen Handlungen, einschliesslich ihrer mündlichen und schriftlichen Äusserungen; diese Immunität gilt jedoch nicht im Falle von Schäden auf Grund
 eines Unfalles, der durch ein einem Vertreter eines Mitgliedstaates gehörendes oder von ihm geführtes Kraftfahrzeug oder sonstiges Fahrzeug verur-
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -2042,7 +2042,7 @@ c)
 der Generalsekretär für die übrigen Bediensteten der Organisation und für
 die von der Organisation berufenen Sachverständigen.
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 12
 
@@ -2122,7 +2122,7 @@ anschliessen. Hat ein Staat einen solchen Vorbehalt eingelegt, so gelten diese E
 
 38
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -2226,7 +2226,7 @@ für den Abschluss und den Inhalt des Beförderungsvertrages.
 
 40
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 7
 
@@ -2343,7 +2343,7 @@ gemäss der Ordnung für die internationale Eisenbahnbeförderung gefährlicher 
 
 42
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 13
 
@@ -2454,7 +2454,7 @@ b)
 
 den Bestimmungsort.
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 21
 
@@ -2556,7 +2556,7 @@ Haftungsgrund
 durch einen Unfall im Zusammenhang mit dem Eisenbahnbetrieb während seines
 46
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -2659,7 +2659,7 @@ befördert werden, haftet der Beförderer gemäss diesen Einheitlichen Rechtsvor
 
 48
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -2771,7 +2771,7 @@ entstanden ist. Der Berechtigte hat jedoch das Recht nachzuweisen, dass der Scha
 
 50
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 38
 
@@ -2870,7 +2870,7 @@ b)
 wenn nur ein Teil des Reisegepäcks durch die Beschädigung entwertet ist,
 den Betrag, der bei Verlust des entwerteten Teiles zu zahlen wäre.
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 43
 
@@ -2970,7 +2970,7 @@ am Ort der Zahlung der Entschädigung umzurechnen.
 
 54
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -3065,7 +3065,7 @@ Feststellung erfolgt.
 
 56
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 55
 
@@ -3172,7 +3172,7 @@ Erlöschen der Ansprüche bei Beförderung von Reisegepäck
 gegen den Beförderer aus dem Beförderungsvertrag bei teilweisem Verlust, Beschädigung oder verspäteter Auslieferung erloschen.
 58
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -3297,7 +3297,7 @@ Beförderungspreis aufgeteilt.
 
 60
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 63
 
@@ -3371,7 +3371,7 @@ genau bezeichnet sein und an eine Eisenbahninfrastruktur eines Mitgliedstaates
 
 62
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -3471,7 +3471,7 @@ geeigneter Weise zu bescheinigen und das Doppel dem Absender zu übergeben.
 Ladung eines einzigen Wagens zum Gegenstand haben.
 64
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -3625,7 +3625,7 @@ infolge dieser Unterlassung entstehen.
 
 66
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 9
 
@@ -3724,7 +3724,7 @@ entstehenden Schäden, es sei denn, dass den Beförderer ein Verschulden trifft.
 
 68
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -3846,7 +3846,7 @@ Ist der Verlust des Gutes festgestellt oder ist das Gut innerhalb der in Artikel
 
 70
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -3961,7 +3961,7 @@ ihm im Interesse des Verfügungsberechtigten die vorteilhaftesten zu sein schein
 
 72
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 21
 
@@ -4065,7 +4065,7 @@ Fehlen oder Mängel der Verpackung bei Gütern, die ihrer Natur nach bei
 fehlender oder mangelhafter Verpackung Verlusten oder Beschädigungen
 ausgesetzt sind;
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -4169,7 +4169,7 @@ sofern sie bei direkter Aufgabe vom ursprünglichen Versandort bis zum Ort der
 endgültigen Ablieferung anzuwenden gewesen wären.
 76
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -4273,7 +4273,7 @@ Fall des Verlustes zu zahlen wäre.
 
 78
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -4378,7 +4378,7 @@ Beförderers stehenden Personen beruht.
 Linien gemäss Artikel 24 § 1 des Übereinkommens eingetragen sind, so müssen für
 80
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -4482,7 +4482,7 @@ der Empfänger von dem Zeitpunkt an, in dem er
 3. die ihm gemäss Artikel 17 § 3 oder Artikel 18 § 3 zustehenden Rechte
 geltend gemacht hat.
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -4593,7 +4593,7 @@ Unterlassung zurückzuführen ist, die entweder in der Absicht, einen solchen
 Schaden herbeizuführen, oder leichtfertig und in dem Bewusstsein begangen
 wurde, dass ein solcher Schaden mit Wahrscheinlichkeit eintreten werde.
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -4708,7 +4708,7 @@ erlischt das Rückgriffsrecht gegen die nicht belangten Beförderer.
 befasst ist, zu entscheiden.
 86
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -4733,28 +4733,33 @@ Artikeln 49 und 50 abweichen.
 Eisenbahnen
 
 Ordnung
-für die internationale Eisenbahnbeförderung
-gefährlicher Güter
-(RID – Anhang C zum Übereinkommen)
+für die internationale Eisenbahnbeförderung gefährlicher Güter
+(RID ‒ Anhang C zum Übereinkommen)6
 
 Art. 1
 
 Anwendungsbereich
 
-§ 1 Diese Ordnung gilt für
+§ 1 Diese Ordnung gilt für:
 a)
 
 die internationale Beförderung gefährlicher Güter auf der Schiene auf dem
-Gebiet der Mitgliedstaaten,
+Gebiet der RID-Vertragsstaaten;
 
 b)
 
 die Schienenbeförderung ergänzende Beförderungen, auf die die Einheitlichen Rechtsvorschriften CIM anzuwenden sind, vorbehaltlich der für Beförderungen mit einem anderen Verkehrsträger geltenden internationalen
-Vorschriften,
+Vorschriften;
 
 einschliesslich der in der Anlage zu dieser Ordnung erfassten Tätigkeiten.
 § 2 Gefährliche Güter, deren Beförderung gemäss der Anlage ausgeschlossen ist,
 dürfen im internationalen Verkehr nicht befördert werden.
+Art. 1bis
+
+Begriffsbestimmungen
+
+Für Zwecke dieser Ordnung und ihrer Anlage bezeichnet der Ausdruck «RIDVertragsstaat» jeden Mitgliedstaat der Organisation, der zu dieser Ordnung keine
+Erklärung gemäss Artikel 42 § 1 erster Satz des Übereinkommens abgegeben hat.
 Art. 2
 
 Freistellungen
@@ -4766,28 +4771,31 @@ Art. 3
 
 Einschränkungen
 
-Jeder Mitgliedstaat behält das Recht, die internationale Beförderung gefährlicher
-Güter auf seinem Gebiet aus anderen Gründen als denen der Sicherheit während der
-Beförderung zu regeln oder zu verbieten.
+Jeder RID-Vertragsstaat behält das Recht, die internationale Beförderung gefährlicher Güter auf seinem Gebiet aus anderen Gründen als denen der Sicherheit während der Beförderung zu regeln oder zu verbieten.
+
+6
+
+88
+
+Fassung gemäss Beschlüssen des Ausschusses vom 20. Nov. 2009 und 20. Mai 2010, in
+Kraft seit 1. Jan. 2011 (AS 2011 2345).
+
+Änd. des COTIF. Prot. von 1999
+
 Art. 4
+
+0.742.403.12
 
 Andere Vorschriften
 
 Die Beförderungen, für die diese Ordnung gilt, unterliegen im Übrigen den allgemeinen nationalen oder internationalen Vorschriften über die Schienenbeförderung
 von Gütern.
-
-88
-
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
-
 Art. 5
 
-0.742.403.12
+Zugelassene Zugart. Beförderung als Handgepäck, Reisegepäck oder
+in oder auf Fahrzeugen
 
-Zugelassene Zugart. Beförderung als Handgepäck, Reisegepäck
-oder in Kraftfahrzeugen
-
-§ 1 Gefährliche Güter dürfen nur in Güterzügen befördert werden, ausgenommen
+§ 1 Gefährliche Güter dürfen nur in Güterzügen befördert werden, ausgenommen:
 a)
 
 gefährliche Güter, die gemäss der Anlage mit ihren jeweiligen Höchstmengen und unter besonderen Bedingungen zur Beförderung in anderen als
@@ -4795,26 +4803,26 @@ Güterzügen zugelassen sind;
 
 b)
 
-gefährliche Güter, die als Handgepäck, Reisegepäck oder in oder auf Kraftfahrzeugen gemäss Artikel 12 der Einheitlichen Rechtsvorschriften CIV unter Beachtung der besonderen Bedingungen der Anlage befördert werden.
+gefährliche Güter, die als Handgepäck, Reisegepäck oder in oder auf Fahrzeugen im Sinne von Artikel 12 der Einheitlichen Rechtsvorschriften CIV
+unter Beachtung der besonderen Bedingungen der Anlage befördert werden.
 
-§ 2 Der Reisende darf gefährliche Güter nicht als Handgepäck mitführen sowie als
-Reisegepäck oder in Kraftfahrzeugen zur Beförderung aufgeben, wenn sie den
-besonderen Bedingungen der Anlage nicht entsprechen.
+§ 2 Gefährliche Güter dürfen als Handgepäck nur mitgeführt sowie als Reisegepäck
+oder in oder auf Fahrzeugen zur Beförderung aufgegeben oder befördert werden,
+wenn sie den besonderen Bedingungen der Anlage entsprechen.
 Art. 6
 
-Anlage
+Anlage7
 
 Die Anlage ist Bestandteil dieser Ordnung.
 Die Anlage erhält die Fassung, die der Fachausschuss für die Beförderung gefährlicher Güter gemäss Artikel 19 § 4 des Übereinkommens über den internationalen
 Eisenbahnverkehr (COTIF) vom 9. Mai 1980 im Zeitpunkt des Inkrafttretens des
 Protokolls vom 3. Juni 1999 zur Änderung dieses Übereinkommens beschlossen
-haben wird.6
+haben wird.
 
-6
+7
 
-Das RID und seine Änderungen sind in der AS nicht veröffentlicht. Separatdrucke mit
-Einschluss der genannten Änderungen können beim Bundesamt für Bauten und Logistik,
-Verkauf Bundespublikationen, 3003 Bern bezogen werden (siehe AS 2009 1809).
+Die Anlage und ihre Änderungen werden weder in der AS noch in der SR veröffentlicht.
+Das RID mit Einschluss der Anlage ist auf der Internetseite der Zwischenstaatliche Organisation für den internationalen Eisenbahnverkehr (OTIF): http://www.otif.org/ einsehbar.
 
 89
 
@@ -4889,7 +4897,7 @@ elektronischen Identifikation angebracht werden.
 
 90
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 4
 
@@ -4987,7 +4995,7 @@ den Wagen als Beförderungsmittel verwendet, als Personen, deren sich das Eisenb
 
 92
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 10
 
@@ -5092,7 +5100,7 @@ b)
 
 «Betreiber» denjenigen, der eine Eisenbahninfrastruktur bereitstellt;
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -5220,7 +5228,7 @@ der Beförderer sich in Zahlungsverzug befindet, und zwar
 1. für zwei aufeinander folgende Fälligkeitstermine mit einem Betrag, der
 ein monatliches Nutzungsentgelt übersteigt, oder
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 2.
 
@@ -5335,7 +5343,7 @@ zurückzuführen ist,
 nach Lage des Falles gebotenen Sorgfalt nicht vermeiden und dessen
 Folgen nicht abwenden konnte;
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 b)
 
@@ -5444,7 +5452,7 @@ am Ort der Zahlung der Entschädigung umzurechnen.
 jährlich beanspruchen, und zwar vom Tag der Einleitung eines Schlichtungsverfahrens, der Anrufung des in Titel V des Übereinkommens vorgesehenen Schiedsgerichtes oder der Klageerhebung an.
 100
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 17
 
@@ -5541,7 +5549,7 @@ dem ihm die Klage in dem Verfahren gegen ihn selbst zugestellt worden ist.
 
 102
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -5673,7 +5681,7 @@ Stellen.
 
 104
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 5
 
@@ -5805,7 +5813,7 @@ ersten Tag des zweiten auf die Mitteilung folgenden Monats wirksam.
 
 106
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 10
 
@@ -5814,7 +5822,7 @@ Art. 10
 Ausserkrafttreten der Technischen Einheit
 
 Mit Inkrafttreten der vom Fachausschuss für technische Fragen gemäss Artikel 8 § 3
-beschlossenen Anlagen in allen Vertragsstaaten der Fassung 1938 des Internationalen Übereinkommens über die Technische Einheit im Eisenbahnwesen7, unterzeichnet zu Bern am 21. Oktober 1882, tritt das genannte Übereinkommen ausser
+beschlossenen Anlagen in allen Vertragsstaaten der Fassung 1938 des Internationalen Übereinkommens über die Technische Einheit im Eisenbahnwesen8, unterzeichnet zu Bern am 21. Oktober 1882, tritt das genannte Übereinkommen ausser
 Kraft.
 Art. 11
 
@@ -5823,14 +5831,14 @@ Vorrang der Anlagen
 § 1 Mit Inkrafttreten der vom Fachausschuss für technische Fragen gemäss Artikel
 8 § 3 beschlossenen Anlagen haben die darin enthaltenen technischen Normen und
 einheitlichen technischen Vorschriften im Verhältnis zwischen den Vertragsstaaten
-Vorrang gegenüber den Bestimmungen der Fassung 1938 des Internationalen Übereinkommens über die Technische Einheit im Eisenbahnwesen8, unterzeichnet zu
+Vorrang gegenüber den Bestimmungen der Fassung 1938 des Internationalen Übereinkommens über die Technische Einheit im Eisenbahnwesen9, unterzeichnet zu
 Bern am 21. Oktober 1882.
 § 2 Mit Inkrafttreten der vom Fachausschuss für technische Fragen gemäss Artikel 8 § 3 beschlossenen Anlagen haben diese Einheitlichen Rechtsvorschriften sowie
 die in ihren Anlagen enthaltenen technischen Normen und einheitlichen technischen
 Vorschriften in den Vertragsstaaten Vorrang vor den technischen Regelungen des
 
-7
 8
+9
 
 a)
 
@@ -5883,7 +5891,7 @@ betreffend Güterwagen
 
 108
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 Anlage 4
@@ -5979,7 +5987,7 @@ eigenen Rädern auf Eisenbahnschienen rollt;
 
 110
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -6096,7 +6104,7 @@ die Voraussetzungen für die Anwendung des § 2 oder des § 3 vorliegen. Der Aus
 
 112
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 8
 
@@ -6110,7 +6118,7 @@ Rechtsvorschriften APTU entsprechen.
 § 2 Artikel 7 §§ 2 bis 4 gilt sinngemäss.
 § 3 Die Verpflichtungen der Vertragsstaaten, die sich für sie aus dem Europäischen
 Übereinkommen über die internationalen Haupteisenbahnstrecken (AGC) vom
-31. Mai 19859 und aus dem Europäischen Übereinkommen vom 1. Februar 199110
+31. Mai 198510 und aus dem Europäischen Übereinkommen vom 1. Februar 199111
 über wichtige Strecken und Einrichtungen des internationalen kombinierten Verkehrs (AGTC), deren Vertragspartei sie ebenfalls sind, ergeben, bleiben unberührt.
 Art. 9
 
@@ -6148,8 +6156,8 @@ der Eigentümer des Fahrzeugs.
 Der Antrag kann bei jeder gemäss Artikel 5 zuständigen Behörde eines Vertragsstaates gestellt werden.
 § 3 Ein Antragsteller, der für einzelne Eisenbahnfahrzeuge eine Betriebserlaubnis
 im Verfahren der vereinfachten technischen Zulassung (Artikel 4 § 1 Bst. b)) beantragt, hat seinem Antrag das gemäss Artikel 11 § 2 ausgestellte Zertifikat über die
-Bauartzulassung beizufügen und in geeigneter Weise nachzuweisen, dass die Fahr9
-10
+Bauartzulassung beizufügen und in geeigneter Weise nachzuweisen, dass die Fahr10
+11
 
 In der AS nicht veröffentlicht.
 SR 0.740.81
@@ -6210,7 +6218,7 @@ Landesrecht des Vertragsstaates, in dem ein Antrag auf technische Zulassung gest
 
 114
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 Art. 11
 
@@ -6341,7 +6349,7 @@ werden, dass ihr Zustand die Betriebssicherheit und die Umweltverträglichkeit i
 Einsatzes oder ihrer Verwendung im internationalen Verkehr sowie die öffentliche
 Gesundheit in keiner Weise gefährdet. Zu diesem Zweck müssen Eisenbahnfahr116
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
+Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
@@ -6413,11 +6421,11 @@ Schiedsgericht unterbreitet werden.
 
 118
 
-Änderung des Übereink. über den internationalen Eisenbahnverkehr. Prot.
-
 0.742.403.12
 
-Geltungsbereich am 5. Mai 201111
+Änd. des COTIF. Prot. von 1999
+
+Geltungsbereich am 8. Juli 201112
 Vertragsstaaten
 
 Ratifikation
@@ -6432,6 +6440,7 @@ Bulgarien*
 Dänemark*
 Deutschland*
 Estland*
+Europäische Union
 Finnland*
 Frankreich*
 Griechenland*
@@ -6441,6 +6450,7 @@ Lettland* b
 Liechtenstein
 Litauen*
 Luxemburg*
+Marokko
 Mazedonien
 Monaco
 Montenegroa
@@ -6451,7 +6461,7 @@ Polen
 Portugal*
 Rumänien*
 Russland* a
-Schweiz
+Schweiz*
 Serbienb
 Slowakei*
 Slowenien*
@@ -6470,6 +6480,7 @@ Türkei
 29. September
 5. September
 20. August
+23. Juni
 4. August
 29. Mai
 2. Juni
@@ -6479,6 +6490,7 @@ Türkei
 13. Mai
 10. November
 29. Juni
+28. April
 26. Februar
 11. Juli
 21. Dezember
@@ -6499,7 +6511,7 @@ Türkei
 31. August
 3. April
 
-11
+12
 
 Inkrafttreten
 
@@ -6512,6 +6524,7 @@ Inkrafttreten
 2004
 2003
 2008 B
+2011 B
 2004
 2006
 2008
@@ -6521,6 +6534,7 @@ Inkrafttreten
 2003
 2003
 2006
+2011
 2001 B
 2000 B
 2009 B
@@ -6552,6 +6566,7 @@ Inkrafttreten
 1. Januar
 1. Juli
 1. Juli
+1. Juli
 2. Juni
 1. Juli
 1. Juli
@@ -6559,6 +6574,7 @@ Inkrafttreten
 1. Juli
 1. Juli
 1. Juli
+28. April
 1. Juli
 1. Juli
 1. Juli
@@ -6588,6 +6604,7 @@ Inkrafttreten
 2006
 2006
 2009
+2011
 2006
 2006
 2008
@@ -6597,6 +6614,7 @@ Inkrafttreten
 2006
 2006
 2006
+2011
 2006
 2006
 2010
@@ -6617,7 +6635,7 @@ Inkrafttreten
 2006
 2006
 
-AS 2006 3219, 2007 4405, 2009 73 und 2011 1933.
+AS 2006 3219, 2007 4405, 2009 73, 2011 1933 und 3615.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
 
@@ -6642,11 +6660,6 @@ Vereinigtes Königreich*
 
 *
 
-a
-b
-
-120
-
 Inkrafttreten
 
 2007 B
@@ -6663,6 +6676,62 @@ Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die deutschen,
 französischen und englischen Texte können auf der Interneseite der Zwischenstaatlichen
 Organisation für den Internationalen Eisenbahnverkehr: www.otif.org eingesehen oder bei
-der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Beitritt zum Übereinkommen nach dem 1. Juli 2006.
 Beitritt zum Übereink. zwischen 3. Juni 1999 und dem Inkrafttreten des Prot. 1999.
+
+a
+b
+
+Erklärung der Schweizerischen Eidgenossenschaft in Zusammenhang
+mit dem Beitritt der Europäischen Union zum COTIF
+Abgegeben am 23. Juni 2011
+In Kraft getreten für die Schweiz am 1. Juli 2011
+
+Anlässlich des Beschlusses betreffend den Beitritt der Europäischen Union zum
+COTIF, der am 23. Juni 2011 im Rahmen der 10. Generalversammlung der zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF)
+getroffen wurde, hat die Schweiz die folgende Erklärung abgegeben:
+«Nach Artikel 42 des Übereinkommens vom 9. Mai 198013 über den Internationalen
+Eisenbahnverkehr in der Fassung des Änderungsprotokolls von Vilnius vom 3. Juni
+1999 (COTIF) und nach Artikel 11 der Vereinbarung über den Beitritt der Europäischen Union zum COTIF vom 23. Juni 2011 erklärt die Schweizerische Eidgenossenschaft, dass sie in ihren gegenseitigen Beziehungen mit der Europäischen Union
+und ihren Mitgliedsstaaten sowie mit den Mitgliedsstaaten der Europäischen Freihandelsassoziation (EFTA) die Bestimmungen des COTIF nicht anwenden wird, die
+in Widerspruch stehen würden:
+–
+
+13
+14
+
+120
+
+mit den Rechten und Pflichten, die sich aus dem Abkommen vom 21. Juni
+199914 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Güter- und Personenverkehr auf Schiene und
+Strasse ergeben;
+
+SR 0.742.403.1
+SR 0.740.72
+
+Änd. des COTIF. Prot. von 1999
+
+–
+
+0.742.403.12
+
+mit den dem obenerwähnten Abkommen entsprechenden Rechten und
+Pflichten des Anhangs P des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) in der Fassung
+des Abkommens zur Änderung dieses Übereinkommens vom 21. Juni
+200115;
+
+unbeschadet vom Ziel und Zweck des COTIF, aber auch unbeschadet seiner vollständigen Anwendung auf andere Vertragsparteien dieses Übereinkommens, die
+nicht Mitglied der Europäischen Union oder der EFTA sind.»
+
+15
+
+SR 0.632.31
+
+121
+
+0.742.403.12
+
+122
+
+Eisenbahnen
