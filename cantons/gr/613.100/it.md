@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/44064/it"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/44067/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -28,18 +28,17 @@ rezza e sanità. Essa si trova sotto la direzione del comandante di polizia.
 composizione
 2
 La Polizia cantonale si compone di membri del corpo (agenti), di assistenti alla sicurezza e di impiegati civili.
-Art. 2
+Art. 2 3)
 1
 La Polizia cantonale è articolata in sezioni e in uno stato maggiore. Il Articolazione
 comandante di polizia stabilisce l'attribuzione dei compiti e l'articolazione
 delle sezioni e dello stato maggiore.
 2
-Il Dipartimento autorizza la creazione e la soppressione di sezioni e dello
-stato maggiore.
+Il Dipartimento autorizza la creazione e la soppressione delle sezioni.
 Art. 3
-Il comandante di polizia, il capo sezione suo diretto subalterno e il capo di Direzione
-stato maggiore costituiscono insieme lo stato maggiore di direzione. Esso
-si trova sotto la direzione del comandante di polizia.
+1 4)
+Il comandante di polizia stabilisce uno stato maggiore di direzione Direzione
+quale organo consultivo.
 2
 I due supplenti del comandante di polizia vengono reclutati tra i diretti
 subalterni.
@@ -51,20 +50,25 @@ Il comandante di polizia definisce la struttura territoriale e la competenza Str
 territoriale e
 locale della Polizia cantonale.
 competenza
-
 1) CSC 613.000
 2) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4299; entrato in vigore il
 
 1° gen. 2007
-1.1.2011
+3) Testo e introduzione del cpv. 3 giusta DG del 5 luglio 2011; posti in vigore
+
+retroattivamente al 1° luglio 2011
+4) Testo giusta DG del 5 luglio 2011; posto in vigore retroattivamente al 1° luglio
+
+2011
+1.7.2011
 
 1
 
 613.100
 
 Ordinanza sulla polizia (OPol)
-Il Dipartimento decide in merito alla creazione e alla soppressione di
-posti di polizia o di polizia stradale e di uffici di polizia criminale.
+1)Il Dipartimento decide in merito alla creazione e alla soppressione di
+posti di polizia.
 
 2
 
@@ -77,146 +81,202 @@ devono essere indirizzati al Comando di polizia.
 II.
 Effettivo
 
-Art. 6
-1
-Il Governo stabilisce l’effettivo regolamentare della Polizia cantonale.
-Nel fare questo tiene conto delle esigenze e dei compiti, nonché della loro
-importanza.
-2
-L'effettivo reale non può essere inferiore all'effettivo regolamentare. La
-pianificazione dell'effettivo avviene perciò in considerazione della durata
-di reclutamento e di formazione dei collaboratori.
-Art. 7
-Ai membri del corpo vengono assegnati dei gradi ai quali si orienta di
-regola la classificazione.
-2
-Il Governo determina la struttura gerarchica secondo il rispettivo effettivo regolamentare. Il comandante di polizia può procedere a spostamenti
-nei limiti della struttura gerarchica.
-3
-La supplenza non è vincolata ad un determinato posto.
-4
-Esistono i seguenti gradi:
-a) Quadro superiore
-colonnello, tenente colonnello (ten col), maggiore (mag), capitano
-(cap), primo tenente (I ten), tenente (ten)
-b) Quadro medio
-aiutante sottufficiale (aiut suff), sergente maggiore (sgtm)
-c) Quadro inferiore
-sergente con mansioni speciali (sgt cms), sergente (sgt)
-d) Truppa
-sergente (sgt), caporale con mansioni speciali (cpl cms), caporale
-(cpl), appuntato (app), agente (ag)
-5
-I gradi di truppa ad eccezione del sergente (sgt) non vengono classificati
-nella struttura gerarchica.
+Assegnazione dei
+gradi e
+promozione
+1. In generale
 
-Struttura
-gerarchica
-
-1
-
-Promozione
-
-1
-
-2
+2. Gradi
 
 Effettivo, formazione e promozione
 
-Art. 8
-I presupposti per la promozione sono la capacità, la prestazione e il comportamento di servizio esemplare.
+Art. 6
+1 2)
+Il Governo stabilisce il numero degli impieghi autorizzati della Polizia
+cantonale. Nel fare questo tiene conto delle esigenze e dei compiti, nonché
+della loro importanza.
+2
+... 3)
+Art. 7 4)
+1
+Ai membri del corpo vengono assegnati gradi.
+2
+L'assegnazione dei gradi avviene senza influire sull'attribuzione alle
+classi di funzione conformemente all'articolo 12 dell'ordinanza sul
+personale.
+3
+I presupposti per una promozione sono la capacità, la prestazione,
+l'esperienza e il comportamento di servizio.
+4
+...
+5
+...
+Art. 7a 5)
+Esistono i seguenti gradi:
+a) Gradi di quadro
+colonnello, tenente colonnello (ten col), maggiore (mag), capitano
+(cap), primo tenente (I ten), tenente (ten), aiutante capo (aiut capo),
+1
 
-1.1.2011
+1) Testo giusta DG del 5 luglio 2011; posto in vigore retroattivamente al 1° luglio
+
+2011
+2) Testo giusta DG del 5 luglio 2011; posto in vigore retroattivamente al 1° luglio
+
+2011
+3) Abrogazione giusta DG del 5 luglio 2011; posta in vigore retroattivamente al 1°
+
+luglio 2011
+4) Testo, nonché abrogazione dei capoversi 4 e 5 giusta DG del 5 luglio 2011;
+
+posti in vigore retroattivamente al 1° luglio 2011.
+5) Introduzione giusta DG del 5 luglio 2011; posta in vigore retroattivamente al 1°
+
+luglio 2011
+
+2
+
+1.7.2011
 
 Ordinanza sulla polizia (OPol)
 
 613.100
 
-Per i singoli gradi valgono di regola i seguenti presupposti minimi:
+aiutante sottufficiale (aiut suff), sergente maggiore (sgtm), sergente
+con mansioni speciali (sgt cms)
+b) Gradi di truppa
+sergente (sgt), caporale (cpl), appuntato (app), agente (ag)
+2
+I gradi di quadro sono vincolati a una definizione del posto quale quadro.
+La definizione del posto quale quadro e il relativo grado vengono stabiliti
+dal Dipartimento.
+Art. 8
+1
+3. Truppa 1)
+... 2)
+2 3)
+Per l'ottenimento dei gradi di truppa valgono i presupposti seguenti:
 a) Agente
 Scuola di polizia conclusa con successo con attestato professionale
 federale
 b) Appuntato
-2 anni di servizio
+3 anni di servizio
 c) Caporale
 6 anni di servizio
-d) Caporale con mansioni speciali
-8 anni di servizio
+d) ... 4)
 e) Sergente
 10 anni di servizio, nonché superamento dell'esame di specialista
 nell'ambito della polizia criminale o della polizia stradale. Per
 specialisti può anche venire riconosciuto un esame professionale.
+5)
 3
-Entro due anni dalla nomina deve di regola essere raggiunto il grado di
-funzione.
+...
 4
 L’anno di scuola di polizia non vale quale anno di servizio ai sensi delle
 prescrizioni sulle promozioni.
-2
-
-Art. 9
-Le promozioni vengono decise dal Dipartimento su proposta del coman- Procedura di
-dante di polizia. In un rapporto aggiuntivo l’Ufficio del personale e promozione
-dell'organizzazione prende posizione in merito alle proposte. Normalmente le promozioni avvengono con effetto al 1° luglio.
-Art. 10
+Art. 8a 6)
 1
-Possono essere nominati inquirenti membri del corpo che si Inquirente
-contraddistinguono per buone capacità professionali ed esperienza in
-criminologia e sono quindi in grado di eseguire autonomamente indagini e
-di sbrigare incarichi di polizia giudiziaria, e che hanno superato l'esame.
-2
-A membri del corpo nominati inquirenti dal comandante di polizia, che
-vengono impiegati in questa funzione, viene versata l’indennità forfettaria
-prevista a questo scopo.
+Al momento dell'assunzione di una funzione di quadro conformemente 4. Quadri
+all'articolo 7a avviene la promozione nel rispettivo grado. L'attribuzione
 
-III.
+1) Testo giusta DG del 5 luglio 2011; posto in vigore retroattivamente al 1° luglio
 
-Diritti e doveri dei collaboratori
+2011
+2) Abrogazione giusta DG del 5 luglio 2011; posta in vigore retroattivamente al 1°
 
-Art. 11
-I collaboratori della Polizia cantonale devono comportarsi in modo esem- Comportamento
-plare in servizio e fuori servizio.
-Art. 12
-I collaboratori devono dare seguito a una chiamata anche fuori del loro Continuità del
-servizio
-orario di servizio.
-1.1.2011
+luglio 2011
+3) Testo giusta DG del 5 luglio 2011; posto in vigore retroattivamente al 1° luglio
+
+2011
+4) Abrogazione giusta DG del 5 luglio 2011; posta in vigore retroattivamente al 1°
+
+luglio 2011
+5) Abrogazione giusta DG del 5 luglio 2011; posta in vigore retroattivamente al 1°
+
+luglio 2011
+6) Introduzione giusta DG del 5 luglio 2011; posta in vigore retroattivamente al 1°
+
+luglio 2011
+1.7.2011
 
 3
 
 613.100
 
 Ordinanza sulla polizia (OPol)
+alla rispettiva classe di funzione si conforma alla legislazione sul
+personale.
+2
+I gradi di quadro non sono legati ad anni di servizio o a gradi di truppa
+conformemente all'articolo 8, fatto salvo un esame di specialista.
+3
+L'abbandono di una funzione di quadro implica la perdita dei diritti
+legati al corrispondente grado e alla corrispondente classe di funzione.
+
+Procedura di
+promozione
+
+Inquirente
+
+Art. 9 1)
+Le promozioni vengono decise dal Dipartimento su proposta del
+comandante di polizia.
+Art. 10 2)
+1
+Possono essere nominati inquirenti membri del corpo a partire dal grado
+di caporale che si contraddistinguono per capacità professionali ed
+esperienza in criminologia, caratteristiche che li abilitano a sbrigare
+autonomamente incarichi di polizia giudiziaria, e che hanno superato un
+esame per inquirenti.
+2
+A membri del corpo nominati inquirenti dal comandante di polizia, che
+vengono impiegati in questa funzione, viene versata l'indennità forfettaria
+prevista a questo scopo.
+
+III.
+Comportamento
+
+Continuità del
+servizio
 
 Trasferimenti
 
+Diritti e doveri dei collaboratori
+
+Art. 11
+I collaboratori della Polizia cantonale devono comportarsi in modo esemplare in servizio e fuori servizio.
+Art. 12
+I collaboratori devono dare seguito a una chiamata anche fuori del loro
+orario di servizio.
 Art. 13
 1
 I membri del corpo sono tenuti a lasciarsi trasferire.
 2
 Il comandante di polizia decide in merito ai trasferimenti.
 
-Luogo di
-domicilio e di
-dimora
+1) Testo giusta DG del 5 luglio 2011; posto in vigore retroattivamente al 1° luglio
 
-Distintivo
+2011
+2) Testo giusta DG del 5 luglio 2011; posto in vigore retroattivamente al 1° luglio
 
-Targhetta
-
-Vestiario ed
-equipaggiamento
-
-Decessi
+2011
 
 4
 
+1.7.2011
+
+Ordinanza sulla polizia (OPol)
+
+613.100
+
 Art. 14
-In merito al luogo di domicilio e di dimora decide il comandante della
+In merito al luogo di domicilio e di dimora decide il comandante della Luogo di
+domicilio e di
 polizia sulla base delle esigenze di servizio.
+dimora
 Art. 15
 1
-I membri del corpo ricevono un distintivo che attesta i diritti e i doveri di
+I membri del corpo ricevono un distintivo che attesta i diritti e i doveri di Distintivo
 polizia.
 2
 Il comandante di polizia decide in merito ai tesserini per gli assistenti
@@ -226,15 +286,17 @@ Il distintivo deve essere strutturato in modo tale che il suo detentore
 possa legittimarsi anche solo con il numero di servizio. I relativi
 presupposti vengono stabiliti dal comandante di polizia.
 Art. 16
-I collaboratori in uniforme portano di regola una targhetta. Ne sono
+I collaboratori in uniforme portano di regola una targhetta. Ne sono Targhetta
 escluse le unità speciali.
 Art. 17
 1
-I membri del corpo ricevono armi, equipaggiamento nuovo e di sostituzione adeguati.
-2
-Chi dispone in numero sufficiente di uniformi personali attuali riceve, in
-luogo dei capi di uniforme ai quali avrebbe diritto, una indennità per il
-vestiario pari a circa il 30 percento del prezzo di costo.
+I membri del corpo ricevono armi, equipaggiamento nuovo e di sostitu- Vestiario ed
+equipaggiamento
+zione adeguati.
+2 1)
+Chi dispone in numero sufficiente di uniformi personali attuali riceve,
+in luogo dei capi di uniforme ai quali avrebbe diritto, una indennità per il
+vestiario pari a circa il 30 percento dei costi di acquisto.
 3
 I capi di uniforme e l'arma di servizio possono essere ceduti ai collaboratori che lasciano il corpo di polizia.
 4
@@ -246,37 +308,50 @@ la perdita o il danno si sono verificati durante il normale utilizzo in servizio
 grave.
 Art. 18
 1
-In caso di decessi si tiene, premesso il consenso dei familiari, un funerale
+In caso di decessi si tiene, premesso il consenso dei familiari, un funerale Decessi
 secondo le usanze cantonali della Polizia. Il comandante di polizia
 impartisce le necessarie disposizioni tenendo conto delle regole del protocollo stabilite dal Governo.
-1.1.2011
-
-Ordinanza sulla polizia (OPol)
-
 2
+I costi per i provvedimenti necessari vengono assunti dal Cantone.
+
+1) Testo giusta DG del 5 luglio 2011; posto in vigore retroattivamente al 1° luglio
+
+2011
+1.7.2011
+
+5
 
 613.100
 
-I costi per i provvedimenti necessari vengono assunti dal Cantone.
+Ordinanza sulla polizia (OPol)
 
 IV.
 
 Reclutamento e ammissione nel corpo
 
+Scuola di polizia
+
 Art. 19
-Per la formazione la Polizia cantonale invia gli aspiranti in una scuola di Scuola di polizia
+Per la formazione la Polizia cantonale invia gli aspiranti in una scuola di
 polizia o in una scuola concordataria oppure può svolgere una propria
 scuola di polizia.
+
+Presupposti
+
 Art. 20
-I presupposti per l'ammissione quale aspirante in una scuola di polizia e la Presupposti
+I presupposti per l'ammissione quale aspirante in una scuola di polizia e la
 procedura di reclutamento vengono stabiliti dal Governo.
+
+Rimborso dei
+costi di
+formazione 1)
+
 Art. 21
 1
-Al momento dell'entrata nella scuola di polizia, gli aspiranti devono Obbligo di
-rimborso
+Al momento dell'entrata nella scuola di polizia, gli aspiranti devono
 impegnarsi per iscritto a rimborsare una parte dei costi di formazione.
-2
-L’obbligo di rimborso ammonta in caso di partenza:
+2 2)
+Il rimborso ammonta in caso di partenza:
 durante la scuola di polizia fino alla conclusione del servizio pratico a
 fr.
 5 000.–
@@ -298,41 +373,55 @@ fr.
 3
 Con il completamento del 4° anno di servizio si estingue l’obbligo di
 rimborso.
-4
-Il Dipartimento può autorizzare eccezioni all’obbligo di rimborso, dopo
-aver udito l’Ufficio del personale e dell'organizzazione.
-Art. 22
-I posti vacanti vengono di regola pubblicati internamente al corpo.
+4 3)
+Il Dipartimento può autorizzare eccezioni all'obbligo di rimborso, dopo
+aver udito l'Ufficio del personale.
+Art.
 
-Pubblicazione
+Entrata nel corpo
 
-Art. 23
-Altri candidati possono essere ammessi nel corpo, se dispongono di una Entrata nel corpo
-formazione comparabile con una scuola di polizia e dell'attestato
-professionale federale di agente di polizia o se dispongono di conoscenze
-speciali in un settore specifico.
+22 4)
 
-1.1.2011
+Art. 23 5)
+Candidati non incorporati possono essere ammessi nel corpo, se
+dispongono di una formazione comparabile con una scuola di polizia e
+1) Testo giusta DG del 5 luglio 2011; posto in vigore retroattivamente al 1° luglio
 
-5
+2011
+2) Testo giusta DG del 5 luglio 2011; posto in vigore retroattivamente al 1° luglio
 
-613.100
+2011
+3) Testo giusta DG del 5 luglio 2011; posto in vigore retroattivamente al 1° luglio
 
-Assunzione del
-grado
+2011
+4) Abrogazione giusta DG del 5 luglio 2011; posta in vigore retroattivamente al 1°
+
+luglio 2011
+5) Testo giusta DG del 5 luglio 2011; posto in vigore retroattivamente al 1° luglio
+
+2011
+
+6
+
+1.7.2011
 
 Ordinanza sulla polizia (OPol)
 
+613.100
+
+dell'attestato professionale federale di agente di polizia o se dispongono di
+conoscenze speciali in un settore specifico.
 Art. 24
 1 1)
-I candidati che entrano nel corpo di polizia conformemente all'articolo
-23 possono conservare un grado rivestito finora o in precedenza soltanto
-se rilevano una funzione corrispondente.
+I candidati che entrano nel corpo di polizia conformemente all'articolo Assunzione del
+23 possono conservare un grado rivestito finora o in precedenza soltanto grado
+se sono soddisfatti i corrispondenti presupposti.
 2
 Gli anni di servizio prestati presso altri corpi di polizia possono venire
-computati ai fini della promozione. Un tale computo va fissato nel contratto di lavoro.
+computati ai fini della promozione. Un tale computo va fissato nel
+contratto di lavoro.
 Art. 25
-Prima di essere ammessi al servizio pratico durante la formazione, gli
+Prima di essere ammessi al servizio pratico durante la formazione, gli Promessa solenne
 aspiranti vengono esortati dal comandante di polizia all'adempimento
 coscienzioso dei loro doveri d'ufficio, all'assoluta veridicità in tutte le
 indicazioni di servizio e alla segretezza negli affari di servizio.
@@ -350,124 +439,126 @@ indipendentemente da chi siano gli interessati, assoluta veridicità nelle
 mie indicazioni, rispetto e salvaguardia dei diritti del cittadino, segretezza
 negli affari di servizio e su quanto appreso durante il servizio, nonché
 l'impiego di tutte le mie forze nello svolgimento dei miei compiti.»
-
-Promessa solenne
-
 1
 
-Comunicazione
-
 Art. 26
-La comunicazione ai candidati dopo la nomina avviene da parte del
+La comunicazione ai candidati dopo la nomina avviene da parte del Comunicazione
 comandante di polizia.
 
 V.
-Facoltà di
-impartire
-istruzioni
-
-Assistenti alla
-sicurezza
 
 Competenze
 
 Art. 27
 1
+Facoltà di
 Il Dipartimento fissa il concetto direttivo della Polizia cantonale.
+impartire
 2
-Il comandante di polizia impartisce le necessarie istruzioni di servizio,
+Il comandante di polizia impartisce le necessarie istruzioni di servizio, istruzioni
 segnatamente in merito alla direzione, all'organizzazione, al reclutamento,
 alla formazione e al perfezionamento, alla comunicazione, al comando
 durante gli interventi, nonché al vestiario e all'equipaggiamento.
+
+1) Testo giusta DG del 5 luglio 2011; posto in vigore retroattivamente al 1° luglio
+
+2011
+1.7.2011
+
+7
+
+613.100
+
+Assistenti alla
+sicurezza
+
+Ordinanza sulla polizia (OPol)
+
 Art. 28
 Il comandante di polizia impartisce le necessarie istruzioni di servizio sul
 reclutamento, la formazione e l'assunzione degli assistenti alla sicurezza.
 
-1) Testo giusta DG del 19 giu. 2007; entrato in vigore il 1° lug. 2007
-
-6
-
-1.1.2011
-
-Ordinanza sulla polizia (OPol)
-
-613.100
+Sanzioni e
+competenza
 
 Art. 29
-Dopo aver chiarito i fatti e udito l'interessato, il comandante di polizia può Sanzioni e
-infliggere sanzioni disciplinari in forma di biasimo orale o scritto, oppure competenza
+Dopo aver chiarito i fatti e udito l'interessato, il comandante di polizia può
+infliggere sanzioni disciplinari in forma di biasimo orale o scritto, oppure
 disporre un trasferimento per punizione.
+
+Sostegno di
+polizia
+
 Art. 30
-Il comandante di polizia decide sul sostegno di polizia di al massimo 250 Sostegno di
-giorni-uomo ai sensi dell'articolo 4 capoversi 2 e 3 della legge sulla poli- polizia
-zia 1).
-Art. 31
-Se agenti di polizia prestano sostegno conformemente all'articolo 4 della Sostegno da parte
-forze di polizia
-legge sulla polizia 2), devono sottostare al comando di polizia solo di
+Il comandante di polizia decide sul sostegno di polizia di al massimo 250
+giorni-uomo ai sensi dell'articolo 4 capoversi 2 e 3 della legge sulla polizia 1).
+
+Sostegno da parte
+di forze di polizia
 esterne
+
+Collaborazione di
+polizia con i
+comuni
+
+Misure di polizia
+
+Art. 31
+Se agenti di polizia prestano sostegno conformemente all'articolo 4 della
+legge sulla polizia 2), devono sottostare al comando di polizia solo
 nell'ambito di questo sostegno sul territorio cantonale. In questo caso
 dispongono delle stesse competenze e degli stessi doveri dei collaboratori
 della Polizia cantonale. Dal profilo del diritto del personale e da quello
 assicurativo rimangono sottoposti al loro corpo originario.
 Art. 32
 1
-Il comandante di polizia decide sul sostegno reciproco ai sensi dell'arti- Collaborazione di
-polizia con i
-colo 5 capoversi 1 e 2 della legge sulla polizia 3).
-comuni
+Il comandante di polizia decide sul sostegno reciproco ai sensi dell'articolo 5 capoversi 1 e 2 della legge sulla polizia 3).
 2
 Un rimborso delle spese secondo l'articolo 5 capoverso 1 della legge
 sulla polizia è escluso se esiste un trasferimento permanente di compiti di
 polizia convenuto contrattualmente.
 Art. 33
-Misure di polizia
 L'ufficiale di picchetto decide in merito alle seguenti misure di polizia:
 a) fermo conformemente all'articolo 9 capoverso 4 della legge sulla
 polizia 4),
 b) custodia di polizia conformemente all'articolo 15 della legge sulla
 polizia,
-c) intervento in caso di violenza domestica conformemente all'articolo
-16 della legge sulla polizia,
-d) perquisizione di spazi non pubblici conformemente all'articolo 20
-della legge sulla polizia,
-e) impiego di mezzi tecnici nella sfera segreta conformemente
-all'articolo 22 capoverso 2 della legge sulla polizia;
 
 1) CSC 613.000
 2) CSC 613.000
 3) CSC 613.000
 4) CSC 613.000
 
-1.1.2011
+8
 
-7
-
-613.100
+1.7.2011
 
 Ordinanza sulla polizia (OPol)
 
+c)
+d)
+e)
 f)
 g)
 
-2. Comandante di
-polizia
+613.100
 
-Interrogatori di
-testimoni
-
-Rimborso delle
-spese
-
-1)sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni al di fuori di un procedimento penale;
-2)proroga dell'arresto provvisorio in caso di contravvenzioni,
+1)intervento in caso di violenza domestica conformemente all'articolo
+16 della legge sulla polizia e all'articolo 28b capoverso 4 del Codice
+civile svizzero 2);
+perquisizione di spazi non pubblici conformemente all'articolo 20
+della legge sulla polizia,
+impiego di mezzi tecnici nella sfera segreta conformemente
+all'articolo 22 capoverso 2 della legge sulla polizia;
+3)sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni al di fuori di un procedimento penale;
+4)proroga dell'arresto provvisorio in caso di contravvenzioni,
 conformemente all'articolo 219 capoverso 5 del Codice di diritto
-processuale penale svizzero 3).
+processuale penale svizzero 5).
 
-Art. 33a 4)
-1 5)
-ll comandante di polizia decide in merito alle seguenti misure di
-polizia del concordato sulle misure contro la violenza in occasione di
+Art. 33a 6)
+1 7)
+Il comandante di polizia decide in merito alle seguenti misure di 2. Comandante di
+polizia del concordato sulle misure contro la violenza in occasione di polizia
 manifestazioni sportive:
 a) aree vietate conformemente agli articoli 4 e 5 del concordato;
 b) obbligo di presentarsi alla polizia conformemente agli articoli 6 e 7
@@ -479,75 +570,102 @@ Contro le aree vietate e contro l'obbligo di presentarsi alla polizia può
 essere presentato ricorso amministrativo.
 3
 Contro il fermo preventivo di polizia può essere presentato ricorso giudiziario.
-Art. 33b 6)
-La Polizia cantonale stabilisce quali agenti di polizia possono interrogare
+Art. 33b 8)
+La Polizia cantonale stabilisce quali agenti di polizia possono interrogare Interrogatori di
+testimoni
 dei testimoni su incarico della Procura pubblica.
-Art. 34
-Le tasse per le prestazioni della Polizia cantonale vengono disciplinate in
-un'ordinanza sulle tasse separata 7).
+1) Testo giusta l'art. 4 dell'ordinanza per l'attuazione dell'articolo 28b del CC; CSC
 
-1) Testo giusta numero 6 dell'appendice alla OLACPP, FUC 2010, 4815; entrato in
-
-vigore il 1° gennaio 2011
-2) Introduzione giusta numero 6 dell'appendice alla OLACPP, FUC 2010, 4815;
-
-entrata in vigore il 1° gennaio 2011
-3) RS 312.0
-4) Introduzione giusta DG del 19 giugno 2007; entrata in vigore il 1° luglio 2007
-5) Testo giusta numero 6 dell'appendice alla OLACPP, FUC 2010, 4815; entrato in
+210.150; entrato in vigore il 1° luglio. 2007
+2) RS 210
+3) Testo giusta numero 6 dell'appendice alla OLACPP, FUC 2010, 4815; entrato in
 
 vigore il 1° gennaio 2011
-6) Introduzione giusta numero 6 dell'appendice alla OLACPP, FUC 2010, 4815;
+4) Introduzione giusta numero 6 dell'appendice alla OLACPP, FUC 2010, 4815;
 
 entrata in vigore il 1° gennaio 2011
-7) CSC 613.140
+5) RS 312.0
+6) Introduzione giusta DG del 19 giugno 2007; entrata in vigore il 1° luglio 2007
+7) Testo giusta numero 6 dell'appendice alla OLACPP, FUC 2010, 4815; entrato in
 
-8
+vigore il 1° gennaio 2011
+8) Introduzione giusta numero 6 dell'appendice alla OLACPP, FUC 2010, 4815;
 
-1.1.2011
+entrata in vigore il 1° gennaio 2011
+1.7.2011
 
-Ordinanza sulla polizia (OPol)
-
-VI.
+9
 
 613.100
 
-Compiti dei comuni
+Rimborso delle
+spese
+
+Ordinanza sulla polizia (OPol)
+
+Art. 34
+Le tasse per le prestazioni della Polizia cantonale vengono disciplinate in
+un'ordinanza sulle tasse separata 1).
+
+VI.
+Formazione
+adeguata
+
+Definizione della
+polizia comunale
 
 Art. 35
 1
-Se gli organi di polizia comunale adempiono ai propri compiti in Formazione
-uniforme, devono seguire un corso sulle multe disciplinari presso la Poli- adeguata
-zia cantonale, nonché un corso sulla segnalazione manuale del traffico
+Se gli organi di polizia comunale adempiono ai propri compiti in
+uniforme, devono seguire un corso sulle multe disciplinari presso la Polizia cantonale, nonché un corso sulla segnalazione manuale del traffico
 presso un corpo di polizia comunale più grande.
 2
 Se il servizio si svolge armato, ciò richiede la formazione di agente di
 polizia con attestato professionale federale.
 3
 Fanno stato le stesse disposizioni transitorie valide per l'introduzione
-dell'esame federale di professione. 1)
+dell'esame federale di professione. 2)
 Art. 36
-Gli organi di polizia comunale devono essere definiti come tali e devono Definizione della
-essere chiaramente distinguibili dalla Polizia cantonale per quanto polizia comunale
+Gli organi di polizia comunale devono essere definiti come tali e devono
+essere chiaramente distinguibili dalla Polizia cantonale per quanto
 riguarda la scritta sui veicoli e l'uniforme. Il comandante di polizia decide
 in merito ad eccezioni.
 
 VII.
+Campo
+d'applicazione
+
+Compiti dei comuni
 
 Elaborazione di dati personali
 
 Art. 37
 1
-Le disposizioni di questa sezione valgono per l'elaborazione da parte Campo
-della Polizia cantonale di dati personali, riferiti a un caso o a un tema, nel d'applicazione
+Le disposizioni di questa sezione valgono per l'elaborazione da parte
+della Polizia cantonale di dati personali, riferiti a un caso o a un tema, nel
 caso in cui essa non sia attiva in veste di polizia giudiziaria.
 2
 L'elaborazione di dati di polizia giudiziaria è soggetta alla legge sulla
-giustizia penale 2). Ciò riguarda tutti i dati che vengono rilevati per
+giustizia penale 3). Ciò riguarda tutti i dati che vengono rilevati per
 chiarire un reato.
 3
 Per i dati che vengono elaborati in sistemi della Confederazione, fanno
 stato le disposizioni del diritto federale.
+
+1) CSC 613.140
+2) Art. 30 del regolamento dell'ISP sull'esame professionale per agenti di polizia,
+
+approvato dal DFE
+3) CSC 350.000
+
+10
+
+1.7.2011
+
+Ordinanza sulla polizia (OPol)
+
+613.100
+
 Art. 38
 1
 Per adempiere al mandato conferitole dalla legge, la Polizia cantonale Rilevamento dei
@@ -556,112 +674,86 @@ ufficiali.
 2
 Essa può accettare o richiedere nella procedura di richiamo dati di autorità di polizia, d'azione penale e amministrative estere, federali e
 cantonali.
-
-1) Art. 30 del regolamento dell'ISP sull'esame professionale per agenti di polizia,
-
-approvato dal DFE
-2) CSC 350.000
-
-1.1.2011
-
-9
-
-613.100
-
-Ordinanza sulla polizia (OPol)
 3
 Gli uffici o le autorità cantonali e comunali, nonché privati soggetti
 all'obbligo di notifica possono rendere accessibili, nella procedura di
 richiamo, dati rilevanti per la Polizia cantonale.
-
-Dati riguardo a
-persone pronte
-all’uso della
-violenza
-
 Art. 39
 1
-I dati riguardo a persone pronte all'uso della violenza secondo l'articolo
-28 della legge sulla polizia 1) vengono elaborati se esiste il sospetto di un
+I dati riguardo a persone pronte all'uso della violenza secondo l'articolo Dati riguardo a
+pronte
+28 della legge sulla polizia 1) vengono elaborati se esiste il sospetto di un persone
+all’uso della
+violenza
 reato.
 2
 L'esame della predisposizione alla violenza avviene secondo le vie di
 polizia giudiziaria.
-
-Accesso ai dati
-
 Art. 40
-I collaboratori della Polizia cantonale hanno accesso ai dati nella misura
+I collaboratori della Polizia cantonale hanno accesso ai dati nella misura Accesso ai dati
 in cui ciò è necessario per l'adempimento di compiti di polizia giudiziaria
 o di sicurezza.
-
-Conservazione e
-cancellazione di
-dati
-
 Art. 41
 1
-I dati di polizia di sicurezza devono essere distrutti se entro tre anni non
+I dati di polizia di sicurezza devono essere distrutti se entro tre anni non Conservazione e
+cancellazione di
 vengono acquisite nuove informazioni rilevanti per la sicurezza.
+dati
 2
 I dati di polizia amministrativa non sono soggetti a termini di cancellazione.
-
-Diritto di presa in
-visione
-
-Organizzazione e
-vigilanza
-
 Art. 42
 1
-Chiunque può prendere visione presso la Polizia cantonale dei dati che
-concernono la propria persona. Le restrizioni si conformano alla legge
+Chiunque può prendere visione presso la Polizia cantonale dei dati che Diritto di presa in
+concernono la propria persona. Le restrizioni si conformano alla legge visione
 cantonale sulla protezione dei dati 2).
 2
 Se sono salvati dati errati, la persona interessata può esigerne la correzione.
 3
 La persona interessata può chiedere la cancellazione dei dati che la
 riguardano, se può fornire i motivi per i quali la cancellazione debba avvenire prima della scadenza del termine di conservazione ordinario.
-4
-Alla persona interessata può venire negata la presa in visione dei dati che
-la riguardano, se al diritto di presa in visione si oppongono interessi pubblici, segnatamente di sicurezza, o interessi di terzi. Per gli stessi motivi
-può anche venire negata la cancellazione anticipata dei dati.
-Art. 43
-Per la sicurezza dei dati valgono le prescrizioni dell'Ufficio d'informatica.
-
-1
 
 1) CSC 613.000
 2) CSC 171.100
 
-10
+1.7.2011
 
-1.1.2011
-
-Ordinanza sulla polizia (OPol)
+11
 
 613.100
 
+Ordinanza sulla polizia (OPol)
+Alla persona interessata può venire negata la presa in visione dei dati che
+la riguardano, se al diritto di presa in visione si oppongono interessi pubblici, segnatamente di sicurezza, o interessi di terzi. Per gli stessi motivi
+può anche venire negata la cancellazione anticipata dei dati.
+
+4
+
+Organizzazione e
+vigilanza
+
+Art. 43
+Per la sicurezza dei dati valgono le prescrizioni dell'Ufficio d'informatica.
+2
 La Polizia cantonale è responsabile per la conservazione e la cura dei
 dati. Essa adotta le misure necessarie per proteggere i dati dall'accesso
 non autorizzato e dalla perdita.
 3
 La Polizia cantonale designa un incaricato della protezione dei dati.
-2
+1
 
 VIII. Disposizioni finali
-Art. 44
-La presente ordinanza entra in vigore il 1° luglio 2005. Al contempo ven- Entrata in vigore,
-del
-gono abrogati il regolamento di servizio e d'organizzazione della Polizia abrogazione
+Entrata in vigore,
+abrogazione del
 diritto previgente
-1) e il regolamento sul reclutamento e sulle
-cantonale del 24 agosto 1987
+
+Art. 44
+La presente ordinanza entra in vigore il 1° luglio 2005. Al contempo vengono abrogati il regolamento di servizio e d'organizzazione della Polizia
+cantonale del 24 agosto 1987 1) e il regolamento sul reclutamento e sulle
 promozioni della Polizia cantonale dei Grigioni del 27 ottobre 1998 2).
 
 1) AGS 1987, 1827 e modifiche secondo indice AGS
 2) AGS 1998, 4270 e AGS 2000, 4582
 
-1.1.2011
+12
 
-11
+1.7.2011
