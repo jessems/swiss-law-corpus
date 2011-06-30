@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordonnance du 8 mars 2002 sur la protection des designs (Ordonnance sur les designs, ODes)"
 short: "ODes"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20080701-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des designs
 232.121
 
 (Ordonnance sur les designs, ODes)
-du 8 mars 2002 (Etat le 1er juillet 2008)
+du 8 mars 2002 (Etat le 1er juillet 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 2, 23, al. 2, 24, al. 2 et 4, et 27, al. 2 et 3, de la loi fédérale
@@ -54,7 +54,8 @@ Langue
 1 Les écrits adressés à l’Institut doivent être rédigés dans une langue officielle suisse.
 2 L’Institut peut exiger qu’une traduction des documents justificatifs qui ne sont pas
 
-rédigés dans une langue officielle lui soit remise, ainsi qu’une attestation de la conformité de celle-ci. Si, après sommation, il ne se voit remettre ni traduction d’un
+rédigés dans une langue officielle lui soit remise, ainsi qu’une attestation de la
+conformité de celle-ci. Si, après sommation, il ne se voit remettre ni traduction d’un
 document justificatif ni attestation de la conformité de celle-ci, il ne prend pas en
 considération le document en question.
 
@@ -165,10 +166,8 @@ les noms et adresses des personnes qui ont créé les designs.
 
 2 Le cas échéant, elle doit être complétée par:
 
-a.
-
-le nom et l’adresse du mandataire;
-
+a.6 le domicile de notification en Suisse du déposant;
+abis.7 le nom et l’adresse du mandataire, éventuellement son domicile de notification en Suisse;
 b.
 
 la déclaration de priorité visée à l’art. 23 de la loi sur les designs;
@@ -207,7 +206,7 @@ Déclaration et document de priorité
 
 1 La déclaration de priorité au sens de la Convention d’Union de Paris du 20 mars
 
-1883 pour la protection de la propriété industrielle6 doit indiquer:
+1883 pour la protection de la propriété industrielle8 doit indiquer:
 a.
 
 la date du premier dépôt;
@@ -221,21 +220,28 @@ c.
 les pays pour lesquels le premier dépôt a été effectué.
 
 2 La déclaration de priorité peut porter sur plusieurs premiers dépôts.
-3 Le document de priorité délivré par l’autorité compétente atteste le premier dépôt
-
-et indique le numéro de dépôt ou le numéro d’enregistrement du design. Il peut être
-remis en anglais.
 
 6
+7
+8
 
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 2245).
+Introduite par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 2245).
 RS 0.232.01/.04
 
 3
 
 232.121
-Art. 12
 
 Propriété industrielle
+
+3 Le document de priorité délivré par l’autorité compétente atteste le premier dépôt
+
+et indique le numéro de dépôt ou le numéro d’enregistrement du design. Il peut être
+remis en anglais.
+Art. 12
 
 Extinction du droit de priorité
 
@@ -248,7 +254,7 @@ b.
 
 si le document de priorité n’est pas présenté dans le délai imparti par l’Institut.
 
-Art. 137
+Art. 139
 
 Document de priorité pour le premier dépôt suisse
 
@@ -294,6 +300,17 @@ Taxe d’enregistrement
 al. 2, de la loi sur les designs).
 2 Elle comprend les taxes suivantes:
 
+9
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4481).
+
+232.121
+
+Designs – O
+
 a.
 
 la taxe de base;
@@ -302,24 +319,11 @@ b.
 
 la taxe de publication, si le design est publié;
 
-c. et d …8.
-7
-8
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4481).
-Abrogées par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
-
-232.121
-
-Designs – O
-
-3 …9
+c. et d …10.
+3 …11
 4 Si l’enregistrement doit être publié à l’expiration de l’ajournement, le déposant
 
-doit payer en plus la taxe de publication avant que le design ne soit publié.10
+doit payer en plus la taxe de publication avant que le design ne soit publié.12
 Art. 18
 
 Enregistrement et publication
@@ -336,13 +340,13 @@ Publication au terme de l’ajournement
 
 1 Avant l’expiration de l’ajournement de la publication, l’Institut peut rappeler au
 
-titulaire inscrit au registre ou à son mandataire qu’il doit payer la taxe de publication.11
+titulaire inscrit au registre ou à son mandataire qu’il doit payer la taxe de publication.13
 2 Si l’ajournement de la publication d’un design à deux dimensions (dessin) a été
 
 requis conformément à l’art. 26 de la loi sur les designs et si un exemplaire du
 design a été remis à la place d’une représentation, l’Institut peut, avant l’expiration
 de l’ajournement, rappeler au titulaire inscrit au registre ou à son mandataire qu’il
-doit remettre une représentation du design.12
+doit remettre une représentation du design.14
 3 Dans le cas d’un dépôt multiple (art. 20 de la loi sur les designs), la protection
 
 peut, après l’expiration de l’ajournement, être maintenue sur requête pour certains
@@ -351,26 +355,14 @@ designs.
 
 doit payer la taxe de publication avant que le design ne soit publié.
 
-Section 2
-
-Prolongation de la protection
-
-Art. 2013
-
-Communication de l’échéance de la période de protection
-
-Avant l’échéance de la période de protection, l’Institut peut rappeler la date de
-l’échéance au titulaire inscrit au registre ou à son mandataire et lui signaler la possibilité de prolonger la protection. L’Institut peut également envoyer des communications à l’étranger.
-
-9
 10
 11
 12
 13
+14
 
+Abrogées par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
 Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4481).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4481).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
@@ -381,9 +373,20 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1e
 5
 
 232.121
-Art. 21
 
 Propriété industrielle
+
+Section 2
+
+Prolongation de la protection
+
+Art. 2015
+
+Communication de l’échéance de la période de protection
+
+Avant l’échéance de la période de protection, l’Institut peut rappeler la date de
+l’échéance au titulaire inscrit au registre ou à son mandataire et lui signaler la possibilité de prolonger la protection. L’Institut peut également envoyer des communications à l’étranger.
+Art. 21
 
 Procédure
 
@@ -415,9 +418,8 @@ Contenu
 trement et toutes les inscriptions dans le registre.
 2 Les titres probants contenant des secrets de fabrication ou d’affaires ainsi que
 
-d’autres informations, à la non-divulgation desquels le déposant a un intérêt légitime, sont classés à part sur requête. Ce classement à part est mentionné dans le
-dossier.14
-3 …15
+d’autres informations, à la non-divulgation desquels le déposant a un intérêt légitime, sont classés à part sur requête. Ce classement à part est mentionné dans le dossier.16
+3 …17
 
 Art. 23
 
@@ -426,6 +428,22 @@ Consultation des pièces
 1 Avant l’enregistrement du design dans le registre et aussi longtemps que la publi-
 
 cation est ajournée, sont autorisés à consulter le dossier:
+15
+16
+17
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4481).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4481).
+Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+
+232.121
+
+Designs – O
+
 a.
 
 le déposant et son mandataire;
@@ -443,26 +461,13 @@ mandataire.
 2 Les personnes mentionnées à l’al. 1 peuvent aussi consulter les pièces des deman-
 
 des d’enregistrement qui ont été retirées ou que l’Institut a rejetées ou jugées irrecevables.
-14
-15
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4481).
-Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-
-232.121
-
-Designs – O
-
 3 Après l’enregistrement du design dans le registre, toute personne peut consulter le
 
 dossier, à moins que l’ajournement de la publication n’ait été requis.
 4 La consultation des documents justificatifs classés à part (art. 21, al. 2) relève de la
 
 compétence de l’Institut, qui se prononce après avoir consulté le titulaire.
-5 …16
+5 …18
 
 Art. 24
 
@@ -476,11 +481,11 @@ radiation.
 
 ou jugée irrecevable, ce dernier conserve les pièces originales ou une copie de ces
 pièces pendant cinq ans à compter du retrait, du rejet ou de l’irrecevabilité.
-3 …17
+3 …19
 4 Sur requête, l’Institut rend au titulaire les représentations et les exemplaires des
 
 designs déposés après l’expiration du délai de conservation. La requête doit être
-présentée au plus tard deux mois après l’expiration du délai de conservation.18
+présentée au plus tard deux mois après l’expiration du délai de conservation.20
 
 Section 2
 
@@ -492,9 +497,9 @@ Contenu
 
 1 L’inscription du design dans le registre doit mentionner:
 
-16
-17
 18
+19
+20
 
 a.
 
@@ -511,6 +516,17 @@ le nom et le prénom ou la raison sociale du titulaire ainsi que son adresse;
 d.
 
 le nom et l’adresse du mandataire, s’il a été constitué;
+
+Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
+Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4481).
+
+7
+
+232.121
+
+Propriété industrielle
 
 e.
 
@@ -535,17 +551,6 @@ la date de l’enregistrement;
 j.
 
 la date de la publication.
-
-Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
-Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4481).
-
-7
-
-232.121
-
-Propriété industrielle
 
 2 Le cas échéant, l’inscription est complétée par:
 
@@ -599,7 +604,7 @@ g.
 les modifications des inscriptions figurant dans le registre.
 
 4 L’Institut peut inscrire d’autres indications d’intérêt public.
-5 …19
+5 …21
 
 Art. 26
 
@@ -611,7 +616,19 @@ publication a été ajournée.
 2 Sur requête, l’Institut fournit les informations figurant dans le registre et établit des
 
 extraits.
-3 …20
+3 …22
+
+21
+22
+
+8
+
+Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
+
+232.121
+
+Designs – O
 
 Section 3
 
@@ -624,19 +641,6 @@ Transfert
 1 Il incombe à l’ancien titulaire ou à la personne à laquelle est cédé le droit sur le
 
 design (acquéreur) de présenter la requête d’inscription du transfert.
-
-19
-20
-
-8
-
-Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
-
-232.121
-
-Designs – O
-
 2 Celle-ci doit contenir:
 
 a.
@@ -644,11 +648,8 @@ a.
 une déclaration expresse de l’ancien titulaire ou toute autre pièce jugée suffisante de laquelle ressort le transfert de tout ou partie du droit sur le design à
 l’acquéreur;
 
-b.
-
-le nom et le prénom ou la raison sociale de l’acquéreur et son adresse, ainsi
-que ceux de son mandataire s’il en a constitué un.
-
+b. 23 le nom et le prénom ou la raison de commerce, l’adresse de l’acquéreur et, le
+cas échéant, son domicile de notification en Suisse.
 Art. 28
 
 Licence
@@ -688,6 +689,9 @@ Autres modifications inscrites dans le registre
 
 Sur la base d’une déclaration du titulaire ou de toute autre pièce jugée suffisante,
 l’Institut procède aux inscriptions suivantes:
+
+23
+
 a.
 
 l’usufruit du droit sur le design et sa mise en gage;
@@ -702,7 +706,15 @@ c.
 
 les modifications des inscriptions figurant dans le registre.
 
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 2245).
+
+9
+
+232.121
 Art. 30
+
+Propriété industrielle
 
 Radiation de droits de tiers
 
@@ -716,27 +728,21 @@ Rectifications
 1 Les inscriptions erronées sont rectifiées sur requête.
 2 S’il commet une erreur par inadvertance, l’Institut rectifie l’inscription d’office.
 
-9
-
-232.121
-
-Propriété industrielle
-
 Art. 32
-1 …21
-2 et 3 …22
+1 …24
+2 et 3 …25
 
-Art. 3323
+Art. 3326
 
 Section 4
 
 Radiation du design
 
 Art. 34
-1 …24
+1 …27
 2 Si la requête de radiation du design se fonde sur un jugement, il faut y annexer une
 
-copie dudit jugement et un document attestant son entrée en force.25
+copie dudit jugement et un document attestant son entrée en force.28
 3 L’Institut radie le design:
 
 a.
@@ -756,33 +762,13 @@ remise.
 4 En cas de radiation en vertu de l’al. 3, l’Institut informe le titulaire.
 5 La radiation d’un design est gratuite.
 
-Chapitre 4
-
-Publications de l’Institut
-
-Art. 35
-
-Objet de la publication
-
-A moins que l’ajournement de la publication n’ait été requis, l’Institut publie:
-
-21
-22
-23
 24
 25
+26
+27
+28
 
 10
-
-a.
-
-l’enregistrement du design et les indications énumérées à l’art. 25, al. 1, let a
-à h, et 2;
-
-b.
-
-les indications énumérées à l’art. 25, al. 3 et 4, si leur publication paraît
-appropriée.
 
 Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
 Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
@@ -794,7 +780,26 @@ Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
 
 Designs – O
 
-Art. 3626
+Chapitre 4
+
+Publications de l’Institut
+
+Art. 35
+
+Objet de la publication
+
+A moins que l’ajournement de la publication n’ait été requis, l’Institut publie:
+a.
+
+l’enregistrement du design et les indications énumérées à l’art. 25, al. 1, let a
+à h, et 2;
+
+b.
+
+les indications énumérées à l’art. 25, al. 3 et 4, si leur publication paraît
+appropriée.
+
+Art. 3629
 
 Organe de publication
 
@@ -807,13 +812,13 @@ Chapitre 5
 
 Intervention de l’Administration des douanes
 
-Art. 3727
+Art. 3730
 
 Domaine d’application
 
 L’Administration des douanes est habilitée à intervenir en cas d’introduction sur le
 territoire douanier suisse et de sortie dudit territoire d’objets fabriqués illicitement.
-Art. 3828
+Art. 3831
 
 Demande d’intervention
 
@@ -835,12 +840,32 @@ d’une taxe ou il les entrepose chez un tiers aux frais du requérant.
 2 Il transmet au requérant le nom et l’adresse du déclarant, du possesseur ou du
 
 propriétaire, une description précise et la quantité des objets retenus ainsi que le nom
-de l’expéditeur en Suisse ou à l’étranger desdits objets.29
+de l’expéditeur en Suisse ou à l’étranger desdits objets.32
+
+29
+30
+31
+32
+
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2549).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2549).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2549).
+
+11
+
+232.121
+
+Propriété industrielle
+
 3 S’il s’avère, avant l’échéance des délais visés à l’art. 48, al. 2 ou 3, de la loi sur les
 
 designs, que le requérant ne pourra pas obtenir des mesures provisionnelles, les
 objets doivent être restitués sans délai.
-Art. 39a30
+Art. 39a33
 
 Echantillons
 
@@ -850,33 +875,11 @@ requérant peut présenter une demande pour solliciter la remise ou l’envoi
 d’échantillons à des fins d’examen ou encore l’inspection des objets retenus. Au lieu
 d’échantillons, l’Administration des douanes peut aussi lui remettre des photographies desdits objets si elles lui permettent d’effectuer cet examen.
 
-26
-27
-28
-29
-30
-
-Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
-(RO 2008 2549).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
-(RO 2008 2549).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
-(RO 2008 2549).
-Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
-(RO 2008 2549).
-
-11
-
-232.121
-
-Propriété industrielle
-
 2 Le requérant peut présenter cette demande à la Direction générale des douanes en
 
 même temps que la demande d’intervention ou, pendant la rétention des objets,
 directement au bureau de douane qui retient les objets.
-Art. 39b31
+Art. 39b34
 
 Protection des secrets de fabrication et d’affaires
 
@@ -890,7 +893,7 @@ demande.
 elle tient compte, pour fixer le moment de l’inspection, de manière appropriée des
 intérêts du requérant, d’une part, et de ceux du déclarant, du possesseur ou du
 propriétaire, d’autre part.
-Art. 39c32
+Art. 39c35
 
 Conservation des moyens de preuve en cas de destruction des objets
 
@@ -907,18 +910,10 @@ détruit les échantillons.
 
 photographies des objets détruits pour autant que cette mesure permette de garantir
 la conservation des moyens de preuve.
-Art. 4033
 
-Emoluments
-
-Les émoluments perçus pour l’intervention de l’Administration des douanes sont
-fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration
-fédérale des douanes34.
-
-31
-32
 33
 34
+35
 
 12
 
@@ -926,13 +921,20 @@ Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet
 (RO 2008 2549).
 Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
 (RO 2008 2549).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
 (RO 2008 2549).
-RS 631.035
 
 232.121
 
 Designs – O
+
+Art. 4036
+
+Emoluments
+
+Les émoluments perçus pour l’intervention de l’Administration des douanes sont
+fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration
+fédérale des douanes37.
 
 Chapitre 6
 
@@ -942,7 +944,7 @@ Art. 41
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 27 juillet 1900 sur les dessins et modèles industriels35 est abrogée.
+L’ordonnance du 27 juillet 1900 sur les dessins et modèles industriels38 est abrogée.
 Art. 42
 
 Modification du droit en vigueur
@@ -954,16 +956,21 @@ Disposition transitoire pour les délais en cours
 
 Les délais impartis par l’Institut qui courent au moment de l’entrée en vigueur de la
 présente ordonnance restent inchangés.
-Art. 43a36
+Art. 43a39
 Art. 44
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2002.
 
-35
 36
+37
+38
+39
 
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2549).
+RS 631.035
 [RS 2 874; RO 1956 863, 1962 467, 1968 627, 1970 256, 1972 2501, 1977 1994,
 1978 20, 1995 1789 5161]
 Introduit par le le ch. I de l’O du 18 oct. 2006 (RO 2006 4481). Abrogé par le ch. I de l’O
@@ -980,52 +987,10 @@ Annexe
 
 Modifications du droit en vigueur
 Les actes mentionnés ci-après sont modifiés comme suit:
+…40
 
-1. Ordonnance du 26 avril 1993 sur la protection des topographies de
-produits semi-conducteurs (Ordonnance sur les topographies, OTo)37
-Art. 7, let. g
-…
-Art. 11
-…
-
-2. Ordonnance du 19 octobre 1977 relative aux brevets d’invention
-(Ordonnance sur les brevets, OBI)38
-Art. 6
-…
-Art. 108, al. 1
-…
-Art. 109, al. 1, 2e phrase
-…
-Art. 121, al. 2, 2e phrase
-…
-
-37
-38
+40
 
 14
 
-RS 231.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 232.141. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Designs – O
-
-232.121
-
-3. Ordonnance du 11 mai 1977 sur la protection des variétés39
-Art. 40, al. 1, phrase introductive, al. 2 et 3
-…
-
-39
-
-RS 232.161. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-15
-
-232.121
-
-16
-
-Propriété industrielle
+Les modifications peuvent être consultées au RO 2002 1122.

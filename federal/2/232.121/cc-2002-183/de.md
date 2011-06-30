@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Verordnung vom 8. März 2002 über den Schutz von Design (Designverordnung, DesV)"
 short: "DesV"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20080701-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 232.121
 
 (Designverordnung, DesV)
-vom 8. März 2002 (Stand am 1. Juli 2008)
+vom 8. März 2002 (Stand am 1. Juli 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absatz 2, 23 Absatz 2, 24 Absätze 2 und 4, 27 Absätze 2
@@ -114,18 +114,7 @@ Hinterlegung
 
 Für die Hinterlegung muss das amtliche oder ein vom Institut zugelassenes privates
 Formular verwendet werden.
-
-3
-
-2
-
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
-
-Designverordnung
-
 Art. 9
-
-232.121
 
 Eintragungsgesuch
 
@@ -133,9 +122,19 @@ Eintragungsgesuch
 
 a.
 
+3
+
+2
+
 den Antrag auf Eintragung des Designs;
 
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+
+Designverordnung
+
 b.
+
+232.121
 
 den Namen und Vornamen oder die Firma sowie die Adresse der Hinterlegerin;
 
@@ -161,10 +160,9 @@ die Namen und Adressen der Personen, die die Designs entworfen haben.
 
 2 Das Eintragungsgesuch ist gegebenenfalls zu ergänzen mit:
 
-a.
-
-dem Namen und der Adresse der Vertretung;
-
+a.4 dem Zustellungsdomizil der Hinterlegerin in der Schweiz;
+abis.5 dem Namen und der Adresse der Vertretung sowie gegebenenfalls ihrem
+Zustellungsdomizil in der Schweiz;
 b.
 
 der Prioritätserklärung gemäss Artikel 23 Designgesetz;
@@ -204,11 +202,16 @@ Prioritätserklärung und Prioritätsbeleg
 1 Die
 
 Erklärung für die Priorität nach der Pariser Verbandsübereinkunft vom
-20. März 18834 zum Schutz des gewerblichen Eigentums (Prioritätserklärung)
+20. März 18836 zum Schutz des gewerblichen Eigentums (Prioritätserklärung)
 umfasst folgende Angaben:
-
 4
+5
+6
 
+Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1 Juli 2011
+(AS 2011 2245).
+Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1 Juli 2011
+(AS 2011 2245).
 SR 0.232.01/.04
 
 3
@@ -247,7 +250,7 @@ b.
 
 der Prioritätsbeleg nicht innerhalb der vom Institut angesetzten Frist eingereicht wird.
 
-Art. 135
+Art. 137
 
 Prioritätsbeleg für schweizerische Ersthinterlegungen
 
@@ -281,7 +284,7 @@ Materielle Prüfung
 
 so setzt das Institut der Hinterlegerin eine Frist zur Behebung des Mangels.
 
-5
+7
 
 4
 
@@ -312,11 +315,11 @@ b.
 
 gegebenenfalls der Veröffentlichungsgebühr;
 
-c.−d. …6.
-3 …7
+c.d. …8.
+3 …9
 4 Soll die Eintragung nach dem Ablauf des Aufschubs veröffentlicht werden, so ist
 
-vor der Veröffentlichung die Veröffentlichungsgebühr zu bezahlen.8
+vor der Veröffentlichung die Veröffentlichungsgebühr zu bezahlen.10
 Art. 18
 
 Eintragung und Veröffentlichung
@@ -334,19 +337,19 @@ Veröffentlichung nach deren Aufschub
 
 1 Das Institut kann die im Register eingetragene Rechtsinhaberin oder ihre Vertre-
 
-tung vor Ablauf des Aufschubs der Veröffentlichung daran erinnern, die Veröffentlichungsgebühr zu bezahlen.9
+tung vor Ablauf des Aufschubs der Veröffentlichung daran erinnern, die Veröffentlichungsgebühr zu bezahlen.11
 2 Wurde
 
 bei einem flächenhaften Design (Muster) die Veröffentlichung gemäss
 Artikel 26 Designgesetz aufgeschoben und an Stelle einer Abbildung ein Exemplar
 des Designs eingereicht, so kann das Institut die im Register eingetragene Rechtsinhaberin oder ihre Vertretung vor Ablauf des Aufschubs daran erinnern, mindestens
-eine Abbildung des Designs einzureichen.10
+eine Abbildung des Designs einzureichen.12
 
-6
-7
 8
 9
 10
+11
+12
 
 Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
 (AS 2006 4481).
@@ -374,7 +377,7 @@ zahlt oder werden nicht spätestens zwei Monate vor Ablauf des Aufschubs die
 erforderlichen Abbildungen nachgereicht, so löscht das Institut die Eintragung.
 
 2. Abschnitt: Verlängerung der Schutzdauer
-Art. 2011
+Art. 2013
 
 Mitteilung über den Ablauf der Schutzperiode
 
@@ -408,8 +411,12 @@ Inhalt
 1 Das Institut führt ein Aktenheft, in dem der Verlauf des Eintragungsverfahrens und
 
 alle Registereintragungen festgehalten werden.
+2 Beweisurkunden,
 
-11
+die Fabrikations- oder Geschäftsgeheimnisse offenbaren oder
+andere Angaben enthalten, an deren Geheimhaltung die Hinterlegerin ein schüt-
+
+13
 
 6
 
@@ -420,13 +427,9 @@ Designverordnung
 
 232.121
 
-2 Beweisurkunden,
-
-die Fabrikations- oder Geschäftsgeheimnisse offenbaren oder
-andere Angaben enthalten, an deren Geheimhaltung die Hinterlegerin ein schützenswertes Interesse hat, werden auf Antrag ausgesondert. Die Aussonderung wird
-im Aktenheft vermerkt.12
-
-3 …13
+zenswertes Interesse hat, werden auf Antrag ausgesondert. Die Aussonderung wird
+im Aktenheft vermerkt.14
+3 …15
 
 Art. 23
 
@@ -459,7 +462,7 @@ schobenen Veröffentlichung jede Person Einsicht in das Aktenheft nehmen.
 4 Über die Einsicht in ausgesonderte Beweisurkunden nach Artikel 22 Absatz 2 ent-
 
 scheidet das Institut nach Anhörung der Rechtsinhaberin.
-5 …14
+5 …16
 
 Art. 24
 
@@ -473,15 +476,17 @@ Original oder in Kopie während fünf Jahren nach der Löschung auf.
 sen wurden oder auf die das Institut nicht eingetreten ist, im Original oder in Kopie
 während fünf Jahren nach der Zurückziehung, Abweisung oder dem Nichteintreten
 auf.
-3 …15
+3 …17
 4 Auf Antrag gibt das Institut die eingereichten Abbildungen und Exemplare der
 
 Designs nach Ablauf der Aufbewahrungsfrist der Rechtsinhaberin zurück. Der
-Antrag ist innert zwei Monaten nach Ablauf der Aufbewahrungsfrist zu stellen.16
-12
-13
+Antrag ist innert zwei Monaten nach Ablauf der Aufbewahrungsfrist zu stellen.18
+
 14
 15
+16
+17
+18
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4481).
@@ -489,6 +494,8 @@ Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
 Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
 (AS 2006 4481).
 Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4481).
 
 7
 
@@ -560,8 +567,6 @@ einer Beschreibung des Designs.
 
 3 Im Register werden ferner eingetragen:
 
-16
-
 8
 
 a.
@@ -589,13 +594,6 @@ e.
 
 die Nutzniessung am Design und die Verpfändung des Designs;
 
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4481).
-
-Designverordnung
-
-232.121
-
 f.
 
 Verfügungsbeschränkungen von Gerichten und Zwangsvollstreckungsbehörden;
@@ -604,8 +602,12 @@ g.
 
 Änderungen, die eingetragene Angaben betreffen.
 
+Designverordnung
+
+232.121
+
 4 Das Institut kann weitere Angaben von öffentlichem Interesse eintragen.
-5 …17
+5 …19
 
 Art. 26
 
@@ -617,7 +619,7 @@ gen Eintragungen, deren Veröffentlichung aufgeschoben ist.
 2 Das Institut erteilt auf Antrag Auskünfte über den Inhalt des Registers und erstellt
 
 Auszüge aus dem Register.
-3 …18
+3 …20
 
 3. Abschnitt: Änderungen der Designeintragung
 Art. 27
@@ -634,11 +636,8 @@ a.
 eine ausdrückliche Erklärung der bisherigen Rechtsinhaberin oder eine andere genügende Urkunde, nach der das Designrecht ganz oder teilweise auf die
 Erwerberin übergegangen ist;
 
-b.
-
-den Namen und Vornamen oder die Firma sowie die Adresse der Erwerberin
-und gegebenenfalls ihrer Vertretung.
-
+b.21 den Namen und Vornamen oder die Firma, die Adresse der Erwerberin und
+gegebenenfalls ihr Zustellungsdomizil in der Schweiz;
 Art. 28
 
 Lizenz
@@ -648,8 +647,9 @@ Lizenz
 Lizenznehmerin zu stellen.
 2 Er umfasst:
 
-17
-18
+19
+20
+21
 
 a.
 
@@ -659,16 +659,6 @@ b.
 
 den Namen und Vornamen oder die Firma sowie die Adresse der Lizenznehmerin;
 
-Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 4481).
-
-9
-
-232.121
-
-Gewerblicher Rechtsschutz
-
 c.
 
 gegebenenfalls das Begehren, dass die Lizenz als ausschliessliche Lizenz
@@ -677,6 +667,18 @@ eingetragen wird;
 d.
 
 bei einer teilweisen Lizenz allenfalls die Angabe der lizenzierten Rechte.
+
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4481).
+Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1 Juli 2011
+(AS 2011 2245).
+
+9
+
+232.121
+
+Gewerblicher Rechtsschutz
 
 3 Für die Eintragung einer Unterlizenz gelten die Absätze 1 und 2 sinngemäss. Aus-
 
@@ -718,14 +720,19 @@ Berichtigungen
 Amtes wegen.
 
 Art. 32
-1 …19
-2−3 …20
+1 …22
+23 …23
 
-Art. 3321
+Art. 3324
 
-19
-20
-21
+4. Abschnitt: Löschung des Designs
+Art. 34
+1 …25
+
+22
+23
+24
+25
 
 10
 
@@ -734,17 +741,15 @@ Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
 (AS 2006 4481).
 Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
 (AS 2006 4481).
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
 
 Designverordnung
 
 232.121
 
-4. Abschnitt: Löschung des Designs
-Art. 34
-1 …22
 2 Stützt sich der Antrag auf Löschung des Designs auf ein richterliches Urteil, so ist
 
-eine Kopie des Urteils mit Bescheinigung der Rechtskraft beizufügen.23
+eine Kopie des Urteils mit Bescheinigung der Rechtskraft beizufügen.26
 3 Das Institut löscht von sich aus ein Design, wenn:
 
 a.
@@ -780,7 +785,7 @@ b.
 Angaben nach Artikel 25 Absätze 3 und 4, soweit deren Veröffentlichung
 zweckmässig erscheint.
 
-Art. 3624
+Art. 3627
 
 Publikationsorgan
 
@@ -789,28 +794,29 @@ Publikationsorgan
 
 elektronisch veröffentlichten Daten.
 
-22
-23
-24
-
-Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
-
-11
-
-232.121
-
-Gewerblicher Rechtsschutz
-
 5. Kapitel: Hilfeleistung der Zollverwaltung
-Art. 3725
+Art. 3728
 
 Bereich
 
 Die Hilfeleistung der Eidgenössischen Zollverwaltung erstreckt sich auf das
 Verbringen von widerrechtlich hergestellten Gegenständen ins oder aus dem Zollgebiet.
-Art. 3826
+
+26
+27
+28
+
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2549).
+
+11
+
+232.121
+Art. 3829
+
+Gewerblicher Rechtsschutz
 
 Antrag auf Hilfeleistung
 
@@ -826,17 +832,17 @@ Zurückbehaltung der Gegenstände
 
 1 Behält die Zollstelle Gegenstände zurück, so verwahrt sie sie gegen Gebühr selbst
 
-oder gibt sie auf Kosten der Antragstellerin einer Drittperson in Verwahrung.27
+oder gibt sie auf Kosten der Antragstellerin einer Drittperson in Verwahrung.30
 2 Sie teilt der Antragstellerin Name und Adresse der Anmelderin, Besitzerin oder
 
 Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers, eine
 genaue Beschreibung, die Menge sowie den Absender im In- oder Ausland der
-zurückbehaltenen Gegenstände mit.28
+zurückbehaltenen Gegenstände mit.31
 3 Steht schon vor Ablauf der Frist nach Artikel 48 Absatz 2 oder 3 Designgesetz fest,
 
 dass die Antragstellerin keine vorsorgliche Massnahme erwirken kann, so werden
 die Gegenstände unverzüglich freigegeben.
-Art. 39a29
+Art. 39a32
 
 Proben oder Muster
 
@@ -849,30 +855,7 @@ Antragstellerin ermöglichen.
 2 Der Antrag kann zusammen mit dem Antrag auf Hilfeleistung bei der Oberzoll-
 
 direktion oder während des Zurückbehaltens der Gegenstände direkt bei der Zollstelle gestellt werden, welche die Gegenstände zurückbehält.
-25
-26
-27
-28
-29
-
-12
-
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2549).
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2549).
-Fassung gemäss Anhang 4 Ziff. 4 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2549).
-Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2549).
-
-Designverordnung
-
-Art. 39b30
-
-232.121
+Art. 39b33
 
 Wahrung von Fabrikations- und Geschäftsgeheimnissen
 
@@ -882,10 +865,34 @@ hungsweise den Anmelder, Besitzer oder Eigentümer der Gegenstände auf die
 Möglichkeit hin, einen begründeten Antrag auf Verweigerung der Entnahme von
 Proben oder Mustern zu stellen. Sie setzt ihr oder ihm für die Stellung des Antrags
 eine angemessene Frist.
+
+29
+30
+31
+32
+33
+
+12
+
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2549).
+Fassung gemäss Anhang 4 Ziff. 4 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2549).
+Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2549).
+Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2549).
+
+Designverordnung
+
+232.121
+
 2 Gestattet die Zollverwaltung der Antragstellerin die Besichtigung der zurückbehal-
 
 tenen Gegenstände, so nimmt sie bei der Festlegung des Zeitpunkts auf die Interessen der Antragstellerin und der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers angemessen Rücksicht.
-Art. 39c31
+Art. 39c34
 
 Aufbewahrung von Beweismitteln bei Vernichtung der Gegenstände
 
@@ -900,63 +907,60 @@ Besitzerin oder Eigentümerin beziehungsweise der Anmelder, Besitzer oder Eigent
 
 fien der vernichteten Gegenstände erstellen, soweit damit der Zweck der Sicherung
 von Beweismitteln gewährleistet ist.
-Art. 4032
+Art. 4035
 
 Gebühren
 
-Die Gebühren für die Hilfeleistung der Zollverwaltung richten sich nach der Verordnung vom 4. April 200733 über die Gebühren der Zollverwaltung.
-
-30
-31
-32
-33
-
-Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2549).
-Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2549).
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2549).
-SR 631.035
-
-13
-
-232.121
-
-Gewerblicher Rechtsschutz
+Die Gebühren für die Hilfeleistung der Zollverwaltung richten sich nach der Verordnung vom 4. April 200736 über die Gebühren der Zollverwaltung.
 
 6. Kapitel: Schlussbestimmungen
 Art. 41
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 27. Juli 190034 über die gewerblichen Muster und Modelle
+Die Verordnung vom 27. Juli 190037 über die gewerblichen Muster und Modelle
 wird aufgehoben.
 Art. 42
 
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
+
+34
+35
+36
+37
+
+Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2549).
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2549).
+SR 631.035
+[BS 2 881; AS 1956 806, 1962 460, 1968 603, 1972 2447, 1977 1994, 1978 20,
+1995 1789 5161]
+
+13
+
+232.121
 Art. 43
+
+Gewerblicher Rechtsschutz
 
 Übergangsbestimmung zu laufenden Fristen
 
 Fristen, die vom Institut angesetzt wurden und die am Tag des Inkrafttretens dieser
 Verordnung laufen, bleiben unverändert.
-Art. 43a35
+Art. 43a38
 Art. 44
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2002 in Kraft.
 
-34
-35
+38
 
 14
 
-[BS 2 881; AS 1956 806, 1962 460, 1968 603, 1972 2447, 1977 1994, 1978 20,
-1995 1789 5161]
 Eingefügt durch Ziff. I der V vom 18. Okt. 2006 (AS 2006 4481). Aufgehoben durch
 Ziff. I der V vom 14. März 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 1895).
 
@@ -968,43 +972,16 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachfolgenden Erlasse werden wie folgt geändert:
+…39
 
-1. Verordnung vom 26. April 199336 über den Schutz von Topographien
-von Halbleitererzeugnissen (Topographienverordnung, ToV)
-Art. 7 Bst. g
-…
-Art. 11
-…
+39
 
-2. Verordnung vom 19. Oktober 197737 über die Erfindungspatente
-(Patentverordnung, PatV)
-Art. 6
-…
-Art. 108 Abs. 1
-…
-Art. 109 Abs. 1 zweiter Satz
-…
-Art. 121 Abs. 2 zweiter Satz
-…
-
-36
-37
-
-SR 231.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 232.141. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Die Änderungen können unter AS 2002 1122 konsultiert werden.
 
 15
 
 232.121
 
-Gewerblicher Rechtsschutz
-
-3. Sortenschutzverordnung vom 11. Mai 197738
-Art. 40 Abs. 1 Einleitungssatz sowie Abs. 2 und 3
-…
-
-38
-
 16
 
-SR 232.161. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Gewerblicher Rechtsschutz
