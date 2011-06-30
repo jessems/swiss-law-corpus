@@ -1,97 +1,154 @@
 ---
 jurisdiction: "VD"
 number: "414.11.1.2"
-title: "RÈGLEMENT sur les taxes d'inscription aux cours perçues par l'Université de Lausanne"
+title: "RÈGLEMENT sur les taxes d'immatriculation, d'inscription aux cours et aux examens perçues par l'Université de Lausanne --> 414.11.1.3"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/189414/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/189416/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32755"
 format: "pdf"
 ---
 
-Adopté le 08.02.2006, entrée en vigueur le 01.01.2006 - Etat au 01.01.2006 (en vigueur)
+Adopté le 15.06.2011, entrée en vigueur le 01.07.2011 - Etat au 01.07.2011 (en vigueur)
 
 RÈGLEMENT
-sur les taxes d'inscription aux cours perçues par l'Université de Lausanne
-(RTi-UL)
-
 414.11.1.2
-
-du 8 février 2006
+sur les taxes d'immatriculation, d'inscription aux cours et aux examens perçues par
+l'Université de Lausanne
+(RTI-UL)
+du 15 juin 2011
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu l'article 76 de la loi du 6 juillet 2004 sur l'Université de Lausanne A
-vu l'article 86 du règlement du 6 avril 2005 d'application de la loi sur l'Université de Lausanne B
-vu le préavis du Département de la formation et de la jeunesse
+vu le préavis du Département de la formation, de la jeunesse et de la culture
 arrête
 
 Art. 1
-Montant des taxes
+Taxe d'inscription aux cours
 1
-L'étudiant immatriculé et inscrit à l'Université de Lausanne s'acquitte des taxes d'inscription aux cours suivantes :
-a. Fr. 450.- par semestre, pour l'étudiants candidat aux diplômes fédéraux et universitaires de médecine et
-pharmacie;
-b. Fr. 500.- par semestre, taxes d'examens comprises, pour les autres étudiants inscrits en programme de 1er et
-2ème cycle;
-c. Fr. 2'000.- au minimum par an pendant la durée réglementaire, pour les programmes d'études de Master of
-Advanced Studies (MAS), Diplôme d'Etudes Approfondies (DEA) et Diplôme d'Etudes Supérieures
-Spécialisées (DESS);
-d. Fr. 500.- par an au minimum pour les autres formations post-diplômes, taxes d'examens comprises.
+L'étudiant immatriculé à l'Université de Lausanne et inscrit :
+a. en programme de bachelor ;
+b. en programme de master ;
+c. en année préparatoire ;
+d. au diplôme de l'Ecole de français langue étrangère ;
+s'acquitte d'une taxe semestrielle d'inscription aux cours de Fr. 500.-, taxes d'examens comprises.
+2
+La Direction de l'Université peut accorder une réduction de la taxe aux étudiants en congé, en mobilité, au bénéfice d'une
+bourse ou pour des raisons économiques.
 Art. 2
-Perception
-1
-La perception des taxes d'inscription aux cours est assurée par la Direction de l'Université, laquelle verse aux facultés leur
-part relative à l'organisation des examens.
-Art. 3
 Dégrèvement familial
 1
-L'étudiant dont les parents sont domiciliés dans le Canton de Vaud s'acquitte d'une taxe d'inscription aux cours de Fr.
-350.- par semestre, pour autant que ses parents aient au moins deux enfants à leur charge.
+La taxe semestrielle d'inscription aux cours prévue à l'article 1er est réduite à Fr. 350.- lorsque les parents de l'étudiant
+sont domiciliés dans le Canton de Vaud et ont au moins deux enfants à leur charge.
+Art. 3
+Taxe d'examen préalable d'admission
+1
+Le candidat admis à présenter l'examen préalable d'admission s'acquitte d'une taxe d'inscription de Fr. 200.- auprès de la
+faculté organisant l'examen.
 Art. 4
-Surtaxe
+Taxe de l'examen de français
+1
+Le candidat soumis à l'examen de français en vue d'études s'acquitte d'une taxe d'inscription de Fr. 100.- auprès de l'Ecole
+de français langue étrangère.
+Art. 5
+Taxes de doctorat
+1
+Les candidats au doctorat s'acquittent :
+a.
+b.
+
+d'une taxe unique d'immatriculation de Fr. 200.- lors de leur premier semestre d'inscription en qualité de
+doctorant ;
+d'une taxe de soutenance de thèse de Fr. 500.- auprès de la faculté dans laquelle ils sont inscrits.
+
+Art. 6
+Dispense de taxe d'inscription aux cours pour les candidats au doctorat
+1
+Les candidats au doctorat astreints au paiement des taxes prévues à l'article 5 sont dispensés du paiement de taxe
+d'inscription à des enseignements délivrés dans le cadre d'un cursus de bachelor ou de master pour autant que ceux-ci soient
+suivis de manière isolée, sans l'intention d'obtenir le grade universitaire rattaché à ce cursus.
+2
+
+S'ils désirent obtenir le grade, ils s'acquittent des taxes d'inscription aux cours selon l'article 1er, alinéa 1.
+
+Art. 7
+Auditeurs
+1
+Les auditeurs s'acquittent d'une taxe d'inscription forfaitaire semestrielle fixée à Fr. 150.-.
+2
+
+Pour les personnes au chômage et les membres de Connaissance 3, la taxe est réduite à Fr. 30.- par semestre, pour autant
+qu'elles joignent une preuve de leur statut à la photocopie du formulaire d'inscription.
+3
+
+Ces montants comprennent la prime de l'assurance complémentaire en cas d'invalidité ou de décès.
+
+Art. 8
+Taxe pour inscription tardive
 1
 L'inscription tardive acceptée est frappée d'une surtaxe de Fr. 200.-.
-Art. 5
-Abrogation
-1
-Le règlement du 7 juin 1995 sur les droits d'inscription forfaitaires aux cours et les diverses taxes perçues par l'Université
-de Lausanne est abrogé.
-Art. 6
-Mise en vigueur
-1
-Le département en charge des affaires universitaires est chargé de l'exécution du présent règlement qui entre en vigueur le
-1er janvier 2006.
 
 414.11.1.2
 
-Tableau des modifications ( RTi-UL )
+R. taxes de l'Université de Lausanne
+
+Art. 9
+Perception
+1
+Sous réserve des articles 3, 4, 5, alinéa 1, lettre b), la perception des taxes est assurée par la Direction de l'Université.
+2
+
+L'entité compétente pour procéder à la perception fixe les délais de paiement.
+
+Art. 10
+Abrogation et droit transitoire
+1
+Le règlement du 8 février 2006 sur les taxes d'inscription aux cours perçues par l'Université de Lausanne est abrogé, à
+l'exception de son article 1er, alinéa 1, lettre c) A, qui reste en vigueur jusqu'à l'adoption par le Conseil d'Etat d'un règlement
+sur les taxes perçues auprès des personnes suivant des programmes de formation continue à l'Université de Lausanne.
+Art. 11
+Exécution et entrée en vigueur
+1
+Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en
+vigueur le 1er juillet 2011.
+
+414.11.1.2
+
+Tableau des modifications ( RTI-UL )
 
 en vigueur
-Etat au 01.01.2006
+Etat au 01.07.2011
 
-Règlement sur les taxes d'inscription aux cours perçues par
-l'Université de Lausanne (RTi-UL)
-du 08.02.2006
+Règlement sur les taxes d'immatriculation, d'inscription aux cours
+et aux examens perçues par l'Université de Lausanne (RTI-UL)
+du 15.06.2011
 
-(RA/FAO 17.02.2006)
+(RA/FAO 28.06.2011)
 
-ev le 01.01.2006
+ev le 01.07.2011
 
-(RA/FAO 17.02.2006)
+(RA/FAO 28.06.2011)
 
 414.11.1.2
 
-Tableau des commentaires (RTi-UL)
+Tableau des commentaires (RTI-UL)
 
 en vigueur
 
 lien vers acte en vigueur
 
-Règlement sur les taxes d'inscription aux cours perçues par l'Université de
-Lausanne (RTi-UL)
-du 08.02.2006
+Règlement sur les taxes d'immatriculation, d'inscription aux cours et aux
+examens perçues par l'Université de Lausanne (RTI-UL)
+du 15.06.2011
 Préambule
-Comm. A : Actuellement règlement du 06.04.2005 d'application de la loi du 6 juillet 2004 sur l'Université (
-RSV 414.11.1)
-Comm. B : Règlement du 06.04.2005 d'application de la loi du 06.07.2004 sur l'Université ( RSV 414.11.1)
+Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne (RSV 414.11)
+
+Art. 10
+
+lien vers article
+
+Comm. A : Selon cette disposition, l'étudiant immatriculé à l'Université de Lausanne s'acquitte d'une taxe
+de "2.000 francs au minimum par an pendant la durée réglementaire, pour les
+programmes d'études de Master of Advanced Studies (MAS), Diplôme d'Etudes Approfondies
+(DEA) et Diplôme d'Etudes Supérieures Spécialisées (DESS)
