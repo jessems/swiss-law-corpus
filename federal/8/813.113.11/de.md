@@ -4,8 +4,8 @@ sr: "813.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/495"
 title: "Verordnung des EDI vom 28. Juni 2005 über die Chemikalien-Ansprechperson"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/495/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-495-20050801-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/495/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-495-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 813.113.11
 
-vom 28. Juni 2005 (Stand am 26. Juli 2005)
+vom 28. Juni 2005 (Stand am 1. Juli 2011)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 74 Absätze 2 und 3 der Chemikalienverordnung
@@ -35,7 +35,8 @@ Stellen ihres Betriebes oder ihrer Bildungsstätte zugeleitet werden;
 
 b.
 
-die zuständigen Vollzugsbehörden alle Auskünfte erhalten, die sie zum Vollzug der Chemikaliengesetzgebung benötigen.
+die zuständigen Vollzugsbehörden alle Auskünfte erhalten, die sie zum
+Vollzug der Chemikaliengesetzgebung benötigen.
 
 Art. 2
 
@@ -60,14 +61,6 @@ b.
 
 5. Kapitel der Biozidprodukteverordnung vom 18. Mai 20053 (VBP);
 
-c.
-
-5. Kapitel der Pflanzenschutzmittelverordnung vom 18. Mai 20054;
-
-d.
-
-2. Abschnitt der PIC-Verordnung vom 10. November 20045.
-
 AS 2005 3401
 1
 SR 813.11
@@ -75,16 +68,17 @@ SR 813.11
 SR 813.1
 3
 SR 813.12
-4
-SR 916.161
-5
-SR 814.82
 
 1
 
 813.113.11
 
 Chemikalien
+
+c.4 6. Kapitel der Pflanzenschutzmittelverordnung vom 12. Mai 20105;
+d.
+
+2. Abschnitt der PIC-Verordnung vom 10. November 20046.
 
 4 Hat der Betrieb oder die Bildungsstätte besondere Pflichten bei der Abgabe gefähr-
 
@@ -102,7 +96,7 @@ sind.
 
 5 Üben Personen im Betrieb oder in der Bildungsstätte Tätigkeiten mit Stoffen oder
 
-Zubereitungen aus, für die nach Artikel 7 Absätze 1 und 2 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 20056 eine Fachbewilligung erforderlich ist, so
+Zubereitungen aus, für die nach Artikel 7 Absätze 1 und 2 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 20057 eine Fachbewilligung erforderlich ist, so
 muss die Ansprechperson Auskunft darüber geben können, welche Personen über
 die entsprechenden Fachbewilligungen verfügen.
 Art. 3
@@ -112,6 +106,15 @@ Mitteilungspflicht
 1 Betriebe und Bildungsstätten müssen die Ansprechperson den kantonalen Voll-
 
 zugsbehörden unaufgefordert mitteilen, wenn sie:
+
+4
+5
+6
+7
+8
+
+2
+
 a.
 
 nach Artikel 52 ChemV ein Sicherheitsdatenblatt erstellen müssen;
@@ -136,8 +139,19 @@ folgende Stoffe oder Zubereitungen beruflich oder gewerblich verwenden:
 2. Holzschutzmittel präventiv oder kurativ gegen Schädlinge in Wohnbauten (Dachstöcken) im Auftrage Dritter,
 3. Biozidprodukte der Produktarten 14 (Rodentizide) und 18 (Insektizide,
 Akarizide und Produkte gegen andere Arthropoden) nach Anhang 10
-VBP7 im Auftrage Dritter, oder
+VBP8 im Auftrage Dritter, oder
 4. Mittel zur Desinfektion von Badewasser in Gemeinschaftsbädern.
+
+Fassung gemäss Art. 85 Ziff. 1 der Pflanzenschutzmittelverordnung vom 12. Mai 2010, in
+Kraft seit 1. Juli 2011 (AS 2010 2331).
+SR 916.161
+SR 814.82
+SR 814.81
+SR 813.12
+
+813.113.11
+
+Ansprechperson
 
 2 Die Abgabe von Motorentreibstoffen an Tanksäulen ist von der Mitteilungspflicht
 
@@ -146,18 +160,6 @@ nach Absatz 1 ausgenommen.
 
 reitungen umgehen, müssen die Ansprechperson der kantonalen Vollzugsbehörde
 mitteilen, wenn sie dazu aufgefordert werden.
-6
-7
-
-2
-
-SR 814.81
-SR 813.12
-
-813.113.11
-
-Ansprechperson
-
 Art. 4
 
 Form und Inhalt der Mitteilung der Ansprechperson
