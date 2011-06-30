@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20101101-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 16 marzo 2007 (Stato 1° novembre 2010)
+del 16 marzo 2007 (Stato 1° luglio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 1 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
@@ -75,6 +75,7 @@ Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° apr. 200
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
 2 In caso di approvvigionamento insufficiente del mercato nazionale, il Dipartimento
+
 federale dell’economia (DFE) può aumentare temporaneamente i contingenti per le
 merci della voce di tariffa 1701.1100 dopo aver sentito gli ambienti interessati.
 3 Dopo aver sentito gli ambienti interessati, il DFE può aumentare o ridurre i contin-
@@ -82,17 +83,17 @@ merci della voce di tariffa 1701.1100 dopo aver sentito gli ambienti interessati
 genti doganali per le merci della voce di tariffa 1701.9999 se i prezzi interni non
 corrispondono ai prezzi di mercato nell’Unione europea.
 4 La dichiarazione doganale di merci che fanno parte di contingenti doganali deve
+
 essere effettuata per via elettronica.
 5 Le quote di contingente doganale per contingenti doganali di cui al capoverso 1
 
 sono assegnate in base all’ordine di accettazione delle dichiarazioni doganali.
-
 6 Il giorno in cui il rispettivo contingente doganale è esaurito, il quantitativo rima-
 
 nente viene attribuito proporzionalmente ai richiedenti le cui domande sono pervenute quello stesso giorno.
+7 L’Amministrazione federale delle dogane pubblica periodicamente, per via elettro-
 
-7 L’Amministrazione federale delle dogane pubblica periodicamente, per via elettronica, lo stato d’utilizzazione dei contingenti doganali.
-
+nica, lo stato d’utilizzazione dei contingenti doganali.
 Art. 5
 
 Deroga per le merci competitive a livello internazionale
@@ -102,7 +103,6 @@ Deroga per le merci competitive a livello internazionale
 essere sospese, se una concessione di preferenze tariffali per le merci provenienti da
 questi Paesi comporta, o rischia di comportare, che dette merci soppiantino le merci
 provenienti da altri Paesi in sviluppo.
-
 2 Condizione per la sospensione di preferenze tariffali è la competitività sul mercato
 
 internazionale del Paese in questione in una sezione della nomenclatura dell’allegato
@@ -137,7 +137,7 @@ temporanea termina dopo lo sdebitamento.
 
 RS 0.632.11
 
-Ordinanza sulle preferenze tariffali
+O sulle preferenze tariffali
 
 Art. 7
 
@@ -149,10 +149,11 @@ Cooperazione amministrativa
 
 amministrativa e la cooperazione amministrativa sono rette dagli
 articoli 38–45 dell’ordinanza del 17 aprile 19967 sulle regole d’origine.
-2 Il DFE può sospendere tutte le preferenze tariffali concesse a un Paese beneficiario
 
+2 Il DFE può sospendere tutte le preferenze tariffali concesse a un Paese beneficiario
 se tale Paese non fornisce la collaborazione amministrativa in materia di controllo
 delle prove dell’origine o di lotta contro le pratiche fraudolente.
+
 Art. 8
 
 Ricorso alla clausola preferenziale
@@ -170,15 +171,16 @@ dell’agricoltura e la Segretaria di Stato dell’economia stabiliscono criteri
 Tra questi vi sono una crescita inusuale dei quantitativi importati, un aumento
 dell’offerta interna e una stagnazione della domanda interna, che comportano, o
 rischiano di comportare, un crollo dei prezzi alla produzione in Svizzera.
+
 3 Se le preferenze tariffali sono sospese in virtù del capoverso 1, le aliquote di dazio
 
 di cui all’allegato 2 sono applicabili per la durata della sospensione, per quanto
 concerne le linee tariffali interessate, a tutti i Paesi beneficiari di preferenze speciali
 ai sensi dell’articolo 6.
 4 Conformemente all’articolo 10 capoverso 4 della legge federale del 25 giugno
-
 19828 sulle misure economiche esterne, il Consiglio federale presenta un rapporto
 all’Assemblea federale sulle misure adottate secondo il capoverso 1.
+
 Art. 9
 
 Diritto previgente: abrogazione
@@ -219,7 +221,7 @@ La presente ordinanza entra in vigore il 1° aprile 2007.
 
 632.911
 
-Ordinanza sulle preferenze tariffali
+O sulle preferenze tariffali
 
 Allegato 110
 (art. 2, 5 cpv. 4, 6 cpv. 1 e 2)
@@ -239,7 +241,8 @@ Paesi che hanno aderito ad un’iniziativa internazionale per la
 riduzione del debito e che non sono ancora liberati dai debiti
 (art. 6 cpv. 2)
 Sospensioni delle preferenze tariffali
-(art. 5 cpv. 4; art. 2 cpv. 1 della legge sulle preferenze tariffali)
+(art. 5 cpv. 4; art. 2 cpv. 1 della L del 9 ott. 1981 sulle preferenze
+tariffali)
 
 A
 
@@ -251,12 +254,8 @@ AF
 AG
 AI
 AM
-AN
 AO
-AQ
 AR
-AS
-AW
 AZ
 BA
 BB
@@ -272,12 +271,8 @@ Afghanistan
 Antigua e Barbuda
 Anguilla
 Armenia
-Antille Olandesi
 Angola
-Antartico
 Argentina
-Samoa Americane
-Aruba
 Azerbaigian
 Bosnia-Erzegovina
 Barbados
@@ -291,6 +286,14 @@ Brasile
 
 X
 
+BT
+BY
+BZ
+
+Bhutan
+Bielorussia
+Belize
+
 10
 
 D E
@@ -300,9 +303,6 @@ X
 X
 X
 X
-
-X
-
 X
 Le aliquote di dazio preferenziali delle
 voci di tariffa 0901.1200/2200 (caffè)
@@ -312,9 +312,11 @@ saccarosio chimicamente puro, allo
 stato solido) della tariffa doganale
 svizzera non sono applicabili alle
 merci originarie di questo Paese.
+X
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del 25 mar. 2009 (RU 2009 1149). Aggiornato dal
-n. I dell’O del 17 set. 2010, in vigore dal 1° nov. 2010 (RU 2010 4097 4609).
+Nuovo testo giusta il n. I cpv. 1 dell’O del 10 giu. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2541). Per l’Ucraina (n. II di detta mod.) nonché l’Arabia Saudita, il Bahrain e
+l’Oman (RU 2011 2539), la data d’entrata in vigore sarà determinata più tardi.
 
 5
 
@@ -328,25 +330,11 @@ B
 
 C
 
-BT
-BV
-BY
-BZ
+D E
+
 CD
 
-Bhutan
-Isola Bouvet
-Bielorussia
-Belize
-Repubblica Democratica
-del Congo
-Repubblica Centrafricana
-Repubblica del Congo
-Costa d’Avorio
-Isole Cook
-Camerun
-Cina (Repubblica Popolare
-Cinese)
+X
 
 X
 
@@ -356,6 +344,15 @@ CI
 CK
 CM
 CN
+
+Repubblica Democratica
+del Congo
+Repubblica Centrafricana
+Repubblica del Congo
+Costa d’Avorio
+Isole Cook
+Camerun
+Cina
 
 CO
 CR
@@ -373,7 +370,11 @@ FJ
 FM
 GA
 GD
-6
+GE
+GH
+GM
+GN
+GQ
 
 Colombia
 Costa Rica
@@ -388,28 +389,25 @@ Sahara Occidentale
 Eritrea
 Etiopia
 Figi
-Stati Federati della
 Micronesia
 Gabon
 Grenada
+Georgia
+Ghana
+Gambia
+Guinea
+Guinea Equatoriale
 
-D E
+6
 
-X
-
-X
-
-X
-
-X
 X
 X
 Le aliquote di dazio preferenziali dei
-capitoli 50–64 della tariffa doganale
-svizzera (materie tessili, lavori di dette
-materie e calzature) e della voce di
-tariffa 9405.9912 (paralumi) non sono
-applicabili alle merci originarie di
+capitoli 50–64 (materie tessili, lavori
+di dette materie e calzature) e della
+voce di tariffa 9405.9912 (paralumi)
+della tariffa doganale svizzera non
+sono applicabili alle merci originarie di
 questo Paese, eccettuate le merci delle
 voci di tariffa ex 5007.2010 (pongée,
 habutai, honan, shantung, corah e
@@ -424,29 +422,33 @@ iuta e di cocco), 5701.1000/5703.9000,
 ex 6305.9000 (manufatti di cocco).
 
 X
+
+X
 X
 
 X
+X
+X
+
 X
 
 X
 
 632.911
 
-Ordinanza sulle preferenze tariffali
+O sulle preferenze tariffali
 
 A
 
 B
 
-GE
-GH
-GI
-GM
-GN
-GQ
-GS
-
+GT
+GW
+GY
+HN
+HT
+ID
+IN
 IQ
 IR
 JM
@@ -458,24 +460,13 @@ KM
 KN
 KP
 
-Georgia
-Ghana
-Gibilterra
-Gambia
-Guinea
-Guinea Equatoriale
-Georgia del Sud e isole
-Sandwich meridionali
 Guatemala
-Guam
 Guinea-Bissau
 Guyana
 Honduras
 Haiti
 Indonesia
 India
-Territori Britannici
-dell’Oceano Indiano
 Iraq
 Iran
 Giamaica
@@ -488,49 +479,53 @@ Saint Kitts e Nevis
 Corea del Nord
 
 KZ
+LA
+LC
+LK
+LR
+LY
+MD
+ME
+MG
+MH
+ML
+MM
 
 Kazakistan
-
-GT
-GU
-GW
-GY
-HN
-HT
-ID
-IN
-IO
+Laos
+Santa Lucia
+Sri Lanka
+Liberia
+Libia
+Moldavia
+Montenegro
+Madagascar
+Isole Marshall
+Mali
+Myanmar
 
 C
 
 D E
 
 X
-X
-X
-
-X
-X
 
 X
 
 X
 
 X
-
-X
-
 X
 X
 X
 
 X
 Le aliquote di dazio preferenziali dei
-capitoli 50–64 della tariffa doganale
-svizzera (materie tessili, lavori di dette
-materie e calzature) e della voce di
-tariffa 9405.9912 (paralumi) non sono
-applicabili alle merci originarie di
+capitoli 50–64 (materie tessili, lavori
+di dette materie e calzature) e della
+voce di tariffa 9405.9912 (paralumi)
+della tariffa doganale svizzera non
+sono applicabili alle merci originarie di
 questo Paese, eccettuate le merci delle
 voci di tariffa ex 5007.2010 (pongée,
 habutai, honan, shantung, corah e
@@ -544,6 +539,14 @@ iuta e di cocco), 5701.1000/5703.9000,
 5705.0000, 5805.0000, 6305.1000,
 ex 6305.9000 (manufatti di cocco).
 
+X
+X
+
+X
+
+X
+X
+X
 7
 
 632.911
@@ -556,55 +559,7 @@ B
 
 C
 
-LA
-LC
-LK
-LR
-LY
-MD
-ME
-MG
-MH
-ML
-MM
 MN
-MO
-
-Laos
-Santa Lucia
-Sri Lanka
-Liberia
-Libia
-Moldavia
-Montenegro
-Madagascar
-Isole Marshall
-Mali
-Myanmar
-Mongolia
-Macao
-
-X
-
-MP
-
-Isole Marianne
-Settentrionali
-Mauritania
-Montserrat
-Mauritius
-Maldive
-Malawi
-Malesia
-Mozambico
-Nuova Caledonia
-Niger
-Nigeria
-Nicaragua
-Nepal
-Nauru
-Niue
-
 MR
 MS
 MU
@@ -612,68 +567,18 @@ MV
 MW
 MY
 MZ
-NC
 NE
 NG
 NI
 NP
 NR
 NU
-8
-
-X
-
-D E
-
-X
-
-X
-X
-X
-Le aliquote di dazio preferenziali dei
-capitoli 50–64 della tariffa doganale
-svizzera (materie tessili, lavori di dette
-materie e calzature) e della voce di
-tariffa 9405.9912 (paralumi) non sono
-applicabili alle merci originarie di
-questo Paese, eccettuate le merci delle
-voci di tariffa ex 5007.2010 (pongée,
-habutai, honan, shantung, corah e
-tessuti simili dell’Estremo Oriente, di
-seta pura non mista con borra di seta,
-con cascami di borra di seta o con altre
-materie tessili, 5101.1100/1900,
-5307.2000, 5310.1000/9000,
-5607.9020, ex 5608.9000 (manufatti di
-iuta e di cocco), 5701.1000/5703.9000,
-5705.0000, 5805.0000, 6305.1000,
-ex 6305.9000 (manufatti di cocco).
-X
-X
-X
-X
-X
-X
-
-X
-
-632.911
-
-Ordinanza sulle preferenze tariffali
-
-A
-
-B
-
 OM
 PA
-PE
-PF
 PG
 PH
 PK
-PM
-PN
+PW
 PY
 RW
 SA
@@ -688,9 +593,7 @@ SR
 ST
 SV
 SY
-TC
 TD
-TF
 TG
 TH
 TJ
@@ -702,18 +605,27 @@ TT
 TV
 TZ
 UA
-UG
-UM
 
+Mongolia
+Mauritania
+Montserrat
+Mauritius
+Maldive
+Malawi
+Malesia
+Mozambico
+Niger
+Nigeria
+Nicaragua
+Nepal
+Nauru
+Niue
 Oman
 Panama
-Perù
-Polinesia Francese
 Papua Nuova Guinea
 Filippine
 Pakistan
-Saint Pierre e Miquelon
-Isole Pitcairn
+Palau
 Paraguay
 Ruanda
 Arabia Saudita
@@ -728,9 +640,7 @@ Suriname
 Sao Tome e Principe
 El Salvador
 Siria
-Isole Turks e Caicos
 Ciad
-Territori Francesi del Sud
 Togo
 Thailandia
 Tagikistan
@@ -742,30 +652,21 @@ Trinidad e Tobago
 Tuvalu
 Tanzania
 Ucraina
-Uganda
-Isole Minori degli
-Stati Uniti
-Uruguay
-Uzbekistan
-Saint Vincent e Grenadine
-Venezuela
-Isole Vergini Britanniche
-Isole Vergini Americane
 
-UY
-UZ
-VC
-VE
-VG
-VI
-
-C
+8
 
 D E
 
 X
 X
 X
+X
+X
+X
+
+X
+X
+X
 
 X
 
@@ -776,28 +677,20 @@ X
 X
 
 X
-
 X
-
-X
-
-X
-
-X
-
 X
 
 X
 
 X
 X
-X
 
-9
+X
+X
 
 632.911
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
+O sulle preferenze tariffali
 
 A
 
@@ -805,6 +698,11 @@ B
 
 C
 
+UG
+UY
+UZ
+VC
+VE
 VN
 VU
 WF
@@ -814,6 +712,11 @@ YE
 ZM
 ZW
 
+Uganda
+Uruguay
+Uzbekistan
+Saint Vincent e Grenadine
+Venezuela
 Vietnam
 Vanuatu
 Wallis e Futuna
@@ -823,18 +726,20 @@ Jemen
 Zambia
 Zimbabwe
 
-10
-
-X
-X
-X
 X
 
 D E
 
+X
+X
+X
+X
+
+9
+
 632.911
 
-Ordinanza sulle preferenze tariffali
+Ordinamento tariffale a favore dei Paesi in sviluppo
 
 Allegato 211
 (art. 3 e 4)
@@ -866,6 +771,8 @@ esente
 
 11
 12
+
+10
 
 10.—
 10.—
@@ -935,19 +842,20 @@ esente
 9.—
 9.—
 
-Nuovo testo giusta il n. II cpv. 1dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009
-(RU 2009 1149).
+Nuovo testo giusta il n. II cpv. 1 dell’O del 25 mar. 2009 (RU 2009 1149). Aggiornato dal
+n. I cpv. 2 dell’O del 10 giu. 2011, in vigore dal 1° lug. 2011 (RU 2011 2541).
 RS 632.10, all.
-
-11
 
 632.911
 
+O sulle preferenze tariffali
+
 Voce di tariffa
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
-
 Aliquota di dazio preferenziale
+
+Contingenti doganali; disposizioni particolari
+
 applicabile Aliquota normale
 meno
 
@@ -1001,10 +909,6 @@ meno
 
 13
 
-12
-
-elemento mobile
-
 esente
 esente
 esente
@@ -1057,13 +961,15 @@ esente
 em13
 em
 
-Contingenti doganali; disposizioni particolari
+elemento mobile
+
+11
 
 632.911
 
-Ordinanza sulle preferenze tariffali
-
 Voce di tariffa
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
 
 Aliquota di dazio preferenziale
 
@@ -1130,6 +1036,8 @@ esente
 esente
 esente
 
+12
+
 6.—
 8.—
 10.—
@@ -1166,9 +1074,10 @@ esente
 esente
 5.—
 5.—
-
-miele d’acacia
-altro
+esente
+esente
+esente
+5.—
 
 17.—
 20.—
@@ -1177,20 +1086,19 @@ altro
 
 5.—
 
-esente
-esente
-esente
-5.—
-
-13
+miele d’acacia
+altro
 
 632.911
 
+O sulle preferenze tariffali
+
 Voce di tariffa
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
-
 Aliquota di dazio preferenziale
+
+Contingenti doganali; disposizioni particolari
+
 applicabile Aliquota normale
 meno
 
@@ -1248,8 +1156,6 @@ meno
 70 90
 90 40/90 41
 
-14
-
 esente
 esente
 esente
@@ -1306,13 +1212,13 @@ esente
 
 5.—
 
-Contingenti doganali; disposizioni particolari
+13
 
 632.911
 
-Ordinanza sulle preferenze tariffali
-
 Voce di tariffa
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
 
 Aliquota di dazio preferenziale
 
@@ -1369,6 +1275,8 @@ meno
 20 10/20 11
 20 20/20 21
 
+14
+
 5.—
 esente
 5.—
@@ -1385,12 +1293,6 @@ esente
 10.—
 50 %
 
-CN
-altri Paesi tranne CN
-aglio e pomodori, non mescolati: CN
-aglio e pomodori, non mescolati: altri
-Paesi tranne CN
-
 esente
 esente
 esente
@@ -1430,13 +1332,17 @@ esente
 
 5.—
 
-15
+CN
+altri Paesi tranne CN
+aglio e pomodori, non mescolati: CN
+aglio e pomodori, non mescolati: altri
+Paesi tranne CN
 
 632.911
 
-Voce di tariffa
+O sulle preferenze tariffali
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
+Voce di tariffa
 
 Aliquota di dazio preferenziale
 
@@ -1471,6 +1377,10 @@ meno
 40 90
 1007. 00 90
 1008. 90 59
+
+esente
+esente
+esente
 
 esente
 esente
@@ -1515,12 +1425,6 @@ esente
 esente
 esente
 
-16
-
-esente
-esente
-esente
-
 esente
 esente
 esente
@@ -1541,13 +1445,16 @@ esente
 15.50
 
 Quinoa (Chenopodium quinoa), Amarant
-(Amaranthus tricolor) e Kañiwa (Chenopodium pallidicaule)
+(Amaranthus L.) e Kañiwa
+(Chenopodium pallidicaule)
+
+15
 
 632.911
 
-Ordinanza sulle preferenze tariffali
-
 Voce di tariffa
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
 
 Aliquota di dazio preferenziale
 
@@ -1654,6 +1561,8 @@ esente
 esente
 esente
 
+16
+
 per usi tecnici
 per usi tecnici
 per usi tecnici
@@ -1686,13 +1595,11 @@ per usi tecnici
 per usi tecnici
 per usi tecnici
 
-17
-
 632.911
 
-Voce di tariffa
+O sulle preferenze tariffali
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
+Voce di tariffa
 
 Aliquota di dazio preferenziale
 
@@ -1806,27 +1713,27 @@ esente
 1805. 00 00
 1806. 10 10/90 69
 
-18
-
-esente
-esente
-em
-esente
-em
-esente
-em
-
 contingente doganale annuale di 7 000 t
 peso netto, solo a uso commestibile, non
 per raffinazione)
 contingente doganale annuale di 10 000 t
 peso netto
 
+esente
+esente
+em
+esente
+em
+esente
+em
+
+17
+
 632.911
 
-Ordinanza sulle preferenze tariffali
-
 Voce di tariffa
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
 
 Aliquota di dazio preferenziale
 
@@ -1921,6 +1828,11 @@ esente
 21 20, 29 20
 
 esente
+esente
+
+18
+
+esente
 
 cuori di palma; ignami, patate dolci e
 parti commestibili di piante simili con
@@ -1949,19 +1861,14 @@ prugne
 12.50
 non a base di frutta a granella, ciliege o
 prugne
-
-esente
-esente
 14.—
 14.—
-
-19
 
 632.911
 
-Voce di tariffa
+O sulle preferenze tariffali
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
+Voce di tariffa
 
 Aliquota di dazio preferenziale
 
@@ -2020,8 +1927,6 @@ meno
 2309. 10 21
 10 29
 
-20
-
 esente
 esente
 esente
@@ -2077,11 +1982,13 @@ non a base di frutta a granella
 6.40
 5.50
 
+19
+
 632.911
 
-Ordinanza sulle preferenze tariffali
-
 Voce di tariffa
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
 
 Aliquota di dazio preferenziale
 
@@ -2135,6 +2042,8 @@ meno
 3814. 00 90/
 3816. 00 00
 
+20
+
 esente
 esente
 
@@ -2168,26 +2077,26 @@ esente
 
 esente
 esente
+esente
+esente
+esente
+esente
 
 30 %
 
 CN
 altri Paesi tranne CN
 
-esente
-esente
-esente
-esente
-
-21
-
 632.911
+
+O sulle preferenze tariffali
 
 Voce di tariffa
 
-Ordinamento tariffale a favore dei Paesi in sviluppo
-
 Aliquota di dazio preferenziale
+
+Contingenti doganali; disposizioni particolari
+
 applicabile Aliquota normale
 meno
 
@@ -2236,8 +2145,6 @@ meno
 6305. 20 00/
 6309. 00 00
 
-22
-
 esente
 esente
 esente
@@ -2274,18 +2181,15 @@ esente
 esente
 50 %
 
-Contingenti doganali; disposizioni particolari
-
-Ordinanza sulle preferenze tariffali
-
-Voce di tariffa
-
-Aliquota di dazio preferenziale
+21
 
 632.911
 
-Contingenti doganali; disposizioni particolari
+Voce di tariffa
 
+Ordinamento tariffale a favore dei Paesi in sviluppo
+
+Aliquota di dazio preferenziale
 applicabile Aliquota normale
 meno
 
@@ -2295,9 +2199,23 @@ meno
 6602. 00 00/
 9706. 00 00
 
+22
+
 esente
 esente
 esente
+
+Contingenti doganali; disposizioni particolari
+
+O sulle preferenze tariffali
+
+632.911
+Allegato 2a14
+
+14
+
+Introdotto dal n. II cpv. 2 dell’O del 7 dic. 2007 (RU 2007 7053). Abrogato dal II cpv. 2
+dell’O del 25 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1149).
 
 23
 
@@ -2305,18 +2223,6 @@ esente
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
-Allegato 2a14
-
-14
-
-24
-
-Introdotto dal n. II cpv. 2 dell’O del 7 dic. 2007 (RU 2007 7053). Abrogato dal II cpv. 2
-dell’O del 25 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1149).
-
-Ordinanza sulle preferenze tariffali
-
-632.911
 Allegato 3
 (art. 10)
 
@@ -2336,10 +2242,4 @@ chimicamente puro, allo stato solido):
 1° luglio 2008 – riduzione dell’80 % dell’aliquota normale
 1° luglio 2009 – riduzione completa
 
-25
-
-632.911
-
-26
-
-Ordinamento tariffale a favore dei Paesi in sviluppo
+24
