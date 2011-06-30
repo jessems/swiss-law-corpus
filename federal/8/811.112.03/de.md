@@ -4,89 +4,55 @@ sr: "811.112.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/541"
 title: "Verordnung des EDI vom 20. August 2007 über die Akkreditierung der Weiterbildungsgänge der universitären Medizinalberufe"
 lang: "de"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/541/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-541-20070901-de-pdf-a.pdf"
-format: "pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/541/20110701/de/xml/fedlex-data-admin-ch-eli-cc-2007-541-20110701-de-xml-1.xml"
+format: "akn"
 ---
 
 811.112.03
-Verordnung des EDI
-über die Akkreditierung der Weiterbildungsgänge
-der universitären Medizinalberufe
-vom 20. August 2007 (Stand am 1. September 2007)
+
+Verordnung des EDI <br>über die Akkreditierung der Weiterbildungsgänge <br>der universitären Medizinalberufe
+
+vom 20. August 2007 (Stand am 1. Juli 2011)
 
 Das Eidgenössische Departement des Innern (EDI),
-gestützt auf Artikel 11 Absatz 6 der Verordnung vom 27. Juni 20071 über Diplome,
-Ausbildung, Weiterbildung und Berufsausübung in den universitären
-Medizinalberufen,
+
+gestützt auf Artikel 11 Absatz 6 der Verordnung vom 27. Juni 2007[^1] über Diplome, <br>Ausbildung, Weiterbildung und Berufsausübung in den universitären <br>Medizinalberufen,
+
 verordnet:
-Art. 1
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Diese Verordnung bestimmt die Qualitätsstandards für Weiterbildungsgänge der
-universitären Medizinalberufe.
-Art. 2
+Diese Verordnung bestimmt die Qualitätsstandards für Weiterbildungsgänge der universitären Medizinalberufe.
 
-Akkreditierte Weiterbildungsgänge
+###### Art. 2 Akkreditierte Weiterbildungsgänge
 
 Akkreditiert werden die Weiterbildungsgänge, die zu einem eidgenössischen Weiterbildungstitel führen in:
-a.
 
-Humanmedizin;
+- a. Humanmedizin;
+- b. Zahnmedizin;
+- c. Chiropraktik; oder
+- d.[^2] Pharmazie.
 
-b.
+###### Art. 3 Qualitätsstandards
 
-Zahnmedizin; oder
+<sup>1</sup> Die Qualitätsstandards konkretisieren das Akkreditierungskriterium gemäss Artikel 25 Absatz 1 Buchstabe b des Medizinalberufegesetzes vom 23. Juni 2006[^3] (MedBG) für die Weiterbildungsgänge nach Artikel 2.
 
-c.
+<sup>2</sup> Weiterbildungsgänge, die akkreditiert werden sollen, werden daraufhin überprüft, ob sie diese Qualitätsstandards erfüllen, um festzustellen, ob sie dem gesetzlichen Akkreditierungskriterium nach Absatz 1 genügen.
 
-Chiropraktik.
+<sup>3</sup> Es gelten die Qualitätsstandards gemäss Anhang.
 
-Art. 3
-
-Qualitätsstandards
-
-1 Die Qualitätsstandards konkretisieren das Akkreditierungskriterium gemäss Arti-
-
-kel 25 Absatz 1 Buchstabe b des Medizinalberufegesetzes vom 23. Juni 20062
-(MedBG) für die Weiterbildungsgänge nach Artikel 2.
-2 Weiterbildungsgänge, die akkreditiert werden sollen, werden daraufhin überprüft,
-
-ob sie diese Qualitätsstandards erfüllen, um festzustellen, ob sie dem gesetzlichen
-Akkreditierungskriterium nach Absatz 1 genügen.
-3 Es gelten die Qualitätsstandards gemäss Anhang.
-
-Art. 4
-
-Inkrafttreten
+###### Art. 4 Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2007 in Kraft.
 
-AS 2007 4081
-1
-SR 811.112.0
-2
-SR 811.11
-
-1
-
-811.112.03
-
-Medizinalpersonen
-
 Anhang
+
 (Art. 3 Abs. 3)
 
-Qualitätsstandards für die Akkreditierung
-der Weiterbildungsgänge in Humanmedizin,
-Zahnmedizin und Chiropraktik3
+# Qualitätsstandards für die Akkreditierung <br>der Weiterbildungsgänge in Humanmedizin, <br>Zahnmedizin, Chiropraktik und Pharmazie<sup>[^4]</sup>
 
-3
-
-2
-
-Die Qualitätsstandards werden in der Amtlichen Sammlung des Bundesrechts (AS) und in
-der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht. Sie können
-beim Bundesamt für Gesundheit, Direktionsbereich Gesundheitspolitik, 3003 Bern oder
-unter der Internetadresse www.bag.admin.ch eingesehen werden.
+[^1]: SR 811.112.0
+[^2]: Eingefügt durch Ziff. I der V des EDI vom 1. Juni 2011, in Kraft seit vom 1. Juli 2011 (AS 2011 2915).
+[^3]: SR 811.11
+[^4]: Die Qualitätsstandards werden weder in der Amtlichen Sammlung (AS) noch in der Systematischen Sammlung (SR) veröffentlicht. Sie können beim Bundesamt für Gesundheit, Direktionsbereich Gesundheitspolitik, 3003 Bern oder auf folgender Internetseite eingesehen werden: www.bag.admin.ch
