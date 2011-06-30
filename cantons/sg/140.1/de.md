@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "140.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/76487/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/76488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15305"
 format: "pdf"
 ---
@@ -1011,9 +1011,9 @@ a) ihre Geschäftsordnung;
 b) Organisation und Zuständigkeit der Staatsverwaltung;
 c) Planung und Steuerung der Staatstätigkeit;
 d) ...;
-e) Archivierung der Akten;
+e) ...;
 f) Finanzhaushalt, Rechnungsführung und Finanzkontrolle;
-g) den Staatsdienst und die Mitwirkung.
+g) ... .
 Änderung bisherigen Rechts
 a) Gemeindegesetz
 Art. 96.
@@ -1136,7 +1136,9 @@ Nachtrag vom 31. Juli 2007, nGS 42-100; Art. 1 des G über die Umsetzung
 der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen
 Bund und Kantonen vom 23. September 2007, nGS 43-40 (sGS 813.6); IV.
 Nachtrag vom 10. Juni 2008, nGS 43-108; V. Nachtrag vom 10. Juni 2008,
-nGS 43-109; Art. 41 des Datenschutzgesetzes vom 20. Januar 2009, nGS 4437 (sGS 142.1); VI. Nachtrag vom 16. November 2010, nGS 46-1.
+nGS 43-109; Art. 41 des Datenschutzgesetzes vom 20. Januar 2009, nGS 4437 (sGS 142.1); VI. Nachtrag vom 16. November 2010, nGS 46-1; Art. 27
+des G über Aktenführung und Archivierung vom 19. April 2011, nGS 46-68
+(sGS 147.1).
 2 ABl 1993, 758.
 3 Aufgehoben; nGS 25-61 (sGS 111.1).
 4 Überholt; nGS 18-2 (sGS 111.11).
@@ -1178,9 +1180,9 @@ Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 39 Fassung gemäss VI. Nachtrag.
 40 Aufgehoben durch IV. Nachtrag.
 41 Aufgehoben durch IV. Nachtrag.
+
 42 Eingefügt durch III. Nachtrag.
 43 Eingefügt durch III. Nachtrag.
-
 44 Eingefügt durch III. Nachtrag.
 45 Geändert durch Datenschutzgesetz.
 46 Eingefügt durch III. Nachtrag.
@@ -1251,9 +1253,9 @@ Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 109 Fassung gemäss IV. Nachtrag.
 110 Geändert durch V. Nachtrag zur VRP.
 111 Fassung gemäss IV. Nachtrag.
-112 In Vollzug ab 1. Juli 1996.
-113 Fassung gemäss III. Nachtrag.
 
+112
+113
 114
 115
 116
@@ -1273,7 +1275,9 @@ Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 130
 131
 
-Geändert durch Datenschutzgesetz.
+In Vollzug ab 1. Juli 1996.
+Fassung gemäss III. Nachtrag.
+Geändert durch G über Aktenführung und Archivierung.
 sGS 151.2.
 In Vollzug ab 1. Januar 1996.
 Überholt durch II. NG zum VG, nGS 35-35 (sGS 161.1).
