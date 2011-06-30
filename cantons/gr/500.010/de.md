@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/45834/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/45838/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Produktenamen.
 
 1) BR 110.100
 
-1.01.2011
+1.07.2011
 
 1
 
@@ -118,18 +118,18 @@ vom 13. April 2010; am 1. Mai 2010 in Kraft getreten.
 
 2
 
-1.01.2011
+1.07.2011
 
 Verordnung zum Gesundheitsgesetz
 
 500.010
 
-5
 Bei Widerhandlungen von Kindern und Jugendlichen, die zum Zeitpunkt
 der Tat das 15. Altersjahr noch nicht vollendet haben, findet das Ordnungsbussenverfahren keine Anwendung.
 
+5
+
 Art. 7
-1
 Die Quittung bestätigt lediglich den Empfang des bezahlten Ordnungs- c) Inhalt der
 Quittung und des
 bussenbetrages. Sie ist anonym.
@@ -142,10 +142,12 @@ c) den Bussenbetrag;
 d) den Hinweis, dass das ordentliche Verwaltungsstrafverfahren durchgeführt wird, sofern die Busse nicht innert 30 Tagen bezahlt wird;
 e) das Datum der Abgabe des Bussenformulars;
 f) die Unterschrift des Polizeiorgans.
+1
+
 Art. 8
-Zum Konsum als Betäubungsmittel geeignet sind alle Hanfsorten, deren Hanfanbau
-Gehalt an Tetrahydrocannabinol (THC) zum Zeitpunkt der Ernte voraus- 1. Grundsatz
-sichtlich 0,3 Prozent übersteigt.
+2)Zum Konsum als Betäubungsmittel geeignet sind alle Hanfsorten, de- Hanfanbau
+ren Gehalt an Tetrahydrocannabinol (THC) zum Zeitpunkt der Ernte vor- 1. Grundsatz
+aussichtlich 1.0 Prozent übersteigt.
 2
 Das Gesundheitsamt ist berechtigt, zur Abklärung, ob der angebaute
 Hanf zum Konsum als Betäubungsmittel geeignet ist, Proben zu erheben.
@@ -160,21 +162,20 @@ medizinischer Begleitung erfolgt.
 Art. 10
 1
 Personen, die zehn und mehr Hanfpflanzen anbauen, haben dies dem 3. Meldepflicht
-Gesundheitsamt zu melden. Die Meldung hat zu erfolgen, bevor die
-angebauten Pflanzen eine Höhe von zehn Zentimeter, berechnet vom
-Wurzelansatz bis zum Pflanzenspitz, erreicht haben.
+Gesundheitsamt zu melden. Die Meldung hat zu erfolgen, bevor die angebauten Pflanzen eine Höhe von zehn Zentimeter, berechnet vom Wurzelansatz bis zum Pflanzenspitz, erreicht haben.
 2
 Die Meldung hat folgende Angaben beziehungsweise Unterlagen zu umfassen:
-a) die anzubauende Sorte;
 1) BR 500.000
+2) Fassung gemäss RB vom 28. Juni 2011; am 1. Juli 2011 in Kraft getreten.
 
-1.01.2011
+1.07.2011
 
 3
 
 500.010
 
 Verordnung zum Gesundheitsgesetz
+a) die anzubauende Sorte;
 b) die Herkunft des Saatgutes;
 c) die genaue Örtlichkeit und Grösse der Anbaufläche;
 d) die verantwortlichen Produzenten;
@@ -230,7 +231,7 @@ Gesundheitsamt anerkannten Weiterbildung in Behandlungspflege und
 Medikamentenlehre und Personen mit SRK-anerkanntem ausländischem
 Diplom oder gleichwertiger Ausbildung.
 
-1.01.2011
+1.07.2011
 
 Verordnung zum Gesundheitsgesetz
 
@@ -269,7 +270,7 @@ a) Qualitativ
 die qualitativen Anforderungen in personeller Hinsicht, wenn:
 a) die Leiterin oder der Leiter des Angebotes über ein vom Gesundheitsamt anerkanntes Diplom als Heimleiterin oder Heimleiter oder eine
 gleichwertige Ausbildung verfügt;
-1.01.2011
+1.07.2011
 
 5
 
@@ -297,12 +298,10 @@ b) Quantitativ
 
 Art. 17
 1 1)
-Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen
-erfüllen die quantitativen Anforderungen in personeller Hinsicht, wenn
-der für eine angemessene Pflege und Betreuung der Bewohnerinnen und
-Bewohner, die Qualitätssicherung und die Betreuung der Lernenden notwendige Personalbestand vorhanden ist ist und die von der Regierung
-festgelegte Anzahl an Ausbildungs- und Praktikumsplätzen für
-Gesundheits- und Sozialberufe zur Verfügung gestellt wird.
+Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen erfüllen die quantitativen Anforderungen in personeller Hinsicht, wenn der für
+eine angemessene Pflege und Betreuung der Bewohnerinnen und Bewohner, die Qualitätssicherung und die Betreuung der Lernenden notwendige
+Personalbestand vorhanden ist ist und die von der Regierung festgelegte
+Anzahl an Ausbildungs- und Praktikumsplätzen für Gesundheits- und Sozialberufe zur Verfügung gestellt wird.
 2
 Der notwendige Personalbestand ist wie folgt zu ermitteln:
 Multiplikation der BESA-Punkte aller Bewohnerinnen und Bewohner des
@@ -315,13 +314,13 @@ a) 15 Prozent für nicht KVG-pflichtige Leistungen;
 b) zehn Minuten Zeitaufwand pro Tag und Bewohnerin oder Bewohner
 der BESA-Stufe 0.
 
-1) Fassung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am 1.
+1) Fassung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
 
-Januar 2011 in Kraft getreten
+1. Januar 2011 in Kraft getreten
 
 6
 
-1.01.2011
+1.07.2011
 
 Verordnung zum Gesundheitsgesetz
 
@@ -368,7 +367,7 @@ Prozent der geleisteten Stunden interne oder externe Wieterbildungen.
 3) Einfügung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
 
 1. Januar 2011 in Kraft getreten
-1.01.2011
+1.07.2011
 
 7
 
@@ -422,7 +421,7 @@ Art. 21
 Die Dienste der häuslichen Pflege und Betreuung erfüllen die quantitativen Anforderungen in personeller Hinsicht, wenn
 a) die Personalstruktur gemäss Artikel 22 litera c und d gegeben ist;
 
-1.01.2011
+1.07.2011
 
 Verordnung zum Gesundheitsgesetz
 b)
@@ -466,63 +465,49 @@ verrichtet werden.
 3) Fassung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am 1.
 
 Januar 2011 in Kraft getreten
-
-1.01.2011
+1.07.2011
 
 9
 
 500.010
 
-Qualitätsmessungen
-
 Verordnung zum Gesundheitsgesetz
 
 III.
 
+Qualitätsmessungen
+
+Tätigkeitsgebiet
+
+Meldepflicht
+
 Qualitätsbeurteilung der Einrichtungen der Gesundheitspflege und der Angebote zur Pflege und Betreuung 1)
-
-1.
-
-ALLGEMEINE BESTIMMUNGEN
 
 Art. 22a 2)
 Die Einrichtungen der Gesundheitspflege, die Angebote zur stationären
 Pflege und Betreuung von betagten und pflegebedürftigen Personen sowie
 die Dienste der häuslichen Pflege und Betreuung haben sich an den von
 der Regierung festgelegten Qualitätsmessungen von gesamtschweizerischen Organisationen zu beteiligen.
+
+IV.
+
+Berufsausübungsbewilligungen 3)
+
+1.
+
+ALLGEMEINE BESTIMMUNGEN
+
 Art. 23
+1
 Personen, die im Besitze einer Berufsausübungsbewilligung sind, haben
 sich bei der Ausübung ihres Berufes auf das ihrer berufsspezifischen Ausund Weiterbildung entsprechendes Tätigkeitsgebiet zu beschränken.
 2
 Wenn die Behandlung des Zustandes einer Person ihre berufsspezifischen Kenntnisse und Fähigkeiten übersteigt, sind sie verpflichtet, eine
 Person beizuziehen, die über die entsprechenden berufsspezifischen
 Kenntnisse und Fähigkeiten verfügt.
-
-Tätigkeitsgebiet
-
-1
-
-Meldepflicht
-
-Art. 23a 3)
+Art. 23a 4)
 Die Aufgabe einer bewilligungspflichtigen Tätigkeit im Kanton und der
 Wechsel des Praxisstandortes sind dem Amt innert 20 Tagen zu melden.
-
-1) Fassung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am 1.
-
-Januar 2011 in Kraft getreten
-2) Einfügung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
-
-1. Januar 2011 in Kraft getreten
-3) Einfügung gemäss Art. 12 Abs. 2 VOzEGzHMG, BR 500.510; am 1. Januar
-
-2011 in Kraft getreten
-
-10
-
-1.01.2011
-
-Verordnung zum Gesundheitsgesetz
 
 2.
 
@@ -530,15 +515,36 @@ BESTIMMUNGEN ZU EINZELNEN BERUFEN
 
 Art.
 
-24 – 25 1)
+24 – 25 5)
+
+1) Fassung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am 1.
+
+Januar 2011 in Kraft getreten
+2) Einfügung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
+
+1. Januar 2011 in Kraft getreten
+3) Fassung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am 1.
+
+Januar 2011 in Kraft getreten
+4) Einfügung gemäss Art. 12 Abs. 2 VOzEGzHMG, BR 500.510; am 1. Januar
+
+2011 in Kraft getreten
+5) Aufgehoben gemäss Art. 12 Abs. 2 VOzEGzHMG, BR 500.510; am 1. Januar
+
+2011 in Kraft getreten
+
+10
+
+1.07.2011
+
+Verordnung zum Gesundheitsgesetz
 
 500.010
 
 Art. 26
 1
-Bei Komplikationen während der Schwangerschaft, der Geburt oder des Hebamme/Entbindungspfleger;
-Wochenbettes ist die Hebamme beziehungsweise der Entbindungspfleger Berufspflichten
-2
+Bei Komplikationen während der Schwangerschaft, der Geburt oder des Hebamme/EntWochenbettes ist die Hebamme beziehungsweise der Entbindungspfleger bindungspfleger;
+Berufspflichten 1
 )
 verpflichtet, eine Ärztin beziehungsweise einen Arzt beizuziehen.
 2
@@ -560,41 +566,46 @@ Art. 28
 Die Bewilligung zur Berufsausübung als Naturheilpraktikerin beziehungs- 2. Bewilligungsweise als Naturheilpraktiker wird im Umfang der Registrierung beim er- erteilung
 fahrungsmedizinischen Register beziehungsweise der durch Experten der
 betreffenden Berufsorganisation geprüften Methode oder Methodengruppe erteilt.
+Art. 29
+1
+Der Naturheilpraktikerin beziehungsweise dem Naturheilpraktiker ist die 3. Anwendung
+Anwendung von nicht verschreibungspflichtigen zugelassenen oder nicht von Arzneimitteln
+zulassungspflichtigen Arzneimitteln wie folgt gestattet:
+a) im Fachbereich Homöopathie für homöopathische Arzneimittel;
+b) im Fachbereich Traditionelle Chinesische Medizin für Arzneimittel
+der Traditionellen Chinesischen Medizin;
+1) Fassung
 
-1) Aufgehoben gemäss Art. 12 Abs. 2 VOzEGzHMG, BR 500.510; am 1. Januar
-
-2011 in Kraft getreten
 gemäss Art. 12 Abs. 2 VOzEGzHMG, BR 500.510; am 1. Januar 2011
 in Kraft getreten
 
-2) Fassung
-
-1.01.2011
+1.07.2011
 
 11
 
 500.010
 
 Verordnung zum Gesundheitsgesetz
+c)
 
-Art. 29
-1
-3. Anwendung
-Der Naturheilpraktikerin beziehungsweise dem Naturheilpraktiker ist die
-von Arzneimitteln Anwendung von nicht verschreibungspflichtigen zugelassenen oder nicht
-zulassungspflichtigen Arzneimitteln wie folgt gestattet:
-a) im Fachbereich Homöopathie für homöopathische Arzneimittel;
-b) im Fachbereich Traditionelle Chinesische Medizin für Arzneimittel
-der Traditionellen Chinesischen Medizin;
-c) im Fachbereich Traditionelle Europäische Naturheilkunde für alternativmedizinische Arzneimittel, ausgenommen jene der Fachbereiche
+im Fachbereich Traditionelle Europäische Naturheilkunde für alternativmedizinische Arzneimittel, ausgenommen jene der Fachbereiche
 Homöopathie und Traditionelle Chinesische Medizin.
 2
 Ihr beziehungsweise ihm ist es untersagt, Patientinnen und Patienten die
 Verwendung von verschreibungspflichtigen Arzneimitteln zu empfehlen.
 Sie beziehungsweise er hat die schriftliche Empfehlung von Arzneimitteln
 der Abgabekategorien C bis E als "Arzneimittelempfehlung" zu kennzeichnen.
+
+4. Berufspflichten
+
+Psychothera
+peutin / Psychotherapeut;
+Zulassungserfordernis
+
+12
+
 Art. 30
-4. Berufspflichten Der Naturheilpraktikerin beziehungsweise dem Naturheilpraktiker ist es
+Der Naturheilpraktikerin beziehungsweise dem Naturheilpraktiker ist es
 untersagt:
 a) Blutentnahmen und Injektionen vorzunehmen oder anderweitige
 Praktiken anzuwenden, die Körperverletzungen und Blutungen zur
@@ -605,13 +616,6 @@ Verrichtungen vorzunehmen;
 d) übertragbare meldepflichtige Krankheiten, einschliesslich Geschlechtskrankheiten, zu behandeln;
 e) Manipulationen an der Wirbelsäule und am Bewegungsapparat vorzunehmen;
 f) amtliche Gutachten, Zeugnisse und Bescheinigungen auszustellen.
-
-Psychothera
-peutin / Psychotherapeut;
-Zulassungserfordernis
-
-12
-
 Art. 31
 Die Bewilligung zur psychotherapeutischen Tätigkeit wird Bewerberinnen
 und Bewerbern ohne eidgenössisches Arztdiplom erteilt, wenn sie sich
@@ -620,34 +624,33 @@ a) einen Studienabschluss in Psychologie als Hauptfach oder in einer
 entsprechenden Fächerverbindung an einer schweizerischen Universität. Das Gesundheitsamt kann in begründeten Fällen eine abweichende Grundausbildung anerkennen;
 b) eine auf einer wissenschaftlich anerkannten Psychotherapiemethode
 basierende Ausbildung, deren Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt;
-1.01.2011
+c) die vertiefte Anwendung der gewählten Psychotherapiemethode auf
+die eigene Person sowie auf andere Personen unter fachlicher Kontrolle;
+d) ausreichende theoretische Kenntnisse im Gesamtbereich der Persönlichkeitsentwicklung und deren Störungen (einschliesslich des Kindes- und Jugendalters) auf wissenschaftlich anerkannten Grundlagen;
+
+1.07.2011
 
 Verordnung zum Gesundheitsgesetz
-c)
+e)
 
 500.010
 
-die vertiefte Anwendung der gewählten Psychotherapiemethode auf
-die eigene Person sowie auf andere Personen unter fachlicher Kontrolle;
-ausreichende theoretische Kenntnisse im Gesamtbereich der Persönlichkeitsentwicklung und deren Störungen (einschliesslich des Kindes- und Jugendalters) auf wissenschaftlich anerkannten Grundlagen;
 eine den Gesamtbereich psychopathologischer Zustände des Erwachsenen- und/oder des Kindes- und Jugendalters umfassende praktische
 Tätigkeit. Sie kann Teil der psychotherapeutischen Ausbildung sein;
 400 therapeutische Sitzungen.
 
-d)
-e)
 f)
 Art.
 
 32 1)
 
 Art. 33
+1
 Die Tätigkeit als Osteopathin oder als Osteopath bedarf einer Bewilli- Ostheopatie
 gung.
 2
 Die Berufsausübungsbewilligung als Osteopathin beziehungsweise Osteopath wird erteilt, wenn die Bewerberin beziehungsweise der Bewerber das
 interkantonale Diplom besitzt und die weiteren Voraussetzungen nach Artikel 30 des Gesundheitsgesetzes 2) erfüllt.
-1
 
 3.
 
@@ -668,7 +671,7 @@ RECHTE UND PFLICHTEN
 
 Art. 35
 Die kleinste Originalpackung bestimmt sich nach dem Arzneimittelkom- Arzneimittelabgabe durch
-pendium der Schweiz®.
+pendium der Schweiz.
 Ärztinnen und
 Ärzte
 
@@ -676,27 +679,23 @@ Art. 36
 Der kontinuierliche Notfalldienst ist gewährleistet, wenn eine Inhaberin Notfalldienst der
 beziehungsweise ein Inhaber eines eidgenössischen oder gesamtschweize- Apotheken
 risch anerkannten Diploms als Apothekerin oder Apotheker rund um die
+Uhr telefonisch erreichbar und die Medikamentenabgabe innert 30 Minuten sichergestellt ist.
+
 1) Aufgehoben gemäss Art. 12 Abs. 2 VOzEGzHMG, BR 500.510; am 1. Januar
 
 2011 in Kraft getreten
 2) BR 500.000
 
-1.01.2011
+1.07.2011
 
 13
 
 500.010
 
-Verordnung zum Gesundheitsgesetz
-Uhr telefonisch erreichbar und die Medikamentenabgabe innert 30 Minuten sichergestellt ist.
-
-IV.
 Übergangsbedingungen
 1. Bewilligungen
 
-2. Naturheilkunde
-
-Berufsausübungsbewilligungen 1)
+Verordnung zum Gesundheitsgesetz
 
 Art. 37
 1
@@ -707,43 +706,39 @@ Angebote zur stationären Pflege und Betreuung von Langzeitpatienten
 und von betagten Personen sowie von Diensten der häuslichen Pflege und
 Betreuung haben bis spätestens 31. Dezember 2010 die Bewilligungsvoraussetzungen gemäss Artikel 14 ff. beziehungsweise Artikel 19 ff. zu
 erfüllen.
+
 Art. 38
-Personen, die vor dem 1. April 2006 gestützt auf die Reglemente oder Statuten des shp, der SBO-TCM oder der SPAK von der Prüfung befreit wurden, wird die Bewilligung zur Berufsausübung ohne Erfüllung der Bewilligungsvoraussetzungen gemäss Artikel 27 erteilt.
+2. Naturheilkunde Personen, die vor dem 1. April 2006 gestützt auf die Reglemente oder Statuten des shp, der SBO-TCM oder der SPAK von der Prüfung befreit wurden, wird die Bewilligung zur Berufsausübung ohne Erfüllung der Bewilligungsvoraussetzungen gemäss Artikel 27 erteilt.
 
 V.
-
-Schlussbestimmungen 2)
-
 3. Dienste der
 häuslichen Pflege
 und Betreuung
-
-Art. 38a 3)
-Die Vorgabe gemäss Artikel 22 Litera a ist bis spätestens ab 1. Januar
-2013 zu erfüllen.
 
 Aufhebung
 bisherigen
 Rechts,
 Inkrafttreten
 
+Schlussbestimmungen 1)
+
+Art. 38a 2)
+Die Vorgabe gemäss Artikel 22 Litera a ist bis spätestens ab 1. Januar
+2013 zu erfüllen.
 Art. 39
-Die Verordnung zum Gesundheitsgesetz vom 28. März 2006 4) wird aufgehoben.
+1
+Die Verordnung zum Gesundheitsgesetz vom 28. März 2006 3) wird aufgehoben.
 2
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
-1
 
-1) Fassung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am 1.
+1) Einfügung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
 
-Januar 2011 in Kraft getreten
+1. Januar 2011 in Kraft getreten
 2) Einfügung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
 
 1. Januar 2011 in Kraft getreten
-3) Einfügung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
-
-1. Januar 2011 in Kraft getreten
-4) AGS 2006, KA 1173, AGS 2008, KA 441 und AGS 2008, KA 1602
+3) AGS 2006, KA 1173, AGS 2008, KA 441 und AGS 2008, KA 1602
 
 14
 
-1.01.2011
+1.07.2011
