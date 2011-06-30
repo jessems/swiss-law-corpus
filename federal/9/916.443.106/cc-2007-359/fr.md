@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2011-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110607/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110607-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 7 juin 2011)
+du 16 mai 2007 (Etat le 1er juillet 2011)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -245,7 +245,7 @@ Nouvelle teneur selon le ch. I al. 1 de l'O de l'OVF du 9 nov. 2010 (RO 2010 509
 (RO 2010 6291), le ch. I al. 1 de l'O de l'OVF du 2 mars 2011 (RO 2011 947), le ch. I
 des O de l'OVF du 4 mars 2011 (RO 2011 955), du 24 mars 2011 (RO 2011 1267), du
 30 mars 2011 (RO 2011 1301), du 14 avril 2011 (RO 2011 1571), du 9 mai 2011
-(RO 2011 1795), du 25 mai 2011 (RO 2011 2337) et du 6 juin 2011, en vigueur depuis le
+(RO 2011 1795), du 25 mai 2011 (RO 2011 2337), et du 6 juin 2011, en vigueur depuis le
 7 juin 2011 (RO 2011 2413).
 
 Ordonnance sur les contrôles OITE
@@ -940,9 +940,8 @@ Décision 2010/613/UE de la Commission du 8 octobre 2010
 portant dérogation aux décisions 92/260/CEE et 2004/211/CE
 en ce qui concerne l’admission temporaire de certains chevaux
 mâles enregistrés participant aux épreuves équestres organisées
-lors des épreuves préolympiques en 2011, des jeux Olympiques
-ou des jeux Paralympiques en 2012 au Royaume-Uni, version
-du JO L 268 du 12.10.2010, p. 40.
+lors des épreuves préolympiques en 2011, des jeux Olympiques ou des jeux Paralympiques en 2012 au Royaume-Uni,
+version du JO L 268 du 12.10.2010, p. 40.
 Décision 2008/698/CE de la Commission du 8 août 2008
 concernant l’admission temporaire et les importations dans la
 Communauté de chevaux enregistrés en provenance d’Afrique
@@ -956,8 +955,8 @@ manifestations culturelles
 Décision 93/195/CEE de la Commission du 2 février 1993,
 relative aux conditions sanitaires et à la certification sanitaire
 requises pour la réadmission de chevaux enregistrés en vue des
-courses, de la compétition et de manifestations culturelles après
-exportation temporaire, JO L 86 du 6.4.1993, p. 1;
+courses, de la compétition et de manifestations culturelles
+après exportation temporaire, JO L 86 du 6.4.1993, p. 1;
 modifiée en dernier lieu par la décision 2010/463/UE de la
 Commission du 20 août 2010 modifiant les décisions
 92/260/CEE, 93/195/CEE, 93/197/CEE et 2004/211/CE en ce
@@ -1021,9 +1020,9 @@ plumes sauvage, œufs et
 ovoproduits
 
 Règlement (CE) no 798/2008 de la Commission du 8 août 2008
-établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de
-volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
-vétérinaire, JO L 226 du 23.8.2008, p. 1;
+établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits
+de volailles peuvent être importés dans la Communauté et
+transiter par celle-ci ainsi que les règles en matière de certification vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 536/2011 de la Commission du 1er juin 2011 modifiant
 l’annexe II de la décision 2007/777/CE et l’annexe I du règlement (CE) no 798/2008 en ce qui concerne les inscriptions
@@ -1121,8 +1120,8 @@ Règlement (CE) no 318/2007 de la Commission du 23 mars
 importations de certains oiseaux dans la Communauté et les
 conditions de quarantaine qui leur sont applicables, JO L 84 du
 24.3.2007, p. 7;
-modifié en dernier lieu par le règlement (UE) no 239/2010 de la
-Commission du 22 mars 2010 modifiant le règlement (CE)
+modifié en dernier lieu par le règlement (UE) no 239/2010 de
+la Commission du 22 mars 2010 modifiant le règlement (CE)
 no 318/2007 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans la Communauté
 et les conditions de quarantaine qui leur sont applicables,
 JO L 75 du 23.3.2010, p. 18.
@@ -1219,9 +1218,6 @@ Parlement européen et du Conseil, portant dérogation au
 règlement (CE) no 852/2004 du Parlement européen et du
 Conseil et modifiant les règlements (CE) no 853/2004 et (CE)
 no 854/2004, JO L 338 du 22.12.2005, p. 27;
-modifié en dernier lieu par le règlement (CE) no 1250/2008 de
-la Commission du 12 décembre 2008 modifiant le règlement
-(CE) no 2074/2005 en ce qui concerne les exigences de certification applicables à l’importation des produits de la pêche
 
 17
 
@@ -1233,9 +1229,11 @@ Agriculture
 
 Texte législatif de l’UE
 
-ainsi que des mollusques bivalves, échinodermes, tuniciers et
-gastéropodes marins vivants destinés à la consommation
-humaine, JO L 337 du 16.12.2008, p. 31.
+modifié en dernier lieu par le règlement (CE) no 15/2011 de la
+Commission du 10 janvier 2011 modifiant le règlement (CE)
+no 2074/2005 en ce qui concerne les méthodes d’analyse
+reconnues des biotoxines marines chez les mollusques bivalves
+vivants, JO L 6 du 11.1.2011, p. 3.
 19. lait
 
 Règlement (UE) no 605/2010 de la Commission du 2 juillet
@@ -1264,8 +1262,9 @@ Règlement (CE) no 1774/2002 du Parlement européen et
 du Conseil du 3 octobre 2002 établissant des règles sanitaires
 applicables aux sous-produits animaux non destinés à la
 consommation humaine, JO L 273 du 10.10.2002, p. 1;
-modifié en dernier lieu par le règlement (UE) no 790/2010 de la
-Commission du 7 septembre 2010 modifiant les annexes VII,
+modifié en dernier lieu par le règlement (UE) no 790/2010 de
+la Commission du 7 septembre 2010 modifiant les annexes
+VII,
 X et XI du règlement (CE) no 1774/2002 du Parlement européen et du Conseil établissant des règles sanitaires applicables
 aux sous-produits animaux non destinés à la consommation
 humaine, JO L 237 du 8.9.2010, p. 1.
@@ -1274,8 +1273,8 @@ Conseil du 21 octobre 2009 établissant des règles sanitaires
 applicables aux sous-produits animaux et produits dérivés non
 destinés à la consommation humaine et abrogeant le règlement
 (CE) no 1774/2002 (règlement relatif aux sous-produits animaux), JO L 300 du 14.11.2009, p. 1;
-modifié en dernier lieu par la directive 2010/63/UE du Parlement européen et du Conseil du 22 septembre 2010 relative à la
-protection des animaux utilisés à des fins scientifiques, JO
+modifié en dernier lieu par la directive 2010/63/UE du Parlement européen et du Conseil du 22 septembre 2010 relative à
+la protection des animaux utilisés à des fins scientifiques, JO
 L 276 du 20.10.2010, p. 33.
 Règlement (UE) no 142/2011 de la Commission du
 25 février 2011 portant application du règlement (CE)
@@ -1318,8 +1317,8 @@ exigences de certification applicables à la mise sur le marché et
 à l’importation dans la Communauté d’animaux d’aquaculture
 et de produits issus de ces animaux et établissant une liste des
 espèces vectrices, JO L 337 du 16.12.2008, p. 41;
-modifié en dernier lieu par le règlement (UE) no 350/2011 de la
-Commission du 11 avril 2011 modifiant le règlement (CE)
+modifié en dernier lieu par le règlement (UE) no 350/2011 de
+la Commission du 11 avril 2011 modifiant le règlement (CE)
 no1251/2008 en ce qui concerne les exigences applicables à la
 mise sur le marché de lots d’huîtres creuses du Pacifique
 (Crassostrea gigas) destinés à des États membres ou parties
@@ -1346,26 +1345,15 @@ Parlement européen et du Conseil, portant dérogation au
 règlement (CE) no 852/2004 du Parlement européen et du
 Conseil et modifiant les règlements (CE) no 853/2004 et (CE)
 no 854/2004, JO L 338 du 22.12.2005, p. 27;
-modifié en dernier lieu par le règlement (CE) no 1250/2008 de
-la Commission du 12 décembre 2008 modifiant le règlement
-(CE) no 2074/2005 en ce qui concerne les exigences de certification applicables à l’importation des produits de la pêche
-ainsi que des mollusques bivalves, échinodermes, tuniciers et
-gastéropodes marins vivants destinés à la consommation
-humaine, JO L 337 du 16.12.2008, p. 31.
+modifié en dernier lieu par le règlement (CE) no 15/2011 de la
+Commission du 10 janvier 2011 modifiant le règlement (CE)
+no 2074/2005 en ce qui concerne les méthodes d’analyse
+reconnues des biotoxines marines chez les mollusques bivalves
+vivants, JO L 6 du 11.1.2011, p. 3.
 Décision 2006/199/CE de la Commission du 22 février 2006
 fixant les conditions particulières d’importation des produits de
 la pêche originaires des États-Unis d’Amérique, version du
 JO L 71 du 10.3.2006, p. 17.
-
-19
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif de l’UE
 
 24. cuisses de grenouilles et
 escargots
@@ -1373,19 +1361,28 @@ escargots
 Règlement (CE) no 2074/2005 de la Commission du 5 décembre 2005 établissant les mesures d’application relatives à
 certains produits régis par le règlement (CE) no 853/2004 du
 Parlement européen et du Conseil et à l’organisation des
+
+19
+
+916.443.106
+
+Catégorie
+
+Agriculture
+
+Texte législatif de l’UE
+
 contrôles officiels prévus par les règlements (CE) no 854/2004
 du Parlement européen et du Conseil et (CE) no 882/2004 du
 Parlement européen et du Conseil, portant dérogation au
 règlement (CE) no 852/2004 du Parlement européen et du
 Conseil et modifiant les règlements (CE) no 853/2004 et (CE)
 no 854/2004, JO L 338 du 22.12.2005, p. 27;
-modifié en dernier lieu par le règlement (CE) no 1250/2008 de
-la Commission du 12 décembre 2008 modifiant le règlement
-(CE) no 2074/2005 en ce qui concerne les exigences de certification applicables à l’importation des produits de la pêche ainsi
-que des mollusques bivalves, échinodermes, tuniciers et
-gastéropodes marins vivants destinés à la consommation
-humaine, JO L 337 du 16.12.2008, p. 31.
-
+modifié en dernier lieu par le règlement (CE) no 15/2011 de la
+Commission du 10 janvier 2011 modifiant le règlement (CE)
+no 2074/2005 en ce qui concerne les méthodes d’analyse
+reconnues des biotoxines marines chez les mollusques bivalves
+vivants, JO L 6 du 11.1.2011, p. 3.
 25. sperme, ovules et
 embryons d’ovins et de
 caprins
@@ -1413,12 +1410,11 @@ Parlement européen et du Conseil, portant dérogation au
 règlement (CE) no 852/2004 du Parlement européen et du
 Conseil et modifiant les règlements (CE) no 853/2004 et (CE)
 no 854/2004, JO L 338 du 22.12.2005, p. 27;
-modifié en dernier lieu par le règlement (CE) no 1250/2008 de
-la Commission du 12 décembre 2008 modifiant le règlement
-(CE) no 2074/2005 en ce qui concerne les exigences de certification applicables à l’importation des produits de la pêche ainsi
-que des mollusques bivalves, échinodermes, tuniciers et
-gastéropodes marins vivants destinés à la consommation
-humaine, JO L 337 du 16.12.2008, p. 31.
+modifié en dernier lieu par le règlement (CE) no 15/2011 de la
+Commission du 10 janvier 2011 modifiant le règlement (CE)
+no 2074/2005 en ce qui concerne les méthodes d’analyse
+reconnues des biotoxines marines chez les mollusques bivalves
+vivants, JO L 6 du 11.1.2011, p. 3.
 
 20
 
