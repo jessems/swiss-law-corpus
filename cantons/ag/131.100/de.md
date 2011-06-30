@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.100"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.100/versions/300/show_as_json"
+version: "2011-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.100/versions/1097/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1043"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die politischen Rechte
 
 (GPR)
 
-Vom 10.03.1992 (Stand 01.01.2010)
+Vom 10.03.1992 (Stand 01.07.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -342,7 +342,7 @@ beschliesst:
 
 ###### § 32 b) Wahlvorschläge
 
-<sup>1</sup> Im zweiten Wahlgang ist nur wählbar, wer innert 10 Tagen nach dem ersten Wahlgang durch mindestens 10 Stimmberechtigte des betreffenden Wahlkreises angemeldet wird. \*
+<sup>1</sup> Im zweiten Wahlgang ist nur wählbar, wer innert 10 Tagen nach dem ersten Wahlgang durch mindestens 10 Stimmberechtigte des betreffenden Wahlkreises angemeldet wird. Für die Wahl des Ständerates und des Regierungsrates beträgt diese Frist 5 Tage. \*
 
 <sup>2</sup> Der Anmeldung sind ein Wahlfähigkeitsausweis und eine schriftliche Wahlannahmeerklärung beizulegen.
 
@@ -825,6 +825,7 @@ Bd. 14 S. 169
 | 01.07.2008 | 01.01.2009 | § 65 Abs. 1 | geändert | 2008 S. 477 |
 | 01.07.2008 | 01.01.2009 | § 68 | totalrevidiert | 2008 S. 477 |
 | 01.07.2008 | 01.01.2009 | § 73 Abs. 1 | geändert | 2008 S. 477 |
+| 03.05.2011 | 01.07.2011 | § 32 Abs. 1 | geändert | 2011/3-23 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -857,6 +858,7 @@ Bd. 14 S. 169
 | § 30a | 01.07.2008 | 01.01.2009 | totalrevidiert | 2008 S. 477 |
 | § 30b | 07.03.2000 | 01.07.2000 | eingefügt | 2000 S. 84 |
 | § 32 Abs. 1 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
+| § 32 Abs. 1 | 03.05.2011 | 01.07.2011 | geändert | 2011/3-23 |
 | § 32 Abs. 3 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
 | § 32 Abs. 5 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
 | § 33 | 01.07.2008 | 01.01.2009 | totalrevidiert | 2008 S. 477 |
