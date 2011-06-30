@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Bundesgesetz vom 5. Oktober 2001 über den Schutz von Design (Designgesetz, DesG)"
 short: "DesG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20110101-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 232.12
 
 (Designgesetz, DesG)
-vom 5. Oktober 2001 (Stand am 1. Januar 2011)
+vom 5. Oktober 2001 (Stand am 1. Juli 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 122 und 123 der Bundesverfassung1,
@@ -43,7 +43,8 @@ tätsdatum ein identisches Design zugänglich gemacht worden ist, welches den in
 Schweiz beteiligten Verkehrskreisen bekannt sein konnte.
 3 Design weist keine Eigenart auf, wenn es sich nach dem Gesamteindruck von
 
-Design, welches den in der Schweiz beteiligten Verkehrskreisen bekannt sein konnte, nur in unwesentlichen Merkmalen unterscheidet.
+Design, welches den in der Schweiz beteiligten Verkehrskreisen bekannt sein
+konnte, nur in unwesentlichen Merkmalen unterscheidet.
 Art. 3
 
 Unschädliche Offenbarungen
@@ -261,14 +262,14 @@ Das Designrecht unterliegt der Zwangsvollstreckung.
 4. Abschnitt: Vertretung
 Art. 184
 Wer an einem Verwaltungsverfahren nach diesem Gesetz beteiligt ist und in der
-Schweiz keinen Wohnsitz oder Sitz hat, muss eine hier niedergelassene Vertretung
-bestellen.
+Schweiz keinen Wohnsitz oder Sitz hat, muss ein Zustellungsdomizil in der Schweiz
+bezeichnen.
 4
 
 4
 
-Fassung gemäss Anhang 1 Ziff. II 11 der Zivilprozessordnung vom 19. Dez. 2008, in
-Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Fassung gemäss Anhang Ziff. 2 des Patentanwaltsgesetzes vom 20. März 2009, in Kraft
+seit 1. Juli 2011 (AS 2011 2259; BBl 2008 407).
 
 232.12
 
@@ -579,9 +580,10 @@ Leistungsklage
 1 Die Rechtsinhaberin, die in ihren Rechten verletzt oder gefährdet wird, kann vom
 
 Gericht verlangen:
-a.
 
 12
+
+a.
 
 eine drohende Verletzung zu verbieten;
 
@@ -591,9 +593,9 @@ eine bestehende Verletzung zu beseitigen;
 
 c.
 
-die beklagte Partei zu verpflichten, Herkunft und Umfang der in ihrem Besitz befindlichen, widerrechtlich hergestellten Gegenstände anzugeben und
-Adressaten sowie Umfang einer Weitergabe an gewerbliche Abnehmerinnen
-und Abnehmer zu nennen.
+die beklagte Partei zu verpflichten, Herkunft und Umfang der in ihrem
+Besitz befindlichen, widerrechtlich hergestellten Gegenstände anzugeben
+und Adressaten sowie Umfang einer Weitergabe an gewerbliche Abnehmerinnen und Abnehmer zu nennen.
 
 Aufgehoben durch Anhang Ziff. 22 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
