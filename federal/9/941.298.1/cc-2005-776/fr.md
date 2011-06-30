@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/776"
 title: "Ordonnance du 23 novembre 2005 sur les émoluments de vérification et de contrôle en métrologie (Ordonnance sur les émoluments de vérification, OEmV)"
 short: "OEmV"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20110101-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de contrôle en métrologie
 941.298.1
 
 (Ordonnance sur les émoluments de vérification, OEmV1)
-du 23 novembre 2005 (Etat le 1er janvier 2011)
+du 23 novembre 2005 (Etat le 1er juillet 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 20 de la loi fédérale du 9 juin 1977 sur la métrologie2,
@@ -423,17 +423,20 @@ plus de
 plus de
 plus de
 plus de
-11
-
-6
-
-94 fr. 60
 
 jusqu’à
 50 jusqu’à
 100 jusqu’à
 200 jusqu’à
 300 jusqu’à
+
+catégorie en dm3
+
+11
+
+6
+
+94 fr. 60
 
 par pièce, en francs
 
@@ -448,18 +451,14 @@ par pièce, en francs
 17,30
 21,60
 25,90
+par pièce, en francs
 
-Nouvelle teneur selon le ch. II de l’O du 11 sept. 2009, en vigueur depuis le 1er janv.
-2011
-(RO 2009 4787).
+Nouvelle teneur selon le ch. II de l’O du 11 sept. 2009 (RO 2009 4787). Mise à jour selon
+le ch. I de l'O du 4 mai 2011, en vigueur depuis le 1er juillet 2011 (RO 2011 2191).
 
 941.298.1
 
 Ordonnance sur les émoluments de vérification
-
-catégorie en dm3
-
-par pièce, en francs
 
 plus de 400 jusqu’à 500
 plus de 500 jusqu’à 600
@@ -549,17 +548,16 @@ pour chaque produit examiné
 19 fr. 80
 3.2.3.2 Ensembles de mesurage pour les autres liquides
 (sauf pour le lait)
+3.2.4
 
 selon la durée du travail
+
+Ensembles de mesurage pour le lait
 7
 
 941.298.1
 
-3.2.4
-
 Commerce
-
-Ensembles de mesurage pour le lait
 
 3.2.4.1 Ensembles de mesurage sur camions-citernes, sur chariots
 ou dans les fromageries (installations compactes):
@@ -590,21 +588,8 @@ Majorations pour les installations libre-service pour distributeurs routiers
 Automates pour la totalisation
 des volumes par client
 
-par automate
-par totalisateur majoration
-
 3.3.2
-
-Installations desservies avec
-paiement immédiat à la caisse
-
 3.3.3
-
-Installations à prépaiement
-par automate
-automate avec lecteur de billets de banque
-majoration
-par compteur connecté
 
 3.3.4
 
@@ -612,10 +597,23 @@ par compteur connecté
 
 4
 
+par automate
+par totalisateur majoration
+
+Installations desservies avec
+paiement immédiat à la caisse
+
 30 fr. 80
 4 fr. 10
 
 selon la durée du travail
+
+Installations à prépaiement
+automate avec lecteur de billets de banque
+par automate
+majoration
+par compteur connecté
+
 30 fr. 80
 12 fr. 30
 
@@ -687,12 +685,12 @@ Poids de la classe F1
 
 8
 
+par pièce,
+en francs
+
 941.298.1
 
 Ordonnance sur les émoluments de vérification
-
-par pièce,
-en francs
 
 4.4
 
@@ -813,6 +811,8 @@ ou à conteneur)
 Instruments de pesage munis de deux
 dispositifs indicateurs
 
+émolument de base plus 10 %
+
 5.1.4
 
 Instruments de pesage à plusieurs récepteurs
@@ -832,8 +832,6 @@ Instruments de pesage à étendues multiples
 Instruments de pesage à échelons multiples
 
 émolument de base plus 20 %
-
-émolument de base plus 10 %
 
 9
 
@@ -1740,11 +1738,11 @@ Ordonnance sur les émoluments de vérification
 13
 
 Instruments de mesure pour le trafic routier
-Les émoluments de vérification sont les suivants:
 
 par appareil,
 en francs
 
+Les émoluments de vérification sont les suivants:
 13.1
 
 Instruments de mesure de la vitesse par radar
@@ -1799,15 +1797,15 @@ Rétrocession par instrument vérifié
 7,5 % de l’émolument facturé
 13.7.2 Instruments visés au ch. 13.6
 Rétrocession par instrument vérifié
-14
 
 10 % de l’émolument facturé
 
-Instruments de mesure des gaz d’échappement des chauffages
+14
+
+Instruments de mesure des effluents par les installations de chauffage
 Les émoluments de vérification sont les suivants:
 
-par contrôle,
-en francs
+par contrôle en francs
 
 14.1
 
@@ -1819,19 +1817,19 @@ Volume pour la détermination de l’indice de suie
 O2
 CO
 NO
-CO/H2O
+CO/H2
 NO2
 
-49,50
-11.—
-33.—
-27,50
-27,50
-27,50
-27,50
-27,50
-22.—
-22.—
+42.—
+9.—
+28.—
+23.—
+23.—
+23.—
+23.—
+23.—
+19.—
+19.—
 
 14.2
 
