@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.11"
 title: "Verordnung betreffend die Feuerpolizei und den Schutz gegen Elementarschäden"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/28937/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/28941/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6115"
 format: "pdf"
 ---
@@ -26,35 +26,30 @@ Arrête :
 CHAPITRE PREMIER
 Organisation et attribution
 Art. 1
+
 Le préfet
+
 En plus des attributions prévues à l’article 5 de la loi, le préfet :
-a) procède, dans chaque commune, à l’inspection du corps des sapeurspompiers, à la visite du matériel et des installations de défense contre
-l’incendie ;
-b) ordonne périodiquement des exercices régionaux de sapeurs-pompiers ;
+a) procède, périodiquement, à l’inspection des corps de sapeurs-pompiers ;
+b) …
 c) convoque, chaque année, dans le courant de novembre ou de décembre,
 les présidents des commissions locales du feu et les commandants de
 sapeurs-pompiers du district à un rapport qu’il préside ; il fait tenir un
 rapport détaillé, dont un exemplaire est remis à l’Etablissement
 cantonal d’assurance des bâtiments, dénommé ci-après Etablissement,
 dans les 30 jours ;
-d) se fait remettre, au moins 10 jours avant cette réunion :
-1. les procès-verbaux des séances des commissions locales du feu ;
-2. les registres des visites annuelles des bâtiments ;
-
+d) …
+e) autorise la mise en service des ascenseurs, des monte-charge et des
+escaliers mécaniques.
+Art. 2
+Le conseil communal
+En plus des attributions prévues à l’article 6 de la loi, le conseil communal :
 1
 
 Police du feu – R
 
 731.0.11
 
-3. l’inventaire du matériel de défense contre l’incendie ;
-4. l’état nominatif du corps de sapeurs-pompiers;
-e) autorise la mise en service des ascenseurs, des monte-charge et des
-escaliers mécaniques.
-Art. 2
-Le conseil communal
-En plus des attributions prévues à l’article 6 de la loi, le conseil
-communal :
 a) nomme le président et les membres de la commission locale du feu ;
 b) procure le matériel et les installations de défense contre l’incendie et
 veille à leur bon état d’entretien ;
@@ -70,12 +65,12 @@ Commission locale du feu
 a) En général
 1 La commission locale du feu est composée d’un membre du conseil
 communal, qui la préside, et d’au moins deux autres membres. Le
-commandant du corps de sapeurs-pompiers en fait partie de droit ; il peut
-se faire représenter par un officier.
+commandant du corps de sapeurs-pompiers en fait partie de droit ; il peut se
+faire représenter par un officier.
 2 En plus des attributions prévues à l’article 7 de la loi, la commission
 locale du feu :
-a) procède aux contrôles des bâtiments en construction avant de délivrer
-le permis d’occuper ;
+a) procède aux contrôles des bâtiments en construction avant de délivrer le
+permis d’occuper ;
 b) effectue les visites périodiques du feu ;
 c) veille à ce que les propriétaires remédient aux défectuosités constatées
 par les ramoneurs ;
@@ -83,15 +78,7 @@ d) veille à ce que les prescriptions concernant la fermentation des
 fourrages soient observées ;
 e) donne les ordres nécessaires pour conformer les bâtiments et les
 installations aux prescriptions de la police du feu.
-
-2
-
-Police du feu – R
-
-731.0.11
-
 3 La commission locale du feu peut déléguer l’exécution des contrôles et
-
 visites à une personne disposant d’une formation reconnue d’expert
 communal de protection incendie. L’expert fait rapport à la commission.
 Art. 3a
@@ -103,6 +90,12 @@ ont pour objet le contrôle de l’ensemble des bâtiments et des constructions
 afin de veiller à la sécurité des personnes, des animaux et des biens
 conformément à la loi et au règlement.
 2 La visite du feu doit se faire :
+2
+
+Police du feu – R
+
+731.0.11
+
 a) tous les dix ans dans les bâtiments d’habitation ;
 b) tous les cinq ans dans les bâtiments administratifs, artisanaux et
 industriels ;
@@ -117,38 +110,41 @@ qu’elle juge nécessaires, de sa propre initiative ou sur demande.
 L’Etablissement peut, de cas en cas et selon la nature des bâtiments,
 autoriser les communes à effectuer des visites plus espacées ou leur
 prescrire d’effectuer des visites plus rapprochées.
-4 La commission locale du feu donne au propriétaire, par écrit, les ordres
-de réparations, transformations ou améliorations jugées nécessaires et fixe
-un délai proportionné à l’importance et à l’urgence du travail à exécuter.
+4 La commission locale du feu donne au propriétaire, par écrit, les ordres de
+réparations, transformations ou améliorations jugées nécessaires et fixe un
+délai proportionné à l’importance et à l’urgence du travail à exécuter.
 5 Après l’expiration du délai fixé, une nouvelle inspection a lieu pour
 vérifier l’exécution des ordres donnés.
 6 Si les travaux n’ont pas été exécutés dans le délai fixé, la commission
 locale du feu en avise la préfecture et l’Etablissement.
 Art. 4
+
 L’Etablissement cantonal d’assurance des bâtiments
+
 L’Etablissement s’acquitte des tâches d’application de la loi et du
 règlement par l’Inspection cantonale du feu, l’Inspection cantonale des
 installations électriques et l’Inspection cantonale des sapeurs-pompiers.
-
-3
-
-Police du feu – R
-
-731.0.11
-
 Art. 5
+
 Inspection cantonale du feu
+
 1 L’Inspection cantonale du feu notamment :
+
 a) procède aux inspections et contrôles qu’elle juge nécessaires, de sa
 propre initiative et sur demande ;
 b) signale, par écrit, au propriétaire, les irrégularités constatées en
 l’invitant à se conformer aux prescriptions en vigueur sous menace de
 dénonciation au préfet et à l’Etablissement ;
 c) dénonce, à la commission locale du feu, les cas qui parviennent à sa
-connaissance et où l’interdiction de faire du feu devrait être
-prononcée ;
+connaissance et où l’interdiction de faire du feu devrait être prononcée ;
 d) collabore aux enquêtes instruites ensuite d’incendie ;
 e) donne son préavis sur toutes les demandes de permis ;
+3
+
+Police du feu – R
+
+731.0.11
+
 f) examine les demandes de dérogation et donne son préavis à
 l’Etablissement ;
 g) pourvoit à l’exécution de la législation en matière de ramonage ;
@@ -174,15 +170,31 @@ d) exerce toutes les autres tâches qui lui sont dévolues par le présent
 règlement.
 2 Les tâches et les compétences des organes chargés par la législation
 fédérale du contrôle des installations électriques sont réservées.
+Art. 6a
+
+Inspection cantonale des sapeurs-pompiers
+
+1 L’Inspection cantonale des sapeurs-pompiers est le service chargé des
+
+questions de défense contre l’incendie et les forces de la nature.
+2 Elle a pour tâches :
+a) d’informer et de conseiller les communes et les corps de sapeurspompiers ;
+b) de préparer et d’exécuter les décisions de l’Etablissement ;
+c) de diriger l’instruction ;
+d) d’assurer la coordination sur les plans cantonal et intercantonal ;
+e) d’exercer, d’entente avec les préfets, un contrôle général sur les
+services de défense contre l’incendie et les forces de la nature.
 
 4
 
 Police du feu – R
 
+Art. 7
+
 731.0.11
 
-Art. 7
 Obligation de laisser contrôler
+
 Tout propriétaire a l’obligation d’accorder libre accès aux personnes
 chargées des inspections et des contrôles.
 CHAPITRE II
@@ -190,20 +202,23 @@ Préventions des incendies et des dommages causés par les éléments
 naturels
 A. Prévention des incendies
 Art. 8
+
 Mesures de précaution
+
 1 Chacun doit faire preuve de prudence avec la chaleur, l’électricité ou
+
 d’autres formes d’énergie, tout particulièrement avec le feu et les flammes
 nues, de même qu’avec les matières et marchandises présentant un danger
 d’incendie. Les machines, les installations et les appareils consommant de
-l’énergie doivent être entreposés, installés ou utilisés de manière à éviter
-les incendies et les explosions.
+l’énergie doivent être entreposés, installés ou utilisés de manière à éviter les
+incendies et les explosions.
 2 Il est en particulier interdit, sous peine des sanctions prévues par la loi :
 a) d’allumer des feux de toute nature, y compris des feux d’artifice ou des
 foyers mobiles à proximité de matières facilement inflammables ;
 b) d’établir des dépôts de matières et de marchandises facilement
-inflammables à moins de 20 mètres de distance d’un bâtiment ou
-contre des façades. L’Etablissement peut autoriser des distances
-inférieures dans des cas spéciaux ;
+inflammables à moins de 20 mètres de distance d’un bâtiment ou contre
+des façades. L’Etablissement peut autoriser des distances inférieures
+dans des cas spéciaux ;
 c) de laisser sans contrôles prescrits le fourrage engrangé ;
 d) de manipuler des matières et marchandises présentant un danger
 d’incendie à proximité d’un feu ou d’équipements produisant de la
@@ -216,15 +231,14 @@ d’explosion ;
 g) de tenir sans surveillance ni instructions à portée d’enfants ou de
 personnes incapables de discernement des briquets, des allumettes, des
 articles pyrotechniques ou d’autres objets similaires ;
-
+h) d’utiliser ou de laisser sous tension des installations et des appareils
+électriques présentant des défauts apparents ;
 5
 
 Police du feu – R
 
 731.0.11
 
-h) d’utiliser ou de laisser sous tension des installations et des appareils
-électriques présentant des défauts apparents ;
 i) de chauffer, sans surveillance, les huiles, les graisses et les matières
 similaires ;
 j) de dégeler des conduites d’eau avec un feu ouvert ou par le courant
@@ -240,10 +254,10 @@ Interdiction de faire du feu
 
 1 En cas de danger imminent causé par des installations défectueuses, des
 
-installations provisoires dangereuses, des installations à feu dans des
-locaux renfermant des matières ou des marchandises facilement
-inflammables, des cheminées en mauvais état, la commission locale du feu
-prononce l’interdiction de faire du feu.
+installations provisoires dangereuses, des installations à feu dans des locaux
+renfermant des matières ou des marchandises facilement inflammables, des
+cheminées en mauvais état, la commission locale du feu prononce
+l’interdiction de faire du feu.
 2 Elle informe, par avis chargé, le propriétaire en mentionnant les
 conséquences qui pourraient découler de la non-observation de cet ordre,
 soit l’exclusion du bâtiment de l’assurance, la réduction ou la suppression
@@ -253,8 +267,8 @@ foncier, au préfet et à l’Etablissement. Le Registre foncier en informe les
 créanciers hypothécaires pour leur permettre de prendre les mesures utiles.
 4 L’interdiction est rapportée par la commission locale du feu dès que les
 réparations ordonnées ont été exécutées et les installations reconnues
-conformes. Communication est faite aux organes saisis de l’interdiction.
-Le Registre foncier informe les créanciers hypothécaires de la levée de
+conformes. Communication est faite aux organes saisis de l’interdiction. Le
+Registre foncier informe les créanciers hypothécaires de la levée de
 l’interdiction. Les frais éventuels sont à la charge du fautif.
 Art. 10
 
@@ -268,15 +282,15 @@ Les choses seront rangées de façon que la circulation dans ces locaux ne
 soit aucunement entravée. Les escaliers conduisant à la cave et au galetas
 seront en tout temps maintenus libres.
 2 Les granges seront périodiquement débarrassées des toiles d’araignées.
+3 Le nettoyage des toits des silos à sciure et des séchoirs à herbe ou à grains
+doit se faire périodiquement.
+
 6
 
 Police du feu – R
 
 731.0.11
 
-3 Le nettoyage des toits des silos à sciure et des séchoirs à herbe ou à
-
-grains doit se faire périodiquement.
 Art. 11 à 15
 ...
 Art. 16
@@ -304,17 +318,12 @@ dessous de la cote 431,60 sont interdites.
 des lacs de Neuchâtel et de Morat, les cotes de niveau du terrain devront
 être indiquées.
 Art. 19
+
 Neige
+
 En cas de fortes chutes de neige, le propriétaire d’un bâtiment est tenu de
 dégager les toits. Toutes précautions sont à prendre pour que la neige d’un
 toit surplombant ne puisse tomber sur un toit inférieur ou sur une terrasse.
-
-7
-
-Police du feu – R
-
-731.0.11
-
 CHAPITRE III
 Construction, équipement et utilisation des bâtiments
 Art. 20
@@ -325,6 +334,12 @@ règlement s’appliquent à la construction, à l’équipement et à l’utili
 des bâtiments.
 2 Un exemplaire à jour des normes et directives AEAI reconnues
 applicables est disponible, pour consultation, auprès :
+7
+
+Police du feu – R
+
+731.0.11
+
 a) de l’Etablissement ;
 b) du Service des constructions et de l’aménagement ;
 c) des préfectures ;
@@ -344,31 +359,35 @@ combustibles;
 b) 7,5 mètres, si l’une des parois extérieures est combustible et l’autre
 incombustible;
 c) 5 mètres, si les deux parois extérieures sont incombustibles.
-3 Toutefois, les distances de sécurité entre les maisons individuelles sont
-les suivantes :
+3 Toutefois, les distances de sécurité entre les maisons individuelles sont les
+suivantes :
 a) 7 mètres, lorsque les deux parois extérieures qui se font face présentent
 une surface combustible ;
 b) 6 mètres, lorsque l’une des parois extérieures présente une surface
 combustible et l’autre, une surface incombustible ;
 c) 4 mètres, lorsque les deux parois extérieures présentent une surface
 incombustible.
-8
-
-Police du feu – R
-
-731.0.11
-
 Art. 22
+
 b) A la limite de la parcelle
-1 La distance du bâtiment à la limite de la parcelle doit être au minimum
-de:
+
+1 La distance du bâtiment à la limite de la parcelle doit être au minimum de:
+
 a) 5 mètres, si la paroi concernée est combustible;
 b) 2,5 mètres, si la paroi concernée est incombustible.
 1bis Toutefois, la distance à la limite de la parcelle pour les maisons
 individuelles est la suivante :
 a) 3,5 mètres si la paroi concernée est combustible ;
 b) 2 mètres si la paroi concernée est incombustible.
+
+8
+
+Police du feu – R
+
+731.0.11
+
 2 Les voisins peuvent, par convention écrite, déroger aux prescriptions de
+
 distances aux limites, pourvu que les distances entre bâtiments soient
 respectées.
 3 Les distances prescrites par la législation sur l’aménagement du territoire
@@ -385,7 +404,12 @@ isolément.
 législation sur l’aménagement du territoire et les constructions. En cas de
 dérogation, l’Inspection cantonale du feu exige des mesures spéciales de
 protection.
-Art. 23a Sécurité parasismique
+Art. 23a
+
+Sécurité parasismique
+
+1
+
 L’Etablissement dispose, pour l’examen des demandes de permis de
 construire sous l’angle de la sécurité parasismique, d’un service spécialisé.
 2 Les demandes de permis qui ont pour objet la construction d’un ouvrage
@@ -395,29 +419,24 @@ transformation notable d’un tel ouvrage, d’une évaluation de la sécurité
 parasismique.
 3 Le certificat de conformité doit comprendre, pour les nouvelles
 constructions et installations, une déclaration de la personne qualifiée
-1
-
+attestant que l’ouvrage respecte les normes des structures porteuses de la
+SIA.
+4 L’Etablissement précise, dans des directives, le contenu des documents à
+fournir.
+Art. 24
+Toitures combustibles
+1 Les toitures combustibles telles que toits en tavillons ou en bardeaux ne
+sont autorisées que sur des chalets d’alpage ou d’autres bâtiments protégés,
+pour autant que ces toitures ne mettent pas en danger, en cas d’incendie, les
+bâtiments eux-mêmes ou les bâtiments voisins.
+2 La distance entre bâtiments dont l’un au moins a un toit combustible doit
+être de 30 mètres au minimum.
 9
 
 Police du feu – R
 
 731.0.11
 
-attestant que l’ouvrage respecte les normes des structures porteuses de la
-SIA.
-4 L’Etablissement précise, dans des directives, le contenu des documents à
-fournir.
-Art. 24
-
-Toitures combustibles
-
-1 Les toitures combustibles telles que toits en tavillons ou en bardeaux ne
-
-sont autorisées que sur des chalets d’alpage ou d’autres bâtiments protégés,
-pour autant que ces toitures ne mettent pas en danger, en cas d’incendie,
-les bâtiments eux-mêmes ou les bâtiments voisins.
-2 La distance entre bâtiments dont l’un au moins a un toit combustible doit
-être de 30 mètres au minimum.
 Art. 25
 
 Cheminées en bois
@@ -425,8 +444,11 @@ a) Admissibilité
 Les cheminées en bois et les cuisines avec foyer n’ayant pas de cheminée
 directe ne sont autorisée que dans les chalets d’alpage.
 Art. 26
+
 b) Exigences techniques
+
 1 Les cheminées en bois doivent être construites en planches rabotées d’au
+
 moins 45 millimètres d’épaisseur, à rainures et languettes ou à rainures et
 tenons.
 2 Des parois intermédiaires ou toute autre construction sont interdites.
@@ -442,16 +464,14 @@ revêtement intérieur en matériaux incombustibles peut être imposé.
 béton. Si le plancher est en bois, il sera recouvert d’une chape de ciment de
 6 centimètres d’épaisseur au moins.
 Art. 27
+
 Installations de chauffage
-1 Les installations de chauffage à combustibles solides d’une puissance
+
+1
+
+Les installations de chauffage à combustibles solides d’une puissance
 supérieure à 20 kW, les installations de chauffage automatiques à
 combustibles solides et liquides ainsi que les installations fixes au gaz
-10
-
-Police du feu – R
-
-731.0.11
-
 doivent faire l’objet d’une demande de permis selon la procédure prévue
 par la législation sur l’aménagement du territoire et les constructions.
 2 La demande de permis est présentée sur une formule officielle spéciale.
@@ -464,6 +484,13 @@ b) les plans (plan horizontal et coupe) des locaux contenant les
 installations et locaux voisins avec leur destination, sur lesquels
 figureront les canaux de fumée, les chaudières, les réservoirs d’huile,
 etc. ainsi que toutes les cotes et mesures ;
+
+10
+
+Police du feu – R
+
+731.0.11
+
 c) pour les citernes placées à l’extérieur des bâtiments, un plan de
 situation établi et signé par un géomètre patenté.
 4 Pour les fourneaux et poêles avec cheminées en tout genre, les plans ne
@@ -471,7 +498,12 @@ sont pas nécessaires, la formule officielle et les fiches d’attestation
 d’utilisation AEAI (Association des établissements cantonaux d’assuranceincendie) des appareils sont suffisantes.
 5 Les prescriptions de la loi sur l’aménagement du territoire et les
 constructions sont réservées.
-Art. 27a Récipients fixes sous pression pour gaz combustibles
+Art. 27a
+
+Récipients fixes sous pression pour gaz combustibles
+
+1
+
 Les récipients fixes sous pression pour gaz combustibles dans les
 entreprises soumises à l’ordonnance sur la prévention des accidents et des
 maladies professionnelles (OPA) doivent être annoncés à la SUVA.
@@ -482,14 +514,29 @@ eaux : SSIGE).
 3 Le contrôle de réception qui doit avoir lieu lors de la mise en service et
 les contrôles périodiques doivent être effectués par un organisme reconnu
 (p. ex. l’Association suisse d’inspection technique : ASIT).
-1
-
 Art. 28
 
 Paratonnerres
 a) Généralités
 1 L’obligation d’installer des dispositifs de protection contre la foudre ainsi
 que leur subventionnement sont régis par la législation spéciale.
+2 Les dispositifs de protection contre la foudre et leur installation ne
+donnent droit aux subventions prévues par la législation spéciale que s’ils
+sont effectués par un installateur autorisé par l’Etablissement.
+3 Toute installation nouvelle est annoncée à l’Etablissement qui en organise
+le contrôle et prend les mesures nécessaires en cas de défaut.
+4 Toute installation atteinte par la foudre doit être signalée à l’Etablissement
+dans les dix jours par le propriétaire.
+Art. 29
+
+b) Autorisation d’installer
+
+1
+
+Tout maître d’état désirant être au bénéfice d’une autorisation pour
+l’installation de protection contre la foudre doit en faire la demande par
+écrit à l’Etablissement en justifiant de ses connaissances.
+2 L’autorisation est accordée à celui qui :
 
 11
 
@@ -497,27 +544,12 @@ Police du feu – R
 
 731.0.11
 
-2 Les
-
-dispositifs de protection contre la foudre et leur installation ne
-donnent droit aux subventions prévues par la législation spéciale que s’ils
-sont effectués par un installateur autorisé par l’Etablissement.
-3 Toute installation nouvelle est annoncée à l’Etablissement qui en organise
-le contrôle et prend les mesures nécessaires en cas de défaut.
-4 Toute installation atteinte par la foudre doit être signalée à
-l’Etablissement dans les dix jours par le propriétaire.
-Art. 29
-b) Autorisation d’installer
-1 Tout maître d’état désirant être au bénéfice d’une autorisation pour
-l’installation de protection contre la foudre doit en faire la demande par
-écrit à l’Etablissement en justifiant de ses connaissances.
-2 L’autorisation est accordée à celui qui :
 a) est en possession d’un certificat de capacité dans le domaine de la
 construction ou est au bénéfice d’une formation jugée équivalente ;
 b) a suivi avec succès les cours organisés par l’Etablissement et a
 démontré ses connaissances pratiques.
-3 L’autorisation peut être retirée au maître d’état qui ne se conforme pas
-aux prescriptions. Elle est retirée à celui qui ne construit pas d’installations
+3 L’autorisation peut être retirée au maître d’état qui ne se conforme pas aux
+prescriptions. Elle est retirée à celui qui ne construit pas d’installations
 pendant quatre ans.
 Art. 30
 
@@ -531,20 +563,17 @@ techniques mentionnées en annexe du présent règlement.
 2 Les portes d’accès à la machinerie et aux organes de commande doivent
 en principe être équipées d’une serrure dont le type est précisé par
 l’Inspection cantonale des installations électriques.
-Art. 30a b) Contrôle cantonal
+Art. 30a
+
+b) Contrôle cantonal
+
+1
+
 L’Inspection cantonale des installations électriques contrôle, par
 sondages, la pose des nouvelles installations ainsi que la transformation, la
 rénovation et le remplacement de celles-ci afin de s’assurer de leur
 conformité avec les prescriptions cantonales.
 2 Ne sont pas compris dans le contrôle cantonal :
-1
-
-12
-
-Police du feu – R
-
-731.0.11
-
 a) les élévateurs de bateaux ;
 b) les élévateurs d’automobiles destinés aux travaux de réparation et
 d’entretien ;
@@ -560,6 +589,13 @@ c) Procédure d’autorisation
 
 installations électriques :
 a) les données techniques de l’appareil ;
+
+12
+
+Police du feu – R
+
+731.0.11
+
 b) la liste des prescriptions, normes ou spécifications applicables à
 l’appareil.
 2 A la fin des travaux de pose et de remplacement de l’installation,
@@ -576,30 +612,27 @@ service dès que les déclarations de conformité prévues à l’alinéa 2 ont 
 remises à l’autorité ou, en cas de transformation et de rénovation, dès que
 l’installation est conforme aux prescriptions fédérales et cantonales.
 Art. 32
-
 d) Mesures en cas de défaut
-
 1 Le préfet peut, sur le préavis de l’Inspection cantonale des installations
-
 électriques, interdire l’usage d’une installation si celle-ci présente des
 dangers ou ne répond plus aux normes de sécurité. Il peut exiger toutes les
 transformations ou réparations commandées par les circonstances.
 2 En cas d’accident, le préfet et l’Inspection cantonale des installations
 électriques doivent être avisés le plus tôt possible.
 3 L’Inspection cantonale des installations électriques notifie à l’organe
-fédéral compétent les défauts constatés à l’appareil à l’occasion du
-contrôle cantonal.
-13
-
-Police du feu – R
-
-731.0.11
-
+fédéral compétent les défauts constatés à l’appareil à l’occasion du contrôle
+cantonal.
 Art. 33 à 68ter
 ...
 CHAPITRE IV à IX
 Art. 69 à 416
 ...
+
+13
+
+Police du feu – R
+
+731.0.11
 
 CHAPITRE X
 Installations électriques
@@ -618,14 +651,22 @@ convention règle les modalités de cette collaboration.
 2 L’Inspection des installations électriques conseille les propriétaires et les
 organes chargés, par la législation fédérale, du contrôle des installations
 électriques.
-Art. 430 Installations défectueuses
+Art. 430
+
+Installations défectueuses
+
 1 L’Inspection des installations électriques signale aux propriétaires et aux
+
 organes de contrôle prévus par la législation fédérale les défauts qu’elle a
 constatés.
 2 En cas de danger imminent d’incendie, d’explosion ou d’électrocution,
 elle peut prendre de son propre chef toutes les mesures urgentes
 commandées par les circonstances, notamment la suppression de
 l’alimentation en électricité.
+3 Elle dénonce au préfet les propriétaires qui refusent de remédier aux
+défauts dûment constatés.
+Art. 431 à 433
+...
 
 14
 
@@ -633,12 +674,6 @@ Police du feu – R
 
 731.0.11
 
-3 Elle dénonce
-
-au préfet les propriétaires qui refusent de remédier aux
-défauts dûment constatés.
-Art. 431 à 433
-...
 CHAPITRE XI
 Service de ramonage
 Art. 434
@@ -649,8 +684,8 @@ a) Principes
 mise au concours publique.
 2 Les requêtes de concession doivent être adressées à la Direction de la
 sécurité et de la justice avec les documents suivants :
-a) une copie du diplôme de maîtrise fédérale ou l’attestation
-d’équivalence nécessaire ;
+a) une copie du diplôme de maîtrise fédérale ou l’attestation d’équivalence
+nécessaire ;
 b) un extrait du casier judiciaire pour les requérants établis en Suisse ou,
 pour les autres, un document jugé équivalent. Ces documents ne
 doivent pas dater de plus de trois mois.
@@ -664,10 +699,21 @@ Art. 436 b) Absence de candidat
 1 En l’absence de candidat, la Direction de la sécurité et de la justice
 décide, sur le préavis de l’Etablissement, du transfert provisoire de tout ou
 partie du cantonnement à l’un ou plusieurs maîtres ramoneurs déjà au
-bénéfice d’une concession, en tenant compte de la situation géographique
-et économique des intéressés.
+bénéfice d’une concession, en tenant compte de la situation géographique et
+économique des intéressés.
 2 Dans ce cas, une nouvelle mise au concours publique doit avoir lieu dans
 l’année.
+Art. 436a Assurance responsabilité civile professionnelle
+La couverture d’assurance responsabilité civile professionnelle est fixée à
+un montant minimal de 3 millions de francs.
+Art. 437
+
+Mésentente avec le client
+
+1 En cas de mésentente avec un propriétaire ou un locataire, l’Etablissement
+
+peut exceptionnellement, sur requête écrite et motivée, prescrire le
+ramonage par un autre ramoneur titulaire d’une concession.
 
 15
 
@@ -675,29 +721,22 @@ Police du feu – R
 
 731.0.11
 
-Art. 436a Assurance responsabilité civile professionnelle
-La couverture d’assurance responsabilité civile professionnelle est fixée à
-un montant minimal de 3 millions de francs.
-Art. 437 Mésentente avec le client
-1 En cas de mésentente avec un propriétaire ou un locataire,
-l’Etablissement peut exceptionnellement, sur requête écrite et motivée,
-prescrire le ramonage par un autre ramoneur titulaire d’une concession.
 2 Le client prend en charge les frais de transport supplémentaires causés au
+
 ramoneur.
-Art. 438 Avis de ramonage
+Art. 438
+
+Avis de ramonage
+
 Le ramoneur doit, sauf accord exprès contraire du propriétaire ou du
 locataire, annoncer son passage au moins trois jours à l’avance.
 Art. 439
-…
 
 Refus de laisser ramoner
 
-Art. 440
-
-Ramonages obligatoires
-
+…
+Art. 440 Ramonages obligatoires
 1 Les installations pour le chauffage de locaux, la production d’eau chaude
-
 et la cuisson sont contrôlées et nettoyées selon les fréquences annuelles
 suivantes:
 a) Installations à combustibles liquides
@@ -721,15 +760,9 @@ qu’occasionnellement (cheminées de salon,
 fourneaux-cheminées, etc.) doivent être contrôlées
 et, si nécessaire, nettoyées
 1 fois
-16
-
-Police du feu – R
-
-731.0.11
-
 c) Installations à combustibles gazeux
-1. Les installations avec brûleur atmosphérique
-doivent être contrôlées et, si nécessaire, nettoyées
+1. Les installations avec brûleur atmosphérique doivent
+être contrôlées et, si nécessaire, nettoyées
 1 fois
 2. Les installations avec brûleur à air soufflé doivent
 être contrôlées et, si nécessaire, nettoyées
@@ -738,6 +771,12 @@ d) Installations à plusieurs combustibles
 Les dispositions concernant les fréquences de
 nettoyages prévues ci-dessus sont applicables par
 analogie aux installations à plusieurs combustibles.
+16
+
+Police du feu – R
+
+731.0.11
+
 Lorsque les fréquences sont différentes en fonction du
 genre d’installations, la répartition des heures de
 fonctionnement avec chacun des combustibles est
@@ -764,44 +803,56 @@ mésentente sont tranchés par l’Etablissement.
 (SSIGE), figurant en annexe du présent règlement, s’appliquent au surplus
 au contrôle et au nettoyage des installations de chauffage à combustibles
 gazeux.
-Art. 441 Ramonages plus fréquents
-1 Les installations de chauffage d’un emploi particulièrement intensif
+Art. 441
+
+Ramonages plus fréquents
+
+1
+
+Les installations de chauffage d’un emploi particulièrement intensif
 seront, d’entente avec le propriétaire et le gérant, ramonées plus souvent
 selon le genre de ces installations et la quantité de suie qu’elles produisent.
 Les cas de mésentente sont tranchés par la direction de l’Etablissement.
+2 L’Etablissement peut aussi imposer des ramonages plus fréquents lorsque
+cela se révèle nécessaire.
+Art. 442
+
+Ramonages moins fréquents
+
+Sur demande et après avoir pris l’avis du ramoneur, l’Etablissement peut
+autoriser le ramonage moins fréquent d’installations qui ne sont pas
+utilisées régulièrement.
+
 17
 
 Police du feu – R
 
 731.0.11
 
-2 L’Etablissement peut aussi imposer des ramonages plus fréquents lorsque
-
-cela se révèle nécessaire.
-Art. 442 Ramonages moins fréquents
-Sur demande et après avoir pris l’avis du ramoneur, l’Etablissement peut
-autoriser le ramonage moins fréquent d’installations qui ne sont pas
-utilisées régulièrement.
 Art. 442a Contrôle des canaux de fumée avant la mise en service
 1 Chaque canal de fumée doit être contrôlé par le maître ramoneur avant sa
 mise en service.
 2 Les tâches de contrôle incombant à la commission locale du feu
 concernant les bâtiments en construction sont réservées.
-Art. 443 Outillage
+
+Art. 443
+
+Outillage
+
+1
+
 Le maître-ramoneur doit mettre à disposition de son personnel un
 outillage complet, maintenu toujours en bon état. L’outillage sera
 proportionné à l’importance de son entreprise.
 2 L’Etablissement peut en tout temps contrôler cet outillage qui doit être
 conforme aux directives de la Société suisse des maîtres-ramoneurs.
-1
-
 Art. 444
-…
 
 Défectuosités
 
+…
 Art. 445 Brûlage de cheminées
-Aucun brûlage de cheminées ne peut se faire sans l’autorisation de
+1 Aucun brûlage de cheminées ne peut se faire sans l’autorisation de
 l’Etablissement qui en fixera les conditions. Le ramoneur, qui ne se
 conforme pas à cette obligation, pourra être rendu responsable des
 dommages éventuels. A réception de l’autorisation, le ramoneur avertira la
@@ -814,43 +865,48 @@ brûler une cheminée lorsqu’il fait du vent ou par temps de grande
 sécheresse.
 3 Le brûlage d’une cheminée peut être remplacé par d’autres procédés
 reconnus par l’Etablissement.
-1
+Art. 446
+…
+
+Négligences du ramoneur
+
+Art. 447
+
+Visites du feu
+
+La commission locale du feu peut se faire accompagner du ramoneur de
+cantonnement lors de ses visites réglementaires des bâtiments. Celui-ci
+recevra de la caisse communale une indemnité équitable.
 
 18
 
 Police du feu – R
 
-Art. 446
-…
+Art. 448
 
 731.0.11
 
-Négligences du ramoneur
+Expertise
 
-Art. 447 Visites du feu
-La commission locale du feu peut se faire accompagner du ramoneur de
-cantonnement lors de ses visites réglementaires des bâtiments. Celui-ci
-recevra de la caisse communale une indemnité équitable.
-Art. 448 Expertise
 Le ramoneur de cantonnement peut être appelé à prêter son concours à la
 préfecture et à l’Etablissement lorsqu’il s’agit d’expertise de cheminées,
 d’installations à feu et en cas de feu de cheminée ou d’enquête après
 incendie.
 Art. 449 Facturation
 1 Les factures pour travaux de ramonage doivent être détaillées.
-2 Elles sont établies sur des formules préparées et fournies par
-l’Association des maîtres ramoneurs du canton de Fribourg, selon les
-instructions de l’Etablissement.
+2 Elles sont établies sur des formules préparées et fournies par l’Association
+des maîtres ramoneurs du canton de Fribourg, selon les instructions de
+l’Etablissement.
 3 Les ramoneurs doivent avoir en leur possession le tarif de ramonage. Au
 moment de la facturation, ils doivent aviser leurs clients que ceux-ci
 peuvent consulter ce tarif sur place.
 4 Le maître ramoneur peut, d’office ou sur requête, rectifier en tout temps
 des erreurs de rédaction ou de simples fautes de calcul.
 Art. 450
-...
 
 Recours
 
+...
 Art. 451
 …
 
@@ -858,13 +914,19 @@ Tarif
 
 CHAPITRE XII
 Service de défense contre l’incendie
-Art. 452
-
-Organisation
-
+Art. 452 Organisation
 1 Chaque commune a l’obligation d’organiser, d’instruire et d’entretenir, à
-
 ses frais, un service de défense contre l’incendie.
+2 Le corps de sapeurs-pompiers doit intervenir aux frais de la commune en
+cas d’incendie et de dommages causés par les éléments naturels, en
+particulier en cas d’inondations et autres catastrophes.
+3…
+Art. 453
+
+Alarme
+a) Centre cantonal
+1 La réception des alarmes et la mobilisation des sapeurs-pompiers sont
+assurées par le Centre d’engagement et d’alarmes de la Police cantonale.
 
 19
 
@@ -872,77 +934,90 @@ Police du feu – R
 
 731.0.11
 
-2 Le corps de sapeurs-pompiers doit intervenir aux frais de la commune en
+2
 
-cas d’incendie et de dommages causés par les éléments naturels, en
-particulier en cas d’inondations et autres catastrophes.
-3 Le service de défense contre l’incendie comprend, au minimum, les
-services suivants :
-a) alarme
-b) sapeurs-pompiers
-c) police.
-Art. 453 Alarme téléphonique par groupes
-L’Etablissement peut, d’entente avec le préfet, imposer à une commune
-l’obligation de se rattacher à un système régional d’alarme téléphonique
-par groupes.
-Art. 454 Téléphone chez le commandant
-Le commandant doit avoir le téléphone à domicile par une ligne
-indépendante. Si, pour une raison majeure, cela n’est pas possible, un
-appareil téléphonique doit être posé chez son remplaçant.
-Art. 455
+Une convention conclue entre l’Etablissement et la Police cantonale
+précise les tâches qui doivent être accomplies par le Centre d’engagement
+et d’alarmes et en fixe la rémunération.
+Art. 454
 
-Organisation du corps des sapeurs-pompiers
+b) Mobilisation individuelle
 
+1 Chaque sapeur-pompier doit disposer d’un moyen de télécommunication
+
+lui permettant d’être mobilisé par le Centre d’engagement et d’alarmes.
+2 Le commandant ou l’officier désigné par lui doit pouvoir être joint en tout
+temps.
+Art. 455 Organisation du corps des sapeurs-pompiers
 1 Le corps de sapeurs-pompiers est composé :
-
 a) d’un commandant ;
 b) d’un remplaçant ;
 c) d’un nombre d’officiers, de sous-officiers et de sapeurs suffisant,
 compte tenu des besoins.
 2 L’effectif minimum du corps de sapeurs-pompiers d’une commune doit
 être de 25 hommes.
-3 Pour des motifs valables, l’Etablissement peut autoriser un effectif réduit.
-Art. 456 Conditions de nomination des cadres
+3…
+Art. 455a Examen médical d’aptitude
+1 Avant son entrée en fonction, le sapeur-pompier répond à un
+questionnaire médical portant sur son aptitude au service. Il peut être
+soumis à un examen médical.
+2 Les porteurs d’appareil de protection respiratoire sont soumis à un
+examen médical préalable ainsi que, périodiquement, à un nouvel examen.
+Ils peuvent être soumis à des tests de performance.
+3 L’Etablissement précise dans des directives les modalités de ces examens,
+dans le cadre des recommandations émises par la Coordination suisse des
+sapeurs-pompiers.
+
+Art. 455b Double incorporation
+1 En plus de son incorporation dans le corps de sa commune de domicile, le
+sapeur-pompier peut être incorporé, en tant que volontaire, dans celui de
+son lieu de travail.
+2 Cette seconde incorporation nécessite l’accord du conseil communal de la
+commune de domicile.
+3 Les commandants des corps concernés règlent les modalités, dans le cadre
+de directives émises par l’Etablissement.
+20
+
+Police du feu – R
+
+Art. 456
+
+731.0.11
+
+Conditions de nomination des cadres
+
+1
+
 Pour être promu aux différents grades, il faut remplir les conditions
 suivantes :
 a) sous-officier : avoir suivi des cours de cadres ;
 b) officier : avoir suivi des cours de cadres pour sous-officiers et avoir
 suivi avec succès un cours cantonal pour officiers ;
-c) commandant : avoir suivi avec succès les cours prévus sous let. a et b
-et un cours cantonal pour commandants.
-
-1
-
-20
-
-Police du feu – R
-
-731.0.11
-
+c) commandant : avoir suivi avec succès les cours prévus sous let. a et b et
+un cours cantonal pour commandants.
 2 Un commandant ne pourra être promu au grade de capitaine que s’il a
-
 suivi avec succès un cours pour commandants.
 3 Un commandant ne pourra être promu au grade de major qu’après avoir
-
 suivi avec succès le cours fédéral d’instructeurs et s’il a sous ses ordres un
-bataillon d’au moins 150 hommes.
+corps exerçant la fonction de centre de renfort.
 Art. 457
 …
 
 Exception
 
-Art. 458 Nomination du commandant
+Art. 458
+
+Nomination du commandant
+
 Le commandant est nommé par le conseil communal. Cette nomination ne
 peut intervenir qu’avec l’assentiment préalable du préfet et de
 l’Etablissement. Le commandant est assermenté par le préfet.
 Art. 459 Nomination des cadres
-Les officiers subalternes sont nommés par le conseil communal, sur
+1 Les officiers subalternes sont nommés par le conseil communal, sur
 présentation de l’Etat-Major et préavis de la commission locale du feu.
 2 Les sous-officiers sont nommés par l’Etat-Major.
-1
-
 Art. 460 Responsabilité du commandant
-Le commandant est responsable de l’instruction de son corps et de
+1 Le commandant est responsable de l’instruction de son corps et de
 l’organisation de l’alarme dans sa commune. Il doit en établir le plan de
 défense.
 2 Il doit annoncer immédiatement tout sinistre à la préfecture.
@@ -952,14 +1027,6 @@ des appareils téléphoniques prévus.
 4 En cas d’incendie nécessitant l’intervention de sapeurs-pompiers des
 localités voisines, c’est le commandant de la localité où sévit l’incendie qui
 exerce le commandement général du service de défense.
-5 Il peut s’adjoindre le commandant d’un autre corps présent pour diriger
-l’intervention.
-6 Sont réservés les contrats ou conventions de commune à commune pour
-l’intervention d’un service de premier secours.
-7 Le commandant veille à ce que les cotisations d’assurance à la caisse de
-secours de la Société suisse des sapeurs-pompiers soient payées dans les
-délais.
-1
 
 21
 
@@ -967,14 +1034,25 @@ Police du feu – R
 
 731.0.11
 
-8
+5 Il peut s’adjoindre le commandant d’un autre corps présent pour diriger
 
-Il doit annoncer, dans les délais, les cas d’accident ou de maladie,
-survenus ou contractés en service commandé, au président de la dite
-caisse, respectivement à l’Etablissement lorsqu’il s’agit d’un civil
-intervenant bénévolement ou sur réquisition.
-Art. 461 Service de police
-1 Le service de police prend les premières mesures propres à régler la
+l’intervention.
+6 Sont réservés les contrats ou conventions de commune à commune pour
+l’intervention d’un service de premier secours.
+7 Le commandant veille à ce que les cotisations d’assurance à la caisse de
+secours de la Société suisse des sapeurs-pompiers soient payées dans les
+délais.
+8 Il doit annoncer, dans les délais, les cas d’accident ou de maladie,
+survenus ou contractés en service commandé, au président de la dite caisse,
+respectivement à l’Etablissement lorsqu’il s’agit d’un civil intervenant
+bénévolement ou sur réquisition.
+Art. 461
+
+Service de police
+
+1
+
+Le service de police prend les premières mesures propres à régler la
 circulation jusqu’à l’arrivée de la police communale ou cantonale.
 2 Il a en outre la mission de maintenir l’ordre sur le lieu du sinistre et d’y
 interdire l’accès à toute personne étrangère au service du feu.
@@ -986,28 +1064,20 @@ L’instruction des sapeurs-pompiers incombe :
 a) aux commandants et aux cadres des corps de sapeurs-pompiers ;
 b) à l’Etablissement, par l’Inspection cantonale des sapeurs-pompiers,
 laquelle dispose à cet effet des instructeurs sapeurs-pompiers.
+
 Art. 462a b) Tâches de l’Inspection cantonale
 1 L’Inspection cantonale des sapeurs-pompiers dirige l’instruction sur le
-
-plan cantonal.
-2 Elle a pour tâches, en particulier :
-
-a) de définir les objectifs et l’organisation de l’instruction ;
-b) de mettre à disposition une infrastructure pour la formation et les
-exercices ;
-c) d’assurer le recrutement, la formation et l’encadrement des
-instructeurs ;
-d) d’organiser les cours cantonaux d’instruction ;
-e) d’assurer le contrôle de l’instruction ;
-f) de gérer le budget y relatif.
+plan cantonal et en assure le contrôle.
+2…
 3 Elle est secondée, dans l’accomplissement de ses tâches, par une
 commission cantonale et des commissions de district, rattachées
 administrativement à l’Etablissement.
 Art. 462b c) Commission cantonale
-La Commission cantonale de l’instruction conseille l’Inspection
-cantonale des sapeurs-pompiers dans le domaine de l’instruction et donne
-
-1
+1 La Commission cantonale de l’instruction conseille l’Inspection cantonale
+des sapeurs-pompiers dans le domaine de l’instruction et donne son avis sur
+les projets qui s’y rapportent. Elle coopère, par sa sous-commission
+technique, à l’élaboration et à la mise en œuvre des concepts, directives et
+programmes dans ce domaine.
 
 22
 
@@ -1015,14 +1085,18 @@ Police du feu – R
 
 731.0.11
 
-son avis sur les projets qui s’y rapportent. Elle coopère, par sa souscommission technique, à l’élaboration et à la mise en œuvre des concepts,
-directives et programmes dans ce domaine.
 2 La Commission se compose :
-a) de l’inspecteur cantonal des sapeurs-pompiers, président ;
-b) de l’inspecteur cantonal adjoint, vice-président ;
-c) des présidents des commissions de district ;
-d) de deux commandants de corps de sapeurs-pompiers, désignés par
-leurs pairs ;
+
+a)
+b)
+c)
+d)
+
+de l’inspecteur cantonal des sapeurs-pompiers, président ;
+de l’inspecteur cantonal adjoint, vice-président ;
+des présidents des commissions de district ;
+de deux commandants de corps de sapeurs-pompiers, désignés par leurs
+pairs ;
 e) de deux commandants de centres de renfort, désignés par leurs pairs ;
 f) d'un représentant de la Fédération fribourgeoise des sapeurs-pompiers,
 désigné par celle-ci.
@@ -1032,73 +1106,95 @@ l’instruction, désignés par la Commission.
 4 Les personnes qui sont désignées comme membres de la Commission ou
 de sa sous-commission technique le sont pour une période de quatre ans.
 Art. 462c d) Commissions de district
+1
+
 Dans chaque district, une commission de l’instruction collabore à
 l’accomplissement des tâches de l’Inspection cantonale des sapeurspompiers. Elle assure le contrôle de l’instruction dans les corps de sapeurspompiers et organise les cours régionaux.
 2 La commission de district est formée des instructeurs qui sont incorporés
 dans le district. Elle est présidée par l’un de ses membres, qui est désigné
 pour une période de quatre ans par l’inspecteur cantonal des sapeurspompiers, sur la proposition de la commission et sur le préavis du préfet.
-1
-
+3 La commission de district fait rapport à l’Inspection cantonale. Elle
+informe le préfet de son activité et de ses constats.
 Art. 463
 
 Exercices obligatoires
 
-1 Dans chaque commune, il sera organisé, chaque année, trois exercices au
+1
 
-minimum avec le corps complet, dont un exercice d’alarme.
-2 De plus, deux exercices spéciaux devront être organisés pour les cadres.
-Art. 464 Obligation de participer aux cours et aux exercices
-Les membres des corps de sapeurs-pompiers sont tenus de participer aux
-cours et aux exercices auxquels ils sont convoqués.
+Dans chaque corps, il est organisé chaque année trois exercices au
+minimum.
+2 De plus, des exercices spéciaux sont organisés pour les cadres, les
+porteurs d’appareils respiratoires et les spécialistes.
+3 Il s’ajoute, à ces exercices ordonnés par le commandant, un exercice
+annuel d’intervention sans avis préalable, ordonné par la commission de
+district. Celle-ci peut renoncer à soumettre à cet exercice un corps qui est
+déjà intervenu pour un sinistre en cours d’année.
 
 23
 
 Police du feu – R
 
+Art. 464
+
 731.0.11
 
-Art. 465 Corps de sapeurs-pompiers des établissements privés
+Obligation de participer aux cours et aux exercices
+
+Les membres des corps de sapeurs-pompiers sont tenus de participer aux
+cours et aux exercices auxquels ils sont convoqués.
+Art. 465
+
+Corps de sapeurs-pompiers des établissements privés
+
 1 Les cadres des corps de sapeurs-pompiers des établissements privés sont
+
 astreints à suivre les cours cantonaux d’instruction.
 2 Les corps de sapeurs-pompiers des établissements privés sont tenus
 d’organiser au moins un exercice par année avec le corps local.
-Art. 466 Groupement de communes
+Art. 466
+
+Groupement de communes
+
 Les communes qui organisent en commun un service de défense contre
 l’incendie doivent établir une convention conforme à l’article 108 de la loi
 sur les communes. Elles établissent en outre un règlement soumis à
 l’approbation du préfet qui demande le préavis de l’Etablissement.
-Art. 467 Centres de renfort
+Art. 467
+
+Centres de renfort
+
 L’organisation, l’équipement, l’instruction, l’intervention et la répartition
 des frais des centres de renfort font l’objet d’un règlement spécial.
 Art. 468
 
 Equipement des sapeurs-pompiers
 
-1 Les corps de sapeurs-pompiers doivent être pourvus d’un équipement
+1 Chaque sapeur-pompier doit être équipé d’une tenue de protection, apte à
 
-comportant casque, vareuse, pantalon et ceinture. La vareuse et le pantalon
-seront de couleur gris-noir, de préférence en drap. La forme et les insignes
-de grades seront ceux prévus dans les « instructions sur l’habillement et
-l’équipement » publiés par la Société suisse des sapeurs-pompiers.
-2 Un échantillon du tissu accompagnera la demande de subvention
-préalable adressée à l’Etablissement.
-3 Les hommes assumant des services spéciaux (électriciens, police, etc.)
-doivent être équipés des effets correspondant à leur fonction.
+assurer sa sécurité et un confort suffisant.
+2 L’Etablissement fixe, dans des directives, les exigences y relatives.
 Art. 469
 
 Matériel
 
-1 Chaque commune doit être pourvue d’un matériel de défense reconnu
+1
 
-suffisant par l’Etablissement.
-Les moyens doivent être en rapport avec les risques de sinistres et
+Chaque corps doit être pourvu de véhicules, d’engins et de matériel
+reconnus suffisants par l’Etablissement.
+2 Les moyens doivent être en rapport avec les risques de sinistres et
 l’importance de la commune.
 3 Tout le matériel du corps de sapeurs-pompiers doit être régulièrement
 contrôlé et entretenu par un homme responsable, désigné par le
 commandant.
 4 Un exemplaire de l’inventaire du matériel, tenu à jour, doit être affiché
 dans le local.
-2
+Art. 470
+
+Locaux
+
+1 Les locaux ou hangars sont réservés uniquement au matériel de défense
+
+contre l’incendie.
 
 24
 
@@ -1106,12 +1202,15 @@ Police du feu – R
 
 731.0.11
 
-Art. 470 Locaux
-1 Les locaux ou hangars sont réservés uniquement au matériel de défense
-contre l’incendie.
 2 L’emplacement et l’aménagement de ces locaux doivent répondre aux
+
 exigences de l’Etablissement.
-Art. 471 Réserves d’eau
+Art. 471
+
+Réserves d’eau
+
+1
+
 Dans chaque commune, des réserves et des prises d’eau suffisantes
 doivent être constituées, en rapport avec les risques d’incendie et
 l’importance de la commune.
@@ -1119,11 +1218,41 @@ l’importance de la commune.
 que du bon fonctionnement des installations. Dans les cas où les réserves
 d’eau seraient jugées insuffisantes, l’Etablissement, d’entente avec le
 préfet, ordonne les mesures nécessaires.
-1
+Art. 472
 
-Art. 472 Contrôles
+Contrôles
+
 Le matériel, les locaux, les réserves et les prises d’eau peuvent être
 contrôlés et inspectés en tout temps par l’Etablissement.
+Art. 472a Inspection des corps de sapeurs-pompiers
+1
+
+L’inspection a pour but de vérifier l’aptitude du corps de sapeurspompiers à remplir ses missions.
+2 Elle porte sur l’organisation et la gestion du corps, sur le niveau
+d’instruction de ses membres ainsi que sur l’état de l’équipement personnel,
+du matériel, des engins et des locaux. Elle comprend un exercice
+d’intervention.
+3 Elle est effectuée par des instructeurs, sous la direction du préfet et en
+présence d’un représentant de l’autorité communale.
+4 Le rapport d’inspection est adressé au préfet. Celui-ci en prend acte et le
+communique, le cas échéant avec ses instructions, à l’autorité communale,
+avec copie à l’Etablissement.
+5 L’Etablissement détermine la périodicité des inspections et peut en
+préciser les modalités.
+Art. 472b Directives de l’Etablissement
+1 L’Etablissement peut prescrire l’application des normes, directives et
+recommandations qui sont édictées, dans les domaines opérationnel et
+technique, par la Coordination suisse des sapeurs-pompiers.
+2 Il peut émettre des directives dans les cas prévus par la loi ou par le
+règlement.
+3 Il consulte préalablement les communes et les préfets.
+
+25
+
+Police du feu – R
+
+731.0.11
+
 CHAPITRE XIII
 Dispositions finales et transitoires
 Art. 473 Abrogation
@@ -1139,24 +1268,31 @@ Neuchâtel et de Morat ;
 règlement du 9 avril 1948 sur la police du feu et des constructions ;
 – l’arrêté du 29 décembre 1959 modifiant l’article 23 du règlement du
 9 avril 1948 sur la police du feu et des constructions ;
-
-25
+– l’arrêté du 20 juillet 1962 concernant le fauchage des roseaux aux
+alentours des maisons construites sur les rives des lacs de Neuchâtel et
+de Morat ;
+– le règlement du 28 novembre 1930 concernant les dépôts de liquides
+inflammables, les garages et les ateliers de réparation pour véhicules à
+moteur ;
+– le règlement du 30 juin 1953 concernant l’installation et l’exploitation
+des chauffages à huile et le dépôt des huiles destinées à ces
+installations ;
+– le règlement du 29 décembre 1959 concernant la protection contre
+l’incendie et les éléments naturels des bâtiments élevés ;
+– l’arrêté du 30 décembre 1960 modifiant et complétant le règlement du
+29 décembre 1959 concernant la protection contre l’incendie et les
+éléments naturels des bâtiments élevés ;
+– le règlement du 3 novembre 1936 sur les installations et appareils à
+gaz ;
+– le règlement du 12 avril 1929 concernant la surveillance des
+installations électriques intérieures ;
+– l’arrêté du 3 septembre 1938 abrogeant celui du 8 août 1936 concernant
+les installations de paratonnerres ;
+– le règlement du 12 avril 1938 sur les ascenseurs et les monte-charge ;
+26
 
 Police du feu – R
 
-–
-
-–
-
-–
-
-–
-–
-
-–
-–
-–
-–
 –
 –
 –
@@ -1166,27 +1302,6 @@ Police du feu – R
 
 731.0.11
 
-l’arrêté du 20 juillet 1962 concernant le fauchage des roseaux aux
-alentours des maisons construites sur les rives des lacs de Neuchâtel et
-de Morat ;
-le règlement du 28 novembre 1930 concernant les dépôts de liquides
-inflammables, les garages et les ateliers de réparation pour véhicules à
-moteur ;
-le règlement du 30 juin 1953 concernant l’installation et l’exploitation
-des chauffages à huile et le dépôt des huiles destinées à ces
-installations ;
-le règlement du 29 décembre 1959 concernant la protection contre
-l’incendie et les éléments naturels des bâtiments élevés ;
-l’arrêté du 30 décembre 1960 modifiant et complétant le règlement du
-29 décembre 1959 concernant la protection contre l’incendie et les
-éléments naturels des bâtiments élevés ;
-le règlement du 3 novembre 1936 sur les installations et appareils à
-gaz ;
-le règlement du 12 avril 1929 concernant la surveillance des
-installations électriques intérieures ;
-l’arrêté du 3 septembre 1938 abrogeant celui du 8 août 1936
-concernant les installations de paratonnerres ;
-le règlement du 12 avril 1938 sur les ascenseurs et les monte-charge ;
 l’arrêté du 30 juin 1953 relatif au service cantonal de contrôle des
 installations électriques intérieures ;
 l’article 13 de l’arrêté du 5 mai 1958 sur les établissements pour
@@ -1200,15 +1315,13 @@ l’arrêté du 4 octobre 1955 modifiant l’article 38 du règlement du 30
 juin 1953 concernant l’installation et l’exploitation des chauffages à
 huile.
 
-Art. 474 Entrée en vigueur
+Art. 474
+
+Entrée en vigueur
+
 Le présent règlement entre en vigueur le 1er février 1966. Il sera publié par
 avis dans la Feuille officielle, imprimé en livrets, déposé dans chaque
 commune et inséré au Bulletin des lois.
-26
-
-Police du feu – R
-
-731.0.11
 
 Annexe
 Règles techniques applicables (cf. art. 20 al. 1 du règlement)
@@ -1217,36 +1330,38 @@ d’assurance-incendie, y compris les normes auxquelles elles se
 réfèrent]
 1. Norme de protection incendie (y compris les notes explicatives y
 relatives), édition 2003
-2. Directives de protection incendie (y compris les notes explicatives
-y relatives) :
+2. Directives de protection incendie (y compris les notes explicatives y
+relatives) :
 2.1. Prévention incendie – Sécurité dans les exploitations et sur
 les chantiers, édition 2003
 2.2. Matériaux et parties de construction, édition 2003
-2.3. Utilisation de matériaux de construction combustibles,
-édition 2003
+2.3. Utilisation de matériaux de construction combustibles, édition
+2003
 2.4. Systèmes porteurs, édition 2003
 2.5. Distances de sécurité – Compartiments coupe-feu, édition
 2003
-2.6. Voies d’évacuation et de sauvetage, édition 2003
-2.7. Signalisation des voies d’évacuation, éclairage de sécurité,
-alimentation de sécurité, édition 2003
-2.8. Dispositifs d’extinction, édition 2003
-2.9. Installations sprinklers, édition 2003
-2.10. Installations de détection d’incendie, édition 2003
-2.11. Installations de détection de gaz, édition 2003
-2.12. Installations d’extraction de fumée et de chaleur, édition
-2003
-2.13. Installations de protection contre la foudre, édition 2003
-2.14. Installations d’ascenseurs, édition 2003
-2.15. Installations thermiques, édition 2003
-2.16. Installations aérauliques, édition 2003
-2.17. Matières dangereuses, édition 2003
 27
 
 Police du feu – R
 
 731.0.11
 
+2.6.
+2.7.
+
+Voies d’évacuation et de sauvetage, édition 2003
+Signalisation des voies d’évacuation, éclairage de sécurité,
+alimentation de sécurité, édition 2003
+2.8. Dispositifs d’extinction, édition 2003
+2.9. Installations sprinklers, édition 2003
+2.10. Installations de détection d’incendie, édition 2003
+2.11. Installations de détection de gaz, édition 2003
+2.12. Installations d’extraction de fumée et de chaleur, édition 2003
+2.13. Installations de protection contre la foudre, édition 2003
+2.14. Installations d’ascenseurs, édition 2003
+2.15. Installations thermiques, édition 2003
+2.16. Installations aérauliques, édition 2003
+2.17. Matières dangereuses, édition 2003
 2.18. Liquides inflammables, édition 2003
 2.19. Procédure d’homologation et de certification
 2.20. Répertoire « Définitions », édition 2003
@@ -1273,6 +1388,12 @@ ascenseurs – Partie 3 : monte-charge électriques et
 hydrauliques : NF EN 81-3, édition mars 2001.
 6. Monte-charge à chargement et déchargement manuels (transport
 de personnes interdit) : SIA V 370/23, édition 1994.
+28
+
+Police du feu – R
+
+731.0.11
+
 7. Norme suisse de la Société suisse des ingénieurs et des
 architectes, escaliers mécaniques et trottoirs roulants : SIA
 370/12, édition 1987.
@@ -1287,13 +1408,6 @@ ascenseurs – Partie 1 : Ascenseurs électriques : SN EN 81-1,
 11. Règles de sécurité pour la construction et l’installation des
 ascenseurs – Partie 2 : Ascenseurs hydrauliques : SN EN 81-2,
 édition 1998.
-
-28
-
-Police du feu – R
-
-731.0.11
-
 12. Amélioration de la sécurité des ascenseurs existants. Mesures
 requises en conformité avec la norme SN EN 81-1 : 1998 (SIA
 370.001) : cahier technique 2019 SIA, édition 2000.
@@ -1303,8 +1417,8 @@ Règles pour les instructions de maintenance : SN EN 13015 :
 14. Recommandation de l’Association suisse des électriciens,
 installations de protection contre la foudre : ASE 41.4022,
 édition 1987.
-15. Recommandations de l’Association suisse des électriciens,
-terres de fondation : ASE 4113, édition 1989.
+15. Recommandations de l’Association suisse des électriciens, terres
+de fondation : ASE 4113, édition 1989.
 16. Directives techniques complémentaires de l’Etablissement
 cantonal d’assurance des bâtiments concernant les installations
 de protection contre la foudre, édition 1995.
@@ -1317,3 +1431,9 @@ Ces textes peuvent être obtenus ou consultés auprès des secrétariats des
 institutions concernées.
 
 29
+
+Police du feu – R
+
+731.0.11
+
+30
