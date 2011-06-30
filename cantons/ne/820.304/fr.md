@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.304"
 title: "Règlement relatif au remboursement des frais de maladie et des frais résultant de l'invalidité en matière de prestations complémentaires"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/64185/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/64186/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12280"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ complémentaires (RFMPC)
 
 Etat au
 er
-1 janvier 2011
+1 juillet 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI (LPC),
@@ -70,23 +70,26 @@ Art. 4 1Les frais de maladie, d'invalidité et de moyens auxiliaires, dûment
 établis, ne sont remboursés que pour l'année civile au cours de laquelle le
 traitement ou l'achat a eu lieu. Cette réglementation s'applique par analogie
 lorsqu'il s'agit de frais se rapportant à un séjour passager dans un home.
-2
 
-La Caisse cantonale neuchâteloise de compensation peut, en général,
-considérer la date de la facture comme déterminante. L'alinéa 3 est réservé.
+o
+
+FO 2010 N 51
 1)
-2)
-3)
-4)
-
 RS 831.30
+2)
 RS 831.301
+3)
 RSN 820.30
+4)
 RSN 820.301
 
 1
 
 820.304
+2
+
+La Caisse cantonale neuchâteloise de compensation peut, en général,
+considérer la date de la facture comme déterminante. L'alinéa 3 est réservé.
 3
 
 Lorsqu'une personne assurée ou des membres de sa famille cessent d'avoir
@@ -157,7 +160,6 @@ ne sont pas remboursés.
 
 Lorsqu'un moyen auxiliaire qui n'est pas remis en prêt est acheté à l'étranger,
 c'est le prix pratiqué en Suisse qui est déterminant s'il est nettement inférieur.
-
 2
 
 820.304
@@ -202,13 +204,15 @@ supérieur à ce montant a été effectué sans approbation préalable du devis.
 
 Les devis et factures à présenter doivent contenir tous les éléments exigés
 par le tarif LAA/LAMal/AM/AI/1994.
-Frais pour produits Art. 12 Les frais supplémentaires, dûment établis, occasionnés par un régime
+Frais pour produits Art. 12
 diététiques
-alimentaire coûteux prescrit par un médecin et indispensable à la survie de la
 
+Les frais supplémentaires, dûment établis, occasionnés par un régime
+alimentaire coûteux prescrit par un médecin et indispensable à la survie de la
 personne assurée sont considérés comme frais de maladie si ladite personne
 ne vit ni dans un home, ni dans un hôpital. Un montant annuel forfaitaire de
 2100 francs est remboursé.
+
 Frais se rapportant Art. 13 En cas de séjour passager dans un hôpital, le montant pour la
 à un séjour
 nourriture prévu à l’article 11 du règlement fédéral sur l'assurance-vieillesse et
@@ -226,7 +230,6 @@ frais de nourriture, conformément à l’article 13, si le séjour de convalesc
 1. En général
 
 s'est effectué dans un home ou dans un hôpital.
-
 5)
 6)
 7)
@@ -242,14 +245,13 @@ RS 831.101
 
 Ce sont les taxes journalières maximales reconnues par arrêtés du Conseil
 d’Etat qui sont applicables.
-
 2. Cas particulier
 
-Art. 15 Pour les séjours de convalescence n'excédant pas un mois par année
-dans une institution reconnue au sens de la convention intercantonale relative
-aux institutions sociales (CIIS), du 13 décembre 2002, le prix de pension
-coûtant de l'institution reconnu par le service des établissements spécialisés
-est pris en considération.
+Art. 158) Pour les séjours de convalescence n'excédant pas un mois par
+année dans une institution reconnue au sens de la convention intercantonale
+relative aux institutions sociales (CIIS), du 13 décembre 2002, le prix de
+pension coûtant de l'institution reconnu par le service des institutions pour
+adultes et mineurs est pris en considération.
 
 Frais se rapportant Art. 16 Les frais afférents à des cures balnéaires prescrites par le médecin
 à un séjour
@@ -311,7 +313,13 @@ organisation SPITEX reconnue, ainsi que le profil de la personne à engager. Si
 l'organe compétent n'est pas consulté ou si ses directives ne sont pas
 respectées, les frais ne sont pas remboursés.
 
+8)
+
 4
+
+er
+
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 
 820.304
 Frais de soins et
@@ -411,7 +419,7 @@ Les bénéficiaires de prestations complémentaires ont en outre droit à un
 remboursement équivalant au tiers de la contribution fournie par l'AVS en
 faveur des moyens auxiliaires:
 a) qui figurent dans l'annexe de l'ordonnance concernant la remise de moyens
-auxiliaires par l'assurance-vieillesse (OMAV), du 28 août 19788); et
+auxiliaires par l'assurance-vieillesse (OMAV), du 28 août 19789); et
 b) pour lesquels l'AVS a fourni une contribution.
 3
 
@@ -460,7 +468,7 @@ d'un appareil neuf.
 La reprise, l'entreposage et la réutilisation des moyens et appareils auxiliaires
 remis en prêt sont régis par les prescriptions de l'assurance-invalidité.
 
-8)
+9)
 
 6
 
