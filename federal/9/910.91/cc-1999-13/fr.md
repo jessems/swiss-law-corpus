@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Ordonnance du 7 décembre 1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation (Ordonnance sur la terminologie agricole, OTerm)"
 short: "OTerm"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20110101-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des formes d’exploitation
 910.91
 
 (Ordonnance sur la terminologie agricole, OTerm)
-du 7 décembre 1998 (Etat le 1er janvier 2011)
+du 7 décembre 1998 (Etat le 1er juillet 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,2
@@ -186,9 +186,30 @@ est exploitée toute l’année.
 
 2 Par unité de production, on entend un ensemble de terres, de bâtiments et d’instal-
 
-lations que les limites désignent visiblement comme tel, qui est séparé d’autres unités de production et dans lequel sont occupées une ou plusieurs personnes.7
+lations:
+a.
+
+que les limites désignent visiblement comme tel et qui est séparé d’autres
+unités de production;
+
+b.
+
+dans lequel sont occupées une ou plusieurs personnes, et
+
+c.
+
+qui comprend une ou plusieurs unités d’élevage au sens de l’art. 11.7
+
 2bis En dérogation à l’al. 2, est considéré comme unité de production le local de stabulation que l’exploitant d’une entreprise agricole reconnue prend à bail ou loue
 auprès d’un tiers:
+
+5
+6
+7
+8
+9
+10
+11
 
 a.
 
@@ -207,25 +228,12 @@ si les dispositions de l’ordonnance du 26 novembre 2003 sur les effectifs
 maximums9, de l’OPD, de l’ordonnance du 22 septembre 1997 sur
 l’agriculture biologique10 ou d’autres actes législatifs dans le domaine agricole sont respectées.11
 
-3 On considère comme centre d’exploitation d’une entreprise comprenant plus d’une
-
-unité de production le lieu où se trouve le bâtiment principal ou celui où s’exercent
-les activités économiques principales.
-
-5
-6
-7
-8
-9
-10
-11
-
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4873).
 Voir toutefois l’art. 5 al. 2 de l’O du 22 sept. 1997 sur l’agriculture biologique, dans la
 teneur du 10 nov. 2004 (RS 910.18).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4873).
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le
+1er juillet 2011 (RO 2011 2381).
 RS 910.13
 RS 916.344
 RS 910.18
@@ -238,6 +246,10 @@ Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2
 
 Agriculture
 
+3 On considère comme centre d’exploitation d’une entreprise comprenant plus d’une
+
+unité de production le lieu où se trouve le bâtiment principal ou celui où s’exercent
+les activités économiques principales.
 4 La condition stipulée à l’al. 1, let. c, n’est notamment pas remplie lorsque:
 
 a.
@@ -293,25 +305,27 @@ c.
 
 comprend des bâtiments ou des installations se prêtant au pacage, et
 
-d.13
-
-est gérée par une collectivité de droit public, une collectivité exploitant les
+d.13 est gérée par une collectivité de droit public, une collectivité exploitant les
 terrains de la commune ou une société de personnes.
-
 Art. 9
 
 Exploitation d’estivage
 
 1 Par exploitation d’estivage, on entend une entreprise agricole qui:
 
+a.
 12
 13
 
 4
 
-a.
-
 sert à l’estivage d’animaux;
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3813).
+
+Terminologie agricole
 
 b.
 
@@ -320,18 +334,12 @@ est séparée des exploitations des propriétaires du bétail estivé;
 c.
 
 comprend des pâturages d’estivage (art. 26);
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4873).
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 3813).
-
-Terminologie agricole
 
 d.
 
-910.91
-
 comprend des bâtiments ou des installations nécessaires à l’estivage;
+
+910.91
 
 e.14 est exploitée durant l’estivage, et
 f.
@@ -404,7 +412,6 @@ c.
 
 la société, ses actionnaires ou ses associés ne participent pas à une autre
 exploitation ou à une autre communauté d’exploitation.
-
 Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1378).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
@@ -427,33 +434,69 @@ Art. 1118
 
 Unité d’élevage
 
-1 Par unités d’élevage, on entend les exploitations selon l’art. 6, les exploitations de
+1 Par unité d’élevage on entend des étables et des installations (sans les abris dans les
 
-pâturage, les exploitations de pâturages communautaires et d’estivage, ainsi que les
-communautés d’exploitation et les communautés partielles d’exploitation qui gardent des animaux de rente.
-2 Une unité d’élevage comprend un ou plusieurs effectifs au sens de l’art. 6, let. p, de
+pâturages) destinées à la garde régulière d’animaux sur l’unité de production ainsi
+que dans l’exploitation d’estivage, l’exploitation de pâturage et l’exploitation de
+pâturages communautaires.
+2 Une unité d’élevage comprend:
 
-l’ordonnance du 27 juin 1995 sur les épizooties19.
-3 Pour les exploitations qui gardent des animaux dans le cadre d’une communauté
+a.
 
-partielle d’exploitation, il existe au moins une unité d’élevage par exploitation.
-4 Est réputé détenteur d’animaux l’exploitant au sens de l’art. 2.
+pour les unités de production, le centre d’une unité d’élevage, ainsi que
+d’autres étables et installations situées à une distance maximale de 3 km du
+bâtiment principal;
+
+b.
+
+pour les exploitations d’estivage, de pâturage et de pâturages communautaires, les étables et les installations des exploitations, indépendamment de la
+distance les séparant du centre.
+
+3 Dans certains cas, les cantons peuvent décider que des étables et des installations
+
+font partie de l’unité d’élevage, quand bien même leur éloignement par rapport au
+centre de l’unité d’élevage est supérieur à celui mentionné à l’al. 2, let. a.
+4 Si, dans une unité de production, des étables et des installations sont situées sur le
+
+territoire de plusieurs cantons, une unité d’élevage est située dans chacun des cantons, en dérogation à l’al. 2. Les cantons concernés peuvent décider qu’il n’existe
+qu’une unité d’élevage.
+Art. 11a19
+
+Détenteurs d’animaux
+
+Par détenteurs d’animaux, on entend:
+
+17
+18
+19
+
+6
+
+a.
+
+les exploitants au sens de l’art. 2, qui élèvent des animaux;
+
+b.
+
+les exploitants d’exploitations d’estivage, de pâturages et de pâturages communautaires, qui élèvent des animaux.
+
+RS 221.213.2
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le
+1er juillet 2011 (RO 2011 2381).
+Introduit par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 2381).
+
+Terminologie agricole
 
 Art. 1220
+
+910.91
 
 Communauté partielle d’exploitation
 
 1 Par communauté partielle d’exploitation, on entend la collaboration entre deux ou
 
 plusieurs exploitations répondant aux conditions suivantes:
-
-17
-18
-19
-20
-
-6
-
 a.
 
 plusieurs exploitations gardent ensemble des animaux de rente ou gèrent en
@@ -487,17 +530,6 @@ g.
 
 la communauté a désigné un membre chargé de la représenter.
 
-RS 221.213.2
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4873).
-RS 916.401
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4873).
-
-Terminologie agricole
-
-910.91
-
 2 En dérogation à l’al. 1, let. b, le délai de trois ans n’est pas valable pour les exploi-
 
 tations qui ont été affermées par parcelles en vertu d’une autorisation accordée selon
@@ -513,6 +545,10 @@ Art. 13
 Surface de l’exploitation (SE)
 
 La surface de l’exploitation comprend:
+
+20
+21
+
 a.
 
 la surface agricole utile;
@@ -534,6 +570,16 @@ e.
 
 les surfaces non agricoles telles que les gravières et les carrières ainsi que les
 cours et les plans d’eau.
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+RS 221.213.2
+
+7
+
+910.91
+
+Agriculture
 
 Art. 14
 
@@ -573,31 +619,10 @@ g.23 les surfaces situées dans la zone riveraine de cours d’eau présentant u
 de lit d’une largeur de 5 m au maximum, lesquelles sont exploitées comme
 prairies extensives, surfaces à litière, berges boisées ou pâturages, conformément aux conditions et charges particulières visées aux art. 45, 47 et 48
 OPD24, et ont une déclivité de 50 % au maximum (talus), et:
-21
-22
-23
-24
-
-RS 221.213.2
-RS 921.0
-Introduite par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2493).
-RS 910.13
-
-7
-
-910.91
-
-Agriculture
-
-1.
-2.
-
-qui appartiennent à l’exploitant, ou
-qui indépendamment de leur taille, sont prises à bail moyennant un
+1. qui appartiennent à l’exploitant, ou
+2. qui indépendamment de leur taille, sont prises à bail moyennant un
 contrat conclu par écrit conformément aux dispositions déterminantes
 de la LBFA25.
-
 2 Ne font pas partie de la surface agricole utile les surfaces à litière qui:
 
 a.
@@ -619,7 +644,28 @@ plantes médicinales et aromatiques.
 2 Les cultures spéciales sont aménagées sur les surfaces mentionnées à l’art. 14,
 
 let. a, d et e.
+
+22
+23
+24
+25
+26
+
+8
+
+RS 921.0
+Introduite par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2493).
+RS 910.13
+RS 221.213.2
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+
+Terminologie agricole
+
 Art. 16
+
+910.91
 
 Exclusion de surfaces de la surface agricole utile
 
@@ -655,12 +701,6 @@ d’eau, si le fond du lit mesure plus de 5 m de large.27
 
 2 L’affectation principale d’une surface n’est pas l’exploitation agricole lorsque:
 
-25
-26
-27
-
-8
-
 a.
 
 celle-ci est fortement entravée;
@@ -672,15 +712,6 @@ le rendement de l’utilisation agricole est plus faible que celui d’une utili
 c.
 
 la fonction d’entretien est prédominante.
-RS 221.213.2
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4873).
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2493).
-
-Terminologie agricole
-
-910.91
 
 3 Les surfaces au sens de l’al. 1, let. d, e et f, sont considérées comme surface agri-
 
@@ -711,6 +742,25 @@ Surfaces à l’étranger
 1 Les surfaces exploitées à l’étranger sont comptées dans la surface agricole utile de
 
 l’exploitation:
+27
+28
+29
+30
+
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2493).
+RS 221.213.2
+Nouvelle teneur selon le ch. I de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5869).
+Nouvelle teneur selon le ch. 50 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+
+9
+
+910.91
+
+Agriculture
+
 a.
 
 si elles sont situées dans la zone frontière étrangère définie à l’art. 43 de la
@@ -745,25 +795,6 @@ ment). Elles se composent des terres ouvertes et des prairies artificielles.
 2 Par terres ouvertes, on entend les surfaces affectées à des cultures annuelles des
 
 champs, à la culture de légumes et de baies annuels ou à celle de plantes aromatiques
-
-28
-29
-30
-31
-
-RS 221.213.2
-Nouvelle teneur selon le ch. I de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5869).
-Nouvelle teneur selon le ch. 50 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-RS 631.0
-
-9
-
-910.91
-
-Agriculture
-
 et médicinales annuelles. Les jachères florales, les jachères tournantes et les ourlets
 sur terres assolées font partie des terres ouvertes.32
 3 Par prairies artificielles, on entend les prairies ensemencées qui sont exploitées
@@ -784,6 +815,23 @@ fois par an pour la production de fourrages.
 
 du bétail. Les parties embroussaillées ou improductives ne sont pas imputables à ces
 surfaces. En revanche, les surfaces de pâturages boisés servant au pacage sont imputables s’il ne s’agit pas de surfaces d’estivage.
+
+31
+32
+33
+
+10
+
+RS 631.0
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3813).
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2493).
+
+Terminologie agricole
+
+910.91
+
 4 Les pâturages boisés sont des surfaces sur lesquelles alternent des peuplements
 
 boisés et des pâturages sans couvert au sens de l’art. 2 de l’ordonnance du
@@ -819,26 +867,7 @@ Art. 20
 Surfaces herbagères
 
 Par surfaces herbagères, on entend les prairies artificielles (art. 18, al. 3) et les surfaces herbagères permanentes (art. 19).
-32
-33
-34
-35
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 3813).
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2493).
-RS 921.01
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4873).
-
-Terminologie agricole
-
 Art. 21
-
-910.91
 
 Surfaces à litière
 
@@ -850,6 +879,9 @@ Art. 22
 Surfaces de cultures pérennes
 
 1 Par cultures pérennes, on entend:
+
+34
+35
 
 a.
 
@@ -874,6 +906,16 @@ le houblon;
 f.
 
 les cultures maraîchères pluriannuelles, telles que les asperges et la rhubarbe;
+
+RS 921.01
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+
+11
+
+910.91
+
+Agriculture
 
 g.
 
@@ -930,11 +972,6 @@ une largeur, bande herbeuse comprise, de 12 m;
 c.
 
 un âge des peuplements de 20 ans.
-11
-
-910.91
-
-Agriculture
 
 4 Les haies, les bosquets champêtres et les berges boisées sont entourés d’une bande
 
@@ -962,7 +999,18 @@ l’estivage.
 
 surfaces situées dans la région d’estivage définie à l’art. 1, al. 2, de
 l’ordonnance du 7 décembre 1998 sur les zones agricoles36 sont également considérées comme surfaces d’estivage même si elles sont utilisées à d’autres fins.
+
+36
+
+12
+
+RS 912.1
+
+Terminologie agricole
+
 Art. 25
+
+910.91
 
 Pâturages communautaires
 
@@ -994,14 +1042,6 @@ bétail consommant des fourrages grossiers (UGBFG).
 
 des animaux selon les classes d’âge.
 
-36
-
-12
-
-RS 912.1
-
-Terminologie agricole
-
 Section 5
 
 Produits
@@ -1009,8 +1049,6 @@ Produits
 Art. 28
 
 Lait commercialisé
-
-910.91
 
 Par lait commercialisé, on entend le lait qui:
 a.
@@ -1023,6 +1061,17 @@ b.
 est transformé dans l’exploitation ou dans l’exploitation d’estivage en produits qui ne sont pas destinés à la consommation propre du producteur.
 
 Art. 2937
+
+37
+
+Abrogé par l’art. 14 de l’O du 8 nov. 2006 sur les désignations «montagne» et «alpage»,
+avec effet au 1er janv. 2007 (RO 2006 4833).
+
+13
+
+910.91
+
+Agriculture
 
 Chapitre 338
 Reconnaissance des formes d’exploitations et de communautés,
@@ -1050,30 +1099,14 @@ Reconnaissance des partages d’exploitation
 Les exploitations issues du partage d’une entreprise existante peuvent être reconnues
 dans les conditions suivantes:
 
-37
 38
 39
 40
 41
 42
+43
 
-Abrogé par l’art. 14 de l’O du 8 nov. 2006 sur les désignations «montagne» et «alpage»,
-avec effet au 1er janv. 2007 (RO 2006 4833).
-Anciennement avant l’art. 30. Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003,
-en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4873).
-RS 211.412.11
-Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2493).
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4873).
-
-13
-
-910.91
-
-Agriculture
+14
 
 a.
 
@@ -1092,7 +1125,22 @@ partagée, et
 2. chaque exploitant est le seul propriétaire de son capital fermier et gère
 l’exploitation à titre personnel.
 
+Anciennement avant l’art. 30. Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003,
+en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+RS 211.412.11
+Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2493).
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+RS 211.412.11
+
+Terminologie agricole
+
 Art. 30
+
+910.91
 
 Procédure de reconnaissance44
 
@@ -1122,31 +1170,10 @@ la reconnaissance ou si les contrats de bail à ferme agricole existant au momen
 reconnaissance sont modifiés. La reconnaissance est révoquée en particulier:
 a.
 
-43
-44
-45
-46
-47
-
-14
-
 si une ou plusieurs exploitations membres de la communauté ne remplissent
 plus les conditions fixées à l’art. 6, al. 1, let. b, ou
 
-RS 211.412.11
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4873).
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2493).
-Abrogé par le ch. I de l’O du 9 juin 2006, avec effet au 1er janv. 2007 (RO 2006 2493).
-Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2493).
-
-Terminologie agricole
-
 b.
-
-910.91
 
 si les unités de production sont essentiellement:
 1. détenues en copropriété par les exploitants, ou
@@ -1165,7 +1192,25 @@ tions de surfaces et la délimitation des surfaces.
 mite les surfaces en fonction de leur utilisation effective.
 3 A défaut de données d’une mensuration officielle, le canton procède à des relevés.
 
+44
+45
+46
+47
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2493).
+Abrogé par le ch. I de l’O du 9 juin 2006, avec effet au 1er janv. 2007 (RO 2006 2493).
+Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2493).
+
+15
+
+910.91
 Art. 32
+
+Agriculture
 
 Compétence
 
@@ -1193,20 +1238,6 @@ Exécution
 1 Les cantons sont chargés de l’exécution de la présente ordonnance.
 2 L’Office fédéral de l’agriculture surveille l’application de la présente ordonnance.
 
-48
-49
-
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4873).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4873).
-
-15
-
-910.91
-
-Agriculture
-
 Art. 3450
 Art. 34a51
 
@@ -1221,11 +1252,17 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
+48
+49
 50
 51
 
 16
 
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
 Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 4873).
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4873).
@@ -1302,7 +1339,8 @@ Chèvres naines: garde d’animaux de rente (effectifs importants,
 0,085
 
 Nouvelle teneur selon le ch. II de l’O du 26 nov. 2003 (RO 2003 4873). Mise à jour selon
-le ch. II de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 3813).
+le ch. II des O du 25 juin 2008 (RO 2008 3813) et du du 25 mai 2011, en vigueur depuis
+le 1er juillet 2011 (RO 2011 2381 3859).
 
 17
 
@@ -1333,9 +1371,16 @@ Alpagas de moins de deux ans
 0,07
 
 Lapins
-Lapins de tout âge
+Lapines reproductrices (= lapines avec 4 mises bas par an, au moins)
+dès la 1re mise bas, y compris les jeunes lapins jusqu’au début
+de l’engraissement ou jusqu’au moment où il sont utilisés pour
+le renouvellement (âge: 35 jours, environ)
+Jeunes animaux (engraissement ou renouvellement),
+âge: 35 à 100 jours (5 rotations par place et par année)
 
-0,009
+0,034
+
+0,011
 
 Porcs
 Truies allaitantes (durée de l’allaitement: 4 à 8 semaines;
