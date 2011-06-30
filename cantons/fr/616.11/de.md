@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/23004/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/23006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -92,8 +92,6 @@ Subventionsreglement
 
 616.11
 
-Art. 8
-
 Finanzkraft der Empfängerin oder des Empfängers (Art. 16
 Abs. 1 SubG)
 1 Die Finanzkraft der Empfängerin oder des Empfängers bestimmt sich auf
@@ -114,6 +112,8 @@ Steuerpotenzialindex.
 4 Die Finanzkraft der übrigen juristischen Personen wird vor allem anhand
 der Betriebs- und der Bestandesrechnung beurteilt. Rechnung getragen
 wird auch dem nutzbaren Ressourcen- und Sparpotenzial.
+Art. 8
+
 Art. 9
 Zeitliche Beschränkung der Gewährung (Art. 19 SubG)
 Die Finanzhilfen sind wenn immer möglich als Starthilfen vorzusehen.
@@ -134,9 +134,9 @@ ausgerichteter
 Subventionen;
 d) der Entnahmen aus von Dritten finanzierten Fonds, sofern mit diesen
 Entnahmen Subventionen für Funktionsaufgaben finanziert werden.
-2 Sie ergeben sich aus der Summe der Beträge in den Positionen 3632,
-3634, 3635, 3636 und 3637 des Kontenplans des Staates, abzüglich der
-Budgetpositionen entsprechend Absatz 1 Bst. a–d.
+2 Sie ergeben sich aus der Summe der Beträge in den Positionen 3622.600,
+3632, 3634, 3635, 3636 und 3637 des Kontenplans des Staates, abzüglich
+der Budgetpositionen entsprechend Absatz 1 Bst. a–d.
 3…
 4 Das kantonale Steueraufkommen entspricht dem Betrag in der
 Kontenklasse 40 des Kontenplans des Staates.
@@ -152,8 +152,6 @@ dem Grossen Rat vor Ende des auf den betreffenden Voranschlag
 folgenden Jahres, gesetzliche Bestimmungen über Subventionen zu ändern.
 4. Voraussetzungen für die Gewährung und die Verwaltung der
 Subventionen
-Art. 11
-
 Revision und Rechnungslegung (Art. 29 Abs. 2 und 31 Abs. 2
 SubG)
 1 Ein Rechnungsprüfungsmandat darf nicht während mehr als sechs Jahren
@@ -163,6 +161,8 @@ festgelegt sind.
 2 Die offen gelegten Jahresrechnungen müssen umfassend Aufschluss über
 die Finanzlage geben. Es kann ein Standardkontenplan vorgeschrieben
 werden.
+Art. 11
+
 Art. 12
 
 Einhaltung der Bestimmungen über das öffentliche
@@ -279,7 +279,6 @@ Art. 22
 
 Rechnungsjahr 1999 ausgezahlten Subventionen.
 2 Der Staatsrat bestimmt nach Stellungnahme der Finanzdirektion und der
-
 betroffenen Direktionen, welche Subventionen nicht auf einer genügenden
 Rechtsgrundlage beruhen und welche davon beizubehalten sind.
 3 Die zuständigen Direktionen werden mit der Ausarbeitung der
@@ -321,10 +320,10 @@ Individualbeitrag
 
 121.1
 
+130.5
+
 132.6
 141.1.1
-
-210.1
 
 …
 Gesetz vom 22. Juni 2001 über die finanzielle
@@ -334,31 +333,26 @@ Art. 2: Beitrag an die Wahlkampfkosten
 Grossratsgesetz vom 6. September 2006
 Art. 26 Abs. 4 und 169 sowie Buchstabe C des
 Anhangs: Beitrag an die Deckung der Sekretariatsund Betriebskosten der Fraktionen
+Ausführungsgesetz vom 8. Oktober 1992 zur
+Bundesgesetzgebung über die Hilfe an Opfer von
+Straftaten
+Art. 6 Abs. 1 und 2: Übernahme der Kosten der
+Institutionen, die Aufgaben auf dem Gebiet der Hilfe
+an Opfer von Straftaten erfüllen
 …
-Dekret vom 11. November 1999 über die Förderung
-der Gemeindezusammenschlüsse
-Art.
-3:
-Finanzhilfen
-zur
-Förderung
-der
-Gemeindezusammenschlüsse
-Einführungsgesetz vom 22. November 1911 zum
-Schweizerischen Zivilgesetzbuch für den Kanton
-Freiburg
+…
 
 FH
 
 A
 
-FH
+A
 
 7
 
 Subventionsreglement
 
-32.4
+210.1
 
 411.0.1
 
@@ -369,16 +363,15 @@ Subventionsreglement
 414.5
 420.1
 
+44.1
+
+Einführungsgesetz vom 22. November 1911 zum
+Schweizerischen Zivilgesetzbuch für den Kanton
+Freiburg
 Art. 55: Subventionen an die Ehe- und
 Familienberatungsstellen
 Art. 86 Abs. 3: Subventionen für die Aufsicht über die
 Aufnahmeplätze von Pflegekindern
-Ausführungsgesetz vom 8. Oktober 1992 zur
-Bundesgesetzgebung über die Hilfe an Opfer von
-Straftaten
-Art. 6 Abs. 1 und 2: Übernahme der Kosten der
-Institutionen, die Aufgaben auf dem Gebiet der Hilfe
-an Opfer von Straftaten erfüllen
 Gesetz vom 23. Mai 1985 über den Kindergarten, die
 Primarschule
 und
@@ -418,6 +411,10 @@ Infrastrukturen für die betrieblich organisierte
 Weiterbildung
 Art. 67 Abs. 1: Beitrag des Staates für den Erwerb und
 den Bau neuer Infrastrukturen
+Art. 71 Abs. 1: Beiträge für die überbetrieblichen
+Kurse, die berufliche Weiter- und Fortbildung
+Gesetz vom 14. Februar 2008 über die Stipendien und
+Studiendarlehen (StiG)
 
 616.11
 
@@ -426,8 +423,6 @@ A
 
 A
 
-A
-
 FH
 
 A
@@ -436,45 +431,45 @@ FH
 
 A
 A
+FH
 
 8
 
 Subventionsreglement
 
-44.1
-
 45.1
 
-461.11
+460.1
 
+461.11
 480.1
 
 481.0.1
 
 482.1
 
-Art. 71 Abs. 1: Beiträge für die überbetrieblichen
-Kurse, die berufliche Weiter- und Fortbildung
-Gesetz vom 28. November 1990 über die Stipendien
-und Ausbildungsdarlehen
-Art. 1: Persönliche Stipendien und Darlehen an die
-Ausbildungskosten
+Art. 1: Stipendien und Studiendarlehen für Personen
+in Ausbildung, deren Mittel beschränkt sind
 Gesetz vom 21. November 1997 über die
 Erwachsenenbildung (ErBG)
 Art. 6 Abs. 1 und Art. 7 Abs. 1: Subventionen für die
 Erwachsenenbildung
-Ausführungsreglement vom 10. September 1974 zur
-Bundesgesetzgebung über die Förderung von Turnen
-und Sport in den Schulen
-Art. 10 Abs. 2: Beteiligung des Staates an den Kosten
-des freiwilligen Schulsports
+Sportgesetz vom 16. Juni 2010 (SportG)
+Art. 5: Beteiligung des Staates an den Kosten des
+freiwilligen Schulsports
+Art. 7: Beiträge des Staates an die Schulgelder junger
+Nachwuchssportlerinnen und Nachwuchssportler, die
+einem regionalen oder nationalen Kader oder einer
+Nationalmannschaft angehören
+Art. 8: Unterstützung des Baus von Sportanlagen von
+kantonaler und nationaler Bedeutung durch den Staat
+Art. 9: Unterstützung von Sportveranstaltungen von
+kantonsübergreifender, nationaler oder internationaler
+Bedeutung durch den Staat
+…
 Gesetz vom 24. Mai 1991 über die kulturellen
 Angelegenheiten
-Art. 6 Abs. 2: Subventionen an den Bau und den
-Erwerb von Gebäuden mit überregionaler Bedeutung,
-die für kulturelle Veranstaltungen bestimmt sind
-Art. 8 Abs. 1: Subventionen zur Kulturförderung
-Art. 8 Abs. 1: Beiträge an das Kulturschaffen
+Art. 8 Abs. 1: Subventionen für die Kulturförderung
 Gesetz vom 2. Oktober 1991 über die kulturellen
 Institutionen des Staates
 Art. 4 Abs. 3: Beteiligung des Staates an der
@@ -492,18 +487,18 @@ Schutzräumen, die für geschützte Kulturgüter
 bestimmt sind
 
 616.11
-
-FH
-
 IB
 
 FH
 
 FH
 
-FH
-FH
 IB
+FH
+
+FH
+
+FH
 
 FH
 
@@ -525,7 +520,6 @@ Subventionsreglement
 741.1
 
 743.0.1
-
 770.1
 
 780.1
@@ -550,11 +544,7 @@ Art. 1: Geringfügige Finanzhilfen
 Strassengesetz vom 15. Dezember 1967
 Art. 136 Abs. 1: Beiträge des Staates an die Kosten für
 die Sanierung von gefährlichen Bahnübergängen
-Gesetz vom 26. November 1975 über den Wasserbau
-Art. 41 Abs. 1: Subventionen für die Ausbau- und die
-Instandsetzungsarbeiten der Wasserläufe
-Art. 41bis: Subventionen für die Erhaltungsarbeiten der
-Wasserläufe
+…
 Energiegesetz vom 9. Juni 2000
 Art. 23 Abs. 2: Subventionen für Massnahmen zur
 sparsamen und rationellen Energienutzung und zur
@@ -566,18 +556,19 @@ Art. 35 Bst. a: Beiträge für die Untersuchungen, die
 für die Erstellung der Rahmenentwürfe und die
 Verwirklichung der Investitionen im Verkehrsbereich
 notwendig sind
-Art.
-36:
-Beiträge
 für
 Investitionen
 der
+Art.
+36:
+Beiträge
 Transportunternehmen des Regionalverkehrs
 Art. 37: Beiträge für die von regionalen
 Verkehrsverbunden vorgesehenen Investitionen
+Art. 39 und 40 Abs. 1: Betriebsbeiträge an
+Transportunternehmen des Regionalverkehrs
 
 616.11
-
 FH
 
 FH
@@ -588,15 +579,14 @@ FH
 
 FH
 
+FH
+FH
+
+FH
+FH
+FH
 A
-A
 
-FH
-FH
-
-FH
-FH
-FH
 10
 
 Subventionsreglement
@@ -604,14 +594,13 @@ Subventionsreglement
 812.1
 
 812.18
-
 821.0.1
 
 822.0.1
 823.1
 
-Art. 39 und 40 Abs. 1: Betriebsbeiträge an
-Transportunternehmen des Regionalverkehrs
+831.0.1
+
 Art.
 41
 Abs.
@@ -624,24 +613,27 @@ Art. 42 Abs. 1: Beiträge an interkantonale
 Tarifverbunde
 Art. 43 Abs. 1: Beiträge zur Anschaffung von
 Spezialfahrzeugen für den Behindertentransport
-Ausführungsgesetz vom 22. Mai 1974 zum
-Bundesgesetz vom 8. Oktober 1971 über den Schutz
-der Gewässer gegen Verunreinigung
-Art. 52 Abs. 1: Subventionen an Bauten und Anlagen
-zur Beseitigung und Wiederverwertung von festen
-Abfällen
-Art. 52 Abs. 1 und 2: Subventionen an Bauten und
-Anlagen zur Ableitung und Reinigung von Abwässern
-Beschluss vom 28. November 2000 über die
-Verringerung
-der
-Nitratbelastung
-aus
-der
-landwirtschaftlichen Bodenbewirtschaftung
-Art. 4 Abs. 2: Übernahme durch den Staat eines Teils
-der Abgeltung an die Landwirte für die vereinbarten
-Massnahmen
+Gewässergesetz vom 18. Dezember 2009 (GewG)
+für
+die
+Art.
+16
+Abs.
+3:
+Abgeltung
+Gewässerschutzmassnahmen der Landwirtschaft
+Art. 47 Abs. 1: Subventionen für Ausbau-,
+Instandsetzungsund
+Unterhaltsarbeiten
+an
+Fliessgewässern und Seen
+Art. 48: Zusätzliche Subventionen für Wild- und
+Gebirgsbäche sowie für Bodenverbesserungsarbeiten
+Art. 49: Zusätzliche Subventionen für die
+Revitalisierung und den Unterhalt von Fliessgewässern
+Art. 54: Beiträge an Bauwerke für die konzessionierte
+Schifffahrt
+…
 Gesundheitsgesetz vom 16. November 1999
 Art. 28 Abs. 2: Subventionen an Projekte zur
 Gesundheitsförderung und Prävention und an die auf
@@ -658,19 +650,20 @@ Art. 16 Abs. 2: Beiträge für die Hilfe und Pflege zu
 Hause
 Art. 17: Subventionen für weitere Massnahmen für
 den Verbleib zu Hause
+Sozialhilfegesetz vom 14. November 1991
 
 616.11
 
-A
-
 FH
 FH
 FH
 
 A
-A
 
-A
+FH
+FH
+FH
+FH
 
 FH
 
@@ -683,8 +676,6 @@ FH
 
 Subventionsreglement
 
-831.0.1
-
 834.1.2
 
 834.2.1
@@ -696,7 +687,6 @@ Subventionsreglement
 
 836.1
 
-Sozialhilfegesetz vom 14. November 1991
 Art. 32: Sozialhilfebeiträge an die Gemeinden für
 Personen mit Wohnsitz im Kanton
 Art. 32a Bst. a und b: Subventionen an die Gemeinden
@@ -740,7 +730,6 @@ Gesetz vom 26. September 1990 über die
 Familienzulagen
 
 616.11
-
 A
 A
 
@@ -779,15 +768,10 @@ Subventionsreglement
 Art. 24 Abs. 1: Familienzulagen zugunsten der
 nichterwerbstätigen Personen in bescheidenen
 Verhältnissen
-Gesetz
-vom
-6.
-Juni
-1991
-über
-die
-Mutterschaftsbeiträge
-Art. 16: Mutterschaftsbeiträge zugunsten der Frauen
+Gesetz vom 9. September 2010 über die
+Mutterschaftsbeiträge (MBG)
+Art. 2: Ergänzender Mutterschaftsbeitrag
+Art. 6: Mutterschaftsbeitrag im Bedarfsfall für Frauen
 in wirtschaftlich bescheidenen Verhältnissen
 Gesetz
 vom
@@ -825,24 +809,22 @@ Art. 7 Abs. 1 und 11: Finanzielle Beiträge für die
 Gründung, die Ansiedlung und die Erweiterung von
 Unternehmen und für die Innovationsförderung
 Art. 9 Abs. 1: Verbürgung von Investitionskrediten
-Art. 14 Abs. 1: Investitionshilfe zur Verbesserung der
-regionalen Attraktivität
 
 616.11
 
 IB
 
 IB
-
 IB
 
 IB
 
-FH
+IB
 
 FH
 
 FH
+
 FH
 FH
 
@@ -850,16 +832,12 @@ FH
 
 Subventionsreglement
 
+Art. 14 Abs. 1: Investitionshilfe zur Verbesserung der
+regionalen Attraktivität
 Art. 15 Abs. 2: Beiträge für den Erwerb und die
 Erschliessung von Grundstücken, für den Erwerb, den
 Bau und die Bereitstellung von Gebäuden
-Art.
-16:
-Subventionen
-an
-die
-regionalen
-Entwicklungsverbände in den Flachlandregionen
+…
 Art. 19b Abs. 2: Finanzielle Beiträge für Initiativen,
 Programme und Projekte für die regionale Innovation
 900.3
@@ -893,20 +871,12 @@ Art. 21 Abs. 2: Beteiligung des Staats an den Kosten
 der Tierseuchenbekämpfung und der ausgerichteten
 Entschädigungen sowie an den Verwaltungskosten der
 Sanima
-917.1
-Gesetz
-vom
-30.
-Mai
-1990
-über
-die
-Bodenverbesserungen
 
 616.11
+FH
 
 FH
-FH
+
 FH
 
 FH
@@ -927,14 +897,22 @@ A
 
 Subventionsreglement
 
+917.1
+
 921.1
 
 923.1
 
 940.2
 
-951.1
-
+vom
+30.
+Mai
+1990
+über
+die
+Gesetz
+Bodenverbesserungen
 Art. 179 Abs. 1: Ordentliche Subventionen für
 freiwillige Bodenverbesserungen
 Art. 179 Abs. 1: Ordentliche Subventionen für
@@ -944,16 +922,33 @@ Art. 188: Subventionen aus dem Fonds für
 Bodenverbesserungen
 Gesetz vom 2. März 1999 über den Wald und den
 Schutz vor Naturereignissen (WSG)
-Art. 64 Abs. 1: Subventionen für Massnahmen zum
-Schutz vor Naturereignissen, für Massnahmen zur
-Verhütung und Behebung von Waldschäden sowie für
-angeordnete waldbauliche Massnahmen
-Art. 64 Abs. 1: Subventionen für freiwillige
-Massnahmen zur Bewirtschaftung des Waldes
-Art. 64 Abs. 2: Subventionen für die Bewirtschaftung
-der öffentlichen Wälder, die Förderung der
-Verwendung des einheimischen Holzes, die Beratung
-und die Waldverbesserungen
+Art. 64: kantonale Subventionen für die Verjüngung
+und
+die
+Jungwaldpflege,
+Massnahmen
+im
+Zusammenhang mit der Erholungsfunktion in den
+Wäldern, Massnahmen zur Gewährleistung der Qualität
+von Grundwasser und Trinkwasserquellen im Wald, die
+Erstellung und regelmässige Instandstellung forstlicher
+Infrastrukturanlagen, Massnahmen zur Verbesserung
+der Bewirtschaftungsbedingungen, die Verhütung und
+Behebung von Schäden im Nichtschutzwald, die
+Förderung der vermehrten Verwendung von
+einheimischem
+Holz,
+die
+Beratung
+der
+Waldeigentümerinnen und Waldeigentümer und die
+Signalisation von Waldstrassen
+Art. 64b: Subventionen für den Schutz vor
+Naturereignissen
+Art. 64c: Subventionen für Schutzwälder
+Art. 64d: Subventionen für die biologische Vielfalt des
+Waldes
+Art. 64e: Subventionen für die Waldwirtschaft
 Gesetz vom 15. Mai 1979 über die Fischerei
 Art. 41 Bst. d: Finanzielle Massnahmen zur Förderung
 des Absatzes inländischer Fische
@@ -962,6 +957,29 @@ Prostitution
 Art. 15 und Art. 16: Subventionen für Institutionen,
 die Prostituierten Hilfe leisten, und Projekte mit
 diesem Zweck
+
+616.11
+
+FH
+A
+A
+FH
+
+FH
+A
+A
+FH
+FH
+
+FH
+
+FH
+15
+
+Subventionsreglement
+
+951.1
+
 Gesetz vom 13. Oktober 2005 über den Tourismus
 (TG)
 Art. 9 Bst. a: Jährlicher Beitrag des Kantons an den
@@ -973,28 +991,8 @@ Tourismusförderungsfonds
 
 616.11
 
-FH
-A
-A
-FH
-
-A
-FH
-
-FH
-
-FH
-
-FH
-
 A
 FH
 FH
-
-15
-
-Subventionsreglement
-
-616.11
 
 16
