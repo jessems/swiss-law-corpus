@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/44064/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/44067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -28,39 +28,43 @@ sundheit unterstellt. Sie steht unter der Leitung der Polizeikommandantin Zusamm
 oder des Polizeikommandanten.
 2
 Die Kantonspolizei setzt sich aus Korpsangehörigen (Polizistinnen und
-Polizisten), Sicherheitsassistentinnen und Sicherheitsassistenten sowie
-Zivilangestellten zusammen.
-Art. 2
+Polizisten), Sicherheitsassistentinnen und Sicherheitsassistenten sowie Zivilangestellten zusammen.
+Art. 2 3)
 1
-Die Kantonspolizei gliedert sich in Abteilungen und einen Stab. Die Auf- Gliederung
-gabenzuteilung und Gliederung der Abteilungen und des Stabes bestimmt
-die Polizeikommandantin oder der Polizeikommandant.
+Die Kantonspolizei gliedert sich in Abteilungen. Die Aufgabenzuteilung Gliederung
+und Gliederung der Abteilungen bestimmt die Polizeikommandantin oder
+der Polizeikommandant.
 2
-Das Departement genehmigt die Schaffung und Aufhebung von Abteilungen und des Stabes.
+Das Departement genehmigt die Schaffung und Aufhebung der Abteilungen.
+3
+Die Polizeikommandantin oder der Polizeikommandant bestimmt die
+Kommandoorganisation.
 Art. 3
-1 3)
-Die Polizeikommandantin oder der Polizeikommandant und die ihr Führung
-oder ihm direkt unterstellten Abteilungsleiterinnen oder Abteilungsleiter
-und der Stabschef oder die Stabschefin bilden zusammen den Polizeiführungsstab. Er steht unter der Leitung der Polizeikommandantin oder des
-Polizeikommandanten.
+1 4)
+Die Polizeikommandantin oder der Polizeikommandant bestimmt Führung
+einen Polizeiführungsstab als beratendes Organ.
 2
 Die beiden Stellvertretenden der Polizeikommandantin oder des Polizeikommandanten rekrutieren sich aus den Direktunterstellten.
-3
-Zur Sicherstellung der permanenten Polizeiführung setzt die Polizeikommandantin oder der Polizeikommandant Pikettoffiziere ein.
 
 1) BR 613.000
 2) Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4299; am 1. Januar 2007 in
 
 Kraft getreten
-3) Fassung gemäss RB vom 19. Juni 2007; am 1. Juli 2007 in Kraft getreten
+3) Fassung und Einfügung von Abs. 3 gemäss RB vom 5. Juli 2011; rückwirkend
 
-1.01.2011
+auf den 1. Juli 2011 in Kraft gesetzt
+4) Fassung gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in Kraft
+
+gesetzt
+1.07.2011
 
 1
 
 613.100
 
 Polizeiverordnung (PolV)
+Zur Sicherstellung der permanenten Polizeiführung setzt die Polizeikommandantin oder der Polizeikommandant Pikettoffiziere ein.
+3
 
 Räumliche
 Gliederung und
@@ -70,9 +74,9 @@ Art. 4
 1
 Die räumliche Gliederung und örtliche Zuständigkeit der Kantonspolizei
 bestimmt die Polizeikommandantin oder der Polizeikommandant.
-2
-Über die Bildung und Aufhebung von Polizeiposten sowie Verkehrs- und
-Kripostützpunkten entscheidet das Departement.
+2 1)
+Über die Bildung und Aufhebung von Polizeiposten entscheidet das
+Departement.
 
 Dienstweg
 
@@ -84,134 +88,183 @@ sind an das Polizeikommando zu richten.
 II.
 Bestand
 
-Gradstruktur
-
-2
+Gradierung und
+Beförderung
+1. Allgemeines
 
 Bestand, Ausbildung und Beförderung
 
 Art. 6
+1 2)
+Die Regierung legt die Anzahl der bewilligten Stellen der Kantonspolizei fest. Sie berücksichtigt dabei die Bedürfnisse und Aufgaben sowie
+deren Gewichtung.
+2
+... 3)
+Art. 7 4)
 1
-Die Regierung legt den Sollbestand der Kantonspolizei fest. Sie berücksichtigt dabei die Bedürfnisse und Aufgaben sowie deren Gewichtung.
+Die Korpsangehörigen werden gradiert.
 2
-Der Sollbestand darf nicht unterschritten werden. Die Bestandesplanung
-erfolgt deshalb in Berücksichtigung der Rekrutierungs- und Ausbildungsdauer der Mitarbeitenden.
-Art. 7
-Den Korpsangehörigen werden Grade zugeordnet, nach denen sich in der
-Regel die Einreihung richtet.
-2
-Die Regierung bestimmt nach dem jeweiligen Sollbestand die Gradstruktur. Die Polizeikommandantin oder der Polizeikommandant kann im Rahmen der Gradstruktur Verschiebungen vornehmen.
+Die Gradierung erfolgt ohne Auswirkungen auf die Einreihung in Funktionsklassen gemäss Artikel 12 Personalverordnung.
 3
-Die Stellvertretung ist nicht an eine bestimmte Stelle gebunden.
+Voraussetzungen für eine Beförderung sind Können, Leistung, Er-fahrung und dienstliches Verhalten.
 4
-Es gibt folgende Grade:
-a) Oberes Kader
-Oberst, Oberstleutnant (Oberstlt), Major (Maj), Hauptmann (Hptm),
-Oberleutnant (Oblt), Leutnant (Lt)
-b) Mittleres Kader
-Adjutant Unteroffizier (Adj Uof), Feldweibel (Fw)
-c) Unteres Kader
-Wachtmeister mit besonderen Aufgaben (Wm mbA), Wachtmeister
-(Wm)
-d) Mannschaft
-Wachtmeister (Wm), Korporal mit besonderen Aufgaben (Kpl mbA),
-Korporal (Kpl), Gefreiter (Gfr), Polizistin/Polizist (Pol)
+...
 5
-Die Mannschaftsgrade mit Ausnahme des Wachtmeisters (Wm) werden
-nicht der Gradstruktur zugeordnet.
-1
+...
 
-1.01.2011
+1) Fassung gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in Kraft
+
+gesetzt
+2) Fassung gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in Kraft
+
+gesetzt
+3) Aufgehoben gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in
+
+Kraft gesetzt
+4) Fassung sowie Aufhebung der Absätze 4 und 5 gemäss RB vom 5. Juli 2011;
+
+rückwirkend auf den 1. Juli 2011 in Kraft gesetzt
+
+2
+
+1.07.2011
 
 Polizeiverordnung (PolV)
 
 613.100
 
-Art. 8
-Voraussetzungen für die Beförderung sind Können, Leistung und vor- Beförderung
-bildliches dienstliches Verhalten.
+Art. 7a 1)
+1
+2. Grade
+Es gibt folgende Grade:
+a) Kadergrade
+Oberst, Oberstleutnant (Oberstlt), Major (Maj), Hauptmann (Hptm),
+Oberleutnant (Oblt), Leutnant (Lt), Chef Adjutant (C Adj), Adjutant
+Unteroffizier (Adj Uof), Feldweibel (Fw), Wachtmeister mit besonderen Aufgaben (Wm mbA)
+b) Mannschaftsgrade
+Wachtmeister (Wm), Korporal (Kpl), Gefreiter (Gfr), Polizistin/Polizist
+(Pol)
 2
-Für die einzelnen Grade gelten in der Regel folgende minimale Voraussetzungen:
+Die Kadergrade sind an eine Stellenbezeichnung als Kader gebunden. Die
+Stellenbezeichnung als Kader und ihre Grade bestimmt das Departement.
+Art. 8
+1
+... 3)
+3. Mannschaft 2)
+2 4)
+Für die Erlangung der Mannschaftsgrade gelten folgende Voraussetzungen:
 a) Polizistin/Polizist
 Bestandene Polizeischule mit eidgenössischem Fachausweis
 b) Gefreiter
-2 Dienstjahre
+3 Dienstjahre
 c) Korporal
 6 Dienstjahre
-d) Korporal mit besonderen Aufgaben
-8 Dienstjahre
+d) ... 5)
 e) Wachtmeister
 10 Dienstjahre sowie bestandene Spezialistenprüfung im Bereich Kriminal- oder Verkehrspolizei. Für Spezialisten kann auch eine Fachprüfung anerkannt werden.
 3
-Innerhalb von zwei Jahren nach der Wahl soll in der Regel der Funktionsgrad erreicht sein.
+... 6)
 4
 Das Polizeischuljahr gilt nicht als Dienstjahr im Sinne der Beförderungsvorschriften.
-1
+1) Einfügung gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in
 
-Art. 9
-Beförderungen werden auf Antrag der Polizeikommandantin oder des BeförderungsPolizeikommandanten durch das Departement verfügt. Das Personal- und verfahren
-Organisationsamt nimmt in einem Mitbericht zu den Anträgen Stellung.
-Normalerweise werden die Beförderungen auf 1. Juli vorgenommen
-Art. 10
-1
-Zur Fahnderin oder zum Fahnder können Korpsangehörige ernannt wer- Fahnderin und
-den, die sich über gutes berufliches Können und kriminalistische Erfah- Fahnder
-rung ausweisen und dadurch befähigt sind, selbstständig Ermittlungen zu
-tätigen und gerichtspolizeiliche Aufträge zu erledigen, und die Prüfung
-bestanden haben.
-2
-Durch die Polizeikommandantin oder den Polizeikommandanten zur
-Fahnderin oder zum Fahnder ernannte Korpsangehörige, die in dieser
-Funktion eingesetzt werden, erhalten die dafür vorgesehene Pauschalentschädigung.
+Kraft gesetzt
+2) Fassung gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in Kraft
 
-1.01.2011
+gesetzt
+3) Aufgehoben gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in
+
+Kraft gesetzt
+4) Fassung gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in Kraft
+
+gesetzt
+5) Aufgehoben gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in
+
+Kraft gesetzt
+6) Aufgehoben gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in
+
+Kraft gesetzt
+1.07.2011
 
 3
 
 613.100
 
+4. Kader
+
+Beförderungsverfahren
+
+Fahnderin und
+Fahnder
+
 Polizeiverordnung (PolV)
 
+Art. 8a 1)
+1
+Auf den Zeitpunkt der Übernahme einer Kaderfunktion gemäss Artikel
+7a erfolgt die Beförderung in den zugehörigen Grad. Die Einreihung in
+die zugehörige Funktionsklasse richtet sich nach der Personalgesetzgebung.
+2
+Kadergrade sind, unter Vorbehalt einer Spezialistenprüfung, nicht an
+Dienstjahre oder Mannschaftsgrade gemäss Artikel 8 geknüpft.
+3
+Mit Verlassen einer Kaderfunktion entfallen die Ansprüche auf den entsprechenden Grad und die entsprechende Funktionsklasse.
+Art. 9 2)
+Beförderungen werden auf Antrag der Polizeikommandantin oder des
+Polizeikommandanten durch das Departement verfügt.
+Art. 10 3)
+1
+Zur Fahnderin oder zum Fahnder können Korpsangehörige ab dem
+Grade eines Korporals ernannt werden, die sich über berufliches Können
+und kriminalistische Erfahrung ausweisen, welche sie befähigen, gerichtspolizeiliche Aufgaben selbstständig zu erledigen, und die eine Fahnderprüfung bestanden haben.
+2
+Durch die Polizeikommandantin oder den Polizeikommandanten zur
+Fahnderin oder zum Fahnder ernannte Korpsangehörige, die in dieser
+Funktion eingesetzt werden, erhalten die dafür vorgesehene pauschale Abgeltung.
+
 III.
+Verhalten
 
 Rechte und Pflichten der Mitarbeitenden
-
-Verhalten
 
 Art. 11
 Mitarbeitende der Kantonspolizei haben sich innerhalb und ausserhalb des
 Dienstes vorbildlich zu verhalten.
 
-Dienstbereitschaft
-
 Art. 12
-Die Mitarbeitenden haben auch ausserhalb ihrer Dienstzeit einem Aufgebot Folge zu leisten.
+Dienstbereitschaft Die Mitarbeitenden haben auch ausserhalb ihrer Dienstzeit einem Aufgebot Folge zu leisten.
 
-Versetzungen
+1) Einfügung gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in
 
-Wohn- und
-Aufenthaltsort
+Kraft gesetzt
+2) Fassung gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in Kraft
 
-Polizeiausweis
+gesetzt
+3) Fassung gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in Kraft
 
-Namensschild
-
-Bekleidung und
-Ausrüstung
+gesetzt
 
 4
 
+1.07.2011
+
+Polizeiverordnung (PolV)
+
+613.100
+
 Art. 13
 1
+Versetzungen
 Korpsangehörige sind verpflichtet, sich versetzen zu lassen.
 2
 Über Versetzungen entscheidet die Polizeikommandantin oder der Polizeikommandant.
 Art. 14
-Über den Wohn- und Aufenthaltsort entscheidet die Polizeikommandantin
+Über den Wohn- und Aufenthaltsort entscheidet die Polizeikommandantin Wohn- und
+Aufenthaltsort
 oder der Polizeikommandant aufgrund der dienstlichen Bedürfnisse.
 Art. 15
 1
-Korpsangehörige erhalten einen Polizeiausweis, der die polizeilichen
+Korpsangehörige erhalten einen Polizeiausweis, der die polizeilichen Polizeiausweis
 Rechte und Pflichten bescheinigt.
 2
 Die Polizeikommandantin oder der Polizeikommandant bestimmt die
@@ -220,23 +273,19 @@ Ausweise für die Sicherheitsassistentinnen und Sicherheitsassistenten sowie die
 Der Polizeiausweis ist so zu gestalten, dass sich ihre Inhaberin oder ihr
 Inhaber auch nur mit der Dienstnummer ausweisen können. Die Voraussetzungen dafür bestimmt die Polizeikommandantin oder der Polizeikommandant.
 Art. 16
-Uniformierte Mitarbeitende tragen in der Regel ein Namensschild. Davon
+Uniformierte Mitarbeitende tragen in der Regel ein Namensschild. Davon Namensschild
 ausgenommen sind Spezialeinheiten.
 Art. 17
 1
-Korpsangehörige werden zweckmässig bewaffnet, aus- und nachgerüstet.
-2
-Wer über genügende und zeitgemässe persönliche Uniformen verfügt, erhält anstelle der bezugsberechtigten Uniformstücke eine Kleiderentschädigung von rund 30 Prozent der Selbstkosten.
+Korpsangehörige werden zweckmässig bewaffnet, aus- und nachgerüs- Bekleidung und
+Ausrüstung
+tet.
+2 1)
+Wer über genügende und zeitgemässe persönliche Uniformen verfügt,
+erhält anstelle der bezugsberechtigten Uniformstücke eine Kleiderentschädigung von rund 30 Prozent der Anschaffungskosten.
 3
 Uniformstücke und die Dienstwaffe können den Mitarbeitenden beim
 Ausscheiden aus dem Polizeikorps überlassen werden.
-
-1.01.2011
-
-Polizeiverordnung (PolV)
-
-613.100
-
 4
 Für die Sicherheitsassistentinnen und Sicherheitsassistenten gelten die
 Absätze 1 bis 3 sinngemäss.
@@ -246,10 +295,22 @@ Dienst zwingend gebraucht werden, leistet der Kanton bei Beschädigung
 oder Verlust vollen Ersatz, sofern der Verlust oder die Beschädigung bei
 normalem Gebrauch im Polizeidienst eingetreten ist und nicht durch Absicht oder grobe Fahrlässigkeit verursacht worden ist.
 
+1) Fassung gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in Kraft
+
+gesetzt
+1.07.2011
+
+5
+
+613.100
+
+Todesfälle
+
+Polizeiverordnung (PolV)
+
 Art. 18
 1
-Bei Todesfällen findet – das Einverständnis der Angehörigen vorausge- Todesfälle
-setzt – eine den kantonalen Gepflogenheiten der Polizei entsprechende
+Bei Todesfällen findet – das Einverständnis der Angehörigen vorausgesetzt – eine den kantonalen Gepflogenheiten der Polizei entsprechende
 Beerdigung statt. Die Polizeikommandantin oder der Polizeikommandant
 trifft in Berücksichtigung der regierungsrätlichen Protokollordnung die erforderlichen Anordnungen.
 2
@@ -259,19 +320,26 @@ IV.
 
 Rekrutierung und Aufnahme ins Korps
 
+Polizeischule
+
 Art. 19
-Die Kantonspolizei lässt die Aspirantinnen und Aspiranten in einer Poli- Polizeischule
-zei- oder Konkordatsschule ausbilden oder kann eine eigene Polizeischule
+Die Kantonspolizei lässt die Aspirantinnen und Aspiranten in einer Polizei- oder Konkordatsschule ausbilden oder kann eine eigene Polizeischule
 durchführen.
+
+Voraussetzungen
+
 Art. 20
-Die Voraussetzungen für die Aufnahme als Aspirantinnen und Aspiranten Voraussetzungen
+Die Voraussetzungen für die Aufnahme als Aspirantinnen und Aspiranten
 in eine Polizeischule sowie das Rekrutierungsverfahren bestimmt die Regierung.
+
+Rückerstattung
+von Ausbildungskosten 1)
+
 Art. 21
 1
-Die Aspirantinnen und Aspiranten haben sich beim Eintritt in die Polizei- Rückerstattungsschule schriftlich zu verpflichten, einen Teil der Ausbildungskosten zu- pflicht
-rückzuerstatten.
-2
-Die Rückerstattungspflicht beträgt beim Austritt:
+Die Aspirantinnen und Aspiranten haben sich beim Eintritt in die Polizeischule schriftlich zu verpflichten, einen Teil der Ausbildungskosten zurückzuerstatten.
+2 2)
+Die Rückerstattung beträgt beim Austritt:
 während der Polizeischule bis zum Abschluss des praktischen Dienstes
 Fr. 5 000.–
 anschliessend bis zum Abschluss der Polizeischule
@@ -286,39 +354,44 @@ im 4. Dienstjahr
 Fr. 10 000.–
 3
 Mit der Vollendung des 4. Dienstjahres erlischt die Rückerstattungspflicht.
+4 3)
+Das Departement kann nach Anhören des Personalamtes Ausnahmen
+von der Rückerstattungspflicht bewilligen.
+1) Fassung gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in Kraft
 
-1.01.2011
+gesetzt
+2) Fassung gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in Kraft
 
-5
+gesetzt
+3) Fassung gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in Kraft
+
+gesetzt
+
+6
+
+1.07.2011
+
+Polizeiverordnung (PolV)
+
+Art.
 
 613.100
 
-Polizeiverordnung (PolV)
-Das Departement kann nach Anhören des Personal- und Organisationsamtes Ausnahmen von der Rückerstattungspflicht bewilligen.
-4
+22 1)
 
-Ausschreibung
-
-Eintritt ins Korps
-
-Übernahme des
-Grades
-
-Art. 22
-Freie Stellen werden in der Regel korpsintern ausgeschrieben.
-Art. 23
-Andere Bewerberinnen und Bewerber können ins Polizeikorps aufgenommen werden, sofern sie über eine mit einer Polizeischule vergleichbare
-Ausbildung und den eidgenössischen Fachausweis als Polizistin/Polizist
-verfügen oder Spezialkenntnisse in einem Fachbereich aufweisen.
+Art. 23 2)
+Nicht inkorporierte Bewerberinnen und Bewerber können ins Polizeikorps Eintritt ins Korps
+aufgenommen werden, sofern sie über eine mit einer Polizeischule vergleichbare Ausbildung und den eidgenössischen Fachausweis als Polizistin/Polizist verfügen oder Spezialkenntnisse in einem Fachbereich aufweisen.
 Art. 24
-1 1)
-Die gemäss Artikel 23 eintretenden Bewerberinnen und Bewerber können einen bisher oder früher bekleideten Grad nur behalten, wenn eine
-entsprechende Funktion übernommen wird.
+1 3)
+Die gemäss Artikel 23 eintretenden Bewerberinnen und Bewerber kön- Übernahme des
+nen einen bisher oder früher bekleideten Grad nur behalten, wenn die Grades
+ent¬sprechenden Voraussetzungen erfüllt sind.
 2
-Die in anderen Polizeikorps geleisteten Dienstjahre können für die
-Beförderung angerechnet werden. Eine solche Anrechnung ist im Arbeitsvertrag festzuhalten.
+Die in anderen Polizeikorps geleisteten Dienstjahre können für die Beförderung angerechnet werden. Eine solche Anrechnung ist im Arbeitsvertrag festzuhalten.
 Art. 25
-Vor der Aufnahme des praktischen Dienstes während der Ausbildung
+1
+Vor der Aufnahme des praktischen Dienstes während der Ausbildung Gelübde
 werden die Aspirantinnen und Aspiranten von der Polizeikommandantin
 oder vom Polizeikommandanten zu gewissenhafter Erfüllung der Dienstpflichten, zur Wahrheit in allen Dienstangaben und Verschwiegenheit in
 dienstlichen Angelegenheiten aufgefordert.
@@ -328,158 +401,171 @@ Die neu ins Korps aufgenommenen Mitarbeitenden haben der Polizeikommandantin ode
 des Kantons und den Vorgesetzten Gehorsam zu leisten, meine Pflichten
 ohne Ansehen der Person, unbestechlich, nach bestem Wissen und Gewissen zu erfüllen, mich streng an die Wahrheit zu halten, die Rechte des
 Bürgers zu achten und zu schützen, über dienstliche Verrichtungen und
-Wahrnehmungen verschwiegen zu sein und meine ganze Kraft zur
-Erledigung meiner Aufgaben einzusetzen.»
-
-Gelübde
-
-1
-
-Mitteilung
-
+Wahrnehmungen verschwiegen zu sein und meine ganze Kraft zur Erledigung meiner Aufgaben einzusetzen.»
 Art. 26
-Die Mitteilung an die Bewerberinnen und Bewerber nach der Wahl erfolgt
+Die Mitteilung an die Bewerberinnen und Bewerber nach der Wahl erfolgt Mitteilung
 durch die Polizeikommandantin oder den Polizeikommandanten.
+1) Aufgehoben gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in
 
-1) Fassung gemäss RB vom 19. Juni 2007; am 1. Juli 2007 in Kraft getreten
+Kraft gesetzt
+2) Fassung gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in Kraft
 
-6
+gesetzt
+3) Fassung gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in Kraft
 
-1.01.2011
-
-Polizeiverordnung (PolV)
-
-V.
-
-613.100
-
-Zuständigkeiten
-
-Art. 27
-1
-WeisungsDas Departement bestimmt das Leitbild der Kantonspolizei.
-befugnisse
-2
-Die Polizeikommandantin oder der Polizeikommandant erlässt die erforderlichen Dienstanweisungen insbesondere über Führung, Organisation,
-Rekrutierung, Aus- und Weiterbildung, Kommunikation, Führung im Polizeieinsatz sowie Bekleidung und Ausrüstung.
-Art. 28
-Die Polizeikommandantin oder der Polizeikommandant erlässt die erfor- Sicherheitsassiund
-derlichen Dienstanweisungen über die Rekrutierung, Ausbildung und stentinnen
--assistenten
-Anstellung der Sicherheitsassistentinnen und Sicherheitsassistenten.
-Art. 29
-Die Polizeikommandantin oder der Polizeikommandant kann nach Abklä- Strafen und
-rung des Sachverhaltes und Anhören des oder der Betroffenen als Strafkompetenz
-Disziplinarstrafe mündliche oder schriftliche Verweise erteilen oder eine
-Strafversetzung verfügen.
-Art. 30
-Über polizeiliche Unterstützung von maximal 250 Manntagen im Sinne Polizeiliche
-von Artikel 4 Absatz 2 und 3 des Polizeigesetzes 1) entscheidet die Polizei- Unterstützung
-kommandantin oder der Polizeikommandant.
-Art. 31
-Leisten Polizistinnen und Polizisten gemäss Artikel 4 des Polizeigeset- Unterstützung
-auswärtige
-zes 2) Hilfe, unterstehen sie nur im Rahmen dieser Hilfeleistung auf dem durch
-Polizeikräfte
-Kantonsgebiet dem Polizeikommando. Sie haben in diesem Fall die gleichen Kompetenzen und Pflichten wie die Mitarbeitenden der Kantonspolizei. Personal- und versicherungsrechtlich bleiben sie ihrem Stammkorps
-unterstellt.
-Art. 32
-Über die gegenseitige Unterstützung im Sinne von Artikel 5 Absatz 1 Polizeiliche
-und 2 des Polizeigesetzes 3) entscheidet die Polizeikommandantin oder der Zusammenarbeit
-mit den
-Polizeikommandant.
-Gemeinden
-1
-
-1) BR 613.000
-2) BR 613.000
-3) BR 613.000
-
-1.01.2011
+gesetzt
+1.07.2011
 
 7
 
 613.100
 
 Polizeiverordnung (PolV)
-Ein Kostenersatz nach Artikel 5 Absatz 1 des Polizeigesetzes ist ausgeschlossen, soweit eine vertraglich vereinbarte dauernde Übertragung polizeilicher Aufgaben besteht.
 
+V.
+Weisungsbefugnisse
+
+Sicherheitsassistentinnen und
+-assistenten
+
+Strafen und
+Strafkompetenz
+
+Polizeiliche
+Unterstützung
+
+Unterstützung
+durch auswärtige
+Polizeikräfte
+
+Polizeiliche
+Zusammenarbeit
+mit den
+Gemeinden
+
+Zuständigkeiten
+
+Art. 27
+1
+Das Departement bestimmt das Leitbild der Kantonspolizei.
 2
+Die Polizeikommandantin oder der Polizeikommandant erlässt die erforderlichen Dienstanweisungen insbesondere über Führung, Organisation,
+Rekrutierung, Aus- und Weiterbildung, Kommunikation, Führung im Polizeieinsatz sowie Bekleidung und Ausrüstung.
+Art. 28
+Die Polizeikommandantin oder der Polizeikommandant erlässt die erforderlichen Dienstanweisungen über die Rekrutierung, Ausbildung und Anstellung der Sicherheitsassistentinnen und Sicherheitsassistenten.
+Art. 29
+Die Polizeikommandantin oder der Polizeikommandant kann nach Abklärung des Sachverhaltes und Anhören des oder der Betroffenen als Disziplinarstrafe mündliche oder schriftliche Verweise erteilen oder eine Strafversetzung verfügen.
+Art. 30
+Über polizeiliche Unterstützung von maximal 250 Manntagen im Sinne
+von Artikel 4 Absatz 2 und 3 des Polizeigesetzes 1) entscheidet die Polizeikommandantin oder der Polizeikommandant.
+Art. 31
+Leisten Polizistinnen und Polizisten gemäss Artikel 4 des Polizeigesetzes 2) Hilfe, unterstehen sie nur im Rahmen dieser Hilfeleistung auf dem
+Kantonsgebiet dem Polizeikommando. Sie haben in diesem Fall die gleichen Kompetenzen und Pflichten wie die Mitarbeitenden der Kantonspolizei. Personal- und versicherungsrechtlich bleiben sie ihrem Stammkorps
+unterstellt.
+Art. 32
+1
+Über die gegenseitige Unterstützung im Sinne von Artikel 5 Absatz 1
+und 2 des Polizeigesetzes 3) entscheidet die Polizeikommandantin oder der
+Polizeikommandant.
 
-1)Polizeiliche
-
-Massnahmen
-1. Pikettoffizierin/
-Pikettoffizier
-
-2. Polizeikommandantin/
-Polizeikommandant
-
-Art. 33
-Über die folgenden polizeilichen Massnahmen entscheidet der Pikettoffizier:
-a) Anhaltung gemäss Artikel 9 Absatz 4 des Polizeigesetzes 2);
-b) Polizeigewahrsam gemäss Artikel 15 des Polizeigesetzes,
-c) 3)Eingreifen bei häuslicher Gewalt gemäss Artikel 16 des Polizeigesetzes und Artikel 28b Absatz 4 des Schweizerischen Zivilgesetzbuches 4);
-d) Durchsuchen von nicht öffentlichen Räumlichkeiten gemäss Artikel
-20 des Polizeigesetzes;
-e) Einsatz technischer Mittel im Geheimbereich gemäss Artikel 22 Absatz 2 des Polizeigesetzes;
-f) 5)Überwachungen des Post- und Fernmeldeverkehrs ausserhalb von
-Strafverfahren;
-g) 6)Verlängerung der vorläufigen Festnahme bei Übertretungen gemäss
-Artikel 219 Absatz 5 der Strafprozessordnung 7).
-Art. 33a 8)
-1 9)
-Über die folgenden polizeilichen Massnahmen des Konkordats über
-Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
-entscheidet die Polizeikommandantin oder der Polizeikommandant:
-a) Rayonverbot gemäss Artikel 4 und 5 des Konkordats;
-b) Meldeauflage gemäss Artikel 6 und 7 des Konkordats;
-c) Polizeigewahrsam gemäss Artikel 8 und 9 des Konkordats.
-2
-Gegen Rayonverbote und gegen Meldeauflagen kann Verwaltungsbeschwerde geführt werden.
-1) Fassung gemäss RB vom 19. Juni 2007; am 1. Juli 2007 in Kraft getreten
+1) BR 613.000
 2) BR 613.000
-3) Fassung gemäss Art. 4 der VO zur Umsetzung von Artikel 28b des ZGB, BR
-
-210.150; am 1. Juli 2007 in Kraft getreten
-4) SR 210
-5) Fassung
-
-gemäss Anhang Ziffer 6 RVzEGzStPO, KA 2010, S. 4815; am 1.
-Januar 2011 in Kraft getreten
-6) Einfügung gemäss Anhang Ziffer 6 RVzEGzStPO, KA 2010, S. 4815; am 1.
-Januar 2011 in Kraft getreten
-7) SR 312.0
-8) Einfügung gemäss RB vom 19. Juni 2007; am 1. Juli 2007 in Kraft getreten
-9) Fassung gemäss Anhang Ziffer 6 RVzEGzStPO, KA 2010, S. 4815; am 1.
-Januar 2011 in Kraft getreten
+3) BR 613.000
 
 8
 
-1.01.2011
+1.07.2011
 
 Polizeiverordnung (PolV)
 
 613.100
 
-Gegen Polizeigewahrsam kann verwaltungsgerichtliche Beschwerde geführt werden.
+Ein Kostenersatz nach Artikel 5 Absatz 1 des Polizeigesetzes ist ausgeschlossen, soweit eine vertraglich vereinbarte dauernde Übertragung polizeilicher Aufgaben besteht.
+2
+
+Art. 33
+2)Über die folgenden polizeilichen Massnahmen entscheidet die Pikett- 1)Polizeiliche
+Massnahmen
+offizierin oder der Pikettoffizier:
+1. Pikett3)
+offizierin/
+a) Anhaltung gemäss Artikel 9 Absatz 4 des Polizeigesetzes ;
+Pikettoffizier
+b) Polizeigewahrsam gemäss Artikel 15 des Polizeigesetzes,
+4)
+c)
+Eingreifen bei häuslicher Gewalt gemäss Artikel 16 des Polizeigesetzes und Artikel 28b Absatz 4 des Schweizerischen Zivilgesetzbuches 5);
+d) Durchsuchen von nicht öffentlichen Räumlichkeiten gemäss Artikel
+20 des Polizeigesetzes;
+e) Einsatz technischer Mittel im Geheimbereich gemäss Artikel 22 Absatz 2 des Polizeigesetzes;
+f) 6)Überwachungen des Post- und Fernmeldeverkehrs ausserhalb von
+Strafverfahren;
+g) 7)Verlängerung der vorläufigen Festnahme bei Übertretungen gemäss
+Artikel 219 Absatz 5 der Strafprozessordnung 8).
+Art. 33a 9)
+1 10)
+Über die folgenden polizeilichen Massnahmen des Konkordats über 2. PolizeikomMassnahmen gegen Gewalt anlässlich von Sportveranstaltungen entschei- mandantin/
+Polizeikommandet die Polizeikommandantin oder der Polizeikommandant:
+dant
+a) Rayonverbot gemäss Artikel 4 und 5 des Konkordats;
+b) Meldeauflage gemäss Artikel 6 und 7 des Konkordats;
+c) Polizeigewahrsam gemäss Artikel 8 und 9 des Konkordats.
+
+1) Fassung gemäss RB vom 19. Juni 2007; am 1. Juli 2007 in Kraft getreten
+2) Fassung gemäss RB vom 5. Juli 2011; rückwirkend auf den 1. Juli 2011 in Kraft
+
+gesetzt
+3) BR 613.000
+4) Fassung gemäss Art. 4 der VO zur Umsetzung von Artikel 28b des ZGB, BR
+
+210.150; am 1. Juli 2007 in Kraft getreten
+5) SR 210
+6) Fassung gemäss Anhang Ziffer 6 RVzEGzStPO, KA 2010, S. 4815; am 1. Ja-
+
+nuar 2011 in Kraft getreten
+7) Einfügung gemäss Anhang Ziffer 6 RVzEGzStPO, KA 2010, S. 4815; am 1. Ja-
+
+nuar 2011 in Kraft getreten
+8) SR 312.0
+9) Einfügung gemäss RB vom 19. Juni 2007; am 1. Juli 2007 in Kraft getreten
+10) Fassung gemäss Anhang Ziffer 6 RVzEGzStPO, KA 2010, S. 4815; am 1. Ja-
+
+nuar 2011 in Kraft getreten
+1.07.2011
+
+9
+
+613.100
+
+Polizeiverordnung (PolV)
+Gegen Rayonverbote und gegen Meldeauflagen kann Verwaltungsbeschwerde geführt werden.
 3
+Gegen Polizeigewahrsam kann verwaltungsgerichtliche Beschwerde geführt werden.
+2
+
+Zeugeneinvernahmen
 
 Art. 33b 1)
-Die Kantonspolizei bestimmt, welche Polizistinnen und Polizisten Zeu- Zeugenginnen und Zeugen im Auftrag der Staatsanwaltschaft einvernehmen einvernahmen
-dürfen.
+Die Kantonspolizei bestimmt, welche Polizistinnen und Polizisten Zeuginnen und Zeugen im Auftrag der Staatsanwaltschaft einvernehmen dürfen.
+
+Kostenersatz
+
 Art. 34
-Die Gebühren für die Leistungen der Kantonspolizei werden in einer Kostenersatz
-separaten Gebührenverordnung 2) geregelt.
+Die Gebühren für die Leistungen der Kantonspolizei werden in einer separaten Gebührenverordnung 2) geregelt.
 
 VI.
+Angemessene
+Ausbildung
+
+Bezeichnung
+Gemeindepolizei
 
 Aufgaben der Gemeinden
 
 Art. 35
 1
-Erfüllen Gemeindepolizeiorgane ihre Aufgabe uniformiert, so haben sie Angemessene
-den Ordnungsbussenkurs bei der Kantonspolizei sowie eine Ausbildung in Ausbildung
+Erfüllen Gemeindepolizeiorgane ihre Aufgabe uniformiert, so haben sie
+den Ordnungsbussenkurs bei der Kantonspolizei sowie eine Ausbildung in
 der Verkehrszeichengebung bei einem grösseren Gemeindepolizeikorps zu
 absolvieren.
 2
@@ -489,12 +575,29 @@ oder zum Polizisten mit eidgenössischem Fachausweis.
 Es gelten die gleichen Übergangsbestimmungen wie bei der Einführung
 der eidgenössischen Berufsprüfung. 3)
 Art. 36
-Gemeindepolizeiorgane sind als solche zu bezeichnen und müssen sich Bezeichnung
-hinsichtlich der Beschriftung von Fahrzeugen und der Uniform von der Gemeindepolizei
+Gemeindepolizeiorgane sind als solche zu bezeichnen und müssen sich
+hinsichtlich der Beschriftung von Fahrzeugen und der Uniform von der
 Kantonspolizei deutlich unterscheiden. Über Ausnahmen entscheidet die
 Polizeikommandantin oder der Polizeikommandant.
 
+1) Einfügung gemäss Anhang Ziffer 6 RVzEGzStPO, KA 2010, S. 4815; am 1. Ja-
+
+nuar 2011 in Kraft getreten
+2) BR 613.140
+3) Art. 30
+
+Regelement des SPI über die Berufsprüfung für Polizist/Polizistin,
+genehmigt vom EVD
+
+10
+
+1.07.2011
+
+Polizeiverordnung (PolV)
+
 VII.
+
+613.100
 
 Bearbeiten von Personendaten
 
@@ -503,38 +606,15 @@ Art. 37
 Die Bestimmungen dieses Abschnitts gelten für die Bearbeitung perso- Geltungsbereich
 nen-, fall- und sachbezogener Daten durch die Kantonspolizei soweit sie
 nicht als Gerichtspolizei tätig ist.
-1) Einfügung gemäss Anhang Ziffer 6 RVzEGzStPO, KA 2010, S. 4815; am 1.
-
-Januar 2011 in Kraft getreten
-2) BR 613.140
-3) Art. 30
-
-Regelement des SPI über die Berufsprüfung für Polizist/Polizistin,
-genehmigt vom EVD
-
-1.01.2011
-
-9
-
-613.100
-
-Polizeiverordnung (PolV)
+2
 Die Bearbeitung gerichtspolizeilicher Daten untersteht der Strafprozessordnung 1). Dies betrifft sämtliche Daten, welche zur Abklärung einer
 strafbaren Handlung erhoben werden.
 3
 Für Daten, welche in Systemen des Bundes bearbeitet werden, gelten die
 bundesrechtlichen Bestimmungen.
-2
-
-Datenerhebung
-
-Daten über
-gewaltbereite
-Personen
-
 Art. 38
 1
-Die Kantonspolizei kann Informationen und Daten zur Erfüllung ihres
+Die Kantonspolizei kann Informationen und Daten zur Erfüllung ihres Datenerhebung
 gesetzlichen Auftrages aus offenen, privaten und amtlichen Quellen erheben oder entgegennehmen.
 2
 Sie kann Daten ausländischer, eidgenössischer und kantonaler Polizei-,
@@ -542,60 +622,58 @@ Strafverfolgungs- und Verwaltungsbehörden entgegennehmen oder im Abrufverfahren
 3
 Kantonale und kommunale Amtsstellen oder Behörden sowie meldepflichtige Private können für die Kantonspolizei relevante Daten im Abrufverfahren zugänglich machen.
 Art. 39
-Daten über gewaltbereite Personen nach Artikel 28 des Polizeigesetzes 2)
-werden bearbeitet, wenn der Verdacht auf eine strafbare Handlung besteht.
+Daten über gewaltbereite Personen nach Artikel 28 des Polizeigesetzes 2) Daten über
+werden bearbeitet, wenn der Verdacht auf eine strafbare Handlung besteht. gewaltbereite
+Personen
 2
 Die Prüfung der Gewaltbereitschaft erfolgt auf gerichtspolizeilichem
 Weg.
 1
 
-Datenzugriff
-
 Art. 40
-Die Mitarbeitenden der Kantonspolizei haben Zugang zu den Daten soweit dies für die Erfüllung gerichts- oder sicherheitspolizeilicher Aufgaben notwendig ist.
-
-Datenaufbewahrung und
-Löschung
-
+Die Mitarbeitenden der Kantonspolizei haben Zugang zu den Daten so- Datenzugriff
+weit dies für die Erfüllung gerichts- oder sicherheitspolizeilicher Aufgaben notwendig ist.
 Art. 41
 1
-Sicherheitspolizeiliche Daten sind zu vernichten, sofern innert drei Jahren keine sicherheitsrelevanten Erkenntnisse mehr anfallen.
+Sicherheitspolizeiliche Daten sind zu vernichten, sofern innert drei Jah- Datenaufbewahrung und
+ren keine sicherheitsrelevanten Erkenntnisse mehr anfallen.
+Löschung
 2
 Verwaltungspolizeiliche Daten unterliegen keinen Löschungsfristen.
 
+1) BR 350.000
+2) BR 613.000
+
+1.07.2011
+
+11
+
+613.100
+
 Einsichtsrecht
+
+Organisation und
+Aufsicht
+
+Polizeiverordnung (PolV)
 
 Art. 42
 1
 Jedermann kann bei der Kantonspolizei Einsicht über die seine Person
 betreffenden Daten verlangen. Die Einschränkungen richten sich nach
-dem kantonalen Datenschutzgesetz 3).
+dem kantonalen Datenschutzgesetz 1).
 2
 Die betroffene Person kann deren Berichtigung verlangen, sofern unrichtige Daten gespeichert sind.
-1) BR 350.000
-2) BR 613.000
-3) BR 171.100
-
-10
-
-1.01.2011
-
-Polizeiverordnung (PolV)
-
-613.100
-
+3
 Die betroffene Person kann die Löschung der Daten, die sie betreffen,
 beantragen, wenn sie begründen kann, weshalb die Löschung vor Ablauf
 der ordentlichen Aufbewahrungsfrist zu erfolgen hat.
 4
 Der betroffenen Person kann die Einsicht in ihre Daten verweigert werden, wenn öffentliche Interessen, namentlich der Sicherheit, oder Drittinteressen dem Einsichtsrecht entgegenstehen. Aus denselben Gründen kann
 auch die vorzeitige Löschung der Daten verweigert werden.
-3
-
 Art. 43
 1
-Für die Datensicherheit gelten die Vorschriften des Amtes für Informatik. Organisation und
-Aufsicht
+Für die Datensicherheit gelten die Vorschriften des Amtes für Informatik.
 2
 Die Kantonspolizei ist verantwortlich für die Datenerhaltung und Datenpflege. Sie trifft die notwendigen Massnahmen zum Schutz der Daten vor
 unberechtigtem Zugriff und Verlust.
@@ -604,16 +682,17 @@ Die Kantonspolizei bestimmt eine Datenschutzbeauftragte oder einen
 Datenschutzbeauftragten.
 
 VIII. Schlussbestimmungen
+In-Kraft-Treten,
+Aufheben bisherigen Rechts
+
 Art. 44
-Diese Verordnung tritt auf den 1. Juli 2005 in Kraft. Gleichzeitig werden In-Kraft-Treten,
-bisheridas Dienst- und Organisationsreglement der Kantonspolizei vom 24. Au- Aufheben
-gen Rechts
-1) und das Rekrutierungs- und Beförderungsreglement der Kangust 1987
-tonspolizei Graubünden vom 27. Oktober 1998 2) aufgehoben.
+Diese Verordnung tritt auf den 1. Juli 2005 in Kraft. Gleichzeitig werden
+das Dienst- und Organisationsreglement der Kantonspolizei vom 24. August 1987 2) und das Rekrutierungs- und Beförderungsreglement der Kantonspolizei Graubünden vom 27. Oktober 1998 3) aufgehoben.
 
-1) AGS 1987, 1827 und Änderungen gemäss Register AGS
-2) AGS 1998, 4270 und AGS 2000, 4582
+1) BR 171.100
+2) AGS 1987, 1827 und Änderungen gemäss Register AGS
+3) AGS 1998, 4270 und AGS 2000, 4582
 
-1.01.2011
+12
 
-11
+1.07.2011
