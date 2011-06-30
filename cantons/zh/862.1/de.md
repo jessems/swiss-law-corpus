@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "862.1"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/125887/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/125890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22539"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ vorgesehenen Zwecke verwendet werden.
 § 3 a.7 Die Anstalt wird nach wirtschaftlichen Grundsätzen selbst- Geschäftsführung
 tragend, jedoch nicht gewinnorientiert geführt.
 
-1. 7. 10 - 69
+1. 7. 11 - 73
 
 1
 
@@ -139,7 +139,7 @@ ten festgesetzten Minimalbetrag nicht erreicht,
 Baubaracken, Festhütten, Marktbuden.
 1.8
 
-1. 7. 10 - 69
+1. 7. 11 - 73
 
 3
 
@@ -207,8 +207,7 @@ Gesetz über die Gebäudeversicherung (GebVG)
 
 862.1
 
-4. Explosion und Sprengung, bei letzterer nur, soweit von einem
-Dritten ein Ersatz nicht erhältlich ist,
+4. Explosion und Sprengung, bei letzterer nur, soweit von einem Dritten ein Ersatz nicht erhältlich ist,
 5. abstürzende Luftfahrzeuge und andere Flugkörper oder Luftfracht, soweit von einem Dritten ein Ersatz nicht erhältlich ist.
 2 Nicht versichert sind Sengschäden, die nicht auf ein versichertes
 Schadenereignis zurückzuführen sind, sowie Abnützungs- und Betriebsschäden.
@@ -238,7 +237,7 @@ erhoben.
 4 Erreicht der Fonds die Höhe von 0,6‰ des Versicherungskapitals,
 wird die Äufnung eingestellt.
 
-1. 7. 10 - 69
+1. 7. 11 - 73
 
 5
 
@@ -350,7 +349,7 @@ erhöhung und
 2 Hat der Versicherte die Meldung unterlassen, fordert die Anstalt
 -verminderung
 die ihr entgangenen Prämien nach. Erfolgte die Unterlassung grobfahrlässig, kann die Anstalt die Schadenvergütung kürzen oder ablehnen.
-1. 7. 10 - 69
+1. 7. 11 - 73
 
 7
 
@@ -395,8 +394,7 @@ Feuerwehrwesens zu leisten und die Verwaltungskosten zu decken.
 
 Brandschutzabgabe
 
-§ 42 a.7 1 Die Gebäudeeigentümer entrichten nebst der Versicherungsprämie eine zweckgebundene Abgabe zur Finanzierung der
-staatlichen Brandschutzaufgaben.
+§ 42 a.7 1 Die Gebäudeeigentümer entrichten nebst der Versicherungsprämie eine zweckgebundene Abgabe zur Finanzierung der staatlichen Brandschutzaufgaben.
 2 Die Abgabe beträgt höchstens zehn Rappen je tausend Franken
 Versicherungssumme des Gebäudes.
 8
@@ -437,7 +435,7 @@ wird.
 § 49. 1 Der Eigentümer ist verpflichtet, nach Eintritt eines Scha- Rettungspflicht
 denfalls alle zumutbaren Massnahmen zu treffen, um den Schaden
 möglichst klein zu halten.
-1. 7. 10 - 69
+1. 7. 11 - 73
 
 9
 
@@ -465,8 +463,9 @@ wurde.
 Schadenabschätzung
 a. Totalschäden
 
-§ 51. 1 Eine Abschätzung als Totalschaden ist vorzunehmen,
-wenn der Wert der Reste weniger als einen Viertel der Versicherungssumme beträgt.
+§ 51. 1 Eine Abschätzung als Totalschaden ist vorzunehmen, wenn
+der Wert der Reste weniger als einen Viertel der Versicherungssumme
+beträgt.
 2 Bei Totalschaden ist ausser dem Schaden auch der Verkehrswert
 zu ermitteln.
 3 Verkehrswert ist der mutmassliche Verkaufspreis des Gebäudes
@@ -540,7 +539,7 @@ sinngemäss.
 Schäden behoben sind.
 3 Für Schäden, die nur mit unverhältnismässig hohen Kosten behoben werden können, wie beispielsweise Risse oder blosse Schönheitsfehler, kann eine angemessene Minderwertentschädigung ausgerichtet
 werden.
-1. 7. 10 - 69
+1. 7. 11 - 73
 
 11
 
@@ -555,8 +554,8 @@ Wiederaufbauverbot
 nicht mehr am bisherigen Standort aufgebaut werden können, wird die
 Totalschaden-Vergütung ohne Abzug des Wertes der Baureste ausbezahlt.
 2 Das Gemeinwesen, dessen Vorschriften den Wiederaufbau des
-Gebäudes am bisherigen Standort verhindern, vergütet der Anstalt
-den Wert der Baureste.
+Gebäudes am bisherigen Standort verhindern, vergütet der Anstalt den
+Wert der Baureste.
 3 Erwachsen dem Eigentümer des beschädigten Gebäudes aus der
 Anwendung dieser Bestimmung besondere Vorteile, ist die Vergütung
 der Anstalt entsprechend zu kürzen.
@@ -638,30 +637,20 @@ gegen den
 Schadenverursacher
 
 IX. Rechtsschutz
+§ 75.13
 
-§ 75.8 1 Der Rekurskommission der Gebäudeversicherung ge- Rekurskommission
-hören fünf Mitglieder und zwei Ersatzmitglieder an.
-der Gebäude2 Der Regierungsrat wählt die Mitglieder und die Ersatzmitglieder
-versicherung
-auf Amtsdauer der kantonalen Behörden.
-
-1. 7. 10 - 69
+1. 7. 11 - 73
 
 13
 
 862.1
-3
-4
 
 Gesetz über die Gebäudeversicherung (GebVG)
 
-Die Rekurskommission erledigt Streitigkeiten in Dreierbesetzung.
-Die Rekurskommission ist in ihrer Rechtsprechung unabhängig.
+Versicherungsbereich
 
-Rekurs
-Rekursrecht
-
-§ 76.8 Gegen die Anordnungen der Anstalt im Versicherungsbereich kann Rekurs erhoben werden.
+§ 76.12 Gegen Anordnungen der Anstalt im Versicherungsbereich
+kann Rekurs beim Baurekursgericht14 erhoben werden.
 
 Personalrecht;
 administrative
@@ -741,8 +730,14 @@ LS 175.2.
 2010.
 11 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
+12 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2011.
+13 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit
+1. Juli 2011.
+14 Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und
+der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Juli 2011.
 2
 
-1. 7. 10 - 69
+1. 7. 11 - 73
 
 15
