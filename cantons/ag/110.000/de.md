@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/119/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Aargau
-Vom 25. Juni 1980 (Stand 1. März 2011)
+Vom 25. Juni 1980 (Stand 1. Juli 2011)
 
 Das Aargauer Volk,
 in der Absicht,
@@ -215,11 +215,13 @@ beantworten.
 l) Wirtschaftsfreiheit
 1
 Jede Person hat das Recht auf freie Wahl und Ausübung eines Berufes und auf
-freie wirtschaftliche Betätigung 1).
-2 Vorbehalten sind polizeiliche Bestimmungen, die kantonalen Regalrechte und die
+freie wirtschaftliche Betätigung. 1)
+2
+Vorbehalten sind polizeiliche Bestimmungen, die kantonalen Regalrechte und die
 nach Massgabe des Bundesrechts zulässigen wirtschaftspolitischen Massnahmen.
 § 21
 m) Eigentumsgarantie
+1
 Das Eigentum und vermögenswerte Rechte sind gewährleistet. Die Gesetzgebung
 umschreibt ihren Inhalt.
 2
@@ -231,7 +233,6 @@ den Regierungsrat angeordnet werden.
 4
 Bei Enteignungen und Eigentumsbeschränkungen, die einer Enteignung
 gleichkommen, ist volle Entschädigung zu leisten.
-1
 
 1)
 
@@ -953,7 +954,7 @@ Amtsdauer und Anstellungsverhältnisse 1)
 Die Amtsdauer der Behörden beträgt vier Jahre.
 2
 Das Gesetz legt unter Beachtung von § 61 fest, welche Mitarbeiterinnen und
-Mitarbeiter auf Amtsdauer gewählt und welche vertraglich angestellt werden. 1)
+Mitarbeiter auf Amtsdauer gewählt und welche vertraglich angestellt werden. 2)
 
 1
 
@@ -961,7 +962,7 @@ Mitarbeiter auf Amtsdauer gewählt und welche vertraglich angestellt werden. 1)
 Amtssitz
 1
 Der Sitz des Grossen Rates, des Regierungsrates und des Obergerichtes ist Aarau.
-§ 71a 2) Amtssprache
+§ 71a 3) Amtssprache
 1
 Die Amtssprache ist Deutsch. Behörden und Amtsstellen können auch in anderen
 Landessprachen oder in englischer Sprache verkehren, wenn anderen
@@ -969,10 +970,12 @@ Verfahrensbeteiligten daraus keine Nachteile erwachsen.
 
 1)
 2)
+3)
 
 16
 
 Fassung gemäss Änderung vom 16. Mai 2000, in Kraft seit 1. Juli 2002 (AGS 2002 S. 137).
+Eingefügt durch Änderung vom 16. Mai 2000, in Kraft seit 1. Juli 2002 (AGS 2002 S. 137).
 Eingefügt am 16. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-2)
 
 110.000
@@ -1400,19 +1403,16 @@ weitergezogen werden.
 Das Leitungsorgan der Gerichte kann in der Form des Reglements Bestimmungen
 über die betriebliche Organisation der Gerichte erlassen. Der Zweck und die
 Grundsätze der inhaltlichen Gestaltung des Reglements müssen im Gesetz oder im
-Dekret festgelegt sein. 3)
+Dekret festgelegt sein. 1)
 § 97
 
 1)
 
 2)
-3)
 
 Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 195).
 Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-6)
-Eingefügt durch Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 195).
 
 23
 
@@ -1503,8 +1503,10 @@ Bezirksgerichte und Bezirksämter.
 Der Kanton wird in die Bezirke Aarau, Baden, Bremgarten, Brugg, Kulm,
 Laufenburg, Lenzburg, Muri, Rheinfelden, Zofingen und Zurzach eingeteilt.
 2
-Grenzänderungen können durch Gesetz vorgenommen werden. Die betroffenen
-Gemeinden sind vorgängig anzuhören.
+Die Zuteilung der Gemeinden zu den Bezirken sowie Grenzänderungen erfolgen
+nach Anhörung der betroffenen Gemeinden durch Dekret. Lehnt eine Gemeinde die
+Zuteilung ab, unterliegt der Beschluss des Grossen Rates der fakultativen
+Volksabstimmung. 2)
 1
 
 6.2. Die Gemeinden
@@ -1518,11 +1520,13 @@ diese nicht in die Zuständigkeit anderer Organisationen fallen.
 3
 Die Ortsbürgergemeinden verwalten das Ortsbürgergut, unterstützen die
 Einwohnergemeinden und fördern das Kulturleben.
-
 1)
+
+2)
 
 Eingefügt durch Änderung vom 24. März 2009, in Kraft seit 1. März 2010 (AGS 2010
 S. 9).
+Fassung vom 21. September 2010, in Kraft seit 1. Juli 2011 (AGS 2011/3-3)
 
 25
 
@@ -1776,8 +1780,7 @@ Bundesversammlung folgenden Jahres in Kraft 1).
 2
 Auf diesen Zeitpunkt ist die Staatsverfassung vom 23. April 1885 des Kantons
 Aargau 2) aufgehoben.
-Personen- und Funktionsbezeichnungen
-§ 126a 3)
+§ 126a 3) Personen- und Funktionsbezeichnungen
 1
 Die in der Kantonsverfassung genannten Personen- und Funktionsbezeichnungen
 beziehen sich auf beide Geschlechter.
@@ -1817,8 +1820,8 @@ Bestimmungen über die Erfüllung öffentlicher Aufgaben, die einer
 verfassungsmässigen Grundlage im Sinne von § 26 Abs. 1 dieser Verfassung
 entbehren, bleiben bis zu ihrer Änderung in Kraft.
 4
-Auf die Änderung bisheriger internationaler und interkantonaler Verträge findet §
-82 Abs. 3 dieser Verfassung Anwendung.
+Auf die Änderung bisheriger internationaler und interkantonaler Verträge findet
+§ 82 Abs. 3 dieser Verfassung Anwendung.
 5
 Dem Grossen Rat unterbreitete Anträge auf Erlass gesetzlicher Bestimmungen
 oder zur Fassung von Beschlüssen nach § 63 dieser Verfassung werden nach
@@ -1832,9 +1835,9 @@ Anleihensaufnahme und Rechtssetzung dahin, soweit sie § 63 Abs. 1, 2 und 3, § 
 Abs. 1 und 2 oder § 91 Abs. 2 dieser Verfassung nicht entsprechen.
 2
 Der Grosse Rat kann innert fünf Jahren, vom Inkrafttreten dieser Verfassung an
-gerechnet, solche Ermächtigungen der Behörden den Bestimmungen von § 63 Abs.
-2 und 3, § 78 Abs. 2 und § 91 Abs. 2 anpassen. Soweit diese Beschlüsse nicht als
-Dekrete und Verordnungen gemäss § 78 Abs. 2 und § 91 Abs. 2 ergehen können,
+gerechnet, solche Ermächtigungen der Behörden den Bestimmungen von § 63
+Abs. 2 und 3, § 78 Abs. 2 und § 91 Abs. 2 anpassen. Soweit diese Beschlüsse nicht
+als Dekrete und Verordnungen gemäss § 78 Abs. 2 und § 91 Abs. 2 ergehen können,
 unterliegen sie der Volksabstimmung gemäss § 63 Abs. 1 und § 131 dieser
 Verfassung.
 § 130 Erlass neuen Rechts
