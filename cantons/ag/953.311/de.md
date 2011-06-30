@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "953.311"
 title: "Vollziehungsverordnung zum Bundesgesetz über den Konsumkredit"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/953.311/versions/796/show_as_json"
+version: "2011-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/953.311/versions/1399/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/931"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung zum Bundesgesetz über den Konsumkredit
 
 (VV KKG)
 
-Vom 19.11.2003 (Stand 01.01.2009)
+Vom 19.11.2003 (Stand 01.07.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -51,9 +51,11 @@ beschliesst:
 - b) Auszug aus dem Betreibungsregister. Bei Domizilwechsel auch die Auszüge früherer Standorte;
 - c) für juristische Personen ein Auszug aus dem Handelsregister;
 - d) für natürliche Personen die Kopie eines rechtsgültigen Personenausweises inkl. Fotografie;
-- e) Auszüge, welche den Stand des Eigenkapitals der juristischen Person beziehungsweise das Nettovermögen der natürlichen Person belegen;
+- e) \* …
 - f) \* Belege über die Erfüllung der fachlichen Voraussetzungen nach Art. 6 der Verordnung zum Konsumkreditgesetz (VKKG) vom 6. November 2002[^3];
 - g) \* der Nachweis, dass für die Dauer der Bewilligung eine ausreichende Berufshaftpflichtversicherung oder eine gleichgestellte Sicherheit gemäss Art. 7 VKKG vorhanden ist.
+
+<sup>1<sup>bis</sup></sup> Einem Gesuch um eine Bewilligung für die Gewährung von Konsumkrediten sind zudem Auszüge beizulegen, die den Stand des Eigenkapitals der juristischen Person beziehungsweise das Nettovermögen der natürlichen Person belegen. \*
 
 <sup>2</sup> … \*
 
@@ -113,6 +115,8 @@ Pfirter
 | 22.03.2006 | 01.05.2006 | § 5 Abs. 3 | aufgehoben | 2006 S. 25 |
 | 22.03.2006 | 01.05.2006 | § 5 Abs. 4 | aufgehoben | 2006 S. 25 |
 | 21.05.2008 | 01.01.2009 | § 9 | totalrevidiert | 2008 S. 474 |
+| 11.05.2011 | 01.07.2011 | § 5 Abs. 1, lit. e) | aufgehoben | 2011/3-34 |
+| 11.05.2011 | 01.07.2011 | § 5 Abs. 1<sup>bis</sup> | eingefügt | 2011/3-34 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -120,8 +124,10 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 19.11.2003 | 01.01.2004 | Erstfassung | 2003 S. 365 |
 | § 5 Abs. 1 | 22.03.2006 | 01.05.2006 | geändert | 2006 S. 25 |
+| § 5 Abs. 1, lit. e) | 11.05.2011 | 01.07.2011 | aufgehoben | 2011/3-34 |
 | § 5 Abs. 1, lit. f) | 22.03.2006 | 01.05.2006 | geändert | 2006 S. 25 |
 | § 5 Abs. 1, lit. g) | 22.03.2006 | 01.05.2006 | geändert | 2006 S. 25 |
+| § 5 Abs. 1<sup>bis</sup> | 11.05.2011 | 01.07.2011 | eingefügt | 2011/3-34 |
 | § 5 Abs. 2 | 22.03.2006 | 01.05.2006 | aufgehoben | 2006 S. 25 |
 | § 5 Abs. 3 | 22.03.2006 | 01.05.2006 | aufgehoben | 2006 S. 25 |
 | § 5 Abs. 4 | 22.03.2006 | 01.05.2006 | aufgehoben | 2006 S. 25 |
