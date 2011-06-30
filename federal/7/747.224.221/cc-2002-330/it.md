@@ -4,8 +4,8 @@ sr: "747.224.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/330"
 title: "Regolamento del 19 aprile 2002 concernente il rilascio delle patenti per il Reno superiore"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/330/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-330-20080401-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/330/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-330-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ per il Reno superiore
 
 747.224.221
 
-del 19 aprile 2002 (Stato 1° aprile 2008)
+del 19 aprile 2002 (Stato 1° luglio 2011)
 Entrato in vigore il 1° luglio 20021
 
 Capitolo 1: Disposizioni generali
@@ -90,9 +90,9 @@ accoppiati lateralmente in modo rigido, di cui nessuno si trova davanti al
 naviglio che assicura la propulsione dell’intera composizione;
 13. il termine «equipaggio di coperta» indica l’equipaggio nautico, ad eccezione
 del personale addetto alle macchine;
-14. i termini «uomo di coperta», «marinaio leggero (mozzo)», «marinaio»,
-«marinaio motorista», «barcaiolo», «timoniere», «conducente», «macchinista» indicano una persona che possiede la capacità corrispondente conformemente alle prescrizioni sull’equipaggio del regolamento del 18 maggio
-19942 per l’ispezione dei battelli del Reno;
+14.2 i termini «uomo di coperta», «marinaio leggero (mozzo)», «marinaio»,
+«marinaio motorista», «barcaiolo», «timoniere», «conducente», «macchinista» indicano una persona che possiede la capacità corrispondente conformemente alle prescrizioni del capitolo 3 del regolamento del 2 giugno 20103
+concernente il personale di navigazione sul Reno;
 15. il termine «tempo di navigazione» indica il periodo trascorso a bordo di un
 naviglio in rotta.
 Art. 1.02
@@ -127,6 +127,7 @@ km 149.22).
 
 2
 3
+4
 
 2
 
@@ -134,20 +135,22 @@ Per condurre un naviglio tra l’avamporto della conca di Birsfelden ed il ponte
 a. un certificato valido di conduzione d’uno Stato rivierasco del Reno o
 del Belgio,
 b. un certificato di conduzione secondo gli articoli 1 e 2 della direttiva
-91/672/CEE del 16 dicembre 19913 sul riconoscimento reciproco dei
-certificati nazionali di conduzione di navi per il trasporto di merci e di
+91/672/CEE del 16 dicembre 19914 sul riconoscimento reciproco dei
 
-RS 747.224.131.
+Nuovo testo giusta il n. I dell’O del DATEC del 23 dic. 2010, in vigore dal 1° lug. 2011
+(RU 2011 555).
+RS 747.224.121
 GU L 373 del 31.12.1991, p. 29.
 
 Rilascio delle patenti per il Reno superiore
 
-c.5
+c.6
 
 747.224.221
 
+certificati nazionali di conduzione di navi per il trasporto di merci e di
 persone nel settore della navigazione interna o secondo l’articolo 1
-paragrafo 4 della direttiva 96/50/CE del 23 luglio 19964 riguardante
+paragrafo 4 della direttiva 96/50/CE del 23 luglio 19965 riguardante
 l’armonizzazione dei requisiti per il conseguimento dei certificati
 nazionali di conduzione di navi per il trasporto di merci e di persone
 nella Comunità nel settore della navigazione interna, secondo la loro
@@ -159,11 +162,12 @@ Porti Renani Svizzeri,
 come pure un attestato rilasciato dai Porti Renani Svizzeri conformemente
 all’allegato D, secondo il quale il detentore del certificato di conduzione ha
 percorso quattro volte nell’arco di due anni, in ogni direzione, la tratta tra
-l’avamporto a valle e l’avamporto a monte della conca di Augst.6
+l’avamporto a valle e l’avamporto a monte della conca di Augst.7
 4.
 
 Per navigli di lunghezza inferiore a 15 m, ad eccezione dei battelli per passeggeri, dei rimorchiatori e dei rimorchiatori a spinta, è richiesto soltanto un
-certificato di capacità nautica che soddisfi le prescrizioni nazionali degli Stati rivieraschi del Reno e del Belgio per le vie di navigazione interna.
+certificato di capacità nautica che soddisfi le prescrizioni nazionali degli
+Stati rivieraschi del Reno e del Belgio per le vie di navigazione interna.
 
 5.
 
@@ -173,18 +177,18 @@ b. navigano soltanto a vela o
 c. sono muniti di un apparecchio di propulsione la cui potenza non supera
 3,68 kW
 è disciplinato esclusivamente dalle disposizioni della legge federale del
-3 ottobre 19757 sulla navigazione interna o dalle prescrizioni nazionali degli
+3 ottobre 19758 sulla navigazione interna o dalle prescrizioni nazionali degli
 Stati rivieraschi del Reno o del Belgio.
 
 Art. 1.04
 1.
 
-4
 5
-
 6
 
 7
+
+8
 
 Tipi di patente
 
@@ -193,7 +197,6 @@ a. la grande patente per il Reno superiore per condurre tutti i navigli;
 b. la piccola patente per il Reno superiore per condurre un naviglio di lunghezza inferiore a 35 m, diverso dai navigli che effettuano operazioni di
 rimorchio o di spinta o che assicurano la propulsione di una formazione
 accoppiata, o per condurre un naviglio destinato al trasporto di 12 passeggeri al massimo;
-c. la patente sportiva per il Reno superiore per condurre un naviglio sportivo di una lunghezza inferiore a 25 m;
 
 GU L 235 del 17.9.1996, p. 31.
 Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
@@ -207,11 +210,13 @@ RS 747.201
 3
 
 747.224.221
+c.
 d.
 2.
 
 Navigazione sul Reno
 
+la patente sportiva per il Reno superiore per condurre un naviglio sportivo di una lunghezza inferiore a 25 m;
 la patente delle autorità per il Reno superiore per condurre navigli delle
 autorità e dei servizi d’incendio.
 
@@ -234,18 +239,17 @@ Il candidato deve pure essere titolare d’un certificato d’operatore radio ai
 sensi dell’allegato 5 dell’intesa regionale relativa al servizio radiotelefonico
 sulle idrovie.
 
-8
 9
+10
 
 4
 
 2.
 
 È idoneo chi:
-a.8 è fisicamente e psichicamente in grado di condurre un naviglio.
-L’idoneità dev’essere attestata da un certificato medico come da allegati B1 e B2, rilasciato da un medico designato dai Porti Renani Svizzeri.
-È pure valida la presentazione d’un certificato d’idoneità conformemente al regolamento del 31 maggio 20079 concernente le patenti per la
-navigazione sul Reno;
+a.9 è fisicamente e psichicamente in grado di condurre un naviglio.
+L’idoneità dev’essere attestata da un certificato medico come da allegati B1 e B2, rilasciato da un medico designato dai Porti Renani Svizzeri. È pure valida la presentazione d’un certificato d’idoneità conformemente al regolamento del 2 giugno 201010 concernente il personale
+di navigazione sul Reno;
 b. non ha compiuto reati durante la navigazione, in base al comportamento
 che ha tenuto finora fa presagire la sicura condotta di un naviglio e può
 essere comandante di un equipaggio;
@@ -256,23 +260,22 @@ quale la patente è domandata. Le condizioni sono da ritenersi adempiute se il c
 
 3.
 
-Il tempo di navigazione dev’essere stato svolto su navigli per condurre i quali sarebbero necessarie la grande o la piccola patente per il Reno superiore
-oppure la grande o la piccola patente secondo il regolamento del 31 maggio
-2007 concernente le patenti per la navigazione sul Reno. 180 giorni di navigazione effettivi nella navigazione interna corrispondono a un anno di navi-
+Il tempo di navigazione dev’essere stato svolto su navigli per condurre i
+quali sarebbero necessarie la grande o la piccola patente per il Reno superiore oppure la grande o la piccola patente secondo il regolamento del
 
-Nuovo testo giusta il n. I dell’O del DATEC del 21 dic. 2007, in vigore dal 1° apr. 2008
-(RU 2008 777).
+Nuovo testo giusta il n. I dell’O del DATEC del 23 dic. 2010, in vigore dal 1° lug. 2011
+(RU 2011 555).
 RS 747.224.121
 
 Rilascio delle patenti per il Reno superiore
 
 747.224.221
 
-gazione. In un periodo di 365 giorni consecutivi possono essere considerati
-al massimo 180 giorni di navigazione.10
+2 giugno 2010 concernente il personale di navigazione sul Reno.11 180 giorni di navigazione effettivi nella navigazione interna corrispondono a un anno
+di navigazione. In un periodo di 365 giorni consecutivi possono essere considerati al massimo 180 giorni di navigazione.12
 Sul tempo di navigazione ai sensi del numero 1, che non dev’essere svolto
 quale marinaio, marinaio motorista o barcaiolo, sono considerati:
-a.11 due anni al massimo di formazione, se la persona è titolare di un certificato riconosciuto dai Porti Renani Svizzeri che attesta l’avvenuta conclusione di una formazione professionale nel settore della navigazione
+a.13 due anni al massimo di formazione, se la persona è titolare di un certificato riconosciuto dai Porti Renani Svizzeri che attesta l’avvenuta conclusione di una formazione professionale nel settore della navigazione
 interna con parti di formazione pratica;
 b. due anni al massimo di navigazione in mare quale membro di un equipaggio di coperta, ove 250 giorni di navigazione in mare corrispondono
 a un anno di navigazione.
@@ -290,11 +293,11 @@ Rheinfelden (ponte-strada – km 149.22) quattro volte in ciascuna direzione dur
 
 Art. 2.02
 
-10
 11
-
 12
 13
+
+14
 
 Piccola patente per il Reno superiore
 
@@ -308,28 +311,30 @@ quale marinaio o marinaio motorista.
 2.
 
 È idoneo chi:
-a.12 è fisicamente e psichicamente in grado di condurre un naviglio. L’idoneità dev’essere attestata da un certificato medico come da allegati B1 e
+a.14 è fisicamente e psichicamente in grado di condurre un naviglio. L’idoneità dev’essere attestata da un certificato medico come da allegati B1 e
 B2, rilasciato da un medico designato dai Porti Renani Svizzeri. È pure
 valida la presentazione d’un certificato d’idoneità conformemente al
-regolamento del 31 maggio 200713 concernente le patenti per la navigazione sul Reno;
 
+Nuovo testo giusta il n. I dell’O del DATEC del 23 dic. 2010, in vigore dal 1° lug. 2011
+(RU 2011 555).
 Nuovo testo giusta il n. I dell’O del DATEC del 21 dic. 2007, in vigore dal 1° apr. 2008
 (RU 2008 777).
 Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
 adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
 (RU 2007 7069).
-Nuovo testo giusta il n. I dell’O del DATEC del 21 dic. 2007, in vigore dal 1° apr. 2008
-(RU 2008 777).
-RS 747.224.121
+Nuovo testo giusta il n. I dell’O del DATEC del 23 dic. 2010, in vigore dal 1° lug. 2011
+(RU 2011 555).
 
 5
 
 747.224.221
+
 b.
 c.
 
 Navigazione sul Reno
 
+regolamento del 2 giugno 201015 concernente il personale di navigazione sul Reno;
 non ha compiuto reati nella navigazione, in base al comportamento che
 ha tenuto finora fa presagire la sicura condotta di un naviglio e può
 essere comandante di un equipaggio;
@@ -338,9 +343,11 @@ per il quale la patente è domandata. Le condizioni sono da ritenersi
 adempiute se il candidato ha superato con successo l’esame previsto a
 tale scopo.
 
-3.14 Il tempo di navigazione dev’essere stato svolto su navigli per condurre i quali sarebbero necessarie la grande o la piccola patente per il Reno superiore
-oppure la grande o la piccola patente secondo il regolamento del 31 maggio
-2007 concernente le patenti per la navigazione sul Reno. 180 giorni di navigazione effettivi nella navigazione interna corrispondono a un anno di navigazione.
+3. 16 Il tempo di navigazione dev’essere stato svolto su navigli per condurre i
+quali sarebbero necessarie la grande o la piccola patente per il Reno superiore oppure la grande o la piccola patente secondo il regolamento del
+2 giugno 2010 concernente il personale di navigazione sul Reno. 180 giorni
+di navigazione effettivi nella navigazione interna corrispondono a un anno di
+navigazione.
 4.
 
 Inoltre il tratto per il quale la grande patente per il Reno superiore è domandata, dev’essere percorso quale marinaio, marinaio motorista, barcaiolo o
@@ -355,9 +362,9 @@ Rheinfelden (ponte-strada – km 149.22) quattro volte in ciascuna direzione dur
 
 Art. 2.03
 
-14
 15
 16
+17
 
 6
 
@@ -371,22 +378,22 @@ almeno 18 anni ed essere idoneo.
 2.
 
 È idoneo chi:
-a.15 è fisicamente e psichicamente in grado di condurre un naviglio. L’idoneità dev’essere attestata da un certificato medico come da allegati B1 e
+a.17 è fisicamente e psichicamente in grado di condurre un naviglio. L’idoneità dev’essere attestata da un certificato medico come da allegati B1 e
 B2, rilasciato da un medico designato dai Porti Renani Svizzeri. È pure
 valida la presentazione d’un certificato d’idoneità conformemente al
-regolamento del 31 maggio 200716 concernente le patenti per la navigazione sul Reno;
 
-Nuovo testo giusta il n. I dell’O del DATEC del 21 dic. 2007, in vigore dal 1° apr. 2008
-(RU 2008 777).
-Nuovo testo giusta il n. I dell’O del DATEC del 21 dic. 2007, in vigore dal 1° apr. 2008
-(RU 2008 777).
 RS 747.224.121
+Nuovo testo giusta il n. I dell’O del DATEC del 23 dic. 2010, in vigore dal 1° lug. 2011
+(RU 2011 555).
+Nuovo testo giusta il n. I dell’O del DATEC del 23 dic. 2010, in vigore dal 1° lug. 2011
+(RU 2011 555).
 
 Rilascio delle patenti per il Reno superiore
 
 b.
 c.
 
+regolamento del 2 giugno 201018 concernente il personale di navigazione sul Reno;
 non ha compiuto reati durante la navigazione e, in base al comportamento che ha tenuto finora, fa presagire la sicura condotta di un
 naviglio;
 è abilitato, vale a dire possiede le conoscenze e le capacità professionali
@@ -411,7 +418,8 @@ ha almeno 15 anni.
 Art. 2.04
 1.
 
-17
+18
+19
 
 747.224.221
 
@@ -421,16 +429,13 @@ Chi intende ottenere la patente delle autorità per il Reno superiore deve:
 a. avere almeno 21 anni;
 b. appartenere a un’autorità di polizia o di dogana, a un’altra autorità
 oppure a un servizio d’incendio svizzero riconosciuto;
-c.17 essere fisicamente e psichicamente in grado di condurre un naviglio.
+c.19 essere fisicamente e psichicamente in grado di condurre un naviglio.
 L’idoneità dev’essere attestata da un certificato medico come da allegati B1 e B2, rilasciato da un medico designato dai Porti Renani Svizzeri;
 d. essere abilitato, vale a dire possedere le conoscenze e le capacità professionali necessarie, anche dal punto di vista nautico, nonché una
 conoscenza sufficiente dei regolamenti e dell’idrovia, in particolare del
 tratto per il quale la patente è domandata. Le condizioni sono da ritenersi adempiute se il candidato ha superato con successo l’esame previsto a tale scopo;
-e. avere praticato la navigazione interna per almeno tre anni, di cui 3 mesi
-almeno durante l’ultimo anno;
-f. avere percorso il tratto fra Basilea (ponte «Mittlere Rheinbrücke» – km
-166.64) e Rheinfelden (ponte-strada – km 149.22) a bordo di un navi-
 
+RS 747.224.121
 Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
 adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
 (RU 2007 7069).
@@ -438,13 +443,19 @@ adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 
 7
 
 747.224.221
+e.
+f.
+
+2.
 
 Navigazione sul Reno
 
-glio di una lunghezza di 15 m o più, almeno sedici volte nel corso degli
+avere praticato la navigazione interna per almeno tre anni, di cui 3 mesi
+almeno durante l’ultimo anno;
+avere percorso il tratto fra Basilea (ponte «Mittlere Rheinbrücke» – km
+166.64) e Rheinfelden (ponte-strada – km 149.22) a bordo di un naviglio di una lunghezza di 15 m o più, almeno sedici volte nel corso degli
 ultimi dieci anni prima del ricevimento della domanda, di cui almeno
 tre volte in ciascuna direzione durante gli ultimi tre anni.
-2.
 
 Il servizio da cui dipende deve avere rilasciato un’attestazione che confermi
 l’esattezza delle indicazioni di cui al numero 1 lettere b, e ed f.
@@ -453,12 +464,13 @@ Art. 2.05
 
 Prova del tempo di navigazione e del tratto
 
-1.
+1.20
 
 Le percorrenze richieste sul Reno fra Basilea (ponte «Mittlere Rheinbrücke» – km 166.64) e Rheinfelden (ponte-strada – km 149.22) e il tempo
-di navigazione devono essere provati mediante il libretto di servizio debitamente compilato e verificato secondo il modulo dell’allegato F o mediante
-un libro di bordo debitamente compilato secondo il modulo dell’allegato E
-del regolamento per l’ispezione dei battelli del Reno del 18 maggio 199418.
+di navigazione devono essere provati mediante il libretto di servizio debitamente compilato e verificato secondo il modulo dell’allegato A2 o mediante
+un libro di bordo debitamente compilato secondo il modulo dell’allegato A1
+del regolamento del 2 giugno 201021 concernente il personale di navigazione
+sul Reno.
 
 2.
 
@@ -481,7 +493,7 @@ provato mediante un attestato di questa scuola.
 I documenti di cui ai numeri 2–4 devono, qualora necessario, essere presentati con traduzione ufficiale in tedesco, francese o olandese.
 
 Capitolo 3: Procedura d’ammissione e d’esame
-Art. 3.0119
+Art. 3.0122
 
 Commissione d’esame
 
@@ -489,66 +501,61 @@ I Porti Renani Svizzeri costituiscono una commissione d’esame. La commissione 
 composta di un presidente, dei membri dei Porti Renani Svizzeri e di almeno un
 esaminatore che sia titolare del tipo di patente domandato o della grande patente per
 il Reno superiore.
-Art. 3.02
-1.20
-
-18
-19
 
 20
+21
+22
 
 8
 
-Domanda
-
-Chi intende ottenere o estendere una patente per il Reno superiore deve presentare ai Porti Renani Svizzeri una domanda di ammissione all’esame e per
-
-RS 747.224.131
-Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
-adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
-(RU 2007 7069).
+Nuovo testo giusta il n. I dell’O del DATEC del 23 dic. 2010, in vigore dal 1° lug. 2011
+(RU 2011 555).
+RS 747.224.121
 Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
 adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
 (RU 2007 7069).
 
 Rilascio delle patenti per il Reno superiore
 
+Art. 3.02
+
 747.224.221
 
+Domanda
+
+1.23 Chi intende ottenere o estendere una patente per il Reno superiore deve presentare ai Porti Renani Svizzeri una domanda di ammissione all’esame e per
 il rilascio della patente per il Reno superiore, contenente le seguenti indicazioni:
 a. nome(i) e cognome(i), data e luogo di nascita, indirizzo;
 b. tipo di patente che si intende ottenere;
 c. tratti del Reno per i quali si intende ottenere la patente per il Reno superiore.
-2.21 La domanda dev’essere corredata:
+2.24 La domanda dev’essere corredata:
 a. di una recente fotografia passaporto;
-b.22 di un certificato medico come da allegato B2 rilasciato da non oltre tre
+b.25 di un certificato medico come da allegato B2 rilasciato da non oltre tre
 mesi. Se permangono dubbi sull’idoneità fisica o psichica, i Porti Renani Svizzeri possono esigere la presentazione di ulteriori certificati di
 medici o di specialisti;
 c. qualora necessario, di una prova del tempo di navigazione e delle percorrenze;
 d. di una copia della carta d’identità o del passaporto;
 e. qualora necessario, di una copia del certificato di operatore radio ai sensi dell’allegato 5 dell’Accordo regionale relativo al servizio radiotelefonico sulle idrovie.
-2bis.23 Al posto del certificato medico come da allegato B2, l’idoneità fisica e psichica può essere comprovata da uno dei seguenti documenti riconosciuti dai
+2bis.26 Al posto del certificato medico come da allegato B2, l’idoneità fisica e psichica può essere comprovata da uno dei seguenti documenti riconosciuti dai
 Porti Renani Svizzeri:
-a.24 un certificato di capacità valido, al quale si applicano al minimo le esigenze fissate dagli allegati B1 e B2 come pure dall’articolo 2.19 del
-regolamento del 31 maggio 200725 concernente le patenti per la navigazione sul Reno o
+a.27 un certificato di capacità valido, al quale si applicano al minimo le esigenze fissate dagli allegati B1 e B2 come pure dall’articolo 3.04 del
+regolamento del 2 giugno 201028 concernente il personale di navigazione sul Reno; o
 b. un certificato medico rilasciato da non oltre tre mesi, che rispetti al
 minimo le esigenze fissate dagli allegati B1 e B2.
-3.
-
-I requisiti per l’idoneità di cui agli articoli 2.01 numero 2 lettera b, 2.02
-numero 2 lettera b o 2.03 numero 2 lettera b devono essere provati mediante:
-a. un estratto valido del casellario giudiziale oppure
-b. un documento valido equivalente.
-Persone domiciliate al di fuori del campo di applicazione del presente regolamento devono presentare il corrispondente documento rilasciato confor-
-
-21
-22
 
 23
 
 24
 25
 
+26
+
+27
+28
+
+Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
+adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
+(RU 2007 7069).
 Nuovo testo giusta il n. I dell’O del DATEC del 20 gen. 2004, in vigore dal 1° apr. 2004
 (RU 2004 1255).
 Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
@@ -556,17 +563,23 @@ adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 
 (RU 2007 7069).
 Introdotto dal n. I dell’O del DATEC del 20 gen. 2004 (RU 2004 1255). Nuovo testo
 giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008 (RU 2007 7069).
-Nuovo testo giusta il n. I dell’O del DATEC del 21 dic. 2007, in vigore dal 1° apr. 2008
-(RU 2008 777).
+Nuovo testo giusta il n. I dell’O del DATEC del 23 dic. 2010, in vigore dal 1° lug. 2011
+(RU 2011 555).
 RS 747.224.121
 
 9
 
 747.224.221
+3.
 
 Navigazione sul Reno
 
-memente al diritto vigente nel loro domicilio. I documenti non possono essere stati rilasciati da oltre sei mesi.
+I requisiti per l’idoneità di cui agli articoli 2.01 numero 2 lettera b, 2.02
+numero 2 lettera b o 2.03 numero 2 lettera b devono essere provati mediante:
+a. un estratto valido del casellario giudiziale oppure
+b. un documento valido equivalente.
+Persone domiciliate al di fuori del campo di applicazione del presente regolamento devono presentare il corrispondente documento rilasciato conformemente al diritto vigente nel loro domicilio. I documenti non possono essere stati rilasciati da oltre sei mesi.
+
 4.
 
 Se la grande o la piccola patente per il Reno superiore dev’essere estesa ad
@@ -575,37 +588,18 @@ Se una patente per il Reno superiore dev’essere estesa a un altro tipo di
 patente per il Reno superiore, la Direzione può rinunciare all’ulteriore presentazione dei certificati di cui al numero 2 lettera b oppure del documento
 di cui al numero 3.
 
-5.26 Se una patente per il Reno superiore dev’essere estesa a un altro tipo di
+5.29 Se una patente per il Reno superiore dev’essere estesa a un altro tipo di
 patente per il Reno superiore, i Porti Renani Svizzeri possono rinunciare
 all’ulteriore presentazione dei certificati di cui al numero 2 lettera b oppure
 del documento di cui al numero 3.
-Art. 3.0327
+Art. 3.0330
 
-È ammesso all’esame chiunque soddisfi i requisiti di cui agli articoli 2.01,
-2.02 o 2.03, esclusi gli articoli 2.01 numero 2 lettera c, 2.02 numero 2 lettera c o 2.03 numero 2 lettera c, nonché adempia le condizioni di cui all’articolo 3.02. Anche se il certificato medico attesta solo un’idoneità limitata, è
-comunque possibile l’ammissione all’esame. In questo caso i Porti Renani
-Svizzeri possono vincolare la patente per il Reno superiore a condizioni speciali che saranno annotate sulla patente al momento dell’emissione. Se
-l’idoneità è attestata con la presentazione d’un certificato valido secondo il
-regolamento del 31 maggio 200728 concernente le patenti per la navigazione
-sul Reno e se detto certificato è vincolato a condizioni a causa di un’idoneità
-limitata, la validità della patente è soggetta a queste condizioni. Il rifiuto della patente dev’essere motivato.29
-
-2.
-
-Nel caso in cui una persona non soddisfi il requisito di cui agli articoli 2.01
-numero 2 lettera b, 2.02 numero 2 lettera b o 2.03 numero 2 lettera b, i Porti
-Renani Svizzeri possono ordinare che non sia ammessa all’esame prima che
-sia trascorso un periodo di almeno un mese (termine di divieto).
-
-Art. 3.04
-1.
-
-26
-
-27
-
-28
 29
+
+30
+
+31
+32
 
 10
 
@@ -613,10 +607,20 @@ Ammissione
 
 1.
 
-Esame
+È ammesso all’esame chiunque soddisfi i requisiti di cui agli articoli 2.01,
+2.02 o 2.03, esclusi gli articoli 2.01 numero 2 lettera c, 2.02 numero 2 lettera c o 2.03 numero 2 lettera c, nonché adempia le condizioni di cui all’articolo 3.02. Anche se il certificato medico attesta solo un’idoneità limitata, è
+comunque possibile l’ammissione all’esame. In questo caso i Porti Renani
+Svizzeri possono vincolare la patente per il Reno superiore a condizioni speciali che saranno annotate sulla patente al momento dell’emissione. Se
+l’idoneità è attestata con la presentazione d’un certificato valido secondo il
+regolamento del 2 giugno 201031 concernente il personale di navigazione sul
+Reno e se detto certificato è vincolato a condizioni a causa di un’idoneità
+limitata, la validità della patente è soggetta a queste condizioni.32 Il rifiuto
+della patente dev’essere motivato.
 
-In un esame davanti alla commissione d’esame, il candidato deve provare
-che, conformemente al programma d’esame unificato dell’allegato C:
+2.
+
+Nel caso in cui una persona non soddisfi il requisito di cui agli articoli 2.01
+numero 2 lettera b, 2.02 numero 2 lettera b o 2.03 numero 2 lettera b, i Porti
 
 Introdotto dal n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli adeguamenti
 connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
@@ -625,22 +629,28 @@ Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gl
 adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
 (RU 2007 7069).
 RS 747.224.121
-Nuovo testo giusta il n. I dell’O del DATEC del 21 dic. 2007, in vigore dal 1° apr. 2008
-(RU 2008 777).
+Nuovo testo del quarto per. giusta il n. I dell’O del DATEC del 23 dic. 2010, in vigore dal
+1° lug. 2011 (RU 2011 555).
 
 Rilascio delle patenti per il Reno superiore
 
-a.
-
-b.
-
 747.224.221
 
-dispone di una conoscenza sufficiente delle prescrizioni determinanti
+Renani Svizzeri possono ordinare che non sia ammessa all’esame prima che
+sia trascorso un periodo di almeno un mese (termine di divieto).
+Art. 3.04
+
+Esame
+
+1.
+
+In un esame davanti alla commissione d’esame, il candidato deve provare
+che, conformemente al programma d’esame unificato dell’allegato C:
+a. dispone di una conoscenza sufficiente delle prescrizioni determinanti
 per condurre navigli, delle conoscenze nautiche e di tecnica navigatoria
 necessarie a una condotta sicura, delle conoscenze professionali e dei
 principi della prevenzione degli incidenti e che
-ha la necessaria conoscenza del tratto.
+b. ha la necessaria conoscenza del tratto.
 
 2.
 
@@ -658,17 +668,14 @@ Art. 3.05
 
 Dispense e agevolazioni
 
-1.30
-
-Chi ha superato un esame finale professionale può essere dispensato dall’esame su conoscenze e capacità che sono state oggetto di un esame riconosciuto come equivalente dai Porti Renani Svizzeri.
-
+1.33 Chi ha superato un esame finale professionale può essere dispensato dall’esame su conoscenze e capacità che sono state oggetto di un esame riconosciuto come equivalente dai Porti Renani Svizzeri.
 2.
 
 Il titolare di un certificato di capacità nautica ai sensi dell’articolo 1.03
 numero 3 può, se intende ottenere la patente sportiva per il Reno superiore,
 essere dispensato dall’esame concernente le conoscenze nautiche.
 
-3.31 Il titolare di un certificato di capacità nautica rilasciato da uno Stato rivierasco del Reno o dal Belgio oppure di un altro certificato di capacità valido per
+3.34 Il titolare di un certificato di capacità nautica rilasciato da uno Stato rivierasco del Reno o dal Belgio oppure di un altro certificato di capacità valido per
 la condotta di navigli su altre idrovie e riconosciuto come equivalente dai
 Porti Renani Svizzeri deve, se intende ottenere una patente per il Reno superiore, soddisfare le condizioni d’ammissione dell’articolo 3.03; in occasione
 dell’esame, tuttavia, deve provare unicamente di conoscere le prescrizioni e
@@ -676,9 +683,22 @@ disposizioni valide fra Basilea (ponte «Mittlere Rheinbrücke» – km 166,64)
 e Rheinfelden (ponte-strada – km 149,22) nonché di avere la necessaria
 conoscenza del tratto.
 
-30
+33
 
-31
+34
+
+Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
+adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
+(RU 2007 7069).
+Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
+adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
+(RU 2007 7069).
+
+11
+
+747.224.221
+
+Navigazione sul Reno
 
 4.
 
@@ -691,36 +711,24 @@ un’altra patente per il Reno superiore giusta l’articolo 1.04 o nel caso di
 un’estensione a un altro tratto, essere dispensato dall’esame su quelle conoscenze o capacità che sono state provate in occasione del rilascio della
 patente per il Reno superiore di cui è titolare.
 
-Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
-adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
-(RU 2007 7069).
-Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
-adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
-(RU 2007 7069).
-
-11
-
-747.224.221
 Art. 3.06
-
-Navigazione sul Reno
 
 Emissione ed estensione della patente per il Reno superiore
 
-1.32 Se il candidato ha superato l’esame, i Porti Renani Svizzeri gli rilasciano la
+1.35 Se il candidato ha superato l’esame, i Porti Renani Svizzeri gli rilasciano la
 corrispondente patente per il Reno superiore secondo il modulo dell’allegato A.
 2.
 
 Le condizioni speciali dell’articolo 3.03 numero 1 o le limitazioni di cui agli
 articoli 1.03 numero 2 e 5.02 numero 3 devono essere riportate sulla patente.
 
-3.33 Nel caso di deterioramento o perdita della patente per il Reno superiore, i
+3.36 Nel caso di deterioramento o perdita della patente per il Reno superiore, i
 Porti Renani Svizzeri rilasciano al titolare che ne fa domanda un duplicato
 designato espressamente come tale. Il titolare deve rendere verosimile la
 perdita nei confronti dei Porti Renani Svizzeri. Una patente deteriorata o
 ritrovata va consegnata o presentata ai Porti Renani Svizzeri affinché la
 annullino.
-Art. 3.0734
+Art. 3.0737
 
 Spese
 
@@ -730,32 +738,14 @@ pagamento di spese appropriate da parte del richiedente. L’ammontare delle spe
 determinato dai Porti Renani Svizzeri. Questi possono riscuotere l’integralità o una
 parte delle spese a partire dalla presentazione della domanda.
 
-Capitolo 4: Verifica e ritiro della patente per il Reno superiore
-Art. 4.0135
-1.
-
-32
-
-33
-
-34
-
 35
+
+36
+
+37
 
 12
 
-Controllo dell’idoneità
-
-Il titolare della grande patente per il Reno superiore, della piccola patente
-per il Reno superiore o della patente sportiva per il Reno superiore deve, dietro presentazione di un certificato medico come da allegato B2, rilasciato da
-non oltre tre mesi, rinnovare la prova dell’idoneità presso i Porti Renani
-Svizzeri:
-a. al compimento del 50° e fino al 65° anno d’età, ogni cinque anni;
-b. al compimento del 65° anno d’età, annualmente.
-
-Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
-adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
-(RU 2007 7069).
 Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
 adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
 (RU 2007 7069).
@@ -770,8 +760,21 @@ Rilascio delle patenti per il Reno superiore
 
 747.224.221
 
+Capitolo 4: Verifica e ritiro della patente per il Reno superiore
+Art. 4.0138
+1.
+
+Controllo dell’idoneità
+
+Il titolare della grande patente per il Reno superiore, della piccola patente
+per il Reno superiore o della patente sportiva per il Reno superiore deve, dietro presentazione di un certificato medico come da allegato B2, rilasciato da
+non oltre tre mesi, rinnovare la prova dell’idoneità presso i Porti Renani
+Svizzeri:
+a. al compimento del 50° e fino al 65° anno d’età, ogni cinque anni;
+b. al compimento del 65° anno d’età, annualmente.
 La prova dell’idoneità può essere fornita anche a un’altra autorità competente degli Stati rivieraschi o del Belgio. Quest’ultima inoltra i documenti ai
 Porti Renani Svizzeri.
+
 2.
 
 Qualora, fatta salva la numero 1, abbiano dubbi sull’idoneità del titolare di
@@ -785,7 +788,14 @@ sospetti della predetta autorità si rivelano fondati.
 Se dal certificato medico risulta unicamente un’idoneità limitata, i Porti Renani Svizzeri possono vincolare la patente a condizioni speciali, che saranno
 riportate sulla patente stessa. L’articolo 3.03 numero 1 quarto periodo è applicabile per analogia.
 
-Art. 4.0236
+Art. 4.0239
+
+38
+
+39
+
+Sospensione della validità della patente per il Reno superiore
+
 1.
 
 La validità della patente per il Reno superiore è sospesa:
@@ -802,13 +812,19 @@ numero 1 primo periodo, fino al rinnovo della prova dell’idoneità.
 
 Nel caso del numero 1 lettera a, la patente per il Reno superiore va presentata ai Porti Renani Svizzeri per la custodia ufficiale.
 
-Art. 4.0337
+Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
+adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
+(RU 2007 7069).
+Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
+adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
+(RU 2007 7069).
 
-36
+13
 
-37
+747.224.221
+Art. 4.0340
 
-Sospensione della validità della patente per il Reno superiore
+Navigazione sul Reno
 
 Ritiro della patente per il Reno superiore
 
@@ -829,19 +845,6 @@ La validità della patente per il Reno superiore si estingue con il ritiro. Una
 volta estinta la sua validità, la patente va consegnata o presentata senza
 indugio ai Porti Renani Svizzeri affinché la annullino.
 
-Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
-adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
-(RU 2007 7069).
-Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
-adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
-(RU 2007 7069).
-
-13
-
-747.224.221
-
-Navigazione sul Reno
-
 4.
 
 Al momento del ritiro, i Porti Renani Svizzeri possono stabilire che:
@@ -857,7 +860,7 @@ superiore, i Porti Renani Svizzeri possono rinunciare del tutto o in parte
 all’esame.
 
 Art. 4.04
-1.38
+1.41
 
 Confisca di patenti per il Reno superiore
 
@@ -865,36 +868,26 @@ In caso di seria presunzione del ritiro (art. 4.03) d’una patente per il Reno
 superiore o della sospensione della sua validità (art. 4.02 n. 1 lett. a), i Porti
 Renani Svizzeri possono ordinare la confisca provvisoria della patente.
 
-2.39 Una patente per il Reno superiore confiscata a titolo provvisorio deve essere
+2.42 Una patente per il Reno superiore confiscata a titolo provvisorio deve essere
 consegnata senza indugio ai Porti Renani Svizzeri, all’autorità tedesca competente o al tribunale competente con indicazione dei motivi della confisca.
-3.40 Dopo essere stati informati della decisione di confisca, i Porti Renani Svizzeri decidono immediatamente in merito alla sospensione o al ritiro della
+3.43 Dopo essere stati informati della decisione di confisca, i Porti Renani Svizzeri decidono immediatamente in merito alla sospensione o al ritiro della
 patente per il Reno superiore. Se la competenza rileva d’un tribunale, questo
 decide conformemente alle prescrizioni nazionali. Fino a una decisione
 giusta il primo o il secondo periodo, la decisione di confisca equivale a una
 decisione in conformità all’articolo 4.02 numero 1 lettera a.
-4.
-
-La confisca provvisoria della patente per il Reno superiore termina e la
-patente è restituita al titolare se il motivo della confisca decade o se non viene decisa la sospensione o il ritiro della patente per il Reno superiore.
-
-Capitolo 5: Disposizioni transitorie
-Art. 5.01
-1.
-
-38
-
-39
-
 40
+
+41
+
+42
+
+43
 
 14
 
-Validità delle patenti per il Reno superiore finora rilasciate
-
-Le patenti per il Reno superiore rilasciate o rimaste in vigore in conformità
-delle prescrizioni applicabili fino all’entrata in vigore del presente regolamento, continuano a essere valide in conformità delle prescrizioni finora
-vigenti fino al primo rinnovo del certificato dell’idoneità fisica e psichica.
-
+Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
+adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
+(RU 2007 7069).
 Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
 adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
 (RU 2007 7069).
@@ -908,6 +901,22 @@ adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 
 747.224.221
 
 Rilascio delle patenti per il Reno superiore
+
+4.
+
+La confisca provvisoria della patente per il Reno superiore termina e la
+patente è restituita al titolare se il motivo della confisca decade o se non viene decisa la sospensione o il ritiro della patente per il Reno superiore.
+
+Capitolo 5: Disposizioni transitorie
+Art. 5.01
+
+Validità delle patenti per il Reno superiore finora rilasciate
+
+1.
+
+Le patenti per il Reno superiore rilasciate o rimaste in vigore in conformità
+delle prescrizioni applicabili fino all’entrata in vigore del presente regolamento, continuano a essere valide in conformità delle prescrizioni finora
+vigenti fino al primo rinnovo del certificato dell’idoneità fisica e psichica.
 
 2.
 
@@ -926,8 +935,6 @@ per il Reno superiore conformemente al numero 1.
 Art. 5.02
 1.
 
-41
-
 Attribuzione dei tipi di patente
 
 Le patenti per il Reno superiore valide conformemente all’articolo 5.01
@@ -944,26 +951,26 @@ regolamento
 
 patente di barcaiolo
 
-→
+
 
 grande patente per il Reno superiore
 
 piccola patente
 
-→
+
 
 piccola patente per il Reno superiore
 
 patente di navigli di polizia
 
-→
+
 
 patente delle autorità per il Reno
 superiore
 
 patente di navigli di dogana
 
-→
+
 
 patente delle autorità per il Reno
 superiore
@@ -971,17 +978,23 @@ superiore
 patente di navigli dei servizi
 d’incendio
 
-→
+
 
 patente delle autorità per il Reno
 superiore
 
 patente sportiva
 
-→
+
 
 patente sportiva per il Reno
 superiore
+
+15
+
+747.224.221
+
+Navigazione sul Reno
 
 2.
 
@@ -991,43 +1004,29 @@ conformemente alla tabella di cui al numero 1.
 
 3.
 
-a.41 Chi, entro il 1° luglio 2003, prova di aver condotto prima dell’entrata in
-vigore del presente regolamento un naviglio sportivo di una lunghezza
-superiore ai 15 m ottiene su domanda e senza esame una patente sportiva per il Reno superiore limitata alla condotta di navigli sportivi di un
-dislocamento fino a 15 m3. Per la prova è sufficiente l’attestazione rilasciata da un’associazione sportiva riconosciuta dai Porti Renani Svizzeri o affiliata a una federazione sportiva riconosciuta.
-
-Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov. 2007 concernente gli
-adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
-(RU 2007 7069).
-
-15
-
-747.224.221
-b.
+...44
 
 Art. 5.03
 
-Navigazione sul Reno
-
-Chi, entro il 1° luglio 2003, prova di aver condotto prima dell’entrata in
-vigore del presente regolamento un altro naviglio d’una lunghezza
-superiore ai 15 m, ottiene su domanda e senza esame una piccola patente per la condotta di navigli, il cui dislocamento è inferiore a 15 m3. Per
-la prova è sufficiente l’attestazione rilasciata dall’autorità competente
-per la tratta che sarà percorsa.
 Computo dei tempi di navigazione
 
 I tempi di navigazione e le percorrenze effettuati prima dell’entrata in vigore del
 presente regolamento sono computati conformemente alle prescrizioni finora vigenti.
 
+44
+
 16
+
+Abrogato dal n. I dell’O del DATEC del 23 dic. 2010, con effetto dal 1° lug. 2011
+(RU 2011 555).
 
 Rilascio delle patenti per il Reno superiore
 
 747.224.221
-Allegato A42
+Allegato A45
 (modello)
 
-42
+45
 
 Nuovo testo giusta il n. II dell’O del DATEC del 21 dic. 2007, in vigore dal 1° apr. 2008
 (RU 2008 777).
@@ -1038,7 +1037,7 @@ Nuovo testo giusta il n. II dell’O del DATEC del 21 dic. 2007, in vigore dal 1
 
 Navigazione sul Reno
 
-Allegato B143
+Allegato B146
 
 Requisiti minimi per l’idoneità fisica e psichica dei candidati
 a una patente per il Reno superiore
@@ -1093,7 +1092,7 @@ massimo per «small»).
 
 niente immagini doppie. In caso di monoftalmia: motilità normale dell’occhio valido.
 
-43
+46
 
 18
 
@@ -1158,7 +1157,7 @@ dipendenza.
 
 Navigazione sul Reno
 
-Allegato B244
+Allegato B247
 (modello)
 Servizio di medicina del lavoro
 
@@ -1250,7 +1249,7 @@ idoneità limitata, con correzione della vista
 non idoneo
 Luogo e data
 a
-44
+47
 
 20
 
@@ -1272,7 +1271,7 @@ Osservazioni concernenti la sezione III – Malattie o difetti fisici
 
 Navigazione sul Reno
 
-Allegato C
+Allegato C48
 
 Programma d’esame unificato per l’ottenimento
 di una patente per il Reno superiore
@@ -1326,7 +1325,11 @@ Capitolo 8
 Capitoli 9, 10, 12, 14 (per i tratti utilizzati)
 Capitolo 11
 
-3
+1.2
+
+48
+
+22
 
 4
 
@@ -1422,35 +1425,25 @@ x
 
 x
 x
+
+1
+
 x
 
-1.2
+x
+
+x
+
+x
 
 Ordinanza sulla messa in vigore del regolamento
 di polizia per la navigazione sul Reno tra Basilea
 e Rheinfelden
 
-1
+3
 
-x
-
-x
-
-x
-
-1.3
-
-Norme di prevenzione delle collisioni
-
-1
-
-x
-
-x
-
-x
-
-22
+Aggiornato dal n. I dell’O del DATEC del 23 dic. 2010, in vigore dal 1° lug. 2011
+(RU 2011 555).
 
 747.224.221
 
@@ -1464,10 +1457,7 @@ Numero
 
 Materia d’esame
 
-1.4
-
-Regolamento per l’ispezione dei battelli del Reno
-Struttura e contenuto
+3
 
 4
 
@@ -1485,6 +1475,23 @@ C
 
 D
 
+1.3
+
+Norme di prevenzione delle collisioni
+
+1
+
+x
+
+x
+
+x
+
+1.4
+
+Regolamento per l’ispezione dei battelli del Reno
+Struttura e contenuto
+
 2
 
 x
@@ -1496,44 +1503,67 @@ x
 x
 
 Contenuto del certificato di ispezione
-Prescrizioni riguardanti l’equipaggio, capitolo 23
 
 2
+
+x
+
+x
+
+x
+
+x
+
+Regolamento concernente il personale
+di navigazione sul Reno
+Prescrizioni riguardanti l’equipaggio, capitoli 3–5
+
 1
 
 x
-x
-
-x
-x
 
 x
 
 x
-x
 
-Regolamento per il trasporto di materie
-pericolose sul Reno (ADNR)
+Accordo europeo sul trasporto internazionale di
+merci pericolose per via navigabile interna (ADN)
 Struttura
+
+2
+
+x
+
+x
+
+x
+
+1.5
+
+1.6
+
+1.7
+
 Documenti/direttive
+
+2
+
+x
+
+x
+
+x
+
 Indicazione della designazione prescritta
 con coni/luci blu
 Rilevazione delle prescrizioni d’esercizio
 
-2
-2
 1
 
 x
-x
-x
 
 x
-x
-x
 
-x
-x
 x
 
 2
@@ -1546,25 +1576,31 @@ x
 
 Regolamento di patente per il Reno superiore
 Tipi di patente
+
+2
+
+x
+
+x
+
+x
+
+x
+
 Criteri applicabili al ritiro della patente e alla
 sospensione della validità della patente
 
-2
 1
 
 x
+
 x
 
 x
-x
 
 x
-x
 
-x
-x
-
-1.7
+1.8
 
 Prevenzione degli infortuni
 
@@ -1646,30 +1682,6 @@ x
 
 x
 
-2
-2
-2
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-1.5
-
-1.6
-
 3
 
 Conoscenze professionali
@@ -1682,11 +1694,6 @@ Condotta del naviglio
 Procedure di pilotaggio, caratteristiche di manovrabilità
 Funzione degli apparecchi di governo e della
 propulsione
-Azione della corrente, del vento e del risucchio
-Galleggiabilità, stabilità e loro applicazione pratica
-Ancoraggio e ormeggio
-
-3
 
 23
 
@@ -1700,13 +1707,10 @@ Numero
 
 Materia d’esame
 
-3.2
-
-Conoscenza delle macchine
-Costruzione e funzionamento dei motori, funzione
-delle installazioni elettriche
-Servizio e controllo del loro funzionamento
+Azione della corrente, del vento e del risucchio
+Galleggiabilità, stabilità e loro applicazione pratica
 Ancoraggio e ormeggio
+3.2
 
 3.3
 
@@ -1714,6 +1718,11 @@ Ancoraggio e ormeggio
 
 24
 
+Conoscenza delle macchine
+Costruzione e funzionamento dei motori, funzione
+delle installazioni elettriche
+Servizio e controllo del loro funzionamento
+Ancoraggio e ormeggio
 Carico e scarico
 Determinazione del peso del carico tramite il
 certificato di taratura
@@ -1723,7 +1732,7 @@ Comportamento in caso di circostanze particolari
 Provvedimenti in caso di avaria, primi soccorsi,
 chiusura di falle
 Impiego degli utensili di salvataggio
-Trattamento dei rifiuiti e prevenzione
+Trattamento dei rifiuti e prevenzione
 dell’inquinamento del Reno
 Informazione delle autorità competenti
 Misure antincendio
@@ -1747,6 +1756,26 @@ B
 C
 
 D
+
+2
+2
+2
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
 
 2
 
@@ -1833,13 +1862,13 @@ x
 Rilascio delle patenti per il Reno superiore
 
 747.224.221
-Allegato D45
-(modello)
+Allegato D49
+(art. 1.03 n. 3)
 
-45
+49
 
-Nuovo testo giusta il n. II dell’O del DATEC del 21 dic. 2007, in vigore dal 1° apr. 2008
-(RU 2008 777).
+Nuovo testo giusta il n. I dell’O del DATEC del 23 dic. 2010, in vigore dal 1° lug. 2011
+(RU 2011 555).
 
 25
 
