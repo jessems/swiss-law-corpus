@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.4"
 title: "Règlement relatif aux obligations attachées à certaines fonctions de l'administration cantonale"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/54137/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/54139/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10177"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ de l'administration cantonale
 
 Etat au
 er
-1 janvier 2011
+1 juillet 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -302,7 +302,7 @@ Pharmacien cantonal
 
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52), A du 22 février 2010 (FO 2010 N° 8)
 er
-et A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 
 152.511.4
 Exigence
@@ -485,8 +485,8 @@ pénibles
 
 Uniforme
 
-Service des mineurs et des
-tutelles
+Service de protection de
+l'adulte et de la jeunesse
 Directeur
 Directeur adjoint
 Assistant social
@@ -496,7 +496,7 @@ Chef du service
 
 DEPARTEMENT DE LA GESTION DU TERRITOIRE
 Secrétariat général
-Chef du service des transports
+Chef de l'office des transports
 
 Service des ponts et
 chaussées
