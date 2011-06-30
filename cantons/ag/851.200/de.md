@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.200"
 title: "Gesetz über die öffentliche Sozialhilfe und die soziale Prävention"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.200/versions/990/show_as_json"
+version: "2011-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.200/versions/1428/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die öffentliche Sozialhilfe und die soziale Prävention
 
 (Sozialhilfe- und Präventionsgesetz, SPG)
 
-Vom 06.03.2001 (Stand 01.01.2011)
+Vom 06.03.2001 (Stand 01.07.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -267,7 +267,8 @@ beschliesst:
 - a) ein Elternteil sich zur Hauptsache der Betreuung des Kindes widmet,
 - b) der betreuende Elternteil seit mindestens einem Jahr vor der Geburt und während der Bezugsdauer im Kanton zivilrechtlichen Wohnsitz hat,
 - c) der betreuende Elternteil und das Kind sich während der Bezugsdauer im Kanton aufhalten,
-- d) sowohl die voraussichtlichen Jahreseinkünfte ab Geburt als auch das steuerbare Vermögen gemäss letzter rechtskräftiger Steuerveranlagung unter den vom Regierungsrat festgelegten Grenzbeträgen liegen.
+- d) \* sowohl die voraussichtlichen Jahreseinkünfte ab Geburt als auch das steuerbare Vermögen gemäss letzter rechtskräftiger Steuerveranlagung unter den vom Regierungsrat festgelegten Grenzbeträgen liegen,
+- e) \* der betreuende Elternteil nicht Sozialhilfe bezieht.
 
 <sup>2</sup> Anspruchsberechtigt sind die im gleichen Haushalt lebenden Eltern oder ein allein erziehender Elternteil.
 
@@ -377,6 +378,10 @@ beschliesst:
 
 <sup>3</sup> Die gewaltausübenden Personen übernehmen nach Massgabe ihrer wirtschaftlichen Leistungsfähigkeit die Kosten ihrer Beratungs- und Unterstützungsmassnahmen vollständig oder teilweise.
 
+###### § 41b \* Einarbeitungszuschüsse
+
+<sup>1</sup> Der Kanton und die Gemeinden können die Wiedereingliederung von stellensuchenden Personen, die Sozialhilfe beziehen, mit Einarbeitungszuschüssen an Arbeitgebende fördern. Der Regierungsrat regelt die begrenzte Dauer und Höhe der Einarbeitungszuschüsse an Arbeitgebende durch Verordnung.
+
 # 4. Behörden
 
 ###### § 42 Kanton
@@ -391,6 +396,8 @@ beschliesst:
 
 <sup>2</sup> Der Kanton kann Aufgaben an Dritte übertragen.
 
+<sup>3</sup> Der Kanton kann im Rahmen von Leistungsvereinbarungen gegen kostendeckende Entschädigung Aufgaben der Gemeinden auf deren Gesuch hin erfüllen. \*
+
 ###### § 43 Gemeinde
 
 <sup>1</sup> Die Gemeinde führt einen Sozialdienst.
@@ -399,7 +406,7 @@ beschliesst:
 
 <sup>3</sup> Die Gemeinde führt eine Sozialstatistik nach den Vorgaben des Kantons.
 
-<sup>4</sup> Sie kann ihre Aufgaben nach diesem Gesetz an Dritte übertragen. Sie stellt dabei den Datenschutz sicher.
+<sup>4</sup> Sie kann ihre Aufgaben nach diesem Gesetz an Dritte oder den Kanton übertragen. Sie stellt dabei den Datenschutz sicher. \*
 
 ###### § 44 Sozialbehörde
 
@@ -506,7 +513,8 @@ beschliesst:
 - a) die Infrastruktur und den Betrieb des kommunalen oder regionalen Sozialdienstes,
 - b) die immaterielle Hilfe,
 - c) die Inkassohilfe,
-- d) die weiteren Massnahmen der sozialen Prävention gemäss den §§ 39 und 40 vorbehältlich der Leistungen des Kantons gemäss § 51 Abs. 2.
+- d) \* die weiteren Massnahmen der sozialen Prävention gemäss den §§ 39 und 40 vorbehältlich der Leistungen des Kantons gemäss § 51 Abs. 2,
+- e) \* die an Arbeitgebende ausgerichteten Einarbeitungszuschüsse.
 
 ###### § 53 Kostenersatz
 
@@ -652,6 +660,13 @@ i.V. Meier
 | 18.03.2008 | 01.01.2009 | § 59 Abs. 1 | geändert | 2008 S. 419 |
 | 16.03.2010 | 01.01.2011 | § 46a | eingefügt | 2010/5-03 |
 | 16.03.2010 | 01.01.2011 | § 47 Abs. 4 | geändert | 2010/5-03 |
+| 18.01.2011 | 01.07.2011 | § 27 Abs. 1, lit. d) | geändert | 2011/3-17 |
+| 18.01.2011 | 01.07.2011 | § 27 Abs. 1, lit. e) | eingefügt | 2011/3-17 |
+| 18.01.2011 | 01.07.2011 | § 41b | eingefügt | 2011/3-17 |
+| 18.01.2011 | 01.07.2011 | § 42 Abs. 3 | eingefügt | 2011/3-17 |
+| 18.01.2011 | 01.07.2011 | § 43 Abs. 4 | geändert | 2011/3-17 |
+| 18.01.2011 | 01.07.2011 | § 52 Abs. 1, lit. d) | geändert | 2011/3-17 |
+| 18.01.2011 | 01.07.2011 | § 52 Abs. 1, lit. e) | eingefügt | 2011/3-17 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -666,8 +681,13 @@ i.V. Meier
 | § 19 Abs. 3 | 22.06.2004 | 01.01.2005 | eingefügt | 2004 S. 190 |
 | § 19 Abs. 4 | 22.06.2004 | 01.01.2005 | eingefügt | 2004 S. 190 |
 | § 19 Abs. 5 | 22.06.2004 | 01.01.2005 | eingefügt | 2004 S. 190 |
+| § 27 Abs. 1, lit. d) | 18.01.2011 | 01.07.2011 | geändert | 2011/3-17 |
+| § 27 Abs. 1, lit. e) | 18.01.2011 | 01.07.2011 | eingefügt | 2011/3-17 |
 | § 33 Abs. 1, lit. d) | 09.05.2006 | 01.01.2007 | geändert | 2006 S. 148 |
 | § 41a | 08.01.2008 | 01.07.2009 | eingefügt | 2009 S. 99 |
+| § 41b | 18.01.2011 | 01.07.2011 | eingefügt | 2011/3-17 |
+| § 42 Abs. 3 | 18.01.2011 | 01.07.2011 | eingefügt | 2011/3-17 |
+| § 43 Abs. 4 | 18.01.2011 | 01.07.2011 | geändert | 2011/3-17 |
 | § 46 Abs. 1 | 08.01.2008 | 01.07.2009 | geändert | 2009 S. 99 |
 | § 46 Abs. 2 | 08.01.2008 | 01.07.2009 | geändert | 2009 S. 99 |
 | § 46a | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-03 |
@@ -676,6 +696,8 @@ i.V. Meier
 | § 49 Abs. 1 | 20.05.2003 | 01.01.2004 | geändert | 2003 S. 290 |
 | § 49 Abs. 2 | 20.05.2003 | 01.01.2004 | geändert | 2003 S. 290 |
 | § 51 Abs. 3 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 392 |
+| § 52 Abs. 1, lit. d) | 18.01.2011 | 01.07.2011 | geändert | 2011/3-17 |
+| § 52 Abs. 1, lit. e) | 18.01.2011 | 01.07.2011 | eingefügt | 2011/3-17 |
 | § 56 | 02.05.2006 | 01.01.2007 | aufgehoben | 2006 S. 133 |
 | § 57 | 26.06.2007 | 01.01.2008 | aufgehoben | 2007 S. 356 |
 | § 58 Abs. 2<sup>bis</sup> | 04.12.2007 | 01.01.2009 | eingefügt | 2008 S. 373 |
