@@ -3,31 +3,31 @@ jurisdiction: "NE"
 number: "410.03"
 title: "Arrêté temporaire sur les structures d'accueil parascolaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63455/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/63457/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12093"
 format: "pdf"
 ---
 
 410.03
-22
+15
 décembre
-2009
+2010
 
 Arrêté
-temporaire sur les structures d'accueil parascolaire1)
+temporaire sur les structures d'accueil parascolaire
 
 Etat au
 er
-1 janvier 2011
+1 juillet 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'ordonnance sur les aides financières à l'accueil extrafamilial pour enfants,
-du 9 décembre 20022);
+du 9 décembre 20021);
 vu l'ordonnance réglant le placement d'enfants à des fins d'entretien et en vue
-d'adoption (OPEE), du 19 octobre 19773);
-vu la loi sur les structures d'accueil de la petite enfance, du 6 février 20014);
-vu la loi sur les subventions, du 1er février 19995);
+d'adoption (OPEE), du 19 octobre 19772);
+vu la loi sur les structures d'accueil de la petite enfance, du 6 février 20013);
+vu la loi sur les subventions, du 1er février 19994);
 sur la proposition de la conseillère d'Etat, cheffe du Département de la santé et
 des affaires sociales,
 arrête:
@@ -51,43 +51,46 @@ des horaires scolaires.
 Autorités
 d'application
 
-Art. 3 1Le Département de la santé et des affaires sociales (ci-après: le
+Art. 35) 1Le Département de la santé et des affaires sociales (ci-après: le
 département) veille à l'application du présent arrêté.
 2
 
-Le service des mineurs et des tutelles, par l'office de l'accueil extrafamilial (ciaprès: l'office), est chargé de l'application des présentes dispositions.
+Le service de protection de l'adulte et de la jeunesse, par l'office de l'accueil
+extrafamilial (ci-après: l'office), est chargé de l'application des présentes
+dispositions.
 
 CHAPITRE 2
 Subventionnement
-Nature des
-subventions
 
-Art. 4 Les subventions résultant du présent arrêté sont des indemnités au
-sens de l'article 3, alinéa 1, lettre a, de la loi sur les subventions du 1er février
-1999.
-1)
-
-Cet A abroge l'A temporaire sur les structures d'accueil parascolaire du 29 octobre 2008 (FO
-2008 N° 50)
 o
-FO 2009 N 51
-2)
+
+FO 2010 N 50
+1)
 RS 861.1
-3)
+2)
 RS 211.222.338
-4)
+3)
 RSN 400.1
-5)
+4)
 RSN 601.8
+5)
+er
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 
 1
 
 410.03
-Subventionnement Art. 5
-1. Conditions
+Nature des
+subventions
 
-Pour être subventionnées, les structures d'accueil parascolaire doivent
+Art. 4 Les subventions résultant du présent arrêté sont des indemnités au
+sens de l'article 3, alinéa 1, lettre a, de la loi sur les subventions (LSub), du 1er
+février 19996).
+
+Subventionnement Art. 5 Pour être subventionnées, les structures d'accueil parascolaire doivent
+1. Conditions
 répondre aux critères suivants:
+
 a) elles sont constituées sous la forme de personnes morales ou gérées par
 des collectivités publiques;
 b) elles ne poursuivent aucun but lucratif;
@@ -101,19 +104,22 @@ f) en cas de structure intercommunale, les communes dont l'institution dépend
 ont préavisé favorablement la demande de subventionnement forfaitaire;
 g) elles facturent un prix de journée n'excédant pas le prix de référence de la
 journée, toutes subventions forfaitaires déduites.
-
 2. Forfaits
 
-Art. 6 1Durant la période scolaire, le forfait maximum s'élève à 1100 francs
+Art. 6 1Durant la période scolaire, le forfait maximum s'élève à 1’100 francs
 par place d'accueil autorisée par année scolaire.
 2
 
-Durant la période des vacances scolaires, le forfait maximum s'élève à
-200 francs par place d'accueil autorisée par année scolaire.
+Durant la période des vacances scolaires, le forfait maximum s'élève à 200
+francs par place d'accueil autorisée par année scolaire.
 3. Octroi en
-Art. 7 1Durant la période scolaire, chaque place d'accueil parascolaire reçoit
-période scolaire un subventionnement forfaitaire annuel maximum, si elle remplit les conditions
+Art. 7
+période scolaire
 
+1
+
+Durant la période scolaire, chaque place d'accueil parascolaire reçoit
+un subventionnement forfaitaire annuel maximum, si elle remplit les conditions
 suivantes:
 a) elle est occupée à 100%;
 b) elle est mise à disposition deux heures avant l'école (bloc du matin), trois
@@ -136,24 +142,27 @@ Art. 8 1Durant la période des vacances scolaires, chaque place d'accueil
 parascolaire reçoit un subventionnement forfaitaire annuel maximum, si elle
 remplit les conditions suivantes:
 a) elle est occupée à 100%;
-b) elle est mise à disposition 11 heures par jour, cela 5 jours par semaine et
-6 semaines par année scolaire.
+b) elle est mise à disposition 11 heures par jour, cela 5 jours par semaine et 6
+semaines par année scolaire.
 2
 
 Dans les autres cas, le forfait est réduit proportionnellement.
 
+6)
+
+2
+
+RSN 601.8
+
+410.03
 3
 
 Les principes relatifs aux calculs d'octroi du forfait figurent à l'annexe 2 du
 présent arrêté.
 5. Versement
 
-2
-
 Art. 9 1Le versement des subventions forfaitaires se fait au cours du premier
 et du second semestre de l'année scolaire.
-
-410.03
 2
 
 Un décompte final par structure d'accueil parascolaire, arrêté pour l'année
@@ -222,8 +231,8 @@ participation des
 représentants
 légaux
 
-Art. 15 1Dans la limite du barème ci-après, les communes décident du taux
-de participation des responsables légaux au coût de l'accueil parascolaire.
+Art. 15 Dans la limite du barème ci-après, les communes décident du taux de
+participation des responsables légaux au coût de l'accueil parascolaire.
 
 3
 
@@ -753,11 +762,12 @@ cours d'année
 
 4
 
-410.03
 Art. 16 1Le taux de participation des responsables légaux peut être revu, sur
 demande, lorsque les circonstances l'exigent, en particulier en cas de
 modification notable et durable de la situation familiale ou financière des
 responsables légaux.
+
+410.03
 2
 
 En cas de modification du taux de participation des responsables légaux, le
@@ -800,7 +810,7 @@ CHAPITRE 7
 Dispositions finales
 Voies de droit
 
-Art. 206) 1Les décisions de l'office peuvent faire l'objet d'un recours auprès du
+Art. 20 1Les décisions de l'office peuvent faire l'objet d'un recours auprès du
 département.
 2
 
@@ -813,104 +823,113 @@ administratives (LPJA), du 27 juin 19797).
 Entrée en vigueur
 et publication
 
-Art. 21 1Le présent règlement entre en vigueur le 1er janvier 2010.
+Art. 21 1Le présent arrêté entre en vigueur le 1er janvier 2011 et a effet
+jusqu'au 31 décembre 2011.
 2
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+L'arrêté temporaire sur les structures d'accueil parascolaire du 9 décembre
+2009 est abrogé.
+3
 
-6)
+Le présent arrêté sera publié dans la Feuille officielle et inséré au Recueil de
+la législation neuchâteloise.
+
 7)
 
-er
-
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 RSN 152.130
 
 5
 
 410.03
-ANNEXE 1
-CALCUL DE LA SUBVENTION FORFAITAIRE POUR LES STRUCTURES
-D'ACCUEIL PARASCOLAIRE: PERIODE SCOLAIRE
+Annexe 1
+
+Calcul de la subvention forfaitaire pour les structures
+d'accueil parascolaire: Période scolaire
 Données de références
-1. La contribution forfaitaire pour une offre à plein temps s'élève à 1100 francs par
-place et par an;
-2. Une offre à plein temps correspond à une durée d'ouverture annuelle d’au moins
-1462.5 heures sur 195 jours. Pour les offres ayant des durées d'ouverture plus
-courtes, la contribution est réduite en proportion.
-3. Pour le calcul des contributions forfaitaires, sont déterminants les blocs horaires
-pendant lesquels les enfants sont accueillis. On distingue les blocs horaires
-suivants:
- Accueil du matin: avant le début de l'école
- Accueil de midi: repas compris
- Accueil de l'après-midi: après la fin de l'école
+1. La contribution forfaitaire pour une offre à plein temps s'élève à Frs 1'100.par place et par an ;
+2. Une offre à plein temps correspond à une durée d'ouverture annuelle d’au
+moins 1462.5 heures sur 195 jours. Pour les offres ayant des durées
+d'ouverture plus courtes, la contribution est réduite en proportion.
+3. Pour le calcul des contributions forfaitaires, sont déterminants les blocs
+horaires pendant lesquels les enfants sont accueillis. On distingue les blocs
+horaires suivants:
+
+
+Accueil du matin: avant le début de l'école
+
+
+
+Accueil de midi: repas compris
+
+
+
+Accueil de l'après-midi: après la fin de l'école
 
 Calcul de la subvention cantonale par place occupée
-
 1. Contribution forfaitaire par année (F):
-F = Nombre d'heures d'exploitation par année divisées par 1462.5 heures (offre à plein
-temps). Le résultat, plafonné à 1, est multiplié par 1100 francs.
-
+F = Nombre d'heures d'exploitation par année divisées par 1462.5 heures
+(offre à plein temps). Le résultat, plafonné à 1, est multiplié par Frs
+1’100.-.
 2. Nombre de places si occupation à 100% (N):
-N = Places autorisées multipliées par le nombre de jours d'ouverture durant la période
-scolaire (max. 195 jours).
-
+N = Places autorisées multipliées par le nombre de jours d'ouverture durant
+la période scolaire (max. 195 jours).
 3. Nombre de places effectivement occupées (P):
-P = Total des places facturées en fonction des taux de fréquentation (20% pour le bloc
-du matin, 50% pour le bloc de midi, 30% pour le bloc de l'après-midi, 100% pour
-les 3 blocs horaires et 7 francs par heure) multipliées par le nombre de jours
-d'ouverture durant la période scolaire (max. 195 jours).
-
+P = Total des places facturées en fonction des taux de fréquentation (20%
+pour le bloc du matin, 50% pour le bloc de midi, 30% pour le bloc de
+l'après-midi, 100% pour les 3 blocs horaires et Frs 7.- par heure)
+multipliées par le nombre de jours d'ouverture durant la période scolaire
+(max. 195 jours).
 4. Taux d'occupation moyen sur une année (T):
 T = P/N.
-
-5. Montant de la subvention forfaitaire allouée à la structure d'accueil parascolaire
-(SF):
+5. Montant de la subvention forfaitaire allouée à la structure d'accueil
+parascolaire (SF):
 SF = (T * nombre de places autorisées) * F.
 
 6
 
 410.03
-ANNEXE 2
-CALCUL DE LA SUBVENTION FORFAITAIRE POUR LES STRUCTURES
-D'ACCUEIL PARASCOLAIRE: VACANCES SCOLAIRES
+Annexe 2
 
+Calcul de la subvention forfaitaire pour les structures
+d'accueil parascolaire: Vacances scolaires
 Données de références
+1. La contribution forfaitaire pour une offre à plein temps s'élève à Frs 200.par place et par an.
+2. Une offre à plein temps correspond à une durée d'ouverture annuelle, d'au
+moins 330 heures sur 30 jours. Pour les offres ayant des durées d'ouverture
+plus courtes, la contribution est réduite en proportion.
+3. Pour le calcul des contributions forfaitaires, sont déterminants les blocs
+horaires pendant lesquels les enfants sont accueillis. On distingue les blocs
+horaires suivants:
+
 
-1. La contribution forfaitaire pour une offre à plein temps s'élève à 200 francs par
-place et par an.
-2. Une offre à plein temps correspond à une durée d'ouverture annuelle, d'au moins
-330 heures sur 30 jours. Pour les offres ayant des durées d'ouverture plus courtes,
-la contribution est réduite en proportion.
-3. Pour le calcul des contributions forfaitaires, sont déterminants les blocs horaires
-pendant lesquels les enfants sont accueillis. On distingue les blocs horaires
-suivants:
- Accueil du matin: avant le début de l'école
- Accueil de midi: repas compris
- Accueil de l'après-midi: après la fin de l'école
+Accueil du matin: avant le début de l'école
+
+
+
+Accueil de midi: repas compris
+
+
+
+Accueil de l'après-midi: après la fin de l'école
 
 Calcul de la subvention cantonale par place occupée
-
 1. Contribution forfaitaire par année (F):
-F = Nombre d'heures d'exploitation pour la période par année divisé par 330 heures
-(offre à plein temps). Le résultat, plafonné à 1, est multiplié par 200 francs.
-
+F = Nombre d'heures d'exploitation pour la période par année divisé par 330
+heures (offre à plein temps). Le résultat, plafonné à 1, est multiplié par
+Frs 200.-.
 2. Nombre de places si occupation à 100% (N):
-N = Places autorisées multipliées par le nombre de jours d'ouverture durant la période
-des vacances scolaires (max. 30 jours).
-
+N = Places autorisées multipliées par le nombre de jours d'ouverture durant
+la période des vacances scolaires (max. 30 jours).
 3. Nombre de places effectivement occupées (P):
-P = Total des places facturées en fonction des taux de fréquentation (20% pour le bloc
-du matin, 50% pour le bloc de midi, 30% pour le bloc de l'après-midi, 100% pour
-les 3 blocs horaires et 7 francs par heure) multipliées par le nombre de jours
-d'ouverture durant la période des vacances scolaires (max. 30 jours).
-
+P = Total des places facturées en fonction des taux de fréquentation (20%
+pour le bloc du matin, 50% pour le bloc de midi, 30% pour le bloc de
+l'après-midi, 100% pour les 3 blocs horaires et Frs 7.- par heure)
+multipliées par le nombre de jours d'ouverture durant la période des
+vacances scolaires (max. 30 jours).
 4. Taux d'occupation moyen sur une année (T):
 T = P/N
-
-5. Montant de la subvention forfaitaire allouée à la structure d'accueil parascolaire
-(SF):
+5. Montant de la subvention forfaitaire allouée à la structure d'accueil
+parascolaire (SF):
 SF = (T * nombre de places autorisées) * F.
 
 7
