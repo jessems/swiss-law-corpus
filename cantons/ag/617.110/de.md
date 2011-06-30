@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "617.110"
 title: "Dekret über den Finanzhaushalt der Gemeinden und der Gemeindeverbände"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/617.110/versions/657/show_as_json"
+version: "2011-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/617.110/versions/1074/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/850"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über den Finanzhaushalt der Gemeinden und der Gemeindeverbände
 
 (Finanzdekret)
 
-Vom 17.03.1981 (Stand 01.01.2009)
+Vom 17.03.1981 (Stand 01.07.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -219,7 +219,7 @@ beschliesst:
 - e) \* den Abschluss der für Behörden, Mitarbeitende und Gemeinde erforderlichen Versicherungen;
 - f) die Aufbewahrung und Archivierung der Voranschläge, Rechnungen, Belege, Bücher und andern Unterlagen des Haushaltes.
 
-<sup>3</sup> Gemeinderat und Finanzverwalterin oder Finanzverwalter bestätigen gemeinsam mit dem Jahresabschluss der Rechnung gegenüber der Finanzkommission, dass \*
+<sup>3</sup> Gemeinderat und Leiterin oder Leiter Finanzen bestätigen gemeinsam mit dem Jahresabschluss der Rechnung gegenüber der Finanzkommission, dass \*
 
 - a) alle buchungspflichtigen Geschäftsfälle in der vorliegenden Jahresrechnung erfasst sind;
 - b) sämtliche Vermögenswerte, Verpflichtungen, Guthaben und Schulden in der Bilanz berücksichtigt sind;
@@ -228,19 +228,19 @@ beschliesst:
 
 ###### § 27 Finanzkommission
 
-<sup>1</sup> Die Finanzkommission prüft mindestens jährlich einmal, ob die Wertschriften und Forderungsurkunden vorhanden, vorschriftsgemäss angelegt und aufbewahrt sind.
+<sup>1</sup> … \*
 
 <sup>2</sup> Der Gemeinderat kann die Durchführung unangemeldeter Revisionen bei jenen Personen, die Geld verwalten, der Finanzkommission übertragen.
 
 <sup>3</sup> Bei der Übergabe einer Verwaltung an einen neuen Amtsinhaber können Mitglieder der Finanzkommission beigezogen werden.
 
-<sup>4</sup> Vorbehalten bleibt die Delegation anderer Aufgaben an die Finanzkommission im Sinne von § 96 Abs. 2 des Gemeindegesetzes.
+<sup>4</sup> … \*
 
-###### § 28 Finanzverwalter
+###### § 28 Leiterin/Leiter Finanzen \*
 
-<sup>1</sup> Der Finanzverwalter ist für den richtigen und rechtzeitigen Vollzug der Ausgaben und Einnahmen, für die vorschriftsgemässe Führung des Finanzhaushaltes in allen Teilen, für die sichere Verwahrung der Gelder sowie für die rechtzeitige Ablage der Rechnungen, Kontrollen und Statistiken verantwortlich. Er ist der Gemeinde gegenüber für allen aus der Nichtbeachtung der ihm obliegenden Pflichten entstehenden Schaden haftbar.
+<sup>1</sup> Die Leiterin oder der Leiter Finanzen ist für den richtigen und rechtzeitigen Vollzug der Ausgaben und Einnahmen, für die vorschriftsgemässe Führung des Finanzhaushaltes in allen Teilen, für die sichere Verwahrung der Gelder sowie für die rechtzeitige Ablage der Rechnungen, Kontrollen und Statistiken verantwortlich. Sie beziehungsweise er ist der Gemeinde gegenüber für allen aus der Nichtbeachtung der ihr beziehungsweise ihm obliegenden Pflichten entstehenden Schaden haftbar. \*
 
-<sup>2</sup> Die Obliegenheiten des Finanzverwalters gelten auch für die Rechnungsführer von andern öffentlich-rechtlichen Körperschaften.
+<sup>2</sup> Die Obliegenheiten der Leiterin oder des Leiters Finanzen gelten auch für die Rechnungsführerinnen und Rechnungsführer von andern öffentlich-rechtlichen Körperschaften. \*
 
 # 6. Spezielle Bestimmungen für Gemeindeverbände
 
@@ -322,6 +322,12 @@ Bd. 10 S. 363
 | 20.05.2008 | 01.07.2008 | § 26 Abs. 2, lit. e) | geändert | 2008 S. 183 |
 | 20.05.2008 | 01.07.2008 | § 26 Abs. 3 | eingefügt | 2008 S. 183 |
 | 20.05.2008 | 01.07.2008 | § 33 | totalrevidiert | 2008 S. 183 |
+| 21.09.2010 | 01.07.2011 | § 26 Abs. 3 | geändert | 2011/3-13 |
+| 21.09.2010 | 01.07.2011 | § 27 Abs. 1 | aufgehoben | 2011/3-12 |
+| 21.09.2010 | 01.07.2011 | § 27 Abs. 4 | aufgehoben | 2011/3-12 |
+| 21.09.2010 | 01.07.2011 | § 28 | Titel geändert | 2011/3-13 |
+| 21.09.2010 | 01.07.2011 | § 28 Abs. 1 | geändert | 2011/3-13 |
+| 21.09.2010 | 01.07.2011 | § 28 Abs. 2 | geändert | 2011/3-13 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -344,6 +350,12 @@ Bd. 10 S. 363
 | § 26 Abs. 2, lit. d) | 20.05.2008 | 01.07.2008 | geändert | 2008 S. 183 |
 | § 26 Abs. 2, lit. e) | 20.05.2008 | 01.07.2008 | geändert | 2008 S. 183 |
 | § 26 Abs. 3 | 20.05.2008 | 01.07.2008 | eingefügt | 2008 S. 183 |
+| § 26 Abs. 3 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-13 |
+| § 27 Abs. 1 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-12 |
+| § 27 Abs. 4 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-12 |
+| § 28 | 21.09.2010 | 01.07.2011 | Titel geändert | 2011/3-13 |
+| § 28 Abs. 1 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-13 |
+| § 28 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-13 |
 | § 30 Abs. 4 | 11.12.2007 | 01.01.2009 | geändert | 2008 S. 394 |
 | § 33 | 20.05.2008 | 01.07.2008 | totalrevidiert | 2008 S. 183 |
 
