@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accord international sur les céréales de 1995"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20100701-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Texte original
 
 Accord international
 sur les céréales de 1995
-(Etat le 1er juillet 2010)
+(Etat le 1er juillet 2011)
 
 Préambule
 Les signataires du présent Accord,
@@ -37,7 +37,7 @@ la Convention relative à l’aide alimentaire de 1995,
 
 et que chacune de ces deux Conventions, ou l’une des deux, suivant qu’il conviendra, sera soumise, conformément à leurs procédures constitutionnelles ou institutionnelles, à la signature et à la ratification, l’acceptation ou l’approbation des gouvernements intéressés.
 
-RO 1996 2642; FF 1995 IV 1674
+RO 1996 2642
 1
 [RO 1949 1725, 1953 781, 1957 534], [RO 1959 666], [RO 1963 66, 1965 520,
 1966 1328, 1968 659], [RO 1968 663], [RO 1972 495, 1975 640 1837, 1976 1991,
@@ -881,26 +881,26 @@ qu’il le faut pour procéder à sa liquidation et il dispose alors des pouvoir
 les fonctions nécessaires à cette fin.
 5) Le Conseil notifie au dépositaire toute décision prise au titre du par. 2 ou du
 par. 3 du présent article.
-Art. 34
-
-Rapports entre le Préambule et la Convention
-
-La présente Convention comprend le Préambule de l’Accord international sur les
-céréales de 1995.
 
 6
 
 Prorogée jusqu’au 30 juin 2007 par la D du Conseil international des céréales des
 13/14 juin 2005 (RO 2005 2597), jusqu’au 30 juin 2009 par la D du Conseil
-international des céréales du 11 juin 2007 (RO 2007 3349) et jusqu'au 30 juin 2011 par la
-D du Conseil international des céréales du 8 juin 2009 (RO 2009 5385).
+international des céréales du 11 juin 2007 (RO 2007 3349), jusqu'au 30 juin 2011 par la D
+du Conseil international des céréales du 8 juin 2009 (RO 2009 5385) et jusqu’au 30 juin
+2013 par la D du Conseil international des céréales du 6 juin 2011 (RO 2011 3313).
 
 17
 
 0.916.111.311
+Art. 34
 
 Agriculture
 
+Rapports entre le Préambule et la Convention
+
+La présente Convention comprend le Préambule de l’Accord international sur les
+céréales de 1995.
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leur gouvernement,
 ont signé la présente Convention à la date qui figure en regard de leur signature.
 Etabli à Londres, le septième jour de décembre mille neuf cent quatre-vingt-quatorze, les textes de la présente Convention en langues anglaise, espagnole, française
@@ -2239,8 +2239,9 @@ Prorogée jusqu’au 30 juin 2007 par la D du Conseil international des céréal
 13/14 juin 2005 (RO 2005 2597), jusqu’au 30 juin 2008 par la D du Conseil
 international des céréales du 11 juin 2007 (RO 2007 3349), jusqu’au 30 juin 2009 par la D
 du Comité de l’aide alimentaire du 6 juin 2008 (RO 2008 3763), jusqu'au 30 juin 2010 par
-la D du Comité de l'aide alimentaire du 5 juin 2009 (RO 2009 5385) et jusqu'au 30 juin
-2011 par la D du Comité de l'aide alimentaire du 4 juin 2010 (RO 2010 3171).
+la D du Comité de l'aide alimentaire du 5 juin 2009 (RO 2009 5385), jusqu'au 30 juin
+2011 par la D du Comité de l'aide alimentaire du 4 juin 2010 (RO 2010 3171) et jusqu’au
+30 juin 2012 par la D du Comité de l’aide alimentaire du 18 mai 2011 (RO 2011 3313).
 
 39
 

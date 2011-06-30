@@ -4,17 +4,18 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accordo internazionale sui cereali del 1995"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20100701-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.916.111.311
 Traduzione1
+
+0.916.111.311
 
 Accordo internazionale sui cereali
 del 1995
-(Stato 1° luglio 2010)
+(Stato 1° luglio 2011)
 
 Preambolo
 I firmatari del presente Accordo,
@@ -43,7 +44,7 @@ RU 1996 2642; FF 1995 IV 1588
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-[[RU 1949 1656, 1953 611, 1957 553], [RU 1959 646], [RU 1963 71], [RU 1968 655],
+[RU 1949 1656, 1953 611, 1957 553], [RU 1959 646], [RU 1963 71], [RU 1968 655],
 [RU 1972 419]
 3
 [1987 1361]
@@ -889,8 +890,9 @@ poteri e esercita le funzioni necessarie a tale scopo.
 Prorogata fino al 30 giu. 2007 dalla Dec. del Consiglio internazionale dei cereali dei
 13/14 giu. 2005 (RU 2005 2597), fino al 30 giu. 2009 dalla Dec. del Consiglio
 internazionale dei cereali dell'11 giu. 2007 (RU 2007 3349), fino al 30 giu. 2011 dalla
-Dec. del Consiglio internazionale dei cereali dell'8 giu. 2009 (RU 2009 5385) e fino al 30
-giu. 2011 dalla Dec. del Comitato dell’aiuto alimentare del 4 giu. 2010 (RU 2010 3171).
+Dec. del Consiglio internazionale dei cereali dell'8 giu. 2009 (RU 2009 5385) e fino al
+30 giu. 2013 dalla Dec. del il Consiglio internazionale dei cereali del 6 giu. 2011 (RU
+2011 3313).
 
 17
 
@@ -2191,8 +2193,8 @@ Prorogata fino al 30 giu. 2007 dalla Dec. del Consiglio internazionale dei cerea
 internazionale dei cereali dell'11 giu. 2007 (RU 2007 3349), fino al 30 giu. 2009
 dalla Dec. del Comitato dell’aiuto alimentare del 6 giu. 2008 (RU 2008 3763), fino
 al 30 giu. 2010 dalla Dec. del Comitato dell’aiuto alimentare del 5 giu. 2009
-(RU 2009 5385) e fino al 30 giu. 2011 dalla Dec. del Comitato dell’aiuto alimentare del
-4 giu. 2010 (RU 2010 3171).
+(RU 2009 5385), fino al 30 giu. 2011 dalla Dec. del Comitato dell’aiuto alimentare del
+4 giu. 2010 (RU 2010 3171) e fino al 30 giu. 2012 dalla Dec. del il Consiglio internazionale dei cereali del 18 mag. 2011 (RU 2011 3313).
 
 Acc. internazionale sui cereali
 
