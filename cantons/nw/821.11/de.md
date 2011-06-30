@@ -3,15 +3,15 @@ jurisdiction: "NW"
 number: "821.11"
 title: "Vollzugsverordnung zum Landwirtschaftsgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/180868/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/180870/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32106"
 format: "pdf"
 ---
 
 821.11 Vollzugsverordnung zum Landwirtschaftsgesetz (Kantonale
 Landwirtschaftsverordnung, kLwV) 27
-vom 19. Februar 2002 27
+vom 19. Februar 2002 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 3, 3a 5, 7, 13, 17, 18 und 30 des
 Einführungsgesetzes vom 24. Oktober 2001 zum Bundesgesetz über die Landwirtschaft (Kantonales
@@ -31,10 +31,12 @@ Hochstammbäume 21
 
 § 1
 
-Grundsatz 21
+Grundsatz 30
 
-Der Kanton entrichtet für die Neu- oder Ersatzpflanzung eines Hochstammbaumes einen Beitrag von Fr. 250.– sofern
-mindestens drei Hochstammbäume im Zeitraum eines Beitragsjahres gepflanzt werden.
+Der Kanton entrichtet für die Neu- oder Ersatzpflanzungen eines Hochstammbaumes einen Beitrag von Fr. 200.–, sofern
+mindestens drei Hochstammbäume im Zeitraum eines Beitragsjahres gepflanzt werden. Je Beitragsjahr und
+Gesuchstellerin oder Gesuchsteller werden Neu- oder Ersatzpflanzungen von höchstens 15 Hochstammbäumen
+unterstützt.
 § 2
 
 Beitragsberechtigte Bäume 21
@@ -82,16 +84,13 @@ ein Situationsplan, auf dem die Pflanzstandorte eingetragen sind.
 
 § 5
 2.
+§ 6
 
 … 21
 Schutz von Fliessgewässern und Seen
-
-§ 6
-
 Grundsatz
 
 1 Der Kanton fördert zum Schutz von Fliessgewässern und Seen die Bewirtschaftung von ungedüngten Pufferstreifen
-
 als besonders umwelt- und standortgerechte Bewirtschaftungsmethode mit Beiträgen.
 2 Von der Beitragsberechtigung ausgeschlossen sind Flächen:
 
@@ -189,11 +188,11 @@ im Stall und Laufhof entsprechend dem Beratungskonzept zum Ressourcenprojekt zu 
 sich verpflichtet, die Ammoniakverluste aus der Tierhaltung mit einem dafür anerkannten Berechnungsmodell auf
 seinem Betrieb abzuschätzen.
 
+Förderung von Schleppschlauchverteilern 27
+1. Beiträge
+
 § 9c
 
-Förderung von Schleppschlauchverteilern 27
-
-1. Beiträge
 1 Der Beitrag für die mit Schleppschlauchverteilern begüllte landwirtschaftliche Nutzfläche beträgt Fr. 45.– je Hektare
 landwirtschaftliche Nutzfläche und Güllegabe.
 2 In der Talzone, voralpinen Hügelzone, Bergzone 1 und 2 werden höchstens vier Güllegaben je Jahr und in der
@@ -241,8 +240,8 @@ Förderung zusätzlicher Massnahmen 27
 1 Beiträge für zusätzliche bauliche Massnahmen im Stallbereich werden ausgerichtet, wenn diese wesentlich dazu
 beitragen, dass die Ammoniakverluste verringert werden.
 2 Die förderungswürdigen zusätzlichen Massnahmen legt das Amt für Landwirtschaft in Abstimmung mit den
-
 Empfehlungen der überkantonalen Begleitgruppe zum Ressourcenprojekt 28 fest.
+
 § 9g
 
 2. Beiträge
@@ -258,14 +257,13 @@ ausgerichtet.
 1 Als anrechenbare Kosten gelten nur jene Kosten, die in unmittelbarem Zusammenhang mit den Massnahmen zur
 Verringerung der Ammoniakverluste stehen.
 2 Das Amt für Landwirtschaft legt in Abstimmung mit den Empfehlungen der überkantonalen Begleitgruppe zum
-Ressourcenprojekt 28 die anrechenbaren Kosten fest.
 
+Ressourcenprojekt 28 die anrechenbaren Kosten fest.
 § 9i
 
 Kontrollen
 
 1 Das Einhalten dieser Ausführungsbestimmungen wird, soweit möglich, zusammen mit den öffentlich-rechtlichen
-
 Kontrollen zum Bezuge der Direktzahlungen gemäss Direktzahlungsverordnung 3 kontrolliert.
 2 Zusätzlich werden stichprobenweise weitere Betriebe überprüft.
 
@@ -276,9 +274,10 @@ Beitragsgesuche
 
 1 Das Gesuch für Beiträge gemäss § 9c ist bis spätestens 15. März des ersten Beitragsjahrs beim Amt für
 Landwirtschaft einzureichen.
-2 Das Gesuch für Beiträge gemäss § 9g kann in Abhängigkeit der baulichen Massnahmen laufend beim Amt für
 
+2 Das Gesuch für Beiträge gemäss § 9g kann in Abhängigkeit der baulichen Massnahmen laufend beim Amt für
 Landwirtschaft eingereicht werden.
+
 § 9k
 
 2. Unterlagen
@@ -361,8 +360,8 @@ Direktzahlungsverordnung 3 erfüllen und von einem direktzahlungsberechtigten Be
 Beitragshöhe
 
 Der Beitrag für die standortgerechte Bewirtschaftung von Mäh- und Streuwiesen in Steillagen gemäss Art. 7
-Landwirtschaftsgesetz 2 beträgt Fr. 160.– je Hektare landwirtschaftlicher Nutzfläche und Jahr.
 
+Landwirtschaftsgesetz 2 beträgt Fr. 160.– je Hektare landwirtschaftlicher Nutzfläche und Jahr.
 § 18
 
 Beitragsausschluss
@@ -850,3 +849,7 @@ http://www.nw.ch/de/verwaltung/aemter/welcome.php?amt_id=224&page=5&action=downl
 29
 
 http://www.nw.ch/de/verwaltung/aemter/welcome.php?amt_id=224&page=5&action=download&id=3171
+
+30
+
+Fassung gemäss Regierungsratsbeschluss vom 20. September 2011, A 2011, 1251; in Kraft seit 1. Juli 2011
