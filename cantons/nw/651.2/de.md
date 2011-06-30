@@ -3,462 +3,275 @@ jurisdiction: "NW"
 number: "651.2"
 title: "Vereinbarung über ein Verkehrssicherheitszentrum der Kantone Obwalden und Nidwalden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/64835/de"
+version: "2011-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/651.2/versions/786/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12504"
-format: "pdf"
+format: "lexwork"
 ---
 
-651.2 Vereinbarung über ein Verkehrssicherheitszentrum der Kantone Obwalden und
-Nidwalden (Vereinbarung VSZ)
-vom 29. Januar 2002 1
+651.2
+
+Vereinbarung<br>über ein Verkehrssicherheitszentrum der Kantone Obwalden und Nidwalden
+
+(Vereinbarung VSZ)
+
+vom 29.01.2002 (Stand 01.07.2011)
+
 Die Kantone Obwalden und Nidwalden
+
 vereinbaren:
-I.
 
-ORGANISATIONSFORM, AUFGABEN UND BETRIEBSMITTEL
+# 1 Organisationsform, Aufgaben und Betriebsmittel
 
-Art. 1
+###### Art. 1 Name, Rechtsnatur, Sitz
 
-Name, Rechtsnatur, Sitz
+<sup>1</sup> Die Kantone Obwalden und Nidwalden errichten unter dem Namen «Verkehrssicherheitszentrum Obwalden / Nidwalden (VSZ)» eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und Sitz in Stans.
 
-Die Kantone Obwalden und Nidwalden errichten unter dem Namen "Verkehrssicherheitszentrum Obwalden / Nidwalden
-(VSZ)" eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und Sitz in Stans.
-Art. 2
+###### Art. 2 Zweck und Aufgaben
 
-Zweck und Aufgaben
+<sup>1</sup> Das VSZ erfüllt die Aufgaben, die ihm durch die Gesetzgebung über den Strassenverkehr und die Schifffahrt durch die Vereinbarungskantone übertragen werden. Dies sind insbesondere:
 
-1 Das VSZ erfüllt die Aufgaben, die ihm durch die Gesetzgebung über den Strassenverkehr und die Schifffahrt durch
-die Vereinbarungskantone übertragen werden. Dies sind insbesondere:
+- a) der Vollzug im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr und zur Schifffahrt;
+- b) der Entzug von Lernfahr- und Führerausweisen sowie von Fahrlehrerbewilligungen mit Einschluss der Androhung des Entzuges (Verwarnung);
+- c) die Erhebung der Fahrzeug- und der Schiffsteuer.
 
-a)
+<sup>2</sup> Es kann von den Regierungen der Vereinbarungskantone mit weiteren Aufgaben betraut werden.
 
-der Vollzug im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr und zur Schifffahrt;
+###### Art. 3 Unternehmerische Tätigkeit
 
-b)
+<sup>1</sup> Das VSZ ist in seiner unternehmerischen Tätigkeit frei, soweit diese mit den Aufgaben nach dieser Vereinbarung in Zusammenhang stehen.
 
-der Entzug von Lernfahr- und Führerausweisen sowie von Fahrlehrerbewilligungen mit Einschluss der Androhung
-des Entzuges (Verwarnung);
+<sup>2</sup> Das VSZ kann namentlich:
 
-c)
+- a) nichthoheitliche Dienstleistungen für Dritte erbringen;
+- b) mit andern Leistungserbringern zusammenarbeiten oder gemeinsame Dienstleistungsbetriebe führen;
+- c) sich an Unternehmen beteiligen.
 
-die Erhebung der Fahrzeug- und der Schiffsteuer.
-2 Es kann von den Regierungen der Vereinbarungskantone mit weiteren Aufgaben betraut werden.
+###### Art. 4 Betriebsmittel
 
-Art. 3
+<sup>1</sup> Die Vereinbarungskantone stellen dem VSZ für die Betriebsaufnahme ein Dotationskapital von je Fr. 500'000.– zur Verfügung, das vom VSZ mit 5.5 Prozent zu verzinsen ist.
 
-Unternehmerische Tätigkeit
+<sup>2</sup> … \*
 
-1 Das VSZ ist in seiner unternehmerischen Tätigkeit frei, soweit diese mit den Aufgaben nach dieser Vereinbarung in
-Zusammenhang stehen.
-2 Das VSZ kann namentlich:
+<sup>3</sup> Die Vereinbarungskantone können dem VSZ Darlehen gewähren, die zu marktüblichen Konditionen zu verzinsen sind.
 
-a)
+# 2 Organe und Zuständigkeiten der Vereinbarungskantone
 
-nichthoheitliche Dienstleistungen für Dritte erbringen;
+###### Art. 5 Interparlamentarische Geschäftsprüfungskommission
 
-b)
+<sup>1</sup> Jeder Vereinbarungskanton kann in die interparlamentarische Geschäftsprüfungskommission zwei Mitglieder aus seinem Kantonsparlament abordnen.
 
-mit andern Leistungserbringern zusammenarbeiten oder gemeinsame Dienstleistungsbetriebe führen;
+<sup>2</sup> Die Kommission konstituiert sich selbst.
 
-c)
+Sie erfüllt ihre Aufgaben, indem sie:
 
-sich an Unternehmen beteiligen.
+- a) vor der Genehmigung durch die Regierungen der Vereinbarungskantone Stellung zum Geschäftsbericht, zur Jahresrechnung und zum Revisionsbericht nimmt;
+- b) die Kantonsparlamente der Vereinbarungskantone im Rahmen der Geschäftsprüfung über die Ausführung der Aufgaben informiert;
+- c) sich vom Verwaltungsrat über die Tätigkeit des VSZ informieren lässt.
 
-Art. 4
+###### Art. 6 Regierungen der Vereinbarungskantone
 
-Betriebsmittel
+<sup>1</sup> Die Regierungen der Vereinbarungskantone:
 
-1 Die Vereinbarungskantone stellen dem VSZ für die Betriebsaufnahme ein Dotationskapital von je Fr. 500 000.– zur
-Verfügung, das vom VSZ mit 5.5 Prozent zu verzinsen ist.
-2… 4
-3 Die Vereinbarungskantone können dem VSZ Darlehen gewähren, die zu marktüblichen Konditionen zu verzinsen
-sind.
+- a) wählen auf eine Amtsdauer von vier Jahren die Mitglieder des Verwaltungsrates;
+- b) bestimmen die Revisionsstelle;
+- c) genehmigen den Gebührentarif;
+- d) genehmigen jährlich den Geschäftsbericht und gestützt auf den Revisionsbericht die Jahresrechnung des VSZ.
 
-II.
+# 3 Organe und Zuständigkeiten des VSZ
 
-ORGANE UND ZUSTÄNDIGKEITEN DER VEREINBARUNGSKANTONE
+###### Art. 7 Organe
 
-Art. 5
+<sup>1</sup> Die Organe des VSZ sind:
 
-Interparlamentarische Geschäftsprüfungskommission
+- a) der Verwaltungsrat;
+- b) die Geschäftsleitung;
+- c) die Revisionsstelle.
 
-1 Jeder Vereinbarungskanton kann in die interparlamentarische Geschäftsprüfungskommission zwei Mitglieder aus
-seinem Kantonsparlament abordnen.
-2 Die Kommission konstituiert sich selbst.
-3 Sie erfüllt ihre Aufgaben, indem sie:
+###### Art. 8 Verwaltungsrat 1. Zusammensetzung
 
-a)
+<sup>1</sup> Der aus fünf Mitgliedern bestehende Verwaltungsrat wird auf eine Amtsdauer von vier Jahren gewählt und besteht aus:
 
-vor der Genehmigung durch die Regierungen der Vereinbarungskantone Stellung zum Geschäftsbericht, zur
-Jahresrechnung und zum Revisionsbericht nimmt;
+- a) je zwei von den beiden Regierungen bezeichneten Mitgliedern;
+- b) einer von den beiden Regierungen auf Antrag der vier Mitglieder gemeinsam bezeichneten Präsidentin oder eines Präsidenten.
 
-b)
+<sup>2</sup> Der Verwaltungsrat gibt sich eine Geschäftsordnung und regelt darin insbesondere die Beschlussfassung, die Zeichnungsberechtigung sowie die Entschädigung seiner Mitglieder.
 
-die Kantonsparlamente der Vereinbarungskantone im Rahmen der Geschäftsprüfung über die Ausführung der
-Aufgaben informiert;
+<sup>3</sup> Die Geschäftsleiterin oder der Geschäftsleiter des VSZ hat beratende Stimme und Antragsrecht. Das Sekretariat wird vom VSZ geführt.
 
-c)
+###### Art. 9 2. Aufgaben
 
-sich vom Verwaltungsrat über die Tätigkeit des VSZ informieren lässt.
+<sup>1</sup> Der Verwaltungsrat:
 
-Art. 6
+- a) ist für die Organisation und den Betrieb des VSZ verantwortlich und erlässt die erforderlichen Reglemente;
+- b) führt die direkte Aufsicht über die Geschäftsleitung;
+- c) erstellt den Geschäftsbericht sowie die Jahresrechnung und behandelt den Revisionsbericht;
+- d) informiert die interparlamentarische Geschäftsprüfungskommission und die Regierungen der Vereinbarungskantone jährlich über die Ausführung der Aufgaben sowie den Bericht der Revisionsstelle;
+- e) bezeichnet die Geschäftsleitung;
+- f) regelt die Unterschriftsberechtigung;
+- g) beschliesst über die unternehmerischen Tätigkeiten gemäss Art. 3;
+- h) schliesst die Leistungsvereinbarung mit der Geschäftsleitung ab und legt das Globalbudget fest;
+- i) erlässt unter Vorbehalt der Genehmigung durch die Regierungen einen Gebührentarif für die hoheitlichen Tätigkeiten;
+- k) erlässt die Vorschriften für das Personal gemäss Art. 16.
 
-Regierungen der Vereinbarungskantone
+###### Art. 10 Geschäftsleitung
 
-Die Regierungen der Vereinbarungskantone:
-a)
+<sup>1</sup> Die Geschäftsleitung erfüllt ihre Aufgaben, indem sie namentlich:
 
-wählen auf eine Amtsdauer von vier Jahren die Mitglieder des Verwaltungsrates;
+- a) für die Geschäftsführung verantwortlich ist;
+- b) die Leistungsvereinbarung, das Globalbudget und den Finanzplan vorbereitet und umsetzt sowie deren Einhaltung verantwortet;
+- c) für das Controlling und das Berichtswesen sorgt;
+- d) die Qualität der zu erbringenden Leistungen sicherstellt;
+- e) die öffentlich-rechtlichen Anstellungsverträge mit den Mitarbeiterinnen und Mitarbeitern abschliesst;
+- f) dem Verwaltungsrat Rechenschaft ablegt;
+- g) die Geschäfte des Verwaltungsrats vorbereitet.
 
-b)
+<sup>2</sup> Der Geschäftsleitung stehen im Übrigen alle Befugnisse zu, die nicht einem anderen Organ zugewiesen sind. Ihr zustehende Befugnisse kann sie weiter delegieren.
 
-bestimmen die Revisionsstelle;
+###### Art. 11 Revisionsstelle
 
-c)
+<sup>1</sup> Die Revisionsstelle prüft jährlich die Rechnung nach den gesetzlichen Vorschriften und anerkannten Revisionsgrundsätzen sowie die Ordnungsmässigkeit der Leistungs- und Wirkungsdaten.
 
-genehmigen den Gebührentarif;
+<sup>2</sup> Sie erstattet dem Verwaltungsrat Bericht und Antrag.
 
-d)
+###### Art. 12 \* Verwaltungsverfahren und Rechtsmittel
 
-genehmigen jährlich den Geschäftsbericht und gestützt auf den Revisionsbericht die Jahresrechnung des VSZ.
+<sup>1</sup> Das Verwaltungsverfahren und das Einspracheverfahren beim VSZ wie auch die Zuständigkeit des Verwaltungsgerichts richten sich nach den Vorschriften des Rechts:
 
-III.
+- a. des Standortkantons bei Entscheiden betreffend und im Zusammenhang mit einem Fahrzeug oder Schiff, einschliesslich der Steuern;
+- b. des Wohnsitzkantons bei Entscheiden betreffend Administrativmassnahmen sowie die Zulassung von Personen zum Strassenverkehr und zur Schifffahrt, einschliesslich Fahrlehrerbewilligungen;
+- c. des Kantons in welchem ein Sachverhalt gemeldet oder festgestellt wird, bei Entscheiden betreffend Fahrzeuge mit einer Zulassung ausserhalb der Kantone Obwalden und Nidwalden sowie bei allen übrigen Entscheiden.
 
-ORGANE UND ZUSTÄNDIGKEITEN DES VSZ
+<sup>2</sup> Gegen Verfügungen und Entscheide des VSZ kann binnen 20 Tagen nach erfolgter Zustellung schriftlich und begründet beim VSZ Einsprache erhoben werden.
 
-Art. 7
+<sup>3</sup> Einspracheentscheide des VSZ können binnen 20 Tagen nach erfolgter Zustellung schriftlich und begründet mit Beschwerde beim jeweiligen Verwaltungsgericht angefochten werden.
 
-Organe
+<sup>4</sup> Vorbehalten bleibt der Weiterzug an bundesrechtliche Instanzen.
 
-Die Organe des VSZ sind:
-a)
+# 4 Betrieb und Personal des VSZ
 
-der Verwaltungsrat;
+###### Art. 13 Betriebsführung und Organisation
 
-b)
+<sup>1</sup> Das VSZ ist in seiner Betriebsführung und Organisation im Rahmen dieser Vereinbarung selbstständig.
 
-die Geschäftsleitung;
+<sup>2</sup> Das VSZ ist unter Wahrung einer ständigen Qualitätssicherung nach betriebswirtschaftlichen Grundsätzen zu führen. Dabei ist der Wirksamkeit, Zweckmässigkeit und Wirtschaftlichkeit des Handelns Rechnung zu tragen.
 
-c)
+###### Art. 14 Datenschutz und ‑sicherheit
 
-die Revisionsstelle.
+<sup>1</sup> Das VSZ stellt durch organisatorische und technische Massnahmen sicher, dass die Datenschutzbestimmungen des Bundes und der Vereinbarungskantone eingehalten werden und die Datensicherheit jederzeit gewährleistet ist.
 
-Art. 8
+###### Art. 15 Amtsgeheimnis
 
-Verwaltungsrat
-1. Zusammensetzung
+<sup>1</sup> Sämtliche Mitarbeiterinnen und Mitarbeiter des VSZ sowie beigezogene Hilfspersonen unterstehen dem Amtsgeheimnis nach den Vorschriften des Gesetzes über das öffentliche Arbeitsverhältnis (Personalgesetz)[^1] des Kantons Nidwalden.
 
-1 Der aus fünf Mitgliedern bestehende Verwaltungsrat wird auf eine Amtsdauer von vier Jahren gewählt und besteht
-aus:
+###### Art. 16 Personal
 
-a)
+<sup>1</sup> Das VSZ stellt sein Personal nach den Vorschriften der Gesetzgebung des Kantons Nidwalden öffentlich-rechtlich an. Der Verwaltungsrat nimmt die Aufgaben und Befugnisse wahr, welche die Personalgesetzgebung dem Landrat und dem Regierungsrat einräumt.
 
-je zwei von den beiden Regierungen bezeichneten Mitgliedern;
+<sup>2</sup> Über Streitigkeiten entscheidet das Verwaltungsgericht des Kantons Nidwalden.
 
-b)
+###### Art. 17 Haftung
 
-einer von den beiden Regierungen auf Antrag der vier Mitglieder gemeinsam bezeichneten Präsidentin oder eines
-Präsidenten.
+<sup>1</sup> Für Dritten zugefügten Schaden haftet ausschliesslich das VSZ. Die Haftung des VSZ sowie seiner Organe und des Personals richten sich nach den Vorschriften der Gesetzgebung des Kantons Nidwalden.
 
-2 Der Verwaltungsrat gibt sich eine Geschäftsordnung und regelt darin insbesondere die Beschlussfassung, die
-Zeichnungsberechtigung sowie die Entschädigung seiner Mitglieder.
-3 Die Geschäftsleiterin oder der Geschäftsleiter des VSZ hat beratende Stimme und Antragsrecht. Das Sekretariat wird
-vom VSZ geführt.
+# 5 Finanzhaushalt
 
-Art. 9
+###### Art. 18 Rechnungslegung
 
-2. Aufgaben
+<sup>1</sup> Das VSZ führt eine Bilanz und Erfolgsrechnung sowie eine Kosten- und Leistungsrechnung, die einen Erfolgsausweis nach Abnehmergruppen und/oder Dienstleistungsgruppen ermöglicht. \*
 
-Der Verwaltungsrat:
-a)
+<sup>2</sup> Das VSZ befolgt die Grundsätze ordnungsgemässer Rechnungslegung und nimmt Abschreibungen und Wertberichtigungen nach kaufmännischen Grundsätzen vor.
 
-ist für die Organisation und den Betrieb des VSZ verantwortlich und erlässt die erforderlichen Reglemente;
+###### Art. 19 \* Reservenbildung und Gewinnverwendung
 
-b)
+<sup>1</sup> Das nach Abzug von zusätzlichen Abschreibungen auf dem Anlagevermögen sowie Rückvergütungen ermittelte Jahresergebnis wird verwendet für:
 
-führt die direkte Aufsicht über die Geschäftsleitung;
+- a) die Bildung allgemeiner Reserven zur Deckung allfälliger Verluste bis zur Erreichung des Betrags, der 30 Prozent des Dotationskapitals entspricht,
+- b) die Bildung freier Reserven,
+- c) einen allfälligen Gewinnvortrag auf das nächste Rechnungsjahr.
 
-c)
+<sup>2</sup> Die freien Reserven können eingesetzt werden:
 
-erstellt den Geschäftsbericht sowie die Jahresrechnung und behandelt den Revisionsbericht;
+- a) zur Finanzierung von Aktivitäten im Rahmen der Erfüllung und Verbesserung des Leistungsauftrags gemäss Art. 2 dieser Vereinbarung,
+- b) für Ausschüttungen von je zur Hälfte an die Vereinbarungskantone, sofern die allgemeinen und freien Reserven zusammen 50 Prozent des Dotationskapitals übersteigen.
 
-d)
+###### Art. 19a \* Entgelte für Dienstleistungen
 
-informiert die interparlamentarische Geschäftsprüfungskommission und die Regierungen der
-Vereinbarungskantone jährlich über die Ausführung der Aufgaben sowie den Bericht der Revisionsstelle;
+<sup>1</sup> Für Dienstleistungen werden Marktpreise verlangt, die in der Regel kostendeckend sein müssen und einen angemessenen Gewinn ermöglichen.
 
-e)
+###### Art. 20 \* Gebühren für hoheitliche Tätigkeiten
 
-bezeichnet die Geschäftsleitung;
+<sup>1</sup> Das VSZ erhebt für den Vollzug der Strassenverkehrs- und Schifffahrtsgesetzgebung sowie für die weiteren ihm übertragenen Aufgaben kostendeckende Gebühren.
 
-f)
+<sup>2</sup> Entstehen aus der Übertragung einer Aufgabe Kosten, deren Deckung mit Gebühren aus Gründen der Rechtsgleichheit und Äquivalenz nicht angezeigt ist, können diese vom übertragenden Kanton übernommen werden.
 
-regelt die Unterschriftsberechtigung;
+<sup>3</sup> Der Regierungsrat des übertragenden Kantons entscheidet im Einvernehmen mit dem andern Vereinbarungskanton über die Kostenübernahme. Er regelt mit dem VSZ insbesondere die Abgeltungshöhe und die Voraussetzungen für die Kostenübernahme.
 
-g)
+###### Art. 21 Entschädigung für Erhebung der Steuern
 
-beschliesst über die unternehmerischen Tätigkeiten gemäss Art. 3;
+<sup>1</sup> Das VSZ wird von den Vereinbarungskantonen für die Veranlagung und den Bezug der Verkehrssteuern voll entschädigt.
 
-h)
+<sup>2</sup> Die Regierungen legen nach Anhörung des VSZ das Entschädigungsmodell und die Faktoren fest.
 
-schliesst die Leistungsvereinbarung mit der Geschäftsleitung ab und legt das Globalbudget fest;
+###### Art. 22 Entgelte für nichthoheitliche Dienstleistungen
 
-i)
+<sup>1</sup> Für Dienstleistungen an die Vereinbarungskantone sowie an Dritte werden Marktpreise verlangt. Die Gesamtheit der nichthoheitlichen Dienstleistungen muss kostendeckend sein.
 
-erlässt unter Vorbehalt der Genehmigung durch die Regierungen einen Gebührentarif für die hoheitlichen
-Tätigkeiten;
+###### Art. 23 Steuerfreiheit
 
-k)
+<sup>1</sup> Das VSZ ist für seine Verrichtungen zur Erfüllung der Verwaltungsaufträge der beiden Vereinbarungskantone von allen Kantons- und Gemeindesteuern befreit.
 
-erlässt die Vorschriften für das Personal gemäss Art. 16.
+# 6 Übergangs- und Schlussbestimmungen
 
-Art. 10
+###### Art. 24 Dauer und Kündigung
 
-Geschäftsleitung
+<sup>1</sup> Die Vereinbarung gilt auf unbeschränkte Dauer.
 
-1 Die Geschäftsleitung erfüllt ihre Aufgaben, indem sie namentlich:
+<sup>2</sup> Die Regierungen der Vereinbarungskantone können unter Einhaltung einer zweijährigen Kündigungsfrist auf ein Jahresende kündigen, erstmals auf den 31. Dezember 2008.
 
-a)
+###### Art. 25 Auflösung
 
-für die Geschäftsführung verantwortlich ist;
+<sup>1</sup> Bei Auflösung der Vereinbarung werden Aktiven und Passiven zu gleichen Teilen unter den Vereinbarungskantonen aufgeteilt.
 
-b)
+<sup>2</sup> Jeder Kanton haftet solidarisch für die während seiner Mitgliedschaft eingegangenen Verpflichtungen des VSZ.
 
-die Leistungsvereinbarung, das Globalbudget und den Finanzplan vorbereitet und umsetzt sowie deren Einhaltung
-verantwortet;
+###### Art. 26 Streitigkeiten
 
-c)
+<sup>1</sup> Streitigkeiten, die sich zwischen den Kantonen aus dieser Vereinbarung ergeben, entscheidet ein Schiedsgericht. Es besteht aus fünf Mitgliedern. Beide Parteien bestimmen je zwei Vertreterinnen oder Vertreter, die eine Präsidentin oder einen Präsidenten bestimmen. Können sie sich nicht einigen, bestimmt die Präsidentin oder der Präsident der Staatsrechtlichen Kammer des Bundesgerichts das Präsidium des Schiedsgerichts. Das Verfahren richtet sich nach dem Zivilprozessrecht des Kantons Nidwalden[^2].
 
-für das Controlling und das Berichtswesen sorgt;
+###### Art. 27 \* …
 
-d)
+###### Art. 28 Inkrafttreten
 
-die Qualität der zu erbringenden Leistungen sicherstellt;
+<sup>1</sup> Diese Vereinbarung tritt nach Zustimmung der verfassungsmässig zuständigen Organe auf den 1. Juli 2002 in Kraft.
 
-e)
+A 2002, 829, 831, 1311
 
-die öffentlich-rechtlichen Anstellungsverträge mit den Mitarbeiterinnen und Mitarbeitern abschliesst;
+# Änderungstabelle - Nach Beschluss
 
-f)
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.01.2002 | 01.07.2002 | Erlass | Erstfassung | A 2002, 829, 831, 1311 |
+| 27.11.2007 | 01.01.2007 | Art. 4 Abs. 2 | aufgehoben | A 2007, 2004 |
+| 27.11.2007 | 01.01.2007 | Art. 18 Abs. 1 | geändert | A 2007, 2004 |
+| 27.11.2007 | 01.01.2007 | Art. 19 | totalrevidiert | A 2007, 2004 |
+| 27.11.2007 | 01.01.2007 | Art. 19a | eingefügt | A 2007, 2004 |
+| 27.11.2007 | 01.01.2007 | Art. 27 | aufgehoben | A 2007, 2004 |
+| 08.02.2011 | 01.01.2011 | Art. 12 | totalrevidiert | A 2011, 287 |
+| 07.06.2011 | 01.07.2011 | Art. 20 | totalrevidiert | A 2011, 978 |
 
-dem Verwaltungsrat Rechenschaft ablegt;
+# Änderungstabelle - Nach Artikel
 
-g)
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.01.2002 | 01.07.2002 | Erstfassung | A 2002, 829, 831, 1311 |
+| Art. 4 Abs. 2 | 27.11.2007 | 01.01.2007 | aufgehoben | A 2007, 2004 |
+| Art. 12 | 08.02.2011 | 01.01.2011 | totalrevidiert | A 2011, 287 |
+| Art. 18 Abs. 1 | 27.11.2007 | 01.01.2007 | geändert | A 2007, 2004 |
+| Art. 19 | 27.11.2007 | 01.01.2007 | totalrevidiert | A 2007, 2004 |
+| Art. 19a | 27.11.2007 | 01.01.2007 | eingefügt | A 2007, 2004 |
+| Art. 20 | 07.06.2011 | 01.07.2011 | totalrevidiert | A 2011, 978 |
+| Art. 27 | 27.11.2007 | 01.01.2007 | aufgehoben | A 2007, 2004 |
 
-die Geschäfte des Verwaltungsrats vorbereitet.
-
-2 Der Geschäftsleitung stehen im Übrigen alle Befugnisse zu, die nicht einem anderen Organ zugewiesen sind. Ihr
-zustehende Befugnisse kann sie weiter delegieren.
-
-Art. 11
-
-Revisionsstelle
-
-1 Die Revisionsstelle prüft jährlich die Rechnung nach den gesetzlichen Vorschriften und anerkannten
-Revisionsgrundsätzen sowie die Ordnungsmässigkeit der Leistungs- und Wirkungsdaten.
-2 Sie erstattet dem Verwaltungsrat Bericht und Antrag.
-
-Art. 12
-
-Verwaltungsverfahren und Rechtsmittel 5
-
-1 Das Verwaltungsverfahren und das Einspracheverfahren beim VSZ wie auch die Zuständigkeit des
-Verwaltungsgerichts richten sich nach den Vorschriften des Rechts:
-
-a.
-
-des Standortkantons bei Entscheiden betreffend und im Zusammenhang mit einem Fahrzeug oder Schiff,
-einschliesslich der Steuern;
-
-b.
-
-des Wohnsitzkantons bei Entscheiden betreffend Administrativmassnahmen sowie die Zulassung von Personen
-zum Strassenverkehr und zur Schifffahrt, einschliesslich Fahrlehrerbewilligungen;
-
-c.
-
-des Kantons in welchem ein Sachverhalt gemeldet oder festgestellt wird, bei Entscheiden betreffend Fahrzeuge mit
-einer Zulassung ausserhalb der Kantone Obwalden und Nidwalden sowie bei allen übrigen Entscheiden.
-
-2 Gegen Verfügungen und Entscheide des VSZ kann binnen 20 Tagen nach erfolgter Zustellung schriftlich und
-begründet beim VSZ Einsprache erhoben werden.
-3 Einspracheentscheide des VSZ können binnen 20 Tagen nach erfolgter Zustellung schriftlich und begründet mit
-Beschwerde beim jeweiligen Verwaltungsgericht angefochten werden.
-4 Vorbehalten bleibt der Weiterzug an bundesrechtliche Instanzen.
-
-IV.
-
-BETRIEB UND PERSONAL DES VSZ
-
-Art. 13
-
-Betriebsführung und Organisation
-
-1 Das VSZ ist in seiner Betriebsführung und Organisation im Rahmen dieser Vereinbarung selbstständig.
-2 Das VSZ ist unter Wahrung einer ständigen Qualitätssicherung nach betriebswirtschaftlichen Grundsätzen zu führen.
-Dabei ist der Wirksamkeit, Zweckmässigkeit und Wirtschaftlichkeit des Handelns Rechnung zu tragen.
-
-Art. 14
-
-Datenschutz und -sicherheit
-
-Das VSZ stellt durch organisatorische und technische Massnahmen sicher, dass die Datenschutzbestimmungen des
-Bundes und der Vereinbarungskantone eingehalten werden und die Datensicherheit jederzeit gewährleistet ist.
-Art. 15
-
-Amtsgeheimnis
-
-Sämtliche Mitarbeiterinnen und Mitarbeiter des VSZ sowie beigezogene Hilfspersonen unterstehen dem Amtsgeheimnis
-nach den Vorschriften des Gesetzes über das öffentliche Arbeitsverhältnis (Personalgesetz) 2 des Kantons Nidwalden.
-Art. 16
-
-Personal
-
-1 Das VSZ stellt sein Personal nach den Vorschriften der Gesetzgebung des Kantons Nidwalden öffentlich-rechtlich
-an. Der Verwaltungsrat nimmt die Aufgaben und Befugnisse wahr, welche die Personalgesetzgebung dem Landrat und
-dem Regierungsrat einräumt.
-2 Über Streitigkeiten entscheidet das Verwaltungsgericht des Kantons Nidwalden.
-
-Art. 17
-
-Haftung
-
-Für Dritten zugefügten Schaden haftet ausschliesslich das VSZ. Die Haftung des VSZ sowie seiner Organe und des
-Personals richten sich nach den Vorschriften der Gesetzgebung des Kantons Nidwalden.
-V.
-
-FINANZHAUSHALT
-
-Art. 18
-
-Rechnungslegung
-
-1 Das VSZ führt eine Bilanz und Erfolgsrechnung sowie eine Kosten- und Leistungsrechnung, die einen
-
-Erfolgsausweis nach Abnehmergruppen und/oder Dienstleistungsgruppen ermöglicht. 4
-2 Das VSZ befolgt die Grundsätze ordnungsgemässer Rechnungslegung und nimmt Abschreibungen und
-Wertberichtigungen nach kaufmännischen Grundsätzen vor.
-
-Art. 19
-
-Reservenbildung und Gewinnverwendung 4
-
-1 Das nach Abzug von zusätzlichen Abschreibungen auf dem Anlagevermögen sowie Rückvergütungen ermittelte
-Jahresergebnis wird verwendet für:
-
-a)
-
-die Bildung allgemeiner Reserven zur Deckung allfälliger Verluste bis zur Erreichung des Betrags, der 30 Prozent
-des Dotationskapitals entspricht,
-
-b)
-
-die Bildung freier Reserven,
-
-c)
-
-einen allfälligen Gewinnvortrag auf das nächste Rechnungsjahr.
-2 Die freien Reserven können eingesetzt werden:
-
-a)
-
-zur Finanzierung von Aktivitäten im Rahmen der Erfüllung und Verbesserung des Leistungsauftrags gemäss Art. 2
-dieser Vereinbarung,
-
-b)
-
-für Ausschüttungen von je zur Hälfte an die Vereinbarungskantone, sofern die allgemeinen und freien Reserven
-zusammen 50 Prozent des Dotationskapitals übersteigen.
-
-Art. 19a
-
-Entgelte für Dienstleistungen 4
-
-1 Für Dienstleistungen werden Marktpreise verlangt, die in der Regel kostendeckend sein müssen und einen
-angemessenen Gewinn ermöglichen.
-
-Art. 20
-
-Gebühren für hoheitliche Tätigkeiten
-
-Das VSZ erhebt für den Vollzug der Strassenverkehr- und Schifffahrtsgesetzgebung sowie für die weiteren ihm
-übertragenen Aufgaben kostendeckende Gebühren.
-Art. 21
-
-Entschädigung für Erhebung der Steuern
-
-1 Das VSZ wird von den Vereinbarungskantonen für die Veranlagung und den Bezug der Verkehrssteuern voll
-entschädigt.
-2 Die Regierungen legen nach Anhörung des VSZ das Entschädigungsmodell und die Faktoren fest.
-
-Art. 22
-
-Entgelte für nichthoheitliche Dienstleistungen
-
-Für Dienstleistungen an die Vereinbarungskantone sowie an Dritte werden Marktpreise verlangt. Die Gesamtheit der
-nichthoheitlichen Dienstleistungen muss kostendeckend sein.
-Art. 23
-
-Steuerfreiheit
-
-Das VSZ ist für seine Verrichtungen zur Erfüllung der Verwaltungsaufträge der beiden Vereinbarungskantone von allen
-Kantons- und Gemeindesteuern befreit.
-VI.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Art. 24
-
-Dauer und Kündigung
-
-1 Die Vereinbarung gilt auf unbeschränkte Dauer.
-2 Die Regierungen der Vereinbarungskantone können unter Einhaltung einer zweijährigen Kündigungsfrist auf ein
-Jahresende kündigen, erstmals auf den 31. Dezember 2008.
-
-Art. 25
-
-Auflösung
-
-1 Bei Auflösung der Vereinbarung werden Aktiven und Passiven zu gleichen Teilen unter den Vereinbarungskantonen
-aufgeteilt.
-2 Jeder Kanton haftet solidarisch für die während seiner Mitgliedschaft eingegangenen Verpflichtungen des VSZ.
-
-Art. 26
-
-Streitigkeiten
-
-Streitigkeiten, die sich zwischen den Kantonen aus dieser Vereinbarung ergeben, entscheidet ein Schiedsgericht. Es
-besteht aus fünf Mitgliedern. Beide Parteien bestimmen je zwei Vertreterinnen oder Vertreter, die eine Präsidentin oder
-einen Präsidenten bestimmen. Können sie sich nicht einigen, bestimmt die Präsidentin oder der Präsident der
-Staatsrechtlichen Kammer des Bundesgerichts das Präsidium des Schiedsgerichts. Das Verfahren richtet sich nach dem
-Zivilprozessrecht des Kantons Nidwalden 3 .
-Art. 27
-
-… 4
-
-Art. 28
-
-Inkrafttreten
-
-Diese Vereinbarung tritt nach Zustimmung der verfassungsmässig zuständigen Organe auf den 1. Juli 2002 in Kraft.
-Endnoten
-1
-
-A 2002, 831; vom Landrat genehmigt am 22. Mai 2002, A 2002, 829, 1311
-
-2
-
-NG 165.1
-
-3
-
-NG 262
-
-4
-
-Fassung gemäss Vereinbarung vom 27. November 2007, A 2007, 2004; in Kraft seit 1. Januar 2007
-
-5
-
-Fassung gemäss Vereinbarung vom 8. Februar 2011, A 2011, 287; in Kraft seit 1. Januar 2011
+[^1]: NG 165.1
+[^2]: NG 262
