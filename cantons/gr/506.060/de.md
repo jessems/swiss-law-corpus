@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/45346/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/45348/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Investitionsbeiträge
 
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 170.340; am 1. Januar 2009 in Kraft getreten.
-1.01.2011
+1.07.2011
 
 1
 
@@ -105,7 +105,7 @@ ab 4 bis 6 Prozent CMI-Korrektur nach unten, Reduktion um 4 Prozent
 ab 6 Prozent CMI-Korrektur nach unten, Reduktion um 6 Prozent
 1
 
-1.01.2011
+1.07.2011
 
 Verordnung zum Krankenpflegegesetz
 
@@ -156,7 +156,7 @@ Fallzahlen mit Angaben über die Herkunft, das Alter, den Kostenträger und die 
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 170.340; am 1. Januar 2009 in Kraft getreten.
 2) BR 506.000
-1.01.2011
+1.07.2011
 
 3
 
@@ -215,7 +215,7 @@ getreten
 
 4
 
-1.01.2011
+1.07.2011
 
 Verordnung zum Krankenpflegegesetz
 
@@ -269,7 +269,7 @@ getreten
 2) Einfügung gemäss RB vom 21. Dezember 2010: am 1. Januar 2011 in Kraft
 
 getreten
-1.01.2011
+1.07.2011
 
 5
 
@@ -327,7 +327,7 @@ getreten
 
 6
 
-1.01.2011
+1.07.2011
 
 Verordnung zum Krankenpflegegesetz
 
@@ -378,7 +378,7 @@ getreten
 2) Einfügung gemäss RB vom 21. Dezember 2010: am 1. Januar 2011 in Kraft
 
 getreten
-1.01.2011
+1.07.2011
 
 7
 
@@ -429,7 +429,7 @@ c) über das übliche Mass hinausgehende Gebühren für Baubewilligungen;
 d) Erschliessungskosten ausserhalb des eigentlichen Baugrundstückes
 sowie Perimeterbeiträge;
 e) Bauherren-Haftpflichtversicherungen und Selbstbehalte im Schadenfall sowie Bauversicherungen;
-1.01.2011
+1.07.2011
 
 Verordnung zum Krankenpflegegesetz
 f)
@@ -484,7 +484,7 @@ getreten
 2) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
 
 getreten
-1.01.2011
+1.07.2011
 
 9
 
@@ -546,7 +546,7 @@ getreten
 
 10
 
-1.01.2011
+1.07.2011
 
 Verordnung zum Krankenpflegegesetz
 
@@ -593,7 +593,7 @@ getreten
 2) Einfügung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
 
 getreten
-1.01.2011
+1.07.2011
 
 11
 
@@ -656,7 +656,7 @@ Dezember 2010; am 1. Januar 2011 in Kraft getreten
 
 12
 
-1.01.2011
+1.07.2011
 
 Verordnung zum Krankenpflegegesetz
 c)
@@ -710,7 +710,7 @@ getreten
 6) Einfügung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
 
 getreten
-1.01.2011
+1.07.2011
 
 13
 
@@ -721,6 +721,8 @@ getreten
 Anstellung
 pflegender
 Angehöriger
+
+Gemeinden
 
 Verordnung zum Krankenpflegegesetz
 
@@ -742,18 +744,16 @@ Schweizerischen Roten Kreuzes vorweisen;
 b) der Einsatz einer Langzeitsituation entspricht und die Anstellung auf
 mindestens zwei Monate angelegt ist;
 c) sie noch nicht das AHV-Alter erreicht haben.
-
-VII.
-Gemeinden
-
-Dienstleistungsangebot
-
-Beiträge an die Dienste der Mütter- und Väterberatung
-
 Art. 27 2)
 Die den Gemeinden einzureichenden Unterlagen wie auch die Periodizität
 der Auszahlung der kommunalen Leistungsbeiträge haben die Dienste und
 die anerkannten Pflegefachpersonen mit den zahlungspflichtigen Wohnsitzgemeinden zu vereinbaren.
+
+VII.
+Dienstleistungsangebot
+
+Beiträge an die Dienste der Mütter- und Väterberatung
+
 Art. 28
 Die Beratung bei der Pflege und Betreuung von Säuglingen und Kleinkindern hat mindestens die folgenden Angebote zu beinhalten:
 a) eine Erstberatung in Form eines Hausbesuchs;
@@ -770,7 +770,7 @@ getreten
 
 14
 
-1.01.2011
+1.07.2011
 
 Verordnung zum Krankenpflegegesetz
 
@@ -812,7 +812,7 @@ durchzuführen.
 2) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
 
 getreten
-1.01.2011
+1.07.2011
 
 15
 
@@ -887,7 +887,7 @@ getreten
 
 16
 
-1.01.2011
+1.07.2011
 
 Verordnung zum Krankenpflegegesetz
 
@@ -932,7 +932,7 @@ getreten
 getreten
 3) BR 500.010
 
-1.01.2011
+1.07.2011
 
 17
 
@@ -985,7 +985,7 @@ Art. 38a
 Die Vorgabe gemäss Artikel 22 Litera a ist bis spätestens ab 1. Januar
 2013 zu erfüllen.
 
-1.01.2011
+1.07.2011
 
 Verordnung zum Krankenpflegegesetz
 
@@ -1011,6 +1011,6 @@ d) Reglement zur Entlastung und Anstellung von pflegenden Angehörigen vom 7. Ju
 4) AGS 1998, 4125, BR 506.100
 5) AGS 1998, 4130; BR 506.110
 
-1.01.2011
+1.07.2011
 
 19
