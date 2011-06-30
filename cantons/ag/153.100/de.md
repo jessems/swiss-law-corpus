@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/987/show_as_json"
+version: "2011-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/1072/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Regierungsrates und der kantonalen Verwaltu
 
 (Organisationsgesetz)
 
-Vom 26.03.1985 (Stand 01.01.2011)
+Vom 26.03.1985 (Stand 01.07.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -267,7 +267,7 @@ beschliesst:
 
 ###### § 36 Bezirke; Bestand, Änderungen und Bezirkshauptorte
 
-<sup>1</sup> Bestand und Änderungen der Bezirke richten sich nach § 103 der Kantonsverfassung.
+<sup>1</sup> … \*
 
 <sup>2</sup> Bezirkshauptorte sind:
 
@@ -283,13 +283,13 @@ beschliesst:
 | Muri | Muri |
 | Rheinfelden | Rheinfelden |
 | Zofingen | Zofingen |
-| Zurzach | Zurzach[^4] |
+| Zurzach | Bad Zurzach \* |
 
 ###### § 37 Kreise
 
-<sup>1</sup> Der Regierungsrat teilt die Bezirke in Kreise ein.
+<sup>1</sup> … \*
 
-<sup>2</sup> Den betroffenen Gemeinden steht das Beschwerderecht an den Grossen Rat zu.
+<sup>2</sup> Die Zuteilung der Gemeinden zu Kreisen erfolgt nach Anhörung der betroffenen Gemeinden durch Dekret. \*
 
 ###### § 38 Bezirksverwaltung
 
@@ -339,7 +339,7 @@ beschliesst:
 
 ###### § 44 Verwaltungsrechtspflegegesetz
 
-<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968[^5] wird wie folgt ergänzt:
+<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968[^4] wird wie folgt ergänzt:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -349,15 +349,15 @@ beschliesst:
 
 ###### § 46 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die §§ 1 und 3 des Gesetzes über die Bezirks- und Kreiseinteilung vom 6. Mai 1840[^6] sind aufgehoben. § 2 des genannten Gesetzes wird auf den Zeitpunkt des Inkrafttretens der gestützt auf § 37 des vorliegenden Gesetzes durch den Regierungsrat zu erlassenden Verordnung aufgehoben.
+<sup>1</sup> … \*
 
-<sup>2</sup> Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854[^7] ist aufgehoben.
+<sup>2</sup> Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854[^5] ist aufgehoben.
 
-<sup>3</sup> Das Dekret über die Zugehörigkeit eines Mitgliedes des Regierungsrates zur Bundesversammlung vom 25. Februar 1969[^8] ist aufgehoben.
+<sup>3</sup> Das Dekret über die Zugehörigkeit eines Mitgliedes des Regierungsrates zur Bundesversammlung vom 25. Februar 1969[^6] ist aufgehoben.
 
-<sup>4</sup> Die Bestimmungen des Dekretes über die Organisation und Geschäftsführung des Regierungsrates und seiner Departemente vom 17. März 1969[^9] sind mit Ausnahme von § 23[^10] aufgehoben.
+<sup>4</sup> Die Bestimmungen des Dekretes über die Organisation und Geschäftsführung des Regierungsrates und seiner Departemente vom 17. März 1969[^7] sind mit Ausnahme von § 23[^8] aufgehoben.
 
-<sup>5</sup> Die Verordnung über die Finanzverwaltung der Landeskirchen und der Kirchgemeinden vom 9. Januar 1929[^11] ist aufgehoben.
+<sup>5</sup> Die Verordnung über die Finanzverwaltung der Landeskirchen und der Kirchgemeinden vom 9. Januar 1929[^9] ist aufgehoben.
 
 ###### § 47 \* …
 
@@ -373,7 +373,7 @@ i.V. Salm
 
 *Angenommen in der Volksabstimmung vom 22. September 1985.*
 
-*Inkrafttreten: 1. Januar 1986*[^12]
+*Inkrafttreten: 1. Januar 1986*[^10]
 
 Bd. 11 S. 565
 
@@ -405,6 +405,11 @@ Bd. 11 S. 565
 | 24.10.2006 | 01.07.2008 | § 13 Abs. 4 | geändert | 2008 S. 66 |
 | 04.12.2007 | 01.01.2009 | § 23 Abs. 3 | eingefügt | 2008 S. 355 |
 | 16.03.2010 | 01.01.2011 | § 40a | eingefügt | 2010/5-03 |
+| 21.09.2010 | 01.07.2011 | § 36 Abs. 1 | aufgehoben | 2011/3-04 |
+| 21.09.2010 | 01.07.2011 | § 36 Abs. 2, Tabelle, "Zurzach" / "Gemeinde" | geändert | 2011/3-04 |
+| 21.09.2010 | 01.07.2011 | § 37 Abs. 1 | aufgehoben | 2011/3-04 |
+| 21.09.2010 | 01.07.2011 | § 37 Abs. 2 | geändert | 2011/3-04 |
+| 21.09.2010 | 01.07.2011 | § 46 Abs. 1 | aufgehoben | 2011/3-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -431,19 +436,22 @@ Bd. 11 S. 565
 | § 27 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 227 |
 | § 30 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 227 |
 | § 31 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 227 |
+| § 36 Abs. 1 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-04 |
+| § 36 Abs. 2, Tabelle, "Zurzach" / "Gemeinde" | 21.09.2010 | 01.07.2011 | geändert | 2011/3-04 |
+| § 37 Abs. 1 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-04 |
+| § 37 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-04 |
 | § 38 Abs. 1 | 09.03.1999 | 01.08.1999 | geändert | 1999 S. 115 |
 | § 40a | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-03 |
+| § 46 Abs. 1 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-04 |
 | § 47 | 26.02.2002 | 01.01.2003 | aufgehoben | 2002 S. 351 |
 
 [^1]: Submissionsdekret (SubmD) vom 26. November 1996 (SAR 150.910)
 [^2]: SAR 150.700
 [^3]: SAR 271.200
-[^4]: Heute: Bad Zurzach
-[^5]: AGS Bd. 7 S. 199
-[^6]: SAR 117.100
-[^7]: AGS Bd. 1 S. 121
-[^8]: AGS Bd. 7 S. 171
-[^9]: AGS Bd. 7 S. 229, 795
-[^10]: § 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993, aufgehoben. (AGS Bd. 14 S. 421)
-[^11]: AGS Bd. 2 S. 407
-[^12]: RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
+[^4]: AGS Bd. 7 S. 199
+[^5]: AGS Bd. 1 S. 121
+[^6]: AGS Bd. 7 S. 171
+[^7]: AGS Bd. 7 S. 229, 795
+[^8]: § 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993, aufgehoben. (AGS Bd. 14 S. 421)
+[^9]: AGS Bd. 2 S. 407
+[^10]: RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
