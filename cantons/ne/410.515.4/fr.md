@@ -3,21 +3,25 @@ jurisdiction: "NE"
 number: "410.515.4"
 title: "Arrêté concernant une généralisation au niveau cantonal du projet pilote de remédier à une non-promotion au niveau secondaire 1"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/64108/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/64109/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12260"
 format: "pdf"
 ---
 
 410.515.4
-28
-juin
-2010
+6
+avril
+2011
 
 Arrêté
 concernant une généralisation au niveau cantonal du
 projet pilote de remédier à une non-promotion au niveau
 secondaire 1
+
+Etat au
+er
+1 juillet 2011
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire (LOS), du 28 mars 19841);
@@ -59,13 +63,9 @@ enseignants
 Art. 4 Les périodes consacrées au projet pilote sont rémunérées selon les
 tarifs en vigueur pour les périodes d'enseignement.
 
-Durée du projet
-
-Art. 5 1Le présent projet pilote est prévu pour une durée d'une année. Il
-débute à la rentrée scolaire 2010-2011.
 o
 
-FO 2010 N 26
+FO 2011 N 14
 1)
 RSN 410.10
 2)
@@ -76,6 +76,9 @@ RSN 410.515.1
 1
 
 410.515.4
+Durée du projet
+
+Art. 5 1Le présent projet pilote est entré en vigueur dès l'année scolaire 20102011. Il se poursuit pour une seconde année à la rentrée scolaire 2011-2012.
 2
 
 Au terme de cette période, le Département de l'éducation, de la culture et des
@@ -101,11 +104,9 @@ provisoire
 Art. 7 L'élève qui s'inscrit au projet ASPEDI (soutien intensif et suivi scolaire)
 est provisoirement promu ou promue dans le niveau suivant.
 
-Organisation des
-cours d'appui
-
-Art. 8 1Les cours de soutien intensif et de suivi scolaire se déroulent en
-dehors de l'horaire scolaire ordinaire.
+Organisation des Art. 8 1Les cours de soutien intensif et de suivi scolaire se déroulent en
+cours de soutien et dehors de l'horaire scolaire ordinaire.
+de suivi scolaire
 2
 
 Ces cours sont organisés depuis la rentrée scolaire jusqu'à, et y compris, la
@@ -134,22 +135,22 @@ La direction de l'école statue sur la base de l'évaluation finale et confirme 
 
 TITRE III
 Aspects financiers
-Coût
+Coûts
+
+2
 
 Art. 11 Les coûts occasionnés par la rédaction des tests seront à la charge
 de l'Etat et ceux des cours de soutien et de suivi scolaire seront répartis entre
 L'Etat et les communes, selon la clef de répartition en vigueur.
 
+410.515.4
 TITRE IV
 Dispositions finales
 Application
 
-2
-
 Art. 12 Le Département de l'éducation, de la culture et des sports est chargé
 de l'application du présent arrêté.
 
-410.515.4
 Publication et
 entrée en vigueur
 
@@ -157,7 +158,7 @@ Art. 13
 
 1
 
-Le présent arrêté entre en vigueur le 1er juillet 2010.
+Le présent arrêté entre en vigueur le 1er juillet 2011.
 
 2
 
