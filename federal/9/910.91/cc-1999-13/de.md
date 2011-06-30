@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Verordnung vom 7. Dezember 1998 über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen (Landwirtschaftliche Begriffsverordnung, LBV)"
 short: "LBV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20110101-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über landwirtschaftliche Begriffe und die Anerkennung
 von Betriebsformen
 (Landwirtschaftliche Begriffsverordnung, LBV)
-vom 7. Dezember 1998 (Stand am 1. Januar 2011)
+vom 7. Dezember 1998 (Stand am 1. Juli 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftgesetzes vom 29. April 19981
@@ -171,10 +171,20 @@ e.
 
 während des ganzen Jahres bewirtschaftet wird.
 
-2 Als Produktionsstätte gilt eine Einheit von Land, Gebäuden und Einrichtungen, die
+2 Als Produktionsstätte gilt eine Einheit von Land, Gebäuden und Einrichtungen:
 
-räumlich als solche erkennbar und getrennt von anderen Produktionsstätten ist, und
-auf der eine oder mehrere Personen tätig sind.6
+a.
+
+die räumlich als solche erkennbar und getrennt von anderen Produktionsstätten ist;
+
+b.
+
+auf der eine oder mehrere Personen tätig sind; und
+
+c.
+
+die eine oder mehrere Tierhaltungen nach Artikel 11 umfasst.6
+
 2bis In Abweichung von Absatz 2 gilt eine Stallung, welche der Bewirtschafter oder
 die Bewirtschafterin eines anerkannten Betriebes von Dritten pachtet oder mietet, als
 Produktionsstätte dieses Betriebes, wenn:
@@ -199,8 +209,6 @@ die Bestimmungen der Höchstbestandesverordnung vom 26. November
 der Ort, an dem sich das Hauptgebäude oder das Schwergewicht der Betriebstätigkeit befinden.
 4 Die Anforderung von Absatz 1 Buchstabe c ist insbesondere nicht erfüllt, wenn:
 
-a.
-
 5
 
 6
@@ -209,15 +217,11 @@ a.
 9
 10
 
-der Bewirtschafter oder die Bewirtschafterin die Entscheide zur Führung des
-Betriebes nicht unabhängig von Bewirtschaftern anderer Betriebe treffen
-kann;
-
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873). Siehe jedoch die Ausnahmeregelung in Art. 5 Abs. 2
 der Bio-Verordnung vom 22. Sept. 1997 (SR 910.18).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2381).
 SR 910.13
 SR 916.344
 SR 910.18
@@ -228,6 +232,12 @@ Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 
 910.91
 
 Landwirtschaft
+
+a.
+
+der Bewirtschafter oder die Bewirtschafterin die Entscheide zur Führung des
+Betriebes nicht unabhängig von Bewirtschaftern anderer Betriebe treffen
+kann;
 
 b.
 
@@ -370,11 +380,6 @@ sind.
 
 engesellschaft, Kommanditaktiengesellschaft oder Gesellschaft mit beschränkter
 Haftung bewirtschaftet, ist als Mitglied der Betriebsgemeinschaft zugelassen, wenn:
-
-13
-14
-15
-
 a.
 
 sie an der Gesellschaft über eine Mehrheitsbeteiligung verfügt;
@@ -388,11 +393,20 @@ c.
 die Gesellschaft oder deren Aktionäre beziehungsweise Gesellschafter an
 keinem anderen Betrieb und an keiner anderen Betriebsgemeinschaft beteiligt sind.
 
+3 Für Betriebe, die auf Grund einer Ausnahmebewilligung nach Artikel 31 Absatz 2
+
+Buchstabe e des Bundesgesetzes vom 4. Oktober 198516 über die landwirtschaftliche
+13
+14
+15
+16
+
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1378).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873).
 SR 910.13
+SR 221.213.2
 
 5
 
@@ -400,9 +414,6 @@ SR 910.13
 
 Landwirtschaft
 
-3 Für Betriebe, die auf Grund einer Ausnahmebewilligung nach Artikel 31 Absatz 2
-
-Buchstabe e des Bundesgesetzes vom 4. Oktober 198516 über die landwirtschaftliche
 Pacht (LPG) parzellenweise verpachtet waren oder vor dem Zusammenschluss
 bereits einer Betriebsgemeinschaft angehörten, gilt die Frist von drei Jahren nach
 Absatz 1 Buchstabe b nicht.
@@ -412,17 +423,43 @@ Art. 1117
 
 Tierhaltung
 
-1 Als Tierhaltungen gelten Betriebe, Hirtenbetriebe, Gemeinschaftsweide- und Söm-
+1 Als Tierhaltung gelten Stallungen und Einrichtungen (ohne Weideunterstände oder
 
-merungsbetriebe sowie Betriebsgemeinschaften und Betriebszweiggemeinschaften,
-auf denen landwirtschaftliche Nutztiere gehalten werden.
-2 Eine Tierhaltung umfasst einen Bestand oder mehrere Bestände nach Artikel 6
+Weidstadel) zum regelmässigen Halten von Tieren auf der Produktionsstätte sowie
+auf dem Sömmerungs-, Gemeinschaftsweide- oder Hirtenbetrieb.
+2 Zu einer Tierhaltung gehören:
 
-Buchstabe p der Tierseuchenverordnung vom 27. Juni 199518.
-3 Bei Betrieben, die Nutztiere im Rahmen einer Betriebszweiggemeinschaft halten,
+a.
 
-besteht mindestens eine Tierhaltung pro Betrieb.
-4 Der Bewirtschafter nach Artikel 2 gilt als Tierhalter.
+bei Produktionsstätten: das Zentrum einer Tierhaltung sowie weitere Stallungen und Einrichtungen im Umkreis von höchstens 3 km vom Zentrum der
+Tierhaltung;
+
+b.
+
+bei Sömmerungs-, Gemeinschaftsweide- und Hirtenbetrieben: die Stallungen
+und Einrichtungen der Betriebe, unabhängig von der Distanz zu deren Zentrum.
+
+3 Die Kantone können im Einzelfall auch Stallungen und Einrichtungen als zur
+
+Tierhaltung gehörend bezeichnen, deren Abstand vom Zentrum der Tierhaltung
+grösser ist als derjenige nach Absatz 2 Buchstabe a.
+4 Sind auf einer Produktionsstätte Stallungen und Einrichtungen im Gebiet mehrerer
+
+Kantone vorhanden, so besteht in Abweichung von Absatz 2 pro Standortkanton je
+eine Tierhaltung. Die betroffenen Kantone können bestimmen, dass nur eine einzige
+Tierhaltung besteht.
+Art. 11a18
+
+Tierhalter und Tierhalterinnen
+
+Als Tierhalter und Tierhalterinnen gelten die:
+a.
+
+Bewirtschafter und Bewirtschafterinnen nach Artikel 2, die Tiere halten;
+
+b.
+
+Bewirtschafter und Bewirtschafterinnen von Sömmerungs-, Gemeinschaftsweide- und Hirtenbetrieben, die Tiere halten.
 
 Art. 1219
 
@@ -430,16 +467,26 @@ Betriebszweiggemeinschaft
 
 1 Eine Betriebszweiggemeinschaft besteht, wenn:
 
-16
+a.
+
 17
 18
 19
 
 6
 
-a.
-
 mehrere Betriebe Nutztiere gemeinsam halten oder einen Teil ihrer Betriebszweige gemeinsam führen;
+
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2381).
+Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2381).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+
+Landwirtschaftliche Begriffsverordnung
+
+910.91
 
 b.
 
@@ -468,17 +515,6 @@ wird; und
 g.
 
 die Gemeinschaft ein Mitglied bezeichnet hat, das sie vertritt.
-
-SR 221.213.2
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-SR 916.401
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-
-Landwirtschaftliche Begriffsverordnung
-
-910.91
 
 2 Für Betriebe, die auf Grund einer Ausnahmebewilligung nach Artikel 31 Absatz 2
 
@@ -520,6 +556,9 @@ Landwirtschaftliche Nutzfläche (LN)
 1 Als landwirtschaftliche Nutzfläche gilt die einem Betrieb zugeordnete, für den
 
 Pflanzenbau genutzte Fläche ohne die Sömmerungsfläche (Art. 24), die dem Bewirtschafter ganzjährig zur Verfügung steht. Dazu gehören:
+
+20
+
 a.
 
 die Ackerfläche;
@@ -536,6 +575,14 @@ d.
 
 die Fläche mit Dauerkulturen;
 
+SR 221.213.2
+
+7
+
+910.91
+
+Landwirtschaft
+
 e.
 
 die Fläche mit Kulturen in ganzjährig geschütztem Anbau (Gewächshaus,
@@ -548,30 +595,9 @@ dem Waldgesetz vom 4. Oktober 199121 gehört;
 
 g.22 die Fläche im Uferbereich von Fliessgewässern mit einer Gerinnesohlenbreite von höchstens 5 m, die unter Einhaltung der besonderen Voraussetzungen und Auflagen nach Artikel 45, 47 und 48 DZV23 als extensiv genutzte Wiese, Streuefläche, Ufergehölz oder als Weide bewirtschaftet wird und
 eine Neigung von höchstens 50 Prozent aufweist (Böschung), und welche:
-
-20
-21
-22
-23
-
-SR 221.213.2
-SR 921.0
-Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
-SR 910.13
-
-7
-
-910.91
-
-Landwirtschaft
-
-1.
-2.
-
-sich im Eigentum des Bewirtschafters oder der Bewirtschafterin befindet, oder
-unabhängig von ihrer Grösse gemäss den massgebenden Bestimmungen
+1. sich im Eigentum des Bewirtschafters oder der Bewirtschafterin befindet, oder
+2. unabhängig von ihrer Grösse gemäss den massgebenden Bestimmungen
 des LPG24 mit schriftlichem Vertrag gepachtet ist.
-
 2 Nicht zur LN gehören Streueflächen, die:
 
 a.
@@ -597,6 +623,14 @@ Ausschluss von Flächen von der LN
 
 1 Nicht als landwirtschaftliche Nutzfläche gelten:
 
+21
+22
+23
+24
+25
+
+8
+
 a.
 
 Flächen, deren Hauptzweckbestimmung nicht die landwirtschaftliche Nutzung ist;
@@ -619,19 +653,23 @@ e.
 
 Flächen innerhalb von Golf-, Camping-, Flug- und militärischen Übungsplätzen sowie im ausgemarchten Bereich von Eisenbahnen und öffentlichen
 Strassen;
+SR 921.0
+Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
+SR 910.13
+SR 221.213.2
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+
+Landwirtschaftliche Begriffsverordnung
 
 f.
+
+910.91
 
 Flächen im Uferbereich und im ausgemarchten Bereich von Fliessgewässern
 mit einer Gerinnesohlenbreite von mehr als 5 m.26
 
 2 Hauptzweckbestimmung ist nicht die landwirtschaftliche Nutzung, wenn:
-
-24
-25
-26
-
-8
 
 a.
 
@@ -645,15 +683,6 @@ als jener aus der nichtlandwirtschaftlichen Nutzung; oder
 c.
 
 der Pflegecharakter überwiegt.
-
-SR 221.213.2
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
-
-Landwirtschaftliche Begriffsverordnung
-
-910.91
 
 3 Flächen nach Absatz 1 Buchstaben d, e und f zählen zur landwirtschaftlichen
 
@@ -708,20 +737,13 @@ ununterbrochen von einem in der schweizerischen Grenzzone wohnenden Produzenten 
 bisher nicht angestammt gewesene Fläche ersetzt werden, sofern die abgetretene
 Fläche nicht an einen Produzenten übergeht, der einen Betrieb in der schweizerischen Grenzzone bewirtschaftet.
 4 Die Kantone führen ein Verzeichnis der angestammten Flächen im Ausland.
-
-Art. 18
-
-Ackerfläche
-
-1 Als Ackerfläche gilt die Fläche, welche in eine Fruchtfolge einbezogen ist. Sie
-
-setzt sich aus der offenen Ackerfläche und den Kunstwiesen zusammen.
-
+26
 27
 28
 29
 30
 
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
 SR 221.213.2
 Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5869).
@@ -732,9 +754,15 @@ SR 631.0
 9
 
 910.91
+Art. 18
 
 Landwirtschaft
 
+Ackerfläche
+
+1 Als Ackerfläche gilt die Fläche, welche in eine Fruchtfolge einbezogen ist. Sie
+
+setzt sich aus der offenen Ackerfläche und den Kunstwiesen zusammen.
 2 Als offene Ackerfläche gilt die Fläche, auf der einjährige Acker-, Gemüse- und
 
 Beerenkulturen sowie einjährige Gewürz- und Medizinalpflanzen angebaut werden.
@@ -770,6 +798,14 @@ wird.
 6 Flächen, die nicht jährlich gemäht werden, sonst aber die Voraussetzungen für
 
 Heuwiesen im Sömmerungsgebiet nach Absatz 5 erfüllen, gehören, soweit sie tatsächlich genutzt werden, ebenfalls zur Dauergrünfläche, wenn:
+
+31
+32
+33
+34
+
+10
+
 a.
 
 sie zusammenhängend mindestens 20 Aren aufweisen;
@@ -782,20 +818,6 @@ c.
 
 es sich um eigene oder gepachtete Flächen handelt.
 
-Art. 20
-
-Grünfläche
-
-Als Grünfläche gelten die Kunstwiese (Art. 18 Abs. 3) und die Dauergrünfläche
-(Art. 19).
-
-31
-32
-33
-34
-
-10
-
 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 3813).
 Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
@@ -805,9 +827,15 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 
 Landwirtschaftliche Begriffsverordnung
 
-Art. 21
+Art. 20
 
 910.91
+
+Grünfläche
+
+Als Grünfläche gelten die Kunstwiese (Art. 18 Abs. 3) und die Dauergrünfläche
+(Art. 19).
+Art. 21
 
 Streuefläche
 
@@ -890,6 +918,13 @@ standortgerechten Sträuchern und Bäumen.
 3 Hecken, Ufer- und Feldgehölze dürfen vom Kanton nicht als Wald ausgeschieden
 
 sein oder nicht gleichzeitig alle drei folgenden Höchstwerte überschreiten:
+
+11
+
+910.91
+
+Landwirtschaft
+
 a.
 
 Fläche mit Einschluss des Krautsaumes höchstens 800 m2;
@@ -903,12 +938,6 @@ c.
 Alter der Bestockung höchstens 20 Jahre.
 
 4 Hecken, Ufer- und Feldgehölze haben einen vorgelagerten Krautsaum.
-
-11
-
-910.91
-
-Landwirtschaft
 
 Art. 24
 
@@ -939,8 +968,7 @@ Gemeinschaftsweiden
 
 Gemeinschaftsweiden sind Flächen im Eigentum von öffentlich-rechtlichen oder
 privat-rechtlichen Körperschaften, die traditionell von verschiedenen Tierhaltern
-oder Tierhalterinnen gemeinsam als Weide genutzt werden und die zu einem
-Gemeinschaftsweidebetrieb (Art. 8) gehören.
+oder Tierhalterinnen gemeinsam als Weide genutzt werden und die zu einem Gemeinschaftsweidebetrieb (Art. 8) gehören.
 Art. 26
 
 Sömmerungsweiden
@@ -1049,12 +1077,10 @@ Landwirtschaft
 b.
 
 bisher mehrere Gewerbe nach BGBB42 umfasste und entsprechend dieser Gewerbe aufgeteilt wird, oder
-ein Gewerbe umfasste, das mit Zustimmung der zuständigen Stelle
-definitiv in mehrere Gewerbe aufgeteilt wird; und
+ein Gewerbe umfasste, das mit Zustimmung der zuständigen Stelle definitiv in mehrere Gewerbe aufgeteilt wird; und
 
 während mindestens fünf Jahren:
-1. die Bewirtschafter nicht Gesamteigentümer, Miteigentümer oder
-gemeinsam Pächter von Land, Gebäuden oder Einrichtungen des aufgeteilten Betriebes sind, und
+1. die Bewirtschafter nicht Gesamteigentümer, Miteigentümer oder gemeinsam Pächter von Land, Gebäuden oder Einrichtungen des aufgeteilten Betriebes sind, und
 2. jeder Bewirtschafter alleine Eigentümer seines Pächtervermögens ist
 und den Betrieb als Selbstbewirtschafter führt.
 
@@ -1100,8 +1126,7 @@ einer oder mehrere der an der Gemeinschaft beteiligten Betriebe die Voraussetzun
 
 b.
 
-die Bewirtschafter und Bewirtschafterinnen die Produktionsstätten im
-Wesentlichen:
+die Bewirtschafter und Bewirtschafterinnen die Produktionsstätten im Wesentlichen:
 1. in gemeinsamem Eigentum (Miteigentum) halten, oder
 2. gemeinsam pachten.
 
@@ -1263,7 +1288,8 @@ Zwergziegen: Nutztierhaltung (grössere Bestände zu Erwerbszwecken)
 0,085
 
 Fassung gemäss Ziff. II der V vom 26. Nov. 2003 (AS 2003 4873). Bereinigt gemäss
-Ziff. II der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3813).
+Ziff. II der V vom 25. Juni 2008 (AS 2008 3813) und vom 25. Mai 2011, in Kraft seit
+1. Juli 2011 (AS 2011 2381).
 
 17
 
@@ -1294,9 +1320,14 @@ Alpakas unter 2-jährig
 0,07
 
 Kaninchen
-Kaninchen jeden Alters
+Produzierende Zibben (= Zibben mit mind. 4 Würfen pro Jahr)
+ab 1. Wurf, inkl. Jungtiere bis zum Beginn der Mast bzw.
+Aufzucht (Alter: ca. 35 Tage)
+Jungtiere (Mast bzw. Aufzucht), Alter: ca. 35 bis 100 Tage
+(5 Umtriebe pro Platz und Jahr)
 
-0,009
+0,034
+0,011
 
 Schweine
 Säugende Zuchtsauen (4 bis 8 Wochen Säugedauer;
