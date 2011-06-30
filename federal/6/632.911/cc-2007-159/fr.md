@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20101101-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 16 mars 2007 (Etat le 1er novembre 2010)
+du 16 mars 2007 (Etat le 1er juillet 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 1, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
@@ -42,7 +42,6 @@ Préférences tarifaires généralisées
 1 Les droits de douane préférentiels mentionnés à l’annexe 2 s’appliquent aux pro-
 
 duits originaires de pays en développement.
-
 2 Ils ne sont octroyés que sur présentation des preuves de l’origine conformément
 
 aux dispositions de l’ordonnance du 17 avril 1996 relative aux règles d’origine3.
@@ -53,7 +52,6 @@ Contingents tarifaires
 1 Les marchandises dont le volume d’importation annuel à des conditions préféren-
 
 tielles est limité (contingents tarifaires) sont indiquées à l’annexe 2.5
-
 2 En cas de pénurie sur le marché intérieur, le Département fédéral de l’économie
 
 (DFE) peut relever temporairement le contingent tarifaire pour les produits du numéro du tarif 1701.1100, après avoir consulté les milieux concernés.
@@ -81,23 +79,18 @@ Régime tarifaire en faveur des pays en voie de développement
 
 du tarif 1701.9999, après avoir consulté les milieux concernés, si les prix intérieurs
 du sucre ne correspondent pas aux prix de marché pratiqués dans l’Union européenne.
-
 4 La déclaration en douane des marchandises importées dans les limites des contin-
 
 gents tarifaires doit se faire de manière électronique.
-
 5 Les parts des contingents tarifaires visés à l’al. 1 sont attribuées selon l’ordre de
 
 réception des déclarations en douane.
-
 6 Le jour où le contingent tarifaire respectif arrive à épuisement, le solde est réparti
 
 proportionnellement entre les requérants dont les demandes sont arrivées le jour en
 question.
+7 L’Administration fédérale des douanes publie périodiquement, par voie électronique, l’état d’épuisement des contingents tarifaires.
 
-7 L’Administration fédérale des douanes publie périodiquement, par voie électroni-
-
-que, l’état d’épuisement des contingents tarifaires.
 Art. 5
 
 Exception des produits compétitifs à l’échelle internationale
@@ -106,9 +99,7 @@ Exception des produits compétitifs à l’échelle internationale
 
 en développement plus avancés si leur octroi conduit ou risque de conduire à la mise
 à l’écart de marchandises provenant d’autres pays en développement.
-
 2 La suspension des préférences tarifaires suppose que le pays visé soit compétitif
-
 dans le commerce international dans une section de la nomenclature figurant en
 annexe de la Convention internationale du 14 juin 1983 sur le Système harmonisé de
 désignation et de codification des marchandises (SH)6 (nomenclature). Un pays est
@@ -118,7 +109,6 @@ exportations pendant les trois dernières années est déterminante.
 3 Pour un même pays, les préférences tarifaires peuvent être suspendues pour les
 
 marchandises de plusieurs sections du SH.
-
 4 Les
 
 préférences tarifaires suspendues en vertu de l’al. 1 sont mentionnées à
@@ -131,6 +121,7 @@ Régime spécial en faveur des pays les moins avancés
 
 de produits originaires des pays les moins avancés (PMA)
 (annexe 1, colonne C) est exempte de droits de douane.
+
 2 Sont assimilés aux PMA des pays qui ont adhéré à une initiative internationale de
 
 désendettement à laquelle la Suisse participe et qui ne sont pas encore désendettés
@@ -153,7 +144,6 @@ Coopération administrative
 1 L’entraide administrative et la coopération administrative sont régies par les art. 38
 
 à 45 de l’ordonnance du 17 avril 1996 relative aux règles d’origine7.
-
 2 Le DFE peut suspendre toutes les préférences tarifaires octroyées à un pays bénéfi-
 
 ciaire si celui-ci n’accorde pas sa coopération administrative en matière de contrôle
@@ -176,7 +166,9 @@ Figurent au nombre de ces critères une hausse inhabituelle des quantités impor
 une augmentation de l’offre domestique et une stagnation de la demande indigène
 qui conduisent ou risquent de conduire à un effondrement des prix des producteurs
 indigènes.
+
 3 Si les préférences tarifaires sont suspendues en vertu de l’al. 1, les taux mentionnés
+
 à l’annexe 2 sont applicables, pendant la durée de la suspension, dans les lignes
 tarifaires concernées, à tous les pays auxquels des préférences particulières sont
 octroyées aux termes de l’art. 6.
@@ -256,12 +248,8 @@ AF
 AG
 AI
 AM
-AN
 AO
-AQ
 AR
-AS
-AW
 AZ
 BA
 BB
@@ -277,12 +265,8 @@ Afghanistan
 Antigua-et-Barbuda
 Anguilla
 Arménie
-Antilles néerlandaises
 Angola
-Antarctique
 Argentine
-Samoa américaines
-Aruba
 Azerbaïdjan
 Bosnie et Herzégovine
 Barbade
@@ -296,6 +280,14 @@ Brésil
 
 X
 
+BT
+BY
+BZ
+
+Bhoutan
+Bélarus
+Belize
+
 10
 
 D E
@@ -305,39 +297,56 @@ X
 X
 X
 X
-
-X
-
 X
 Les droits de douane préférentiels des
-numéros 0901.1200/2200 (café) du
-tarif des douanes suisses ne sont pas
-applicables aux marchandises originaires de ce pays. Les droits de douane
-préférentiels de la position 1701 du
-tarif des douanes suisses (sucres de
-canne ou de betterave et saccharose
+nos 0901.1200/2200 (café) et 1701
+(sucres de canne ou de betterave et
+saccharose chimiquement pur, à l’état
+solide) du tarif des douanes suisses ne
+sont pas applicables aux marchandises
+originaires de ce pays.
+X
 
-Nouvelle teneur selon le ch. II al. 1 de l'O du 25 mars 2009 (RO 2009 1149). Mise à jour
-selon le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4097
-4609).
+Nouvelle teneur selon le ch. I al. 1 de l'O du 10 juin 2011, en vigueur depuis le 1er juillet
+2011 (RO 2011 2541). Pour l’Ukraine (ch. II al. 2 de ladite modification), et pour
+l’Arabie saoudite, le Bahreïn et Oman (RO 2011 2539), la date d’entrée en vigueur sera
+fixée ultérieurement.
 
 5
 
 632.911
 
+Régime tarifaire en faveur des pays en voie de développement
+
 A
 
-BT
-BV
-BY
-BZ
+B
+
+C
+
+D E
+
 CD
+
+X
+
+X
+
 CF
 CG
 CI
 CK
 CM
 CN
+
+République démocratique
+du Congo
+République centrafricaine
+République du Congo
+Côte d’Ivoire
+Iles Cook
+Cameroun
+Chine
 
 CO
 CR
@@ -348,28 +357,16 @@ DM
 DO
 DZ
 EC
-EH
 ER
 ET
-6
-
-Régime tarifaire en faveur des pays en voie de développement
-
-B
-
-Bhoutan
-Ile Bouvet
-Bélarus
-Belize
-République démocratique
-du Congo
-République centrafricaine
-République du Congo
-Côte d’Ivoire
-Iles Cook
-Cameroun
-Chine
-(République populaire)
+FJ
+FM
+GA
+GD
+GE
+GH
+GM
+GN
 
 Colombie
 Costa Rica
@@ -380,42 +377,34 @@ Dominique
 République dominicaine
 Algérie
 Equateur
-Sahara occidental
 Erythrée
 Ethiopie
+Fidji
+Micronésie
+Gabon
+Grenade
+Géorgie
+Ghana
+Gambie
+Guinée
 
-C
+6
 
-D E
-
-chimiquement pur, à l’état solide) ne
-sont pas applicables aux marchandises
-originaires de ce pays.
-
-X
-
-X
-
-X
-
-X
-
-X
 X
 X
 Les droits de douane préférentiels des
-chap. 50 à 64 du tarif des douanes
-suisses (matières textiles et ouvrages
-en ces matières, chaussures) ainsi que
-du numéro 9405.9912 (abat-jour) ne
-sont pas applicables aux marchandises
-originaires de ce pays ou territoire,
+chap. 50 à 64 (matières textiles et
+ouvrages en ces matières, chaussures)
+ainsi que du no 9405.9912 (abat-jour)
+du tarif des douanes suisses ne sont pas
+applicables aux marchandises originaires de ce pays ou territoire,
 à l’exclusion des marchandises des
-numéros 5001.0000, 5002.0000,
-ex 5007.2010 (tissus de pongée, habutaï, honan, shantung, corah et tissus
-similaires d’Extrême-Orient, de soie
-pure, non mélangés de bourre de soie,
-de déchets de bourre de soie ou
+nos 5001.0000, 5002.0000,
+ex 5007.2010 (tissus de pongée,
+habutaï, honan, shantung, corah et
+tissus similaires d’Extrême-Orient, de
+soie pure, non mélangés de bourre de
+soie, de déchets de bourre de soie ou
 d’autres textiles), 5101.1100/1900,
 5307.2000, 5310.1000/9000,
 5607.9020, ex 5608.9000 (produits en
@@ -424,9 +413,13 @@ jute et en coco), 5701.1000/5703.9000,
 ex 6305.9000 (produits en coco).
 
 X
+
+X
 X
 
 X
+X
+
 X
 
 X
@@ -439,60 +432,16 @@ A
 
 B
 
-FJ
-FM
-GA
-GD
-GE
-GH
-GI
-GM
-GN
+C
+
 GQ
-GS
-
-Iles Fidji
-Micronésie
-Gabon
-Grenade
-Géorgie
-Ghana
-Gibraltar
-Gambie
-Guinée
-Guinée équatoriale
-Géorgie du Sud et
-Iles Sandwich du Sud
-Guatemala
-Guam
-Guinée-Bissau
-Guyana
-Honduras
-Haïti
-Indonésie
-Inde
-Territoires britanniques de
-l’Océan Indien
-Irak
-Iran
-Jamaïque
-Kenya
-Kirghizistan
-Cambodge
-Kiribati
-Comores
-Saint-Kitts-et-Nevis
-Corée du Nord
-
 GT
-GU
 GW
 GY
 HN
 HT
 ID
 IN
-IO
 IQ
 IR
 JM
@@ -504,64 +453,27 @@ KM
 KN
 KP
 
-C
-
-D E
-
-X
-X
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
+Guinée équatoriale
+Guatemala
+Guinée-Bissau
+Guyana
+Honduras
+Haïti
+Indonésie
+Inde
+Irak
+Iran
+Jamaïque
+Kenya
+Kirghizistan
+Cambodge
+Kiribati
+Comores
+Saint-Kitts-et-Nevis
+Corée du Nord
 
 X
-Les droits de douane préférentiels des
-chap. 50 à 64 du tarif des douanes
-suisses (matières textiles et ouvrages
-en ces matières, chaussures) ainsi que
-du numéro 9405.9912 (abat-jour) ne
-sont pas applicables aux marchandises
-originaires de ce pays ou territoire,
-à l’exclusion des marchandises des
-numéros 5001.0000, 5002.0000,
-ex 5007.2010 (tissus de pongée,
-habutaï, honan, shantung, corah et
-tissus similaires d’Extrême-Orient, de
-soie pure, non mélangés de bourre de
-soie, de déchets de bourre de soie ou
-d’autres textiles), 5101.1100/1900,
-7
 
-632.911
-
-A
-
-Régime tarifaire en faveur des pays en voie de développement
-
-B
-
-C
-
-D E
-
-5307.2000, 5310.1000/9000,
-5607.9020, ex 5608.9000 (produits en
-jute et en coco), 5701.1000/5703.9000,
-5705.0000, 5805.0000, 6305.1000,
-ex 6305.9000 (produits en coco).
 KZ
 LA
 LC
@@ -571,11 +483,6 @@ LY
 MD
 ME
 MG
-MH
-ML
-MM
-MN
-MO
 
 Kazakhstan
 Laos
@@ -586,49 +493,29 @@ Libye
 Moldova
 Monténégro
 Madagascar
-Iles Marshall
-Mali
-Myanmar
-Mongolie
-Macao
-
-MP
-MR
-MS
-MU
-MV
-MW
-MY
-MZ
-
-Iles Mariannes du Nord
-Mauritanie
-Montserrat
-Maurice
-Maldives
-Malawi
-Malaisie
-Mozambique
-
-8
 
 X
+
+D E
+
 X
 
 X
 
 X
 X
+X
+X
+
 X
 Les droits de douane préférentiels des
-chap. 50 à 64 du tarif des douanes
-suisses (matières textiles et ouvrages
-en ces matières, chaussures) ainsi que
-du numéro 9405.9912 (abat-jour) ne
-sont pas applicables aux marchandises
-originaires de ce pays ou territoire, à
-l’exclusion des marchandises des
-numéros 5001.0000, 5002.0000,
+chap. 50 à 64 (matières textiles et
+ouvrages en ces matières, chaussures)
+ainsi que du no 9405.9912 (abat-jour)
+du tarif des douanes suisses ne sont pas
+applicables aux marchandises originaires de ce pays ou territoire,
+à l’exclusion des marchandises des
+nos 5001.0000, 5002.0000,
 ex 5007.2010 (tissus de pongée,
 habutaï, honan, shantung, corah et
 tissus similaires d’Extrême-Orient, de
@@ -640,22 +527,34 @@ d’autres textiles), 5101.1100/1900,
 jute et en coco), 5701.1000/5703.9000,
 5705.0000, 5805.0000, 6305.1000,
 ex 6305.9000 (produits en coco).
+
 X
 X
+
 X
+
 X
+7
 
 632.911
 
-Ordonnance sur les préférences tarifaires
+Régime tarifaire en faveur des pays en voie de développement
 
 A
 
 B
 
-C
-
-NC
+MH
+ML
+MM
+MN
+MR
+MS
+MU
+MV
+MW
+MY
+MZ
 NE
 NG
 NI
@@ -664,13 +563,10 @@ NR
 NU
 OM
 PA
-PE
-PF
 PG
 PH
 PK
-PM
-PN
+PW
 PY
 RW
 SA
@@ -685,9 +581,7 @@ SR
 ST
 SV
 SY
-TC
 TD
-TF
 TG
 TH
 TJ
@@ -696,13 +590,24 @@ TL
 TM
 TO
 TT
-TV
-TZ
-UA
-UG
-UM
 
-Nouvelle-Calédonie
+Iles Marshall
+Mali
+X
+Myanmar
+X
+Mongolie
+Mauritanie
+X
+Montserrat
+Maurice
+Maldives
+X
+Malawi
+X
+Malaisie
+Mozambique
+X
 Niger
 X
 Nigéria
@@ -713,18 +618,15 @@ Nauru
 Nioué
 Oman
 Panama
-Pérou
-Polynésie française
 Papouasie-Nouvelle-Guinée
 Philippines
 Pakistan
-Saint-Pierre-et-Miquelon
-Iles Pitcairn
+Palaos
 Paraguay
 Rwanda
 X
 Arabie saoudite
-Iles Salomon
+Salomon
 X
 Seychelles
 Soudan
@@ -741,10 +643,8 @@ Sao Tomé-et-Principe
 X
 El Salvador
 Syrie
-Iles Turks et Caicos
 Tchad
 X
-Terres australes françaises
 Togo
 X
 Thaïlande
@@ -755,14 +655,10 @@ X
 Turkménistan
 Tonga
 Trinité-et-Tobago
-Tuvalu
-X
-Tanzanie
-X
-Ukraine
-Ouganda
-X
-Océanie américaine
+
+8
+
+C
 
 D E
 
@@ -773,29 +669,32 @@ X
 X
 X
 
-X
-X
-
-9
-
 632.911
 
-Régime tarifaire en faveur des pays en voie de développement
+Ordonnance sur les préférences tarifaires
 
 A
 
 B
 
+C
+
+TV
+TZ
+UA
+UG
 UY
 UZ
 VC
 
+Tuvalu
+Tanzanie
+Ukraine
+Ouganda
 Uruguay
 Ouzbékistan
 Saint-Vincent-et-lesGrenadines
 Venezuela
-Iles Vierges britanniques
-Iles Vierges des Etats-Unis
 Vietnam
 Vanuatu
 Wallis-et-Futuna
@@ -805,9 +704,10 @@ Yémen
 Zambie
 Zimbabwe
 
+X
+X
+
 VE
-VG
-VI
 VN
 VU
 WF
@@ -817,20 +717,20 @@ YE
 ZM
 ZW
 
-10
-
-C
-
-X
-X
-X
-X
-
 D E
+
+X
+
+X
+X
+X
+X
+
+9
 
 632.911
 
-Ordonnance sur les préférences tarifaires
+Régime tarifaire en faveur des pays en voie de développement
 
 Annexe 211
 (art. 3 et 4)
@@ -861,7 +761,10 @@ exempt
 exempt
 
 11
+
 12
+
+10
 
 10.—
 10.—
@@ -896,9 +799,6 @@ Fr./100 kg brut
 30 10, 41 10
 42 10, 43 10
 50 10
-0205. 00 10
-0206. 10 11, 10 21
-10 91
 
 Contingents tarifaires; dispositions particulières
 
@@ -931,41 +831,32 @@ exempt
 10.—
 10.—
 9.—
-9.—
-9.—
-9.—
 
-Nouvelle teneur selon le ch. II al. 1 de l'O du 25 mars 2009, en vigueur depuis le
-1er avril 2009 (RO 2009 1149).
+Nouvelle teneur selon le ch. II al. 1 de l'O du 25 mars 2009 (RO 2009 1149). Mise à jour
+selon le ch. I al. 2 de l'O du 10 juin 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 2541). Pour l’Ukraine, la date d’entrée en vigueur sera fixée ultérieurement
+(ch. II de ladite modification).
 RS 632.10 annexe
-
-11
 
 632.911
 
+Ordonnance sur les préférences tarifaires
+
 N° du tarif
 
-Régime tarifaire en faveur des pays en voie de développement
-
 Taux préférentiel
-
-Contingents tarifaires; dispositions particulières
-
 applicable
 
-taux normal
-moins
-
+0205. 00 10
+0206. 10 11, 10 21
+10 91
 21 10, 22 10
 29 10
 30 10
-exempt
 30 91
 41 10
-exempt
 41 91
 49 10
-exempt
 49 91
 80 10
 90 10
@@ -979,67 +870,54 @@ exempt
 33 11, 33 91
 34 00
 36 10
-exempt
 36 91
 0208. 10 00
 30 00/50 00
-exempt
 90 10
-exempt
 90 90
-exempt
 0210. 11 10
-exempt
 11 91
 19 10
-exempt
 19 91
 0301. 10 00
-exempt
 92 00/93 00
-exempt
 99 10
-exempt
 0302. 19 00, 66 00
-exempt
 69 10, 70 00
-exempt
 0303. 29 00, 76 00
-exempt
 79 10, 80 00
-exempt
 0304. 19 20
-exempt
 29 10/29 20
-exempt
 0305. 20 00
-exempt
 30 10, 49 10
-exempt
 59 10, 69 10
-exempt
 0402. 21 11
 91 10
 0403. 10 10/10 20
-em13
 90 31, 90 41
-em
-90 49, 90 61
-em
-90 72/90 79
-em
-0405. 20 11, 20 91
-em
-
-40.—
-40.—
-
 13
 
-12
+exempt
+exempt
+exempt
 
-élément mobile
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 
+Contingents tarifaires; dispositions particulières
+
+taux normal
+moins
+
+9.—
+9.—
+9.—
+40.—
+40.—
 10.—
 30.—
 30.—
@@ -1060,18 +938,39 @@ em
 75.—
 75.—
 
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 25.—
 5.—
+em13
+em
+
+élément mobile
+
+11
 
 632.911
 
-Ordonnance sur les préférences tarifaires
-
 N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
 
 Taux préférentiel
 applicable
 
+90 49, 90 61
+90 72/90 79
+0405. 20 11, 20 91
 0406. 10 10
 10 20
 10 90
@@ -1081,6 +980,11 @@ applicable
 0408. 91 10
 99 10
 0409. 00 00
+
+em
+em
+em
+
 0504. 00 39
 0507. 10 00
 0511. 10 10
@@ -1117,8 +1021,12 @@ applicable
 10 20/10 21
 10 90/10 91
 20 10/20 11
-90 11/90 18
-90 20/90 21
+
+exempt
+exempt
+exempt
+
+12
 
 Contingents tarifaires; dispositions particulières
 
@@ -1136,12 +1044,6 @@ moins
 30.—
 19.—
 
-miel d’acacias
-autre
-
-exempt
-exempt
-exempt
 exempt
 exempt
 exempt
@@ -1166,6 +1068,10 @@ exempt
 exempt
 exempt
 5.—
+5.—
+exempt
+exempt
+exempt
 5.—
 
 17.—
@@ -1175,23 +1081,23 @@ exempt
 
 5.—
 
-exempt
-exempt
-exempt
-5.—
-exempt
-exempt
-
-13
+miel d’acacias
+autre
 
 632.911
 
-N° du tarif
+Ordonnance sur les préférences tarifaires
 
-Régime tarifaire en faveur des pays en voie de développement
+N° du tarif
 
 Taux préférentiel
 applicable
+
+90 11/90 18
+90 20/90 21
+
+exempt
+exempt
 
 90 30/90 31
 90 40/90 41
@@ -1243,82 +1149,79 @@ applicable
 60 11
 70 10/70 11
 70 90
-90 40/90 41
-90 50/90 51
-90 80
 
-14
+exempt
+exempt
+exempt
+5.—
+5.—
+5.—
+5.—
+5.—
+3.50
+3.50
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+3.50
+2.—
+2.—
+2.—
+2.—
+3.50
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+exempt
+5.—
+exempt
+5.—
+exempt
+exempt
+exempt
+exempt
+exempt
+5.—
+exempt
+exempt
+5.—
+5.—
+5.—
+5.—
+exempt
+5.—
 
 Contingents tarifaires; dispositions particulières
 
 taux normal
 moins
 
-exempt
-exempt
-exempt
-5.—
-5.—
-5.—
-5.—
-5.—
-3.50
-3.50
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-3.50
-2.—
-2.—
-2.—
-2.—
-3.50
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-exempt
-5.—
-exempt
-5.—
-exempt
-exempt
-exempt
-exempt
-exempt
-5.—
-exempt
-exempt
-5.—
-5.—
-5.—
-5.—
-exempt
-5.—
-5.—
-5.—
-
 3.50
 
 5.—
-5.—
+
+13
 
 632.911
 
-Ordonnance sur les préférences tarifaires
-
 N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
 
 Taux préférentiel
 applicable
 
+90 40/90 41
+90 50/90 51
+90 80
 90 83
 90 84
 90 99
@@ -1363,9 +1266,11 @@ applicable
 40 95
 0810. 10 10/10 11
 20 10/20 11
-20 20/20 21
-20 30
 
+14
+
+5.—
+5.—
 exempt
 5.—
 
@@ -1374,6 +1279,7 @@ Contingents tarifaires; dispositions particulières
 taux normal
 moins
 
+5.—
 5.—
 
 exempt
@@ -1385,12 +1291,6 @@ exempt
 10.—
 50 %
 
-CN
-autres pays que CN
-aulx et tomates, non mélangés: CN
-aulx et tomates, non mélangés: autres
-pays que CN
-
 exempt
 exempt
 exempt
@@ -1418,8 +1318,6 @@ exempt
 exempt
 exempt
 2.50
-exempt
-exempt
 exempt
 exempt
 exempt
@@ -1431,16 +1329,26 @@ exempt
 
 5.—
 
-15
+CN
+autres pays que CN
+aulx et tomates, non mélangés: CN
+aulx et tomates, non mélangés: autres
+pays que CN
 
 632.911
 
-N° du tarif
+Ordonnance sur les préférences tarifaires
 
-Régime tarifaire en faveur des pays en voie de développement
+N° du tarif
 
 Taux préférentiel
 applicable
+
+20 20/20 21
+20 30
+
+exempt
+exempt
 
 50 00/90 94
 90 96/90 99
@@ -1470,6 +1378,9 @@ applicable
 
 exempt
 exempt
+
+exempt
+exempt
 exempt
 exempt
 exempt
@@ -1491,9 +1402,6 @@ exempt
 1203. 00 90
 1204. 00 99
 1205. 10 31/10 39
-10 61/10 69
-90 31/90 39
-90 61/90 69
 
 exempt
 exempt
@@ -1511,31 +1419,23 @@ exempt
 exempt
 exempt
 exempt
-exempt
-exempt
-exempt
 
-16
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 
 Contingents tarifaires; dispositions particulières
 
 taux normal
 moins
-
-exempt
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
 
 22.50
 8.—
@@ -1544,19 +1444,23 @@ exempt
 5.—
 15.50
 
-Quinoa (Chenopodium quinoa),
-Amarante (Amaranthus tricolor) et
-Cañihua (Chenopodium pallidicaule)
+Quinoa (Chenopodium quinoa), Amarante (Amaranthus L.) et Cañihua
+(Chenopodium pallidicaule)
+
+15
 
 632.911
 
-Ordonnance sur les préférences tarifaires
-
 N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
 
 Taux préférentiel
 applicable
 
+10 61/10 69
+90 31/90 39
+90 61/90 69
 1206. 00 31/00 39
 00 61/00 69
 1207. 20 91/20 99
@@ -1580,6 +1484,9 @@ applicable
 1505. 00 99
 1506. 00 91/00 99
 
+exempt
+exempt
+exempt
 exempt
 exempt
 exempt
@@ -1651,6 +1558,8 @@ exempt
 exempt
 exempt
 
+16
+
 Contingents tarifaires; dispositions particulières
 
 taux normal
@@ -1688,13 +1597,11 @@ pour usages techniques
 pour usages techniques
 pour usages techniques
 
-17
-
 632.911
 
-N° du tarif
+Ordonnance sur les préférences tarifaires
 
-Régime tarifaire en faveur des pays en voie de développement
+N° du tarif
 
 Taux préférentiel
 applicable
@@ -1809,26 +1716,26 @@ exempt
 1805. 00 00
 1806. 10 10/90 69
 
-18
-
-exempt
-exempt
-em
-exempt
-em
-exempt
-em
-
 contingent tarifaire annuel de 7 000 t
 masse nette, uniquement pour l’alimentation humaine, non destiné au raffinage
 contingent tarifaire annuel de 10 000 t
 masse nette
 
+exempt
+exempt
+em
+exempt
+em
+exempt
+em
+
+17
+
 632.911
 
-Ordonnance sur les préférences tarifaires
-
 N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
 
 Taux préférentiel
 applicable
@@ -1880,6 +1787,9 @@ em
 em
 exempt
 
+exempt
+exempt
+
 2007. 10 00
 
 exempt
@@ -1914,6 +1824,11 @@ exempt
 99 98
 
 exempt
+exempt
+
+18
+
+exempt
 
 Contingents tarifaires; dispositions particulières
 
@@ -1930,11 +1845,6 @@ champignons, olives et câpres
 5.10
 4.20
 
-exempt
-exempt
-
-exempt
-exempt
 exempt
 exempt
 exempt
@@ -1954,13 +1864,11 @@ quetsche
 pas à base de fruits à pépin, cerises ou
 quetsche
 
-19
-
 632.911
 
-N° du tarif
+Ordonnance sur les préférences tarifaires
 
-Régime tarifaire en faveur des pays en voie de développement
+N° du tarif
 
 Taux préférentiel
 applicable
@@ -2013,8 +1921,6 @@ applicable
 90 21
 90 22
 90 99
-
-20
 
 exempt
 exempt
@@ -2076,11 +1982,13 @@ pas à base de fruits à pépin
 29.—
 40.—
 
+19
+
 632.911
 
-Ordonnance sur les préférences tarifaires
-
 N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
 
 Taux préférentiel
 applicable
@@ -2131,6 +2039,8 @@ applicable
 3811. 90 90/
 3813. 00 00
 
+20
+
 Contingents tarifaires; dispositions particulières
 
 taux normal
@@ -2139,10 +2049,11 @@ moins
 exempt
 6.40
 5.50
+exempt
+exempt
+
 Beedies
 
-exempt
-exempt
 exempt
 exempt
 exempt
@@ -2171,23 +2082,20 @@ exempt
 
 exempt
 exempt
+exempt
+exempt
+exempt
 
 30 %
 
 CN
 autres pays que CN
 
-exempt
-exempt
-exempt
-
-21
-
 632.911
 
-N° du tarif
+Ordonnance sur les préférences tarifaires
 
-Régime tarifaire en faveur des pays en voie de développement
+N° du tarif
 
 Taux préférentiel
 applicable
@@ -2237,8 +2145,6 @@ applicable
 6304. 99 90
 6305. 10 00
 
-22
-
 Contingents tarifaires; dispositions particulières
 
 taux normal
@@ -2280,11 +2186,13 @@ exempt
 50 %
 exempt
 
+21
+
 632.911
 
-Ordonnance sur les préférences tarifaires
-
 N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
 
 Taux préférentiel
 applicable
@@ -2297,6 +2205,8 @@ applicable
 6602. 00 00/
 9706. 00 00
 
+22
+
 Contingents tarifaires; dispositions particulières
 
 taux normal
@@ -2307,24 +2217,22 @@ exempt
 exempt
 exempt
 
+Ordonnance sur les préférences tarifaires
+
+632.911
+Annexe 2a14
+
+14
+
+Introduite par le ch. II al. 2 de l’O du 7 déc. 2007 (RO 2007 7053). Abrogée par le ch. II
+al. 2 de l'O du 25 mars 2009, avec effet au 1er avril 2009 (RO 2009 1149).
+
 23
 
 632.911
 
 Régime tarifaire en faveur des pays en voie de développement
 
-Annexe 2a14
-
-14
-
-24
-
-Introduite par le ch. II al. 2 de l’O du 7 déc. 2007 (RO 2007 7053). Abrogée par le ch. II
-al. 2 de l'O du 25 mars 2009, avec effet au 1er avril 2009 (RO 2009 1149).
-
-Ordonnance sur les préférences tarifaires
-
-632.911
 Annexe 3
 (art. 10)
 
@@ -2343,10 +2251,4 @@ chimiquement pur, à l’état solide)
 1er juillet 2008 – abaissement du tarif normal à concurrence de 80 %
 1er juillet 2009 – abaissement complet
 
-25
-
-632.911
-
-26
-
-Régime tarifaire en faveur des pays en voie de développement
+24
