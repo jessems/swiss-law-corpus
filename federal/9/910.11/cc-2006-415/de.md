@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Verordnung vom 16. Juni 2006 über Gebühren des Bundesamtes für Landwirtschaft (GebV-BLW)"
 short: "GebV-BLW"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20110101-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.11
 
 (GebV-BLW)
-vom 16. Juni 2006 (Stand am 1. Januar 2011)
+vom 16. Juni 2006 (Stand am 1. Juli 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -95,10 +95,10 @@ Gebührenbemessung
 2 Ist in den Anhängen kein Ansatz oder statt einer Pauschale ein Gebührenrahmen
 festgelegt, so werden die Gebühren, gegebenenfalls innerhalb des Rahmens, nach
 Zeitaufwand berechnet. Der Stundenansatz beträgt je nach erforderlicher Sachkenntnis des ausführenden Personals 90–200 Franken.
-3 Verursacht
+3 Verursacht eine Verfügung oder Dienstleistung, für die in den Anhängen ein An-
 
-eine Verfügung oder Dienstleistung, für die in den Anhängen ein
-Ansatz festgelegt ist, einen aussergewöhnlich hohen Aufwand, so werden die Gebühren nach Absatz 2 bemessen.
+satz festgelegt ist, einen aussergewöhnlich hohen Aufwand, so werden die Gebühren
+nach Absatz 2 bemessen.
 Art. 5
 
 Gebührenzuschlag
@@ -236,13 +236,15 @@ vergorenen Traubenmost (Art. 2 Abs. 1 Bst. b)
 250
 
 14
+
 15
 16
 17
 18
 
-Bereinigt gemäss Art. 61 Ziff. 2 der Pflanzenschutzverordnung vom 27. Okt. 2010, in
-Kraft seit 1. Jan. 2011 (AS 2010 6167).
+Bereinigt gemäss Art. 61 Ziff. 2 der Pflanzenschutzverordnung vom 27. Okt. 2010
+(AS 2010 6167) und Art. 85 Ziff. 2 der Pflanzenschutzmittelverordnung vom 12. Mai
+2010, in Kraft seit 1. Juli 2011 (AS 2010 2331).
 SR 910.18
 SR 910.181
 SR 912.1
@@ -334,16 +336,16 @@ Nachkontrollanbau pro Probe
 
 6
 
-Pflanzenschutzmittelverordnung vom 18. Mai 200521:
+Pflanzenschutzmittelverordnung vom 12. Mai 201021:
 
 6.1
 
-Behandlung eines Gesuchs für die Bewilligung eines Pflanzenschutzmittels, für das Unterlagen nach den Anhängen 2 und 3
-eingereicht werden müssen (Art. 11 Abs. 3 und 4)
+Behandlung eines Gesuchs für die Bewilligung eines Pflanzenschutzmittels, für das Unterlagen nach den Anhängen 5 und 6
+eingereicht werden müssen
 
 2500
 
-Behandlung eines Gesuchs um Bewilligung eines Pflanzenschutzmittels, für das sämtliche Unterlagen nach Anhang 3
+Behandlung eines Gesuchs um Bewilligung eines Pflanzenschutzmittels, für das sämtliche Unterlagen nach Anhang 6
 eingereicht werden müssen
 
 1400
@@ -368,37 +370,37 @@ Franken
 
 6.3
 
-Behandlung eines Gesuches um Bewilligung eines Pflanzenschutzmittels, für das nur ein Teil der Unterlagen nach
-Anhang 3 eingereicht werden muss
-
-400–1000
+Behandlung eines Gesuches um Bewilligung eines Pflanzenschutzmittels, für das nur ein Teil der Unterlagen nach Anhang
+6 eingereicht werden muss
 
 6.4
 
 Erteilung einer Bewilligung unter Verwendung von Daten
 einer früheren Gesuchstellerin für ein identisches Pflanzenschutzmittel mit Zustimmung der früheren Gesuchstellerin
 
-400
-
 6.5
 
 Versuche im Rahmen der Prüfung eines Gesuchs
-(Art. 13 Abs. 3) und Kontrollanalysen (Art. 64 Abs. 1):
+(Art. 24 Abs. 3) und Kontrollanalysen (Art. 80 Abs. 1):
 a. chemische und physikalisch-chemische Analysen
 b. biologische Analysen
+
+400–1000
+
+400
 
 30–500
 1900–11 000
 
 6.6
 
-Ausstellung eines Exportzertifikats (Art. 18)
+Ausstellung eines Exportzertifikats (Art. 20)
 
 60
 
 6.7
 
-Erteilung einer Verkaufserlaubnis (Art. 30)
+Erteilung einer Verkaufserlaubnis (Art. 43)
 
 200
 

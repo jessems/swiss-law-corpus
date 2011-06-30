@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordonnance du 16 juin 2006 relative aux émoluments perçus par l'Office fédéral de l'agriculture (OEmol-OFAG)"
 short: "OEmol-OFAG"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20110101-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par l’Office fédéral de l’agriculture
 910.11
 
 (OEmol-OFAG)
-du 16 juin 2006 (Etat le 1er janvier 2011)
+du 16 juin 2006 (Etat le 1er juillet 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -64,14 +64,14 @@ RO 2006 2689
 1
 RS 172.010
 2
-Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2315).
 3
 RS 910.1
 4
 RS 431.01
 5
-Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2315).
 6
 RS 172.041.1
@@ -127,7 +127,6 @@ Art. 7
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2006.
-
 8
 9
 10
@@ -139,14 +138,16 @@ La présente ordonnance entre en vigueur le 1er août 2006.
 
 Abrogé par l'art. 61 ch. 2 de l'O du 27 oct. 2010 sur la protection des végétaux, avec effet
 au 1er janv. 2011 (RO 2010 6167, 2011 1197).
-Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2315).
-Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Abrogé par le ch. I de l'O du 12 mai 2010, avec effet au 1er juillet 2010
 (RO 2010 2315).
-Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Introduit par le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2315).
-Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le
+1er juillet 2010 (RO 2010 2315).
+Introduit par le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2315).
-[RO 2000 2698, 2001 1191 art. 51 ch. 5, 2003 152 ch. II 5319, 2005 3035 art. 69 ch. 1]
+[RO 2000 2698, 2001 1191 art. 51 ch. 5, 2003 152 ch. II 5319, 2005 3035
+art. 69 ch. 1]
 
 910.11
 
@@ -240,13 +241,14 @@ de raisin partiellement fermentés (art. 2, al. 1, let. b)
 250
 
 14
+
 15
 16
 17
 18
 
-Mise à jour selon l'art. 61 ch. 2 de l'O du 27 oct. 2010 sur la protection des végétaux, en
-vigueur depuis le 1er janv. 2011 (RO 2010 6167).
+Mise à jour selon selon l'art. 61 ch. 2 de l'O du 27 oct. 2010 sur la protection des
+végétaux, (RO 2010 6167) et l'art. 85 ch. 2 de l'O du 12 mai 2010 sur les produits phytosanitaires, en vigueur le 1er juillet 2011 (RO 2010 2331).
 RS 910.18
 RS 910.181
 RS 912.1
@@ -339,19 +341,17 @@ Contrôle cultural, par échantillon
 
 6
 
-Ordonnance du 18 mai 2005 sur les produits phytosanitaires21:
+Ordonnance du 12 mai 2010 sur les produits phytosanitaires21
 
 6.1
 
-Traitement d’une demande d’autorisation d’un produit
-phytosanitaire pour laquelle les documents visés aux annexes 2
-et 3 doivent être produits (art. 11, al. 3 et 4)
+Traitement d’une demande d’autorisation d’un produit phytosanitaire pour laquelle les documents visés aux annexes 5 et 6
+doivent être produits
 
 2500
 
-Traitement d’une demande d’autorisation d’un produit
-phytosanitaire pour laquelle tous les documents visés
-à l’annexe 3 doivent être produits
+Traitement d’une demande d’autorisation d’un produit phytosanitaire pour laquelle tous les documents visés à l’annexe 6
+doivent être produits
 
 1400
 
@@ -375,9 +375,10 @@ Francs
 
 6.3
 
-Traitement d’une demande d’autorisation d’un produit
-phytosanitaire pour laquelle seulement une partie
-des documents visés à l’annexe 3 doit être produite
+Traitement d’une demande d’autorisation d’un produit phytosanitaire pour laquelle seulement une partie des documents
+visés à l’annexe 6 doit être produite
+
+400–1000
 
 6.4
 
@@ -385,14 +386,12 @@ Octroi d’une autorisation pour laquelle des informations
 concernant un produit phytosanitaire identique, provenant d’un
 précédent requérant, ont été utilisées avec son consentement
 
-400–1000
-
 400
 
 6.5
 
-Essais dans le cadre de l’examen d’une demande (art. 13, al. 3)
-et analyses de contrôle (art. 64, al. 1):
+Essais dans le cadre de l’examen d’une demande (art. 24, al. 3)
+et analyses de contrôle (art. 80, al. 1):
 a. analyses chimiques et physico-chimiques
 30–500
 b. analyses biologiques
@@ -400,13 +399,13 @@ b. analyses biologiques
 
 6.6
 
-Etablissement d’un certificat d’exportation (art. 18)
+Etablissement d’un certificat d’exportation (art. 20)
 
 60
 
 6.7
 
-Etablissement d’une permission de vente (art. 30)
+Etablissement d’une permission de vente (art. 43)
 
 200
 
@@ -614,8 +613,8 @@ de lait; au maximum
 5 par utilisateur de
 lait
 
-Introduite par le ch. II al. 1 de l’O du 12 mai 2010 (RO 2010 2315). Mise à jour selon le
-ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5853).
+Introduite par le ch. II al. 1 de l'O du 12 mai 2010 (RO 2010 2315). Mise à jour selon le
+ch. I de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5853).
 RS 919.117.72
 
 7
