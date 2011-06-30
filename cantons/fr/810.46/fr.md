@@ -1,175 +1,134 @@
 ---
 jurisdiction: "FR"
 number: "810.46"
-title: "Tarif über die Kosten der Einsatzzentren bei Katastrophen oder Verunreinigungen"
+title: "Verordnung über die Einsatzkosten bei Verschmutzungen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/20666/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/20669/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4733"
 format: "pdf"
 ---
 
 810.46
-Tarif
-du 24 octobre 1988
+Ordonnance
+du 15 juin 2011
 
-concernant les frais des centres d’intervention en cas de
-catastrophe ou de pollution
+concernant les frais d’intervention en cas de pollution
 
 Le Conseil d’Etat du canton de Fribourg
-Vu l’arrêté du 3 avril 1973 concernant les frais d’interventions en cas de
-catastrophe et de pollution par hydrocarbures ou autres liquides polluants ;
-Vu l’arrêté du 15 décembre 1987 concernant la désignation et la répartition
-des frais des centres d’intervention pour les cas de catastrophe atomique ou
-chimique ;
-Sur la proposition de la Direction des travaux publics,
+Vu l’article 55 de la loi du 18 décembre 2009 sur les eaux (LCEaux) ;
+Sur la proposition de la Direction de l’aménagement, de l’environnement et
+des constructions,
 
 Arrête :
 Art. 1
-Le présent tarif régit les frais des centres d’intervention en cas de
-catastrophe atomique ou chimique et en cas de pollution par hydrocarbures
-ou autres liquides polluants.
+La présente ordonnance fixe le tarif des frais d’intervention en cas de
+pollution impliquant des substances polluantes.
 Art. 2
-Les frais d’intervention sont calculés sur la base du tarif suivant :
-a) Véhicules lourds (camion hydrocarbures/chimie, tonnepompe lourd, camion-poudre, pionnier lourd, camion
-échelle)
-– prix de base, par sortie, jusqu’à 2 heures
-(sans chauffeur)
-– par heure supplémentaire d’utilisation
-(sans chauffeur)
-b) Véhicules légers (voiture, véhicule tout terrain)
-– prix de base, par sortie, jusqu’à 2 heures
-(sans chauffeur)
-
+Les frais d’intervention sont calculés comme il suit :
 Fr.
 
+a) Personnel
+1. Par intervenant ou intervenante,
+sans distinction de grade ou de fonction, par heure
+35.–
+2. Indemnité de subsistance
+– petit déjeuner et repas principal
+selon le règlement
+du personnel de l’Etat
+(RPers), annexe III
+– collation
+frais effectifs
+b) Véhicule lourd (> 3,5 t)
+– prix de base, par sortie (sans chauffeur)
 170.–
-50.–
-
+– par trente minutes d’utilisation (sans chauffeur)
+65.–
+c) Véhicule léger ( 3,5 t)
+– prix de base, par sortie (sans chauffeur)
 110.–
+– par trente minutes d’utilisation (sans chauffeur)
+30.–
 1
 
-Centres d'intervention, frais – T
+Frais d'intervention en cas de pollution – O
+
+d) Indemnité kilométrique
+– pour véhicule lourd, par kilomètre
+– pour véhicule léger, par kilomètre
+e) Remorque hydrocarbures
+– prix de base, par sortie
+– par trente minutes d’utilisation
+f) Bateau (sans pilote)
+1. Grand bateau
+– prix de base, par sortie
+– par trente minutes d’utilisation
+2. Petit bateau
+– prix de base, par sortie
+– par trente minutes d’utilisation
+3. Carburant
+g) Pompe de transvasement
+– électrique, par intervention
+– pneumatique, par intervention
+– manuelle, par intervention
+h) Matériel, autre engin et consommable
+– utilisé
+
+– endommagé
+i) Moyens privés réquisitionnés
+j) Intervention de corps de sapeurs-pompiers
+d’autres cantons
+k) Frais administratifs
 
 810.46
 
-–
-
-c)
-
-d)
-e)
-
-f)
-
-g)
-
-h)
-
-par heure supplémentaire d’utilisation
-(sans chauffeur)
-30.–
-Remorques
-1. Remorques hydrocarbures
-– prix de base par sortie, jusqu’à 2 heures
+3.50
+1.20
 70.–
-– par heure supplémentaire d’utilisation
-20.–
-2. Remorques d’éclairage
-– prix de base par sortie
-70.–
-– par heure d’utilisation (sans mécanicien)
-50.–
-3. Remorques à quatre roues, par heure d’utilisation
-20.–
-Fût Kaiser
-– par heure d’utilisation
+15.–
+
+170.–
+65.–
+110.–
+65.–
+prix effectif
+200.–
+100.–
 40.–
-Bateau (sans pilote)
-1. Petit bateau
-– prix de base, par sortie, jusqu’à 2 heures
-40.–
-– par heure supplémentaire d’utilisation
-20.–
-2. Grand bateau
-– prix de base, par sortie, jusqu’à 2 heures
-80.–
-– par heure supplémentaire d’utilisation
-40.–
-Matériel
-Le matériel endommagé et les produits utilisés au cours
-de l’intervention sont facturés au prix du catalogue.
-Personnel
-1. Par homme, sans distinction de grade ou de
-fonction, par heure
-25.–
-2. Une indemnité de subsistance est, en outre, versée
-aux hommes qui, en raison de l’intervention, sont
-absents de leur domicile au moment du repas :
-– Petit déjeuner
-6.–
-– Repas principal
-20.–
-– Collation
-frais effectifs
-Fr./km
-Transport des hommes et des véhicules de traction
-– par voiture automobile
-–.60
+selon le tarif des
+interventions des centres
+de renfort de l’ECAB
+prix catalogue
+prix effectif
+tarif du canton prestataire
+5 % du total final
+(minimum 10 francs,
+maximum 500 francs)
+
+Art. 3
+Les personnes participant aux cours et aux exercices sont indemnisées de la
+manière suivante :
+
 2
 
-Centres d'intervention, frais – T
+Frais d'intervention en cas de pollution – O
 
 810.46
 
-– par jeep
-2.–
-– par camion jusqu’à 3,5 t
-2.–
-– par camion de plus de 3,5 t
-3.–
-i) Frais administratifs
-Un émolument variant entre 30 francs et 500 francs est perçu pour la
-couverture des frais administratifs.
-Art. 3
-Pour leur participation aux interventions, aux cours et aux exercices, les
-hommes sont indemnisés sur la base du tarif suivant :
-Fr.
-a) Interventions
-1. Par heure de service, sans distinction de grade ou de
-fonction et sans majoration pour service de nuit
-25.–
-2. Indemnité de subsistance :
-– Petit déjeuner
-6.–
-– Repas principal
-20.–
-– Collation
-frais effectifs
-b) Cours cantonaux
-Les hommes sont indemnisés selon le tarif de l’Etablissement cantonal
-d’assurance des bâtiments.
-c) Exercices
-Les hommes sont indemnisés selon le tarif propre à chaque corps de
-sapeurs-pompiers.
+a) cours cantonaux et fédéraux : tarif selon l’ordonnance de l’ECAB du 30
+novembre 2006 concernant les subsides alloués pour l’instruction de
+sapeurs-pompiers par l’Etablissement cantonal d’assurance des
+bâtiments ;
+b) exercices : tarif propre à chaque corps de sapeurs-pompiers.
 Art. 4
-Les indemnités dues aux hommes (art. 2 let. g ch. 1 et art. 3 let. a ch. 1)
-sont adaptées tous les deux ans à l’évolution de l’indice des prix à la
-consommation pour autant que cet indice ait subi une modification d’au
-moins 5 % (indice de référence : novembre 1988).
+Les frais de personnel selon l’article 2 let. a ch. 1 sont adaptés tous les deux
+ans à l’évolution de l’indice des prix à la consommation, à la condition que
+cet indice ait subi une modification d’au moins 5 points (indice de
+référence : 117,2 pts, avril 2011).
 Art. 5
-Le tarif du 3 avril 1973 concernant les interventions en cas de catastrophe
-ou de pollution par hydrocarbures ou autres liquides polluants est abrogé.
+Le tarif du 24 octobre 1988 concernant les frais des centres d’intervention
+en cas de catastrophe ou de pollution (RSF 810.46) est abrogé.
 Art. 6
-1 Ce tarif entre en vigueur le 1er janvier 1989.
+La présente ordonnance entre en vigueur le 1er juillet 2011.
+
 3
-
-Centres d'intervention, frais – T
-
-810.46
-
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-
-imprimé en livrets.
-
-4
