@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "253.100"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2009-08-10"
-source: "https://www.lexfind.ch/tolv/14157/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/14160/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3409"
 format: "pdf"
 ---
@@ -13,291 +13,13 @@ format: "pdf"
 
 253.100
 
-Übertretungsstrafgesetz
-
-Inhalt
-
-I. Allgemeine Bestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-1
-
-Polizeiübertretungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Verordnungsrecht in ausserordentlichen und dringenden Fällen . . . . . .
-Bekanntmachung von Verordnungen und behördlichen Vorschriften . .
-Anwendbarkeit des Schweizerischen Strafgesetzbuches . . . . . . . . . . . . .
-Räumliche Geltung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Vorsatz und Fahrlässigkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Versuch . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Teilnahme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Bussen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Haft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Busse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Einziehung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Straferlass . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Zusammentreffen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Untersuchungshaft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-1
-1
-1
-2
-2
-2
-2
-2
-2
-2
-3
-3
-3
-3
-3
-
-II. Besondere Bestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-4
-
-A. Öffentliche Sicherheit und Ordnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Diensterschwerung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Unterlassung der Nothilfe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Selbsthilfe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Menschenansammlungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Gefährliche Einrichtungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Betreten verbotener Orte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Strassenanschläge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Plakatwerbung für Alkohol und Tabak auf privatem Grund . . . . . . . . . .
-Strassenverkehr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Anwerbung auf Allmend . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Unterhalt der Erschliessungsanlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Kehrichtabfuhr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Verrichten der Notdurft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Öffentliches Baden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Betteln und Kollektieren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Öffentliche Ruhetage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Immissionen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Lärm und Unfug . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Lautsprecheranlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Lärmende Tätigkeit während der Nacht . . . . . . . . . . . . . . . . . . . . . . . . . .
-Ausschank von Alkohol an Betrunkene und Streitigkeiten
-in Wirtschaften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Rauschzustand . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Verkaufsverbot von Tabakwaren an Minderjährige . . . . . . . . . . . . . . . . .
-Glücksspielautomaten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Verkehr mit Gefangenen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Strassenprostitution . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Salonprostitution . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-4
-4
-4
-4
-4
-4
-5
-5
-5
-5
-5
-5
-6
-6
-6
-6
-6
-6
-6
-6
-6
-7
-7
-7
-7
-7
-7
-8
-
-I
-1. 5. 2011 87
-
-253.100
-
-Übertretungsstrafrecht
-
-B. Versammlungen und Veranstaltungen . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Nicht bewilligte Versammlungen und Demonstrationen . . . . . . . . . . . . .
-Ordnung und Sicherheit bei Versammlungen . . . . . . . . . . . . . . . . . . . . . .
-Öffentliche Veranstaltungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Fasnacht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-8
-8
-8
-8
-9
-
-C. Öffentliche Betriebe und Werke . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Öffentliche Transportmittel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Rheinhäfen und Schiffahrt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Öffentliche Gas-, Wasser- und Elektrizitätseinrichtungen . . . . . . . . . . . .
-Bestattungs- und Friedhofwesen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-9
-9
-9
-9
-9
-
-D. Öffentliche Pflichten und Abgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Niederlassung und Aufenthalt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Amtliche Ausweise . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Schulpflicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Feuerwehrdienstpflicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Namensführung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Steuerpflicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Öffentliche Versicherungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Salzregal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Energiesparmassnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Umweltschutz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-9
-9
-10
-10
-10
-10
-10
-10
-10
-10
-11
-
-E. Öffentliches und privates Eigentum . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Schutz von öffentlichem und privatem Eigentum . . . . . . . . . . . . . . . . . . .
-Schutz der Allmend und der öffentlichen Anlagen . . . . . . . . . . . . . . . . . .
-Wassernutzung und Abwassergebühren . . . . . . . . . . . . . . . . . . . . . . . . . .
-Öffentliche Brunnen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Schutz- und Rettungseinrichtungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Alarmeinrichtungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Grenzzeichen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Gefährdung durch Gegenstände und Flüssigkeiten . . . . . . . . . . . . . . . . .
-Gesundheitswidriges Wohnen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Parkieren auf Privatboden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-11
-11
-12
-12
-12
-12
-12
-12
-12
-13
-13
-
-F. Gewerbe und Arbeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Akademische Grade und Diplome . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Advokatur und Notariat . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Medizinalberufe und Tätigkeiten im Bereich der Komplementärmedizin . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Arzneien . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Berufliche Leistungsfähigkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Gewerbebetriebe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Öffentliche Ruhetage, Ladenschlusszeiten der Verkaufslokale . . . . . . .
-Preisangaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Wirtschaftsbetriebe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Märkte und Messen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Ganten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Handel mit Wertgegenständen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Wertpapierhandel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Wach- und Schliessgeschäfte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Privatdetektive . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Kaminfeger . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Hausieren und Trödeln . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Berufsbildung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Jugendliche Arbeitnehmer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Pflegekinder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Siegel und Stempel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Baupolizeiliche Bestimmungen und Sicherungsmassnahmen bei Bauten
-
-13
-13
-13
-
-II
-
-13
-14
-14
-14
-14
-14
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-16
-16
-16
-
-Übertretungsstrafgesetz
-
-253.100
-
-G. Tiere und Pflanzen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Halten gefährlicher Tiere . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Scheumachen, Hetzen und Lärm von Tieren . . . . . . . . . . . . . . . . . . . . . . .
-Halten von Hunden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Fischerei . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Natur- und Landschaftsschutz; Schädlingsbekämpfung . . . . . . . . . . . . . .
-
-16
-16
-17
-17
-17
-17
-
-H. Waffen, Munition, Sprengstoffe und Feuer . . . . . . . . . . . . . . . . . . . . . . . .
-Waffen und Munition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Schiessen und Feuerwerk . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Feuergefahr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-17
-17
-18
-18
-
-III. Schlussbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-18
-
-Aufhebung des bisherigen Rechts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Inkrafttreten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-18
-18
-
-III
-1. 5. 2011 87
-
-Übertretungsstrafgesetz
-
-253.100
-
 Übertretungsstrafgesetz 1)
-Vom 15. Juni 1978 (Stand 10. August 2009)
+Vom 15. Juni 1978 (Stand 1. Juli 2011)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf Art. 335 Ziff. 1 StGB 2), nach Einsichtnahme in den
 Ratschlag des Regierungsrates Nr. 05.0022.01 vom 18. Januar 2005
 und den Bericht der Justiz-, Sicherheits- und Sportkommission
-Nr. 05.0022.02 vom 18. Oktober 2006, 3)
+Nr. 05.0022.02 3)
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -313,7 +35,8 @@ mit Strafe bedroht sind.
 
 § 2.
 
-Verordnungsrecht in ausserordentlichen und dringenden Fällen
+Verordnungsrecht in ausserordentlichen und dringenden
+Fällen
 
 In ausserordentlichen und dringenden Fällen kann der Regierungsrat, auch ohne durch Gesetz dazu ermächtigt zu sein, eine Verordnung mit Strafbestimmungen erlassen.
 2
@@ -324,10 +47,11 @@ Sofern die Verordnung nach einem Jahr nicht vom Grossen Rat verlängert wird, tr
 
 § 3.
 
-Bekanntmachung von Verordnungen und behördlichen Vorschriften
+Bekanntmachung von Verordnungen und behördlichen
+Vorschriften
 
-1
 Verordnungen und behördliche Vorschriften sind gehörig zu publizieren. Die Publikation geschieht durch das Kantonsblatt; in dringenden Fällen, namentlich, wenn es sich um vorübergehende Massnahmen handelt, genügt auch eine andere angemessene Form der Publikation.
+1
 
 Titel in der Fassung von Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
 2)
@@ -337,19 +61,15 @@ Ingress in der Fassung von Abschn. II Ziff. 2 des GRB vom 15. 11. 2006
 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
 1)
 
-1.1.2011
-
-86
-
 1
 
 253.100
 
 Übertretungsstrafrecht
 
-2
 Behördliche Vorschriften von geringerer Bedeutung können durch
 Verbotstafeln bekanntgemacht werden.
+2
 
 § 4.
 
@@ -357,7 +77,6 @@ Anwendbarkeit des Schweizerischen Strafgesetzbuches
 
 Die Allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches über die Übertretungen sind anwendbar, soweit dieses Gesetz
 keine abweichenden Vorschriften enthält.
-
 1
 
 § 5.
@@ -373,7 +92,6 @@ Sinne dieses Gesetzes verübt.
 Vorsatz und Fahrlässigkeit
 
 Sofern nicht nach Wortlaut oder Sinn dieses Gesetzes nur die vorsätzliche Begehung mit Strafe bedroht ist, ist auch strafbar, wer fahrlässig handelt.
-
 1
 
 § 7.
@@ -389,7 +107,6 @@ den vom Gesetz ausdrücklich bestimmten Fällen bestraft.
 Teilnahme
 
 Der Anstifter wird wie der Täter bestraft. Der Gehilfe ist nur strafbar, wenn dieses Gesetz dies ausdrücklich bestimmt.
-
 1
 
 § 9. 4)
@@ -401,7 +118,7 @@ Die Übertretungen werden mit Busse bedroht.
 Der Richter, spricht für den Fall, dass die Busse schuldhaft nicht bezahlt wird, im Urteil eine Ersatzfreiheitsstrafe von mindestens einem
 Tag und höchstens drei Monaten aus.
 3
-Mit Zustimmung des Täters kann der Richter an Stelle der ausge sprochenen Busse gemeinnützige Arbeit bis zu 360 Stunden anordnen.
+Mit Zustimmung des Täters kann der Richter an Stelle der ausgesprochenen Busse gemeinnützige Arbeit bis zu 360 Stunden anordnen.
 1
 
 § 10. 5)
@@ -434,13 +151,19 @@ Der Vollzug der Busse wird durch die Strafprozessordnung 7) geregelt. 8)
 ... 10)
 1
 
-§ 12. 11) Einziehung
+§ 12. 11)
+
+Einziehung
+
 Auf Einziehung kann nur in den von diesem Gesetz ausdrücklich bestimmten Fällen erkannt werden. Die Einziehung erfolgt durch den
 Richter. Die Polizei ist in diesen Fällen zur vorläufigen Beschlagnahme berechtigt. Erfolgt keine Verzeigung, so fällt die Beschlagnahme
 dahin.
 1
 
-§ 13. 12) Straferlass
+§ 13. 12)
+
+Straferlass
+
 § 14.
 
 Zusammentreffen
@@ -449,8 +172,10 @@ Hat jemand durch dieselbe Handlung neben einer kantonalen Übertretungsstrafe ei
 Strafe erwirkt, so wird die kantonale Übertretung nicht verfolgt.
 1
 
-§ 15. 13) Untersuchungshaft
+§ 15. 13)
 1
+
+Untersuchungshaft
 
 Die Untersuchungshaft ist auf die erkannte Busse anzurechnen.
 
@@ -480,10 +205,6 @@ seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
 seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
 6)
 
-1.1.2011
-
-86
-
 3
 
 253.100
@@ -500,11 +221,14 @@ Diensterschwerung
 Wer Polizeiangestellten oder anderen öffentlichen Angestellten mit
 polizeilichen Aufsichtspflichten die Ausübung ihres Dienstes erschwert.
 2
-Wer behördlichen Anordnungen nicht nachkommt und insbesondere
-die Nennung seines Namens und seiner Adresse verweigert oder hierüber falsche Angaben macht.
+Wer behördlichen Anordnungen nicht nachkommt und insbesondere die Nennung seines Namens und seiner Adresse verweigert oder
+hierüber falsche Angaben macht.
 1
 
-§ 17. 14) Unterlassung der Nothilfe
+§ 17. 14)
+
+Unterlassung der Nothilfe
+
 Wer vorsätzlich bei Unglücksfällen oder Gefahr der polizeilichen
 Aufforderung, Nothilfe zu leisten, ohne genügenden Grund nicht
 nachkommt.
@@ -538,7 +262,6 @@ Geländern oder anderen zureichenden Sicherungsmitteln versieht.
 Wer Kellerzugänge oder andere gefährliche Vertiefungen an allgemein zugänglichen Orten, in Häusern, Höfen oder Gärten nicht genügend bedeckt, nicht umzäunt hält oder offen lässt.
 3
 Der Richter kann auf Antrag der zuständigen Behörde die Beseitigung der gefährlichen Einrichtungen oder die Sicherung der gefährlichen Örtlichkeiten auf Kosten des Verpflichteten verfügen.
-
 1
 
 14)
@@ -557,7 +280,6 @@ Der Richter kann auf Antrag der zuständigen Behörde die Beseitigung der gefäh
 Betreten verbotener Orte
 
 Wer Verbote über das Betreten oder Benützen von allgemein zugänglichen Orten missachtet.
-
 1
 
 § 22.
@@ -577,12 +299,16 @@ Versuch und Gehilfenschaft sind strafbar. Das Anschlagmaterial
 kann eingezogen werden.
 1
 
-§ 22 a. 15)Plakatwerbung für Alkohol und Tabak auf privatem Grund
-1
+§ 22a. 15)
+
+Plakatwerbung für Alkohol und Tabak auf privatem
+Grund
+
 Wer Plakatwerbung für alkoholische Getränke, Wein und Bier ausgenommen, oder für Tabak auf vom öffentlichen Grund einsehbarem
 privatem Grund anbringt oder anbringen lässt.
 2
 Versuch und Gehilfenschaft sind strafbar.
+1
 
 § 23.
 
@@ -591,18 +317,22 @@ Strassenverkehr
 Wer den kantonalen Vorschriften über den Strassenverkehr zuwiderhandelt.
 1
 
-§ 23 a. 16)Anwerbung auf Allmend
+§ 23a. 16)
+
+Anwerbung auf Allmend
+
 Wer durch täuschende oder unlautere Methoden Passantinnen und
 Passanten auf der Allmend anwirbt oder anzuwerben versucht.
 2
 Die Polizei ist befugt, Anwerbende von einzelnen Orten oder generell wegzuweisen, wenn Anzeichen dafür bestehen, dass bei der Anwerbung widerrechtliche, insbesondere täuschende oder sonst unlautere Methoden angewendet oder Passantinnen und Passanten in unzumutbarer Weise belästigt werden.
-
 1
 
-§ 24. 17) Unterhalt der Erschliessungsanlagen
+§ 24. 17)
+
+Unterhalt der Erschliessungsanlagen
+
 Wer den Vorschriften über den Unterhalt der Erschliessungsanlagen
 zuwiderhandelt.
-
 1
 
 § 22a eingefügt durch GRB vom 10. 11. 2004 (wirksam seit 1. 7. 2005;
@@ -615,10 +345,6 @@ Ratschlag Nr. 9278).
 15)
 
 16)
-
-1.1.2011
-
-86
 
 5
 
@@ -647,7 +373,6 @@ Wer an Orten, wo es durch behördliche Vorschriften verboten ist,
 badet.
 2
 Wer gegen die Benützungsvorschriften der öffentlichen Badeanstalten verstösst.
-
 1
 
 § 28.
@@ -675,7 +400,6 @@ Immissionen
 Wer durch Lärm, Erschütterungen, Staub, Rauch, Russ, Geruch
 oder gesundheitsschädigende Abgase trotz behördlicher Mahnung die
 Nachbarschaft übermässig belästigt.
-
 1
 
 § 31.
@@ -685,7 +409,6 @@ Lärm und Unfug
 Wer ungebührlichen Lärm verursacht oder groben Unfug verübt.
 2
 Die Polizei ist befugt, Zuwiderhandelnde in polizeilichen Gewahrsam zu nehmen, aus welchem sie, sobald die Gefahr weiterer Störungen wegfällt, spätestens aber nach 24 Stunden, zu entlassen sind.
-
 1
 
 § 32.
@@ -695,7 +418,6 @@ Lautsprecheranlagen
 Wer ohne behördliche Bewilligung auf der Allmend bewilligungspflichtige Lautsprecheranlagen verwendet.
 2
 Diese können eingezogen werden.
-
 1
 
 § 33.
@@ -704,7 +426,6 @@ Lärmende Tätigkeit während der Nacht
 
 Wer ohne behördliche Bewilligung oder ohne Zustimmung der
 Nachbarn in der Zeit von 22.00–7.00 Uhr eine lärmende Tätigkeit verrichtet.
-
 1
 
 6
@@ -724,7 +445,10 @@ Wer in einem Rauschzustand andere in Gefahr bringt oder Grund zu
 Die Polizei ist befugt, Zuwiderhandelnde in polizeilichen Gewahrsam zu nehmen, aus welchem sie, sobald die Gefahr weiterer Störungen wegfällt, spätestens aber nach 24 Stunden, zu entlassen sind.
 1
 
-§ 35 a. 19)Verkaufsverbot von Tabakwaren an Minderjährige
+§ 35a. 19)
+
+Verkaufsverbot von Tabakwaren an Minderjährige
+
 Wer Tabakwaren an Minderjährige verkauft. Das Verkaufspersonal
 ist berechtigt und bei Zweifeln über die Volljährigkeit der Kundinnen
 und Kunden verpflichtet, das Alter mittels einer Ausweisprüfung zu
@@ -736,7 +460,10 @@ Für die vom Gesundheitsdepartement durchzuführenden Kontrollen
 können Testkäufe durch Minderjährige vorgenommen werden.
 1
 
-§ 36. 20) Glücksspielautomaten
+§ 36. 20)
+
+Glücksspielautomaten
+
 § 37.
 
 Verkehr mit Gefangenen
@@ -764,20 +491,17 @@ dieses GRB enthält folgende Übergangsbestimmung: Für die Umsetzung des
 Verbots des Verkaufs von Tabakwaren über Automaten gilt eine Übergangsfrist bis 31. Dezember 2009.
 20)
 § 36 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirk sam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
-
 18)
-
-1.1.2011
-
-86
 
 7
 
 253.100
+§ 38a. 21)
 
 Übertretungsstrafrecht
 
-§ 38 a. 21)Salonprostitution
+Salonprostitution
+
 Wer die Prostitution betreibt und dadurch eine unzumutbare Belästigung der Anwohner veranlasst.
 2
 Das zuständige Departement kann bei unzumutbarer Belästigung
@@ -786,7 +510,6 @@ der Nachbarschaft die Schliessung des Salons anordnen. 22)
 Der Schliessungsverfügung hat eine behördliche Androhung vorauszugehen.
 4
 Bei der Interessenabwägung kommt dem Standort des Salons besondere Bedeutung zu.
-
 1
 
 B. Versammlungen und Veranstaltungen
@@ -816,7 +539,6 @@ Waffen und Gegenstände können eingezogen werden.
 4
 Wer sich bei bewilligungspflichtigen Versammlungen, Demonstrationen und sonstigen Menschenansammlungen unkenntlich macht. Es
 können Ausnahmen bewilligt werden. 23)
-
 1
 
 § 41.
@@ -825,7 +547,6 @@ können Ausnahmen bewilligt werden. 23)
 
 Wer ohne behördliche Bewilligung gegen Bezahlung öffentliche
 Aufführungen, Vorstellungen, Konzerte, Tanzveranstaltungen, Sportanlässe durchführt oder den gemachten Auflagen zuwiderhandelt.
-
 1
 
 § 38a samt Titel beigefügt durch GRB vom 11. 9. 1996 (wirksam seit 27. 10.
@@ -844,8 +565,8 @@ Aufführungen, Vorstellungen, Konzerte, Tanzveranstaltungen, Sportanlässe durch
 
 253.100
 
-2
 Die Polizei kann nicht bewilligte Veranstaltungen jederzeit aufheben.
+2
 
 § 42.
 1
@@ -855,7 +576,10 @@ Fasnacht
 Wer den Vorschriften über die Fasnacht zuwiderhandelt.
 
 C. Öffentliche Betriebe und Werke
-§ 43. 24) Öffentliche Transportmittel
+§ 43. 24)
+
+Öffentliche Transportmittel
+
 § 44.
 
 Rheinhäfen und Schiffahrt
@@ -904,12 +628,7 @@ Wer bei ihm wohnende Personen verheimlicht.
 § 43 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirk sam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
 25)
 § 44 Abs. 2: Jetzt Rheinpolizei.
-
 24)
-
-1.1.2011
-
-86
 
 9
 
@@ -918,7 +637,6 @@ Wer bei ihm wohnende Personen verheimlicht.
 Übertretungsstrafrecht
 
 Wer den Wechsel der Wohnung oder des Geschäftslokals nicht anzeigt.
-
 4
 
 § 48.
@@ -926,16 +644,17 @@ Wer den Wechsel der Wohnung oder des Geschäftslokals nicht anzeigt.
 Amtliche Ausweise
 
 Wer durch falsche Angaben die Ausstellung eines amtlichen Ausweises erwirkt.
-
 1
 
-§ 49. 26) Schulpflicht
+§ 49. 26)
+
+Schulpflicht
+
 § 50.
 
 Feuerwehrdienstpflicht
 
 Wer den Vorschriften über die Feuerwehrdienstpflicht zuwiderhandelt.
-
 1
 
 § 51.
@@ -944,12 +663,11 @@ Namensführung
 
 Wer sich im amtlichen Verkehr unbefugt einen andern als den ihm
 gesetzlich zukommenden Namen beilegt.
-
 1
 
-§ 52.
+§ 52. 27)
 
-Steuerpflicht 27)
+Steuerpflicht
 
 § 53.
 
@@ -961,7 +679,6 @@ vorgängiger Mahnung die Versicherungsprämien nicht entrichtet.
 Wer durch unwahre Angaben die Zahlung der Prämien einer obligatorischen oder freiwilligen öffentlichen Versicherung oder der gesetzlichen Beiträge umgeht oder zu umgehen versucht.
 3
 Wer einer öffentlichen Versicherung vorsätzlich falsche oder ungenaue Angaben macht.
-
 1
 
 § 54.
@@ -971,15 +688,16 @@ Salzregal
 Wer den Vorschriften über das Salzregal zuwiderhandelt. Die Busse
 kann bis zum Doppelten der hinterzogenen Regalgebühr festgesetzt
 werden. Das widerrechtlich gewonnene, eingeführte oder in den Handel gebrachte Salz kann eingezogen werden.
-
 1
 
-§ 54 a. 28)Energiesparmassnahmen
+§ 54a. 28)
 1
+
+Energiesparmassnahmen
 
 Wer den Energiesparvorschriften zuwiderhandelt.
 
-§ 49 aufgehoben durch GRB vom 11. 3. 2009 (wirksam seit 10. 8. 2009,
+§ 49 aufgehoben durch GRB vom 11. 3. 2009 (wirksam seit 10. 8. 2009;
 Ratschlag Nr. 09.0087.01).
 § 52 aufgehoben durch § 232 des Steuergesetzes vom 12. 4. 2000 (wirksam
 seit 1. 1. 2001, SG 640.100).
@@ -994,7 +712,7 @@ seit 14. 8. 1983, SG 772.100).
 
 Übertretungsstrafgesetz
 
-§ 54 b. 29)
+§ 54b. 29)
 
 253.100
 
@@ -1021,7 +739,8 @@ oder beseitigt.
 8
 Wer Abfälle auf eine verbotene Art beseitigt.
 9
-Wer eine Abfallanlage ohne Bewilligung betreibt oder über den Betrieb und seine Auswirkungen nicht ordentlich berichtet.
+Wer eine Abfallanlage ohne Bewilligung betreibt oder über den
+Betrieb und seine Auswirkungen nicht ordentlich berichtet.
 10
 Wer Abfälle nicht der von der kantonalen Behörde zugewiesenen
 Abfallanlage zuführt.
@@ -1042,8 +761,7 @@ die Täterin oder der Täter aus Gewinnsucht handelt. 30)
 16
 Versuch und Gehilfenschaft sind strafbar.
 17
-Die Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht
-gelten für strafbare Handlungen nach diesem Gesetz.
+Die Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht gelten für strafbare Handlungen nach diesem Gesetz.
 1
 
 E. Öffentliches und privates Eigentum
@@ -1054,7 +772,6 @@ Schutz von öffentlichem und privatem Eigentum
 Wer öffentliches oder privates Eigentum beschädigt oder verunreinigt.
 2
 Eine Bestrafung erfolgt nur auf Antrag.
-
 1
 
 29)
@@ -1065,10 +782,6 @@ Eine Bestrafung erfolgt nur auf Antrag.
 1991 (wirksam seit 1. 1. 1992, SG 780.100).
 § 54b Abs. 15 in der Fassung von Abschn. II Ziff. 2 des GRB vom 15. 11.
 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
-
-1.1.2011
-
-86
 
 11
 
@@ -1089,10 +802,13 @@ vorschriftsgemäss wiederherstellt.
 Wer in öffentlichen Anlagen Schaden anrichtet.
 1
 
-§ 56 a. 31)Wassernutzung und Abwassergebühren
-1
+§ 56a. 31)
+
+Wassernutzung und Abwassergebühren
+
 Wer den Vorschriften über die Nutzung von öffentlichem Fluss- und
 Grundwasser oder über die Abwassergebühren zuwiderhandelt.
+1
 
 § 57.
 
@@ -1111,7 +827,6 @@ Wer die zur Verhütung von Unglücksfällen angebrachten Schutz-,
 Sperrungs- und Warnungsmittel oder die zur Hilfe bei öffentlichen
 Notfällen bestimmten Gerätschaften entfernt, unbrauchbar macht
 oder beschädigt.
-
 1
 
 § 59.
@@ -1120,7 +835,6 @@ Alarmeinrichtungen
 
 Wer öffentliche Alarm- oder Notrufeinrichtungen unbefugt benützt
 oder beschädigt.
-
 1
 
 § 60.
@@ -1131,7 +845,6 @@ Wer einen Grenzstein umwirft, beschädigt, unbefugt setzt oder verändert.
 2
 Wer unbefugt behördlich gesetzte Pfähle, Schnurgerüste oder andere
 Zeichen entfernt oder abändert.
-
 1
 
 § 61.
@@ -1207,20 +920,14 @@ Wer ohne Berechtigung die Bezeichnung Notar, Notariatsbüro oder
 Medizinalberufe und Tätigkeiten im Bereich der Komplementärmedizin 33)
 
 Wer sich ohne Berechtigung als Medizinalperson ausgibt oder betätigt.
-
 1
 
 § 65 Abs. 2 in der Fassung von § 29 des Advokaturgesetzes vom 15. 5. 2002
 (wirksam seit 30. 6. 2002, SG 291.100); dadurch wurde der bisherige Abs. 2
 zu Abs. 3.
 33)
-§ 66 Titel in der Fassung von Abschn. II des GRB vom 14. 5. 1997 (Änderung des G betr. Ausübung der Berufe der Medizinalpersonen und der Komplementärmedizin, wirksam seit 1. 7. 1999, SG 310.100).
-
+§ 66 Titel in der Fassung von Abschn. II des GRB vom 14. 5. 1997 (Änderung des G betr. Ausübung der Berufe der Medizinalpersonen und der Komplementärmedizin, wirksam seit 1. 7. 1999).
 32)
-
-1.1.2011
-
-86
 
 13
 
@@ -1228,7 +935,6 @@ zu Abs. 3.
 
 Übertretungsstrafrecht
 
-2
 Wer den Vorschriften über die Berufsausübung und Berufsankündigung der Medizinalpersonen und im Bereich der Komplementärmedizin zuwiderhandelt. 34)
 3
 Wer als praktizierender Arzt in dringenden Fällen seine Hilfe ohne
@@ -1236,6 +942,7 @@ genügenden Grund versagt.
 4
 Gegenstände, die zu einer verbotenen Handlung gedient haben oder
 dazu bestimmt waren, können eingezogen werden.
+2
 
 § 67.
 
@@ -1244,7 +951,6 @@ Arzneien
 Wer den Vorschriften über Herstellung, Verkauf, Transport oder
 Lagerung von Arzneien zuwiderhandelt. Arzneien oder Gegenstände,
 die zu einer verbotenen Handlung gedient haben oder bestimmt waren, können eingezogen werden.
-
 1
 
 § 68.
@@ -1254,7 +960,6 @@ Berufliche Leistungsfähigkeit
 Wer bei beruflichen Verrichtungen, die zur Verhütung von Gefahr
 für Leib und Leben anderer oder zur Sicherheit des Verkehrs besondere Vorsicht erfordern, sich in einen Zustand versetzt, der seine
 Leistungsfähigkeit beeinträchtigt.
-
 1
 
 § 69.
@@ -1269,22 +974,23 @@ Wer eine bewilligungspflichtige Tätigkeit ohne behördliche Bewilligung ausübt
 Öffentliche Ruhetage, Ladenschlusszeiten der Verkaufslokale 35)
 
 Wer den Vorschriften betreffend die öffentlichen Ruhetage oder den
-Vorschriften betreffend die Ladenschlusszeiten der Verkaufslokale an
-Werktagen zuwiderhandelt.
-
+Vorschriften betreffend die Ladenschlusszeiten der Verkaufslokale
+an Werktagen zuwiderhandelt.
 1
 
-§ 71. 36) Preisangaben
+§ 71. 36)
+
+Preisangaben
+
 Wer den Verkauf einer mit Preisangabe ausgeschriebenen oder ausgestellten Ware zu dem angegebenen Preis verweigert.
 2
 Wer im Detailverkehr seine Verkaufspreise anders als in der Landeswährung ausdrückt oder sie nicht auf das volle Mass und Gewicht
 berechnet.
-
 1
 
-§ 66 Abs. 2 in der Fassung von Abschn. II des GRB vom 14. 5. 1997 (Änderung des G betr. Ausübung der Berufe der Medizinalpersonen und der Komplementärmedizin, wirksam seit 1. 7. 1999, SG 310.100).
+§ 66 Abs. 2 in der Fassung von Abschn. II des GRB vom 14. 5. 1997 (Ände rung des G betr. Ausübung der Berufe der Medizinalpersonen und der Komplementärmedizin, wirksam seit 1. 7. 1999).
 35)
-§ 70 samt Titel in der Fassung von § 12 des Ruhetags- und Ladenschlussgesetzes vom 13. 10. 1993 (wirksam seit 1. 1. 1994).
+§ 70 samt Titel in der Fassung von § 12 des Ruhetags- und Ladenschlussge setzes vom 13. 10. 1993 (wirksam seit 1. 1. 1994).
 36)
 § 71 samt Titel in der Fassung des GRB vom 14. 12. 1995 (wirksam seit 28. 1.
 1996).
@@ -1294,18 +1000,23 @@ berechnet.
 
 Übertretungsstrafgesetz
 
-253.100
+§ 72. 37)
 
-§ 72. 37) Wirtschaftsbetriebe
+Wirtschaftsbetriebe
+
 § 73.
+
+Märkte und Messen
+
 1
+
+Wer den Vorschriften über die Märkte und Messen zuwiderhandelt.
 
 § 74.
 1
 
-Märkte und Messen
+253.100
 
-Wer den Vorschriften über die Märkte und Messen zuwiderhandelt.
 Ganten
 
 Wer den Vorschriften über die Ganten zuwiderhandelt.
@@ -1348,11 +1059,11 @@ Kaminfeger
 
 Wer den Vorschriften über das Kaminfegergewerbe zuwiderhandelt.
 
-§ 80.
+§ 80. 38)
 
-Hausieren und Trödeln
+Pfandleihgewerbe
 
-Wer den Vorschriften über das Hausieren und Trödeln zuwiderhandelt. Die Ware kann eingezogen werden.
+Wer den Vorschriften über das Trödel- oder Pfandleihgewerbe zuwiderhandelt. Die Ware kann eingezogen werden.
 1
 
 § 81.
@@ -1362,37 +1073,34 @@ Berufsbildung
 Wer den kantonalen Vorschriften über die Berufsbildung zuwiderhandelt.
 1
 
-§ 82.
-
-Jugendliche Arbeitnehmer
-
-Wer den kantonalen Vorschriften über den Sonderschutz jugendlicher Arbeitnehmer zuwiderhandelt.
-1
-
 37)
 
+38)
+
 § 72 aufgehoben durch § 47 des Gastgewerbegesetzes vom 15. 9. 2004 (wirksam seit 1. 6. 2005, SG 563.100).
-
-1.1.2011
-
-86
+§ 80 samt Titel in der Fassung von Abschn. II Ziff. 1 des GRB vom 19. 1.
+2011 (wirksam seit 1. 7. 2011; Geschäftsnr. 10.0282).
 
 15
 
 253.100
-2
+§ 82.
 
 Übertretungsstrafrecht
 
-… 38)
+Jugendliche Arbeitnehmer
 
-§ 83. 39)
+Wer den kantonalen Vorschriften über den Sonderschutz jugendlicher Arbeitnehmer zuwiderhandelt.
+2
+… 39)
+1
+
+§ 83. 40)
 § 84.
 
 Pflegekinder
 
 Wer den Vorschriften über die Betreuung von Pflegekindern zuwiderhandelt oder den behördlichen Weisungen nicht nachkommt.
-
 1
 
 § 85.
@@ -1404,13 +1112,11 @@ Wer unbefugt Siegel, Stempel oder Zeichen von Behörden oder Firmen bestellt ode
 Wer, obwohl die Berechtigung des Bestellers offensichtlich zweifelhaft oder der Zweck verdächtig ist, solche Siegel, Stempel oder Zeichen herstellt, liefert oder davon Abdrücke macht.
 3
 Die Siegel, Stempel oder Zeichen können eingezogen werden.
-
 1
 
 § 86.
 
-Baupolizeiliche Bestimmungen und Sicherungsmassnahmen
-bei Bauten
+Baupolizeiliche Bestimmungen und Sicherungsmassnahmen bei Bauten
 
 Wer den baupolizeilichen Bestimmungen und den Vorschriften über
 die Kanalisation zuwiderhandelt.
@@ -1428,6 +1134,19 @@ nicht in der festgesetzten Frist nachkommt.
 Der Richter kann auf Antrag der zuständigen Behörde die verlangten Sicherungsmassnahmen auf Kosten des Verpflichteten verfügen.
 1
 
+§ 82 Abs. 2 gestrichen durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+40)
+§ 83 aufgehoben durch § 6 des Wirtschaftsgesetzes vom 7. 1. 1988 (wirksam
+seit 1. 1. 1989).
+39)
+
+16
+
+Übertretungsstrafgesetz
+
+253.100
+
 G. Tiere und Pflanzen
 § 87.
 
@@ -1436,26 +1155,11 @@ Halten gefährlicher Tiere
 Wer ohne behördliche Bewilligung gefährliche Tiere hält, die dabei
 gemachten Auflagen missachtet, seine Sorgfaltspflichten beim Umgang mit ihnen vernachlässigt oder nicht sofort Anzeige macht, wenn
 ihm ein solches Tier aus der Verwahrung entkommen ist.
-1
-
-§ 82 Abs. 2 gestrichen durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006
-(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
-39)
-§ 83 aufgehoben durch § 6 des Wirtschaftsgesetzes vom 7. 1. 1988 (wirksam
-seit 1. 1. 1989).
-38)
-
-16
-
-Übertretungsstrafgesetz
-
-253.100
-
+2
 Wer bei bösartigen Haustieren nicht die nötigen Vorsichtsmassnahmen trifft.
 3
 Der Richter kann die Tötung des Tieres verfügen.
-
-2
+1
 
 § 88.
 
@@ -1485,49 +1189,46 @@ Wer den Vorschriften über die Fischerei zuwiderhandelt.
 
 § 91.
 
-Natur- und Landschaftsschutz; Schädlingsbekämpfung 40)
+Natur- und Landschaftsschutz; Schädlingsbekämpfung 41)
 
 Wer Bestimmungen des Gesetzes über den Natur- und Landschaftsschutz oder gestützt darauf erlassene Vorschriften und Anordnungen
-übertritt. 41)
+übertritt. 42)
 2
-Wer eine den Wald gefährdende oder schädigende Handlung vornimmt oder gegen das kantonale Waldgesetz und seine Ausführungsbestimmungen verstösst. Versuch und Gehilfenschaft sind strafbar. 42)
+Wer eine den Wald gefährdende oder schädigende Handlung vornimmt oder gegen das kantonale Waldgesetz und seine Ausführungsbestimmungen verstösst. Versuch und Gehilfenschaft sind strafbar. 43)
 3
 Wer den behördlichen Massnahmen zur Bekämpfung von Tier- und
-Pflanzenkrankheiten oder zur Vertilgung von Schädlingen zuwiderhandelt. 43)
+Pflanzenkrankheiten oder zur Vertilgung von Schädlingen zuwiderhandelt. 44)
 4
-Wer den Vorschriften über den Schutz des Baumbestandes zuwiderhandelt. 44)
+Wer den Vorschriften über den Schutz des Baumbestandes zuwiderhandelt. 45)
 1
 
-H. Waffen, Munition, Sprengstoffe und Feuer
-§ 92. 45) Waffen und Munition
 § 91 Titel in der Fassung des GRB vom 12. 3. 1997 (wirksam seit 27. 4. 1997).
 § 91 Abs. 1 in der Fassung des GRB vom 12. 3. 1997 (wirksam seit 27. 4.
 1997).
-42)
+43)
 § 91 Abs. 2 in der Fassung von § 40 des Waldgesetzes vom 16. 2. 2000
 (wiksam seit 1. 1. 2002, SG 911.600).
-43)
+44)
 § 91 Abs. 3 in der Fassung des GRB vom 12. 3. 1997 (wirskam seit 27. 4.
 1997).
-44)
+45)
 § 91 Abs. 4 in der Fassung des GRB vom 12. 3. 1997 (wirksam seit 27. 4.
 1997).
-45)
-§ 92 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirk sam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
-40)
-
 41)
-
-1.1.2011
-
-86
+42)
 
 17
 
 253.100
-§ 93.
 
 Übertretungsstrafrecht
+
+H. Waffen, Munition, Sprengstoffe und Feuer
+§ 92. 46)
+
+Waffen und Munition
+
+§ 93.
 
 Schiessen und Feuerwerk
 
@@ -1541,7 +1242,6 @@ Pulver oder andere explosive Stoffe anzündet, Feuerwerkskörper abbrennt oder e
 Feuergefahr
 
 Wer den feuerpolizeilichen Vorschriften zuwiderhandelt oder sonstwie eine Feuergefahr herbeiführt.
-
 1
 
 III. Schlussbestimmungen
@@ -1549,7 +1249,7 @@ III. Schlussbestimmungen
 
 Aufhebung des bisherigen Rechts
 
-Mit Inkrafttreten dieses Gesetzes werden alle in Widerspruch zu diesem Gesetz stehenden Vorschriften aufgehoben, insbesondere: 46)
+Mit Inkrafttreten dieses Gesetzes werden alle in Widerspruch zu diesem Gesetz stehenden Vorschriften aufgehoben, insbesondere: 47)
 – Polizeistrafgesetz vom 23. September 1872.
 1
 
@@ -1559,12 +1259,12 @@ Inkrafttreten
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
 tritt sofort nach Eintritt der Rechtskraft in Wirksamkeit.
-
 1
 
-46)
-
+§ 92 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirk sam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+47)
 Von den aufgehobenen «Vorschriften» wird hier nur das Polizeistrafgesetz
 von 1872 aufgeführt. Die Aufhebung einzelner Bestimmungen anderer Erlasse ist bei diesen vermerkt.
+46)
 
 18
