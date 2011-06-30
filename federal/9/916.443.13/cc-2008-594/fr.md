@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/594"
 title: "Ordonnance du 27 août 2008 concernant l'importation et le transit de produits animaux par voie aérienne en provenance de pays tiers (OITPA)"
 short: "OITPA"
 lang: "fr"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/594/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-594-20090501-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/594/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-594-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant l’importation et le transit de produits animaux
 par voie aérienne en provenance de pays tiers
 (OITPA)
-du 27 août 2008 (Etat le 1er mai 2009)
+du 27 août 2008 (Etat le 1er juillet 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -411,9 +411,8 @@ l’al. 4.
 viande que si ces préparations ou produits sont cédés directement au consommateur
 par des entreprises de vente au détail.
 7 Les parties et les tranches qui ne sont pas utilisées conformément aux al. 5 et 6
-doivent être éliminées comme sous-produits animaux de catégorie III moyennant
-respect des dispositions de l’ordonnance du 23 juin 2004 concernant l’élimination
-des sous-produits animaux (OESPA)12.
+doivent être éliminées comme sous-produits animaux de catégorie 3 conformément
+aux dispositions de l’ordonnance du 25 mai 2011 concernant l’élimination des sousproduits animaux (OESPA)12. 13
 8 Il est interdit de transporter dans les Etats membres de l’Union européenne la
 
 viande importée en Suisse en vertu de l’al. 1.
@@ -428,11 +427,15 @@ par la Communauté européenne.
 
 11
 12
+13
 
 6
 
 RS 631.012
 RS 916.441.22
+Nouvelle teneur selon le ch. II 7 de l’annexe 8 à l’O du 25 mai 2011 concernant
+l’élimination des sous-produits animaux, en vigueur depuis le 1er juillet 2011
+(RO 2011 2699).
 
 Importation et transit de produits animaux par voie aérienne en provenance
 de pays tiers
@@ -470,7 +473,7 @@ Denrées alimentaires servies à bord des avions
 
 nel et des passagers à bord des avions opérant au niveau international, de même que
 les déchets alimentaires, doivent poursuivre leur route dans le même avion ou être
-éliminés conformément à l’art. 13 OESPA13.
+éliminés conformément à l’art. 13 OESPA14.
 2 Le contrôle du respect des dispositions de l’OESPA incombe à l’autorité cantonale
 
 compétente.
@@ -500,9 +503,9 @@ pour des études spéciales ou des analyses.
 celle mentionnée dans l’autorisation. Il est interdit de les utiliser pour l’alimentation
 humaine.
 
-13
+14
 
-RS 916.441.22
+RS 916.441.22. Voir actuellement l'art. 21.
 
 7
 
@@ -512,7 +515,7 @@ Agriculture
 
 3 Après consultation de l’autorité cantonale compétente, l’OVF fixe les conditions
 
-de réexportation de ces produits vers un pays tiers ou de leur élimination conformément aux dispositions de l’OESPA14.
+de réexportation de ces produits vers un pays tiers ou de leur élimination conformément aux dispositions de l’OESPA15.
 4 L’OVF
 
 informe les autorités cantonales compétentes des autorisations qu’il a
@@ -523,7 +526,7 @@ Importation en trafic voyageurs
 
 1 Le DFE fixe les conditions d’importation des produits animaux provenant de pays
 
-tiers dans le trafic voyageurs.15
+tiers dans le trafic voyageurs.16
 2 L’OVF veille à informer les voyageurs.
 
 Art. 16
@@ -564,8 +567,8 @@ vétérinaire.
 
 des douanes.
 
-14
 15
+16
 
 8
 
@@ -665,7 +668,7 @@ tiers est régi par l’art. 18, al. 1 et 3 à 6.
 
 nique.
 
-Section 416
+Section 417
 Entrepôts douaniers, dépôts francs sous douane et opérateurs qui
 approvisionnent directement des moyens de transport maritimes en
 produits animaux à des fins de ravitaillement
@@ -681,7 +684,7 @@ frontière.
 un entrepôt douanier situés dans un Etat membre de l’Union européenne, l’art. 12 de
 la directive 97/78/CE du Conseil du 18 décembre 1997 fixant les principes relatifs à
 l’organisation des contrôles vétérinaires pour les produits en provenance des pays
-tiers introduits dans l’Union européenne17 s’applique.
+tiers introduits dans l’Union européenne18 s’applique.
 3 Si les lots sont destinés à un opérateur autorisé domicilié dans l’Union européenne
 
 au sens de l’art. 13, al. 1, let. a, de la directive 97/78/CE du Conseil du 18 décembre
@@ -700,13 +703,13 @@ Contrôle vétérinaire de frontière
 l’emplacement désigné par le Service vétérinaire de frontière.
 2 L’OVF peut réduire la fréquence des contrôles physiques des produits animaux
 
-lors de l’importation en se conformant aux dispositions de la décision 94/360/CE18.
+lors de l’importation en se conformant aux dispositions de la décision 94/360/CE19.
 3 S’ils remplissent les conditions d’importation ou de transit, les lots sont libérés par
 
 le Service vétérinaire de frontière.
-16
 17
 18
+19
 
 10
 
@@ -844,9 +847,9 @@ Contrôle du gibier
 Le gibier à poil non dépouillé et les oiseaux sauvages non plumés doivent faire
 l’objet d’un autocontrôle de la part de l’entreprise de destination conformément aux
 dispositions de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux
-et le contrôle des viandes19 ainsi que d’un contrôle vétérinaire officiel.
+et le contrôle des viandes20 ainsi que d’un contrôle vétérinaire officiel.
 
-19
+20
 
 12
 
@@ -864,10 +867,10 @@ Contrôle par le bureau de douane
 1 Si les bureaux de douane constatent que les lots visés aux art. 15 et 16 ne remplis-
 
 sent pas les conditions fixées à l’annexe 4 de l’ordonnance du 16 mai 2007 sur les
-contrôles OITE20, ils les confisquent. 21
+contrôles OITE21, ils les confisquent. 22
 2 L’OVF organise l’élimination des lots confisqués en respectant les dispositions de
 
-l’OESPA22.23
+l’OESPA23.24
 Art. 28
 
 Produits animaux sous la garde du bureau de douane
@@ -914,10 +917,10 @@ dû transiter.
 poste d’inspection frontalier de l’Union européenne concernant un lot destiné au
 territoire d’importation, elles confirment l’arrivée du lot audit poste d’inspection et
 l’informent des résultats des contrôles qu’elles ont effectués.
-20
 21
 22
 23
+24
 
 RS 916.443.106
 Nouvelle teneur selon le ch. I de l’O du 8 avril 2009, en vigueur depuis le 1er mai 2009
@@ -1085,7 +1088,7 @@ Agriculture
 Abrogation du droit en vigueur
 
 L’ordonnance du 18 avril 2007 concernant l’importation et le transit de produits
-animaux par voie aérienne en provenance de pays tiers24 est abrogée.
+animaux par voie aérienne en provenance de pays tiers25 est abrogée.
 Art. 38
 
 Modification du droit en vigueur
@@ -1097,7 +1100,7 @@ Entré en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2008.
 
-24
+25
 
 16
 
@@ -1108,9 +1111,9 @@ de pays tiers
 
 916.443.13
 
-Annexe 125
+Annexe 126
 
-25
+26
 
 Abrogée par le ch. II de l’O du 8 avril 2009, avec effet au 1er mai 2009 (RO 2009 1569).
 
@@ -1124,15 +1127,10 @@ Annexe 2
 (art. 38)
 
 Modification du droit en vigueur
-L’ordonnance agricole du 26 novembre 2003 sur la déclaration26 est modifiée comme suit:
-Art. 2, al. 4
-…
-Art. 7a
-…
+…27
 
-26
+27
 
 18
 
-RS 916.51. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+Les modifications peuvent être consultées au RO 2008 4173.
