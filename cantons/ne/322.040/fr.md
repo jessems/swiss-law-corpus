@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.040"
 title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur l'aide aux victimes d'infractions"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/53936/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/53939/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10141"
 format: "pdf"
 ---
@@ -15,16 +15,17 @@ novembre
 1999
 
 Règlement d'exécution
-de la loi d'introduction de la loi fédérale
-sur l'aide aux victimes d'infractions
+de la loi d'introduction de la loi fédérale sur l'aide aux
+victimes d'infractions
 
 Etat au
 er
-1 janvier 2009
+1 juillet 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'aide aux victimes d'infractions (LAVI), du 4 octobre
-19911);
+1)
+1991 ;
 vu l'ordonnance sur l'aide aux victimes d'infractions (OAVI), du 18 novembre
 19922);
 vu la loi d'introduction de la loi fédérale sur l'aide aux victimes d'infractions
@@ -70,7 +71,9 @@ Les centres LAVI sont chargés:
 
 a) d'accueillir, d'accompagner et d'informer les victimes au sens de l'article 5
 LAVI;
-FO 1999 No 93
+o
+
+FO 1999 N 93
 1)
 RS 312.5
 2)
@@ -120,7 +123,7 @@ paraétatiques
 a) les policliniques et les services des hôpitaux publics ou reconnus d'utilité
 publique;
 b) les médecins de garde;
-c) le service des mineurs et des tutelles;
+c) le service de protection de l'adulte et de la jeunesse;
 d) le centre neuchâtelois de psychiatrie;
 e) abrogée
 f) le service de l'action sociale et les services sociaux communaux et
@@ -152,7 +155,6 @@ formes d'aide qui peuvent leur être apportées.
 Police-secours reçoit jour et nuit les appels d'urgence des victimes
 d'infractions. A côté de ses tâches spécifiques, elle donne toutes les
 informations nécessaires sur l'aide aux victimes.
-
 6)
 7)
 8)
@@ -160,7 +162,9 @@ informations nécessaires sur l'aide aux victimes.
 2
 
 RSN 152.130
-Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
+Teneur selon A du 26 novembre 2008 (FO 2008 N° 54) et A du 22 juin 2011 (FO 2011 N°
+er
+27) avec effet au 1 juillet 2011
 Abrogé par A du 26 novembre 2008 (FO 2008 N° 54)
 
 322.040
@@ -177,9 +181,10 @@ par le biais de conventions ou de mandats de prestation.
 Les frais d'avocat pris en charge par les centres LAVI sont calculés selon les
 normes applicables en matière d'assistance judiciaire et administrative. Les
 frais qui concernent les questions urgentes ne couvrent en principe pas plus
-de quatre heures d'activité. Pour une aide à plus long terme, une demande doit
-être déposée dès qu’il apparaît que l’aide immédiate ne suffira pas. Le centre
-de consultation doit être régulièrement informé de l’activité déployée à ce titre.
+de quatre heures d'activité. Pour une aide à plus long terme, une demande
+doit être déposée dès qu’il apparaît que l’aide immédiate ne suffira pas. Le
+centre de consultation doit être régulièrement informé de l’activité déployée à
+ce titre.
 Obligation de
 garder le secret
 
@@ -210,14 +215,18 @@ Assistance
 judiciaire
 
 Art. 1112) Sauf difficultés particulières de la cause au sens de l'article 8 de la
-loi sur l'assistance pénale, civile et administrative (LAPCA), du 27 juin 200613),
+13)
+loi sur l'assistance pénale, civile et administrative (LAPCA), du 27 juin 2006 ,
 la victime qui dépose une demande auprès du département n'a pas droit à la
 désignation d'un avocat d'office.
 
 Instruction
 
-Art. 12 1Le département vérifie les faits et ordonne d'office les preuves
+Art. 12 Le département vérifie les faits et ordonne d'office les preuves
 nécessaires.
+
+1
+
 2
 
 Le requérant est tenu de lui fournir tous les renseignements et pièces
@@ -234,7 +243,6 @@ susceptible de recours.
 Frais et dépens
 
 Art. 14 Il n'est pas perçu de frais, ni alloué de dépens.
-
 9)
 
 Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
@@ -250,6 +258,7 @@ RSN 161.3
 3
 
 322.040
+
 CHAPITRE 4
 Dispositions finales
 Abrogation
