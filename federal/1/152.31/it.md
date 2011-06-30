@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/356"
 title: "Ordinanza del 24 maggio 2006 sul principio di trasparenza dell'amministrazione (Ordinanza sulla trasparenza, OTras)"
 short: "OTras"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-356-20060701-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-356-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul principio di trasparenza dell’amministrazione
 152.31
 
 (Ordinanza sulla trasparenza, OTras)
-del 24 maggio 2006 (Stato 20 giugno 2006)
+del 24 maggio 2006 (Stato 1° luglio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 3, 10 capoversi 2 e 4, 17 capoverso 3 e 21
@@ -267,9 +267,72 @@ scritto ai partecipanti.
 
 O sulla trasparenza
 
-Art. 13
+Art. 12a3
 
 152.31
+
+Domande di mediazione che richiedono un trattamento
+particolarmente dispendioso
+(art. 10 cpv. 4 lett. c, 13 e 14 LTras)
+
+1 Una domanda di mediazione richiede un trattamento particolarmente dispendioso
+
+da parte dellʼIncaricato in particolare se:
+a.
+
+riguarda documenti particolarmente numerosi o complessi;
+
+b.
+
+solleva questioni giuridiche, tecniche o politiche particolarmente ardue.
+
+2 Se una domanda di mediazione richiede un trattamento particolarmente dispen-
+
+dioso da parte dellʼIncaricato, questi può concedere una proroga ragionevole per
+portare a termine la mediazione o per emanare la raccomandazione.
+Art. 12b4
+
+Obbligo di collaborare alla procedura di mediazione
+(art. 13 e 20 LTras)
+
+1 Non appena è stata presentata una domanda di mediazione, lʼIncaricato ne informa
+lʼautorità e le impartisce un termine per:
+
+a.
+
+completare, se necessario, la motivazione della sua presa di posizione;
+
+b.
+
+trasmettergli i documenti necessari;
+
+c.
+
+comunicargli il nome della persona che la rappresenta nella mediazione.
+
+2 Le parti sono tenute a:
+
+a.
+
+contribuire al rispetto del termine entro cui deve svolgersi la mediazione;
+
+b.
+
+collaborare alla ricerca di un accordo;
+
+c.
+
+partecipare alla mediazione; lʼautorità partecipa per il tramite della persona
+autorizzata a rappresentarla.
+
+3 Se il richiedente non partecipa alla mediazione, la domanda è considerata ritirata e
+
+la pratica è stralciata dal ruolo.
+4 Se le parti rifiutano di partecipare alla ricerca di un accordo o se ritardano la pro-
+
+cedura di mediazione in modo abusivo, lʼIncaricato può constatare lʼinsuccesso della
+mediazione.
+Art. 13
 
 Raccomandazione
 (art. 14 LTras)
@@ -281,19 +344,39 @@ di una decisione secondo l’articolo 15 LTras e li informa del termine a loro d
 2 La raccomandazione non deve contenere alcun tipo di informazione che potrebbe
 
 ledere uno degli interessi tutelati nell’articolo 7 capoverso 1 LTras.
-3 L’Incaricato pubblica le raccomandazioni e prende gli opportuni provvedimenti per
 
+3
+4
+
+Introdotto dal n. I dell'O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
+Introdotto dal n. I dell'O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
+
+5
+
+152.31
+
+Diritti fondamentali
+
+3 L’Incaricato pubblica le raccomandazioni e prende gli opportuni provvedimenti per
 garantire la protezione dei dati personali dei partecipanti alla procedura di mediazione.
 4 Se la protezione di dati personali non è possibile, l’Incaricato rinuncia a pubblicare
 
 la raccomandazione.
+Art. 13a5
+
+Informazione dellʼIncaricato da parte dellʼautorità
+(art. 15 e 16 LTras)
+
+Le unità amministrative dellʼAmministrazione federale centrale trasmettono inoltre
+allʼIncaricato una copia della propria decisione ed eventuali decisioni delle autorità
+di ricorso.
 
 Sezione 5: Emolumenti
 Art. 14
 
 Principio
 
-Si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8 settembre 20043, fatte salve le disposizioni speciali della presente ordinanza.
+Si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8 settembre 20046, fatte salve le disposizioni speciali della presente ordinanza.
 Art. 15
 
 Condono o riduzione degli emolumenti
@@ -321,15 +404,17 @@ porto previsto dell’emolumento. Se il richiedente non conferma entro 10 giorni
 domanda di accesso, quest’ultima è considerata ritirata. L’autorità rammenta al
 richiedente le conseguenze del non rispetto del termine impartito.
 
-3
+5
+6
 
+6
+
+Introdotto dal n. I dell'O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
 RS 172.041.1
 
-5
+O sulla trasparenza
 
 152.31
-
-Diritti fondamentali
 
 Sezione 6:
 Gestione e pubblicazione di documenti ufficiali nonché informazioni
@@ -340,7 +425,7 @@ Gestione dei documenti ufficiali
 (art. 21 lett. a LTras)
 
 La gestione dei documenti ufficiali, e in particolare la loro registrazione, è retta
-dall’articolo 22 dell’ordinanza del 25 novembre 19984 sull’organizzazione del
+dall’articolo 22 dell’ordinanza del 25 novembre 19987 sull’organizzazione del
 Governo e dell’Amministrazione e dalle disposizioni emanate dal Dipartimento
 competente in applicazione della legislazione sull’archiviazione.
 Art. 18
@@ -378,9 +463,7 @@ Art. 20
 La Cancelleria federale e i Dipartimenti designano almeno un consulente per la
 trasparenza. Il consulente ha il compito di:
 
-4
-
-6
+7
 
 a.
 
@@ -397,9 +480,11 @@ collaborare all’applicazione della legge sulla trasparenza dell’amministrazi
 
 RS 172.010.1
 
-O sulla trasparenza
+7
 
 152.31
+
+Diritti fondamentali
 
 Sezione 8: Valutazione
 (art. 19 LTras)
@@ -424,18 +509,27 @@ Art. 22
 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato 2.
+Art. 22a8
+
+Disposizione transitoria della modifica del 20 aprile 2011
+
+Alle domande di mediazione presentate prima dellʼentrata in vigore della presente
+modifica si applica il diritto anteriore.
 Art. 23
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2006.
 
-7
+8
+
+8
+
+Introdotto dal n. I dell'O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
+
+O sulla trasparenza
 
 152.31
-
-Diritti fondamentali
-
 Allegato 1
 (art. 16)
 
@@ -490,13 +584,13 @@ franchi
 Tempo di lavoro per l’esame e la preparazione dei documenti ufficiali
 – all’ora
 
-8
-
 100.—
+
+9
 
 152.31
 
-O sulla trasparenza
+Diritti fondamentali
 
 Allegato 2
 (art. 22)
@@ -504,47 +598,10 @@ Allegato 2
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del 25 novembre 19985 sull’organizzazione del Governo
-e dell’Amministrazione
-Art. 5 cpv. 1bis e 2
-...
-
-2. Ordinanza del 23 dicembre 19926 sulla protezione dei marchi
-Art. 38 cpv. 1 e 2
-...
-2 Concerne solo il testo francese.
-
-3. Ordinanza del 14 giugno 19937 relativa alla legge federale sulla
-protezione dei dati
-Sostituzione di espressioni:
-Nell’articolo 3 capoverso 1 nonché nel titolo prima dell’articolo 28 l’espressione
-«l’Incaricato federale della protezione dei dati» è sostituita con «l’Incaricato federale della protezione dei dati e della trasparenza». Nel titolo prima dell’articolo 30
-l’espressione «l’Incaricato federale della protezione dei dati» è sostituita con
-«l’Incaricato federale della protezione dei dati e della trasparenza».
-Negli articoli 3 capoversi 1 e 2, 7 capoverso 3, 8 capoverso 4, 10 capoverso 1, 16
-capoverso 1, 17 capoverso 4, 19 capoverso 1, 20 capoversi 2 e 3, 28 capoversi 1 e 2,
-29 capoversi 1–3, 30 capoversi 1 e 2, 31 capoverso e 21, 32 capoversi 1–3, 33
-capoverso 1, 34 capoversi 1 e 2, 35 capoverso 2, 37 capoverso 1 l’espressione
-«Incaricato federale» è sostituita con il termine «Incaricato».
-Nell’articolo 32 capoverso 3 nonché nel titolo prima degli articoli 28 e 35 l’espressione «Commissione federale della protezione dei dati» è sostituita con «Commissione federale della protezione dei dati e della trasparenza».
-5
-6
-7
-
-RS 172.010.1. La modificazione qui appresso é stata inserita nell'O menzionata.
-RS 232.111. La modificazione qui appresso é stata inserita nell'O menzionata.
-RS 235.11. Le modificazioni qui appresso sono state inserite nell'O menzionata.
+…9
 
 9
 
-152.31
-Art. 14 cpv. 1
-...
-Art. 31 cpv. 2
-...
-Art. 32 cpv. 1
-...
-
 10
 
-Diritti fondamentali
+Le mod. possono essere consultate alla RU 2006 2331.
