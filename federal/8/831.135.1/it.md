@@ -5,17 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/1387_1387_1387"
 title: "Ordinanza del 28 agosto 1978 sulla consegna di mezzi ausiliari da parte dell'assicurazione per la vecchiaia (OMAV)"
 short: "OMAV"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1387_1387_1387/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1387_1387_1387-20070101-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1387_1387_1387/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1387_1387_1387-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-831.135.1
 Ordinanza
 sulla consegna di mezzi ausiliari
 da parte dell’assicurazione per la vecchiaia
+
+831.135.1
+
 (OMAV)
-del 28 agosto 1978 (Stato 27 dicembre 2006)
+del 28 agosto 1978 (Stato 1° luglio 2011)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 66ter dell’ordinanza del 31 ottobre 19471 sull’assicurazione
@@ -140,10 +142,7 @@ Art. 8
 
 Modificazione di un’altra ordinanza
 
-L’ordinanza del 29 novembre 197617 sulla consegna di mezzi ausiliari da parte
-dell’assicurazione per l’invalidità (OMAI) è modificata come segue:
-Abbreviatura del titolo:
-...
+...17
 Art. 9
 
 Disposizioni finali
@@ -161,19 +160,26 @@ Per le carrozzelle prese in locazione prima del 1° gennaio 2007, l’assicurazi
 continuare a rimborsare le spese di locazione alle condizioni attuali, ma solo fino al
 31 dicembre 2007.
 
+Disposizione transitoria della modifica del 25 maggio 201122
+Per le richieste di protesizzazione con apparecchi acustici inoltrate prima dell’entrata
+in vigore della modifica del 25 maggio 2011, quest’ultima si applica alla scadenza di
+un periodo di cinque anni a contare dalla consegna dell’apparecchio.
+
 16
 17
 18
 19
 20
 21
+22
 
 Abrogato dal n. I dell’O del DFI del 13 nov. 1985 (RU 1985 2007).
-RS 831.232.51. La modifica qui appresso é inserita nell’O menzionata.
+La mod. può essere consultata alla RU 1978 1387.
 Abrogati dal n. I dell’O del DFI del 25 mag. 1992 (RU 1992 1249).
 RU 1992 1249
 RS 831.20 in fine.
 RU 2006 5765
+RU 2011 2657
 
 3
 
@@ -181,7 +187,7 @@ RU 2006 5765
 
 Assicurazione per la vecchiaia e per i superstiti
 
-Allegato22
+Allegato23
 
 Lista dei mezzi ausiliari
 1
@@ -229,28 +235,36 @@ La partecipazione alle spese dell’assicurazione ammonta al massimo a
 5.57
 
 Apparecchi acustici per un orecchio,
-allorché l’assicurato/a soffre di una grave ipoacusia, in quanto la posa di un
-apparecchio permetta di migliorare notevolmente l’acutezza uditiva e di facilitare considerevolmente i contatti con il proprio ambiente.
-La prestazione dell’assicurazione può essere richiesta al massimo ogni cinque anni. È possibile domandare la sostituzione degli apparecchi acustici
-prima della scadenza di questo termine, se una modificazione notevole
-dell’acutezza uditiva l’esige.
+allorché l’assicurato/a soffre di una grave ipoacusia e la posa di un apparecchio permette di migliorare notevolmente l’acutezza uditiva e di facilitare considerevolmente i contatti con il proprio ambiente. La prestazione
+dell’assicurazione può essere richiesta al massimo ogni cinque anni, a
+meno che una modifica sostanziale dell’acutezza uditiva renda necessaria
+la sostituzione dell’apparecchio prima del termine. Gli apparecchi acustici
+devono essere consegnati da specialisti.
+Il forfait ammonta a 630 franchi.
+L’Ufficio federale delle assicurazioni sociali allestisce un elenco degli
+apparecchi che rispondono ai requisiti dell’assicurazione e per i quali è
+ammesso il versamento di un forfait.
 Se esisteva già un diritto nei confronti dell’assicurazione per l’invalidità,
-esso è mantenuto almeno in ugual misura nei riguardi dell’AVS.
+esso è mantenuto almeno in ugual misura nei riguardi dell’AVS, a condizione che i presupposti per la sua consegna siano ancora adempiuti.
 
+23
+
+4
+
+Nuovo testo giusta il n. II dell’O del DFI del 9 ott. 1992 (RU 1992 2403). Aggiornato
+dai n. I delle O del DFI del 6 nov. 1998 (RU 1998 3023), del 16 dic. 1999 (RU 2000 615),
+del 20 dic. 2006 (RU 2006 5765) e del 25 mag. 2011, in
+vigore dal 1° lug. 2011 (RU 2011 2657).
+
+Consegna di mezzi ausiliari
+
+831.135.1
+
+Per l’acquisto di un apparecchio acustico i forfait sono versati dietro presentazione dell’importo totale della fattura e dei relativi documenti giustificativi.
 5.58
 
 Apparecchi ortofonici dopo un’operazione alla laringe
 La prestazione dell’assicurazione può essere richiesta al massimo ogni cinque anni.
-
-22
-
-4
-
-Nuovo testo giusta il n. II dell’O del DFI del 9 ott. 1992, in vigore dal 1° gen. 1993
-(RU 1992 2403). Aggiornato giusta i n. I delle O del DFI del 6 nov. 1998
-(RU 1998 3023), del 16 dic. 1999 (RU 2000 615) e del 20 dic. 2006 (RU 2006 5765).
-
-Consegna di mezzi ausiliari
 
 9
 
@@ -259,9 +273,6 @@ Carrozzelle
 9.51
 
 Carrozzelle senza motore,
-
-831.135.1
-
 quando saranno probabilmente utilizzate in modo continuo e duraturo. Il
 contributo dell’assicurazione è di 900 franchi e può essere richiesto al
 massimo ogni cinque anni. Se a causa dell’invalidità è necessario fornire
@@ -269,6 +280,7 @@ una carrozzella speciale, il contributo è di 1840 franchi, rispettivamente di
 2200 franchi se l’assicurato/a necessita di un cuscino antidecubito. Le
 forniture speciali devono essere effettuate da fornitori idonei riconosciuti
 dall’Ufficio federale delle assicurazioni sociali.
+
 11
 
 Mezzi ausiliari per andicappati alla vista
