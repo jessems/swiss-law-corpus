@@ -3,18 +3,16 @@ jurisdiction: "AG"
 number: "150.300"
 title: "Unvereinbarkeitsgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/3901/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/3905/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1139"
 format: "pdf"
 ---
 
 150.300
 
-.
-
 Unvereinbarkeitsgesetz
-Vom 29. November 1983 (Stand 1. Januar 2009)
+Vom 29. November 1983 (Stand 1. Juli 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf §§ 69 Abs. 3 und 4, 130 Abs. 2 und 132 Abs. 2 der Kantonsverfassung,
@@ -26,7 +24,7 @@ Verwandtschaft in ausschliessendem Grade
 1
 Verwandte und Verschwägerte bis und mit dem 2. Grade, Ehegatten, eingetragene
 Partner sowie Ehegatten und eingetragene Partner von Geschwistern dürfen nicht
-Mitglieder der gleichen Behörde sein. 1)
+Mitglieder der gleichen Behörde sein. *
 2
 Der gleiche Verwandtenausschluss gilt auch zwischen
 a)
@@ -35,252 +33,198 @@ b)
 Regierungsräten und Bezirksamtmännern sowie deren Stellvertretern,
 c)
 Bezirksamtmännern und deren Stellvertretern,
-d) 2) Departementsvorstehern und ihnen unmittelbar unterstellten Mitarbeitern des
+d) * Departementsvorstehern und ihnen unmittelbar unterstellten Mitarbeitern des
 Kantons,
 e)
 Richtern und Gerichtsschreibern sowie deren Stellvertretern,
-f)
-Gemeinderäten und Mitgliedern der Finanzkommission,
-g)
-Gemeindeammann und Gemeindeschreiber sowie dessen Stellvertreter.
+f) * Mitgliedern des Gemeinderates und der Finanzkommission,
+g) * Gemeindeammann und Gemeindeschreiberin oder Gemeindeschreiber sowie
+der Stellvertreterin oder des Stellvertreters.
 3
-Die Auflösung der Ehe oder der eingetragenen Partnerschaft hebt den
-Ausschlussgrund der Schwägerschaft nicht auf. 3)
-1)
+Die Auflösung der Ehe oder der eingetragenen Partnerschaft hebt den Ausschlussgrund der Schwägerschaft nicht auf. *
+4
+Der Grosse Rat kann in Härtefällen Ausnahmen bewilligen.
+§ 1a * Personenbezeichnungen
+Die in diesem Gesetz verwendeten Personenbezeichnungen beziehen sich auf beide
+Geschlechter.
+1
 
-2)
-
-3)
-
-Fassung gemäss Ziff. I./2. des Gesetzes über die Anpassungen der kantonalen Gesetze an
-das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar 2008 (AGS 2007
-S. 317).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 199).
-Fassung gemäss Ziff. I./2. des Gesetzes über die Anpassungen der kantonalen Gesetze an
-das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar 2008 (AGS 2007
-S. 317).
-
+* Änderungstabellen am Schluss des Erlasses
 AGS Bd. 11 S. 213
 
 1
 
 150.300
-4
-
-Der Grosse Rat kann in Härtefällen Ausnahmen bewilligen.
-
-§ 1a 1) Personenbezeichnungen
-1
-Die in diesem Gesetz verwendeten Personenbezeichnungen beziehen sich auf beide
-Geschlechter.
 § 2
 Behörden
 1
 Behörden im Sinne dieses Gesetzes sind die Kollegialorgane mit Entscheidungsbefugnissen, ausgenommen der Grosse Rat und der Einwohnerrat.
 § 3
 Vorgehen bei Verwandtenausschluss
-Werden bei einer Gesamterneuerungswahl im ersten Wahlgang Verwandte in
-ausschliessendem Grade in die gleiche Behörde gewählt und erklären diese die
-Annahme der Wahl, so gilt diejenige Person als gewählt, die am meisten Stimmen
-auf sich vereinigt hat. Bei Stimmengleichheit entscheidet das Los.
+Werden bei einer Gesamterneuerungswahl im ersten Wahlgang Verwandte in ausschliessendem Grade in die gleiche Behörde gewählt und erklären diese die Annahme der Wahl, so gilt diejenige Person als gewählt, die am meisten Stimmen auf sich
+vereinigt hat. Bei Stimmengleichheit entscheidet das Los.
 2
 Wird in einem nachfolgenden Wahlgang oder in einer Ersatzwahl eine mit einem
-Mitglied in ausschliessendem Grade verwandte Person in die gleiche Behörde
-gewählt, so kann sie das Amt nur ausüben, wenn das Mitglied auf sein Amt
-verzichtet.
+Mitglied in ausschliessendem Grade verwandte Person in die gleiche Behörde gewählt, so kann sie das Amt nur ausüben, wenn das Mitglied auf sein Amt verzichtet.
 3
 Bei einem Verwandtschaftsverhältnis gemäss § 1 Abs. 2 gilt das übergeordnete
-Behördemitglied als gewählt, es sei denn, dieses verzichte ausdrücklich auf die
-weitere Ausübung seines Amtes.
+Behördemitglied als gewählt, es sei denn, dieses verzichte ausdrücklich auf die weitere Ausübung seines Amtes.
 1
 
 2. Weitere Unvereinbarkeiten
-§ 4 2) Grosser Rat
+§ 4*
+Grosser Rat
 1
 Dem Grossen Rat können nicht angehören:
 a)
 Personen, die in einem öffentlichrechtlichen Dienstverhältnis des kantonalen
-Rechts stehen; ausgenommen sind die Lehrkräfte der Volksschule, die
-Aushilfsmitarbeiter, die Praktikanten sowie die in Teilzeit angestellten
-Mitarbeiter mit einem Pensum von 20 % und weniger,
+Rechts stehen; ausgenommen sind die Lehrkräfte der Volksschule, die Aushilfsmitarbeiter, die Praktikanten sowie die in Teilzeit angestellten Mitarbeiter
+mit einem Pensum von 20 % und weniger,
 b)
 Bezirksamtmänner und ihre Stellvertreter,
 c)
 Mitglieder des Obergerichtes, des Handels- und Versicherungsgerichtes, des
 Verwaltungsgerichtes, der kantonalen Rekurs- und Schätzungskommissionen
 sowie der Bezirks-, Arbeits- und Jugendgerichte.
-
-1)
-
-2)
-
-2
-
-Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 199).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 199).
-
-150.300
 § 5
 
 Verwaltungsbehörden
 a) Gemeinderat
 1
-Das Amt als Gemeinderat sowie die Tätigkeit des Gemeindeschreibers und dessen
-Stellvertreters können nicht gleichzeitig ausüben:
+Das Amt als Gemeinderätin oder Gemeinderat sowie die Tätigkeit der Gemeindeschreiberin oder des Gemeindeschreibers und der Stellvertreterin oder des Stellvertreters können nicht gleichzeitig ausüben: *
 a)
 die Mitglieder des Regierungsrates und der Staatsschreiber,
-b) 1) die Mitglieder des Obergerichtes, des Handels- und Versicherungsgerichtes,
-des
-Verwaltungsgerichtes,
-der
-kantonalen
-Rekursund
-Schätzungskommissionen und die Mitglieder sowie Gerichtsschreiber der
-Bezirks-, Arbeits- und Jugendgerichte,
+b) * die Mitglieder des Obergerichtes, des Handels- und Versicherungsgerichtes,
+des Verwaltungsgerichtes, der kantonalen Rekurs- und Schätzungskommissionen und die Mitglieder sowie Gerichtsschreiber der Bezirks-, Arbeits- und
+Jugendgerichte,
 c)
 der Bezirksamtmann und sein Stellvertreter, der Friedensrichter und sein
 Statthalter.
+
 2
-Mit dem Amte eines Mitgliedes des Gemeinderates sind zusätzlich nicht vereinbar
-die Tätigkeit als Finanzverwalter sowie Arbeitsverhältnisse von Mitarbeitern der
-Gemeinde und von Gemeindeanstalten mit einem Pensum von mehr als 20 %. 2)
-§ 6 3) b) Finanzkommission
-1
+
+150.300
+2
+
+Mit dem Amt eines Mitgliedes des Gemeinderates sind zusätzlich nicht vereinbar
+die Tätigkeit als Leiterin oder Leiter Finanzen sowie Arbeitsverhältnisse von Mitarbeitenden der Gemeinde und von Gemeindeanstalten mit einem Pensum von mehr
+als 20 %. *
+
+§ 6*
+b) Finanzkommission
 Die Mitglieder der Finanzkommission dürfen nicht gleichzeitig Mitglieder des
 Gemeinderates, Mitarbeiter der Gemeinde oder von Gemeindeanstalten sein. Die
 Führung des Aktuariates durch einen Mitarbeiter ist zulässig.
+
+1
+
 § 7
 c) Schulbehörden
 Die gleiche Person darf nicht gleichzeitig Mitglied von Schulbehörden sein, die
 einander unter- oder übergeordnet sind.
 2
-Die Mitglieder des Erziehungsrates dürfen keiner anderen Schulbehörde
-angehören.
+Die Mitglieder des Erziehungsrates dürfen keiner anderen Schulbehörde angehören.
 3
-Die Unvereinbarkeit gilt nicht für den Vorsteher des Erziehungsdepartementes 4),
+Die Unvereinbarkeit gilt nicht für den Vorsteher des Erziehungsdepartementes 1),
 soweit er anderen Schulbehörden von Amtes wegen angehört.
 4
-Die Lehrer aller Stufen, eingeschlossen die Hilfslehrer 5), dürfen nicht Mitglieder
+Die Lehrer aller Stufen, eingeschlossen die Hilfslehrer 2), dürfen nicht Mitglieder
 der ihnen unmittelbar vorgesetzten Schulbehörde sein.
 1
 
 § 8
 Richterliche Behörden
-Der Friedensrichter und sein Statthalter dürfen kein anderes richterliches Amt
-ausüben.
+Der Friedensrichter und sein Statthalter dürfen kein anderes richterliches Amt ausüben.
+2
+Mitarbeiter der kantonalen Verwaltung und Mitglieder der kantonalen Rekurs- und
+Schätzungskommissionen dürfen dem Verwaltungsgericht nicht angehören. *
+3
+Anderen Gerichten dürfen die Mitarbeitenden der kantonalen Verwaltung als nebenamtliche Richterinnen und Richter nur dann nicht angehören, wenn sich Interessenkollisionen ergeben könnten. *
 1
 
 1)
-
 2)
 
-3)
-
-4)
-5)
-
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 199).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 199).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 199).
 Heute: Departement Bildung, Kultur und Sport
 Heute: Fachlehrer und Lehrbeauftragte
 
 3
 
 150.300
-2
-
-Mitarbeiter der kantonalen Verwaltung und Mitglieder der kantonalen Rekurs- und
-Schätzungskommissionen dürfen dem Verwaltungsgericht nicht angehören. 1)
-3
-Anderen Gerichten dürfen die Mitarbeitenden der kantonalen Verwaltung als
-nebenamtliche Richterinnen und Richter nur dann nicht angehören, wenn sich
-Interessenkollisionen ergeben könnten. 2)
 
 3. Schlussbestimmungen
 § 9
 Aufhebung bisherigen Rechts
 1
-Mit dem Inkrafttreten dieses Gesetzes sind alle ihm widersprechenden
-Bestimmungen aufgehoben, insbesondere
+Mit dem Inkrafttreten dieses Gesetzes sind alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere
 a)
 § 12 des Gesetzes über die Organisation des Obergerichtes vom 22. Dezember
-1852 3),
+1852 1),
 b)
-§ 12 des Gesetzes über die Organisation der Bezirksgerichte vom
-22. Dezember 1852 4),
+§ 12 des Gesetzes über die Organisation der Bezirksgerichte vom 22. Dezember 1852 2),
 c)
 § 3 des Gesetzes über die Einrichtung der Bezirksämter vom 16. März
-1854 5),
+1854 3),
 d)
 § 13 Abs. 4 des Gesetzes über Wahlen und Abstimmungen vom 6. September
-1937 6),
+1937 4),
 Verordnung über den Verwandtenausschluss, die Unvereinbarkeit und den
 e)
-Austritt in den Schulbehörden vom 17. September 1943 7),
+Austritt in den Schulbehörden vom 17. September 1943 5),
 § 11 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli
 f)
-1968 8),
-g)
-§ 2 des Dekretes über die Organisation und Geschäftsführung des
-Regierungsrates und seiner Departemente (Organisationsdekret) vom
-17. März 1969 9),
+1968 6),
+§ 2 des Dekretes über die Organisation und Geschäftsführung des Regierungsg)
+rates und seiner Departemente (Organisationsdekret) vom 17. März 1969 7),
 h)
-§ 21 des Gesetzes über die Aargauische Kantonalbank vom 3. Juli 1973 10),
-i)
-§§ 41 und 47 Abs. 2 des Gesetzes über die Einwohnergemeinden
-(Gemeindegesetz) vom 19. Dezember 1978 11).
+§ 21 des Gesetzes über die Aargauische Kantonalbank vom 3. Juli 1973 8),
+§§ 41 und 47 Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindei)
+gesetz) vom 19. Dezember 1978 9).
+§ 10
+Änderung bisherigen Rechts
+Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember
+1978 10) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+
+1
+
+§ 11
+Inkrafttreten
+Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft
+gesetzt und in der Gesetzessammlung publiziert.
+
+1
+
 1)
 
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 199).
-2)
-Fassung gemäss Ziff. II./3. des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
-2009 (AGS 2008 S. 355).
-3)
 AGS Bd. 1 S. 94; aufgehoben (AGS Bd. 12. S. 290).
-4)
 AGS Bd. 1 S. 105; aufgehoben (AGS Bd. 12 S. 290).
-5)
+3)
 AGS Bd. 1 S. 121; aufgehoben (AGS Bd. 11 S. 475).
-6)
+4)
 AGS Bd. 2 S. 613; aufgehoben (AGS Bd. 14 S. 189).
-7)
+5)
 AGS Bd. 3 S. 265
-8)
+6)
 AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
-9)
+7)
 AGS Bd. 7 S. 229; aufgehoben (AGS Bd. 11 S. 576; Bd. 14 S. 421).
-10)
+8)
 AGS Bd. 8 S. 593; aufgehoben (AGS 2001 S. 126)
-11)
+9)
 SAR 171.100
+10)
+SAR 171.100
+2)
 
 4
 
 150.300
-§ 10
-Änderung bisherigen Rechts
-1
-Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember
-1978 1) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-§ 11
-Inkrafttreten
-1
-Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft
-gesetzt und in der Gesetzessammlung publiziert.
 2
-Die Behörden und die Beamten beenden die bei Inkrafttreten dieses Gesetzes
-laufende Amtsperiode nach bisherigem Recht.
-§ 12 2) Übergangsrecht
+
+Die Behörden und die Beamten beenden die bei Inkrafttreten dieses Gesetzes laufende Amtsperiode nach bisherigem Recht.
+
+§ 12 * Übergangsrecht
 Personen, die unter die Unvereinbarkeitsregelung von § 5 Abs. 2 dieses Gesetzes
 fallen und in der Amtsperiode 2002/05 Mitglied des Gemeinderates waren, können
 für die Amtsperiode 2006/09 wieder gewählt werden.
@@ -295,16 +239,190 @@ Staatsschreiber
 i.V. SALM
 
 Angenommen in der Volksabstimmung vom 20. Mai 1984.
-Inkrafttreten: 1. Juli 1984 3)
+Inkrafttreten: 1. Juli 1984 1)
 
 1)
-2)
 
-3)
-
-SAR 171.100
-Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 199).
 RRB vom 28. Mai 1984 (AGS Bd. 11 S. 217).
 
 5
+
+150.300
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.01.2005
+11.01.2005
+11.01.2005
+11.01.2005
+11.01.2005
+11.01.2005
+11.01.2005
+11.01.2005
+20.03.2007
+20.03.2007
+04.12.2007
+21.09.2010
+21.09.2010
+21.09.2010
+21.09.2010
+
+6
+
+Inkrafttreten
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.01.2008
+01.01.2008
+01.01.2009
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+Element
+§ 1 Abs. 2, lit. d)
+§ 1a
+§4
+§ 5 Abs. 1, lit. b)
+§ 5 Abs. 2
+§6
+§ 8 Abs. 2
+§ 12
+§ 1 Abs. 1
+§ 1 Abs. 3
+§ 8 Abs. 3
+§ 1 Abs. 2, lit. f)
+§ 1 Abs. 2, lit. g)
+§ 5 Abs. 1
+§ 5 Abs. 2
+
+Änderung
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2005 S. 199
+AGS 2005 S. 199
+AGS 2005 S. 199
+AGS 2005 S. 199
+AGS 2005 S. 199
+AGS 2005 S. 199
+AGS 2005 S. 199
+AGS 2005 S. 199
+AGS 2007 S. 317
+AGS 2007 S. 317
+AGS 2008 S. 355
+AGS 2011/3-8
+AGS 2011/3-8
+AGS 2011/3-8
+AGS 2011/3-8
+
+150.300
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 1 Abs. 1
+§ 1 Abs. 2, lit. d)
+§ 1 Abs. 2, lit. f)
+§ 1 Abs. 2, lit. g)
+§ 1 Abs. 3
+§ 1a
+§4
+§ 5 Abs. 1
+§ 5 Abs. 1, lit. b)
+§ 5 Abs. 2
+§ 5 Abs. 2
+§6
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 12
+
+Beschluss
+20.03.2007
+11.01.2005
+21.09.2010
+21.09.2010
+20.03.2007
+11.01.2005
+11.01.2005
+21.09.2010
+11.01.2005
+11.01.2005
+21.09.2010
+11.01.2005
+11.01.2005
+04.12.2007
+11.01.2005
+
+Inkrafttreten
+01.01.2008
+01.08.2005
+01.07.2011
+01.07.2011
+01.01.2008
+01.08.2005
+01.08.2005
+01.07.2011
+01.08.2005
+01.08.2005
+01.07.2011
+01.08.2005
+01.08.2005
+01.01.2009
+01.08.2005
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+
+AGS Fundstelle
+AGS 2007 S. 317
+AGS 2005 S. 199
+AGS 2011/3-8
+AGS 2011/3-8
+AGS 2007 S. 317
+AGS 2005 S. 199
+AGS 2005 S. 199
+AGS 2011/3-8
+AGS 2005 S. 199
+AGS 2005 S. 199
+AGS 2011/3-8
+AGS 2005 S. 199
+AGS 2005 S. 199
+AGS 2008 S. 355
+AGS 2005 S. 199
+
+7
