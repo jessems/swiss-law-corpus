@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.05"
 title: "Directive aux organes de révision des institutions subventionnées au sens de la loi sur les structures d'accueil de la petite enfance et de l'arrêté temporaire sur les structures d'accueil parascolaire"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/63989/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/63990/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12231"
 format: "pdf"
 ---
@@ -19,6 +19,10 @@ aux organes de révision des institutions subventionnées
 au sens de la loi sur les structures d'accueil de la petite
 enfance et de l'arrêté temporaire sur les structures
 d'accueil parascolaire
+
+Etat au
+er
+1 juillet 2011
 
 Le Département de la santé et des affaires sociales de la République et
 Canton de Neuchâtel,
@@ -83,14 +87,13 @@ RSN 410.03
 410.05
 Légalité
 
-Art. 4 1L’organe de révision s’assure du respect des lois en vigueur et de
+Art. 47) 1L’organe de révision s’assure du respect des lois en vigueur et de
 leurs dispositions d’exécution, ainsi que de toutes les directives émises par le
-service des mineurs et des tutelles (ci-après: le service).
+service de protection de l'adulte et de la jeunesse (ci-après: le service).
 2
 
 Il contrôle la conformité de l’utilisation des dons, legs et autres fonds avec les
 réglementations y relatives et les règles émises par le service.
-
 Plan comptable
 officiel
 
@@ -152,12 +155,18 @@ Dans son rapport adressé au service, l’organe de révision:
 
 a) établit la liste sommaire des contrôles effectués;
 b) commente les principaux postes du bilan;
-c) mentionne les attributions ainsi que l’utilisation des réserves, provisions et
-fonds de tout ordre;
+
+7)
 
 2
 
+er
+
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+
 410.05
+c) mentionne les attributions ainsi que l’utilisation des réserves, provisions et
+fonds de tout ordre;
 d) énumère les principales remarques de révision selon le principe de
 l’exception (pas de « management letter »);
 e) détaille les mesures correctrices requises;
@@ -168,14 +177,12 @@ g) signale des éléments éventuels gérés de manière extra-comptable.
 
 L'organe de révision annexe à son rapport les comptes du bilan et de profits
 et pertes présentés au moyen des formules officielles exigées par le service.
-
 3
 
 L'organe de révision relève dans son rapport l'intégralité des revenus des
 (co)propriétaires, exploitants et directeurs provenant notamment de salaires,
 prestations en nature, revenus locatifs, des salaires déclarés à l'AVS et des
 autres annexes jointes aux formules officielles exigées par le service.
-
 Refus du rapport
 
 Art. 10 En cas de non-respect de la présente directive, le service peut refuser
