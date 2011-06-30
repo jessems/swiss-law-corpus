@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/169_169_169"
 title: "Technische Verordnung vom 10. Dezember 1990 über Abfälle (TVA)"
 short: "TVA"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20100101-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Technische Verordnung
 814.600
 
 (TVA)
-vom 10. Dezember 1990 (Stand am 1. Januar 2010)
+vom 10. Dezember 1990 (Stand am 1. Juli 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 29, 30b, 30c, 30d, 30h Absatz 1, 39 Absatz 1, 45 und 46
@@ -109,7 +109,8 @@ Art. 5
 Ausbildung
 
 Die Kantone sorgen für die nötige fachliche Ausbildung des Personals von Deponien
-und von Anlagen zur Behandlung von Siedlungsabfällen. Das Eidgenössische Departement des Innern8 (Departement) kann dazu Vorschriften erlassen.
+und von Anlagen zur Behandlung von Siedlungsabfällen. Das Eidgenössische
+Departement des Innern8 (Departement) kann dazu Vorschriften erlassen.
 
 5
 6
@@ -120,9 +121,9 @@ und von Anlagen zur Behandlung von Siedlungsabfällen. Das Eidgenössische Depar
 
 SR 814.610
 Fassung gemäss Anhang 3 Ziff. II 6 der V vom 22. Juni 2005 über den Verkehr mit
-Abfällen, in Kraft seit 1. Jan. 2006 (SR 814.610).
+Abfällen, in Kraft seit 1. Jan. 2006 (AS 2005 4199).
 Eingefügt durch Anhang Ziff. II 1 der V vom 26. Sept. 2008 über die Abgabe zur
-Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (SR 814.681).
+Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
 Heute ist das Departement für Umwelt, Verkehr, Energie und Kommunikation zuständig.
 
 Technische Verordnung über Abfälle
@@ -182,7 +183,7 @@ d.12 andere Abfälle.
 Fassung gemäss Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
 (AS 1996 905).
 Fassung gemäss Anhang Ziff. II 1 der V vom 26. Sept. 2008 über die
-Abgabe zur Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (SR 814.681).
+Abgabe zur Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
 Fassung gemäss Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
 (AS 1996 905).
 Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
@@ -417,9 +418,9 @@ Prioritäten, Massnahmen und Fristen für die Verwirklichung der Abfallplanung.1
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Anhang Ziff. II 1 der V vom 26. Sept. 2008 über die Abgabe zur
-Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (SR 814.681).
+Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
 Fassung gemäss Art. 43 Abs. 2 Ziff. 2 der V vom 23. Juni 2004 über die Entsorgung von
-tierischen Nebenprodukten (SR 916.441.22).
+tierischen Nebenprodukten (AS 2004 3079).
 
 Technische Verordnung über Abfälle
 
@@ -479,7 +480,7 @@ gaben machen über:
 Fassung gemäss Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
 (AS 1996 905).
 Fassung gemäss Anhang Ziff. II 1 der V vom 26. Sept. 2008 über die Abgabe zur
-Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (SR 814.681).
+Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
 
 7
 
@@ -549,7 +550,7 @@ tons.
 8
 
 Fassung gemäss Anhang 3 Ziff. II 6 der V vom 22. Juni 2005 über den Verkehr mit
-Abfällen, in Kraft seit 1. Jan. 2006 (SR 814.610).
+Abfällen, in Kraft seit 1. Jan. 2006 (AS 2005 4199).
 SR 822.11
 SR 814.610
 
@@ -638,11 +639,11 @@ Anlagen zur Abdichtung, Entwässerung und Entgasung, die allfällige etappenweis
 25
 
 Fassung des Satzes gemäss Art. 26 der V vom 26. Aug. 1998 über die Sanierung von
-belasteten Standorten, in Kraft seit 1. Okt. 1998 (SR 814.680).
+belasteten Standorten, in Kraft seit 1. Okt. 1998 (AS 1998 2261).
 Fassung gemäss Art. 26 der V vom 26. Aug. 1998 über die Sanierung von belasteten
-Standorten, in Kraft seit 1. Okt. 1998 (SR 814.680).
+Standorten, in Kraft seit 1. Okt. 1998 (AS 1998 2261).
 Aufgehoben durch Art. 26 der V vom 26. Aug. 1998 über die Sanierung von belasteten
-Standorten (SR 814.680).
+Standorten (AS 1998 2261).
 
 9
 
@@ -727,8 +728,6 @@ Erteilung der Betriebsbewilligung
 
 der Erteilung der Betriebsbewilligung kontrolliert die Behörde die vorgeschriebenen Anlagen zur Abdichtung, Entwässerung und Entgasung.
 
-2 Sie erteilt die Bewilligung, wenn:
-
 26
 
 10
@@ -739,6 +738,8 @@ Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
 Technische Verordnung über Abfälle
 
 814.600
+
+2 Sie erteilt die Bewilligung, wenn:
 
 a.
 
@@ -817,10 +818,7 @@ Vorgehen bei Mängeln
 1 Stellt die Behörde Mängel fest, fordert sie den Inhaber auf, diese innert angemes-
 
 sener Frist zu beheben.
-2 Behebt der Inhaber erhebliche Mängel innert Frist nicht, lässt die Behörde diese
 
-auf seine Kosten beheben. In dringenden Fällen ordnet sie die nötigen Massnahmen
-sofort an.
 27
 
 Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
@@ -832,6 +830,10 @@ Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
 
 Schutz des ökologischen Gleichgewichts
 
+2 Behebt der Inhaber erhebliche Mängel innert Frist nicht, lässt die Behörde diese
+
+auf seine Kosten beheben. In dringenden Fällen ordnet sie die nötigen Massnahmen
+sofort an.
 3 Ist die umweltgerechte Behandlung der Abfälle nicht mehr gewährleistet, hebt sie
 
 die Betriebsbewilligung auf.
@@ -839,11 +841,12 @@ die Betriebsbewilligung auf.
 2. Abschnitt: Errichtung und Betrieb
 Art. 3028
 
-Standort, Errichtung und Abschluss29
+Standort, Errichtung und Abschluss
 
 Für Standort, Errichtung und Abschluss von Deponien gelten die Anforderungen
-nach Anhang 2. Vorbehalten bleiben die Vorschriften über das Vergraben nach der
-Verordnung vom 23. Juni 200430 über die Entsorgung von tierischen Nebenprodukten.
+nach Anhang 2. Vorbehalten bleiben die Vorschriften über das Vergraben nach
+Artikel 25 der Verordnung vom 25. Mai 201129 über die Entsorgung von tierischen
+Nebenprodukten.
 Art. 31
 
 Mindestgrösse
@@ -876,6 +879,13 @@ nach Anhang 1 erfüllen. Vorbehalten sind Beschränkungen in der Errichtungs- od
 Betriebsbewilligung.
 2 Folgende Abfälle dürfen auf Deponien nicht abgelagert werden:
 
+28
+29
+30
+31
+
+12
+
 a.
 
 flüssige Abfälle;
@@ -888,23 +898,16 @@ c.
 
 infektiöse Abfälle;
 
-d.31 Tierische Nebenprodukte, die nach der Verordnung vom 23. Juni 200432
-über die Entsorgung von tierischen Nebenprodukten entsorgt werden müssen;
-28
-29
-30
-31
-32
+d.30
 
-12
+tierische Nebenprodukte, die nach der Verordnung vom 25. Mai 201131 über
+die Entsorgung von tierischen Nebenprodukten entsorgt werden müssen;
 
-Fassung gemäss Art. 43 Abs. 2 Ziff. 2 der V vom 23. Juni 2004 über die Entsorgung von
-tierischen Nebenprodukten (SR 916.441.22).
-Eingefügt durch Ziff. II der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6259).
+Fassung gemäss Anhang 8 Ziff. II 1 der V vom 25. Mai 2011 über die Entsorgung von
+tierischen Nebenprodukten, in Kraft seit 1. Juli 2011 (AS 2011 2699).
 SR 916.441.22
-Fassung gemäss Art. 43 Abs. 2 Ziff. 2 der V vom 23. Juni 2004 über die Entsorgung von
-tierischen Nebenprodukten (SR 916.441.22).
+Fassung gemäss Anhang 8 Ziff. II 1 der V vom 25. Mai 2011 über die Entsorgung von
+tierischen Nebenprodukten, in Kraft seit 1. Juli 2011 (AS 2011 2699).
 SR 916.441.22
 
 Technische Verordnung über Abfälle
@@ -915,7 +918,7 @@ e.
 
 Abfälle, die nach der Strahlenschutzgesetzgebung behandelt werden müssen.
 
-f.33 Siedlungsabfälle, Klärschlamm, brennbare Bauabfälle und andere brennbare
+f.32 Siedlungsabfälle, Klärschlamm, brennbare Bauabfälle und andere brennbare
 Abfälle.
 Art. 33
 
@@ -923,7 +926,7 @@ Nachweis der Zulassung
 
 1 Der Inhaber von Abfällen muss bei der Abgabe nachweisen, dass seine Abfälle auf
 
-der vorgesehenen Deponie zugelassen sind.34
+der vorgesehenen Deponie zugelassen sind.33
 2 Gibt ein Inhaber Reststoffe oder Sonderabfälle ab, muss er diese voranmelden,
 
 dabei den Nachweis nach Absatz 1 erbringen und Abfallproben zur Verfügung
@@ -938,8 +941,8 @@ Betrieb
 
 Der Inhaber einer Deponie muss:
 
+32
 33
-34
 
 a.
 
@@ -1024,10 +1027,10 @@ Zusätzliche Anforderungen an den Betrieb von Reaktordeponien
 
 einem Sachverständigen kontrollieren und schriftlich bestätigen lassen.
 3 Er muss mindestens zweimal jährlich die Deponiegase analysieren.
-4 …35
+4 …34
 5 Wenn er Reststoffe ablagert (Anhang 1 Ziff. 3 Bst. c), so gelten zusätzlich die
 
-Anforderungen nach Artikel 35.36
+Anforderungen nach Artikel 35.35
 
 4. Kapitel: Zwischenlager
 Art. 37
@@ -1035,8 +1038,8 @@ Art. 37
 
 lästigen Einwirkungen entstehen, namentlich dass:
 
+34
 35
-36
 
 14
 
@@ -1154,7 +1157,7 @@ für Siedlungsabfälle
 1 Sonderabfälle dürfen in Verbrennungsanlagen für Siedlungsabfälle nur verbrannt
 
 werden, wenn sie:
-a.37 weniger als 50 ppm der in Anhang 1.1 der Chemikalien-RisikoreduktionsVerordnung vom 18. Mai 200538 (ChemRRV) genannten halogenierten organischen Verbindungen enthalten;
+a.36 weniger als 50 ppm der in Anhang 1.1 der Chemikalien-RisikoreduktionsVerordnung vom 18. Mai 200537 (ChemRRV) genannten halogenierten organischen Verbindungen enthalten;
 b.
 
 weniger als 1 Gewichtsprozent an organisch gebundenen Halogenen enthalten, wobei halogenierte organische Polymere nicht berücksichtigt werden;
@@ -1186,9 +1189,9 @@ Errichtung und Betrieb von Verbrennungsanlagen für Sonderabfälle
 
 errichten und betreiben, dass:
 
-37
+36
 
-38
+37
 
 16
 
@@ -1326,8 +1329,8 @@ c.
 mindestens einmal jährlich den Gehalt des Kompostes an Schwermetallen
 und an Nährstoffen feststellen lassen.
 
-2 Darf der Kompost nach Anhang 2.6 der ChemRRV39 nicht abgegeben werden, so
-muss der Inhaber die Behörde informieren.40
+2 Darf der Kompost nach Anhang 2.6 der ChemRRV38 nicht abgegeben werden, so
+muss der Inhaber die Behörde informieren.39
 3 Bei Vorliegen besonderer Umstände verlangt die Behörde häufigere Untersuchun-
 
 gen nach Absatz 1 Buchstabe c.
@@ -1346,8 +1349,8 @@ zu beheben.
 fügt die Behörde die Schliessung der Anlage. In dringenden Fällen verfügt sie die
 Schliessung sofort.
 
+38
 39
-40
 
 18
 
@@ -1362,9 +1365,9 @@ Technische Verordnung über Abfälle
 
 7. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
-Art. 4641
+Art. 4640
 
-Zuständigkeiten von Bund und Kantonen42
+Zuständigkeiten von Bund und Kantonen41
 
 1 Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem
 
@@ -1373,25 +1376,28 @@ Bund überträgt.
 
 Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes und
 der Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche Geheimhaltungspflichten bleiben vorbehalten.
-Art. 46a43
+Art. 46a42
 
 Geoinformation
 
 Das Bundesamt gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200844 als Fachstelle des Bundes bezeichnet ist.
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200843 als Fachstelle des Bundes bezeichnet ist.
 
 2. Abschnitt: Änderung bisherigen Rechts
 Art. 47
-1. Die Verordnung vom 12. November 198645 über den Verkehr mit Sonderabfällen
-(VVS) wird wie folgt geändert:
-Ersatz eines Ausdrucks
-In den Artikeln 1 Absätze 1 und 3 sowie 30 Absatz 1 wird «Anhang 3» durch …2)
-ersetzt.
-Art. 1 Abs. 4
-…
-Art. 2 Abs. 1 Bst. a und g
-…
+…44
 
+3. Abschnitt: Übergangsbestimmungen
+Art. 48–5045
+Art. 51
+
+Neue Deponien
+
+Sobald eine Abfallplanung besteht, spätestens aber ab 1. Februar 1996, dürfen die
+Kantone die Errichtung neuer Deponien nur noch bewilligen, wenn diese in der
+Abfallplanung ausgewiesen sind.
+
+40
 41
 42
 43
@@ -1401,12 +1407,13 @@ Art. 2 Abs. 1 Bst. a und g
 Fassung gemäss Ziff. II 15 der V vom 2. Febr. 2000 zum BG über die Koordination und
 Vereinfachung von Entscheidverfahren (AS 2000 703).
 Eingefügt durch Anhang 2 Ziff. 10 der V vom 21. Mai 2008 über Geoinformation,
-in Kraft seit 1. Juli 2008 (SR 510.620).
+in Kraft seit 1. Juli 2008 (AS 2008 2809).
 Eingefügt durch Anhang 2 Ziff. 10 der V vom 21. Mai 2008 über Geoinformation,
-in Kraft seit 1. Juli 2008 (SR 510.620).
+in Kraft seit 1. Juli 2008 (AS 2008 2809).
 SR 510.620
-[AS 1987 55, 1991 169 Art. 47 Ziff. 1 1981 Ziff. II 1, 1992 1749 Ziff. II 5,
-1995 5505 Ziff. II 1, 1996 903, 2005 2695 Ziff. II 12. AS 2005 4199 Anhang 3 Ziff. I]
+Die Änderungen können unter AS 1991 169 konsultiert werden.
+Aufgehoben durch Ziff. IV 32 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 19
 
@@ -1414,68 +1421,7 @@ SR 510.620
 
 Schutz des ökologischen Gleichgewichts
 
-Art. 6 Abs. 2 Bst. c
-…
-Art. 23
-…
-Art. 30 Abs. 4 und 5
-…
-Anhang 1 Ziff. 45 Abs. 3
-…
-Anhang 2
-Aufgehoben
-Anhang 3 Ziff. 21 Kategorie 3, Code 1472 und 1473
-…
-Anhang 3 Ziff. 21 Kategorie 6, Titel
-…
-Anhang 3 Ziff. 21 Kategorie 8, Code 2240
-…
-Anhang 3 Ziff. 21 Kategorie 11, Code 2850
-…
-Anhang 3 Ziff. 21 Kategorie 12, Code 3020 und 3043
-…
-3043
-
-Aufgehoben
-
-Anhang 3 Ziff. 21 Kategorie 13, Code 3210, 3212 und 3250
-…
-Anhang 3 wird zu Anhang 2
-2. Die Stoffverordnung vom 9. Juni 198646 wird wie folgt geändert:
-Anhang 4.3 Ziff. 3 Abs. 2 Bst. c
-Betrifft nur den französischen Text.
-
-46
-
-20
-
-[AS 1986 1254, 1988 911, 1989 270 2420, 1991 1981, 1992 1749, 1994 678,
-1995 1491 Art. 440 Ziff. 2 4425 Anhang 1 Ziff. II 14 5505, 1997 697, 1998 2009 2863
-Anhang 5 Ziff. 3, 1999 39 1362 2045 Anhang 2 Ziff. 3, 2000 703 Ziff. II 9 1949 Art. 22
-Abs. 2, 2001 522 Anhang Ziff. 2 1758 3294 Ziff. II 6, 2003 940 1345 5421 Ziff. II 2,
-2004 3209 4037 Ziff. I 7. AS 2005 2695 Ziff. I 1]
-
-Technische Verordnung über Abfälle
-
-814.600
-
-Anhang 4.10 Ziff. 32 Abs. 2 und 3
-…
-3. Die Verordnung vom 19. Oktober 198847 über die Umweltverträglichkeitsprüfung
-(UVPV) wird wie folgt geändert:
-Anhang Nr. 40.4, 40.5 und 40.6
-…
-
-3. Abschnitt: Übergangsbestimmungen
-Art. 48–5048
-Art. 51
-
-Neue Deponien
-
-Sobald eine Abfallplanung besteht, spätestens aber ab 1. Februar 1996, dürfen die
-Kantone die Errichtung neuer Deponien nur noch bewilligen, wenn diese in der
-Abfallplanung ausgewiesen sind.
-Art. 5249
+Art. 5246
 Art. 53
 
 Betriebsbewilligung für bestehende Deponien
@@ -1513,35 +1459,22 @@ für den bestehenden Deponieteil die Anforderungen nach Anhang 2 Ziffer
 2 Sind lediglich die Anforderungen nach Absatz 1 Buchstaben a–e erfüllt, kann sie
 
 die Betriebsbewilligung erteilen und setzt dem Inhaber für die Erfüllung der Anforderungen nach Absatz 1 Buchstabe f eine Frist von längstens drei Jahren.
-47
-48
-49
-
-SR 814.011. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-Aufgehoben durch Ziff. IV 32 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-Aufgehoben durch Ziff. IV 32 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-
-21
-
-814.600
-
-Schutz des ökologischen Gleichgewichts
-
-Art. 53a50
-Art. 54–5751
+Art. 53a47
+Art. 54–5748
 
 4. Abschnitt: Inkrafttreten
 Art. 58
 Diese Verordnung tritt am 1. Februar 1991 in Kraft.
 
-50
+46
+47
 
-51
+48
 
-22
+20
 
+Aufgehoben durch Ziff. IV 32 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Eingefügt durch Ziff. I der V vom 14. Febr. 1996 (AS 1996 905). Aufgehoben durch
 Ziff. IV 32 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts,
 mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
@@ -1552,7 +1485,7 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 Technische Verordnung über Abfälle
 
-Anhang 152
+Anhang 149
 (Art. 22 und 32)
 
 Auf Deponien zugelassene Abfälle
@@ -1619,7 +1552,7 @@ Antimon
 Blei
 Cadmium
 Chrom gesamt
-52
+49
 
 mg/kg
 trockener
@@ -1634,7 +1567,7 @@ Abfall
 Fassung gemäss Ziff. III Abs. 1 der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6259).
 
-23
+21
 
 814.600
 
@@ -1680,19 +1613,19 @@ TOC
 ****
 *****
 
-24
+22
 
 Schutz des ökologischen Gleichgewichts
 
-∑7 LCKW: Dichlormethan, Trichlormethan, Tetrachlormethan,
+7 LCKW: Dichlormethan, Trichlormethan, Tetrachlormethan,
 cis-1,2-Dichlorethylen, 1,1,1-Trichlorethan, Trichlorethylen (Tri),
 Tetrachlorethylen (Per)
-∑6 PCB-Kongenere x 4.3: Nr. 28, 52, 101, 138, 153, 180
-∑C5- bis C10-KW: Fläche FID-Chromatogramm zwischen n-Pentan und
+6 PCB-Kongenere x 4.3: Nr. 28, 52, 101, 138, 153, 180
+C5- bis C10-KW: Fläche FID-Chromatogramm zwischen n-Pentan und
 n-Decan, multipliziert mit dem Response Faktor von n-Hexan, minus
-∑BTEX
-∑BTEX: Benzol, Toluol, Ethylbenzol, o-Xylol, m-Xylol, p-Xylol
-∑16 EPA-PAK: Naphthalin, Acenaphthylen, Acenaphthen, Fluoren,
+BTEX
+BTEX: Benzol, Toluol, Ethylbenzol, o-Xylol, m-Xylol, p-Xylol
+16 EPA-PAK: Naphthalin, Acenaphthylen, Acenaphthen, Fluoren,
 Phenanthren, Anthracen, Fluoranthen, Pyren, Benz[a]anthracen, Chrysen,
 Benzo[a]pyren, Benzo[b]fluoranthen, Benzo[k]fluoranthen,
 Dibenz[a,h]anthracen, Benzo[g,h,i]perylen, Indeno[1,2,3-c,d]pyren
@@ -1793,7 +1726,7 @@ e.
 Die in den Abfällen enthaltenen partikulären Metalle sind vor, während oder
 nach dem thermischen Prozess nach dem Stand der Technik zurückzugewinnen.
 
-25
+23
 
 814.600
 f.
@@ -1867,7 +1800,7 @@ Abwasser aus Kehrrichtverbrennungsanlagen.
 
 2 Es ist nachzuweisen, dass:
 
-26
+24
 
 a.
 
@@ -1948,7 +1881,7 @@ d.
 die Eluate nach dem Buchstaben c in einem bakteriellen Toxizitätstest (z.B.
 Atmungstest, Belebtschlammtest) nicht toxisch wirken, oder die Zusammensetzung und Herkunft des Abfalls eine toxische Wirkung ausschliesst.
 
-27
+25
 
 814.600
 
@@ -2013,7 +1946,7 @@ Reaktorstoffe
 
 1 Als Reaktorstoffe gelten:
 
-28
+26
 
 a.
 
@@ -2095,10 +2028,10 @@ TOC
 
 Die Behörde kann im Einzelfall einen höheren Gehalt an TOC zulassen,
 wenn der in den Abfällen enthaltene Kohlenstoff als unlösliche Polymere
-vorliegt. Dies ist nachgewiesen, wenn im Eluat der Abfälle keine Konzentrationswerte nach Anhang 1 der Verordnung vom 26. August 199853 über die
+vorliegt. Dies ist nachgewiesen, wenn im Eluat der Abfälle keine Konzentrationswerte nach Anhang 1 der Verordnung vom 26. August 199850 über die
 Sanierung von belasteten Standorten überschritten sind.
 
-53
+50
 
 b.
 
@@ -2113,7 +2046,7 @@ in destilliertem Wasser zu eluieren.
 
 SR 814.680
 
-29
+27
 
 814.600
 
@@ -2205,7 +2138,7 @@ TOC
 
 *, **, ***, ****, ***** gemäss Erläuterungen zu Ziffer 11 Absatz 2 Buchstabe b
 
-30
+28
 
 Technische Verordnung über Abfälle
 
@@ -2253,13 +2186,13 @@ Schlacke aus Verbrennungsanlagen für Siedlungsabfälle, welche die Anforderung 
 die Rückgewinnung von partikulären Nicht-Eisenmetallen nach Ziffer 32 Absatz 1
 Buchstabe a nicht erfüllt, darf bis zum 31. Dezember 2012 auf Schlackekompartimenten abgelagert werden.
 
-31
+29
 
 814.600
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 254
+Anhang 251
 (Art. 30)
 
 Anforderungen an Standort, Errichtung und Abschluss
@@ -2304,14 +2237,14 @@ geschüttete, homogene, mineralische Einbauschichten (mittlerer Durchlässigkeit
 
 a.
 
-54
+51
 
-32
+30
 
 eine mindestens 7 m mächtige, weitgehend homogene, natürliche geologische Barriere (mittlerer Durchlässigkeitsbeiwert k in jede Richtung höchstens 1,0 × 10-7 m/s) vorhanden ist; oder
 
 Bereinigt gemäss Ziff. I der V vom 8. Juni 2007 (AS 2007 2929), Anhang Ziff. II 1 der V
-vom 26. Sept. 2008 über die Abgabe zur Sanierung von Altlasten (SR 814.681) und
+vom 26. Sept. 2008 über die Abgabe zur Sanierung von Altlasten (AS 2008 4771) und
 Ziff. III Abs. 2 der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
 
 Technische Verordnung über Abfälle
@@ -2359,7 +2292,7 @@ genügt eine der folgenden Abdichtungen:
 a.
 
 Mineralische Abdichtung: Sie muss eine Mindestdicke von 80 cm und einen
-Durchlässigkeitsbeiwert k von weniger oder gleich 1 × 10-9 m/s aufweisen
+Durchlässigkeitsbeiwert k von weniger oder gleich 1  10-9 m/s aufweisen
 und in mindestens drei Schichten eingebaut werden, wobei jede Schicht einzeln verdichtet und vor dem Austrocknen geschützt werden muss.
 
 b.
@@ -2374,7 +2307,7 @@ Abdichtung aus Kunststofffolien: Sie muss eine Mindestdicke von 2,5 mm
 aufweisen und über einer mineralischen Abdichtung nach Buchstabe a von
 einer Mindestdicke von 50 cm eingebaut werden.
 
-33
+31
 
 814.600
 d.
@@ -2436,15 +2369,16 @@ Abwasserreinigungsanlage eingeleitet werden kann.
 8 Bachläufe im Bereich der Deponie sind zu fassen und, spätestens nach Abschluss
 
 der Deponie, an der Erdoberfläche um diese herumzuleiten.
-9 In der unmittelbaren Umgebung der Deponie sind Möglichkeiten zur Entnahme
 
-von Grundwasserproben zu schaffen, und zwar an mindestens drei Stellen im Unterstrom und an mindestens einer Stelle im Oberstrom. Die Schaffung von Entnahme34
+32
 
 Technische Verordnung über Abfälle
 
 814.600
 
-möglichkeiten ist nicht notwendig bei Inertstoffdeponien, auf denen ausschliesslich
+9 In der unmittelbaren Umgebung der Deponie sind Möglichkeiten zur Entnahme
+
+von Grundwasserproben zu schaffen, und zwar an mindestens drei Stellen im Unterstrom und an mindestens einer Stelle im Oberstrom. Die Schaffung von Entnahmemöglichkeiten ist nicht notwendig bei Inertstoffdeponien, auf denen ausschliesslich
 unverschmutztes Aushub-, Abraum- und Ausbruchmaterial abgelagert wird.
 
 24
@@ -2478,13 +2412,13 @@ rekultivierbaren Deckschicht zu versehen. Diese soll sicherstellen, dass die vor
 
 sie nicht landwirtschaftlich genutzt wird, standortgerecht zu bepflanzen.
 
-35
+33
 
 814.600
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 355
+Anhang 352
 (Art. 3 Abs. 7 Bst. a)
 
 Grenzwerte für unverschmutztes Aushub-, Abraum- und
@@ -2557,26 +2491,26 @@ mg/kg
 mg/kg
 mg/kg
 
-∑7 LCKW: Dichlormethan, Trichlormethan, Tetrachlormethan, cis-1,2-Dichlorethylen,
+7 LCKW: Dichlormethan, Trichlormethan, Tetrachlormethan, cis-1,2-Dichlorethylen,
 1,1,1-Trichlorethan, Trichlorethylen (Tri), Tetrachlorethylen (Per)
 **
-∑6 PCB-Kongenere × 4.3: Nr. 28, 52, 101, 138, 153, 180
+6 PCB-Kongenere × 4.3: Nr. 28, 52, 101, 138, 153, 180
 ***
-∑C5- bis C10-KW: Fläche FID-Chromatogramm zwischen n-Pentan und n-Decan,
-multipliziert mit dem Response Faktor von n-Hexan, minus ∑BTEX
-**** ∑6BTEX: Benzol, Toluol, Ethylbenzol, o-Xylol, m-Xylol, p-Xylol
-***** ∑16 EPA-PAK: Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren,
+C5- bis C10-KW: Fläche FID-Chromatogramm zwischen n-Pentan und n-Decan,
+multipliziert mit dem Response Faktor von n-Hexan, minus BTEX
+**** 6BTEX: Benzol, Toluol, Ethylbenzol, o-Xylol, m-Xylol, p-Xylol
+***** 16 EPA-PAK: Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren,
 Anthracen, Fluoranthen, Pyren, Benz[a]anthracen, Chrysen, Benzo[a]pyren,
 Benzo[b]fluoranthen, Benzo[k]fluoranthen, Dibenz[a,h]anthracen, Benzo[g,h,i]perylen,
 Indeno[1,2,3-c,d]pyren
 *
 
-55
+52
 
-36
+34
 
 Eingefügt durch Anhang Ziff. II 1 der V vom 26. Sept. 2008 über die Abgabe zur
-Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (SR 814.681). Bereinigt gemäss
+Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771). Bereinigt gemäss
 Ziff. III Abs. 2 der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
 
 Technische Verordnung über Abfälle
@@ -2587,10 +2521,10 @@ Technische Verordnung über Abfälle
 
 den, keine Grenzwerte festgelegt, so beurteilt die Behörde die Abfälle mit Zustimmung des Bundesamtes nach den Vorschriften der Umwelt- und Gewässerschutzgesetzgebung.
 
-37
+35
 
 814.600
 
-38
+36
 
 Schutz des ökologischen Gleichgewichts

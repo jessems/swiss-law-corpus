@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/169_169_169"
 title: "Ordonnance du 10 décembre 1990 sur le traitement des déchets (OTD)"
 short: "OTD"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20100101-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le traitement des déchets
 814.600
 
 (OTD)
-du 10 décembre 1990 (Etat le 1er janvier 2010)
+du 10 décembre 1990 (Etat le 1er juillet 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 29, 30b, 30c, 30d, 30h, al. 1, 39, al. 1, 45 et 46, al. 2, de la loi
@@ -120,24 +120,27 @@ Art. 5
 
 Formation
 
-Les cantons veillent à ce que le personnel des décharges contrôlées et des installations de traitement des déchets urbains reçoive une formation professionnelle adéquate. Le Département fédéral de l’intérieur8 (département) a compétence d’édicter
-des prescriptions en la matière.
+Les cantons veillent à ce que le personnel des décharges contrôlées et des installations de traitement des déchets urbains reçoive une formation professionnelle adé-
+
 5
 6
 7
-8
 
 2
 
 RS 814.610
 Nouvelle teneur selon le ch. II 6 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements
-de déchets, en vigueur depuis le 1er janv. 2006 (RS 814.610).
+de déchets, en vigueur depuis le 1er janv. 2006 (RO 2005 4199).
 Introduit par le ch. II 1 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour
-l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RS 814.681).
-Actuellement le Département fédéral de l’environnement, des transports, de l’énergie et de
-la communication est compétent.
+l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009
+(RO 2008 4771).
 
 Traitement des déchets
+
+814.600
+
+quate. Le Département fédéral de l’intérieur8 (département) a compétence d’édicter
+des prescriptions en la matière.
 
 Section 2
 
@@ -146,8 +149,6 @@ Traitement de certains déchets
 Art. 6
 
 Déchets urbains
-
-814.600
 
 Les cantons veillent à ce que les déchets urbains valorisables, tels le verre, le papier,
 les métaux et les textiles, soient dans la mesure du possible collectés séparément et
@@ -183,25 +184,19 @@ comme il suit:9
 a.10 matériaux d’excavation et déblais de découverte et de percement non pollués;
 b.
 
-déchets stockables définitivement en décharge contrôlée pour matériaux inertes sans devoir subir un traitement préalable;
-
-c.11 déchets combustibles, tels que le bois, le papier, le carton et les matières
-plastiques;
-d.12 autres déchets.
-
+8
 9
 10
-11
-12
 
+déchets stockables définitivement en décharge contrôlée pour matériaux inertes sans devoir subir un traitement préalable;
+
+Actuellement le Département fédéral de l’environnement, des transports, de l’énergie et de
+la communication est compétent.
 Nouvelle teneur selon le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
 (RO 1996 905).
 Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour
-l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RS 814.681).
-Nouvelle teneur selon le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
-(RO 1996 905).
-Introduite par le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
-(RO 1996 905).
+l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009
+(RO 2008 4771).
 
 3
 
@@ -209,6 +204,9 @@ Introduite par le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avri
 
 Protection de l'équilibre écologique
 
+c.11 déchets combustibles, tels que le bois, le papier, le carton et les matières
+plastiques;
+d.12 autres déchets.
 1bis Si les conditions d’exploitation ne permettent pas de trier les autres déchets sur
 place, cette opération peut être effectuée ailleurs.13
 2 L’autorité peut exiger un tri plus poussé si cette opération permet la valorisation
@@ -255,15 +253,30 @@ l’informer des résultats de ses recherches.
 
 tement des déchets acceptant un grand nombre de petites quantités de déchets de
 même type.
-3 Elle peut demander aux détenteurs de déchets qu’ils veillent à ce que certains de
 
-ces déchets soient valorisés si cette opération:
-
+11
+12
 13
 14
 
 4
 
+Nouvelle teneur selon le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
+(RO 1996 905).
+Introduite par le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
+(RO 1996 905).
+Introduit par le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
+(RO 1996 905).
+Nouvelle teneur selon le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
+(RO 1996 905).
+
+Traitement des déchets
+
+814.600
+
+3 Elle peut demander aux détenteurs de déchets qu’ils veillent à ce que certains de
+
+ces déchets soient valorisés si cette opération:
 a.
 
 est techniquement possible et économiquement supportable;
@@ -272,16 +285,7 @@ b.
 
 est plus respectueuse de l’environnement que ne le seraient l’élimination desdits déchets et la production de biens nouveaux.
 
-Introduit par le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
-(RO 1996 905).
-Nouvelle teneur selon le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
-(RO 1996 905).
-
-Traitement des déchets
-
 Art. 13
-
-814.600
 
 Mâchefers provenant d’installations d’incinération
 des déchets urbains
@@ -347,6 +351,13 @@ Déchets urbains triés après la collecte
 1 Quiconque fabrique des produits ou objets à partir de déchets urbains collectés de
 
 manière non sélective et triés mécaniquement par la suite, n’est autorisé à les remettre que si:
+
+5
+
+814.600
+
+Protection de l'équilibre écologique
+
 a.
 
 les déchets urbains utilisés ne contiennent pas d’éléments fermentescibles ou
@@ -360,12 +371,6 @@ le lixiviat des produits ou objets fabriqués est conforme aux dispositions de
 l’annexe 1, ch. 11, let. d.
 
 2 Des dispositions plus sévères sur la remise des produits ou objets sont réservées.
-
-5
-
-814.600
-
-Protection de l'équilibre écologique
 
 Section 4
 
@@ -389,6 +394,10 @@ Plan de gestion des déchets
 
 déchets et procèdent périodiquement à sa mise à jour.
 2 Le plan de gestion des déchets définit notamment:
+
+15
+
+6
 
 a.
 
@@ -417,14 +426,15 @@ notamment en ce qui concerne les mâchefers et les résidus stabilisés
 (annexe 1, ch. 2), ainsi qu’en ce qui concerne les déchets de chantier s’il
 n’est pas possible de les valoriser ou de les incinérer;
 
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+Traitement des déchets
+
+814.600
+
 f. 16 la valorisation de matériaux d’excavation et de déblais de découverte et de
 percement;
-
-15
-16
-
-6
-
 g.
 
 le traitement des déchets provenant d’usines ou d’installations éliminant des
@@ -443,16 +453,7 @@ k.
 les mesures prévues pour le cas où l’exploitation de l’une ou de plusieurs usines d’incinération des déchets urbains serait interrompue durant une période
 prolongée;
 
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour
-l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RS 814.681).
-
-Traitement des déchets
-
 l.
-
-814.600
 
 les priorités arrêtées, les mesures mises en œuvre et les délais retenus pour la
 réalisation du plan de gestion des déchets.17
@@ -482,7 +483,32 @@ respectueux de l’environnement que les autres.
 
 4 Les cantons soumettent leur plan de gestion des déchets au département.
 
+16
+
+17
+18
+19
+20
+
+Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour
+l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009
+(RO 2008 4771).
+Nouvelle teneur selon l’art. 43 al. 2 ch. 2 de l’O du 23 juin 2004 concernant l’élimination
+des sous-produits animaux (RO 2004 3079).
+Nouvelle teneur selon le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
+(RO 1996 905).
+Nouvelle teneur selon le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
+(RO 1996 905).
+Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour
+l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009
+(RO 2008 4771).
+
+7
+
+814.600
 Art. 17
+
+Protection de l'équilibre écologique
 
 Sites des installations de traitement des déchets
 
@@ -499,26 +525,6 @@ définissent également de telles zones pour d’autres types de déchets si cel
 2 Ils veillent à ce que les déchets d’une zone d’apport donnée soient traités dans
 
 l’installation à laquelle elle a été attribuée.
-
-17
-18
-19
-20
-
-Nouvelle teneur selon l’art. 43 al. 2 ch. 2 de l’O du 23 juin 2004 concernant l’élimination
-des sous-produits animaux (RS 916.441.22).
-Nouvelle teneur selon le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
-(RO 1996 905).
-Nouvelle teneur selon le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
-(RO 1996 905).
-Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour
-l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RS 814.681).
-
-7
-
-814.600
-
-Protection de l'équilibre écologique
 
 Section 5
 Bases d’évaluation et coordination des procédures d’autorisation
@@ -567,7 +573,13 @@ soumet à aucune disposition particulière, l’autorité se fonde sur l’état
 
 requérant communique les indications au sens de l’al. 1 dans le cadre de la procédure
 décisive.
+8
+
+Traitement des déchets
+
 Art. 2021
+
+814.600
 
 Coordination des procédures d’autorisation
 
@@ -575,19 +587,6 @@ Dans les limites de leurs compétences, les cantons coordonnent les différentes
 matière d’aménagement du territoire, de défrichement et de protection des eaux, les
 autorisations au sens de la loi du 13 mars 1964 sur le travail22 et de l’OMoD23 et,
 pour les décharges contrôlées, les autorisations d’aménager et d’exploiter.
-
-21
-22
-23
-
-8
-
-Nouvelle teneur selon le ch. II 6 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements
-de déchets, en vigueur depuis le 1er janv. 2006 (RS 814.610).
-RS 822.11
-RS 814.610
-
-Traitement des déchets
 
 Chapitre 3
 Section 1
@@ -598,8 +597,6 @@ Autorisations et surveillance
 Art. 21
 
 Autorisations
-
-814.600
 
 1 L’aménagement d’une décharge contrôlée est soumise à une autorisation d’aména-
 
@@ -637,6 +634,25 @@ Inventaire des décharges contrôlées
 
 leur territoire, où figureront également les décharges contrôlées qui ne sont plus en
 service et qui font l’objet d’une surveillance selon la présente ordonnance.24
+
+21
+22
+23
+24
+
+Nouvelle teneur selon le ch. II 6 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements
+de déchets, en vigueur depuis le 1er janv. 2006 (RO 2005 4199).
+RS 822.11
+RS 814.610
+Nouvelle teneur de la phrase selon l’art. 26 de l’O du 26 août 1998 sur les sites
+contaminés, en vigueur depuis le 1er oct. 1998 (RO 1998 2261).
+
+9
+
+814.600
+
+Protection de l'équilibre écologique
+
 2 L’inventaire indique au moins:25
 
 a.
@@ -660,23 +676,7 @@ l’emplacement des points de prélèvement des échantillons d’eaux souterrai
 4 L’inventaire est accessible au public. Le canton en communique une copie à l’of-
 
 fice dès qu’il est établi et chaque fois qu’il est remis à jour.
-
-24
-25
-26
-
-Nouvelle teneur de la phrase selon l’art. 26 de l’O du 26 août 1998 sur les sites
-contaminés, en vigueur depuis le 1er oct. 1998 (RS 814.680).
-Nouvelle teneur selon l’art. 26 de l’O du 26 août 1998 sur les sites contaminés, en vigueur
-depuis le 1er oct. 1998 (RS 814.680).
-Abrogé par l’art. 26 de l’O du 26 août 1998 sur les sites contaminés (RS 814.680).
-
-9
-
-814.600
 Art. 24
-
-Protection de l'équilibre écologique
 
 Demande d’autorisation d’aménager
 
@@ -728,7 +728,20 @@ type.
 
 a.
 
+25
+26
+
+10
+
 le type de la décharge contrôlée;
+
+Nouvelle teneur selon l’art. 26 de l’O du 26 août 1998 sur les sites contaminés, en vigueur
+depuis le 1er oct. 1998 (RO 1998 2261).
+Abrogé par l’art. 26 de l’O du 26 août 1998 sur les sites contaminés (RO 1998 2261).
+
+Traitement des déchets
+
+814.600
 
 b.
 
@@ -752,8 +765,6 @@ Demande d’autorisation d’exploiter
 
 1 La demande d’autorisation d’exploiter doit être accompagnée:
 
-10
-
 a.
 
 de l’autorisation d’aménager;
@@ -771,11 +782,7 @@ d.
 
 de la preuve que l’exploitant dispose du personnel qualifié nécessaire;
 
-Traitement des déchets
-
 e.
-
-814.600
 
 de la preuve que les restrictions d’utilisation au sens de l’art. 25, al. 2, let. c,
 ont été mentionnées au registre foncier;
@@ -804,6 +811,9 @@ elle a la garantie que les déchets feront l’objet d’un stockage définitif 
 c.28 la preuve relative à la couverture intégrale des coûts engendrés par la fermeture définitive de la décharge et par les interventions ultérieures est fournie.
 3 Sur l’autorisation qu’elle délivre, l’autorité indique:
 
+27
+28
+
 a.
 
 le type de la décharge contrôlée;
@@ -811,6 +821,17 @@ le type de la décharge contrôlée;
 b.
 
 le cas échéant, les zones d’apport;
+
+Introduite par le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
+(RO 1996 905).
+Introduite par le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
+(RO 1996 905).
+
+11
+
+814.600
+
+Protection de l'équilibre écologique
 
 c.
 
@@ -837,9 +858,6 @@ Surveillance
 
 1 Concernant les décharges contrôlées, l’autorité contrôle au moins deux fois par an:
 
-27
-28
-
 a.
 
 l’exploitation, en veillant notamment au respect des exigences définies dans
@@ -848,17 +866,6 @@ l’autorisation d’exploiter;
 b.
 
 les installations obligatoires (annexe 2).
-
-Introduite par le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
-(RO 1996 905).
-Introduite par le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
-(RO 1996 905).
-
-11
-
-814.600
-
-Protection de l'équilibre écologique
 
 2 Après la fermeture définitive d’une décharge contrôlée, l’autorité veille à ce que les
 
@@ -896,17 +903,23 @@ immédiatement les mesures nécessaires.
 
 nement, l’autorité retire au détenteur l’autorisation d’exploiter.
 
+12
+
+Traitement des déchets
+
 Section 2
 
 Aménagement et exploitation
 
 Art. 3029
 
-Site, aménagement et fermeture définitive30
+Site, aménagement et fermeture définitive
 
-Le site, l’aménagement et la fermeture définitive sont soumis aux dispositions de
-l’annexe 2. Les prescriptions sur l’enfouissement selon l’ordonnance du 23 juin 2004
-concernant l’élimination des sous-produits animaux31 sont réservées.
+814.600
+
+Le site, l’aménagement et la fermeture définitive de décharges contrôlées sont soumis aux dispositions de l’annexe 2. Les prescriptions sur l’enfouissement selon l’art.
+25 de l’ordonnance du 25 mai 2011 concernant l’élimination des sous-produits
+animaux30 sont réservées.
 Art. 31
 
 Volume utile minimal
@@ -916,25 +929,10 @@ Volume utile minimal
 utile d’au moins:
 a.
 
-29
-30
-31
-
-12
-
 décharges contrôlées pour matériaux inertes et décharges contrôlées pour
 résidus stabilisés: 100 000 m3;
-Nouvelle teneur selon l’art. 43 al. 2 ch. 2 de l’O du 23 juin 2004 concernant l’élimination
-des sous-produits animaux (RS 916.441.22).
-Introduit par le ch. II de l'O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6259).
-RS 916.441.22
-
-Traitement des déchets
 
 b.
-
-814.600
 
 décharges contrôlées bioactives: 500 000 m3.
 
@@ -968,39 +966,26 @@ c.
 
 déchets infectieux;
 
-d.32
-
-sous-produits animaux devant être éliminés conformément à l’ordonnance du
-23 juin 2004 concernant l’élimination des sous-produits animaux33;
-
+d. 31 sous-produits animaux devant être éliminés conformément à l’ordonnance du
+25 mai 2011 concernant l’élimination des sous-produits animaux32;
 e.
 
-déchets devant être traités conformément à la législation relative à la protection contre les radiations;
+29
 
-f.34 déchets urbains, boues d’épuration, déchets de chantier combustibles et
-autres déchets combustibles.
-Art. 33
-
-Preuve de l’admissibilité
-
-1 Lors de la remise, le détenteur de déchets doit apporter la preuve que ses déchets
-
-sont admissibles dans la décharge contrôlée où il prévoit de les stocker définitivement.35
-2 Si un détenteur a l’intention de remettre des résidus stabilisés ou des déchets spéciaux, il doit l’annoncer à l’avance au détenteur de la décharge contrôlée; ce faisant,
-il lui fournit également la preuve au sens de l’al. 1 et met à sa disposition des échantillons des déchets.
+30
+31
 
 32
-33
-34
-35
 
-Nouvelle teneur selon l’art. 43 al. 2 ch. 2 de l’O du 23 juin 2004 concernant l’élimination
-des sous-produits animaux (RS 916.441.22).
+déchets devant être traités conformément à la législation relative à la protection contre les radiations;
+Nouvelle teneur selon le ch. II 1 de l’annexe 8 à l’O du 25 mai 2011 concernant
+l’élimination des sous-produits animaux, en vigueur depuis le 1er juillet 2011
+(RO 2011 2699).
 RS 916.441.22
-Introduite par le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
-(RO 1996 905).
-Nouvelle teneur selon le ch. II de l'O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6259).
+Nouvelle teneur selon le ch. II 1 de l’annexe 8 à l’O du 25 mai 2011 concernant
+l’élimination des sous-produits animaux, en vigueur depuis le 1er juillet 2011
+(RO 2011 2699).
+RS 916.441.22
 
 13
 
@@ -1008,6 +993,17 @@ Nouvelle teneur selon le ch. II de l'O du 11 nov. 2009, en vigueur depuis le 1er
 
 Protection de l'équilibre écologique
 
+f.33 déchets urbains, boues d’épuration, déchets de chantier combustibles et
+autres déchets combustibles.
+Art. 33
+
+Preuve de l’admissibilité
+
+1 Lors de la remise, le détenteur de déchets doit apporter la preuve que ses déchets
+
+sont admissibles dans la décharge contrôlée où il prévoit de les stocker définitivement.34
+2 Si un détenteur a l’intention de remettre des résidus stabilisés ou des déchets spéciaux, il doit l’annoncer à l’avance au détenteur de la décharge contrôlée; ce faisant,
+il lui fournit également la preuve au sens de l’al. 1 et met à sa disposition des échantillons des déchets.
 3 Un détenteur remettant régulièrement des déchets d’un même type peut convenir
 
 avec le détenteur de la décharge contrôlée de la fréquence à laquelle il doit lui fournir
@@ -1018,6 +1014,12 @@ Art. 34
 Exploitation
 
 Le détenteur d’une décharge contrôlée doit:
+
+33
+34
+
+14
+
 a.
 
 disposer du personnel qualifié nécessaire;
@@ -1057,6 +1059,15 @@ i.
 faire analyser au moins deux fois par an des échantillons d’eau souterraine
 prélevés aux points prescrits et communiquer les résultats à l’autorité;
 
+Introduite par le ch. I de l’O du 14 fév. 1996, en vigueur depuis le 1er avril 1996
+(RO 1996 905).
+Nouvelle teneur selon le ch. II de l'O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6259).
+
+Traitement des déchets
+
+814.600
+
 k.
 
 faire vérifier au moins deux fois par an que le déversement des eaux usées
@@ -1084,14 +1095,7 @@ type lui sont remis à intervalles rapprochés, il lui suffira de procéder à d
 3 Il doit stocker les déchets d’une manière appropriée et relever pour chaque livrai-
 
 son l’endroit où elle a été stockée.
-
-14
-
-Traitement des déchets
-
 Art. 36
-
-814.600
 
 Dispositions particulières applicables à l’exploitation
 de décharges contrôlées bioactives
@@ -1104,10 +1108,10 @@ manière appropriée.
 et se faire confirmer par écrit qu’elles fonctionnent correctement; le premier de ces
 contrôles est effectué lors de la mise en service de la décharge contrôlée.
 3 Il doit faire analyser au moins deux fois par an les gaz de décharge.
-4 ...36
+4 ...35
 5 S’il stocke définitivement des résidus stabilisés (annexe 1, ch. 3, let. c), il est éga-
 
-lement tenu de respecter les dispositions de l’art. 35. 37
+lement tenu de respecter les dispositions de l’art. 35. 36
 
 Chapitre 4
 
@@ -1119,8 +1123,20 @@ Art. 37
 ckés ne puissent être à l’origine d’aucune atteinte nuisible ou incommodante, en
 s’assurant notamment que:
 a.
+35
+36
 
 les eaux usées sont collectées, évacuées et, si nécessaire, traitées;
+Abrogé par le ch. II de l'O du 11 nov. 2009, avec effet au 1er janv. 2010
+(RO 2009 6259).
+Nouvelle teneur selon le ch. II de l'O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6259).
+
+15
+
+814.600
+
+Protection de l'équilibre écologique
 
 b.
 
@@ -1145,20 +1161,6 @@ mesures de sécurité nécessaires sont prises, et qu’ils figurent dans le rè
 2 Il doit tenir un registre où figurera le poids des différents déchets stockés et en
 
 communiquer au moins une fois par an une copie à l’autorité.
-
-36
-37
-
-Abrogé par le ch. II de l'O du 11 nov. 2009, avec effet au 1er janv. 2010
-(RO 2009 6259).
-Nouvelle teneur selon le ch. II de l'O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6259).
-
-15
-
-814.600
-
-Protection de l'équilibre écologique
 
 Chapitre 5
 
@@ -1191,6 +1193,8 @@ de l’épuration des fumées seront pour une très grande part éliminés.
 
 2 Il doit par ailleurs:
 
+16
+
 a.
 
 disposer du personnel qualifié nécessaire;
@@ -1209,6 +1213,10 @@ d.
 
 contrôler régulièrement l’installation et procéder périodiquement à son entretien;
 
+Traitement des déchets
+
+814.600
+
 e.
 
 veiller à ce que les cendres de chaudières, les cendres de filtres et les résidus
@@ -1224,9 +1232,6 @@ de construction
 Le détenteur d’une installation d’incinération des déchets urbains n’est autorisé à
 remettre des mâchefers destinés à être utilisés comme matériau de construction
 (art. 13) que si:
-
-16
-
 a.
 
 ils répondent aux dispositions de l’art. 38, al. 1, let. b et c;
@@ -1235,10 +1240,6 @@ b.
 
 ils ont été humidifiés à la sortie du four et ont fait l’objet d’un stockage
 humide pendant au moins un mois;
-
-Traitement des déchets
-
-814.600
 
 c.
 
@@ -1253,9 +1254,9 @@ des déchets urbains
 
 de déchets spéciaux en installation d’incinération des déchets
 urbains n’est autorisée que si:
-a.38 leur teneur en l’un ou plusieurs des composés organiques halogénés visés par
+a.37 leur teneur en l’un ou plusieurs des composés organiques halogénés visés par
 l’annexe 1.1 de l’ordonnance du 18 mai 2005 sur la réduction des risques liés
-aux produits chimiques (ORRChim)39 est inférieure à 50 ppm;
+aux produits chimiques (ORRChim)38 est inférieure à 50 ppm;
 b.
 
 leur teneur en halogènes liés à des composés organiques est inférieure à 1
@@ -1270,6 +1271,11 @@ l’épuration des fumées.
 
 dans la chambre de combustion au moyen d’équipements spéciaux (p. ex:. buses
 d’injection) n’est autorisée que si:
+
+37
+
+38
+
 a.
 
 leur point éclair est supérieur à 55° C;
@@ -1278,6 +1284,17 @@ b.
 
 leur poids n’excède pas 5 pour cent poids de la quantité totale de déchets
 incinérée quotidiennement.
+
+Nouvelle teneur selon le ch. II 11 de l’O du 18 mai 2005 sur l’abrogation et la
+modification du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur
+depuis le 1er août 2005 (RO 2005 2695).
+RS 814.81
+
+17
+
+814.600
+
+Protection de l'équilibre écologique
 
 3 L’acceptation de déchets spéciaux est soumise aux dispositions de l’art. 41,al. 3.
 
@@ -1289,11 +1306,6 @@ des déchets spéciaux
 1 Le détenteur d’une installation d’incinération des déchets spéciaux doit aménager
 
 et exploiter son installation de façon que:
-
-38
-
-39
-
 a.
 
 la teneur des mâchefers en imbrûlés, exprimée en perte au feu après calcination à 550° C ou en carbone organique total (COT), n’excède pas deux pour
@@ -1308,17 +1320,6 @@ c.
 
 le transbordement et le stockage provisoire des déchets ne soient à l’origine
 d’aucune atteinte nuisible ou incommodante;
-
-Nouvelle teneur selon le ch. II 11 de l’O du 18 mai 2005 sur l’abrogation et la
-modification du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur
-depuis le 1er août 2005 (RO 2005 2695).
-RS 814.81
-
-17
-
-814.600
-
-Protection de l'équilibre écologique
 
 d.
 
@@ -1361,6 +1362,8 @@ soient soumis à un traitement propre à les transformer en matériaux inertes
 
 3 Il n’est autorisé à accepter des déchets spéciaux que si:
 
+18
+
 a.
 
 le remettant les lui a préalablement annoncés et lui a communiqué les résultats des analyses et les échantillons prouvant qu’ils sont admissibles;
@@ -1375,7 +1378,11 @@ c.
 il respecte les éventuelles restrictions concernant leur quantité, leur teneur en
 polluants ou les remettants de qui il est autorisé à accepter les déchets.
 
+Traitement des déchets
+
 Art. 42
+
+814.600
 
 Surveillance
 
@@ -1393,10 +1400,6 @@ immédiatement les mesures nécessaires.
 
 nement, elle ordonne l’arrêt de l’incinération.
 
-18
-
-Traitement des déchets
-
 Chapitre 6
 
 Installations de compostage
@@ -1404,8 +1407,6 @@ Installations de compostage
 Art. 43
 
 Site et aménagement
-
-814.600
 
 Les installations de compostage où sont valorisées annuellement plus de 100 t de
 déchets compostables sont soumises aux dispositions suivantes:
@@ -1444,8 +1445,23 @@ c.
 faire analyser au moins une fois par an la teneur du compost en métaux
 lourds et en nutriments.
 
-2 Si la remise du compost est interdite par l’annexe 2.6 de l’ORRChim40, le détenteur
-doit en informer l’autorité.41
+2 Si la remise du compost est interdite par l’annexe 2.6 de l’ORRChim39, le détenteur
+doit en informer l’autorité.40
+
+39
+40
+
+RS 814.81
+Nouvelle teneur selon le ch. II 11 de l’O du 18 mai 2005 sur l’abrogation et la
+modification du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur
+depuis le 1er août 2005 (RO 2005 2695).
+
+19
+
+814.600
+
+Protection de l'équilibre écologique
+
 3 Si des circonstances particulières l’exigent, l’autorité demande que les analyses au
 
 sens de l’al. 1, let. c, soient effectuées plus fréquemment.
@@ -1464,29 +1480,15 @@ pour ce faire un délai approprié.
 deux ans au plus, l’autorité ordonne la fermeture de l’installation. En cas d’urgence,
 elle en ordonne la fermeture immédiatement.
 
-40
-41
-
-RS 814.81
-Nouvelle teneur selon le ch. II 11 de l’O du 18 mai 2005 sur l’abrogation et la
-modification du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur
-depuis le 1er août 2005 (RO 2005 2695).
-
-19
-
-814.600
-
-Protection de l'équilibre écologique
-
 Chapitre 7
 Section 1
 
 Dispositions finales
 Exécution
 
-Art. 4642
+Art. 4641
 
-Compétences de la Confédération et des cantons43
+Compétences de la Confédération et des cantons42
 
 1 Les
 
@@ -1497,105 +1499,46 @@ l’exécution à la Confédération.
 
 nationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’office et des cantons est régie par l’art. 41, al. 2 et 4, LPE; les dispositions
 légales sur l’obligation de garder le secret sont réservées.
-Art. 46a44
+Art. 46a43
 
 Géoinformation
 
 L’office prescrit les modèles de géodonnées et les modèles de représentation
 minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il
 est désigné comme service spécialisé de la Confédération dans l’annexe 1 de
-l’ordonnance du 21 mai 2008 sur la géoinformation45.
+l’ordonnance du 21 mai 2008 sur la géoinformation44.
 
-Section 2
-
-Modification du droit en vigueur
-
-Art. 47
-1. L’ordonnance du 12 novembre 1986 sur les mouvements de déchets spéciaux
-(ODS)46 est modifiée comme il suit:
-Modification d’une expression
-Aux art. 1, al. 1, 3 et 30, al. 1, «annexe 3» est remplacé par «annexe 2».
-Art. 1, al. 4
-…
-Art. 2, al. 1, let. a et g
-…
-
+41
 42
 43
 44
-45
-46
 
 20
 
 Nouvelle teneur selon le ch. II 15 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
 coordination et la simplification des procédures de décision (RO 2000 703).
 Introduit par le ch. 10 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation,
-en vigueur depuis le 1er juillet 2008 (RS 510.620).
+en vigueur depuis le 1er juillet 2008 (RO 2008 2809).
 Introduit par le ch. 10 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation,
-en vigueur depuis le 1er juillet 2008 (RS 510.620).
+en vigueur depuis le 1er juillet 2008 (RO 2008 2809).
 RS 510.620
-[RO 1987 55, 1991 169 art. 47 ch. 1 1981 ch. II 1, 1992 1749 ch. II 5, 1995 5505 ch. II 1,
-1996 903, 2005 2695 ch. II 12. RO 2005 4199 annexe 3 ch. I]
 
 Traitement des déchets
 
-814.600
-
-Art. 6, al. 2, let. c
-…
-Art. 23
-…
-Art. 30, al. 4 et 5
-…
-Annexe 1, ch. 45, al. 3
-…
-Annexe 2
-Abrogée
-Annexe 3, ch. 21, catégorie 3, codes 1472 et 1473
-…
-Annexe 3, ch. 21, catégorie 6, tit.
-…
-Annexe 3, ch. 21, catégorie 8, code 2240
-…
-Annexe 3, ch. 21, catégorie 11, code 2850
-…
-Annexe 3, ch. 21, catégorie 12, codes 3020
-…
-Annexe 3, ch. 21, catégorie 12, code 3043
-Abrogé
-Annexe 3, ch. 22, catégorie 13, codes 3210, 3212 et 3250
-…
-L’annexe 3 devient l’annexe 2
-2. L’ordonnance du 9 juin 1986 sur les substances47 est modifiée comme il suit:
-Annexe 4.3, ch. 3, al. 2, let. c
-…
-47
-
-[RO 1986 1254, 1988 911, 1989 270 1214 2420, 1991 1981 2106, 1992 1749, 1994 678,
-1995 1491 art. 440 ch. 2 4425 annexe 1 ch. II 14 5505, 1997 697, 1998 2009 2863
-annexe 5 ch. 3, 1999 39 1362 2045 annexe 2 ch. 3, 2000 703 ch. II 9 1949 art. 22 al. 2,
-2001 522 annexe ch. 2 1758 3294 ch. II 6, 2003 940 1345 5421 ch. II 2,
-2004 3209 4037 ch I 7. RO 2005 2695 ch. I 1]
-
-21
+Section 2
 
 814.600
 
-Protection de l'équilibre écologique
+Modification du droit en vigueur
 
-Annexe 4.10, ch. 32, al. 2 et 3
-…
-3. L’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur
-l’environnement (OEIE)48 est modifiée comme il suit:
-Annexe, nos 40.4, 40.5 et 40.6
-…
+Art. 47
+…45
 
 Section 3
 
 Dispositions transitoires
 
-Art. 48 à 5049
+Art. 48 à 5046
 Art. 51
 
 Nouvelles décharges contrôlées
@@ -1603,19 +1546,13 @@ Nouvelles décharges contrôlées
 Une fois établi le plan de gestion des déchets, mais au plus tard à partir du 1er février
 1996, les cantons ne peuvent plus autoriser l’aménagement de nouvelles décharges
 contrôlées qu’à la condition que celles-ci y figurent déjà.
-Art. 5250
+Art. 5247
 Art. 53
 
 Autorisation d’exploiter délivrée pour une décharge
 contrôlée existante
 
 1 L’autorité délivre une autorisation d’exploiter au sens de l’art. 27 si:
-
-48
-49
-50
-
-22
 
 a.
 
@@ -1642,23 +1579,30 @@ il est avéré que l’aménagement des nouvelles étapes répondra aux disposit
 f.
 
 la partie existante de la décharge contrôlée répond aux dispositions de l’annexe 2, ch. 23, al. 6 à 9, et ch. 24 et 3.
-RS 814.011. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-Abrogés par le ch. IV 32 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-Abrogé par le ch. IV 32 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-
-Traitement des déchets
-
-814.600
 
 2 Si seules sont remplies les conditions au sens de l’al. 1, let. a à e, elle peut délivrer
 
 l’autorisation d’exploiter, mais en imposant au détenteur un délai de trois ans au plus
 pour remplir les conditions au sens de l’al. 1, let. f.
-Art. 53a51
-Art. 54 à 5752
+
+45
+46
+47
+
+Les modifications peuvent être consultées au RO 1991 169.
+Abrogés par le ch. IV 32 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+Abrogé par le ch. IV 32 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+
+21
+
+814.600
+
+Protection de l'équilibre écologique
+
+Art. 53a48
+Art. 54 à 5749
 
 Section 4
 
@@ -1667,9 +1611,11 @@ Entrée en vigueur
 Art. 58
 La présente ordonnance entre en vigueur le 1er février 1991.
 
-51
+48
 
-52
+49
+
+22
 
 Introduit par le ch. I de l’O du 14 fév. 1996 (RO 1996 905). Abrogé par le ch. IV 32 de
 l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au
@@ -1677,13 +1623,11 @@ l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, 
 Abrogés par le ch. IV 32 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
-23
-
 814.600
 
-Protection de l'équilibre écologique
+Traitement des déchets
 
-Annexe 153
+Annexe 150
 (art. 22 et 32)
 
 Déchets admissibles en décharge contrôlée
@@ -1752,9 +1696,7 @@ Arsenic
 Antimoine
 Plomb
 Cadmium
-53
-
-24
+50
 
 mg/kg de déchets
 (matière sèche)
@@ -1767,9 +1709,9 @@ mg/kg de déchets
 Nouvelle teneur selon le ch. III al. 1 de l'O du 11 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6259).
 
-814.600
+23
 
-Traitement des déchets
+814.600
 
 Substance
 
@@ -1814,14 +1756,18 @@ COT
 ****
 *****
 
-∑7 hydrocarbures chlorés volatils: dichlorométhane, trichlorométhane,
+24
+
+Protection de l'équilibre écologique
+
+7 hydrocarbures chlorés volatils: dichlorométhane, trichlorométhane,
 tétrachlorométhane, cis-1,2-dichloroéthylène, 1,1,1-trichloroéthane,
 trichloroéthylène (Tri), tétrachloroéthylène (Per)
 ∑6 congénères PCB × 4,3: n° 28, 52, 101, 138, 153, 180
-∑HC C5 à C10: surface du chromatogramme FID entre le n-pentane et le
-n-décane, multipliée par le facteur de réponse du n-hexane, moins ∑BTEX
-∑BTEX: benzène, toluène, éthylbenzène, o-xylène, m-xylène, p-xylène
-∑16 HAP selon EPA: naphtalène, acénaphthylène, acénaphthène, fluorène,
+HC C5 à C10: surface du chromatogramme FID entre le n-pentane et le
+n-décane, multipliée par le facteur de réponse du n-hexane, moins BTEX
+BTEX: benzène, toluène, éthylbenzène, o-xylène, m-xylène, p-xylène
+16 HAP selon EPA: naphtalène, acénaphthylène, acénaphthène, fluorène,
 phénanthrène, anthracène, fluoranthène, pyrène, benzo[a]anthracène,
 chrysène, benzo[a]pyrène, benzo[b]fluoranthène, benzo[k]fluoranthène,
 dibenzo[a,h]anthracène, benzo[g,h,i]pérylène, indéno[1,2,3-c,d]pyrène
@@ -1853,13 +1799,11 @@ Cyanure (libre)
 20,0 mg C/l
 0,02 mg CN-/l
 
-25
-
-814.600
+Traitement des déchets
 
 12
 
-Protection de l'équilibre écologique
+814.600
 
 Déchets de chantier
 
@@ -1900,9 +1844,6 @@ Résidus vitrifiés
 
 Le stockage définitif de résidus vitrifiés en décharge contrôlée pour matériaux inertes
 n’est autorisé que si:
-
-26
-
 a.
 
 les déchets vitrifiés résultent d’un processus qui produit une masse fondue
@@ -1937,9 +1878,11 @@ f.
 
 la teneur en métaux lourds des résidus vitrifiés n’excède pas les valeurs limites suivantes:
 
+25
+
 814.600
 
-Traitement des déchets
+Protection de l'équilibre écologique
 
 Métal lourd
 
@@ -2010,6 +1953,8 @@ d’hydroxydes provenant de la galvanoplastie ou gâteaux de filtration provenan
 
 2 Il doit être prouvé:
 
+26
+
 a.
 
 que la part de sels solubles dans les déchets ne dépasse pas 3 % en poids;
@@ -2018,12 +1963,12 @@ b.
 
 que, mis en contact avec d’autres déchets, de l’eau ou de l’air, les déchets ne
 peuvent produire ni gaz, ni substances facilement solubles dans l’eau;
-27
 
 814.600
-c.
 
-Protection de l'équilibre écologique
+Traitement des déchets
+
+c.
 
 que l’analyse du lixiviat des déchets révèle que les valeurs limites applicables aux substances figurant dans le tableau ci-dessous ne sont pas dépassées.
 Cette analyse consiste en deux tests distincts. Pour effectuer le test n° 1, on
@@ -2098,11 +2043,11 @@ toxique.
 
 en substances organiques ne dépasse pas les valeurs limites (teneurs totales) suivantes:
 
-28
+27
 
 814.600
 
-Traitement des déchets
+Protection de l'équilibre écologique
 
 Substance
 
@@ -2162,6 +2107,8 @@ Matériaux bioactifs
 
 1 Sont considérés comme matériaux bioactifs:
 
+28
+
 a.
 
 résidus issus du traitement des déchets de dessablage provenant du nettoyage
@@ -2179,11 +2126,9 @@ c.
 fractions fines non combustibles issues des résidus provenant du traitement
 mécanique des déchets de chantier;
 
-29
-
 814.600
 
-Protection de l'équilibre écologique
+Traitement des déchets
 
 d.
 
@@ -2251,12 +2196,10 @@ L’autorité peut admettre, au cas par cas, une teneur plus élevée en carbone
 organique total (COT), si le carbone contenu dans les déchets est présent
 sous forme de polymères insolubles. Ceci est démontré lorsqu’aucune des
 valeurs de concentration définies dans l’annexe 1 de l’ordonnance du 26 août
-1998 sur l’assainissement des sites pollués54 n’est dépassée dans le lixiviat
+1998 sur l’assainissement des sites pollués51 n’est dépassée dans le lixiviat
 des déchets.
 
-54
-
-30
+51
 
 b.
 
@@ -2269,11 +2212,13 @@ l’analyse du lixiviat des déchets révèle que la valeur limite de 0,3 mg de 
 
 RS 814.680
 
+29
+
 814.600
 
-Traitement des déchets
-
 32
+
+Protection de l'équilibre écologique
 
 Déchets admissibles dans les compartiments
 pour mâchefers
@@ -2312,6 +2257,8 @@ cendres du foyer provenant de l’incinération de bois ou de boues d’épurati
 que les matériaux minéraux non combustibles provenant des buttes pare-balles
 peuvent être stockés définitivement, lorsqu’il a été prouvé que:
 a.
+
+30
 
 ils n’excèdent pas les valeurs limites (teneurs totales) suivantes:
 Substance
@@ -2353,11 +2300,9 @@ Benzène
 10
 1
 
-31
+Traitement des déchets
 
 814.600
-
-Protection de l'équilibre écologique
 
 Substance
 
@@ -2417,12 +2362,13 @@ Les mâchefers provenant d’installations d’incinération des déchets urbain
 satisfont pas aux exigences posées à la récupération des métaux non ferreux sous
 forme particulaire selon le ch. 32, al. 1, let. a, peuvent être stockés dans les compartiments pour mâchefers jusqu’au 31 décembre 2012.
 
-32
-
-Traitement des déchets
+31
 
 814.600
-Annexe 255
+
+Protection de l'équilibre écologique
+
+Annexe 252
 (art. 30)
 
 Dispositions applicables au site, à l’aménagement
@@ -2460,7 +2406,9 @@ ces eaux. L’al. 5 est réservé.
 
 zones attenantes aux eaux souterraines exploitables selon l’al. 4 dans les cas suivants:
 
-55
+52
+
+32
 
 a.
 
@@ -2476,14 +2424,12 @@ de perméabilité moyen k de 1,0 × 10-8 m/s au plus).
 
 Mise à jour selon le ch. I de l’O du 8 juin 2007 (RO 2007 2929), le ch. II 1 de l’annexe à
 l’O du 26 sept. 2008 relative à la taxe pour l’assainissement des sites contaminés
-(RS 814.681) et le ch. III al. 2 de l'O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6259).
+(RO 2008 4771) et le ch. III al. 2 de l'O du 11 nov. 2009, en vigueur depuis le 1er janv.
+2010 (RO 2009 6259).
 
-33
+Traitement des déchets
 
 814.600
-
-Protection de l'équilibre écologique
 
 5bis En ce qui concerne les décharges contrôlées pour résidus stabilisés et les décharges contrôlées bioactives, il devra en outre être prouvé:
 
@@ -2540,16 +2486,16 @@ eaux de lixiviation; il sera tenu compte de la qualité du sous-sol, de l’incl
 fond et des talus de la décharge contrôlée ainsi que des caractéristiques de la couche
 de drainage. En règle générale, l’une des étanchéifications suivantes sera suffisante:
 
-34
-
-Traitement des déchets
+33
 
 814.600
+
+Protection de l'équilibre écologique
 
 a.
 
 étanchéification minérale: elle doit avoir une épaisseur d’au moins 80 cm et
-un coefficient de perméabilité k inférieur ou égal à 1 × 10–9 m/s, et doit consister en trois couches au moins, chaque couche devant être compactée individuellement et protégée contre le risque de dessèchement;
+un coefficient de perméabilité k inférieur ou égal à 1  10–9 m/s, et doit consister en trois couches au moins, chaque couche devant être compactée individuellement et protégée contre le risque de dessèchement;
 
 b.
 
@@ -2612,11 +2558,11 @@ tassements, elles présentent une inclinaison de 2 pour cent au moins.
 5 Les conduites principales et autres éléments importants du système de drainage
 
 devront à tout moment pouvoir être contrôlés et faire l’objet de travaux d’entretien.
-35
+34
+
+Traitement des déchets
 
 814.600
-
-Protection de l'équilibre écologique
 
 6 Les eaux de lixiviation qui ont été collectées et évacuées devront être déversées
 
@@ -2668,11 +2614,11 @@ surface aura une inclinaison suffisante pour permettre un drainage correct.
 l’infiltration d’eaux météoriques dans la décharge contrôlée, la surface sera étanchéifiée dès que le contenu de la décharge contrôlée se sera tassé. Cette étanchéification
 superficielle devra par ailleurs être recouverte d’une couche de drainage appropriée.
 
-36
-
-Traitement des déchets
+35
 
 814.600
+
+Protection de l'équilibre écologique
 
 3 Dès que le contenu de la décharge contrôlée se sera tassé, la surface sera en outre
 
@@ -2683,13 +2629,13 @@ que l’utilisation prévue ne puisse, même à long terme, endommager l’étan
 vironnement naturel et, si le site n’est pas destiné à l’agriculture, on y plantera une
 végétation aussi proche que possible de la végétation naturelle.
 
-37
+36
 
 814.600
 
-Protection de l'équilibre écologique
+Traitement des déchets
 
-Annexe 356
+Annexe 353
 (art. 3, al. 7, let. a)
 
 Valeurs limites pour les matériaux d’excavation et les
@@ -2747,9 +2693,7 @@ Benzène
 1
 0,1
 
-56
-
-38
+53
 
 mg/kg
 mg/kg
@@ -2759,20 +2703,22 @@ mg/kg
 mg/kg
 
 Introduite par le ch. II 1 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour
-l’assainissement des sites contaminés (RS 814.681). Mise à jour selon le ch. III al. 2 de l'O
-du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
+l’assainissement des sites contaminés (RO 2008 4771). Mise à jour selon le ch. III al. 2 de
+l'O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
+
+37
 
 814.600
 
-Traitement des déchets
+Protection de l'équilibre écologique
 
 Substance
+
+Valeur limite
 
 Hydrocarbures aromatiques polycycliques (HAP)*****
 Benzo[a]pyrène
 Tert-butylméthyléther (MTBE)
-
-Valeur limite
 
 3
 mg/kg
@@ -2785,12 +2731,12 @@ mg/kg
 tétrachlorométhane, cis-1,2-dichloréthylène, 1,1,1-trichloréthane, trichloréthylène (Tri),
 tétrachloréthylène (Per)
 **
-∑6 congénères de PCB × 4,3: no 28, 52, 101, 138, 153, 180
+6 congénères de PCB × 4,3: no 28, 52, 101, 138, 153, 180
 ***
 ∑HC C5 à C10: surface du chromatogramme FID entre le n-pentane et le n-décane,
 multipliée par le facteur de réponse du n-hexane, moins ∑BTEX
 **** Σ6BTEX: benzène, toluène, éthylbenzène, o-xylène, m-xylène, p-xylène
-***** ∑16 HAP selon EPA: naphtalène, acénaphthylène, acénaphthène, fluorène,
+***** 16 HAP selon EPA: naphtalène, acénaphthylène, acénaphthène, fluorène,
 phénanthrène, anthracène, fluoranthène, pyrène, benzo[a]anthracène, chrysène,
 benzo[a]pyrène, benzo[b]fluoranthène, benzo[k]fluoranthène, dibenzo[a,h]anthracène,
 benzo[g,h,i]pérylène, indéno[1,2,3-c,d]pyrène
@@ -2799,10 +2745,4 @@ benzo[g,h,i]pérylène, indéno[1,2,3-c,d]pyrène
 nent des substances pour lesquelles aucune valeur limite n’a été fixée, l’autorité
 évalue les déchets en accord avec l’office en appliquant les prescriptions de la législation sur la protection de l’environnement et la protection des eaux.
 
-39
-
-814.600
-
-40
-
-Protection de l'équilibre écologique
+38
