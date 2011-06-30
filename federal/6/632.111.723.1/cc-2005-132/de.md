@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20110601-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 1. Juni 2011)
+vom 27. Januar 2005 (Stand am 1. Juli 2011)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -163,21 +163,21 @@ MMP
 VMP
 BUT
 
-92.00
-187.10
-535.00
+115.90
+215.25
+546.80
 
-92.00
-200.35
-594.70
+111.65
+246.30
+613.35
 
-92.00
-187.10
-535.00
+115.90
+215.25
+546.80
 
-92.00
-200.35
-594.70
+111.65
+246.30
+613.35
 
 EU
 
@@ -193,7 +193,7 @@ EU
 2
 
 Bereinigt gemäss Ziff. I der V des EFD vom 2. April 2011 (AS 2011 1289) und vom
-18. Juni 2011, in Kraft seit 1. Juni 2011 (AS 2011 3153).
+4. Juli 2011, in Kraft seit 1. Juli 2011 (AS 2011 3371).
 SR 632.10 Anhang
 
 632.111.723.1
@@ -231,11 +231,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-465.50
+507.00
 
 =
 
-264.20
+333.70
 
 Andere Ausfuhren6
 
@@ -265,11 +265,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-517.00
+639.70
 
 =
 
-263.70
+319.90
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -302,11 +302,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-651.60
+664.80
 
 =
 
-70.80
+169.60
 
 ?
 
@@ -347,11 +347,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-724.70
+745.40
 
 =
 
-47.80
+210.00
 
 5. Die berechneten Ausfuhrbeitragsansätze werden um die Inlandbeihilfen reduziert,
 und das Resultat wird um 10 Prozent gekürzt.
@@ -398,6 +398,8 @@ ex
 ex 1104. 1919
 2913
 ex
+2918
+ex
 
 Ansatz in Fr. je 100 kg
 Für Ausfuhren
@@ -410,25 +412,27 @@ nach anderen Ländern
 74.65a
 141.05a
 38.90a
-35.90
-35.90c
-35.90c
-35.90c
-35.90c
-35.90c
-35.90c
+36.50
+36.50c
+36.50c
+36.50c
+36.50c
+36.50c
+36.50c
+36.50c
 
 193.65a
 74.65a, b
 141.05a
 38.90a
-36.40d
-36.40d
-36.40d
-36.40d
-36.40d
-36.40d
-36.40d
+36.50d
+36.50d
+36.50d
+36.50d
+36.50d
+36.50d
+36.50d
+36.50d
 
 ?
 
@@ -438,42 +442,11 @@ nach anderen Ländern
 
 Unter Vorbehalt von Art. 2 Abs. 2.
 
+632.111.723.1
+
 Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe
 
 Zolltarifnummer
-
-ex
-ex
-
-2918
-3089
-1701. 1200
-9999
-1702. 1100/1900
-2010
-2020
-3029
-3032
-3038
-3042
-3048
-4019
-4021
-4029
-6010
-6021
-6028
-9019
-9022
-9023
-9028
-9031
-9032
-9033
-9034
-9038
-
-632.111.723.1
 
 Ansatz in Fr. je 100 kg
 Für Ausfuhren
@@ -482,7 +455,6 @@ nach EU-Mitgliedstaaten
 Für Ausfuhren
 nach anderen Ländern
 
-35.90c
 25.90e
 0.00
 0.00
@@ -509,8 +481,11 @@ nach anderen Ländern
 0.00
 0.00
 0.00
+0.00
+0.00
+0.00
+0.00
 
-36.40d
 25.90e
 0.00
 0.00
@@ -537,51 +512,45 @@ nach anderen Ländern
 0.00
 11.00f
 11.00f
+53.55f
+10.50f
+53.55f
+10.50f
 
-5
+ex
 
-632.111.723.1
-
-Zolltarifnummer
-
-Schweizerischer Zolltarif
-
-Ansatz in Fr. je 100 kg
-Für Ausfuhren
-nach EU-Mitgliedstaaten
-
+3089
+1701. 1200
+9999
+1702. 1100/1900
+2010
+2020
+3029
+3032
+3038
+3042
+3048
+4019
+4021
+4029
+6010
+6021
+6028
+9019
+9022
+9023
+9028
+9031
+9032
+9033
+9034
+9038
 1703. 1010
 1090
 9010
 9099
 
-0.00
-0.00
-0.00
-0.00
-
-Für Ausfuhren
-nach anderen Ländern
-
-53.55f
-10.50f
-53.55f
-10.50f
-Ansatz
-
 a
-b
-c
-
-d
-
-e
-
-f
-
-g
-
-6
 
 Der Ausfuhrbeitragsansatz basiert auf dem Zollansatz für
 Verarbeitungseier. Er ist um 10 % gekürzt.
@@ -600,3 +569,24 @@ worden sind, entspricht der Ausfuhrbeitragsansatz dem
 reduzierten Zollansatz.
 In Sirupform
 15.95
+
+Ansatz
+
+b
+c
+
+d
+
+e
+
+f
+
+g
+
+5
+
+632.111.723.1
+
+6
+
+Schweizerischer Zolltarif
