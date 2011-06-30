@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "151.53"
 title: "Verordnung über den Finanzhaushalt der Gemeinden"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/74772/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/74773/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14833"
 format: "pdf"
 ---
@@ -481,30 +481,28 @@ Aufhebung bisherigen Rechts
 Art. 42.
 1 Die Haushaltverordnung vom 12. Oktober 1981 wird aufgehoben.
 Übergangsbestimmungen
-a) Jahresrechnungen 2009 und 2010
-Art. 43.
+a) Jahresrechnungen 2009 bis 2012
+Art. 43.5
 1
-Der Rat kann beschliessen, dass der Anhang der Jahresrechnungen 2009
-und 2010 nach Art. 3 Abs. 2 der Haushaltverordnung vom 12. Oktober 1981
-in der Fassung vor Aufhebung durch diesen Erlass erstellt wird.
+Der Rat kann beschliessen, dass der Anhang der Jahresrechnungen 2009 bis
+2012 nach Art. 3 Abs. 2 der Haushaltverordnung vom 12. Oktober 19816 in
+der Fassung vor Aufhebung durch diesen Erlass erstellt wird.
 b) Darlehen und Beteiligungen des Verwaltungsvermögens
 Art. 44.
-1
-Für Darlehen und Beteiligungen des Verwaltungsvermögens, die bisher
+1 Für Darlehen und Beteiligungen des Verwaltungsvermögens, die bisher
 nach kaufmännischen Grundsätzen abgeschrieben und für die bisher keine
 Abschreibungssätze festgelegt wurden, werden bis spätestens 31. Dezember
 2011 Abschreibungssätze festgelegt.
-2
-Die Abschreibungsdauer nach Art. 111 Abs. 2 des Gemeindegesetzes vom
-21. April 20095 beginnt am 1. Januar 2010.
+2 Die Abschreibungsdauer nach Art. 111 Abs. 2 des Gemeindegesetzes vom
+21. April 20097 beginnt am 1. Januar 2010.
 c) Internes Kontrollsystem
 Art. 45.
-1
-Der Rat legt die Mindestvorschriften nach Art. 33 dieses Erlasses bis
+1 Der Rat legt die Mindestvorschriften nach Art. 33 dieses Erlasses bis
 spätestens 31. Dezember 2012 fest.
 Vollzugsbeginn
 Art. 46.
-1 Dieser Erlass wird ab 1. Januar 2010 angewendet.
+1
+Dieser Erlass wird ab 1. Januar 2010 angewendet.
 Der Präsident der Regierung:
 Josef Keller
 Der Staatssekretär:
@@ -538,8 +536,8 @@ Aktive Rechnungsabgrenzungen
 121 Darlehen und Beteiligungen
 
 13 Verwaltungsvermögen von Spezialfinanzierungen
-130 Sachgüter
 
+130 Sachgüter
 131 Darlehen und Beteiligungen
 132 Investitionsbeiträge
 133 Übrige aktivierte Ausgaben
@@ -657,34 +655,29 @@ Passivierungen
 60
 61
 62
-63
-64
 
 Einnahmen
 Abgang von Sachgütern
 Nutzungsabgaben und Vorteilsentgelte
 Rückzahlung von Darlehen und Beteiligungen
-Rückerstattungen für Sachgüter
-Rückzahlungen von eigenen Beiträgen
 
+63
+64
 66
-
-Beiträge für eigene Rechnung
-
 68
 69
 
+Rückerstattungen für Sachgüter
+Rückzahlungen von eigenen Beiträgen
+Beiträge für eigene Rechnung
 Übernahme der Abschreibungen
 Aktivierungen
 
-1
-2
-3
-4
-5
-
-In Vollzug ab 1. Januar 2010.
-sGS 151.2.
-sGS 151.2.
-sGS 151.2.
-sGS 151.2.
+1 In Vollzug ab 1. Januar 2010. Geändert durch Nachtrag vom 21. Juni
+2011, nGS 46-88.
+2 sGS 151.2.
+3 sGS 151.2.
+4 sGS 151.2.
+5 Fassung gemäss Nachtrag.
+6 nGS 40-52.
+7 sGS 151.2.
