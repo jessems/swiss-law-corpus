@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/782"
 title: "Ordinanza dell'UFAG del 26 novembre 2003 concernente gli aiuti agli investimenti e le misure sociali collaterali nell'agricoltura (OIMSC)"
 short: "OIMSC"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20080101-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’UFAG
 concernente gli aiuti agli investimenti e le misure sociali
 collaterali nell’agricoltura
 (OIMSC)
-del 26 novembre 2003 (Stato 1° gennaio 2008)
+del 26 novembre 2003 (Stato 1° luglio 2011)
 
 L’Ufficio federale dell’agricoltura,
 visti gli articoli 3 capoverso 2, 3a capoverso 2, 16a capoverso 3, 19 capoverso 4,
@@ -292,65 +292,104 @@ Agricoltura
 Allegato 19
 (art. 1)
 
-Supplementi e coefficienti supplementari per il calcolo delle unità
-standard di manodopera (USM)
-Ramo aziendale
+Coefficienti supplementari per il calcolo delle unità standard
+di manodopera (USM) per attività aziendali particolari
+Attività aziendale
 
 Unità
 
-USM per unità
+USM
+per unità
 
-Supplemento: patate
-Supplemento: bacche, piante medicinali
-e aromatiche
-Supplemento: viticoltura con torchiatura
-in proprio
-Supplemento: colture di alberi di Natale
-Supplemento: serre con fondamenta fisse
-Supplemento: tunnel o letti di forzatura
-Bosco di proprietà dell’azienda
-Vacche da latte nell’azienda d’estivazione
-Animali da reddito nell’azienda d’estivazione
+A. Supplementi per attività aziendali particolari ai coefficienti di cui
+all’articolo 3 capoverso 2 dell’ordinanza del 7 dicembre 199810 sulla
+terminologia agricola:
+Patate
+Bacche, piante medicinali e aromatiche
+Viticoltura con torchiatura in proprio
+Colture di alberi di Natale
+Serre con fondamenta fisse
+Tunnel o letti di forzatura
 
+ha
+ha
+ha
+ha
 ha
 ha
 
 0,045
 0,300
-
-ha
-
 0,300
-
-ha
-ha
-ha
-ha
-carico normale (CN)
-carico normale (CN)
-
 0,045
 0,900
 0,450
+
+B. Altri coefficienti per attività aziendali particolari:
+Bosco di proprietà dell’azienda
+Vacche da latte nell’azienda d’estivazione
+Animali da reddito nell’azienda d’estivazione
+Produzione di funghi in tunnel o edifici
+Produzione di funghi prataioli in edifici
+Produzione di cicoria belga in edifici
+(radici di cicoria belga)
+Produzione di germogli in edifici
+Ortoflorovivaismo a titolo professionale:
+serre con fondamenta fisse e tunnel
+per piante in recipiente (vaso)
+
+ha
+carico normale (CN)
+carico normale (CN)
+a (superficie di
+produzione)
+a (superficie di
+produzione)
+a (superficie di
+produzione)
+a (superficie di
+produzione)
+ha
+
 0,012
 0,015
 0,010
+0,060
+0,250
+0,250
+1,000
+2,400
 
 Nelle aziende d’estivazione, gli animali propri o di terzi possono essere computati
 unicamente se l’azienda d’estivazione appartenente all’azienda agricola è gestita a
 proprio rischio e pericolo.
-Nel caso dell’orticoltura professionale i valori USM sono applicabili per analogia.
 
 9
+10
 
 6
 
-Nuovo testo giusta il n. II dell'O dell'UFAG del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6201).
+Nuovo testo giusta il n. I cpv. 1 dell'O dell'UFAG del 25 mag. 2011, in vigore dal
+1° lug. 2011 (RU 2011 2391).
+RS 910.91
+
+Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
 
 913.211
 
-Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
+La superficie di produzione all’interno degli edifici si riferisce al fabbisogno di
+superficie delle colture. Nel caso di installazioni di produzione a più piani si tiene
+conto della superficie effettivamente utilizzata.
+Per le colture dell’ortoflorovivaismo a titolo professionale in pieno campo sono
+applicabili per analogia i coefficienti USM di cui all’articolo 3 capoverso 2
+dell’ordinanza del 7 dicembre 1998 sulla terminologia agricola nonché i supplementi
+di cui alla lettera A.
+
+7
+
+913.211
+
+Agricoltura
 
 Allegato 2
 (art. 2)
@@ -360,37 +399,57 @@ Criterio
 
 Unità
 
-Capacità
-finanziaria del
-Comune
-
-Difficoltà Difficoltà Difficoltà
+Difficoltà Difficoltà Difficoltà Peso
 contenuta moderata
 elevata
-> 70
+Capacità
+Quota pro capite > 70
 60–70
 < 60
+finanziaria del
+dell’imposta
 1
 2
 3
-
-Quota pro capite
-dell’imposta
+1
+Comune
 federale diretta in
-% CH-∅
+% CH-
 Calo demografi- Percentuale degli < 2
+2–5
+>5
+2
 co nel Comune
 ultimi 10 anni
 1
+2
+3
 Dimensione della Numero di
 > 1 000
+500–
+< 500
 località, in cui
 abitanti
+1 000
+1
 l’azienda viene
 1
+2
+3
 classificata
 Collegamenti
 traffico pubblico
+
+Frequenza dei
+collegamenti
+giornalieri
+Qualità delle
+strade (su tutto
+l’arco dell’anno):
+accesso ad auto e
+mezzi pesanti
+km
+
 Accesso traffico
 privato
 
@@ -408,33 +467,9 @@ Peculiarità della
 regione:
 ........................
 
-Frequenza dei
-collegamenti
-giornalieri
-Qualità delle
-strade (su tutto
-l’arco dell’anno):
-accesso ad auto e
-mezzi pesanti
 km
 
 km
-
-km
-
-Peso
-
-1
-
-2–5
-2
-500–
-1 000
-2
-
->5
-3
-< 500
 
 >12
 1
@@ -456,6 +491,8 @@ limitato
 2
 
 3
+
+2
 
 <3
 1
@@ -498,31 +535,23 @@ limitato
 
 2
 
-3
-
 Punti
 
-2
-
 1
-
-1
-
-2
 
 Punteggio totale (punteggio massimo = 39)
 Punteggio minimo necessario per il sostegno finanziario dell’azienda in virtù degli
 articoli 80 capoverso 2 e 89 capoverso 2 LAgr (RS 910.1)
 
-26
+8
 
-7
+26
 
 913.211
 
-Agricoltura
+Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
 
-Allegato 310
+Allegato 311
 (art. 3)
 
 Costi aventi diritto ai contributi per il ripristino periodico di
@@ -571,9 +600,7 @@ materiale idoneo per lo strato portante e/o di usura non disponibile in prossimi
 
 Le difficoltà sono elevate se sono dati almeno tre dei criteri indicati di seguito:
 
-10
-
-8
+11
 
 –
 
@@ -601,10 +628,13 @@ di fuori della regione con conseguenti costi di trasporto elevati.
 Nuovo testo giusta il n. II dell'O dell'UFAG del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6201).
 
-Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
+9
 
 913.211
-Allegato 411
+
+Agricoltura
+
+Allegato 412
 (art. 5)
 
 Graduazione delle aliquote forfettarie per gli aiuti agli
@@ -631,7 +661,7 @@ Importo forfettario in franchi
 4,25–4,49
 4,50–4,74
 4,75–4,99
-≥5,00
+5,00
 
 90 000
 100 000
@@ -653,25 +683,27 @@ Importo forfettario in franchi
 260 000
 
 Le USM vengono calcolate in virtù dell’articolo 3 dell’ordinanza del 7 dicembre
-199812 sulla terminologia agricola, nonché dell’allegato 1.
+199813 sulla terminologia agricola, nonché dell’allegato 1.
 Un aiuto iniziale al di sotto di 1,25 USM è accordato unicamente nelle regioni di cui
 all’articolo 3a capoverso 1 OMSt.
 In caso di ripresa di un’azienda nel quadro di una comunità aziendale o comunità
 aziendale settoriale riconosciuta, l’aiuto iniziale è calcolato proporzionalmente alla
 quota di partecipazione dell’azienda alla comunità.
 
-11
 12
 
-Nuovo testo giusta il n. II dell'O dell'UFAG del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6201).
-RS 910.91
+13
 
-9
+10
+
+Nuovo testo giusta il n. II dell'O dell'UFAG del 14 nov. 2007 (RU 2007 6201).
+Aggiornato dal n. I cpv. 2 dell'O dell'UFAG del 25 mag. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2391).
+RS 910.91
 
 913.211
 
-Agricoltura
+Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
 
 II. Crediti d’investimento per gli edifici d’abitazione
 Elemento
@@ -693,11 +725,11 @@ Se il risanamento avviene a tappe, il credito totale d’investimento per le abi
 (saldo di precedenti risanamenti e nuovo credito d’investimento) non può superare
 l’importo forfettario massimo per azienda riportato nella tabella.
 
-10
+11
 
 913.211
 
-Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
+Agricoltura
 
 III. Aiuti agli investimenti per edifici di economia rurale per animali
 che consumano foraggio grezzo
@@ -809,11 +841,11 @@ m2
 
 35,00
 
-11
+12
 
 913.211
 
-Agricoltura
+Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
 
 2. Crediti d’investimento
 Elemento
@@ -882,9 +914,6 @@ concimi aziendali
 Rimessa
 
 3. Disposizioni comuni per i contributi e i crediti d’investimento:
-
-12
-
 a.
 
 In caso di costruzione di singoli elementi e di trasformazioni, la somma dei
@@ -914,9 +943,11 @@ OMSt). Dall’aiuto massimo agli investimenti vanno dedotti almeno il resto
 del credito d’investimento per questi provvedimenti e il contributo federale
 pro rata temporis secondo l’articolo 37 capoverso 6 lettera b OMSt .
 
+13
+
 913.211
 
-Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
+Agricoltura
 
 IV. Aiuti agli investimenti per edifici alpestri
 Elemento, parte dell’edificio, unità
@@ -1016,6 +1047,9 @@ vacca da latte
 200
 
 Disposizioni comuni per contributi e crediti d’investimento:
+
+14
+
 a.
 
 Per sostenere finanziariamente locali ed impianti per la fabbricazione e lo
@@ -1027,16 +1061,14 @@ b.
 Per vacca da latte viene sostenuta finanziariamente al massimo una posta di
 suini da ingrasso.
 
-13
-
 913.211
 
-Agricoltura
+Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
 
-V. Crediti d’investimento per edifici di economia rurale per suini e
-pollame
-Nuovi edifici compresi il deposito di foraggi e l’impianto per il deposito di
-concimi aziendali
+V Crediti d’investimento per edifici di economia rurale per suini
+e pollame
+Nuovi edifici compresi il deposito di foraggi e l’impianto per il deposito
+di concimi aziendali
 Specie animale
 
 Unità
@@ -1045,49 +1077,48 @@ Credito d’investimento
 per unità in franchi
 
 Credito d’investimento
-per unità, compreso il
-supplemento SSRA in
-franchi
+per unità,
+compreso il supplemento
+SSRA in franchi
 
-Suini riproduttori, discendenti
+Suini riproduttori, discendenti UBG
 e verri compresi
 
+5600
+
+6600
+
+Suini da ingrasso e
+suinetti svezzati
+
 UBG
 
-5 600
+2700
 
-6 600
-
-Suini da ingrasso
-
-UBG
-
-2 700
-
-3 200
+3200
 
 Galline ovaiole
 
 UBG
 
-4 050
+4050
 
-4 800
+4800
 
 Pollame da allevamento e da
 ingrasso, tacchini compresi
 
 UBG
 
-4 800
+4800
 
-5 700
+5700
 
-14
+15
 
 913.211
 
-Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
+Agricoltura
 
 Allegato 5
 (art. 8)
@@ -1132,12 +1163,11 @@ l’art. 7 OMSt)
 
 Per le aziende agricole intere si applica lo stesso calcolo degli edifici agricoli.
 
-15
+16
+
+Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
 
 913.211
-
-Agricoltura
-
 Allegato 6
 (art. 10)
 
@@ -1181,4 +1211,10 @@ approvvigionamento idrico ed elettrico nella regione di
 montagna: numero di allacciamenti determinante per il
 dimensionamento.
 
-16
+17
+
+913.211
+
+18
+
+Agricoltura

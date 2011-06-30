@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/782"
 title: "Ordonnance de l'OFAG du 26 novembre 2003 sur les aides à l'investissement et les mesures d'accompagnement social dans l'agriculture (OIMAS)"
 short: "OIMAS"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20080101-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’accompagnement social dans l’agriculture
 913.211
 
 (OIMAS)
-du 26 novembre 2003 (Etat le 1er janvier 2008)
+du 26 novembre 2003 (Etat le 1er juillet 2011)
 
 L’Office fédéral de l’agriculture,
 vu les art. 3, al. 2, 3a, al. 2, 16a, al. 3, 19, al. 4, 39, al. 1, let. e, 43, al. 5, 46, al. 5,
@@ -28,7 +28,7 @@ vu les art. 2, al. 2, 3, al. 2, 15, al. 2, et 24, al. 1, de l’ordonnance du
 (OMAS)2,
 arrête:
 
-Section 1
+Section 1:
 Calcul du besoin en travail exigé pour les mesures individuelles
 Art. 1
 
@@ -74,15 +74,14 @@ RS 914.11
 
 Agriculture
 
-Section 2
+Section 2:
 Taux forfaitaires applicables à la remise en état périodique
 d’améliorations foncières
 Art. 3
 Les taux forfaitaires concernant les frais donnant droit aux contributions à la remise
 en état périodique de chemins et d’assainissements agricoles figurent à l’annexe 3.
 
-Section 3
-Taux forfaitaires des aides à l’investissement
+Section 3: Taux forfaitaires des aides à l’investissement
 Art. 4
 
 Prise en compte de l’emplacement de la surface agricole utile
@@ -208,17 +207,14 @@ Nouvelle teneur selon le ch. I de l'O de l'OFAG du 14 nov. 2007, en vigueur depu
 
 913.211
 
-Section 4
-
 Agriculture
 
-Restitution en cas d’aliénation avec profit
-
+Section 4: Restitution en cas d’aliénation avec profit
 Art. 8
 Les valeurs d’imputation mentionnées à l’annexe 5 sont déterminantes pour le calcul
 du profit, à moins que des coûts de revient supérieurs soient attestés.
 
-Section 5
+Section 5:
 Conditions liées à l’octroi de crédits d’investissements à des taux
 supérieurs
 Art. 9
@@ -269,12 +265,9 @@ projet dont le financement est à peine supportable.
 
 Aides à l’investissement et mesures d’accompagnement social
 
-Section 6
-
 913.211
 
-Echelonnement des contributions aux coûts de la vie
-
+Section 6: Echelonnement des contributions aux coûts de la vie
 Art. 11
 1 Lorsque la cessation complète d’exploitation a lieu au début de la reconversion
 
@@ -289,10 +282,7 @@ sionnelle, mais au plus tard deux ans après, il est versé pendant la durée de
 la reconversion professionnelle et la fin de celle-ci, il est versé 15 % des contributions aux coûts de la vie jusqu’au moment de la cessation d’exploitation. A partir du
 mois suivant cette dernière, les contributions aux coûts de la vie sont versées entièrement.
 
-Section 7
-
-Dispositions finales
-
+Section 7: Dispositions finales
 Art. 12
 
 Abrogation du droit en vigueur
@@ -317,8 +307,8 @@ Agriculture
 Annexe 19
 (art. 1)
 
-Suppléments et facteurs supplémentaires pour le calcul
-des unités de main-d’œuvre standard (UMOS)
+Facteurs supplémentaires pour le calcul des unités
+de main-d’œuvre standard (UMOS)
 Branche de production
 
 Unité
@@ -326,52 +316,90 @@ Unité
 UMOS
 par unité
 
-Supplément: pommes de terre
-Supplément: baies, plantes médicinales et
-aromatiques
-Supplément: viticulture avec vinification
-Supplément: cultures d’arbres de Noël
-Supplément: serres avec fondations permanentes
-Supplément: tunnels ou châssis
-Forêt en propriété de l’exploitation
-Vaches laitières dans une exploitation d’estivage
-Animaux de rente dans une exploitation d’estivage
+A Suppléments pour branches de production spéciales en plus des facteurs
+visés à l’art. 3, al. 2, de l’ordonnance du 7 décembre 1998 sur la terminologie10:
+Pommes de terre
+Baies, plantes médicinales et aromatiques
+Viticulture avec vinification
+Cultures d’arbres de Noël
+Serres avec fondations permanentes
+Tunnels ou châssis
 
+ha
+ha
+ha
+ha
 ha
 ha
 
 0,045
 0,300
-
-ha
-ha
-ha
-ha
-ha
-Pâquier normal (PN)
-Pâquier normal (PN)
-
 0,300
 0,045
 0,900
 0,450
+
+B Autres facteurs pour branches de production spéciales:
+Forêt en propriété de l’exploitation
+Vaches laitières dans une exploitation
+d’estivage
+Animaux de rente dans une exploitation
+d’estivage
+Production de champignons dans des tunnels
+ou des bâtiments
+Production de champignons de Paris dans
+des bâtiments
+Production de chicorée Witloof (production
+de racines d’endives) dans des bâtiments
+Production de pousses de légumes et de salade
+dans des bâtiments
+Horticulture productrice: serres reposant
+sur des fondations en dur et tunnels pour
+plantes en récipients (pots)
+
+ha
+Pâquier normal (PN)
+
 0,012
 0,015
+
+Pâquier normal (PN)
+
 0,010
 
-Dans les exploitations d’estivage, les animaux en propriété et ceux de tiers ne peuvent être imputés que si l’exploitation d’estivage faisant partie de l’entreprise agricole est gérée pour le compte et aux risques et périls de l’exploitant.
-Concernant les cultures de l’horticulture productrice, les valeurs UMOS sont attribuées par analogie.
+a (surface de production) 0,060
+a (surface de production) 0,250
+a (surface de production) 0,250
+a (surface de production) 1,000
+ha
 
+2,400
+
+Dans les exploitations d’estivage, les animaux en propriété et ceux de tiers ne peuvent être imputés que si l’exploitation d’estivage faisant partie de l’entreprise agricole est gérée pour le compte et aux risques et périls de l’exploitant.
 9
+10
 
 6
 
-Nouvelle teneur selon le ch. II de l'O de l'OFAG du 14 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6201).
+Nouvelle teneur selon le ch. I al. 1 de l'O de l'OFAG du 25 mai 2011, en vigueur depuis le
+1er juillet 2011 (RO 2011 2391).
+RS 910.91
+
+Aides à l’investissement et mesures d’accompagnement social
 
 913.211
 
-Aides à l’investissement et mesures d’accompagnement social
+La surface de production à l’intérieur d’un bâtiment se fonde sur le besoin en surface
+de la culture. En cas d’installations de production à étages superposés, on tient
+compte de la surface effectivement utilisée.
+Pour les cultures de l’horticulture productrice de plein champ, les facteurs UMOS
+visés à l’art. 3, al. 2, de l’ordonnance du 7 décembre 1998 sur la terminologie agricole et les suppléments visés à la let. A sont applicables par analogie.
+
+7
+
+913.211
+
+Agriculture
 
 Annexe 2
 (art. 2)
@@ -396,7 +424,7 @@ Capacité financière de la commune
 
 Cote par habitant de l’impôt
 fédéral direct en
-% de la ∅ CH
+% de la  CH
 Pourcentage des
 10 dernières
 années
@@ -433,6 +461,7 @@ d’habitants
 2
 
 < 500
+3
 
 Régression du
 nombre
@@ -444,8 +473,6 @@ l’exploitation est
 attribuée
 
 1
-
-3
 
 1
 
@@ -498,8 +525,6 @@ limité
 
 1
 
-km
-
 <5
 1
 
@@ -509,8 +534,6 @@ km
 > 10
 3
 
-2
-
 < 15
 1
 
@@ -519,8 +542,6 @@ km
 
 > 20
 3
-
-1
 
 Distance par la
 route de l’école
@@ -534,6 +555,8 @@ plus proche
 
 km
 
+km
+
 Caractéristique
 spéciale de la
 1
@@ -544,7 +567,13 @@ région:
 Total des points (maximum: 39)
 Nombre de points minimal requis pour l’octroi d’une aide à une exploitation en vertu des art. 80, al. 2 et 89, al. 2, LAgr (RS 910.1)
 
+8
+
 Points
+
+1
+
+2
 
 1
 
@@ -552,13 +581,11 @@ Points
 
 26
 
-7
-
 913.211
 
-Agriculture
+Aides à l’investissement et mesures d’accompagnement social
 
-Annexe 310
+Annexe 311
 (art. 3)
 
 Frais donnant droit aux contributions pour la remise en état
@@ -610,9 +637,7 @@ non disponibles à proximité du chemin.
 Le degré de difficulté technique est réputé élevé si au moins trois des critères
 ci-après sont remplis:
 
-10
-
-8
+11
 
 –
 
@@ -641,11 +666,13 @@ disponibles uniquement en dehors de la région, d’où frais de transport
 Nouvelle teneur selon le ch. II de l'O de l'OFAG du 14 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6201).
 
+9
+
 913.211
 
-Aides à l’investissement et mesures d’accompagnement social
+Agriculture
 
-Annexe 411
+Annexe 412
 (art. 5)
 
 Echelonnement des taux forfaitaires applicables aux aides
@@ -672,7 +699,7 @@ Forfaits en francs
 4,25–4,49
 4,50–4,74
 4,75–4,99
-≥5,00
+5,00
 
 90 000
 100 000
@@ -694,25 +721,27 @@ Forfaits en francs
 260 000
 
 Les UMOS sont calculées conformément à l’art. 3 de l’ordonnance du 7 décembre
-1998 sur la terminologie agricole12 et selon l’annexe 1.
+1998 sur la terminologie agricole13 et selon l’annexe 1.
 Une aide initiale inférieure à 1,25 UMOS n’est octroyée que dans les régions visées
 à l’art. 3a, al. 1, OAS.
 Lorsqu’une exploitation participant à une communauté d’exploitation ou à une
 communauté partielle d’exploitation reconnues est reprise, l’aide initiale est calculée
 au prorata de la participation de l’exploitation à la communauté.
 
-11
 12
 
-Nouvelle teneur selon le ch. II de l'O de l'OFAG du 14 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6201).
-RS 910.91
+13
 
-9
+10
+
+Nouvelle teneur selon le ch. II de l'O de l'OFAG du 14 nov. 2007 (RO 2007 6201). Mise à
+jour selon le ch. I al. 2 de l'O de l'OFAG du 25 mai 2011, en vigueur depuis le
+1er juillet 2011 (RO 2011 2391).
+RS 910.91
 
 913.211
 
-Agriculture
+Aides à l’investissement et mesures d’accompagnement social
 
 II Crédits d’investissements alloués pour les maisons d’habitation
 Elément
@@ -736,11 +765,11 @@ alloué (solde du montant au titre d’une rénovation antérieure et nouveau cr
 d’investissement) ne peut dépasser le forfait maximal par exploitation figurant dans
 le tableau.
 
-10
+11
 
 913.211
 
-Aides à l’investissement et mesures d’accompagnement social
+Agriculture
 
 III Aides à l’investissement accordées pour les bâtiments d’exploitation
 destinés aux animaux consommant des fourrages grossiers
@@ -852,11 +881,11 @@ m2
 
 Construction d’éléments
 
-11
+12
 
 913.211
 
-Agriculture
+Aides à l’investissement et mesures d’accompagnement social
 
 2 Crédits d’investissements
 Elément
@@ -922,9 +951,6 @@ Fosse à purin et fumière
 Remise
 
 3 Dispositions s’appliquant aux contributions et aux crédits d’investissements:
-
-12
-
 a.
 
 S’agissant de la construction d’éléments ou de transformations, la somme
@@ -956,9 +982,11 @@ et 46, al. 6, OAS). Il convient de déduire de l’aide à l’investissement ma
 ces mesures et la contribution fédérale au prorata du temps écoulé, selon
 l’art. 37, al. 6, let. b, OAS.
 
+13
+
 913.211
 
-Aides à l’investissement et mesures d’accompagnement social
+Agriculture
 
 IV Aides à l’investissement accordées pour les bâtiments alpestres
 Elément, partie de bâtiment, unité
@@ -1053,6 +1081,9 @@ lieu d’une étable, par vache laitière
 200
 
 Dispositions s’appliquant aux contributions et aux crédits d’investissements:
+
+14
+
 a.
 
 Un soutien pour les locaux et installations servant à la fabrication et au
@@ -1064,11 +1095,9 @@ b.
 Une aide est allouée au maximum pour une place de porc à l’engrais par
 vache laitière.
 
-13
-
 913.211
 
-Agriculture
+Aides à l’investissement et mesures d’accompagnement social
 
 V Crédits d’investissements accordés pour les bâtiments d’exploitation
 destinés aux porcs et à la volaille
@@ -1078,9 +1107,9 @@ Espèce
 
 Unité
 
-Crédit d’investissement Crédit d’investissement, y
+Crédit d’investissement Crédit d’investissement,
 par unité en francs
-compris supplément SST,
+y compris supplément SST,
 par unité en francs
 
 Truies d’élevage, y compris
@@ -1088,40 +1117,41 @@ porcelets et verrats
 
 UGB
 
-5 600
+5600
 
-6 600
+6600
 
-Porcs à l’engrais
+Porcs à l’engrais et porcelets
+sevrés
 
 UGB
 
-2 700
+2700
 
-3 200
+3200
 
 Poules pondeuses
 
 UGB
 
-4 050
+4050
 
-4 800
+4800
 
 Volaille d’élevage, volaille
 d’engraissement et dindes
 
 UGB
 
-4 800
+4800
 
-5 700
+5700
 
-14
+15
 
 913.211
 
-Aides à l’investissement et mesures d’accompagnement social
+Agriculture
 
 Annexe 5
 (art. 8)
@@ -1168,12 +1198,11 @@ OAS)
 
 Le calcul pour les immeubles agricoles s’applique aussi aux entreprises agricoles.
 
-15
+16
+
+Aides à l’investissement et mesures d’accompagnement social
 
 913.211
-
-Agriculture
-
 Annexe 6
 (art. 10)
 
@@ -1221,4 +1250,10 @@ approvisionnements en eau et en électricité dans la région
 de montagne: nombre de raccordements sur lequel s’est
 fondé le dimensionnement.
 
-16
+17
+
+913.211
+
+18
+
+Agriculture
