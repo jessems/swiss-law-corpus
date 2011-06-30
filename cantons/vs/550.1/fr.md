@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/96413/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/96417/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "pdf"
 ---
@@ -20,8 +20,8 @@ sur la proposition du Conseil d'Etat,
 ordonne:
 
 Chapitre 1: Dispositions générales
-Article premier
-Missions1
+Article premier 1
+Missions
 La police cantonale a pour missions de veiller, dans les limites de la loi, au
 maintien de l'ordre, de la sécurité et de la tranquillité publics ainsi qu'à la
 protection des personnes et des choses.
@@ -30,8 +30,7 @@ règlements et arrêtés n'est possible, sauf disposition légale expresse contr
 que pour la mise en oeuvre d'un moyen de contrainte. Demeurent réservés les
 cas de force majeure où un danger sérieux pour l'ordre public pourrait
 directement résulter de l'inobservation d'une prescription.
-Art. 1a
-Violence domestique2
+Art. 1a 3 Violence domestique
 Lorsque la commission d'un acte de violence domestique est avérée ou
 vraisemblable, l'officier de service de la police cantonale est l'autorité
 compétente au sens de l'article 28b du Code civil suisse pour ordonner
@@ -44,8 +43,8 @@ Subordination
 Le corps de la police cantonale est organisé militairement. Il est placé
 directement sous l'autorité du Conseil d'Etat. Il dépend administrativement du
 Département de la sécurité et des institutions.
-Art. 3
-Composition3
+Art. 3 1
+Composition
 La police comprend:
 a) la gendarmerie;
 b) la police de sûreté;
@@ -55,17 +54,10 @@ Art. 4
 Commandement. Etat-major
 Le chef de la police cantonale porte le titre de commandant. Il a à sa
 disposition un état-major et le personnel de bureau nécessaire ordinairement
-recruté parmi les membres de la police cantonale.
-1
-2
-3
-
-Nouvelle teneur selon la modification du 23 nov. 1995, en vigueur depuis le 1er mai 1996 (RO/VS 1996, 77 et 484)
-Introduit par la modification du 15 mars 2007, en vigueur depuis le 1er juil. 2007 (RO/VS, 2007, 149 et 493)
-Nouvelle teneur selon la modification du 23 nov. 1995, en vigueur depuis le 1er mai 1996 (RO/VS 1996, 77 et 484)
 
 550.1
--2Art. 5
+-2recruté parmi les membres de la police cantonale.
+Art. 5
 Coopération des polices cantonale et communale
 Les présidents de commune et les tribunaux de police peuvent requérir l'aide
 de la police cantonale lorsque la police communale est absente ou
@@ -79,8 +71,8 @@ Art. 6
 Collaboration
 La collaboration entre les différents services de la police cantonale doit être
 complète et permanente.
-Art. 7
-Droit de réquisition4
+Art. 7 4
+Droit de réquisition
 Le droit de requérir les services de la police cantonale appartient:
 a) en matière judiciaire:
 au juge saisi, respectivement au président de la cour;
@@ -89,10 +81,13 @@ b) en matière administrative:
 au Conseil d'Etat;
 au chef du département dont relève la sécurité;
 aux préfets.
-Art. 8
+Art. 7bis 5 Loi sur le personnel de l'Etat du Valais
+La loi sur le personnel de l'Etat du Valais et ses dispositions d'exécution sont
+applicables au corps de la police cantonale, sous réserve de dispositions
+contraires de la présente loi et de ses textes d'exécution et d'application.
+Art. 8 5
 Ordonnance
-Une ordonnance du Conseil d'Etat soumise à l'approbation du Grand Conseil
-fixe:5
+Par voie d'ordonnance, le Conseil d'Etat fixe:
 a) les tâches et l'organisation de la police cantonale;
 b) les attributions, les devoirs et les droits des membres du corps, les
 compétences disciplinaires;
@@ -101,12 +96,16 @@ d) l'armement, l'habillement, l'équipement du corps;
 e) les mutations et les motifs de licenciement;
 f) les mesures de prévoyantes: accidents, maladies, retraite, y compris
 l'assurance des personnes dont l'aide a été requise par la police.
+Les dispositions du Conseil d'Etat sont soumises à l'approbation du Grand
+Conseil dans la mesure où elles concernent les lettres c et f ci-dessus.
 
 Chapitre 2: Engagement, instruction, avancement
 Art. 9
 Conditions d'admission
 Pour être admis dans la gendarmerie, il faut:
-a) être citoyen suisse;
+
+550.1
+-3a) être citoyen suisse;
 b) être soldat suisse incorporé dans une des armes de l'élite;
 c) en règle générale, ne pas être âgé de plus de 25 ans;
 d) avoir une bonne instruction primaire et connaître si possible les deux
@@ -114,26 +113,14 @@ langues du canton;
 e) justifier d'une bonne conduite;
 f) être d'une constitution saine et robuste et avoir, en règle générale, une
 taille de 170 cm au minimum.
-4
+Art. 10 5
 
-Nouvelle teneur selon l'art. 47 ch. 7 de la loi d'application du code de procédure pénale suisse du 11 févr. 2009 (BO
-No 26/2010)
-5
-Nouvelle teneur selon la modification du 23 nov. 1995, en vigueur depuis le 1er mai 1996 (RO/VS 1996, 77 et 484)
-
-550.1
--3Art. 10
-Nomination
-Le Conseil d'Etat nomme les officiers, sous-officiers et agents de la police
-cantonale sur la proposition du chef du Département de la sécurité et des
-institutions.
-Les nominations sont faites pour la durée de quatre ans ou jusqu'à la fin de la
-période administrative en cours. L'engagement part de la date d'entrée comme
-aspirant. A défaut d'avertissement donné de part ou d'autre par écrit, trois mois
-avant leur expiration, les engagements sont considérés comme renouvelés de
-plein droit de quatre ans en quatre ans, sous réserve des dispositions spéciales
-prévues par le règlement d'exécution sur le licenciement, la démission, la
-révocation et la mise à la retraite.
+Engagement, modification et cessation des rapports de service, et
+procédure disciplinaire
+Les procédures d'engagement, de modification et de cessation des rapports de
+service ainsi que la procédure disciplinaire sont régies par les dispositions de
+la loi sur le personnel de l'Etat du Valais ainsi que ses dispositions
+d'exécution.
 Art. 11
 Serment
 Avant d'entrer en fonction, les membres du corps de la police cantonale
@@ -166,21 +153,20 @@ de ces cours dont il établit le programme d'instruction. Celui-ci doit être
 approuvé par le Conseil d'Etat. Les officiers, sous-officiers et agents de la
 police cantonale peuvent être astreints à suivre les cours de l'Institut suisse de
 police et d'autres cours similaires.
-Art. 15
+
+550.1
+-4Art. 15
 Promotions
 L'avancement a lieu en tenant compte des aptitudes et des années de service. Il
 peut toutefois être dérogé à cette règle lorsque des mérites exceptionnels, des
 connaissances ou des fonctions spéciales le justifient.
 
-550.1
--4-
-
 Chapitre 3: Tâches et prestations communales
-Art. 16
-Tâches communales6
+Art. 16 1 Tâches communales
 La police locale incombe à la commune qui peut l'exercer par une police
 communale.
-Art. 16bis Collaboration des polices cantonale et communale7
+Art. 16bis 1
+Collaboration des polices cantonale et communale
 Si les circonstances le justifient et contre rétribution, la police cantonale peut,
 par convention, s'acquitter de certaines tâches de police locale que la
 commune n'est pas en mesure d'accomplir, soit par ses propres moyens, soit
@@ -205,34 +191,36 @@ police a été déterminé par leur refus de se soumettre aux lois et aux ordres
 l'autorité supérieure ou par suite de désordres graves.
 
 Chapitre 4: Discipline et comportement
-Art. 18
-Secret professionnel
-Les membres du corps de la police cantonale sont tenus de garder le secret sur
-les affaires de service. Cette obligation subsiste même après la cessation des
-rapports de service.
+Art. 18 5 Secret de fonction
+Les membres du corps de la police cantonale sont soumis au secret de
+fonction pour toutes les informations dont ils ont connaissance dans l'exercice
+de leur fonction, dans la mesure où la loi sur l'information du public, la
+protection des données et l'archivage du 9 octobre 2008 ne leur permet pas de
+les communiquer à autrui.
+Cette obligation subsiste même après la cessation des rapports de service.
+
+550.1
+-55
+
 Art. 19
 Déposition en justice
-Les membres de la police cantonale ne peuvent déposer en justice, comme
-parties, témoins ou experts, sur les constatations se rapportant à leurs
-obligations ou faites en raison de leurs fonctions ou dans l'accomplissement de
-leur service, qu'avec l'autorisation du chef du Département de la sécurité et
-des institutions.
+Les membres de la police cantonale ne peuvent déposer en justice comme
+partie, témoin ou expert, sur les constatations se rapportant à leurs obligations
+ou faites en raison de leurs fonctions ou dans l'accomplissement de leur
+service, qu'avec l'autorisation du commandant de la police cantonale,
+respectivement du chef du département auquel est rattachée la police
+cantonale si l'autorisation concerne le commandant.
 Cette autorisation est nécessaire, même après la cessation des rapports de
 service.
 Le recours au Conseil d'Etat dans les vingt jours est réservé.
-
-6
-7
-
-Nouvelle teneur selon la modification du 23 nov. 1995, en vigueur depuis le 1er mai 1996 (RO/VS 1996, 77 et 484)
-Introduit par la modification du 23 nov. 1995, en vigueur depuis le 1er mai 1996 (RO/VS 1996, 77 et 484)
-
-550.1
--5Art. 20
-Activité hors service
-Les membres de la police cantonale doivent tout leur temps à leurs fonctions.
-Ils ne peuvent accepter aucune fonction publique, ni exercer une autre
-profession ou activité lucrative.
+Art. 20 5 Charges publiques et activités accessoires
+Les membres de la police cantonale ne peuvent exercer aucune charge
+publique.
+Les membres de la police cantonale ne peuvent exercer aucune activité
+accessoire incompatible avec leur fonction.
+L'exercice d’activités accessoires compatibles peut être autorisé, cas échéant,
+sous certaines conditions.
+L'ordonnance règle l'application de ces principes.
 Art. 21
 Services spéciaux
 Ils ne peuvent prétendre à aucun supplément de traitement du fait de services
@@ -252,17 +240,23 @@ Si des indices sérieux font présumer qu'il se commet dans une maison un
 crime ou délit grave ou si l'on appelle au secours de l'intérieur, les membres de
 la police peuvent s'y introduire pour rétablir l'ordre. Dans ce cas, ils dressent
 un procès-verbal qui sera remis sans délai au magistrat compétent.
-Art. 24
-Visites domiciliaires
+Art. 24 4 Visites domiciliaires
 Les membres de la police cantonale peuvent, dans l'intérêt d'une enquête,
 visiter en tout temps les établissements accessibles au public, tels qu'ateliers,
 magasins, garages, cinémas.
 Toutefois, dans les établissements tenus au secret professionnel, cette
 opération ne peut être effectuée qu'avec l'autorisation du ministère public, à
-l'exception du cas de flagrant délit.8
-Art. 25
-Légitimation - Identification9
+l'exception du cas de flagrant délit.
+
+550.1
+-6Art. 25
+
+2
+
+Légitimation - Identification
+
 1
+
 Les membres de la police cantonale ont le droit d'exiger que toute personne
 qu'ils interpellent dans l'intérêt de leur service établisse la preuve de son
 identité. Ils doivent préalablement faire connaître leur qualité en présentant au
@@ -279,15 +273,7 @@ L'usage des armes n'est autorisé qu'en cas de nécessité.
 Il sera judicieux et proportionné aux circonstances.
 Dans l'exercice de ses fonctions, la police ne fera usage de ses armes que dans
 les cas suivants:
-8
-
-Nouvelle teneur selon l'art. 47 ch. 7 de la loi d'application du code de procédure pénale suisse du 11 févr. 2009 (BO
-No 26/2010)
-9
-Nouvelle teneur selon modification du 16 sept. 2004, en vigueur depuis le 1er mai 2005 (RO/VS 2005, 3 et 256)
-
-550.1
--61. lorsqu'elle est l'objet d'une attaque sérieuse ou que cette attaque est
+1. lorsqu'elle est l'objet d'une attaque sérieuse ou que cette attaque est
 imminente;
 2. lorsqu'elle ne peut accomplir autrement son devoir, et notamment les
 ordres reçus, à la suite d'une opposition violente;
@@ -319,16 +305,53 @@ cantonale;
 l'arrêté du 11 juin 1926 concernant la solde des agents de la sûreté;
 la décision du Conseil d'Etat du 6 juillet 1928 concernant la solde;
 la loi du 28 mai 1930 sur la police cantonale.
-Art. 29
+
+550.1
+-7Art. 29
 Dispositions d'application
 La date de l'entrée en vigueur de la présente loi sera fixée par le Conseil d'Etat
-qui édictera les dispositions nécessaires à son application.10
+qui édictera les dispositions nécessaires à son application.
 Ainsi adoptée en seconds débats, en Grand Conseil, à Sion, le 20 janvier 1953.
 Le président du Grand Conseil: F. Imhof
 Les secrétaires: Al. Theytaz, L. Stoffel
+Intitulé et modifications
+1
 
-10
+Nouvelle teneur selon la modification du
+23.11.1995
+2
+Nouvelle teneur selon modification du
+16.09.2004
+3
+Introduit par la modification du 15 mars 2007
+4
+
+Nouvelle teneur selon l'art. 47 ch. 7 de la loi
+d'application du code de procédure pénale
+suisse du 11.02.2009
+5
+Modification selon l'art. 71 ch. 3 de la loi sur
+le personnel de l'Etat du Valais 19.11.2010
 
 Powered by TCPDF (www.tcpdf.org)
 
-Entrée en vigueur le 1er janv. 1955 (RO/VS, 1954, 11)
+Publication
+RO/VS, 1954, 11
+RO/VS 1996, 77 et
+484
+RO/VS 2005, 3 et
+256
+RO/VS, 2007, 149
+et 493
+BO No 26/2010
+BO No 48/2010;
+26/2011
+
+Entrée en
+vigueur
+01.01.1955
+01.05.1996
+01.05.2005
+01.07.2007
+01.01.2011
+01.07.2011
