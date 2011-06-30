@@ -1,0 +1,73 @@
+---
+jurisdiction: "CH"
+sr: "747.224.121"
+eli: "https://fedlex.data.admin.ch/eli/cc/2010/467"
+title: "Ordinanza del DATEC dell' 11 giugno 2010 sulla messa in vigore del regolamento concernente il personale di navigazione sul Reno"
+lang: "it"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20110701-it-pdf-a.pdf"
+format: "pdf"
+---
+
+747.224.121
+Ordinanza del DATEC
+sulla messa in vigore del regolamento
+concernente il personale di navigazione sul Reno
+dell’11 giugno 2010 (Stato 1° luglio 2011)
+
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
+e delle comunicazioni (DATEC),
+visto l’articolo 28 capoverso 1 della legge federale del 3 ottobre 19751 sulla
+navigazione interna;
+in esecuzione della risoluzione 2010-I-8 della Commissione centrale per
+la navigazione sul Reno,
+ordina:
+Art. 1
+Il regolamento concernente il personale di navigazione sul Reno, nel tenore approvato dalla Commissione centrale per la navigazione sul Reno il 2 giugno 20102, è
+messo in vigore con effetto dal 1° luglio 2011 per il tratto del Reno compreso tra il
+confine svizzero e il ponte «Mittlere Rheinbrücke» a Basilea.
+Art. 2
+1 Il Cantone di Basilea Città, rappresentato dai Porti Renani Svizzeri, è incaricato
+
+dell’esecuzione del regolamento concernente il personale di navigazione sul Reno.
+2 L’Ufficio federale dei trasporti è l’autorità competente ai sensi dell’articolo 1.02.
+
+Art. 3
+Per l’attività dei Porti Renani Svizzeri, è applicabile il regolamento relativo agli
+emolumenti.
+Art. 4
+Sono abrogati il regolamento del 31 maggio 20073 concernente le patenti per la
+navigazione sul Reno, l’ordinanza del DATEC del 19 settembre 20074 sulla messa
+in vigore del regolamento concernente le patenti per la navigazione sul Reno, il
+regolamento del 25 novembre 20045 concernente il personale addetto alla sicurezza
+RU 2010 3403
+1
+RS 747.201
+2
+RS 747.224.121. Questo testo, e le sue modifiche, non sono pubblicati né nella RU né
+nella RS. Ne possono essere richieste copie all’UFCL, Vendita di pubblicazioni federali,
+3003 Berna (RU 2011 1255).
+3
+[RU 2007 5045, 2008 4083, 2009 3561, 2010 589]
+4
+[RU 2007 5045]
+5
+[RU 2005 1829]
+
+1
+
+747.224.121
+
+Navigazione sul Reno
+
+nella navigazione per passeggeri e l’ordinanza del DATEC del 14 febbraio 20056
+sulla messa in vigore del regolamento concernente il personale addetto alla sicurezza
+nella navigazione per passeggeri.
+Art. 5
+La presente ordinanza entra in vigore il 1° luglio 2011.
+
+6
+
+2
+
+[RU 2005 1831, 2007 7069 n. I 7]
