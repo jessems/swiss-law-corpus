@@ -4,8 +4,8 @@ sr: "747.224.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/6"
 title: "Ordonnance du DETEC du 26 septembre 2002 sur l'applicabilité des prescriptions de la police pour la navigation du Rhin sur la section Bâle-Rheinfelden"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/6/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-6-20110101-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/6/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-6-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DETEC
 mettant en vigueur le règlement de police
 pour la navigation sur le Rhin entre Bâle et Rheinfelden
-du 26 septembre 2002 (Etat le 1er janvier 2011)
+du 26 septembre 2002 (Etat le 1er juillet 2011)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication,
@@ -90,7 +90,10 @@ i.
 
 …9
 
-j.10 le règlement du 25 novembre 2004 relatif au personnel de sécurité en navigation à passagers11.
+j.
+
+…10
+
 2 En tant que l’annexe de la présente ordonnance contient des prescriptions diver-
 
 gentes, celles-ci priment les règles contenues dans les règlements et ordonnances
@@ -105,10 +108,10 @@ pétence des cantons, à moins qu’elles ne soient réglées par les règlement
 2 Est considérée comme navigation de menues embarcations la navigation exercée
 
 avec de menues embarcations au sens de l’art. 1.01, let. m, du règlement de police
-du 1er décembre 1993 pour la navigation du Rhin12.
+du 1er décembre 1993 pour la navigation du Rhin11.
 3 Les dispositions de la présente ordonnance qui dérogent à celles de l’ordonnance
 
-du 8 novembre 1978 sur la navigation intérieure13 priment.
+du 8 novembre 1978 sur la navigation intérieure12 priment.
 Art. 4
 
 Bacs
@@ -123,29 +126,7 @@ Bâtiments des autorités
 
 Dans la mesure où l’accomplissement de tâches administratives l’exige, les bâtiments des autorités ne sont pas soumis aux dispositions mentionnées à l’art. 2, ni à
 celles de l’annexe à la présente ordonnance.
-
-9
-10
-11
-12
-13
-
-2
-
-Abrogée par le ch. II de l’O du DETEC du 9 fév. 2009, avec effet au 1er déc. 2009
-(RO 2009 1271).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 9 juin 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 4921).
-RS 747.224.132
-RS 747.224.111
-RS 747.201.1
-
-Mise en vigueur du R de police pour la navigation du Rhin
-entre Bâle et Rheinfelden
-
 Art. 6
-
-747.224.211
 
 Reconnaissance d’autorisations
 
@@ -155,15 +136,34 @@ prescriptions contraires, sont reconnus sur la section du Rhin à laquelle
 s’applique la présente ordonnance:
 1.
 
+9
+10
+11
+12
+
+2
+
 les certificats de visite, permis, attestations et autres autorisations délivrés
 par les autorités compétentes pour le Rhin en aval du pont «Mittlere Rheinbrücke» à Bâle, conformément aux règlements et prescriptions cités à
 l’art. 2, ainsi que
 
+Abrogée par le ch. II de l’O du DETEC du 9 fév. 2009, avec effet au 1er déc. 2009
+(RO 2009 1271).
+Abrogée par le ch. I de l'O du DETEC du 11 juin 2010, avec effet au 1er juillet 2011
+(RO 2010 3411).
+RS 747.224.111
+RS 747.201.1
+
+Mise en vigueur du R de police pour la navigation du Rhin
+entre Bâle et Rheinfelden
+
 2.
+
+747.224.211
 
 les permis de navigation au sens de l’art. 13 de la loi fédérale du 3 octobre
 1975 sur la navigation intérieure et les admissions au sens de l’art. 14.01 de
-l’ordonnance du 13 janvier 1976 concernant la navigation sur le lac de Constance14, délivrés par les autorités compétentes.
+l’ordonnance du 13 janvier 1976 concernant la navigation sur le lac de Constance13, délivrés par les autorités compétentes.
 
 2 L’al. 1 ne s’applique pas aux autorisations délivrées pour des voyages isolés.
 
@@ -175,53 +175,41 @@ Autorités compétentes
 
 territoire, chargés de l’exécution de la présente ordonnance, sous réserve des dispositions ci-après. Ils désignent les autorités compétentes.
 2 Pour l’exécution du règlement de police du 1er décembre 1993 pour la navigation
-du Rhin15, il est notamment prescrit ce qui suit:
+du Rhin14, il est notamment prescrit ce qui suit:
 
 a.
 
 les prescriptions de portée générale édictées par les autorités cantonales dans
 les limites de l’art. 1.22, ch. 1 et 2, du règlement de police du 1er décembre
 1993 pour la navigation du Rhin doivent être publiées et communiquées à
-l’Office fédéral des transports16;
+l’Office fédéral des transports15;
 
 b.
 
 l’Office fédéral des transports se réserve d’édicter des prescriptions temporaires conformément à l’art. 1.22, ch. 3, du règlement de police du
 1er décembre 1993 pour la navigation du Rhin.
 
-3 Pour l’exécution du règlement de visite du 18 mai 1994 des bateaux du Rhin17, il
+3 Pour l’exécution du règlement de visite du 18 mai 1994 des bateaux du Rhin16, il
 
 est notamment prescrit ce qui suit:
-a.18 l’autorité compétente au sens de l’art. 2.01 du règlement de visite du 18 mai
+a.17 l’autorité compétente au sens de l’art. 2.01 du règlement de visite du 18 mai
 1994 des bateaux du Rhin sont les Ports Rhénans Suisses;
-
-14
-15
-16
-
-17
-18
-
-RS 747.223.1
-RS 747.224.111
-La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3,
-de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
-RS 747.224.131
-Nouvelle teneur selon le ch. I 9 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
-relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
-(RO 2007 7069).
-
-3
-
-747.224.211
 b.
 
-Navigation sur le Rhin
-
 l’Office fédéral des transports se réserve d’édicter des prescriptions temporaires conformément à l’art. 1.06 du règlement de visite du 18 mai 1994 des
-bateaux du Rhin.19
+bateaux du Rhin.18
 
-4 Pour l’exécution de l’ADN20, il est notamment prescrit ce qui suit:
+4 Pour l’exécution de l’ADN19, il est notamment prescrit ce qui suit:
+
+13
+14
+15
+
+16
+17
+
+18
+19
 
 a.
 
@@ -231,23 +219,48 @@ b.
 
 les autorités compétentes au sens des numéros suivants de l’ADN sont:
 – l’Office fédéral des transports pour les numéros:
+
+RS 747.223.1
+RS 747.224.111
+La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3,
+de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
+RS 747.224.131
+Nouvelle teneur selon le ch. I 9 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
+relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
+(RO 2007 7069).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 9 juin 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 4921).
+RS 0.747.208; FF 2010 873
+
+3
+
+747.224.211
+
+–
+
+–
+
+–
+
+Navigation sur le Rhin
+
 1.2.1
 1.5.1.1
 1.8.2
 1.8.3.2
 (instance d’inspec(en collaboration
-avec les Ports
 tion, société de
+avec les Ports
 classification)
 Rhénans Suisses)
 1.8.4
 1.8.5.2
 1.9
 1.15.2
-– l’Inspection fédérale des installations à courant fort pour le numéro:
+l’Inspection fédérale des installations à courant fort pour le numéro:
 1.2.1
 (matériel électrique de type certifié de sécurité)
-– l’Inspection fédérale de la sécurité nucléaire pour les numéros:
+l’Inspection fédérale de la sécurité nucléaire pour les numéros:
 1.2.1 (classe 7)
 1.7.1.2
 1.7.2.3
@@ -264,50 +277,23 @@ Rhénans Suisses)
 7.1.4.3.5
 7.1.4.3.6
 7.1.4.14.7
-– l’Inspection fédérale des matières dangereuses pour les numéros:
+l’Inspection fédérale des matières dangereuses pour les numéros:
+1.2.1
+1.6.7
 9.3.2.12.7
 9.3.3.12.7
-1.6.7
-1.2.1
 (soupape de déga- (coupe-flammes,
-soupape de dégagement à grande
-vitesse, dispositif gement à grande
+gement à grande
+soupape de dégavitesse, dispositif gement à grande
 de prise d’échan- vitesse)
 tillon)
 9.1.0.40.2.7a
 9.3.1.40.2.7a
-9.3.2.40.2.7a 9.3.3.40.2.7a.21
+9.3.2.40.2.7a 9.3.3.40.2.7a.20
 
-5 Pour l’exécution du règlement du 25 novembre 2004 relatif au personnel de sécuri-
-
-té en navigation à passagers22, il est notamment prescrit:
-l’Office fédéral des transports se réserve d’édicter des prescriptions temporaires
-conformément à l’art. 1.04 du règlement du 25 novembre 2004 relatif au personnel
-de sécurité en navigation à passagers.23
-
-19
-20
-21
-22
-23
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du DETEC du 9 juin 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 4921).
-RS 0.747.208; FF 2010 873
-Nouvelle teneur selon le ch. I de l'O du DETEC du 11 juin 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 3409).
-RS 747.224.132
-Nouvelle teneur selon le ch. I de l’O du DETEC du 9 juin 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 4921).
-
-Mise en vigueur du R de police pour la navigation du Rhin
-entre Bâle et Rheinfelden
+5 …21
 
 Art. 8
-
-747.224.211
 
 Entraves à la navigation
 
@@ -319,24 +305,31 @@ Art. 9
 Abrogation du droit en vigueur
 
 L’ordonnance du 2 avril 1998 mettant en vigueur le règlement de police pour la
-navigation du Rhin entre Bâle et Rheinfelden24 est abrogée.
+navigation du Rhin entre Bâle et Rheinfelden22 est abrogée.
 Art. 10
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-24
+20
+21
+22
 
+4
+
+Nouvelle teneur selon le ch. I de l'O du DETEC du 11 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 3409).
+Abrogé par le ch. I de l'O du DETEC du 11 juin 2010, avec effet au 1er juillet 2011
+(RO 2010 3411).
 [RO 1998 1650, 1999 1570, 2000 3008]
 
-5
+Mise en vigueur du R de police pour la navigation du Rhin
+entre Bâle et Rheinfelden
 
 747.224.211
 
-Navigation sur le Rhin
-
-Annexe25
+Annexe23
 
 Chapitre 1
 Prescriptions spéciales s’appliquant à la section du Rhin comprise entre
@@ -363,7 +356,7 @@ Succion et remous
 1 Sur la section du Rhin comprise entre le pont «Mittlere Rheinbrücke», à Bâle, et le
 
 pont routier de Rheinfelden, les bâtiments, excepté les menues embarcations sans
-moyens mécaniques de propulsion sont tenus, sans préjudice de l’art. 6.20 du règlement de police du 1er décembre 1993 pour la navigation du Rhin26, de naviguer le
+moyens mécaniques de propulsion sont tenus, sans préjudice de l’art. 6.20 du règlement de police du 1er décembre 1993 pour la navigation du Rhin24, de naviguer le
 plus possible au milieu du courant pour ne pas endommager les rives et pour éviter
 des effets nuisibles de succion et de remous.
 2 Les menues embarcations munies de moyens mécaniques de propulsion doivent
@@ -378,11 +371,9 @@ Restriction de la navigation par hautes eaux
 garage aval de l’écluse de Birsfelden, la navigation à grand gabarit ainsi que la navigation des menues embarcations sont interdites si la hauteur des eaux atteint ou
 dépasse 7,90 m au limnimètre de Bâle-Rheinhalle.
 
-25
+23
 
-26
-
-6
+24
 
 Mise à jour selon le ch. II de l’O du DETEC du 9 juin 2005 (RO 2005 4921), le ch. I de
 l’O du DETEC du 20 nov. 2006 (RO 2006 4803), le ch. I 9 de l’O du DETEC du
@@ -391,10 +382,11 @@ l’O du DETEC du 20 nov. 2006 (RO 2006 4803), le ch. I 9 de l’O du DETEC du
 1er janv. 2011 (RO 2010 3409).
 RS 747.224.111
 
-Mise en vigueur du R de police pour la navigation du Rhin
-entre Bâle et Rheinfelden
+5
 
 747.224.211
+
+Navigation sur le Rhin
 
 2 Sur la section du Rhin comprise entre le garage amont de l’écluse de Birsfelden et
 
@@ -417,7 +409,7 @@ bobs nautiques, les scooters des mers, les jetbikes ou les jetskis et autres emb
 
 nautique sur une aire balisée à cet effet et à une vitesse ne dépassant pas 40 km/h. Le
 balisage se fera au moyen de signaux E. 17 selon l’annexe 7 du règlement de police
-du 1er décembre 1993 pour la navigation du Rhin27.
+du 1er décembre 1993 pour la navigation du Rhin25.
 3 La pratique du ski nautique selon l’al. 2 est admissible uniquement:
 
 1.
@@ -450,15 +442,16 @@ des ouvrages, du matériel ou des baigneurs.
 Lorsqu’il croise des bateaux, du matériel flottant ou des baigneurs, le skieur doit
 rester dans le sillage du bateau remorqueur.
 
-27
+25
+
+6
 
 RS 747.224.111
 
-7
+Mise en vigueur du R de police pour la navigation du Rhin
+entre Bâle et Rheinfelden
 
 747.224.211
-
-Navigation sur le Rhin
 
 5 Le conducteur du bateau qui tracte un skieur doit se faire assister par une personne
 
@@ -482,7 +475,7 @@ Bâtiments-remorqueurs
 1 Pour exécuter des opérations de remorquage, les bâtiments munis d’un moyen de
 
 propulsion mécanique doivent répondre aux exigences fixées dans les art. 16.05 et
-16.07 du règlement de visite du 18 mai 1994 des bateaux du Rhin28.
+16.07 du règlement de visite du 18 mai 1994 des bateaux du Rhin26.
 2 Vers l’aval, seuls les remorqueurs ou les pousseurs autorisés peuvent remorquer
 
 des bâtiments; seule une unité peut être remorquée.
@@ -511,21 +504,17 @@ Vitesse minimale
 
 Pour les automoteurs et les convois remorqués ou poussés, la vitesse minimale vers
 l’amont est de 4 km/h par rapport à la rive, sans préjudice de l’art. 6.20 du règlement
-de police du 1er décembre 1993 pour la navigation du Rhin29.
-28
-29
-
-8
+de police du 1er décembre 1993 pour la navigation du Rhin27.
+26
 
 RS 747.224.131
-RS 747.224.111
 
-Mise en vigueur du R de police pour la navigation du Rhin
-entre Bâle et Rheinfelden
-
-Art. 10
+7
 
 747.224.211
+Art. 10
+
+Navigation sur le Rhin
 
 Remorquage de renfort sur la section du Rhin comprise entre les
 ponts «Mittlere Rheinbrücke» et «Eisenbahnbrücke» à Bâle
@@ -533,10 +522,10 @@ ponts «Mittlere Rheinbrücke» et «Eisenbahnbrücke» à Bâle
 1 Les bâtiments montants qui doivent porter la signalisation supplémentaire, pres-
 
 crite par l’art. 3.14, ch. 1 à 3, du règlement de police du 1er décembre 1993 pour la
-navigation du Rhin30, doivent se munir d’un remorquage de renfort pour naviguer
+navigation du Rhin28, doivent se munir d’un remorquage de renfort pour naviguer
 sur la section du Rhin comprise entre les ponts «Mittlere Rheinbrücke» et «Eisenbahnbrücke» à Bâle. Cette obligation ne s’applique pas aux bateaux lèges et aux
 bateaux à double coque qui correspondent aux numéros 9.1.0.80 à 9.1.0.99 et 9.3.2 à
-9.3.2.99 de l'ADN31.
+9.3.2.99 de l'ADN29.
 2 Si la hauteur des eaux atteint ou dépasse 7,00 m au limnimètre de Bâle-Rheinhalle,
 
 les bâtiments et les convois poussés, propulsés par un seul moteur, doivent se munir
@@ -553,10 +542,10 @@ Art. 10bis
 Dispositions supplémentaires sur la section du Rhin comprise entre
 les ponts «Mittlere Rheinbrücke» et «Eisenbahnbrücke» à Bâle
 
-1 Lorsque le chap. 23 du règlement de visite du 18 mai 1994 des bateaux du Rhin32
+1 Lorsque le chap. 23 du règlement de visite du 18 mai 1994 des bateaux du Rhin30
 
 exige un équipage minimum de deux personnes pour les bâtiments qui doivent
-porter la signalisation supplémentaire, prescrite par l’art. 3.14, ch. 1 à 3, du règlement de police du 1er décembre 1993 pour la navigation du Rhin33, et qui naviguent
+porter la signalisation supplémentaire, prescrite par l’art. 3.14, ch. 1 à 3, du règlement de police du 1er décembre 1993 pour la navigation du Rhin31, et qui naviguent
 sur la section du Rhin comprise entre les ponts «Mittlere Rheinbrücke» et «Eisenbahnbrücke» à Bâle, cette deuxième personne doit se trouver dans la timonerie
 pendant la navigation aussi bien vers l’amont que vers l’aval.
 2 Lorsque le chap. 23 du règlement de visite du 18 mai 1994 des bateaux du Rhin
@@ -570,22 +559,26 @@ vers l’aval, une deuxième personne doit se trouver dans la timonerie.
 
 autorités compétentes comme pilotes, ne sont pas considérés comme membre de
 l’équipage minimum.
+27
+28
+29
 30
 31
-32
-33
 
+8
+
+RS 747.224.111
 RS 747.224.111
 RS 0.747.208; FF 2010 873
 RS 747.224.131
 RS 747.224.111
 
-9
+Mise en vigueur du R de police pour la navigation du Rhin
+entre Bâle et Rheinfelden
 
-747.224.211
 Art. 11
 
-Navigation sur le Rhin
+747.224.211
 
 Restrictions à la navigation
 
@@ -635,21 +628,17 @@ où la route à suivre est prescrite
 1 Les bâtiments montants doivent, de la sortie de l’écluse de Birsfelden jusqu’au
 
 p.k. 162.00, tenir la droite de la voie navigable.
-2 Le début du secteur où la route à suivre est prescrite est signalé près de la tête
 
-amont de l’écluse de Birsfelden par le signal B. 3a (annexe 7) du règlement de
-police du 1er décembre 1993 pour la navigation du Rhin34.
-34
-
-10
-
-RS 747.224.111
-
-Mise en vigueur du R de police pour la navigation du Rhin
-entre Bâle et Rheinfelden
+9
 
 747.224.211
 
+Navigation sur le Rhin
+
+2 Le début du secteur où la route à suivre est prescrite est signalé près de la tête
+
+amont de l’écluse de Birsfelden par le signal B. 3a (annexe 7) du règlement de
+police du 1er décembre 1993 pour la navigation du Rhin32.
 3 La fin du secteur où la route à suivre est prescrite est indiquée sur la rive droite du
 
 Rhin au p.k. 162.00 par le signal E. 11 (annexe 7) du règlement de police du
@@ -672,7 +661,7 @@ p.k. 154.42 (bac Herten-Kaiseraugst), tenir la droite de la voie navigable.
 2 Le début de la section où la route à suivre est prescrite est signalé près de la tête
 
 amont de l’écluse d’Augst par le signal B. 3a (annexe 7) du règlement de police du
-1er décembre 1993 pour la navigation du Rhin35.
+1er décembre 1993 pour la navigation du Rhin33.
 3 La fin de la section où la route à suivre est prescrite est indiquée sur la rive droite
 
 du Rhin au p.k. 154.42 (débarcadère du bac) par le signal E. 11 (annexe 7) du
@@ -701,21 +690,24 @@ doivent être annoncés au chef d’écluse d’ici à 19 heures au plus tard.
 2 L’annonce n’est plus valable si l’heure indiquée est dépassée de plus d’une demi-
 
 heure.
+32
+33
+
+10
+
+RS 747.224.111
+RS 747.224.111
+
+Mise en vigueur du R de police pour la navigation du Rhin
+entre Bâle et Rheinfelden
+
+747.224.211
+
 3 Si
 
 le voyage en vue de l’éclusage annoncé n’a pas lieu ou est interrompu,
 l’annonce doit être immédiatement annulée.
-
-35
-
-RS 747.224.111
-
-11
-
-747.224.211
 Art. 17
-
-Navigation sur le Rhin
 
 Stationnement dans les garages des écluses
 
@@ -764,28 +756,26 @@ Aire de stationnement ordinaire à la rade de Birsfelden/Au
 
 L’aire de stationnement suivante est affectée aux bâtiments qui ne sont pas astreints
 à arborer la signalisation requise à l’art. 3.14 du règlement de police du 1er décembre
-1993 pour la navigation du Rhin36:
+1993 pour la navigation du Rhin34:
 Aire de stationnement «Kantine», sur la rive gauche, du p.k. 160.71 au p.k. 161.09.
 
-36
-
-12
+34
 
 RS 747.224.111
 
-Mise en vigueur du R de police pour la navigation du Rhin
-entre Bâle et Rheinfelden
-
-Art. 21
+11
 
 747.224.211
+Art. 21
+
+Navigation sur le Rhin
 
 Aire de stationnement des bâtiments transportant certaines matières
 inflammables
 
 L’aire de stationnement suivante est affectée aux bâtiments astreints à arborer la
 signalisation conformément à l’art. 3.14, ch. 1, du règlement de police du
-1er décembre 199337 pour la navigation du Rhin:
+1er décembre 199335 pour la navigation du Rhin:
 Aire de stationnement «Waldhaus», sur la rive gauche, du p.k. 161.17 au p.k.
 161.32.
 Art. 22
@@ -825,14 +815,8 @@ de Birsfelden, les bâtiments ne peuvent stationner que sur une largeur.
 cette installation de transbordement, les bâtiments doivent accoster cap à
 l’amont.
 
-37
+35
+
+12
 
 RS 747.224.111
-
-13
-
-747.224.211
-
-14
-
-Navigation sur le Rhin
