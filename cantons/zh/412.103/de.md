@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2010-08-23"
-source: "https://zh.odat.ch/cc/412.103-071.html"
+version: "2011-07-01"
+source: "https://zh.odat.ch/cc/412.103-073.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -186,11 +186,17 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^6] Anwendung.
 
-###### § 22 Integrierte Sonderschulung
+###### § 22[^7] Integrierte Sonderschulung
 
 <sup>1</sup> Die integrierte Sonderschulung findet mindestens teilweise in einer Regelklasse statt.
 
-<sup>2</sup> Die Schülerinnen oder Schüler werden administrativ einer Sonderschule zugeteilt. Diese trifft in Zusammenarbeit mit der Regelschule die notwendigen sonder- oder sozial-pädagogischen Massnahmen. Sie sorgt insbesondere dafür, dass die erforderliche Tagesstruktur eingerichtet wird.
+<sup>2</sup> Die Schülerinnen und Schüler werden administrativ einer Sonder- oder Regelschule zugeteilt. Im zweiten Fall erfolgt die Zuteilung an jene Schule, welche die betroffene Schülerin oder der betroffene Schüler bisher besuchte oder ohne Sonderschulbedürftigkeit besuchen würde.
+
+<sup>3</sup> Die nach Abs. 2 zuständige Schule trägt die Verantwortung für die Durchführung der Sonderschulung und sorgt insbesondere für die erforderliche Tagesstruktur.
+
+<sup>4</sup> Ist eine Regelschule für die Sonderschulung verantwortlich, entscheidet sie über die sonder- und sozialpädagogischen Massnahmen. Ist die Sonderschule verantwortlich, entscheidet die Sonderschule in Zusammenarbeit mit der Regelschule.
+
+<sup>5</sup> Die Bildungsdirektion regelt die Einzelheiten.
 
 ###### § 23 Einzelunterricht
 
@@ -242,10 +248,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 ###### § 28 Überprüfung
 
-<sup>1</sup> Jede sonderpädagogische Massnahme wird in dem Zeitpunkt überprüft, der in der Entscheidung festgehalten ist, spätestens jedoch
-
-- a. nach einem halben Jahr bei Integrativer Förderung, Therapien, Aufnahmeunterricht und integrierter Sonderschulung,
-- b. nach einem Jahr bei einer Zuteilung zu einer Kleinklasse oder in eine Sonderschule.
+<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^7]
 
 <sup>2</sup> Die Überprüfung erfolgt soweit möglich durch die an der Anordnung der Massnahme Beteiligten. Der schulpsychologische Dienst oder andere Fachleute können beigezogen werden.
 
@@ -283,7 +286,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>1</sup> Diese Verordnung tritt auf Beginn des Schuljahres 2008/09 (18. August 2008) in Kraft.
 
-<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^7] gelten die Bestimmungen dieser Verordnung
+<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^8] gelten die Bestimmungen dieser Verordnung
 
 - a. für die Gemeinden der ersten Staffel ab dem Schuljahr 2008/09, ausgenommen §§ 8 und 11,
 - b. für die Gemeinden der zweiten und dritten Staffel ein bzw. zwei Jahre später.
@@ -296,4 +299,5 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 [^4]: Fassung gemäss RRB vom 7. Juli 2010 (OS 65, 598; ABl 2010, 1515). In Kraft seit 23. August 2010.
 [^5]: LS 412.31. Heute: Lehrpersonalgesetz.
 [^6]: LS 412.101.
-[^7]: LS 412.100.2.
+[^7]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
+[^8]: LS 412.100.2.
