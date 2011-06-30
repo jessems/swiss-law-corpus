@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.120"
 title: "Dekret über die Mittelschulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/5632/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/5633/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1489"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über die Mittelschulen (Mittelschuldekret)
-Vom 20. Oktober 2009 (Stand 1. August 2010)
+Vom 20. Oktober 2009 (Stand 1. Juli 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 33 des Schulgesetzes vom 17. März 1981 1),
@@ -513,12 +513,7 @@ Sport auf Antrag der Schulleitung.
 9
 
 423.120
-§ 49
-Rechtsmittel
-1
-Gegen Aufnahme-, Disziplinar- und Promotionsentscheide kann innert 30 Tagen
-seit der Zustellung beim Departement Bildung, Kultur und Sport Beschwerde
-geführt werden.
+§ 49 1) …
 
 6. Schluss- und Übergangsbestimmungen
 § 50
@@ -551,4 +546,8 @@ i.V. OMMERLI
 
 Inkrafttreten: 1. August 2010
 
+1)
+
 10
+
+Aufgehoben am 1. März 2011, in Kraft seit 1. Juli 2011 (AGS 2011/3-18)
