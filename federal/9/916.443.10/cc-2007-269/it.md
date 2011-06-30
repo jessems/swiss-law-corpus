@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/269"
 title: "Ordinanza del 18 aprile 2007 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE)"
 short: "OITE"
 lang: "it"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20090501-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali
 (OITE)
-del 18 aprile 2007 (Stato 1° maggio 2009)
+del 18 aprile 2007 (Stato 1° luglio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14 e 15 della legge federale del 16 dicembre 20051 sulla protezione
@@ -78,7 +78,7 @@ RS 812.21
 RS 0.916.026.81
 6
 Nuovo testo giusta il n. II 1 dell’all. 6 dell’O del 23 apr. 2008 sulla protezione degli
-animali, in vigore dal 1° set. 2008 (RS 455.1).
+animali, in vigore dal 1° set. 2008 (RU 2008 2985).
 
 1
 
@@ -141,14 +141,12 @@ impresa che presta servizi di sdoganamento: azienda di servizio che garantisce i
 j.14 partita: un numero di animali della stessa specie o di prodotti animali dello
 stesso genere che vengono trasportati con lo stesso mezzo di trasporto, che
 provengono dallo stesso Stato o dalla stessa regione in caso di regionalizzazione per ragioni di polizia sanitaria, e sono destinati allo stesso destinatario;
-per le partite provenienti da Paesi terzi l’omogeneità dei prodotti animali è
-garantita dall’indicazione della categoria corrispondente nel DVCE;
-
 7
 
 8
 9
 10
+
 11
 12
 13
@@ -161,7 +159,11 @@ garantita dall’indicazione della categoria corrispondente nel DVCE;
 23 apr. 2008 (RS 455.1).
 RS 916.401
 RS 817.02
-RS 916.20
+[RU 2001 1191, 2002 945, 2003 548 1858 n. II 4477 n. IV 69 4925, 2004 1435 n. II 2201,
+2005 1103 1443 n. II 2603 art. 8 n. 2, 2006 n. II, 2007 1469 all. 4 n. 55 2369 4723 5823,
+2008 4377 all. 5 n. 13 5865 II III, 2009 5435 n. II, 2010 1057. RU 2010 6167 art. 60].
+Vedi ora l’O del 27 ott. 2010 sulla protezione dei vegetali, in vigore dal 1° gen. 2011
+(RS 916.20).
 RS 453
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
@@ -173,6 +175,8 @@ Importazione, il transito ed esportazione di animali e prodotti animali
 
 916.443.10
 
+per le partite provenienti da Paesi terzi l’omogeneità dei prodotti animali è
+garantita dall’indicazione della categoria corrispondente nel DVCE;
 k.
 
 DVCE: il documento veterinario comune di entrata secondo il regolamento
@@ -195,9 +199,13 @@ sottoprodotti di origine animale: i corpi di animali nonché le carcasse di
 animali e i prodotti di origine animale non destinati all’uso alimentare, interi
 o in parti, greggi o trasformati;
 
-o.
+o.18 OESA: l’ordinanza del 25 maggio 201119 concernente l’eliminazione dei sottoprodotti di origine animale;
 
-OESA: l’ordinanza del 23 giugno 200418 concernente l’eliminazione dei sottoprodotti di origine animale;
+15
+16
+17
+18
+19
 
 p.
 
@@ -232,19 +240,12 @@ controllo fisico: visita degli animali e controllo dei prodotti animali, con
 eventuale prelievo di campioni e analisi in laboratorio; per i prodotti animali
 ulteriore controllo dell’imballaggio, della temperatura e del valore pH;
 
-v.19 arrivo della partita: ora di arrivo della partita al posto d’ispezione frontaliero; per le partite trasportate per via aerea, l’ora di atterraggio dell’aeromobile;
-
-15
-16
-17
-18
-19
-
 GU L 49 del 19.2.2004, pag. 11.
 GU L 21 del 28.1.2004, pag. 11.
 GU L 94 del 31.03.2004, pag. 63.
+Nuovo testo giusta il n. II 6 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
 RS 916.441.22
-Introdotta dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
 
 3
 
@@ -252,8 +253,9 @@ Introdotta dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2
 
 Agricoltura
 
-w.20 importazione e transito illegali: l’importazione e il transito di animali e prodotti animali che non soddisfano i requisiti definiti nella presente ordinanza;
-x.21 territorio d’importazione: il territorio svizzero, incluse le enclavi doganali
+v.20 arrivo della partita: ora di arrivo della partita al posto d’ispezione frontaliero; per le partite trasportate per via aerea, l’ora di atterraggio dell’aeromobile;
+w.21 importazione e transito illegali: l’importazione e il transito di animali e prodotti animali che non soddisfano i requisiti definiti nella presente ordinanza;
+x.22 territorio d’importazione: il territorio svizzero, incluse le enclavi doganali
 svizzere (Samnaun e Sampuoir) e le enclavi doganali estere (Principato del
 Liechtenstein, Büsingen e Campione).
 Art. 3
@@ -277,7 +279,7 @@ Certificati
 
 1 Un certificato deve essere valido per l’intera partita. Tale documento è allegato in
 
-originale.22
+originale.23
 2 I certificati devono essere firmati dall’autorità competente o, se previsto, da una
 
 persona abilitata dell’impresa autorizzata all’emissione di tali certificati.
@@ -294,17 +296,28 @@ provenienza, il luogo di destinazione e l’identificazione degli animali e dei 
 animali nonché sullo stato sanitario degli animali.
 2 L’UFV emana direttive tecniche sull’utilizzo di Traces.
 
+20
+21
+22
+23
+
+4
+
+Introdotta dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
+Introdotta dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
+Introdotta dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4157).
+
+Importazione, il transito ed esportazione di animali e prodotti animali
+
 Art. 6
+
+916.443.10
 
 Registrazione in Traces
 
 1 In Traces devono essere registrati:
-
-20
-21
-22
-
-4
 
 a.
 
@@ -314,15 +327,6 @@ b.
 
 le persone fisiche e le persone giuridiche che importano animali e prodotti
 animali da Paesi terzi;
-
-Introdotta dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
-Introdotta dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4157).
-
-Importazione, il transito ed esportazione di animali e prodotti animali
-
-916.443.10
 
 c.
 
@@ -343,7 +347,7 @@ f.
 le persone fisiche e le persone giuridiche che esportano animali in Stati
 membri dell’Unione europea;
 
-g.23 le persone fisiche e le persone giuridiche con domicilio nel territorio
+g.24 le persone fisiche e le persone giuridiche con domicilio nel territorio
 d’importazione che trasportano animali verso l’estero e dall’estero nel territorio d’importazione a titolo professionale.
 2 La registrazione dei dati di cui al capoverso 1 lettere a–c spetta all’UFV, quella di
 
@@ -352,14 +356,14 @@ cui alle lettere d–g all’autorità cantonale competente.
 
 30 chilogrammi che vengono importati da Paesi terzi come bagaglio accompagnato
 la registrazione avviene, al più tardi, immediatamente prima del controllo veterinario
-di confine.24
+di confine.25
 Art. 7
 
 Accesso a Traces
 
 Hanno accesso a Traces l’UFV, inclusi i posti d’ispezione frontalieri, l’Amministrazione delle dogane, l’Ufficio federale della sanità pubblica (UFSP), gli uffici
 dei veterinari cantonali e dei chimici cantonali, i veterinari ufficiali e gli ispettori
-cantonali delle derrate alimentari.25
+cantonali delle derrate alimentari.26
 
 1
 
@@ -370,18 +374,11 @@ registrazioni e annotazioni. Essi disciplinano le competenze.
 inviate da loro stessi o su loro incarico e possono completare o modificare tali dati.
 4 Per accedere a Traces occorre dimostrare di aver seguito un corso di formazione
 
-dell’UFV. La frequenza di questo corso è gratuita.26
-Art. 8
-
-Mezzi di trasporto, impianti e dispositivi
-
-Tutti i mezzi di trasporto, gli impianti, i dispositivi e le apparecchiature utilizzati per
-il trasporto internazionale di animali e prodotti animali devono essere mantenuti
-puliti e, se necessario, disinfettati.
-23
+dell’UFV. La frequenza di questo corso è gratuita.27
 24
 25
 26
+27
 
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
@@ -395,8 +392,15 @@ Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 200
 5
 
 916.443.10
+Art. 8
 
 Agricoltura
+
+Mezzi di trasporto, impianti e dispositivi
+
+Tutti i mezzi di trasporto, gli impianti, i dispositivi e le apparecchiature utilizzati per
+il trasporto internazionale di animali e prodotti animali devono essere mantenuti
+puliti e, se necessario, disinfettati.
 
 Capitolo 2: Importazione
 Sezione 1: Disposizioni generali
@@ -422,9 +426,9 @@ aziende autorizzate all’importazione dalla Comunità europea.
 c.
 
 per i quali il Dipartimento federale dell’economia (DFE) non ha pubblicato i
-riferimenti di cui all’articolo 7 dell’ordinanza 18 aprile 200727 concernente
+riferimenti di cui all’articolo 7 dell’ordinanza 18 aprile 200728 concernente
 l’importazione e il transito per via aerea di animali provenienti da Paesi terzi
-o di cui all’articolo 8 dell’ordinanza del 18 aprile 200728 concernente
+o di cui all’articolo 8 dell’ordinanza del 18 aprile 200729 concernente
 l’importazione e il transito per via aerea di prodotti animali provenienti da
 Paesi terzi.
 
@@ -443,16 +447,16 @@ Art. 11
 
 Bestiame da macello
 
-1 Le disposizioni dell’ordinanza del 23 novembre 200529 concernente la macellazio-
+1 Le disposizioni dell’ordinanza del 23 novembre 200530 concernente la macellazio-
 
 ne e il controllo delle carni (OMCC) si applicano anche per l’importazione di
 bestiame da macello.
 2 Gli animali possono essere introdotti soltanto in grandi aziende di cui all’articolo 3
 lettera k OMCC.
 
-27
 28
 29
+30
 
 6
 
@@ -473,7 +477,7 @@ Dopo l’arrivo è necessario provvedere all’eliminazione innocua di paglia e 
 prodotti agricoli simili che sono serviti da materiale d’imballaggio per le partite di
 importazione nonché di strame e fieno provenienti dai mezzi di trasporto degli
 animali.
-Art. 12a30
+Art. 12a31
 
 Importazione di cuccioli
 
@@ -481,7 +485,7 @@ I cuccioli che non hanno raggiunto i 56 giorni di vita possono essere importati 
 Svizzera soltanto se accompagnati dalla madre o da una nutrice.
 
 Sezione 2: Importazione dall’Unione europea
-Art. 1331
+Art. 1332
 
 Condizioni
 
@@ -509,29 +513,26 @@ Permesso
 non è necessario un permesso dell’UFV, a eccezione delle partite elencate al capoverso 2.
 2 Il permesso è richiesto per:
 
-a.32 l’importazione o la reimportazione di animali o prodotti animali che non
+a.33 l’importazione o la reimportazione di animali o prodotti animali che non
 soddisfano i requisiti stabiliti nell’Accordo, in particolare per la reimportazione di animali ad unghia fessa dopo brevi soggiorni in uno Stato membro
 dell’Unione europea nell’ambito di esposizioni o analoghe manifestazioni;
-b.
+b.34 l’importazione di sottoprodotti di origine animale delle categorie 1 e 2 di cui
+agli articoli 5 e 6 OESA35, eccettuati i campioni destinati alla ricerca e i
 
-l’importazione di sottoprodotti di origine animale delle categorie 1 e 2 di cui
-agli articoli 4 e 5 OESA33;
-
-c.34 l’importazione di animali o prodotti animali non disciplinati dall’Accordo.
-
-30
 31
 32
 33
 34
+35
 
 Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
+Nuovo testo giusta il n. II 6 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
 RS 916.441.22
-Introdotta dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
 
 7
 
@@ -539,6 +540,8 @@ Introdotta dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2
 
 Agricoltura
 
+campioni diagnostici nonché i campioni commerciali e gli articoli da esposizioni ai sensi degli articoli 11 e 12 del regolamento (UE) n. 142/201136;
+c.37 l’importazione di animali o prodotti animali non disciplinati dall’Accordo.
 3 Il permesso viene rilasciato se:
 
 a.
@@ -551,9 +554,10 @@ b.
 
 sono soddisfatti i requisiti posti dalla presente ordinanza.
 
-4 L’UFV rilascia i permessi di cui al capoverso 2 lettera b d’intesa con le autorità
+4 L’UFV rilascia i permessi di cui al capoverso 2 lettera b se le autorità competenti
 
-competenti del Paese esportatore. L’UFV può negare o revocare i permessi se:
+del Paese di provenienza hanno approvato l’esportazione. L’UFV può negare o
+revocare i permessi se:
 a.
 
 sussiste il rischio elevato di introdurre un’epizoozia con i sottoprodotti di
@@ -561,36 +565,56 @@ origine animale;
 
 b.
 
-per l’eliminazione a livello nazionale è necessario impiegare la capacità
-complessiva degli impianti di eliminazione.
+la capacità complessiva degli impianti di eliminazione interessati è necessaria per l’eliminazione a livello nazionale.38
 
 Art. 15
 
 Certificati necessari
 
-1 Per l’importazione di animali dall’Unione europea, a eccezione degli animali da
+1 Per l’importazione di animali dall’Unione europea i certificati richiesti devono
 
-compagnia di cui all’articolo 3 capoverso 2 dell’ordinanza del 18 aprile 200735
-concernente l’importazione di animali da compagnia i certificati richiesti devono
-essere rilasciati mediante Traces.
-2 Se per l’importazione di partite di prodotti animali provenienti dall’Unione euro-
-
-pea sono previsti certificati Traces o particolari documenti commerciali, i rispettivi
-testi sono pubblicati in Internet36.
+essere rilasciati mediante Traces se ciò è previsto dall’Accordo per la categoria di
+animali in questione.39
+2 Se per le partite d’importazione di animali e prodotti animali provenienti
+dall’Unione europea sono previsti certificati Traces o particolari documenti commerciali, i rispettivi testi sono pubblicati in Internet40.41
 3 Per gli animali e i prodotti animali che non rientrano nel campo d’applicazione
 
-dell’Accordo, l’UFV può esigere la presentazione di certificati supplementari qualora ragioni di polizia sanitaria lo richiedano.37
-4 Se non sono previsti i certificati di cui ai capoversi 2 e 3, gli animali e i prodotti
+dell’Accordo, l’UFV può esigere la presentazione di certificati supplementari qualora ragioni di polizia sanitaria lo richiedano.42
 
-animali devono essere accompagnati da un documento commerciale contenente i
-dati seguenti:
-
-35
 36
+
 37
+38
+39
+40
+41
+42
 
 8
 
+Regolamento (UE) n. 142/2011 della Commissione, del 25 feb. 2011, recante disposizioni
+di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto
+riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera;
+versione secondo GU L 54 del 26.2.2011, pag. 1.
+Introdotta dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
+Nuovo testo giusta il n. II 6 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
+Nuovo testo giusta il n. II 6 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
+http://www.bvet.admin.ch/ein_ausfuhr/01707/01712/index.html?lang=it
+Nuovo testo giusta il n. II 6 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4157).
+
+Importazione, il transito ed esportazione di animali e prodotti animali
+
+916.443.10
+
+4 Se non sono previsti i certificati di cui ai capoversi 1–3, gli animali e i prodotti
+
+animali devono essere accompagnati da un documento commerciale contenente i
+dati seguenti:43
 a.
 
 la quantità, la specie animale o la natura degli animali o dei prodotti animali;
@@ -608,20 +632,11 @@ d.
 se del caso, indicazioni relative a requisiti particolari per il trasporto degli
 animali o dei prodotti animali.
 
-RS 916.443.14
-http://www.bvet.admin.ch/ein_ausfuhr/index.html?lang=it
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4157).
-
-Importazione, il transito ed esportazione di animali e prodotti animali
-
 Art. 16
-
-916.443.10
 
 Sorveglianza veterinaria ufficiale
 
-1 L’importazione di animali ad unghia fessa38, gallinacei (Galliformes), palmipedi
+1 L’importazione di animali ad unghia fessa44, gallinacei (Galliformes), palmipedi
 
 (Anseriformes) e struzioniformi (Struthioniformes) deve essere notificata al veterinario cantonale con almeno sei giorni di anticipo.
 2 Il veterinario cantonale può disporre una sorveglianza veterinaria ufficiale per
@@ -651,22 +666,14 @@ all’UFV.
 
 designati dall’UFV e dall’UFSP in caso di sospetta infrazione alla legislazione sulle
 epizoozie, sulla protezione degli animali e sulle derrate alimentari.
-4 L’UFV può stipulare convenzioni con i Cantoni sullo svolgimento dei controlli
-degli animali e prodotti animali provenienti dall’estero da parte dei veterinari ufficiali.
 
-Art 1939
+43
+44
 
-Importazione nel traffico turistico
-
-Per le derrate alimentari di origine animale o contenenti una parte di derrate alimentari di origine alimentare che vengono importate nel traffico turistico e sono destinate esclusivamente al consumo privato non è necessario un certificato.
-
-38
-39
-
+Nuovo testo giusta il n. II 6 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
 Nuovo termine giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4157). Di detta modifica é stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4157).
+(RU 2008 4157). Di detta mod. é tenuto conto in tutto il presente testo.
 
 9
 
@@ -674,17 +681,27 @@ Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 200
 
 Agricoltura
 
+4 L’UFV può stipulare convenzioni con i Cantoni sullo svolgimento dei controlli
+degli animali e prodotti animali provenienti dall’estero da parte dei veterinari ufficiali.
+
+Art 1945
+
+Importazione nel traffico turistico
+
+Per le derrate alimentari di origine animale o contenenti una parte di derrate alimentari di origine animale che vengono importate nel traffico turistico e sono destinate
+esclusivamente al consumo privato non è necessario un certificato.
+
 Sezione 3: Importazione da Paesi terzi
 Art. 20
 
-Principio40
+Principio46
 
 1 L’importazione di animali e prodotti animali provenienti da Paesi terzi è disciplina-
 
-ta dall’ordinanza del 18 aprile 200741 concernente l’importazione e il transito per via
-aerea di animali provenienti da Paesi terzi, dall’ordinanza del 18 aprile 200742
+ta dall’ordinanza del 18 aprile 200747 concernente l’importazione e il transito per via
+aerea di animali provenienti da Paesi terzi, dall’ordinanza del 18 aprile 200748
 concernente l’importazione e il transito per via aerea di prodotti animali provenienti
-da Paesi terzi e dall’ordinanza del 18 aprile 200743 concernente l’importazione di
+da Paesi terzi e dall’ordinanza del 18 aprile 200749 concernente l’importazione di
 animali da compagnia.
 2 L’ufficio doganale controlla il DVCE o il certificato per gli animali ad unghia
 
@@ -692,7 +709,7 @@ fessa, i gallinacei (Galliformes), i palmipedi (Anseriformes) e gli struzionifor
 (Struthioniformes) se questi animali vengono trasportati in Svizzera da Paesi terzi.
 Se tali certificati mancano o non sono completi, l’ufficio doganale lo segnala
 all’UFV.
-Art. 20a44
+Art. 20a50
 
 Importazione per via navale sul Reno
 
@@ -708,49 +725,50 @@ frontaliero. Il DVCE deve prevedere il rilascio delle partite per lo scambio int
 3 L’importazione o il transito di partite prive del DVCE sono vietati. Qualora non sia
 
 possibile respingere immediatamente la partita, l’Amministrazione delle dogane
-informa l’UFV. Esso ordina per i prodotti animali l’immediata eliminazione controllata secondo le disposizioni dell’OESA45. Per gli animali vivi l’UFV dispone il
-trasporto immediato, nel rispetto di determinate condizioni di sicurezza, a un posto
-d’ispezione frontaliero riconosciuto secondo l’articolo 36. Il servizio veterinario di
-confine prescrive i provvedimenti necessari per salvaguardare la salute umana e
-degli animali.
-
-40
-41
-42
-43
-44
 45
+46
+47
+48
+49
+50
 
 10
 
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4157).
 Introdotta dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
 RS 916.443.12
 [RU 2007 2755, 2008 2275 n. II 5. RU 2008 4173 art. 37]. Vedi ora l’O del 27 ago. 2008
 (RS 916.443.13).
 RS 916.443.14
 Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
-RS 916.441.22
 
 Importazione, il transito ed esportazione di animali e prodotti animali
 
 916.443.10
 
+informa l’UFV. Esso ordina per i prodotti animali l’immediata eliminazione controllata secondo le disposizioni dell’OESA51. Per gli animali vivi l’UFV dispone il
+trasporto immediato, nel rispetto di determinate condizioni di sicurezza, a un posto
+d’ispezione frontaliero riconosciuto secondo l’articolo 36. Il servizio veterinario di
+confine prescrive i provvedimenti necessari per salvaguardare la salute umana e
+degli animali.
+
 Capitolo 3: Transito
-Art. 2146
+Art. 2152
 
 Partite provenienti dall’Unione europea
 
 Le partite provenienti da Stati membri dell’Unione europea che transitano attraverso
 il territorio d’importazione a destinazione di un altro Stato membro dell’Unione
 europea non devono essere controllate dal servizio veterinario di confine.
-Art. 2247
+Art. 2253
 
 Partite provenienti da Paesi terzi
 
 Le partite provenienti da Paesi terzi che transitano attraverso il territorio d’importazione a destinazione di altri Paesi terzi o di Stati membri dell’Unione europea sono
-disciplinate dall’ordinanza del 18 aprile 200748 concernente l’importazione e il transito per via aerea di animali provenienti da Paesi terzi, dall’ordinanza del 27 agosto
-200849 concernente l’importazione e il transito per via aerea di prodotti animali
-provenienti da Paesi terzi e dall’ordinanza del 18 aprile 200750 concernente l’importazione di animali da compagnia.
+disciplinate dall’ordinanza del 18 aprile 200754 concernente l’importazione e il transito per via aerea di animali provenienti da Paesi terzi, dall’ordinanza del 27 agosto
+200855 concernente l’importazione e il transito per via aerea di prodotti animali
+provenienti da Paesi terzi e dall’ordinanza del 18 aprile 200756 concernente l’importazione di animali da compagnia.
 
 Capitolo 4: Esportazione
 Sezione 1: Esportazione verso l’Unione europea
@@ -767,23 +785,15 @@ sulla protezione degli animali e sulle derrate alimentari.
 prescritto dall’Unione europea, le partite d’esportazione di animali devono
 essere notificate mediante Traces dall’ufficio doganale competente, che rilascia un
 certificato. Il certificato accompagna la partita fino al luogo di destinazione.
-3 Se prescritto dalla Comunità europea, per le partite d’esportazione di prodotti
 
-animali l’ufficio cantonale competente rilascia un certificato oppure l’azienda di
-provenienza redige un documento commerciale. Il certificato o il documento commerciale accompagna la partita fino al luogo di destinazione.
-Art. 24
+51
+52
+53
+54
+55
+56
 
-Uova da cova
-
-Le uova da cova e gli imballaggi utilizzati per la spedizione di tali uova verso Stati
-membri dell’Unione europea devono essere muniti di un codice di provenienza
-composto dalle lettere CH-… e dal numero dell’azienda di provenienza.
-46
-47
-48
-49
-50
-
+RS 916.441.22
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
 Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009
@@ -795,43 +805,90 @@ RS 916.443.14
 11
 
 916.443.10
-Art. 25
 
 Agricoltura
 
+3 Se prescritto dalla Comunità europea, per le partite d’esportazione di prodotti
+
+animali l’ufficio cantonale competente rilascia un certificato oppure l’azienda di
+provenienza redige un documento commerciale. Il certificato o il documento commerciale accompagna la partita fino al luogo di destinazione.
+Art. 24
+
+Uova da cova
+
+Le uova da cova e gli imballaggi utilizzati per la spedizione di tali uova verso Stati
+membri dell’Unione europea devono essere muniti di un codice di provenienza
+composto dalle lettere CH-… e dal numero dell’azienda di provenienza.
+Art. 2557
+
 Sottoprodotti di origine animale
 
-1 I sottoprodotti di origine animale delle categorie 1 e 2 di cui agli articoli 4 e 5
+1 I seguenti sottoprodotti di origine animale possono essere esportati nell’Unione
 
-OESA51 e della categoria 3 di cui all’articolo 6 lettere a e b OESA possono essere
-esportati nell’Unione europea unicamente con un permesso dell’UFV.
+europea soltanto con un permesso dell’UFV:
+a.
+
+sottoprodotti delle categorie 1 e 2 ai sensi degli articoli 5 e 6 OESA58, eccettuati i campioni destinati alla ricerca e i campioni diagnostici nonché i campioni commerciali e gli articoli da esposizioni ai sensi degli articoli 11 e 12
+del regolamento (UE) n. 142/201159;
+
+b.
+
+i sottoprodotti della categoria 3 ai sensi dell’articolo 7 OESA, eccettuati pelli, pelame, resti alimentari e prodotti sottoposti a sterilizzazione a pressione
+ai sensi dell’articolo 39 capoverso 3 OESA.
+
 2 L’UFV rilascia il permesso se:
 
 a.
 
-non vi si oppongono motivi di polizia sanitaria e viene garantito il rispetto
+non si vi oppongono motivi di polizia sanitaria e viene garantito il rispetto
 delle condizioni d’importazione del Paese di destinazione;
 
 b.
 
 il richiedente prova che, in caso di restrizioni alle importazioni da parte del
 Paese di destinazione, può eliminare i sottoprodotti di origine animale in
-Svizzera ai sensi dell’articolo 39 OESA;
+Svizzera conformemente all’articolo 39 capoverso 2 OESA; e
 
 c.
 
-l’eliminazione transfrontaliera di sottoprodotti di origine animale delle categorie 1 e 2 è stata concordata con il Paese di destinazione.
+il Paese di destinazione ha approvato l’importazione dei sottoprodotti di origine animale delle categorie 1 e 2.
 
-3 L’UFV sottopone la domanda di esportazione, per rapporto e preavviso, al veteri-
+3 L’UFV sottopone la domanda di esportazione, per rapporto e preavviso, al vete-
 
-nario cantonale competente per lo stabilimento di eliminazione di cui al capoverso 2
-lettera b.
-4 Il permesso è concesso a condizione che la quantità di sottoprodotti di origine
+rinario cantonale competente per lo stabilimento di eliminazione di cui al capoverso 2 lettera b.
+4 Una notifica mediante Traces e un certificato ai sensi dell’articolo 23 capoverso 2
 
-animale esportata venga notificata ogni mese all’UFV.
-5 È fatta salva l’autorizzazione concernente i rifiuti rilasciata dall’Ufficio federale
+sono prescritti per partite di:
 
-dell’ambiente sulla base della legge del 7 ottobre 198352 sulla protezione dell’ambiente.
+57
+58
+59
+
+12
+
+a.
+
+sottoprodotti di origine animale delle categorie 1 e 2 ai sensi del capoverso 1
+lettera a;
+
+b.
+
+proteine animali trasformate ai sensi dell’allegato I numero 5 del regolamento (UE) n. 142/2011.
+
+Nuovo testo giusta il n. II 6 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
+RS 916.441.22
+V. nota relativa all’art. 14 cpv. 2 lett. b.
+
+Importazione, il transito ed esportazione di animali e prodotti animali
+
+916.443.10
+
+5 Per quanto attiene alla raccolta di sottoprodotti di origine animale, alla loro identi-
+
+ficazione e alle schede d’accompagnamento, ad integrazione degli articoli 19 e 20
+OESA si applicano le disposizioni di cui all’allegato VIII capi I–III del regolamento
+(UE) n. 142/2011.
 
 Sezione 2: Esportazione verso Paesi terzi
 Art. 26
@@ -858,12 +915,6 @@ per i certificati.
 
 richiesta del Paese di destinazione, l’UFV può autorizzare condizioni non
 previste nella legislazione sulle epizoozie, in particolare:
-
-51
-52
-
-12
-
 a.
 
 altri procedimenti di fabbricazione, controllo e identificazione;
@@ -872,14 +923,7 @@ b.
 
 altri requisiti per i locali e le attrezzature;
 
-RS 916.441.22
-RS 814.01
-
-Importazione, il transito ed esportazione di animali e prodotti animali
-
 c.
-
-916.443.10
 
 il controllo veterinario di aziende alimentari diverse da macelli e stabilimenti
 di sezionamento.
@@ -892,18 +936,35 @@ i prodotti animali non sono nocivi alla salute;
 
 b.
 
-le autorità competenti del Paese di destinazione hanno espressamente approvato le condizioni.53
+le autorità competenti del Paese di destinazione hanno espressamente approvato le condizioni.60
 
 5 Qualora mutassero le condizioni alle quali gli animali o i prodotti animali possono
 
 essere immessi in commercio in Svizzera, l’UFV informa l’autorità competente del
-Paese di destinazione.54
+Paese di destinazione.61
 6 L’UFV può concludere con il Paese di destinazione un trattato internazionale sui
-certificati e sulle condizioni di cui al presente articolo.55
+certificati e sulle condizioni di cui al presente articolo.62
+
+60
+61
+62
+
+Nuovo testo giusta il n. I dell'O dell'8 apr. 2009, in vigore dal 1° mag. 2009
+(RU 2009 1567).
+Nuovo testo giusta il n. I dell'O dell'8 apr. 2009, in vigore dal 1° mag. 2009
+(RU 2009 1567).
+Introdotto dal n. I dell'O dell'8 apr. 2009, in vigore dal 1° mag. 2009 (RU 2009 1567).
+
+13
+
+916.443.10
+
+Agricoltura
+
 7 Per quanto l’UFSP sia competente, il rilascio dell’autorizzazione di cui al capo-
 
 verso 2 o la stesura di un trattato internazionale secondo il capoverso 6 avviene
-d’intesa con l’UFSP.56
+d’intesa con l’UFSP.63
 Art. 27
 
 Riconoscimento come azienda esportatrice
@@ -917,7 +978,7 @@ azienda esportatrice.
 sulle epizoozie, sulle derrate alimentari, sulla protezione degli animali ed altri eventuali requisiti previsti dalla legislazione del Paese di destinazione.
 3 In presenza di un’autorizzazione di cui all’articolo 13 dell’ordinanza del 23 no-
 
-vembre 200557 sulle derrate alimentari e gli oggetti d’uso, il riconoscimento come
+vembre 200564 sulle derrate alimentari e gli oggetti d’uso, il riconoscimento come
 azienda esportatrice deve essere coordinato con tale autorizzazione.
 4 L’autorità
 
@@ -928,29 +989,7 @@ Art. 28
 Controllo delle condizioni d’esportazione
 
 I Cantoni controllano il rispetto delle condizioni d’esportazione ed emettono i certificati di cui all’articolo 26 capoverso 2.
-
-53
-54
-55
-56
-57
-
-Nuovo testo giusta il n. I dell'O dell'8 apr. 2009, in vigore dal 1° mag. 2009
-(RU 2009 1567).
-Nuovo testo giusta il n. I dell'O dell'8 apr. 2009, in vigore dal 1° mag. 2009
-(RU 2009 1567).
-Introdotto dal n. I dell'O dell'8 apr. 2009, in vigore dal 1° mag. 2009
-(RU 2009 1567).
-Introdotto dal n. I dell'O dell'8 apr. 2009, in vigore dal 1° mag. 2009
-(RU 2009 1567).
-RS 817.02
-
-13
-
-916.443.10
 Art. 29
-
-Agricoltura
 
 Controllo veterinario di confine
 
@@ -970,14 +1009,30 @@ Dispositivi medici
 
 Se il Paese di destinazione richiede un controllo veterinario ufficiale per
 l’esportazione di dispositivi medici ai sensi all’articolo 2 capoverso 2 della legge del
-15 dicembre 200058 sugli agenti terapeutici, si applicano gli articoli 26–30 della
+15 dicembre 200065 sugli agenti terapeutici, si applicano gli articoli 26–30 della
 presente ordinanza.
-Art. 32
+
+63
+64
+65
+
+14
+
+Introdotto dal n. I dell'O dell'8 apr. 2009, in vigore dal 1° mag. 2009 (RU 2009 1567).
+RS 817.02
+RS 812.21
+
+Importazione, il transito ed esportazione di animali e prodotti animali
+
+Art. 3266
+
+916.443.10
 
 Sottoprodotti di origine animale
 
-All’esportazione di sottoprodotti di origine animale verso Paesi terzi si applica per
-analogia l’articolo 25.
+Ai sottoprodotti di origine animale si applica per analogia l’articolo 25. Per quanto
+attiene a certificati e procedure si applicano le condizioni del Paese di destinazione e
+degli eventuali Paesi di transito.
 
 Capitolo 5: Organizzazione esecutiva
 Art. 33
@@ -1014,18 +1069,7 @@ revocare i permessi.
 
 igieniche o di protezione degli animali nei Paesi dai quali si importano o in cui
 transitano animali e prodotti animali. Una parte appropriata dei relativi costi può
-
-58
-
-14
-
-RS 812.21
-
-Importazione, il transito ed esportazione di animali e prodotti animali
-
-916.443.10
-
-essere fatturata agli importatori. Questi ultimi devono essere informati preventivamente sui costi previsti.59
+essere fatturata agli importatori. Questi ultimi devono essere informati preventivamente sui costi previsti.67
 Art. 34
 
 Servizio veterinario di confine
@@ -1055,6 +1099,20 @@ assistenti specializzati ufficiali.
 
 d’ispezione frontalieri. Essi provvedono affinché ai controlli sia presente un numero
 sufficiente di veterinari ufficiali e, se necessario, di assistenti specializzati ufficiali.
+66
+67
+
+Nuovo testo giusta il n. II 6 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4157).
+
+15
+
+916.443.10
+
+Agricoltura
+
 4 I veterinari ufficiali possono far ricorso agli assistenti specializzati per:
 
 a.
@@ -1093,7 +1151,7 @@ e.
 
 la presentazione di rapporti all’UFV e all’UFSP.
 
-6 L’UFV stabilisce gli orari di presenza del servizio veterinario di confine.60
+6 L’UFV stabilisce gli orari di presenza del servizio veterinario di confine.68
 
 Art. 35
 
@@ -1102,23 +1160,8 @@ veterinario di confine
 
 1 Le persone di cui all’articolo 34 capoverso 2 lettere b–d devono avere conseguito
 
-una formazione di cui all’ordinanza del 24 gennaio 200761 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio
+una formazione di cui all’ordinanza del 24 gennaio 200769 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio
 veterinario pubblico.
-59
-60
-61
-
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4157).
-Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
-RS 916.402
-
-15
-
-916.443.10
-
-Agricoltura
-
 2 Gli assistenti specializzati ufficiali sono formati dai veterinari ufficiali.
 3 I veterinari dirigenti tengono un registro sulla formazione.
 4 L’UFV organizza, in collaborazione con l’UFSP e l’Amministrazione delle doga-
@@ -1126,7 +1169,7 @@ Agricoltura
 ne, corsi di formazione e perfezionamento per il servizio veterinario di confine
 sull’esecuzione della legislazione sulle epizoozie, sulla protezione degli animali,
 sulle derrate alimentari e della legislazione doganale.
-Art. 3662
+Art. 3670
 
 Posti d’ispezione frontalieri riconosciuti
 
@@ -1134,10 +1177,26 @@ Posti d’ispezione frontalieri riconosciuti
 
 stabilisce inoltre le categorie di animali e prodotti animali che possono essere controllate e i posti d’ispezione frontalieri abilitati ad effettuare tali controlli.
 2 L’UFV stabilisce quali prodotti non menzionati all’articolo 1 capoverso 1 lettere b–g possono essere parimenti controllati nei locali del posto d’ispezione frontaliero.
+
+68
+69
+70
+
+16
+
+Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
+RS 916.402
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4157).
+
+Importazione, il transito ed esportazione di animali e prodotti animali
+
+916.443.10
+
 3I
 
 posti d’ispezione frontalieri devono trovarsi nell’area ufficiale di un ufficio
-doganale di cui all’articolo 29 capoverso 1 lettera c della legge del 18 marzo 200563
+doganale di cui all’articolo 29 capoverso 1 lettera c della legge del 18 marzo 200571
 sulle dogane.
 
 4 Un posto d’ispezione frontaliero deve disporre delle installazioni necessarie allo
@@ -1165,23 +1224,10 @@ Uffici doganali
 no dichiarati all’importazione:
 a.
 
-62
-63
-
-16
-
 siano presentati al servizio veterinario di confine se è prescritto un controllo
 veterinario di confine;
 
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4157).
-RS 631.0
-
-Importazione, il transito ed esportazione di animali e prodotti animali
-
 b.
-
-916.443.10
 
 lascino l’area ufficiale soltanto se:
 1. sono stati rilasciati dal servizio veterinario di confine, e
@@ -1199,6 +1245,9 @@ Coordinamento
 
 altri servizi per registrare, ai fini di un controllo veterinario completo, tutte le informazioni utili sugli animali e i prodotti animali oggetto d’importazione, transito ed
 esportazione, in particolare:
+
+71
+
 a.
 
 le informazioni a disposizione degli uffici doganali;
@@ -1207,7 +1256,14 @@ b.
 
 le informazioni sui manifesti di carico degli aeromobili, sulle lettere di vettura aerea e su altri documenti di trasporto;
 
+RS 631.0
+
+17
+
+916.443.10
 c.
+
+Agricoltura
 
 altre informazioni sulle partite soggette all’obbligo di controllo accessibili
 alle imprese che prestano servizi di sdoganamento su incarico degli esercenti
@@ -1222,7 +1278,7 @@ Art. 39
 
 Controllo veterinario di confine
 
-1 Il DFE stabilisce per quali voci della tariffa doganale64 è prescritto un controllo
+1 Il DFE stabilisce per quali voci della tariffa doganale72 è prescritto un controllo
 
 veterinario di confine.
 2 Il controllo veterinario di confine include il controllo documentale, il controllo
@@ -1239,16 +1295,7 @@ sull’esistenza di eventuali contestazioni.
 
 differita fino all’esito dell’esame. Se gli animali o i prodotti animali vengono bloccati al posto d’ispezione frontaliero, i campioni devono essere esaminati quanto
 prima. Il prelievo di campioni non dà luogo a risarcimenti.
-64
-
-RS 632.10, all.
-
-17
-
-916.443.10
 Art. 40
-
-Agricoltura
 
 Rilascio di partite
 
@@ -1260,7 +1307,7 @@ di una partita proveniente da un Paese terzo mediante un’annotazione nel DVCE.
 
 a.
 
-…65
+…73
 
 b.
 
@@ -1280,6 +1327,16 @@ non regolamentari.
 2 Il servizio veterinario di confine decide e registra nel DVCE una delle misure
 
 seguenti:
+72
+73
+
+18
+
+RS 632.10, all.
+Abrogata dal n. I dell’O del 27 ago. 2008, con effetto dal 1° ott. 2008 (RU 2008 4157).
+
+Importazione, il transito ed esportazione di animali e prodotti animali
+
 a.
 
 respingimento;
@@ -1296,10 +1353,12 @@ d.
 
 confisca.
 
+916.443.10
+
 3 Il servizio veterinario di confine decide a seconda della situazione e dopo aver
 sentito la persona soggetta all’obbligo di dichiarazione.
-4 La disposizione delle misure è regolata dall’ordinanza del 18 aprile 200766 concernente l’importazione e il transito per via aerea di animali provenienti da Paesi terzi e
-dall’ordinanza del 18 aprile 200767 concernente l’importazione e il transito per via
+4 La disposizione delle misure è regolata dall’ordinanza del 18 aprile 200774 concernente l’importazione e il transito per via aerea di animali provenienti da Paesi terzi e
+dall’ordinanza del 18 aprile 200775 concernente l’importazione e il transito per via
 aerea di prodotti animali provenienti da Paesi terzi.
 5 Il servizio veterinario di confine annulla i certificati apponendo su ogni pagina un
 
@@ -1317,37 +1376,42 @@ veterinario di confine devono essere rafforzati.
 
 mento dei controlli per tutte le partite aventi la stessa origine. Esso ordina il sequestro delle dieci partite successive e il loro rilascio soltanto in caso di esito favorevole
 degli esami di laboratorio. L’UFV collabora con i dirigenti dei posti d’ispezione
-65
-66
-67
-
-18
-
-Abrogata dal n. I dell’O del 27 ago. 2008, con effetto dal 1° ott. 2008 (RU 2008 4157).
-RS 916.443.12
-[RU 2007 2755, 2008 2275 n. II 5. RU 2008 4173 art. 37]. Vedi ora l’O del 27 ago. 2008
-(RS 916.443.13).
-
-Importazione, il transito ed esportazione di animali e prodotti animali
-
-916.443.10
-
 frontalieri dell’Unione europea e coordina la registrazione delle dieci partite da
-sequestrare.68
+sequestrare.76
 3 In caso di rischio generale elevato che nella regione o nel Paese d’origine le norme
 
 igieniche riguardanti le derrate alimentari non vengano rispettate, l’UFV può ordinare che i prodotti animali provenienti da questa regione o Paese siano sottoposti a
-esami di laboratorio ad ogni importazione o transito in uno Stato membro dell’Unione europea e siano rilasciati soltanto in caso di esito favorevole di tali esami.69
+esami di laboratorio ad ogni importazione o transito in uno Stato membro dell’Unione europea e siano rilasciati soltanto in caso di esito favorevole di tali esami.77
 
 Capitolo 7: Tasse
 Art. 43
 1 Le tasse per le prestazioni di servizi dell’UFV sono disciplinate dall’ordinanza del
 
-30 ottobre 198570 sulle tasse dell’Ufficio federale di veterinaria.
+30 ottobre 198578 sulle tasse dell’Ufficio federale di veterinaria.
+74
+75
+76
+77
+78
+
+RS 916.443.12
+[RU 2007 2755, 2008 2275 n. II 5. RU 2008 4173 art. 37]. Vedi ora l’O del 27 ago. 2008
+(RS 916.443.13).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4157).
+Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
+RS 916.472
+
+19
+
+916.443.10
+
+Agricoltura
+
 1bis L’importatore deve farsi carico di tutti i costi generati durante l’importazione o il
 transito dai provvedimenti e controlli disposti dalla Confederazione o dai Cantoni.
 Deve inoltre sostenere i costi degli esami di laboratorio di cui all’articolo 42 capoversi 2 e 3 e degli esami di laboratorio disposti nell’ambito di controlli a campione,
-se l’esito di tali esami è sfavorevole.71
+se l’esito di tali esami è sfavorevole.79
 2 Le partite vengono rilasciate dal servizio veterinario di confine soltanto quando è
 
 garantito il pagamento dei costi per i provvedimenti seguenti:
@@ -1371,36 +1435,13 @@ e
 
 e.
 
-l’immagazzinamento, la riesportazione, l’eliminazione o l’eventuale trattamento finalizzato alla riduzione del rischio residuo.72
+l’immagazzinamento, la riesportazione, l’eliminazione o l’eventuale trattamento finalizzato alla riduzione del rischio residuo.80
 
-3 Gli esami di laboratorio sono fatturati dal laboratorio incaricato.73
+3 Gli esami di laboratorio sono fatturati dal laboratorio incaricato.81
 4 I Cantoni possono riscuotere tasse conformemente al diritto cantonale per le pre-
 
 stazioni di servizi fornite in esecuzione della presente ordinanza. È fatto salvo
 l’articolo 45 della legge del 9 ottobre 1992 sulle derrate alimentari.
-
-68
-69
-70
-71
-72
-73
-
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4157).
-Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
-RS 916.472
-Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4157).
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4157).
-
-19
-
-916.443.10
-
-Agricoltura
 
 Capitolo 8: Disposizioni procedurali
 Art. 44
@@ -1408,7 +1449,7 @@ Art. 44
 Decisioni
 
 I permessi e le altre decisioni menzionate nella presente ordinanza sono disciplinati
-dalla legge federale del 20 dicembre 196874 sulla procedura amministrativa.
+dalla legge federale del 20 dicembre 196882 sulla procedura amministrativa.
 Art. 45
 
 Rimedi giuridici
@@ -1417,13 +1458,35 @@ Rimedi giuridici
 
 bligo di dichiarazione e il proprietario degli animali o dei prodotti animali contestati
 possono fare opposizione per iscritto presso l’UFV entro cinque giorni. L’opposizione non ha effetto sospensivo; quest’ultimo può essere accordato dall’UFV su
-domanda.75
+domanda.83
+
+79
+80
+81
+82
+83
+
+20
+
+Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4157).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4157).
+RS 172.021
+Nuovo testo giusta il n. II 3 dell’O del 14 mag. 2008, in vigore dal 1° giu. 2008
+(RU 2008 2275).
+
+Importazione, il transito ed esportazione di animali e prodotti animali
+
+916.443.10
+
 2I
 
 ricorsi e le opposizioni rientranti nel campo d’applicazione della legge del
 9 ottobre 1992 sulle derrate alimentari sono disciplinati dagli articoli 52 e 55 di detta
 legge.
-Art. 4676
+Art. 4684
 
 Importazione, transito ed esportazione illegali di animali e
 prodotti animali
@@ -1447,29 +1510,14 @@ necessari per salvaguardare la salute umana e degli animali e informano immediat
 in particolare:
 a.
 
-74
-75
-76
-
-20
-
 per gli animali: gli esami veterinari, la quarantena, il respingimento o
 l’abbattimento; in tutti questi casi occorre tenere conto del benessere degli
 animali;
-RS 172.021
-Nuovo testo giusta il n. II 3 dell’O del 14 mag. 2008, in vigore dal 1° giu. 2008
-(RU 2008 2275).
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4157).
-
-Importazione, il transito ed esportazione di animali e prodotti animali
 
 b.
 
-916.443.10
-
 per i prodotti animali: le analisi, il trattamento, l’eliminazione secondo le
-disposizioni dell’OESA77 o il respingimento.
+disposizioni dell’OESA85 o il respingimento.
 
 5 In caso di importazioni illegali secondo i capoversi 1–3, è promosso un persegui-
 
@@ -1487,7 +1535,20 @@ se le disposizioni doganali non sono violate.
 6 L’autorità che ha ordinato il sequestro custodisce gli animali e i prodotti animali
 
 sequestrati in un luogo da essa designato, a spese e a rischio dell’autore dell’infrazione.
+
+84
+85
+
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4157).
+RS 916.441.22
+
+21
+
+916.443.10
 Art. 47
+
+Agricoltura
 
 Notifica di infrazioni
 
@@ -1514,33 +1575,13 @@ Perseguimento penale
 l’articolo 52 capoverso 2 della legge del 1° luglio 1966 sulle epizoozie. L’articolo 31
 capoverso 2 della legge del 16 dicembre 2005 sulla protezione degli animali si
 applica alle infrazioni agli articoli 16 capoverso 2 lettera l e 22 capoverso 1 lettera b
-dell’ordinanza del 23 aprile 200878 sulla protezione degli animali. Ove fosse simultaneamente commessa un’infrazione alla legge del 18 marzo 200579 sulle dogane,
+dell’ordinanza del 23 aprile 200886 sulla protezione degli animali. Ove fosse simultaneamente commessa un’infrazione alla legge del 18 marzo 200587 sulle dogane,
 l’inchiesta è condotta dall’Amministrazione delle dogane, eventualmente con la
-partecipazione dell’UFV.80
+partecipazione dell’UFV.88
 2 L’Amministrazione
 
 delle dogane notifica ed esegue, su richiesta dell’UFV o
-dell’autorità cantonale competente, i decreti penali e le decisioni penali per infrazioni che sono state oggetto di un’inchiesta da parte della stessa.81
-
-77
-78
-79
-80
-81
-
-RS 916.441.22
-RS 455.1
-RS 631.0
-Nuovo testo giusta il n. II 1 dell’all. 6 dell’O del 23 apr. 2008 sulla protezione degli
-animali, in vigore dal 1° set. 2008 (RS 455.1).
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4157).
-
-21
-
-916.443.10
-
-Agricoltura
+dell’autorità cantonale competente, i decreti penali e le decisioni penali per infrazioni che sono state oggetto di un’inchiesta da parte della stessa.89
 
 Capitolo 9: Disposizioni finali
 Art. 49
@@ -1558,14 +1599,37 @@ Art. 50
 
 Diritto previgente: abrogazione
 
-Fatto salvo l’articolo 53 capoverso 3, l’ordinanza del 20 aprile 198882 concernente
+Fatto salvo l’articolo 53 capoverso 3, l’ordinanza del 20 aprile 198890 concernente
 l’importazione, il transito e l’esportazione di animali e prodotti animali è abrogata.
+86
+87
+88
+89
+90
+
+22
+
+RS 455.1
+RS 631.0
+Nuovo testo giusta il n. II 1 dell’all. 6 dell’O del 23 apr. 2008 sulla protezione degli
+animali, in vigore dal 1° set. 2008 (RU 2008 2985).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4157).
+[RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050 n. III 3716
+art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5
+3294 n. II 16, 2002 1411 4065 n. III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4,
+2006 3951 n. III 4705 n. II 104, 2007 1469 all. 4 n. 60]
+
+Importazione, il transito ed esportazione di animali e prodotti animali
+
 Art. 51
+
+916.443.10
 
 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato 3.
-Art. 5283
+Art. 5291
 
 Disposizioni transitorie
 
@@ -1575,7 +1639,7 @@ funzione di veterinario di confine di cui all’articolo 34 capoverso 2 lettere 
 possono recuperare la formazione richiesta all’articolo 35 capoverso 1 entro il
 30 giugno 2012. L’UFV può esonerare dall’obbligo di formazione le persone che il
 1° ottobre 2008 hanno compiuto i 57 anni di età.
-2 ...84
+2 ...92
 
 Art. 53
 
@@ -1583,38 +1647,35 @@ Entrata in vigore
 
 1 Fatti salvi i capoversi 2 e 3, la presente ordinanza entra in vigore il 1° luglio 2007.
 2 Gli articoli 23–30 entrano in vigore il 1° maggio 2007.
-3 Gli articoli 64–75 dell’ordinanza del 20 aprile 198885 concernente l’importazione,
-
+3 Gli articoli 64–75 dell’ordinanza del 20 aprile 198893 concernente l’importazione,
 il transito e l’esportazione di animali e prodotti animali sono abrogati il 1° maggio
 2007.
 
-82
+91
+92
+93
 
-83
-84
-85
-
-22
-
-[RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050 n. III 3716
-art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5
-3294 n. II 16, 2002 1411 4065 n. III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4,
-2006 3951 n. III 4705 n. II 104, 2007 1469 all. 4 n. 60]
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
 Abrogato dal n. I dell’O del 22 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5197).
 [RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050 n. III 3716
-art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5
-3294 n. II 16, 2002 1411 4065 n. III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4,
+art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all.
+n. 5 3294 n. II 16, 2002 1411 4065 n. III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4,
 2006 3951 n. III 4705 n. II 104, 2007 1469 all. 4 n. 60]
 
-Importazione, il transito ed esportazione di animali e prodotti animali
+23
 
 916.443.10
+
+Agricoltura
+
 Allegato 1
 (art. 4 cpv. 3)
 
 Requisiti formali per i certificati
+
+24
+
 1.
 
 Il rappresentante dell’autorità speditrice competente o della società che rilascia un certificato deve apporre la sua firma e il timbro ufficiale. Ciò vale
@@ -1656,13 +1717,10 @@ aggiungendo la firma e il timbro della persona che rilascia il certificato.
 Il certificato deve essere rilasciato prima che la partita cui si riferisce esca
 dal controllo dell’autorità competente del Paese di spedizione.
 
-23
+Importazione, il transito ed esportazione di animali e prodotti animali
 
 916.443.10
-
-Agricoltura
-
-Allegato 286
+Allegato 294
 (art. 36 cpv. 5)
 
 Condizioni di riconoscimento per i posti d’ispezione frontalieri
@@ -1717,15 +1775,15 @@ B. Per i prodotti animali
 
 di igiene adeguato ed evitare ogni contaminazione incrociata.
 
-86
-
-24
+94
 
 Aggiornato dal n. II dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
 
-Importazione, il transito ed esportazione di animali e prodotti animali
+25
 
 916.443.10
+
+Agricoltura
 
 2 I locali in cui i prodotti vengono scaricati, esaminati o immagazzinati, devono
 
@@ -1760,6 +1818,8 @@ di immagazzinare simultaneamente volumi adeguati di prodotti per ciascuna catego
 no, l’intersezione delle zone di trasporto e di scarico deve essere protetta o isolata
 dall’ambiente esterno.
 6 I posti d’ispezione frontalieri devono includere i seguenti elementi:
+
+26
 
 a.
 
@@ -1796,11 +1856,10 @@ f.
 
 locali e attrezzature adeguate per il prelievo e il trattamento dei campioni per
 i controlli di routine che soddisfino i requisiti igienici, in particolare il rispetto delle norme microbiologiche;
-25
+
+Importazione, il transito ed esportazione di animali e prodotti animali
 
 916.443.10
-
-Agricoltura
 
 g.
 
@@ -1824,7 +1883,7 @@ attrezzature adeguate che consentano scambi rapidi di informazioni mediante Trac
 k.
 
 i servizi di un’azienda che sia in grado di effettuare i trattamenti previsti
-nell’OESA87;
+nell’OESA95;
 
 l.
 
@@ -1834,61 +1893,25 @@ pulizia e disinfezione ad opera di un’impresa esterna;
 m. strutture per il magazzinaggio temporaneo dei campioni sottoposti a controllo della temperatura in attesa del loro invio al laboratorio; dovranno inoltre
 essere disponibili contenitori adeguati al trasporto di tali campioni.
 
-87
-
-26
+95
 
 RS 916.441.22
-
-Importazione, il transito ed esportazione di animali e prodotti animali
-
-916.443.10
-Allegato 3
-(art. 51)
-
-Modifica del diritto vigente
-Le seguenti ordinanze sono modificate come segue:
-
-1. Ordinanza del 27 maggio 198188 sulla protezione degli animali
-Titolo prima dell’art. 57
-…
-Art. 57
-…
-Art. 57a a 57g
-…
-Art. 66a e 66b
-…
-
-2. Ordinanza del 17 ottobre 200189 sull’autorizzazione dei medicamenti
-Art. 35 cpv. 2 e 3
-…
-
-3. Ordinanza del 26 novembre 200390 sul bestiame da macello
-Titolo prima dell’art. 25a
-…
-Art. 25a
-…
-88
-89
-90
-
-[RU 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 all. n. 1 2063,
-2006 1427 5217 all. n. 2. RU 2008 2985 all. 6 n. I]
-RS 812.212.1. La modifica qui appresso é inserita nell’O menzionata.
-RS 916.341. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 27
 
 916.443.10
 
-4. Ordinanza del 27 giugno 199591 sulle epizoozie
-Art. 303
-…
+Agricoltura
 
-91
+Allegato 3
+(art. 51)
+
+Modifica del diritto vigente
+Le seguenti ordinanze sono modificate come segue:
+...96
+
+96
 
 28
 
-RS 916.401. La modifica qui appresso é inserita nell’O menzionata.
-
-Agricoltura
+Le mod. possono essere consultate alla RU 2007 1847.
