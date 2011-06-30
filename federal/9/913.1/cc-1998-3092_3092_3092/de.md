@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092"
 title: "Verordnung vom 7. Dezember 1998 über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV)"
 short: "SVV"
 lang: "de"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3092_3092_3092-20080901-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3092_3092_3092-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in der Landwirtschaft
 913.1
 
 (Strukturverbesserungsverordnung, SVV)
-vom 7. Dezember 1998 (Stand am 1. September 2008)
+vom 7. Dezember 1998 (Stand am 1. Juli 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 89 Absatz 2, 93 Absatz 4, 95 Absatz 2, 96 Absatz 3, 97
@@ -44,11 +44,12 @@ Begriff
 einzelbetriebliche Massnahmen gelten Strukturverbesserungen für einen
 Betrieb, eine Betriebsgemeinschaft, eine Betriebszweiggemeinschaft oder ähnliche
 Gemeinschaften, für den produzierenden Gartenbau und für gewerbliche Kleinbetriebe. Nicht als einzelbetriebliche Massnahmen gelten Strukturverbesserungen für
-Sömmerungsbetriebe mit mehr als 50 Normalstössen.
+Sömmerungsbetriebe mit 50 oder mehr Normalstössen.
 
-2 Für den produzierenden Gartenbau sind die Artikel 3–9 und für gewerbliche Klein-
+2 Für Pilz-, Sprossen- und ähnliche Produktionsbetriebe des Pflanzenbaus und den
 
-betriebe ist Artikel 9 sinngemäss anwendbar.
+produzierenden Gartenbau sind die Artikel 3–9 und für gewerbliche Kleinbetriebe ist
+Artikel 9 sinngemäss anwendbar.
 
 AS 1998 3092
 1
@@ -57,8 +58,8 @@ SR 910.1
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6187).
 3
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
 
 1
 
@@ -76,7 +77,7 @@ für mindestens 1,25 Standardarbeitskräfte (SAK) besteht.5
 1bis Für Massnahmen und Einrichtungen der Diversifizierung nach Artikel 44
 Absatz 1 Buchstabe d gilt der minimale Arbeitsbedarf für landwirtschaftliche
 Gewerbe nach den Artikeln 5 und 7 des Bundesgesetzes vom 4. Oktober 19916 über
-das bäuerliche Bodenrecht.7
+das bäuerliche Bodenrecht (BGBB).7
 1ter Für
 
 eine Unterstützung von neuen Ökonomiegebäuden oder gleichwertigen
@@ -205,8 +206,7 @@ Voraussetzungen übernommen haben oder übernehmen:
 
 a.
 
-innerhalb der Familie nach den Bestimmungen des Bundesgesetzes vom
-4. Oktober 199118 über das bäuerliche Bodenrecht;
+innerhalb der Familie nach den Bestimmungen des BGBB18;
 
 b.
 
@@ -254,9 +254,9 @@ Art. 720
 
 Einkommen und Vermögen
 
-1 Übersteigt das massgebliche Einkommen des Gesuchstellers oder der Gesuchstelle-
+1 Übersteigt das massgebliche Einkommen des Gesuchstellers oder der Gesuchstel-
 
-rin 120 000 Franken, so wird keine Investitionshilfe gewährt.
+lerin 120 000 Franken, so wird keine Investitionshilfe gewährt.
 2 Übersteigt das massgebliche Einkommen 80 000 Franken, so wird die Investi-
 
 tionshilfe pro 5000 Franken Mehreinkommen um 10 Prozent gekürzt. Beträge unter
@@ -432,10 +432,9 @@ d.
 
 Die Finanzierbarkeit und die Tragbarkeit der vorgesehenen Investition müssen vor der Gewährung der Investitionshilfen ausgewiesen sein.
 
-2 Der gewerbliche Kleinbetrieb muss für die landwirtschaftlichen Rohstoffe mindes-
+2 Der gewerbliche Kleinbetrieb muss für die landwirtschaftlichen Rohstoffe min-
 
-tens den gleichen Preis bezahlen wie für vergleichbare Produkte im Einzugsgebiet
-des Unternehmens.
+destens den gleichen Preis bezahlen wie für vergleichbare Produkte im Einzugsgebiet des Unternehmens.
 3 Die Wirtschaftlichkeit des Unternehmens ist im Rahmen eines Businessplanes zu
 
 belegen.
@@ -633,9 +632,9 @@ c.43
 wenn der Bewirtschafter oder die Bewirtschafterin nach der Investition die
 allgemeinen Bestimmungen des 1. Titels der DZV nicht erfüllt.
 
-3 Die Ausschlussgründe nach Absatz 2 gelten nicht für Betriebe des produzierenden
+3 Die Ausschlussgründe nach Absatz 2 gelten nicht für Betriebe nach Artikel 2
 
-Gartenbaus und gewerbliche Kleinbetriebe.44
+Absatz 2.44
 Art. 1345
 
 Keine Konkurrenzierung von Unternehmen
@@ -643,8 +642,7 @@ Keine Konkurrenzierung von Unternehmen
 1 An Massnahmen nach den Artikeln 93 Absatz 1 Buchstaben c und d, 94 Absatz 2
 
 Buchstabe c, 105 Absatz 1 Buchstabe c, 106 Absatz 1 Buchstabe c und 2 Buchstabe
-d, 107 Absatz 1 Buchstaben b–d und 107a LwG werden Investitionshilfen nur
-gewährt, wenn im Einzugsgebiet keine bestehenden Unternehmen die vorgesehene
+d, 107 Absatz 1 Buchstaben b–d und 107a LwG werden Investitionshilfen nur gewährt, wenn im Einzugsgebiet keine bestehenden Unternehmen die vorgesehene
 Aufgabe gleichwertig erfüllen oder eine gleichwertige Dienstleistung erbringen.46
 2 Der Kanton publiziert Gesuche
 
@@ -666,8 +664,8 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 SR 910.13
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5369).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Fassung gemäss
+Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6187).
 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
@@ -786,27 +784,17 @@ c.
 
 Kosten für vermessungstechnische und planerische Arbeiten bei Landumlegungen inklusive Verpflockung und Vermarkung, soweit diese den Minimalanforderungen des Bundes entsprechen und für die Erkennung und Bewirtschaftung der neuen Parzellen notwendig sind;
 
-d.
-
-Kosten für den Landerwerb im Zusammenhang mit dem naturnahen Rückbau von Kleingewässern nach Artikel 14 Buchstabe g und bei umfassenden
-gemeinschaftlichen Massnahmen für die Schaffung ökologischer Vernetzungen, wobei ein Erwerbspreis bis maximal zum achtfachen Ertragswert
-berücksichtigt wird;
-
-e.
-
-Kosten für die Nachführung der amtlichen Vermessung im Zusammenhang
-mit Massnahmen nach Artikel 14 Buchstaben b–g;
-
+d.56 Kosten für den Landerwerb im Zusammenhang mit dem naturnahen Rückbau von Kleingewässern nach Artikel 14 Absatz 1 Buchstabe g und bei
+umfassenden gemeinschaftlichen Massnahmen für die Schaffung ökologischer Vernetzungen, wobei ein Erwerbspreis bis maximal zum achtfachen
+Ertragswert berücksichtigt wird;
+e.57 Kosten für die Nachführung der amtlichen Vermessung im Zusammenhang
+mit Massnahmen nach Artikel 14 Absatz 1 Buchstaben b–g;
 f.
 
 Gebühren aufgrund von Bundesgesetzen;
 
-g.56 eine einmalige Entschädigung bis maximal 800 Franken pro Hektar an Verpächter und Verpächterinnen für das Recht zur Weitergabe des Pachtlandes
+g.58 eine einmalige Entschädigung bis maximal 800 Franken pro Hektar an Verpächter und Verpächterinnen für das Recht zur Weitergabe des Pachtlandes
 durch eine Pachtlandorganisation, sofern das Pachtland 18 Jahre zur Verfügung gestellt wird.
-2 Die Kosten nach Absatz 1 Buchstaben a–c werden in einem Submissionsverfahren
-
-nach kantonalem Recht ermittelt. Das wirtschaftlich günstigste Angebot ist die
-Grundlage für die Festlegung der beitragsberechtigten Kosten.57
 
 52
 53
@@ -814,6 +802,7 @@ Grundlage für die Festlegung der beitragsberechtigten Kosten.57
 55
 56
 57
+58
 
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5369).
@@ -823,9 +812,11 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6187).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6187).
 
 11
@@ -834,7 +825,11 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 
 Landwirtschaft
 
-3 Nicht beitragsberechtigt sind insbesondere:58
+2 Die Kosten nach Absatz 1 Buchstaben a–c werden in einem Submissionsverfahren
+
+nach kantonalem Recht ermittelt. Das wirtschaftlich günstigste Angebot ist die
+Grundlage für die Festlegung der beitragsberechtigten Kosten.59
+3 Nicht beitragsberechtigt sind insbesondere:60
 
 a.
 
@@ -849,11 +844,8 @@ c.
 
 Entschädigungen für Durchleitungs- und Quellrechte, Wegrechte und Ähnliches, soweit sie an Beteiligte ausgerichtet werden;
 
-d.
-
-Kosten von Inneninstallationen bei Wasser- und Elektrizitätsversorgungen
-nach Artikel 14 Absatz 2;
-
+d.61 Kosten von Inneninstallationen bei Wasser- und Elektrizitätsversorgungen
+nach Artikel 14 Absatz 1 Buchstabe i und 2;
 e.
 
 Aufwendungen für die Anschaffung von beweglichem Inventar;
@@ -875,9 +867,9 @@ landwirtschaftliches Interesse;
 
 b.
 
-weitere Interessen der Öffentlichkeit.59
+weitere Interessen der Öffentlichkeit.62
 
-Art. 15a60
+Art. 15a63
 
 Beitragsberechtigte Arbeiten für die periodische
 Wiederinstandstellung
@@ -886,9 +878,11 @@ Wiederinstandstellung
 
 Arbeiten beitragsberechtigt:
 
-58
 59
 60
+61
+62
+63
 
 12
 
@@ -903,20 +897,12 @@ b.
 Seilbahnen:
 die periodischen Revisionen;
 
-c.
-
-landwirtschaftliche Entwässerungen:
-die Reinigung und Instandstellung von Haupt- und Sammelleitungen, von
-Ableitungen, von Entwässerungsgräben und von Pumpwerken;
-
-d.
-
-Bewässerungsanlagen:
-die Revision und Instandstellung von Bauwerken und Anlagen und von
-Hauptgräben zur Wasserzufuhr;
-
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6187).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -925,6 +911,14 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 Strukturverbesserungsverordnung
 
 913.1
+
+c.64 landwirtschaftliche Entwässerungen:
+die Reinigung und Instandstellung von Entwässerungsleitungen, von Ableitungen und von Entwässerungsgräben;
+d.
+
+Bewässerungsanlagen:
+die Revision und Instandstellung von Bauwerken und Anlagen und von
+Hauptgräben zur Wasserzufuhr;
 
 e.
 
@@ -941,7 +935,7 @@ Treppen sowie der örtliche Wiederaufbau.
 
 Abgrenzung zur Wiederherstellung nach Artikel 14 Absatz 1 Buchstabe d und zum
 Ersatz nach Ablauf der Lebensdauer sowie die minimalen Wiederkehrperioden fest.
-Art. 15b61
+Art. 15b65
 
 Beitragsberechtigte Kosten für Projekte zur regionalen Entwicklung
 
@@ -961,21 +955,20 @@ b.
 
 weitere Interessen der Öffentlichkeit.
 
-Art. 1662
+Art. 1666
 
 Beitragssätze
 
-1 Für Bodenverbesserungen und Projekte zur regionalen Entwicklung gelten folgen-
+1 Für Bodenverbesserungen und Projekte zur regionalen Entwicklung gelten fol-
 
-de maximale Beitragssätze:
+gende maximale Beitragssätze:
 Prozent
 
 a.
 
-b.
-
-61
-62
+64
+65
+66
 
 für umfassende gemeinschaftliche Massnahmen nach Artikel 11
 Absatz 2 und für Projekte zur regionalen Entwicklung nach Artikel 11
@@ -988,16 +981,8 @@ Absatz 1 Buchstabe c:
 37
 40
 
-für übrige gemeinschaftliche Massnahmen nach Artikel 11 Absatz 1
-Buchstaben a und b:
-1. in der Talzone
-2. in der Hügelzone und in der Bergzone I
-3. in den Bergzonen II–IV und im Sömmerungsgebiet
-
-27
-30
-33
-
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6187).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
@@ -1011,7 +996,19 @@ Landwirtschaft
 
 Prozent
 
+b.
+
 c.
+
+für übrige gemeinschaftliche Massnahmen nach Artikel 11 Absatz 1
+Buchstaben a und b:
+1. in der Talzone
+2. in der Hügelzone und in der Bergzone I
+3. in den Bergzonen II–IV und im Sömmerungsgebiet
+
+27
+30
+33
 
 für einzelbetriebliche Massnahmen nach Artikel 2:
 1. in der Talzone
@@ -1029,8 +1026,8 @@ Die Pauschale bemisst sich nach dem Beitragssatz nach Absatz 1, den Zusatzbeitr�
 
 barung nach Artikel 28a pauschal festgelegt. Die Pauschale bemisst sich nach dem
 Beitragssatz nach Absatz 1 Buchstabe a, den Zusatzbeiträgen nach Artikel 17 sowie
-den beitragsberechtigten Kosten nach Artikel 15b.63
-Art. 16a64
+den beitragsberechtigten Kosten nach Artikel 15b.67
+Art. 16a68
 
 Beitragsberechtigte Kosten und Beitragssätze für die periodische
 Wiederinstandstellung
@@ -1038,39 +1035,22 @@ Wiederinstandstellung
 1 Für die periodische Wiederinstandstellung von Wegen (Art. 15a Abs. 1 Bst. a) und
 
 landwirtschaftlichen Entwässerungen (Art. 15a Abs. 1 Bst. c) sind im Maximum die
-folgenden Kosten beitragsberechtigt:
-a.65 für die Erneuerung der Fahrbahnabdeckung auf Kies- oder
+folgenden Kosten beitragsberechtigt:69
+a.70 für die Erneuerung der Fahrbahnabdeckung auf Kies- oder
 Belagswegen, einschliesslich der Instandstellung der
 Wegentwässerung, pro km Weg:
 1. bei geringen technischen Schwierigkeiten (Normalfall)
 2. bei mässigen technischen Schwierigkeiten
 3. bei grossen technischen Schwierigkeiten
-b.
+b.71 bei landwirtschaftlichen Entwässerungen für das Spülen
+von Entwässerungsleitungen oder die Instandstellung von
+Entwässerungsgräben, pro km:
 
-bei landwirtschaftlichen Entwässerungen für das Spülen
-von Haupt- und Sammelleitungen oder die Instandstellung
-von Entwässerungsgräben, pro km:
-
-Franken
-
-30 000
-45 000
-60 000
-
-5 000
-
-2 Für wesentliche Mehraufwendungen bei der Wiederinstandstellung von Kunstbau-
-
-ten und Sickerleitungen (Abs. 1 Bst. a) beziehungsweise Haupt- und Sammelleitungen sowie Pumpwerken (Abs. 1 Bst. b) können die beitragsberechtigten Kosten nach
-Absatz 1 um einen Viertel erhöht werden.66
-3 Das Bundesamt legt die Ansätze der beitragsberechtigten Kosten nach Absatz 1
-
-fest.
-
-63
-64
-65
-66
+67
+68
+69
+70
+71
 
 14
 
@@ -1078,23 +1058,39 @@ Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3651).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5369).
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+
+Franken
+
+30 000
+45 000
+60 000
+5 000
 
 Strukturverbesserungsverordnung
 
 913.1
 
+2 Für wesentliche Mehraufwendungen bei der Wiederinstandstellung von Kunstbau-
+
+ten und Wegentwässerungen (Abs. 1 Bst. a) beziehungsweise Entwässerungsleitungen (Abs. 1 Bst. b) können die beitragsberechtigten Kosten nach Absatz 1 um einen
+Viertel erhöht werden.72
+3 Das Bundesamt legt die Ansätze der beitragsberechtigten Kosten nach Absatz 1
+
+fest.
 4 Die pauschal ausgerichteten Beiträge für Arbeiten nach Absatz 1 bemessen sich
 
-nach Artikel 16 Absatz 1 Buchstabe b und Artikel 15 Absatz 4 Buchstabe a. Zusatzbeiträge nach Artikel 17 werden nicht gewährt.67
+nach Artikel 16 Absatz 1 Buchstabe b und Artikel 15 Absatz 4 Buchstabe a. Zusatzbeiträge nach Artikel 17 werden nicht gewährt.73
 5 Für die periodischen Wiederinstandstellungen nach Artikel 15a Absatz 1 Buch-
 
 staben b, d, e und f bemessen sich die baukostenabhängigen Beiträge nach den
-Artikeln 15 und 16. Zusatzbeiträge nach Artikel 17 werden nicht gewährt.68
-Art. 1769
+Artikeln 15 und 16. Zusatzbeiträge nach Artikel 17 werden nicht gewährt.74
+Art. 1775
 
 Zusatzbeiträge
 
@@ -1110,30 +1106,54 @@ b.
 
 Aufwertung von Kleingewässern in der Landwirtschaftszone;
 
-c.
-
-Massnahmen des Bodenschutzes;
-
+c.76 Massnahmen des Bodenschutzes oder zur Qualitätssicherung von Fruchtfolgeflächen;
 d.
 
 andere besondere ökologische Massnahmen;
 
-e.
+e.77
 
-Erhaltung kultureller Bauten und von Kulturlandschaften;
+Erhaltung kultureller Bauten oder von Kulturlandschaften;
 
 f.
 
 Umsetzung übergeordneter regionaler Ziele;
 
-g.
-
-Produktion von erneuerbarer Energie;
-
+g.78 Produktion von erneuerbarer Energie oder Einsatz ressourcenschonender
+Technologien;
 h.
+
+72
+73
+74
+75
+76
+77
+78
 
 Erhöhung der Wertschöpfung bei gemeinschaftlichen Massnahmen nach
 Artikel 11 Absatz 1 Buchstaben a und b sowie bei umfassenden gemeinschaftlichen Massnahmen nach Artikel 11 Absatz 2.
+
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+
+15
+
+913.1
+
+Landwirtschaft
 
 2 Die Beitragssätze nach Artikel 16 können für Wiederherstellungen und Sicherun-
 
@@ -1148,24 +1168,7 @@ Anforderungen des Landschaftsschutzes, um bis zu 4 Prozentpunkte erhöht werden.
 mal 40 Prozent, im Berggebiet und im Sömmerungsgebiet insgesamt maximal
 50 Prozent betragen. Vorbehalten bleiben Zusatzbeiträge nach Artikel 95 Absatz 3
 LwG.
-
-67
-68
-69
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-
-15
-
-913.1
 Art. 18
-
-Landwirtschaft
 
 Landwirtschaftliche Gebäude
 
@@ -1187,9 +1190,8 @@ baulichen Massnahme;
 
 2 Beiträge werden im Berggebiet und im Sömmerungsgebiet gewährt für gemein-
 
-schaftliche Bauten und Einrichtungen für die Verarbeitung, Lagerung und Vermarktung regionaler landwirtschaftlicher Erzeugnisse, wie milchwirtschaftliche Anlagen,
-Gebäude zur Vermarktung von Nutz- und Schlachttieren, Trocknungsanlagen oder
-Kühl- und Lagerräume.70
+schaftliche Bauten und Einrichtungen für die Verarbeitung, Lagerung und Vermarktung regionaler landwirtschaftlicher Erzeugnisse, wie milchwirtschaftliche
+Anlagen, Gebäude zur Vermarktung von Nutz- und Schlachttieren, Trocknungsanlagen oder Kühl- und Lagerräume.79
 Art. 19
 
 Höhe der Beiträge für landwirtschaftliche Gebäude
@@ -1202,6 +1204,17 @@ Einheit festgelegt.
 
 15 000 Franken pro Fall und einer Pauschale je Grossvieheinheit (GVE). Sie beträgt
 bei:
+
+79
+
+16
+
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5369).
+
+913.1
+
+Strukturverbesserungsverordnung
 
 a.
 
@@ -1232,31 +1245,16 @@ Alpgebäuden
 
 2600
 
-keine Begrenzung.71
+keine Begrenzung.80
 
 3 Für Ökonomiegebäude nach Absatz 2 Buchstabe a, welche die Anforderungen für
 
 besonders tierfreundliche Stallhaltungssysteme nach Artikel 60 der DZV erfüllen,
-
-70
-71
-
-16
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-
-Strukturverbesserungsverordnung
-
-913.1
-
 wird zusätzlich zur Grundpauschale nach Absatz 2 für das Element Stall ein
-Zuschlag von 20 Prozent der Pauschale je GVE gewährt.72
+Zuschlag von 20 Prozent der Pauschale je GVE gewährt.81
 4 Die Abstufung der Beiträge pro Element, Gebäudeteil oder Einheit werden vom
 
-Bundesamt in einer Verordnung festgesetzt.73
+Bundesamt in einer Verordnung festgesetzt.82
 5 Bei Umbauten oder der Weiterverwendung bestehender Bausubstanz werden die
 
 pauschalen Beiträge angemessen reduziert.
@@ -1276,16 +1274,40 @@ b.
 
 in den Bergzonen II–IV und im Sömmerungsgebiet
 
-50.74
+50.83
 
 7 Der Beitrag für gemeinschaftliche Bauten und Einrichtungen für die Verarbeitung,
 
 Lagerung und Vermarktung regionaler landwirtschaftlicher Produkte wird bei einem
 Beitragssatz von 22 Prozent anhand der beitragsberechtigten Kosten ermittelt. Der
 Beitrag kann auch als Pauschale je Einheit, wie kg verarbeiteter Milch, festgelegt
-werden.75
-Art. 19a-19c76
-Art. 19d77
+werden.84
+
+80
+81
+82
+83
+84
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5369).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+
+17
+
+913.1
+
+Landwirtschaft
+
+Art. 19a-19c85
+Art. 19d86
 
 Gewerbliche Kleinbetriebe
 
@@ -1295,39 +1317,13 @@ gen für die Verarbeitung, Lagerung und Vermarktung regionaler landwirtschaftlic
 2 Die Höhe der Beiträge richtet sich nach Artikel 19 Absatz 7.
 3 Der Beitrag je Unternehmen beträgt höchstens 300 000 Franken.
 
-72
-73
-74
-75
-76
-77
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 8. Nov. 2006 (AS 2006 4839). Aufgehoben durch
-Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-
-17
-
-913.1
-
-Landwirtschaft
-
-Art. 2078
+Art. 2087
 
 Kantonale Leistung
 
-1 Die Gewährung eines Beitrages setzt eine kantonale Finanzhilfe voraus. Die mini-
+1 Die Gewährung eines Beitrags setzt einen Kantonsbeitrag in Form einer nichtrück-
 
-male kantonale Finanzhilfe beträgt:
+zahlbaren Geldleistung voraus. Der minimale Kantonsbeitrag beträgt:88
 a.
 
 80 Prozent des Beitrages bei umfassenden gemeinschaftlichen Massnahmen
@@ -1341,28 +1337,55 @@ nach Artikel 11 Absatz 1 Buchstaben a und b sowie Artikel 18 Absatz 2;
 
 c.
 
-100 Prozent des Beitrages bei einzelbetrieblichen Massnahmen nach Artikel 2.79
+100 Prozent des Beitrages bei einzelbetrieblichen Massnahmen nach Artikel 2.89
 
-1bis Keine kantonale Finanzhilfe ist erforderlich für Beiträge nach den Artikeln 17
-und 19 Absatz 6.80
-2 An die kantonale Finanzleistung angerechnet werden können:
+1bis Kein Kantonsbeitrag ist erforderlich für Beiträge nach den Artikeln 17 und 19
+Absatz 6.90
+2 An den Kantonsbeitrag angerechnet werden können:
 
 a.
 
-Leistungen von öffentlich-rechtlichen Gebietskörperschaften, die nicht
-unmittelbar am Unternehmen beteiligt sind;
+Beiträge von öffentlich-rechtlichen Gebietskörperschaften, die nicht unmittelbar am Unternehmen beteiligt sind;
 
 b.
 
-Beiträge von Gemeinden, welche diese aufgrund kantonalrechtlicher
-Bestimmungen als Anteil am Kantonsbeitrag obligatorisch zu leisten haben.
+Beiträge von Gemeinden, welche diese aufgrund kantonal-rechtlicher Bestimmungen als Anteil am Kantonsbeitrag obligatorisch zu leisten haben.91
 
-3 Für
+3 Für Bodenverbesserungen zur Behebung von besonders schwerer Folgen von aus-
 
-Bodenverbesserungen zur Behebung von besonders schwerer Folgen von
-ausserordentlichen Naturereignissen sowie für Massnahmen nach Artikel 14
-Absatz 1 Buchstabe h kann das Bundesamt die kantonale Mindestleistung nach
-Absatz 1 im Einzelfall herabsetzen.
+serordentlichen Naturereignissen sowie für Massnahmen nach Artikel 14 Absatz 1
+
+85
+86
+87
+88
+89
+90
+91
+
+18
+
+Eingefügt durch Ziff. I der V vom 8. Nov. 2006 (AS 2006 4839). Aufgehoben durch
+Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6187).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5369).
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Fassung gemäss
+Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+
+Strukturverbesserungsverordnung
+
+913.1
+
+Buchstabe h kann das Bundesamt die kantonale Mindestleistung nach Absatz 1 im
+Einzelfall herabsetzen.
 
 2. Abschnitt: Gesuche, Projektgenehmigung, Zahlungen
 Art. 21
@@ -1374,31 +1397,13 @@ Gesuche
 3 Sind nach Ansicht des Kantons die Voraussetzungen für die Gewährung eines
 
 Beitrages erfüllt, so reicht er dem Bundesamt ein entsprechendes Beitragsgesuch ein.
+Art. 2292
 
-78
-79
-80
+Kombinierte Unterstützung von Gebäuden
 
-18
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-
-Strukturverbesserungsverordnung
-
-Art. 22
-
-913.1
-
-Koordination zwischen Beiträgen und Investitionskrediten
-
-Werden für das gleiche landwirtschaftliche Gebäude sowohl Beiträge als auch Investitionskredite gewährt (kombinierte Unterstützung), so müssen dem Bundesamt das
-Beitragsgesuch und das Meldeblatt für den Investitionskredit (Art. 53) gleichzeitig
-eingereicht werden.
+Werden für landwirtschaftliche Gebäude oder für Bauten und Einrichtungen gewerblicher Kleinbetriebe sowohl Beiträge als auch Investitionskredite gewährt
+(kombinierte Unterstützung), so müssen dem Bundesamt das Beitragsgesuch und das
+Meldeblatt für den Investitionskredit (Art. 53) gleichzeitig eingereicht werden.
 Art. 23
 
 Stellungnahme des Bundesamtes
@@ -1422,7 +1427,7 @@ wenn ein Vorprojekt mit Kostenschätzung vorliegt;
 c.
 
 eines verbindlichen Mitberichtes nach Artikel 22 der Verordnung vom
-19. Oktober 198881 über die Umweltverträglichkeitsprüfung, wenn ein
+19. Oktober 198893 über die Umweltverträglichkeitsprüfung, wenn ein
 Umweltverträglichkeitsprüfungs-Verfahren durchgeführt wird.
 
 Art. 24
@@ -1430,8 +1435,25 @@ Art. 24
 Projekte ohne vorgängige Stellungnahme des Bundesamtes
 
 Eine Stellungnahme des Bundesamtes ist nicht erforderlich, wenn:
-a.82 der voraussichtliche Beitrag an das Projekt 100 000 Franken nicht übersteigt
+a.94 der voraussichtliche Beitrag an das Projekt 100 000 Franken nicht übersteigt
 oder bei kombinierter Unterstützung der Beitrag und der Investitionskredit
+
+92
+93
+94
+
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+SR 814.011
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5369).
+
+19
+
+913.1
+
+Landwirtschaft
+
 (einschliesslich Saldo früherer Investitionskredite und Betriebshilfedarlehen)
 zusammen nicht mehr als 300 000 Franken ausmachen;
 b.
@@ -1451,27 +1473,11 @@ der Zuschlag nach Artikel 19 Absatz 6 unter 15 Prozent des pauschalen Beitrages 
 
 Art. 25
 
-Unterlagen für ein Beitragsgesuch83
+Unterlagen für ein Beitragsgesuch95
 
 1 Der Kanton hat im Beitragsgesuch über die Umstände Auskunft zu geben, die für
 
 die Beitragsfestsetzung wesentlich sind.
-81
-82
-83
-
-SR 814.011
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4839).
-
-19
-
-913.1
-
-Landwirtschaft
-
 2 Das Beitragsgesuch muss die folgenden Unterlagen enthalten:
 
 a.
@@ -1479,7 +1485,7 @@ a.
 rechtskräftige Verfügungen über die Genehmigung des Projektes und über
 die Finanzhilfe des Kantons;
 
-b.84 Nachweis der Publikation im kantonalen Amtsblatt nach Artikel 97 LwG;
+b.96 Nachweis der Publikation im kantonalen Amtsblatt nach Artikel 97 LwG;
 c.
 
 Verfügungen über die Finanzhilfen öffentlich-rechtlicher Gebietskörperschaften, soweit der Kanton deren Anrechnung an die kantonale Finanzhilfe
@@ -1496,20 +1502,42 @@ Bedingungen und Auflagen des Kantons.
 3 Das Bundesamt bezeichnet die technischen Unterlagen, die zusätzlich dem Bei-
 
 tragsgesuch beizulegen sind.
-Art. 25a85
+Art. 25a97
 
 Unterlagen für eine Vereinbarung
 
 1 Als Grundlage für eine Vereinbarung nach Artikel 28a hat der Kanton folgende
 
 Unterlagen bereitzustellen:
+
+95
+96
+97
+98
+
+20
+
 a.
 
 Genehmigung des Projekts durch die zuständige kantonale Behörde;
 
-b.86 Nachweis der Publikation im kantonalen Amtsblatt nach Artikel 97 LwG;
+b.98
+
+Nachweis der Publikation im kantonalen Amtsblatt nach Artikel 97 LwG;
 falls bei der Unterzeichnung der Vereinbarung der Nachweis noch nicht
 erbracht werden kann, ist die Publikation in der Vereinbarung zu regeln;
+
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4839).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3651).
+Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4839).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3651).
+
+Strukturverbesserungsverordnung
+
 c.
 
 Bedingungen und Auflagen des Kantons;
@@ -1518,7 +1546,12 @@ d.
 
 technische Unterlagen;
 
-e.87 Meldeblatt für den Investitionskredit (Art. 53).
+e.
+
+…99
+
+913.1
+
 2 Bei Projekten zur regionalen Entwicklung nach Artikel 11a sind zusätzlich zu den
 
 Unterlagen nach Absatz 1 das Wertschöpfungspotenzial, die öffentlichen Anliegen,
@@ -1530,33 +1563,12 @@ Projektprüfung durch das Bundesamt
 Das Bundesamt überprüft die Konformität des Projektes mit dem Bundesrecht, die
 Berücksichtigung der Auflagen und Bedingungen der Stellungnahme und überwacht
 die landwirtschaftliche und technisch-konzeptionelle Zweckmässigkeit.
-84
-85
-86
-87
-
-20
-
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3651).
-Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4839).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3651).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-
-Strukturverbesserungsverordnung
-
-Art. 2788
-
-913.1
+Art. 27100
 
 Beitragszusicherung
 
-Das Bundesamt sichert den Beitrag in Form einer Verfügung oder einer Vereinbarung dem Kanton zu. Bei kombinierten Unterstützungen genehmigt es gleichzeitig
-den Investitionskredit.
-Art. 27a89
+Das Bundesamt sichert den Beitrag in Form einer Verfügung oder einer Vereinbarung dem Kanton zu. Bei einer kombinierten Unterstützung nach Artikel 22 genehmigt es gleichzeitig den Investitionskredit.
+Art. 27a101
 
 Beitragsverfügung
 
@@ -1578,7 +1590,7 @@ auf Antrag des Kantons;
 
 b.
 
-…90
+…102
 
 c.
 
@@ -1587,26 +1599,36 @@ zu Projekten mit etappenweiser Ausführung.
 2 Es sichert darin die Beitragsleistung dem Grundsatz nach zu.
 3 Grundsatzverfügungen mit einem Beitrag von über 5 Millionen Franken werden im
 
-Einvernehmen mit der Eidgenössischen Finanzverwaltung erlassen.91
+Einvernehmen mit der Eidgenössischen Finanzverwaltung erlassen.103
+99
+
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Aufgehoben durch
+Ziff. I der V vom 25. Mai 2011, mit Wirkung seit 1. Juli 2011 (AS 2011 2385).
+100 Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+101 Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4839).
+102 Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 6187).
+
+21
+
+913.1
+
+Landwirtschaft
+
 4 Die Grundsatzverfügung stützt sich auf ein Vorprojekt mit Kostenschätzung und
 
 ein Ausführungsprogramm mit dem voraussichtlichen jährlichen Kreditbedarf.
-Art. 28a92
+Art. 28a104
 
 Vereinbarung
 
 1 Die Vereinbarung zwischen Bund, Kanton und gegebenenfalls Leistungserbringer
 
 wird in der Form eines öffentlich-rechtlichen Vertrags abgeschlossen. Sie hat die
-Realisierung eines oder mehrerer Projekte zum Inhalt.93
+Realisierung eines oder mehrerer Projekte zum Inhalt.105
 2 Sie regelt insbesondere:
-
-88
-89
-90
-91
-92
-93
 
 a.
 
@@ -1615,25 +1637,6 @@ die Zielsetzungen des Projekts;
 b.
 
 die Massnahmen zur Erreichung des Gesamtkonzepts;
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4839).
-Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4839).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3651).
-
-21
-
-913.1
-
-Landwirtschaft
 
 c.
 
@@ -1655,7 +1658,7 @@ g.
 
 die Auflagen und Bedingungen des Bundes;
 
-h.94 die Publikation im kantonalen Amtsblatt nach Artikel 97 LwG;
+h.106 die Publikation im kantonalen Amtsblatt nach Artikel 97 LwG;
 i.
 
 die Vorkehrungen bei Nichterreichung der Zielsetzungen;
@@ -1682,7 +1685,30 @@ Auszahlung an den Kanton
 gen verlangen. Der minimale Auszahlungsbetrag pro Teilzahlung beträgt 40 000
 Franken.
 2 Mit Teilzahlungen werden höchstens 80 Prozent des genehmigten Gesamtbeitrages
-ausbezahlt.95
+ausbezahlt.107
+103
+104
+105
+106
+107
+
+22
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4839).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3651).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3651).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+
+Strukturverbesserungsverordnung
+
+913.1
+
 3 Die
 
 Schlusszahlung erfolgt projektbezogen aufgrund eines Einzelantrages des
@@ -1696,25 +1722,7 @@ Baubeginn und Anschaffungen
 
 1 Mit dem Bau darf erst begonnen und Anschaffungen dürfen erst getätigt werden,
 
-wenn die Investitionshilfe rechtskräftig verfügt oder vereinbart ist und die zuständige kantonale Behörde die entsprechende Bewilligung erteilt hat.96
-
-94
-95
-96
-
-22
-
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3651).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3651).
-
-Strukturverbesserungsverordnung
-
-913.1
-
+wenn die Investitionshilfe rechtskräftig verfügt oder vereinbart ist und die zuständige kantonale Behörde die entsprechende Bewilligung erteilt hat.108
 2 Die zuständige kantonale Behörde kann einen vorzeitigen Baubeginn oder eine
 
 vorzeitige Anschaffung bewilligen, wenn das Abwarten der Rechtskraft der Verfügung mit schwerwiegenden Nachteilen verbunden wäre. Solche Bewilligungen
@@ -1722,7 +1730,7 @@ geben jedoch keinen Anspruch auf eine Investitionshilfe.
 3 Für Vorhaben, welche mit einem Investitionskredit über dem Grenzbetrag nach
 
 Artikel 55 Absatz 2 oder mit einem Beitrag unterstützt werden, darf die kantonale
-Behörde die Bewilligung zum vorzeitigen Baubeginn oder für vorzeitige Anschaffungen nur mit Zustimmung des Bundesamtes erteilen.97
+Behörde die Bewilligung zum vorzeitigen Baubeginn oder für vorzeitige Anschaffungen nur mit Zustimmung des Bundesamtes erteilen.109
 4 Bei vorzeitigem Baubeginn oder bei vorzeitigen Anschaffungen ohne vorgängige
 
 schriftliche Bewilligung wird keine Investitionshilfe gewährt.
@@ -1750,27 +1758,12 @@ Koordinations- oder Mitwirkungspflicht auf Bundesebene unterliegen.
 migten Voranschlages betragen, bedürfen der Genehmigung durch das Bundesamt,
 sofern dafür um einen Beitrag nachgesucht wird.
 
-4. Abschnitt: Sicherung der Werke
-Art. 3398
+108
 
-Aufsicht
-
-1 Die Kantone orientieren das Bundesamt auf dessen Verlangen über ihre Vorschrif-
-
-ten und ihre Organisation für die Kontrolle des Verbotes der Zweckentfremdung und
-der Zerstückelung (Art. 102 LwG) sowie der Überwachung des Unterhaltes und der
-Bewirtschaftung (Art. 103 LwG).
-2 Sie erstatten dem Bundesamt auf dessen Verlangen Bericht über die Zahl der
-
-Kontrollen, deren Ergebnisse und allfällige Anordnungen und Massnahmen.
-
-97
-98
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3651).
+109 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5369).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
 
 23
 
@@ -1778,7 +1771,19 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 
 Landwirtschaft
 
-Art. 3499
+4. Abschnitt: Sicherung der Werke
+Art. 33110
+
+Aufsicht
+
+1 Die
+
+Kantone orientieren das Bundesamt auf dessen Verlangen über ihre Vorschriften und ihre Organisation für die Kontrolle des Verbotes der Zweckentfremdung und der Zerstückelung (Art. 102 LwG) sowie der Überwachung des Unterhaltes und der Bewirtschaftung (Art. 103 LwG).
+
+2 Sie erstatten dem Bundesamt auf dessen Verlangen Bericht über die Zahl der
+
+Kontrollen, deren Ergebnisse und allfällige Anordnungen und Massnahmen.
+Art. 34111
 
 Oberaufsicht
 
@@ -1822,15 +1827,25 @@ das Zerstückelungsverbot ab dem Erwerb des Eigentums an den neuen Grundstücken
 5 Das Verbot der Zweckentfremdung und die Rückerstattungspflicht enden 20 Jahre
 
 nach der Schlusszahlung des Bundes.
+110
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+111 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5369).
+
+24
+
+Strukturverbesserungsverordnung
+
 Art. 36
+
+913.1
 
 Ausnahmen vom Verbot der Zweckentfremdung
 und der Zerstückelung
 
 Als wichtige Gründe für die Bewilligung von Zweckentfremdungen und Zerstückelungen gelten insbesondere:
-
-99
-
 a.
 
 rechtskräftige Einzonungen in Bauzonen, Schutzzonen oder andere nichtlandwirtschaftliche Nutzungszonen;
@@ -1838,17 +1853,7 @@ rechtskräftige Einzonungen in Bauzonen, Schutzzonen oder andere nichtlandwirtsc
 b.
 
 rechtskräftige Baubewilligungen nach Artikel 24 des Bundesgesetzes vom
-22. Juni 1979100 über die Raumplanung;
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-100 SR 700
-
-24
-
-Strukturverbesserungsverordnung
-
-913.1
+22. Juni 1979112 über die Raumplanung;
 
 c.
 
@@ -1857,8 +1862,9 @@ und Anlagen, welche durch Feuer oder Naturereignisse zerstört worden sind;
 
 d.
 
-der Bedarf für Bauten des Bundes, für Bundesbahnen oder für Nationalstrassen.
+der Bedarf für Bauten des Bundes, für Bundesbahnen oder für Nationalstrassen;
 
+e.113 agrarpolitisch erwünschte Produktionsumstellungen, sofern die Schlusszahlung mindestens 10 Jahre zurückliegt.
 Art. 37
 
 Rückerstattung von Beiträgen aufgrund von Zweckentfremdungen
@@ -1871,8 +1877,8 @@ scheidet er gleichzeitig über die Rückerstattung der geleisteten Beiträge.
 
 dem Bundesamt nur zu eröffnen, wenn auf eine Rückerstattung ganz oder teilweise
 verzichtet wird.
-2bis Der Kanton kann auf geringfügige Rückerstattungen von weniger als 500 Franken im Einzelfall sowie auf Rückerstattungen von Beiträgen gemäss Artikel 14
-Absatz 3 verzichten.101
+2bis Der Kanton kann auf geringfügige Rückerstattungen von weniger als 1000 Franken im Einzelfall sowie auf Rückerstattungen von Beiträgen gemäss Artikel 14
+Absatz 3 verzichten.114
 3 Erteilt der Kanton eine Bewilligung gestützt auf Artikel 36 Buchstabe d, so sind
 
 die Beiträge nicht zurückzuerstatten.
@@ -1891,7 +1897,24 @@ das Mass der nichtlandwirtschaftlichen Nutzung; und
 
 c.
 
-das Verhältnis der tatsächlichen zur bestimmungsgemässen Verwendungsdauer (Art. 29 Abs. 1 des Subventionsgesetzes vom 5. Okt. 1990102).
+das Verhältnis der tatsächlichen zur bestimmungsgemässen Verwendungsdauer (Art. 29 Abs. 1 des Subventionsgesetzes vom 5. Okt. 1990115).
+
+112
+113
+
+SR 700
+Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+114 Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5369). Fassung gemäss Ziff. I
+der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+115 SR 616.1
+
+25
+
+913.1
+
+Landwirtschaft
 
 6 Die bestimmungsgemässe Verwendungsdauer beträgt:
 
@@ -1912,30 +1935,19 @@ Anlagen wie Seilbahnen
 
 20 Jahre
 
+d.116 für Einrichtungen, Maschinen und Fahrzeuge
 Art. 38
 
 40 Jahre
+
+10 Jahre
 
 Unterhalts- und Bewirtschaftungspflicht
 
 1 Ökologische Ausgleichsflächen, welche im Rahmen einer umfassenden gemein-
 
 schaftlichen Massnahme ausgeschieden wurden, sind nach dem 3. Titel 1. Kapitel
-der DZV103 zu bewirtschaften.
-
-101
-
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-102 SR 616.1
-103 SR 910.13
-
-25
-
-913.1
-
-Landwirtschaft
-
+der DZV117 zu bewirtschaften.
 2 Die Pflege von Biotopen richtet sich nach den für das betreffende Objekt geltenden
 
 Schutzbestimmungen. Wo solche fehlen, erlässt der Kanton die nötigen Anordnungen.
@@ -1952,6 +1964,8 @@ Art. 39
 Rückerstattung aus andern Gründen
 
 1 Beiträge sind insbesondere auch zurückzuerstatten:
+
+116
 
 a.
 
@@ -1971,34 +1985,30 @@ d.
 
 wenn nachträglich Änderungen vorgenommen werden, die den Voraussetzungen der Bundesunterstützung zuwiderlaufen oder wenn durch irgendwelche Massnahmen der Werk- oder Grundeigentümer die Wirkung der unterstützten Verbesserung wesentlich geschmälert wird;
 
-e.104 bei gewinnbringender Veräusserung, wobei der Gewinn nach den Artikeln 31 Absatz 1, 32 und 33 des Bundesgesetzes vom 4. Oktober 1991105
-über das bäuerliche Bodenrecht berechnet wird; das Bundesamt legt die
-Anrechnungswerte fest.
-2 Der zurückzuerstattende Beitrag wird bemessen:
-
-104
-
-a.
-
-in den Fällen von Absatz 1 Buchstaben a–d nach den Artikeln 28 und 30 des
-Subventionsgesetzes vom 5. Oktober 1990106;
-
-b.
-
-im Fall von Absatz 1 Buchstabe e nach Artikel 37 Absatz 5.
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-105 SR 211.412.11
-106 SR 616.1
+Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+117 SR 910.13
 
 26
 
 Strukturverbesserungsverordnung
 
-Art. 40
-
 913.1
+
+e.118 bei gewinnbringender Veräusserung, wobei der Gewinn nach den Artikeln 31 Absatz 1, 32 und 33 des BGBB119 berechnet wird; das Bundesamt
+legt die Anrechnungswerte fest.
+2 Der zurückzuerstattende Beitrag wird bemessen:
+
+a.
+
+in den Fällen von Absatz 1 Buchstaben a–d nach den Artikeln 28 und 30 des
+Subventionsgesetzes vom 5. Oktober 1990120;
+
+b.
+
+im Fall von Absatz 1 Buchstabe e nach Artikel 37 Absatz 5.
+
+Art. 40
 
 Veranlassung der Rückerstattung
 
@@ -2052,19 +2062,13 @@ c.
 
 bei nicht flächengebundenen Bodenverbesserungen (z.B. Wasser- und Elektrizitätsversorgung);
 
-d.107 bei periodischen Wiederinstandstellungen.
-2 An die Stelle der Grundbuchanmerkung tritt in den Fällen nach Absatz 1 Buchsta-
+d.121 bei periodischen Wiederinstandstellungen.
+118
 
-ben a–c eine Erklärung des Werkeigentümers, worin er sich zur Einhaltung des
-Zweckentfremdungsverbotes, der Bewirtschaftungs- und Unterhaltspflicht, der
-Rückerstattungspflicht sowie allfälliger weiterer Bedingungen und Auflagen verpflichtet.108
-
-107
-
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5369).
-108 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
+119 SR 211.412.11
+120 SR 616.1
 
 27
 
@@ -2072,10 +2076,15 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 
 Landwirtschaft
 
+2 An die Stelle der Grundbuchanmerkung tritt in den Fällen nach Absatz 1 Buchsta-
+
+ben a–c eine Erklärung des Werkeigentümers, worin er sich zur Einhaltung des
+Zweckentfremdungsverbotes, der Bewirtschaftungs- und Unterhaltspflicht, der
+Rückerstattungspflicht sowie allfälliger weiterer Bedingungen und Auflagen verpflichtet.122
 3 Der Nachweis der Grundbuchanmerkung oder die Erklärung sind dem Bundesamt
 
 spätestens mit dem Gesuch für die Schlusszahlung einzureichen, bei etappenweise
-subventionierten Unternehmen mit dem ersten Schlusszahlungsgesuch einer Etappe.109
+subventionierten Unternehmen mit dem ersten Schlusszahlungsgesuch einer Etappe.123
 4 Der Kanton meldet dem zuständigen Grundbuchamt das Datum, an dem das Ver-
 
 bot der Zweckentfremdung und die Rückerstattungspflicht enden. Das Grundbuchamt trägt dieses Datum in der Anmerkung nach.
@@ -2095,29 +2104,27 @@ Starthilfe
 
 1 Die Starthilfe wird bis zur Vollendung des 35. Altersjahres gewährt. Artikel 4
 
-Absatz 2 ist nicht anwendbar.110
+Absatz 2 ist nicht anwendbar.124
 2 Die Starthilfe ist für Massnahmen zu verwenden, die in direktem Zusammenhang
 
 mit dem bäuerlichen Betrieb stehen.
-3 Die Starthilfe wird Betrieben mit einem Arbeitsbedarf ab 1,25 SAK gewährt.111
+3 Die Starthilfe wird Betrieben mit einem Arbeitsbedarf ab 1,25 SAK gewährt.125
 3bis In Gebieten nach Artikel 3a kann eine Starthilfe bereits ab 0,75 SAK gewährt
-werden.112
-4 Der Investitionskredit für die Starthilfe beträgt für Betriebe ab einem Arbeitsbedarf
+werden.126
 
-von 5,0 SAK maximal 260 000 Franken.113
-5 Das Bundesamt legt die Höhe der Starthilfe innerhalb der Bandbreite nach den
-
-Absätzen 3–4 fest.114
-
-109
-110
-111
-112
-113
-114
+121
+122
+123
+124
+125
+126
 
 28
 
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5369).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5369).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5369).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
@@ -2126,20 +2133,23 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6187).
 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
 
 Strukturverbesserungsverordnung
 
 913.1
 
-6 Im Haupterwerb tätige Fischer und Fischerinnen oder Fischzüchter und Fisch-
+4 Der Investitionskredit für die Starthilfe beträgt für Betriebe ab einem Arbeitsbedarf
 
-züchterinnen erhalten eine einmalige Starthilfe von 50 000 Franken, wenn sie einen
-Betrieb in Pacht oder Eigentum übernehmen.115
-Art. 44116
+von 5,0 SAK maximal 260 000 Franken.127
+5 Das Bundesamt legt die Höhe der Starthilfe innerhalb der Bandbreite nach den
+
+Absätzen 3–4 fest.128
+6 Im Haupterwerb tätige Fischer, Fischerinnen, Fischzüchter und Fischzüchterinnen
+
+erhalten eine einmalige Starthilfe von 110 000 Franken, wenn sie einen Betrieb in
+Pacht oder Eigentum führen. Sie müssen die Einhaltung der Bestimmungen der
+Tierschutzverordnung vom 23. April 2008129 nachweisen.130
+Art. 44131
 
 Bauliche Massnahmen
 
@@ -2183,6 +2193,12 @@ mindestens sechs Jahre selbst bewirtschaftet haben.
 
 3 Der produzierende Gartenbau erhält Investitionskredite für:
 
+127
+128
+129
+130
+131
+
 a.
 
 Gewächshäuser;
@@ -2195,26 +2211,14 @@ c.
 
 den Kauf von Bauten nach den Buchstaben a und b von Dritten, anstelle
 einer baulichen Massnahme;
-
-d.
-
-Massnahmen zur Verbesserung der Produktion von Spezialkulturen, ausgenommen Pflanzgut, Maschinen und mobile Einrichtungen.
-
-Art. 45
-
-Fischerei und Fischzucht
-
-1 Berufsfischerei und Fischzucht erhalten Investitionskredite für den Ausbau von
-
-Verarbeitungs- und Verkaufslokalen.
-2 Die Unterstützung ist auf Lokale beschränkt, die dem einheimischen Fischfang und
-
-der einheimischen Produktion dienen.
-115
-
-Eingefügt durch Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
-(AS 2000 382).
-116 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+SR 455.1
+Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 382). Fassung gemäss Ziff. I
+der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6187).
 
 29
@@ -2223,7 +2227,21 @@ Eingefügt durch Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
 
 Landwirtschaft
 
-Art. 45a117
+d.
+
+Massnahmen zur Verbesserung der Produktion von Spezialkulturen, ausgenommen Pflanzgut, Maschinen und mobile Einrichtungen.
+
+Art. 45132
+
+Fischerei und Fischzucht
+
+1 Im Haupterwerb tätige Fischer, Fischerinnen, Fischzüchter und Fischzüchterinnen
+
+erhalten Investitionskredite für bauliche Massnahmen und Einrichtungen zur tierschutzkonformen Produktion, zur Verarbeitung und zur Vermarktung.
+2 Die Unterstützung ist auf bauliche Massnahmen und Einrichtungen beschränkt, die
+
+dem einheimischen Fischfang und der inländischen Produktion dienen.
+Art. 45a133
 
 Gewerbliche Kleinbetriebe
 
@@ -2248,25 +2266,14 @@ a.
 Ökonomie- und Alpgebäude aufgrund eines anrechenbaren Raumprogramms
 pro Element, Gebäudeteil oder Einheit;
 
-b.118 Wohnhäuser nach Betriebsleiterwohnung und Altenteil, wobei für Betriebe
-mit einem Arbeitsbedarf unter 1,25 SAK in Gebieten nach Artikel 3a
-Absatz 1 die pauschalen Ansätze um 25 Prozent reduziert werden.
+b.134 Wohnhäuser nach Betriebsleiterwohnung und Altenteil, wobei für Betriebe
+mit einem Arbeitsbedarf unter 1,25 SAK in Gebieten nach Artikel 3a Absatz 1 die pauschalen Ansätze um 25 Prozent reduziert werden.
 2 Der maximale Investitionskredit bei Neubauten beträgt für:
 
-a.119 Ökonomiegebäude für Raufutter verzehrende Tiere je
+a.135 Ökonomiegebäude für Raufutter verzehrende Tiere je
 GVE:
 
-117
-118
-119
-120
-121
-
-30
-
-Franken
-
-1.
+132
 
 in der Talzone
 
@@ -2284,7 +2291,26 @@ in den Bergzonen II–IV
 
 6 000
 
-b.120 Ökonomiegebäude für Schweine und Geflügel je GVE
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+133 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+134 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+135 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+
+30
+
+Franken
+
+1.
+
+913.1
+
+Strukturverbesserungsverordnung
+
+b.136 Ökonomiegebäude für Schweine und Geflügel je GVE
 
 9 000
 
@@ -2298,33 +2324,18 @@ d.
 
 Wohnhäuser
 
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-
-200 000121
-
-913.1
-
-Strukturverbesserungsverordnung
+200 000137
 
 3 Sofern ein Gesuchsteller oder eine Gesuchstellerin freiwillig auf Beiträge nach
 
 Artikel 19 Absatz 2 Buchstaben a und b verzichtet, werden für Ökonomiegebäude
 die pauschalen Ansätze des Talgebietes und für Alpgebäude der zweifache Ansatz
-für Investitionskredite ausgerichtet.122
+für Investitionskredite ausgerichtet.138
 4 Für Ökonomiegebäude nach Absatz 2 Buchstaben a und b, welche die Anforderun-
 
-gen für besonders tierfreundliche Stallhaltungssysteme nach Artikel 60 DZV123
+gen für besonders tierfreundliche Stallhaltungssysteme nach Artikel 60 DZV139
 erfüllen, wird zusätzlich zur Pauschale nach Absatz 2 für das Element Stall ein
-Zuschlag von 20 Prozent gewährt.124
+Zuschlag von 20 Prozent gewährt.140
 5 Die Abstufungen der Investitionskredite pro Element, Gebäudeteil oder Einheit
 
 werden durch das Bundesamt in einer Verordnung festgesetzt.
@@ -2340,19 +2351,50 @@ deren Aufbereitung oder Veredelung;
 
 b.
 
-Massnahmen nach Artikel 44 Absatz 1 Buchstaben d–e, Absatz 2 Buchstabe b und Absatz 3 sowie Artikel 45.125
+Massnahmen nach Artikel 44 Absatz 1 Buchstaben d–e, Absatz 2 Buchstabe b und Absatz 3 sowie Artikel 45.141
 
-8 Bei baulichen Massnahmen und Einrichtungen zur Diversifizierung der Tätig-
-
-keit im landwirtschaftlichen und landwirtschaftsnahen Bereich beträgt die
-Pauschale höchstens 200 000 Franken.126
-Art. 47127
+8 Bei baulichen Massnahmen und Einrichtungen zur Diversifizierung der Tätigkeit
+im landwirtschaftlichen und landwirtschaftsnahen Bereich beträgt die Pauschale
+höchstens 200 000 Franken.142
+Art. 47143
 
 Maximaler und minimaler Investitionskredit
 
 1 Pro Betrieb darf die Summe der Investitionskredite, zusammen mit dem Saldo
 
 früherer Investitionskredite und Betriebshilfedarlehen, folgende Beträge nicht übersteigen:
+
+136
+137
+138
+139
+140
+141
+142
+143
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5369).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5369).
+SR 910.13
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5369).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5369).
+
+31
+
+913.1
+
+Landwirtschaft
+
 Franken
 
 a.
@@ -2365,40 +2407,11 @@ b.
 
 im Berggebiet und in der Hügelzone
 
-700 000128
+700 000144
 
 2 Der Kanton kann auf die Gewährung von Krediten unter 20 000 Franken verzich-
 
 ten.
-
-122
-123
-124
-125
-126
-127
-128
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-SR 910.13
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-
-31
-
-913.1
-
-Landwirtschaft
-
 Art. 48
 
 Rückzahlungsfristen
@@ -2413,7 +2426,7 @@ b.
 
 12–20 Jahre für den Kauf, Neu- und Umbau sowie die Sanierung von Wohnund Ökonomiegebäuden;
 
-c.129 8–15 Jahre für Ökonomiegebäude für Schweine und Geflügel sowie für
+c.145 8–15 Jahre für Ökonomiegebäude für Schweine und Geflügel sowie für
 pflanzenbauliche Produkte und deren Aufbereitung oder Veredelung und für
 Massnahmen nach Artikel 44 Absatz 1 Buchstaben d–e und Absatz 3 sowie
 Artikel 45;
@@ -2422,20 +2435,19 @@ d.
 unabhängig von den Fristen nach den Buchstaben a–c beträgt die minimale
 jährliche Rückzahlung 4000 Franken.
 
-2 Der
+2 Der Kanton kann die Rückzahlungen innerhalb der maximalen Fristen nach Ab-
 
-Kanton kann die Rückzahlungen innerhalb der maximalen Fristen nach
-Absatz 1 Buchstaben a–c:
+satz 1 Buchstaben a–c:
 a.
 
 um höchstens zwei Jahre aufschieben;
 
 b.
 
-für ein Jahr stunden, falls sich die wirtschaftlichen Verhältnisse des Kreditempfängers oder der Kreditempfängerin unverschuldet verschlechtern.130
+für ein Jahr stunden, falls sich die wirtschaftlichen Verhältnisse des Kreditempfängers oder der Kreditempfängerin unverschuldet verschlechtern.146
 
 2. Abschnitt: Investitionskredite für gemeinschaftliche Massnahmen
-Art. 49131
+Art. 49147
 
 Unterstützte Massnahmen
 
@@ -2445,12 +2457,33 @@ a.
 
 Bodenverbesserungen nach Artikel 11;
 
-b.
+b.148 gemeinschaftliche Bauten, Einrichtungen, Maschinen und Fahrzeuge, die
+Produzenten und Produzentinnen in gemeinsamer Selbsthilfe erstellen oder
+144
+145
+146
+147
+148
 
-gemeinschaftliche Bauten und Einrichtungen für die Verarbeitung, Lagerung
-und Vermarktung regionaler landwirtschaftlicher Erzeugnisse, wie milchwirtschaftliche Anlagen, Gebäude zur Vermarktung von Nutz- und Schlachttieren, Trocknungsanlagen, Kühl- und Lagerräume sowie der Kauf von
-Maschinen und Fahrzeugen;
+32
 
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5369).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+
+Strukturverbesserungsverordnung
+
+913.1
+
+anschaffen, um ihre Betriebe zu rationalisieren oder um die Aufbereitung,
+Lagerung und Vermarktung in der Region erzeugter Produkte zu erleichtern;
 c.
 
 der Aufbau von bäuerlichen Selbsthilfeorganisationen im Bereich der marktgerechten Produktion und Betriebsführung;
@@ -2466,23 +2499,7 @@ Projekte zur regionalen Entwicklung nach Artikel 11a.
 2 Der produzierende Gartenbau wird unterstützt für Massnahmen nach Absatz 1
 
 Buchstaben a und d.
-
-129
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-130 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-131 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-
-32
-
-Strukturverbesserungsverordnung
-
-Art. 49a132
-
-913.1
+Art. 49a149
 
 Starthilfe für bäuerliche Selbsthilfeorganisationen
 
@@ -2495,17 +2512,17 @@ Eigenmittel
 
 1 Investitionskredite für gemeinschaftliche Massnahmen werden gewährt, wenn der
 
-Gesuchsteller oder die Gesuchstellerin mindestens 15 Prozent der Restkosten (Investitionskosten abzüglich öffentlicher Beiträge) mit eigenen Mitteln finanziert und die
-Tragbarkeit ausgewiesen ist.133
+Gesuchsteller oder die Gesuchstellerin mindestens 15 Prozent der Restkosten (Investitionskosten abzüglich öffentlicher Beiträge) mit eigenen Mitteln finanziert und
+die Tragbarkeit ausgewiesen ist.150
 2 Leistungen Dritter können als Eigenkapital angerechnet werden.
 
-Art. 51134
+Art. 51151
 
 Höhe der Investitionskredite
 
 1 Die Investitionskredite für gemeinschaftliche Massnahmen betragen 30–50 Prozent
 
-der anrechenbaren Kosten, die nach Abzug allfälliger öffentlicher Beiträge verbleiben.135
+der anrechenbaren Kosten, die nach Abzug allfälliger öffentlicher Beiträge verbleiben.152
 2 Bei besonders innovativen Projekten und solchen, die nur schlecht tragbar, aber
 
 unbedingt notwendig sind, kann der Ansatz auf bis zu 65 Prozent erhöht werden.
@@ -2516,45 +2533,38 @@ ten.
 4 Baukredite nach Artikel 107 Absatz 2 LwG können gewährt werden bis zur Höhe
 
 der Summe der öffentlichen Beiträge.
-5 Die Höhe der Investitionskredite an ein Projekt zur regionalen Entwicklung nach
 
-Artikel 11a bemisst sich nach den einzelnen Massnahmen des Programms.136
-Art. 52
-
-Rückzahlungsfristen
-
-1 Die Investitionskredite sind innert folgender maximaler Fristen zurückzuzahlen:
-
-a.137 zehn Jahre für Maschinen und Einrichtungen sowie den Aufbau bäuerlicher
-Selbsthilfeorganisationen;
-b.
-132
-133
-134
-135
-136
-137
-
-20 Jahre für bauliche Massnahmen;
+149
 
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5369). Fassung gemäss Ziff. I
 der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+150 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5369).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+151 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5369).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+152 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
 
 33
 
 913.1
 
 Landwirtschaft
+
+5 Die Höhe der Investitionskredite an ein Projekt zur regionalen Entwicklung nach
+
+Artikel 11a bemisst sich nach den einzelnen Massnahmen des Programms.153
+Art. 52
+
+Rückzahlungsfristen
+
+1 Die Investitionskredite sind innert folgender maximaler Fristen zurückzuzahlen:
+
+a.154 zehn Jahre für Maschinen und Einrichtungen sowie den Aufbau bäuerlicher
+Selbsthilfeorganisationen;
+b.
+
+20 Jahre für bauliche Massnahmen;
 
 c.
 
@@ -2583,21 +2593,37 @@ Auflagen fest.
 
 Gesuchen bis zum Grenzbetrag orientiert der Kanton gleichzeitig mit der
 Eröffnung der Verfügung an den Gesuchsteller oder die Gesuchstellerin das Bundesamt mittels Meldeblatt. Die kantonale Verfügung eröffnet er dem Bundesamt auf
-dessen Verlangen.138
+dessen Verlangen.155
 
 4 Bei Gesuchen über dem Grenzbetrag unterbreitet der Kanton seinen Entscheid dem
 
 Bundesamt unter Beilage der sachdienlichen Unterlagen. Die Eröffnung an den
 Gesuchsteller oder die Gesuchstellerin erfolgt nach der Genehmigung durch das
 Bundesamt.
+
+153
+
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+154 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5369).
+155 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+
+34
+
+Strukturverbesserungsverordnung
+
 Art. 54
 
-Koordination zwischen Beiträgen und Investitionskrediten
+913.1
 
-1 Werden für ein und dasselbe landwirtschaftliche Gebäude sowohl Beiträge als auch
+Kombinierte Unterstützung156
 
-Investitionskredite gewährt (kombinierte Unterstützung), so müssen dem Bundesamt
-das Beitragsgesuch und das Meldeblatt für den Investitionskredit (Art. 53) gleichzeitig eingereicht werden.
+1 Bei einer kombinierten Unterstützung nach Artikel 22 müssen dem Bundesamt das
+
+Beitragsgesuch und das Meldeblatt für den Investitionskredit (Art. 53) gleichzeitig
+eingereicht werden.157
 2 Bei einer kombinierten Unterstützung richtet sich das Gesuchsverfahren nach den
 Artikeln 23–27.
 
@@ -2608,32 +2634,20 @@ Genehmigungsverfahren
 1 Die Genehmigungsfrist von 30 Tagen beginnt am Tage nach dem Posteingang der
 
 vollständigen Akten beim Bundesamt.
-
-138
-
-34
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-
-Strukturverbesserungsverordnung
-
-913.1
-
 2 Der Grenzbetrag beträgt:
 
-a.139 350 000 Franken bei Investitionskrediten;
+a.158 350 000 Franken bei Investitionskrediten;
 b.
 
 500 000 Franken bei Baukrediten;
 
 c.
 
-…140
+…159
 
 3 Der Saldo früherer Investitionskredite und Betriebshilfedarlehen ist bei Absatz 2
 
-Buchstabe a zu berücksichtigen.141
+Buchstabe a zu berücksichtigen.160
 4 Entscheidet das Bundesamt in der Sache selbst, so legt es im Einzelfall die Bedin-
 
 gungen und Auflagen fest.
@@ -2652,6 +2666,29 @@ Ausführung der Bauprojekte
 Für die Ausführung der Bauprojekte gilt Artikel 32 Absätze 1 und 2 Buchstabe a
 sinngemäss.
 
+156
+157
+158
+159
+160
+
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3651).
+
+35
+
+913.1
+
+Landwirtschaft
+
 5. Abschnitt:
 Sicherung, Widerruf und Rückzahlung von Investitionskrediten
 Art. 58
@@ -2668,26 +2705,13 @@ Eintragung der Grundpfandverschreibung im Grundbuch.
 3 Der Kanton kann die jährlichen Rückzahlungen mit den fälligen Leistungen des
 
 Bundes an den Kreditnehmer verrechnen.
-
-139
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-140 Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 6187).
-141 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3651).
-
-35
-
-913.1
 Art. 59
-
-Landwirtschaft
 
 Widerruf von Investitionskrediten
 
-Als wichtige Gründe für den Widerruf eines Investitionskredites gelten insbesondere:
+1 Als wichtige Gründe für den Widerruf eines Investitionskredites gelten insbeson-
+
+dere:
 a.
 
 Veräusserung der mit Investitionskrediten gekauften oder erstellten Betriebe
@@ -2699,9 +2723,8 @@ b.
 
 c.
 
-Aufgabe der Selbstbewirtschaftung nach Artikel 9 des Bundesgesetzes vom
-4. Oktober 1991142 über das bäuerliche Bodenrecht, ausser bei Verpachtung
-an einen Nachkommen;
+Aufgabe der Selbstbewirtschaftung nach Artikel 9 des BGBB161, ausser bei
+Verpachtung an einen Nachkommen;
 
 d.
 
@@ -2731,6 +2754,24 @@ i.
 
 Gewährung eines Kredites auf Grund irreführender Angaben.
 
+2 Anstelle eines Widerrufs gestützt auf Absatz 1 Buchstabe a oder c kann der Kanton
+
+bei einer Verpachtung ausserhalb der Familie oder bei einem Verkauf des Betriebes
+oder des Unternehmens den Investitionskredit zu gleichen Bedingungen an den
+Nachfolger oder die Nachfolgerin übertragen, sofern dieser oder diese die Eintre-
+
+161
+
+36
+
+SR 211.412.11
+
+Strukturverbesserungsverordnung
+
+913.1
+
+tensbedingungen erfüllt und die verlangte Sicherheit gewährleistet. Artikel 60 bleibt
+vorbehalten.162
 Art. 60
 
 Gewinnbringende Veräusserung
@@ -2738,31 +2779,12 @@ Gewinnbringende Veräusserung
 1 Bei
 
 gewinnbringender Veräusserung vor Ablauf der ursprünglich vereinbarten
-Rückzahlungsfrist sind Investitionskredite zurückzuzahlen.143
+Rückzahlungsfrist sind Investitionskredite zurückzuzahlen.163
 
-2 Der Gewinn wird nach den Artikeln 31 Absatz 1, 32 und 33 des Bundesgesetzes
+2 Der Gewinn wird nach den Artikeln 31 Absatz 1, 32 und 33 des BGBB164 berech-
 
-vom 4. Oktober 1991144 über das bäuerliche Bodenrecht berechnet. Das Bundesamt
-legt die Anrechnungswerte fest.145
-3 …146
-
-142
-143
-
-SR 211.412.11
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-144 SR 211.412.11
-145 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-146 Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 6187).
-
-36
-
-913.1
-
-Strukturverbesserungsverordnung
+net. Das Bundesamt legt die Anrechnungswerte fest.165
+3 …166
 
 6. Abschnitt: Finanzierung und Aufsicht
 Art. 61
@@ -2777,7 +2799,7 @@ Bundesamt zu richten.
 ligten Kredite an den Kanton.
 2bis Der Kanton meldet dem Bundesamt den Bestand und die aufgelaufenen Zinsen
 
-bis zum 10. Januar des dem Rechnungsjahr folgenden Jahres.147
+bis zum 10. Januar des dem Rechnungsjahr folgenden Jahres.167
 3 Der Kanton verwaltet die vom Bund zur Verfügung gestellten Mittel mit unabhän-
 
 giger Rechnung und legt dem Bundesamt den Jahresabschluss bis Ende April vor.
@@ -2787,8 +2809,17 @@ Rückforderung und Neuzuteilung von Bundesmitteln
 
 1 Nach Rücksprache mit dem Kanton kann das Bundesamt nicht benötigte Mittel,
 
-welche den Betrag des zweifachen minimalen Kassabestandes während zweier Jahre
-übersteigen, zurückfordern und:
+welche den Betrag des zweifachen minimalen Kassabestandes während eines Jahres
+übersteigen, zurückfordern und:168
+
+162
+163
+164
+165
+166
+167
+168
+
 a.
 
 einem anderen Kanton zuteilen; oder
@@ -2796,6 +2827,26 @@ einem anderen Kanton zuteilen; oder
 b.
 
 bei ausgewiesenem Bedarf in die Betriebshilfe überführen, sofern die entsprechende kantonale Leistung erbracht wird.
+
+Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+SR 211.412.11
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5369).
+Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 6187).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+
+37
+
+913.1
+
+Landwirtschaft
 
 2 Der minimale Kassabestand beträgt bei einem Fonds-de-roulement von:
 Franken
@@ -2816,39 +2867,23 @@ c.
 
 über 150 Millionen Franken
 
-3 Millionen.148
+3 Millionen.169
 
-3 Werden die Mittel einem anderen Kanton zugeteilt, beträgt die Kündigungsfrist
-sechs Monate.
+3 Werden die Mittel einem anderen Kanton zugeteilt, so beträgt die Kündigungsfrist
 
-4. Kapitel: Schlussbestimmungen149
+drei Monate.170
+
+4. Kapitel: Schlussbestimmungen171
 Art. 63
 
 Übergangsbestimmungen
 
 1 Bei etappenweise ausgeführten Projekten bleiben die Beitragssätze nach dem bis-
 
-herigen Recht der Bodenverbesserungs-Verordnung vom 14. Juni 1971150 anwend-
+herigen Recht der Bodenverbesserungs-Verordnung vom 14. Juni 1971172 anwendbar, sofern eine Grundsatzverfügung vor dem Inkrafttreten dieser Verordnung erlassen wurde.
+2 …173
 
-147
-
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-148 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-149 Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
-(AS 2000 382).
-
-37
-
-913.1
-
-Landwirtschaft
-
-bar, sofern eine Grundsatzverfügung vor dem Inkrafttreten dieser Verordnung erlassen wurde.
-2 …151
-
-Art. 63a152
+Art. 63a174
 
 Übergangsbestimmungen zur Änderung vom 14. November 2007
 
@@ -2861,14 +2896,26 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-150
+169
+170
+171
+172
 
+173
+174
+
+38
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6187).
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2385).
+Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
+(AS 2000 382).
 [AS 1971 996, 1974 146 Art. 5 Ziff. 13, 1975 1089, 1977 338 Ziff. I 21 2273 Ziff. I 13.1,
 1985 685 Ziff. I 1, 1987 916, 1993 879 Anhang 3 Ziff. 22, 1994 10 Ziff. I 2, 1997 2779
 Ziff. II 60. AS 1999 295 Art. 7 Bst. b]
-151 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 5369).
-152 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6187).
-
-38
