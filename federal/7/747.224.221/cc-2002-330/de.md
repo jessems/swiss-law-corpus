@@ -4,15 +4,15 @@ sr: "747.224.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/330"
 title: "Verordnung vom 19. April 2002 über die Erteilung von Patenten für den Hochrhein"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/330/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-330-20080401-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/330/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-330-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 747.224.221
 Verordnung
 über die Erteilung von Patenten für den Hochrhein
-vom 19. April 2002 (Stand am 1. April 2008)
+vom 19. April 2002 (Stand am 1. Juli 2011)
 In Kraft getreten am 1. Juli 20021
 
 Kapitel 1: Allgemeine Bestimmungen
@@ -80,8 +80,10 @@ die Erteilung von Patenten für den Hochrhein (SR 747.224.221.1).
 Rheinschifffahrt
 
 13. «Decksmannschaft» die nautische Besatzung mit Ausnahme des Maschinenpersonals;
-14. «Decksmann», «Leichtmatrose (Schiffsjunge)», «Matrose», «MatrosenMotorwart», «Bootsmann», «Steuermann», «Schiffsführer», «Maschinist»
-eine Person, welche die entsprechende Befähigung nach den Besatzungsvorschriften der Rheinschiffsuntersuchungsordnung vom 18. Mai 19942 besitzt;
+14.2 «Decksmann», «Leichtmatrose (Schiffsjunge)», «Matrose», «MatrosenMotorwart», «Bootsmann», «Steuermann», «Schiffsführer», «Maschinist»
+eine Person, welche die entsprechende Befähigung nach den Vorschriften
+des Kapitels 3 der Verordnung vom 2. Juni 20103 über das Schiffspersonal
+auf dem Rhein besitzt;
 15. «Fahrzeit» die Zeit an Bord eines Fahrzeuges, das sich auf Reisen befindet.
 § 1.02
 
@@ -114,31 +116,38 @@ km 166,64) und Rheinfelden (Strassenbrücke – km 149,22) erteilt.
 2
 3
 4
+5
 
 2
 
 Zur Führung von Fahrzeugen auf der Strecke zwischen dem unteren Vorhafen der Schleuse Birsfelden und der Strassenbrücke Rheinfelden genügt:
 a. ein gültiges Befähigungszeugnis der Rheinuferstaaten oder Belgiens;
 b. ein Schifferpatent nach den Artikeln 1 und 2 der Richtlinie
-91/672/EWG des Rates vom 16. Dezember 19913 über die gegenseitige
+91/672/EWG des Rates vom 16. Dezember 19914 über die gegenseitige
 Anerkennung der einzelstaatlichen Schifferpatente für den Binnenschiffsgüter- und -personenverkehr oder nach Artikel 1 Absatz 4 der
-Richtlinie 96/50/EG des Rates vom 23. Juli 19964 über die Harmonisierung der Bedingungen für den Erwerb einzelstaatlicher Schifferpatente
+Richtlinie 96/50/EG des Rates vom 23. Juli 19965 über die Harmonisierung der Bedingungen für den Erwerb einzelstaatlicher Schifferpatente
 für den Binnenschiffsgüter- und -personenverkehr in der Gemeinschaft
-in ihrer jeweils geltenden Fassung nach Massgabe der darin eingetragenen Beschränkungen, sofern der Inhaber mindestens 21 Jahre alt ist;
-oder
+in ihrer jeweils geltenden Fassung nach Massgabe der darin eingetrage-
 
-SR 747.224.131
+Fassung gemäss Ziff. I der V des UVEK vom 23. Dez. 2010, in Kraft seit 1. Juli 2011
+(AS 2011 555).
+SR 747.224.121
 ABl. Nr. L 373 vom 31.12.1991, S. 29.
 ABl. Nr. L 235 vom 17.9.1996, S. 31.
 
 Erteilung von Patenten für den Hochrhein
 
+c.6
+
 747.224.221
 
-c.5 ein anderes gültiges von den Schweizerischen Rheinhäfen als gleichwertig anerkanntes Befähigungszeugnis für die Führung von Fahrzeugen auf anderen Wasserstrassen
+nen Beschränkungen, sofern der Inhaber mindestens 21 Jahre alt ist;
+oder
+ein anderes gültiges von den Schweizerischen Rheinhäfen als gleichwertig anerkanntes Befähigungszeugnis für die Führung von Fahrzeugen auf anderen Wasserstrassen
+
 jeweils mit einer Bescheinigung der Schweizerischen Rheinhäfen nach Anlage D, dass der Patentinhaber die Strecke zwischen der Einfahrt des unteren
 Vorhafens der Schleuse Augst und dem Oberhaupt der Schleuse Augst vier
-Mal in jeder Richtung innerhalb von zwei Jahren befahren hat.6
+Mal in jeder Richtung innerhalb von zwei Jahren befahren hat.7
 4.
 
 Für Fahrzeuge – ausgenommen Fahrgastschiffe, Schub- und Schleppboote –
@@ -154,21 +163,19 @@ b. unter Segel fahren, oder
 c. mit einer Antriebsmaschine von nicht mehr als 3,68 kW ausgerüstet
 sind,
 richtet sich ausschliesslich nach den Bestimmungen des Bundesgesetzes
-vom 3. Oktober 19757 über die Binnenschifffahrt oder nach den nationalen
+vom 3. Oktober 19758 über die Binnenschifffahrt oder nach den nationalen
 Vorschriften der Rheinuferstaaten oder Belgiens.
 
 § 1.04
-
-5
+1.
 
 6
 
 7
 
+8
+
 Patentarten
-
-1.
-
 Hochrheinpatente nach dieser Verordnung sind:
 a. das Grosse Hochrheinpatent zum Führen aller Fahrzeuge;
 b. das Kleine Hochrheinpatent zum Führen eines Fahrzeuges von weniger
@@ -179,11 +186,6 @@ zwölf Fahrgästen bestimmt ist;
 c. das Sportpatent für den Hochrhein zum Führen eines Sportfahrzeuges
 von weniger als 25 m Länge;
 d. das Behördenpatent für den Hochrhein zum Führen von Behördenfahrzeugen und Feuerlöschbooten.
-
-2.
-
-Die Patente nach Nummer 1 berechtigen auch zum Führen eines Fahrzeuges
-nach § 1.03 Nr. 4.
 
 Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007 über Anpassungen im
 Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen, in Kraft seit 1. Jan.
@@ -196,8 +198,12 @@ SR 747.201
 3
 
 747.224.221
+2.
 
 Rheinschifffahrt
+
+Die Patente nach Nummer 1 berechtigen auch zum Führen eines Fahrzeuges
+nach § 1.03 Nr. 4.
 
 Kapitel 2: Anforderungen für den Erwerb eines Hochrheinpatentes
 § 2.01
@@ -211,14 +217,21 @@ Matrosen-Motorwart oder mindestens ein Jahr als Bootsmann.
 Der Bewerber muss auch über ein Sprechfunkzeugnis nach Anhang 5 der
 Regionalen Vereinbarung über den Binnenschifffahrtsfunk verfügen.
 
+9
+10
+11
+12
+
+4
+
 2.
 
 Geeignet ist, wer:
-a.8 körperlich und geistig als Schiffsführer tauglich ist. Die Tauglichkeit ist
+a.9 körperlich und geistig als Schiffsführer tauglich ist. Die Tauglichkeit ist
 durch ein ärztliches Zeugnis nach den Anlagen B1 und B2 nachzuweisen, das von einem von den Schweizerischen Rheinhäfen bestimmten
 Arzt ausgestellt sein muss. Als Nachweis gilt auch die Vorlage eines
-gültigen Befähigungszeugnisses nach der Verordnung vom 31. Mai
-20079 über die Patente für die Schifffahrt auf dem Rhein;
+gültigen Befähigungszeugnisses nach der Verordnung vom 2. Juni
+201010 über das Schiffspersonal auf dem Rhein;
 b. keine Straftaten in der Schifffahrt begangen hat, nach seinem bisherigen
 Verhalten die sichere Führung eines Fahrzeuges erwarten lässt und
 Vorgesetzter einer Schiffsmannschaft sein kann;
@@ -233,19 +246,16 @@ Erfolg abgelegt hat.
 
 Die Fahrzeit muss auf Fahrzeugen geleistet worden sein, für deren Führung
 das Grosse oder Kleine Hochrheinpatent oder das Grosse oder Kleine Patent
-nach der Verordnung vom 31. Mai 2007 über die Patente für die Schifffahrt
-auf dem Rhein erforderlich wäre. 180 effektive Fahrtage in der Binnenschifffahrt gelten als ein Jahr Fahrzeit. Innerhalb von 365 aufeinanderfolgenden Tagen können höchstens 180 Fahrtage angerechnet werden. 10
-Auf die Fahrzeit nach Nummer 1, die nicht als Matrose, MatrosenMotorwart oder Bootsmann geleistet werden muss, werden angerechnet:
+nach der Verordnung vom 2. Juni 2010 über das Schiffspersonal auf dem
+Rhein erforderlich wäre.11 180 effektive Fahrtage in der Binnenschifffahrt
+gelten als ein Jahr Fahrzeit. Innerhalb von 365 aufeinanderfolgenden Tagen
+können höchstens 180 Fahrtage angerechnet werden. 12
 
-8
-9
-10
-
-4
-
-Fassung gemäss Ziff. I der V des UVEK vom 21. Dez. 2007, in Kraft seit 1. April 2008
-(AS 2008 777).
+Fassung gemäss Ziff. I der V des UVEK vom 23. Dez. 2010, in Kraft seit 1. Juli 2011
+(AS 2011 555).
 SR 747.224.121
+Fassung gemäss Ziff. I der V des UVEK vom 23. Dez. 2010, in Kraft seit 1. Juli 2011
+(AS 2011 555).
 Fassung gemäss Ziff. I der V des UVEK vom 21. Dez. 2007, in Kraft seit 1. April 2008
 (AS 2008 777).
 
@@ -253,7 +263,8 @@ Erteilung von Patenten für den Hochrhein
 
 747.224.221
 
-a.11 höchstens bis zu zwei Jahren die Zeit der Ausbildung, wenn die Person
+Auf die Fahrzeit nach Nummer 1, die nicht als Matrose, MatrosenMotorwart oder Bootsmann geleistet werden muss, werden angerechnet:
+a.13 höchstens bis zu zwei Jahren die Zeit der Ausbildung, wenn die Person
 Inhaber eines von den Schweizerischen Rheinhäfen anerkannten Zeugnisses über den erfolgreichen Abschluss einer Berufsausbildung auf dem
 Gebiet der Binnenschifffahrt mit praktischen Ausbildungsteilen ist;
 b. höchstens bis zu zwei Jahren die nachgewiesene Fahrzeit auf See als
@@ -263,10 +274,10 @@ Fahrzeit gelten.
 
 § 2.02
 
-11
-
-12
 13
+
+14
+15
 
 Ausserdem muss die Strecke, für die das Grosse Hochrheinpatent beantragt
 wird, als Matrose, Matrosen-Motorwart, Bootsmann oder Steuermann an
@@ -287,24 +298,22 @@ alt und geeignet sein sowie mindestens ein Jahr Fahrzeit an Bord eines Fahrzeuge
 2.
 
 Geeignet ist, wer:
-a.12 körperlich und geistig als Schiffsführer tauglich ist. Die Tauglichkeit ist
+a.14 körperlich und geistig als Schiffsführer tauglich ist. Die Tauglichkeit ist
 durch ein ärztliches Zeugnis nach den Anlagen B1 und B2 nachzuweisen, das von einem von den Schweizerischen Rheinhäfen bestimmten
 Arzt ausgestellt sein muss. Als Nachweis gilt auch die Vorlage eines
-gültigen Befähigungszeugnisses nach der Verordnung vom 31. Mai
-200713 über die Patente für die Schifffahrt auf dem Rhein;
+gültigen Befähigungszeugnisses nach der Verordnung vom 2. Juni
+201015 über das Schiffspersonal auf dem Rhein;
 b. keine Straftaten in der Schifffahrt begangen hat, nach seinem bisherigen
 Verhalten die sichere Führung eines Fahrzeuges erwarten lässt und
 Vorgesetzter einer Schiffsmannschaft sein kann;
 c. befähigt ist, das heisst die erforderlichen beruflichen Fertigkeiten und
 Kenntnisse, auch in nautischer Hinsicht, sowie eine ausreichende
-Kenntnis der Verordnungen und der Wasserstrasse, insbesondere der
-Strecke, für die das Patent beantragt wird, besitzt. Die Voraussetzungen
 
 Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007 über Anpassungen im
 Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen, in Kraft seit 1. Jan.
 2008 (AS 2007 7069).
-Fassung gemäss Ziff. I der V des UVEK vom 21. Dez. 2007, in Kraft seit 1. April 2008
-(AS 2008 777).
+Fassung gemäss Ziff. I der V des UVEK vom 23. Dez. 2010, in Kraft seit 1. Juli 2011
+(AS 2011 555).
 SR 747.224.121
 
 5
@@ -313,19 +322,21 @@ SR 747.224.121
 
 Rheinschifffahrt
 
+Kenntnis der Verordnungen und der Wasserstrasse, insbesondere der
+Strecke, für die das Patent beantragt wird, besitzt. Die Voraussetzungen
 gelten als erfüllt, wenn die Person die dafür vorgesehene Prüfung mit
 Erfolg abgelegt hat.
-3. 14 Die Fahrzeit muss auf Fahrzeugen geleistet worden sein, für deren Führung
+3.16 Die Fahrzeit muss auf Fahrzeugen geleistet worden sein, für deren Führung
 das Grosse oder Kleine Hochrheinpatent oder das Grosse oder Kleine Patent
-nach der Verordnung vom 31. Mai 2007 über die Patente für die Schifffahrt
-auf dem Rhein erforderlich wäre. 180 effektive Fahrtage in der Binnenschifffahrt gelten als ein Jahr Fahrzeit.
+nach der Verordnung vom 2. Juni 2010 über das Schiffspersonal auf dem
+Rhein erforderlich wäre. 180 effektive Fahrtage in der Binnenschifffahrt gelten als ein Jahr Fahrzeit.
 4.
 
 § 2.03
 
-14
-15
 16
+17
+18
 
 6
 
@@ -348,9 +359,10 @@ Wer das Sportpatent für den Hochrhein erwerben will, muss mindestens
 2.
 
 Geeignet ist, wer:
-a. 15 körperlich und geistig als Schiffsführer tauglich ist. Die Tauglichkeit ist
-durch ein ärztliches Zeugnis nach den Anlagen B1 und B2 nachzuweisen, das von einem von den Schweizerischen Rheinhäfen bestimmten Arzt ausgestellt sein muss. Als Nachweis gilt auch die Vorlage eines gültigen Befähigungszeugnisses nach der Verordnung vom 31. Mai
-200716 über die Patente für die Schifffahrt auf dem Rhein;
+a.17 körperlich und geistig als Schiffsführer tauglich ist. Die Tauglichkeit ist
+durch ein ärztliches Zeugnis nach den Anlagen B1 und B2 nachzuweisen, das von einem von den Schweizerischen Rheinhäfen bestimmten Arzt ausgestellt sein muss. Als Nachweis gilt auch die Vorlage
+eines gültigen Befähigungszeugnisses nach der Verordnung vom 2. Juni
+201018 über das Schiffspersonal auf dem Rhein;
 b. keine Straftaten in der Schifffahrt begangen hat und nach seinem bisherigen Verhalten die sichere Führung eines Fahrzeuges erwarten lässt;
 c. befähigt ist, das heisst die erforderlichen Fertigkeiten und Kenntnisse,
 auch in nautischer Hinsicht, sowie eine ausreichende Kenntnis der Verordnungen und der Wasserstrasse, insbesondere der Strecke, für die das
@@ -358,10 +370,10 @@ Patent beantragt wird, besitzt. Die Voraussetzungen gelten als erfüllt,
 wenn die Person die dafür vorgesehene Prüfung mit Erfolg abgelegt
 hat.
 
-Fassung gemäss Ziff. I der V des UVEK vom 21. Dez. 2007, in Kraft seit 1. April 2008
-(AS 2008 777).
-Fassung gemäss Ziff. I der V des UVEK vom 21. Dez. 2007, in Kraft seit 1. April 2008
-(AS 2008 777).
+Fassung gemäss Ziff. I der V des UVEK vom 23. Dez. 2010, in Kraft seit 1. Juli 2011
+(AS 2011 555).
+Fassung gemäss Ziff. I der V des UVEK vom 23. Dez. 2010, in Kraft seit 1. Juli 2011
+(AS 2011 555).
 SR 747.224.121
 
 Erteilung von Patenten für den Hochrhein
@@ -382,7 +394,7 @@ befahren worden sein.
 
 § 2.04
 
-17
+19
 
 Fahrten werden nur berücksichtigt, wenn die Person mindestens 15 Jahre alt
 ist.
@@ -393,7 +405,7 @@ Behördenpatent für den Hochrhein
 Wer das Behördenpatent für den Hochrhein erwerben will, muss:
 a. mindestens 21 Jahre alt sein;
 b. einem Polizei- oder Zollorgan, einer anderen Behörde oder einem anerkannten Feuerlöschdienst der Schweiz angehören;
-c.17 körperlich und geistig als Schiffsführer tauglich sein. Die Tauglichkeit
+c.19 körperlich und geistig als Schiffsführer tauglich sein. Die Tauglichkeit
 ist durch ein ärztliches Zeugnis nach den Anlagen B1 und B2 nachzuweisen, das von einem von den Schweizerischen Rheinhäfen bestimmten Arzt ausgestellt sein muss;
 d. befähigt sein, das heisst die erforderlichen beruflichen Fertigkeiten und
 Kenntnisse, auch in nautischer Hinsicht, sowie eine ausreichende
@@ -425,14 +437,12 @@ Rheinschifffahrt
 
 Nachweis von Fahrzeit und Strecke
 
-1.
-
-Die erforderlichen Streckenfahrten auf dem Rhein zwischen Basel (Mittlere
+1.20 Die erforderlichen Streckenfahrten auf dem Rhein zwischen Basel (Mittlere
 Rheinbrücke – km 166,64) und Rheinfelden (Strassenbrücke – km 149,22)
-und die Fahrzeit sind anhand eines ordnungsgemäss ausgefüllten und geprüften Schifferdienstbuches nach dem Muster der Anlage F oder anhand eines
-ordnungsgemäss ausgefüllten Bordbuches nach dem Muster der Anlage E
-der Rheinschiffsuntersuchungsordnung vom 18. Mai 199418 nachzuweisen.
-
+und die Fahrzeit sind anhand eines ordnungsgemäss ausgefüllten und geprüften Schifferdienstbuches nach dem Muster der Anlage A2 oder anhand eines
+ordnungsgemäss ausgefüllten Bordbuches nach dem Muster der Anlage A1
+der Verordnung vom 2. Juni 201021 über das Schiffspersonal auf dem Rhein
+nachzuweisen.
 2.
 
 Die Fahrzeit kann auch durch ein Befähigungszeugnis nach § 3.05 Nummer
@@ -452,7 +462,7 @@ Die Zeit des Besuches einer Schifferberufsschule ist durch das Zeugnis dieser Sc
 Urkunden nach den Nummern 2 bis 4 sind, soweit erforderlich, mit amtlicher Übersetzung in deutscher, französischer oder niederländischer Sprache vorzulegen.
 
 Kapitel 3: Zulassungs- und Prüfungsverfahren
-§ 3.0119
+§ 3.0122
 
 Prüfungskommission
 
@@ -460,53 +470,51 @@ Die Schweizerischen Rheinhäfen bilden für die Abnahme der Prüfungen eine Prü
 Schweizerischen Rheinhäfen ist, und mindestens einem Beisitzer, der Inhaber des
 Patentes der beantragten Art oder des Grossen Hochrheinpatentes ist.
 § 3.02
-1.20
 
 Antrag
-Wer ein Hochrheinpatent erwerben oder erweitern will, hat einen Antrag auf
+
+1.23 Wer ein Hochrheinpatent erwerben oder erweitern will, hat einen Antrag auf
 Zulassung zur Prüfung und Erteilung des Hochrheinpatentes mit folgenden
 Angaben an die Schweizerischen Rheinhäfen zu richten:
 a. Vor- und Familiennamen, Geburtstag, Geburtsort und Anschrift;
 b. Patentart, die erworben werden soll;
 c. Rheinstrecke, für die das Hochrheinpatent erworben werden soll.
-
-2.21 Dem Antrag sind beizufügen:
-18
-19
-
 20
-
 21
+22
+
+23
 
 8
 
-SR 747.224.131
+Fassung gemäss Ziff. I der V des UVEK vom 23. Dez. 2010, in Kraft seit 1. Juli 2011
+(AS 2011 555).
+SR 747.224.121
 Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007 über Anpassungen im
 Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen, in Kraft seit 1. Jan.
 2008 (AS 2007 7069).
 Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007 über Anpassungen im
 Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen, in Kraft seit 1. Jan.
 2008 (AS 2007 7069).
-Fassung gemäss Ziff. I der V des UVEK vom 20. Jan. 2004, in Kraft seit 1. April 2004
-(AS 2004 1255).
 
 Erteilung von Patenten für den Hochrhein
 
 747.224.221
 
+2.24 Dem Antrag sind beizufügen:
 a. ein Licht- oder Passbild aus neuerer Zeit;
-b.22 ein ärztliches Zeugnis nach Anlage B2, das nicht älter als drei Monate
+b.25 ein ärztliches Zeugnis nach Anlage B2, das nicht älter als drei Monate
 sein darf. Bestehen dennoch Zweifel an der Tauglichkeit, können die
 Schweizerischen Rheinhäfen die Vorlage weiterer ärztlicher oder fachärztlicher Zeugnisse verlangen;
 c. soweit erforderlich, der Nachweis über die Fahrzeit und die Streckenfahrten;
 d. eine Kopie des Personalausweises oder des Reisepasses;
 e. soweit erforderlich, eine Kopie des Sprechfunkzeugnisses nach Anhang
 5 der Regionalen Vereinbarung über den Binnenschifffahrtsfunk.
-2bis.23 Der Nachweis der Tauglichkeit kann anstelle des ärztlichen Zeugnisses
+2bis.26 Der Nachweis der Tauglichkeit kann anstelle des ärztlichen Zeugnisses
 nach Anlage B2 auch geführt werden mit einem von den Schweizerischen
 Rheinhäfen anerkannten:
-a.24 gültigen Befähigungszeugnis, für das mindestens die gleichen Anforderungen wie nach den Anlagen B1 und B2 sowie nach § 2.19 der Verordnung vom 31. Mai 200725 über die Patente für die Schifffahrt auf
-dem Rhein gelten; oder
+a.27 gültigen Befähigungszeugnis, für das mindestens die gleichen Anforderungen wie nach den Anlagen B1 und B2 sowie nach § 3.04 der Verordnung vom 2. Juni 201028 über das Schiffspersonal auf dem Rhein
+gelten; oder
 b. ärztlichen Zeugnis, das nicht älter als drei Monate ist und für dessen
 Ausstellung mindestens die gleichen Anforderungen wie nach Anlage
 B1 und B2 Grundlage waren.
@@ -522,16 +530,19 @@ nicht älter als sechs Monate sein.
 
 4.
 
-22
-
-23
-
 24
 25
+
+26
+
+27
+28
 
 Soll das Grosse oder Kleine Hochrheinpatent auf den anderen Streckenabschnitt erweitert werden, sind dem Antrag nur die Kopie dieses Patentes
 und der Nachweis über die Streckenfahrten beizufügen.
 
+Fassung gemäss Ziff. I der V des UVEK vom 20. Jan. 2004, in Kraft seit 1. April 2004
+(AS 2004 1255).
 Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007 über Anpassungen im
 Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen, in Kraft seit 1. Jan.
 2008 (AS 2007 7069).
@@ -539,8 +550,8 @@ Eingefügt durch Ziff. I der V des UVEK vom 20. Jan. 2004 (AS 2004 1255). Fassun
 gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007 über Anpassungen im
 Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen, in Kraft seit
 1. Jan. 2008 (AS 2007 7069).
-Fassung gemäss Ziff. I der V des UVEK vom 21. Dez. 2007, in Kraft seit 1. April 2008
-(AS 2008 777).
+Fassung gemäss Ziff. I der V des UVEK vom 23. Dez. 2010, in Kraft seit 1. Juli 2011
+(AS 2011 555).
 SR 747.224.121
 
 9
@@ -549,10 +560,10 @@ SR 747.224.121
 
 Rheinschifffahrt
 
-5.26 Soll ein Hochrheinpatent auf eine andere Hochrheinpatentart erstreckt werden, können die Schweizerischen Rheinhäfen von der erneuten Vorlage des
+5.29 Soll ein Hochrheinpatent auf eine andere Hochrheinpatentart erstreckt werden, können die Schweizerischen Rheinhäfen von der erneuten Vorlage des
 Zeugnisses nach Nummer 2 Buchstabe b oder der Urkunde nach Nummer 3
 absehen.
-§ 3.0327
+§ 3.0330
 1.
 
 Zur Prüfung wird zugelassen, wer die Anforderungen nach den §§ 2.01, 2.02
@@ -561,23 +572,26 @@ Buchstabe c oder § 2.03 Nummer 2 Buchstabe c sowie die Bedingungen
 nach § 3.02 erfüllt. Ergibt sich aus dem ärztlichen Zeugnis nur die eingeschränkte Tauglichkeit, ist die Zulassung zur Prüfung trotzdem möglich. In
 diesem Fall können die Schweizerischen Rheinhäfen das Hochrheinpatent
 mit Auflagen verbinden, die bei dessen Ausstellung darin eingetragen werden.
-Erfolgt der Nachweis der Tauglichkeit durch die Vorlage eines gültigen Befähigungszeugnisses nach der Verordnung vom 31. Mai 200728 über die Patente für die Schifffahrt auf dem Rhein und legt dieses aufgrund einer eingeschränkten Tauglichkeit Auflagen fest, so gilt das Hochrheinpatent nur mit
-den dort genannten Auflagen. Wird der Antrag abgelehnt, ist dies zu begründen.29
+Erfolgt der Nachweis der Tauglichkeit durch die Vorlage eines gültigen Befähigungszeugnisses nach der Verordnung vom 2. Juni 201031 über das
+Schiffspersonal auf dem Rhein und legt dieses aufgrund einer eingeschränkten Tauglichkeit Auflagen fest, so gilt das Hochrheinpatent nur mit den dort
+genannten Auflagen.32 Wird der Antrag abgelehnt, ist dies zu begründen.33
 
 2.
 
-Die Schweizerischen Rheinhäfen können bei einer Person, die die Anforderung nach § 2.01 Nummer 2 Buchstabe b, § 2.02 Nummer 2 Buchstabe b oder § 2.03 Nummer 2 Buchstabe b nicht erfüllt, anordnen, dass diese vor Ablauf einer Frist von mindestens einem Monat nicht zu einer Prüfung
-zugelassen werden darf (Sperrfrist).
+Die Schweizerischen Rheinhäfen können bei einer Person, die die Anforderung nach § 2.01 Nummer 2 Buchstabe b, § 2.02 Nummer 2 Buchstabe b
+oder § 2.03 Nummer 2 Buchstabe b nicht erfüllt, anordnen, dass diese vor
+Ablauf einer Frist von mindestens einem Monat nicht zu einer Prüfung zugelassen werden darf (Sperrfrist).
 
 § 3.04
 1.
 
-26
-
-27
-
-28
 29
+
+30
+
+31
+32
+33
 
 10
 
@@ -597,6 +611,8 @@ Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007 über Anpassungen im
 Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen, in Kraft seit 1. Jan.
 2008 (AS 2007 7069).
 SR 747.224.121
+Fassung vierter Satz gemäss Ziff. I der V des UVEK vom 23. Dez. 2010, in Kraft seit
+1. Juli 2011 (AS 2011 555).
 Fassung gemäss Ziff. I der V des UVEK vom 21. Dez. 2007, in Kraft seit 1. April 2008
 (AS 2008 777).
 
@@ -621,7 +637,7 @@ Auflagen oder Bedingungen verbinden oder dafür Befreiungen gewähren.
 
 Befreiungen und Erleichterungen
 
-1.30
+1.34
 
 Wer eine berufsbezogene Abschlussprüfung bestanden hat, kann von dem
 Teil der Prüfung befreit werden, der sich auf diejenigen Kenntnisse und Fertigkeiten bezieht, die Gegenstand einer von den Schweizerischen Rheinhäfen
@@ -633,15 +649,15 @@ Wer ein Befähigungszeugnis im Sinne des § 1.03 Nummer 3 besitzt, kann
 beim Erwerb des Sportpatentes für den Hochrhein von dem Teil der Prüfung
 befreit werden, der sich auf nautische Kenntnisse bezieht.
 
-3.31 Wer ein gültiges Befähigungszeugnis der Rheinuferstaaten oder Belgiens
+3.35 Wer ein gültiges Befähigungszeugnis der Rheinuferstaaten oder Belgiens
 oder ein anderes gültiges von den Schweizerischen Rheinhäfen als gleichwertig anerkanntes Befähigungszeugnis zur Führung von Fahrzeugen auf
 anderen Wasserstrassen besitzt, muss für den Erwerb eines Hochrheinpatentes die Zulassungsbedingungen nach § 3.03 erfüllen, jedoch bei der Prüfung
 nur die Kenntnis der auf dem Rhein zwischen Basel (Mittlere Rheinbrücke –
 km 166,64) und Rheinfelden (Strassenbrücke – km 149,22) gültigen Verordnungen und Bestimmungen sowie die erforderliche Streckenkenntnis nachweisen.
 
-30
+34
 
-31
+35
 
 4.
 
@@ -669,18 +685,18 @@ Rheinschifffahrt
 
 Ausstellung und Erweiterung der Hochrheinpatente
 
-1.32 Hat der Bewerber die Prüfung bestanden, erteilen ihm die Schweizerischen
+1.36 Hat der Bewerber die Prüfung bestanden, erteilen ihm die Schweizerischen
 Rheinhäfen das entsprechende Hochrheinpatent nach dem Muster der Anlage A.
 2.
 
 Auflagen nach § 3.03 Nummer 1 oder Beschränkungen nach den §§ 1.03
 Nummer 2 und 5.02 Nummer 3 sind einzutragen.
 
-3.33 Ist ein Hochrheinpatent unbrauchbar geworden, verloren gegangen oder
+3.37 Ist ein Hochrheinpatent unbrauchbar geworden, verloren gegangen oder
 sonst abhanden gekommen, stellen die Schweizerischen Rheinhäfen auf Antrag eine Ersatzausfertigung aus, die als solche zu kennzeichnen ist. Der Inhaber muss gegenüber den Schweizerischen Rheinhäfen den Verlust glaubhaft machen. Ein unbrauchbar gewordenes oder wieder aufgefundenes
 Patent ist bei den Schweizerischen Rheinhäfen abzuliefern oder ihnen zur
 Entwertung vorzulegen.
-§ 3.0734
+§ 3.0738
 
 Kosten
 
@@ -688,16 +704,16 @@ Die Prüfung, die Erteilung, Erweiterung und Erstreckung des Hochrheinpatentes
 sowie die Ersatzausfertigung und der Umtausch erfolgen gegen angemessene Erstattung der Kosten durch den Antragsteller. Die Schweizerischen Rheinhäfen bestimmen die Höhe der Kosten. Sie können die Kosten ganz oder teilweise ab dem Zeitpunkt der Antragstellung erheben.
 
 Kapitel 4: Überprüfung und Entzug der Hochrheinpatente
-§ 4.0135
+§ 4.0139
 1.
 
-32
+36
 
-33
+37
 
-34
+38
 
-35
+39
 
 12
 
@@ -744,7 +760,7 @@ Ergibt sich aus dem ärztlichen Zeugnis nur die eingeschränkte Tauglichkeit,
 können die Schweizerischen Rheinhäfen das Patent mit Auflagen verbinden,
 die darin eingetragen werden. § 3.03 Nummer 1 vierter Satz gilt entsprechend.
 
-§ 4.0236
+§ 4.0240
 1.
 
 Die Gültigkeit des Hochrheinpatentes ruht:
@@ -761,11 +777,11 @@ Tauglichkeit.
 
 Im Falle der Nummer 1 Buchstabe a ist das Hochrheinpatent den Schweizerischen Rheinhäfen zur amtlichen Verwahrung vorzulegen.
 
-§ 4.0337
+§ 4.0341
 
-36
+40
 
-37
+41
 
 Aussetzen der Gültigkeit des Hochrheinpatentes
 
@@ -782,7 +798,8 @@ Schweizerischen Rheinhäfen ihm das Patent entziehen.
 
 3.
 
-Das Hochrheinpatent erlischt mit dem Entzug. Das erloschene Hochrheinpatent ist unverzüglich bei den Schweizerischen Rheinhäfen abzuliefern oder ihnen zur Entwertung vorzulegen.
+Das Hochrheinpatent erlischt mit dem Entzug. Das erloschene Hochrheinpatent ist unverzüglich bei den Schweizerischen Rheinhäfen abzuliefern
+oder ihnen zur Entwertung vorzulegen.
 
 Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007 über Anpassungen im
 Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen, in Kraft seit 1. Jan.
@@ -811,25 +828,25 @@ Nach Eingang des Antrages auf Erteilung eines neuen Hochrheinpatentes
 können die Schweizerischen Rheinhäfen von der Prüfung ganz oder teilweise absehen.
 
 § 4.04
-1.38
+1.42
 
 Sicherstellung von Hochrheinpatenten
 Sind dringende Gründe für die Annahme vorhanden, dass ein Hochrheinpatent entzogen (§ 4.03) oder sein Ruhen angeordnet (§ 4.02 Nr. 1 Bst. a)
 wird, so können die Schweizerischen Rheinhäfen die vorläufige Sicherstellung des Hochrheinpatentes anordnen.
 
-2.39 Ein vorläufig sichergestelltes Hochrheinpatent ist unverzüglich den Schweizerischen Rheinhäfen, der zuständigen deutschen Behörde oder dem zuständigen Gericht unter Angabe der Gründe zu übergeben.
-3.40 Die Schweizerischen Rheinhäfen haben unverzüglich, nachdem sie von der
+2.43 Ein vorläufig sichergestelltes Hochrheinpatent ist unverzüglich den Schweizerischen Rheinhäfen, der zuständigen deutschen Behörde oder dem zuständigen Gericht unter Angabe der Gründe zu übergeben.
+3.44 Die Schweizerischen Rheinhäfen haben unverzüglich, nachdem sie von der
 Anordnung der Sicherstellung Kenntnis erhalten haben, über das Ruhen des
 Hochrheinpatentes oder seinen Entzug zu entscheiden. Ist ein Gericht zuständig, entscheidet es nach Massgabe der nationalen Vorschriften. Bis zu
 einer Entscheidung nach dem ersten oder zweiten Satz gilt die Anordnung
 der Sicherstellung zugleich als Anordnung nach § 4.02 Nummer 1 Buchstabe a.
 4.
 
-38
+42
 
-39
+43
 
-40
+44
 
 14
 
@@ -855,6 +872,10 @@ Erteilung von Patenten für den Hochrhein
 Kapitel 5: Übergangsbestimmungen
 § 5.01
 
+Gültigkeit der bisherigen Hochrheinpatente
+
+1.
+
 Hochrheinschifferpatente, die nach den bis zum Inkrafttreten dieser Verordnung geltenden Vorschriften erteilt worden sind oder weiter galten, bleiben
 nach Massgabe der bisherigen Vorschriften bis zur ersten Erneuerung des
 Tauglichkeitsnachweises gültig.
@@ -876,12 +897,6 @@ Nummer 1 anzuwenden.
 § 5.02
 1.
 
-41
-
-Gültigkeit der bisherigen Hochrheinpatente
-
-1.
-
 Zuordnung der Patentarten
 Gültige Hochrheinschifferpatente nach § 5.01 Nummer 1 entsprechen den
 Hochrheinpatenten nach § 1.04 Nummer 1 dieser Verordnung wie folgt:
@@ -900,12 +915,12 @@ Zollbootpatent
 Feuerlöschbootpatent
 Sportschifferpatent
 
-Æ
-Æ
-Æ
-Æ
-Æ
-Æ
+
+
+
+
+
+
 
 Grosses Hochrheinpatent
 Kleines Hochrheinpatent
@@ -922,55 +937,40 @@ umgetauscht werden.
 
 3.
 
-a.41 Wer vor dem 1. Juli 2003 nachweist, dass er vor Inkrafttreten dieser
-Verordnung ein Sportfahrzeug mit einer Länge von mehr als 15 m geführt hat, erhält auf Antrag ohne Prüfung ein Sportpatent für den Hochrhein, das auf das Führen von Sportfahrzeugen mit einer Wasserverdrängung bis 15 m3 beschränkt wird. Für den Nachweis genügt eine
-Bescheinigung eines hierfür von den Schweizerischen Rheinhäfen an-
-
-Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007 über Anpassungen im
-Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen, in Kraft seit 1. Jan.
-2008 (AS 2007 7069).
-
-15
-
-747.224.221
-
-b.
+…45
 
 § 5.03
 
-Rheinschifffahrt
-
-erkannten Wassersportvereines oder eines anerkannten Wassersportverbands.
-Wer vor dem 1. Juli 2003 nachweist, dass er vor Inkrafttreten dieser
-Verordnung ein anderes Fahrzeug mit einer Länge von mehr als 15 m
-geführt hat, erhält auf Antrag ohne Prüfung ein Kleines Patent, das auf
-das Führen von Fahrzeugen mit einer Wasserverdrängung bis 15 m3 beschränkt wird. Für den Nachweis genügt eine Bescheinigung der für die
-zu befahrende Strecke zuständigen Behörde.
 Anrechnung von Fahrzeiten
 
 Die Fahrzeiten und die Streckenfahrten, die vor Inkrafttreten dieser Verordnung
 geleistet wurden, werden nach Massgabe der bisherigen Vorschriften angerechnet.
 
-16
+45
 
-Erteilung von Patenten für den Hochrhein
+Aufgehoben durch Ziff. I der V des UVEK vom 23. Dez. 2010, mit Wirkung seit 1. Juli
+2011 (AS 2011 555).
 
-747.224.221
-Anlage A42
-(Muster)
-
-42
-
-Fassung gemäss Ziff. II der V des UVEK vom 21. Dez. 2007, in Kraft seit 1. April 2008
-(AS 2008 777).
-
-17
+15
 
 747.224.221
 
 Rheinschifffahrt
 
-Anlage B143
+Anlage A46
+(Muster)
+
+46
+
+16
+
+Fassung gemäss Ziff. II der V des UVEK vom 21. Dez. 2007, in Kraft seit 1. April 2008
+(AS 2008 777).
+
+Erteilung von Patenten für den Hochrhein
+
+747.224.221
+Anlage B147
 
 Mindestanforderungen an die Tauglichkeit für Bewerber eines
 Hochrheinpatentes
@@ -1024,16 +1024,16 @@ Keine Doppelbilder. Bei Einäugigkeit:
 normale Beweglichkeit des funktionstüchtigen
 Auges.
 
-43
-
-18
+47
 
 Fassung gemäss Ziff. I der V des UVEK vom 20. Jan. 2004, in Kraft seit 1. April 2004
 (AS 2004 1255).
 
-Erteilung von Patenten für den Hochrhein
+17
 
 747.224.221
+
+Rheinschifffahrt
 
 II. Hörvermögen
 Das Hörvermögen ist als ausreichend anzusehen, wenn der Mittelwert der Hörverluste der beiden Ohren bei den Frequenzen 500, 1000, 2000 und 3000 Hz den Wert
@@ -1089,13 +1089,13 @@ Durchführung der Tätigkeit wichtigen Gliedes führen;
 
 10. chronischer Alkoholmissbrauch, Betäubungsmittelsucht oder andere Suchtformen.
 
-19
+18
 
 747.224.221
 
-Rheinschifffahrt
+Erteilung von Patenten für den Hochrhein
 
-Anlage B244
+Anlage B248
 (Muster)
 Arbeitsmedizinischer Dienst
 
@@ -1115,8 +1115,6 @@ II.
 Ausgewiesen durch
 
 links
-
-20
 
 rechts
 nein
@@ -1161,7 +1159,7 @@ liegen vor
 
 Ort, Datum
 
-44
+48
 
 links
 
@@ -1200,19 +1198,21 @@ Nur in Zweifelsfällen prüfen. Anforderungen und Prüfmethoden: siehe Anlage B1
 Fassung gemäss Ziff. I der V des UVEK vom 20. Jan. 2004, in Kraft seit 1. April 2004
 (AS 2004 1255).
 
-Erteilung von Patenten für den Hochrhein
-
-747.224.221
-
-Bemerkungen zu Abschnitt III – Krankheiten oder körperliche Mängel
-
-21
+19
 
 747.224.221
 
 Rheinschifffahrt
 
-Anlage C
+Bemerkungen zu Abschnitt III – Krankheiten oder körperliche Mängel
+
+20
+
+747.224.221
+
+Erteilung von Patenten für den Hochrhein
+
+Anlage C49
 
 Prüfungsprogramm
 für den Erwerb eines Hochrheinpatentes
@@ -1220,7 +1220,9 @@ Vorbemerkung:
 Patentarten (Spalten 4 bis 7)
 A
 
-– Grosses Hochrheinpatent
+–
+
+Grosses Hochrheinpatent
 
 B
 
@@ -1232,16 +1234,22 @@ C
 
 D
 
-– Behördenpatent für den Hochrhein
+–
+
+Behördenpatent für den Hochrhein
 
 geforderte Kenntnisse (Spalte 3)
 1
 
-– Detailkenntnisse
+–
+
+Detailkenntnisse
 
 2
 
-– Grundkenntnisse
+–
+
+Grundkenntnisse
 
 1
 
@@ -1265,9 +1273,9 @@ Kapitel 8
 Kapitel 9, 10, 12, 14 (für die beantragten Strecken)
 Kapitel 11
 
-1.2
+49
 
-22
+3
 
 4
 
@@ -1363,23 +1371,12 @@ x
 x
 x
 
-1
+Bereinigt gemäss Ziff. I der V des UVEK vom 23. Dez. 2010, in Kraft seit 1. Juli 2011
+(AS 2011 555).
 
-x
-
-x
-
-x
-
-x
-
-Verordnung über die Inkraftsetzung der Schifffahrtspolizeiverordnung Basel–Rheinfelden
-
-3
+21
 
 747.224.221
-
-Erteilung von Patenten für den Hochrhein
 
 1
 
@@ -1389,16 +1386,14 @@ Nr.
 
 Prüfungsstoff
 
+1.2
+
+Verordnung über die Inkraftsetzung der Schifffahrtspolizeiverordnung Basel–Rheinfelden
+
 1.3
-
-Kollisionsverhütungsregeln
-
 1.4
 
-Rheinschiffsuntersuchungsordnung
-Aufbau und Inhalt
-Inhalt Schiffsattest
-Besatzungsvorschriften, Kapitel 23
+Rheinschifffahrt
 
 4
 
@@ -1424,28 +1419,45 @@ x
 
 x
 
-2
-2
+x
+
+Kollisionsverhütungsregeln
+
 1
 
 x
+
+x
+
+x
+
+Rheinschiffsuntersuchungsordnung
+Aufbau und Inhalt
+Inhalt Schiffsattest
+
+2
+2
+
 x
 x
 
 x
 x
-x
 
 x
 x
 
-Verordnung über die Beförderung gefährlicher
-Güter auf dem Rhein (ADNR)
-Aufbau
-Urkunden/Weisungen
-Kenntnis der vorgeschriebenen Bezeichnung mit
-blauen Kegeln/Lichtern
-Auffinden der Betriebsvorschriften
+Verordnung über das Schiffspersonal
+auf dem Rhein
+Besatzungsvorschriften, Kapitel 3–5
+
+1
+
+x
+
+x
+
+x
 
 2
 2
@@ -1473,7 +1485,8 @@ x
 
 Hochrheinpatentverordnung
 Patentarten
-Kriterien für Patententzug und Aussetzen der Gültigkeit
+Kriterien für Patententzug und Aussetzen
+der Gültigkeit
 
 2
 1
@@ -1490,7 +1503,7 @@ x
 x
 x
 
-1.7
+1.8
 
 Unfallverhütung
 
@@ -1551,15 +1564,27 @@ x
 
 1.6
 
+1.7
+
+22
+
+Europäisches Übereinkommen über die
+internationale Beförderung von gefährlichen
+Gütern auf Binnenwasserstrassen (ADN)
+Aufbau
+Urkunden/Weisungen
+Kenntnis der vorgeschriebenen Bezeichnung
+mit blauen Kegeln/Lichtern
+Auffinden der Betriebsvorschriften
+
 3
 
 x
 x
-x
-
-23
 
 747.224.221
+
+Erteilung von Patenten für den Hochrhein
 
 1
 
@@ -1591,8 +1616,6 @@ Ankern und Festmachen
 
 3.4
 
-24
-
 Maschinenkenntnisse
 Bau, Arbeitsweise der Motoren, Funktion der
 elektrischen Einrichtungen
@@ -1610,8 +1633,6 @@ Bedienung von Rettungsgeräten
 Abfallbehandlung und Reinhaltung des Rheins
 Benachrichtigung von zuständigen Behörden
 Feuerlöschwesen
-
-Rheinschifffahrt
 
 3
 
@@ -1743,21 +1764,17 @@ x
 
 x
 
-Erteilung von Patenten für den Hochrhein
+23
 
 747.224.221
-Anlage D 45
-(Muster)
-
-45
-
-Fassung gemäss Ziff. II der V des UVEK vom 21. Dez. 2007, in Kraft seit 1. April 2008
-(AS 2008 777).
-
-25
-
-747.224.221
-
-26
 
 Rheinschifffahrt
+
+Anlage D50
+(§ 1.03 Nr. 3)
+
+50
+
+24
+
+Fassung gemäss Ziff. I der V des UVEK vom 23. Dez. 2010, in Kraft seit 1. Juli 2011 (AS 2011 555).
