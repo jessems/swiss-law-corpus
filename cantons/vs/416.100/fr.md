@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "416.100"
-title: "Reglement zur Berechnung der Stipendien und Ausbildungsdarlehen"
+title: "Verordnung über die Gewährung von Ausbildungsbeiträgen"
 lang: "fr"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/94698/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/94700/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "pdf"
 ---
@@ -12,384 +12,404 @@ format: "pdf"
 416.100
 -1-
 
-Règlement
-pour le calcul des bourses et des prêts d’honneur
-du 16 juin 2000
-______________________________________________________________
-Le Conseil d’Etat du canton du Valais
-vu les dispositions des articles 62 à 65 de la loi sur l'instruction publique du 4
-juillet 1962;
-vu les articles 7, 12, 16 et 19 de la loi du 14 mai 1986 concernant l'octroi de
-bourses et de prêts d'honneur;
-sur la proposition du département de l'éducation, de la culture et du sport,
-arrête:
+Ordonnance
+concernant l'octroi des allocations de formation
+du 24 juin 2011
+Le Conseil d'Etat du canton du Valais
+vu la loi sur les allocations de formation du 18 novembre 2010;
+sur la proposition du Département de l’éducation, de la culture et du sport,
+ordonne:
 
-Section 1: Mode de calcul
-Art. 12
-Montants maximums alloués
-Les montants maximums alloués à titre de bourses et prêts d'honneur sont les
-suivants :
-Genre de formation
-Montants maximums
-servant de base aux
-calculs
+Section 1:
 
-a) apprentis, élèves des écoles secondaires du deuxième
-degré et écoles assimilées, élèves des écoles préparant à
-l'enseignement
-– sur place
-3 400 francs
-– repas de midi à la maison
-4 300 francs
-– repas de midi à l'extérieur
-6 100 francs
-– pension et logement hors de la famille
-9 300 francs
-– pension et logement hors du canton
-12 000 francs
-b) étudiants des écoles de service social, des écoles administratives, des écoles préparant aux professions paramédicales, artistiques et ecclésiastiques, des écoles techniques, des écoles techniques supérieures, des hautes
-écoles y compris le doctorat et les formations postgrades,
-pour les deuxièmes formations, les recyclages, le perfectionnement professionnel et la formation continue
-14 600 francs
-c) étudiants de la HEVs et des écoles du canton assimilées
-– sur place
-4 800 francs
-– repas de midi à la maison
-5 700 francs
-– repas de midi à l'extérieur
-7 800 francs
-– pension et logement hors de la famille
-13 300 francs
+Dispositions générales
+
+Art. 1
+Objet et champ d’application
+La présente ordonnance fixe les modalités d’application de la loi sur les
+allocations de formation (LAF).
+Art. 2
+Egalité
+Dans la présente ordonnance, toute désignation de personne, de statut ou de
+fonction vise indifféremment l’homme ou la femme.
+Art. 3
+Formations reconnues
+Peuvent bénéficier d’allocations, les formations reconnues au sens des articles
+7 et 8 de la LAF dont la durée doit être d’au moins un semestre d’études et les
+formations suivies dans des écoles hors canton, publiques ou privées, qui
+débouchent sur un certificat reconnu.
+
+Section 2:
+
+Mode de calcul
+
+Art. 4
+Calcul et montants maximums
+Pour le calcul, il est tenu compte des frais effectifs jusqu’à concurrence des
+montants maximums figurant dans l’annexe I.
+Art. 5
+Déduction des frais admis
+Sont déduits du montant des frais admis:
+a) les ressources personnelles du requérant, soit:
+1. salaires, gains accessoires, autres bourses, etc., acquis pendant l’année
+scolaire pour laquelle il demande une aide, après déduction d’une
+franchise de 30 pour cent, mais au minimum 6'000 francs;
+2. pour les formations tertiaires, cette franchise peut être augmentée tant
+que la somme des allocations et des autres recettes ne dépasse pas les
+coûts de formation et d’entretien admis;
+3. le cinq pour cent de la fortune nette, après déduction d’une franchise de
+20'000 francs.
+b) la contribution des parents calculée selon le tableau en annexe II.
 
 416.100
--2d) dans les cas où des apprentis ou des étudiants suivent une
-formation pour laquelle un écolage de plus de
-4000 francs est exigé, le montant maximum est augmenté
-du 75 pour cent de la part de cet écolage, dépassant 4000
-francs.
-Ce montant ne sera toutefois pas supérieur à 9000 francs.
-Dans le cas où une telle formation existe en Valais, dans
-la même langue, il est tenu compte en principe de l'écolage perçu par cette école située sur le territoire du canton.
-Art. 2
-Calcul
-1
-Pour le calcul, il est tenu compte des frais effectifs jusqu'à concurrence des
-montants maximums ci-devant.
-2
-La commission des bourses établit pour chaque catégorie de formation et
-pour chaque établissement le montant des frais pris en considération.
-Art. 32
-Déduction des frais
-Sont déduits du montant des frais admis:
-a) les ressources personnelles du requérant, à savoir:
-– salaires, gains accessoires, autres bourses, etc. pendant l'année pour laquelle il demande une aide, après déduction d'une franchise de 30 pour
-cent, mais au minimum de 5 500 francs;
-– le cinq pour cent de la fortune nette, après déduction d'une franchise de
-20 000 francs;
-b) une contribution des parents calculée selon le tableau annexé.
-Art. 41
+-2Art. 6
 Revenu déterminant
 Le revenu déterminant se compose:
-– du revenu net imposable auquel est ajouté, cas échéant, le montant des intérêts débiteurs calculés au taux de quatre pour cent sur la partie des dettes
-privées supérieure à 350 000 francs;
-– d'un apport de cinq pour cent de la fortune, après déduction d'une franchise
-de 40 000 francs pour les parents et de 10 000 francs par enfant. Les dettes
-privées ne sont prises en compte que jusqu’à concurrence de 350 000
-francs;
-– des rentes d'orphelin et des pensions alimentaires, dans la mesure où elles
+a) du revenu net imposable auquel est ajouté, cas échéant, le montant des
+intérêts débiteurs calculés au taux de trois pour cent sur la partie des dettes
+privées supérieure à 500'000 francs;
+b) d’un apport de cinq pour cent de la fortune, après déduction d’une
+franchise de 40'000 francs pour les parents et de 10'000 francs par enfant.
+Les dettes privées ne sont prises en compte que jusqu’à concurrence de
+500'000 francs;
+c) des rentes d’orphelin et des pensions alimentaires, dans la mesure où elles
 ne sont pas déjà comprises dans le revenu net imposable.
-Art. 5
+Art. 7
 Contribution des parents
 1
 Lorsque la famille compte plusieurs enfants, la contribution des parents est
-divisée par le nombre d'enfants en formation.
+divisée par le nombre d’enfants en bas-âge et/ou en formation.
 2
-Lorsque la famille compte plus de trois enfants et qu'il n'y en a plus qu'un
-seul en formation, la contribution des parents est réduite de 25 pour cent.
+Lorsque la famille compte plus de trois enfants et qu’il n’y a plus qu’un seul
+en formation, la contribution des parents est réduite de 25 pour cent.
+3
+Lorsque la famille est recomposée, la contribution des parents est réduite de
+moitié.
+Art. 8
+Répartition de l’allocation
+Les allocations sont accordées de la manière suivante:
+a) pour la préparation à la formation, à condition qu’elle débute après
+l’achèvement de la scolarité obligatoire, la fréquentation d’une classe de
+l’enseignement secondaire I dans une autre région linguistique ou d’une
+structure sport-arts-formation, l’apprentissage et la formation secondaire
+II, le calcul se fait en utilisant le barème «bourse»;
+b) pour les formations initiales de degré tertiaire et les formations dans une
+école privée, le calcul se fait en utilisant le barème «bourse» pour l’octroi
+des bourses et le barème « prêt » pour l’octroi des prêts; les 80 pour cent du
+montant ressortant du calcul avec le barème «bourse» et les 20 pour cent
+du montant ressortant du calcul avec le barème «prêt» seront alloués; les
+montants cumulés n’excéderont pas les maximums fixés à l’annexe I;
+c) pour le temps de formation dépassant de plus de deux semestres la durée
+réglementaire des études, pour le perfectionnement professionnel en cours
+d’emploi, pour les deuxièmes formations universitaires, les formations
+postgrades, les doctorats et les stages préparant aux professions d’avocat
+ou de notaire, le calcul se fait selon les dispositions de la lettre b ci-devant;
+le montant résultant des calculs avec les barèmes «bourse et prêt» sera
+octroyé uniquement sous forme de prêt.
+Art. 9
+Limitation de l’aide
+1
+Aucune aide n’est allouée lorsque le revenu déterminant est supérieur à
+84'000 francs. Cette limite est augmentée de 6'000 francs par enfant à charge,
+à partir du deuxième.
+2
+Lorsque la fortune avant déduction des dettes excède 800'000 francs et
+qu’une aide est encore possible, elle ne sera allouée que sous forme de prêt.
 
 416.100
--3Art. 61
-Répartition de l’aide
-1
-Pour les apprentis et les élèves des écoles secondaires du deuxième degré et
-écoles assimilées, le calcul se fait en utilisant le barème "bourse".
-2
-Pour les autres catégories et les élèves des écoles privées, le calcul se fait en
-utilisant le barème "bourse" pour l'octroi des bourses et le barème "prêt" pour
-l'octroi des prêts. Le 70 pour cent du montant ressortant du calcul avec le barème "bourse" et le 50 pour cent du montant ressortant du calcul avec le barème "prêt" seront alloués.
-3
-Les montants cumulés n'excéderont pas les maximums fixés ci-devant.
-4
-Aucune aide n'est allouée lorsque le revenu déterminant est supérieur à
-84 000 francs. Cette limite est augmentée de 4 000 francs par enfant à charge,
-à partir du deuxième.
-5
-Lorsque la fortune avant déduction des dettes excède 800 000 francs et
-qu'une aide est encore possible, elle ne sera allouée que sous forme de prêt.
-6
-Les bourses et les prêts d'un montant inférieur à 500 francs ne seront pas
-alloués.
+-3-
 
-Section 2: Dispositions spéciales
-Art. 7
-Etudiants mariés, orphelins de père et mère
+Section 3:
+
+Dispositions spéciales
+
+Art. 10
+Etudiants mariés
 1
-Le montant maximum alloué à un étudiant marié s'élève à 24 000 francs. On
-y ajoute 3000 francs par enfant.
+Le montant maximum alloué à un étudiant marié s’élève à 24'000 francs. On
+y ajoute 4'000 francs par enfant.
 2
-Sont déduits de ces montants le 50 pour cent des ressources personnelles du
-requérant et de son conjoint pendant l'année pour laquelle il demande une
-aide, après déduction d'une franchise de 12 000 francs ainsi que le 50 pour
+Sont déduits de ces montants les 50 pour cent des ressources personnelles du
+requérant et de son conjoint pendant l’année pour laquelle il demande une
+aide, après déduction d’une franchise de 12'000 francs ainsi que les 50 pour
 cent de la contribution des parents selon les dispositions ci-devant.
 3
-Lorsque les deux conjoints sont aux études, leurs requêtes sont traitées séparément; toutefois, le montant maximum cumulé n'excédera pas les normes
-fixées à l'alinéa précédent.
+Lorsque les deux conjoints sont aux études, leurs requêtes sont traitées
+séparément et de la même manière que pour un étudiant célibataire; toutefois,
+le montant maximum cumulé n’excédera pas les normes fixées à l’alinéa 1.
 4
 Pour le requérant marié sans enfant et dont le conjoint ne se trouve pas en
-cours de formation et n'exerce aucune activité rémunérée, l'aide sera calculée
+cours de formation et n’exerce aucune activité rémunérée, l’aide sera calculée
 de la même manière que pour un étudiant célibataire.
 5
-Ces dispositions s'appliquent également aux étudiants veufs, séparés ou divorcés ayant des enfants.
-6
-Le montant maximum alloué à un orphelin de père et de mère s'élève à
-24 000 francs. Il sera déduit de ce montant les ressources personnelles du requérant pendant l'année pour laquelle il demande une aide.
-Art. 8
-Reprise d’une formation
+Ces dispositions s’appliquent également aux étudiants veufs, séparés ou
+divorcés ayant des enfants.
+Art. 11
+Orphelins de père et de mère
+Le montant maximum alloué à un orphelin de père et de mère s’élève à 24'000
+francs. Il sera déduit de ce montant les ressources personnelles du requérant
+pendant l’année pour laquelle il demande une aide.
+Art. 12
+Calcul partiellement indépendant des prestations parentales
 1
-Pour les requérants qui ont terminé une première formation professionnelle
-et acquis une indépendance financière par l'exercice d'une activité lucrative
-régulière durant trois ans au moins, il n'est plus tenu compte de la situation
-financière des parents.
-
-416.100
--42
-
-Celle-ci servira à déterminer la nature de l'aide selon les critères ci-après:
-– jusqu'à 44 999 francs de revenu déterminant 2/3
-l/3
-– de 45 000 francs à 59 999 francs
-l/2
+Il ne sera que partiellement tenu compte des prestations raisonnablement
+exigibles des parents lorsque la personne en formation a atteint l’âge de 25
+ans, qu’elle a déjà terminé une première formation donnant accès à un métier
+et qu’elle était financièrement indépendante pendant deux ans avant de
+commencer sa nouvelle formation.
+2
+Quatre années d’exercice d’une activité professionnelle assurant
+l’indépendance financière de la personne sollicitant une allocation sont
+équivalentes à une première formation donnant accès à un métier. Les autres
+conditions de l’alinéa 1 sont applicables.
+3
+Sont aussi équivalents à une activité professionnelle au sens des alinéas
+précédents la tenue de son ménage avec des mineurs ou des personnes
+nécessitant des soins, le service militaire, le service civil et le chômage.
+4
+Pour les requérants qui satisfont aux dispositions des alinéas précédents, il ne
+sera que partiellement tenu compte de la situation financière des parents pour
+fixer le montant de l’aide. Celle-ci servira à déterminer la nature de l’aide
+selon les critères ci-après:
+bourse
+prêts
+jusqu'à 44 999 francs de
+2/3
+1/3
+revenu déterminant
+de 45'000 francs à
 1/2
-– de 60 000 francs à 74 999 francs
+1/2
+59'999 francs
+de 60'000 francs à
 1/3
 2/3
-– de 75 000 francs à 119 999 francs
-la totalité sous forme
-de prêt
-– dès 120 000 francs
+
+416.100
+-474'999 francs
+de 75'000 francs à
+119'999 francs
+dès 120'000 francs
+
+la totalité sous forme de
+prêt
 plus aucune aide n'est
 allouée
-Art. 9
 
+Art. 13
 Perfectionnement à plein temps
-
-Les personnes qui suivent des cours de perfectionnement ou de recyclage à
-plein temps peuvent être mises au bénéfice des bourses et des prêts d'honneur
-conformément aux dispositions ci-devant.
-Art. 10
-
+Les personnes qui suivent des cours de perfectionnement, de réinsertion ou de
+réorientation professionnelle à plein temps peuvent être mises au bénéfice des
+bourses et des prêts d'études conformément aux dispositions de la présente
+ordonnance.
+Art. 14
 Perfectionnement en emploi
-
 1
-
-Les personnes fréquentant des cours de perfectionnement ou de recyclage en
-emploi (cours du soir, cours de maîtrise, etc.) peuvent bénéficier d'une aide
-financière de l'Etat sous forme de prêt d'honneur.
+Les personnes fréquentant des cours de perfectionnement, de réinsertion ou
+de réorientation professionnelle en emploi (cours du soir, cours de maîtrise,
+etc.) peuvent bénéficier d'une aide financière de l'Etat sous forme de prêt.
 2
 Les cours suivis doivent conduire à l'obtention d'un certificat ou diplôme
 reconnu par le Département de l'éducation, de la culture et du sport. L'aide
 correspond aux frais encourus par le requérant pour les taxes ou finances
-d'inscription, les livres, le matériel scolaire ou instruments de travail, les repas, les transports et les autres frais éventuels se rapportant à ces cours, à l'exception des pertes de salaires, de l'argent de poche et d'autres frais analogues.
+d'inscription, les livres, le matériel scolaire ou instruments de travail, les
+repas, les transports et les autres frais éventuels se rapportant à ces cours, à
+l'exception des pertes de salaires, de l'argent de poche et d'autres frais
+analogues.
 3
-Aucune aide n'est accordée si les frais de cours sont inférieurs à 3 000 francs
-(on admet dans ces cas que le requérant est à même de prendre en charge ces
-frais).
+Aucune aide n'est accordée si les frais prévus à l’alinéa 2 sont inférieurs à
+4'000 francs.
 4
 Aucune aide n'est accordée non plus si le requérant dispose d'un revenu net
-pendant l’année pour laquelle il demande une aide, supérieur à 36 000 francs.
+pendant l'année pour laquelle il demande une aide, supérieur à 36'000 francs.
 Pour les personnes mariées, le revenu net du couple ne doit pas dépasser
-55 000 francs. Ces deux limites sont augmentées de 5 000 francs par enfant à
+55'000 francs. Ces deux limites sont augmentées de 6'000 francs par enfant à
 charge.
-5
-Si des circonstances spéciales le justifient, la commission peut déroger aux
-normes ci-dessus. Dans ces cas, les prêts accordés portent intérêt à 4 pour cent
-dès la fin du recyclage ou du perfectionnement.
-Art. 11
+Art. 15
+Remboursement des prêts et paiements des intérêts
 1
-
-Publication de thèses
-
-Des subsides peuvent être accordés pour la publication de thèses.
+Les prêts sont remboursables dans un délai maximum de dix ans dès le début
+de la troisième année civile suivant la fin des études par mensualités d’au
+moins 300 francs les trois premières années et d’au moins 400 francs par la
+suite.
 2
-Le montant maximum alloué est de 5 000 francs. Ce montant sera réduit de
-300 francs pour chaque tranche de 1 000 francs de revenu du requérant supérieur à 40 000 francs. La fortune nette du requérant sera prise en considération
-pour l/l0 et ajoutée au revenu après déduction d'une franchise de 20 000
-francs.
+Ils portent un intérêt au taux de trois pour cent dès le début de l’obligation de
+rembourser.
+3
+L’intérêt est calculé à la fin de chaque année et communiqué à l’intéressé.
+Les intérêts courus sont exigibles à chaque échéance de cinq ans à compter du
+début de l’obligation de rembourser mais au plus tard à l’échéance du contrat
+de prêt.
 
 416.100
--53
+-5-
 
-Il n'est pas tenu compte de la situation financière des parents. Celle-ci servira
-toutefois à déterminer la nature de l'aide selon les critères ci-après:
-bourse
-prêt
-– jusqu'à 44 999 francs de revenu déterminant
-2/3
-l/3
-– de 45 000 francs à 59 999 francs
-l/2
-1/2
-– de 60 000 francs à 74 999 francs
-1/3
-2/3
-– de 75 000 francs à 119 999 francs
-la totalité sous
-forme de prêt
-– dès 120 000 francs
-plus aucune aide
-n'est allouée
-4
-La commission tiendra compte des montants éventuellement versés par le
-conseil de la culture ou par tout autre organisme similaire.
-5
-La demande d'aide devra être déposée au secrétariat avant la publication de
-la thèse. Aucun versement rétroactif ne sera effectué. Le requérant est tenu de
-tenir à la disposition du secrétariat de la commission un certain nombre
-d'exemplaires de son ouvrage.
-Art. 121
-Remboursement des prêts d’honneur
-1
-Les prêts d'honneur sont remboursables dès le début de la troisième année
-suivant la fin des études par mensualités de 300 francs les trois premières années et de 400 francs par la suite. Ils portent un intérêt au taux de quatre pour
-cent dès le début de l'obligation de rembourser.
-2
-L'intérêt pour les prêts spéciaux est fixé à cinq pour cent. Il est calculé dès la
-date du versement
+Section 4:
 
-Section 3: Procédure
-Art. 13
+Procédure
+
+Art. 16
 Présentation des demandes
 1
-Les demandes de subsides doivent être adressées sur formulaire ad hoc au
-Département de l'instruction publique, à l'intention de la commission, dans les
+Les demandes d’allocations doivent être adressées au service compétent du
+Département de l’éducation, de la culture et du sport, en principe, dans les
 délais suivants:
-– jusqu'au 25 juillet pour les personnes commençant leur formation en automne;
-–- jusqu'au 20 février pour les personnes commençant leur formation au printemps.
+a) jusqu'au 25 juillet pour les personnes commençant leur formation en
+automne;
+b) jusqu'au 20 février pour les personnes commençant leur formation au
+printemps.
 2
 Elles doivent être renouvelées annuellement.
 3
-Si une demande est présentée tardivement, les subsides sont calculés pour le
-reste de l'année de formation à accomplir.
+Selon les cas, les pièces suivantes seront jointes au dossier:
+a) une déclaration officielle attestant l’inscription à l’école ou l’établissement
+fréquenté;
+b) le contrat d’apprentissage;
+c) un plan financier.
 4
-Les subsides ne sont pas alloués avec effet rétroactif.
-Art. 14
-Commission
-1
-Les bourses et les prêts d'honneur sont attribués par une commission comprenant de neuf à onze membres nommés par le Conseil d'Etat. Il sera tenu
-compte dans la composition d'une juste représentation des régions et des divers milieux intéressés.
+L’organe compétent peut exiger d’autres pièces justificatives et requérir, si
+nécessaire, l’avis d’un expert en matière d’orientation professionnelle.
+5
+Si une demande est présentée après le début de la formation, les allocations
+sont calculées pour le reste de l'année de formation à accomplir.
+6
+Les allocations ne sont pas allouées avec effet rétroactif.
+Art. 17
+Notification des décisions
+En principe les décisions sont notifiées dans un délai de trois mois à compter
+du dépôt de la demande, dans les délais fixés à l’article 16.
+Art. 18
+Dispositions finales
+La présente ordonnance abroge le règlement pour le calcul des bourses et des
+prêts d’honneur du 16 juin 2000. Elle sera publiée au Bulletin officiel pour
+entrer en vigueur le 1er juillet 2011.
+Ainsi arrêté en Conseil d'Etat, à Sion, le 24 juin 2011.
+Le président du Conseil d’Etat: Jacques Melly
+Le chancelier d’Etat: Philipp Spörri
 
 416.100
--62
+-6-
 
-Dans des cas particuliers et, pour de justes motifs, la commission peut déroger aux dispositions du présent règlement.
-Art. 15
-Dispositions finales
-Le présent règlement abroge celui du 5 juin 1996. Il sera publié au Bulletin
-officiel pour entrer en vigueur au début de l’année scolaire 2000-2001.
-Ainsi arrêté en Conseil d’Etat, à Sion, le 16 juin 2000.
-Le président du Conseil d'Etat: Jean-René Fournier
-Le chancelier d'Etat: Henri v. Roten
-Intitulé et modifications
+Annexe I
+Montants maximums alloués
 
-Publication
+Les montants maximums alloués à titre de bourses et de prêts
+d’études sont les suivants:
+Genre de formation
 
-R pour le calcul des bourses et des prêts
-d’honneur du 16 juin 2000
-1
-modification du 28 mai 2003: n.t.: art. 4, 6, 12
-2
-modification du 8 juin 2005: n.t.: art. 1, 3
-3
-modification du 9 juin 2010 : n.t.: annexe
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+Montants maximums
+servant de base aux
+calculs
 
-RO/VS 2000, 210
-RO/VS 2003, 206
-RO/VS 2005, 230
-BO No 26/2010
+a) la préparation à la formation, à la condition
+qu’elle débute après l’achèvement de la scolarité
+obligatoire;
+la fréquentation d’une classe de l’enseignement
+secondaire I dans une autre région linguistique ou
+d’une structure sport-arts-formation;
+l’apprentissage;
+la formation secondaire du deuxième degré;
+- sur place
+3'400 francs
+- repas de midi à la maison avec frais de
+4'300 francs
+déplacement
+- repas de midi à l’extérieur
+6'100 francs
+- pension et logement hors de la famille
+9'300 francs
+- pension et logement hors du canton
+12'000 francs
+b) étudiants de la HEVs et des écoles du canton
+assimilées;
+- sur place
+5'000 francs
+- repas de midi à la maison avec frais de
+6'000 francs
+déplacement
+- repas de midi à l’extérieur
+8'500 francs
+- pension et logement hors de la famille
+14'700 francs
+c) formation tertiaire hors du canton
+16'000 francs
+d) dans les cas où des apprentis ou des étudiants suivent une formation pour
+laquelle un écolage de plus de 6'000 francs est exigé, le montant
+maximum est augmenté du 75 pour cent de la part de cet écolage,
+dépassant 6'000 francs.
+Ce montant ne sera toutefois pas supérieur à 9'000 francs. Dans le cas où
+une telle formation existe en Valais, dans la même langue, il est tenu
+compte en principe de l’écolage perçu par cette école située sur le
+territoire du canton.
 
-Entrée en
-vigueur
-9.2000
-9.2003
-9.2005
-9.2010
+416.100
+-7-
 
-Annexe3
+Annexe II
 Tableau de la contribution des parents
-Revenu déterminant en francs
+Revenu déterminant en
+francs
+26'000
+30'000
+35'000
+40'000
+45'000
+50'000
+55'000
+60'000
+65'000
+70'000
+75'000
+80'000
+85'000
+90'000
+95'000
+100'000
+105'000
+110'000
+115'000 et plus
 
-30 000.–
-35 000.–
-40 000.–
-45 000.–
-50 000.–
-55 000.–
-60 000.–
-65 000.–
-70 000.–
-75 000.–
-80 000.–
-85 000.–
-90 000.–
-95 000.–
-100 000.–
-105 000.–
-110 000.–
-115 000.–
-120 000.– et plus
+Powered by TCPDF (www.tcpdf.org)
 
 Contribution des parents en francs
-barème "bourse"
-
-barème "prêt"
-
-278.–
-1 868.–
-3 651.–
-5 480.–
-7 374.–
-9 670.–
-12 842.–
-16 222.–
-19 668.–
-22 993.–
-26 239.–
-29 699.–
-33 749.–
-38 049.–
-42 549.–
-47 049.–
-51 549.–
-55 619.–
+Barème «bourse»
+278
+1'533
+3'280
+5'100
+6'982
+9'110
+12'202
+15'502
+18'986
+22'313
+25'296
+28'899
+32'899
+37'149
+41'649
+46'149
+50'649
+55'149
 50 %
 
-139.–
-934.–
-1 825.–
-2 740.–
-3 687.–
-4 835.–
-6 421.–
-8 111.–
-9 834.–
-11 496.–
-13 119.–
-14 849.–
-16 874.–
-19 024.–
-21 274.–
-23 524.–
-25 774.–
-27 809.–
-25 %
+Barème «prêt»
+222
+1'226
+2'624
+4'080
+5'585
+7'288
+9'761
+12'401
+15'188
+17'850
+20'236
+23'119
+26'319
+29'719
+33'319
+36'919
+40'519
+44'119
+40 %
