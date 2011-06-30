@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2011-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110607/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110607-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 7 giugno 2011)
+del 16 maggio 2007 (Stato 1° luglio 2011)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -247,11 +247,10 @@ del 30.11.2007, pag. 49;
 
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFV del 9 nov. 2010 (RU 2010 5097).
 Aggiornato dai n. I delle O dell’UFV del 25 nov. 2010 (RU 2010 5541), del 10 dic. 2010
-(RU 2010 6291), dal n. I cpv. 1 dell’O dell’UFV del 2 mar. 2011 (RU 2011 947), dai n. I
-delle O dell’UFV del 4 mar. 2011 (RU 2011 955), del 24 mar. 2011 (RU 2011 1267), del
-30 mar. 2011 (RU 2011 1301), del 14 apr. 2011 (RU 2011 1571), del 9 mag. 2011 (RU
-2011 1795), del 25 mag. 2011 (RU 2011 2337) e del 6 giu. 2011, in vigore dal 7 giu. 2011
-(RU 2011 2413).
+(RU 2010 6291), del 2 mar. 2011 (RU 2011 947), del 4 mar. 2011 (RU 2011 955),
+del 24 mar. 2011 (RU 2011 1267), del 30 mar. 2011 (RU 2011 1301), del 14 apr. 2011
+(RU 2011 1571), del 9 mag. 2011 (RU 2011 1795), del 25 mag. 2011 (RU 2011 2337) e
+del 6 giu. 2011, in vigore dal 7 giu. 2011 (RU 2011 2413).
 
 916.443.106
 
@@ -1189,13 +1188,10 @@ Agricoltura
 
 Testo normativo dell’UE
 
-modificato in ultimo dal regolamento (CE) n. 1250/2008 della
-Commissione del 12 dicembre 2008 che modifica
-il regolamento (CE) n. 2074/2005 per quanto riguarda le
-condizioni di certificazione per le importazioni di prodotti della
-pesca, molluschi bivalvi, echinodermi, tunicati e gasteropodi
-marini vivi destinati al consumo umano, GU L 337 del
-16.12.2008, pag. 31.
+modificato in ultimo dal regolamento (UE) n. 15/2011 della
+Commissione, del 10 gennaio 2011, che modifica il regolamento (CE) n. 2074/2005 per quanto riguarda i metodi di
+analisi riconosciuti per la rilevazione delle biotossine marine
+nei molluschi bivalvi vivi, GU L 6 dell’11.1.2011, pag. 3.
 19. latte
 
 Regolamento (UE) n. 605/2010 della Commissione, del
@@ -1240,6 +1236,15 @@ n. 1774/2002 (regolamento sui sottoprodotti di origine animale), GU L 300 del 14
 modificato in ultimo dalla direttiva 2010/63/UE del Parlamento
 europeo e del Consiglio, del 22 settembre 2010, sulla protezione degli animali utilizzati a fini scientifici, GU L 276 del
 20.10.2010, pag. 33.
+Regolamento (UE) n. 142/2011 della Commissione, del
+25 febbraio 2011, recante disposizioni di applicazione del
+regolamento (CE) n. 1069/2009 del Parlamento europeo e del
+Consiglio recante norme sanitarie relative ai sottoprodotti di
+origine animale e ai prodotti derivati non destinati al consumo
+umano, e della direttiva 97/78/CE del Consiglio per quanto
+riguarda taluni campioni e articoli non sottoposti a controlli
+veterinari alla frontiera, versione della GU L 54 del 26.2.2011,
+pag. 1.
 
 18
 
@@ -1251,15 +1256,6 @@ Categoria
 
 Testo normativo dell’UE
 
-Regolamento (UE) n. 142/2011 della Commissione, del
-25 febbraio 2011, recante disposizioni di applicazione del
-regolamento (CE) n. 1069/2009 del Parlamento europeo e del
-Consiglio recante norme sanitarie relative ai sottoprodotti di
-origine animale e ai prodotti derivati non destinati al consumo
-umano, e della direttiva 97/78/CE del Consiglio per quanto
-riguarda taluni campioni e articoli non sottoposti a controlli
-veterinari alla frontiera, versione della GU L 54 del 26.2.2011,
-pag. 1.
 Decisione 2007/453/CE della Commissione, del 29 giugno
 2007, che fissa la qualifica sanitaria con riguardo alla BSE di
 uno Stato membro, di un paese terzo o di una delle loro regioni
@@ -1307,27 +1303,25 @@ deroga al regolamento (CE) n. 852/2004 del Parlamento
 europeo e del Consiglio e modifica dei regolamenti (CE)
 n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005,
 pag. 27;
+modificato in ultimo dal regolamento (UE) n. 15/2011 della
+Commissione, del 10 gennaio 2011, che modifica il regolamento (CE) n. 2074/2005 per quanto riguarda i metodi di analisi
+riconosciuti per la rilevazione delle biotossine marine nei
+molluschi bivalvi vivi, GU L 6 dell’11.1.2011, pag. 3.
+Decisione 2006/199/CE della Commissione, del 22 febbraio
+2006, che stabilisce condizioni particolari d’importazione dei
+prodotti della pesca originari degli Stati Uniti d’America,
+versione della GU L 71 del 10.3.2006, pag. 17.
 
 19
 
 916.443.106
 
-Categoria
-
 Agricoltura
+
+Categoria
 
 Testo normativo dell’UE
 
-modificato in ultimo dal regolamento (CE) n. 1250/2008 della
-Commissione, del 12 dicembre 2008, che modifica il regolamento (CE) n. 2074/2005 per quanto riguarda le condizioni di
-certificazione per le importazioni di prodotti della pesca,
-molluschi bivalvi, echinodermi, tunicati e gasteropodi marini
-vivi destinati al consumo umano, GU L 337 del 16.12.2008,
-pag. 31.
-Decisione 2006/199/CE della Commissione, del 22 febbraio
-2006, che stabilisce condizioni particolari d’importazione dei
-prodotti della pesca originari degli Stati Uniti d’America,
-versione della GU L 71 del 10.3.2006, pag. 17.
 24. cosce di rana e lumache
 
 Regolamento (CE) n. 2074/2005 della Commissione, del
@@ -1338,14 +1332,12 @@ controlli ufficiali a norma dei regolamenti del Parlamento
 europeo e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004,
 deroga al regolamento (CE) n. 852/2004 del Parlamento
 europeo e del Consiglio e modifica dei regolamenti (CE)
-n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.11.2005,
+n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005,
 pag. 27;
-modificato in ultimo dal regolamento (CE) n. 1250/2008 della
-Commissione del 12 dicembre 2008 che modifica il regolamento (CE) n. 2074/2005 per quanto riguarda le condizioni di
-certificazione per le importazioni di prodotti della pesca,
-molluschi bivalvi, echinodermi, tunicati e gasteropodi marini
-vivi destinati al consumo umano, GU L 337 del 16.12.2008,
-pag. 31.
+modificato in ultimo dal regolamento (UE) n. 15/2011 della
+Commissione, del 10 gennaio 2011, che modifica il regolamento (CE) n. 2074/2005 per quanto riguarda i metodi di
+analisi riconosciuti per la rilevazione delle biotossine marine
+nei molluschi bivalvi vivi, GU L 6 dell’11.1.2011, pag. 3.
 
 25. sperma, ovuli ed embrioni delle specie ovina e
 caprina
@@ -1372,23 +1364,16 @@ deroga al regolamento (CE) n. 852/2004 del Parlamento
 europeo e del Consiglio e modifica dei regolamenti (CE)
 n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005,
 pag. 27;
+modificato in ultimo dal regolamento (UE) n. 15/2011 della
+Commissione, del 10 gennaio 2011, che modifica il regolamento (CE) n. 2074/2005 per quanto riguarda i metodi di
+analisi riconosciuti per la rilevazione delle biotossine marine
+nei molluschi bivalvi vivi, GU L 6 dell’11.1.2011, pag. 3.
 
 20
 
 916.443.106
 
 Ordinanza sui controlli OITE
-
-Categoria
-
-Testo normativo dell’UE
-
-modificato in ultimo dal regolamento (CE) n. 1250/2008 della
-Commissione, del 12 dicembre 2008, che modifica il regolamento (CE) n. 2074/2005 per quanto riguarda le condizioni di
-certificazione per le importazioni di prodotti della pesca,
-molluschi bivalvi, echinodermi, tunicati e gasteropodi marini
-vivi destinati al consumo umano, GU L 337 del 16.12.2008,
-pag. 31.
 
 4. Paesi terzi che beneficiano di agevolazioni sui certificati veterinari
 ufficiali
@@ -1433,17 +1418,6 @@ modificata in ultimo dalla decisione 2010/611/UE della
 Commissione, dell’8 ottobre 2010, che modifica la decisione
 2006/241/CE per quanto riguarda le importazioni di guano
 dal Madagascar, GU L 266 del 9.10.2010, pag. 62.
-
-21
-
-916.443.106
-
-Categoria
-
-Agricoltura
-
-Testo normativo dell’UE
-
 Regolamento di esecuzione (UE) n. 297/2011 della
 Commissione, del 25 marzo 2011, che impone condizioni
 speciali per l’importazione di alimenti per animali e prodotti
@@ -1455,6 +1429,17 @@ n. 506/2011 della Commissione, del 23 maggio 2011, che
 modifica il regolamento (UE) n. 297/2011 che impone condizioni speciali per l’importazione di alimenti per animali e
 prodotti alimentari originari del Giappone o da esso provenienti, a seguito dell’incidente alla centrale nucleare di
 Fukushima, GU L 136 del 24.5.2011, pag. 52.
+
+21
+
+916.443.106
+
+Agricoltura
+
+Categoria
+
+Testo normativo dell’UE
+
 2. carni fresche di pollame,
 ratiti, selvaggina da penna
 selvatica e d’allevamento;
@@ -1507,6 +1492,16 @@ Decisione 2008/630/CE della Commissione, del 24 luglio
 2008, relativa a misure urgenti da applicare ai crostacei
 importati dal Bangladesh destinati al consumo umano, versione
 della GU L 205 dell’1.8.2008, pag. 49.
+Decisione 2010/387/UE della Commissione, del 12 luglio
+2010, che modifica la decisione 2008/630/CE relativa a misure
+urgenti da applicare ai crostacei importati dal Bangladesh
+destinati al consumo umano, versione della GU L 178 del
+13.7.2010, pag. 31.
+Decisione 2010/220/UE della Commissione, del 16 aprile
+2010, relativa a misure d’emergenza che si applicano alle
+partite di prodotti della pesca d’allevamento importati
+dall’Indonesia e destinati al consumo umano, versione della
+GU L 97 del 17.4.2010, pag. 17.
 
 22
 
@@ -1518,16 +1513,6 @@ Categoria
 
 Testo normativo dell’UE
 
-Decisione 2010/387/UE della Commissione, del 12 luglio
-2010, che modifica la decisione 2008/630/CE relativa a misure
-urgenti da applicare ai crostacei importati dal Bangladesh
-destinati al consumo umano, versione della GU L 178 del
-13.7.2010, pag. 31.
-Decisione 2010/220/UE della Commissione, del 16 aprile
-2010, relativa a misure d’emergenza che si applicano alle
-partite di prodotti della pesca d’allevamento importati
-dall’Indonesia e destinati al consumo umano, versione della
-GU L 97 del 17.4.2010, pag. 17.
 Decisione 2010/381/UE della Commissione, dell’8 luglio 2010,
 relativa a misure urgenti da applicare alle partite di prodotti
 dell’acquicoltura importati dall’India e destinati al consumo
