@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Ordinanza del DFI del 29 novembre 1976 sulla consegna di mezzi ausiliari da parte dell'assicurazione per l'invalidità (OMAI)"
 short: "OMAI"
 lang: "it"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20100401-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’assicurazione per l’invalidità
 831.232.51
 
 (OMAI)1
-del 29 novembre 1976 (Stato 1° aprile 2010)
+del 29 novembre 1976 (Stato 1° luglio 2011)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 14 dell’ordinanza del 17 gennaio 19612 sull’assicurazione per
@@ -285,14 +285,21 @@ da parte dell’assicurazione per l’invalidità (OMA) è abrogata.
 Disposizione transitoria della modifica del 22 novembre 200719
 Per i letti azionati elettricamente noleggiati prima del 1° gennaio 2008, l’assicurazione rimborsa le spese di locazione alle condizioni attuali fino al 31 dicembre 2008.
 
+Disposizione transitoria della modifica del 25 maggio 201120
+Per le richieste di protesizzazione con apparecchi acustici inoltrate prima dell’entrata
+in vigore della modifica del 25 maggio 2011, quest’ultima si applica alla scadenza di
+un periodo di sei anni a contare dalla consegna dell’apparecchio.
+
 17
 18
 19
+20
 
 Nuovo testo giusta il n. I dell’O del DFI del 6 nov. 1998, in vigore dal 1° gen. 1999
 (RU 1998 3024).
 [RU 1972 1956]
 RU 2007 6039
+RU 2011 2665
 
 5
 
@@ -300,7 +307,7 @@ RU 2007 6039
 
 Assicurazione per l’invalidità
 
-Allegato20
+Allegato21
 
 Lista dei mezzi ausiliari
 1
@@ -353,7 +360,7 @@ Ortesi cervicali
 
 …
 
-20
+21
 
 6
 
@@ -362,8 +369,9 @@ Aggiornato dai n. I delle O del DFI del 21 set. 1982 (RU 1982 1931), del 2 ago. 
 del 9 ott. 1992 (RU 1992 2406), dell’8 gen. 1996 (RU 1996 768), dal n. II dell’O del DFI
 del 19 dic. 1996 (RU 1997 563), dai n. I delle O del DFI del 16 dic. 1999 (RU 2000 616),
 del 18 dic. 2000 (RU 2000 3085), del 17 nov. 2003 (RU 2003 4069), dal n. II dell’O del
-DFI del 22 nov. 2007 (RU 2007 6039), dai n. I delle O del DFI del 24 nov. 2009
-(RU 2009 6555) e del 17 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1053).
+DFI del 22 nov. 2007 (RU 2007 6039), dai n. I delle O del DFI del 24 nov. 2009 (RU
+2009 6555), del 17 mar. 2010 (RU 2010 1053) e del 25 mag. 2011, in vigore dal 1° lug.
+2011 (RU 2011 2665).
 
 Consegna di mezzi ausiliari
 
@@ -444,13 +452,59 @@ Assicurazione per l’invalidità
 Apparecchi acustici in caso d’ipoacusia
 se, grazie a questo apparecchio, l’acutezza uditiva può essere migliorata
 considerevolmente e l’assicurato può comunicare più facilmente con
-l’ambiente circostante. Consegna in prestito. Rimborso secondo la convenzione tariffale conclusa con lo «Schweizerischer Fachverband der Hörgeräteakustik» e lo «Hörzentralen-Verband der Schweiz»
-(AKUSTIKA/HZV). Sussidio per le batterie: 60 franchi l’anno per
-apparecchi monoauricolari e 120 franchi l’anno per apparecchi biauricolari.
-Sussidio per le batterie per impianti cocleari: 485 franchi l’anno o,
-se documentate, le spese effettive fino ad un importo di 970 franchi l’anno.
-Sussidio per le batterie per impianti FM: 60 franchi l’anno.
+l’ambiente circostante. L’assicurato ha diritto a un rimborso forfettario che
+può richiedere al massimo ogni 6 anni, a meno che una modifica sostanziale
+dell’acutezza uditiva renda necessaria la sostituzione dell’apparecchio prima
+del termine. Gli apparecchi acustici devono essere consegnati da specialisti.
+Il forfait ammonta a 840 franchi per la protesizzazione con apparecchi
+monoauricolari e a 1650 per la protesizzazione con apparecchi biauricolari,
+escluse le spese per le riparazioni e le batterie.
+Il forfait annuo per le batterie ammonta a 40 franchi per gli apparecchi
+monoauricolari e a 80 per gli apparecchi biauricolari.
+Il forfait per le riparazioni da parte del fabbricante ammonta a 200 franchi
+per danni elettronici e a 130 per tutti gli altri danni. Entrambi gli importi
+forfettari sono concessi al più presto a partire dal secondo anno d’uso
+dell’apparecchio.
+L’Ufficio federale delle assicurazioni sociali allestisce un elenco degli
+apparecchi acustici che rispondono ai requisiti dell’assicurazione e per i
+quali è ammesso il versamento di un forfait.
+Per l’acquisto e la riparazione degli apparecchi acustici, gli importi forfettari
+sono versati dietro presentazione dell’importo totale della fattura e dei
+relativi documenti giustificativi.
 
+5.07.1 Apparecchi acustici impiantati o ad ancoraggio osseo
+L’Ufficio federale delle assicurazioni sociali stabilisce la partecipazione
+dell’assicurazione alle componenti esterne degli apparecchi acustici impiantati o ad ancoraggio osseo e agli impianti dell’orecchio medio.
+Il forfait di prestazione per l’adattamento e le prestazioni successive degli
+apparecchi acustici ad ancoraggio osseo e degli impianti dell’orecchio medio
+ammonta a 1000 franchi.
+Il forfait è versato dietro presentazione dell’importo totale della fattura e dei
+relativi documenti giustificativi.
+Forfait annuo per le batterie per impianti cocleari: 400 franchi per gli apparecchi monoauricolari, 800 per gli apparecchi biauricolari. Forfait annuo per
+le batterie per apparecchi acustici ad ancoraggio osseo e impianti
+dell’orecchio medio: 60 franchi per gli apparecchi monoauricolari, 120 per
+gli apparecchi biauricolari.
+5.07.2* Regolamentazione dei casi di rigore
+L’Ufficio federale delle assicurazioni sociali definisce in quali casi possono
+essere versati forfait superiori all’importo previsto al N. 5.07 per la protesizzazione con apparecchi monoauricolari e biauricolari.
+
+8
+
+Consegna di mezzi ausiliari
+
+831.232.51
+
+5.07.3 Apparecchi acustici per assicurati di età inferiore ai 18 anni
+L’importo massimo rimborsato per l’apparecchio e la successiva assistenza
+ammonta a 2830 franchi per la protesizzazione con apparecchi monoauricolari e a 4170 per la protesizzazione con apparecchi biauricolari, IVA
+compresa. Il contributo può essere chiesto al massimo ogni 6 anni, a meno
+che una modifica sostanziale dell’acutezza uditiva renda necessaria la sostituzione dell’apparecchio prima del termine.
+Il contributo è versato direttamente agli audioprotesisti specializzati in
+acustica pediatrica abilitati conformemente all’ordinanza del 25 maggio
+201122 sull’abilitazione degli audioprotesisti specializzati in acustica pediatrica.
+Il sussidio annuo per le batterie ammonta a 60 franchi per gli apparecchi
+monoauricolari e a 120 per gli apparecchi biauricolari.
+Le spese per le riparazioni sono rimborsate conformemente al N. 5.07.
 5.08
 
 Apparecchi ortofonici dopo laringectomia
@@ -466,7 +520,7 @@ Occhiali e lenti a contatto
 7.01* Occhiali
 se costituiscono un complemento importante di provvedimenti sanitari
 d’integrazione. Il sussidio massimo per la montatura ammonta a 150 franchi.
-7.02* Lenti a contatto21
+7.02* Lenti a contatto23
 in caso di sostituzione indispensabile di occhiali e se sono subordinate alla
 condizione di costituire un complemento importante di provvedimenti
 sanitari d’integrazione.
@@ -481,24 +535,27 @@ Carrozzelle
 
 Rimborso secondo la convenzione tariffale conclusa con la Federazione delle associazioni svizzere del commercio e dell’industria della tecnologia medica (FASMED)
 e l’ASTO.
+
+22
+23
+
+RS 831.201.26
+RU 1996 2448
+
+9
+
+831.232.51
+
 9.01
+
+Assicurazione per l’invalidità
 
 Carrozzelle senza motore
 se, anziché una carrozzella, viene fornito un buggy per bambini,
 la partecipazione alle spese per bambini di età inferiore ai 30 mesi ammonta
 a 300 franchi. Consegna in prestito.
 
-21
-
-8
-
-RU 1996 2448
-
-Consegna di mezzi ausiliari
-
 9.02
-
-831.232.51
 
 Carrozzelle con motore elettrico
 per gli assicurati che non possono utilizzare una carrozzella usuale e sono in
@@ -538,17 +595,16 @@ a 80 e a 30 franchi al mese. Se le spese annue per il veterinario superano i
 360 franchi, la differenza è rimborsata soltanto dietro presentazione dei
 documenti giustificativi.
 11.03 …
+10
+
+Consegna di mezzi ausiliari
+
+831.232.51
+
 11.04 Apparecchi per la riproduzione di supporti sonori
 destinati ai ciechi e alle persone fortemente menomate alla vista per
 riprodurre testi registrati su nastro magnetico. Il sussidio massimo ammonta
 a 200 franchi. Consegna in prestito.
-
-9
-
-831.232.51
-
-Assicurazione per l’invalidità
-
 11.05* Apparecchi per la riproduzione di supporti sonori
 destinati ai ciechi e alle persone fortemente menomate alla vista se
 l’invalidità rende necessari tali apparecchi per svolgere un’attività lucrativa
@@ -562,8 +618,6 @@ dell’assicurato. Consegna in prestito.
 11.07 Occhiali-lente, binocoli e lenti filtranti
 se solo con questo ausilio le persone colpite da forte ambliopia riescono a
 leggere o il medesimo ne migliora notevolmente le capacità visive.
-11.08 …
-11.09 …
 
 12
 
@@ -583,22 +637,22 @@ misure architettoniche quale ausilio per recarsi al lavoro
 
 13.01* Strumenti di lavoro e apparecchi domestici resi necessari dall’invalidità;
 installazioni, accessori e adeguamenti indispensabili all’uso di apparecchi e
-macchine
-se sono consegnati apparecchi di cui necessitano anche i non disabili,
-l’assicurato deve partecipare alle spese. I mezzi ausiliari le cui spese
-d’acquisto sono inferiori a 400 franchi sono a carico dell’assicurato.
+macchine.
+L’assicurato partecipa alle spese di acquisto di modelli standard di apparecchi di cui necessitano anche i non disabili. I mezzi ausiliari le cui spese di
+acquisto sono inferiori a 400 franchi sono a carico dell’assicurato. Il contributo annuo dell’assicurazione all’acquisto di batterie per gli impianti FM
+ammonta a 40 franchi.
+
+11
+
+831.232.51
+
+Assicurazione per l’invalidità
+
 13.02* Sedili, letti e sostegni per la posizione eretta adattati individualmente alla
 menomazione
 se sono consegnati apparecchi di cui necessitano anche i non disabili,
 l’assicurato deve partecipare alle spese. I mezzi ausiliari le cui spese
 d’acquisto sono inferiori a 400 franchi sono a carico dell’assicurato.
-
-10
-
-Consegna di mezzi ausiliari
-
-831.232.51
-
 13.03* Superfici di lavoro adeguate individualmente alla menomazione
 se sono consegnati apparecchi di cui necessitano anche i non disabili,
 l’assicurato deve partecipare alle spese. I mezzi ausiliari le cui spese
@@ -613,8 +667,6 @@ luogo di lavoro o di formazione scolastica o professionale
 se consentono all’assicurato di compiere il tragitto per recarsi sul luogo di
 lavoro o di formazione scolastica o professionale oppure di svolgere le
 mansioni consuete. Consegna in prestito.
-13.06* …
-13.07* …
 
 14
 
@@ -635,11 +687,11 @@ Vengono rimborsate le spese d’acquisto di un letto fino a un importo di
 2500 franchi. Il sussidio alle spese di fornitura del letto azionato
 elettricamente è di 250 franchi.
 
-11
+12
+
+Consegna di mezzi ausiliari
 
 831.232.51
-
-Assicurazione per l’invalidità
 
 14.04 Modifiche architettoniche nell’appartamento dell’assicurato rese necessarie
 dall’invalidità
@@ -684,11 +736,11 @@ se l’assicurato, affetto da paralisi, non può leggere libri da solo e necessi
 un tale apparecchio per riprodurre la documentazione sonora registrata.
 Il sussidio massimo ammonta a 200 franchi. Consegna in prestito.
 
-12
-
-Consegna di mezzi ausiliari
+13
 
 831.232.51
+
+Assicurazione per l’invalidità
 
 15.04 Volta pagine
 per gli assicurati che adempiono le condizioni di cui al n. 15.03 e
@@ -718,10 +770,4 @@ che non possono sostenere la testa e il busto
 la partecipazione alle spese per bambini fino a 12 anni compiuti e di altezza
 inferiore a 150 cm ammonta a 200 franchi.
 
-13
-
-831.232.51
-
 14
-
-Assicurazione per l’invalidità

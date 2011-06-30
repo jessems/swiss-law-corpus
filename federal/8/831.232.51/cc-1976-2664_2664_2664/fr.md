@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Ordonnance du DFI du 29 novembre 1976 concernant la remise de moyens auxiliaires par l'assurance-invalidité (OMAI)"
 short: "OMAI"
 lang: "fr"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20100401-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par l’assurance-invalidité
 831.232.51
 
 (OMAI1)
-du 29 novembre 1976 (Etat le 1er avril 2010)
+du 29 novembre 1976 (Etat le 1er juillet 2011)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 14 du règlement du 17 janvier 19612 sur l’assurance-invalidité (RAI),
@@ -305,11 +305,17 @@ Disposition transitoire de la modification du 22 novembre 200719
 Pour les lits électriques loués avant le 1er janvier 2008, l’assurance prend en charge
 les frais aux conditions actuelles jusqu’au 31 décembre 2008 au plus tard.
 
+Disposition transitoire de la modification du 25 mai 201120
+La modification du 25 mai 2011 est applicable aux demandes en vue d’un appareillage auditif déposées avant la date de son entrée en vigueur à l’échéance d’une
+période de six ans à compter de la remise.
+
 18
 19
+20
 
 [RO 1972 1776]
 RO 2007 6039
+RO 2011 2665
 
 5
 
@@ -317,7 +323,7 @@ RO 2007 6039
 
 Assurance-invalidité
 
-Annexe20
+Annexe21
 
 Liste des moyens auxiliaires
 1
@@ -367,7 +373,7 @@ l’être qu’insuffisamment.
 
 3
 
-20
+21
 
 6
 
@@ -380,8 +386,9 @@ Mise à jour selon le ch. I des O du DFI du 21 sept. 1982 (RO 1982 1931), du 2 a
 du 9 oct. 1992 (RO 1992 2406), du 8 janv. 1996 (RO 1996 768), le ch. II de l’O du DFI
 du 19 déc. 1996 (RO 1997 563), le ch. I des O du DFI du 16 déc. 1999 (RO 2000 616), du
 18 déc. 2000 (RO 2000 3085), du 17 nov. 2003 (RO 2003 4069), le ch. II de l’O du DFI
-du 22 nov. 2007 (RO 2007 6039), le ch. I des O du DFI du 24 nov. 2009 (RO 2009 6555)
-et du 17 mars 2010, en vigueur depuis le 1er avril 2010 (RO 2010 1053).
+du 22 nov. 2007 (RO 2007 6039), le ch. I des O du DFI du 24 nov. 2009 (RO 2009 6555),
+du 17 mars 2010 (RO 2010 1053) et du 25 mai 2011, en vigueur depuis le 1er juillet 2011
+(RO 2011 2665).
 
 Remise de moyens auxiliaires
 
@@ -428,7 +435,7 @@ réadaptation
 5
 5.01
 
-Moyens auxiliaires pour le crâne et la face
+Moyens auxiliaires pour le crâne et le visage
 Prothèses oculaires:
 remboursement selon l’accord conclu entre l’Office fédéral des assurances
 sociales et les fournisseurs de prothèses oculaires (contributions maximales: 645 francs, TVA comprise, pour les prothèses en verre et
@@ -466,15 +473,70 @@ contribution annuelle maximale: 1500 francs.
 
 Assurance-invalidité
 
-Appareils acoustiques en cas de déficience de l’ouïe
-lorsqu’un tel appareil améliore notablement la capacité auditive et les possibilités de communication de l’assuré avec son entourage. La remise a lieu
-sous forme de prêt. Remboursement selon convention tarifaire avec l’Association suisse des audioprothésistes et le «Hörzentralen-Verband der
-Schweiz» (AKUSTIKA/HZV). Contribution à l’achat de piles: par année
-civile, 60 francs pour correction monaurale et 120 francs pour correction
-binaurale. Contribution à l’acquisition de piles pour implants cochléaires:
-par année civile, 485 francs ou, sur présentation d’un justificatif, les frais
-effectifs jusqu’à 970 francs au plus. Contribution à l’achat de piles pour les
-dispositifs FM: 60 francs par année civile.
+Appareils auditifs en cas de déficience de l’ouïe,
+lorsqu’un tel appareil améliore notablement la capacité auditive et les
+possibilités de communication de l’assuré avec son entourage. L’assuré a
+droit à un remboursement forfaitaire, qui peut être demandé tous les six ans
+au maximum, à moins qu’une modification notable de l’acuité auditive
+exige le remplacement des appareils avant l’expiration de ce délai. Les
+appareils auditifs doivent être remis par une personne qualifiée.
+Le forfait est de 840 francs pour un appareillage monaural et de 1650
+francs pour un appareillage binaural, hors frais de réparation et de piles.
+Le forfait pour l’achat de piles est, par année civile, de 40 francs pour un
+appareillage monaural et de 80 francs pour un appareillage binaural.
+Le forfait pour les frais des réparations effectuées par le fabricant est de
+200 francs pour les dommages électroniques et de 130 francs pour les
+autres dommages. Ces forfaits sont accordés au plus tôt à partir de la
+deuxième année de fonctionnement de l’appareil.
+L’Office fédéral des assurances sociales dresse une liste des appareils
+satisfaisant aux exigences de l’assurance et pour lesquels le versement d’un
+forfait est admis.
+Pour l’achat et la réparation d’un appareil auditif, les forfaits sont versés
+sur présentation du montant global facturé et des justificatifs correspondants.
+
+5.07.1
+
+Appareils auditifs implantés ou fixés par ancrage osseux
+L’Office fédéral des assurances sociales définit la participation de
+l’assurance aux composantes externes des appareils auditifs implantés ou
+fixés par ancrage osseux et aux implants d’oreille moyenne.
+Le forfait de prestations pour l’adaptation et le suivi des appareils auditifs
+fixés par ancrage osseux et des implants d’oreille moyenne est de
+1000 francs.
+Le forfait est versé sur présentation du montant global facturé et des justificatifs correspondants.
+Le forfait pour l’achat de piles pour implants cochléaires est, par année
+civile, de 400 francs pour un appareillage monaural et de 800 francs pour
+un appareillage binaural. Le forfait pour l’achat de piles pour appareils
+auditifs fixés par ancrage osseux et implants d’oreille moyenne est, par
+année civile, de 60 francs pour un appareillage monaural et de 120 francs
+pour un appareillage binaural.
+
+5.07.2* Réglementation des cas de rigueur pour les appareillages auditifs
+L’Office fédéral des assurances sociales définit les cas dans lesquels des
+forfaits supérieurs aux montants prévus au ch. 5.07 peuvent être versés
+pour un appareillage monaural ou binaural.
+
+8
+
+Remise de moyens auxiliaires
+
+5.07.3
+
+831.232.51
+
+Appareils auditifs pour enfants de moins de 18 ans
+Le montant maximal remboursé pour l’appareillage et le suivi est de
+2830 francs pour un appareillage monaural et de 4170 francs pour un
+appareillage binaural, TVA comprise. La contribution peut être demandée
+tous les six ans au maximum, à moins qu’une modification notable de
+l’acuité auditive exige le remplacement des appareils avant l’expiration de
+ce délai.
+La contribution est versée directement aux audioprothésistes pédiatriques
+habilités conformément à l’ordonnance du 25 mai 2011 concernant
+l’habilitation des audioprothésistes pédiatriques22.
+La contribution à l’achat de piles est, par année civile, de 60 francs pour un
+appareillage monaural et de 120 francs pour un appareillage binaural.
+Les frais de réparation sont remboursés comme prévu au ch. 5.07.
 
 5.08
 
@@ -518,20 +580,24 @@ si une poussette est remise à la place d’un fauteuil roulant, la participatio
 aux frais s’élève à 300 francs pour les enfants de moins de 30 mois.
 La remise a lieu sous forme de prêt.
 
+22
+
+RS 831.201.26
+
+9
+
+831.232.51
+
 9.02
+
+Assurance-invalidité
 
 Fauteuils roulants électriques
 pour les assurés qui ne peuvent utiliser un fauteuil roulant usuel et ne
 peuvent se déplacer seuls qu’au moyen d’un fauteuil roulant mû
 électriquement. La remise a lieu sous forme de prêt.
 
-8
-
-Remise de moyens auxiliaires
-
 10
-
-831.232.51
 
 Véhicules à moteur et véhicules d’invalides,
 destinés aux assurés qui, exerçant d’une manière probablement durable une
@@ -586,9 +652,15 @@ par année, le dépassement n’est remboursé que sur présentation des justifi
 
 11.03
 
+10
+
 …
 
+Remise de moyens auxiliaires
+
 11.04
+
+831.232.51
 
 Appareils d’écoute pour supports sonores
 permettant aux aveugles et aux personnes gravement handicapées de la vue
@@ -602,13 +674,7 @@ destinés aux aveugles et aux personnes gravement handicapées de la vue
 qui, sans ces appareils, ne pourraient exercer une activité lucrative ou
 accomplir leurs travaux habituels. La remise a lieu sous forme de prêt.
 
-9
-
-831.232.51
-
 11.06
-
-Assurance-invalidité
 
 Systèmes de lecture et d’écriture
 pour les aveugles et les personnes gravement handicapées de la vue qui ne
@@ -625,24 +691,19 @@ pour les personnes gravement handicapées de la vue qui ne peuvent lire
 qu’avec de tels moyens ou lorsque ceux-ci améliorent notablement leur
 capacité visuelle.
 
-11.08
-
-…
-
-11.09
-
-…
-
 12
-12.01
 
 Accessoires pour faciliter la marche
+
+12.01
+
 Cannes-béquilles:
-la remise a lieu sous forme de prêt.
 
 12.02
 
 Déambulateurs et supports ambulatoires:
+
+la remise a lieu sous forme de prêt.
 la remise a lieu sous forme de prêt.
 
 13
@@ -659,9 +720,16 @@ l’invalidité; installations et appareils accessoires; adaptations nécessaire
 l’assuré verse à l’assurance une participation aux frais d’acquisition de
 dispositifs dont les personnes valides ont également besoin en modèle
 standard. Les moyens auxiliaires dont le coût d’acquisition n’excède pas
-400 francs sont à la charge de l’assuré.
+400 francs sont à la charge de l’assuré. La contribution de l’assurance à
+l’achat de piles pour les dispositifs FM se monte à 40 francs par année
+civile.
+11
+
+831.232.51
 
 13.02*
+
+Assurance-invalidité
 
 Sièges, lits et supports pour la position debout adaptés à l’infirmité de
 manière individuelle:
@@ -670,13 +738,7 @@ d’appareils dont les personnes valides ont également besoin en modèle
 standard. Les moyens auxiliaires dont le coût d’acquisition n’excède pas
 400 francs sont à la charge de l’assuré.
 
-10
-
-Remise de moyens auxiliaires
-
 13.03*
-
-831.232.51
 
 Surfaces de travail adaptées à l’infirmité de manière individuelle:
 l’assuré verse à l’assurance une participation aux frais d’acquisition
@@ -699,14 +761,6 @@ et de scolarisation,
 si ces mesures permettent à l’assuré de se rendre au travail, à l’école ou
 à son lieu de formation, ou d’accomplir ses travaux habituels. La remise a
 lieu sous forme de prêt.
-
-13.06*
-
-…
-
-13.07*
-
-…
 
 14
 
@@ -735,13 +789,13 @@ durablement grabataires sont exclus de ce droit.
 Le prix d’achat d’un lit est remboursé à concurrence de 2500 francs.
 La contribution aux frais de livraison du lit électrique s’élève à 250 francs.
 
-11
+12
 
-831.232.51
+Remise de moyens auxiliaires
 
 14.04
 
-Assurance-invalidité
+831.232.51
 
 Aménagements de la demeure de l’assuré nécessités par l’invalidité:
 adaptation de la salle de bain, de la douche et des WC à l’invalidité,
@@ -794,13 +848,13 @@ dépendent d’un tel appareil pour entretenir des contacts quotidiens avec
 leur entourage et qui disposent des facultés intellectuelles et motrices
 nécessaires à son utilisation. La remise a lieu sous forme de prêt.
 
-12
+13
 
-Remise de moyens auxiliaires
+831.232.51
 
 15.03
 
-831.232.51
+Assurance-invalidité
 
 Appareils d’écoute pour supports sonores,
 lorsque la personne paralysée qui ne peut pas lire de livres de façon indépendante a réellement besoin d’un tel appareil pour écouter des textes
@@ -856,10 +910,4 @@ qui ne peuvent pas contrôler la tête et le tronc:
 la participation aux frais se monte à 200 francs pour les enfants jusqu’à
 l’âge de douze ans mesurant moins de 150 cm.
 
-13
-
-831.232.51
-
 14
-
-Assurance-invalidité
