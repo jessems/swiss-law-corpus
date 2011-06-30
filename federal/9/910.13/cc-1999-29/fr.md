@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/29"
 title: "Ordonnance du 7 décembre 1998 sur les paiements directs versés dans l'agriculture (Ordonnance sur les paiements directs, OPD)"
 short: "OPD"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/29/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-29-20110101-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/29/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-29-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les paiements directs versés dans l’agriculture
 910.13
 
 (Ordonnance sur les paiements directs, OPD)
-du 7 décembre 1998 (Etat le 1er janvier 2011)
+du 7 décembre 1998 (Etat le 1er juillet 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 70, al. 5 et 6, 73, al. 4 et 5, 74, al. 4 et 5, 75, al. 2, 170, al. 3, et 177 de la
@@ -3099,11 +3099,10 @@ effectifs d’animaux de rente par hectare de surface fertilisable, il faut appo
 preuve que, malgré cet accroissement, le bilan de phosphore reste équilibré sans
 marge de tolérance, grâce aux mesures techniques prises et aux contrats de prise en
 charge d’engrais de ferme.
-
 173
 
 Nouvelle teneur selon le ch. II de l’O du 14 nov. 2007 (RO 2007 6117). Mise à jour selon
-le ch. II de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6091).
+le ch. II de l'O du 18 nov. 2009 (RO 2009 6091) et le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juillet 2011 (RO 2011 2361).
 174 Association suisse pour le développement de l’agriculture et de l’espace rural.
 
 40
@@ -3177,13 +3176,13 @@ peu intensives visées à l’art. 46 et des pâturages permanents.
 2 Les exploitations qui n’apportent pas d’engrais azotés ou phosphorés sont dispen-
 
 sées de l’analyse du sol, si leur charge en bétail par hectare de surface fertilisable ne
-dépasse pas les valeurs suivantes: 2,0 UGBF/ha en région de plaine; 1,6 UGBF/ha
-dans la zone des collines; 1,4 UGBF/ha dans la zone de montagne I; 1,1 UGBF/ha
-dans la zone de montagne II; 0,9 UGBF/ha dans la zone de montagne III et
-0,8 UGBF/ha dans la zone de montagne IV. En outre, compte tenu des analyses du
-sol effectuées depuis le 1er janvier 1999, aucune parcelle ne doit se situer dans les
-classes de fertilité «riche» (D) ou «très riche» (E) au sens des «Données de base
-pour la fumure des grandes cultures et des herbages», édition 2001.
+dépasse pas les valeurs suivantes: 2,0 unités de gros bétail-fumure (UGBF)/ha en
+région de plaine; 1,6 UGBF/ha dans la zone des collines; 1,4 UGBF/ha dans la zone
+de montagne I; 1,1 UGBF/ha dans la zone de montagne II; 0,9 UGBF/ha dans la
+zone de montagne III et 0,8 UGBF/ha dans la zone de montagne IV. En outre,
+compte tenu des analyses du sol effectuées depuis le 1er janvier 1999, aucune parcelle ne doit se situer dans les classes de fertilité «riche» (D) ou «très riche» (E) au
+sens des «Données de base pour la fumure des grandes cultures et des herbages»,
+édition 2009.
 3 Les analyses doivent être effectuées par un laboratoire agréé selon des méthodes
 
 reconnues. En ce qui concerne les cultures des champs, elles doivent au moins porter
@@ -3217,7 +3216,6 @@ surfaces partielles attribuées à chacun des exploitants.
 
 maintenues le long des chemins. L’apport d’engrais et l’application de produits
 phytosanitaires ne sont pas autorisés sur ces bandes herbeuses.
-
 42
 
 910.13
@@ -3938,7 +3936,7 @@ nématicides: touts les produits phytosanitaires;
 b.
 
 molluscicides: tous les produits phytosanitaires exceptés ceux à base de
-méthaldéhyde;
+méthaldéhyde et de phosphate de fer III;
 
 c.
 

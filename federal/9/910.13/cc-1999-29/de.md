@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/29"
 title: "Verordnung vom 7. Dezember 1998 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)"
 short: "DZV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/29/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-29-20110101-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/29/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-29-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.13
 
 (Direktzahlungsverordnung, DZV)
-vom 7. Dezember 1998 (Stand am 1. Januar 2011)
+vom 7. Dezember 1998 (Stand am 1. Juli 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 70 Absätze 5 und 6, 73 Absätze 4 und 5, 74 Absätze 4 und 5,
@@ -216,17 +216,23 @@ zwei Drittel der Aktiven der AG oder der GmbH ausmacht.13
 
 den Betrieb einer AG oder GmbH bewirtschaftet, sofern die AG oder GmbH diesen
 Betrieb:
-a.
 
 10
 11
 12
 13
 
+a.
+
 von einer nicht beitragsberechtigten Person oder von einer Person, deren
 Beiträge nach Artikel 19, 22 oder 23 gekürzt oder verweigert würden, gepachtet hat, die oder deren Vertreter:
 1. in der AG oder GmbH in leitender Funktion tätig ist, oder
 2. mehr als 50 Prozent des Gesamtkapitals in der AG oder GmbH trägt;
+
+b.
+
+von einer juristischen Person gepachtet hat, in der diese natürliche Person
+oder die Personengesellschaft:
 
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2007
 (AS 2003 5321).
@@ -240,14 +246,14 @@ Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
 3
 
 910.13
-b.
 
 Landwirtschaft
 
-von einer juristischen Person gepachtet hat, in der diese natürliche Person
-oder die Personengesellschaft:
-1. in leitender Funktion tätig ist, oder
-2. über eine Beteiligung von mehr als 30 Prozent am Aktien-, Stammoder Grundkapital oder an den Stimmrechten verfügt.14
+1.
+2.
+
+in leitender Funktion tätig ist, oder
+über eine Beteiligung von mehr als 30 Prozent am Aktien-, Stammoder Grundkapital oder an den Stimmrechten verfügt.14
 
 5 Nicht beitragsberechtigt ist die natürliche Person oder die Personengesellschaft, die
 
@@ -288,6 +294,7 @@ der Hanf nicht einem vorschriftswidrigen oder unerlaubten Verwendungszweck zugef
 
 chenbeiträge, Beiträge für den biologischen Landbau und Beiträge für die extensive
 Produktion von Getreide und Raps ausgerichtet. Die Beitragssätze betragen 75 Prozent der Ansätze für das Inland.
+
 14
 15
 16
@@ -482,11 +489,18 @@ in Bezug auf Nützlinge und andere Nutzorganismen wenig selektiven Pflanzenschut
 Bundesamt für Landwirtschaft (Bundesamt) kann die Liste der Pflanzenschutzmittel für den Acker- und Futterbau nach Ziffer 6.5 des Anhangs, die einer
 Sonderbewilligung bedürfen, ändern.30
 
+Art. 1131
+
+Ökologischer Leistungsnachweis im biologischen Landbau
+
+Der ökologische Leistungsnachweis ist im biologischen Landbau erbracht, wenn:
+
 26
 27
 28
 29
 30
+31
 
 Ausdruck gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6117). Die Anpassung wurde im ganzen Text vorgenommen.
@@ -497,6 +511,8 @@ Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6117).
 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6117).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
 
 7
 
@@ -504,11 +520,6 @@ Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 
 Landwirtschaft
 
-Art. 1131
-
-Ökologischer Leistungsnachweis im biologischen Landbau
-
-Der ökologische Leistungsnachweis ist im biologischen Landbau erbracht, wenn:
 a.
 
 die Vorschriften der Artikel 3, 6–16, 38 und 39 der Bio-Verordnung vom
@@ -560,29 +571,29 @@ Ausnahmen
 nach den Regeln des ökologischen Leistungsnachweises bewirtschaftet werden.
 2–4 …34
 
-31
+2. Abschnitt: Nachweis
+Art. 1635
+1 Bewirtschafter oder Bewirtschafterinnen, welche Direktzahlungen beantragen,
+müssen der kantonalen Behörde den Nachweis erbringen, dass sie den gesamten
 32
 33
 34
+35
 
 8
 
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
 SR 910.18
 Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 6117).
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 5321).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
 
 Direktzahlungsverordnung
 
 910.13
 
-2. Abschnitt: Nachweis
-Art. 1635
-1 Bewirtschafter oder Bewirtschafterinnen, welche Direktzahlungen beantragen,
-müssen der kantonalen Behörde den Nachweis erbringen, dass sie den gesamten
 Betrieb nach den Anforderungen des ökologischen Leistungsnachweises bewirtschaften.
 2 Die Bestätigung einer nach der europäischen Norm ISO/IEC 1702036 «Allgemeine
 Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
@@ -600,17 +611,32 @@ Erforderlicher Mindest-Arbeitsbedarf
 
 für mindestens 0,25 SAK nach Artikel 3 Absatz 2 LBV39 besteht.40
 2 Für die Berechnung der Standard-Arbeitskräfte nach Artikel 3 der LBV41 werden
-
 berücksichtigt:
+
 a.
 
 die nach Artikel 4 zu Direktzahlungen berechtigenden Flächen;
 
-b.42 die Raufutter verzehrenden Nutztiere nach den Artikeln 28, 29 und 29a sowie die übrigen Nutztiere, die auf dem Betrieb während der zwölf Monate
+b.42
+
+die Raufutter verzehrenden Nutztiere nach den Artikeln 28, 29 und 29a sowie die übrigen Nutztiere, die auf dem Betrieb während der zwölf Monate
 vor dem Stichtag im Durchschnitt gehalten wurden;
+
 c.
 
-35
+die Flächen und Bäume, die nach den Artikeln 35, 54 und 57 zu Direktzahlungen berechtigen.43
+
+Art. 19
+
+Altersgrenze
+
+1 Keine Direktzahlungen erhalten Bewirtschafter oder Bewirtschafterinnen, die vor
+
+dem 1. Januar des Beitragsjahres das 65. Altersjahr erreicht haben.
+2 Wird ein Betrieb von einer Personengesellschaft bewirtschaftet, so ist das Alter des
+
+jüngsten Bewirtschafters oder der jüngsten Bewirtschafterin massgebend.44
+
 36
 37
 38
@@ -620,10 +646,6 @@ c.
 42
 43
 
-die Flächen und Bäume, die nach den Artikeln 35, 54 und 57 zu Direktzahlungen berechtigen.43
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
 Schweizerische Normenvereinigung (www.snv.ch)
 SR 946.512
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
@@ -642,16 +664,6 @@ Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
 
 Landwirtschaft
 
-Art. 19
-
-Altersgrenze
-
-1 Keine Direktzahlungen erhalten Bewirtschafter oder Bewirtschafterinnen, die vor
-
-dem 1. Januar des Beitragsjahres das 65. Altersjahr erreicht haben.
-2 Wird ein Betrieb von einer Personengesellschaft bewirtschaftet, so ist das Alter des
-
-jüngsten Bewirtschafters oder der jüngsten Bewirtschafterin massgebend.44
 3 Absatz 2 gilt nur, wenn die Gesellschafter oder Gesellschafterinnen:
 
 a.
@@ -717,12 +729,19 @@ Produktionsbedingungen, die allgemeinen Hangbeiträge, die Hangbeiträge für Re
 Produktion von Getreide und Raps, die Beiträge für den biologischen Landbau, die
 Beiträge für besonders tierfreundliche Stallhaltungssysteme sowie die Beiträge für
 den regelmässigen Auslauf im Freien.
+Art. 2149
+
+Begrenzung der Direktzahlungen pro Standardarbeitskraft
+
+1 Pro Standardarbeitskraft werden maximal 70 000 Franken ausgerichtet.
+2 Die Standardarbeitskräfte werden nach Artikel 18 Absatz 2 berechnet.
 
 44
 45
 46
 47
 48
+49
 
 10
 
@@ -736,19 +755,14 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6117).
 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 3777).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
 
 Direktzahlungsverordnung
 
-Art. 2149
+Art. 2250
 
 910.13
-
-Begrenzung der Direktzahlungen pro Standardarbeitskraft
-
-1 Pro Standardarbeitskraft werden maximal 70 000 Franken ausgerichtet.
-2 Die Standardarbeitskräfte werden nach Artikel 18 Absatz 2 berechnet.
-
-Art. 2250
 
 Begrenzung der Direktzahlungen auf Grund des massgeblichen
 Einkommens
@@ -789,17 +803,22 @@ Absatz 4bis nicht zur Anwendung.55
 Sinne von Artikel 2 Absatz 3 gelten das massgebliche Einkommen nach Absatz 1
 und der im Verhältnis seiner oder ihrer Beteiligung berechnete Reingewinn der
 Kapitalgesellschaft abzüglich seiner oder ihrer Dividende.
+Art. 23
 
-49
+Begrenzung der Direktzahlungen auf Grund des massgeblichen
+Vermögens
+
+1 Das massgebende Vermögen ist das steuerbare Vermögen, vermindert um 270 000
+
+Franken pro Standardarbeitskraft und um 340 000 Franken für verheiratete Bewirtschafter oder Bewirtschafterinnen.56
 50
 51
 52
 53
 54
 55
+56
 
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
 Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
 SR 642.11
 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
@@ -810,6 +829,8 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5321).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5321).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
 
 11
 
@@ -817,14 +838,6 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 
 Landwirtschaft
 
-Art. 23
-
-Begrenzung der Direktzahlungen auf Grund des massgeblichen
-Vermögens
-
-1 Das massgebende Vermögen ist das steuerbare Vermögen, vermindert um 270 000
-
-Franken pro Standardarbeitskraft und um 340 000 Franken für verheiratete Bewirtschafter oder Bewirtschafterinnen.56
 2 Die Summe der Direktzahlungen wird ab einem massgeblichen Vermögen von
 
 800 000 Franken bis zu einem massgeblichen Vermögen von 1 Million Franken
@@ -861,7 +874,14 @@ Massgebend sind die Werte der letzten zwei Steuerjahre, die bis zum Ende des Bei
 zurück, ist auf die provisorische Veranlagung abzustellen. Ist diese rechtskräftig
 geworden, wird der Direktzahlungsbetrag überprüft. Für den Abzug für verheiratete
 Bewirtschafterinnen oder Bewirtschafter ist der Zivilstand der betreffenden Steuerjahre massgebend.
-56
+Art. 25
+
+Grenzwerte, Abstufungen und Begrenzungen
+bei Betriebsgemeinschaften
+
+1 Die Beiträge für Betriebsgemeinschaften werden nach der Zahl der Mitglieds-
+
+betriebe berechnet. Flächen und Tiere werden gleichmässig auf die Mitgliedsbetriebe aufgeteilt.
 57
 58
 59
@@ -870,8 +890,6 @@ Bewirtschafterinnen oder Bewirtschafter ist der Zivilstand der betreffenden Steu
 
 12
 
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5321).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -883,16 +901,8 @@ Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
 
 Direktzahlungsverordnung
 
-Art. 25
-
 910.13
 
-Grenzwerte, Abstufungen und Begrenzungen
-bei Betriebsgemeinschaften
-
-1 Die Beiträge für Betriebsgemeinschaften werden nach der Zahl der Mitglieds-
-
-betriebe berechnet. Flächen und Tiere werden gleichmässig auf die Mitgliedsbetriebe aufgeteilt.
 2 Die Beitragsberechtigung entfällt für den Mitgliedsbetrieb, dessen Bewirtschafter
 
 oder Bewirtschafterin die Altersgrenze erreicht hat.
@@ -927,27 +937,6 @@ das offene Ackerland und die Dauerkulturen wird ein Zusatzbeitrag von
 
 3 …66
 
-62
-63
-64
-65
-66
-
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2010
-(AS 2010 2319).
-Eingefügt durch Ziff. I der V vom 18. Nov. 2009 (AS 2009 6091). Aufgehoben durch
-Ziff. I der V vom 12. Mai 2010, mit Wirkung seit 1. Jan. 2010 (AS 2010 2319).
-
-13
-
-910.13
-
-Landwirtschaft
-
 2. Kapitel: Beiträge für die Haltung Raufutter verzehrender Nutztiere
 Art. 28
 
@@ -959,6 +948,30 @@ ist, wer mindestens eine Raufuttergrossvieheinheit (RGVE)
 Raufutter verzehrende Nutztiere auf seinem Betrieb hält.
 
 2 …67
+
+62
+63
+64
+65
+66
+67
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2010
+(AS 2010 2319).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009 (AS 2009 6091). Aufgehoben durch
+Ziff. I der V vom 12. Mai 2010, mit Wirkung seit 1. Jan. 2010 (AS 2010 2319).
+Aufgehoben durch Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 3777).
+
+13
+
+910.13
+
+Landwirtschaft
 
 Art. 2968
 
@@ -1000,23 +1013,6 @@ und ausgewiesen.
 Tierverkehr-Datenbank berechnet. Es werden nur Tiertage berücksichtigt, an denen
 während der Referenzzeit und während der Sömmerung eine eindeutige Standortzuordnung der Tiere möglich ist. Tiere ohne gültige Geburtsmeldung werden nicht
 berücksichtigt.
-
-67
-68
-69
-
-14
-
-Aufgehoben durch Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Jan. 2009
-(AS 2008 3777).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
-SR 631.0
-
-910.13
-
-Direktzahlungsverordnung
-
 5 Die Kantone führen ein Verzeichnis mit den während der Sömmerungszeit bewirt-
 
 schafteten Betrieben in der ausländischen Grenzzone, auf denen mindestens seit dem
@@ -1029,7 +1025,23 @@ der Pferdegattung, Schafen, Ziegen, Bisons, Hirschen, Lamas und
 Alpakas
 
 1 Die Nutztierhalter und Nutztierhalterinnen haben Anspruch auf Beiträge für Tiere
-der Pferdegattung, Schafe, Ziegen, Bisons, Hirsche, Lamas und Alpakas, die während der Winterfütterung ununterbrochen auf dem Betrieb gehalten wurden. Der
+der Pferdegattung, Schafe, Ziegen, Bisons, Hirsche, Lamas und Alpakas, die wäh68
+69
+70
+
+14
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+SR 631.0
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+
+910.13
+
+Direktzahlungsverordnung
+
+rend der Winterfütterung ununterbrochen auf dem Betrieb gehalten wurden. Der
 Beitragsanspruch besteht auch für Tiere, die auf dem Betrieb geboren sind, oder die
 nachweislich als Ersatz für Tiere, die während der Winterfütterungszeit verkauft
 oder notgeschlachtet wurden, eingestallt worden sind.
@@ -1095,21 +1107,6 @@ in der Bergzone IV
 
 Beiträge ausgerichtet werden, pro Hektare um die Hälfte des Tierbesatzes je Zone
 nach Absatz 1.
-
-70
-71
-
-Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
-
-15
-
-910.13
-
-Landwirtschaft
-
 3 Werden Tiere im Inland gesömmert, so erhöht sich der Tierbestand, bis zu dem
 Beiträge ausgerichtet werden, um den Sömmerungszuschlag.
 4 Bei Tieren der Rindergattung und Wasserbüffeln wird der Sömmerungszuschlag
@@ -1139,6 +1136,17 @@ bei über 120 Tagen Sömmerung
 6 Betriebszweiggemeinschaften zur Umgehung der Beitragsbegrenzung werden nicht
 
 berücksichtigt.
+71
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+
+15
+
+910.13
+
+Landwirtschaft
+
 Art. 31
 
 Abzug für vermarktete Milch
@@ -1181,28 +1189,6 @@ Absatz 1 vermindert wird
 
 stabe a berücksichtigt.
 3 …76
-72
-73
-74
-75
-76
-
-16
-
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5819).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5321). Aufgehoben durch
-Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 3777).
-
-910.13
-
-Direktzahlungsverordnung
 
 3. Kapitel:
 Beiträge für die Tierhaltung unter erschwerenden
@@ -1215,7 +1201,33 @@ Beitragsberechtigung
 
 a.
 
+72
+73
+74
+75
+76
+77
+
+16
+
 mindestens eine Hektare zu Direktzahlungen berechtigende Fläche im Berggebiet oder in der Hügelzone bewirtschaftet; und
+
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5819).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5321). Aufgehoben durch
+Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 3777).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+
+910.13
+
+Direktzahlungsverordnung
 
 b.
 
@@ -1278,21 +1290,7 @@ nach Artikel 4 im Berggebiet und in der Hügelzone mit 18 und mehr Prozent Hangn
 
 a.
 
-77
-78
-
 Hecken, Feld- und Ufergehölze;
-
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
-
-17
-
-910.13
-
-Landwirtschaft
 
 b.
 
@@ -1310,6 +1308,23 @@ Art. 3680
 Höhe der Beiträge
 
 Der allgemeine Hangbeitrag beträgt pro Hektare und Jahr:
+78
+79
+80
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2010
+(AS 2010 2319).
+
+17
+
+910.13
+
+Landwirtschaft
+
 a.
 
 für Hanglagen mit 18–35 Prozent Neigung
@@ -1352,24 +1367,6 @@ neigt, so werden für höchstens 10 Prozent davon jedoch maximal für 1000 m2 Be
 5 Die Beiträge werden nur ausgerichtet, wenn die bewirtschaftete Rebfläche, für die
 
 Beiträge beansprucht werden können, pro Betrieb mindestens 10 Aren misst.81
-
-79
-80
-81
-
-18
-
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2010
-(AS 2010 2319).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
-
-910.13
-
-Direktzahlungsverordnung
-
 Art. 38
 
 Höhe der Beiträge
@@ -1377,18 +1374,20 @@ Höhe der Beiträge
 1 Der Hangbeitrag beträgt pro Hektare und Jahr:
 
 a.
-b.
-c.
 
 für Rebflächen in Steillagen mit 30–50 Prozent
 Neigung
 
 1500 Franken
 
+b.
+
 für Rebflächen in Steillagen mit mehr als 50 Prozent
 Neigung
 
 3000 Franken
+
+c.
 
 für Rebflächen in Terrassenlagen mit 30 und mehr
 Prozent Neigung
@@ -1396,6 +1395,17 @@ Prozent Neigung
 5000 Franken.
 
 2 Die Beiträge für Steil- und Terrassenlagen sind nicht kumulierbar.
+
+81
+
+18
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+
+Direktzahlungsverordnung
+
+910.13
 
 3. Abschnitt: Bestimmung der Flächen für die Hangbeiträge
 Art. 39
@@ -1446,12 +1456,6 @@ g.
 
 Ackerschonstreifen;
 
-19
-
-910.13
-
-Landwirtschaft
-
 h.82 Saum auf Ackerfläche;
 i.83 Hochstamm-Feldobstbäume.
 2 Beiträge können gewährt werden für Untersuchungen und Versuche, die zum Ziel
@@ -1462,6 +1466,21 @@ haben, die Qualität von ökologischen Ausgleichsflächen zu verbessern.
 lich, dass sämtliche ökologischen Ausgleichsflächen seines Betriebes auf einem
 Übersichtsplan oder auf einer Karte eingezeichnet sind. Hochstamm-Feldobstbäume
 müssen nicht eingezeichnet werden.
+
+82
+83
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+
+19
+
+910.13
+
+Landwirtschaft
+
 4 Zur mechanischen Bekämpfung von Problempflanzen kann die kantonale Fach-
 
 stelle für Naturschutz Ausnahmen von den Bewirtschaftungsvorgaben zu Schnittzeitpunkt und Schnitthäufigkeit bewilligen.84
@@ -1489,22 +1508,24 @@ a.88 Flächen oder Teilflächen mit einem hohen Besatz an Problempflanzen (zum
 Beispiel Blacken, Ackerkratzdisteln, Flughafer, Quecken oder invasive Neophyten);
 b.
 
-82
-83
+Hochstamm-Feldobstbäume, die weder auf der eigenen noch auf der gepachteten landwirtschaftlichen Nutzfläche stehen;
+
+c.
+
+Flächen, die durch unsachgemässe Bewirtschaftung oder durch vorübergehende nicht landwirtschaftliche Nutzung in ihrer Qualität beeinträchtigt werden;
+
+d.89 erschlossenes Bauland, dessen Überbauung vor Ablauf der Verpflichtungsdauer für die ökologische Ausgleichsfläche beginnt oder dessen Pachtdauer
+kürzer ist als die Verpflichtungsdauer für die ökologische Ausgleichsfläche.
+
 84
 85
 86
 87
 88
+89
 
 20
 
-Hochstamm-Feldobstbäume, die weder auf der eigenen noch auf der gepachteten landwirtschaftlichen Nutzfläche stehen;
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
 Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6091).
 SR 451.1
@@ -1513,18 +1534,14 @@ Fassung gemäss Art. 22 Ziff. 1 der Öko-Qualitätsverordnung vom 4. April 2001
 SR 451
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6117).
+Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5855).
 
 Direktzahlungsverordnung
 
-c.
+Art. 43
 
 910.13
-
-Flächen, die durch unsachgemässe Bewirtschaftung oder durch vorübergehende nicht landwirtschaftliche Nutzung in ihrer Qualität beeinträchtigt werden;
-
-d.89 erschlossenes Bauland, dessen Überbauung vor Ablauf der Verpflichtungsdauer für die ökologische Ausgleichsfläche beginnt oder dessen Pachtdauer
-kürzer ist als die Verpflichtungsdauer für die ökologische Ausgleichsfläche.
-Art. 43
 
 Zusätzlich beitragsberechtigte Bewirtschafter oder
 Bewirtschafterinnen
@@ -1555,11 +1572,6 @@ sprechend bewirtschaftet werden.
 
 der kantonalen Fachstelle für Naturschutz eine verkürzte Mindestdauer bewilligen,
 wenn:
-
-89
-90
-91
-
 a.
 
 an einem andern Ort die gleiche Fläche als ökologische Ausgleichsfläche
@@ -1569,25 +1581,28 @@ b.
 
 mit der Neuanlage die Biodiversität oder der Ressourcenschutz besser gefördert wird.
 
-Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5855).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 5321).
-
-21
-
-910.13
-
-Landwirtschaft
-
 4 Schnittgut ist abzuführen. Ast- und Streuehaufen dürfen jedoch angelegt werden,
 
 wenn es aus Gründen des Naturschutzes geboten ist.
 5 Mulchen ist verboten.92
 
+90
+91
+92
+
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 5321).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+
+21
+
+910.13
 Art. 45
+
+Landwirtschaft
 
 Besondere Voraussetzungen und Auflagen für extensiv genutzte
 Wiesen
@@ -1627,8 +1642,11 @@ einer schriftlichen Vereinbarung festhalten.98
 
 nale Behörde nach Rücksprache mit der kantonalen Fachstelle für Naturschutz die
 mechanische oder chemische Entfernung der Vegetation zum Zweck einer Neuansaat bewilligen.
+5 Bei Neuansaaten muss eine von den Eidgenössischen Forschungsanstalten emp-
 
-92
+fohlene Gras- und Kräutermischung mit Wiesenblumenzusatz oder eine geeignete
+Heugrassaat verwendet werden.
+
 93
 94
 95
@@ -1638,8 +1656,6 @@ mechanische oder chemische Entfernung der Vegetation zum Zweck einer Neuansaat b
 
 22
 
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
 Fassung gemäss Art. 22 Ziff. 1 der Öko-Qualitätsverordnung vom 4. April 2001
 (AS 2001 1310).
 Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
@@ -1653,13 +1669,9 @@ Eingefügt durch Art. 22 Ziff. 1 der Öko-Qualitätsverordnung vom 4. April 2001
 
 Direktzahlungsverordnung
 
-910.13
-
-5 Bei Neuansaaten muss eine von den Eidgenössischen Forschungsanstalten emp-
-
-fohlene Gras- und Kräutermischung mit Wiesenblumenzusatz oder eine geeignete
-Heugrassaat verwendet werden.
 Art. 46
+
+910.13
 
 Besondere Voraussetzungen und Auflagen für wenig intensiv
 genutzte Wiesen
@@ -1697,16 +1709,24 @@ Ufergehölze
 
 chenstreifen zwischen 3 Metern und 6 Metern Breite aufweisen. Ein beidseitiger
 Streifen wird nicht vorausgesetzt, wenn eine Seite nicht auf der eigenen oder der
-gepachteten landwirtschaftlichen Nutzfläche liegt oder wenn die Hecke, das Feld-
+gepachteten landwirtschaftlichen Nutzfläche liegt oder wenn die Hecke, das Feldoder Ufergehölz an eine Strasse, einen Weg, eine Mauer oder einen Wasserlauf
+grenzt.103
+2 Der Grün- oder Streueflächenstreifen muss gemäss den Schnittzeitpunkten von
 
-99
+Artikel 45 Absatz 2 mindestens alle drei Jahre gemäht und darf gemäss den Termi99
+100
+101
+102
+103
 
 Fassung zweiter Satz gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 5321).
-100 SR 910.14
-101 SR 451
-102 Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5321). Fassung gemäss Ziff. I
+SR 910.14
+SR 451
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5321). Fassung gemäss Ziff. I
 der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6117).
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 2575).
 
 23
 
@@ -1714,11 +1734,7 @@ der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6117).
 
 Landwirtschaft
 
-oder Ufergehölz an eine Strasse, einen Weg, eine Mauer oder einen Wasserlauf
-grenzt.103
-2 Der Grün- oder Streueflächenstreifen muss gemäss den Schnittzeitpunkten von
-
-Artikel 45 Absatz 2 mindestens alle drei Jahre gemäht und darf gemäss den Terminen von Artikel 45 Absatz 3 beweidet werden. Grenzt er an Weiden, so darf er
+nen von Artikel 45 Absatz 3 beweidet werden. Grenzt er an Weiden, so darf er
 gemäss den Terminen von Artikel 45 Absatz 2 beweidet werden.
 3 In Hecken, Feld- und Ufergehölzen und auf dem Grün- oder Streueflächenstreifen
 
@@ -1765,9 +1781,6 @@ Franken.
 3 Der Beitrag beträgt für Hecken, Feld- und Ufergehölze, jeweils einschliesslich
 
 Krautsaum, je Hektare und Jahr:
-
-103
-
 a.
 
 in der Tal- und Hügelzone
@@ -1786,17 +1799,6 @@ in den Bergzonen III und IV
 
 1900 Franken.
 
-Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 2575).
-104 Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 2575).
-
-24
-
-Direktzahlungsverordnung
-
-910.13
-
 3. Abschnitt:
 Buntbrachen, Rotationsbrachen, Ackerschonstreifen und Säume
 auf Ackerfläche105
@@ -1806,6 +1808,8 @@ Voraussetzungen und Auflagen für Buntbrachen
 
 1 Als Buntbrachen gelten Flächen, die:
 
+104
+
 a.
 
 mit einer von den Eidgenössischen Forschungsanstalten empfohlenen Saatmischung einheimischer Wildkräuter angesät werden;
@@ -1814,6 +1818,15 @@ b.
 
 vor der Aussaat als Ackerflächen genutzt oder mit Dauerkulturen belegt waren;
 
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 2575).
+105 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+
+24
+
+Direktzahlungsverordnung
+
 c.
 
 im Talgebiet liegen; und
@@ -1821,6 +1834,8 @@ im Talgebiet liegen; und
 d.
 
 mindestens 3 m breit sind.
+
+910.13
 
 2 Es dürfen keine Dünger und Pflanzenschutzmittel ausgebracht werden. Die Nester-
 
@@ -1837,33 +1852,6 @@ Fläche ist eine oberflächliche Bodenbearbeitung zulässig. Bei grossem Unkraut
 5 Auf geeigneten Flächen können die kantonalen Behörden nach Rücksprache mit
 
 der kantonalen Fachstelle für Naturschutz eine Spontanbegrünung bewilligen.110
-
-105
-106
-107
-108
-109
-110
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-
-25
-
-910.13
-
-Landwirtschaft
-
 Art. 51
 
 Voraussetzungen und Auflagen für Rotationsbrachen
@@ -1890,6 +1878,30 @@ mindestens 6 m breit sind und mindestens 20 Aren umfassen.
 2 Die Flächen müssen zwischen dem 1. September und dem 30. April angesät wer-
 
 den und bis zum 15. Februar des dem Beitragsjahr folgenden Jahres bestehen bleiben (einjährige Rotationsbrache) oder bis zum 15. September des zweiten Beitragsjahres bestehen bleiben (zweijährige Rotationsbrache). Sowohl die ein- als auch die
+
+106
+107
+108
+109
+110
+
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+
+25
+
+910.13
+
+Landwirtschaft
+
 zweijährige Rotationsbrache kann um maximal eine Vegetationsperiode verlängert
 werden.111
 3 Auf geeigneten Flächen können die kantonalen Behörden nach Rücksprache mit
@@ -1914,9 +1926,6 @@ Voraussetzungen und Auflagen für Ackerschonstreifen
 1 Als Ackerschonstreifen gelten extensiv bewirtschaftete Randstreifen von Acker-
 
 kulturen, die:
-
-111
-
 a.
 
 …114
@@ -1924,20 +1933,6 @@ a.
 b.
 
 mindestens 3 m und maximal 12 m breit sind;
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-112 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-113 SR 814.201
-114 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 5321).
-
-26
-
-Direktzahlungsverordnung
-
-910.13
 
 c.
 
@@ -1961,6 +1956,22 @@ der folgenden Hauptkulturen angelegt werden.
 6 Die auf Ackerschonstreifen angelegten Kulturen müssen in reifem Zustand gedro-
 
 schen werden.
+111
+
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+112 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+113 SR 814.201
+114 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 5321).
+
+26
+
+910.13
+
+Direktzahlungsverordnung
+
 Art. 52a115
 
 Voraussetzungen und Auflagen für Saum auf Ackerfläche
@@ -1995,18 +2006,6 @@ Schnittgut ist abzuführen.
 5 Auf geeigneten Flächen kann die kantonale Fachstelle für Naturschutz eine Um-
 
 wandlung von Buntbrachen in einen Saum auf Ackerfläche oder eine Spontanbegrünung bewilligen.
-
-115
-
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-
-27
-
-910.13
-
-Landwirtschaft
-
 Art. 53116
 
 Beiträge
@@ -2045,7 +2044,19 @@ a.
 Kernobstbäume- und Steinobstbäume, deren Anzahl pro Hektare geringer ist
 als diejenige einer Obstanlage;
 
+115
+
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+116 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3777).
+
+27
+
+910.13
 b.
+
+Landwirtschaft
 
 Kirschenbäume, deren Anzahl pro Hektare geringer ist als diejenige einer
 Obstanlage sowie Kastanien-, und Nussbäume in gepflegten Selven.117
@@ -2069,29 +2080,6 @@ ein Beitrag beansprucht werden kann, müssen je Betrieb mindestens
 je Hektare und für Bäume nach Absatz 1 Buchstabe b für höchstens 100 Bäume je
 Hektare gewährt.119
 6 Er beträgt je Baum und Jahr 15 Franken.120
-
-116
-117
-118
-119
-120
-
-28
-
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3777).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-
-Direktzahlungsverordnung
-
-910.13
 
 2. Kapitel: Extensive Produktion von Getreide und Raps
 Art. 55
@@ -2122,6 +2110,32 @@ Insektiziden.121
 erfüllen für:
 a.122 Weizen ohne Futterweizen, Roggen, Hirse, Dinkel, Emmer und Einkorn
 sowie Mischel dieser Getreidearten;
+
+117
+118
+119
+120
+121
+122
+
+28
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+
+910.13
+
+Direktzahlungsverordnung
+
 b.
 
 Hafer, Gerste und Triticale sowie Mischel dieser Getreidearten oder Mischel
@@ -2152,30 +2166,6 @@ Beitrag
 
 Der Beitrag je Hektare und Jahr beträgt 400 Franken.
 
-121
-122
-123
-124
-125
-126
-
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-swiss granum, Kapellenstrasse 5, 3011 Bern
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-
-29
-
-910.13
-
-Landwirtschaft
-
 3. Kapitel: Biologischer Landbau
 Art. 57
 
@@ -2193,6 +2183,14 @@ Art. 58128
 Beiträge
 
 Die Beiträge betragen je Hektare und Jahr:
+
+123
+124
+125
+126
+127
+128
+
 a.
 
 für die Spezialkulturen
@@ -2210,6 +2208,23 @@ c.
 für die übrige landwirtschaftliche Nutzfläche
 
 200 Franken
+
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+swiss granum, Kapellenstrasse 5, 3011 Bern
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+SR 910.18
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2010
+(AS 2010 2319).
+
+29
+
+910.13
+
+Landwirtschaft
 
 3a. Titel: Ethobeiträge129
 Art. 59
@@ -2236,24 +2251,6 @@ Besonders tierfreundliche Stallhaltungssysteme
 1 Als
 
 besonders tierfreundliche Stallhaltungssysteme (BTS) gelten MehrflächenHaltungssysteme:130
-
-127
-128
-
-SR 910.18
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2010
-(AS 2010 2319).
-129 Ursprünglich 4. Kap. Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit
-1. Jan. 2004 (AS 2003 5321).
-130 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
-
-30
-
-Direktzahlungsverordnung
-
-910.13
-
 a.
 
 in welchen die Tiere frei in Gruppen gehalten werden;
@@ -2296,6 +2293,19 @@ Regelmässiger Auslauf im Freien
 
 1 Regelmässiger Auslauf im Freien (RAUS) bedeutet, dass:
 
+129
+
+Ursprünglich 4. Kap. Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit
+1. Jan. 2004 (AS 2003 5321).
+130 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+
+30
+
+910.13
+
+Direktzahlungsverordnung
+
 a.
 
 den Raufutter verzehrenden Nutztieren während der Vegetationsperiode an
@@ -2332,17 +2342,6 @@ Abweichungen von den Auslaufvorschriften zu bewilligen oder abweichende Mindestm
 
 6 Es legt fest, wie der Auslauf zu dokumentieren ist.
 
-131
-
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 3777).
-
-31
-
-910.13
-
-Landwirtschaft
-
 Art. 62132
 
 Beiträge
@@ -2369,6 +2368,29 @@ Mastpoulets und Truten sowie Kaninchen
 2 Die Beiträge für RAUS betragen je Grossvieheinheit und Jahr für:
 
 a.135 Tiere der Rindergattung und Wasserbüffel, Tiere der
+131
+132
+133
+134
+135
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Okt. 2008
+(AS 2008 3777).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6091).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6091).
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2010
+(AS 2010 2319).
+
+31
+
+910.13
+
+Landwirtschaft
+
 Pferdegattung, über ein Jahr alte Tiere der Schaf- und der
 Ziegengattung, Weidelämmer sowie Kaninchen
 
@@ -2409,30 +2431,7 @@ ist an die vom Wohnsitzkanton bezeichnete Behörde zu richten.
 
 a.
 
-132
-133
-134
-135
-136
-
-32
-
 ob das Gesuch in Papierform oder über Internet einzureichen ist;
-
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
-Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6091).
-Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6091).
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2010
-(AS 2010 2319).
-Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft vom 1. Jan. bis 31. Dez. 2007
-(AS 2006 4827).
-
-Direktzahlungsverordnung
-
-910.13
 
 b.
 
@@ -2452,6 +2451,15 @@ Angaben
 1 Ergänzend zu den Betriebsstrukturdaten nach der Landwirtschaftlichen Datenver-
 
 ordnung vom 7. Dezember 1998139 meldet der Bewirtschafter oder die Bewirtschafterin der vom Wohnsitzkanton bezeichneten Behörde insbesondere:
+
+136
+137
+138
+139
+140
+
+32
+
 a.
 
 die Direktzahlungsarten nach Artikel 1, die er oder sie beansprucht;
@@ -2463,6 +2471,18 @@ den ökologischen Leistungsnachweis nach dem 1. Titel 3. Kapitel;
 c.
 
 die Flächen, für die er oder sie Beiträge nach dem NHG140 beansprucht;
+
+Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft vom 1. Jan. bis 31. Dez. 2007
+(AS 2006 4827).
+SR 943.03
+Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5855).
+SR 919.117.71
+SR 451
+
+Direktzahlungsverordnung
+
+910.13
 
 d.
 
@@ -2486,33 +2506,7 @@ schen Datenträgern zu. Das Bundesamt legt zusammen mit den Kantonen die technis
 
 gen, welche nach Artikel 2 Absatz 1bis Buchstabe a zum Bezug der Direktzahlungen
 berechtigen. Das Bundesamt veröffentlicht eine gesamtschweizerische Liste.143
-
-137
-138
-139
-140
-141
-142
-143
-
-SR 943.03
-Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5855).
-SR 919.117.71
-SR 451
-Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 883).
-Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 883).
-Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 883).
-
-33
-
-910.13
 Art. 65
-
-Landwirtschaft
 
 Gesuchs- und Anmeldetermin
 
@@ -2538,6 +2532,24 @@ Kontrolle Gewähr bieten, zum Vollzug beiziehen; die Kontrolltätigkeit beigezog
 oder akkreditierter Organisationen wird vom Kanton stichprobenweise überprüft.
 Die Kantone sind zu diesem Zwecke befugt, für die Ausführung der Kontrollen
 Weisungen zu erlassen.144
+
+141
+
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 883).
+142 Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 883).
+143 Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 883).
+144 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+
+33
+
+910.13
+
+Landwirtschaft
+
 1bis Die Kontrolle der Programme extensive Produktion, biologischer Landbau,
 Ethobeiträge und ökologischer Leistungsnachweis erfolgt zwischen dem 1. Oktober
 des Jahres, das dem Beitragsjahr vorausgeht und dem 30. September des Beitragsjahres.145
@@ -2555,31 +2567,7 @@ a.147 Inspektionsfrequenzen und Koordination der Inspektionen sich nach der
 Inspektionskoordinationsverordnung vom 14. November 2007148 richten.
 b.
 
-144
-145
-146
-147
-148
-149
-
-34
-
 die Kontrollen, insbesondere bei der Tierhaltung, teilweise ohne Voranmeldung durchgeführt werden.149
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-SR 910.18
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-SR 910.15
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-
-Direktzahlungsverordnung
-
-910.13
 
 5 Der Kanton oder die Organisation teilt bei der Kontrolle festgestellte Mängel oder
 
@@ -2601,6 +2589,28 @@ Beitrag und Abrechnung
 stellerin fest und setzt die Beiträge aufgrund der Verhältnisse am Stichtag fest. Für
 Raufutter verzehrende Nutztiere werden die Beiträge aufgrund des massgebenden
 Bestandes nach den Artikeln 29 und 29a festgesetzt. Bei den übrigen Nutztieren
+
+145
+146
+147
+148
+149
+
+34
+
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+SR 910.18
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+SR 910.15
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+
+Direktzahlungsverordnung
+
+910.13
+
 ist die Anzahl Tiere massgebend, die auf dem Betrieb während der letzten zwölf
 Monate vor dem Stichtag im Durchschnitt gehalten wurden.150
 1bis Der Kanton kann den massgebenden Bestand nach den Artikeln 29 und 29a in
@@ -2619,31 +2629,6 @@ nung vom 7. Dezember 1998154.
 3 Der Beitrag pro Beitragsart wird entsprechend den Grössenklassen in Artikel 20
 
 berechnet.155
-
-150
-151
-152
-153
-154
-155
-
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
-Fassung gemäss Anhang Ziff. 5 der V vom 19. Aug. 2009, in Kraft seit
-1. Jan. 2010 (AS 2009 4255).
-SR 916.404
-Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
-SR 919.117.71
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-
-35
-
-910.13
-
-Landwirtschaft
-
 4 Zur Berechnung des Gesamtbetrages, der dem Bewirtschafter oder der Bewirt-
 
 schafterin ausbezahlt wird, ist die folgende Reihenfolge zu beachten:
@@ -2670,6 +2655,39 @@ sem den bewilligten Gesamtbetrag.
 die nicht zugestellt werden können, verfallen nach fünf Jahren. Der
 Kanton muss sie dem Bundesamt zurückerstatten.
 
+150
+151
+152
+153
+154
+155
+156
+157
+158
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+Fassung gemäss Anhang Ziff. 5 der V vom 19. Aug. 2009, in Kraft seit
+1. Jan. 2010 (AS 2009 4255).
+SR 916.404
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+SR 919.117.71
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 883).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+
+35
+
+910.13
+
+Landwirtschaft
+
 3 Der Kanton zahlt die Beiträge an die Gesuchsteller oder die Gesuchstellerinnen bis
 zum 31. Dezember des Beitragsjahres aus. Er kann Mitte Jahr eine Akontozahlung
 von maximal 50 Prozent des Gesamtbetrags oder des Vorjahresbetrags auszahlen
@@ -2694,24 +2712,7 @@ Kürzung und Verweigerung der Beiträge
 
 1 Die Kantone kürzen oder verweigern die Beiträge gemäss der Richtlinie der Land-
 
-wirtschaftsdirektorenkonferenz vom 27. Januar 2005 (Fassung vom 12. Septem-
-
-156
-
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
-157 Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 883).
-158 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-
-36
-
-Direktzahlungsverordnung
-
-910.13
-
-ber 2008) zur Kürzung der Direktzahlungen, wenn der Gesuchsteller oder die
+wirtschaftsdirektorenkonferenz vom 27. Januar 2005 (Fassung vom 12. September 2008) zur Kürzung der Direktzahlungen, wenn der Gesuchsteller oder die
 Gesuchstellerin:159
 a.
 
@@ -2740,6 +2741,21 @@ nicht vorschriftsgemäss führt.
 2 Die Nichteinhaltung von Vorschriften nach Absatz 1 Buchstabe e muss mit einem
 
 rechtskräftigen Entscheid festgestellt werden.
+
+159
+
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5819).
+160 Eingefügt durch Ziff. I der V vom 25. Juni 2008 (AS 2008 3777). Fassung gemäss
+Anhang Ziff. 5 der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
+161 SR 916.404
+
+36
+
+Direktzahlungsverordnung
+
+910.13
+
 3 Bei vorsätzlicher oder wiederholter Verletzung von Vorschriften können die Kan-
 
 tone die Gewährung von Beiträgen bis höchstens fünf Jahre verweigern.
@@ -2779,22 +2795,7 @@ f.
 
 schwerwiegende Schäden an den Kulturen durch Krankheiten oder Schädlinge;
 
-159
-
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5819).
-160 Eingefügt durch Ziff. I der V vom 25. Juni 2008 (AS 2008 3777). Fassung gemäss
-Anhang Ziff. 5 der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4255).
-161 SR 916.404
-162 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-
-37
-
-910.13
 g.
-
-Landwirtschaft
 
 ausserordentliche meteorologische Vorkommnisse wie Starkniederschläge,
 Dürre, Frost, Hagelschläge oder wesentliche Abweichungen von langjährigen Mittelwerten.
@@ -2813,6 +2814,19 @@ Art. 71
 Eröffnung von Verfügungen
 
 Die Kantone eröffnen dem Bundesamt die Beschwerdeentscheide; Beitragsverfügungen sind nur auf Verlangen zuzustellen.
+
+162
+
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+163 Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4827).
+
+37
+
+910.13
+
+Landwirtschaft
 
 5. Titel: Schlussbestimmungen
 Art. 72
@@ -2833,32 +2847,6 @@ Art. 73a166
 Übergangsbestimmungen zur Änderung vom 26. November 2003167
 
 1 …168
-
-163
-164
-165
-166
-167
-168
-
-38
-
-Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4827).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 5321).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-AS 2003 5321
-Aufgehoben durch Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Jan. 2009
-(AS 2008 3777).
-
-Direktzahlungsverordnung
-
-910.13
-
 2 Bei Bewirtschaftern und Bewirtschafterinnen, die im letzten Jahr vor dem Inkraft-
 
 treten von Artikel 2 Absatz 1 Buchstabe c Direktzahlungen erhalten haben, ist die
@@ -2876,7 +2864,38 @@ ordentlichen Nutzungsdauer erhöht werden.
 2 Für das Anbaujahr 2007–2008 sind die Bestimmungen zum ökologischen Leis-
 
 tungsnachweis nach bisherigem Recht anwendbar.
+
+164
+165
+166
+167
+168
+169
+170
+171
+
+38
+
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 5321).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+AS 2003 5321
+Aufgehoben durch Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 3777).
+Aufgehoben durch Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 3777).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+AS 2007 6117
+
+Direktzahlungsverordnung
+
 Art. 73c172
+
+910.13
 
 Übergangsbestimmung zur Änderung vom 25. Juni 2008
 
@@ -2914,42 +2933,26 @@ die Erhöhung oder die Reduktion des Bestandes an Raufutter verzehrenden
 Nutztieren um mehr als 5 RGVE.
 
 Art. 73d174
-
-169
-170
-171
-172
-173
-174
-
-Aufgehoben durch Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Jan. 2009
-(AS 2008 3777).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-AS 2007 6117
-Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3777).
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 2319).
-Eingefügt durch Ziff. I der V vom 25. Juni 2008 (AS 2008 3777). Aufgehoben durch
-Ziff. I der V vom 6. Mai 2009, mit Wirkung seit 1. Jan. 2009 (AS 2009 2575).
-
-39
-
-910.13
 Art. 74
-
-Landwirtschaft
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-40
+172
+
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+173 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 2319).
+174 Eingefügt durch Ziff. I der V vom 25. Juni 2008 (AS 2008 3777). Aufgehoben durch
+Ziff. I der V vom 6. Mai 2009, mit Wirkung seit 1. Jan. 2009 (AS 2009 2575).
+
+39
 
 910.13
 
-Direktzahlungsverordnung
+Landwirtschaft
 
 Anhang175
 (1. Tit., 3. Kap.)
@@ -3003,19 +3006,19 @@ Berechnungsmethode.
 je Hektare düngbare Fläche zur Folge haben, erstellt, so muss nachgewiesen werden,
 dass mit dem neuen Nutztierbestand und nach Einbezug von technischen Massnahmen und Abnahmeverträgen für Hofdünger eine ausgeglichene Phosphorbilanz ohne
 Fehlerbereich erreicht wird.
-
 175
 
 Fassung gemäss Ziff. II der V vom 14. Nov. 2007 (AS 2007 6117). Bereinigt gemäss
-Ziff. II der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6091).
+Ziff. II der V vom 18. Nov. 2009 (AS 2009 6091) und Ziff. I der V vom 25. Mai 2011,
+in Kraft seit 1. Juli 2011 (AS 2011 2361).
 176 Schweizerische Vereinigung für die Entwicklung der Landwirtschaft und des ländlichen
 Raums
 
-41
+40
+
+Direktzahlungsverordnung
 
 910.13
-
-Landwirtschaft
 
 3 Die
 
@@ -3060,15 +3063,15 @@ Unterschreiten der obigen Grenzen eine Nährstoffbilanz verlangen.
 
 177
 
-42
-
 SR 814.201
 
-Direktzahlungsverordnung
+41
+
+910.13
 
 2.2
 
-910.13
+Landwirtschaft
 
 Bodenanalysen
 
@@ -3080,12 +3083,12 @@ wenig intensiv genutzte Wiesen nach Artikel 46 sowie Dauerweiden.
 2 Betriebe, die keine N- oder P-haltigen Dünger zuführen, sind von der Bodenunter-
 
 suchung befreit, wenn ihr Viehbesatz pro Hektare düngbare Fläche folgende Werte
-nicht überschreitet: 2.0 DGVE/ha in der Talzone; 1,6 DGVE/ha in der Hügelzone;
-1,4 DGVE/ha in der Bergzone I; 1,1 DGVE/ha in der Bergzone II; 09 DGVE/ha in
+nicht überschreitet: 2,0 DGVE/ha in der Talzone; 1,6 DGVE in der Hügelzone;
+1,4 DGVE/ha in der Bergzone I; 1,1 DGVE/ha in der Bergzone II; 0,9 DGVE/ha in
 der Bergzone III und 0,8 DGVE in der Bergzone IV. Zudem darf sich aufgrund der
 durchgeführten Bodenuntersuchungen seit dem 1. Januar 1999 keine Parzelle in den
 Versorgungsklassen «Vorrat» (D) oder «angereichert» (E) gemäss den «Grundlagen
-für die Düngung im Acker- und Futterbau», Ausgabe 2001, befinden.
+für die Düngung im Acker- und Futterbau», Ausgabe 2009, befinden.
 3 Die Analysen müssen durch ein zugelassenes Labor nach anerkannten Methoden
 
 ausgeführt werden. Beim Feldbau müssen sie mindestens die Parameter pH-Wert,
@@ -3115,16 +3118,15 @@ schafter oder Bewirtschafterinnen sind die verschiedenen Elemente von der zustä
 
 sen. Auf diesen dürfen keine Dünger und keine Pflanzenschutzmittel ausgebracht
 werden.
-
-43
-
-910.13
-
-Landwirtschaft
-
 4 Der Kanton kann bewilligen, dass entlang von Hecken, Feld- und Ufergehölzen
 
 kein Grün- oder Streueflächenstreifen gemäss Artikel 7 Absatz 5 Buchstabe a angelegt wird, wenn:
+42
+
+Direktzahlungsverordnung
+
+910.13
+
 a.
 
 besondere arbeitstechnische Umstände dies verlangen (z.B. geringe Feldbreite zwischen zwei Hecken); oder
@@ -3163,11 +3165,10 @@ Extensiv genutzte Weiden
 
 Mageres Weideland
 Bedingungen und Auflagen:
-–
 
 178
 
-44
+–
 
 Keine Düngung (ausser durch die Weidetiere), keine Zufütterung auf der
 Weide.
@@ -3187,16 +3188,17 @@ Pflanzenschutzmittel (PSM): höchstens Einzelstockbehandlung (angemessener Pflan
 –
 
 Ausgeschlossen werden breitflächig artenarme, auf eine nicht extensive Nutzung hinweisende Bestände. Intensive Wiesenpflanzen wie ital. Raigras,
-engl. Raigras, Wiesenfuchsschwanz, Knaulgras, Wiesen- und gemeines RisSR 910.91
-
-Direktzahlungsverordnung
-
-910.13
-
-pengras, scharfer und kriechender Hahnenfuss sowie Weissklee dominieren
+engl. Raigras, Wiesenfuchsschwanz, Knaulgras, Wiesen- und gemeines Rispengras, scharfer und kriechender Hahnenfuss sowie Weissklee dominieren
 max. 20 Prozent der Fläche. Zeigerpflanzen für Übernutzung oder Lägerflächen (wie Blacken, guter Heinrich, Brennnesseln und Disteln) dominieren
 max. 10 Prozent der Fläche.
+SR 910.91
+
+43
+
+910.13
 –
+
+Landwirtschaft
 
 Die Flächen müssen nach der Anmeldung während mindestens sechs Jahren
 entsprechend bewirtschaftet werden.
@@ -3242,9 +3244,6 @@ Hochstamm-Feldobstbäume
 Kernobst-, Steinobst- und Nussbäume
 Bedingungen und Auflagen:
 Es gelten die Vorschriften nach Artikel 54 mit folgenden Ausnahmen:
-
-179
-
 –
 
 Die Mindestzahl von 20 Bäumen pro Betrieb wird nicht vorausgesetzt.
@@ -3253,15 +3252,7 @@ Die Mindestzahl von 20 Bäumen pro Betrieb wird nicht vorausgesetzt.
 
 Hochstamm-Feldobstbäume, die in Obstanlagen stehen, sind an den ökologischen Ausgleich nach Artikel 7 Absatz 1 anrechenbar.
 
-SR 921.01
-
-45
-
-910.13
-
 3.1.2.4
-
-Landwirtschaft
 
 Einheimische standortgerechte Einzelbäume und Alleen
 
@@ -3270,7 +3261,17 @@ andere einheimische Bäume
 Bedingungen und Auflagen:
 –
 
+179
+
+44
+
 Abstand zwischen zwei anrechenbaren Bäumen: mindestens 10 m.
+
+SR 921.01
+
+Direktzahlungsverordnung
+
+910.13
 
 –
 
@@ -3334,13 +3335,7 @@ Nicht oder wenig ausgefugte Mauern (in der Regel aus Natursteinen)
 Bedingungen und Auflagen:
 –
 
-46
-
 Keine Düngung und keine landwirtschaftliche Nutzung.
-
-Direktzahlungsverordnung
-
-910.13
 
 –
 
@@ -3353,6 +3348,12 @@ Höhe mindestens 50 cm.
 –
 
 Grün- oder Streueflächenstreifen entlang Trockenmauer beidseitig je mindestens 50 cm breit, keine Düngung und keine PSM.
+
+45
+
+910.13
+
+Landwirtschaft
 
 Breite: Grundsätzlich Standardbreite von 3 m; für Trockenmauern auf der Grenze
 der Betriebsfläche oder für solche mit nur einem Grün- oder Streueflächenstreifen:
@@ -3410,11 +3411,12 @@ Gesamtanteil an Fettwiesengräsern (vor allem Lolium perenne, Poa pratensis, Fes
 Anteil invasiver Neophyten von mehr als 5 Prozent der Gesamtfläche.
 
 Teilflächen können ausgeschlossen werden.
-47
+
+46
+
+Direktzahlungsverordnung
 
 910.13
-
-Landwirtschaft
 
 Ausnahmen
 Flächen, welche die Qualitätskriterien der Öko-Qualitätsverordnung vom
@@ -3461,11 +3463,11 @@ in Prozent
 
 180
 
-48
-
 a.
 
 Getreide gesamthaft (ohne Mais und Hafer)
+
+66
 
 b.
 
@@ -3481,11 +3483,11 @@ Mais
 
 SR 910.14
 
-66
-
-Direktzahlungsverordnung
+47
 
 910.13
+
+Landwirtschaft
 
 in Prozent
 
@@ -3579,14 +3581,14 @@ werden.
 
 liegen.
 
-49
+48
 
-910.13
+Direktzahlungsverordnung
 
 5
 5.1
 
-Landwirtschaft
+910.13
 
 Geeigneter Bodenschutz
 Bodenbedeckung
@@ -3637,11 +3639,11 @@ ausgeschlossen sind, Sonderbewilligungen nach Ziffer 6.4 erteilen.
 
 mit Versuchen. Die schriftliche Vereinbarung zwischen Gesuchsteller oder Gesuchstellerin und Bewirtschafter oder Bewirtschafterin ist zusammen mit dem Versuchsbeschrieb der kantonalen Fachstelle für Pflanzenschutz zuzustellen.
 
-50
+49
 
 910.13
 
-Direktzahlungsverordnung
+Landwirtschaft
 
 4 Für den Pflanzenschutz ab 2011 eingesetzte zapfwellenangetriebene oder selbstfah-
 
@@ -3724,6 +3726,8 @@ Bandbehandlung, teil- oder breitSoja, Sonnenflächige Anwendung
 blumen, Tabak
 7. Grünfläche
 
+50
+
 6.2
 Nach Erreichen der Schadschwelle
 gegen Blattläuse: nur mit Produkten,
@@ -3736,13 +3740,11 @@ In Dauergrünland: Flächenbehandlung mit selektiven Herbiziden bei mehr
 als 20 Prozent der Dauergrünfläche (pro Jahr und Betrieb; exklusiv ökol.
 Ausgleichsflächen) nur mit Sonderbewilligung.
 
-51
-
-910.13
-
-Landwirtschaft
+Direktzahlungsverordnung
 
 6.3
+
+910.13
 
 Vorschriften für die Spezialkulturen
 
@@ -3782,8 +3784,6 @@ tionen bedarf im Rahmen des ökologischen Leistungsnachweises einer Sonderbewill
 
 181
 
-52
-
 a.
 
 Nematizide: sämtliche Pflanzenschutzmittel;
@@ -3791,7 +3791,7 @@ Nematizide: sämtliche Pflanzenschutzmittel;
 b.
 
 Molluskizide: sämtliche Pflanzenschutzmittel mit Ausnahme derjenigen auf
-der Basis von Metaldehyd;
+der Basis von Metaldehyd und Eisen-III-Phosphat;
 
 c.
 
@@ -3800,12 +3800,14 @@ Insektizide:
 
 SR 916.161
 
-Direktzahlungsverordnung
+51
+
+910.13
+
+Landwirtschaft
 
 2.
 3.
-
-910.13
 
 Kartoffelkäfer: sämtliche Pflanzenschutzmittel mit Ausnahme derjenigen auf der Basis von Novaluron, Teflubenzuron, Hexaflumuron, und
 Spinosad oder auf der Basis von Bacillus thuringiensis,
@@ -3853,19 +3855,9 @@ Ausgleich
 
 Der Saatzüchter oder die Saatzüchterin muss grundsätzlich
 ökologische Ausgleichsflächen wie extensiv und wenig intensiv genutzte Wiesen, Buntbrachen, Rotationsbrachen oder
-Ökoausgleichsflächen mit einem Grün- oder Streueflächenstreifen mit einer Isolationsdistanz von mehr als 300 m
-zur Samenkultur anlegen, damit kein Konflikt zwischen den
-Bewirtschaftungsauflagen für den ökologischen Ausgleich und
-die Saatgutproduktion entsteht. Muss die Distanz aus zwingenden Gründen unterschritten werden, so kann der Kanton
-auf Gesuch hin Schnitttermine festlegen, die von jenen in
-dieser Verordnung abweichen und die Beiträge entsprechend
-kürzen. Die Flächen bleiben an den für den ökologischen
-Leistungsnachweis obligatorischen ökologischen Ausgleich
-anrechenbar.
-53
+Ökoausgleichsflächen mit einem Grün- oder Streueflächenstreifen mit einer Isolationsdistanz von mehr als 300 m zur Samenkultur anlegen, damit kein Konflikt zwischen den Bewirtschaftungsauflagen für den ökologischen Ausgleich und die
+Saatgutproduktion entsteht. Muss die Distanz aus zwingenden
+Gründen unterschritten werden, so kann der Kanton auf Gesuch hin Schnitttermine festlegen, die von jenen in dieser Verordnung abweichen und die Beiträge entsprechend kürzen. Die
+Flächen bleiben an den für den ökologischen Leistungsnachweis obligatorischen ökologischen Ausgleich anrechenbar.
 
-910.13
-
-54
-
-Landwirtschaft
+52
