@@ -3,437 +3,802 @@ jurisdiction: "GL"
 number: "IV G/1/1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/37953/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/37957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7476"
 format: "pdf"
 ---
 
-Kanton Glarus
-2002
-
 IV G/1/1
-
 Gesetz über den Natur- und Heimatschutz
+Vom 2. Mai 1971 (Stand 1. Juli 2011)
+
 (Erlassen von der Landsgemeinde am 2. Mai 1971)
 
-I. Allgemeines
-Art. 1*
+1. Allgemeines
+Art. 1
+
 Grundsatz
-
-Im Sinne des Umweltschutzes sind die Landschaft des Kantons
-Glarus, die Ortsbilder, geschichtlichen Stätten, Natur- und Kulturdenkmäler und Erholungsgebiete sowie die freilebenden
-Tiere und wildwachsenden Pflanzen zu schützen. Zur Erhaltung
-des ökologischen Gleichgewichtes ist dem gemeinsamen
-Lebensraum von Mensch, Tier und Pflanze Sorge zu tragen.
-Art. 2 *
-
-Vorbehalt von
-Bundes- und
-kantonalem
-Recht
-
-Weitergehende Vorschriften in Gesetzen und Verordnungen des
-Bundes und des Kantons, insbesondere des Bundesgesetzes
-über den Natur- und Heimatschutz, bleiben vorbehalten.
-
-Ausführung der
-Natur- und
-Heimatschutzgesetzgebung
 
 1
 
-Art. 3 *
-Der Vollzug dieses Gesetzes, des Bundesgesetzes und seiner
-Verordnungen ist nach Massgabe der nachfolgenden Bestimmungen Aufgabe des Kantons und der Gemeinden.
-2
-Das zuständige Departement übt die Aufsicht über den Vollzug der Natur- und Heimatschutzgesetzgebung aus.
-3 Der Landrat erlässt eine Verordnung über die Ausführung dieses Gesetzes und der Bundesgesetzgebung.1) Er regelt insbesondere das Verfahren für die Aufnahme von Objekten in
-Inventare und Verzeichnisse sowie das Verfahren und das Vorgehen bei Ausgrabungen und historischen oder wissenschaftlich bedeutsamen Funden. Er kann zudem Bestimmungen über
-die Bewahrung der Landschaft vor Verunstaltung und unnötiger
-Beeinträchtigung, die Erhaltung und Pflege von wertvollen Bauwerken und deren Umgebung, den Schutz der Örtlichkeiten
-und Denkmäler von besonderem naturwissenschaftlichem Interesse sowie die Erhaltung von wertvollem Kulturgut erlassen.
-4
-Der Regierungsrat bezeichnet die zuständigen kantonalen
-Vollzugsorgane und die kantonalen Fachstellen.
-Art. 4
-Natur- und
-Heimatschutzkommission
+Im Sinne des Umweltschutzes sind die Landschaft des Kantons Glarus, die
+Ortsbilder, geschichtlichen Stätten, Natur- und Kulturdenkmäler und Erholungsgebiete sowie die freilebenden Tiere und wildwachsenden Pflanzen zu
+schützen. Zur Erhaltung des ökologischen Gleichgewichtes ist dem gemein samen Lebensraum von Mensch, Tier und Pflanze Sorge zu tragen.
+Art. 2
 
-Zur Beratung in Fragen des Natur- und Heimatschutzes bestellt
-der Regierungsrat eine kantonale Natur- und Heimatschutzkommission.
+Vorbehalt von Bundes- und kantonalem Recht
+
+1
+
+Weitergehende Vorschriften in Gesetzen und Verordnungen des Bundes
+und des Kantons, insbesondere des Bundesgesetzes über den Natur- und
+Heimatschutz, bleiben vorbehalten.
+Art. 3 *
+
+Ausführung der Natur- und Heimatschutzgesetzgebung
+
+1
+
+Der Vollzug dieses Gesetzes, des Bundesgesetzes und seiner Verordnungen ist nach Massgabe der nachfolgenden Bestimmungen Aufgabe des
+Kantons und der Gemeinden.
+2
+Das zuständige Departement übt die Aufsicht über den Vollzug der Naturund Heimatschutzgesetzgebung aus.
+3
+Der Landrat erlässt eine Verordnung über die Ausführung dieses Gesetzes
+und der Bundesgesetzgebung.1) Er regelt insbesondere das Verfahren für die
+Aufnahme von Objekten in Inventare und Verzeichnisse sowie das Verfahren
+und das Vorgehen bei Ausgrabungen und historischen oder wissenschaftlich bedeutsamen Funden. Er kann zudem Bestimmungen über die Bewahrung der Landschaft vor Verunstaltung und unnötiger Beeinträchtigung, die
+Erhaltung und Pflege von wertvollen Bauwerken und deren Umgebung, den
+Schutz der Örtlichkeiten und Denkmäler von besonderem naturwissenschaftlichem Interesse sowie die Erhaltung von wertvollem Kulturgut erlassen.
+4
+Der Regierungsrat bezeichnet die zuständigen kantonalen Vollzugsorgane
+und die kantonalen Fachstellen.
+Art. 4
+
+Natur- und Heimatschutzkommission
+
+1
+
+Zur Beratung in Fragen des Natur- und Heimatschutzes bestellt der Regie rungsrat eine kantonale Natur- und Heimatschutzkommission.
 1)
 
 GS IV G/1/2
 
-7. 5. 2006 – 30/31
+N 35 2504
 
 1
 
 IV G/1/1
-
-Natur- und Heimatschutz – G
-
 Art. 5
+
 Beschwerderecht
 
-Soweit gegen Verfügungen oder Erlasse von Behörden des
-Kantons oder der Gemeinden Rechtsmittel zulässig sind, steht
-das Beschwerderecht auch den kantonalen Sektionen schweizerischer Vereinigungen zu, die sich statutengemäss dem
-Natur- und Heimatschutz widmen.
-Art. 6 **
-......
+1
+
+Soweit gegen Verfügungen oder Erlasse von Behörden des Kantons oder
+der Gemeinden Rechtsmittel zulässig sind, steht das Beschwerderecht auch
+den kantonalen Sektionen schweizerischer Vereinigungen zu, die sich statutengemäss dem Natur- und Heimatschutz widmen.
+Art. 6
+
+……
+
 Art. 7
 
 Eigentumsbeschränkung
 
-1 Die
+1
 
-aufgrund dieses Gesetzes erlassenen Beschränkungen
-des Eigentums sind solche des öffentlichen Rechtes. Sie
-begründen einen Anspruch auf Entschädigung, wenn sie in
-ihrer Wirkung einer Enteignung gleichkommen.
+Die aufgrund dieses Gesetzes erlassenen Beschränkungen des Eigentums
+sind solche des öffentlichen Rechtes. Sie begründen einen Anspruch auf
+Entschädigung, wenn sie in ihrer Wirkung einer Enteignung gleichkommen.
 2
-Für die Beurteilung des Anspruches auf Entschädigung und
-für die Festlegung der Höhe derselben ist der Zeitpunkt des
-Inkrafttretens der Beschränkung massgebend.
+Für die Beurteilung des Anspruches auf Entschädigung und für die Festlegung der Höhe derselben ist der Zeitpunkt des Inkrafttretens der Beschränkung massgebend.
 
-II. Massnahmen
-Art. 8 *
-1 Kanton und Gemeinden sorgen für den Schutz gefährdeter
-Tier- und
-Pflanzenschutz Pflanzen, Pilze und Tiere sowie für die Erhaltung, Schaffung,
+2. Massnahmen
+Art. 8
 
-Pflege und Vernetzung ihrer Lebensräume.
-2 Eingriffe gemäss Artikel 18 des Bundesgesetzes über den Na-
-
-tur- und Heimatschutz sowie die Verlegung und das Zudecken
-von Gewässern bedürfen einer Bewilligung der zuständigen
-kantonalen Verwaltungsbehörde. Die Bewilligung wird erteilt,
-wenn überwiegende, standortgebundene Interessen dies erfordern und angemessener Ersatz geleistet wird.
-3 Der Landrat erlässt die erforderlichen Bestimmungen.1) Er kann
-diese Kompetenz ganz oder teilweise an den Regierungsrat
-delegieren.
-Art. 9 *
-Inventare und
-Verzeichnisse
-
-1 Der Regierungsrat beschliesst Inventare der im Interesse der
-
-Allgemeinheit besonders erhaltenswerten Landschaften sowie
-der erhaltenswerten Lebensräume (Biotope), Naturdenkmäler,
-Geotope, historischen Stätten, Ortsbilder, Kultur- und Baudenk** Art. 6 aufgehoben LG 3. Mai 1987
-1)
-Bestimmungen über den Arten- und Biotopschutz (GS IV G/3)
-
-2
-
-Natur- und Heimatschutz – G
-
-IV G/1/1
-
-mäler. Er arbeitet dabei eng mit den Gemeinden zusammen und
-hört die Eigentümer der erhaltenswerten Objekte, die kantonale
-Natur- und Heimatschutzkommission sowie die Vereinigungen
-zum Schutz von Natur und Heimat an. Er trifft die Massnahmen,
-welche zum Schutz der Inventarobjekte erforderlich sind. Dem
-Umgebungsschutz ist in angemessener Weise Rechnung zu
-tragen.
-2
-Objekte, die in einem vom Bund erlassenen Inventar aufgeführt sind, gelten ohne weiteres auch als Bestandteil des
-kantonalen Inventars.
-3 Das zuständige Departement erstellt Verzeichnisse der in
-Absatz 1 aufgeführten Objektarten. Diese bilden die Grundlage
-für die Inventare.
-4 Die Inventare sind nicht abschliessend.
-Art. 10
-Wirkung der
-Inventare und
-Verzeichnisse
-
-Die Inventare sind für die Behörden von Kanton und Gemeinden verbindlich. Die Verzeichnisse sind von diesen Behörden
-bei Entscheiden angemessen zu berücksichtigen. Eine allfällige
-ausdrückliche Unterschutzstellung der Objekte erfolgt gemäss
-Artikel 11.
-
-Sicherung,
-Erwerb und
-Veräusserung
-schützenswerter Objekte
-
-1 Der Regierungsrat ist berechtigt, im Interesse des Natur- und
-
-Art. 11*
-Heimatschutzes zur Sicherung schützenswerter Objekte öffentlich-rechtliche Beschränkungen zu erlassen und bestimmte
-Vorkehren bewilligungspflichtig zu erklären.
-2
-Er kann an solchen Objekten Dienstbarkeiten begründen, sie
-erwerben oder sich daran beteiligen. Zu diesem Zweck steht
-ihm das Enteignungsrecht zu.
-3 Er kann die nach Absatz 2 erworbenen Objekte an geeignete
-Trägerschaften veräussern.
-4
-Es ist vorgängig mit den betreffenden Gemeinden und den
-betroffenen Objekteigentümern Rücksprache zu nehmen und in
-wichtigen Fällen eine Begutachtung durch die kantonale Naturund Heimatschutzkommission einzuholen.
-Art. 12 *
-Beiträge an
-Natur- und
-Landschaftsschutz
+Tier- und Pflanzenschutz
 
 1
 
-Der Kanton leistet Beiträge an Projekte und Programme zur
-Erhaltung, Schaffung oder Pflege von schützenswerten Lebensräumen, Naturdenkmälern, Geotopen und Landschaften. Diese
-werden aufgrund der Bedeutung des Objektes unter Festsetzung eines Höchstbeitrages in Prozenten der beitragsberech1. 7. 2010 – 35
+Kanton und Gemeinden sorgen für den Schutz gefährdeter Pflanzen, Pilze
+und Tiere sowie für die Erhaltung, Schaffung, Pflege und Vernetzung ihrer
+Lebensräume.
+2
+Eingriffe gemäss Artikel 18 des Bundesgesetzes über den Natur- und Heimatschutz sowie die Verlegung und das Zudecken von Gewässern bedürfen
+einer Bewilligung der zuständigen kantonalen Verwaltungsbehörde. Die Bewilligung wird erteilt, wenn überwiegende, standortgebundene Interessen
+dies erfordern und angemessener Ersatz geleistet wird. *
+3
+Der Landrat erlässt die erforderlichen Bestimmungen. 1) Er kann diese Kompetenz ganz oder teilweise an den Regierungsrat delegieren.
+Art. 9
+
+Inventare und Verzeichnisse
+
+1
+
+Der Regierungsrat beschliesst Inventare der im Interesse der Allgemeinheit
+besonders erhaltenswerten Landschaften sowie der erhaltenswerten
+Lebensräume (Biotope), Naturdenkmäler, Geotope, historischen Stätten,
+Ortsbilder, Kultur- und Baudenkmäler. Er arbeitet dabei eng mit den Gemeinden zusammen und hört die Eigentümer der erhaltenswerten Objekte,
+die kantonale Natur- und Heimatschutzkommission sowie die Vereinigungen
+zum Schutz von Natur und Heimat an. Er trifft die Massnahmen, welche zum
+Schutz der Inventarobjekte erforderlich sind. Dem Umgebungsschutz ist in
+angemessener Weise Rechnung zu tragen.
+1)
+
+2
+
+Bestimmungen über den Arten- und Biotopschutz (GS IV G/3)
+
+IV G/1/1
+2
+
+Objekte, die in einem vom Bund erlassenen Inventar auf geführt sind, gelten ohne weiteres auch als Bestandteil des kantonalen Inventars.
+3
+Das zuständige Departement erstellt Verzeichnisse der in Absatz 1 aufgeführten Objektarten. Diese bilden die Grundlage für die Inventare. *
+4
+Die Inventare sind nicht abschliessend.
+Art. 10
+
+Wirkung der Inventare und Verzeichnisse
+
+1
+
+Die Inventare sind für die Behörden von Kanton und Gemeinden verbindlich. Die Verzeichnisse sind von diesen Behörden bei Entscheiden angemessen zu berücksichtigen. Eine allfällige ausdrückliche Unterschutzstellung der
+Objekte erfolgt gemäss Artikel 11.
+Art. 11
+
+Sicherung, Erwerb und Veräusserung schützenswerter Objekte
+
+1
+
+Der Regierungsrat ist berechtigt, im Interesse des Natur- und Heimatschutzes zur Sicherung schützenswerter Objekte öffentlich-rechtliche Beschränkungen zu erlassen und bestimmte Vorkehren bewilligungspflichtig zu erklären.
+2
+Er kann an solchen Objekten Dienstbarkeiten begründen, sie erwerben
+oder sich daran beteiligen. Zu diesem Zweck steht ihm das Enteignungsrecht zu.
+3
+Er kann die nach Absatz 2 erworbenen Objekte an geeignete Trägerschaften veräussern.
+4
+Es ist vorgängig mit den betreffenden Gemeinden und den betroffenen Objekteigentümern Rücksprache zu nehmen und in wichtigen Fällen eine Begutachtung durch die kantonale Natur und Heimatschutzkommission einzuholen.
+Art. 12
+
+Beiträge an Natur- und Landschaftsschutz
+
+1
+
+Der Kanton leistet Beiträge an Projekte und Programme zur Erhaltung,
+Schaffung oder Pflege von schützenswerten Lebensräumen, Naturdenkmälern, Geotopen und Landschaften. Diese werden aufgrund der Bedeutung
+des Objektes unter Festsetzung eines Höchstbeitrages in Prozenten der beitragsberechtigten Kosten festgelegt. Die Beiträge können von angemessenen Leistungen der betreffenden Gemeinde oder Dritter abhängig gemacht
+werden.
+2
+Der Kanton fördert die Erhaltung von schützenswerten Lebensräumen, die
+landwirtschaftlich angepasst genutzt werden, mit jährlichen Bewirtschaftungsbeiträgen aufgrund von Vereinbarungen mit den Bewirtschaftern.
+3
+Der Kanton kann landschaftsschutzbedingte Mehraufwendungen bei notwendigen und standortgebundenen Vorhaben in Landschaftsschutzgebieten
+von regionaler oder nationaler Bedeutung abgelten.
 
 3
 
 IV G/1/1
+Art. 13
 
-Natur- und Heimatschutz – G
+Beiträge an Ortsbildschutz und Denkmalpflege
 
-tigten Kosten festgelegt. Die Beiträge können von angemessenen Leistungen der betreffenden Gemeinde oder Dritter
-abhängig gemacht werden.
+1
+
+Der Kanton und die Standortgemeinde leisten Beiträge an die Kosten der
+Erhaltung und Pflege von schützenswerten Ortsbildern, Kultur- und Baudenkmälern. Diese werden aufgrund der Bedeutung des Objektes unter
+Festsetzung eines Höchstbeitrages in Prozenten der beitragsberechtigten
+Kosten festgelegt. *
 2
-Der Kanton fördert die Erhaltung von schützenswerten
-Lebensräumen, die landwirtschaftlich angepasst genutzt
-werden, mit jährlichen Bewirtschaftungsbeiträgen aufgrund
-von Vereinbarungen mit den Bewirtschaftern.
-3 Der Kanton kann landschaftsschutzbedingte Mehraufwendungen bei notwendigen und standortgebundenen Vorhaben in
-Landschaftsschutzgebieten von regionaler oder nationaler
-Bedeutung abgelten.
-Art. 13 *
-Beiträge an
-Ortsbildschutz
-und Denkmalpflege
-
-1 Der Kanton und die Standortgemeinde leisten Beiträge an die
-
-Kosten der Erhaltung und Pflege von schützenswerten Ortsbildern, Kultur- und Baudenkmälern. Diese werden aufgrund der
-Bedeutung des Objektes unter Festsetzung eines Höchstbeitrages in Prozenten der beitragsberechtigten Kosten festgelegt.
-2 Für Objekte, die in einem Inventar gemäss Artikel 9 enthalten
-sind, werden die Beiträge aufgrund der Belastung der betreffenden Gemeinde durch Aufgaben auf dem Gebiete des Naturund Heimatschutzes aufgeteilt.
+Für Objekte, die in einem Inventar gemäss Artikel 9 enthalten sind, werden
+die Beiträge aufgrund der Belastung der betreffenden Gemeinde durch Aufgaben auf dem Gebiete des Natur- und Heimatschutzes aufgeteilt. *
 3
-Für schutzwürdige Objekte, die nicht in einem Inventar, aber
-in einem Verzeichnis gemäss Artikel 9 enthalten sind, können
-Kantonsbeiträge zugesichert werden. Diese können von
-angemessenen Leistungen der Gemeinde oder Dritter abhängig
-gemacht werden.
-Art. 14*
+Für schutzwürdige Objekte, die nicht in einem Inventar, aber in einem Verzeichnis gemäss Artikel 9 enthalten sind, können Kantonsbeiträge zugesichert werden. Diese können von an gemessenen Leistungen der Gemeinde
+oder Dritter abhängig gemacht werden.
+Art. 14
 
-1 Der Kanton und die Standortgemeinde leisten Beiträge an die
-Beiträge für
-geschichtliche Kosten der Erhaltung und Pflege von geschichtlichen Stätten,
-Stätten, an
-Ausgrabungen an die Sicherung historischer Funde sowie an Ausgrabungen
-und historische und die damit verbundenen Arbeiten. Die Beiträge werden
-Funde
+Beiträge für geschichtliche Stätten, an Ausgrabungen und historische Funde
 
-aufgrund der Bedeutung des Objektes unter Festsetzung eines
-Höchstbeitrages in Prozenten der beitragsberechtigten Kosten
+1
+
+Der Kanton und die Standortgemeinde leisten Beiträge an die Kosten der
+Erhaltung und Pflege von geschichtlichen Stätten, an die Sicherung historischer Funde sowie an Ausgrabungen und die damit verbundenen Arbeiten.
+Die Beiträge werden aufgrund der Bedeutung des Objektes unter Festsetzung eines Höchstbeitrages in Prozenten der beitragsberechtigten Kosten
 festgelegt.
 2
-Für Objekte, die in einem Inventar gemäss Artikel 9 enthalten
-sind, werden die Beiträge aufgrund der Belastung der betreffenden Gemeinde durch Aufgaben auf dem Gebiete des Naturund Heimatschutzes aufgeteilt.
+Für Objekte, die in einem Inventar gemäss Artikel 9 enthalten sind, werden
+die Beiträge aufgrund der Belastung der betreffenden Gemeinde durch Aufgaben auf dem Gebiete des Natur- und Heimatschutzes aufgeteilt. *
 3
-Für schutzwürdige Objekte, die nicht in einem Inventar, aber
-in einem Verzeichnis gemäss Artikel 9 enthalten sind, können
-Kantonsbeiträge zugesichert werden.
+Für schutzwürdige Objekte, die nicht in einem Inventar, aber in einem Verzeichnis gemäss Artikel 9 enthalten sind, können Kantonsbeiträge zugesichert werden.
+Art. 15
+
+Gemeinsame Beitragsbestimmungen
+
+1
+
+An die Kantons- bzw. Gemeindebeiträge können Auflagen und Bedingungen über die Erhaltung und Pflege des Objektes geknüpft werden.
+2
+Zu Unrecht bezogene Beiträge müssen zurückgefordert werden. Ebenso
+können Beiträge ganz oder teilweise zurückgefordert werden für Objekte,
+die dem Zweck der Subvention entfremdet werden oder deren Schutzwürdigkeit dahingefallen ist.
+3
+Die nach dem Finanzhaushaltgesetz 1) zuständige Behörde entscheidet
+über Beitragsgewährungen im Einzelfall; über Beitragsrückforderungen entscheidet die zuständige kantonale Verwaltungsbehörde. *
+4
+Der Landrat erlässt in der Verordnung die für die Festsetzung der Beiträge
+notwendigen Bestimmungen.
+1)
+
 4
 
-Natur- und Heimatschutz – G
+GS VI A/1/2
 
 IV G/1/1
-
-Art. 15 *
-Gemeinsame
-Beitragsbestimmungen
+Art. 16
 
 Fonds
 
-Beiträge an
-Vereinigungen
-für Natur- und
-Heimatschutz
+1
+
+Zur Finanzierung der Massnahmen des Natur- und Heimatschutzes unterhält der Kanton einen Fonds für Ortsbildschutz und Denkmalpflege sowie
+einen Fonds für Natur- und Landschaftsschutz. Die Fonds werden gebildet:
+a.
+aus jährlichen, im Voranschlag festzusetzenden Zuwendungen zu Lasten der Laufenden Rechnung;
+b.
+aus dem Erlös von Veräusserungen gemäss Artikel 11 Absatz 3;
+c. * aus den vom Bund gewährten globalen Abgeltungen und Finanzhilfen;
+d. * aus allfälligen Zuwendungen Dritter;
+e. * aus allfälligen Bussen und Ersatzzahlungen.
+2
+Die für die Ausgaben zu Gunsten des Natur- und Heimatschutzes zuständigen Verwaltungsbehörden verfügen über die Mittel der Fonds. Der Regierungsrat steuert die Verwendung der Fondsmittel im Rahmen der gesetzlichen Bestimmungen und setzt die maximalen Fondsbestände fest. *
+Art. 17 *
+
+Beiträge an Vereinigungen für Natur- und Heimatschutz
 
 1
 
-An die Kantons- bzw. Gemeindebeiträge können Auflagen und
-Bedingungen über die Erhaltung und Pflege des Objektes geknüpft werden.
-2 Zu Unrecht bezogene Beiträge müssen zurückgefordert werden. Ebenso können Beiträge ganz oder teilweise zurückgefordert werden für Objekte, die dem Zweck der Subvention entfremdet werden oder deren Schutzwürdigkeit dahingefallen ist.
-3
-Die nach dem Finanzhaushaltgesetz1) zuständige Behörde entscheidet über Beitragsgewährungen im Einzelfall; über Beitragsrückforderungen entscheidet die zuständige kantonale Verwaltungsbehörde.
-4 Der Landrat erlässt in der Verordnung die für die Festsetzung
-der Beiträge notwendigen Bestimmungen.
-Art. 16 *
-Finanzierung der Massnahmen des Natur- und Heimatschutzes unterhält der Kanton einen Fonds für Ortsbildschutz
-und Denkmalpflege sowie einen Fonds für Natur- und Landschaftsschutz. Die Fonds werden gebildet:
-a. aus jährlichen, im Voranschlag festzusetzenden Zuwendungen zu Lasten der Laufenden Rechnung;
-b. aus dem Erlös von Veräusserungen gemäss Artikel 11
-Absatz 3;
-c. aus den vom Bund gewährten globalen Abgeltungen und
-Finanzhilfen;
-d. aus allfälligen Zuwendungen Dritter;
-e. aus allfälligen Bussen und Ersatzzahlungen.
+Die nach dem Finanzhaushaltsgesetz zuständige Behörde kann den Vereinigungen von kantonaler Bedeutung, die sich vorwiegend dem Natur- und
+Heimatschutz widmen, an die Kosten ihrer im öffentlichen Interesse liegenden Tätigkeit Beiträge gewähren.
+Art. 18 *
+
+Verwaltung bzw. Beaufsichtigung geschützter Objekte
+
+1
+
+Das zuständige Departement kann Gemeinden oder Dritte mit der Verwaltung bzw. Beaufsichtigung geschützter Objekte betrauen.
+Art. 19
+
+Anmerkung im Grundbuch
+
+1
+
+Einzelne Grundstücke treffende öffentlich-rechtliche Eigentumsbeschränkungen sind gemäss Artikel 962 ZGB im Grundbuch anzumerken.
 2
-Die für die Ausgaben zu Gunsten des Natur- und Heimatschutzes zuständigen Verwaltungsbehörden verfügen über die
-Mittel der Fonds. Der Regierungsrat steuert die Verwendung
-der Fondsmittel im Rahmen der gesetzlichen Bestimmungen
-und setzt die maximalen Fondsbestände fest.
-1 Zur
+Das zuständige Departement kann auch die Aufnahme eines Grundstückes
+in ein Inventar gemäss Artikel 9 im Grundbuch anmerken lassen. *
 
-Art. 17*
-Die nach dem Finanzhaushaltsgesetz zuständige Behörde kann
-den Vereinigungen von kantonaler Bedeutung, die sich vorwiegend dem Natur- und Heimatschutz widmen, an die Kosten
-ihrer im öffentlichen Interesse liegenden Tätigkeit Beiträge
-gewähren.
+3. Strafbestimmungen
+Art. 20
 
-1) GS VI A/1/2
+Widerhandlungen
 
-1. 7. 2007– 32
+1
+
+Widerhandlungen gegen dieses Gesetz sowie gegen die darauf gestützten
+Verordnungen und Verfügungen werden vom zuständigen Richter mit Haft
+oder Busse bis zu 20 000 Franken bestraft.
+2
+Die Bussen werden den Fonds gemäss Artikel 16 zugeschieden.
 
 5
 
 IV G/1/1
-
-Natur- und Heimatschutz – G
-
-Art. 18 *
-Verwaltung bzw. Das zuständige Departement kann Gemeinden oder Dritte mit
-Beaufsichtigung der Verwaltung bzw. Beaufsichtigung geschützter Objekte
-geschützter
-betrauen.
-Objekte
-Art. 19 *
-Anmerkung im
-Grundbuch
-
-1 Einzelne
-
-Grundstücke treffende öffentlich-rechtliche Eigentumsbeschränkungen sind gemäss Artikel 962 ZGB im Grundbuch anzumerken.
-2 Das zuständige Departement kann auch die Aufnahme eines
-Grundstückes in ein Inventar gemäss Artikel 9 im Grundbuch
-anmerken lassen.
-
-III. Strafbestimmungen
-Art. 20 *
-1 Widerhandlungen
-
-Widerhandlungen
-
-gegen dieses Gesetz sowie gegen die
-darauf gestützten Verordnungen und Verfügungen werden vom
-zuständigen Richter mit Haft oder Busse bis zu 20 000 Franken
-bestraft.
-2 Die Bussen werden den Fonds gemäss Artikel 16 zugeschieden.
+Art. 21
 
 Weitere Strafbestimmungen
 
-Weitere Strafbestimmungen des eidgenössischen und kantonalen Rechtes bleiben vorbehalten.
+1
 
-Art. 21
+Weitere Strafbestimmungen des eidgenössischen und kantonalen Rechtes
+bleiben vorbehalten.
+Art. 22 *
 
 Wiederherstellung; Vollstreckung
 
-Art. 22 *
-Die zuständigen Behörden können, unabhängig von der Bestrafung, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege1) insbesondere die Einstellung widerrechtlich
-begonnener Arbeiten verfügen, die Wiederherstellung des
-rechtmässigen Zustandes verlangen oder diese auf Kosten des
-Verursachers vornehmen lassen oder Schadenersatz bei nicht
-möglicher Wiederherstellung verlangen. Überdies kann der
-Einzug der widerrechtlich in Besitz genommenen Tiere, Pflanzen und Gegenstände angeordenet werden.
+1
 
-1) GS III G/1
+Die zuständigen Behörden können, unabhängig von der Bestrafung, nach
+den Vorschriften des Gesetzes über die Verwaltungsrechtspflege 1) insbesondere die Einstellung widerrechtlich begonnener Arbeiten verfügen, die Wiederherstellung des rechtmässigen Zustandes verlangen oder diese auf Kosten des Verursachers vornehmen lassen oder Schadenersatz bei nicht möglicher Wiederherstellung verlangen. Überdies kann der Einzug der widerrechtlich in Besitz genommenen Tiere, Pflanzen und Gegenstände angeordnet werden.
 
-6
+4. Schlussbestimmungen
+Art. 23 *
 
-Natur- und Heimatschutz – G
+……
 
-IV G/1/1
-
-IV. Schlussbestimmungen
-Art. 23 **
-......
 Art. 24 *
+
 Verfahrenskoordination
 
-Die Verfahrenskoordination richtet sich nach den entsprechenden Bestimmungen der Raumentwicklungs- und Baugesetzgebung1).
+1
+
+Die Verfahrenskoordination richtet sich nach den entsprechenden Bestimmungen der Raumentwicklungs- und Baugesetzgebung 2).
+Art. 25 *
+1
 
 Rechtsschutz
 
-1 Der
-
-Art. 25*
-Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen sowie der nachfolgenden Absätze
-nach dem Verwaltungsrechtspflegegesetz.
+Der Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen sowie der nachfolgenden Absätze nach dem Verwaltungsrechtspflegegesetz.
 2
-Ist bei einem erstinstanzlichen Entscheid aufgrund der Natur
-und Heimatschutzgesetzgebung die direkte Information der
-Betroffenen mit unverhältnismässigem Aufwand verbunden
-oder können die Betroffenen nicht abschliessend bezeichnet
-werden, so wird der Entscheid im Amtsblatt ausgeschrieben
-und mit einer Einsprachefrist von 30 Tagen öffentlich aufgelegt.
+Ist bei einem erstinstanzlichen Entscheid aufgrund der Natur und Heimatschutzgesetzgebung die direkte Information der Betroffenen mit unverhältnismässigem Aufwand verbunden oder können die Betroffenen nicht abschliessend bezeichnet werden, so wird der Entscheid im Amtsblatt ausgeschrieben und mit einer Einsprachefrist von 30 Tagen öffentlich aufgelegt.
 Vorbehalten bleiben spezielle Verfahrensregelungen.
-3 Die Beschwerdeinstanz gegenüber Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem
-Raumentwicklungs- und Baugesetz.
-Art. 25 a
-Sparmassnahme zu
-Artikel 13
+3
+Die Beschwerdeinstanz gegenüber Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und
+Baugesetz.
 
-Bis Ende des Jahres 2007 werden keine Gesuche für Beiträge
-an Ortsbildschutz und Denkmalpflege gemäss Artikel 13 behandelt, die nach dem 31. Dezember 2004 eingereicht worden sind.
-Bis am 31. Dezember 2004 eingereichte Gesuche werden behandelt, wenn sie die formellen Anforderungen erfüllen.
-Art. 26
-Dieses Gesetz tritt auf den 1. Januar 1972 in Kraft.
-Änderungen des Gesetzes:
-LG 3. Mai 1987
-(SBE 3. Bd. Heft 3 S. 208)
-Art. 6 (+), Art. (18) in Kraft ab 1. Oktober 1987
-LG 6. Mai 1990
-(SBE 4. Bd. Heft 4 S. 249)
-Art. 1, 2, (8), (9 Abs. 1), 10 Abs. 2–4, (11), (12 Abs.1) in
-Kraft ab 1. Januar 1991; die Behandlung der im Zeitpunkt des Inkrafttretens dieser Änderung noch nicht
-erledigten Geschäfte erfolgt nach bisherigem Recht.
-** Aufgehoben LG 7. Mai 2006 per sofort
 1)
+2)
+
+6
+
+GS III G/1
 GS VII B
 
-1. 7. 2010 – 35
+IV G/1/1
+Art. 25a * Sparmassnahme zu Artikel 13
+1
+
+Bis Ende des Jahres 2007 werden keine Gesuche für Beiträge an Ortsbildschutz und Denkmalpflege gemäss Artikel 13 behandelt, die nach dem
+31. Dezember 2004 eingereicht worden sind. Bis am 31. Dezember 2004 eingereichte Gesuche werden behandelt, wenn sie die formellen Anforderungen erfüllen.
+Art. 26
+1
+
+Dieses Gesetz tritt auf den 1. Januar 1972 in Kraft.
+
+Dieser Erlass wurde per 1. Januar 2003 neu nummeriert. Die Änderungstabellen sind daher nicht vollständig. In der Gesetzessammlung stehen die alten Fassungen dieses Erlasses zur Verfügung.
+Die vor der Neu-Nummerierung vorgenommenen Änderungen sind:
+LG 3. Mai 1987 (SBE 3. Bd. Heft 3 S. 208):
+Art. 6 (+), Art. (18) in Kraft ab 1. Oktober 1987
+LG 6. Mai 1990 (SBE 4. Bd. Heft 4 S. 249)
+Art. 1, 2, (8), (9 Abs. 1), 10 Abs. 2–4, (11), (12 Abs.1) in Kraft ab 1. Januar
+1991;
+Die Behandlung der im Zeitpunkt des Inkrafttretens dieser Änderung noch
+nicht erledigten Geschäfte erfolgt nach bisherigem Recht.
+LG 5. Mai 2002 (SBE 8. Bd. Heft 4 S. 214)
+Art. (3), (8), 9 Abs.1, (3) und 4, 9a (n), 11, (11a [n]),11b (n), 11c (n), 12, (14),
+(16 Abs. 2), 19, 19a (n), 19b (n) in Kraft ab 1. Januar 2003.
+Die Artikel sind neu durchnummeriert: 9a–11 zu 10–12, 11a zu 13, 11b zu 14,
+11c zu 15, 12–19 zu 16–23, 19a zu (24), 19b zu 25, 20 zu 26.
 
 7
 
 IV G/1/1
-LG 5. Mai 2002
 
-LG 1. Mai 2005
-LG 7. Mai 2006
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-LG 6. Mai 2007
+Inkrafttreten
 
-LG 2. Mai 2010
+Element
 
-LG 2. Mai 2010
+Änderung
+
+SBE Fundstelle
+
+01.05.2005
+
+01.01.2005
+
+Art. 25a
+
+eingefügt
+
+SBE IX/4 227
+
+07.05.2006
+
+07.05.2006
+
+Art. 3
+
+totalrevidiert
+
+SBE X/1 42
+
+07.05.2006
+
+07.05.2006
+
+Art. 8 Abs. 2
+
+geändert
+
+SBE X/1 42
+
+07.05.2006
+
+07.05.2006
+
+Art. 9 Abs. 3
+
+geändert
+
+SBE X/1 42
+
+07.05.2006
+
+07.05.2006
+
+Art. 15 Abs. 3
+
+geändert
+
+SBE X/1 42
+
+07.05.2006
+
+07.05.2006
+
+Art. 16 Abs. 2
+
+geändert
+
+SBE X/1 42
+
+07.05.2006
+
+07.05.2006
+
+Art. 17
+
+totalrevidiert
+
+SBE X/1 42
+
+07.05.2006
+
+07.05.2006
+
+Art. 18
+
+totalrevidiert
+
+SBE X/1 42
+
+07.05.2006
+
+07.05.2006
+
+Art. 19 Abs. 2
+
+geändert
+
+SBE X/1 42
+
+07.05.2006
+
+07.05.2006
+
+Art. 22
+
+totalrevidiert
+
+SBE X/1 42
+
+07.05.2006
+
+07.05.2006
+
+Art. 23
+
+aufgehoben
+
+SBE X/1 42
+
+07.05.2006
+
+07.05.2006
+
+Art. 24
+
+totalrevidiert
+
+SBE X/1 42
+
+06.05.2007
+
+01.01.2008
+
+Art. 13 Abs. 1
+
+geändert
+
+SBE X/5 323
+
+06.05.2007
+
+01.01.2008
+
+Art. 16 Abs. 1, c.
+
+geändert
+
+SBE X/5 323
+
+06.05.2007
+
+01.01.2008
+
+Art. 16 Abs. 1, d.
+
+geändert
+
+SBE X/5 323
+
+06.05.2007
+
+01.01.2008
+
+Art. 16 Abs. 1, e.
+
+eingefügt
+
+SBE X/5 323
+
+02.05.2010
+
+01.01.2011
+
+Art. 13 Abs. 2
+
+geändert
+
+SBE XI/5 340
+
+02.05.2010
+
+01.01.2011
+
+Art. 14 Abs. 2
+
+geändert
+
+SBE XI/5 340
+
+02.05.2010
+
+01.07.2011
+
+Art. 24
+
+totalrevidiert
+
+SBE XI/5 378
+
+02.05.2010
+
+01.07.2011
+
+Art. 25
+
+totalrevidiert
+
+SBE XI/5 378
 
 8
 
-Natur- und Heimatschutz – G
-(SBE 8. Bd. Heft 4 S. 214)
-Art. (3), (8), 9 Abs. 1, (3) und 4, 9 a (n), 11, (11 a [n]), 11b (n),
-11c (n), 12, (14), (16 Abs. 2), 19, 19 a (n), 19 b (n) in Kraft
-ab 1. Januar 2003. Die Artikel sind neu durchnummeriert: 9a –11 zu 10 –12, 11a zu 13, 11b zu 14, 11c zu 15,
-12 –19 zu 16 – 23, 19a zu (24), 19b zu 25, 20 zu 26.
-(SBE 9. Bd. Heft 4 S. 227)
-Art. 25a (n) in Kraft ab 1. Januar 2005 (rückwirkend)
-(SBE 10. Bd. Heft 1 S. 42)
-Art. 3, 8 Abs. 2, 9 Abs. 3, 15 Abs. 3, 16 Abs. 2, 17, 18,
-19 Abs. 2 (genehm. Bundeskanzlei 3. November
-2006), 22, 23 (+), (24 Abs. 2) in Kraft ab sofort (RVO)
-(SBE 10. Bd. Heft 5 S. 323)
-Art. 13 Abs. 1, 16 Abs. 1 Bst. c (n), Bst. c und d
-bisher zu d und e in Kraft ab 1. Januar 2008 (NFA)
-(SBE 11. Bd. Heft 5 S. 340)
-Art. 13 Abs. 2, 14 Abs. 2 in Kraft ab 1. Januar 2011
-(Finanzausgleich)
-(SBE 11. Bd. Heft 5 S. 378)
-Art. 24, 25 in Kraft ab 1. Januar 2011 (Raumentwicklungs- und Baugesetz)
+IV G/1/1
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 3
+
+07.05.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE X/1 42
+
+Art. 8 Abs. 2
+
+07.05.2006
+
+07.05.2006
+
+geändert
+
+SBE X/1 42
+
+Art. 9 Abs. 3
+
+07.05.2006
+
+07.05.2006
+
+geändert
+
+SBE X/1 42
+
+Art. 13 Abs. 1
+
+06.05.2007
+
+01.01.2008
+
+geändert
+
+SBE X/5 323
+
+Art. 13 Abs. 2
+
+02.05.2010
+
+01.01.2011
+
+geändert
+
+SBE XI/5 340
+
+Art. 14 Abs. 2
+
+02.05.2010
+
+01.01.2011
+
+geändert
+
+SBE XI/5 340
+
+Art. 15 Abs. 3
+
+07.05.2006
+
+07.05.2006
+
+geändert
+
+SBE X/1 42
+
+Art. 16 Abs. 1, c.
+
+06.05.2007
+
+01.01.2008
+
+geändert
+
+SBE X/5 323
+
+Art. 16 Abs. 1, d.
+
+06.05.2007
+
+01.01.2008
+
+geändert
+
+SBE X/5 323
+
+Art. 16 Abs. 1, e.
+
+06.05.2007
+
+01.01.2008
+
+eingefügt
+
+SBE X/5 323
+
+Art. 16 Abs. 2
+
+07.05.2006
+
+07.05.2006
+
+geändert
+
+SBE X/1 42
+
+Art. 17
+
+07.05.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE X/1 42
+
+Art. 18
+
+07.05.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE X/1 42
+
+Art. 19 Abs. 2
+
+07.05.2006
+
+07.05.2006
+
+geändert
+
+SBE X/1 42
+
+Art. 22
+
+07.05.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE X/1 42
+
+Art. 23
+
+07.05.2006
+
+07.05.2006
+
+aufgehoben
+
+SBE X/1 42
+
+Art. 24
+
+07.05.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE X/1 42
+
+Art. 24
+
+02.05.2010
+
+01.07.2011
+
+totalrevidiert
+
+SBE XI/5 378
+
+Art. 25
+
+02.05.2010
+
+01.07.2011
+
+totalrevidiert
+
+SBE XI/5 378
+
+Art. 25a
+
+01.05.2005
+
+01.01.2005
+
+eingefügt
+
+SBE IX/4 227
+
+9
