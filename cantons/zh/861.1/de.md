@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "861.1"
 title: "Gesetz über die Feuerpolizei und das Feuerwehrwesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/861.1-071.html"
+version: "2011-07-01"
+source: "https://zh.odat.ch/cc/861.1-073.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22426"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -280,11 +280,11 @@ Wer sich auf dem Schadenplatz oder in dessen unmittelbarer Nähe befindet, kann 
 
 <sup>2</sup> Alle übrigen Vollzugsvorschriften erlässt die Gebäudeversicherungsanstalt.
 
-###### § 37[^9] Rechtsschutz
+###### § 37[^14] Rechtsschutz
 
-<sup>1</sup> Gegen Anordnungen der Feuerwehrorgane der Gemeinden kann an das Statthalteramt rekurriert werden. § 57 Abs. 3 des Gemeindegesetzes[^14] findet keine Anwendung.
+<sup>1</sup> Gegen Anordnungen der Feuerwehrorgane der Gemeinden, die in Anwendung der Bestimmungen des Abschnitts «II. Feuerwehrwesen» ergangen sind, kann beim Statthalteramt Rekurs erhoben werden.
 
-<sup>2</sup> Gegen Anordnungen der Kantonalen Feuerwehr kann bei der Rekurskommission der Gebäudeversicherung Rekurs erhoben werden. Gegen Entscheide der Rekurskommission kann Beschwerde an das Verwaltungsgericht nach §§ 41–71 VRG[^15] erhoben werden.
+<sup>2</sup> Gegen Anordnungen anderer Organe und Behörden kann beim Baurekursgericht[^15] Rekurs erhoben werden.
 
 ###### § 37a[^16] Löschbeiträge der Mobiliarversicherungen
 
@@ -330,10 +330,8 @@ Dieses Gesetz tritt nach der amtlichen Veröffentlichung des Kantonsratsbeschlus
 [^11]: LS 520.
 [^12]: Fassung gemäss G vom 2. Juni 1991 (OS 51, 704). In Kraft seit 1. Juli 1991 (OS 51, 706).
 [^13]: LS 861.2.
-[^14]: LS 131.1.
-[^15]: LS 175.2.
+[^14]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2011 (OS 65, 463).
+[^15]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Juli 2011.
 [^16]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^17]: Text siehe OS 46, 942.
 [^18]: In Kraft seit 1. Januar 1980.
-[^19]: Aufgehoben durch G vom 2. Juni 1991 (OS 51, 704). In Kraft seit 1. Juli 1991 (OS 51, 706).
-[^20]: Fassung gemäss G vom 28. September 1997 (OS 54, 374). In Kraft seit 1. Januar 1998 (OS 54, 460).
