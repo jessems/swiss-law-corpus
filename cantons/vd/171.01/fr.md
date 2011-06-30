@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f8de75b4-9053-4f98-9f39-df7b5fa80c28/html"
+version: "2011-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/77d879ae-ca41-439e-adea-058e3fbb351e/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "portal-html"
 ---
@@ -103,7 +103,9 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ###### Art. 10 Droit à l'information des députés[^3]
 
-<sup>1</sup> Tout député dispose de l'information nécessaire à l'exercice de son mandat parlementaire. Au sein de l'ordre exécutif, la compétence de renseigner les députés est déterminée par le Conseil d'Etat par voie d'arrêté.
+<sup>1</sup> Tout député est en droit d'obtenir du Conseil d'Etat les informations utiles à l'exercice de son mandat parlementaire. Il peut également obtenir les renseignements de nature technique directement des collaborateurs de l'administration. En cas de doute, le collaborateur en avise sa hiérarchie qui, si ce dernier n'est pas autorisé à donner les renseignements demandés, désignera la ou les personnes chargées de le faire.
+
+<sup>1bis</sup> En cas de refus opposé par un collaborateur de l'administration, le député s'adresse au chef de service, qui désignera la ou les personnes chargées de donner les informations.
 
 <sup>2</sup> Un député peut se voir refuser les informations suivantes :
 
@@ -111,17 +113,15 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 - les informations qui relèvent de la sécurité de l'Etat ;
 - les informations qui doivent rester confidentielles pour des motifs prépondérants tenant à la protection de la personnalité ou d'un secret protégé par la loi.
 
-<sup>3</sup> En cas de divergence entre un député et le Conseil d'Etat quant à l'étendue du droit à l'information, le député peut saisir le Bureau, qui conduit la médiation entre le député et le Conseil d'Etat.
+<sup>3</sup> En cas de refus fondé sur l'alinéa 1 ou 2, le Conseil d'Etat adresse une détermination écrite et motivée au député. Celui-ci peut alors saisir le Bureau, qui conduit la médiation entre le député et le Conseil d'Etat.
 
-<sup>4</sup> Le Bureau statue définitivement lorsqu'un député et le Conseil d'Etat sont en désaccord sur l'utilité de disposer d'une information pour l'exercice du mandat parlementaire.
+<sup>4</sup> Dans le cadre de sa médiation, le Bureau entend le député et le Conseil d'Etat. Il a accès à tous les documents du Conseil d'Etat et de l'administration cantonale qui sont utiles à la médiation.
 
-<sup>5</sup> Le Conseil d'Etat peut présenter un rapport plutôt que d'ouvrir ses dossiers si, fondé sur l'alinéa 2, il est en désaccord avec un député sur son droit à être informé et si la médiation du Bureau reste sans succès.
+<sup>5</sup> En cas d'échec de la médiation, le Bureau statue définitivement si le refus du Conseil d'Etat est fondé sur l'alinéa premier. Si le refus est fondé sur l'alinéa 2, le Conseil d'Etat peut soit signifier au député le maintien de son refus ou lui présenter un rapport.
 
-<sup>6</sup> Pour préparer sa médiation, le Bureau peut consulter tous dossiers utiles du Conseil d'Etat et de l'administration cantonale.
+<sup>6</sup> Les dispositions particulières relatives au droit à l'information des commissions sont réservées.
 
-###### Art. 11 Droit à l'information des commissions et de leurs membres[^4]
-
-<sup>1</sup> L'article 10 de la présente loi régit le droit à l'information des commissions et de leurs membres sous réserve des dispositions particulières de la présente loi ou d'autres lois.
+###### Art. 11 …[^4]
 
 ###### Art. 12 Secret de fonction[^5]
 
@@ -134,19 +134,23 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 - c. interférerait dans une procédure en cours ;
 - d. est prohibée en vertu du huis clos prononcé par le Grand Conseil.
 
-<sup>3</sup> Lorsqu'il constate que des faits couverts par le secret de fonction ont été divulgués, le Bureau ordonne sans délai une enquête. La procédure est fixée par le règlement.
+<sup>2bis</sup> Les députés qui, à titre personnel ou en tant que membres du Bureau ou d'une commission, ont connaissance d'informations visées par l'article 10, alinéa 2 de la présente loi, ne peuvent les communiquer à d'autres députés ou à des tiers.
+
+<sup>3</sup> Lorsqu'il constate que des faits couverts par le secret de fonction ont été divulgués, le Bureau saisit l'autorité pénale compétente.
 
 ###### Art. 13 Secret de fonction des commissions et de leurs membres[^6]
 
-<sup>1</sup> L'article 12 de la présente loi régit le secret de fonction des commissions et de leurs membres sous réserve des alinéas 2, 3 et 4 ci-dessous.
+<sup>1</sup> L'article 12, alinéa 3 de la présente loi est applicable sans réserve au secret de fonction des commissions. Pour le surplus, l'article 12 de la présente loi régit le secret de fonction des commissions et de leurs membres sous réserve des alinéas 2, 3, 4 et 5 ci-dessous.
 
 <sup>2</sup> Les commissions peuvent décider que tout ou partie de leurs travaux sont confidentiels, notamment pour le bon exercice de leurs tâches.
 
 <sup>3</sup> Les documents de travail des commissions, de même que tous documents ou renseignements qui leur sont soumis dans le cadre de leur mandat, ne sont pas confidentiels, sauf indication contraire de leurs auteurs. Dans ce dernier cas, les documents ou renseignements confidentiels ne peuvent être communiqués ou leur contenu révélé qu'à des membres du Grand Conseil avec l'autorisation de la commission.
 
+<sup>3bis</sup> Les renseignements obtenus par les commissions en matière de gestion et de finances sont confidentiels. Ils ne peuvent être communiqués à des députés non membres des commissions qu'avec l'autorisation de ces dernières.
+
 <sup>4</sup> Tous les documents destinés à reproduire ou résumer les déclarations ou propos tenus en commission, telles que les notes de séances, sont confidentiels ; de tels documents ne peuvent être transmis qu'à des personnes soumises au secret de fonction, aux conditions et dans les limites fixées par le règlement[^7] .
 
-<sup>5</sup> Le secret de fonction des commissions d'enquête parlementaires et de leurs membres est régi par l'article 76, alinéas 2 et 3 de la présente loi.
+<sup>5</sup> Le secret de fonction des commissions d'enquête parlementaires et de leurs membres est régi par l'article 76 de la présente loi.
 
 ###### Art. 14 Immunité[^8]
 
@@ -307,11 +311,11 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ###### Art. 31 Statut du secrétaire général[^13]
 
-<sup>1</sup> La loi sur le personnel est applicable au secrétaire général du Grand Conseil, sous réserve des dispositions particulières prévues par la présente loi.
+<sup>1</sup> La loi sur le personnel[^14] est applicable par analogie au secrétaire général du Grand Conseil, sous réserve des dispositions particulières prévues par la présente loi.
 
 ## Section IV Groupes
 
-###### Art. 32 Groupes politiques[^14]
+###### Art. 32 Groupes politiques[^15]
 
 <sup>1</sup> Un groupe parlementaire réunit les députés membres d'un même parti.
 
@@ -337,7 +341,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section VI Budget du Grand Conseil
 
-###### Art. 35 Budget, investissement, personnel[^15]
+###### Art. 35 Budget, investissement, personnel[^16]
 
 <sup>1</sup> Le Grand Conseil dispose pour ses besoins propres de ressources financières inscrites au budget.
 
@@ -351,11 +355,11 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>6</sup> La possibilité pour le Bureau de proposer des crédits d'investissement est réservée.
 
-<sup>7</sup> Après consultation du Conseil d'Etat, le Bureau du Grand Conseil se détermine sur les ressources en personnel nécessaires au Secrétariat général du Grand Conseil et propose le budget correspondant. Il fixe l'effectif du personnel du service en concertation avec le Conseil d'Etat.
+<sup>7</sup> Sur proposition du secrétaire général et après consultation du Conseil d'Etat, le Bureau fixe l'effectif du personnel et les moyens à disposition du Secrétariat général pour accomplir ses missions. Il propose le budget correspondant au Grand Conseil.
 
-###### Art. 36 Crédits supplémentaires au budget du Grand Conseil[^16]
+###### Art. 36 Crédits supplémentaires au budget du Grand Conseil[^17]
 
-<sup>1</sup> Les dispositions de la loi sur les finances[^17] relatives aux crédits supplémentaires s'appliquent à ceux relatifs au budget du Grand Conseil, sous réserve des alinéas 2 et 3 ci-dessous.
+<sup>1</sup> Les dispositions de la loi sur les finances[^18] relatives aux crédits supplémentaires s'appliquent à ceux relatifs au budget du Grand Conseil, sous réserve des alinéas 2 et 3 ci-dessous.
 
 <sup>2</sup> Toute demande de crédit supplémentaire au budget du Grand Conseil est élaborée et traitée conformément à l'article 35, alinéas 3 et 4 de la présente loi.
 
@@ -367,25 +371,35 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section I Généralités
 
-###### Art. 37 Type de commissions[^18]
+###### Art. 37 Type de commissions[^19]
 
-<sup>1</sup> Il existe, au sein du Grand Conseil, différents types de commissions. Il s'agit des commissions de surveillance, thématiques ou extraordinaires. Il est en outre institué une commission de rédaction.
+<sup>1</sup> Il existe, au sein du Grand Conseil, différents types de commissions. Il s'agit des commissions de surveillance, thématiques ou ad hoc. Il est en outre institué une commission de rédaction.
 
 <sup>2</sup> Dans des cas exceptionnels, une commission d'enquête parlementaire peut être instituée.
 
-###### Art. 38 Tâches générales des commissions[^19]
+###### Art. 38 Tâches générales des commissions[^20]
 
 <sup>1</sup> Les Commissions de gestion et des finances sont des commissions de surveillance.
 
-<sup>2</sup> Les commissions thématiques et extraordinaires préavisent sur les divers actes législatifs, les rapports, les motions et les postulats. Exceptionnellement, le Grand Conseil peut charger de cette tâche l'une des commissions en matière de gestion et de finances.
+<sup>2</sup> Les commissions thématiques et ad hoc préavisent sur les divers actes législatifs, les rapports, les motions et les postulats. Exceptionnellement, le Grand Conseil peut charger de cette tâche l'une des commissions en matière de gestion et de finances.
 
-<sup>3</sup> En outre, elles exécutent les mandats que le Bureau du Grand Conseil leur confie en vertu de l'article 133 de la présente loi aux fins d'élaborer un projet de loi ou de décret requis par une initiative législative.
+<sup>3</sup> En outre, elles exécutent les mandats que le Bureau du Grand Conseil leur confie en vertu de l'article 126a de la présente loi aux fins d'élaborer un projet de loi ou de décret requis par une motion.
 
 <sup>4</sup> Le traitement des pétitions et des grâces est confié à une commission de type thématique et est régi par les dispositions particulières de la présente loi.
 
-###### Art. 39 Moyens généraux des commissions[^20]
+###### Art. 39 Moyens généraux des commissions[^21]
 
-<sup>1</sup> Dans les limites de l'article 10 de la présente loi, les commissions mentionnées à l'article 38 peuvent, dans le cadre de l'exécution de leur mission, solliciter toutes informations des départements ou avis de tiers qui sont utiles à leurs travaux et, le cas échéant, mandater des experts. Dans ce dernier cas, le chef du département intéressé est préalablement entendu et l'accord du Bureau du Grand Conseil requis.
+<sup>1</sup> Les commissions mentionnées à l'article 38 sont en droit d'obtenir du Conseil d'Etat les informations utiles à l'accomplissement de leur mission. Elles peuvent également obtenir les renseignements de nature technique directement des collaborateurs de l'administration ou, par l'intermédiaire du Conseil d'Etat, des personnes exerçant des tâches publiques déléguées par l'Etat. En cas de doute, le collaborateur en avise sa hiérarchie qui, si ce dernier n'est pas autorisé à donner les renseignements demandés, désignera la ou les personnes chargées de le faire.
+
+<sup>2</sup> En cas de refus opposé par un collaborateur de l'administration, les commissions s'adressent au chef de service, qui désignera la ou les personnes chargées de donner les informations.
+
+<sup>3</sup> Dans les cas prévus à l'article 10, alinéa 2, le Conseil d'Etat peut refuser des informations aux commissions.
+
+<sup>4</sup> En cas de refus du Conseil d'Etat ou de la personne requise de fournir des informations aux commissions, l'article 10, alinéas 3 à 5 est applicable par analogie.
+
+<sup>5</sup> Avec l'accord du Bureau et après avoir entendu le chef du département concerné, les commissions peuvent mandater des experts.
+
+<sup>6</sup> Les moyens des commissions de surveillance sont réservés.
 
 ###### Art. 40 Vote du président
 
@@ -425,7 +439,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ### Sous-section I Dispositions générales et communes aux commissions en matière de gestion et de finances
 
-###### Art. 46 Nombre de membres, élection et représentation des groupes politiques[^21]
+###### Art. 46 Nombre de membres, élection et représentation des groupes politiques[^22]
 
 <sup>1</sup> Les commissions en matière de gestion et de finances sont composées de 15 membres chacune, sans suppléants.
 
@@ -443,21 +457,46 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>1</sup> Chaque fois qu'il l'estime nécessaire, mais une fois par an au moins, le Bureau réunit la conférence des présidents des commissions en matière de gestion et de finances et thématiques pour organiser et coordonner leurs travaux.
 
-###### Art. 49 Présence du Conseil d'Etat[^22]
+###### Art. 49 Présence du Conseil d'Etat[^23] – a) En général
 
-<sup>1</sup> Les membres du Conseil d'Etat n'assistent aux séances des commissions en matière de gestion et de finances que s'ils y sont appelés.
+<sup>1</sup> Les membres du Conseil d'Etat n'assistent aux séances des commissions en matière de gestion et de finances que s'ils y sont appelés. Cette règle s'applique aux commissions thématiques mandatées par les commissions de surveillance, dans l'exercice dudit mandat.
 
-<sup>2</sup> A leur demande, ils peuvent être présents lors de la discussion de la gestion, du budget et des comptes de leur département.
+<sup>2</sup> Si, durant leur activité, elles traitent d'affaires importantes ou découvrent des éléments importants, elles doivent entendre le chef de département intéressé avant de clore leurs travaux.
 
-###### Art. 50 Moyens[^23]
+###### Art. 49a b) Commission de gestion[^24]
 
-<sup>1</sup> Les commissions en matière de gestion et de finances ont le droit, dans le cadre de leur mandat, de procéder à toutes les investigations qu'elles jugent utiles, dans les départements et services, dans les établissements administrés par l'Etat et auprès des personnes physiques ou morales bénéficiaires de subventions.
+<sup>1</sup> A leur demande, les membres du Conseil d'Etat sont entendus avant la rédaction finale du rapport de gestion.
 
-<sup>2</sup> Après avoir informé le Bureau du Grand Conseil et le Conseil d'Etat, elles peuvent confier une mission à une commission thématique. Elles peuvent également mandater directement le Contrôle cantonal des finances, conformément aux dispositions de la loi sur les finances.
+###### Art. 49b c) Commission des finances[^25]
 
-<sup>3</sup> Si, durant leur activité, elles traitent d'affaires importantes ou découvrent des éléments importants, elles doivent entendre le chef du département intéressé avant de clore leurs travaux.
+<sup>1</sup> Le chef du département en charge des finances assiste aux séances de la Commission des finances sur les objets relevant de la compétence de cette dernière en vertu de la loi sur les finances.
 
-<sup>4</sup> Elles sont saisies de tous les rapports du Contrôle cantonal des finances et de la Cour des comptes.
+<sup>2</sup> A leur demande, les membres du Conseil d'Etat peuvent être présents lors de la discussion du budget, des comptes et des crédits supplémentaires de leur département.
+
+<sup>3</sup> Avant les délibérations finales sur les recommandations de la commission et les votes y relatifs, la commission peut demander à siéger temporairement hors la présence des membres du Conseil d'Etat ou de leurs collaborateurs.
+
+<sup>4</sup> L'article 43 est applicable aux autres objets traités par la Commission des finances.
+
+###### Art. 50 Droit à l'information et moyens[^26]
+
+<sup>1</sup> Les commissions en matière de gestion et de finances ont le droit, dans le cadre de leur mandat, de procéder à toutes les investigations, et notamment aux auditions, qu'elles jugent utiles.
+
+<sup>2</sup> A cette fin, elles sont en droit d'obtenir du Conseil d'Etat, ou de l'administration cantonale ou des personnes exerçant des tâches publiques déléguées par l'Etat, les informations utiles à l'accomplissement de leur mission.
+
+<sup>3</sup> Lorsqu'elles s'adressent directement à l'administration cantonale ou à des personnes exerçant des tâches publiques déléguées par l'Etat, elles en informent au préalable le chef du département concerné. Celui-ci peut demander à être entendu avant que les commissions ne procèdent à l'investigation envisagée et, exceptionnellement, à y participer, sous réserve des visites-surprises.
+
+<sup>4</sup> L'article 10, alinéas 2 à 6 est applicable aux commissions en matière de gestion et de finances.
+
+<sup>5</sup> Après en avoir informé le Bureau et le Conseil d'Etat, les commissions en matière de gestion et de finances peuvent en outre :
+
+- mandater directement le Contrôle cantonal des finances, conformément aux dispositions de la loi sur les finances[^18] ;
+- confier une mission à une commission thématique ;
+- mandater des experts, l'accord du Bureau étant requis dans ce cas ;
+- demander des renseignements à des tiers ; la législation sur la procédure civile relative au refus de témoigner est applicable par analogie.
+
+<sup>6</sup> Lorsque l'obtention d'informations visées par l'article 10, alinéa 2 de la présente loi est indispensable à l'exercice de leurs missions, les commissions de gestion et de finances désignent des délégations habilitées à obtenir ces informations du Conseil d'Etat. Ce dernier détermine la forme de la communication en fonction de la nature des informations requises.
+
+<sup>7</sup> Les commissions en matière de gestion et de finances sont saisies de tous les rapports du Contrôle cantonal des finances et de la Cour des comptes.
 
 ###### Art. 51 Interférences
 
@@ -486,11 +525,11 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ### Sous-section II Commission de gestion
 
-###### Art. 54 Compétences[^24]
+###### Art. 54 Compétences[^27]
 
 <sup>1</sup> La Commission de gestion :
 
-- examine la gestion actuelle et passée du Conseil d'Etat et par son intermédiaire celle du Tribunal cantonal, ainsi que celle du Secrétariat général du Grand Conseil ; elle accorde une grande importance à la détection précoce des problèmes ;
+- examine la gestion actuelle et passée du Conseil d'Etat, ainsi que celle du Secrétariat général du Grand Conseil ; elle accorde une grande importance à la détection précoce des problèmes ;
 - présente au Grand Conseil un rapport sur la gestion de l'année précédente et, cas échéant, sur des faits de l'année en cours dans la mesure où ils sont en relation avec la gestion de l'année précédente ;
 - contrôle l'application des lois et l'exécution des interventions parlementaires adoptées ;
 - contrôle l'efficacité et l'efficience de l'administration cantonale et des mesures qu'elle a prises ;
@@ -510,14 +549,14 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ###### Art. 56 Compétence
 
-<sup>1</sup> La Commission des finances exerce ses compétences propres conformément à la loi sur les finances[^17] . Notamment, elle :
+<sup>1</sup> La Commission des finances exerce ses compétences propres conformément à la loi sur les finances[^18] . Notamment, elle :
 
 - préavise sur le budget, la planification financière, le rapport sur l'endettement, les crédits supplémentaires, les comptes de l'Etat, les plafonds d'emprunts, la loi annuelle d'impôt et, le cas échéant, sur les propositions de mesures d'assainissement, conformément à l'article 165 de la Constitution cantonale[^1] ;
 - est un organe consultatif et de préavis ; elle peut être consultée par le Conseil d'Etat ou l'un de ses membres sur toute proposition ayant des conséquences financières ;
 - s'assure qu'il a été tenu compte des observations présentées précédemment ;
 - exécute les mandats spécifiques que le Grand Conseil lui confie.
 
-###### Art. 56a[^25]
+###### Art. 56a[^28]
 
 <sup>1</sup> Dans le cadre de l'élaboration du budget de l'Ordre judiciaire, le Tribunal cantonal communique à la Commission des finances sa détermination sur le projet de budget. Une délégation du Tribunal cantonal est entendue par la Commission des finances. Le représentant du Conseil d'Etat peut apporter ses propres observations.
 
@@ -533,9 +572,23 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> L'article 55 est applicable par analogie.
 
+## Section IIbis Commission de haute surveillance[^29]
+
+###### Art. 58a Commission de haute surveillance[^30]
+
+<sup>1</sup> La Commission de haute surveillance est chargée d'exercer pour le Grand Conseil la haute surveillance sur le Tribunal cantonal.
+
+<sup>2</sup> La commission est composée de 7 membres, sans suppléants.
+
+<sup>3</sup> Pour le surplus, les articles 46 et 47 de la présente loi sont applicables à la composition, à l'élection et au fonctionnement de la Commission de haute surveillance.
+
+<sup>4</sup> Pour le surplus, les tâches et moyens de la Commission de haute surveillance sont définis par une loi spéciale.
+
+<sup>5</sup> Un député ne peut siéger à la fois dans la Commission de présentation et dans la Commission de haute surveillance.
+
 ## Section III Commissions thématiques
 
-###### Art. 59 Compétences, constitution et élection[^26]
+###### Art. 59 Compétences, constitution et élection[^31]
 
 <sup>1</sup> Les commissions thématiques se voient attribuer en principe le traitement des exposés des motifs et rapports du Conseil d'Etat ainsi que les interventions parlementaires pour la prise en considération desquelles une commission doit être désignée. Elles peuvent être consultées par le Conseil d'Etat ou l'un de ses membres, ainsi que par tout organe du Parlement.
 
@@ -560,7 +613,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Elle peut être consultée par le Conseil d'Etat ou l'un de ses membres sur tout objet relatif aux relations extérieures du canton.
 
-###### Art. 61 Conclusion de traités et concordats[^27]
+###### Art. 61 Conclusion de traités et concordats[^32]
 
 <sup>1</sup> Avant de conclure ou d'amender un traité avec l'étranger ou une convention intercantonale auquel sont associés plusieurs cantons, et dont l'approbation ou la modification est soumise au référendum obligatoire ou facultatif, le Conseil d'Etat soumet à temps et de manière complète le résultat des négociations au Bureau du Grand Conseil, qui saisit la commission thématique en charge des affaires extérieures.
 
@@ -582,17 +635,17 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section V Commissions ad hoc
 
-###### Art. 64 Composition, compétence, convocation[^28]
+###### Art. 64 Composition, compétence, convocation[^33]
 
-<sup>1</sup> Les commissions extraordinaires sont composées de cinq députés au moins désignés par le Bureau sur proposition des groupes politiques.
+<sup>1</sup> Les commissions ad hoc sont composées de sept députés au moins désignés par le Bureau sur proposition des groupes politiques.
 
 <sup>2</sup> Elles traitent d'objets spécifiques qui ne sont pas transmis à des commissions thématiques ou de surveillance.
 
 <sup>3</sup> Elles sont convoquées par le premier membre désigné, qui fonctionne comme président rapporteur sauf décision contraire de la commission.
 
-###### Art. 65 Dissolution[^29]
+###### Art. 65 Dissolution[^34]
 
-<sup>1</sup> Le mandat des commissions extraordinaires cesse de plein droit dès que le Grand Conseil a statué définitivement sur l'objet dont elles étaient saisies.
+<sup>1</sup> Le mandat des commissions ad hoc cesse de plein droit dès que le Grand Conseil a statué définitivement sur l'objet dont elles étaient saisies.
 
 ## Section VI Commission de rédaction
 
@@ -609,7 +662,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section VII Commission d'enquête parlementaire
 
-###### Art. 67 Institution et but[^30]
+###### Art. 67 Institution et but[^35]
 
 <sup>1</sup> Si des événements d'une grande portée l'exigent, le Grand Conseil, dans le cadre de ses attributions en matière de surveillance, peut instituer une commission d'enquête parlementaire.
 
@@ -617,7 +670,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Les articles 68, 72, 73, 76 à 79 s'appliquent par analogie aux autorités et aux collaborateurs et collaboratrices judiciaires, ainsi qu'au Ministère public.
 
-###### Art. 68 Constitution et désignation des membres[^31]
+###### Art. 68 Constitution et désignation des membres[^36]
 
 <sup>1</sup> La commission d'enquête est instituée sur requête de vingt députés, après que le Conseil d'Etat aura été entendu, par une décision du Grand Conseil qui en définit le mandat. Cette décision nécessite la majorité absolue des membres du Grand Conseil.
 
@@ -633,15 +686,15 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> En revanche, l'institution d'une commission d'enquête n'empêche pas le déroulement des autres procédures prévues par la loi.
 
-###### Art. 71 Procédure[^32]
+###### Art. 71 Procédure[^37]
 
-<sup>1</sup> La commission d'enquête détermine, conformément à son mandat, à la présente loi et à la loi sur les finances[^17] , les mesures touchant à la procédure et au personnel, nécessitées par ses recherches.
+<sup>1</sup> La commission d'enquête détermine, conformément à son mandat, à la présente loi et à la loi sur les finances[^18] , les mesures touchant à la procédure et au personnel, nécessitées par ses recherches.
 
-<sup>2</sup> Les dispositions de la loi sur la procédure administrative[^33] relatives à la récusation, aux mesures provisionnelles et à l'administration des preuves sont applicables par analogie, et complétées par les dispositions particulières ci-après.
+<sup>2</sup> Les dispositions de la loi sur la procédure administrative[^38] relatives à la récusation, aux mesures provisionnelles et à l'administration des preuves sont applicables par analogie, et complétées par les dispositions particulières ci-après.
 
 <sup>3</sup> Il est tenu procès-verbal des opérations conduites par la commission, sous la responsabilité de son président.
 
-###### Art. 72 Moyens[^34]
+###### Art. 72 Moyens[^39]
 
 <sup>1</sup> Dans le cadre de son mandat, la commission d'enquête peut :
 
@@ -663,9 +716,9 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Sont cependant exclus les documents et les informations se rapportant à une procédure judiciaire ou à une enquête administrative ou disciplinaire en cours décidée par l'autorité compétente.
 
-###### Art. 74 Dispense de témoigner[^35]
+###### Art. 74 Dispense de témoigner[^40]
 
-<sup>1</sup> Le droit de refuser de témoigner est régi par le Code de procédure civile suisse[^36] .
+<sup>1</sup> Le droit de refuser de témoigner est régi par le Code de procédure civile suisse[^41] .
 
 <sup>2</sup> Le président et le vice-président de la commission peuvent ensemble au surplus dispenser toute personne sur demande ou avec le consentement de celle-ci, de témoigner, notamment sur un fait déshonorant pour elle-même ou pour l'un de ses proches, et lorsque le témoignage pourrait révéler un secret industriel ou commercial. En cas de dispense, ils en informent la commission.
 
@@ -675,13 +728,13 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> Celui qui, sans motif légal, refuse de faire une déclaration ou de remettre des documents encourra les sanctions prévues à l'article 292 du Code pénal suisse.
 
-###### Art. 76 Secret de fonction[^37]
+###### Art. 76 Secret de fonction[^42]
 
-<sup>1</sup> Les conseillers d'Etat ainsi que les collaborateurs et collaboratrices de l'Etat concernés par les articles précédents sont libérés du secret de fonction pour les faits en rapport avec l'enquête menée.
+<sup>1</sup> L'article 12, alinéa 3 de la présente loi est applicable à la commission d'enquête et à ses membres.
 
-<sup>2</sup> Les membres de la commission d'enquête sont tenus au secret de fonction en ce qui concerne les documents secrets et confidentiels qui ont été produits et les déclarations qui étaient soumises au secret de fonction en vertu de l'article 12.
+<sup>2</sup> S'il existe des indices sérieux qu'un membre de la commission a violé le secret de fonction, le Bureau peut le suspendre de la commission, après l'avoir entendu. Il pourvoit alors à son remplacement pour la durée de la suspension, et saisit le juge pénal.
 
-<sup>3</sup> S'il existe des indices sérieux qu'un membre de la commission a violé le secret de fonction, le Bureau peut le suspendre de la commission, après l'avoir entendu. Il pourvoit alors à son remplacement pour la durée de la suspension, et saisit le juge pénal.
+<sup>3</sup> Les personnes participant à l'enquête sont soumises au même secret de fonction que les membres de la commission.
 
 ###### Art. 77 Personnes concernées
 
@@ -718,11 +771,11 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> En outre, il se réunit en séances extraordinaires si trente de ses membres ou le Conseil d'Etat le demandent, en indiquant l'objet de la convocation.
 
-###### Art. 82 Convocation, liste des matières[^38]
+###### Art. 82 Convocation, liste des matières[^43]
 
 <sup>1</sup> Le Bureau convoque le Grand Conseil par voie officielle.
 
-<sup>2</sup> Le dernier vendredi de chaque mois, la liste de répartition des matières par commission est publiée.
+<sup>2</sup> La liste de répartition des matières par commission fait l'objet d'une publication.
 
 ###### Art. 83 Jours de séance
 
@@ -742,9 +795,9 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>1</sup> A l'heure fixée dans la convocation, le président ouvre la séance. Il fait référence au serment. Il peut invoquer au nom du Grand Conseil la bénédiction divine sur les travaux de l'assemblée.
 
-###### Art. 86 Liste de présence[^39]
+###### Art. 86 Présences des députés[^44]
 
-<sup>1</sup> Une liste de présence des députés est établie.
+<sup>1</sup> Le Secrétariat général du Grand Conseil est chargé d'enregistrer les présences des députés.
 
 ###### Art. 87 Discipline
 
@@ -776,17 +829,17 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> Par voie règlementaire, d'autres dispositions générales peuvent être prévues dans la stricte mesure nécessaire au bon déroulement et à l'efficacité des travaux de l'assemblée.
 
-###### Art. 91 Motion d'ordre[^40]
+###### Art. 91 Motion d'ordre[^45]
 
-<sup>1</sup> Toute opération du Grand Conseil peut être interrompue par une motion d'ordre qui intéresse le débat sans toucher à son fond même.
+<sup>1</sup> Toute opération du Grand Conseil peut être interrompue par une motion d'ordre.
 
-<sup>2</sup> La motion d'ordre peut viser au renvoi d'un vote ou au renvoi de l'objet en discussion à la commission qui l'a examiné ou au Conseil d'Etat pour informations complémentaires ou nouvelles propositions.
+<sup>2</sup> La motion d'ordre n'est prise en considération que si elle est appuyée par vingt députés au moins.
 
-<sup>3</sup> Elle peut aussi être l'objet d'une demande de passer immédiatement au vote.
+<sup>3</sup> La motion d'ordre ne peut porter que sur des questions touchant à la procédure devant le Grand Conseil, à l'exclusion du fond des objets traités.
 
-<sup>4</sup> Dans tous les cas, le représentant du Conseil d'Etat doit avoir pu s'exprimer avant le vote sur la motion d'ordre.
+<sup>4</sup> Elle peut notamment viser au renvoi d'un vote ou au renvoi d'un objet en discussion à la commission qui l'a examiné ou au Conseil d'Etat pour informations complémentaires ou nouvelles propositions. Elle peut également viser à un nouveau vote sur un objet si le premier a été entaché d'un vice de procédure.
 
-<sup>5</sup> Cette motion d'ordre ne peut émaner que d'un député qui ne s'exprime plus sur le fond. Elle doit être mise immédiatement en discussion, et soumise au vote.
+<sup>5</sup> Elle peut viser le passage immédiat au vote sur un objet. Dans ce cas, le représentant du Conseil d'Etat doit pouvoir s'exprimer sur le fond avant le vote sur la motion d'ordre.
 
 ## Section II Projets de lois, de décrets et rapports
 
@@ -840,19 +893,19 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> Si le nombre des bulletins recueillis est supérieur à celui des bulletins délivrés, le vote est nul.
 
-###### Art. 100 Deuxième débat[^41]
+###### Art. 100 Deuxième débat[^46]
 
 <sup>1</sup> Tout projet de révision constitutionnelle, de loi ou de décret doit faire l'objet de deux débats au moins.
 
-<sup>2</sup> Le deuxième débat ne peut avoir lieu avant la séance suivante, sauf décision contraire prise à une majorité des deux tiers présents.
+<sup>2</sup> Le deuxième débat ne peut avoir lieu avant la séance suivante, sauf décision contraire prise à une majorité des trois quarts présents.
 
 <sup>3</sup> Il est voté séparément sur chaque article du projet adopté en premier débat et sur les nouvelles propositions.
 
 <sup>4</sup> Sauf décision contraire de l'assemblée, le président peut, le cas échéant, faire voter par chapitre.
 
-###### Art. 101 Troisième débat[^42]
+###### Art. 101 Troisième débat[^47]
 
-<sup>1</sup> Un troisième débat, qui ne peut avoir lieu dans la même séance sauf décision contraire prise à une majorité des deux tiers présents, est nécessaire lorsque des amendements ou des sous-amendements ont été présentés et admis en second débat.
+<sup>1</sup> Un troisième débat, qui ne peut avoir lieu dans la même séance sauf décision contraire prise à une majorité des trois quarts présents, est nécessaire lorsque des amendements ou des sous-amendements ont été présentés et admis en second débat.
 
 <sup>2</sup> Dans ce cas, le vote porte exclusivement sur eux en opposition aux décisions correspondantes du premier débat. Aucun nouvel amendement n'est possible.
 
@@ -899,7 +952,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Le dépôt et le traitement d'une pétition n'a pas en soi d'effet suspensif sur les éventuelles procédures judiciaires ou administratives connexes en cours.
 
-###### Art. 106 Annonce et examen préalable[^43]
+###### Art. 106 Annonce et examen préalable[^48]
 
 <sup>1</sup> Tout dépôt d'une pétition est annoncé lors de la prochaine séance du Grand Conseil. Dès cette annonce, les pétitions sont tenues à la disposition des députés au Secrétariat général du Grand Conseil.
 
@@ -975,13 +1028,13 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section III Simple question
 
-###### Art. 113 Objet et forme de la question[^44]
+###### Art. 113 Objet et forme de la question[^49]
 
-<sup>1</sup> La simple question consiste en une demande de renseignement écrite sur un objet déterminé du Gouvernement ou de son administration.
+<sup>1</sup> La simple question consiste en une demande de renseignement écrite sur un objet déterminé du Gouvernement ou de son administration, ou sur des sujets d'actualité.
 
-###### Art. 114 Réponse du Conseil d'Etat[^45]
+###### Art. 114 Réponse du Conseil d'Etat[^50]
 
-<sup>1</sup> Le Conseil d'Etat répond par écrit, dans le mois suivant la réception de la question.
+<sup>1</sup> Le Conseil d'Etat répond par écrit, dans les quatre semaines suivant la réception de la question.
 
 <sup>2</sup> Le Conseil d'Etat peut charger un département de répondre à la question.
 
@@ -1015,47 +1068,64 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>1</sup> Le postulat charge le Conseil d'Etat d'étudier l'opportunité de prendre une mesure ou de légiférer dans un domaine particulier, et de dresser un rapport. Un rapport peut aussi être demandé sur toute autre question.
 
-###### Art. 119 Forme et effet[^46]
+###### Art. 119 Forme et effet[^51]
 
 <sup>1</sup> Motivé, le postulat expose la mesure souhaitée ou l'objet du rapport demandé.
 
-<sup>2</sup> Le postulat est traité par analogie selon la même procédure qu'une motion (art. 120, al. 3, 123 et 125).
+<sup>2</sup> Sous réserve des alinéas qui suivent, les articles 120a à 122, 124 et 125 sont applicables au traitement du postulat.
 
 <sup>3</sup> Il n'a pas d'effet contraignant, si ce n'est l'obligation pour le Conseil d'Etat d'analyser une situation et de rédiger un rapport.
 
+<sup>4</sup> En cas de prise en considération, le Grand Conseil ne peut renvoyer le postulat qu'au Conseil d'Etat.
+
+<sup>5</sup> En cas de refus du rapport du Conseil d'Etat par le Grand Conseil, l'objet est renvoyé au Conseil d'Etat pour complément d'analyse et nouveau rapport, qui devient définitif.
+
 ## Section VI Motion
 
-###### Art. 120 Forme et procédure[^47]
+###### Art. 120 Objet[^52]
 
-<sup>1</sup> La motion est une proposition soumise au Grand Conseil chargeant le Conseil d'Etat de présenter un projet de loi ou de décret. Elle est motivée et expose le sens de la législation souhaitée.
+<sup>1</sup> La motion est une proposition soumise au Grand Conseil chargeant le Conseil d'Etat ou une commission parlementaire de présenter un projet de loi ou de décret. Elle est motivée et expose le sens de la législation souhaitée.
 
-<sup>2</sup> Sous réserve de l'article 121, la motion est adressée aux députés avant d'être mise à l'ordre du jour d'une prochaine séance. Lors du développement oral, l'auteur de la motion présente brièvement ses conclusions et une synthèse de ses arguments.
+<sup>2</sup> …
 
-<sup>3</sup> Sur demande d'un député, le Grand Conseil peut décider d'un renvoi de la motion à l'examen d'une commission chargée de préaviser sur la prise en considération et le renvoi au Conseil d'Etat. L'alinéa 4 est réservé.
+<sup>3</sup> …
 
-<sup>4</sup> Au terme de la discussion, le Grand Conseil décide soit de la prise en considération immédiate et du renvoi au Conseil d'Etat, éventuellement assorti d'un délai, soit du classement de la motion. Si, lors du vote conduisant au classement, vingt députés au moins ont soutenu la prise en considération, la motion est transmise à l'examen d'une commission.
+<sup>4</sup> …
 
-###### Art. 121 Renvoi immédiat à une commission[^48]
+###### Art. 120a Procédure[^53]
 
-<sup>1</sup> Si l'auteur de la motion le demande expressément dans son développement écrit et moyennant que celui-ci soit signé par au moins vingt députés, la motion est renvoyée directement à l'examen d'une commission chargée de préaviser sur la prise en considération et le renvoi au Conseil d'Etat.
+<sup>1</sup> La motion est adressée aux députés avant d'être mise à l'ordre du jour d'une prochaine séance. Lors du développement oral, l'auteur de la motion présente brièvement ses conclusions et une synthèse de ses arguments.
+
+<sup>2</sup> Si l'auteur de la motion souhaite à titre exceptionnel que celle-ci soit traitée par une commission parlementaire après sa prise en considération, il doit l'indiquer expressément dans son développement écrit, adressé au président.
+
+###### Art. 121 Renvoi immédiat à une commission[^54]
+
+<sup>1</sup> La motion est renvoyée à une commission chargée de préaviser sur sa prise en considération :
+
+- a. si le motionnaire le demande expressément dans son développement écrit, qui doit alors être signé par vingt députés au moins ; dans ce cas, il n'y a pas de débat ;
+- b. par décision du Grand Conseil à la demande d'un député ou du Conseil d'Etat.
+
+<sup>1bis</sup> Dans les autres cas, le Grand Conseil débat et statue immédiatement sur la prise en considération de la motion.
 
 <sup>2</sup> La décision par laquelle le Bureau charge une commission de l'examen et du préavis de cette motion est communiquée à tous les députés.
 
-###### Art. 122 Commission[^49]
+###### Art. 122 Commission[^55]
 
 <sup>1</sup> L'auteur de la motion fait partie de droit de la commission, sauf si la motion est renvoyée à l'examen d'une commission thématique dont il n'est pas membre ; dans ce dernier cas, il est invité aux travaux de la commission avec voix consultative.
 
 <sup>2</sup> La commission conclut :
 
-- à la prise en considération totale ou partielle de la motion, avec invitation au Conseil d'Etat à présenter, immédiatement en cas d'urgence, un projet de loi ou de décret dans le sens de la motion et éventuellement des conclusions du rapport ;
-- à la non-prise en considération ;
-- à la transformation de la motion en postulat.
+- a. à la prise en considération totale ou partielle de la motion ;
+- b. à la non-prise en considération ;
+- c. à la transformation de la motion en postulat.
 
-###### Art. 123 Transformation en postulat[^50]
+<sup>3</sup> Si l'auteur de la motion a requis son traitement par une commission parlementaire, la commission doit, si elle conclut à la prise en considération, également indiquer si elle préavise en faveur d'un renvoi au Conseil d'Etat ou à titre exceptionnel à une commission, conformément à l'article 126a.
+
+###### Art. 123 Transformation en postulat[^56]
 
 <sup>1</sup> Sur proposition d'un député, de la commission ou du Conseil d'Etat, le Grand Conseil peut, jusqu'à sa prise en considération, transformer une motion en un postulat.
 
-<sup>2</sup> Une telle transformation est subordonnée à l'accord de l'auteur de la motion lorsqu'elle précède le renvoi en commission ou le renvoi direct au Conseil d'Etat.
+<sup>2</sup> Une telle transformation est subordonnée à l'accord de l'auteur de la motion lorsqu'elle précède le renvoi en commission pour examen ou le renvoi direct au Conseil d'Etat ou à titre exceptionnel à une commission après sa prise en considération.
 
 <sup>3</sup> L'auteur de la motion peut transformer celle-ci en un postulat jusqu'à la décision sur la prise en considération. Toutefois, en cas de renvoi à une commission, il ne peut le faire qu'aussi longtemps que la commission n'a pas terminé ses travaux.
 
@@ -1063,7 +1133,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>1</sup> L'auteur de la motion peut la retirer jusqu'au moment où le Grand Conseil prend sa décision sur sa prise en considération.
 
-###### Art. 125 Prise en considération[^51]
+###### Art. 125 Prise en considération[^57]
 
 <sup>1</sup> Lorsqu'il statue sur la prise en considération, le Grand Conseil peut :
 
@@ -1071,74 +1141,68 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 - ne pas prendre la motion en considération ;
 - fixer un délai particulier pour la réponse.
 
-<sup>2</sup> Dans tous les cas, l'article 110 de la présente loi est réservé.
+<sup>2</sup> Lorsqu'il prend la motion en considération, le Grand Conseil décide s'il la renvoie au Conseil d'Etat ou à titre exceptionnel à une commission, si l'auteur a requis expressément cette dernière possibilité.
 
-###### Art. 126 Effet d'une motion renvoyée au Conseil d'Etat[^52]
+###### Art. 126 Effet d'une motion renvoyée au Conseil d'Etat[^58]
 
 <sup>1</sup> Une fois acceptée, la motion est impérative pour le Conseil d'Etat, qui doit présenter un projet de loi ou de décret dans le sens demandé.
 
-<sup>2</sup> Le Conseil d'Etat peut accompagner celui-ci d'un contre-projet, auquel cas la procédure de l'article 128 s'applique.
+<sup>2</sup> Le Conseil d'Etat peut accompagner celui-ci d'un contre-projet, auquel cas la procédure de l'article 132 s'applique.
+
+###### Art. 126a Procédure de traitement de la motion par une commission[^59]
+
+<sup>1</sup> Lorsque la motion prise en considération est renvoyée à une commission, le Bureau du Grand Conseil met en oeuvre cette dernière.
+
+<sup>2</sup> La commission est chargée de présenter directement au Grand Conseil dans le délai fixé par ce dernier un rapport et un projet de loi ou de décret. Elle dispose à cet effet des appuis techniques nécessaires qui peuvent lui être fournis, notamment par l'administration, sous réserve, dans ce cas, d'un refus motivé du Conseil d'Etat. Elle requiert les avis extérieurs qui lui paraissent nécessaires.
+
+<sup>3</sup> La commission peut consulter les milieux intéressés sur son projet de loi ou de décret. Elle consulte d'office le Conseil d'Etat. Celui-ci remet son avis dans le délai fixé par la commission, qui est de deux mois au moins.
+
+<sup>4</sup> L'avis du Conseil d'Etat est transmis au Grand Conseil. Le cas échéant, le Conseil d'Etat peut adresser des déterminations complémentaires au Grand Conseil, en vue des débats.
 
 ## Section VII Initiative
 
-###### Art. 127 Objet[^53]
+###### Art. 127 Objet[^60]
 
-<sup>1</sup> L'initiative consiste à proposer un projet de loi, de décret ou de révision constitutionnelle partielle en vertu des articles 101, 111 et 174 de la Constitution.
+<sup>1</sup> L'initiative consiste à :
 
-###### Art. 128 Procédure[^54]
+- proposer un projet de loi, de décret ou de révision constitutionnelle partielle rédigé de toutes pièces ;
+- proposer d'exercer le droit d'initiative du canton auprès de l'Assemblée fédérale (art. 134).
 
-<sup>1</sup> Dans son développement écrit, adressé au président, l'auteur de l'initiative indique expressément s'il demande que l'objet soit traité selon la procédure applicable à la motion ou par le Grand Conseil conformément à l'article 111, alinéa 2 de la Constitution.
+###### Art. 128 Procédure[^61]
 
-<sup>2</sup> L'initiative est adressée aux députés avant d'être mise à l'ordre du jour d'une prochaine séance. Au terme de la discussion, le Grand Conseil statue sur sa prise en considération ou décide s'il la renvoie à l'examen préalable d'une commission.
-
-###### Art. 129[^55]
-
-<sup>1</sup> Si l'auteur de l'initiative le demande expressément dans son développement écrit et moyennant que celui-ci soit signé par au moins dix députés, l'initiative est renvoyée directement à l'examen d'une commission chargée de préaviser sur la prise en considération et le renvoi au Conseil d'Etat ou à une commission.
-
-<sup>2</sup> La décision par laquelle le Bureau charge une commission de l'examen et du préavis de cette initiative est communiquée à tous les députés.
-
-###### Art. 130 Commission chargée de l'examen préalable de la prise en considération[^56]
-
-<sup>1</sup> L'article 122 règle le mode de procéder de la commission.
+<sup>1</sup> Sous réserve des alinéas qui suivent, les articles 120a à 122, 124 et 125 sont applicables au traitement de l'initiative.
 
 <sup>2</sup> L'initiative ne peut être transformée en postulat.
 
-###### Art. 131 Prise en considération[^57]
+<sup>3</sup> En cas de prise en considération, le Grand Conseil ne peut renvoyer l'initiative à une commission.
 
-<sup>1</sup> S'il prend en considération totalement ou partiellement l'initiative, le Grand Conseil décide entre les deux voies suivantes :
+###### Art. 129 …[^62]
 
-- renvoyer l'objet au Conseil d'Etat ;
-- traiter l'objet conformément à l'article 111, alinéa 2 de la Constitution et le transmettre à une commission.
+###### Art. 130 …[^63]
 
-###### Art. 132 Effet du renvoi au Conseil d'Etat[^58]
+###### Art. 131 …[^64]
 
-<sup>1</sup> Lorsque l'initiative prise en considération est renvoyée au Conseil d'Etat, celui-ci en est saisi pour préavis dans le délai que fixe le Grand Conseil. Le projet ne peut cependant pas être transformé en postulat.
+###### Art. 132 Effet de la prise en considération[^65]
+
+<sup>1</sup> Lorsque l'initiative est prise en considération, elle est renvoyée au Conseil d'Etat pour préavis dans le délai que fixe le Grand Conseil.
 
 <sup>2</sup> Le Conseil d'Etat peut, en même temps que son préavis, déposer un contre-projet à l'initiative ou proposer des amendements.
 
-<sup>3</sup> Le Grand Conseil se prononce définitivement sur le rapport d'une commission.
+<sup>3</sup> L'initiative et le préavis du Conseil d'Etat sont soumis à une commission qui rapporte au Grand Conseil.
 
 <sup>4</sup> En présence d'un contre-projet du Conseil d'Etat, le Grand Conseil se prononce d'abord sur le principe de l'innovation envisagée. S'il l'admet, il choisit ensuite entre le texte de l'initiative et celui du contre-projet. Son choix vaut entrée en matière sur le projet retenu. Si ce choix porte sur le contre-projet et que le Conseil d'Etat retire celui-ci par la suite ou que celui-ci est, en vote final, refusé par le Grand Conseil, il est alors procédé à un vote d'entrée en matière sur le texte de l'initiative.
 
-<sup>5</sup> L'auteur de l'initiative peut toujours le retirer jusqu'à son acceptation définitive. Un autre député, une commission ou un groupe peut déclarer le reprendre, auquel cas la procédure se poursuit purement et simplement.
+<sup>5</sup> L'auteur de l'initiative peut toujours la retirer jusqu'à son acceptation définitive. Un autre député, une commission ou un groupe peut déclarer la reprendre, auquel cas la procédure se poursuit.
 
-###### Art. 133 Effet du renvoi à une commission[^59]
+###### Art. 133 …[^66]
 
-<sup>1</sup> Lorsque l'initiative prise en considération est renvoyée à une commission, le Bureau du Grand Conseil met en oeuvre cette dernière.
+###### Art. 134 Initiative du canton auprès de l'Assemblée fédérale[^67]
 
-<sup>2</sup> La commission est chargée de présenter au Grand Conseil dans le délai fixé par ce dernier un rapport et un projet de loi ou de décret, le cas échéant en amendant le texte de l'initiative, ou en le rédigeant de manière précise et complète si celle-ci a été rédigée en termes généraux. Elle dispose à cet effet des appuis techniques nécessaires, qui peuvent lui être fournis, notamment par l'administration, sous réserve, dans ce cas, d'un refus motivé du Conseil d'Etat. Elle requiert les avis extérieurs qui lui paraissent nécessaires.
+<sup>1</sup> La procédure prévue à l'article 132, alinéas 1 et 3 est applicable à l'exercice des droits attribués au Grand Conseil par l'article 109, alinéa 2 de la Constitution, sous réserve des dispositions ci-après.
 
-<sup>3</sup> La commission peut consulter les milieux intéressés sur son projet de loi ou de décret. Elle consulte d'office le Conseil d'Etat. Celui-ci remet son avis formel dans le délai fixé par cette dernière, qui est de deux mois au moins.
+<sup>2</sup> Le projet de décret, accompagné de la détermination du Conseil d'Etat, est soumis à l'examen d'une commission parlementaire.
 
-<sup>4</sup> Au terme de ses travaux, la commission transmet au Grand Conseil un rapport et un projet de loi ou de décret. Le Grand Conseil est également nanti de l'avis formel du Conseil d'Etat. Le cas échéant, ce dernier peut adresser au Grand Conseil, en vue des débats, ses déterminations complémentaires.
-
-###### Art. 134 Autres applications[^60]
-
-<sup>1</sup> La procédure prévue à l'article 132, alinéas 1 et 3 est applicable à l'exercice des droits attribués au Grand Conseil par l'article 109, alinéa 2 de la Constitution[^1] , sous réserve des dispositions ci-après.
-
-<sup>2</sup> Le projet de décret, accompagné de la détermination du Conseil d'Etat, est soumis à l'examen de la commission compétente.
-
-<sup>3</sup> Le Grand Conseil se prononce définitivement sur le rapport de la commission en un seul débat, par une décision non soumise à référendum.
+<sup>3</sup> …
 
 ###### Art. 135 Droit de référendum fédéral
 
@@ -1148,13 +1212,13 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section VIII Résolution
 
-###### Art. 136 Objet et procédure[^61]
+###### Art. 136 Objet et procédure[^68]
 
 <sup>1</sup> Chaque député, chaque commission ou chaque groupe peut proposer au Grand Conseil de formuler une déclaration ou un voeu sous la forme d'une résolution, si vingt députés au moins les soutiennent. Elle est en relation avec un objet traité ou avec l'actualité et n'a pas d'effet contraignant pour son destinataire.
 
 <sup>2</sup> Elle est portée à l'ordre du jour et mise en discussion avant d'être soumise au vote.
 
-<sup>3</sup> L'article 117 est réservé.
+<sup>3</sup> L'article 117, alinéa 3 est réservé.
 
 # Chapitre IX Relations entre le Grand Conseil et le Conseil d'Etat
 
@@ -1206,7 +1270,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Les prises de vues et de son ou leurs retransmissions par les journalistes accrédités sont en principe autorisées. Elles ne doivent pas perturber le déroulement des débats parlementaires, ni porter atteinte à des intérêts importants ou à la protection de la personnalité.
 
-###### Art. 143 Huis clos[^62]
+###### Art. 143 Huis clos[^69]
 
 <sup>1</sup> L'assemblée peut, sur proposition du président, d'un député ou du Conseil d'Etat, décider le huis clos pour la délibération d'une affaire, si la protection d'intérêts majeurs de l'Etat ou des motifs inhérents à la protection de la personnalité l'exigent. Pour les élections des membres de la Commission de présentation, des juges et juges suppléants du Tribunal cantonal, du procureur général et des membres de la Cour des comptes, il y a, d'office, huis clos.
 
@@ -1286,7 +1350,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section I Elections judiciaires
 
-###### Art. 154 Juges cantonaux[^63]
+###### Art. 154 Juges cantonaux[^70]
 
 <sup>1</sup> Au début de la législature, le Grand Conseil élit pour cinq ans les juges et les juges suppléants au Tribunal cantonal, sur préavis de la Commission de présentation.
 
@@ -1298,11 +1362,17 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>5</sup> Il n'y a qu'un seul tour de scrutin. Le candidat qui a recueilli plus de la moitié des suffrages valables est élu. Celui qui n'a pas recueilli cette majorité peut être candidat à l'élection complémentaire subséquente.
 
-###### Art. 155 Election complémentaire[^64]
+###### Art. 155 Election complémentaire[^71]
 
 <sup>1</sup> Lorsque le siège d'un juge ou d'un juge suppléant devient vacant en cours de législature, le Grand Conseil procède à une élection complémentaire sur préavis de la Commission de présentation.
 
-<sup>2</sup> Lorsque l'élection complémentaire ne porte que sur un seul siège, l'élection a lieu au scrutin individuel, dans les autres cas au scrutin de liste, mais toujours à la majorité absolue au premier tour, relative au second.
+<sup>2</sup> Lorsque l'élection complémentaire ne porte que sur un seul siège, l'élection a lieu au scrutin individuel, dans les autres cas au scrutin de liste.
+
+<sup>2bis</sup> L'élection a lieu en quatre tours de scrutin. Les deux premiers ont lieu le même jour. Si aucun candidat n'est élu, les candidatures sont rouvertes, conformément à l'article 156 de la présente loi. Les troisième et quatrième tours ont lieu sur la base d'un nouveau rapport de la Commission de présentation.
+
+<sup>2ter</sup> Lors des trois premiers tours, est élu le candidat qui a obtenu la majorité absolue des voix des députés présents. Lors du quatrième tour, est élu le candidat qui a obtenu le plus de voix.
+
+<sup>2quater</sup> Les bulletins blancs sont pris en compte pour le calcul de la majorité absolue.
 
 <sup>3</sup> Dans tous les cas, l'élection a lieu séparément pour les juges et les juges suppléants.
 
@@ -1312,63 +1382,51 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>6</sup> Exceptionnellement, lorsqu'il n'y a pas de compétition et en cas d'assentiment unanime de l'assemblée, l'élection peut avoir lieu à mains levées.
 
-###### Art. 156 Publicité de l'élection et inscription[^65]
+###### Art. 156 Publicité de l'élection et inscription[^72]
 
 <sup>1</sup> L'élection complémentaire est annoncée par au moins une publication dans la Feuille des avis officiels.
 
-<sup>2</sup> L'inscription des candidatures est ouverte au secrétariat soixante jours avant la séance au cours de laquelle a lieu l'élection et close trente jours avant cette dernière.
+<sup>2</sup> Les candidatures sont ouvertes auprès du Secrétariat général du Grand Conseil pendant 30 jours suivant la publication.
 
-<sup>3</sup> Les candidats sont tenus de s'inscrire eux-mêmes ou par l'intermédiaire d'un ou de plusieurs députés ; ils déposent leur curriculum vitae, un extrait du casier judiciaire ainsi qu'un extrait des poursuites et actes de défauts de biens.
+<sup>3</sup> Les candidats sont tenus de s'inscrire eux-mêmes ; ils déposent leur curriculum vitae, un extrait du casier judiciaire ainsi qu'un extrait des poursuites et actes de défauts de biens.
 
 <sup>4</sup> Les dossiers sont remis à la Commission de présentation, puis tenus à disposition des députés.
 
-## Section Ibis Election du procureur général[^66]
+## Section Ibis Election du procureur général[^73]
 
-###### Art. 156a Procureur général[^67]
+###### Art. 156a Procureur général[^74]
 
-<sup>1</sup> L'élection du procureur général est régie par l'article 7 de la loi sur le Ministère public[^68] .
+<sup>1</sup> L'élection du procureur général est régie par l'article 7 de la loi sur le Ministère public[^75] .
 
 <sup>2</sup> Les articles 155 et 156 de la présente loi sont applicables par analogie à l'élection du procureur général.
 
 ## Section II Election des membres de la Cour des comptes
 
-###### Art. 157 Membres de la Cour des comptes[^69]
+###### Art. 157 Membres de la Cour des comptes[^76]
 
 <sup>1</sup> Le Grand Conseil élit pour six ans les membres de la Cour des comptes, sur préavis de la Commission de présentation.
 
-<sup>2</sup> Le préavis de la Commission de présentation est également requis en cas de réélection d'un membre de la Cour des comptes.
+<sup>2</sup> Les articles 154 à 156 sont pour le surplus applicables par analogie à l'élection des membres de la Cour des comptes.
 
-<sup>3</sup> L'élection se déroule à bulletins secrets, séparément pour chacun des membres.
+<sup>3</sup> …
 
-<sup>4</sup> L'élection porte d'abord sur les candidats sortant de charge et se représentant. Les sièges vacants sont repourvus par élection complémentaire.
+<sup>4</sup> …
 
-<sup>5</sup> Il n'y a qu'un seul tour de scrutin. Le candidat qui a recueilli plus de la moitié des suffrages valables est élu. Celui qui n'a pas recueilli cette majorité peut être candidat à l'élection complémentaire subséquente.
+<sup>5</sup> …
 
-###### Art. 158 Election complémentaire[^70]
+###### Art. 158 …[^77]
 
-<sup>1</sup> Une élection complémentaire a lieu lorsque le siège d'un membre devient vacant.
+###### Art. 159 …[^78]
 
-<sup>2</sup> L'élection complémentaire s'effectue sur le préavis de la Commission de présentation et conformément aux conditions posées par l'article 156.
+## Section IIbis Election des assesseurs[^79]
 
-<sup>3</sup> Si les candidats qui obtiennent la majorité des voix sont plus nombreux qu'il n'y a de sièges vacants, les candidats en surnombre qui ont recueilli le moins de voix sont éliminés.
+###### Art. 159a[^80]
 
-<sup>4</sup> En cas d'égalité des voix, le candidat est tiré au sort.
-
-<sup>5</sup> Exceptionnellement, lorsqu'il n'y a pas de compétition et en cas d'assentiment unanime de l'assemblée, l'élection peut avoir lieu à mains levées.
-
-###### Art. 159[^71]
-
-<sup>1</sup> L'élection est annoncée par au moins une publication dans la Feuille des avis officiels.
-
-<sup>2</sup> L'inscription des candidatures est ouverte au secrétariat soixante jours avant la séance au cours de laquelle a lieu l'élection et close trente jours avant cette dernière.
-
-<sup>3</sup> Les candidats sont tenus de s'inscrire eux-mêmes ou par l'intermédiaire d'un ou de plusieurs députés; ils déposent leur curriculum vitae, un extrait du casier judiciaire ainsi qu'un extrait des poursuites et actes de défauts de biens.
-
-<sup>4</sup> Les dossiers sont remis à la Commission de présentation, puis tenus à la disposition des députés.
+<sup>1</sup> Les articles 154 à 156 sont applicables par analogie à l'élection des assesseurs à la Cour de droit administratif et public ainsi qu'à la Cour des assurances sociales du Tribunal cantonal ; le préavis des experts de la Commission de présentation n'est toutefois pas requis.
 
 ## Section III Commission de présentation
 
-###### Art. 160 Nomination[^72]
+###### Art. 160 Nomination[^81]
 
 <sup>1</sup> La Commission de présentation est composée de neuf députés et quatre experts indépendants. Les experts ne sont pas les mêmes selon qu'il s'agisse d'une part de l'élection des juges cantonaux et du procureur général et d'autre part de l'élection des membres de la Cour des comptes.
 
@@ -1383,15 +1441,15 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>5</sup> Le choix des experts indépendants repose sur leurs qualifications, qui doivent être propres à assurer que les juges et juges suppléants du Tribunal cantonal et le procureur général d'une part, et les membres de la Cour des comptes, d'autre part, remplissent les conditions posées par la loi.
 
-###### Art. 161 Audition des candidats[^73] – a) à une élection
+###### Art. 161 Audition des candidats[^82] – a) à une élection
 
-<sup>1</sup> La Commission de présentation peut convoquer les candidats ou requérir des compléments d'informations, aux fins de vérifier si les conditions posées par la présente loi ou la loi sur la Cour des comptes[^74] sont remplies.
+<sup>1</sup> La Commission de présentation peut convoquer les candidats ou requérir des compléments d'informations, aux fins de vérifier si les conditions posées par la présente loi ou la loi sur la Cour des comptes[^83] sont remplies.
 
-###### Art. 162 b) à une réélection[^75]
+###### Art. 162 b) à une réélection[^84]
 
 <sup>1</sup> Au cas où la Commission de présentation envisagerait de donner un préavis négatif à une réélection, elle entend le candidat concerné.
 
-###### Art. 163 Préavis[^76]
+###### Art. 163 Préavis[^85]
 
 <sup>1</sup> La Commission de présentation remet son préavis motivé au Grand Conseil, par l'intermédiaire de son Bureau, une semaine au plus tard avant la date de l'élection.
 
@@ -1421,88 +1479,96 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 [^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 [^2]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
-[^3]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1,3-6; entrée en vigueur au 01.07.2011; Introduction Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^4]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Abrogation Art. 11; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^5]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Modification Al. 3; entrée en vigueur au 01.07.2011; Introduction Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^6]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Modification Al. 1,5; entrée en vigueur au 01.07.2011; Introduction Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^3]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1,3-6; entrée en vigueur au 01.07.2011; Introduction Al. 1bis; entrée en vigueur au 01.07.2011)
+[^4]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 11; entrée en vigueur au 01.07.2011)
+[^5]: Historique: Modif. 7 du 05.04.2011 (Introduction Al. 2bis; entrée en vigueur au 01.07.2011; Modification Al. 3; entrée en vigueur au 01.07.2011)
+[^6]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1,5; entrée en vigueur au 01.07.2011; Introduction Al. 3bis; entrée en vigueur au 01.07.2011)
 [^7]: Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01.1)
 [^8]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2-6; entrée en vigueur au 01.01.2011)
 [^9]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
 [^10]: Historique: Modif. 18 du 20.04.2021 (Introduction Al. 4; entrée en vigueur au 01.07.2021)
 [^11]: Historique: Modif. 3 du 19.05.2009 (Introduction Al. 4bis; entrée en vigueur au 01.01.2011) / Modif. 21 du 21.12.2022 (Introduction Al. 3bis; entrée en vigueur au 01.04.2023)
 [^12]: Historique: Modif. 17 du 13.12.2017 (Introduction Al. 3; entrée en vigueur au 01.03.2018)
-[^13]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011) / Modif. 11 du 04.06.2013 (Introduction Al. 2; entrée en vigueur au 01.09.2013)
-[^14]: Historique: Modif. 13 du 24.03.2015 (Modification Al. t,1-3; entrée en vigueur au 01.07.2017; Introduction Al. 4; entrée en vigueur au 01.07.2017; Introduction Art. 32a; entrée en vigueur au 01.07.2017)
-[^15]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Modification Al. 7; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^16]: Historique: Modif. 23 du 19.11.2024 (Modification Al. 1; entrée en vigueur au 01.03.2025; Introduction Al. 5; entrée en vigueur au 01.03.2025)
-[^17]: Loi du 20.09.2005 sur les finances (BLV 610.11)
-[^18]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^19]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Modification Al. 2-3; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^20]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^21]: Historique: Modif. 13 du 24.03.2015 (Introduction Art. 32, Al. 4; entrée en vigueur au 01.07.2017; Introduction Art. 32a; entrée en vigueur au 01.07.2017; Modification Al. t,3; entrée en vigueur au 01.07.2017)
-[^22]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Modification Art. 49; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^23]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Art. 50; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011) / Modif. 10 du 12.03.2013 (Modification Al. 5,7; entrée en vigueur au 01.01.2014)
-[^24]: Historique: Modif. 6 du 08.03.2011 (Modification Al. 1 Tiret 1; entrée en vigueur au 01.06.2011; Introduction Art. 58a; entrée en vigueur au 01.06.2011) / Modif. 10 du 12.03.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014)
-[^25]: Historique: Modif. 2 du 05.05.2009 (Introduction Art. 56a; entrée en vigueur au 05.05.2009) / Modif. 12 du 24.09.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014) / Modif. 20 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^26]: Historique: Modif. 9 du 29.05.2012 (Modification Al. 2; entrée en vigueur au 01.07.2012)
-[^27]: Historique: Modif. 5 du 21.09.2010 (Modification Al. 5; entrée en vigueur au 01.12.2010)
-[^28]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^29]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^30]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
-[^31]: Historique: Modif. 13 du 24.03.2015 (Introduction Art. 32, Al. 4; entrée en vigueur au 01.07.2017; Introduction Art. 32a; entrée en vigueur au 01.07.2017; Modification Al. 2; entrée en vigueur au 01.07.2017)
-[^32]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^33]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^34]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 1 c; entrée en vigueur au 01.01.2011)
-[^35]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^36]: Code de procédure civile suisse du 19.12.2008 (RS 272)
-[^37]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 1-3; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^38]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^39]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Art. 86; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^40]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 1-5; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^41]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^42]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^43]: Historique: Modif. 16 du 07.02.2017 (Modification Al. 2; entrée en vigueur au 01.07.2017)
-[^44]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^45]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^46]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^47]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Modification Al. t,1; entrée en vigueur au 01.07.2011; Abrogation Al. 2-4; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^48]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^49]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^50]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^51]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^52]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^53]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^54]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Modification Al. 1-2; entrée en vigueur au 01.07.2011; Introduction Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^55]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Abrogation Art. 129; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^56]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Abrogation Art. 130; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^57]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Abrogation Art. 131; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^58]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. t,1,3,5; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^59]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Abrogation Art. 133; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^60]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. t,2; entrée en vigueur au 01.07.2011; Abrogation Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^61]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^62]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^63]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^64]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011) / Modif. 15 du 17.01.2017 (Modification Al. 1; entrée en vigueur au 01.05.2017; Introduction Al. 1bis; entrée en vigueur au 01.05.2017) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1,1bis; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^65]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Modification Al. 2-3; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 4; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^66]: Historique: Modif. 3 du 19.05.2009 (Introduction ; entrée en vigueur au 01.01.2011) / Modif. 20 du 24.05.2022 (Modification ; entrée en vigueur au 01.01.2023)
-[^67]: Historique: Modif. 3 du 19.05.2009 (Introduction Art. 156a; entrée en vigueur au 01.01.2011) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^68]: Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
-[^69]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Abrogation Al. 3-5; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^70]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Abrogation Art. 158; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^71]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Abrogation Art. 159; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^72]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 1,4,5; entrée en vigueur au 01.01.2011) / Modif. 13 du 24.03.2015 (Introduction Art. 32, Al. 4; entrée en vigueur au 01.07.2017; Introduction Art. 32a; entrée en vigueur au 01.07.2017; Modification Al. 2; entrée en vigueur au 01.07.2017) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1,4; entrée en vigueur au 01.01.2023; Abrogation Al. 4, a-b; entrée en vigueur au 01.01.2023; Modification Al. 5; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^73]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^74]: Loi du 12.03.2013 sur la Cour des comptes (BLV 614.05)
-[^75]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^76]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^77]: Voir l'organigramme de l'Etat de Vaud
-[^78]: Décret du 29.05.2012 arrêtant la liste des commissions thématiques pour la législature 2012-2017 (BLV 171.013)
-[^79]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
-[^80]: Décret du 05.05.2009 fixant la rémunération du secrétaire général du Grand Conseil pour la législature 2013-2017 (BLV 171.015)
-[^81]: Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (BLV 171.01.1)
-[^82]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
-[^83]: Loi du 12.03.2013 sur le Contrôle cantonal des finances (BLV 614.11)
-[^84]: Code pénal suisse du 21.12.1937, RS 311.0
-[^85]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^86]: Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
-[^87]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
+[^13]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011) / Modif. 11 du 04.06.2013 (Introduction Al. 2; entrée en vigueur au 01.09.2013)
+[^14]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^15]: Historique: Modif. 13 du 24.03.2015 (Modification Al. t,1-3; entrée en vigueur au 01.07.2017; Introduction Al. 4; entrée en vigueur au 01.07.2017; Introduction Art. 32a; entrée en vigueur au 01.07.2017)
+[^16]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 7; entrée en vigueur au 01.07.2011)
+[^17]: Historique: Modif. 23 du 19.11.2024 (Modification Al. 1; entrée en vigueur au 01.03.2025; Introduction Al. 5; entrée en vigueur au 01.03.2025)
+[^18]: Loi du 20.09.2005 sur les finances (BLV 610.11)
+[^19]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^20]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2-3; entrée en vigueur au 01.07.2011)
+[^21]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Al. 2-6; entrée en vigueur au 01.07.2011)
+[^22]: Historique: Modif. 13 du 24.03.2015 (Introduction Art. 32, Al. 4; entrée en vigueur au 01.07.2017; Introduction Art. 32a; entrée en vigueur au 01.07.2017; Modification Al. t,3; entrée en vigueur au 01.07.2017)
+[^23]: Historique: Modif. 7 du 05.04.2011 (Modification Art. 49; entrée en vigueur au 01.07.2011)
+[^24]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 49a; entrée en vigueur au 01.07.2011)
+[^25]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 49b; entrée en vigueur au 01.07.2011)
+[^26]: Historique: Modif. 7 du 05.04.2011 (Modification Art. 50; entrée en vigueur au 01.07.2011) / Modif. 10 du 12.03.2013 (Modification Al. 5,7; entrée en vigueur au 01.01.2014)
+[^27]: Historique: Modif. 6 du 08.03.2011 (Modification Al. 1 Tiret 1; entrée en vigueur au 01.06.2011) / Modif. 10 du 12.03.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014)
+[^28]: Historique: Modif. 2 du 05.05.2009 (Introduction Art. 56a; entrée en vigueur au 05.05.2009) / Modif. 12 du 24.09.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014) / Modif. 20 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^29]: Historique: Modif. 6 du 08.03.2011 (Introduction ; entrée en vigueur au 01.06.2011) / Modif. 20 du 24.05.2022 (Abrogation ; entrée en vigueur au 01.01.2023)
+[^30]: Historique: Modif. 6 du 08.03.2011 (Introduction Art. 58a; entrée en vigueur au 01.06.2011) / Modif. 20 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1-5; entrée en vigueur au 01.01.2023; Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^31]: Historique: Modif. 9 du 29.05.2012 (Modification Al. 2; entrée en vigueur au 01.07.2012)
+[^32]: Historique: Modif. 5 du 21.09.2010 (Modification Al. 5; entrée en vigueur au 01.12.2010)
+[^33]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^34]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^35]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
+[^36]: Historique: Modif. 13 du 24.03.2015 (Introduction Art. 32, Al. 4; entrée en vigueur au 01.07.2017; Introduction Art. 32a; entrée en vigueur au 01.07.2017; Modification Al. 2; entrée en vigueur au 01.07.2017)
+[^37]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
+[^38]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^39]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 1 c; entrée en vigueur au 01.01.2011)
+[^40]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^41]: Code de procédure civile suisse du 19.12.2008 (RS 272)
+[^42]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1-3; entrée en vigueur au 01.07.2011)
+[^43]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011)
+[^44]: Historique: Modif. 7 du 05.04.2011 (Modification Art. 86; entrée en vigueur au 01.07.2011)
+[^45]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1-5; entrée en vigueur au 01.07.2011)
+[^46]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011)
+[^47]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^48]: Historique: Modif. 16 du 07.02.2017 (Modification Al. 2; entrée en vigueur au 01.07.2017)
+[^49]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^50]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^51]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 4-5; entrée en vigueur au 01.07.2011)
+[^52]: Historique: Modif. 7 du 05.04.2011 (Modification Al. t,1; entrée en vigueur au 01.07.2011; Abrogation Al. 2-4; entrée en vigueur au 01.07.2011)
+[^53]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 120a; entrée en vigueur au 01.07.2011)
+[^54]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Al. 1bis; entrée en vigueur au 01.07.2011)
+[^55]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 3; entrée en vigueur au 01.07.2011)
+[^56]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011)
+[^57]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011)
+[^58]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011)
+[^59]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 126a; entrée en vigueur au 01.07.2011)
+[^60]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^61]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1-2; entrée en vigueur au 01.07.2011; Introduction Al. 3; entrée en vigueur au 01.07.2011)
+[^62]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 129; entrée en vigueur au 01.07.2011)
+[^63]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 130; entrée en vigueur au 01.07.2011)
+[^64]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 131; entrée en vigueur au 01.07.2011)
+[^65]: Historique: Modif. 7 du 05.04.2011 (Modification Al. t,1,3,5; entrée en vigueur au 01.07.2011)
+[^66]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 133; entrée en vigueur au 01.07.2011)
+[^67]: Historique: Modif. 7 du 05.04.2011 (Modification Al. t,2; entrée en vigueur au 01.07.2011; Abrogation Al. 3; entrée en vigueur au 01.07.2011)
+[^68]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 3; entrée en vigueur au 01.07.2011)
+[^69]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^70]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^71]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 2bis-2quater; entrée en vigueur au 01.07.2011) / Modif. 15 du 17.01.2017 (Modification Al. 1; entrée en vigueur au 01.05.2017; Introduction Al. 1bis; entrée en vigueur au 01.05.2017) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1,1bis; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^72]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2-3; entrée en vigueur au 01.07.2011) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 4; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^73]: Historique: Modif. 3 du 19.05.2009 (Introduction ; entrée en vigueur au 01.01.2011) / Modif. 20 du 24.05.2022 (Modification ; entrée en vigueur au 01.01.2023)
+[^74]: Historique: Modif. 3 du 19.05.2009 (Introduction Art. 156a; entrée en vigueur au 01.01.2011) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^75]: Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
+[^76]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011; Abrogation Al. 3-5; entrée en vigueur au 01.07.2011)
+[^77]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 158; entrée en vigueur au 01.07.2011)
+[^78]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 159; entrée en vigueur au 01.07.2011)
+[^79]: Historique: Modif. 7 du 05.04.2011 (Introduction ; entrée en vigueur au 01.07.2011)
+[^80]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^81]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 1,4,5; entrée en vigueur au 01.01.2011) / Modif. 13 du 24.03.2015 (Introduction Art. 32, Al. 4; entrée en vigueur au 01.07.2017; Introduction Art. 32a; entrée en vigueur au 01.07.2017; Modification Al. 2; entrée en vigueur au 01.07.2017) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1,4; entrée en vigueur au 01.01.2023; Abrogation Al. 4, a-b; entrée en vigueur au 01.01.2023; Modification Al. 5; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^82]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^83]: Loi du 12.03.2013 sur la Cour des comptes (BLV 614.05)
+[^84]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^85]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^86]: Voir l'organigramme de l'Etat de Vaud
+[^87]: Décret du 29.05.2012 arrêtant la liste des commissions thématiques pour la législature 2012-2017 (BLV 171.013)
+[^88]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^89]: Décret du 05.05.2009 fixant la rémunération du secrétaire général du Grand Conseil pour la législature 2013-2017 (BLV 171.015)
+[^90]: Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (BLV 171.01.1)
+[^91]: Loi du 12.03.2013 sur le Contrôle cantonal des finances (BLV 614.11)
+[^92]: Code pénal suisse du 21.12.1937, RS 311.0
+[^93]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^94]: Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
+[^95]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
