@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/171182/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/171184/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -239,7 +239,7 @@ d'expérience dans cette fonction et qui satisfont aux critères de promotion.(4
 l'année qui précède l'obtention d'un nouveau grade.
 8 La hiérarchie soumet les propositions de promotion au département.
 Art. 28(57) Age de la retraite et limite d'âge
-1 L'âge de la retraite des fonctionnaires de police est fixé à 58 ans.
+1 Les fonctionnaires de police peuvent prendre leur retraite dès l'âge de 58 ans. (61)
 2 La limite d'âge pour les fonctionnaires de police est fixée à 65 ans.
 Art. 29(28) Serment
 Les fonctionnaires de police prêtent serment avant d’entrer en fonctions.
@@ -696,13 +696,16 @@ n.t. : 28
 
 58. n.t. : rectification selon 7C/1, B 2 05 (1)
 59. n.t. : rectification selon 7C/1, B 2 05 (33/1)
-60. n.t. : rectification selon 7C/1, B 2 05 (22B/3e, 27/4, 40 (note), 40/1, 40/2, 40/3)
+60. n.t. : rectification selon 7C/1, B 2 05 (22B/3e, 27/4, 40A (note), 40A/1, 40A/2, 40A/3)
+61. n.t. : 28/1
 
 18.05.2010
 31.08.2010
 01.01.2011
+15.04.2011
 
 01.01.2011
 18.05.2010
 31.08.2010
 01.01.2011
+01.07.2011
