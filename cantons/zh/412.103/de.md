@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2010-08-23"
-source: "https://www.lexfind.ch/tolv/132370/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/132372/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ ausgeprägter Begabung auf eigene Kosten über die im 2. Abschnitt ausgeprägter
 dieser Verordnung genannten Massnahmen hinausgehende Angebote Begabung
 zur Verfügung stellen.
 
-1. 1. 11 - 71
+1. 7. 11 - 73
 
 1
 
@@ -126,7 +126,7 @@ folgendem Umfang an:
 a. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Kindergartenstufe,
 b. zwei Wochenlektionen pro Schülerin oder Schüler auf der Primarund der Sekundarstufe im ersten Jahr (Anfangsunterricht),
 c. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Primarund der Sekundarstufe im zweiten und im dritten Jahr (Aufbauunterricht).
-1. 1. 11 - 71
+1. 7. 11 - 73
 
 3
 
@@ -207,19 +207,29 @@ c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung
 stehen,
 d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
 3 Im Übrigen finden die §§ 69–71 der Volksschulverordnung4 Anwendung.
-§ 22. 1 Die integrierte Sonderschulung findet mindestens teilweise Integrierte
+§ 22.8 1 Die integrierte Sonderschulung findet mindestens teilweise Integrierte
 Sonderschulung
 in einer Regelklasse statt.
-2 Die Schülerinnen oder Schüler werden administrativ einer Sonderschule zugeteilt. Diese trifft in Zusammenarbeit mit der Regelschule die notwendigen sonder- oder sozial-pädagogischen Massnahmen.
-Sie sorgt insbesondere dafür, dass die erforderliche Tagesstruktur eingerichtet wird.
-1. 1. 11 - 71
+2 Die Schülerinnen und Schüler werden administrativ einer Sonder- oder Regelschule zugeteilt. Im zweiten Fall erfolgt die Zuteilung
+an jene Schule, welche die betroffene Schülerin oder der betroffene
+Schüler bisher besuchte oder ohne Sonderschulbedürftigkeit besuchen
+würde.
+1. 7. 11 - 73
 
 5
 
 412.103
-Einzelunterricht
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
+
+3 Die nach Abs. 2 zuständige Schule trägt die Verantwortung für die
+Durchführung der Sonderschulung und sorgt insbesondere für die erforderliche Tagesstruktur.
+4 Ist eine Regelschule für die Sonderschulung verantwortlich, entscheidet sie über die sonder- und sozialpädagogischen Massnahmen.
+Ist die Sonderschule verantwortlich, entscheidet die Sonderschule in
+Zusammenarbeit mit der Regelschule.
+5 Die Bildungsdirektion regelt die Einzelheiten.
+
+Einzelunterricht
 
 § 23. 1 In Ausnahmefällen erhalten Schülerinnen und Schüler, die
 nicht in einer Gruppe unterrichtet werden können, Einzelunterricht.
@@ -248,31 +258,29 @@ c. Unklarheiten bestehen.
 vor allem medizinische, logopädische oder psychomotorische Kenntnisse notwendig sind.
 4 Der schulpsychologische Dienst verfasst einen Bericht mit einer
 Empfehlung über Art und Umfang einer allfälligen Massnahme.6
-5 Steht eine stationäre Massnahme zur Diskussion, sind in der
-Regel die Organe der Jugendfürsorge einzubeziehen.
-6 Die Bildungsdirektion bezeichnet Fachleute für die Abklärungen
-gemäss Abs. 3.
 
-Entscheidung
-
-§ 26. 1 Nach Durchführung der Standortbestimmung und einer
-allfälligen Abklärung unterbreiten die Lehrpersonen und die Eltern
-der Schulleitung einen Vorschlag für die anzuordnende Massnahme.
-Die Abklärung darf nicht mehr als zwei Jahre zurückliegen. Mit der
-Zustimmung durch die Schulleitung wird der Vorschlag zur Entscheidung.
 6
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 412.103
 
+5 Steht eine stationäre Massnahme zur Diskussion, sind in der Regel
+die Organe der Jugendfürsorge einzubeziehen.
+6 Die Bildungsdirektion bezeichnet Fachleute für die Abklärungen
+gemäss Abs. 3.
+
+§ 26. 1 Nach Durchführung der Standortbestimmung und einer Entscheidung
+allfälligen Abklärung unterbreiten die Lehrpersonen und die Eltern
+der Schulleitung einen Vorschlag für die anzuordnende Massnahme.
+Die Abklärung darf nicht mehr als zwei Jahre zurückliegen. Mit der
+Zustimmung durch die Schulleitung wird der Vorschlag zur Entscheidung.
 2 Können sich die Lehrpersonen und die Eltern nicht einigen oder
 stimmt die Schulleitung ihrem Vorschlag nicht zu, entscheidet die
 Schulpflege. Sie kann ergänzende Abklärungen anordnen.
 3 Die Entscheidung hält fest, welche Massnahme angeordnet und
 wann sie überprüft wird.
 4 Eine Sonderschulung bedarf stets der Zustimmung der Schulpflege.
-
 § 27. 1 Die Zuweisung von einer Regel- in eine Kleinklasse wird Besondere Fälle
 erst vorgenommen, nachdem die Schülerin oder der Schüler während
 mindestens vier Monaten in einer parallel geführten Regelklasse oder,
@@ -281,26 +289,16 @@ unterrichtet wurde.
 2 Von der Beobachtungszeit kann abgesehen werden, wenn aufgrund der konkreten Umstände die notwendige schulische Förderung
 offensichtlich nur in einer Kleinklasse erfolgen kann oder die Versetzung für die Schülerin oder den Schüler aus besonderen Gründen
 nicht zumutbar ist.
-§ 28. 1 Jede sonderpädagogische Massnahme wird in dem Zeit- Überprüfung
-punkt überprüft, der in der Entscheidung festgehalten ist, spätestens
-jedoch
-a. nach einem halben Jahr bei Integrativer Förderung, Therapien,
-Aufnahmeunterricht und integrierter Sonderschulung,
-b. nach einem Jahr bei einer Zuteilung zu einer Kleinklasse oder in
-eine Sonderschule.
+§ 28. 1 Soweit in der Entscheidung gemäss § 26 keine kürzere Frist Überprüfung
+vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf
+eines Jahres überprüft.8
 2 Die Überprüfung erfolgt soweit möglich durch die an der Anordnung der Massnahme Beteiligten. Der schulpsychologische Dienst oder
 andere Fachleute können beigezogen werden.
 3 Nach der Überprüfung wird über Aufhebung, Änderung oder
 Weiterführung der Massnahme entschieden. Das Verfahren richtet
 sich nach den §§ 24–26.
 
-4. Abschnitt: Ausbildungsanforderungen
-§ 29.6 1 Lehrpersonen an Einschulungs- und Kleinklassen, Förder- Ausbildung
-lehrpersonen und Lehrpersonen in der Sonderschulung benötigen ein
-von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Hochschuldiplom in Sonderpädagogik mit
-Vertiefungsrichtung Schulische Heilpädagogik.
-
-1. 1. 11 - 71
+1. 7. 11 - 73
 
 7
 
@@ -308,6 +306,12 @@ Vertiefungsrichtung Schulische Heilpädagogik.
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
+4. Abschnitt: Ausbildungsanforderungen
+Ausbildung
+
+§ 29.6 1 Lehrpersonen an Einschulungs- und Kleinklassen, Förderlehrpersonen und Lehrpersonen in der Sonderschulung benötigen ein
+von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Hochschuldiplom in Sonderpädagogik mit
+Vertiefungsrichtung Schulische Heilpädagogik.
 2 Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen unterrichten, benötigen
 a. ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson und
 b. einen Abschluss eines zertifizierten Lehrganges in Deutsch als
@@ -328,18 +332,15 @@ b. Anmeldung zur notwendigen Zusatzausbildung oder deren Absolvierung.
 ordentlichen Abschluss der Zusatzausbildung nicht überschreiten. In
 begründeten Fällen kann die Frist verlängert werden.
 
-5. Abschnitt: Schlussbestimmung
-Inkrafttreten
-
-§ 30. 1 Diese Verordnung tritt auf Beginn des Schuljahres 2008/09
-(18. August 2008) in Kraft.
-
 8
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 412.103
 
+5. Abschnitt: Schlussbestimmung
+§ 30. 1 Diese Verordnung tritt auf Beginn des Schuljahres 2008/09 Inkrafttreten
+(18. August 2008) in Kraft.
 2 Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum
 VSG vom 28. Juni 20063 gelten die Bestimmungen dieser Verordnung
 a. für die Gemeinden der ersten Staffel ab dem Schuljahr 2008/09,
@@ -360,8 +361,10 @@ LS 412.100.
 Kraft seit 1. Februar 2010.
 7 Fassung gemäss RRB vom 7. Juli 2010 (OS 65, 598; ABl 2010, 1515). In Kraft
 seit 23. August 2010.
+8 Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In
+Kraft seit 1. Juli 2011.
 2
 
-1. 1. 11 - 71
+1. 7. 11 - 73
 
 9
