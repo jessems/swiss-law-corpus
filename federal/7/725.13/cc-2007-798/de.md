@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/798"
 title: "Bundesgesetz vom 6. Oktober 2006 über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen (Infrastrukturfondsgesetz, IFG)"
 short: "IFG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20110101-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 Agglomerationsverkehr, das Nationalstrassennetz
 sowie Hauptstrassen in Berggebieten und Randregionen
 (Infrastrukturfondsgesetz, IFG)
-vom 6. Oktober 2006 (Stand am 1. Januar 2011)
+vom 6. Oktober 2006 (Stand am 1. Juli 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 86 Absatz 3 und 173 Absatz 2 der Bundesverfassung (BV)1,
@@ -60,20 +60,17 @@ a.
 mit Inkrafttreten dieses Gesetzes durch die Übertragung von 2,6 Milliarden
 Franken als Ersteinlage aus dem Stand der Spezialfinanzierung Strassenverkehr;
 
-b.
+b.3 einmalig im Jahr 2011 durch die Übertragung von 850 Millionen Franken
+aus dem Stand der Spezialfinanzierung Strassenverkehr;
 
-jährlich mit dem Voranschlag aus einem von der Bundesversammlung
-zugewiesenen Teil der Reinerträge nach Artikel 86 Absatz 3 BV.
-
-2 Die Ersteinlage ist ausschliesslich zur Finanzierung der Aufgaben nach Artikel 1
-
-Absatz 2 Buchstaben a, b und d bestimmt. Die Aufgaben nach Artikel 1 Absatz 2
-Buchstabe c werden mit den jährlichen Einlagen nach Artikel 2 Absatz 1 Buchstabe b finanziert.
 AS 2007 6017
 1
 SR 101
 2
 BBl 2006 763
+3
+Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Juli 2011
+(AS 2011 1753; BBl 2010 3419 3431).
 
 1
 
@@ -81,6 +78,13 @@ BBl 2006 763
 
 Öffentliche Werke
 
+c.4 jährlich mit dem Voranschlag aus einem von der Bundesversammlung
+zugewiesenen Teil der Reinerträge nach Artikel 86 Absatz 3 der BV.
+2 Die Einlagen nach Absatz 1 Buchstaben a und b sind ausschliesslich zur Finan-
+
+zierung der Aufgaben nach Artikel 1 Absatz 2 Buchstaben a, b und d bestimmt. Die
+Aufgaben nach Artikel 1 Absatz 2 Buchstabe c werden mit den jährlichen Einlagen
+nach Absatz 1 Buchstabe c finanziert.5
 3 Die Einlagen in den Infrastrukturfonds sind so festzulegen, dass sowohl die über
 
 den Fonds finanzierten Aufgaben wie auch die übrigen Aufgaben nach Artikel 86
@@ -136,7 +140,22 @@ begründeten Fällen kann die Frist verlängert werden.
 2 Die Bundesversammlung gibt auf den Zeitpunkt des Inkrafttretens dieses Gesetzes
 
 die Mittel für die Fertigstellung des Nationalstrassennetzes frei.
+
+4
+5
+
+2
+
+Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Juli 2011
+(AS 2011 1753; BBl 2010 3419 3431).
+Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Juli 2011
+(AS 2011 1753; BBl 2010 3419 3431).
+
+Infrastrukturfondsgesetz
+
 Art. 6
+
+725.13
 
 Beseitigung von Engpässen im Nationalstrassennetz
 
@@ -152,14 +171,7 @@ Nationalstrassennetz.
 berichtet der Bundesversammlung in der Regel alle vier Jahre über den
 Stand der Realisierung des Programms und beantragt die Freigabe der Mittel für die
 nächste Periode.
-
-2
-
-Infrastrukturfondsgesetz
-
 Art. 7
-
-725.13
 
 Agglomerationsverkehr
 
@@ -170,7 +182,7 @@ Gesetzes die Mittel dafür frei. Der Anspruch auf die Mittel erlischt, wenn mit 
 Ausführung des Bauvorhabens nicht bis Ende 2008 begonnen wird.
 2 Im Übrigen richtet sich die Unterstützung des Agglomerationsverkehrs nach den
 
-Artikeln 17a–17d des Bundesgesetzes vom 22. März 19853 über die Verwendung
+Artikeln 17a–17d des Bundesgesetzes vom 22. März 19856 über die Verwendung
 der zweckgebundenen Mineralölsteuer.
 3 Der Bundesrat unterbreitet der Bundesversammlung spätestens zwei Jahre nach
 
@@ -193,7 +205,17 @@ eine Stadt oder Agglomeration führen und die Strasse unmittelbar entlasten.
 
 eingespart werden, können auch Beiträge an die entsprechenden Mehrkosten des
 Rollmaterials geleistet werden.
+
+6
+
+SR 725.116.2
+
+3
+
+725.13
 Art. 8
+
+Öffentliche Werke
 
 Hauptstrassen in Berggebieten und Randregionen
 
@@ -207,21 +229,9 @@ Art. 9
 Verschuldung und Verzinsung
 
 1 Der Fonds darf sich nicht verschulden.
-2 Die Forderungen gegenüber dem Bund werden nicht verzinst.4
+2 Die Forderungen gegenüber dem Bund werden nicht verzinst.7
 
-3
-4
-
-SR 725.116.2
-Fassung gemäss Anhang Ziff. 4 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5003; BBl 2009 7207).
-
-3
-
-725.13
 Art. 10
-
-Öffentliche Werke
 
 Entnahmeverfahren
 
@@ -249,9 +259,15 @@ als Aufwand:
 1. die Entnahmen für die Finanzierung der Aufgaben nach Artikel 1
 Absatz 2,
 2. die Wertberichtigung der Nationalstrassen im Bau und der Darlehen für
-Schienenprojekte des Agglomerationsverkehrs.5
+Schienenprojekte des Agglomerationsverkehrs.8
 
 3 Die Bilanz weist aus:
+
+7
+8
+9
+
+4
 
 a.
 
@@ -259,9 +275,20 @@ unter den Aktiven: das Umlauf- und das Anlagevermögen;
 
 b.
 
-unter den Passiven: das Fremd- und das Eigenkapital.6
+unter den Passiven: das Fremd- und das Eigenkapital.9
+
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5003; BBl 2009 7207).
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5003; BBl 2009 7207).
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5003; BBl 2009 7207).
+
+Infrastrukturfondsgesetz
 
 Art. 12
+
+725.13
 
 Genehmigung der Rechnung und Finanzplanung
 
@@ -279,22 +306,7 @@ Nach Fertigstellung des Nationalstrassennetzes und Abschluss der Programme nach
 den Artikeln 6 und 7, spätestens aber 20 Jahre nach Inkraftsetzung dieses Gesetzes,
 löst der Bundesrat den Fonds auf. Er kann diese Frist um höchstens fünf Jahre verlängern. Verbleibende Mittel werden auf die Spezialfinanzierung Strassenverkehr
 übertragen.
-
-5
-6
-
-4
-
-Fassung gemäss Anhang Ziff. 4 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5003; BBl 2009 7207).
-Fassung gemäss Anhang Ziff. 4 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5003; BBl 2009 7207).
-
-Infrastrukturfondsgesetz
-
 Art. 14
-
-725.13
 
 Massnahmen für Berggebiete und Randregionen ausserhalb
 des Infrastrukturfonds
@@ -307,10 +319,10 @@ die Vorgaben von Artikel 8.
 
 Mittel aus dem Infrastrukturfonds finanziert. Der Bundesrat kann den Gesamtkredit
 nach Artikel 3 entsprechend erhöhen.
-3 Ab Inkrafttreten des Bundesgesetzes vom 6. Oktober 20067 über die Schaffung und
-
-die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) gewichtet der Bundesrat bei der
-Bemessung der Globalbeiträge für Hauptstrassen den Faktor Höhenlage und
+3 Ab Inkrafttreten des Bundesgesetzes vom 6. Oktober 200610 über die Schaffung
+und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der
+Aufgabenteilung zwischen Bund und Kantonen (NFA) gewichtet der Bundesrat bei
+der Bemessung der Globalbeiträge für Hauptstrassen den Faktor Höhenlage und
 Bergstrassencharakter viermal höher als die anderen Faktoren.
 4 Die Substanzerhaltung der Eisenbahninfrastruktur in Berggebieten und Randregio-
 
@@ -326,41 +338,40 @@ Art. 16
 Vollzug
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
-Art. 17
 
-Koordination des Inkrafttretens
-
-Tritt die NFA8 nicht spätestens mit diesem Gesetz in Kraft, werden mit Inkrafttreten
-dieses Gesetzes die neuen Bestimmungen des Bundesgesetzes vom 22. März 19859
-über die Verwendung der zweckgebundenen Mineralölsteuer gemäss Anhang in
-Kraft gesetzt.
-
-7
-8
-9
+10
 
 Dieses BG tritt am 1. Jan. 2008 in Kraft (AS 2007 5779).
-AS 2007 5779
-SR 725.116.2
 
 5
 
 725.13
-Art. 18
+Art. 17
 
 Öffentliche Werke
+
+Koordination des Inkrafttretens
+
+Tritt die NFA11 nicht spätestens mit diesem Gesetz in Kraft, werden mit Inkrafttreten dieses Gesetzes die neuen Bestimmungen des Bundesgesetzes vom 22. März
+198512 über die Verwendung der zweckgebundenen Mineralölsteuer gemäss Anhang
+in Kraft gesetzt.
+Art. 18
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200810
+Datum des Inkrafttretens: 1. Januar 200813
 
-10
+11
+12
+13
 
 6
 
+AS 2007 5779
+SR 725.116.2
 BRB vom 7. Nov. 2007
 
 Infrastrukturfondsgesetz
@@ -370,9 +381,9 @@ Anhang
 (Art. 17)
 
 Änderung bisherigen Rechts
-...11
+…14
 
-11
+14
 
 Die Änderung kann unter AS 2007 6017 konsultiert werden.
 
