@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/519"
 title: "Ordonnance du 17 octobre 2001 sur la publicité pour les médicaments (OPuM)"
 short: "OPuM"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/519/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-519-20070701-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/519/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-519-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la publicité pour les médicaments
 812.212.5
 
 (OPMéd)
-du 17 octobre 2001 (Etat le 1er juillet 2007)
+du 17 octobre 2001 (Etat le 1er juillet 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 31 à 33 de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -69,12 +69,12 @@ RO 2001 3477
 RS 812.21
 2
 Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation,
-en vigueur depuis le 1er juillet 2007 (RS 810.211).
+en vigueur depuis le 1er juillet 2007 (RO 2007 1961).
 3
 RS 810.21
 4
 Introduit par le ch. 3 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation,
-en vigueur depuis le 1er juillet 2007 (RS 810.211).
+en vigueur depuis le 1er juillet 2007 (RO 2007 1961).
 
 1
 
@@ -317,8 +317,8 @@ Publicité pour les médicaments
 
 4 Sont réservées, en ce qui concerne la remise d’échantillons contenant des psycho-
 
-tropes ou des stupéfiants, les dispositions de l’ordonnance du 29 mai 1996 sur les
-stupéfiants11.
+tropes ou des stupéfiants, les dispositions de l’ordonnance du 25 mai 2011 sur le
+contrôle des stupéfiants11.12
 5 Le titulaire de l’autorisation tient une comptabilité des échantillons remis.
 
 Art. 11
@@ -352,6 +352,7 @@ Publicité illicite destinée aux professionnels
 La publicité ne doit pas:
 
 11
+12
 
 a.
 
@@ -371,6 +372,8 @@ d.
 affirmer qu’un médicament à usage humain ne provoque pas d’accoutumance.
 
 RS 812.121.1
+Nouvelle teneur selon l’art. 87 ch. 2 de l’O du 25 mai 2011 sur le contrôle des stupéfiants,
+en vigueur depuis le 1er juillet 2011 (RO 2011 2561).
 
 5
 
@@ -386,7 +389,7 @@ Art. 14
 
 Objet de la publicité destinée au public
 
-La publicité destinée au public n’est autorisée que pour les médicaments des catégories de remise C, D et E au sens de l’ordonnance du 17 octobre 2001 sur les médicaments12, à moins qu’elle ne soit restreinte ou interdite par d’autres dispositions
+La publicité destinée au public n’est autorisée que pour les médicaments des catégories de remise C, D et E au sens de l’ordonnance du 17 octobre 2001 sur les médicaments13, à moins qu’elle ne soit restreinte ou interdite par d’autres dispositions
 légales.
 Art. 15
 
@@ -447,7 +450,7 @@ en Suisse. La publicité doit clairement exprimer en quoi consiste la nouveauté
 
 gories de remise C et D. Elle doit comporter au moins les données suivantes:
 a.
-12
+13
 
 6
 
@@ -473,7 +476,7 @@ d.
 les délais d’attente pour les médicaments destinés à des animaux servant à la
 production de denrées alimentaires.
 
-Art. 1713
+Art. 1714
 
 Avertissement obligatoire pour la publicité relative
 aux médicaments des catégories de remise C et D diffusée
@@ -507,11 +510,11 @@ Publicité de marque
 1 Lorsque la publicité a pour seule fonction de rappeler une marque, on indiquera
 
 exclusivement le nom de la préparation, avec mention ou non du titulaire de
-l’autorisation.14
+l’autorisation.15
 2 La publicité de marque n’est pas autorisée au cinéma, à la radio et à la télévision.
 
-13
 14
+15
 
 Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
 Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
@@ -528,7 +531,7 @@ Echantillons
 1 Les échantillons remis au public doivent être clairement et durablement désignés
 
 comme «échantillon gratuit». Ils doivent correspondre aux exigences de l’institut en
-ce qui concerne les textes et les données devant figurer sur les récipients et le matériel d’emballage.15
+ce qui concerne les textes et les données devant figurer sur les récipients et le matériel d’emballage.16
 2 Les échantillons de médicaments à usage humain ne doivent pas dépasser la dose
 
 journalière recommandée.
@@ -541,7 +544,7 @@ libre-service.
 Art. 20
 
 Restriction de la publicité destinée au public pour certains
-médicaments à usage humain16
+médicaments à usage humain17
 
 Les médicaments à usage humain, destinés à être administrés oralement et contenant
 de l’alcool, ne sont autorisés dans la publicité radiophonique et télévisuelle que s’ils
@@ -583,15 +586,15 @@ g.
 toute forme d’encouragement à prendre contact avec le titulaire de
 l’autorisation;
 
-h.17 la mise sur pied de concours.
+h.18 la mise sur pied de concours.
 2 Les dispositions de l’al. 1, let. b et d à h, ne s’appliquent pas aux médicaments de
 
-la catégorie de remise E.18
+la catégorie de remise E.19
 
-15
 16
 17
 18
+19
 
 8
 
@@ -691,7 +694,7 @@ Substances thérapeutiques
 
 Section 4
 
-Contrôle19
+Contrôle20
 
 Art. 23
 
@@ -701,7 +704,7 @@ Contrôle préalable
 
 des catégories de remise C et D, ainsi que la publicité destinée au public au sens de
 l’art. 15, let. a et c, pour les analgésiques, les somnifères et les sédatifs, les laxatifs et
-les anorexigènes doivent être soumises à l’autorisation de l’institut avant leur diffusion initiale.20
+les anorexigènes doivent être soumises à l’autorisation de l’institut avant leur diffusion initiale.21
 2 L’institut peut obliger le titulaire d’une autorisation qui viole gravement ou de
 
 façon répétée les dispositions sur la publicité à lui soumettre, pendant une durée
@@ -728,8 +731,8 @@ médicale ou spécialisée appropriée en rapport avec les préparations mises s
 marché.
 3 Elle assume les tâches suivantes:
 
-19
 20
+21
 
 10
 
@@ -764,9 +767,9 @@ Publicité pour les médicaments
 
 Section 5
 
-Dispositions finales21
+Dispositions finales22
 
-Art. 25a22
+Art. 25a23
 
 Dispositions transitoires
 
@@ -781,13 +784,13 @@ pulées à l’art. 10, al. 2, let. a et à l’art. 19, al. 1, peuvent encore �
 plus tard jusqu’au 30 juin 2005.
 Art. 26
 
-Entrée en vigueur23
+Entrée en vigueur24
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-21
 22
 23
+24
 
 Anciennement avant l’art. 26. Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004
 (RO 2004 4037).
