@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convenzione relativa ai trasporti internazionali ferroviari nel tenore del Protocollo di modifica del 3 giugno 1999 (COTIF) (con prot. e appendici)"
 lang: "it"
-version: "2011-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20110505/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20110505-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 14 dicembre 20012
 Ratificato con strumenti depositati dalla Svizzera il 7 maggio 2002
 Entrato in vigore per la Svizzera il 1° luglio 2006
 
-(Stato 5 maggio 2011)
+(Stato 1° luglio 2011)
 
 In applicazione degli articoli 6 e 19 paragrafo 2 della Convenzione relativa ai trasporti internazionali ferroviari3, firmata a Berna il 9 maggio 1980, di seguito denominata «COTIF 1980», la quinta Assemblea generale dell’Organizzazione intergovernativa per i trasporti internazionali ferroviari (OTIF) si è tenuta a Vilnius dal
 26 maggio al 3 giugno 1999.
@@ -129,7 +129,7 @@ secondo la formulazione dell’Allegato al presente Protocollo.
 
 RS 0.111
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 Art. 4
 
@@ -246,7 +246,7 @@ traduzioni ufficiali del presente Protocollo in altre lingue, a condizione che u
 queste lingue sia una lingua ufficiale sul territorio di almeno due Stati membri. Tali
 4
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -309,7 +309,7 @@ altri mezzi di trasporto e che sono oggetto di un solo contratto,
 3. contratto relativo all’utilizzazione dell’infrastruttura nel traffico internazionale ferroviario,
 4. trasporto di merci pericolose nel traffico internazionale ferroviario;
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -447,7 +447,7 @@ le «Regole uniformi relative al contratto di utilizzazione dell’infrastruttur
 nel traffico internazionale ferroviario (CUI)» costituenti l’Appendice E della
 Convenzione;
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -557,7 +557,7 @@ né alle condanne a risarcire danni, oltre alle spese processuali, pronunciate c
 richiedente per via del rigetto della sua domanda.
 10
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -711,7 +711,7 @@ decide in merito ad altre questioni iscritte all’ordine del giorno.
 di un terzo degli Stati membri o del Comitato amministrativo, come pure nei casi di
 12
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -845,7 +845,7 @@ r)
 
 decide sulle richieste di sospensione della qualità di membro (art. 40).
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -975,7 +975,7 @@ b)
 
 raccomanda norme, metodi, procedure e prassi relative alla facilitazione ferroviaria.
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -1120,7 +1120,7 @@ nonché quelle necessarie ed utili ai fini dell’applicazione della Convenzione
 
 18
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -1232,7 +1232,7 @@ trascorsi, nonché l’importo dell’anticipo di tesoreria per i successivi due
 
 20
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -1341,7 +1341,7 @@ considerazione nelle situazioni finanziarie,
 casi in cui la presentazione concreta delle situazioni finanziarie si
 discosta dai principi contabili generalmente riconosciuti e costantemente applicati;
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -1442,7 +1442,7 @@ da quella delle parti, a meno che queste ultime non abbiano la stessa nazionalit
 
 24
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 Art. 31
 
@@ -1560,7 +1560,7 @@ Stati che non hanno reso una dichiarazione conformemente all’articolo 42 parag
 dell’entrata in vigore di tali modifiche, abbiano dichiarato di non approvarle e di
 26
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -1665,7 +1665,7 @@ avviso.
 
 RS 0.111
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -1772,7 +1772,7 @@ in proporzione al tasso medio di percentuale con cui hanno contribuito alle spes
 dell’Organizzazione in questi cinque anni.
 30
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 Art. 44
 
@@ -1857,7 +1857,7 @@ importo.
 § 2 Nessun esonero è accordato per quanto riguarda le imposte e le tasse che costituiscono una semplice remunerazione di servizi resi.
 32
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -1986,7 +1986,7 @@ in periodo di crisi internazionali, le stesse agevolazioni di rimpatrio per loro
 stessi e per i loro familiari conviventi di quelle generalmente accordate ai
 funzionari delle organizzazioni internazionali.
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 Art. 10
 
@@ -2089,7 +2089,7 @@ membri, nonché altri accordi per assicurare il buon funzionamento dell’Organi
 
 36
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -2193,7 +2193,7 @@ intermedia.
 
 38
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -2311,7 +2311,7 @@ Il viaggiatore deve attenersi agli adempimenti richiesti dalle dogane o da altre
 
 40
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 Art. 11
 
@@ -2423,7 +2423,7 @@ dei bagagli si effettua solo su presentazione di un titolo di trasporto valido a
 fino al luogo di destinazione dei bagagli. Per di più la registrazione avviene in conformità alle prescrizioni in vigore nel luogo di spedizione.
 42
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -2540,7 +2540,7 @@ quest’ultimo è stato emesso secondo le sue indicazioni.
 
 44
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 Art. 25
 
@@ -2652,7 +2652,7 @@ caso in cui il diritto nazionale preveda un limite massimo di ammontare inferior
 
 46
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 Art. 31
 
@@ -2755,13 +2755,15 @@ trasportatore fino alla riconsegna, nonché del ritardo nella riconsegna.
 ritardo nella riconsegna sono stati causati da colpa del viaggiatore, da un ordine di
 quest’ultimo non determinato da colpa del trasportatore, da un vizio proprio dei
 bagagli o da circostanze che il trasportatore non poteva evitare e alle cui conseguenze non poteva ovviare.
-§ 3 Il trasportatore è esonerato da tale responsabilità nella misura in cui la perdita o
-l’avaria derivino da rischi particolari inerenti a una o più delle seguenti cause:
 
 48
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
+0.742.403.12
+
+§ 3 Il trasportatore è esonerato da tale responsabilità nella misura in cui la perdita o
+l’avaria derivino da rischi particolari inerenti a una o più delle seguenti cause:
 a)
 
 mancanza o stato difettoso dell’imballaggio;
@@ -2775,8 +2777,6 @@ c)
 spedizione come bagagli di oggetti esclusi dal trasporto.
 
 Art. 37
-
-0.742.403.12
 
 Onere della prova
 
@@ -2815,7 +2815,6 @@ trasportatore sostituto che non l’ha accettata espressamente e per iscritto. A
 non abbia accettato il trasportatore sostituto questa particolare convenzione, il trasportatore resta comunque vincolato dagli obblighi o dalle rinunce che ne risultano.
 § 4 Quando e nella misura in cui il trasportatore ed il trasportatore sostituto sono
 responsabili, la loro responsabilità è solidale.
-
 49
 
 0.742.403.12
@@ -2871,7 +2870,7 @@ ed il dazio di consumo già pagati.
 
 50
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 Art. 42
 
@@ -2984,7 +2983,7 @@ vigore nel giorno e nel luogo di pagamento dell’indennità.
 
 52
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -3080,7 +3079,7 @@ contratto unico ed effettuato da trasportatori successivi, i reclami possono ugu
 
 54
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -3188,7 +3187,7 @@ dei bagagli,
 2. fornisca inoltre la prova che il danno si è verificato tra la presa in carico
 da parte del trasportatore e la riconsegna;
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -3309,7 +3308,7 @@ cui è investito.
 
 58
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -3371,7 +3370,7 @@ Regole uniformi si applicano solo a condizione che:
 
 60
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -3481,7 +3480,7 @@ competenza per la propria legislazione doganale.
 
 62
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -3642,7 +3641,7 @@ carico.
 
 64
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 Art. 10
 
@@ -3745,7 +3744,7 @@ merce.
 
 66
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -3854,7 +3853,7 @@ trasporto, finché non si sia provveduto alle verifiche da lui richieste per la 
 
 68
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -3984,7 +3983,7 @@ se interviene un impedimento alla riconsegna.
 
 70
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -4099,7 +4098,7 @@ g)
 trasporto che, in virtù delle disposizioni applicabili o di accordi fra lo speditore ed il trasportatore e indicate nella lettera di vettura, deve essere effettuato sotto scorta, se la perdita o l’avaria derivano da un rischio che la scorta
 aveva lo scopo di evitare.
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 Art. 24
 
@@ -4203,7 +4202,7 @@ pagamento dei crediti risultanti dal contratto di trasporto e previa restituzion
 dell’indennità ricevuta, detratte, se del caso, le spese eventualmente comprese in
 74
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -4309,7 +4308,7 @@ dal succitato accordo o quella prevista ai paragrafi da 1 a 5.
 
 76
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 Art. 34
 
@@ -4423,7 +4422,7 @@ alle responsabilità, a qualsiasi titolo svolta, può essere esercitata contro i
 
 78
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -4522,7 +4521,7 @@ il trasportatore che ha preso in carico la merce nel luogo di spedizione.
 
 80
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -4647,7 +4646,7 @@ dei termini.
 la prescrizione riprende a decorrere per la parte del reclamo che rimane controversa.
 82
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -4732,98 +4731,114 @@ I trasportatori sono liberi di convenire fra di loro disposizioni in deroga agli
 
 84
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
 Regolamento
 concernente il trasporto internazionale ferroviario
 delle merci pericolose
-(RID – Appendice C alla Convenzione)
+(RID – Appendice C alla Convenzione) 7
 
 Art. 1
 
-Campo d’applicazione
+Campo di applicazione
 
 § 1 Il presente Regolamento si applica:
 a)
 
-ai trasporti internazionali ferroviari di merci pericolose sul territorio degli
-Stati membri;
+al trasporto internazionale ferroviario delle merci pericolose sul territorio
+degli Stati contraenti il RID;
 
 b)
 
-ai trasporti integrativi del trasporto ferroviario ai quali sono applicabili le
-Regole uniformi CIM, fatte salve le prescrizioni internazionali che disciplinano i trasporti con altra modalità di trasporto;
+ai trasporti complementari al trasporto ferroviario al quale le Regole uniformi del CIM sono applicabili, fatte salve le prescrizioni internazionali che
+disciplinano il trasporto mediante un altro vettore;
 
-come pure alle attività di cui all’Allegato del presente Regolamento.
-§ 2 Le merci pericolose di cui l’Allegato esclude il trasporto non devono essere
-oggetto di un trasporto internazionale.
+così come alle attività a cui si fa riferimento nell’Allegato al presente Regolamento.
+§ 2 Le merci pericolose, che l’Allegato esclude dal trasporto, non devono essere
+accettate per il trasporto internazionale.
+Art. 1bis
+
+Definizioni
+
+Ai fini del presente Regolamento e del suo Allegato, per «Stato contraente il RID» si
+intende uno Stato Membro dell’Organizzazione che non ha fatto una dichiarazione
+riguardo a questo Regolamento conformemente all’Articolo 42 § 1, primo paragrafo,
+della Convenzione.
 Art. 2
 
 Esenzioni
 
-Il presente Regolamento non si applica, in tutto in parte, ai trasporti di merci pericolose di cui nell’Allegato è prevista l’esenzione. Possono essere previste esenzioni
-unicamente quando la quantità, la natura dei trasporti esentati, o l’imballaggio garantiscono la sicurezza del trasporto.
+Il Regolamento non si applica, in tutto o in parte, al trasporto di merci pericolose per
+le quali un’esenzione è prevista nell’Allegato. Possono essere previste esenzioni solo
+quando la quantità o la natura del trasporto in esenzione o l’imballaggio garantiscano la sicurezza del trasporto.
 Art. 3
 
 Restrizioni
 
-Ciascuno Stato Membro conserva il diritto di regolamentare o di vietare il trasporto
-internazionale delle merci pericolose sul suo territorio per ragioni diverse dalla
-sicurezza durante il trasporto.
-Art. 4
+Ogni Stato contraente il RID mantiene il diritto di disciplinare o di proibire il
+trasporto internazionale delle merci pericolose sul suo territorio per ragioni diverse
+dalla sicurezza durante il trasporto.
 
-Altre prescrizioni
+7
 
-I trasporti ai quali si applica il presente Regolamento rimangono sottoposti alle
-prescrizioni nazionali o internazionali, applicabili in linea generale al trasporto
-ferroviario di merci.
+Nuovo testo giusta le Dec. della Commissione dei 20 nov. 2009/20 mag. 2010, in vigore
+dal 1° gen. 2011 (RU 2011 2345).
 
 85
 
 0.742.403.12
-Art. 5
+Art. 4
 
 Ferrovie
 
-Tipo di treni ammessi. Trasporto come colli a mano, bagagli
-o a bordo di veicoli automobilistici
+Altre prescrizioni
 
-§ 1 Le merci pericolose possono essere trasportate solo in treni merci, con l’esclusione:
+I trasporti ai quali si applica il presente Regolamento sottostanno per il resto alle
+prescrizioni nazionali o internazionali che si applicano in generale al trasporto
+ferroviario di merci.
+Art. 5
+
+Tipi di treni ammessi. Trasporto come bagaglio a mano, bagaglio
+registrato o in o a bordo di veicoli
+
+§ 1 Le merci pericolose possono essere trasportate soltanto su treni merci, con
+l’eccezione di:
 a)
 
-delle merci pericolose ammesse al trasporto in conformità all’Allegato nel
-rispetto delle quantità massime pertinenti e delle condizioni particolari di
+merci pericolose ammesse al trasporto conformemente all’Allegato nel
+rispetto delle pertinenti quantità massime e delle condizioni speciali di
 trasporto in treni diversi dai treni merci;
 
 b)
 
-delle merci pericolose trasportate secondo le condizioni particolari dell’Allegato, come colli a mano, bagagli, dentro o sopra veicoli automobilistici, in
-conformità all’articolo 12 delle Regole uniformi CIV.
+merci pericolose trasportate alle condizioni speciali dell’Allegato, come
+bagaglio a mano, bagaglio registrato o in o a bordo di veicoli conformemente all’articolo 12 delle Regole Uniformi CIV.
 
-§ 2 Il viaggiatore non può portare con sé merci pericolose come colli a mano o
-spedirle come bagaglio o a bordo di veicoli automobilistici se non corrispondono
-alle particolari condizioni dell’Allegato.
+§ 2 Le merci pericolose possono essere portate come bagaglio a mano o trasportate
+o presentate al trasporto come bagaglio registrato o in o a bordo di veicoli solo se
+rispettano le condizioni speciali dell’Allegato.
 Art. 6
 
-Allegato7
+Allegato8
 
 L’Allegato è parte integrante del presente Regolamento.
-L’Allegato avrà il tenore che la Commissione di esperti per il trasporto delle merci
-pericolose avrà stabilito, al momento dell’entrata in vigore del Protocollo del
-3 giugno 1999 recante modifica alla Convenzione sui trasporti internazionali ferroviari (COTIF) del 9 maggio 1980, secondo l’articolo 19 paragrafo 4 di detta Convenzione.
+Il testo dell’Allegato sarà quello redatto dalla Commissione degli Esperti per il
+Trasporto delle Merci Pericolose, al momento dell’entrata in vigore del Protocollo
+del 3 giugno 1999 che modifica la Convenzione relativa ai Trasporti Internazionali
+Ferroviari (COTIF) del 9 maggio 1980, conformemente all’articolo 19, § 4 della
+Convenzione stessa.
 
-7
+8
 
 86
 
-Il RID e le sue modifiche non sono pubblicati né nella RU né nella RS. Estratti
-dell’Allegato e delle sue modifiche possono essere ottenuti presso l’Ufficio federale
-delle costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna
-(vedi RU 2009 1809).
+L’All. e le sue mod. non sono pubblicati né nella RU né nella RS. Il RID incluso il suo
+All. possono essere consultati sul sito Internet dell’Organizzazione intergovernativa per i
+trasporti internazionali per ferrovia (OTIF): http://www.otif.org/
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -4940,7 +4955,7 @@ del veicolo avviene oltre un anno dopo il pagamento dell’indennità, l’impre
 trasporto ferroviario cui l’avente diritto ha affidato il veicolo per utilizzarlo come
 88
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -5033,7 +5048,7 @@ b)
 
 per le azioni fondate sull’articolo 7, dal giorno in cui il danno è accaduto.
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -5164,7 +5179,7 @@ e)
 
 personale da impiegare;
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 f)
 
@@ -5282,7 +5297,7 @@ che ha subito il danno,
 3. quando l’evento lesivo è dovuto al comportamento di terzi che il gestore, malgrado la diligenza richiesta secondo la particolarità della fattispecie, non poteva evitare ed alle cui conseguenze non era in grado di
 far fronte;
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 b)
 
@@ -5401,7 +5416,7 @@ agli articoli 11 e 12.
 
 96
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 Art. 14
 
@@ -5512,7 +5527,7 @@ dalle parti del contratto.
 
 98
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -5615,7 +5630,7 @@ sicurezza del traffico;
 
 100
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -5762,7 +5777,7 @@ norme tecniche e prescrizioni tecniche uniformi relative alle carrozze (Allegato
 
 102
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -5810,11 +5825,11 @@ Art. 10
 Abrogazione dell’Unità Tecnica
 
 L’entrata in vigore, in tutti gli Stati parti della Convenzione internazionale sull’Unità
-Tecnica delle Ferrovie8 firmata a Berna il 21 ottobre 1882 secondo il suo tenore del
+Tecnica delle Ferrovie9 firmata a Berna il 21 ottobre 1882 secondo il suo tenore del
 1938, degli Allegati adottati dalla Commissione di esperti tecnici in conformità
 all’articolo 8 paragrafo 3 comporta l’abrogazione di detta Convenzione.
 
-8
+9
 
 Non pubblicata nella RU.
 
@@ -5831,7 +5846,7 @@ Prevalenza degli Allegati
 tecnici in conformità all’articolo 8 paragrafo 3, le norme tecniche e le prescrizioni
 tecniche uniformi contenute in questi Allegati prevalgono, nelle relazioni fra gli
 Stati parti, sulle disposizioni della Convenzione internazionale sull’Unità Tecnica
-delle Ferrovie9, firmata a Berna il 21 ottobre 1882, secondo il suo tenore del 1938.
+delle Ferrovie10, firmata a Berna il 21 ottobre 1882, secondo il suo tenore del 1938.
 § 2 Dopo l’entrata in vigore degli Allegati, adottati dalla Commissione di esperti
 tecnici in conformità all’articolo 8 paragrafo 3, le presenti Regole uniformi nonché
 le norme tecniche e le prescrizioni tecniche uniformi contenute nei loro Allegati
@@ -5845,13 +5860,13 @@ b)
 del Regolamento per l’impiego reciproco dei carri in traffico internazionale
 (RIV).
 
-9
+10
 
 104
 
 Non pubblicata nella RU.
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 Allegato 1
@@ -5916,7 +5931,7 @@ saranno integrate negli Allegati in questione.
 
 106
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -6050,7 +6065,7 @@ secondo le leggi e le prescrizioni in vigore in ciascuno Stato parte.
 idonei la competenza di concedere l’ammissione tecnica, a condizione che ne esercitino la sorveglianza. Non è consentito il trasferimento della competenza di concedere l’ammissione tecnica ad un’impresa di trasporto ferroviario escludendo altre
 108
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -6119,8 +6134,8 @@ ferroviari devono essere conformi alle prescrizioni di costruzione contenute neg
 Allegati alle Regole uniformi APTU.
 § 2 L’articolo 7 paragrafi da 2 a 4 si applica per analogia.
 § 3 Gli obblighi degli Stati parti risultanti per gli stessi dall’Accordo europeo sulle
-grandi linee ferroviarie internazionali (AGC) del 31 maggio 198510 e dall’Accordo
-europeo sulle grandi linee di trasporto internazionale combinato ed impianti connessi (AGTC)11 del 1° febbraio 1991 di cui sono altresì parti rimangono applicabili.
+grandi linee ferroviarie internazionali (AGC) del 31 maggio 198511 e dall’Accordo
+europeo sulle grandi linee di trasporto internazionale combinato ed impianti connessi (AGTC)12 del 1° febbraio 1991 di cui sono altresì parti rimangono applicabili.
 Art. 9
 
 Prescrizioni di esercizio
@@ -6161,15 +6176,15 @@ procedura semplificata di ammissione tecnica (art. 4 par. 1 lett. b)), deve alle
 alla sua domanda il certificato di ammissione del tipo di costruzione stabilito in
 conformità all’articolo 11 paragrafo 2 e provare, in modo appropriato, che i veicoli
 per i quali chiede l’ammissione all’esercizio corrispondono a questo tipo di costruzione.
-10
 11
+12
 
 110
 
 Non pubblicato nella RU.
 RS 0.740.81
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -6296,7 +6311,7 @@ il ritiro delle ammissioni all’esercizio e le modifiche di un veicolo in derog
 di costruzione ammesso, devono essere comunicati all’Organizzazione.
 112
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -6412,7 +6427,7 @@ Stato parte in cui il gestore dell’infrastruttura ha la sede, comprese le rego
 ai conflitti di leggi.
 114
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 Art. 19
 
@@ -6432,7 +6447,7 @@ al tribunale arbitrale.
 
 Ferrovie
 
-Campo d'applicazione il 5 maggio 201112
+Campo d'applicazione il 1° luglio 201113
 Stati partecipanti
 
 Ratifica
@@ -6459,6 +6474,7 @@ Liechtenstein
 Lituania*
 Lussemburgo*
 Macedonia
+Marocco
 Monaco
 Montenegroa
 Norvegia*
@@ -6473,7 +6489,7 @@ Siria
 Slovacchia*
 Slovenia*
 Spagna*
-Svizzera
+Svizzera*
 Tunisia
 
 28 settembre
@@ -6497,6 +6513,7 @@ Tunisia
 10 novembre
 29 giugno
 26 febbraio
+28 aprile
 11 luglio
 21 dicembre
 27 gennaio
@@ -6514,7 +6531,7 @@ Tunisia
 7 maggio
 31 agosto
 
-12
+13
 
 116
 
@@ -6541,6 +6558,7 @@ Entrata in vigore
 2003
 2006
 2001 A
+2011
 2000 A
 2009 A
 2005
@@ -6579,6 +6597,7 @@ Entrata in vigore
 1° luglio
 1° luglio
 1° luglio
+28 aprile
 1° luglio
 1° luglio
 1° luglio
@@ -6596,7 +6615,7 @@ Entrata in vigore
 1° luglio
 1° luglio
 
-RU 2006 3216, 2007 4405, 2009 73 e 2011 1933.
+RU 2006 3216, 2007 4405, 2009 73, 2011 1933 e 3593.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -6621,6 +6640,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2006
 2006
 2006
+2011
 2006
 2010
 2006
@@ -6640,7 +6660,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 
 0.742.403.12
 
-Modifica della COTIF. Prot.
+Modifica della COTIF. Prot. 1999
 
 Stati partecipanti
 
@@ -6650,38 +6670,83 @@ Adesione (A)
 Turchia
 Ucraina*
 Ungheria*
+Unione europea
 
 3 aprile
 26 ottobre
 15 aprile
+23 giugno
 
 Entrata in vigore
 
 2006
 2007 A
 2004
+2011 A
 
 1° luglio
 2006
 1° novembre 2007
 1° luglio
 2006
+1° luglio
+2011
 
 *
 
 Riserve e dichiarazioni
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in tedescho, francese e
-inglese, può essere consultato sul sito Internet dell’Organizzazione intergovernativa per i
-trasporti internazionali ferroviari (OTIF): http://www.otif.org oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
+Le riserve e le dichiarazioni, ad eccezioni di quelle della Svizzera, non sono pubblicate nella
+RU. Il testo, in tedescho, francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione intergovernativa per i trasporti internazionali ferroviari (OTIF):
+http://www.otif.org oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Adesione alla Conv. dopo il 1° lug. 2006.
 b Adesione alla Conv. entro il 3 giu. 1999 e l'entrata in vigore del Prot. 1999.
+
+Riserve e dichiarazioni
+
+Dichiarazione della Confederazione Svizzera in relazione all’adesione
+dell’Unione europea alla COTIF
+Depositata il 23 giugno 2011
+Entrata in vigore per la Svizzera il 1° luglio 2011
+
+A seguito della decisione relativa all’adesione dell’Unione europea alla COTIF,
+adottata il 23 giugno 2011 dalla 10a Assemblea generale dell’Organizzazione intergovernativa per i trasporti internazionali per ferrovia (OTIF), la Svizzera ha depositato la seguente dichiarazione:
+«Conformemente all’articolo 42 della Convenzione del 9 maggio 198014 relativa ai
+trasporti internazionali per ferrovia, modificata dal Protocollo di Vilnius del 3 giugno 1999 (COTIF), e all’articolo 11 dell’Accordo del 23 giugno 2011 relativo
+all’adesione dell’Unione europea alla COTIF, la Confederazione Svizzera dichiara
+che non applicherà, nelle relazioni reciproche con l’Unione europea e i suoi Stati
+membri e con gli Stati membri dell’Associazione europea di libero scambio (AELS),
+le disposizioni della COTIF che risultino in contraddizione con:
+–
+
+14
+15
+
+i diritti e gli obblighi derivanti dall’Accordo del 21 giugno 199915 tra la
+Confederazione Svizzera e la Comunità europea sul trasporto di merci e di
+passeggeri su strada e per ferrovia,
+
+RS 0.742.403.1
+RS 0.740.72
 
 117
 
 0.742.403.12
+–
+
+Ferrovie
+
+i diritti e gli obblighi dell’allegato P della Convenzione del 4 gennaio 1960
+istitutiva dell’AELS nella versione dell’Accordo di emendamento del
+21 giugno 200116 di tale Convenzione,
+
+senza pregiudizio dell’oggetto e della finalità della COTIF, ma anche della sua piena
+applicazione ad altre Parti contraenti di questa Convenzione che non sono membri
+dell’Unione europea o dell’AELS.»
+
+16
 
 118
 
-Ferrovie
+RS 0.632.31
