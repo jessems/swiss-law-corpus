@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/1387_1387_1387"
 title: "Verordnung vom 28. August 1978 über die Abgabe von Hilfsmitteln durch die Altersversicherung (HVA)"
 short: "HVA"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1387_1387_1387/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1387_1387_1387-20070101-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1387_1387_1387/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1387_1387_1387-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ durch die Altersversicherung
 831.135.1
 
 (HVA)
-vom 28. August 1978 (Stand am 27. Dezember 2006)
+vom 28. August 1978 (Stand am 1. Juli 2011)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 66ter der Verordnung vom 31. Oktober 19471
@@ -37,7 +37,8 @@ Anspruch auf Hilfsmittel3
 
 in ihrem Aufgabenbereich, für die Fortbewegung, für die Herstellung des Kontakts
 mit der Umwelt oder für die Selbstsorge auf Hilfsmittel angewiesen sind, haben
-Anspruch auf die in der Liste im Anhang aufgeführten Leistungen. Die Liste umschreibt Art und Umfang der Leistungen für jedes Hilfsmittel abschliessend.
+Anspruch auf die in der Liste im Anhang aufgeführten Leistungen. Die Liste
+umschreibt Art und Umfang der Leistungen für jedes Hilfsmittel abschliessend.
 2 Soweit in der Liste nicht etwas anderes bestimmt wird, leistet die Versicherung
 
 einen Kostenbeitrag von 75 Prozent des Nettopreises.4
@@ -86,8 +87,7 @@ Art. 59
 Verträge mit Abgabestellen
 
 Das Bundesamt für Sozialversicherungen kann mit Institutionen der Altershilfe oder
-mit Abgabestellen für Hilfsmittel Verträge über die Abgabe von Hilfsmitteln
-abschliessen.
+mit Abgabestellen für Hilfsmittel Verträge über die Abgabe von Hilfsmitteln abschliessen.
 Art. 610
 
 Verfahren
@@ -97,12 +97,14 @@ Verfahren
 196111 über die Invalidenversicherung (IVV) sinngemäss. Die Anmeldung ist bei
 der Ausgleichskasse einzureichen, die für die Ausrichtung der Altersrente zuständig
 ist.
-2 ...12
+2 …12
 3 Die IV-Stelle prüft den Anspruch. Wird im formlosen Verfahren nach Artikel 51
 
 des Bundesgesetzes vom 6. Oktober 200013 über den Allgemeinen Teil des Sozialversicherungsrechts entschieden, so erlässt die IV-Stelle eine Mitteilung. Ist eine
 Verfügung zu erlassen, so ist die Ausgleichskasse des Kantons, in welchem die IVStelle ihren Sitz hat, zuständig.14
-4 ...15
+4 …15
+
+Art. 716
 
 7
 8
@@ -113,6 +115,7 @@ Verfügung zu erlassen, so ist die Ausgleichskasse des Kantons, in welchem die I
 13
 14
 15
+16
 
 2
 
@@ -128,28 +131,23 @@ SR 830.1
 Fassung gemäss Ziff. I der V des EDI vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3718).
 Aufgehoben durch Ziff. I der V des EDI vom 25. Mai 1992 (AS 1992 1249).
+Aufgehoben durch Ziff. I der V des EDI vom 13. Nov. 1985 (AS 1985 2007).
 
 Abgabe von Hilfsmitteln durch die Altersversicherung
 
-831.135.1
-
-Art. 716
 Art. 8
+
+831.135.1
 
 Änderung einer anderen Verordnung
 
-Die Verordnung vom 29. November 197617 über die Abgabe von Hilfsmitteln durch
-die Invalidenversicherung (HV) wird wie folgt geändert:
-Abkürzung des Titels
-...
-Anhang Ziff. 14.04
-(Betrifft nur den französischen Text)
+…17
 Art. 9
 
 Schlussbestimmungen
 
 1 Diese Verordnung tritt am 1. Januar 1979 in Kraft.
-2–4 ...18
+2–4 …18
 
 Schlussbestimmung der Änderung vom 25. Mai 199219
 Diese Änderung gilt, soweit sie die einzelnen IV-Stellen und die Ausgleichskassen
@@ -161,20 +159,24 @@ Für Rollstühle, die vor dem 1. Januar 2007 in Miete genommen werden, übernimm
 die Versicherung die Kosten im bisherigen Umfang längstens bis zum 31. Dezember
 2007 weiter.
 
-16
+Übergangsbestimmung zur Änderung vom 25. Mai 201122
+Für Anträge auf eine Hörgeräteversorgung, die vor Inkrafttreten der Änderung vom
+25. Mai 2011 eingereicht wurden, ist diese Änderung erst fünf Jahre nach Abgabe
+des Hörgerätes anwendbar.
+
 17
 18
 19
 20
 21
+22
 
-Aufgehoben durch Ziff. I der V des EDI vom 13. Nov. 1985 (AS 1985 2007).
-SR 831.232.51. Heute: HVI. Die hiernach aufgeführte Änd. ist eingefügt im genannten
-Erlass.
+Die Änderung kann unter AS 1978 1387 konsultiert werden.
 Aufgehoben durch Ziff. I der V des EDI vom 25. Mai 1992 (AS 1992 1249).
 AS 1992 1249
 SR 831.20
 AS 2006 5765
+AS 2011 2657
 
 3
 
@@ -182,16 +184,16 @@ AS 2006 5765
 
 Alters- und Hinterlassenenversicherung
 
-Anhang22
+Anhang23
 
 Liste der Hilfsmittel
 1
 
-...
+…
 
 2
 
-...
+…
 
 4
 
@@ -211,7 +213,7 @@ Hilfsmittel für den Kopfbereich
 
 5.51
 
-...
+…
 
 5.52
 
@@ -230,31 +232,36 @@ pro Kalenderjahr.
 
 Hörgeräte für ein Ohr,
 sofern Versicherte hochgradig schwerhörig sind, das Hörvermögen durch
-ein solches Gerät namhaft verbessert wird, und die Versicherten sich
-wesentlich besser mit ihrer Umwelt verständigen können.
-Die Leistung der Versicherung kann höchstens alle fünf Jahre beansprucht
-werden. Ein früherer Ersatz ist möglich, wenn eine wesentliche Veränderung der Hörfähigkeit dies erfordert.
+ein solches Gerät namhaft verbessert wird und die Versicherten sich wesentlich besser mit ihrer Umwelt verständigen können. Die Leistung der
+Versicherung kann höchstens alle fünf Jahre beansprucht werden. Ein
+früherer Ersatz vor Ablauf dieser Frist ist möglich, wenn eine wesentliche
+Veränderung der Hörfähigkeit dies erfordert. Hörgeräte sind durch Fachpersonen abzugeben.
+Die Pauschale beträgt 630 Franken.
+Das Bundesamt für Sozialversicherungen erstellt eine Liste der Hörgeräte,
+die den Anforderungen der Versicherung genügen und für die eine Pauschalvergütung zugelassen ist.
 Bestand ein Anspruch schon gegenüber der Invalidenversicherung, so gilt
-er mindestens im gleichen Umfang gegenüber der AHV weiter.
+er mindestens im gleichen Umfang gegenüber der AHV, sofern die erforderlichen Voraussetzungen weiterhin erfüllt sind.
 
+23
+
+4
+
+Fassung gemäss Ziff. II der V des EDI vom 9. Okt. 1992 (AS 1992 2402). Bereinigt durch
+Ziff. I der V des EDI vom 6. Nov. 1998 (AS 1998 3023), vom 16. Dez. 1999,
+(AS 2000 615), Ziff. II der V des EDI vom 20. Dez. 2006 (AS 2006 5765) und Ziff. I der
+V des EDI vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2657).
+
+Abgabe von Hilfsmitteln durch die Altersversicherung
+
+831.135.1
+
+Für den Kauf eines Hörgerätes wird die Pauschale gegen Vorlage des
+gesamten Rechnungsbetrages und der entsprechenden Belege ausgerichtet.
 5.58
 
 Sprechhilfegeräte nach Kehlkopfoperationen
 Die Leistung der Versicherung kann höchstens alle fünf Jahre beansprucht
 werden.
-
-22
-
-4
-
-Fassung gemäss Ziff. II der V des EDI vom 9. Okt. 1992, in Kraft seit 1. Jan. 1993
-(AS 1992 2402). Bereinigt durch Ziff. I der V des EDI vom 6. Nov. 1998
-(AS 1998 3023) und vom 16. Dez. 1999, (AS 2000 615), Ziff. II der V des EDI vom
-20. Dez. 2006 (AS 2006 5765).
-
-Abgabe von Hilfsmitteln durch die Altersversicherung
-
-831.135.1
 
 9
 

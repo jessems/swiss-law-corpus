@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/1387_1387_1387"
 title: "Ordonnance du 28 août 1978 concernant la remise de moyens auxiliaires par l'assurance-vieillesse (OMAV)"
 short: "OMAV"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1387_1387_1387/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1387_1387_1387-20070101-fr-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1387_1387_1387/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1387_1387_1387-20110701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par l’assurance-vieillesse
 831.135.1
 
 (OMAV)
-du 28 août 1978 (Etat le 27 décembre 2006)
+du 28 août 1978 (Etat le 1er juillet 2011)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 66ter du règlement du 31 octobre 1947 sur l’assurance-vieillesse
@@ -143,28 +143,27 @@ Art. 8
 
 Modification d’une autre ordonnance
 
-L’ordonnance du 29 novembre 1976 concernant la remise de moyens auxiliaires par
-l’assurance-invalidité (OMA)17 est modifiée comme il suit:
-Abréviation du titre:
-...
-Annexe ch. 14.04:18
-...
+...17
 Art. 9
 
 Dispositions finales
 
 1 La présente ordonnance entre en vigueur le 1er janvier 1979.
-2 à 4 ...19
+2 à 4 ...18
 
-Disposition finale de la modification du 25 mai 199220
+Disposition finale de la modification du 25 mai 199219
 La présente modification s’applique aux offices AI et aux caisses de compensation
 concernés dès l’entrée en vigueur de la loi cantonale d’introduction (disp. trans. de la
-modification de la LAI du 22 mars 199121, en vigueur dès le 1er janv. 1992).
+modification de la LAI du 22 mars 199120, en vigueur dès le 1er janv. 1992).
 
-Disposition transitoire de la modification du 20 décembre 200622
+Disposition transitoire de la modification du 20 décembre 200621
 Pour les fauteuils roulants loués avant le 1er janvier 2007, l’assurance prend en
 charge les frais aux conditions actuelles, mais au plus tard jusqu’au 31 décembre
 2007.
+
+Disposition transitoire de la modification du 25 mai 201122
+La modification du 25 mai 2011 est applicable aux demandes en vue d’un appareillage auditif déposées avant la date de son entrée en vigueur à l’échéance d’une
+période de cinq ans à compter de la remise.
 
 16
 17
@@ -175,13 +174,12 @@ charge les frais aux conditions actuelles, mais au plus tard jusqu’au 31 déce
 22
 
 Abrogé par le ch. I de l’O du DFI du 13 nov. 1985 (RO 1985 2007).
-RS 831.232.51. Actuellement: OMAI. Les modifications mentionnées ci-dessous sont
-insérées dans ladite ordonnance.
-Cette disposition a actuellement une nouvelle teneur.
+La modification peut être consultée au RO 1978 1387.
 Abrogés par le ch. I de l’O du DFI du 25 mai 1992 (RO 1992 1249).
 RO 1992 1249
 RS 831.20 in fine
 RO 2006 5765
+RO 2011 2657
 
 3
 
@@ -238,34 +236,39 @@ année civile.
 
 5.57
 
-Appareils acoustiques pour une oreille,
-lorsque l’assuré souffre de surdité grave, que la pose d’un appareil permet
-d’améliorer notablement la capacité auditive et que les contacts de l’assuré
-avec son entourage sont ainsi considérablement facilités.
-La prestation de l’assurance peut être revendiquée au maximum tous les
-cinq ans. Il est possible de demander le remplacement des appareils
-acoustiques avant l’expiration de ce délai lorsqu’une modification notable
-de l’acuité auditive l’exige.
-Si l’assuré avait déjà droit à un tel appareil dans l’assurance-invalidité, ce
-droit est maintenu au moins dans la même mesure dans l’AVS.
-
-5.58
-
-Appareils orthophoniques après opération du larynx
-La prestation de l’assurance peut être revendiquée au maximum tous les
-cinq ans.
+Appareils auditifs pour une oreille,
+lorsque l’assuré souffre de surdité grave, que la pose d’un appareil améliore notablement la capacité auditive et que les contacts de l’assuré avec
+son entourage sont ainsi considérablement facilités. La prestation de l’assurance peut être demandée tous les cinq ans au maximum, à moins qu’une
+modification notable de l’acuité auditive exige le remplacement des appareils avant l’expiration de ce délai. Les appareils auditifs doivent être remis
+par une personne qualifiée.
+Le forfait se monte à 630 francs.
+L’Office fédéral des assurances sociales dresse une liste des appareils
+satisfaisant aux exigences de l’assurance et pour lesquels le versement d’un
+forfait est admis.
+Si l’assuré avait déjà droit à un appareillage dans l’assurance-invalidité, ce
+droit est maintenu au moins dans la même mesure dans l’AVS, pour autant
 
 23
 
 4
 
-Nouvelle teneur selon le ch. II de l’O du DFI du 9 oct. 1992, en vigueur depuis le
-1er janv. 1993 (RO 1992 2402). Mise à jour selon le ch. I des O du DFI du 6 nov. 1998
-(RO 1998 3023), du 16 déc. 1999 (RO 2000 615) et du 20 déc. 2006 (RO 2006 5765).
+Nouvelle teneur selon le ch. II de l’O du DFI du 9 oct. 1992 (RO 1992 2402). Mise à jour
+selon le ch. I des O du DFI du 6 nov. 1998 (RO 1998 3023), du 16 déc. 1999 (RO 2000
+615), du 20 déc. 2006 (RO 2006 5765) et du 25 mai 2011, en vigueur depuis le
+1er juillet 2011 (RO 2011 2657).
 
 Remise de moyens auxiliaires
 
 831.135.1
+
+que les conditions d’octroi soient toujours remplies.
+Pour l’achat d’un appareil auditif, le forfait est versé sur présentation du
+montant global facturé et des justificatifs correspondants.
+5.58
+
+Appareils orthophoniques après opération du larynx
+La prestation de l’assurance peut être revendiquée au maximum tous les
+cinq ans.
 
 9
 
