@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Verordnung vom 30. Oktober 2002 über die Ausdehnung der Selbsthilfemassnahmen von Branchen- und Produzentenorganisationen (Verordnung über die Branchen- und Produzentenorganisationen, VBPO)"
 short: "VBPO"
 lang: "de"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20100301-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 von Branchen- und Produzentenorganisationen
 (Verordnung über die Branchen- und
 Produzentenorganisationen, VBPO1)
-vom 30. Oktober 2002 (Stand am 1. März 2010)
+vom 30. Oktober 2002 (Stand am 1. Juli 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9 und 177 Absatz 1 des Landwirtschaftsgesetzes vom
@@ -735,8 +735,8 @@ Ausschreibung stattfinden.
 Fassung gemäss Ziff. II Abs. 2 der V vom 23. Nov. 2005 (AS 2005 5581).
 Bereinigt gemäss Ziff. I der V vom 12. Sept. 2007 (AS 2007 4665), Ziff. II der V vom
 14. Nov. 2007 (AS 2007 6465), Ziff. I der V vom 25. Febr. 2009 (AS 2009 883), vom
-18. Nov. 2009 (AS 2009 5883) und vom 17. Febr. 2010, in Kraft seit 1. März 2010
-(AS 2010 677).
+18. Nov. 2009 (AS 2009 5883), vom 17. Febr. 2010 (AS 2010 677) und vom
+25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2417).
 
 13
 
@@ -989,13 +989,12 @@ Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2011.
 
 F. …
 G. Produzentenorganisation Schweizer Rindviehproduzenten SRP
-1. Höhe der Beiträge
-Nichtmitglieder müssen einen jährlichen Beitrag von 4 Franken je gehaltenes Tier
-der Rindergattung an den Verband der Schweizer Rindviehproduzenten SRP als
-Produzentenorganisation nach Artikel 2 Absatz 2 leisten. Massgebend ist die durchschnittliche Anzahl der Tiere. Die Nichtmitglieder sind von der Beitragspflicht
-befreit, wenn von der kantonalen Tierseuchenkasse ein ordentlicher Jahresbeitrag
-von mehr als 4 Franken je Tier der Rindergattung erhoben wird und die kantonale
-Tierseuchenkasse den Beitrag für Nichtmitglieder leistet.
+1. Höhe des Beitrages
+Nichtmitglieder müssen 2011 einen Beitrag von 1.50 Franken je gehaltenes Tier der
+Rindergattung an den Verband der Schweizer Rindviehproduzenten SRP als Produzentenorganisation nach Artikel 2 Absatz 2 leisten. Massgebend ist die durchschnittliche Anzahl der Tiere. Die Nichtmitglieder sind von der Beitragspflicht befreit,
+wenn von der kantonalen Tierseuchenkasse ein ordentlicher Jahresbeitrag von mehr
+als 1.50 Franken je Tier der Rindergattung erhoben wird und der Kanton den Beitrag
+für Nichtmitglieder leistet.
 
 17
 
@@ -1014,10 +1013,10 @@ die Adressen der Rindviehhalter;
 
 b.
 
-die durchschnittlich gehaltene Anzahl Tiere der Rindergattung eines Rindviehhalters.
+die durchschnittlich gehaltene Anzahl Tiere der Rindergattung eines Rindviehhalters in der Periode vom 1. Mai 2010 bis zum 30. April 2011.
 
 4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2010.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2011.
 
 H. Branchenorganisation Milch
 1. Höhe der Beiträge
@@ -1066,10 +1065,46 @@ b.
 
 für den Beitrag nach Ziffer 1 Buchstabe b: bis zum 30. April 2010.
 
+I. Branchenverband Schweizer Reben und Weine
+1. Höhe der Beiträge
+1.1 Produzenten, die Nichtmitglieder sind, müssen pro Quadratmeter im Rebbaukataster eingetragener Fläche einen Jahresbeitrag von 0,455 Rappen an den Branchenverband Schweizer Reben und Weine als Branchenorganisation nach Artikel 2
+Absatz 2 leisten. Massgebend ist die im Jahr 2009 im Rebbaukataster eingetragene
+Fläche.
+1.2 Einkellerer, die Nichtmitglieder sind, müssen pro Kilogramm eingekellerter
+Trauben einen Jahresbeitrag von 0,55 Rappen an den Branchenverband Schweizer
+Reben und Weine als Branchenorganisation nach Artikel 2 Absatz 2 leisten. Massgebend ist die für das Jahr 2009 eingereichte Einkellerungsmeldung gemäss Artikel 29 Absatz 6 der Weinverordnung vom 14. November 200713.
+1.3 Die Nichtmitglieder sind von der Beitragspflicht befreit, wenn der Kanton, eine
+Branchenorganisation oder eine kantonale Organisation bei allen Akteuren Förderbeiträge erhebt und die Beiträge der Nichtmitglieder selber leistet.
+1.4 Der Branchenverband Schweizer Reben und Weine kann die Beitragserhebung
+an die kantonalen oder überkantonalen Branchenorganisationen, die dem Branchenverband Schweizer Reben und Weine angeschlossen sind, delegieren.
+1.5 Produzenten, die eine Gesamtfläche von 400 m2 oder weniger bewirtschaften,
+und Einkellerer, die eine Gesamttraubenmenge von 500 kg oder weniger verarbeiten, sind von der Beitragszahlungspflicht nach den Ziffern 1.1 und 1.2 befreit.
+2. Selbsthilfemassnahme
+Der gemäss Ziffer 1 zu leistende Beitrag darf nur für die Werbekampagne des Jahres
+2011 zur Förderung von Schweizer Wein eingesetzt werden. Die nach Ablauf des
+Jahres 2011 nicht verwendeten Mittel können zur Finanzierung derselben Massnahmen auf neue Rechnung vorgetragen werden.
+3. Weitergabe von Daten
+3.1 Die für die Weinwirtschaft und die Weinlesekontrolle zuständigen kantonalen
+Stellen übermitteln dem Branchenverband Schweizer Reben und Weine oder den
+kantonalen oder überkantonalen Branchenverbänden, die dem Branchenverband
+Schweizer Reben und Weine angeschlossen sind, auf Anfrage die Daten zu den
+Flächen und den eingekellerten Mengen pro Produzent bzw. pro Einkellerer.
+13
+
+SR 916.140
+
 19
 
 919.117.72
 
-20
-
 Landwirtschaft
+
+3.2 Die für die Weinwirtschaft und die Weinlesekontrolle zuständigen kantonalen
+Stellen übermitteln dem Branchenverband Schweizer Reben und Weine oder den
+kantonalen oder überkantonalen Branchenverbänden, die dem Branchenverband
+Schweizer Reben und Weine angeschlossen sind, auf Anfrage die Adressen der
+Produzenten und Einkellerer.
+4. Geltungsdauer
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2011.
+
+20
