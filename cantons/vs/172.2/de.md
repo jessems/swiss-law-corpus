@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "172.2"
-title: "Gesetz betreffend das Dienstverhältnis der Beamten und Angestellten des Staates Wallis"
+title: "Gesetz über das Personal des Staates Wallis"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/96086/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/96088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18969"
 format: "pdf"
 ---
@@ -13,469 +13,997 @@ format: "pdf"
 -1-
 
 Gesetz
-betreffend das Dienstverhältnis der Beamten und
-Angestellten des Staates Wallis (Beamtengesetz)
-vom 11. Mai 1983
-______________________________________________________________
-
+über das Personal des Staates Wallis
+vom 19. November 2010
 Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 22, 30 Ziffer 3, 44 Ziffer 2, 6 und 12 und 53 der Kantonsverfassung;
-erwägend die Notwendigkeit, das Dienstverhältnis der Beamten und Angestellten des Staates neu zu regeln und den heutigen Verhältnissen anzupassen;
+eingesehen die Artikel 22, 31 Absatz 1 Ziffer 1 und 42 Absatz 1 der
+Kantonsverfassung;
 auf Antrag des Staatsrates,
-beschliesst
+verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 14
+1. Kapitel:
+
+Allgemeine Bestimmungen
+
+Art. 1
+Gegenstand und Zweck des Gesetzes
+Das vorliegende Gesetz hat zum Ziel, die Grundsätze der Personalpolitik und
+der Personalverwaltung des Staates, die Arbeitsverhältnisse sowie die Rechte
+und Pflichten des Personals, welches eine Tätigkeit im Rahmen des
+kantonalen öffentlichen Dienstes ausübt, festzulegen.
+Art. 2
 Anwendungsbereich
 1
-Das vorliegende Gesetz regelt unter Vorbehalt von Sonderbestimmungen das
-Dienst- und Arbeitsverhältnis aller Beamten und Angestellten, die Inhaber
-einer im Ämterverzeichnis der kantonalen Verwaltung, der staatlichen Anstalten oder der Gerichtskanzleien aufgeführten Funktion sind.
+Das vorliegende Gesetz regelt, unter Vorbehalt von Sonderbestimmungen,
+das Statut aller Angestellten der kantonalen Verwaltung, der staatlichen
+Anstalten sowie des administrativen Personals der Gerichte und der
+Staatsanwaltschaft.
 2
-Die Bestimmungen von Artikel 5 (Amtsdauer), Artikel 6 (Ernennung und
-Probezeit) sowie der Artikel 33 bis 35 (Auflösung und Erneuerung des
-Dienstverhältnisses) sind auf die Dienstchefs (öffentlichrechtliches Arbeitsverhältnis) nicht anwendbar. Es gelten diesbezüglich die einschlägigen Bestimmungen des Obligationenrechts.
-3
-Das vorliegende Gesetz findet überdies subsidiäre Anwendung auf das Korps
-der Kantonspolizei sowie auf das durch den Staatsrat ernannte Lehrpersonal.
-Die Gesetzgebung über das öffentliche Unterrichtswesen regelt das Statut des
-Lehrpersonals.
-Art. 24
-Beamten- und Angestelltenqualifikation
-1
-Als Beamte gelten jene, die definitiv für die laufende Amtsperiode ernannt
-sind.
-2
-Als Angestellte mit öffentlichrechtlichem Arbeitsverhältnis gelten die
-Dienstchefs sowie sämtliche Personen, die auf Probe ernannt sind. Sie haben
-kein Beamtenstatut .
-3
-Angestellte und Hilfsangestellte des Staates, die nicht im Ämterverzeichnis
-der kantonalen Verwaltung aufgeführt sind, sowie Lehrlinge unterstehen den
-Vorschriften des Bundesrechts, der kantonalen Arbeitsgesetzgebung und gegebenenfalls den im Kanton geltenden Gesamt- und Normalarbeitsverträgen.
-Im Anstellungsbeschluss können subsidiär die Bestimmungen des vorliegenden Gesetzes für anwendbar erklärt werden.
-
-172.2
--2-
-
-2. Kapitel: Anstellung und Ernennung
-Art. 32
-Ernennungsinstanz
-1
-Der Staatsrat ist für die Ernennung der Beamten und Angestellten (im folgenden Beamte genannt) zuständig.
-2
-Der Staatsrat kann die Anstellung von Hilfskräften mit befristetem
-Dienstverhältnis an die Departemente, beziehungsweise die Dienststellen
-delegieren.
+Das vorliegende Gesetz ist, unter Vorbehalt von Sonderbestimmungen,
+anwendbar auf das kantonale Polizeikorps sowie subsidiär auf das vom
+Staatsrat ernannte Lehrpersonal. Im Übrigen regelt die Schulgesetzgebung das
+Statut der Lehrerschaft.
+Art. 3
+Gleichstellung
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der
+Funktion in gleicher Weise für Mann oder Frau.
 Art. 4
-Öffentliche Ausschreibung, Ernennungsanforderungen
+Personalpolitische Grundsätze
 1
-Jeder Ernennung hat eine öffentliche Ausschreibung der zu besetzenden Stelle im offiziellen kantonalen Publikationsorgan und eine ärztliche Untersuchung des Kandidaten vorauszugehen.
+Der Staatsrat definiert und vertritt die Grundsätze der Personalpolitik. Diese
+orientiert sich an den Leistungsaufträgen des öffentlichen Dienstes und an den
+Bedürfnissen seiner Angestellten sowie namentlich an folgenden
+Grundsätzen:
+a) sie trägt zu einer leistungsfähigen und bürgernahen Verwaltung bei;
+b) sie orientiert sich am Arbeitsmarkt und trägt den Möglichkeiten des
+Finanzhaushalts Rechnung;
+c) sie strebt ein sozialpartnerschaftliches Verhältnis zwischen Kanton,
+Personal und Personalverbänden an;
+d) sie zielt darauf ab, kompetente Mitarbeiter zu gewinnen und zu erhalten,
+welche qualitätsorientiert, verantwortungsbewusst und kooperativ
+
+172.2
+-2handeln;
+e) sie nutzt und entwickelt die Kompetenzen und das Potential der
+Mitarbeiter, insbesondere durch die Weiterbildung, indem sie diese ihren
+Eignungen und Fähigkeiten entsprechend einsetzt und fördert;
+f) sie legt ein wesentliches Augenmerk auf die Auswahl, Ausbildung und
+Entwicklung der Führungskräfte;
+g) sie unterstützt die berufliche Flexibilität und Mobilität innerhalb der
+Verwaltung sowie eine dynamische Personalplanung;
+h) sie fördert die Chancengleichheit zwischen Frauen und Männern;
+i) sie sorgt für eine angemessene Vertretung beider Amtssprachen sowie der
+verfassungsmässigen Regionen;
+j) sie fördert die Zweisprachigkeit beim Personal;
+k) sie unterstützt die Vereinbarkeit von Beruf und Familie und fördert
+flexible Arbeitsformen und Arbeitszeitmodelle;
+l) sie schützt die Gesundheit der Mitarbeiter, unterstützt Toleranz und
+Akzeptanz unter den Mitarbeitern und verhindert jegliche Form von
+Diskriminierung;
+m) sie fördert eine offene Kommunikation und sorgt für eine
+adressatengerechte und transparente Information der Mitarbeiter;
+n) sie bietet Lehrstellen und Ausbildungsplätze an und unterstützt die
+berufliche Eingliederung von Personen mit reduzierter Leistungsfähigkeit;
+o) sie
+trägt
+dazu
+bei,
+Jugendlichen
+und
+Arbeitslosen
+Beschäftigungsmöglichkeiten
+anzubieten,
+um
+ihre
+berufliche
+Eingliederung oder Wiedereingliederung zu erleichtern.
 2
-Wenn das Ergebnis der Ausschreibung nicht befriedigt, kann eine Stelle auf
-dem Berufungswege besetzt werden, sofern der Berufene die Ausschreibungsbedingungen erfüllt.
-3
-Kandidaten, die bereits im Staatsdienst stehen, wird nach Möglichkeit der
-Vorzug gegeben.
-4
-Die Ernennung kann von bestimmten Anforderungen abhängig gemacht
-werden, insbesondere vom Alter, vom Gesundheitszustand, der Tauglichkeit,
-der Ausbildung und den Sprachkenntnissen sowie von den Ergebnissen einer
-Prüfung oder der Probezeit.
-5
-Der Beamte, der mit anderen Staatsbediensteten bis und mit dem zweiten
-Grad verwandt oder verschwägert ist, kann mit diesem zusammen nicht in
-unmittelbarer Unter- oder Überordnung beschäftigt werden.
+Der Staatsrat sorgt für die Einhaltung der Grundsätze der Personalpolitik und
+trifft die entsprechenden Massnahmen.
 Art. 5
-Amtsdauer
-Die Amtsdauer beträgt vier Jahre und beginnt jeweils am ersten Januar nach
-der Neuwahl des Staatsrates.
+Zentrale Dienststelle für Personalmanagement
+1
+Die mit dem Personalmanagement beauftragte zentrale Dienststelle ist das
+Fach- und Beratungsorgan in sämtlichen Personal- und Organisationsfragen.
+2
+Sie ist insbesondere für folgende Aufgaben zuständig:
+a) Unterstützen des Staatsrats in der Festlegung der Personalpolitik und deren
+Umsetzung;
+b) Beraten der Führungskräfte im Bereiche des Personalmanagements und
+der Organisationsentwicklung;
+c) Sicherstellen, in Zusammenarbeit mit den Dienststellen, der einheitlichen
+Anwendung der arbeitsrechtlichen Bestimmungen und der vom Staatsrat
+festgelegten Personalpolitik.
+3
+Sämtliche Dienststellen arbeiten in Fragen des Personalmanagements eng mit
+der zentralen Dienststelle zusammen. Die Dienststellen können
+Kontaktpersonen für Personalfragen oder Personalverantwortliche bezeichnen.
 Art. 6
-Ernennung
+Anwendbares Recht
 1
-Es werden Schweizer Bürger ernannt, die einen unbescholtenen Leumund
-geniessen und im Besitze der bürgerlichen Rechte sind.
+Die Dienstverhältnisse des Personals werden durch das öffentliche Recht
+geregelt.
 2
-Der Angestellte wird für die Dauer von einem Jahr provisorisch ernannt.
-Diese Dauer kann, sofern hinreichende Gründe vorhanden sind, für ein weiteres Jahr verlängert werden.
-3
-Sofern Betragen und Leistung befriedigen, ernennt der Staatsrat den Angestellten nach Ablauf der Probezeit definitiv zum Beamten für die Dauer der
-laufenden Amtsperiode.
-4°
-Ausnahmsweise kann jedoch auch ein Angestellter definitiv ernannt werden,
-der nicht die schweizerische Staatsangehörigkeit besitzt.
+Die Bestimmungen des Obligationenrechts und die nicht zwingenden
+Bestimmungen des Bundesgesetzes über die Arbeit vom 13. März 1964 sind
+bei ausdrücklichem Verweis oder einer Gesetzeslücke als ergänzendes
 
-3. Kapitel: Pflicht zur Dienstleistung
+172.2
+-3kantonales öffentliches Recht analog anwendbar.
+3
+Vorbehalten bleiben die zwingenden Bestimmungen des Bundesgesetzes
+über die Arbeit.
 Art. 7
-Pflicht zur Dienstleistung
+Sozialpartner
 1
-Der Beamte hat dem Staatsdienst seine volle Tätigkeit zu widmen.
-2
-Der Beamte ist zur persönlichen Dienstleistung verpflichtet. Er hat seine
-dienstlichen Obliegenheiten gewissenhaft und mit Sorgfalt zu erfüllen.
-
-172.2
--33
-
-Die Beteiligung an einer Arbeitsniederlegung gilt als Verletzung der Dienstpflicht.
-Art. 8
-Pflichtenheft
-Jeder Beamte besitzt ein Pflichtenheft. Der Vorgesetzte ist verantwortlich,
-dass die dem Beamten übertragenen Aufgaben mit den Angaben im Pflichtenheft übereinstimmen und ausgeführt werden.
-Art. 91
-Arbeitszeit
-Die wöchentliche Arbeitszeit wird durch das Gesetz festgelegt. Der Beamte
-hat die im Anstellungsbeschluss festgesetzte Arbeitszeit einzuhalten.
-Art. 10
-Nebenbeschäftigung
-1
-Unvereinbar mit der Beamtentätigkeit sind:
-a) jede Ausübung eines Gewerbes und jeder Betrieb von Handelsgeschäften
-durch den Beamten;
-b) die Mitgliedschaft eines Verwaltungsrates, die Leitung einer Erwerbsgesellschaft, es sei denn, sie werde im Auftrag des Staatsrates oder mit seiner
-Bewilligung im Auftrag eines Gemeinwesens ausgeübt.
-2
-Die Ausübung jeder anderen Nebenbeschäftigung bedarf der schriftlichen
-Ermächtigung des Staatsrates; er prüft insbesondere, ob der Beamte mit dieser
-Tätigkeit einen Erwerbszweck verfolgt, der ihn dauernd oder in erheblichem
-Masse in Anspruch nimmt. Diese Ermächtigung ist auch für Tätigkeiten im
-Rahmen eines Unternehmens der eigenen Familie einzuholen. Die Ermächtigung wird verweigert, wenn die Nebenbeschäftigung der Funktion abträglich
-ist.
-3
-Die Tätigkeit als Mitglied einer Expertenkommission ist nur mit ausdrücklicher Erlaubnis des Departementsvorstehers zulässig.
-Art. 11
-Öffentliche Ämter
-1
-Jeder wahlfähige Beamte kann sich für ein öffentliches Amt zur Wahl stellen.
-2
-Der Beamte, der für ein öffentliches Amt kandidieren will, hat hievon den
-Staatsrat schriftlich zu benachrichtigen. Dieser nimmt Kenntnis, informiert
-den Beamten über eine allfällige Unvereinbarkeit und macht ihn auf die daraus folgenden Konsequenzen aufmerksam.
-3
-Der Staatsrat regelt den Sonderurlaub für den Beamten, der ein öffentliches
-Amt bekleidet.
-Art. 12
-Amtsgeheimnis
-1
-Der Beamte ist zur Verschwiegenheit über alle dienstlichen Angelegenheiten
-verpflichtet. Er hat insbesondere vertrauliche Akten sorgfältig zu behandeln.
-2
-Für die Herausgabe amtlicher Akten ist die Ermächtigung des Staatsrates
-erforderlich. Vorbehalten bleiben abweichende Bestimmungen der Spezialgesetzgebung.
-3
-Die Pflicht zur Amtsverschwiegenheit gilt auch nach Auflösung des Dienstverhältnisses.
-
-172.2
--44
-
-Der Beamte darf sich vor Gericht über Wahrnehmungen, die er in Ausübung
-seines Amtes feststellt, nur mit Ermächtigung des Staatsrates äussern. Diese
-Ermächtigung ist auch nach Auflösung des Dienstverhältnisses erforderlich.
-5
-Stellt der Beamte eine möglicherweise strafbare Handlung fest, die von Amtes wegen verfolgt wird, erstattet er sofort dem zuständigen Richter und dem
-Staatsrat Anzeige.
-Art. 13
-Zuwendungen Dritter
-1
-Subventionen oder Beiträge an Besoldungen, die vom Bund oder Dritten
-geleistet werden, fallen dem Staat zu. Dasselbe gilt für Vergütungen, die für
-besondere Arbeiten bezahlt werden sowie für alle vom Staat erhobenen Gebühren.
-2
-Erfindungen, die der Beamte in Ausübung seiner dienstlichen Tätigkeit
-macht, sind Eigentum des Staates. Für Erfindungen von einer wirtschaftlichen
-Bedeutung hat der Beamte Anrecht auf eine angemessene Entschädigung, die
-vom Staatsrat festgelegt wird.
-Art. 14
-Geschenke und andere Vorteile
-1
-Der Beamte darf weder für sich noch für andere Geschenke oder sonstige
-Vorteile beanspruchen, annehmen oder sich versprechen lassen, wenn dies auf
-Grund seiner amtlichen Stellung geschieht.
-2
-Es ist ihm überdies verboten, sich an Warenlieferungen, Submissionen und
-Werken die den Staat oder seine Anstalten angehen, mittelbar oder unmittelbar zu beteiligen.
-
-4. Kapitel: Folgen der Dienstpflichtverletzung
-Art. 15
-Disziplinarische Verantwortlichkeit
-1
-Der Beamte, der vorsätzlich oder fahrlässig seine Dienstpflicht verletzt, unterliegt der disziplinarischen Verantwortlichkeit.
-2
-Die Folgen aus einem Straf- oder Zivilprozess haben auf ein Disziplinarverfahren keinen Einfluss.
-Art. 16
-Disziplinarmassnahmen, Zuständige Disziplinarbehörde
-1
-Als Disziplinarmassnahmen gelten
-a) schriftlicher Verweis;
-b) Geldbusse bis zu Fr. 1000.–;
-c) Versetzung in das Provisorium für maximal ein Jahr;
-d) Kürzung der Besoldung bis zur Hälfte während höchstens dreier Monate;
-e) vorübergehende Einstellung im Amt bis zu einem halben Jahr, gegebenenfalls mit Kürzung oder Entzug der Besoldung;
-f) Versetzung in eine tiefer eingereihte Funktion mit entsprechender Besoldung;
-g) fristlose Entlassung, gegebenenfalls ohne Entschädigung.
-2
-Die Art der Disziplinarmassnahme richtet sich, unter Berücksichtigung des
-bisherigen Verhaltens des Beamten, nach der Schwere der Dienstpflichtverletzung.
-
-172.2
--53
-
-Wenn es die Umstände erfordern, können verschiedene Disziplinarmassnahmen miteinander verbunden werden.
-4
-Im Falle einer fristlosen Entlassung bleiben die statutarischen Bestimmungen
-der Vorsorgekasse für das Personal des Staates Wallis vorbehalten.
-5
-Disziplinarverfügungen werden vom Staatsrat erlassen.
-Art. 17
-Disziplinarverfahren a) Einleitung
-1
-Die Einleitung eines Disziplinarverfahrens ist dem betreffenden Beamten
-schriftlich mitzuteilen.
-2
-Mit dem Einleitungsbeschluss des Staatsrates kann die vorläufige Einstellung
-im Dienst mit den entsprechenden Folgen verbunden werden.
-b) Durchführung
-3
-Dem Beamten ist vom Untersuchungsergebnis Kenntnis zugeben. Er erhält
-in ausreichendem Mass Gelegenheit, sich zu äussern, alle zu seiner Entlastung
-dienenden Tatsachen vorzubringen und Beweisanträge zu stellen.
-4
-Für die Akteneinsicht oder die schriftliche Vernehmlassung kann sich der
-Beamte durch einen Rechtsvertreter verbeiständen lassen.
-5
-Die Disziplinarverfügung ist dem Beamten mit Begründung und unter Angabe des zulässigen Rechtsmittels schriftlich zu eröffnen.
-Art. 18
-c) Disziplinarkommission
-1
-Der Staatsrat ernennt eine drei bis fünfköpfige Disziplinarkommission, der
-die Fälle zur Prüfung und Vorbereitung des Entscheidantrages unterbreitet
+Die anerkannten Personalverbände müssen vom Staatsrat vorgängig
+informiert und in die Entscheidungen und die gesetzlichen Bestimmungen,
+welche eine wesentliche Auswirkung auf das Personal haben, einbezogen
 werden.
 2
-Die Disziplinarkommission hat den Beamten einzuvernehmen und alles zur
-Untersuchung Dienliche vorzukehren.
-Art. 19
-Anfechtung der Disziplinarverfügung
+Der Staat kann mit den Personalverbänden, die er anerkennt,
+Partnervereinbarungen abschliessen.
+Art. 8
+Informatiksystem für die Datenverwaltung
 1
-Der Beamte kann eine Disziplinarverfügung des Staatsrates innert dreissig
-Tagen seit deren Eröffnung beim kantonalen Verwaltungsgericht anfechten.
+Die Kantonsverwaltung verwendet ein Informatiksystem für die Verwaltung
+der Personaldossiers, der Organisation und des Stellenplans.
 2
-Es gelten die Bestimmungen des kantonalen Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
+Es wird ein informatikunterstütztes Verzeichnis der beim Staat und seinen
+Anstalten bestehenden Stellen geführt.
+3
+Die gesetzlichen Bestimmungen betreffend die Information der
+Öffentlichkeit, den Datenschutz und die Archivierung sind auch für die
+elektronischen Datenbanken anwendbar.
+Art. 9
+Geschützte Arbeitsplätze
+1
+Der
+Staatsrat
+unterstützt
+die
+berufliche
+Eingliederung
+und
+Wiedereingliederung.
+2
+Er stellt dafür im Rahmen des bewilligten Voranschlags eine beschränkte
+Anzahl geschützter unbefristeter und befristeter Arbeitsplätze für Personen zur
+Verfügung, die aus gesundheitlichen Gründen besondere Bedürfnisse in
+Bezug auf ihre Fähigkeiten und ihre Arbeitsbedingungen haben.
+Art. 10
+Anwendung der Bestimmungen von Gesamtarbeitsverträgen
+Der Staatsrat kann entscheiden, Bestimmungen von Gesamtarbeitsverträgen
+anzuwenden, die gewisse besondere Bereiche regeln, ohne allerdings an den
+besagten Verträgen teilzunehmen.
+Art. 11
+Begriff des Dienstchefs
+Im Rahmen des vorliegenden Gesetzes schliesst der Begriff des Dienstchefs
+denjenigen
+des
+Direktors
+einer
+Anstalt,
+die
+direkt
+einem
+Departementsvorsteher angegliedert ist, mit ein.
+Art. 12
+Ersatz im Fall des Ausstands
+Im Fall des Ausstands eines Departementsvorstehers oder eines Dienstchefs
+wird die in Ausstand getretene Person durch ihren Stellvertreter
+beziehungsweise ihren Adjunkten ersetzt.
+
+172.2
+-4-
+
+2. Kapitel:
+
+Anstellung und interne berufliche Mobilität
+
+Art. 13
+Angestelltenstatut
+1
+Als Angestellter gilt diejenige Person, die von der zuständigen
+Anstellungsbehörde in einem öffentlich-rechtlichen Arbeitsverhältnis auf
+unbestimmte oder bestimmte Zeit angestellt sowie monatlich, stundenweise
+oder gar nicht entschädigt wird.
+2
+Die Definition der Aufgliederungen (Lernende, Praktikanten, halbgeschützte
+Beschäftigte usw.) wird in der Verordnung geregelt.
+Art. 14
+Anstellungsbehörde
+1
+Der Staatsrat stellt das Personal an.
+2
+Er kann diese Kompetenz zur Anstellung auf dem Verordnungsweg an die
+Departementsvorsteher und an die Dienstchefs delegieren.
+Art. 15
+Art und Weise der Anstellung
+1
+Grundsätzlich erfolgt die Anstellung durch eine schriftliche Verfügung der
+zuständigen Behörde.
+2
+Der Staatsrat kann auf dem Verordnungsweg für bestimmte Situationen oder
+bestimmte
+Personalkategorien
+die
+Form
+des
+schriftlichen
+öffentlich-rechtlichen Vertrages vorsehen.
+3
+Das Gesetz und die Verordnung regeln die Anwendungsmodalitäten.
+Art. 16
+Förderung der beruflichen Mobilität
+1
+Der Staat Wallis fördert die berufliche Mobilität.
+2
+Die berufliche Mobilität wird insbesondere im Rahmen einer
+Personalplanung, von Reorganisationen, von internen Stellenausschreibungen,
+von individuellen Gesprächen, des jährlichen Beurteilungsgesprächs und der
+Weiterbildung gefördert.
+3
+Zur Prüfung der Wünsche und Möglichkeiten betreffend die berufliche
+Mobilität werden insbesondere die Leistungen, das Verhalten, die
+Kompetenzen und das Potential der Mitarbeiter berücksichtigt.
+Art. 17
+Stellenausschreibung und Stellenbeschreibung
+1
+Sämtliche Stellen werden extern ausgeschrieben, unter Vorbehalt von Absatz
+2.
+2
+Im Rahmen der beruflichen Mobilität können die Stellen intern
+ausgeschrieben werden.
+3
+Bevor eine vakante Stelle besetzt wird, muss die Anstellungsbehörde die
+Stellenbedarfsentwicklung und die damit verbundenen organisatorischen und
+persönlichen Massnahmen prüfen.
+4
+Die Anstellungsbehörde sorgt dafür, dass für jede ausgeschriebene Stelle und
+für jeden Angestellten eine Stellenbeschreibung erstellt wird (Profil,
+Pflichtenheft usw.). Diese ist mit den Aufgaben der Arbeitskollegen zu
+koordinieren und entspricht den jeweiligen operativen Leistungsaufträgen.
+
+172.2
+-5Wenn das Ergebnis einer externen Stellenausschreibung unzureichend ist,
+kann eine Funktion auf dem Berufungswege besetzt werden, sofern der
+Berufene die Ausschreibungsbedingungen erfüllt.
+6
+Der Staatsrat definiert und garantiert einen methodischen und
+standardisierten Stellenausschreibungsprozess.
+5
+
+Art. 18
+Anstellungsbedingungen und Rekrutierung
+1
+Jede anzustellende Person muss dem gesuchten Profil entsprechen.
+2
+Jede Anstellung im Rahmen der beruflichen Mobilität muss intern
+ausgeschrieben werden.
+3
+Verwandte oder Verschwägerte, bis und mit dem zweiten Grad, können
+grundsätzlich nicht in einer direkten oder indirekten Unterstellung innerhalb
+der gleichen Dienststelle arbeiten.
+4
+Der Staatsrat kann für bestimmte hoheitliche Funktionen die Schweizer
+Staatsbürgerschaft verlangen.
+5
+Der Staatsrat definiert und garantiert einen methodischen und objektiven
+Personalrekrutierungsprozess.
+Art. 19
+Probezeit
+1
+Der Angestellte ist einer Probezeit von drei Monaten unterworfen.
+2
+Bei Zweifeln über die Eignung, die Leistung oder das Verhalten des
+Angestellten kann die Anstellungsbehörde entscheiden, die Probezeit um
+maximal drei Monate zu verlängern.
+3
+Im Verlaufe dieser Zeit findet ein Beurteilungsgespräch statt.
+
+3. Kapitel:
+
+Dienstpflichten
+
 Art. 20
+Allgemeine Pflichten
+1
+Der Angestellte ist verpflichtet, Leistungen von Qualität zu erbringen. Er
+erfüllt seine Aufgaben im Bemühen um Wirksamkeit, berufliches
+Pflichtbewusstsein, Verschwiegenheit, Loyalität und Treue zu seinem
+Arbeitgeber. Er arbeitet in einer Gesinnung der gegenseitigen Unterstützung
+und der Zusammenarbeit.
+2
+Der Angestellte muss unter allen Umständen professionell und gemäss den
+Interessen des Staates und des öffentlichen Dienstes in Beachtung der
+geltenden Normen, Aufgaben, Zielsetzungen und Weisungen seiner
+Vorgesetzten handeln.
+3
+Die Beteiligung an einer Arbeitsniederlegung gilt als Verletzung der
+Dienstpflicht.
+Art. 21
+Amtsgeheimnis
+1
+Der Angestellte unterliegt dem Amtsgeheimnis für alle Informationen, die er
+in Ausübung seiner Funktion zur Kenntnis nimmt, sofern das Gesetz über die
+Information der Öffentlichkeit, den Datenschutz und die Archivierung vom 9.
+Oktober 2008 ihm nicht erlaubt, diese anderen weiterzugeben.
+
+172.2
+-6Das Amtsgeheimnis findet in denselben Grenzen ebenfalls Anwendung auf
+die Mitteilung von Dienstunterlagen im Original oder in Kopie an Dritte.
+3
+Die Verpflichtung, das Amtsgeheimnis zu wahren, bleibt nach Beendigung
+des Dienstverhältnisses bestehen.
+4
+Der Angestellte darf sich vor Gericht über Wahrnehmungen, die er in
+Ausübung seines Amtes feststellt, nur mit Ermächtigung des Staatsrates
+äussern. Diese Ermächtigung ist auch nach Auflösung des Dienstverhältnisses
+erforderlich.
+5
+Stellt der Angestellte eine möglicherweise strafbare Handlung fest, die von
+Amtes wegen verfolgt wird, erstattet er sofort der zuständigen
+Strafverfolgungsbehörde und dem Staatsrat Anzeige.
+2
+
+Art. 22
+Arbeitsdauer
+Der Staatsrat legt auf dem Verordnungsweg die wöchentliche Arbeitsdauer
+und Arbeitszeit fest, die der Angestellte einzuhalten hat.
+Art. 23
+Arbeitsformen
+Der Staatsrat kann verschiedene Arbeitsformen vorsehen, an die sich der
+Angestellte zu halten hat.
+Art. 24
+Zuwendungen Dritter
+Sämtliche Subventionen oder Beteiligungen an Besoldungen, die vom Bund
+oder von Dritten geleistet werden, fallen dem Staat zu. Dasselbe gilt für
+Vergütungen, die für besondere Arbeiten bezahlt werden sowie für alle vom
+Staat erhobenen Gebühren.
+Art. 25
+Geschenke oder andere Vorteile
+1
+Dem Angestellten ist es untersagt, für sich oder für Andere Geschenke oder
+sonstige Vorteile zu beanspruchen, anzunehmen oder sich versprechen zu
+lassen, wenn dies auf Grund seiner amtlichen Stellung geschieht.
+2
+Es ist ihm überdies untersagt, sich an Warenlieferungen, Submissionen und
+Werken, die den Staat oder seine Anstalten betreffen, mittelbar oder
+unmittelbar zu beteiligen.
+3
+Vorbehalten bleiben die Vorteile und die Leistungen im Zusammenhang mit
+der Zugehörigkeit zu einem Personalverband.
+Art. 26
+Nebenbeschäftigung
+1
+Unvereinbar mit der Angestelltentätigkeit in Vollzeit oder mit einem
+Beschäftigungsgrad von mindestens 75 Prozent sind:
+a) jede Ausübung eines Gewerbes und jeder Betrieb von Handelsgeschäften
+mit gewinnbringender Zielsetzung;
+b) die Mitgliedschaft in einem Verwaltungsrat oder die Leitung einer
+Erwerbsgesellschaft, es sei denn, der Angestellte handle im Auftrag des
+Staatsrates oder mit seiner Bewilligung im Auftrag eines Gemeinwesens.
+2
+Ergänzende Ausnahmen können zugelassen werden, wenn es sich um
+Unternehmungen mit Familiencharakter oder mit hauptsächlich allgemeinen
+Interessen handelt und die durch die Tätigkeit beanspruchte Zeit und das
+dadurch erzielte Einkommen in einem kleinen Rahmen bleiben.
+
+172.2
+-7Die Verordnung kann die Ausübung anderer Nebenbeschäftigungen der
+Genehmigung unterwerfen, wenn diese die gute Verrichtung von Aufgaben,
+welche an die Funktion gebunden sind, infrage stellen oder wenn die
+Nebenbeschäftigung an die Funktion gebunden ist.
+3
+
+Art. 27
+Öffentliches Amt
+1
+Jeder wahlfähige Angestellte kann sich für ein öffentliches Amt zur Wahl
+stellen.
+2
+Der Angestellte, der für ein öffentliches Amt kandidieren will, hat den
+Staatsrat darüber schriftlich zu benachrichtigen. Dieser nimmt davon
+Kenntnis, informiert den Angestellten über eine allfällige Unvereinbarkeit und
+macht ihn auf die daraus folgenden Konsequenzen aufmerksam.
+3
+Der gewählte Angestellte muss den Staatsrat von seiner Wahl und von seiner
+Annahme der Wahl unterrichten.
+4
+Der Staatsrat beschliesst die notwendigen Massnahmen aufgrund einer
+allfälligen tatsächlichen oder rechtlichen Unvereinbarkeit.
+5
+Der Staatsrat regelt auf dem Verordnungsweg den Sonderurlaub für die
+Angestellten, die ein öffentliches Amt bekleiden.
+Art. 28
+Ärztliche Untersuchung
+1
+Wenn die Anstellung für einen dauerhaften Zeitraum erfolgt, muss sich der
+Angestellte vor Dienstantritt einer ärztlichen Untersuchung unterziehen.
+2
+Der Vertrauensarzt bestimmt, ob der Gesundheitszustand des Kandidaten
+ihm erlaubt, die vorgesehene Tätigkeit auszuüben. Ist dies nicht der Fall, wird
+die Anstellung mit sofortiger Wirkung aus wichtigem Grund aufgelöst.
+3
+Vorbehalten bleiben die Bestimmungen über die berufliche Vorsorge.
+4
+Die mit dem Personalmanagement beauftragte zentrale Dienststelle oder die
+Anstellungsbehörde kann verlangen, dass der Angestellte sich während der
+Anstellungsdauer einer ärztlichen Untersuchung unterzieht, wenn ein triftiger
+Grund diese Massnahme rechtfertigt, dies unter Vorbehalt der Bestimmungen
+über den Schutz der Persönlichkeit.
+5
+Die Weigerung des Angestellten, sich anlässlich der Anstellung oder später
+dieser ärztlichen Untersuchung zu unterziehen, kann ein Grund für eine
+sofortige Auflösung der Anstellung darstellen.
+
+4. Kapitel:
+
+Folgen der Dienstpflichtverletzung
+
+Art. 29
+Grundsatz der disziplinarischen Verantwortung
+1
+Der Angestellte, der vorsätzlich oder fahrlässig seine Dienstpflicht verletzt,
+unterliegt der disziplinarischen Verantwortlichkeit.
+2
+Das Recht, Disziplinarstrafen auszusprechen, bleibt unabhängig von der
+Eröffnung eines Zivil- oder Strafverfahrens, das in Anbetracht derselben
+Tatsachen eingeleitet wurde, fortbestehen.
+Art. 30
+Disziplinarmassnahmen
+1
+Nachfolgende Disziplinarmassnahmen sind anwendbar:
+a) mündliche Verwarnung;
+
+172.2
+-8b) schriftlicher Verweis;
+c) Geldbusse bis zu 5'000 Franken;
+d) Herabsetzung der Besoldung bis zu einem Drittel für die Dauer von
+maximal einem Jahr;
+e) Versetzung in eine tiefer eingereihte Funktion mit entsprechender
+Besoldung;
+f) fristlose Entlassung ohne Entschädigung.
+2
+Die Disziplinarmassnahme wird nach der Schwere der Verletzung der
+Dienstpflichten und nach dem früheren Verhalten des Angestellten festgesetzt.
+3
+Wenn die Umstände es erfordern, können mehrere Disziplinarmassnahmen
+kumuliert werden.
+4
+Im Fall der Kündigung durch den betroffenen Angestellten kann die
+zuständige Behörde auf die Disziplinarmassnahme verzichten und die
+Kündigung annehmen, wenn diese Lösung unter den Gesamtumständen und
+den verschiedenen Interessen der Beteiligten als die angemessenste Lösung
+erscheint.
+Art. 31
+Zuständigkeit für das Verfügen von Disziplinarmassnahmen
+1
+Die Anstellungsbehörde im Sinne vom Artikel 14 ist für das Verfügen von
+Disziplinarmassnahmen zuständig.
+2
+Zudem können der Departementsvorsteher und der Dienstchef die
+Massnahmen der mündlichen Verwarnung, des schriftlichen Verweises und
+der Geldbusse bis zu 1'000 Franken aussprechen, auch wenn sie nicht
+Anstellungsbehörde sind.
+3
+Bei Aussprechung einer Geldbusse bis zu 1'000 Franken wird die
+Vormeinung der mit dem Personalmanagement beauftragten zentralen
+Dienststelle eingeholt.
+Art. 32
+Zuständigkeit für die Eröffnung des Disziplinarverfahrens
+1
+Der Entscheid zur Eröffnung eines Disziplinarverfahrens fällt grundsätzlich
+in die Zuständigkeit der Behörde, die für das Verfügen von
+Disziplinarmassnahmen zuständig ist.
+2
+Wenn die Eröffnung eines Disziplinarverfahrens von vorsorglichen
+Massnahmen im Sinne von Artikel 35 begleitet ist, liegen die Eröffnung und
+diese Massnahmen in der Zuständigkeit der Anstellungsbehörde.
+Art. 33
+Disziplinarkommission
+1
+Der Staatsrat ernennt eine Disziplinarkommission von drei bis fünf
+Mitgliedern, die beauftragt ist, die ihr vorgelegten Fälle zu prüfen und
+Anträge zu Handen der zuständigen Behörde auszuarbeiten.
+2
+Der Disziplinarkommission werden nur Verfehlungen unterbreitet, die
+Gegenstand von härteren Massnahmen sind als diejenigen der mündlichen
+Verwarnung, des schriftlichen Verweises oder der Geldbusse bis zu 1'000
+Franken.
+3
+Die Disziplinarkommission hat den Angestellten einzuvernehmen und alles
+zur Untersuchung Dienliche vorzukehren.
+
+172.2
+-9Die Verordnung präzisiert die Zusammensetzung, die Organisation und die
+Tätigkeit der Disziplinarkommission.
+4
+
+Art. 34
+Disziplinarverfahren
+1
+Die Eröffnung eines Disziplinarverfahrens muss dem betroffenen
+Angestellten unverzüglich schriftlich mitgeteilt werden.
+2
+Dem Angestellten werden die Elemente, die ihm vorgeworfen werden, zur
+Kenntnis gebracht. Der Angestellte hat das Recht, sich in ausreichender Weise
+zu äussern, alle Tatsachen seiner Verfehlungen geltend zu machen und
+Beweismittel einzubringen.
+3
+Der Angestellte kann sich von einem Berater verbeiständen lassen.
+4
+Der Disziplinarentscheid muss begründet und dem Angestellten schriftlich
+unter Angabe der Rechtsmittel zugestellt werden.
+Art. 35
+Vorsorgliche Massnahmen
+1
+Bei der Eröffnung eines Disziplinarverfahrens kann die Anstellungsbehörde
+vorsorgliche Massnahmen treffen wie insbesondere die vorübergehende
+Versetzung des Angestellten oder die provisorische Suspendierung des
+Dienstverhältnisses, mit voller, teilweiser oder ohne Besoldung.
+2
+Diese Massnahmen unterliegen einer Interessenabwägung und müssen dem
+überwiegenden öffentlichen Interesse dienen.
+3
+Der Angestellte muss vor der Fällung des Entscheids über die vorgesehenen
+Massnahmen informiert worden sein und die Gelegenheit gehabt haben, sich
+dazu zu äussern.
+Art. 36
+Rechtsweg
+1
+Der Entscheid zur Eröffnung eines Disziplinarverfahrens und derjenige über
+die vorsorglichen Massnahmen sind nur unter restriktiven Bedingungen,
+welche die Artikel 41 und 42 des Gesetzes über das Verwaltungsverfahren
+und die Verwaltungsrechtspflege vom 6. Oktober 1976 regeln, mittels
+Beschwerde anfechtbar.
+2
+Der Disziplinarmassnahmenentscheid, der vom Departementsvorsteher oder
+von einem Dienstchef gefällt wurde, kann innert 30 Tagen ab Eröffnung beim
+Staatsrat mittels Verwaltungsbeschwerde angefochten werden.
+3
+Der Disziplinarmassnahmenentscheid, der vom Staatsrat gefällt wurde, kann
+innert 30 Tagen ab Eröffnung bei der öffentlich-rechtlichen Abteilung des
+Kantonsgerichts mittels Verwaltungsgerichtsbeschwerde angefochten werden.
+4
+Die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die
+Verwaltungsrechtspflege sind anwendbar.
+Art. 37
 Verjährung
 1
-Das Recht auf Einleitung eines Disziplinarverfahrens verjährt innert Jahresfrist vom Tage an, wo der Staatsrat offiziell Kenntnis des Tatbestandes hat,
-der die Einreichung eines solchen Verfahrens rechtfertigen kann. In jedem
-Falle muss das Verfahren innert fünf Jahren nach Eintritt des Disziplinartatbestandes eingeleitet werden.
+Die disziplinarische Verantwortlichkeit des Angestellten verjährt, wenn
+innert Frist eines Jahres nach Bekanntwerden der Dienstpflichtverletzung kein
+Disziplinarverfahren eröffnet wurde, und in jedem Fall fünf Jahre nach der
+letzten Verletzung dieser Pflichten.
 2
-Im Falle eines hängigen Strafverfahrens beginnt die einjährige Verjährungsfrist mit dem rechtskräftigen Urteil des Strafrichters.
-Art. 21
+Während eines Beschwerdeverfahrens zum Disziplinarverfahren wird die
+Verjährung unterbrochen.
+
+172.2
+- 10 Art. 38
 Strafrechtliche Verantwortlichkeit
-Für die strafrechtliche Verantwortlichkeit des Beamten gelten die Bestimmungen der eidgenössischen Strafgesetzgebung und der kantonalen Strafprozessordnung.
-
-172.2
--6Art. 22
-Zivilrechtliche Verantwortlichkeit
-Für die zivilrechtlichen Ansprüche auf Schadenersatz findet das Gesetz über
-die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger
-Anwendung.
-
-5. Kapitel: Rechte des Beamten
-a) Besoldung
-Art. 231,5 Anspruch auf Besoldung
-1
-Der Beamte bat Anspruch auf eine Besoldung.
-2
-Das Gesetz bestimmt das Minimum und das Maximum der Grundbesoldung
-im Rahmen einer Besoldungstabelle und erlässt die Bestimmungen betreffend
-die personenbezogenen Lohnbestandteile sowie die Sozial-, Teuerungs- und
-andere Zulagen.
-
-b) Ferien
-Art. 24
-Anspruch auf Ferien
-Der Beamte hat alljährlich Anspruch auf bezahlte Ferien deren Dauer vom
-Grossen Rate festgelegt wird.
-
-c) Verschiedene Bestimmungen
-Art. 25
-Dienstliche Unterredung
-Der Beamte hat das Recht, bei seinem Vorgesetzten jederzeit um eine dienstliche Unterredung nachzusuchen.
-Art. 26
-Arbeitszeugnis
-1
-Der Beamte kann jederzeit ein Arbeitszeugnis verlangen, das sich über die
-Art und die Dauer des Arbeitsverhältnisses sowie über seine Leistungen und
-sein Verhalten ausspricht.
-2
-Auf besonderes Verlangen des Beamten hat sich das Zeugnis auf Angaben
-über die Art und die Dauer des Arbeitsverhältnisses zu beschränken.
-Art. 27
-Berufliche Aus- und Weiterbildung
-Der Staatsrat erlässt Vorschriften über die berufliche Aus- und Weiterbildung
-des Beamten.
-Art. 28
-Vereinsrecht
-Das Vereinsrecht des Beamten ist, unter Vorbehalt der öffentlichenrechtlichen Bestimmungen, gewährleistet.
-
-172.2
--7-
-
-6. Kapitel: Vorsorgeeinrichtungen
-Art. 293,6 Aufnahme in die Vorsorgekasse - Krankenkasse
-1
-Unter Vorbehalt der gesetzlichen Spezialbestimmungen ist der Beamte gegen
-die wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der PKWAL
-versichert.
-2
-Aufgehoben
-3
-Aufgehoben
-
-7. Kapitel: Umgestaltung und Beendigung des Dienstverhältnisses
-Art. 30
-Beförderung
-Als Beförderung gilt die Ernennung eines Beamten in eine Funktion, die eine
-höhere Besoldungsklasse zur Folge hat.
-Art. 31
-Versetzung im Amte
-1
-Der Staatsrat kann, mittels Voranzeige auf zwei Wochen, einen Beamten
-unter Wahrung seiner Vermögensrechte vorübergehend in eine andere, gleichartige oder weniger hoch klassierte Funktion versetzen, wenn es das Interesse
-der Verwaltung oder des Beamten erfordert. Im Falle einer endgültigen Versetzung ist dies dem Betroffenen dreissig Tage zuvor auf Ende eines Monats
-anzuzeigen.
-2
-Im Falle einer Versetzung hat der Beamte das Recht, innert der reglementarischen Kündigungsfrist seine Demission einzureichen.
-Art. 323,6 Rücktritt aus Alters- und Gesundheitsgründen
-1
-Das ordentliche Rücktrittsalter wird durch das Gesetz über die Vorsorgekasse für das Personal des Staates Wallis festgelegt. Vorbehalten bleibt die Festlegung des Höchstalters durch den Staatsrat.
-2
-Der Staatsrat kann das Dienstverhältnis eines Beamten bei bleibender Unfähigkeit zur Ausübung seiner Funktion auflösen. Vorbehalten bleiben die Bestimmungen der PKWAL.
-Art. 33
-Auflösung des definitiven Dienstverhältnisses
-1
-Der definitiv ernannte Beamte kann jederzeit unter Einhaltung einer Frist
-von sechs Monaten seine Kündigung einreichen. Der Staatsrat kann auf Gesuch des Beamten hin das Dienstverhältnis vor Ablauf dieser Frist auflösen.
-2
-Im Falle eines laufenden Disziplinarverfahrens kann weder die Ernennungsbehörde noch der Beamte das Dienstverhältnis künden.
-Art. 34
-
-Auflösung des Dienstverhältnisses auf Probe
-sowie des provisorischen Dienstverhältnisses
-1
-Die Auflösung eines Dienstverhältnisses auf Probe kann von beiden Seiten
-nur auf Ende eines Monats, durch Voranzeige auf zwei Wochen, erfolgen.
-
-172.2
--82
-
-Die Auflösung eines provisorischen Dienstverhältnisses ist von beiden Seiten auf Ende eines Monats zulässig, unter Einhaltung einer Voranzeigefrist
-von zwei Monaten.
-Art. 35
-Erneuerung des Dienstverhältnisses nach Ablauf der Amtsdauer
-1
-Ohne anderslautenden Entscheid der Ernennungsbehörde wird das Dienstverhältnis des Beamten bei Ablauf der Amtsdauer für die nächste Amtsperiode stillschweigend erneuert.
-Auflösung des Dienstverhältnisses nach Ablauf der Amtsdauer
-2
-Der Entscheid der Ernennungsbehörde, einen Beamten nicht wieder zu ernennen, ist diesem spätestens bis zum 30. Juni vor Ablauf der Amtsdauer zuzustellen.
-Art. 36
-Auflösung des Dienstverhältnisses aus wichtigen Gründen
-1
-Der Staatsrat kann ein Dienstverhältnis aus wichtigen Gründen jederzeit
-fristlos auflösen.
-2
-Es gelten hierbei die einschlägigen Bestimmungen des Obligationenrechtes.
-Art. 37
-Amtsübergabe
-1
-Der abtretende Beamte ist gegenüber seinem Vorgesetzten zur Amtsübergabe verpflichtet.
-2
-In wichtigen Fällen, oder sofern es von einer Seite verlangt wird, ist ein
-Übergabeprotokoll aufzunehmen. Weitere Sonderbestimmungen des Staatsrates bleiben vorbehalten.
-Art. 38
-Beschwerderecht
-Dem Beamten steht im Rahmen des Gesetzes über das Verwaltungsverfahren
-und die Verwaltungsrechtspflege das Beschwerderecht zu.
-
-8. Kapitel: Übergangs- und Schlussbestimmungen
+Für die strafrechtliche Verantwortlichkeit des Angestellten gelten die
+Bestimmungen der eidgenössischen Strafgesetzgebung (insbesondere des
+Strafgesetzbuchs) und der kantonalen Strafgesetzgebung.
 Art. 39
-Aufhebung bisherigen Rechts
-Mit dem Inkrafttreten dieses Gesetzes werden alle diesem widersprechenden
-kantonalen Bestimmungen aufgehoben insbesondere das Reglement vom 19.
-April 1968 betreffend das Dienstverhältnis der Beamten, Angestellten und
-Arbeiter des Staates Wallis, mit all seinen Änderungen und Ausführungsbestimmungen.
+Zivilrechtliche Verantwortlichkeit
+Die zivilrechtliche Verantwortlichkeit wird durch die Bestimmungen des
+kantonalen Gesetzes über die Verantwortlichkeit der öffentlichen
+Gemeinwesen und ihrer Amtsträger vom 10. Mai 1978 geregelt.
+
+5. Kapitel:
+
+Rechte des Angestellten
+
 Art. 40
-Sparheft
+Schutz der Persönlichkeit, der Gesundheit und der Personendaten
 1
-Bis zum Inkrafttreten des Bundesgesetzes über die berufliche Vorsorge hat
-der Beamte, der der Vorsorgekasse für das Personal des Staates Wallis nicht
-beitreten kann, Anspruch auf die Eröffnung eines Sparheftes, sofern er mindestens eine halbamtliche Tätigkeit während zehn Monaten pro Jahr ausübt.
-Vorbehalten bleiben die Bestimmungen der Vorsorgekasse über den fakultativen Beitritt.
+Der Staat schützt die Persönlichkeit seiner Angestellten.
 2
-Der Staatsrat erlässt die diesbezüglichen Ausführungsvorschriften.
+In diesem Rahmen:
+a) unternimmt er alle notwendigen Schritte, um Diskriminierungen zwischen
+den Mitarbeitern zu verhindern, insbesondere in Bezug auf Geschlecht,
+Rasse, Kultur, Herkunft, Religion und Lebensstil;
+b) er trifft die erforderlichen Massnahmen zur Verhütung von Berufsunfällen
+und Berufskrankheiten, für den Gesundheitsschutz sowie für den Schutz
+der Angestellten gegen Bedrohungen oder Angriffe im Zusammenhang
+mit der Ausübung ihrer Funktion;
+c) er trifft alle Massnahmen, die den Datenschutz gewährleisten;
+d) er stellt den Angestellten einen Rechtsschutz zur Verfügung;
+e) er
+bietet
+seinen
+Mitarbeitern
+Unterstützungs-,
+Hilfsund
+Beratungsleistungen an.
+3
+Der Angestellte, der Opfer eines widerrechtlichen Angriffs durch andere
+Staatsangestellte wurde, hat auf seinen Wunsch Parteistellung im
+Disziplinarverfahren gegen den Urheber des Angriffs.
+Art. 41
+Recht auf Konsultation und Information
+1
+Der Angestellte hat das Recht, zu Entwürfen von Gesetzesbestimmungen und
+allgemein verbindlichen Entscheiden, die das Personal betreffen, konsultiert
+und darüber informiert zu werden.
+2
+Der Angestellte wird über die Direktionen, die Anstalten und die
+Dienststellen sowie über die Personalverbände konsultiert und informiert.
+Art. 42
+Anspruch auf Besoldung und auf die jährliche Beurteilung
+1
+Der Angestellte hat Anspruch auf eine Besoldung, die den Anforderungen
+seiner Funktion, seinen Leistungen und seinem Verhalten entspricht.
+2
+Der Angestellte hat ebenfalls einen Anspruch auf ein jährliches
+Beurteilungsgespräch.
+3
+Das Gesetz und die Verordnung regeln die Anwendung dieser Grundsätze.
+Art. 43
+Ferienanspruch
+Der Angestellte hat Anspruch auf jährliche bezahlte Ferien, deren Dauer vom
+Staatsrat auf dem Verordnungsweg festgelegt wird.
 
 172.2
--9Art. 41
-Volksabstimmung
-Das vorliegende Gesetz ist von allgemeiner Tragweite und unterliegt der
-Volksabstimmung.
-Art. 42
-Inkrafttreten
-Der Staatsrat bestimmt das Inkrafttreten des vorliegenden Gesetzes.
-So angenommen in zweiter Lesung im Grossen Rat zu Sitten, den 11. Mai
-1983.
-Der Präsident des Grossen Rates: P.-A. Bornet
-Die Schriftführer: A. Burrin, P. Amherd
-Titel und Änderungen
-G betreffend das Dienstverhältnis der Beamten und Angestellten des Staates Wallis vom
-11. Mai 1983
+- 11 Art. 44
+Persönliche Entwicklung – berufliche Aus- und Weiterbildung
 1
-Änderung vom 20. Juni 1995: n.W.: Art. 9, 23
-Abs. 2.
+Der Staatsrat schafft die Voraussetzungen für eine nachhaltige persönliche
+und berufliche Entwicklung.
 2
-Änderung vom 15. Dezember 2004: n.W.:
-Art. 3
+Er reglementiert die berufliche Aus- und Weiterbildung sowie die
+Fortbildung und fördert die persönlichen, fachlichen, sozialen und
+führungsrelevanten Kompetenzen.
 3
-Änderung vom 12. Oktober 2006: n.W.:
-Art. 29, 32
-4
-Änderung vom 14. Februar 2008: n.W.: Art. 1,
+Er stellt die notwendigen Mittel zur Verfügung, um eine angemessene
+Personalentwicklung zu gewährleisten.
+Art. 45
+Vereinsrecht
+Das Vereinsrecht des Angestellten ist unter
+öffentlich-rechtlichen Bestimmungen gewährleistet.
+
+Vorbehalt
+
+der
+
+Art. 46
+Erfindungen und geistiges Eigentum
+1
+Der Staatsrat fördert Erfindungen und Vorschläge der Angestellten.
 2
+Die Bestimmungen des Obligationenrechts finden ergänzend zum kantonalen
+öffentlichen Recht Anwendung auf Erfindungen, die Angestellte während
+ihrer Arbeitsverrichtung machen.
+Art. 47
+Anerkennung der Diensttreue
+1
+Der Staat Wallis anerkennt die Treue seiner Angestellten durch materielle
+und/oder immaterielle Massnahmen.
+2
+Der Staatsrat legt auf dem Verordnungsweg die Kompetenzen und
+Modalitäten zur Gewährung der Anerkennung der Diensttreue fest.
+Art. 48
+Chancengleichheit
+Der Staat Wallis fördert die Chancengleichheit zwischen Frauen und Männern
+und unterstützt in diesem Sinne angemessene materielle und immaterielle
+Massnahmen.
+Art. 49
+Vereinbarkeit von Beruf und Familie
+1
+Der Staat Wallis unterstützt und fördert die Vereinbarkeit von Beruf und
+Familie durch angemessene materielle und immaterielle Massnahmen. Er
+informiert die Angestellten über die angebotenen Leistungen.
+2
+Die Massnahmen sind in den Gesetzen und in Anwendungs- und
+Ausführungsbestimmungen definiert und beinhalten insbesondere folgende
+Aspekte:
+a) die flexiblen Arbeitsbedingungen, -zeiten und -formen;
+b) der bezahlte und unbezahlte Urlaub;
+c) die erzieherischen Aufgaben bei der Festlegung der Besoldung;
+d) die Massnahmen zur beruflichen (Wieder-)Eingliederung;
+e) die Kinderbetreuungseinrichtungen und die finanzielle Beteiligung an den
+Kosten der Kinderbetreuung;
+f) die Unterstützung der Angestellten in Notfallsituationen ihrer Kinder;
+g) die Bedingungen und Modalitäten betreffend die berufliche Vorsorge.
+
+172.2
+- 12 Art. 50
+Wohnort
+1
+Die Angestellten sind grundsätzlich frei ihren Wohnort dort zu wählen, wo es
+ihnen beliebt.
+2
+Die Anstellungsbehörde kann von einem Angestellten die Wohnsitznahme an
+einem bestimmten Ort oder in einer bestimmten Region fordern, wenn die
+Bedürfnisse der Arbeitsverrichtung dies erfordern.
+Art. 51
+Berufliche Vorsorge
+Unter Vorbehalt der Spezialgesetzgebung ist der Angestellte gegen die
+wirtschaftlichen Folgen des Alters, der Invalidität und des Todes bei der
+PKWAL versichert.
+Art. 52
+Erwerbsausfallversicherung
+Für den Fall einer Arbeitsunfähigkeit kann der Staat Wallis eine
+Erwerbsausfallversicherung für sein Personal abschliessen.
+
+6. Kapitel:
+
+Änderung und Beendigung des Dienstverhältnisses
+
+Art. 53
+Beförderung
+Als Beförderung gilt die Ernennung eines Angestellten in eine höhere
+Funktion, die in einer höheren Besoldungsklasse eingestuft ist.
+Art. 54
+Versetzung
+1
+Im Rahmen einer internen oder externen Stellenausschreibung kann der
+Angestellte auf sein Begehren hin in eine andere Funktion versetzt werden.
+2
+Die Anstellungsbehörde kann einen Angestellten ohne Stellenausschreibung
+vorübergehend oder dauernd in eine andere Funktion versetzen, wenn die
+Aufgabenerfüllung
+oder
+der
+zweckmässige
+und
+wirtschaftliche
+Personaleinsatz es erfordert.
+3
+Unter den gleichen Voraussetzungen kann die Anstellungsbehörde den
+Arbeitsort des Angestellten ändern, sofern der neue Arbeitsort für die
+betroffene Person vernünftigerweise zumutbar ist.
+4
+Wenn die von der Anstellungsbehörde angeordnete provisorische Versetzung
+nicht auf ungenügende Leistung des Angestellten zurückzuführen ist, hat sie
+grundsätzlich keine Besoldungskürzung zur Folge.
 5
-Änderung vom 11. September 2008: n.W.: Art.
-23
+Wenn die von der Anstellungsbehörde angeordnete dauernde Versetzung
+nicht auf ungenügende Leistung zurückzuführen ist, wird die neue Besoldung
+in Anbetracht der gesamten Umstände und entscheidenden Kriterien
+festgelegt.
+Art. 55
+Beendigung des Dienstverhältnisses ohne Kündigung
+Die Dienstverhältnisse enden ohne Kündigung:
+a) beim Erreichen der vom Staatsrat festgelegten Altersgrenze;
+b) beim Tod des Angestellten;
+c) drei Monate nach dem Verschwinden des Angestellten in Todesgefahr
+oder bei Nachrichtenlosigkeit;
+
+172.2
+- 13 d) bei Ablauf eines zeitlich befristeten Vertrages unter Vorbehalt einer
+allfälligen Verlängerung.
+Art. 56
+Kündigung während der Probezeit
+Während der Probezeit kann die Anstellung von beiden Seiten nur auf Ende
+eines Monats mit einer Voranzeige von zwei Wochen gekündigt werden.
+Art. 57
+
+Ordentliche Kündigung einer unbefristeten Anstellung durch den
+Angestellten
+1
+Nach der Probezeit kann der Angestellte seine Kündigung unter Wahrung
+einer Frist von drei Monaten auf Ende eines Monats einreichen.
+2
+Unter Wahrung derselben Frist hat der Angestellte das Recht auf Rücktritt
+nach Erreichen des vorzeitigen Rücktrittsalters gemäss den Bestimmungen der
+PKWAL.
+3
+In gegenseitigem Einvernehmen zwischen Anstellungsbehörde und
+Angestelltem können die vorerwähnten Fristen verkürzt werden.
+Art. 58
+
+Ordentliche Kündigung einer unbefristeten Anstellung durch den
+Arbeitgeber
+1
+Nach der Probezeit kann die zuständige Behörde eine unbefristete Anstellung
+unter Wahrung einer Frist von drei Monaten auf Ende eines Monats und bei
+Vorliegen eines Kündigungsgrundes kündigen.
+2
+Ein solcher Kündigungsgrund besteht insbesondere in folgenden Fällen:
+a) wiederholte oder dauerhafte Mängel in der Leistung und/oder im
+Verhalten;
+b) mangelnde Eignung oder Fähigkeit, die mit der Funktion verbundenen
+Aufgaben zu erfüllen;
+c) Wegfall einer der Anstellungsbedingungen gemäss Gesetz oder
+Anstellungsverfügung.
+Art. 59
+
+Kündigung einer unbefristeten Anstellung durch den Arbeitgeber
+bei bleibender Arbeitsunfähigkeit
+1
+Bei bleibender Arbeitsunfähigkeit infolge Krankheit oder Unfall kündigt die
+zuständige Behörde die Anstellung auf das Datum, welches dem Erlöschen
+des Gehaltsanspruchs entspricht.
+2
+Vorbehalten bleibt gegebenenfalls die allfällige gänzliche oder teilweise
+Wiederanstellung bei gänzlicher oder teilweiser Wiedererlangung der
+Arbeitsfähigkeit, sofern eine dem Anforderungsprofil des Angestellten
+entsprechende Stelle frei ist.
+Art. 60
+Versetzung in den Ruhestand
+1
+Die Anstellungsbehörde kann eine gänzliche oder teilweise Versetzung in
+den Ruhestand vornehmen, wenn der Angestellte das ordentliche
+Rücktrittsalter im Sinne der Bestimmungen der PKWAL erreicht und den
+Anforderungen an die Funktion bezüglich Leistung, Verhalten oder Eignung
+nicht mehr vollumfänglich genügt.
+
+172.2
+- 14 Die Versetzung in den Ruhestand bei Erreichen des ordentlichen
+Rücktrittsalters kann auch bei Aufhebung oder Änderung der Funktion
+vorgenommen werden.
+2
+
+Art. 61
+Aufhebung und Änderung der Funktion
+1
+Wird eine Funktion aufgehoben oder erfolgt eine strukturelle Änderung, so
+dass der Angestellte sein Pflichtenheft nicht mehr erfüllen kann, wird er im
+Rahmen verfügbarer Stellen in eine Funktion versetzt, die seiner Ausbildung
+und seiner Eignung entspricht.
+2
+Wenn keine Stelle verfügbar ist, die der Ausbildung und Eignung des
+Angestellten entspricht, wird das Dienstverhältnis aufgehoben, unter
+Vorbehalt einer Versetzung in eine tieferrangige Funktion im Einverständnis
+mit dem Angestellten.
+3
+Die Kündigungsfrist beträgt sechs Monate auf Ende eines Monats.
+4
+Unter Vorbehalt des nachfolgenden Absatzes hat der Angestellte, dessen
+Dienstverhältnis aufgehoben wird, Anspruch auf eine Entschädigung, die
+aufgrund des Alters und der Anzahl Dienstjahre berechnet wird und deren
+Betrag höchstens einem Jahresgehalt entspricht.
+5
+Die Entschädigung ist nicht geschuldet, wenn der Angestellte das Angebot
+einer Stelle, deren Entlöhnung jener der aufgehobenen Stelle entspricht,
+ausgeschlagen hat, oder wenn der Staat dem Angestellten eine Stelle mit
+vergleichbaren Bedingungen wie bisher bei einem anderen öffentlichen oder
+privaten Arbeitgeber verschaffte.
 6
-Änderung vom 10. September 2009: n.W.: Art.
-29, 32
-a.: aufgehoben; n.: neu; n. W.: neuer Wortlaut
+Im Falle der Aufhebung mehrerer Stellen in derselben Organisationseinheit
+erstellt der Staatsrat nach Verhandlungen mit den anerkannten
+Personalverbänden einen Sozialplan mit angepassten finanziellen
+Begleitmassnahmen.
+Art. 62
+Fristlose Kündigung aus wichtigen Gründen
+1
+Aus wichtigen Gründen kann die zuständige Behörde die Anstellung
+jederzeit auflösen.
+2
+Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen
+Vorhandensein dem Arbeitgeber nach Treu und Glauben die Fortsetzung des
+Dienstverhältnisses nicht mehr zugemutet werden kann.
+3
+Das Verfahren zur Kündigung aus wichtigen Gründen kann anstelle des
+Disziplinarverfahrens angewandt werden.
+Art. 63
+Kündigung einer befristeten Anstellung
+Die befristete Anstellung kann vor ihrem Ablauf im gegenseitigen
+Einverständnis der Parteien und aus wichtigen Gründen gekündigt werden.
+Art. 64
+Zuständigkeit
+Die Anstellungsbehörde gilt als zuständige Behörde für die Kündigung.
+Art. 65
+Rechtsweg
+1
+Die von einem Departementsvorsteher oder einem Dienstchef erlassene
+Verfügung
+kann
+innert
+30
+Tagen
+ab
+Eröffnung
+mittels
 
-Publikation
+172.2
+- 15 Verwaltungsbeschwerde beim Staatsrat angefochten werden.
+2
+Der Entscheid des Staatsrates kann innert 30 Tagen ab Eröffnung mittels
+Verwaltungsgerichtsbeschwerde bei der öffentlich-rechtlichen Abteilung des
+Kantonsgerichts angefochten werden.
+3
+Die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die
+Verwaltungsrechtspflege sind anwendbar.
+Art. 66
+Folgen einer rechtlich unbegründeten Kündigung
+1
+Erweist sich eine Kündigung als rechtlich unbegründet, wird der Angestellte
+wieder in die Funktion eingegliedert, falls er selbst und die
+Anstellungsbehörde diese Wiedereingliederung akzeptieren.
+2
+Falls eine der Parteien die Wiedereingliederung verweigert, hat der
+Angestellte Anspruch auf eine Entschädigung, die aufgrund des Alters und der
+Anzahl Dienstjahre berechnet wird, und deren Betrag höchstens einem
+Jahresgehalt entspricht, falls der Arbeitgeber die Wiedereingliederung
+verweigert, und höchstens sechs Monatsgehältern, falls der Angestellte seine
+Wiedereingliederung verweigert.
+Art. 67
 
-In Kraft
+Änderung
+und
+Auflösung
+einer
+Anstellung
+durch
+öffentlich-rechtlichen Vertrag
+1
+Die Bestimmungen des vorliegenden Kapitels finden auf Dienstverhältnisse,
+die mittels schriftlichem öffentlich-rechtlichem Vertrag abgeschlossen
+wurden, analoge Anwendung, wobei präzisiert wird, dass die Haltung der
+Anstellungsbehörde in diesem Fall einer Willenserklärung und nicht einer
+Verfügung im Sinne des Gesetzes über das Verwaltungsverfahren und die
+Verwal-tungsrechtspflege gleichkommt.
+2
+Bei Streitigkeiten und wenn keine Einigung erfolgt, erlässt die zuständige
+Behörde eine Verfügung im Sinne des vorerwähnten Gesetzes, die gemäss den
+Bestimmungen des genannten Gesetzes anfechtbar ist.
 
-GS/VS 1984, 1
+7. Kapitel:
 
-1.8.1984
+Übergangs- und Schlussbestimmungen
 
-GS/VS 1995, 36
+Art. 68
+Bestehende Dienstverhältnisse
+Vor Inkrafttreten des vorliegenden Gesetzes bereits bestehende
+Dienstverhältnisse
+werden
+automatisch
+gemäss
+den
+neuen
+Gesetzesbestimmungen aufrechterhalten, ausser wenn sie aufgrund des alten
+Gesetzes durch eine Auflösung oder Nichterneuerung aufgehoben wurden.
+Art. 69
+Hängige Verfahren
+Hängige Verfahren bei Inkrafttreten des vorliegenden Gesetzes werden nach
+altem Recht behandelt. Auf diese Verfahren bleibt Artikel 66 in jedem Fall
+anwendbar.
+Art. 70
+Ausführungsbestimmungen
+Der Staatsrat erlässt auf dem Verordnungs- und Reglementsweg alle
+nützlichen Bestimmungen zur Anwendung und Ausführung des vorliegenden
+Gesetzes.
 
-1.1.1996
+172.2
+- 16 Art. 71
+Änderungen
+1. Das Gesetz betreffend die Besoldung der Beamten und Angestellten des
+Staates Wallis vom 12. November 1982 wird wie folgt abgeändert: (cf. die
+Änderungen im entsprechenden Gesetz)
+2. Das Gesetz über die Rechtspflege vom 11. Februar 2009 wird wie folgt
+abgeändert: (cf. die Änderungen im entsprechenden Gesetz)
+3. Das Gesetz über die Kantonspolizei vom 20. Januar 1953 wird wie folgt
+abgeändert: (cf. die Änderungen im entsprechenden Gesetz)
+4. Das Gesetz über die Geschäftsführung und den Finanzhaushalt des
+Kantons und deren Kontrolle vom 24. Juni 1980 wird wie folgt geändert:
+(cf. die Änderungen im entsprechenden Gesetz)
+5. Die Abänderungen anderer Gesetze werden im Anhang I, welcher
+integrierender Bestandteil des vorliegenden Gesetzes bildet, angegeben.
+6. Der Staatsrat wird beauftragt, die Abänderung der entsprechenden
+untergeordneten kantonalen Bestimmungen voranzutreiben.
+Art. 72
+Aufhebung
+Das vorliegende Gesetz hebt sämtliche widersprechenden kantonalen
+Bestimmungen und insbesondere das Gesetz betreffend das Dienstverhältnis
+der Beamten und Angestellten des Staates Wallis vom 11. Mai 1983 auf.
+Art. 73
+Referendum und Inkrafttreten
+1
+Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
+2
+Der Staatsrat legt das Datum des Inkrafttretens des vorliegenden Gesetzes
+fest.1
+So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 19.
+November 2010.
+Der Präsident des Grossen Rates: Jean-François Copt
+Der Chef des Parlamentsdienstes: Claude Bumann
 
-GS/VS 2005, 45
+1
 
-1.5.2005
+Powered by TCPDF (www.tcpdf.org)
 
-GS/VS 2007, 54
-
-1.1.2007
-
-GS/VS 2008, 36
-
-1.8.2008
-
-Abl. Nr. 39/2008
-
-1.1.2009
-
-Abl. Nr. 38/2009
-
-1.1.2010
+Inkrafttreten am 1.07.2011 gemäss Beschluss des Staatsrates vom 8.06.2011 (Abl. Nr. 48/2010; 27/2011)
