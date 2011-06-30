@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "250"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/16610/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/16611/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3844"
 format: "pdf"
 ---
@@ -111,7 +111,7 @@ SR 312.0
 SR 312.0
 SR 312.0
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 250
 
@@ -213,7 +213,7 @@ hiervor beantragt.
 2
 3
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 250
 
@@ -246,20 +246,23 @@ Zuständigkeitslimiten, findet keine Überweisung an die Dreierkammer respektive
 das Präsidium statt.
 3
 Verbindungsstrafen und zusätzliche Übertretungsstrafen verändern die Zuständigkeiten nicht.
-4
-Das Zwangsmassnahmengericht nimmt die Aufgaben gemäss Artikel 18 StPO 1
-wahr.
+4 1
+Das Zwangsmassnahmengericht nimmt folgende Aufgaben wahr:
+a. Aufgaben gemäss Artikel 18 StPO 2 ;
+b. weitere durch Gesetz übertragene Aufgaben.
 § 15
 Berufungsgericht, Beschwerdeinstanz
 Als Berufungsgericht beurteilt
 a. die Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, Übertretungen
 sowie Verbrechen und Vergehen, für welche eine Massnahme nach den
-Artikel 59-63 des Schweizerischen Strafgesetzbuchs (StGB)2 , eine Freiheitsstrafe von bis zu drei Jahren, eine Geldstrafe, gemeinnützige Arbeit, eine
+Artikel 59-63 des Schweizerischen Strafgesetzbuchs (StGB)3 , eine Freiheitsstrafe von bis zu drei Jahren, eine Geldstrafe, gemeinnützige Arbeit, eine
 Busse oder, bei gleichzeitig zu widerrufenden bedingten Sanktionen, ein
 Freiheitsentzug bis zu drei Jahren, eine Geldstrafe, gemeinnützige Arbeit
 oder eine Busse beantragt wird;
 b. die Fünferkammer des Kantonsgerichts, Abteilung Strafrecht, alle anderen
 Verbrechen und Vergehen.
+
+1
 
 § 17
 Zuständigkeit
@@ -272,9 +275,6 @@ richtet sich die Zuständigkeit für die Vollstreckbarerklärung nach den Bestim
 § 18
 Verfahren
 Das Verfahren auf Vollstreckbarerklärung wird in der Regel schriftlich durchgeführt.
-
-1
-
 § 19
 Rechtsmittel
 1
@@ -286,15 +286,13 @@ Benutzung einer Anstalt durch das Ausland
 Zuständige Behörde für die Bewilligung der Benutzung einer vom Kanton BaselLandschaft geführten Anstalt durch das Ausland gemäss Artikel 99 des Bundesgesetzes über internationale Rechtshilfe in Strafsachen (IRSG)2 ist die Sicherheitsdirektion.
 
 2
-Die Funktion der Beschwerdeinstanz übt die Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, aus.
 
+Die Funktion der Beschwerdeinstanz übt die Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, aus.
 E.
 D.
-
-Rechtshilfe
-
 I.
 
+Rechtshilfe
 Nationale Rechtshilfe
 
 § 16
@@ -303,11 +301,13 @@ Unter Vorbehalt des Gegenrechts wird Rechtshilfe auch für Straftaten des kanton
 
 1
 2
+3
 
+Fassung vom 3. März 2011 (GS 37.528), in Kraft seit 1. Juli 2011.
 SR 312.0
 SR 311.0
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 Besondere Bestimmungen
 
@@ -394,7 +394,7 @@ Die Verfahrensleitung kann Einschränkungen in der Betreuung anordnen, wenn
 SR 312.0
 SR 312.0
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 8
 
@@ -508,7 +508,7 @@ Schutzinteresse gemäss dieser Bestimmung die rechtlich geschützten Interessen 
 SR 312.0
 SR 311.0
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 10
 
@@ -642,7 +642,7 @@ Das Gesetz vom 6. Juni 198313 über die Organisation des Regierungsrats und
 12 GS 37.95
 13 GS 28.436, SGS 140
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 1 GS 37.96
 2 GS 28.448, SGS 140.1
@@ -723,7 +723,7 @@ Das Gesetz vom 21. April 2005 13 über den Vollzug von Strafen und Massnahmen
 13 GS 35.1092, SGS 261
 14 GS 37.105
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 24. Verordnung betreffend die kantonale Zuständigkeitsordnung zum Eidg.
 Luftfahrtsgesetz
@@ -803,27 +803,20 @@ b. Das Dekret vom 29. März 1982 14 über internationale Rechtshilfe in Strafsac
 13 GS 33.825, SGS 251
 14 GS 28.73, SGS 261.1
 
-86 - 1.1.2011
+87 - 1.9.2011
 
 1
 
 Vom Regierungsrat am 18. Mai 2010 auf den 1. Januar 2011 in Kraft gesetzt.
 
-17
-
-250
-
-Vademekum
-
 18
+Vademekum
+Erlasstitel:
+
+Einführungsgesetz
+zur Schweizerischen Strafprozessordnung (EG StPO)
 
 250
-
-18.10.2007
-
-36.516
-
-01.02.2008
 
 16.11.2006
 
@@ -833,11 +826,6 @@ Vademekum
 
 LRV 2005-052
 
-Erlasstitel:
-
-Einführungsgesetz
-zur Schweizerischen Strafprozessordnung (EG StPO)
-
 02.11.2006
 
 36.7
@@ -845,10 +833,6 @@ zur Schweizerischen Strafprozessordnung (EG StPO)
 01.01.2007
 
 LRV 2006-163
-
-SGS-Nr.
-
-250
 
 23.06.2005
 
@@ -858,9 +842,9 @@ SGS-Nr.
 
 LRV 2005-076
 
-GS-Nr.
+SGS-Nr.
 
-37.85
+250
 
 21.04.2005
 
@@ -870,7 +854,9 @@ GS-Nr.
 
 LRV 2004-235
 
-Erlassdatum 12. März 2009 (LRV 2008-148)
+GS-Nr.
+
+37.85
 
 22.05.2003
 
@@ -880,8 +866,6 @@ Erlassdatum 12. März 2009 (LRV 2008-148)
 
 LRV 2002-294
 
-In Kraft seit
-
 22.02.2001
 
 34.197
@@ -889,6 +873,9 @@ In Kraft seit
 01.04.2002
 
 LRV 2000-090
+
+Erlassdatum 12. März 2009 (LRV 2008-148)
+In Kraft seit
 
 1. Januar 2011
 
@@ -905,6 +892,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+03.03.2011
+
+37.528
+
+01.07.2011
+
+wg. VICLAS-Konkordat
 
 Mit diesem Gesetz aufgehoben wurde:
 Erlass
@@ -942,4 +937,8 @@ Bemerkungen
 
 mit EG StPO; Erlass aufgehoben
 
-86 - 1.1.2011
+18.10.2007
+
+36.516
+
+01.02.2008
