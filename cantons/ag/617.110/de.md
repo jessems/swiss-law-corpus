@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "617.110"
 title: "Dekret über den Finanzhaushalt der Gemeinden und der Gemeindeverbände"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/2588/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/2589/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/850"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über den Finanzhaushalt der Gemeinden und der
 Gemeindeverbände (Finanzdekret)
-Vom 17. März 1981 (Stand 1. Januar 2009)
+Vom 17. März 1981 (Stand 1. Juli 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 85 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz)
@@ -63,7 +63,7 @@ Rechnungsverkehr ausreichend begründen.
 2
 Quittungen und Bescheinigungen jeder Art über den Geldverkehr sind
 chronologisch aufzubewahren. Die Rechnungsbelege sind systematisch nach
-Kontenplan oder chronologisch abzulegen. 3)
+Kontenplan oder chronologisch abzulegen. 1)
 1
 
 § 5
@@ -103,14 +103,11 @@ verzinsen.
 1)
 2)
 
-3)
-
 2
 
 Fassung gemäss Dekret vom 20. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008 S. 183).
 Konferenz der Kantonalen Finanzdirektoren; Handbuch des Rechnungswesens der
 öffentlichen Haushalte, Ausgabe 1981
-Fassung gemäss Dekret vom 20. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008 S. 183).
 
 617.110
 § 9
@@ -273,16 +270,14 @@ jährlich.
 Voranschlag
 1
 Der Voranschlag ist so aufzustellen, dass der Aufwand inklusive Passivzinsen und
-Abschreibungen durch den Ertrag gedeckt ist. 2)
+Abschreibungen durch den Ertrag gedeckt ist. 1)
 2
 Der Voranschlag enthält zum Vergleich die Zahlen des vorangehenden Budgets
 und der letzten abgeschlossenen Rechnung. Grössere Abweichungen sind zu
 begründen.
 
 1)
-2)
 
-Fassung gemäss Dekret vom 20. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008 S. 183).
 Fassung gemäss Dekret vom 20. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008 S. 183).
 
 5
@@ -301,7 +296,7 @@ Steuerfuss genehmigt.
 Im Falle der Nichtgenehmigung des Voranschlages bis zum 31. Dezember vor dem
 Budgetjahr ist der Gemeinderat ermächtigt, die für die Verwaltungstätigkeit
 unerlässlichen Ausgaben zu beschliessen.
-§ 21 2) Rechnung
+§ 21 1) Rechnung
 Zur Rechnungsführung und Rechnungsablage gehören die Verwaltungs-rechnung
 und die Bestandesrechnung mit Bilanz. Dem Rechnungsabschluss sind das
 Liegenschafts- und das Mobilienverzeichnis sowie der Anhang zur Bilanz
@@ -320,7 +315,7 @@ Bericht über das Ergebnis ihrer Feststellungen. Sie bereinigt vorgängig Fragen
 formeller und materieller Art mit der Verwaltung und dem Gemeinderat.
 1
 
-§ 22 3) Statistik
+§ 22 1) Statistik
 Die Finanzverwaltung übermittelt jährlich bis zu einem vom Regierungsrat
 festgelegten Termin dem zuständigen Departement die Budget- und Rechnungsdaten
 gemäss dessen Vorgaben in elektronischer Form.
@@ -335,25 +330,21 @@ gerechnet mindestens zehn Jahre lang aufzubewahren.
 2
 Rechnungsbelege und Belegbände dürfen frühestens nach zwanzig Jahren
 vernichtet werden.
+3
+Die Verwaltungs- und Bestandesrechnungen sind auf unbestimmte Zeit im
+Gemeindearchiv aufzubewahren.
 1
 
 1)
-2)
-3)
 
 6
 
 Fassung gemäss Dekret vom 20. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008 S. 183).
-Fassung gemäss Dekret vom 20. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008 S. 183).
-Fassung gemäss Dekret vom 20. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008 S. 183).
 
 617.110
-3
-
-Die Verwaltungs- und Bestandesrechnungen sind auf unbestimmte Zeit im
-Gemeindearchiv aufzubewahren.
 4
-... 1)
+
+… 1)
 
 5. Organe und weitere Zuständigkeiten
 § 24
@@ -379,45 +370,37 @@ notwendigen Weisungen.
 § 26
 Gemeinderat
 Der Gemeinderat trägt die Verantwortung für das gesamte Rechnungswesen seiner
-Gemeinde. 3)
+Gemeinde. 2)
 2
 Er ist namentlich zuständig für
 a)
 die Anlage von Geldern;
 b)
 die Vermietung und Verpachtung von Gemeindeeigentum;
-c) 4) die Regelung der internen Kontrolle und Unterschriftenberechtigungen;
-d) 5) die Organisation der Finanzverwaltung, die Durchführung von
+c) 2) die Regelung der internen Kontrolle und Unterschriftenberechtigungen;
+d) 2) die Organisation der Finanzverwaltung, die Durchführung von
 Übergaben an Nachfolgerinnen und Nachfolger mit Meldung an das
 zuständige Departement;
-e) 6) den Abschluss der für Behörden, Mitarbeitende und Gemeinde erforderlichen
+e) 2) den Abschluss der für Behörden, Mitarbeitende und Gemeinde erforderlichen
 Versicherungen;
+f)
+die Aufbewahrung und Archivierung der Voranschläge, Rechnungen, Belege,
+Bücher und andern Unterlagen des Haushaltes.
 1
 
 1)
 2)
-3)
-4)
-5)
-6)
 
 Aufgehoben durch Dekret vom 20. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008 S. 183).
-Fassung gemäss Dekret vom 20. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008 S. 183).
-Fassung gemäss Dekret vom 20. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008 S. 183).
-Fassung gemäss Dekret vom 20. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008 S. 183).
-Fassung gemäss Dekret vom 20. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008 S. 183).
 Fassung gemäss Dekret vom 20. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008 S. 183).
 
 7
 
 617.110
-f)
-
-die Aufbewahrung und Archivierung der Voranschläge, Rechnungen, Belege,
-Bücher und andern Unterlagen des Haushaltes.
 3
-Gemeinderat und Finanzverwalterin oder Finanzverwalter bestätigen gemeinsam
-mit dem Jahresabschluss der Rechnung gegenüber der Finanzkommission, dass 1)
+
+Gemeinderat und Leiterin oder Leiter Finanzen bestätigen gemeinsam mit dem
+Jahresabschluss der Rechnung gegenüber der Finanzkommission, dass 1)
 a)
 alle buchungspflichtigen Geschäftsfälle in der vorliegenden Jahresrechnung
 erfasst sind;
@@ -432,8 +415,7 @@ alle zum Verständnis des Jahresergebnisses nötigen Informationen in den
 Erläuterungen zur Rechnung enthalten sind.
 § 27
 Finanzkommission
-Die Finanzkommission prüft mindestens jährlich einmal, ob die Wertschriften und
-Forderungsurkunden vorhanden, vorschriftsgemäss angelegt und aufbewahrt sind.
+… 2)
 2
 Der Gemeinderat kann die Durchführung unangemeldeter Revisionen bei jenen
 Personen, die Geld verwalten, der Finanzkommission übertragen.
@@ -441,21 +423,22 @@ Personen, die Geld verwalten, der Finanzkommission übertragen.
 Bei der Übergabe einer Verwaltung an einen neuen Amtsinhaber können
 Mitglieder der Finanzkommission beigezogen werden.
 4
-Vorbehalten bleibt die Delegation anderer Aufgaben an die Finanzkommission im
-Sinne von § 96 Abs. 2 des Gemeindegesetzes.
+… 2)
 1
 
 § 28
-Finanzverwalter
-Der Finanzverwalter ist für den richtigen und rechtzeitigen Vollzug der Ausgaben
-und Einnahmen, für die vorschriftsgemässe Führung des Finanzhaushaltes in allen
-Teilen, für die sichere Verwahrung der Gelder sowie für die rechtzeitige Ablage der
-Rechnungen, Kontrollen und Statistiken verantwortlich. Er ist der Gemeinde
-gegenüber für allen aus der Nichtbeachtung der ihm obliegenden Pflichten
-entstehenden Schaden haftbar.
+Leiterin/Leiter Finanzen 1)
+Die Leiterin oder der Leiter Finanzen ist für den richtigen und rechtzeitigen
+Vollzug der Ausgaben und Einnahmen, für die vorschriftsgemässe Führung des
+Finanzhaushaltes in allen Teilen, für die sichere Verwahrung der Gelder sowie für
+die rechtzeitige Ablage der Rechnungen, Kontrollen und Statistiken verantwortlich.
+Sie beziehungsweise er ist der Gemeinde gegenüber für allen aus der
+Nichtbeachtung der ihr beziehungsweise ihm obliegenden Pflichten entstehenden
+Schaden haftbar. 1)
 2
-Die Obliegenheiten des Finanzverwalters gelten auch für die Rechnungsführer von
-andern öffentlich-rechtlichen Körperschaften.
+Die Obliegenheiten der Leiterin oder des Leiters Finanzen gelten auch für die
+Rechnungsführerinnen und Rechnungsführer von andern öffentlich-rechtlichen
+Körperschaften. 1)
 1
 
 6. Spezielle Bestimmungen für Gemeindeverbände
@@ -465,11 +448,14 @@ Mittelbeschaffung für Investitionen
 Gemeindeverbände, die zur Erfüllung ihrer Aufgaben Werkanlagen, Einrichtungen
 oder andere Investitionen errichten müssen, regeln in den Satzungen die
 Beschaffung der dafür notwendigen finanziellen Mittel.
+
 1)
+2)
 
 8
 
-Eingefügt durch Dekret vom 20. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008 S. 183).
+Fassung vom 21. September 2010, in Kraft seit 1. Juli 2011 (AGS 2011/3-13)
+Aufgehoben am 21. September 2010, in Kraft seit 1. Juli 2011 (AGS 2011/3-12)
 
 617.110
 2
