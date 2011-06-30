@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/861"
 title: "Ordinanza del 7 dicembre 2007 relativa alla legge federale sui privilegi, le immunità e le facilitazioni, nonché sugli aiuti finanziari accordati dalla Svizzera quale Stato ospite (Ordinanza sullo Stato ospite, OSOsp)"
 short: "OSOsp"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/861/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-861-20080101-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/861/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-861-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ relativa alla legge federale sui privilegi, le immunità
 e le facilitazioni, nonché sugli aiuti finanziari accordati
 dalla Svizzera quale Stato ospite*
 (Ordinanza sullo Stato ospite, OSOsp)
-del 7 dicembre 2007 (Stato 1° gennaio 2008)
+del 7 dicembre 2007 (Stato 1° luglio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 33 della legge del 22 giugno 20071 sullo Stato ospite (LSO),
-decreta:
+ordina:
 
 Capitolo 1: Oggetto e definizioni
 Art. 1
@@ -51,13 +51,30 @@ sostegno.
 
 2 Le condizioni di entrata sul territorio svizzero, di soggiorno e di lavoro dei dome-
 
-stici privati sono disciplinate in un’ordinanza separata.
+stici privati sono disciplinate nell’ordinanza del 6 giugno 20112 sui domestici privati.3
 Art. 2
 
 Definizione di missione permanente o altra rappresentanza presso
 organizzazioni intergovernative
 
 Per missione permanente o altra rappresentanza presso organizzazioni intergovernative si intendono segnatamente:
+RU 2007 6657
+*
+I termini che designano le persone s’applicano parimenti alle donne ed agli uomini.
+1
+RS 192.12
+2
+RS 192.126
+3
+Nuovo testo giusta l’all. all’O del 6 giu. 2011 sulle condizioni di entrata, di soggiorno e di
+lavoro dei domestici privati delle persone beneficiarie di privilegi, immunità e facilitazioni, in vigore dal 1° lug. 2011 (RU 2011 2425).
+
+1
+
+192.121
+
+Organizzazioni internazionali
+
 a.
 
 le missioni permanenti presso l’Ufficio delle Nazioni Unite o di altre organizzazioni intergovernative, comprese le missioni permanenti presso
@@ -66,18 +83,6 @@ l’Organizzazione mondiale del commercio
 b.
 
 le rappresentanze permanenti presso la Conferenza sul disarmo;
-
-RU 2007 6657
-*
-I termini che designano le persone s’applicano parimenti alle donne ed agli uomini.
-1
-RS 192.12
-
-1
-
-192.121
-
-Organizzazioni internazionali
 
 c.
 
@@ -91,7 +96,7 @@ Art. 3
 
 Definizione di missione speciale
 
-Per missione speciale ai sensi della Convenzione dell’8 dicembre 19692 sulle missioni speciali si intendono:
+Per missione speciale ai sensi della Convenzione dell’8 dicembre 19694 sulle missioni speciali si intendono:
 a.
 
 le missioni temporanee composte di rappresentanti di uno Stato inviate presso la Svizzera conformemente all’articolo 2 della Convenzione sulle missioni speciali;
@@ -116,18 +121,18 @@ Art. 5
 Definizione di membri del personale locale
 
 Per membri del personale locale si intendono le persone assunte da uno Stato per
-svolgere funzioni ufficiali ai sensi della Convenzione di Vienna del 18 aprile 19613,
-sulle relazioni diplomatiche, della Convenzione di Vienna del 24 aprile 19634 sulle
-relazioni consolari o della Convenzione dell’8 dicembre 19695 sulle missioni speciali, ma che non fanno parte del personale trasferibile dello Stato accreditante o dello
+svolgere funzioni ufficiali ai sensi della Convenzione di Vienna del 18 aprile 19615,
+sulle relazioni diplomatiche, della Convenzione di Vienna del 24 aprile 19636 sulle
+relazioni consolari o della Convenzione dell’8 dicembre 19697 sulle missioni speciali, ma che non fanno parte del personale trasferibile dello Stato accreditante o dello
 Stato d’invio. Tali persone possono essere cittadini dello Stato accreditante o dello
 Stato d’invio oppure cittadini di un altro Stato. Svolgono generalmente le funzioni
 attribuite al personale di servizio ai sensi delle suddette Convenzioni, ma possono
 anche essere incaricate di svolgere altre funzioni previste delle suddette Convenzioni.
 
-2
-3
 4
 5
+6
+7
 
 2
 
@@ -198,23 +203,23 @@ i tribunali arbitrali.
 
 missioni diplomatiche e alle missioni permanenti o altre rappresentanze
 presso organizzazioni intergovernative si applica in particolare la Convenzione di
-Vienna del 18 aprile 19616 sulle relazioni diplomatiche.
+Vienna del 18 aprile 19618 sulle relazioni diplomatiche.
 
 3 Ai posti consolari si applica in particolare la Convenzione di Vienna del 24 aprile
 
-19637 sulle relazioni consolari.
+19639 sulle relazioni consolari.
 4 Alle missioni speciali si applica in particolare la Convenzione dell’8 dicembre
 
-19698 sulle missioni speciali.
+196910 sulle missioni speciali.
 5 I privilegi, le immunità e le facilitazioni sono accordati alle commissioni indipen-
 
 denti per la durata di attività prevista della commissione. La decisione di conferimento dei privilegi, delle immunità e delle facilitazioni può essere prorogata per una
 durata limitata se le circostanze lo giustificano, segnatamente se il mandato della
 commissione indipendente è prorogato o se essa necessita di un periodo supplementare per redigere e pubblicare il suo rapporto.
 
-6
-7
 8
+9
+10
 
 RS 0.191.01
 RS 0.191.02
@@ -419,8 +424,8 @@ l’esenzione dalle imposte dirette sugli stipendi, le rimunerazioni e le indenn
 
 b.
 
-l’esenzione dalle imposte sulle prestazioni in capitale dovute loro per qualsiasi motivo da una cassa pensioni o da un’istituzione di previdenza sociale,
-al momento del loro versamento; per contro non beneficiano dell’esenzione i
+l’esenzione dalle imposte sulle prestazioni in capitale dovute loro per qualsiasi motivo da una cassa pensioni o da un’istituzione di previdenza sociale, al
+momento del loro versamento; per contro non beneficiano dell’esenzione i
 redditi di capitali versati, il patrimonio costituito da tali capitali, nonché le
 rendite e le pensioni che l’organizzazione internazionale quasi intergovernativa paga agli ex-membri del suo personale;
 
@@ -469,9 +474,11 @@ per la durata delle loro funzioni ufficiali.
 
 il titolare principale prendono fine nello stesso momento di quelli accordati a
 quest’ultimo, fatte salve le disposizioni contrarie della presente ordinanza (cap. 3).
-3 I privilegi, le immunità e le facilitazioni accordate ai domestici privati prendono
-fine un mese dopo che i rapporti di servizio sono cessati, anche nel caso in cui
-sussista una controversia di lavoro con il loro ex datore di lavoro.
+3 I privilegi, le immunità e le facilitazioni accordati ai domestici privati prendono
+
+fine alla scadenza del periodo durante il quale questi ultimi possono cercare un altro
+datore di lavoro ai sensi dell’articolo 13 dell’ordinanza del 6 giugno 201111 sui
+domestici privati.12
 4 Il DFAE decide caso per caso se occorre accordare una proroga per una durata
 
 limitata alla fine delle funzione ufficiale conformemente agli usi internazionali
@@ -505,6 +512,20 @@ di carte di legittimazione.
 soggiorno di diritto ordinario conformemente alla legislazione vigente alle persone
 chiamate in veste ufficiale che beneficiano soltanto di esenzioni fiscali e alle persone
 autorizzate ad accompagnarle.
+
+11
+12
+
+RS 192.126
+Nuovo testo giusta l’all. all’O del 6 giu. 2011 sulle condizioni di entrata, di soggiorno e di
+lavoro dei domestici privati delle persone beneficiarie di privilegi, immunità e facilitazioni, in vigore dal 1° lug. 2011 (RU 2011 2425).
+
+7
+
+192.121
+
+Organizzazioni internazionali
+
 3 La carta di legittimazione del DFAE serve da carta di soggiorno in Svizzera, attesta
 
 i privilegi e le immunità di cui beneficia il suo titolare ed esenta quest’ultimo
@@ -513,12 +534,7 @@ dall’obbligo del visto per la durata delle sue funzioni.
 
 dall’obbligo di annunciarsi alle autorità cantonali competenti in materia di controllo
 degli abitanti. Esse possono nondimeno annunciarsi volontariamente.
-7
-
-192.121
 Art. 18
-
-Organizzazioni internazionali
 
 Condizioni di lavoro
 
@@ -534,8 +550,9 @@ del diritto estero è possibile solo nei limiti definiti dal diritto svizzero.
 3 I membri del personale locale delle missioni diplomatiche, dei posti consolari,
 
 delle missioni permanenti o altre rappresentanze presso organizzazioni intergovernative e i membri delle missioni speciali sottostanno al diritto del lavoro svizzero
-indipendentemente dalla loro cittadinanza e dal luogo del loro reclutamento La
-scelta del diritto estero è possibile solo nei limiti definiti dal diritto svizzero.
+indipendentemente dal luogo del loro reclutamento. La scelta del diritto applicabile
+in favore del diritto estero è possibile nei limiti definiti dal diritto svizzero. In particolare, quando un membro del personale locale ha la cittadinanza dello Stato accreditante o dello Stato d’invio ed è stato reclutato in tale Stato, i rapporti di lavoro
+possono sottostare al diritto di tale Stato.13
 Art. 19
 
 Previdenza sociale
@@ -555,6 +572,11 @@ Persone autorizzate ad accompagnare
 persone seguenti sono autorizzate ad accompagnare il titolare principale e
 godono degli stessi privilegi, immunità e facilitazioni del titolare principale che
 accompagnano, se vivono in comunione domestica con lo stesso:
+
+13
+
+8
+
 a.
 
 il coniuge del titolare principale;
@@ -562,9 +584,16 @@ il coniuge del titolare principale;
 b.
 
 il partner dello stesso sesso del titolare principale, in caso di unione domestica registrata, se l’unione domestica è conforme a una legislazione estera
+
+Nuovo testo giusta l’all. all’O del 6 giu. 2011 sulle condizioni di entrata, di soggiorno e di
+lavoro dei domestici privati delle persone beneficiarie di privilegi, immunità e facilitazioni, in vigore dal 1° lug. 2011 (RU 2011 2425).
+
+Ordinanza sullo Stato ospite
+
+192.121
+
 equivalente o il partner è considerato partner ufficiale o persona a carico dal
 beneficiario istituzionale interessato;
-
 c.
 
 il concubino del titolare principale (persone non coniugate, ai sensi del diritto svizzero, di sesso opposto), se il concubino è considerato partner ufficiale
@@ -585,12 +614,6 @@ del partner o del concubino.
 accompagnare il titolare principale se vivono in comunione domestica con lui; esse
 beneficiano di una carta di legittimazione, ma non godono di privilegi, immunità o
 facilitazioni:
-8
-
-Ordinanza sullo Stato ospite
-
-192.121
-
 a.
 
 il partner dello stesso sesso del titolare principale, se il partner non è riconosciuto quale partner ufficiale o persona a carico dal beneficiario istituzionale,
@@ -630,9 +653,21 @@ eccezionale, se non possono essere affidate a terzi nel loro Stato d’origine
 
 3 I domestici privati possono essere autorizzati dal DFAE ad accompagnare il titola-
 
-re principale se adempiono le condizioni previste nell’ordinanza separata sulle
-condizioni di entrata sul territorio svizzero, di soggiorno e di lavoro menzionata
-nell’articolo 1 capoverso 2.
+re principale se adempiono le condizioni previste nell’ordinanza del 6 giugno 201114
+sui domestici privati.15
+14
+15
+
+RS 192.126
+Nuovo testo giusta l’all. all’O del 6 giu. 2011 sulle condizioni di entrata, di soggiorno e di
+lavoro dei domestici privati delle persone beneficiarie di privilegi, immunità e facilitazioni, in vigore dal 1° lug. 2011 (RU 2011 2425).
+
+9
+
+192.121
+
+Organizzazioni internazionali
+
 4 Le domande volte ad autorizzare le persone menzionate nel presente articolo ad
 
 accompagnare il titolare principale devono essere presentate prima dell’entrata in
@@ -651,17 +686,7 @@ ufficiale
 
 in linea di principio, esercitare le loro funzioni ufficiali a tempo pieno. Sono fatte
 salve le disposizioni speciali applicabili ai consoli onorari in virtù della Convenzione
-di Vienna del 24 aprile 19639 sulle relazioni consolari e quelle che si applicano alle
-9
-
-RS 0.191.02
-
-9
-
-192.121
-
-Organizzazioni internazionali
-
+di Vienna del 24 aprile 196316 sulle relazioni consolari e quelle che si applicano alle
 persone le cui funzioni sono limitate a un mandato particolare, quali gli avvocati che
 partecipano ai procedimenti davanti ai tribunali internazionali o ai tribunali arbitrali.
 2 Le persone chiamate in veste ufficiale possono, a titolo eccezionale, essere autoriz-
@@ -691,7 +716,15 @@ limitato alla durata delle funzioni del titolare principale, se sono autorizzate
 accompagnarlo conformemente all’articolo 20 capoverso 1, risiedono in Svizzera e
 vivono in comunione domestica con esso:
 
+16
+
 10
+
+RS 0.191.02
+
+Ordinanza sullo Stato ospite
+
+192.121
 
 a.
 
@@ -719,13 +752,9 @@ i figli non coniugati del coniuge, del partner o del concubino del titolare
 principale ai sensi dell’articolo 20 capoverso 1 lettera e se sono entrati in
 Svizzera quale persona autorizzata ad accompagnare il titolare principale
 prima dei 21 anni; essi possono fare uso dell’accesso facilitato al mercato
-
-Ordinanza sullo Stato ospite
-
-192.121
-
 del lavoro sino a 25 anni. Dopo i 25 anni, devono regolare le loro condizioni
 di soggiorno e di lavoro in Svizzera conformemente alla legislazione concernente la dimora e il domicilio degli stranieri.
+
 2 Per facilitare la ricerca di un impiego, il DFAE consegna, su richiesta, alle persone
 
 di cui al capoverso 1 un documento destinato ad attestare ai potenziali datori di
@@ -749,6 +778,12 @@ disposizioni contrarie di convenzioni bilaterali di doppia imposizione o di conv
 5 Il DFAE disciplina le altre modalità di attuazione d’intesa con l’Ufficio federale
 
 della migrazione.
+
+11
+
+192.121
+
+Organizzazioni internazionali
 
 Capitolo 4:
 Modalità di conferimento dei privilegi, delle immunità e delle
@@ -775,12 +810,8 @@ b.
 
 alle conferenze internazionali, alle persone chiamate in veste ufficiale presso
 le stesse e alle persone autorizzate ad accompagnare queste ultime.
-11
 
-192.121
 Art. 24
-
-Organizzazioni internazionali
 
 Forme
 
@@ -824,6 +855,9 @@ i tribunali arbitrali.
 seguenti, alle persone chiamate in veste ufficiale presso gli stessi e alle persone
 autorizzate ad accompagnare queste ultime mediante una decisione unilaterale del
 Consiglio federale o del DFAE o mediante la conclusione di un accordo tra il Consiglio federale e il beneficiario istituzionale:
+
+12
+
 a.
 
 le missioni speciali;
@@ -832,6 +866,8 @@ b.
 
 le conferenze internazionali;
 
+Ordinanza sullo Stato ospite
+
 c.
 
 le commissioni indipendenti;
@@ -839,6 +875,8 @@ le commissioni indipendenti;
 d.
 
 gli altri organismi internazionali.
+
+192.121
 
 4I
 
@@ -856,8 +894,6 @@ Procedure
 fondo al DFAE, con copia all’autorità competente del Cantone interessato.
 2 La richiesta deve contenere i seguenti elementi:
 
-12
-
 a.
 
 il progetto di atto d’acquisto con l’indicazione del modo d’acquisto (compera, donazione, contratto di locazione di lunga durata, ecc.);
@@ -865,10 +901,6 @@ il progetto di atto d’acquisto con l’indicazione del modo d’acquisto (comp
 b.
 
 lo scopo dell’acquisto (residenza del capo missione, cancelleria della rappresentanza, uffici ufficiali dell’organizzazione, ecc.);
-
-Ordinanza sullo Stato ospite
-
-192.121
 
 c.
 
@@ -882,7 +914,6 @@ la lista dei fondi di cui il beneficiario istituzionale è già proprietario in 
 3 La superficie abitabile netta per gli edifici destinati all’abitazione non deve, di
 
 norma, superare 200 m2.
-
 4 Il DFAE può stabilire condizioni per l’acquisto di un fondo. Può segnatamente
 
 esigere la reciprocità se l’acquisto è effettuato da uno Stato estero per le necessità
@@ -893,6 +924,12 @@ Art. 26
 Decisione
 
 Il DFAE emana una decisione dopo aver ricevuto il preavviso del Cantone interessato.
+
+13
+
+192.121
+
+Organizzazioni internazionali
 
 Capitolo 6: Aiuti finanziari e altre misure di sostegno
 Art. 27
@@ -935,12 +972,6 @@ crediti.
 
 che svolgono in applicazione dell’articolo 20 lettera f LSO sono oggetto di un
 accordo da concludere con ciascun Cantone interessato. Il DFAE è competente per
-13
-
-192.121
-
-Organizzazioni internazionali
-
 concludere tali accordi. Fa salva, se del caso, la concessione dei relativi crediti da
 parte delle Camere federali.
 
@@ -948,20 +979,25 @@ Capitolo 7: Organizzazioni internazionali non governative
 Art. 29
 L’organizzazione internazionale non governativa (OING) che desidera beneficiare
 delle misure previste dalla legislazione federale, in particolare delle esenzioni fiscali
-menzionate nella legge federale del 14 dicembre 199010 sull’imposta federale diretta
+menzionate nella legge federale del 14 dicembre 199017 sull’imposta federale diretta
 e delle facilitazioni in materia di impiego di personale straniero previste dalla legislazione svizzera, deve adempiere le condizioni poste dalla legge applicabile e
 indirizzare la sua domanda all’autorità competente designata dalla legge applicabile.
+
+17
+
+14
+
+RS 642.11
+
+Ordinanza sullo Stato ospite
+
+192.121
 
 Capitolo 8: Competenze del DFAE
 Art. 30
 1 Oltre alle competenze previste nelle disposizioni speciali della presente ordinanza,
 
 il DFAE:
-
-10
-
-14
-
 a.
 
 negozia gli accordi che devono essere conclusi in applicazione della LSO o
@@ -999,13 +1035,7 @@ g.
 incarica il Servizio federale di sicurezza di dare mandato alle competenti
 autorità di polizia di attuare misure di sicurezza complementari conformemente all’articolo 20 lettera f LSO;
 
-RS 642.11
-
-Ordinanza sullo Stato ospite
-
 h.
-
-192.121
 
 conclude gli accordi bilaterali necessari per permettere ai membri delle missioni diplomatiche, delle missioni permanenti o altre rappresentanze presso
 organizzazioni intergovernative e ai membri dei posti consolari svizzeri
@@ -1036,177 +1066,10 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-
-1. Ordinanza del 27 giugno 200111 sui Servizi di sicurezza di
-competenza federale
-Art. 6 cpv. 1 lett. d
-...
-
-2. Ordinanza del 24 ottobre 200712 sugli emolumenti della legge federale
-sugli stranieri
-Art. 13 cpv. 1 lett. b
-...
-
-3. Ordinanza del 24 ottobre 200713 concernente la procedura d’entrata
-e di rilascio del visto
-Art. 21 cpv. 1 lett. c
-...
-
-4. Ordinanza del 3 luglio 200114 sul personale federale
-Art. 88 cpv. 2
-...
-
-11
-12
-13
-14
-
-16
-
-RS 120.72. La modifica qui appresso é inserita nell’O menzionata.
-RS 142.209. La modifica qui appresso é inserita nell’O menzionata.
-RS 142.204. La modifica qui appresso é inserita nell’O menzionata.
-RS 172.220.111.3. La modifica qui appresso é inserita nell’O menzionata.
-
-Ordinanza sullo Stato ospite
-
-192.121
-
-5. Ordinanza del 1° ottobre 198415 sull’acquisto di fondi da parte di
-persone all’estero
-Art. 5 cpv. 3 lett. a
-...
-Art. 15 cpv. 2
-...
-
-6. Ordinanza del 7 giugno 200416 sul sistema di informazione Ordipro
-del Dipartimento federale degli affari esteri
-Art. 1 cpv. 2
-...
-Art. 3 lett. v e w
-...
-Art. 4 cpv. 1
-...
-Art. 5 cpv. 2 lett. g
-...
-
-7. Ordinanza del 1° novembre 200617 sulle dogane
-Art. 6 cpv. 2
-...
-
-15
-16
-17
-
-RS 211.412.411. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 235.21. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 631.01. La modifica qui appresso é inserita nell’O menzionata.
-
-17
-
-192.121
-
-Organizzazioni internazionali
-
-8. Ordinanza del 13 novembre 198518 concernente i privilegi doganali
-delle organizzazioni internazionali, degli Stati nelle loro relazioni con
-tali organizzazioni e delle missioni speciali di Stati esteri
-Sostituzione di un’espressione
-...
-Art. 1 cpv. 1bis
-...
-Art. 18a
-...
-
-9. Ordinanza del 29 marzo 200019 relativa alla legge federale
-concernente l’imposta sul valore aggiunto
-Sostituzione di espressioni
-...
-Art. 19a lett. a
-...
-Titolo prima dell’art. 20
-...
-Art. 20 cpv. 1 e 1bis
-...
-Art. 21
-Abrogato
-Art. 23 cpv. 2
-...
-
-18
-19
+…18
 
 18
 
-RS 631.145.0. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 641.201. Le modifiche qui appresso sono inserite nell’O menzionata.
+16
 
-Ordinanza sullo Stato ospite
-
-192.121
-
-Art. 27a
-...
-
-10. Ordinanza del 20 novembre 199620 sull’imposizione degli oli
-minerali
-Art. 26 cpv. 1 lett. b, c e d
-...
-
-11. Ordinanza del 27 ottobre 197621 sull’ammissione alla circolazione
-Art. 42 cpv. 3ter
-...
-Art. 86 cpv. 1 lett. b e c
-...
-
-12. Ordinanza del 14 giugno 200222 sugli impianti di telecomunicazione
-Art. 16 lett. j
-...
-
-13. Ordinanza del 9 marzo 200723 sulla radiotelevisione
-Art. 63 lett. d ed e
-...
-
-20
-21
-22
-23
-
-RS 641.611. La modifica qui appresso é inserita nell’O menzionata.
-RS 741.51. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 784.101.2. La modifica qui appresso é inserita nell’O menzionata.
-RS 784.401. La modifica qui appresso é inserita nell’O menzionata.
-
-19
-
-192.121
-
-Organizzazioni internazionali
-
-14. Ordinanza del 31 ottobre 194724 sull’assicurazione per la vecchiaia e
-per i superstiti
-Art. 1b lett. a, b e c
-...
-Art. 33 lett. a e b
-...
-
-15. Ordinanza del 27 giugno 199525 sull’assicurazione malattie
-Art. 6
-...
-Art. 7 cpv. 6
-...
-
-16. Ordinanza del 20 dicembre 198226 sull’assicurazione contro gli
-infortuni
-Art. 3 cpv. 1, 3 e 5
-...
-
-24
-25
-26
-
-20
-
-RS 831.101. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 832.102. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 832.202. La modifica qui appresso é inserita nell’O menzionata.
+Le mod. possono essere consultate alla RU 2007 6657.

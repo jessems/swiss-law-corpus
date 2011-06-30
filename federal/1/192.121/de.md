@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/861"
 title: "Verordnung vom 7. Dezember 2007 zum Bundesgesetz über die von der Schweiz als Gaststaat gewährten Vorrechte, Immunitäten und Erleichterungen sowie finanziellen Beiträge (Gaststaatverordnung, V-GSG)"
 short: "V-GSG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/861/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-861-20080101-de-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/861/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-861-20110701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Bundesgesetz über die von der Schweiz als Gaststaat
 gewährten Vorrechte, Immunitäten und Erleichterungen
 sowie finanziellen Beiträge
 (Gaststaatverordnung, V-GSG)
-vom 7. Dezember 2007 (Stand am 1. Januar 2008)
+vom 7. Dezember 2007 (Stand am 1. Juli 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 33 des Gaststaatgesetzes vom 22. Juni 20071 (GSG),
@@ -52,8 +52,23 @@ Unterstützungsmassnahmen.
 
 2 Die Einreise-, Aufenthalts- und Arbeitsbedingungen von privaten Hausangestellten
 
-sind in einer besonderen Verordnung geregelt.
+sind in der Verordnung vom 6. Juni 20112 über die privaten Hausangestellten geregelt.3
+
+AS 2007 6657
+1
+SR 192.12
+2
+SR 192.126
+3
+Fassung gemäss Anhang der V vom 6. Juni 2011 über die privaten Hausangestellten, in
+Kraft seit 1. Juli 2011 (AS 2011 2425).
+
+1
+
+192.121
 Art. 2
+
+Internationale Organisationen
 
 Begriff der ständigen Mission oder anderen Vertretung
 bei zwischenstaatlichen Organisationen
@@ -69,16 +84,6 @@ b.
 
 die ständigen Vertretungen bei der Abrüstungskonferenz;
 
-AS 2007 6657
-1
-SR 192.12
-
-1
-
-192.121
-
-Internationale Organisationen
-
 c.
 
 die ständigen Delegationen zwischenstaatlicher Organisationen bei den zwischenstaatlichen Organisationen;
@@ -91,7 +96,7 @@ Art. 3
 
 Begriff der Sondermission
 
-Als Sondermission im Sinne des Übereinkommens vom 8. Dezember 19692 über
+Als Sondermission im Sinne des Übereinkommens vom 8. Dezember 19694 über
 Sondermissionen gelten:
 a.
 
@@ -120,16 +125,13 @@ Begriff der Mitglieder des lokalen Personals
 
 Als Mitglieder des lokalen Personals gelten Personen, die von einem Staat mit der
 Wahrnehmung dienstlicher Aufgaben im Sinne des Wiener Übereinkommens vom
-18. April 19613 über diplomatische Beziehungen, des Wiener Übereinkommens vom
-24. April 19634 über konsularische Beziehungen oder des Übereinkommens vom
-8. Dezember 19695 über Sondermissionen beauftragt worden sind, jedoch nicht dem
-versetzbaren Personal des Entsendestaates angehören. Diese Personen können Angehörige des Entsendestaates oder eines anderen Staates sein. Sie nehmen im Allgemeinen die Aufgaben des dienstlichen Hauspersonals im Sinne der genannten
-Übereinkommen wahr, können jedoch auch andere der in den genannten Übereinkommen aufgeführten Aufgaben übernehmen.
-
-2
-3
-4
+18. April 19615 über diplomatische Beziehungen, des Wiener Übereinkommens vom
+24. April 19636 über konsularische Beziehungen oder des Übereinkommens vom
+8. Dezember 19697 über Sondermissionen beauftragt worden sind, jedoch nicht dem
+versetzbaren Personal des Entsendestaates angehören. Diese Personen können An4
 5
+6
+7
 
 2
 
@@ -141,6 +143,9 @@ SR 0.191.2
 Gaststaatverordnung
 
 192.121
+
+gehörige des Entsendestaates oder eines anderen Staates sein. Sie nehmen im Allgemeinen die Aufgaben des dienstlichen Hauspersonals im Sinne der genannten
+Übereinkommen wahr, können jedoch auch andere der in den genannten Übereinkommen aufgeführten Aufgaben übernehmen.
 
 2. Kapitel:
 Geltungsbereich der Vorrechte, Immunitäten und Erleichterungen
@@ -170,8 +175,7 @@ konsularischen Posten;
 
 e.
 
-ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen
-Organisationen;
+ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen;
 
 f.
 
@@ -197,27 +201,21 @@ k.
 
 Schiedsgerichten.
 
-2 Für
-
-die diplomatischen Missionen und die ständigen Missionen oder anderen
+2 Für die diplomatischen Missionen und die ständigen Missionen oder anderen
 Vertretungen bei zwischenstaatlichen Organisationen gilt insbesondere das Wiener
-Übereinkommen vom 18. April 19616 über diplomatische Beziehungen.
+Übereinkommen vom 18. April 19618 über diplomatische Beziehungen.
 3 Für die konsularischen Posten gilt insbesondere das Wiener Übereinkommen vom
 
-24. April 19637 über konsularische Beziehungen.
+24. April 19639 über konsularische Beziehungen.
 4 Für die Sondermissionen gilt insbesondere das Übereinkommen vom 8. Dezember
 
-19698 über Sondermissionen.
+196910 über Sondermissionen.
 5 Die Vorrechte, Immunitäten und Erleichterungen werden unabhängigen Kommis-
 
 sionen für die vorgesehene Dauer ihrer Tätigkeit gewährt. Die Gewährung der
-Vorrechte, Immunitäten und Erleichterungen kann um einen befristeten Zeitraum
-verlängert werden, sofern die Umstände dies rechtfertigen, insbesondere wenn das
-Mandat der unabhängigen Kommission verlängert wird oder wenn sie eine Fristverlängerung benötigt, um ihren Bericht zu verfassen und zu veröffentlichen.
-
-6
-7
 8
+9
+10
 
 SR 0.191.01
 SR 0.191.02
@@ -226,9 +224,13 @@ SR 0.191.2
 3
 
 192.121
-Art. 7
 
 Internationale Organisationen
+
+Vorrechte, Immunitäten und Erleichterungen kann um einen befristeten Zeitraum
+verlängert werden, sofern die Umstände dies rechtfertigen, insbesondere wenn das
+Mandat der unabhängigen Kommission verlängert wird oder wenn sie eine Fristverlängerung benötigt, um ihren Bericht zu verfassen und zu veröffentlichen.
+Art. 7
 
 Quasizwischenstaatliche Organisationen
 
@@ -283,15 +285,14 @@ gewährleisten.
 
 sind die Vorrechte, Immunitäten und Erleichterungen davon abhängig, dass das
 EDA eine tatsächliche Wahrnehmung dienstlicher Aufgaben festgestellt hat. Handelt
-es sich um Personen nach Artikel 2 Absatz 2 Buchstabe c GSG, so sind sie von der
-vom EDA gewährten Berechtigung abhängig, die hauptberechtigte Person zu begleiten.
-
 4
 
 Gaststaatverordnung
 
 192.121
 
+es sich um Personen nach Artikel 2 Absatz 2 Buchstabe c GSG, so sind sie von der
+vom EDA gewährten Berechtigung abhängig, die hauptberechtigte Person zu begleiten.
 3 Alle Fragen betreffend die Feststellung der tatsächlichen Wahrnehmung dienst-
 
 licher Aufgaben, die Berechtigung zur Begleitung der hauptberechtigten Person, den
@@ -360,6 +361,11 @@ c.
 
 die Kanzlerinnen und Kanzler, ihre Stellvertreterinnen und Stellvertreter und
 das Personal der Kanzlei;
+5
+
+192.121
+
+Internationale Organisationen
 
 d.
 
@@ -369,12 +375,7 @@ e.
 
 die Schiedsrichterinnen und Schiedsrichter;
 
-5
-
-192.121
 f.
-
-Internationale Organisationen
 
 die Personen, die berechtigt sind, eine begünstigte Person nach den Buchstaben a–e zu begleiten.
 
@@ -427,8 +428,11 @@ die Befreiung von den direkten Steuern auf den ihnen von der quasizwischenstaatl
 b.
 
 die Befreiung von den Steuern auf Kapitalleistungen einer Pensionskasse
-oder einer anderen Fürsorgeeinrichtung, aus welchen Gründen sie auch erfolgen mögen, zum Zeitpunkt der Auszahlung; die Steuerbefreiung gilt hingegen nicht für den Ertrag der ausbezahlten Kapitalabfindung und das aus
-diesem Kapital entstandene Vermögen sowie für die den ehemaligen Mitgliedern des Personals der quasizwischenstaatlichen Organisation ausgerichteten Renten und Pensionen;
+oder einer anderen Fürsorgeeinrichtung, aus welchen Gründen sie auch
+erfolgen mögen, zum Zeitpunkt der Auszahlung; die Steuerbefreiung gilt
+hingegen nicht für den Ertrag der ausbezahlten Kapitalabfindung und das
+aus diesem Kapital entstandene Vermögen sowie für die den ehemaligen
+Mitgliedern des Personals der quasizwischenstaatlichen Organisation ausgerichteten Renten und Pensionen;
 
 c.
 
@@ -476,13 +480,28 @@ für die Dauer ihrer dienstlichen Aufgaben gewährt.
 
 gewährt werden, enden zur gleichen Zeit wie diejenigen, die der begleiteten Person
 gewährt werden, soweit diese Verordnung (3. Kap.) nichts anderes bestimmt.
-3 Die Vorrechte, Immunitäten und Erleichterungen, die den privaten Hausangestellten gewährt werden, enden einen Monat nach dem Ende des Dienstverhältnisses,
-selbst wenn ein Arbeitsstreit mit dem ehemaligen Arbeitgeber noch nicht beigelegt
-ist.
+3 Die Vorrechte, Immunitäten und Erleichterungen, die privaten Hausangestellten
+
+gewährt werden, enden mit Ablauf der Frist, während der die privaten Hausangestellten eine andere Arbeitgeberin oder einen anderen Arbeitgeber im Sinne von
+Artikel 13 der Verordnung vom 6. Juni 201111 über die privaten Hausangestellten
+suchen können.12
 4 Das EDA entscheidet im Einzelfall, ob nach dem Ende der dienstlichen Aufgaben
 
 und in Übereinstimmung mit den internationalen Gepflogenheiten (Höflichkeitsfrist)
 für einen befristeten Zeitraum eine Verlängerung eingeräumt wird, um den betreffenden Personen zu erlauben, die Modalitäten ihrer Abreise zu regeln.
+
+11
+12
+
+SR 192.126
+Fassung gemäss Anhang der V vom 6. Juni 2011 über die privaten Hausangestellten, in
+Kraft seit 1. Juli 2011 (AS 2011 2425).
+
+7
+
+192.121
+
+Internationale Organisationen
 
 3. Kapitel: Einreise-, Aufenthalts- und Arbeitsbedingungen
 Art. 16
@@ -495,13 +514,7 @@ tritt ein anerkanntes Ausweispapier und, sofern erforderlich, ein Visum vorweise
 2 Der Antrag auf Dienstantritt wird dem EDA von dem betreffenden institutionellen
 
 Begünstigten gestellt.
-
-7
-
-192.121
 Art. 17
-
-Internationale Organisationen
 
 Aufenthaltsbedingungen
 
@@ -537,10 +550,20 @@ Schweizer Arbeitsrecht. Eine Rechtswahl zwecks Anwendung der Rechtsvorschriften 
 möglich.
 3 Die Mitglieder des lokalen Personals von diplomatischen Missionen, konsulari-
 
-schen Posten, ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen sowie von Sondermissionen unterstehen ungeachtet ihrer
-Staatsangehörigkeit und ungeachtet des Ortes, an dem sie angestellt wurden, dem
-Schweizer Arbeitsrecht. Eine Rechtswahl zwecks Anwendung der Rechtsvorschriften eines fremden Staates ist nur in dem vom Schweizer Recht bestimmten Rahmen
-möglich.
+schen Posten, ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen sowie von Sondermissionen unterstehen ungeachtet des Ortes,
+an dem sie angestellt wurden, dem Schweizer Arbeitsrecht. Eine Rechtswahl zwecks
+Anwendung der Rechtsvorschriften eines fremden Staates ist in dem vom Schweizer
+Recht bestimmten Rahmen möglich. Besitzt ein Mitglied des lokalen Personals die
+Staatsangehörigkeit des Entsendestaates und ist es in diesem Staat angestellt worden,
+
+8
+
+Gaststaatverordnung
+
+192.121
+
+so können die Arbeitsbeziehungen dem Recht des betreffenden Staates unterstellt
+werden.13
 Art. 19
 
 Sozialfürsorge
@@ -550,14 +573,7 @@ der schweizerischen Gesetzgebung untersteht und die Mitglieder des Personals von
 institutionellen Begünstigten nicht dieser Gesetzgebung unterstellt sind, bestimmt in
 Übereinstimmung mit dem Völkerrecht der institutionelle Begünstigte die Modalitäten der Sozialfürsorge für sein Personal und richtet eine eigene soziale Absicherung
 ein.
-
-8
-
-Gaststaatverordnung
-
 Art. 20
-
-192.121
 
 Zur Begleitung berechtigte Personen
 
@@ -581,7 +597,8 @@ wird;
 
 c.
 
-die Konkubinatspartnerin oder der Konkubinatspartner der hauptberechtigten Person (im Sinne des Schweizer Rechts eine nicht mit der hauptberechtigten Person verheiratete Person des anderen Geschlechts), wenn die Konkubinatspartnerin oder der Konkubinatspartner von dem betreffenden
+die Konkubinatspartnerin oder der Konkubinatspartner der hauptberechtigten Person (im Sinne des Schweizer Rechts eine nicht mit der hauptberechtigten Person verheiratete Person des anderen Geschlechts), wenn die
+Konkubinatspartnerin oder der Konkubinatspartner von dem betreffenden
 institutionellen Begünstigten als offizielle Lebenspartnerin oder offizieller
 Lebenspartner oder als unterhaltsberechtigte Person betrachtet wird;
 
@@ -599,6 +616,18 @@ zum 25. Altersjahr, wenn diese oder dieser die Sorgepflicht offiziell übernimmt
 
 erhalten, die hauptberechtigte Person zu begleiten, sofern sie mit ihr im gemeinsamen Haushalt leben; sie erhalten eine Legitimationskarte, kommen jedoch nicht in
 den Genuss von Vorrechten, Immunitäten oder Erleichterungen:
+
+13
+
+Fassung gemäss Anhang der V vom 6. Juni 2011 über die privaten Hausangestellten, in
+Kraft seit 1. Juli 2011 (AS 2011 2425).
+
+9
+
+192.121
+
+Internationale Organisationen
+
 a.
 
 die gleichgeschlechtliche Partnerin oder der gleichgeschlechtliche Partner
@@ -614,12 +643,6 @@ die Konkubinatspartnerin oder der Konkubinatspartner der hauptberechtigten Perso
 dem betreffenden institutionellen Begünstigten nicht als offizielle Lebenspartnerin oder offizieller Lebenspartner oder als unterhaltsberechtigte Person
 anerkannt wird, der Antrag auf eine Aufenthaltserlaubnis jedoch von dem
 institutionellen Begünstigten eingereicht wird und eine dauerhafte Beziehung nachgewiesen werden kann;
-
-9
-
-192.121
-
-Internationale Organisationen
 
 c.
 
@@ -643,8 +666,8 @@ volle Sorgepflicht übernimmt, wenn es nicht möglich ist, sie im Herkunftsland 
 
 3 Private Hausangestellte können vom EDA die Erlaubnis erhalten, die hauptberech-
 
-tigte Person zu begleiten, wenn sie die Voraussetzungen der in Artikel 1 Absatz 2
-genannten besonderen Verordnung über die Einreise-, Aufenthalts- und Arbeitsbedingungen erfüllen.
+tigte Person zu begleiten, wenn sie die Voraussetzungen der Verordnung vom
+6. Juni 201114 über die privaten Hausangestellten erfüllen.15
 4 Anträge auf Erlaubnis zur Begleitung der hauptberechtigten Person durch die in
 
 diesem Artikel genannten Personen sind vor der Einreise der begleitenden Personen
@@ -654,14 +677,27 @@ in die Schweiz zu stellen.
 Person begleiten will, die gemäss diesem Artikel erforderlichen Voraussetzungen
 erfüllt. Alle diesbezüglichen Fragen werden in Übereinstimmung mit den diplomatischen Gepflogenheiten in Absprache zwischen dem EDA und dem betreffenden
 institutionellen Begünstigten und unter Ausschluss jeglicher persönlichen Intervention der begünstigten Person geregelt.
+14
+15
+
+10
+
+SR 192.126
+Fassung gemäss Anhang der V vom 6. Juni 2011 über die privaten Hausangestellten, in
+Kraft seit 1. Juli 2011 (AS 2011 2425).
+
+Gaststaatverordnung
+
 Art. 21
+
+192.121
 
 Zugang zum Arbeitsmarkt für Personen,
 die in offizieller Eigenschaft tätig sind
 
 1 Personen, die in offizieller Eigenschaft bei einem institutionellen Begünstigten
 
-tätig sind, müssen grundsätzlich ihre dienstlichen Aufgaben vollzeitlich wahrnehmen. Die besonderen Vorschriften für Honorar-Konsularbeamte aufgrund des Wiener Übereinkommens vom 24. April 19639 über konsularische Beziehungen sowie
+tätig sind, müssen grundsätzlich ihre dienstlichen Aufgaben vollzeitlich wahrnehmen. Die besonderen Vorschriften für Honorar-Konsularbeamte aufgrund des Wiener Übereinkommens vom 24. April 196316 über konsularische Beziehungen sowie
 für Personen, deren Aufgaben auf ein spezifisches Mandat beschränkt sind, darunter
 Anwältinnen und Anwälte, die an Verfahren vor internationalen Gerichtshöfen oder
 Schiedsgerichten teilnehmen, bleiben vorbehalten.
@@ -670,16 +706,6 @@ Schiedsgerichten teilnehmen, bleiben vorbehalten.
 den zuständigen kantonalen Behörden die Bewilligung erhalten, eine Nebenerwerbstätigkeit von bis zu zehn Wochenstunden auszuüben, sofern sie in der Schweiz
 wohnen und die Tätigkeit mit der Wahrnehmung ihrer dienstlichen Aufgaben nicht
 unvereinbar ist. Die zuständigen kantonalen Behörden entscheiden im Einvernehmen mit dem EDA.
-9
-
-10
-
-SR 0.191.02
-
-Gaststaatverordnung
-
-192.121
-
 3 Als zulässige Nebenerwerbstätigkeit kann insbesondere die Lehrtätigkeit in einem
 
 Spezialgebiet gelten. Hingegen gelten namentlich alle Tätigkeiten kommerzieller Art
@@ -702,6 +728,9 @@ die zur Begleitung der hauptberechtigten Person berechtigt sind
 rechtigten Person erleichterten Zugang zum Schweizer Arbeitsmarkt, sofern sie
 gemäss Artikel 20 Absatz 1 berechtigt sind, die hauptberechtigte Person zu begleiten, und sofern sie in der Schweiz wohnen und mit der hauptberechtigten Person im
 gemeinsamen Haushalt leben:
+
+16
+
 a.
 
 die Ehegattin oder der Ehegatte der hauptberechtigten Person im Sinne von
@@ -715,6 +744,13 @@ der hauptberechtigten Person im Sinne von Artikel 20 Absatz 1 Buchstabe b;
 c.
 
 die Konkubinatspartnerin oder der Konkubinatspartner der hauptberechtigten Person im Sinne von Artikel 20 Absatz 1 Buchstabe c;
+SR 0.191.02
+
+11
+
+192.121
+
+Internationale Organisationen
 
 d.
 
@@ -735,12 +771,6 @@ als berechtigte Begleitpersonen in die Schweiz eingereist sind; sie dürfen
 den erleichterten Zugang zum Arbeitsmarkt bis zum Alter von 25 Jahren
 nutzen; nach dem 25. Altersjahr müssen sie ihre Aufenthalts- und Arbeitsbedingungen in Übereinstimmung mit der Gesetzgebung über Aufenthalt
 und Niederlassung der Ausländerinnen und Ausländer regeln.
-
-11
-
-192.121
-
-Internationale Organisationen
 
 2 Zur Erleichterung der Arbeitssuche stellt das EDA den Personen nach Absatz 1 auf
 
@@ -765,6 +795,12 @@ Sozialversicherungsabkommen etwas anderes bestimmt.
 
 dem Bundesamt für Migration.
 
+12
+
+Gaststaatverordnung
+
+192.121
+
 4. Kapitel:
 Modalitäten der Gewährung von Vorrechten, Immunitäten und
 Erleichterungen
@@ -783,9 +819,6 @@ Artikel 20 gewährt werden, im Einzelfall unter Vorbehalt der Vorrechte, Immunit
 Erleichterungen zu gewähren und entsprechende völkerrechtliche Vereinbarungen
 mit ihnen abzuschliessen, sofern die Tätigkeit des institutionellen Begünstigten nicht
 mehr als ein Jahr dauert:
-
-12
-
 a.
 
 Sondermissionen, Personen, die in offizieller Eigenschaft für sie tätig sind,
@@ -796,11 +829,7 @@ b.
 internationalen Konferenzen, Personen, die in offizieller Eigenschaft für sie
 tätig sind, und Personen, die zur Begleitung Letzterer berechtigt sind.
 
-Gaststaatverordnung
-
 Art. 24
-
-192.121
 
 Formen
 
@@ -846,6 +875,13 @@ Schiedsgerichten.
 
 nellen Begünstigten, den in offizieller Eigenschaft für sie tätigen Personen und den
 zur Begleitung Letzterer berechtigten Personen durch einseitigen Entscheid des
+
+13
+
+192.121
+
+Internationale Organisationen
+
 Bundesrates oder des EDA oder durch Abschluss einer Vereinbarung zwischen dem
 Bundesrat oder dem EDA und dem institutionellen Begünstigten gewährt:
 a.
@@ -884,11 +920,6 @@ a.
 
 den Entwurf des Erwerbvertrags, dem die Erwerbsart (Kauf, Schenkung,
 langfristige Miete usw.) zu entnehmen ist;
-13
-
-192.121
-
-Internationale Organisationen
 
 b.
 
@@ -911,7 +942,6 @@ sowie der Nutzung dieser Grundstücke.
 3 Die Nettowohnfläche in einem für Wohnzwecke bestimmten Gebäude darf in der
 
 Regel nicht mehr als 200 m2 betragen.
-
 4 Das EDA kann Bedingungen für den Erwerb eines Grundstücks festlegen. Nament-
 
 lich kann es Gegenseitigkeit fordern, wenn der Erwerber ein fremder Staat ist, der
@@ -923,6 +953,12 @@ Art. 26
 Entscheid
 
 Das EDA entscheidet nach Eingang der Stellungnahme des betroffenen Kantons.
+
+14
+
+Gaststaatverordnung
+
+192.121
 
 6. Kapitel:
 Finanzielle Beiträge und andere Unterstützungsmassnahmen
@@ -936,13 +972,8 @@ massnahmen, deren voraussichtliche Kosten bei einmaligen Leistungen 3 Millionen
 Franken und bei wiederkehrenden Leistungen 2 Millionen Franken pro Jahr übersteigen.
 2 Das EDA:
 
-14
-
-a.
-
-entscheidet über einmalige finanzielle Beiträge und Sachleistungen bis
-höchstens vier Millionen Franken;
-
+a.17 entscheidet über einmalige finanzielle Beiträge und Sachleistungen bis
+höchstens 3 Millionen Franken;
 b.
 
 entscheidet über wiederkehrende finanzielle Beiträge und Sachleistungen für
@@ -957,11 +988,7 @@ d.
 
 kann zu diesem Zweck völkerrechtliche Verträge abschliessen.
 
-Gaststaatverordnung
-
 Art. 28
-
-192.121
 
 Modalitäten der Gewährung
 
@@ -978,19 +1005,27 @@ sind Gegenstand einer Vereinbarung, die mit jedem betroffenen Kanton zu schliess
 7. Kapitel: Internationale Nichtregierungsorganisationen
 Art. 29
 Internationale Nichtregierungsorganisationen (INGO), die in den Genuss der in der
-Bundesgesetzgebung vorgesehenen Massnahmen kommen wollen, darunter insbesondere der Befreiung von der Steuerpflicht gemäss Bundesgesetz vom 14. Dezember 199010 über die direkte Bundessteuer und der in der Schweizer Gesetzgebung
-vorgesehenen erleichterten Anstellung von ausländischem Personal, müssen die
-gesetzlichen Voraussetzungen erfüllen; sie müssen ihr Gesuch an die vom Gesetz
-bestimmte zuständige Behörde richten.
+Bundesgesetzgebung vorgesehenen Massnahmen kommen wollen, darunter insbesondere der Befreiung von der Steuerpflicht gemäss Bundesgesetz vom 14. Dezember 199018 über die direkte Bundessteuer und der in der Schweizer Gesetzgebung vorgesehenen erleichterten Anstellung von ausländischem Personal, müssen
+die gesetzlichen Voraussetzungen erfüllen; sie müssen ihr Gesuch an die vom
+Gesetz bestimmte zuständige Behörde richten.
+
+17
+18
+
+AS 2009 1747
+SR 642.11
+
+15
+
+192.121
+
+Internationale Organisationen
 
 8. Kapitel: Befugnisse des EDA
 Art. 30
 1 Neben den Befugnissen, die in den besonderen Bestimmungen dieser Verordnung
 
 vorgesehen sind, hat das EDA folgende Befugnisse:
-
-10
-
 a.
 
 Es handelt die in Anwendung des GSG oder dieser Verordnung abzuschliessenden Vereinbarungen in Absprache mit den zuständigen Ämtern aus.
@@ -1011,14 +1046,6 @@ d.
 Es wacht über die Einhaltung der Vorrechte, Immunitäten und Erleichterungen; zu diesem Zweck trifft es in Übereinstimmung mit den internationalen
 Gepflogenheiten alle geeigneten Massnahmen; bei Feststellung eines Missbrauchs kann es einer natürlichen Person die Vorrechte, Immunitäten und
 Erleichterungen entziehen, sofern diese Massnahme verhältnismässig ist.
-
-SR 642.11
-
-15
-
-192.121
-
-Internationale Organisationen
 
 e.
 
@@ -1050,199 +1077,34 @@ Art. 31
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
+
+16
+
+Gaststaatverordnung
+
 Art. 32
+
+192.121
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-16
-
-Gaststaatverordnung
+17
 
 192.121
+
+Internationale Organisationen
+
 Anhang
 (Art. 31)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-
-1. Verordnung vom 27. Juni 200111 über das Sicherheitswesen
-in Bundesverantwortung
-Art. 6 Abs. 1 Bst. d
-...
-
-2. Verordnung vom 24. Oktober 200712 über die Gebühren zum
-Bundesgesetz über Ausländerinnen und Ausländer
-Art. 13 Abs. 1 Bst. b
-...
-
-3. Verordnung vom 24. Oktober 200713 über das Einreise- und
-Visumverfahren
-Art. 21 Abs. 1 Bst. c
-...
-
-4. Bundespersonalverordnung vom 3. Juli 200114
-Art. 88 Abs. 2
-...
-
-11
-12
-13
-14
-
-SR 120.72. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 142.209. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 142.204. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 172.220.111.3. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-
-17
-
-192.121
-
-Internationale Organisationen
-
-5. Verordnung vom 1. Oktober 198415 über den Erwerb
-von Grundstücken durch Personen im Ausland
-Art. 5 Abs. 3 Bst. a
-...
-Art. 15 Abs. 2
-...
-
-6. Verordnung vom 7. Juni 200416 über das Informationssystem
-Ordipro des Eidgenössischen Departements für auswärtige
-Angelegenheiten
-Art. 1 Abs. 2
-...
-Art. 3 Bst. v und w
-...
-Art. 4 Abs. 1
-...
-Art. 5 Abs. 2 Bst. g
-...
-
-7. Zollverordnung vom 1. November 200617
-Art. 6 Abs. 2
-...
-
-15
-16
-17
-
-18
-
-SR 211.412.411. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 235.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 631.01. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-
-Gaststaatverordnung
-
-192.121
-
-8. Verordnung vom 13. November 198518 über Zollvorrechte
-der internationalen Organisationen, der Staaten in ihren Beziehungen
-zu diesen Organisationen und der Sondermissionen fremder Staaten
-Ersatz eines Ausdrucks
-...
-Art. 1 Abs. 1bis
-...
-Art. 18a
-...
-
-9. Verordnung vom 29. März 200019 zum Bundesgesetz über
-die Mehrwertsteuer
-Ersatz eines Ausdrucks
-...
-Art. 19a Bst. a
-...
-Gliederungstitel vor Art. 20
-...
-Art. 20 Abs. 1 und 1bis
-...
-Art. 21
-Aufgehoben
-Art. 23 Abs. 2
-...
-
-18
-19
-
-SR 631.145.0. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 641.201. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+…19
 
 19
 
-192.121
+18
 
-Internationale Organisationen
-
-Art. 27a
-...
-
-10. Mineralölsteuerverordnung vom 20. November 199620
-Art. 26 Abs. 1 Bst. b, c und d
-...
-
-11. Verordnung vom 27. Oktober 197621 über die Zulassung von
-Personen und Fahrzeugen zum Strassenverkehr
-Art. 42 Abs. 3ter
-...
-Art. 86 Abs. 1 Bst. b und c
-...
-
-12. Verordnung vom 14. Juni 200222 über Fernmeldeanlagen
-Art. 16 Bst. j
-...
-
-13. Radio- und Fernsehverordnung vom 9. März 200723
-Art. 63 Bst. d und e
-...
-
-20
-21
-22
-23
-
-20
-
-SR 641.611. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 741.51. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 784.101.2. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 784.401. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-
-Gaststaatverordnung
-
-192.121
-
-14. Verordnung vom 31. Oktober 194724 über die Alters- und
-Hinterlassenenversicherung
-Art. 1b Bst. a, b und c
-...
-Art. 33 Bst. a und b
-...
-
-15. Verordnung vom 27. Juni 199525 über die Krankenversicherung
-Art. 6
-...
-Art. 7 Abs. 6
-...
-
-16. Verordnung vom 20. Dezember 198226 über die Unfallversicherung
-Art. 3 Abs. 1, 3 und 5
-...
-
-24
-25
-26
-
-SR 831.101. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 832.102. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 832.202. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-
-21
-
-192.121
-
-22
-
-Internationale Organisationen
+Die Änderungen können unter AS 2007 6657 konsultiert werden.
