@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Legge federale del 5 ottobre 2001 sulla protezione del design (Legge sul design, LDes)"
 short: "LDes"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20110101-it-pdf-a.pdf"
+version: "2011-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20110701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione del design
 232.12
 
 (Legge sul design, LDes)
-del 5 ottobre 2001 (Stato 1° gennaio 2011)
+del 5 ottobre 2001 (Stato 1° luglio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 122 e 123 della Costituzione federale1;
@@ -135,7 +135,7 @@ registrato.
 
 2
 
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
 
 232.12
 
@@ -199,7 +199,7 @@ indennizzo a partire dal risorgere del diritto di design.
 
 4
 
-Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 
 3
@@ -260,14 +260,14 @@ Il diritto di design può essere oggetto di procedure esecutive.
 Sezione 4: Rappresentanza
 Art. 185
 Chi è parte in una procedura amministrativa secondo la presente legge e non ha né
-domicilio né sede in Svizzera deve designare un rappresentante residente in Svizzera.
+domicilio né sede in Svizzera deve designare un recapito in Svizzera.
 
 5
 
 4
 
-Nuovo testo giusta il n. II 11 dell'all. 1 al codice di procedura civile del 19 dic. 2008,
-in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sui consulenti in brevetti, in
+vigore dal 1° lug. 2011 (RU 2011 2259; FF 2008 305).
 
 232.12
 
@@ -334,8 +334,8 @@ suoi effetti in un altro Stato firmatario della Convenzione d’Unione di Parigi
 7
 8
 
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
 RS 0.232.121.3
 
 5
@@ -401,7 +401,7 @@ l’ordinanza e una riproduzione del design depositato.
 6
 
 RS 0.232.01/.04
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
 Nuovo testo giusta il n. 5 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore
 dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
 
@@ -479,7 +479,7 @@ la registrazione non viene rinnovata;
 c.
 
 gli emolumenti previsti non vengono pagati;
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
 Introdotto dal n. 5 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal
 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
 
@@ -544,11 +544,11 @@ b.
 
 per rivendicare una priorità.
 
-[CS 11 1000]. Vedi ora l'Acc. del 29 nov. 1960 (RS 0.232.121.2).
+[CS 11 1000]. Vedi ora l’Acc. del 29 nov. 1960 (RS 0.232.121.2).
 RS 232.148
-Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
 
 232.12
 
@@ -677,12 +677,12 @@ sentenze passate in giudicato.
 
 10
 
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-Abrogato dal n. II 11 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
+Abrogato dal n. II 11 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Nuovo testo giusta il n. II 11 dell'all. 1 al codice di procedura civile del 19 dic. 2008,
+Nuovo testo giusta il n. II 11 dell’all. 1 al codice di procedura civile del 19 dic. 2008,
 in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 
 232.12
@@ -746,11 +746,11 @@ procedimento civile.
 26
 27
 
-Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 RS 313.0
 
@@ -808,13 +808,13 @@ Può riscuotere una tassa31 a copertura delle spese amministrative.
 
 12
 
-Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
 
 232.12
 
@@ -878,13 +878,13 @@ chiedere per scritto all’Amministrazione delle dogane di distruggere gli ogget
 34
 35
 
-Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 
 13
@@ -943,13 +943,13 @@ danni secondo l’articolo 48f capoverso 1.
 
 14
 
-Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 
 232.12
@@ -1010,7 +1010,7 @@ Data dell’entrata in vigore: 1° luglio 200241
 40
 41
 
-Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 DCF dell’ 8 mar. 2002.
 
@@ -1028,7 +1028,7 @@ I
 La legge federale del 30 marzo 190042 sui disegni e modelli industriali è abrogata.
 II
 Le leggi federali qui appresso sono modificate come segue:
-... 43
+… 43
 
 42
 43
