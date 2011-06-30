@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.411"
 title: "Reglement über die Geschäftsführung und Organisation des Richteramtes Solothurn-Lebern"
 lang: "de"
-version: "2006-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.411/versions/3561/show_as_json"
+version: "2011-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.411/versions/3811/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16358"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Geschäftsführung und Organisation des Richteramtes Solothurn-Lebern
 
-Vom 29.08.2006 (Stand 01.10.2006)
+Vom 29.08.2006 (Stand 01.07.2011)
 
 Die Geschäftsleitung des Richteramtes Solothurn-Lebern
 
@@ -124,11 +124,13 @@ beschliesst:
 
 ###### § 8
 
-<sup>1</sup> Über Auslagen in den Prozessen (Zeugengelder, Expertisen, Übersetzungshonorare) entscheidet der jeweils zuständige Vorsitzende oder die Vorsitzende. § 155 des Gebührentarifs vom 24. Oktober 1979[^3] bleibt vorbehalten.
+<sup>1</sup> Verpflichtungen im Zusammenhang mit Fällen (wie Expertisen, Zeugengelder, Übersetzungshonorare) begründet der zuständige Gerichtspräsident oder die zuständige Gerichtspräsidentin.\*
 
-<sup>2</sup> Für alle übrigen Ausgaben ist der Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin im Rahmen des Voranschlages und der seiner oder ihrer Abteilung durch den geschäftsleitenden Amtsgerichtspräsidenten oder die geschäftsleitende Amtsgerichtspräsidentin zugewiesenen Mittel zuständig.
+<sup>2</sup> Andere Verpflichtungen bis zum Wert von Fr. 300.- begründet der leitende Gerichtspräsident oder die leitende Gerichtspräsidentin, über diesen Wert hinausgehende Verpflichtungen die Geschäftsleitung.\*
 
-<sup>3</sup> Der Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin visiert sämtliche Buchungsbelege.
+<sup>3</sup> Visa auf Rechnungen für Gutachten und andere Beweismassnahmen leistet der zuständige Gerichtsschreiber oder der Amtsgerichtsschreiber mit dem zuständigen Präsidenten, beziehungsweise deren Stellvertreter, Visa auf den übrigen Rechnungen und Buchungsbelegen ein Kanzleimitarbeiter oder Gerichtsschreiber mit dem Amtsgerichtsschreiber oder dem leitendem Gerichtspräsidenten, beziehungsweise deren Stellvertreter.\*
+
+<sup>4</sup> Die Geschäftsleitung erlässt zuhanden der Gerichtskasse jeweils aktuelle Listen der Zeichnungsberechtigten für Kreditoren- und Buchungsbelege, Zulagen- und Abzugsmeldungen sowie für deren Freigabe, mitsamt Unterschriftsmustern.\*
 
 # 4. Information
 
@@ -136,7 +138,7 @@ beschliesst:
 
 <sup>1</sup> Der im Prozess zuständige Vorsitzende oder die Vorsitzende und die Einzelrichter oder Einzelrichterinnen entscheiden über die Information der Medien und der Öffentlichkeit.
 
-<sup>2</sup> Der Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin ist Informationsstelle im Sinne von § 9 des Informations- und Datenschutzgesetzes vom 21. Februar 2001[^4].
+<sup>2</sup> Der Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin ist Informationsstelle im Sinne von § 9 des Informations- und Datenschutzgesetzes vom 21. Februar 2001[^3].
 
 # 5. Inkrafttreten
 
@@ -155,14 +157,21 @@ GS 101, 127
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 29.08.2006 | 01.10.2006 | Erlass | Erstfassung | GS 101, 127 |
+| 26.04.2011 | 01.07.2011 | § 8 Abs. 1 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 8 Abs. 2 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 8 Abs. 3 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 8 Abs. 4 | eingefügt | GS 2011,15 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.08.2006 | 01.10.2006 | Erstfassung | GS 101, 127 |
+| § 8 Abs. 1 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 8 Abs. 2 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 8 Abs. 3 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 8 Abs. 4 | 26.04.2011 | 01.07.2011 | eingefügt | GS 2011,15 |
 
 [^1]: BGS 125.12.
 [^2]: BGS 125.12.
-[^3]: BGS 615.11.
-[^4]: BGS 114.1.
+[^3]: BGS 114.1.
