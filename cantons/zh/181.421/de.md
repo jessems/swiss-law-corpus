@@ -1,103 +1,176 @@
 ---
 jurisdiction: "ZH"
 number: "181.421"
-title: "Verordnung über Errichtung, Dauer und Aufhebung von zeitlich befristeten Pfarrstellen (gestützt auf § 19 des Gesetzes über die evangelisch-reformierte Landeskirche vom 7. Juli 1963 in der Fassung vom 8. Juni 1980)"
+title: "Verordnung über die Ergänzungspfarrstellen"
 lang: "de"
-version: "2009-05-01"
-source: "https://zh.odat.ch/cc/181.421-065.html"
+version: "2011-07-01"
+source: "https://zh.odat.ch/cc/181.421-073.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23236"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über Errichtung, Dauer und Aufhebung von zeitlich befristeten Pfarrstellen (gestützt auf § 19 des Gesetzes über die evangelisch-reformierte Landeskirche vom 7. Juli 1963 in der Fassung vom 8. Juni 1980)
+Verordnung über die Ergänzungspfarrstellen
 
-(vom 11. Juni 1980)[^1]
+(vom 16. Dezember 2009)[^1]
 
-# I. Voraussetzungen für Errichtung und Weiterführung zeitlich befristeter Pfarrstellen
+Der Kirchenrat,
 
-###### § 1 Notwendige Voraussetzungen
+gestützt auf Art. 118 Abs. 2 der Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich vom 17. März 2009 (KO)[^2],
 
-Zeitlich befristete Pfarrstellen werden im Rahmen des vom Staat bewilligten Kredites errichtet. Als Voraussetzungen im Sinne von § 19 des Kirchengesetzes[^2] gelten als besonders erschwerende Verhältnisse für die pfarramtliche Tätigkeit:
+beschliesst:
 
-- a. rasches Anwachsen oder ausgeprägte Wanderbewegung der reformierten Bevölkerung mit entsprechenden Integrationsaufgaben;
-- b. durch die Gemeindestruktur bedingte Aufteilung der kirchlichen Veranstaltungen auf verschiedene Gemeindeteile;
-- c. mehrere oder grössere Spitäler, Heime, Kliniken mit einem erheblichen Anteil auswärtiger Insassen, soweit die Betreuung vom Gemeindepfarramt aus zu geschehen hat;
-- d. andere aussergewöhnliche Anforderungen an die pfarramtliche Tätigkeit in der Kirchgemeinde.
+# A. Allgemeine Bestimmungen
 
-###### § 2 Bewertung der Erschwernisse insgesamt
+###### § 1 Gegenstand
 
-<sup>1</sup> Die Zahl der Gemeindeglieder ist zu den nachgewiesenen Erschwernissen ins Verhältnis zu setzen. Liegt sie nahe der gesetzlichen Grenze von 3000 reformierten Einwohnern, so genügt schon ein einzelnes Erschwernis, andernfalls müssen verschiedene Erschwernisse zusammenfallen, um die Errichtung einer zeitlich befristeten Pfarrstelle zu rechtfertigen. Der Kirchenrat prüft auch, ob die Kirchgemeinde die ihr zumutbaren Stellen für weitere Mitarbeiter wie Sozialarbeiter, Gemeindehelfer, Diakon, Katechet usw. geschaffen hat.
+Diese Verordnung regelt die Errichtung, Dauer, Verlängerung und Aufhebung von Ergänzungspfarrstellen.
 
-<sup>2</sup> Ausnahmsweise können zeitlich befristete Pfarrstellen auch teilzeitlich errichtet werden.
+###### § 2 Gesamtumfang
 
-# II. Verfahren
+Ergänzungspfarrstellen werden im Rahmen des von der Kirchensynode gemäss Art. 215 lit. c KO bewilligten Rahmenkredits errichtet.
 
-###### § 3 Gesuche
+###### § 3 Anwendbares Recht
 
-<sup>1</sup> Gesuche um Errichtung zeitlich befristeter Pfarrstellen sind von der Kirchenpflege an den Kirchenrat zu richten. Dem Gesuch sind beizugeben:
+<sup>1</sup> Soweit diese Verordnung nichts anderes bestimmt, sind auf die Ergänzungspfarrstellen die Bestimmungen der Kirchenordnung über das Gemeindepfarramt anwendbar.
 
-- 1. Protokoll-Auszug über den Beschluss der Kirchgemeindeversammlung betreffend die Übernahme der gesetzlichen Leistungen gemäss § 52 des Kirchengesetzes[^2].
-- 2. Darlegung der besonderen Erschwernisse im Zusammenhang der Gemeindeverhältnisse.
-- 3. Aufstellung über die Zahl der kirchlichen Mitarbeiter und deren Arbeitsgebiete.
-- 4. Bestätigung der Zahl evangelisch-reformierter Einwohner durch die zuständige Einwohnerkontrolle.
+<sup>2</sup> Die Amtsdauer der Ergänzungspfarrstellen richtet sich nach Art. 21 KO.
 
-<sup>2</sup> Gesuche sind bis spätestens 30. Juni vor dem Kalenderjahr einzureichen, in welchem die Stelle errichtet werden soll.
+###### § 4 Rechte und Pflichten der Pfarrerinnen und Pfarrer
 
-###### § 4 Begutachtung durch die Bezirkskirchenpflege
+Die Pfarrerinnen und Pfarrer auf den Ergänzungspfarrstellen stehen in den gleichen Rechten und Pflichten wie die Pfarrerinnen und Pfarrer auf den ordentlichen Pfarrstellen.
 
-<sup>1</sup> Vor seinem Entscheid holt der Kirchenrat ein Gutachten der zuständigen Bezirkskirchenpflege ein.
+# B. Errichtung
 
-<sup>2</sup> Die Bezirkskirchenpflege hat insbesondere die angeführten Erschwernisse zu überprüfen.
+###### § 5 Voraussetzungen – a. Grundsatz
 
-###### § 5 Zeitlich befristete Pfarrstellen in mehreren Kirchgemeinden
+Eine Ergänzungspfarrstelle kann errichtet oder verlängert werden, wenn die Mitgliederzahl der Kirchgemeinde dies rechtfertigt oder für die pfarramtliche Tätigkeit besondere Verhältnisse vorliegen.
 
-Sind mehrere Kirchgemeinden an einer zeitlich befristeten Pfarrstelle beteiligt, so trifft der Kirchenrat die für das Zusammenwirken dieser Kirchgemeinden nötigen Anordnungen.
+###### § 6 b. Besondere Verhältnisse
 
-###### § 6 Beschluss
+Als besondere Verhältnisse für die pfarramtliche Tätigkeit gelten:
 
-<sup>1</sup> Im Beschluss des Kirchenrates werden Beginn und Dauer der zeitlich befristeten Pfarrstelle sowie allfällige besondere Bedingungen festgelegt. Die Errichtung erfolgt in der Regel auf den 1. Mai.
+- a. eine besonders anspruchsvolle soziale Struktur der Kirchgemeinde, insbesondere aufgrund einer ausgeprägten Fluktuation unter den Gemeindegliedern oder eines ausgeprägt multireligiösen Umfelds,
+- b. durch die Gemeindestruktur bedingte Aufteilung der kirchlichen Dienste und Veranstaltungen auf verschiedene Gemeindeteile,
+- c. mehrere oder grosse Alters- und Pflegeheime mit einem erheblichen Anteil von auswärtigen Bewohnerinnen und Bewohnern, soweit die Betreuung vom Pfarramt der gesuchstellenden Kirchgemeinde aus zu geschehen hat,
+- d. Spitäler, Pflegezentren und Kliniken ohne Reformierte Spitalseelsorge, soweit die Betreuung vom Pfarramt der gesuchstellenden Kirchgemeinde aus zu geschehen hat,
+- e. ausgeprägte Zentrumsfunktion der Kirchgemeinde mit Aufgaben von übergemeindlicher Bedeutung,
+- f. andere aussergewöhnliche Anforderungen an die pfarramtliche Tätigkeit in der Kirchgemeinde.
 
-<sup>2</sup> Lautet der Beschluss auf Abweisung oder enthält er wesentliche Abweichungen vom Gesuch der Kirchenpflege, so ist er mit Begründung und Rechtsmittelbelehrung zu eröffnen.
+###### § 7 Zuteilungskriterien
 
-# III. Dauer, Verlängerung und Aufhebung
+<sup>1</sup> Eine Ergänzungspfarrstelle kann errichtet oder verlängert werden, wenn
 
-###### § 7 Dauer
+- a. die Mitgliederzahl einer Kirchgemeinde nahe der Grenze liegt, die gemäss Art. 116 Abs. 3 KO den Anspruch auf eine weitere volle Pfarrstelle begründet,
+- b. in einer Kirchgemeinde mindestens zwei Voraussetzungen gemäss § 6 gegeben sind,
+- c. in einer Kirchgemeinde die Mitgliederzahl pro volle Pfarrstelle erheblich über der Zahl liegt, die sich aus dem Verhältnis der Mitgliederzahl der Landeskirche zur Zahl der vollen Pfarrstellen in der Landeskirche ergibt, und mindestens eine Voraussetzung gemäss § 6 gegeben ist.
 
-Die Stelle wird auf höchstens drei Jahre errichtet.
+<sup>2</sup> Berücksichtigt wird:
 
-###### § 8 Verlängerung, Aufhebung
+- a. die Anzahl bestehender ordentlicher Pfarrstellen in der betreffenden Kirchgemeinde,
+- b. die Anzahl und der Umfang bestehender Stellen im diakonischen oder katechetischen Dienst in der betreffenden Kirchgemeinde,
+- c. ob sich eine Kirchgemeinde in besonderem Mass nachhaltig für den Aufbau der Gemeinde einsetzt und dabei überprüfbare Ergebnisse ausweist,
+- d. in den Fällen von Abs. 1 lit. b und c sowie Abs. 2 lit. a–c die Mitgliederzahl der Kirchgemeinde im Verhältnis zu den nachgewiesenen besonderen Verhältnissen.
 
-<sup>1</sup> Der Kirchenrat entscheidet spätestens sechs Monate vor Ablauf einer zeitlich befristeten Pfarrstelle über deren Verlängerung oder Aufhebung. Kirchenpflege und Bezirkskirchenpflege werden vorher rechtzeitig zur Stellungnahme eingeladen.
+###### § 8 Zeitpunkt und Dauer
 
-<sup>2</sup> Eine zeitlich befristete Pfarrstelle endet auf jeden Fall auf den Zeitpunkt der Errichtung einer neuen Pfarrstelle gemäss § 18 des Kirchengesetzes[^2].
+<sup>1</sup> Die Errichtung oder Verlängerung einer Ergänzungspfarrstelle erfolgt auf Beginn einer Amtsdauer.
 
-# IV. Gemeinsame Bestimmungen, Rechtsmittel und Schlussbestimmung
+<sup>2</sup> Ergänzungspfarrstellen werden auf Amtsdauer oder auf bestimmte Dauer errichtet, längstens aber bis zum Ablauf der Amtsdauer gemäss Art. 21 Abs. 1 KO.
 
-###### § 9 Rechte und Pflichten der Pfarrer
+###### § 9 Stellenpensum
 
-Die Inhaber der zeitlich befristeten Pfarrstellen stehen, abgesehen von der Wahl durch den Kirchenrat und der besonderen Amtsdauer, in gleichen Rechten und Pflichten wie die übrigen Gemeindepfarrer. Für Wählbarkeit, Besoldung und Vorbereitung der Pfarrwahl gelten die Kirchenordnung[^3] sowie sinngemäss die bestehenden staatlichen und kirchlichen Verordnungen.
+<sup>1</sup> Das Stellenpensum einer Ergänzungspfarrstelle beträgt mindestens 30%.
 
-###### § 10 Bekanntgabe der Beschlüsse
+<sup>2</sup> Ein tieferes Stellenpensum ist zulässig, wenn das Pensum der Ergänzungspfarrstelle zusammen mit jenem einer ordentlichen oder gemeindeeigenen Pfarrstelle in derselben Kirchgemeinde mindestens 30% beträgt.
 
-Von allen Errichtungs-, Verlängerungs- und Aufhebungsbeschlüssen des Kirchenrates erhalten die gesuchstellende Kirchenpflege, die zuständige Bezirkskirchenpflege, der Dekan und die Direktion des Innern eine Ausfertigung.
+###### § 10 Mehrere Kirchgemeinden
 
-###### § 11 Wiedererwägung und Rekurs
+Sind mehrere Kirchgemeinden an einer Ergänzungspfarrstelle beteiligt, so trifft der Kirchenrat in Absprache mit diesen die für das Zusammenwirken nötigen Anordnungen.
 
-<sup>1</sup> Wird dem Gesuch einer Kirchenpflege auf Errichtung oder Verlängerung einer zeitlich befristeten Pfarrstelle nicht entsprochen, so kann die Kirchenpflege innert 30 Tagen ein begründetes Wiedererwägungsgesuch stellen.
+# C. Verfahren
 
-<sup>2</sup> Gegen die Abweisung des Wiedererwägungsgesuchs ist der Rekurs der Kirchenpflege an die Landeskirchliche Rekurskommission möglich.
+###### § 11 Zuständigkeit
 
-###### § 12 Schlussbestimmung
+Der Kirchenrat errichtet und verlängert Ergänzungspfarrstellen auf Gesuch hin und legt ihren Umfang im Einzelfall fest.
 
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch die Kirchensynode auf den gleichen Zeitpunkt wie die mit Volksabstimmung vom 8. Juni 1980 revidierten Bestimmungen des Kirchengesetzes[^2] in Kraft[^4] und ersetzt alle früheren Bestimmungen über die Pfarrhelferstellen, insbesondere das Reglement vom 21. September 1960 betreffend Errichtung von Pfarrhelferstellen und die Wahl von Pfarrhelfern.
+###### § 12 Gesuche
 
-<sup>2</sup> Sofern der Kirchenrat bei künftigen Revisionen dieser Verordnung nichts anderes bestimmt, treten diese jeweils mit dem Genehmigungsbeschluss der Kirchensynode in Kraft.
+<sup>1</sup> Die Kirchenpflege reicht ein Gesuch um Errichtung oder Verlängerung einer Ergänzungspfarrstelle dem Kirchenrat bis spätestens 15. Juni vor dem Jahr ein, in dem die Stelle errichtet oder verlängert werden soll.
 
-<sup>3</sup> Die gemäss § 7 dieser Verordnung laufende Dauer der Stellen wird bis 30. Juni 2010 verlängert.[^5]
+<sup>2</sup> Dem Gesuch sind beizugeben:
 
-[^1]: OS 47, 544 und GS I, 740. Vom Kirchenrat erlassen.
-[^2]: LS 181.11.
-[^3]: LS 181.12.
-[^4]: In Kraft seit 1. Juni 1987.
-[^5]: Fassung gemäss B vom 14. Januar 2009 (OS 64, 124). In Kraft seit 1. Mai 2009.
+- a. der Protokollauszug über den Beschluss der Kirchgemeindeversammlung betreffend die Übernahme der Leistungen im Zusammenhang mit der Wohnsitzpflicht sowie der Amtswohnung und den Amtsräumen gemäss Art. 122 und 247 KO,
+- b. eine Aufstellung über die Anzahl und die Stellenpensen der Angestellten im kirchenmusikalischen, diakonischen und katechetischen Dienst der Kirchgemeinde,
+- c. eine Darlegung der besonderen Verhältnisse gemäss § 6 und ein Bericht im Sinn von § 7 Abs. 2 lit. b.
+
+###### § 13 Bezirkskirchenpflege
+
+<sup>1</sup> Der Kirchenrat holt zu einem Gesuch um Errichtung oder Verlängerung einer Ergänzungspfarrstelle bei der zuständigen Bezirkskirchenpflege eine Stellungnahme ein.
+
+<sup>2</sup> Die Bezirkskirchenpflege überprüft insbesondere das Vorliegen der geltend gemachten besonderen Verhältnisse gemäss § 6.
+
+###### § 14 Entscheid – a. Inhalt
+
+Der Kirchenrat hält in seinem Beschluss Beginn und Dauer einer Ergänzungspfarrstelle sowie allfällige Auflagen und Bedingungen fest.
+
+###### § 15 b. Zeitpunkt
+
+Der Kirchenrat beschliesst spätestens acht Monate vor Beginn der Amtsdauer der Ergänzungspfarrstellen über deren Errichtung oder Verlängerung.
+
+###### § 16 c. Mitteilung
+
+Der Kirchenrat teilt den Beschluss betreffend Errichtung und Verlängerung von Ergänzungspfarrstellen der gesuchstellenden Kirchenpflege, der zuständigen Bezirkskirchenpflege, der Dekanin oder dem Dekan im Bezirk sowie dem Kirchgemeindeverband mit, dem die gesuchstellende Kirchgemeinde angehört.
+
+###### § 17 Einsprache
+
+<sup>1</sup> Wird einem Gesuch um Errichtung oder Verlängerung einer Ergänzungspfarrstelle nicht oder nicht vollumfänglich entsprochen, so kann die Kirchenpflege beim Kirchenrat binnen 30 Tagen seit der Mitteilung Einsprache erheben.
+
+<sup>2</sup> Eine Einsprache verpflichtet den Kirchenrat, seinen Beschluss uneingeschränkt zu überprüfen und über das Gesuch nochmals zu entscheiden.
+
+<sup>3</sup> Der Einspracheentscheid unterliegt dem Rekurs.
+
+# D. Überprüfung und Aufhebung
+
+###### § 18 Überprüfung
+
+Eine Ergänzungspfarrstelle wird während der Amtsdauer oder der bewilligten Dauer überprüft, wenn
+
+- a. die Voraussetzungen wegfallen, die gemäss §§ 6 und 7 zur Errichtung der Ergänzungspfarrstelle geführt haben,
+- b. sie infolge Entlassung der Stelleninhaberin oder des Stelleninhabers aus dem Amt gemäss Art. 132 und 133 KO frei wird.
+
+###### § 19 Aufhebung
+
+<sup>1</sup> Eine Ergänzungspfarrstelle wird während der Amtsdauer oder der bewilligten Dauer auf den Zeitpunkt aufgehoben,
+
+- a. in dem die Überprüfung nach § 18 ergeben hat, dass die Voraussetzungen gemäss §§ 6 und 7 nicht mehr erfüllt sind,
+- b. auf den hin eine ordentliche Pfarrstelle gemäss Art. 116 Abs. 3 KO errichtet werden kann.
+
+<sup>2</sup> Ist eine Ergänzungspfarrstelle nicht besetzt und unterlässt eine Kirchgemeinde während mehr als sechs Monaten Schritte im Blick auf die Besetzung dieser Ergänzungspfarrstelle, so kann der Kirchenrat diese aufheben.
+
+###### § 20 Verfahren
+
+<sup>1</sup> Der Kircherat hört die betreffende Kirchenpflege und die zuständige Bezirkskirchenpflege an, bevor er gemäss § 19 Abs. 1 lit. a über die Aufhebung einer Ergänzungspfarrstelle beschliesst.
+
+<sup>2</sup> Inhalt, Zeitpunkt und Mitteilung des Beschlusses des Kirchenrates richten sich nach §§ 14–16.
+
+<sup>3</sup> Gegen den Beschluss des Kirchenrates kann Einsprache gemäss § 17 geführt werden.
+
+# E. Schluss- und Übergangsbestimmungen
+
+###### § 21 Aufhebung bisherigen Rechts
+
+Die Verordnung über Errichtung, Dauer und Aufhebung von zeitlich befristeten Pfarrstellen (gestützt auf § 19 des Gesetzes über die evangelisch-reformierte Landeskirche vom 7. Juli 1963 in der Fassung vom 8. Juni 1980) vom 11. Juni 1980 sowie alle widersprechenden Verordnungen, Richtlinien, Weisungen und Beschlüsse der Kirchensynode und des Kirchenrates werden mit dem Inkrafttreten dieser Verordnung aufgehoben.
+
+###### § 22 Hängige Gesuche
+
+Diese Verordnung ist auf die im Zeitpunkt ihres Inkrafttretens hängigen Gesuche um Errichtung oder Verlängerung einer Ergänzungspfarrstelle anwendbar.
+
+###### § 23 Inkrafttreten
+
+Diese Verordnung tritt nach der Genehmigung durch die Kirchensynode[^3] auf den vom Kirchenrat bestimmten Zeitpunkt in Kraft[^4].
+
+[^1]: OS 66, 339; Begründung siehe ABl 2011, 378.
+[^2]: LS 181.10.
+[^3]: Von der Kirchensynode genehmigt am 15. Juni 2010.
+[^4]: Inkrafttreten: 1. Juli 2011.
