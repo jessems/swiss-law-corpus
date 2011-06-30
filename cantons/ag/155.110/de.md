@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.110"
 title: "Dekret über die Organisation des Obergerichts, des Handelsgerichts, des Versicherungsgerichts und des Verwaltungsgerichts"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.110/versions/914/show_as_json"
+version: "2011-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.110/versions/1093/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/519"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Organisation des Obergerichts, des Handelsgerichts, des Vers
 
 (Gerichtsorganisationsdekret, GOD)
 
-Vom 23.06.1987 (Stand 01.01.2011)
+Vom 23.06.1987 (Stand 01.07.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -226,6 +226,7 @@ besetzt.
 <sup>2</sup> Sie entscheidet
 
 - a) \* …
+- a<sup>bis</sup>) \* über den Ausstand der Mehrzahl der Richterinnen und Richter des Spezialverwaltungsgerichts beziehungsweise einer Kammer oder Kommission des Obergerichts, des Handelsgerichts, des Versicherungsgerichts oder des Verwaltungsgerichts;
 - b) über die Entbindung der Oberrichter sowie der Gerichtsschreiber und des Kanzleipersonals des Obergerichts vom Amtsgeheimnis (§ 17 GOG, Art. 320 Ziff. 2 StGB);
 - c) \* …
 - d) über den Ausschluss von Gerichtsberichterstattern (§ 15 Abs. 3 GOG);
@@ -444,6 +445,7 @@ Bd. 12 S. 433
 | 23.03.2010 | 01.01.2011 | § 36 Abs. 3, lit. r) | geändert | 2010/5-08 |
 | 23.03.2010 | 01.01.2011 | § 38 | aufgehoben | 2010/5-08 |
 | 23.03.2010 | 01.01.2011 | § 53a Abs. 1 | geändert | 2010/5-08 |
+| 10.05.2011 | 01.07.2011 | § 36 Abs. 2, lit. a<sup>bis</sup>) | eingefügt | 2011/3-26 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -489,6 +491,7 @@ Bd. 12 S. 433
 | § 35 | 11.11.1997 | 01.03.1998 | totalrevidiert | 1997 S. 366 |
 | § 36 | 11.11.1997 | 01.03.1998 | totalrevidiert | 1997 S. 366 |
 | § 36 Abs. 2, lit. a) | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
+| § 36 Abs. 2, lit. a<sup>bis</sup>) | 10.05.2011 | 01.07.2011 | eingefügt | 2011/3-26 |
 | § 36 Abs. 2, lit. c) | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
 | § 36 Abs. 3, lit. a) | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
 | § 36 Abs. 3, lit. l) | 27.03.2001 | 01.04.2001 | geändert | 2001 S. 133 |
