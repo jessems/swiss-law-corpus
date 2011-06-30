@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX B/22/1"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/32927/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/32928/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6738"
 format: "pdf"
 ---
@@ -84,18 +84,19 @@ Für die Ausübung einer gastgewerblichen Tätigkeit gemäss Artikel 2 dieses
 Gesetzes und für den Betrieb eines Raucherlokals gemäss den Bestimmungen des Bundesgesetzes zum Schutz vor Passivrauchen ist dem Gemeinderat ein Bewilligungsgesuch einzureichen.
 Art. 7*
 Zuständigkeit
-1 Der Gemeinderat ist für die Erteilung und den Entzug der Bewilligung
+1
+
+Der Gemeinderat ist für die Erteilung und den Entzug der Bewilligung
 zuständig.
 2
 Er holt vor der Erteilung die Stellungnahmen der glarnerischen Fachstelle
 für Brandschutz und Feuerwehr (KSV) sowie der für die Lebensmittelkontrolle und der für Gesundheitsförderung und Prävention zuständigen
 Verwaltungsbehörde ein.
-
 Art. 8
 Bewilligung
-1
+1 Die
 
-Die Bewilligung bezieht sich auf eine bestimmte Person und einen bestimmten Betrieb oder Anlass.
+Bewilligung bezieht sich auf eine bestimmte Person und einen bestimmten Betrieb oder Anlass.
 2 Sie wird in der Regel auf unbestimmte Zeit erteilt.
 2
 
@@ -127,17 +128,15 @@ Gebrauch gemacht wurde.
 B. Schliessungszeit
 Art. 12
 Grundsatz
-1
-
-Die Schliessungszeit dauert von 24.00 Uhr bis 5.00 Uhr.
-Beherbergungsbetrieben dürfen Speisen und Getränke an übernachtende Gäste ohne zeitliche Einschränkung abgegeben werden.
-2 In
+1 Die Schliessungszeit dauert von 24.00 Uhr bis 5.00 Uhr.
+2 In Beherbergungsbetrieben dürfen Speisen und Getränke an übernachtende Gäste ohne zeitliche Einschränkung abgegeben werden.
 
 Art. 13
 Ausnahmen
 1
 
 Der Beginn der Schliessungszeit kann für Freitag/Samstag und Samstag/Sonntag auf 1.00 Uhr festgelegt werden.
+
 1. 7. 2010 – 35
 
 3
@@ -154,10 +153,12 @@ b. örtliche Lage des Betriebes;
 c. Art und Umfang des Betriebes.
 Er kann eine andere Schliessungszeit bewilligen, wenn die Prüfung aller Kriterien ergibt, dass der Jugendschutz, die öffentliche Ruhe, Ordnung und
 Sicherheit gewährleistet sind.
-3 In Einzelfällen kann der Präsident oder die Präsidentin der Ortsgemeinde
+3
+In Einzelfällen kann der Präsident oder die Präsidentin der Ortsgemeinde
 für eine Veranstaltung oder einen Anlass die Schliessungszeit auf Gesuch
 hin verkürzen oder aufheben. Solche Entscheide sind endgültig.
-4 Der Gemeinderat verfügt für einzelne Betriebe kürzere Öffnungszeiten,
+4
+Der Gemeinderat verfügt für einzelne Betriebe kürzere Öffnungszeiten,
 wenn der Schutz der Jugend, die öffentliche Ruhe, Ordnung und Sicherheit
 dies erfordern.
 Art. 14
@@ -170,10 +171,11 @@ c. bei Hochzeiten in der betreffenden Gaststätte.
 C. Pflichten des Bewilligungsinhabers oder der Bewilligungsinhaberin
 Art. 15
 Betriebsführung
-1 Der Bewilligungsinhaber oder die Bewilligungsinhaberin ist für die Einhal-
+1
 
-tung der Vorschriften dieses Gesetzes verantwortlich.
-2 Er oder sie hat insbesondere
+Der Bewilligungsinhaber oder die Bewilligungsinhaberin ist für die Einhaltung der Vorschriften dieses Gesetzes verantwortlich.
+2
+Er oder sie hat insbesondere
 a. dafür zu sorgen, dass die Nachbarschaft nicht durch übermässige Einwirkungen belästigt wird;
 b. die Schliessungszeit vorher anzukünden und die Gäste zum rechtzeitigen
 Verlassen des Betriebes aufzufordern;
@@ -190,11 +192,13 @@ IX B/22/1
 
 Art. 16
 Verbot der Abgabe von alkoholischen Getränken
-1 Es dürfen keine alkoholischen Getränke abgegeben werden:
+1
+
+Es dürfen keine alkoholischen Getränke abgegeben werden:
 a. an betrunkene, psychischkranke, alkohol- oder drogenabhängige Personen;
 b. an Jugendliche unter 16 Jahren.
-2 An Jugendliche unter 18 Jahren dürfen keine gebrannten Wasser abgegeben werden.
-
+2
+An Jugendliche unter 18 Jahren dürfen keine gebrannten Wasser abgegeben werden.
 D. Besondere Bestimmungen
 Art. 17*
 Gästekontrolle
@@ -204,15 +208,15 @@ berechtigten Behörden zur Verfügung zu stellen.
 Art. 18
 Spiel und Wette
 1 Glücksspielunternehmungen richten sich nach den Bestimmungen der eidgenössischen Lotteriegesetzgebung.
-2 Der Regierungsrat erlässt für das Aufstellen von Spielautomaten sowie für
+2
+Der Regierungsrat erlässt für das Aufstellen von Spielautomaten sowie für
 die Eröffnung und den Betrieb von Spielsalons und ähnlichen Lokalen
 besondere Bestimmungen1), insbesondere zum Schutze der Jugend und zur
 Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit.
 3 Das Aufstellen von Spielautomaten sowie die Eröffnung und der Betrieb
 von Spielsalons und ähnlichen Lokalen werden durch das Departement
 nach Anhören des Gemeinderates bewilligt.
-4
-Für den Betrieb ist eine jährliche Gebühr zu entrichten, deren Höhe das
+4 Für den Betrieb ist eine jährliche Gebühr zu entrichten, deren Höhe das
 Departement festsetzt.2)
 
 III. Kleinhandel mit gebrannten Wassern
@@ -220,7 +224,10 @@ Art. 19
 Bewilligungspflicht
 Der Kleinhandel mit gebrannten Wassern ist nach Massgabe des Bundesrechts bewilligungspflichtig.
 
-1) GS IX B/22/7
+1)
+
+GS IX B/22/7
+
 2) GS IX B/22/8
 
 1. 7. 2008 – 33
@@ -233,12 +240,13 @@ Gastgewerbegesetz
 
 Art. 20
 Zuständigkeit
-1 Der Gemeinderat ist für die Erteilung und den Entzug der Bewilligung
+1
+
+Der Gemeinderat ist für die Erteilung und den Entzug der Bewilligung
 zuständig.
 2
 Er hat für die Erteilung oder den Entzug die Bestimmungen dieses Gesetzes bezüglich Bewilligung (Art. 8), Voraussetzung der Bewilligung (Art. 9)
 und Entzug der Bewilligung (Art. 10) sinngemäss anzuwenden.
-
 Art. 21
 Verbot der Abgabe von gebrannten Wassern
 Gebrannte Wasser dürfen nicht abgegeben werden
@@ -262,13 +270,14 @@ nach Art und Bedeutung des Betriebes fest.
 
 V. Öffentliche Bekanntgabe
 Art. 23
-1 Das Departement veröffentlicht einmal jährlich im Amtsblatt folgende
+1
+
+Das Departement veröffentlicht einmal jährlich im Amtsblatt folgende
 Angaben:
 a. Name und Vorname des Inhabers oder der Inhaberin einer unbefristeten
 Bewilligung;
 b. Adresse des bewilligten Betriebes;
 c. generell geänderte Öffnungszeiten.
-
 6
 
 Gastgewerbegesetz
@@ -281,25 +290,22 @@ Behörden bekanntzugeben.
 
 VI. Strafbestimmung
 Art. 24
-1
+1 Übertretungen dieses Gesetzes werden mit Haft oder Busse bestraft.
+2 Gäste, die sich während der Schliessungszeit in einem Betrieb aufhalten,
 
-Übertretungen dieses Gesetzes werden mit Haft oder Busse bestraft.
-Gäste, die sich während der Schliessungszeit in einem Betrieb aufhalten,
 verfallen in eine Busse von 20 Franken. Diese wird von der Polizei bzw. von
 einem vom Gemeinderat hiezu ermächtigten Gemeindeorgan an Ort und
 Stelle erhoben.
-3
-Logiergäste verfallen keiner Busse.
-2
+3 Logiergäste verfallen keiner Busse.
 
 VII. Rechtsschutz
 Art. 25*
-1
+1 Gegen Verfügungen des Gemeinderates und des Departements kann bin-
 
-Gegen Verfügungen des Gemeinderates und des Departements kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
-2
-Verfügungen und Entscheide des Regierungsrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes1) der Beschwerde an das Verwaltungsgericht.
-3 Die Beschwerdeinstanz gegenüber raumwirksamen Verfügungen, die in
+nen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
+2 Verfügungen und Entscheide des Regierungsrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes1) der Beschwerde an das Verwaltungsgericht.
+3
+Die Beschwerdeinstanz gegenüber raumwirksamen Verfügungen, die in
 koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz.
 
 VIII. Übergangs- und Schlussbestimmungen
@@ -314,9 +320,7 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz vom 3. Mai 1964
 über das Gastgewerbe sowie den Handel mit alkoholhaltigen Getränken
 (Wirtschaftsgesetz) aufgehoben.
 
-1)
-
-GS III G/1
+1) GS III G/1
 
 1. 7. 2010 – 35
 
@@ -343,7 +347,7 @@ Art. 6, 7 Abs. 2, 10 Bst. a in Kraft ab 2. Mai 2010 (B des RR vom
 11. Mai 2010)
 LG 2. Mai 2010
 (SBE 11. Bd. Heft 5 S. 382)
-Art. 25 Abs 3 (n) in Kraft ab 1. Januar 2011 (Raumentwicklungs- und
+Art. 25 Abs 3 (n) in Kraft ab 1. Juli 2011 (Raumentwicklungs- und
 Baugesetz)
 
 1) B des RR vom 11. Mai 1998
