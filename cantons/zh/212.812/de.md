@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "212.812"
 title: "Verordnung über die Gebühren, Kosten und Entschädigungen vor dem Sozialversicherungsgericht"
 lang: "de"
-version: "2005-04-01"
-source: "https://zh.odat.ch/cc/212.812-049.html"
+version: "2011-07-01"
+source: "https://zh.odat.ch/cc/212.812-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22327"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,91 +12,86 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Verordnung über die Gebühren, Kosten und Entschädigungen vor dem Sozialversicherungsgericht (GebV SVGer)
 
-(vom 26. Oktober 2004)[^1]
+(vom 12. April 2011)[^1][^2]
 
 Das Sozialversicherungsgericht,
 
-gestützt auf § 7 Abs. 1 lit. b des Gesetzes über das Sozialversicherungsgericht vom 7. März 1993 (GSVGer)[^2],
+gestützt auf § 7 Abs. 1 lit. b des Gesetzes über das Sozialversicherungsgericht vom 7. März 1993 (GSVGer)[^3],
 
 beschliesst:
 
-###### § 1 Geltungsbereich
+###### § 1 Gegenstand und Geltungsbereich
 
-Diese Verordnung regelt die Gebühren, Kosten und Entschädigungen für das Verfahren vor dem Sozialversicherungsgericht.
+Diese Verordnung regelt die vom Sozialversicherungsgericht festzusetzenden Gebühren, Kosten und Entschädigungen.
 
-Für gerichtliche Tätigkeiten ausserhalb von hängigen Verfahren können Kosten gemäss §§ 3–6 auferlegt werden.
+###### § 2 Gerichtsgebühr – a. Grundgebühr
 
-###### § 2 Spruchgebühr
+<sup>1</sup> Die Gerichtsgebühr beträgt zwischen Fr. 200 und Fr. 20 000. Abweichende Regelungen des Bundesrechts bleiben vorbehalten.
 
-Die Spruchgebühr beträgt zwischen Fr. 200 und Fr. 10 000. Sie wird nach dem Zeitaufwand des Gerichtes, der Schwierigkeit des Falles und der Tragweite, die dem Entscheid im Einzelfall zukommt, bemessen.
+<sup>2</sup> Die Gerichtsgebühr wird nach dem Zeitaufwand des Gerichts, der Schwierigkeit des Falls und der Tragweite, die dem Entscheid im Einzelfall zukommt, bemessen.
 
-Sie kann bis auf den doppelten Betrag erhöht werden, wenn es sich um Streitsachen von erheblichem finanziellem Interesse, aussergewöhnlichem Umfang oder besonderer Schwierigkeit oder um Streitsachen mit mehreren Parteien handelt.
+<sup>3</sup> Sie deckt auch die Kosten für Vorladungen, für die Telekommunikation und für das Schreiben und die Zustellung des Entscheids ab.
 
-Wird auf die Begründung des Entscheides verzichtet, wird die Spruchgebühr auf die Hälfte reduziert.
+###### § 3 b. Erhöhung und Herabsetzung
 
-###### § 3 Verfahrenskosten – a) Vorladungs- und Zustellungsgebühren
+<sup>1</sup> Die Gerichtsgebühr kann bis auf den doppelten Betrag erhöht werden, wenn
 
-Für die Ausfertigung und Zustellung einer Vorladung, einer Verschiebungsanzeige oder der Abnahme einer Vorladung wird eine Gebühr von Fr. 30, für alle anderen Zustellungen eine Gebühr von Fr. 20 erhoben.
+- a. die Parteien ein erhebliches finanzielles Interesse am Ausgang des Verfahrens haben,
+- b. es sich um ein aussergewöhnlich aufwendiges oder ein besonders schwieriges Verfahren handelt, oder
+- c. drei oder mehr Verfahrensbeteiligte vorhanden sind.
 
-Kosten öffentlicher Bekanntmachungen und amtlicher Zustellungen werden gesondert verrechnet.
+<sup>2</sup> Verzichten die Parteien auf die schriftliche Begründung des Entscheids, wird die Gerichtsgebühr halbiert. Mindestgebühren des Bundesrechts bleiben vorbehalten.
 
-###### § 4 b) Ausfertigungen und Kopien
+###### § 4 Kosten – a. In hängigen Verfahren
 
-Für jede Seite der ersten Ausfertigung eines Entscheides, eines Briefes oder einer Bescheinigung beträgt die Schreibgebühr Fr. 20.
+<sup>1</sup> Zusätzlich zur Gerichtsgebühr werden verrechnet:
 
-Für jede Seite einer weiteren Ausfertigung wird eine Gebühr von Fr. 1 erhoben.
+- a. Kosten öffentlicher Bekanntmachungen und amtlicher Zustellungen,
+- b. Zeugen- und Sachverständigenkosten und andere Baraufwendungen für die Beweiserhebung,
+- c. Kosten für Übersetzungen.
 
-Die Anzahl der für die Berechnung der Gebühren massgebenden Ausfertigungen richtet sich nach dem Dispositiv des Entscheides.
+<sup>2</sup> Die Entschädigung von Zeuginnen und Zeugen, Auskunftspersonen und Sachverständigen richtet sich nach der Entschädigungsverordnung der obersten kantonalen Gerichte vom 11. Juni 2002[^4].
 
-Für ausserhalb eines Verfahrens angeforderte Entscheide wird in der Regel eine Gebühr von Fr. 30 erhoben.
+<sup>3</sup> Die Entschädigung der Übersetzerinnen und Übersetzer richtet sich nach der Dolmetscherverordnung vom 26./27. November 2003[^5].
 
-###### § 5 Bescheinigungen
+###### § 5 b. Ausserhalb hängiger Verfahren
 
-Bescheinigungen, die durch Stempel auf der Ausfertigung eines Entscheides angebracht oder im Formular einer Amtsstelle eingesetzt werden können, sind einschliesslich Zustellung gebührenfrei.
+<sup>1</sup> Die Gebühr für die Zustellung einer Kopie eines Entscheids beträgt in der Regel Fr. 30.
 
-###### § 6 Barauslagen
+<sup>2</sup> Bescheinigungen, die durch Stempel auf der Ausfertigung eines Entscheids angebracht oder im Formular einer Amtsstelle eingesetzt werden können, sind einschliesslich Zustellungen kostenlos.
 
-Für Zeugen-, Sachverständigen- und andere Baraufwendungen im Zusammenhang mit der Beweiserhebung, für Übersetzung sowie für Telefongespräche und Faxübermittlungen werden die dem Gericht entstandenen Kosten verrechnet.
+<sup>3</sup> Für andere Tätigkeiten des Gerichts ausserhalb hängiger Verfahren kann es die ihm entstandenen Kosten in Rechnung stellen.
 
-Die Entschädigung der Zeugen und Zeuginnen, Auskunftspersonen und Sachverständigen richtet sich nach der Entschädigungsverordnung der obersten kantonalen Gerichte[^3].
+###### § 6 Parteientschädigung – a. Anspruch
 
-Die Entschädigung der Übersetzerinnen und Übersetzer richtet sich nach der Dolmetscherverordnung[^4].
+<sup>1</sup> Eine Entschädigung kann auch zugesprochen werden, wenn die beschwerdeführende Partei die Beschwerde zurückzieht oder wenn der Versicherungsträger den angefochtenen Entscheid zugunsten der beschwerdeführenden Partei in Wiedererwägung zieht oder sich mit ihr vergleicht.
 
-###### § 7 Parteientschädigung – a) Anspruch
+<sup>2</sup> Eine Entschädigung kann verweigert werden, wenn die obsiegende Partei den Prozess schuldhaft selbst veranlasst hat.
 
-Eine Entschädigung kann auch zugesprochen werden, wenn die beschwerdeführende Partei die Beschwerde zurückzieht, wenn der Versicherungsträger den angefochtenen Entscheid zu Gunsten der beschwerdeführenden Partei in Wiedererwägung zieht oder sich mit ihr vergleicht.
+<sup>3</sup> Die obsiegende Partei kann zur Zahlung einer Entschädigung an die unterliegende Partei verpflichtet werden, wenn sich diese wegen rechtswidrigen Verhaltens der obsiegenden zur Prozessführung veranlasst sah.
 
-Eine Entschädigung kann verweigert werden, wenn die obsiegende Partei den Prozess schuldhaft selbst veranlasst hat.
+###### § 7 b. Bemessung
 
-Die obsiegende Partei kann zur Zahlung einer Entschädigung an die unterliegende Partei verpflichtet werden, wenn sich diese wegen rechtswidrigen Verhaltens der obsiegenden zur Prozessführung veranlasst sah.
+<sup>1</sup> Für unnötigen oder geringfügigen Aufwand einer Partei wird keine Parteientschädigung zugesprochen.
 
-###### § 8 b) Bemessung
+<sup>2</sup> Wird eine Parteientschädigung beansprucht, reicht die Partei dem Gericht vor dem Endentscheid eine detaillierte Zusammenstellung über ihren Zeitaufwand und ihre Barauslagen ein. Im Unterlassungsfall setzt das Gericht die Entschädigung nach Ermessen fest.
 
-Für unnötigen oder geringfügigen Aufwand einer Partei wird keine Parteientschädigung zugesprochen.
+###### § 8 Unentgeltliche Rechtsvertretung
 
-Die Partei, die Anspruch auf Parteientschädigung erhebt, reicht dem Gericht vor dem Endentscheid eine detaillierte Zusammenstellung über ihren Zeitaufwand und ihre Barauslagen ein. Im Unterlassungsfall wird die Entschädigung nach Ermessen festgesetzt.
+Die Entschädigung der unentgeltlichen Rechtsvertretung richtet sich nach § 7.
 
-###### § 9 Entschädigung unentgeltliche Rechtsvertretung
+###### § 9 Kostenbezug
 
-Die Entschädigung der unentgeltlichen Rechtsvertretung richtet sich nach § 8.
+<sup>1</sup> Die Gerichtskasse bezieht die Gebühren, Kosten und Ordnungsbussen für das Gericht.
 
-###### § 10 Kostenbezug
+<sup>2</sup> Sie kann diese Aufgabe der Gerichtskasse des Obergerichts übertragen.
 
-Die Gerichtskasse bezieht die Gebühren, Kosten und Ordnungsbussen für das Gericht.
+###### § 10 Schlussbestimmung
 
-Sie kann das Inkasso von fälligen Ausständen der Gerichtskasse des Obergerichts übertragen.
+Die Verordnung über die Gebühren, Kosten und Entschädigungen vor dem Sozialversicherungsgericht vom 26. Oktober 2004 wird aufgehoben.
 
-###### § 11 Schlussbestimmung
-
-Diese Verordnung tritt nach der Genehmigung durch den Kantonsrat[^5] auf den vom Sozialversicherungsgericht zu bestimmenden Zeitpunkt in Kraft[^6].
-
-Auf dieses Datum wird die Verordnung über die sozialversicherungsgerichtlichen Gebühren, Kosten und Entschädigungen vom 6. Oktober 1994 aufgehoben.
-
-Mit Inkrafttreten ist die neue Verordnung auf alle hängigen Geschäfte anzuwenden.
-
-[^1]: OS 60, 152.
-[^2]: 212.81.
-[^3]: 211.12.
-[^4]: 211.17.
-[^5]: Vom Kantonsrat genehmigt am 21. März 2005.
-[^6]: In Kraft seit 1. April 2005.
+[^1]: OS 66, 829; Begründung siehe ABl 2011, 1428. Vom Kantonsrat genehmigt am 24. Oktober 2011.
+[^2]: Inkrafttreten: 1. Juli 2011.
+[^3]: LS 212.81.
+[^4]: LS 211.12.
+[^5]: LS 211.17.
