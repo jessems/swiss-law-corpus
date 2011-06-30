@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.6"
 title: "Arrêté relatif à la surveillance des institutions prenant en charge des personnes sujettes à des conduites addictives et tributaires de soins"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/62624/fr"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/62625/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11849"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ prenant en charge des personnes sujettes
 
 Etat au
 er
-1 janvier 2011
+1 juillet 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 79 de la loi de santé, du 6 février 19951);
@@ -60,8 +60,8 @@ Régime de
 l'autorisation
 
 Art. 42) Nul ne peut exploiter une institution soumise au présent arrêté sans
-être au bénéfice d'une autorisation délivrée par le service des établissements
-spécialisés (ci-après: le service).
+être au bénéfice d'une autorisation délivrée par le service des institutions pour
+adultes et mineurs (ci-après: le service).
 
 Demande
 
@@ -75,7 +75,9 @@ FO 1999 N 64
 1)
 RSN 800.1
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 juin 2011 (FO 2011 N° 27) avec
+er
+effet au 1 juillet 2011
 
 1
 
