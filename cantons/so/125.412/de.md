@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.412"
 title: "Reglement über die Geschäftsführung und Organisation des Richteramtes Bucheggberg-Wasseramt"
 lang: "de"
-version: "2006-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.412/versions/3562/show_as_json"
+version: "2011-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.412/versions/3812/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16359"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Geschäftsführung und Organisation des Richteramtes Bucheggberg-Wasseramt
 
-Vom 29.08.2006 (Stand 01.10.2006)
+Vom 29.08.2006 (Stand 01.07.2011)
 
 Das Richteramt Bucheggberg-Wasseramt
 
@@ -37,27 +37,27 @@ beschliesst:
 
 ###### § 3 Geschäftsleitung
 
-<sup>1</sup> Die Geschäftsleitung besteht aus den Amtsgerichtspräsidenten oder den Amtsgerichtspräsidentinnen und den Amtsgerichtsschreibern oder den Amtsgerichtsschreiberinnen. Bei längerer Abwesenheit werden die Amtsgerichtsschreiber oder Amtsgerichtsschreiberinnen in der Geschäftsleitung von ihren Stellvertretern oder Stellvertreterinnen vertreten.
+<sup>1</sup> Die Geschäftsleitung besteht aus den Amtsgerichtspräsidenten oder den Amtsgerichtspräsidentinnen und dem Amtsgerichtsschreiber oder der Amtsgerichtsschreiberin und dem Stellvertreter oder der Stellvertreterin der jeweils anderen Abteilung. Bei längerer Abwesenheit eines Mitglieds der Geschäftsleitung können die übrigen Mitglieder einen Ersatz bestimmen.\*
 
 <sup>2</sup> Die Geschäftsleitungssitzungen bestimmt der geschäftsleitende Amtsgerichtspräsident oder die geschäftsleitende Amtsgerichtspräsidentin von sich aus oder auf Antrag eines Mitglieds der Geschäftsleitung.
 
 <sup>3</sup> Zur Beschlussfassung ist die Anwesenheit von mindestens drei Mitgliedern erforderlich. Es gilt das relative Mehr. Bei Stimmengleichheit gibt der geschäftsleitende Amtsgerichtspräsident oder die geschäftsleitende Amtsgerichtspräsidentin den Stichentscheid.
 
-<sup>4</sup> Zur Festlegung der einheitlichen Rechtsprechung auf dem Richteramt ist die Anwesenheit der Amtsgerichtspräsidentinnen oder Amtsgerichtspräsidenten erforderlich.
+<sup>4</sup> Zur Festlegung der einheitlichen Rechtsprechung auf dem Richteramt ist die Anwesenheit beider Amtsgerichtspräsidentinnen oder Amtsgerichtspräsidenten erforderlich.\*
 
 <sup>5</sup> Einstimmige Beschlussfassung auf dem Zirkulationsweg ist möglich.
 
-<sup>6</sup> Eine Amtsgerichtsschreiberin oder ein Amtsgerichtsschreiber führt das Protokoll.
+<sup>6</sup> Der Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin oder ihr Stellvertreter oder ihre Stellvertreterin führt das Protokoll.\*
 
 ###### § 4 Aufgaben
 
 <sup>1</sup> Die Geschäftsleitung erlässt das Geschäftsreglement.
 
-<sup>2</sup> Sie ist verantwortlich für die Erstellung des Voranschlages.
+<sup>2</sup> Sie wählt in ordentlicher Besetzung den geschäftsleitenden Amtsgerichtspräsidenten oder die geschäftsleitende Amtsgerichtspräsidentin.\*
 
-<sup>3</sup> Sie beschliesst über die Anzahl der Amtsgerichtsschreiber oder Amtsgerichtsschreiberinnen auf dem Richteramt.
+<sup>3</sup> Sie ist verantwortlich für die Erstellung des Voranschlags.\*
 
-<sup>4</sup> Sie legt die Stellenbeschreibungen für die Amtsgerichtsschreiber oder die Amtsgerichtsschreiberinnen, deren Stellvertreter oder Stellvertreterinnen, die Gerichtsschreiberinnen oder Gerichtsschreiber und das Kanzleipersonal fest.
+<sup>4</sup> Sie erstellt den Stellenplan und legt die Stellenbeschreibungen für die Mitarbeitenden fest.\*
 
 <sup>5</sup> Sie bereitet die Wahlvorschläge an die Gerichtsverwaltungskommission vor für Amtsgerichtsschreiber oder Amtsgerichtsschreiberinnen, deren Stellvertreter oder Stellvertreterinnen, Gerichtsschreiber oder Gerichtsschreiberinnen und das Kanzleipersonal.
 
@@ -71,6 +71,8 @@ beschliesst:
 
 <sup>10</sup> Sie berät und unterstützt den geschäftsleitenden Präsidenten oder die geschäftsleitende Präsidentin in dessen Aufgabenbereich.
 
+<sup>11</sup> Sie regelt die generelle Prozesszuweisung an die Amtsgerichtspräsidenten oder Amtsgerichtspräsidentinnen und deren Vertretung.\*
+
 ###### § 5 Geschäftsleitender Amtsgerichtspräsident oder geschäftsleitende Amtsgerichtspräsidentin
 
 <sup>1</sup> Der geschäftsleitende Amtsgerichtspräsident oder die geschäftsleitende Amtsgerichtspräsidentin trägt die Gesamtverantwortung für das gesetzmässige, wirtschaftliche und bürgerfreundliche Handeln des Richteramtes. Er oder sie leitet die Verwaltung des Richteramtes.
@@ -79,9 +81,9 @@ beschliesst:
 
 <sup>3</sup> Er oder sie präsidiert die Geschäftsleitung.
 
-<sup>4</sup> Er oder sie vereidigt die Laienrichter und Laienrichterinnen (Amtsrichter oder Amtsrichterinnen und Arbeitsrichter oder Arbeitsrichterinnen) des Richteramtes.
+<sup>4</sup> Er oder sie vereidigt die Amtsrichter oder Amtsrichterinnen des Richteramtes.\*
 
-<sup>5</sup> Er oder sie ist den Amtsgerichtsschreibern oder den Amtsgerichtsschreiberinnen vorgesetzt und übt die Oberaufsicht über das gesamte Personal sowie alle Verwaltungsangelegenheiten aus.
+<sup>5</sup> Er oder sie ist dem Amtsgerichtsschreiber oder der Amtsgerichtsschreiberin vorgesetzt und übt die Oberaufsicht über das gesamte Personal sowie alle Verwaltungsangelegenheiten aus.\*
 
 <sup>6</sup> Er oder sie vertritt gegenüber der Gerichtsverwaltungskommission sämtliche Anträge (Voranschlag, Auslösung von Voranschlagskrediten, Rechnung, Anstellung und Kündigung von Mitarbeitern und Aushilfen, Informatik und Informatikbetreuung) und stellt die Information gegenüber der Gerichtsverwaltungskommission und dem Richteramt sicher.
 
@@ -103,35 +105,39 @@ beschliesst:
 
 <sup>3</sup> Sie sind Aufsichtsbehörde der Friedensrichter oder Friedensrichterinnen der Amtei Bucheggberg-Wasseramt.
 
-<sup>4</sup> Sie führen mit den Gerichtsschreibern oder Gerichtsschreiberinnen des Richteramtes nach Anhörung der Amtsgerichtsschreiber oder Amtsgerichtsschreiberinnen der entsprechenden Abteilung die Mitarbeiterbeurteilungsgespräche gemäss den internen Richtlinien durch.
+<sup>4</sup> Sie führen mit den Gerichtsschreibern oder Gerichtsschreiberinnen des Richteramtes nach Anhörung der Amtsgerichtsschreiberin oder des Amtsgerichtsschreibers die Mitarbeiterbeurteilungsgespräche gemäss den internen Richtlinien durch.\*
 
 ###### § 7 Amtsgerichtsschreiber oder Amtsgerichtsschreiberinnen
 
-<sup>1</sup> Jeder Abteilung steht, vorbehältlich eines anderslautenden Entscheides der Geschäftsleitung (§ 4 Abs. 4), ein Amtsgerichtsschreiber oder eine Amtsgerichtsschreiberin vor. Er oder sie wird vertreten durch den Amtsgerichtsschreiber-Stellvertreter oder die Amtsgerichtsschreiber-Stellvertreterin.
+<sup>1</sup> Der Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin leitet die Zivil- und Strafabteilung in personeller und administrativer Hinsicht. Er oder sie wird vertreten durch den Stellvertreter oder die Stellvertreterin der jeweiligen Abteilung.\*
 
-<sup>2</sup> Die Amtsgerichtsschreiber oder Amtsgerichtsschreiberinnen leiten die ihnen zugeteilten Abteilungen in personeller und in administrativer Hinsicht.
+<sup>2</sup> Er oder sie ist insbesondere zuständig für die ihm oder ihr durch die Gesetzgebung und dieses Reglement zugewiesenen Aufgaben.\*
 
-<sup>3</sup> Sie sind insbesondere zuständig für die ihnen durch die Gesetzgebung und dieses Reglement zugewiesenen Aufgaben.
+<sup>3</sup> Er oder sie erstellt zu Handen der Geschäftsleitung die Stellenpläne und die Stellenbeschreibungen, Anträge für Neueinstellungen, Aushilfen und Kündigungen von Mitarbeiterinnen oder Mitarbeitern sowie die Budgeteingaben.\*
 
-<sup>4</sup> Sie erstellen zu Handen der Geschäftsleitung die Stellenpläne und die Stellenbeschreibungen, Anträge für Neueinstellungen, Aushilfen und Kündigungen von Mitarbeiterinnen oder Mitarbeitern sowie die Budgeteingaben.
+<sup>4</sup> Er oder sie ist insbesondere verantwortlich für:\*
 
-<sup>5</sup> Sie sind insbesondere verantwortlich für:
+- a)\* die Führung der Geschäftskontrollen und der Registratur;
+- b)\* die Schriftgutverwaltung nach den gesetzlichen Weisungen;
+- c)\* die auf den Abteilungen geführten Kassen.
 
-- a) die Führung der Geschäftskontrollen und der Registratur;
-- b) die Schriftgutverwaltung nach den gesetzlichen Weisungen;
-- c) die auf der Abteilung geführten Kasse.
+<sup>5</sup> …\*
 
 # 3. Finanzkompetenzen
 
 ###### § 8
 
-<sup>1</sup> Der geschäftsleitende Amtsgerichtspräsident oder die geschäftsleitende Amtsgerichtspräsidentin teilt den Abteilungen die benötigten Mittel zu.
+<sup>1</sup> Verpflichtungen im Zusammenhang mit Fällen (wie Expertisen, Zeugengelder, Übersetzungshonorare) begründet der zuständige Gerichtspräsident oder die zuständige Gerichtspräsidentin.\*
 
-<sup>2</sup> Über deren Verwendung in den Abteilungen entscheidet die Geschäftsleitung.
+<sup>2</sup> Andere Verpflichtungen bis zum Wert von Fr. 300.- begründet der leitende Gerichtspräsident oder die leitende Gerichtspräsidentin, über diesen Wert hinausgehende Verpflichtungen die Geschäftsleitung.\*
 
-<sup>3</sup> Über Auslagen in den Prozessen (Zeugengelder, Expertisen, Übersetzerhonorare) entscheidet der jeweils zuständige Vorsitzende oder die jeweils zuständige Vorsitzende, soweit dieser Entscheid nicht delegiert ist.
+<sup>3</sup> Visa auf Rechnungen für Gutachten und andere Beweismassnahmen leistet der zuständige Gerichtsschreiber oder der Amtsgerichtsschreiber mit dem zuständigen Präsidenten, beziehungsweise deren Stellvertreter, Visa auf den übrigen Rechnungen und Buchungsbelegen ein Kanzleimitarbeiter oder Gerichtsschreiber mit dem Amtsgerichtsschreiber oder dem leitendem Gerichtspräsidenten, beziehungsweise deren Stellvertreter.\*
 
-<sup>4</sup> Über die Verteilung des LEBO entscheidet der leitende Amtsgerichtspräsident oder die leitende Amtsgerichtspräsidentin nach Rücksprache mit dem anderen Amtsgerichtspräsidenten oder der anderen Amtsgerichtspräsidentin und den Amtsgerichtsschreibern oder Amtsgerichtsschreiberinnen.
+<sup>4</sup> Die Geschäftsleitung erlässt zuhanden der Gerichtskasse jeweils aktuelle Listen der Zeichnungsberechtigten für Kreditoren- und Buchungsbelege, Zulagen- und Abzugsmeldungen sowie für deren Freigabe, mitsamt Unterschriftsmustern.\*
+
+###### § 8<sup>bis</sup>\*
+
+<sup>1</sup> Über die Verteilung des LEBO entscheidet der leitende Amtsgerichtspräsident oder die leitende Amtsgerichtspräsidentin nach Rücksprache mit dem anderen Amtsgerichtspräsidenten oder der anderen Amtsgerichtspräsidentin und dem Amtsgerichtsschreiber oder der Amtsgerichtsschreiberin.
 
 # 4. Information der Medien und der Öffentlichkeit
 
@@ -139,7 +145,7 @@ beschliesst:
 
 <sup>1</sup> Der im Prozess zuständige Amtsgerichtspräsident oder die zuständige Amtsgerichtspräsidentin entscheidet über die Art und Weise der Information der Medien und der Öffentlichkeit.
 
-<sup>2</sup> Anlaufstelle für Anfragen sind die Amtsgerichtsschreiber oder Amtsgerichtsschreiberinnen.
+<sup>2</sup> Anlaufstelle für Anfragen ist der Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin.\*
 
 <sup>3</sup> Über anderweitige Medieninformationen entscheidet der geschäftsleitende Amtsgerichtspräsident oder die geschäftsleitende Amtsgerichtspräsidentin. Er oder sie ist auch Informationsstelle im Sinne des Informations- und Datenschutzgesetzes vom 21. Februar 2001[^2] und stellt die Information gegenüber der Gerichtsverwaltungskommission und gegen innen sicher.
 
@@ -168,12 +174,60 @@ GS 101, 131
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 29.08.2006 | 01.10.2006 | Erlass | Erstfassung | GS 101, 131 |
+| 26.04.2011 | 01.07.2011 | § 3 Abs. 1 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 3 Abs. 4 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 3 Abs. 6 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 4 Abs. 2 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 4 Abs. 3 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 4 Abs. 4 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 4 Abs. 11 | eingefügt | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 5 Abs. 4 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 5 Abs. 5 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 6 Abs. 4 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 7 Abs. 1 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 7 Abs. 2 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 7 Abs. 3 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 7 Abs. 4 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 7 Abs. 4, a) | eingefügt | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 7 Abs. 4, b) | eingefügt | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 7 Abs. 4, c) | eingefügt | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 7 Abs. 5 | aufgehoben | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 8 Abs. 1 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 8 Abs. 2 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 8 Abs. 3 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 8 Abs. 4 | geändert | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 8<sup>bis</sup> | eingefügt | GS 2011,15 |
+| 26.04.2011 | 01.07.2011 | § 9 Abs. 2 | geändert | GS 2011,15 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.08.2006 | 01.10.2006 | Erstfassung | GS 101, 131 |
+| § 3 Abs. 1 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 3 Abs. 4 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 3 Abs. 6 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 4 Abs. 2 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 4 Abs. 3 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 4 Abs. 4 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 4 Abs. 11 | 26.04.2011 | 01.07.2011 | eingefügt | GS 2011,15 |
+| § 5 Abs. 4 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 5 Abs. 5 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 6 Abs. 4 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 7 Abs. 1 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 7 Abs. 2 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 7 Abs. 3 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 7 Abs. 4 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 7 Abs. 4, a) | 26.04.2011 | 01.07.2011 | eingefügt | GS 2011,15 |
+| § 7 Abs. 4, b) | 26.04.2011 | 01.07.2011 | eingefügt | GS 2011,15 |
+| § 7 Abs. 4, c) | 26.04.2011 | 01.07.2011 | eingefügt | GS 2011,15 |
+| § 7 Abs. 5 | 26.04.2011 | 01.07.2011 | aufgehoben | GS 2011,15 |
+| § 8 Abs. 1 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 8 Abs. 2 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 8 Abs. 3 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 8 Abs. 4 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
+| § 8<sup>bis</sup> | 26.04.2011 | 01.07.2011 | eingefügt | GS 2011,15 |
+| § 9 Abs. 2 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
 
 [^1]: BGS 125.12.
 [^2]: BGS 114.1.
