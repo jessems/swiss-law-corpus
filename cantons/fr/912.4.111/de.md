@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "912.4.111"
 title: "Verordnung über die Reben und den Wein"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/30696/de"
+version: "2011-07-01"
+source: "https://www.lexfind.ch/tolv/30698/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6367"
 format: "pdf"
 ---
@@ -50,13 +50,14 @@ Gegenstand
 1 Diese Verordnung regelt für die Reben und den Wein die
 Vollzugsmassnahmen im Sinne namentlich der Artikel 6 und 23 ff.
 LandwG sowie 10 ff. und 60 ff. LandwR.
-2
-Die
-in
-der
-Lebensmittelgesetzgebung
-vorgesehenen
-Spezialbestimmungen bleiben vorbehalten.
+2 Die in der Lebensmittelgesetzgebung vorgesehenen Spezialbestimmungen
+bleiben vorbehalten.
+Art. 2
+
+Zweck
+
+Mit dieser Verordnung soll dazu beigetragen werden, die Qualität und die
+Authentizität der Traube und des Weins sowie den Absatz von Weinen aus
 
 1
 
@@ -64,17 +65,16 @@ Reben und Wein – V
 
 912.4.111
 
-Art. 2
-Zweck
-Mit dieser Verordnung soll dazu beigetragen werden, die Qualität und die
-Authentizität der Traube und des Weins sowie den Absatz von Weinen aus
 den Freiburger Rebbergen Vully und Cheyres/Font zu fördern und den
 Fortbestand des Weinbausektors zu gewährleisten.
 2. KAPITEL
 Rebpflanzungen
 Art. 3
+
 Rebbauzone
+
 1 Unter Rebbauzone versteht man die Zone, die die für die Weinerzeugung
+
 geeigneten Flächen im Sinne von Artikel 2 Abs. 2 und Artikel 5 der
 Weinverordnung des Bundes zusammenfasst.
 2 Sie wird durch den Zonennutzungsplan im Sinne des Raumplanungs- und
@@ -83,21 +83,18 @@ Art. 4
 
 Rebbaukataster
 a) Definition
-Der Rebbaukataster umfasst alle Flächen, die zusammenhängend mit
-Reben bepflanzt sind und einheitlich bewirtschaftet werden (Art. 1 der
+Der Rebbaukataster umfasst alle Flächen, die zusammenhängend mit Reben
+bepflanzt sind und einheitlich bewirtschaftet werden (Art. 1 der
 Weinverordnung des Bundes), darunter:
 a) die in der Rebbauzone gelegenen Grundstücke;
 b) die ausserhalb der Rebbauzone gelegenen Parzellen, die über eine
 Anpflanzungsbewilligung nach Artikel 9 verfügen.
 Art. 5
-
 b) Erstellung und Inhalt
-
 1 Der Rebbaukataster wird auf der Grundlage des Liegenschaftskatasters
-
 erstellt.
-Für jedes im Grundbuch eingetragene Grundstück wird eine Datei
-erstellt. Diese enthält:
+2 Für jedes im Grundbuch eingetragene Grundstück wird eine Datei erstellt.
+Diese enthält:
 a) den Namen der Standortgemeinde;
 b) die Artikelnummer, die der Nummer des Grundbuchs entspricht,
 eventuell mit dem Namen des Orts oder der Flurbezeichnung;
@@ -105,24 +102,27 @@ c) den Namen und den Vornamen der Eigentümerinnen oder Eigentümer
 und der Bewirtschafterinnen oder Bewirtschafter;
 d) die Rebfläche in m2;
 e) die Rebsorte(n) und die dazugehörende Fläche;
-2
+f) die Bezeichnung(en) der Weine des Grundstücks oder der Parzelle;
+g) den Verweis, ob die Fläche für die Weinerzeugung bestimmt ist oder
+nicht.
 
 2
 
 Reben und Wein – V
 
+Art. 6
+
 912.4.111
 
-f) die Bezeichnung(en) der Weine des Grundstücks oder der Parzelle;
-g) den Verweis, ob die Fläche für die Weinerzeugung bestimmt ist oder
-nicht.
-Art. 6
 c) Gültigkeitserklärung der Daten
+
 Die erforderlichen Daten werden im Rebbaukataster erst eingetragen oder
 erfasst, nachdem sie vom Amt für Landwirtschaft (das Amt) für gültig
 erklärt worden sind.
 Art. 7
+
 d) Öffentlichkeit
+
 Wer ein Interesse glaubhaft macht, kann den Rebbaukataster einsehen.
 Art. 8
 
@@ -138,8 +138,7 @@ Pflanzungen
 
 1 Wer neue Reben im Sinne von Artikel 2 der Weinverordnung des Bundes
 
-anpflanzt, muss vorgängig bei der Direktion der Institutionen und der
-Land- und Forstwirtschaft (die Direktion) eine Bewilligung einholen.
+anpflanzt, muss vorgängig bei der Direktion der Institutionen und der Landund Forstwirtschaft (die Direktion) eine Bewilligung einholen.
 2 Grundsätzlich können Neuanpflanzungen für die Weinerzeugung nur in
 der Rebbauzone bewilligt werden.
 3 Das Anpflanzen ausserhalb der Rebbauzone kann ausnahmsweise
@@ -150,22 +149,13 @@ deren Erzeugnisse ausschliesslich dem Eigengebrauch der Bewirtschafterin
 oder des Bewirtschafters dienen, ist keine Bewilligung erforderlich, sofern
 die Bewirtschafterin oder der Bewirtschafter keine anderen Reben besitzt
 oder bewirtschaftet.
+
 Art. 10
 Erneuerung von Rebflächen
-Jede Erneuerung von Rebflächen im Sinne von Artikel 3 der
+1 Jede Erneuerung von Rebflächen im Sinne von Artikel 3 der
 Weinverordnung des Bundes innerhalb der Rebbauzone muss dem Amt
 gemeldet werden, damit sie im Rebbaukataster eingetragen werden kann.
-
-1
-
-3
-
-Reben und Wein – V
-
-912.4.111
-
 2 Das Amt erstellt die entsprechenden Musterformulare, die die für die
-
 Registrierung im Rebbaukataster wesentlichen Daten enthalten.
 Art. 11
 
@@ -175,7 +165,15 @@ Anbaumethoden
 
 sowie die Anbaumethoden werden durch die geltenden Vorschriften des
 Bundes und die Empfehlungen der betreffenden Fachstellen geregelt.
-2 Insbesondere ist jede Bewirtschafterin und jeder Bewirtschafter und
+3
+
+Reben und Wein – V
+
+912.4.111
+
+2
+
+Insbesondere ist jede Bewirtschafterin und jeder Bewirtschafter und
 gegebenenfalls die Eigentümerin oder der Eigentümer gehalten:
 a) die in der Rebbauzone gelegenen Flächen mit ertragreichen Reben zu
 bepflanzen und zu unterhalten;
@@ -186,18 +184,21 @@ geeignete
 Behandlungen
 zur
 Schädlingsbekämpfung vorzunehmen;
-c) die notwendigen Massnahmen zu treffen, um schädliche Pflanzen
-sowie Pflanzen, die eine gesundheitliche Gefahr für benachbarte
-Parzellen darstellen, zu vernichten.
+c) die notwendigen Massnahmen zu treffen, um schädliche Pflanzen sowie
+Pflanzen, die eine gesundheitliche Gefahr für benachbarte Parzellen
+darstellen, zu vernichten.
 3 Werden diese Anforderungen nicht erfüllt, so kann das Amt anordnen,
-dass die nötigen Arbeiten auf Kosten der betreffenden Personen von
-Dritten ausgeführt werden.
+dass die nötigen Arbeiten auf Kosten der betreffenden Personen von Dritten
+ausgeführt werden.
 Art. 12
+
 Rebsortenwahl
+
 1 Erlaubt sind die Rebsorten im Rebsortenverzeichnis des Bundes.
 2 Das Anpflanzen nicht erlaubter Rebsorten kann von der Direktion zu
 Versuchszwecken gestattet werden. Die Bewilligung kann an Bedingungen
 geknüpft werden.
+
 3. KAPITEL
 Bezeichnung
 Art. 13
@@ -210,29 +211,49 @@ contrôlée »;
 b) für den Rebberg Cheyres/Font die Bezeichnung « Cheyres Appellation
 d’origine contrôlée ».
 
+Art. 14
+
+b) Rebsorten
+
+Die Rebsorten, die für die Herstellung von Wein mit kontrollierter
+Ursprungsbezeichnung zugelassen sind, sind im Anhang aufgeführt.
+Art. 15
+
+c) Qualität
+
+1 Nur Weine aus Reben, die gemäss den gesetzlichen Vorschriften und den
+
+technischen Weisungen angebaut werden, können die kontrollierte
+Ursprungsbezeichnung erhalten.
+2 Sie müssen ausserdem die Anforderungen der Artikel 16–19 erfüllen.
 4
 
 Reben und Wein – V
 
 912.4.111
 
-Art. 14
-b) Rebsorten
-Die Rebsorten, die für die Herstellung von Wein mit kontrollierter
-Ursprungsbezeichnung zugelassen sind, sind im Anhang aufgeführt.
-Art. 15
-c) Qualität
-1 Nur Weine aus Reben, die gemäss den gesetzlichen Vorschriften und den
-technischen Weisungen angebaut werden, können die kontrollierte
-Ursprungsbezeichnung erhalten.
-2 Sie müssen ausserdem die Anforderungen der Artikel 16–19 erfüllen.
+3
+
+Ausserdem ist die Bewässerung der Reben ab dem Beginn des
+Farbumschlags der Beeren verboten.
 Art. 16
+
 d) Produktionsgebiete
+
+1
+
 Die in Artikel 13 festgelegten Bezeichnungen dürfen nur für Weine
 verwendet werden, die aus Trauben der Produktionsgebiete des Rebberges
 Vully bzw. des Rebberges Cheyres/Font hergestellt werden.
+2 Der Rebberg Vully umfasst die Traubenproduktionsgebiete der Freiburger
+Gemeinden Bas-Vully und Haut-Vully sowie der Waadtländer Gemeinde
+Vully-les-Lacs.
 Art. 17
+
 e) Zuckergehalt und Ertrag
+
+1
+
 Die
 natürlichen
 Mindestzuckergehalte
@@ -240,6 +261,15 @@ und
 die
 Produktionseinschränkungen, die jedes Jahr von der Direktion nach Artikel
 10 LandwR festgelegt werden, müssen eingehalten werden.
+2 Für den Rebberg Vully gelten folgende natürliche Mindestzuckergehalte:
+– Chasselas
+64° Oechsle
+– Übrige weisse Trauben
+70° Oechsle
+– Pinot noir
+75° Oechsle
+– Übrige rote Trauben
+70° Oechsle
 Art. 18
 
 f) Weinbereitung
@@ -247,37 +277,39 @@ f) Weinbereitung
 1 Die Methoden der Weinbereitung müssen den zulässigen önologischen
 
 Verfahren und Behandlungen entsprechen.
-Für den Erhalt einer kontrollierten Ursprungsbezeichnung gilt
+2 Für den Erhalt einer kontrollierten Ursprungsbezeichnung gilt
 insbesondere, dass die Moste in separaten Behältern aufbewahrt werden
 müssen, auf denen der Ursprung und die Herkunft des Weins gut sichtbar
 angegeben sind.
 2bis Für den Verschnitt dürfen nur Schweizer Weine der gleichen Farbe und
-der gleichen Kategorie verwendet werden.
-3 Die Verwendung von Eichenholzstücken zur Aromatisierung ist
-untersagt.
-2
-
+der gleichen Klasse verwendet werden.
+3 Die Verwendung von Eichenholzstücken zur Aromatisierung ist untersagt.
 Art. 19
 g) Organoleptische Qualität
 Die Weine, die eine kontrollierte Ursprungsbezeichnung erhalten sollen,
 werden einer Analyse und einer organoleptischen Prüfung unterzogen, die
-von der in Artikel 31 vorgesehenen Degustationskommission gemäss
-einem von Önologen allgemein anerkannten Qualitätsstandard
-durchgeführt werden.
+von der in Artikel 31 vorgesehenen Degustationskommission gemäss einem
+von Önologen allgemein anerkannten Qualitätsstandard durchgeführt
+werden.
 
 5
 
 Reben und Wein – V
 
+Art. 20
+
 912.4.111
 
-Art. 20
 Allgemeine Bedingungen
+
 Die Bezeichnungen nach den Artikeln 21–25 gelten nur für Traubenposten,
 die die AOC-Kriterien nach den Artikeln 13–19 erfüllen.
 Art. 21
+
 Lagebezeichnung
+
 1 Als Lagebezeichnungen können Bezeichnungen wie «Clos» (Weinberg),
+
 «Château» (Schloss) oder «Domaine» (Weingut), gefolgt von einem
 Katasternamen oder einer Flurbezeichnung, verwendet werden.
 Art. 22
@@ -292,7 +324,9 @@ Namen im Kataster aufgeführt sind.
 Parzellen ausgedehnt werden, sofern diese dieselbe Bodenqualität und
 Exposition aufweisen.
 Art. 23
+
 Flurbezeichnung
+
 Die Flurbezeichnung gilt für Weine, die aus Rebparzellen hervorgehen, die
 in einem unter diesem Namen bekannten Gebiet liegen.
 Art. 24
@@ -303,7 +337,6 @@ Domaine
 
 oder mehreren Parzellen, die eine Betriebseinheit bilden.
 2 Die Bezeichnung wird gebildet aus dem Ausdruck «Domaine» und dem
-
 Namen des Betriebsgebäudes, der Flurbezeichnung des Gebiets, in dem
 sich die Reben befinden, der Katasterbezeichnung der Parzelle oder der
 Parzellen, die das Weingut bilden, oder einem vom Bewirtschafter
@@ -312,11 +345,14 @@ gewählten Fantasienamen.
 Bezeichnung «Domaine» mit dem Namen des Eigentümers verbunden
 werden.
 Art. 25
+
 Clos
+
 1 Die Bezeichnung «Clos» wird für die Traubenernte einer oder mehrerer
+
 Parzellen verwendet, die als solche im Kataster eingetragen sind.
-2 Die Bezeichnung setzt sich aus dem Katasternamen und dem Wort
-«Clos» zusammen.
+2 Die Bezeichnung setzt sich aus dem Katasternamen und dem Wort «Clos»
+zusammen.
 
 6
 
@@ -340,12 +376,9 @@ b) Weinlesekontrolle
 1 Für die Durchführung der Kontrollen engagiert die Direktion auf Antrag
 
 der Weinbaukommissäre nach Bedarf amtliche Weinlesekontrolleure.
-Die amtlichen Weinlesekontrolleure werden vom Oberamtmann
-vereidigt.
+2 Die amtlichen Weinlesekontrolleure werden vom Oberamtmann vereidigt.
 3 Die Weinbaukommissäre bilden die amtlichen Weinlesekontrolleure aus
 und beaufsichtigen deren Tätigkeit.
-2
-
 Art. 28
 
 c) Quantitative Festlegung der Produktion
@@ -358,29 +391,30 @@ entsprechend der Referenzfläche, Rebsorte und bewilligten Menge nicht
 überschritten werden darf.
 2 Für jeden Traubenposten weist der Traubenlieferant das Quotenformular
 vor. Der amtliche Weinlesekontrolleur trägt auf der Rückseite des
-Formulars die gelieferte Menge und die Rebsorte jedes Traubenpostens
-ein. Die gelieferte Menge wird auch vom Einkellerer bestätigt.
+Formulars die gelieferte Menge und die Rebsorte jedes Traubenpostens ein.
+Die gelieferte Menge wird auch vom Einkellerer bestätigt.
 3 Die Quotenformulare müssen dem Amt am angegebenen Datum
 zurückgesandt werden.
 Art. 29
 d) Bestimmung der Qualität der Traubenernte
-Die amtlichen Weinlesekontrolleure bestimmen den natürlichen
+1 Die amtlichen Weinlesekontrolleure bestimmen den natürlichen
 Zuckergehalt auf der Grundlage eines repräsentativen Musters jedes
 Traubenpostens mit einem vom Amt für Lebensmittelsicherheit und
 Veterinärwesen kontrollierten und zugelassenen Refraktometer.
 2 Die Ergebnisse werden auf einem Formular zur Bestätigung der
 Stichprobenüberprüfung, das auch die nötigen Angaben zur Identifizierung
 des Traubenpostens enthält, festgehalten.
-1
 
 7
 
 Reben und Wein – V
 
+Art. 30
+
 912.4.111
 
-Art. 30
 Weinhandelskontrolle
+
 Die Weinhandelskontrolle richtet sich nach den besonderen Bestimmungen
 der Gesetzgebung über die Lebensmittelsicherheit.
 Art. 31
@@ -415,10 +449,10 @@ Abs. 4 der Weinverordnung des Bundes zuständig.
 Schlussbestimmungen
 Art. 35
 Nachführung des Rebbaukatasters
-Die Nachführung des Rebbaukatasters durch das Amt erfolgt bis
+1 Die Nachführung des Rebbaukatasters durch das Amt erfolgt bis
 spätestens Ende 2015.
-
-1
+2 Rebflächen ausserhalb der Rebbauzone, denen keine Bewilligung erteilt
+werden kann, müssen beseitigt werden.
 
 8
 
@@ -426,14 +460,14 @@ Reben und Wein – V
 
 912.4.111
 
-2 Rebflächen ausserhalb der Rebbauzone, denen keine Bewilligung erteilt
-
-werden kann, müssen beseitigt werden.
 3 Den Flächen, auf denen vor Inkrafttreten dieser Verordnung rechtmässig
 
 gewerblicher Weinbau betrieben wurde, wird jedoch eine Bewilligung
 erteilt.
-Art. 35a Anerkannte Bezeichnungen
+Art. 35a
+
+Anerkannte Bezeichnungen
+
 Die Bezeichnungen «Vully AOC» und «Cheyres AOC» dürfen für Weine
 aus der Weinlese 2009 und aus früheren Weinlesen verwendet werden, bis
 die Vorräte aufgebraucht sind.
@@ -450,12 +484,12 @@ Reben und Wein – V
 ANHANG (Art. 14)
 Liste der Rebsorten, die für die Erzeugung von Wein
 mit kontrollierter Ursprungsbezeichnung zugelassen sind
-
 Weisswein-Sorten
 
 Rotwein-Sorten
 
 Auxerrois
+Bouvier
 Chardonnay
 Charmont
 Chasselas
@@ -463,11 +497,14 @@ Doral
 Freiburger
 Gewürztraminer
 Johanniter
+Kerner
 Muscat
 Pinot Blanc
 Pinot Gris
 Riesling-Sylvaner
 Sauvignon blanc
+Savagnin blanc
+Seyval blanc
 Solaris
 Viognier
 
@@ -477,6 +514,7 @@ Cabernet-Sauvignon
 Carminoir
 Dakapo
 Diolinoir
+Dornfelder
 Dunkelfelder
 Gallota
 Gamaret
@@ -487,6 +525,14 @@ Mara (C41)
 Merlot
 Pinot Noir
 Regent
+Saint-Laurent
 Syrah
+Zweigelt
 
 10
+
+Reben und Wein – V
+
+912.4.111
+
+11
