@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "440.11"
 title: "Kulturförderungsverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/440.11-069.html"
+version: "2011-07-01"
+source: "https://zh.odat.ch/cc/440.11-073.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23076"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -50,7 +50,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat wählt auf Antrag der Direktion die weiteren, höchstens 20 Mitglieder der Kommission.
 
-<sup>3</sup> Die Amtsdauer beträgt vier Jahre. Wiederwahl ist einmal möglich.
+<sup>3</sup> Die Mitglieder werden der Amtsdauer des Regierungsrates folgend gewählt. Sie können längstens acht Jahre der Kommission angehören.[^3]
 
 ###### § 5 b. Sitzungen
 
@@ -88,3 +88,4 @@ Diese Verordnung tritt am 1. Juli 2010 in Kraft.
 
 [^1]: OS 65, 339; Begründung siehe ABl 2010, 1187.
 [^2]: LS 440.1.
+[^3]: Fassung gemäss RRB vom 30. März 2011 (OS 66, 398; ABl 2011, 1015). In Kraft seit 1. Juli 2011.
