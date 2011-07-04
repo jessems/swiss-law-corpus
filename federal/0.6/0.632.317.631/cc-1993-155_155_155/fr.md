@@ -4,8 +4,8 @@ sr: "0.632.317.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/155_155_155"
 title: "Accord du 10 décembre 1991 entre les pays de l'AELE et la Turquie (avec prot., d'entente, prot. et annexes)"
 lang: "fr"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/155_155_155/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-155_155_155-20110601-fr-pdf-a.pdf"
+version: "2011-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/155_155_155/20110705/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-155_155_155-20110705-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 19 mars 19922
 Instrument de ratification déposé par la Suisse le 2 avril 1992
 Entré en vigueur pour la Suisse avec effet le 1er avril 1992
 
-(Etat le 1er juin 2011)
+(Etat le 5 juillet 2011)
 
 Préambule
 La République d’Autriche, la République de Finlande, la République d’Islande,
@@ -134,8 +134,7 @@ douanière
 harmonieuse des dispositions des art. 4 à 7, 12 et 21, en tenant compte de la nécessité de réduire autant que possible les formalités auxquelles sont soumis les échanges,
 et de trouver des solutions mutuellement satisfaisantes à toutes les difficultés que
 soulève l’application de ces dispositions.
-3.5 Le Protocole D établit les règles de l’assistance administrative mutuelle en
-matière de douane.
+3. Le Protocole D établit les règles de l’assistance administrative mutuelle en matière de douane.5
 Art. 4
 
 Droits de douane à l’importation et taxes d’effet équivalent
@@ -236,6 +235,8 @@ Etat partie a pris des mesures susceptibles de créer, ou ayant déjà créé, u
 technique au commerce, afin de trouver une solution appropriée.
 3. Les Etats parties au présent Accord s’engagent à notifier les projets de réglementations techniques conformément aux dispositions de l’Accord de l’OMC sur les
 obstacles techniques au commerce7.
+4. Le Protocole E établit les règles pour la reconnaissance mutuelle en matière
+d’évaluation de la conformité des produits dans les secteurs de produit harmonisés.8
 Art. 11
 
 Echanges de produits agricoles
@@ -258,26 +259,29 @@ nature fiscale interne établissant, directement ou indirectement, une discrimin
 entre les produits d’un pays de l’AELE et les produits similaires originaires de Turquie.
 2. Les produits exportés vers le territoire de l’un des Etats parties au présent Accord
 ne peuvent bénéficier d’une ristourne d’impositions intérieures supérieure aux impositions dont ils ont été frappés directement ou indirectement.
+
+6
+7
+8
+
+Nouvelle teneur selon la D no 3/1998 du Comité mixte AELE–Turquie du 4 fév. 1998, en
+vigueur pour la Suisse depuis le 19 déc. 2002 (RO 2010 5441).
+RS 0.632.20, Annexe 1A.6
+Introduit par la D no 3/2009 du Comité mixte AELE–Turquie du 3 déc. 2009, en vigueur
+pour la Suisse depuis le 5 juillet 2011 (RO 2011 4031).
+
+5
+
+0.632.317.631
 Art. 13
+
+Régime tarifaire AELE
 
 Paiements
 
 1. Les paiements afférents aux échanges de marchandises entre un pays de l’AELE
 et la Turquie, ainsi que le transfert de ces paiements vers l’Etat partie au présent
 Accord dans lequel réside le créancier, ne sont soumis à aucune restriction.
-6
-7
-
-Nouvelle teneur selon la D no 3/1998 du Comité mixte AELE–Turquie du 4 fév. 1998, en
-vigueur pour la Suisse depuis le 19 déc. 2002 (RO 2010 5441).
-RS 0.632.20, Annexe 1A.6
-
-5
-
-0.632.317.631
-
-Régime tarifaire AELE
-
 2. Les Etats parties au présent Accord s’abstiennent de toute restriction de change
 ou administrative concernant l’octroi, le remboursement ou l’acceptation des crédits
 à court et à moyen terme couvrant des transactions commerciales auxquelles participe un résident.
@@ -294,11 +298,11 @@ fournisseurs provenant d’Etats parties au présent Accord.
 3. La formulation des modalités pratiques est confiée au Comité mixte. Ces modalités sont fixées en fonction de l’équilibre entre droits et obligations établi entre les
 Etats parties au présent Accord. Le Comité mixte fixe la portée, le calendrier et les
 règles applicables en tenant compte des solutions retenues dans ce domaine par
-l’Accord général sur les tarifs douaniers et le commerce8 ainsi que de celles qui ont
+l’Accord général sur les tarifs douaniers et le commerce9 ainsi que de celles qui ont
 été convenues avec des pays tiers.
 4. Les Etats parties au présent Accord s’efforceront d’adhérer aux accords conclus
 en la matière dans le cadre de l’Accord général sur les tarifs douaniers et le commerce.
-Art. 159
+Art. 1510
 
 Protection de la propriété intellectuelle
 
@@ -309,14 +313,11 @@ l’annexe XII du présent Accord et des accords internationaux qui y sont menti
 2. Les Etats parties au présent Accord accordent aux ressortissants des autres Etats
 parties un traitement non moins favorable que celui qu’ils réservent à leurs propres
 ressortissants. Les exemptions à cette obligation doivent être conformes aux dispositions de l’art. 3 de l’Accord de l’OMC du 15 avril 1994 sur les aspects des droits de
-propriété intellectuelle liés au commerce (accord sur les ADPIC)10.
-3. Les Etats parties au présent Accord accordent aux ressortissants des autres Etats
-parties un traitement non moins favorable que celui qu’ils réservent aux ressortissants de tout autre Etat. Les exemptions à cette obligation doivent être conformes
-aux dispositions matérielles de l’accord sur les ADPIC, notamment à ses art. 4 et 5.
+propriété intellectuelle liés au commerce (accord sur les ADPIC)11.
 
-8
 9
 10
+11
 
 6
 
@@ -329,6 +330,9 @@ Ac. entre les Etats de l’AELE et la Turquie
 
 0.632.317.631
 
+3. Les Etats parties au présent Accord accordent aux ressortissants des autres Etats
+parties un traitement non moins favorable que celui qu’ils réservent aux ressortissants de tout autre Etat. Les exemptions à cette obligation doivent être conformes
+aux dispositions matérielles de l’accord sur les ADPIC, notamment à ses art. 4 et 5.
 4. Les Etats parties au présent Accord conviennent de réviser, à la demande de l’un
 d’eux, les dispositions relatives à la protection des droits de propriété intellectuelle
 contenues dans le présent article et l’annexe XII, en vue d’améliorer les niveaux de
@@ -372,10 +376,6 @@ Aides gouvernementales
 
 1. Toute aide accordée par un Etat partie au présent Accord ou prélevée sur les ressources de l’Etat sous quelque forme que ce soit, qui fausse ou menace de fausser le
 jeu de la concurrence en favorisant certaines entreprises ou certaines productions est,
-pour autant qu’elle affecte les échanges entre un pays de l’AELE et la Turquie,
-incompatible avec le bon fonctionnement du présent Accord.
-2. Toutes les pratiques contraires aux dispositions du par. 1 sont évaluées selon les
-critères énoncés dans l’annexe X.
 
 7
 
@@ -383,6 +383,10 @@ critères énoncés dans l’annexe X.
 
 Régime tarifaire AELE
 
+pour autant qu’elle affecte les échanges entre un pays de l’AELE et la Turquie,
+incompatible avec le bon fonctionnement du présent Accord.
+2. Toutes les pratiques contraires aux dispositions du par. 1 sont évaluées selon les
+critères énoncés dans l’annexe X.
 3. En ce qui concerne l’application des par. 1 et 2, la Turquie peut, jusqu’au
 31 décembre 1995 et dans le respect de ses engagements vis-à-vis de la Communauté économique européenne,
 a)
@@ -409,7 +413,7 @@ Dumping
 1. Lorsqu’un Etat partie au présent Accord constate des pratiques de dumping dans
 les relations commerciales assujetties au présent Accord, il peut prendre contre ces
 pratiques les mesures appropriées en conformité avec l’art. VI de l’Accord général
-sur les tarifs douaniers et le commerce11 et avec les règles établies par les accords se
+sur les tarifs douaniers et le commerce12 et avec les règles établies par les accords se
 référant à cet article, dans les conditions et selon les procédures prévues à l’art. 23.
 2. Les Etats parties au présent Accord en cause s’efforceront d’adhérer aux accords
 conclus en la matière dans le cadre de l’Accord général sur les tarifs douaniers et le
@@ -423,26 +427,26 @@ d’un pays de l’AELE se produit dans une mesure ou dans des conditions qui ca
 ou risquent de causer:
 a)
 
+12
+
+8
+
 un préjudice grave aux producteurs nationaux de produits similaires ou directement concurrentiels sur le territoire de l’autre Etat partie,
 
+RS 0.632.21
+
+Ac. entre les Etats de l’AELE et la Turquie
+
 b)
+
+0.632.317.631
 
 de graves perturbations dans un secteur quelconque de l’économie ou des
 difficultés de nature à entraîner une sévère détérioration de la situation économique d’une région,
 
 l’Etat partie en question peut prendre les mesures appropriées dans les conditions et
 selon les procédures prévues à l’art. 23.
-11
-
-8
-
-RS 0.632.21
-
-Ac. entre les Etats de l’AELE et la Turquie
-
 Art. 21
-
-0.632.317.631
 
 Réexportation et pénurie grave
 
@@ -473,13 +477,23 @@ procédures prévues à l’art. 23.
 application du par. 1 avant sa mise en application et, si les circonstances le permettent, la fait examiner par le Comité mixte avant son entrée en vigueur.
 3. L’application de telles mesures par un Etat partie au présent Accord est soumise
 aux conditions prévues aux articles pertinents de l’Accord général sur les tarifs
-douaniers et le commerce12, à la Déclaration de 1991 de ce même Accord sur les
+douaniers et le commerce13, à la Déclaration de 1991 de ce même Accord sur les
 mesures commerciales prises aux fins d’équilibre de la balance des paiements, ainsi
 qu’aux instruments pertinents à venir dont les Parties seront convenues sous les auspices de l’Accord général sur les tarifs douaniers et le commerce.
 4. Le Comité mixte suit l’évolution de la situation, en particulier dans le dessein de
 prévenir toute perturbation grave du fonctionnement du présent Accord. A cette
 occasion ou à la demande d’un Etat partie, le Comité mixte se prononce sur la nécessité du maintien des mesures prises.
+
+13
+
+RS 0.632.21
+
+9
+
+0.632.317.631
 Art. 23
+
+Régime tarifaire AELE
 
 Procédures d’application des mesures de sauvegarde
 
@@ -491,16 +505,6 @@ Etats parties.
 de recourir à des mesures de sauvegarde en fait part sans délai au Comité mixte. Les
 Parties en cause communiquent à ce comité tout renseignement utile et lui prêtent
 l’assistance nécessaire en vue de l’examen du dossier. Les consultations entre les
-12
-
-RS 0.632.21
-
-9
-
-0.632.317.631
-
-Régime tarifaire AELE
-
 Parties ont lieu sans délai par devant le Comité mixte dans le dessein de trouver une
 solution mutuellement acceptable.
 3. Si, dans un délai de trois mois à compter du jour où le Comité mixte est saisi,
@@ -542,18 +546,20 @@ b)
 en vue de protéger les intérêts essentiels de sa sécurité, de s’acquitter
 d’obligations sur le plan international ou de mettre en œuvre des politiques
 nationales
-i) qui ont trait au commerce d’armes, de munitions ou de matériel de
+
+Ac. entre les Etats de l’AELE et la Turquie
+
+0.632.317.631
+
+i)
+
+qui ont trait au commerce d’armes, de munitions ou de matériel de
 guerre, et au commerce d’autres marchandises, matériaux ou services,
 tel qu’il s’exerce directement ou indirectement pour l’approvisionnement d’un établissement militaire;
 ii) qui ont trait à la non-prolifération des armes biologiques et chimiques,
 de l’armement atomique ou d’autres engins explosifs nucléaires;
 iii) en temps de guerre ou en cas d’autre grave tension internationale.
-
-Ac. entre les Etats de l’AELE et la Turquie
-
 Art. 25
-
-0.632.317.631
 
 Institution du Comité mixte
 
@@ -589,18 +595,19 @@ Clause évolutive
 
 1. Lorsqu’un Etat partie au présent Accord estime qu’il serait de l’intérêt des économies des Etats parties de développer les relations établies par l’Accord en les
 étendant à des domaines non couverts par celui-ci, il leur soumet une demande motivée.
+
+11
+
+0.632.317.631
+
+Régime tarifaire AELE
+
 Les Etats parties au présent Accord peuvent confier au Comité mixte le soin
 d’examiner cette demande et de leur formuler, le cas échéant, des recommandations.
 2. Les accords résultant de la procédure définie au par. 1 sont soumis à ratification
 ou à approbation par les Etats parties au présent Accord selon les procédures qui leur
 sont propres.
-
-11
-
-0.632.317.631
 Art. 28
-
-Régime tarifaire AELE
 
 Amendements
 
@@ -608,7 +615,7 @@ Les amendements apportés au présent Accord – autres que ceux qui sont évoqu
 par. 3 de l’art. 25 – qui sont approuvés par le Comité mixte sont soumis aux Etats
 parties pour acceptation et entrent en vigueur une fois acceptés par toutes les Parties.
 Les instruments d’acceptation sont remis au gouvernement dépositaire.
-Art. 2913
+Art. 2914
 
 Protocoles et annexes
 
@@ -643,26 +650,24 @@ Retrait et expiration
 
 1. Chacun des Etats parties peut se retirer du présent Accord moyennant notification
 écrite adressée au Dépositaire. Le retrait prend effet six mois après la date de réception de la notification par le gouvernement dépositaire.
-2. Si la Turquie se retire, l’Accord expire à la fin de la période de préavis et, si tous
-les pays de l’AELE se retirent, il expire à la fin de la période du dernier préavis reçu.
-3. Tout pays membre de l’AELE qui se retire de la Convention instituant
-l’Association européenne de libre-échange14 cesse ipso facto d’être partie au présent
-accord le jour même où son retrait prend effet.
 
-13
 14
 
 12
 
 Nouvelle teneur selon la D no 4/2000 du Comité mixte AELE–Turquie du 16 nov. 2000,
 en vigueur pour la Suisse depuis le 9 fév. 2004 (RO 2004 5169).
-RS 0.632.31
 
 Ac. entre les Etats de l’AELE et la Turquie
 
-Art. 34
-
 0.632.317.631
+
+2. Si la Turquie se retire, l’Accord expire à la fin de la période de préavis et, si tous
+les pays de l’AELE se retirent, il expire à la fin de la période du dernier préavis reçu.
+3. Tout pays membre de l’AELE qui se retire de la Convention instituant
+l’Association européenne de libre-échange15 cesse ipso facto d’être partie au présent
+accord le jour même où son retrait prend effet.
+Art. 34
 
 Entrée en vigueur
 
@@ -684,17 +689,18 @@ Art. 35
 
 Le Dépositaire
 
-Le Gouvernement de la Norvège15, agissant en qualité de gouvernement dépositaire,
+Le Gouvernement de la Norvège16, agissant en qualité de gouvernement dépositaire,
 notifie à tous les Etats qui ont signé le présent Accord ou qui y ont adhéré le dépôt
 de tout instrument de ratification, d’acceptation ou d’adhésion, l’entrée en vigueur
 du présent Accord, tout autre acte ou notification relatif au présent Accord, ou
 l’expiration dudit Accord.
-signé le présent Accord.
-Fait à Genève, le 10 décembre 1991, le texte anglais faisant foi, en un seul exemplaire qui sera déposé auprès du gouvernement de la Suède. Le gouvernement dépositaire en transmettra copie certifiée conforme à tous les Etats signataires et adhérents.
-(Suivent les signatures)
+En foi de quoi, les plénipotentiaires soussignés, dûment autorisés à cet effet, ont
+signé le présent Accord
 
 15
+16
 
+RS 0.632.31
 Nouveaux termes selon la D no 4/1996 du Comité mixte AELE–Turquie du 19 avril 1996,
 en vigueur pour la Suisse depuis le 19 déc. 2002 (RO 2010 5439).
 
@@ -703,6 +709,15 @@ en vigueur pour la Suisse depuis le 19 déc. 2002 (RO 2010 5439).
 0.632.317.631
 
 Régime tarifaire AELE
+
+Fait à Genève, le 10 décembre 1991, le texte anglais faisant foi, en un seul exemplaire qui sera déposé auprès du gouvernement de la Suède. Le gouvernement dépositaire en transmettra copie certifiée conforme à tous les Etats signataires et adhérents.
+(Suivent les signatures)
+
+14
+
+0.632.317.631
+
+Ac. entre les Etats de l’AELE et la Turquie
 
 Protocole d’entente
 Signé à Genève le 10 décembre 1991
@@ -743,7 +758,13 @@ Le 1er janvier 1996
 
 40
 
+15
+
+0.632.317.631
+
 Liechtenstein et Suisse
+
+Régime tarifaire AELE
 
 En pour-cent
 
@@ -754,12 +775,6 @@ A la date de l’entrée en vigueur de l’Accord
 Le 1er janvier 1996
 
 40
-
-14
-
-Ac. entre les Etats de l’AELE et la Turquie
-
-0.632.317.631
 
 4. Les produits couverts par les Traités de la CECA et de l’EURATOM, cités à
 l’annexe IV et originaires d’un pays de l’AELE seront soumis à des réductions des
@@ -778,7 +793,7 @@ après délibération au sein du Sous-comité sur les questions d’origine et d
 6. En ce qui concerne la Note explicative 7 de l’annexe I au Protocole B relatif à la
 définition de la notion de «produits originaires» et les méthodes de coopération
 administrative, la Turquie a informé les pays de l’AELE que l’Accord relatif à la
-mise en œuvre de l’Art. VII du GATT16, auquel la Turquie est Partie, sera appliqué
+mise en œuvre de l’Art. VII du GATT17, auquel la Turquie est Partie, sera appliqué
 en Turquie à partir du 12 février 1994. Il est par conséquent convenu que jusqu’à
 cette date, la Turquie définira la «valeur en douane» conformément à la Convention
 relative à l’évaluation en douane.
@@ -793,15 +808,21 @@ droits de propriété intellectuelle, en particulier à la lumière des résulta
 9. Compte tenu de l’évolution au sein d’autres organisations internationales et de
 leurs relations avec la Communauté économique européenne, et eu égard à
 l’importance croissante de certains domaines étroitement liés au commerce des marchandises, les pays de l’AELE et la Turquie examineront périodiquement au sein du
-Comité mixte la possibilité d’étendre leurs relations aux domaines des investissements étrangers directs et des échanges de services. Les Parties se communiqueront
-sans délai les propositions formulées à cet égard, en particulier dans leurs relations
-avec la Communauté économique européenne.
+17
 
 16
 
 RS 0.632.231.3
 
-15
+Ac. entre les Etats de l’AELE et la Turquie
+
+0.632.317.631
+
+Comité mixte la possibilité d’étendre leurs relations aux domaines des investissements étrangers directs et des échanges de services. Les Parties se communiqueront
+sans délai les propositions formulées à cet égard, en particulier dans leurs relations
+avec la Communauté économique européenne.
+
+17
 
 0.632.317.631
 
@@ -845,7 +866,7 @@ internationaux .................................................................
 Application territoriale................................................................. Art. 31
 Adhésion ...................................................................................... Art. 32
 
-16
+18
 
 Ac. entre les Etats de l’AELE et la Turquie
 
@@ -857,13 +878,13 @@ Le Dépositaire ................................................................
 
 Protocole d’entente
 
-17
+19
 
 0.632.317.631
 
 Régime tarifaire AELE
 
-Liste des annexes17
+Liste des annexes18
 Record of understanding – Protocole d’entente
 Annex I
 
@@ -907,15 +928,15 @@ Annex IX Referred to in Article 10 – Procedure for the notification of draft t
 Annex X
 Referred to in Paragraph 2 of Article 18 – Criteria for assessments in the application of Article 18 (State Aid)
 
-17
-
 18
+
+20
 
 Ces documents et leurs modifications (publiés en partie au RO 1993 155, 2004 5169)
 (à l’exception du protocole d’entente) ne sont publiés ni au RO ni au RS (voir RO 2010
 5433, 2011 2233 2235). Ils ne sont disponibles qu’en anglais et peuvent être consultés
 sur le site Internet de l’AELE à l’adresse suivante:
-http://www.efta.int/free-trade/free-trade-agreements/turkey/
+www.efta.int/free-trade/free-trade-agreements/turkey/
 
 Ac. entre les Etats de l’AELE et la Turquie
 
@@ -928,6 +949,7 @@ imports of certain products subject to the scheme for building up compulsory
 reserves
 Protocol D Concerning mutual administrative assistance in customs matters referred to in
 Article 3 (3) of the Agreement
+Protocol E Mutual recognition of Conformity Assessment of Products
 
 No 3-09
 No 2-09
@@ -960,7 +982,6 @@ No 4-96
 No 3-96
 No 2-96
 No 1-96
-No 2-93
 
 Joint Committee Decisions
 Introduction of a new Protocol E
@@ -996,13 +1017,12 @@ Amendment to Article 35 concerning the depositary of the Agreement
 Amendment to Annex VIII (deleted by Decision No 2-2004)
 Deletion of Annex VII
 Amendment to Annex VI (deleted by Decision No 9-98)
-Amendments to and corrections of technical errors in Annexes and Protocols to
-the Agreement
 
-19
+21
 
 0.632.317.631
 
+No 2-93
 No 1-93
 No 4-92
 No 2-92
@@ -1010,6 +1030,8 @@ No 1-92
 
 Régime tarifaire AELE
 
+Amendments to and corrections of technical errors in Annexes and Protocols to
+the Agreement
 State Aid – Rules for the implementation of Article 18 Paragraph 4
 Amendments to Annex II on fish and other marine products
 Establishment of a Sub-Committee on customs and origin matters
@@ -1032,7 +1054,7 @@ Turquie
 2 avril
 31 mars
 
-20
+22
 
 Entrée en vigueur
 
