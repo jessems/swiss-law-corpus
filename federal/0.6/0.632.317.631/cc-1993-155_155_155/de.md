@@ -4,8 +4,8 @@ sr: "0.632.317.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/155_155_155"
 title: "Abkommen vom 10. Dezember 1991 zwischen den EFTA-Ländern und der Türkei (mit Verständigungsprotokoll, Prot. und Anhängen)"
 lang: "de"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/155_155_155/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-155_155_155-20110601-de-pdf-a.pdf"
+version: "2011-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/155_155_155/20110705/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-155_155_155-20110705-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 19. März 1992 2
 Schweizerische Ratifikationsurkunde hinterlegt am 2. April 1992
 In Kraft getreten für die Schweiz mit Wirkung ab 1. April 1992
 
-(Stand am 1. Juni 2011)
+(Stand am 5. Juli 2011)
 
 Präambel
 Die Republik Österreich, die Republik Finnland, die Republik Island,
@@ -137,7 +137,7 @@ Bestimmungen von Artikel 4–7, 12 und 21 wirksam und aufeinander abgestimmt
 angewandt werden. Dabei berücksichtigen sie die Notwendigkeit, die dem Handel
 auferlegten Formalitäten soweit als möglich abzubauen und beidseitig zufriedenstellende Lösungen aller sich aus der Anwendung dieser Bestimmungen ergebenden
 Schwierigkeiten herbeizuführen.
-3 Protokoll D legt die Regeln der gegenseitigen Verwaltungszusammenarbeit im
+3. Protokoll D legt die Regeln der gegenseitigen Verwaltungszusammenarbeit im
 Zollbereich fest.5
 Art. 4
 
@@ -163,12 +163,7 @@ Fiskalzölle
 Bestimmungen gemäss Anhang VI, auch für die Fiskalzölle.
 2. Die Vertragsstaaten können einen Fiskalzoll oder den Fiskalanteil eines Zolles
 durch eine interne Abgabe ersetzen.
-Art. 6
 
-Ausfuhrzölle und Abgaben gleicher Wirkung
-
-1. Im Warenverkehr zwischen den EFTA-Ländern und der Türkei werden keine
-Ausfuhrzölle oder Abgaben gleicher Wirkung eingeführt.
 5
 
 Eingefügt durch Beschluss Nr. 4/2000 des Gemischten Ausschusses EFTA–Türkei vom
@@ -177,9 +172,14 @@ Eingefügt durch Beschluss Nr. 4/2000 des Gemischten Ausschusses EFTA–Türkei 
 3
 
 0.632.317.631
+Art. 6
 
 Zollbehandlung EFTA
 
+Ausfuhrzölle und Abgaben gleicher Wirkung
+
+1. Im Warenverkehr zwischen den EFTA-Ländern und der Türkei werden keine
+Ausfuhrzölle oder Abgaben gleicher Wirkung eingeführt.
 2. Vorbehältlich der Bestimmungen gemäss Anhang VII werden mit dem Inkrafttreten dieses Abkommens die Ausfuhrzölle und Abgaben gleicher Wirkung beseitigt.
 Art. 7
 
@@ -217,7 +217,6 @@ Waren beschafft und vermarktet werden, keine Diskriminierung zwischen Staatsange
 zuständigen Behörden der Vertragsstaaten Ein- oder Ausfuhren zwischen den Vertragsstaaten rechtlich oder tatsächlich, mittelbar oder unmittelbar überwachen,
 lenken oder wirksam beeinflussen. Diese Bestimmungen gelten auch für Monopole,
 die der Staat Dritten überträgt.
-
 4
 
 Abk. zwischen den EFTA-Ländern und der Türkei
@@ -237,6 +236,7 @@ den Fall, dass ein Vertragsstaat der Ansicht ist, dass ein anderer Vertragsstaat
 3. Die Vertragsstaaten verpflichten sich, Entwürfe zu technischen Regelungen
 im Einklang mit den Bestimmungen des WTO-Übereinkommens über technische
 Handelshemmnisse7 zu notifizieren.
+4. Protokoll E legt die Regeln für die gegenseitige Anerkennung von Konformitätsbewertungen von Produkten in harmonisierten Produktesektoren fest.8
 Art. 11
 
 Handel mit landwirtschaftlichen Erzeugnissen
@@ -257,26 +257,28 @@ bewirken.
 2. Für Erzeugnisse, die in einen der Vertragsstaaten ausgeführt werden, darf keine
 Erstattung für inländische Abgaben gewährt werden, die höher ist als die auf diesen
 Erzeugnissen unmittelbar oder mittelbar erhobenen Abgaben.
+
+6
+7
+8
+
+Fassung gemäss Beschluss Nr. 3/1998 des Gemischten Ausschusses EFTA–Türkei vom
+4. Febr. 1998, in Kraft für die Schweiz seit 19. Dez. 2002 (AS 2010 5441).
+SR 0.632.20 Anhang 1A.6
+Eingefügt durch Beschluss Nr. 3/2009 des Gemischten Ausschusses EFTA–Türkei vom
+3. Dez. 2009, in Kraft für die Schweiz seit 5. Juli 2011 (AS 2011 4031).
+
+5
+
+0.632.317.631
 Art. 13
+
+Zollbehandlung EFTA
 
 Zahlungen
 
 1. Die mit dem Warenverkehr zwischen einem EFTA-Land und der Türkei verbundenen Zahlungen und die Überweisung dieser Beträge in den Vertragsstaat, in dem
 der Gläubiger seinen Wohnsitz hat, sind keinen Beschränkungen unterworfen.
-
-6
-7
-
-Fassung gemäss Beschluss Nr. 3/1998 des Gemischten Ausschusses EFTA–Türkei vom
-4. Febr. 1998, in Kraft für die Schweiz seit 19. Dez. 2002 (AS 2010 5441).
-SR 0.632.20 Anhang 1A.6
-
-5
-
-0.632.317.631
-
-Zollbehandlung EFTA
-
 2. Die Vertragsstaaten wenden keine Devisen oder verwaltungsmässigen Beschränkungen betreffend die Gewährung, Rückzahlung oder Annahme von kurz- und
 mittelfristigen Krediten in Verbindung mit Handelsgeschäften an, an denen ein
 Gebietsansässiger beteiligt ist.
@@ -291,11 +293,11 @@ Verträge, welche Behörden, öffentliche Unternehmen und Privatunternehmen, den
 besondere oder ausschliessliche Rechte eingeräumt werden, abschliessen, schrittweise an.
 3. Der Gemischte Ausschuss wird mit der Ausarbeitung der einzelnen Modalitäten
 auf der Grundlage ausgewogener Rechte und Pflichten der Vertragsstaaten betraut.
-Er legt den Anwendungsbereich, den Zeitplan und die Regeln unter Berücksichtigung der im Allgemeinen Zoll- und Handelsabkommen8 und mit Drittstaaten in
+Er legt den Anwendungsbereich, den Zeitplan und die Regeln unter Berücksichtigung der im Allgemeinen Zoll- und Handelsabkommen9 und mit Drittstaaten in
 diesem Bereich getroffenen Lösungen so bald als möglich fest.
 4. Die betroffenen Vertragsparteien trachten danach, dem im Rahmen des Allgemeinen Zoll- und Handelsabkommens abgeschlossenen einschlägigen Abkommen
 beizutreten.
-Art. 159
+Art. 1510
 
 Schutz des geistigen Eigentums
 
@@ -307,13 +309,12 @@ und Nachahmung zu schützen.
 2. Die Vertragsstaaten lassen den Angehörigen eines jeden Vertragsstaates keine
 ungünstigere Behandlung zukommen als ihren eigenen Angehörigen. Ausnahmen
 von dieser Verpflichtung müssen mit den materiellen Bestimmungen von Artikel 3
-des WTO-Abkommens vom 15. April 199410 betreffend handelsbezogene Aspekte
+des WTO-Abkommens vom 15. April 199411 betreffend handelsbezogene Aspekte
 von Rechten des geistigen Eigentums (TRIPS-Abkommens) in Übereinstimmung
 stehen.
-
-8
 9
 10
+11
 
 6
 
@@ -402,13 +403,13 @@ Art. 19
 Dumping
 
 1. Stellt ein Vertragsstaat in den diesem Abkommen unterstellten Handelsbeziehungen Dumping-Praktiken fest, kann er im Einklang mit Artikel VI des Allgemeinen
-Zoll- und Handelsabkommens11 und mit den Regeln der Abkommen, die mit diesem
+Zoll- und Handelsabkommens12 und mit den Regeln der Abkommen, die mit diesem
 Artikel im Zusammenhang stehen, gemäss den in Artikel 23 festgelegten Voraussetzungen und Verfahren geeignete Massnahmen gegen diese Praktiken treffen.
 2. Die betroffenen Vertragsstaaten werden darnach trachten, den im Rahmen des
 Allgemeinen Zoll- und Handelsabkommens getroffenen einschlägigen Abkommen
 beizutreten.
 
-11
+12
 
 8
 
@@ -464,11 +465,11 @@ geeignete Massnahmen treffen.
 Absatz 1 getroffenen Massnahmen vor deren Einführung. Sofern es die Umstände
 erlauben, prüft der Gemischte Ausschuss die Massnahmen, bevor sie in Kraft treten.
 3. Die Anwendung dieser Massnahmen durch einen Vertragsstaat unterliegt den in
-den einschlägigen Artikeln des Allgemeinen Zoll- und Handelsabkommens12 vorgesehenen Bedingungen, der Erklärung des GATT aus dem Jahr 1979 betreffend
+den einschlägigen Artikeln des Allgemeinen Zoll- und Handelsabkommens13 vorgesehenen Bedingungen, der Erklärung des GATT aus dem Jahr 1979 betreffend
 Handelsmassnahmen aus Zahlungsbilanzgründen und den einschlägigen Instrumenten, welche die Vertragsparteien inskünftig im Rahmen des Allgemeinen Zoll- und
 Handelsabkommens aushandeln werden.
 
-12
+13
 
 SR 0.632.21
 
@@ -591,7 +592,7 @@ Sofern es sich nicht um Änderungen im Sinne von Artikel 25 Absatz 3 handelt, di
 vom Gemischten Ausschuss zu beschliessen sind, werden Änderungen dieses Abkommens den Vertragsstaaten zur Annahme unterbreitet; sie treten in Kraft, sobald
 sie von allen Parteien gutgeheissen worden sind. Die Annahmeurkunden werden
 beim Depositarstaat hinterlegt.
-Art. 2913
+Art. 2914
 
 Protokolle und Anhänge
 
@@ -609,7 +610,7 @@ Räumlicher Anwendungsbereich
 
 Dieses Abkommen findet im Gebiet der Vertragsstaaten Anwendung.
 
-13
+14
 
 12
 
@@ -637,7 +638,7 @@ Rücktritt und Beendigung
 dem Zeitpunkt, an welchem der Depositarstaat die Notifikation erhalten hat, wirksam.
 2. Tritt die Türkei zurück, erlischt das Abkommen nach Ablauf der Kündigungsfrist, und treten alle EFTA-Länder zurück, erlischt es nach Ablauf der letzten Kündigungsfrist.
 3. Jedes EFTA-Land, das vom Übereinkommen zur Errichtung der Europäischen
-Freihandelsassoziation14 zurücktritt, hört ipso facto am selben Tag auf, Partei dieses
+Freihandelsassoziation15 zurücktritt, hört ipso facto am selben Tag auf, Partei dieses
 Abkommens zu sein.
 Art. 34
 
@@ -660,9 +661,9 @@ Art. 35
 
 Depositar
 
-Die Regierung Norwegens15, die als Depositar handelt, notifiziert allen Staaten,
-welche dieses Abkommen unterzeichnet haben oder ihm beigetreten sind, die Hinterlegung jeder Ratifikations-, Genehmigungs- oder Beitrittsurkunde, das Inkrafttre14
-15
+Die Regierung Norwegens16, die als Depositar handelt, notifiziert allen Staaten,
+welche dieses Abkommen unterzeichnet haben oder ihm beigetreten sind, die Hinterlegung jeder Ratifikations-, Genehmigungs- oder Beitrittsurkunde, das Inkrafttre15
+16
 
 SR 0.632.31
 Formulierung gemäss Beschluss Nr. 4/1996 des Gemischten Ausschusses EFTA–Türkei
@@ -759,7 +760,7 @@ Beratungen im Unterausschuss für Ursprungs- und Zollfragen vereinbart.
 betreffend die genaue Umschreibung des Begriffes «Ursprungserzeugnisse» und das
 Verfahren für die administrative Zusammenarbeit hat die Türkei die EFTA-Länder
 wissen lassen, sie werde das Abkommen über die Durchführung von Artikel VII des
-GATT16, dem sie als Vertragspartei angehört, ab dem 12. Februar 1994 anwenden.
+GATT17, dem sie als Vertragspartei angehört, ab dem 12. Februar 1994 anwenden.
 Demzufolge besteht Einvernehmen darüber, dass die Türkei bis zu diesem Datum
 den «Zollwert» im Einklang mit dem Übereinkommen über die Bewertung von
 Waren für Zollzwecke bestimmen wird.
@@ -772,7 +773,7 @@ ist Artikel 9 spätestens vom 1. Januar 1995 an anwendbar.
 treten, um die Bestimmungen dieses Abkommens über die Rechte des geistigen
 Eigentums, namentlich im Lichte der Ergebnisse der Verhandlungen Türkei-Europäische Wirtschaftsgemeinschaft, zu verbessern.
 
-16
+17
 
 16
 
@@ -833,14 +834,15 @@ Handelsbeziehungen aufgrund anderer Vereinbarungen .................... Art. 30
 Räumlicher Anwendungsbereich ........................................................ Art. 31
 Beitritt ................................................................................................. Art. 32
 Rücktritt und Beendigung ................................................................... Art. 33
-Inkrafttreten ........................................................................................ Art. 34
-Depositar ............................................................................................. Art. 35
 
 18
 
 Abk. zwischen den EFTA-Ländern und der Türkei
 
 0.632.317.631
+
+Inkrafttreten ........................................................................................ Art. 34
+Depositar ............................................................................................ Art. 35
 
 Verständigungsprotokoll
 
@@ -850,7 +852,7 @@ Verständigungsprotokoll
 
 Zollbehandlung EFTA
 
-Liste der Anhänge17
+Liste der Anhänge18
 Record of understanding – Verständigungsprotokoll
 Annex I
 
@@ -894,7 +896,7 @@ Annex IX Referred to in Article 10 – Procedure for the notification of draft t
 Annex X
 Referred to in Paragraph 2 of Article 18 – Criteria for assessments in the application of Article 18 (State Aid)
 
-17
+18
 
 20
 
@@ -913,6 +915,7 @@ imports of certain products subject to the scheme for building up compulsory
 reserves
 Protocol D Concerning mutual administrative assistance in customs matters referred to in
 Article 3 (3) of the Agreement
+Protocol E Mutual recognition of Conformity Assessment of Products
 
 No 3-09
 No 2-09
@@ -945,7 +948,6 @@ No 4-96
 No 3-96
 No 2-96
 No 1-96
-No 2-93
 
 Joint Committee Decisions
 Introduction of a new Protocol E
@@ -981,13 +983,12 @@ Amendment to Article 35 concerning the depositary of the Agreement
 Amendment to Annex VIII (deleted by Decision No 2-2004)
 Deletion of Annex VII
 Amendment to Annex VI (deleted by Decision No 9-98)
-Amendments to and corrections of technical errors in Annexes and Protocols to
-the Agreement
 
 21
 
 0.632.317.631
 
+No 2-93
 No 1-93
 No 4-92
 No 2-92
@@ -995,6 +996,8 @@ No 1-92
 
 Zollbehandlung EFTA
 
+Amendments to and corrections of technical errors in Annexes and Protocols to
+the Agreement
 State Aid – Rules for the implementation of Article 18 Paragraph 4
 Amendments to Annex II on fish and other marine products
 Establishment of a Sub-Committee on customs and origin matters

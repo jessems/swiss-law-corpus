@@ -4,8 +4,8 @@ sr: "0.632.317.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/155_155_155"
 title: "Accordo del 10 dicembre 1991 tra i Paesi dell'AELS e la Turchia (con Prot. d'intesa, Prot. e All.)"
 lang: "it"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/155_155_155/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-155_155_155-20110601-it-pdf-a.pdf"
+version: "2011-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/155_155_155/20110705/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-155_155_155-20110705-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 30 aprile 19762
 Ratificato dalla Svizzera con strumento depositato il 2 aprile 1992
 Entrato in vigore per la Svizzera con effetto dal 1° aprile 1992
 
-(Stato 1° giugno 2011)
+(Stato 5 luglio 2011)
 
 Preambolo
 La Repubblica d’Australia, la Repubblica di Finlandia, la Repubblica d’Islanda,
@@ -233,6 +233,8 @@ qualora uno Stato Parte ritenga che un altro Stato Parte abbia adottato provvedi
 che potrebbero creare, o hanno già creato, un ostacolo tecnico al commercio.
 3. Gli Stati Parte al presente Accordo si impegnano a notificare i progetti inerenti ai
 regolamenti tecnici in conformità delle disposizioni dell’Accordo OMC sugli ostacoli tecnici agli scambi7.
+4. Il Protocollo E stabilisce le regole per il riconoscimento reciproco in materia di
+valutazione della conformità per i prodotti nei settori armonizzati.8
 Art. 11
 
 Scambio di prodotti agricoli
@@ -255,27 +257,29 @@ interna tale da creare, direttamente o indirettamente, una discriminazione tra i
 2. I prodotti esportati verso il territorio di uno degli Stati parte al presente Accordo
 non possono beneficiare di deduzioni dei dazi interni di entità superiore ai dazi di cui
 sono stati oggetto direttamente o indirettamente.
+
+6
+7
+8
+
+Nuovo testo giusta la Dec. n. 3/1998 del Comitato misto AELS–Turchia del 4 feb. 1998,
+in vigore per la Svizzera dal 19 dic. 2002 (RU 2010 5441).
+RS 0.632.20, All. 1.A.6
+Introdotto dalla Dec. n. 3/2009 del Comitato misto AELS–Turchia del 3 dic. 2009,
+in vigore per la Svizzera dal 5 lug. 2011 (RU 2011 4031).
+
+5
+
+0.632.317.631
 Art. 13
+
+Ordinamento tariffale AELS
 
 Pagamenti
 
 1. I pagamenti relativi agli scambi di merci tra un Paese dell’AELS e la Turchia,
 nonché il trasferimento di tali pagamenti verso lo Stato parte al presente Accordo nel
 quale risiede il creditore, non sono sottoposti a restrizione alcuna.
-
-6
-7
-
-Nuovo testo giusta la Dec. n. 3/1998 del Comitato misto AELS–Turchia del 4 feb. 1998,
-in vigore per la Svizzera dal 19 dic. 2002 (RU 2010 5441).
-RS 0.632.20, All. 1.A.6
-
-5
-
-0.632.317.631
-
-Ordinamento tariffale AELS
-
 2. Gli Stati parte al presente Accordo evitano qualsiasi restrizione cambiaria o
 amministrativa riguardo alla concessione, il rimborso o l’accettazione di crediti a
 corto e medio termine relativi a transazioni commerciali in cui partecipa un residente.
@@ -293,11 +297,11 @@ parte al presente Accordo.
 sono stabilite in funzione dell’equilibrio tra diritti ed obblighi esistenti tra gli Stati
 parte al presente Accordo. Il Comitato misto determina l’estensione, il calendario e
 le regole applicabili, considerando le soluzioni decise in questo ambito dall’Accordo
-generale sulle tariffe doganali e il commercio8, nonché le soluzioni decise con Paesi
+generale sulle tariffe doganali e il commercio9, nonché le soluzioni decise con Paesi
 terzi.
 4. Gli Stati parte al presente Accordo si sforzano di aderire agli accordi stipulati in
 questo settore nell’ambito dell’Accordo generale sulle tariffe doganali e il commercio.
-Art. 159
+Art. 1510
 
 Protezione della proprietà intellettuale
 
@@ -307,15 +311,11 @@ presente Accordo e degli accordi internazionali da questi menzionati.
 2. Gli Stati Parte al presente Accordo accordano ai cittadini degli altri Stati Parte un
 trattamento non meno favorevole di quello riservato ai propri cittadini. Le deroghe a
 tale obbligo devono essere conformi alle disposizioni dell’articolo 3 dell’Accordo
-dell’OMC del 15 aprile 199610 sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio (TRIPS).
-3. Gli Stati Parte al presente Accordo accordano ai cittadini degli altri Stati Parte un
-trattamento non meno favorevole di quello riservato ai cittadini di qualsiasi altro
-Stato. Le deroghe a tale obbligo devono essere conformi alle disposizioni materiali
-dell’Accordo TRIPS, in particolare agli articoli 4 e 5.
+dell’OMC del 15 aprile 199611 sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio (TRIPS).
 
-8
 9
 10
+11
 
 6
 
@@ -328,6 +328,10 @@ Acc. tra gli Stati dell’AELS e la Turchia
 
 0.632.317.631
 
+3. Gli Stati Parte al presente Accordo accordano ai cittadini degli altri Stati Parte un
+trattamento non meno favorevole di quello riservato ai cittadini di qualsiasi altro
+Stato. Le deroghe a tale obbligo devono essere conformi alle disposizioni materiali
+dell’Accordo TRIPS, in particolare agli articoli 4 e 5.
 4. Gli Stati Parte al presente Accordo convengono di modificare, su domanda di uno
 di essi, le disposizioni relative alla protezione dei diritti della proprietà intellettuale
 contenuti nel presente articolo e nell’allegato XII, al fine di migliorare il livello di
@@ -374,15 +378,16 @@ Aiuti governativi
 forma di aiuto concessa da uno Stato parte al presente Accordo o prelevata su risorse
 statali, che falsi o minacci di falsare la concorrenza favorendo talune aziende o
 talune produzioni, è incompatibile con il buon funzionamento del presente Accordo.
-2. Tutte le pratiche contrarie ai disposti del paragrafo 1 sono valutate secondo i criteri esposti nell’allegato X.
-3. Riguardo l’applicazione dei paragrafi 1 e 2, la Turchia può, fino al 31 dicembre
-1995 e nel rispetto dei suoi impegni nei confronti della Comunità economica europea:
+
 7
 
 0.632.317.631
 
 Ordinamento tariffale AELS
 
+2. Tutte le pratiche contrarie ai disposti del paragrafo 1 sono valutate secondo i criteri esposti nell’allegato X.
+3. Riguardo l’applicazione dei paragrafi 1 e 2, la Turchia può, fino al 31 dicembre
+1995 e nel rispetto dei suoi impegni nei confronti della Comunità economica europea:
 a)
 
 concedere un aiuto più vantaggioso di quello tollerato dai Paesi dell’AELS,
@@ -406,7 +411,7 @@ Dumping
 
 1. Qualora uno Stato al presente Accordo constati pratiche di dumping nelle relazioni commerciali sottoposte al presente Accordo, può adottare contro tali pratiche i
 provvedimenti necessari, conformemente all’articolo VI dell’Accordo generale sulle
-tariffe doganali e il commercio11, nonché alle regole stabilite dagli accordi relativi a
+tariffe doganali e il commercio12, nonché alle regole stabilite dagli accordi relativi a
 tale articolo, secondo le condizioni e le procedure previste nell’articolo 23.
 2. Gli Stati parte al presente Accordo direttamente implicati si sforzano di aderire
 agli accordi stipulati in questo settore, nell’ambito dell’Accordo generale sulle
@@ -422,15 +427,14 @@ a)
 
 un pregiudizio grave ai produttori nazionali di prodotti simili o direttamente
 concorrenziali sul territorio di un altro Stato parte,
-o
 
 b)
 
 gravi distorsioni in un settore qualsiasi dell’economia o difficoltà tali da causare un grave deterioramento della situazione economica di una regione,
 
-lo Stato parte implicato può adottare i provvedimenti necessari secondo le condizioni e le procedure previste nell’articolo 23.
+o
 
-11
+12
 
 8
 
@@ -438,9 +442,10 @@ RS 0.632.21
 
 Acc. tra gli Stati dell’AELS e la Turchia
 
-Art. 21
-
 0.632.317.631
+
+lo Stato parte implicato può adottare i provvedimenti necessari secondo le condizioni e le procedure previste nell’articolo 23.
+Art. 21
 
 Riesportazione e penuria grave
 
@@ -469,7 +474,7 @@ se le circostanze lo consentono, lo fa esaminare dal Comitato misto prima di tal
 data.
 3. L’applicazione di simili provvedimenti da parte di uno Stato parte al presente
 Accordo è sottoposta alle condizioni previste nei pertinenti articoli dell’Accordo
-generale sulle tariffe doganali e il commercio12, alla Dichiarazione del 1991 dello
+generale sulle tariffe doganali e il commercio13, alla Dichiarazione del 1991 dello
 stesso Accordo sui provvedimenti commerciali adottati per equilibrare la bilancia dei
 pagamenti, nonché agli strumenti pertinenti in fieri che le Parti adotteranno sotto gli
 auspici dell’Accordo generale sulle tariffe doganali e il commercio.
@@ -485,8 +490,7 @@ Procedure d’applicazione dei provvedimenti di salvaguardia
 enunciati nel presente articolo, gli Stati parte al presente Accordo si impegnano a
 risolvere i contenziosi che li dividono mediante consultazioni dirette, informando gli
 altri Stati parte.
-
-12
+13
 
 RS 0.632.21
 
@@ -593,7 +597,7 @@ Gli emendamenti al presente Accordo – eccettuati quelli menzionati nel paragra
 dell’articolo 25 – approvati dal Comitato misto sono sottoposti agli Stati parte per
 accettazione ed entrano in vigore una volta accettati da tutte le Parti. Gli strumenti
 d’accettazione sono consegnati al Governo depositario.
-Art. 2913
+Art. 2914
 
 Protocolli e allegati
 
@@ -630,10 +634,10 @@ notifica al Governo depositario.
 2. Se la Turchia si ritira, l’Accordo scade al termine del periodo di preavviso e, se
 tutti i Paesi dell’AELS si ritirano, scade al termine del periodo dell’ultimo preavviso
 ricevuto.
-3. Qualsiasi Paese membro dell’AELS che si ritira dalla Convenzione istitutiva dell’Associazione europea di libero scambio14 cessa ipso facto di essere parte al presente Accordo il giorno stesso in cui il suo ritiro diviene effettivo.
+3. Qualsiasi Paese membro dell’AELS che si ritira dalla Convenzione istitutiva dell’Associazione europea di libero scambio15 cessa ipso facto di essere parte al presente Accordo il giorno stesso in cui il suo ritiro diviene effettivo.
 
-13
 14
+15
 
 12
 
@@ -666,7 +670,7 @@ Art. 35
 
 Governo depositario
 
-Il Governo di Norvegia15, in qualità di Governo depositario, notifica a tutti gli Stati
+Il Governo di Norvegia16, in qualità di Governo depositario, notifica a tutti gli Stati
 che hanno firmato il presente Accordo o che vi hanno aderito, il deposito di ogni
 strumento di ratifica, d’accettazione o d’adesione, l’entrata in vigore del presente
 Accordo, qualsiasi altro atto o notifica relativi al presente Accordo, nonché la sua
@@ -676,7 +680,7 @@ presente Accordo.
 Fatto a Ginevra il 10 dicembre 1991, in un solo esemplare in lingua inglese depositato presso il Governo di Svezia. Il Governo depositario ne trasmetterà copia certificata conforme a tutti gli Stati firmatari ed aderenti.
 (Seguono le firme)
 
-15
+16
 
 Nuova espressione giusta la Dec. n. 4/1996 del Comitato misto AELS–Turchia del 19 apr.
 1996, in vigore per la Svizzera dal 19 dic. 2002 (RU 2010 5439).
@@ -757,7 +761,7 @@ d’origine, per l’applicazione della procedura. La data e le modalità d’in
 quest’ultima saranno definite mediante delibera in seno al Sottocomitato per le questioni d’origine e doganali.
 6. La Turchia ha comunicato ai Paesi dell’AELS, in merito alla nota esplicativa 7
 dell’Allegato I al Protocollo B relativa alla nozione di «prodotti d’origine» e alle
-modalità di collaborazione amministrativa, che l’Accordo concernente l’applicazione dell’Articolo VII del GATTI16, a cui la Turchia è partecipe, sarà applicato in
+modalità di collaborazione amministrativa, che l’Accordo concernente l’applicazione dell’Articolo VII del GATTI17, a cui la Turchia è partecipe, sarà applicato in
 questo Paese a decorrere dal 12 febbraio 1994. È quindi convenuto che sino a tale
 data la Turchia definirà il «valore in dogana» in conformità della Convenzione sulla
 valutazione in dogana.
@@ -775,7 +779,7 @@ settori strettamente legati al commercio delle merci, i Paesi AELS e la Turchia 
 loro relazioni al settore degli investimenti esteri diretti e agli scambi di servizi. Le
 Parti si comunicheranno tempestivamente le proposte formulate in merito, in particolare nei loro rapporti con la CEE.
 
-16
+17
 
 RS 0.632.231.3
 
@@ -841,7 +845,7 @@ Protocollo d’intesa
 
 Ordinamento tariffale AELS
 
-Lista degli allegati17
+Lista degli allegati18
 Record of understanding – Protocollo d’intesa
 Annex I
 
@@ -885,7 +889,7 @@ Annex IX Referred to in Article 10 – Procedure for the notification of draft t
 Annex X
 Referred to in Paragraph 2 of Article 18 – Criteria for assessments in the application of Article 18 (State Aid)
 
-17
+18
 
 18
 
@@ -906,6 +910,7 @@ imports of certain products subject to the scheme for building up compulsory
 reserves
 Protocol D Concerning mutual administrative assistance in customs matters referred to in
 Article 3 (3) of the Agreement
+Protocol E Mutual recognition of conformity assessment of products
 
 No 3-09
 No 2-09
@@ -938,7 +943,6 @@ No 4-96
 No 3-96
 No 2-96
 No 1-96
-No 2-93
 
 Joint Committee Decisions
 Introduction of a new Protocol E
@@ -974,13 +978,12 @@ Amendment to Article 35 concerning the depositary of the Agreement
 Amendment to Annex VIII (deleted by Decision No 2-2004)
 Deletion of Annex VII
 Amendment to Annex VI (deleted by Decision No 9-98)
-Amendments to and corrections of technical errors in Annexes and Protocols to
-the Agreement
 
 19
 
 0.632.317.631
 
+No 2-93
 No 1-93
 No 4-92
 No 2-92
@@ -988,6 +991,8 @@ No 1-92
 
 Ordinamento tariffale AELS
 
+Amendments to and corrections of technical errors in Annexes and Protocols to
+the Agreement
 State Aid – Rules for the implementation of Article 18 Paragraph 4
 Amendments to Annex II on fish and other marine products
 Establishment of a Sub-Committee on customs and origin matters
