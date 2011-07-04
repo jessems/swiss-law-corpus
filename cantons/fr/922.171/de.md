@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "922.171"
-title: "Verordnung über die Regulierung des Steinwildbestands im Jahr 2010"
+title: "Verordnung über die Regulierung des Steinwildbestands im Jahr 2011"
 lang: "de"
-version: "2010-08-17"
-source: "https://www.lexfind.ch/tolv/18543/de"
+version: "2011-07-05"
+source: "https://www.lexfind.ch/tolv/18545/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4333"
 format: "pdf"
 ---
 
 922.171
 Verordnung
-vom 17. August 2010
+vom 5. Juli 2011
 
-über die Regulierung des Steinwildbestands im Jahr 2010
+über die Regulierung des Steinwildbestands im Jahr 2011
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni l986 über die Jagd und den
@@ -32,72 +32,72 @@ Forstwirtschaft,
 
 beschliesst:
 Art. 1
-1 Vom 1. bis 4. September 2010 dürfen im eidgenössischen Jagdbanngebiet
-Dent-de-Lys und in seiner Umgebung 3 Stück Steinwild abgeschossen
-werden.
+1 Vom 1. bis 7. September 2011 dürfen im eidgenössischen Jagdbanngebiet
+Hochmatt-Motélon und in seiner Umgebung 5 Stück Steinwild
+abgeschossen werden.
 2 Im Falle höherer Gewalt kann das Amt für Wald, Wild und Fischerei (das
 Amt) diese Frist verlängern.
 3 Es dürfen erlegt werden:
-– 2 nicht Milch tragende Geissen im Alter von mindestens 3½ Jahren;
-– 1 Bock im Alter von 6½ bis 10½ Jahren.
+– 3 nicht Milch tragende Geissen im Alter von 3½ Jahren und mehr;
+– 2 Böcke im Alter von 6½ bis 10½ Jahren.
 
+Art. 2
+1 Diese Regulierungsjagd steht nur Jägern offen, denen vor 2011
+mindestens dreimal ein Patent A erteilt worden ist.
 1
 
-Regulierung des Steinwildbestands – V
+Regulierung des Steinwildbestands im Jahr 2011 – V
 
 922.171
 
-Art. 2
-1 Diese Regulierungsjagd steht nur Jägern offen, denen vor 2010
-mindestens dreimal ein Patent A erteilt worden ist.
 2 Die Jäger, die sich für diese Abschüsse interessieren, müssen ferner:
+
 a) im Kanton Freiburg wohnen;
 b) über die nötigen körperlichen Voraussetzungen verfügen;
-c) bis zum 1. Juli 2010 beim Amt ein schriftliches Gesuch mit der Angabe
-des Geschlechts und des Alters des gewünschten Tieres einreichen;
+c) bis zum 1. Juli 2011 beim Amt ein schriftliches Gesuch mit der Angabe
+des Geschlechts und des Alters des gewünschten Tieres eingereicht
+haben;
 d) sich gleichzeitig mit dem Gesuch verpflichten, bei der Durchführung
 des ihnen erlaubten Abschusses ständig mitzuwirken;
 e) vorgängig an einem Treffen mit einem vom Amt bestimmten Wildhüter
 teilnehmen.
 Art. 3
-Das Amt bestimmt durch Auslosung die Jäger, die diese Abschüsse
-durchführen dürfen.
-2 Die eingeschriebenen Jäger, denen in den letzten 10 Jahren kein
-Steinwild zugeteilt wurde, nehmen mit Priorität an der Auslosung teil.
 1
 
+Das Amt bestimmt durch Auslosung die Jäger, die diese Abschüsse
+durchführen dürfen.
+2 Die eingeschriebenen Jäger, denen in den letzten 10 Jahren kein Steinwild
+zugeteilt wurde, nehmen mit Priorität an der Auslosung teil.
 Art. 4
 Ausgeloste Jäger, die sich nachträglich zurückziehen, nicht zum Schuss
 kommen oder ein anderes Stück Steinwild als das bezeichnete erlegen,
 gelten als Inhaber einer Zuteilung.
 Art. 5
 1 Die Wildhüter organisieren die Regulierungsabschüsse. Sie vereinbaren
-
 mit den ausgelosten Jägern Ort und Zeit der Abschüsse.
-2 Der Transport von Waffen ist erstmals am 31. August 2010 gestattet,
-
-aber nur bis zu einer Alphütte. Im Jagdgebiet dürfen an diesem Tag keine
-Waffen mitgeführt werden.
+2 Der Transport von Waffen ist vom 31. August 2011 an gestattet, aber nur
+bis zu einer Alphütte. Im Jagdgebiet dürfen an diesem Tag keine Waffen
+mitgeführt werden.
 Art. 6
 1 Der Jäger trägt die Verantwortung für seine Schüsse allein.
-2 Unmittelbar nach dem Abschuss eines Stücks Steinwild muss der Jäger
+2 Unmittelbar nach dem Abschuss eines Stücks Steinwild muss der Jäger an
 
-das Kontrollformular ausfüllen und das Tier in sein Kontrollheft eintragen.
-Der Jäger muss das Steinwild und das Kontrollformular dem örtlichen
-Wildhüter spätestens bei der Heimkehr vorweisen. Der Wildhüter hat das
-Recht, Organproben zur Analyse zu entnehmen.
+Ort und Stelle das Kontrollformular ausfüllen und das Tier in sein
+Kontrollheft eintragen. Der Jäger muss das Steinwild und das
+Kontrollformular dem örtlichen Wildhüter spätestens bei der Heimkehr
+vorweisen. Der Wildhüter hat das Recht, Organproben zur Analyse zu
+entnehmen.
+3 Jedes Stück Steinwild, das in Abweichung vom Abschussplan erlegt wird,
+wird beschlagnahmt und zugunsten des Fonds für das Wild verkauft.
 2
 
-Regulierung des Steinwildbestands – V
+Regulierung des Steinwildbestands im Jahr 2011 – V
 
 922.171
 
-3
+4 Jedes erlegte, aber nicht mitgenommene Stück Steinwild gilt als erworben
 
-Jedes Stück Steinwild, das in Abweichung vom Abschussplan erlegt
-wird, wird beschlagnahmt und zugunsten des Fonds für das Wild verkauft.
-4 Jedes erlegte, aber nicht mitgenommene Stück Steinwild gilt als
-erworben und wird nicht ersetzt.
+und wird nicht ersetzt.
 5 Wird ein krankes Stück Steinwild erlegt, so entscheidet das Amt über
 seine Verwendung und über einen allfälligen Ersatz.
 6 Wird ein erlegtes Stück Steinwild als genussuntauglich erklärt, so wird es
@@ -125,6 +125,7 @@ Art. 8
 300 Franken für eine 3½-jährige oder ältere Steingeiss;
 800 Franken für einen 6½ bis 10½-jährigen Steinbock.
 3 Diese Gebühr wird vom Amt nach dem Abschuss eingezogen.
+
 Art. 9
 Widerhandlungen gegen die Bestimmungen dieser Verordnung gelten als
 Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG.
