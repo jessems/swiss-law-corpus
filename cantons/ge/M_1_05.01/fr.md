@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 05.01"
 title: "Règlement d’application de la loi sur les améliorations foncières"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/178446/fr"
+version: "2011-07-07"
+source: "https://www.lexfind.ch/tolv/178447/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31706"
 format: "pdf"
 ---
@@ -207,7 +207,7 @@ Art. 38 Organisation
 Art. 39 Récusation
 1 L’article 15A de la loi sur la procédure administrative, du 12 septembre 1985 (7), est applicable en matière de récusation.
 2 La récusation se fait, par écrit ou oralement, auprès du président de la commission, dans les huit jours dès la date où la partie a eu connaissance d’un cas de récusation.
-Art. 40
+Art. 40 Nouvelle convocation(8)
 Si, en raison des récusations, d’autres empêchements ou de vacance, le quorum ne peut être atteint et que l’assemblée générale n’a pas nommé de membres suppléants, le président
 de la commission avise le président du syndicat pour qu’il convoque une assemblée générale aux fins de compléter le nombre des membres de la commission.
 Art. 41 Compétences
@@ -329,7 +329,7 @@ Art. 65 Inscription de l’hypothèque légale
 2 Le comité dans un délai de 6 mois qui suit l’entrée en force du tableau de répartition des frais en requiert l’inscription au registre foncier.
 
 Section 3 Nouvel état – Immatriculation et mise en vigueur
-Art. 66
+Art. 66 Inscription(8)
 Un dossier de transfert de propriété établi par la commission de classification, dont le contenu est précisé dans des directives, est adressé au registre foncier et au service de la
 mensuration officielle(4) pour l’inscription du nouvel état.
 
@@ -410,6 +410,8 @@ R d’application de la loi sur les améliorations foncières
 a. : section 1 du chap. VIII, section 2 du chap. VIII, 75, 76, 77, 78, 79
 7. n.t. : rectification selon 7C/1, B 2 05 (39/1)
 01.01.2011
+8. n. : 40 (note), 66 (note)
+29.06.2011
 
 30.12.1989
 07.01.1995
@@ -421,3 +423,4 @@ Modifications :
 18.05.2010
 08.07.2010
 01.01.2011
+07.07.2011
