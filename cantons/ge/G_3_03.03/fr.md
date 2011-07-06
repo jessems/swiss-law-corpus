@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.03"
 title: "Règlement sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)"
 lang: "fr"
-version: "2010-12-16"
-source: "https://www.lexfind.ch/tolv/173462/fr"
+version: "2011-07-07"
+source: "https://www.lexfind.ch/tolv/173463/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31240"
 format: "pdf"
 ---
@@ -25,8 +25,9 @@ vu la loi fédérale sur la protection de la population et sur la protection civ
 vu les articles 116 et 125, 126 et 127 de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu la loi sur la police, du 26 octobre 1957;
 vu la loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers, du 25 janvier 1990;
-vu la loi sur le service sanitaire coordonné, du 14 février 1980;
-vu la loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires urgents, du 29 octobre 1999, (3)
+vu la loi d’application des dispositions fédérales en matière de protection de la population, du 23 mai 2008; (11)
+vu la loi sur le service sanitaire coordonné, du 14 février 1980; (11)
+vu la loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires urgents, du 29 octobre 1999, (11)
 arrête :
 
 Chapitre I Dispositions générales
@@ -40,8 +41,7 @@ a) d'une délégation du Conseil d'Etat à la protection de la population (ci‑
 1° du chef du département de la sécurité, de la police et de l’environnement (8) (président),
 2° du chef du département des affaires régionales, de l’économie et de la santé (8),
 3° du chef du département de l’intérieur et de la mobilité (8),
-4° du chef du département des constructions et des technologies de l’information,
-5° du chancelier d’Etat, qui peut être représenté par le secrétaire général de la chancellerie;
+4° du chancelier d’Etat, qui peut être représenté par le secrétaire général de la chancellerie; (11)
 b) d'une commission de la protection de la population composée :
 1° du chef de la police (président),
 2° du directeur du service de la sécurité civile (9) (vice-président),
@@ -96,8 +96,8 @@ chef unique :
 a) le commandant du service de sécurité de l’aéroport ou son remplaçant en cas d’intervention en rapport avec le trafic aérien à proximité de l’aéroport;
 b) le commandant du service d’incendie et de secours ou son remplaçant dans tous les autres cas.
 2 Dans des cas particuliers ou à un stade plus avancé de l’intervention, le chef de l’état-major des opérations peut placer le poste de commandement de l’intervention sous l’autorité du
-commandant de la gendarmerie, du chef de la brigade sanitaire cantonale ou du responsable d’un autre corps d’intervention adéquat.
 
+commandant de la gendarmerie, du chef de la brigade sanitaire cantonale ou du responsable d’un autre corps d’intervention adéquat.
 Art. 8 Missions particulières
 Le chef du poste de commandement de l’intervention :
 a) organise le poste de commandement de l’intervention;
@@ -182,8 +182,8 @@ a) coordination de l'engagement des organisations de protection civile; (7)
 b) organisation de l’hébergement et de l’assistance.(7)
 2 Le responsable de cette cellule est un chef de service du service de la sécurité civile (9) ou son remplaçant. (6)
 Art. 20 Cellule nucléaire-radiologique-biologique-chimique (4)
-1 La cellule nucléaire-radiologique-biologique-chimique est chargée d'analyser la situation nucléaire-radiologique-biologique-chimique et de déterminer les mesures adéquates pour
 
+1 La cellule nucléaire-radiologique-biologique-chimique est chargée d'analyser la situation nucléaire-radiologique-biologique-chimique et de déterminer les mesures adéquates pour
 lutter et se protéger contre une contamination radiologique-biologique-chimique.(4)
 2 Le responsable de cette cellule est le directeur du service de l'environnement des entreprises ou son remplaçant. (10)
 3 Les membres de cette cellule sont recrutés, notamment, parmi le personnel des départements chargés de la protection de l'environnement, de la santé, de l'enseignement
@@ -234,8 +234,9 @@ associe au besoin leurs représentants à ses travaux.
 
 Chapitre III Préparation et mise en œuvre
 Art. 29 En général
-1 La délégation (art. 2, al. 1, lettre a), assistée de la commission exécutive (art. 2, al. 1, lettre b), vérifie l’adéquation des réglementations et procédures en vue de faire face dans tous
-les domaines à des dommages aux personnes, à l’environnement ou aux biens, et prend toute initiative en vue de les compléter, les harmoniser et les actualiser.
+1 La délégation (art. 2, al. 1, lettre a), assistée de la commission de la protection de la population (art. 2, al. 1, lettre b), vérifie l’adéquation des réglementations et procédures en vue de
+faire face dans tous les domaines à des dommages aux personnes, à l’environnement ou aux biens, et prend toute initiative en vue de les compléter, les harmoniser et les
+actualiser.(11)
 2 Elle veille à assurer dans l’administration l’évaluation régulière des risques et la préparation de plans de secours et d’intervention adéquats.
 3 Elle s’inscrit dans une perspective de compatibilité, de collaboration et de réciprocité avec les mesures similaires mises en œuvre au niveau fédéral, dans le canton de Vaud et en
 France voisine.
@@ -264,10 +265,10 @@ l’établissement public autonome dont sont issus les responsables de cellules.
 exercices de personnes non rattachées à des corps d’intervention, équipements particuliers, font l’objet d’un centre de responsabilité budgétaire spécifique, géré par la police, qui est
 inscrit sous le département de la sécurité, de la police et de l’environnement (8). Le cas échéant, des imputations internes en provenance de ce centre de responsabilité équilibrent les
 dépenses de fonctionnement ou d’investissement relevant du présent alinéa qui sont inscrites sous d’autres centres de responsabilité.
-Art. 35(2)
 
-Art. 36 Service sanitaire coordonné
-La commission exécutive, sous le contrôle de la délégation, est chargée de la mise en œuvre de la loi sur le service sanitaire coordonné, du 14 février 1980.
+Art. 35(2)
+Art. 36(11) Service sanitaire coordonné
+L'état-major des opérations, sous le contrôle de la délégation, est chargé de la mise en œuvre de la loi sur le service sanitaire coordonné, du 14 février 1980.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 37 Clause abrogatoire
@@ -276,12 +277,7 @@ a) le règlement concernant l’intervention, les secours et l’information lor
 b) le règlement concernant la protection atomique et chimique coordonnée, du 5 mai 1982;
 c) le règlement relatif à l’état-major cantonal de crise, du 11 août 1993;
 d) le règlement d’application de la loi sur le service sanitaire coordonné, du 30 septembre 1981.
-Art. 37A(3) Tâches de la commission
-Jusqu'à l'entrée en vigueur de la loi d’application des dispositions fédérales en matière de protection de la population, actuellement en projet devant le Grand Conseil, les tâches de la
-commission de la protection de la population sont notamment les suivantes :
-a) proposer à la délégation la doctrine d’engagement du dispositif de protection de la population;
-b) conseiller la délégation en matière de protection de la population;
-c) proposer à la délégation des mandats de prestation en vue de l’accomplissement de tâches des organisations partenaires.
+Art. 37A(11)
 Art. 38 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er février 2003.
 
@@ -315,6 +311,7 @@ Entrée en vigueur
 18.05.2010
 31.08.2010
 07.12.2010
+29.06.2011
 
 07.06.2007
 04.09.2008
@@ -324,6 +321,7 @@ Entrée en vigueur
 18.05.2010
 31.08.2010
 16.12.2010
+07.07.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 34)
@@ -338,3 +336,6 @@ a. : 32, 35
 8. n.t. : rectification selon 7C/1, B 2 05 (2/1a 1°, 2/1a 2°, 2/1a 3°, 34/3)
 9. n.t. : rectification selon 7C/1, B 2 05 (2/1b 2°, 2/3, 14/1, 17/3, 19/2, 29/4)
 10. n.t. : 2/1b 8°, 20/2, 20/3
+11. n. : (d. : 5°-6°cons. >> 6°-7°cons.) 5°cons.;
+n.t. : 29/1, 36;
+a. : 2/1a 4° (d. : 2/1a 5° >> 2/1a 4°), 37A
