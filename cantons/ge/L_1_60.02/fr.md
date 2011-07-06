@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 60.02"
 title: "Règlement instituant des mesures d’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171342/fr"
+version: "2011-07-07"
+source: "https://www.lexfind.ch/tolv/171343/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31026"
 format: "pdf"
 ---
@@ -25,13 +25,9 @@ vu la loi fédérale sur les chemins pour piétons et les chemins de randonnée 
 leurs gouvernements, de désigner les services qui s’occupent des chemins pour piétons et des chemins de randonnée pédestre et de désigner, à titre transitoire, les réseaux de tels
 chemins,
 arrête :
-Article unique
-1 La direction générale de la nature et du paysage du département de l’intérieur et de la mobilité (2) est le service technique compétent pour s’occuper, au sens de l’article 13 de la loi
+Article unique (3)
+La direction générale de la nature et du paysage du département de l’intérieur et de la mobilité est le service technique compétent pour s’occuper, au sens de l’article 13 de la loi
 fédérale sur les chemins de randonnée pédestre, du 4 octobre 1985, des chemins pour piétons et des chemins de randonnée pédestre.
-2 En attendant l’entrée en vigueur des plans prescrits par la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, sont reconnus comme assujettis
-provisoirement à cette loi les réseaux de chemins pour piétons et de randonnée pédestre sis sur le territoire du canton de Genève et désignés par les cartes suivantes :
-a) 260 / Saint-Cergue; La Dôle-La Côte FSTP 1:50 000 (1985/1989);
-b) 270 T Genève FSTP 1:50 000 (1986/1989).
 
 RSG
 
@@ -50,10 +46,13 @@ de randonnée pédestre
 
 30.05.2006
 18.05.2010
+29.06.2011
 
 30.05.2006
 18.05.2010
+07.07.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (article unique)
 2. n.t. : rectification selon 7C/1, B 2 05 (article unique, al. 1)
+3. n.t. : article unique
