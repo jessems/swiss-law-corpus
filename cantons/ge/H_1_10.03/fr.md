@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 10.03"
 title: "Règlement concernant la circulation et le stationnement des véhicules sur les terrains privés"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/172524/fr"
+version: "2011-07-07"
+source: "https://www.lexfind.ch/tolv/172525/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31150"
 format: "pdf"
 ---
@@ -21,8 +21,7 @@ du 26 juillet 1961
 (Entrée en vigueur : 2 août 1961)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 11, lettre c, de la loi d’application du code civil, du 3 mai 1911;
-vu l’article 37, alinéa 2, de la loi pénale genevoise, du 20 septembre 1941,
+vu l’article 10 de la loi pénale genevoise, du 17 novembre 2006, (5)
 arrête :
 Art. 1 Requête
 Lorsqu’un propriétaire entend interdire la circulation ou le stationnement des véhicules sur son fonds, il doit en faire la demande au département de l’intérieur et de la mobilité (4) (ciaprès : département).
@@ -61,7 +60,7 @@ Art. 10 Plainte
 1 En cas de violation d’une interdiction dûment signalée, le propriétaire ou son mandataire a le droit de porter plainte.
 2 Il doit le faire par écrit.
 3 Si la plainte est dirigée contre inconnu, le propriétaire ou son mandataire doit, dès que l’auteur est découvert, déposer plainte contre lui s’il entend que l’infraction soit poursuivie.
-4 Les articles 29, 30 et 31 du code pénal sont applicables.
+4 Les articles 30 à 33 du code pénal sont applicables. (5)
 
 RSG
 
@@ -83,14 +82,17 @@ Entrée en vigueur
 28.02.2006
 13.12.2006
 31.08.2010
+29.06.2011
 
 01.01.1994
 28.02.2006
 21.12.2006
 31.08.2010
+07.07.2011
 
 Modifications :
 1. n.t. : dénomination du département (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
 3. n.t. : 8
 4. n.t. : rectification selon 7C/1, B 2 05 (1)
+5. n.t. : cons., 10/4
