@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 06.01"
 title: "Règlement d'application de la loi sur le financement de la solidarité internationale"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/169506/fr"
+version: "2011-07-07"
+source: "https://www.lexfind.ch/tolv/169507/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30860"
 format: "pdf"
 ---
@@ -125,7 +125,7 @@ b) 1 représentant du département des affaires régionales, de l'économie et d
 c) 1 représentant du département de l'instruction publique, de la culture et du sport (3);
 d) 1 représentant du département de l’intérieur et de la mobilité (3);
 e) 1 représentant du département des constructions et des technologies de l'information;
-f) 1 représentant du département des finances; (2)
+f) (4)
 g) 1 représentant de la chancellerie d'Etat; (2)
 h) 4 experts reconnus pour leur compétence technique en matière de coopération au développement. (2)
 3 Le mandat des membres de la commission peut être renouvelé une fois au plus. (2)
@@ -210,8 +210,10 @@ Entrée en vigueur
 01.06.2010
 
 18.05.2010
+29.06.2011
 
 18.05.2010
+07.07.2011
 
 Modifications :
 1. n. : 3/1f, 3/1g, 5/5, 9/3, 21/3;
@@ -219,3 +221,4 @@ n.t. : 2/1, 3/1 phr. 1, 4, 5/4, 8/2, 8/4, 10/3, 11/2
 2. n. : (d. : 11/2f-g >> 11/2g-h) 11/2f;
 n.t. : 11/3
 3. n.t. : rectification selon 7C/1, B 2 05 (4/1, 11/2b, 11/2c, 11/2d)
+4. a. : 11/2f
