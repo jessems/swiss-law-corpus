@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.414"
 title: "Verordnung über die regionale Kulturkonferenz Biel"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/117494/de"
+version: "2011-07-07"
+source: "https://www.lexfind.ch/tolv/117515/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21374"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 Verordnung
 über die regionale Kulturkonferenz Biel (VRKK Biel)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 13 c und Artikel 17 des Kulturförderungsgesetzes vom 11. Februar 1975 [BSG 423.11]
-(KFG),
+gestützt auf Artikel 13 c und Artikel 17 des Kulturförderungsgesetzes vom 11. Februar 1975 [Aufgehoben
+durch Kantonales Kulturförderungsgesetz vom 12. 6. 2012, BSG 423.11] (KFG),
 auf Antrag der Erziehungsdirektion,
 beschliesst:
 I. Allgemeines
@@ -38,7 +38,8 @@ den in dieser Verordnung bezeichneten Kulturinstituten.
 Art. 2
 Zentrumsgemeinde
 Die Einwohnergemeinde Biel gilt als Zentrumsgemeinde im Sinne von Artikel 13 c Absatz 1 Buchstabe a
-des Kulturförderungsgesetzes [BSG 423.11].
+des Kulturförderungsgesetzes [Aufgehoben durch Kantonales Kulturförderungsgesetz vom 12. 6. 2012, BSG
+423.11].
 Art. 3
 Organisation und Mitgliedschaft
 1 Die RKK Biel beschliesst selbständig über die ihr zur Erfüllung ihrer Aufgaben zweckmässig scheinende
@@ -53,42 +54,34 @@ Aufgaben
 1 Die RKK Biel nimmt für die Region Biel die Aufgaben wahr, die ihr durch das Kulturförderungsgesetz
 
 zugewiesen sind, insbesondere die Ausarbeitung der Subventionsverträge gemäss Artikel 13 d des
-Kulturförderungsgesetzes [BSG 423.11].
+Kulturförderungsgesetzes [Aufgehoben durch Kantonales Kulturförderungsgesetz vom 12. 6. 2012, BSG
+423.11].
 2 Sie kann weitere Aufgaben im Interesse der Kulturförderung und -pflege in der Region Biel übernehmen.
 
 II. Kulturinstitute und ihre Finanzierungsträger
-Art. 5
+Art. 5 [Fassung vom 21. 9. 2011]
 Bedeutende Kulturinstitute
-In der Region Biel werden nach den Bestimmungen der Artikel 13 b bis 13 f des Kulturförderungsgesetzes
-[BSG 423.11] finanziert
-
+In der Region Biel werden Subventionsverträge mit folgenden Kulturinstituten abgeschlossen:
 a
 
-die Stiftung Neues Städtebundtheater (Anteil Biel),
+Stiftung Theater Orchester Biel Solothurn als Anbieterin von deutschsprachigem Theater,
+Musiktheater und Orchesterkonzerten,
 
 b
 
-die Orchestergesellschaft Biel,
+Fondation des Spectacles français als Betreiberin der Spectacles français,
 
 c
 
-die Stiftung für das französischsprachige Sprechtheater,
+Stiftung Stadtbibliothek Biel als Betreiberin der Stadtbibliothek Biel,
 
 d
 
-die Stiftung Stadtbibliothek Biel,
+Stiftung Charles Neuhaus als Betreiberin des Neuen Museums Biel,
 
 e
 
-das Museum Schwab (Regiebetrieb der Stadt Biel),
-
-f
-
-die Stiftung Museum Neuhaus,
-
-g
-
-die Stiftung Kunsthaus Centre Pasqu'ART Biel-Bienne.
+Stiftung Centre PasquART Biel-Bienne als Betreiberin des Museums Centre PasquART.
 
 Art. 6
 Finanzierungsträger
@@ -129,8 +122,9 @@ Subventionsverträgen festzulegen.
 2 Beitragspflichtige umliegende Gemeinden haben Anspruch auf eine angemessene Reduktion ihrer
 
 Beiträge, wenn sie sich selber wesentlich an der Finanzierung wichtiger kultureller Institutionen von
-mindestens regionaler Bedeutung im Sinne von Artikel 11 Absatz 2 des Kulturförderungsgesetzes [BSG
-423.11] beteiligen, die auf ihrem Gemeindegebiet domiziliert sind.
+mindestens regionaler Bedeutung im Sinne von Artikel 11 Absatz 2 des Kulturförderungsgesetzes
+[Aufgehoben durch Kantonales Kulturförderungsgesetz vom 12. 6. 2012, BSG 423.11] beteiligen, die auf ihrem
+Gemeindegebiet domiziliert sind.
 IV. Schlussbestimmung
 Art. 10
 Inkrafttreten
@@ -141,10 +135,20 @@ Die Präsidentin: Zölch
 Der Staatsschreiber: Nuspliger
 Anhang
 29.4.1998 V
-
 BAG 98–29, in Kraft am 1. 8. 1998
+
 Änderungen
 11.11.2009 V
 über die Regionalkonferenzen, BAG 09–142 (II.), in Kraft am 1. 1. 2010
 22.12.2010 V
 über die Regionalkonferenzen, BAG 11–6 (II.), in Kraft am 1. 1. 2011
+21.9.2011 V
+BAG 11–107, in Kraft am 1. 7 . 2011 bzw. am 7. 7. 2011 (Art. 5 Buchstabe b
+Übergangsbestimmungen
+1. Der Subventionsvertrag betreffend die Stiftung Theater Orchester Biel Solothurn wird erstmals
+auf den 1. Juli 2011 abgeschlossen. Die Subventionsverträge mit der Stiftung Neues
+Städtebundtheater und der Orchestergesellschaft Biel, die mit Beschluss vom 6. August 2008
+vom Regierungsrat genehmigt wurden, bleiben bestehen bis am 30. Juni 2011.
+2. Der Subventionsvertrag betreffend die Stiftung Charles Neuhaus wird erstmals auf den 1. Januar
+2012 abgeschlossen. Die laufenden Subventionsverträge mit dem Museum Schwab und der
+Stiftung Museum Neuhaus bleiben bestehen bis am 31. Dezember 2011.
