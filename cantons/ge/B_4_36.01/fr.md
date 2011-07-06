@@ -1,17 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "B 4 36.01"
-title: "Règlement relatif à la désignation du support technique et de l’organe de supervision du système d’information du territoire à Genève"
+title: "Règlement relatif à la désignation du support technique du système d’information du territoire à Genève"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/174105/fr"
+version: "2011-07-07"
+source: "https://www.lexfind.ch/tolv/174106/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31303"
 format: "pdf"
 ---
 
 Règlement relatif à la désignation du support
-technique et de l’organe de supervision du
-système d’information du territoire à Genève
+technique du système d’information du territoire
+à Genève(4)
 (RSITG)
 
 B 4 36.01
@@ -33,12 +33,13 @@ RSG
 
 Intitulé
 
-Date d'adoption Entrée en vigueur
-
 B 4 36.01
 
-R relatif à la désignation du support technique et de l'organe de supervision du système d'information
-du territoire à Genève
+R relatif à la désignation du support technique du système d'information du territoire à Genève
+
+Date d'adoption
+
+Entrée en vigueur
 
 21.08.2001
 
@@ -47,12 +48,15 @@ du territoire à Genève
 28.02.2006
 18.05.2010
 06.04.2011
+29.06.2011
 
 28.02.2006
 18.05.2010
 14.04.2011
+07.07.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
 3. n.t. : 1; a. : 2
+4. n.t. : intitulé du règlement
