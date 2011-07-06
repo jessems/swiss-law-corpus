@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 25.01"
 title: "Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/170670/fr"
+version: "2011-07-07"
+source: "https://www.lexfind.ch/tolv/170671/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30970"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ arrête :
 
 Chapitre I Autorités compétentes
 Art. 1 (11) Département
-1 Le département des constructions et des technologies de l’information (ci‑après : département) est chargé de l'application du présent règlement.
+1 Le département de l’intérieur et de la mobilité (ci-après : département) est chargé de l'application du présent règlement. (17)
 2 Il dispose du concours du service de la sécurité civile (15) et d'une commission consultative.
 3 Il peut déléguer certains travaux à d'autres départements.
 Art. 2 Commission consultative
@@ -259,10 +259,7 @@ Les conduits d’évacuation sont les cheminées, les traînasses et les tuyaux 
 Art. 28(12) Fréquence
 1 Pour les catégories d’installations figurant aux § 1, 3, 4, 5, les conduits d’évacuation doivent être ramonés aux mêmes fréquences que ces installations.
 2 Pour les autres cas énumérés ci-dessous, la fréquence minimale est la suivante :
-Fréquences
-annuelles
-minimales
-de ramonage
+Fréquences annuelles minimales de ramonage
 a) Cheminée de salon
 
 1
@@ -287,7 +284,6 @@ Autorisation
 
 2 L’autorisation doit être demandée au département au moins 48 heures avant l’exécution des travaux.
 3 Elle est délivrée contre un émolument administratif de 15 F.
-
 4 Elle est établie en 3 exemplaires, à charge par le requérant d’en transmettre 1 exemplaire au service du feu, 1 au poste de gendarmerie du quartier ou de la commune, au plus tard 24
 heures avant le brûlage.
 Mesures de précaution
@@ -334,65 +330,58 @@ Art. 56(5) Contrôle des appareils
 Art. 57(5)
 
 Chapitre VI Tarifs
-Art. 58(12) Tarifs
+Art. 58(16) Tarifs
 Le maître ramoneur officiel exécute les travaux prévus par le présent règlement aux tarifs fixés ci-après. Les tarifs sont énoncés taxe à la valeur ajoutée (TVA) non incluse.
 1° Cheminée pour installations ménagères de production de chaleur d’une puissance calorifique jusqu’à 70 kW par chaudière et installations professionnelles
-
 cheminée seule
-
 1.1°
 
-la
-pièce
+la pièce
 
-14,70 F
+15,90 F
 
-la
-pièce
+la pièce
 
-26,25 F
+28,30 F
 
-conduit d’évacuation des gaz de combustion pour brûleur atmosphérique à combustible gazeux, installation d’une puissance calorifique jusqu’à 70
-kW
+conduit d’évacuation des gaz de combustion pour brûleur atmosphérique à combustible gazeux, installation d’une puissance calorifique jusqu’à 70 kW
 contrôles visuel et du tirage
 un seul conduit
 
-28 F
+30,20 F
 
 par conduit supplémentaire
 
-15 F
+16,20 F
 
 2° Cheminée pour installations ménagères de production de chaleur d’une puissance calorifique supérieure à 70 kW par chaudière
-
 supplément par étage
 2.1°
 
-la
-pièce
+la pièce
 
-16,80 F
-2,10 F
+18,20 F
+2,30 F
 
 conduit d’évacuation des gaz de combustion pour brûleur atmosphérique à combustible gazeux, installation d’une puissance calorifique supérieure à
 70 kW
 contrôles visuel et du tirage
 un seul conduit
 
-42 F
+45,30 F
 
 par conduit supplémentaire
 
-28 F
+30,20 F
 
 3° Cheminée collective
 supplément par étage
+
+31,70 F
+2,30 F
+
 Les sous-sols et les combles comptent pour un étage à partir de 3 m de longueur de cheminée
 4° Cheminée de salon
-
-29,40 F
-2,10 F
-
 4.1°
 
 4.2°
@@ -407,45 +396,42 @@ ramonage effectué seul
 
 cheminée de salon avec récupérateur de chaleur
 
-tarif à l’heure
-
 5° Cheminée pour centrales thermiques industrielles
 
+tarif à l’heure
 de gré à gré
-art. 24 du règlement
 
+art. 24 du
+règlement
 6° Cheminée pour installations spéciales
 
 de gré à gré
-art. 26 du règlement
+art. 26 du
+règlement
 
 7° Traînasse
 
-supplément pour travail effectué en pénétrant dans la traînasse par mètre
+le mètre
+
+3,40 F
+
+le mètre
+
+6,80 F
 
 8° Tuyau démontable de tous appareils de chauffage
 
+le mètre
+
+3,40 F
+
 9° Tuyau fixe avec porte de ramonage
 
-le
-mètre
+le mètre
 
-3,15 F
+3,40 F
 
-le
-mètre
-
-6,30 F
-
-le
-mètre
-
-3,15 F
-
-le
-mètre
-
-3,15 F
+supplément pour travail effectué en pénétrant dans la traînasse par mètre
 
 Les fractions de mètre de traînasse ou de tuyaux ainsi que 2 coudes comptent pour 1 mètre (chiffres 7 à 9)
 10° Récupérateur de suie, suivant la grandeur
@@ -486,8 +472,8 @@ Chauffages centraux et services d’eaux chaudes
 L’unité de tarif est un nombre obtenu en multipliant la surface de chauffe par un facteur correctif variable en fonction de la durée et de la difficulté du travail. Pour chaque type de
 chaudière, cette unité est déterminée et le tableau en est publié par la Société suisse des maîtres ramoneurs, dans un fascicule périodique. Lorsqu’un appareil ne peut être tarifé
 selon le présent règlement, ni selon les publications de la Société suisse des maîtres ramoneurs, on calcule :
-18.1° si la surface de chauffe est connue, 1 unité de tarif par m 2 ,
-18.2° si la surface de chauffe est inconnue, 1 unité de tarif pour 12 kW, quel que soit le combustible utilisé,
+18.1° si la surface de chauffe est connue, 1 unité de tarif par m 2 ;
+18.2° si la surface de chauffe est inconnue, 1 unité de tarif pour 12 kW, quel que soit le combustible utilisé;
 18.3° si la puissance de l’installation est également inconnue, un devis préalable doit être établi.
 Les fractions d’unité sont comptées comme unité complète.
 19° Appareils de chauffage à foyer surpressé
@@ -504,76 +490,65 @@ plus de 600 kW
 1 unité = 27 kW
 
 Les fractions d’unité sont comptées comme unité complète.
-20° a)
+20°
 
-chaudières surpressées, jusqu’à 3 unités, prix global unique
+a) chaudières surpressées, jusqu’à 3 unités, prix global unique
 
-38,85 F
+41,90 F
 
-b)
+b) chaudières non surpressées, les 3 premières unités, par unité
 
-chaudières non surpressées, les 3 premières unités, par unité
+13,60 F
 
-12,60 F
+c) de 4 à 20 unités, supplément par unité
 
-c)
+5,70 F
 
-de 4 à 20 unités, supplément par unité
+d) de 21 à 70 unités, supplément par unité
 
-5,25 F
+4,60 F
 
-d)
+e) plus de 70 unités, supplément par unité
 
-de 21 à 70 unités, supplément par unité
-
-4,20 F
-
-e)
-
-plus de 70 unités, supplément par unité
-
-3,15 F
+3,40 F
 
 21° Le tarif ci-avant est majoré de 40% en cas de pénétration dans la chaudière.
 22° Les turbulateurs de la chaudière, par mètre ou fraction de mètre
 
-1,05 F
+1,20 F
 
 22.1° chicane de carneau par mètre ou fraction de mètre jusqu’à 70 kW
 
-1,05 F
+1,20 F
 
 22.2° chicane de carneau par mètre ou fraction de mètre au-dessus de 70 kW
 
-3,15 F
+3,40 F
 
 22.3° foyer sec jusqu’à 70 kW
 
+la pièce
+
+3,40 F
+
 22.4° foyer sec au-dessus de 70 kW
 
-23° Les briques réfractaires
+la pièce
 
-la
-pièce
+14,80 F
 
-3,15 F
+la pièce
 
-la
-pièce
+1,20 F
 
-13,65 F
-
-la
-pièce
-
-1,05 F
-
-24° Contrôle spécifique des émanations de fumée des installations jusqu’à 70 kW
-24.1° 1 re installation
-
-tarif de base
+tarif de
+base
 
 55 F
+
+23° Les briques réfractaires
+24° Contrôle spécifique des émanations de fumée des installations jusqu’à 70 kW
+24.1° 1 re installation
 
 24.2° par installation suivante (dans le même local et pour le même utilisateur)
 
@@ -607,7 +582,7 @@ Contrôle spécifique des émanations de fumée des installations de plus de 70 
 Autres contrôles
 24.9° contrôle de l’indice de suie d’un brûleur à évaporation atmosphérique sans ventilateur
 
-26,25 F
+28,30 F
 
 24.10° contrôle spécifique des émanations de fumée des installations de plus de 1 MW
 
@@ -620,11 +595,11 @@ Divers
 
 26° Contrôle de la nécessité de ramoner une chaudière ou une cheminée
 
-13,65 F
+14,80 F
 
 27° Travail à l’heure pour travaux non tarifés, l’heure
 
-70 F
+75,50 F
 
 Travail du dimanche
 
@@ -646,19 +621,12 @@ supplément
 
 28° Indemnités de déplacement
 En dehors des jours de ramonage réglementaires, il est perçu, en sus du tarif, une indemnité de déplacement de :
-a)
-
-dans les communes de Genève, Carouge, Chêne-Bougeries, Chêne-Bourg, Lancy, Meyrin, Onex, Plan-les-Ouates, Thônex et Vernier : 21 F par intervention;
-
-b)
-
-dans les autres communes :
-21 F par intervention et 1,60 par kilomètre. Les kilomètres sont comptés à partir de la limite territoriale extérieure des communes mentionnées sous lettre a. Le retour
+a) dans les communes de Genève, Carouge, Chêne-Bougeries, Chêne-Bourg, Lancy, Meyrin, Onex, Plan-les-Ouates, Thônex et Vernier : 22,70 F par intervention;
+b) dans les autres communes :
+22,70 F par intervention et 1,80 F par kilomètre. Les kilomètres sont comptés à partir de la limite territoriale extérieure des communes mentionnées sous lettre a. Le retour
 n’intervient pas dans le calcul.
-
-Art. 58A(7) Tarifs
-Le département peut adapter les tarifs en fonction de l’indice genevois des prix à la consommation, dès que celui-ci a subi une variation de 5 points, dès le 1 er janvier de l’année
-suivante.
+Art. 58A(16) Indexation
+Le Conseil d'Etat peut adapter les tarifs en fonction de l'indice genevois des prix à la consommation, dès que celui-ci a subi une variation de 5 points.
 
 Chapitre VII Dispositions finales et transitoires
 Art. 59 Clause abrogatoire
@@ -719,10 +687,14 @@ Entrée en vigueur
 02.06.2008
 11.11.2008
 31.08.2010
+15.06.2011
+29.06.2011
 
 10.06.2008
 11.11.2008
 31.08.2010
+23.06.2011
+07.07.2011
 
 Modifications :
 1. n. : 13A; n.t. : 58/d 24°
@@ -748,3 +720,5 @@ a. : paragraphe 2 de la section 2 du chap. IV, 19, 20
 13. n. : 2/1j
 14. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2/1a, 2/1b, 2/2, 2/6, 55/3, 56/2)
 15. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2/1a, 2/2, 2/6, 55/3, 56/2)
+16. n.t. : 58, 58A
+17. n.t. : 1/1
