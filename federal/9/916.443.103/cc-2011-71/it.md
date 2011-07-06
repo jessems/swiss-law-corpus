@@ -4,8 +4,8 @@ sr: "916.443.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/71"
 title: "Ordinanza dell'UFV del 27 gennaio 2011 che istituisce misure per impedire l'introduzione dell'afta epizootica dalla Bulgaria"
 lang: "it"
-version: "2011-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/71/20110128/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-71-20110128-it-pdf-a.pdf"
+version: "2011-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/71/20110707/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-71-20110707-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza dell’UFV
 che istituisce misure per impedire l’introduzione
 dell’afta epizootica dalla Bulgaria
-del 27 gennaio 2011 (Stato 28 gennaio 2011)
+del 27 gennaio 2011 (Stato 7 luglio 2011)
 
 L’Ufficio federale di veterinaria (UFV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -52,12 +52,8 @@ b.
 
 l’importazione è stata notificata all’Ufficio del veterinario cantonale competente almeno tre giorni prima; e
 
-c.
-
-sono accompagnati dal certificato di polizia sanitaria richiesto recante la
-dicitura supplementare: «Animali o animali artiodattili vivi conformi alla
-decisione 2011/44/UE della Commissione, del 19 gennaio 20113, che reca
-alcune misure di protezione contro l’afta epizootica in Bulgaria».
+c.3 sono accompagnati dal certificato di polizia sanitaria richiesto recante la
+seguente dicitura supplementare «Animali o animali artiodattili vivi con-
 
 RU 2011 499
 1
@@ -65,14 +61,18 @@ RS 916.40
 2
 RS 916.443.10
 3
-Versione della GU L 19 del 22.1.2011, pag. 20
+Nuovo testo giusta il n. I dell'O dell'UFV del 6 lug. 2011, in vigore dal 7 lug. 2011
+(RU 2011 3271).
 
 1
 
 916.443.103
-Art. 4
 
 Agricoltura
+
+formi alla decisione 2011/44/UE della Commissione, del 19 gennaio 20114,
+che reca alcune misure di protezione contro l’afta epizootica in Bulgaria».
+Art. 4
 
 Traffico turistico
 
@@ -122,19 +122,22 @@ Art. 8
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’UFV del 12 gennaio 20114 che istituisce misure per impedire
+L’ordinanza dell’UFV del 12 gennaio 20115 che istituisce misure per impedire
 l’introduzione dell’afta epizootica dalla Bulgaria è abrogata.
 Art. 9
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 28 gennaio 2011 alle ore 0.00.5
+La presente ordinanza entra in vigore il 28 gennaio 2011 alle ore 0.00.6
 
 4
 5
+6
 
 2
 
+GU L 19 del 22.1.2011, pag. 20; da ultimo modificata dalla decisione di esecuzione
+2011/388/UE, GU L 173 dell’1.7.2011, pag. 10
 [RU 2011 311]
 La presente O è stata pubblicata dapprima in via straordinaria il 27 gen. 2011 (art. 7 cpv.
 3 LPubl; RS 170.512)
@@ -142,14 +145,42 @@ La presente O è stata pubblicata dapprima in via straordinaria il 27 gen. 2011 
 Misure per impedire l’introduzione dell’afta epizootica dalla Bulgaria
 
 916.443.103
-Allegato 1
+Allegato 17
 (art. 1–3 e 5)
 
 Aree ad alto rischio
-È stata definita ad alto rischio la seguente regione della Bulgaria:
+Sono state definite ad alto rischio le seguenti aree nella regione di Burgas in
+Bulgaria:
+
+7
+
 1.
 
-Regione di Burgas
+i comuni di Malko Tarnovo e Tsarevo;
+
+2.
+
+la parte del comune di Sredets a sud:
+a. del punto in cui la strada locale proveniente da Gabar (comune di
+Sozopol) e che conduce a Drachevo (comune di Sredets) raggiunge il
+confine amministrativo di Sredets a 42° 18' 19.82"N / 27° 17' 12.11"E,
+b. della strada locale che conduce a Drachevo dal punto descritto alla
+lettera a, il paese di Drachevo e poi, proseguendo oltre, la strada che
+conduce dalla zona settentrionale di Drachevo al punto di intersezione
+della strada statale n. 79 con la strada statale n. 53 nella zona orientale
+del paese di Sredets,
+c. della strada statale n. 53 dall’intersezione descritta alla lettera b
+all’intersezione con la strada locale che conduce a Belila, che costituisce il confine settentrionale di Sredets,
+d. della strada locale dall’intersezione con la strada statale n. 53 a Sredets,
+come descritta alla lettera c, procedendo verso ovest fino al paese di
+Belila e seguendo la strada fino al ponte sul fiume Sredetska a ovest del
+paese di Prohod, compreso il paese di Prohod,
+e. del fiume Sredetska dall’intersezione con la strada locale che conduce
+da Prohod a Bistrets fino al punto in cui quel ramo del fiume che conduce al paese di Oman (comune di Bolyarovo) raggiunge il confine con
+il comune di Bolyarovo a 42° 16' 57.78"N / 26° 57' 33.54"E.
+
+Nuovo testo giusta il n. II dell'O dell'UFV del 6 lug. 2011, in vigore dal 7 lug. 2011
+(RU 2011 3271).
 
 3
 
@@ -157,37 +188,54 @@ Regione di Burgas
 
 Agricoltura
 
-Allegato 2
+Allegato 28
 (art. 1, 3 e 5)
 
 Aree a basso rischio
-Sono state definite a basso rischio le seguenti regioni della Bulgaria:
+Sono state definite a basso rischio le seguenti aree della Bulgaria:
+I. Nella regione di Burgas:
+1.
+
+i comuni di Sozopol e Primorsko;
+
+2.
+
+la parte del comune di Sredets a nord:
+a. del punto in cui la strada locale proveniente da Gabar (comune di
+Sozopol) e che conduce a Drachevo (comune di Sredets) raggiunge
+il confine amministrativo del comune di Sredets a 42° 18' 19.82"N /
+27° 17' 12.11"E,
+b. della strada locale che conduce a Drachevo dal punto descritto alla
+lettera a, il paese di Drachevo e poi, proseguendo oltre, la strada che
+conduce dalla zona settentrionale di Drachevo al punto di intersezione
+della strada statale n. 79 con la strada statale n. 53 nella zona orientale
+del paese di Sredets,
+c. della strada statale n. 53 dall’intersezione descritta alla lettera b
+all’intersezione con la strada locale che conduce a Belila, che costituisce il confine settentrionale di Sredets,
+d. della strada locale dall’intersezione con la strada statale n. 53 a Sredets,
+come descritta alla lettera c, procedendo verso ovest fino al paese di
+Belila e seguendo la strada fino al ponte sul fiume Sredetska a ovest del
+paese di Prohod, compreso il paese di Prohod,
+e. del fiume Sredetska dall’intersezione con la strada locale che conduce
+da Prohod a Bistrets fino al punto in cui quel ramo del fiume che conduce al paese di Oman (comune di Bolyarovo) raggiunge il confine con
+il comune di Bolyarovo a 42° 16' 57.78"N / 26° 57' 33.54"E.
+
+II. Nella regione di Yambol:
+
+8
 
 4
 
 1.
 
-Regione di Kardjali
+la parte del comune di Straldzha a sud della strada statale n. 53;
 
 2.
 
-Regione di Haskovo
+il comune di Bolyarovo.
 
-3.
-
-Regione di Yambol
-
-4.
-
-Regione di Sliven
-
-5.
-
-Regione di Shumen
-
-6.
-
-Regione di Varna
+Nuovo testo giusta il n. II dell'O dell'UFV del 6 lug. 2011, in vigore dal 7 lug. 2011
+(RU 2011 3271).
 
 Misure per impedire l’introduzione dell’afta epizootica dalla Bulgaria
 
@@ -204,7 +252,7 @@ meccanicamente e le preparazioni di carne, di artiodattili provenienti dalle
 aree della Bulgaria elencate nell’allegato 1 possono essere importate soltanto
 se sono accompagnate da un certificato ufficiale recante la seguente dicitura:
 «Carni conformi alla decisione 2011/44/UE della Commissione, del 19 gennaio 2011, che reca alcune misure di protezione contro l’afta epizootica in
-Bulgaria»6.
+Bulgaria»9.
 
 2
 
@@ -214,8 +262,8 @@ artiodattili provenienti dalle aree della Bulgaria elencate nell’allegato 1 po
 a. sono accompagnati da un certificato ufficiale recante la seguente dicitura: «Prodotti a base di carne, compresi stomachi, vesciche e intestini
 trattati, conformi alla decisione 2011/44/UE della Commissione, del
 19 gennaio 2011, che reca alcune misure di protezione contro l’afta
-epizootica in Bulgaria»7;
-b. sono stati sottoposti a trattamento termico conformemente alle disposizioni di cui all’allegato III, numero 1, della direttiva 2002/99/CE8 e la
+epizootica in Bulgaria»10;
+b. sono stati sottoposti a trattamento termico conformemente alle disposizioni di cui all’allegato III, numero 1, della direttiva 2002/99/CE11 e la
 partita è accompagnata da un documento commerciale attestante il
 trattamento termico applicato; oppure
 c. la partita è accompagnata da un documento commerciale convalidato
@@ -230,13 +278,11 @@ Importazione di latte e colostro
 Il latte di artiodattili provenienti dalle aree della Bulgaria elencate nell’allegato 1 può essere importato soltanto se:
 a. è accompagnato da un certificato ufficiale recante la seguente dicitura:
 «Latte conforme alla decisione 2011/44/UE della Commissione, del
-19 gennaio 2011, che reca alcune misure di protezione contro l’afta epizootica in Bulgaria»9;
-
-6
-7
-8
+19 gennaio 2011, che reca alcune misure di protezione contro l’afta epizootica in Bulgaria»12;
 
 9
+10
+11
 
 Si veda la nota a piè di pagina all’art. 3 lett. c
 Si veda la nota a piè di pagina all’art. 3 lett. c
@@ -245,6 +291,8 @@ sanitaria per la produzione, la trasformazione, la distribuzione e l’introduzi
 di origine animale destinati al consumo umano, versione della GU L 18 del 23.1.2003,
 pag. 11
 Si veda la nota a piè di pagina all’art. 3 lett. c
+
+12
 
 5
 
@@ -256,7 +304,7 @@ c.
 
 Agricoltura
 
-è stato pastorizzato conformemente alle disposizioni di cui all’allegato III, numero 1, della direttiva 2002/99/CE10 ed è accompagnato da
+è stato pastorizzato conformemente alle disposizioni di cui all’allegato III, numero 1, della direttiva 2002/99/CE13 ed è accompagnato da
 un documento commerciale attestante la pastorizzazione; oppure
 la partita è accompagnata da un documento commerciale convalidato
 conformemente al numero 8.
@@ -268,9 +316,9 @@ I prodotti lattiero-caseari di artiodattili provenienti dalle aree della Bulgari
 elencate nell’allegato 1 possono essere importati soltanto se:
 a. sono accompagnati da un certificato ufficiale recante la seguente dicitura: «Prodotti lattiero-caseari conformi alla decisione 2011/44/UE
 della Commissione, del 19 gennaio 2011, che reca alcune misure di
-protezione contro l’afta epizootica in Bulgaria»11;
+protezione contro l’afta epizootica in Bulgaria»14;
 b. sono stati pastorizzati conformemente alle disposizioni di cui
-all’allegato III, numero 1, della direttiva 2002/99/CE12 e sono accompagnati da un documento commerciale attestante la pastorizzazione;
+all’allegato III, numero 1, della direttiva 2002/99/CE15 e sono accompagnati da un documento commerciale attestante la pastorizzazione;
 oppure
 c. la partita è accompagnata da un documento commerciale convalidato
 conformemente al numero 8.
@@ -282,7 +330,7 @@ Importazione di sperma, ovuli ed embrioni
 51
 
 I seguenti prodotti provenienti dalle aree della Bulgaria elencate negli allegati 1 e 2 possono essere importati soltanto se il certificato di polizia sanitaria richiesto reca la dicitura supplementare secondo la quale il prodotto in
-questione è conforme alla decisione 2011/44/UE13:
+questione è conforme alla decisione 2011/44/UE16:
 a. sperma bovino, suino, ovino e caprino congelato; e
 b. embrioni bovini, suini, ovini e caprini congelati.
 
@@ -296,13 +344,13 @@ provenienti dalle aree della Bulgaria elencate negli allegati 1 e 2 è vietata.
 Importazione di pelli e pelame
 Le pelli e il pelame di artiodattili provenienti dalle aree della Bulgaria elencate nell’allegato 1 possono essere importati soltanto se:
 a. sono accompagnati da un certificato ufficiale recante la seguente dicitura: «Pelli e pelame conformi alla decisione 2011/44/UE della Commissione, del 19 gennaio 2011, che reca alcune misure di protezione
-contro l’afta epizootica in Bulgaria»14;
+contro l’afta epizootica in Bulgaria»17;
 
-10
-11
-12
 13
 14
+15
+16
+17
 
 6
 
@@ -321,7 +369,7 @@ c.
 916.443.103
 
 soddisfano i requisiti di cui all’allegato VIII, capitolo VI, sezione A,
-numero 1, lettere b–e del regolamento (CE) n. 1774/200215 e sono
+numero 1, lettere b–e del regolamento (CE) n. 1774/200218 e sono
 accompagnati da un documento commerciale attestante l’adempimento
 di tali requisiti; oppure
 soddisfano i requisiti di cui all’allegato VIII, capitolo VI, sezione A,
@@ -338,7 +386,7 @@ I prodotti diversi da quelli menzionati ai numeri 1 – 6 di artiodattili proven
 importati soltanto se:
 a. sono accompagnati da un certificato ufficiale recante la seguente dicitura: «Prodotti di origine animale conformi alla decisione 2011/44/UE
 della Commissione, del 19 gennaio 2011, che reca alcune misure di
-protezione contro l’afta epizootica in Bulgaria»16; oppure
+protezione contro l’afta epizootica in Bulgaria»19; oppure
 b. la partita è accompagnata da un documento commerciale convalidato
 conformemente al numero 8.
 
@@ -348,19 +396,19 @@ Un documento commerciale è sufficiente per:
 a. la lana di pecora, il pelo di ruminante e le setole di suini, se dal documento commerciale si evince che:
 1. sono stati sottoposti a lavaggio industriale,
 2. sono stati ottenuti da conciatura, oppure
-3. sono soddisfatte le condizioni di cui all’allegato VIII, capitolo VIII, numeri 1 e 4 del regolamento (CE) n. 1774/200217;
+3. sono soddisfatte le condizioni di cui all’allegato VIII, capitolo VIII, numeri 1 e 4 del regolamento (CE) n. 1774/200220;
 b. la lana di pecora, il pelo di ruminante e le setole di suini non trattati, se
 dal documento commerciale si evince che sono debitamente imballati e
 secchi;
 c. i prodotti dal cui documento commerciale si evince che sono destinati a
 essere utilizzati per la diagnosi in vitro, come reagenti di laboratorio,
 come medicinali o dispositivi medici; oppure
-d. i prodotti composti che soddisfano le condizioni dell’articolo 6 capoverso 1 della decisione 2007/275/CE18, se il documento commerciale
+d. i prodotti composti che soddisfano le condizioni dell’articolo 6 capoverso 1 della decisione 2007/275/CE21, se il documento commerciale
 reca la seguente dicitura: «Questi prodotti composti possono essere
 conservati a temperatura ambiente oppure sono stati sottoposti, nel
 corso della loro fabbricazione, a cottura completa o a un trattamento
 
-15
+18
 
 Regolamento (CE) n. 1774/2002 del Parlamento europeo e del Consiglio, del 3 ott. 2002,
 recante norme sanitarie relative ai sottoprodotti di origine animale non destinati al
@@ -372,9 +420,9 @@ Decisione 2007/275/CE della Commissione, del 17 apr. 2007, relativa agli elenchi
 animali e prodotti da sottoporre a controlli presso i posti d’ispezione frontalieri a norma
 delle direttive del Consiglio 91/496/CEE e 97/78/CE, GU L 116 del 4.5.2007, pag. 9
 
-16
-17
-18
+19
+20
+21
 
 7
 
@@ -387,7 +435,7 @@ termico in tutta la loro massa, così che ogni materia prima risulta denaturata�
 
 I prodotti composti di artiodattili provenienti dalle aree della Bulgaria elencate nell’allegato 1 possono essere importati soltanto se sono accompagnati
 da un documento commerciale recante la seguente dicitura: «Prodotti di origine animale conformi alla decisione 2011/44/UE della Commissione, del
-19 gennaio 2011, che reca alcune misure di protezione contro l’afta epizootica in Bulgaria»19.
+19 gennaio 2011, che reca alcune misure di protezione contro l’afta epizootica in Bulgaria»22.
 
 8
 
@@ -405,10 +453,10 @@ c. sono state applicate le disposizioni necessarie per evitare eventuali contami
 82
 
 Il certificato ufficiale deve recare un riferimento alla decisione
-2011/44/UE20, essere valido trenta giorni e riportare la data di scadenza.
+2011/44/UE23, essere valido trenta giorni e riportare la data di scadenza.
 
-19
-20
+22
+23
 
 8
 
