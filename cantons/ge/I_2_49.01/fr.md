@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49.01"
 title: "Règlement d'exécution de la loi sur la prostitution"
 lang: "fr"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/179706/fr"
+version: "2011-07-07"
+source: "https://www.lexfind.ch/tolv/179707/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31853"
 format: "pdf"
 ---
@@ -85,7 +85,7 @@ a) une copie d'une pièce d'identité;
 b) une copie de l'autorisation de séjour ou du permis d'établissement pour les ressortissants des Etats membres de l'Union européenne ou de l'Association européenne de libreéchange, et une copie du permis d'établissement pour les ressortissants d'autres Etats étrangers;
 c) une attestation du Tribunal tutélaire;
 d) un extrait du casier judiciaire central ainsi qu'une attestation de l'office des poursuites et de l'office des faillites datant de moins de 3 mois;
-e) l'accord écrit du propriétaire ou des copropriétaires de l'immeuble;
+e) (1)
 f) la liste des personnes qui exercent la prostitution, avec leur identité complète.
 3 La brigade des mœurs contrôle les pièces produites et procède à une enquête aux fins de s'assurer que la personne responsable du salon répond aux conditions prévues à l'article
 10, lettres c et e, de la loi.
@@ -110,8 +110,7 @@ a) une copie d’une pièce d'identité;
 b) une copie de l'autorisation de séjour ou du permis d'établissement pour les ressortissants des Etats membres de l'Union européenne ou de l'Association européenne de libreéchange, et une copie du permis d'établissement pour les ressortissants d'autres Etats étrangers;
 c) une attestation du Tribunal tutélaire;
 d) un extrait du casier judiciaire central ainsi qu'une attestation de l'office des poursuites et de l'office des faillites datant de moins de 3 mois;
-e) l'accord écrit du propriétaire ou des copropriétaires de l'immeuble; la brigade des mœurs peut toutefois renoncer à cette condition, notamment lorsque l'exploitant n'utilise pas
-de locaux professionnels ou commerciaux;
+e) (1)
 f) la liste des personnes qui exercent la prostitution par son intermédiaire, avec leur identité complète.
 3 La brigade des mœurs contrôle les pièces produites et procède à une enquête aux fins de s'assurer que la personne responsable de l'agence d'escorte répond aux conditions prévues
 à l'article 17, lettres c et e, de la loi.
@@ -151,10 +150,17 @@ I 2 49.01
 
 R d'exécution de la loi sur la prostitution
 
-Modification : néant
-
 Date d'adoption
-14.04.2010
 
 Entrée en vigueur
+
+14.04.2010
+
 01.05.2010
+
+29.06.2011
+
+07.07.2011
+
+Modifications:
+1. a. : 9/2e, 12/2e
