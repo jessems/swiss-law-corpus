@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 10.03"
 title: "Règlement relatif à l’édition de la Feuille d’avis officielle de la République et canton de Genève"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/177937/fr"
+version: "2011-07-07"
+source: "https://www.lexfind.ch/tolv/177938/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31657"
 format: "pdf"
 ---
@@ -19,42 +19,50 @@ Tableau historique
 du 18 décembre 1962
 (Entrée en vigueur : 1 er janvier 1963)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi du 25 septembre 1943 sur la Feuille d’avis officielle de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi sur la Feuille d’avis officielle de la République et canton de Genève, du 25 septembre 1943,
 arrête :
 
 Chapitre I Adjudication
-Art. 1 (45) Durée
-1 Le droit d’éditer la Feuille d’avis officielle de la République et canton de Genève, destinée à publier les actes et avis officiels et judiciaires, est adjugé pour une durée de quatre ans.
-2 A l’expiration de cette période, il est procédé à une nouvelle adjudication, conformément à l’article 2.
-3 Demeurent réservées les causes de cessation immédiate du contrat énoncées à l’article 32.
+Art. 1 (46) Durée
+1 Le droit d’éditer la Feuille d’avis officielle de la République et canton de Genève (ci-après : la Feuille d’avis officielle), destinée à publier les actes et avis officiels et judiciaires, est
+adjugé pour une durée de 5 ans.
+2 Le droit d’éditer la Feuille d’avis officielle s’applique également à la version électronique.
+3 A l’expiration de cette période, il est procédé à une nouvelle adjudication, conformément à l’article 2.
+4 Demeurent réservées les causes de cessation immédiate du contrat énoncées à l’article 32.
 Art. 2 Soumissions
 1 En cas de fin prématurée du contrat ou à l’expiration de la période pour laquelle le droit d’éditer la Feuille d’avis officielle a été adjugé, la chancellerie d’Etat procède par voie de
 soumissions.(45)
 2 Les soumissions doivent être adressées à la chancellerie d’Etat, sous pli cacheté, portant la suscription « Adjudication de la Feuille d’avis officielle ». (43)
 Art. 3 Redevance
-1 Cette adjudication est faite sur la base d’un pourcentage sur la totalité des recettes brutes, soit abonnements, vente au numéro, publicité et insertions, étant entendu que tous les frais,
-soit impression, papier, ports et administration, sont à la charge de l’adjudicataire.
+1 Cette adjudication est faite sur la base d’un pourcentage sur la totalité des recettes brutes, soit abonnements, vente au numéro, publicité et avis payants, étant entendu que tous les
+frais, soit impression, papier, ports, mise en ligne de la version électronique et administration, sont à la charge de l’adjudicataire. (46)
 2 Les soumissionnaires doivent indiquer le pourcentage qu’ils offrent sur la recette brute.
 Art. 4 Garanties
 1 Pour la désignation de l’adjudicataire, il n’est pas tenu compte uniquement du prix offert.
 2 L’Etat se réserve expressément le droit d’exiger de l’adjudicataire et d’apprécier librement les preuves de garantie d’une exécution parfaite des clauses stipulées dans le présent
 règlement et des engagements contractés envers lui. (45)
-3 Les entreprises de publicité soumissionnaires doivent indiquer, en plus du pourcentage offert, le nom de leur imprimeur. Les imprimeurs soumissionnaires indiquent en plus du
-pourcentage offert le nom de leur entreprise de publicité.
+3 Les régies publicitaires soumissionnaires doivent indiquer, en plus du pourcentage offert, le nom de leur imprimeur. Les imprimeurs soumissionnaires indiquent en plus du
+pourcentage offert le nom de leur régie publicitaire. Les entreprises d’édition soumissionnaires indiquent en plus du pourcentage offert le nom de leur régie publicitaire et de leur
+imprimeur.(46)
 4 Le choix du sous-traitant, c’est-à-dire de l’imprimeur pour le publicitaire et vice versa, est subordonné à l’agrément du Conseil d’Etat.
 Art. 5 Conditions diverses
-1 L’impression et la publication de la Feuille d’avis officielle, de même que l’affermage de la publicité, ne peuvent être confiés qu’à une personne ou une entreprise suisse, inscrite au
-registre du commerce, établie à Genève depuis 5 ans au moins et ayant adhéré aux contrats collectifs.
+1 L’impression et la publication de la Feuille d’avis officielle, de même que l’affermage de la publicité, ne peuvent être confiés qu’à une personne ou une entreprise inscrite au registre du
+commerce et respectant les conditions de travail en vigueur. (46)
 Exclusion
 
 2 Est exclue de la soumission toute personne qui a des engagements en souffrance envers l’Etat.
 
 Chapitre II Dispositions générales
-Art. 6 (45)
+Art. 6 (46) Modes de diffusion
+1 La Feuille d'avis officielle fait l’objet d’une édition papier et d’une édition électronique. Seule la version imprimée fait foi.
+2 L’édition électronique peut se différencier dans sa présentation ou son contenu de l’édition papier, afin de tenir compte notamment :
+a) de contraintes techniques inhérentes à son mode de diffusion;
+b) de contraintes légales découlant de la protection de données personnelles.
+3 Les dispositions du présent chapitre ne s’appliquent qu’à l’édition papier, à l’exception de l’article 11, qui ne vaut que pour l’édition électronique.
 Art. 7 Classification des textes
 1 L’adjudicataire est tenu de se conformer, pour l’ordre des divers actes officiels, aux directives qui lui sont données par la chancellerie d’Etat.
-2 Les avis et annonces sont classés par rubriques de matière, en différents chapitres, dont les titres sont imprimés en caractères très apparents. (45)
+2 Les avis et annonces sont classés par rubriques de matière, en différents chapitres, et sont mis en page selon la charte graphique établie par la chancellerie d’Etat. (46)
 Art. 8 Qualité de l’impression
 L’impression de la Feuille d’avis officielle doit toujours être correcte et lisible et le matériel d’impression renouvelé dès que cela est nécessaire.
 Art. 9 Insertions incorrectes
@@ -62,16 +70,23 @@ Art. 9 Insertions incorrectes
 l’intéressé peut exiger la réimpression gratuite du texte entier.
 2 La vérification de l’épreuve peut être exigée par le signataire des textes à insérer. Elle ne doit toutefois pas retarder l’impression.
 3 S’il s’agit d’un acte officiel, la chancellerie d’Etat peut appliquer à l’adjudicataire les dispositions des alinéas 1 et 2 de l’article 32.
-Art. 10(45)
+Art. 10 Variation du nombre de pages (46)
 Le nombre de pages de la Feuille d’avis officielle varie suivant les besoins, l’adjudicataire s’engageant à prendre toutes les dispositions d’ordre technique pour donner sous ce rapport
 entière satisfaction à l’Etat.
-Art. 11(45)
+Art. 11(46) Parution sur Internet
+1 L’édition électronique de la Feuille d'avis officielle s’opère par le biais d’Internet.
+2 L’accès à la Feuille d'avis officielle sur Internet est limité au cercle des abonnés à celle-ci.
+3 Les archives de la Feuille d'avis officielle demeurent accessibles au public sur Internet pour une durée de 2 ans dès leur première publication électronique.
+Rectifications
+
+4 D’éventuelles rectifications de la Feuille d'avis officielle peuvent être opérées sur la version électronique, sur décision de la chancellerie d’Etat, et moyennant une inscription
+mentionnant la date et la cause de la rectification.
 Art. 12(43) Jours de publication
 La Feuille d’avis officielle paraît 3 fois par semaine, soit le lundi, le mercredi et le vendredi, à l’exception des jours fériés officiels. Chaque feuille porte un numéro d’ordre, dont la série
 commence avec l’année. Les jours de publication, l’adjudicataire s’engage à livrer à la chancellerie d’Etat une version électronique, libre de droit, de la Feuille d’avis officielle du jour.
-Art. 13 Distribution
-Chaque numéro de la Feuille d’avis officielle doit, le jour même de sa publication, être distribué à chaque abonné de la ville de Genève, avant 9 h en été et avant 10 h en hiver. Cette
-distribution, ainsi que celle aux abonnés des autres communes et de l’extérieur, est faite par la poste au premier courrier du matin.
+Art. 13(46) Distribution
+1 Chaque numéro de la Feuille d’avis officielle doit, le jour même de sa publication, être distribué à chaque abonné par la poste au premier courrier du matin.
+2 Chaque numéro de la Feuille d’avis officielle doit également être disponible dans les kiosques à journaux du canton de Genève.
 Art. 14 Personnel
 L’adjudicataire est responsable du personnel attaché à la Feuille d’avis officielle.
 
@@ -84,17 +99,19 @@ Art. 16 Transmission
 Art. 17 Réception
 1 L’adjudicataire est tenu de prendre toutes les dispositions pour faciliter la réception des textes destinés à être insérés dans la Feuille d’avis officielle.
 2 L’adjudicataire doit refuser l’insertion de tout avis prévu à l’article 16 dont l’envoi ne lui a pas été fait par la chancellerie d’Etat. L’adjudicataire doit refuser la modification de tout avis
-prévu à l’article 16 sauf si la demande en est faite par le président du Conseil d’Etat ou le chancelier d’Etat.(43)
-3 L’adjudicataire peut refuser l’insertion de tout texte qui ne lui est pas remis avant 9 h (11) du matin le jour qui précède celui de la publication.
-4 Toutefois, les avis d’urgence émanant du Conseil d’Etat ou de l’un des départements doivent être acceptés par l’adjudicataire s’ils lui sont remis avant 14 h 00 le jour qui précède
-
-celui de la publication. Ces cas d’urgence sont certifiés par l’un des conseillers d’Etat, par le chancelier d’Etat, ou le secrétaire général de la chancellerie d’Etat.(45)
+prévu à l’article 16 sauf si la demande en est faite par la chancellerie d’Etat.(46)
+3 L’adjudicataire peut refuser l’insertion de tout texte qui ne lui est pas remis avant 12 h l’avant-veille du jour de la publication. (46)
+4 Les avis d’urgence doivent toutefois être acceptés par l’adjudicataire s’ils lui sont remis avant 9 h le jour qui précède celui de la publication. (46)
+5 Les avis d’urgence du Conseil d'Etat et de la chancellerie d’Etat doivent être acceptés par l'adjudicataire s'ils lui sont remis avant 14 h le jour qui précède celui de la publication. (46)
+6 Les bons à tirer des textes rédactionnels et de la Une sont remis par la chancellerie d’Etat à l’adjudicataire au plus tard à 14 h le jour qui précède celui de la publication. (46)
 Art. 18(45) Dommages-intérêts
 En cas de non-insertion d’un texte remis dans les délais, l’adjudicataire est tenu de respecter les conditions générales de l’Association des Sociétés suisses de Publicité.
-Art. 19(10)
-Art. 20(45) Compositions conservées
-L’adjudicataire est tenu de conserver, par tous les moyens techniques appropriés, la composition des textes officiels qui lui sont indiqués par la chancellerie d’Etat, en vue de leur
-réimpression.
+Art. 19(46) Edition spéciale tous ménages
+Une édition spéciale tous ménages est éditée à l’occasion de certaines élections organisées dans le canton de Genève, selon les instructions de la chancellerie d’Etat. Elle est
+distribuée à tous les ménages du canton de Genève.
+Art. 20(46) Compositions conservées
+L’adjudicataire est tenu de conserver, par tous les moyens techniques appropriés, les fichiers de mise en page des éditions de la Feuille d’avis officielle, en vue de leur réimpression
+jusqu’à un délai de 5 ans. Les fichiers sources sont ensuite remis sous format électronique à la chancellerie d’Etat.
 
 Chapitre IV Avis et annonces du commerce, de l’industrie et des particuliers
 Art. 21 Insertions interdites
@@ -118,31 +135,41 @@ Art. 22 Responsabilité de l’adjudicataire
 responsabilité.
 3 L’adjudicataire peut, en outre, exiger d’eux une caution. Toutefois, l’adjudicataire peut, sans encourir aucune responsabilité, retarder, suspendre et même refuser l’insertion de toute
 annonce dont le contenu lui paraît équivoque ou au sujet de laquelle il a reçu notamment une réclamation ou une défense.
-4 La personne à laquelle il a été refusé une insertion par l’adjudicataire peut s’adresser au chancelier d’Etat, qui statue. (45)
+4 La personne à laquelle il a été refusé une insertion par l’adjudicataire peut s’adresser à la chancelière d’Etat ou au chancelier d’Etat, qui statue. (46)
 
 Chapitre V Tarifs
-Art. 23(6) Rappel
-La Feuille d’avis officielle porte l’indication du prix d’insertion des avis et du tarif des abonnements.
+Art. 23(46) Indication
+La Feuille d’avis officielle porte l’indication du prix d’insertion des avis et du tarif des abonnements, ainsi que les coordonnées de l’éditeur, de l’adjudicataire et de l’imprimeur.
 Art. 24(45) Gratuité des avis officiels
 1 Tous les avis et publications émanant du Grand Conseil, du Conseil d’Etat, de la chancellerie d’Etat et des départements sont en principe insérés gratuitement quelle que soit
 l’étendue de ces avis et le nombre de pages employées, sous réserve de l’alinéa 3. Toutefois, la gratuité n’est pas accordée lorsqu’une taxe ou un émolument administratif sont perçus,
 ou lorsqu’une note de frais peut être établie à l’occasion d’une opération quelconque concernant une ou des personnes désignées nominalement et nécessitant une insertion dans la
 Feuille d’avis officielle.
-2 L’utilisation de caractères gras pour certains passages de ces avis peut être demandée gratuitement dans la même mesure.
+2 La chancellerie d’Etat sélectionne les textes rédactionnels qui peuvent être insérés gratuitement. (46)
 3 L’office des faillites a droit à la gratuité des insertions se rapportant aux successions répudiées ou insolvables, lorsque l’office a constaté que ces frais sont irrécouvrables et ne
 peuvent être imposés pour un motif quelconque aux intéressés.
 4 Le même droit de gratuité est réservé à la chancellerie d’Etat pour la publication de certains avis fédéraux.
-Art. 25(45) Tarifs
-Les modalités tarifaires, les prix des abonnements et le prix de la vente au numéro sont fixées par voie d’arrêté du Conseil d’Etat. Ces tarifs doivent être supportables par le marché, les
-annonceurs et les entités administratives concernées.
-Art. 26(45)
-Art. 27(43) Expéditions gratuites
-L’adjudicataire expédie gratuitement, sous bandes, à la chancellerie d’Etat, aux départements et aux services qui en dépendent, aux députés du Grand Conseil et aux élus genevois
-aux Chambres fédérales, les exemplaires de la Feuille d’avis officielle qui lui sont demandés.
+Art. 25(46) Tarifs
+1 Les modalités tarifaires, les prix des abonnements et le prix de la vente au numéro sont fixés par voie d’arrêté du Conseil d’Etat. Ces tarifs doivent être supportables par le marché,
+les annonceurs et les entités administratives concernées.
+2 Des rabais peuvent être accordés sur autorisation de la chancellerie d’Etat.
+Art. 26(46) Abonnement
+L’adjudicataire gère le fichier des abonnés, lequel doit être restitué à l’issue de l’adjudication à la chancellerie d’Etat qui en est propriétaire.
+Art. 27(46) Expéditions gratuites
+L’adjudicataire expédie gratuitement, sous bandes, les exemplaires de la Feuille d’avis officielle qui lui sont demandés :
+a) à la chancellerie d’Etat de la République et canton de Genève;
+b) aux départements et aux services qui en dépendent;
+c) aux députés du Grand Conseil;
+d) aux élus genevois aux Chambres fédérales;
+e) aux anciens conseillers d’Etat et chanceliers;
+f) aux communes genevoises;
+g) aux chancelleries romandes;
+h) à la Chancellerie fédérale.
 
 Chapitre VI Dispositions financières
-Art. 28 Règlement des comptes
-Le règlement des comptes a lieu chaque trimestre et le paiement est effectué dans les 10 jours qui suivent les 31 mars, 30 juin, 30 septembre et 31 décembre.
+Art. 28(46) Règlement des comptes
+Le règlement des comptes a lieu chaque mois et le paiement est effectué dans les 30 jours qui suivent la fin du mois.
+
 Art. 29(43) Contrôle
 L’inspection cantonale des finances a le droit de vérifier en tout temps la comptabilité et d’exiger toutes justifications.
 Art. 30 Cautionnement
@@ -166,9 +193,12 @@ immédiat sans aucune indemnité.
 Art. 33 Clause abrogatoire
 Sont abrogés :
 a) le règlement relatif à l’édition de la Feuille d’avis officielle de la République et canton de Genève, du 12 novembre 1943;
-
 b) l’arrêté du Conseil d’Etat concernant le service du contrôle financier cantonal, du 24 décembre 1943;
 c) l’arrêté du Conseil d’Etat relatif à la publication des avis officiels dans la Feuille d’avis officielle, du 14 novembre 1934.
+Art. 33A(46) Disposition transitoire
+1 La chancellerie d’Etat dispose d’un délai au 30 juin 2012 pour mettre en œuvre l’article 11, alinéas 2 et 3.
+2 Dans l’intervalle, les éventuelles rectifications touchant la version électronique de la Feuille d'avis officielle destinées à sauvegarder d’éventuels intérêts privés prépondérants de tiers
+quant à leurs données personnelles ont lieu, sur décision de la chancellerie d’Etat, selon les modalités de l’article 11, alinéa 4.
 Art. 34 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1963.
 
@@ -285,6 +315,10 @@ Entrée en vigueur
 01.01.2003
 01.01.2006
 
+29.06.2011
+
+07.07.2011
+
 Modifications :
 1. n.t. : 24, 26/1a, 26/3
 2. n.t. : 12
@@ -336,3 +370,5 @@ a. : 26/2
 45. n. : 21/4;
 n.t. : 1, 2/1, 4/2, 10, 17/4, 18, 20, 21/1, 21/3, 22/4, 24, 25, 30/1, 31/1b, 32;
 a. : 6, 7/2 phr. 2-3, 11, 26
+46. n. : 6, 10 (note), 11, 17/5, 17/6, 19/1, 26, 33A;
+n.t. : 1, 3/1, 4/3, 5/1, 7/2, 13, 17/2, 17/3, 17/4, 20, 22/4, 23, 24/2, 25, 27, 28
