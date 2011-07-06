@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.01"
 title: "Règlement d’exécution de la loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/170918/fr"
+version: "2011-07-07"
+source: "https://www.lexfind.ch/tolv/170919/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30991"
 format: "pdf"
 ---
@@ -21,8 +21,7 @@ du 30 janvier 1989
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi d’application de la législation fédérale sur la circulation routière, du 18 décembre 1987, notamment les
-articles 21 et 22;
-vu l’article 37, alinéa 1, chiffres 1 et 49, de la loi pénale genevoise, du 20 septembre 1941,
+articles 21 et 22,
 arrête :
 
 Chapitre I Autorités compétentes
@@ -78,8 +77,8 @@ places de la ville de Genève, énumérées ci-après, y compris dans celles-ci 
 Wilson, avenue de France, route de Ferney, chemin Briquet, chemin Moïse-Duboule, chemin du Pommier,
 chemin des Coudriers, avenue Louis-Casai, avenue Edmond-Vaucher, avenue Henri-Golay, avenue de
 l’Ain sur la rive droite du lac et du Rhône, rue Hans-Wildorf, rue François-Dussaud, route des Acacias, rue
-
 des Epinettes, rue des Mouettes, quai du Cheval-Blanc du numéro 3 à la route des Acacias sur la rive
+
 gauche du Rhône et de l'Arve, route de Vessy, route du Bout-du-Monde, avenue Louis-Aubert, chemin
 Rieu, avenue de l’Amandolier, route de Chêne, avenue Godefroy, avenue de la Gare-des-Eaux-Vives,
 chemin Frank-Thomas, route de Frontenex, avenue William-Favre, rue des Eaux-Vives, quai GustaveAdor jusqu’à la place de Traînantsur la rive droite de l’Arve et la rive gauche du Rhône et du lac;(12)
@@ -93,9 +92,10 @@ d'une vignette de stationnement payant pour personnes handicapées.
 derrière le pare-brise du véhicule, de même qu'un disque de stationnement dont la flèche doit être positionnée
 sur le trait qui suit l'heure d'arrivée effective sur la place. Pour le surplus, l'article 20a, alinéa 1, lettre b, de
 l'ordonnance fédérale sur les règles de la circulation routière, du 13 novembre 1962, s'applique.
-3 La vignette peut être obtenue auprès de la brigade du trafic par tout conducteur handicapé, sur présentation
-de son permis de conduire et de sa carte de stationnement pour personnes handicapées, et contre paiement
-d'une redevance due pour toute l'année civile et non remboursable de 50 F.
+3 La vignette peut être obtenue auprès du service financier de la police par tout conducteur handicapé, sur
+présentation de son permis de conduire et de sa carte de stationnement pour personnes handicapées, et
+contre paiement d'une redevance due pour toute l'année civile et non remboursable de 50 F.(20)
+
 4 La durée de validité de la vignette s'étend du 1er décembre qui précède l'année qui y est imprimée jusqu’au
 31 janvier de l'année suivante.
 
@@ -205,15 +205,14 @@ Art. 9A(3) Tarifs des leçons de conduite obligatoires
 excéder :
 
 a) pour le cours de sensibilisation aux problèmes du trafic routier (8 h) : chacune des quatre
+doubles leçons
 
 52 F(5)
 
 b) pour l’instruction pratique de base pour motocyclistes (8 h) : chacune des quatre doubles
+leçons
 
 62 F(5)
-
-doubles leçons
-leçons
 
 2 Ce tarif plafond n’inclut pas le prix du manuel d’enseignement nécessaire à l’élève pendant le cours, ni la mise
 à disposition de motocycles pour l’instruction pratique.
@@ -221,14 +220,13 @@ leçons
 du cours et celui des éventuelles prestations fournies en relation avec celui-ci.
 
 Chapitre IV Organismes consultatifs
-Art. 10(9) Groupe de travail interdépartemental
-Le groupe de travail interdépartemental défini à l'article 13 de la loi est présidé par un représentant du
-département.
+Art. 10(20)
 Art. 11(10) Conseil des déplacements
 1 Le Conseil des déplacements est formé de 12 membres titulaires. Il est composé de :
 a) 4 personnes désignées par le Groupement transports et économie;
 b) 4 personnes désignées par la Coordination transports;
 c) 4 personnes désignées par le Conseil d'Etat.
+
 2 Le Conseil des déplacements peut par ailleurs, en fonction des sujets traités, faire appel à différentes
 
 collaborations, notamment celles de représentants des communes, d’autres personnes, prises au sein du
@@ -238,23 +236,18 @@ Art. 11A(10) Nomination et durée du mandat
 Les membres du Conseil des déplacements sont nommés par le Conseil d’Etat pour une durée de 4 ans,
 renouvelable, sur proposition de chacun des milieux concernés.
 Art. 11B(10) Présidence et secrétariat
-
 1 Le Conseil d'Etat désigne le président du Conseil des déplacements.
 
 2 Le secrétariat du Conseil des déplacements est assuré par le département.
+
 Art. 11C(10) Fonctionnement
 1 Le Conseil des déplacements se réunit aussi souvent que nécessaire, mais au moins 5 fois par an, sur
 
 convocation de son président.
 2 Le Conseil des déplacements peut par ailleurs, en fonction des sujets traités, créer des commissions ad hoc.
 
-Chapitre V(9) Recours à la chambre administrative de la Cour
-de justice(19)
-Art. 12(9) Décisions sur requête
-Indépendamment des recours dirigés contre des réglementations locales du trafic au sens de l'article 6A de la
-loi, la chambre administrative de la Cour de justice(19) est compétente pour connaître des recours formés
-contre les décisions prises sur requête au sens de l'article 106, alinéa 2, de l'ordonnance fédérale du 5
-septembre 1979 sur la signalisation routière. La commune de site a qualité pour recourir.
+Chapitre V(20)
+Art. 12(20)
 
 Chapitre VI Disposition pénale
 Art. 13 Disposition pénale
@@ -425,6 +418,12 @@ n.t. : 1/5, 1/5, 3, 5/b, 7A, 7B/b, annexe
 01.01.2011
 
 01.01.2011
+
+20. n.t. : 5A/3; a. : 2°cons., 10, chap. V, 12
+
+29.06.2011
+
+07.07.2011
 
 RSG
 
