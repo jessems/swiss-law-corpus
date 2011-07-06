@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.08"
 title: "Règlement concernant les ascenseurs et monte-charges"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/173649/fr"
+version: "2011-07-07"
+source: "https://www.lexfind.ch/tolv/173650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31261"
 format: "pdf"
 ---
@@ -18,10 +18,11 @@ Tableau historique
 du 30 avril 2003
 (Entrée en vigueur : 8 mai 2003)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l'ordonnance sur la sécurité des ascenseurs, du 23 juin 1999 (ci-après : ordonnance);
-vu l'ordonnance sur la sécurité d'installations et d'appareils techniques, du 12 juin 1995;
-vu l'article 1 de la loi sur les constructions et les installations diverses, du 14 avril 1988,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi fédérale sur la sécurité des produits, du 12 juin 2009;
+vu l'ordonnance fédérale sur la sécurité des ascenseurs, du 23 juin 1999 (ci‑après : l’ordonnance fédérale);
+vu l’ordonnance fédérale sur la sécurité des produits, du 19 mai 2010;
+vu l'article 1 de la loi sur les constructions et les installations diverses, du 14 avril 1988, (6)
 arrête :
 
 Chapitre I Dispositions générales
@@ -30,7 +31,7 @@ Le présent règlement s'applique à la mise sur le marché, la transformation e
 de personnes.
 Art. 2 Définition des ascenseurs et monte-charges(3)
 1 On entend par ascenseur de personnes, ascenseur de charge et installations assimilées, avec ou sans transport de personnes, tout système correspondant à la définition selon
-l'ordonnance.
+l'ordonnance fédérale.
 Exceptions
 
 2 Ne relèvent pas de ce règlement :
@@ -42,9 +43,8 @@ e) les funiculaires, téléphériques, télésièges, télécabines et téléski
 Art. 3 Loi et règlement sur les constructions
 Sous réserve du présent règlement, les dispositions de la loi sur les constructions et les installations diverses, du 14 avril 1988, et de son règlement d'application, du 27 février 1978,
 sont applicables.
-Art. 4 Requête en autorisation d'installer
-Aucun équipement au sens de l'article 2 du présent règlement ne peut être installé ou transformé, sans une autorisation du département des constructions et des technologies de
-l’information(1) (ci-après : département).
+Art. 4 (6) Requête en autorisation d'installer
+Aucun équipement au sens de l'article 2 ne peut être installé ou transformé sans une autorisation du département de l’intérieur et de la mobilité (ci‑après : département).
 Art. 5 Pièces à fournir
 Les demandes d’autorisation d'installer doivent être adressées au département, accompagnées des pièces suivantes :
 a) un formulaire d'autorisation d'installer;
@@ -55,11 +55,11 @@ Art. 6 Autorisation d'installer
 avant que l’autorisation d'installer ait été délivrée.
 Conditions d'autorisation
 
-2 L'autorisation est délivrée sauf si le projet nuit à la valeur historique d'un ascenseur au sens de l'article 12 de l'ordonnance ou si l'installation projetée n'est pas adaptée aux
+2 L'autorisation est délivrée sauf si le projet nuit à la valeur historique d'un ascenseur au sens de l'article 12 de l'ordonnance fédérale ou si l'installation projetée n'est pas adaptée aux
 caractéristiques du bâtiment, notamment pour une utilisation par les sapeurs-pompiers ou par les personnes à mobilité réduite.
 Autorisation périmée
 
-3 L’autorisation d'installer est périmée si, dans le délai de deux ans, les travaux d’installation n’ont pas commencé; sur demande motivée, présentée un mois avant son échéance, le
+3 L’autorisation d'installer est périmée si, dans le délai de 2 ans, les travaux d’installation n’ont pas commencé; sur demande motivée, présentée un mois avant son échéance, le
 département peut en prolonger la validité d’une année.
 Art. 7 (2) Mise en service
 A la mise sur le marché de l'installation ou lors de la modification de son contenu, une copie de la déclaration attestant la conformité aux exigences essentielles de sécurité et de santé
@@ -80,9 +80,8 @@ l'intérieur de la cabine.
 Art. 10 Pose de séparation lors de transformations
 Lors de la transformation d'ascenseurs existants une séparation doit être placée avant le début des travaux, du côté des installations voisines, si ces dernières ne sont pas mises hors
 service pendant toute la durée des travaux.
-Art. 11 Fond de fosse et sol du local des machines
-Le fond de fosse et le sol du local des machines d'un ascenseur ou monte-charge à propulsion hydraulique doit être conforme à l'ordonnance sur la protection des eaux contre les
-liquides pouvant les polluer, du 1er juillet 1998.
+Art. 11(6) Fond de fosse et sol du local des machines
+Le fond de fosse et le sol du local des machines d'un ascenseur ou monte-charge à propulsion hydraulique doit être conforme à la législation fédérale relative à la protection des eaux.
 Art. 12 Passage de service et chemin d'accès
 1 Un passage ou une plate-forme de service doit permettre l'accès au local des machines pour effectuer les travaux de nettoyage et d'entretien en toute sécurité et à l'abri des
 intempéries.
@@ -125,7 +124,7 @@ Art. 16 Entretien
 1 Le propriétaire d'une installation et son mandataire doivent veiller au bon état de leur installation. A cet effet, ils doivent charger un spécialiste de procéder périodiquement aux
 vérifications et aux travaux d'entretien nécessaires.
 2 Les spécialistes chargés des travaux de vérification et d'entretien devront être au bénéfice d'une autorisation pour les installations spéciales, conformément à l'article 14 de
-l'ordonnance sur les installations électriques à basse tension, du 7 novembre 2001, délivrée par l'inspection fédérale des installations à courant fort.
+l'ordonnance fédérale sur les installations électriques à basse tension, du 7 novembre 2001, délivrée par l'inspection fédérale des installations à courant fort.
 3 La périodicité du nombre de visites d'entretien par année des installations est régie par les normes SIA correspondant à leur date de construction (SIA 106 éditions 1960 et SIA
 370/10 édition 1979).
 4 Les modalités d'entretien seront consignées dans un registre déposé dans le local des machines.
@@ -179,12 +178,14 @@ Entrée en vigueur
 13.11.2007
 11.11.2008
 31.08.2010
+29.06.2011
 
 28.02.2006
 01.01.2007
 13.11.2007
 11.11.2008
 31.08.2010
+07.07.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
@@ -192,3 +193,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 2 (note), 2/2a, 9/1, 14, 15/1)
 4. n.t. : rectification selon 7C/1, B 2 05 (7)
 5. n.t. : rectification selon 7C/1, B 2 05 (7)
+6. n.t. : cons., 4, 11
