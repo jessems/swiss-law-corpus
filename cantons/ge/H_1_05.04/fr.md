@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.04"
 title: "Règlement relatif à la restriction temporaire de la circulation motorisée en cas de pollution de l’air"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/173719/fr"
+version: "2011-07-07"
+source: "https://www.lexfind.ch/tolv/173720/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31269"
 format: "pdf"
 ---
@@ -19,25 +19,24 @@ Tableau historique
 du 9 février 1989
 (Entrée en vigueur : 10 février 1989)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l’article 14 de la loi fédérale sur la protection de l’environnement (RS 814.01), qui prévoit la fixation par le Conseil fédéral de valeurs limites d’immissions des pollutions
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu l’article 14 de la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, qui prévoit la fixation par le Conseil fédéral de valeurs limites d’immissions des pollutions
 atmosphériques;
 vu que le Conseil fédéral a déterminé, pour le dioxyde d’azote, une valeur limite d’immission, qui ne doit en aucun cas être dépassée plus d’une fois par année dès le 1 er mars 1994,
-fixée à une concentration moyenne, sur 24 heures, de 80 microgrammes par mètre cube et pour l'ozone une concentration moyenne horaire de 120 microgrammes par mètre cube
-(annexe 7 de l’ordonnance fédérale sur la protection de l’air; RS 814.318.142.1, ci-après : ordonnance);(2)
+fixée à une concentration moyenne, sur 24 heures, de 80 microgrammes par mètre cube et pour l’ozone une concentration moyenne horaire de 120 microgrammes par mètre cube
+(annexe 7 de l’ordonnance fédérale sur la protection de l’air, du 16 décembre 1985; ci‑après : l’ordonnance fédérale);(2)
 vu que le Conseil fédéral a déterminé, pour les poussières en suspension (PM10), une valeur limite d'immission, en moyenne journalière, qui ne doit en aucun cas être dépassée plus
-d'une fois par année dès le 1er mars 1998, fixée à une concentration moyenne, sur 24 heures, de 50 microgrammes par mètre cube (annexe 7 de l'ordonnance); (3)
+d'une fois par année dès le 1er mars 1998, fixée à une concentration moyenne, sur 24 heures, de 50 microgrammes par mètre cube (annexe 7 de l'ordonnance fédérale); (3)
 vu que ces immissions sont essentiellement dues à la circulation motorisée;
-vu l’article 33 de l’ordonnance, qui charge notamment les cantons de prendre des mesures tendant à restreindre ou à canaliser le trafic lorsque la limitation préventive des émissions
-polluantes pour les véhicules et pour les infrastructures destinées aux transports ne suffit pas à éliminer les immissions excessives;
+vu l’article 33 de l’ordonnance fédérale, qui charge notamment les cantons de prendre des mesures tendant à restreindre ou à canaliser le trafic lorsque la limitation préventive des
+émissions polluantes pour les véhicules et pour les infrastructures destinées aux transports ne suffit pas à éliminer les immissions excessives;
 vu que les compétences et la procédure pour arrêter les mesures applicables au trafic se fondent sur les dispositions fédérales et cantonales en la matière (art. 33, al. 2, de
-l’ordonnance);
-vu l’article 3 de la loi fédérale sur la circulation routière, du 19 décembre 1958 (RS 741.01), dont l’alinéa 4 instaure la compétence des cantons pour édicter les limitations de circulation
-ou les prescriptions nécessaires pour protéger les habitants ou d’autres personnes touchées de manière comparable contre la pollution de l’air notamment, et dont l’alinéa 6 réserve les
+l’ordonnance fédérale);
+vu l’article 3 de la loi fédérale sur la circulation routière, du 19 décembre 1958, dont l’alinéa 4 instaure la compétence des cantons pour édicter les limitations de circulation ou les
+prescriptions nécessaires pour protéger les habitants ou d’autres personnes touchées de manière comparable contre la pollution de l’air notamment, et dont l’alinéa 6 réserve les
 mesures de police pour restreindre temporairement la circulation dans des cas exceptionnels;
 vu l’article 21 de la loi d’application de la législation fédérale sur la circulation routière, du 18 décembre 1987, qui réserve la compétence du Conseil d’Etat pour édicter des dispositions
-d’application de la législation fédérale;
-vu les articles 37, alinéa 1, chiffres 1 et 49, et 38, de la loi pénale genevoise, du 20 septembre 1941,
+d’application de la législation fédérale,
 arrête :
 Art. 1 Cas d’application
 1 Le présent règlement institue une réglementation exceptionnelle du trafic que le Conseil d’Etat rend applicable par arrêté lorsque :
@@ -102,14 +101,17 @@ Entrée en vigueur
 21.04.2004
 08.02.2006
 11.11.2008
+29.06.2011
 
 15.11.1989
 29.04.2004
 16.02.2006
 11.11.2008
+07.07.2011
 
 Modifications :
 1. n. : 2/1 phr. 3; n.t. : 3/b, 3/d, 3/f, 6/2
 2. n. : 3j; n.t. : 2°cons., 1/1, 3a, 3d
 3. n. : (d. : 3°-8°cons. >> 4°-9°cons.) 3°cons., ( d. : 1/1c >> 1/1d) 1/1c
 4. n.t. : rectification selon 7C/1, B 2 05 (1/1a, 1/1b, 1/1c)
+5. a. : 9°cons.
