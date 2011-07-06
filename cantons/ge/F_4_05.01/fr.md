@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174582/fr"
+version: "2011-07-07"
+source: "https://www.lexfind.ch/tolv/174583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
@@ -19,21 +19,29 @@ F 4 05.01
 du 25 juillet 1990
 (Entrée en vigueur : 1er août 1990)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier
 1990 (ci-après : la loi),
 arrête :
 
 Chapitre I Dispositions générales
-Art. 1 Autorité de surveillance
-1 Le département des constructions et des technologies de l’information(11) (ci-après : département) est
-chargé de l’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurspompiers et du présent règlement (ci-après : règlement).
-2 Il agit en qualité d’autorité de surveillance.
+Art. 1(19) Compétences
+1 Le département des constructions et des technologies de l’information et le département de l’intérieur et de
+la mobilité sont chargés de l’application de la loi et du présent règlement. Ils agissent en qualité d’autorité de
+surveillance.
+Département des constructions et des technologies de l’information
 
-3 Il délègue tout ou partie de cette compétence à l'office de la sécurité civile (ci-après : la sécurité civile) et au
-service de la police du feu (ci-après : la police du feu).(15)
-4 La compétence des autres départements demeure réservée pour les services qui leur sont rattachés.
+2 Le département des constructions et des technologies de l’information est chargé de la prévention des
 
+sinistres (chapitre II).
+3 Il délègue tout ou partie de cette compétence au service de la police du feu (ci-après : la police du feu).
+Département de l’intérieur et de la mobilité
+
+4 Le département de l’intérieur et de la mobilité est chargé de la défense contre les sinistres (chapitres III à V).
+5 Il délègue tout ou partie de cette compétence au service de la sécurité civile (ci-après : la sécurité civile).
+Autres départements
+
+6 La compétence des autres départements demeure réservée pour les services qui leur sont rattachés.
 Art. 2 Commission consultative
 1 La commission est convoquée par son président lorsque les circonstances le justifient, mais au moins une
 fois par année.
@@ -62,7 +70,6 @@ Art. 5 Entreprises et exploitations et ouvrages présentant des risques spéciau
 ouvrages particuliers présentant des risques spéciaux en matière de défense contre l’incendie (ci-après :
 entreprises).
 2 Sont réputés présenter des risques spéciaux en matière de défense contre l’incendie, notamment :
-
 a) les bâtiments administratifs, commerciaux et industriels d’une certaine importance;
 b) les dépôts d’hydrocarbures et pipelines;
 c) les maisons hautes et assimilées;
@@ -70,14 +77,15 @@ d) les garages souterrains, les tunnels et galeries techniques;
 e) les écoles et établissements similaires;
 f) les établissements hospitaliers et assimilés;
 g) les salles de spectacle ou de réunion, cabarets, dancings, théâtres, cinémas, les magasins, les
+
 expositions, les hôtels, les cafés-restaurants, auberges et autres établissements pouvant accueillir du
 public.
 
 3 Le département définit, à l’intention des propriétaires et utilisateurs, les mesures de protection incendie
 applicables, conformément aux directives du présent règlement, ainsi qu’à la norme et aux directives de
 l’Association des établissements cantonaux d’assurance incendie (AEAI); cas échéant, il dénonce aux
-
 départements concernés les carences constatées.(5)
+
 Art. 5A(8) Evacuation
 En vue de faciliter l’évacuation d’une salle de cinéma, l’exploitant doit inviter le public, par moyen audiovisuel ou
 système équivalent, à observer l’emplacement des sorties de secours et à les utiliser en fin de spectacle.
@@ -121,7 +129,8 @@ Le département, d’entente avec les autres départements concernés, peut dema
 complémentaires de sécurité incendie dans les établissements existants, quelle que soit la date de leur
 construction.
 
-Section 3 Service de défense interne des entreprises
+Chapitre III(19) Défense contre les sinistres
+Section 1(19) Service de défense interne des entreprises
 Art. 12 Champ d’application
 1 L’entreprise peut être astreinte par le département à créer un service de défense interne.
 Entreprises soumises aux dispositions relatives à la protection civile
@@ -145,16 +154,15 @@ Art. 15 Instruction et exercices(1)
 2 Les entreprises peuvent être appelées à inscrire tout ou partie du personnel de leur service de défense à des
 cours d'instruction donnés par la sécurité civile.(15)
 3 L'instruction doit être conforme à la loi ainsi qu'aux directives de la sécurité civile et de la Fédération suisse
-des sapeurs-pompiers.(15)
 
+des sapeurs-pompiers.(15)
 Art. 16 Equipement et matériel
 1 L’entreprise acquiert à ses frais le matériel et les équipements nécessaires à son service de défense.
 
 2 Le matériel et les équipements doivent, en principe, répondre aux prescriptions de la sécurité civile et être en
 tout temps en parfait état de fonctionnement.(15)
 
-Chapitre III Corps de sapeurs-pompiers volontaires non
-permanents
+Section 2(19) Corps de sapeurs-pompiers volontaires non permanents
 Art. 17 Recrutement
 1 Les communes sont chargées du recrutement.
 
@@ -234,13 +242,13 @@ Capitaine
 
 9 La nomination au grade de capitaine ou à la fonction de chef de corps ne peut intervenir qu’après 2 ans de
 service à titre de premier-lieutenant.(4)
+
 Dérogation
 
 10 Le département peut accorder une dérogation, sur demande du maire ou du conseil administratif.(4)
 Art. 25 Décision du Conseil d’Etat
 Le Conseil d’Etat décide, sur proposition du département, des grades correspondant à la fonction d’inspecteur
 cantonal, d’inspecteur cantonal adjoint, de chef de bataillon, de chef du service d’incendie et de secours; le
-
 grade tient compte des effectifs.
 Art. 26 Absences
 1 Toute absence à un exercice doit faire l’objet d’une excuse écrite auprès du chef de corps avec motif à
@@ -279,16 +287,15 @@ Autorités de décision
 
 l’application des mesures fixées à la lettre d est de la compétence de l’autorité de nomination sur la base d’un
 rapport établi par le chef de corps.
-Art. 30A(12) Cartes de légitimation
-1 Sur requête des communes et aux frais de celles-ci, l’office de la sécurité civile(14) établit les cartes de
+Art. 30A(19) Cartes de légitimation
+1 Sur requête des communes et aux frais de celles-ci, la sécurité civile établit les cartes de légitimation des
 
-légitimation des sapeurs-pompiers.
-2 Les cartes de légitimation sont établies pour une durée maximale de 10 ans et doivent être restituées à
-
-l’office de la sécurité civile(14), pour annulation, dans le mois qui suit notamment toute démission, exclusion
-ou tout changement de compagnie.
-3 L’office de la sécurité civile(14) édicte des directives relatives à l’établissement des cartes de légitimation,
-après approbation du département.
+sapeurs-pompiers.
+2 Les cartes de légitimation sont établies pour une durée maximale de 10 ans et doivent être restituées à la
+sécurité civile, pour annulation, dans le mois qui suit notamment toute démission, exclusion ou tout
+changement de compagnie.
+3 La sécurité civile édicte des directives relatives à l’établissement des cartes de légitimation, après
+approbation du département de l’intérieur et de la mobilité.
 
 Art. 31 Cours, exercices et rapports
 1 Le chef de corps fixe, chaque année, le nombre et la durée des exercices, en fonction de l’importance du
@@ -314,20 +321,20 @@ Le département nomme une commission de l’équipement et du matériel chargée
 uniformes pour les équipements, le matériel et les véhicules ainsi que pour les achats centralisés.
 Art. 35 Composition
 1 La commission de l’équipement et du matériel est composée de :
-
 a) 2 représentants de la sécurité civile;(15)
+
 b) 3 représentants de la fédération;
 c) le chef du service d’incendie et de secours ou son remplaçant.
 
 2 Elle est présidée par l'un des représentants de la sécurité civile; cette dernière assure le secrétariat.(15)
 Art. 36 Acquisitions
 La procédure pour les achats centralisés d’équipement, de matériel et de véhicules est fixée comme suit :
-
 a) la sécurité civile soumet à la commission de l'équipement et du matériel des propositions d'acquisition
 pour préavis;(15)
 b) le département propose aux communes la liste des acquisitions centralisées possibles ainsi que les
 conditions d’achat;
 c) la sécurité civile est responsable de l'organisation de ces acquisitions et en contrôle l'utilisation.(15)
+
 Art. 37 Locaux
 1 Les locaux mis à disposition du corps doivent être affectés exclusivement à ses besoins propres et
 
@@ -394,6 +401,7 @@ lieu à une participation financière à la charge de leur bénéficiaire, ainsi
 a) le dépannage d’ascenseurs ou l’ouverture de portes : de 100 F à 2 000 F;
 b) la récupération d’insectes ou d’autres animaux : de 100 F à 1 000 F;
 c) la récupération d’objets : de 100 F à 500 F;
+
 d) le levage et le treuillage : de 400 F à 2 000 F;
 e) la lutte contre les inondations qui ne découlent pas des forces de la nature (pompage de l'eau) : de
 200 F à 5 000 F;
@@ -464,13 +472,13 @@ Cette consigne indique au personnel :
 – de quelle façon il doit informer les clients ou les visiteurs de l’ordre d’évacuation et les diriger vers les
 issues;
 – de quelle manière il entreprend le transfert des patients.
+
 1.8. Consigne « clients » (hôtels)
 Cette consigne se trouve dans chaque chambre, affichée en évidence. Elle indique notamment :
 – comment et par quel moyen alarmer la réception si le feu éclate dans la chambre;
 – où sont situés les moyens d’alarme et de lutte contre le feu (extincteurs, etc.);
 – par quel système l’évacuation est ordonnée et le comportement à suivre dans ce cas;
 – les chemins de fuite.
-
 Cette consigne doit rassurer le client en l’informant que la direction a pris toutes les mesures nécessaires pour
 assurer sa sécurité.
 1.9. Plans de situation
@@ -1325,3 +1333,11 @@ sur décision du DIM
 18.05.2010
 
 18.05.2010
+
+19. n. : chap. III, section 1 du chap. III, section 2 du chap. III;
+n.t. : 1, 30A;
+a. : section 3 du chap. II
+
+29.06.2011
+
+07.07.2011
