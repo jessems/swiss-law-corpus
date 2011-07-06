@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.414"
 title: "Verordnung über die regionale Kulturkonferenz Biel"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/117494/fr"
+version: "2011-07-07"
+source: "https://www.lexfind.ch/tolv/117515/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21374"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Ordonnance
 sur la Conférence culturelle régionale de Bienne (OCCR Bienne)
 Le Conseil-exécutif du canton de Berne,
 vu l'article 13 c et l'article 17 de la loi du 11 février 1975 sur l'encouragement des activités culturelles
-(LEAC) [RSB 423.11],
+(LEAC) [Abrogée par L du 12. 6. 2012 sur l'encouragement des activités culturelles (LEAC); RSB 423.11] ,
 sur proposition de la Direction de l'instruction publique,
 arrête:
 I. Généralités
@@ -35,6 +35,11 @@ des institutions culturelles désignées dans la présente ordonnance.
 
 2 Le canton participe à la CCR Bienne en tant que responsable du financement.
 
+Art. 2
+Commune centrale
+La commune municipale de Bienne constitue une commune centrale au sens de l'article 13 c, 1er alinéa,
+lettre a de la loi sur l'encouragement des activités culturelles [Abrogée par L du 12. 6. 2012 sur
+l'encouragement des activités culturelles (LEAC); RSB 423.11].
 Art. 3
 Organisation et adhésion
 1 La CCR Bienne décide en toute autonomie de l'organisation lui paraissant appropriée pour accomplir
@@ -48,43 +53,37 @@ Art. 4
 Tâches
 1 La CCR Bienne assume pour la région de Bienne les tâches que lui attribue la loi sur l'encouragement
 
-des activités culturelles [RSB 423.11], notamment l'élaboration des contrats de subventionnement prévus à
-l'article 13 d de ladite loi.
+des activités culturelles [Abrogée par L du 12. 6. 2012 sur l'encouragement des activités culturelles (LEAC); RSB
+423.11], notamment l'élaboration des contrats de subventionnement prévus à l'article 13 d de ladite loi.
 2 Elle peut se charger d'autres tâches dans le cadre de l'encouragement ou du maintien des activités
 
 culturelles dans la région de Bienne.
 II. Les institutions culturelles et les responsables de leur financement
-Art. 5
+Art. 5 [Teneur du 21. 9. 2011]
 Institutions culturelles importantes
-Dans la région de Bienne, les dispositions des articles 13 b à 13 f de la loi sur l'encouragement des
-activités culturelles [RSB 423.11] régissent le financement de
+Dans la région de Bienne, des contrats de subventionnement sont conclus avec les institutions culturelles
+ci-après:
 a
 
-la fondation Nouveau Théâtre Associé (partie biennoise),
+la Fondation Théâtre et Orchestre Bienne Soleure en qualité de prestataire d'offres
+germanophones de théâtre, de théâtre musical et de concerts symphoniques,
 
 b
 
-la Société d'orchestre de Bienne,
+la Fondation des Spectacles français en qualité d'exploitante des Spectacles français,
 
 c
 
-la Fondation du théâtre d'expression française,
+la Fondation de la Bibliothèque de la Ville de Bienne en qualité d'exploitante de la Bibliothèque
+de la Ville de Bienne,
 
 d
 
-la Fondation de la Bibliothèque de la Ville de Bienne,
+la Fondation Charles Neuhaus en qualité d'exploitante du Nouveau Musée de Bienne,
 
 e
 
-le Musée Schwab (institution de la Ville de Bienne),
-
-f
-
-la Fondation du Musée Neuhaus,
-
-g
-
-la Fondation Centre Pasqu'ART Biel-Bienne.
+la Fondation Centre PasquART Biel-Bienne en qualité d'exploitante du Centre PasquArt.
 
 Art. 6
 Responsables du financement
@@ -124,7 +123,8 @@ contrats de subventionnement.
 
 leurs contributions si de leur côté, elles participent de manière substantielle au financement de grandes
 institutions culturelles d'une importance au moins régionale au sens de l'article 11, 2e alinéa de la loi sur
-l'encouragement des activités culturelles [RSB 423.11] et situées sur leur territoire.
+l'encouragement des activités culturelles [Abrogée par L du 12. 6. 2012 sur l'encouragement des activités
+culturelles (LEAC); RSB 423.11] et situées sur leur territoire.
 IV. Disposition finale
 Art. 10
 Entrée en vigueur
@@ -133,12 +133,26 @@ Berne, 29 avril 1998
 Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
+
 Appendice
 29.4.1998 O
 ROB 98–29; en vigueur dès le 1. 8. 1998
 Modifications
-
 11.11.2009 O
 ROB 09–142 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2010
 22.12.2010 O
 ROB 11–6 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
+21.9.2011 O
+ROB 11–107; en vigueur dès le 1. 7. 2011
+Dispositions transitoires
+1. Le contrat de subventionnement concernant la Fondation Théâtre et Orchestre Bienne Soleure
+est conclu pour la première fois le 1er juillet 2011. Les contrats de subventionnement avec la
+fondation Nouveau Théâtre Associé et la Société d'orchestre de Bienne, approuvés par le
+Conseil-exécutif par arrêté du 6 août 2008, restent en vigueur jusqu'au 30 juin 2011.
+2. Le contrat de subventionnement concernant la Fondation Charles Neuhaus est conclu pour la
+première fois le 1er janvier 2012. Les contrats de subventionnement avec le Musée Schwab et la
+Fondation du Musée Neuhaus restent en vigueur jusqu'au 31 décembre 2011.
+Entrée en vigueur
+1. La présente modification entre en vigueur avec effet rétroactif au 1er juillet 2011. Le chiffre 2 est
+réservé.
+2. L'article 5, lettre b entre en vigueur avec effet rétroactif au 7 juillet 2011.
