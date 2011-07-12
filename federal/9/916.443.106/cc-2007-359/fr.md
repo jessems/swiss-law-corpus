@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110701-fr-pdf-a.pdf"
+version: "2011-07-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110713/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110713-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er juillet 2011)
+du 16 mai 2007 (Etat le 13 juillet 2011)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -240,13 +240,13 @@ version du JO L 70 du 17.3.2011, p. 40.
 
 4
 
-Nouvelle teneur selon le ch. I al. 1 de l'O de l'OVF du 9 nov. 2010 (RO 2010 5097). Mise
-à jour selon le ch. I des O de l'OVF du 25 nov. 2010 (RO 2010 5541), du 10 déc. 2010
-(RO 2010 6291), le ch. I al. 1 de l'O de l'OVF du 2 mars 2011 (RO 2011 947), le ch. I
-des O de l'OVF du 4 mars 2011 (RO 2011 955), du 24 mars 2011 (RO 2011 1267), du
+Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010 5097). Mise
+à jour selon le ch. I des O de l’OVF du 25 nov. 2010 (RO 2010 5541), du 10 déc. 2010
+(RO 2010 6291), le ch. I al. 1 de l’O de l’OVF du 2 mars 2011 (RO 2011 947), le ch. I
+des O de l’OVF du 4 mars 2011 (RO 2011 955), du 24 mars 2011 (RO 2011 1267), du
 30 mars 2011 (RO 2011 1301), du 14 avril 2011 (RO 2011 1571), du 9 mai 2011
-(RO 2011 1795), du 25 mai 2011 (RO 2011 2337), et du 6 juin 2011, en vigueur depuis le
-7 juin 2011 (RO 2011 2413).
+(RO 2011 1795), du 25 mai 2011 (RO 2011 2337), du 6 juin 2011 (RO 2011 2413), et du
+12 juillet 2011, en vigueur depuis le 13 juillet 2011 (RO 2011 3455).
 
 Ordonnance sur les contrôles OITE
 
@@ -610,6 +610,7 @@ en provenance desquels les Etats membres autorisent les
 importations de gélatine destinée à la consommation humaine,
 JO L 200 du 25.7.2001, p. 23;
 modifiée en dernier lieu par le règlement (CE) no 1792/2006 de
+la Commission du 23 octobre 2006 portant adaptation de cer-
 
 9
 
@@ -621,7 +622,7 @@ Agriculture
 
 Texte législatif de l’UE
 
-la Commission du 23 octobre 2006 portant adaptation de certains règlements et décisions adoptés dans les domaines de la
+tains règlements et décisions adoptés dans les domaines de la
 libre circulation des marchandises, de la libre circulation des
 personnes, de la politique de la concurrence, de l’agriculture
 (législation vétérinaire et phytosanitaire), de la pêche, de la
@@ -1457,26 +1458,18 @@ Commission du 29 octobre 2009 modifiant la décision
 2002/994/CE relative à certaines mesures de protection à
 l’égard des produits d’origine animale importés de Chine,
 JO L 285 du 31.10.2009, p. 42.
-Décision 2006/241/CE de la Commission du 24 mars 2006
-concernant certaines mesures de protection relatives à certains
-produits d’origine animale, à l’exclusion des produits de la
-pêche, originaires de Madagascar, JO L 88 du 25.3.2006, p. 63;
-modifiée en dernier lieu par la décision 2010/611/UE de la
-Commission du 8 octobre 2010 modifiant la décision
-2006/241/CE concernant les importations de guano originaires
-de Madagascar, JO L 266 du 9.10.2010, p. 62.
-Règlement d’exécution (UE) no 297/2011 de la Commission du
-25 mars 2011 imposant des conditions particulières à
+Règlement d’exécution (UE) no 297/2011 de la Commission
+du 25 mars 2011 imposant des conditions particulières à
 l’importation de denrées alimentaires et d’aliments pour
 animaux originaires ou en provenance du Japon à la suite de
 l’accident survenu à la centrale nucléaire de Fukushima,
 JO L 80 du 26.3.2011, p. 5;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 506/2011 de la Commission du 23 mai 2011 modifiant le
+no 657/2011 de la Commission du 7 juillet 2011 modifiant le
 règlement (UE) no 297/2011 imposant des conditions particulières à l’importation de denrées alimentaires et d’aliments
 pour animaux originaires ou en provenance du Japon à la suite
-de l’accident survenu à la centrale nucléaire de Fukushima,
-JO L 136 du 24.5.2011, p. 52.
+de l’accident survenu dans la centrale nucléaire de Fukushima,
+JO L 180 du 8.7.2011, p. 39.
 
 21
 
@@ -1671,7 +1664,7 @@ jusqu’au
 4.3.2011
 
 Introduite par le ch. II de l’O du DFE du 27 août 2008 (RO 2008 4443). Nouvelle teneur
-selon le ch. I al. 2 de l'O de l'OVF du 2 mars 2011, en vigueur depuis le 4 mars 2011
+selon le ch. I al. 2 de l’O de l’OVF du 2 mars 2011, en vigueur depuis le 4 mars 2011
 (RO 2011 947).
 Règlement (UE) no 142/2011 de la Commission du 25 fév. 2011 portant application du
 règlement (CE) no 1069/2009 du Parlement européen et du Conseil établissant des règles
@@ -2040,8 +2033,7 @@ Agriculture
 
 g.
 
-compléments alimentaires conditionnés pour la vente au consommateur
-final, contenant de petites quantités de produits animaux ou de la glucosamine, de la chondroïtine ou du chitosane;
+compléments alimentaires conditionnés pour la vente au consommateur final, contenant de petites quantités de produits animaux ou de la glucosamine, de la chondroïtine ou du chitosane;
 
 h.
 
@@ -2085,9 +2077,7 @@ Origine
 
 Conditions
 
-a. Lait en poudre pour nourrissons,
-aliments pour nourrissons et denrées
-alimentaires spéciales requises pour
+a. Lait en poudre pour nourrissons, aliments pour nourrissons et denrées alimentaires spéciales requises pour
 des raisons médicales pour l’homme
 et l’animal, à condition:
 1. que ces produits se conservent
@@ -2138,13 +2128,11 @@ c. Denrées alimentaires non mentionnées Croatie, îles Féroé,
 sous les ch. I, II ou III, let. a et b, telles Groenland, Islande
 que œufs et miel
 autres pays tiers
-d. Denrées alimentaires mentionnées
-sous le ch. I, let. b. et sous-produits
-animaux destinés à l’alimentation
-des animaux de compagnie
-
 Croatie, îles Féroé,
-Groenland, Islande
+d. Denrées alimentaires mentionnées
+sous le ch. I, let. b. et sous-produits ani- Groenland, Islande
+maux destinés à l’alimentation
+des animaux de compagnie
 
 Conditions
 
