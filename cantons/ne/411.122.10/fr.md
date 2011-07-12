@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.122.10"
 title: "Règlement de la filière du certificat de culture générale de l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget"
 lang: "fr"
-version: "2010-12-12"
-source: "https://www.lexfind.ch/tolv/58130/fr"
+version: "2011-07-13"
+source: "https://www.lexfind.ch/tolv/58131/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10998"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ janvier
 2006
 
 Règlement
-de la filière du certificat de culture générale de
-l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget
+de la filière du certificat de culture générale de l'Ecole
+supérieure Numa-Droz du Lycée Jean-Piaget
 
 Etat au
-12 décembre 2010
+13 juillet 2011
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -48,31 +48,33 @@ Art. 21)
 
 Sont admis-e-s en filière de certificat de culture générale les élèves:
 
-– de la section de maturités qui remplissent les conditions de promotion;
+– de la section maturités qui remplissent les conditions de promotion;
 – de la section moderne qui remplissent les conditions de promotion au terme
 des premier et second semestres de 9e année et ont un total de 18 points
 au moins dans le groupe I (français, allemand, anglais ou italien et
 mathématiques);
 – de la section moderne qui ont réussi l'examen d'admission et sont promu-es en fin de 9e année avec un total de 18 points au moins dans le groupe I;
 – de la section préprofessionnelle qui ont réussi l'examen d'admission et sont
-promu-e-s en fin de 9e année avec un total de 15 points en français,
-allemand et mathématiques;
+promu-e-s en fin de 9e année avec un total de 20 points en français,
+allemand, anglais et mathématiques;
 – d'une classe de raccordement reconnue du canton de Neuchâtel et qui sont
 promu-e-s au terme du premier et du second semestres de raccordement
 avec un total de 18 points au moins dans les disciplines suivantes: français,
 allemand, anglais et mathématiques;
-– d'une classe de raccordement qui ont réussi l'examen d'admission et sont
-promu-e-s en fin d'année avec un total de 18 points en français, allemand,
-anglais et mathématiques.
+
 o
 
 FO 2006 N 6
 1)
-Teneur selon A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010
+Teneur selon A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010 et A
+du 13 juillet 2011 (FO 2011 N° 32)
 
 1
 
 411.122.10
+– d'une classe de raccordement qui ont réussi l'examen d'admission et sont
+promu-e-s en fin d'année avec un total de 18 points en français, allemand,
+anglais et mathématiques.
 2
 
 Les élèves qui ont suivi une école officielle dans un autre canton sont admise-s en qualité d'élèves régulier-ère-s s'ils-elles satisfont aux conditions
@@ -80,15 +82,15 @@ d'admission dans une école de culture générale du canton concerné.
 Examen
 d'admission
 
-Art. 32) 1Peuvent se présenter à un examen d'admission qui porte sur le
+Art. 32) 1 Peuvent se présenter à un examen d'admission qui porte sur le
 français, l'allemand, l'anglais ou l'italien et les mathématiques, les élèves
 provenant:
 – de la section moderne qui au terme du premier semestre de 9e année ne
 remplissent pas les conditions énumérées à l'article 2;
 – de la section préprofessionnelle qui au terme du premier semestre de 9e
-année ont un total de 15 points en français, allemand et mathématiques, et
-pour autant qu'ils-elles remplissent les conditions de promotion. Ces élèves
-sont exempté-e-s de l'examen d'anglais;
+année ont un total de 20 points en français, allemand, anglais et
+mathématiques, et pour autant qu'ils-elles remplissent les conditions de
+promotion;
 – d'une classe de raccordement qui au terme du premier semestre sont
 promus mais ne remplissent pas les conditions énumérées à l'article 2.
 2
@@ -128,31 +130,34 @@ Sont admis conditionnellement:
 ont réussi l'examen d'admission, mais sont promu-e-s en fin de 9e année
 avec un total de moins de 18 points dans le groupe I;
 – les élèves provenant de la section préprofessionnelle qui ont réussi
-l'examen d'admission, mais sont promus en fin de 9e année avec un total de
-moins de 15 points en français, allemand et mathématiques;
+l'examen d'admission, mais sont promu-e-s en fin de 9e année avec un total
+de moins de 20 points en français, allemand, anglais et mathématiques;
 – les élèves provenant de la classe de raccordement qui remplissent les
 conditions énumérées à l'article 2 au terme du premier semestre ou qui ont
+2)
+
+3)
+
+2
+
+Teneur selon A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010 et A
+du 13 juillet 2011 (FO 2011 N° 32)
+Introduit par A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010 et
+modifié par A du 13 juillet 2011 (FO 2011 N° 32)
+
+411.122.10
 réussi l'examen d'admission, mais sont promu-e-s en fin d'année avec un
 total de moins de 18 points dans les disciplines suivantes: français,
 allemand, anglais, mathématiques.
 2
 
-Les élèves admis-e-s et provenant de section préprofessionnelle doivent
-rattraper l'apprentissage de l'anglais avant la rentrée scolaire.
-2)
-3)
-
-2
-
-Teneur selon A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010
-Introduit par A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010
-
-411.122.10
-3
-
 En cas d'admission conditionnelle, les élèves doivent être promu-e-s au terme
 du premier semestre d'enseignement. En cas de non-promotion, l'admission
-régulière peut être refusée et l'élève doit quitter l'école
+régulière peut être refusée et l'élève doit quitter l'école.
+3
+
+Abrogé
+
 En particulier
 
 Art. 4 L'admission peut être subordonnée aux possibilités d'accueil. Sauf
@@ -218,12 +223,6 @@ le jour du retour à l'école.
 En troisième année et pour autant que les parents ou leurs représentants ou
 représentantes légaux-ales en aient fourni l'autorisation, les élèves mineur-e-s
 sont habilité-e-s à rédiger et signer eux-elles-mêmes les excuses justifiant
-leurs absences. La direction peut retirer ce droit à un élève lorsque les
-circonstances l'exigent.
-3
-
-En cas d'absences répétées ou de longue durée, un certificat médical peut
-être exigé.
 4)
 
 Teneur selon A du 20 août 2007 (FO 2008 N° 28)
@@ -231,6 +230,12 @@ Teneur selon A du 20 août 2007 (FO 2008 N° 28)
 3
 
 411.122.10
+leurs absences. La direction peut retirer ce droit à un élève lorsque les
+circonstances l'exigent.
+3
+
+En cas d'absences répétées ou de longue durée, un certificat médical peut
+être exigé.
 Demandes de
 congé
 
@@ -288,17 +293,16 @@ c) suspension jusqu'à deux semaines, assortie de travaux au retour;
 d) sur préavis de la conférence de classe, suspension dépassant deux
 semaines et interdiction de se présenter aux examens;
 3. par la commission du lycée:
-– exclusion de l'élève, sur préavis de la conférence de classe et du Conseil
-de direction.
-
-Dispenses
 
 4
 
+411.122.10
+– exclusion de l'élève, sur préavis de la conférence de classe et du Conseil
+de direction.
+Dispenses
+
 Art. 15 1La direction peut dispenser de certains cours les candidat-e-s qui
 sont en mesure de justifier d'une formation de base étendue dans les
-
-411.122.10
 disciplines inscrites au plan d'études. Les élèves au bénéfice d'une telle
 dispense doivent néanmoins subir les épreuves d'évaluation.
 2
@@ -365,14 +369,15 @@ chaque discipline, à l'exception de l'éducation physique et de l'expression.
 
 Les notes des disciplines facultatives n'entrent pas dans la moyenne générale
 et n'influencent pas la promotion.
+
+5
+
+411.122.10
 3
 
 La moyenne générale de toutes les moyennes annuelles se calcule au
 centième et est arrondie au dixième supérieur à partir de cinq centièmes.
 
-5
-
-411.122.10
 V. Conditions de promotion de première et de deuxième années
 Conditions de
 promotion
@@ -436,10 +441,6 @@ attestée médicalement, la direction peut déroger à la règle ci-devant.
 Promotion en cas
 de répétition
 
-Art. 24 En première et en deuxième années, un-e élève qui répète l'année
-doit satisfaire aux conditions de promotion dès la fin du premier semestre de
-l'année de répétition. Dans le cas contraire, il-elle doit quitter l'école.
-
 5)
 
 6
@@ -447,6 +448,10 @@ l'année de répétition. Dans le cas contraire, il-elle doit quitter l'école.
 Teneur selon A du 20 août 2007 (FO 2008 N° 28)
 
 411.122.10
+Art. 24 En première et en deuxième années, un-e élève qui répète l'année
+doit satisfaire aux conditions de promotion dès la fin du premier semestre de
+l'année de répétition. Dans le cas contraire, il-elle doit quitter l'école.
+
 VI. Conditions d'obtention du certificat de culture générale
 Travail personnel
 
@@ -515,9 +520,6 @@ compte les résultats suivants:
 –
 –
 –
-Disciplines
-d'examen option
-santé
 
 français;
 langue 2;
@@ -534,23 +536,32 @@ expression;
 éducation physique et sportive;
 travail personnel.
 
-Art. 286) 1Les matières suivantes font l'objet d'un examen de certificat de
-culture générale, option santé:
-– français;
-– langue 2;
-6)
-
-Teneur selon A du 20 août 2007 (FO 2008 N° 28)
-
 7
 
 411.122.10
-– langue 3;
-– mathématiques;
-– biologie;
-– chimie ou physique (selon le choix du-de la candidat-e);
-– psychologie ou histoire, géographie, civisme (selon le choix du-de la
+Disciplines
+d'examen option
+santé
+
+Art. 286) 1Les matières suivantes font l'objet d'un examen de certificat de
+culture générale, option santé:
+–
+–
+–
+–
+–
+–
+–
+
+français;
+langue 2;
+langue 3;
+mathématiques;
+biologie;
+chimie ou physique (selon le choix du-de la candidat-e);
+psychologie ou histoire, géographie, civisme (selon le choix du-de la
 candidat-e).
+
 2
 
 L'examen peut être écrit et/ou oral, voire pratique, selon le plan d'études.
@@ -605,20 +616,21 @@ Fraude
 Art. 33 Le-la candidat-e qui a recours à des moyens frauduleux est renvoyé-e
 de la session. Ce renvoi est considéré comme un échec.
 
+6)
+7)
+
+8
+
+Teneur selon A du 20 août 2007 (FO 2008 N° 28)
+Teneur selon A du 20 août 2007 (FO 2008 N° 28)
+
+411.122.10
 Durée des
 examens
 
 Art. 34 1Les épreuves écrites ont une durée de deux heures au minimum et
 de quatre heures au maximum, excepté l'épreuve pratique des activités
 créatrices qui a une durée plus longue selon la nature de l'examen.
-
-7)
-
-8
-
-Teneur selon A du 20 août 2007 (FO 2008 N° 28)
-
-411.122.10
 2
 
 Les épreuves orales individuelles ont une durée de quinze ou vingt minutes.
@@ -684,11 +696,6 @@ disciplines citées à l'article 27 doivent répondre aux conditions suivantes:
 – pas plus de trois moyennes annuelles ou appréciations insuffisantes;
 – la somme de tous les écarts vers le bas par rapport à la note 4 égale ou
 inférieure à 2 points.
-2
-
-L'appréciation "insuffisant" des disciplines non notées est comptée comme
-une insuffisance intervenant dans les conditions de réussite.
-
 8)
 
 Teneur selon A du 14 juillet 2009 (FO 2009 N° 33)
@@ -696,6 +703,10 @@ Teneur selon A du 14 juillet 2009 (FO 2009 N° 33)
 9
 
 411.122.10
+2
+
+L'appréciation "insuffisant" des disciplines non notées est comptée comme
+une insuffisance intervenant dans les conditions de réussite.
 Répétition de
 l'examen
 
@@ -766,9 +777,6 @@ Art. 46 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
 des sports (DECS) selon la loi sur la procédure et la juridiction administratives
 (LPJA), du 27 juin 197910).
-
-Entrée en vigueur
-
 9)
 10)
 
@@ -778,6 +786,9 @@ Teneur selon A du 20 août 2007 (FO 2008 N° 28)
 RSN 152.130
 
 411.122.10
+
+Entrée en vigueur
+
 Art. 47 1Le présent règlement entre en vigueur au début de l'année scolaire
 2005-2006.
 2
