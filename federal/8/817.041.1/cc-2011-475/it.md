@@ -1,0 +1,85 @@
+---
+jurisdiction: "CH"
+sr: "817.041.1"
+eli: "https://fedlex.data.admin.ch/eli/cc/2011/475"
+title: "Ordinanza del DFI del 13 luglio 2011 concernente il divieto d'importare e d'immettere sul mercato determinati germogli, semi e legumi provenienti dall'Egitto"
+lang: "it"
+version: "2011-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/475/20110714/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-475-20110714-it-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordinanza del DFI
+concernente il divieto d’importare e d’immettere
+sul mercato determinati germogli, semi e legumi
+provenienti dall’Egitto
+
+817.041.1
+
+del 13 luglio 2011 (Stato 14 luglio 2011)
+
+Il Dipartimento federale dell’interno (DFI),
+visto l’articolo 33 della legge del 9 ottobre 19921 sulle derrate alimentari,
+ordina:
+Art. 1
+
+Divieto d’importare
+
+L’importazione e l’immissione sul mercato dei germogli, semi e legumi destinati
+all’alimentazione umana provenienti dall’Egitto elencati nell’allegato sono vietate.
+Art. 2
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 14 luglio 2011 con effetto sino al 31 ottobre
+2011.
+
+RU 2011 3521
+1
+RS 817.0
+
+1
+
+817.041.1
+
+Derrate alimentari e oggetti d'uso
+
+Allegato
+(art. 1)
+
+Merci interessate dal divieto
+Voce di tariffa doganale
+
+Designazione della merce
+
+ex 0709.9099
+ex 0709.9099
+0708
+0713
+
+Germogli di rucola
+Germogli di barbabietola, germogli di ravanello
+Legumi da granella, anche sgranati, freschi o refrigerati
+Legumi da granella secchi, sgranati, anche decorticati o
+spezzati
+Germogli di soia
+Fave di soia, anche frantumate
+Semi di barbabietole da zucchero
+Semi di erba medica
+Semi di ortaggi
+Semi di senape
+Altri semi e frutti oleosi, anche frantumati
+Semi di fieno greco
+Germogli di erba medica
+
+ex 0709.9099
+1201.00
+1209.10
+1209.2100
+1209.9100
+1207.50
+1207.99
+0910.9900
+ex 0709.9099
+
+2
