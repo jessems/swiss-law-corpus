@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2011-02-22"
-source: "https://www.lexfind.ch/tolv/123865/it"
+version: "2011-07-15"
+source: "https://www.lexfind.ch/tolv/123869/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -277,18 +277,6 @@ DE conc. la convenzione sottoscritta tra il laboratorio ortopedico Mahjoubi, Mas
 santésuisse - 19 dicembre 2007 (BU 2008, 88).
 DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Luganese SA, sede di
 Moncucco, Lugano e santésuisse - 21 maggio 2008 (BU 2008, 372).
-DE conc. la convenzione sottoscritta tra l a Casa per anziani Fondazione Opera Charitas,
-Sonvico e santésuisse, per il reparto denominato «ad alto contenuto sanitario» - 21 maggio
-2008 (BU 2008, 382).
-DE conc. la convenzione sottoscritta tra la Casa per anziani malcantonese, Fondazione G. e G.
-Rossi, Castelrotto e santésuisse, per il reparto denominato «ad alto contenuto sanitario» - 21
-maggio 2008 (BU 2008, 388).
-DE conc. la convenzione sottoscritta tra l a Casa per persone anziane Santa Lucia, Arzo e
-santésuisse, per il reparto denominato «ad alto contenuto sanitario» - 21 maggio 2008 (BU
-2008, 394).
-DE conc. la convenzione sottoscritta tra il Centro sociosanitario Casa Anziani, Cevio e
-santésuisse, per il reparto denominato «ad alto contenuto sanitario» - 21 maggio 2008 (BU
-2008, 400).
 DE conc. la convenzione e i relativi allegati sottoscritti tra il Laboratorio ProCrea Lab SA,
 Lugano e santésuisse - 21 maggio 2008 (BU 2008, 406).
 DE conc. la convenzione e i relativi allegati sottoscritti tra il Laboratorio I.P.A.S. SA, Ligornetto
@@ -302,7 +290,6 @@ la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute 
 DE conc. l’accordo sul valore del punto TarMed tra l’Ordine dei medici del Cantone Ticino e
 santésuisse - 21 maggio 2008 (BU 2008, 450).
 DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali
-
 eseguite presso la Fondazione Cardiocentro Ticino, Lugano ad eccezione di quanto previsto
 nell’accordo TarMed sottoscritto tra santésuisse e H+ il 13 maggio 2002 - 21 maggio 2008 (BU
 2008, 452).
@@ -315,6 +302,7 @@ l’Ospedale regionale di Bellinzona e Valli, sede di Bellinzona - 21 maggio 200
 DE conc. la modiﬁca dell’accordo tariﬀale stipulato tra la Fondazione Cardiocentro Ticino,
 Lugano e santésuisse - 17 settembre 2008 (BU 2008, 587).
 DE conc. le convenzioni sottoscritte tra gli Istituti per anziani medicalizzati e santésuisse per il
+
 pagamento delle spese di trasporto - 17 settembre 2008 (BU 2008, 590).
 DE conc. la convenzione e i relativi allegati per degenze presso la Clinica psichiatrica
 cantonale dell’Organizzazione sociopsichiatrica cantonale, Mendrisio - 29 aprile 2009 (BU
@@ -350,7 +338,6 @@ dall’Asso ciazione ticinese per case per anziani (ATCA) e santésuisse - 26 ag
 2009, 434).
 DE conc. la modiﬁca della convenzione sottoscritta tra il Centro sociosanitario Casa anziani di
 Vallemaggia, Cevio e santésuisse - 26 agosto 2009 (BU 2009, 436).
-
 DE conc. la convenzione e i relativi allegati sottoscritti tra la Casa per appartamenti protetti,
 Capriasca e santésuisse, per quanto attiene alla retribuzione delle prestazioni eseguite - su
 prescrizione medica - da personale infermieristico diplomato - 26 agosto 2009 (BU 2009, 438).
@@ -363,6 +350,7 @@ settembre 2009 (BU 2009, 443).
 DE conc. la modiﬁca dell’Allegato 4 alla convenzione con l’Ente ospedaliero cantonale, per
 quanto attiene alle prestazioni di riabilitazione cardiocircolatoria ambulatoriale erogate presso
 l’Ospedale regionale di Bellinzona e Valli, sede di Bellinzona - 20 ottobre 2009 (BU 2009, 501).
+
 DE conc. la modiﬁca degli Allegati 2 e 4 alla convenzione con l’Ente ospedaliero cantonale, per
 quanto attiene alle prestazioni di riabilitazione cardiocircolatoria ambulatoriale erogate presso
 l’Ospedale regionale della Beata Vergine, sede di Mendrisio - 20 ottobre 2009 (BU 2009, 503).
@@ -400,7 +388,6 @@ ambulatoriali eseguite presso la Fondazione Cardiocentro Ticino, Lugano ad eccez
 quanto previsto nell’accordo TarMed - 20 gennaio 2010 (BU 2010, 76).
 DE conc. la modiﬁca dell’Allegato 2 alla convenzione per la retribuzione delle prestazioni
 ambulatoriali eseguite presso la Clinica Santa Chiara SA, Locarno ad eccezione di quanto
-
 previsto nell’accordo TarMed - 20 gennaio 2010 (BU 2010, 77).
 DE conc. la modiﬁca dell’Allegato 2 alla convenzione per la retribuzione delle prestazioni
 ambulatoriali eseguite presso la Clinica Fondazione G. Varini, Orselina ad eccezione di quanto
@@ -413,6 +400,7 @@ Orselina e santésuisse - 9 febbraio 2010 (BU 2010, 108).
 DE conc. la convenzione e i relativi allegati sottoscritti tra il servizio Lo Scricciolo cure a
 domicilio, Cadempino e santésuisse per la retribuzione delle prestazioni di assistenza e cura a
 domicilio riconosciute secondo LAMal - 30 giugno 2010 (BU 2010, 335).
+
 DE conc. la convenzione e i relativi allegati sottoscritti tra il servizio curasuisse di Giuseppe
 Gulino, Bellinzona e santésuisse per la retribuzione delle prestazioni di assistenza e cura a
 domicilio riconosciute secondo LAMal - 30 giugno 2010 (BU 2010, 348).
@@ -440,5 +428,29 @@ santésuisse - 22 febbraio 2011 (BU 2011, 189).
 DE conc. l’accordo di modiﬁca del valore del punto per l’Elenco delle Analisi sottoscritto tra il
 Servizio trasfusionale della Svizzera italiana, Fondazione Croce Rossa Svizzera, Lugano e
 santésuisse - 22 febbraio 2011 (BU 2011, 198).
+DE conc. la convenzione e i relativi allegati sottoscritti tra il Centro sociosanitario Casa
+Anziani, Cevio e santésuisse, per quanto attiene alle cure acute e transitorie in ambito
+stazionario - 31 maggio 2011 (BU 2011, 375).
+DE conc. la convenzione e i relativi allegati sottoscritti tra le Case per anziani e santésuisse
+per quanto attiene alle cure in ambito stazionario - 31 maggio 2011 (BU 2011, 383).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Casa Anziani Malcantonese,
+Fondazione G. e G. Rossi, Castelrotto e santésuisse, per quanto attiene alle cure acute e
+transitorie in ambito stazionario - 31 maggio 2011 (BU 2011, 393).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Casa per anziani Fondazione
+Opera Charitas e santésuisse, per quanto attiene alle cure acute e transitorie in ambito
+stazionario - 31 maggio 2011 (BU 2011, 401).
+DE conc. la modiﬁca dell’Allegato 2 alla convenzione sottoscritta tra la Clinica Luganese SA,
+sede di San Rocco, Lugano e santésuisse - 31 maggio 2011 (BU 2011, 408).
+DE conc. l’accordo di proroga della convenzione sottoscritta tra la Fondazione OTAF, Sorengo
+e santésuisse - 31 maggio 2011 (BU 2011, 410).
+DE conc. l’accordo di proroga della convenzione sottoscritta tra la Fondazione Provvida Madre,
+Balerna, e santésuisse - 31 maggio 2011 (BU 2011, 411).
+DE conc. la convenzione e i relativi allegati sottoscritti tra il Consorzio Casa per persone
+anziane Santa Lucia, Arzo e santésuisse, per quanto attiene alle cure acute e transitorie in
+ambito stazionario - 31 maggio 2011 (BU 2011, 412).
+
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Hildebrand, Centro di
+riabilitazione Brissago, Brissago e santésuisse - 15 luglio 2011 (BU 2011, 443).
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
-all’Ufficio della legislazione e delle pari opportunità a Bellinzona - tel. 091 814 30 10.
+all’Uﬃcio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel. 091
+814 30 10
