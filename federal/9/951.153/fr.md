@@ -4,17 +4,19 @@ sr: "951.153"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/438"
 title: "Règlement d'organisation de la Banque nationale suisse du 14 mai 2004"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/438/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-438-20090101-fr-pdf-a.pdf"
+version: "2011-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/438/20110715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-438-20110715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Règlement d’organisation
 de la Banque nationale suisse
+du 14 mai 2004 (Etat le 15
 
 951.153
 
-du 14 mai 2004 (Etat le 1er janvier 2009)
+juillet 2011)
+
 Approuvé par le Conseil fédéral le 23 juin 2004
 
 Le Conseil de banque de la Banque nationale suisse (Conseil de banque),
@@ -55,31 +57,36 @@ d’activité déterminée.
 Zurich; celles du 2e département sont en majorité au siège de Berne.
 3 Chaque département est dirigé par un membre de la Direction générale, le
 1er département par le président de la Direction générale.
-4 Chaque membre de la Direction générale a un suppléant qu’il intègre dans la
+4 Chaque membre de la Direction générale a un suppléant. Il l’intègre dans la direc-
 
-direction de son département.
-
+tion de son département. Les suppléants représentent les membres de la Direction
+générale, en cas d’absence de ces derniers, aux séances de la Direction générale et
+sont en charge de la gestion des affaires dans leur département.2
 RO 2004 3389
 1
 RS 951.11
+2
+Nouvelle teneur selon le ch. I de la D du Conseil de banque du 8 avril 2011, approuvée
+par le CF le 29 juin 2011 et en vigueur depuis le 15 juillet 2011 (RO 2011 3285).
 
 1
 
 951.153
-Art. 4
+Art. 43
 
 Instituts de crédit
 
 Sphères d’activité
 
-1 La sphère d’activité du 1er département englobe les affaires internationales, les
+1 La sphère d’activité du 1er département englobe la coopération monétaire inter-
 
-affaires économiques, les affaires juridiques et les services, le personnel, la communication.
+nationale, les affaires économiques et les affaires juridiques et les services.
 2 La sphère d’activité du 2e département englobe les billets et monnaies, les finances
-et le controlling, la stabilité systémique et la surveillance de systèmes, la sécurité.
-3 La sphère d’activité du 3e département englobe les marchés financiers, la gestion
 
-des actifs, la gestion des risques, les opérations bancaires, l’informatique.2
+et les risques et la stabilité financière.
+3 La sphère d’activité du 3e département englobe les marchés financiers, les opéra-
+
+tions bancaires et l’informatique.
 Art. 5
 
 Secrétariat général
@@ -98,43 +105,20 @@ Révision interne
 
 1 La Révision interne est un instrument indépendant de surveillance et de contrôle
 
-des activités de la BNS. Elle est subordonnée au président du Conseil de banque.
+des activités de la BNS. Elle est subordonnée au Comité d’audit. 4
 2 La Révision interne est rattachée administrativement au 1er département.
 
-Art. 73
+Art. 75
 
 Succursale et représentations
 
-1 La BNS a:
+1 Pour accomplir ses tâches au sens de l’art. 5 LBN, la BNS peut gérer des succursa-
 
-a.
+les et des représentations en Suisse et à l’étranger.
+2 La BNS gère des représentations qui observent la vie économique dans leur région
 
-une succursale à Genève;
-
-b.
-
-des représentations à Bâle, à Lausanne, à Lucerne, à Lugano et à Saint-Gall.
-
-2 La succursale de la BNS assure l’approvisionnement en numéraire dans sa région.
-
-Elle relève du 2e département.
-3 De même que les sièges et la succursale, les représentations de la BNS observent
-
-l’évolution de la vie économique dans leur région et y assurent la transmission des
-informations. Chargés de ces tâches, les délégués aux relations avec l’économie
-régionale relèvent du 1er département.
-
-2
-3
-
-2
-
-Nouvelle teneur selon le ch. I de la D du Conseil de banque du 31 mars 2006, approuvée
-par le CF le 16 juin 2006 et en vigueur depuis le 1er juillet 2006 (RO 2006 2609).
-Nouvelle teneur selon le ch. I de la D du Conseil de banque du 31 mars 2006, approuvée
-par le CF le 16 juin 2006 et en vigueur depuis le 1er juillet 2006 (RO 2006 2609).
-
-Banque nationale suisse. Règlement d’organisation
+et y assurent la transmission des informations. Chargés de ces tâches, les délégués
+aux relations avec l’économie régionale relèvent du 1er département.
 
 Section 3
 
@@ -144,11 +128,27 @@ Art. 8
 
 Constitution
 
-951.153
-
 1 La présidence de l’Assemblée générale est exercée par le président ou, en cas
 
 d’empêchement, par le vice-président du Conseil de banque.
+
+3
+4
+5
+
+2
+
+Nouvelle teneur selon le ch. I de la D du Conseil de banque du 8 avril 2011, approuvée
+par le CF le 29 juin 2011 et en vigueur depuis le 15 juillet 2011 (RO 2011 3285).
+Nouvelle teneur selon le ch. I de la D du Conseil de banque du 8 avril 2011, approuvée
+par le CF le 29 juin 2011 et en vigueur depuis le 15 juillet 2011 (RO 2011 3285).
+Nouvelle teneur selon le ch. I de la D du Conseil de banque du 8 avril 2011, approuvée
+par le CF le 29 juin 2011 et en vigueur depuis le 15 juillet 2011 (RO 2011 3285).
+
+Banque nationale suisse. Règlement d’organisation
+
+951.153
+
 2 L’Assemblée générale élit les scrutateurs à main levée, à la majorité absolue des
 
 actionnaires présents. Les membres du Conseil de banque ne peuvent pas être élus
@@ -193,24 +193,14 @@ Section 4
 
 Conseil de banque
 
-Art. 104
+Art. 106
 
 Tâches
 
 1 Le Conseil de banque surveille et contrôle la gestion des affaires de la BNS.
-
-4
-
-Nouvelle teneur selon le ch. I de la D du Conseil de banque du 24 oct. 2008, approuvée
-par le CF le 19 déc. 2008 et en vigueur depuis le 1er janv. 2009 (RO 2009 51).
-
-3
-
-951.153
-
-Instituts de crédit
-
 2 Il a les tâches et les compétences suivantes:
+
+6
 
 a.
 
@@ -223,13 +213,21 @@ b.
 
 il règle l’organisation de la comptabilité, du contrôle financier et de la planification financière; il surveille l’activité des organes interne et externe de révision et évalue l’efficacité du système de contrôle interne (SCI);
 
-c.
+Nouvelle teneur selon le ch. I de la D du Conseil de banque du 24 oct. 2008, approuvée
+par le CF le 19 déc. 2008 et en vigueur depuis le 1er janv. 2009 (RO 2009 51).
 
-il approuve le budget annuel, les investissements et les dépenses administratives uniques, non inscrits au budget, qui dépassent 500 000 francs, et récurrents, non inscrits au budget, qui dépassent 100 000 francs par an; tout
-nouveau projet induisant un coût unique supérieur à 5 millions de francs et
-des coûts récurrents de plus de 1 million de francs doit lui être soumis séparément; le Conseil de banque valide le décompte sur l’utilisation du budget
-annuel;
+3
 
+951.153
+
+Instituts de crédit
+
+c. 7 il approuve le budget annuel et une réserve de planification pour dépenses
+imprévues et les investissements et les dépenses non inscrits au budget dans
+la mesure où ils dépassent cette réserve; tout nouveau projet induisant un
+coût unique supérieur à 5 millions de francs et des coûts récurrents de plus
+de 1 million de francs doit lui être soumis séparément; le Conseil de banque
+valide le décompte sur l’utilisation du budget annuel;
 d.
 
 il approuve le niveau des provisions;
@@ -245,11 +243,9 @@ f.
 il prend connaissance des stratégies de la Banque nationale en matière de
 gestion des ressources, notamment l’informatique, le personnel et les immeubles, et veille à ce qu’elles fassent l’objet d’un contrôle régulier;
 
-g.
-
-il établit, à l’intention du Conseil fédéral, des propositions pour la nomination des membres de la Direction générale et de leurs suppléants; il statue sur
-l’engagement, la promotion et la révocation des directeurs;
-
+g. 8 il établit, à l’intention du Conseil fédéral, des propositions pour la nomination des membres de la Direction générale et de leurs suppléants; il statue sur
+l’engagement, la promotion et la révocation des directeurs et de la direction
+de la Révision interne;
 h.
 
 il fixe dans un règlement le montant des indemnités de ses membres ainsi
@@ -276,27 +272,33 @@ il approuve les conventions conclues avec le Département fédéral des finances
 
 m. il choisit le graphisme des billets de banque;
 n.
-
-4
-
-il nomme les membres des conseils consultatifs régionaux.
-
-Banque nationale suisse. Règlement d’organisation
-
 Art. 11
 
-951.153
-
+il nomme les membres des conseils consultatifs régionaux.
 Comité d’audit
 
 1 Le Conseil de banque institue un Comité d’audit. Celui-ci se compose d’au moins
 
 deux membres du Conseil de banque.
+
+7
+8
+
+4
+
+Nouvelle teneur selon le ch. I de la D du Conseil de banque du 8 avril 2011, approuvée
+par le CF le 29 juin 2011 et en vigueur depuis le 15 juillet 2011 (RO 2011 3285).
+Nouvelle teneur selon le ch. I de la D du Conseil de banque du 8 avril 2011, approuvée
+par le CF le 29 juin 2011 et en vigueur depuis le 15 juillet 2011 (RO 2011 3285).
+
+Banque nationale suisse. Règlement d’organisation
+
+951.153
+
 2 Il aide le Conseil de banque à surveiller la comptabilité et les rapports financiers,
 
 ainsi que le respect des lois et des directives prudentielles. Il évalue l’efficacité du
-système de contrôle interne (SCI) et surveille l’activité des organes externe et interne de révision. Les tâches du Comité d’audit sont définies dans un règlement
-spécial.
+système de contrôle interne (SCI) et surveille l’activité des organes externe et interne de révision. Les tâches du Comité d’audit sont définies dans un règlement spécial.
 Art. 12
 
 Comité des risques
@@ -307,7 +309,7 @@ moins deux membres du Conseil de banque.
 2 Il aide le Conseil de banque à évaluer et à surveiller la gestion des risques et le
 
 processus de placement. Les tâches du Comité des risques sont définies dans un
-règlement spécial.5
+règlement spécial.9
 Art. 13
 
 Comité de rémunération
@@ -320,17 +322,26 @@ d’au moins trois membres du Conseil de banque, dont son président.
 tière d’indemnités et de salaires. Il établit une proposition, à l’intention du Conseil
 de banque, pour la fixation des salaires des membres de la Direction générale et de
 leurs suppléants. Pour ce faire, il se réfère aux principes prévus à l’art. 6a, al. 1 à 6,
-de la loi du 24 mars 2000 sur le personnel de la Confédération6. Les tâches du Comité de rémunération sont définies dans un règlement spécial.
-Art. 14
+de la loi du 24 mars 2000 sur le personnel de la Confédération10. Les tâches du
+Comité de rémunération sont définies dans un règlement spécial.
+Art. 1411
 
 Comité de nomination
 
-1 Le Conseil de banque institue un Comité de nomination en cas de vacance au sein
+1 Le Conseil de banque institue un Comité de nomination. Celui-ci se compose d’au
 
-de la Direction générale élargie. Ce Comité se compose d’au moins trois membres
-du Conseil de banque, dont son président.
-2 Il établit, lors de vacances, les propositions, au sens de l’art. 42, al. 2, let. h, LBN,
-pour la nomination de membres de la Direction générale et de suppléants.
+moins trois membres du Conseil de banque, dont son président.
+2 Il établit les propositions pour la nomination:
+
+a.
+
+de membres du Conseil de banque qui doivent être élus par l’Assemblée
+générale, en vertu de l’art. 36, let. a, LBN;
+
+b.
+
+de membres de la Direction générale et de suppléants, au sens de l’art. 42,
+al. 2, let. h, LBN.
 
 Art. 15
 
@@ -339,14 +350,17 @@ Droit à l’information et obligation d’informer
 1 La Direction générale transmet au Conseil de banque, avec un bref commentaire,
 
 les résultats intermédiaires qui sont publiés chaque trimestre et les chiffres-clés de
-l’exercice annuel.7
-5
-6
-7
+l’exercice annuel.12
+9
+10
+11
+12
 
 Nouvelle teneur selon le ch. I de la D du Conseil de banque du 31 mars 2006, approuvée
 par le CF le 16 juin 2006 et en vigueur depuis le 1er juillet 2006 (RO 2006 2609).
 RS 172.220.1
+Nouvelle teneur selon le ch. I de la D du Conseil de banque du 8 avril 2011, approuvée
+par le CF le 29 juin 2011 et en vigueur depuis le 15 juillet 2011 (RO 2011 3285).
 Nouvelle teneur selon le ch. I de la D du Conseil de banque du 31 mars 2006, approuvée
 par le CF le 16 juin 2006 et en vigueur depuis le 1er juillet 2006 (RO 2006 2609).
 
@@ -362,7 +376,7 @@ dont cet organe a besoin pour l’accomplissement de ses tâches.
 3 En outre, elle informe régulièrement le Conseil de banque de la situation économi-
 
 que, de la situation des marchés financiers, de la politique monétaire, de la stabilité
-du système financier et du placement des actifs.8
+du système financier et du placement des actifs.13
 Art. 16
 
 Séances
@@ -412,7 +426,7 @@ rendre compte prévue à l’art. 7 LBN.
 2 En plus des tâches énumérées à l’art. 46, al. 2, LBN, la Direction générale est
 
 chargée:
-8
+13
 
 6
 
@@ -516,84 +530,46 @@ Composition
 
 La Direction générale élargie de la BNS se compose des membres de la Direction
 générale et de leurs suppléants.
-Art. 229
+Art. 2214
 
 Tâches
 
-1 La Direction générale élargie est responsable de la gestion opérationnelle et de
+1 La Direction générale élargie édicte les principes stratégiques afférents à la gestion
 
-l’exploitation de la BNS.
+des affaires de la BNS.
 2 Elle a les tâches et les compétences suivantes:
-
-9
-
-8
 
 a.
 
-elle édicte les directives internes;
+elle adopte des stratégies pour la gestion des affaires de la BNS, y compris la
+planification du personnel et les stratégies portant sur les ressources;
 
 b.
 
-elle adopte les projets stratégiques, les contraintes relatives au système de
-contrôle interne et à la gestion des risques opérationnels, les stratégies portant sur les ressources et la planification du personnel;
+elle approuve, à l’intention du Conseil de banque, le budget annuel de la
+Banque, la réserve de planification et le décompte sur l’utilisation du budget
+annuel;
 
 c.
 
-elle procède aux travaux préliminaires en vue de l’établissement du budget
-annuel de la Banque et du décompte sur l’utilisation du budget annuel;
+elle statue sur l’engagement, la promotion et la révocation des membres de
+la direction, à l’exception des directeurs;
 
 d.
 
-elle procède aux travaux préliminaires liés aux affaires non inscrites au budget et portant sur des investissements, des dépenses administratives, des immeubles et des participations, affaires qui doivent être soumises à l’approbation du Conseil de banque en vertu de l’art. 10, al. 2, let. c;
+elle délie les membres de la direction de l’obligation de garder le secret
+selon l’art. 49 LBN.
 
-e.
+3 Elle peut reprendre à tout moment certaines affaires qui relèvent du Collège des
 
-elle approuve les investissements et les dépenses administratives uniques,
-non inscrits au budget, jusqu’à hauteur de 500 000 francs, et récurrents, non
-inscrits au budget, jusqu’à hauteur de 100 000 francs par an;
-
-f.
-
-elle approuve l’achat et la vente d’immeubles et de participations permanentes jusqu’à hauteur de 500 000 francs;
-
-g.
-
-elle statue sur l’engagement, la promotion et la révocation des membres de
-la Direction, à l’exception des directeurs;
-
-h.
-
-elle délie les membres de la Direction de l’obligation de garder le secret selon l’art. 49 LBN;
-
-i.
-
-elle statue sur les affaires de portée interdépartementale relatives à l’organisation;
-
-j.
-
-elle statue sur les affaires de portée interdépartementale relatives aux immeubles.
-
-Nouvelle teneur selon le ch. I de la D du Conseil de banque du 24 oct. 2008, approuvée
-par le CF le 19 déc. 2008 et en vigueur depuis le 1er janv. 2009 (RO 2009 51).
-
-Banque nationale suisse. Règlement d’organisation
-
-951.153
-
-3 La Direction générale élargie peut constituer des comités chargés de préparer
-
-certaines affaires ou déléguer certaines affaires au Collège des suppléants. Elle peut
-reprendre à tout moment certaines affaires qui relèvent du Collège en vertu de
-l’art. 24b.
+suppléants en vertu de l’art. 24b.
 Art. 23
 
 Séances
 
-1 La Direction générale élargie se réunit en général une fois par mois, avant la
+1 La Direction générale élargie se réunit en général quatre à six fois par année. Le
 
-séance de la Direction générale. Le président ou le vice-président de la Direction
-générale préside les séances.
+président ou le vice-président de la Direction générale préside les séances. 15
 2 Les affaires qui appellent des décisions doivent faire l’objet, avant la séance, de
 
 propositions écrites de la part des départements ou du Secrétariat général.
@@ -605,6 +581,20 @@ séances de la Direction générale élargie.
 Direction générale, le suppléant du membre absent de la Direction générale et un
 autre suppléant sont présents. Toutes les décisions sont prises à la majorité des voix
 des membres présents, mais requièrent les voix d’au moins deux membres de la
+14
+15
+
+8
+
+Nouvelle teneur selon le ch. I de la D du Conseil de banque du 8 avril 2011, approuvée
+par le CF le 29 juin 2011 et en vigueur depuis le 15 juillet 2011 (RO 2011 3285).
+Nouvelle teneur selon le ch. I de la D du Conseil de banque du 8 avril 2011, approuvée
+par le CF le 29 juin 2011 et en vigueur depuis le 15 juillet 2011 (RO 2011 3285).
+
+Banque nationale suisse. Règlement d’organisation
+
+951.153
+
 Direction générale pour être valables. En cas d’égalité des suffrages, les voix des
 membres de la Direction générale et, le cas échéant, du suppléant d’un membre
 absent de la Direction générale comptent double.
@@ -612,10 +602,10 @@ Art. 24
 
 Ordre du jour et procès-verbal
 
-1 Le président arrête l’ordre du jour. Chacun des membres peut demander le renvoi à
+1 Le président de la Direction générale élargie arrête l’ordre du jour après avoir
 
-une séance ultérieure de l’examen de propositions ne figurant pas à l’ordre du jour,
-sous réserve ’des cas d’urgence.
+consulté le président du Collège des suppléants. Chacun des membres peut demander le renvoi à une séance ultérieure de l’examen de propositions ne figurant pas à
+l’ordre du jour, sous réserve des cas d’urgence. 16
 2 Le procès-verbal des séances de la Direction générale élargie est dressé par le
 
 secrétaire général ou par un remplaçant. Il doit comprendre le libellé exact des décisions et, si les délibérations portent sur des questions essentielles, les motifs des
@@ -624,7 +614,7 @@ décisions.
 
 au président du Conseil de banque.
 
-Section 6a10 Collège des suppléants
+Section 6a17 Collège des suppléants
 Art. 24a
 
 Composition
@@ -635,10 +625,35 @@ Direction générale.
 2 La présidence est exercée en alternance pendant un an. Le mandat prend effet au
 
 début de l’année civile.
-10
+3 En cas d’absence d’un membre du Collège, la direction du département concerné
 
+peut désigner une autre personne du département pour participer, avec droit de vote,
+aux séances du Collège.
+Art. 24b18
+
+Tâches
+
+1 Le Collège des suppléants est responsable de la planification et de la mise en
+
+œuvre des principes stratégiques afférents à la gestion des affaires de la Banque
+nationale. Il assure la coordination dans toutes les affaires relatives à l’exploitation
+de portée interdépartementale.
+2 Il a les tâches et les compétences suivantes:
+
+a.
+
+16
+17
+18
+
+il prépare la planification stratégique, y compris la planification du personnel
+et la planification des autres ressources;
+Nouvelle teneur selon le ch. I de la D du Conseil de banque du 8 avril 2011, approuvée
+par le CF le 29 juin 2011 et en vigueur depuis le 15 juillet 2011 (RO 2011 3285).
 Introduite par le ch. I de la D du Conseil de banque du 24 oct. 2008, approuvée par le CF
 le 19 déc. 2008 et en vigueur depuis le 1er janv. 2009 (RO 2009 51).
+Nouvelle teneur selon le ch. I de la D du Conseil de banque du 8 avril 2011, approuvée
+par le CF le 29 juin 2011 et en vigueur depuis le 15 juillet 2011 (RO 2011 3285).
 
 9
 
@@ -646,73 +661,38 @@ le 19 déc. 2008 et en vigueur depuis le 1er janv. 2009 (RO 2009 51).
 
 Instituts de crédit
 
-3 En cas d’absence d’un membre du Collège, la direction du département concerné
-
-peut désigner une autre personne du département pour participer, avec droit de vote,
-aux séances du Collège.
-Art. 24b
-
-Tâches
-
-1 Le Collège est responsable de l’exploitation opérationnelle de la Banque nationale
-
-et assure la coordination dans toutes les affaires de portée interdépartementale relatives à l’exploitation.
-2 Il a les tâches suivantes:
-
-a.
-
-il statue sur les affaires de portée interdépartementale relatives au personnel
-et à la formation;
-
 b.
 
-il statue sur l’engagement, la promotion ainsi que la révocation des cadres et
-octroie le droit de signer et la procuration;
+il vérifie le budget et soumet une proposition de réserve de planification;
 
 c.
 
-il délie les collaborateurs ne faisant pas partie de la Direction de l’obligation
-de garder le secret selon l’art. 49 LBN;
+il approuve les suppléments au budget dans le cadre de la réserve de planification; il vérifie le décompte sur l’utilisation du budget et prépare, à l’intention du Conseil de banque, un compte rendu, y compris sur la réserve de
+planification;
 
 d.
 
-il statue sur les affaires de portée interdépartementale relatives à l’informatique;
+il édicte des directives internes et générales pour la gestion des affaires;
 
 e.
 
-il est responsable pour l’ensemble de la Banque de l’application des
-contraintes relatives au système de contrôle interne et à la gestion des risques opérationnels;
+il statue sur des affaires de portée interdépartementale relatives à l’exploitation dans les domaines de l’organisation, des immeubles, du personnel et de
+l’informatique;
 
 f.
 
-il approuve les dépenses et les investissements uniques, non inscrits au budget, jusqu’à hauteur de 100 000 francs, et récurrents, non inscrits au budget,
-jusqu’à hauteur de 20 000 francs, ainsi que les dépassements de budget des
-domaines principaux;
+il adopte les principes relatifs au système de contrôle interne et à la gestion
+des risques opérationnels;
 
 g.
 
-il adopte les instructions de travail qui s’adressent aux unités d’organisation
-dans plus d’un département.
+il statue sur l’engagement, la promotion et la révocation de cadres et octroie
+le droit de signer et la procuration;
 
-3 Le Collège est en outre chargé de préparer:
+h.
 
-a.
-
-les directives internes;
-
-b.
-
-les projets stratégiques, la stratégie portant sur les ressources et la planification du personnel;
-
-c.
-
-les contraintes stratégiques relatives au système de contrôle interne et à la
-gestion des risques opérationnels ainsi que l’établissement de rapports y afférents destinés à la Direction générale élargie;
-
-d.
-
-les décisions concernant les affaires de portée interdépartementale relatives à
-l’organisation.
+il délie les collaborateurs ne faisant pas partie de la direction de l’obligation
+de garder le secret selon l’art. 49 LBN.
 
 Art. 24c
 
@@ -721,17 +701,16 @@ Séances et décisions
 1 Le Collège prend ses décisions à l’unanimité. En l’absence de celle-ci, il soumet
 
 l’affaire pour décision à la Direction générale élargie.
+2 Le Collège se réunit en général deux fois par mois. Le président arrête l’ordre du
 
-10
+jour après avoir consulté des membres du Collège. 19
+3 Le procès-verbal des séances du Collège est établi par le suppléant du secrétaire
 
-Banque nationale suisse. Règlement d’organisation
+général. Il doit comprendre la teneur exacte des décisions et, si les délibérations
+portent sur des questions essentielles, les motifs des décisions.20
+4 Le président du Collège fait rapport à la Direction générale élargie. Les décisions
 
-951.153
-
-2 Le président du Collège informe la Direction générale élargie des décisions prises
-
-par le Collège. Ces décisions ne peuvent faire l’objet d’une discussion au sein de la
-Direction générale élargie qu’à la demande expresse d’un département.
+du Collège ne sont discutées au sein de la Direction générale élargie qu’à la demande expresse d’un département. 21
 
 Section 7
 
@@ -743,6 +722,12 @@ Titres
 
 1 Les membres de la Direction générale portent les titres suivants:
 
+19
+20
+21
+
+10
+
 a.
 
 présidente ou président de la Direction générale;
@@ -751,7 +736,18 @@ b.
 
 vice-présidente ou vice-président de la Direction générale;
 
+Nouvelle teneur selon le ch. I de la D du Conseil de banque du 8 avril 2011, approuvée
+par le CF le 29 juin 2011 et en vigueur depuis le 15 juillet 2011 (RO 2011 3285).
+Introduit par le ch. I de la D du Conseil de banque du 8 avril 2011, approuvée par le CF le
+29 juin 2011 et en vigueur depuis le 15 juillet 2011 (RO 2011 3285).
+Introduit par le ch. I de la D du Conseil de banque du 8 avril 2011, approuvée par le CF le
+29 juin 2011 et en vigueur depuis le 15 juillet 2011 (RO 2011 3285).
+
+Banque nationale suisse. Règlement d’organisation
+
 c.
+
+951.153
 
 membre de la Direction générale.
 
@@ -803,15 +799,16 @@ mandat arrive à douze ans.
 
 élection ne sont plus remplies, il fait part au président de sa démission pour la date
 de la prochaine Assemblée générale ordinaire, même si son mandat n’est pas achevé.
-11
-
-951.153
 Art. 28
-
-Instituts de crédit
 
 Entrée en vigueur
 
 Le présent règlement entre en vigueur avec effet rétroactif au 1er mai 2004.
 
+11
+
+951.153
+
 12
+
+Instituts de crédit
