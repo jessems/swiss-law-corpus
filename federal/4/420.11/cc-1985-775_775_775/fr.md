@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/775_775_775"
 title: "Ordonnance du 10 juin 1985 relative à la loi sur l'encouragement de la recherche et de l'innovation (Ordonnance sur l'encouragement de la recherche et de l'innovation, O-LERI)"
 short: "O-LERI"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20110101-fr-pdf-a.pdf"
+version: "2011-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20110715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20110715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et de l’innovation
 
 (Ordonnance sur l’encouragement de la recherche
 et de l’innovation, O-LERI) 1
-du 10 juin 1985 (Etat le 1er janvier 2011)
+du 10 juin 1985 (Etat le 15 juillet 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 16b, al. 1, let. d, et 32 de la loi du 7 octobre 1983 sur l’encouragement
@@ -1237,27 +1237,32 @@ chargé de la mise en valeur doit verser à l’institution ayant droit aux cont
 montant en espèces correspondant à 10 % au moins de la contribution fédérale.
 2 La CTI peut, dans des cas particuliers:
 
-44
-45
-
 a.
 
-fixer un taux inférieur à 10 % si la capacité économique du partenaire chargé
-de la mise en valeur n’est pas suffisante;
+44
+45
+46
 
-b.
-
-fixer un taux supérieur à 10 % si la recherche que l’institution de recherche
-ayant droit aux contributions doit fournir s’apparente fortement à une prestation de services.
+...46
 
 RS 414.20
 RS 414.71
+Suspendue jusqu'au 14 juillet 2012 par le ch. II de l’O du 22 juin 2011, en vigueur depuis
+le 15 juillet 2011 (RO 2011 3151).
 
 17
 
 420.11
 
 Encouragement de la recherche et de l’innovation
+
+abis.47 fixer un taux inférieur à 10 % ou renoncer à la totalité du versement en
+espèces si la capacité économique du partenaire chargé de la mise en valeur
+n’est pas suffisante;
+b.
+
+fixer un taux supérieur à 10 % si la recherche que l’institution de recherche
+ayant droit aux contributions doit fournir s’apparente fortement à une prestation de services.
 
 3 La CTI peut, à titre exceptionnel, fixer la participation du partenaire chargé de la
 
@@ -1305,6 +1310,18 @@ représente l’exploitation commerciale des résultats de la recherche.
 
 dispositifs pilotes sans partenaire chargé de la mise en valeur pendant une durée
 maximale de 18 mois.
+
+47
+
+18
+
+Introduite par le ch. I de l'O du 22 juin 2011, en vigueur du 15 juillet 2011 au
+14 juillet 2012 (RO 2011 3151).
+
+420.11
+
+Ordonnance
+
 Art. 10s
 
 Calcul des contributions à des projets de recherche appliquée
@@ -1316,8 +1333,6 @@ et de développement
 participation des partenaires chargés de la mise en valeur sont calculées sur la base
 du coût total imputable au projet.
 2 Le coût total imputable au projet comprend:
-
-18
 
 a.
 
@@ -1331,10 +1346,6 @@ c.
 
 les coûts d’utilisation d’appareils et d’installations de production et d’autres
 coûts liés au projet, notamment ceux de l’infrastructure et les frais de déplacement.
-
-420.11
-
-Ordonnance
 
 3 Ne font pas partie du coût total imputable au projet notamment les coûts liés:
 
@@ -1359,7 +1370,7 @@ ayants droit aux contributions. Dans des cas dûment motivés, elles couvrent é
 projet. Des contributions CTI plus élevées destinées aux projets visés aux art. 10q, al.
 3, let. a et b, et 10r sont réservées.
 6 Les contributions aux coûts de projet indirects (overhead) peuvent être attribuées
-uniquement à des hautes écoles spécialisées disposant d’un calcul des coûts complets. Elles sont incluses dans les contributions aux frais de personnel. 46
+uniquement à des hautes écoles spécialisées disposant d’un calcul des coûts complets. Elles sont incluses dans les contributions aux frais de personnel. 48
 7 Les détails concernant le calcul des contributions sont réglés à l’annexe.
 
 Art. 10t
@@ -1375,6 +1386,17 @@ de recherche au sens de l’art. 10p.
 
 che au sens de l’art. 10p. L’institution peut encaisser le chèque d’innovation auprès
 de la CTI dans le cadre d’un contrat visé à l’art. 10y, al. 1. La convention de coopération fait partie de l’objet de ce contrat.
+
+48
+
+Voir aussi la disp. trans. mod. 24 nov. 2010 à la fin du présent texte.
+
+19
+
+420.11
+
+Encouragement de la recherche et de l’innovation
+
 3 Le montant standard de la contribution par chèque et le montant global disponible
 
 sont fixés dans l’arrêté financier du Parlement.
@@ -1396,21 +1418,11 @@ des jeunes entrepreneurs avant et après la création d’entreprise.
 
 a.
 
-46
-
 les animateurs sont en mesure de justifier d’une expérience pratique et
 concluante des affaires. A titre exceptionnel, il est possible de passer outre
-
-Voir aussi la disp. trans. mod. 24 nov. 2010 à la fin du présent texte.
-
-19
-
-420.11
-
-Encouragement de la recherche et de l’innovation
-
 cette exigence s’il s’agit d’animateurs qui enseignent dans un domaine très
 spécifique;
+
 b.
 
 le prestataire du programme définit des critères clairs pour la sélection des
@@ -1448,6 +1460,12 @@ possède les compétences nécessaires à sa mise en œuvre.
 contrat définit notamment les objectifs intermédiaires et les autres obligations de
 l’ayant droit.
 
+20
+
+420.11
+
+Ordonnance
+
 Art. 10w
 
 Encouragement du transfert de savoir et de technologie entre
@@ -1471,13 +1489,6 @@ et de développement
 1 L’institution de recherche et les partenaires chargés de la mise en valeur impliqués
 
 déposent ensemble une demande de contributions pour un projet de recherche appliquée et de développement.
-
-20
-
-420.11
-
-Ordonnance
-
 2 La demande doit comporter:
 
 a.
@@ -1519,9 +1530,37 @@ d.
 
 les compétences du requérant qui sont nécessaires pour mener à bien le projet.
 
+4 Si l’institution de recherche impliquée n’a pas encore été choisie, le partenaire
+
+chargé de la mise en valeur peut, dans un premier temps, déposer une demande de
+garantie de prise en charge des frais. La demande doit comporter:
+a.
+
+un descriptif du projet qui indique clairement le potentiel d’innovation par
+rapport à l’état actuel de la recherche et de la technologie et à la situation de
+concurrence sur le marché;
+
+b.
+
+une estimation du coût du projet;
+21
+
+420.11
+
+Encouragement de la recherche et de l’innovation
+
+c.
+
+la garantie demandée pour la prise en charge des frais;
+
+d.
+
+une estimation des prestations propres du partenaire chargé de la mise en
+valeur. 49
+
 Art. 10y
 
-Contrat relatif à l’octroi de mesures d’encouragement
+Octroi de mesures d’encouragement50
 (art. 16f, al. 1, et 28a, al. 1, let. c, LERI)
 
 1 Lorsque
@@ -1560,18 +1599,35 @@ les obligations de garder le secret et les droits relatifs aux publications.
 
 3 Dans des cas dûment motivés, les partenaires chargés de la recherche et les parte-
 
-naires chargés de la mise en valeur peuvent inclure dans la convention une réglementation dérogeant aux dispositions de l’al. 2, let. a. Une telle dérogation peut concer21
-
-420.11
-
-Encouragement de la recherche et de l’innovation
-
-ner les droits de propriété intellectuelle, mais pas le droit des partenaires chargés de
+naires chargés de la mise en valeur peuvent inclure dans la convention une réglementation dérogeant aux dispositions de l’al. 2, let. a. Une telle dérogation peut concerner les droits de propriété intellectuelle, mais pas le droit des partenaires chargés de
 la mise en valeur à l’utilisation et à la mise en valeur gratuites des résultats du projet
 soutenu.
 4 La CTI doit être informée de chaque dépôt de brevet dans le cadre d’un projet en
 
 cours.
+5 Lorsque la CTI approuve une demande de garantie de prise en charge des frais
+
+selon l’art. 10x, al. 4, elle fixe dans une décision le montant maximal garanti et
+définit le délai de la demande de contributions visée à l’art. 10x, al. 1 à 3. La CTI
+peut assortir cette décision d’autres conditions et obligations. Le montant total disponible pour la garantie de prise en charge des frais est fixé en fonction des crédits
+autorisés par le Parlement. 51
+49
+50
+51
+
+22
+
+Introduit par le ch. I de l'O du 22 juin 2011, en vigueur du 15 juillet 2011 au
+14 juillet 2013 (RO 2011 3151).
+Nouvelle teneur selon le ch. I de l'O du 22 juin 2011, en vigueur du 15 juillet 2011 au
+14 juillet 2013 (RO 2011 3151).
+Introduit par le ch. I de l'O du 22 juin 2011, en vigueur du 15 juillet 2011 au
+14 juillet 2013 (RO 2011 3151).
+
+420.11
+
+Ordonnance
+
 Art. 10z
 
 Programmes et projets internationaux
@@ -1617,25 +1673,10 @@ Objectifs de la politique suisse en matière de recherche
 1 Le DFI fixe l’échéance à laquelle le Conseil suisse de la science et de la technolo-
 
 gie doit lui remettre des propositions portant sur les objectifs de la politique suisse en
-matière de recherche.47
+matière de recherche.52
 2 Le DFI et le DFE procèdent, dans leur domaine de compétence, à la consultation
 
-prévue à l’art. 22, al. 2, LERI. 48
-
-47
-48
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5461).
-
-420.11
-
-Ordonnance
-
+prévue à l’art. 22, al. 2, LERI. 53
 Art. 12
 
 Programmes pluriannuels
@@ -1645,8 +1686,22 @@ Programmes pluriannuels
 activités envisagées au cours de la prochaine législature, notamment sur:
 a.
 
+52
+53
+
 Les objectifs principaux et les priorités qu’ils ont fixés et leur concordance
 avec les objectifs de la politique suisse en matière de recherche;
+
+Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1861).
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5461).
+
+23
+
+420.11
+
+Encouragement de la recherche et de l’innovation
 
 b.
 
@@ -1665,12 +1720,12 @@ Les conséquences auxquelles il faut s’attendre en ce qui concerne le personne
 2 Le Secrétariat d’Etat fixe l’échéance à laquelle les institutions chargées d’encou-
 
 rager la recherche doivent présenter leurs programmes pluriannuels; l’OFFT en fait
-de même pour la CTI. 49
+de même pour la CTI. 54
 3 Les
 
 écoles polytechniques fédérales et les établissements annexes coordonnent
 leurs programmes pluriannuels avec la planification prévue par la loi fédérale du
-8 octobre 1999 sur l’aide aux universités50.51
+8 octobre 1999 sur l’aide aux universités55.56
 
 Art. 13
 
@@ -1681,7 +1736,7 @@ Vérification des programmes pluriannuels
 qu’il établit sa planification annuelle conformément à l’art. 27 de la LERI.
 2 Le cas échéant, l’organe de recherche (à l’exception de la CTI) communique au
 
-DFI, et la CTI au DFE, les raisons pour lesquelles ils jugent des adaptations nécessaires. 52
+DFI, et la CTI au DFE, les raisons pour lesquelles ils jugent des adaptations nécessaires. 57
 Art. 14
 
 Plan de répartition des institutions chargées d’encourager
@@ -1692,10 +1747,12 @@ l’année à venir. Les montants sont exprimés en francs et en pour-cent des d
 totales; les montants correspondants des deux années précédentes sont mentionnés à
 titre de comparaison. La répartition projetée doit être motivée.
 
-49
-50
-51
-52
+54
+55
+56
+57
+
+24
 
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5461).
@@ -1705,19 +1762,17 @@ Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5461).
 
-23
-
 420.11
 
-Encouragement de la recherche et de l’innovation
+Ordonnance
 
 Section 5
 Dispositions générales concernant les organes de recherche
-(art. 28a, 31 et 31a LERI)53
+(art. 28a, 31 et 31a LERI)58
 
 Art. 15
 
-Rapports54
+Rapports59
 
 1 Les institutions chargées d’encourager la recherche et la Conférence universitaire
 
@@ -1726,7 +1781,7 @@ suisse font au DFI un rapport succinct de leurs activités en vue du rapport de 
 
 pluriannuels un rapport des activités financées au moyen des subsides fédéraux au
 cours des quatre années précédentes.
-Art. 15a55
+Art. 15a60
 
 Propriété intellectuelle
 
@@ -1752,7 +1807,7 @@ d.
 
 si l’institution d’attache exploite les droits sur les résultats de recherches, elle
 doit verser au chercheur une rétribution spéciale équitable conformément à
-l’art. 332, al. 4, du code des obligations56;
+l’art. 332, al. 4, du code des obligations61;
 
 e.
 
@@ -1760,16 +1815,14 @@ si l’institution d’attache n’exploite pas les droits dans les six mois qui
 l’annonce faite par le chercheur en application de la let. b, le chercheur peut
 exiger la rétrocession des droits de propriété intellectuelle;
 
-f.57 si, dans l’exercice d’une activité cofinancée par la Confédération et par des
+f.62 si, dans l’exercice d’une activité cofinancée par la Confédération et par des
 tiers, le chercheur obtient des résultats productifs de droits de propriété intellectuelle, l’institution soutenue par la Confédération participe aux revenus
 générés par l’exploitation des droits au moins dans la proportion où la
-53
-54
-55
-56
-57
-
-24
+58
+59
+60
+61
+62
 
 Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1861).
@@ -1781,9 +1834,11 @@ RS 220
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5461).
 
+25
+
 420.11
 
-Ordonnance
+Encouragement de la recherche et de l’innovation
 
 Confédération a participé au coût total du projet de recherche concerné. Cette
 règle ne s’applique pas aux projets de recherche appliquée et de développement visés à l’art. 10o. Les dispositions des let. b à e s’appliquent par analogie.
@@ -1798,7 +1853,7 @@ Entrée en vigueur
 Art. 16
 La présente ordonnance entre en vigueur le 1er juillet 1985.
 
-Dispositions transitoires de la modification du 26 septembre 200858
+Dispositions transitoires de la modification du 26 septembre 200863
 Pour l’année 2009:
 a.
 
@@ -1809,26 +1864,26 @@ b.
 
 les contributions sont versées en une fois au plus tard en fin d’année.
 
-Disposition transitoire de la modification du 24 novembre 201059
+Disposition transitoire de la modification du 24 novembre 201064
 Par dérogation à l’art. 10s, al. 6, des contributions overhead peuvent être, jusqu’au
 31 décembre 2013, également attribuées à d’autres institutions de recherche selon
 l’art. 10p, à condition que celles-ci disposent d’un calcul des coûts complets et
 qu’elles aient reçu des contributions overhead de la CTI avant l’entrée en vigueur de
 la modification du 24 novembre 2010 de la présente ordonnance.
 
-58
-59
+63
+64
+
+26
 
 RO 2008 4617
 RO 2010 5461
 
-25
-
 420.11
 
-Encouragement de la recherche et de l’innovation
+Ordonnance
 
-Annexe60
+Annexe65
 (art. 10s, al. 7)
 
 Calcul des contributions CTI à des projets de recherche
@@ -1920,9 +1975,15 @@ a.
 152 heures de travail par personne par mois;
 b. 1824 heures de travail par personne par an.
 
-60
+65
 
 Introduite par le ch. II de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5461).
 
-26
+27
+
+420.11
+
+28
+
+Encouragement de la recherche et de l’innovation
