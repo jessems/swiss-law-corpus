@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Verordnung vom 22. November 2006 über die kollektiven Kapitalanlagen (Kollektivanlagenverordnung, KKV)"
 short: "KKV"
 lang: "de"
-version: "2009-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20090301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20090301-de-pdf-a.pdf"
+version: "2011-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20110715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20110715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 951.311
 
 (Kollektivanlagenverordnung, KKV)
-vom 22. November 2006 (Stand am 1. März 2009)
+vom 22. November 2006 (Stand am 15. Juli 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 23. Juni 20061 über die kollektiven
@@ -93,9 +93,9 @@ Art. 4
 Strukturierte Produkte
 (Art. 5 KAG)
 
-1 Ein strukturiertes Produkt darf in der Schweiz oder von der Schweiz aus nur
+1 Ein strukturiertes Produkt darf in der Schweiz oder von der Schweiz aus nur öf-
 
-öffentlich angeboten werden, wenn es:
+fentlich angeboten werden, wenn es:
 a.
 
 von einem beaufsichtigten Finanzintermediär gemäss Artikel 5 Absatz 1
@@ -138,7 +138,7 @@ nicht in der Schweiz, aber von der Schweiz aus öffentlich vertrieben wird
 und aufgrund ausländischer Regelungen die Transparenz im Sinne von Artikel 5 Absatz 2 des Gesetzes sichergestellt ist.
 
 Fassung gemäss Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 
 Kollektivanlagenverordnung
 
@@ -156,15 +156,13 @@ Anleger sind zulässig, wenn:
 a.
 
 die Anlegerin oder der Anleger eine Einrichtung oder Hilfseinrichtung der
-beruflichen Vorsorge nach Artikel 2 Absatz 2 Buchstabe a des Gesetzes,
-eine beaufsichtigte Lebensversicherungseinrichtung oder eine steuerbefreite
+beruflichen Vorsorge nach Artikel 2 Absatz 2 Buchstabe a des Gesetzes, eine beaufsichtigte Lebensversicherungseinrichtung oder eine steuerbefreite
 inländische Sozialversicherungs- und Ausgleichskasse ist;
 
 b.
 
 die Beschränkung des Anlegerkreises auf die Anlegerin oder den Anleger
-nach Buchstabe a in den massgebenden Dokumenten nach Artikel 15
-Absatz 1 des Gesetzes offen gelegt ist.
+nach Buchstabe a in den massgebenden Dokumenten nach Artikel 15 Absatz 1 des Gesetzes offen gelegt ist.
 
 2 Die FINMA3 kann:
 
@@ -204,7 +202,7 @@ die Vermögensverwalterin oder der Vermögensverwalter als Finanzintermediär de
 (Art. 2 Abs. 3 Bst. e GwG);
 
 Ausdruck gemäss Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161). Die Anpassung wurde im ganzen Text
+in Kraft seit 1. Jan. 2009 (AS 2008 5363). Die Anpassung wurde im ganzen Text
 vorgenommen.
 SR 955.0
 
@@ -425,12 +423,10 @@ Kollektivanlagenverordnung
 eines Anlagefonds, einer SICAV, einer Kommanditgesellschaft für kollektive Kapitalanlagen sowie einer SICAF.
 4 Die Vertreter ausländischer kollektiver Kapitalanlagen melden zusätzlich:
 
-a.8 Massnahmen einer ausländischen Aufsichtsbehörde gegen die kollektive
-Kapitalanlage, namentlich den Entzug der Genehmigung;
+a.8 Massnahmen einer ausländischen Aufsichtsbehörde gegen die kollektive Kapitalanlage, namentlich den Entzug der Genehmigung;
 b.
 
-Änderungen der Dokumente ausländischer kollektiver Kapitalanlagen
-gemäss Artikel 15 Absatz 1 Buchstabe e des Gesetzes;
+Änderungen der Dokumente ausländischer kollektiver Kapitalanlagen gemäss Artikel 15 Absatz 1 Buchstabe e des Gesetzes;
 
 c.
 
@@ -477,8 +473,7 @@ nach Eingang des Gesuchs;
 
 b.
 
-übrige Fonds für alternative Anlagen: vier Wochen nach Eingang des
-Gesuchs.
+übrige Fonds für alternative Anlagen: vier Wochen nach Eingang des Gesuchs.
 
 2 Die FINMA genehmigt offene kollektive Kapitalanlagen, die sich ans Publikum
 
@@ -496,7 +491,7 @@ Immobilienfonds und übrige Fonds für traditionelle Anlagen: sechs Wochen
 nach Eingang des Gesuchs;
 
 Fassung gemäss Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 
 7
 
@@ -505,8 +500,7 @@ c.
 
 Kredit
 
-übrige Fonds für alternative Anlagen: acht Wochen nach Eingang des
-Gesuchs.
+übrige Fonds für alternative Anlagen: acht Wochen nach Eingang des Gesuchs.
 
 3 Die Frist beginnt einen Tag nach Eingang des Gesuchs zu laufen.
 4 Verlangt die FINMA weitere Informationen, so ist der Fortlauf der Frist ab dem
@@ -544,6 +538,7 @@ Mindestkapital und Sicherheitsleistung
 
 Mindestkapital von Vermögensverwalterinnen und Vermögensverwaltern
 muss 200 000 Franken betragen und bar einbezahlt sein.
+
 2 Die
 
 FINMA kann natürlichen Personen und Personengesellschaften gestatten,
@@ -558,8 +553,10 @@ Art. 20
 Kapitalbestandteile
 (Art. 14 Abs. 1 Bst. d und 18 Abs. 3 KAG)
 
-1 Das Kapital entspricht bei der Aktiengesellschaft und der Kommandit-Aktiengesellschaft dem Aktien- und Partizipationskapital, bei der Gesellschaft mit
-beschränkter Haftung dem Stammkapital.
+1 Das
+
+Kapital entspricht bei der Aktiengesellschaft und der Kommandit-Aktiengesellschaft dem Aktien- und Partizipationskapital, bei der Gesellschaft mit beschränkter Haftung dem Stammkapital.
+
 2 Bei natürlichen Personen und Personengesellschaften entspricht das Kapital:
 
 8
@@ -652,7 +649,7 @@ das einbezahlte Aktien- und Partizipationskapital bei der Aktien- und der
 Kommanditaktiengesellschaft und das Stammkapital bei der Gesellschaft mit
 beschränkter Haftung;
 Ausdruck gemäss Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161). Die Anpassung wurde im ganzen Text
+in Kraft seit 1. Jan. 2009 (AS 2008 5363). Die Anpassung wurde im ganzen Text
 vorgenommen.
 Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
 
@@ -672,8 +669,7 @@ den Gewinnvortrag;
 
 d.
 
-den Gewinn des laufenden Geschäftsjahres nach Abzug des geschätzten
-Gewinnausschüttungsanteils, sofern eine prüferische Durchsicht des Zwischenabschlusses mit einer vollständigen Erfolgsrechnung vorliegt;
+den Gewinn des laufenden Geschäftsjahres nach Abzug des geschätzten Gewinnausschüttungsanteils, sofern eine prüferische Durchsicht des Zwischenabschlusses mit einer vollständigen Erfolgsrechnung vorliegt;
 
 e.
 
@@ -748,7 +744,7 @@ immaterielle Werte (inklusive Gründungs- und Organisationskosten sowie
 Goodwill) mit Ausnahme von Software;
 
 Ausdruck gemäss Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 
 Kollektivanlagenverordnung
 
@@ -766,8 +762,7 @@ gehaltenen Stammanteile der Gesellschaft;
 
 g.
 
-der Buchwert der Beteiligungen, sofern nicht eine Konsolidierung nach
-Artikel 29 vorgenommen wird.
+der Buchwert der Beteiligungen, sofern nicht eine Konsolidierung nach Artikel 29 vorgenommen wird.
 
 Art. 24
 
@@ -796,7 +791,7 @@ die Prüfgesellschaft;
 
 d.
 
-Name und Adresse der FINMA im ausländischen Sitz- oder Domizilstaat.
+Name und Adresse der Aufsichtsbehörde im ausländischen Sitz- oder Domizilstaat.
 
 3 Sie melden der FINMA unverzüglich jede wesentliche Änderung bei ihren Toch-
 
@@ -880,9 +875,9 @@ zulässige Vertriebsmodalitäten; und
 c.
 
 einen schriftlichen Vertriebsvertrag mit der Fondsleitung, der SICAV, der
-Kommanditgesellschaft für kollektive Kapitalanlagen oder der SICAF
-beziehungsweise dem Vertreter einer ausländischen kollektiven Kapitalanlage, in dem ihr die Entgegennahme von Zahlungen zum Erwerb von
-Anteilen ausdrücklich untersagt ist.
+Kommanditgesellschaft für kollektive Kapitalanlagen oder der SICAF beziehungsweise dem Vertreter einer ausländischen kollektiven Kapitalanlage,
+in dem ihr die Entgegennahme von Zahlungen zum Erwerb von Anteilen
+ausdrücklich untersagt ist.
 
 2 Sie
 
@@ -976,9 +971,9 @@ Kredit
 2 Der Schätzungsexperte überprüft die Honorarrechnung vor deren Begleichung und
 
 erstattet nötigenfalls Bericht an den Bewilligungsträger und die Prüfgesellschaft.
-3 Werden Immobilienanlagen einer kollektiven Kapitalanlage auf eine andere Anla-
+3 Werden Immobilienanlagen einer kollektiven Kapitalanlage auf eine andere An-
 
-ge des gleichen oder eines ihm nahe stehenden Bewilligungsträgers übertragen, so
+lage des gleichen oder eines ihm nahe stehenden Bewilligungsträgers übertragen, so
 dürfen keine Vergütungen für Kaufs- und Verkaufsbemühungen belastet werden.
 4 Die Leistungen der Immobiliengesellschaften an die Mitglieder ihrer Verwaltung, die
 Geschäftsführung und das Personal sind auf die Vergütungen anzurechnen, auf welche
@@ -1005,11 +1000,10 @@ Informationspflicht
 1 Die Bewilligungsträger weisen die Anlegerinnen und Anleger insbesondere auf die
 
 mit einer bestimmten Anlageart verbundenen Risiken hin.
-2 Sie legen sämtliche Kosten offen, die bei der Ausgabe und Rücknahme von Antei-
+2 Sie legen sämtliche Kosten offen, die bei der Ausgabe und Rücknahme von An-
 
-len und bei der Verwaltung der kollektiven Kapitalanlage anfallen. Zudem legen sie
-die Verwendung der Verwaltungskommission sowie die Erhebung einer allfälligen
-erfolgsabhängigen Kommission (Performance Fee) offen.
+teilen und bei der Verwaltung der kollektiven Kapitalanlage anfallen. Zudem legen
+sie die Verwendung der Verwaltungskommission sowie die Erhebung einer allfälligen erfolgsabhängigen Kommission (Performance Fee) offen.
 3 Sie gewährleisten bei der Ausübung von Mitgliedschafts- und Gläubigerrechten die
 
 Transparenz, welche den Anlegerinnen und Anlegern den Nachvollzug von deren
@@ -1077,9 +1071,7 @@ im In- und Ausland;
 
 b.
 
-die pauschalisierten Nebenkosten, die bei Ausgabe und Rücknahme von
-Anteilen für den An- und Verkauf der Anlagen entstehen (Art. 38 Abs. 2),
-sofern diese dem Anleger belastet werden.
+die pauschalisierten Nebenkosten, die bei Ausgabe und Rücknahme von Anteilen für den An- und Verkauf der Anlagen entstehen (Art. 38 Abs. 2), sofern diese dem Anleger belastet werden.
 
 2 Die Nebenkosten dürfen dem Fondsvermögen nur belastet werden, wenn dies im
 
@@ -1103,17 +1095,16 @@ c.
 
 besondere Spesenvergütungen.
 
-15
-
-951.311
-
-Kredit
-
 2 Als Nebenkosten gelten insbesondere:
 
 a.
 
 Courtagen;
+15
+
+951.311
+
+Kredit
 
 b.
 
@@ -1139,11 +1130,9 @@ g.
 
 weitere Kosten, die nicht aus der Verwaltung der Anlagen entstehen.
 
-3 Der
+3 Der Fondsvertrag gibt die Vergütungen und Nebenkosten in einem einzigen Ab-
 
-Fondsvertrag gibt die Vergütungen und Nebenkosten in einem einzigen
-Abschnitt an und gliedert sie nach Art, maximaler Höhe und Berechnung.
-
+schnitt an und gliedert sie nach Art, maximaler Höhe und Berechnung.
 4 Die Verwendung der Bezeichnung «All-in-fee» ist nur zulässig, sofern diese sämt-
 
 liche Vergütungen (ausgenommen die Ausgabe- und Rücknahmekommissionen)
@@ -1177,12 +1166,14 @@ Anteilsklassen
 (Art. 26 Abs. 3 Bst. k und 78 Abs. 3 KAG)
 
 1 Die Fondsleitung kann mit Zustimmung der Depotbank und Genehmigung der
+
 FINMA Anteilsklassen schaffen, aufheben oder vereinigen. Sie orientiert sich dabei
 namentlich an folgenden Kriterien: Kostenstruktur, Referenzwährung, Währungsabsicherung, Ausschüttung oder Thesaurierung der Erträge, Mindestanlage oder
 Anlegerkreis.
 2 Die Einzelheiten werden im Prospekt geregelt. Darin ist namentlich das Risiko,
 
 dass eine Klasse unter Umständen für eine andere haften muss, offen zu legen.
+
 16
 
 Kollektivanlagenverordnung
@@ -1345,9 +1336,9 @@ Höhe der eigenen Mittel
 (Art. 32 Abs. 1 KAG)
 
 1 Die erforderlichen eigenen Mittel betragen höchstens 20 Millionen Franken.
-2 Sie werden in Prozenten des Gesamtvermögens der von der Fondsleitung verwalte-
+2 Sie werden in Prozenten des Gesamtvermögens der von der Fondsleitung verwal-
 
-ten kollektiven Kapitalanlagen wie folgt berechnet:
+teten kollektiven Kapitalanlagen wie folgt berechnet:
 a.
 
 1 Prozent für den Teil, der 50 Millionen Franken nicht übersteigt;
@@ -1423,11 +1414,9 @@ Begriffe
 (Art. 36 Abs. 1 KAG)
 
 1 Die selbstverwaltete SICAV führt die Administration selber aus.
-2 Die
+2 Die fremdverwaltete SICAV delegiert die Administration gemäss Artikel 51 Ab-
 
-fremdverwaltete SICAV delegiert die Administration gemäss Artikel 51
-Absatz 5 des Gesetzes.
-
+satz 5 des Gesetzes.
 3 Vorbehalten bleibt Artikel 64.
 
 Art. 52
@@ -1694,7 +1683,7 @@ SICAV, so sind in einem schriftlichen Vertrag die Rechte und Pflichten der Vertr
 Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
 SR 220
 Eingefügt durch Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 SR 220
 
 23
@@ -1819,8 +1808,7 @@ derivativen Finanzinstrumenten nach Artikel 72;
 
 c.
 
-Anteilen an kollektiven Kapitalanlagen, welche die Anforderungen nach
-Artikel 73 erfüllen;
+Anteilen an kollektiven Kapitalanlagen, welche die Anforderungen nach Artikel 73 erfüllen;
 
 d.
 
@@ -1829,8 +1817,7 @@ Geldmarktinstrumenten nach Artikel 74;
 e.
 
 Guthaben auf Sicht und auf Zeit mit Laufzeiten bis zu zwölf Monaten bei
-Banken, die ihren Sitz in der Schweiz oder in einem Mitgliedstaat der Europäischen Union haben oder in einem anderen Staat, wenn die Bank dort
-einer Aufsicht untersteht, die derjenigen in der Schweiz gleichwertig ist.
+Banken, die ihren Sitz in der Schweiz oder in einem Mitgliedstaat der Europäischen Union haben oder in einem anderen Staat, wenn die Bank dort einer Aufsicht untersteht, die derjenigen in der Schweiz gleichwertig ist.
 
 2 Nicht zulässig sind:
 
@@ -1922,18 +1909,18 @@ das Gesamtengagement insgesamt 210 Prozent des Nettofondsvermögens nicht
 
 4 Warrants sind wie derivative Finanzinstrumente zu behandeln.
 
-26
-
-Kollektivanlagenverordnung
-
 Art. 73
-
-951.311
 
 Anlagen in anderen kollektiven Kapitalanlagen (Zielfonds)
 (Art. 54 und 57 Abs. 1 KAG)
 
 1 Die Fondsleitung und die SICAV dürfen nur in Zielfonds anlegen, wenn:
+
+26
+
+Kollektivanlagenverordnung
+
+951.311
 
 a.
 
@@ -1969,9 +1956,9 @@ den massgebenden Richtlinien der Europäischen Union entsprechen (Organismus fü
 fonds angelegt werden, so:
 a.
 
-müssen das Fondsreglement, der Prospekt und der vereinfachte Prospekt
-Angaben darüber enthalten, wie hoch die Verwaltungskommissionen maximal sind, die von der investierenden kollektiven Kapitalanlage selbst wie
-auch von den Zielfonds zu tragen sind;
+müssen das Fondsreglement, der Prospekt und der vereinfachte Prospekt Angaben darüber enthalten, wie hoch die Verwaltungskommissionen maximal
+sind, die von der investierenden kollektiven Kapitalanlage selbst wie auch
+von den Zielfonds zu tragen sind;
 
 b.
 
@@ -1989,13 +1976,6 @@ diese liquide und bewertbar sind sowie an einer Börse oder an einem anderen ger
 
 dem Publikum offen stehenden Markt gehandelt werden, dürfen nur erworben werden, wenn die Emission oder der Emittent Vorschriften über den Gläubiger- und den
 Anlegerschutz unterliegt und wenn die Geldmarktinstrumente begeben oder garantiert sind von:
-
-27
-
-951.311
-
-Kredit
-
 a.
 
 der Schweizerischen Nationalbank;
@@ -2007,6 +1987,12 @@ der Zentralbank eines Mitgliedstaates der Europäischen Union;
 c.
 
 der Europäischen Zentralbank;
+
+27
+
+951.311
+
+Kredit
 
 d.
 
@@ -2026,12 +2012,12 @@ einem anderen Staat einschliesslich dessen Gliedstaaten;
 
 h.
 
-einer internationalen Organisation öffentlichrechtlichen Charakters, der die
+einer internationalen Organisation öffentlich-rechtlichen Charakters, der die
 Schweiz oder mindestens ein Mitgliedstaat der Europäischen Union angehört;
 
 i.
 
-einer öffentlichrechtlichen Körperschaft;
+einer öffentlich-rechtlichen Körperschaft;
 
 j.
 
@@ -2068,14 +2054,7 @@ darf das Pensionsgeschäft mit den genannten Instituten abgewickelt werden.
 3 Die Effektenleihe und das Pensionsgeschäft sind in einem standardisierten Rah-
 
 menvertrag zu regeln.
-
-28
-
-Kollektivanlagenverordnung
-
 Art. 77
-
-951.311
 
 Aufnahme und Gewährung von Krediten; Belastung
 des Fondsvermögens
@@ -2094,6 +2073,12 @@ höchstens 25 Prozent des Nettofondsvermögens verpfändet oder zur Sicherung ü
 2 Effektenfonds dürfen für höchstens 10 Prozent des Nettofondsvermögens vorüber-
 
 gehend Kredite aufnehmen.
+28
+
+Kollektivanlagenverordnung
+
+951.311
+
 3 Die Effektenleihe und das Pensionsgeschäft als Reverse Repo gelten nicht als
 
 Kreditgewährung im Sinne von Absatz 1 Buchstabe a.
@@ -2137,13 +2122,6 @@ OTC-Geschäften bei derselben Gegenpartei anlegen.
 2 Ist die Gegenpartei eine Bank nach Artikel 70 Absatz 1 Buchstabe e, so erhöht sich
 
 diese Limite auf 10 Prozent des Fondsvermögens.
-
-29
-
-951.311
-
-Kredit
-
 3 Die derivativen Finanzinstrumente und die Forderungen gegen Gegenparteien aus
 
 OTC-Geschäften sind in die Risikoverteilungsvorschriften nach den Artikeln 73 und
@@ -2159,9 +2137,15 @@ tenten dürfen insgesamt 20 Prozent des Fondsvermögens nicht übersteigen.
 2 Anlagen und Geldmarktinstrumente gemäss Artikel 78 derselben Unternehmens-
 
 gruppe dürfen insgesamt 20 Prozent des Fondsvermögens nicht übersteigen.
-3 Die Beschränkungen nach den Artikeln 78–80 und 83 Absatz 1 dürfen nicht kumu-
+29
 
-liert werden.
+951.311
+
+Kredit
+
+3 Die Beschränkungen nach den Artikeln 78–80 und 83 Absatz 1 dürfen nicht ku-
+
+muliert werden.
 4 Bei Umbrella-Fonds gelten diese Beschränkungen für jedes Teilvermögen einzeln.
 5 Gesellschaften, die aufgrund internationaler Rechnungslegungsvorschriften einen
 
@@ -2176,13 +2160,11 @@ Ausnahmen für Indexfonds
 gens in Effekten oder Geldmarktinstrumenten desselben Emittenten anlegen, wenn:
 a.
 
-das Fondsreglement die Nachbildung eines von der FINMA anerkannten
-Index für Beteiligungs- oder Forderungsrechte vorsieht (Indexfonds); und
+das Fondsreglement die Nachbildung eines von der FINMA anerkannten Index für Beteiligungs- oder Forderungsrechte vorsieht (Indexfonds); und
 
 b.
 
-der Index hinreichend diversifiziert und für den Markt, auf den er sich
-bezieht, repräsentativ ist und in angemessener Weise veröffentlicht wird.
+der Index hinreichend diversifiziert und für den Markt, auf den er sich bezieht, repräsentativ ist und in angemessener Weise veröffentlicht wird.
 
 2 Die Limite erhöht sich auf 35 Prozent für Effekten oder Geldmarktinstrumente
 
@@ -2200,30 +2182,26 @@ Ausnahmen für öffentlich garantierte oder begebene Anlagen
 
 gens in Effekten oder Geldmarktinstrumenten desselben Emittenten anlegen, sofern
 diese begeben oder garantiert werden von:
-
-30
-
 a.
 
 einem OECD-Staat;
 
 b.
 
-einer öffentlichrechtlichen Körperschaft aus der OECD;
+einer öffentlich-rechtlichen Körperschaft aus der OECD;
 
 c.
 
-einer internationalen Organisation öffentlichrechtlichen Charakters, der die
+einer internationalen Organisation öffentlich-rechtlichen Charakters, der die
 Schweiz oder ein Mitgliedstaat der Europäischen Union angehört.
-
-Kollektivanlagenverordnung
-
-951.311
 
 2 Mit Bewilligung der FINMA dürfen sie bis 100 Prozent des Fondsvermögens in
 
 Effekten oder Geldmarktinstrumenten desselben Emittenten anlegen. In diesem Fall
 sind folgende Regeln zu berücksichtigen:
+
+30
+
 a.
 
 Die Anlagen sind in Effekten oder Geldmarktinstrumente aus mindestens
@@ -2238,7 +2216,11 @@ c.
 Im Prospekt und in den Werbeunterlagen werden auf die spezielle Bewilligung der FINMA hingewiesen sowie die Emittenten aufgeführt, bei denen
 mehr als 35 Prozent des Fondsvermögens angelegt werden können.
 
+Kollektivanlagenverordnung
+
 d.
+
+951.311
 
 Im Fondsreglement sind die Emittenten aufgeführt, bei denen mehr als
 35 Prozent des Fondsvermögens angelegt werden können, und die entsprechenden Garanten.
@@ -2278,16 +2260,10 @@ der Bruttobetrag der Schuldverschreibungen, der Geldmarktinstrumente oder der
 Anteile an anderen kollektiven Kapitalanlagen nicht berechnen lässt.
 5 Die Beschränkungen nach den Absätzen 1 und 3 sind nicht anwendbar auf Effek-
 
-ten und Geldmarktinstrumente, die von einem Staat oder einer öffentlichrechtlichen
+ten und Geldmarktinstrumente, die von einem Staat oder einer öffentlich-rechtlichen
 Körperschaft aus der OECD oder von internationalen Organisationen öffentlichrechtlichen Charakters, denen die Schweiz oder ein Mitgliedstaat der Europäischen
 Union angehören, begeben oder garantiert werden.
-
-31
-
-951.311
 Art. 85
-
-Kredit
 
 Besondere Informationspflichten im Prospekt
 (Art. 75 KAG)
@@ -2302,6 +2278,12 @@ Effektenfonds auswirkt.
 
 andere Anlagen als solche nach Artikel 70 Absatz 1 Buchstaben a und e investieren
 oder bilden sie einen Indexfonds (Art. 82), so ist im Prospekt und in den Werbeunterlagen besonders darauf hinzuweisen.
+31
+
+951.311
+
+Kredit
+
 3 Weist das Nettofondsvermögen eines Effektenfonds aufgrund der Zusammenset-
 
 zung der Anlagen oder der angewandten Anlagetechniken eine erhöhte Volatilität
@@ -2321,21 +2303,15 @@ nen.
 
 auf die Anmeldung der Fondsleitung auf deren Namen unter Anmerkung der Zugehörigkeit zum Immobilienfonds oder auf den Namen der SICAV im Grundbuch
 eingeschrieben werden, gelten:25
-
-25
-
-32
-
 a.
 
 Wohnbauten;
 
 b.
 
-Liegenschaften, die ausschliesslich oder zu einem überwiegenden Teil
-kommerziellen Zwecken dienen; überwiegend ist der kommerzielle Anteil,
-wenn der Ertrag daraus mindestens 60 Prozent des Liegenschaftsertrages
-ausmacht (kommerziell genutzte Liegenschaften);
+Liegenschaften, die ausschliesslich oder zu einem überwiegenden Teil kommerziellen Zwecken dienen; überwiegend ist der kommerzielle Anteil, wenn
+der Ertrag daraus mindestens 60 Prozent des Liegenschaftsertrages ausmacht
+(kommerziell genutzte Liegenschaften);
 
 c.
 
@@ -2356,13 +2332,11 @@ f.
 
 Baurechtsgrundstücke.
 
-Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
-
-Kollektivanlagenverordnung
-
-951.311
-
 3 Als weitere Anlagen sind zulässig:
+
+25
+
+32
 
 a.
 
@@ -2384,6 +2358,12 @@ d.
 
 ausländische Immobilienwerte gemäss Artikel 59 Absatz 1 Buchstabe d des
 Gesetzes.
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
+
+Kollektivanlagenverordnung
+
+951.311
 
 4 Unbebaute Grundstücke eines Immobilienfonds müssen erschlossen und für eine
 
@@ -2434,13 +2414,6 @@ bei gewöhnlichem Miteigentum
 1 Die Fondsleitung und die SICAV üben einen beherrschenden Einfluss aus, wenn
 
 sie über die Mehrheit der Miteigentumsanteile und Stimmen verfügen.
-
-33
-
-951.311
-
-Kredit
-
 2 Sie haben sich in einer Nutzungs- und Verwaltungsordnung nach Artikel 647
 
 Absatz 1 des Zivilgesetzbuches (ZGB)26 alle in den Artikeln 647a–651 ZGB vorgesehenen Rechte, Massnahmen und Handlungen vorzubehalten.
@@ -2452,7 +2425,17 @@ den.
 an Gemeinschaftsanlagen im Zusammenhang mit Grundstücken der kollektiven Kapitalanlage, die zu einer Gesamtüberbauung gehören,
 müssen keinen beherrschenden Einfluss ermöglichen. In diesen Fällen darf das
 Vorkaufsrecht nach Absatz 3 vertraglich aufgehoben werden.
+
+26
+
+SR 210
+
+33
+
+951.311
 Art. 89
+
+Kredit
 
 Verbindlichkeiten; kurzfristige festverzinsliche Effekten
 und kurzfristig verfügbare Mittel
@@ -2493,20 +2476,9 @@ wollen, sind von mindestens einem Schätzungsexperten schätzen zu lassen.
 3 Die FINMA kann bei der Veräusserung von Grundstücken von der Schätzungs-
 
 pflicht nach Absatz 1 befreien.
-26
+4 Die Fondsleitung und die SICAV müssen eine Veräusserung unter oder den Er-
 
-34
-
-SR 210
-
-Kollektivanlagenverordnung
-
-951.311
-
-4 Die
-
-Fondsleitung und die SICAV müssen eine Veräusserung unter oder den
-Erwerb über dem Schätzungswert gegenüber der Prüfgesellschaft begründen.
+werb über dem Schätzungswert gegenüber der Prüfgesellschaft begründen.
 Art. 93
 
 Bewertung der zur kollektiven Kapitalanlage
@@ -2522,6 +2494,12 @@ alle drei Jahre zu wiederholen.
 3 Die Schätzungsexperten haben ihre Schätzungsmethode gegenüber der Prüfgesell-
 
 schaft zu begründen.
+34
+
+Kollektivanlagenverordnung
+
+951.311
+
 4 Übernehmen die Fondsleitung und die SICAV den Schätzungswert nicht unverän-
 
 dert in ihre Rechnung, so haben sie dies gegenüber der Prüfgesellschaft zu begründen.
@@ -2560,13 +2538,6 @@ im Durchschnitt nicht mehr als die Hälfte des Verkehrswertes betragen.
 
 sanierungen durch, so dürfen sie für die Zeit der Vorbereitung, des Baus oder der
 Gebäudesanierung der Ertragsrechnung des Immobilienfonds für Bauland und
-
-35
-
-951.311
-
-Kredit
-
 angefangene Bauten einen Bauzins zum marktüblichen Satz gutschreiben, sofern
 dadurch die Kosten den geschätzten Verkehrswert nicht übersteigen.
 Art. 97
@@ -2591,6 +2562,12 @@ c.
 
 die Emissionsmethode für das Bezugsrecht.
 
+35
+
+951.311
+
+Kredit
+
 3 Die Schätzungsexperten überprüfen zur Berechnung des Inventarwertes und zur
 
 Festlegung des Ausgabepreises den Verkehrswert jedes Grundstückes.
@@ -2599,8 +2576,7 @@ Art. 98
 Vorzeitige Rücknahme von Immobilienfondsanteilen
 (Art. 66 KAG)
 
-Die Fondsleitung und die SICAV können die während eines Rechnungsjahres
-gekündigten Anteile nach Abschluss desselben vorzeitig zurückzahlen, wenn:
+Die Fondsleitung und die SICAV können die während eines Rechnungsjahres gekündigten Anteile nach Abschluss desselben vorzeitig zurückzahlen, wenn:
 a.
 
 die Anlegerin oder der Anleger dies bei der Kündigung schriftlich verlangt;
@@ -2616,8 +2592,6 @@ Zulässige Anlagen
 (Art. 69 KAG)
 
 1 Als Anlagen von übrigen Fonds sind namentlich zugelassen:
-
-36
 
 a.
 
@@ -2641,16 +2615,13 @@ Edelmetalle;
 
 f.
 
-derivative Finanzinstrumente, denen als Basiswerte Effekten, kollektive
-Kapitalanlagen, Geldmarktinstrumente, derivative Finanzinstrumente, Indizes, Zinssätze, Wechselkurse, Kredite, Währungen, Edelmetalle, Commodities oder ähnliches zu Grunde liegen;
+derivative Finanzinstrumente, denen als Basiswerte Effekten, kollektive Kapitalanlagen, Geldmarktinstrumente, derivative Finanzinstrumente, Indizes,
+Zinssätze, Wechselkurse, Kredite, Währungen, Edelmetalle, Commodities
+oder ähnliches zu Grunde liegen;
 
 g.
 
 strukturierte Produkte, die sich auf Effekten, kollektive Kapitalanlagen, Geldmarktinstrumente, derivative Finanzinstrumente, Indizes, Zinssätze, Wechselkurse, Währungen, Edelmetalle, Commodities oder ähnliches beziehen.
-
-Kollektivanlagenverordnung
-
-951.311
 
 2 Für übrige Fonds für alternative Anlagen kann die FINMA weitere Anlagen wie
 
@@ -2668,7 +2639,13 @@ Anlagetechniken und Beschränkungen
 
 1 Übrige Fonds für traditionelle Anlagen dürfen:
 
+36
+
+Kollektivanlagenverordnung
+
 a.
+
+951.311
 
 Kredite in der Höhe von höchstens 25 Prozent des Nettofondsvermögens
 aufnehmen;
@@ -2709,10 +2686,6 @@ Abweichungen
 
 Die FINMA kann im Einzelfall Abweichungen zulassen von den Bestimmungen
 über:
-
-27
-28
-
 a.
 
 die zulässigen Anlagen;
@@ -2729,15 +2702,7 @@ d.
 
 die Risikoverteilung.
 
-Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
-Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
-
-37
-
-951.311
 Art. 102
-
-Kredit
 
 Risikohinweis
 (Art. 71 Abs. 3 KAG)
@@ -2749,6 +2714,18 @@ der FINMA.
 
 angebracht und stets in der Form verwendet werden, in der sie von der FINMA
 genehmigt wurde.
+
+27
+28
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
+
+37
+
+951.311
+
+Kredit
 
 4. Kapitel: Gemeinsame Bestimmungen
 1. Abschnitt: Depotbank
@@ -2788,12 +2765,6 @@ sinngemäss anwendbar.
 
 tionsorganen der SICAV veröffentlicht.
 
-38
-
-Kollektivanlagenverordnung
-
-951.311
-
 2. Abschnitt: Prospekt und vereinfachter Prospekt
 Art. 106
 
@@ -2802,8 +2773,8 @@ Prospekt
 
 1 Die Fondsleitung und die SICAV führen im Prospekt alle wesentlichen Angaben
 
-auf, die für die Beurteilung der kollektiven Kapitalanlage von Bedeutung sind
-(Anhang 1). Der Prospekt enthält zudem das Fondsreglement, sofern den interessierten Parteien nicht mitgeteilt wird, wo dieses vor der Zeichnung der Anteile separat
+auf, die für die Beurteilung der kollektiven Kapitalanlage von Bedeutung sind (Anhang 1). Der Prospekt enthält zudem das Fondsreglement, sofern den interessierten
+Parteien nicht mitgeteilt wird, wo dieses vor der Zeichnung der Anteile separat
 bezogen werden kann.
 2 Die Fondsleitung und die SICAV datieren den Prospekt und reichen ihn und jede
 
@@ -2811,20 +2782,77 @@ bezogen werden kann.
 3 Sie passen ihn bei wesentlichen Änderungen an, mindestens jedoch einmal jähr-
 
 lich.
+
+38
+
+Kollektivanlagenverordnung
+
 Art. 107
 
-Vereinfachter Prospekt
+951.311
+
+Vereinfachter Prospekt für Immobilienfonds29
 (Art. 76 und 77 KAG)
 
-1 Der vereinfachte Prospekt enthält die Informationen gemäss Anhang 2 zu dieser
+1 Der vereinfachte Prospekt für Immobilienfonds enthält die Informationen gemäss
 
-Verordnung. Die FINMA konkretisiert diese Anforderungen und kann sie für Effektenfonds dem jeweils geltenden Recht der Europäischen Gemeinschaften anpassen.
+Anhang 2. Die FINMA konkretisiert diese Anforderungen.30
 2 Die Fondsleitung und die SICAV datieren den vereinfachten Prospekt und reichen
 
 ihn und jede Änderung der FINMA spätestens bei der Veröffentlichung ein.
 3 Sie passen ihn bei wesentlichen Änderungen an, mindestens jedoch einmal jähr-
 
 lich.
+Art. 107a31
+
+Vereinfachter Prospekt für Effektenfonds und übrige Fonds
+für traditionelle Anlagen
+(Art. 76 und 77 KAG)
+
+1 Der vereinfachte Prospekt für Effektenfonds und übrige Fonds für traditionelle
+
+Anlagen enthält die Informationen gemäss Anhang 3. Die FINMA konkretisiert
+diese Anforderungen und kann sie dem jeweils geltenden Recht der Europäischen
+Gemeinschaften anpassen.
+2 Besteht eine kollektive Kapitalanlage aus mehreren Teilvermögen, so ist für jedes
+
+Teilvermögen ein vereinfachter Prospekt zu erstellen.
+3 Besteht eine kollektive Kapitalanlage aus mehreren Anteilsklassen, so ist für jede
+
+dieser Anteilsklassen ein vereinfachter Prospekt zu erstellen. Der vereinfachte
+Prospekt kann mehrere Anteilsklassen zusammenfassen, sofern die Anforderungen
+nach Anhang 3, insbesondere die Anforderungen an die Länge des Dokuments,
+eingehalten werden.
+4 Die Fondsleitung und die SICAV überprüfen den vereinfachten Prospekt bei jeder
+
+wesentlichen Änderung der Angaben, mindestens jedoch einmal jährlich.
+5 Geht aus einer Überprüfung hervor, dass der vereinfachte Prospekt geändert wer-
+
+den muss, so haben die Fondsleitung und die SICAV unverzüglich eine überarbeitete Fassung zur Verfügung zu stellen.
+6 Der vereinfachte Prospekt, einschliesslich der angemessen überarbeiteten Darstel-
+
+lung der bisherigen Wertentwicklung der kollektiven Kapitalanlage bis zum
+31. Dezember, ist von der Fondsleitung und der SICAV innert der ersten 35 Werktage des folgenden Jahres zu veröffentlichen.
+7 Die Fondsleitung und die SICAV datieren den vereinfachten Prospekt und reichen
+
+ihn und jede Änderung unverzüglich der FINMA ein.
+
+29
+30
+31
+
+Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 15. Juli 2011
+(AS 2011 3177).
+Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 15. Juli 2011
+(AS 2011 3177).
+Eingefügt durch Ziff. I der V vom 29. Juni 2011, in Kraft seit 15. Juli 2011
+(AS 2011 3177).
+
+39
+
+951.311
+
+Kredit
 
 3. Abschnitt: Stellung der Anlegerinnen und Anleger
 Art. 108
@@ -2832,30 +2860,19 @@ Art. 108
 Einzahlung; Verurkundung von Anteilen
 (Art. 78 Abs. 1 und 2 KAG)
 
-1 Als Zahlstelle ist eine Bank im Sinne des Bankengesetzes29 oder die Schweizeri-
+1 Als Zahlstelle ist eine Bank im Sinne des Bankengesetzes32 oder die Schweizeri-
 
 sche Post vorzusehen.
 2 Sofern das Fondsreglement die Auslieferung von Anteilscheinen vorsieht, verurkun-
 
 det die Depotbank auf Verlangen der Anlegerin oder des Anlegers deren oder dessen
-Rechte in Wertpapieren (Art. 965 OR30) ohne Nennwert. Diese Wertpapiere können
+Rechte in Wertpapieren (Art. 965 OR33) ohne Nennwert. Diese Wertpapiere können
 auf den Namen oder die Inhaberin oder den Inhaber lauten. Auf den Namen lautende
 Anteilscheine sind als Ordrepapiere (Art. 967 und 1145 OR) auszugestalten.
 3 Anteilscheine dürfen erst nach Bezahlung des Ausgabepreises ausgegeben werden.
 4 Die Ausgabe von Fraktionsanteilen ist nur bei Anlagefonds erlaubt.
 
-29
-30
-
-SR 952.0
-SR 220
-
-39
-
-951.311
 Art. 109
-
-Kredit
 
 Ausnahmen vom Recht auf jederzeitige Rückgabe
 (Art. 79 KAG)
@@ -2895,8 +2912,20 @@ Aufschub der Rückzahlung
 ausnahmsweise aufgeschoben wird, wenn:
 a.
 
+32
+33
+
+40
+
 ein Markt, welcher Grundlage für die Bewertung eines wesentlichen Teils
 des Fondsvermögens bildet, geschlossen ist oder der Handel an einem solchen Markt beschränkt oder ausgesetzt ist;
+
+SR 952.0
+SR 220
+
+Kollektivanlagenverordnung
+
+951.311
 
 b.
 
@@ -2925,12 +2954,6 @@ Zwangsrückkauf
 fall zulässig.
 2 Die Gründe für einen Zwangsrückkauf sind im Fondsreglement zu nennen.
 
-40
-
-Kollektivanlagenverordnung
-
-951.311
-
 4. Abschnitt: Offene kollektive Kapitalanlagen mit Teilvermögen
 Art. 112
 
@@ -2943,15 +2966,13 @@ Teilvermögen ein einziges Fondsreglement. Dieses enthält deren Bezeichnung sow
 die Zusatzbezeichnungen der einzelnen Teilvermögen.
 2 Haben die Fondsleitung oder die SICAV das Recht, weitere Teilvermögen zu
 
-eröffnen, bestehende aufzulösen oder zu vereinigen, so ist im Fondsreglement
-besonders darauf hinweisen.
+eröffnen, bestehende aufzulösen oder zu vereinigen, so ist im Fondsreglement besonders darauf hinweisen.
 3 Die Fondsleitung und die SICAV weisen zudem im Fondsreglement darauf hin,
 
 dass:
 a.
 
-Vergütungen nur demjenigen Teilvermögen belastet werden, dem eine
-bestimmte Leistung zukommt;
+Vergütungen nur demjenigen Teilvermögen belastet werden, dem eine bestimmte Leistung zukommt;
 
 b.
 
@@ -2968,6 +2989,12 @@ d.
 
 für die auf das einzelne Teilvermögen entfallenden Verbindlichkeiten nur
 das betreffende Teilvermögen haftet.
+
+41
+
+951.311
+
+Kredit
 
 4 Kommissionen, die Anlegerinnen und Anlegern beim Wechsel von einem Teil-
 
@@ -2999,17 +3026,10 @@ die entsprechenden Fondsverträge dies vorsehen;
 b.
 
 sie von der gleichen Fondsleitung verwaltet werden;
-41
-
-951.311
-
-Kredit
 
 c.
 
-die entsprechenden Fondsverträge bezüglich der Bestimmungen gemäss
-Artikel 26 Absatz 3 Buchstaben b, d, e, und i des Gesetzes grundsätzlich
-übereinstimmen;
+die entsprechenden Fondsverträge bezüglich der Bestimmungen gemäss Artikel 26 Absatz 3 Buchstaben b, d, e, und i des Gesetzes grundsätzlich übereinstimmen;
 
 d.
 
@@ -3039,10 +3059,15 @@ des übertragenden Anlagefonds Anteile am übernehmenden Anlagefonds in entsprec
 
 Bestimmungen über:
 a.
+42
 
 die Information der Anlegerinnen und Anleger;
 
+Kollektivanlagenverordnung
+
 b.
+
+951.311
 
 die Prüfungspflichten der Prüfgesellschaft bei der Vereinigung.
 
@@ -3076,13 +3101,6 @@ unverzüglich liquidiert werden.
 3 Vor der Schlusszahlung muss die Fondsleitung oder die SICAV die Bewilligung
 
 der FINMA einholen.
-
-42
-
-Kollektivanlagenverordnung
-
-951.311
-
 4 Der Handel von Anteilen an der Börse ist auf den Zeitpunkt der Auflösung einzu-
 
 stellen.
@@ -3112,6 +3130,12 @@ des Gesetzes sinngemäss.
 
 enkapital von mindestens 100 000 Franken verfügen. Hat sie mehrere Komplementäre, so müssen sie zusammen über ein einbezahltes Aktienkapital von mindestens
 100 000 Franken verfügen.
+43
+
+951.311
+
+Kredit
+
 3 Für die Komplementäre gelten die Bewilligungs- und Meldepflichten nach den
 
 Artikeln 14 Absatz 1 und 15 Absatz 1 sinngemäss.
@@ -3128,9 +3152,9 @@ delegieren, soweit dies im Interesse einer sachgerechten Verwaltung liegt.
 2 Sie beauftragen ausschliesslich Personen, die für eine einwandfreie Ausführung
 
 der Tätigkeit qualifiziert sind, und stellen die Instruktion, Überwachung und Kontrolle der Durchführung des Auftrages sicher.
-3 Die geschäftsführenden Personen der Komplementäre können sich als Kommandi-
+3 Die geschäftsführenden Personen der Komplementäre können sich als Komman-
 
-tärinnen oder Kommanditäre an der Gesellschaft beteiligen, sofern:
+ditärinnen oder Kommanditäre an der Gesellschaft beteiligen, sofern:
 a.
 
 der Gesellschaftsvertrag es vorsieht;
@@ -3145,12 +3169,7 @@ die Beteiligung bei der Lancierung gezeichnet wird.
 
 4 Der Gesellschaftsvertrag regelt die Einzelheiten.
 
-43
-
-951.311
 Art. 120
-
-Kredit
 
 Risikokapital
 (Art. 103 Abs. 1 KAG)
@@ -3189,6 +3208,12 @@ alternative Anlagen.
 
 2 Der Gesellschaftsvertrag regelt die Einzelheiten.
 
+44
+
+Kollektivanlagenverordnung
+
+951.311
+
 2. Kapitel: Investmentgesellschaft mit festem Kapital
 Art. 122
 
@@ -3220,14 +3245,7 @@ Publikationsorgane
 (Art. 112 KAG)
 
 Artikel 39 gilt sinngemäss.
-
-44
-
-Kollektivanlagenverordnung
-
 Art. 125
-
-951.311
 
 Zwangsrückkauf
 (Art. 113 Abs. 3 KAG)
@@ -3238,16 +3256,21 @@ Art. 126
 Änderungen der Statuten und des Anlagereglements
 (Art. 115 Abs. 3 KAG)
 
-Die SICAF veröffentlicht in den Publikationsorganen die von der Generalversammlung beschlossenen und von der FINMA genehmigten wesentlichen Änderungen der
-Statuten und des Anlagereglements mit dem Hinweis auf die Stellen, wo die Änderungen im Wortlaut kostenlos bezogen werden können.
+Die SICAF veröffentlicht in den Publikationsorganen die von der Generalversammlung beschlossenen und von der FINMA genehmigten wesentlichen Änderungen der Statuten und des Anlagereglements mit dem Hinweis auf die Stellen, wo die
+Änderungen im Wortlaut kostenlos bezogen werden können.
+
+45
+
+951.311
+
+Kredit
 
 4. Titel: Ausländische kollektive Kapitalanlagen
 1. Kapitel: Genehmigung
 Art. 127
 
 Bezeichnung der ausländischen kollektiven Kapitalanlage
-
-(Art. 120 Abs. 2 Bst. c und 122 KAG) 31
+(Art. 120 Abs. 2 Bst. c und 122 KAG) 34
 
 Trägt eine ausländische kollektive Kapitalanlage eine Bezeichnung, die zu Täuschung oder Verwechslung Anlass gibt oder geben kann, so kann die FINMA einen
 erläuternden Zusatz vorschreiben.
@@ -3263,28 +3286,14 @@ Vertreter zu erbringen.
 2 Die ausländische Fondsleitung beziehungsweise -gesellschaft sowie die Depotbank
 
 haben den Nachweis des Abschlusses eines schriftlichen Zahlstellenvertrages zwischen ihnen und der Zahlstelle zu erbringen.
-Art. 12932
+Art. 12935
 
 Vereinfachtes und beschleunigtes Verfahren
 (Art. 120 Abs. 3 KAG)
 
 Die FINMA kann im Einzelfall für ausländische kollektive Anlagen ein vereinfachtes und beschleunigtes Genehmigungsverfahren vorsehen, sofern solche Anlagen
-bereits von einer ausländischen Aufsichtsbehörde genehmigt wurden und das
-Gegenrecht gewährleistet ist.
-
-31
-32
-
-Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
-Fassung gemäss Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
-
-45
-
-951.311
+bereits von einer ausländischen Aufsichtsbehörde genehmigt wurden und das Gegenrecht gewährleistet ist.
 Art. 130
-
-Kredit
 
 Dahinfallen der Genehmigung
 (Art. 15 und 120 KAG)
@@ -3304,7 +3313,20 @@ Mindestkapital und Sicherheitsleistung
 kapital von 100 000 Franken verfügen. Dieses muss bar einbezahlt sein.
 2 Im Übrigen gelten die Artikel 19 und 20 sinngemäss.
 
+34
+35
+
+46
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
+Fassung gemäss Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
+
+Kollektivanlagenverordnung
+
 Art. 132
+
+951.311
 
 Berufshaftpflichtversicherung
 (Art. 14 Abs. 1 Bst. d KAG)
@@ -3344,25 +3366,31 @@ Prospekt, Statuten oder Fondsvertrag sowie der Jahres- und Halbjahresbericht bez
 
 3 Der Vertreter reicht die Jahres- und Halbjahresberichte der FINMA unverzüglich
 
-ein, meldet ihr Änderungen der massgeblichen Dokumente unverzüglich und veröffentlicht diese in den Publikationsorganen.33 Die Artikel 39 Absatz 1 und 41
-Absatz 1 zweiter Satz gelten sinngemäss.
+ein, meldet ihr Änderungen der massgeblichen Dokumente unverzüglich und veröffentlicht diese in den Publikationsorganen.36 Die Artikel 39 Absatz 1 und 41 Absatz 1 zweiter Satz gelten sinngemäss.
 4 Er veröffentlicht die Nettoinventarwerte von Anteilen in regelmässigen Abständen.
-33
 
-46
+5. Titel: Aufsicht37
+…
+Art. 134–13938
+
+36
+37
+38
 
 Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
+Fassung gemäss Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
+Aufgehoben durch Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
 
-Kollektivanlagenverordnung
+47
 
 951.311
 
-5. Titel: Aufsicht34
-…
-Art. 134–13935
+Kredit
 
 …
-Art. 14036
+Art. 14039
 Art. 141
 
 Fortführung der kollektiven Kapitalanlage
@@ -3385,9 +3413,9 @@ Art. 142
 Form der einzureichenden Dokumente
 (Art. 1 und 144 KAG)
 
-1 Die FINMA kann insbesondere für die folgenden Dokumente die Form der Zustel-
+1 Die FINMA kann insbesondere für die folgenden Dokumente die Form der Zu-
 
-lung an die FINMA bestimmen:
+stellung an die FINMA bestimmen:
 a.
 
 der Prospekte und vereinfachten Prospekte;
@@ -3402,29 +3430,8 @@ der Jahres- und Halbjahresberichte.
 
 2 Sie kann einen Dritten als Zustellungsempfänger bezeichnen.
 
-34
-35
-36
-
-Fassung gemäss Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
-Aufgehoben durch Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (SR 956.161).
-Aufgehoben durch Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (SR 956.161).
-
-47
-
-951.311
-
-Kredit
-
 6. Titel: Schluss- und Übergangsbestimmungen
-Art. 143
-
-Aufhebung und Änderung bisherigen Rechts
-
-Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang 3 geregelt.
+Art. 14340
 Art. 144
 
 Übergangsbestimmungen
@@ -3433,6 +3440,12 @@ Art. 144
 
 Verordnung gilt, mit Ausnahme der nachstehenden Bestimmungen, ab
 Inkrafttreten für:
+
+39
+40
+
+48
+
 a.
 
 neue kollektive Kapitalanlagen und bestehende Anlagefonds;
@@ -3442,7 +3455,16 @@ b.
 alle Personen, die der Bewilligungspflicht gemäss Artikel 13 des Gesetzes
 unterstehen;
 
+Aufgehoben durch Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+Aufgehoben durch Ziff. I der V vom 29. Juni 2011, mit Wirkung seit 15. Juli 2011
+(AS 2011 3177).
+
+Kollektivanlagenverordnung
+
 c.
+
+951.311
 
 Prüfgesellschaften im Sinne der Artikel 126 ff. des Gesetzes.
 
@@ -3460,7 +3482,7 @@ Mindestvermögen (Art. 35 Abs. 2) erfüllen.
 5 Nach Ablauf eines Jahres ab Inkrafttreten dieser Verordnung werden Solidarbürg-
 
 schaften nach Artikel 15 Absatz 1 Buchstabe e der Verordnung vom 19. Oktober
-199437 über die Anlagefonds nicht mehr als eigene Mittel anerkannt.
+199441 über die Anlagefonds nicht mehr als eigene Mittel anerkannt.
 6 Innert eines Jahres ab Inkrafttreten dieser Verordnung müssen bestehende Vertreter
 
 ausländischer kollektiver Kapitalanlagen die Vorschriften betreffend Mindestkapital
@@ -3469,36 +3491,73 @@ ausländischer kollektiver Kapitalanlagen die Vorschriften betreffend Mindestkap
 
 für institutionelle Anleger mit professioneller Tresorerie nach Artikel 2 Absatz 2 der
 Verordnung über die Anlagefonds (Art. 10 Abs. 5 KAG) gewährt hat, gelten unverändert weiter.
-8 Innert eines Jahres ab Inkrafttreten dieser Verordnung müssen die Prüfgesellschaf-
+8 Innert
 
-ten von Vermögensverwalterinnen und Vermögensverwaltern sowie von Vertretern
-ausländischer kollektiver Kapitalanlagen mindestens die Anerkennungsvoraussetzungen nach Artikel 136 erfüllen.
+eines Jahres ab Inkrafttreten dieser Verordnung müssen die Prüfgesellschaften von Vermögensverwalterinnen und Vermögensverwaltern sowie von Vertretern ausländischer kollektiver Kapitalanlagen mindestens die Anerkennungsvoraussetzungen nach Artikel 136 erfüllen.
+
 9 In besonderen Fällen kann die FINMA die in diesem Artikel genannten Fristen
 
 erstrecken.
+Art. 144a42
 
-37
+Übergangsbestimmungen zur Änderung vom 29. Juni 2011
+für schweizerische kollektive Kapitalanlagen
 
-48
+1 Innert drei Jahren nach Inkrafttreten der Änderung vom 29. Juni 2011 müssen die
+
+Fondsleitung und die SICAV für bestehende Effektenfonds und übrige Fonds für
+traditionelle Anlagen vereinfachte Prospekte gemäss Anhang 3 veröffentlichen und
+der FINMA einreichen.
+2 Für Effektenfonds und übrige Fonds für traditionelle Anlagen, die innert eines
+
+Jahres nach Inkrafttreten der Änderung genehmigt werden, können die Fondsleitung
+und die SICAV vereinfachte Prospekte gemäss Anhang 2 veröffentlichen. Absatz 1
+ist anwendbar.
+
+41
+42
 
 [AS 1994 2547, 1997 85 Art. 57 Ziff. 2 2255 2779 II 64, 2000 2713, 2004 2073 3535]
+Eingefügt durch Ziff. I der V vom 29. Juni 2011, in Kraft seit 15. Juli 2011
+(AS 2011 3177).
 
-Kollektivanlagenverordnung
-
-Art. 145
+49
 
 951.311
+Art. 144b43
+
+Kredit
+
+Übergangsbestimmungen zur Änderung vom 29. Juni 2011
+für ausländische kollektive Kapitalanlagen
+
+1 Innert drei Jahren nach Inkrafttreten der Änderung vom 29. Juni 2011 müssen
+
+Vertreter ausländischer kollektiver Kapitalanlagen für jede von ihnen in der Schweiz
+vertretene ausländische kollektive Kapitalanlage, die mit einem schweizerischen
+Effektenfonds oder mit einem übrigen Fonds für traditionelle Anlagen vergleichbar
+ist, einen vereinfachten Prospekt gemäss Anhang 3 veröffentlichen und der FINMA
+einreichen.
+2 Für ausländische kollektive Kapitalanlagen, die mit einem schweizerischen Effek-
+
+tenfonds oder mit einem übrigen Fonds für traditionelle Anlagen vergleichbar sind
+und die innert eines Jahres nach Inkrafttreten der Änderung zum öffentlichen Vertrieb in oder von der Schweiz aus genehmigt werden, können deren Vertreter vereinfachte Prospekte gemäss Anhang 2 veröffentlichen. Absatz 1 ist anwendbar.
+Art. 145
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-49
+43
+
+50
+
+Eingefügt durch Ziff. I der V vom 29. Juni 2011, in Kraft seit 15. Juli 2011
+(AS 2011 3177).
+
+Kollektivanlagenverordnung
 
 951.311
-
-Kredit
-
 Anhang 1
 (Art. 106)
 
@@ -3569,12 +3628,11 @@ Angaben über die Höhe und Berechnung der zulasten der kollektiven Kapitalanlag
 der Verwaltungskommission, eine allfällige erfolgsabhängige Kommission
 (Performance Fee), den Koeffizienten der gesamten, laufend dem Fondsvermögen belasteten Kosten (TER) und die Umschlagshäufigkeit des Portfolios (PTR); schliesslich gegebenenfalls Angaben über Retrozessionen und
 andere Vermögensvorteile;
-
-50
-
-Kollektivanlagenverordnung
+51
 
 951.311
+
+Kredit
 
 1.13
 
@@ -3668,11 +3726,11 @@ Angaben über Zahlungen an die Anlegerinnen und Anleger, die Rücknahme
 von Anteilen sowie Informationen und Publikationen über die kollektive
 Kapitalanlage sowohl in Bezug auf den Sitzstaat als auch auf allfällige Drittstaaten, in denen die Anteile vertrieben werden.
 
-51
+52
+
+Kollektivanlagenverordnung
 
 951.311
-
-Kredit
 
 6
 
@@ -3695,16 +3753,17 @@ Wirtschaftliche Informationen
 Etwaige Kosten oder Gebühren mit Ausnahme der unter Ziffer 1.8 genannten Kosten, aufgeschlüsselt nach denjenigen, die von der Anlegerin oder
 dem Anleger zu entrichten sind, und denjenigen, die zulasten des Vermögens der kollektiven Kapitalanlage gehen.
 
-52
-
-Kollektivanlagenverordnung
+53
 
 951.311
-Anhang 2
+
+Kredit
+
+Anhang 244
 (Art. 107)
 
-Inhalt des vereinfachten Prospektes
-Der vereinfachte Prospekt enthält folgende Angaben:
+Vereinfachter Prospekt für Immobilienfonds
+Der vereinfachte Prospekt für Immobilienfonds enthält folgende Angaben:
 1
 
 Kurzdarstellung der kollektiven Kapitalanlage
@@ -3784,11 +3843,19 @@ Angaben über die Ausgabe- und Rücknahmekommission von Anteilen;
 
 Angaben über die Kommissionen und Kosten zulasten der Anlegerinnen und
 Anleger und zulasten des Fondsvermögens; ferner Angaben über die beabsichtigte Verwendung der Verwaltungskommission, eine allfällige erfolgsabhängige Kommission (Performance Fee), den Koeffizienten der gesamten,
-laufend dem Fondsvermögen belasteten Kosten (TER) und die Umschlagshäufigkeit des Portfolios (PTR).
 
-53
+44
+
+54
+
+Bereinigt gemäss Ziff. II Abs. 1 der V vom 29. Juni 2011, in Kraft seit 15. Juli 2011
+(AS 2011 3177).
+
+Kollektivanlagenverordnung
 
 951.311
+
+laufend dem Fondsvermögen belasteten Kosten (TER) und die Umschlagshäufigkeit des Portfolios (PTR).
 4
 
 Den Handel betreffende Informationen
@@ -3796,8 +3863,6 @@ Den Handel betreffende Informationen
 4.1
 
 Art und Weise des Erwerbs der Anteile;
-
-Kredit
 
 4.2
 
@@ -3835,67 +3900,608 @@ Angabe einer Kontaktstelle, bei der gegebenenfalls weitere Auskünfte eingeholt 
 
 Datum der Veröffentlichung des vereinfachten Prospektes.
 
-54
-
-Kollektivanlagenverordnung
-
-951.311
-Anhang 3
-(Art. 143)
-
-Aufhebung und Änderung bisherigen Rechts
-I
-Die Verordnung über die Anlagefonds vom 19. Oktober 199438 wird aufgehoben.
-II
-Die nachstehenden Verordnungen werden wie folgt geändert:
-
-1. Handelsregisterverordnung vom 7. Juni 193739
-Art. 10 Abs. 1 Bst. ibis, iter, iquater
-…
-Art. 41 zweiter Satz
-…
-Gliederungstitel vor VII
-…
-Art. 104b
-…
-Art. 104c
-…
-Art. 104d
-…
-Gliederungstitel vor Art. 104e
-…
-38
-39
-
-[AS 1994 2547, 1997 85 Art. 57 Ziff. 2 2255 2779 II 64, 2000 2713, 2004 2073 3535]
-[AS 53 577, 1970 733, 1971 1839, 1982 558, 1989 2380, 1992 1213, 1996 2243
-Ziff. I 36, 1997 2230, 2004 433 Anhang Ziff. 4 2669 4937 Anhang Ziff. II 1, 2005 4557,
-2006 4705 Ziff. II 22 5787 Anhang 3 Ziff. II 1. AS 2007 5851 Anhang Ziff. I].
-
 55
 
 951.311
 
 Kredit
 
-Art. 104e
-…
-Art. 104f
-…
-Gliederungstitel vor Art. 104g
-…
-Art. 104g
-…
-Art. 104h
-…
+Anhang 345
+(Art. 107a)
 
-2. Verordnung vom 3. Dezember 195440
-über die Gebühren für das Handelsregister
-Art. 1 Abs. 1 Ziff. 7bis, 7ter, 7quater und Abs. 2 und 3
-…
+Vereinfachter Prospekt für Effektenfonds und übrige Fonds
+für traditionelle Anlagen
+(nachfolgend «Wesentliche Informationen für die Anlegerinnen
+und Anleger»)
+Die wesentlichen Informationen für die Anlegerinnen und Anleger müssen redlich,
+eindeutig und nicht irreführend sein und folgende Angaben enthalten:
+1
 
-40
+Titel und Inhalt des Dokuments
+
+1.1
+
+Der Titel «Wesentliche Informationen für die Anlegerinnen und Anleger»
+hat klar oben auf der ersten Seite zu erscheinen.
+
+1.2
+
+Dem Titel hat eine Erklärung mit folgendem Wortlaut zu folgen:
+«Gegenstand dieses Dokuments sind wesentliche Informationen für die
+Anlegerinnen und Anleger über diese kollektive Kapitalanlage. Es handelt
+sich nicht um Werbematerial. Diese Informationen sind gesetzlich vorgeschrieben, um Ihnen die Wesensart dieser kollektiven Kapitalanlage und die
+Risiken einer Anlage zu erläutern. Wir raten Ihnen zur Lektüre dieses
+Dokuments, sodass Sie eine fundierte Anlageentscheidung treffen können».
+
+1.3
+
+Die Bezeichnung der kollektiven Kapitalanlage/des Teilvermögens, falls
+anwendbar/der Anteilsklasse, falls anwendbar.
+Im Falle eines Teilvermögens oder einer Anteilsklasse ist die Bezeichnung
+der kollektiven Kapitalanlage nach der Bezeichnung des Teilvermögens oder
+der Anteilsklasse anzugeben.
+
+1.4
+
+Falls anwendbar, die Bezeichnung der Fondsleitung.
+
+1.5
+
+Darüber hinaus kann in Fällen, in denen die Fondsleitung aus rechtlichen,
+administrativen oder vertriebsmässigen Gründen einer Unternehmensgruppe
+angehört, der Name dieser Gruppe angegeben werden. Zusätzlich kann eine
+Unternehmensmarke aufgenommen werden, sofern sie die Anlegerin oder
+den Anleger nicht am Verständnis der wesentlichen Elemente der Anlage
+hindert oder den Vergleich der Anlageprodukte erschwert.
+
+1.6
+
+Das Dokument hat folgende Erklärung zu beinhalten:
+«Diese kollektive Kapitalanlage ist von [zuständige Aufsichtsbehörde]
+genehmigt und beaufsichtigt».
+
+45
 
 56
 
-SR 221.411.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+Fassung gemäss Ziff. II Abs. 2 der V vom 29. Juni 2011, in Kraft seit 15. Juli 2011
+(AS 2011 3177).
+
+Kollektivanlagenverordnung
+
+1.7
+
+951.311
+
+Die Information über die Veröffentlichung wird mit folgender Erklärung
+bekannt gegeben:
+«Diese wesentlichen Informationen für die Anlegerinnen und Anleger sind
+zutreffend und entsprechen dem Stand vom [Datum der Veröffentlichung]».
+
+2
+
+Anlageziele und Anlagepolitik
+
+2.1
+
+Eine Beschreibung der Anlageziele und der Anlagepolitik.
+
+2.2
+
+Die Hauptkategorien der in Frage kommenden Finanzinstrumente, die
+Gegenstand der Anlage sein können.
+
+2.3
+
+Ein Hinweis auf das Kündigungsrecht der Anlegerinnen und Anleger unter
+Angabe der Rücknahmefrequenz.
+
+2.4
+
+Die Angabe, ob die kollektive Kapitalanlage ein bestimmtes Ziel in Bezug
+auf einen branchenspezifischen, geografischen oder anderen Marktsektor
+bzw. in Bezug auf spezifische Anlageklassen/Anlagearten verfolgt.
+
+2.5
+
+Die Angabe, ob die kollektive Kapitalanlage die Anlageentscheide nach
+freiem Ermessen treffen kann und ob ein Referenzwert (Benchmark) herangezogen wird, welcher in diesem Fall anzugeben ist. Bei Bezugnahme auf
+einen Benchmark ist der Ermessensspielraum bei seiner Nutzung anzugeben.
+Sollte die Anlagepolitik der kollektiven Kapitalanlage an einen Index
+gebunden sein, ist dieser anzugeben.
+
+2.6
+
+Die Angabe, ob die Erträge der kollektiven Kapitalanlage ausgeschüttet oder
+thesauriert werden.
+
+2.7
+
+Werden besondere Anlagetechniken verwendet, wie insbesondere «hedging», «arbitrage» oder «leverage», so sind in leicht verständlicher Sprache
+die Faktoren zu erläutern, welche die Wertentwicklung der kollektiven Kapitalanlage beeinflussen dürften.
+
+2.8
+
+Investiert die kollektive Kapitalanlage in Schuldtitel, so ist anzugeben, ob
+sie von Unternehmen, Regierungen oder anderen Stellen ausgegeben wurden, gegebenenfalls sind die Mindestrating-Anforderungen anzugeben.
+
+2.9
+
+Ist die Wahl der Vermögenswerte an bestimmte Kriterien wie «Wachstum»,
+«Wert» oder «hohe Dividenden» gebunden, eine Erläuterung dieser Kriterien.
+
+2.10
+
+Für den Fall, dass die kollektive Kapitalanlage an vordefinierten Daten
+Ausschüttungen leistet, deren Höhe von einem Algorithmus abgeleitet wird
+und die an die Wertentwicklung, Preisänderungen oder sonstige Bedingungen von Vermögenswerten, Indizes oder Referenzportfolios oder an die
+Entwicklung anderer kollektiver Kapitalanlagen mit ähnlicher Anlagestrategie gebunden sind (nachfolgend «strukturierte kollektive Kapitalanlage»),
+sind in leicht verständlicher Sprache die Faktoren zu erläutern, welche die
+Ausschüttungen (pay-off) sowie die Wertentwicklung der kollektiven Kapitalanlage beeinflussen. Dazu gehören gegebenenfalls Verweise auf die
+detaillierten Informationen im Fonds-Reglement bzw. Prospekt. Diese
+
+57
+
+951.311
+
+Kredit
+
+Informationen enthalten die Formel des Algorithmus sowie Erläuterungen
+zur Berechnungsweise der Ausschüttungen der kollektiven Kapitalanlage.
+Der Erläuterung ist eine Illustration von mindestens drei Szenarien der
+potenziellen Fondsentwicklung beizufügen. Dabei sind zweckmässige Szenarien zu wählen, die die Umstände aufzeigen, unter denen mit der Formel
+eine niedrige, mittlere oder hohe und gegebenenfalls auch eine negative
+Rendite für die Anlegerin oder den Anleger erwirtschaftet wird.
+Diese Szenarien stützen sich auf vernünftige und konservative Annahmen
+über künftige Marktbedingungen und Preisbewegungen. Insbesondere steigern sie nicht künstlich die Bedeutung der endgültigen Wertentwicklung der
+kollektiven Kapitalanlage. Setzt die Formel die Anlegerinnen und Anleger
+jedoch der Möglichkeit erheblicher Verluste aus, wie z.B. eine Kapitalgarantie, die nur unter bestimmten Umständen funktioniert, so sind diese Verluste angemessen zu erläutern, selbst wenn die entsprechenden Marktbedingungen nur ein geringes Risiko vermuten lassen.
+Den Szenarien ist eine Erklärung beizufügen, dass sie nur Beispiele sind, die
+zur Verdeutlichung der Formel aufgenommen wurden und keine Prognose
+zukünftiger Entwicklungen darstellen. Auch ist klar zu machen, dass die
+dargestellten Szenarien nicht mit gleicher Wahrscheinlichkeit eintreten werden.
+2.11
+
+Sollten sich die Portfolio-Transaktionskosten aufgrund der von der kollektiven Kapitalanlage gewählten Strategie erheblich auf die Renditen auswirken,
+so ist eine entsprechende Erklärung beizufügen, aus der auch hervorgeht,
+dass die Portfolio-Transaktionskosten aus den Vermögenswerten der kollektiven Kapitalanlage zusätzlich zu den in Ziffer 4 genannten Kosten zulasten
+des Fondsvermögens gehen.
+
+2.12
+
+Sollte im Prospekt oder in anderen Dokumenten der kollektiven Kapitalanlage ein Mindestzeitraum für das Halten von Fondsanteilen empfohlen oder
+sollte festgestellt werden, dass ein Mindestzeitraum für das Halten von
+Fonds-Anteilen ein wichtiger Bestandteil der Anlagestrategie ist, so ist eine
+Erklärung mit folgendem Wortlaut beizufügen:
+«Empfehlung: Diese kollektive Kapitalanlage ist unter Umständen für Anlegerinnen und Anleger nicht geeignet, die ihr Geld innerhalb eines Zeitraumes von […] aus der kollektiven Kapitalanlage wieder zurückziehen wollen.».
+
+2.13
+
+Der Abschnitt «Anlageziele und Anlagepolitik» unterscheidet zwischen den
+Anlagekategorien gemäss den Ziffern 2.2, 2.4 und 2.8 einerseits sowie dem
+von der Fondsleitung oder der SICAV gemäss den Ziffern 2.5, 2.7, 2.9 und
+2.10 gewählten Anlageansatz andererseits.
+
+2.14
+
+Legt eine kollektive Kapitalanlage einen wesentlichen Teil ihrer Vermögenswerte in andere kollektive Kapitalanlagen an, so enthält die Beschreibung der Ziele und der Anlagepolitik dieser kollektiven Kapitalanlage
+eine kurze Erläuterung der Art und Weise, wie die anderen kollektiven Kapitalanlagen im Rahmen der laufenden Verwaltung auszuwählen sind.
+
+58
+
+Kollektivanlagenverordnung
+
+951.311
+
+2.15
+
+Der Abschnitt «Anlageziele und Anlagepolitik» kann andere Angaben als
+die unter den Ziffern 2.7–2.12 genannten enthalten, einschliesslich einer
+Beschreibung der Anlagestrategie der kollektiven Kapitalanlage, sofern
+diese Elemente zur angemessenen Beschreibung der Ziele und der Anlagepolitik der kollektiven Kapitalanlage erforderlich sind.
+
+3
+
+Risiko- und Ertragsprofil
+
+3.1
+
+Der Abschnitt «Risiko- und Ertragsprofil» enthält einen synthetischen Indikator, der wie folgt ergänzt wird:
+a. mit einer erläuternden Beschreibung dieses synthetischen Indikators
+und seiner Hauptbeschränkungen, mit folgenden Informationen:
+– einer Erklärung, dass die zur Berechnung des synthetischen Indikators verwendeten historischen Daten nicht als verlässlicher
+Hinweis auf das künftige Risikoprofil der kollektiven Kapitalanlage herangezogen werden können,
+– einer Erklärung, dass die ausgewiesene Risiko- und Ertragskategorie
+Veränderungen unterliegen und sich die Einstufung der kollektiven
+Kapitalanlage in eine Kategorie im Laufe der Zeit verändern kann,
+– einer Erklärung, dass die niedrigste Kategorie nicht mit einer risikofreien Anlage gleichgesetzt werden kann,
+– einer kurzen Erläuterung der Gründe für die Einstufung der kollektiven Kapitalanlage in eine bestimmte Kategorie,
+– Einzelheiten zu Wesensart, Dauer und Tragweite einer jeden Kapitalgarantie und eines jeden Kapitalschutzes, die von der kollektiven Kapitalanlage geboten werden, einschliesslich möglicher
+Auswirkungen der Rücknahme von Anteilen ausserhalb des
+Garantie- oder Schutzzeitraums;
+b. mit einer erläuternden Beschreibung der Risiken, die für die kollektive
+Kapitalanlage wesentlich sind und die vom Indikator nicht angemessen
+erfasst werden, mit folgenden Risikokategorien, sofern sie von wesentlicher Bedeutung sind:
+– dem Kreditrisiko, sofern Anlagen in wesentlicher Höhe in Schuldtitel getätigt wurden,
+– dem Liquiditätsrisiko, sofern Anlagen in wesentlicher Höhe in
+Finanzinstrumente getätigt wurden, die ihrer Wesensart zufolge
+hinreichend liquide sind, unter bestimmten Umständen aber ein
+relativ niedriges Liquiditätsniveau erreichen können, das sich
+gegebenenfalls auf das Liquiditätsrisikoniveau der kollektiven
+Kapitalanlage auswirkt,
+– dem Ausfallrisiko, wenn eine kollektive Kapitalanlage durch die
+Garantie einer Drittperson unterlegt ist oder aufgrund von Verträgen mit Gegenparteien einem wesentlichen Gegenparteirisiko ausgesetzt ist,
+– operationellen Risiken und Risiken im Zusammenhang mit der
+Verwahrung von Vermögenswerten,
+
+59
+
+951.311
+
+Kredit
+
+–
+
+Auswirkungen der Finanztechniken wie Derivate auf das Risikoprofil der kollektiven Kapitalanlage, wenn diese dazu verwendet
+werden, eine Exponierung in Bezug auf Basiswerte einzugehen, zu
+erhöhen oder zu vermindern.
+
+3.2
+
+Falls die kollektive Kapitalanlage einen wesentlichen Teil ihrer Vermögenswerte in andere kollektive Kapitalanlagen investiert, haben die erläuternden
+Beschreibungen gemäss Ziffer 3.1 Buchstabe b den Risiken jedes dieser
+Zielfonds insofern Rechnung zu tragen, als diese für die kollektive Kapitalanlage insgesamt wesentlich sein dürften.
+
+3.3
+
+Der synthetische Indikator stuft die kollektive Kapitalanlage auf der Grundlage seiner Aufzeichnungen über die bisherige Volatilität in einer Skala von
+1–7 ein. Diese Skala wird als eine Folge von Kategorien dargestellt, die in
+Gesamtzahlen in aufsteigender Reihenfolge von 1–7 von links nach rechts
+auszuweisen sind und das Risiko- und Ertragsniveau vom niedrigsten zum
+höchsten Wert repräsentieren. In der Skala sollte klargestellt werden, dass
+niedrige Risiken potenziell zu niedrigeren Erträgen und hohe Risiken potenziell zu höheren Erträgen führen.
+Die Kategorie, in die eine kollektive Kapitalanlage fällt, ist klar und deutlich
+anzugeben.
+Für eine Unterscheidung der Bestandteile der Skala dürfen keine Farben
+verwendet werden.
+
+3.4
+
+Die Berechnung des synthetischen Indikators und alle Anpassungen sind
+angemessen zu dokumentieren. Die Fondsleitung oder die SICAV bewahrt
+die Reihe der Berechnungen während mindestens fünf Jahren auf. Bei strukturierten kollektiven Kapitalanlagen beträgt dieser Zeitraum fünf Jahre nach
+ihrer Fälligkeit.
+
+3.5
+
+Die Ermittlung und Erklärung der Risiken gemäss Ziffer 3.1 Buchstabe b
+haben in Übereinstimmung mit dem internen Verfahren der Fondsleitung
+oder der SICAV zu erfolgen. Verwaltet eine Fondsleitung mehrere kollektive Kapitalanlagen, so hat sie die Risiken in konsistenter Art und Weise zu
+ermitteln und erklären.
+
+4
+
+Kosten
+
+4.1
+
+Die Kosten sind in einer wie folgt strukturierten Tabelle auszuweisen:
+
+60
+
+951.311
+
+Kollektivanlagenverordnung
+
+Kosten zulasten der Anlegerinnen und Anleger:
+Ausgabekommission
+
+[] %
+
+Rücknahmekommission
+
+[] %
+
+Dabei handelt es sich um den höchsten Prozentsatz, der vom Kapitalengagement der Anlegerin oder des Anlegers in Abzug gebracht werden darf.
+Kosten zulasten des Fondsvermögens im Laufe des Jahres:
+Laufende Kosten
+
+[] %
+
+Kosten zulasten des Fondsvermögens unter bestimmten Bedingungen:
+An die Wertentwicklung der kollektiven
+Kapitalanlage gebundene Gebühren
+
+[] %*
+
+* pro Jahr einer jeden von der kollektiven Kapitalanlage erwirtschafteten Rendite über
+dem Referenzwert für diese Gebühren [Bezeichnung des Referenzwerts einfügen]
+
+Für jede dieser Kostenkategorien ist ein Prozentwert anzugeben.
+Im Falle einer an die Wertentwicklung der kollektiven Kapitalanlage gebundenen Gebühr ist der während des letzten Geschäftsjahres der kollektiven
+Kapitalanlage berechnete Betrag als Prozentzahl anzugeben.
+4.2
+
+Die Tabelle gemäss Ziffer 4.1 wird anhand folgender Anforderungen ausgefüllt:
+a. Ausgabe- und Rücknahmekommissionen entsprechen jeweils dem
+höchsten Prozentsatz, der vom Kapitalengagement der Anlegerin oder
+des Anlegers in Abzug gebracht werden darf.
+b. Für alle von der kollektiven Kapitalanlage im Jahresverlauf getragenen
+Kosten, die unter der Bezeichnung «laufende Kosten» zusammengefasst werden, ist eine einzige auf den Zahlen des Vorjahres basierende
+Zahl zu nennen. Dabei handelt es sich um sämtliche im Laufe des Jahres angefallenen Kosten und sonstigen Zahlungen aus den Vermögenswerten der kollektiven Kapitalanlage während des festgelegten Zeitraums.
+c. die Tabelle enthält eine Auflistung und Erläuterung sämtlicher der kollektiven Kapitalanlage unter bestimmten Bedingungen berechneten
+Kosten, die Grundlage, auf der sie berechnet werden, und den Zeitpunkt, zu dem sie berechnet werden.
+
+4.3
+
+Der Abschnitt «Kosten» enthält eine erläuternde Beschreibung jeder in der
+Tabelle aufgeführten Kostenkategorie, einschliesslich der folgenden Informationen:
+a. in Bezug auf die Ausgabe- und Rücknahmekommissionen:
+– einer Klarstellung, dass es sich bei den Kosten stets um Höchstwerte handelt, da die Anlegerin oder der Anleger in einigen Fällen
+weniger zahlen kann,
+
+61
+
+951.311
+
+Kredit
+
+–
+
+b.
+
+einer Erklärung, dass eine Anlegerin oder ein Anleger über die
+aktuellen Ausgabe- und Rücknahmekommissionen von der
+Finanzberaterin, dem Finanzberater oder der für sie oder für ihn
+zuständigen Stelle informiert werden kann;
+hinsichtlich der «laufenden Kosten» einer Erklärung, dass sie sich für
+das am [Monat/Jahr] endende Jahr auf die Vorjahreswerte stützen und
+gegebenenfalls von Jahr zu Jahr schwanken können.
+
+4.4
+
+Der Abschnitt «Kosten» enthält eine Erklärung zu den Auswirkungen der
+Kosten, aus der hervorgeht, dass die von der Anlegerin oder dem Anleger
+getragenen Kosten für den Betrieb der kollektiven Kapitalanlage verwendet
+werden, einschliesslich der Vermarktung und des Vertriebs der Fondsanteile,
+und dass diese Kosten das potenzielle Anlagewachstum beschränken.
+
+4.5
+
+Kann eine neue kollektive Kapitalanlage den Anforderungen gemäss Ziffer 4.2 Buchstabe b und Ziffer 4.3 Buchstabe b nicht nachkommen, so werden die laufenden Kosten auf der Grundlage der erwarteten Gesamtkosten
+geschätzt.
+
+4.6
+
+Ziffer 4.5 ist nicht anwendbar für kollektive Kapitalanlagen, die eine All-infee erheben, die stattdessen bekannt gegeben wird.
+
+4.7
+
+Für den Fall, dass die kollektive Kapitalanlage einen wesentlichen Teil ihrer
+Vermögenswerte in andere kollektive Kapitalanlagen investiert, trägt die
+Beschreibung der Kosten sämtlichen Kosten Rechnung, die die kollektive
+Kapitalanlage selbst als Anlegerin in Zielfonds zu tragen hat. So sind insbesondere alle Ausgabe- und Rücknahmekommissionen sowie alle laufenden
+Kosten, die von den Zielfonds belastet werden, bei der Berechnung der eigenen laufenden Kosten mit zu berücksichtigen.
+
+4.8
+
+Der Abschnitt «Kosten» enthält gegebenenfalls einen Querverweis auf Teile
+des Fonds-Reglements mit detaillierteren Informationen zu den Kosten, einschliesslich Informationen zu den an die Wertentwicklung der kollektiven
+Kapitalanlage gebundenen Gebühren und ihrer Berechnung.
+
+5
+
+Bisherige Wertentwicklung
+
+5.1
+
+Die Darstellung der bisherigen Wertentwicklung der kollektiven Kapitalanlage ist durch ein Balkendiagramm für die letzten zehn Jahre zu präsentieren. Falls die kollektive Kapitalanlage weniger als fünf vollständige Kalenderjahre existiert, sind lediglich die letzten fünf Jahre darzustellen.
+
+5.2
+
+Das in Ziffer 5.1 genannte Balkendiagramm muss eine leserliche Grösse
+haben, darf aber unter keinen Umständen mehr als eine halbe Seite des
+Dokuments mit wesentlichen Informationen für die Anlegerinnen und Anleger ausmachen.
+
+5.3
+
+Die Berechnungen der bisherigen Wertentwicklung stützen sich auf den
+Nettoinventarwert der kollektiven Kapitalanlage und gehen davon aus, dass
+die auszuschüttenden Erträge der kollektiven Kapitalanlage wieder angelegt
+wurden.
+
+62
+
+Kollektivanlagenverordnung
+
+951.311
+
+5.4
+
+Für Jahre, für die keine Daten verfügbar sind, enthält das Diagramm eine
+Blanko-Spalte, in der lediglich das Datum angegeben wird.
+
+5.5
+
+Ein simulierter Bericht der Wertentwicklung (Performance) für den Zeitraum, in dem noch keine Daten vorlagen, ist nur für eine neue Anteilsklasse
+eines bereits bestehenden Fonds oder eines Teilfonds und in Anlehnung an
+die Wertentwicklung einer anderen Klasse zulässig, sofern sich die beiden
+Klassen in Bezug auf ihre Beteiligung an den Vermögenswerten des Fonds
+nicht wesentlich voneinander unterscheiden. Der simulierte Bericht der
+Wertentwicklung muss redlich, eindeutig und darf nicht irreführend sein.
+In denjenigen Fällen, in denen die Wertentwicklung simuliert wurde, ist dies
+deutlich sichtbar zu machen.
+
+5.6
+
+Für eine kollektive Kapitalanlage, für die noch keinerlei Daten über die
+Wertentwicklung für ein vollständiges Kalenderjahr vorliegen, ist eine
+Erklärung aufzunehmen, dass noch keine ausreichenden Daten vorhanden
+sind, um den Anlegerinnen und Anlegern nützliche Angaben über die bisherige Wertentwicklung zu machen.
+
+5.7
+
+Nimmt der Abschnitt «Anlageziele und Anlagepolitik» auf einen Referenzwert Bezug, so wird ein Balken mit der Wertentwicklung dieses Referenzwerts im Diagramm neben jedem Balken mit der bisherigen Wertentwicklung der kollektiven Kapitalanlage aufgenommen.
+
+5.8
+
+Bei kollektiven Kapitalanlagen, die über keinerlei Daten für die bisherige
+Wertentwicklung in den geforderten letzten fünf oder zehn Jahren verfügen,
+ist der Referenzwert gemäss Ziffer 5.7 für die Jahre, in denen die kollektive
+Kapitalanlage nicht existierte, nicht auszuweisen.
+
+5.9
+
+Im Falle einer strukturierten kollektiven Kapitalanlage enthalten die wesentlichen Informationen für die Anlegerinnen und Anleger keine Angaben zur
+bisherigen Wertentwicklung.
+
+5.10
+
+Das Balkendiagramm ist durch Erklärungen an deutlich sichtbarer Stelle zu
+ergänzen, die:
+a. vor dem begrenzten Aussagewert des Diagramms im Hinblick auf die
+künftige Wertentwicklung warnen;
+b. kurz angeben, welche Kosten und Gebühren bei der Berechnung der
+bisherigen Wertentwicklung mitberücksichtigt oder ausgeschlossen
+wurden, ausser bei kollektiven Kapitalanlagen, die keine Ausgabe- und
+Rücknahmekommissionen in Rechnung stellen;
+c. das Jahr der Gründung der kollektiven Kapitalanlage angeben;
+d. die Währung benennen, in der die bisherige Wertentwicklung berechnet
+wurde.
+
+5.11
+
+Im Balkendiagramm hat die Darstellung der bisherigen Wertentwicklungen
+folgenden Kriterien zu genügen:
+– die Skala auf der Y-Achse des Balkendiagramms ist linear, nicht logarithmisch;
+
+63
+
+951.311
+
+Kredit
+
+–
+
+die Skala ist der Breite der Balken anzupassen und hat die Balken nicht
+so zu komprimieren, dass die Fluktuationen bei den Renditen nur
+schwer zu unterscheiden sind;
+die X-Achse beginnt bei einer Wertentwicklung von 0 %;
+jeder Balken wird mit einer Legende versehen, in der die erzielte Rendite in % angegeben wird;
+Zahlen für bisherige Wertentwicklungen werden auf eine Dezimalstelle
+nach dem Komma gerundet.
+
+–
+–
+–
+5.12
+
+Die wesentlichen Informationen für die Anlegerinnen und Anleger enthalten
+keine Aufzeichnung über die bisherige Wertentwicklung, die zum laufenden
+Kalenderjahr (oder einem Teil davon) ins Verhältnis gesetzt wird.
+
+5.13
+
+Tritt eine wesentliche Änderung der Ziele und der Anlagepolitik einer kollektiven Kapitalanlage während des im Balkendiagramm genannten Zeitraums ein, so ist die Wertentwicklung vor dieser wesentlichen Änderung
+auch weiterhin auszuweisen.
+
+5.14
+
+Der Zeitraum vor der in Ziffer 5.13 genannten wesentlichen Änderung ist im
+Balkendiagramm anzugeben und mit dem klaren Hinweis zu versehen, dass
+die Wertentwicklung unter Umständen erzielt wurde, die nicht mehr gültig
+sind.
+
+6
+
+Praktische Informationen
+
+6.1
+
+den Namen der Depotbank;
+
+6.2
+
+den Hinweis darauf, wo und wie weitere Informationen über die kollektive
+Kapitalanlage, Kopien des Fonds-Reglements, des Prospekts sowie der letzten Jahres- und Halbjahresberichte erhältlich sind, in welcher(n) Sprache(n)
+sie vorliegen und dass sie kostenlos angefordert werden können;
+
+6.3
+
+den Hinweis darauf, wo und wie weitere praktische Informationen erhältlich
+sind, einschliesslich der Angabe, wo die aktuellsten Anteilspreise abrufbar
+sind;
+
+6.4
+
+die folgende Erklärung:
+«[Den Namen der SICAV oder der Fondsleitung einfügen] kann lediglich
+auf der Grundlage einer in diesem Dokument enthaltenen Erklärung haftbar
+gemacht werden, die irreführend, unrichtig oder nicht mit den einschlägigen
+Teilen des Fonds-Reglements und des Prospekts vereinbar ist.»
+
+6.5
+
+64
+
+sofern anwendbar:
+– die Angabe, dass sich die wesentlichen Informationen für die Anlegerinnen und Anleger auf ein Teilvermögen beziehen,
+– die Angabe, dass die Teilvermögen eines Umbrella-Fonds rechtlich
+voneinander getrennt sind und nicht gegenseitig haften, sowie eine
+Erklärung, wie sich das auf die Situation der Anlegerin oder des Anlegers auswirkt,
+
+Kollektivanlagenverordnung
+
+–
+
+951.311
+
+die Angabe, ob die Anlegerin oder der Anleger das Recht hat, Anteile
+eines Teilvermögens gegen Anteile eines anderen Teilvermögens zu
+tauschen, und falls ja, wo Informationen zu den Modalitäten des Anteiltausches erhältlich sind;
+
+6.6
+
+Sofern anwendbar, Angaben über die verfügbaren Anteilsklassen.
+
+7
+
+Länge und Form
+
+7.1
+
+Die wesentlichen Informationen für die Anlegerinnen und Anleger dürfen
+ausgedruckt nicht länger als zwei DIN-A4-Seiten sein und nicht länger als
+drei DIN-A4-Seiten im Falle einer strukturierten kollektiven Kapitalanlage.
+
+7.2
+
+Die wesentlichen Informationen für die Anlegerinnen und Anleger:
+– werden auf eine Art und Weise präsentiert und aufgemacht, die leicht
+verständlich sind, wobei die Grösse der Buchstaben gut leserlich sein
+muss;
+– werden deutlich verfasst und in einer Sprache geschrieben, die den
+Anlegerinnen und Anlegern das Verständnis der mitgeteilten Informationen erleichtert. Dabei gilt insbesondere:
+i. es ist eine klare, präzise und verständliche Sprache zu verwenden,
+ii. Jargon ist zu vermeiden,
+iii. auf technische Termini ist zu verzichten, wenn stattdessen eine allgemein verständliche Sprache verwendet werden kann;
+– konzentrieren sich auf die wesentlichen Informationen, die die Anlegerinnen und Anleger benötigen.
+
+7.3
+
+Wenn Farben verwendet werden, sollten sie die Verständlichkeit der Informationen nicht beeinträchtigen, falls die wesentlichen Informationen für die
+Anlegerinnen und Anleger in Schwarz und Weiss ausgedruckt oder fotokopiert werden.
+
+7.4
+
+Wenn das Logo der Unternehmensmarke der Fondsleitung oder der Gruppe,
+zu der sie gehört, verwendet wird, darf es weder die Anlegerinnen und
+Anleger ablenken noch den Text verschleiern.
+
+65
+
+951.311
+
+66
+
+Kredit

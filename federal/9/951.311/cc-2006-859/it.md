@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Ordinanza del 22 novembre 2006 sugli investimenti collettivi di capitale (Ordinanza sugli investimenti collettivi, OICol)"
 short: "OICol"
 lang: "it"
-version: "2009-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20090301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20090301-it-pdf-a.pdf"
+version: "2011-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20110715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20110715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli investimenti collettivi di capitale
 951.311
 
 (Ordinanza sugli investimenti collettivi, OICol)
-del 22 novembre 2006 (Stato 1° marzo 2009)
+del 22 novembre 2006 (Stato 15 luglio 2011)
 
 Il Consiglio federale svizzero,
 vista la legge del 23 giugno 20061 sugli investimenti collettivi di capitale
@@ -134,7 +134,7 @@ b.
 della legge.
 
 Nuovo testo giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 
 Investimenti collettivi. O
 
@@ -208,7 +208,7 @@ il contratto di gestione patrimoniale è conforme alle direttive riconosciute di
 un’organizzazione settoriale.
 
 Nuova espr. giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161). Di detta modifica é stato tenuto conto in tutto il
+in vigore dal 1° gen. 2009 (RU 2008 5363). Di detta mod. é tenuto conto in tutto il
 presente testo.
 RS 955.0
 
@@ -420,7 +420,7 @@ a.8 le misure adottate da un’autorità estera di vigilanza nei confronti degli
 6
 
 Nuovo testo giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 
 Investimenti collettivi. O
 
@@ -578,7 +578,7 @@ presso una società di audit9 risulta che:10
 8
 
 Nuova espr. giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161). Di detta modifica é stato tenuto conto in tutto il
+in vigore dal 1° gen. 2009 (RU 2008 5363). Di detta mod. é tenuto conto in tutto il
 presente testo.
 Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
 
@@ -747,7 +747,7 @@ g.
 il valore contabile delle partecipazioni, sempre che non vi sia stato un consolidamento ai sensi dell’articolo 29.
 
 Nuova espr. giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 
 Investimenti collettivi. O
 
@@ -780,7 +780,8 @@ la società di audit;
 
 d.
 
-il nome e l’indirizzo della FINMA dello Stato estero di sede o domicilio.
+il nome e l’indirizzo dell’autorità di vigilanza dello Stato estero di sede o
+domicilio.
 
 3 Essi comunicano senza indugio alla FINMA tutte le modifiche importanti interve-
 
@@ -823,7 +824,6 @@ Rendiconto
 
 disposizioni in materia di rendiconto del Codice delle obbligazioni12 (CO) relative
 alla società anonima.
-
 12
 
 RS 220
@@ -1196,7 +1196,7 @@ adempiute in Svizzera le seguenti condizioni:
 a.
 
 le attribuzioni inalienabili e irrevocabili del consiglio di amministrazione ai
-sensi dell’articolo 716a del Codice delle obbligazioni17 sono svolte in Svizzera; e
+sensi dell’articolo 716a CO17 sono svolte in Svizzera; e
 
 b.
 
@@ -1220,6 +1220,7 @@ Capitale minimo
 
 La direzione del fondo deve attestare un capitale azionario di almeno 1 milione di
 franchi, versato in contanti.
+
 17
 18
 
@@ -1348,7 +1349,7 @@ e.
 
 legge, i rischi operativi derivanti da queste attività sono coperti conformemente
 all’approccio dell’indicatore di base di cui all’articolo 80 dell’ordinanza del
-29 settembre 200619 sui fondi propri (OFP).
+29 settembre 200619 sui fondi propri.
 4 Se la direzione del fondo è incaricata dell’amministrazione del patrimonio di una
 
 SICAV ai sensi dell’articolo 51 capoverso 5 della legge, il suo patrimonio complessivo deve essere integrato per il calcolo dei mezzi propri secondo il capoverso 2.
@@ -1369,9 +1370,9 @@ del fondo consegna il proprio rapporto di attività alla FINMA.
 2 Essa allega al rapporto di attività un elenco dei mezzi propri prescritti per il giorno
 
 di riferimento del bilancio e di quelli disponibili.
-3 Le prescrizioni del Codice delle obbligazioni20 sono determinanti per l’allesti-
+3 Le prescrizioni del CO20 sono determinanti per l’allestimento e la struttura del
 
-mento e la struttura del consuntivo annuale.
+consuntivo annuale.
 
 19
 20
@@ -1438,7 +1439,13 @@ imprenditori devono effettuare un conferimento minimo di 250 000 franchi.
 3 Il conferimento minimo deve essere mantenuto durevolmente.
 4 La SICAV comunica senza indugio alla FINMA un calo al di sotto del minimo.
 
+20
+
+Investimenti collettivi. O
+
 Art. 55
+
+951.311
 
 Definizione ed entità dei mezzi propri
 (art. 39 LICol)
@@ -1446,12 +1453,6 @@ Definizione ed entità dei mezzi propri
 1 I conferimenti versati dagli azionisti imprenditori sono computati come mezzi
 
 propri.
-20
-
-Investimenti collettivi. O
-
-951.311
-
 2 Devono essere dedotti dai mezzi propri:
 
 a.
@@ -1515,19 +1516,18 @@ b.
 
 il conferimento minimo è rispettato.
 
+21
+
+951.311
 Art. 59
+
+Credito
 
 Investimenti in azioni proprie
 (art. 42 cpv. 2 e art. 94 LICol)
 
 Gli investimenti di un comparto in altri comparti della medesima SICAV non costituiscono investimenti in azioni proprie.
-
-21
-
-951.311
 Art. 60
-
-Credito
 
 Organi di pubblicazione
 (art. 43 cpv. 1 lett. f LICol)
@@ -1586,16 +1586,17 @@ decisioni che concernono soltanto tali comparti.
 2 Gli azionisti che detengono insieme almeno il 10 per cento dei voti di tutti o di
 
 singoli comparti possono esigere la delibera di un oggetto in occasione dell’assemblea generale della SICAV o dei comparti.
-3 L’assemblea generale della SICAV o dei comparti ha la competenza di modificare
-il regolamento di investimento, sempre che tale modifica:
 
 22
 
 Investimenti collettivi. O
 
-a.
-
 951.311
+
+3 L’assemblea generale della SICAV o dei comparti ha la competenza di modificare
+il regolamento di investimento, sempre che tale modifica:
+
+a.
 
 non sia necessaria per legge;
 
@@ -1621,8 +1622,7 @@ Consiglio di amministrazione
 
 a.
 
-l’adempimento delle attribuzioni di cui all’articolo 716a del Codice delle
-obbligazioni23;
+l’adempimento delle attribuzioni di cui all’articolo 716a CO23;
 
 b.
 
@@ -1662,22 +1662,17 @@ Delega dell’amministrazione
 
 la SICAV, i diritti e gli obblighi dei partner contrattuali devono essere enumerati in
 un contratto scritto, segnatamente:
+a.
 
 21
 22
 23
 
-a.
-
 i compiti attribuiti;
-
-b.
-
-eventuali facoltà di un’ulteriore delega;
 
 Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
 Introdotto dal n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 RS 220
 
 23
@@ -1685,6 +1680,10 @@ RS 220
 951.311
 
 Credito
+
+b.
+
+eventuali facoltà di un’ulteriore delega;
 
 c.
 
@@ -1740,7 +1739,13 @@ l’investimento collettivo di capitale. La FINMA disciplina i dettagli.
 2 La SICAV può acquisire patrimoni mobiliari e immobiliari che sono indispensabili
 per l’esercizio diretto della sua attività aziendale. La FINMA disciplina i dettagli.
 
+24
+
+Investimenti collettivi. O
+
 Art. 69
+
+951.311
 
 Oggetto degli umbrella fund
 (art. 92 e segg. LICol)
@@ -1748,12 +1753,6 @@ Oggetto degli umbrella fund
 1 Gli umbrella fund possono comprendere soltanto comparti del medesimo tipo di
 
 fondo.
-24
-
-Investimenti collettivi. O
-
-951.311
-
 2 Si considerano tipi di fondo:
 
 a.
@@ -2328,7 +2327,9 @@ la quota commerciale è prevalente se il relativo reddito rappresenta almeno il
 
 c.
 
-le costruzioni a utilizzazione mista, che servono a scopi sia abitativi sia commerciali; è data utilizzazione mista se il reddito della parte commerciale rappresenta più del 20 per cento, ma meno del 60 per cento del reddito immobiliare;
+le costruzioni a utilizzazione mista, che servono a scopi sia abitativi sia
+commerciali; è data utilizzazione mista se il reddito della parte commerciale
+rappresenta più del 20 per cento, ma meno del 60 per cento del reddito immobiliare;
 Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
 
 Investimenti collettivi. O
@@ -2426,7 +2427,7 @@ ambito di comproprietà abituale
 gono della maggioranza delle quote di comproprietà e dei voti.
 2 Esse devono riservarsi, nel quadro di un regolamento per l’uso e l’amministrazione
 
-ai sensi dell’articolo 647 capoverso 1 del Codice civile (CC)25, tutti i diritti, i provvedimenti e gli atti previsti dagli articoli 647a–651 CC.
+ai sensi dell’articolo 647 capoverso 1 del Codice civile25, tutti i diritti, i provvedimenti e gli atti previsti dagli articoli 647a–651 CC.
 3 Il diritto di prelazione ai sensi dell’articolo 682 CC non può essere soppresso
 
 contrattualmente.
@@ -2800,19 +2801,66 @@ unitamente a ogni sua modifica, al più tardi al momento della pubblicazione.
 importanti, ma almeno una volta all’anno.
 Art. 107
 
-Prospetto semplificato
+Prospetto semplificato per i fondi immobiliari28
 (art. 76 e 77 LICol)
 
-1 Il prospetto semplificato contiene le informazioni di cui all’allegato 2 della presen-
-
-te ordinanza. La FINMA concretizza tali esigenze e può adeguarle, per quanto
-concerne i fondi in valori mobiliari, alla legislazione vigente delle Comunità europee.
+1 Il prospetto semplificato per i fondi immobiliari contiene le informazioni di cui
+all’allegato 2. La FINMA concretizza tali esigenze.29
 2 La direzione del fondo e la SICAV datano il prospetto semplificato e lo inoltrano
 
 alla FINMA, unitamente a ogni sua modifica, al più tardi al momento della pubblicazione.
 3 La direzione del fondo e la SICAV lo adeguano in caso di modifiche importanti,
 
 ma almeno una volta all’anno.
+Art. 107a30
+
+Prospetto semplificato per i fondi in valori mobiliari e gli altri fondi
+per investimenti tradizionali
+(art. 76 e 77 LICol)
+
+1 Il prospetto semplificato per i fondi in valori mobiliari e gli altri fondi per investi-
+
+menti tradizionali contiene le informazioni di cui all’allegato 3. La FINMA concretizza tali esigenze e può adeguarle alla legislazione vigente delle Comunità europee.
+2 Se l’investimento collettivo di capitale è multi-comparto, per ogni comparto biso-
+
+gna allestire un prospetto semplificato.
+3 Se l’investimento collettivo di capitale ha classi di quote, per ognuna di esse biso-
+
+gna allestire un prospetto semplificato. Il prospetto semplificato può riunire diverse
+28
+29
+30
+
+Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 15 lug. 2011
+(RU 2011 3177).
+Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 15 lug. 2011
+(RU 2011 3177).
+Introdotto dal n. I dell’O del 29 giu. 2011, in vigore dal 15 lug. 2011 (RU 2011 3177).
+
+39
+
+951.311
+
+Credito
+
+classi di quote purché siano rispettate le esigenze di cui all’allegato 3, in particolare
+quelle concernenti la lunghezza del documento.
+4 La direzione del fondo e la SICAV verificano il prospetto semplificato in caso di
+
+modifiche importanti delle informazioni, ma almeno una volta all’anno.
+5 Se da una verifica risulta che il prospetto semplificato deve essere modificato, la
+
+direzione del fondo e la SICAV devono mettere a disposizione senza indugio la
+nuova versione.
+6 Il
+
+prospetto semplificato, inclusa una presentazione adeguatamente elaborata
+dell’evoluzione dei valori dell’investimento collettivo di capitale fino al 31 dicembre, deve essere pubblicato dalla direzione del fondo e dalla SICAV entro i primi
+35 giorni lavorativi dell’anno successivo.
+
+7 La direzione del fondo e la SICAV datano il prospetto e lo inoltrano senza indugio
+
+alla FINMA, unitamente a ogni sua modifica.
 
 Sezione 3: Statuto degli investitori
 Art. 108
@@ -2822,23 +2870,11 @@ Pagamento; incorporazione di quote
 
 1 Quale ufficio di pagamento occorre prevedere una banca ai sensi della legge sulle
 
-banche28 o la Posta Svizzera.
+banche31 o la Posta Svizzera.
 2 Qualora il regolamento del fondo preveda la fornitura di certificati di quote, su
 
 richiesta dell’investitore la banca depositaria ne incorpora i diritti in cartevalori
-(art. 965 CO29), senza valore nominale. Tali cartevalori possono essere nominative o
-28
-29
-
-RS 952.0
-RS 220
-
-39
-
-951.311
-
-Credito
-
+(art. 965 CO32), senza valore nominale. Tali cartevalori possono essere nominative o
 al portatore. I certificati di quote nominativi devono essere strutturati quali titoli
 all’ordine (art. 967 e 1145 CO).
 3 I certificati di quote possono essere emessi solo dopo il pagamento del prezzo di
@@ -2858,6 +2894,19 @@ luogo solo a determinate scadenze, ma almeno quattro volte all’anno.
 
 momento a seconda degli investimenti e della politica di investimento. Ciò vale
 segnatamente per:
+
+31
+32
+
+40
+
+RS 952.0
+RS 220
+
+Investimenti collettivi. O
+
+951.311
+
 a.
 
 gli investimenti che non sono quotati e non sono negoziati su un altro mercato regolamentato accessibile al pubblico;
@@ -2907,20 +2956,12 @@ investitori possono subire un importante pregiudizio.
 2 La decisione di dilazione deve essere comunicata senza indugio alla società di
 
 audit e alla FINMA. Essa va altresì comunicata in modo adeguato agli investitori.
-
-40
-
-Investimenti collettivi. O
-
 Art. 111
-
-951.311
 
 Riscatto coatto
 (art. 82 LICol)
 
 1 Il riscatto coatto ai sensi dell’articolo 82 della legge è ammesso soltanto in casi
-
 eccezionali.
 2 I motivi del riscatto coatto devono essere menzionati nel regolamento del fondo.
 
@@ -2935,6 +2976,12 @@ Comparti
 
 per l’investimento collettivo di capitale multi-comparto. Il regolamento ne reca la
 designazione e le designazioni supplementari dei singoli comparti.
+41
+
+951.311
+
+Credito
+
 2 Il regolamento del fondo deve in particolare menzionare se la direzione del fondo o
 
 la SICAV hanno il diritto di aprire ulteriori comparti, di sciogliere i comparti esistenti o di riunirli.
@@ -2976,12 +3023,6 @@ SICAV multi-comparto
 Il rischio che, a determinate condizioni, un comparto debba rispondere per un altro
 comparto deve essere comunicato nel prospetto.
 
-41
-
-951.311
-
-Credito
-
 Sezione 5: Ristrutturazione e scioglimento
 Art. 114
 
@@ -3015,6 +3056,13 @@ non ne risultano spese né per il fondo di investimento o per il comparto, né
 per gli investitori.
 
 2 Il capoverso 1 si applica per analogia al trasferimento patrimoniale di una SICAV.
+
+42
+
+Investimenti collettivi. O
+
+951.311
+
 3
 
 La FINMA può subordinare a ulteriori condizioni la riunione di fondi di investimento e il trasferimento patrimoniale di una SICAV, in particolare nel caso di fondi
@@ -3054,13 +3102,6 @@ Scioglimento di un investimento collettivo di capitale
 1 L’investimento collettivo di capitale è sciolto e può essere liquidato senza indugio,
 
 se:
-
-42
-
-Investimenti collettivi. O
-
-951.311
-
 a.
 
 la direzione del fondo o la banca depositaria ha dato la disdetta;
@@ -3079,6 +3120,12 @@ prima del versamento finale.
 5 La disdetta del contratto tra la SICAV e la banca depositaria deve essere comuni-
 
 cato senza indugio alla FINMA e alla società di audit.
+
+43
+
+951.311
+
+Credito
 
 Titolo 3: Investimenti collettivi di capitale chiusi
 Capitolo 1:
@@ -3119,13 +3166,6 @@ accomandatari incaricano esclusivamente persone qualificate per un’esecuzione 
 3 Gli accomandatari con mansioni direttive possono partecipare alla società come
 
 accomandanti sempre che:
-
-43
-
-951.311
-
-Credito
-
 a.
 
 il contratto di società lo preveda;
@@ -3150,6 +3190,12 @@ Capitale di rischio
 e progetti in linea di massima nell’aspettativa di un valore aggiunto superiore alla
 media, connessa alla probabilità di una perdita superiore alla media.
 2 Il finanziamento può in particolare essere effettuato tramite:
+
+44
+
+Investimenti collettivi. O
+
+951.311
 
 a.
 
@@ -3196,14 +3242,7 @@ fornire prestazioni di servizio a terzi ai sensi dell’articolo 29 della legge.
 
 e compiti parziali, sempre che la delega sia nell’interesse di un’amministrazione
 adeguata.
-
-44
-
-Investimenti collettivi. O
-
 Art. 123
-
-951.311
 
 Investimenti ammessi
 (art. 110 LICol)
@@ -3225,7 +3264,13 @@ Rimborso coatto
 (art. 113 cpv. 3 LICol)
 
 L’articolo 111 si applica per analogia.
+
+45
+
+951.311
 Art. 126
+
+Credito
 
 Modifica degli statuti e del regolamento di investimento
 (art. 115 cpv. 3 LICol)
@@ -3240,7 +3285,7 @@ Capitolo 1: Approvazione
 Art. 127
 
 Designazione dell’investimento collettivo di capitale estero
-(art. 120 cpv. 2 lett. c e 122 LICol)30
+(art. 120 cpv. 2 lett. c e 122 LICol)33
 
 La FINMA può prescrivere un complemento esplicativo, se la designazione di un
 investimento collettivo di capitale estero dà o può dare adito a inganno o confusione.
@@ -3256,17 +3301,7 @@ tratto scritto di rappresentanza tra essa e il rappresentante.
 
 provare la conclusione di un contratto scritto di ufficio di pagamento tra esse e
 l’ufficio di pagamento.
-
-30
-
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
-
-45
-
-951.311
-Art. 12931
-
-Credito
+Art. 12934
 
 Procedura semplificata e accelerata
 (art. 120 cpv. 3 LICol)
@@ -3280,6 +3315,19 @@ Caducità dell’approvazione
 
 L’approvazione di investimenti collettivi di capitale esteri ai sensi degli articoli 15 e
 120 della legge decade se l’autorità di vigilanza del Paese di origine dell’investimento collettivo di capitale ritira l’approvazione.
+
+33
+34
+
+46
+
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
+Nuovo testo giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5363).
+
+Investimenti collettivi. O
+
+951.311
 
 Capitolo 2: Rappresentante di investimenti collettivi di capitale esteri
 Art. 131
@@ -3305,17 +3353,11 @@ Art. 133
 Prescrizioni di pubblicazione e di comunicazione
 (art. 75–77, 83 cpv. 4, 124 cpv. 2 e 156 cpv. 1 LICol)
 
-1 Il rappresentante di un investimento collettivo di capitale estero pubblica i docu-
-
-menti determinanti come il prospetto e il prospetto semplificato, gli statuti o il
+1 Il rappresentante di un investimento collettivo di capitale estero pubblica i documenti determinanti come il prospetto e il prospetto semplificato, gli statuti o il
 contratto del fondo, nonché il rapporto annuale e semestrale in una lingua ufficiale.
 La FINMA può autorizzare la pubblicazione in un’altra lingua, a condizione che
 quest’ultima sia destinata a una determinata cerchia di investitori.
 2 Nelle pubblicazioni e nella pubblicità devono essere indicati:
-
-31
-
-46
 
 a.
 
@@ -3328,14 +3370,8 @@ il rappresentante;
 c.
 
 l’ufficio di pagamento;
-Nuovo testo giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
-
-Investimenti collettivi. O
 
 d.
-
-951.311
 
 il luogo dove possono essere ottenuti i documenti determinanti come il prospetto e il prospetto semplificato, gli statuti o il contratto del fondo, come
 pure il rapporto annuale e semestrale.
@@ -3344,18 +3380,28 @@ pure il rapporto annuale e semestrale.
 
 rappresentante inoltra senza indugio il rapporto annuale e semestrale alla
 FINMA, le comunica senza indugio le modifiche dei documenti determinanti e li
-pubblica negli organi di pubblicazione.32 Gli articoli 39 capoverso 1 e 41 capoverso
+pubblica negli organi di pubblicazione.35 Gli articoli 39 capoverso 1 e 41 capoverso
 1 secondo periodo si applicano per analogia.
 4 Il rappresentante pubblica a intervalli regolari i valori netti di inventario delle
 
 quote.
 
-Titolo 5: Vigilanza33
+35
+
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
+
+47
+
+951.311
+
+Credito
+
+Titolo 5: Vigilanza36
 …
-Art. 134 a 13934
+Art. 134 a 13937
 
 …
-Art. 14035
+Art. 14038
 Art. 141
 
 Proseguimento dell’investimento collettivo di capitale
@@ -3374,26 +3420,7 @@ legge alla nuova direzione del fondo.
 
 nuova e idonea SICAV, la FINMA può disporre il trasferimento del patrimonio a
 quest’ultima.
-
-32
-33
-34
-35
-
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
-Nuovo testo giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
-Abrogati dal n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.161).
-Abrogato dal n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.161).
-
-47
-
-951.311
 Art. 142
-
-Credito
 
 Forma dei documenti da inoltrare
 (art. 1 e 144 LICol)
@@ -3414,12 +3441,25 @@ dei rapporti annuale e semestrale.
 
 2 Essa può designare un terzo quale destinatario dell’invio.
 
+36
+37
+38
+
+48
+
+Nuovo testo giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5363).
+Abrogati dal n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5363).
+Abrogato dal n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5363).
+
+Investimenti collettivi. O
+
+951.311
+
 Titolo 6: Disposizioni finali e transitorie
-Art. 143
-
-Abrogazione e modifica del diritto previgente
-
-L’abrogazione e la modifica del diritto previgente sono disciplinate nell’allegato 3.
+Art. 14339
 Art. 144
 
 Disposizioni transitorie
@@ -3453,22 +3493,11 @@ re la prescrizione relativa al patrimonio minimo (art. 35 cpv. 2) entro un anno
 dall’entrata in vigore della presente ordinanza.
 5 Le fideiussioni solidali ai sensi dell’articolo 15 capoverso 1 lettera e dell’ordinanza
 
-del 19 ottobre 199436 sui fondi di investimento non sono più riconosciute come
+del 19 ottobre 199440 sui fondi di investimento non sono più riconosciute come
 mezzi propri dopo un anno dall’entrata in vigore della presente ordinanza.
 6 I rappresentanti di investimenti collettivi di capitale esteri devono adempiere le
 prescrizioni relative al capitale minimo (art. 131) e all’assicurazione di responsabilità civile professionale (art. 132) entro un anno dall’entrata in vigore della presente
 ordinanza.
-
-36
-
-48
-
-[RU 1994 2547, 1997 85 art. 57 n. 2 2779 n. II 64, 2000 2713, 2004 2073 3535]
-
-Investimenti collettivi. O
-
-951.311
-
 7 Rimangono in vigore in modo immutato le eccezioni accordate di volta in volta
 
 dalla FINMA alle direzioni dei fondi per investitori istituzionali con tesoreria gestita
@@ -3482,18 +3511,66 @@ presente ordinanza.
 9 In casi particolari, la FINMA può prolungare i termini menzionati nel presente
 
 articolo.
+
+39
+40
+
+Abrogato dal n. I dell’O del 29 giu. 2011, con effetto dal 15 lug. 2011 (RU 2011 3177).
+[RU 1994 2547, 1997 85 art. 57 n. 2 2779 n. II 64, 2000 2713, 2004 2073 3535]
+
+49
+
+951.311
+Art. 144a41
+
+Credito
+
+Disposizioni transitorie della modifica del 29 giugno 2011
+per gli investimenti collettivi di capitale svizzeri
+
+1 Entro tre anni dall’entrata in vigore della modifica del 29 giugno 2011 la direzione
+
+del fondo e la SICAV devono pubblicare un prospetto semplificato per i fondi in
+valori mobiliari e gli altri fondi per investimenti tradizionali secondo l’allegato 3 e lo
+inoltrano alla FINMA.
+2 Per i fondi in valori mobiliari e gli altri fondi per investimenti tradizionali, appro-
+
+vati entro un anno dall’entrata in vigore della presente modifica, la direzione del
+fondo e la SICAV possono pubblicare un prospetto semplificato secondo l’allegato 2. È applicabile il capoverso 1.
+Art. 144b42
+
+Disposizioni transitorie della modifica del 29 giugno 2011
+per gli investimenti collettivi di capitale esteri
+
+1 Entro tre anni dall’entrata in vigore della modifica del 29 giugno 2011 i rappre-
+
+sentanti di investimenti collettivi di capitale esteri devono pubblicare un prospetto
+semplificato per ogni investimento collettivo di capitale estero da loro rappresentato
+in Svizzera, paragonabile a un fondo svizzero in valori mobiliari o ad altri fondi per
+investimenti tradizionali secondo l’allegato 3 e lo inoltrano alla FINMA.
+2 Per gli investimenti collettivi di capitale esteri, paragonabili a un fondo svizzero in
+
+valori mobiliari o ad altri fondi per investimenti tradizionali che entro un anno
+dall’entrata in vigore della modifica sono approvati per la distribuzione al pubblico
+in o dalla Svizzera, i loro rappresentanti possono pubblicare prospetti semplificati
+secondo l’allegato 2. È applicabile il capoverso 1.
 Art. 145
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-49
+41
+42
+
+50
+
+Introdotto dal n. I dell’O del 29 giu. 2011, in vigore dal 15 lug. 2011 (RU 2011 3177).
+Introdotto dal n. I dell’O del 29 giu. 2011, in vigore dal 15 lug. 2011 (RU 2011 3177).
+
+Investimenti collettivi. O
 
 951.311
-
-Credito
-
 Allegato 1
 (art. 106)
 
@@ -3565,11 +3642,11 @@ costi complessivi imputati in maniera corrente al patrimonio del fondo
 (TER) e sulla frequenza di rotazione del portafoglio (PTR); infine, eventuali
 indicazioni sulla retrocessione e altri vantaggi patrimoniali;
 
-50
-
-Investimenti collettivi. O
+51
 
 951.311
+
+Credito
 
 1.13
 
@@ -3661,11 +3738,11 @@ Altre informazioni
 Indicazioni sui pagamenti agli investitori, sul riscatto di quote nonché informazioni e pubblicazioni sull’investimento collettivo di capitale, in riferimento sia allo Stato di sede, sia ad eventuali Stati terzi nei quali sono distribuite
 le quote.
 
-51
+52
+
+Investimenti collettivi. O
 
 951.311
-
-Credito
 
 6
 
@@ -3690,16 +3767,17 @@ Informazioni economiche
 Costi approssimativi o emolumenti, eccettuati quelli menzionati nel numero 1.8, ripartiti in funzione di quelli che devono essere versati dagli investitori e di quelli che sono addebitati al patrimonio dell’investimento collettivo
 di capitale.
 
-52
-
-Investimenti collettivi. O
+53
 
 951.311
-Allegato 2
+
+Credito
+
+Allegato 243
 (art. 107)
 
-Contenuto del prospetto semplificato
-Il prospetto semplificato contiene le seguenti informazioni:
+Prospetto semplificato per i fondi immobiliari
+Il prospetto semplificato per i fondi immobiliari contiene le seguenti informazioni:
 1
 
 Breve presentazione dell’investimento collettivo di capitale
@@ -3781,11 +3859,20 @@ indicazioni sulle commissioni di emissione e riscatto di quote;
 indicazioni sulle commissioni e sulle spese a carico degli investitori e a
 carico del patrimonio del fondo; indicazioni supplementari sull’utilizzazione
 prevista della commissione amministrativa, di un’eventuale commissione in
-funzione del risultato (performance fee), sui coefficienti dei costi complessivi imputati in maniera corrente al patrimonio del fondo (TER) e sulla frequenza di rotazione del portafoglio (PTR).
+funzione del risultato (performance fee), sui coefficienti dei costi complessi-
 
-53
+43
+
+54
+
+Aggiornato dal n. II cpv. 1 dell’O del 29 giu. 2011, in vigore dal 15 lug. 2011
+(RU 2011 3177).
+
+Investimenti collettivi. O
 
 951.311
+
+vi imputati in maniera corrente al patrimonio del fondo (TER) e sulla frequenza di rotazione del portafoglio (PTR).
 4
 
 Indicazioni concernenti il commercio
@@ -3793,8 +3880,6 @@ Indicazioni concernenti il commercio
 4.1
 
 Modalità di acquisto delle quote;
-
-Credito
 
 4.2
 
@@ -3834,67 +3919,563 @@ ulteriori informazioni;
 
 data di pubblicazione del prospetto semplificato.
 
-54
-
-Investimenti collettivi. O
-
-951.311
-Allegato 3
-(art. 143)
-
-Abrogazione e modifica del diritto previgente
-I
-L’ordinanza del 19 ottobre 199437 sui fondi di investimento è abrogata.
-II
-Le ordinanze qui appresso sono modificate come segue:
-
-1. Ordinanza del 7 giugno 193738 sul registro di commercio
-Art. 10 cpv. 1 lett. ibis, iter, iquater
-…
-Art. 41 secondo periodo
-…
-Titolo prima di VII
-…
-Art. 104b
-…
-Art. 104c
-…
-Art. 104d
-…
-Titolo prima dell’art. 104e
-…
-37
-38
-
-[RU 1994 2547, 1997 85 art. 57 n. 2 2779 n. II 64, 2000 2713, 2004 2073 3535]
-[RU 53 593, 1970 733, 1971 1844, 1982 558, 1989 2380, 1992 1213, 1996 2243 n. I 36,
-1997 2230, 2004 433 all. n. 4 2669 4937 all. n. II 1, 2005 4557, 2006 4705 n. II 22 5787
-all. 3 n. II 1. RU 2007 4851 all. n. 1]
-
 55
 
 951.311
 
 Credito
 
-Art. 104e
-…
-Art. 104f
-…
-Titolo prima dell’art. 104g
-…
-Art. 104g
-…
-Art. 104h
-…
+Allegato 344
+(art. 107a)
 
-2. Ordinanza del 3 dicembre 195439 sulle tasse in materia di registro
-di commercio
-Art. 1 cpv. 1 n. 7bis, 7ter, 7quater e cpv. 2 e 3
-…
+Prospetto semplificato per i fondi in valori mobiliari e
+gli altri fondi per investimenti tradizionali
+(di seguito «Informazioni chiave per gli investitori»)
+Le Informazioni chiave per gli investitori sono corrette, chiare e non fuorvianti e
+contengono:
+1
 
-39
+Titolo e contenuto del documento
+
+1.1
+
+Il titolo «Informazioni chiave per gli investitori» figura in evidenza all’inizio
+della prima pagina del documento.
+
+1.2
+
+Subito sotto il titolo figura la seguente spiegazione:
+«Il presente documento contiene le informazioni chiave di cui tutti gli investitori devono disporre in relazione a questo investimento collettivo di capitale. Non si tratta di un documento promozionale. Le informazioni contenute
+nel presente documento, richieste dalla legge, hanno lo scopo di aiutarvi a
+capire la natura di quest’investimento collettivo di capitale e i rischi ad esso
+connessi. Si raccomanda di prenderne visione, in modo da operare una
+scelta informata in merito all’opportunità di investire».
+
+1.3
+
+La designazione dell’investimento collettivo di capitale/del comparto, se del
+caso/della classe di quote, se del caso.
+Nel caso di un comparto o una classe di quote, il nome dell’investimento
+collettivo di capitale segue quello del comparto o della classe di quote.
+
+1.4
+
+Se del caso, il nome della direzione del fondo.
+
+1.5
+
+Inoltre, nei casi in cui la direzione del fondo faccia parte di un gruppo di
+società a fini giuridici, amministrativi o commerciali, il nome di tale gruppo
+può essere indicato. È possibile aggiungere il logo della società di gestione,
+a condizione che non impedisca all’investitore di comprendere gli elementi
+chiave dell’investimento e che non comprometta la sua capacità di raffrontare i prodotti di investimento.
+
+1.6
+
+Il documento contiene la seguente dichiarazione:
+«Questo investimento collettivo di capitale è autorizzato e sorvegliato da
+[competente autorità di vigilanza]».
+
+1.7
+
+Le informazioni relative alla pubblicazione consistono nella seguente dichiarazione:
+«Le Informazioni chiave per gli investitori qui riportate sono esatte alla data
+del [data della pubblicazione]».
+
+44
 
 56
 
-RS 221.411.1. La modifica qui appresso è inserita nell’O menzionata.
+Nuovo testo giusta il n. II cpv. 2 dell’O del 29 giu. 2011, in vigore dal 15 lug. 2011
+(RU 2011 3177).
+
+Investimenti collettivi. O
+
+951.311
+
+2
+
+Obiettivi d’investimento e politica d’investimento
+
+2.1
+
+Una descrizione degli obiettivi d’investimento e della politica d’investimento.
+
+2.2
+
+Le principali categorie di strumenti finanziari che possono essere oggetto
+d’investimento.
+
+2.3
+
+Un riferimento al diritto di disdetta degli investitori con indicata la frequenza
+di riscatto.
+
+2.4
+
+L’indicazione se l’investimento collettivo di capitale ha un obiettivo specifico in relazione ad un settore industriale, geografico o ad altro settore di mercato, o a classi/tipi specifici di investimento.
+
+2.5
+
+L’indicazione se l’investimento collettivo di capitale può prendere liberamente le decisioni di investimento e se viene adottato un parametro di riferimento (benchmark), che in questo caso deve essere indicato. Se ci si richiama a un parametro di riferimento, si indica il grado di discrezionalità in
+relazione a questo parametro e se la politica d’investimento dell’investimento collettivo di capitale è vincolata a un indice, bisogna indicarlo.
+
+2.6
+
+Se i proventi degli investimenti sono distribuiti sotto forma di dividendi o
+tesaurizzati.
+
+2.7
+
+Se vengono utilizzate specifiche tecniche d’investimento, che possono
+includere operazioni di copertura, arbitraggio o leva finanziaria, devono essere spiegati, in termini semplici, i fattori che, secondo le previsioni, possono determinare il rendimento dell’investimento collettivo di capitale.
+
+2.8
+
+Se l’investimento collettivo di capitale investe in obbligazioni, deve essere
+indicato se esse sono emesse da società, governi o altre entità, se del caso, i
+requisiti minimi di rating.
+
+2.9
+
+Se la scelta delle attività è determinata da criteri specifici, deve essere riportata una spiegazione di tali criteri, quali ad esempio «crescita», «valore» o
+«dividendi elevati».
+
+2.10
+
+Nel caso in cui investimenti collettivi di capitale forniscono agli investitori,
+a certe date prestabilite, distribuzioni (pay-off) basate su un algoritmo e
+legate al rendimento, all’evoluzione del prezzo o ad altre condizioni di attività finanziarie, indici o portafogli di riferimento, o investimenti collettivi di
+capitale con caratteristiche simili (di seguito «investimenti collettivi di capitale strutturati»), i fattori che influiscono sulle distribuzioni (pay-off) e
+sull’evoluzione dell’investimento collettivo di capitale devono essere spiegati in un linguaggio facilmente comprensibile, compresi, se necessario, i
+riferimenti alle informazioni dettagliate riportate nel regolamento del fondo,
+rispettivamente nel prospetto. Queste informazioni comprendono la formula
+dell’algoritmo e le spiegazioni sul modo di calcolare le distribuzioni dell’investimento collettivo di capitale.
+La spiegazione è accompagnata da un’illustrazione che riporta almeno tre
+scenari di performance potenziale del fondo. Gli scenari sono scelti in
+
+57
+
+951.311
+
+Credito
+
+maniera da mostrare le circostanze nelle quali la formula può dare all’investitore un rendimento basso, medio o alto, o, se del caso, negativo.
+Tali scenari si fondano su ipotesi ragionevoli e prudenti circa le future
+condizioni di mercato e l’evoluzione dei prezzi. In particolare, non aumentano artificialmente l’entità del rendimento finale dell’investimento collettivo
+di capitale. Tuttavia, ogni volta che la formula espone gli investitori al
+rischio di perdite cospicue, quali ad esempio una garanzia di capitale che
+funziona soltanto in determinate circostanze, tali perdite sono adeguatamente
+spiegate, anche se la probabilità che si creino le condizioni di mercato corrispondenti è bassa.
+Gli scenari sono accompagnati da una dichiarazione che attesti che si tratta
+di esempi riportati per illustrare la formula, che non rappresentano una previsione di ciò che potrebbe accadere. È chiaramente indicato che gli scenari
+presentati possono non avere la stessa probabilità di realizzazione.
+2.11
+
+Se, secondo le previsioni, il costo delle operazioni di portafoglio avrà, a
+causa della strategia adottata dall’investimento collettivo di capitale, un impatto significativo sul rendimento, deve essere riportata una dichiarazione
+che lo indichi, e che spieghi chiaramente che il costo delle operazioni di portafoglio è finanziato dagli attivi del fondo, così come le spese di cui al numero 4.
+
+2.12
+
+Se nel prospetto o in qualsiasi documento relativo all’investimento collettivo
+di capitale è indicato un periodo minimo raccomandato per la detenzione
+delle quote del fondo, o se un periodo minimo è un elemento essenziale della
+strategia di investimento, deve essere riportata una dichiarazione formulata
+come segue:
+«Raccomandazione: quest’investimento collettivo di capitale potrebbe non
+essere indicato per gli investitori che prevedono di ritirare il proprio capitale entro [periodo di tempo].».
+
+2.13
+
+La sezione «Obiettivi d’investimento e politica d’investimento» opera una
+distinzione tra le categorie di investimento di cui al numero 2.2, 2.4 e 2.8, da
+una parte, e, dall’altra, l’approccio adottato dalla direzione del fondo o dalla
+SICAV come indicato ai numeri 2.5, 2.7, 2.9 e 2.10.
+
+2.14
+
+Nel caso in cui l’investimento collettivo di capitale investe una parte significativa dei suoi attivi in altri investimenti collettivi di capitale, la descrizione
+degli obiettivi e della politica d’investimento di questo investimento collettivo di capitale contiene una breve spiegazione del modo in cui gli altri investimenti collettivi di capitale sono selezionati nell’ambito dell’amministrazione corrente.
+
+2.15
+
+La sezione «Obiettivi d’investimento e politica d’investimento» può contenere altre indicazioni oltre a quelle elencate ai numeri 2.7–2.12, compresa
+una descrizione della strategia di investimento dell’investimento collettivo di
+capitale, nel caso in cui questi elementi siano necessari per una descrizione
+adeguata degli obiettivi e della politica di investimento dell’investimento
+collettivo di capitale.
+
+58
+
+Investimenti collettivi. O
+
+951.311
+
+3
+
+Profilo di rischio e di rendimento
+
+3.1
+
+La sezione «Profilo di rischio e di rendimento» contiene un indicatore sintetico, integrato da:
+a) una spiegazione testuale dell’indicatore sintetico e dei suoi principali
+limiti, tra cui figurano le seguenti informazioni:
+– una dichiarazione che segnali che i dati storici utilizzati per calcolare l’indicatore sintetico potrebbero non costituire un’indicazione
+affidabile circa il futuro profilo di rischio dell’investimento collettivo di capitale,
+– una dichiarazione che precisi che la categoria di rischio e di rendimento indicata potrebbe non rimanere invariata, e che la classificazione dell’investimento collettivo di capitale potrebbe cambiare
+nel tempo,
+– una dichiarazione che segnali che l’appartenenza alla categoria più
+bassa non garantisce un investimento esente da rischi;
+– una breve spiegazione che illustri per quale ragione l’investimento
+collettivo di capitale è stato classificato in una determinata categoria,
+– dettagli circa la natura, la durata e la portata di tutte le garanzie e
+di tutte le protezioni sul capitale offerte dall’investimento collettivo di capitale, comprese le potenziali conseguenze di un rimborso
+delle quote effettuato al di fuori del periodo di garanzia o di protezione;
+b) una spiegazione testuale dei rischi che rivestono importanza significativa per l’investimento collettivo di capitale e che non sono adeguatamente rilevati dall’indicatore sintetico con le seguenti categorie di
+rischio, laddove significative:
+– rischio di credito, nei casi in cui una parte significativa dell’investimento consista in obbligazioni,
+– rischio di liquidità, nei casi in cui una parte significativa dell’investimento consista in strumenti finanziari per loro natura sufficientemente liquidi, ma che in alcuni casi possono comunque avere un
+livello di liquidità relativamente basso, cosa che potrebbe incidere
+sul livello del rischio di liquidità dell’investimento collettivo di
+capitale nel suo insieme,
+– rischio di controparte, nei casi in cui un investimento collettivo di
+capitale sia assistito da una garanzia di terzi, o nei casi in cui
+l’esposizione dei suoi investimenti risulti in gran parte ottenuta attraverso contratti con una controparte,
+– rischi operativi e rischi legati alla custodia delle attività;
+– l’impatto delle tecniche finanziarie, quali ad esempio i contratti
+finanziari derivati sul profilo di rischio dell’investimento collettivo
+di capitale, qualora tali tecniche vengano usate per ottenere,
+aumentare o ridurre l’esposizione in relazione ai valori di base.
+
+3.2
+
+Nel caso in cui l’investimento collettivo di capitale investe una parte significativa dei suoi attivi in altri investimenti collettivi di capitale, le spiegazioni
+59
+
+951.311
+
+Credito
+
+di cui al numero 3.1 lettera b devono tener conto dei rischi di ognuno di questi fondi mirati se sono significativi per l’investimento collettivo di capitale.
+3.3
+
+L’indicatore sintetico classifica l’investimento collettivo di capitali su una
+scala da 1 a 7 sulla base dei suoi risultati passati in termini di volatilità. La
+scala si presenta come una sequenza di categorie identificate da numeri interi
+da 1 a 7, in ordine ascendente e da sinistra a destra, che rappresentano i
+livelli di rischio e di rendimento, dal più basso al più elevato. La scala indica
+chiaramente che un rischio più basso comporta un rendimento potenzialmente più basso, e un rischio più elevato comporta un rendimento potenzialmente più elevato.
+La categoria nella quale l’investimento collettivo di capitale viene classificato è chiaramente indicata.
+Per distinguere gli elementi presenti sulla scala non vengono utilizzati colori.
+
+3.4
+
+Il calcolo dell’indicatore sintetico, nonché tutte le sue successive revisioni,
+devono essere adeguatamente documentati. La direzione del fondo o la
+SICAV conservano traccia di tali calcoli per almeno cinque anni. Nel caso di
+investimenti collettivi di capitale strutturati, questo periodo viene esteso a
+cinque anni dopo la loro scadenza.
+
+3.5
+
+L’individuazione e la spiegazione dei rischi di cui al numero 3.1 lettera b è
+coerente con la procedura interna adottata dalla direzione del fondo o dalla
+SICAV. Qualora una direzione del fondo gestisca più di un investimento
+collettivo di capitale, i rischi vengono individuati e spiegati in maniera coerente.
+
+4
+
+Spese
+
+4.1
+
+Le spese sono presentate in una tabella strutturata come segue:
+
+Spese a carico dell’investitore:
+Commissione di emissione
+
+[] %
+
+Commissione di riscatto
+
+[] %
+
+Percentuale massima che può essere dedotta dall’impegno di capitale
+dell’investitore
+Spese prelevate dal patrimonio del fondo in un anno:
+Spese correnti
+
+[] %
+
+Spese prelevate dal patrimonio del fondo a determinate condizioni
+specifiche:
+Commissioni legate al rendimento dell’investimento
+collettivo di capitale
+
+[] %*
+
+* % annuo dei rendimenti del fondo superiori al parametro di riferimento per queste
+spese, cioè [inserire parametro di riferimento]
+
+60
+
+Investimenti collettivi. O
+
+951.311
+
+per ciascuna di queste spese è indicata una percentuale.
+In caso di commissioni legate al rendimento, l’importo prelevato nel corso
+dell’ultimo esercizio dell’investimento collettivo di capitale è indicato come
+valore percentuale.
+4.2
+
+La tabella di cui al numero 4.1 viene completata nel rispetto dei seguenti
+requisiti:
+a) le commissioni di emissione e di riscatto corrispondono, singolarmente,
+alla percentuale massima che può essere detratta dall’impegno di capitale dell’investitore nell’investimento collettivo di capitale.
+b) Per le spese prelevate dall’investimento collettivo di capitale nel corso
+di un esercizio, denominate «spese correnti», che rappresentano tutte le
+spese annuali e gli altri pagamenti prelevati dagli attivi dell’investimento collettivo di capitale nel corso del periodo di riferimento, viene indicata una cifra unica, basata sulle cifre dell’esercizio precedente.
+c) La tabella elenca e spiega tutte le spese prelevate dall’investimento collettivo di capitale a determinate condizioni specifiche, indicando la base
+sulla quale le spese sono calcolate e quando si applicano.
+
+4.3
+
+La sezione «Spese» contiene una spiegazione testuale di ciascuna delle spese
+specificate nella tabella, comprese le seguenti informazioni:
+a) per quanto riguarda le commissioni di emissione e di riscatto:
+– un’indicazione chiara del fatto che le cifre comunicate sono sempre cifre massime, e che, in alcuni casi, è possibile che l’investitore esborsi un importo inferiore,
+– una dichiarazione che precisi che l’investitore può informarsi circa
+l’importo effettivo delle commissioni di emissione e di riscatto
+presso il suo consulente finanziario o distributore;
+b) per quanto riguarda le «spese correnti», una dichiarazione che precisi
+che l’importo delle spese correnti si basa sulle spese dell’anno precedente, conclusosi a [mese/anno], e che tale cifra può eventualmente
+variare da un anno all’altro.
+
+4.4
+
+La sezione «Spese» contiene una dichiarazione relativa all’impatto delle
+spese stesse, che indichi chiaramente che le spese corrisposte da un investitore sono usate per la gestione dell’investimento collettivo di capitale, compresi i costi legati alla commercializzazione e alla distribuzione delle quote
+del fondo, e che tali spese riducono la crescita potenziale dell’investimento.
+
+4.5
+
+Nei casi in cui un nuovo investimento collettivo di capitale non possa
+rispondere ai requisiti di cui al numero 4.2 lettera b e 4.3 lettera b, le spese
+correnti sono stimate sulla base del totale delle spese previste.
+
+4.6
+
+Il numero 4.5 non è applicabile agli investimenti collettivi di capitale che
+riscuotono una commissione All in fee; in tal caso viene comunicata quest’ultima.
+
+4.7
+
+Nel caso in cui l’investimento collettivo di capitale investe una parte significativa dei suoi attivi in altri investimenti collettivi di capitale, la descrizione
+delle spese tiene conto delle spese che l’investimento collettivo di capitale
+61
+
+951.311
+
+Credito
+
+stesso sosterrà in quanto investitore nel fondo strategico. In particolare, nel
+calcolo delle spese correnti dell’investimento collettivo di capitale, si tiene
+conto delle commissioni di emissione e di riscatto nonché di tutte le spese
+correnti prelevate dal fondo strategico.
+4.8
+
+La sezione «Spese» include, laddove rilevante, rimandi alle parti del regolamento del fondo che contengono informazioni più dettagliate sulle spese,
+comprese le informazioni sulle commissioni legate al rendimento e come esse vengono calcolate.
+
+5
+
+Risultati ottenuti nel passato
+
+5.1
+
+Informazioni relative ai risultati passati dell’investimento collettivo di capitale sono presentate in un diagramma a barre che comprende il rendimento
+dell’investimento collettivo di capitale per gli ultimi dieci anni. Se l’investimento collettivo di capitale esiste da meno di cinque anni civili completi, esso usa una presentazione che copre solo gli ultimi cinque anni.
+
+5.2
+
+La dimensione del diagramma a barre di cui al numero 5.1 è tale da consentirne la leggibilità, ma non eccede, in alcun caso, la lunghezza di mezza
+pagina delle Informazioni chiave per gli investitori.
+
+5.3
+
+Il calcolo dei risultati passati si basa sul valore patrimoniale netto dell’investimento collettivo di capitale, e tali risultati sono calcolati ipotizzando il
+reinvestimento del reddito distribuibile del fondo.
+
+5.4
+
+Per gli anni per i quali non sono disponibili dati, il diagramma risulta in
+bianco, e riporta esclusivamente la data.
+
+5.5
+
+L’uso di risultati simulati (performance) relativi al periodo nel quale i dati
+non erano ancora disponibili è consentito soltanto per una classe di quote o
+di un comparto già esistenti, ammesso che esse non differiscano in maniera
+sostanziale quanto alla loro partecipazione alle attività del fondo. Il rapporto
+sui risultati simulati deve essere corretto, chiaro e non fuorviante.
+Nei casi per i quali i risultati sono stati simulati, deve risultare chiaro che si
+tratta di risultati simulati.
+
+5.6
+
+Per gli investimenti collettivi di capitale che ancora non dispongono di dati
+sui risultati per un anno civile completo, è presente una dichiarazione che
+spiega che i dati non sono sufficienti a fornire agli investitori un’indicazione
+utile per i risultati ottenuti nel passato.
+
+5.7
+
+Nel caso in cui la sezione «Obiettivi d’investimento e politica d’investimento» rimandi a un parametro di riferimento, nel diagramma figura una
+barra indicante il rendimento di tale parametro, accanto a ciascuna delle barre che indicano i risultati passati dell’investimento collettivo di capitale.
+
+5.8
+
+Nel caso di investimenti collettivi di capitale che non dispongono di dati
+relativi ai risultati passati per il periodo di cinque o dieci anni richiesto, il
+parametro di riferimento di cui al numero 5.7 non è da riportare per gli anni
+nei quali l’investimento collettivo di capitale non esisteva.
+
+62
+
+Investimenti collettivi. O
+
+951.311
+
+5.9
+
+Nel caso di un investimento collettivo di capitale strutturato, le Informazioni
+chiave per gli investitori non contengono indicazioni sui risultati passati.
+
+5.10
+
+Il diagramma a barre è integrato da dichiarazioni che risultano in evidenza e
+che:
+a) avvertono circa il valore limitato del diagramma come indicazione per i
+risultati futuri;
+b) indicano brevemente quali sono le spese e le commissioni incluse nel
+calcolo oppure escluse dal calcolo dei risultati passati, tranne che per gli
+investimenti collettivi di capitale che non fatturano commissioni di
+emissione e riscatto;
+c) indicano l’anno nel quale l’investimento collettivo di capitale è stato
+creato;
+d) indicano la moneta nella quale sono stati calcolati i risultati del passato.
+
+5.11
+
+Il diagramma a barre che presenta i risultati passati è elaborato secondo i
+seguenti criteri:
+– la scala dell’asse Y del diagramma è lineare, non logaritmica;
+– la scala è adattata alla lunghezza delle barre riportate. Le barre non
+risultano compresse, cosa che renderebbe le fluttuazioni del rendimento
+più difficilmente leggibili;
+– l’asse X parte da un livello di rendimento pari allo 0 %;
+– ciascuna barra è accompagnata da una dicitura che indica il rendimento
+percentuale raggiunto;
+– le cifre che indicano i risultati passati sono arrotondate alla prima cifra
+decimale.
+
+5.12
+
+Le Informazioni chiave per gli investitori non riportano i risultati relativi
+all’anno civile in corso (o a parti di esso) .
+
+5.13
+
+Nel caso in cui nel corso del periodo menzionato nel diagramma a barre gli
+obiettivi e la politica di investimento dell’investimento collettivo di capitale
+subiscano un cambiamento sostanziale, i risultati precedenti tale cambiamento sono comunque indicati.
+
+5.14
+
+Il periodo precedente il cambiamento sostanziale di cui al numero 5.13 è
+indicato sul diagramma a barre e accompagnato da un’avvertenza che spieghi chiaramente che il risultato è stato ottenuto in circostanze non più valide.
+
+6
+
+Informazioni pratiche
+
+6.1
+
+Il nome della banca depositaria;
+
+6.2
+
+l’indicazione di dove e come ottenere ulteriori informazioni relative all’investimento collettivo di capitale, copie del regolamento del fondo e del prospetto, l’ultima relazione annuale e le relazioni semestrali successive, con la
+menzione della/e lingua/e in cui tali documenti sono disponibili e del fatto
+che possono essere ottenuti gratuitamente;
+
+63
+
+951.311
+6.3
+6.4
+
+Credito
+
+l’indicazione di dove e come ottenere informazioni pratiche, compreso dove
+reperire i prezzi più recenti delle quote;
+la seguente dichiarazione:
+«[Nome della SICAV o della direzione del fondo] può essere ritenuta
+responsabile esclusivamente sulla base delle dichiarazioni contenute nel
+presente documento che risultano fuorvianti, inesatte o incoerenti rispetto
+alle corrispondenti parti del regolamento del fondo e del prospetto.»
+
+6.5
+
+se del caso:
+– l’indicazione che le Informazioni chiave per gli investitori si riferiscono
+a un comparto;
+– l’indicazione che i comparti di un umbrella fund sono giuridicamente
+separati gli uni dagli altri e non rispondono reciprocamente, nonché una
+spiegazione del modo in cui si ripercuote sulla situazione dell’investitore;
+– l’indicazione se un investitore ha il diritto di cambiare le quote di un
+comparto con le quote di un altro comparto, e, in caso di risposta affermativa, dove può trovare ulteriori informazioni sulle modalità del cambiamento;
+
+6.6
+
+se del caso, le Informazioni chiave per gli investitori forniscono le informazioni necessarie circa le classi di quote disponibili.
+
+7
+
+Lunghezza e presentazione
+
+7.1
+
+Una volta stampate, le Informazioni chiave per gli investitori non risultano
+più lunghe di due pagine formato A4 e non più lunghe di tre pagine formato
+A4 nel caso di un investimento collettivo di capitale strutturato.
+
+7.2
+
+Le Informazioni chiave per gli investitori:
+– sono presentate e strutturate in modo da agevolarne la lettura, e scritte
+in caratteri di dimensione leggibile;
+– sono formulate con chiarezza e scritte in un linguaggio tale da far sì che
+l’investitore comprenda facilmente le informazioni comunicate. In particolare sarà necessario:
+i. utilizzare un linguaggio chiaro, succinto e comprensibile,
+ii. evitare l’uso di espressioni gergali,
+iii. evitare l’uso di termini tecnici quando è possibile usare termini di
+uso comune;
+– sono focalizzate sulle informazioni chiave di cui gli investitori hanno
+bisogno.
+
+7.3
+
+Qualora vengano usati dei colori, essi non compromettono la comprensibilità
+delle informazioni nei casi in cui le Informazioni chiave per gli investitori
+vengano stampate o fotocopiate in bianco e nero.
+
+7.4
+
+Qualora venga usato il logo della direzione del fondo o del gruppo al quale
+essa appartiene, esso non distoglie l’attenzione degli investitori né oscura il
+testo.
+
+64
