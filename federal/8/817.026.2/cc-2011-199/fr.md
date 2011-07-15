@@ -4,8 +4,8 @@ sr: "817.026.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/199"
 title: "Ordonnance de l'OSAV du 30 mars 2011 sur l'importation de denrées alimentaires originaires ou en provenance du Japon"
 lang: "fr"
-version: "2011-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20110602/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20110602-fr-pdf-a.pdf"
+version: "2011-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20110716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20110716-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OFSP
 sur l’importation de denrées alimentaires originaires
 ou en provenance du Japon
-du 30 mars 2011 (Etat le 2 juin 2011)
+du 30 mars 2011 (Etat le 16 juillet 2011)
 
 L’Office fédéral de la santé publique (OFSP),
 vu l’art. 68, al. 1, de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires
@@ -65,10 +65,10 @@ Règlement d’exécution (UE) no 297/2011 de la commission du 25 mars 2011 impo
 des conditions particulières à l’importation de denrées alimentaires et d’aliments pour
 animaux originaires ou en provenance du Japon à la suite de l’accident survenu à la
 centrale nucléaire de Fukushima, JO L 80 du 26.3.2011, p. 5; modifié en dernier lieu par
-le règlement (UE) no 506/2011, JO L 136 du 24.5.2011, p. 52.
+le règlement (UE) no 657/2011, JO L 180 du 8.7.2011, p. 39.
 5
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 1er juin 2011, en vigueur depuis le
-2 juin 2011 (RO 2011 2359).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 15 juillet 2011, en vigueur depuis le
+16 juillet 2011 (RO 2011 3519).
 
 1
 
@@ -97,10 +97,9 @@ Art. 38
 
 Rapport d’analyse
 
-Si la denrée alimentaire est originaire des préfectures de Fukushima, Gunma, Ibaraki, Tochigi, Miyagi, Yamagata, Niigata, Nagano, Yamanashi, Saitama, Tokyo,
-Chiba ou Kanagawa, y compris des eaux côtières de ces préfectures, un rapport
-d’analyse sur les radionucléides iode-131, césium-134 et césium-137 est à joindre à
-la déclaration.
+Si la denrée alimentaire est originaire des préfectures de Fukushima, Gunma, Ibaraki, Tochigi, Miyagi, Nagano, Yamanashi, Saitama, Tokyo, Chiba, Kanagawa ou
+Shizuoka, y compris des eaux côtières de ces préfectures, un rapport d’analyse sur
+les radionucléides iode-131, césium-134 et césium-137 est à joindre à la déclaration.
 Art. 4
 
 Codage du lot
@@ -125,6 +124,7 @@ Contrôles à l’importation
 1 Les contrôles officiels à l’importation comprennent:
 
 a.
+
 6
 7
 8
@@ -134,11 +134,12 @@ a.
 2
 
 un contrôle systématique des documents et un contrôle d’identité;
+
 Cf. note de bas de page de l’art. 1a.
 Nouvelle teneur selon le ch. I de l’O de l’OFSP du 13 avril 2011, en vigueur depuis le
 14 avril 2011 (RO 2011 1569).
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 1er juin 2011, en vigueur depuis le
-2 juin 2011 (RO 2011 2359).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 15 juillet 2011, en vigueur depuis le
+16 juillet 2011 (RO 2011 1295).
 Nouvelle teneur selon le ch. I de l’O de l’OFSP du 13 avril 2011, en vigueur depuis le
 14 avril 2011 (RO 2011 1569).
 http://www.ezv.admin.ch/kontakt/01972/index.html?lang=fr
