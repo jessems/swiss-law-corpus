@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "740.16"
 title: "Kantonsratsbeschluss betreffend Rahmenkredit zur Förderung von Massnahmen für geringeren Energiebedarf"
 lang: "de"
-version: "2010-01-09"
-source: "https://bgs.zg.ch/api/de/texts_of_law/740.16/versions/233/show_as_json"
+version: "2011-07-16"
+source: "https://bgs.zg.ch/api/de/texts_of_law/740.16/versions/798/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21250"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss betreffend Rahmenkredit zur Förderung von Massnahmen für geringeren Energiebedarf
 
-Vom 29. Oktober 2009 (Stand 9. Januar 2010)
+Vom 29. Oktober 2009 (Stand 16. Juli 2011)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 Rahmenkredit
 
-<sup>1</sup> Für die Förderung von privaten Massnahmen zur Verminderung des Energiebedarfs bei Gebäuden und bei steuerungs- und sonstigen technischen Einrichtungen in bestehenden Gebäuden und Betriebsstätten wird ein Rahmenkredit von 4 Mio. Franken mit einer Laufzeit bis Ende des Jahres 2013 bewilligt.
+<sup>1</sup> Für die Förderung von privaten Massnahmen zur Verminderung des Energiebedarfs bei Gebäuden und bei steuerungs- und sonstigen technischen Einrichtungen in bestehenden Gebäuden und Betriebsstätten wird ein Rahmenkredit von 6 Mio. Franken mit einer Laufzeit bis Ende des Jahres 2013 bewilligt. \*
 
 ###### § 2 Beitragsobjekte – Aussenhülle von Gebäuden
 
@@ -79,12 +79,14 @@ GS 30, 401
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 29.10.2009 | 09.01.2010 | Erlass | Erstfassung | GS 30, 401 |
+| 05.05.2011 | 16.07.2011 | § 1 Abs. 1 | geändert | GS 31, 187 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.10.2009 | 09.01.2010 | Erstfassung | GS 30, 401 |
+| § 1 Abs. 1 | 05.05.2011 | 16.07.2011 | geändert | GS 31, 187 |
 
 [^1]: BGS 111.1
 [^2]: BGS 740.1
