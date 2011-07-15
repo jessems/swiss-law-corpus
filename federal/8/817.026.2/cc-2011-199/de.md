@@ -4,18 +4,18 @@ sr: "817.026.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/199"
 title: "Verordnung des BLV vom 30. März 2011 über die Einfuhr von Lebensmitteln mit Ursprung oder Herkunft Japan"
 lang: "de"
-version: "2011-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20110602/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20110602-de-pdf-a.pdf"
+version: "2011-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20110716/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20110716-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung des BAG
-über die Einfuhr von Lebensmitteln mit Ursprung
-oder Herkunft Japan
+über die Einfuhr von Lebensmitteln
+mit Ursprung oder Herkunft Japan
 
 817.026.2
 
-vom 30. März 2011 (Stand am 2. Juni 2011)
+vom 30. März 2011 (Stand am 16. Juli 2011)
 
 Das Bundesamt für Gesundheit (BAG),
 gestützt auf Artikel 68 Absatz 1 der Lebensmittel- und
@@ -63,12 +63,12 @@ Eingefügt durch Ziff. I der V des BAG vom 13. April 2011, in Kraft seit 14. Apr
 4
 Verordnung (EU) Nr. 297/2011 der Kommission vom 25. März 2011 zum Erlass von
 Sondervorschriften für die Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder
-Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima, ABl. L 80
-vom 26.3.2011, S. 5; zuletzt geändert durch Verordnung (EU) Nr. 506/2011, ABl. L 136
-vom 24.5.2011, S. 52.
+Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima, ABl. L 80 vom
+26.3.2011, S. 5; zuletzt geändert durch Verordnung (EU) Nr. 657/2011, ABl. L 180 vom
+8.7.2011, S. 39.
 5
-Fassung gemäss Ziff. I der V des BAG vom 1. Juni 2011, in Kraft seit 2. Juni 2011
-(AS 2011 2359).
+Fassung gemäss Ziff. I der V des BAG vom 15. Juli 2011, in Kraft seit 16. Juli 2011
+(AS 2011 3519).
 
 1
 
@@ -101,8 +101,9 @@ Art. 38
 Analysebericht
 
 Stammt das Lebensmittel aus den Präfekturen Fukushima, Gunma, Ibaraki, Tochigi,
-Miyagi, Yamagata, Niigata, Nagano, Yamanashi, Saitama, Tokio, Chiba oder Kanagawa, einschliesslich der Küstengewässer dieser Präfekturen, so ist der Erklärung
-ein Analysebericht über die Radionukliden Iod-131, Caesium-134 und Caesium-137
+Miyagi, Nagano, Yamanashi, Saitama, Tokio, Chiba, Kanagawa oder Shizuoka,
+einschliesslich der Küstengewässer dieser Präfekturen, so ist der Erklärung ein
+Analysebericht über die Radionukliden Iod-131, Caesium-134 und Caesium-137
 beizufügen.
 Art. 4
 
@@ -132,8 +133,8 @@ angemeldet werden.
 Siehe Fussnote zu Art. 1a.
 Fassung gemäss Ziff. I der V des BAG vom 13. April 2011, in Kraft seit 14. April 2011
 (AS 2011 1569).
-Fassung gemäss Ziff. I der V des BAG vom 1. Juni 2011, in Kraft seit 2. Juni 2011
-(AS 2011 2359).
+Fassung gemäss Ziff. I der V des BAG vom 15. Juli 2011, in Kraft seit 16. Juli 2011
+(AS 2011 3519).
 Fassung gemäss Ziff. I der V des BAG vom 13. April 2011, in Kraft seit 14. April 2011
 (AS 2011 1569).
 http://www.ezv.admin.ch/kontakt/01972/index.html?lang=de

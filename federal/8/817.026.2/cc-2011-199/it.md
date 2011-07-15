@@ -4,8 +4,8 @@ sr: "817.026.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/199"
 title: "Ordinanza dell'USAV del 30 marzo 2011 sull'importazione di derrate alimentari originarie o provenienti dal Giappone"
 lang: "it"
-version: "2011-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20110602/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20110602-it-pdf-a.pdf"
+version: "2011-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20110716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20110716-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ o provenienti dal Giappone
 
 817.026.2
 
-del 30 marzo 2011 (Stato 2 giugno 2011)
+del 30 marzo 2011 (Stato 16 luglio 2011)
 
 L’Ufficio federale della sanità pubblica (UFSP),
 visto l’articolo 68 capoverso 1 dell’ordinanza del 23 novembre 20051 sulle derrate
@@ -68,13 +68,12 @@ Introdotto dal n. I dell'O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2
 (RU 2011 1569).
 4
 Regolamento di esecuzione (UE) n. 297/2011 della Commissione del 25 mar. 2011 che
-impone condizioni speciali per l’importazione di alimenti per animali e prodotti
-alimentari originari del Giappone o da esso provenienti, a seguito dell’incidente alla
-centrale nucleare di Fukushima, GU L 80, del 26.3.2011, pag. 5; modificato in ultimo dal
-regolamento (UE) n. 506/2011, GU L 136, del 24.5.2011, pag. 52.
+impone condizioni speciali per l’importazione di alimenti per animali e prodotti alimentari originari del Giappone o da esso provenienti, a seguito dell’incidente alla centrale
+nucleare di Fukushima, GU L 80, del 26.3.2011, pag. 5; modificato in ultimo dal
+regolamento (UE) n. 657/2011, GU L 180, dell’8.7.2011, pag. 39.
 5
-Nuovo testo giusta il n. I dell'O dell’UFSP del 1° giu. 2011, in vigore dal 2 giu. 2011
-(RU 2011 2359).
+Nuovo testo giusta il n. I dell'O dell’UFSP del 15 lug. 2011, in vigore dal 16 lug. 2011
+(RU 2011 3519).
 6
 Vedi nota all’art. 1a.
 
@@ -98,10 +97,9 @@ Art. 38
 Rapporto d’analisi
 
 Se la derrata alimentare proviene dalle prefetture di Fukushima, Gunma, Ibaraki,
-Tochigi, Miyagi, Yamagata, Niigata, Nagano, Yamanashi, Saitama, Tokyo, Chiba o
-Kanagawa, incluse le acque costiere di queste prefetture, alla dichiarazione deve
-essere allegato un rapporto d’analisi sul tenore dei radionuclidi iodio 131, cesio 134
-e cesio 137.
+Tochigi, Miyagi, Nagano, Yamanashi, Saitama, Tokyo, Chiba, Kanagawa o Shizuoka, incluse le acque costiere di queste prefetture, alla dichiarazione deve essere
+allegato un rapporto d’analisi sul tenore dei radionuclidi iodio 131, cesio 134 e
+cesio 137.
 Art. 4
 
 Codificazione della partita
@@ -142,8 +140,8 @@ dalle prefetture e dalle acque costiere di cui all’articolo 3,
 
 Nuovo testo giusta il n. I dell'O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
 (RU 2011 1569).
-Nuovo testo giusta il n. I dell'O dell’UFSP del 1° giu. 2011, in vigore dal 2 giu. 2011
-(RU 2011 2359).
+Nuovo testo giusta il n. I dell'O dell’UFSP del 15 lug. 2011, in vigore dal 16 lug. 2011
+(RU 2011 3519).
 Nuovo testo giusta il n. I dell'O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
 (RU 2011 1569).
 http://www.ezv.admin.ch/kontakt/01972/index.html?lang=it
