@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocole du 15 novembre 2000 contre le trafic illicite de migrants par terre, air et mer, additionnel à la Convention des Nations Unies contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2009-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20090709/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20090709-fr-pdf-a.pdf"
+version: "2011-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20110718/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20110718-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification déposé par la Suisse le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 9 juillet 2009)
+(Etat le 18 juillet 2011)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -109,7 +109,7 @@ pas satisfaites;
 
 RS 0.311.54
 
-Criminalité transnationale organisée. Trafic illicite de migrants - Prot. add.
+Trafic illicite de migrants par terre, air et mer. Prot.
 
 0.311.541
 
@@ -232,7 +232,7 @@ assistance dans la mesure du possible compte tenu des moyens dont ils disposent.
 
 4
 
-Criminalité transnationale organisée. Trafic illicite de migrants - Prot. add.
+Trafic illicite de migrants par terre, air et mer. Prot.
 
 0.311.541
 
@@ -361,7 +361,7 @@ l’authenticité et les caractéristiques des documents de voyage délivrés pa
 Etat partie, ainsi que le vol de documents de voyage ou d’identité vierges ou
 l’usage impropre qui en est fait;
 
-Criminalité transnationale organisée. Trafic illicite de migrants - Prot. add.
+Trafic illicite de migrants par terre, air et mer. Prot.
 
 0.311.541
 
@@ -477,7 +477,7 @@ e)
 
 le traitement humain des migrants et la protection des droits qui leur sont reconnus dans le présent Protocole.
 
-Criminalité transnationale organisée. Trafic illicite de migrants - Prot. add.
+Trafic illicite de migrants par terre, air et mer. Prot.
 
 0.311.541
 
@@ -580,7 +580,7 @@ présent Protocole.
 
 RS 0.191.02
 
-Criminalité transnationale organisée. Trafic illicite de migrants - Prot. add.
+Trafic illicite de migrants par terre, air et mer. Prot.
 
 0.311.541
 
@@ -685,7 +685,7 @@ Protocole, un Etat partie au Protocole peut proposer un amendement et en dépose
 texte auprès du Secrétaire général de l’Organisation des Nations Unies. Ce dernier
 12
 
-Criminalité transnationale organisée. Trafic illicite de migrants - Prot. add.
+Trafic illicite de migrants par terre, air et mer. Prot.
 
 0.311.541
 
@@ -742,11 +742,11 @@ gouvernements respectifs, ont signé le présent Protocole.
 
 14
 
-Criminalité transnationale organisée. Trafic illicite de migrants - Prot. add.
-
 0.311.541
 
-Champ d’application le 9 juillet 20097
+Trafic illicite de migrants par terre, air et mer. Prot.
+
+Champ d’application le 18 juillet 20117
 Etats parties
 
 Ratification
@@ -758,6 +758,7 @@ Afrique du Sud*
 Albanie
 Algérie*
 Allemagne
+Antigua-et-Barbuda
 Arabie Saoudite*
 Argentine
 Arménie
@@ -781,21 +782,22 @@ Canada
 Cap-Vert
 Chili
 Chypre
-Communauté européenne
-(CE/UE/CEE)*
 Congo (Kinshasa)
 Costa Rica
 Croatie
-Danemarka
+Danemark a
 Djibouti
 Egypte
 El Salvador*
 Equateur*
+Espagne
+Estonie
 
 20 février
 21 août
 9 mars
 14 juin
+17 février
 20 juillet
 19 novembre
 1er juillet
@@ -819,11 +821,26 @@ Equateur*
 15 juillet
 29 novembre
 6 août
+28 octobre
+7 août
+24 janvier
+8 décembre
+20 avril
+1er mars
+18 mars
+17 septembre
+1er mars
+12 mai
+
+7
+
+Entrée en vigueur
 
 2004
 2002
 2004
 2006
+2010 A
 2007
 2002
 2003
@@ -847,11 +864,22 @@ Equateur*
 2004
 2004
 2003
+2005 A
+2003
+2003
+2006
+2005 A
+2005 A
+2004
+2002
+2002
+2004
 
 21 mars
 28 janvier
 8 avril
 14 juillet
+19 mars
 19 août
 28 janvier
 28 janvier
@@ -875,11 +903,22 @@ Equateur*
 14 août
 29 décembre
 28 janvier
+27 novembre
+28 janvier
+28 janvier
+7 janvier
+20 mai
+31 mars
+17 avril
+28 janvier
+28 janvier
+11 juin
 
 2004
 2004
 2004
 2006
+2010
 2007
 2004
 2004
@@ -903,38 +942,6 @@ Equateur*
 2004
 2004
 2004
-
-6 septembre
-28 octobre
-7 août
-24 janvier
-8 décembre
-20 avril
-1er mars
-18 mars
-17 septembre
-
-2006
-2005 A
-2003
-2003
-2006
-2005 A
-2005 A
-2004
-2002
-
-6 octobre
-27 novembre
-28 janvier
-28 janvier
-7 janvier
-20 mai
-31 mars
-17 avril
-28 janvier
-
-2006
 2005
 2004
 2004
@@ -943,11 +950,10 @@ Equateur*
 2005
 2004
 2004
+2004
+2004
 
-7
-
-Entrée en vigueur
-
+RO 2006 5913, 2008 619 4059, 2009 3867 et RO 2011 3575.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -964,19 +970,21 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Espagne
-Estonie
 Etats-Unis*
 Finlande
 France
 Gambie
 Géorgie
+Grèce*
 Grenade
 Guatemala
 Guinée
 Guyana
+Haïti
 Honduras
 Hongrie
+Inde
+Indonésie*
 Iraq
 Italie
 Jamaïque
@@ -1006,19 +1014,21 @@ Monaco
 Mongolie
 Monténégro
 
-1er mars
-12 mai
 3 novembre
 7 septembre
 29 octobre
 5 mai
 5 septembre
+11 janvier
 21 mai
 1er avril
 8 juin
 16 avril
+19 avril
 18 novembre
 22 décembre
+5 mai
+28 septembre
 9 février
 2 août
 29 septembre
@@ -1052,19 +1062,21 @@ Monténégro
 
 Entrée en vigueur
 
-2002
-2004
 2005
 2006
 2002
 2003
 2006
+2011
 2004 A
 2004 A
 2005 A
 2008 A
+2011
 2008 A
 2006
+2011
+2009
 2009 A
 2006
 2003
@@ -1094,19 +1106,21 @@ Entrée en vigueur
 2008 A
 2006 S
 
-28 janvier
-11 juin
 3 décembre
 7 octobre
 28 janvier
 28 janvier
 5 octobre
+10 février
 20 juin
 1er mai
 8 juillet
 16 mai
+19 mai
 18 décembre
 21 janvier
+4 juin
+28 octobre
 11 mars
 1er septembre
 28 janvier
@@ -1136,19 +1150,21 @@ Entrée en vigueur
 27 juillet
 3 juin
 
-2004
-2004
 2005
 2006
 2004
 2004
 2006
+2011
 2004
 2004
 2005
 2008
+2011
 2008
 2007
+2011
+2009
 2009
 2006
 2004
@@ -1178,7 +1194,9 @@ Entrée en vigueur
 2008
 2006
 
-Criminalité transnationale organisée. Trafic illicite de migrants - Prot. add.
+0.311.541
+
+Trafic illicite de migrants par terre, air et mer. Prot.
 
 Etats parties
 
@@ -1187,6 +1205,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
 Mozambique
 Myanmar*
 Namibie
@@ -1194,12 +1214,14 @@ Nicaragua
 Niger
 Nigéria
 Norvège
-Nouvelle-Zélandeb
+Nouvelle-Zélande b
 Oman
 Panama
 Paraguay
 Pays-Bas c
 Aruba
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pérou
 Philippines
 Pologne
@@ -1211,6 +1233,8 @@ Royaume-Uni
 Russie
 Rwanda
 Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Vincent-et-les Grenadines
 Sao Tomé-et-Principe
 Sénégal
 Serbie
@@ -1223,11 +1247,9 @@ Suriname
 Syrie*
 Tadjikistan
 Tanzanie
+Timor-Leste
+Togo
 Trinité-et-Tobago
-Tunisie*
-Turkménistan
-Turquie
-Ukraine
 
 20 septembre
 30 mars
@@ -1242,38 +1264,6 @@ Ukraine
 23 septembre
 27 juillet
 18 janvier
-23 janvier
-28 mai
-26 septembre
-10 mai
-6 octobre
-10 décembre
-4 décembre
-9 février
-26 mai
-4 octobre
-21 mai
-12 avril
-27 octobre
-6 septembre
-22 juin
-21 septembre
-21 mai
-6 septembre
-27 octobre
-25 mai
-8 avril
-8 juillet
-24 mai
-6 novembre
-14 juillet
-28 mars
-25 mars
-21 mai
-
-0.311.541
-
-Entrée en vigueur
 
 2006
 2004 A
@@ -1288,34 +1278,6 @@ Entrée en vigueur
 2008 A
 2005
 2007
-2002
-2002
-2003
-2004
-2006 A
-2007
-2002
-2006
-2004
-2006
-2004 A
-2006 A
-2003
-2001
-2004
-2004
-2004
-2006
-2006
-2007 A
-2009
-2002 A
-2006
-2007
-2003
-2005 A
-2003
-2004
 
 20 octobre
 29 avril
@@ -1330,34 +1292,6 @@ Entrée en vigueur
 23 octobre
 26 août
 18 janvier
-28 janvier
-28 janvier
-28 janvier
-9 juin
-5 novembre
-9 janvier
-28 janvier
-11 mars
-25 juin
-3 novembre
-20 juin
-12 mai
-28 janvier
-28 janvier
-22 juillet
-21 octobre
-20 juin
-6 octobre
-26 novembre
-24 juin
-8 mai
-28 janvier
-23 juin
-6 décembre
-28 janvier
-27 avril
-28 janvier
-20 juin
 
 2006
 2004
@@ -1372,6 +1306,98 @@ Entrée en vigueur
 2008
 2005
 2007
+
+10 octobre
+23 janvier
+28 mai
+26 septembre
+10 mai
+6 octobre
+10 décembre
+4 décembre
+9 février
+26 mai
+4 octobre
+21 mai
+20 juillet
+29 octobre
+12 avril
+27 octobre
+6 septembre
+22 juin
+21 septembre
+21 mai
+6 septembre
+27 octobre
+25 mai
+8 avril
+8 juillet
+24 mai
+9 novembre
+28 septembre
+6 novembre
+
+2010
+2002
+2002
+2003
+2004
+2006 A
+2007
+2002
+2006
+2004
+2006
+2004 A
+2010
+2010
+2006 A
+2003
+2001
+2004
+2004
+2004
+2006
+2006
+2007 A
+2009
+2002 A
+2006
+2009 A
+2010
+2007
+
+10 octobre
+28 janvier
+28 janvier
+28 janvier
+9 juin
+5 novembre
+9 janvier
+28 janvier
+11 mars
+25 juin
+3 novembre
+20 juin
+19 août
+28 novembre
+12 mai
+28 janvier
+28 janvier
+22 juillet
+21 octobre
+20 juin
+6 octobre
+26 novembre
+24 juin
+8 mai
+28 janvier
+23 juin
+9 décembre
+28 octobre
+6 décembre
+
+2010
 2004
 2004
 2004
@@ -1383,6 +1409,8 @@ Entrée en vigueur
 2004
 2006
 2004
+2010
+2010
 2006
 2004
 2004
@@ -1395,11 +1423,9 @@ Entrée en vigueur
 2009
 2004
 2006
+2009
+2010
 2007
-2004
-2005
-2004
-2004
 
 17
 
@@ -1414,10 +1440,20 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Tunisie*
+Turkménistan
+Turquie
+Ukraine
+Union européenne*
 Uruguay
 Venezuela*
 Zambie
 
+14 juillet
+28 mars
+25 mars
+21 mai
+6 septembre
 4 mars
 19 avril
 24 avril
@@ -1430,10 +1466,20 @@ c
 
 Entrée en vigueur
 
+2003
+2005 A
+2003
+2004
+2006
 2005
 2005
 2005 A
 
+28 janvier
+27 avril
+28 janvier
+20 juin
+6 octobre
 3 avril
 19 mai
 24 mai
@@ -1443,7 +1489,7 @@ Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 des Nations Unies : http://untreaty.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
-Le protocole ne s’applique pas aux îles Féroé et au Groënland.
+Le protocole ne s’applique pas aux îles Féroé et au Groenland.
 Le protocole ne s’applique pas à Tokélaou.
 Pour le Royaume en Europe.
 
@@ -1458,6 +1504,11 @@ comme autorité aux fins du par. 6 de l’art. 8 du présent Protocole.
 
 18
 
+2004
+2005
+2004
+2004
+2006
 2005
 2005
 2005

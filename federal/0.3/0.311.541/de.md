@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Zusatzprotokoll vom 15. November 2000 gegen die Schleusung von Migranten auf dem Land-, See- und Luftweg zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2009-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20090709/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20090709-de-pdf-a.pdf"
+version: "2011-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20110718/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20110718-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20063
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 9. Juli 2009)
+(Stand am 18. Juli 2011)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -43,9 +43,6 @@ weiterhin mit der Frage der Migration und der Entwicklung zu befassen,
 den vollen Schutz ihrer Rechte zu gewähren,
 unter Berücksichtigung dessen, dass es trotz der in anderen internationalen Foren
 geleisteten Arbeit keine umfassende Übereinkunft gibt, die alle Aspekte der Schleusung von Migranten und andere damit zusammenhängende Fragen einbezieht,
-besorgt über die erhebliche Zunahme der Tätigkeit organisierter krimineller Gruppen bei der Schleusung von Migranten und anderer damit zusammenhängender, in
-diesem Protokoll genannter krimineller Tätigkeiten, die den betroffenen Staaten
-grossen Schaden verursachen,
 
 AS 2006 5899; BBl 2005 6693
 1
@@ -62,6 +59,9 @@ Art. 1 Abs. 1 Bst. c des BB vom 23. Juni 2006 (AS 2006 5859)
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+besorgt über die erhebliche Zunahme der Tätigkeit organisierter krimineller Gruppen bei der Schleusung von Migranten und anderer damit zusammenhängender, in
+diesem Protokoll genannter krimineller Tätigkeiten, die den betroffenen Staaten
+grossen Schaden verursachen,
 sowie besorgt darüber, dass die Schleusung von Migranten das Leben oder die
 Sicherheit der betroffenen Migranten gefährden kann,
 im Hinblick auf die Resolution 53/111 der Generalversammlung vom 9. Dezember
@@ -100,8 +100,7 @@ zu fördern und dabei gleichzeitig die Rechte der geschleusten Migranten zu sch�
 Für Österreich und die Schweiz: rechtswidrigen
 SR 0.311.54
 
-Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
-auf dem Land-, See- und Luftweg - Zusatzprotokoll
+Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
 
 Art. 3
 
@@ -225,8 +224,7 @@ Straftat darstellen.
 
 4
 
-Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
-auf dem Land-, See- und Luftweg - Zusatzprotokoll
+Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
 
 0.311.541
 
@@ -275,7 +273,9 @@ eine Genehmigung nach Absatz 2.
 (5) Ein Flaggenstaat kann in Übereinstimmung mit Artikel 7 seine Genehmigung
 von Bedingungen abhängig machen, die von ihm und dem ersuchenden Staat zu
 vereinbaren sind, einschliesslich Bedingungen im Zusammenhang mit der Verantwortlichkeit und dem Umfang der zu treffenden wirksamen Massnahmen. Ein Vertragsstaat trifft ohne ausdrückliche Genehmigung durch den Flaggenstaat keine
-zusätzlichen Massnahmen ausser solchen, die erforderlich sind, um eine unmittel5
+zusätzlichen Massnahmen ausser solchen, die erforderlich sind, um eine unmittel-
+
+5
 
 0.311.541
 
@@ -335,8 +335,7 @@ b)
 die Befugnis des Flaggenstaats, die Hoheitsgewalt und Kontrolle in verwaltungsmässigen, technischen und sozialen Angelegenheiten in Bezug auf das
 Schiff auszuüben.
 
-Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
-auf dem Land-, See- und Luftweg - Zusatzprotokoll
+Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
 
 0.311.541
 
@@ -436,8 +435,7 @@ b)
 um die Unversehrtheit und Sicherheit der Reise- oder Identitätsdokumente
 zu gewährleisten, die von dem Vertragsstaat oder in seinem Namen ausgestellt wurden, und ihre rechtswidrige Herstellung, Ausstellung und Verwendung zu verhindern.
 
-Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
-auf dem Land-, See- und Luftweg - Zusatzprotokoll
+Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
 
 Art. 13
 
@@ -543,8 +541,7 @@ Verkehr mit diesen zu unterrichten.
 
 SR 0.191.02
 
-Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
-auf dem Land-, See- und Luftweg - Zusatzprotokoll
+Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
 
 Art. 17
 
@@ -592,6 +589,7 @@ genannten Handlungen wurden, unberührt.
 (8) Dieser Artikel berührt nicht die Verpflichtungen aus anderen anwendbaren
 zwei- oder mehrseitigen Verträgen oder anderen anwendbaren operativen Übereinkünften, welche die Rückführung von Personen ganz oder teilweise regeln, die
 Gegenstand der in Artikel 6 genannten Handlungen wurden.
+
 11
 
 0.311.541
@@ -644,8 +642,7 @@ SR 0.142.30
 SR 0.142.301
 SR 0.193.501
 
-Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
-auf dem Land-, See- und Luftweg - Zusatzprotokoll
+Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
 
 0.311.541
 
@@ -659,9 +656,7 @@ Angelegenheiten. Die Organisation teilt dem Verwahrer11 auch jede massgebliche
 (4) Dieses Protokoll steht jedem Staat und jeder Organisation der regionalen Wirtschaftsintegration, von der mindestens ein Mitgliedstaat Vertragspartei dieses Protokolls ist, zum Beitritt offen. Die Beitrittsurkunden werden beim Generalsekretär
 der Vereinten Nationen hinterlegt. Bei ihrem Beitritt erklärt eine Organisation der
 regionalen Wirtschaftsintegration den Umfang ihrer Zuständigkeiten in Bezug auf
-die durch dieses Protokoll erfassten Angelegenheiten. Die Organisation teilt dem
-Verwahrer auch jede massgebliche Änderung des Umfangs ihrer Zuständigkeiten
-mit.
+die durch dieses Protokoll erfassten Angelegenheiten. Die Organisation teilt dem Verwahrer auch jede massgebliche Änderung des Umfangs ihrer Zuständigkeiten mit.
 Art. 22
 
 Inkrafttreten
@@ -680,6 +675,7 @@ Art. 23
 
 (1) Nach Ablauf von fünf Jahren nach Inkrafttreten dieses Protokolls kann ein
 Vertragsstaat des Protokolls eine Änderung vorschlagen und sie beim Generalsekretär der Vereinten Nationen einreichen; dieser leitet die vorgeschlagene Änderung den Vertragsstaaten und der Konferenz der Vertragsparteien des Übereinkommens zu, damit diese den Vorschlag prüfen und darüber beschliessen können. Die
+Vertragsstaaten dieses Protokolls, die in der Konferenz der Vertragsparteien zusammentreten, bemühen sich nach Kräften um eine Einigung durch Konsens über
 11
 
 Für Österreich (durchgehend): Depositär
@@ -690,7 +686,6 @@ Für Österreich (durchgehend): Depositär
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Vertragsstaaten dieses Protokolls, die in der Konferenz der Vertragsparteien zusammentreten, bemühen sich nach Kräften um eine Einigung durch Konsens über
 jede Änderung. Sind alle Bemühungen um einen Konsens erschöpft und wird keine
 Einigung erzielt, so ist als letztes Mittel eine Zweidrittelmehrheit der auf der Sitzung
 der Konferenz der Vertragsparteien anwesenden und abstimmenden Vertragsstaaten
@@ -726,18 +721,18 @@ wird beim Generalsekretär der Vereinten Nationen hinterlegt.
 Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
 befugten Bevollmächtigten dieses Protokoll unterschrieben.
 (Es folgen die Unterschriften)
+
 12
 
 14
 
 Für Österreich: Das Original
 
-Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
-auf dem Land-, See- und Luftweg - Zusatzprotokoll
+Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
 
 0.311.541
 
-Geltungsbereich am 9. Juli 200913
+Geltungsbereich am 18. Juli 201113
 Vertragsstaaten
 
 Ratifikation
@@ -749,6 +744,7 @@ Inkrafttreten
 Ägypten
 Albanien
 Algerien*
+Antigua und Barbuda
 Argentinien
 Armenien
 Aserbaidschan*
@@ -773,13 +769,13 @@ Dschibuti
 Ecuador*
 El Salvador*
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union*
 Finnland
 Frankreich
 Gambia
 Georgien
 Grenada
+Griechenland*
 Guatemala
 Guinea
 Guyana
@@ -790,6 +786,8 @@ Guyana
 2002
 9. März
 2004
+17. Februar
+2010 B
 19. November 2002
 1. Juli
 2003
@@ -830,6 +828,23 @@ Guyana
 2004
 12. Mai
 2004
+6. September 2006
+7. September 2006
+29. Oktober
+2002
+5. Mai
+2003
+5. September 2006
+21. Mai
+2004 B
+11. Januar
+2011
+1. April
+2004 B
+8. Juni
+2005 B
+16. April
+2008 B
 
 31. März
 2005
@@ -837,6 +852,8 @@ Guyana
 2004
 8. April
 2004
+19. März
+2010
 28. Januar
 2004
 28. Januar
@@ -882,47 +899,32 @@ Guyana
 2004
 11. Juni
 2004
-
-6. September 2006
-7. September 2006
-29. Oktober
-2002
-5. Mai
-2003
-5. September 2006
-21. Mai
-2004 B
-1. April
-2004 B
-8. Juni
-2005 B
-16. April
-2008 B
-
 6. Oktober
+2006
 7. Oktober
+2006
 28. Januar
+2004
 28. Januar
+2004
 5. Oktober
+2006
 20. Juni
+2004
+10. Februar
+2011
 1. Mai
+2004
 8. Juli
+2005
 16. Mai
+2008
 
 13
 
-2006
-2006
-2004
-2004
-2006
-2004
-2004
-2005
-2008
-
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2006 5914, 2008 619 4059, 2009 3867 und 2011 3575.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 15
 
@@ -938,7 +940,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Haiti
 Honduras
+Indien
+Indonesien*
 Irak
 Italien
 Jamaika
@@ -978,10 +983,13 @@ Myanmar*
 Namibia
 Neuseelandb
 Nicaragua
-Niederlandec
-Aruba
 
+19. April
+2011
 18. November 2008 B
+5. Mai
+2011
+28. September 2009
 9. Februar
 2009 B
 2. August
@@ -1048,12 +1056,14 @@ Aruba
 2002
 15. Februar
 2006 B
-27. Juli
-2005
-18. Januar
-2007
 
+19. Mai
+2011
 18. Dezember 2008
+4. Juni
+2011
+28. Oktober
+2009
 11. März
 2009
 1. September 2006
@@ -1129,17 +1139,10 @@ Aruba
 2004
 17. März
 2006
-26. August
-2005
-18. Januar
-2007
 
 16
 
-Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
-auf dem Land-, See- und Luftweg - Zusatzprotokoll
-
-0.311.541
+Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
 
 Vertragsstaaten
 
@@ -1147,8 +1150,10 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Inkrafttreten
-
+Niederlandec
+Aruba
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Niger
 Nigeria
 Norwegen
@@ -1164,10 +1169,11 @@ Ruanda
 Rumänien
 Russland
 Sambia
+San Marino
 São Tomé und Príncipe
 Saudi-Arabien*
 Schweden
-Schweiz
+Schweiz*
 Senegal
 Serbien
 Seychellen
@@ -1175,22 +1181,31 @@ Slowakei
 Slowenien
 Spanien
 St. Kitts und Nevis
+St. Vincent und die Grenadinen
 Südafrika*
 Suriname
 Syrien*
 Tadschikistan
 Tansania
+Timor-Leste
+Togo
 Trinidad und Tobago
 Tunesien*
 Türkei
 Turkmenistan
-Ukraine
-Ungarn
-Uruguay
-Venezuela*
-Vereinigte Staaten*
-Vereinigtes Königreich
 
+27. Juli
+18. Januar
+
+0.311.541
+
+Inkrafttreten
+
+2005
+2007
+
+10. Oktober
+2010
 18. März
 2009 B
 27. September 2001
@@ -1215,6 +1230,8 @@ Vereinigtes Königreich
 2004
 24. April
 2005 B
+20. Juli
+2010
 12. April
 2006 B
 20. Juli
@@ -1234,6 +1251,8 @@ Vereinigtes Königreich
 2002
 21. Mai
 2004 B
+29. Oktober
+2010
 20. Februar
 2004
 25. Mai
@@ -1244,6 +1263,8 @@ Vereinigtes Königreich
 2002 B
 24. Mai
 2006
+9. November 2009 B
+28. September 2010
 6. November 2007
 14. Juli
 2003
@@ -1251,17 +1272,15 @@ Vereinigtes Königreich
 2003
 28. März
 2005 B
-21. Mai
-2004
-22. Dezember 2006
-4. März
-2005
-19. April
-2005
-3. November 2005
-9. Februar
-2006
 
+26. August
+18. Januar
+
+2005
+2007
+
+10. Oktober
+2010
 17. April
 2009
 28. Januar
@@ -1289,6 +1308,8 @@ Vereinigtes Königreich
 2004
 24. Mai
 2005
+19. August
+2010
 12. Mai
 2006
 19. August
@@ -1310,6 +1331,7 @@ Vereinigtes Königreich
 2004
 20. Juni
 2004
+28. November 2010
 21. März
 2004
 24. Juni
@@ -1320,6 +1342,9 @@ Vereinigtes Königreich
 2004
 23. Juni
 2006
+9. Dezember 2009
+28. Oktober
+2010
 6. Dezember 2007
 28. Januar
 2004
@@ -1327,17 +1352,6 @@ Vereinigtes Königreich
 2004
 27. April
 2005
-20. Juni
-2004
-21. Januar
-2007
-3. April
-2005
-19. Mai
-2005
-3. Dezember 2005
-11. März
-2006
 
 17
 
@@ -1351,11 +1365,46 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Ukraine
+Ungarn
+Uruguay
+Venezuela*
+Vereinigte Staaten*
+Vereinigtes Königreich
 Zentralafrikanische Republik
 Zypern
 
+21. Mai
+2004
+22. Dezember 2006
+4. März
+2005
+19. April
+2005
+3. November 2005
+9. Februar
+2006
 6. Oktober
+2006 B
 6. August
+2003
+
+20. Juni
+2004
+21. Januar
+2007
+3. April
+2005
+19. Mai
+2005
+3. Dezember 2005
+11. März
+2006
+5. November 2006
+28. Januar
+2004
 
 *
 
@@ -1363,18 +1412,11 @@ a
 b
 c
 
-2006 B
-2003
-
-5. November 2006
-28. Januar
-2004
-
-Vorbehalte und Erklärungen
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Protokoll findet keine Anwendung auf die Färöer und Grönland.
 Das Protokoll gilt nicht für Tokelau.
 Für das Königreich in Europa.
@@ -1389,5 +1431,3 @@ Tel. +41 61 270 91 20
 gemäss Artikel 8 Absatz 6 als Behörde bestimmt.
 
 18
-
-Inkrafttreten
