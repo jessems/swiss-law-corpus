@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la Criminalità organizzata transnazionale per combattere il traffico di migranti via terra, via mare e via aria"
 lang: "it"
-version: "2009-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20090709/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20090709-it-pdf-a.pdf"
+version: "2011-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20110718/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20110718-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 23 giugno 20062
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 9 luglio 2009)
+(Stato 18 luglio 2011)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -115,8 +115,7 @@ o rilasciare il documento di viaggio o di identità per conto dello Stato, o
 
 RS 0.311.54
 
-Criminalità organizzata transnazionale. Traffico di migranti.
-Prot. add.
+Traffico di migranti via terra, via mare e via aria. Prot. add.
 
 0.311.541
 
@@ -177,6 +176,7 @@ b)
 alla partecipazione, in qualità di complice, ad un reato determinato ai sensi
 del paragrafo 1 letttere a), b) comma i) o c) del presente articolo e, fatti salvi
 i concetti fondamentali del suo ordinamento giuridico, alla partecipazione, in
+
 3
 
 0.311.541
@@ -238,8 +238,7 @@ b)
 
 ispezionare la nave; e
 
-Criminalità organizzata transnazionale. Traffico di migranti.
-Prot. add.
+Traffico di migranti via terra, via mare e via aria. Prot. add.
 
 c)
 
@@ -293,14 +292,14 @@ d)
 assicura, in base a propri mezzi, che qualsiasi misura presa in relazione alla
 nave sia valida dal punto di vista ambientale.
 
+(2) Laddove le misure prese ai sensi dell’articolo 8 del presente Protocollo si rivelino infondate, la nave sarà risarcita di qualsiasi perdita o danno che può aver subìto,
+a condizione che non abbia commesso nessun atto che giustifichi le misure prese.
 5
 
 0.311.541
 
 Repressione di taluni reati
 
-(2) Laddove le misure prese ai sensi dell’articolo 8 del presente Protocollo si rivelino infondate, la nave sarà risarcita di qualsiasi perdita o danno che può aver subìto,
-a condizione che non abbia commesso nessun atto che giustifichi le misure prese.
 (3) Qualsiasi misura presa, adottata o applicata conformemente al presente capitolo
 tiene debitamente conto della necessità di non ostacolare o modificare:
 a)
@@ -360,14 +359,13 @@ e)
 le esperienze, le prassi e le misure di carattere legislativo per prevenire e
 contrastare le condotte di cui all’articolo 6 del presente Protocollo; e
 
-Criminalità organizzata transnazionale. Traffico di migranti.
-Prot. add.
-
 f)
 
-0.311.541
-
 le informazioni di carattere tecnologico e scientifico utili alle autorità di contrasto, in modo tale da rafforzare la reciproca capacità di prevenire e individuare le condotte di cui all’articolo 6 del presente Protocollo, nonché di condurre indagini e perseguire coloro che vi sono implicati.
+
+Traffico di migranti via terra, via mare e via aria. Prot. add.
+
+0.311.541
 
 (2) Uno Stato Parte che riceve informazioni assente ad ogni richiesta da parte dello
 Stato Parte che ha trasmesso le informazioni che pone restrizioni sul loro utilizzo.
@@ -408,17 +406,19 @@ assicurare l’integrità e la sicurezza dei documenti di viaggio o di identità
 rilasciati da o per conto dello Stato Parte e per impedire che siano creati,
 rilasciati e utilizzati illegalmente.
 
-7
-
-0.311.541
 Art. 13
-
-Repressione di taluni reati
 
 Legittimità e validità dei documenti
 
 Su richiesta di un altro Stato Parte, uno Stato Parte, in conformità con il proprio
 diritto interno, verifica, entro un lasso di tempo ragionevole, la legittimità e la validità dei documenti di viaggio o di identità rilasciati o che si presume siano stati
+
+7
+
+0.311.541
+
+Repressione di taluni reati
+
 rilasciati in suo nome e sospettati di essere stati utilizzati per le condotte di cui
 all’articolo 6 del presente Protocollo.
 Art. 14
@@ -470,15 +470,15 @@ Altre misure di prevenzione
 
 (1) Ogni Stato Parte prende le misure per assicurare di fornire o rafforzare i programmi di informazione per incrementare la sensibilità dell’opinione pubblica sul
 fatto che le condotte di cui all’articolo 6 del presente Protocollo sono un’attività
+criminale sovente perpetrata da gruppi criminali organizzati per trarne un profitto e
+che pone seri rischi per i migranti interessati.
+
 8
 
-Criminalità organizzata transnazionale. Traffico di migranti.
-Prot. add.
+Traffico di migranti via terra, via mare e via aria. Prot. add.
 
 0.311.541
 
-criminale sovente perpetrata da gruppi criminali organizzati per trarne un profitto e
-che pone seri rischi per i migranti interessati.
 (2) Conformemente all’articolo 31 della Convenzione, gli Stati Parte cooperano nel
 settore della pubblica informazione al fine di evitare che potenziali migranti diventino vittime di gruppi criminali organizzati.
 (3) Ogni Stato Parte promuove o rafforza, a seconda dei casi, programmi di sviluppo e la cooperazione al livello nazionale, regionale ed internazionale, prendendo in
@@ -514,26 +514,26 @@ Intese e accordi
 
 Gli Stati Parte prendono in considerazione la conclusione di accordi bilaterali o
 regionali o accordi o intese operativi al fine di:
-a)
 
 4
 
+a)
+
 istituire le misure più adeguate ed efficaci per prevenire e combattere le
 condotte di cui all’articolo 6 del presente Protocollo; o
+
+b)
+
+rafforzare tra loro le disposizioni del presente Protocollo.
 
 RS 0.191.02
 
 9
 
 0.311.541
+Art. 18
 
 Repressione di taluni reati
-
-b)
-
-rafforzare tra loro le disposizioni del presente Protocollo.
-
-Art. 18
 
 Ritorno dei migranti oggetto di traffico
 
@@ -569,14 +569,14 @@ Clausola di salvaguardia
 
 (1) Nessuna disposizione del presente Protocollo pregiudica diritti, obblighi e
 responsabilità degli Stati e individui ai sensi del diritto internazionale, compreso il
+diritto internazionale umanitario e il diritto internazionale dei diritti dell’uomo e, in
+
 10
 
-Criminalità organizzata transnazionale. Traffico di migranti.
-Prot. add.
+Traffico di migranti via terra, via mare e via aria. Prot. add.
 
 0.311.541
 
-diritto internazionale umanitario e il diritto internazionale dei diritti dell’uomo e, in
 particolare, laddove applicabile, la Convenzione del 19515 e il Protocollo del 19676
 relativi allo Status di Rifugiati e il principio di non allontanamento.
 (2) Le misure di cui al presente Protocollo sono interpretate ed applicate in modo
@@ -614,7 +614,9 @@ d’integrazione economica a condizione che almeno uno Stato membro di una tale
 organizzazione abbia firmato il presente Protocollo, ai sensi del paragrafo 1 del presente articolo.
 (3) Il presente Protocollo è soggetto a ratifica, accettazione o approvazione. Gli
 strumenti di ratifica, accettazione o approvazione sono depositati presso il Segretario
-Generale delle Nazioni Unite. Una organizzazione regionale d’integrazione econo5
+Generale delle Nazioni Unite. Una organizzazione regionale d’integrazione economica può depositare il proprio strumento di ratifica, accettazione o approvazione se
+almeno uno dei suoi Stati membri ha fatto altrettanto. In questo strumento di ratifica,
+5
 6
 7
 
@@ -628,8 +630,6 @@ RS 0.193.501
 
 Repressione di taluni reati
 
-mica può depositare il proprio strumento di ratifica, accettazione o approvazione se
-almeno uno dei suoi Stati membri ha fatto altrettanto. In questo strumento di ratifica,
 accettazione o approvazione, detta organizzazione dichiara la portata della propria
 competenza in relazione alle questioni disciplinate dal presente Protocollo. Detta
 organizzazione informa anche il depositario in relazione a qualsiasi modifica pertinente della portata della sua competenza.
@@ -666,16 +666,15 @@ loro voto.
 (2) Le organizzazioni regionali d’integrazione economica, in relazione a questioni
 di loro competenza, esercitano il proprio diritto di voto ai sensi del presente articolo
 con un numero di voti pari al numero dei loro Stati membri che sono Parte del
+presente Protocollo. Tali organizzazioni non esercitano il loro diritto di voto se i loro
+Stati membri esercitano il proprio e viceversa.
 
 12
 
-Criminalità organizzata transnazionale. Traffico di migranti.
-Prot. add.
+Traffico di migranti via terra, via mare e via aria. Prot. add.
 
 0.311.541
 
-presente Protocollo. Tali organizzazioni non esercitano il loro diritto di voto se i loro
-Stati membri esercitano il proprio e viceversa.
 (3) Un emendamento adottato ai sensi del paragrafo 1 del presente articolo è sottoposto a ratifica, accettazione o ad approvazione da parte degli Stati Parte.
 (4) Un emendamento adottato ai sensi del paragrafo 1 del presente articolo entra in
 vigore in relazione ad uno Stato Parte novanta giorni dopo la data del deposito
@@ -710,7 +709,7 @@ rispettivi Governi, hanno sottoscritto il presente Protocollo.
 
 Repressione di taluni reati
 
-Campo d’applicazione il 9 luglio 20098
+Campo d’applicazione il 18 luglio 20118
 Stati partecipanti
 
 Ratifica
@@ -719,13 +718,14 @@ Successione (S)
 
 Albania
 Algeria*
+Antigua e Barbuda
 Arabia Saudita*
 Argentina
 Armenia
 Australia
 Austria
 Azerbaigian*
-Bahama*
+Bahamas*
 Bahrein*
 Belarus
 Belgio*
@@ -742,8 +742,6 @@ Canada
 Capo Verde
 Cile
 Cipro
-Comunità europea
-(CE/UE/CEE)*
 Congo (Kinshasa)
 Costa Rica
 Croazia
@@ -753,9 +751,13 @@ Ecuador*
 Egitto
 El Salvador*
 Estonia
+Filippine
+Finlandia
+Francia
 
 21 agosto
 9 marzo
+17 febbraio
 20 luglio
 19 novembre
 1° luglio
@@ -779,9 +781,28 @@ Estonia
 15 luglio
 29 novembre
 6 agosto
+28 ottobre
+7 agosto
+24 gennaio
+8 dicembre
+10 dicembre
+17 settembre
+1° marzo
+18 marzo
+12 maggio
+28 maggio
+7 settembre
+29 ottobre
+
+8
+
+14
+
+Entrata in vigore
 
 2002
 2004
+2010 A
 2007
 2002
 2003
@@ -805,9 +826,22 @@ Estonia
 2004
 2004
 2003
+2005 A
+2003
+2003
+2006
+2007
+2002
+2005 A
+2004
+2004
+2002
+2006
+2002
 
 28 gennaio
 8 aprile
+19 marzo
 19 agosto
 28 gennaio
 28 gennaio
@@ -831,56 +865,6 @@ Estonia
 14 agosto
 29 dicembre
 28 gennaio
-
-2004
-2004
-2007
-2004
-2004
-2004
-2007
-2004
-2008
-2004
-2004
-2004
-2006
-2004
-2004
-2004
-2004
-2004
-2004
-2006
-2006
-2004
-2004
-2004
-2004
-
-6 settembre
-28 ottobre
-7 agosto
-24 gennaio
-8 dicembre
-10 dicembre
-17 settembre
-1° marzo
-18 marzo
-12 maggio
-
-2006
-2005 A
-2003
-2003
-2006
-2007
-2002
-2005 A
-2004
-2004
-
-6 ottobre
 27 novembre
 28 gennaio
 28 gennaio
@@ -890,8 +874,40 @@ Estonia
 31 marzo
 17 aprile
 11 giugno
+28 gennaio
+7 ottobre
+28 gennaio
 
+RU 2006 5912, 2008 619 4059, 2009 3867 e 2011 3575.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+2004
+2004
+2010
+2007
+2004
+2004
+2004
+2007
+2004
+2008
+2004
+2004
+2004
 2006
+2004
+2004
+2004
+2004
+2004
+2004
+2006
+2006
+2004
+2004
+2004
+2004
 2005
 2004
 2004
@@ -901,20 +917,13 @@ Estonia
 2005
 2004
 2004
-
-8
-
-14
-
-Entrata in vigore
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+2004
+2006
+2004
 
 0.311.541
 
-Criminalità organizzata transnazionale. Traffico di migranti.
-Prot. add.
+Traffico di migranti via terra, via mare e via aria. Prot. add.
 
 Stati partecipanti
 
@@ -922,19 +931,20 @@ Ratifica
 Adesione (A)
 Successione (S)
 
-Filippine
-Finlandia
-Francia
 Gambia
 Georgia
 Germania
 Giamaica
 Gibuti
+Grecia*
 Grenada
 Guatemala
 Guinea
 Guyana
+Haiti
 Honduras
+India
+Indonesia*
 Iraq
 Italia
 Kazakistan
@@ -962,20 +972,24 @@ Moldova*
 Monaco
 Mongolia
 Montenegro
+Mozambico
+Myanmar*
+Namibia
 
-28 maggio
-7 settembre
-29 ottobre
 5 maggio
 5 settembre
 14 giugno
 29 settembre
 20 aprile
+11 gennaio
 21 maggio
 1° aprile
 8 giugno
 16 aprile
+19 aprile
 18 novembre
+5 maggio
+28 settembre
 9 febbraio
 2 agosto
 31 luglio
@@ -1003,22 +1017,26 @@ Montenegro
 5 giugno
 27 giugno
 23 ottobre
+20 settembre
+30 marzo
+16 agosto
 
 Entrata in vigore
 
-2002
-2006
-2002
 2003
 2006
 2006
 2003
 2005 A
+2011
 2004 A
 2004 A
 2005 A
 2008 A
+2011
 2008 A
+2011
+2009
 2009 A
 2006
 2008 A
@@ -1046,20 +1064,24 @@ Entrata in vigore
 2001
 2008 A
 2006 S
+2006
+2004 A
+2002
 
-28 gennaio
-7 ottobre
-28 gennaio
 28 gennaio
 5 ottobre
 14 luglio
 28 gennaio
 20 maggio
+10 febbraio
 20 giugno
 1° maggio
 8 luglio
 16 maggio
+19 maggio
 18 dicembre
+4 giugno
+28 ottobre
 11 marzo
 1° settembre
 30 agosto
@@ -1087,20 +1109,24 @@ Entrata in vigore
 28 gennaio
 27 luglio
 3 giugno
+20 ottobre
+29 aprile
+28 gennaio
 
 2004
 2006
-2004
-2004
-2006
 2006
 2004
 2005
+2011
 2004
 2004
 2005
 2008
+2011
 2008
+2011
+2009
 2009
 2006
 2008
@@ -1128,7 +1154,9 @@ Entrata in vigore
 2004
 2008
 2006
-
+2006
+2004
+2004
 15
 
 0.311.541
@@ -1141,9 +1169,6 @@ Ratifica
 Adesione (A)
 Successione (S)
 
-Mozambico
-Myanmar*
-Namibia
 Nicaragua
 Niger
 Nigeria
@@ -1152,6 +1177,8 @@ Nuova Zelandab
 Oman
 Paesi Bassic
 Aruba
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Panama
 Paraguay
 Perù
@@ -1163,6 +1190,8 @@ Romania
 Ruanda
 Russia
 Saint Kitts e Nevis
+Saint Vincent e Grenadine
+San Marino
 São Tomé e Príncipe
 Seicelle
 Senegal
@@ -1178,14 +1207,13 @@ Svezia
 Svizzera*
 Tagikistan
 Tanzania
+Timor–Leste
+Togo
 Trinidad e Tobago
 Tunisia*
 Turchia
 Turkmenistan
 
-20 settembre
-30 marzo
-16 agosto
 15 febbraio
 18 marzo
 27 settembre
@@ -1194,6 +1222,35 @@ Turkmenistan
 13 maggio
 27 luglio
 18 gennaio
+
+2006 A
+2009 A
+2001
+2003
+2002
+2005 A
+2005
+2007
+
+17 marzo
+17 aprile
+28 gennaio
+28 gennaio
+28 gennaio
+12 giugno
+26 agosto
+18 gennaio
+
+2006
+2009
+2004
+2004
+2004
+2005
+2005
+2007
+
+10 ottobre
 18 agosto
 23 settembre
 23 gennaio
@@ -1205,6 +1262,8 @@ Turkmenistan
 4 ottobre
 26 maggio
 21 maggio
+29 ottobre
+20 luglio
 12 aprile
 22 giugno
 27 ottobre
@@ -1220,26 +1279,14 @@ Turkmenistan
 27 ottobre
 8 luglio
 24 maggio
+9 novembre
+28 settembre
 6 novembre
 14 luglio
 25 marzo
 28 marzo
 
-16
-
-Entrata in vigore
-
-2006
-2004 A
-2002
-2006 A
-2009 A
-2001
-2003
-2002
-2005 A
-2005
-2007
+2010
 2004
 2008 A
 2002
@@ -1251,6 +1298,8 @@ Entrata in vigore
 2006
 2004
 2004 A
+2010
+2010
 2006 A
 2004
 2003
@@ -1266,22 +1315,14 @@ Entrata in vigore
 2006
 2002 A
 2006
+2009 A
+2010
 2007
 2003
 2003
 2005 A
 
-20 ottobre
-29 aprile
-28 gennaio
-17 marzo
-17 aprile
-28 gennaio
-28 gennaio
-28 gennaio
-12 giugno
-26 agosto
-18 gennaio
+10 ottobre
 17 settembre
 23 ottobre
 28 gennaio
@@ -1293,6 +1334,8 @@ Entrata in vigore
 3 novembre
 25 giugno
 20 giugno
+28 novembre
+19 agosto
 12 maggio
 22 luglio
 28 gennaio
@@ -1308,22 +1351,14 @@ Entrata in vigore
 26 novembre
 28 gennaio
 23 giugno
+9 dicembre
+28 ottobre
 6 dicembre
 28 gennaio
 28 gennaio
 27 aprile
 
-2006
-2004
-2004
-2006
-2009
-2004
-2004
-2004
-2005
-2005
-2007
+2010
 2004
 2008
 2004
@@ -1335,6 +1370,8 @@ Entrata in vigore
 2006
 2004
 2004
+2010
+2010
 2006
 2004
 2004
@@ -1350,15 +1387,20 @@ Entrata in vigore
 2006
 2004
 2006
+2009
+2010
 2007
 2004
 2004
 2005
 
+16
+
+Entrata in vigore
+
 0.311.541
 
-Criminalità organizzata transnazionale. Traffico di migranti.
-Prot. add.
+Traffico di migranti via terra, via mare e via aria. Prot. add.
 
 Stati partecipanti
 
@@ -1368,12 +1410,14 @@ Successione (S)
 
 Ucraina
 Ungheria
+Unione europea*
 Uruguay
 Venezuela*
 Zambia
 
 21 maggio
 22 dicembre
+6 settembre
 4 marzo
 19 aprile
 24 aprile
@@ -1388,24 +1432,27 @@ Entrata in vigore
 
 2004
 2006
+2006
 2005
 2005
 2005 A
 
 20 giugno
 21 gennaio
+6 ottobre
 3 aprile
 19 maggio
 24 maggio
 
 2004
 2007
+2006
 2005
 2005
 2005
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Le riserve e le dichiarazioni , eccetto quelle della Svizzera, non sono pubblicate nella RU.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
 delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
