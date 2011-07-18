@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la tratta di persone, in particolare di donne e bambini"
 lang: "it"
-version: "2010-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20100212/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20100212-it-pdf-a.pdf"
+version: "2011-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20110719/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20110719-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 23 giugno 20062
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 12 febbraio 2010)
+(Stato 19 luglio 2011)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -127,8 +127,7 @@ d)
 
 «bambino» indica qualsiasi persona al di sotto di 18 anni.
 
-Criminalità organizzata transnazionale. Tratta di persone,
-in particolare di donne e bambini. Prot. add.
+Tratta di persone, in particolare di donne e bambini. Prot. add.
 
 Art. 4
 
@@ -185,16 +184,15 @@ autori del reato, in maniera da non pregiudicare i diritti della difesa.
 (3) Ogni Stato Parte prende in considerazione l’attuazione di misure relative al
 recupero fisico, psicologico e sociale delle vittime della tratta di persone e, nei casi
 opportuni, in collaborazione con le organizzazioni non governative, altre organizzazioni interessate e altri soggetti della società civile, il fornire:
+a)
+
+un alloggio adeguato;
 
 3
 
 0.311.542
 
 Repressione di taluni reati
-
-a)
-
-un alloggio adeguato;
 
 b)
 
@@ -247,15 +245,13 @@ quella persona è vittima della tratta di persone, ed è preferibilmente volonta
 ingiustificati o irragionevoli, verifica se una persona vittima della tratta di persone è
 suo cittadino o aveva il diritto di risiedere a titolo permanente sul suo territorio
 all’epoca dell’ingresso nel territorio dello Stato Parte d’accoglienza.
-
+(4) Al fine di facilitare il ritorno della vittima della tratta di persone che non possieda l’adeguata documentazione, lo Stato Parte di cui quella persona è cittadina o
 4
 
-Criminalità organizzata transnazionale. Tratta di persone,
-in particolare di donne e bambini. Prot. add.
+Tratta di persone, in particolare di donne e bambini. Prot. add.
 
 0.311.542
 
-(4) Al fine di facilitare il ritorno della vittima della tratta di persone che non possieda l’adeguata documentazione, lo Stato Parte di cui quella persona è cittadina o
 nel quale aveva il diritto di risiedere a titolo permanente all’epoca del suo ingresso
 nel territorio dello Stato Parte d’accoglienza, accetta di rilasciare, su richiesta dello
 Stato Parte d’accoglienza, i documenti di viaggio o qualsiasi altra autorizzazione
@@ -299,13 +295,6 @@ Scambio di informazioni e formazione
 (1) Le autorità di polizia, quelle dell’immigrazione e le altre autorità interessate
 degli Stati Parte, cooperano tra loro, laddove opportuno, scambiandosi informazioni
 in conformità con il loro diritto, interno per metterli in grado di verificare:
-
-5
-
-0.311.542
-
-Repressione di taluni reati
-
 a)
 
 se persone che varcano o cercano di varcare un confine internazionale con i
@@ -315,8 +304,12 @@ b)
 
 i tipi di documenti di viaggio che hanno usato o tentato di usare le persone
 per varcare un confine internazionale ai fini della tratta di persone; e
+5
 
+0.311.542
 c)
+
+Repressione di taluni reati
 
 i mezzi e i metodi utilizzati dai gruppi criminali organizzati per la tratta di
 persone, compresi il reclutamento e il trasporto delle vittime, gli itinerari e i
@@ -352,16 +345,16 @@ coinvolte nella commissione dei reati di cui al presente Protocollo o di ritirar
 visti.
 (6) Senza pregiudizio per l’articolo 27 della Convenzione, gli Stati Parte prendono
 in considerazione il rafforzamento della cooperazione tra gli organismi di controllo
-6
-
-Criminalità organizzata transnazionale. Tratta di persone,
-in particolare di donne e bambini. Prot. add.
-
-0.311.542
-
 delle frontiere, anche tramite la costituzione e il mantenimento di canali diretti di
 comunicazione.
+
+6
+
+Tratta di persone, in particolare di donne e bambini. Prot. add.
+
 Art. 12
+
+0.311.542
 
 Sicurezza e controllo dei documenti
 
@@ -408,6 +401,10 @@ o l’applicazione del presente Protocollo tramite le vie negoziali.
 (2) Qualsiasi controversia tra due o più Stati Parte in relazione all’interpretazione o
 all’applicazione del presente Protocollo che non può essere risolta tramite la via
 negoziale in un lasso di tempo ragionevole, è oggetto, su richiesta di uno di questi
+Stati Parte, di arbitrato. Se, sei mesi dopo la data della richiesta di arbitrato, gli Stati
+Parte non riescono ad accordarsi sull’organizzazione dell’arbitrato, uno qualunque di
+detti Stati Parte può sottoporre la controversia alla Corte Internazionale di Giustizia
+tramite richiesta, conformemente allo Statuto della Corte.
 4
 5
 
@@ -420,10 +417,6 @@ RS 0.142.301
 
 Repressione di taluni reati
 
-Stati Parte, di arbitrato. Se, sei mesi dopo la data della richiesta di arbitrato, gli Stati
-Parte non riescono ad accordarsi sull’organizzazione dell’arbitrato, uno qualunque di
-detti Stati Parte può sottoporre la controversia alla Corte Internazionale di Giustizia
-tramite richiesta, conformemente allo Statuto della Corte.
 (3) Ogni Stato Parte può, al momento della firma, ratifica, accettazione o approvazione del presente Protocollo, o dell’adesione ad esso, dichiarare che non si considera vincolato dal paragrafo 2 del presente articolo. Gli altri Stati Parte non sono
 vincolati dal paragrafo 2 del presente articolo nei confronti di qualsiasi Stato Parte
 che abbia espresso tale riserva.
@@ -461,16 +454,15 @@ Entrata in vigore
 (1) Il presente Protocollo entra in vigore il novantesimo giorno successivo alla data
 di deposito del quarantesimo strumento di ratifica, accettazione, approvazione o
 adesione, salvo che non entrerà in vigore prima dell’entrata in vigore della Convenzione. Ai fini del presente paragrafo, nessuno degli strumenti depositati da una
-8
-
-Criminalità organizzata transnazionale. Tratta di persone,
-in particolare di donne e bambini. Prot. add.
-
-0.311.542
-
 organizzazione regionale d’integrazione economica è considerato come strumento
 integrativo degli strumenti già depositati dagli Stati membri di tale organizzazione.
 (2) Per ogni Stato o organizzazione regionale d’integrazione economica che ratificherà, accetterà, o approverà il presente Protocollo o che vi aderirà dopo il deposito
+8
+
+Tratta di persone, in particolare di donne e bambini. Prot. add.
+
+0.311.542
+
 del quarantesimo strumento relativo, il presente Protocollo entrerà in vigore il trentesimo giorno successivo alla data di deposito da parte di detto Stato o organizzazione dello strumento pertinente o alla data in cui il presente Protocollo entra in
 vigore ai sensi del paragrafo 1 del presente articolo, a seconda della data successiva.
 Art. 18
@@ -505,17 +497,18 @@ Segretario Generale delle Nazioni Unite. Tale denuncia ha efficacia un anno dopo
 data di ricevimento della notifica da parte del Segretario Generale.
 (2) Una organizzazione regionale d’integrazione economica cessa di essere Parte
 del presente Protocollo quando tutti i suoi Stati membri lo hanno denunciato.
-
-9
-
-0.311.542
 Art. 20
-
-Repressione di taluni reati
 
 Depositario e lingue
 
 (1) Il Segretario Generale delle Nazioni Unite è il depositario del presente Protocollo.
+
+9
+
+0.311.542
+
+Repressione di taluni reati
+
 (2) L’originale del presente Protocollo, i testi in arabo, cinese, inglese, francese,
 russo e spagnolo facenti tutti ugualmente fede, è depositato presso il Segretario
 Generale delle Nazioni Unite.
@@ -525,12 +518,11 @@ rispettivi Governi, hanno sottoscritto il presente Protocollo.
 
 10
 
+Tratta di persone, in particolare di donne e bambini. Prot. add.
+
 0.311.542
 
-Criminalità organizzata transnazionale. Tratta di persone,
-in particolare di donne e bambini. Prot. add.
-
-Campo d'applicazione il 12 febbraio 20106
+Campo d'applicazione il 19 luglio 20116
 Stati partecipanti
 
 Ratifica
@@ -737,6 +729,7 @@ Entrata in vigore
 2003
 2004
 
+RU 2006 5927, 2008 655, 2009 59 3869, 2010 787 e 2011 3577.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -759,21 +752,27 @@ Estonia
 Filippine
 Finlandia
 Francia
+Gabon
 Gambia
 Georgia
 Germania
 Giamaica
 Gibuti
 Giordania
+Grecia*
 Grenada
 Guatemala
 Guinea
 Guinea equatoriale
 Guinea-Bissau
 Guyana
+Haiti
 Honduras
+India
 Indonesia*
 Iraq
+Irlanda
+Islanda
 Israele
 Italia
 Kazakistan
@@ -790,12 +789,6 @@ Libia
 Liechtenstein
 Lituania*
 Lussemburgo
-Macedonia
-Madagascar
-Malawi*
-Malaysia*
-Mali
-Malta
 
 18 marzo
 21 gennaio
@@ -803,21 +796,27 @@ Malta
 28 maggio
 7 settembre
 29 ottobre
+22 settembre
 5 maggio
 5 settembre
 14 giugno
 29 settembre
 20 aprile
 11 giugno
+11 gennaio
 21 maggio
 1° aprile
 9 novembre
 7 febbraio
 10 settembre
 14 settembre
+19 aprile
 1° aprile
+5 maggio
 28 settembre
 9 febbraio
+17 giugno
+22 giugno
 23 luglio
 2 agosto
 31 luglio
@@ -834,12 +833,6 @@ Malta
 20 febbraio
 23 giugno
 20 aprile
-12 gennaio
-15 settembre
-17 marzo
-26 febbraio
-12 aprile
-24 settembre
 
 12
 
@@ -851,21 +844,27 @@ Entrata in vigore
 2002
 2006
 2002
+2010 A
 2003
 2006
 2006
 2003
 2005 A
 2009 A
+2011
 2004 A
 2004 A
 2004 A
 2003
 2007
 2004 A
+2011
 2008 A
+2011
 2009
 2009 A
+2010
+2010
 2008
 2006
 2008 A
@@ -882,12 +881,6 @@ Entrata in vigore
 2008
 2003
 2009
-2005
-2005
-2005 A
-2009 A
-2002
-2003
 
 17 aprile
 20 febbraio
@@ -895,21 +888,27 @@ Entrata in vigore
 25 dicembre
 7 ottobre
 25 dicembre
+22 ottobre
 25 dicembre
 5 ottobre
 14 luglio
 25 dicembre
 20 maggio
 11 luglio
+10 febbraio
 20 giugno
 1° maggio
 9 dicembre
 25 dicembre
 10 ottobre
 14 ottobre
+19 maggio
 1° maggio
+4 giugno
 28 ottobre
 11 marzo
+17 luglio
+22 luglio
 22 agosto
 1° settembre
 30 agosto
@@ -926,12 +925,6 @@ Entrata in vigore
 21 marzo
 25 dicembre
 20 maggio
-11 febbraio
-15 ottobre
-16 aprile
-28 marzo
-25 dicembre
-25 dicembre
 
 2004
 2009
@@ -939,21 +932,27 @@ Entrata in vigore
 2003
 2006
 2003
+2010
 2003
 2006
 2006
 2003
 2005
 2009
+2011
 2004
 2004
 2004
 2003
 2007
 2004
+2011
 2008
+2011
 2009
 2009
+2010
+2010
 2008
 2006
 2008
@@ -970,17 +969,10 @@ Entrata in vigore
 2008
 2003
 2009
-2005
-2005
-2005
-2009
-2003
-2003
+
+Tratta di persone, in particolare di donne e bambini. Prot. add.
 
 0.311.542
-
-Criminalità organizzata transnazionale. Tratta di persone,
-in particolare di donne e bambini. Prot. add.
 
 Stati partecipanti
 
@@ -989,6 +981,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Macedonia
+Madagascar
+Malawi*
+Malaysia*
+Mali
+Malta
+Marocco
 Mauritania
 Maurizio
 Messico
@@ -1007,6 +1008,8 @@ Nuova Zelandab
 Oman
 Paesi Bassic
 Aruba
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Panama
 Paraguay
 Perù
@@ -1019,20 +1022,18 @@ Romania
 Ruanda
 Russia
 Saint Kitts e Nevis
+Saint Vincent e Grenadine
+San Marino
 São Tomé e Príncipe
 Seicelle
-Senegal
-Serbia
-Siria*
-Slovacchia
-Slovenia
-Spagna
-Stati Uniti*
-Sudafrica*
-Suriname
-Svezia
-Svizzera
 
+12 gennaio
+15 settembre
+17 marzo
+26 febbraio
+12 aprile
+24 settembre
+25 aprile
 22 luglio
 24 settembre
 4 marzo
@@ -1051,34 +1052,14 @@ Svizzera
 13 maggio
 27 luglio
 18 gennaio
-18 agosto
-22 settembre
-23 gennaio
-26 settembre
-10 maggio
-29 maggio
-9 febbraio
-6 ottobre
-4 dicembre
-26 settembre
-26 maggio
-21 maggio
-23 agosto
-22 giugno
-27 ottobre
-6 settembre
-8 aprile
-21 settembre
-21 maggio
-1° marzo
-3 novembre
-20 febbraio
-25 maggio
-1° luglio
-27 ottobre
 
-Entrata in vigore
-
+2005
+2005
+2005 A
+2009 A
+2002
+2003
+2011 A
 2005 A
 2003 A
 2003
@@ -1097,32 +1078,14 @@ Entrata in vigore
 2005 A
 2005
 2007
-2004
-2004
-2002
-2003
-2004
-2009 A
-2006
-2006 A
-2002
-2003
-2004
-2004 A
-2006 A
-2004
-2003
-2001
-2009
-2004
-2004
-2002
-2005
-2004
-2007 A
-2004
-2006
 
+11 febbraio
+15 ottobre
+16 aprile
+28 marzo
+25 dicembre
+25 dicembre
+25 maggio
 21 agosto
 25 dicembre
 25 dicembre
@@ -1141,32 +1104,14 @@ Entrata in vigore
 12 giugno
 26 agosto
 18 gennaio
-17 settembre
-22 ottobre
-25 dicembre
-25 dicembre
-9 giugno
-28 giugno
-11 marzo
-5 novembre
-25 dicembre
-25 dicembre
-25 giugno
-20 giugno
-22 settembre
-22 luglio
-25 dicembre
-25 dicembre
-8 maggio
-21 ottobre
-20 giugno
-25 dicembre
-3 dicembre
-21 marzo
-24 giugno
-31 luglio
-26 novembre
 
+2005
+2005
+2005
+2009
+2003
+2003
+2011
 2005
 2003
 2003
@@ -1185,6 +1130,62 @@ Entrata in vigore
 2005
 2005
 2007
+
+10 ottobre
+18 agosto
+22 settembre
+23 gennaio
+26 settembre
+10 maggio
+29 maggio
+9 febbraio
+6 ottobre
+4 dicembre
+26 settembre
+26 maggio
+21 maggio
+29 ottobre
+20 luglio
+23 agosto
+22 giugno
+
+2010
+2004
+2004
+2002
+2003
+2004
+2009 A
+2006
+2006 A
+2002
+2003
+2004
+2004 A
+2010
+2010
+2006 A
+2004
+
+10 ottobre
+17 settembre
+22 ottobre
+25 dicembre
+25 dicembre
+9 giugno
+28 giugno
+11 marzo
+5 novembre
+25 dicembre
+25 dicembre
+25 giugno
+20 giugno
+28 novembre
+19 agosto
+22 settembre
+22 luglio
+
+2010
 2004
 2004
 2003
@@ -1197,19 +1198,11 @@ Entrata in vigore
 2003
 2004
 2004
+2010
+2010
 2006
 2004
-2003
-2003
-2009
-2004
-2004
-2003
-2005
-2004
-2007
-2004
-2006
+
 13
 
 0.311.542
@@ -1223,6 +1216,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Senegal
+Serbia
+Siria*
+Slovacchia
+Slovenia
+Spagna
+Stati Uniti*
+Sudafrica*
+Suriname
+Svezia
+Svizzera
 Tagikistan
 Tanzania
 Timor-Leste
@@ -1232,13 +1236,24 @@ Tunisia*
 Turchia
 Turkmenistan
 Ucraina
-UE*
 Ungheria
+Unione Europea*
 Uruguay
 Uzbekistan*
 Venezuela
 Zambia
 
+27 ottobre
+6 settembre
+8 aprile
+21 settembre
+21 maggio
+1° marzo
+3 novembre
+20 febbraio
+25 maggio
+1° luglio
+27 ottobre
 8 luglio
 24 maggio
 9 novembre
@@ -1248,8 +1263,8 @@ Zambia
 25 marzo
 28 marzo
 21 maggio
-6 settembre
 22 dicembre
+6 settembre
 4 marzo
 12 agosto
 13 maggio
@@ -1265,6 +1280,17 @@ c
 
 Entrata in vigore
 
+2003
+2001
+2009
+2004
+2004
+2002
+2005
+2004
+2007 A
+2004
+2006
 2002 A
 2006
 2009 A
@@ -1282,6 +1308,17 @@ Entrata in vigore
 2005 A
 
 25 dicembre
+25 dicembre
+8 maggio
+21 ottobre
+20 giugno
+25 dicembre
+3 dicembre
+21 marzo
+24 giugno
+31 luglio
+26 novembre
+25 dicembre
 23 giugno
 9 dicembre
 7 giugno
@@ -1290,13 +1327,24 @@ Entrata in vigore
 25 dicembre
 27 aprile
 20 giugno
-6 ottobre
 21 gennaio
+6 ottobre
 3 aprile
 11 settembre
 25 dicembre
 24 maggio
 
+2003
+2003
+2009
+2004
+2004
+2003
+2005
+2004
+2007
+2004
+2006
 2003
 2006
 2009
@@ -1306,18 +1354,18 @@ Entrata in vigore
 2003
 2005
 2004
-2006
 2007
+2006
 2005
 2008
 2003
 2005
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Il Prot. non vale per la Groenlandia né per le Isole Faeröer.
 Il Prot. non vale per il Tokelau.
 Per il Regno in Europa.

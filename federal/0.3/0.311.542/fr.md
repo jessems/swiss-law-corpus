@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocole additionnel du 15 novembre 2000 à la Convention des Nations Unies contre la criminalité transnationale organisée visant à prévenir, réprimer et punir la traite des personnes, en particulier des femmes et des enfants"
 lang: "fr"
-version: "2010-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20100212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20100212-fr-pdf-a.pdf"
+version: "2011-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20110719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20110719-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 12 février 2010)
+(Etat le 19 juillet 2011)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -121,7 +121,7 @@ d)
 
 le terme «enfant» désigne toute personne âgée de moins de 18 ans.
 
-Criminalité transnationale organisée. Traite des personnes - Prot. add.
+Prévention, répression et punition de la traite des personnes. Prot. add.
 
 Art. 4
 
@@ -240,7 +240,7 @@ la traite, et il est de préférence volontaire.
 
 4
 
-Criminalité transnationale organisée. Traite des personnes - Prot. add.
+Prévention, répression et punition de la traite des personnes. Prot. add.
 
 0.311.542
 
@@ -349,7 +349,7 @@ sont en possession des documents de voyage requis pour l’entrée dans l’Etat
 
 6
 
-Criminalité transnationale organisée. Traite des personnes - Prot. add.
+Prévention, répression et punition de la traite des personnes. Prot. add.
 
 0.311.542
 
@@ -453,7 +453,7 @@ compétence.
 
 8
 
-Criminalité transnationale organisée. Traite des personnes - Prot. add.
+Prévention, répression et punition de la traite des personnes. Prot. add.
 
 0.311.542
 
@@ -538,11 +538,11 @@ gouvernements respectifs, ont signé le présent Protocole.
 
 10
 
-Criminalité transnationale organisée. Traite des personnes - Prot. add.
+Prévention, répression et punition de la traite des personnes. Prot. add.
 
 0.311.542
 
-Champ d’application le 12 février 20105
+Champ d’application le 19 juillet 20115
 Etats parties
 
 Ratification
@@ -585,10 +585,9 @@ Colombie*
 Congo (Kinshasa)
 Costa Rica
 Croatie
-Danemarka
+Danemark a
 Djibouti
 Egypte
-El Salvador*
 
 20 février
 21 août
@@ -628,7 +627,6 @@ El Salvador*
 30 septembre
 20 avril
 5 mars
-18 mars
 
 5
 
@@ -672,7 +670,6 @@ Entrée en vigueur
 2003
 2005 A
 2004
-2004
 
 21 mars
 25 décembre
@@ -712,7 +709,6 @@ Entrée en vigueur
 25 décembre
 20 mai
 4 avril
-17 avril
 
 2004
 2003
@@ -752,8 +748,8 @@ Entrée en vigueur
 2003
 2005
 2004
-2004
 
+RO 2006 5927, 2008 655, 2009 59 3869, 2010 787 et 2011 3577.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -770,6 +766,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+El Salvador*
 Emirats arabes unis*
 Equateur*
 Espagne
@@ -777,18 +774,24 @@ Estonie
 Etats-Unis*
 Finlande
 France
+Gabon
 Gambie
 Géorgie
+Grèce*
 Grenade
 Guatemala
 Guinée
 Guinée-Bissau
 Guinée équatoriale
 Guyana
+Haïti
 Honduras
 Hongrie
+Inde
 Indonésie*
 Iraq
+Irlande
+Islande
 Israël
 Italie
 Jamaïque
@@ -806,14 +809,8 @@ Libéria
 Libye
 Liechtenstein
 Lituanie*
-Luxembourg
-Macédoine
-Madagascar
-Malaisie*
-Malawi*
-Mali
-Malte
 
+18 mars
 21 janvier
 17 septembre
 1er mars
@@ -821,18 +818,24 @@ Malte
 3 novembre
 7 septembre
 29 octobre
+22 septembre
 5 mai
 5 septembre
+11 janvier
 21 mai
 1er avril
 9 novembre
 10 septembre
 7 février
 14 septembre
+19 avril
 1er avril
 22 décembre
+5 mai
 28 septembre
 9 février
+17 juin
+22 juin
 23 juillet
 2 août
 29 septembre
@@ -850,18 +853,12 @@ Malte
 24 septembre
 20 février
 23 juin
-20 avril
-12 janvier
-15 septembre
-26 février
-17 mars
-12 avril
-24 septembre
 
 12
 
 Entrée en vigueur
 
+2004
 2009 A
 2002
 2002
@@ -869,18 +866,24 @@ Entrée en vigueur
 2005
 2006
 2002
+2010 A
 2003
 2006
+2011
 2004 A
 2004 A
 2004 A
 2007
 2003
 2004 A
+2011
 2008 A
 2006
+2011
 2009
 2009 A
+2010
+2010
 2008
 2006
 2003
@@ -898,14 +901,8 @@ Entrée en vigueur
 2004
 2008
 2003
-2009
-2005
-2005
-2009 A
-2005 A
-2002
-2003
 
+17 avril
 20 février
 25 décembre
 25 décembre
@@ -913,18 +910,24 @@ Entrée en vigueur
 3 décembre
 7 octobre
 25 décembre
+22 octobre
 25 décembre
 5 octobre
+10 février
 20 juin
 1er mai
 9 décembre
 10 octobre
 25 décembre
 14 octobre
+19 mai
 1er mai
 21 janvier
+4 juin
 28 octobre
 11 mars
+17 juillet
+22 juillet
 22 août
 1er septembre
 25 décembre
@@ -942,14 +945,8 @@ Entrée en vigueur
 24 octobre
 21 mars
 25 décembre
-20 mai
-11 février
-15 octobre
-28 mars
-16 avril
-25 décembre
-25 décembre
 
+2004
 2009
 2003
 2003
@@ -957,18 +954,24 @@ Entrée en vigueur
 2005
 2006
 2003
+2010
 2003
 2006
+2011
 2004
 2004
 2004
 2007
 2003
 2004
+2011
 2008
 2007
+2011
 2009
 2009
+2010
+2010
 2008
 2006
 2003
@@ -985,16 +988,9 @@ Entrée en vigueur
 2004
 2004
 2008
-2003
-2009
-2005
-2005
-2009
-2005
-2003
 2003
 
-Criminalité transnationale organisée. Traite des personnes - Prot. add.
+Prévention, répression et punition de la traite des personnes. Prot. add.
 
 0.311.542
 
@@ -1007,6 +1003,14 @@ succession (S)
 
 Entrée en vigueur
 
+Luxembourg
+Macédoine
+Madagascar
+Malaisie*
+Malawi*
+Mali
+Malte
+Maroc
 Maurice
 Mauritanie
 Mexique
@@ -1021,13 +1025,15 @@ Nicaragua
 Niger
 Nigéria
 Norvège
-Nouvelle-Zélandeb
+Nouvelle-Zélande b
 Oman
 Ouzbékistan*
 Panama
 Paraguay
 Pays-Bas c
 Aruba
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pérou
 Philippines
 Pologne
@@ -1040,17 +1046,15 @@ Royaume-Uni
 Russie
 Rwanda
 Saint-Kitts-et-Nevis
-Sao Tomé-et-Principe
-Sénégal
-Serbie
-Seychelles
-Slovaquie
-Slovénie
-Suède
-Suisse
-Suriname
-Syrie*
 
+20 avril
+12 janvier
+15 septembre
+26 février
+17 mars
+12 avril
+24 septembre
+25 avril
 24 septembre
 22 juillet
 4 mars
@@ -1070,7 +1074,17 @@ Syrie*
 12 août
 18 août
 22 septembre
+27 juillet
+18 janvier
 
+2009
+2005
+2005
+2009 A
+2005 A
+2002
+2003
+2011 A
 2003 A
 2005 A
 2003
@@ -1090,7 +1104,17 @@ Syrie*
 2008
 2004
 2004
+2005
+2007
 
+20 mai
+11 février
+15 octobre
+28 mars
+16 avril
+25 décembre
+25 décembre
+25 mai
 25 décembre
 21 août
 25 décembre
@@ -1110,28 +1134,40 @@ Syrie*
 11 septembre
 17 septembre
 22 octobre
-
-2003
-2005
-2003
-2005
-2003
-2008
-2006
-2006
-2004
-2003
-2004
-2004
-2003
-2003
-2003
-2005
-2008
-2004
-2004
-
+26 août
 18 janvier
+
+2009
+2005
+2005
+2009
+2005
+2003
+2003
+2011
+2003
+2005
+2003
+2005
+2003
+2008
+2006
+2006
+2004
+2003
+2004
+2004
+2003
+2003
+2003
+2005
+2008
+2004
+2004
+2005
+2007
+
+10 octobre
 23 janvier
 28 mai
 26 septembre
@@ -1144,18 +1180,8 @@ Syrie*
 26 mai
 26 septembre
 21 mai
-23 août
-27 octobre
-6 septembre
-22 juin
-21 septembre
-21 mai
-1er juillet
-27 octobre
-25 mai
-8 avril
 
-2007
+2010
 2002
 2002
 2003
@@ -1168,18 +1194,8 @@ Syrie*
 2004
 2003
 2004 A
-2006 A
-2003
-2001
-2004
-2004
-2004
-2004
-2006
-2007 A
-2009
 
-18 janvier
+10 octobre
 25 décembre
 25 décembre
 25 décembre
@@ -1192,18 +1208,8 @@ Syrie*
 25 juin
 25 décembre
 20 juin
-22 septembre
-25 décembre
-25 décembre
-22 juillet
-21 octobre
-20 juin
-31 juillet
-26 novembre
-24 juin
-8 mai
 
-2007
+2010
 2003
 2003
 2003
@@ -1216,16 +1222,6 @@ Syrie*
 2004
 2003
 2004
-2006
-2003
-2003
-2004
-2004
-2004
-2004
-2006
-2007
-2009
 
 13
 
@@ -1240,6 +1236,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Saint-Marin
+Saint-Vincent-et-les Grenadines
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Slovaquie
+Slovénie
+Suède
+Suisse
+Suriname
+Syrie*
 Tadjikistan
 Tanzanie
 Tchad
@@ -1249,13 +1257,24 @@ Trinité-et-Tobago
 Tunisie*
 Turkménistan
 Turquie
-Union européenne
-(UE)*
+Union européenne*
 Ukraine
 Uruguay
 Venezuela
 Zambie
 
+20 juillet
+29 octobre
+23 août
+27 octobre
+6 septembre
+22 juin
+21 septembre
+21 mai
+1er juillet
+27 octobre
+25 mai
+8 avril
 8 juillet
 24 mai
 18 août
@@ -1265,60 +1284,11 @@ Zambie
 14 juillet
 28 mars
 25 mars
-
-2002 A
-2006
-2009 A
-2009 A
-2009
-2007
-2003
-2005 A
-2003
-
-25 décembre
-23 juin
-17 septembre
-9 décembre
-7 juin
-6 décembre
-25 décembre
-27 avril
-25 décembre
-
-2003
-2006
-2009
-2009
-2009
-2007
-2003
-2005
-2003
-
 6 septembre
 21 mai
 4 mars
 13 mai
 24 avril
-
-2006
-2004
-2005
-2002
-2005 A
-
-6 octobre
-20 juin
-3 avril
-25 décembre
-24 mai
-
-2006
-2004
-2005
-2003
-2005
 
 *
 
@@ -1330,11 +1300,92 @@ c
 
 Entrée en vigueur
 
+2010
+2010
+2006 A
+2003
+2001
+2004
+2004
+2004
+2004
+2006
+2007 A
+2009
+2002 A
+2006
+2009 A
+2009 A
+2009
+2007
+2003
+2005 A
+2003
+2006
+2004
+2005
+2002
+2005 A
+
+19 août
+28 novembre
+22 septembre
+25 décembre
+25 décembre
+22 juillet
+21 octobre
+20 juin
+31 juillet
+26 novembre
+24 juin
+8 mai
+25 décembre
+23 juin
+17 septembre
+9 décembre
+7 juin
+6 décembre
+25 décembre
+27 avril
+25 décembre
+6 octobre
+20 juin
+3 avril
+25 décembre
+24 mai
+
+2010
+2010
+2006
+2003
+2003
+2004
+2004
+2004
+2004
+2006
+2007
+2009
+2003
+2006
+2009
+2009
+2009
+2007
+2003
+2005
+2003
+2006
+2004
+2005
+2003
+2005
+
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies :
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Le protocole ne s’applique pas aux Iles Féroé et au Groënland.
+Le protocole ne s’applique pas aux Iles Féroé et au Groenland.
 Le protocole ne s’applique pas aux Tokélaou.
 Pour le Royaume en Europe.
