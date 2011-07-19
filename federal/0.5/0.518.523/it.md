@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocollo aggiuntivo dell' 8 dicembre 2005 alle Convenzioni di Ginevra del 12 agosto 1949 relativo all'adozione di un segno distintivo addizionale (Protocollo III)"
 lang: "it"
-version: "2010-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20100726/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20100726-it-pdf-a.pdf"
+version: "2011-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20110720/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20110720-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 24 marzo 20062
 Strumento di ratifica depositato dalla Svizzera il 14 luglio 2006
 Entrato in vigore per la Svizzera il 14 gennaio 2007
 
-(Stato 26 luglio 2010)
+(Stato 20 luglio 2011)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -335,16 +335,18 @@ Incorporazione secondo l’art. 3
 
 Protezione delle vittime della guerra
 
-Campo d’applicazione il 26 luglio 20109
+Campo d’applicazione il 20 luglio 20119
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania
+Argentina
 Australia
 Austria
 Belize
+Bielorussia
 Brasile
 Bulgaria
 Canada*
@@ -375,16 +377,13 @@ Lettonia
 Liechtenstein
 Lituania
 Macedonia
-Messico
-Moldova*
-Monaco
-Nicaragua
-Norvegia
 
 6 febbraio
+16 marzo
 15 luglio
 3 giugno
 3 aprile
+31 marzo
 28 agosto
 13 settembre
 26 novembre
@@ -415,11 +414,6 @@ Norvegia
 24 agosto
 28 novembre
 14 ottobre
-7 luglio
-19 agosto
-12 marzo
-2 aprile
-13 giugno
 
 9
 
@@ -428,9 +422,11 @@ Norvegia
 Entrata in vigore
 
 2008 A
+2011
 2009
 2009
 2007 A
+2011 A
 2009
 2006
 2007
@@ -461,16 +457,13 @@ Entrata in vigore
 2006
 2007
 2008
-2008
-2008
-2007
-2009
-2006
 
 6 agosto
+16 settembre
 15 gennaio
 3 dicembre
 3 ottobre
+30 settembre
 28 febbraio
 13 marzo
 26 maggio
@@ -501,20 +494,17 @@ Entrata in vigore
 24 febbraio
 28 maggio
 14 aprile
-7 gennaio
-19 febbraio
-12 settembre
-2 ottobre
-14 gennaio
 
-RU 2007 196 3929, 2008 665, 2009 2547, 2010 29 e 3529.
+RU 2007 196 3929, 2008 665, 2009 2547, 2010 29 3529 e 2011 3681.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
 2008
+2011
 2010
 2009
 2007
+2011
 2010
 2007
 2008
@@ -545,11 +535,6 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2007
 2008
 2009
-2009
-2009
-2007
-2009
-2007
 
 0.518.523
 
@@ -560,36 +545,226 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Messico
+7 luglio
+Moldova*
+19 agosto
+Monaco
+12 marzo
+Nicaragua
+2 aprile
+Norvegia
+13 giugno
 Polonia
+26 ottobre
 Paesi Bassia
-Antille Olandesi
+13 dicembre
 Arubab
+13 dicembre
+Curaçao
+13 dicembre
+Sint Maarten
+13 dicembre
 Paraguay
+13 ottobre
 Regno Unito
+13 dicembre
+Akrotiri e Dhekelia
+15 giugno
+Anguilla
+15 giugno
+Bermuda
+15 giugno
+Caimane, Isole
+15 giugno
+Falkland, Isole
+15 giugno
+Georgia del Sud e
+Sandwich Australi, Isole
+15 giugno
+Guernesey
+15 giugno
+Man, Isola di
+15 giugno
+Montserrat
+15 giugno
+Pitcairn, Isole (Ducie, Oeno,
+Henderson e Pitcairn)
+15 giugno
+Sant’Elena e dipendenze
+(Ascension e Tristan
+da Cunha)
+15 giugno
+Territorio Antartico Britannico 15 giugno
+Territorio Britannico dell’Oceano
+Indiano
+15 giugno
+Turks e Caicos, Isole
+15 giugno
+Vergini Britanniche, Isole
+15 giugno
 San Marino
+22 giugno
+Serbia
+18 agosto
 Singapore
+7 luglio
 Slovacchia
+30 maggio
 Slovenia
+10 marzo
+Spagna
+10 dicembre
 Stati Uniti
+8 marzo
 Svizzera
+14 luglio
 Ucraina
+19 gennaio
 Uganda
+21 maggio
+
+Entrata in vigore
+
+2008
+2008
+2007
+2009
+2006
+2009
+2006
+2006
+2006
+2006
+2008
+2006
+2011
+2011
+2011
+2011
+2011
+
+7 gennaio
+19 febbraio
+12 settembre
+2 ottobre
+14 gennaio
+26 aprile
+13 giugno
+13 giugno
+13 giugno
+13 giugno
+13 aprile
+13 giugno
+15 dicembre
+15 dicembre
+15 dicembre
+15 dicembre
+15 dicembre
+
+2009
+2009
+2007
+2009
+2007
+2010
+2007
+2007
+2007
+2007
+2009
+2007
+2011
+2011
+2011
+2011
+2011
+
+2011
+2011
+2011
+2011
+
+15 dicembre
+15 dicembre
+15 dicembre
+15 dicembre
+
+2011
+2011
+2011
+2011
+
+2011
+
+15 dicembre
+
+2011
+
+2011
+2011
+
+15 dicembre
+15 dicembre
+
+2011
+2011
+
+2011
+2011
+2011
+2007
+2010
+2008
+2007
+2008
+2010
+2007
+2006
+2010
+2008 A
+
+15 dicembre
+15 dicembre
+15 dicembre
+22 dicembre
+18 febbraio
+7 gennaio
+30 novembre
+10 settembre
+10 giugno
+8 settembre
+14 gennaio
+19 luglio
+21 novembre
+
+2011
+2011
+2011
+2007
+2011
+2009
+2007
+2008
+2011
+2007
+2007
+2010
+2008
+
+9
+
+0.518.523
+
+Protezione delle vittime della guerra
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
 Ungheria
 
-26 ottobre
-13 dicembre
-13 dicembre
-13 dicembre
-13 ottobre
-23 ottobre
-22 giugno
-7 luglio
-30 maggio
-10 marzo
-8 marzo
-14 luglio
-19 gennaio
-21 maggio
 15 novembre
 
 *
@@ -597,54 +772,14 @@ Ungheria
 a
 b
 
+10
+
 Entrata in vigore
 
-2009
-2006
-2006
-2006
-2008
-2009
-2007
-2008
-2007
-2008
-2007
-2006
-2010
-2008 A
 2006
 
-26 aprile
-13 giugno
-13 giugno
-13 giugno
-13 aprile
-23 aprile
-22 dicembre
-7 gennaio
-30 novembre
-10 settembre
-8 settembre
-14 gennaio
-19 luglio
-21 novembre
 15 maggio
 
-2010
-2007
-2007
-2007
-2009
-2010
-2007
-2009
-2007
-2008
-2007
-2007
-2010
-2008
 2007
 
 Riserve e dichiarazioni.
@@ -656,11 +791,3 @@ Per il Regno in Europa.
 Il 1° gen. 1986 l’Isola di Aruba, che faceva parte delle Antille Olandesi, ha ottenuto
 l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
 unicamente sulle relazioni di diritto costituzionale interne al Regno.
-
-9
-
-0.518.523
-
-10
-
-Protezione delle vittime della guerra

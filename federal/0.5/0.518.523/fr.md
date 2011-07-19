@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocole additionnel du 8 décembre 2005 aux Conventions de Genève du 12 août 1949 relatif à l'adoption d'un signe distinctif additionnel (Protocole III) (avec annexe)"
 lang: "fr"
-version: "2010-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20100726/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20100726-fr-pdf-a.pdf"
+version: "2011-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20110720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20110720-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 14 juillet 2006
 Entré en vigueur pour la Suisse le 14 janvier 2007
 
-(Etat le 26 juillet 2010)
+(Etat le 20 juillet 2011)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -108,7 +108,7 @@ cette utilisation est susceptible de renforcer leur protection.
 
 2
 
-Adoption d'un signe distinctif additionnel - prot. III
+Adoption d'un signe distinctif additionnel. Prot. III
 
 Art. 3
 
@@ -221,7 +221,7 @@ cette Partie de son instrument de ratification ou d’adhésion.
 
 4
 
-Adoption d'un signe distinctif additionnel - prot. III
+Adoption d'un signe distinctif additionnel. Prot. III
 
 Art. 12
 
@@ -315,7 +315,7 @@ Genève.
 
 RS 0.120
 
-Adoption d'un signe distinctif additionnel - prot. III
+Adoption d'un signe distinctif additionnel. Prot. III
 
 0.518.523
 Annexe
@@ -338,15 +338,17 @@ Incorporation selon l’art. 3
 
 Protection des victimes de la guerre
 
-Champ d’application le 26 juillet 20108
+Champ d’application le 20 juillet 20118
 Etats parties
 
 Ratification
 
 Albanie
 Allemagne
+Argentine
 Australie
 Autriche
+Bélarus
 Belize
 Brésil
 Bulgarie
@@ -357,6 +359,7 @@ Costa Rica
 Croatie
 Danemark
 El Salvador
+Espagne
 Estonie
 Etats-Unis
 Fidji
@@ -380,14 +383,13 @@ Mexique
 Moldova*
 Monaco
 Nicaragua
-Norvège
-Ouganda
-Paraguay
 
 6 février
 17 juin
+16 mars
 15 juillet
 3 juin
+31 mars
 3 avril
 28 août
 13 septembre
@@ -398,6 +400,7 @@ Paraguay
 13 juin
 25 mai
 12 septembre
+10 décembre
 28 février
 8 mars
 30 juillet
@@ -421,9 +424,6 @@ Paraguay
 19 août
 12 mars
 2 avril
-13 juin
-21 mai
-13 octobre
 
 8
 
@@ -433,8 +433,10 @@ Entrée en vigueur
 
 2008 A
 2009
+2011
 2009
 2009
+2011 A
 2007 A
 2009
 2006
@@ -445,6 +447,7 @@ Entrée en vigueur
 2007
 2007
 2007
+2010
 2008
 2007
 2008 A
@@ -468,14 +471,13 @@ Entrée en vigueur
 2008
 2007
 2009
-2006
-2008 A
-2008
 
 6 août
 17 décembre
+16 septembre
 15 janvier
 3 décembre
+30 septembre
 3 octobre
 28 février
 13 mars
@@ -486,6 +488,7 @@ Entrée en vigueur
 13 décembre
 25 novembre
 12 mars
+10 juin
 28 août
 8 septembre
 30 janvier
@@ -509,14 +512,13 @@ Entrée en vigueur
 19 février
 12 septembre
 2 octobre
-14 janvier
-21 novembre
-13 avril
 
 2008
 2009
+2011
 2010
 2009
+2011
 2007
 2010
 2007
@@ -527,6 +529,7 @@ Entrée en vigueur
 2007
 2007
 2008
+2011
 2008
 2007
 2009
@@ -549,75 +552,119 @@ Entrée en vigueur
 2009
 2009
 2007
-2009
-2007
-2008
 2009
 
-RO 2007 196 3929, 2008 665, 2009 2547, 2010 29 et 3529.
+RO 2007 196 3929, 2008 665, 2009 2547, 2010 29 3529 et 2011 3681.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
 0.518.523
 
-Adoption d'un signe distinctif additionnel - prot. III
+Adoption d'un signe distinctif additionnel. Prot. III
 
 Etats parties
 
 Ratification
 
-Pays-Basa
-Antilles-néerlandaises
-Arubab
+Norvège
+13 juin
+Ouganda
+21 mai
+Paraguay
+13 octobre
+Pays-Bas a
+13 décembre
+Aruba b
+13 décembre
+Curaçao
+13 décembre
+Sint Maarten
+13 décembre
 Philippines
-Pologne
-République dominicaine
-République tchèque
-Royaume-Uni
-Saint-Marin
-Singapour
-Slovaquie
-Slovénie
-Suisse
-Ukraine
-
-13 décembre
-13 décembre
-13 décembre
 22 août
+Pologne
 26 octobre
+République dominicaine
 1er avril
+République tchèque
 23 mai
+Royaume-Uni
 23 octobre
+Akrotiri et Dhekelia
+15 juin
+Anguilla
+15 juin
+Bermudes
+15 juin
+Guernesey
+15 juin
+Géorgie du Sud et
+Iles Sandwich du Sud
+15 juin
+Ile de Man
+15 juin
+Iles Cayman
+15 juin
+Iles Falkland
+15 juin
+Iles Pitcairn (Ducie, Oeno,
+Henderson et Pitcairn)
+15 juin
+Iles Turques et Caïques
+15 juin
+Iles Vierges britanniques
+15 juin
+Montserrat
+15 juin
+Sainte-Hélène et dépendances
+(Ascension et Tristan da
+Cunha)
+15 juin
+Territoire antarctique britannique 15 juin
+Territoire britannique de l’Océan
+Indien
+15 juin
+Saint-Marin
 22 juin
+Serbie
+18 août
+Singapour
 7 juillet
+Slovaquie
 30 mai
+Slovénie
 10 mars
+Suisse
 14 juillet
+Ukraine
 19 janvier
-
 *
 
 a
-b
 
 Entrée en vigueur
 
 2006
-2006
-2006
-2006
-2009
-2009
-2007
-2009
-2007
-2008
-2007
+2008 A
 2008
 2006
-2010
+2006
+2006
+2006
+2006
+2009
+2009
+2007
+2009
+2011
+2011
+2011
+2011
 
+14 janvier
+21 novembre
+13 avril
+13 juin
 13 juin
 13 juin
 13 juin
@@ -626,13 +673,15 @@ Entrée en vigueur
 1er octobre
 23 novembre
 23 avril
-22 décembre
-7 janvier
-30 novembre
-10 septembre
-14 janvier
-19 juillet
+15 décembre
+15 décembre
+15 décembre
+15 décembre
 
+2007
+2008
+2009
+2007
 2007
 2007
 2007
@@ -641,7 +690,71 @@ Entrée en vigueur
 2009
 2007
 2010
+2011
+2011
+2011
+2011
+
+2011
+2011
+2011
+2011
+
+15 décembre
+15 décembre
+15 décembre
+15 décembre
+
+2011
+2011
+2011
+2011
+
+2011
+2011
+2011
+2011
+
+15 décembre
+15 décembre
+15 décembre
+15 décembre
+
+2011
+2011
+2011
+2011
+
+2011
+2011
+
+15 décembre
+15 décembre
+
+2011
+2011
+
+2011
 2007
+2010
+2008
+2007
+2008
+2006
+2010
+
+15 décembre
+22 décembre
+18 février
+7 janvier
+30 novembre
+10 septembre
+14 janvier
+19 juillet
+
+2011
+2007
+2011
 2009
 2007
 2008
@@ -654,14 +767,22 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes pourront 
 de la Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
 Pour le Royaume en Europe.
-Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
-autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
-fonctionnement des relations constitutionnelles internes au sein du Royaume.
 
 9
 
 0.518.523
 
+Etats parties
+b
+
 10
 
 Protection des victimes de la guerre
+
+Ratification
+
+Entrée en vigueur
+
+Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
+autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
+fonctionnement des relations constitutionnelles internes au sein du Royaume.
