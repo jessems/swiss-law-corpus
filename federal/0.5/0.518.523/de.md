@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Zusatzprotokoll vom 8. Dezember 2005 zu den Genfer Abkommen vom 12. August 1949 über die Annahme eines zusätzlichen Schutzzeichens (Protokoll III)"
 lang: "de"
-version: "2010-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20100726/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20100726-de-pdf-a.pdf"
+version: "2011-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20110720/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20110720-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. Juli 2006
 In Kraft getreten für die Schweiz am 14. Januar 2007
 
-(Stand am 26. Juli 2010)
+(Stand am 20. Juli 2011)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -336,7 +336,7 @@ Einfügung in Übereinstimmung mit Art. 3
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 26. Juli 20109
+Geltungsbereich am 20. Juli 20119
 Vertragsstaaten
 
 Ratifikation
@@ -345,7 +345,9 @@ Beitritt (B)
 Inkrafttreten
 
 Albanien
+Argentinien
 Australien
+Belarus
 Belize
 Brasilien
 Bulgarien
@@ -378,15 +380,15 @@ Mexiko
 Moldau*
 Monaco
 Nicaragua
-Niederlandea
-Arubab
-Niederländische Antillen
-Norwegen
 
 6. Februar
 2008 B
+16. März
+2011
 15. Juli
 2009
+31. März
+2011 B
 3. April
 2007 B
 28. August
@@ -444,16 +446,13 @@ Norwegen
 2007
 2. April
 2009
-13. Dezember 2006
-13. Dezember 2006
-13. Dezember 2006
-13. Juni
-2006
 
 6. August
 2008
+16. September 2011
 15. Januar
 2010
+30. September 2011
 3. Oktober
 2007
 28. Februar
@@ -510,20 +509,12 @@ Norwegen
 12. September 2007
 2. Oktober
 2009
-13. Juni
-2007
-13. Juni
-2007
-13. Juni
-2007
-14. Januar
-2007
 
 9
 
 8
 
-AS 2007 196 3929, 2008 665, 2009 2547, 2010 29 und 3529.
+AS 2007 196 3929, 2008 665, 2009 2547, 2010 29 3529 und 2011 3681.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
 (http://www.eda.admin.ch/vertraege).
 
@@ -538,12 +529,19 @@ Beitritt (B)
 
 Inkrafttreten
 
+Niederlandea
+Arubab
+Curaçao
+Sint Maarten
+Norwegen
 Österreich
 Paraguay
 Philippinen
 Polen
 San Marino
 Schweiz
+Serbien
+Spanien
 Singapur
 Slowakei
 Slowenien
@@ -553,8 +551,33 @@ Ukraine
 Ungarn
 Vereinigte Staaten
 Vereinigtes Königreich
-Zypern
+Akrotiri und Dhekelia
+Anguilla
+Bermudas
+Britische Jungferninseln
+Britisches Antarktis-Territorium
+Britisches Territorium im
+Indischen Ozean
+Falklandinseln
+Guernsey
+Insel Man
+Kaimaninseln
+Montserrat
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+Südgeorgien und Südliche
+Sandwichinseln
+Turks- und Caicosinseln
 
+13. Dezember 2006
+13. Dezember 2006
+13. Dezember 2006
+13. Dezember 2006
+13. Juni
+2006
 3. Juni
 2009
 13. Oktober
@@ -567,6 +590,9 @@ Zypern
 2007
 14. Juli
 2006
+18. August
+2010
+10. Dezember 2010
 7. Juli
 2008
 30. Mai
@@ -582,10 +608,17 @@ Zypern
 15. November 2006
 8. März
 2007
-23. Oktober
-2009
-27. November 2007
 
+13. Juni
+2007
+13. Juni
+2007
+13. Juni
+2007
+13. Juni
+2007
+14. Januar
+2007
 3. Dezember 2009
 13. April
 2009
@@ -596,6 +629,10 @@ Zypern
 22. Dezember 2007
 14. Januar
 2007
+18. Februar
+2011
+10. Juni
+2011
 7. Januar
 2009
 30. November 2007
@@ -607,29 +644,100 @@ Zypern
 15. Mai
 2007
 8. September 2007
-23. April
-2010
+
+15. Juni
+15. Juni
+15. Juni
+15. Juni
+15. Juni
+
+2011
+2011
+2011
+2011
+2011
+
+15. Dezember 2011
+15. Dezember 2011
+15. Dezember 2011
+15. Dezember 2011
+15. Dezember 2011
+
+15. Juni
+15. Juni
+15. Juni
+15. Juni
+15. Juni
+15. Juni
+
+2011
+2011
+2011
+2011
+2011
+2011
+
+15. Dezember 2011
+15. Dezember 2011
+15. Dezember 2011
+15. Dezember 2011
+15. Dezember 2011
+15. Dezember 2011
+
+15. Juni
+
+2011
+
+15. Dezember 2011
+
+15. Juni
+
+2011
+
+15. Dezember 2011
+
+15. Juni
+15. Juni
+
+2011
+2011
+
+15. Dezember 2011
+15. Dezember 2011
+
+9
+
+0.518.523
+
+Schutz der Kriegsopfer
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Zypern
+
+27. November 2007
+
 27. Mai
-2008
 
 *
 
 a
 b
 
+10
+
+2008
+
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die Texte können
 auf der Internetseite des Depositars www.eda.admin.ch/depositar eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa.
-Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die
-innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur
-die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande.
-
-9
-
-0.518.523
-
-10
-
-Schutz der Kriegsopfer
+Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
+die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der
+Niederlande.
