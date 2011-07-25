@@ -4,8 +4,8 @@ sr: "946.231.128.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/60"
 title: "Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de certaines personnes originaires de la Côte d'Ivoire"
 lang: "fr"
-version: "2011-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110531-fr-pdf-a.pdf"
+version: "2011-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110726/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110726-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de certaines personnes
 originaires de la Côte d’Ivoire
-du 19 janvier 2011 (Etat le 31 mai 2011)
+du 19 janvier 2011 (Etat le 26 juillet 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -189,8 +189,9 @@ paix et de réconciliation par l’incitation publique à la haine et à la viol
 
 4
 
-Mise à jour selon le ch. I des O du DFAE du 15 fév. 2011 (RO 2011 659) et du
-31 mai 2011, en vigueur depuis le 31 mai 2011 (RO 2011 2421).
+Mise à jour selon le ch. I des O du DFAE du 15 fév. 2011 (RO 2011 659),
+du 31 mai 2011 (RO 2011 2421) et du 26 juillet 2011, en vigueur depuis le 26 juillet 2011
+(RO 2011 3571).
 
 Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
 
@@ -729,31 +730,6 @@ Né le 13 juillet 1960, à Akoupé; numéro de passeport: 04LE10026 (expiration 
 Directeur général de la Banque nationale d’investissement (BNI): personnalité refusant de se
 placer sous l’autorité du Président démocratiquement élu; contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
 
-14
-
-Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
-
-946.231.128.9
-
 B. Personnes morales, entités et organismes
-1 à 8 ...
-9. APROCANCI (l’Association des Producteurs de Caoutchouc Naturel de Côte
-d’Ivoire)
-Cocody II Plateau Boulevard Latrille – Sicogi, bloc A Bâtiment D 1er étage
-Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
-
-10. SOGEPE (Société de gestion du patrimoine de l’électricité)
-Abidjan Plateau, Place de la République – Immeuble EECI, 15ème étage
-Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
-
-11. RTI (Radiodiffusion Télévision ivoirienne)
-Cocody Boulevard des Martyrs, 08 - BP 883 - Abidjan 08 - Côte d’Ivoire
-Incitation publique à la haine et à la violence par la participation à des campagnes de désinformation en rapport avec l’élection présidentielle de 2010.
-
-15
-
-946.231.128.9
-
-16
-
-Commerce extérieur
+...
+14
