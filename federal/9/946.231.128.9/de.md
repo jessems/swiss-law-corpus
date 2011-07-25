@@ -4,8 +4,8 @@ sr: "946.231.128.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/60"
 title: "Verordnung vom 19. Januar 2011 über Massnahmen gegen gewisse Personen aus Côte d'Ivoire"
 lang: "de"
-version: "2011-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110531/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110531-de-pdf-a.pdf"
+version: "2011-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110726/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110726-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ aus Côte d’Ivoire
 
 946.231.128.9
 
-vom 19. Januar 2011 (Stand am 31. Mai 2011)
+vom 19. Januar 2011 (Stand am 26. Juli 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -180,8 +180,9 @@ durch Beteiligung an Desinformationskampagnen im Zusammenhang mit den Präsident
 
 4
 
-Bereinigt gemäss Ziff. I der V des EDA vom 15. Febr. 2011 (AS 2011 659) und vom
-31. Mai 2011, in Kraft seit 31. Mai 2011 (AS 2011 2421).
+Bereinigt gemäss Ziff. I der V des EDA vom 15. Febr. 2011 (AS 2011 659), vom
+31. Mai 2011 (AS 2011 2421) und vom 26. Juli 2011, in Kraft seit 26. Juli 2011
+(AS 2011 3571).
 
 Massnahmen gegen gewisse Personen aus Côte d’Ivoire
 
@@ -682,23 +683,6 @@ Massnahmen gegen gewisse Personen aus Côte d’Ivoire
 946.231.128.9
 
 B. Juristische Personen, Organisationen und Einrichtungen
-1.–8. …
-9. APROCANCI (l’Association des Producteurs de Caoutchouc Naturel de Côte
-d’Ivoire – Vereinigung der Naturkautschuk-Erzeuger von Côte d’Ivoire)
-Cocody-II-Plateau Boulevard Latrille – Sicogi, Block A Gebäude D 1. Etage
-Trägt zur Finanzierung der unrechtmässigen Regierung von Laurent Gbagbo bei.
-
-10. SOGEPE (Société de gestion du patrimoine de l’électricité – Gesellschaft für
-die Verwaltung der Elektrizitätsanlagen)
-Abidjan Plateau, Place de la République – Gebäude «EECI», 15. Etage
-Trägt zur Finanzierung der unrechtmässigen Regierung von Laurent Gbagbo bei.
-
-11. RTI (Radiodiffusion Télévision ivoirienne – Ivorische Fernseh- und
-Rundfunkanstalt)
-Cocody Boulevard des Martyrs, 08 – BP 883 – Abidjan 08 – Côte d’Ivoire
-Öffentliche Aufstachelung zu Hass und Gewalt durch Beteiligung an Desinformationskampagnen im Zusammenhang mit der Präsidentschaftswahl von 2010.
-
-12. und 13. …
 
 15
 

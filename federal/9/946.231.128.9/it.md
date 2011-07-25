@@ -4,8 +4,8 @@ sr: "946.231.128.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/60"
 title: "Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Costa d'Avorio"
 lang: "it"
-version: "2011-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110531/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110531-it-pdf-a.pdf"
+version: "2011-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110726/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110726-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti di talune
 persone originarie della Costa d’Avorio
-del 19 gennaio 2011 (Stato 31 maggio 2011)
+del 19 gennaio 2011 (Stato 26 luglio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -37,9 +37,6 @@ Art. 2
 Definizioni
 
 Nella presente ordinanza s’intende per:
-
-1
-
 a.
 
 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
@@ -54,6 +51,7 @@ l’utilizzazione degli averi, fatte salve le normali operazioni amministrative
 effettuate dagli istituti finanziari;
 
 RU 2011 367
+1
 RS 101
 
 1
@@ -182,8 +180,8 @@ movimenti repressivi e intimidatori.
 
 4
 
-Aggiornato dai n. I delle O del DFAE del 15 feb. 2011 (RU 2011 659) e dal 31 mag.
-2011, in vigore dal 31 mag. 2011 (RU 2011 2421).
+Aggiornato dai n. I delle O del DFAE del 15 feb. 2011 (RU 2011 659), dal 31 mag. 2011
+(RU 2011 2421) e del 26 lug. 2011, in vigore dal 26 lug. 2011 (RU 2011 3571).
 
 Provvedimenti nei confronti di talune persone
 originarie della Costa d’Avorio
@@ -699,23 +697,6 @@ originarie della Costa d’Avorio
 946.231.128.9
 
 B. Persone giuridiche, entità e organismi
-1. a 8
-...
-
-9. APROCANCI (Association des Producteurs de Caoutchouc Naturel de Côte
-d’Ivoire)
-Cocody II Plateau Boulevard Latrille – Sicogi, isolato A, palazzo D, 1° piano
-Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
-
-10. SOGEPE (Société de gestion du patrimoine de l’électricité)
-Abidjan Plateau, Place de la République – Palazzo EECI, 15° piano
-Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
-
-11. RTI (Radio Televisione Ivoriana)
-Cocody Boulevard des Martyrs, 08 – BP 883 – Abidjan 08 – Costa d’Avorio
-Istigazione pubblica all’odio e alla violenza mediante implicazione in campagne di disinformazione sulle elezioni presidenziali del 2010.
-
-12. e 13
 ...
 
 15
