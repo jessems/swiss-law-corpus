@@ -4,8 +4,8 @@ sr: "0.311.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/42/200_220_214"
 title: "Convenzione internazionale del 12 settembre 1923 per la repressione della circolazione e del traffico delle pubblicazioni oscene (con Atto finale)"
 lang: "it"
-version: "2006-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/200_220_214/20060919/it/pdf-a/fedlex-data-admin-ch-eli-cc-42-200_220_214-20060919-it-pdf-a.pdf"
+version: "2011-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/200_220_214/20110726/it/pdf-a/fedlex-data-admin-ch-eli-cc-42-200_220_214-20110726-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,14 +21,16 @@ Approvata dall’Assemblea federale il 19 giugno 19252
 Istrumento di ratificazione depositato dalla Svizzera il 20 gennaio 1926
 Entrata in vigore per la Svizzera il 1° febbraio 1926
 
-(Stato 21 novembre 2006)
+(Stato 26 luglio 2011)
 
-L’Albania, la Germania, l’Austria, il Belgio, il Brasile, l’Impero Britannico (con
-l’Unione Sud-Africana, la Nuova Zelanda, l’India e lo Stato libero dell’Irlanda), la
-Bulgaria, la Cina, la Colombia, Costa Rica, Cuba, la Danimarca, la Spagna, la Finlandia, la Francia, la Grecia, Haïti, l’Honduras, l’Ungheria, l’Italia, il Giappone, la
-Lettonia, la Lituania, il Lussemburgo, Monaco, il Panama, i Paesi Bassi, la Persia, la
-Polonia (con Danzica), il Portogallo, la Rumenia, il Salvador, il Regno dei Serbi,
-Croati e Sloveni, il Siam, la Svizzera, la Cecoslovacchia, la Turchia e l’Uruguay;
+L’Albania, la Germania, l’Austria, il Belgio, il Brasile, l’Impero Britannico
+(con l’Unione Sud-Africana, la Nuova Zelanda, l’India e lo Stato libero
+dell’Irlanda), la Bulgaria, la Cina, la Colombia, Costa Rica, Cuba, la Danimarca,
+la Spagna, la Finlandia, la Francia, la Grecia, Haïti, l’Honduras, l’Ungheria,
+l’Italia, il Giappone, la Lettonia, la Lituania, il Lussemburgo, Monaco, il Panama,
+i Paesi Bassi, la Persia, la Polonia (con Danzica), il Portogallo, la Rumenia,
+il Salvador, il Regno dei Serbi, Croati e Sloveni, il Siam, la Svizzera,
+la Cecoslovacchia, la Turchia e l’Uruguay;
 animati dal comune desiderio di dare la maggior efficacia possibile alla repressione
 della circolazione e del traffico delle pubblicazioni oscene,
 avendo accettato l’invito del Governo della Repubblica francese di prendere parte a
@@ -37,8 +39,12 @@ osservazioni fatte dai diversi Stati, nonché per elaborare e firmare un testo d
 di Convenzione,
 hanno nominato plenipotenziari a questo scopo:
 (Seguono i nomi dei plenipotenziari)
-i quali, comunicatisi i loro pieni poteri, trovati in buona e debita forma, e presa conoscenza dell’Atto finale della Conferenza e dell’Accordo del 4 maggio 19103,
+i quali, comunicatisi i loro pieni poteri, trovati in buona e debita forma, e presa
+conoscenza dell’Atto finale della Conferenza e dell’Accordo del 4 maggio 19103,
 hanno stipulato la seguente Convenzione:
+Art. I
+Le Alte Parti contraenti convengono di prendere tutte le misure per scoprire, perseguire e punire chiunque si renda colpevole di uno degli atti enumerati qui sotto e di
+conseguenza risolvono che
 
 CS 12 9; FF 1924 III 1077 ediz. ted. 1103 ediz. franc.
 1
@@ -58,9 +64,6 @@ RS 0.311.41
 
 Repressione di taluni reati
 
-Art. I
-Le Alte Parti contraenti convengono di prendere tutte le misure per scoprire, perseguire e punire chiunque si renda colpevole di uno degli atti enumerati qui sotto e di
-conseguenza risolvono che
 Dev’essere punito4 il fatto:
 1.
 
@@ -70,7 +73,8 @@ osceni, allo scopo di farne commercio o distribuzione, o di esporli pubblicament
 
 2.
 
-d’importare, di trasportare, di esportare o di far importare, trasportare o esportare, agli scopi di cui sopra, i suddetti scritti, disegni, incisioni, pitture,
+d’importare, di trasportare, di esportare o di far importare, trasportare o
+esportare, agli scopi di cui sopra, i suddetti scritti, disegni, incisioni, pitture,
 stampati, immagini, affissi, emblemi, fotografie, pellicole cinematografiche
 o altri oggetti osceni, o di metterli in qualsiasi modo in circolazione;
 
@@ -87,7 +91,8 @@ qualsiasi degli atti punibili enumerati qui sopra; di annunziare o di far conosc
 emblemi, fotografie, pellicole cinematografiche o altri oggetti osceni.
 
 Art. II
-Gl’individui che avranno commesso una delle infrazioni previste all’articolo I saranno giudicati dai tribunali del paese contraente dove sarà stato perpetrato sia il
+Gl’individui che avranno commesso una delle infrazioni previste all’articolo I
+saranno giudicati dai tribunali del paese contraente dove sarà stato perpetrato sia il
 reato, sia uno degli atti che sono elementi costitutivi del reato. Essi saranno pure
 giudicabili, quando la sua legislazione lo permetta5, dai tribunali del paese contraente di cui sono sudditi, se vi sono trovati, quand’anche gli elementi costitutivi del
 reato fossero stati perpetrati fuori del suo territorio.
@@ -95,7 +100,6 @@ Spetta però a ciascuna Parte contraente applicare la massima non bis in idem6 s
 Art. III
 La trasmissione delle commissioni rogatorie relative alle infrazioni contemplate
 dalla presente Convenzione si farà:
-1.
 
 4
 5
@@ -103,24 +107,27 @@ dalla presente Convenzione si farà:
 
 2
 
+1.
+
 sia per comunicazione diretta tra le autorità giudiziarie;
-
-Vedi l’art. 197 CP (RS 311.0).
-Vedi l’art. 6 CP (RS 311.0).
-Per l’interpretazione di questa massima vedi il n. 3 delle dichiarazioni dell’Atto finale, qui
-di seguito.
-
-Repressione delle pubblicazioni oscene – Conv. del 1923
 
 2.
 
+sia per il tramite dell’agente diplomatico o consolare del paese richiedente
+nel paese richiesto. Quest’agente manderà direttamente la commissione
+rogatoria all’autorità giudiziaria competente o a quella designata dal Governo del paese richiesto e riceverà direttamente da questa autorità i documenti
+accertanti l’esecuzione della commissione rogatoria.
+
+Vedi l’art. 197 CP (RS 311.0).
+Vedi l’art. 6 CP (RS 311.0).
+Per l’interpretazione di questa massima vedi il n. 3 delle dichiarazioni dell’Atto finale,
+qui di seguito.
+
+Circolazione e traffico delle pubblicazioni oscene
+
 0.311.42
 
-sia per il tramite dell’agente diplomatico o consolare del paese richiedente
-nel paese richiesto. Quest’agente manderà direttamente la commissione rogatoria all’autorità giudiziaria competente o a quella designata dal Governo
-del paese richiesto e riceverà direttamente da questa autorità i documenti accertanti l’esecuzione della commissione rogatoria.
 In questi due casi si manderà sempre, in pari tempo, copia della commissione rogatoria all’autorità superiore del paese richiesto;
-
 3.
 
 sia per via diplomatica.
@@ -138,9 +145,12 @@ da un traduttore-giurato dello Stato richiesto.
 L’esecuzione delle commissioni rogatorie non potrà dar luogo al rimborso di tasse o
 spese di qualsiasi natura.
 Nessuna stipulazione del presente articolo potrà essere interpretata come costituente,
-da parte delle Parti contraenti, un impegno di ammettere, per quanto concerne il sistema delle prove in materia di repressione, una derogazione alle loro leggi.
+da parte delle Parti contraenti, un impegno di ammettere, per quanto concerne il
+sistema delle prove in materia di repressione, una derogazione alle loro leggi.
 Art. IV
-Le Parti contraenti la cui legislazione non fosse, fin da ora, sufficiente per dare effetto alla presente Convenzione, s’impegnano a prendere o a proporre ai loro rispettivi legislatori i provvedimenti necessari a questo riguardo.
+Le Parti contraenti la cui legislazione non fosse, fin da ora, sufficiente per dare
+effetto alla presente Convenzione, s’impegnano a prendere o a proporre ai loro
+rispettivi legislatori i provvedimenti necessari a questo riguardo.
 Art. V
 Le Parti contraenti la cui legislazione non sarà fin da ora sufficiente, convengono di
 prevedere in essa delle perquisizioni nei luoghi in cui vi sia ragione di credere che si
@@ -150,9 +160,16 @@ immagini, affissi, emblemi, fotografie, pellicole cinematografiche o altri ogget
 osceni e di prevederne pure il sequestro, la confisca e la distruzione.7
 Art. VI
 Le Parti contraenti convengono che, in caso d’infrazione alle disposizioni dell’articolo I, commessa sul territorio di una di esse, quando vi sia ragione di credere che
+gli oggetti dell’infrazione sono stati fabbricati sul territorio o importati dal territorio
+d’un’altra Parte, l’autorità designata, in virtù dell’Accordo del 4 maggio 19108,
+denunzierà immediatamente i fatti all’autorità di quest’altra Parte e le fornirà in pari
+tempo delle informazioni complete, per permetterle di prendere le misure necessarie.
+
 7
+8
 
 Vedi gli art. 69 e 197 CP (RS 311.0).
+RS 0.311.41
 
 3
 
@@ -160,9 +177,6 @@ Vedi gli art. 69 e 197 CP (RS 311.0).
 
 Repressione di taluni reati
 
-gli oggetti dell’infrazione sono stati fabbricati sul territorio o importati dal territorio
-d’un’altra Parte, l’autorità designata, in virtù dell’Accordo del 4 maggio 19108, denunzierà immediatamente i fatti all’autorità di quest’altra Parte e le fornirà in pari
-tempo delle informazioni complete, per permetterle di prendere le misure necessarie.
 Art. VII
 La presente Convenzione, i cui testi francese e inglese faranno stato, porterà la data
 di questo giorno e sarà, fino al 31 marzo 1924, aperta alla firma di ogni Stato rappresentato alla Conferenza, di ogni Membro della Società delle Nazioni e di ogni
@@ -170,8 +184,9 @@ Stato a cui il Consiglio della Società delle Nazioni avrà, a questo scopo, com
 un esemplare della presente Convenzione.
 Art. VIII
 La presente Convenzione è soggetta a ratificazione. Gli atti di ratificazione saranno
-trasmessi al Segretario generale della Società delle Nazioni, che ne notificherà il deposito ai Membri della Società delle Nazioni firmatari della Convenzione, come pure
-agli altri Stati firmatari.
+trasmessi al Segretario generale della Società delle Nazioni, che ne notificherà il
+deposito ai Membri della Società delle Nazioni firmatari della Convenzione, come
+pure agli altri Stati firmatari.
 Il Segretario generale della Società delle Nazioni comunicherà immediatamente al
 Governo della Repubblica Francese copia certificata conforme di qualunque atto
 riferentesi alla presente Convenzione.
@@ -187,25 +202,26 @@ della Società delle Nazioni firmatari della Convenzione, come pure agli altri S
 firmatari.
 Art. X
 La ratificazione della presente Convenzione come pure l’accessione ad essa implicheranno, di pieno diritto e senza notificazione speciale, l’adesione concomitante ed
-8
-9
-10
-
-4
-
-RS 0.311.41
-[RU 36 631]
-Dopo lo scioglimento della Società delle Nazioni, incaricato delle funzioni
-qui menzionate è il Segretariato generale delle Nazioni Unite (FF 1946 II 1222 1227 e
-segg. ediz. ted. 1181 1187 e segg. ediz. franc.).
-
-Repressione delle pubblicazioni oscene – Conv. del 1923
-
-0.311.42
-
 intiera all’Accordo del 4 maggio 191011, che entrerà in vigore lo stesso giorno che la
 Convenzione, nel complesso dello Stato o del Membro della Società delle Nazioni
 che ratifica o che accede.
+
+9
+10
+
+11
+
+4
+
+[RU 36 631]
+Dopo lo scioglimento della Società delle Nazioni, incaricato delle funzioni qui menzionate è il Segretariato generale delle Nazioni Unite (FF 1946 II 1222 1227 e segg. ediz.
+ted. 1181 1187 e segg. ediz. franc.).
+RS 0.311.41
+
+Circolazione e traffico delle pubblicazioni oscene
+
+0.311.42
+
 Non si derogherà tuttavia, con la disposizione precedente, all’articolo IV
 dell’Accordo succitato del 4 maggio 1910, che resta applicabile nel caso in cui uno
 Stato preferisse fare atto d’adesione solo al detto Accordo.
@@ -224,9 +240,11 @@ La denunzia della presente Convenzione non implicherà di pieno diritto la denun
 concomitante dell’Accordo del 4 maggio 191014, salvo che ne sia fatta espressa
 menzione nell’atto di notificazione.
 Art. XIII
-Ciascun Membro della Società delle Nazioni o Stato firmatario o accedente può dichiarare che la sua firma o la sua accessione non impegna, sia il complesso, sia alcuno de’ suoi protettorati, colonie, possedimenti d’oltre mare, o territori soggetti alla
-sua sovranità o alla sua autorità e può, più tardi, accedere separatamente in nome di
-uno qualsiasi de’ suoi protettorati, colonie, possedimenti d’oltre mare o territori
+Ciascun Membro della Società delle Nazioni o Stato firmatario o accedente può
+dichiarare che la sua firma o la sua accessione non impegna, sia il complesso, sia
+alcuno de’ suoi protettorati, colonie, possedimenti d’oltre mare, o territori soggetti
+alla sua sovranità o alla sua autorità e può, più tardi, accedere separatamente in nome
+di uno qualsiasi de’ suoi protettorati, colonie, possedimenti d’oltre mare o territori
 esclusi con questa dichiarazione.
 La denunzia potrà pure avvenire separatamente per ciascun protettorato, colonia,
 possedimento d’oltre mare o territorio soggetto alla sovranità o autorità dello Stato
@@ -234,15 +252,18 @@ di cui si tratta; le disposizioni dell’articolo XII si applicheranno a questa 
 Art. XIV
 Il Segretario generale della Società delle Nazioni15 terrà un elenco speciale indicante
 quali Parti hanno firmato la Convenzione, quali l’hanno ratificata, quali vi hanno
-11
+acceduto e quali l’hanno denunziata. Questo elenco potrà essere consultato in ogni
+tempo dai Membri della Società delle Nazioni o da qualsiasi altro Stato firmatario o
+accedente. Esso sarà pubblicato il più spesso possibile.
 12
 13
 14
+15
 
-RS 0.311.41
 Vedi la nota all’art. IX.
 Vedi la nota all’art. IX.
 RS 0.311.41
+Vedi la nota all’art. IX.
 
 5
 
@@ -250,16 +271,14 @@ RS 0.311.41
 
 Repressione di taluni reati
 
-acceduto e quali l’hanno denunziata. Questo elenco potrà essere consultato in ogni
-tempo dai Membri della Società delle Nazioni o da qualsiasi altro Stato firmatario o
-accedente. Esso sarà pubblicato il più spesso possibile.
 Art. XV
 Tutte le controversie che potessero nascere tra le Parti contraenti circa
 l’interpretazione o l’applicazione della presente Convenzione saranno, in quanto non
 possano essere risolte con trattative dirette, rinviate per la decisione alla Corte permanente di Giustizia internazionale16. Se le Parti tra le quali nasce una controversia,
 o una di esse non avessero firmato o accettato il processo verbale di firma della
 Corte permanente di Giustizia internazionale17, la loro controversia sarà sottoposta a
-loro piacimento, sia alla Corte permanente di Giustizia internazionale18, sia a un arbitrato.
+loro piacimento, sia alla Corte permanente di Giustizia internazionale18, sia a un
+arbitrato.
 Art. XVI
 Se cinque delle Parti firmatarie o accedenti chiedono la revisione della presente
 Convenzione, il Consiglio della Società delle Nazioni dovrà convocare una Conferenza a questo scopo. In tutti i casi, il Consiglio esaminerà, alla fine di ogni periodo
@@ -269,7 +288,6 @@ Fatto a Ginevra, il dodici settembre millenovecento ventitrè, in due esemplari 
 negli archivi del Governo della Repubblica francese.
 (Seguono le firme)
 
-15
 16
 
 17
@@ -280,7 +298,6 @@ negli archivi del Governo della Repubblica francese.
 
 6
 
-Vedi la nota all’art. IX.
 La Corte permanente di Giustizia internazionale è stata sciolta con Risoluzione dell’
 Assemblea della Società delle Nazioni del 18 apr. 1946 (FF 1946 II 1227 ediz. ted. 1186
 ediz. franc.) e sostituita dalla Corte internazionale di Giustizia (RS 0.120).
@@ -292,7 +309,7 @@ Assemblea della Società delle Nazioni del 18 apr. 1946 (FF 1946 II 1227 ediz. t
 ediz. franc.) e sostituita dalla Corte internazionale di Giustizia (RS 0.120).
 Vedi la nota all’art. IX.
 
-Repressione delle pubblicazioni oscene – Conv. del 1923
+Circolazione e traffico delle pubblicazioni oscene
 
 0.311.42
 
@@ -313,16 +330,17 @@ che potessero essere necessari a questo scopo.
 2.
 
 Il Consiglio della Società è invitato a richiamare l’attenzione di tutti gli Stati
-sull’Accordo internazionale del 191021. Gli Stati che hanno firmato la Convenzione o vi hanno acceduto saranno invitati a mandare ad effetto le sue disposizioni, e gli Stati che non ne fanno ancora parte saranno istantemente
+sull’Accordo internazionale del 191021. Gli Stati che hanno firmato la Convenzione o vi hanno acceduto saranno invitati a mandare ad effetto le sue
+disposizioni, e gli Stati che non ne fanno ancora parte saranno istantemente
 pregati di accedervi il più presto possibile.
 
 3.
 
-Il Consiglio è invitato a comunicare il disegno di Convenzione del 1910, accompagnato da un questionario, a tutti gli Stati, pregandoli di trasmettere le
-loro osservazioni al Segretariato della Società delle Nazioni che, dopo averle
-coordinate, ne trasmetterà l’insieme al Governo francese e lo pregherà, in
-nome del Consiglio, vista l’iniziativa presa da quel Governo nel 1910, di
-convocare, sotto gli auspici della Società, una nuova conferenza che si terrebbe a Ginevra, in occasione della quarta Assemblea, e che sarebbe composta di plenipotenziari incaricati di elaborare un nuovo testo di Convenzione e
+Il Consiglio è invitato a comunicare il disegno di Convenzione del 1910,
+accompagnato da un questionario, a tutti gli Stati, pregandoli di trasmettere
+le loro osservazioni al Segretariato della Società delle Nazioni che, dopo
+averle coordinate, ne trasmetterà l’insieme al Governo francese e lo pregherà, in nome del Consiglio, vista l’iniziativa presa da quel Governo nel 1910,
+di convocare, sotto gli auspici della Società, una nuova conferenza che si terrebbe a Ginevra, in occasione della quarta Assemblea, e che sarebbe composta di plenipotenziari incaricati di elaborare un nuovo testo di Convenzione e
 di procedere alla sua firma.»
 
 I nomi dei delegati plenipotenziari, delegati supplenti, consiglieri tecnici o periti,
@@ -355,68 +373,83 @@ che conveniva redigere una nuova Convenzione, che porta la data del 12 settembre
 1923 ed è seguita dal presente Atto finale.
 La Conferenza ha risolto d’incorporare in questo Atto le dichiarazioni, indicazioni e
 voti seguenti:
-1° Le preme anzi tutto rendere omaggio al Governo della Repubblica francese e
-ringraziarlo dell’iniziativa che ha preso, nel 1910, di riunire una Conferenza
-internazionale allo scopo di cercare i mezzi di combattere la circolazione e il
-traffico delle pubblicazioni oscene. Essa apprezza altamente il valore e
-l’importanza di questa felice iniziativa, senza la quale la questione non sarebbe giunta alla maturità ch’essa presenta ora e che ha permesso che si riuscisse con molto minor pena ad un accordo tra un gran numero di Stati.
-2° Dopo un esame attento della questione se fosse possibile inserire nella Convenzione una definizione della parola «osceno» che tutti gli Stati potessero
-accettare, la Conferenza è giunta a una conclusione negativa e ha riconosciuto, come la Conferenza del 1910, che conveniva riservare a ciascuno Stato la cura di dare a questa parola il significato che gli fosse parso esatto.
-3° La Conferenza ha stimato utile indicare che il principio giuridico non bis in
-idem, al quale allude l’articolo II paragrafo 2, della Convenzione, va inteso
-nel senso che è desiderabile che, salvo in casi eccezionali, l’individuo che
-proverà d’essere stato giudicato definitivamente in un paese contraente e, in
-caso di condanna, di aver scontato o prescritto la sua pena o d’essere stato
-graziato, non possa essere perseguito per il medesimo fatto in un altro paese.
-4° È avviso generale della Conferenza che i reati di offerta, di consegna, di
-vendita o di distribuzione di pubblicazioni oscene dovrebbero essere considerati più gravi quando siano commessi di fronte a minorenni. Non è però
-parso conveniente che la Convenzione dovesse contenere una disposizione a
-questo riguardo.22
-La Conferenza esprime il voto che ogni legislazione stabilisca un aggravamento di pena se l’offerta, la consegna, la vendita o la distribuzione di pubblicazioni oscene è fatta alla gioventù. Spetta a ciascuna legislazione precisare l’età esatta sotto la quale occorre proteggere la gioventù.
-5° La maggior parte delle delegazioni presenti alla Conferenza non hanno creduto possibile incorporare nella Convenzione le disposizioni proposte dal
-Governo francese, concernenti la provocazione all’aborto e la propaganda
-anticoncezionale. I motivi indicati a sostegno di questa opinione erano desunti dal fatto che, mancando istruzioni su di un soggetto così delicato e non
-sembrando, del resto, che quest’ultimo si riconnettesse abbastanza intimamente all’oggetto della Conferenza, le delegazioni non erano in grado di
-pronunziarsi; che, d’altra parte, l’esame della questione, date la sua comples22
+1. Le preme anzi tutto rendere omaggio al Governo della Repubblica francese e
+ringraziarlo dell’iniziativa che ha preso, nel 1910, di riunire una Conferenza internazionale allo scopo di cercare i mezzi di combattere la circolazione e il traffico
+delle pubblicazioni oscene. Essa apprezza altamente il valore e l’importanza di
+questa felice iniziativa, senza la quale la questione non sarebbe giunta alla maturità
+ch’essa presenta ora e che ha permesso che si riuscisse con molto minor pena ad un
+accordo tra un gran numero di Stati.
+2. Dopo un esame attento della questione se fosse possibile inserire nella Convenzione una definizione della parola «osceno» che tutti gli Stati potessero accettare,
+la Conferenza è giunta a una conclusione negativa e ha riconosciuto, come la Conferenza del 1910, che conveniva riservare a ciascuno Stato la cura di dare a questa
+parola il significato che gli fosse parso esatto.
+3. La Conferenza ha stimato utile indicare che il principio giuridico non bis in idem,
+al quale allude l’articolo II paragrafo 2, della Convenzione, va inteso nel senso che è
+desiderabile che, salvo in casi eccezionali, l’individuo che proverà d’essere stato
+giudicato definitivamente in un paese contraente e, in caso di condanna, di aver
+scontato o prescritto la sua pena o d’essere stato graziato, non possa essere perseguito per il medesimo fatto in un altro paese.
+4. È avviso generale della Conferenza che i reati di offerta, di consegna, di vendita o
+di distribuzione di pubblicazioni oscene dovrebbero essere considerati più gravi
+quando siano commessi di fronte a minorenni. Non è però parso conveniente che la
+Convenzione dovesse contenere una disposizione a questo riguardo.22
+La Conferenza esprime il voto che ogni legislazione stabilisca un aggravamento di
+pena se l’offerta, la consegna, la vendita o la distribuzione di pubblicazioni oscene è
+fatta alla gioventù. Spetta a ciascuna legislazione precisare l’età esatta sotto la quale
+occorre proteggere la gioventù.
+5. La maggior parte delle delegazioni presenti alla Conferenza non hanno creduto
+possibile incorporare nella Convenzione le disposizioni proposte dal Governo francese, concernenti la provocazione all’aborto e la propaganda anticoncezionale. I
+motivi indicati a sostegno di questa opinione erano desunti dal fatto che, mancando
+istruzioni su di un soggetto così delicato e non sembrando, del resto, che
+quest’ultimo si riconnettesse abbastanza intimamente all’oggetto della Conferenza,
+le delegazioni non erano in grado di pronunziarsi; che, d’altra parte, l’esame della
+questione, date la sua complessità e le divergenze di vedute ch’essa era ancora
+22
 
 8
 
 Vedi l’art. 197 n. 1 CP (RS 311.0).
 
-Repressione delle pubblicazioni oscene – Conv. del 1923
+Circolazione e traffico delle pubblicazioni oscene
 
 0.311.42
 
-sità e le divergenze di vedute ch’essa era ancora suscettiva di sollevare, avrebbe richiesto un lunghissimo dibattito per il quale mancava il tempo.
-Ciò nondimeno, tutte le delegazioni tengono a dichiarare che riconoscono
-l’alto interesse di questa questione e la sua gravità dal punto di vista sociale
-e morale. È stato formulato l’augurio che venga un giorno in cui le circostanze permettano di esaminare la possibilità d’un accordo internazionale per
-la difesa comune degli Stati contro un flagello sociale che ha provocato, da
-parte della Conferenza del 1910, la dichiarazione seguente: «Tutti i delegati
-di tutti i paesi che partecipano alla Conferenza sono stati unanimi nel segnalare il pericolo che questa immonda propaganda fa correre alle nazioni inaridendo le fonti stesse della vita.» Tuttavia, i delegati della Gran Bretagna e
-dell’Australia hanno fatto delle riserve circa il voto relativo a questo accordo
-internazionale.
-Alcuni delegati hanno fatto osservare che, in quanto questa propaganda possa essere considerata come oscena in se stessa, si applicano i termini
-dell’articolo I.
-6° La delegazione francese ha esposto che, siccome la legislazione francese distingue tra gli stampati e il libro, che non è compreso tra gli stampati ordinari ed è retto da un’altra legge che quella sugli oltraggi ai buoni costumi,
-essa era di conseguenza tenuta a formulare una riserva per quanto concerne
-gli stampati di cui all’articolo I della Convenzione.
-Essa ha pure dichiarato che doveva escludere dalle operazioni di cui
-all’articolo I capoverso 3, tutte quelle che, come lo scambio e il prestito, fossero compiute tra privati.
-Il delegato belga fa osservare che, in virtù d’una regola costituzionale vigente in materia di delitti commessi per mezzo della stampa, quando l’autore
-è conosciuto e domiciliato nel Belgio, l’editore, lo stampatore o il distributore non può essere perseguito.
-Dal canto loro, i delegati della Svezia e della Danimarca, invocando le leggi
-sul commercio librario in vigore nei loro paesi, hanno fatto sapere che dovevano fare, essi pure, una riserva circa il termine «stampati» impiegato
-nell’articolo I.
-7° Sono stati espressi dei desideri intesi a ottenere che le legislazioni dei diversi
-Stati contraenti siano, se occorre, modificate in modo tale che il libro osceno
-rientri negli stampati di cui all’articolo I della Convenzione e che tutti i fatti
-contemplati e repressi da questa Convenzione si applichino al libro osceno
-come agli altri stampati.
-8° La conferenza ha inserito alla fine della Convenzione un articolo che prevede le disposizioni necessarie per procedere alla revisione della Convenzione attuale, nel caso in cui l’esperienza dimostrasse che questa revisione è
-desiderabile. A questo scopo la Conferenza prega il Consiglio della Società
-delle Nazioni di esaminare, alla fine di ogni quinquennio, se sia desiderabile
-convocare una conferenza incaricata di rivedere la Convenzione.
+suscettiva di sollevare, avrebbe richiesto un lunghissimo dibattito per il quale mancava il tempo.
+Ciò nondimeno, tutte le delegazioni tengono a dichiarare che riconoscono l’alto
+interesse di questa questione e la sua gravità dal punto di vista sociale e morale. È
+stato formulato l’augurio che venga un giorno in cui le circostanze permettano di
+esaminare la possibilità d’un accordo internazionale per la difesa comune degli Stati
+contro un flagello sociale che ha provocato, da parte della Conferenza del 1910, la
+dichiarazione seguente: «Tutti i delegati di tutti i paesi che partecipano alla Conferenza sono stati unanimi nel segnalare il pericolo che questa immonda propaganda fa
+correre alle nazioni inaridendo le fonti stesse della vita.» Tuttavia, i delegati della
+Gran Bretagna e dell’Australia hanno fatto delle riserve circa il voto relativo a
+questo accordo internazionale.
+Alcuni delegati hanno fatto osservare che, in quanto questa propaganda possa essere
+considerata come oscena in se stessa, si applicano i termini dell’articolo I.
+6. La delegazione francese ha esposto che, siccome la legislazione francese distingue tra gli stampati e il libro, che non è compreso tra gli stampati ordinari ed è retto
+da un’altra legge che quella sugli oltraggi ai buoni costumi, essa era di conseguenza
+tenuta a formulare una riserva per quanto concerne gli stampati di cui all’articolo I
+della Convenzione.
+Essa ha pure dichiarato che doveva escludere dalle operazioni di cui all’articolo I
+capoverso 3, tutte quelle che, come lo scambio e il prestito, fossero compiute tra
+privati.
+Il delegato belga fa osservare che, in virtù d’una regola costituzionale vigente in
+materia di delitti commessi per mezzo della stampa, quando l’autore è conosciuto e
+domiciliato nel Belgio, l’editore, lo stampatore o il distributore non può essere
+perseguito.
+Dal canto loro, i delegati della Svezia e della Danimarca, invocando le leggi sul
+commercio librario in vigore nei loro paesi, hanno fatto sapere che dovevano fare,
+essi pure, una riserva circa il termine «stampati» impiegato nell’articolo I.
+7. Sono stati espressi dei desideri intesi a ottenere che le legislazioni dei diversi
+Stati contraenti siano, se occorre, modificate in modo tale che il libro osceno rientri
+negli stampati di cui all’articolo I della Convenzione e che tutti i fatti contemplati e
+repressi da questa Convenzione si applichino al libro osceno come agli altri stampati.
+8. La conferenza ha inserito alla fine della Convenzione un articolo che prevede le
+disposizioni necessarie per procedere alla revisione della Convenzione attuale, nel
+caso in cui l’esperienza dimostrasse che questa revisione è desiderabile. A questo
+scopo la Conferenza prega il Consiglio della Società delle Nazioni di esaminare, alla
+fine di ogni quinquennio, se sia desiderabile convocare una conferenza incaricata di
+rivedere la Convenzione.
+9. In vista dell’applicazione dell’articolo XVI della Convenzione, la conferenza
+raccomanda che il Segretariato della Società delle Nazioni sia periodicamente incaricato di allestire un questionario sul commercio delle pubblicazioni oscene e di
 
 9
 
@@ -424,55 +457,50 @@ convocare una conferenza incaricata di rivedere la Convenzione.
 
 Repressione di taluni reati
 
-9° In vista dell’applicazione dell’articolo XVI della Convenzione, la conferenza
-raccomanda che il Segretariato della Società delle Nazioni sia periodicamente incaricato di allestire un questionario sul commercio delle pubblicazioni oscene e di mandarlo a tutte le autorità designate dall’Accordo del 4
-maggio 191023. Per quanto concerne gli Stati che non hanno designato essi
-stessi delle autorità, il questionario sarà mandato direttamente ai loro Governi.
-Le informazioni previste dal questionario comprenderanno il numero dei reati perseguiti, la loro natura e il risultato degli atti processuali, la natura dei
-reati segnalati alle autorità di altri Stati, come pure delle osservazioni generali sull’intensità e la natura del commercio contemplato.
-10° La redazione della nuova Convenzione si conforma ai precedenti più recenti
-in materia di Convenzioni internazionali generali elaborate da conferenze tenute sotto gli auspici della Società delle Nazioni.
-11° Le disposizioni prese prevedono la possibilità di firmare la Convenzione entro il 31 marzo 1924 e di accedervi dopo questa data. Il Segretario generale
-della Società delle Nazioni è pregato di prendere le misure necessarie a questo scopo.
-12° La Conferenza ha risolto che la nuova Convenzione e il presente Atto finale
-debbano essere allestiti in due originali, dei quali uno va depositato negli archivi della Società delle Nazioni e l’altro negli archivi del Governo della
-Repubblica francese, già depositario dell’originale dell’Accordo del 4 maggio 191024. Ma, per ragioni di comodità, essa ha ammesso che tutti gli altri
-strumenti diplomatici relativi alla Convenzione vengano deposti negli archivi della Società delle Nazioni.
-13° La conferenza ha pure risolto che delle copie autentiche del presente Atto finale siano comunicate a tutti gli Stati rappresentati alla Conferenza, a tutti i
-Membri della Società delle Nazioni e a tutti gli altri Stati che avesse a designare il Consiglio della Società delle Nazioni.
-14° La conferenza prega il Consiglio della Società delle Nazioni di mandare,
-contemporaneamente ad un invito a firmare la Convenzione o ad accedervi,
-degli esemplari della Convenzione a tutti i Membri della Società delle Nazioni che non sono rappresentati alla conferenza e a tutti gli altri Stati che il
-Consiglio avesse a designare.
-
-23
-24
-
-10
-
-RS 0.311.41
-RS 0.311.41
-
-Repressione delle pubblicazioni oscene – Conv. del 1923
-
-0.311.42
-
+mandarlo a tutte le autorità designate dall’Accordo del 4 maggio 191023. Per quanto
+concerne gli Stati che non hanno designato essi stessi delle autorità, il questionario
+sarà mandato direttamente ai loro Governi.
+Le informazioni previste dal questionario comprenderanno il numero dei reati perseguiti, la loro natura e il risultato degli atti processuali, la natura dei reati segnalati
+alle autorità di altri Stati, come pure delle osservazioni generali sull’intensità e la
+natura del commercio contemplato.
+10. La redazione della nuova Convenzione si conforma ai precedenti più recenti in
+materia di Convenzioni internazionali generali elaborate da conferenze tenute sotto
+gli auspici della Società delle Nazioni.
+11. Le disposizioni prese prevedono la possibilità di firmare la Convenzione entro il
+31 marzo 1924 e di accedervi dopo questa data. Il Segretario generale della Società
+delle Nazioni è pregato di prendere le misure necessarie a questo scopo.
+12. La Conferenza ha risolto che la nuova Convenzione e il presente Atto finale
+debbano essere allestiti in due originali, dei quali uno va depositato negli archivi
+della Società delle Nazioni e l’altro negli archivi del Governo della Repubblica
+francese, già depositario dell’originale dell’Accordo del 4 maggio 191024. Ma, per
+ragioni di comodità, essa ha ammesso che tutti gli altri strumenti diplomatici relativi
+alla Convenzione vengano deposti negli archivi della Società delle Nazioni.
+13. La conferenza ha pure risolto che delle copie autentiche del presente Atto finale
+siano comunicate a tutti gli Stati rappresentati alla Conferenza, a tutti i Membri della
+Società delle Nazioni e a tutti gli altri Stati che avesse a designare il Consiglio della
+Società delle Nazioni.
+14. La conferenza prega il Consiglio della Società delle Nazioni di mandare, contemporaneamente ad un invito a firmare la Convenzione o ad accedervi, degli esemplari della Convenzione a tutti i Membri della Società delle Nazioni che non sono
+rappresentati alla conferenza e a tutti gli altri Stati che il Consiglio avesse a designare.
 In fede di che, i delegati alla conferenza hanno firmato il presente Atto.
 Fatto a Ginevra, il dodici settembre mille novecento ventitrè; in due esemplari originali, uno dei quali dovrà essere depositato negli archivi della Società delle Nazioni25
 e l’altro negli archivi del Governo della Repubblica francese.
 (Seguono i nomi dei delegati)
 
+23
+24
 25
 
-Vedi la nota all’art. IX della convenzione.
+10
 
-11
+RS 0.311.41
+RS 0.311.41
+Vedi la nota all’art. IX della Conv.
 
 0.311.42
 
-Repressione di taluni reati
+Circolazione e traffico delle pubblicazioni oscene
 
-Campo d’applicazione il 19 settembre 200626
+Campo d’applicazione il 26 luglio 201126
 Stati partecipanti
 
 Ratifica
@@ -520,7 +548,6 @@ Irlanda
 Italia
 Lesotho
 Lettonia
-Liberia
 
 10 maggio
 1937 A
@@ -588,7 +615,6 @@ Liberia
 28 novembre 1975 S
 7 ottobre
 1925
-16 settembre 2005 A
 
 10 maggio
 13 ottobre
@@ -631,7 +657,6 @@ Liberia
 7 agosto
 4 ottobre
 7 ottobre
-16 settembre
 
 1935
 1935
@@ -668,18 +693,18 @@ Liberia
 1924
 1966
 1925
-2005
 
 26
 
-12
+CS 12 18; RU 1972 658, 1982 1308, 1986 1332, 2002 2729, 2006 4643 e 2011 3573.
+Una versione del campo di applicazione aggiornata è pubblicata sul sito Internet del
+DFAE: http://www.dfae.admin.ch/trattati
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+11
 
 0.311.42
 
-Repressione delle pubblicazioni oscene – Conv. del 1923
+Repressione di taluni reati
 
 Stati partecipanti
 
@@ -688,90 +713,67 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Liberia
 Lussemburgo*
-10 agosto
 Madagascar
-10 aprile
 Malawi
-22 luglio
 Malaysia
-21 agosto
 Malta
-24 marzo
 Maurizio
-18 luglio
 Messico
-9 gennaio
 Monaco
-11 maggio
+Montenegro
 Myanmar
-13 maggio
 Nigeria
-26 giugno
 Norvegia
-8 maggio
 Nuova Zelanda
-11 dicembre
 Paesi Bassi
-Antille olandesi
-13 settembre
+Curaçao
+Sint Maarten
 Pakistan
-12 novembre
 Paraguay
-21 ottobre
 Polonia
-8 marzo
 Portogallo
-4 ottobre
 Regno Unito*
-11 dicembre
 Bermuda
-23 maggio
 Gibilterra
-3 novembre
-Isole del Vento (Grenada, S. Vincenzo e Grenadine, Santa Lucia, Dominica)
-3 novembre
+Isole del Vento (Grenada,
+S. Vincenzo e Grenadine,
+Santa Lucia, Dominica)
 Isole Falkland
-23 maggio
 Isole Sotto Vento
-3 novembre
-Sant’Elena e dipendenze (Ascension e Tristan da Cunha)
-23 maggio
+Sant’Elena e dipendenze
+(Ascension e Tristan da
+Cunha)
 Romania
-7 giugno
 Russia
-8 luglio
 Salomone, Isole
-3 settembre
 San Marino
-21 aprile
 Serbia
-12 marzo
 Sierra Leone
-13 marzo
 Slovacchia
-28 maggio
 Spagna
-19 dicembre
 Sri Lanka
-15 aprile
 Sudafrica
-11 dicembre
 Svizzera
-20 gennaio
 Tanzania
-28 novembre
-Thailandia*
-28 luglio
-Trinidad e Tobago
-11 aprile
-Turchia
-12 settembre
-Ungheria
-12 febbraio
 
-Entrata in vigore
+16 settembre
+10 agosto
+10 aprile
+22 luglio
+21 agosto
+24 marzo
+18 luglio
+9 gennaio
+11 maggio
+23 ottobre
+13 maggio
+26 giugno
+8 maggio
+11 dicembre
 
+2005 A
 1927
 1963 A
 1965 A
@@ -780,11 +782,13 @@ Entrata in vigore
 1969 S
 1948 A
 1925
+2006 S
 1949
 1961 S
 1929 A
 1925
 
+16 settembre
 10 agosto
 10 aprile
 22 luglio
@@ -793,11 +797,13 @@ Entrata in vigore
 12 marzo
 9 gennaio
 11 maggio
+3 giugno
 13 maggio
 1° ottobre
 8 maggio
 11 dicembre
 
+2005
 1927
 1963
 1965
@@ -806,11 +812,23 @@ Entrata in vigore
 1968
 1948
 1925
+2006
 1949
 1960
 1929
 1925
 
+13 settembre
+13 settembre
+12 novembre
+21 ottobre
+8 marzo
+4 ottobre
+11 dicembre
+23 maggio
+3 novembre
+
+1927
 1927
 1947
 1933 A
@@ -821,6 +839,7 @@ Entrata in vigore
 1926 A
 
 13 settembre
+13 settembre
 12 novembre
 21 ottobre
 8 marzo
@@ -830,6 +849,7 @@ Entrata in vigore
 3 novembre
 
 1927
+1927
 1947
 1933
 1927
@@ -837,6 +857,10 @@ Entrata in vigore
 1925
 1927
 1926
+
+3 novembre
+23 maggio
+3 novembre
 
 1926 A
 1927 A
@@ -849,6 +873,20 @@ Entrata in vigore
 1926
 1927
 1926
+
+23 maggio
+7 giugno
+8 luglio
+3 settembre
+21 aprile
+12 marzo
+13 marzo
+28 maggio
+19 dicembre
+15 aprile
+11 dicembre
+20 gennaio
+28 novembre
 
 1927 A
 1926
@@ -863,10 +901,6 @@ Entrata in vigore
 1925
 1926
 1962 A
-1924
-1966 S
-1929
-1929
 
 23 maggio
 7 giugno
@@ -881,10 +915,6 @@ Entrata in vigore
 11 dicembre
 1° febbraio
 28 novembre
-7 agosto
-31 agosto
-12 settembre
-12 febbraio
 
 1927
 1926
@@ -899,15 +929,14 @@ Entrata in vigore
 1925
 1926
 1962
-1924
-1962
-1929
-1929
-13
+
+12
+
+Entrata in vigore
 
 0.311.42
 
-Repressione di taluni reati
+Circolazione e traffico delle pubblicazioni oscene
 
 Stati partecipanti
 
@@ -918,24 +947,49 @@ successione (S)
 
 Entrata in vigore
 
+Thailandia*
+Trinidad e Tobago
+Turchia
+Ungheria
 Zambia
 Zimbabwe
 
+28 luglio
+1924
+11 aprile
+1966 S
+12 settembre 1929
+12 febbraio
+1929
 1° novembre 1974 S
 1° dicembre 1998 S
 
+7 agosto
+31 agosto
+12 settembre
+12 febbraio
 24 ottobre
 18 aprile
 
 *
 
-14
-
+1924
+1962
+1929
+1929
 1964
 1980
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
-essere consultato sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+13
+
+0.311.42
+
+14
+
+Repressione di taluni reati
