@@ -4,8 +4,8 @@ sr: "0.311.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/42/200_220_214"
 title: "Internationales Übereinkommen vom 12. September 1923 zur Bekämpfung der Verbreitung und des Vertriebes von unzüchtigen Veröffentlichungen (mit Schlussakte)"
 lang: "de"
-version: "2006-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/200_220_214/20060919/de/pdf-a/fedlex-data-admin-ch-eli-cc-42-200_220_214-20060919-de-pdf-a.pdf"
+version: "2011-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/200_220_214/20110726/de/pdf-a/fedlex-data-admin-ch-eli-cc-42-200_220_214-20110726-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,19 +21,19 @@ Von der Bundesversammlung genehmigt am 19. Juni 19252
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Januar 1926
 In Kraft getreten für die Schweiz am 1. Februar 1926
 
-(Stand am 21. November 2006)
+(Stand am 26. Juli 2011)
 
 Albanien, Deutschland, Österreich, Belgien, Brasilien, Grossbritannien (mit der
 Südafrikanischen Union, Neuseeland, Indien und dem Freistaat Irland), Bulgarien,
 China, Kolumbien, Costa-Rica, Kuba, Dänemark, Spanien, Finnland, Frankreich,
-Griechenland, Haiti, Honduras, Ungarn, Italien, Japan, Lettland, Litauen, Luxemburg, Monaco, Panama, Niederlande, Persien, Polen (mit Danzig), Portugal,
+Griechenland, Haiti, Honduras, Ungarn, Italien, Japan, Lettland, Litauen,
+Luxemburg, Monaco, Panama, Niederlande, Persien, Polen (mit Danzig), Portugal,
 Rumänien, Salvador, Königreich der Serben, Kroaten und Slowenen, Siam, Schweiz,
 Tschechoslowakei, Türkei und Uruguay,
 vom gemeinsamen Wunsche geleitet, die Verbreitung und den Vertrieb von unzüchtigen Veröffentlichungen so wirksam wie möglich zu bekämpfen,
-nach Annahme der Einladung der Regierung der Französischen Republik zur Teilnahme an einer Konferenz, die unter dem Schutze des Völkerbundes auf den 31.
-August 1923 nach Genf einberufen worden ist, um den im Jahre 1910 ausgearbeiteten
-Entwurf eines Übereinkommens und die Bemerkungen der einzelnen Staaten zu
-prüfen und das Übereinkommen in seiner endgültigen Fassung festzustellen und zu
+nach Annahme der Einladung der Regierung der Französischen Republik zur Teilnahme an einer Konferenz, die unter dem Schutze des Völkerbundes auf den
+31. August 1923 nach Genf einberufen worden ist, um den im Jahre 1910 ausgearbeiteten Entwurf eines Übereinkommens und die Bemerkungen der einzelnen Staaten
+zu prüfen und das Übereinkommen in seiner endgültigen Fassung festzustellen und zu
 unterzeichnen,
 haben für diesen Zweck zu ihren Bevollmächtigten ernannt:
 (Es folgen die Namen der Bevollmächtigten)
@@ -47,8 +47,9 @@ Der französische Originaltext findet sich unter der gleichen Nummer in der fran
 Ausgabe dieser Sammlung.
 2
 AS 42 199. Die Genehmigung wurde wirksam am 1. Febr. 1926, d. h. mit dem Inkrafttreten
-des BG vom 30. Sept. 1925 betreffend die Bestrafung des Frauen- und Kinderhandels sowie der Verbreitung und des Vertriebes von unzüchtigen Veröffentlichungen [AS 42 9. BS
-3 203 Art. 398 Abs. 2 Bst. m], heute ersetzt durch das StGB (SR 311.0).
+des BG vom 30. Sept. 1925 betreffend die Bestrafung des Frauen- und Kinderhandels
+sowie der Verbreitung und des Vertriebes von unzüchtigen Veröffentlichungen
+[AS 42 9. BS 3 203 Art. 398 Abs. 2 Bst. m], heute ersetzt durch das StGB (SR 311.0).
 3
 SR 0.311.41
 
@@ -97,8 +98,7 @@ wenn sie hier betreten werden, selbst wenn die Tatsachen, die die Merkmale der
 strafbaren Handlung bilden, ausserhalb seines Gebietes ausgeführt worden sind.
 Die vertragschliessenden Teile haben hierbei den Grundsatz «non bis in idem» 6
 anzuwenden, sofern ihre Gesetzgebung es zulässt.
-Art. III
-Die Übermittlung der Ersuchungsschreiben, die sich auf die in diesem Übereinkommen bezeichneten strafbaren Handlungen beziehen, soll erfolgen:
+
 4
 5
 6
@@ -110,11 +110,13 @@ Siehe Art. 6 StGB (SR 311.0).
 Für die Auslegung dieses Rechtsgrundsatzes siehe Ziff. 3 der Erläuterungen in der
 Schlussakte hiernach.
 
-Bekämpfung von unzüchtigen Veröffentlichungen –
-Übereink. von 1923
+Bekämpfung der Verbreitung und des Vertriebs von
+unzüchtigen Veröffentlichungen. Übereink. von 1923
 
 0.311.42
 
+Art. III
+Die Übermittlung der Ersuchungsschreiben, die sich auf die in diesem Übereinkommen bezeichneten strafbaren Handlungen beziehen, soll erfolgen:
 1.
 
 im unmittelbaren Verkehr unter den Gerichtsbehörden,
@@ -123,10 +125,11 @@ oder
 2.
 
 durch Vermittlung des diplomatischen oder konsularischen Vertreters des
-ersuchenden Landes im ersuchten Lande. Dieser Vertreter sendet das Ersuchungsschreiben unmittelbar der zuständigen Gerichtsbehörde oder der ihm
-von der Regierung des ersuchten Landes bezeichneten Behörde und empfängt
-unmittelbar von dieser Behörde die Urkunden, aus denen sich die Erledigung
-des Ersuchens ergibt.
+ersuchenden Landes im ersuchten Lande. Dieser Vertreter sendet das
+Ersuchungsschreiben unmittelbar der zuständigen Gerichtsbehörde oder der
+ihm von der Regierung des ersuchten Landes bezeichneten Behörde und
+empfängt unmittelbar von dieser Behörde die Urkunden, aus denen sich die
+Erledigung des Ersuchens ergibt.
 In diesen beiden Fällen soll stets zu gleicher Zeit eine Abschrift des
 Ersuchungsschreibens an die Oberbehörde des ersuchten Staates gerichtet
 werden,
@@ -153,17 +156,18 @@ Art. IV
 Die vertragschliessenden Teile, deren Gesetzgebung nicht bereits ausreichen sollte,
 um das vorliegende Übereinkommen wirksam werden zu lassen, verpflichten sich, die
 hierfür nötigen Massnahmen zu treffen oder ihren gesetzgebenden Behörden vorzuschlagen.
-Art. V
-Die vertragschliessenden Teile, deren Gesetzgebung nicht bereits ausreichen sollte,
-vereinbaren, Bestimmungen über die Hausdurchsuchung an den Orten, wo mit Grund
-angenommen werden kann, dass dort unzüchtige Schriften, Zeichnungen, Stiche,
-Malereien, Druckschriften, Bilder, Anschläge, Abzeichen, Photographien, kinematographische Filme oder andere unzüchtige Gegenstände zu einem der in Artikel I
+
 3
 
 0.311.42
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+Art. V
+Die vertragschliessenden Teile, deren Gesetzgebung nicht bereits ausreichen sollte,
+vereinbaren, Bestimmungen über die Hausdurchsuchung an den Orten, wo mit Grund
+angenommen werden kann, dass dort unzüchtige Schriften, Zeichnungen, Stiche,
+Malereien, Druckschriften, Bilder, Anschläge, Abzeichen, Photographien, kinematographische Filme oder andere unzüchtige Gegenstände zu einem der in Artikel I
 genannten Zwecke oder in Widerhandlung gegen jene Bestimmung hergestellt oder
 aufbewahrt werden, sowie über die Beschlagnahme, die Einziehung und die Vernichtung zu erlassen.7
 Art. VI
@@ -188,13 +192,7 @@ Der Generalsekretär des Völkerbundes hat der Regierung der Französischen Repu
 unverzüglich eine beglaubigte Abschrift jeder sich auf das Übereinkommen beziehenden Urkunde zu übersenden.
 Der Generalsekretär des Völkerbundes trägt das Übereinkommen am Tage seines
 Inkrafttretens gemäss Artikel 18 des Völkerbundsvertrages9 in das Register ein.
-Art. IX
-Nach dem 31. März 1924 kann jeder an der Konferenz vertretene Staat, der das
-Übereinkommen nicht unterzeichnet hat, jedes Mitglied des Völkerbundes und jeder
-Staat, dem der Völkerbundsrat zu diesem Zwecke eine Ausfertigung zugestellt hat,
-dem Übereinkommen beitreten.
-Der Beitritt erfolgt durch Zustellung einer Urkunde an den Generalsekretär des
-Völkerbundes10, die im Archiv des Sekretariates hinterlegt wird. Der Generalsekretär
+
 7
 8
 9
@@ -205,11 +203,18 @@ Siehe die Art. 69 und 197 StGB (SR 311.0).
 SR 0.311.41
 [AS 36 653]
 
-Bekämpfung von unzüchtigen Veröffentlichungen –
-Übereink. von 1923
+Bekämpfung der Verbreitung und des Vertriebs von
+unzüchtigen Veröffentlichungen. Übereink. von 1923
 
 0.311.42
 
+Art. IX
+Nach dem 31. März 1924 kann jeder an der Konferenz vertretene Staat, der das
+Übereinkommen nicht unterzeichnet hat, jedes Mitglied des Völkerbundes und jeder
+Staat, dem der Völkerbundsrat zu diesem Zwecke eine Ausfertigung zugestellt hat,
+dem Übereinkommen beitreten.
+Der Beitritt erfolgt durch Zustellung einer Urkunde an den Generalsekretär des
+Völkerbundes10, die im Archiv des Sekretariates hinterlegt wird. Der Generalsekretär
 teilt unverzüglich die Hinterlegung den Mitgliedern des Völkerbundes und den andern
 Staaten, die das Übereinkommen unterzeichnet haben, mit.
 Art. X
@@ -234,13 +239,7 @@ ihm beigetreten sind, zur Kenntnis.
 Die Kündigung des Übereinkommens zieht nicht ohne weiteres die gleichzeitige
 Kündigung des Abkommens vom 4. Mai 191013 nach sich, sofern dies nicht in der
 Anzeige ausdrücklich erklärt wird.
-Art. XIII
-Jedes Völkerbundsmitglied oder jeder Staat, die das Übereinkommen unterzeichnet
-haben oder ihm beigetreten sind, können erklären, dass ihre Unterschrift oder ihr
-Beitritt für die ihrer Hoheit oder ihrem Machtbereich unterworfenen Protektorate,
-Kolonien, überseeischen Besitzungen oder Territorien insgesamt oder für einzelne
-von ihnen nicht gilt; sie können aber später namens der durch diese Erklärung ausgeschlossenen Protektorate, Kolonien, überseeischen Besitzungen oder Territorien
-gesondert beitreten.
+
 10
 11
 12
@@ -258,7 +257,15 @@ SR 0.311.41
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Die Kündigung kann ebenfalls für die einzelnen ihrer Hoheit oder ihrem Machtbereich unterworfenen Protektorate, Kolonien, überseeischen Besitzungen oder Territorien gesondert erfolgen; die Bestimmungen des Artikels XII finden auf diese
+Art. XIII
+Jedes Völkerbundsmitglied oder jeder Staat, die das Übereinkommen unterzeichnet
+haben oder ihm beigetreten sind, können erklären, dass ihre Unterschrift oder ihr
+Beitritt für die ihrer Hoheit oder ihrem Machtbereich unterworfenen Protektorate,
+Kolonien, überseeischen Besitzungen oder Territorien insgesamt oder für einzelne
+von ihnen nicht gilt; sie können aber später namens der durch diese Erklärung ausgeschlossenen Protektorate, Kolonien, überseeischen Besitzungen oder Territorien
+gesondert beitreten.
+Die Kündigung kann ebenfalls für die einzelnen ihrer Hoheit oder ihrem Machtbereich unterworfenen Protektorate, Kolonien, überseeischen Besitzungen oder
+Territorien gesondert erfolgen; die Bestimmungen des Artikels XII finden auf diese
 Kündigung Anwendung.
 Art. XIV
 Der Generalsekretär des Völkerbundes14 führt ein Verzeichnis der Vertragsstaaten,
@@ -274,12 +281,6 @@ solcher Anstand besteht, oder eine derselben das Unterzeichnungsprotokoll des
 Ständigen Internationalen Gerichtshofes 16 nicht unterzeichnet oder angenommen
 haben, so ist der Anstand nach Gutfinden der Parteien entweder dem Ständigen
 Internationalen Gerichtshof17 oder einem Schiedsgericht zu unterbreiten.
-Art. XVI
-Wenn fünf Staaten, die das Übereinkommen unterzeichnet haben oder ihm beigetreten sind, die Revision des Übereinkommens verlangen, so hat der Völkerbundsrat zu
-diesem Zwecke eine Konferenz einzuberufen. Auf jeden Fall prüft der Rat alle fünf
-Jahre die Zweckmässigkeit der Einberufung einer Konferenz.
-Zu Urkund dessen haben die vorgenannten Bevollmächtigten dieses Übereinkommen
-unterzeichnet.
 
 14
 15
@@ -291,15 +292,27 @@ unterzeichnet.
 6
 
 Siehe Fussnote zu Art. IX.
-Der Ständige Internationale Gerichtshof wurde aufgelöst durch den Beschluss der Völkerbundsversammlung vom 18. April 1946 (BBl 1946 II 1227) und ersetzt durch den Internationalen Gerichtshof (SR 0.120).
-Der Ständige Internationale Gerichtshof wurde aufgelöst durch den Beschluss der Völkerbundsversammlung vom 18. April 1946 (BBl 1946 II 1227) und ersetzt durch den Internationalen Gerichtshof (SR 0.120).
-Der Ständige Internationale Gerichtshof wurde aufgelöst durch den Beschluss der Völkerbundsversammlung vom 18. April 1946 (BBl 1946 II 1227) und ersetzt durch den Internationalen Gerichtshof (SR 0.120).
+Der Ständige Internationale Gerichtshof wurde aufgelöst durch den Beschluss der
+Völkerbundsversammlung vom 18. April 1946 (BBl 1946 II 1227) und ersetzt durch den
+Internationalen Gerichtshof (SR 0.120).
+Der Ständige Internationale Gerichtshof wurde aufgelöst durch den Beschluss der
+Völkerbundsversammlung vom 18. April 1946 (BBl 1946 II 1227) und ersetzt durch den
+Internationalen Gerichtshof (SR 0.120).
+Der Ständige Internationale Gerichtshof wurde aufgelöst durch den Beschluss der
+Völkerbundsversammlung vom 18. April 1946 (BBl 1946 II 1227) und ersetzt durch den
+Internationalen Gerichtshof (SR 0.120).
 
-Bekämpfung von unzüchtigen Veröffentlichungen –
-Übereink. von 1923
+Bekämpfung der Verbreitung und des Vertriebs von
+unzüchtigen Veröffentlichungen. Übereink. von 1923
 
 0.311.42
 
+Art. XVI
+Wenn fünf Staaten, die das Übereinkommen unterzeichnet haben oder ihm beigetreten sind, die Revision des Übereinkommens verlangen, so hat der Völkerbundsrat zu
+diesem Zwecke eine Konferenz einzuberufen. Auf jeden Fall prüft der Rat alle fünf
+Jahre die Zweckmässigkeit der Einberufung einer Konferenz.
+Zu Urkund dessen haben die vorgenannten Bevollmächtigten dieses Übereinkommen
+unterzeichnet.
 Geschehen in Genf, am zwölften September eintausendneunhundertdreiundzwanzig
 in zwei Originalausfertigungen, von denen die eine im Archiv des Völkerbundes18
 und die andere im Archiv der Regierung der Französischen Republik zu hinterlegen
@@ -327,10 +340,9 @@ III. Völkerbundsversammlung angenommener Beschlüsse einberufen worden:
 Völkerbundsmitgliedern und allen Staaten, die sich an der internationalen
 Bekämpfung der unzüchtigen Veröffentlichungen beteiligen, an allen zu
 diesem Zwecke erforderlichen Massnahmen mitzuwirken.
-2. Der Völkerbundsrat wird eingeladen, sämtliche Staaten auf das internationale Abkommen von 191020 aufmerksam zu machen. Die Staaten, die das
-Abkommen unterzeichnet haben oder ihm beigetreten sind, sind einzuladen,
-seine Bestimmungen auszuführen und die Staaten, die dem Abkommen noch
-nicht angehören, sind zu ersuchen, sobald als möglich beizutreten.
+2. Der Völkerbundsrat wird eingeladen, sämtliche Staaten auf das internationale Abkommen von 191020 aufmerksam zu machen. Die Staaten, die
+das Abkommen unterzeichnet haben oder ihm beigetreten sind, sind einzuladen, seine Bestimmungen auszuführen und die Staaten, die dem Abkommen
+noch nicht angehören, sind zu ersuchen, sobald als möglich beizutreten.
 3. Der Rat wird eingeladen, den Entwurf zu einem internationalen Übereinkommen von 1910 mit einem Fragenschema allen Staaten mitzuteilen, mit
 dem Ersuchen, ihre Bemerkungen dem Völkerbundssekretariat mitzuteilen,
 das die Antworten zusammenstellt und der französischen Regierung mitteilt
@@ -357,8 +369,8 @@ ebenfalls allen Staaten übermittelt und der Konferenz unterbreitet.
 [AS 36 653]
 SR 0.311.41
 
-Bekämpfung von unzüchtigen Veröffentlichungen –
-Übereink. von 1923
+Bekämpfung der Verbreitung und des Vertriebs von
+unzüchtigen Veröffentlichungen. Übereink. von 1923
 
 0.311.42
 
@@ -433,7 +445,8 @@ Pressedelikt der Herausgeber, Drucker und Verbreiter nicht verfolgt werden dürf
 wenn der Verfasser bekannt ist und in Belgien Wohnsitz hat.
 Die Bevollmächtigten von Schweden und Dänemark haben ihrerseits erklärt, dass sie
 mit Rücksicht auf die in ihren Staaten geltenden Gesetze über den Buchhandel
-ebenfalls einen Vorbehalt gegenüber dem in Artikel I enthaltenen Ausdruck «Drucksachen» machen müssen.
+ebenfalls einen Vorbehalt gegenüber dem in Artikel I enthaltenen Ausdruck
+«Drucksachen» machen müssen.
 7. Es ist der Wunsch ausgesprochen worden, dass die Gesetzgebungen der verschiedenen Vertragsstaaten nötigenfalls in dem Sinne abgeändert werden, dass das
 unzüchtige Buch unter die in Artikel I genannten Druckschriften fällt und dass alle im
 Übereinkommen vorgesehenen und unter Strafe gestellten Handlungen das unzüchtige Buch gleich wie die andern Druckschriften betreffen.
@@ -446,8 +459,8 @@ die Konferenz den Wunsch aus, dass das Völkerbundssekretariat periodisch beauft
 
 10
 
-Bekämpfung von unzüchtigen Veröffentlichungen –
-Übereink. von 1923
+Bekämpfung der Verbreitung und des Vertriebs von
+unzüchtigen Veröffentlichungen. Übereink. von 1923
 
 0.311.42
 
@@ -481,7 +494,6 @@ in zwei Originalausfertigungen, von denen die eine im Archiv des Völkerbundes24
 und die andere im Archiv der Regierung der Französischen Republik zu hinterlegen
 ist.
 (Es folgen die Namen der Bevollmächtigten)
-
 22
 23
 24
@@ -496,12 +508,14 @@ Siehe Fussnote zu Art. IX des Übereinkommens.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 19. September 200625
+Geltungsbereich am 26. Juli 201125
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgerklärung (N)
+
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -538,438 +552,395 @@ Kongo (Kinshasa)
 Kuba
 Lesotho
 Lettland
-Liberia
-Luxemburg*
-Madagaskar
-Malawi
+
+10. Mai
+1937 B
+29. Oktober
+1924 B
+13. Oktober
+1924
+3. Oktober
+1936 B
+29. Juni
+1935 B
+29. Juni
+1935 B
+8. September 1998 N
+31. Juli
+1926
+19. September 1931
+1. Juli
+1924
+24. Februar
+1926
+10. Juni
+1997
+2. Juli
+1937
+1. November 1971 N
+29. Juni
+1925
+16. Januar
+1940
+7. April
+1958 N
+9. Oktober
+1929
+25. Oktober
+1933 B
+26. August
+1953
+11. Dezember 1925
+26. April
+1929 B
+28. September 1932
+15. September 1930
+8. Juli
+1924
+30. Juli
+1964 N
+13. Mai
+1936
+11. Mai
+1959 B
+30. März
+1959 B
+23. Mai
+1924 B
+8. November 1934
+31. Mai
+1962 N
+20. September 1934
+28. November 1975 N
+7. Oktober
+1925
 
 10. Mai
 29. Oktober
 13. Oktober
-3. Oktober
-29. Juni
-29. Juni
-8. September
-31. Juli
-19. September
-1. Juli
-24. Februar
-10. Juni
-2. Juli
-1. November
-29. Juni
-16. Januar
-7. April
-9. Oktober
-25. Oktober
-26. August
-11. Dezember
-26. April
-28. September
-15. September
-8. Juli
-30. Juli
-13. Mai
-11. Mai
-30. März
-23. Mai
-8. November
-31. Mai
-20. September
-28. November
-7. Oktober
-16. September
-10. August
-10. April
-22. Juli
 
 25
 
 12
 
-Inkrafttreten
-
-1937 B
-1924 B
-1924
-1936 B
-1935 B
-1935 B
-1998 N
-1926
-1931
-1924
-1926
-1997
-1937
-1971 N
-1925
-1940
-1958 N
-1929
-1933 B
-1953
-1925
-1929 B
-1932
-1930
-1924
-1964 N
-1936
-1959 B
-1959 B
-1924 B
-1934
-1962 N
-1934
-1975 N
-1925
-2005 B
-1927
-1963 B
-1965 B
-
-10. Mai
-29. Oktober
-13. Oktober
-
 1937
 1924
 1924
 
 29. Juni
+1935
 29. Juni
-25. Dezember
+1935
+25. Dezember 1991
 31. Juli
-19. September
+1926
+19. September 1931
 7. August
+1924
 24. Februar
+1926
 1. Juli
-2. Juli
-10. Oktober
-29. Juni
-16. Januar
-5. März
-9. Oktober
-25. Oktober
-26. August
-11. Dezember
-26. April
-28. September
-15. September
-7. August
-6. August
-13. Mai
-11. Mai
-30. März
-7. August
-8. November
-30. Juni
-20. September
-4. Oktober
-7. Oktober
-16. September
-10. August
-10. April
-22. Juli
-
-1935
-1935
-1991
-1926
-1931
-1924
-1926
 1997
+2. Juli
 1937
+10. Oktober
 1970
+29. Juni
 1925
+16. Januar
 1940
+5. März
 1957
+9. Oktober
 1929
+25. Oktober
 1933
+26. August
 1953
-1925
+11. Dezember 1925
+26. April
 1929
-1932
-1930
+28. September 1932
+15. September 1930
+7. August
 1924
+6. August
 1962
+13. Mai
 1936
+11. Mai
 1959
+30. März
 1959
+7. August
 1924
-1934
+8. November 1934
+30. Juni
 1960
-1934
+20. September 1934
+4. Oktober
 1966
+7. Oktober
 1925
-2005
-1927
-1963
-1965
 
+BS 12 18; AS 1972 725, 1982 1308, 1986 1332, 2002 2729, 2006 4643 und 2011 3573.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/vertraege).
 
 0.311.42
 
-Bekämpfung von unzüchtigen Veröffentlichungen –
-Übereink. von 1923
+Bekämpfung der Verbreitung und des Vertriebs von
+unzüchtigen Veröffentlichungen. Übereink. von 1923
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
-
-Malaysia
-21. August
-Malta
-24. März
-Mauritius
-18. Juli
-Mexiko
-9. Januar
-Monaco
-11. Mai
-Myanmar
-13. Mai
-Neuseeland
-11. Dezember
-Niederlande
-Niederländische Antillen
-13. September
-Nigeria
-26. Juni
-Norwegen
-8. Mai
-Österreich
-12. Januar
-Pakistan
-12. November
-Paraguay
-21. Oktober
-Polen
-8. März
-Portugal
-4. Oktober
-Rumänien
-7. Juni
-Russland
-8. Juli
-Salomon-Inseln
-3. September
-Sambia
-1. November
-San Marino
-21. April
-Schweiz
-20. Januar
-Serbien
-12. März
-Sierra Leone
-13. März
-Simbabwe
-1. Dezember
-Slowakei
-28. Mai
-Spanien
-19. Dezember
-Sri Lanka
-15. April
-Südafrika
-11. Dezember
-Tansania
-28. November
-Thailand*
-28. Juli
-Trinidad und Tobago
-11. April
-Tschechische Republik
-30. Dezember
-Türkei
-12. September
-Ungarn
-12. Februar
-Vereinigtes Königreich*
-11. Dezember
-Bermudas
-23. Mai
-Falklandinseln
-23. Mai
-Gibraltar
-3. November
-Inseln unter dem Winde
-3. November
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
-23. Mai
+Nachfolgerklärung (N)
 
 Inkrafttreten
 
+Liberia
+Luxemburg*
+Madagaskar
+Malawi
+Malaysia
+Malta
+Mauritius
+Mexiko
+Monaco
+Montenegro
+Myanmar
+Neuseeland
+Niederlande
+Curaçao
+Sint Maarten
+Nigeria
+Norwegen
+Österreich
+Pakistan
+Paraguay
+Polen
+Portugal
+Rumänien
+Russland
+Salomon-Inseln
+Sambia
+San Marino
+Schweiz
+Serbien
+Sierra Leone
+Simbabwe
+Slowakei
+Spanien
+Sri Lanka
+Südafrika
+Tansania
+Thailand*
+Trinidad und Tobago
+Tschechische Republik
+Türkei
+Ungarn
+
+16. September 2005 B
+10. August
+1927
+10. April
+1963 B
+22. Juli
+1965 B
+21. August
 1958 N
+24. März
 1967 N
+18. Juli
 1969 N
-1948 B
-1925
-1949
-1925
-
-31. August
-21. September
-12. März
 9. Januar
+1948 B
 11. Mai
+1925
+23. Oktober
+2006 N
 13. Mai
-11. Dezember
-
-1957
-1964
-1968
-1948
-1925
 1949
-1925
+11. Dezember 1925
 
+16. September 2005
+10. August
 1927
-1961 N
-1929 B
-1925
-1947
-1933 B
-1927
-1927
-1926
-1935 B
-1981 N
-1974 N
-1926 B
-1926
-2001 N
-1962 N
-1998 N
-1993 N
-1924
-1958 B
-1925
-1962 B
-1924
-1966 N
-1993 N
-1929
-1929
-1925
-1927 B
-1927 B
-1926 B
-1926 B
-
-13. September
-1. Oktober
-8. Mai
-12. Januar
-12. November
-21. Oktober
-8. März
-4. Oktober
-7. Juni
-8. Juli
-7. Juli
-24. Oktober
-21. April
-1. Februar
-27. April
-27. April
-18. April
-1. Januar
-19. Dezember
-15. April
-11. Dezember
-28. November
-7. August
+10. April
+1963
+22. Juli
+1965
 31. August
-1. Januar
-12. September
+1957
+21. September 1964
+12. März
+1968
+9. Januar
+1948
+11. Mai
+1925
+3. Juni
+2006
+13. Mai
+1949
+11. Dezember 1925
+
+13. September 1927
+13. September 1927
+26. Juni
+1961 N
+8. Mai
+1929 B
+12. Januar
+1925
+12. November 1947
+21. Oktober
+1933 B
+8. März
+1927
+4. Oktober
+1927
+7. Juni
+1926
+8. Juli
+1935 B
+3. September 1981 N
+1. November 1974 N
+21. April
+1926 B
+20. Januar
+1926
+12. März
+2001 N
+13. März
+1962 N
+1. Dezember 1998 N
+28. Mai
+1993 N
+19. Dezember 1924
+15. April
+1958 B
+11. Dezember 1925
+28. November 1962 B
+28. Juli
+1924
+11. April
+1966 N
+30. Dezember 1993 N
+12. September 1929
 12. Februar
-11. Dezember
-23. Mai
-23. Mai
-3. November
-3. November
+1929
 
-1927
+13. September 1927
+13. September 1927
+1. Oktober
 1960
+8. Mai
 1929
+12. Januar
 1925
-1947
+12. November 1947
+21. Oktober
 1933
+8. März
 1927
+4. Oktober
 1927
+7. Juni
 1926
+8. Juli
 1935
+7. Juli
 1978
+24. Oktober
 1964
+21. April
 1926
+1. Februar
 1926
+27. April
 1992
+27. April
 1961
+18. April
 1980
+1. Januar
 1993
-1924
+19. Dezember 1924
+15. April
 1958
-1925
-1962
+11. Dezember 1925
+28. November 1962
+7. August
 1924
+31. August
 1962
+1. Januar
 1993
+12. September 1929
+12. Februar
 1929
-1929
-1925
-1927
-1927
-1926
-1926
 
-1927 B
-
-23. Mai
-
-1927
 13
 
 0.311.42
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 Vertragsstaaten
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgerklärung (N)
 
+Vereinigtes Königreich*
+11. Dezember 1925
+Bermudas
+23. Mai
+1927 B
+Falklandinseln
+23. Mai
+1927 B
+Gibraltar
+3. November 1926 B
+Inseln unter dem Winde
+3. November 1926 B
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+23. Mai
+1927 B
 Windward-Inseln (Grenada,
-St. Vincent und die Grenadinen, St. Lucia, Dominica)
-3. November
+St. Vincent und die Grenadinen,
+St. Lucia, Dominica)
+3. November 1926 B
 Zypern
 16. Mai
+1963 N
 *
 
 14
 
 Inkrafttreten
 
-1926 B
-1963 N
+11. Dezember 1925
+23. Mai
+1927
+23. Mai
+1927
+3. November 1926
+3. November 1926
+23. Mai
 
-3. November
+1927
+
+3. November 1926
 16. August
-
-1926
 1960
 
 Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und
-englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
