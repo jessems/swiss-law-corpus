@@ -4,32 +4,34 @@ sr: "0.311.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/42/200_220_214"
 title: "Convention internationale du 12 septembre 1923 pour la répression de la circulation et du trafic des publications obscènes (avec acte final)"
 lang: "fr"
-version: "2006-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/200_220_214/20060919/fr/pdf-a/fedlex-data-admin-ch-eli-cc-42-200_220_214-20060919-fr-pdf-a.pdf"
+version: "2011-07-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/200_220_214/20110726/fr/pdf-a/fedlex-data-admin-ch-eli-cc-42-200_220_214-20110726-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
+0.311.42
+
 Convention internationale
 pour la répression de la circulation
 et du trafic des publications obscènes
-
-0.311.42
-
 Conclue à Genève le 12 septembre 1923
 Approuvée par l’Assemblée fédérale le 19 juin 19251
 Instrument de ratification déposé par la Suisse le 20 janvier 1926
 Entrée en vigueur pour la Suisse le ler février 1926
 
-(Etat le 21 novembre 2006)
+(Etat le 26
+
+juillet 2011)
 
 L’Albanie, l’Allemagne, l’Autriche, la Belgique, le Brésil, l’Empire Britannique
-(avec l’Union Sud-Africaine, la Nouvelle-Zélande, l’Inde et l’Etat libre d’Irlande), la
-Bulgarie, la Chine, la Colombie, Costa-Rica, Cuba, le Danemark, l’Espagne, la
-Finlande, la France, la Grèce, Haïti, le Honduras, la Hongrie, l’Italie, le Japon, la
-Lettonie, la Lituanie, Luxembourg, Monaco, le Panama, les Pays-Bas, la Perse, la
-Pologne (avec Dantzig), le Portugal, la Roumanie, le Salvador, le Royaume des Serbes, Croates et Slovènes, le Siam, la Suisse, la Tchécoslovaquie, la Turquie et
+(avec l’Union Sud-Africaine, la Nouvelle-Zélande, l’Inde et l’Etat libre d’Irlande),
+la Bulgarie, la Chine, la Colombie, Costa-Rica, Cuba, le Danemark, l’Espagne,
+la Finlande, la France, la Grèce, Haïti, le Honduras, la Hongrie, l’Italie, le Japon,
+la Lettonie, la Lituanie, Luxembourg, Monaco, le Panama, les Pays-Bas, la Perse,
+la Pologne (avec Dantzig), le Portugal, la Roumanie, le Salvador, le Royaume
+des Serbes, Croates et Slovènes, le Siam, la Suisse, la Tchécoslovaquie, la Turquie et
 l’Uruguay:
 Egalement désireux de donner le plus d’efficacité possible à la répression de la circulation et du trafic des publications obscènes;
 Ayant accepté l’invitation du Gouvernement de la République française en vue de
@@ -50,8 +52,8 @@ RS 12 9; FF 1924 III 1103
 1
 RO 42 219. Cette approbation a pris effet le 1er fév. 1926, jour de l’entrée en vigueur de
 la LF du 30 sept. 1925 concernant la répression de la traite des femmes et des enfants et la
-répression de la circulation et du trafic des publications obscènes [RO 42 9. RS 3 193 art.
-398 al. 2 let. m], actuellement remplacée par le CP (RS 311.0).
+répression de la circulation et du trafic des publications obscènes [RO 42 9. RS 3 193
+art. 398 al. 2 let. m], actuellement remplacée par le CP (RS 311.0).
 2
 RS 0.311.41
 
@@ -65,13 +67,15 @@ Doit être puni3 le fait:
 1.
 
 de fabriquer ou de détenir des écrits, dessins, gravures, peintures, imprimés,
-images, affiches, emblèmes, photographies, films cinématographiques ou autres objets obscènes, en vue d’en faire commerce ou distribution, ou de les
+images, affiches, emblèmes, photographies, films cinématographiques ou
+autres objets obscènes, en vue d’en faire commerce ou distribution, ou de les
 exposer publiquement;
 
 2.
 
 d’importer, de transporter, d’exporter ou de faire importer, transporter ou
-exporter, aux fins ci-dessus, lesdits écrits, dessins, gravures, peintures, imprimés, images, affiches, emblèmes, photographies, films cinématographiques ou autres objets obscènes, ou de les mettre en circulation d’une manière
+exporter, aux fins ci-dessus, lesdits écrits, dessins, gravures, peintures,
+imprimés, images, affiches, emblèmes, photographies, films cinématographiques ou autres objets obscènes, ou de les mettre en circulation d’une manière
 quelconque;
 
 3.
@@ -84,16 +88,14 @@ publiquement ou de faire métier de les donner en location;
 
 d’annoncer ou de faire connaître par un moyen quelconque, en vue de favoriser la circulation ou le trafic à réprimer, qu’une personne se livre à l’un
 quelconque des actes punissables énumérés ci-dessus; d’annoncer ou de faire
-connaître comment et par qui lesdits écrits, dessins, gravures, peintures, imprimés, images, affiches, emblèmes, photographies, films cinématographiques ou autres objets obscènes peuvent être procurés, soit directement,
+connaître comment et par qui lesdits écrits, dessins, gravures, peintures,
+imprimés, images, affiches, emblèmes, photographies, films cinématographiques ou autres objets obscènes peuvent être procurés, soit directement,
 soit indirectement.
 
 Art. II
-Les individus qui auront commis l’une des infractions prévues à l’article 1 seront
-justiciables des tribunaux du pays contractant où aura été accompli soit le délit, soit
-l’un des éléments constitutifs du délit. Ils seront également justiciables, lorsque sa
-législation le permettra4, des tribunaux du pays contractant auquel ils ressortissent,
-s’ils y sont trouvés, alors même que les éléments constitutifs du délit auraient été
-accomplis en dehors de son territoire.
+Les individus qui auront commis l’une des infractions prévues à l’art. 1 seront justiciables des tribunaux du pays contractant où aura été accompli soit le délit, soit l’un
+des éléments constitutifs du délit. Ils seront également justiciables, lorsque sa législation le permettra4, des tribunaux du pays contractant auquel ils ressortissent, s’ils
+y sont trouvés, alors même que les éléments constitutifs du délit auraient été accomplis en dehors de son territoire.
 Il appartient toutefois à chaque Partie contractante d’appliquer la maxime non bis in
 indem5 d’après les règles admises par sa législation.
 Art. III
@@ -121,7 +123,8 @@ Voir l’art 6 CP (RS 311.0).
 Pour l’interprétation de cette maxime, voir le ch. 3° des déclarations de l’acte final
 ci-après.
 
-Répression des publications obscènes – Conv. de 1923
+Répression de la circulation et du trafic des publications obscènes.
+Conv. de 1923
 
 0.311.42
 
@@ -158,8 +161,7 @@ autres objets obscènes et d’en prévoir également la saisie, la confiscation
 Art. VI
 Les Parties contractantes conviennent que, dans le cas d’infraction aux dispositions
 de l’article I, commise sur le territoire de l’une d’elles, lorsqu’il y a lieu de croire
-que les objets de l’infraction ont été fabriqués sur le territoire ou importés du territoire d’une autre partie, l’autorité désignée, en vertu de l’Arrangement du 4 mai
-6
+que les objets de l’infraction ont été fabriqués sur le territoire ou importés du terri6
 
 Voir les art. 69 et 197 CP (RS 311.0).
 
@@ -169,6 +171,7 @@ Voir les art. 69 et 197 CP (RS 311.0).
 
 Répression de certains délits
 
+toire d’une autre partie, l’autorité désignée, en vertu de l’Arrangement du 4 mai
 19107, signalera immédiatement les faits à l’autorité de cette autre partie et lui fournira en même temps des renseignements complets, pour lui permettre de prendre les
 mesures nécessaires.
 Art. VII
@@ -177,12 +180,15 @@ de ce jour, et sera, jusqu’au 31 mars 1924, ouverte à la signature de tout Et
 le Conseil de la Société des Nations aura, à cet effet, communiqué un exemplaire de
 la présente Convention.
 Art. VIII
-La présente Convention est sujette à ratification. Les instruments de ratification seront transmis au Secrétaire général de la Société des Nations, qui en notifiera le dépôt aux Membres de la Société des Nations signataires de la Convention, ainsi
+La présente Convention est sujette à ratification. Les instruments de ratification
+seront transmis au Secrétaire général de la Société des Nations, qui en notifiera le
+dépôt aux Membres de la Société des Nations signataires de la Convention, ainsi
 qu’aux autres Etats signataires.
 Le Secrétaire général de la Société des Nations communiquera immédiatement au
 Gouvernement de la République française copie certifiée conforme de tout instrument se rapportant à la présente Convention.
-Conformément aux dispositions de l’article 18 du Pacte de la Société des Nations8,
-le Secrétaire général enregistrera la présente Convention le jour de l’entrée en vigueur de cette dernière.
+Conformément aux dispositions de l’art. 18 du Pacte de la Société des Nations8, le
+Secrétaire général enregistrera la présente Convention le jour de l’entrée en vigueur
+de cette dernière.
 Art. IX
 A partir du 31 mars 1924, tout Etat représenté à la Conférence et non signataire de la
 Convention, tout Membre de la Société des Nations et tout Etat auquel le Conseil de
@@ -196,7 +202,6 @@ Art. X
 La ratification de la présente Convention, ainsi que l’adhésion à cette Convention
 entraîneront, de plein droit et sans notification spéciale, adhésion concomitante et
 entière à l’Arrangement du 4 mai 191010, qui entrera en vigueur à la même date que
-
 7
 8
 9
@@ -210,22 +215,22 @@ Après la dissolution de la Société des Nations, le secrétariat général des
 été chargé des fonctions mentionnées ici (FF 1946 II 1181 1187 et s.).
 RS 0.311.41
 
-Répression des publications obscènes – Conv. de 1923
+Répression de la circulation et du trafic des publications obscènes.
+Conv. de 1923
 
 0.311.42
 
 la Convention elle-même, dans l’ensemble du territoire de l’Etat ou du Membre de la
 Société des Nations ratifiant ou adhérent.
-Il n’est toutefois pas dérogé, par la disposition précédente, à l’article 4 de
-l’Arrangement précité du 4 mai 1910, qui demeure applicable au cas où un Etat
-préférerait faire acte d’adhésion à cet Arrangement seulement.
+Il n’est toutefois pas dérogé, par la disposition précédente, à l’art. 4 de l’Arrangement précité du 4 mai 1910, qui demeure applicable au cas où un Etat préférerait
+faire acte d’adhésion à cet Arrangement seulement.
 Art. XI
 La présente Convention entrera en vigueur le trentième jour qui suivra la réception
 de deux ratifications par le Secrétaire général de la Société des Nations.
 Art. XII
-La présente Convention peut être dénoncée par notification écrite, adressée au Secrétaire général de la Société des Nations11. La dénonciation deviendra effective un
-an après la date de sa réception par le Secrétaire général et n’aura d’effet qu’en ce
-qui concerne le Membre de la Société des Nations ou l’Etat dénonçant.
+La présente Convention peut être dénoncée par notification écrite, adressée au Secrétaire général de la Société des Nations11. La dénonciation deviendra effective un an
+après la date de sa réception par le Secrétaire général et n’aura d’effet qu’en ce qui
+concerne le Membre de la Société des Nations ou l’Etat dénonçant.
 Le Secrétaire général de la Société des Nations12 portera à la connaissance de chacun des Membres de la Société des Nations signataires de la Convention ou adhérents à la Convention et des autres Etats signataires ou adhérents toute dénonciation
 reçue par lui.
 La dénonciation de la présente Convention n’entraînera pas de plein droit dénonciation concomitante de l’Arrangement du 4 mai 191013, à moins qu’il n’en soit fait
@@ -235,16 +240,21 @@ Tout Membre de la Société des Nations ou Etat signataire ou adhérent peut dé
 que sa signature ou son adhésion n’engage pas, soit l’ensemble, soit tel de ses protectorats, colonies, possessions d’outre-mer, ou territoires soumis à sa souveraineté
 ou à son autorité, et peut, ultérieurement, adhérer séparément au nom de l’un quelconque de ses protectorats, colonies, possessions d’outre-mer ou territoires exclus
 par cette déclaration.
-La dénonciation pourra également s’effectuer séparément pour tout protectorat, colonie, possession d’outre-mer ou territoire soumis à sa souveraineté ou autorité; les
-dispositions de l’article XII s’appliqueront à cette dénonciation.
-
+La dénonciation pourra également s’effectuer séparément pour tout protectorat,
+colonie, possession d’outre-mer ou territoire soumis à sa souveraineté ou autorité;
+les dispositions de l’art. XII s’appliqueront à cette dénonciation.
+Art. XIV
+Le Secrétaire général de la Société des Nations14 tiendra un recueil spécial indiquant
+quelles sont celles des Parties qui ont signé la Convention, qui l’ont ratifiée, qui y
 11
 12
 13
+14
 
 Voir la note à l’art. IX.
 Voir la note à l’art. IX.
 RS 0.311.41
+Voir la note à l’art. IX.
 
 5
 
@@ -252,9 +262,6 @@ RS 0.311.41
 
 Répression de certains délits
 
-Art. XIV
-Le Secrétaire général de la Société des Nations14 tiendra un recueil spécial indiquant
-quelles sont celles des Parties qui ont signé la Convention, qui l’ont ratifiée, qui y
 ont adhéré, ou qui l’ont dénoncée. Cette liste pourra être consultée en tout temps par
 les Membres de la Société des Nations ou autre Etat signataire ou adhérent. Elle sera
 publiée aussi souvent que possible.
@@ -276,7 +283,6 @@ originaux, dont l’un restera déposé aux archives de la Société des Nations
 restera déposé dans les archives du Gouvernement de la République française.
 (Suivent les signatures)
 
-14
 15
 
 16
@@ -287,31 +293,34 @@ restera déposé dans les archives du Gouvernement de la République française.
 
 6
 
-Voir la note à l’art. IX.
 La Cour permanente de justice internationale a été dissoute par résolution de l’Assemblée
-de la Société des Nations du 18 avril 1946 (FF 1946 II 1186) et remplacée par la Cour internationale de justice (RS 0.120).
+de la Société des Nations du 18 avril 1946 (FF 1946 II 1186) et remplacée par la Cour
+internationale de justice (RS 0.120).
 La Cour permanente de justice internationale a été dissoute par résolution de l’Assemblée
-de la Société des Nations du 18 avril 1946 (FF 1946 II 1186) et remplacée par la Cour internationale de justice (RS 0.120).
+de la Société des Nations du 18 avril 1946 (FF 1946 II 1186) et remplacée par la Cour
+internationale de justice (RS 0.120).
 La Cour permanente de justice internationale a été dissoute par résolution de l’Assemblée
-de la Société des Nations du 18 avril 1946 (FF 1946 II 1186) et remplacée par la Cour internationale de justice (RS 0.120).
+de la Société des Nations du 18 avril 1946 (FF 1946 II 1186) et remplacée par la Cour
+internationale de justice (RS 0.120).
 Voir la note à l’art. IX.
 
-Répression des publications obscènes – Conv. de 1923
+Répression de la circulation et du trafic des publications obscènes.
+Conv. de 1923
 
 0.311.42
 
 Acte final
-La Conférence internationale pour la répression de la circulation et du trafic des publications obscènes, convoquée sur l’invitation du Gouvernement de la République
-française, s’est réunie à Genève, le 31 août 1923, sous les auspices de la Société des
-Nations.
-La Conférence a été réunie en exécution des résolutions suivantes, adoptées le 28
-septembre 1922, par la troisième Assemblée de la Société des Nations:
+La Conférence internationale pour la répression de la circulation et du trafic des
+publications obscènes, convoquée sur l’invitation du Gouvernement de la République française, s’est réunie à Genève, le 31 août 1923, sous les auspices de la Société
+des Nations.
+La Conférence a été réunie en exécution des résolutions suivantes, adoptées le
+28 septembre 1922, par la troisième Assemblée de la Société des Nations:
 «L’Assemblée décide:
 1.
 
-En vertu de l’article 24 du Pacte19, le Conseil de la Société des Nations est
-invité à autoriser le Secrétariat à prêter son concours aux Membres de la Société et à tous autres Etats qui participent au mouvement international tendant à la suppression des publications obscènes, dans toutes les mesures qui
-pourraient être nécessaires à cet effet.
+En vertu de l’art. 24 du Pacte19, le Conseil de la Société des Nations est invité à autoriser le Secrétariat à prêter son concours aux Membres de la Société
+et à tous autres Etats qui participent au mouvement international tendant à la
+suppression des publications obscènes, dans toutes les mesures qui pourraient être nécessaires à cet effet.
 
 2.
 
@@ -323,11 +332,13 @@ tôt possible.
 
 3.
 
-Le Conseil est invité à communiquer le projet de Convention de 1910, accompagné d’un questionnaire à tous les Etats, en les priant de transmettre
+Le Conseil est invité à communiquer le projet de Convention de 1910,
+accompagné d’un questionnaire à tous les Etats, en les priant de transmettre
 leurs observations au Secrétariat de la Société des Nations, qui, après les
 avoir coordonnées, en transmettra l’ensemble au Gouvernement français en
 le priant, au nom du Conseil, vu l’initiative prise par ce gouvernement en
-1910, de vouloir bien convoquer, sous les auspices de la Société, une nouvelle conférence qui se tiendrait à Genève, à l’occasion de la quatrième Assemblée, et qui serait composée de plénipotentiaires chargés d’élaborer un
+1910, de vouloir bien convoquer, sous les auspices de la Société, une nouvelle conférence qui se tiendrait à Genève, à l’occasion de la quatrième
+Assemblée, et qui serait composée de plénipotentiaires chargés d’élaborer un
 nouveau texte de Convention et de procéder à sa signature.»
 
 Les noms des délégués plénipotentiaires, délégués suppléants, conseillers techniques
@@ -341,7 +352,6 @@ des Nations, le projet de Convention établi par la Conférence internationale t
 Paris en 1910, accompagné d’un questionnaire, avait été communiqué le 1er novembre 1922 à tous les Etats. Les réponses à ce questionnaire ont été transmises par le
 Secrétariat de la Société des Nations également à tous les Etats et soumises à la
 Conférence.
-
 19
 20
 
@@ -362,23 +372,24 @@ rédiger une nouvelle Convention qui porte la date du 12 septembre 1923 et qui e
 suivie du présent Acte final.
 La Conférence a résolu d’incorporer dans cet Acte les déclarations, indications et
 vœux ci-après:
-1° Elle tient tout d’abord à rendre hommage au Gouvernement de la République
+1. Elle tient tout d’abord à rendre hommage au Gouvernement de la République
 française et à le remercier pour l’initiative qu’il a prise, en 1910, de réunir une
 Conférence internationale à l’effet de rechercher les moyens de combattre la circulation et le trafic des publications obscènes. Elle apprécie hautement la valeur et
 l’importance de cette heureuse initiative, sans laquelle la question n’eût pas atteint la
 maturité qu’elle offre actuellement et qui a permis d’aboutir avec beaucoup moins de
 peine à un accord entre un très grand nombre d’Etats.
-2° près un examen attentif de la question de savoir s’il était possible d’insérer dans
+2. près un examen attentif de la question de savoir s’il était possible d’insérer dans
 la Convention une définition du mot «obscène » qui fût acceptable par tous les Etats,
 la Conférence a abouti à une conclusion négative et reconnu, comme la Conférence
-de 1910, qu’il convenait de réserver à chaque Etat le soin de donner à ce mot la signification qui lui paraîtra exacte.
-3° La Conférence a jugé utile d’indiquer que le principe juridique non bis in idem,
-auquel fait allusion le second paragraphe de l’article II de la Convention, doit être
+de 1910, qu’il convenait de réserver à chaque Etat le soin de donner à ce mot la
+signification qui lui paraîtra exacte.
+3. La Conférence a jugé utile d’indiquer que le principe juridique non bis in idem,
+auquel fait allusion le second paragraphe de l’art. II de la Convention, doit être
 entendu en ce sens qu’il est désirable que, sauf dans des cas exceptionnels,
 l’individu qui justifiera avoir été jugé définitivement dans un pays contractant et, en
 cas de condamnation, avoir subi ou prescrit sa peine ou obtenu sa grâce, ne puisse
 être poursuivi pour le même fait dans un autre pays.
-4° De l’avis général de la Conférence, les délits d’offre, de remise, de vente ou de
+4. De l’avis général de la Conférence, les délits d’offre, de remise, de vente ou de
 distribution d’obscénités devraient être considérés comme plus graves, lorsqu’ils
 sont commis à l’égard des mineurs. Mais il n’a pas semblé que la Convention dût
 contenir une disposition à cet égard.21
@@ -386,7 +397,7 @@ La Conférence émet le vœu que chaque législation édicte une aggravation de 
 si l’offre, la remise, la vente ou la distribution d’obscénités est faite à la jeunesse. Il
 appartient à chaque législation de préciser l’âge exact au-dessous duquel il y a lieu
 de protéger la jeunesse.
-5° La plupart des délégations présentes à la Conférence n’ont pas cru possible
+5. La plupart des délégations présentes à la Conférence n’ont pas cru possible
 d’incorporer dans la Convention les dispositions proposées par le Gouvernement
 français, concernant la provocation à l’avortement et la propagande anticonceptionnelle. Les motifs invoqués à l’appui de cette opinion étaient tirés de ce que, faute
 d’instructions sur un sujet aussi délicat et ne semblant pas, d’ailleurs, se rattacher
@@ -400,7 +411,8 @@ aurait comporté un très long débat pour lequel le temps faisait défaut.
 
 Voir l’art. 197 ch. 1 CP (RS 311.0).
 
-Répression des publications obscènes – Conv. de 1923
+Répression de la circulation et du trafic des publications obscènes.
+Conv. de 1923
 
 0.311.42
 
@@ -411,28 +423,32 @@ social qui a motivé, de la part de la Conférence de 1910, la déclaration ci-a
 «Tous les délégués de tous les pays participant à la Conférence ont été unanimes
 pour signaler le danger que cette immonde propagande fait courir aux nations en
 tarissant les sources mêmes de la vie.» Toutefois, les délégués de la Grande-Bretagne et de l’Australie ont fait des réserves au sujet du vœu relatif à cet accord international.
-Certains délégués ont fait observer que, en tant que cette propagande peut être considérée comme obscène en soi, les termes de l’article I s’appliquent parfaitement.
-6° La délégation française a exposé que, la législation française distinguant entre les
+Certains délégués ont fait observer que, en tant que cette propagande peut être considérée comme obscène en soi, les termes de l’art. I s’appliquent parfaitement.
+6. La délégation française a exposé que, la législation française distinguant entre les
 imprimés et le livre, qui est placé en dehors des imprimés ordinaires et régi par une
-autre loi que la loi sur les outrages aux bonnes mœurs, elle était en conséquence tenue de formuler une réserve en ce qui touche les imprimés visés dans l’article I de la
+autre loi que la loi sur les outrages aux bonnes mœurs, elle était en conséquence
+tenue de formuler une réserve en ce qui touche les imprimés visés dans l’art. I de la
 Convention.
-Elle a également déclaré qu’elle devait exclure des opérations visées à l’alinéa 3 de
-l’article I toutes celles qui, comme l’échange et le prêt, seraient effectuées entre particuliers.
+Elle a également déclaré qu’elle devait exclure des opérations visées à l’al. 3 de
+l’art. I toutes celles qui, comme l’échange et le prêt, seraient effectuées entre particuliers.
 Le délégué belge fait observer qu’en vertu d’une règle constitutionnelle en matière
 de délit commis par la voie de la presse, lorsque l’auteur est connu et domicilié en
 Belgique, l’éditeur, l’imprimeur ou le distributeur ne peut être poursuivi.
-De leur côté, les délégués de la Suède et du Danemark, invoquant les lois sur la librairie en vigueur dans leurs pays, ont fait connaître qu’ils devaient, eux aussi, faire
-une réserve au sujet du terme «imprimés» employé dans l’article I.
-7° Des vœux ont été exprimés tendant à ce que les législations des divers Etats contractants soient, s’il y a lieu, modifiées de telle façon que le livre obscène rentre dans
-les imprimés visés par l’article I de la Convention et que tous les faits visés et réprimés par cette Convention s’appliquent au livre obscène comme aux autres imprimés.
-8° La Conférence a inséré à la fin de la Convention un article prévoyant le dispositif
+De leur côté, les délégués de la Suède et du Danemark, invoquant les lois sur la
+librairie en vigueur dans leurs pays, ont fait connaître qu’ils devaient, eux aussi, faire
+une réserve au sujet du terme «imprimés» employé dans l’art. I.
+7. Des vœux ont été exprimés tendant à ce que les législations des divers Etats contractants soient, s’il y a lieu, modifiées de telle façon que le livre obscène rentre dans
+les imprimés visés par l’art. I de la Convention et que tous les faits visés et réprimés
+par cette Convention s’appliquent au livre obscène comme aux autres imprimés.
+8. La Conférence a inséré à la fin de la Convention un article prévoyant le dispositif
 nécessaire pour procéder à la révision de la Convention actuelle, au cas où
-l’expérience démontrerait que cette révision est souhaitable. A cet effet, la Conférence prie le Conseil de la Société des Nations d’examiner, à la fin de chaque période de cinq ans, s’il est désirable de convoquer une Conférence chargée de revisser
-la Convention.
-9° En vue de l’application de l’article XVI de la Convention, la Conférence recommande que le Secrétariat de la Société des Nations soit périodiquement chargé
+l’expérience démontrerait que cette révision est souhaitable. A cet effet, la Conférence prie le Conseil de la Société des Nations d’examiner, à la fin de chaque
+période de cinq ans, s’il est désirable de convoquer une Conférence chargée de
+revisser la Convention.
+9. En vue de l’application de l’art. XVI de la Convention, la Conférence recommande que le Secrétariat de la Société des Nations soit périodiquement chargé
 d’établir un questionnaire sur le commerce des publications obscènes et de l’envoyer
-à toutes les autorités désignées par l’Arrangement du 4 mai 191022. En ce qui concerne les Etats qui n’ont pas désigné eux-mêmes des autorités, le questionnaire sera
-envoyé directement à leurs gouvernements.
+à toutes les autorités désignées par l’Arrangement du 4 mai 191022. En ce qui con-
+
 22
 
 RS 0.311.41
@@ -443,22 +459,26 @@ RS 0.311.41
 
 Répression de certains délits
 
+cerne les Etats qui n’ont pas désigné eux-mêmes des autorités, le questionnaire sera
+envoyé directement à leurs gouvernements.
 Les renseignements prévus par le questionnaire comprendront le nombre des délits
 poursuivis, leur nature et le résultat des poursuites, la nature des délits signalés aux
-autorités d’autres Etats, ainsi que des observations générales sur l’intensité et la nature du commerce visé.
-10° La rédaction de la nouvelle Convention se conforme aux précédents les plus
+autorités d’autres Etats, ainsi que des observations générales sur l’intensité et la
+nature du commerce visé.
+10. La rédaction de la nouvelle Convention se conforme aux précédents les plus
 récents en matière de Conventions internationales générales élaborées par des Conférences tenues sous les auspices de la Société des Nations.
-11° Les dispositions prises prévoient la possibilité de signer la Convention jusqu’au
+11. Les dispositions prises prévoient la possibilité de signer la Convention jusqu’au
 31 mars 1924 et d’y adhérer après cette date. Le Secrétaire général de la Société des
 Nations est prié de prendre les mesures nécessaires à cet effet.
-12° La Conférence a décidé que la nouvelle Convention et le présent Acte final seraient établis en deux originaux, dont l’un serait déposé aux archives de la Société
+12. La Conférence a décidé que la nouvelle Convention et le présent Acte final
+seraient établis en deux originaux, dont l’un serait déposé aux archives de la Société
 des Nations et l’autre aux archives du Gouvernement de la République française,
 déjà dépositaire de l’original de l’Arrangement du 4 mai 191023. Mais, pour des raisons de commodité, elle a admis que tous les autres instruments diplomatiques relatifs à la Convention seraient déposés aux archives de la Société des Nations.
-13° La Conférence a décidé également que des copies authentiques du présent Acte
+13. La Conférence a décidé également que des copies authentiques du présent Acte
 final seraient communiquées à tous les Etats représentés à la Conférence, à tous les
 Membres de la Société des Nations et à tous autres Etats que pourrait désigner le
 Conseil de la Société des Nations.
-14° La Conférence prie le Conseil de la Société des Nations de communiquer, en
+14. La Conférence prie le Conseil de la Société des Nations de communiquer, en
 même temps qu’une invitation à signer la Convention ou à y adhérer, des exemplaires de la Convention à tous les Membres de la Société des Nations qui ne sont pas
 représentés à la Conférence et à tous autres Etats que le Conseil pourrait désigner.
 En foi de quoi, les délégués à la Conférence ont signé le présent Acte.
@@ -475,11 +495,12 @@ l’autre aux archives du Gouvernement de la République française.
 RS 0.311.41
 Voir la note à l’art. IX de la convention.
 
+Répression de la circulation et du trafic des publications obscènes.
+Conv. de 1923
+
 0.311.42
 
-Répression des publications obscènes – Conv. de 1923
-
-Champ d’application le 19 septembre 200625
+Champ d’application le 26 juillet 201125
 Etats parties
 
 Ratification
@@ -524,7 +545,6 @@ Irlande
 Italie
 Jamaïque
 Japon
-Jordanie
 
 10 mai
 11 décembre
@@ -563,7 +583,6 @@ Jordanie
 8 juillet
 30 juillet
 13 mai
-11 mai
 
 25
 
@@ -606,7 +625,6 @@ Entrée en vigueur
 1924
 1964 S
 1936
-1959 A
 
 10 mai
 11 décembre
@@ -649,7 +667,6 @@ Entrée en vigueur
 7 août
 6 août
 13 mai
-11 mai
 
 1935
 1935
@@ -684,107 +701,89 @@ Entrée en vigueur
 1924
 1962
 1936
-1959
 
+RO 1972 734, 1982 1308, 1986 1332, 2002 2729, 2006 4643 et 2011 3573.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 11
 
 0.311.42
 
-Etats parties
-
 Répression de certains délits
+
+Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Jordanie
 Lesotho
-28 novembre
 Lettonie
-7 octobre
 Libéria
-16 septembre
 Luxembourg*
-10 août
 Madagascar
-10 avril
 Malaisie
-21 août
 Malawi
-22 juillet
 Malte
-24 mars
 Maurice
-18 juillet
 Mexique
-9 janvier
 Monaco
-11 mai
+Monténégro
 Myanmar
-13 mai
 Nigéria
-26 juin
 Norvège
-8 mai
 Nouvelle-Zélande
-11 décembre
 Pakistan
-12 novembre
 Paraguay
-21 octobre
 Pays-Bas
-Antilles néerlandaises
-13 septembre
+Curaçao
+Sint Maarten
 Pologne
-8 mars
 Portugal
-4 octobre
 République tchèque
-30 décembre
 Roumanie
-7 juin
 Royaume-Uni*
-11 décembre
 Bermudes
-23 mai
 Gibraltar
-3 novembre
 Iles Falkland
-23 mai
 Iles Sous-le-Vent
-3 novembre
 Iles du Vent (Grenade, SaintVincent-et-les Grenadines,
 Sainte-Lucie, La Dominique)
-3 novembre
-Sainte-Hélène et dépendances (Ascension et Tristan
-da Cunha)
-23 mai
+Sainte-Hélène et dépendances
+(Ascension et Tristan da
+Cunha)
 Russie
-8 juillet
 Saint-Marin
-21 avril
 Salomon, Iles
-3 septembre
 Serbie
-12 mars
 Sierra Leone
-13 mars
 Slovaquie
-28 mai
 Sri Lanka
-15 avril
-Suisse
-20 janvier
-Tanzanie
+
+11 mai
 28 novembre
-12
+7 octobre
+16 septembre
+10 août
+10 avril
+21 août
+22 juillet
+24 mars
+18 juillet
+9 janvier
+11 mai
+23 octobre
+13 mai
+26 juin
+8 mai
+11 décembre
+12 novembre
+21 octobre
 
-Entrée en vigueur
-
+1959 A
 1975 S
 1925
 2005 A
@@ -796,6 +795,7 @@ Entrée en vigueur
 1969 S
 1948 A
 1925
+2006 S
 1949
 1961 S
 1929 A
@@ -803,6 +803,7 @@ Entrée en vigueur
 1947
 1933 A
 
+11 mai
 4 octobre
 7 octobre
 16 septembre
@@ -814,6 +815,7 @@ Entrée en vigueur
 12 mars
 9 janvier
 11 mai
+3 juin
 13 mai
 1er octobre
 8 mai
@@ -821,6 +823,7 @@ Entrée en vigueur
 12 novembre
 21 octobre
 
+1959
 1966
 1925
 2005
@@ -832,6 +835,7 @@ Entrée en vigueur
 1968
 1948
 1925
+2006
 1949
 1960
 1929
@@ -839,6 +843,19 @@ Entrée en vigueur
 1947
 1933
 
+13 septembre
+13 septembre
+8 mars
+4 octobre
+30 décembre
+7 juin
+11 décembre
+23 mai
+3 novembre
+23 mai
+3 novembre
+
+1927
 1927
 1927
 1927
@@ -850,6 +867,7 @@ Entrée en vigueur
 1927 A
 1926 A
 
+13 septembre
 13 septembre
 8 mars
 4 octobre
@@ -864,6 +882,7 @@ Entrée en vigueur
 1927
 1927
 1927
+1927
 1993
 1926
 1925
@@ -872,11 +891,22 @@ Entrée en vigueur
 1927
 1926
 
+3 novembre
+
 1926 A
 
 3 novembre
 
 1926
+
+23 mai
+8 juillet
+21 avril
+3 septembre
+12 mars
+13 mars
+28 mai
+15 avril
 
 1927 A
 1935 A
@@ -886,8 +916,6 @@ Entrée en vigueur
 1962 S
 1993 S
 1958 A
-1926
-1962 A
 
 23 mai
 8 juillet
@@ -897,8 +925,6 @@ Entrée en vigueur
 27 avril
 1er janvier
 15 avril
-1er février
-28 novembre
 
 1927
 1935
@@ -908,12 +934,13 @@ Entrée en vigueur
 1961
 1993
 1958
-1926
-1962
 
-0.311.42
+12
 
-Répression des publications obscènes – Conv. de 1923
+Entrée en vigueur
+
+Répression de la circulation et du trafic des publications obscènes.
+Conv. de 1923
 
 Etats parties
 
@@ -922,12 +949,16 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Suisse
+Tanzanie
 Thaïlande*
 Trinité-et-Tobago
 Turquie
 Zambie
 Zimbabwe
 
+20 janvier
+28 novembre
 28 juillet
 11 avril
 12 septembre
@@ -936,20 +967,28 @@ Zimbabwe
 
 *
 
+0.311.42
+
 Entrée en vigueur
 
+1926
+1962 A
 1924
 1966 S
 1929
 1974 S
 1998 S
 
+1er février
+28 novembre
 7 août
 31 août
 12 septembre
 24 octobre
 18 avril
 
+1926
+1962
 1924
 1962
 1929
@@ -957,8 +996,8 @@ Entrée en vigueur
 1980
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être consultés à l’adresse du site Internet des Nations Unies:
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
