@@ -4,8 +4,8 @@ sr: "0.311.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/225_223_285"
 title: "Accordo internazionale del 4 maggio 1910 per reprimere la diffusione delle pubblicazioni oscene"
 lang: "it"
-version: "2006-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/225_223_285/20060919/it/pdf-a/fedlex-data-admin-ch-eli-cc-27-225_223_285-20060919-it-pdf-a.pdf"
+version: "2011-07-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/225_223_285/20110727/it/pdf-a/fedlex-data-admin-ch-eli-cc-27-225_223_285-20110727-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 28 giugno 1910
 Istrumento di ratificazione depositato dalla Svizzera il 15 marzo 1911
 Entrato in vigore per la Svizzera il 15 settembre 1911
 
-(Stato 14 novembre 2006)
+(Stato 27 luglio 2011)
 
 I Governi degli Stati qui appresso indicati, desiderosi a un modo di agevolare, nei
 limiti delle loro legislazioni rispettive, la comunicazione reciproca d’informazioni
@@ -56,10 +56,11 @@ CS 12 3
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
-L’Ufficio federale di polizia dirige gli uffici centrali incaricati dell’esecuzione del presente accordo (art. 9 cpv. 2 lett. d dell’O del 17 nov. 1999 sull’organizzazione del Dipartimento federale di giustizia e polizia – RS 172.213.1).
+L’Ufficio federale di polizia dirige gli uffici centrali incaricati dell’esecuzione del
+presente accordo (art. 9 cpv. 2 lett. d dell’O del 17 nov. 1999 sull’organizzazione del
+DFGP – RS 172.213.1).
 3
-Nuovo testo giusta l’allegato al protocollo d’emendamento del 3 dic. 1948
-(RU 1950 I 250).
+Nuovo testo giusta l’all. al Prot. d’emendamento del 3 dic. 1948 (RU 1950 I 250).
 
 1
 
@@ -88,23 +89,20 @@ loro ad un tempo la data del deposito.5
 Dodici mesi dopo questa data, l’Accordo cesserà d’essere in vigore in tutto il territorio dello Stato che l’avrà denunziato.
 Art. 6
 Il presente Accordo sarà ratificato, e le ratificazioni saranno depositate in Parigi tosto che sei degli Stati contraenti saranno in grado di farlo.
-
+Di ogni deposito di ratificazioni sarà steso un processo verbale, una copia del quale,
+certificata conforme, sarà consegnata in via diplomatica a ciascuno degli Stati contraenti.
 4
 5
 
 2
 
-Nuovo testo giusta l’allegato al protocollo d’emendamento del 3 dic. 1948
-(RU 1950 1250).
-Nuovo testo giusta l’allegato al protocollo d’emendamento del 3 dic. 1948
-(RU 1950 1250).
+Nuovo testo giusta l’all. al Prot. d’emendamento del 3 dic. 1948 (RU 1950 1250).
+Nuovo testo giusta l’all. al Prot. d’emendamento del 3 dic. 1948 (RU 1950 1250).
 
 Repressione delle pubblicazioni oscene – Acc. del 1910
 
 0.311.41
 
-Di ogni deposito di ratificazioni sarà steso un processo verbale, una copia del quale,
-certificata conforme, sarà consegnata in via diplomatica a ciascuno degli Stati contraenti.
 Art. 7
 Se uno Stato contraente desidera che il presente Accordo sia messo in vigore in una
 o varie delle sue colonie, possedimenti o giurisdizioni consolari, esso notificherà
@@ -129,10 +127,8 @@ cui una copia conforme sarà consegnata a ciascuno dei Governi firmatari.
 6
 7
 
-Nuovo testo giusta l’allegato al protocollo d’emendamento del 3 dic. 1948
-(RU 1950 1250).
-Nuovo testo giusta l’allegato al protocollo d’emendamento del 3 dic. 1948
-(RU 1950 1250).
+Nuovo testo giusta l’all. al Prot. d’emendamento del 3 dic. 1948 (RU 1950 1250).
+Nuovo testo giusta l’all. al Prot. d’emendamento del 3 dic. 1948 (RU 1950 1250).
 
 3
 
@@ -140,7 +136,7 @@ Nuovo testo giusta l’allegato al protocollo d’emendamento del 3 dic. 1948
 
 Repressione di taluni reati
 
-Campo d’applicazione il 19 settembre 20068
+Campo d’applicazione il 27 luglio 20118
 Stati partecipanti
 
 Ratifica
@@ -160,6 +156,7 @@ Brasile
 Bulgaria
 Cambogiaa
 Canada
+Ceca, Repubblica
 Cina
 Hong Kongb
 Cipro
@@ -185,7 +182,6 @@ Irana
 Iraq
 Irlanda
 Islanda
-Italia
 
 10 maggio
 13 ottobre
@@ -199,6 +195,7 @@ Italia
 18 maggio
 30 marzo
 11 settembre
+30 dicembre
 22 febbraio
 10 giugno
 16 maggio
@@ -224,7 +221,6 @@ Italia
 26 aprile
 15 settembre
 26 luglio
-15 marzo
 
 8
 
@@ -244,6 +240,7 @@ Entrata in vigore
 1923 A
 1959 A
 1911
+1993 S
 1926 A
 1997
 1963 S
@@ -269,7 +266,6 @@ Entrata in vigore
 1929 A
 1930 A
 1912 A
-1911
 
 10 maggio
 13 ottobre
@@ -286,6 +282,7 @@ Entrata in vigore
 18 novembre
 30 marzo
 11 marzo
+1° gennaio
 24 febbraio
 1° luglio
 16 agosto
@@ -311,7 +308,6 @@ Entrata in vigore
 26 aprile
 15 settembre
 26 gennaio
-15 settembre
 
 1912
 1935
@@ -322,6 +318,7 @@ Entrata in vigore
 1923
 1959
 1912
+1993
 1926
 1997
 1960
@@ -347,10 +344,10 @@ Entrata in vigore
 1929
 1930
 1913
-1911
 
+CS 12 6; RU 1972 642, 1984 225, 2002 2728, 2006 4439 e 2011 3665.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.311.41
 
@@ -358,11 +355,15 @@ Repressione delle pubblicazioni oscene – Acc. del 1910
 
 Stati partecipanti
 
+Entrata in vigore
+
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Italia
+15 marzo
 Lesotho
 28 novembre
 Lettonia
@@ -385,6 +386,8 @@ Messicoa
 9 gennaio
 Monaco
 11 maggio
+Montenegro
+23 ottobre
 Myanmara
 13 maggio
 Nigeria
@@ -395,14 +398,16 @@ Nuova Zelanda
 3 gennaio
 Paesi Bassi
 8 giugno
-Antille olandesi
-18 novembre
 Arubac
 24 dicembre
+Curaçao
+18 novembre
+Sint Maarten
+18 novembre
 Pakistan
 12 novembre
-21 ottobre
 Paraguaya
+21 ottobre
 Perù
 15 settembre
 Polonia
@@ -425,13 +430,11 @@ Santa Lucia, Dominica)
 3 gennaio
 Sant’Elena
 3 gennaio
-Repubblica Ceca
-30 dicembre
 Romania
 7 giugno
 Russia
 15 dicembre
-Salomon, Isole
+Salomone, Isole
 3 settembre
 San Marino
 21 aprile
@@ -445,13 +448,8 @@ Spagna
 15 marzo
 Sri Lanka
 3 gennaio
-Stati Uniti
-15 marzo
-Sudafrica
-8 novembre
 
-Entrata in vigore
-
+1911
 1975 S
 1925 A
 2005 A
@@ -463,13 +461,15 @@ Entrata in vigore
 1969 S
 1948 A
 1925 A
+2006 S
 1949 A
 1961 S
 1912 A
 1912 A
 1912
-1921
 1985
+1921
+1921
 1947 A
 1933 A
 1924 A
@@ -481,6 +481,7 @@ Entrata in vigore
 1913 A
 1913 A
 
+15 settembre
 4 ottobre
 7 ottobre
 16 marzo
@@ -492,16 +493,19 @@ Entrata in vigore
 12 marzo
 9 gennaio
 11 maggio
+3 giugno
 13 maggio
 1° ottobre
 3 luglio
 3 luglio
 8 dicembre
-18 maggio
 1° gennaio
+18 maggio
+18 maggio
 12 novembre
 21 ottobre
 
+1911
 1966
 1925
 2006
@@ -513,13 +517,15 @@ Entrata in vigore
 1968
 1948
 1925
+2006
 1949
 1960
 1912
 1912
 1912
-1922
 1986
+1922
+1922
 1947
 1933
 
@@ -541,7 +547,6 @@ Entrata in vigore
 
 1913 A
 1913
-1993 S
 1926 A
 1911
 1981 S
@@ -551,12 +556,9 @@ Entrata in vigore
 1993 S
 1911
 1913
-1911
-1911 A
 
 3 luglio
 3 luglio
-1° gennaio
 7 giugno
 15 giugno
 7 luglio
@@ -566,12 +568,9 @@ Entrata in vigore
 1° gennaio
 15 settembre
 3 luglio
-15 settembre
-8 maggio
 
 1913
 1913
-1993
 1926
 1912
 1978
@@ -581,8 +580,6 @@ Entrata in vigore
 1993
 1911
 1913
-1911
-1912
 5
 
 0.311.41
@@ -596,6 +593,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Stati Uniti
+Sudafrica
 Svizzera
 Tanzania
 Thailandia
@@ -605,6 +604,8 @@ Ungheria
 Zambia
 Zimbabwe
 
+15 marzo
+8 novembre
 15 marzo
 28 novembre
 14 settembre
@@ -624,6 +625,8 @@ c
 Entrata in vigore
 
 1911
+1911 A
+1911
 1962 A
 1923 A
 1966 S
@@ -633,6 +636,8 @@ Entrata in vigore
 1998 S
 
 15 settembre
+8 maggio
+15 settembre
 28 novembre
 14 marzo
 31 agosto
@@ -641,6 +646,8 @@ Entrata in vigore
 24 ottobre
 18 aprile
 
+1911
+1912
 1911
 1962
 1924

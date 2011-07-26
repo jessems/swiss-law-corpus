@@ -4,8 +4,8 @@ sr: "0.311.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/225_223_285"
 title: "Internationales Übereinkommen vom 4. Mai 1910 zur Bekämpfung der Verbreitung unzüchtiger Veröffentlichungen"
 lang: "de"
-version: "2006-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/225_223_285/20060919/de/pdf-a/fedlex-data-admin-ch-eli-cc-27-225_223_285-20060919-de-pdf-a.pdf"
+version: "2011-07-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/225_223_285/20110727/de/pdf-a/fedlex-data-admin-ch-eli-cc-27-225_223_285-20110727-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 28. Juni 1910
 Schweizerische Ratifikationsurkunde hinterlegt am 15. März 1911
 In Kraft getreten für die Schweiz am 15. September 1911
 
-(Stand am 14. November 2006)
+(Stand am 27. Juli 2011)
 
 Die Regierungen der nachstehend aufgeführten Staaten,
 gleichmässig von dem Wunsche geleitet, nach Massgabe ihrer Gesetzgebung die
@@ -44,27 +44,23 @@ bezeichneten Veröffentlichungen oder Gegenstände zu hindern wie auch
 ihre Beschlagnahme zu sichern oder zu beschleunigen, alles innerhalb der
 Grenzen der Landesgesetzgebung;
 
+BS 12 3
+1
+Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
+dieser Sammlung.
+
+1
+
+0.311.41
 3.
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 die Gesetze mitzuteilen, die mit Beziehung auf den Gegenstand dieses Übereinkommens in ihren Staaten bereits erlassen sind oder noch erlassen werden.
 
 Die vertragschliessenden Regierungen werden sich gegenseitig durch Vermittlung
 des Generalsekretärs der Vereinten Nationen die gemäss diesem Artikel eingerichtete
 oder bezeichnete Amtsstelle2 bekannt geben.3
-BS 12 3
-1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
-Als schweizerische Amtsstelle für den Vollzug dieses Übereinkommens wurde das
-Bundesamt für Polizeiwesen (Zentralstelle betreffend die Bekämpfung unsittlicher Veröffentlichungen) bezeichnet (Art. 9 Abs. 2 Bst. d der V vom 17. Nov. 1999 für das Eidgenössische Justiz- und Polizeidepartement – SR 172.213.1).
-
-1
-
-0.311.41
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 Art. 2
 Die im Artikel 1 bezeichnete Amtsstelle soll das Recht haben, mit der in jedem der
 andern Vertragsstaaten errichteten gleichartigen Behörde unmittelbar zu verkehren.
@@ -90,6 +86,23 @@ Ansehung dieses Staates wirksam werden.
 Die Kündigung wird durch eine Urkunde angezeigt, die im Archive der Organisation
 der Vereinten Nationen hinterlegt wird. Der Generalsekretär der Organisation der
 Vereinten Nationen übersendet jedem der Vertragsstaaten und allen Mitgliedstaaten
+
+2
+
+3
+4
+
+2
+
+Als schweizerische Amtsstelle für den Vollzug dieses Übereinkommens wurde das
+Bundesamt für Polizeiwesen (Zentralstelle betreffend die Bekämpfung unsittlicher Veröffentlichungen) bezeichnet (Art. 9 Abs. 2 Bst. d der V vom 17. Nov. 1999 für das Eidgenössische Justiz- und Polizeidepartement – SR 172.213.1).
+Fassung gemäss Anhang zum Prot. vom 3. Dez. 1948 (AS 1950 1248).
+Fassung gemäss Anhang zum Prot. vom 3. Dez. 1948 (AS 1950 1248).
+
+Bekämpfung von unzüchtigen Veröffentlichungen. Übereink. von 1910
+
+0.311.41
+
 der Organisation der Vereinten Nationen eine beglaubigte Abschrift der Urkunde und
 benachrichtigt sie gleichzeitig vom Tage der Hinterlegung.5
 Das Übereinkommen tritt zwölf Monate nach diesem Tage im gesamten Gebiete des
@@ -97,21 +110,6 @@ Staates, der es gekündigt hat, ausser Kraft.
 Art. 6
 Dieses Übereinkommen soll ratifiziert, und die Ratifikationsurkunden sollen in Paris
 hinterlegt werden, sobald sechs der Vertragsstaaten hierzu in der Lage sind.
-
-3
-4
-5
-
-2
-
-Fassung gemäss Anhang zum Prot. vom 3. Dez. 1948 (AS 1950 1248).
-Fassung gemäss Anhang zum Prot. vom 3. Dez. 1948 (AS 1950 1248).
-Fassung gemäss Anhang zum Prot. vom 3. Dez. 1948 (AS 1950 1248).
-
-Bekämpfung von unzüchtigen Veröffentlichungen – Übereink. von 1910
-
-0.311.41
-
 Über jede Hinterlegung von Ratifikationsurkunden wird ein Protokoll aufgenommen;
 von diesem ist eine beglaubigte Abschrift einem jeden der Vertragsstaaten auf
 diplomatischem Wege mitzuteilen.
@@ -127,6 +125,19 @@ mehrere seiner Kolonien oder Besitzungen oder für einen oder mehrere seiner Kon
 im Absatz 1 dieses Artikels bestimmt sind. Sie wird zwölf Monate nach dem Tage
 wirksam, an dem die Kündigungsurkunde im Archive der Organisation der Vereinten
 Nationen hinterlegt worden ist.
+
+5
+6
+
+Fassung gemäss Anhang zum Prot. vom 3. Dez. 1948 (AS 1950 1248).
+Fassung gemäss Anhang zum Prot. vom 3. Dez. 1948 (AS 1950 I 248).
+
+3
+
+0.311.41
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 Art. 8
 Dieses Übereinkommen, welches das Datum vom 4. Mai 1910 tragen soll, kann durch
 die Bevollmächtigten der auf der Konferenz zur Bekämpfung der Verbreitung unzüchtiger Veröffentlichungen vertretenen Mächte bis zum 31. Juli d. J. in Paris
@@ -136,17 +147,13 @@ Ausfertigung, wovon eine gleichlautende Abschrift jeder der Signatarregierungen
 übermittelt werden wird.
 (Es folgen die Unterschriften)
 
-6
+4
 
-Fassung gemäss Anhang zum Prot. vom 3. Dez. 1948 (AS 1950 I 248).
-
-3
+Bekämpfung von unzüchtigen Veröffentlichungen. Übereink. von 1910
 
 0.311.41
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-Geltungsbereich am 19. September 20067
+Geltungsbereich am 27. Juli 20117
 Vertragsstaaten
 
 Ratifikation
@@ -189,9 +196,6 @@ Kanada
 Kolumbiena
 Kongo (Kinshasa)
 Kubaa
-Lesotho
-Lettland
-Liberia
 
 10. Mai
 29. Oktober
@@ -229,13 +233,8 @@ Liberia
 8. November
 31. Mai
 20. September
-28. November
-7. Oktober
-16. September
 
 7
-
-4
 
 Inkrafttreten
 
@@ -275,9 +274,6 @@ Inkrafttreten
 1934 B
 1962 N
 1934 B
-1975 N
-1925 B
-2005 B
 
 10. Mai
 29. Oktober
@@ -319,9 +315,6 @@ Inkrafttreten
 8. November
 30. Juni
 20. September
-4. Oktober
-7. Oktober
-16. März
 
 1912
 1935
@@ -355,14 +348,16 @@ Inkrafttreten
 1934
 1960
 1934
-1966
-1925
-2006
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+BS 12 6; AS 1972 709, 1984 225, 2002 2728, 2006 4439 und 2011 3665.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
 
-Bekämpfung von unzüchtigen Veröffentlichungen – Übereink. von 1910
+5
+
+0.311.41
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Vertragsstaaten
 
@@ -370,19 +365,24 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Lesotho
+Lettland
+Liberia
 Luxemburg
 Madagaskar
 Malawi
 Malaysia
 Malta
-Mauritiusa
+Mauritius
 Mexikoa
 Monaco
+Montenegro
 Myanmara
 Neuseeland
 Niederlande
 Arubac
-Niederländische Antillen
+Curaçao
+Sint Maarten
 Nigeria
 Norwegen
 Österreich
@@ -397,7 +397,7 @@ Salomon-Inseln
 Sambia
 San Marino
 Schweiz
-Serbiena
+Serbien
 Sierra Leone
 Simbabwe
 Slowakei
@@ -409,12 +409,10 @@ Thailand
 Trinidad und Tobago
 Tschechische Republik
 Türkeia
-Ungarn
-Vereinigte Staaten
-Vereinigtes Königreich
-Bermudas
-Falklandinseln
 
+28. November
+7. Oktober
+16. September
 16. Mai
 10. April
 22. Juli
@@ -423,10 +421,12 @@ Falklandinseln
 18. Juli
 9. Januar
 11. Mai
+23. Oktober
 13. Mai
 3. Januar
 8. Juni
 24. Dezember
+18. November
 18. November
 26. Juni
 3. Januar
@@ -454,16 +454,14 @@ Falklandinseln
 11. April
 30. Dezember
 12. September
-24. April
-15. März
-15. März
-3. Januar
-3. Januar
 
-0.311.41
+6
 
 Inkrafttreten
 
+1975 N
+1925 B
+2005 B
 1911 B
 1963 B
 1965 B
@@ -472,10 +470,12 @@ Inkrafttreten
 1969 N
 1948 B
 1925 B
+2006 N
 1949 B
 1912 B
 1912
 1985
+1921
 1921
 1961 N
 1912 B
@@ -503,12 +503,10 @@ Inkrafttreten
 1966 N
 1993 N
 1929
-1912
-1911
-1911
-1913 B
-1913 B
 
+4. Oktober
+7. Oktober
+16. März
 16. November
 10. Oktober
 22. Juli
@@ -517,10 +515,12 @@ Inkrafttreten
 12. März
 9. Januar
 11. Mai
+3. Juni
 13. Mai
 3. Juli
 8. Dezember
 01. Januar
+18. Mai
 18. Mai
 1. Oktober
 3. Juli
@@ -528,6 +528,9 @@ Inkrafttreten
 12. November
 21. Oktober
 
+1966
+1925
+2006
 1911
 1963
 1965
@@ -536,10 +539,12 @@ Inkrafttreten
 1968
 1948
 1925
+2006
 1949
 1912
 1912
 1986
+1922
 1922
 1960
 1912
@@ -567,11 +572,6 @@ Inkrafttreten
 31. August
 1. Januar
 12. September
-24. Oktober
-15. September
-15. September
-3. Juli
-3. Juli
 
 1921
 1912
@@ -593,16 +593,8 @@ Inkrafttreten
 1962
 1993
 1929
-1912
-1911
-1911
-1913
-1913
-5
 
-0.311.41
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
+Bekämpfung von unzüchtigen Veröffentlichungen. Übereink. von 1910
 
 Vertragsstaaten
 
@@ -610,6 +602,16 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Ungarn
+24. April
+Vereinigte Staaten
+15. März
+Vereinigtes Königreich
+15. März
+Bermudas
+3. Januar
+Falklandinseln
+3. Januar
 Gibraltar
 3. Januar
 Inseln unter dem Winde
@@ -623,18 +625,34 @@ Dominica)
 3. Januar
 Zypern
 16. Mai
-a
+
+0.311.41
 
 Inkrafttreten
 
+1912
+1911
+1911
+1913 B
+1913 B
 1913 B
 1913 B
 1913
 
+24. Oktober
+15. September
+15. September
+3. Juli
+3. Juli
 3. Juli
 3. Juli
 3. Juli
 
+1912
+1911
+1911
+1913
+1913
 1913
 1913
 1913
@@ -648,15 +666,24 @@ Inkrafttreten
 1913
 1960
 
+a
+
 Dieser Staat ist an das Übereink. gebunden infolge Beitritts zum Übereink. vom 12. Sept.
 1923 (SR 0.311.42 Art. X Abs. 1).
-b Vom 3. Juli 1913 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1.
-Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
+Vom 3. Juli 1913 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
 China. Auf Grund der chinesischen Erklärung vom 10. Juni 1997 ist das Übereinkommen seit
 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 c Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die
 innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur
 die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande.
+b
 
-6
+7
+
+0.311.41
+
+8
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
