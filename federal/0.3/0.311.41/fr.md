@@ -4,25 +4,24 @@ sr: "0.311.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/225_223_285"
 title: "Arrangement du 4 mai 1910 relatif à la répression de la circulation des publications obscènes"
 lang: "fr"
-version: "2006-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/225_223_285/20060919/fr/pdf-a/fedlex-data-admin-ch-eli-cc-27-225_223_285-20060919-fr-pdf-a.pdf"
+version: "2011-07-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/225_223_285/20110727/fr/pdf-a/fedlex-data-admin-ch-eli-cc-27-225_223_285-20110727-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
+0.311.41
+
 Arrangement
 relatif à la répression de la circulation
 des publications obscènes
-
-0.311.41
-
 Conclu à Paris le 4 mai 1910
 Approuvé par l’Assemblée fédérale le 28 juin 1910
 Instrument de ratification déposé par la Suisse le 15 mars 1911
 Entré en vigueur pour la Suisse le 15 septembre 1911
 
-(Etat le 14 novembre 2006)
+(Etat le 27 juillet 2011)
 
 Les Gouvernements des Puissances désignées ci-après, également désireux de faciliter, dans la mesure de leurs législations respectives, la communication mutuelle de
 renseignements en vue de la recherche et de la répression des délits relatifs aux
@@ -53,7 +52,6 @@ désignée1 conformément au présent article.2
 Art. 2
 L’autorité désignée à l’article 1er aura la faculté de correspondre directement avec le
 service similaire établi dans chacun des autres Etats contractants.
-
 RS 12 3
 1
 L’Office fédéral de la police dirige les offices centraux chargés de l’exécution du présent
@@ -108,7 +106,7 @@ notifiera son intention à cet effet par un acte qui sera déposé dans les arch
 Nouvelle teneur selon l’annexe du prot. d’amendement du 3 déc. 1948 (RO 1950 I 254).
 Nouvelle teneur selon l’annexe du prot. d’amendement du 3 déc. 1948 (RO 1950 I 254).
 
-Répression des publications obscènes – Ar. de 1910
+Répression des publications obscènes. Ar. de 1910
 
 0.311.41
 
@@ -141,7 +139,7 @@ Nouvelle teneur selon l’annexe du prot. d’amendement du 3 déc. 1948 (RO 195
 
 Répression de certains délits
 
-Champ d’application le 19 septembre 20067
+Champ d’application le 27 juillet 20117
 Etats parties
 
 Ratification
@@ -149,7 +147,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Afghanistana
+Afghanistan a
 Afrique du Sud
 Albanie
 Allemagne
@@ -161,29 +159,29 @@ Bélarus
 Belgique
 Brésil
 Bulgarie
-Cambodgea
+Cambodge a
 Canada
 Chine*
-Hong Kongb
+Hong Kong b
 Chypre
-Colombiea
+Colombie a
 Congo (Kinshasa)
-Cubaa
+Cuba a
 Danemark
 Egypte
-El Salvadora
+El Salvador a
 Espagne
 Etats-Unis
 Fidji
 Finlande
 France
 Ghana
-Grècea
-Guatemalaa
-Haïtia
+Grèce a
+Guatemala a
+Haïti a
 Hongrie
 Inde
-Irana
+Iran a
 Iraq
 Irlande
 Islande
@@ -350,14 +348,17 @@ Entrée en vigueur
 1930
 1913
 
+RS 12 6; RO 1972 717, 1984 225, 2002 2728, 2006 4439 et 2011 3665.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 0.311.41
 
-Répression des publications obscènes – Ar. de 1910
+Répression des publications obscènes. Ar. de 1910
 
 Etats parties
+
+Entrée en vigueur
 
 Ratification
 Adhésion (A)
@@ -366,12 +367,12 @@ succession (S)
 
 Italie
 15 mars
-Jamaïquea
+Jamaïque a
 30 juillet
-Japona
+Japon a
 13 mai
+Jordanie a
 11 mai
-Jordaniea
 Lesotho
 28 novembre
 Lettonie
@@ -390,11 +391,13 @@ Malte
 24 mars
 Maurice
 18 juillet
-Mexiquea
+Mexique a
 9 janvier
 Monaco
 11 mai
-Myanmara
+Monténégro
+23 octobre
+Myanmar a
 13 mai
 Nigéria
 26 juin
@@ -404,13 +407,15 @@ Nouvelle-Zélande
 3 janvier
 Pakistan
 12 novembre
-Paraguaya
+Paraguay a
 21 octobre
-8 juin
 Pays-Bas*
-Arubac
+8 juin
+Aruba c
 24 décembre
-Antilles néerlandaises
+Curaçao
+18 novembre
+Sint Maarten
 18 novembre
 Suriname
 18 novembre
@@ -433,8 +438,7 @@ Iles Falkland
 Iles Sous-le-Vent
 3 janvier
 Iles du Vent (Grenade, SaintVincent-et-les Grenadines,
-Sainte-Lucie, La Dominique)
-3 janvier
+Sainte-Lucie, La Dominique) 3 janvier
 Sainte-Hélène
 3 janvier
 Russie
@@ -445,10 +449,6 @@ Saint-Marin
 21 avril
 Salomon, Iles
 3 septembre
-Serbie
-12 mars
-
-Entrée en vigueur
 
 1911
 1964 S
@@ -465,6 +465,7 @@ Entrée en vigueur
 1969 S
 1948 A
 1925 A
+2006 S
 1949 A
 1961 S
 1912 A
@@ -473,6 +474,7 @@ Entrée en vigueur
 1933 A
 1912
 1985
+1921
 1921
 1921
 1921 A
@@ -500,6 +502,7 @@ Entrée en vigueur
 12 mars
 9 janvier
 11 mai
+3 juin
 13 mai
 1er octobre
 3 juillet
@@ -508,6 +511,7 @@ Entrée en vigueur
 21 octobre
 8 décembre
 1er janvier
+18 mai
 18 mai
 18 mai
 19 juillet
@@ -528,6 +532,7 @@ Entrée en vigueur
 1968
 1948
 1925
+2006
 1949
 1960
 1912
@@ -536,6 +541,7 @@ Entrée en vigueur
 1933
 1912
 1986
+1922
 1922
 1922
 1921
@@ -561,7 +567,6 @@ Entrée en vigueur
 1993 S
 1926 A
 1981 S
-2001 S
 
 3 juillet
 3 juillet
@@ -569,7 +574,6 @@ Entrée en vigueur
 1er janvier
 21 avril
 7 juillet
-27 avril
 
 1913
 1913
@@ -577,7 +581,6 @@ Entrée en vigueur
 1993
 1926
 1978
-1992
 5
 
 0.311.41
@@ -591,6 +594,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Serbie
 Sierra Leone
 Slovaquie
 Sri Lanka
@@ -598,10 +602,11 @@ Suisse
 Tanzanie
 Thaïlande
 Trinité-et-Tobago
-Turquiea
+Turquie a
 Zambie
 Zimbabwe
 
+12 mars
 13 mars
 28 mai
 3 janvier
@@ -623,6 +628,7 @@ c
 
 Entrée en vigueur
 
+2001 S
 1962 S
 1993 S
 1913
@@ -635,6 +641,7 @@ Entrée en vigueur
 1998 S
 
 27 avril
+27 avril
 1er janvier
 3 juillet
 15 septembre
@@ -645,6 +652,7 @@ Entrée en vigueur
 24 octobre
 18 avril
 
+1992
 1961
 1993
 1913
