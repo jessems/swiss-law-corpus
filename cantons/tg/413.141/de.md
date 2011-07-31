@@ -1,1638 +1,1593 @@
 ---
 jurisdiction: "TG"
 number: "413.141"
-title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrkräfte an den Berufs- und Mittelschulen"
+title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Berufs- und Mittelschulen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/89390/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/89396/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18051"
 format: "pdf"
 ---
 
 413.141
 
-Verordnung des Regierungsrates über die
-Rechtsstellung der Lehrkräfte an den Berufs- und
-Mittelschulen
-vom 2. März 2004
+Verordnung des Regierungsrates über die Rechtsstellung
+der Lehrpersonen an den Berufs- und Mittelschulen *
+vom 2. März 2004 (Stand 1. August 2011)
 
-I. Allgemeine Bestimmungen
+1. Allgemeine Bestimmungen
 § 1
-1)1 Als Berufsschullehrkraft gilt, wer an einer öffentlichen Berufsfach-,
-Berufsmaturitätsschule oder Höheren Fachschule in selbstverantwortlicher
-Weise unterrichtet.
-2
-Als Mittelschullehrkraft gilt, wer an einer öffentlichen Mittelschule in
-selbstverantwortlicher Weise unterrichtet.
-2)3 Rektoren oder Rektorinnen sowie Prorektoren oder Prorektorinnen
-unterstehen nicht dieser Verordnung, auch wenn sie ein Unterrichtspensum erteilen.
+Berufs- und Mittelschullehrpersonen
+1 Als Berufsschullehrperson gilt, wer an einer öffentlichen Berufsfach-, Berufsmaturitätsschule oder Höheren Fachschule in selbstverantwortlicher Weise unterrichtet. *
+2 Als Mittelschullehrperson gilt, wer an einer öffentlichen Mittelschule in selbstverantwortlicher Weise unterrichtet. *
+3 Rektoren oder Rektorinnen sowie Prorektoren oder Prorektorinnen unterstehen
+nicht dieser Verordnung, auch wenn sie ein Unterrichtspensum erteilen. *
 § 2
-1
-Folgende Bestimmungen der Verordnung des Regierungsrates über die
-Rechtsstellung des Staatspersonals 3) gelten sinngemäss als ergänzendes
-Recht:
-1. Abgangsentschädigung gemäss § 27;
-2. Einvernehmliche Auflösung gemäss § 29;
-3. Untertitel Schutz der Persönlichkeit gemäss den §§ 35, 36;
-4. Untertitel Datenschutz gemäss den §§ 37, 38;
-5. Untertitel Personalvorsorge gemäss den §§ 40, 41;
-6. Treuepflicht gemäss § 61;
-7. Freistellung gemäss § 64;
-
-Berufs- und
-Mittelschullehrkräfte
-
-Ergänzendes
-Recht
-
-1) Fassung gemäss RRV vom 28. Juni 2005 betreffend die Änderung der RRV über
-
-das Thurgauer Bildungszentrum für Gesundheitsberufe, in Kraft gesetzt auf den
-1. August 2005.
-2) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
-2006.
-3) 177.112
-
-1/2009
-
-1
-
-413.141
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
+Ergänzendes Recht
+1 Folgende Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals1) gelten sinngemäss als ergänzendes Recht:
+1.
+Abgangsentschädigung gemäss § 27;
+2.
+Einvernehmliche Auflösung gemäss § 29;
+3.
+Untertitel Schutz der Persönlichkeit gemäss den §§ 35, 36;
+4.
+Untertitel Datenschutz gemäss den §§ 37, 38;
+5.
+Untertitel Personalvorsorge gemäss den §§ 40, 41;
+6.
+Treuepflicht gemäss § 61;
+7.
+Freistellung gemäss § 64;
 8.
-
-Untertitel Nebenbeschäftigungen, öffentliche Ämter gemäss den
-§§ 74, 75;
-9. Amtsgeheimnis § 76 Absätze 1 bis 4;
-10. Verbot zur Annahme von Geschenken und anderen Vorteilen gemäss
-§ 78;
+Untertitel Nebenbeschäftigungen, öffentliche Ämter gemäss den §§ 74, 75;
+9.
+Amtsgeheimnis § 76 Absätze 1 bis 4;
+10. Verbot zur Annahme von Geschenken und anderen Vorteilen gemäss § 78;
 11. Meldepflicht gemäss § 79.
-2
-Für Lehrkräfte am Bildungszentrum für Gesundheit gelten zusätzlich die
-§§ 42 bis 46, 52 bis 54, 62 Absatz 3, 63, 65 bis 67 und 70 bis 72 der
-Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals als ergänzendes Recht.
-1)3 Lehrkräfte am Landwirtschaftlichen Bildungs- und Beratungszentrum
-Arenenberg unterstehen der Verordnung des Regierungsrates über die
-Rechtsstellung des Staatspersonals, unter Vorbehalt der Bestimmungen
-über den Bildungsurlaub; für Lehrkräfte mit einer Anstellung an einer
-anderen kantonalen Schule bleibt die dort begründete Rechtsstellung
-massgeblich.
-1)4 Im Übrigen sind die Bestimmungen der Verordnung über die Rechtsstellung des Staatspersonals nicht anwendbar.
+2 Für Lehrpersonen am Bildungszentrum für Gesundheit gelten zusätzlich die §§ 42
+bis 46, 52 bis 54, 62 Absatz 3, 63, 65 bis 67 und 70 bis 72 der Verordnung des Re gierungsrates über die Rechtsstellung des Staatspersonals als ergänzendes Recht. *
 
-Zuständigkeiten
+1)
 
-Hauptlehrkraft
+177.112
+
+* Änderungstabelle am Schluss des Erlasses
+
+1
+
+413.141 RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Lehrpersonen am Landwirtschaftlichen Bildungs- und Beratungszentrum Arenenberg unterstehen der Verordnung des Regierungsrates über die Rechtsstellung des
+Staatspersonals, unter Vorbehalt der Bestimmungen über das Bildungssemester; für
+Lehrpersonen mit einer Anstellung an einer anderen kantonalen Schule bleibt die
+dort begründete Rechtsstellung massgeblich. *
+4 Im Übrigen sind die Bestimmungen der Verordnung über die Rechtsstellung des
+Staatspersonals nicht anwendbar. *
+3
 
 § 3
-1
-Für die Berufsschulen sowie deren Lehrkräfte gilt das Amt für Berufsbildung und Berufsberatung als zuständiges Amt, für die Mittelschulen
-sowie die Mittelschullehrkräfte das Amt für Mittel- und Hochschulen.
-2
-Das Amt ist zuständig für die Entbindung vom Amtsgeheimnis und für
-Schulleitungsmitglieder ist es Bewilligungsinstanz bei Nebenbeschäftigungen oder öffentlichen Ämtern.
-3
-Soweit diese Verordnung nichts anderes bestimmt, gilt für Rektoren und
-Rektorinnen in personalrechtlicher Hinsicht der Chef oder die Chefin des
-betreffenden Amtes als zuständig, für andere Lehrkräfte der Rektor oder
-die Rektorin.
-4
-Zuständiges Departement ist das Departement für Erziehung und Kultur.
+Zuständigkeiten
+1 Für die Berufsschulen sowie deren Lehrpersonen gilt das Amt für Berufsbildung
+und Berufsberatung als zuständiges Amt, für die Mittelschulen sowie die Mittelschullehrpersonen das Amt für Mittel- und Hochschulen. *
+2 Das Amt ist zuständig für die Entbindung vom Amtsgeheimnis und für Schulleitungsmitglieder ist es Bewilligungsinstanz bei Nebenbeschäftigungen oder öffentlichen Ämtern.
+3 Soweit diese Verordnung nichts anderes bestimmt, gilt für Rektoren und Rektorinnen in personalrechtlicher Hinsicht der Chef oder die Chefin des betreffenden Amtes
+als zuständig, für andere Lehrpersonen der Rektor oder die Rektorin. *
+4 Zuständiges Departement ist das Departement für Erziehung und Kultur.
 § 4
-1
-Als Hauptlehrkraft kann eingesetzt werden, wer über die folgenden Voraussetzungen verfügt:
-1. Lehrerfahrung;
-1) Fassung gemäss RRV vom 7. März 2006 betreffend die Änderung der RRV über
-
-die Berufsbildung in Gewerbe, Industrie, Handel und Hauswirtschaft (Berufsbildungsverordnung I), in Kraft gesetzt auf den 1. Januar 2007.
-
-2
-
-1/2009
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-413.141
-
+Hauptlehrperson
+1 Als Hauptlehrperson kann eingesetzt werden, wer über die folgenden Voraussetzungen verfügt: *
+1.
+Lehrerfahrung;
 2.
-
-ein Lizenziat, ein gleichwertiges Diplom oder eine abgeschlossene
-Ausbildung für bestimmte Funktionen;
-3. in der Regel das Diplom für das höhere Lehramt oder einen gleichwertigen Ausweis.
-2
-Das Amt entscheidet über die Anerkennung von Ausbildung oder Ausweis.
+ein Lizenziat, ein gleichwertiges Diplom oder eine abgeschlossene Ausbildung für bestimmte Funktionen;
+3.
+in der Regel das Diplom für das höhere Lehramt oder einen gleichwertigen
+Ausweis.
+2 Das Amt entscheidet über die Anerkennung von Ausbildung oder Ausweis.
 § 5
-1
-Lehrbeauftragte 2 haben sich über ein Patent für Lehrkräfte oder über
-ein abgeschlossenes akademisches Studium oder Fachstudium, eine
-Berufs- oder Höhere Fachprüfung auszuweisen.
-2
-Das Amt kann ausnahmsweise den Einsatz von Personen als Lehrbeauftragte 1 zulassen, die den Anforderungen gemäss Absatz 1 nicht entsprechen.
-§ 6
-Lehrbeauftragte 2 verfügen über eine abgeschlossene akademische Ausbildung oder Fachausbildung und Berufserfahrung an einer Mittelschule.
-2
-Lehrbeauftragte 1 verfügen in der Regel über eine abgeschlossene akademische Ausbildung oder Fachausbildung. Über Ausnahmen befindet das
-Amt im Einzelfall.
-1
-
-§ 7
-Ist eine Lehrkraft verhindert, ihre Aufgabe zu erfüllen, setzt der Rektor
-oder die Rektorin in der Regel einen Stellvertreter oder eine Stellvertreterin ein.
-§ 8 1)
-1
-Für Teilzeitbeschäftigte und während des Schuljahres ein- oder austretende Lehrkräfte gelten anteilmässige Rechte und Pflichten, unter
-Vorbehalt von abweichenden Vorgaben für die Stelle oder gemäss dieser
-Verordnung sowie von Vereinbarungen.
-
 Berufsschullehrbeauftragte
+1 Lehrbeauftragte 2 haben sich über ein Patent für Lehrpersonen oder über ein abge schlossenes akademisches Studium oder Fachstudium, eine Berufs- oder Höhere
+Fachprüfung auszuweisen. *
+2 Das Amt kann ausnahmsweise den Einsatz von Personen als Lehrbeauftragte 1 zu lassen, die den Anforderungen gemäss Absatz 1 nicht entsprechen.
 
+2
+
+RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM) 413.141
+
+§ 6
 Mittelschullehrbeauftragte
-
+1 Lehrbeauftragte 2 verfügen über eine abgeschlossene akademische Ausbildung
+oder Fachausbildung und Berufserfahrung an einer Mittelschule.
+2 Lehrbeauftragte 1 verfügen in der Regel über eine abgeschlossene akademische
+Ausbildung oder Fachausbildung. Über Ausnahmen befindet das Amt im Einzelfall.
+§ 7
 Stellvertretungen
+1 Ist eine Lehrperson verhindert, ihre Aufgabe zu erfüllen, setzt der Rektor oder die
+Rektorin in der Regel einen Stellvertreter oder eine Stellvertreterin ein. *
+§ 8*
+Teilzeitbeschäftigung und Aus- oder Eintritt während des Schuljahres
+1 Für Teilzeitbeschäftigte und während des Schuljahres ein- oder austretende Lehrpersonen gelten anteilmässige Rechte und Pflichten, unter Vorbehalt von abweichenden Vorgaben für die Stelle oder gemäss dieser Verordnung sowie von Vereinbarungen. *
+2 Bei unbefristeten Teilzeitarbeitsverhältnissen mit variablem Beschäftigungsgrad ist
+eine Bandbreite festzulegen, zwischen deren oberem und unterem Wert nicht mehr
+als 40 % einer vollen Anstellung liegen darf. Liegen die geleisteten Arbeitszeiten
+während dreier Jahre ununterbrochen über dem oberen Grenzwert, hat die Lehrperson Anspruch auf eine entsprechende Anpassung der Bandbreite. *
+§ 8a *
+Mehrfachanstellungen
+1 Von Mehrfachanstellungen wird gesprochen, wenn eine Person gleichzeitig mehrere Dienstverhältnisse oder bezahlte Engagements im Rahmen von Kommissionen,
+im Nebenamt oder als Expertin und Experte beim Kanton inne hat.
+2 Der maximale Beschäftigungsgrad aller kantonalen Anstellungen und Engagements darf 110 % nicht übersteigen. In begründeten Fällen können zeitlich beschränkte Ausnahmen bewilligt werden.
 
-Teilzeitbeschäftigung und Ausoder Eintritt
-während des
-Schuljahres
-
-1) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
-
-2006.
-
-1/2009
+2. Entstehung des Arbeitsverhältnisses
+§ 9
+Ausschreibung
+1 Stellen sind in der Regel öffentlich auszuschreiben.
+2 Auf die Ausschreibung kann namentlich verzichtet werden bei der Beförderung
+von Lehrbeauftragten zu Hauptlehrpersonen oder in dringenden Fällen. *
+§ 10
+Rechtsnatur der Anstellung
+1 Das Arbeitsverhältnis ist öffentlichrechtlich.
 
 3
 
-413.141
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-Bei unbefristeten Teilzeitarbeitsverhältnissen mit variablem Beschäftigungsgrad ist eine Bandbreite festzulegen, zwischen deren oberem und
-unterem Wert nicht mehr als 40 % einer vollen Anstellung liegen darf.
-Liegen die geleisteten Arbeitszeiten während dreier Jahre ununterbrochen
-über dem oberen Grenzwert, hat die Lehrkraft Anspruch auf eine
-entsprechende Anpassung der Bandbreite.
+413.141 RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Anstellung und Kündigung sowie weitere Anordnungen im Sinne von § 4 des Gesetzes über die Verwaltungsrechtspflege 1) erfolgen in Form eines Entscheides.
+3 Mit Lehrpersonen, die auf der Weiterbildungsstufe unterrichten, und Praxislehrpersonen können Verträge abgeschlossen werden. An Stelle der Rechtsstellungs- und
+Besoldungsverordnung gilt das Obligationenrecht2). *
 2
-
-Mehrfachanstellungen
-
-§ 8a 1)
-1
-Von Mehrfachanstellungen wird gesprochen, wenn eine Person gleichzeitig mehrere Dienstverhältnisse oder bezahlte Engagements im Rahmen
-von Kommissionen, im Nebenamt oder als Expertin und Experte beim
-Kanton inne hat.
-2
-Der maximale Beschäftigungsgrad aller kantonalen Anstellungen und
-Engagements darf 110 % nicht übersteigen. In begründeten Fällen können
-zeitlich beschränkte Ausnahmen bewilligt werden.
-
-II. Entstehung des Arbeitsverhältnisses
-Ausschreibung
-
-Rechtsnatur der
-Anstellung
-
-§ 9
-1
-Stellen sind in der Regel öffentlich auszuschreiben.
-2
-Auf die Ausschreibung kann namentlich verzichtet werden bei der Beförderung von Lehrbeauftragten zu Hauptlehrkräften oder in dringenden Fällen.
-§ 10
-1
-Das Arbeitsverhältnis ist öffentlichrechtlich.
-2
-Anstellung und Kündigung sowie weitere Anordnungen im Sinne von
-§ 4 des Gesetzes über die Verwaltungsrechtspflege 2) erfolgen in Form
-eines Entscheides.
-3)3 Mit Lehrkräften, die auf der Weiterbildungsstufe unterrichten, und
-Praxislehrkräften können Verträge abgeschlossen werden. An Stelle der
-Rechtsstellungs- und Besoldungsverordnung gilt das Obligationenrecht.
-
-1) Fassung gemäss RRV vom 16. Januar 2006 betreffend die Änderung der RRV
-
-über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
-2006.
-2) 170.1
-3) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
-2006.
-
-4
-
-1/2009
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
 § 11
-1
-Rektoren oder Rektorinnen sowie die übrigen Mitglieder der Schulleitung werden durch das Departement angestellt, die übrigen Lehrkräfte
-durch den Rektor oder die Rektorin.
-2
-Die Anstellungsinstanz ist auch für die Auflösung zuständig.
-3
-Die Aufgaben und Rechte der Berufsschulkommissionen gemäss Berufsbildungsverordnung 1) bleiben gewahrt.
-§ 12
-Der Rektor oder die Rektorin legt die Erstanstellungs- und Beförderungsentscheide im Voraus dem zuständigen Amt vor, das die Anstellungsvoraussetzungen prüft und die Besoldungseinstufung festlegt. Ausgenommen sind die Entscheide für Stellvertretungen.
-§ 13
-Hauptlehrkräfte werden in der Regel unbefristet angestellt.
-§ 14
-1
-Lehrbeauftragte im Berufsschulbereich werden in der Regel für ein
-Schuljahr angestellt, wobei der Beschäftigungsumfang für jedes Semester
-individuell festgelegt wird.
-2
-Lehrbeauftragte 1 im Mittelschulbereich werden semesterweise angestellt. Die Anstellung kann um höchstens drei Semester verlängert werden.
-3
-Lehrbeauftragte 2 im Mittelschulbereich werden semesterweise angestellt, verbunden mit einer Absichtserklärung über die Weiterbeschäftigung während mindestens einem Jahr.
-4
-Nach vier Jahren ununterbrochener Anstellung als Lehrbeauftragte an
-einer Berufs- oder Mittelschule kann in begründeten Fällen eine unbefristete Anstellung vorgenommen werden.
-§ 15
-Neu eingestellte Lehrkräfte durchlaufen eine obligatorische Berufseinführung von einem bis höchstens fünf Jahren. Erfahrene Lehrkräfte
-können davon ausgenommen werden.
-2
-Während der Zeit der Berufseinführung werden die Lehrkräfte ein Lohnband tiefer besoldet und durch eine Mentoratsperson betreut.
-1
-
-413.141
-
 Anstellungsinstanz
-
+1 Rektoren oder Rektorinnen sowie die übrigen Mitglieder der Schulleitung werden
+durch das Departement angestellt, die übrigen Lehrpersonen durch den Rektor oder
+die Rektorin. *
+2 Die Anstellungsinstanz ist auch für die Auflösung zuständig.
+3 Die Aufgaben und Rechte der Berufsschulkommissionen gemäss Berufsbildungsverordnung3) bleiben gewahrt.
+§ 12
 Genehmigung
+1 Der Rektor oder die Rektorin legt die Erstanstellungs- und Beförderungsentscheide
+im Voraus dem zuständigen Amt vor, das die Anstellungsvoraussetzungen prüft und
+die Besoldungseinstufung festlegt. Ausgenommen sind die Entscheide für Stellvertretungen.
+§ 13
+Anstellung Hauptlehrpersonen
+1 Hauptlehrpersonen werden in der Regel unbefristet angestellt. *
+§ 14
+Anstellung Lehrbeauftragte
+1 Lehrbeauftragte im Berufsschulbereich werden in der Regel für ein Schuljahr angestellt, wobei der Beschäftigungsumfang für jedes Semester individuell festgelegt
+wird.
+2 Lehrbeauftragte 1 im Mittelschulbereich werden semesterweise angestellt. Die Anstellung kann um höchstens drei Semester verlängert werden.
+3 Lehrbeauftragte 2 im Mittelschulbereich werden semesterweise angestellt, verbunden mit einer Absichtserklärung über die Weiterbeschäftigung während mindestens
+einem Jahr.
+4 Nach vier Jahren ununterbrochener Anstellung als Lehrbeauftragte an einer Berufsoder Mittelschule kann in begründeten Fällen eine unbefristete Anstellung vorgenommen werden.
+1)
+2)
+3)
 
-Anstellung
-Hauptlehrkräfte
+4
 
-Anstellung
-Lehrbeauftragte
+170.1
+SR 220
+412.211
 
-Berufseinführung
-für Berufsschullehrkräfte
+RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM) 413.141
 
-1) 412.211
+§ 15
+Berufseinführung für Berufsschullehrpersonen
+1 Neu eingestellte Lehrpersonen durchlaufen eine obligatorische Berufseinführung
+von einem bis höchstens fünf Jahren. Erfahrene Lehrpersonen können davon ausgenommen werden. *
+2 Während der Zeit der Berufseinführung werden die Lehrpersonen ein Lohnband
+tiefer besoldet und durch eine Mentoratsperson betreut. *
+3 Das Departement erlässt ergänzende Richtlinien.
+§ 16
+Berufseinführung für Mittelschullehrpersonen
+1 Neu eingestellte Lehrpersonen durchlaufen eine obligatorische Berufseinführung.
+Davon ausgenommen werden können erfahrene Lehrpersonen, die bereits an einer
+anderen Schule unterrichtet haben. *
+2 Das Departement erlässt die notwendigen Richtlinien.
+§ 17
+Beginn
+1 Hält der Anstellungsentscheid nichts anderes fest oder ergibt sich nichts anderes
+aus den Umständen, beginnt das Arbeitsverhältnis mit dem Anfang des nächsten Semesters am 1. August oder 1. Februar.
 
-1/2009
+3. Beendigung des Arbeitsverhältnisses
+§ 18
+Ende des Arbeitsverhältnisses
+1 Das Arbeitsverhältnis endet:
+1.
+mit Fristablauf bei einer befristeten Anstellung;
+2.
+mit Ablauf der maximalen Lohnfortzahlung infolge von Unfall oder Krankheit
+im Sinne von § 20 der Verordnung des Grossen Rates über die Besoldung des
+Staatspersonals1) unter Beachtung der Wiederherstellung;
+3.
+bei voraussichtlich andauernder voller oder teilweiser Arbeitsunfähigkeit aufgrund von Krankheit oder Unfall in der Regel auf Ende des Semesters, in welchem das 64. Altersjahr vollendet wurde, sofern während eines Jahres Leistungen zufolge Krankheit oder Unfall ausbezahlt wurden;
+4.
+mit Ablauf des Semesters, während welchem das 65. Altersjahr vollendet wurde; es kann ausnahmsweise weitergeführt werden, wenn dies im Interesse der
+Schule liegt, wobei es zu befristen ist;
+5.
+bei gegenseitiger Absprache mit dem vereinbarten Termin;
+6.
+bei ordentlicher Kündigung mit dem Eintritt des gesetzlich vorgesehenen oder
+vereinbarten Termins;
+1)
+
+177.22
 
 5
 
-413.141
+413.141 RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+7.
+8. *
+9. *
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
+bei fristloser Kündigung mit dem Empfang der Mitteilung;
+bei Stellvertretungen mit der Rückkehr der vertretenen Lehrperson;
+mit dem Tod der Lehrperson.
 
-3
-
-Berufseinführung
-für Mittelschullehrkräfte
-
-Beginn
-
-Das Departement erlässt ergänzende Richtlinien.
-
-§ 16
-1
-Neu eingestellte Lehrkräfte durchlaufen eine obligatorische Berufseinführung. Davon ausgenommen werden können erfahrene Lehrkräfte, die
-bereits an einer anderen Schule unterrichtet haben.
-2
-Das Departement erlässt die notwendigen Richtlinien.
-§ 17
-Hält der Anstellungsentscheid nichts anderes fest oder ergibt sich nichts
-anderes aus den Umständen, beginnt das Arbeitsverhältnis mit dem Anfang des nächsten Semesters am 1. August oder 1. Februar.
-
-III. Beendigung des Arbeitsverhältnisses
-Ende des Arbeitsverhältnisses
-
-§ 18
-Das Arbeitsverhältnis endet:
-1. mit Fristablauf bei einer befristeten Anstellung;
-2. mit Ablauf der maximalen Lohnfortzahlung infolge von Unfall oder
-Krankheit im Sinne von § 20 der Verordnung des Grossen Rates über
-die Besoldung des Staatspersonals 1) unter Beachtung der Wiederherstellung;
-3. bei voraussichtlich andauernder voller oder teilweiser Arbeitsunfähigkeit aufgrund von Krankheit oder Unfall in der Regel auf Ende
-des Semesters, in welchem das 64. Altersjahr vollendet wurde, sofern
-während eines Jahres Leistungen zufolge Krankheit oder Unfall ausbezahlt wurden;
-4. mit Ablauf des Semesters, während welchem das 65. Altersjahr vollendet wurde; es kann ausnahmsweise weitergeführt werden, wenn
-dies im Interesse der Schule liegt, wobei es zu befristen ist;
-5. bei gegenseitiger Absprache mit dem vereinbarten Termin;
-6. bei ordentlicher Kündigung mit dem Eintritt des gesetzlich vorgesehenen oder vereinbarten Termins;
-7. bei fristloser Kündigung mit dem Empfang der Mitteilung;
-8. bei Stellvertretungen mit der Rückkehr der vertretenen Lehrkraft;
-9. mit dem Tod der Lehrkraft.
-
-1) 177.22
+§ 19
+Auflösung bei fortbestehender Arbeitsunfähigkeit
+1 Im Falle der Auflösung infolge Erschöpfung der Lohnfortzahlungspflicht ist bei
+fortbestehender teilweiser Arbeitsunfähigkeit zu prüfen, ob das Arbeitsverhältnis mit
+einem reduzierten Beschäftigungsgrad weitergeführt werden kann.
+2 Bei voraussichtlich andauernder Arbeitsunfähigkeit kann die Stelle in der Regel
+frühestens nach einem Jahr seit Eintritt der Arbeitsunfähigkeit unbefristet besetzt
+werden. Bei Wiedererlangung der Arbeitsfähigkeit ist diesfalls der Mitarbeiterin
+oder dem Mitarbeiter nach Möglichkeit eine andere, zumutbare Stelle zuzuweisen. *
+§ 20
+Altersrücktritt
+1 Die Lehrperson hat das Recht, zwischen dem vollendeten 60. Altersjahr und dem
+vollendeten 65. Altersjahr zurückzutreten. Die Altersleistungen richten sich nach
+dem Reglement der Pensionskasse, welcher die Lehrperson angeschlossen ist. *
+2 Die Erklärung des Altersrücktrittes erfolgt in Form einer Kündigung und unter Be achtung der Kündigungsfristen.
+3 Soweit es die betrieblichen Verhältnisse zulassen, kann ein gestaffelter Altersrücktritt im Sinne einer Teilpensionierung bewilligt werden.
+§ 21
+Kündigung
+1 Unbefristete oder befristete Arbeitsverhältnisse können beidseitig gekündigt werden.
+2 Kündigungen der Lehrpersonen sind in schriftlicher Form beim Rektor oder der
+Rektorin einzureichen, Kündigungen der Mitglieder der Schulleitung beim Departement. *
+3 Im Falle einer Kündigung aus betrieblichen oder wirtschaftlichen Gründen besteht
+Anspruch auf berufliche Beratung durch den Kanton.
+§ 22
+Kündigungsfristen und -termine
+1 Arbeitsverhältnisse können unter Vorbehalt abweichender Regelungen beidseitig
+unter Einhaltung einer Frist von drei Monaten auf das Ende eines Semesters, das
+heisst auf den 31. Juli oder den 31. Januar, aufgelöst werden. Die Frist beginnt mit
+dem Zugang der Kündigung.
+2 Stellvertretungsverhältnisse können jederzeit unter Einhaltung einer Frist von 10
+Tagen beendet werden. Wird eine Stellvertretung im Voraus für mindestens sechs
+Monate eingegangen, beträgt die Kündigungsfrist einen Monat.
 
 6
 
-1/2009
+RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM) 413.141
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-§ 19
-1
-Im Falle der Auflösung infolge Erschöpfung der Lohnfortzahlungspflicht
-ist bei fortbestehender teilweiser Arbeitsunfähigkeit zu prüfen, ob das Arbeitsverhältnis mit einem reduzierten Beschäftigungsgrad weitergeführt
-werden kann.
-1)2 Bei voraussichtlich andauernder Arbeitsunfähigkeit kann die Stelle in
-der Regel frühestens nach einem Jahr seit Eintritt der Arbeitsunfähigkeit
-unbefristet besetzt werden. Bei Wiedererlangung der Arbeitsfähigkeit ist
-diesfalls der Mitarbeiterin oder dem Mitarbeiter nach Möglichkeit eine
-andere, zumutbare Stelle zuzuweisen.
-§ 20
-Die Lehrkraft hat das Recht, zwischen dem vollendeten 60. Altersjahr
-und dem vollendeten 65. Altersjahr zurückzutreten. Die Altersleistungen
-richten sich nach dem Reglement der Pensionskasse, welcher die Lehrkraft angeschlossen ist.
-2
-Die Erklärung des Altersrücktrittes erfolgt in Form einer Kündigung und
-unter Beachtung der Kündigungsfristen.
+Bei Schwangerschaft können Lehrerinnen bis spätestens drei Monate vor dem ärztlich bestimmten Geburtstermin auf das Ende des bezahlten Mutterschaftsurlaubs
+kündigen. *
 3
-Soweit es die betrieblichen Verhältnisse zulassen, kann ein gestaffelter
-Altersrücktritt im Sinne einer Teilpensionierung bewilligt werden.
-1
 
-§ 21
-1
-Unbefristete oder befristete Arbeitsverhältnisse können beidseitig gekündigt werden.
-2
-Kündigungen der Lehrkräfte sind in schriftlicher Form beim Rektor oder
-der Rektorin einzureichen, Kündigungen der Mitglieder der Schulleitung
-beim Departement.
-3
-Im Falle einer Kündigung aus betrieblichen oder wirtschaftlichen Gründen besteht Anspruch auf berufliche Beratung durch den Kanton.
-§ 22
-1
-Arbeitsverhältnisse können unter Vorbehalt abweichender Regelungen
-beidseitig unter Einhaltung einer Frist von drei Monaten auf das Ende
-eines Semesters, das heisst auf den 31. Juli oder den 31. Januar, aufgelöst
-werden. Die Frist beginnt mit dem Zugang der Kündigung.
+§ 23
+Kündigungsgründe
+1 Die Kündigung darf nicht missbräuchlich sein.
+2 Die Kündigung durch den Arbeitgeber setzt einen sachlich zureichenden Grund
+voraus. Sachliche Gründe sind insbesondere:
+1.
+Vorliegen betrieblicher oder wirtschaftlicher Gründe, die der Weiterführung
+des Arbeitsverhältnisses entgegenstehen;
+2.
+Mängel in der Leistung oder im Verhalten;
+3.
+Verletzung arbeitsrechtlicher Pflichten;
+4.
+fehlende Eignung oder Wegfall beziehungsweise Nichterfüllen gesetzlicher
+oder vereinbarter Anstellungsvoraussetzungen.
+3 Bevor eine Kündigung aufgrund von Mängeln in der Leistung oder im Verhalten
+ausgesprochen wird, ist, wenn nicht eine zwingende Kündigung wegen fortgesetzt
+ungenügender Qualifikation vorliegt, ein Gespräch zu führen und in der Regel eine
+Frist zur positiven Veränderung anzusetzen.
+§ 24
+Folgen einer ungerechtfertigten oder diskriminierenden Kündigung
+1 Bei missbräuchlichen oder ohne sachlichen Grund ausgesprochenen Kündigungen
+gelten für die Folgen und die Verwirkung der Ansprüche die Bestimmungen des
+Schweizerischen Obligationenrechts 1) über die missbräuchliche Kündigung sinngemäss.
+2 Die Folgen einer diskriminierenden Kündigung aufgrund des Geschlechts richten
+sich nach den Bestimmungen des Gleichstellungsgesetzes 2) wobei auch eine Entschädigung geltend gemacht werden kann.
+§ 25
+Fristlose Kündigung
+1 Aus wichtigem Grund kann das Anstellungsverhältnis beidseitig ohne Einhaltung
+von Fristen und Terminen aufgelöst werden. Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein dem Kündigenden nach Treu und Glauben die
+Fortsetzung des Anstellungsverhältnisses nicht zumutbar ist.
+2 Die fristlose Kündigung hat unverzüglich nach Kenntnis des wichtigen Grundes zu
+erfolgen.
+3 Die Folgen der fristlosen Kündigung richten sich nach den entsprechenden Bestimmungen des Schweizerischen Obligationenrechts.
+1)
+2)
 
-413.141
-
-Auflösung bei
-fortbestehender
-Arbeitsunfähigkeit
-
-Altersrücktritt
-
-Kündigung
-
-Kündigungsfristen und -termine
-
-1) Fassung gemäss RRV vom 16. Januar 2006 betreffend die Änderung der RRV
-
-über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
-2006.
-
-1/2009
+SR 220
+SR 151.1
 
 7
 
-413.141
+413.141 RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+§ 26
+Kündigung zur Unzeit
+1 Ausser bei einer fristlosen Kündigung können Lehrpersonen nicht gekündigt werden: *
+1.
+während schweizerischem obligatorischen Militär- oder Schutzdienst oder
+schweizerischem Zivildienst sowie bei einer Dauer der Dienstleistung von
+mehr als elf Kalendertagen während vier Wochen vorher oder nachher;
+2.
+während einer ganzen oder teilweisen Verhinderung an der Arbeitsleistung
+durch Unfall oder Krankheit ohne eigenes, mindestens grobfahrlässiges Verschulden, und zwar während längstens zwei Jahren beziehungsweise bis der
+Lohnfortzahlungsanspruch bei Krankheit und Unfall erlischt;
+3.
+während der Schwangerschaft und in den 16 Wochen nach der Niederkunft;
+4.
+während der Teilnahme an einer von einer Bundes-, Kantons- oder Gemeindebehörde angeordneten Dienstleistung für eine Hilfsaktion.
+2 Die während einer Sperrfrist ausgesprochene Kündigung ist nichtig und entfaltet
+keine Rechtswirkung.
+3 Tritt während laufender Kündigungsfrist ein Sperrgrund ein, wird der Fristenlauf
+unterbrochen und erst nach Beendigung der Sperrfrist fortgesetzt. Im Falle der Unterbrechung zufolge Krankheit oder Unfall wird der Fristenlauf längstens während
+30 Tagen im ersten Dienstjahr, während 90 Tagen vom zweiten bis und mit fünften
+Dienstjahr und während 180 Tagen ab dem sechsten Dienstjahr unterbrochen. Das
+Dienstverhältnis endet formlos auf das Monatsende. *
+4 Im Anschluss an eine Sperrfrist kann unter Berücksichtigung einer Frist von drei
+Monaten ohne Beachtung des Semesterendes gekündigt werden, wenn die Sperrfrist
+die rechtzeitige Kündigung auf ein Semesterende verhindert hat.
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-2
-Stellvertretungsverhältnisse können jederzeit unter Einhaltung einer Frist
-von 10 Tagen beendet werden. Wird eine Stellvertretung im Voraus für
-mindestens sechs Monate eingegangen, beträgt die Kündigungsfrist einen
-Monat.
-1)3 Bei Schwangerschaft können Lehrerinnen bis spätestens drei Monate
-vor dem ärztlich bestimmten Geburtstermin auf das Ende des bezahlten
-Mutterschaftsurlaubs kündigen.
-
-Kündigungsgründe
-
-Folgen einer ungerechtfertigten
-oder diskriminierenden Kündigung
-
-§ 23
-Die Kündigung darf nicht missbräuchlich sein.
-2
-Die Kündigung durch den Arbeitgeber setzt einen sachlich zureichenden
-Grund voraus. Sachliche Gründe sind insbesondere:
-1. Vorliegen betrieblicher oder wirtschaftlicher Gründe, die der Weiterführung des Arbeitsverhältnisses entgegenstehen;
-2. Mängel in der Leistung oder im Verhalten;
-3. Verletzung arbeitsrechtlicher Pflichten;
-4. fehlende Eignung oder Wegfall beziehungsweise Nichterfüllen gesetzlicher oder vereinbarter Anstellungsvoraussetzungen.
-3
-Bevor eine Kündigung aufgrund von Mängeln in der Leistung oder im
-Verhalten ausgesprochen wird, ist, wenn nicht eine zwingende Kündigung
-wegen fortgesetzt ungenügender Qualifikation vorliegt, ein Gespräch zu
-führen und in der Regel eine Frist zur positiven Veränderung anzusetzen.
-1
-
-§ 24
-1
-Bei missbräuchlichen oder ohne sachlichen Grund ausgesprochenen
-Kündigungen gelten für die Folgen und die Verwirkung der Ansprüche die
-Bestimmungen des Schweizerischen Obligationenrechts 2) über die missbräuchliche Kündigung sinngemäss.
-2
-Die Folgen einer diskriminierenden Kündigung aufgrund des Geschlechts richten sich nach den Bestimmungen des Gleichstellungsgesetzes 3) wobei auch eine Entschädigung geltend gemacht werden kann.
-
-1) Fassung gemäss RRV vom 28. Juni 2005 betreffend die Änderung der RRV zur
-
-Besoldungsverordnung, in Kraft gesetzt auf den 1. Juli 2005.
-
-2) SR 220
-3) SR 151.1
+4. Rechte der Lehrpersonen *
+§ 27
+Urlaub
+1 Als Urlaub gilt jede aus anderen Gründen als Krankheit, Unfall, Schwangerschaft
+und Niederkunft oder obligatorischem Militär- oder Schutzdienst sowie schweizerischem Zivildienst bewilligte Abwesenheit.
+2 Durch den Urlaub wird das Arbeitsverhältnis nicht unterbrochen.
+3 Nicht bezogene genehmigte Urlaubstage verfallen.
+§ 28
+Bewilligung
+1 Urlaub ist vom Rektor oder der Rektorin in der Regel zum Voraus zu bewilligen.
+Über Gesuche um bezahlten Urlaub ab zwei Wochen entscheidet das Amt.
+2 Mit der Bewilligung wird der Termin des Urlaubs festgelegt.
+3 Gesuche ab drei Tagen bedürfen eines schriftlichen Entscheides.
 
 8
 
-1/2009
+RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM) 413.141
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-§ 25
-1
-Aus wichtigem Grund kann das Anstellungsverhältnis beidseitig ohne
-Einhaltung von Fristen und Terminen aufgelöst werden. Als wichtiger
-Grund gilt jeder Umstand, bei dessen Vorhandensein dem Kündigenden
-nach Treu und Glauben die Fortsetzung des Anstellungsverhältnisses nicht
-zumutbar ist.
-2
-Die fristlose Kündigung hat unverzüglich nach Kenntnis des wichtigen
-Grundes zu erfolgen.
-3
-Die Folgen der fristlosen Kündigung richten sich nach den entsprechenden Bestimmungen des Schweizerischen Obligationenrechts 1).
-§ 26
-1
-Ausser bei einer fristlosen Kündigung können Lehrkräfte nicht gekündigt werden:
-1. während schweizerischem obligatorischen Militär- oder Schutzdienst
-oder schweizerischem Zivildienst sowie bei einer Dauer der Dienstleistung von mehr als elf Kalendertagen während vier Wochen vorher
-oder nachher;
-2. während einer ganzen oder teilweisen Verhinderung an der Arbeitsleistung durch Unfall oder Krankheit ohne eigenes, mindestens grobfahrlässiges Verschulden, und zwar während längstens zwei Jahren
-beziehungsweise bis der Lohnfortzahlungsanspruch bei Krankheit
-und Unfall erlischt;
-3. während der Schwangerschaft und in den 16 Wochen nach der Niederkunft;
-4. während der Teilnahme an einer von einer Bundes-, Kantons- oder
-Gemeindebehörde angeordneten Dienstleistung für eine Hilfsaktion.
-2
-Die während einer Sperrfrist ausgesprochene Kündigung ist nichtig und
-entfaltet keine Rechtswirkung.
-2)3 Tritt während laufender Kündigungsfrist ein Sperrgrund ein, wird der
-Fristenlauf unterbrochen und erst nach Beendigung der Sperrfrist fortgesetzt. Im Falle der Unterbrechung zufolge Krankheit oder Unfall wird der
-Fristenlauf längstens während 30 Tagen im ersten Dienstjahr, während 90
-Tagen vom zweiten bis und mit fünften Dienstjahr und während 180 Tagen ab dem sechsten Dienstjahr unterbrochen. Das Dienstverhältnis endet
-formlos auf das Monatsende.
-
-413.141
-
-Fristlose
-Kündigung
-
-Kündigung zur
-Unzeit
-
-1) SR 220
-2) Fassung gemäss RRV vom 16. Januar 2006 betreffend die Änderung der RRV
-
-über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
-2006.
-
-1/2009
+§ 29
+Unbezahlter Urlaub
+1 Unbezahlter Urlaub kann bis längstens 12 Monate bewilligt werden, wenn der ordentliche Schulbetrieb gewährleistet ist.
+2 Bei unbezahltem Urlaub leistet der Arbeitgeber seinen Beitragsanteil an die Sparversicherung bis zu einem Monat weiter. Die Risikobeiträge leistet er bis längstens
+12 Monate, wenn die Beiträge arbeitnehmerseitig auch bezahlt werden. Die fehlenden Sparbeiträge können durch freiwillige Einlagen gemäss Vorgaben der Pensionskasse kompensiert werden.
+§ 30
+Bezahlter Urlaub
+1 Bezahlter Urlaub wird gewährt für Urlaub aus persönlichen oder familiären Gründen, sofern die entsprechenden Voraussetzungen gegeben sind.
+2 Für J+S-Aus- und -Weiterbildungskurse, für die ein Anspruch auf Entschädigung
+aus der Erwerbsersatzordnung besteht, wird bezahlter Urlaub bis zu fünf Tagen pro
+Kalenderjahr gewährt.
+3 Für die Ausübung öffentlicher Ämter oder im Interesse der Allgemeinheit liegender Tätigkeiten und der entsprechenden Ausbildung kann zusätzlich bis zu fünf Tagen pro Kalenderjahr bezahlter Urlaub gewährt werden.
+4 Bezahlter Urlaub kann überdies gewährt werden für ein Bildungssemester und allgemein, wo dies der Urlaubsgrund rechtfertigt, insbesondere bei im Interesse der
+Schule liegender Weiterbildung. *
+§ 31
+Bildungssemester
+1 Das Departement kann einer Lehrperson auf Gesuch hin unter folgenden Voraussetzungen ein einmalig besoldetes Bildungssemester gewähren: *
+1. * sie muss mindestens zehn Jahre mit einem durchschnittlichen Pensum von wenigstens 50 % als Hauptlehrperson an einer kantonalen Schule unterrichtet haben, davon die letzten fünf Jahre ohne Unterbruch und unmittelbar vor dem
+Urlaub; nach einer Tätigkeit in einer thurgauischen Schulleitung kann von den
+letzten beiden Voraussetzungen abgesehen werden;
+2.
+sie muss den Nachweis erbringen, dass sie sich schon bisher ausreichend in
+der unterrichtsfreien Zeit fortgebildet hat;
+3. * sie muss sich schriftlich verpflichten, nach Abschluss des Bildungssemesters
+noch mindestens drei Schuljahre an einer kantonalen Schule zu unterrichten;
+4.
+die Stellvertretung muss sichergestellt sein;
+5. * das Bildungssemester muss die Lehrperson in ihren beruflichen Fähigkeiten
+fördern.
+2 Das Bildungssemester darf längstens ein Schulsemester dauern und ist in der Regel
+bis zum vollendeten 55. Altersjahr anzutreten. Er ist in der Regel zusammenhängend
+zu beziehen. In begründeten Fällen kann eine Aufteilung bewilligt werden. *
 
 9
 
-413.141
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-Im Anschluss an eine Sperrfrist kann unter Berücksichtigung einer Frist
-von drei Monaten ohne Beachtung des Semesterendes gekündigt werden,
-wenn die Sperrfrist die rechtzeitige Kündigung auf ein Semesterende
-verhindert hat.
+413.141 RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+§ 46 Absätze 3 und 4 gelten sinngemäss.
+Das Departement erlässt ergänzende Richtlinien zum Bildungssemester, namentlich über die Mindestanforderungen an das Bildungsprogramm, die Kostentragung
+unter den Schulen, die Pensengrenze und Besoldungsberechnung bei Teilübertritten
+an die Pädagogische Hochschule Thurgau und das Verfahren. *
+3
 4
 
-IV. Rechte der Lehrkräfte
-Urlaub
-
-Bewilligung
-
-Unbezahlter
-Urlaub
-
-Bezahlter Urlaub
+§ 32
+Finanzierung und Rückzahlung
+1 Die Besoldung richtet sich nach dem durchschnittlichen Beschäftigungsgrad als
+Hauptlehrperson während der letzten 10 geleisteten Unterrichtsjahre vor dem Urlaub. Funktionszuschläge werden nicht berücksichtigt. Die Spesen für den Bildungssemester trägt die Lehrperson. *
+2 Für die Rückzahlung gilt § 47 sinngemäss.
+§ 33
+Urlaub aus persönlichen und familiären Gründen
+1 Die Lehrperson verrichtet persönliche oder familiäre Angelegenheiten grundsätzlich ausserhalb der Unterrichtszeiten. *
+2 Muss Unterrichtszeit beansprucht werden, steht der Lehrperson unter Vorbehalt
+weiterreichender Urlaube in besonderen Fällen für die nachstehend aufgeführten Ereignisse bezahlter Urlaub in folgendem Umfang zu: *
+1.
+Eigene Hochzeit
+2 Tage
+2.
+Hochzeit eines eignen Kindes oder Stiefkindes
+1 Tag
+3.
+Geburt eines eigenen Kindes
+2 Tage
+4.
+Adoption eines Kindes
+2 Tage
+5.
+Wohnungswechsel
+1 Tag
+6.
+Orientierungstag über Militär-, Schutz- und Zivildienst
+1 Tag
+7.
+Entlassung aus der Militärdienstpflicht
+1 Tag
+8.
+Todesfälle:
+8.1. Ehepartner oder -partnerin
+3 Tage
+8.2. Lebenspartner oder -partnerin
+3 Tage
+8.3. eigene Kinder oder Stiefkinder
+3 Tage
+8.4. Enkelkinder und weitere Nachkommen
+1 Tag
+8.5. Eltern
+2 Tage
+8.6. Geschwister
+2 Tage
+8.7. Schwiegereltern
+2 Tage
+8.8. Eltern des Lebenspartners oder der -partnerin
+2 Tage
+8.9. Schwiegertöchter und -söhne
+1 Tag
+8.10. Lebenspartnerin oder Lebenspartner des Sohnes oder der Tochter 1 Tag
+8.11. Grosseltern
+1 Tag
+8.12. Begräbnis eines Arbeitskollegen oder einer Arbeitskollegin
+½ Tag
 
 10
 
-§ 27
-1
-Als Urlaub gilt jede aus anderen Gründen als Krankheit, Unfall, Schwangerschaft und Niederkunft oder obligatorischem Militär- oder Schutzdienst sowie schweizerischem Zivildienst bewilligte Abwesenheit.
-2
-Durch den Urlaub wird das Arbeitsverhältnis nicht unterbrochen.
-3
-Nicht bezogene genehmigte Urlaubstage verfallen.
-§ 28
-1
-Urlaub ist vom Rektor oder der Rektorin in der Regel zum Voraus zu
-bewilligen. Über Gesuche um bezahlten Urlaub ab zwei Wochen entscheidet das Amt.
-2
-Mit der Bewilligung wird der Termin des Urlaubs festgelegt.
-3
-Gesuche ab drei Tagen bedürfen eines schriftlichen Entscheides.
-§ 29
-1
-Unbezahlter Urlaub kann bis längstens 12 Monate bewilligt werden,
-wenn der ordentliche Schulbetrieb gewährleistet ist.
-2
-Bei unbezahltem Urlaub leistet der Arbeitgeber seinen Beitragsanteil an
-die Sparversicherung bis zu einem Monat weiter. Die Risikobeiträge
-leistet er bis längstens 12 Monate, wenn die Beiträge arbeitnehmerseitig
-auch bezahlt werden. Die fehlenden Sparbeiträge können durch freiwillige
-Einlagen gemäss Vorgaben der Pensionskasse kompensiert werden.
-§ 30
-1
-Bezahlter Urlaub wird gewährt für Urlaub aus persönlichen oder familiären Gründen, sofern die entsprechenden Voraussetzungen gegeben sind.
-2
-Für J+S-Aus- und -Weiterbildungskurse, für die ein Anspruch auf Entschädigung aus der Erwerbsersatzordnung besteht, wird bezahlter Urlaub
-bis zu fünf Tagen pro Kalenderjahr gewährt.
+RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM) 413.141
 
-1/2009
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-413.141
-
-Für die Ausübung öffentlicher Ämter oder im Interesse der Allgemeinheit liegender Tätigkeiten und der entsprechenden Ausbildung kann zusätzlich bis zu fünf Tagen pro Kalenderjahr bezahlter Urlaub gewährt
-werden.
-4
-Bezahlter Urlaub kann überdies gewährt werden für den Bildungsurlaub
-und allgemein, wo dies der Urlaubsgrund rechtfertigt, insbesondere bei im
-Interesse der Schule liegender Weiterbildung.
+Unter gleicher Voraussetzung und nämlichem Vorbehalt besteht für die Organisati on der Pflege eines Kindes oder Stiefkindes und die Pflege während der Organisationsphase pro Ereignis ein Anspruch auf bis zu zwei Tagen bezahlter Urlaub. Auf
+Verlangen ist ein ärztliches Zeugnis über die Pflegebedürftigkeit des Kindes vorzu weisen.
+4 Bei Vorliegen anderer Gründe, welche die Beanspruchung von Unterrichtszeit notwendig machen, können statt bezahltem Urlaub Lektionenverschiebungen oder unbezahlte Urlaube bewilligt werden.
 3
 
-§ 31
-1
-Das Departement kann einer Lehrkraft auf Gesuch hin unter folgenden
-Voraussetzungen einen einmaligen besoldeten Bildungsurlaub gewähren:
-1. 1) sie muss mindestens zehn Jahre mit einem durchschnittlichen Pensum
-von wenigstens 50 % als Hauptlehrkraft an einer kantonalen Schule
-unterrichtet haben, davon die letzten fünf Jahre ohne Unterbruch und
-unmittelbar vor dem Urlaub; nach einer Tätigkeit in einer thurgauischen Schulleitung kann von den letzten beiden Voraussetzungen
-abgesehen werden;
-2. sie muss den Nachweis erbringen, dass sie sich schon bisher ausreichend in der unterrichtsfreien Zeit fortgebildet hat;
-3. sie muss sich schriftlich verpflichten, nach Abschluss des Bildungsurlaubs noch mindestens drei Schuljahre an einer kantonalen Schule
-zu unterrichten;
-4. die Stellvertretung muss sichergestellt sein;
-5. der Bildungsurlaub muss die Lehrkraft in ihren beruflichen Fähigkeiten fördern.
-2
-Der Bildungsurlaub darf längstens ein Schulsemester dauern und ist in
-der Regel bis zum vollendeten 55. Altersjahr anzutreten. Er ist in der
-Regel zusammenhängend zu beziehen. In begründeten Fällen kann eine
-Aufteilung bewilligt werden.
-3
-§ 46 Absätze 3 und 4 gelten sinngemäss.
-4
-Das Departement erlässt ergänzende Richtlinien zum Bildungsurlaub,
-namentlich über die Mindestanforderungen an das Bildungsprogramm, die
-Kostentragung unter den Schulen, die Pensengrenze und Besoldungsberechnung bei Teilübertritten an die Pädagogische Hochschule Thurgau
-und das Verfahren.
+§ 33a * Schwangerschafts- und Mutterschaftsurlaub
+1 Der Schwangerschaftsurlaub beginnt zwei Wochen vor dem ärztlich bestimmten
+Niederkunftstermin.
+2 Um Kurzeinsätze der Lehrerin oder einer Stellvertretung zu vermeiden, kann der
+Rektor oder die Rektorin im Einverständnis mit der Lehrerin den Beginn des
+Schwangerschaftsurlaubs zur Abgleichung mit dem Schulferienbeginn oder -ende
+um höchstens zwei Wochen vorverlegen oder um eine Woche Richtung Niederkunftstermin verschieben.
+3 Unterrichtsfreie Zeit, Ausfälle wegen Krankheit oder Unfall, Urlaube sowie Feierund Ruhetage führen nicht zu einer Unterbrechung des Schwangerschafts- und Mutterschaftsurlaubs und geben keinen Anspruch auf Abgeltung oder Nachgewährung.
+4 Im Übrigen richten sich Schwangerschafts- und Mutterschaftsurlaub nach der Besoldungsverordnung des Grossen Rates1) und der Verordnung des Regierungsrates
+zur Besoldungsverordnung2).
+§ 34
+Altersentlastung
+1 Hauptlehrpersonen, welche das 58. Altersjahr vollendet haben, werden auf Gesuch
+hin ab dem folgenden Semester um maximal drei Lektionen pro Woche ohne Besoldungsreduktion entlastet, höchstens jedoch bis zu einem Pensum von drei Lektionen
+unter dem für sie geltenden Pflichtpensum.
+2 Das Departement erlässt Richtlinien zur Berechtigung bei vorgängiger Reduktion
+des Pensums aus gesundheitlichen Gründen, bei nachträglicher Reduktion des Pensums, bei Ausdehnung der Beschäftigung durch Pensenaufstockung und bei Übernahme von Sonderaufgaben, Zusatzlektionen und Nebenerwerben.
+3 Es beachtet folgende Vorgaben:
+1. * Bei besoldungswirksamen Reduktionen aus gesundheitlichen Gründen nach
+vollendetem 54. Altersjahr verschiebt sich die Entlastungsgrenze auf sechs
+Lektionen unter das für die Lehrperson geltende Pflichtpensum;
+1)
+2)
 
-Bildungsurlaub
-
-1) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
-
-2006.
-
-1/2009
+177.22
+177.223
 
 11
 
-413.141
+413.141 RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+2.
 
-Finanzierung und
-Rückzahlung
+die nachträgliche Reduktion des Pensums führt zur gestaffelten Kürzung der
+Altersentlastung, eine Reduktion um mehr als zwei Drittel des Pensums
+schliesst sie aus.
 
-Urlaub aus
-persönlichen und
-familiären
-Gründen
+§ 35
+Arbeitszeugnis
+1 Jede Lehrperson hat Anspruch auf Ausstellung eines Arbeitszeugnisses, das sich
+über Art und Dauer des Arbeitsverhältnisses sowie über ihre Leistungen und ihr
+Verhalten ausspricht. *
+2 Auf besonderes Verlangen hat sich das Zeugnis auf Angaben über Art und Dauer
+des Arbeitsverhältnisses zu beschränken.
+§ 36
+Information
+1 Der Kanton informiert die Lehrerschaft in geeigneter Form und in der Regel zum
+Voraus über grundlegende Veränderungen, Entscheide und Massnahmen im Bereich
+des Personalrechts, die sich auf grosse Teile von ihr oder ihre Gesamtheit auswirken.
+2 Über inhaltliche Belange personalrechtlicher Verfahren muss nicht informiert werden.
+3 Die Information erfolgt über die Rektoren und Rektorinnen.
+§ 37
+Mitwirkung
+1 Unter Vorbehalt abweichender Regelungen in anderen Erlassen gibt der Kanton
+vor Erlass, materieller Änderung oder Aufhebung von personalrechtlichen Bestimmungen sowie in grundlegenden Personal-, Führungs- und Organisationsfragen, die
+sich auf grosse Teile der Lehrerschaft oder ihre Gesamtheit auswirken, den Rektorenkonferenzen sowie dem Verband Bildung Thurgau (BTG) Gelegenheit zur Vernehmlassung. *
+2 Die genannten Partner können in ihrem Bereich Anträge auf Erlass und Vollzug
+personalrechtlicher Bestimmungen stellen.
+3 In Fragen der Arbeitssicherheit und des Gesundheitsschutzes zieht der Kanton sie
+zur Mitwirkung bei.
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-§ 32
-Die Besoldung richtet sich nach dem durchschnittlichen Beschäftigungsgrad als Hauptlehrkraft während der letzten 10 geleisteten Unterrichtsjahre vor dem Urlaub. Funktionszuschläge werden nicht berücksichtigt.
-Die Spesen für den Bildungsurlaub trägt die Lehrkraft.
-2
-Für die Rückzahlung gilt § 47 sinngemäss.
-1
-
-§ 33
-1
-Die Lehrkraft verrichtet persönliche oder familiäre Angelegenheiten
-grundsätzlich ausserhalb der Unterrichtszeiten.
-2
-Muss Unterrichtszeit beansprucht werden, steht der Lehrkraft unter Vorbehalt weiterreichender Urlaube in besonderen Fällen für die nachstehend
-aufgeführten Ereignisse bezahlter Urlaub in folgendem Umfang zu:
-Eigene Hochzeit
-2 Tage
-Hochzeit eines eignen Kindes oder Stiefkindes
-1 Tag
-Geburt eines eigenen Kindes
-2 Tage
-Adoption eines Kindes
-2 Tage
-Wohnungswechsel
-1 Tag
-Orientierungstag über Militär-, Schutzund Zivildienst
-1 Tag
-Entlassung aus der Militärdienstpflicht
-1 Tag
-Todesfälle:
-Ehepartner oder -partnerin
-3 Tage
-Lebenspartner oder -partnerin
-3 Tage
-eigene Kinder oder Stiefkinder
-3 Tage
-Enkelkinder und weitere Nachkommen
-1 Tag
-Eltern
-2 Tage
-Geschwister
-2 Tage
-Schwiegereltern
-2 Tage
-Eltern des Lebenspartners oder der -partnerin
-2 Tage
-Schwiegertöchter und -söhne
-1 Tag
-Lebenspartnerin oder Lebenspartner des Sohnes
-oder der Tochter
-1 Tag
-Grosseltern
-1 Tag
-Begräbnis eines Arbeitskollegen oder einer Arbeitskollegin 1/2 Tag
-3
-Unter gleicher Voraussetzung und nämlichem Vorbehalt besteht für die
-Organisation der Pflege eines Kindes oder Stiefkindes und die Pflege
-während der Organisationsphase pro Ereignis ein Anspruch auf bis zu
-zwei Tagen bezahlter Urlaub. Auf Verlangen ist ein ärztliches Zeugnis
-über die Pflegebedürftigkeit des Kindes vorzuweisen.
+5. Besoldung und weitere finanzielle Leistungen
+§ 38
+Einreihung
+1 Die Einreihung erfolgt nach den Anhängen 1 und 2. Für Lehrpersonen mit nicht
+aufgeführten Abschlüssen regelt das Departement die Einreihung durch Richtlinie. *
 
 12
 
-1/2009
+RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM) 413.141
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-413.141
-
-Bei Vorliegen anderer Gründe, welche die Beanspruchung von Unterrichtszeit notwendig machen, können statt bezahltem Urlaub Lektionenverschiebungen oder unbezahlte Urlaube bewilligt werden.
-4
-
-§ 33a 1)
-1
-Der Schwangerschaftsurlaub beginnt zwei Wochen vor dem ärztlich bestimmten Niederkunftstermin.
+Lehrpersonen mit Abschlüssen, welche dem für die Einsatzstufe erforderlichen Abschluss nicht entsprechen, werden dem Lohnband zugewiesen, das für ihren Abschluss von Anhang oder Richtlinie maximal vorgesehenen ist. *
+3 Lehrpersonen mit Abschlüssen, welche zum Unterricht auf einer höheren Stufe berechtigen, werden nach der für die Einsatzstufe erforderlichen Ausbildung einge reiht. *
 2
-Um Kurzeinsätze der Lehrerin oder einer Stellvertretung zu vermeiden,
-kann der Rektor oder die Rektorin im Einverständnis mit der Lehrerin den
-Beginn des Schwangerschaftsurlaubs zur Abgleichung mit dem Schulferienbeginn oder -ende um höchstens zwei Wochen vorverlegen oder um
-eine Woche Richtung Niederkunftstermin verschieben.
-3
-Unterrichtsfreie Zeit, Ausfälle wegen Krankheit oder Unfall, Urlaube
-sowie Feier- und Ruhetage führen nicht zu einer Unterbrechung des
-Schwangerschafts- und Mutterschaftsurlaubs und geben keinen Anspruch
-auf Abgeltung oder Nachgewährung.
-4
-Im Übrigen richten sich Schwangerschafts- und Mutterschaftsurlaub
-nach der Besoldungsverordnung des Grossen Rates 2) und der Verordnung
-des Regierungsrates zur Besoldungsverordnung 3).
-§ 34
-1
-Hauptlehrkräfte, welche das 58. Altersjahr vollendet haben, werden auf
-Gesuch hin ab dem folgenden Semester um maximal drei Lektionen pro
-Woche ohne Besoldungsreduktion entlastet, höchstens jedoch bis zu
-einem Pensum von drei Lektionen unter dem für sie geltenden Pflichtpensum.
-2
-Das Departement erlässt Richtlinien zur Berechtigung bei vorgängiger
-Reduktion des Pensums aus gesundheitlichen Gründen, bei nachträglicher
-Reduktion des Pensums, bei Ausdehnung der Beschäftigung durch Pensenaufstockung und bei Übernahme von Sonderaufgaben, Zusatzlektionen
-und Nebenerwerben.
-3
-Es beachtet folgende Vorgaben:
-1. Bei besoldungswirksamen Reduktionen aus gesundheitlichen Gründen nach vollendetem 54. Altersjahr verschiebt sich die Entlastungsgrenze auf sechs Lektionen unter das für die Lehrkraft geltende
-Pflichtpensum;
 
-Schwangerschafts- und
-Mutterschaftsurlaub
-
-Altersentlastung
-
-1) Fassung gemäss RRV vom 28. Juni 2005 betreffend die Änderung der RRV zur
-
-Besoldungsverordnung, in Kraft gesetzt auf den 1. Juli 2005.
-
-2) 177.22
-3) 177.223
-
-1/2009
+§ 39
+Einstufung
+1 Die Einstufung innerhalb des Lohnbandes bemisst sich nach der bisherigen Berufserfahrung.
+2 Das Departement erlässt Richtlinien über die Anrechnung der früheren Berufstätigkeit.
+§ 40
+Bedeutung der Grundbesoldung
+1 Die Grundbesoldung umfasst die Unterrichtstätigkeit im Rahmen des Pflichtpensums, die damit zusammenhängenden Aufgaben gemäss Berufsauftrag sowie weitere Aufträge, für die keine separate Entschädigung eingeräumt ist.
+§ 41
+Funktionszulagen
+1 Die Funktionszulage für Hauptlehrpersonen in leitenden Stellungen wird vom Regierungsrat festgesetzt. *
+§ 42
+Beginn und Ende des Besoldungsanspruches
+1 Bei Antritt der Stelle zu Beginn des Herbstsemesters entsteht der Besoldungsanspruch am 1. August, bei Antritt zu Beginn des Frühlingssemesters am 1. Februar.
+2 Der Besoldungsanspruch einer Lehrperson endet am 31. Januar, wenn sie die Stelle
+auf Ende des Herbstsemesters verlässt, am 31. Juli, wenn sie die Stelle auf Ende des
+Frühlingssemesters verlässt. *
+3 Bei Beginn oder Ende des Arbeitsverhältnisses während des Semesters bemisst
+sich der Besoldungsanspruch nach den bis zum Beginn oder Ende tatsächlich erteilten beziehungsweise noch zu erteilenden Unterrichtswochen. Die Regelung gilt für
+unbezahlte Urlaube analog. *
+§ 43
+Besoldung von Stellvertretern und Stellvertreterinnen
+1 Stellvertreter und Stellvertreterinnen ohne anrechenbaren Abschluss werden im Berufsschulbereich wie Lehrbeauftragte 1 und im Mittelschulbereich als Studierende
+entschädigt, andere in der Regel wie Lehrbeauftragte.
 
 13
 
-413.141
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-2.
-
-Arbeitszeugnis
-
-Information
-
-Mitwirkung
-
-die nachträgliche Reduktion des Pensums führt zur gestaffelten Kürzung der Altersentlastung, eine Reduktion um mehr als zwei Drittel
-des Pensums schliesst sie aus.
-
-§ 35
-Jede Lehrkraft hat Anspruch auf Ausstellung eines Arbeitszeugnisses,
-das sich über Art und Dauer des Arbeitsverhältnisses sowie über ihre Leistungen und ihr Verhalten ausspricht.
+413.141 RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Ist die Anstellung für weniger als einen Monat eingegangen worden, erfolgt die
+Entschädigung unter Einbezug der Familienzulage pro gehaltene Lektion, ansonsten
+im Wochenlohn. Der Wochenlohn richtet sich nach dem Lektionenlohn. *
+3 Wer als Stellvertreter oder Stellvertreterin unverschuldeterweise an der Arbeitsleistung verhindert ist, erhält den Lohn für höchstens das dreifache Wochenpensum,
+wenn die Stellvertretung für mehr als drei Monate eingegangen worden ist oder
+mehr als drei Monate dauerte.
+4 Bei Hauptlehrpersonen und Lehrbeauftragten an Thurgauer Berufs- oder Mittelschulen, die eine Vertretung übernehmen, gelten die ordentlichen Besoldungen und
+Anstellungsbedingungen. *
 2
-Auf besonderes Verlangen hat sich das Zeugnis auf Angaben über Art
-und Dauer des Arbeitsverhältnisses zu beschränken.
-1
 
-§ 36
-1
-Der Kanton informiert die Lehrerschaft in geeigneter Form und in der
-Regel zum Voraus über grundlegende Veränderungen, Entscheide und
-Massnahmen im Bereich des Personalrechts, die sich auf grosse Teile von
-ihr oder ihre Gesamtheit auswirken.
-2
-Über inhaltliche Belange personalrechtlicher Verfahren muss nicht informiert werden.
-3
-Die Information erfolgt über die Rektoren und Rektorinnen.
-§ 37
-1)1 Unter Vorbehalt abweichender Regelungen in anderen Erlassen gibt
-der Kanton vor Erlass, materieller Änderung oder Aufhebung von
-personalrechtlichen Bestimmungen sowie in grundlegenden Personal-,
-Führungs- und Organisationsfragen, die sich auf grosse Teile der Lehrerschaft oder ihre Gesamtheit auswirken, den Rektorenkonferenzen sowie
-dem Verband Bildung Thurgau (BTG) Gelegenheit zur Vernehmlassung.
-2
-Die genannten Partner können in ihrem Bereich Anträge auf Erlass und
-Vollzug personalrechtlicher Bestimmungen stellen.
-3
-In Fragen der Arbeitssicherheit und des Gesundheitsschutzes zieht der
-Kanton sie zur Mitwirkung bei.
+§ 44
+Besoldung von Lehrbeauftragten
+1 Lehrbeauftragte erhalten im ersten Semester ihrer Anstellung bei unverschuldeter
+Arbeitsverhinderung den Lohn für längstens sechs, im zweiten Semester für längstens zwölf Wochen. Ab dem dritten Semester sind sie hinsichtlich der Besoldung
+unter besonderen Umständen den Hauptlehrpersonen gleichgestellt. *
+2 Lehrbeauftragten kann in besonderen Fällen, namentlich bei Rekrutierungsproblemen, eine Fahrtentschädigung ausgerichtet werden. Das Departement kann Richtlinien erlassen.
+3 Im Übrigen gelten die Bestimmungen dieses Titels und die Verordnung des Grossen Rates über die Besoldung der Lehrkräfte 1).
+§ 45
+Weiterbildungskosten
+1 Der Kanton trägt die Kosten für die interne und die obligatorisch erklärte externe
+Weiterbildung.
+2 Auf vorgängiges Gesuch beim Rektor oder bei der Rektorin kann sich der Kanton
+an den Kosten der im Interesse der Schule liegenden freiwilligen externen Weiterbildung beteiligen.
+3 Die Beteiligung kann Kurskosten, Prüfungsgebühren, Spesen sowie Lohnkosten
+für ausfallende Arbeitszeit umfassen. Die Lohnkosten berechnen sich aufgrund der
+Grundbesoldung und allfälliger Funktionszulagen.
+4 Im Falle von Weiterbildung, die mit einem bezahlten Urlaub ab zwei Wochen verbunden ist, und bei Kursen des Bundesamtes für Berufsbildung und Technologie
+entscheidet das Amt über eine Kostenbeteiligung, ansonsten der Rektor oder die
+Rektorin.
 
-1) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
-
-2006.
+1)
 
 14
 
-1/2009
+177.22
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
+RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM) 413.141
 
-413.141
+§ 46
+Folgen einer Beteiligung
+1 Die Lehrperson ist verpflichtet, nach Abschluss des Schuljahres, während welchem
+die Weiterbildung abgeschlossen wurde, für eine bestimmte Zeit im Schuldienst des
+Kantons zu verbleiben. *
+2 Die Pflichtzeit beginnt nach Abschluss der Weiterbildung und beträgt bei einer
+Kostenbeteiligung des Kantons von Fr. 5 000.– bis 15 000.– ein Schuljahr, von
+Fr. 15 001.– bis 30 000.– zwei Schuljahre und ab Fr. 30 001.– drei Schuljahre.
+3 Bei einer Änderung des Beschäftigungsgrades wird die Pflichtzeit bis auf maximal
+vier Schuljahre proportional verlängert, wobei der Schuldienst für angebrochene Semester vollständig zu leisten ist.
+4 Unbezahlte Urlaube von über 30 Tagen führen zu einer Verlängerung der Pflichtzeit bis auf maximal vier Schuljahre, wobei der Schuldienst für angebrochene Semester vollständig zu leisten ist. *
+§ 47
+Rückzahlung der Beiträge
+1 Bei Nichtantritt oder Abbruch der Weiterbildung sind die aufgelaufenen Beiträge
+zurückzuzahlen.
+2 Bei Auflösung des Dienstverhältnisses vor Ablauf der Weiterbildung sind die Beiträge vollständig zurückzuzahlen, danach bei Bestehen einer Pflichtzeit anteilsmässig für die nicht geleistete Zeit. *
+3 Aus wichtigen Gründen, namentlich wenn das Arbeitsverhältnis aufgrund betrieblicher Gründe aufgelöst wurde, kann das Departement den Rückzahlungsbetrag kürzen oder erlassen.
 
-V. Besoldung und weitere finanzielle Leistungen
-§ 38
-1
-Die Einreihung erfolgt nach den Anhängen 1 und 2. Für Lehrkräfte mit
-nicht aufgeführten Abschlüssen regelt das Departement die Einreihung
-durch Richtlinie.
-2
-Lehrkräfte mit Abschlüssen, welche dem für die Einsatzstufe erforderlichen Abschluss nicht entsprechen, werden dem Lohnband zugewiesen,
-das für ihren Abschluss von Anhang oder Richtlinie maximal vorgesehenen ist.
-3
-Lehrkräfte mit Abschlüssen, welche zum Unterricht auf einer höheren
-Stufe berechtigen, werden nach der für die Einsatzstufe erforderlichen
-Ausbildung eingereiht.
-§ 39
-1
-Die Einstufung innerhalb des Lohnbandes bemisst sich nach der bisherigen Berufserfahrung.
-2
-Das Departement erlässt Richtlinien über die Anrechnung der früheren
-Berufstätigkeit.
-§ 40
-Die Grundbesoldung umfasst die Unterrichtstätigkeit im Rahmen des
-Pflichtpensums, die damit zusammenhängenden Aufgaben gemäss Berufsauftrag sowie weitere Aufträge, für die keine separate Entschädigung eingeräumt ist.
-§ 41
-Die Funktionszulage für Hauptlehrkräfte in leitenden Stellungen wird
-vom Regierungsrat festgesetzt.
-§ 42
-Bei Antritt der Stelle zu Beginn des Herbstsemesters entsteht der Besoldungsanspruch am 1. August, bei Antritt zu Beginn des Frühlingssemesters am 1. Februar.
-2
-Der Besoldungsanspruch einer Lehrkraft endet am 31. Januar, wenn sie
-die Stelle auf Ende des Herbstsemesters verlässt, am 31. Juli, wenn sie die
-Stelle auf Ende des Frühlingssemesters verlässt.
-1
-
-1/2009
-
-Einreihung
-
-Einstufung
-
-Bedeutung der
-Grundbesoldung
-
-Funktionszulagen
-
-Beginn und Ende
-des Besoldungsanspruches
+6. Qualifikation und Besoldungsanpassung
+§ 48
+Besoldungsanpassung
+1 Besoldungserhöhungen setzen in der Beurteilung der Leistungen der Lehrperson
+das Qualifikationsprädikat «gut» voraus.
+2 Wurde das Qualifikationsprädikat «ungenügend» erteilt, erfolgt keine Besoldungserhöhung. Fällt die Qualifikation bei einer nächsten Standortbestimmung mit dem
+Prädikat «gut» aus, erfolgt der Lohnaufstieg auf der Basis der zuletzt bezogenen Besoldung.
+3 Die lohnwirksame Qualifikation gilt bis zur nächsten Standortbestimmung.
 
 15
 
-413.141
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-1)3 Bei Beginn oder Ende des Arbeitsverhältnisses während des Semesters
-bemisst sich der Besoldungsanspruch nach den bis zum Beginn oder Ende
-tatsächlich erteilten beziehungsweise noch zu erteilenden Unterrichtswochen. Die Regelung gilt für unbezahlte Urlaube analog.
-
-Besoldung von
-Stellvertretern
-und Stellvertreterinnen
-
-Besoldung von
-Lehrbeauftragten
-
-§ 43
-Stellvertreter und Stellvertreterinnen ohne anrechenbaren Abschluss
-werden im Berufsschulbereich wie Lehrbeauftragte 1 und im Mittelschulbereich als Studierende entschädigt, andere in der Regel wie Lehrbeauftragte.
-2)2 Ist die Anstellung für weniger als einen Monat eingegangen worden,
-erfolgt die Entschädigung unter Einbezug der Familienzulage pro gehaltene Lektion, ansonsten im Wochenlohn. Der Wochenlohn richtet sich
-nach dem Lektionenlohn.
-3
-Wer als Stellvertreter oder Stellvertreterin unverschuldeterweise an der
-Arbeitsleistung verhindert ist, erhält den Lohn für höchstens das dreifache
-Wochenpensum, wenn die Stellvertretung für mehr als drei Monate eingegangen worden ist oder mehr als drei Monate dauerte.
-4
-Bei Hauptlehrkräften und Lehrbeauftragten an Thurgauer Berufs- oder
-Mittelschulen, die eine Vertretung übernehmen, gelten die ordentlichen
-Besoldungen und Anstellungsbedingungen.
-1
-
-§ 44
-1
-Lehrbeauftragte erhalten im ersten Semester ihrer Anstellung bei unverschuldeter Arbeitsverhinderung den Lohn für längstens sechs, im zweiten
-Semester für längstens zwölf Wochen. Ab dem dritten Semester sind sie
-hinsichtlich der Besoldung unter besonderen Umständen den Hauptlehrkräften gleichgestellt.
-2
-Lehrbeauftragten kann in besonderen Fällen, namentlich bei Rekrutierungsproblemen, eine Fahrtentschädigung ausgerichtet werden. Das Departement kann Richtlinien erlassen.
-3
-Im Übrigen gelten die Bestimmungen dieses Titels und die Verordnung
-des Grossen Rates über die Besoldung der Lehrkräfte 3).
-
-1) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
-
-2006.
-
-2) Fassung gemäss Verordnung vom 18. November 2008 betreffend die Änderung
-
-der RRV zur Besoldungsverordnung, in Kraft gesetzt auf den 1. Januar 2009.
-
-3) 177.22
+413.141 RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+§ 49
+Standortbestimmungen
+1 Standortbestimmungen sind bei einer Änderung des Anstellungsstatus und bei unbefristet angestellten Lehrpersonen zusätzlich vorzunehmen, wenn *
+1.
+ein Lebensalter erreicht ist, das zwischen 35 und 40 liegt, spätestens aber 10
+Jahre nach Änderung des Anstellungsstatus oder ohne solche spätestens nach
+10 Anstellungsjahren;
+2.
+ein Lebensalter erreicht ist, das zwischen 45 und 50 liegt, spätestens aber 20
+Jahre nach Änderung des Anstellungsstatus oder ohne solche spätestens nach
+20 Anstellungsjahren;
+3.
+ein Lebensalter erreicht ist, das zwischen 55 und 60 liegt, spätestens aber 30
+Jahre nach Änderung des Anstellungsstatus oder ohne solche spätestens nach
+30 Anstellungsjahren.
+2 Der Rektor, die Rektorin oder die betreffende Lehrperson sind berechtigt, zusätzliche Standortbestimmungen zu verlangen oder durchführen zu lassen. *
+3 Neben den Standortbestimmungen werden jährlich nicht lohnwirksame Mitarbeitergespräche geführt.
+§ 50
+Durchführung
+1 Zuständig für die Durchführung der Standortbestimmung ist der Rektor oder die
+Rektorin.
+2 Die Standortbestimmung beinhaltet eine Beurteilung der Lehrpersonen aufgrund
+ihrer Pflichten. *
+3 Die Beurteilung beruht auf sämtlichen relevanten Quellen, namentlich auf
+1.
+den Unterrichtsbeobachtungen des Rektors oder der Rektorin, weiteren Mitgliedern der Schulleitung, Mitgliedern der Berufsschulkommission oder anderen hierzu bestimmten Fachpersonen;
+2. * dem von der Lehrperson erstellten Dossier;
+3.
+Beurteilungen durch Schüler und Schülerinnen;
+4.
+den allgemeinen Feststellungen des Rektors oder der Rektorin, insbesondere
+solche über die Gesamttätigkeit oder das Umfeld.
+§ 51
+Beurteilung und Folgen
+1 Es gibt die folgenden zwei Beurteilungsstufen:
+1.
+Prädikat «gut»: Die wesentlichen Leistungs- und Verhaltensanforderungen
+wurden erfüllt;
+2.
+Prädikat «ungenügend»: Wesentliche Leistungs- oder Verhaltensanforderungen wurden nicht oder ungenügend erfüllt.
+2 Die Qualifikation ist im Personaldossier festzuhalten.
 
 16
 
-1/2009
+RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM) 413.141
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-§ 45
-1
-Der Kanton trägt die Kosten für die interne und die obligatorisch erklärte
-externe Weiterbildung.
-2
-Auf vorgängiges Gesuch beim Rektor oder bei der Rektorin kann sich
-der Kanton an den Kosten der im Interesse der Schule liegenden freiwilligen externen Weiterbildung beteiligen.
+Führt die Standortbestimmung zum Prädikat «ungenügend», werden eine Überprüfungsphase von bis zu zwei Jahren festgelegt und Fördermassnahmen eingeleitet.
+Die Kosten gehen zu Lasten der Lehrperson. *
+4 Fällt die Beurteilung nach der Überprüfungsphase erneut ungenügend aus, ist eine
+Kündigung auszusprechen.
 3
-Die Beteiligung kann Kurskosten, Prüfungsgebühren, Spesen sowie
-Lohnkosten für ausfallende Arbeitszeit umfassen. Die Lohnkosten berechnen sich aufgrund der Grundbesoldung und allfälliger Funktionszulagen.
-4
-Im Falle von Weiterbildung, die mit einem bezahlten Urlaub ab zwei
-Wochen verbunden ist, und bei Kursen des Bundesamtes für Berufsbildung und Technologie entscheidet das Amt über eine Kostenbeteiligung, ansonsten der Rektor oder die Rektorin.
-§ 46
-Die Lehrkraft ist verpflichtet, nach Abschluss des Schuljahres, während
-welchem die Weiterbildung abgeschlossen wurde, für eine bestimmte Zeit
-im Schuldienst des Kantons zu verbleiben.
-2
-Die Pflichtzeit beginnt nach Abschluss der Weiterbildung und beträgt bei
-einer Kostenbeteiligung des Kantons von Fr. 5 000.– bis 15 000.– ein
-Schuljahr, von Fr. 15 001.– bis 30 000.– zwei Schuljahre und ab
-Fr. 30 001.– drei Schuljahre.
-3
-Bei einer Änderung des Beschäftigungsgrades wird die Pflichtzeit bis
-auf maximal vier Schuljahre proportional verlängert, wobei der Schuldienst für angebrochene Semester vollständig zu leisten ist.
-1)4 Unbezahlte Urlaube von über 30 Tagen führen zu einer Verlängerung
-der Pflichtzeit bis auf maximal vier Schuljahre, wobei der Schuldienst für
-angebrochene Semester vollständig zu leisten ist.
-1
 
-§ 47
-1
-Bei Nichtantritt oder Abbruch der Weiterbildung sind die aufgelaufenen
-Beiträge zurückzuzahlen.
-1)2 Bei Auflösung des Dienstverhältnisses vor Ablauf der Weiterbildung
-sind die Beiträge vollständig zurückzuzahlen, danach bei Bestehen einer
-Pflichtzeit anteilsmässig für die nicht geleistete Zeit.
+§ 52
+Anhörungsverfahren
+1 Bei einer ungenügenden Beurteilung kann die Lehrperson innert 10 Tagen das Gespräch mit einem Ausschuss der Aufsichts- oder Berufsschulkommission verlangen. *
+2 Der Ausschuss prüft das eingereichte Begehren. Er kann die Lehrperson, Mitglieder der Schulleitung oder ausnahmsweise aussenstehende Fachpersonen anhören. *
+3 Er erlässt eine schriftliche Empfehlung zu Handen des Rektors oder der Rektorin,
+die auch der Lehrperson mitgeteilt wird. *
+§ 53 *
 
-413.141
+…
 
-Weiterbildungskosten
-
-Folgen einer
-Beteiligung
-
-Rückzahlung der
-Beiträge
-
-1) Fassung gemäss Verordnung vom 27. November 2007 betreffend die Änderung
-
-der RRV über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den
-1. Januar 2008.
-
-1/2009
+7. Pflichten der Lehrpersonen *
+§ 54
+Grundsatz
+1 Die Pflichten der Lehrpersonen richten sich nach den gesetzlichen Zielen und werden konkretisiert durch diese Verordnung, Lehrpläne, Berufsaufträge, Leitbilder in
+den Schulen, Pflichtenhefte, Leistungsvorgaben und Weisungen der zuständigen Organe. *
+2 Das Departement erlässt Berufsaufträge sowie Pflichtenhefte für besondere Aufgaben.
+§ 55
+Pflichtlektionenzahl Berufsschullehrpersonen
+1 Das Pflichtpensum an Lektionen zu 45 Minuten beträgt *
+1.
+29 an Brückenangeboten;
+2.
+26 an Berufsfachschulen;
+3.
+23 an Berufsmaturitätsschulen.
+2 Das Pflichtpensum kann in Form von Berufsschulunterricht oder Weiterbildungskursen erteilt werden.
 
 17
 
-413.141
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-Aus wichtigen Gründen, namentlich wenn das Arbeitsverhältnis aufgrund betrieblicher Gründe aufgelöst wurde, kann das Departement den
-Rückzahlungsbetrag kürzen oder erlassen.
-3
-
-VI. Qualifikation und Besoldungsanpassung
-Besoldungsanpassung
-
-Standortbestimmungen
-
-§ 48
-1
-Besoldungserhöhungen setzen in der Beurteilung der Leistungen der
-Lehrkraft das Qualifikationsprädikat «gut» voraus.
-2
-Wurde das Qualifikationsprädikat «ungenügend» erteilt, erfolgt keine
-Besoldungserhöhung. Fällt die Qualifikation bei einer nächsten Standortbestimmung mit dem Prädikat «gut» aus, erfolgt der Lohnaufstieg auf
-der Basis der zuletzt bezogenen Besoldung.
-3
-Die lohnwirksame Qualifikation gilt bis zur nächsten Standortbestimmung.
-§ 49
-1
-Standortbestimmungen sind bei einer Änderung des Anstellungsstatus
-und bei unbefristet angestellten Lehrkräften zusätzlich vorzunehmen,
-wenn
-1. ein Lebensalter erreicht ist, das zwischen 35 und 40 liegt, spätestens
-aber 10 Jahre nach Änderung des Anstellungsstatus oder ohne solche
-spätestens nach 10 Anstellungsjahren;
-2. ein Lebensalter erreicht ist, das zwischen 45 und 50 liegt, spätestens
-aber 20 Jahre nach Änderung des Anstellungsstatus oder ohne solche
-spätestens nach 20 Anstellungsjahren;
-3. ein Lebensalter erreicht ist, das zwischen 55 und 60 liegt, spätestens
-aber 30 Jahre nach Änderung des Anstellungsstatus oder ohne solche
-spätestens nach 30 Anstellungsjahren.
-2
-Der Rektor, die Rektorin oder die betreffende Lehrkraft sind berechtigt,
-zusätzliche Standortbestimmungen zu verlangen oder durchführen zu
-lassen.
-3
-Neben den Standortbestimmungen werden jährlich nicht lohnwirksame
-Mitarbeitergespräche geführt.
-
-1) Fassung gemäss RRV vom 16. Januar 2006 betreffend die Änderung der RRV
-
-über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
-2006.
+413.141 RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+§ 56
+Pflichtlektionenzahl Mittelschullehrpersonen
+1 Das Pflichtpensum an Lektionen zu 45 Minuten beträgt
+1. * 23 für Deutsch, Alte Sprachen, moderne Fremdsprachen, Mathematik, naturwissenschaftliche sowie geistes- und sozialwissenschaftliche Fächer, Religion,
+Lebenskunde, Informatik, Allgemeine Didaktik, Schwerpunkt- und Ergänzungsfächer ohne Anteil Instrumentalunterricht;
+2. * 26 für Sport, Bildnerisches Gestalten, Gestaltungslehre, Textiles und Nichttextiles Werken, Musik, Chor, Orchester, Rhythmik, Musik im Klassenunterricht, Bürokommunikation, Schreiben;
+3.
+28 für Instrumentalunterricht an der Pädagogischen Maturitätsschule;
+4.
+29 für Instrumentalunterricht an den übrigen Mittelschulen, für Hauswirtschaft und Bürotechnik.
+2 Für den Unterricht an der Übungsschule Kreuzlingen gelten auf Primar- und Realschulstufe die gleichen Pflichtpensen wie an der Volksschule.
+3 Für andere Unterrichtsbereiche legt die Rektorin oder der Rektor die Pflichtstundenzahl fest.
+4 Für Lektionenanrechnungen wird von einem Pflichtpensum von 23 Lektionen ausgegangen.
+§ 57
+Lehrpersonen mit unterschiedlichen Pflichtlektionenzahlen
+1 Bei Lehrpersonen, die Fächer mit unterschiedlicher Pflichtlektionenzahl unterrichten, wird für die Besoldung beziehungsweise für die Stundenbuchhaltung der Anstellungsgrad durch Addition der Anstellungsgrade in den verschiedenen Bereichen
+ermittelt. *
+§ 58
+Klassenlehrpersonen
+1 Mittelschullehrpersonen mit Klassenlehrerfunktion wird eine Lektion an das Pensum angerechnet. *
+2 Berufsschullehrpersonen mit Klassenlehrerfunktion für drei Klassen oder mit erweitertem Auftrag für fachkundige individuelle Begleitung (FiB) wird in der Regel
+eine Lektion an das Pensum angerechnet; das Departement erlässt ergänzende Richtlinien, insbesondere für die Anrechnung bei Klassen mit mehr als einem Schultag
+pro Woche. Klassenlehrpersonen an Brückenangeboten erhalten eine Anrechnung
+von drei Lektionen. *
+§ 59
+Pensenfestlegung
+1 Der Rektor oder die Rektorin nimmt die Pensenzuteilung vor und legt bei Lehrpersonen mit variablem Beschäftigungsgrad den Umfang des Pensums fest. *
 
 18
 
-1/2009
+RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM) 413.141
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-§ 50
-1
-Zuständig für die Durchführung der Standortbestimmung ist der Rektor
-oder die Rektorin.
+Abweichungen von den im Stundenplan festgelegten Unterrichtszeiten bedürfen
+der Bewilligung durch den Rektor oder die Rektorin. Die Bewilligung kann mit Bedingungen verbunden werden.
 2
-Die Standortbestimmung beinhaltet eine Beurteilung der Lehrkräfte aufgrund ihrer Pflichten.
-3
-Die Beurteilung beruht auf sämtlichen relevanten Quellen, namentlich
-auf
-1. den Unterrichtsbeobachtungen des Rektors oder der Rektorin, weiteren Mitgliedern der Schulleitung, Mitgliedern der Berufsschulkommission oder anderen hierzu bestimmten Fachpersonen;
-2. dem von der Lehrkraft erstellten Dossier;
-3. Beurteilungen durch Schüler und Schülerinnen;
-4. den allgemeinen Feststellungen des Rektors oder der Rektorin, insbesondere solche über die Gesamttätigkeit oder das Umfeld.
-§ 51
-1
-Es gibt die folgenden zwei Beurteilungsstufen:
-1. Prädikat «gut»: Die wesentlichen Leistungs- und Verhaltensanforderungen wurden erfüllt;
-2. Prädikat «ungenügend»: Wesentliche Leistungs- oder Verhaltensanforderungen wurden nicht oder ungenügend erfüllt.
-2
-Die Qualifikation ist im Personaldossier festzuhalten.
-3
-Führt die Standortbestimmung zum Prädikat «ungenügend», werden eine
-Überprüfungsphase von bis zu zwei Jahren festgelegt und Fördermassnahmen eingeleitet. Die Kosten gehen zu Lasten der Lehrkraft.
-4
-Fällt die Beurteilung nach der Überprüfungsphase erneut ungenügend
-aus, ist eine Kündigung auszusprechen.
-§ 52
-Bei einer ungenügenden Beurteilung kann die Lehrkraft innert 10 Tagen
-das Gespräch mit einem Ausschuss der Aufsichts- oder Berufsschulkommission verlangen.
-2
-Der Ausschuss prüft das eingereichte Begehren. Er kann die Lehrkraft,
-Mitglieder der Schulleitung oder ausnahmsweise aussenstehende Fachpersonen anhören.
-3
-Er erlässt eine schriftliche Empfehlung zu Handen des Rektors oder der
-Rektorin, die auch der Lehrkraft mitgeteilt wird.
-1
 
-1/2009
-
-413.141
-
-Durchführung
-
-Beurteilung und
-Folgen
-
-Anhörungsverfahren
+§ 60
+Unterricht an anderen Schulen
+1 Können an einer Schule nicht genügend Lektionen zugeteilt werden, kann das Departement Lehrpersonen vorübergehend verpflichten, die fehlenden Lektionen an einer anderen Berufs- oder Mittelschule zu erteilen. *
+2 Sie haben Anspruch auf Spesenentschädigung im Rahmen der für das Staatspersonal geltenden Bestimmungen.
+§ 61
+Abweichung vom Pensum
+1 Lehrpersonen mit einem Pensum ab 50 % können verpflichtet werden, bis zu vier
+Lektionen pro Woche mehr oder weniger als im Anstellungsentscheid vorgesehen zu
+erteilen, bei einem Pensum unter 50 % beträgt der Umfang zwei Lektionen. *
+2 Die Plus- oder Minuslektionen werden mit einer Lektionenbuchhaltung geführt.
+Der Ausgleich erfolgt durch Kompensation. Das Departement erlässt die dazu notwendigen Ausführungsbestimmungen und kann Ausnahmen bewilligen.
+3 Bestehen bei Auflösung des Arbeitsverhältnisses Minuslektionen, ist der entsprechende Besoldungsanteil zurückzuzahlen.
+4 Für Pluslektionen, die über das Pflichtpensum hinausgehen, beträgt die Entschädigung 85 % des individuellen Besoldungsansatzes.
+5 Bei Lehrpersonen mit Altersentlastung gilt: *
+1.
+Basis für die Berechnung von Plus- oder Minuslektionen bildet das Pensum
+unter Berücksichtigung der Altersentlastung;
+2.
+während der Zeit der Altersentlastung angeordnete Mehrlektionen müssen
+kompensiert werden.
+§ 62
+Anrechnung für leitende Funktionen
+1 Für leitende Funktionen wird einer Hauptlehrperson eine vom Departement zu bestimmende Anzahl von Wochenlektionen an ihr Pflichtpensum angerechnet. *
+§ 63
+Zusatzleistungen
+1 Für schulische Aufträge ausserhalb von Unterrichtstätigkeit und Berufsauftrag, die
+mit einer erheblichen zeitlichen Zusatzbelastung verbunden sind, kann das Departement eine Pensenentlastung von einer bis vier Wochenlektionen bewilligen. Für
+Schulen mit Lektionenpool gewährt der Rektor oder die Rektorin die Entlastung aus
+diesem.
 
 19
 
-413.141
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-§ 53 1)
-
-VII. Pflichten der Lehrkräfte
-Grundsatz
-
-Pflichtlektionenzahl Berufsschullehrkräfte
-
-Pflichtlektionenzahl Mittelschullehrkräfte
-
-§ 54
-1
-Die Pflichten der Lehrkräfte richten sich nach den gesetzlichen Zielen
-und werden konkretisiert durch diese Verordnung, Lehrpläne, Berufsaufträge, Leitbilder in den Schulen, Pflichtenhefte, Leistungsvorgaben und
-Weisungen der zuständigen Organe.
+413.141 RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Für Aufträge von übergeordnetem schulischem Interesse, die mit einer erheblichen
+zeitlichen Zusatzbelastung verbunden sind, kann das Departement eine Pensenentlastung bewilligen.
+3 Das Departement kann Richtlinien erlassen und in Ausnahmefällen statt einer Entlastung Entschädigungen vorsehen.
 2
-Das Departement erlässt Berufsaufträge sowie Pflichtenhefte für besondere Aufgaben.
-§ 55
-2)1 Das Pflichtpensum an Lektionen zu 45 Minuten beträgt
-1. 29 an Brückenangeboten;
-2. 26 an Berufsfachschulen;
-3. 23 an Berufsmaturitätsschulen.
-2
-Das Pflichtpensum kann in Form von Berufsschulunterricht oder Weiterbildungskursen erteilt werden.
-§ 56
-1
-Das Pflichtpensum an Lektionen zu 45 Minuten beträgt
-1. 3) 23 für Deutsch, Alte Sprachen, moderne Fremdsprachen, Mathematik, naturwissenschaftliche sowie geistes- und sozialwissenschaftliche Fächer, Religion, Lebenskunde, Informatik, Allgemeine Didaktik, Schwerpunkt- und Ergänzungsfächer ohne Anteil Instrumentalunterricht;
-2. 3) 26 für Sport, Bildnerisches Gestalten, Gestaltungslehre, Textiles und
-Nichttextiles Werken, Musik, Chor, Orchester, Rhythmik, Musik im
-Klassenunterricht, Bürokommunikation, Schreiben;
-3. 28 für Instrumentalunterricht an der Pädagogischen Maturitätsschule;
-4. 29 für Instrumentalunterricht an den übrigen Mittelschulen, für Hauswirtschaft und Bürotechnik.
-1) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
 
-2006.
+§ 64
+Weiterbildung
+1 Die Lehrperson ist verpflichtet, sich entsprechend den wechselnden Anforderungen
+im Beruf und den Vorgaben im Berufsauftrag weiterzubilden. *
+2 Die Weiterbildung hat in erster Linie in der unterrichtsfreien Zeit stattzufinden.
+3 Der Rektor oder die Rektorin kann den Besuch von Kursen und anderen der Weiterbildung dienenden Veranstaltungen in der unterrichtsfreien Zeit anordnen.
+§ 65 *
+Urheberrecht
+1 Bei Werken, die im Rahmen des Arbeitsverhältnisses geschaffen wurden, steht
+dem Kanton das alleinige Recht auf entgeltliche Verwertung sowie ein Gebrauchsrecht für seine Schulen zu.
+2 Das Eigentum an Werkexemplaren steht dem Kanton zu, wenn er überwiegend für
+die Materialkosten aufgekommen ist. Andernfalls kann er auf seine Kosten Kopien
+erstellen.
 
-2) Fassung gemäss RRV vom 3. April 2007 betreffend die Änderung der RRV über
-
-die Berufsbildung, in Kraft gesetzt auf den 1. August 2007.
-
-3) Fassung gemäss RRV vom 15. März 2005, in Kraft gesetzt auf den 1. August
-
-2005.
+8. Lehrpersonen am Bildungszentrum für Gesundheit *
+§ 66
+Geltung der Verordnung
+1 Ausser den §§ 34, 39, 40, 42, 48 bis 53, 55, 57, 58 und 61 bis 63 gilt die Verordnung für Lehrpersonen am Bildungszentrum für Gesundheit in gleicher Weise wie
+für die übrigen Berufsschullehrpersonen. *
+2 Folgende Bestimmungen gelten eingeschränkt:
+1. * in den Fällen von § 18 Ziffern 3 und 4 endet die Anstellung auf Ende des dem
+Ereignis folgenden Monats;
+2.
+in § 14, 31 Absatz 2 und § 44 gilt statt eines Semesters ein halbes Jahr;
+3.
+in § 46 gilt statt eines Schuljahres ein Jahr, die Einschränkung mit dem Semester entfällt;
+4.
+die §§ 59 und 60 gelten sinngemäss.
 
 20
 
-1/2009
+RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM) 413.141
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
+§ 67
+Anstellung
+1 Für Lehrpersonen, die gleichzeitig am Bildungszentrum für Gesundheit und an einer anderen kantonalen Schule unterrichten, wird der Anstellungsumfang am Bildungszentrum für die Berechnung der Altersentlastung dazugezählt. Die Entlastung
+wird im Verhältnis des Beschäftigungsgrades an der anderen kantonalen Schule
+gewährt. *
+2 Zur Klärung der Eignung können Fachpersonen ohne pädagogische Ausbildung als
+Lehrbeauftragte 1 eingesetzt werden. Für diese gilt:
+1. * Sie durchlaufen eine Assistenzzeit von fünf Jahren, sofern das Arbeitsverhält nis als Lehrperson nicht vorher endet.
+2. * Die Ausbildung zur Lehrperson kann während der Assistenzzeit erfolgen.
+3. * Bei Abschluss der Ausbildung als Lehrperson mit erforderlichem Diplom endet die Assistenzzeit, wenn sie bereits mehr als drei Jahre dauerte.
+4.
+Im Übrigen gelten für die Assistenzzeit § 15 Absätze 2 und 3.
+5.
+Während der Ausbildung erfolgt eine Anpassung des Anstellungsgrades.
+§ 68
+Überstunden und pauschale Zeiterfassung
+1 Anordnung, Kompensation und Auszahlung von Überstunden richten sich nach
+den Regelungen für das Staatspersonal. Die Auszahlung ist vom Departement zu bewilligen.
+2 Das Departement kann für die Zeiterfassung bestimmter Lehrveranstaltungen Pauschalen festlegen.
+§ 69
+Vereinfachtes Qualifikationsverfahren
+1 Das Departement kann für Teilzeitlehrpersonen Richtlinien für ein vereinfachtes
+Qualifikationsverfahren erlassen. *
+§ 70
+Besoldung und Besoldungsanpassung
+1 Die Besoldung richtet sich nach Anhang 1, nach der Verordnung des Grossen Rates über die Besoldung der Lehrkräfte 1), nach den §§ 6 und 10 bis 17 der Verordnung des Grossen Rates über die Besoldung des Staatspersonals 2) sowie nach den
+§§ 4 und 6 bis 18 der Verordnung des Regierungsrates über die Besoldung des
+Staatspersonals3).
+2 Das Departement kann Richtlinien zur Anfangsbesoldung erlassen.
+3 Jedes Lohnband umfasst vier Leistungszonen gemäss Anhang 3.
 
-413.141
+1)
+2)
+3)
 
-Für den Unterricht an der Übungsschule Kreuzlingen gelten auf Primarund Realschulstufe die gleichen Pflichtpensen wie an der Volksschule.
-3
-Für andere Unterrichtsbereiche legt die Rektorin oder der Rektor die
-Pflichtstundenzahl fest.
-4
-Für Lektionenanrechnungen wird von einem Pflichtpensum von 23
-Lektionen ausgegangen.
-2
-
-§ 57
-Bei Lehrkräften, die Fächer mit unterschiedlicher Pflichtlektionenzahl
-unterrichten, wird für die Besoldung beziehungsweise für die Stundenbuchhaltung der Anstellungsgrad durch Addition der Anstellungsgrade in
-den verschiedenen Bereichen ermittelt.
-§ 58
-1
-Mittelschullehrkräften mit Klassenlehrerfunktion wird eine Lektion an
-das Pensum angerechnet.
-1)2 Berufsschullehrkräften mit Klassenlehrerfunktion für drei Klassen wird
-in der Regel eine Lektion an das Pensum angerechnet; das Departement
-erlässt ergänzende Richtlinien, insbesondere für die Anrechnung bei Klassen mit mehr als einem Schultag pro Woche. Klassenlehrkräfte an
-Brückenangeboten erhalten eine Anrechnung von drei Lektionen.
-§ 59
-1
-Der Rektor oder die Rektorin nimmt die Pensenzuteilung vor und legt
-bei Lehrkräften mit variablem Beschäftigungsgrad den Umfang des Pensums fest.
-2
-Abweichungen von den im Stundenplan festgelegten Unterrichtszeiten
-bedürfen der Bewilligung durch den Rektor oder die Rektorin. Die
-Bewilligung kann mit Bedingungen verbunden werden.
-§ 60
-1
-Können an einer Schule nicht genügend Lektionen zugeteilt werden,
-kann das Departement Lehrkräfte vorübergehend verpflichten, die fehlenden Lektionen an einer anderen Berufs- oder Mittelschule zu erteilen.
-2
-Sie haben Anspruch auf Spesenentschädigung im Rahmen der für das
-Staatspersonal geltenden Bestimmungen.
-
-Lehrkräfte mit
-unterschiedlichen
-Pflichtlektionenzahlen
-
-Klassenlehrkräfte
-
-Pensenfestlegung
-
-Unterricht an
-anderen Schulen
-
-1) Fassung gemäss RRV vom 3. April 2007 betreffend die Änderung der RRV über
-
-die Berufsbildung, in Kraft gesetzt auf den 1. August 2007.
-
-1/2009
+177.250
+177.22
+177.223
 
 21
 
-413.141
+413.141 RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+9. Übergangs- und Schlussbestimmungen
+§ 71
 
-Abweichung
-vom Pensum
+...1)
 
-Anrechnung
-für leitende
-Funktionen
+§ 72 *
 
-Zusatzleistungen
+…
 
-Weiterbildung
+§ 72a *
+
+…
+
+§ 73
+
+...2)
+
+§ 74
+Inkraftsetzung
+1 Diese Verordnung tritt für die Mittelschullehrpersonen am 1. Juni 2004, für die Berufsschullehrpersonen am 1. August 2005 in Kraft. *
+2 Das Departement nimmt für Lehrpersonen, die in beiden Bereichen tätig sind, die
+erforderlichen Detailanpassungen im Übergang vor. *
+
+1)
+2)
 
 22
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
+Aufhebung bisherigen Rechtes, ABl. 2004, Seite 568.
+Änderung bisherigen Rechtes, ABl. 2004, Seite 570 f. und ABl. 2006, Seite 1200 ff.
 
-§ 61
-Lehrkräfte mit einem Pensum ab 50 % können verpflichtet werden, bis
-zu vier Lektionen pro Woche mehr oder weniger als im Anstellungsentscheid vorgesehen zu erteilen, bei einem Pensum unter 50 % beträgt
-der Umfang zwei Lektionen.
-2
-Die Plus- oder Minuslektionen werden mit einer Lektionenbuchhaltung
-geführt. Der Ausgleich erfolgt durch Kompensation. Das Departement erlässt die dazu notwendigen Ausführungsbestimmungen und kann Ausnahmen bewilligen.
-3
-Bestehen bei Auflösung des Arbeitsverhältnisses Minuslektionen, ist der
-entsprechende Besoldungsanteil zurückzuzahlen.
-4
-Für Pluslektionen, die über das Pflichtpensum hinausgehen, beträgt die
-Entschädigung 85 % des individuellen Besoldungsansatzes.
-5
-Bei Lehrkräften mit Altersentlastung gilt:
-1. Basis für die Berechnung von Plus- oder Minuslektionen bildet das
-Pensum unter Berücksichtigung der Altersentlastung;
-2. während der Zeit der Altersentlastung angeordnete Mehrlektionen
-müssen kompensiert werden.
-1
+RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM) 413.141
 
-§ 62
-Für leitende Funktionen wird einer Hauptlehrkraft eine vom Departement
-zu bestimmende Anzahl von Wochenlektionen an ihr Pflichtpensum angerechnet.
-§ 63
-1
-Für schulische Aufträge ausserhalb von Unterrichtstätigkeit und Berufsauftrag, die mit einer erheblichen zeitlichen Zusatzbelastung verbunden
-sind, kann das Departement eine Pensenentlastung von einer bis vier
-Wochenlektionen bewilligen. Für Schulen mit Lektionenpool gewährt der
-Rektor oder die Rektorin die Entlastung aus diesem.
-2
-Für Aufträge von übergeordnetem schulischem Interesse, die mit einer
-erheblichen zeitlichen Zusatzbelastung verbunden sind, kann das Departement eine Pensenentlastung bewilligen.
-3
-Das Departement kann Richtlinien erlassen und in Ausnahmefällen statt
-einer Entlastung Entschädigungen vorsehen.
-§ 64
-1
-Die Lehrkraft ist verpflichtet, sich entsprechend den wechselnden Anforderungen im Beruf und den Vorgaben im Berufsauftrag weiterzubilden.
+Änderungstabelle - Nach Paragraph
+Element
+Erlasstitel
+§ 1 Abs. 1
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 1 Abs. 3
+§ 2 Abs. 2
+§ 2 Abs. 3
+§ 2 Abs. 3
+§ 2 Abs. 4
+§ 3 Abs. 1
+§ 3 Abs. 3
+§ 4 Abs. 1
+§ 5 Abs. 1
+§ 7 Abs. 1
+§8
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8a
+§ 9 Abs. 2
+§ 10 Abs. 3
+§ 10 Abs. 3
+§ 11 Abs. 1
+§ 13 Abs. 1
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 16 Abs. 1
+§ 18 Abs. 1, 8.
+§ 18 Abs. 1, 9.
+§ 19 Abs. 2
+§ 20 Abs. 1
+§ 21 Abs. 2
+§ 22 Abs. 3
+§ 26 Abs. 1
+§ 26 Abs. 3
+Titel 4.
+§ 30 Abs. 4
+§ 31 Abs. 1
+§ 31 Abs. 1, 1.
+§ 31 Abs. 1, 1.
+§ 31 Abs. 1, 3.
+§ 31 Abs. 1, 5.
+§ 31 Abs. 2
+§ 31 Abs. 4
 
-1/2009
+Beschluss
+16.08.2011
+28.06.2005
+16.08.2011
+16.08.2011
+16.05.2006
+16.08.2011
+07.03.2006
+16.08.2011
+07.03.2006
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.05.2006
+16.08.2011
+16.08.2011
+16.01.2006
+16.08.2011
+16.05.2006
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.01.2006
+16.08.2011
+16.08.2011
+28.06.2005
+16.08.2011
+16.01.2006
+16.08.2011
+16.08.2011
+16.08.2011
+16.05.2006
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
+Inkrafttreten
+01.08.2011
+01.08.2005
+01.08.2011
+01.08.2011
+01.08.2006
+01.08.2011
+01.01.2007
+01.08.2011
+01.01.2007
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2006
+01.08.2011
+01.08.2011
+01.01.2006
+01.08.2011
+01.08.2006
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2006
+01.08.2011
+01.08.2011
+01.07.2005
+01.08.2011
+01.01.2006
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2006
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
 
-413.141
+Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
-Die Weiterbildung hat in erster Linie in der unterrichtsfreien Zeit stattzufinden.
-3
-Der Rektor oder die Rektorin kann den Besuch von Kursen und anderen
-der Weiterbildung dienenden Veranstaltungen in der unterrichtsfreien Zeit
-anordnen.
-2
-
-§ 65 1)
-Bei Werken, die im Rahmen des Arbeitsverhältnisses geschaffen wurden,
-steht dem Kanton das alleinige Recht auf entgeltliche Verwertung sowie
-ein Gebrauchsrecht für seine Schulen zu.
-2
-Das Eigentum an Werkexemplaren steht dem Kanton zu, wenn er
-überwiegend für die Materialkosten aufgekommen ist. Andernfalls kann er
-auf seine Kosten Kopien erstellen.
-1
-
-Urheberrecht
-
-VIII. Lehrkräfte am Bildungszentrum für Gesundheit
-§ 66
-1
-Ausser den §§ 34, 39, 40, 42, 48 bis 53, 55, 57, 58 und 61 bis 63 gilt die
-Verordnung für Lehrkräfte am Bildungszentrum für Gesundheit in gleicher Weise wie für die übrigen Berufsschullehrkräfte.
-2
-Folgende Bestimmungen gelten eingeschränkt:
-1. in den Fällen von § 18 Ziffern 3 und 4 endet die Anstellung auf Ende
-des dem Ereignis folgenden Monats;
-2. in § 14, 31 Absatz 2 und § 44 gilt statt eines Semesters ein halbes
-Jahr;
-3. in § 46 gilt statt eines Schuljahres ein Jahr, die Einschränkung mit
-dem Semester entfällt;
-4. die §§ 59 und 60 gelten sinngemäss.
-
-Geltung der
-Verordnung
-
-1) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
-
-2006.
-
-1/2009
+Amtsblatt
+33/2011
+26/2005
+33/2011
+33/2011
+22/2006
+33/2011
+10/2006
+33/2011
+10/2006
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+22/2006
+33/2011
+33/2011
+3/2006
+33/2011
+22/2006
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+3/2006
+33/2011
+33/2011
+26/2005
+33/2011
+3/2006
+33/2011
+33/2011
+33/2011
+22/2006
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
 
 23
 
-413.141
-
-Anstellung
-
-Überstunden
-und pauschale
-Zeiterfassung
-
-Vereinfachtes
-Qualifikationsverfahren
-
-Besoldung und
-Besoldungsanpassung
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-§ 67
-Für Lehrkräfte, die gleichzeitig am Bildungszentrum für Gesundheit und
-an einer anderen kantonalen Schule unterrichten, wird der Anstellungsumfang am Bildungszentrum für die Berechnung der Altersentlastung
-dazugezählt. Die Entlastung wird im Verhältnis des Beschäftigungsrades
-an der anderen kantonalen Schule gewährt.
-2
-Zur Klärung der Eignung können Fachpersonen ohne pädagogische Ausbildung als Lehrbeauftragte 1 eingesetzt werden. Für diese gilt:
-1. Sie durchlaufen eine Assistenzzeit von fünf Jahren, sofern das Arbeitsverhältnis als Lehrkraft nicht vorher endet.
-2. Die Ausbildung zur Lehrkraft kann während der Assistenzzeit erfolgen.
-3. Bei Abschluss der Ausbildung als Lehrkraft mit erforderlichem
-Diplom endet die Assistenzzeit, wenn sie bereits mehr als drei Jahre
-dauerte.
-4. Im Übrigen gelten für die Assistenzzeit § 15 Absätze 2 und 3.
-5. Während der Ausbildung erfolgt eine Anpassung des Anstellungsgrades.
-1
-
-§ 68
-1
-Anordnung, Kompensation und Auszahlung von Überstunden richten
-sich nach den Regelungen für das Staatspersonal. Die Auszahlung ist vom
-Departement zu bewilligen.
-2
-Das Departement kann für die Zeiterfassung bestimmter Lehrveranstaltungen Pauschalen festlegen.
-§ 69
-Das Departement kann für Teilzeitlehrkräfte Richtlinien für ein vereinfachtes Qualifikationsverfahren erlassen.
-§ 70
-1
-Die Besoldung richtet sich nach Anhang 1, nach der Verordnung des
-Grossen Rates über die Besoldung der Lehrkräfte 1), nach den §§ 6 und 10
-bis 17 der Verordnung des Grossen Rates über die Besoldung des Staatspersonals 2) sowie nach den §§ 4 und 6 bis 18 der Verordnung des Regierungsrates über die Besoldung des Staatspersonals 3).
-
-1) 177.250
-2) 177.22
-3) 177.223
+413.141 RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Element
+§ 32 Abs. 1
+§ 33 Abs. 1
+§ 33 Abs. 2
+§ 33a
+§ 34 Abs. 3, 1.
+§ 35 Abs. 1
+§ 37 Abs. 1
+§ 38 Abs. 1
+§ 38 Abs. 2
+§ 38 Abs. 3
+§ 41 Abs. 1
+§ 42 Abs. 2
+§ 42 Abs. 3
+§ 43 Abs. 2
+§ 43 Abs. 4
+§ 44 Abs. 1
+§ 46 Abs. 1
+§ 46 Abs. 4
+§ 47 Abs. 2
+§ 49 Abs. 1
+§ 49 Abs. 2
+§ 50 Abs. 2
+§ 50 Abs. 3, 2.
+§ 51 Abs. 3
+§ 52 Abs. 1
+§ 52 Abs. 2
+§ 52 Abs. 3
+§ 53
+Titel 7.
+§ 54 Abs. 1
+§ 55 Abs. 1
+§ 56 Abs. 1, 1.
+§ 56 Abs. 1, 2.
+§ 57 Abs. 1
+§ 58 Abs. 1
+§ 58 Abs. 2
+§ 58 Abs. 2
+§ 59 Abs. 1
+§ 60 Abs. 1
+§ 61 Abs. 1
+§ 61 Abs. 5
+§ 62 Abs. 1
+§ 64 Abs. 1
+§ 65
+Titel 8.
 
 24
 
-1/2009
+Beschluss
+16.08.2011
+16.08.2011
+16.08.2011
+28.06.2005
+16.08.2011
+16.08.2011
+16.05.2006
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.05.2006
+18.11.2008
+16.08.2011
+16.08.2011
+16.08.2011
+27.11.2007
+16.01.2006
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.11.2011
+16.08.2011
+16.05.2006
+16.08.2011
+16.08.2011
+03.04.2007
+15.03.2005
+15.03.2005
+16.08.2011
+16.08.2011
+03.04.2007
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.05.2006
+16.08.2011
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
+Inkrafttreten
+01.08.2011
+01.08.2011
+01.08.2011
+01.07.2005
+01.08.2011
+01.08.2011
+01.08.2006
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2006
+01.01.2009
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2008
+01.01.2006
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2006
+01.08.2011
+01.08.2011
+01.08.2007
+01.08.2005
+01.08.2005
+01.08.2011
+01.08.2011
+01.08.2007
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2006
+01.08.2011
 
-2
-3
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
-413.141
+Amtsblatt
+33/2011
+33/2011
+33/2011
+26/2005
+33/2011
+33/2011
+22/2006
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+22/2006
+47/2008
+33/2011
+33/2011
+33/2011
+48/2007
+3/2006
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+22/2006
+33/2011
+33/2011
+15/2007
+11/2005
+11/2005
+33/2011
+33/2011
+15/2007
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+22/2006
+33/2011
 
-Das Departement kann Richtlinien zur Anfangsbesoldung erlassen.
-Jedes Lohnband umfasst vier Leistungszonen gemäss Anhang 3.
+RRV Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM) 413.141
 
-IX. Übergangs- und Schlussbestimmungen
-§ 71
-Die Verordnung des Regierungsrates über die Rechtsstellung der
-Lehrkräfte an den Thurgauer Kantonsschulen und Seminaren vom 24. Juni
-1997 wird auf den 1. Juni 2004 aufgehoben, die Verordnung des
-Regierungsrates über die Rechtsstellung der Lehrkräfte an den Thurgauer
-Berufsschulen vom 14. Dezember 1999 auf den 1. August 2005.
+Element
+§ 66 Abs. 1
+§ 66 Abs. 2, 1.
+§ 67 Abs. 1
+§ 67 Abs. 2, 1.
+§ 67 Abs. 2, 2.
+§ 67 Abs. 2, 3.
+§ 69 Abs. 1
 § 72
-1
-Unter Vorbehalt der nachstehenden Bestimmungen gilt nach Inkrafttreten
-dieser Verordnung für alle bisherigen Arbeitsverhältnisse neues Recht.
-2
-Einreihung, Einstufung und Bestand der bisherigen Besoldung sind gewährleistet.
-3
-Bisherige gewählte Lehrkräfte gelten nach Inkrafttreten dieser Verordnung als auf unbestimmte Dauer angestellte Hauptlehrkräfte, Lehrbeauftragte 3 werden zu Hauptlehrkräften. Die Überführungen gelten nicht als
-Neuanstellungen.
-4
-Vor dem Inkrafttreten dieser Verordnung ununterbrochen geleistete Jahre
-als Lehrbeauftragte 3 werden für den Bildungsurlaub zur Hälfte angerechnet, wenn das durchschnittliche Pensum mindestens 50 % betragen
-hat. Die Tätigkeit als Lehrbeauftragte 3 ist jener der Hauptlehrkraft im
-Sinne von § 32 Absatz 1 gleichgestellt.
-5
-Für Mittelschullehrkräfte mit Schwerpunkt- oder Ergänzungsfachunterricht gilt das Pflichtpensum von 23 Lektionen erst ab 1. August 2004,
-soweit es nicht schon vor dem Inkrafttreten dieser Verordnung galt.
-6
-§ 18 Ziffer 3 findet keine Anwendung, wenn die Lehrkraft zum Zeitpunkt des Inkrafttretens dieser Verordnung das 64. Altersjahr vollendet
-hat.
-7
-Sind Kündigungsfristen oder Pflichtzeiten bei einer Kostenbeteiligung
-des Kantons an Weiterbildung oder Bildungsurlaub zum Zeitpunkt des
-Inkrafttretens dieser Verordnung noch nicht abgelaufen, richten sie sich
-nach bisherigem Recht.
-8
-Für Arbeitsverhältnisse, die beim Inkrafttreten dieser Verordnung bereits
-gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht.
-9
-Für Lehrkräfte am Bildungszentrum für Gesundheit gilt:
+§ 72a
+§ 72a
+§ 74 Abs. 1
+§ 74 Abs. 2
 
-1/2009
+Beschluss
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.01.2006
+16.08.2011
+16.08.2011
+16.08.2011
 
-Aufhebung
-bisherigen
-Rechtes
+Inkrafttreten
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2006
+01.08.2011
+01.08.2011
+01.08.2011
 
-Übergangsrecht
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+
+Amtsblatt
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+33/2011
+3/2006
+33/2011
+33/2011
+33/2011
 
 25
 
 413.141
+Anhang 11):
+Einreihung der Lehrpersonen2) an den Thurgauer Berufsschulen
+Stufe
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
+Berufsmaturitätsschule, Kaufmännische Berufsfachschule (exklusive Turnen und
+IKA), Detailhandel
+(Handelsrecht und
+Rechnungswesen)
 
-1.
-
-2.
-
-3.
-
-4.
-
-5.
-
-6.
-7.
-
-Übergang für
-Änderungen per
-1. Januar 2006
-
-Unter Vorbehalt der Genehmigung durch den Grossen Rat legt der
-Regierungsrat bis 2007 jährlich mit dem Budget den zur Verfügung
-stehenden Anpassungsbetrag für die Überführung der Besoldungen
-aus den Lohnklassen in die Lohnbänder fest, erstmals per 1. Januar
-2004. Die Bereitstellung der Anpassungsbeträge bezweckt die Angleichung des Besoldungsstandes per Ende 2003 an die Anfang 2004
-festgelegten Zielwerte in vier Schritten.
-Die vom Regierungsrat jährlich festgelegte Anpassungssumme wird
-im Verhältnis der individuellen Differenz zwischen Besoldung Ende
-2003 und Zielwert auf alle Lehrkräfte verteilt. Die maximale Anpassung pro Jahr und Person umfasst ein Viertel dieser Differenz.
-Lohnerhöhungen im Rahmen dieser Überführung gelten als individuelle Besoldungserhöhungen im Sinne von § 12 der Verordnung
-des Grossen Rates über die Besoldung des Staatspersonals 1), die ordentlichen individuellen Besoldungsanpassungen nach § 11 der Verordnung des Grossen Rates über die Besoldung des Staatspersonals
-bleiben vorbehalten.
-Lehrkräfte, die vor 2007 beim Bildungszentrum für Gesundheit eintreten, werden gemäss bisherigem System eingestuft, unter Hinzurechnung der Differenz, die ihnen bei einer Anstellung auf Ende 2003
-gewährt worden wäre.
-Ergibt der laufende Vergleich der Diplome der Akademie für Erwachsenenbildung Luzern (AEB) mit den Diplomen des Weiterbildungszentrums für Gesundheitsberufe Aarau (WEG) eine fehlende Gleichwertigkeit, sind die betroffenen Lehrkräfte verpflichtet, sich gemäss
-Weisung des Departements nachzuqualifizieren.
-Bei der Festlegung der Assistenzzeit gemäss dieser Verordnung
-werden die bisherigen Assistenzzeiten angerechnet.
-Der Bestand an anrechenbaren Dienstjahren für den Bildungsurlaub
-bleibt gewahrt.
-
-§ 72a 2)
-1
-Personen mit einer Mehrfachanstellung und einem Beschäftigungsgrad
-über den Grenzen von § 8a haben eine Reduktion auf das zulässige Mass
-in der Regel bis 30. Juni 2006 einzuleiten. Kommen sie dieser Verpflichtung nicht nach, kann der Kanton die Kündigung einer Teilbeschäftigung
-mit einer Kündigungsfrist von einem Monat aussprechen.
-
-1) 177.22
-2) Fassung gemäss RRV vom 16. Januar 2006 betreffend die Änderung der RRV
-
-über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
-2006.
-
-26
-
-1/2009
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-413.141
-
-Die Länge von Sperrfristen nach § 26 Absatz 3, die im Januar 2006 offen
-sind, richtet sich nach bisherigem Recht.
-2
-
-§ 73 1)
-§ 74
-Diese Verordnung tritt für die Mittelschullehrkräfte am 1. Juni 2004, für
-die Berufsschullehrkräfte am 1. August 2005 in Kraft.
-2
-Das Departement nimmt für Lehrkräfte, die in beiden Bereichen tätig
-sind, die erforderlichen Detailanpassungen im Übergang vor.
-1
-
-Inkraftsetzung
-
-1) Änderung bisherigen Rechtes, ABl. 2004, Seite 570 f. und ABl. 2006, Seite
-
-1200 ff.
-
-1/2009
-
-27
-
-413.141
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-Anhang 1
-
-1)
-
-Einreihung der Lehrkräfte an den Thurgauer Berufsschulen
-Hauptlehrkräfte
-
-Lehrbeauftragte 2
+Ausbildung
 
 Erforderlicher Abschluss:
-− Diplom als
-Wirtschaftslehrkraft
-− Lizentiat und Höheres
-Lehramt oder
-gleichwertige
-Abschlüsse
+ Diplom als Wirtschaftslehrperson
+ Lizentiat und Höheres
+Lehramt oder gleichwertige Abschlüsse
+
+Lehrpersonen mit Lizentiat
+oder gleichwertigem Diplom vor Erlangung des höheren Lehramtes oder eines
+gleichwertigen Abschlusses
+Sekundarlehrdiplom sprachlich-historischer Richtung
+Ohne anrechenbaren Abschluss
+
+Hauptlehrper-
+
+Lehrbeauf-
+
+Lehrbeauf-
+
+sonen
+
+tragte 2
+
+tragte 1
 
 8
 
 7
 
-Lehrkräfte mit Lizentiat
-oder gleichwertigem
-Diplom vor Erlangung des
-höheren Lehramtes oder
-eines gleichwertigen
-Abschlusses
-
 7
 
-Sekundarlehrdiplom
-sprachlich-historischer
-Richtung
-
 7
-
-Stufe
-
-Ausbildung
-
-Berufsmaturitätsschule, Kaufmännische Berufsfachschule
-(exklusive Turnen
-und IKA), Detailhandel (Handelsrecht und Rechnungswesen)
-
-Lehrbeauftragte 1
 
 6
-
-Ohne anrechenbaren
-Abschluss
-
 5
 
-1) Fassung gemäss RRV vom 3. April 2007 betreffend die Änderung der RRV über
+1) Fassung gemäss RRV vom 3. April 2007 betreffend die Änderung der RRV über die Berufs-
 
-die Berufsbildung, in Kraft gesetzt auf den 1. August 2007.
+bildung, in Kraft gesetzt auf den 1. August 2007.
 
-28
+2) Fassung gemäss RRV vom 16. August 2011, in Kraft gesetzt auf den 1. August 2011.
 
-1/2009
+1
 
 413.141
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
 Stufe
-
-Ausbildung
 
 Berufsfachschulen,
 Kaufmännische
 Berufsfachschule
 (Turnen und IKA)
 
-Erforderlicher Abschluss:
-− Lehrdiplom des
-Schweizerischen
-Instituts für Berufspädagogik (SIBP)
-− Lehrdiplom der Universität Zürich für das
-Lehramt in den allgemeinbildenden
-Fächern
-− Für Detailhandelskenntnisse und allgemeine Branchenkunde höhere Fachprüfung im Detailhandel und pädagogisch-didaktische
 Ausbildung
-− Diplom als Fachlehrkraft für Information,
-Kommunikation und
-Administration (IKA)
-− Sekundarlehrdiplom
+
+Haupt-
+
+Lehr-
+
+Lehr-
+
+lehrper-
+
+beauf-
+
+beauf-
+
+sonen
+
+tragte 2
+
+tragte 1
+
+Erforderlicher Abschluss:
+ Lehrdiplom des
+Schweizerischen Instituts für Berufspädagogik (SIBP)
+ Lehrdiplom der Universität Zürich für das
+Lehramt in den allgemeinbildenden Fächern
+ Für Detailhandelskenntnisse und allgemeine Branchenkunde höhere Fachprüfung im Detailhandel
+und pädagogischdidaktische Ausbildung
+ Diplom als Fachlehrperson für Information,
+Kommunikation u. Administration (IKA)
+ Sekundarlehrdiplom
 sprachlich-historischer
-Richtung (für
-Sprachunterricht)
-Abschluss Fachhochschule
-oder höhere Fachschule
-ohne SIBP-Diplom
-Ohne anrechenbaren
-Abschluss
-
-1/2009
-
-Hauptlehrkräfte
-
-Lehrbeauftragte 2
+Richtung (für Sprachunterricht)
 
 7
 
 6
 
+Abschluss Fachhochschule
+oder höhere Fachschule
+ohne SIBP-Diplom
+
 6
 
 5
 
-Lehrbeauftragte 1
+Ohne anrechenbaren Abschluss
+
+2
 
 4
 
-29
-
 413.141
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
 Stufe
 
 Ausbildung
 
-Lehrkräfte am
-Bildungszentrum
-für Gesundheit
-
+Lehrpersonen am
 Erforderlicher Abschluss:
-Lehrdiplom des Weiterbildungszentrums für
-Gesundheitsberufe Aarau
-(WEG), Diplom der
-Akademie für Erwachsenenbildung Luzern
-(AEB) oder gleichwertiger
-Abschluss
+Bildungszentrum für Lehrdiplom des WeiterGesundheit
+bildungszentrums für Gesundheitsberufe Aarau
+(WEG), Diplom der Akademie für Erwachsenenbildung Luzern (AEB)
+oder gleichwertiger Abschluss
 
-Hauptlehrkräfte
+Haupt-
 
-Lehrbeauftragte 2
+Lehr-
+
+Lehr-
+
+lehrper-
+
+beauf-
+
+beauf-
+
+sonen
+
+tragte 2
+
+tragte 1
 
 6–7
 
 5–6
 
-Lehrbeauftragte 1
-
-Ohne anrechenbaren
-Abschluss
+Ohne anrechenbaren Abschluss
 Brückenangebote
-
-30
 
 4
 
-Patent als Oberstufenlehrkraft
+Patent als Oberstufenlehrperson
 
 6
 
@@ -1645,14 +1600,14 @@ Hauswirtschaft
 
 5
 
-Patent als Lehrkraft für
+Patent als Lehrperson für
 Hauswirtschaft
 
 5
 
 4
 
-Patent als Primarlehrkraft,
+Patent als Primarlehrperson,
 Abschluss Fachhochschule
 oder höhere Fachschule
 ohne SIBP-Diplom
@@ -1663,13 +1618,33 @@ Ohne anrechenbaren Abschluss
 
 1–3
 
-1/2009
+3
 
 413.141
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
+Stufe
 
 Turnen alle Stufen
+
+Ausbildung
+
+Haupt-
+
+Lehr-
+
+Lehr-
+
+lehrper-
+
+beauf-
+
+beauf-
+
+sonen
+
+tragte 2
+
+tragte 1
 
 Erforderlicher Abschluss:
 Eidgenössisches Turn- und
@@ -1686,66 +1661,46 @@ Sportlehrerdiplom I
 
 5
 
-Ohne anrechenbaren
-Abschluss
+Ohne anrechenbaren Abschluss
 
-1/2009
+4
 
 3
 
-31
-
 413.141
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-Anhang 2
-
-1)
-
-Einreihung der Lehrkräfte an den Thurgauer Mittelschulen
+Anhang 21):
+Einreihung der Lehrpersonen2) an den Thurgauer Mittelschulen
 Ausbildung/Stufe
 
-−
-−
-−
-−
-−
+Haupt-
 
-Hochschulabschluss
-Diplom Zeichenlehrkraft
-Diplom Zeichenlehr- und
-Werklehrkraft
-Diplom II Turn- und
-Sportlehrkraft
-Diplom Musiklehrkraft für
-Mittelschulen (Schulmusik II
-oder gleichwertiger Abschluss)
+Lehr-
 
-Lehrkräfte aus obiger Stufe vor
-Erlangung des höheren Lehramtes
-oder eines gleichwertigen
-Abschlusses
-−
-
-−
-−
-
-Lehrdiplom für Instrumentaloder Werkunterricht und
-pädagogische Ausbildung
-mindestens als Primarlehrkraft
-Diplom I Turn- und
-Sportlehrkraft
-Patent Sekundar-/Reallehrkraft
-
-Hauptlehrkräfte
-
-Lehrbeauftragte 2
-
-Lehrbeauftragte 1
+Lehr-
 
 Studentinnen/
+
+lehrper-
+
+beauf-
+
+beauf-
+
 Studenten
+
+sonen
+
+tragte 2
+
+tragte 1
+
+Hochschulabschluss
+Diplom Zeichenlehrperson
+Diplom Zeichenlehr- und Werklehrperson
+Diplom II Turn- und Sportlehrperson
+Diplom Musiklehrperson für
+Mittelschulen (Schulmusik II
+oder gleichwertiger Abschluss)
 
 8
 
@@ -1755,59 +1710,83 @@ Studenten
 
 5
 
+Lehrpersonen aus obiger Stufe vor
+Erlangung des höheren Lehramtes
+oder eines gleichwertigen Abschlusses
+
+7
+
 6
 
 5
 
 4
 
-7
+
+
+
+
+
+
+
+
+
+
+
+Lehrdiplom für Instrumentaloder Werkunterricht und pädagogische Ausbildung mindestens als Primarlehrperson
+Diplom I Turn- und Sportlehrperson
+Patent Sekundar-/Reallehrperson
 
 7
 
-1) Fassung gemäss RRV vom 15. März 2005, in Kraft gesetzt auf den 1. August
+1) Fassung gemäss RRV vom 15. März 2005, in Kraft gesetzt auf den 1. August 2005.
+2) Fassung gemäss RRV vom 16. August 2011, in Kraft gesetzt auf den 1. August 2011.
 
-2005.
-
-32
-
-1/2009
+1
 
 413.141
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
 Ausbildung/Stufe
 
-−
-−
-−
-−
-−
+
+
+
+
+
 
-−
-−
+
+
+
+2
+
+Haupt-
+
+Lehr-
+
+Lehr-
+
+Studentinnen/
+
+lehrper-
+
+beauf-
+
+beauf-
+
+Studenten
+
+sonen
+
+tragte 2
+
+tragte 1
 
 Lehrdiplom für Instrumentalunterricht
 Lehrdiplom für Werkunterricht
-Patent Primarlehrkraft (mit
+Patent Primarlehrperson (mit
 Auftrag in der Berufsbildung)
-Übungslehrkräfte Primarstufe
-Übungslehrkräfte in Fachbereichen
-Lehrpatent für Textilarbeit/
-Werken und Hauswirtschaft
-Fähigkeitsausweis für Berufe
-
-1/2009
-
-Hauptlehrkräfte
-
-Lehrbeauftragte 2
-
-Lehrbeauftragte 1
-
-Studentinnen/
-Studenten
+Übungslehrpersonen Primarstufe
+Übungslehrpersonen in Fachbereichen
 
 6
 
@@ -1816,6 +1795,10 @@ Studenten
 4
 
 3
+
+Lehrpatent für Textilarbeit/
+Werken und Hauswirtschaft
+Fähigkeitsausweis für Berufe
 
 5
 
@@ -1825,46 +1808,49 @@ Studenten
 
 2
 
-33
-
 413.141
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-Anhang 3
-
+Anhang 3:
 Leistungszonen
-Besoldung in Franken *
-Lohnband
+Besoldung in Franken*
+Lohn-
 
 Minimum
 
+band
+
 Maximum
+
+Maximum
+
+Maximum
+
+Maximum
+
 Einstiegszone
 
-Maximum
 Normalzone
 
-Maximum
 Aufstiegszone
+
+Sonderzone
 
 7
 
-96 327.40
+96 327.40 114 955.75 124 269.60 133 584.10 141 035.05
 
 6
 
-86 512.40 105 436.50
+86 512.40 105 436.50 114 899.20 124 361.25 131 930.50
 
 5
 
-83 935.15 100 435.40 108 685.85
+83 935.15 100 435.40 108 685.85 116 936.30 123 536.40
 
 4
 
 78 683.15
 
-94 152.50 101 887.50 109 621.85
+94 152.50 101 887.50 109 621.85 115 809.85
 
 3
 
@@ -1872,18 +1858,8 @@ Aufstiegszone
 
 86 532.55
 
-Maximum
-Sonderzone
-
-114 955.75 124 269.60 133 584.10 141 035.05
-114 899.20 124 361.25 131 930.50
-116 936.30 123 536.40
-115 809.85
-
 94 448.25 102 363.95 108 696.25
 
 *Diese Beträge basieren auf dem Indexstand von 109,2 (Basis 1993).
 
-34
-
-1/2009
+1
