@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.195"
 title: "Arrêté concernant la formation professionnelle initiale de forestier-bûcheron/forestière-bûcheronne avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/61523/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/61524/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11627"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ avec certificat fédéral de capacité (CFC)
 
 Etat au
 er
-1 janvier 2011
+1 août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -45,9 +45,9 @@ Partage de
 compétences
 
 Art. 27) L'application des dispositions légales relève de la compétence du
-service des formations postobligatoires s'agissant de la gestion administrative
-et de celle du service de la faune, des forêts et de la nature s'agissant de la
-gestion technique.
+service des formations postobligatoires et de l'orientation s'agissant de la
+gestion administrative et de celle du service de la faune, des forêts et de la
+nature s'agissant de la gestion technique.
 
 Visites
 d'entreprises
@@ -55,8 +55,8 @@ d'entreprises
 Art. 38) Le service de la faune, des forêts et de la nature assume les visites
 d'entreprises destinées à s'assurer que les conditions pour former des
 apprenants sont réalisées. Il décide, d'entente avec le service des formations
-postobligatoires, de la capacité d'une entreprise à former des apprenants.
-
+postobligatoires et de l'orientation, de la capacité d'une entreprise à former des
+apprenants.
 o
 
 FO 2007 N 61
@@ -75,11 +75,15 @@ Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 7)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 septembre 2010 (FO 2010
 er
-N° 39) avec effet rétroactif au 1 janvier 2010
+N° 39) avec effet rétroactif au 1 janvier 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec
+er
+effet rétroactif au 1 août 2011
 8)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 septembre 2010 (FO 2010
 er
-N° 39) avec effet rétroactif au 1 janvier 2010
+N° 39) avec effet rétroactif au 1 janvier 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec
+er
+effet rétroactif au 1 août 2011
 
 1
 
@@ -90,7 +94,7 @@ formation
 Art. 49) Le contrat de formation professionnelle initiale, muni des signatures
 requises, doit être déposé avant le début de la formation auprès du service de
 la faune, des forêts et de la nature qui le transmet avec son préavis au service
-des formations postobligatoires.
+des formations postobligatoires et de l'orientation.
 
 Visites aux
 apprenants
@@ -161,7 +165,9 @@ d'apprentissage de forestier-bûcheron, du 19 février 200714), sont abrogés.
 
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 septembre 2010 (FO 2010
 er
-N° 39) avec effet rétroactif au 1 janvier 2010
+N° 39) avec effet rétroactif au 1 janvier 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec
+er
+effet rétroactif au 1 août 2011
 10)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 11)
