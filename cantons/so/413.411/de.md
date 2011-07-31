@@ -1,18 +1,18 @@
 ---
 jurisdiction: "SO"
 number: "413.411"
-title: "Promotionsreglement für die Volksschule"
+title: "Übergangsreglement zur Promotion in der Volksschule"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/78961/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/78963/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15872"
 format: "pdf"
 ---
 
 413.411
-Promotionsreglement für die
-Volksschule
-Vom 13. November 2006 (Stand 1. August 2009)
+Übergangsreglement zur Promotion in
+der Volksschule*
+Vom 13. November 2006 (Stand 1. August 2011)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 gestützt auf § 25 Absatz 3 des Volksschulgesetzes vom 14. September
@@ -318,13 +318,40 @@ Dieses Reglement tritt mit Ausnahme der §§ 13 und 14 am 1. Januar 2007
 in Kraft.
 2
 Die §§ 13 und 14 treten am 1. August 2007 in Kraft.
-Publiziert im Amtsblatt vom 1. Dezember 2006.
-
+§ 28* Geltungsdauer und Ausserkrafttreten
+1
+Dieses Reglement gilt in den folgenden Schuljahren noch für die angegebenen Klassen:
+a)
+Schuljahr 2011/2012: 3., 4., 5., 6. Klasse der Primarschule für diejenigen Schulen, welche die Spezielle Förderung nach § 36 des Volksschulgesetzes vom 14. September 19692) noch nicht umgesetzt haben; 2., 3. Klasse der Sekundarschule;
+b)
+Schuljahr 2012/2013: 3. Klasse der Sekundarschule.
+2
+Für die Schulen im Leimental gilt es in den folgenden Schuljahren noch
+für die angegebenen Klassen:
+a)
+Schuljahr 2011/2012: 3., 4., 5. Klasse der Primarschule für diejenigen
+Schulen, welche die Spezielle Förderung nach § 36 des Volksschulgesetzes vom 14. September 1969 3) noch nicht umgesetzt haben; 2., 3.,
+4. Klasse der Sekundarschule;
+b)
+Schuljahr 2012/2013: 3., 4. Klasse der Sekundarschule;
+c)
+Schuljahr 2013/2014: 4. Klasse der Sekundarschule.
+3
+Dieses Reglement tritt per 31. Juli 2014 ausser Kraft
 1)
+2)
+3)
 
 6
 
 GS 86, 524 (BGS 413.411).
+BGS 413.111.
+BGS 413.111.
+
+413.411
+Publiziert im Amtsblatt vom 1. Dezember 2006.
+
+7
 
 413.411
 Änderungstabelle - Nach Beschluss
@@ -333,57 +360,75 @@ Beschluss
 11.01.2008
 07.05.2009
 07.05.2009
+12.07.2010
+12.07.2010
+
+8
 
 Inkrafttreten
 01.08.2007
 11.01.2008
 01.08.2009
 01.08.2009
+01.08.2011
+01.08.2011
 
 Element
 § 13
 § 14
 §6
 § 8 Abs. 2, c)
+Erlasstitel
+§ 28
 
 Änderung
 totalrevidiert
 totalrevidiert
 totalrevidiert
 geändert
+geändert
+eingefügt
 
 GS Fundstelle
--
-
-7
+GS 2010, 132
+GS 2010, 132
 
 413.411
 Änderungstabelle - Nach Artikel
 Element
+Erlasstitel
 §6
 § 8 Abs. 2, c)
 § 13
 § 14
-
-8
+§ 28
 
 Beschluss
+12.07.2010
 07.05.2009
 07.05.2009
 19.03.2007
 11.01.2008
+12.07.2010
 
 Inkrafttreten
+01.08.2011
 01.08.2009
 01.08.2009
 01.08.2007
 11.01.2008
+01.08.2011
 
 Änderung
+geändert
 totalrevidiert
 geändert
 totalrevidiert
 totalrevidiert
+eingefügt
 
 GS Fundstelle
--
+GS 2010, 132
+GS 2010, 132
+
+9
