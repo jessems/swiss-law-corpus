@@ -5,45 +5,55 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/834_834_834"
 title: "Loi fédérale du 22 mars 1985 concernant l'utilisation de l'impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière et au trafic aérien (LUMin)"
 short: "LUMin"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20080101-fr-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20110801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
 concernant l’utilisation de l’impôt sur les huiles
-minérales à affectation obligatoire1
+minérales à affectation obligatoire et
+de la redevance autoroutière1
 
 725.116.2
 
-(LUMin2)
-du 22 mars 1985 (Etat le 1er janvier 2008)
+(LUMin)2
+du 22 mars 1985 (Etat le 1er août 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 823, 834 et 865 de la Constitution6,7
 vu le message du Conseil fédéral du 13 mars 19848,
 arrête:
 
-Chapitre 1
+Titre 19
 
-Généralités
+Dispositions générales
 
-Art. 1 et 29
+Art. 1
 
-Chapitre 2
-Utilisation de la part du produit de l’impôt sur les huiles minérales10
-affectée au trafic routier
-Art. 3
+Objet
 
-Principe
+La présente loi réglemente l’utilisation du produit net:
+a.
 
-Après déduction des dépenses pour sa collaboration à l’exécution de la présente loi,
-la Confédération utilisera le produit de l’impôt sur les huiles minérales affecté au
+de l’impôt à la consommation perçu par la Confédération sur les carburants
+(produit de l’impôt sur les huiles minérales) dans les domaines du trafic routier et du trafic aérien;
 
+b.
+
+de la redevance pour l’utilisation des routes nationales.
+
+Art. 2
+
+Présentation d’un rapport
+
+Le Conseil fédéral présente à l’Assemblée fédérale, en même temps que le budget et
+les comptes, un rapport sur l’utilisation du produit de l’impôt sur les huiles minérales
+affecté au trafic routier et au trafic aérien.
 RO 1985 834
 1
-Nouvelle teneur selon le ch. 5 de l’annexe 2 à la loi du 21 juin 1996 sur l’imposition des
-huiles minérales, en vigueur depuis le 1er janv. 1997 (RS 641.61).
+Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis
+le 1er août 2011 (RO 2011 3467; FF 2010 5937).
 2
 Abréviation introduite par le ch. I de la LF du 19 mars 1999, en vigueur depuis le
 1er janv. 2000 (RO 1999 2202; FF 1998 4689).
@@ -58,18 +68,14 @@ Cette disposition correspond à l’art. 36ter de la Constitution du 29 mai 1874
 6
 RS 101
 7
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641)
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641)
 8
 FF 1984 I 993
 9
-Abrogés par le ch. 5 de l’annexe 2 à la loi du 21 juin 1996 sur l’imposition des huiles
-minérales (RS 641.61).
-10
-Nouvelle expression selon le ch. 5 de l’annexe 2 à la loi du 21 juin 1996 sur l’imposition
-des huiles minérales, en vigueur depuis le 1er janv. 1997 (RS 641.61). Il a été tenu compte
-de cette modification dans tout le présent texte.
+Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis
+le 1er août 2011 (RO 2011 3467; FF 2010 5937).
 
 1
 
@@ -77,35 +83,25 @@ de cette modification dans tout le présent texte.
 
 Travaux publics
 
-trafic routier (ci-après «le produit de l’impôt») et le produit net de la redevance pour
-l’utilisation des routes nationales:11
-a.12 pour le financement des routes nationales;
-b.13 pour les contributions aux frais des routes principales;
-bbis.14 pour des mesures destinées à améliorer les infrastructures de transport dans
+Titre 2
+Trafic routier10
+Chapitre 111 Dispositions générales
+Art. 3
+
+Principe
+
+Après déduction des dépenses pour sa collaboration à l’exécution de la présente loi,
+la Confédération utilisera le produit de l’impôt sur les huiles minérales affecté au
+trafic routier et le produit net de la redevance pour l’utilisation des routes nationales:12
+a.13 pour le financement des routes nationales;
+b.14 pour les contributions aux frais des routes principales;
+bbis.15 pour des mesures destinées à améliorer les infrastructures de transport dans
 les villes et les agglomérations;
 c.
 
-pour les autres contributions au financement de mesures techniques, à savoir:
-1.15 des contributions aux frais des voies de raccordement ferroviaires de
-nature privée,
-2. des contributions aux frais de promotion du trafic combiné et du transport ferroviaire de véhicules routiers accompagnés,
-3. ...16
-4. des contributions aux frais des mesures de protection de l’environnement nécessitées par le trafic routier,
-5. des contributions aux frais des mesures de protection du paysage nécessitées par le trafic routier,
-6. des contributions aux frais d’ouvrages de protection contre les forces de
-la nature le long des routes;
-
-d.17 pour des contributions au financement de mesures autres que techniques, à
-savoir:
-1. une participation générale aux frais assumés par les cantons pour des
-routes ouvertes aux véhicules à moteur,
-2. des subventions aux cantons qui sont dépourvus de routes nationales
-ouvertes au trafic;
-
+10
 11
-
 12
-
 13
 
 14
@@ -113,35 +109,52 @@ ouvertes au trafic;
 15
 
 16
+
 17
 
 2
 
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
+pour les autres contributions au financement de mesures techniques, à savoir:
+1.16 des contributions aux frais des voies de raccordement ferroviaires de
+nature privée,
+2. des contributions aux frais de promotion du trafic combiné et du transport ferroviaire de véhicules routiers accompagnés,
+3. ...17
+4. des contributions aux frais des mesures de protection de l’environnement nécessitées par le trafic routier,
+5. des contributions aux frais des mesures de protection du paysage nécessitées par le trafic routier,
+6. des contributions aux frais d’ouvrages de protection contre les forces de
+la nature le long des routes;
+
+Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er août 2011
+(RO 2011 3467; FF 2010 5937).
+Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis
+le 1er août 2011 (RO 2011 3467; FF 2010 5937).
+Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis
+le 1er août 2011 (RO 2011 3467; FF 2010 5937).
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Introduite par le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Introduite par le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec
-effet au 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
+effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Abrogé par le ch. I 7 de la LF du 24 mars 1995 sur les mesures d’assainissement 1994
 (RO 1995 3517 5365, 1998 2308 art. 1er; FF 1995 I 85).
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
 
 725.116.2
 
+d.18 pour des contributions au financement de mesures autres que techniques, à
+savoir:
+1. une participation générale aux frais assumés par les cantons pour des
+routes ouvertes aux véhicules à moteur,
+2. des subventions aux cantons qui sont dépourvus de routes nationales
+ouvertes au trafic;
 e.
 
 pour une provision, en tant qu’elle est nécessaire pour assurer une évolution
@@ -155,9 +168,10 @@ Art. 4
 
 Répartition entre les différents secteurs d’activité
 
-1 L’Assemblée fédérale répartit, lors de l’établissement du budget, le produit de l’im-
+1 Lors de l’établissement du budget, l’Assemblée fédérale répartit entre les différents
 
-pôt entre les différents secteurs d’activité.
+secteurs d’activité le produit de l’impôt sur les huiles minérales affecté au trafic
+routier.19
 2 La part afférente à la participation aux frais des routes nationales se détermine en
 
 fonction:
@@ -170,47 +184,42 @@ b.
 
 des besoins d’entretien et d’exploitation de ces routes.
 
-3 et 4 ...18
+3 et 4 ...20
 5 La part afférant aux contributions au financement de mesures autres que techniques
 
-est fixée pour quatre ans; elle s’élève à 10 % au moins du produit de l’impôt.19
+est fixée pour quatre ans; elle s’élève à 10 % au moins du produit de l’impôt sur les
+huiles minérales affecté au trafic routier.21
 Art. 5
+...22
+Art. 623
 
-Présentation d’un rapport
+Octroi des contributions
 
-Le Conseil fédéral présente à l’Assemblée fédérale, en même temps que le budget et
-le compte, un rapport sur l’utilisation du produit de l’impôt.
-Art. 6
-
-Paiement des contributions
-
-1 Le paiement des contributions fédérales dépend des ressources disponibles.
-2 Il n’est pas versé de contribution inférieure à 30 000 francs; cette restriction ne
-
-s’applique pas aux parts fédérales versées pour l’achèvement du réseau des routes
-nationales tel qu’il a été décidé20 ni aux contributions aux frais de protection de
-l’environnement, de la nature et du paysage.21
+1 Les contributions sont octroyées dans les limites des ressources disponibles.
 
 18
 
 19
-
 20
 
 21
+22
+23
 
-Abrogés par le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Nouvelle teneur selon le ch. I 3 de la LF du 22 juin 2007 sur la mise en œuvre de la
-réforme de la péréquation financière et de la répartition des tâches entre la Confédération
-et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5953 5955; FF 2007 597).
-Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
-dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
-1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis
+le 1er août 2011 (RO 2011 3467; FF 2010 5937).
+Abrogés par le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
+1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis
+le 1er août 2011 (RO 2011 3467; FF 2010 5937).
+Abrogé par le ch. I de la LF du 18 mars 2011, avec effet au 1er août 2011
+(RO 2011 3467; FF 2010 5937).
+Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 sur l'utilisation de l'impôt sur les
+huiles minérales, en vigueur depuis le 1er août 2011 (RO 2011 3467; FF 2010 5937).
 
 3
 
@@ -218,9 +227,14 @@ en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 
 Travaux publics
 
-Chapitre 3
+2 Il n’est pas octroyé de contribution inférieure à 30 000 francs; cette restriction ne
 
-Financement des routes nationales22
+s’applique pas aux parts fédérales versées pour l’achèvement du réseau des routes
+nationales tel qu’il a été décidé ni aux contributions aux frais des mesures de protection de l’environnement, de la nature et du paysage.
+
+Chapitre 2
+
+Financement des routes nationales24
 
 Art. 7
 
@@ -236,11 +250,11 @@ routes nationales;
 b.
 
 la participation aux frais d’achèvement du réseau des routes nationales tel
-qu’il a été décidé23 conformément à l’art. 11.
+qu’il a été décidé25 conformément à l’art. 11.
 
 2 Le financement d’installations annexes au sens de l’art. 7 de la loi fédérale du
 
-8 mars 1960 sur les routes nationales24 relève de la compétence des cantons.
+8 mars 1960 sur les routes nationales26 relève de la compétence des cantons.
 Art. 8
 
 Construction et aménagement
@@ -249,6 +263,14 @@ Construction et aménagement
 
 on entend toutes les mesures de construction relatives à une route en service.
 2 La construction et l’aménagement comprennent:
+
+24
+
+25
+
+26
+
+4
 
 a.
 
@@ -274,38 +296,28 @@ e.
 
 les équipements qui servent à assurer la sécurité et le délestage de la route,
 notamment les centres d’intervention contre les accidents chimiques, les dispositifs de contrôle du poids et de la circulation et les voies ou aires de stationnement;
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Anciennement chap. 3.
+Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
+dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
+1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
+RS 725.11
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
 
 f.
+
+725.116.2
 
 les installations de gestion du trafic, telles que la centrale de gestion du trafic
 et le centre de données sur les transports.
 
 3 Les frais de construction et d’aménagement des installations au sens de l’art. 6 de la
 
-loi fédérale du 8 mars 1960 sur les routes nationales25 qui sont réalisées à la demande
+loi fédérale du 8 mars 1960 sur les routes nationales27 qui sont réalisées à la demande
 des cantons et qui servent de façon prépondérante des intérêts cantonaux, régionaux
-22
-
-23
-
-24
-25
-
-4
-
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
-dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
-1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
-RS 725.11
-RS 725.11
-
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-
-725.116.2
-
 ou locaux sont pris en charge par les cantons. Les futurs frais d’entretien courant
 doivent également être pris en compte. Exceptionnellement, la Confédération peut
 participer aux frais imputables à concurrence de 30 %. Le Conseil fédéral décide en
@@ -329,7 +341,7 @@ routes en service à de nouvelles exigences légales.
 
 3 Les frais d’entretien des installations au sens de l’art. 6 de la loi fédérale du 8 mars
 
-1960 sur les routes nationales26 qui sont réalisées à la demande des cantons et qui
+1960 sur les routes nationales28 qui sont réalisées à la demande des cantons et qui
 servent de façon prépondérante des intérêts cantonaux, régionaux ou locaux sont pris
 en charge par les cantons. La Confédération peut participer aux frais d’entretien dans
 les mêmes proportions que pour les frais de construction. Le Conseil fédéral règle les
@@ -337,7 +349,7 @@ modalités.
 4 Sont considérées comme frais les dépenses liées à l’établissement des projets, aux
 
 travaux eux-mêmes et aux frais de surveillance et d’administration.
-Art. 1027
+Art. 1029
 
 Exploitation
 
@@ -352,19 +364,17 @@ talus, tous les travaux visant à assurer le fonctionnement permanent des instal
 relatives au trafic ainsi que les petites réparations.
 3 Les travaux d’entretien ne faisant pas l’objet d’un projet comprennent l’ensemble
 
-des mesures et des travaux qui servent à la conservation des routes et de leurs installations techniques et qui peuvent être réalisés sans planification importante et à
-moindres frais.
-4 La gestion du trafic comprend l’ensemble des mesures et travaux nécessaires à un
+des mesures et des travaux qui servent à la conservation des routes et de leurs instal-
 
-trafic sûr et fluide sur les routes nationales, notamment:
-
-26
 27
+28
+29
 
 RS 725.11
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
+RS 725.11
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 5
 
@@ -372,6 +382,11 @@ en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 
 Travaux publics
 
+lations techniques et qui peuvent être réalisés sans planification importante et à
+moindres frais.
+4 La gestion du trafic comprend l’ensemble des mesures et travaux nécessaires à un
+
+trafic sûr et fluide sur les routes nationales, notamment:
 a.
 
 la gestion du réseau, la gestion opérationnelle et la régulation du trafic;
@@ -395,7 +410,7 @@ Art. 11
 
 Achèvement du réseau des routes nationales
 
-1 S’agissant de l’achèvement du réseau des routes nationales tel qu’il a été décidé28,
+1 S’agissant de l’achèvement du réseau des routes nationales tel qu’il a été décidé30,
 
 la Confédération prend à sa charge les parts suivantes des frais de construction au
 sens de l’art. 8, al. 2:
@@ -424,38 +439,37 @@ ceux-ci et de l’intérêt que ces routes présentent pour eux.
 d’une route nationale présente un intérêt général prépondérant pour le pays, le
 Conseil fédéral peut, à titre exceptionnel, porter la participation au-delà du taux
 maximal. Celui-ci ne doit cependant pas être dépassé de plus de 7 % des frais imputables.
-5 L’art. 8, al. 3, est applicable aux installations qui sont réalisées à la demande des
-
-cantons et qui servent de façon prépondérante des intérêts cantonaux, régionaux ou
-locaux.
-
-28
+30
 
 6
 
 Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
 dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
-1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101; RO 2007 5770).
+1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
 
 725.116.2
 
+5 L’art. 8, al. 3, est applicable aux installations qui sont réalisées à la demande des
+
+cantons et qui servent de façon prépondérante des intérêts cantonaux, régionaux ou
+locaux.
 6 La Confédération opère ses paiements au fur et à mesure de l’avancement des
 
 travaux préliminaires et de la construction. Elle peut accorder des avances à un
 intérêt raisonnable sur les paiements à faire par les cantons ou, dans des cas de
 rigueur, allouer des prêts. Le Conseil fédéral fixe les modalités de paiement.
 
-Chapitre 4
-Contributions aux frais des routes principales29
+Chapitre 3
+Contributions aux frais des routes principales31
 Art. 12
 
 Réseau des routes principales
 
 1 Après avoir entendu les cantons, le Conseil fédéral définit le réseau des routes
 
-principales qui bénéficie de contributions de la Confédération.30
+principales qui bénéficie de contributions de la Confédération.32
 2 Le réseau des routes principales comprend des voies de communication, importan-
 
 tes pour le trafic suisse ou international, qui n’appartiennent pas au réseau des routes
@@ -478,6 +492,11 @@ le maintien ou le renforcement de la structure économique de régions périphé
 4 En dehors des régions des Alpes et du Jura, peuvent être déclarées routes principa-
 
 les:
+
+31
+
+32
+
 a.
 
 les routes importantes de grande communication reliées aux routes étrangères
@@ -493,35 +512,25 @@ c.
 les routes d’accès aux régions des Alpes et du Jura qui relient les routes
 nationales à ces régions.
 
-Art. 1331
+Anciennement chap. 4. Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la
+réforme de la péréquation financière et de la répartition des tâches entre la Confédération
+et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+
+7
+
+725.116.2
+Art. 1333
+
+Travaux publics
 
 Contributions globales
 
 1 La prestation que la Confédération octroie aux cantons revêt la forme de contribu-
 
 tions globales.
-29
-
-30
-
-31
-
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-
-7
-
-725.116.2
-
-Travaux publics
-
 2 Les contributions globales sont calculées en fonction:
 
 a.
@@ -539,20 +548,44 @@ de l’altitude et du caractère de route de montagne.
 3 Le Conseil fédéral pondère les critères prévus à l’al. 2 et définit en pourcent les
 
 parts des cantons au crédit annuel. Il entend les cantons avant d’édicter les dispositions d’exécution.
-Art. 14 et 1532
+Art. 14 et 1534
 Art. 16
 
 Droit d’expropriation
 
-Dans leurs dispositions d’exécution, les cantons peuvent prescrire que les expropriations se feront selon la loi fédérale du 20 juin 1930 sur l’expropriation33. Dans ce
+Dans leurs dispositions d’exécution, les cantons peuvent prescrire que les expropriations se feront selon la loi fédérale du 20 juin 1930 sur l’expropriation35. Dans ce
 cas, le droit d’expropriation, au sens de l’art. 3, al. 2, de ladite loi, leur est conféré.
-Art. 1734
+Art. 1736
 
 Construction, entretien et exploitation
 
 Les cantons construisent, entretiennent et exploitent les routes principales. Ils utilisent les contributions globales pour accomplir ces tâches.
 
-Chapitre 4a35
+33
+
+34
+
+35
+36
+
+8
+
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Abrogés par le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
+1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+RS 711
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+
+725.116.2
+
+Chapitre 437
 Contributions destinées aux infrastructures de transport dans
 les villes et dans les agglomérations
 Art. 17a
@@ -566,31 +599,6 @@ et les agglomérations.
 2 Les contributions de la Confédération sont versées pour financer l’aménagement de
 
 l’infrastructure au profit des routes, du rail et de la mobilité douce.
-
-32
-
-33
-34
-
-35
-
-8
-
-Abrogés par le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-RS 711
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Introduit par le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-
-725.116.2
-
 3 Des contributions peuvent également être versées pour financer les mesures corres-
 
 pondantes prises à l’étranger dans les régions frontalières.
@@ -618,6 +626,9 @@ Conditions
 
 Des contributions peuvent être versées si les organismes responsables prouvent dans
 le projet d’agglomération que:
+
+37
+
 a.
 
 les projets prévus s’inscrivent dans une planification globale des transports et
@@ -638,7 +649,16 @@ d.
 
 les investissements pour les projets prévus ont un effet global positif.
 
+Anciennement chap. 4a. Introduit par le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de
+la péréquation financière et de la répartition des tâches entre la Confédération et les
+cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+
+9
+
+725.116.2
 Art. 17d
+
+Travaux publics
 
 Montant des contributions
 
@@ -667,18 +687,12 @@ accroissement de la sécurité du trafic.
 
 problèmes de transport et d’environnement les plus importants.
 
-9
-
-725.116.2
-
-Travaux publics
-
 Chapitre 5
 Autres contributions au financement de mesures techniques
 Section 1
 Contributions aux frais des voies de raccordement ferroviaires
-de nature privée36
-Art. 1837
+de nature privée38
+Art. 1839
 
 Principe
 
@@ -687,7 +701,29 @@ Principe
 de raccordement ferroviaires de nature privée.
 2 Ces contributions ne peuvent excéder 60 % des frais pris en compte.
 
-Art. 19 et 2038
+Art. 19 et 2040
+
+38
+
+39
+
+40
+
+10
+
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Abrogés par le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
+1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+
+725.116.2
 
 Section 2
 Contributions aux frais de promotion du trafic combiné
@@ -715,29 +751,7 @@ gnés doivent permettre de procéder à des réductions tarifaires répondant au
 aux contributions d’investissement, compte tenu des nécessités techniques et du
 degré d’urgence.
 
-36
-
-37
-
-38
-
-10
-
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Abrogés par le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-
-Section 339
-
-725.116.2
+Section 341
 
 ...
 
@@ -755,7 +769,18 @@ l’environnement le long des routes ou, à défaut, des mesures touchant les b�
 qui doivent être prises en vertu de la législation fédérale sur la protection de
 l’environnement. En outre, elle participe aux frais des mesures générales de protection de l’environnement qui sont nécessitées par le trafic routier motorisé, notamment aux frais de mesures visant à remédier aux dégâts des forêts et à rétablir les
 forêts.
+
+41
+
+Abrogée par le ch. I 7 de la LF du 24 mars 1995 sur les mesures d’assainissement 1994
+(RO 1995 3517 5365, 1998 2308 art. 1er; FF 1995 I 85).
+
+11
+
+725.116.2
 Art. 26
+
+Travaux publics
 
 Taux des contributions
 
@@ -769,40 +794,20 @@ des nécessités techniques et du degré d’urgence.
 
 aux dégâts des forêts et à rétablir les forêts en tant que ces dégâts sont imputables au
 trafic motorisé.
-Art. 2740
+Art. 2742
 
 Relation avec d’autres parts et contributions
 
 Lors de la construction et de l’aménagement des routes nationales et lors de
-l’achèvement du réseau des routes nationales tel qu’il a été décidé41, les mesures de
+l’achèvement du réseau des routes nationales tel qu’il a été décidé43, les mesures de
 protection de l’environnement visées à l’art. 25 font partie intégrante du projet. Dans
 le cas des routes principales, les coûts de ces mesures sont financés au moyen des
 contributions globales.
 
-39
-40
-
-41
-
-Abrogée par le ch. I 7 de la LF du 24 mars 1995 sur les mesures d’assainissement 1994
-(RO 1995 3517 5365, 1998 2308 art. 1er; FF 1995 I 85).
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
-dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
-1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
-
-11
-
-725.116.2
-
-Travaux publics
-
 Section 5
 Contributions aux frais des mesures de protection du paysage
 nécessitées par le trafic routier
-Art. 2842
+Art. 2844
 
 Principe
 
@@ -819,12 +824,35 @@ législation fédérale sur la protection de la nature et du paysage et sur l’
 2 Après avoir entendu les cantons, le Conseil fédéral attribue, les moyens nécessaires
 
 aux contributions, compte tenu des nécessités techniques et du degré d’urgence.
-Art. 3043
+
+42
+
+43
+
+44
+
+12
+
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
+dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
+1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
+Nouvelle teneur selon le ch. I 8 de la LF du 19 déc. 2003 sur le programme
+d’allégement budgétaire 2003, en vigueur depuis le 1er janv. 2005 (RO 2004 1633
+4625 ch. II; FF 2003 5091).
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+
+Art. 3045
+
+725.116.2
 
 Relation avec d’autres parts et contributions
 
 Lors de la construction et de l’aménagement des routes nationales et lors de
-l’achèvement du réseau des routes nationales tel qu’il a été décidé44, les mesures de
+l’achèvement du réseau des routes nationales tel qu’il a été décidé46, les mesures de
 protection du paysage visées à l’art. 28 font partie intégrante du projet. Dans le cas
 des routes principales, les coûts de ces mesures sont financés au moyen des contributions globales.
 
@@ -841,34 +869,12 @@ ments, les travaux de défense contre les avalanches, les glissements de terrain
 chutes de pierres, les galeries, les endiguements de torrents et les corrections de
 cours d’eau, qui sont nécessaires pour protéger contre les forces de la nature les routes ouvertes au trafic motorisé ainsi que les installations ferroviaires qui, durant une
 certaine partie de l’année, absorbent le trafic motorisé en lieu et place de la route.
-42
-
-43
-
-44
-
-12
-
-Nouvelle teneur selon le ch. I 8 de la LF du 19 déc. 2003 sur le programme
-d’allégement budgétaire 2003, en vigueur depuis le 1er janv. 2005 (RO 2004 1633
-1647 4625 ch. II; FF 2003 5091).
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
-dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
-1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
-
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-
-725.116.2
-
 2 Elle n’alloue de contributions pour les galeries et tunnels que s’ils servent à proté-
 
-ger des routes nationales ou des routes principales.45
+ger des routes nationales ou des routes principales.47
 3 Elle n’alloue pas de contributions aux mesures visant à protéger les autres routes
 
-elles-mêmes (galeries, tunnels, déplacement de tracés, évacuation des eaux, etc.).46
+elles-mêmes (galeries, tunnels, déplacement de tracés, évacuation des eaux, etc.).48
 Art. 32
 
 Taux des contributions
@@ -879,26 +885,6 @@ législation fédérale sur la police des forêts et sur la police des eaux.
 2 Après avoir entendu les cantons, le Conseil fédéral attribue, les moyens nécessaires
 aux contributions, compte tenu des nécessités techniques et du degré d’urgence.
 
-Art. 3347
-
-Relation avec d’autres parts et contributions
-
-Lors de la construction et de l’aménagement des routes nationales et lors de
-l’achèvement du réseau des routes nationales tel qu’il a été décidé48, les ouvrages de
-protection contre les forces de la nature visés à l’art. 31 font partie intégrante du
-projet. Dans le cas des routes principales, les coûts de ces ouvrages sont financés au
-moyen des contributions globales.
-
-Chapitre 6
-Contributions au financement de mesures autres que techniques
-Art. 34
-
-Participation générale49
-
-1 La participation générale aux frais des routes ouvertes aux véhicules à moteur se
-
-détermine en fonction:50
-
 45
 
 46
@@ -907,109 +893,111 @@ détermine en fonction:50
 
 48
 
-49
-
-50
-
-Introduit par le ch. I 8 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er janv. 2005 (RO 2004 1633 1647 4625 ch. II;
-FF 2003 5091).
-Introduit par le ch. I 8 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er janv. 2005 (RO 2004 1633 1647 4625 ch. II;
-FF 2003 5091).
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
 dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
 1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+Introduit par le ch. I 8 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003, en vigueur depuis le 1er janv. 2005 (RO 2004 1633 4625 ch. II;
+FF 2003 5091).
+Introduit par le ch. I 8 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003, en vigueur depuis le 1er janv. 2005 (RO 2004 1633 4625 ch. II;
+FF 2003 5091).
 
 13
 
 725.116.2
+Art. 3349
 
 Travaux publics
 
-a.51 de la longueur des routes ouvertes aux véhicules à moteur, sans les routes
+Relation avec d’autres parts et contributions
+
+Lors de la construction et de l’aménagement des routes nationales et lors de
+l’achèvement du réseau des routes nationales tel qu’il a été décidé50, les ouvrages de
+protection contre les forces de la nature visés à l’art. 31 font partie intégrante du
+projet. Dans le cas des routes principales, les coûts de ces ouvrages sont financés au
+moyen des contributions globales.
+
+Chapitre 6
+Contributions au financement de mesures autres que techniques
+Art. 34
+
+Participation générale51
+
+1 La participation générale aux frais des routes ouvertes aux véhicules à moteur se
+
+détermine en fonction:52
+a.53 de la longueur des routes ouvertes aux véhicules à moteur, sans les routes
 nationales;
 b.
 
 des charges routières supportées par les cantons.
 
-c. et d. ...52
+c. et d. ...54
 2 Dans les cas de rigueur, une aide financière complémentaire peut être accordée aux
 
 cantons à faible capacité financière ou peu peuplés, pour lesquels la construction, le
-renouvellement, le gros entretien, l’entretien courant ou la surveillance et la régulation du trafic par la police représentent une charge particulièrement lourde.53
-3 Le Conseil fédéral entend les cantons avant d’édicter les dispositions d’exécution.54
-4 Les cantons utilisent ces contributions pour accomplir les tâches routières.55
+renouvellement, le gros entretien, l’entretien courant ou la surveillance et la régulation du trafic par la police représentent une charge particulièrement lourde.55
+3 Le Conseil fédéral entend les cantons avant d’édicter les dispositions d’exécution.56
+4 Les cantons utilisent ces contributions pour accomplir les tâches routières.57
+49
 
-Art. 35
-
-Contributions aux cantons dépourvus de routes nationales56
-
-1 ...57
-2 Les cantons dépourvus de routes nationales reçoivent des montants annuels au titre
-
-de la péréquation. Ces montants sont calculés en fonction de la longueur des routes
-ouvertes aux véhicules à moteur et des charges routières desdits cantons.58
-3 Le Conseil fédéral fixe les modalités après avoir entendu les cantons concernés.
-4 Les cantons utilisent ces contributions pour accomplir les tâches routières.59
+50
 
 51
 
 52
 
 53
+
 54
 
 55
-
 56
-
-57
-
-58
-
-59
 
 14
 
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Abrogées par le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
+dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
+1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Abrogées par le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
+1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. I 6 de la LF du 18 mars 1994 sur les mesures
 d’assainissement 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 1634).
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Introduit par le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec
-effet au 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Abrogé par le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Introduit par le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
 
+Art. 35
+
 725.116.2
+
+Contributions aux cantons dépourvus de routes nationales58
+
+1 ...59
+2 Les cantons dépourvus de routes nationales reçoivent des montants annuels au titre
+
+de la péréquation. Ces montants sont calculés en fonction de la longueur des routes
+ouvertes aux véhicules à moteur et des charges routières desdits cantons.60
+3 Le Conseil fédéral fixe les modalités après avoir entendu les cantons concernés.
+4 Les cantons utilisent ces contributions pour accomplir les tâches routières.61
 
 Chapitre 7
 Compte routier et recherche en matière de routes
@@ -1031,9 +1019,217 @@ Recherche en matière de routes
 La Confédération encourage les travaux de recherche et les études relatifs à la construction et l’entretien des routes, aux effets de la circulation routière et à d’autres
 tâches en rapport avec le trafic routier.
 
-Chapitre 8
+57
 
-Dispositions finales
+58
+
+59
+
+60
+
+61
+
+Introduit par le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec
+effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Abrogé par le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
+1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Introduit par le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+
+15
+
+725.116.2
+
+Travaux publics
+
+Titre 362
+Chapitre 1
+
+Trafic aérien
+Dispositions générales
+
+Art. 37a
+
+Répartition des fonds
+
+1 Après déduction des dépenses pour sa collaboration à l’exécution de la présente loi,
+
+la Confédération utilisera le produit de l’impôt sur les huiles minérales affecté
+conformément à l’art. 86, al. 3bis, de la Constitution au trafic aérien, selon la clé de
+répartition suivante:
+a.
+
+à raison d’un quart pour des contributions aux frais des mesures de protection de l’environnement que le trafic aérien rend nécessaires;
+
+b.
+
+à raison d’un quart pour des contributions aux frais des mesures de sûreté
+destinées à protéger le trafic aérien contre les infractions, notamment les
+attentats terroristes et les détournements d’avions, pour autant que ces mesures ne relèvent pas des pouvoirs publics;
+
+c.
+
+à raison de la moitié pour des contributions aux frais des mesures visant à
+promouvoir un niveau élevé de sécurité technique dans le trafic aérien.
+
+2 Le Conseil fédéral définit:
+
+a.
+
+la période durant laquelle la moyenne des contributions affectées aux divers
+secteurs d’activité doit correspondre à la clé de répartition;
+
+b.
+
+les conditions auxquelles il peut être provisoirement dérogé à la clé de répartition.
+
+3 L’Office fédéral de l’aviation civile (OFAC) répartit les contributions au sein d’un
+secteur d’activité. Il fixe au préalable les priorités et entend à cette fin les milieux
+intéressés.
+
+Art. 37b
+
+Octroi des contributions
+
+1 Nul ne peut se prévaloir d’un droit à l’octroi de contributions.
+2 Les contributions sont octroyées dans les limites des ressources disponibles.
+3 Le Conseil fédéral fixe les critères d’octroi des contributions et règle la procédure.
+
+Art. 37c
+
+Montant des contributions
+
+1 Le Conseil fédéral fixe pour chaque secteur d’activité visé aux art. 37d, 37e et 37f,
+
+let. b à d, la participation maximale de la Confédération aux frais d’une mesure
+bénéficiant d’un soutien. Cette participation ne peut être supérieure à 80 %.
+2 Le Conseil fédéral règle le calcul des contributions; il définit en particulier les frais
+
+à prendre en considération et les critères sur la base desquels l’OFAC détermine le
+montant des contributions dans le cas d’espèce.
+
+62
+
+16
+
+Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er août 2011
+(RO 2011 3467; FF 2010 5937).
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+
+Chapitre 2
+
+Contributions
+
+Art. 37d
+
+Protection de l’environnement
+
+725.116.2
+
+Dans le but de limiter les effets du trafic aérien sur l’environnement, la Confédération peut octroyer des contributions aux frais des mesures et activités ci-après, pour
+autant que leur financement ne soit pas assuré par d’autres sources:
+a.
+
+mesures destinées à protéger la population des effets du bruit causés par le
+trafic aérien;
+
+b.
+
+mesures destinées à protéger la population contre les effets des émissions de
+substances polluantes de l’infrastructure aéronautique et des aéronefs;
+
+c.
+
+mesures d’adaptation des aéronefs destinées à protéger la population contre
+les immissions de bruit et de substances polluantes;
+
+d.
+
+travaux de recherche sur les effets du trafic aérien sur l’environnement;
+
+e.
+
+observation et appréciation des effets du trafic aérien sur l’environnement;
+
+f.
+
+développement de procédures de vol respectueuses de l’environnement, ainsi
+que formation et perfectionnement en vue de leur application;
+
+g.
+
+mesures de compensation écologique sur les aérodromes.
+
+Art. 37e
+
+Protection contre les infractions
+
+La Confédération peut octroyer des contributions aux frais des mesures et activités
+ci-après destinées à protéger le trafic aérien contre les infractions:
+a.
+
+contrôle et surveillance des passagers, des bagages à main, des bagages de
+soute et des aéronefs;
+
+b.
+
+mesures destinées à protéger les infrastructures et les aéronefs contre toute
+atteinte physique ou électronique;
+
+c.
+
+formation du personnel de sûreté sur les aérodromes;
+
+d.
+
+recherche, développement et mesures d’assurance de la qualité.
+
+Art. 37f
+
+Sécurité
+
+Dans le but de promouvoir un niveau élevé de sécurité technique dans le trafic aérien, la Confédération peut octroyer des contributions:
+a.
+
+au financement des services de contrôle d’approche et de départ sur les
+aérodromes suisses dotés d’un service de navigation aérienne;
+
+b.
+
+aux frais des programmes de prévention des accidents dans le trafic aérien et
+aux frais des projets de recherche et de développement;
+
+c.
+
+aux frais des mesures de construction;
+
+d.
+
+aux frais de développement de systèmes techniques;
+
+e.
+
+aux frais de formation et de perfectionnement.
+
+17
+
+725.116.2
+
+Travaux publics
+
+Titre 4
+
+Dispositions finales63
 
 Art. 38
 
@@ -1047,51 +1243,31 @@ Art. 39
 Abrogation de dispositions en vigueur
 
 Sont abrogés:
-
-60
-61
-62
-
 1.
 
-l’arrêté fédéral du 23 décembre 1959 concernant l’emploi de la part du produit des droits d’entrée sur les carburants destinée aux constructions routières60;
+l’arrêté fédéral du 23 décembre 1959 concernant l’emploi de la part du produit des droits d’entrée sur les carburants destinée aux constructions routières64;
 
 2.
 
-l’arrêté fédéral du 17 mars 1972 concernant le financement des routes nationales61;
+l’arrêté fédéral du 17 mars 1972 concernant le financement des routes nationales65;
 
 3.
 
 l’arrêté fédéral du 21 février 1964 concernant des contributions aux frais de
-suppression de passages à niveau ou l’adoption de mesures de sécurité62.
+suppression de passages à niveau ou l’adoption de mesures de sécurité66.
 
-[RO 1960 396, 1962 7 art. 4, 1972 604, 1977 2249 ch. I 822, 1984 1122 art. 66 ch. 2]
-[RO 1972 659, 1975 1709, 1977 2249 ch. I 821]
-[RO 1964 1280, 1977 2249 ch. I 823]
-
-15
-
-725.116.2
 Art. 40
-
-Travaux publics
 
 Modification de dispositions en vigueur
 
-La loi du 8 mars 1960 sur les routes nationales63 est modifiée comme il suit:
-Art. 57
-...
-Art. 58, al. 2
-Abrogé
-Art. 59
-Abrogé
+...67
 Art. 41
 
 Dispositions transitoires
 
 1 La présente loi doit être appliquée, avec effet rétroactif, lors de l’entrée en vigueur
 
-des art. 36bis, al. 4, et 36ter de la constitution64 concernant les contributions suivantes
+des art. 36bis, al. 4, et 36ter de la constitution68 concernant les contributions suivantes
 aux cantons:
 a.
 
@@ -1110,36 +1286,40 @@ let. f, cst.).
 2 La Confédération renonce à exiger le service des intérêts sur les montants qui ont
 
 été avancés aux cantons depuis l’entrée en vigueur des art. 36bis et 36ter pour sauvegarder leurs droits acquis; les avances sont imputées sur la provision.
-Art. 41a65
+63
+64
+65
+66
+67
+68
+
+18
+
+Anciennement chap. 8
+[RO 1960 396, 1962 7 art. 4, 1972 604, 1977 2249 ch. I 822, 1984 1122 art. 66 ch. 2]
+[RO 1972 659, 1975 1709, 1977 2249 ch. I 821]
+[RO 1964 1280, 1977 2249 ch. I 823]
+La mod. peut être consultée au RO 1985 834.
+[RS 1 3; RO 1958 800, 1983 445, 1994 267, 1996 1491]. Voir actuellement les art. 83, 86
+et 131, al. 1, let. e, et al. 2 de la Constitution du 18 avril 1999 (RS 101).
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+
+Art. 41a69
+
+725.116.2
 
 Disposition transitoire de la modification du 19 mars 1999
 
 Le nouveau droit s’applique à tous les engagements pour le versement de contributions (subventions de base, partielles et complémentaires) pris après son entrée en
 vigueur.
-
-63
-64
-65
-
-16
-
-RS 725.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-[RS 1 3; RO 1958 800, 1983 445, 1994 267, 1996 1491]. Voir actuellement les art. 83, 86
-et 131, al. 1, let. e, et al. 2 de la Constitution du 18 avril 1999 (RS 101).
-Introduit par le ch. I 7 de la LF du 19 mars 1999 sur le programme de stabilisation 1998,
-en vigueur depuis le 1er sept. 1999 (RO 1999 2374 2385; FF 1999 3).
-
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-
-Art. 41b66
-
-725.116.2
+Art. 41b70
 
 Disposition transitoire de la modification du 6 octobre 2006
 
 1 Si la réalisation de projets d’aménagement et d’entretien sur les routes nationales se
 
-prolonge au-delà de l’entrée en vigueur de la modification du 6 octobre 200667,
+prolonge au-delà de l’entrée en vigueur de la modification du 6 octobre 200671,
 l’ancien droit s’applique aux dépenses accumulées jusqu’au moment de l’entrée en
 vigueur.
 2 Les frais d’aménagement d’infrastructures servant à gérer et à contrôler le trafic
@@ -1167,19 +1347,22 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Elle prend effet le 1er janvier 1985.
 
-66
+69
+70
 
-67
+71
 
-Introduit par le ch. II 17 de la LF du 6 oct. 2006 sur le réforme de la péréquation
+Introduit par le ch. I 7 de la LF du 19 mars 1999 sur le programme de stabilisation 1998,
+en vigueur depuis le 1er sept. 1999 (RO 1999 2374 2385; FF 1999 3).
+Introduit par le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 RO 2007 5795
 
-17
+19
 
 725.116.2
 
-18
+20
 
 Travaux publics

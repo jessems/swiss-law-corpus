@@ -5,54 +5,72 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/834_834_834"
 title: "Bundesgesetz vom 22. März 1985 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassen- und Luftverkehr zweckgebundener Mittel (MinVG)"
 short: "MinVG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20080101-de-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20110801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Bundesgesetz
-über die Verwendung
-der zweckgebundenen Mineralölsteuer1
+über die Verwendung der zweckgebundenen
+Mineralölsteuer und der Nationalstrassenabgabe 1
 
 725.116.2
 
 (MinVG)2
-vom 22. März 1985 (Stand am 1. Januar 2008)
+vom 22. März 1985 (Stand am 1. August 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 823, 834 und 865 der Bundesverfassung6,7
 nach Einsicht in eine Botschaft des Bundesrates vom 13. März 19848,
 beschliesst:
 
-1. Kapitel: Allgemeines
-Art. 1 und 29
+1. Titel:9 Allgemeine Bestimmungen
+Art. 1
+
+Gegenstand
+
+Dieses Gesetz regelt die Verwendung des Reinertrags:
+a.
+
+der vom Bund auf Treibstoffen erhobenen Verbrauchssteuer (Mineralölsteuer) in den Bereichen des Strassenverkehrs und des Luftverkehrs;
+
+b.
+
+der Nationalstrassenabgabe im Bereich des Strassenverkehrs.
+
+Art. 2
+
+Berichterstattung
+
+Der Bundesrat erstattet der Bundesversammlung jeweils mit dem Voranschlag und
+der Rechnung Bericht über die Verwendung der für den Strassen- und den Luftverkehr bestimmten Mineralölsteuer.
 
 AS 1985 834
 1
-Fassung gemäss Anhang 2 Ziff. 5 des Mineralölsteuergesetzes vom 21. Juni 1996,
-in Kraft seit 1. Jan. 1997 (SR 641.61).
+Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3467; BBl 2010 6523).
 2
 Eingefügt durch Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 2202; BBl 1998 5329).
 3
-Diese Bestimmung entspricht Art. 37 der Bundesverfassung vom 29 Mai 1874
+Diese Bestimmung entspricht Art. 37 der Bundesverfassung vom 29. Mai 1874
 (AS 1958 770).
 4
-Diese Bestimmung entspricht Art. 36bis der Bundesverfassung vom 29 Mai 1874
+Diese Bestimmung entspricht Art. 36bis der Bundesverfassung vom 29. Mai 1874
 (AS 1958 770, 1983 444).
 5
-Diese Bestimmung entspricht Art. 36ter der Bundesverfassung vom 29 Mai 1874
+Diese Bestimmung entspricht Art. 36ter der Bundesverfassung vom 29. Mai 1874
 (AS 1983 444, 1996 1491).
 6
 SR 101
 7
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 8
 BBl 1984 I 986
 9
-Aufgehoben durch Anhang 2 Ziff. 5 des Minerölsteuergesetzes vom 21. Juni 1996
-(SR 641.61).
+Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3467; BBl 2010 6523).
 
 1
 
@@ -60,26 +78,23 @@ Aufgehoben durch Anhang 2 Ziff. 5 des Minerölsteuergesetzes vom 21. Juni 1996
 
 Öffentliche Werke
 
-2. Kapitel:
-Verwendung der für den Strassenverkehr bestimmten
-Mineralölsteuer10
+2. Titel: Strassenverkehr10
+1. Kapitel: Allgemeine Bestimmungen11
 Art. 3
 
 Grundsatz
 
 Der Bund verwendet die Mineralölsteuer, die für den Strassenverkehr bestimmt ist,
 und den Reinertrag der Nationalstrassenabgabe nach Abzug seiner Aufwendungen
-für seine Mitarbeit beim Vollzug dieses Bundesgesetzes wie folgt:11
-a.12 für die Finanzierung der Nationalstrassen;
-b.13 für die Beiträge an die Kosten der Hauptstrassen;
-bbis.14 für Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten
+für seine Mitarbeit beim Vollzug dieses Bundesgesetzes wie folgt:12
+a.13 für die Finanzierung der Nationalstrassen;
+b.14 für die Beiträge an die Kosten der Hauptstrassen;
+bbis.15 für Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten
 und Agglomerationen;
 c.
 
 10
-
 11
-
 12
 
 13
@@ -92,32 +107,35 @@ c.
 
 17
 
+18
+
 2
 
-für die übrigen werkgebundenen Beiträge:15
-1.16 Beiträge an private Anschlussgleise;
+für die übrigen werkgebundenen Beiträge:16
+1.17 Beiträge an private Anschlussgleise;
 2. Beiträge zur Förderung des kombinierten Verkehrs und des Transportes
 begleiteter Motorfahrzeuge;
-3. ...17
+3. …18
 4. Beiträge an strassenverkehrsbedingte Umweltschutzmassnahmen;
 5. Beiträge an strassenverkehrsbedingte Landschaftsschutzmassnahmen;
 6. Beiträge an Schutzbauten gegen Naturgewalten längs Strassen;
 
-Ausdruck gemäss Anhang 2 Ziff. 5 des Mineralölsteuergesetzes vom 21. Juni 1996,
-in Kraft seit 1. Jan. 1997 (SR 641.61). Diese Änderung ist im ganzen Erlass
-berücksichtigt.
+Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3467; BBl 2010 6523).
+Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3467; BBl 2010 6523).
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Eingefügt durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Aufgehoben durch Ziff. I 7 des BG vom 24. März 1995 über die Sanierungsmassnahmen
 1994 (AS 1995 3517 5365, 1998 2308 Art. 1; BBl 1995 I 89).
 
@@ -125,8 +143,8 @@ Verwendung der zweckgebundenen Mineralölsteuer
 
 725.116.2
 
-d.18 für nicht werkgebundene Beiträge:
-1. an kantonale Kosten für Strassen, die dem Motorfahrzeugverkehr geöffnet sind;
+d.19 für nicht werkgebundene Beiträge:
+1. an kantonale Kosten für Strassen, die dem Motorfahrzeugverkehr geöffnet sind,
 2. an Kantone, durch deren Gebiet keine bereits dem Verkehr geöffneten
 Nationalstrassen führen;
 e.
@@ -144,7 +162,7 @@ Aufteilung auf die einzelnen Aufgabengebiete
 
 1 Die Bundesversammlung teilt mit dem Voranschlag die für den Strassenverkehr
 
-bestimmten Mineralölsteuer auf die einzelnen Aufgabengebiete auf.
+bestimmte Mineralölsteuer20 auf die einzelnen Aufgabengebiete auf.
 2 Der Anteil an den Kosten der Nationalstrassen bemisst sich:
 
 a.
@@ -156,36 +174,43 @@ b.
 
 nach den Bedürfnissen von Unterhalt und Betrieb der Nationalstrassen.
 
-3 und 4…19
+3 und 4 …21
 5 Der Anteil für die nicht werkgebundenen Beiträge wird für jeweils vier Jahre
 
 festgelegt; er beträgt mindestens 10 Prozent der für den Strassenverkehr bestimmten
-Mineralölsteuer.20
-Art. 5
+Mineralölsteuer.22
+Art. 523
+Art. 624
 
-Berichterstattung
+Gewährung der Beiträge
 
-Der Bundesrat erstattet den eidgenössischen Räten jeweils mit dem Voranschlag und
-der Rechnung Bericht über die Verwendung der für den Strassenverkehr bestimmten
-Mineralölsteuer.
-Art. 6
+1 Die Beiträge werden im Rahmen der verfügbaren Mittel gewährt.
+2 Es werden keine Beiträge von weniger als 30 000 Franken gewährt; davon aus-
 
-Auszahlung der Beiträge
-
-1 Die Auszahlung der Beiträge ist von den verfügbaren Mitteln abhängig.
-
-18
-
+genommen sind die Beteiligung des Bundes an den Kosten der Fertigstellung des
+beschlossenen Nationalstrassennetzes sowie Beiträge an Umwelt-, Natur- und Landschaftsschutzmassnahmen.
 19
 
 20
+21
+
+22
+
+23
+24
 
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Ausdruck gemäss Anhang 2 Ziff. 5 des Mineralölsteuergesetzes vom 21. Juni 1996, in
+Kraft seit 1. Jan. 1997 (AS 1996 3371).
 Aufgehoben durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
-seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2007 über den Übergang zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in
-Kraft seit 1. Jan. 2008 (AS 2007 5953 5955; BBl 2007 645).
+Kraft seit 1. Jan. 2008 (AS 2007 5953; BBl 2007 645).
+Aufgehoben durch Ziff. I des BG vom 18. März 2011, mit Wirkung seit 1. Aug. 2011
+(AS 2011 3467; BBl 2010 6523).
+Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3467; BBl 2010 6523).
 
 3
 
@@ -193,12 +218,7 @@ Kraft seit 1. Jan. 2008 (AS 2007 5953 5955; BBl 2007 645).
 
 Öffentliche Werke
 
-2 Beiträge von weniger als 30 000 Franken werden nicht ausgerichtet; davon aus-
-
-genommen sind die Anteile an die Kosten der Fertigstellung des beschlossenen
-Nationalstrassennetzes21 sowie Beiträge an Umwelt-, Natur- und Landschaftsschutzmassnahmen.22
-
-3. Kapitel:23 Finanzierung der Nationalstrassen
+2. Kapitel:25 Finanzierung der Nationalstrassen
 Art. 7
 
 Grundsatz
@@ -211,11 +231,11 @@ die Kosten für Bau, Ausbau, Unterhalt und Betrieb der Nationalstrassen;
 
 b.
 
-die Beteiligung an den Kosten für die Fertigstellung des beschlossenen Nationalstrassennetzes24 nach Artikel 11.
+die Beteiligung an den Kosten für die Fertigstellung des beschlossenen Nationalstrassennetzes26 nach Artikel 11.
 
 2 Die Finanzierung von Nebenanlagen im Sinne von Artikel 7 des Bundesgesetzes
 
-vom 8. März 196025 über die Nationalstrassen ist Sache der Kantone.
+vom 8. März 196027 über die Nationalstrassen (NSG) ist Sache der Kantone.
 Art. 8
 
 Bau und Ausbau
@@ -224,18 +244,6 @@ Bau und Ausbau
 
 baulichen Massnahmen an einer im Betrieb stehenden Strassenanlage.
 2 Bau und Ausbau umfassen:
-
-21
-
-22
-
-23
-
-24
-
-25
-
-4
 
 a.
 
@@ -259,31 +267,39 @@ e.
 
 Einrichtungen, die der Sicherheit und der Entlastung der Strasse dienen, wie
 Chemiewehrstützpunkte, Vorrichtungen für Gewichts- und andere Verkehrskontrollen, Abstellspuren und -flächen;
-Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten,
-massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) und Art. 197 Ziff. 3 der BV (SR 101)
-Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten,
-massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) und Art. 197 Ziff. 3 der BV (SR 101)
+
+f.
+
+Einrichtungen für das Verkehrsmanagement, wie Verkehrsmanagementzentrale und Verkehrsdatenverbund.
+
+3 Bei Anlagen im Sinne von Artikel 6 NSG28, die auf Wunsch der Kantone erstellt
+
+werden und überwiegend kantonalen, regionalen oder lokalen Interessen dienen,
+tragen die Kantone die Bau- und Ausbaukosten. Die Kosten des künftigen betrieblichen Unterhalts sind mit einzurechnen. Ausnahmsweise kann sich der Bund bis zu
+30 Prozent an den anrechenbaren Kosten beteiligen. Der Bundesrat entscheidet im
+Einzelfall.
+
+25
+
+26
+
+27
+28
+
+4
+
+Ursprünglich 3. Kap. Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
+(NFA) (AS 2007 5779; BBl 2005 6029).
+Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090)
+und Art. 197 Ziff. 3 der BV (SR 101).
+SR 725.11
 SR 725.11
 
 Verwendung der zweckgebundenen Mineralölsteuer
 
-f.
+Art. 9
 
 725.116.2
-
-Einrichtungen für das Verkehrsmanagement, wie Verkehrsmanagementzentrale und Verkehrsdatenverbund.
-
-3 Bei Anlagen im Sinne von Artikel 6 des Bundesgesetzes vom 8. März 196026 über
-die Nationalstrassen, die auf Wunsch der Kantone erstellt werden und überwiegend
-kantonalen, regionalen oder lokalen Interessen dienen, tragen die Kantone die Bauund Ausbaukosten. Die Kosten des künftigen betrieblichen Unterhalts sind mit einzurechnen. Ausnahmsweise kann sich der Bund bis zu 30 Prozent an den anrechenbaren Kosten beteiligen. Der Bundesrat entscheidet im Einzelfall.
-
-Art. 9
 
 Unterhalt
 
@@ -303,10 +319,11 @@ b.
 Ergänzungsarbeiten sowie Arbeiten zur Anpassung im Betrieb stehender
 Strassenanlagen an die Anforderungen neuen Rechts.
 
-3 Bei Anlagen im Sinne von Artikel 6 des Bundesgesetzes vom 8. März 196027 über
-die Nationalstrassen, die auf Wunsch der Kantone erstellt wurden und überwiegend
-kantonalen, regionalen oder lokalen Interessen dienen, tragen die Kantone die Unterhaltskosten. Der Bund kann sich im gleichen Umfang wie an den Baukosten
-beteiligen. Der Bundesrat bestimmt die Einzelheiten.
+3 Bei Anlagen im Sinne von Artikel 6 NSG29, die auf Wunsch der Kantone erstellt
+
+wurden und überwiegend kantonalen, regionalen oder lokalen Interessen dienen,
+tragen die Kantone die Unterhaltskosten. Der Bund kann sich im gleichen Umfang
+wie an den Baukosten beteiligen. Der Bundesrat bestimmt die Einzelheiten.
 4 Als Kosten gelten die Aufwendungen der Projektierung, der Arbeiten selbst, der
 
 Aufsicht und der Verwaltung.
@@ -327,22 +344,12 @@ Verkehrseinrichtungen sowie kleinere Reparaturen.
 
 Erhaltung der Strassen und ihrer technischen Einrichtungen dienen und ohne umfangreichen Planungsaufwand mit beschränktem finanziellem Aufwand umgesetzt
 werden können.
-
-26
-27
-
-SR 725.11
-SR 725.11
-
-5
-
-725.116.2
-
-Öffentliche Werke
-
 4 Das Verkehrsmanagement umfasst alle Massnahmen und Arbeiten, die für einen
 
 sicheren und flüssigen Verkehr auf den Nationalstrassen erforderlich sind, namentlich:
+
+29
+
 a.
 
 Verkehrslenkung, -leitung und -steuerung;
@@ -353,6 +360,14 @@ Verkehrsinformation, wie Sammlung und Aufbereitung von Daten sowie
 Bereitstellung und Verbreitung von Verkehrsinformationen, als Grundlage
 für optimale Entscheidungen der Strassenbenützer vor und während einer
 Fahrt auf den Nationalstrassen.
+
+SR 725.11
+
+5
+
+725.116.2
+
+Öffentliche Werke
 
 5 Die Schadenwehren umfassen alle Massnahmen und Arbeiten, die für einen siche-
 
@@ -367,7 +382,7 @@ Fertigstellung des Nationalstrassennetzes
 
 1 Der Bund übernimmt für die Fertigstellung des beschlossenen Nationalstrassen-
 
-netzes28 von den Kosten für den Bau nach Artikel 8 Absatz 2 folgende Anteile:
+netzes30 von den Kosten für den Bau nach Artikel 8 Absatz 2 folgende Anteile:
 a.
 
 für Nationalstrassen erster und zweiter Klasse:
@@ -397,33 +412,31 @@ Kosten überschritten werden.
 5 Für Anlagen, die auf Wunsch der Kantone erstellt werden und überwiegend kan-
 
 tonalen, regionalen oder lokalen Interessen dienen, gilt Artikel 8 Absatz 3.
-
-28
-
-6
-
-Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten,
-massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) und Art. 197 Ziff. 3 der BV (SR 101)
-
-Verwendung der zweckgebundenen Mineralölsteuer
-
-725.116.2
-
 6 Der Bund leistet seine Zahlungen im Verhältnis des Fortschreitens der Vorberei-
 
 tungs- und Bauarbeiten. Er kann die vom Kanton zu leistenden Zahlungen gegen
 angemessene Verzinsung bevorschussen oder in Härtefällen Darlehen gewähren.
 Der Bundesrat regelt die Einzelheiten des Zahlungsverkehrs.
 
-4. Kapitel: Beiträge an die Kosten der Hauptstrassen29
+30
+
+6
+
+Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090)
+und Art. 197 Ziff. 3 der BV (SR 101).
+
+Verwendung der zweckgebundenen Mineralölsteuer
+
+725.116.2
+
+3. Kapitel: Beiträge an die Kosten der Hauptstrassen31
 Art. 12
 
 Hauptstrassennetz
 
 1 Der Bundesrat bezeichnet nach Anhörung der Kantone das Hauptstrassennetz, für
 
-das der Bund Beiträge gewährt.30
+das der Bund Beiträge gewährt.32
 2 Das Hauptstrassennetz umfasst Strassen von allgemein schweizerischer oder inter-
 
 nationaler Bedeutung, die nicht dem Nationalstrassennetz angehören.
@@ -445,11 +458,6 @@ die Erhaltung oder Stärkung der wirtschaftlichen Struktur von Randgebieten.
 4 Zu Hauptstrassen ausserhalb des Alpengebietes und des Juras können erklärt wer-
 
 den:
-
-29
-
-30
-
 a.
 
 wichtige Durchgangsstrassen, die ihren Anschluss an die entsprechenden
@@ -464,17 +472,7 @@ c.
 
 Zufahrtsstrassen zum Alpengebiet und zum Jura, welche die Nationalstrassen an diese Gebiete anschliessen.
 
-Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-
-7
-
-725.116.2
-Art. 1331
-
-Öffentliche Werke
+Art. 1333
 
 Globalbeiträge
 
@@ -497,21 +495,40 @@ der Höhenlage und dem Bergstrassencharakter.
 
 len Anteile der Kantone am Jahreskredit. Er hört die Kantone vor dem Erlass der
 Ausführungsbestimmungen an.
-Art. 14 und 1532
+
+31
+
+32
+
+33
+
+Ursprünglich 4. Kap. Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
+(NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+
+7
+
+725.116.2
+
+Öffentliche Werke
+
+Art. 14 und 1534
 Art. 16
 
 Enteignungsrecht
 
-Die Kantone können in ihren Ausführungsbestimmungen vorschreiben, dass Enteignungen nach dem Bundesgesetz vom 20. Juni 193033 über die Enteignung durchgeführt werden. Für diesen Fall wird ihnen das Enteignungsrecht im Sinne von Artikel 3 Absatz 2 des Bundesgesetzes vom 20. Juni 1930 über die Enteignung
+Die Kantone können in ihren Ausführungsbestimmungen vorschreiben, dass Enteignungen nach dem Bundesgesetz vom 20. Juni 193035 über die Enteignung durchgeführt werden. Für diesen Fall wird ihnen das Enteignungsrecht im Sinne von Artikel 3 Absatz 2 des Bundesgesetzes vom 20. Juni 1930 über die Enteignung
 übertragen.
-Art. 1734
+Art. 1736
 
 Bau, Unterhalt und Betrieb
 
-Die Kantone bauen, unterhalten und betreiben die Hauptstrassen. Die Kantone
-verwenden die Globalbeiträge für diese Aufgaben.
+Die Kantone bauen, unterhalten und betreiben die Hauptstrassen. Die Kantone verwenden die Globalbeiträge für diese Aufgaben.
 
-4a. Kapitel:35
+4. Kapitel:37
 Beiträge an Verkehrsinfrastrukturen in Städten und Agglomerationen
 Art. 17a
 
@@ -520,31 +537,6 @@ Verwendungszweck
 1 Der Bund leistet Beiträge an Verkehrsinfrastrukturen, die zu einem effizienteren
 
 und nachhaltigeren Gesamtverkehrssystem in Städten und Agglomerationen führen.
-31
-
-32
-
-33
-34
-
-35
-
-8
-
-Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Aufgehoben durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
-seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-SR 711
-Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Eingefügt durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-
-Verwendung der zweckgebundenen Mineralölsteuer
-
-725.116.2
-
 2 Die Beiträge werden für den Ausbau der Infrastruktur zugunsten des Strassen- und
 
 Schienenverkehrs sowie des Langsamverkehrs ausgerichtet.
@@ -559,6 +551,28 @@ Beitragsberechtigte
 
 Die Beiträge werden an die Kantone zuhanden der Trägerschaften ausgerichtet.
 Diese bilden sich nach kantonalem Recht.
+
+34
+
+35
+36
+
+37
+
+8
+
+Aufgehoben durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
+seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+SR 711
+Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Ursprünglich 4a. Kap. Eingefügt durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
+(NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+
+Verwendung der zweckgebundenen Mineralölsteuer
+
+725.116.2
+
 2 Der Bundesrat bezeichnet nach Anhörung der Kantone die beitragsberechtigten
 
 Städte und Agglomerationen. Er stützt sich auf die Definition des Bundesamtes für
@@ -619,20 +633,20 @@ d.
 
 mehr Verkehrssicherheit.
 
+3 Den
+
+Vorrang haben Agglomerationsprogramme, die zur Lösung der grössten
+Verkehrs- und Umweltprobleme beitragen.
+
 9
 
 725.116.2
 
 Öffentliche Werke
 
-3 Den
-
-Vorrang haben Agglomerationsprogramme, die zur Lösung der grössten
-Verkehrs- und Umweltprobleme beitragen.
-
 5. Kapitel: Übrige werkgebundene Beiträge
-1. Abschnitt: Beiträge an private Anschlussgleise36
-Art. 1837
+1. Abschnitt: Beiträge an private Anschlussgleise38
+Art. 1839
 
 Grundsatz
 
@@ -641,7 +655,7 @@ Grundsatz
 ausrichten.
 2 Die Beiträge dürfen 60 Prozent der anrechenbaren Kosten nicht überschreiten.
 
-Art. 19 und 2038
+Art. 19 und 2040
 
 2. Abschnitt:
 Beiträge zur Förderung des kombinierten Verkehrs
@@ -667,26 +681,26 @@ ermöglichen, die im verkehrs- und umweltpolitischen Interesse liegen.
 
 nach der sachlichen und zeitlichen Dringlichkeit zu.
 
-36
-
-37
-
 38
+
+39
+
+40
 
 10
 
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Aufgehoben durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
-seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 Verwendung der zweckgebundenen Mineralölsteuer
 
 725.116.2
 
-3. Abschnitt: ...39
+3. Abschnitt: ...41
 Art. 23–24
 
 4. Abschnitt:
@@ -711,23 +725,23 @@ Dringlichkeit zu.
 
 stellung von Wäldern beteiligt sich der Bund anteilsmässig, soweit sie durch den
 motorisierten Verkehr mitverursacht werden.
-Art. 2740
+Art. 2742
 
 Verhältnis zu anderen Anteilen und Beiträgen
 
-Beim Bau und Ausbau der Nationalstrassen und bei der Fertigstellung des beschlossenen Nationalstrassennetzes41 sind die erforderlichen Umweltschutzmassnahmen
+Beim Bau und Ausbau der Nationalstrassen und bei der Fertigstellung des beschlossenen Nationalstrassennetzes43 sind die erforderlichen Umweltschutzmassnahmen
 nach Artikel 25 Bestandteil des Projektes. Bei den Hauptstrassen sind die Kosten
 dieser Massnahmen mit den Globalbeiträgen abgegolten.
 
-39
-40
-
 41
+42
+
+43
 
 Aufgehoben durch Ziff. I 7 des BG vom 24. März 1995 über die Sanierungsmassnahmen
 1994 (AS 1995 3517 5365, 1998 2308 Art. 1; BBl 1995 I 89).
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090)
 und Art. 197 Ziff. 3 der BV (SR 101)
 
@@ -739,7 +753,7 @@ und Art. 197 Ziff. 3 der BV (SR 101)
 
 5. Abschnitt:
 Beiträge an strassenverkehrsbedingte Landschaftsschutzmassnahmen
-Art. 2842
+Art. 2844
 
 Grundsatz
 
@@ -755,11 +769,11 @@ gesetzgebung über den Natur- und Heimatschutz und die Förderung der Denkmalpfl
 2 Der Bundesrat teilt nach Anhören der Kantone die Mittel für die Beiträge nach der
 
 sachlichen und zeitlichen Dringlichkeit zu.
-Art. 3043
+Art. 3045
 
 Verhältnis zu anderen Anteilen und Beiträgen
 
-Beim Bau und Ausbau der Nationalstrassen und bei der Fertigstellung des beschlossenen Nationalstrassennetzes44 sind die erforderlichen Landschaftsschutzmassnahmen nach Artikel 28 Bestandteil des Projektes. Bei den Hauptstrassen sind die
+Beim Bau und Ausbau der Nationalstrassen und bei der Fertigstellung des beschlossenen Nationalstrassennetzes46 sind die erforderlichen Landschaftsschutzmassnahmen nach Artikel 28 Bestandteil des Projektes. Bei den Hauptstrassen sind die
 Kosten dieser Massnahmen mit den Globalbeiträgen abgegolten.
 
 6. Abschnitt:
@@ -774,25 +788,25 @@ und Steinschlagverbauungen, Galerien, Wildbachverbauungen und Gewässerkorrektio
 sowie von Eisenbahnanlagen, die während eines Teiles des Jahres anstelle der Strasse den motorisierten Verkehr aufnehmen, gegen Naturgewalten erforderlich sind.
 2 Er leistet Beiträge an Tunnels und Galerien nur, soweit sie dem Schutz von Natio-
 
-nal- und Hauptstrassen dienen.45
-
-42
-43
+nal- und Hauptstrassen dienen.47
 
 44
-
 45
+
+46
+
+47
 
 12
 
 Fassung gemäss Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
-2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 1647 4625; BBl 2003 5615).
+2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 4625; BBl 2003 5615).
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090)
 und Art. 197 Ziff. 3 der BV (SR 101)
 Eingefügt durch Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
-2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 1647 4625; BBl 2003 5615).
+2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 4625; BBl 2003 5615).
 
 Verwendung der zweckgebundenen Mineralölsteuer
 
@@ -801,7 +815,7 @@ Verwendung der zweckgebundenen Mineralölsteuer
 3 An Schutzmassnahmen, welche die übrigen Strassen selber betreffen (Galerien,
 
 Tunnels, Strassenverschiebungen, Entwässerungen usw.), werden keine Beiträge
-geleistet.46
+geleistet.48
 Art. 32
 
 Höhe der Beiträge
@@ -813,85 +827,80 @@ der Bundesgesetzgebung über die Wasserbaupolizei.
 2 Der Bundesrat teilt nach Anhören der Kantone die Mittel für die Beiträge nach der
 
 sachlichen und zeitlichen Dringlichkeit zu.
-Art. 3347
+Art. 3349
 
 Verhältnis zu anderen Anteilen und Beiträgen
 
-Beim Bau und Ausbau der Nationalstrassen und bei der Fertigstellung des beschlossenen Nationalstrassennetzes48 sind die erforderlichen Schutzbauten gegen Naturgewalten nach Artikel 31 Bestandteil des Projektes. Bei den Hauptstrassen sind die
+Beim Bau und Ausbau der Nationalstrassen und bei der Fertigstellung des beschlossenen Nationalstrassennetzes50 sind die erforderlichen Schutzbauten gegen Naturgewalten nach Artikel 31 Bestandteil des Projektes. Bei den Hauptstrassen sind die
 Kosten dieser Schutzbauten mit den Globalbeiträgen abgegolten.
 
 6. Kapitel: Nicht werkgebundene Beiträge
 Art. 34
 
-Allgemeine Beiträge49
+Allgemeine Beiträge51
 
 1 Die allgemeinen Beiträge an die Kosten der dem Motorfahrzeugverkehr geöffneten
 
-Strassen bemessen sich nach:50
-a.51 der Länge der dem Motorfahrzeugverkehr geöffneten Strassen ohne Nationalstrassen;
-
-46
-47
+Strassen bemessen sich nach:52
+a.53 der Länge der dem Motorfahrzeugverkehr geöffneten Strassen ohne Nationalstrassen;
+b.
 
 48
-
 49
 
 50
 
 51
 
+52
+
+53
+
+den Strassenlasten der Kantone;
+
 Eingefügt durch Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
-2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 1647 4625; BBl 2003 5615).
+2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 4625; BBl 2003 5615).
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten,
-massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) und Art. 197 Ziff. 3 der BV (SR 101; AS 2007 5770)
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090)
+und Art. 197 Ziff. 3 der BV (SR 101; AS 2007 5770)
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 13
 
 725.116.2
-b.
 
 Öffentliche Werke
 
-den Strassenlasten der Kantone;
-
-c. und d. …52
+c. und d. …54
 2 In Härtefällen können finanz- oder bevölkerungsschwachen Kantonen, die durch
 
 die Erstellung, die Erneuerung, den baulichen und den betrieblichen Unterhalt von
-Strassen sowie die polizeiliche Verkehrsüberwachung und Verkehrsregelung besonders belastet werden, zusätzliche Beiträge gewährt werden.53
+Strassen sowie die polizeiliche Verkehrsüberwachung und Verkehrsregelung besonders belastet werden, zusätzliche Beiträge gewährt werden.55
 3 Der Bundesrat hört die Kantone vor dem Erlass der Ausführungsbestimmungen
 
-an.54
-4 Die Kantone verwenden die Beiträge für Strassenaufgaben.55
+an.56
+4 Die Kantone verwenden die Beiträge für Strassenaufgaben.57
 
 Art. 35
 
-Beiträge an Kantone ohne Nationalstrassen56
+Beiträge an Kantone ohne Nationalstrassen58
 
-1 …57
+1 …59
 2 Die Kantone, durch deren Gebiet keine Nationalstrassen führen, erhalten jährliche
 
-Ausgleichsbeiträge. Diese bemessen sich nach der Länge der dem Motorfahrzeugverkehr geöffneten Strassen und den Strassenlasten dieser Kantone.58
+Ausgleichsbeiträge. Diese bemessen sich nach der Länge der dem Motorfahrzeugverkehr geöffneten Strassen und den Strassenlasten dieser Kantone.60
 3 Der Bundesrat ordnet die Einzelheiten nach Anhören dieser Kantone.
-4 Die Kantone verwenden die Beiträge für Strassenaufgaben.59
+4 Die Kantone verwenden die Beiträge für Strassenaufgaben.61
 
-52
-
-53
 54
 
 55
-
 56
 
 57
@@ -900,24 +909,28 @@ Ausgleichsbeiträge. Diese bemessen sich nach der Länge der dem Motorfahrzeugve
 
 59
 
+60
+
+61
+
 14
 
 Aufgehoben durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
-seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. I 6 des BG vom 18. März 1994 über die Sanierungsmassnahmen
 1993, in Kraft seit 1. Jan. 1995 (AS 1994 1634; BBl 1993 IV 293).
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Eingefügt durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Aufgehoben durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
-seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Eingefügt durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 Verwendung der zweckgebundenen Mineralölsteuer
 
@@ -942,7 +955,174 @@ Forschung im Strassenwesen
 Der Bund fördert Forschungsarbeiten und Untersuchungen über den Bau und Unterhalt von Strassen, über die Auswirkungen des Strassenverkehrs sowie über andere
 Aufgaben im Zusammenhang mit dem Strassenverkehr.
 
-8. Kapitel: Schlussbestimmungen
+3. Titel:62 Luftverkehr
+1. Kapitel: Allgemeine Bestimmungen
+Art. 37a
+
+Verteilung der Mittel
+
+1 Der Bund verwendet die für den Luftverkehr bestimmte Mineralölsteuer, nach
+
+Abzug seiner Aufwendungen für seine Mitarbeit beim Vollzug dieses Gesetzes,
+gemäss Artikel 86 Absatz 3bis der Bundesverfassung und dabei nach folgendem
+Schlüssel:
+a.
+
+zu einem Viertel für Beiträge an Umweltschutzmassnahmen, die der Luftverkehr nötig macht;
+
+b.
+
+zu einem Viertel für Beiträge an Sicherheitsmassnahmen zur Abwehr widerrechtlicher Handlungen gegen den Luftverkehr, namentlich von Terroranschlägen und Entführungen, soweit diese Massnahmen nicht staatlichen
+Behörden obliegen;
+
+c.
+
+zur Hälfte für Beiträge an Massnahmen zur Förderung eines hohen technischen Sicherheitsniveaus im Luftverkehr.
+
+2 Der Bundesrat legt fest:
+
+62
+
+a.
+
+den Zeitraum, über den die Beiträge für die verschiedenen Aufgabengebiete
+im Durchschnitt jeweils dem Verteilschlüssel entsprechen müssen;
+
+b.
+
+die Voraussetzungen, unter denen von diesem Verteilschlüssel vorübergehend abgewichen werden kann.
+
+Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3467; BBl 2010 6523).
+
+15
+
+725.116.2
+
+Öffentliche Werke
+
+3 Das Bundesamt für Zivilluftfahrt (BAZL) verteilt die Beiträge innerhalb der Auf-
+
+gabengebiete. Es legt vorgängig Schwerpunkte fest und hört dazu die interessierten
+Kreise an.
+Art. 37b
+
+Gewährung der Beiträge
+
+1 Auf die Gewährung von Beiträgen besteht kein Rechtsanspruch.
+2 Die Beiträge werden im Rahmen der verfügbaren Mittel gewährt.
+3 Der Bundesrat legt die Kriterien für die Gewährung von Beiträgen fest und regelt
+
+das Verfahren.
+Art. 37c
+
+Höhe der Beiträge
+
+1 Der Bundesrat legt für jeden Massnahmenbereich nach den Artikeln 37d, 37e und
+
+37f Buchstaben b–d fest, welchen Anteil der anrechenbaren Kosten einer unterstützten Massnahme der Bund höchstens übernimmt. Dieser Anteil beträgt höchstens
+80 Prozent.
+2 Der Bundesrat regelt die Bemessung der Beiträge, insbesondere legt er fest, welche
+
+Kosten anrechenbar sind und nach welchen Kriterien das BAZL den Beitrag im
+Einzelfall bestimmt.
+
+2. Kapitel: Beiträge
+Art. 37d
+
+Umweltschutz
+
+Der Bund kann Beiträge an die folgenden Massnahmen zur Begrenzung der Auswirkungen des Luftverkehrs auf die Umwelt gewähren, sofern deren Finanzierung nicht
+aus anderen Quellen sichergestellt ist:
+
+16
+
+a.
+
+Massnahmen zum Schutz der Bevölkerung vor Lärmeinwirkungen, welche
+durch den Luftverkehr verursacht werden;
+
+b.
+
+Massnahmen zum Schutz der Bevölkerung vor Auswirkungen der Schadstoffemissionen der Luftfahrtinfrastruktur und der Luftfahrzeuge;
+
+c.
+
+Massnahmen an Luftfahrzeugen zum Schutz der Bevölkerung vor Lärm- und
+Schadstoffimmissionen;
+
+d.
+
+Forschungsarbeiten im Bereich der Auswirkungen des Luftverkehrs auf die
+Umwelt;
+
+e.
+
+Beobachtung und Ermittlung der Auswirkungen des Luftverkehrs auf die
+Umwelt;
+
+f.
+
+Entwicklung umweltschonender Flugverfahren sowie Aus- und Weiterbildung zu deren Anwendung;
+
+g.
+
+Massnahmen für den ökologischen Ausgleich auf Flugplätzen.
+
+Verwendung der zweckgebundenen Mineralölsteuer
+
+Art. 37e
+
+725.116.2
+
+Abwehr widerrechtlicher Handlungen
+
+Der Bund kann Beiträge an die folgenden Massnahmen zur Abwehr widerrechtlicher
+Handlungen gegen den Luftverkehr gewähren:
+a.
+
+Kontrolle und Überwachung der Fluggäste, des Handgepäcks, des aufgegebenen Gepäcks und der Luftfahrzeuge;
+
+b.
+
+Massnahmen zum Schutz von Infrastrukturanlagen oder Luftfahrzeugen gegen physische oder elektronische Einwirkungen;
+
+c.
+
+Ausbildung von Sicherheitspersonal auf Flugplätzen;
+
+d.
+
+Forschung, Entwicklung und Qualitätssicherung.
+
+Art. 37f
+
+Technische Sicherheit
+
+Der Bund kann zur Förderung eines hohen technischen Sicherheitsniveaus im Luftverkehr Beiträge gewähren an:
+a.
+
+die Finanzierung der An- und Abflugsicherungsdienste auf schweizerischen
+Flugplätzen mit Flugsicherung;
+
+b.
+
+Unfallverhütungsprogramme für den Luftverkehr sowie Forschungs- und
+Entwicklungsvorhaben;
+
+c.
+
+bauliche Massnahmen;
+
+d.
+
+die Entwicklung technischer Systeme;
+
+e.
+
+die Aus- und Weiterbildung.
+
+4. Titel: Schlussbestimmungen63
 Art. 38
 
 Vollzug
@@ -953,52 +1133,43 @@ Art. 39
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-
-60
-61
-62
-
 1.
 
-der Bundesbeschluss vom 23. Dezember 195960 über die Verwendung des
+63
+64
+
+der Bundesbeschluss vom 23. Dezember 195964 über die Verwendung des
 für den Strassenbau bestimmten Anteils am Treibstoffzollertrag;
 
-2.
-
-der Bundesbeschluss vom 17. März 197261, über die Finanzierung der Nationalstrassen;
-
-3.
-
-der Bundesbeschluss vom 21. Februar 196462 über Beiträge an die Aufhebung oder Sicherung von Niveauübergängen.
-
+Ursprünglich 8. Kap.
 [AS 1960 368, 1962 5 Art. 4, 1972 596, 1977 2249 Ziff. I 822, 1984 1122 Art. 66 Ziff. 2]
-[AS 1972 651, 1975 1709, 1977 2249 Ziff. I 821]
-[AS 1964 1272, 1977 2249 Ziff. I 823]
 
-15
+17
 
 725.116.2
-Art. 40
 
 Öffentliche Werke
 
+2.
+
+der Bundesbeschluss vom 17. März 197265, über die Finanzierung der Nationalstrassen;
+
+3.
+
+der Bundesbeschluss vom 21. Februar 196466 über Beiträge an die Aufhebung oder Sicherung von Niveauübergängen.
+
+Art. 40
+
 Änderung bisherigen Rechts
 
-Das Bundesgesetz vom 8. März 196063 über die Nationalstrassen wird wie folgt
-geändert:
-Art. 57
-...
-Art. 58 Abs. 2
-Aufgehoben
-Art. 59
-Aufgehoben
+…67
 Art. 41
 
 Übergangsbestimmungen
 
 1 Dieses Gesetz ist rückwirkend anzuwenden auf den Zeitpunkt des Inkrafttretens
 
-der Artikel 36bis Absatz 4 und 36ter der Bundesverfassung64 für folgende Beiträge an
+der Artikel 36bis Absatz 4 und 36ter der Bundesverfassung68 für folgende Beiträge an
 die Kantone:
 a.
 
@@ -1018,36 +1189,46 @@ BV).
 2 Auf die Verzinsung der seit dem Inkrafttreten der Artikel 36bis und 36ter der Bundesverfassung den Kantonen zur Wahrung des Besitzstandes vorgeschossenen
 Beträge wird verzichtet; die Vorschüsse werden mit der Rückstellung verrechnet.
 
-Art. 41a65
+Art. 41a69
 
 Übergangsbestimmung zur Änderung vom 19. März 1999
 
 Das neue Recht gilt für alle Beitragsverpflichtungen (Grund-, Teil- und Folgezusicherungen), die nach seinem Inkrafttreten eingegangen werden.
-
-63
-64
-65
-
-16
-
-SR 725.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-[AS 1983 444, 1994 267, 1996 1491]. Den genannten Bestimmungen entsprechen heute
-die Art. 83, 86, 131 Abs. 1 Bst. e und Abs. 2 der BV vom 18. April 1999 (SR 101).
-Eingefügt durch Ziff. I 7 des BG vom 19. März 1999 über das Stabilisierungsprogramm
-1998, in Kraft seit 1. Sept. 1999 (AS 1999 2374 2385; BBl 1999 4).
-
-Verwendung der zweckgebundenen Mineralölsteuer
-
-Art. 41b66
-
-725.116.2
+Art. 41b70
 
 Übergangsbestimmungen zur Änderung vom 6. Oktober 2006
 
 1 Überlagert die Realisierung von Ausbau- und Unterhaltsvorhaben an National-
 
-strassen den Zeitpunkt des Inkrafttretens der Änderung vom 6. Oktober 200667, so
+strassen den Zeitpunkt des Inkrafttretens der Änderung vom 6. Oktober 200671, so
 gilt für die bis dahin aufgelaufenen Aufwendungen das bisherige Recht.
+
+65
+66
+67
+68
+69
+70
+
+71
+
+18
+
+[AS 1972 651, 1975 1709, 1977 2249 Ziff. I 821]
+[AS 1964 1272, 1977 2249 Ziff. I 823]
+Die Änderung kann unter AS 1985 834 konsultiert werden.
+[AS 1983 444, 1994 267, 1996 1491]. Den genannten Bestimmungen entsprechen heute
+die Art. 83, 86, 131 Abs. 1 Bst. e und Abs. 2 der BV vom 18. April 1999 (SR 101).
+Eingefügt durch Ziff. I 7 des BG vom 19. März 1999 über das Stabilisierungsprogramm
+1998, in Kraft seit 1. Sept. 1999 (AS 1999 2374 2385; BBl 1999 4).
+Eingefügt durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+AS 2007 5794
+
+Verwendung der zweckgebundenen Mineralölsteuer
+
+725.116.2
+
 2 Die Kosten des Ausbaus von Infrastrukturen, die dem Management und der Kon-
 
 trolle des alpenquerenden Güterschwerverkehrs dienen, können rückwirkend vollumfänglich durch den Bund übernommen werden.
@@ -1071,18 +1252,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Es tritt rückwirkend auf den 1. Januar 1985 in Kraft.
 
-66
-
-67
-
-Eingefügt durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-AS 2007 5794
-
-17
+19
 
 725.116.2
 
-18
+20
 
 Öffentliche Werke
