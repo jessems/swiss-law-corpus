@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordinanza 1 del 10 maggio 2000 concernente la legge sul lavoro (OLL 1)"
 short: "OLL 1"
 lang: "it"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20100801-it-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20110801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la legge sul lavoro
 822.111
 
 (OLL 1)
-del 10 maggio 2000 (Stato 1° agosto 2010)
+del 10 maggio 2000 (Stato 1° agosto 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 40 della legge del 13 marzo 19641 sul lavoro (legge, LL);
@@ -1940,10 +1940,6 @@ federale può prescrivere moduli uniformi per domande, permessi e
 approvazioni.
 Art. 7622
 
-Competenze regionali degli Ispettorati federali del lavoro
-
-Il Dipartimento federale dell’economia definisce le competenze regionali degli
-Ispettorati federali del lavoro conformemente all’articolo 42 capoverso 4 della legge.
 Art. 77
 
 Decisioni dell’Ufficio federale e misure sostitutive
@@ -1972,8 +1968,7 @@ datore di lavoro e pronuncia le sanzioni penali appropriate.
 28
 
 RS 172.010
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
+Abrogato dal n. I dell'O del 6 lug. 2011, con effetto dal 1° ago. 2011 (RU 2011 3381).
 Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
@@ -2090,24 +2085,24 @@ nenti la durata del lavoro da essa rilasciati e lo informa delle decisioni e dei
 Sezione 3: Commissione federale del lavoro
 Art. 81
 (art. 43 LL)
-1 La Commissione federale del lavoro è composta di 24 membri. Vi sono rappre-
+1 La Commissione federale del lavoro è composta di 19 membri. Vi sono rappresen-
 
-sentati:
+tati:
 a.
 
-i Cantoni con tre membri;
+i Cantoni con due membri;
 
 b.
 
-gli ambienti scientifici con tre membri;
+gli ambienti scientifici con due membri;
 
 c.
 
-le associazioni padronali e dei lavoratori, entrambe con otto membri;
+le associazioni padronali e dei lavoratori, entrambe con sette membri;
 
 d.
 
-le organizzazioni femminili con due membri.
+le organizzazioni femminili con un membro.25
 
 2 La presidenza è assunta dal direttore della Direzione del lavoro dell'Ufficio fede-
 
@@ -2115,21 +2110,24 @@ rale o dal suo supplente.
 3 I membri sono eletti per la corrispondente durata del periodo amministrativo appli-
 
 cabile alle autorità federali.
-4 Per l’esame di determinati problemi, la Commissione può costituire sottocommis-
-
-sioni e ricorrere a periti.
 
 24
+25
 
 30
 
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1347).
+Nuovo testo giusta il n. I dell'O del 6 lug. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3381).
 
 Ordinanza 1 concernente la legge sul lavoro
 
 822.111
 
+4 Per l’esame di determinati problemi, la Commissione può costituire sottocommis-
+
+sioni e ricorrere a periti.
 5 Il regolamento interno è emanato dal Dipartimento federale dell’economia, d’inte-
 
 sa con la Commissione.
@@ -2173,7 +2171,12 @@ viene presupposto se la comunicazione dei dati è molto urgente per il destinata
 avviene nell’interesse della persona in questione e una sua presa di posizione non
 giungerebbe entro il termine utile.
 
+31
+
+822.111
 Art. 84
+
+Tutela dei lavoratori
 
 Comunicazione in caso di dati personali non degni
 di particolare protezione
@@ -2182,19 +2185,12 @@ di particolare protezione
 1 La comunicazione generale di dati personali non degni di particolare protezione è
 
 rivolta alle autorità di esecuzione e di vigilanza della legge e della legge sull’assicurazione contro gli infortuni.
-
-31
-
-822.111
-
-Tutela dei lavoratori
-
 2 Nel singolo caso e su richiesta motivata è possibile comunicare anche a terzi dati
 personali non degni di particolare protezione, qualora si possa far valere un interesse
 pubblico o un interesse privato superiore.
 
 Sezione 2: Sistemi di informazione e di documentazione
-Art. 8525
+Art. 8526
 
 Sistema di informazione e di documentazione della Confederazione
 (art. 44b LL e. 96 LAINF)
@@ -2250,15 +2246,22 @@ la data di registrazione nel sistema e la data di cancellazione.
 
 3 Il sistema può inoltre contenere:
 
-25
+a.
+
+26
 
 32
-
-a.
 
 i piani, le descrizioni dei piani, le approvazioni dei piani e i permessi
 d’esercizio nell’ambito della procedura di cui all’articolo 7 capoverso 4 della
 legge;
+
+Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° giu. 2009
+(RU 2009 2399).
+
+Ordinanza 1 concernente la legge sul lavoro
+
+822.111
 
 b.
 
@@ -2273,14 +2276,7 @@ d.
 le decisioni, le valutazioni dei rischi, le perizie, le denunce e le sentenze
 penali.
 
-Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° giu. 2009
-(RU 2009 2399).
-
-Ordinanza 1 concernente la legge sul lavoro
-
-Art. 8626
-
-822.111
+Art. 8627
 
 Sistemi di informazione e di documentazione dei Cantoni
 (art. 44b LL)
@@ -2304,7 +2300,7 @@ c.
 i piani, le descrizioni dei piani, le approvazioni dei piani e i permessi
 d’esercizio.
 
-Art. 8727
+Art. 8728
 
 Scambio di dati e sicurezza dei dati
 (art. 44 cpv. 2, 44a e 44b LL)
@@ -2334,17 +2330,9 @@ Cantone la gestione spetta all’autorità cantonale competente.
 2 I dati concernenti persone devono essere distrutti cinque anni dopo la scadenza
 
 della loro validità, sempreché non debbano essere consegnati all’Archivio federale.
-Tale scadenza non vale per i dati resi anonimi, elaborati per scopi di pianificazione,
-ricerca o statistica.
-Art. 89
 
-Protezione dei dati
-(art. 16 cpv. 2 LPD, art. 44-46 LL)
-
-I diritti delle persone interessate, in particolare il diritto di informazione, di rettifica
-e di cancellazione, sono retti dalle disposizioni della legge federale del 19 giugno
-26
 27
+28
 
 Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° giu. 2009
 (RU 2009 2399).
@@ -2357,6 +2345,15 @@ Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° giu. 2009
 
 Tutela dei lavoratori
 
+Tale scadenza non vale per i dati resi anonimi, elaborati per scopi di pianificazione,
+ricerca o statistica.
+Art. 89
+
+Protezione dei dati
+(art. 16 cpv. 2 LPD, art. 44-46 LL)
+
+I diritti delle persone interessate, in particolare il diritto di informazione, di rettifica
+e di cancellazione, sono retti dalle disposizioni della legge federale del 19 giugno
 1992 sulla protezione dei dati, sempreché la legge non preveda disposizioni deroganti.
 Art. 90
 
@@ -2368,7 +2365,7 @@ informazione è disciplinata dalla legge del 19 giugno 1992 sulla protezione dei
 Capitolo 9: Disposizioni finali
 Sezione 1: Diritto previgente: abrogazione
 Art. 91
-L’ordinanza 1 del 14 gennaio 196628 concernente la legge sul lavoro è abrogata.
+L’ordinanza 1 del 14 gennaio 196629 concernente la legge sul lavoro è abrogata.
 
 Sezione 2: Disposizioni transitorie
 Art. 92
@@ -2379,18 +2376,12 @@ del diritto anteriore
 I permessi concernenti la durata del lavoro rilasciati in virtù del diritto anteriore
 rimangono in vigore fino alla loro scadenza, tuttavia la più tardi fino al 31 marzo
 2003.
-Art. 9329
+Art. 9330
 
 Sezione 3: Entrata in vigore
 Art. 94
 1 La presente ordinanza, fatto salvo il capoverso 2, entra in vigore il 1° agosto 2000.
-2 Le disposizioni del capitolo ottavo sulla protezione dei dati e la gestione dei dati
 
-(art. 83–91) entrano in vigore contemporaneamente alla legge federale del 24 marzo
-2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di
-dati personali30.
-
-28
 29
 30
 
@@ -2400,11 +2391,26 @@ dati personali30.
 1979 643, 1989 2483, 2000 187 art. 22 cpv. 1 n. 8]
 Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-RU 2000 1891 1914. Questa L è entrata in vigore il 1° set. 2000.
+
+Ordinanza 1 concernente la legge sul lavoro
 
 822.111
 
-Ordinanza 1 concernente la legge sul lavoro
+2 Le disposizioni del capitolo ottavo sulla protezione dei dati e la gestione dei dati
+
+(art. 83–91) entrano in vigore contemporaneamente alla legge federale del 24 marzo
+2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di
+dati personali31.
+
+31
+
+RU 2000 1891 1914. Questa L è entrata in vigore il 1° set. 2000.
+
+35
+
+822.111
+
+Tutela dei lavoratori
 
 Allegato
 (art. 28 cpv. 4)
@@ -2432,6 +2438,9 @@ stampaggio a iniezione, soffiatura, estrusione, inclusi i processi di affinament
 direttamente connessi:
 lavoro notturno per tutti i processi di fabbricazione diretti.
 9. Processi lavorativi chimici, chimico-fisici e biologici:
+
+36
+
 –
 
 lavoro notturno e domenicale per processi che motivi tecnici impediscono di
@@ -2441,11 +2450,9 @@ interrompere;
 
 lavoro notturno e domenicale per l’esecuzione di esperimenti tecnici o scientifici di lunga durata;
 
-35
+Ordinanza 1 concernente la legge sul lavoro
 
 822.111
-
-Tutela dei lavoratori
 
 –
 
@@ -2506,21 +2513,15 @@ lavoro notturno e domenicale per lavori di avanzamento e di sicurezza.
 lavoro domenicale parziale per la verifica dei movimenti d’orologeria meccanici e
 automatici, per la successiva regolazione e per l’esame dei cronometri.
 
-36
-
-Ordinanza 1 concernente la legge sul lavoro
+37
 
 822.111
+
+Tutela dei lavoratori
 
 16. Industria elettronica:
 lavoro notturno e domenicale per la produzione di circuiti integrati (microelettronica).
 17. Vetreria:
 lavoro notturno e domenicale per la trasformazione del materiale grezzo in vetro.
 
-37
-
-822.111
-
 38
-
-Tutela dei lavoratori
