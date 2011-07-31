@@ -1,228 +1,272 @@
 ---
 jurisdiction: "ZG"
 number: "414.13"
-title: "Promotionsordnung für die Kantonsschule Zug"
+title: "Promotionsordnung für das Gymnasium der Kantonsschule Zug"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/114082/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/114101/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21027"
 format: "pdf"
 ---
 
+Kanton Zug
+
 414.13
 
-Promotionsordnung
-für die Kantonsschule Zug
-vom 1. Februar 19991)
-Die Schulkommission der Kantonsschule Zug,
-gestützt auf § 2 Abs. 3 des Gesetzes über die kantonalen Schulen vom
-27. September 19902),
+Promotionsordnung für das Gymnasium der
+Kantonsschule Zug
+Vom 11. März 2011 (Stand 1. August 2011)
+
+Die Schulkommission der Kantonsschule Zug und des Kantonalen Gymnasiums Menzingen,
+gestützt auf § 4 Bst. c des Gesetzes über die kantonalen Schulen vom
+27. September 19901),
 beschliesst:
-§1
+§ 1
+Organe
+1
+Die Promotionskonferenz wird von der zuständigen Rektorin oder dem zuständigen Rektor, von der Klassenlehrperson und den Fachlehrpersonen gebildet.
+2
+Stimmrecht in der Promotionskonferenz haben die zuständige Rektorin
+oder der zuständige Rektor, die Klassenlehrperson und jene Lehrpersonen,
+welche die betroffene Schülerin oder den betroffenen Schüler in den obligatorischen Fächern unterrichten. Für Entscheide gilt das einfache Mehr der
+Stimmenden. Bei Stimmengleichheit liegt der Stichentscheid bei der Klassenlehrperson.
+3
+Die Schulleitung regelt die Organisation der Promotionskonferenzen.
+4
+Die Klassenkonferenz wird von allen Lehrpersonen gebildet, welche die
+Schülerinnen und Schüler in den obligatorischen Fächern unterrichten. Sie
+behandelt pädagogische und organisatorische Fragen der betreffenden Klasse.
+5
+Stimmrecht in der Klassenkonferenz haben die Klassenlehrperson und jene
+Lehrpersonen, welche die betroffene Schülerin oder den betroffenen Schüler
+in den obligatorischen Fächern unterrichten. Für Entscheide gilt das einfache Mehr der Stimmenden. Bei Stimmengleichheit liegt der Stichentscheid
+bei der Klassenlehrperson. Die Klassenkonferenz kann Anträge an die zuständige Rektorin oder den zuständigen Rektor stellen.
+1)
+
+BGS 414.11
+
+GS 31, 147
+
+1
+
+414.13
+6
+
+Die Schulleitung oder die Klassenlehrpersonen regeln die Organisation der
+Klassenkonferenzen.
+§ 2
+Promotionsfächer
+1
+Die folgenden Promotionsfächer basieren auf den von der Schulkommission verabschiedeten Wochenstundentafeln für das Gymnasium der KSZ
+(inkl. Übergangskurs).
+a) 1. Klasse: Deutsch, Französisch, Englisch, Geschichte, Geografie, Religionskunde, Mathematik, Biologie, Bildnerisches Gestalten, Musik,
+Geometrisches Praktikum oder Latein
+b) 2. Klasse: Deutsch, Französisch, Englisch, Geschichte, Geografie, Religionskunde, Mathematik, Biologie, Bildnerisches Gestalten, Musik,
+Linguistisches Portal oder Latein, Naturwissenschaftliches Propädeutikum
+c) 3. Klasse: Deutsch, zweite Sprache (Französisch oder Italienisch),
+dritte Sprache (Englisch oder Französisch oder Latein oder
+Italienisch), Geschichte, Geografie, Mathematik, Physik, Chemie,
+Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach1)
+d) 3. Klasse Übergangskurs: Deutsch, zweite Sprache (Französisch oder
+Italienisch), dritte Sprache (Englisch oder Französisch oder Latein
+oder Italienisch), Geschichte, Geografie, Mathematik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach2).
+e) 4. Klasse: Deutsch, zweite Sprache (Französisch oder Italienisch),
+dritte Sprache (Englisch oder Französisch oder Latein oder
+Italienisch), Geschichte, Geografie, Wirtschaft und Recht, Mathematik3), Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik,
+Schwerpunktfach, Medien.
+f)
+5. Klasse: Deutsch, zweite Sprache (Französisch oder Italienisch),
+dritte Sprache (Englisch oder Französisch oder Latein oder
+Italienisch), Geschichte, Geografie, Wirtschaft und Recht, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik,
+Schwerpunktfach.
+
+1)
+
+2)
+
+3)
+
+2
+
+In der 3. Klasse fliessen die Leistungen im obligatorischen Fach Informatik entweder in die
+Note im Schwerpunktfach oder in die Mathematiknote ein. Die Einzelheiten werden von
+der Schulleitung jeweils vor Beginn des Schuljahres geregelt.
+Im Übergangskurs fliessen die Leistungen im obligatorischen Fach Informatik entweder in
+die Note im Schwerpunktfach oder in die Mathematiknote ein. Die Einzelheiten werden von
+der Schulleitung jeweils vor Beginn des Schuljahres geregelt.
+In der 4. Klasse fliessen die Leistungsbewertungen im obligatorischen Fach Informatik in
+die Note des Faches Mathematik ein.
+
+414.13
+g)
+
+6. Klasse: Deutsch, zweite Sprache (Französisch oder Italienisch),
+dritte Sprache (Englisch oder Französisch oder Latein oder
+Italienisch), Geschichte, Mathematik, Physik, Schwerpunktfach, Ergänzungsfach, Kunst und Kultur.
+
+§ 3
+Promotion
+1
+Die Promotionskonferenz entscheidet jeweils am Ende des Semesters über
+die definitive oder provisorische Promotion, über die Rückversetzung und
+über die Wegweisung von der Schule aufgrund der Bestimmungen dieses
+Reglements.
+2
+In ausserordentlichen Fällen kann die Promotionskonferenz Entscheide
+fällen, die von den Bestimmungen der Paragraphen 4 bis 7 abweichen.
+§ 4
+Provisorische Promotion
+1
+Schülerinnen und Schüler der 1.–3. Klassen des Gymnasiums (inkl. Übergangskurs) werden nur provisorisch promoviert,
+a) wenn der Durchschnitt aus den Promotionsfächern unter 4,00 liegt;
+b) wenn bei einem Durchschnitt unter 4,40 die Noten in mehr als zwei
+Promotionsfächern unter 4,00 liegen;
+c) wenn bei einem Durchschnitt von mindestens 4,40 die Noten in mehr
+als drei Promotionsfächern unter 4,00 liegen;
+d) wenn die Summe der Noten zweier Promotionsfächer 5,00 oder weniger beträgt.
+2
+Schülerinnen und Schüler der 4.–6. Klassen des Gymnasiums werden nur
+provisorisch promoviert,
+a) wenn in den Promotionsfächern die doppelte Summe aller Notenabweichungen von 4 nach unten grösser ist als die Summe aller Notenabweichungen von 4 nach oben;
+b) wenn mehr als drei Noten unter 4,00 erteilt wurden.
+§ 5
+Rückversetzung
+1
+Schülerinnen und Schüler werden zurückversetzt, sobald die Bedingungen
+für eine provisorische Promotion innerhalb dreier aufeinanderfolgender Semester zum zweiten Mal erfüllt sind. Das Zeugnis des ersten Semesters des
+Übergangskurses wird für die Promotion nicht gerechnet. Die Aufnahme in
+die nächsttiefere Klasse erfolgt provisorisch.
+
+3
+
+414.13
+2
+
+Bei einer freiwilligen Repetition erfolgt die Aufnahme in die nächsttiefere
+Klasse definitiv und die Zählung der provisorischen Promotion beginnt neu.
+Dies gilt nur, wenn der Antrag auf freiwillige Repetition im Anschluss an
+eine gültige Promotion vor Unterrichtsaufnahme im neuen Semester gestellt
+wird. Bei Antrag auf freiwillige Repetition während des Semesters entscheidet die zuständige Rektorin bzw. der zuständige Rektor über die Art der
+Aufnahme in die neue Klasse.
+3
+Im Semester, in welchem die Maturitätsprüfung abgelegt wird, darf eine
+Schülerin bzw. ein Schüler nicht zurückversetzt werden.
+4
+Bei Rückversetzung oder freiwilliger Repetition im Gymnasium besteht
+kein Anspruch auf die Neuführung eines bisher besuchten Faches.
+§ 6
+Wegweisung von der Schule
+1
+Schülerinnen und Schüler müssen die Schule verlassen, wenn die Bedingungen für eine Rückversetzung ein zweites Mal erfüllt sind. Dies gilt auch
+bei freiwilliger Repetition.
+2
+Zudem müssen Schülerinnen und Schüler die Schule verlassen,
+a) wenn sie am Ende des 2. Semesters des Übergangskurses nur provisorisch promoviert werden könnten;
+b) wenn sie am Ende der 1. Klasse des Gymnasiums zurückversetzt werden müssten;
+c) wenn sie nach einem Wechsel während der 1. Sekundarklasse gemäss
+§ 13 der Verordnung betreffend das Übertrittsverfahren 1) am Ende der
+1. Klasse des Gymnasiums nur provisorisch promoviert werden könnten;
+d) wenn sie bei einer Rückversetzung oder bei freiwilliger Repetition mit
+provisorischer Aufnahme im ersten oder zweiten Semester nach dem
+Eintritt in die neue Klasse nur provisorisch promoviert werden könnten.
+3
+Wenn eine Schülerin bzw. ein Schüler die Schule verlassen müsste oder
+sich definitiv entscheidet, die Schule zu verlassen, kann die Rektorin bzw.
+der Rektor ein Hospitium von höchstens einem Semester Dauer gewähren.
+Der Hospitant bzw. die Hospitantin muss von mindestens einem Promotionsfach dispensiert werden.
+4
+Bei Nichtbestehen der Maturitätsprüfung kann die sechste Klasse einmal
+wiederholt werden, auch wenn früher bereits einmal eine Rückversetzung
+erfolgt ist.
+1)
+
+4
+
+BGS 412.114
+
+414.13
+§ 7
 Zeugnis
 1
 Schülerinnen und Schülern wird Ende des Semesters ein Zeugnis ausgestellt.
 2
 Das Zeugnis enthält Angaben über die Leistungen in den einzelnen Fächern, den Promotionsentscheid, unentschuldigte Absenzen sowie Beschlüsse und allfällige Bemerkungen der Promotionskonferenz; es kann ferner den
-Besuch des Unterrichts in weiteren Fächern bestätigen.3)
+Besuch des Unterrichts in weiteren Fächern bestätigen.
 3
 In der Rubrik Bemerkungen werden längere Absenzen begründet sowie
-Ein- und Austritte während des Semesters eingetragen. Bemerkungen allgemeiner Art wie Charaktereigenschaften, Arbeitshaltung usw. sind im Zeugnis
-zu unterlassen oder, wenn nötig, in einem Begleitschreiben zu erwähnen.
+Ein- und Austritte während des Semesters eingetragen. Bemerkungen allgemeiner Art wie Charaktereigenschaften, Arbeitshaltung usw. sind im Zeugnis zu unterlassen oder, wenn nötig, in einem Begleitschreiben zu erwähnen.
 4
-Für die Leistungen werden folgende ganze und dazwischenliegende halbe Noten erteilt:
-6 = sehr gut
-3 = ungenügend
-5 = gut
-2 = schwach
-4 = genügend
+Für die Leistungen werden folgende ganze und dazwischen liegende halbe
+Noten erteilt:
+a) 6 = sehr gut
+b) 5 = gut
+c) 4 = genügend
+d) 3 = ungenügend
+e) 2 = schwach
+f)
 1 = sehr schwach
-
-GS 26, 359
-BGS 414.11
-3)
-Fassung gemäss Änderung vom 10. Juli 2010 (GS 30, 511); in Kraft am 1. Aug. 2010.
-1)
-2)
-
-1
-2. A. – 1. 1. 2011 – 12
-
-414.13
-§2
+§ 8
 Zwischenberichte
 1
-In der Mitte des Semesters beurteilt die Klassenlehrperson in Zusammenarbeit mit den Fachlehrpersonen den Stand der Leistungen ihrer
-Klasse.
-In einem Zwischenbericht orientiert sie die provisorisch promovierten
-oder gefährdeten Schülerinnen und Schüler, bei unmündigen auch deren
-Eltern.
+In der Mitte des Semesters beurteilt die Klassenlehrperson in Zusammenarbeit mit den Fachlehrpersonen den Stand der Leistungen ihrer Schülerinnen und Schüler. In einem Zwischenbericht orientiert die Klassenlehrperson
+die provisorisch promovierten oder gefährdeten Schülerinnen und Schüler;
+sind diese unmündig, werden auch deren Eltern informiert.
 2
 Die Termine für den Zwischenbericht werden zu Beginn des Schuljahres
 von der Schulleitung festgelegt.
-§3
-Promotionsfächer
-Promotionsfächer sind:
-a) Gymnasium (inkl. Übergangskurs):
-1. Klasse
-Deutsch, Französisch, Geschichte, Geografie, Religion oder Weltreligionen, Mathematik, Biologie, Bildnerisches Gestalten, Musik, Profilfach.
-2. Klasse
-Deutsch, Französisch, Englisch, Geschichte, Geografie, Religion oder
-Weltreligionen, Mathematik, Biologie, Bildnerisches Gestalten, Musik,
-Profilfach.
-3. Klasse
-Deutsch, Französisch, Englisch (bzw. Latein oder Italienisch)1), Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach2).
-3. Klasse Übergangskurs
-Deutsch, Französisch, Englisch (bzw. Latein oder Italienisch)1), Geschichte, Geografie, Mathematik, Chemie, Biologie, Bildnerisches Gestalten
-oder Musik, Schwerpunktfach2).
-4. Klasse
-Deutsch, Französisch, Englisch (bzw. Latein oder Italienisch)1), Geschichte, Geografie, Wirtschaft und Recht, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach2), Medien3).
-
-Latein oder Italienisch sind nur möglich, wenn das Schwerpunktfach Englisch belegt wird.
-In der 3. und 4. Klasse fliessen die Leistungen im obligatorischen Fach Informatik entweder in die Mathematiknote oder in die Note im Schwerpunktfach Wirtschaft und Recht ein. Die Einzelheiten werden von der
-Schulleitung jeweils vor Beginn des Schuljahres geregelt.
-3)
-Fassung gemäss Änderung vom 15. Juli 2009 (GS 30, 613); in Kraft am 1. Aug. 1009.
-1)
-2)
-
-2
-
-414.13
-5. Klasse
-Deutsch, Französisch, Englisch (bzw. Latein oder Italienisch)1), Geschichte, Geografie, Wirtschaft und Recht, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach.
-6. Klasse
-Deutsch, Französisch, Englisch (bzw. Latein oder Italienisch)1), Geschichte, Mathematik, Physik, Schwerpunktfach, Ergänzungsfach, Kunst und
-Kultur2).
-b) …3)
-§4
-Provisorische Promotion
-1
-Schülerinnen und Schüler der 1.–3. Klassen des Gymnasiums (inkl.
-Übergangskurs) werden nur provisorisch promoviert,4)
-a) wenn der Durchschnitt aus den Promotionsfächern unter 4,00 liegt;
-b) wenn bei einem Durchschnitt unter 4,40 die Noten in mehr als zwei Promotionsfächern unter 4,00 liegen;
-c) wenn bei einem Durchschnitt von mindestens 4,40 die Noten in mehr als
-drei Promotionsfächern unter 4,00 liegen;
-d) wenn die Summe der Noten zweier Promotionsfächer 5,00 oder weniger
-beträgt.
-2
-Schülerinnen und Schüler der 4.–6. Klassen des Gymnasiums werden
-nur provisorisch promoviert,
-a) wenn in den Promotionsfächern die doppelte Summe aller Notenabweichungen von 4 nach unten grösser ist als die Summe aller Notenabweichungen von 4 nach oben;
-b) wenn mehr als drei Noten unter 4,00 erteilt wurden.
-§5
-Rückversetzung
-1
-Schülerinnen und Schüler werden zurückversetzt, sobald die Bedingungen für eine provisorische Promotion innerhalb dreier aufeinanderfolgender
-Semester zweimal erfüllt sind. Das Zeugnis des ersten Semesters des Übergangskurses wird für die Promotion nicht gerechnet. Die Aufnahme in die
-nächsttiefere Klasse erfolgt provisorisch.
-Latein oder Italienisch sind nur möglich, wenn das Schwerpunktfach Englisch belegt wird.
-Fassung gemäss Änderung vom 15. Juli 2009 (GS 30, 613); in Kraft am 1. Aug. 1009.
-3)
-Aufgehoben durch § 16 Promotionsordnung für die Wirtschaftsmittelschule vom 14. Dez. 2006 (GS 29, 97);
-in Kraft am 1. Aug. 2007.
-4)
-Fassung gemäss § 16 Promotionsordnung für die Wirtschaftsmittelschule vom 14. Dez. 2006 (GS 29, 97);
-in Kraft am 1. Aug. 2007.
-1)
-2)
-
-3
-2. A. – 1. 1. 2011 – 12
-
-414.13
-2
-Bei einer freiwilligen Repetition erfolgt die Aufnahme in die nächsttiefere Klasse definitiv und die Zählung der provisorischen Promotion beginnt
-neu. Dies gilt nur, wenn der Antrag auf freiwillige Repetition im Anschluss an
-eine gültige Promotion vor Unterrichtsaufnahme im neuen Semester gestellt
-wird. Bei Antrag auf freiwillige Repetition während des Semesters entscheidet die zuständige Rektorin bzw. der zuständige Rektor über die Art der Aufnahme in die neue Klasse.
-3
-Im Semester, in welchem die Maturitätsprüfung abgelegt wird, darf eine
-Schülerin bzw. ein Schüler nicht zurückversetzt werden.1)
-4
-Bei Rückversetzung oder freiwilliger Repetition im Gymnasium besteht
-kein Anspruch auf die Neuführung eines bisher besuchten Faches.
-
-§6
-Wegweisung von der Schule
-1
-Schülerinnen und Schüler müssen die Schule verlassen, wenn die Bedingungen für eine Rückversetzung ein zweites Mal erfüllt sind. Dies gilt
-auch bei freiwilliger Repetition.
-2
-Zudem müssen Schülerinnen und Schüler die Schule verlassen,2)
-a) wenn sie am Ende des 2. Semesters des Übergangskurses nur provisorisch
-promoviert werden könnten;
-b) wenn sie am Ende der 1. Klasse des Gymnasiums zurückversetzt werden
-müssten;
-c) wenn sie nach einem Wechsel während der 1. Sekundarklasse gemäss § 13
-der Verordnung betreffend das Übertrittsverfahren3) am Ende der 1. Klasse des Gymnasiums nur provisorisch promoviert werden könnten;
-d) …1)
-e) wenn sie bei einer Rückversetzung oder bei freiwilliger Repetition mit
-provisorischer Aufnahme im ersten oder zweiten Semester nach dem Eintritt in die neue Klasse nur provisorisch promoviert werden könnten.
-3
-Wenn eine Schülerin bzw. ein Schüler die Schule verlassen müsste oder
-sich definitiv entscheidet, die Schule zu verlassen, kann die Rektorin bzw. der
-Rektor ein Hospitium von höchstens einem Semester Dauer gewähren. Der
-Hospitant bzw. die Hospitantin muss von mindestens einem Promotionsfach
-dispensiert werden.
-4
-Bei Nichtbestehen der Maturitätsprüfung kann die oberste Klasse einmal
-wiederholt werden, auch wenn früher bereits einmal eine Rückversetzung erfolgt ist.1)
-Fassung gemäss § 16 Promotionsordnung für die Wirtschaftsmittelschule vom 14. Dez. 2006 (GS 29, 97);
-in Kraft am 1. Aug. 2007.
-2)
-Fassung gemäss Änderung vom 21. Jan. 2005 (GS 28, 387); sofort in Kraft.
-3)
-BGS 412.114
-1)
-
-4
-
-414.13
-§7
-Promotionskonferenz
-1
-Die Promotionskonferenz entscheidet über die definitive oder provisorische Promotion, über die Rückversetzung und über die Wegweisung von der
-Schule aufgrund der Bestimmungen dieses Reglementes.
-2
-In ausserordentlichen Fällen kann die Promotionskonferenz Entscheide
-fällen, die von den Bestimmungen der Paragraphen 4–6 abweichen. In diesen
-Fällen ist für die betreffenden Schülerinnen und Schüler die Promotionskonferenz wenn möglich gesondert und vor der Notenkonferenz durchzuführen.
-Der Beschluss ist in der Notenkonferenz der Abteilung bekanntzugeben.
-3
-Stimmrecht in der Promotionskonferenz haben die Rektorin bzw. der
-Rektor, die Klassenlehrerin bzw. der Klassenlehrer und jene Lehrpersonen,
-die die betroffene Schülerin oder den betroffenen Schüler in obligatorischen
-Fächern unterrichten. Für Entscheide gilt das einfache Mehr der Anwesenden.
-Bei Stimmengleichheit liegt der Stichentscheid bei der Klassenlehrerin bzw.
-beim Klassenlehrer.
-4
-In der Regel werden die Promotionskonferenzen der Klassen zur Notenkonferenz der betreffenden Abteilung zusammengefasst.
-5
-Promotions- und Notenkonferenz werden von der Rektorin bzw. vom
-Rektor geleitet.
-§ 81)
-§9
+§ 9
 Inkrafttreten
 1
-Diese Verordnung gilt erstmals für die Schülerinnen und Schüler der
-1.–5. Klassen des Gymnasiums (inkl. Übergangskurs) und für die Handelsmittelschule im Schuljahr 1999/2000. Für jene Schülerinnen und Schüler des
-Gymnasiums, die sich im Schuljahr 1999/2000 in den 6.–7. Klassen befinden,
-gilt weiterhin die Promotionsordnung vom 17. Juni 1986 (inkl. alle Änderungen).
+Diese Verordnung tritt am 1. August 2011 in Kraft.
 2
-Wechselt eine Schülerin bzw. ein Schüler aufgrund einer Repetition oder
-eines Austauschjahres von der siebenjährigen in die sechsjährige Ausbildung,
-so gelten grundsätzlich die geänderten Bestimmungen. Ergeben sich daraus
-im Einzelfall Unklarheiten, so sind diese vom zuständigen Rektorat in Zusammenarbeit mit der Direktion für Bildung und Kultur zu lösen.
-3
-Die Promotionsordnung für die Kantonsschule vom 17. März 19972) ist
-auf den 1. August 1999 aufgehoben.
+Die Promotionsordnung der Kantonsschule Zug vom 1. Februar 1999 1) und
+die Promotionsordnung für das Gymnasium der Kantonsschule Zug vom
+10. Juni 20092) werden am 1. August 2011 aufgehoben.
+
 1)
 2)
 
-Aufgehoben durch Änderung vom 22. Dez. 2008 (GS 29, 1063); in Kraft am 1. Jan. 2009.
-GS 25, 647
+GS 26, 359
+GS 30, 235
 
 5
-2. A. – 1. 1. 2011 – 12
+
+414.13
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.03.2011
+
+6
+
+Inkrafttreten
+01.08.2011
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 31, 147
+
+414.13
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+Beschluss
+11.03.2011
+
+Inkrafttreten
+01.08.2011
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 31, 147
+
+7
