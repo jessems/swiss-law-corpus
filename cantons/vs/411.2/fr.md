@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.2"
 title: "Gesetz über die Orientierungsschule"
 lang: "fr"
-version: "1987-07-24"
-source: "https://www.lexfind.ch/tolv/94739/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/94740/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18773"
 format: "pdf"
 ---
@@ -13,305 +13,943 @@ format: "pdf"
 -1-
 
 Loi
-concernant le cycle d'orientation
-du 13 mai 1987
-
+sur le Cycle d'Orientation
+du 10 septembre 2009
 Le Grand Conseil du canton du Valais
-vu les articles 8, 49, 56 et 129 bis de la loi du 16 mai 1986 introduisant les
-dispositions d'organisation du cycle d'orientation dans la loi du 4 juillet 1962
-sur l'instruction publique;
+vu les articles 13, 31 alinéa 1 chiffre 1 et 42 alinéa 1 de la Constitution
+cantonale;
+vu la loi sur l’instruction publique du 4 juillet 1962;
 sur la proposition du Conseil d'Etat,
 ordonne:
 
 Chapitre 1: Généralités
-Article premier Champ d'application
-Les dispositions de la présente loi s'appliquent aux conditions d'admission, à
-l'organisation et aux effectifs du cycle d'orientation ainsi qu'aux conditions
-d'accès à l'enseignement secondaire du deuxième degré.
+Art. 1
+Champ d'application
+1
+La présente loi organise l’enseignement du degré secondaire I dispensé dans
+les écoles du cycle d’orientation (ci-après CO).
+2
+Elle fixe la structure, les conditions d’admission et de promotion, les
+missions d’orientation du CO ainsi que l’accès à l’enseignement du degré
+secondaire II.
+3
+Elle prévoit les mesures adaptées à l’enseignement spécialisé au CO en
+complément de celles arrêtées dans la loi sur l’enseignement spécialisé.
 Art. 2
-Définition
-Le cycle d'orientation fait suite à la sixième année primaire. Il comprend les
-trois dernières années de la scolarité obligatoire à l'exclusion de la première
-année des écoles préparant aux différents types de maturité ainsi qu'à l'école
-normale.
-Les élèves de première année de ces écoles sont soumis aux dispositions relatives à l'enseignement secondaire du deuxième degré et à celles régissant
-l'école normale.
+Egalité
+Dans la présente loi, toute désignation de personne, de statut ou de fonction
+vise indifféremment l’homme ou la femme.
 Art. 3
-Création d'écoles du cycle d'orientation
-L'enseignement secondaire du premier degré est dispensé dans des écoles du
-cycle d'orientation communales et intercommunales.
-La création et l'agrandissement d'écoles du cycle d'orientation communales et
-intercommunales doivent répondre aux critères d'économie et de rationalité
-définis dans le règlement du Conseil d'Etat.
-
-Chapitre 2: Admission
+Définition
+1
+Le CO fait suite à la sixième année de l’école primaire. Il comprend les trois
+dernières années de la scolarité obligatoire.
+2
+L’élève en âge de scolarité obligatoire qui fréquente la première année du
+lycée-collège est soumis aux dispositions relatives à l'enseignement du degré
+secondaire II général.
+3
+L’élève qui fréquente le CO, même s’il n’est plus en âge de scolarité
+obligatoire, est soumis aux dispositions relatives à l’enseignement du degré
+secondaire I.
 Art. 4
-Conditions d'admission
-La répartition des élèves dans les sections ou niveaux de la première année du
-cycle d'orientation se fonde sur une appréciation globale faite par le titulaire
-de sixième primaire.
+Missions et buts
+1
+Le CO, en poursuivant la formation de base confiée à l’école primaire, a pour
+mission fondamentale de renforcer les connaissances et compétences
+nécessaires à une progressive orientation du jeune vers les choix qu’il est
+appelé à effectuer.
+2
+Le CO a notamment pour buts de:
 
 411.2
--2Cette appréciation comprend les éléments suivants:
-a) les résultats scolaires de la sixième primaire;
-b) l'appréciation générale du maître qui porte notamment sur les aptitudes, la
-progression de l'élève durant l'année scolaire, ses motivations et tient
-compte de l'avis des parents ou du représentant légal. Elle doit servir à
-pondérer les résultats scolaires.
+-2a) consolider et compléter les savoirs acquis par l’élève à travers un
+enseignement exigeant et de qualité;
+b) l’orienter progressivement vers la voie qui correspond le mieux à ses
+aptitudes et à ses goûts;
+c) former chez lui la capacité de discernement utile à sa perception de la
+société et du monde du travail et permettre le développement des
+compétences de collaboration et de communication;
+d) développer chez lui, de manière équilibrée, structurée et par souci d’unité
+fondamentale de l’homme, à la fois l’intelligence, le sens des
+responsabilités, la volonté, la créativité, la mémoire, l’affectivité, la
+spiritualité et les dispositions physiques.
+3
+Intégré au tissu social communal ou régional, le CO est également un lieu de
+rayonnement culturel.
 Art. 5
-Résultats scolaires
-Au terme de la sixième année primaire, l'élève qui remplit les conditions suivantes peut être admis au cycle d'orientation:
-a) en section générale si:
-– sa moyenne des notes du premier groupe est de 4,0;
-– sa moyenne générale est de 4,0;
-b) en section secondaire si:
-– sa moyenne des notes du premier groupe est de 5,0;
-– sa moyenne générale est de 5,0;
-c) en niveau II si:
-– sa moyenne des notes du premier groupe est de 4,0;
-– sa moyenne générale est de 4,0;
-d) en niveau I si:
-– sa moyenne des notes du premier groupe est de 4,0;
-– sa moyenne générale est de 4,0;
-– sa moyenne dans la branche concernée est de 5,0.
-Pour la deuxième langue, l'appréciation du maître de sixième primaire remplace la note.
+Plans d’études et moyens d’enseignement
+1
+Les plans d’études sont conçus en fonction des objectifs généraux du CO. Ils
+définissent et harmonisent les objectifs à atteindre sur le plan cantonal et
+intercantonal.
+2
+Ils sont établis de manière à ce que des transferts soient possibles pendant et
+jusqu’au terme de la scolarité obligatoire. Dans ce sens, ils veillent à garantir
+la continuité et la coordination de l’enseignement au cours des années de CO
+et à favoriser le passage du primaire au CO et du CO à l’enseignement du
+degré secondaire II général ou professionnel.
+3
+Les moyens d’enseignement sont adaptés aux objectifs et aux plans d’études
+et peuvent être imposés par le Département de l’éducation, de la culture et du
+sport (ci-après le Département).
 Art. 6
-Entretiens d'appréciation
-Des entretiens individuels, entre le maître et l'élève, entre le maître et les parents ou le représentant légal, sont aménagés au moins deux fois durant l'année. L'appui d'un personnel spécialisé peut être demandé.
+Région scolaire
+1
+Les écoles du CO dispensent leur enseignement aux élèves provenant d’un
+bassin délimité.
+2
+Selon l’importance du bassin, ces écoles peuvent être communales ou
+intercommunales associant également, le cas échéant, le degré primaire. Dans
+ce sens, plusieurs communes peuvent créer des écoles intercommunales. La
+collaboration intercommunale est régie par la loi sur les communes, sous
+réserve des dispositions particulières de la présente loi.
 Art. 7
-Passage de 6e année primaire en première année du CO
-Pour favoriser un passage harmonieux des élèves, des réunions regroupant les
-enseignants de sixième primaire et les titulaires de première année du cycle
-d'orientation sont organisées.
-Ces enseignants sont tenus de remplir les tâches spéciales contenues dans un
-cahier des charges établi par le Département.
+Création – Extension
+La
+création
+et
+l’extension/agrandissement
+d’écoles
+du
+CO
+communales/intercommunales doivent répondre aux critères de pédagogie et
+de rationalité, à la loi sur les subventions ainsi qu’aux normes et directives en
+matière de constructions scolaires.
 Art. 8
-Rapport d'évaluation
-Le maître de sixième année primaire établit un rapport d'évaluation de fin
-d'année fondé sur les divers éléments d'appréciation.
-Ce rapport est discuté et remis aux parents. Il sert uniquement à l'admission au
-cycle d'orientation.
+Structure supra-régionale
+1
+Le Conseil d’Etat peut créer, dans certains cas, une structure supra-régionale
+répondant à des missions particulières. Une ordonnance, qui comprend au
+moins les classes de préapprentissage, les structures sport-arts-formation,
+arrête les conditions pédagogiques et matérielles d’une telle structure.
+
+411.2
+2
+
+-3Les communes sont appelées à y participer financièrement.
+
 Art. 9
-Responsabilité des parents
-Sur la base de l'appréciation globale, les parents décident sous leur
-responsabilité de l'affectation de leur enfant, si ses résultats scolaires ne
-satisfont pas aux conditions fixées pour l'accès à la section secondaire ou au
-cours de niveau I, mais qu'ils se situent dans les limites fixées par le
-règlement.
+Information - Collaboration
+1
+L’autorité scolaire a la responsabilité d’informer régulièrement les parents
+d’élèves ou le représentant légal (ci-après les parents) notamment sur les
+questions de structure du CO, les conditions d’admission et de progression à
+l’intérieur de la structure ainsi que sur l’ensemble des questions liées à
+l’orientation scolaire et professionnelle.
+2
+La collaboration entre parents, enfants, enseignants et autorités scolaires est
+nécessaire pour toute question en rapport avec l’enseignement, le
+développement et le comportement de l’élève.
+3
+L’école collabore avec les associations de parents reconnues par les autorités
+scolaires.
 
-411.2
--3Art. 10
-Admission dans l'enseignement spécialisé
-Les élèves n'ayant plus que deux années de scolarité obligatoire à accomplir et
-qui ne sont pas promus au cycle d'orientation sont admis dans l'enseignement
-spécialisé.
+Chapitre 2: Organes du CO
+Art. 10
+Responsabilité générale et délégation de compétences
+1
+Le Département assure la responsabilité pédagogique scolaire par délégation
+de compétences aux inspecteurs, aux collaborateurs des services cantonaux
+concernés, puis aux conseils de direction d’école et aux enseignants.
+2
+La mise en place et la gestion des infrastructures telles que bâtiments,
+équipement et la conduite du personnel administratif du CO sont de la
+compétence de l’autorité communale ou intercommunale, et ce selon les
+directives spéciales en la matière.
+3
+Le CO comprend:
+a) Organes responsables administratifs:
+- le conseil municipal ou le conseil d'administration;
+- la commission scolaire communale ou intercommunale. Cet organe peut
+déléguer certaines de ses compétences au directeur;
+b) Organe de direction:
+- le conseil de direction.
 Art. 11
-Cas particuliers
-Le Département de l'instruction publique (ci-après le Département), sur préavis de la commission scolaire et de l'inspecteur scolaire décide des cas particuliers d'admission au cycle d'orientation notamment des cas d'élèves provenant d'écoles privées ou de l'extérieur du canton. Ces élèves peuvent être astreints à un examen d'admission portant sur le programme de sixième primaire.
-Selon la même procédure, le Département décide également des mesures appropriées pour les cas d'élèves devant suivre l'enseignement dans une langue
-autre que leur langue maternelle.
+Le conseil municipal ou le conseil d'administration
+1
+Au niveau communal, au respect des responsabilités et compétences citées à
+l’article 10, l'autorité politique de décision est le Conseil municipal, au niveau
+intercommunal, le Conseil d'administration, dans les limites fixées par les
+statuts ou la convention. Demeurent réservées les compétences
+constitutionnelles ou légales respectivement de l'assemblée primaire ou du
+Conseil général.
+2
+Le Conseil municipal ou le Conseil d'administration peut déléguer une partie
+de ses compétences à une Commission scolaire communale ou
+intercommunale.
+3
+Le Conseil d'administration d'un CO intercommunal assume les
+responsabilités et les tâches qui lui sont confiées en lieu et place des
+communes associées ou partenaires.
 
-Chapitre 3: Organisation et effectifs
-Art. 12
-Organisation générale
-Le cycle d'orientation est organisé en une section générale, une section secondaire et un enseignement spécialisé.
-La section générale offre en trois ans la possibilité aux élèves de s'orienter
-progressivement vers les apprentissages ou vers les études.
-La section secondaire permet l'admission en deux ans aux écoles préparant
-aux maturités.
-La troisième année regroupe tous les élèves dans une classe d'orientation avec
-cours à niveaux et cours à option.
-L'enseignement spécialisé intégré aux structures du cycle d'orientation est
-réglé par les dispositions légales en la matière.
-Les autorités communales ou intercommunales sont compétentes pour décider
-d'organiser la première et la deuxième années du cycle d'orientation en classes
-intégrées et la troisième année en deux sections.
+411.2
+-4Art. 12
+La Commission scolaire communale ou intercommunale
+Un règlement spécial définit ses différentes missions relatives aux
+responsabilités et compétences citées à l’article 10.
 Art. 13
-Classes intégrées
-Pour des raisons pédagogiques ou/et d'effectifs notamment, la première et la
-deuxième années du cycle d'orientation peuvent regrouper tous les élèves en
-classes intégrées comprenant:
-a) un enseignement commun;
-b) un enseignement séparé donné sous la forme de cours à niveaux pour les
-langes et la mathématique. L'élève peut suivre le niveau I ou le niveau II
-dans chacune des trois disciplines.
-Les exigences d'accès au niveau I correspondent à celles requises pour l'entrée
-en section secondaire et celles de niveau II aux exigences de la section générale.
+Le Conseil de direction
+1
+Le Conseil de direction se compose:
+a) du directeur;
+b) du ou des adjoints.
+2
+Sur la base des critères arrêtés par le Département, les ressources nécessaires
+sont octroyées pour la constitution d’un Conseil de direction et la réalisation
+des tâches définies dans un cahier des charges cantonal.
+3
+Selon un cadre défini par le Département, la gestion des ressources (pour
+cent d’activité) doit assurer une judicieuse répartition des tâches entre les
+membres du Conseil de direction.
 Art. 14
-Troisième année organisée en classes d'orientation
-La troisième année regroupe tous les élèves dans une classe d'orientation
-comprenant:
-
-411.2
--4a) un enseignement commun;
-b) un enseignement séparé donné sous la forme:
-– de cours à niveaux pour les langues et la mathématique.
-L'élève peut suivre le niveau I ou le niveau II dans chacune des trois
-disciplines;
-– de cours à option organisés dans la perspective de favoriser les choix
-scolaires et professionnels des élèves.
+Le directeur
+1
+Son statut est régi par la législation spéciale en la matière.
+2
+Le directeur exerce en principe une activité directoriale à plein temps.
+Celle-ci peut couvrir, cas échéant, l’ensemble de la scolarité obligatoire. Le
+directeur est entouré du ou des adjoints auxquels il délègue des tâches
+spécifiques.
 Art. 15
-Troisième année organisée
-Pour des raisons pédagogiques ou/et d'effectifs, la troisième année peut être
-organisée en sections générale et secondaire.
+Le ou les adjoints du directeur
+1
+Le statut du ou des adjoints du directeur est régi par la législation spéciale en
+la matière.
+2
+Le ou les adjoints bénéficient d’un taux d’activité défini lors de l’organisation
+mise en place au sein du Conseil de direction.
 Art. 16
-Effectifs
-Les effectifs des classes doivent permettre d'atteindre les objectifs du cycle
-d'orientation, notamment l'application de la pédagogie différenciée et le maintien des petits cycles d'orientation.
-En principe, l'effectif moyen des classes d'un cycle d'orientation est de seize à
-vingt -quatre élèves et le dédoublement d'une classe est autorisé à partir de
-vingt -huit élèves.
-Les dispositions du décret sur l'enseignement spécialisé sont réservées.
+Les enseignants et les élèves
+Le CO comprend également:
+1. Les enseignants:
+a) Ils sont membres de:
+- la conférence générale des enseignants;
+- les conseils de classe;
+- les groupes de disciplines.
+b) Ils peuvent être appelés à exercer des fonctions de:
+- titulaire de classe;
+- médiateur scolaire;
+- responsable d’activités spécifiques.
+c) Le statut des enseignants est régi par la législation spéciale.
+2. Les élèves: La législation spéciale régit les droits et devoirs des élèves. Un
+Conseil des élèves peut être constitué.
+
+Chapitre 3: Transition Primaire – CO
 Art. 17
-Organisation interne des classes
-L'organisation interne des classes du cycle d'orientation fait l'objet de dispositions édictées dans le règlement du Conseil d'Etat et dans les directives du
-Département.
+Mesures particulières
+Pour assurer un passage harmonieux entre la 6e primaire et le CO, des
+mesures particulières sont prévues, notamment les conditions et missions
+
+411.2
+-5spécifiques définies par le Département pour les maîtres concernés.
 Art. 18
-Modalités
-Les décisions des autorités compétentes concernant l'organisation générale du
-cycle d'orientation sont prises et soumises pour approbation au Département
-jusqu'au 15 avril.
-Les parents et les enseignants concernés sont consultés.
-L'organisation retenue sera maintenue pour quatre ans au minimum.
-
-Chapitre 4:
-
-Accès à l'enseignement secondaire du deuxième
-degré et à la formation professionnelle
-
-Art. 19 Admission aux écoles préparant aux maturités: voie rapide
-Au terme de la deuxième année du cycle d'orientation, l’élève peut accéder
-aux écoles préparant aux maturités ou se présenter à l'examen d'entrée à
-l'école normale aux conditions suivantes:
-a) élèves de la section secondaire:
-– moyenne générale: 4,0;
-– moyenne du premier groupe: 4,0 sans aucune note insuffisante;
-b) élèves des classes intégrées ayant suivi durant la deuxième année du cycle
-d’orientation deux niveaux I et un niveau II:
-– une note de 4,0 dans chacun des niveaux I;
-– une note de 5,0 dans le niveau II;
-– moyenne générale de 4,0.
-
-411.2
--5Les élèves qui ne satisfont pas à ces exigences dans une branche du premier
-groupe, respectivement dans un seul niveau peuvent se présenter à un examen
-dans cette discipline. Cet examen est organisé dans les écoles du cycle d'orientation par le Département.
+Entretiens d’appréciation
+En vue de l’admission au CO, des entretiens individuels entre le maître de 6e
+primaire, l’élève et les parents sont organisés. L’appui d’un intervenant
+spécialisé peut être demandé.
+Art. 19
+Rapport d’évaluation
+Le maître de 6e primaire établit un rapport d'évaluation de fin d'année scolaire
+fondé sur divers éléments d'appréciation. Il indique également les niveaux qui
+seront suivis par l’élève en première année du CO (1CO). Ce document
+officiel est présenté aux parents qui le signent. Il est transmis à la direction du
+CO.
 Art. 20
+Inscriptions en 1CO
+Les communes, par l'entremise des commissions scolaires ou des directions
+d'écoles primaires, ont l'obligation d'annoncer aux centres du CO les effectifs
+probables puis définitifs de première année avec indication des niveaux selon
+un calendrier établi par le Département.
 
-Admission aux écoles préparant aux maturités:
-voies médiane et lente
-Au terme de la troisième ou de la quatrième année du cycle d'orientation, les
-élèves peuvent accéder aux écoles préparant aux maturités ou se présenter à
-l'examen d'entrée à l'école normale aux conditions suivantes:
-a) élèves des classes d'orientation avec cours à niveaux et cours à option
-ayant suivi deux niveaux I et un niveau II;
-– une note de 4,0 dans chacun des niveaux I;
-– une note de 5,0 dans le niveau II;
-– une moyenne générale de 4,0;
-b) élèves de la section secondaire avec cours à option:
-– une note de 4,0 de moyenne générale;
-– une note de 4,0 de moyenne du premier groupe, sans note insuffisante.
-Les élèves qui ne satisfont pas à ces exigences dans une branche du premier
-groupe, respectivement dans un seul niveau peuvent se présenter à un examen
-dans cette discipline. Cet examen est organisé dans les écoles du cycle d'orientation par le Département.
+Chapitre 4: Organisation générale du CO
+Section 1:
+
+Admission
+
 Art. 21
-Examen d'admission
-Au terme de la troisième ou de la quatrième année du cycle d'orientation, les
-élèves peuvent se présenter à un examen d'entrée aux écoles préparant aux
-maturités ou à l'examen d'entrée à l'école normale aux conditions suivantes:
-a) élèves des classes d'orientation avec cours à niveaux et cours à option
-ayant suivi un niveau I et deux niveaux II:
-– une note de 4,0 dans le niveau I;
-– une note de 5,0 dans les deux niveaux II;
-– une moyenne générale de 4,0;
-b) élèves de la section générale avec cours à option:
-– une note de 5,0 de moyenne générale;
-– une note de 5,0 de moyenne du premier groupe, sans note insuffisante.
-Art. 22 Admission aux écoles supérieures de commerce et aux écoles
-de culture générale: voies médiane et lente
-Au terme de la troisième ou de la quatrième année du cycle d'orientation,
-l'élève peut accéder aux écoles supérieures de commerce ou de culture générale aux conditions suivantes:
-a) élèves de la section secondaire:
-– moyenne du premier groupe: 4,0;
-– moyenne générale: 4,0:
-b) élèves de la section générale:
-– moyenne du premier groupe: 5,0;
-– moyenne générale: 5,0.
-Les élèves qui ne remplissent pas les conditions précitées mais dont les
-moyennes se situent entre 4,0 et 5,0 peuvent se présenter à un examen organisé dans les écoles du cycle d'orientation par le Département.
+Elèves admis
+1
+Au terme de la 6e année de l’école primaire, est admis au CO:
+a) l’élève promu, soit celui dont la moyenne des notes du premier groupe et la
+moyenne générale sont égales ou supérieures à 4.0;
+b) l’élève non promu mais auquel il ne reste que deux années de scolarité
+obligatoire;
+c) l’élève au bénéfice d’un programme adapté dans une ou plusieurs
+disciplines de 6e primaire.
+2
+L’inspecteur scolaire, sur préavis de la direction, les parents entendus, statue
+sur les cas particuliers. Cas échéant, une décision du Département est requise.
+Art. 22
+Exception à l’admission – Responsabilité des parents
+En se fondant sur l’évaluation de fin de la 6e primaire, les parents peuvent
+décider sous leur responsabilité de faire redoubler la 6e primaire à leur enfant
+promu, si sa moyenne annuelle dans les branches du 1er groupe et/ou sa
+moyenne générale se situent entre 4,0 et 4,2, pour autant qu'il lui reste trois
+ans de scolarité obligatoire à accomplir.
 
-411.2
--6c) élèves promus des classes d'orientation:
-– avoir suivi durant la troisième année du cycle d'orientation, le niveau I
-dans deux disciplines avec une moyenne de 4,0 dans chacun des niveaux
-et le niveau II dans une discipline avec une moyenne de 4,5, ou
-– avoir suivi, durant la troisième année du cycle d'orientation, le niveau I
-dans une discipline et le niveau II dans deux disciplines avec une
-moyenne de 4,0 dans le niveau I et de 5,0 dans chaque niveau II, ou
-– avoir obtenu durant la troisième année du cycle d'orientation une
-moyenne générale de 5,0 et une moyenne de 5,0 dans chaque niveau II.
-Les élèves qui ne remplissent pas les conditions précitées mais dont les
-moyennes sont d'au moins 4,0 dans chaque niveau II peuvent se présenter à un
-examen organisé dans les écoles du cycle d'orientation par le Département.
+Section 2:
+
+Structure générale
+
 Art. 23
-Enseignement d'appui, cours de rattrapage
-Un enseignement d'appui est organisé au moins en première année des écoles
-secondaires du deuxième degré.
-Art. 24
-Accès aux écoles préprofessionnelles
-L'accès aux écoles préprofessionnelles est régi par les directives du Département.
-Ces écoles sont ouvertes aux élèves ayant achevé la scolarité obligatoire.
-Art. 25
-Accès à la formation professionnelle
-L'accès à la formation professionnelle est réglé par les dispositions fédérales
-et cantonales en la matière.
-
-Chapitre 5: Dispositions transitoires et finales
-Art. 26 Organisation de l'année scolaire 1987-1988
-Les dispositions d'organisation du cycle d'orientation prévues dans le décret
-du 16 mai 1972 concernant l'introduction du cycle d'orientation restent applicables pour l'année scolaire 1987-1988.
-Art. 27
-Organisation expérimentale pour l'année scolaire 1987-1988
-Les autorités communales ou intercommunales peuvent organiser les classes
-de première, troisième et quatrième année selon les dispositions de la loi du 16
-mai 1986 introduisant les dispositions d'organisation du cycle d'orientation
-dans la loi du 4 juillet 1962 sur l'instruction publique.
-Les prescriptions du Département de l'instruction publique précisent toutes les
-modalités nécessaires, notamment:
-a) à l'organisation des années faisant l'objet d'une expérimentation;
-b) à la promotion du cycle d'orientation et à l'intérieur du cycle d'orientation,
-à la répartition des élèves dans les sections ou niveaux.
-Art. 28
-
-Organisation de la deuxième année
-pour l'année scolaire 1988-1989
-Les autorités communales et intercommunales qui, pour l'année scolaire 19871988, maintiennent l'organisation de la première année du cycle d'orientation
+Principe
+1
+Le CO est organisé sur trois ans en classes hétérogènes. Les disciplines
+expressément prévues dans la présente loi sont dispensées en cours à deux
+niveaux.
 
 411.2
--7selon les dispositions du décret du 16 mai 1972 concernant l'organisation du
-cycle d'orientation, organisent la deuxième année selon ces mêmes dispositions.
-Les autorités communales ou intercommunales ayant opté pour l'organisation
-de la première année selon les dispositions de la loi du 16 mai 1986 introduisant les dispositions d'organisation du cycle d'orientation dans la loi du
-4 juillet 1962 sur l'instruction publique organisent la deuxième année selon
-ces mêmes dispositions.
+-6Pour les disciplines en question, les élèves sont répartis année après année
+dans des niveaux différenciés afin de favoriser au mieux une orientation
+progressive en fonction de leurs goûts et aptitudes.
+3
+Les critères de répartition par niveaux sont définis ci-après par année de
+cursus.
+2
+
+Art. 24
+
+Première année du CO (1CO) – Caractéristiques – Répartition des
+élèves
+1
+La première année regroupe tous les élèves en classes hétérogènes sauf pour
+la langue d'enseignement (L1) et les mathématiques qui sont enseignées à
+deux niveaux.
+2
+Le Département accorde, sauf pour les cours à niveaux et en priorité pour la
+L2, jusqu’à huit périodes/semaine par classe de base pour le dédoublement ou
+la réorganisation de certains cours. Cela peut être mis en place pour des
+raisons pédagogiques, de ressources humaines ou matérielles. La direction en
+propose l'organisation au Département pour approbation.
+3
+La répartition dans les niveaux en 1CO se fait en fonction de la moyenne
+annuelle en fin de 6e primaire dans chacune des branches considérées:
+a) moyenne annuelle de 5,0 ou plus: possibilité de suivre l’enseignement en
+niveau I;
+b) moyenne annuelle de 4,7 ou moins: niveau II;
+c) moyenne annuelle à 4,8 ou 4,9: niveau I si au moins deux des trois critères
+ci-après sont favorables, sinon niveau II:
+- résultat de l’examen cantonal: 5,0 et plus: niveau I; 4,9 et moins: niveau
+II;
+- avis des parents;
+- avis du maître de 6e primaire fondé sur une évaluation globale.
+Art. 25
+
+Deuxième année du CO (2CO) – Caractéristiques – Répartition
+des élèves
+1
+La deuxième année regroupe tous les élèves en classes hétérogènes sauf pour
+la langue d'enseignement (L1), la première langue étrangère (L2), les
+mathématiques et les sciences naturelles qui sont enseignées à deux niveaux.
+2
+Le Département accorde, sauf pour les cours à niveaux et en priorité pour la
+L3, jusqu’à sept périodes/semaine par classe de base pour le dédoublement ou
+la réorganisation de certains cours. Cela peut être mis en place pour des
+raisons pédagogiques, de ressources humaines ou matérielles. La direction en
+propose l'organisation au Département pour approbation.
+3
+Pour les nouvelles disciplines enseignées à niveaux (L2 et sciences
+naturelles), la répartition s’effectue en fonction de la moyenne annuelle dans
+chacune des deux disciplines considérées à la fin de la 1CO, soit:
+a) 5,0 ou plus: possibilité de suivre l’enseignement en niveau I;
+b) 4,7 ou moins: niveau II;
+c) 4,8 ou 4,9: décision du directeur sur préavis du conseil de classe, les
+parents entendus.
+
+411.2
+-7Art. 26
+Troisième année du CO (3CO) - Caractéristiques
+1
+La troisième année regroupe tous les élèves en classes hétérogènes sauf pour
+la langue d'enseignement (L1), la première langue étrangère (L2), les
+mathématiques et les sciences naturelles qui sont enseignées à deux niveaux.
+2
+Le département accorde, sauf pour les cours à niveaux et en priorité pour la
+L3, jusqu’à six périodes/semaine par classe de base pour le dédoublement ou
+la réorganisation de certains cours. Cela peut être mis en place pour des
+raisons pédagogiques, de ressources humaines ou matérielles. La direction en
+propose l'organisation au Département pour approbation.
+Art. 27
+Particularités de la 3CO
+1
+La 3CO offre un choix obligatoire entre deux disciplines accentuées (L1 ou
+mathématiques) dont l’enseignement a pour objectifs, selon les besoins de
+l’élève, de renforcer ses connaissances de base ou de lui offrir des
+développements liés aux programmes d’études.
+2
+Des périodes d’enseignement sont réservées dans la grille horaire pour la
+mise en place d’un projet personnel conduit par l’élève et en principe lié à ses
+visées professionnelles.
+3
+Des blocs de cours définis au niveau cantonal offrent des orientations
+spécifiques au choix de l’élève.
+4
+Le bilan d’orientation effectué en milieu de 2CO et prévu à l’article 53 aide
+l’élève à faire son choix, en accord avec ses parents, entre les deux disciplines
+accentuées, pour son projet personnel et entre les blocs de cours proposés.
+Art. 28
+Regroupement d’élèves
+1
+Dans les cas où l’organisation de classe-s par année de programme et/ou par
+niveaux n’est plus possible en raison d’effectifs insuffisants, les élèves de
+différentes années de programme ou de différents niveaux peuvent être
+regroupés dans une seule classe. Les niveaux et les programmes des
+différentes années sont respectés.
+2
+Le Département décide de ces regroupements.
+
+Section 3:
+
+Progression au CO - Conditions de promotion
+
 Art. 29
-Admission aux écoles secondaires du deuxième degré
-L'admission aux écoles secondaires du deuxième degré pour les années scolaires 1987-1988, 1988-1989 et 1989-1990 est régie par les dispositions du Département de l'instruction publique du 29 octobre 1981 concernant l'admission
-à l'école préprofessionnelle, à l'école de culture générale, à l'école supérieure
-de commerce, ainsi qu'aux sections littéraire, scientifique, langues modernes,
-socio-économique et pédagogique.
+Promotion
+1
+La promotion à l'intérieur du CO est effectuée sur la base des prestations
+scolaires de l'élève faisant l'objet d'une évaluation périodique communiquée à
+l'élève et à ses parents.
+2
+En principe, toutes les branches du programme d'études font l'objet d'une
+appréciation semestrielle et annuelle. Il en est de même pour la détermination
+de la promotion.
+3
+Une moyenne générale des appréciations chiffrées est calculée. Elle est la
+moyenne de toutes les disciplines sauf celles enseignées à niveaux qui sont
+prises en compte séparément.
+4
+Des épreuves cantonales peuvent être organisées par le Département dans
+toutes les classes et à tous les niveaux du CO. Dans les disciplines où une
+
+411.2
+-8épreuve cantonale est organisée, le résultat est pris en compte dans une
+proportion déterminée par le Département.
+5
+À la fin de chaque année scolaire, le conseil de classe donne son préavis au
+directeur qui décide de la promotion de l’élève.
+6
+Sur proposition du directeur, le conseil de classe entendu, l'inspecteur peut,
+dans des cas particuliers (maladie, traitements spéciaux, congés particuliers,
+etc.), déroger à ce mode de calcul.
 Art. 30
-Litiges
-Les litiges ainsi que les cas particuliers pouvant résulter de l'application de la
-présente loi sont tranchés par le Département, sous réserve de recours au
-Conseil d'Etat, dans les trente jours dès la notification de la décision.
+Promotion de 1CO à 2CO et de 2CO à 3CO
+Au terme de la 1CO et de la 2CO, est promu en classe supérieure l’élève:
+a) qui a une moyenne générale égale ou supérieure à 4,0 et
+b) qui a une note égale ou supérieure à 4,0 dans chacune des disciplines
+suivies à niveaux ou qui a une note inférieure à 4,0 dans une seule
+discipline suivie en niveau II.
 Art. 31
+
+Promotion de 1CO à 2CO et de 2CO à 3CO avec transfert(s) de
+niveau(x)
+Au terme de la 1CO et de la 2CO, est promu en classe supérieure mais avec
+un transfert en niveau(x) II pour la (les) disciplines concernée(s) l’élève:
+a) qui a une moyenne générale égale ou supérieure à 4,0 et
+b) qui a une note inférieure à 4,0 dans une ou plusieurs discipline(s) suivie(s)
+en niveau I.
+Art. 32
+Non promotion
+1
+Au terme de la 1CO et de la 2CO n’est pas promu l’élève:
+a) qui a une moyenne générale inférieure à 4,0 ou
+b) qui a des notes inférieures à 4,0 dans deux disciplines ou plus suivies en
+niveau II.
+2
+L’élève non promu redouble ou, sur proposition du directeur, passe avec
+transfert en programme adapté (enseignement spécialisé). En dernière
+instance, les parents décident.
+Art. 33
+Réussite de la 3CO
+Est considéré comme ayant réussi la 3CO, l’élève qui a une moyenne générale
+égale ou supérieure à 4,0 et une note égale ou supérieure à 4,0 dans trois
+disciplines à niveaux.
+Art. 34
+Notes excluant la promotion
+N’est pas promu l’élève qui a obtenu, quelles que soient la discipline et l’année
+de programme, une note 1 (1,0 à 1,4) ou deux notes 2 (1,5 à 2,4) ou une note 2
+et deux notes 3 (2,5 à 3,4) ou plus de trois notes 3.
+Art. 35
+Transfert en cours d’année scolaire
+1
+En cours d’année scolaire, selon les aptitudes et résultats de l’élève, un
+transfert peut avoir lieu en principe à la fin du premier semestre mais entre la
+deuxième moitié du premier semestre et la fin mars au plus tard.
+2
+En cours d’année scolaire, un transfert de niveau II en niveau I n’est possible
+que si la note dans la discipline considérée est égale ou supérieure à 5,0.
+
+411.2
+-9Les demandes de transfert(s) en cours d’année sont adressées par le titulaire,
+sur éventuelle proposition des parents, au directeur qui décide.
+4
+Les parents peuvent refuser ce transfert.
+3
+
+Art. 36
+Transfert en fin d’année scolaire
+1
+Lorsque, en fin d’année scolaire, l’élève a une note de 5,0 et plus dans une
+discipline suivie en niveau II, il peut être transféré en niveau I dans la classe
+supérieure pour autant que les parents aient donné leur accord.
+2
+Les transferts de niveau I au niveau II sont réglementés aux articles 31 et 32.
+Les parents sont associés au processus de décision.
+3
+Le directeur notifie la décision aux parents.
+Art. 37
+Redoublement d’un élève promu
+1
+En principe, un élève promu ne peut pas redoubler une année.
+2
+Sur demande motivée des parents et dans des cas particuliers (maladie,
+traitements spéciaux, congés particuliers, etc.), l’inspecteur scolaire peut
+autoriser exceptionnellement le redoublement d’un élève promu, sous la
+responsabilité des parents.
+3
+L'élève ne peut répéter qu'une fois la même année de programme.
+Art. 38
+Saut de classe
+Le Département émet une directive qui règle le saut de classe au CO.
+
+Section 4:
+
+Aides aux élèves
+
+Art. 39
+Soutien pédagogique hors du temps de classe
+1
+L’élève de niveau I ou II qui rencontre des difficultés passagères dans une ou
+plusieurs branches à niveaux ou qui aurait comme objectif réalisable
+d’intégrer un niveau supérieur peut bénéficier d’un soutien pédagogique hors
+du temps de classe, dans le but de l’aider à combler son déficit scolaire.
+2
+Le Département détermine le nombre de périodes affectées à ce soutien
+pédagogique.
+3
+Le soutien pédagogique hors du temps de classe est intégré à l’horaire de
+travail d’enseignants de branches.
+4
+L’L’organisation du soutien pédagogique hors du temps de classe est placée
+sous la responsabilité du directeur qui autorise l’élève à fréquenter les cours,
+sur préavis du titulaire ou du conseil de classe et avec l’accord des parents.
+Art. 40
+Etudes dirigées
+1
+Des études dirigées sont proposées à l’élève ayant besoin d’une aide
+particulière pour effectuer les tâches à domicile, indépendamment du fait qu’il
+soit dans les niveaux I, II ou qu’il relève de mesures de l’enseignement
+spécialisé.
+2
+Le Département détermine le nombre de périodes affectées aux études
+dirigées.
+
+411.2
+- 10 L’organisation des études dirigées est placée sous la responsabilité du
+directeur qui autorise l’élève à les fréquenter, sur préavis du titulaire ou du
+conseil de classe et avec l’accord des parents.
+4
+Les études dirigées, organisées hors du temps de classe, sont intégrées à
+l’horaire de travail d’enseignants de branches.
+3
+
+Art. 41
+Soutien pédagogique pour les élèves allophones
+1
+L’élève allophone bénéficie d’un soutien pédagogique, sous forme
+permanente ou non permanente, en principe durant le temps de classe et en
+principe durant deux ans; il est scolarisé dans sa classe d’âge, dans les niveaux
+I ou II.
+2
+L’enseignement est dispensé par un enseignant de branche ayant, en principe,
+une formation complémentaire spécifique pour l’enseignement aux élèves
+allophones.
+Art. 42
+Etudes surveillées
+Le directeur peut organiser des études surveillées répondant aux besoins des
+élèves. Ces études sont subventionnées par le Département.
+Art. 43
+Placement particulier
+Pour l’élève particulièrement difficile et pour lequel toutes les mesures prises
+n’ont pas de résultats, le Département, sur proposition de l’inspecteur, peut
+exiger un placement dans une autre structure.
+
+Section 5:
+
+Enseignement spécialisé
+
+Art. 44
+Nature des mesures d’enseignement spécialisé
+1
+Les mesures d’enseignement spécialisé à l’intention des élèves ayant des
+besoins particuliers comprennent:
+a) les appuis pédagogiques intégrés;
+b) les classes d’observation;
+c) les mesures renforcées: les classes d’adaptation et les institutions scolaires
+spécialisées;
+d) les classes de préapprentissage, prévues à l’article 58.
+2
+Ces différentes mesures sont dispensées par des enseignants au bénéfice d’un
+titre reconnu pour l’enseignement spécialisé.
+3
+Les cas non prévus dans la présente loi sont traités conformément à la loi sur
+l’enseignement spécialisé.
+Art. 45
+Elèves concernés par les mesures d’enseignement spécialisé
+1
+Les élèves au bénéfice de mesures d’enseignement spécialisé sont les
+suivants:
+a) L’élève n’ayant plus que deux années de scolarité obligatoire à accomplir
+et qui n’a pas satisfait aux exigences pour l’entrée au cycle d’orientation.
+b) L’élève qui, au degré primaire, était au bénéfice d’un programme adapté
+dans une ou plusieurs branches.
+c) L’élève qui n’a pas réussi la 1CO et à qui il reste une seule année de
+scolarité obligatoire à accomplir.
+
+411.2
+- 11 Sur la base d’un signalement spécifique du directeur, le conseiller
+pédagogique de l’enseignement spécialisé et l’inspecteur scolaire statuent sur
+les autres cas particuliers.
+2
+
+Art. 46
+
+Elèves concernés par les mesures renforcées d’enseignement
+spécialisé
+A la suite d’une procédure d’évaluation particulière, l’élève présentant un
+retard de développement ou d’autres formes graves de déficits peut bénéficier
+de mesures renforcées d’enseignement spécialisé, décrites à l’article 51.
+Art. 47
+Principe
+1
+L’intégration des élèves ayant des besoins particuliers est recherchée.
+2
+A son entrée au CO, l’élève répondant à un des critères décrits aux articles 45
+et 46 peut accéder au niveau II dans la ou les branches concernées si au moins
+deux des trois critères ci-après sont favorables:
+a) réussite à l’examen cantonal dans la ou les branches concernées;
+b) avis des parents;
+c) avis du maître de 6e primaire fondé sur une évaluation globale.
+Sinon des mesures d’enseignement spécialisé sont en principe prévues à son
+intention.
+3
+En 2CO et en 3CO, si un élève répondant à un des critères décrits aux articles
+45 et 46 a les capacités de suivre un niveau II dans l’une ou l’autre discipline,
+il y est intégré.
+Art. 48
+Organisation
+1
+Les mesures d’enseignement spécialisé sont organisées prioritairement sous
+forme d’appui pédagogique intégré. Cette mesure vise à apporter une aide aux
+élèves ayant des besoins particuliers. Elle réclame une étroite collaboration
+entre l’enseignant de branche et l’enseignant spécialisé.
+2
+L’intervention a lieu dans ou hors de la classe régulière, individuellement ou
+en petits groupes et peut couvrir tout ou partie des périodes organisées en
+branches à niveaux.
+3
+De plus, des périodes d’appui pédagogique intégré sont dévolues au suivi
+global de l’élève ayant des besoins particuliers, notamment en ce qui concerne
+son avenir professionnel et la gestion générale de ses apprentissages dans les
+branches enseignées en classe hétérogène.
+4
+L’enseignement spécialisé peut également être organisé sous forme de
+classes d’observation conformes à l’article 23 de la loi sur l’enseignement
+spécialisé. Chaque fois que cela est possible, l’intégration des élèves de
+classes d’observation dans les branches à niveaux ou/et dans les classes
+hétérogènes est favorisée.
+Art. 49
+Choix de l’organisation scolaire
+Sur proposition de l’autorité scolaire responsable, les enseignants consultés,
+l’organisation des mesures d’enseignement spécialisé est soumise à l’accord du
+Département.
+
+411.2
+- 12 Art. 50
+Attribution des heures
+L’attribution des heures d’enseignement spécialisé est basée sur le nombre
+d’élèves par CO devant bénéficier de mesures d’enseignement spécialisé et sur
+une analyse qualitative des difficultés rencontrées, conduite par le conseiller
+pédagogique de l’enseignement spécialisé, en collaboration avec le directeur
+et l’inspecteur scolaire.
+Art. 51
+Mesures renforcées d’enseignement spécialisé
+Les mesures renforcées d’enseignement spécialisé comprennent:
+a) les classes d’adaptation intégrées ou centralisées, conformes à l’article 23
+de la loi sur l’enseignement spécialisé;
+b) la scolarisation en institution spécialisée.
+
+Section 6:
+
+Missions d’orientation
+
+Art. 52
+Offre de l’orientation scolaire et professionnelle
+1
+L’office d’orientation scolaire et professionnelle constitue la structure
+cantonale spécifique d’aide à l’orientation. Il collabore étroitement avec les
+associations professionnelles et les écoles du secondaire II afin d’offrir aux
+élèves du CO des informations complètes sur les différentes possibilités de
+formation.
+2
+Il gère des permanences décentralisées dans chaque CO régies par un
+règlement qui arrête le temps de présence minimal d’un conseiller en
+orientation dans chaque établissement.
+3
+Le conseiller en orientation affecté à la permanence d’un CO est associé aux
+questions relevant de l’orientation scolaire et professionnelle des élèves et à la
+coordination des tâches qui y sont liées.
+4
+Les prestations des offices d’orientation scolaire et professionnelle sont
+gratuites pour les élèves des CO.
+5
+L’orientation est de la responsabilité première des parents. Afin d’aider
+l’élève à définir son parcours professionnel, une collaboration étroite entre ces
+derniers, les enseignants et le conseiller en orientation est établie.
+Art. 53
+Orientation progressive
+La structure du CO et l'enseignement qui y est dispensé visent à permettre à
+l'élève de choisir progressivement la voie de formation qui convient le mieux
+à ses aptitudes et à ses goûts. Dans ce sens:
+a) l'élève reçoit une éducation aux choix professionnels dispensée, en règle
+générale, par le titulaire de classe. Cette éducation lui permet de connaître
+les différents profils de métiers qui composent le monde du travail et de
+découvrir les divers types de formation et de parcours scolaires possibles;
+b) l’élève a un enseignant référent pour l’aider et le soutenir dans les étapes
+liées à des choix entre ses projets et la réalité qui s’offrent à lui, voire pour
+l’aider dans ses démarches en cas de besoins avérés;
+c) l’élève peut effectuer un ou des stages en milieu professionnel pendant la
+durée du CO;
+d) un portfolio d’orientation, défini à l’article 54, aide l’élève à établir un
+bilan continu de ses choix de formation(s) future(s);
+
+411.2
+- 13 e) un conseiller en orientation est à la disposition de l'élève et de ses parents
+ainsi que des établissements scolaires pour une orientation individualisée;
+f) l’élève réalise un bilan de son orientation scolaire et professionnelle en
+milieu de 2CO en collaboration avec le titulaire et les parents et, en cas de
+besoin, avec le conseiller en orientation.
+Art. 54
+Portfolio d’orientation
+1
+Le portfolio d’orientation, en complément du livret scolaire, est un document
+officiel du Département fourni à l’élève. Il suit celui-ci durant tout son
+parcours au CO.
+2
+Il inclut notamment un document rempli par le titulaire, sur avis du conseil
+de classe, indiquant les compétences générales du jeune ainsi que des
+attestations et documents propres à chaque élève.
+Art. 55
+Stages pratiques en milieu professionnel
+1
+Les stages sont encouragés afin d'aider l’élève à découvrir ses aptitudes, à
+s'orienter et à s'intégrer dans la vie active. Ils peuvent se dérouler durant les
+vacances scolaires ou sur le temps de classe.
+2
+Un stage en milieu professionnel, dans un cadre défini par l’office de
+l’orientation scolaire et professionnelle, est recommandé avant la fin de la
+2CO. Il est coordonné par le titulaire, avec le soutien des parents, en
+concertation avec l’entreprise concernée et, si nécessaire, avec le conseiller en
+orientation.
+3
+Les stages sont favorisés en dernière année de scolarité obligatoire.
+Art. 56
+Enseignement immersif
+1
+Le Département encourage l’enseignement immersif à l’intérieur et à
+l’extérieur du canton, afin d'améliorer la compréhension des particularités
+culturelles et linguistiques.
+2
+Les communes sont appelées à y participer financièrement.
+3
+Une ordonnance définit:
+a) les types d’enseignement autorisés: échanges linguistiques, séjours
+linguistiques, classes d’immersion, filières bilingues, etc.;
+b) les ayants droit et le statut des élèves concernés;
+c) les modalités organisationnelles et financières.
+
+Section 7:
+
+Fin de scolarité – Diplôme – Attestation
+
+Art. 57
+Diplôme et attestation en fin de scolarité obligatoire au CO
+1
+L’élève qui arrive au terme de son obligation de scolarisation (15 ans et 9 ans
+de scolarité) reçoit une attestation de libération de la scolarité obligatoire.
+2
+L’élève qui a réussi la 3CO obtient un diplôme.
+3
+L’élève relevant de l’enseignement spécialisé et ayant réussi sa dernière
+année de programme de scolarité obligatoire obtient une attestation.
+
+411.2
+- 14 Art. 58
+Classe de préapprentissage
+1
+La classe de préapprentissage, qui relève du degré secondaire I, a pour but de
+développer les compétences scolaires et professionnelles de l’élève qui au
+terme de sa scolarité obligatoire doit bénéficier d’une année complémentaire
+de prise en charge afin de pouvoir accéder plus facilement au monde
+professionnel.
+2
+Elle s’adresse en priorité aux élèves relevant des mesures de l’enseignement
+spécialisé (ou ayant achevé leur scolarité obligatoire par un échec en 2CO).
+Les jeunes concernés ont en principe un projet professionnel défini et sont
+motivés à suivre un complément scolaire et professionnel adapté à leurs
+besoins et à leur niveau.
+3
+Une directive du Département régit ce type de classe.
+4
+L’élève qui a suivi un programme en classe de préapprentissage reçoit une
+attestation spécifique.
+Art. 59
+Prolongement de la scolarité obligatoire
+1
+A la demande des parents, le directeur, sur préavis du conseil de classe, peut
+accorder le prolongement de la scolarité obligatoire à:
+a) un élève n’ayant pas encore suivi le programme de 3CO;
+b) un élève ayant échoué la 3CO et n’ayant pas les résultats suffisants pour un
+passage en école préprofessionnelle;
+c) un élève qui a terminé la 3CO en obtenant dans au moins deux disciplines
+suivies en niveau II une note annuelle égale ou supérieure à 5,0 lui
+permettant d’être transféré en niveau I.
+2
+A la demande des parents et sur préavis du directeur de l'établissement où
+l'élève a effectué ses années de CO, le directeur de l'établissement d'accueil
+peut accorder le prolongement de la scolarité obligatoire à un élève qui suit
+une dixième année en 3CO en immersion dans l'autre partie linguistique du
+canton.
+Art. 60
+Libération anticipée de la scolarité obligatoire
+Exceptionnellement et sur préavis du directeur, le conseil de classe entendu, le
+Département peut libérer totalement ou partiellement un élève astreint à la
+scolarité obligatoire.
+
+Chapitre 5: Scolarité et congés
+Art. 61
+Durée de l'année scolaire
+La durée de l'année scolaire est régie par les dispositions spécifiques en la
+matière.
+Art. 62
+Congés
+Les congés des élèves du CO sont régis par le règlement concernant les
+congés et les mesures disciplinaires dans les limites de la scolarité obligatoire.
+
+411.2
+- 15 Art. 63
+
+Congés pour activités sportives, artistiques, culturelles ou
+spirituelles
+Les directives du Département règlent les conditions de l'octroi de congés
+pour la participation à des activités sportives, artistiques, culturelles ou
+spirituelles.
+Art. 64
+Excursions, manifestations
+1
+Tous les élèves sont tenus de prendre part aux excursions et aux
+manifestations organisées par l'école. Les parents, pour des motifs légitimes,
+peuvent demander une dispense.
+2
+Pour un déplacement de plus d'un jour, l'accord préalable des parents est
+exigé. Le directeur veille à ce que ces activités n'entraînent pas de dépenses
+excessives pour les parents.
+3
+Dans tous les cas, les élèves dispensés sont tenus de se rendre en classe où
+des activités scolaires ou parascolaires doivent être prévues à leur intention.
+
+Chapitre 6: Accès aux formations subséquentes
+Art. 65
+Principe
+Les notes de l'année et les niveaux suivis sont pris en considération pour
+l’accès aux formations du degré secondaire II général.
+Art. 66
+Admission à la formation gymnasiale
+1
+Au terme de la 2CO, l'élève peut accéder aux écoles préparant à la maturité
+gymnasiale aux conditions suivantes:
+a) année réussie avec une moyenne générale minimale de 4,5 et
+b) quatre niveaux I, dont trois à 4,5 au moins et aucune note insuffisante dans
+les branches à niveaux.
+2
+Au terme de la 3CO, l’élève peut accéder aux écoles préparant à la maturité
+gymnasiale aux conditions suivantes: diplôme obtenu en ayant suivi quatre
+niveaux I ou en ayant suivi trois niveaux I et un niveau II à 5,0 au moins.
+3
+Les élèves qui ne satisfont pas à ces exigences dans une des quatre branches
+à niveaux, respectivement dans un seul niveau peuvent se présenter à un
+examen dans cette discipline. Cet examen est organisé par le Département.
+Art. 67
+
+Admission à la formation en école de commerce et de culture
+générale
+1
+Au terme de la 3CO, l'élève peut accéder aux écoles de commerce ou de
+culture générale aux conditions suivantes:
+a) diplôme du CO et au plus
+b) une seule note de niveau II inférieure à 5 mais supérieure ou égale à 4,5.
+2
+Le Conseil d’Etat fixe dans un règlement les conditions d’accès aux
+forma-tions débouchant sur une maturité professionnelle.
+3
+Les élèves qui ne satisfont pas à ces exigences dans une des quatre branches
+à niveaux, respectivement dans un seul niveau peuvent se présenter à un
+examen dans cette discipline. Cet examen est organisé par le Département.
+
+411.2
+- 16 Art. 68
+Admission à la formation professionnelle
+L'accès à la formation professionnelle et à la maturité professionnelle est réglé
+par les dispositions fédérales et cantonales en la matière.
+Art. 69
+Admission à la formation en école préprofessionnelle
+1
+L’élève qui a réussi la 3CO peut accéder à l’école préprofessionnelle.
+2
+Après la 3CO, peut également accéder à l’école préprofessionnelle l’élève en
+échec qui remplit les conditions cumulatives suivantes:
+a) une moyenne générale de 4,0 ou plus;
+b) au maximum un niveau II à moins de 4,0;
+c) aucune combinaison de notes insuffisantes excluant la promotion.
+3
+Le Département règle les cas particuliers.
+
+Chapitre 7: Dispositions transitoires et finales
+Art. 70
+Litiges
+1
+Les litiges résultant de décisions fondées sur la présente loi peuvent faire
+l’objet d’un recours au Département. Le recours au Conseil d’Etat est réservé.
+2
+La procédure est régie par la loi sur la procédure et la juridiction
+administratives.
+Art. 71
+Abrogations
+Toutes les dispositions contraires à la présente loi sont abrogées, notamment:
+a) la loi concernant le cycle d’orientation du 13 mai 1987;
+b) les articles 16 et 46 à 56 de la loi sur l’instruction publique du 4 juillet
+1962.
+Art. 72
+Dispositions transitoires
+1
+La présente loi s’applique à la volée d’élèves admis en 1CO lors de son
+entrée en vigueur.
+2
+Les volées d’élèves de deuxième, troisième et quatrième années de CO lors
+de l’entrée en vigueur de la présente loi sont soumises à l’ancien régime.
+Art. 73
 Entrée en vigueur
-Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi1.
-Ainsi adopté en deuxièmes débats, en séance du Grand Conseil, à Sion, le
-13 mai 1987.
-Le président du Grand Conseil: Edouard Delalay
-Les secrétaires: Antoine Burrin, Peter Amherd
+1
+La présente loi est soumise au référendum facultatif.
+2
+Le Conseil d’Etat arrête la date d’entrée en vigueur de la présente loi.1
+Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 10
+septembre 2009.
+Le président du Grand Conseil: Gilbert Loretan
+Le chef du Service parlementaire: Claude Bumann
+
 1
 
-Entré en vigueur le 24 juillet 1987.
+Entrée en vigueur selon l’arrêté du 11 août 2010 (BO No 37/2010): pour la 1CO à la rentrée scolaire 2011-2012;
+pour la 1CO et la 2CO à la rentrée scolaire 2012-2013; pour tout le CO à la rentrée scolaire 2013-2014
+
+Powered by TCPDF (www.tcpdf.org)
