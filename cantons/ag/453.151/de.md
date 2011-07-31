@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.151"
 title: "Verordnung über die Promotion, die Maturitätsprüfung und die Erlangung der Maturität an der Aargauischen Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2010-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/453.151/versions/679/show_as_json"
+version: "2011-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/453.151/versions/1331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/227"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Promotion, die Maturitätsprüfung und die Erlangung der
 
 (VPAME)
 
-Vom 07.01.1998 (Stand 01.08.2010)
+Vom 07.01.1998 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -84,11 +84,11 @@ beschliesst:
 
 ###### § 10 Prüfungsfächer
 
-<sup>1</sup> Die folgenden fünf Fächer werden schriftlich und mündlich geprüft: Deutsch, Französisch oder Italienisch, Mathematik, das Schwerpunktfach und das Ergänzungsfach.
+<sup>1</sup> Die folgenden Fächer werden schriftlich und mündlich geprüft: Deutsch, Mathematik und das Schwerpunktfach. \*
 
-<sup>2</sup> Das Fach Englisch wird mündlich geprüft.
+<sup>2</sup> Das Fach Französisch beziehungsweise Italienisch und das Fach Englisch werden schriftlich geprüft. Mündlich werden das Ergänzungsfach und nach Wahl der Schulleitung entweder das Fach Englisch oder das Fach Französisch beziehungsweise Italienisch geprüft. \*
 
-<sup>3</sup> Im Ergänzungsfach dauert die schriftliche Prüfung 3 Stunden, in den übrigen Fächern 4 Stunden. Die mündliche Prüfung dauert pro Fach 15 Minuten. \*
+<sup>3</sup> Die schriftlichen Prüfungen dauern 4 Stunden, die mündlichen 15 Minuten. \*
 
 <sup>4</sup> Die schriftlichen Prüfungen sind kantonal einheitlich. \*
 
@@ -257,6 +257,9 @@ Pfirter
 | 19.05.2010 | 01.08.2010 | § 10 Abs. 3 | geändert | 2010 S. 194 |
 | 19.05.2010 | 01.08.2010 | § 21 Abs. 2 | geändert | 2010 S. 194 |
 | 19.05.2010 | 01.08.2010 | § 24 Abs. 4 | eingefügt | 2010 S. 194 |
+| 20.10.2010 | 01.08.2011 | § 10 Abs. 1 | geändert | 2011/3-15 |
+| 20.10.2010 | 01.08.2011 | § 10 Abs. 2 | geändert | 2011/3-15 |
+| 20.10.2010 | 01.08.2011 | § 10 Abs. 3 | geändert | 2011/3-15 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -273,7 +276,10 @@ Pfirter
 | § 6 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 464 |
 | § 7 | 19.05.2010 | 01.08.2010 | aufgehoben | 2010 S. 194 |
 | § 8 | 02.05.2007 | 01.08.2007 | totalrevidiert | 2007 S. 73 |
+| § 10 Abs. 1 | 20.10.2010 | 01.08.2011 | geändert | 2011/3-15 |
+| § 10 Abs. 2 | 20.10.2010 | 01.08.2011 | geändert | 2011/3-15 |
 | § 10 Abs. 3 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 194 |
+| § 10 Abs. 3 | 20.10.2010 | 01.08.2011 | geändert | 2011/3-15 |
 | § 10 Abs. 4 | 02.05.2007 | 01.08.2007 | eingefügt | 2007 S. 73 |
 | § 12 Abs. 1 | 02.05.2007 | 01.08.2007 | geändert | 2007 S. 73 |
 | § 13 Abs. 1 | 02.05.2007 | 01.08.2007 | geändert | 2007 S. 73 |
