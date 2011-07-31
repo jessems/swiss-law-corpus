@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/824"
 title: "Verordnung vom 16. Dezember 2009 über militärische und andere Informationssysteme im VBS (MIV)"
 short: "MIV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-824-20110101-de-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-824-20110801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Verordnung
 über die militärischen Informationssysteme
 (MIV)
-vom 16. Dezember 2009 (Stand am 1. Januar 2011)
+vom 16. Dezember 2009 (Stand am 1. August 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 186 des Bundesgesetzes vom 3. Oktober 20081
@@ -584,44 +584,14 @@ Führungsinformationssystem Soldat
 Die im Führungsinformationssystem Soldat (IMESS) enthaltenen Personendaten
 sind im Anhang 21 aufgeführt.
 
-2. Abschnitt: Informationssystem Bereitschaftscontrolling Luftwaffe
-Art. 43
-
-Zweck und verantwortliches Organ
-
-1 Das Informationssystem Bereitschaftscontrolling Luftwaffe (BERCO LW) dient
-
-der Sicherstellung der Bereitschaft der Luftwaffe.
-2 Die Luftwaffe betreibt das BERCO LW.
-
 9
 
 510.911
-Art. 44
 
 Organisation und Verwaltung
 
-Daten
-
-Die im BERCO LW enthaltenen Personendaten sind in Anhang 22 aufgeführt.
-Art. 45
-
-Datenbeschaffung
-
-Die für das Bereitschaftscontrolling der Luftwaffe zuständigen Stellen und Personen
-beschaffen die Daten für das BERCO LW bei den betreffenden Angehörigen der
-Armee.
-Art. 46
-
-Datenbekanntgabe
-
-Die Luftwaffe macht die Daten von BERCO LW den für die Führung der Luftwaffe
-zuständigen Stellen zugänglich.
-Art. 47
-
-Datenaufbewahrung
-
-Die Daten des BERCO LW werden während zehn Jahren aufbewahrt.
+2. Abschnitt:8 …
+Art. 43–47
 
 3. Abschnitt: Auftragsinformationssystem
 Art. 48
@@ -649,9 +619,6 @@ Art. 51
 Datenbekanntgabe
 
 Die FUB macht die Daten des AIS zugänglich:
-
-10
-
 a.
 
 den Benutzern des Datennetzwerkes VBS: die Daten nach Anhang 23 Ziffern 1–26;
@@ -661,11 +628,7 @@ b.
 den für die Verwaltung des Datennetzwerkes VBS zuständigen Personen:
 die Daten nach Anhang 23 Ziffern 27–31.
 
-Militärische Informationssysteme. V
-
 Art. 52
-
-510.911
 
 Datenaufbewahrung
 
@@ -681,12 +644,26 @@ Zweck und verantwortliches Organ
 1 Das Informationssystem Swiss Defence Public Key Infrastructure (SD-PKI) dient
 
 der Verwaltung der Zertifikate und Schlüssel der Benutzerinnen und Benutzer:
+8
+
+10
+
+Aufgehoben durch Ziff. I der V vom 6. Juli 2011, mit Wirkung seit 1. Aug. 2011
+(AS 2011 3323).
+
+Militärische Informationssysteme. V
+
+510.911
+
 a.
 
 der Informatik der Waffensysteme und der Führungs- und Einsatzssysteme
 der Armee, und
 
-b.8 der übrigen militärischen Informationssysteme.
+b.
+
+... 9
+
 2 Die FUB betreibt das SD-PKI.
 
 Art. 54
@@ -717,16 +694,6 @@ Datenaufbewahrung
 Die Daten des SD-PKI werden längstens während zehn Jahren nach Ablauf der
 Gültigkeit des Zertifikats aufbewahrt.
 
-8
-
-Gilt längstens bis am 30. Juni 2011.
-
-11
-
-510.911
-
-Organisation und Verwaltung
-
 4. Kapitel: Ausbildungsinformationssysteme
 1. Abschnitt: Daten der Ausbildungsinformationssysteme nach MIG
 Art. 58
@@ -742,7 +709,17 @@ Informationssystem Ausbildungskontrolle
 (Art. 128 MIG)
 
 Die im Informationssystem Ausbildungskontrolle (OpenControl) enthaltenen Personendaten sind im Anhang 26 aufgeführt.
+
+9
+
+Siehe Art. 78 Abs. 2.
+
+11
+
+510.911
 Art. 60
+
+Organisation und Verwaltung
 
 Informationssystem Schulungsnachweis Gute Herstellungspraxis
 (Art. 134 MIG)
@@ -777,9 +754,6 @@ Art. 64
 Datenbeschaffung
 
 Der Führungsstab der Armee beschafft die Daten für das ISFA:
-
-12
-
 a.
 
 bei der betreffenden Person;
@@ -796,11 +770,7 @@ d.
 
 aus dem PISA.
 
-Militärische Informationssysteme. V
-
 Art. 65
-
-510.911
 
 Datenbekanntgabe
 
@@ -818,6 +788,8 @@ zuständig sind.
 
 2 Die Daten des ISFA werden bekannt gegeben:
 
+12
+
 a.
 
 der für die Ausstellung des Zertifikats über die erfolgreiche Absolvierung
@@ -827,11 +799,93 @@ b.
 
 den im ISFA erfassten Personen als persönlicher Ausbildungsnachweis.
 
+Militärische Informationssysteme. V
+
 Art. 66
+
+510.911
 
 Datenaufbewahrung
 
 Die Daten der ISFA werden während fünf Jahren aufbewahrt.
+
+3. Abschnitt:10 Informationssystem Ausbildungsmanagement
+Art. 66a
+
+Zweck und verantwortliches Organ
+
+1 Das Informationssystem Ausbildungsmanagement (Learning Management System
+
+VBS; LMS VBS) ist eine Online-Lernplattform für Angehörige der Armee sowie
+Angestellte des VBS und dient der Ausbildung sowie der Ausbildungsführung und
+-kontrolle.
+2 Der Führungsstab der Armee betreibt das LMS VBS.
+
+Art. 66b
+
+Daten
+
+Die im LMS VBS enthaltenen Daten sind im Anhang 29a aufgeführt.
+Art. 66c
+
+Datenbeschaffung
+
+Der Führungsstab der Armee beschafft die Daten für das LMS VBS:
+a.
+
+von Angehörigen der Armee aus dem PISA;
+
+b.
+
+von Angestellten des VBS bei den direkten und indirekten Vorgesetzten der
+betreffenden Person;
+
+c.
+
+bei der betreffenden Person.
+
+Art. 66d
+
+Datenbekanntgabe
+
+Der Führungsstab der Armee macht die Daten des LMS VBS folgenden Stellen und
+Personen durch Abrufverfahren zugänglich:
+a.
+
+der betreffenden Person;
+
+b.
+
+den für die Ausbildungskontrolle der Armee zuständigen Personen;
+
+c.
+
+den für die Ausbildung und Führung zuständigen Personen.
+
+Art. 66e
+
+Datenaufbewahrung
+
+Die Daten im LMS VBS werden längstens aufbewahrt bis zur:
+
+10
+
+a.
+
+Entlassung der Angehörigen der Armee aus der Militärdienstpflicht;
+
+b.
+
+Beendigung des Arbeitsverhältnisses der Angestellten des VBS.
+
+Eingefügt durch Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3323).
+
+13
+
+510.911
+
+Organisation und Verwaltung
 
 5. Kapitel: Sicherheitsinformationssysteme
 Art. 67
@@ -866,13 +920,7 @@ im Anhang 32 aufgeführt.
 
 tung der Besuchsanträge zuständigen Sicherheitsbehörden des zu besuchenden
 Landes die für die Identifikation der betreffenden Person notwendigen Daten bekannt gegeben werden (Anhang 32 Ziff. 1–10).
-
-13
-
-510.911
 Art. 70
-
-Organisation und Verwaltung
 
 Informationssystem Zutrittskontrolle
 (Art. 164 MIG)
@@ -881,18 +929,88 @@ Die im Informationssystem Zutrittskontrolle (ZUKO) enthaltenen Personendaten
 sind im Anhang 33 aufgeführt.
 
 6. Kapitel: Übrige Informationssysteme
+1. Abschnitt: Daten der übrigen Informationssysteme nach MIG11
 Art. 71
 
 Informationssystem Schadenzentrum VBS
 (Art. 170 MIG)
 
 Die im Informationssystem Schadenzentrum VBS (SCHAWE) enthalten Personendaten sind im Anhang 34 aufgeführt.
+
+11
+
+14
+
+Eingefügt durch Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3323).
+
+Militärische Informationssysteme. V
+
 Art. 72
+
+510.911
 
 Strategisches Informationssystem Logistik
 (Art. 176 MIG)
 
 Die im Strategisches Informationssystem Logistik (SISLOG) enthalten Personendaten sind im Anhang 35 aufgeführt.
+
+2. Abschnitt:12 Informationssystem Verkehr und Transport
+Art. 72a
+
+Zweck und verantwortliches Organ
+
+1 Das System Verkehr und Transporte der Fachstelle Personenwagen (VT-FSPW)
+
+dient der Bewirtschaftung der Fahrzeugflotte der Berufsmilitärs, insbesondere der
+Führung und betriebswirtschaftlichen Steuerung sowie der Führung der elektronischen Fahrzeugdossiers.
+2 Die Logistikbasis der Armee betreibt das System VT-FSPW.
+
+Art. 72b
+
+Daten
+
+Die im System VT-FSPW enthaltenen Personendaten sind im Anhang 35a aufgeführt.
+Art. 72c
+
+Datenbeschaffung
+
+Die Logistikbasis der Armee beschafft die Daten für das VT-FSPW:
+a.
+
+bei der betreffenden Person;
+
+b.
+
+beim SISLOG;
+
+c.
+
+beim IPV.
+
+Art. 72d
+
+Datenbekanntgabe
+
+Die Logistikbasis der Armee gibt den Lieferanten und dem zuständigen Strassenverkehrsamt die für die Immatrikulation nach der Strassenverkehrsgesetzgebung
+notwendigen Personen- und Fahrzeugdaten bekannt.
+Art. 72e
+
+Datenaufbewahrung
+
+Die Daten des VT-FSPW werden nach Beendigung des Arbeitsverhältnisses bei der
+Gruppe Verteidigung während fünf Jahren aufbewahrt.
+
+12
+
+Eingefügt durch Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3323).
+
+15
+
+510.911
+
+Organisation und Verwaltung
 
 7. Kapitel: Aufhebung von Informationssystemen
 Art. 73
@@ -915,9 +1033,6 @@ Nachweis. Fehlen die Rechtsgrundlagen, so wird das Gesuch nicht bewilligt.
 3 Die Gruppe Verteidigung berichtet dem VBS jährlich zuhanden der Sicherheits-
 
 politischen Kommissionen beider Räte über:
-
-14
-
 a.
 
 die Art, Dauer und Anzahl der Einsätze nach Artikel 181 Absatz 2 MIG;
@@ -930,11 +1045,7 @@ c.
 
 die Behörden, zugunsten derer die Einsätze erfolgt sind.
 
-Militärische Informationssysteme. V
-
 Art. 75
-
-510.911
 
 Verdeckter Einsatz
 
@@ -957,6 +1068,9 @@ Art. 76
 Datenbekanntgabe
 
 Als für die Strafverfolgung von Bedeutung gelten Daten über:
+
+16
+
 a.
 
 Handlungen, die strafbar sein könnten;
@@ -964,6 +1078,10 @@ Handlungen, die strafbar sein könnten;
 b.
 
 Informationen, die zur Verhinderung oder Aufklärung von Straftaten beitragen könnten.
+
+Militärische Informationssysteme. V
+
+510.911
 
 9. Kapitel: Schlussbestimmungen
 Art. 77
@@ -978,13 +1096,13 @@ Inkrafttreten
 1 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 2 Artikel 53 Absatz 1 Buchstabe b gilt längstens bis am 30. Juni 2011.
 
-15
+17
 
 510.911
 
 Organisation und Verwaltung
 
-Anhang 1
+Anhang 113
 (Art. 4)
 
 Daten des PISA
@@ -1042,16 +1160,21 @@ Rekrutierungsdaten
 Rekrutierung
 22. Wunschzeitpunkt der Rekrutierung
 23. Rekrutierungsdatum
-24. Rekrutierungskanton
-25. Tauglichkeit, mit Datum und Angabe der Marsch-, Trag- und Hebefähigkeit
-16
+13
+
+18
+
+Bereinigt gemäss Ziff. II Abs. 1 der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3323).
 
 Militärische Informationssysteme. V
 
 510.911
 
+24. Rekrutierungskanton
+25. Tauglichkeit, mit Datum und Angabe der Marsch-, Trag- und Hebefähigkeit
 26. Bestandener Sehtest
-27. Kaderempfehlung Stufe I
+27. Kaderbeurteilung und -empfehlung Stufe I
 28. Truppengattung, Dienstzweig oder Dienst sowie Funktion
 29. Verwaltende Stelle
 30. Zeitpunkt der Rekrutenschule und Zuteilung in eine Rekrutenschule
@@ -1079,21 +1202,20 @@ Datum
 47. Militärische Fach- oder Fähigkeitsausweise, mit Jahr des Erwerbs oder der
 Erneuerung
 48. Erstmalige Verleihung einer Auszeichnung
-49. Kaderempfehlung Stufen II–IV und Z
+49. Kaderbeurteilung und -empfehlung Stufen II–IV und Z
 50. Eignungsprüfung und Personensicherheitsprüfung mit Art und Datum der
 Prüfung
-51. Daten zur Ausstellung des militärischen Führerausweises sowie Ausschluss
-vom Erwerb oder Besitz eines militärischen Führerausweises
-
-17
+19
 
 510.911
 
 Organisation und Verwaltung
 
+51. Daten zur Ausstellung des militärischen Führerausweises sowie Ausschluss
+vom Erwerb oder Besitz eines militärischen Führerausweises
 52. Besondere Bezeichnung der Angehörigen der Armee, die Einsätze im Friedensförderungsdienst leisten
 53. Zugehörigkeit zu den nicht in Formationen Eingeteilten nach Artikel 3 der
-Verordnung vom 26. November 20039 über die Organisation der Armee
+Verordnung vom 26. November 200314 über die Organisation der Armee
 54. Status der Erfüllung der ausserdienstlichen Schiesspflicht
 55. Aufgebot vor eine sanitarische Untersuchungskommission
 56. Verfügungen Sanitarischer Untersuchungskommissionen über die Tauglichkeit nach der Rekrutierung
@@ -1116,11 +1238,10 @@ der anrechenbaren Tage sowie Grund für die nicht anrechenbaren Tage,
 Nachholung, Vorausleistung oder freiwillige Dienstleistung
 68. Vorschlag für die Ausbildung zu einem höheren Grad oder für eine neue
 Funktion, mit Angaben über Art, Herkunft und Datum des Vorschlags, Zeitpunkt, Art und Verlauf der Weiterausbildung (Planungsmodul unteres Milizkader), vorgesehene Schule oder Lehrgang sowie Funktion, Grad und Einteilung im höheren Grad
-69. Gesamtnote der Qualifikationen von Angehörigen der Armee mit Mannschaftsgraden sowie von Unteroffizieren
 
-9
+14
 
-18
+20
 
 SR 513.11
 
@@ -1128,12 +1249,13 @@ Militärische Informationssysteme. V
 
 510.911
 
+69. Gesamtnote der Qualifikationen von Angehörigen der Armee mit Mannschaftsgraden sowie von Unteroffizieren
 70. Anzahl der Diensttage, die der Militärdienstpflichtige bereits geleistet hat
 und noch leisten muss
 71. Schulungsprogramme, Kontingente, Kursanmeldung, -übersicht und Warteliste
 72. Karriere- und Laufbahnplanung, -ziele, -möglichkeiten sowie Anforderungsprofile
 Status nach Militärgesetz
-73. Befreiung von der Militärdienstpflicht nach den Artikeln 4, 18, und 49 Absatz 2 MG10; bei Artikel 18 MG mit Angabe der Nummer des Antragstellers
+73. Befreiung von der Militärdienstpflicht nach den Artikeln 4, 18, und 49 Absatz 2 MG15; bei Artikel 18 MG mit Angabe der Nummer des Antragstellers
 74. Zuweisung zu den nicht eingeteilten Doppelbürgern nach Artikel 5 MG
 75. Zuteilung und Zuweisung von Personen an die Armee nach Artikel 6 MG
 76. Befreiung von der Rekrutierung nach Artikel 8 MG
@@ -1149,22 +1271,22 @@ MG
 Angabe des Datums der Anordnung, der Nummer des Antragstellers und der
 unentbehrlichen Tätigkeit
 85. Zulassung zum Zivildienst nach Artikel 10 des Zivildienstgesetzes vom
-6. Oktober 199511
+6. Oktober 199516
 86. Aufhebung einer Zuweisung zu den nicht eingeteilten Doppelbürgern oder
 einer Befreiung von der Militärdienstpflicht
 87. Wiederzulassung zur Militärdienstpflicht
-88. Status als militärisches Personal oder als Richter oder Ersatzrichter nach Militärstrafprozess vom 23. März 197912
+88. Status als militärisches Personal oder als Richter oder Ersatzrichter nach Militärstrafprozess vom 23. März 197917
 89. Datum der Statusbegründung oder -änderung
 
-10
-11
-12
+15
+16
+17
 
 SR 510.10
 SR 824.0
 SR 322.1
 
-19
+21
 
 510.911
 
@@ -1176,12 +1298,12 @@ Dienstzeit begangen werden, mit Art und Grund der Disziplinarstrafe und
 Strafmass
 91. Militärgerichtliche Handlungen (Beweisaufnahmen, Voruntersuchungen)
 92. Rechtskräftige Verurteilungen mit Sanktion, verletztem Gesetz, Art der Strafe, Strafmass, Art des Vollzuges und Vollzugskanton
-93. Ausschluss aus der Armee gestützt auf das Militärstrafgesetz13
+93. Ausschluss aus der Armee gestützt auf das Militärstrafgesetz18
 94. Degradation
 95. Antritt des Strafvollzuges und Entlassung aus dem Strafvollzug
 96. Datum des Urteils
 97. Aufgebotsstopp nach Artikel 22 oder 66 Absatz 2 der Verordnung vom
-19. November 200314 über die Militärdienstpflicht
+19. November 200319 über die Militärdienstpflicht
 Mit Einwilligung der betreffenden Person erhobene Daten
 98. Besondere zivile Kenntnisse (wie Sprachen, Spezialausbildung)
 99. Telefon- und Telefaxnummern
@@ -1191,12 +1313,12 @@ Mit Einwilligung der betreffenden Person erhobene Daten
 103. Sperrung der Weitergabe von Daten nach Artikel 147 Absatz 4 MG
 Geschäftskontrolle und Korrespondenzverwaltung
 104. Geschäftskontrolle, mit Datum der einzelnen Geschäftsvorfälle und mutierender Dienststelle
-105. Elektronisches Dokumenten-Management
+105. Elektronisches Dokumenten-Management samt Korrespondenz zum Dienstverschiebungs-, Kontroll- und Qualifikationswesen sowie die Einverständniserklärung zur Durchführung einer Personensicherheitsprüfung
 
-13
-14
+18
+19
 
-20
+22
 
 SR 321.0
 SR 512.21
@@ -1251,7 +1373,7 @@ b. Thoraxröntgen;
 c. Röntgen anderer Strukturen (bei Indikation);
 d. Impfungen.
 
-21
+23
 
 510.911
 
@@ -1302,7 +1424,7 @@ d. Befund der Ärzte und Ärztinnen der für den Sanitätsdienst der Armee
 zuständigen Stelle über das Ausmass der Arbeitsfähigkeit der zivildienstpflichtigen Person und Angaben über die sich aufdrängenden
 Massnahmen.
 
-22
+24
 
 Militärische Informationssysteme. V
 
@@ -1353,7 +1475,7 @@ Rekrutierungszone
 13. Militärische Funktion
 14. Zivilschutzfunktion
 
-23
+25
 
 510.911
 
@@ -1365,7 +1487,7 @@ Anhang 4
 Daten des ISPE
 1.
 
-24
+26
 
 Personalien
 
@@ -1447,7 +1569,7 @@ Ausbildung in der Armee
 18. Aktuelle Situation Rekrutenschule
 19. Schulen
 
-25
+27
 
 510.911
 
@@ -1501,7 +1623,7 @@ Wohnadresse und -gemeinde
 15. Resultate der Eignungsprüfungen AAD mit Datum
 16. Daten über die Durchführung und das Ergebnis von Personensicherheitsüberprüfungen
 17. Daten nach den Artikeln 27 und 28 des Bundespersonalgesetzes vom
-24. März 200015
+24. März 200020
 Zusätzlich bei einer Anstellung im AAD 10:
 18. Angaben zum Arbeitsverhältnis, insbesondere Arbeitsvertrag
 19. Arbeitsort
@@ -1511,9 +1633,9 @@ die für die Aufgabenerfüllung notwendig sind
 22. Daten über die erworbenen Brevets und Ausbildungen im AAD mit Erwerbsdatum, Resultat und Verfalldatum
 23. Daten für den Verstorbenen- und Vermisstendienst
 
-15
+20
 
-26
+28
 
 SR 172.220.1
 
@@ -1531,7 +1653,7 @@ Mit Einwilligung der betreffenden Person erhobene Daten:
 30. Daten der Karriere- und Nachfolgeplanung
 31. weitere Daten, die von der betreffenden Person freiwillig gemeldet wurden
 
-27
+29
 
 510.911
 
@@ -1580,7 +1702,7 @@ Sprachkenntnisse
 10. Geschlecht
 11. Daten, die von der betreffenden Person freiwillig gemeldet wurden
 
-28
+30
 
 Militärische Informationssysteme. V
 
@@ -1631,7 +1753,7 @@ Dienstleistungsplanung mit den geplanten Einsätzen, Ausbildungen und ferienbedi
 11. Daten, die von der betreffenden Person freiwillig gemeldet wurden
 12. Daten über die Organisation der Gruppe Verteidigung und den Stellenplan
 
-29
+31
 
 510.911
 
@@ -1682,14 +1804,14 @@ Angaben zu den Arbeitsverhältnissen, insbesondere Arbeitsvertrag, Stellenbeschr
 10. von Partnerorganisationen abgegebene Qualifikationen der betreffenden Person
 11. Daten über die Durchführung und das Ergebnis der Personensicherheitsprüfung
 12. Daten nach den Artikeln 27 und 28 des Bundespersonalgesetzes vom
-24. März 200016
+24. März 200021
 13. Daten, die von der betreffenden Person freiwillig gemeldet wurden
 14. Daten für den Verstorbenen- und Vermisstendienst
 15. Religionszugehörigkeit
 
-16
+21
 
-30
+32
 
 SR 172.220.1
 
@@ -1739,7 +1861,7 @@ Reisemittel
 10. Bekleidung (Uniform, zivil)
 11. Reisebericht
 
-31
+33
 
 510.911
 
@@ -1787,7 +1909,7 @@ zivile Weiterbildungen
 
 10. militärische Weiterbildungen
 
-32
+34
 
 Militärische Informationssysteme. V
 
@@ -1836,7 +1958,7 @@ Sprachkenntnisse
 11. bisherige Einsätze
 12. absolvierte Ausbildungskurse für Verifikatoren/Verifikatorinnen
 
-33
+35
 
 510.911
 
@@ -1847,7 +1969,7 @@ Anhang 13
 
 Daten des IPont
 
-34
+36
 
 1.
 
@@ -1910,7 +2032,7 @@ a. Daten über die zivile oder militärische Funktion und Ausbildung;
 b. Daten über den Einsatz in der Armee und im Zivilschutz;
 c. Daten über den militärischen Status sowie über die Zulassung zum Zivildienst;
 d. Daten nach Artikel 51 des Medizinalberufegesetzes vom 23. Juni
-200617, die für die Sicherstellung des medizinischen und technischen
+200622, die für die Sicherstellung des medizinischen und technischen
 Betriebs von sanitäts- und veterinärdienstlichen Einrichtungen sowie
 der Rettungs- und Blutspendedienste des Gesundheitswesens unentbehrlich sind;
 e. Daten, die von der betreffenden Person freiwillig gemeldet wurden.
@@ -1924,11 +2046,11 @@ d. Transportprotokoll;
 e. Signalement;
 f. Änderungsjournal.
 
-17
+22
 
 SR 811.11
 
-35
+37
 
 510.911
 
@@ -1939,7 +2061,7 @@ Anhang 15
 
 Daten der AdA-Kontrolle
 
-36
+38
 
 1.
 
@@ -2002,7 +2124,7 @@ sanitätsdienstliche Befunde über Einschränkungen der Dienstfähigkeit
 
 Daten, die von der betreffenden Person freiwillig gemeldet wurden
 
-37
+39
 
 510.911
 
@@ -2064,7 +2186,7 @@ Staatsangehörigkeit
 Mit Einwilligung der betreffenden Person erhobene Daten
 23. digitales Passfoto
 
-38
+40
 
 Militärische Informationssysteme. V
 
@@ -2120,7 +2242,7 @@ Verwendung, Ausbildung und Weiterbildung
 17. Daten, die für die Karriere- und Einsatzplanung des militärischen Personals
 notwendig sind
 
-39
+41
 
 510.911
 
@@ -2172,7 +2294,7 @@ Grad
 13. Daten des Führungsinformationssystems Soldat (IMESS)
 14 Daten, die von der betreffenden Person freiwillig gemeldet werden
 
-40
+42
 
 Militärische Informationssysteme. V
 
@@ -2220,7 +2342,7 @@ Ausbildung
 10. Passnummer
 11. Daten, die von der betreffenden Person gemeldet werden
 
-41
+43
 
 510.911
 
@@ -2270,36 +2392,19 @@ Ausbildung
 11. Leistungsprofile
 12. taktische Einsatzdaten und Bilder
 
-42
+44
 
 Militärische Informationssysteme. V
 
 510.911
-Anhang 22
-(Art. 44)
+Anhang 2223
 
-Daten des BERCO LW
-1.
+23
 
-Personalien
+Aufgehoben durch Ziff. II Abs. 2 der V vom 6. Juli 2011, mit Wirkung seit 1. Aug. 2011
+(AS 2011 3323).
 
-2.
-
-Grad
-
-3.
-
-Funktion
-
-4.
-
-Ausbildung
-
-5.
-
-Qualifikation
-
-43
+45
 
 510.911
 
@@ -2366,7 +2471,7 @@ Anwendungen)
 27. Geburtsdatum
 28. Konto Gültigkeitsdauer
 
-44
+46
 
 Militärische Informationssysteme. V
 
@@ -2377,7 +2482,7 @@ Militärische Informationssysteme. V
 31. Datum letzte Passwortänderung
 32. Passwort
 
-45
+47
 
 510.911
 
@@ -2388,7 +2493,7 @@ Anhang 24
 
 Daten des SD-PKI
 
-46
+48
 
 1.
 
@@ -2468,7 +2573,7 @@ Qualifikation
 10. Ausrüstung in der Armee
 11. Daten über die an den Simulatoren absolvierten Ausbildungen und deren Ergebnisse
 
-47
+49
 
 510.911
 
@@ -2521,7 +2626,7 @@ Sprachkenntnisse
 14. Status des/der Angehörigen der Armee (Aktiv, Reserve, Entlassen)
 15. Beruf
 
-48
+50
 
 Militärische Informationssysteme. V
 
@@ -2562,7 +2667,7 @@ Einsatzbereich
 
 Daten über die Absolvierung der Aus- und Weiterbildung
 
-49
+51
 
 510.911
 
@@ -2573,7 +2678,7 @@ Anhang 28
 
 Daten des MIFA
 
-50
+52
 
 1.
 
@@ -2667,12 +2772,69 @@ Vorname
 20. Prüfungsergebnis Modul 4 (bestanden/nicht bestanden/nicht teilgenommen)
 21. Prüfungsergebnis Modul 5 (bestanden/nicht bestanden/nicht teilgenommen)
 
-51
+53
 
 510.911
 
 Organisation und Verwaltung
 
+Anhang 29a24
+(Art. 66b)
+
+Daten des LMS VBS
+1.
+
+AHV-Versichertennummer
+
+2.
+
+Name
+
+3.
+
+Vorname
+
+4.
+
+Muttersprache
+
+5.
+
+Einteilung
+
+6.
+
+Dienst bei
+
+7.
+
+Grad
+
+8.
+
+Geschlecht
+
+9.
+
+Funktion
+
+10. Ausbildungsrelevante Spezialisierungen
+11. E-Mail-Adresse (freiwillig und durch die betreffende Person selbstständig
+erfasst)
+12. Mobiltelefonnummer (freiwillig und durch die betreffende Person selbstständig erfasst)
+13. Lernerfolg bei Tests («erfüllt/nicht erfüllt»)
+14. Lernfortschritt (absolvierte Lerneinheiten in prozentualen Anteilen)
+
+24
+
+54
+
+Eingefügt durch Ziff. II Abs. 3 der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3323).
+
+Militärische Informationssysteme. V
+
+510.911
 Anhang 30
 (Art. 67 und 68)
 
@@ -2719,7 +2881,7 @@ Geburtsort
 13. Name und Vorname des Ehepartners oder der Ehepartnerin bzw. des Lebenspartners oder der Lebenspartnerin
 14. Funktion
 15. die für die Personensicherheitsprüfung erhobenen Daten nach Artikel 20 des
-Bundesgesetzes vom 21. März 199718 über Massnahmen zur Wahrung der
+Bundesgesetzes vom 21. März 199725 über Massnahmen zur Wahrung der
 inneren Sicherheit
 16. die Risikoanalyse
 17. Prüfergebnis
@@ -2727,15 +2889,15 @@ inneren Sicherheit
 19. Auftraggeber und dessen Adresse
 20. Projekt
 
-18
-
-52
+25
 
 SR 120
 
+55
+
 510.911
 
-Militärische Informationssysteme. V
+Organisation und Verwaltung
 
 Anhang 31
 (Art. 68)
@@ -2784,7 +2946,7 @@ Name
 12. E-Mail-Adresse
 Prüfungsdaten
 13. Datum der Vorabklärung
-14. Branchencode zur wirtschaftlichen Tätigkeit der Firma (Noga-Code)
+14. Branchencode zur wirtschaftlichen Tätigkeit der Firma (NOGA-Code)
 15. Besuch (Datum, chronologisch mit Textvermerk)
 16. Kontrolle (Datum, chronologisch mit Textvermerk)
 17. Betriebssicherheitserklärung (Datum, Ausstellung, Widerruf, Rückgabe)
@@ -2798,11 +2960,11 @@ Akten
 24. Rückgabedatum
 25. Bezeichnung
 
-53
+56
+
+Militärische Informationssysteme. V
 
 510.911
-
-Organisation und Verwaltung
 
 Aufträge
 26. Bezeichnung (Hauptauftrag)
@@ -2813,13 +2975,14 @@ Aufträge
 31. Gültigkeitsbeginn
 32. Gültigkeitsende
 33. Kurzbezeichnung (Branche)
-34. Branchencode zur wirtschaftlichen Tätigkeit der Firma (Noga-Code)
+34. Branchencode zur wirtschaftlichen Tätigkeit der Firma (NOGA-Code)
 
-54
-
-Militärische Informationssysteme. V
+57
 
 510.911
+
+Organisation und Verwaltung
+
 Anhang 32
 (Art. 69)
 
@@ -2862,11 +3025,11 @@ Passnummer
 
 10. Entscheid über die Personensicherheitsprüfung
 
-55
+58
 
 510.911
 
-Organisation und Verwaltung
+Militärische Informationssysteme. V
 
 Anhang 33
 (Art. 70)
@@ -2928,11 +3091,11 @@ Daten im ZUKO Personenstamm
 Daten im berechtigten ZUKO-Personenstamm
 24. Zutrittsberechtigung
 
-56
-
-Militärische Informationssysteme. V
+59
 
 510.911
+
+Organisation und Verwaltung
 
 Daten im bewilligten ZUKO-Personenstamm
 25. Zutrittsbewilligung
@@ -2950,12 +3113,11 @@ Systemdaten
 Logdaten
 34. Systemlogdaten (Protokoll aller Begehungen, Mutationen, Zustandsänderungen etc.)
 
-57
+60
+
+Militärische Informationssysteme. V
 
 510.911
-
-Organisation und Verwaltung
-
 Anhang 34
 (Art. 71)
 
@@ -3007,11 +3169,12 @@ Gesundheit
 16. Angaben zur Schadensbemessung
 17. Abklärungen von Sachverständigen
 
-58
-
-Militärische Informationssysteme. V
+61
 
 510.911
+
+Organisation und Verwaltung
+
 Anhang 35
 (Art. 72)
 
@@ -3067,7 +3230,70 @@ Heimatkanton
 22. letztes Einrückungsdatum
 23. Daten nach den Anhängen 1–32, ausschliesslich während des Datenaustauschs nach Artikel 175 Buchstabe c MIG
 
-59
+62
+
+Militärische Informationssysteme. V
+
+510.911
+Anhang 35a26
+(Art. 72b)
+
+Daten des VT-FSPW
+1.
+
+Personalnummer
+
+2.
+
+Name
+
+3.
+
+Vorname
+
+4.
+
+Geburtsdatum
+
+5.
+
+Telefonnummern
+
+6.
+
+E-Mail-Adresse
+
+7.
+
+Versandadressen (privat und geschäftlich)
+
+8.
+
+Eintrittsdatum
+
+9.
+
+Dienststelle
+
+10. Lohnklasse
+11. Lohnabzug
+12. Sprache
+13. Geschlecht
+14. Grad
+15. Einsatzgruppe
+16. Personalkategorie (Berufsunteroffizier, Berufsoffizier, höherer Stabsoffizier)
+17. Generalstabsangehörigkeit
+18. Kontoangaben (Nummer, Inhaber, Ort)
+19. Abkommandierungen
+20. Langzeitabwesenheit
+21. Pensionierung, Austritt
+
+26
+
+Eingefügt durch Ziff. II Abs. 3 der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3323).
+
+63
 
 510.911
 
@@ -3078,10 +3304,10 @@ Anhang 36
 
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
-…19
+…27
 
-19
+27
 
-60
+64
 
 Die Änderungen können unter AS 2009 6667 konsultiert werden.
