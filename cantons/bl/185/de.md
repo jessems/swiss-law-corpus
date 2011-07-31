@@ -3,65 +3,33 @@ jurisdiction: "BL"
 number: "185"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/11222/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/11224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2942"
 format: "pdf"
 ---
-
-Erlasstitel
-
-Finanzausgleichsgesetz (FAG)
-
-SGS-Nr.
-
-185
-
-GS-Nr.
-
-36.1176
 
 1
 
 185
 
 Finanzausgleichsgesetz (FAG)
-
-Erlassdatum 25. Juni 2009
-In Kraft seit
-
 Vom 25. Juni 2009 1
 
-1. Januar 2010
-
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
-
-GS-Nr.
-
-In Kraft seit
-
-GS 36.1176
+GS 36.1176 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 135 der Kantonsverfassung vom 17. Mai 1984 2 , beschliesst:
 
-Bemerkungen
 A.
 
 Allgemeine Bestimmung
 
 §1
 Zweck
+1
 Dieses Gesetz hat zum Zweck, ausgewogene Verhältnisse in der Steuerbelastung sowie in den Leistungen der Einwohnergemeinden zu gewährleisten.
 2
 Es ist laufend auf seine Wirksamkeit hin zu prüfen.
-
-1
-
 §2
 Regelungsbereich
 Dieses Gesetz regelt
@@ -69,9 +37,9 @@ a. den Finanzausgleich unter den Einwohnergemeinden,
 b. die Äufnung des Ausgleichsfonds durch die Einwohnergemeinden sowie die
 Beiträge daraus an die Einwohnergemeinden,
 c. die Abgeltung von Sonderlasten der Einwohnergemeinden durch den Kanton.
-
 §3
 Konsultativkommission
+1
 Der Regierungsrat setzt eine Konsultativkommission "Aufgabenteilung und
 Finanzausgleich" ein.
 2
@@ -81,14 +49,12 @@ der Aufgabenteilung zwischen dem Kanton und den Gemeinden sowie des
 Finanzausgleichs unter den Gemeinden.
 
 1
-
-1
 2
 
 Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 27. August 2009.
 GS 29.276, SGS 100
 
-84 - 1.1.2010
+87 - 1.9.2011
 
 2
 B.
@@ -108,12 +74,10 @@ Steuerfüssen und -sätzen umgerechneten Steuererträge geteilt durch ihre Einwo
 4
 Das Ausgleichsniveau ist 93,5% des Dreijahresdurchschnitts der Steuerkräfte
 aller Einwohnergemeinden.
-
 1
 
 §5
 Horizontaler Ausgleich
-1
 Die Einwohnergemeinden, deren Steuerkraft über dem Ausgleichsniveau liegt,
 leisten Beiträge an diejenigen Einwohnergemeinden, deren Steuerkraft darunter
 liegt.
@@ -125,24 +89,25 @@ Die Höhe des Beitrags gemäss Absatz 2 wird vermindert, wenn der effektive
 Einkommenssteuerfuss unter dem Durchschnitt derjenigen der leistenden Einwohnergemeinden (kurz: Durchschnittssteuerfuss) liegt. Die Verminderung
 entspricht der Differenz zwischen dem effektiven Steuerertrag und demjenigen,
 der mit dem Durchschnittssteuerfuss erzielt würde.
+1
+
 §6
 Beitragsleistung
+1
 Die beitragsleistenden Einwohnergemeinden tragen die Summe der ausgerichteten Beiträge anteilsmässig nach Massgabe ihrer Steuerkraft multipliziert mit
 ihrer Einwohnerzahl.
 2
 Der Pro-Kopf-Anteil einer beitragsleistenden Einwohnergemeinde darf nicht
 mehr als 80% der Differenz zwischen ihrer Steuerkraft und dem Ausgleichsniveau betragen. Übersteigende Teile tragen die übrigen beitragsleistenden
 Einwohnergemeinden anteilsmässig nach Massgabe ihrer Steuerkraft multipliziert mit ihrer Einwohnerzahl.
-
-1
-
 §7
 Zusatzbeiträge
-1
 Die 36 Einwohnergemeinden mit der tiefsten Steuerkraft erhalten Zusatzbeiträge für einen zusätzlichen Ausgleich.
 2
 Die Höhe des Zusatzbeitrags richtet sich nach der Steuerkraft multipliziert mit
 der Einwohnerzahl. Der Regierungsrat regelt die Einzelheiten; er kann Steuerkraftkategorien bilden.
+
+1
 
 3
 
@@ -160,8 +125,34 @@ Voraussetzungen für die Beitragsausrichtung sind eine angemessene Ausschöpfung
 
 1
 
+4
+
+185
+
+b. der eineinhalbfachen Anzahl der fremdsprachigen Schülerinnen und Schüler
+im Kindergarten und in Regelklassen, und
+c. der zweifachen Anzahl der Schülerinnen und Schüler mit besonderer Indikation in Regelklassen sowie der Schülerinnen und Schüler in Einführungs- oder
+Kleinklassen.
+3
+
+Der Beitrag richtet sich nach der gewichteten Anzahl Schülerinnen oder Schüler
+über dem kantonalen Durchschnitt.
+§ 12
+Sozialhilfe
+Einwohnergemeinden, deren Sozialindex höher ist als der kantonale, mit den
+Einwohnerzahlen gewichtete Durchschnitt der Sozialindices, erhalten einen
+Beitrag als Sonderlastabgeltung für die Sozialhilfe.
+2
+Der Beitrag richtet sich nach der Anzahl Indexpunkte über dem kantonalen
+Durchschnitt.
+3
+Der Regierungsrat regelt die Definition des Sozialindex'.
+
+1
+
 §9
 Ausgleichsfonds
+1
 Alle Einwohnergemeinden entrichten jährlich einen Beitrag nach Massgabe
 ihrer Einwohnerzahl in einen kantonalen Fonds (kurz: Ausgleichsfonds).
 2
@@ -170,8 +161,6 @@ Bedarfs fest. Der Beitrag darf 30 Fr. pro Einwohnerin oder Einwohner nicht
 übersteigen.
 3
 Aus dem Ausgleichsfonds werden die Zusatz- und die Einzelbeiträge ausgerichtet.
-
-1
 
 C.
 
@@ -201,52 +190,18 @@ Die gewichtete Anzahl ist die Summe
 a. der einfachen Anzahl der deutschsprachigen Schülerinnen und Schüler im
 Kindergarten und in Regelklassen,
 
-84 - 1.1.2010
+87 - 1.9.2011
 
-4
-
-185
-
-5
-
-b. der eineinhalbfachen Anzahl der fremdsprachigen Schülerinnen und Schüler
-im Kindergarten und in Regelklassen, und
-c. der zweifachen Anzahl der Schülerinnen und Schüler mit besonderer Indikation in Regelklassen sowie der Schülerinnen und Schüler in Einführungs- oder
-Kleinklassen.
-
-D.
-
-185
-Schlussbestimmungen
-
-§ 16
-Änderung des Gesetzes über den öffentlichen Verkehr
-Das Gesetz vom 18. April 1985 1 zur Förderung des öffentlichen Verkehrs wird
-wie folgt geändert: ...2
-
-3
-
-Der Beitrag richtet sich nach der gewichteten Anzahl Schülerinnen oder Schüler
-über dem kantonalen Durchschnitt.
-§ 12
-Sozialhilfe
-1
-Einwohnergemeinden, deren Sozialindex höher ist als der kantonale, mit den
-Einwohnerzahlen gewichtete Durchschnitt der Sozialindices, erhalten einen
-Beitrag als Sonderlastabgeltung für die Sozialhilfe.
-2
-Der Beitrag richtet sich nach der Anzahl Indexpunkte über dem kantonalen
-Durchschnitt.
-3
-Der Regierungsrat regelt die Definition des Sozialindex'.
 § 13
 Nicht-Siedlungsfläche
-1
 Einwohnergemeinden, deren Anteil Nicht-Siedlungsfläche an der Gesamtfläche
 grösser ist als der entsprechende kantonale Durchschnitt, erhalten einen Beitrag
 als Sonderlastabgeltung für die Nicht-Siedlungsfläche.
 2
 Der Beitrag richtet sich nach der Fläche über dem kantonalen Durchschnitt.
+
+1
+
 § 14
 Berechnung
 Der Regierungsrat regelt die Berechnungsgrundlagen und Berechnungsweisen
@@ -258,7 +213,6 @@ Er orientiert sich dabei an empirischen Grenz- oder Durchschnittskosten.
 
 § 15
 Kumulierte Sonderlasten
-1
 Einwohnergemeinden, deren Summe der Sonderlasten gemäss den §§ 11-13
 90% oder mehr des entsprechenden kantonalen Durchschnitts beträgt, erhalten
 einen Beitrag als Abgeltung für die kumulierten Sonderlasten.
@@ -268,22 +222,66 @@ Absatz 3.
 3
 Die Summe der auszurichtenden Beiträge beträgt 20% der Summe der gemäss
 den §§ 11-14 berechneten Abgeltungen. Die für diese Abgeltungen auszurichtenden Beiträge werden anteilsmässig vermindert.
+1
 
+5
+
+185
+
+C bis .1 Kompensationsleistung
+
+Vademekum
+
+§ 15a 2
+Leistung der Einwohnergemeinden
+1
+Zur Kompensation von Aufgabenverschiebungen leisten die Einwohnergemeinden dem Kanton
+a. im Jahr 2011 5'586'250 Fr.,
+b. in den folgenden Jahren je 13'407'000 Fr.
+
+Erlasstitel
+
+Finanzausgleichsgesetz (FAG)
+
+SGS-Nr.
+
+185
+
+GS-Nr.
+
+36.1176
+
+2
+
+Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
+
+Erlassdatum 25. Juni 2009
+In Kraft seit
+
+1. Januar 2010
+
+> Übersicht Systematische Gesetzessammlung des Kantons BL
+D.
+
+Schlussbestimmungen
+
+§ 16
+Änderung des Gesetzes über den öffentlichen Verkehr
+Das Gesetz vom 18. April 1985 3 zur Förderung des öffentlichen Verkehrs wird
+wie folgt geändert: ...4
 § 17
 Änderung des Ergänzungsleistungsgesetzes
-Das Ergänzungsleistungsgesetz vom 15. Februar 1973 3 zur AHV und zur IV wird
-wie folgt geändert: ...4
+Das Ergänzungsleistungsgesetz vom 15. Februar 1973 5 zur AHV und zur IV wird
+wie folgt geändert: ...6
 § 18
 Änderung des Sozialhilfegesetzes
-Das Gesetz vom 21. Juni 2001 5 über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) wird wie folgt geändert: ...6
+Das Gesetz vom 21. Juni 2001 7 über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) wird wie folgt geändert: ...8
 § 19
 Aufhebung bisherigen Rechts
-Das Finanzausgleichsgesetz vom 5. Juni 2003 7 wird aufgehoben.
+Das Finanzausgleichsgesetz vom 5. Juni 2003 9 wird aufgehoben.
 § 20
 Inkrafttreten
 Dieses Gesetz tritt am 1. Januar 2010 in Kraft.
-
-www.bl.ch/lex
 
 1
 2
@@ -292,7 +290,11 @@ www.bl.ch/lex
 5
 6
 7
+8
+9
 
+Ergänzung vom 10. Februar 2011 (GS 37.509), in Kraft seit 1. August 2011.
+Ergänzung vom 10. Februar 2011 (GS 37.509), in Kraft seit 1. August 2011.
 GS 29.89, SGS 480
 GS 36.1180
 GS 25.130, SGS 833
@@ -301,4 +303,24 @@ GS 34.143, SGS 850
 GS 36.1180
 GS 34.1130, SGS 185
 
-84 - 1.1.2010
+87 - 1.9.2011
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
+sind. > Mehr
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+Datum
+
+GS-Nr.
+
+In Kraft seit
+
+Bemerkungen
+
+10.02.2011
+
+37.505
+
+01.08.2011
+
+wg. Übernahme Sek-schulbauten
