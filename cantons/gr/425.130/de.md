@@ -1,261 +1,234 @@
 ---
 jurisdiction: "GR"
 number: "425.130"
-title: "Verordnung über die Handelsmittelschule im Kanton Graubünden"
+title: "Verordnung über die Handelsmittelschule"
 lang: "de"
-version: "2004-08-15"
-source: "https://www.lexfind.ch/tolv/47182/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/47184/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8865"
 format: "pdf"
 ---
 
 425.130
 
-Verordnung über die Handelsmittelschule im Kanton Graubünden (HMSVO)
-Gestützt auf Art. 19 in Verbindung mit Art. 5, 7 und Art. 14 des Mittelschulgesetzes 1)
-von der Regierung erlassen am 25. Juni 2002
+Verordnung über die Handelsmittelschule
+(HMSVO)
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) und Art. 19 des
+Gesetzes über die Mittelschulen im Kanton Graubünden 2)
+von der Regierung erlassen am 8. November 2011
 
 I.
+Geltungsbereich
+
+Ausbildungsdauer
+
+Lehrplan
 
 Allgemeine Bestimmungen
 
 Art. 1
 1
-Diese Verordnung regelt für die nach den Bestimmungen des Bundes- Geltungsbereich
-rechts geführte Handelsmittelschule mit kaufmännischer Berufsmaturität
-die Semesterpromotion, die Diplomprüfung und den Berufsmaturitätsabschluss.
+Diese Verordnung regelt für die nach den Bestimmungen des Bundesrechts geführten Handelsmittelschulen mit kaufmännischer Berufsmaturität die Semesterpromotion, die Bedingungen für die Erlangung des eidgenössischen Fähigkeitszeugnisses Kauffrau/Kaufmann erweiterte Grundbildung sowie der Berufsmaturität.
 2
-Reglemente privater Mittelschulen, welche von Bestimmungen im Geltungsbereich dieser Verordnung abweichen, bedürfen der Genehmigung
-durch die Regierung.
+Reglemente privater Mittelschulen, welche von Bestimmungen dieser
+Verordnung abweichen, bedürfen der Genehmigung durch die Regierung.
 3
-Soweit diese Verordnung keine ausdrücklichen Regelungen enthält, gelangen die Bestimmungen der Verordnung über das Gymnasium sinngemäss zur Anwendung.
+Soweit diese Verordnung keine ausdrücklichen Regelungen enthält, gelangen die Bestimmungen der Verordnung über das Gymnasium 3) sowie
+die Bestimmungen des Bundes zur beruflichen Grundbildung sinngemäss
+zur Anwendung.
 Art. 2
-Die Ausbildung dauert bis zur kaufmännischen Berufsmaturität in der Re- Ausbildungsdauer
-gel vier Jahre. Sie gliedert sich in eine dreijährige Vollzeitschule und in
-einen anschliessend zu absolvierenden, von der Schule begleiteten betrieblichen Praxisaufenthalt im Rahmen der Berufsmaturität.
+Die Ausbildung dauert bis zum Erwerb des eidgenössischen Fähigkeitszeugnisses Kauffrau/Kaufmann erweiterte Grundbildung mit Berufsmaturität in der Regel vier Jahre. Sie gliedert sich in eine dreijährige schulische
+Vollzeitausbildung und in ein anschliessend zu absolvierendes einjähriges
+betriebliches Praktikum.
 Art. 3
-Der Unterricht wird nach dem gemäss bundesrechtlichen Vorgaben auf- Lehrplan
-gebauten und von der Regierung genehmigten Lehrplan erteilt.
+Der Unterricht wird gemäss dem nach bundesrechtlichen Vorgaben aufgebauten und von der Regierung genehmigten Lehrplan erteilt.
+
+1) BR 110.100
+
+2) BR 425.000
+3) BR 425.050
+
+0
+
+Verordnung über die Handelsmittelschule (HMSVO)
 
 II.
+
+425.130
 
 Promotion
 
 Art. 4
-Promotionsfächer sind:
-
 Promotionsfächer
-
-1) BR 425.000
-
-1.1.2005
-
-1
-
-425.130
-
-VO über die Handelsmittelschule im Kanton Graubünden
-1.
-
-2.
-3.
-
-Promotionsbedingungen
-
-Die Grundlagenfächer erste Landessprache (Deutsch, italiano, rumantsch/Deutsch); zweite Landessprache; dritte Sprache (Landesoder Nichtlandessprache); Geschichte und Staatslehre; Volkswirtschaft/ Betriebswirtschaft/Recht und Mathematik.
-Das Schwerpunktfach Finanz- und Rechnungswesen.
-Ein Ergänzungsfach sowie die zusätzlichen Unterrichtsfächer Information und Kommunikation (Informatik, Textverarbeitung/ Korrespondenz); Geographie; Naturwissenschaften und ein weiteres Fach.
-
+Die Promotionsfächer sind:
+1. Die Grundlagenfächer erste Landessprache (Deutsch, rumantsch/Deutsch,
+italiano); zweite Landessprache (tedesco, Französisch, Italienisch); dritte
+Sprache (Englisch); Geschichte und Staatslehre; Volkswirtschaft/Betriebswirtschaft/Recht; Mathematik;
+2. Das Schwerpunktfach Finanz- und Rechnungswesen;
+3. Die Ergänzungsfächer Geografie und Naturwissenschaften sowie die
+zusätzlichen Unterrichtsfächer Information/Kommunikation/Administration; integrierte Praxisteile; fächerübergreifende Projekte.
 Art. 5
-1
-Die Promotion in das nächste Semester erfolgt, wenn der nicht gerundete
-Durchschnitt der Noten der Promotionsfächer mindestens den Wert 4.0 erreicht, höchstens 3 Noten ungenügend sind und die Summe aller Notenabweichungen von 4 nach unten den Wert 2.5 nicht übersteigt.
+Die Promotion in das nächste Semester erfolgt, wenn der nicht gerundete SemesterDurchschnitt der Noten der Promotionsfächer mindestens 4.0 erreicht, promotion
+höchstens drei Noten ungenügend sind und die Summe aller Notenabweichungen von 4.0 nach unten den Wert von 2.5 nicht übersteigt.
 2
 Wer diese Voraussetzungen nicht erfüllt, wird provisorisch promoviert.
 Nach einer provisorischen Promotion müssen im nächsten Zeugnis die
 Promotionsbedingungen erfüllt werden. Andernfalls müssen die letzten
-zwei Unterrichtssemester wiederholt werden.
+zwei Semester wiederholt werden.
+1
 
-III. Diplomprüfung
-Zeitpunkt der
-Diplomprüfung
+III.
 
-Zulassungsvoraussetzungen
-
-Diplomfächer,
-Fachnoten
-
-2
+Schulischer Ausbildungsabschluss
 
 Art. 6
 1
-Die schriftlichen und mündlichen Prüfungen finden vor den Sommerferien am Ende des dritten Ausbildungsjahres statt. Mathematik und ein
-weiteres Prüfungsfach können ein Jahr vor der Diplomprüfung abgeschlossen werden.
+Die schriftlichen und mündlichen Prüfungen finden vor den Sommerfe- Zeitpunkt der
+rien am Ende des dritten Ausbildungsjahres statt. Mathematik wird ein Prüfungen
+Jahr früher abgeschlossen.
 2
 Den Zeitpunkt der Prüfungen bestimmt das Departement.
 Art. 7
-Die Zulassung erfordert den Besuch einer Handelsmittelschule im Kanton
+Die Zulassung erfordert den Besuch einer Handelsmittelschule im Kanton Zulassung
 Graubünden in der Regel während mindestens der letzten zwei Jahre vor
-der Diplomprüfung.
+dem Abschluss des schulischen Ausbildungsteils.
 Art. 8
-1
-Für die Erteilung des Diploms und als Teil des Berufsmaturitätsabschlusses sind die Leistungen folgender Fächer massgebend:
-1. Die promotionswirksamen Grundlagenfächer
-2. Das Schwerpunktfach
-3. Das Ergänzungsfach: Geographie oder Naturwissenschaften oder ein
-weiteres Fach;
-4. Information und Kommunikation; Geographie; Naturwissenschaften
-und ein weiteres Fach.
-
-1.1.2005
-
-VO über die Handelsmittelschule im Kanton Graubünden
-
-425.130
-
-Jedes Diplomfach wird mit einer auf halbe und ganze Noten gerundeten
-Fachnote bewertet.
-2
-
+Die Fachhochschulen sind an der Durchführung der Abschlussprüfungen Einbezug der
+Fachhochschulen
+angemessen zu beteiligen.
 Art. 9
-1
-Schriftlich geprüft werden die erste Landessprache; die zweite Landes- Prüfungsfächer
-sprache; Mathematik; Finanz- und Rechnungswesen; Information und
-Kommunikation (Textverarbeitung und Korrespondenz).
-2
-Mündlich geprüft werden die erste Landessprache; die zweite Landessprache; die dritte Sprache; Volkswirtschaft/Betriebswirtschaft/Recht; Geschichte und Staatslehre.
-3
-Für die schriftlichen und mündlichen Prüfungen werden ganze und halbe
-Noten erteilt.
-Art. 10
-1
-Fachnoten
-Die Fachnoten werden gesetzt:
-1. In den Fächern, in denen eine Prüfung stattfindet, je zur Hälfte auf
-Grund der Leistungen im letzten Ausbildungsjahr und der Leistungen
-in der Prüfung.
-2. In den übrigen Fächern auf Grund der Leistungen im letzten Ausbildungsjahr, in dem das Fach unterrichtet wurde.
-2
-Vom zuständigen Bundesamt anerkannte externe Sprachdiplome können
-in den entsprechenden Fächern Bestandteil der Fachnote bilden. Die
-Fachnote ergibt sich in diesem Fall je zur Hälfte aus der umgerechneten
-Note der externen Sprachdiplomprüfung und dem Mittel der letzten beiden Semesterzeugnisnoten.
-Art. 11
-Das Diplom wird erteilt, wenn der nicht gerundete Durchschnitt der Fach- Prüfungserfolg
-noten mindestens 4.0 beträgt, die Summe aller Notenabweichungen von
-4.0 nach unten den Wert von 2.5 nicht übersteigt und nicht mehr als drei
-Fachnoten unter 4 erzielt werden.
-Art. 12
-Bei Nichtbestehen kann die Prüfung nach der Wiederholung der Ab- Wiederholung der
-schlussklasse einmal wiederholt werden. Dabei kann die Prüfung in den Prüfung
-Fächern erlassen werden, in denen in der ersten Prüfung mindestens die
-Fachnote 5 erreicht wurde und im Wiederholungsjahr gute Jahresleistungen erbracht wurden. Die Fachnoten der ersten Prüfung werden in diesem
-Fall übernommen.
+Schriftlich geprüft werden die erste Landessprache, die zweite Landes- Prüfungsfächer
+sprache, Mathematik, Finanz- und Rechnungswesen, Information/Kommunikation/Administration.
 
-1.1.2005
+1
 
-3
+1
 
 425.130
 
-Ausgestaltung
-des
-Diplomausweises
+Verordnung über die Handelsmittelschule (HMSVO)
+2
+Mündlich geprüft werden die erste Landessprache, die zweite Landessprache, die dritte Sprache, Volkswirtschaft/Betriebswirtschaft/Recht,
+Geschichte und Staatslehre.
+3
+Das Fach Information/Kommunikation/Administration wird auf eine
+Zehntelsnote, die übrigen Fächer werden mit halben und ganzen Noten
+bewertet.
 
-VO über die Handelsmittelschule im Kanton Graubünden
+Fachnoten
 
-Art. 13
-Der Diplomausweis enthält die Fachnoten der Diplomfächer. Er kann zusätzlich die Noten weiterer Fächer sowie eine Note für Turnen und Sport
-enthalten. Die erworbenen externen Sprachdiplome werden aufgeführt.
+Notenausweis
+
+Art. 10
+Fachnoten werden gemäss folgenden Bestimmungen in den promotionswirksamen Grundlagenfächern, dem Schwerpunktfach, einem Ergänzungsfach und in Information/Kommunikation/Administration gesetzt:
+1. In den Fächern, in denen eine Prüfung stattfindet, je zur Hälfte auf
+Grund der Leistungen im letzten Ausbildungsjahr und in der Prüfung;
+2. Im Ergänzungsfach auf Grund der Leistungen im letzten Ausbildungsjahr, in dem das Fach unterrichtet wurde.
+2
+Vom zuständigen Bundesamt anerkannte Sprachdiplome können in den
+entsprechenden Fächern Bestandteil der Fachnote sein. Die Fachnote ergibt sich in diesem Fall je zur Hälfte aus der umgerechneten Note der externen Sprachdiplomprüfung und dem Mittel der letzten beiden Semesterzeugnisnoten.
+1
+
+Art. 11
+Der Notenausweis enthält die Fachnoten der Abschlussprüfung, die Noten
+weiterer Fächer sowie die Note für Turnen und Sport. Die erworbenen externen Sprachdiplome werden aufgeführt.
 
 IV.
-Praxisaufenthalt
+Praktikum
 
-Zulassung zur
-Praktischen
-Prüfung
+Leistungsbeurteilung
 
-Praktische
-Prüfung
-
-Notengebung
-
-Prüfung
-
-4
-
-Berufsmaturitätsabschluss
-
-Art. 14
-Die Schulleitungen erlassen gemeinsam Weisungen, wie der erforderliche
-betriebliche Praxisaufenthalt von insgesamt mindestens 39 Wochen zu gestalten ist. Mindestens vier Wochen sind am Ende des zweiten Ausbildungsjahres, die restlichen Wochen nach der Diplomprüfung zu absolvieren.
-Art. 15
-Zur Prüfung im Fach „Praktische Arbeiten“ beziehungsweise zur Praktischen Prüfung, werden nur Absolventinnen und Absolventen zugelassen,
-welche die Diplomprüfung auf Berufsmaturitätsniveau an einer Bündner
-Handelsmittelschule bestanden und den betrieblichen Praxisaufenthalt unter der Aufsicht der Schule absolviert haben. Die praktische Prüfung ist an
-jener Schule abzulegen, an der bereits das Diplom erlangt wurde.
-Art. 16
-1
-Die Praktische Prüfung umfasst eine während des betrieblichen Praxisaufenthaltes verfasste schriftliche Arbeit und eine mündliche Prüfung zu
-den Kenntnissen aus dem Betrieb und der Branche. Die schriftliche Arbeit
-muss selbständig verfasst, praxisrelevant und für den Arbeitgeber von
-Nutzen sein.
 2
-Die Schulleitungen erlassen gemeinsam Weisungen zur schriftlichen Arbeit und zur mündlichen Prüfung.
-Art. 17
-Der schriftliche und der mündliche Teil der Praktischen Prüfung werden
-benotet. Der auf ganze und halbe Noten gerundete Durchschnitt beider
-Noten zählt doppelt.
-Art. 18
-1
-Examinierende für die Praktische Prüfung sind die den betrieblichen Praxisaufenthalt betreuende Lehrkraft sowie die Arbeitgeberin oder der
-Arbeitgeber beziehungsweise eine Branchenvertretung. Die Prüfung findet unter der Aufsicht einer Expertin oder eines Experten statt.
-2
-Die Fachhochschulen sind an der Durchführung der Prüfung angemessen
-zu beteiligen.
-1.1.2005
 
-VO über die Handelsmittelschule im Kanton Graubünden
+Betrieblicher Ausbildungsabschluss
+
+Art. 12
+1
+Das Amt für Höhere Bildung erlässt nach Rücksprache mit den zuständigen Organisationen der Arbeitswelt, dem Amt für Berufsbildung sowie
+den Schulleitungen Weisungen betreffend Ausgestaltung des einjährigen
+betrieblichen Praktikums.
+2
+Die Lernenden suchen ihren Praktikumsplatz selbst. Die Schule unterstützt die Lernenden bei der Suche nach einer Praktikumsstelle.
+3
+Die Lernenden werden während des Praktikums von einer Lehrperson
+der Schule begleitet.
+Art. 13
+Der Leistungsbeurteilung des betrieblichen Ausbildungsabschlusses umfasst die folgenden vier Bereiche:
+1. Zwei Arbeits- und Lernsituationen während des Praktikums;
+1
+
+Verordnung über die Handelsmittelschule (HMSVO)
 
 425.130
 
-Art. 19
-Das eidgenössische Berufsmaturitätszeugnis wird erteilt, wenn der Durch- Notengebung
-schnitt der Diplomnoten und der Praktischen Prüfung mindestens den
-nicht gerundeten Notendurchschnitt 4.0 ergeben, die Summe aller
-Notenabweichungen von 4.0 nach unten den Wert von 2.5 nicht übersteigt
-und nicht mehr als drei Fachnoten unter 4 erzielt werden.
-Art. 20
-Bei Nichtbestehen der Berufsmaturitätsprüfung erfolgt einmal die Zulas- Nichtbestehen
-sung zu einer Wiederholungsprüfung nach einem weiteren Praxisjahr. Die
-Noten der ersten Praktischen Prüfung verfallen.
+2.
+
+Je eine Prozesseinheit im Rahmen der integrierten Praxisteile und
+während des Praktikums;
+3. Zentral vorgegebene sowie branchenspezifische schriftliche Prüfungsteile aufgrund der Leistungsziele für die Bildung in beruflicher Praxis;
+4. Branchenspezifische mündliche Prüfung.
+2
+Die Leistungen der vier Bereiche werden nach den Bestimmungen des
+Bundes bewertet.
 
 V.
 
-Schlussbestimmungen
+Eidgenössisches Fähigkeitszeugnis und Berufsmaturität
 
-Art.
+Art. 14
+Wer den nach den Bestimmungen des Bundes beurteilten schulischen und Eidgenössisches
+betrieblichen Abschluss für das Eidgenössische Fähigkeitszeugnis besteht, Fähigkeitszeugnis
+erhält das Eidgenössische Fähigkeitszeugnis Kauffrau/Kaufmann erweiterte Grundbildung.
+Art. 15
+Die Berufsmaturität ist bestanden, wenn der nicht gerundete Durchschnitt Berufsmaturität
+der Fachnoten ohne Information/Kommunikation/Administration mindestens 4.0 beträgt, höchstens zwei Fachnoten ungenügend sind und die Summe aller Notenabweichungen von 4.0 nach unten den Wert von 2.0 nicht
+übersteigt.
+Art. 16
+Wer die Bedingungen für die Erlangung der Berufsmaturität am Ende Wiederholung
+der schulischen Ausbildung nicht erfüllt, kann die Prüfungen nach Repeti- von Prüfungen
+tion der Abschlussklasse einmal wiederholen.
+2
+Wer die Voraussetzungen für das Bestehen der Berufsmaturität erfüllt,
+nicht aber diejenigen für den Erwerb des Eidgenössischen Fähigkeitszeugnisses, kann am nächsten ordentlichen Prüfungstermin einmal eine Ersatzprüfung in den ungenügenden Fächern des Eidgenössischen Fähigkeitszeugnisses absolvieren.
+1
 
-21 1)
+Art. 17
+1
+Bei Nichtbestehen der Berufsmaturität werden die schulischen Noten Eidgenössisches
+nach Massgabe des Bundes in Noten für das Eidgenössische Fähigkeits- Fähigkeitszeugnis
+ohne Berufszeugnis umgerechnet.
+maturität
+2
+Werden nach der Umrechnung die Bestimmungen für das Eidgenössische Fähigkeitszeugnis erfüllt, wird das Eidgenössische Fähigkeitszeugnis erweiterte Grundbildung abgegeben.
 
-Art. 22
-Der Vollzug obliegt dem Departement.
-Art.
+3
 
+425.130
+
+Verordnung über die Handelsmittelschule (HMSVO)
+
+VI.
 Vollzug
 
-23 2)
+Übergangsbestimmung
 
-Art. 24
-Diese Verordnung tritt auf den 1. August 2002 in Kraft und ersetzt die Inkrafttreten,
-Verordnung für die Handelsmittelschule der Bündner Kantonsschule vom Aufhebung
+Inkrafttreten,
+Aufhebung
 bisherigen Rechts
-8. Dezember 1992 3).
 
-1) Aufgehoben gemäss RB vom 10. August 2004; tritt am 15. August 2004 in Kraft
-2) Aufgehoben gemäss RB vom 10. August 2004; tritt am 15. August 2004 in Kraft
-3) AGS 1992, 2710; AGS 1995, 3456 und AGS 1996. 3642
+Schlussbestimmungen
 
-1.1.2005
+Art. 18
+Der Vollzug obliegt dem Amt.
+Art. 19
+Für Schülerinnen und Schüler, welche im Schuljahr 2011/12 die zweite
+oder dritte Klasse der Handelsmittelschule besuchen, gelten die bisherigen
+Bestimmungen der Verordnung über die Handelsmittelschule im Kanton
+Graubünden.
+Art. 20
+Diese Verordnung tritt rückwirkend auf den 1. August 2011 in Kraft und
+ersetzt die Verordnung über die Handelsmittelschule im Kanton Graubünden (HMSVO) vom 25. Juni 2002 1).
 
-5
+1) AGS 2003, KA 3090 und AGS 2004, KA 2773
+
+4
