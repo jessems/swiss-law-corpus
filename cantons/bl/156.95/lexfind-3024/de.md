@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "156.95"
 title: "Anhang: Funktionskatalog (Anhang zum Erlass Verordnung über die Lehrerinnen- und Lehrerfunktionen vom 21. Juni 2005)"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/11793/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/11795/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3024"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ format: "pdf"
 156.95
 
 Anhang 1 : Funktionskatalog
+Inkrafttreten der letzen Änderung: 1. August 2011
 (Anhang zum Erlass Verordnung über die Lehrerinnen- und Lehrerfunktionen
 vom 21. Juni 2005, SGS 156.95)
 1. Kindergarten
@@ -528,7 +529,6 @@ Lohnklasse:
 11 auf Oberstufe mit Diplom Sekundarstufe Niveau A (1.-3. Klasse)
 Anstellung:
 unbefristet
-
 405 E.12 Lehrerin/Lehrer an Kleinklassen / Fremdsprachenklasse
 Ausbildungsvoraussetzung: - 3 Jahre Ausbildung Primarstufe
 - Fundierte Kenntnisse in mindestens einer
@@ -632,7 +632,6 @@ Lohnklasse:
 13
 Anstellung:
 unbefristet
-
 406 E.11 Lehrerin/Lehrer am Werkjahr
 Ausbildungsvoraussetzung: - 3 Jahre Ausbildung Primarstufe
 - 2 Jahre Heilpädagogisches Diplom
@@ -787,37 +786,43 @@ Lohnklasse:
 12
 Anstellung:
 unbefristet
-407 D.13 Typ D (Lehrberechtigung in einem nichtwissenschaftl. Fach)
+407 D.13 Typ D (Lehrberechtigung in einem nichtwissenschaftl. Fach)1
 Ausbildungsvoraussetzung: 4 Jahre Sekundarstufe I Ausbildung
 Lehrdiplom/Lehrausweis:
 Lehrberechtigung in 1 nichtwissenschaftl.
-Fach auf Sekundarstufe I (Sport, manuelles Gestalten Hauswirtschaft)
-Zusatzkenntnisse:
-4
+Fach auf Sekundarstufe I (manuelles Gestalten,
+Hauswirtschaft)
+Berufserfahrung:
+4 Jahre
 Pflichtstunden:
 26
 Lohnklasse:
 13
 Anstellung:
 unbefristet
+
+1
+
+Fassung vom 1. März 2011 (GS 37.419), in Kraft seit 1. August 2011.
+
+87 - 1.9.2011
+
+16
+
+156.95
+
 407 E.14/16 Lehrerin/Lehrer an Sekundarschule (Studierende)
 Ausbildungsvoraussetzung: Im Universitäts- oder SLA-Studium
 Lehrdiplom/Lehrausweis:
 kein
-87 - 1.9.2011
-
-16
 Berufserfahrung:
-Pflichtstunden:
-Lohnklasse:
-Anstellung:
-
-156.95
 4 Jahre
+Pflichtstunden:
 26
+Lohnklasse:
 14 mind. 3 Semester Universitäts- oder SLA-Studium
+Anstellung:
 befristet
-
 407 F.10/11/12/13 Lehrerin/Lehrer an Sekundarschule
 Ausbildungsvoraussetzung: - Siehe Lehrdiplom/Lehrausweis
 und
@@ -853,26 +858,26 @@ Lohnklasse:
 13
 Anstellung:
 befristet
+
+17
+
+156.95
+
 407 H.12/13 Lehrerin/Lehrer an Sekundarschule
 Ausbildungsvoraussetzung: - Lizentiat
 oder
 - anderer Hochschulabschluss
-
-17
 Lehrdiplom/Lehrausweis:
-Berufserfahrung:
-Pflichtstunden:
-Lohnklasse:
-Anstellung:
-
-156.95
 kein
+Berufserfahrung:
 4 Jahre
+Pflichtstunden:
 26
+Lohnklasse:
 13 mit Abschluss in einem Fach
 12 mit Abschluss in 2 und mehr Fächern
+Anstellung:
 befristet
-
 407 I.14/15 Lehrerin/Lehrer an Sekundarschule
 Ausbildungsvoraussetzung: - Berufslehre
 - Pädagogische Zusatzausbildung
@@ -899,6 +904,29 @@ Lohnklasse:
 16
 Anstellung:
 befristet
+407 K.12 Typ K (Monofachunterricht Sport Sek. I)1
+Ausbildungsvoraussetzung: Diplom Sport I 4 Semester
+Lehrdiplom/Lehrausweis:
+Diplom Sport I 4 Semester
+Berufserfahrung:
+4 Jahre
+Pflichtstunden:
+26
+Lohnklasse:
+12
+Anstellung:
+unbefristet
+
+1
+
+Ergänzung vom 1. März 2011 (GS 37.419), in Kraft seit 1. August 2011.
+
+87 - 1.9.2011
+
+18
+
+156.95
+
 407 L.10 Lehrerin/Lehrer an Sekundarschule Niveau A, E und P mit mind. 3
 Fächern
 Ausbildungsvoraussetzung: - Master of Arts Sekundarstufe I
@@ -915,13 +943,6 @@ Lohnklasse:
 max. 50% resp. max. 9 Std./W oche
 Anstellung:
 unbefristet
-
-87 - 1.9.2011
-
-18
-
-156.95
-
 407 M.11 Lehrerin/Lehrer an Sekundarschule Niveau A, E und P mit 2 Fächer
 Ausbildungsvoraussetzung: - Master of Arts Sekundarstufe I
 Lehrdiplom/Lehrausweis:
@@ -954,21 +975,6 @@ unbefristet
 408 A.09 Wissenschaftliches Fach (inkl. Sporttheorie)
 Ausbildungsvoraussetzung: - Lizentiat 8 Semester oder gleichwertige Ausbildung
 - 1 Jahr Ausbildung Sekundarstufe II
-Lehrdiplom/Lehrausweis:
-Diplom Sekundarstufe II
-Berufserfahrung:
-4 Jahre
-Pflichtstunden:
-21
-Lohnklasse:
-9
-Anstellung:
-unbefristet
-408 B.09/10 Sport II mit wissenschaftlichem Fach (Sport II mit wissenschaftlichem Fach Sek.-Stufe II)
-Ausbildungsvoraussetzung: - Diplom Sport II 8 Semester
-und
-- Lizentiat in einem wissenschaftlichen Fach inkl.
-pädagogische Ausbildung
 
 19
 Lehrdiplom/Lehrausweis:
@@ -978,19 +984,32 @@ Lohnklasse:
 Anstellung:
 
 156.95
-- Diplom Sport II
-- Lizentiat
+Diplom Sekundarstufe II
 4 Jahre
-25 Sportunterricht
-21 wissenschaftlicher Unterricht
-10 Sportunterricht
-9 wissenschaftlicher Unterricht
+21
+9
 unbefristet
 
+408 B.09 Sport II mit wissenschaftlichem Fach (Sport II mit wissenschaftlichem
+Fach Sek.-Stufe II)1
+Ausbildungsvoraussetzung: - Diplom Sport II 8 Semester und
+- Lizentiat in einem wissenschaftlichen Fach inkl.
+pädagogische Ausbildung
+Lehrdiplom/Lehrausweis:
+- Diplom Sport II
+- Lizentiat
+Berufserfahrung:
+4 Jahre
+Pflichtstunden:
+25 Sportunterricht
+21 wissenschaftlicher Unterricht
+Lohnklasse:
+9
+Anstellung:
+unbefristet
 408 C.10 Sport mit wissenschaftlichem Fach (Sport II mit wissenschaftlichem
-Fach auf Sek.-Stufe I)
-Ausbildungsvoraussetzung: - Diplom Sport II 8 Semester
-und
+Fach auf Sek.-Stufe I)2
+Ausbildungsvoraussetzung: - Diplom Sport II 8 Semester und
 - wissenschaftlicher Abschluss in einem Fach auf
 Sekundarstufe I
 Lehrdiplom/Lehrausweis:
@@ -1003,34 +1022,41 @@ Pflichtstunden:
 21 wissenschaftlicher Unterricht
 25 Sportunterricht
 Lohnklasse:
-10 wissenschaftlicher Unterricht
-10 Sportunterricht
+10
 Anstellung:
 unbefristet
 408 D.10 Kunst I
 Ausbildungsvoraussetzung: - Hochschule für Gestaltung und Kunst 8 Semester
 - 1 Jahr Ausbildung Sekundarstufe II
+
+1
+2
+
+Fassung vom 1. März 2011 (GS 37.419), in Kraft seit 1. August 2011.
+Fassung vom 1. März 2011 (GS 37.419), in Kraft seit 1. August 2011.
+
+87 - 1.9.2011
+
+20
 Lehrdiplom/Lehrausweis:
+Berufserfahrung:
+Pflichtstunden:
+Lohnklasse:
+Bemerkungen:
+
+Anstellung:
+
+156.95
 - Diplom Hochschule für Gestaltung und Kunst
 - Diplom Sekundarstufe II
-Berufserfahrung:
 4 Jahre
-Pflichtstunden:
 21
-Lohnklasse:
 10
-Bemerkungen:
 - Schwerpunktfach Zeichnen
 - Ergänzungsfach bzw. Wahlkurs
 - Zeichnen DMS 3
 - Klassenstunde
-Anstellung:
 unbefristet
-87 - 1.9.2011
-
-20
-
-156.95
 
 408 E.10 Kunst II
 Ausbildungsvoraussetzung: - Hochschule für Gestaltung und Kunst 8 Semester
@@ -1072,37 +1098,31 @@ und/oder
 - Hauswirtschaft
 Berufserfahrung:
 5 Jahre
-Pflichtstunden:
-25
-Lohnklasse:
-12
-Anstellung:
-unbefristet
-408 H.11/12/13/14/15 Sport
-Ausbildungsvoraussetzung:
-Lehrdiplom/Lehrausweis:
-Berufserfahrung:
-Pflichtstunden:
-
-Diplom Sport I oder II 4 oder 8 Semester
-Diplom Sport I oder II
-3 Jahre
-25
 
 21
+Pflichtstunden:
 Lohnklasse:
-
 Anstellung:
 
 156.95
+25
+12
+unbefristet
+
+408 H.12/14/15 Sport (Sport I auf Sek.-Stufe II)1
+Ausbildungsvoraussetzung: Diplom Sport I 4 Semester
+Lehrdiplom/Lehrausweis:
+Diplom Sport I
+Berufserfahrung:
+3 Jahre
+Pflichtstunden:
+25
+Lohnklasse:
 15 Student Sport
 14 Student Sport mit 3 Semester
-13 mit Diplom Sport I
-12 mit Diplom Sport II
-11 mit Diplom Sport II und Zusatzausbildung in
-einem weiteren Fach
+12 mit Diplom Sport I
+Anstellung:
 befristet
-
 408 I.10/11/12/13 Lehrberechtigung Sekundarstufe I
 Ausbildungsvoraussetzung: - 4 Jahre Sekundarstufe I Ausbildung
 oder
@@ -1125,19 +1145,24 @@ Berufserfahrung:
 Pflichtstunden:
 21 wissenschaftlicher Unterricht
 25 nichtwissenschaftlicher Unterricht
-Lohnklasse:
-13 mit Lehrberechtigung in einem nichtwissenschaftlichen Fach
-12 mit Lehrberechtigung in einem wissenschaftlichen Fach
-11 mit Lehrberechtigung in 2 Fächern
-10 mit Lehrberechtigung in 3 Fächern
-Anstellung:
-befristet
+
+1
+
+Fassung vom 1. März 2011 (GS 37.419), in Kraft seit 1. August 2011.
 
 87 - 1.9.2011
 
 22
+Lohnklasse:
+
+Anstellung:
 
 156.95
+13 mit Lehrberechtigung in einem nichtwissenschaftlichen Fach
+12 mit Lehrberechtigung in einem wissenschaftlichen Fach
+11 mit Lehrberechtigung in 2 Fächern
+10 mit Lehrberechtigung in 3 Fächern
+befristet
 
 408 K.10/12 Unterricht ohne Lehrdiplom (wissenschaftl.)
 Ausbildungsvoraussetzung: wissenschaftlicher Abschluss
@@ -1183,24 +1208,36 @@ Ausbildungsvoraussetzung: - Berufslehre
 - pädagogische Zusatzausbildung
 Lehrdiplom/Lehrausweis:
 Lehrausweis ohne Seminarabschluss
+
+23
 Berufserfahrung:
+Pflichtstunden:
+Lohnklasse:
+Anstellung:
+
+156.95
 3 Jahre
+25
+14 mit Lehrausweis für ein Fach
+13 mit Lehrausweis für zwei und mehr Fächer
+unbefristet
+
+408 O.10 Sport (Monofach Sport II auf Sek.-Stufe II)1
+Ausbildungsvoraussetzung: Diplom Sport II 8 Semester
+Lehrdiplom/Lehrausweis:
+Diplom Sport II
+Berufserfahrung:
+4 Jahre
 Pflichtstunden:
 25
 Lohnklasse:
-14 mit Lehrausweis für ein Fach
-13 mit Lehrausweis für zwei und mehr Fächer
+10
 Anstellung:
 unbefristet
-
-23
-
-156.95
-
 9. Gewerblich Industrielle Berufsfachschule
 9.1. Berufsmittelschule
-409 A.09 Wissenschaftliches Fach
-Ausbildungsvoraussetzung: - Lizentiat 8 Semester oder ETH-Diplom
+409 A.09 Wissenschaftliches Fach2
+Ausbildungsvoraussetzung: - Lizentiat 8 Semester oder ETH-Diplom und
 - 1 Jahr Ausbildung Sekundarstufe II
 Lehrdiplom/Lehrausweis:
 Diplom Sekundarstufe II
@@ -1212,7 +1249,8 @@ Lohnklasse:
 9
 Anstellung:
 unbefristet
-
+(nicht für Sportunterricht, kein Sport auf Stufe
+BMS)
 409 B.10 Wissenschaftliches Fach
 Ausbildungsvoraussetzung: - Fachhochschulabschluss
 - 2 Jahre SIBP-Ausbildung berufsbegleitend
@@ -1228,6 +1266,17 @@ Lohnklasse:
 10
 Anstellung:
 unbefristet
+1
+2
+
+Ergänzung vom 1. März 2011 (GS 37.419), in Kraft seit 1. August 2011.
+Fassung vom 1. März 2011 (GS 37.419), in Kraft seit 1. August 2011.
+
+87 - 1.9.2011
+
+24
+
+156.95
 
 409 R.10 Wissenschaftliches Fach
 Ausbildungsvoraussetzung: - 3 Jahre Ausbildung Primarstufe
@@ -1245,36 +1294,21 @@ Lohnklasse:
 10
 Anstellung:
 unbefristet
-
-87 - 1.9.2011
-
-24
-
-156.95
-
-409 C.09/10 Sport II mit wissenschaftlichem Fach (Sport II mit wissenschaftlichem Fach Sek.-Stufe II)
-Ausbildungsvoraussetzung: - Diplom Sport II 8 Semester
-und
-- Lizentiat in einem wissenschaftlichen Fach
-oder
-ETH-Diplom
+409 C.10 Sport II (Sport II auf Sek.-Stufe II)1
+Ausbildungsvoraussetzung: Diplom Sport II 8 Semester
 Lehrdiplom/Lehrausweis:
-- Diplom Sport II
-- Lizentiat
+Diplom Sport II
 Berufserfahrung:
 4 Jahre
 Pflichtstunden:
-21 (wissenschaftlicher Unterricht an der BMS)
 25 (Sportunterricht im Pflichtunterricht)
 Lohnklasse:
-9 (wissenschaftlicher Unterricht an der BMS)
-10 (Sportunterricht im Pflichtunterricht)
+10
 Anstellung:
 unbefristet
 409 D.10 Sport mit wissenschaftlichem Fach (Sport II mit wissenschaftlichem
-Fach auf Sek.-Stufe I)
-Ausbildungsvoraussetzung: - Diplom Sport II 8 Semester
-und
+Fach auf Sek.-Stufe I)2
+Ausbildungsvoraussetzung: - Diplom Sport II 8 Semester und
 - wissenschaftlicher Abschluss in einem Fach auf
 Sekundarstufe I
 Lehrdiplom/Lehrausweis:
@@ -1291,22 +1325,23 @@ Lohnklasse:
 10 (Turnunterricht im Pflichtunterricht)
 Anstellung:
 unbefristet
+
+1
+2
+
+Fassung vom 1. März 2011 (GS 37.419), in Kraft seit 1. August 2011.
+Fassung vom 1. März 2011 (GS 37.419), in Kraft seit 1. August 2011.
+
+25
+
+156.95
+
 409 K.10 Sek. I-Lehrperson
 Ausbildungsvoraussetzung: - 3 Jahre Sekundarstufe I Ausbildung
 oder
 - 3 Jahre Universität mit wissenschaftlichem Abschluss
 - 1 Jahr pädagogische Ausbildung
-
-25
 Lehrdiplom/Lehrausweis:
-
-Berufserfahrung:
-Pflichtstunden:
-Lohnklasse:
-
-Anstellung:
-
-156.95
 - Lehrberechtigung in 3 Fächern (inkl. Zeichnen
 und Musik auf Sekundarstufe I)
 oder
@@ -1314,13 +1349,17 @@ oder
 01.01.2001
 Unterricht in nichtwissenschaftlichem Fach max.
 50% max. 9 Std./Woche
+Berufserfahrung:
 4 Jahre
+Pflichtstunden:
 21
+Lohnklasse:
 10 Lehrberechtigung in 3 und mehr Fächern
 11 Lehrberechtigung in 2 Fächern
 12 Lehrberechtigung in einem wissenschaftlichen
 Fach
 13 Lehrberechtigung in einem nichtwissenschaftlichen Fach
+Anstellung:
 befristet
 
 9.2. Fachabteilung (Pflichtunterricht) und Anlehre
@@ -1340,17 +1379,16 @@ Berufserfahrung:
 4 Jahre mit Lizentiat/Ausbildung Sekundarstufe II
 Pflichtstunden:
 23
-Lohnklasse:
-10
-11 Lizentiat ohne pädagogische Ausbildung
-Anstellung:
-unbefristet
-
 87 - 1.9.2011
 
 26
+Lohnklasse:
+Anstellung:
 
 156.95
+10
+11 Lizentiat ohne pädagogische Ausbildung
+unbefristet
 
 409 F.10 Berufskundliche Fächer
 Ausbildungsvoraussetzung: - Berufslehre mit Berufsmaturität
@@ -1395,19 +1433,19 @@ und
 Fach auf Sekundarstufe I
 oder
 - Diplom Berufsschule
-Berufserfahrung:
-4 Jahre
-Pflichtstunden:
-23 (allgemein bildender Unterricht)
-25 (Sportunterricht)
 
 27
+Berufserfahrung:
+Pflichtstunden:
 Lohnklasse:
 
 Bemerkungen:
 Anstellung:
 
 156.95
+4 Jahre
+23 (allgemein bildender Unterricht)
+25 (Sportunterricht)
 10 (allgemein bildender Unterricht)
 11 (Sportunterricht)
 10 (Sportunterricht) mit Diplom Berufsschule
@@ -1442,21 +1480,23 @@ befristet
 Ausbildungsvoraussetzung: - 3 Jahre Ausbildung Primarstufe
 - 1 Jahr Ausbildung Sekundarstufe Niveau A (1.3. Klasse)
 - Zusatzausbildung SIBP-Kurse
-Lehrdiplom/Lehrausweis:
-- Diplom Primarstufe oder
-- Diplom Kindergärtner/-in / Unterstufe Primarstufe
-Berufserfahrung:
-3 Jahre
-Pflichtstunden:
-23
+
 87 - 1.9.2011
 
 28
+Lehrdiplom/Lehrausweis:
+
+Berufserfahrung:
+Pflichtstunden:
 Lohnklasse:
 
 Anstellung:
 
 156.95
+- Diplom Primarstufe oder
+- Diplom Kindergärtner/-in / Unterstufe Primarstufe
+3 Jahre
+23
 11 Primarlehrpatent / Realschulpatent + SIBPKurs
 12 Primarlehrpatent / Realschulpatent
 13 Primarlehrpatent
@@ -1502,23 +1542,24 @@ Lohnklasse:
 11 (nach Fachabschluss (Lizentiat))
 Anstellung:
 befristet
+
+29
+
+156.95
+
 409 P.13/14 Lehrerin/Lehrer mit Lehrausweis
 Ausbildungsvoraussetzung: - Berufslehre
 - pädagogische Zusatzausbildung
 Lehrdiplom/Lehrausweis:
 Lehrausweis ohne Seminarabschluss
-
-29
 Berufserfahrung
-Pflichtstunden:
-Lohnklasse:
-Anstellung:
-
-156.95
 3 Jahre
+Pflichtstunden:
 23
+Lohnklasse:
 14 mit Lehrausweis für ein Fach
 13 mit Lehrausweis für 2 und mehr Fächer
+Anstellung:
 befristet
 
 9.3. Vorlehre
@@ -1901,7 +1942,6 @@ Lohnklasse:
 15 mit AGJM-Ausweis ohne Lehrpatent
 Anstellung:
 unbefristet
-
 11. Kantonale Technikerschule
 412 A.10 Fachhochschule
 Ausbildungsvoraussetzung: - Berufslehre mit Berufsmaturität
