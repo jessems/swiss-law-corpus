@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.562"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/5010/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/5011/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1364"
 format: "pdf"
 ---
@@ -20,8 +20,9 @@ Vom 22. Juni 2006
 1. Allgemeine Bestimmungen
 Art. 1
 1
-Die Vereinbarung regelt die Abgeltung der Vereinbarungskantone an Zweck
-die Kosten des beruflichen Unterrichts sowie an die Kosten der beruflichen Vollzeitausbildungen.
+Die Vereinbarung regelt die Abgeltung der Vereinbarungskantone an die Zweck
+Kosten des beruflichen Unterrichts sowie an die Kosten der beruflichen
+Vollzeitausbildungen.
 2
 Sie benennt die Bereiche, für die gesonderte Verfahren gelten, und regelt
 die Zuständigkeit.
@@ -127,11 +128,10 @@ Der Beitrag ist jeweils für ein volles Schuljahr geschuldet. Das Stichdatum fü
 Art. 6
 1
 Die schweizerische Berufsbildungsämter-Konferenz (SBBK) ist als Verfahren für
-eitere
-Fachkonferenz der Schweizerischen Konferenz der kantonalen Erzie- w
+Fachkonferenz der Schweizerischen Konferenz der kantonalen Erzie- weitere
 Leistungen
-hungsdirektoren (EDK) zuständig für die Antragstellung an die Konferenz der Vereinbarungskantone bezüglich weiterer Leistungen gemäss
-Absatz 2.
+hungsdirektoren (EDK) zuständig für die Antragstellung an die Konferenz
+der Vereinbarungskantone bezüglich weiterer Leistungen gemäss Absatz 2.
 2
 Weitere Leistungen, die zwischen den Kantonen abgegolten werden, sind
 insbesondere
@@ -144,6 +144,7 @@ e) individuelle Begleitung in der zweijährigen Grundbildung.
 Die Konferenz der Vereinbarungskantone legt Grundsätze und Beiträge
 für die Abgeltung der Leistungen gemäss Absatz 2 fest. Diese werden im
 Anhang aufgeführt. Vorbehalten bleibt Absatz 4.
+
 3
 
 400.562
@@ -205,9 +206,9 @@ Art. 9
 Für allfällige sich aus der Anwendung oder Auslegung dieser Vereinbarung ergebende Streitigkeiten zwischen den Vereinbarungskantonen wird
 ein Schiedsgericht eingesetzt.
 
-400.562
-
 Berufsfachschulvereinbarung, BFSV
+
+400.562
 
 Dieses setzt sich aus drei Mitgliedern zusammen, welche durch die Parteien bestimmt werden. Können sich die Parteien nicht einigen, so wird das
 Schiedsgericht durch den Vorstand der EDK bestimmt.
@@ -223,13 +224,13 @@ Art. 10
 Die Vereinbarung tritt in Kraft, wenn ihr 15 Kantone beigetreten sind, Inkrafttreten
 frühestens aber auf den Beginn des Schuljahres 2007/08.
 Art. 11
-Die Konferenz der Vereinbarungskantone der Interkantonalen Vereinba- Ausserkrafttzung der Interrung über Beiträge der Kantone an Schul- und Ausbildungskosten in der se
+Die Konferenz der Vereinbarungskantone der Interkantonalen Vereinba- Ausserkraftder Interrung über Beiträge der Kantone an Schul- und Ausbildungskosten in der setzung
 kantonalen
 2) ent- Vereinbarung
 Berufsbildung (Berufsschulvereinbarung) vom 30. August 2001
 Beiträge der
-scheidet über den Zeitpunkt der Ausserkraftsetzung dieser genannten üKber
-antone an
+scheidet über den Zeitpunkt der Ausserkraftsetzung dieser genannten über
+Kantone an
 Vereinbarung.
 Schul- und Ausbildungskosten in
 der
@@ -238,16 +239,16 @@ vom 30. August
 2001
 
 Art. 12
-Die Vereinbarung kann unter Einhaltung einer Frist von zwei Jahren Kündigung
-jeweils auf den 30. September durch schriftliche Erklärung an die Geschäftsstelle gekündigt werden, erstmals jedoch nach fünf Beitrittsjahren.
+Die Vereinbarung kann unter Einhaltung einer Frist von zwei Jahren je- Kündigung
+weils auf den 30. September durch schriftliche Erklärung an die Geschäftsstelle gekündigt werden, erstmals jedoch nach fünf Beitrittsjahren.
 Art. 13
 Kündigt ein Kanton die Vereinbarung, bleiben seine Verpflichtungen aus Weiterdauer der
 dieser Vereinbarung für die zum Zeitpunkt des Austritts in Ausbildung Verpflichtungen
 befindlichen Personen bestehen.
 Art. 14
-Dieser Vereinbarung kann das Fürstentum Liechtenstein auf der Grund- Fürstentum
-lage seiner eigenen Gesetzgebung beitreten. Ihm stehen alle Rechte und Liechtenstein
-Pflichten eines Vereinbarungskantons zu.
+Dieser Vereinbarung kann das Fürstentum Liechtenstein auf der Grundlage Fürstentum
+seiner eigenen Gesetzgebung beitreten. Ihm stehen alle Rechte und Pflich- Liechtenstein
+ten eines Vereinbarungskantons zu.
 
 1) SAR 220.300
 2) AGS 2004 S. 109 (SAR 400.560)
@@ -278,9 +279,9 @@ Inkrafttreten: 13. August 2007 1)
 
 Berufsfachschulvereinbarung, BFSV
 
-Anhang
+Anhang 1 ) (Stand 1. August 2011)
 
-1. Angebote und Tarife 1)
+1. Angebote und Tarife
 Angebotsbereich
 
 Umfang
@@ -292,69 +293,73 @@ Schulischer Anteil
 Woche
 Schulischer Anteil
 3–5 Tage pro Woche
-Einzeljahreslektion2
+Einzeljahreslektion 3)
 
 Berufsfachschule
 
-Teilzeit3
+Teilzeit 5)
 
 Vollzeit
 
-Berufsmaturität
-nach der Lehre
+Berufsmaturität nach
+der Lehre
 
 überbetriebliche
 Kurse (üK)
-Interkantonale
-Fachkurse (IFK)
+Interkantonale Fachkurse (IFK)
 Qualifikationsverfahren
 Nachholbildung
-Individuelle
-Begleitung zweijährige Grundbildung
+Individuelle Begleitung zweijährige
+Grundbildung
+
+1)
 
 Hinweis
 
-Tarif1 pro
+Tarif 2) pro
 Schuljahr
 Fr.
-7'100
+7'300
 
-13'500
-
+14'400
 1–7 Jahreslektionen
+
 Duale Lehre (1–2
-Tage), mit oder
-ohne lehrbegleitende Berufsmaturität3
+Tage), mit oder ohne
+lehrbegleitende
+Berufsmaturität 4)
 Lehrwerkstätten,
-HMS, Basislehrjahr (inkl. üK)
+HMS, Basislehrjahr
+(inkl. üK)
 
-900 pro
-Jahreslektion
-7'100
+920
+pro Jahreslektion
+7'300
 
-13'500
+14'400
 
-Vollzeit 1 Jahr4
+Vollzeit 1 Jahr 5)
 
-13'500
+14'400
 
 berufsbegleitend,
-2 Jahre4
+2 Jahre 5)
 Lektionenpauschale
 
-7'100
-Klärung durch
-SBBK (Art. 6)
-Klärung durch
-SBBK (Art. 6)
-Klärung durch
-SBBK (Art. 6)
-Klärung durch
-SBBK (Art. 6)
-Klärung durch
-SBBK (Art. 6)
+7'300
+Klärung durch SBBK
+(Art. 6)
+Klärung durch SBBK
+(Art. 6)
+Klärung durch SBBK
+(Art. 6)
+Klärung durch SBBK
+(Art. 6)
+Klärung durch SBBK
+(Art. 6)
 
-1) Änderung vom 17. Juni 2009, in Kraft seit 1. August 2009 (AGS 2009 S. 177).
+Anhang zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundausbildung (Berufsfachschulvereinbarung,
+BFSV) vom 22. Juni 2006 (AGS 2011/3-2).
 
 7
 
@@ -364,18 +369,19 @@ Berufsfachschulvereinbarung, BFSV
 
 In diesen Beiträgen ist ein pauschaler Infrastrukturaufwand in der Höhe von 10 %
 der Nettobetriebskosten enthalten (gemäss Art. 5 Abs. 2 lit. b).
-1
+2)
 
-Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des BBT für das
-Jahr 2006.
-2
+Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des BBT für die
+Jahre 2006 bis 2008.
+3)
 Beim Besuch von weniger als 8 Lektionen pro Woche kommt der Einzellektionentarif zur Anwendung.
-3
+4)
 In Fällen, in denen der berufliche und der allgemeinbildende Unterricht an zwei
-verschiedenen ausserkantonalen Orten stattfindet, ist maximal der ordentliche Tarif fällig. Die Aufteilung wird zwischen den beteiligten Kantonen geregelt.
-4
+verschiedenen ausserkantonalen Orten stattfindet, ist maximal der ordentliche
+Tarif fällig. Die Aufteilung wird zwischen den beteiligten Kantonen geregelt.
+5)
 Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer
-Fr. 13'500.–).
+Fr. 14'400.–).
 
 2. Stichdatum
 Stichdatum für die Ermittlung der Schülerzahl ist der 15. November.
