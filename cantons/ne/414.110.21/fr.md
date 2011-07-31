@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.21"
 title: "Règlement des études pour la formation à plein temps (trois ans, voie CFC, créateur-créatrice de vêtements) de l'Ecole d'arts appliqués du Centre interrégional de formation des Montagnes neuchâteloises"
 lang: "fr"
-version: "2010-09-29"
-source: "https://www.lexfind.ch/tolv/63610/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/63612/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12137"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ de l'Ecole d'arts appliqués du Centre interrégional de
 formation des Montagnes neuchâteloises
 
 Etat au
-29 septembre 2010
+er
+1 août 2011
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -102,11 +103,11 @@ résultats intermédiaires obtenus par l'élève.
 
 Si, au terme du temps d'essai, l'élève rencontre des difficultés manifestes, la
 direction de l'EAA peut, sur préavis du conseil de classe et avec l'approbation
-du service des formations postobligatoires (ci-après: SFPO), prolonger le
-temps d'essai jusqu'à la fin du premier semestre. Dans ce cas, la poursuite de
-la formation ne peut être envisagée que si les conditions de promotion prévues
-à l'article 15 du présent règlement sont satisfaites à l'issue du premier
-semestre.
+du service des formations postobligatoires et de l'orientation (ci-après: SFPO),
+prolonger le temps d'essai jusqu'à la fin du premier semestre. Dans ce cas, la
+poursuite de la formation ne peut être envisagée que si les conditions de
+promotion prévues à l'article 15 du présent règlement sont satisfaites à l'issue
+du premier semestre.
 Obligation de
 fréquentation des
 cours
@@ -149,21 +150,25 @@ Notation
 
 Art. 7 1A l'exception de l'éducation physique et sportive, toutes les branches
 qui figurent au plan d'études cadre font l'objet d'une évaluation continue et
-notée au moyen d'épreuves écrites, d'interrogations orales ou de travaux
-personnels.
 
 6)
+
 7)
 
 2
 
 er
 
-Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier 2010
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
 er
-Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier 2010
+2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+er
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
+2010
 
 414.110.21
+notée au moyen d'épreuves écrites, d'interrogations orales ou de travaux
+personnels.
 2
 
 L'éducation physique et sportive fait l'objet d'une appréciation sous forme de
@@ -243,11 +248,12 @@ En première et deuxième année, la moyenne annuelle de la branche "Atelier"
 est calculée sur la base de la moyenne des notes obtenues durant l'année
 affectée du coefficient 4 et de la note de l'examen de fin d'année selon la
 formule suivante:
-MAA = (4 x MN + NE) / 5.
-MAA: moyenne annuelle de la branche "Atelier"
+
 3
 
 414.110.21
+MAA = (4 x MN + NE) / 5.
+MAA: moyenne annuelle de la branche "Atelier"
 MN: moyenne des notes obtenues durant l'année dans la branche "Atelier"
 NE: note de l'examen de fin d'année dans la branche "Atelier.
 3
@@ -314,12 +320,11 @@ conditions de promotion prévues à l'article 15 du présent règlement.
 
 La direction de l'EAA, sur préavis du conseil de classe, se réserve la
 possibilité de soumettre l'élève à un examen pratique d'atelier dans le courant
-du premier semestre de l'année dans laquelle il-elle a été promu-e
-conditionnellement.
-
 4
 
 414.110.21
+du premier semestre de l'année dans laquelle il-elle a été promu-e
+conditionnellement.
 3
 
 La promotion devient définitive si l'élève satisfait aux conditions de promotion
@@ -381,8 +386,6 @@ Recours
 
 Art. 218) 1Les décisions rendues en application du présent règlement, hormis
 celles relatives à l'examen de fin de formation, peuvent faire l'objet d'un
-recours auprès de la direction générale du CIFOM, Serre 62, 2300 La Chauxde-Fonds.
-
 8)
 
 Teneur selon A du 29 septembre 2010 (FO 2010 N° 40)
@@ -390,6 +393,7 @@ Teneur selon A du 29 septembre 2010 (FO 2010 N° 40)
 5
 
 414.110.21
+recours auprès de la direction générale du CIFOM, Serre 62, 2300 La Chauxde-Fonds.
 2
 
 Les décisions prises dans le cadre de l'examen de fin de formation peuvent
