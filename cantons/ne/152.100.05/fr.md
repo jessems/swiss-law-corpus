@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.05"
 title: "Règlement d’organisation du Département de l’éducation, de la culture et des sports"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/58633/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/58635/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11085"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ de la culture et des sports
 
 Etat au
 er
-1 janvier 2010
+1 août 2011
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -42,10 +42,10 @@ Organisation
 Art. 23) Le département comprend les services suivants:
 a) le secrétariat général;
 b) le service de l'enseignement obligatoire;
-c) le service des formations postobligatoires;
-d) le service de l’orientation scolaire et professionnelle;
-e) le service des affaires culturelles;
-f) le service des sports;
+c) le service des formations postobligatoires et de l'orientation;
+d) le service des affaires culturelles;
+e) le service des sports;
+f) abrogée;
 g) abrogée.
 
 Structures et
@@ -83,7 +83,8 @@ RSN 152.100.0
 3)
 er
 Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
-2010
+er
+2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 4)
 Teneur selon R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
 
@@ -218,12 +219,12 @@ dans le cadre de la réforme de la péréquation financière et de la répartiti
 tâches entre la Confédération et les cantons (RPT) en matière de formation
 scolaire spéciale (REFOSCOS), du 19 décembre 200710).
 
-Service de la
-formation
-professionnelle et
-des lycées
+Service des
+formations
+postobligatoires et
+de l'orientation
 
-Art. 811) Le service de la formation professionnelle et des lycées a pour
+Art. 811) Le service des formations postobligatoires et de l'orientation a pour
 champ d'activité:
 a) l'organisation et la surveillance des formations professionnelles initiales;
 b) l'organisation des procédures de qualification;
@@ -248,7 +249,8 @@ RSN 410.131.6
 11)
 er
 Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
-2010
+er
+2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 10)
 
 3
@@ -256,26 +258,24 @@ Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1
 152.100.05
 h) la recherche du niveau tertiaire;
 i) les hautes écoles spécialisées;
-j) la formation initiale et continue du corps enseignant en HEP.
+j) la formation initiale et continue du corps enseignant en HEP;
+k) l'information et le conseil des jeunes et des adultes, dans le respect de la loi
+sur l'orientation scolaire et professionnelle.
 Service des
 hautes écoles et
 de la recherche
 
-Art. 9 Le service des hautes écoles et de la recherche a pour champ
-d’activité:
-a) l'enseignement universitaire;
-b) la recherche de niveau tertiaire;
-c) les hautes écoles spécialisées;
-d) la formation initiale et continue du corps enseignant en HEP.
+Art. 912)
 
 Service de
 l’orientation
 scolaire et
 professionnelle
+
+Art. 1013)
+
 Service des
 affaires culturelles
-
-Art. 1012)
 
 Art. 11
 
@@ -293,18 +293,18 @@ Sont rattachés au service des affaires culturelles:
 
 a) l’office de la protection des monuments et des sites, qui assume les tâches
 qui lui sont attribuées par la loi sur la protection des biens culturels, du 27
-mars 199513), et son règlement d’application, du 30 août 199514);
+mars 199514), et son règlement d’application, du 30 août 199515);
 b) l’office et musée d'archéologie, qui a pour champ d’activité la recherche, les
 fouilles, la conservation et la mise en valeur des sites et des objets
 archéologiques du canton, et qui comprend le secteur des fouilles, d’une
 part, et le musée et parc archéologique du Laténium dont il assume la
 gestion d’autre part;
 c) l’office des archives de l'Etat, qui assume les tâches qui lui sont attribuées
-par la loi sur les archives de l’Etat, du 9 octobre 198915), et son arrêté
-d’exécution, du 2 mai 199016);
+par la loi sur les archives de l’Etat, du 9 octobre 198916), et son arrêté
+d’exécution, du 2 mai 199017);
 d) le Conservatoire de musique neuchâtelois, qui assume les tâches qui lui
 sont attribuées par la loi sur le Conservatoire de musique neuchâtelois, du
-27 juin 200617).
+27 juin 200618).
 Service des sports
 
 Art. 12 Le service des sports a pour champ d’activité:
@@ -313,26 +313,29 @@ collaboration avec les autorités et organisations compétentes en la matière;
 b) la surveillance des projets de construction et du développement des
 installations sportives, en collaboration avec les communes, les écoles et
 les organisations sportives;
+c) la responsabilité du mouvement Jeunesse et Sport;
 12)
 
 er
 
+Abrogé par A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+er
 Abrogé par A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier 2010
-RSN 461.30
 14)
-RSN 461.301
+RSN 461.30
 15)
-RSN 442.20
+RSN 461.301
 16)
-RSN 442.21
+RSN 442.20
 17)
+RSN 442.21
+18)
 RSN 451.20
 13)
 
 4
 
 152.100.05
-c) la responsabilité du mouvement Jeunesse et Sport;
 d) l’administration des fonds provenant de la Confédération, du canton ou de
 toute autre source.
 Statistiques
@@ -360,7 +363,7 @@ tâches et l'organisation interne des services.
 Abrogation
 
 Art. 16 Le règlement d'organisation du Département de l'instruction publique
-et des affaires culturelles, du 17 décembre 200318), est abrogé.
+et des affaires culturelles, du 17 décembre 200319), est abrogé.
 
 Dispositions
 finales
@@ -376,7 +379,7 @@ Le présent règlement entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-18)
+19)
 
 FO 2003 N° 98
 
