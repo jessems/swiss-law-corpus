@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "410.420.12"
-title: "Arrêté concernant l'enseignement à temps partiel dans les écoles primaires"
+title: "Arrêté concernant l'enseignement à temps partiel au cours des sept premières années de la scolarité obligatoire"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/55223/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/55224/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10397"
 format: "pdf"
 ---
@@ -15,16 +15,18 @@ décembre
 1989
 
 Arrêté
-concernant l'enseignement à temps partiel
-dans les écoles primaires
+concernant l'enseignement à temps partiel au cours des
+sept premières années de la scolarité obligatoire1)
 
 Etat au
-24 mai 2006
+er
+1 août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
-du 4 février 19811), et son règlement d'application pour le personnel des
-établissements d'enseignement public, du 14 juillet 19822);
+2)
+du 4 février 1981 , et son règlement d'application pour le personnel des
+établissements d'enseignement public, du 14 juillet 19823);
 sur la proposition du conseiller d'Etat, chef du département de l'Instruction
 publique,
 arrête:
@@ -33,12 +35,12 @@ CHAPITRE PREMIER
 Dispositions générales
 Principe
 
-Article premier 1En règle générale, les classes de l'enseignement primaire
-sont placées sous la direction d'un maître unique, responsable des activités
-inscrites au programme scolaire.
+Article premier4) 1 En règle générale, les classes des sept premières années
+de la scolarité obligatoire sont placées sous la direction d'un maître unique,
+responsable des activités inscrites au programme scolaire.
 2
 
-Une commission scolaire peut toutefois confier la direction d'une classe à
+Une autorité d'engagement peut toutefois confier la direction d'une classe à
 deux enseignants travaillant à temps partiel.
 3
 
@@ -47,29 +49,46 @@ instituée.
 
 CHAPITRE 2
 Procédure d'engagement
+5)
+
 Bénéficiaires
 
 Art. 2 Peut solliciter un enseignement à temps partiel toute personne
-porteuse des titres exigés par la loi sur la formation du personnel enseignant,
-du 18 décembre 19853).
+porteuse des titres exigés par la loi sur l'organisation scolaire (LOS), du 28
+6)
+mars 1984 .
 
 Décision de
 l'autorité
 
-Art. 3 1La décision d'octroi du statut d'enseignant à temps partiel relève de la
-compétence de la commission scolaire.
+Art. 37) 1La décision d'octroi du statut d'enseignant à temps partiel relève de
+la compétence de l'autorité d'engagement.
 2
 
-Dans chaque cas, l'inspecteur des écoles de l'arrondissement ou le directeur
-donne son préavis.
+Dans chaque cas, la direction d'école, où à défaut le service de
+l'enseignement obligatoire, donne son préavis.
 
-RLN XIV 386
 1)
-RSN 152.510; actuellement L du 28 juin 1995
+
+er
+
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
+RLN XIV 386
 2)
-RSN 152.513.0; actuellement R du 21 décembre 2005 (RSN 152.513)
+RSN 152.510; actuellement L du 28 juin 1995
 3)
-RSN 415.10
+RSN 152.513.0; actuellement R du 21 décembre 2005 (RSN 152.513)
+4)
+er
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
+5)
+er
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
+6)
+RSN 410.10
+7)
+er
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
 
 1
 
@@ -98,19 +117,22 @@ CHAPITRE 4
 Statut des enseignants à temps partiel
 Période d'essai
 
-Art. 6 1Dans une première phase, l'engagement des enseignants à temps
-partiel est temporaire et s'effectue pour la durée d'une année scolaire complète
-considérée comme période d'essai.
+8)
+
+1
+
+Art. 6
+Dans une première phase, l'engagement des enseignants à temps
+partiel est temporaire et s'effectue pour la durée d'une année scolaire
+complète considérée comme période d'essai.
 2
 
 Cette période d'essai peut être prolongée pour une année scolaire
-supplémentaire. L'article 8, alinéa 2, lettre a, de la loi concernant le statut
-général du personnel relevant du budget de l'Etat, du 4 février 1981, est
-réservé.
+supplémentaire.
 3
 
-L'avis de l'inspecteur ou du directeur est sollicité au terme de la période
-d'essai.
+L'avis la direction d'école, ou à défaut celui du service de l'enseignement
+obligatoire, est sollicité au terme de la période d'essai.
 Nomination et
 réintégration
 
@@ -120,13 +142,15 @@ procéder à la nomination de chacun des deux enseignants à un poste partiel.
 
 Dans le cas contraire, chacun des deux enseignants retrouve son statut
 antérieur, sous réserve des postes à disposition.
+9)
+
 Changement de
 statut
 
 Art. 8 Dès que leur titularisation à temps partiel est intervenue, les
 enseignants intéressés ne peuvent revenir à une activité à temps complet que
-si un poste devient vacant dans leur ressort scolaire ou, le cas échéant, en
-présentant leur candidature dans un autre ressort scolaire.
+si un poste devient vacant dans leur cercle scolaire ou, le cas échéant, en
+présentant leur candidature dans un autre cercle scolaire.
 
 Démission
 
@@ -140,34 +164,47 @@ lui permettre de continuer à travailler à temps partiel ou de présenter sa
 démission dans un délai convenu.
 Statut financier
 
-2
-
 Art. 10 Les conditions légales et réglementaires concernant le statut, la
 caisse de pensions et la caisse de remplacement sont applicables au
 personnel enseignant à temps partiel.
+8)
+9)
+
+2
+
+er
+
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
+er
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
 
 410.420.12
+
 CHAPITRE 5
 Dispositions finales et transitoires
 Entrée en vigueur
 
 Art. 11 Le présent arrêté entre en vigueur le 20 août 1990. Il abroge et
 remplace l'arrêté concernant l'enseignement à mi-temps, du 19 décembre
-19834).
+10)
+1983 .
 
 Application
 
-Art. 125) Le Département de l'éducation, de la culture et des sports est
-chargé de son application. Les enseignants nommés à mi-temps demeurent au
-bénéfice de la situation acquise.
+Art. 12
+Le Département de l'éducation, de la culture et des sports est
+chargé de son application. Les enseignants nommés à mi-temps demeurent
+au bénéfice de la situation acquise.
 
 Publication
 
 Art. 13 Le présent arrêté sera publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-4)
-5)
+11)
+
+10)
+11)
 
 RLN X 71
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
