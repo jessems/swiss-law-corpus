@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110601-it-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 1° giugno 2011)
+del 25 novembre 1998 (Stato 1° agosto 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43, 47 e 57g capoverso 1 della legge del 21 marzo 19971
@@ -1020,7 +1020,9 @@ Art. 17
 Pianificazione
 (art. 6 cpv. 1, 25 cpv. 2 lett. a, 32 lett. a, 36 cpv. 1, 51, 52 LOGA)
 
-1 Il Consiglio federale stabilisce le priorità, gli obiettivi e i mezzi delle pianificazioni.
+1 Il Consiglio federale stabilisce le priorità, gli obiettivi e i mezzi delle pianifica-
+
+zioni.
 2 Le pianificazioni del Consiglio federale constano di:
 
 a.
@@ -2501,7 +2503,6 @@ Servetsch d’inquisiziun per accidents en il traffic public
 Inspection fédérale de la sécurité nucléaire (IFSN)
 Ispettorato federale della sicurezza nucleare (IFSN)
 Inspecturat federal per la segirezza nucleara (IFSN)
-
 2.3 Società anonime con una partecipazione maggioritaria della
 Confederazione:
 Nessuna
@@ -2566,7 +2567,8 @@ Commissione di esperti in ecotossicologia
 
 Introdotto dall’O del 27 nov. 2009 (RU 2009 6137). Nuovo testo giusta il n. II cpv. 1
 dell’O del 30 giu. 2010 (RU 2010 3175). Aggiornato dai n. I delle O del 20 nov. 2010
-(RU 2010 4961) e dal 20 apr. 2011, in vigore dal 1° giu. 2011 (RU 2011 1941).
+(RU 2010 4961), del 20 apr. 2011 (RU 2011 1941) e del 10 giu. 2011, in vigore dal
+1° ago. 2011 (RU 2011 3319).
 Vedi anche la disp. trans. della mod. del 30 giu. 2010 qui avanti.
 
 41
@@ -2800,8 +2802,10 @@ M3
 
 180 000
 
-DATEC
+DFI
 
+Commissione di alta vigilanza
+della previdenza professionale
 Commissione federale
 delle comunicazioni
 Commissione federale
@@ -2836,10 +2840,6 @@ dei diritti d’autore e dei
 diritti affini
 Commissione federale
 delle case da gioco
-Commissione d’arbitrato
-in materia ferroviaria
-Commissione Uffici
-postali
 
 M1
 
@@ -2850,10 +2850,9 @@ M1
 120 000
 
 DATEC
+DATEC
 
 DFGP
-DATEC
-DATEC
 
 45
 
@@ -2863,14 +2862,6 @@ Organizzazione dell’Amministrazione federale
 
 Dipartimento Commissione extraparlamentare
 competente
-
-DATEC
-
-46
-
-Autorità indipendente
-di ricorso in materia
-radiotelevisiva
 
 Categoria
 
@@ -2883,6 +2874,29 @@ Vicepresidente Membro
 (100 %)
 in franchi
 in franchi
+
+DATEC
+
+M1
+
+200 000
+
+140 000
+
+DATEC
+DATEC
+
+46
+
+Commissione d’arbitrato
+in materia ferroviaria
+Commissione Uffici
+postali
+Autorità indipendente
+di ricorso in materia
+radiotelevisiva
+
+120 000
 
 Organizzazione del Governo e dell’Amministrazione. O
 

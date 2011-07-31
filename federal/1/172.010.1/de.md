@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110601-de-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. Juni 2011)
+vom 25. November 1998 (Stand am 1. August 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47 und 57g Absatz 1 des Regierungs- und
@@ -2607,9 +2607,10 @@ Fachkommission für Umwelttoxikologie
 
 61
 
-Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Fassung gemäss Ziff. II Abs.
-1 der V vom 30. Juni 2010 (AS 2010 3175). Siehe auch die UeB dieser Änd. hievor. Bereinigt gemäss Ziff. I der V vom 20. Okt. 2010 (AS 2010 4961) und vom 20. April 2011,
-in Kraft seit 1. Juni 2011 (AS 2011 1941).
+Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Fassung gemäss Ziff. II
+Abs. 1 der V vom 30. Juni 2010 (AS 2010 3175). Siehe auch die UeB dieser Änd. hievor.
+Bereinigt gemäss Ziff. I der V vom 20. Okt. 2010 (AS 2010 4961), vom 20. April 2011
+(AS 2011 1941) und vom 10. Juni 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3319).
 
 41
 
@@ -2732,7 +2733,7 @@ Fachkommission Filmförderung
 Kommission der Schweizerischen Nationalbibliothek
 Kommission für die Bundesstatistik
 Kommission für die Förderung der Ausbildung junger Auslandschweizerinnen und Auslandschweizer
-Kommission für die Statistik der Unfallversicherung
+
 43
 
 172.010.1
@@ -2744,6 +2745,7 @@ Organisation der Bundesverwaltung
 
 Ausserparlamentarische Kommission
 
+Kommission für die Statistik der Unfallversicherung
 Schweizerisches nationales Komitee des Codex Alimentarius
 EFD
 
@@ -2786,8 +2788,6 @@ Kommission für Wirtschaftspolitik
 Kommission für das Beschaffungswesen Bund-Kantone
 Landwirtschaftlicher Forschungsrat
 Schweizerisches FAO-Komitee
-Tripartite Kommission des Bundes im Rahmen der flankierenden
-Massnahmen zum freien Personenverkehr
 
 44
 
@@ -2800,6 +2800,8 @@ Departement
 
 Ausserparlamentarische Kommission
 
+Tripartite Kommission des Bundes im Rahmen der flankierenden
+Massnahmen zum freien Personenverkehr
 Zollexpertenkommission
 UVEK
 
@@ -2845,8 +2847,10 @@ M3
 
 180 000
 
-UVEK
+EDI
 
+Oberaufsichtskommission
+Berufliche Vorsorge
 Eidgenössische Kommunikationskommission
 Eidgenössische
 Elektrizitätskommission
@@ -2877,11 +2881,6 @@ EJPD
 Eidgenössische Schiedskommission M1
 für die Verwertung von Urheberrechten und verwandten Schutzrechten
 Eidgenössische Spielbankenkommission
-Schiedskommission im
-Eisenbahnverkehr
-Kommission Poststellen
-Unabhängige Beschwerdeinstanz für
-Radio und Fernsehen
 
 200 000
 
@@ -2890,11 +2889,9 @@ Radio und Fernsehen
 120 000
 
 UVEK
+UVEK
 
 EJPD
-UVEK
-UVEK
-UVEK
 
 45
 
@@ -2902,11 +2899,50 @@ UVEK
 
 Organisation der Bundesverwaltung
 
+Zuständiges Ausserparlamentarische Kommission
+Departement
+
+UVEK
+UVEK
+UVEK
+
+46
+
+Einstufung
+
+Schiedskommission im
+M1
+Eisenbahnverkehr
+Kommission Poststellen
+Unabhängige Beschwerdeinstanz für
+Radio und Fernsehen
+
+Präsident/in VizepräsiMitglied
+(100 %)
+dent/in (100 %) (100 %)
+in Franken in Franken
+in Franken
+
+200 000
+
+140 000
+
+120 000
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
 Anhang 363
 
 63
 
-46
-
 Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Aufgehoben durch Ziff. II
 Abs. 2 der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010 (AS 2010 3175).
+
+47
+
+172.010.1
+
+48
+
+Organisation der Bundesverwaltung

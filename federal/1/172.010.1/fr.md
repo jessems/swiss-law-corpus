@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110601-fr-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 1er juin 2011)
+du 25 novembre 1998 (Etat le 1er août 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43, 47 et 57g, al. 1, de la loi du 21 mars 1997 sur l’organisation
@@ -697,7 +697,7 @@ Indemnité des membres des commissions politico-sociales
 chent une indemnité journalière pour leurs activités au sein de la commission.
 2 Le montant de l’indemnité est fixé à l’annexe 2, ch. 1. Il vaut pour le vice-président
 
-et pour les autres membres de la commission. 20
+et pour les autres membres de la commission.20
 3 Le président touche un supplément de 25 % sur le montant de l’indemnité. L’auto-
 
 rité compétente peut toutefois, à titre exceptionnel et si une augmentation se justifie,
@@ -761,7 +761,7 @@ fonctions d’arbitrage.
 
 2 La répartition des commissions de suivi du marché entre les quatre groupes est
 
-définie à l’annexe 2, ch. 2. 21
+définie à l’annexe 2, ch. 2.21
 Art. 8q
 
 Indemnité des membres des commissions de suivi du marché
@@ -779,7 +779,7 @@ pour la technologie et l’innovation.22
 
 Pour les postes à temps partiel, le taux d’occupation est défini dans l’acte
 d’institution ou la décision de nomination, dans la mesure où il ne découle pas des
-prescriptions sur l’organisation de la commission concernée. 23
+prescriptions sur l’organisation de la commission concernée.23
 21
 22
 23
@@ -1915,7 +1915,7 @@ les départements procèdent au remplacement des membres des commissions qu’il
 ont instituées avant le 1er janvier 2009.
 2 Jusqu’au renouvellement intégral des commissions extraparlementaires en 2011,
 
-l’art. 8f ne s’applique qu’aux membres des commissions nouvellement instituées
+l’art. 8f ne s’applique qu’aux membres des commissions nouvellement instituées.
 
 50
 51
@@ -2668,9 +2668,8 @@ Commission des produits radiopharmaceutiques
 58
 
 Introduite par l'O du 27 nov. 2009 (RO 2009 6137). Nouvelle teneur selon le ch. II al. 1
-de l'O du 30 juin 2010 (RO 2010 3175). Voir aussi les disp. trans. de cette modification,
-ci-devant. Mise à jour selon le ch. I des O du 20 oct. 2010 (RO 2010 4961) et du
-20 avril 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1941).
+de l'O du 30 juin 2010 (RO 2010 3175). Voir aussi les disp. trans. de la modification, cidevant. Mise à jour selon le ch. I des O du 20 oct. 2010 (RO 2010 4961), du 20 avril 2011
+(RO 2011 1941), et du 10 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3319).
 
 43
 
@@ -2937,6 +2936,8 @@ Commission fédérale
 de la communication
 Commission fédérale
 de l’électricité
+Commission de haute surveillance
+de la prévoyance professionnelle
 
 M2/A
 
@@ -2946,19 +2947,8 @@ M2/A
 
 150 000
 
-Commission
-pour la technologie et l’innovation
-
-M2/B
-
-225 000
-
-160 000
-
-135 000
-
 DETEC
-DFE
+DFI
 
 47
 
@@ -2981,20 +2971,20 @@ Vice-président Membre
 en francs
 en francs
 
+DFE
+
+Commission
+pour la technologie et l’innovation
+
+M2/B
+
+225 000
+
+160 000
+
+135 000
+
 DETEC
-
-M1
-
-200 000
-
-140 000
-
-DETEC
-DETEC
-DFJP
-DFJP
-
-48
 
 Autorité indépendante d’examen
 des plaintes en matière de radiotélévision
@@ -3007,7 +2997,20 @@ et de droits voisins
 Commission fédérale
 des maisons de jeu
 
+M1
+
+200 000
+
+140 000
+
 120 000
+
+DETEC
+DETEC
+DFJP
+DFJP
+
+48
 
 Organisation du gouvernement et de l’administration. O
 
