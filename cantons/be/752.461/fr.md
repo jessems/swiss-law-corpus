@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "752.461"
 title: "Dekret über die Wassernutzungsabgaben"
 lang: "fr"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/106763/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/106766/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20274"
 format: "pdf"
 ---
@@ -15,16 +15,16 @@ format: "pdf"
 Décret
 sur les redevances dues pour l'utilisation des eaux (DRE)
 Le Grand Conseil du canton de Berne,
-vu l'article 36, 3 e alinéa, et l'article 38 de la loi du 23 novembre 1997 sur l'utilisation des eaux [RSB 752.41]
+vu l'article 36, 3e alinéa, et l'article 38 de la loi du 23 novembre 1997 sur l'utilisation des eaux [RSB 752.41]
 (LUE),
 sur proposition du Conseil-exécutif,
 décrète:
 I. Généralités
 Article premier
 Champ d'application
-Le présent décret règle les taux et la perception des redevances de concession uniques et annuelles dues
-pour l'utilisation des eaux publiques à des fins de production d'énergie hydraulique, d'accumulation par
-pompage ou de prélèvement d'eau d'usage.
+Le présent décret règle les taux et la perception des redevances de concession uniques et annuelles
+dues pour l'utilisation des eaux publiques à des fins de production d'énergie hydraulique, d'accumulation
+par pompage ou de prélèvement d'eau d'usage.
 Art. 2
 Principe
 1 L'octroi, la modification ou le renouvellement d'une concession sont soumis à une redevance unique et
@@ -38,13 +38,21 @@ Art. 3
 Exemption de la redevance
 Aucune redevance n'est due
 a
+
+pour les concessions de force hydraulique lorsque la puissance brute moyenne n'excède pas un
+mégawatt [Teneur du 25. 1. 2011] ;
+
 b
+
+pour les concessions accordées à des piscicultures d'intérêt public;
+
 c
 
-pour les concessions de force hydraulique lorsque la puissance brute moyenne n'excède pas 300
-kilowatts;
-pour les concessions accordées à des piscicultures d'intérêt public;
-pour les concessions accordées aux services du feu et aux services de protection civile.
+pour les concessions accordées aux services du feu et aux services de protection civile;
+
+d
+
+pour les concessions accordées pour les pompes à chaleur. [Introduite le 25. 1. 2011]
 
 Art. 4
 Assujettissement
@@ -63,18 +71,18 @@ cantonal direct.
 3 L'échéance n'est pas reportée en cas de contestation de l'assujettissement à la redevance ou d'un autre
 
 recours.
-Art. 6
 
+Art. 6
 Hypothèque légale du canton
-Il y a hypothèque légale au sens de l'article 109, 2 e alinéa, chiffre 4 de la loi du 28 mai 1911 sur
-l'introduction du Code civil suisse [RSB 211.1] , en faveur du canton de Berne, sur les installations, les
+Il y a hypothèque légale au sens de l'article 109, 2e alinéa, chiffre 4 de la loi du 28 mai 1911 sur
+l'introduction du Code civil suisse [RSB 211.1], en faveur du canton de Berne, sur les installations, les
 ouvrages de la centrale hydraulique et les fonds qui en font partie, pour les deux dernières redevances
 annuelles dues pour les installations d'utilisation des eaux.
 Art. 7
 Rétroactivité
-En cas d'utilisation non autorisée des eaux publiques, les cinq dernières redevances annuelles sont dues y
-compris les intérêts moratoires courus. Cette disposition s'applique aussi en cas d'octroi a posteriori d'une
-concession d'utilisation.
+En cas d'utilisation non autorisée des eaux publiques, les cinq dernières redevances annuelles sont dues
+y compris les intérêts moratoires courus. Cette disposition s'applique aussi en cas d'octroi a posteriori
+d'une concession d'utilisation.
 Art. 8
 Prescription
 1 Les redevances uniques et annuelles se prescrivent par cinq ans à compter de la naissance du droit à la
@@ -86,19 +94,21 @@ La prescription est en outre interrompue par toute action en recouvrement.
 II. Redevances uniques
 Art. 9
 Calcul
-1 Les taux au sens des articles 10 et 11 sont applicables à la durée maximale de concession, qui est de 80
+1 Les taux au sens des articles 10 et 11 sont applicables à la durée maximale de concession, qui est de
 
-ans pour l'utilisation de la force hydraulique ou l'utilisation de l'eau à des fins d'accumulation par pompage
-et de 40 ans pour l'utilisation d'eau d'usage.
+80 ans pour l'utilisation de la force hydraulique ou l'utilisation de l'eau à des fins d'accumulation par
+pompage et de 40 ans pour l'utilisation d'eau d'usage.
 2 En cas de durée plus courte de la concession, la redevance unique est réduite en proportion.
 
 Art. 10
 Force hydraulique et accumulation par pompage
 La redevance unique correspond
 a
-b
 
 au double de la taxe d'eau annuelle, pour l'utilisation de la force hydraulique,
+
+b
+
 au quintuple de la redevance annuelle de pompage, pour l'accumulation par pompage.
 
 Art. 11
@@ -106,27 +116,33 @@ Eau d'usage
 La redevance unique due pour l'utilisation d'eau d'usage correspond
 a
 
+au sextuple de la composante de la taxe d'eau non assise sur la consommation due pour
+l'alimentation en eau potable, le prélèvement d'eau d'usage à des fins industrielles et artisanales,
+ou l'utilisation de l'eau à des fins de refroidissement, [Teneur du 25. 1. 2011]
+
 b
 
-au sextuple de la taxe de droit d'eau annuelle due pour l'alimentation en eau potable, le
-prélèvement d'eau d'usage à des fins industrielles et artisanales, l'utilisation de l'eau à des fins de
-refroidissement ou l'exploitation de pompes à chaleur,
 au double de la taxe d'eau annuelle due pour l'utilisation de l'eau à des fins d'irrigation agricole,
 dans les piscicultures ou pour tous les autres usages.
 
-Art. 12
+Art. 12 [Teneur du 25. 1. 2011]
 Modification et renouvellement d'une concession
-1 En cas de modification d'une concession entraînant une extension du droit d'utilisation, une redevance
-
-unique est due pour l'extension de la concession. Les taux applicables sont régis par les articles 9 à 11.
-2 En cas de renouvellement d'une concession, les taux applicables sont ceux fixés pour l'octroi du droit
+1 En cas de renouvellement d'une concession, les taux applicables sont ceux fixés pour l'octroi du droit
 
 d'utilisation.
+2 Cela vaut également en cas de modification importante de la concession. La redevance acquittée lors
+
+de l'octroi de la concession doit alors être déduite en proportion. La déduction s'effectue conformément à
+l'article 9, alinéa 2.
+3 En cas de modification peu importante d'une concession entraînant une extension du droit d'utilisation,
+
+une redevance unique est due pour l'extension de la concession. Les taux applicables sont régis par les
+
+articles 9 à 11.
 Art. 13
 Facilités de paiement
 Dans des cas dûment motivés, le service compétent de la TTE peut accorder un sursis pour le paiement
 de la redevance unique jusqu'à la mise en service des installations d'utilisation des eaux, ou des facilités
-
 de paiement.
 III. Redevances annuelles (taxe d'eau)
 Art. 14
@@ -139,7 +155,7 @@ des fins d'accumulation par pompage commence avec la mise en exploitation.
 des installations d'utilisation des eaux.
 Art. 15
 Force hydraulique et accumulation par pompage
-1 Pour l'utilisation de la force hydraulique, la taxe d'eau est régie par l'article 35, 2 e alinéa de la loi du 23
+1 Pour l'utilisation de la force hydraulique, la taxe d'eau est régie par l'article 35, 2e alinéa de la loi du 23
 
 novembre 1997 sur l'utilisation des eaux [RSB 752.41] (LUE).
 2 Pour l'utilisation de l'eau à des fins d'accumulation par pompage, la taxe d'eau est fixée à deux francs
@@ -151,41 +167,55 @@ Principe
 1 La taxe d'eau due pour le prélèvement d'eau d'usage dans les eaux souterraines ou les sources s'élève
 
 a
+
+à sept francs par litre par minute concédé et à quatre centimes par mètre cube prélevé, pour
+l'alimentation en eau potable et l'approvisionnement en eau des services publics, ou à 20 pour
+cent de la composante de la taxe d'eau non assise sur la consommation, pour
+l'approvisionnement en eau d'urgence, [Teneur du 25. 1. 2011]
+
 b
+
+à dix francs par litre par minute [Teneur du 25. 1. 2011] concédé et à cinq centimes par mètre
+cube prélevé, pour l'utilisation de l'eau à des fins industrielles et artisanales,
+
 c
+
+à trois francs par litre par minute concédé [Teneur du 25. 1. 2011] et à 0,15 centime par kilowattheure d'énergie thermique rejetée, pour l'utilisation de l'eau à des fins de refroidissement,
+
 d
+
+... [Abrogée le 25. 1. 2011]
+
 e
+
+à 20 francs [Teneur du 25. 1. 2011] par hectare irrigué, pour l'utilisation de l'eau à des fins
+d'irrigation agricole,
+
 f
+
+à un franc par litre par minute concédé, pour la pisciculture, [Teneur du 25. 1. 2011]
+
 g
 
-à sept francs par litre-minute concédé et à quatre centimes par mètre cube prélevé, pour
-l'alimentation en eau potable et l'approvisionnement en eau des services publics,
-à dix francs par litre-minute concédé et à cinq centimes par mètre cube prélevé, pour l'utilisation
-de l'eau à des fins industrielles et artisanales,
-à sept francs par kilowatt concédé et à 0,15 centime par kilowatt-heure d'énergie thermique
-rejetée, pour l'utilisation de l'eau à des fins de refroidissement,
-à un franc par litre-minute concédé et à 0,5 centime par mètre cube prélevé, pour les pompes à
-chaleur,
-à 80 francs par hectare irrigué, pour l'utilisation de l'eau à des fins d'irrigation agricole,
-text>à trois francs par litre-minute concédé, pour la pisciculture,
-à six francs par litre-minute concédé, pour les autres usages.
+à six francs par litre par minute [Teneur du 25. 1. 2011] concédé, pour les autres usages.
 
-2 La taxe d'eau due pour le prélèvement d'eau d'usage dans les eaux de surface correspond au quart de la
+2 La taxe d'eau due pour le prélèvement d'eau d'usage dans les eaux de surface correspond au quart de
 
-taxe d'eau au sens du 1 er alinéa.
+la taxe d'eau au sens du 1er alinéa.
 3 La taxe d'eau annuelle ne peut être inférieure à 50 francs.
 
 Art. 17
 Calcul et facturation
-1 Les dispositions du règlement fédéral du 12 février 1918 concernant le calcul des redevances en matière
+1 Les dispositions du règlement fédéral du 12 février 1918 concernant le calcul des redevances en
 
-de droits d'eau [RS 721.831] sont applicables à l'utilisation de la force hydraulique.
+matière de droits d'eau [RS 721.831] sont applicables à l'utilisation de la force hydraulique.
 2 La taxe due pour l'utilisation d'eau d'usage est calculée d'après les quantités utilisées l'année
 
 précédente.
-3 Si les quantités utilisées ne sont pas mesurées, la taxe d'eau correspond au triple du taux applicable à la
+3 Si les quantités utilisées ne sont pas mesurées, la taxe d'eau correspond au triple du taux applicable à
 
-puissance concédée.
+la puissance concédée.
+
 4 La taxe d'eau est facturée le 30 juin.
 
 Art. 18
@@ -194,16 +224,19 @@ Réduction de la taxe d'eau
 2 Il y a notamment cas particulier lorsque
 
 a
+
+... [Abrogée le 25. 1. 2011]
+
 b
 
-la concession s'éteint avant expiration de sa durée;
 l'exploitation est exceptionnellement interrompue pour une longue durée;
 
 c
+
+... [Abrogée le 25. 1. 2011]
+
 d
 
-la partie d'une concession d'utilisation relevant du droit privé n'est pas prise en compte pour le
-calcul de la taxe d'eau;
 l'usage fait du droit d'eau d'usage n'est pas proportionné à la taxe d'eau et que cette
 disproportion ne peut être supprimée par une modification du droit d'utilisation.
 
@@ -223,7 +256,17 @@ Berne, 11 novembre 1996
 Au nom du Grand Conseil,
 le président: Kaufmann
 le vice-chancelier: Krähenbühl
-ACE n o 2731 du 26 novembre 1997:
-entrée en vigueur le 1 er janvier 1998
+ACE no 2731 du 26 novembre 1997:
+entrée en vigueur le 1er janvier 1998
 Appendice
-11. 11. 1996 D ROB 97-140; en vigueur dès le 1. 1. 1998
+11.11.1996 D
+ROB 97–140; en vigueur dès le 1. 1. 1998
+Modification
+25.1.2011 D
+ROB 11–48; en vigueur dès le 1. 8. 2011
+Dispositions transitoires
+S'agissant des concessions d'utilisation de l'eau pour le rejet de chaleur octroyées avant l'entrée en
+vigueur de la présente modification (utilisation d'eau d'usage destinée au refroidissement), la taxe d'eau
+annuelle s'élève à sept francs par kilowatt concédé et à 0,15 centime par kilowatt-heure d'énergie
+thermique rejetée jusqu'au remplacement de l'installation de refroidissement ou au plus jusqu'au
+renouvellement de la concession.
