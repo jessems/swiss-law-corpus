@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "211.02"
 title: "CODE de droit privé judiciaire vaudois"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/135736/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/135741/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24246"
 format: "pdf"
 ---
 
-entrée en vigueur le 01.01.2011 - Etat au 01.01.2011 (en vigueur)
+entrée en vigueur le 01.01.2011 - Etat au 01.01.2013 (en vigueur)
 
 CODE
 de droit privé judiciaire vaudois
@@ -462,8 +462,8 @@ Confédération.
 Art. 13
 1
 
-Le département en charge du registre foncier Aest chargé de la surveillance de celui-ci (art. 956 et 957 CC B),
-conformément à la loi sur le registre foncier, le cadastre et le système d'information du territoire (LRF) C.
+Le département en charge du registre foncier est chargé de la surveillance de celui-ci (art. 956 et 957 CC), conformément
+à la loi sur le registre foncier, le cadastre et le système d'information du territoire (LRF).
 Art. 14
 1
 
@@ -489,7 +489,7 @@ Sont de la compétence du département en charge de l'économie :
 
 l'autorisation d'établissement de crédit ou de sociétés coopératives de pratiquer le prêt sur engagement du bétail
 (art. 885 CC A) ;
-2. la surveillance des fonds recueillis en toute ou partie sur le territoire du canton (art. 89c CC B), conformément à
+2. la surveillance des fonds recueillis en toute ou partie sur le territoire du canton (art. 89c CC), conformément à
 la loi sur l'exercice des activités économiques C ;
 3. l'autorisation donnée à un entrepositaire de marchandises d'émettre des papiers-valeurs les représentant
 (art. 482 et 1155 CO D).
@@ -503,7 +503,7 @@ Le service en charge des affaires juridiques Aest compétent :
 1.
 
 pour requérir la dissolution judiciaire d'associations ou de fondations de famille ou ecclésiastiques dont le but
-est illicite ou contraires aux mœurs (art. 78 et 88, al. 2 CC B ;
+est illicite ou contraires aux mœurs (art. 78 et 88, al. 2 CC ;
 2. pour requérir par action civile une remise en l'état antérieur, ou obtenir en justice un prononcé de nullité ou
 d'annulation portant sur l'existence d'une personne morale, chaque fois qu'une loi fédérale le prévoit et après
 dénonciation de l'autorité compétente (notamment art. 27 de la loi fédérale du 16 décembre 1983 sur
@@ -730,7 +730,7 @@ d'une amende et poursuivie selon la loi sur les contraventions C.
 Art. 37
 Frais et dépens
 1
-Le tarif des frais A est arrêté par le Tribunal cantonal.
+Le tarif des frais Aest arrêté par le Tribunal cantonal.
 2
 
 En règle générale, la partie qui succombe est tenue de rembourser à la partie qui a obtenu gain de cause, selon le Tarif du
@@ -1019,10 +1019,10 @@ Etat civil
 Les dispositions complémentaires du droit cantonal sur les registres et les autorités d'état civil, ainsi que sur les modalités
 de célébration des mariages et partenariats enregistrés, sont contenues dans une loi spéciale.
 Art. 53
-Fondations et institutions de prévoyance
+Fondations et institutions de prévoyance 2
 1
-Le Conseil d'Etat édicte les dispositions assurant la surveillance des fondations et institutions de prévoyance qui ne
-relèvent pas de l'autorité fédérale.
+La surveillance des fondations et des institutions de prévoyance est régie par le Concordat sur la création et l'exploitation
+de l'Autorité de surveillance LPP et des fondations de Suisse occidentale.
 2
 
 Il n'y a pas de surveillance communale.
@@ -1031,34 +1031,14 @@ Il n'y a pas de surveillance communale.
 
 Code de droit privé
 
-Art. 54
+Art. 54 2
 
-Emolument
-a) Principe
-1
-L'autorité de surveillance des fondations perçoit des émoluments de 50 à 5'500 francs pour toute opération ou décision
-prise dans le cadre de ses attributions légales en relation avec les fondations ou institutions de prévoyance.
-2
+…
 
-L'émolument est calculé en fonction de l'importance du travail accompli et de la fortune des fondations ou institutions de
-prévoyance.
-3
+Art. 55 2
 
-Le Conseil d'Etat fixe le tarif des émoluments Adus à l'autorité de surveillance des fondations.
+…
 
-4
-
-Le montant des frais extraordinaires, tels que frais d'expertise, d'enquête ou de publication, est perçu en sus.
-
-b) Débiteur
-Art. 55
-1
-En règle générale, les émoluments et les frais sont supportés par la fondation ou l'institution de prévoyance.
-2
-
-L'autorité de surveillance des fondations peut les mettre à la charge d'un tiers si les circonstances le justifient, notamment
-lorsque celui-ci a rendu nécessaire l'intervention de l'autorité de surveillance ou a adopté un comportement téméraire ou
-abusif.
 Art. 56
 Collectes
 1
@@ -1126,11 +1106,6 @@ a) Définition générale
 1
 Sont considérés comme dépendant du domaine public, sous réserve des droits privés valablement constitués avant ou
 après l'entrée en vigueur de la présente loi :
-
-Dispositions complémentaires et d'exécution du Code civil
-
-211.02
-
 1. les routes cantonales et communales, ainsi que les places publiques ;
 2. les eaux et leurs lits, tels que définis à l'article 64 ;
 3. les régions impropres à la culture, rochers, éboulis, névés, glaciers et les sources en jaillissant ;
@@ -1151,6 +1126,11 @@ Sont en particulier dépendants du domaine public :
 
 les lacs, les cours d'eaux et leurs lits ;
 les ports, les enrochements, les grèves, ainsi que les rivages jusqu'à la limite des hautes eaux normales, telles
+
+Dispositions complémentaires et d'exécution du Code civil
+
+211.02
+
 que définies par la loi sur le registre foncier, le cadastre et le système d'information du territoire ;
 3. les eaux de sources, dès qu'elles ont abandonné le fonds sur lequel elles jaillissent ;
 4. les eaux de sources débordant ou traversant la frontière du canton ;
@@ -1223,10 +1203,6 @@ intégrante du domaine public.
 
 Les îles formées par retrait des eaux publiques ou par alluvions dans les lacs appartiennent au domaine public.
 
-211.02
-
-Code de droit privé
-
 e) Régions impropres à la culture
 Art. 71
 1
@@ -1243,6 +1219,11 @@ charge du registre foncier Aque soit défini, aux frais du requérant, le périm
 Le département ne prend la décision de procéder à cette définition que si cette procédure est justifiée, en particulier au vu
 de la nature des immeubles concernés ; le Conseil d'Etat règle la procédure à l'égard des autres propriétaires inclus dans ce
 périmètre.
+
+211.02
+
+Code de droit privé
+
 b) Fixation d'office par nouvelles mensurations
 Art. 73
 1
@@ -1322,11 +1303,6 @@ civile suisse Adevant le même magistrat si l'affaire relève de la compétence 
 La contestation séparée sur la gratification éventuelle est placée dans la compétence matérielle du juge de paix sans égard
 à la valeur litigieuse. Si elle relève du même for, avis est donné à l'inventeur de la possibilité de procéder sur ce point
 devant le juge de paix en suivant les formes du Code de procédure civile suisse.
-
-Dispositions complémentaires et d'exécution du Code civil
-
-211.02
-
 4
 
 A défaut de conciliation, de jugement ou de transaction en tenant lieu, l'objet déposé selon l'article 74 le demeure, les frais
@@ -1341,6 +1317,11 @@ Art. 81
 1
 Les articles qui précèdent ne sont pas applicables lorsque la chose trouvée est régie par d'autres dispositions que celles du
 Code civil suisse A, notamment dans le transport de personnes ou de marchandises, ou encore dans le service des postes.
+
+Dispositions complémentaires et d'exécution du Code civil
+
+211.02
+
 Art. 82
 
 Servitudes
@@ -1423,11 +1404,6 @@ supplétivement, et le prix demeure consigné en tout ou en partie.
 La radiation a lieu par le conservateur du registre foncier, moyennant le consentement écrit des créanciers. A défaut de ce
 consentement écrit, elle a lieu sur le vu d'une décision du juge de paix constatant que la répartition est effectuée ou que le
 prix en a été consigné sous son autorité.
-
-211.02
-
-Code de droit privé
-
 Art. 87
 
 Hypothèques légales et charges foncières du droit public
@@ -1445,6 +1421,11 @@ Art. 88
 1
 L'hypothèque légale prend naissance avec la créance qu'elle garantit. Elle grève l'immeuble à raison duquel la créance
 existe. S'il y a plusieurs immeubles, le gage est collectif.
+
+211.02
+
+Code de droit privé
+
 2
 
 L'hypothèque légale doit être inscrite au registre foncier pour être opposable au tiers de bonne foi si son montant en
@@ -1521,11 +1502,6 @@ Art. 94
 L'épuration publique d'un grand nombre de droits réels immobiliers devenus en tout ou partie caducs ou incertains
 (art. 976c CC A) a lieu sur indication de la municipalité du lieu de situation des immeubles, saisie par une majorité des
 propriétaires concernés.
-
-Dispositions complémentaires et d'exécution du Code civil
-
-211.02
-
 2
 
 Faute d'entente entre les propriétaires et les titulaires des droits inscrits ou annotés, la municipalité transmet le dossier au
@@ -1544,6 +1520,10 @@ l'immeuble, ce dernier devant statuer en la forme simplifiée, les articles 109 
 5
 
 Les modifications exécutoires des écritures sont portées d'office au registre foncier.
+
+Dispositions complémentaires et d'exécution du Code civil
+
+211.02
 
 6
 
@@ -1622,11 +1602,6 @@ Art. 101
 Dans les enchères non soumises à la ratification d'une autorité administrative ou judiciaire, le notaire est tenu de
 communiquer l'adjudication immédiatement au conservateur du registre foncier. Cette communication est faite par l'envoi
 d'une copie du procès-verbal de vente avec une réquisition d'inscription.
-
-211.02
-
-Code de droit privé
-
 2
 
 Lorsque les conditions de vente accordent à l'adjudicataire un terme pour le paiement du prix, il peut être stipulé que
@@ -1643,6 +1618,10 @@ non à ceux émis par l'Etat (art. 1157, al. 3 CO).
 2
 
 L'Etat peut toutefois s'y soumettre volontairement lors d'une souscription.
+
+211.02
+
+Code de droit privé
 
 3
 
@@ -1725,11 +1704,6 @@ d'instruction que dans les cas où le recours au Tribunal fédéral est ouvert.
 
 Lorsque la procédure sommaire est applicable, seul le recours limité au droit est recevable contre le jugement de fond, le
 recours-joint étant admis.
-
-Dispositions complémentaires et d'exécution du Code civil
-
-211.02
-
 Art. 110
 Arbitrage du droit public
 1
@@ -1744,7 +1718,11 @@ caractère international du litige pouvant toucher au domicile ou à la résiden
 Le recours contre une sentence arbitrale en matière d'arbitrage de droit public relève exclusivement du Tribunal cantonal
 (art. 390 CPC).
 
+Dispositions complémentaires et d'exécution du Code civil
+
 SECTION II
+
+211.02
 
 AFFAIRES GRACIEUSES DE DROIT FÉDÉRAL
 
@@ -1837,7 +1815,6 @@ Tout inventaire successoral doit mentionner la date à laquelle il a été clôt
 
 Le juge avise par lettre recommandée les héritiers légaux et institués de la clôture de l'inventaire.
 
-211.02
 4
 
 L'avis rappelle le délai de répudiation fixé aux articles 567, alinéa 1 et 568 CC A.
@@ -1846,8 +1823,6 @@ L'avis rappelle le délai de répudiation fixé aux articles 567, alinéa 1 et 5
 
 Mention est faite au pied de l'inventaire de la date de cette communication.
 
-Code de droit privé
-
 Art. 119
 
 Scellés
@@ -1855,6 +1830,11 @@ a) Principe
 1
 Chaque fois que la loi le prévoit, tout intéressé peut requérir du juge de paix du lieu de situation des biens l'apposition des
 scellés.
+
+211.02
+
+Code de droit privé
+
 2
 
 Le juge appelle si possible les intéressés ou leurs mandataires à assister à l'opération. L'article 113 est au surplus
@@ -1949,11 +1929,6 @@ Dévolution à la corporation publique
 Si, dans le délai fixé par la sommation, le juge ne reçoit aucune déclaration d'héritier, il en avise le département compétent
 en matière fiscale et la commune du dernier domicile du défunt et procède d'office comme en cas de demande de bénéfice
 d'inventaire (art. 592 CC A).
-
-Dispositions complémentaires et d'exécution du Code civil
-
-211.02
-
 Art. 128
 
 Ouverture des actes à cause de mort
@@ -1967,6 +1942,10 @@ Sont également homologuées les dispositions à cause de mort contenues dans un
 3
 
 Ces opérations interviennent dans le mois qui suit la remise de l'acte.
+
+Dispositions complémentaires et d'exécution du Code civil
+
+211.02
 
 b) Forme
 Art. 129
@@ -2066,23 +2045,22 @@ Acceptation et répudiation
 a) Forme de l'acceptation
 1
 La succession peut être acceptée expressément par déclaration signée de l'héritier au juge de paix.
-
-211.02
-
-Code de droit privé
-
 2
 
 La déclaration doit être faite ou déposée soit par l'héritier en personne ou par son représentant légal muni des autorisations
 requises par la loi, soit par un mandataire porteur d'une procuration spéciale dûment légalisée.
 3
+4
 
 La déclaration est verbalisée au registre.
 
-4
-
 La déclaration de l'héritier qui est au bénéfice d'un droit d'option précise la forme sous laquelle il exerce son droit
 d'option.
+
+211.02
+
+Code de droit privé
+
 b) Certificat d'héritier après acceptation
 Art. 136
 1
@@ -2169,11 +2147,6 @@ L'ordonnance de bénéfice d'inventaire est rendue public par trois insertions a
 
 Le juge de paix peut lui donner une publicité plus étendue s'il est à présumer que le défunt laisse des créanciers hors du
 canton.
-
-Dispositions complémentaires et d'exécution du Code civil
-
-211.02
-
 e) Inventaire
 Art. 145
 1
@@ -2182,7 +2155,11 @@ Le juge de paix dresse l'inventaire de la succession.
 
 D'office ou sur demande d'un héritier, il peut commettre un expert, notamment un notaire, avec mission de dresser cet
 inventaire. Les articles 112 et suivants de la présente loi sont applicables.
+
+Dispositions complémentaires et d'exécution du Code civil
 3
+
+211.02
 
 Le juge de paix adresse l'avis prévu par l'article 583 CC A.
 
@@ -2283,11 +2260,6 @@ Art. 153
 1
 Le juge de paix statue à bref délai sur la demande de liquidation officielle, les intéressés ayant été entendus ou dûment
 cités, s'il y a lieu, pour être entendus.
-
-211.02
-
-Code de droit privé
-
 2
 
 Si la demande est admissible, mais qu'il appert d'emblée que la succession est insolvable, le juge de paix transmet d'office
@@ -2297,6 +2269,11 @@ Art. 154
 1
 Dans les autres cas, si le juge de paix admet la demande, il rend une ordonnance de liquidation officielle, qui porte
 sommation :
+
+211.02
+
+Code de droit privé
+
 1.
 
 aux créanciers du défunt de produire leurs créances au greffe de la justice de paix dans un délai qui ne peut être
@@ -2381,10 +2358,6 @@ de la surveillance des notaires Ben application analogique de l'article 50, alin
 
 Les frais d'intervention sont des dettes de la succession.
 
-Dispositions complémentaires et d'exécution du Code civil
-
-211.02
-
 b) En cas de procès en partage
 Art. 162
 1
@@ -2393,6 +2366,11 @@ Si un procès en partage successoral est ouvert, un notaire peut être requis au
 
 La mission conciliatrice du notaire est menée sous l'autorité du président du tribunal, les dispositions relatives à l'expertise
 étant applicable par analogie.
+
+Dispositions complémentaires et d'exécution du Code civil
+
+211.02
+
 Art. 163
 Mise à ban selon la procédure cantonale
 1
@@ -2466,9 +2444,9 @@ registre et autres modifications des droits réels) A, l'estimation officielle a
 fiscale des immeubles lorsque l'objet du gage ne relève pas du droit foncier rural.
 2
 
-Avant comme après l'entrée en vigueur de la loi fédérale du 11 décembre 2009 modifiant le Code civil suisse (Cédule
+Avant comme après l'entrée en vigueur de la loi fédérale du 11 décembre 2009 modifiant le Code civil suisse B(Cédule
 hypothécaire de registre et autres modifications des droits réels), le préfet est chargé de contrôler le tirage au sort des lettres
-de rentes émises en série (art. 882, al. 2 CC B, teneur de 1907).
+de rentes émises en série (art. 882, al. 2 CC, teneur de 1907).
 Art. 170
 Consortages
 1
@@ -2478,17 +2456,17 @@ sont soumis aux règles de la copropriété immobilière en tant qu'un usage loc
 
 Les parts de copropriétés ne sont pas immatriculées. Elles sont néanmoins cédées moyennant respect de la
 forme authentique.
-
-211.02
-
-Code de droit privé
-
 Art. 171
 Autorisations administratives et mises à ban
 1
 Les autorisations administratives et les mises à ban délivrées selon l'ancien droit demeurent efficaces sans limite dans le
 temps sous l'empire du nouveau droit, jusqu'à leur modification ou leur retrait, le contrôle de l'activité relevant toutefois de
 la loi nouvelle dès son entrée en vigueur.
+
+211.02
+
+Code de droit privé
+
 Art. 172
 Arbitrage de droit public
 1
@@ -2554,7 +2532,7 @@ Tableau des modifications ( CDPJ )
 211.02
 
 en vigueur
-Etat au 01.01.2011
+Etat au 01.01.2013
 
 Code de droit privé judiciaire vaudois (CDPJ)
 
@@ -2586,9 +2564,13 @@ Art.
 
 Alinéa(s)
 
+En vigueur le
+
 2
 
-En vigueur le
+211.02-02
+
+modif. en
 
 Etat
 Introduction
@@ -2596,9 +2578,61 @@ Introduction
 Introduction
 Introduction
 
+(RA/FAO 28.06.2011)
+
 historique
 historique
 historique
+historique
+
+ev le 01.08.2011
+
+(RA/FAO 23.08.2011)
+
+bloc le 14.06.2011
+Actes liés
+Art.
+53
+54
+55
+
+Alinéa(s)
+1
+
+211.02-03
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+Abrogation
+Abrogation
+
+(RA/FAO 02.11.2012)
+
+historique
+historique
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 21.12.2012)
+
+bloc le 09.10.2012
+Actes liés
+Art.
+13
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+
 historique
 
 211.02
@@ -2685,13 +2719,12 @@ Art. 12 lien vers article
 Comm. A : Actuellement Département de l'intérieur
 
 Art. 13 lien vers article
-Comm. A : Actuellement Département des finances et des relations extérieures
-Comm. B : Code civil suisse du 10.12.1907 (RS 210)
-Comm. C : Loi du 23.05.1972 sur le registre foncier, le cadastre et le système d'information sur le territoire (
-RSV 211.61)
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
+Comm. B : Loi du 23.05.1972 sur le registre foncier, le cadastre et le système de l'information sur le territoire (
+RSV 216.61)
 
 Art. 14 lien vers article
-Comm. A : Actuellement Département de la formation, de la jeunesse et de la culture
+Comm. A : Actuellement Département de l'intérieur
 Comm. B : Code civil suisse du 10.12.1907 (RS 210)
 Comm. C : Loi fédérale du 22.06.2001 relative à la Convention de La Haye sur l’adoption et aux mesures de
 protection de l’enfant en cas d’adoption internationale (RS 211.221.31)
@@ -2702,14 +2735,11 @@ Comm. B : Secrétariat général du Département de la santé et de l'action soc
 
 Art. 16 lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. B : Disposition introduite par la révision du Code civil suisse - protection de l'adulte, droit des
-personnes et droit de la filiation dont l'entrée en vigueur n'a pas encore été fixée
 Comm. C : Loi du 31.05.2005 sur l'exercice des activités économiques ( RSV 930.01)
 Comm. D : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
 Art. 17 lien vers article
 Comm. A : Actuellement Service juridique et législatif
-Comm. B : Code civil suisse du 10.12.1907 (RS 210)
 Comm. C : Loi fédérale du 16.12.1983 sur l’acquisition d’immeubles par des personnes à l’étranger (RS
 211.412.41)
 Comm. D : Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe (RS
@@ -2758,11 +2788,11 @@ Comm. A : Code de procédure civile suisse du 19.12.2008 (RS 272)
 
 Art. 36 lien vers article
 Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté ( RSV 179.11)
-
 Comm. B : Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
 Comm. C : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
 
 Art. 37 lien vers article
+
 Comm. A : Tarif du 28.09.2010 des frais judiciaires civils ( RSV 270.11.5)
 
 Art. 42 lien vers article
@@ -2797,17 +2827,17 @@ Comm. C : Loi fédérale du 18.12.1987 sur le droit international privé (RS 291
 
 Art. 54 lien vers article
 Comm. A : Règlement du 08.01.2001 fixant les émoluments en matière administrative ( RSV 172.55.1)
+
 Art. 56 lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 57 lien vers article
-
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 Comm. B : Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe (RS
 211.231)
 
 Art. 58 lien vers article
-Comm. A : Actuellement Département de la formation, de la jeunesse et de la culture
+Comm. A : Actuellement Département de l'intérieur
 
 Art. 60 lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
@@ -2928,7 +2958,6 @@ Art. 138 lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 139 lien vers article
-
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 140 lien vers article
