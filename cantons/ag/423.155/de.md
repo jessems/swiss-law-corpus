@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.155"
 title: "Verordnung über die Handelsmittelschule"
 lang: "de"
-version: "2010-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.155/versions/334/show_as_json"
+version: "2011-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.155/versions/1105/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1490"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Handelsmittelschule
 
 (V HMS)
 
-Vom 19.05.2010 (Stand 01.08.2010)
+Vom 19.05.2010 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -94,9 +94,7 @@ Deutsch, Französisch beziehungsweise Italienisch, Englisch, Geschichte und Staa
 
 <sup>1</sup> Ergibt die Zwischenbeurteilung eine für den weiteren Ausbildungsverlauf ungünstige Prognose, so führt die zuständige Abteilungslehrperson mit der Schülerin oder dem Schüler ein Gespräch zur Klärung der Gründe und über die allenfalls zu treffenden Massnahmen.
 
-###### § 11 Übertritt ans Gymnasium
-
-<sup>1</sup> Schülerinnen und Schüler, welche in den Fächern der schulischen Prüfung gemäss § 15 einen Notendurchschnitt von mindestens 4,5 erreichen, können in die 3. Klasse des Gymnasiums übertreten.
+###### § 11 \* …
 
 # 3. Eidgenössisches Fähigkeitszeugnis Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil)
 
@@ -234,9 +232,11 @@ Deutsch, Französisch beziehungsweise Italienisch, Englisch, Geschichte und Staa
 
 ###### § 30 Übergangsbestimmung
 
-<sup>1</sup> Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2010/11 begonnen haben, gelten die Bestimmungen des bisherigen Rechts.
+<sup>1</sup> Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2010/11 begonnen haben, gelten die Bestimmungen des bisherigen Rechts; sie müssen jedoch in den Diplomfächern einen Notendurchschnitt von mindestens 5 erreichen, um in die 3. Klasse des Gymnasiums übertreten zu können. \*
 
-<sup>2</sup> Die vom Erziehungsrat auf die Amtsdauer von vier Jahren ernannte Prüfungskommission Handelsmittelschule (Prüfungskommission HMS) gemäss bisherigem Recht ist bis Ende Schuljahr 2012/13 für die Schülerinnen und Schüler zuständig, die ihre Ausbildung vor dem Schuljahr 2010/11 begonnen haben. Für diejenigen Schülerinnen und Schüler, welche die Diplomprüfungen oder die berufspraktischen Prüfungen bis Ende Schuljahr 2012/13 nicht bestanden haben, ist die Prüfungsleitung der jeweiligen Schule und der Notenkonvent gemäss neuem Recht zuständig.
+<sup>2</sup> Schülerinnen und Schüler, die ihre Ausbildung im Schuljahr 2010/11 begonnen haben, können Ende des Schuljahrs 2012/13 in die 3. Klasse des Gymnasiums übertreten, wenn sie in den Fächern der schulischen Prüfung gemäss § 15 einen Notendurchschnitt von mindestens 5 erreichen. Repetentinnen und Repetenten können Ende des Schuljahrs 2013/14 nicht mehr in die 3. Klasse des Gymnasiums übertreten. \*
+
+<sup>3</sup> Die vom Erziehungsrat auf die Amtsdauer von vier Jahren ernannte Prüfungskommission Handelsmittelschule (Prüfungskommission HMS) gemäss bisherigem Recht ist bis Ende Schuljahr 2012/13 für jene Schülerinnen und Schüler zuständig, die ihre Ausbildung vor dem Schuljahr 2010/11 begonnen haben. Für diejenigen Schülerinnen und Schüler, welche die Diplomprüfungen oder die berufspraktischen Prüfungen bis Ende Schuljahr 2012/13 nicht bestanden haben, ist die Prüfungsleitung der jeweiligen Schule und der Notenkonvent gemäss neuem Recht zuständig. \*
 
 ###### § 31 Publikation und Inkrafttreten
 
@@ -261,12 +261,20 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 19.05.2010 | 01.08.2010 | Erlass | Erstfassung | 2010 S. 156 |
+| 11.05.2011 | 01.08.2011 | § 11 | aufgehoben | 2011/3-32 |
+| 11.05.2011 | 01.08.2011 | § 30 Abs. 1 | geändert | 2011/3-32 |
+| 11.05.2011 | 01.08.2011 | § 30 Abs. 2 | geändert | 2011/3-32 |
+| 11.05.2011 | 01.08.2011 | § 30 Abs. 3 | eingefügt | 2011/3-32 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.05.2010 | 01.08.2010 | Erstfassung | 2010 S. 156 |
+| § 11 | 11.05.2011 | 01.08.2011 | aufgehoben | 2011/3-32 |
+| § 30 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-32 |
+| § 30 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-32 |
+| § 30 Abs. 3 | 11.05.2011 | 01.08.2011 | eingefügt | 2011/3-32 |
 
 [^1]: SAR 422.200
 [^2]: SAR 423.120
