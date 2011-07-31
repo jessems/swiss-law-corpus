@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "415.314"
-title: "Arrêté concernant la formation des maîtres de bureautique et de correspondance"
+title: "Arrêté concernant la formation des enseignants d'information-communication et administration (ICA)"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/60545/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/60546/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11456"
 format: "pdf"
 ---
@@ -15,73 +15,89 @@ août
 1995
 
 Arrêté
-concernant la formation des maîtres de
-bureautique et de correspondance
+concernant la formation des enseignants d'informationcommunication et administration (ICA)1)
 
-Etat au
-er
-1 janvier 2005
+Etat en
+août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'enseignement secondaire supérieur, du 19 décembre 19841);
-vu la loi sur la formation professionnelle, du 23 juin 19812);
-vu la loi sur la formation du personnel enseignant, du 18 décembre 19853);
+vu la loi sur l'enseignement secondaire supérieur, du 19 décembre 19842);
+3)
+vu la loi sur la formation professionnelle, du 23 juin 1981 ;
+vu la loi sur la formation du personnel enseignant, du 18 décembre 19854);
 sur la proposition du conseiller d'Etat, chef du Département de l'instruction
 publique et des affaires culturelles,
 arrête:
 
-Article premier 1Les titres requis pour la nomination à un poste de maître de
-bureautique et de correspondance sont les brevets délivrés par les
-associations professionnelles accréditées, notamment l'Association suisse
-Aimé Paris pour la bureautique et la communication (ASSAP) et l'Ecole
-supérieure neuchâteloise d'informatique de gestion (ESNIG), complétés par
-une formation pédagogique dispensée par l'Institut suisse de pédagogie pour
-la formation professionnelle (ISPFP).
+Article premier5) 1Les titres requis pour la nomination à un poste
+d'enseignant ou d'enseignante d'information-communication et administration
+(ICA) sont les brevets délivrés par les associations professionnelles
+accréditées, notamment l'Association suisse Aimé Paris pour la bureautique et
+la communication (ASSAP) et les centres neuchâtelois de formation pour
+adultes (CEFNA), complétés par une formation pédagogique dispensée par
+l'Institut fédéral des hautes études en formation professionnelle (IFFP).
 2
 
-Cette formation débouche sur l'obtention du diplôme fédéral de maître
-professionnel en bureautique et correspondance reconnu par l'Office fédéral
-de l'industrie, des arts et métiers et du travail (OFIAMT).
-Art. 2 Les voies de formation possibles sont:
-a) Formation préalable
-– la maturité professionnelle commerciale et le brevet fédéral de
-secrétaire;
-– la maturité académique (règlement sur la reconnaissance des certificats
-de maturité gymnasiale) et une formation de secrétaire d'une école
-supérieure de commerce;
-– toute autre formation professionnelle reconnue équivalente par le
-Département de l'instruction publique et des affaires culturelles (ci-après:
-le département).
-b) Qualification professionnelle spécialisée
-– les titres d'enseignement en correspondance et bureautique décernés
-par l'ASSAP;
-– le certificat de bureautique appliquée délivré par l'ESNIG est reconnu
-pour la bureautique;
-FO 1995 No 63
+Cette formation débouche sur l'obtention du diplôme d'enseignant ou
+d'enseignante de la formation professionnelle reconnu par l'Office fédéral de la
+formation professionnelle et de la technologie.
+6)
+
+Art. 2
+
+Les voies de formation possibles sont:
+
+1. Formation préalable
+a) avoir une expérience professionnelle d'au minimum deux années dans le
+domaine;
+b) et avoir:
+- soit une maturité professionnelle commerciale et un brevet fédéral
+d'assistant ou d'assistante de direction;
+- soit une maturité académique (règlement sur la reconnaissance des
+certificats de maturité gymnasiale) et le certificat cantonal d'assistant ou
+d'assistante en gestion;
 1)
-RSN 410.131
+
+Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
+2011-2012
+o
+FO 1995 N 63
 2)
-RSN 414.10
+RSN 410.131
 3)
+RSN 414.10
+4)
 RLN XI 330; actuellement L du 21 juin 2000 (RSN 416.633.3)
+5)
+Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
+2011-2012
+6)
+Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
+2011-2012
 
 1
 
 415.314
-– toute autre formation professionnelle reconnue équivalente par le
-département.
-c) Formation pédagogique
-La formation pédagogique est assurée par l'ISPFP.
+- soit un bachelor HES en économie;
+- soit toute autre formation professionnelle reconnue équivalente dans le
+domaine par le Département de l'éducation, de la culture et des sports
+(ci-après: le département).
+2. Qualification professionnelle spécialisée
+a) le certificat JOB ict User Certificate U-CH (troisième niveau);
+b) toute formation professionnelle reconnue équivalente dans le domaine par
+le département.
+3. Formation pédagogique
+La formation pédagogique est assurée par l'IFFP.
 Art. 3 1Les candidats sont admis à la formation pédagogique sur la base des
 besoins réels des écoles en matière de personnel enseignant.
 2
 
 Le préavis du département est requis.
 
-Art. 4 Au cours de la formation pédagogique, les candidats sont astreints à
-des stages pratiques et doivent justifier d'un engagement minimum de 20%
-auprès d'une école reconnue.
-Art. 54) 1Les frais relatifs à la formation professionnelle spécialisée sont
+Art. 47) Au cours de la formation pédagogique, les candidats doivent justifier
+d'un engagement minimum de 4 périodes hebdomadaires auprès d'une école
+reconnue.
+Art. 58) 1Les frais relatifs à la formation professionnelle spécialisée sont
 répartis de la façon suivante:
 – deux tiers à charge de l'école qui engage le candidat;
 – un tiers à charge du candidat.
@@ -89,11 +105,17 @@ répartis de la façon suivante:
 
 Seuls sont subventionnés les frais de formation des maîtres dont l'inscription
 aura été acceptée par le département, sur proposition des écoles concernées.
-Art. 6 Les candidats ayant obtenu le diplôme fédéral de maître professionnel
-en bureautique et correspondance de l'ISPFP sont mis au bénéfice de la
-classe de traitement 8a–7a–6a, indice 28.
-Art. 7 Les maîtres porteurs de brevets ou de diplômes d'enseignement
-obtenus jusqu'à ce jour restent au bénéfice des droits acquis.
+9)
+
+Art. 6 La classe de traitement des candidats ayant obtenu le diplôme
+d'enseignant ou d'enseignante de la formation professionnelle de l'IFFP est
+définie conformément à la législation cantonale en vigueur.
+Art. 710) 1Les enseignants nommés, habilités à former jusqu'à ce jour, restent
+au bénéfice des droits acquis.
+2
+
+Les enseignants sont responsables de leur formation continue.
+
 Art. 8
 
 1
@@ -108,8 +130,18 @@ législation neuchâteloise.
 
 Il entre en vigueur immédiatement.
 
-4)
+7)
+
+Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
+2011-2012
+er
+Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 janvier 2005
+9)
+Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
+2011-2012
+10)
+Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
+2011-2012
+8)
 
 2
-
-Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1er janvier 2005
