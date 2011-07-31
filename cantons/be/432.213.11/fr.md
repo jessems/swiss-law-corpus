@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.213.11"
 title: "Direktionsverordnung über Beurteilung und Schullaufbahnentscheide in der Volksschule"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/115628/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/115635/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21164"
 format: "pdf"
 ---
@@ -199,27 +199,27 @@ des seuils minimaux fixés.
 
 Art. 7 [Teneur du 28. 5. 2004]
 2. Evaluation pendant le semestre
-1 Objectifs de l’évaluation en cours de semestre dans la partie germanophone:
+1 Objectifs de l'évaluation en cours de semestre dans la partie germanophone:
 
 a
 
-donner à l’élève tout au long de sa scolarité des informations lui permettant d’améliorer ses
+donner à l'élève tout au long de sa scolarité des informations lui permettant d'améliorer ses
 résultats,
 
 b
 
-donner à l’élève, sur la base de contrôles, des informations lui permettant de tirer un bilan et de
+donner à l'élève, sur la base de contrôles, des informations lui permettant de tirer un bilan et de
 faire le point,
 
 c
 
-évaluer le travail de l’élève dans la perspective de décisions d’orientation.
+évaluer le travail de l'élève dans la perspective de décisions d'orientation.
 
-2 Objectifs de l’évaluation en cours de semestre dans la partie francophone:
+2 Objectifs de l'évaluation en cours de semestre dans la partie francophone:
 
 a
 
-concevoir l’enseignement de sorte à aider l’élève à atteindre les objectifs (évaluation formative),
+concevoir l'enseignement de sorte à aider l'élève à atteindre les objectifs (évaluation formative),
 
 b
 
@@ -228,10 +228,10 @@ promotion (évaluation sommative),
 
 c
 
-évaluer le travail de l’élève dans la perspective de décisions d’orientation (évaluation
+évaluer le travail de l'élève dans la perspective de décisions d'orientation (évaluation
 pronostique).
 
-3 Dans la partie germanophone du canton, le bilan tiré de l’évaluation des résultats se traduit par
+3 Dans la partie germanophone du canton, le bilan tiré de l'évaluation des résultats se traduit par
 
 a
 
@@ -239,9 +239,10 @@ des commentaires en 1re et en 2e année,
 
 b
 
-des notes à partir de la 3e année.
+des notes à partir de la 3e année, sauf dans la discipline «français». A compter de la 4e année,
+une note est aussi attribuée dans cette discipline. [Teneur du 19. 8. 2010]
 
-4 Dans la partie francophone du canton, l’évaluation sommative se traduit par
+4 Dans la partie francophone du canton, l'évaluation sommative se traduit par
 
 a
 
@@ -249,7 +250,8 @@ des appréciations, assorties de commentaires si nécessaire, en 1re et en 2e an
 
 b
 
-des notes à partir de la 3e année.
+des notes à partir de la 3e année, sauf dans la discipline «allemand». A compter de la 4e année,
+une note est aussi attribuée dans cette discipline. [Teneur du 19. 8. 2010]
 
 Art. 8
 3. Disciplines à évaluer
@@ -279,10 +281,10 @@ dans les domaines «motivation», «soin» et «collaboration» dans la partie f
 
 Art. 9a [Introduit le 28. 5. 2004]
 2. Evaluation durant le semestre
+
 1 Durant le semestre, en plus de l’attitude face au travail et à l’apprentissage, le comportement social de
 
 l’élève est aussi observé.
-
 2 Le comportement social est évalué dans le domaine «rapport avec autrui».
 
 Art. 10
@@ -293,16 +295,16 @@ attitude face au travail et à l'apprentissage et de leur comportement social.
 2 Le maître ou la maîtresse de classe veille à ce que les autoévaluations soient discutées avec l'élève.
 
 Art. 11
-Formes d’évaluation selon les années scolaires dans le rapport d’évaluation [Teneur du 28. 5. 2004]
-1 En 1re et en 2e années scolaires, l’évaluation porte sur
+Formes d'évaluation selon les années scolaires dans le rapport d'évaluation [Teneur du 28. 5. 2004]
+1 En 1re et en 2e années scolaires, l'évaluation porte sur
 
 a
 
-les compétences par discipline et par domaine du plan d’études et
+les compétences par discipline et par domaine du plan d'études et
 
 b
 
-l’attitude de l’élève face au travail et à l’apprentissage de manière globale pour l’ensemble des
+l'attitude de l'élève face au travail et à l'apprentissage de manière globale pour l'ensemble des
 disciplines. [Teneur du 28. 5. 2004]
 
 2 De la 3e à la 9e année scolaire, [Teneur du 28. 5. 2004]
@@ -313,23 +315,25 @@ l'évaluation porte sur les compétences par discipline et par domaine du plan d
 
 b
 
-des notes sont attribuées, qui sont l’expression d’une évaluation globale des compétences par
-discipline et par domaine; [Teneur du 28. 5. 2004]
+des notes sont attribuées, qui sont l'expression d'une évaluation globale des compétences par
+discipline et par domaine. Ce n'est pas le cas en 3e année pour la discipline «français» dans la
+partie germanophone du canton et la discipline «allemand» dans la partie francophone; [Teneur
+du 19. 8. 2010]
 
 c
 
-dans la partie germanophone du canton, l’évaluation est interdisciplinaire et porte sur l’attitude de
-l’élève face au travail et à l’apprentissage au moins dans les disciplines allemand, français,
+dans la partie germanophone du canton, l'évaluation est interdisciplinaire et porte sur l'attitude de
+l'élève face au travail et à l'apprentissage au moins dans les disciplines allemand, français,
 mathématiques et Natur-Mensch-Mitwelt. Une remarque est apportée dans le rapport
-d’évaluation si l’attitude de l’élève face au travail et à l’apprentissage est nettement différente
-dans une discipline et dans l’un de ses domaines; [Teneur du 28. 5. 2004]
+d'évaluation si l'attitude de l'élève face au travail et à l'apprentissage est nettement différente
+dans une discipline et dans l'un de ses domaines; [Teneur du 28. 5. 2004]
 
 d
 
-dans la partie francophone du canton, l’évaluation est interdisciplinaire et porte sur l’attitude de
-l’élève face au travail et à l’apprentissage dans toutes les disciplines obligatoires. Une remarque
-est apportée dans le rapport d’évaluation si l’attitude de l’élève face au travail et à l’apprentissage
-est nettement différente dans une discipline et dans l’un de ses domaines. [Introduite le 28. 5.
+dans la partie francophone du canton, l'évaluation est interdisciplinaire et porte sur l'attitude de
+l'élève face au travail et à l'apprentissage dans toutes les disciplines obligatoires. Une remarque
+est apportée dans le rapport d'évaluation si l'attitude de l'élève face au travail et à l'apprentissage
+est nettement différente dans une discipline et dans l'un de ses domaines. [Introduite le 28. 5.
 2004]
 
 3 ... [Abrogé le 28. 5. 2004]
@@ -360,11 +364,11 @@ prescrite.
 5 ... [Abrogé le 23. 6. 2008]
 
 Art. 13 [Teneur du 28. 5. 2004]
+
 Evaluation des compétences à partir d'OAI
 L’évaluation est effectuée conformément aux articles 6 et 7 et porte sur la maîtrise des objectifs
 d’apprentissage individuels dans la discipline ou le domaine ou dans les disciplines ou les domaines
 concernés. Ce type d’évaluation est signalé par un astérisque dans le rapport d’évaluation avec un renvoi
-
 à un rapport complémentaire.
 Art. 14
 Objectifs d'apprentissage individuels revus à la baisse
@@ -589,12 +593,12 @@ Objectivation de l'évaluation
 
 du premier degré organise des travaux d'évaluation comparative pendant l'enseignement régulier.
 2 Les travaux d'évaluation comparative lui servent exclusivement à vérifier ses critères d'évaluation.
+
 3 Le corps enseignant des écoles primaires d'où proviennent les élèves et des écoles du cycle secondaire
 
 du premier degré qui accueillent les élèves collaborent à la planification, au développement et à l'analyse
 des travaux d'évaluation comparative.
 Art. 29
-
 Partage d'expériences
 1 Les enseignants et les enseignantes de la 5e et de la 6e années scolaires partagent régulièrement leurs
 
@@ -685,7 +689,6 @@ enseignantes et de son propre point de vue.
 
 Art. 34
 2. Entretien et proposition d'orientation commune
-
 1 Avant la fin du mois de février de la 6e année scolaire, le maître ou la maîtresse de classe organise un
 
 entretien de passage avec les parents et l'élève et, le cas échéant, avec le concours d'autres enseignants
@@ -742,6 +745,7 @@ disciplines au niveau de l’école secondaire ou de l’école secondaire spéc
 
 semestre probatoire. Pour le reste, les conditions régissant les décisions d'orientation dans l'enseignement
 secondaire du premier degré s'appliquent par analogie.
+
 Art. 38
 Semestre probatoire dans la partie francophone du canton
 1 Le premier semestre de la 7e année scolaire est considéré comme semestre probatoire pour tous les
@@ -751,7 +755,6 @@ Semestre probatoire dans la partie francophone du canton
 
 semestre probatoire. Pour le reste, les conditions régissant les décisions d'orientation dans l'enseignement
 secondaire du premier degré s'appliquent par analogie.
-
 Art. 39
 Admission après la 7e année scolaire dans la partie germanophone du canton
 1 Les élèves des écoles générales peuvent redoubler leur 7e année scolaire à l'école secondaire lorsqu'il
@@ -813,7 +816,6 @@ des disciplines «allemand», «français» ou «mathématiques» et remplit les
 
 penser qu'il ou elle peut satisfaire aux exigences de l'enseignement qui y est dispensé.
 Art. 44
-
 Cas particuliers
 La direction d'école [Teneur du 23. 6. 2008] peut déroger aux dispositions des articles 40 à 43 pour de
 justes motifs.
@@ -873,6 +875,7 @@ c
 la section g lorsqu'il ou elle suit l'enseignement au niveau C dans deux de ces trois disciplines.
 
 Art. 50
+
 Niveau
 1 En principe, pour les disciplines enseignées par niveaux, les élèves passent au semestre suivant en
 
@@ -884,7 +887,6 @@ ou elle est apte à satisfaire aux exigences de ce niveau.
 3 Un ou une élève passe dans le niveau inférieur s’il ou si elle n’obtient pas de note suffisante à la fin d’un
 
 semestre. [Teneur du 28. 5. 2004]
-
 Art. 51
 Section
 1 En principe, les élèves passent au semestre suivant en restant dans la même section.
@@ -956,6 +958,7 @@ les anciens rapports d'appréciation du cycle secondaire du premier degré.
 2 Les anciens livrets scolaires et les anciens rapports d'appréciation du cycle secondaire du premier
 
 degré sont considérés comme des rapports d'évaluation au sens de la présente ordonnance.
+
 Art. 55
 ... [Abrogé le 28. 5. 2004]
 Art. 56
@@ -964,7 +967,6 @@ Orientation vers le type d'école dans la partie germanophone du canton
 
 scolaire 2003/2004 seront soumises aux Weisungen vom 31. Juli 1995 über die Beurteilung und die
 Schullaufbahnentscheide an der Sekundarstufe I der Volksschule.
-
 2 Lorsqu'un ou une élève de 8e ou de 9e année scolaire ne remplit pas les conditions de promotion
 
 énoncées à l'article 40, alinéa 2 à la fin du premier semestre de l'année scolaire 2003/2004, il ou elle
@@ -1014,6 +1016,7 @@ l'article 50.
 Art. 60
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
+
 1. Ordonnance de Direction du 3 juillet 1997 concernant l'accès à la formation gymnasiale et
 l'enseignement dans les écoles de maturité [Abrogée par OD du 27. 5. 2008 sur les écoles
 moyennes (ODEM); RSB 433.121.1]:
@@ -1022,7 +1025,6 @@ coordonnés dans l'enseignement secondaire du premier degré:
 Art. 61
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
-
 1. Weisungen vom 18. September 1995 über die Beurteilung und die Schullaufbahnentscheide an
 der Primarstufe der Volksschule (n'existent qu'en allemand),
 2. directives du 18 septembre 1995 concernant l'évaluation et les décisions relatives à la suite du
@@ -1048,15 +1050,18 @@ Modifications
 28.5.2004 OD
 ROB 04–45; en vigueur dès le 1. 8. 2004
 Dispositions transitoires pour la partie germanophone du canton
-1. Les décisions d’orientation au cycle secondaire I pour le premier semestre de l’année scolaire
+1. Les décisions d'orientation au cycle secondaire I pour le premier semestre de l'année scolaire
 2004/05 sont soumises aux anciennes dispositions.
-2. Lorsqu’un ou une élève de 8e ou de 9e année scolaire ne remplit pas les conditions de promotion
-énoncées à l’article 40 ou à l’article 43, à la fin du premier semestre de l’année scolaire 2004/05,
-il ou elle passe dans un type d’école inférieur ou redouble les deux derniers semestres du même
-type d’école s’il ou si elle n’a pas rempli les anciennes conditions de promotion à la fin du
-deuxième semestre de l’année scolaire 2003/04.
+2. Lorsqu'un ou une élève de 8e ou de 9e année scolaire ne remplit pas les conditions de promotion
+énoncées à l'article 40 ou à l'article 43, à la fin du premier semestre de l'année scolaire 2004/05,
+il ou elle passe dans un type d'école inférieur ou redouble les deux derniers semestres du même
+type d'école s'il ou si elle n'a pas rempli les anciennes conditions de promotion à la fin du
+deuxième semestre de l'année scolaire 2003/04.
 16.3.2007 OD
 ROB 07–56 (art. 12); O de Direction sur les absences et les dispenses à l'école obligatoire (ODAD); en
 vigueur dès le 1. 8. 2007
 23.6.2008 OD
 ROB 08–71; en vigueur dès le 1. 8. 2008
+19.8.2010 OD
+
+ROB 10–66; en vigueur dès le 1. 8. 2011

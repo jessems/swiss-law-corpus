@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.213.11"
 title: "Direktionsverordnung über Beurteilung und Schullaufbahnentscheide in der Volksschule"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/115628/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/115635/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21164"
 format: "pdf"
 ---
@@ -238,7 +238,8 @@ im 1. und 2. Schuljahr mit Worten,
 
 b
 
-ab dem 3. Schuljahr mit Noten.
+ab dem 3. Schuljahr mit Noten, ausser im Fach Französisch. Ab dem 4. Schuljahr wird im Fach
+Französisch eine Note gesetzt. [Fassung vom 19. 8. 2010]
 
 4 Im französischsprachigen Kantonsteil erfolgt die summative Beurteilung
 
@@ -248,7 +249,8 @@ im 1. und 2. Schuljahr mit Textformen und falls nötig Kommentaren,
 
 b
 
-ab dem 3. Schuljahr mit Noten.
+ab dem 3. Schuljahr mit Noten, ausser im Fach Deutsch. Ab dem 4. Schuljahr wird im Fach
+Deutsch eine Note gesetzt. [Fassung vom 19. 8. 2010]
 
 Art. 8
 3. Zu beurteilende Fächer
@@ -277,10 +279,10 @@ Zusammenarbeit.
 
 Art. 9a [Eingefügt am 28. 5. 2004]
 2. Beurteilung während des Semesters
+
 1 Während des Semesters wird neben dem Arbeits- und Lernverhalten auch das Sozialverhalten
 
 beobachtet.
-
 2 Das Sozialverhalten wird beurteilt im Bereich Umgang mit andern.
 
 Art. 10
@@ -312,7 +314,9 @@ die Sachkompetenz nach Fächern und Teilgebieten im Lehrplan beurteilt,
 b
 
 Noten gesetzt, die pro Fach oder Teilgebiet eine Gesamtbeurteilung der Sachkompetenz
-darstellen, [Fassung vom 28. 5. 2004]
+darstellen. Davon ausgenommen sind im 3. Schuljahr im deutschsprachigen Kantonsteil das
+Fach Französisch und im französischsprachigen Kantonsteil das Fach Deutsch, [Fassung vom 19.
+8. 2010]
 
 c
 
@@ -358,10 +362,10 @@ Art. 13 [Fassung vom 28. 5. 2004]
 Beurteilung der Sachkompetenz bei ILZ
 Die Beurteilung erfolgt nach Artikel 6 und 7 und hat sich im betreffenden Fach oder Teilgebiet oder in den
 betreffenden Fächern oder Teilgebieten auf das Erreichen der individuellen Lernziele zu beziehen. Solche
+
 Beurteilungen sind im Beurteilungsbericht mit einem * gekennzeichnet und verweisen auf einen
 zusätzlichen Bericht.
 Art. 14
-
 Reduzierte individuelle Lernziele
 1 Im Einvernehmen mit den Eltern kann beim Einsatz von reduzierten individuellen Lernzielen auf Noten
 
@@ -587,8 +591,8 @@ Beurteilungsmassstabes.
 bei der Planung, Entwicklung und Auswertung der Orientierungsarbeiten zusammen.
 Art. 29
 Erfahrungsaustausch
-1 Die Lehrkräfte des 5. und 6. Schuljahres pflegen einen regelmässigen Erfahrungsaustausch.
 
+1 Die Lehrkräfte des 5. und 6. Schuljahres pflegen einen regelmässigen Erfahrungsaustausch.
 2 Die Lehrkräfte der Sekundarstufe I orientieren die Lehrkräfte der Primarstufe im ersten Semester, über
 
 die Leistungen der Schülerinnen und Schüler. Diese Orientierung richtet sich nach den Kriterien des
@@ -679,6 +683,7 @@ Art. 34
 
 Lehrkräfte, mit den Eltern und der Schülerin oder dem Schüler ein Übertrittsgespräch.
 2 Ziel des Übertrittsgesprächs ist, zu einem gemeinsamen Zuweisungsantrag zu gelangen.
+
 3 Die Klassenlehrkraft ergänzt das Übertrittsprotokoll mit dem gemeinsamen Zuweisungsantrag an die
 
 Schulleitung [Fassung vom 23. 6. 2008] .
@@ -741,6 +746,7 @@ Art. 39
 1 Realschülerinnen und Realschüler können das 7. Schuljahr in der Sekundarschule wiederholen, wenn
 
 die begründete Annahme besteht, dass sie den erhöhten Anforderungen zu genügen vermögen.
+
 2 Wird die Schülerin oder der Schüler der Sekundarschule zugewiesen, so besucht sie oder er in dem zu
 
 wiederholenden ersten Semester des 7. Schuljahrs den Unterricht in allen Fächern auf dem
@@ -801,8 +807,8 @@ begründete Annahme besteht, dass sie oder er den Anforderungen zu genügen verm
 Art. 44
 Besondere Fälle
 Die Schulleitung [Fassung vom 23. 6. 2008] kann beim Vorliegen von wichtigen Gründen von den
-Bestimmungen der Artikel 40 bis 43 abweichen.
 
+Bestimmungen der Artikel 40 bis 43 abweichen.
 Art. 45 [Fassung vom 28. 5. 2004]
 Besteht die begründete Annahme, dass eine Sekundarschülerin oder ein Sekundarschüler die Lernziele
 der Mittelschulvorbereitung erreicht, so bewilligt die Schulleitung [Fassung vom 23. 6. 2008] den Besuch der
@@ -872,6 +878,7 @@ Schultyp (section)
 
 Niveaufächern die Anforderungen der nächsthöheren section erreicht und während des folgenden
 Semesters erfüllt.
+
 3 Eine Schülerin oder ein Schüler wechselt in die nächsttiefere section, wenn sie oder er die folgenden
 
 Anforderungen während zwei aufeinander folgenden Semestern nicht erfüllt: [Absatz 3 Fassung vom 28. 5.
@@ -1043,3 +1050,5 @@ letzten beiden Semester desselben Schultyps, falls sie oder er im 2. Semester de
 über Absenzen und Dispensationen in der Volksschule, BAG 07–56 (Art. 12), in Kraft am 1. 8. 2007
 23.6.2008 V
 BAG 08–71, in Kraft am 1. 8. 2008
+19.8.2010 V
+BAG 10–66, in Kraft am 1. 8. 2011
