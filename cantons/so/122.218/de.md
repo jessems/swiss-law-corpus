@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2011-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/3851/show_as_json"
+version: "2011-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/3853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.07.2011)
+Vom 25.05.2004 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -69,8 +69,9 @@ beschliesst:
 - c) vom Leiter oder von der Leiterin des Kreisbauamtes:
   -  Bewilligungen gemäss 6. Abschnitt des Strassengesetzes (Benützung der Strassen), inkl. Verfügungen über Gebühren;
 - d)\* …
-- e) Vom Chef des Amtes für Denkmalpflege und Archäologie:
+- e)\* vom Chef des Amtes für Denkmalpflege und Archäologie:
   -  Verwendung von Mitteln für Beiträge an Restaurierungen und der damit verbundenen Bauuntersuchungen und Dokumentationen historischer Kulturdenkmäler bis 20’000 Franken, sofern der festgelegte Betrag vom Empfänger oder von der Empfängerin nicht bestritten wird. Ist der Betrag bestritten, so entscheidet der Regierungsrat.
+  -  Verfügungen nach der Verordnung über den Bevölkerungsschutz und den Zivilschutz[^3] im Bereich des Kulturgüterschutzes.
 
 ### 2.2.2. Geschäftskreis des Departementes des Innern
 
@@ -142,11 +143,11 @@ beschliesst:
 - l) vom Chef oder von der Chefin des Amtes für öffentliche Sicherheit:
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
   -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen;
-  -  Verfügungen in Anwendung von § 5 Verordnung über die Schifffahrt[^3];
+  -  Verfügungen in Anwendung von § 5 Verordnung über die Schifffahrt[^4];
   -  Verfügungen in Anwendung von § 4 Verordnung über den Strassenverkehr;
-  -  Verfügungen in Anwendung von § 45 - 48 Gesetz über die Kantonspolizei (Bewilligungen für Privatdetektive und private Sicherheitsunternehmen[^4]);
-  -  Verfügungen in Anwendung von § 3 ff. Verordnung über das Filmwesen[^5];
-  -  Verfügungen in Anwendung von § 4 Absatz 7 Verordnung über den Ladenschluss[^6].
+  -  Verfügungen in Anwendung von § 45 - 48 Gesetz über die Kantonspolizei (Bewilligungen für Privatdetektive und private Sicherheitsunternehmen[^5]);
+  -  Verfügungen in Anwendung von § 3 ff. Verordnung über das Filmwesen[^6];
+  -  Verfügungen in Anwendung von § 4 Absatz 7 Verordnung über den Ladenschluss[^7].
 - m)\* …
 - n) vom Leiter oder von der Leiterin der Administrativmassnahmen im Strassenverkehr:
   -  Verfügungen betreffend Entzug des Führerausweises;
@@ -216,7 +217,7 @@ beschliesst:
   -  Verfügungen nach dem Energiegesetz;
   -  Verfügungen nach der Bundesgesetzgebung über die Energie;
   -  …
-  -  Verfügungen nach der Gesetzgebung über das Militär und den Bevölkerungsschutz;
+  -  Verfügungen nach der Gesetzgebung über das Militär und den Bevölkerungsschutz mit Ausnahme des Bereichs Kulturgüterschutz;
 - b)\* vom Departementssekretär oder von der Departementssekretärin oder vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei:
   -  Verfügungen nach der Wald-, Jagd- und Fischereigesetzgebung;
 - c)\* vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei oder vom Kantonsoberförster oder von der Kantonsoberförsterin oder vom Kreisförster oder von der Kreisförsterin:
@@ -255,12 +256,13 @@ beschliesst:
   -  Bewilligungen nach § 10 Absatz 2 des Anwaltsgesetzes;
   -  Verfügungen über die Entbindung von Notaren von der Schweigepflicht.
 - d) Verfügungen nach der Verordnung über die juristische Grundausbildung.
+- e)\* Verfügungen nach der Übergangsverordnung zum Verfahren bei medizinischer Staatshaftung.
 
 # 3. Schlussbestimmungen
 
 ###### § 8
 
-<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^7]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^8]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
 Die Einspruchsfrist ist am 12. August 2004 unbenutzt abgelaufen.
 
@@ -372,8 +374,12 @@ GS 99, 156
 | 21.03.2011 | 01.07.2011 | § 7 Abs. 1, b), 1. | geändert | GS 2011,6 |
 | 21.03.2011 | 01.07.2011 | § 7 Abs. 1, d) | geändert | GS 2011,6 |
 | 21.03.2011 | 01.07.2011 | § 7 Abs. 1, e) | geändert | GS 2011,6 |
+| 21.03.2011 | 01.01.2011 | § 7<sup>bis</sup> Abs. 1, e) | eingefügt | GS 2011,11 |
 | 05.04.2011 | 01.07.2011 | § 3 Abs. 1, a), 7. | eingefügt | GS 2011,12 |
 | 05.04.2011 | 01.07.2011 | § 4 Abs. 1, l), 4. | geändert | GS 2011,12 |
+| 07.06.2011 | 01.08.2011 | § 3 Abs. 1, e) | geändert | GS 2011, 25 |
+| 07.06.2011 | 01.08.2011 | § 3 Abs. 1, e), 2. | eingefügt | GS 2011, 25 |
+| 07.06.2011 | 01.08.2011 | § 7 Abs. 1, a), 5. | geändert | GS 2011, 25 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -384,6 +390,8 @@ GS 99, 156
 | § 3 Abs. 1, a), 7. | 05.04.2011 | 01.07.2011 | eingefügt | GS 2011,12 |
 | § 3 Abs. 1, b) | 28.09.2010 | 01.01.2011 | geändert | - |
 | § 3 Abs. 1, d) | 28.09.2010 | 01.01.2011 | aufgehoben | - |
+| § 3 Abs. 1, e) | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
+| § 3 Abs. 1, e), 2. | 07.06.2011 | 01.08.2011 | eingefügt | GS 2011, 25 |
 | § 4 Abs. 1, a), 1. | 01.04.2008 | 01.08.2008 | geändert | - |
 | § 4 Abs. 1, a), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, c), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
@@ -471,6 +479,7 @@ GS 99, 156
 | § 7 Abs. 1, a), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 7 Abs. 1, a), 4. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 7 Abs. 1, a), 5. | 06.06.2006 | 01.08.2006 | eingefügt | - |
+| § 7 Abs. 1, a), 5. | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
 | § 7 Abs. 1, b) | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 7 Abs. 1, b) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 7 Abs. 1, b), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
@@ -481,11 +490,13 @@ GS 99, 156
 | § 7 Abs. 1, g), 3. | 06.06.2006 | 01.08.2006 | eingefügt | - |
 | Titel 2.2.6. | 28.09.2010 | 01.01.2011 | eingefügt | - |
 | § 7<sup>bis</sup> | 28.09.2010 | 01.01.2011 | eingefügt | - |
+| § 7<sup>bis</sup> Abs. 1, e) | 21.03.2011 | 01.01.2011 | eingefügt | GS 2011,11 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 122.11.
-[^3]: BGS 736.12.
-[^4]: BGS 511.11.
-[^5]: BGS 434.54.
-[^6]: BGS 513.431.
-[^7]: GS 93, 734 (BGS 122.218).
+[^3]: BGS 531.2.
+[^4]: BGS 736.12.
+[^5]: BGS 511.11.
+[^6]: BGS 434.54.
+[^7]: BGS 513.431.
+[^8]: GS 93, 734 (BGS 122.218).
