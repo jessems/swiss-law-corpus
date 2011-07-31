@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.211.5"
 title: "Règlement de l'Ecole supérieure du canton de Neuchâtel (ESNE)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/63709/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/63710/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12160"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de l'Ecole supérieure du canton de Neuchâtel (ESNE)
 
 Etat au
 er
-1 janvier 2010
+1 août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -110,7 +110,7 @@ Le comité directeur de l'ESNE est composé des membres suivants:
 
 a) un président;
 b) les responsables de filières ES et/ou les directeurs des écoles concernées;
-c) le chef du service des formations postobligatoires;
+c) le chef du service des formations postobligatoires et de l'orientation;
 d) les directeurs des établissements de formation professionnelle.
 2
 
@@ -153,7 +153,8 @@ financier;
 2
 
 Teneur selon A du 27 septembre 2010 (FO 2010 N°39) avec effet rétroactif au 1
-2010
+er
+2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 
 er
 
