@@ -5,99 +5,101 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/834_834_834"
 title: "Legge federale del 22 marzo 1985 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo (LUMin)"
 short: "LUMin"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20080101-it-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20110801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+725.116.2
 Legge federale
 concernente l’utilizzazione dell’imposta
-sugli oli minerali a destinazione vincolata1
-
-725.116.2
-
+sugli oli minerali a destinazione vincolata e della tassa per
+l’utilizzazione delle strade nazionali 1
 (LUMin)2
-del 22 marzo 1985 (Stato 1° gennaio 2008)
+del 22 marzo 1985 (Stato 1° agosto 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 823, 834 e 865 della Costituzione federale6;7
+visti gli articoli 823, 834 e 865 della Costituzione federale6 (Cost.);7
 visto il messaggio del Consiglio federale del 13 marzo 19848,
 decreta:
 
-Capitolo 1: In generale
-Art. 1 e 29
+Titolo 1:9 Disposizioni generali
+Art. 1
 
-Capitolo 2:
-Impiego dell’imposta sugli oli minerali10 assegnati al traffico stradale
-Art. 3
+Oggetto
 
-Principio
+La presente legge disciplina l’utilizzazione del prodotto netto:
+a.
 
-Previa deduzione delle sue spese per la collaborazione all’esecuzione della presente
-legge, la Confederazione impiega il prodotto dell’imposta sugli oli minerali assegna-
+dell’imposta di consumo riscossa dalla Confederazione sui carburanti
+(imposta sugli oli minerali) nei settori del traffico stradale e del traffico aereo;
+
+b.
+
+della tassa per l’utilizzazione delle strade nazionali nel settore del traffico
+stradale.
 
 RU 1985 834
 1
-Nuovo tit. giusta il n. 5 dell’all. 2 alla LF del 21 giu. 1996 sull’imposizione degli oli
-minerali, in vigore dal 1° gen. 1997 (RS 641.61).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3467; FF 2010 5733).
 2
 Abbreviazione introdotta dal n. I della LF del 9 mar. 1999, in vigore dal 1° gen. 2000
 (RU 1999 2202; FF 1998 4241).
 3
-Questa disposizione corrisponde all’art. 37 della Costituzione federale del
-29 mag. 1874 (RU 1958 806).
+Questa disp. corrisponde all’art. 37 della Cost. del 29 mag. 1874 (RU 1958 806).
 4
-Questa disposizione corrisponde all’art. 36bis della Costituzione federale del
-29 mag. 1874 (RU 1958 806, 1983 444).
+Questa disp. corrisponde all’art. 36bis della Cost. del 29 mag. 1874 (RU 1958 806,
+1983 444).
 5
-Questa disposizione corrisponde all’art. 36ter della Costituzione federale del
-29 maggio 1874 (RU 1983 444, 1996 1491).
+Questa disp. corrisponde all’art. 36ter della Cost. del 29 mag. 1874 (RU 1983 444,
+1996 1491).
 6
 RS 101
 7
 Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 8
 FF 1984 I 800
 9
-Abrogati dal n. 5 dell’all. 2 alla LF del 21 giu. 1996 sull’imposizione degli oli minerali
-(RS 641.61).
-10
-Nuova denominazione giusta il n. 5 dell’all. 2 alla LF del 21 giu. 1996 sull’imposizione
-degli oli minerali, in vigore dal 1° gen. 1997 (RS 641.61). Di detta modificazione è stato
-tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3467; FF 2010 5733).
 
 1
 
 725.116.2
+Art. 2
 
 Lavori pubblici
 
-to al traffico stradale e il prodotto netto della tassa per l’utilizzazione delle strade
-nazionali per:11
-a.12 il finanziamento delle strade nazionali;
-b.13 i contributi alle spese delle strade principali;
-bbis.14 provvedimenti intesi a migliorare l’infrastruttura dei trasporti nelle città e
+Rapporto
+
+Il Consiglio federale presenta all’Assemblea federale, insieme al preventivo e al
+consuntivo, un rapporto relativo all’utilizzazione del prodotto dell’imposta sugli oli
+minerali assegnato al traffico stradale e al traffico aereo.
+
+Titolo 2: Traffico stradale10
+Capitolo 1: Disposizioni generali11
+Art. 3
+
+Principio
+
+Previa deduzione delle sue spese per la collaborazione all’esecuzione della presente
+legge, la Confederazione impiega il prodotto dell’imposta sugli oli minerali assegnato al traffico stradale e il prodotto netto della tassa per l’utilizzazione delle strade
+nazionali per:12
+a.13 il finanziamento delle strade nazionali;
+b.14 i contributi alle spese delle strade principali;
+bbis.15 provvedimenti intesi a migliorare l’infrastruttura dei trasporti nelle città e
 negli agglomerati;
-c.15 gli altri contributi direttamente vincolati ad opere:
-1.16 contributi per provvedimenti intesi a separare il traffico pubblico da
+c.16 gli altri contributi direttamente vincolati ad opere:
+1.17 contributi per provvedimenti intesi a separare il traffico pubblico da
 quello privato e contributi a binari di raccordo privati,
 2. contributi per il promovimento del traffico combinato e del trasporto di
 veicoli stradali accompagnati;
-3. ...17
-4. contributi per provvedimenti protettivi dell’ambiente, resi necessari dal
-traffico stradale;
-5. contributi per provvedimenti protettivi del paesaggio, resi necessari dal
-traffico stradale;
-6. contributi per opere di protezione contro le forze della natura lungo le
-strade;
-d.18 contributi non direttamente vincolati ad opere:
-1. per le spese dei Cantoni per le strade aperte agli autoveicoli;
-2. ai Cantoni privi di strade nazionali già aperte al traffico;
-
+3. ...18
+10
 11
-
 12
 
 13
@@ -107,11 +109,54 @@ d.18 contributi non direttamente vincolati ad opere:
 15
 
 16
+
 17
 18
 
 2
 
+Introdotto dal n. I della LF del 18 mar. 2011, in vigore dal 1° ago. 2011 (RU 2011 3467;
+FF 2010 5733).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3467; FF 2010 5733).
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Introdotta dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
+1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003,
+in vigore dal 1° gen. 2007 (RU 2004 1633 4625 n. II; FF 2003 4857).
+Abrogato dal n. I 7 della LF del 24 mar. 1995 concernente le misure di risanamento 1994
+(RU 1995 3517 5365, 1998 2308 art. 1; FF 1995 I 65).
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+
+4.
+5.
+6.
+
+725.116.2
+
+contributi per provvedimenti protettivi dell’ambiente, resi necessari dal
+traffico stradale;
+contributi per provvedimenti protettivi del paesaggio, resi necessari dal
+traffico stradale;
+contributi per opere di protezione contro le forze della natura lungo le
+strade;
+
+d.19 contributi non direttamente vincolati ad opere:
+1. per le spese dei Cantoni per le strade aperte agli autoveicoli;
+2. ai Cantoni privi di strade nazionali già aperte al traffico;
 e.
 
 per una riserva, nella misura in cui sia necessaria onde assicurare uno sviluppo equilibrato delle entrate e delle uscite;
@@ -119,40 +164,14 @@ per una riserva, nella misura in cui sia necessaria onde assicurare uno sviluppo
 f.
 
 per la ricerca nel settore stradale.
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Introdotta dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Nuovo testo giusta il n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003,
-in vigore dal 1° gen. 2007 (RU 2004 1633 1647 4625 n. II; FF 2003 4857).
-Abrogato dal n. I 7 della LF del 24 mar. 1995 concernente le misure di risanamento 1994
-(RU 1995 3517 5365, 1998 2308 art. 1; FF 1995 I 65).
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
 
 Art. 4
 
-725.116.2
-
 Ripartizione tra i singoli settori di compiti
 
-1 L’Assemblea federale, nell’ambito del bilancio di previsione, ripartisce tra i singoli
+1 Nell’ambito del preventivo, l’Assemblea federale ripartisce tra i singoli settori di
 
-settori di compiti il prodotto dell’imposta sugli oli minerali assegnati al traffico stradale.
+compiti il prodotto dell’imposta sugli oli minerali assegnato al traffico stradale.20
 2 La quota di partecipazione alle spese delle strade nazionali è calcolata:
 
 a.
@@ -164,56 +183,50 @@ b.
 
 secondo i bisogni di manutenzione e d’esercizio delle strade nazionali.
 
-3 e 4 ...19
+3 e 4 ...21
 5 La quota per i contributi non direttamente vincolati alle opere è stabilita ogni volta
 
 per quattro anni; ammonta almeno al 10 per cento del prodotto dell’imposta sugli oli
-minerali assegnati al traffico stradale.20
-Art. 5
-
-Rapporti
-
-Il Consiglio federale presenta all’Assemblea federale, con il bilancio di previsione ed
-i conti, un rapporto concernente l’impiego del prodotto dell’imposta sugli oli minerali assegnati al traffico stradale.
-Art. 6
-
-Erogabilità dei contributi
-
-1 Il pagamento dei contributi è subordinato ai mezzi disponibili.
-2 I contributi inferiori a 30 000 franchi non sono versati; sono eccettuati le quote ver-
-
-sate a titolo di partecipazione alle spese di completamento della rete delle strade
-nazionali21 e i contributi per provvedimenti di protezione dell’ambiente, della natura
-e del paesaggio.22
+minerali assegnato al traffico stradale.22
+Art. 523
 
 19
 
 20
-
 21
 
 22
+23
 
-Abrogati dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
-1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Nuovo testo giusta il n. I 3 della LF del 22 giu. 2007 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5953 5955; FF 2007 607).
-Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
-ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) e all’art. 197 n. 3 della Costituzione federale, RS 101.
 Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3467; FF 2010 5733).
+Abrogati dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
+1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3467; FF 2010 5733).
+Abrogato dal n. I della LF del 18 mar. 2011, con effetto dal 1° ago. 2011 (RU 2011 3467;
+FF 2010 5733).
 
 3
 
 725.116.2
+Art. 624
 
 Lavori pubblici
 
-Capitolo 3:23 Finanziamento delle strade nazionali
+Concessione dei contributi
+
+1 I contributi sono concessi nei limiti dei mezzi disponibili.
+2 Non sono concessi contributi inferiori a 30 000 franchi; sono eccettuati le quote
+versate dalla Confederazione a titolo di partecipazione alle spese di completamento
+della rete delle strade nazionali e i contributi per provvedimenti di protezione
+dell’ambiente, della natura e del paesaggio.
+
+Capitolo 2:25 Finanziamento delle strade nazionali
 Art. 7
 
 Principio
@@ -228,11 +241,11 @@ delle strade nazionali;
 b.
 
 la partecipazione alle spese per il completamento della rete delle strade
-nazionali24 secondo l’articolo 11.
+nazionali26 secondo l’articolo 11.
 
 2 Il finanziamento degli impianti accessori ai sensi dell’articolo 7 della legge federale
 
-dell’8 marzo 196025 sulle strade nazionali compete ai Cantoni.
+dell’8 marzo 196027 sulle strade nazionali compete ai Cantoni.
 Art. 8
 
 Costruzione e sistemazione
@@ -241,6 +254,15 @@ Costruzione e sistemazione
 
 mazione si intendono tutte le misure edilizie relative a un impianto stradale in esercizio.
 2 Costruzione e sistemazione comprendono:
+
+24
+25
+
+26
+
+27
+
+4
 
 a.
 
@@ -262,6 +284,19 @@ d.
 i provvedimenti protettivi dell’ambiente e del paesaggio, come anche le
 opere di protezione contro le forze della natura;
 
+Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3467; FF 2010 5733).
+Originario Cap. 3. Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e
+Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
+ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
+2001 3090) e all’art. 197 n. 3 Cost. (RS 101).
+RS 725.11
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+
+725.116.2
+
 e.
 
 le installazioni per la sicurezza e per il decongestionamento delle strade,
@@ -275,29 +310,7 @@ traffico e la centrale dei dati sul traffico.
 
 3 I Cantoni assumono le spese di costruzione e di sistemazione di impianti ai sensi
 
-dell’articolo 6 della legge federale dell’8 marzo 196026 sulle strade nazionali che
-23
-
-24
-
-25
-26
-
-4
-
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
-ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) e all’art. 197 n. 3 della Costituzione federale, RS 101.
-RS 725.11
-RS 725.11
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-
-725.116.2
-
+dell’articolo 6 della legge federale dell’8 marzo 196028 sulle strade nazionali che
 servono prevalentemente interessi cantonali, regionali o locali e che sono costruiti su
 loro domanda. Le spese della futura manutenzione corrente sono computati. A titolo
 eccezionale la Confederazione può partecipare alle spese computabili, fino a concorrenza del 30 per cento. Il Consiglio federale decide nel singolo caso.
@@ -321,7 +334,7 @@ i lavori di complemento, come anche i lavori d’adeguamento di impianti stradal
 
 3 I Cantoni assumono le spese di manutenzione di impianti ai sensi dell’articolo 6
 
-della legge federale dell’8 marzo 196027 sulle strade nazionali che servono prevalentemente interessi cantonali, regionali o locali e che sono costruiti su loro domanda.
+della legge federale dell’8 marzo 196029 sulle strade nazionali che servono prevalentemente interessi cantonali, regionali o locali e che sono costruiti su loro domanda.
 La Confederazione può accordare un aiuto finanziario pari alla sua partecipazione
 alle spese di costruzione. Il Consiglio federale definisce i dettagli.
 4 Sono considerate spese quelle per la progettazione, per i lavori veri e propri, per la
@@ -340,26 +353,11 @@ l’agibilità e la sicurezza delle strade, come i servizi d’assistenza invern
 delle carreggiate e delle corsie di sosta, la manutenzione delle strisce mediane e delle
 scarpate, tutti i lavori necessari per una prontezza permanente d’esercizio degli
 impianti del traffico, come anche le piccole riparazioni.
-3 Gli interventi di manutenzione edile esenti da progettazione comprendono tutte le
 
-misure e tutti i lavori che, necessari per preservare la strada e le sue installazioni
-tecniche, possono essere attuati senza un grande onere di pianificazione e con spese
-limitate.
-4 La gestione del traffico comprende tutte le misure e tutti i lavori necessari per un
+28
+29
 
-traffico sicuro e fluido sulle strade nazionali, segnatamente:
-
-27
-
-a.
-
-regolazione, ripartizione e controllo del traffico;
-
-b.
-
-informazioni sul traffico, come la raccolta e il trattamento di dati, nonché
-l’allestimento e la diffusione di informazioni sul traffico che permettano agli
-
+RS 725.11
 RS 725.11
 
 5
@@ -368,8 +366,25 @@ RS 725.11
 
 Lavori pubblici
 
+3 Gli interventi di manutenzione edile esenti da progettazione comprendono tutte le
+
+misure e tutti i lavori che, necessari per preservare la strada e le sue installazioni
+tecniche, possono essere attuati senza un grande onere di pianificazione e con spese
+limitate.
+4 La gestione del traffico comprende tutte le misure e tutti i lavori necessari per un
+
+traffico sicuro e fluido sulle strade nazionali, segnatamente:
+a.
+
+regolazione, ripartizione e controllo del traffico;
+
+b.
+
+informazioni sul traffico, come la raccolta e il trattamento di dati, nonché
+l’allestimento e la diffusione di informazioni sul traffico che permettano agli
 utenti della strada di prendere decisioni ottimali prima e durante un viaggio
 sulle strade nazionali.
+
 5 La protezione contro i danni comprende tutte le misure e tutti i lavori necessari per
 
 la sicurezza del traffico sulle strade nazionali, nonché per la protezione delle persone
@@ -382,7 +397,7 @@ Art. 11
 
 Completamento della rete delle strade nazionali
 
-1 Per il completamento della rete delle strade nazionali28, la Confederazione assume
+1 Per il completamento della rete delle strade nazionali30, la Confederazione assume
 
 le seguenti quote delle spese di costruzione conformemente all’articolo 8 capoverso 2:
 a.
@@ -408,6 +423,19 @@ finanziaria.
 
 nazionale riveste un interesse predominante per tutto il Paese, il Consiglio federale
 può eccezionalmente aumentare la partecipazione oltre l’aliquota massima. Tale
+
+30
+
+6
+
+Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
+ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
+2001 3090) e all’art. 197 n. 3 Cost. (RS 101).
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+
+725.116.2
+
 aliquota può tuttavia essere superata del sette per cento al massimo delle spese computabili.
 5 Agli
 
@@ -420,26 +448,14 @@ preliminari e dei lavori di costruzione. Può anticipare, a un interesse adeguat
 somme dovute dal Cantone oppure, in casi di rigore, accordare mutui. Il Consiglio
 federale disciplina le modalità di pagamento.
 
-28
-
-6
-
-Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
-ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) e all’art. 197 n. 3 della Costituzione federale, RS 101.
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-
-725.116.2
-
-Capitolo 4: Contributi alle spese delle strade principali29
+Capitolo 3: Contributi alle spese delle strade principali31
 Art. 12
 
 Rete delle strade principali
 
 1 Dopo avere sentito i Cantoni, il Consiglio federale designa la rete delle strade prin-
 
-cipali per la quale la Confederazione accorda contributi.30
+cipali per la quale la Confederazione accorda contributi.32
 2 La rete delle strade principali comprende le vie di comunicazione d’importanza
 
 nazionale o internazionale, che non appartengono alla rete delle strade nazionali.
@@ -461,6 +477,11 @@ il mantenimento o il rafforzamento della struttura economica di regioni periferi
 4 Fuori della regione delle Alpi e del Giura possono essere dichiarate strade princi-
 
 pali:
+
+31
+
+32
+
 a.
 
 importanti strade di transito, collegate con corrispondenti strade estere;
@@ -474,7 +495,18 @@ c.
 strade d’accesso alla regione delle Alpi e al Giura, che collegano le strade
 nazionali a queste regioni.
 
-Art. 1331
+Originario Cap. 4. Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e
+Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+
+7
+
+725.116.2
+Art. 1333
+
+Lavori pubblici
 
 Contributi globali
 
@@ -499,47 +531,48 @@ l’altitudine e il carattere di strada di montagna.
 
 percentuali dei Cantoni nel credito annuale. Consulta i Cantoni prima di emanare le
 disposizioni d’esecuzione.
-
-29
-
-30
-
-31
-
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-
-7
-
-725.116.2
-
-Lavori pubblici
-
-Art. 14 e 1532
+Art. 14 e 1534
 Art. 16
 
 Diritto d’espropriazione
 
 I Cantoni possono prescrivere nelle loro disposizioni esecutive che le espropriazioni
-devono essere eseguite secondo la legge federale del 20 giugno 193033 sull’espropriazione. In questo caso, è loro conferito il diritto d’espropriazione secondo
+devono essere eseguite secondo la legge federale del 20 giugno 193035 sull’espropriazione. In questo caso, è loro conferito il diritto d’espropriazione secondo
 l’articolo 3 capoverso 2 della legge suddetta.
-Art. 1734
+Art. 1736
 
 Costruzione, manutenzione ed esercizio
 
 I Cantoni costruiscono e provvedono alla manutenzione e all’esercizio delle strade
 principali. Per adempiere questi compiti, utilizzano i contributi globali.
 
-Capitolo 4a:35
-Contributi alle infrastrutture dei trasporti nelle città e
-negli agglomerati
+33
+
+34
+
+35
+36
+
+8
+
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Abrogati dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
+1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+RS 711
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+
+725.116.2
+
+Capitolo 4:37
+Contributi alle infrastrutture dei trasporti nelle città
+e negli agglomerati
 Art. 17a
 
 Scopo
@@ -565,31 +598,6 @@ si costituiscono secondo il diritto cantonale.
 2 Il Consiglio federale, consultati i Cantoni, designa le città e gli agglomerati che
 
 hanno diritto ai contributi. Si attiene alla classificazione dell’Ufficio federale di statistica.
-
-32
-
-33
-34
-
-35
-
-8
-
-Abrogati dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
-1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-RS 711
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Introdotto dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-
-725.116.2
-
 3 I contributi per le infrastrutture ferroviarie destinate al traffico d’agglomerato sono
 
 versati alle imprese di trasporto mediante gli strumenti di finanziamento previsti
@@ -600,6 +608,9 @@ Condizioni
 
 I contributi possono essere versati se in un programma d’agglomerato gli enti
 responsabili provano che:
+
+37
+
 a.
 
 i progetti previsti si iscrivono in una pianificazione globale dei trasporti e
@@ -619,7 +630,16 @@ d.
 
 gli investimenti per i progetti previsti hanno un effetto complessivo positivo.
 
+Originario Cap. 4a. Introdotto dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione
+della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e
+Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+
+9
+
+725.116.2
 Art. 17d
+
+Lavori pubblici
 
 Entità dei contributi
 
@@ -649,15 +669,9 @@ maggior sicurezza del traffico.
 
 ri problemi di traffico e ambientali.
 
-9
-
-725.116.2
-
-Lavori pubblici
-
-Capitolo 5: Altri contributi direttamente vincolati alle opere36
-Sezione 1: Contributi per binari di raccordo privati37
-Art. 1838
+Capitolo 5: Altri contributi direttamente vincolati alle opere38
+Sezione 1: Contributi per binari di raccordo privati39
+Art. 1840
 
 Principio
 
@@ -667,7 +681,34 @@ cordo privati.
 2 I contributi non possono superare il 60 per cento delle spese computabili.
 3 La Confederazione versa i suoi contributi per i costi complessivi.
 
-Art. 19 e 2039
+Art. 19 e 2041
+
+38
+
+39
+
+40
+
+41
+
+10
+
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Abrogati dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
+1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+
+725.116.2
 
 Sezione 2:
 Contributi per il promovimento del traffico combinato e del trasporto
@@ -691,34 +732,7 @@ tire riduzioni tariffali rispondenti alle esigenze della politica dei trasporti 
 
 secondo la necessità tecnica e il grado d’urgenza.
 
-36
-
-37
-
-38
-
-39
-
-10
-
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Abrogati dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
-1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-
-725.116.2
-
-Sezione 3: ...40
+Sezione 3: ...42
 Art. 23 e 24
 
 Sezione 4:
@@ -734,7 +748,18 @@ presi lungo le strade o, in via subordinata, negli edifici. Partecipa inoltre al
 dei provvedimenti generali di protezione dell’ambiente, resi necessari dal traffico
 stradale motorizzato, in particolare dei provvedimenti intesi a rimuovere i danni alle
 foreste e a ripristinare le foreste.
+
+42
+
+Abrogata dal n. I 7 della LF del 24 mar. 1995 concernente le misure di risanamento 1994
+(RU 1995 3517 5365, 1998 2308 art. 1; FF 1995 I 65).
+
+11
+
+725.116.2
 Art. 26
+
+Lavori pubblici
 
 Entità dei contributi
 
@@ -748,38 +773,18 @@ il grado d’urgenza.
 
 danni alle foreste e a ripristinare le foreste nella misura in cui siano stati causati dal
 traffico motorizzato.
-Art. 2741
+Art. 2743
 
 Rapporto con altre quote ed altri contributi
 
 Nel caso di costruzione e di sistemazione delle strade nazionali e di completamento
-della rete delle strade nazionali42, i necessari provvedimenti di protezione ecologica
+della rete delle strade nazionali44, i necessari provvedimenti di protezione ecologica
 secondo l’articolo 25 costituiscono parte integrante del progetto. Per le strade principali, le spese dei provvedimenti sono indennizzate mediante i contributi globali.
-
-40
-41
-
-42
-
-Abrogata dal n. I 7 della LF del 24 mar. 1995 concernente le misure di risanamento 1994
-(RU 1995 3517 5365, 1998 2308 art. 1; FF 1995 I 65).
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
-ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) e all’art. 197 n. 3 della Costituzione federale, RS 101.
-
-11
-
-725.116.2
-
-Lavori pubblici
 
 Sezione 5:
 Contributi per i provvedimenti protettivi del paesaggio, resi necessari
 dal traffico stradale
-Art. 2843
+Art. 2845
 
 Principio
 
@@ -796,12 +801,34 @@ protezione della natura e del paesaggio e di quella sul promovimento della conse
 2 Il Consiglio federale, uditi i Cantoni, assegna i fondi per i contributi secondo la
 
 necessità tecnica e il grado d’urgenza.
-Art. 3044
+
+43
+
+44
+
+45
+
+12
+
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
+ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
+2001 3090) e all’art. 197 n. 3 Cost. (RS 101).
+Nuovo testo giusta il n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003,
+in vigore dal 1° gen. 2005 (RU 2004 1633 4625 n. II; FF 2003 4857).
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+
+Art. 3046
+
+725.116.2
 
 Rapporto con altre quote ed altri contributi
 
 Nel caso di costruzione e di sistemazione delle strade nazionali e di completamento
-della rete delle strade nazionali45, i necessari provvedimenti di protezione del paesaggio secondo l’articolo 28 costituiscono parte integrante del progetto. Per le strade
+della rete delle strade nazionali47, i necessari provvedimenti di protezione del paesaggio secondo l’articolo 28 costituiscono parte integrante del progetto. Per le strade
 principali, le spese dei provvedimenti sono indennizzate mediante i contributi globali.
 
 Sezione 6:
@@ -817,33 +844,12 @@ contro le valanghe, gli smottamenti e le cadute di pietre, le gallerie, la canal
 di torrenti e la correzione di corsi d’acqua, necessarie per proteggere dalle forze della
 natura le strade aperte al traffico motorizzato nonché impianti ferroviari che, durante
 una parte dell’anno, assorbono il traffico motorizzato in vece della strada.
-
-43
-44
-
-45
-
-12
-
-Nuovo testo giusta il n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003,
-in vigore dal 1° gen. 2005 (RU 2004 1633 1647 4625 n. II; FF 2003 4857).
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
-ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) e all’art. 197 n. 3 della Costituzione federale, RS 101.
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-
-725.116.2
-
 2 La Confederazione accorda contributi per trafori o gallerie soltanto se servono a
 
-proteggere strade nazionali o strade principali.46
+proteggere strade nazionali o strade principali.48
 3 Non sono accordati contributi ai provvedimenti intesi a proteggere le altre strade
 
-(gallerie, trafori, spostamento del tracciato, drenaggio ecc.).47
+(gallerie, trafori, spostamento del tracciato, drenaggio ecc.).49
 Art. 32
 
 Entità dei contributi
@@ -854,12 +860,36 @@ nente l’alta vigilanza della Confederazione sulla polizia delle foreste e di q
 2 Il Consiglio federale, uditi i Cantoni, assegna i fondi per i contributi secondo la
 
 necessità tecnica e il grado d’urgenza.
-Art. 3348
+
+46
+
+47
+
+48
+49
+
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
+ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
+2001 3090) e all’art. 197 n. 3 Cost. (RS 101).
+Introdotto dal n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore
+dal 1° gen. 2005 (RU 2004 1633 4625 n. II; FF 2003 4857).
+Introdotto dal n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore
+dal 1° gen. 2005 (RU 2004 1633 4625 n. II; FF 2003 4857).
+
+13
+
+725.116.2
+Art. 3350
+
+Lavori pubblici
 
 Rapporto con altre quote ed altri contributi
 
 Nel caso di costruzione e di sistemazione delle strade nazionali e di completamento
-della rete delle strade nazionali49, le necessarie opere di protezione contro le forze
+della rete delle strade nazionali51, le necessarie opere di protezione contro le forze
 della natura secondo l’articolo 31 costituiscono parte integrante del progetto. Per le
 strade principali, le spese per le opere di protezione sono indennizzate mediante i
 contributi globali.
@@ -868,124 +898,85 @@ Capitolo 6:
 Contributi non direttamente vincolati alle opere
 Art. 34
 
-Contributi generali50
+Contributi generali52
 
 1 I contributi generali alle spese delle strade aperte agli autoveicoli sono commi-
 
-surati a:51
-
-46
-47
-48
-
-49
-
-50
-
-51
-
-Introdotto dal n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore
-dal 1° gen. 2005 (RU 2004 1633 1647 4625 n. II; FF 2003 4857).
-Introdotto dal n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore
-dal 1° gen. 2005 (RU 2004 1633 1647 4625 n. II; FF 2003 4857).
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
-ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) e all’art. 197 n. 3 della Costituzione federale, RS 101.
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni
-Correttivi in materia di sanzioni e di casellario giudiziale), in vigore dal 1° gen. 2008
-(RU 2007 5779 5817; FF 2005 5349).
-
-13
-
-725.116.2
-
-Lavori pubblici
-
-a.52 la lunghezza delle strade aperte agli autoveicoli, escluse le strade nazionali;
+surati a:53
+a.54 la lunghezza delle strade aperte agli autoveicoli, escluse le strade nazionali;
 b.
 
 gli oneri stradali dei Cantoni;
 
-c. e d. ...53
+c. e d. ...55
 2 Nei casi di rigore, ai Cantoni finanziariamente o demograficamente deboli, partico-
 
 larmente gravati dalla costruzione, dal rinnovo, dalla grande manutenzione, dalla
 manutenzione corrente nonché dalla sorveglianza e dal disciplinamento del traffico
-da parte degli organi di polizia, possono essere accordati sussidi aggiuntivi.54
+da parte degli organi di polizia, possono essere accordati sussidi aggiuntivi.56
 3 Il Consiglio federale consulta i Cantoni prima di emanare le disposizioni d’ese-
 
-cuzione.55
-4 I Cantoni utilizzano i contributi per adempiere i loro compiti nel settore stradale.56
+cuzione.57
+50
 
-Art. 35
-
-Contributi ai Cantoni privi di strade nazionali57
-
-1 ...58
-
-I contributi sono commisurati all’importanza delle strade alpine di carattere internazionale, all’onere del Cantone per queste strade e alla sua capacità finanziaria.
-2 Ai Cantoni privi di strade nazionali sono pagati annualmente contributi compen-
-
-sativi. Tali contributi sono commisurati alla lunghezza delle strade aperte agli autoveicoli e all’onere stradale di questi Cantoni.59
-3 Il Consiglio federale disciplina i particolari dopo aver udito questi Cantoni.
-4 I Cantoni utilizzano i contributi per adempiere i loro compiti nel settore stradale.60
+51
 
 52
 
 53
 
 54
+
 55
 
 56
-
 57
-
-58
-
-59
-
-60
 
 14
 
 Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
+ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
+2001 3090) e all’art. 197 n. 3 Cost. (RS 101).
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni
+Correttivi in materia di sanzioni e di casellario giudiziale), in vigore dal 1° gen. 2008
+(RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Abrogate dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
-1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. I 6 della LF del 18 mar. 1994 sulle misure di risanamento 1993,
-in vigore dal 1° gen. 1995 (RU 1994 1634).
+in vigore dal 1° gen. 1995 (RU 1994 1634; FF 1993 IV 225).
 Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Introdotto dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Abrogato dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
-1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Introdotto dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
 Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
 
 725.116.2
+
+4 I Cantoni utilizzano i contributi per adempiere i loro compiti nel settore stradale.58
+
+Art. 35
+
+Contributi ai Cantoni privi di strade nazionali59
+
+1 ...60
+
+I contributi sono commisurati all’importanza delle strade alpine di carattere internazionale, all’onere del Cantone per queste strade e alla sua capacità finanziaria.
+2 Ai Cantoni privi di strade nazionali sono pagati annualmente contributi compen-
+
+sativi. Tali contributi sono commisurati alla lunghezza delle strade aperte agli autoveicoli e all’onere stradale di questi Cantoni.61
+3 Il Consiglio federale disciplina i particolari dopo aver udito questi Cantoni.
+4 I Cantoni utilizzano i contributi per adempiere i loro compiti nel settore stradale.62
 
 Capitolo 7: Conto stradale e ricerca nel settore stradale
 Art. 36
@@ -1006,7 +997,209 @@ La Confederazione promuove i lavori di ricerca e gli studi inerenti alla costruz
 alla manutenzione stradali, agli effetti della circolazione stradale e ad altri compiti
 connessi con il traffico stradale.
 
-Capitolo 8: Disposizioni finali
+58
+
+59
+
+60
+
+61
+
+62
+
+Introdotto dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
+1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Abrogato dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
+1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Introdotto dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
+1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+
+15
+
+725.116.2
+
+Lavori pubblici
+
+Titolo 3:63 Traffico aereo
+Capitolo 1: Disposizioni generali
+Art. 37a
+
+Ripartizione dei mezzi
+
+1 Previa deduzione delle sue spese per la collaborazione all’esecuzione della presente
+
+legge, la Confederazione impiega il prodotto dell’imposta sugli oli minerali assegnato al traffico aereo conformemente all’articolo 86 capoverso 3bis della Costituzione
+federale, applicando la seguente chiave di ripartizione:
+a.
+
+un quarto per contributi a provvedimenti di protezione dell’ambiente resi
+necessari dal traffico aereo;
+
+b.
+
+un quarto per contributi a provvedimenti di sicurezza volti a prevenire atti
+illeciti compiuti contro il traffico aereo, segnatamente attacchi terroristici e
+dirottamenti aerei, purché l’adozione di tali provvedimenti non spetti alle autorità
+pubbliche;
+
+c.
+
+la metà per contributi a provvedimenti volti a promuovere un elevato livello
+di sicurezza tecnica nel traffico aereo.
+
+2 Il Consiglio federale definisce:
+
+a.
+
+il periodo durante il quale la media dei contributi destinati ai diversi settori di
+compiti deve corrispondere alla chiave di ripartizione;
+
+b.
+
+le condizioni alle quali si può derogare temporaneamente alla chiave di
+ripartizione.
+
+3 L’Ufficio federale dell’aviazione civile (UFAC) ripartisce i contributi all’interno
+dei settori di compiti. Definisce previamente le priorità e consulta le cerchie interessate.
+
+Art. 37b
+
+Concessione dei contributi
+
+1 Non sussiste alcun diritto alla concessione di contributi.
+2 I contributi sono concessi nei limiti dei mezzi disponibili.
+3 Il Consiglio federale definisce i criteri per la concessione dei contributi e disciplina
+
+la procedura.
+Art. 37c
+
+Importo dei contributi
+
+1 Il Consiglio federale definisce per ogni categoria di provvedimenti di cui agli
+
+articoli 37d, 37e e 37f lettere b–d la quota massima assunta dalla Confederazione dei
+costi di un provvedimento che beneficia di un sostegno. Detta quota corrisponde al
+massimo all’80 per cento.
+
+63
+
+16
+
+Introdotto dal n. I della LF del 18 mar. 2011, in vigore dal 1° ago. 2011 (RU 2011 3467;
+FF 2010 5733).
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+
+725.116.2
+
+2 Il Consiglio federale fissa i criteri di calcolo dei contributi, segnatamente definisce i
+costi computabili e i criteri in base ai quali l’UFAC determina l’importo nel singolo
+caso.
+
+Capitolo 2: Contributi
+Art. 37d
+
+Protezione dell’ambiente
+
+Al fine di limitare gli effetti del traffico aereo sull’ambiente, la Confederazione può
+concedere contributi per i provvedimenti seguenti, sempre che il loro finanziamento
+non sia garantito da altre fonti:
+a.
+
+provvedimenti volti a proteggere la popolazione dagli effetti del rumore causato dal traffico aereo;
+
+b.
+
+provvedimenti volti a proteggere la popolazione dagli effetti delle emissioni
+di sostanze nocive dell’infrastruttura del traffico aereo e degli aeromobili;
+
+c.
+
+provvedimenti di adattamento degli aeromobili al fine di proteggere la popolazione dalle immissioni foniche e di sostanze nocive;
+
+d.
+
+lavori di ricerca relativi agli effetti del traffico aereo sull’ambiente;
+
+e.
+
+osservazione e rilevazione degli effetti del traffico aereo sull’ambiente;
+
+f.
+
+sviluppo di procedure di volo rispettose dell’ambiente, nonché formazione e
+perfezionamento ai fini della loro applicazione;
+
+g.
+
+provvedimenti di compensazione ecologica negli aerodromi.
+
+Art. 37e
+
+Prevenzione di atti illeciti
+
+Al fine di prevenire atti illeciti compiuti contro il traffico aereo, la Confederazione
+può concedere contributi per i provvedimenti seguenti:
+a.
+
+controllo e sorveglianza dei passeggeri, dei bagagli a mano, dei bagagli registrati e degli aeromobili;
+
+b.
+
+provvedimenti volti a proteggere le infrastrutture e gli aeromobili da influssi
+fisici o elettronici;
+
+c.
+
+formazione del personale di sicurezza negli aerodromi;
+
+d.
+
+ricerca, sviluppo e garanzia della qualità.
+
+Art. 37f
+
+Sicurezza tecnica
+
+Al fine di promuovere un elevato livello di sicurezza tecnica nel traffico aereo, la
+Confederazione può concedere contributi per:
+a.
+
+il finanziamento dei servizi per la sicurezza di avvicinamento e di decollo
+negli aerodromi svizzeri provvisti di servizi della sicurezza aerea;
+
+b.
+
+programmi di prevenzione degli incidenti nel traffico aereo nonché progetti
+di ricerca e di sviluppo;
+17
+
+725.116.2
+
+Lavori pubblici
+
+c.
+
+provvedimenti di costruzione;
+
+d.
+
+lo sviluppo di sistemi tecnici;
+
+e.
+
+la formazione e il perfezionamento.
+
+Titolo 4: Disposizioni finali64
 Art. 38
 
 Esecuzione
@@ -1019,55 +1212,44 @@ Art. 39
 Diritto previgente: abrogazione
 
 Sono abrogati:
-
-61
-62
-63
-
 1.
 
-Il decreto federale del 23 dicembre 195961 concernente l’uso della quota del
+Il decreto federale del 23 dicembre 195965 concernente l’uso della quota del
 prodotto dei dazi d’entrata sui carburanti per motori destinata alle costruzioni
 stradali;
 
 2.
 
-il decreto federale del 17 marzo 197262 concernente il finanziamento delle
+il decreto federale del 17 marzo 197266 concernente il finanziamento delle
 strade nazionali;
 
 3.
 
-il decreto federale del 21 febbraio 196463 concernente il sussidiamento della
+il decreto federale del 21 febbraio 196467 concernente il sussidiamento della
 soppressione dei passaggi a livello o dell’adozione di misure di sicurezza.
 
-[RU 1960 382, 1962 7 art. 4, 1972 528 1977 2249, 1984 1122 art. 66 n. 2]
-[RU 1972 584, 1975 1709 1977 2249]
-[RU 1964 1312 1977 2249]
-
-15
-
-725.116.2
 Art. 40
-
-Lavori pubblici
 
 Modificazioni
 
-La legge federale dell’8 marzo 196064 sulle strade nazionali è modificata come
-segue:
-Art. 57
-...
-Art. 58 cpv. 2
-Abrogato
-Art. 59
-Abrogato
+...68
 Art. 41
 
 Disposizioni transitorie
 
 1 Per i seguenti contributi ai Cantoni, la presente legge si applica retroattivamente al
 
-momento dell’entrata in vigore degli articoli 36bis capoverso 4 e 36ter della Costituzione federale65:
+momento dell’entrata in vigore degli articoli 36bis capoverso 4 e 36ter della Costituzione federale69:
+
+64
+65
+66
+67
+68
+69
+
+18
+
 a.
 
 contributi per l’esercizio e la manutenzione delle strade nazionali (art. 36bis
@@ -1078,7 +1260,19 @@ b.
 contributi generali per le spese delle strade aperte agli autoveicoli e per la
 perequazione finanziaria nel settore stradale (art. 36ter cpv. 1 lett. e Cost.);
 
+Originario Cap. 8.
+[RU 1960 382, 1962 7 art. 4, 1972 528 1977 2249, 1984 1122 art. 66 n. 2]
+[RU 1972 584, 1975 1709 1977 2249]
+[RU 1964 1312 1977 2249]
+Le mod. possono essere consultate alla RU 1985 834
+[CS 13; RU 1983 445, 1994 268, 1996 1491]. A queste disp. corrispondono ora gli art. 83,
+86, 131 cpv. 1 lett. e nonché cpv. 2 della Cost. del 18 apr. 1999 (RS 101).
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+
 c.
+
+725.116.2
 
 contributi ai Cantoni con strade alpine che servono al traffico internazionale
 e ai Cantoni privi di strade nazionali (art. 36ter cpv. 1 lett. f Cost.).
@@ -1088,30 +1282,13 @@ e ai Cantoni privi di strade nazionali (art. 36ter cpv. 1 lett. f Cost.).
 in vigore degli articoli 36bis e 36ter della Costituzione federale, sono stati anticipati ai
 Cantoni per salvaguardare i loro diritti acquisiti; le anticipazioni sono imputate sulla
 riserva.
-Art. 41a66
+Art. 41a70
 
 Disposizione transitoria concernente la modifica del 19 marzo 1999
 
 Il nuovo diritto si applica a tutti gli impegni di sussidio da contrarre dopo la sua
 entrata in vigore (garanzia di base, parziale e di continuazione).
-
-64
-65
-66
-
-16
-
-RS 725.11. Le modificazioni qui appresso sono inserite nella L menzionata.
-[CS 13; RU 1983 445, 1994 268, 1996 1491]. A queste disposizioni corrispondono ora gli
-art. 83, 86, 131 cpv. 1 lettera e e cpv. 2 della Cost. federale del 18 apr. 1999 (RS 101).
-Introdotto dal n. I 7 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998,
-in vigore dal 1° set. 1999 (RU 1999 2374 2385; FF 1999 3).
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-
-Art. 41b67
-
-725.116.2
+Art. 41b71
 
 Disposizioni transitorie concernenti la modifica del 6 ottobre 2006
 
@@ -1119,7 +1296,7 @@ Disposizioni transitorie concernenti la modifica del 6 ottobre 2006
 
 la realizzazione di progetti di sistemazione e di manutenzione delle strade
 nazionali si prolunga oltre la data di entrata in vigore della modifica della presente
-legge del 6 ottobre 200668, alle spese accumulate sino a quel momento si applica il
+legge del 6 ottobre 200672, alle spese accumulate sino a quel momento si applica il
 diritto anteriore.
 2 I costi di sistemazione delle infrastrutture intese a gestire e controllare il traffico
 
@@ -1144,19 +1321,22 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Essa entra retroattivamente in vigore il 1° gennaio 1985.
 
-67
+70
+71
 
-68
+72
 
+Introdotto dal n. I 7 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998,
+in vigore dal 1° set. 1999 (RU 1999 2374 2385; FF 1999 3).
 Introdotto dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 RU 2007 5794
 
-17
+19
 
 725.116.2
 
-18
+20
 
 Lavori pubblici
