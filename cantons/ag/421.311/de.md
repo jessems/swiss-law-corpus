@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.311"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/153/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/154/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Volksschule
-Vom 29. April 1985 (Stand 1. Januar 2011)
+Vom 29. April 1985 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 7 Abs. 5, 13 Abs. 2, 16 Abs. 3, 38 Abs. 3, 38e Abs. 4,
@@ -119,8 +119,8 @@ Stundenplanänderungen sind den Eltern rechtzeitig mitzuteilen.
 § 7
 Unterrichtszeiten im Speziellen
 In der Regel beginnt der Unterricht frühestens um 07.30 Uhr und endet spätestens
-um 18.00 Uhr, beim freiwilligen Schulsport ausnahmsweise spätestens um 19.00
-Uhr. 1)
+um 18.00 Uhr, beim freiwilligen Schulsport ausnahmsweise spätestens um
+19.00 Uhr. 1)
 2
 Ausnahmsweise kann von den in Absatz 1 genannten Zeiten zur Abstimmung auf
 die Fahrpläne des öffentlichen Verkehrs um bis zu 20 Minuten abgewichen werden.
@@ -128,8 +128,8 @@ Die vorgeschriebene Unterrichtszeit muss insgesamt aber erteilt werden. 1)
 3
 Die Lektionen dauern am Vormittag 45 Minuten, am Nachmittag 50 Minuten.
 Lektionen können zu Unterrichtseinheiten zusammengelegt werden. Zur
-Abstimmung auf die Fahrpläne des öffentlichen Verkehrs können 45Minutenlektionen des Vormittags mit 50-Minutenlektionen des Nachmittags
-abgetauscht werden. 1)
+Abstimmung auf die Fahrpläne des öffentlichen Verkehrs können 45-Minutenlektionen des Vormittags mit 50-Minutenlektionen des Nachmittags abgetauscht
+werden. 1)
 4
 Eine angemessene Mittagspause für die Schülerinnen und Schüler ist
 sicherzustellen. Die an den Hauswirtschaftsunterricht anschliessende Pause kann auf
@@ -467,7 +467,7 @@ verbindlich zu einem Gespräch eingeladen werden.
 
 Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 270).
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
+Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23. November
 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 735).
 Aufgehoben durch Verordnung über die Anstellung und Löhne der Lehrpersonen (VALL)
 vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 260).
@@ -496,7 +496,6 @@ Leiter der Sektion Schulpsychologie gehört ihr von Amts wegen an.
 4.2. … 3)
 § 33 2) …
 § 34 2) …
-§ 35 2) …
 
 1)
 
@@ -506,7 +505,7 @@ Leiter der Sektion Schulpsychologie gehört ihr von Amts wegen an.
 
 Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 270).
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
+Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23. November
 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 Aufgehoben durch Verordnung vom 19. Juni 2002, in Kraft seit 1. August 2002 (AGS 2002
 S. 188).
@@ -514,6 +513,8 @@ S. 188).
 9
 
 421.311
+
+§ 35 1) …
 § 36 1) …
 
 4.2bis. … 1)
@@ -538,7 +539,7 @@ S. 188).
 
 10
 
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
+Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23. November
 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 Aufgehoben durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 270).
@@ -755,32 +756,35 @@ h)
 Verordnung über Schulbeginn und Unterrichtsdauer an der Volksschule vom
 24. September 1979 9).
 2bis
-… 1)
+… 10)
 
 1)
-
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-
-14
 
 Aufgehoben durch Verordnung über die Übertrittsprüfungen in die Sekundar- und
 Bezirksschule (Übertrittsprüfungsverordnung) vom 17. November 2004, in Kraft seit
 1. Januar 2005 (AGS 2004 S. 306).
+2)
 AGS Bd. 6 S. 42
+3)
 AGS Bd. 6 S. 50
+4)
 AGS Bd. 6 S. 59
+5)
 AGS Bd. 6 S. 35
+6)
 Nicht in der AGS publiziert.
+7)
 AGS Bd. 7 S. 783
+8)
 AGS Bd. 9 S. 596
+9)
 AGS Bd. 10 S. 91, 142
+10)
+Aufgehoben durch Verordnung über die Übertrittsprüfungen in die Sekundar- und
+Bezirksschule (Übertrittsprüfungsverordnung) vom 17. November 2004, in Kraft seit
+1. Januar 2005 (AGS 2004 S. 306).
+
+14
 
 421.311
 3
@@ -788,7 +792,7 @@ AGS Bd. 10 S. 91, 142
 Der Regierungsrat setzt die §§ 6 und 8 der vorliegenden Verordnung nach Erlass
 der neuen Lehrpläne gesondert in Kraft. Bis dahin gelten die entsprechenden
 Bestimmungen der Verordnung über Schulbeginn und Unterrichtsdauer an der
-Volksschule vom 24. September 1979 9).
+Volksschule vom 24. September 1979 1).
 
 Aarau, den 29. April 1985
 
@@ -798,30 +802,23 @@ HUBER
 Staatsschreiber
 SIEBER
 
+1)
+
+AGS Bd. 10 S. 91, 142
+
 15
 
 Anhang 1
 
 421.311
 
-Anhang 1 1)
+Anhang 1
 Lehrplan für den Kindergarten und die Volksschule
-Dieser Anhang wird durch Verweisung publiziert. Er kann bei der Staatskanzlei und
+Der Anhang wird durch Verweisung publiziert. Er kann bei der Staatskanzlei und
 beim Departement Bildung, Kultur und Sport eingesehen und bei der Staatskanzlei
 sowie beim Lehrmittelverlag bezogen werden.
 
-1)
-
-Fassung gemäss Verordnung vom 20. Februar 2008, in Kraft seit 1. August 2008 (AGS
-2008 S. 106).
-
 1
-
-421.311
-
-2
-
-Anhang 1
 
 Anhang 1a
 
@@ -851,25 +848,14 @@ Anhang 2
 
 421.311
 
-Anhang 2 1)
+Anhang 2
 
 Liste der obligatorischen und der empfohlenen Lehrmittel für die Volksschule
-Dieser Anhang wird durch Verweisung publiziert. Er kann bei der Staatskanzlei und
+Der Anhang wird durch Verweisung publiziert. Er kann bei der Staatskanzlei und
 beim Departement Bildung, Kultur und Sport eingesehen und bei der Staatskanzlei
 sowie beim Lehrmittelverlag bezogen werden.
 
-1)
-
-Fassung gemäss Verordnung vom 23. April 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 119).
-
 1
-
-421.311
-
-2
-
-Anhang 2
 
 Anhang 3
 
