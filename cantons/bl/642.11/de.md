@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/7393/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/7395/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2011 (rückwirkend)
+1. August 2011
 
 642.11
 
@@ -312,6 +312,18 @@ c. Persönliche Gründe.
 Verfahren, Zuständigkeiten
 Die Schulleitungen der Sekundarschulkreise unterbreiten dem Amt für Volksschulen den Klassenbildungsplan des Sekundarschulkreises und die Klassen-
 
+1
+
+1
+2
+3
+4
+
+Ergänzung vom 9. November 2004 (GS 35.292), in Kraft seit 1. August 2005.
+Fassung vom 29. März 2011 (GS 37.476), rückwirkend in Kraft seit 1. Januar 2011.
+Ergänzung vom 1. März 2011 (GS 37.414), rückwirkendin Kraft seit 1. Januar 2011.
+Fassung vom 1. März 2011 (GS 37.414), rückwirkendin Kraft seit 1. Januar 2011.
+
 5
 
 642.11
@@ -364,18 +376,6 @@ Die Abklärungen, Beratungen und die entsprechenden Massnahmen der logopädische
 
 1
 
-1
-2
-3
-4
-
-Ergänzung vom 9. November 2004 (GS 35.292), in Kraft seit 1. August 2005.
-Fassung vom 29. März 2011 (GS 37.476), rückwirkend in Kraft seit 1. Januar 2011.
-Ergänzung vom 1. März 2011 (GS 37.414), rückwirkendin Kraft seit 1. Januar 2011.
-Fassung vom 1. März 2011 (GS 37.414), rückwirkendin Kraft seit 1. Januar 2011.
-
-1
-
 Aufgehoben am 10. Januar 2006 (GS 35.863), mit Wirkung ab 1. August 2006.
 
 87 - 1.9.2011
@@ -419,6 +419,17 @@ durch die Erziehungsberechtigten ;
 c. sie sorgt für ihre Betreuung über die Mittagszeit.
 4
 
+Für verschiedene Betreuungsaufgaben wie Gemeinschaftskochen, Mittagszeit,
+Berufswahlvorbereitung und Nachbetreuung steht pro Klasse ein Pool von 6.8
+Lektionen zur Verfügung.
+1
+2
+3
+
+Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+
 7
 5
 
@@ -443,7 +454,9 @@ In besonderen Fällen kann die Schulleitung auf Antrag einer Fachstelle Einzelf�
 4
 Die Bildungs-, Kultur- und Sportdirektion kann die Gesamtzahl der Lektionen
 nach oben begrenzen.
+
 § 201
+
 § 21
 
 Förderung besonderer kognitiver oder musischer
@@ -464,18 +477,6 @@ Förderung besonderer sportlicher Leistungsfähigkeit
 Für die Förderung von Schülerinnen und Schülern mit einer besonderen sportlichen Leistungsfähigkeit finden die Bestimmungen der Verordnung vom 31.
 August 2004 3 über die spezielle Förderung von sportbegabten Jugendlichen vom
 Anwendung.
-
-Für verschiedene Betreuungsaufgaben wie Gemeinschaftskochen, Mittagszeit,
-Berufswahlvorbereitung und Nachbetreuung steht pro Klasse ein Pool von 6.8
-Lektionen zur Verfügung.
-1
-2
-3
-
-Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-
 1
 2
 3
@@ -721,6 +722,8 @@ für eine einheitliche Praxis innerhalb der Schule.
 
 642.11
 
+13
+
 § 36
 Dispensation vom Unterricht
 1
@@ -728,7 +731,22 @@ Schülerinnen und Schüler können aus triftigen Gründen vom Besuch einzelner
 Bildungsbereiche sowie vom Schulbesuch an einzelnen W ochentagen dispensiert werden.
 2
 Über die Dispensation entscheidet die Schulleitung auf Gesuch der Erziehungsberechtigten.
+
+C.
+
 B.
+
+642.11
+Lehrerinnen und Lehrer
+
+§ 40
+Zusammensetzung des Lehrerinnen- und Lehrerkonvents
+1
+Der Lehrerinnen- und Lehrerkonvent setzt sich aus allen an der Schule angestellten Lehrerinnen und Lehrern zusammen.
+2
+Religionslehrerinnen und Religionslehrer sowie Lehrbeauftragte, welche Kurse
+in heimatlicher Sprache und Kultur erteilen, nehmen an den Sitzungen des
+Lehrerinnen- und Lehrerkonvents mit beratender Stimme teil.
 
 Erziehungsberechtigte
 
@@ -736,49 +754,26 @@ Erziehungsberechtigte
 Unterrichtsbesuche
 Die Erziehungsberechtigten können nach vorheriger Absprache mit der Lehrerin
 oder dem Lehrer den Unterricht ihrer Kinder besuchen.
+
 § 38
 Elternabende
 Die Erziehungsberechtigten eines Drittels der Schülerinnen und Schüler einer
 Klasse können von der Klassenlehrerin oder dem Klassenlehrer die Durchführung eines Elternabends verlangen.
+
 § 39
 Informationspflicht
 Die Erziehungsberechtigten sind verpflichtet, die Klassenlehrerin oder den
 Klassenlehrer frühzeitig über besondere Umstände zu informieren, die ihre
 Kinder in ihrer schulischen Leistungsfähigkeit beeinträchtigen können.
+
 § 39a 1
 Kostenbeiträge der Erziehungsberechtigten
-1
 Die Erziehungsberechtigten entrichten der Schule im Rahmen der entsprechenden Vorgaben des Schulprogramms einen Beitrag an die Kosten von Schulveranstaltungen ausserhalb des Unterrichts von mindestens 15 Franken pro Tag.
 2
 Der Kostenbeitrag beträgt
 a. für die Verpflegung höchstens 15 Franken pro Tag;
 b. für den Transport höchstens 50 Franken pro Veranstaltung.
-3
 
-Sind die Kosten pro Tag tiefer als 15 Franken, entrichten die Erziehungsberechtigten den Beitrag gemäss den effektiven Kosten.
-4
-Für obligatorische eintägige Exkursionen werden keine Kostenbeiträge erhoben.
-C.
-
-Lehrerinnen und Lehrer
-
-§ 40
-Zusammensetzung des Lehrerinnen- und Lehrerkonvents
-1
-Der Lehrerinnen- und Lehrerkonvent setzt sich aus allen an der Schule angestellten Lehrerinnen und Lehrern zusammen.
-1
-
-Fassung vom 26. August 2008 (GS 36.744), rückwirkend in Kraft seit 11. August 2008.
-
-13
-
-642.11
-
-2
-
-Religionslehrerinnen und Religionslehrer sowie Lehrbeauftragte, welche Kurse
-in heimatlicher Sprache und Kultur erteilen, nehmen an den Sitzungen des
-Lehrerinnen- und Lehrerkonvents mit beratender Stimme teil.
 § 41
 Aufgaben des Lehrerinnen- und Lehrerkonvents
 Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
@@ -799,6 +794,16 @@ c. die Leitung und das Protokoll;
 d. den allfälligen Beizug weiterer Personen, insbesondere des nichtunterrichtenden Schulpersonals;
 e. die W ahl der Lehrerinnen- und Lehrervertretung im Schulrat.
 
+1
+
+3
+
+Sind die Kosten pro Tag tiefer als 15 Franken, entrichten die Erziehungsberechtigten den Beitrag gemäss den effektiven Kosten.
+4
+Für obligatorische eintägige Exkursionen werden keine Kostenbeiträge erhoben.
+
+1
+
 VI.
 
 Leitung und Aufsicht
@@ -813,11 +818,9 @@ Amtsauftrag
 Die Schulleitungen haben folgenden Auftrag:
 a. sie sind für die pädagogischen, personellen, organisatorischen und administrativen Belange ihrer Schulen zuständig;
 b. sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
-c. sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler
-an wichtigen Entscheidungsprozessen ihrer Schulen;
-d. sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen;
-e. sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
-zusammen.
+
+Fassung vom 26. August 2008 (GS 36.744), rückwirkend in Kraft seit 11. August 2008.
+
 87 - 1.9.2011
 
 14
@@ -826,24 +829,24 @@ zusammen.
 
 15
 
-642.11
+c.
+
+sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler
+an wichtigen Entscheidungsprozessen ihrer Schulen;
+sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen;
+sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
+zusammen.
+
+l.
+
+d.
+e.
+2
 
 Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem
 nichtunterrichtenden Schulpersonal in personellen, organisatorischen und administrativen Fragen weisungsbefugt.
 3
 Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
-
-o.
-
-sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
-einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern;
-sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle;
-sie leitet das Sekretariat der Schule;
-sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
-Busse gegenüber den Erziehungsberechtigten.
-
-2
-
 § 44
 Organisation, Zusammensetzung, Konstituierung
 Die Organisation der Schulleitung wird auf Antrag der Schulleitung durch den
@@ -856,10 +859,12 @@ Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz
 Der Lehrerinnen- und Lehrerkonvent hat in Bezug auf den Vorsitz der Schulleitung ein Vorschlagsrecht.
 4
 Im Übrigen konstituiert sich die Schulleitung selbst.
+
 1
 
 § 45
 Pflichtenheft
+1
 Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
 a. sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume zu;
 b. sie genehmigt die Stundenpläne;
@@ -875,19 +880,22 @@ i. sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und Mentoren b
 j. sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht;
 k. sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten in
 Schulfragen;
-l. sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von
+
+642.11
+
+sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von
 Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen;
 m. sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen und
 Anlässen beurlauben;
 n. sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
 einheitliche Beurlaubungspraxis für Schülerinnen und Schüler innerhalb der
 Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab;
-
-1
-
-p.
-q.
-r.
+o. sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
+einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern;
+p. sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle;
+q. sie leitet das Sekretariat der Schule;
+r. sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
+Busse gegenüber den Erziehungsberechtigten.
 2
 
 Der Aufgabenkatalog kann nach den Bedürfnissen und Schulen ergänzt werden.
@@ -919,13 +927,6 @@ Schulrat
 § 47
 Aufgaben
 Der Schulrat hat insbesondere folgende Aufgaben:
-a. er verabschiedet das Budget und die Abrechnung der Schule zuhanden des
-Amtes für Volksschulen;
-b. er legt auf Antrag der Schulleitung deren Organisation fest;
-c. er unterstützt die Lehrkräfte in ihrem Auftrag.
-§ 48
-Vertretung der Lehrerinnen und Lehrer
-Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1 bis 2
 1
 
 Ergänzung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
@@ -936,71 +937,64 @@ Ergänzung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 
 642.11
 
-17
+a.
 
-642.11
+er verabschiedet das Budget und die Abrechnung der Schule zuhanden des
+Amtes für Volksschulen;
+er legt auf Antrag der Schulleitung deren Organisation fest;
+er unterstützt die Lehrkräfte in ihrem Auftrag.
 
+b.
+c.
+
+§ 48
+Vertretung der Lehrerinnen und Lehrer
+Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1 bis 2
 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wiederwahl
 ist möglich.
-
-k.2 es kann nach Rücksprache mit dem Schulträger Reglemente für die Schulen
-erlassen;
-l.2 es kontrolliert die Einhaltung von kantonalen Regelungen.
-
 § 49
 Unterrichtsbesuche
-1
 Die Mitglieder des Schulrates können bei Lehrerinnen und Lehrern ihrer Schule
 nach vorheriger Absprache Unterrichtsbesuche durchführen.
 2
 Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer
 Lehrerinnen und Lehrer.
 
-3
-Über Ausnahmen in Bezug auf Regelungen in dieser Verordnung entscheidet
-das Amt für Volksschulen auf Antrag der Schulleitung, bzw. des Schulrats.3
+1
 
 § 50
 Jährliche Finanzkompetenz
 Der Schulrat hat eine jährliche Finanzkompetenz von höchstens 1000 Franken
 zulasten des Kantons.
-C.
 
-Amt für Volksschulen
+17
 
-§ 51
-Aufgaben
-1
-Seitens des Kantons ist das Amt für Volksschulen Ansprechstelle für Schulräte
-und Schulleitungen.
-2
-Es hat folgende Aufgaben:
-a. es unterstützt und berät die Schulräte und Schulleitungen;
-b. es unterstützt und berät die Schulen in Unterrichtsfragen sowie in den Bereichen Gesundheitsförderung und Prävention, Spezielle Förderung und Interkulturelle Pädagogik, Berufs- und Schullaufbahnvorbereitung sowie im
-Bereich der geschlechtergerechten Pädagogik und der Gleichstellung der
-Geschlechter;
-c. es setzt auf Antrag von Schulleitungen oder der Lehrerinnen und Lehrer
-Fachpersonen für die Beobachtung des Unterrichts ein;
-d. es begleitet Berufseinsteigerinnen und Berufseinsteiger;
-e. es führt die externen Evaluationen an der Volksschule und der Musikschule
-durch;
-f. es beurteilt zuhanden des Schulrats die Schulleitungen im Unterricht;
+642.11
+
 g.1 es genehmigt die Klassenbildung und die Ausnahmen in der Kursbildung der
 Sekundarschule;
 h. es stellt Anträge zu Lehrplänen und Lehrmitteln;
-i. es beaufsichtigt die Privatschulen und die private Schulung;
-j. es ist verantwortlich für die Vorbereitung und Durchführung der Orientierungsarbeiten und der Übertrittsprüfung von der Primar- in die Sekundarschule sowie für die Gestaltung der Abschlussqualifikation am Ende der
+i.
+es beaufsichtigt die Privatschulen und die private Schulung;
+j.
+es ist verantwortlich für die Vorbereitung und Durchführung der Orientierungsarbeiten und der Übertrittsprüfung von der Primar- in die Sekundarschule sowie für die Gestaltung der Abschlussqualifikation am Ende der
 Sekundarschule;
+2
+k. es kann nach Rücksprache mit dem Schulträger Reglemente für die Schulen
+erlassen;
+l.3 es kontrolliert die Einhaltung von kantonalen Regelungen.
+m.4 es bietet für befristete Schulausschlüsse von Schülerinnen und Schülern das
+Beschäftigungs- und Betreuungsprogramm TimeOut an.
+3
 
-1
-
-Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+Über Ausnahmen in Bezug auf Regelungen in dieser Verordnung entscheidet
+das Amt für Volksschulen auf Antrag der Schulleitung, bzw. des Schulrats.5
 
 VII.
 
 Disziplinarw esen
 
-§ 524
+§ 526
 Massnahmen der Lehrerinnen und Lehrer
 Die Lehrerin oder der Lehrer kann insbesondere folgende Massnahmen ergreifen:
 a. mündliche Ermahnung,
@@ -1015,28 +1009,45 @@ h. vorübergehendes Einziehen von Gegenständen, welche die körperliche,
 seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden,
 den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder
 als gefährlich eingestuft werden,
-i. Antrag an die Schulleitung auf Versetzung einer Schülerin oder eines Schülers.
 
 1
 
+C.
+
+Amt für Volksschulen
+
+§ 51
+Aufgaben
+1
+Seitens des Kantons ist das Amt für Volksschulen Ansprechstelle für Schulräte
+und Schulleitungen.
 2
-Eingezogene Gegenstände sind nach dem Ende des Vormittagsunterrichtes,
-spätestens nach dem Ende des Nachmittagsunterrichtes der Schülerin oder dem
-Schüler zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände
-besprechen die Lehrerinnen und Lehrer mit der Schulleitung.
-3
-Macht das Verhalten einer Schülerin oder eines Schülers eine Weiterführung
-des Unterrichts unzumutbar, kann die Lehrerin oder der Lehrer bei der Schulleitung die sofortige Versetzung der fehlbaren Schülerin oder des fehlbaren Schülers verlangen. Die Schulleitung verfügt die sofortige provisorische Versetzung,
-sofern sie nach einer summarischen Prüfung des Sachverhalts zur Auffassung
-gelangt, dass eine solche gerechtfertigt ist.
+Es hat folgende Aufgaben:
+a. es unterstützt und berät die Schulräte und Schulleitungen;
+b. es unterstützt und berät die Schulen in Unterrichtsfragen sowie in den
+Bereichen Gesundheitsförderung und Prävention, Spezielle Förderung und
+Interkulturelle Pädagogik, Berufs- und Schullaufbahnvorbereitung sowie im
+Bereich der geschlechtergerechten Pädagogik und der Gleichstellung der
+Geschlechter;
+c. es setzt auf Antrag von Schulleitungen oder der Lehrerinnen und Lehrer
+Fachpersonen für die Beobachtung des Unterrichts ein;
+d. es begleitet Berufseinsteigerinnen und Berufseinsteiger;
+e. es führt die externen Evaluationen an der Volksschule und der Musikschule
+durch;
+f.
+es beurteilt zuhanden des Schulrats die Schulleitungen im Unterricht;
 
 1
 2
 3
 4
+5
+6
 
 Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 Ergänzung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+Ergänzung vom 17. Mai 2011 (GS 37.540), in Kraft seit 1. August 2011.
 Ergänzung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 Fassung vom 16. September 2008 (GS 36.763), in Kraft seit 1. November 2008.
 
@@ -1046,6 +1057,21 @@ Fassung vom 16. September 2008 (GS 36.763), in Kraft seit 1. November 2008.
 
 642.11
 
+i.
+
+Antrag an die Schulleitung auf Versetzung einer Schülerin oder eines Schülers.
+
+2
+
+Eingezogene Gegenstände sind nach dem Ende des Vormittagsunterrichtes,
+spätestens nach dem Ende des Nachmittagsunterrichtes der Schülerin oder dem
+Schüler zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände
+besprechen die Lehrerinnen und Lehrer mit der Schulleitung.
+3
+Macht das Verhalten einer Schülerin oder eines Schülers eine Weiterführung
+des Unterrichts unzumutbar, kann die Lehrerin oder der Lehrer bei der Schulleitung die sofortige Versetzung der fehlbaren Schülerin oder des fehlbaren Schülers verlangen. Die Schulleitung verfügt die sofortige provisorische Versetzung,
+sofern sie nach einer summarischen Prüfung des Sachverhalts zur Auffassung
+gelangt, dass eine solche gerechtfertigt ist.
 § 531
 Massnahmen der Schulleitung
 Die Schulleitung kann folgende Massnahmen ergreifen:
@@ -1056,10 +1082,37 @@ des Ausschlusses angemessene Beschäftigungs- und Betreuungsmassnahmen verfügt,
 d. Versetzung in eine andere Klasse,
 e. Androhung des Antrages an den Schulrat auf Schulausschluss bis zu acht
 W ochen mit gleichzeitiger Information der Vormundschaftsbehörde.
+2
+
+§ 53a
+Massnahmen des Schulrates
+Der Schulrat kann auf Antrag der Schulleitung einen befristeten Schulausschluss von bis zu acht W ochen anordnen. Zur Sicherstellung der angemessenen Betreuung und Beschäftigung der Schülerin oder des Schülers mit dem Ziel
+der Wiedereingliederung hört der Schulrat vorgängig die Vormundschaftsbehörde
+an.
+2
+Der Schulrat kann auf Antrag der Schulleitung und in Absprache mit der Vormundschaftsbehörde fehlbare Schülerinnen und Schüler aus der Schule ausschliessen.
+1
+
+§ 53b 3
+Verhältnismässigkeit
+Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen
+erzieherisch wirken und verhältnismässig sein.
+2
+Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin
+oder des Schülers, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebs festgesetzt.
 
 19
 
 642.11
+
+§ 53c 1
+Rechtliches Gehör
+1
+Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 52 Absatz 1 Buchstaben d - h, § 53 und § 53a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel
+mündlich.
+2
+Vor der Verfügung von Disziplinarmassnahmen der Schulleitung und des
+Schulrats gemäss § 53 und § 53a sind auch die Erziehungsberechtigten anzuhören.
 
 VIII. Übergangsbestimmungen
 § 54
@@ -1069,68 +1122,40 @@ Bis zur Einführung des zweijährigen W erkjahres wird das W erkjahr im 9. Schul
 2
 Bis zur Einführung des zweijährigen W erkjahres werden die Schülerinnen und
 Schüler im Niveau A vom 6. bis zum 8. Schuljahr in Kleinklassen oder an ihrer
-Stelle mit Integrativer Schulung in Regelklassen gefördert.1
+Stelle mit Integrativer Schulung in Regelklassen gefördert.2
 
 IX.
 
 Schlussbestimmungen
 
-2
-
-§ 53a
-Massnahmen des Schulrates
-Der Schulrat kann auf Antrag der Schulleitung einen befristeten Schulausschluss von bis zu acht W ochen anordnen. Zur Sicherstellung der angemessenen Betreuung und Beschäftigung der Schülerin oder des Schülers mit dem Ziel
-der W iedereingliederung hört der Schulrat vorgängig die Vormundschaftsbehörde
-an.
-2
-Der Schulrat kann auf Antrag der Schulleitung und in Absprache mit der Vormundschaftsbehörde fehlbare Schülerinnen und Schüler aus der Schule ausschliessen.
-1
-
-§ 53b 3
-Verhältnismässigkeit
-1
-Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen
-erzieherisch wirken und verhältnismässig sein.
-2
-Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin
-oder des Schülers, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebs festgesetzt.
-
 § 55
 Aufhebung bisherigen Rechts
 Mit dieser Verordnung werden aufgehoben:
-a. Regierungsratsverordnung vom 16. April 1963 2 über die Aufsicht und das
+a. Regierungsratsverordnung vom 16. April 1963 3 über die Aufsicht und das
 Besuchsrecht der Rektoren der Gymnasien in den Sekundarschulen;
-b. Regierungsratsverordnung vom 4. Dezember 1984 3 über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
-c. Verordnung vom 28. August 2001 4 über das W erkjahr.
+b. Regierungsratsverordnung vom 4. Dezember 1984 4 über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
+c. Verordnung vom 28. August 2001 5 über das W erkjahr.
 § 56
 Inkrafttreten
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 
-§ 53c 4
-Rechtliches Gehör
-Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 52 Absatz 1 Buchstaben d - h, § 53 und § 53a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel
-mündlich.
-2
-Vor der Verfügung von Disziplinarmassnahmen der Schulleitung und des
-Schulrats gemäss § 53 und § 53a sind auch die Erziehungsberechtigten anzuhören.
-
 1
 
 1
 2
 3
-4
 
 Fassung vom 16. September 2008 (GS 36.763), in Kraft seit 1. November 2008.
 Ergänzung vom 16. September 2008 (GS 36.763), in Kraft seit 1. November 2008.
 Ergänzung vom 16. September 2008 (GS 36.763), in Kraft seit 1. November 2008.
-Ergänzung vom 16. September 2008 (GS 36.763), in Kraft seit 1. November 2008.
 
 1
 2
 3
 4
+5
 
+Ergänzung vom 16. September 2008 (GS 36.763), in Kraft seit 1. November 2008.
 Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 GS 22.426, SGS 647.22
 GS 28.773, SGS 642.13
