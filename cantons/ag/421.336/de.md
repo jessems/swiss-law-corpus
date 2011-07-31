@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.336"
 title: "Verordnung über die Schülerzahlen der Abteilungen und die Zuteilung der Lektionen an der Volksschule und an Kindergärten"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/4099/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/4100/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1189"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Schülerzahlen der Abteilungen und die Zuteilung
 der Lektionen an der Volksschule und an Kindergärten 1)
-Vom 12. Januar 2005 (Stand 1. August 2008)
+Vom 12. Januar 2005 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 14 Abs. 1 und 91 Abs. 1 des Schulgesetzes vom 17. März
@@ -73,7 +73,6 @@ AGS 2005 S. 38
 1
 
 421.336
-
 § 3
 Einschulungsklasse und Kleinklassen
 1
@@ -162,6 +161,10 @@ Gruppen
 bewilligen und die Anzahl der Lektionen
 reduzieren)
 8
+b)
+Wahlpflichtfächer und Wahlfächer, die für die
+Schullaufbahn unabdingbar sind (Fremdsprachen)
+6
 1
 
 1)
@@ -176,12 +179,8 @@ Fassung gemäss Verordnung vom 23. April 2008, in Kraft seit 1. August 2008 (AGS
 S. 121).
 
 421.336
-b)
 3.
 
-Wahlpflichtfächer und Wahlfächer, die für die
-Schullaufbahn unabdingbar sind (Fremdsprachen)
-6
 Latein
 6
 a)
@@ -195,13 +194,12 @@ Bei zweiklassigen Lerngruppen mit 10 und mehr Schülerinnen und
 Schülern wird die Lektionenzahl um 2 Lektionen erhöht.
 
 § 4a 1) Englisch an der Primarschule
+1
 Bei Lerngruppen der Primarschule im Fachunterricht Englisch mit weniger als
 6 Schülerinnen und Schülern wird die Lektionenzahl um eine Lektion reduziert.
 2
 Bei Lerngruppen der Primarschule im Fachunterricht Englisch mit mehr als
 25 Schülerinnen und Schülern wird die Lektionenzahl um eine Lektion erhöht.
-1
-
 § 5
 Überschreiten der Höchstschülerzahlen
 Die Höchstschülerzahl einer Abteilung des Kindergartens, der Primarschule und
@@ -226,6 +224,12 @@ Die Mindestschülerzahl einer Abteilung des Kindergartens, der Primarschule, der
 Oberstufe der Einschulungsklasse und der Kleinklasse (inkl. Werkjahr) kann im
 Bewilligungsverfahren aus wichtigen Gründen und bei im Verlauf eines Schuljahrs
 Austretenden um höchstens 2 Schülerinnen und Schüler unterschritten werden. 2)
+2
+Die Mindestschülerzahl einer Lerngruppe im Fachunterricht kann im
+Bewilligungsverfahren aus wichtigen Gründen und bei im Verlauf eines Schuljahrs
+Austretenden mit Bewilligung des Departements Bildung, Kultur und Sport unter
+Anpassung der Lektionenzahl um höchstens 2 Schülerinnen und Schüler
+unterschritten werden.
 
 1)
 
@@ -239,15 +243,9 @@ Fassung gemäss Verordnung vom 15. Februar 2006, in Kraft seit 1. August 2006
 3
 
 421.336
-2
-
-Die Mindestschülerzahl einer Lerngruppe im Fachunterricht kann im
-Bewilligungsverfahren aus wichtigen Gründen und bei im Verlauf eines Schuljahrs
-Austretenden mit Bewilligung des Departements Bildung, Kultur und Sport unter
-Anpassung der Lektionenzahl um höchstens 2 Schülerinnen und Schüler
-unterschritten werden.
 § 7
 Zuteilung der Klassenlehrerlektionen
+1
 Die Zuteilung der Klassenlehrerlektionen erfolgt gemäss
 Schülerzahlen und Zuteilung der Lektionen.
 a)
@@ -257,8 +255,6 @@ Oberstufe
 c)
 Einschulungsklasse und Kleinklassen (inkl. Werkjahr)
 d) 1) Kindergarten
-
-1
 
 den
 
@@ -275,15 +271,56 @@ Verordnung per Beginn des Schuljahrs 2006/07 das Pensum ihrer
 Kindergartenlehrpersonen anpassen müssten, wird eine Übergangsfrist von einem
 Jahr zur Anpassung der Schülerzahlen eingeräumt. Bei baulichen Folgen wird diese
 Frist um ein weiteres Jahr erstreckt.
+§ 7b 2) Übergangsregelung; Zusatzlektionen 3)
+Das Departement Bildung, Kultur und Sport teilt die vom Grossen Rat
+beschlossenen finanziellen Mittel für Zusatzlektionen den Schulen auf deren
+Ersuchen nach Massgabe folgender Faktoren zu:
+a)
+Anteil der Schülerinnen und Schüler ohne schweizerisches, deutsches,
+liechtensteinisches oder österreichisches Bürgerrecht mit Wohnsitz in der
+Gemeinde, gemessen am Gesamtbestand der Schülerinnen und Schüler mit
+Wohnsitz am gleichen Ort,
+b)
+Anteil der Sozialhilfe beziehenden Kinder im Alter zwischen fünf und
+vierzehn Jahren mit Wohnsitz in der Gemeinde, gemessen am Gesamtbestand
+der Bevölkerung der entsprechenden Altersklasse mit Wohnsitz am gleichen
+Ort (Sozialhilfequote),
+c)
+Anteil der Einkommensschwachen, d.h. Anteil der Steuerpflichtigen der
+Gemeinden, die im untersten Viertel der kantonalen Einkommensverteilung
+(steuerbares Einkommen insgesamt) liegen, gemessen am Gesamtbestand der
+Bevölkerung mit Wohnsitz am gleichen Ort.
+2
+Das Departement Bildung, Kultur und Sport kann den Schulen gestatten, maximal
+die Hälfte des Gegenwerts der zugesprochenen Zusatzlektionen anderweitig
+einzusetzen, soweit die Verwendung dieser Mittel unmittelbar der Prävention und
+der Bearbeitung schwieriger Schulsituationen dient.
+3
+Es kann die Zuteilung der Zusatzlektionen an Bedingungen und Auflagen knüpfen.
+1
+
+1)
+
+2)
+3)
+
+4
+
+Eingefügt durch Verordnung vom 15. Februar 2006, in Kraft seit 1. August 2006
+(AGS 2006 S. 30).
+Eingefügt am 6. April 2011, in Kraft seit 1. August 2011 (AGS 2011/3-20)
+Befristet bis 31. Juli 2013
+
+421.336
 § 8
 Inkrafttreten; Aufhebung bisherigen Rechts
+1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. März
 2005 im Hinblick auf das Abteilungsbewilligungsverfahren für das Schuljahr
 2005/2006 in Kraft.
 2
 Die Verordnung über die Schülerzahl der Abteilungen an der Volksschule vom
-18. Februar 1985 2) wird aufgehoben.
-1
+18. Februar 1985 1) wird aufgehoben.
 
 Aarau, 12. Januar 2005
 
@@ -295,13 +332,9 @@ DR. GRÜNENFELDER
 
 1)
 
-2)
-
-4
-
-Eingefügt durch Verordnung vom 15. Februar 2006, in Kraft seit 1. August 2006
-(AGS 2006 S. 30).
 AGS Bd. 11 S. 452; 1995 S. 57
+
+5
 
 421.336
 
