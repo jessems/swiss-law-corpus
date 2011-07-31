@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.111"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2010-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.111/versions/633/show_as_json"
+version: "2011-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.111/versions/1128/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1092"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Schuldienste \*
 
-Vom 25.04.1988 (Stand 01.08.2010)
+Vom 25.04.1988 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -308,9 +308,11 @@ beschliesst:
 
 ###### § 49 \* Kontrolluntersuchung
 
-<sup>1</sup> Zu Beginn jedes Schuljahres geben die Schulen den Inhabern der elterlichen Gewalt pro volksschulpflichtiges Kind einen Gutschein für die zahnärztliche Kontrolluntersuchung ab.
+<sup>1</sup> Beim Eintritt in die Volksschule erhalten die Eltern von der Schule für ihr Kind einen Zahnkontrollausweis mit den Gutscheinen für die zahnärztlichen Kontrolluntersuchungen. Für jedes Schuljahr gibt es einen Gutschein. \*
 
-<sup>2</sup> Innert Monatsfrist nach Abschluss des Schuljahres reichen die Zahnärzte die eingelösten Gutscheine den zuständigen Gemeinden bzw. Gemeindeverbänden zur Abrechnung ein.
+<sup>2</sup> Im Zahnkontrollausweis werden die Kontrolluntersuchungen eingetragen. Die Fachkräfte für Schulzahnprophylaxe kontrollieren die Einlösung der Gutscheine. \*
+
+<sup>3</sup> Die Zahnärztinnen und Zahnärzte reichen die eingelösten Gutscheine den Gemeinden innert Monatsfrist nach Schuljahresende zur Abrechnung ein. \*
 
 ###### § 50 \* …
 
@@ -453,6 +455,9 @@ Bd. 12 S. 587
 | 24.03.2010 | 01.08.2010 | Titel 2.3.5. | geändert | 2010 S. 83 |
 | 24.03.2010 | 01.08.2010 | § 47 | totalrevidiert | 2010 S. 83 |
 | 24.03.2010 | 01.08.2010 | § 48 | aufgehoben | 2010 S. 83 |
+| 24.03.2010 | 01.08.2011 | § 49 Abs. 1 | geändert | 2010 S. 83 |
+| 24.03.2010 | 01.08.2011 | § 49 Abs. 2 | geändert | 2010 S. 83 |
+| 24.03.2010 | 01.08.2011 | § 49 Abs. 3 | eingefügt | 2010 S. 83 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -527,6 +532,9 @@ Bd. 12 S. 587
 | § 48 | 24.03.2010 | 01.08.2010 | aufgehoben | 2010 S. 83 |
 | § 48 Abs. 1 | 19.11.1997 | 01.01.1998 | geändert | 1997 S. 387 |
 | § 49 | 19.11.1997 | 01.01.1998 | totalrevidiert | 1997 S. 387 |
+| § 49 Abs. 1 | 24.03.2010 | 01.08.2011 | geändert | 2010 S. 83 |
+| § 49 Abs. 2 | 24.03.2010 | 01.08.2011 | geändert | 2010 S. 83 |
+| § 49 Abs. 3 | 24.03.2010 | 01.08.2011 | eingefügt | 2010 S. 83 |
 | § 50 | 19.11.1997 | 01.01.1998 | aufgehoben | 1997 S. 387 |
 | § 51 | 19.11.1997 | 01.01.1998 | aufgehoben | 1997 S. 387 |
 | § 52 | 19.11.1997 | 01.01.1998 | aufgehoben | 1997 S. 387 |
