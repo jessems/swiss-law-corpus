@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.315"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer vom 16. Dezember 2005 und seinen Ausführungsbestimmungen"
 lang: "de"
-version: "2011-01-24"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.315/versions/996/show_as_json"
+version: "2011-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.315/versions/1281/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1344"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer
 
 (VAuG)
 
-Vom 14.11.2007 (Stand 24.01.2011)
+Vom 14.11.2007 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -33,13 +33,13 @@ beschliesst:
 
 <sup>1</sup> Das Departement Volkswirtschaft und Inneres übt die Aufsicht über die mit dem Vollzug des Ausländerrechts betrauten Behörden aus.
 
-###### § 3 Migrationsamt Kanton Aargau
+###### § 3 Amt für Migration und Integration Kanton Aargau (MIKA) \*
 
-<sup>1</sup> Das Migrationsamt Kanton Aargau (MKA) ist Ausländerrechts- und Arbeitsmarktbehörde.
+<sup>1</sup> Das Amt für Migration und Integration Kanton Aargau (MIKA) ist Ausländerrechts- und Arbeitsmarktbehörde. \*
 
 ###### § 4 Gemeinden
 
-<sup>1</sup> Die Gemeinden unterstützen das MKA. Sie melden Tatsachen, welche die Anwesenheit von Ausländerinnen oder Ausländern als unerwünscht oder dem Ausländerrecht zuwiderlaufend erscheinen lassen.
+<sup>1</sup> Die Gemeinden unterstützen das MIKA. Sie melden Tatsachen, welche die Anwesenheit von Ausländerinnen oder Ausländern als unerwünscht oder dem Ausländerrecht zuwiderlaufend erscheinen lassen. \*
 
 <sup>2</sup> Jede Gemeinde führt eine Kontrollstelle. Die Gemeinden bestimmen dazu eine verantwortliche Person und deren Stellvertretung.
 
@@ -49,20 +49,20 @@ beschliesst:
 
 - a) sie führt ein Verzeichnis (Register) der sich in der Gemeinde aufhaltenden Ausländerinnen und Ausländer, die einer ausländerrechtlichen Bewilligung bedürfen,
 - b) \* sie überwacht die korrekte An- und Abmeldung der Ausländerinnen und Ausländer und sorgt dafür, dass diese Verlängerungsgesuche form- und fristgerecht einreichen. Sie kann bei der Erneuerung der Ausweise auf ein Vorsprechen der Ausländerinnen und Ausländer bestehen,
-- c) sie leitet alle Bewilligungsgesuche mit Bericht und Antrag an das MKA weiter,
-- d) sie fertigt Kopien der Ausweispapiere an und stellt diese dem MKA unentgeltlich zu,
-- e) sie meldet dem MKA Adress-, Zivilstands- und Namensänderungen der Ausländerinnen und Ausländer, deren Trennung vom Ehegatten oder der Ehegattin beziehungsweise von der eingetragenen Partnerin oder dem eingetragenen Partner, Geburten und Todesfälle sowie weitere meldepflichtige Daten,
-- f) sie überwacht die Befolgung der ihr zur Kenntnis gebrachten Anordnungen des MKA,
-- g) sie besorgt das Inkasso für die Gebühren für die vom MKA ausgestellten Ausländerausweise und überweist dem MKA den Kantonsanteil,
+- c) \* sie leitet alle Bewilligungsgesuche mit Bericht und Antrag an das MIKA weiter,
+- d) \* sie fertigt Kopien der Ausweispapiere an und stellt diese dem MIKA unentgeltlich zu,
+- e) \* sie meldet dem MIKA Adress-, Zivilstands- und Namensänderungen der Ausländerinnen und Ausländer, deren Trennung vom Ehegatten oder der Ehegattin beziehungsweise von der eingetragenen Partnerin oder dem eingetragenen Partner, Geburten und Todesfälle sowie weitere meldepflichtige Daten,
+- f) \* sie überwacht die Befolgung der ihr zur Kenntnis gebrachten Anordnungen des MIKA,
+- g) \* sie besorgt das Inkasso für die Gebühren für die vom MIKA ausgestellten Ausländerausweise und überweist dem MIKA den Kantonsanteil,
 - h) sie kontrolliert die gemäss Art. 18 Abs. 1 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) vom 24. Oktober 2007[^3] übermittelten Meldescheine der gewerbsmässigen Beherberger.
 
-<sup>2</sup> Das MKA kann nach vorgängiger Anhörung der Gemeinden Weisungen erlassen.
+<sup>2</sup> Das MIKA kann nach vorgängiger Anhörung der Gemeinden Weisungen erlassen. \*
 
 ###### § 6 Meldungen
 
 <sup>1</sup> Die Kontrollstelle ist Meldestelle für die meldepflichtigen Daten gemäss Art. 97 AuG und Art. 82 VZAE.
 
-<sup>2</sup> Die Polizei-, Gerichts- und Strafuntersuchungsbehörden melden die Anhebung und die Einstellung von Strafuntersuchungen, Verhaftungen und Entlassungen sowie strafrechtliche Urteile im Sinne von Art. 82 Abs. 1 VZAE direkt dem MKA.
+<sup>2</sup> Die Polizei-, Gerichts- und Strafuntersuchungsbehörden melden die Anhebung und die Einstellung von Strafuntersuchungen, Verhaftungen und Entlassungen sowie strafrechtliche Urteile im Sinne von Art. 82 Abs. 1 VZAE direkt dem MIKA. \*
 
 # 2. Besondere Vorschriften
 
@@ -70,11 +70,11 @@ beschliesst:
 
 ###### § 8 Höchstzahlen
 
-<sup>1</sup> Das MKA bewilligt den Aufenthalt zur Erwerbstätigkeit, der den Höchstzahlen des Bundes untersteht, mit Rücksicht auf das gesamtwirtschaftliche Interesse. Das MKA entscheidet Gesuche der Arbeitgeberinnen oder Arbeitgeber beziehungsweise der Ausländerinnen oder Ausländer bei selbständiger Erwerbstätigkeit.
+<sup>1</sup> Das MIKA bewilligt den Aufenthalt zur Erwerbstätigkeit, der den Höchstzahlen des Bundes untersteht, mit Rücksicht auf das gesamtwirtschaftliche Interesse. Das MIKA entscheidet Gesuche der Arbeitgeberinnen oder Arbeitgeber beziehungsweise der Ausländerinnen oder Ausländer bei selbständiger Erwerbstätigkeit. \*
 
 ###### § 9 Arbeitsmarktlicher Vorrang
 
-<sup>1</sup> Die Besetzung von Arbeitsstellen mit Personen, die sich den Vorrang inländischer Arbeitskräfte entgegenhalten lassen müssen, setzt grundsätzlich eine erfolglose Meldung der offenen Stelle beim zuständigen Regionalen Arbeitsvermittlungszentrum (RAV) des Amts für Wirtschaft und Arbeit (AWA) voraus. Das MKA kann diesbezüglich Weisungen erlassen.
+<sup>1</sup> Die Besetzung von Arbeitsstellen mit Personen, die sich den Vorrang inländischer Arbeitskräfte entgegenhalten lassen müssen, setzt grundsätzlich eine erfolglose Meldung der offenen Stelle beim zuständigen Regionalen Arbeitsvermittlungszentrum (RAV) des Amts für Wirtschaft und Arbeit (AWA) voraus. Das MIKA kann diesbezüglich Weisungen erlassen. \*
 
 <sup>2</sup> Die Arbeitgeberinnen oder Arbeitgeber haben zudem auf Verlangen glaubhaft zu machen, dass sie
 
@@ -92,11 +92,11 @@ beschliesst:
 
 ###### § 11 Allgemeines
 
-<sup>1</sup> Das MKA erhebt die Gebühren gemäss der Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (Gebührenverordnung AuG, GebV-AuG) vom 24. Oktober 2007[^4].
+<sup>1</sup> Das MIKA erhebt die Gebühren gemäss der Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (Gebührenverordnung AuG, GebV-AuG) vom 24. Oktober 2007[^4]. \*
 
-<sup>2</sup> Das MKA kann in begründeten Fällen, insbesondere bei Bedürftigkeit der Ausländerin oder des Ausländers, bei Rückzug des Gesuchs, oder bei Gesuchen von öffentlichen oder gemeinnützigen Institutionen, die Gebühren teilweise oder ganz erlassen.
+<sup>2</sup> Das MIKA kann in begründeten Fällen, insbesondere bei Bedürftigkeit der Ausländerin oder des Ausländers, bei Rückzug des Gesuchs, oder bei Gesuchen von öffentlichen oder gemeinnützigen Institutionen, die Gebühren teilweise oder ganz erlassen. \*
 
-<sup>3</sup> Das MKA erhöht die Gebühren um die Auslagen
+<sup>3</sup> Das MIKA erhöht die Gebühren um die Auslagen \*
 
 - a) für ausserordentliche und aufwändige Abklärungen im In- und Ausland bis Fr. 600.–. Vorbehalten bleiben erhobene Kostenvorschüsse und Rechnungen einer schweizerischen Auslandvertretung,
 - b) für eine Einvernahme pro Person bis Fr. 600.–.
@@ -136,7 +136,7 @@ beschliesst:
 
 <sup>1</sup> Der Gemeinde fällt von der Bewilligungsgebühr, die sie gestützt auf § 5 Abs. 1 lit. g bezieht, nach Abzug von Fr. 12.– ein Drittel zu. Die verbleibenden zwei Drittel und der vorab in Abzug gebrachte Betrag entsprechen dem Kantonsanteil. \*
 
-<sup>2</sup> Der in Abzug gebrachte Betrag von Fr. 12.– dient der Abgeltung von Auslagen des MKA wie Bundesgebühren für Datenbearbeitung. \*
+<sup>2</sup> Der in Abzug gebrachte Betrag von Fr. 12.– dient der Abgeltung von Auslagen des MIKA wie Bundesgebühren für Datenbearbeitung. \*
 
 # 4. Schluss- und Übergangsbestimmungen
 
@@ -176,6 +176,22 @@ Dr. Grünenfelder
 | 17.11.2010 | 24.01.2011 | § 14 | aufgehoben | 2010/5-28 |
 | 17.11.2010 | 24.01.2011 | § 15 Abs. 1 | geändert | 2010/5-28 |
 | 17.11.2010 | 24.01.2011 | § 15 Abs. 2 | geändert | 2010/5-28 |
+| 11.05.2011 | 01.08.2011 | § 3 | Titel geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 3 Abs. 1 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 4 Abs. 1 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 5 Abs. 1, lit. c) | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 5 Abs. 1, lit. d) | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 5 Abs. 1, lit. e) | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 5 Abs. 1, lit. f) | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 5 Abs. 1, lit. g) | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 5 Abs. 2 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 6 Abs. 2 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 8 Abs. 1 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 9 Abs. 1 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 11 Abs. 1 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 11 Abs. 2 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 11 Abs. 3 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 15 Abs. 2 | geändert | 2011/3-28 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -183,16 +199,32 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 14.11.2007 | 01.01.2008 | Erstfassung | 2007 S. 488 |
 | Ingress | 11.03.2009 | 01.05.2009 | geändert | 2009 S.89 |
+| § 3 | 11.05.2011 | 01.08.2011 | Titel geändert | 2011/3-28 |
+| § 3 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 4 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 5 Abs. 1, lit. b) | 17.11.2010 | 24.01.2011 | geändert | 2010/5-28 |
+| § 5 Abs. 1, lit. c) | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 5 Abs. 1, lit. d) | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 5 Abs. 1, lit. e) | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 5 Abs. 1, lit. f) | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 5 Abs. 1, lit. g) | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 5 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 6 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 7 | 11.03.2009 | 01.05.2009 | aufgehoben | 2009 S. 88 |
+| § 8 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 9 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 11 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 11 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 11 Abs. 3 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 12 Abs. 3, lit. b) | 17.11.2010 | 24.01.2011 | geändert | 2010/5-28 |
 | § 14 | 17.11.2010 | 24.01.2011 | aufgehoben | 2010/5-28 |
 | § 14 Abs. 1, lit. a) | 11.03.2009 | 01.05.2009 | aufgehoben | 2009 S. 88 |
 | § 14 Abs. 1, lit. b) | 11.03.2009 | 01.05.2009 | aufgehoben | 2009 S. 88 |
 | § 15 Abs. 1 | 17.11.2010 | 24.01.2011 | geändert | 2010/5-28 |
 | § 15 Abs. 2 | 17.11.2010 | 24.01.2011 | geändert | 2010/5-28 |
+| § 15 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 
 [^1]: SR 142.20
-[^2]: SAR 122.400
+[^2]: SAR 122.600
 [^3]: SR 142.201
 [^4]: SR 142.209
