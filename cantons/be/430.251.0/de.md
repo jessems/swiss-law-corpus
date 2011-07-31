@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/116674/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/116686/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -23,29 +23,23 @@ beschliesst:
 Art. 1
 Geltungsbereich
 Diese Verordnung gilt für Personen, die dem LAG unterstellt sind.
-Art. 1a [Eingefügt am 8. 4. 2009]
+Art. 1a [Fassung vom 25. 5. 2011]
 Abweichende Bestimmungen für einzelne Schulen
-1 Die Anstellungsverhältnisse an folgenden Schulen sind der Personalgesetzgebung des Kantons
+1 Die Anstellungsverhältnisse des Inforama sind der Personalgesetzgebung des Kantons unterstellt.
+2 Die Anstellungsverhältnisse der Höheren Fachschule für Holz in Biel sind der Personalgesetzgebung
 
-unterstellt:
-a
+des Kantons unterstellt, soweit nicht die besonderen Bestimmungen der Fachhochschulgesetzgebung des
+Kantons Anwendung finden.
+3 Die Anstellungsverhältnisse an folgenden vom Kanton subventionierten Berufsfachschulen und höheren
 
-Inforama,
-
-b
-
-Höhere Fachschule für Holz (technikerschulen hf holz biel).
-
-2 Die Anstellungsverhältnisse an folgenden vom Kanton subventionierten Berufsfachschulen und höheren
-
-Fachschulen sind dem Privatrecht unterstellt, wobei die Anstellungsbedingungen in einem vom Mittelschulund Berufsbildungsamt zu genehmigenden Reglement festzuhalten sind: [Fassung vom 3. 3. 2010]
+Fachschulen sind dem Privatrecht unterstellt, wobei die Anstellungsbedingungen in einem vom Mittelschulund Berufsbildungsamt zu genehmigenden Reglement festzuhalten sind:
 a
 
 Gartenbauschule Hünibach,
 
 b
 
-Berufsfachschule für medizinische Assistenzberufe be-med AG, [Fassung vom 3. 3. 2010]
+Berufsfachschule für medizinische Assistenzberufe be-med AG,
 
 c
 
@@ -61,7 +55,7 @@ Pflegeassistenzkurse des Schweizerischen Roten Kreuzes, Kantonalverband Bern,
 
 f
 
-Akademie für Erwachsenenbildung Schweiz. [Eingefügt am 3. 3. 2010]
+Akademie für Erwachsenenbildung Schweiz.
 
 Art. 2
 Zuständigkeiten der Behörden
@@ -79,8 +73,8 @@ Kündigungsfristen die Bestimmungen der Personalgesetzgebung gelten.
 Art. 4
 Regelungen für Lehrkräfte
 Die Regelungen für Lehrkräfte gelten unter Vorbehalt abweichender Bestimmungen auch für andere
-
 Personen gemäss Artikel 2 Absatz 2 LAG.
+
 2. Anstellungsverhältnis
 2.1 Entstehung und Dauer des Anstellungsverhältnisses
 Art. 5 [Fassung vom 7. 11. 2007]
@@ -304,6 +298,7 @@ teilweise Finanzierung einer Weiterbildung bewilligen.
 2 Sie kann Dritte mit der Organisation von Bewerbungstrainings sowie von Gruppen- oder
 
 Einzeloutplacements beauftragen.
+
 3 Bei Bedarf können weitere flankierende Massnahmen bewilligt werden.
 4 Die Erziehungsdirektion regelt das Nähere durch Verordnung.
 
@@ -363,9 +358,9 @@ den gemäss Artikel 19 Absatz 2 zuständigen Anstellungsbehörden.
 
 2.2.5 Ergänzendes Recht
 Art. 25
+
 Artikel 16 StvV kommt ergänzend zur Anwendung.
 3. Gehaltssystem
-
 3.1 Grundsätzliches
 Art. 26
 Gehalts- und Vorstufen
@@ -431,6 +426,7 @@ Monates entsprechend angehoben. [Fassung vom 3. 3. 2010]
 Sicherstellung des Unterrichts, bei Mangel an Lehrkräften und zur Rekrutierung von Spezialistinnen und
 Spezialisten durch Verordnung. [Eingefügt am 3. 3. 2010]
 Art. 30
+
 Erfahrung
 1 Die Erfahrung innerhalb und ausserhalb des Berufs wird beim Eintritt oder Wiedereintritt in den
 
@@ -504,7 +500,6 @@ jedoch bis zum Ende der Anstellung.
 
 worden ist, wird das volle Gehalt nach Eintritt der Arbeitsunfähigkeit für weitere 20 Arbeitstage
 ausgerichtet.
-
 6 Vorbehalten bleibt die Einstellung und Rückforderung des Gehalts, wenn eine Lehrkraft sich weigert,
 
 sich durch eine Vertrauensärztin oder einen Vertrauensarzt untersuchen zu lassen, oder wenn sie die
@@ -560,8 +555,8 @@ Ergänzendes Recht
 Für Familienzulagen [Fassung vom 17. 9. 2008] und für Betreuungszulagen sowie für Treueprämien gelten
 die Bestimmungen der Personalgesetzgebung.
 4.2 Entschädigung für Fahrkosten und andere Spesen
-Art. 39
 
+Art. 39
 Die Erziehungsdirektion regelt die Entschädigung von Fahrkosten und anderen Spesen durch
 Verordnung.
 5. Arbeitszeit und Beschäftigungsgrad
@@ -619,8 +614,8 @@ Beschäftigungsgrad versuchsweise durch alternative Modelle festgelegt wird.
 2 Sie regelt das Nähere durch Verordnung.
 
 Art. 45
-Abgeltung für Klassenlehrkräfte
 
+Abgeltung für Klassenlehrkräfte
 1 Die Tätigkeit als Klassenlehrkraft der Volksschule und des Kindergartens wird mit einer Lektion pro
 
 Woche abgegolten.
@@ -754,6 +749,7 @@ Auswerten des Unterrichts.
 2 Die Lehrkräfte gestalten den Unterricht so, dass die Lernziele erreicht und Lernprozesse ermöglicht
 
 werden.
+
 3 Sie beurteilen die Schülerinnen und Schüler sowie die Lernenden. Die Beurteilung dient der Analyse,
 
 der Diagnose, der Förderung des Lernens und der Selektion.
@@ -810,10 +806,10 @@ Anteil an der Jahresarbeitszeit
 1 Für das Unterrichten, das Erziehen, das Beraten und das Begleiten sind rund 85 Prozent und für die
 
 Mitarbeit und die Zusammenarbeit rund 12 Prozent der Jahresarbeitszeit einzusetzen.
+
 2 Für die Weiterbildung sind rund drei Prozent der Jahresarbeitszeit einzusetzen. Die Schulleitung kann
 
 die Lehrkräfte zur Weiterbildung in diesem Rahmen verpflichten.
-
 3 Die Schulleitungen der Schulen der Sekundarstufe II und der höheren Fachschulen können im Interesse
 
 der gesamten Schule oder der einzelnen Lehrkraft Differenzierungen in der Gewichtung der verschiedenen
@@ -882,7 +878,6 @@ Vorgehen bei Differenzen
 
 unzutreffend oder unkorrekt betrachten, können innert zehn Tagen nach dem Gespräch eine Überprüfung
 verlangen. Diese Überprüfung erfolgt im Rahmen einer Aussprache, deren Ergebnis schriftlich festzuhalten
-
 ist.
 2 Die Überprüfung gemäss Absatz 1 erfolgt
 
@@ -942,6 +937,7 @@ Weiterbildungsveranstaltung tätig sind, übernimmt der Kanton grundsätzlich di
 Stellvertretungskosten. Erhalten sie für die Veranstaltungsleitung ein Honorar, so haben sie die
 Stellvertretungskosten bis höchstens zur Hälfte des erhaltenen Honorars zurückzuerstatten.
 Art. 72
+
 Übrige Weiterbildungsveranstaltungen
 1 Für die übrigen Weiterbildungsveranstaltungen kann der Kanton je nach Massgabe des dienstlichen
 
@@ -1011,12 +1007,11 @@ der Kindergärten. [Fassung vom 3. 3. 2010]
 
 Ablehnung der Gesuche um Bildungsurlaube von Lehrkräften der Sekundarstufe II und der höheren
 Fachschulen, die im deutschsprachigen Kantonsteil unterrichten.
+
 3 Die Kommission für Bildungsurlaube für den französischsprachigen Kantonsteil beantragt der
 
 französischsprachigen Abteilung des Amtes für Kindergarten, Volksschule und Beratung [Fassung vom 3.
-
 3. 2010] oder der zuständigen Abteilung des Mittelschul- und Berufsbildungsamtes die Bewilligung oder
-
 Ablehnung der Gesuche um Bildungsurlaube von im französischsprachigen Kantonsteil unterrichtenden
 Lehrkräften.
 Art. 76
@@ -1155,8 +1150,8 @@ Tätigkeit als Lehrkraft nicht vereinbar sind.
 melden sowie über Tatsachen zu informieren, welche eine Bewilligungspflicht begründen können. Einer
 gesetzlichen Schweigepflicht unterliegende oder besonders schützenswerte Daten sind nicht
 offenzulegen.
-Art. 86
 
+Art. 86
 Bewilligungspflicht
 1 Meldepflichtige Nebenbeschäftigungen müssen durch die Anstellungsbehörde bewilligt werden.
 
@@ -1234,8 +1229,8 @@ Schulleitungspool
 1 Für die Erfüllung der Schulleitungsaufgaben besteht ein Schulleitungspool in
 
 Beschäftigungsgradprozenten. Für die Leitung des Spezialunterrichts der Volksschule und des
-Kindergartens besteht ein separater Pool.
 
+Kindergartens besteht ein separater Pool.
 2 Die Berechnungsgrundlagen für den Schulleitungspool und für den Pool für die Leitung des
 
 Spezialunterrichts sowie die Grundsätze zur Nutzung und Verteilung der den Pools zugewiesenen
@@ -1321,6 +1316,7 @@ das Mittelschul- und Berufsbildungsamt die Schulleitungsfunktionen eine Gehaltsk
 
 Gehaltsklasse und die gleichen Vor- und Gehaltsstufen, die für sie als Lehrkraft gelten. Sind Lehrkräfte für
 ihre Lehrtätigkeit in verschiedene Gehaltsklassen eingestuft, gilt die höhere Gehaltsklasse.
+
 4 Für Personen, die nicht über eine Lehrbefähigung der betreffenden Stufe verfügen und eine Funktion in
 
 der Schulleitung oder in der Schuladministration einer Schule der Sekundarstufe II oder einer höheren
@@ -1381,8 +1377,8 @@ b
 ihr Abzug vom Grundgehalt gemäss Anhang 1 mit Inkrafttreten dieser Verordnung ändert.
 
 Art. 102
-Vorstufenabzug bei Schulleitungsfunktionen
 
+Vorstufenabzug bei Schulleitungsfunktionen
 Der Abzug von zehn Prozent vom Grundgehalt bei Stelleninhaberinnen und Stelleninhabern von
 Schulleitungsfunktionen gemäss Anhang 2 Buchstabe a, die keine anerkannte Ausbildung für
 Schulleitungen abgeschlossen haben, erfolgt ab dem 1. August 2010.
@@ -1423,6 +1419,7 @@ Anhang 2
 Zu Artikel 95 Absatz 1
 Einstufung der Schulleitungsfunktion in Gehaltsklassen
 a) Schulleitung (Gesamtverantwortung) [Fassung vom 3. 3. 2010]
+
 Schultyp
 
 Gehaltsklasse
@@ -2102,3 +2099,6 @@ b
 
 ihnen mit Inkrafttreten dieser Änderung die Berufserfahrung in Institutionen zur
 Betreuung, Erziehung und Bildung im Sinne von Artikel 30 angerechnet werden kann.
+
+25.5.2011 V
+über die Berner Fachhochschule, BAG 11–49 (II.), in Kraft am 1. 8. 2011
