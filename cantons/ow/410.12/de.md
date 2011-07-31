@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.12"
 title: "Verordnung über das Anstellungsverhältnis der Lehrpersonen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/69801/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/69803/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13704"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 Verordnung
 über das Anstellungsverhältnis der Lehrpersonen
 (Lehrpersonenverordnung)
-vom 25. April 20081
+vom 25. April 2008 1
 
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 36 und 120 des Bildungsgesetzes vom 16. März 20062,
+gestützt auf Artikel 36 und 120 des Bildungsgesetzes vom 16. März 2006 2,
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -33,8 +33,8 @@ Anwendbare Vorschriften
 
 Soweit diese Verordnung keine abweichenden Bestimmungen enthält,
 richtet sich das Anstellungsverhältnis nach Artikel 32 ff. des
-Staatsverwaltungsgesetzes3, nach Artikel 26 bis 35 sowie 92 des
-Bildungsgesetzes4 und nach der Personalverordnung5.
+Staatsverwaltungsgesetzes 3, nach Artikel 26 bis 35 sowie 92 des
+Bildungsgesetzes 4 und nach der Personalverordnung 5.
 
 II. Lehrbewilligung und beruflicher Auftrag
 Art. 3
@@ -45,7 +45,7 @@ Lehrbewilligung
 
 Die Lehrbewilligung wird vom Bildungs- und Kulturdepartement zuhanden
 der Anstellungsinstanz in allgemeiner Form für jene Fälle erteilt, in welchen
-die Anforderungen gemäss Art. 27 Abs. 1 und 2 des Bildungsgesetzes6
+die Anforderungen gemäss Art. 27 Abs. 1 und 2 des Bildungsgesetzes 6
 erfüllt sind.
 2
 
@@ -77,9 +77,10 @@ erbracht wird.
 
 ABl 2008, 749; geändert durch die AB über Anpassungen im Lohnsystem des
 Staatspersonals und der Lehrpersonen vom 9. September 2008, in Kraft seit 1. Januar
-2009 (ABl 2008, 1503), und die AB über Anpassungen im Lohnsystem des
-Staatspersonals und der Lehrpersonen vom 21. September 2010, in Kraft seit
-1. Januar 2011 (ABl 2010, 1842)
+2009 (ABl 2008, 1503), die AB über Anpassungen im Lohnsystem des Staatspersonals
+und der Lehrpersonen vom 21. September 2010, in Kraft seit 1. Januar 2011 (ABl
+2010, 1841), und den Nachtrag vom 28. Oktober 2010, in Kraft seit 1. August 2011
+(ABl 2010, 2122)
 GDB 410.1
 GDB 130.1
 GDB 410.1
@@ -813,7 +814,7 @@ Art. 39
 Stellenausschreibung
 
 Offene Stellen werden grundsätzlich durch das Personalamt (für die
-kantonalen Schulen) oder die Schulleitung (für die Schulen der Einwohnergemeinden) gemäss Art. 8 der Personalverordnung7 ausgeschrieben.
+kantonalen Schulen) oder die Schulleitung (für die Schulen der Einwohnergemeinden) gemäss Art. 8 der Personalverordnung 7 ausgeschrieben.
 Art. 40
 
 Anstellungsinstanz
@@ -871,10 +872,11 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 a. die Verordnung über den Kindergarten und die Volksschule
-(Schulverordnung) vom 30. Juni 19788,
+(Schulverordnung) vom 30. Juni 1978 8,
 b. Art. 28, 28a, 28b, 28c, 28d, 29, 29a, 29b und 30 der Verordnung über die
-Kantonsschule vom 11. Oktober 19849,
-
+Kantonsschule vom 11. Oktober 1984 9,
+c. die Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer an
+der Kantonsschule vom 14. Mai 1985 10,
 7
 8
 9
@@ -888,17 +890,15 @@ Lehrpersonenverordnung
 
 410.12
 
-c. die Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer an
-der Kantonsschule vom 14. Mai 198510,
 d. die Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer an
-der kantonalen Berufsschule vom 10. Januar 198911,
+der kantonalen Berufsschule vom 10. Januar 1989 11,
 e. der Erziehungsratsbeschluss betreffend die Lehrerpflichtstunden und
-Lektionsdauer vom 30. November 198812.
+Lektionsdauer vom 30. November 1988 12.
 Art. 44
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.13
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 13
 
 10
 11
@@ -1014,16 +1014,25 @@ mit bildungsfernen Schichten,
 Begabtenförderung
 
 Bei Lehrpersonen für integrative Förderung reduziert sich die Unterrichtsverpflichtung je zu betreuende Klasse um eine halbe Lektion.
-2.8 Lehrperson für die Kantonsschule
-Unterrichtsverpflichtung:
+2.8 Lehrperson für die Kantonsschule 14
+Unterrichtsverpflichtung am Untergymnasium (1. und 2. Klasse):
+
+23 Lektionen (Naturlehre)
+25 Lektionen (übrige Fächer)
+
+Unterrichtsverpflichtung am Obergymnasium (3. bis 6. Klasse):
+
+21 Lektionen (Chemie, Biologie
+und Physik inkl. Physikanteil im
+Schwerpunktfach PAM)
+25 Lektionen (Sport/Hauswirtschaft)
+23 Lektionen (alle übrigen
+Fächer)
+L 16
+keine
 
 Funktionsstufe:
 Ergänzungen zum beruflichen Auftrag:
-
-23 Lektionen
-25 Lektionen (Turnen, Hauswirtschaft)
-L 16
-keine
 
 2.9 Lehrperson für die Berufsmaturitätsschule
 Unterrichtsverpflichtung:
@@ -1041,17 +1050,23 @@ Unterrichtsverpflichtung:
 Funktionsstufe:
 Ergänzungen zum beruflichen Auftrag:
 
-26 Lektionen
+14
+15
+
+25 15 Lektionen
 L 16
 keine
+
+Fassung von Ziff. 2.8 gemäss Nachtrag vom 28. Oktober 2010
+Geändert durch Nachtrag vom 28. Oktober 2010
 
 Lehrpersonenverordnung
 
 410.12
 
-Anhang 214
+Anhang 2 16
 Entlöhnung nach Funktionsstufen
-1. Funktionsstufen Lehrpersonen15
+1. Funktionsstufen Lehrpersonen 17
 LohnLohnErfahrungsminimum minimum
 lohnanteil
 2010
@@ -1464,18 +1479,6 @@ L 12
 
 0.80 %
 
-14
-15
-
-Fassung von Anhang 2 gemäss AB über die Anpassungen im Lohnsystem des
-Staatspersonals und der Lehrpersonen vom 9. September 2008
-Fassung von Anhang 2 Ziff. 1 gemäss AB über Anpassungen im Lohnsystem des
-Staatspersonals und der Lehrpersonen vom 21. September 2010
-
-Lehrpersonenverordnung
-
-410.12
-
 L 13
 
 25
@@ -1487,6 +1490,18 @@ L 13
 1.68 %
 
 0.80 %
+
+16
+17
+
+Fassung von Anhang 2 gemäss AB über die Anpassungen im Lohnsystem des
+Staatspersonals und der Lehrpersonen vom 9. September 2008
+Fassung von Anhang 2 Ziff. 1 gemäss AB über Anpassungen im Lohnsystem des
+Staatspersonals und der Lehrpersonen vom 21. September 2010
+
+Lehrpersonenverordnung
+
+410.12
 
 L 14
 
@@ -1606,10 +1621,6 @@ Lohnentwicklungsmatrix:
 
 Indexwert für beide 100
 
-Lehrpersonenverordnung
-
-410.12
-
 Steigung der Lohnleitlinie:
 
 Person 1: 2,24 Prozent
@@ -1624,8 +1635,12 @@ Lohnentwicklung:
 Person 1: 2,32 Prozent
 Person 2: 1,20 Prozent
 
+Lehrpersonenverordnung
+
 Berechnung je Person
 1 und 2:
+
+410.12
 
 (1,2 Prozent x 100) / 100 = 1,20 Prozent
 
