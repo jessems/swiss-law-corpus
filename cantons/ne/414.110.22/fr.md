@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.22"
 title: "Règlement des études pour les formations à plein temps (quatre ans, voie CFC) de l'Ecole d'arts appliqués du Centre interrégional de formation des Montagnes neuchâteloises"
 lang: "fr"
-version: "2010-09-29"
-source: "https://www.lexfind.ch/tolv/63656/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/63658/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12147"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ Centre interrégional de formation des Montagnes
 neuchâteloises
 
 Etat au
-29 septembre 2010
+er
+1 août 2011
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -84,7 +85,7 @@ Les modalités du concours d'entrée sont fixées dans des directives.
 
 Temps d'essai
 
-Art. 3)6
+Art. 36)
 
 1
 
@@ -103,11 +104,11 @@ résultats intermédiaires obtenus par l'élève.
 
 Si, au terme du temps d'essai, l'élève rencontre des difficultés manifestes, la
 direction de l'EAA peut, sur préavis du conseil de classe et avec l'approbation
-du service des formations postobligatoires (ci-après: SFPO), prolonger le
-temps d'essai jusqu'à la fin du premier semestre. Dans ce cas, la poursuite de
-la formation ne peut être envisagée que si les conditions de promotion prévues
-à l'article 15 du présent règlement sont satisfaites à l'issue du premier
-semestre.
+du service des formations postobligatoires et de l'orientation (ci-après: SFPO),
+prolonger le temps d'essai jusqu'à la fin du premier semestre. Dans ce cas, la
+poursuite de la formation ne peut être envisagée que si les conditions de
+promotion prévues à l'article 15 du présent règlement sont satisfaites à l'issue
+du premier semestre.
 Obligation de
 fréquentation des
 cours
@@ -165,7 +166,8 @@ Abrogé.
 er
 
 Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
-2010
+er
+2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 Teneur selon A du 22 novembre 2010 (FO 2010 N° 48) avec effet au début de l'année
 scolaire 2010-2011
 er
