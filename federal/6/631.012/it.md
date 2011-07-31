@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110701-it-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° luglio 2011)
+del 4 aprile 2007 (Stato 1° agosto 2011)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -756,14 +756,14 @@ DGD dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 2009 (RU
 531), 23 feb. 2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497), 28 apr. 2010 (RU 2010
 2053), 26 mag. 2010 (RU 2010 2211), dell’O del DFF del 26 mag. 2010 (RU 2010 2307),
 dell’O della DGD del 29 giu. 2010 (RU 2010 2961), 29 lug. 2010 (RU 2010 3443), dal n.
-II dell’O del DFF del 4 ago. 2010 (RU 2010 3503), dai n. I delle O del DGD del 30 ago.
-2010 (RU 2010 3979), del 28 set. 2010 (RU 2010 4479), dell’O del DFF del 14 ott. 2010
-(RU 2010 4607), dai n. I delle O della DGD del 28 ott. 2010 (RU 2010 5015), del
-26 nov. 2010 (RU 2010 5831), delle O del DFF del 13 dic. 2010 (RU 2010 6389), dai n. I
-dell'O della DGD del 29 dic. 2010 (RU 2011 111), del 31 gen. 2011 (RU 2011 489),
-24 feb. 2011 (RU 2011 837), del 29 mar. 2011 (RU 2011 1243), del 28 apr. 2011 (RU
-2011 1749), del 27 mag. 2011 (RU 2011 2353) e del 29 giu. 2011, in vigore dal
-1° lug. 2011 (RU 2011 3329).
+II dell’O del DFF del 4 ago. 2010 (RU 2010 3503), dai n. I delle O del DGD del
+30 ago. 2010 (RU 2010 3979), del 28 set. 2010 (RU 2010 4479), dell’O del DFF del
+14 ott. 2010 (RU 2010 4607), dai n. I delle O della DGD del 28 ott. 2010 (RU 2010
+5015), del 26 nov. 2010 (RU 2010 5831), delle O del DFF del 13 dic. 2010 (RU 2010
+6389), dai n. I dell'O della DGD del 29 dic. 2010 (RU 2011 111), del 31 gen. 2011
+(RU 2011 489), 24 feb. 2011 (RU 2011 837), del 29 mar. 2011 (RU 2011 1243), del
+28 apr. 2011 (RU 2011 1749), del 27 mag. 2011 (RU 2011 2353), del 29 giu. 2011
+(RU 2011 3329) e del 27 lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3717).
 RS 632.10 all.
 
 11
@@ -1144,7 +1144,7 @@ per taglio verde
 1002.
 1003.
 1005.
-1007
+1007.
 
 1008.
 
@@ -1255,7 +1255,7 @@ esenti
 2.—
 1.85
 —.50
-1.50
+2.––
 
 —.60
 
@@ -1265,9 +1265,9 @@ esenti
 
 4.––
 
-5.––
+7.––
 
-3.50
+6.50
 
 20.—
 
@@ -1601,7 +1601,7 @@ Fr. / 100 kg
 peso lordo
 
 10.—
-9.60
+12.––
 
 10.—
 10.—
@@ -3382,7 +3382,6 @@ Paste chimiche di legno, al solfato,
 4703.
 Paste chimiche di legno, al solfato,
 21 00 diverse da quelle per dissoluzione
-
 4705.
 
 Paste chimiche di legno, trattate chimi00 00 camente, termicamente e meccanicamente (CTMP = Chemical
@@ -3448,6 +3447,7 @@ carte e cartoni,
 pannolini e simili
 
 —.10
+—.10
 
 per la fabbricazione
 di cartone di imballaggi
@@ -3479,8 +3479,6 @@ sigarette, cosiddetti
 «hinge lid (HL)»
 
 6.—
-
-—.10
 
 ––.10
 ––.10
