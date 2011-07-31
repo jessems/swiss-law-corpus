@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/113761/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/113765/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -15,14 +15,14 @@ format: "pdf"
 Ordonnance
 sur la Haute école spécialisée bernoise (OHESB)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 57, alinéas 2 et 3 de la loi du 19 juin 2003 sur la Haute école spécialisée bernoise (LHESB)
+vu l'article 57, alinéas 2 et 3 de la loi du 19 juin 2003 sur la Haute école spécialisée bernoise (LHESB)
 [RSB 435.411],
-sur proposition de la Direction de l’instruction publique,
+sur proposition de la Direction de l'instruction publique,
 arrête:
 1. Bases
 Art. 1
-Champ d’application
-1 La présente ordonnance s’applique à la Haute école spécialisée bernoise.
+Champ d'application
+1 La présente ordonnance s'applique à la Haute école spécialisée bernoise.
 2 Elle contient notamment des dispositions sur
 
 a
@@ -35,7 +35,7 @@ les membres de la Haute école spécialisée bernoise,
 
 c
 
-l’organisation,
+l'organisation,
 
 d
 
@@ -47,10 +47,48 @@ les compétences des autorités cantonales,
 
 f
 
-la procédure, les voies de droit et les dispositions pénales.
+la procédure, les voies de droit et la discipline [Teneur du 25. 5. 2011] .
 
+Art. 1a [Introduit le 25. 5. 2011]
+Filières de formation professionnelle supérieure
+1 Dans la mesure où la Haute école spécialisée bernoise propose, sur mandat du canton, des filières de
+
+formation professionnelle supérieure, les dispositions de la législation sur la formation professionnelle, la
+formation continue et l'orientation professionnelle régissent
+a
+
+la formation,
+
+b
+
+l'organisation et les attributions ainsi que
+
+c
+
+le financement de l'offre de prestations.
+
+2 Les conditions d'engagement du personnel de la formation professionnelle supérieure sont soumises à
+
+la législation sur le personnel du canton, pour autant que les dispositions particulières de la législation sur
+la Haute école spécialisée bernoise ne soient pas applicables.
+3 Les conditions d'engagement des enseignants et des enseignantes de la formation professionnelle
+
+supérieure sont régies par les articles 15, 16 à 19, 22b, 24 à 38 et 43 à 46.
+4 L'autorité d'engagement des enseignants et des enseignantes de la formation professionnelle
+
+supérieure est le ou la responsable de département.
+5 Les conditions d'engagement des assistants et des assistantes de la formation professionnelle
+
+supérieure sont régies par les articles 13, lettre c, 39, 40 et 43 à 46.
+6 Les conditions d'engagement des collaborateurs et des collaboratrices scientifiques de la formation
+
+professionnelle supérieure sont régies par les articles 13, lettre c, 41 et 43 à 46.
+7 Les conditions d'engagement des autres collaborateurs et collaboratrices de la formation professionnelle
+
+supérieure sont régies par les articles 13, lettre c et 43 à 46.
 Art. 2
 Statuts, charte
+
 1 La Haute école spécialisée bernoise se dote de statuts et d’une charte.
 2 Les statuts concrétisent les mandats attribués par la loi et l’ordonnance.
 
@@ -79,7 +117,6 @@ approuvés par le recteur ou la rectrice.
 
 canton, il doit être approuvé par le recteur ou la rectrice, sous réserve des compétences en matière
 d’autorisation de dépenses visées à l’article 10 de l’ordonnance du 15 octobre 2003 sur le compte spécial
-
 de la Haute école spécialisée bernoise [RSB 621.13].
 4 Sauf convention contraire, les biens matériels et immatériels financés dans le cadre des mandats
 
@@ -115,6 +152,7 @@ prépondérant ne s’y oppose.
 Art. 7
 Evaluation et développement de la qualité
 La Haute école spécialisée bernoise applique un système de développement de la qualité pour surveiller
+
 et améliorer constamment ses performances en matière d’enseignement, de recherche et de
 développement, de prestations de services et de processus de direction stratégiques et opérationnels.
 3. Membres de la Haute école spécialisée bernoise
@@ -137,7 +175,6 @@ Le Service de conseil des hautes écoles bernoises fournit conseils et informati
 souhaitent être assistées dans l’organisation des études ou de leur carrière, améliorer leur méthode
 d’apprentissage ou d’enseignement, ou surmonter des difficultés personnelles.
 3.2 Personnel
-
 3.2.1 Dispositions générales
 Art. 11
 Catégories
@@ -185,6 +222,7 @@ que pour le rectorat. [Teneur du 12. 3. 2008]
 Art. 13
 Compétences
 1. Engagement
+
 Les autorités d'engagement [Teneur du 15. 10. 2008] sont
 a
 
@@ -208,17 +246,40 @@ département conformément à la législation sur le personnel. [Teneur du 28. 6
 2 Le recteur ou la rectrice fixe le traitement initial des autres collaborateurs et collaboratrices sur
 
 proposition du département compétent et conformément à la législation sur le personnel.
-Art. 15
-Autorisation d’exercer des activités annexes
-1 L’autorisation d’exercer une activité annexe soumise à autorisation est délivrée aux enseignants et
+Art. 14a [Introduit le 25. 5. 2011]
+Engagement à durée déterminée
+Dans la mesure où des chargés et des chargées de cours ainsi que des assistants et des assistantes sont
+engagés pour une durée déterminée, l'article 16, alinéa 2 de la loi du 16 septembre 2004 sur le personnel
+(LPers) [RSB 153.01] ne s'applique pas.
+Art. 15 [Teneur du 25. 5. 2011]
+Activités annexes [Teneur du 25. 5. 2011]
+1 Les activités annexes relevant du domaine de spécialité des enseignants et des enseignantes sont
 
-enseignantes par le recteur ou la rectrice [Teneur du 12. 3. 2008] .
-2 L’autorisation d’exercer une activité annexe soumise à autorisation est délivrée aux autres
+régies par la présente ordonnance.
+2 Les activités annexes extérieures au domaine de spécialité des enseignants et des enseignantes et
 
-collaborateurs et collaboratrices par le supérieur ou la supérieure hiérarchique.
+celles des autres collaborateurs et collaboratrices sont régies par la législation sur le personnel.
+Art. 15a [Introduit le 25. 5. 2011]
+Titres
+1 Ont le droit de porter le titre de professeur ou professeure
+
+a
+
+le recteur ou la rectrice,
+
+b
+
+les responsables de département et
+
+c
+
+les enseignants et les enseignantes engagés à durée indéterminée et dont le degré d'occupation
+est de 50 pour cent au moins.
+
+2 Ce droit s'éteint à la cessation de l'activité dans la Haute école spécialisée bernoise.
+
 3.2.2 Enseignants et enseignantes
 Art. 16
-
 Lieu d’affectation
 1 Le lieu d’affectation des enseignants et des enseignantes est fixé lors de l’engagement.
 2 Les enseignants et les enseignantes peuvent être tenus de travailler dans d’autres lieux de la Haute
@@ -233,6 +294,7 @@ Résiliation de l’engagement
 L’autorité d'engagement [Teneur du 15. 10. 2008] ainsi que les enseignants et les enseignantes peuvent
 résilier l’engagement pour la fin d’un semestre, moyennant un préavis de trois mois. Les parties peuvent
 s’entendre sur un autre terme ou délai de préavis.
+
 Art. 18
 Vacances
 Les enseignants et les enseignantes prennent en règle générale leurs vacances en dehors des périodes
@@ -302,6 +364,7 @@ un préavis de 30 jours.
 3 Dans la législation sur le personnel et sur la Haute école spécialisée bernoise, le taux d’occupation
 
 effectif moyen des cinq dernières années est en principe déterminant pour les dispositions relatives au
+
 taux d’occupation.
 4 Pour le calcul du droit aux vacances, aux jours de congé et à la formation continue et pour la saisie du
 
@@ -329,13 +392,7 @@ d
 l’indemnisation peut être financée par des fonds de tiers.
 
 Art. 23
-Titre
-1 Les enseignants et les enseignantes dont le degré d’occupation dépasse 50 pour cent sont en droit de
-
-porter le titre de professeur ou de professeure.
-2 L’enseignant ou l’enseignante qui cesse son activité à la Haute école spécialisée bernoise perd son droit
-
-de porter le titre de professeur ou de professeure.
+... [Abrogé le 25. 5. 2011]
 Art. 24
 Octroi d’indemnités de fonction
 1 Les enseignants et les enseignantes qui assument des fonctions de direction dans l’enseignement, la
@@ -405,36 +462,35 @@ le prochain congé peut être réduite en conséquence.
 le prochain congé peut être prolongée en conséquence.
 Art. 29
 5. Obligation de rembourser
-1 Si l’enseignant ou l’enseignante quitte le service du canton dans les deux ans suivant le congé, le
+1 Si l'enseignant ou l'enseignante quitte le service du canton pendant le congé ou dans les deux ans
 
-traitement perçu pendant le congé (allocations sociales exclues) doit être remboursé dans les proportions
-suivantes:
+suivant le congé, le traitement perçu pendant le congé (allocations familiales et allocations d'entretien
+exclues) doit être remboursé dans les proportions suivantes: [Teneur du 25. 5. 2011]
 a
 
-100 pour cent s’il ou si elle quitte le service du canton pendant le congé;
+100 pour cent s'il ou si elle quitte le service du canton pendant le congé;
 
 b
 
-50 pour cent s’il ou si elle quitte le service du canton dans l’année qui suit le congé;
+50 pour cent s'il ou si elle quitte le service du canton dans l'année qui suit le congé;
 
 c
 
-25 pour cent s’il ou si elle quitte le service du canton au cours de la deuxième année qui suit le
+25 pour cent s'il ou si elle quitte le service du canton au cours de la deuxième année qui suit le
 congé.
 
-2 L’obligation de rembourser ne s’applique pas en cas de décès ou d’invalidité de l’enseignant ou de
+2 L'obligation de rembourser ne s'applique pas en cas de décès ou d'invalidité de l'enseignant ou de
 
-l’enseignante.
-3 Si l’obligation de rembourser constitue une situation de rigueur particulière pour l’enseignant ou
+l'enseignante.
+3 Si l'obligation de rembourser constitue une situation de rigueur particulière pour l'enseignant ou
 
-l’enseignante, le recteur ou la rectrice peut renoncer totalement ou partiellement au remboursement.
+l'enseignante, le recteur ou la rectrice peut renoncer totalement ou partiellement au remboursement.
 Art. 30
 Activités annexes dans le domaine de spécialité
 1. Définition
 1 Sont considérées comme activités annexes dans le domaine de spécialité les activités qui s’inscrivent
 
 dans le cadre du mandat prévu dans le contrat de travail [Teneur du 15. 10. 2008] de l’enseignant ou de
-
 l’enseignante concernée mais qui ne sont pas directement liées à l’accomplissement de ce mandat et qui
 sont exercées pour l’essentiel par la personne elle-même.
 2 Constituent des activités annexes dans le domaine de spécialité notamment
@@ -481,17 +537,14 @@ scientifiques, artistiques et spécialisées en dehors de la Haute école spéci
 
 Art. 32
 3. Autorisation
-1 Les autres activités annexes, notamment des mandats permanents en matière de conseil ou de
+1 Les activités annexes non mentionnées à l'article 31 sont soumises à l'autorisation du recteur ou de la
 
-formation continue ainsi que des mandats d’administrateur ou d’administratrice et des mandats dans les
-conseils de fondation [Teneur du 17. 12. 2008] , sont soumises à l’autorisation du recteur ou de la rectrice
-[Teneur du 12. 3. 2008] . Les demandes en ce sens doivent être présentées par la voie de service.
-2 Si l’activité annexe mobilise durablement et substantiellement la personne intéressée, il y a
+rectrice, pour autant que le degré d'occupation soit égal ou supérieur à 80 pour cent. Les demandes en ce
+sens doivent être présentées par la voie de service. [Teneur du 25. 5. 2011]
+2 Si l'activité annexe mobilise durablement et substantiellement la personne intéressée, il y a
 
-généralement lieu de réduire son degré d’occupation en conséquence.
-3 Les personnes travaillant à temps partiel ne sont pas soumises aux présentes dispositions pour autant
-
-que leurs activités annexes se déroulent en dehors du temps de travail prévu par l’engagement.
+généralement lieu de réduire son degré d'occupation en conséquence.
+3 ... [Abrogé le 25. 5. 2011]
 4 Les activités annexes ne peuvent pas être exercées au nom de la Haute école spécialisée bernoise.
 
 [Introduit le 17. 12. 2008]
@@ -513,7 +566,6 @@ transmet pour information à l’Office de l’enseignement supérieur [Teneur d
 
 Art. 35
 6. Assurance
-
 Il incombe à l’enseignant ou l’enseignante exerçant une activité annexe de s’assurer contre les risques
 inhérents à cette activité.
 Art. 36
@@ -540,6 +592,7 @@ des locaux sont occupés.
 
 longue durée, l’indemnité doit être fixée par contrat entre le ou la responsable du département et la
 personne exerçant l’activité annexe.
+
 4 L’indemnité peut être calculée sur une base forfaitaire en fonction de valeurs de référence. Le ou la
 
 responsable de département fixe les valeurs de référence.
@@ -547,12 +600,15 @@ responsable de département fixe les valeurs de référence.
 Art. 37 [Teneur du 28. 6. 2006]
 1 Les chargés et les chargées de cours sont des enseignants et des enseignantes assumant un mandat
 
-d’enseignement déterminé qui leur est donné en règle générale pour un semestre ou une année d’études.
-2 Dans des cas motivés, un mandat d’enseignement de durée indéterminée peut être donné.
-3 Les chargés et les chargées de cours sont affectés à une classe de traitement, ou rémunérés par un
+d'enseignement déterminé qui leur est donné en règle générale pour un semestre ou une année d'études.
+2 Dans des cas motivés, un mandat d'enseignement de durée indéterminée peut être donné.
+3 Les chargés et les chargées de cours sont affectés à une classe de traitement ou rémunérés par un
 
-montant forfaitaire ou à la leçon. Le tarif par leçon est de 85 à 260 francs selon la satisfaction des
-exigences pédagogiques et techniques. Ils ne perçoivent ni allocations sociales, ni 13e mois de traitement.
+montant forfaitaire ou à la leçon. Ils ne perçoivent ni allocations d'entretien ni 13e mois de traitement. Le
+versement d'allocations familiales est régi par le droit fédéral. [Teneur du 25. 5. 2011]
+4 Le tarif par leçon est de 85 à 260 francs selon la satisfaction des exigences techniques, didactiques et
+
+méthodologiques. [Introduit le 25. 5. 2011]
 3.2.4 Enseignants et enseignantes invités
 Art. 38
 1 Les enseignants et les enseignantes invités sont des personnes qui exercent provisoirement une activité
@@ -576,32 +632,33 @@ l’assistante.
 
 l’enseignement.
 Art. 40
-Exigences, conditions d’engagement
-1 Les assistants et les assistantes disposent en principe d’une formation en haute école sanctionnée par
+Exigences, conditions d'engagement
+1 Les assistants et les assistantes disposent en principe d'une formation en haute école sanctionnée par
 
 un titre.
-2 Leur engagement est limité à trois ans. L’autorité d'engagement [Teneur du 15. 10. 2008] peut, pour de
+2 Leur engagement est limité à cinq ans [Teneur du 25. 5. 2011] . L'autorité d'engagement [Teneur du 15.
 
-justes motifs, prolonger la durée de l’engagement de deux ans au maximum.
+10. 2008] peut, pour de justes motifs, prolonger la durée de l'engagement de deux ans au maximum.
 3 En règle générale, les assistants et les assistantes prennent leurs vacances en dehors des périodes de
 
 cours.
-4 Chacune des parties peut résilier l’engagement pour la fin d’un mois, moyennant les délais de préavis
+4 Chacune des parties peut résilier l'engagement pour la fin d'un mois, moyennant les délais de préavis
 
 suivants:
 a
 
-un mois lorsque l’engagement a duré un an au maximum;
+un mois lorsque l'engagement a duré un an au maximum;
 
 b
 
-deux mois lorsque l’engagement a duré plus d’un an.
+deux mois lorsque l'engagement a duré plus d'un an.
 
 3.2.6 Collaborateurs et collaboratrices scientifiques
 Art. 41
 1 Les collaborateurs et les collaboratrices scientifiques participent à des projets s’intéressant à la
 
 recherche, au développement et aux prestations de service ainsi qu’à d’autres champs d’activité.
+
 2 La durée de l’engagement n’est en règle générale pas limitée.
 
 3.2.7 Assistants et assistantes auxiliaires
@@ -668,6 +725,7 @@ doivent être financés au moyen du compte de contributions de tiers corresponda
 
 est financé par des contributions de tiers que pour les collaborateurs et collaboratrices dont le traitement
 est financé par des fonds publics.
+
 Art. 46
 Résiliation de l’engagement
 1 Les deux parties peuvent résilier l’engagement pour la fin d’un mois. Les délais de préavis suivants
@@ -699,16 +757,7 @@ Quiconque désire étudier et passer des examens à la Haute école spécialisé
 conditions d’admission et être immatriculé.
 3.3.2 Admission aux études de bachelor ou de master [Teneur du 28. 6. 2006]
 Art. 48
-Préinscription
-1 Quiconque veut s’immatriculer à la Haute école spécialisée bernoise doit se préinscrire dans les délais
-
-auprès d’un département.
-2 Quiconque se préinscrit simultanément dans plusieurs hautes écoles spécialisées doit le préciser.
-3 L’obligation de préinscription s’applique également aux étudiants et aux étudiantes déjà immatriculés qui
-
-désirent changer de filière en cours d’études.
-4 Les préinscriptions hors délais sont prises en compte en présence de justes motifs.
-
+... [Abrogé le 25. 5. 2011]
 Art. 49 [Teneur du 12. 3. 2008]
 Admission aux études de bachelor [Teneur du 12. 3. 2008]
 1 L’admission aux études de bachelor est régie par la législation fédérale. L’alinéa 2 et l’article 58 sont
@@ -718,7 +767,6 @@ réservés.
 
 chaque type d’études, les professions apparentées et les filières équivalant aux formations préalables
 prévues par la législation fédérale.
-
 Art. 50 à 52
 ... [Abrogés le 12. 3. 2008]
 Art. 53
@@ -738,6 +786,7 @@ Examen d’aptitude [Teneur du 12. 3. 2008]
 Le conseil de l’école fixe, dans un règlement soumis à l’approbation de la Direction de l’instruction
 publique, le contenu et les modalités des examens d’aptitude prévus par la législation fédérale pour
 l’admission aux études de bachelor.
+
 Art. 56 [Teneur du 12. 3. 2008]
 Reconnaissance d’études [Teneur du 12. 3. 2008]
 La reconnaissance d’études suivies dans d’autres institutions de formation est fixée dans les règlements
@@ -751,10 +800,12 @@ Art. 57
 Immatriculation
 L’immatriculation s’effectue par l’intermédiaire du recteur ou de la rectrice.
 Art. 58
-Restriction d’admission
+Restriction d'admission
 1. Définition
-1 Il y a restriction d’admission lorsque dans une filière d’études, le nombre de places est fixé.
-2 La fixation d’une restriction d’admission présuppose que
+1 Il y a restriction d'admission lorsque dans un département, un domaine de spécialité ou une filière
+
+d'études, le nombre de places est fixé. [Teneur du 25. 5. 2011]
+2 La fixation d'une restriction d'admission présuppose que
 
 a
 
@@ -762,39 +813,46 @@ la Haute école spécialisée bernoise ait pris les dispositions propres à évi
 
 b
 
-les moyens financiers du canton ne permettent pas d’améliorer la capacité d’accueil et que
+les ressources du canton et de la Haute école spécialisée bernoise ne permettent pas
+d'améliorer la capacité d'accueil et que [Teneur du 25. 5. 2011]
 
 c
 
 la formation ne puisse plus être assurée autrement dans des conditions satisfaisantes.
 
-3 Le Conseil-exécutif fixe le nombre de places pour la filière d’études concernée, sur proposition de la
+3 Le Conseil-exécutif fixe le nombre de places pour le département, le domaine de spécialité ou la filière
 
-Direction de l’instruction publique.
-4 La Direction de l’instruction publique entend au préalable le recteur ou la rectrice et le département.
-5 La restriction d’admission est fixée pour une année d’études.
+d'études concernés, sur proposition de la Direction de l'instruction publique. [Teneur du 25. 5. 2011]
+4 La Direction de l'instruction publique entend au préalable le recteur ou la rectrice et le département.
+5 La restriction d'admission est fixée pour une année d'études.
 
 Art. 59
 2. Mesures
-Tous les moyens permettant aux candidats et aux candidates d’accéder à des filières d’études menacées
-
-de restrictions d’admission doivent être mis en œuvre, pour autant que le financement puisse être assuré
-et que la qualité de l’enseignement reste acceptable.
+Tous les moyens permettant aux candidats et aux candidates d'accéder à des départements, domaines
+de spécialité et filières d'études menacés [Teneur du 25. 5. 2011] de restrictions d'admission doivent être
+mis en œuvre, pour autant que le financement puisse être assuré et que la qualité de l'enseignement reste
+acceptable.
 Art. 60
-3. Immatriculation en cas de restrictions d’admission
-1 Dans les filières d’études pour lesquelles des restrictions d’admission ont été fixées, les places sont
+3. Immatriculation en cas de restrictions d'admission
+1 Dans les départements, domaines de spécialité et filières d'études pour lesquels [Teneur du 25. 5. 2011]
 
-attribuées en fonction des aptitudes des candidats et des candidates.
+des restrictions d'admission ont été fixées, les places sont attribuées en fonction des aptitudes des
+candidats et des candidates.
 2 La procédure permettant de déterminer ces aptitudes consiste en un examen organisé dans la branche
 
-considérée avant ou après l’admission.
+considérée avant ou après l'admission.
 3 Elle est prescrite sur le plan du contenu par les départements et coordonnée par la direction de la haute
 
-école spécialisée. Sur proposition de cette dernière, le conseil de l’école édicte un règlement approuvé par
-la Direction de l’instruction publique.
+école spécialisée. Sur proposition de cette dernière, le conseil de l'école édicte un règlement approuvé par
+la Direction de l'instruction publique.
 3.3.3 ... [Abrogé le 28. 6. 2006]
-Art. 61
-... [Abrogé le 28. 6. 2006]
+Art. 61 [Teneur du 25. 5. 2011]
+Admission après exclusion définitive
+Peut être admis dans la même filière d'études après une exclusion définitive dans une autre haute école
+spécialisée, à l'expiration d'un délai de deux ans, quiconque peut attester d'une activité professionnelle de
+
+deux ans dans le domaine de spécialité de la filière de formation. Les autres conditions d'admission sont
+réservées.
 3.3.4 Règlement-cadre pour les attestations de compétence [Teneur du 28. 6. 2006]
 Art. 62
 Le conseil de l’école édicte un règlement-cadre pour les attestations de compétence [Teneur du 28. 6.
@@ -839,7 +897,6 @@ bernoise.
 4 Au surplus, l’ordonnance du 2 juillet 1980 concernant les indemnités journalières et de déplacement des
 
 membres des commissions cantonales est applicable [RSB 152.256]. [Teneur du 28. 6. 2006]
-
 4.3 Année d'études
 Art. 66 [Teneur du 28. 6. 2006]
 1 L’année d’études commence le 1er août et se termine le 31 juillet de l’année suivante. Elle se compose
@@ -854,6 +911,7 @@ et tient compte des efforts de coordination interrégionale. Les besoins particu
 peuvent être pris en considération. Le recteur ou la rectrice fixe la structure de l’année d’études.
 5. Plan de développement et financement
 5.1 Dispositions générales
+
 Art. 67
 Principe
 1 Le plan de développement de la haute école spécialisée tient compte du programme de législature et du
@@ -958,54 +1016,60 @@ compris les coûts indirects.
 3 Le ou la responsable du cours de formation continue fixe le montant de la taxe avec le ou la
 
 responsable de département.
-Art. 77
+Art. 77 [Teneur du 25. 5. 2011]
 Auditeurs et auditrices
 Les auditeurs et les auditrices sont des personnes qui fréquentent certains cours pour lesquels elles
-manifestent un intérêt. Elles s’acquittent de 100 francs par heure de cours hebdomadaire sur un semestre.
-Art. 78
-Tarifs des prestations de service de droit public
-L’approbation des tarifs fixés pour les prestations de service de droit public est dévolue à la Direction de
-l’instruction publique.
+manifestent un intérêt. Elles s'acquittent de 150 francs par heure de cours hebdomadaire sur une base
+semestrielle, mais au maximum de 1200 francs par semestre.
+Art. 78 [Teneur du 25. 5. 2011]
+Taxes pour les prestations de service de droit public [Teneur du 25. 5. 2011]
+Le conseil de l'école fixe les taxes pour les prestations de service de droit public.
 5.3 Pour mille du salaire
 Art. 79 [Teneur du 13. 4. 2005]
-1 A l’exception des assistants et des assistantes auxiliaires immatriculés comme étudiants et étudiantes,
+
+1 A l'exception des assistants et des assistantes auxiliaires immatriculés comme étudiants et étudiantes,
 
 les collaborateurs et les collaboratrices de la Haute école spécialisée bernoise versent une redevance
 annuelle correspondant à un pour mille de leur traitement annuel (13e mois compris, mais allocations
-sociales exclues) pour contribuer au financement des institutions sociales, culturelles et sportives
-désignées dans les statuts de l’école.
+familiales et allocations d'entretien [Teneur du 25. 5. 2011] exclues) pour contribuer au financement des
+institutions sociales, culturelles et sportives désignées dans les statuts de l'école.
 2 Les étudiants et les étudiantes versent une redevance de 24 francs par semestre pour les institutions
 
-sociales, culturelles et sportives désignées dans les statuts de l’école.
+sociales, culturelles et sportives désignées dans les statuts de l'école.
 5.3a Legs et fondations non autonomes [Introduit le 12. 3. 2008]
 Art. 79a [Introduit le 12. 3. 2008]
 Le conseil de l’école édicte un règlement pour chaque legs et fondation non autonome au sens de l’article
 55 LHESB [RSB 435.411], en le portant à la connaissance de la Direction de l’instruction publique.
-6. Procédure, voies de droit et dispositions pénales
+6. Procédure, voies de droit et dispositions disciplinaires [Teneur du 25. 5. 2011]
 Art. 80
 Composition, désignation des membres et statut
 1 La commission de recours de la Haute école spécialisée est composée de cinq membres disposant du
 
-droit de vote. Elle est présidée par un membre possédant une formation juridique et n’appartenant pas à la
+droit de vote. Elle est présidée par un membre possédant une formation juridique et n'appartenant pas à la
 Haute école spécialisée bernoise.
 2 Les autres membres sont
 
 a
 
-trois enseignants ou enseignantes et
+deux enseignants ou enseignantes, [Teneur du 25. 5. 2011]
 
 b
 
-un étudiant ou une étudiante.
+un assistant ou une assistante ou un collaborateur ou une collaboratrice scientifique et [Teneur
+du 25. 5. 2011]
 
-3 Le conseil de l’école désigne les membres et le président ou la présidente de la commission de recours
+c
+
+un étudiant ou une étudiante. [Ancienne lettre b]
+
+3 Le conseil de l'école désigne les membres et le président ou la présidente de la commission de recours
 
 pour trois ans. Leur mandat est renouvelable.
 4 Si nécessaire, la commission de recours peut faire appel à des spécialistes ne disposant pas du droit de
 
 vote. La direction de la haute école spécialisée propose un choix de spécialistes en tenant compte de
 manière appropriée des différents départements.
-5 Elle ne reçoit pas d’instructions des autres organes de la Haute école spécialisée bernoise.
+5 Elle ne reçoit pas d'instructions des autres organes de la Haute école spécialisée bernoise.
 
 Art. 81
 Quorum et prise de décision
@@ -1015,11 +1079,41 @@ Quorum et prise de décision
 4 Il ou elle désigne les spécialistes auxquels il faut faire appel.
 
 Art. 82
-
 Règlement
 Le conseil de l’école édicte un règlement concernant la commission de recours, qui est soumis à
 l’approbation de la Direction de l’instruction publique. Celui-ci fixe en particulier le mode de travail de la
 commission ainsi que l’indemnisation du président ou de la présidente et des autres membres.
+Art. 82a [Introduit le 25. 5. 2011]
+Droit disciplinaire
+1 Il y a infraction au règlement disciplinaire lorsque des étudiants ou des étudiantes contreviennent aux
+
+règlements internes ou aux règlements d'études ou enfreignent, pendant leurs études, les interdictions ou
+prescriptions légales.
+2 En cas d'infraction mineure au règlement disciplinaire ou au principe d'intégrité de la science, le ou la
+
+responsable de département compétents peut donner un avertissement à la personne fautive.
+
+3 En cas d'infractions graves ou répétées au règlement disciplinaire ou au principe d'intégrité de la
+
+science, le recteur ou la rectrice peut décider
+a
+
+d'exclure de certains cours la personne fautive et lui interdire d'utiliser certaines installations de la
+Haute école spécialisée bernoise pour une durée d'un ou plusieurs semestres, ces deux
+sanctions pouvant être cumulées;
+
+b
+
+d'exclure temporairement ou définitivement la personne fautive de la Haute école spécialisée
+bernoise.
+
+4 Si les circonstances l'exigent, le recteur ou la rectrice peut décider, en complément ou en remplacement
+
+des sanctions prévues à l'alinéa 3, de prendre d'autres mesures propres à maintenir la bonne marche de
+la haute école.
+5 D'autres mesures juridiques comme l'engagement d'une poursuite pénale ou le retrait de titres sont
+
+réservées.
 7. Dispositions transitoires et dispositions finales
 Art. 83
 1 Le transfert de l’ancien au nouveau système de rémunération conformément à l’article 18 en corrélation
@@ -1058,6 +1152,7 @@ abrogées.
 Art. 87
 Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er juillet 2004.
+
 2 Les articles 22 (temps de travail) et 72, alinéa 1 (taxe d’études, études sanctionnées par un diplôme)
 
 entrent en vigueur le 1er septembre 2004. Les articles 67 et 110, alinéa 1 de l’ordonnance du 13 janvier
@@ -1066,7 +1161,6 @@ entrent en vigueur le 1er septembre 2004. Les articles 67 et 110, alinéa 1 de l
 
 vigueur le 1er décembre 2004.
 Berne, le 5 mai 2004
-
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
@@ -1085,15 +1179,17 @@ ROB 06–100 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2007
 12.3.2008 O
 ROB 08–36; en vigueur dès le 1. 6. 2008
 Dispositions transitoires
-1. La Direction de l’instruction publique statue sur les demandes d’exercer une activité annexe
+1. La Direction de l'instruction publique statue sur les demandes d'exercer une activité annexe
 soumise à autorisation, déposées par des enseignants ou des enseignantes avant le 1er juin
 2008.
-2. Les soldes horaires antérieurs au 1er juin 2008 peuvent faire l’objet d’une indemnisation
-financière selon l’article 22b.
-3. Le conseil de l’école exerce la compétence visée à l’article 49, alinéa 2 la première fois en
-prévision du début de l’année d’études 2008/2009. Les dispositions actuelles restent applicables
-jusqu’à la fin de l’année d’études 2007/2008.
+2. Les soldes horaires antérieurs au 1er juin 2008 peuvent faire l'objet d'une indemnisation
+financière selon l'article 22b.
+3. Le conseil de l'école exerce la compétence visée à l'article 49, alinéa 2 la première fois en
+prévision du début de l'année d'études 2008/2009. Les dispositions actuelles restent applicables
+jusqu'à la fin de l'année d'études 2007/2008.
 15.10.2008 O
 ROB 08–114 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2009
 17.12.2008 O
 ROB 09–12 (II.); O sur l'Université (OUni); en vigueur dès le 1. 1. 2009
+25.5.2011 O
+ROB 11–49; en vigueur dès le 1. 8. 2011
