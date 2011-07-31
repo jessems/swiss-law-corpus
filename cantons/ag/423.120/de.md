@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.120"
 title: "Dekret über die Mittelschulen"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/5633/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/5635/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1489"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über die Mittelschulen (Mittelschuldekret)
-Vom 20. Oktober 2009 (Stand 1. Juli 2011)
+Vom 20. Oktober 2009 (Stand 1. August 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 33 des Schulgesetzes vom 17. März 1981 1),
@@ -190,32 +190,43 @@ erlangt die Maturität.
 § 17
 Übertritt ans Gymnasium
 1
-Der Regierungsrat regelt den Übertritt von der Handelsmittelschule und der
-Fachmittelschule ans Gymnasium.
+Der Regierungsrat regelt den
+Gymnasium. 2)
+
+Übertritt
+
+von
+
+der
+
+Fachmittelschule
+
+ans
 
 2.2.3. Handelsmittelschule
 § 18
 Aufgabe
-1
 Die Handelsmittelschule vermittelt eine berufliche Grundbildung im
 kaufmännischen Bereich gemäss Bundesgesetz über die Berufsbildung
-(Berufsbildungsgesetz, BBG) vom 13. Dezember 2002 2) und führt mit der
+(Berufsbildungsgesetz, BBG) vom 13. Dezember 2002 3) und führt mit der
 Berufsmaturität zur Fachhochschulreife.
-§ 19
-Dauer
-Die Ausbildung an der Handelsmittelschule dauert vier Jahre.
-
 1
 
+§ 19
+Dauer
+1
+Die Ausbildung an der Handelsmittelschule dauert vier Jahre.
 1)
 
 2)
+3)
 
 4
 
 Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen (MaturitätsAnerkennungsverordnung, MAV) vom 15. Februar 1995 (SR 413.11) und Verordnung des
 Bundesrats/Reglement der EDK über die Anerkennung von gymnasialen
 Maturitätsausweisen (MAR) vom 16. Januar / 15. Februar 1995 (SAR 400.710)
+Fassung vom 1. März 2011, in Kraft seit 1. August 2011 (AGS 2011/3-18)
 SR 412.10
 
 423.120
@@ -529,6 +540,10 @@ begonnen haben, werden nach dem bisherigen Recht zu Ende geführt.
 Nach Inkrafttreten dieses Dekrets kann die Anzahl der Mitglieder der
 Schulkommissionen während der laufenden Amtsperiode auf sieben respektive fünf
 Personen gesenkt werden.
+3
+Die Übertrittsmöglichkeit an das Gymnasium für Schülerinnen und Schüler der
+Handelsmittelschule bleibt bis Ende Schuljahr 2012/13 bestehen. Der Regierungsrat
+regelt die Übertrittsbedingungen. 2)
 1
 
 § 52
@@ -547,7 +562,9 @@ i.V. OMMERLI
 Inkrafttreten: 1. August 2010
 
 1)
+2)
 
 10
 
 Aufgehoben am 1. März 2011, in Kraft seit 1. Juli 2011 (AGS 2011/3-18)
+Eingefügt am 1. März 2011, in Kraft seit 1. August 2011 (AGS 2011/3-18)
