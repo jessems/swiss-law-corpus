@@ -3,17 +3,17 @@ jurisdiction: "SO"
 number: "531.2"
 title: "Verordnung über den Bevölkerungsschutz und den Zivilschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/78623/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/78624/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15784"
 format: "pdf"
 ---
 
 531.2
-Verordnung
-über den Bevölkerungsschutz und den
-Zivilschutz (BZVSO)
-Vom 15. November 2005 (Stand 1. Januar 2008)
+Verordnung über den
+Bevölkerungsschutz und den Zivilschutz
+(BZVSO)
+Vom 15. November 2005 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 79 Absatz 2 der Verfassung des Kantons Solothurn
@@ -116,16 +116,18 @@ Freiwillige Schutzdienstpflicht
 1
 Wer die Schutzdienstpflicht freiwillig übernehmen will, reicht beim Amt
 für Militär und Bevölkerungsschutz auf dem Dienstweg ein schriftliches Gesuch ein.
+
 2
-Nach Rücksprache mit dem Zivilschutzkommandanten oder der Zivilschutzkommandantin entscheidet das Amt für Militär und Bevölkerungs2
 
 531.2
-schutz über eine Aufnahme.
+Nach Rücksprache mit dem Zivilschutzkommandanten oder der Zivilschutzkommandantin entscheidet das Amt für Militär und Bevölkerungsschutz über eine Aufnahme.
 3
 Freiwillig Schutzdienstleistende können in der Regel nur der regionalen
 Zivilschutzorganisation, in der sie Wohnsitz haben, zugeteilt werden.
 4
 Über Gesuche um Entlassung aus der freiwilligen Schutzdienstpflicht entscheidet das Amt für Militär und Bevölkerungsschutz.
+2
+
 § 9
 Neubeurteilung der Schutzdiensttauglichkeit
 1
@@ -167,10 +169,11 @@ Das Amt für Militär und Bevölkerungsschutz bezeichnet die von ihm
 durchzuführenden Ausbildungsdienste und führt entsprechende Vorkurse
 durch.
 3
-Das Amt für Militär und Bevölkerungsschutz erlässt jährlich eine Kurs3
 
 531.2
-übersicht und ein Dienstleistungsetat.
+Das Amt für Militär und Bevölkerungsschutz erlässt jährlich eine Kursübersicht und ein Dienstleistungsetat.
+3
+
 § 13
 Ausbildungsdienste
 1
@@ -231,11 +234,13 @@ Ausbildung der Schutzdienstpflichtigen
 Erlass der Aufgebote und Vororientierung
 1
 Das Aufgebot für sämtliche Ausbildungsdienste erfolgt schriftlich.
-2
-Die Schutzdienstpflichtigen sind rechtzeitig über bevorstehende Dienstleistungen zu orientieren.
+
 4
 
 531.2
+Die Schutzdienstpflichtigen sind rechtzeitig über bevorstehende Dienstleistungen zu orientieren.
+2
+
 § 20
 Dienstverschiebung
 1
@@ -278,11 +283,7 @@ die Räumungsarbeiten soweit sie für die vorerwähnten Massnahmen unmittelbar e
 2
 Über das Ende der Einsätze in Katastrophen und Notlagen entscheidet
 der Regierungsrat.
-§ 24
-Instandstellungsarbeiten
-1
-Instandstellungsarbeiten sind die aus einem Schadenereignis zur Behebung der eingetretenen Schäden resultierenden Arbeiten. Sie sind nicht
-akut.
+
 1)
 
 SR 511.22.
@@ -290,6 +291,11 @@ SR 511.22.
 5
 
 531.2
+§ 24
+Instandstellungsarbeiten
+1
+Instandstellungsarbeiten sind die aus einem Schadenereignis zur Behebung der eingetretenen Schäden resultierenden Arbeiten. Sie sind nicht
+akut.
 § 25
 Einsätze zu Gunsten der Gemeinschaft
 1
@@ -334,6 +340,10 @@ Militär und Bevölkerungsschutz.
 Das Amt für Militär und Bevölkerungsschutz entscheidet über die
 Baupflicht sowie Art und Umfang der Schutzräume und legt allenfalls den
 Ersatzbeitrag fest.
+
+6
+
+531.2
 § 28
 Sachbearbeiter für den baulichen Zivilschutz
 1
@@ -343,10 +353,7 @@ auch einem ordentlichen Mitglied der Baukommission übertragen.
 § 29
 Zusammenlegung von Schutzräumen
 1
-Bei grösseren Überbauungen sind die Schutzräume nach Möglichkeit zu6
-
-531.2
-sammenzulegen.
+Bei grösseren Überbauungen sind die Schutzräume nach Möglichkeit zusammenzulegen.
 2
 Das Amt für Militär und Bevölkerungsschutz stellt sicher, dass spätestens
 3 Jahre nach Baubeginn des ersten betroffenen Bauvorhabens die gemeinsamen Schutzräume erstellt werden.
@@ -389,6 +396,10 @@ Schlussabnahme der Schutzräume bis zu 50 Schutzplätzen sind die Gemeinden zust
 Das Amt für Militär und Bevölkerungsschutz kann den Vollzug der Kontrollen stichprobeweise überprüfen.
 3
 Das Amt für Militär und Bevölkerungsschutz ist zuständig für die Kontrolle der Schutzräume mit mehr als 50 Schutzplätzen.
+
+7
+
+531.2
 § 34
 Mängel
 1
@@ -397,13 +408,9 @@ dass die Schutzräume gemeinsam mit dem Gebäude fertiggestellt und ausgerüstet
 2
 Er oder sie hat den Kontrollorganen ungehinderten Zutritt zum Schutzraum zu gewähren und allfällige, bei der Abnahme festgestellte Mängel
 bis zu der im Kontrollbericht festgesetzten Frist beheben zu lassen.
-7
-
-531.2
+3
 Gegen Hauseigentümer oder Hauseigentümerinnen, welche nach zweimaliger schriftlicher Mahnung unter Strafandrohung ihrer Pflicht nicht
 nachkommen, wird durch das zuständige Kontrollorgan Strafanzeige eingereicht.
-3
-
 § 35
 Periodische Schutzraumkontrolle
 1
@@ -440,28 +447,27 @@ Hauseigentümerin wahlweise einen Schutzraum erstellen oder einen
 gleichwertigen Ersatzbeitrag leisten. Die Möglichkeit der Wahl besteht so
 lange, als der Deckungsgrad nicht unter 100% fällt. Die Wahlmöglichkeit
 wird neu ausgelöst, wenn der Deckungsgrad wieder 100% erreicht.
-3
+8
+
+531.2
 Das Amt für Militär und Bevölkerungsschutz legt in Zusammenarbeit mit
 den Gemeinden die Grenzen der Gebiete und deren Ausdehnung fest, in
 denen ein Recht auf die Wahl zwischen der Erstellung eines Schutzraumes
 oder der Entrichtung eines Ersatzbeitrages besteht.
+3
 
-8
-
-531.2
 7. Schutz der Kulturgüter
 § 38
 Aufgaben des Kantons
 1
-Das Amt für Militär und Bevölkerungsschutz nimmt die Aufgaben einer
-kantonalen Fachstelle für Kulturgüterschutz wahr.
+Das Amt für Denkmalpflege und Archäologie nimmt die Aufgaben einer
+kantonalen Fachstelle für Kulturgüterschutz wahr.*
 2
-Das Amt für Militär und Bevölkerungsschutz hat folgende Aufgaben:
+Das Amt für Denkmalpflege und Archäologie hat folgende Aufgaben:*
 a)
 es vollzieht die kantonalen Belange des Kulturgüterschutzes;
-b)
-es stellt die Zusammenarbeit mit der kantonalen Denkmalpflege,
-dem Amt für Kultur, der zuständigen Stelle des Bundes und den zielverwandten Organisationen sicher;
+b)* es stellt die Zusammenarbeit mit dem Amt für Militär und Bevölkerungsschutz, dem Amt für Kultur und Sport, der zuständigen Stelle
+des Bundes und den zielverwandten Organisationen sicher;
 c)
 es beaufsichtigt und koordiniert den kommunalen Vollzug der Kulturgüterschutzmassnahmen, insbesondere der Inventarisierung zum
 Schutz der Kulturgüter;
@@ -475,11 +481,12 @@ f)
 es erstellt die Mikroverfilmung von Archivbeständen;
 g)
 es stellt fest, ob ein privates Kulturgut von öffentlichem Interesse ist;
-h)
-es befindet über Schutzmassnahmen und die Unterbringung der zu
-schützenden Kulturgüter;
-i)
-es bildet das Fachpersonal und die Spezialisten des Kulturgüterschutzes aus.
+h)* es befindet in Zusammenarbeit mit dem Amt für Militär und Bevölkerungsschutz über Schutzmassnahmen und die Unterbringung der
+zu schützenden Kulturgüter;
+i)*
+es lässt das Fachpersonal und die Spezialisten des Kulturgüterschutzes durch das Amt für Militär und Bevölkerungsschutz aus- und weiterbilden. Die Kosten für die Aus- und Weiterbildung trägt das Amt
+für Militär- und Bevölkerungsschutz. Das Aufgebot erfolgt durch das
+Amt für Militär und Bevölkerungsschutz.
 § 39
 Ernstfalleinsätze
 1
@@ -496,33 +503,34 @@ Aufgaben der Regionalen Zivilschutzorganisationen
 1
 Die regionalen Zivilschutzorganisationen stellen den Partnerorganisationen die Planungsunterlagen betreffend den Schutz und die Evakuation der
 Kulturgüter zur Verfügung.
-2
+
+9
+
+531.2
 Jede Gemeinde sorgt für die Vorbereitung und die Durchführung der
 Schutzmassnahmen für Kulturgüter, die der Gemeinde anvertraut sind
 oder in ihrem Eigentum stehen.
 3
-Jede geplante kulturgüterschutztechnische Massnahme ist vor der Ausführung dem Amt für Militär und Bevölkerungsschutz zur Genehmigung
-zu unterbreiten.
+Jede geplante kulturgüterschutztechnische Massnahme ist vor der Ausführung dem Amt für Denkmalpflege und Archäologie zur Genehmigung
+zu unterbreiten.*
+2
+
 § 42
 Kulturgüterschutzpersonal
 1
 Die regionalen Zivilschutzorganisationen bezeichnen das für den Kulturgüterschutz erforderliche Personal.
-9
-
-531.2
-Dieses erfüllt die Aufgaben des Kulturgüterschutzes auf der Stufe der regionalen Zivilschutzorganisationen nach Weisungen des Amtes für Militär
-und Bevölkerungsschutz.
+2
+Dieses erfüllt die Aufgaben des Kulturgüterschutzes auf der Stufe der regionalen Zivilschutzorganisationen nach Weisungen des Amtes für Denkmalpflege und Archäologie.*
 3
 Die nach der Bundesgesetzgebung vorgesehenen Schutzmassnahmen der
-Gemeinden und Privaten werden vom Amt für Militär und Bevölkerungsschutz angeordnet und kontrolliert.
-2
-
+Gemeinden und Privaten werden vom Amt für Denkmalpflege und Archäologie angeordnet und kontrolliert.*
 § 43
 Inventar
 1
-Die Gemeinden unterbreiten dem Amt für Militär und Bevölkerungsschutz die Originale der Inventare, Dokumentationen und Einsatzplanungen zur Genehmigung.
+Die Gemeinden unterbreiten dem Amt für Denkmalpflege und Archäologie die Originale der Inventare, Dokumentationen und Einsatzplanungen
+zur Genehmigung.*
 2
-Das Amt für Militär und Bevölkerungsschutz kann eine Kopie erstellen.
+Das Amt für Denkmalpflege und Archäologie kann eine Kopie erstellen.*
 § 44
 Gebrauchsbeschränkung
 1
@@ -531,7 +539,8 @@ Inventare, Verzeichnisse und Dokumentationen von beweglichen Kulturgütern unter
 Sie werden für Zwecke des Kulturgüterschutzes und der Denkmalpflege
 verwendet.
 3
-Das Amt für Militär und Bevölkerungsschutz bewilligt Ausnahmen im Einvernehmen mit dem Inhaber oder der Inhaberin des Kulturschutzgutes.
+Das Amt für Denkmalpflege und Archäologie bewilligt Ausnahmen im
+Einvernehmen mit dem Inhaber oder der Inhaberin des Kulturschutzgutes.*
 
 8. Alarmierung
 § 45
@@ -547,9 +556,13 @@ Einmal jährlich ist nach Anordnung des Bundes und des Kantons im Rahmen eines S
 2
 Das Amt für Militär und Bevölkerungsschutz erlässt jährlich Weisungen
 über die Durchführung des Sirenentests.
-3
+
+10
+
+531.2
 Die im Rahmen eines Sirenentests auftretenden Störungen sind unverzüglich dem Amt für Militär und Bevölkerungsschutz zu melden und beheben
 zu lassen.
+3
 
 9. Finanzierung
 § 47
@@ -562,9 +575,6 @@ b)
 den Betrieb des Verwaltungsschutzbaus Solothurn (VESO);
 c)
 das haupt- und nebenamtliche Lehrpersonal.
-10
-
-531.2
 § 48
 Kostentragung durch die Gemeinden
 1
@@ -586,7 +596,8 @@ g)
 den weiteren Aufwand, der durch eigene Massnahmen entsteht.
 § 49
 
-Gemeinsame Kostentragung durch die Gemeinden und den Kanton
+Gemeinsame Kostentragung durch die Gemeinden und den
+Kanton
 1
 Der Kanton und die Gemeinden tragen die Kosten für die Grund-, Zusatzund Kaderausbildung sowie für die Weiterbildung gemeinsam.
 2
@@ -606,6 +617,10 @@ Gemeinden und des Kantons.
 2
 Die Vertreter der Gemeinden werden durch den Verband Solothurner
 Einwohnergemeinden (VSEG) nominiert.
+
+11
+
+531.2
 § 51
 Kostenverteilung unter den Gemeinden
 1
@@ -620,10 +635,7 @@ Der Kanton trägt die Kosten für Schäden, welche in Ausbildungsdiensten
 oder sonstigen Verrichtungen in seinem Zuständigkeitsbereich gemäss § 24
 EGBZG entstehen.
 2
-Die Gemeinden tragen die Kosten für diejenigen Schäden, welche in Aus11
-
-531.2
-bildungsdiensten oder Verrichtungen in ihrem Zuständigkeitsbereich gemäss § 25 EGBZG entstehen. Sie regeln die Kostenverteilung untereinander
+Die Gemeinden tragen die Kosten für diejenigen Schäden, welche in Ausbildungsdiensten oder Verrichtungen in ihrem Zuständigkeitsbereich gemäss § 25 EGBZG entstehen. Sie regeln die Kostenverteilung untereinander
 durch Vertrag.
 
 10. Strafbestimmungen
@@ -654,8 +666,16 @@ innert 10 Tagen beim Volkswirtschaftsdepartement Beschwerde erhoben
 werden.
 4
 Entscheide der regionalen Zivilschutzkommission, der zuständigen Gemeinde oder des Volkswirtschaftsdepartements können mit Beschwerde innert 10 Tagen beim Regierungsrat angefochten werden.
+1)
+
+12
+
+SR 520.1.
 
 12. Schlussbestimmungen
+
+531.2
+
 § 54
 Inkrafttreten
 1
@@ -664,54 +684,159 @@ Einspruchsrecht des Kantonsrates.
 Die Einspruchsfrist ist am 2. Februar 2006 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 10. Februar 2006.
 
-1)
-
-12
-
-SR 520.1.
+13
 
 531.2
 Änderungstabelle - Nach Beschluss
 Beschluss
 11.09.2007
 11.09.2007
+07.06.2011
+07.06.2011
+07.06.2011
+07.06.2011
+07.06.2011
+07.06.2011
+07.06.2011
+07.06.2011
+07.06.2011
+07.06.2011
+07.06.2011
+
+14
 
 Inkrafttreten
 01.01.2008
 01.01.2008
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
 
 Element
 Titel 9bis
 § 51bis
+§ 38 Abs. 1
+§ 38 Abs. 2
+§ 38 Abs. 2, b)
+§ 38 Abs. 2, h)
+§ 38 Abs. 2, i)
+§ 41 Abs. 3
+§ 42 Abs. 2
+§ 42 Abs. 3
+§ 43 Abs. 1
+§ 43 Abs. 2
+§ 44 Abs. 3
 
 Änderung
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
--
-
-13
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
 
 531.2
 Änderungstabelle - Nach Artikel
 Element
+§ 38 Abs. 1
+§ 38 Abs. 2
+§ 38 Abs. 2, b)
+§ 38 Abs. 2, h)
+§ 38 Abs. 2, i)
+§ 41 Abs. 3
+§ 42 Abs. 2
+§ 42 Abs. 3
+§ 43 Abs. 1
+§ 43 Abs. 2
+§ 44 Abs. 3
 Titel 9bis
 § 51bis
 
-14
-
 Beschluss
+07.06.2011
+07.06.2011
+07.06.2011
+07.06.2011
+07.06.2011
+07.06.2011
+07.06.2011
+07.06.2011
+07.06.2011
+07.06.2011
+07.06.2011
 11.09.2007
 11.09.2007
 
 Inkrafttreten
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
 01.01.2008
 01.01.2008
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
+GS 2011, 25
 -
+
+15
