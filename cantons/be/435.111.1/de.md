@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/114913/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/114941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -28,56 +28,27 @@ Berufsbildungsamts zuständig.
 2. Grundbildung
 2.1 Brückenangebote
 Art. 2
-Aufnahmeverfahren
-1. Berufsvorbereitendes Schuljahr
-1 Das Aufnahmeverfahren setzt sich aus folgenden Elementen zusammen:
-
-a
-
-einem Bericht (inkl. Beurteilungsunterlagen) der abgebenden Schule,
-
-b
-
-einem Anmeldeformular der Kandidatin oder des Kandidaten mit einer Selbstbeurteilung.
-
-2 Falls notwendig kann zusätzlich
-
-a
-
-ein Aufnahmegespräch durchgeführt oder
-
-b
-
-ein Bericht der Berufs-, Studien- und Laufbahnberatung oder einer anderen geeigneten Institution
-angefordert werden.
-
-3 Wer aufgrund des Verfahrens gemäss Absatz 1 und 2 nicht definitiv aufgenommen oder definitiv
-
-abgelehnt wird, kann im Rahmen der verfügbaren Plätze provisorisch aufgenommen werden.
-4 Übersteigt die Anzahl der provisorisch Aufgenommenen in einem Angebot die Anzahl der verfügbaren
-
-Plätze, wird eine Warteliste erstellt.
+... [Aufgehoben am 27. 5. 2011]
 Art. 3
-2. Vorlehre
-1 In eine Vorlehre wird aufgenommen, wer einen Ausbildungsvertrag mit einem Vorlehrbetrieb vorweisen
-
-kann. [Fassung vom 15. 1. 2008]
-2 ... [Aufgehoben am 15. 1. 2008]
-
+... [Aufgehoben am 27. 5. 2011]
 Art. 4
-3. Vorkurs
-1 Zur Aufnahmeprüfung wird zugelassen, wer mit einer Arbeit zu einem vorgegebenen Thema eine
-
-genügende Bewertung erzielt.
-2 Mit einer Aufnahmeprüfung wird die besondere Eignung abgeklärt.
-
+... [Aufgehoben am 27. 5. 2011]
 Art. 5
-
-Verfahren
+Anmeldung und Zuständigkeit [Fassung vom 27. 5. 2011]
 1 Die Anmeldung zum Aufnahmeverfahren wird an die dem Wohnort nächstgelegene Berufsfachschule
 
 mit dem gewünschten Angebot gerichtet.
 2 Die Schulleitung verfügt über die Aufnahme.
+
+Art. 5a [Eingefügt am 27. 5. 2011]
+Aufnahme in das berufsvorbereitende Schuljahr
+1 Der Bericht der abgebenden Schule gemäss Artikel 17 Absatz 3 BerV erfolgt mittels eines
+
+standardisierten Fragebogens.
+2 Falls notwendig kann zusätzlich zum Aufnahmegespräch ein Bericht der Berufs-, Studien- und
+
+Laufbahnberatung oder einer anderen geeigneten Institution angefordert werden.
+3 Wer aufgrund der beschränkten Anzahl Plätze nicht aufgenommen wird, kommt auf eine Warteliste.
 
 Art. 6 [Fassung vom 15. 1. 2008]
 Abschlussbeurteilung
@@ -87,16 +58,14 @@ Sozialverhalten beurteilt.
 2 Wurde der Unterricht in der Vorlehre zu weniger als 75 Prozent besucht, wird nur der Schulbesuch
 
 bestätigt.
+
 2.2 Bildung in beruflicher Praxis
 Art. 7
 Massnahmen
 Massnahmen zur Lehrstellenförderung im Bereich Gesundheitsberufe sind mit der Gesundheits- und
 Fürsorgedirektion abzusprechen.
 Art. 8
-Zuständige Stelle
-Die zuständige Stelle gemäss Artikel 21 BerV in der Begleitung und Aufsicht sind die
-Ausbildungsberaterinnen und Ausbildungsberater der Abteilung Betriebliche Bildung des Mittelschul- und
-Berufsbildungsamts.
+... [Aufgehoben am 27. 5. 2011]
 2.3 Berufsfachschulen
 Art. 9
 Aufgaben der Schulleitung
@@ -108,8 +77,8 @@ organisiert und pflegt die Zusammenarbeit mit dem Schulrat,
 
 b
 
-schliesst mit dem Mittelschul- und Berufsbildungsamt die Leistungsvereinbarung bzw. den
-Leistungsvertrag ab,
+schliesst mit dem Mittelschul- und Berufsbildungsamt die Leistungsvereinbarung ab, [Fassung
+vom 27. 5. 2011]
 
 c
 
@@ -129,7 +98,7 @@ sorgt für die Schul- und Qualitätsentwicklung nach den kantonalen Vorgaben,
 
 g
 
-ernennt die Mitarbeiterinnen und Mitarbeiter,
+stellt die Mitarbeitenden und die Lehrkräfte an, [Fassung vom 27. 5. 2011]
 
 h
 
@@ -159,8 +128,8 @@ Berufsfachschulunterricht und die Zulassung von Hospitantinnen und Hospitanten,
 
 p
 
-stellt der Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts einen Antrag zur
-Wiederholung eines berufsvorbereitenden Schuljahrs,
+stellt der zuständigen Berufsschulinspektorin oder dem zuständigen Berufsschulinspektor Antrag
+auf Wiederholung eines berufsvorbereitenden Schuljahrs, [Fassung vom 27. 5. 2011]
 
 q
 
@@ -198,9 +167,10 @@ zugeordnet sind.
 3 Die Gesamtverantwortung der Schulleitung kann auf höchstens zwei Personen aufgeteilt werden. Die
 
 Aufgaben, Verantwortungen und Kompetenzen werden in individuellen Stellenbeschreibungen geregelt.
-4 Aufgaben und Kompetenzen gemäss Absatz 1 Buchstaben h bis w können an die Abteilungsleitung
+4 Aufgaben und Kompetenzen gemäss Absatz 1 Buchstaben h bis t,v und w können an die
 
-delegiert werden.
+Abteilungsleitung delegiert werden. [Fassung vom 27. 5. 2011]
+
 Art. 10
 Unterrichtsorganisation
 1 Das Schuljahr dauert für die Lernenden in der Regel 38 Schulwochen. Bei spezieller
@@ -234,19 +204,23 @@ Klassenbestände
 1 Die Anzahl Lernender pro Klasse in berufsvorbereitenden Schuljahren ist im entsprechenden Lehrplan
 
 geregelt.
-2 In den übrigen Brückenangeboten, in der beruflichen Grundbildung und in der höheren Berufsbildung
+2 In den übrigen Brückenangeboten und in der beruflichen Grundbildung werden in der Regel Klassen mit
 
-werden in der Regel Klassen mit höchstens 24 Lernenden gebildet. Die Abteilung Berufsfachschulen des
-Mittelschul- und Berufsbildungsamtes entscheidet.
+höchstens 24 Lernenden gebildet. Die Abteilung Berufsfachschulen des Mittelschul- und
+Berufsbildungsamts entscheidet über Ausnahmen. [Fassung vom 27. 5. 2011]
 3 Sind weniger als 10 Lernende in einer Klasse, so bedarf die Schule einer Ausnahmebewilligung der
 
 Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts. Diese prüft, ob interkantonale
 Lösungen gefunden oder ob Klassen pro Berufsfeld oder mit mehreren Jahrgängen geführt werden
-
 können.
 4 In der Grundbildung mit Attest oder in der Anlehre werden Klassen mit in der Regel 12 Lernenden
 
 gebildet.
+54 In der höheren Berufsbildung sind Klassen mit mindestens 18 Studierenden zu bilden. Die Abteilung
+
+Berufsfachschulen des Mittelschul- und Berufsbildungsamts entscheidet über Ausnahmen. [Eingefügt am
+27. 5. 2011]
+
 Art. 14
 Umteilung von Lernenden
 1 Sind zur Optimierung von Klassenbeständen Umteilungen von Lernenden notwendig, werden Lernende
@@ -258,6 +232,7 @@ Schulen von den Wohnorten der Lernenden als Entscheidungsgrundlage für die Umte
 3 Die Reisezeiten des öffentlichen Verkehrs vom Wohnort zum Schulort dienen als
 
 Entscheidungsgrundlage.
+
 Art. 15
 Ausserkantonaler Schulbesuch
 Die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts bewilligt Lernenden auf
@@ -296,9 +271,9 @@ Die Berufsfachschulen pflegen den regelmässigen Informationsaustausch mit den L
 Sekundarstufe I.
 Art. 20
 Voraussetzungen für den Berufsfachschulbesuch
-1 Lernende benötigen zum Berufsfachschulbesuch einen genehmigten Lehr- oder Attestvertrag. Davon
+1 Lernende benötigen zum Berufsfachschulbesuch einen genehmigten Lehr- oder Vorlehrvertrag.
 
-ausgenommen sind Lernende in den landwirtschaftlichen Berufen.
+[Fassung vom 27. 5. 2011]
 2 Erwachsene Lernende gemäss Artikel 32 der Verordnung über die Berufsbildung (BBV [SR 412.101])
 
 müssen zum Berufsfachschulbesuch eine Bewilligung der Abteilung Betriebliche Bildung des Mittelschulund Berufsbildungsamts vorweisen.
@@ -307,19 +282,24 @@ müssen zum Berufsfachschulbesuch eine Bewilligung der Abteilung Betriebliche Bi
 höchstens drei Monaten oder während des ganzen letzten Semesters vor der Abschlussprüfung weiterhin
 besuchen. Über weitergehende Ausnahmen im Einzelfall entscheidet die Abteilung Betriebliche Bildung
 des Mittelschul- und Berufsbildungsamts.
+4 Lernende in der Vorlehre können nach Auflösung eines Vorlehrvertrags noch während eines Monats die
+
+Berufsfachschule besuchen. Die Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts
+entscheidet über Ausnahmen. [Eingefügt am 27. 5. 2011]
 Art. 21
 Freikurse, Stützkurse
 1 Ein Freikurs kann mit mindestens zehn angemeldeten Lernenden durchgeführt werden. Die Abteilung
 
 Berufsfachschulen des Mittelschul- und Berufsbildungsamts entscheidet über Ausnahmen.
+
 2 Lernende, die einen Stützkurs besuchen, können in der Regel keine Freikurse belegen. Die Schulleitung
 
 entscheidet über Ausnahmen.
 2.4 Handelsmittelschulen (HMS)
 2.4.1 Aufnahmeverfahren
 Art. 22
-Deutschsprachiger Kantonsteil
-1. Prüfungsfreie Aufnahme
+Kandidatinnen und Kandidaten aus dem deutschsprachigen Kantonsteil
+1. Prüfungsfreie Aufnahme [Fassung vom 27. 5. 2011]
 1 Unter Vorbehalt von Artikel 27 wird prüfungsfrei in eine HMS aufgenommen, wer am Ende des ersten
 
 Semesters des 9. Schuljahrs
@@ -345,6 +325,22 @@ zur Aufnahmeprüfung an eine HMS anmelden.
 5 Schülerinnen und Schüler mit ausserkantonalem Wohnsitz werden prüfungsfrei aufgenommen, wenn sie
 
 den gymnasialen Unterricht besucht haben.
+Art. 22a [Eingefügt am 27. 5. 2011]
+Altersgrenzen
+1 An eine HMS werden Lernende zugelassen, die
+
+a
+
+das 18. Altersjahr nicht vor dem 1. Mai desjenigen Jahres vollendet haben, in dem sie in das
+erste Handelsmittelschuljahr eintreten wollen oder
+
+b
+
+das 19. Altersjahr nicht vor dem 1. Mai desjenigen Jahres vollendet haben, in dem sie in das
+zweite Handelsmittelschuljahr eintreten wollen.
+
+2 In begründeten Fällen kann die Schulleitung Ausnahmen bewilligen.
+
 Art. 23
 2. Prüfungsfreie Aufnahme aus Privatschulen
 1 Die zuständigen Organe von Privatschulen können Schülerinnen und Schüler für den Besuch der HMS
@@ -366,22 +362,24 @@ nicht mehr als eine ungenügende Fachnote erzielt wird.
 
 Art. 25
 4. Provisorische Aufnahme
-
 Die Aufnahme erfolgt provisorisch für ein Semester.
-Art. 26
-Französischsprachiger Kantonsteil
-1 am Ende des ersten Semesters des 9. Schuljahres auf Sekundarschulniveau in den Fächern
 
-Französisch, Deutsch und Mathematik mindestens folgende Punktzahl erreicht:
+Art. 26
+Kandidatinnen und Kandidaten aus dem französischsprachigen Kantonsteil [Fassung vom 27. 5. 2011]
+1 Unter Vorbehalt von Artikel 27 wird prüfungsfrei in eine HMS aufgenommen, wer folgende Bedingungen
+
+erfüllt:
 a
 
-b
-
+am Ende des ersten Semesters des 9. Schuljahres auf Sekundarschulniveau in den Fächern
+Französisch, Deutsch und Mathematik mindestens folgende Punktzahl erreicht:
 1.
 2.
 3.
 4.
 5.
+
+b
 
 Niveau AAA:
 Niveau AAB:
@@ -430,10 +428,10 @@ Niveau BBB:
 
 Art. 27
 Aufnahmekapazität
-1 Wenn die Zahl der prüfungsfrei aufzunehmenden Lernenden die Kapazität der betroffenen HMS
+1 Wenn die Zahl der prüfungsfrei aufzunehmenden Lernenden die Kapazität der HMS übersteigt und
 
-übersteigt und keine Umteilung in eine andere HMS möglich ist, wird unter Vorbehalt der Absätze 2 und 3
-eine Aufnahmeprüfung für alle durchgeführt.
+keine Umteilung in eine andere HMS der gleichen Sprachregion möglich ist, wird unter Vorbehalt der
+Absätze 2 und 3 eine Aufnahmeprüfung für alle durchgeführt. [Fassung vom 27. 5. 2011]
 2 Ausgenommen von der Aufnahmeprüfung wird im deutschsprachigen Kantonsteil, wer im ersten
 
 Semester des 9. Schuljahrs den gymnasialen Unterricht besucht.
@@ -449,19 +447,16 @@ die Schulleitung über eine Aufnahme in eine bestehende HMS-Klasse, sofern freie
 2 Die Aufnahme erfolgt provisorisch für ein Semester.
 
 2.4.2 Promotionen
-Art. 29
+Art. 29 [Fassung vom 27. 5. 2011]
 Promotionsfächer
-1 Für die Promotion zählen die Grundlagenfächer, das Schwerpunktfach, die belegten Ergänzungsfächer
+1 Der Standardlehrplan des BBT und der kantonale Lehrplan legen die Promotionsfächer fest. Die
 
-und die belegten Fächer des beruflichen Pflichtunterrichts.
+Schulen können im Schullehrplan ein oder zwei zusätzliche Promotionsfächer bestimmen.
 
-2 Im Pflichtfach Sport sowie in den Freifächern werden Zeugnisnoten erteilt, die jedoch für die Promotion
+2 Für die Promotion zählen im ersten Ausbildungsjahr zehn, im zweiten neun und im dritten acht Fächer.
+3 Im Fach Sport und in den Freifächern werden Zeugnisnoten erteilt, die jedoch für die Promotion nicht
 
-nicht zählen.
-3 Die Promotionsfächer der einzelnen Schulen finden sich in den Lektionentafeln im Anhang 1. [Fassung
-
-vom 15. 1. 2008]
-
+zählen.
 Art. 30
 Definitive Aufnahme
 Definitiv aufgenommen wird, wer am Ende des Probesemesters die Promotionsbedingungen gemäss
@@ -483,7 +478,7 @@ der Durchschnitt aller für die Promotion zählenden Noten beträgt mindestens 4
 
 b
 
-es sind höchstens drei Fachnoten ungenügend und
+es sind höchstens zwei Fachnoten ungenügend und [Fassung vom 27. 5. 2011]
 
 c
 
@@ -495,7 +490,10 @@ Provisorische Promotion bzw. Nichtpromotion, Repetition und Ausschluss
 1 Bei Nichterfüllen der Promotionsbedingungen erfolgt am Ende eines Semesters eine provisorische
 
 Promotion. Dies ist letztmals ein halbes Jahr vor Abschluss der Ausbildung möglich.
-2 Wer zum zweiten Mal die Promotionsbedingungen nicht erfüllt, wird nicht promoviert.
+2 Wer zum zweiten Mal die Promotionsbedingungen nicht erfüllt, wird nicht promoviert und muss die
+
+letzten zwei Semester repetieren. Eine Verlängerung des Provisoriums gemäss Artikel 31 wird nicht
+mitberücksichtigt. [Fassung vom 27. 5. 2011]
 3 Während der Ausbildungszeit kann nur ein Schuljahr repetiert werden.
 4 Wer die Promotionsbedingungen ein weiteres Mal nicht erfüllt, wird vom Unterricht ausgeschlossen.
 5 Die Schulleitung kann in begründeten Fällen gemäss Absatz 2 bis 4 Ausnahmen beschliessen.
@@ -516,8 +514,8 @@ Der Schulrat oder eine Prüfungskommission gemäss Schulreglement überwacht die
 das Prüfungsresultat und stellt das Diplomzeugnis aus.
 Art. 33c [Eingefügt am 15. 1. 2008]
 Diplomfächer
-Als Diplomfächer zählen die Grundlagenfächer, das Schwerpunktfach, die belegten Ergänzungsfächer
 
+Als Diplomfächer zählen die Grundlagenfächer, das Schwerpunktfach, die belegten Ergänzungsfächer
 und die belegten Fächer des beruflichen Unterrichts.
 Art. 33d [Eingefügt am 15. 1. 2008]
 Erfahrungsnoten
@@ -578,20 +576,11 @@ b
 
 ein Aufnahmegespräch absolviert hat.
 
-2 In eine Fachklasse Grafik oder Keramikdesign wird im Rahmen der verfügbaren Plätze aufgenommen,
-
-wer [Absatz 2 Fassung vom 15. 1. 2008]
-a
-
-die Voraussetzungen von Absatz 1 erfüllt und
-
-b
-
-den gestalterischen Vorkurs besucht hat.
-
+2 ... [Aufgehoben am 27. 5. 2011]
 3 Prüfungsinhalt, -umfang und -dauer werden in einem Aufnahmereglement geregelt. Es wird von der
 
 Erziehungsdirektion genehmigt. [Eingefügt am 15. 1. 2008]
+
 2.6 Berufsmaturität (BM)
 2.6.1 Aufnahme in die lehrbegleitende Berufsmaturitätsschule (BMS 1)
 Art. 35
@@ -811,16 +800,19 @@ Art. 42
 beträgt und nicht mehr als eine ungenügende Fachnote (ungewichtet) erzielt wird.
 2 Für die Aufnahme in die gestalterische BMS muss zusätzlich die Eignungsprüfung bestanden werden.
 
-Art. 43
+Art. 43 [Fassung vom 27. 5. 2011]
 7. An Handelsmittelschulen
-Nach dem ersten Ausbildungsjahr wird in die Berufsmaturitätsklassen aufgenommen, wer aufgrund der
-Zeugnisnoten des ersten und zweiten Semesters in den Fächern Deutsch, Französisch, zweite
-Fremdsprache, Mathematik sowie Finanz- und Rechnungswesen insgesamt mindestens 45 Notenpunkte
-erzielt. Anstelle der Zeugnisnoten des zweiten Semesters können die Noten von Vergleichsarbeiten in
-diesen Fächern herangezogen werden. Es dürfen höchstens zwei Fachnoten im Durchschnitt ungenügend
-sein.
-Art. 44
+1 Nach dem ersten Ausbildungsjahr wird in eine Berufsmaturitätsklasse aufgenommen, wer aufgrund der
 
+Zeugnisnoten des ersten und zweiten Semesters in den Fächern Deutsch, Französisch, zweite
+Fremdsprache, Mathematik sowie Wirtschaft und Gesellschaft 1 (Finanz- und Rechnungswesen)
+insgesamt mindestens 45 Notenpunkte erzielt.
+2 Anstelle der Zeugnisnoten des zweiten Semesters können die Noten von Vergleichsarbeiten in diesen
+
+Fächern herangezogen werden. Die Schulleitung entscheidet über das Verfahren.
+3 Es dürfen höchstens zwei Fachnoten im Durchschnitt ungenügend sein.
+
+Art. 44
 Ausserordentliche Aufnahmen
 1 Bei Kandidatinnen und Kandidaten aus anderen Ausbildungsgängen der Sekundarstufe II entscheidet
 
@@ -955,8 +947,8 @@ Zeichnen/Gestalten
 3 Für die Aufnahmeprüfung gilt Artikel 42. [Eingefügt am 6. 3. 2007]
 
 Art. 48
-
 Ausserordentliche Aufnahme
+
 1 Die Schulleitung kann gestützt auf die Vorbildung Kandidatinnen und Kandidaten ganz oder teilweise
 
 von der Aufnahmeprüfung befreien.
@@ -968,11 +960,18 @@ Aufnahme
 2 Im Übrigen richtet sich das Verfahren nach den Bestimmungen für die Aufnahme in die BMS 1.
 
 2.6.3 Promotion
-Art. 50
+Art. 50 [Fassung vom 27. 5. 2011]
 1. BMS 1 inkl. Handelsmittelschulen
-An der BMS 1 und an Handelsmittelschulen gelten die Vorschriften gemäss Artikel 14 Absätze 1 und 2
-der Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung [SR
-412.103.1]).
+1 An der BMS 1 und an der HMS gelten die Vorschriften gemäss Artikel 14 Absätze 1 und 2 der
+
+Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung, BMV) [SR
+412.103.1]
+2 Der Standardlehrplan des BBT und der kantonale Lehrplan legen die Promotionsfächer fest. Im
+
+Schullehrplan können zwei oder drei zusätzliche Promotionsfächer bestimmt werden.
+3 Für die Promotion an der HMS zählen im zweiten und im dritten Ausbildungsjahr je elf Fächer. Es gelten
+
+zudem die Promotionsbestimmungen von Artikel 33.
 Art. 51
 2. BMS 2
 1 An der BMS 2 gilt Artikel 14 Absatz 1 der Berufsmaturitätsverordnung. Wer nach dem ersten Semester
@@ -1012,11 +1011,11 @@ Vorgezogene Prüfungen finden an der BMS 1 frühestens nach dem zweiten Ausbildu
 legt auf Antrag der Schulleitung diejenigen Prüfungsfächer fest, die vorzeitig abgeschlossen werden
 können.
 Art. 55
+
 Berechnung der Erfahrungs-, Prüfungs- und Fachnoten
 1 Die Erfahrungsnote entspricht dem arithmetischen Mittel der Zeugnisnoten der letzten beiden Semester,
 
 in denen das Fach unterrichtet wurde. Sie wird auf eine Dezimale gerundet.
-
 2 In der schriftlichen und in der mündlichen Prüfung werden ganze und halbe Noten gesetzt.
 3 Die Prüfungsnote wird aus dem Durchschnitt der Noten aus der mündlichen und der schriftlichen
 
@@ -1063,7 +1062,7 @@ legen in diesen Fällen eine Zusatzprüfung in denjenigen BM-Fächern ab, die ni
 gehören.
 2 Die Prüfung im Fach «Praktische Arbeiten» muss innerhalb von drei Jahren nach der Diplom- bzw.
 
-Zusatzprüfung absolviert werden. [Fassunng vom 15. 1. 2008]
+Zusatzprüfung absolviert werden. [Fassung vom 15. 1. 2008]
 3 BMS-Absolventinnen und -Absolventen, die bereits aufgrund der Diplom- und Zusatzprüfung die BM-
 
 Bestehensnorm nicht erfüllen, legen die Prüfung im Fach «Praktische Arbeiten» frühestens zusammen mit
@@ -1073,9 +1072,9 @@ der Wiederholung der Diplom- bzw. Zusatzprüfung ab. [Eingefügt am 15. 1. 2008]
 Prüfungswiederholung beim nächsten ordentlichen Prüfungstermin. Es muss dabei eine neue schriftliche
 Arbeit im Fach «Praktische Arbeiten» geschrieben werden. [Eingefügt am 15. 1. 2008]
 Art. 61
+
 Fernbleiben von der Prüfung und Unregelmässigkeiten während der Prüfung
 Die Bestimmungen von Artikel 83 BerV gelten sinngemäss.
-
 Art. 62
 Nichtbestehen der kaufmännischen BM-Prüfung
 1 Wird die kaufmännische BM-Prüfung nicht bestanden, können die BM-Fachnoten als Fachnoten der
@@ -1112,12 +1111,18 @@ führt das Sekretariat der Kantonalen Prüfungskommission,
 b
 
 organisiert und koordiniert die Lehrabschlussprüfungen in Zusammenarbeit mit der Chefexpertin
-oder dem Chefexperten der Prüfungsgruppen und den betroffenen Berufsfachschulen und
+oder dem Chefexperten der Prüfungsgruppen und den betroffenen Berufsfachschulen,
 
 c
+
 stellt den Ausbildungsbetrieben sowie den Kandidatinnen und Kandidaten ohne Lehrvertrag das
-Prüfungsaufgebot zu oder überwacht die Aufgebote der Chefexpertin oder des Chefexperten und erstellt
-das Kandidatenverzeichnis.
+Prüfungsaufgebot zu oder überwacht die Aufgebote der Chefexpertin oder des Chefexperten und
+erstellt das Kandidatenverzeichnis und
+
+d
+
+führt das Sekretariat des kantonalen Validierungsorgans. [Eingefügt am 27. 5. 2011]
+
 Art. 66
 Chefexpertin, Chefexperte
 Die Chefexpertin oder der Chefexperte
@@ -1136,7 +1141,8 @@ bestimmt die Expertinnen und Experten,
 
 d
 
-ist für das Rechnungswesen (Materialgeld und Spesenabrechung) der Prüfungen verantwortlich,
+ist für die Kontrolle der Material- und Spesenaufwände der Prüfungen verantwortlich, [Fassung
+vom 27. 5. 2011]
 
 e
 
@@ -1144,20 +1150,30 @@ regelt die Beschaffung von Prüfungsaufgaben und -material und
 
 f
 
-sorgt für einheitliche Bewertungskriterien.
+sorgt für einheitliche Bewertungskriterien,
+
+g
+
+sorgt bei Beschwerden gegen den Prüfungsentscheid für die Stellungnahme zu Handen der
+Prüfungskommission und [Eingefügt am 27. 5. 2011]
+
+h
+
+sorgt bei Beschwerden gegen die Lernleistungsbestätigung im Validierungsverfahren für die
+Stellungnahme zu Handen des Validierungsorgans. [Eingefügt am 27. 5. 2011]
 
 Art. 67
 Expertin, Experte
 1 Der Einsatz der Expertin oder des Experten richtet sich nach den Anweisungen der Chefexpertin oder
 
 des Chefexperten und der Prüfungsleitung.
-
 2 Die Expertin oder der Experte hält ihre bzw. seine Feststellungen betreffend ungenügender Ausbildung
 
 der Kandidatin oder des Kandidaten oder fehlender Voraussetzungen im Lehrbetrieb auf dem
 Notenformular oder in einem separaten Bericht fest.
-3 Die Expertinnen und Experten besuchen die angebotenen Aus- und Weiterbildungskurse.
+3 Die Expertinnen und Experten sowie die Fachvorgesetzten besuchen die angebotenen Aus- und
 
+Weiterbildungskurse. [Fassung vom 27. 5. 2011]
 Art. 68
 Mündliche Prüfung
 Die mündliche Prüfung erfolgt im Beisein von zwei Expertinnen oder Experten. In einem Prüfungsprotokoll
@@ -1165,113 +1181,29 @@ werden die Kenntnisse der Kandidatin oder des Kandidaten festgehalten.
 Art. 69
 Schriftliche Prüfung
 Die schriftliche Prüfung ist von zwei Expertinnen oder Experten zu bewerten.
-Art. 70
+Art. 70 [Fassung vom 27. 5. 2011]
 Qualifikationsverfahren in der Allgemeinbildung
-1. Durchführung [Fassung vom 6. 3. 2007]
-1 Die unterrichtenden Lehrkräfte sind verantwortlich für die Vorbereitung, die Durchführung und die
+1. Allgemeines
+1 Das Qualifikationsverfahren in der Allgemeinbildung richtet sich nach der Verordnung des BBT vom 27.
 
-Bewertung in der Allgemeinbildung (AB).
-2 Expertinnen und Experten sind zuzuziehen, falls
+April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung [SR
+412.101.241] und nach den folgenden Bestimmungen.
+2 Die unterrichtenden Lehrkräfte sind verantwortlich für die Vorbereitung, die Bewertung und die
 
-a
+Durchführung des Qualifikationsverfahrens in der Allgemeinbildung. So weit nötig ziehen sie Expertinnen
+und Experten bei.
+Art. 70a [Fassung vom 27. 5. 2011]
+2. Erfahrungsnote
+1 Die Erfahrungsnote berechnet sich aus dem auf eine ganze oder halbe Zahl gerundeten Durchschnitt
 
-die Erfahrungsnote 4 oder tiefer ist,
+aller Semesternoten in den Lernbereichen «Gesellschaft» und «Sprache und Kommunikation».
+2 Im Semester, in dem die Vertiefungsarbeit durchgeführt wird, gibt es keine Semesternoten.
 
-b
-
-die selbstständige Vertiefungsarbeit (SVA) oder die Vertiefungsarbeit (VA) mit einer Note 4 oder
-tiefer bewertet wird oder [Fassung vom 6. 3. 2007]
-
-c
-
-Problemfälle zu beurteilen sind.
-
-Art. 70a [Eingefügt am 6. 3. 2007]
-2. Teilbereiche
-1 Der Qualifikationsbereich der Allgemeinbildung setzt sich bei der drei- und der vierjährigen beruflichen
-
-Grundbildung aus folgenden Teilbereichen zusammen:
-a
-
-der standardisierten Einzelprüfung (StEP),
-
-b
-
-der selbstständigen Vertiefungsarbeit (SVA) und
-
-c
-
-der Erfahrungsnote.
-
-2 Der Qualifikationsbereich der Allgemeinbildung setzt sich bei der zweijährigen beruflichen Grundbildung
-
-aus folgenden Teilbereichen zusammen:
-a
-
-der Vertiefungsarbeit (VA) und
-
-b
-
-der Erfahrungsnote.
-
-Art. 70b [Eingefügt am 6. 3. 2007]
-3. Abschlussnote
-Die Abschlussnote für den Qualifikationsbereich Allgemeinbildung ist das auf eine Dezimale gerundete
-arithmetische Mittel aus den Noten der Teilbereiche gemäss Artikel 70a.
-Art. 70c [Eingefügt am 6. 3. 2007]
-4. StEP
-1 In der StEP werden die Lernbereiche Gesellschaft und Sprache/Kommunikation geprüft.
-2 Die Schulleitung ist für die Validierung verantwortlich.
-
-Art. 70d [Eingefügt am 6. 3. 2007]
-5. SVA
-Die SVA wird im letzten Lehrjahr ausgeführt und ist bis Mitte Mai abzuschliessen. Die unterrichtenden
-
-Lehrkräfte legen Umfang und Thema fest. Bewertet werden Arbeitsprozess und Produkt, Präsentation und
-Prüfungsgespräch (mindestens 15 Minuten pro Kandidatin oder Kandidat). Die SVA kann als Gruppenoder als Einzelarbeit durchgeführt werden.
-Art. 70e [Eingefügt am 6. 3. 2007]
-6. Erfahrungsnote
-Die Erfahrungsnote wird aus dem arithmetischen Mittel aller Semesternoten der beiden Lernbereiche
-Gesellschaft und Sprache/Kommunikation ermittelt.
-Art. 70f [Eingefügt am 6. 3. 2007]
-7. Repetentinnen und Repetenten
-1 Besucht eine Repetentin oder ein Repetent während eines Jahres den AB-Unterricht, so sind die StEP
-
-und die SVA abzulegen. Als Erfahrungsnote gilt der Durchschnitt der im Wiederholungsjahr erzielten
-Jahresnoten.
-2 Repetentinnen und Repetenten ohne genügenden Schulbesuch legen eine mündliche Prüfung ab. Die
-
-Note dieser Einzelprüfung ist das Prüfungsergebnis im Fach AB.
-3 Die Chefexpertin bzw. der Chefexperte legt das Verfahren fest.
-
-Art. 70g [Eingefügt am 6. 3. 2007]
-8. Repetentinnen und Repetenten der zweijährigen beruflichen Grundbildung
-Wird für eine Wiederholung die Berufsfachschule nicht mehr besucht oder weniger als ein Jahr erneut
-besucht, so bleiben die Erfahrungsnote und die Note für die VA bestehen. Andernfalls zählen nur die neu
-erzielten Noten.
-Art. 70h [Eingefügt am 6. 3. 2007]
-9. Kandidatinnen und Kandidaten gemäss Art. 32 BBV
-1 Besucht eine Kandidatin oder ein Kandidat gemäss Art. 32 BBV während mindestens der Hälfte der
-
-gesetzlichen Lehrzeit, mindestens aber während drei Semestern, regelmässig den AB–Unterricht, so sind
-die StEP und die SVA abzulegen. Als Erfahrungsnote gilt der Durchschnitt der erzielten Semesternoten.
-2 Kandidatinnen oder Kandidaten ohne genügenden Schulbesuch legen eine mündliche oder eine
-
-mündliche und schriftliche Prüfung ab. Die Note bzw. der Notendurchschnitt dieser Einzelprüfung ist das
-Prüfungsergebnis im Fach AB.
-3 Die Chefexpertin bzw. der Chefexperte legt das Verfahren fest.
-
-Art. 70i [Eingefügt am 6. 3. 2007]
-10. Lernende mit BM-Unterricht
-1 Lernende mit BM-Unterricht, die nicht in das zweitletzte Semester promoviert wurden, haben die StEP
-
-und die SVA abzulegen. Als Erfahrungsnote gilt der Durchschnitt der im letzten Lehrjahr erzielten
-Semesternoten im Fach AB.
-2 Lernende mit BM-Unterricht, die nicht ins letzte Semester promoviert wurden, haben die StEP
-
-abzulegen. Die Note dieser Einzelprüfung ist das Prüfungsergebnis im Fach AB.
-3 Die Chefexpertin bzw. der Chefexperte legt das Verfahren fest.
-4 Wer die Berufsmaturitätsprüfung nicht bestanden hat, muss keine Prüfung im Fach AB ablegen.
+Art. 70b
+... [Aufgehoben am 27. 5. 2011]
+Art. 70c [Fassung vom 27. 5. 2011]
+4. Schlussprüfung
+1 Die Schlussprüfung ist als schriftliche Einzelprüfung von 120 bis 180 Minuten Dauer abzulegen.
 
 2.8.2 Qualifikationsverfahren bei nicht formal erworbener Bildung
 Art. 71
@@ -1279,25 +1211,16 @@ Anrechnung der Berufspraxis bei einem Lehrabschluss ohne Lehrvertrag
 1 Liegt bereits ein Lehrabschluss vor, so wird dies bei der Berechnung der geforderten Berufspraxis
 
 angemessen berücksichtigt.
-2 Eine allfällige Lehrzeit im gleichen Beruf wird als Berufspraxis angerechnet.
+2 Eine allfällige Lehrzeit im gleichen Berufsfeld wird als Berufspraxis angemessen angerechnet. [Fassung
+
+vom 27. 5. 2011]
 3 In begründeten Fällen wird Teilzeitarbeit zu einem höheren als dem tatsächlich geleisteten
 
 Beschäftigungsgrad als Berufspraxis angerechnet.
-4 Die Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts entscheidet.
+4 ... [Aufgehoben am 27. 5. 2011]
 
 Art. 72
-Kandidatinnen und Kandidaten gemäss Artikel 32 BBV
-1 Besucht eine Kandidatin oder ein Kandidat gemäss Artikel 32 BBV während mindestens der Hälfte der
-
-gesetzlichen Lehrzeit, mindestens aber während drei Semestern, regelmässig den AB-Unterricht, so sind
-die Positionen 1 (VA) und 2 (Schlussprüfung) abzulegen. Als Erfahrungsnote gilt der Durchschnitt der
-erzielten Semesternoten.
-2 Kandidatinnen und Kandidaten ohne genügenden Schulbesuch legen eine mündliche oder eine
-
-mündliche und schriftliche Prüfung ab. Die Note bzw. der Notendurchschnitt dieser Einzelprüfung ist das
-Prüfungsergebnis im Fach AB.
-3 Die Chefexpertin bzw. der Chefexperte legt das Verfahren fest.
-
+... [Aufgehoben am 27. 5. 2011]
 Art. 73
 Zuständigkeit
 1 Die Abteilung Weiterbildung des Mittelschul- und Berufsbildungsamts koordiniert das
@@ -1436,7 +1359,7 @@ Weiterbildung für freiwillige bzw. ehrenamtliche Tätigkeiten und
 
 k
 
-k Grundlagen (basic skills) gemäss geltendem Volksschullehrplan in den Bereichen Mathematik,
+Grundlagen (basic skills) gemäss geltendem Volksschullehrplan in den Bereichen Mathematik,
 Informatik und Sprachen, inkl. Mundartkurse für Französischsprachige.
 
 2 Es werden höchstens 40 Prozent an die Kosten oder folgende Pauschalbeiträge je Kursstunde zu 60
@@ -1502,10 +1425,11 @@ Zielgruppenspezifische Angebote Themenspezifische Angebote
 
 –
 
-2 Als Regionen mit geringer Bevölkerungsdichte gelten die Amtsbezirke Courtelary, Erlach, Frutigen,
+2 Als Regionen mit geringer Bevölkerungsdichte gelten die Verwaltungskreise Berner Jura,
 
-Interlaken, La Neuveville, Moutier, Niedersimmental, Oberhasli, Obersimmental, Saanen, Schwarzenburg,
-Signau und Trachselwald. Massgebend ist der Kursort.
+Obersimmental-Saanen, Frutigen-Niedersimmental und Interlaken-Oberhasli sowie der Verwaltungskreis
+
+Emmental ohne die Agglomeration Burgdorf. Massgebend ist der Kursort. [Fassung vom 27. 5. 2011]
 Art. 79
 1. Beiträge an Beratung von Fachgruppen und Organisationen
 1 An Institutionen und Fachgruppen aus Organisationen, die in der Weiterbildung tätig sind, können auf
@@ -1576,13 +1500,12 @@ Themenbereichen aufgelistet. Innerhalb dieser sind sie chronologisch aufgeführt
 
 f
 
-Die finanzielle Unterstützung durch die Abteilung Weiterbildung des Mittelschul- und
-Berufsbildungsamts ist im Kursprogramm erwähnt.
+... [Aufgehoben am 27. 5. 2011]
 
 2 Es werden höchstens 70 Prozent an die Druckkosten bis höchstens 170 Franken pro Seite ausgerichtet.
 
 Inserateseiten werden nicht berücksichtigt. Flugblätter werden in Seiten aufgeteilt. Das anrechenbare
-Mindestmass pro Seite beträgt 10,5×21 cm (entspricht Format A 5/6).
+Mindestmass pro Seite beträgt 10,5×21 cm (entspricht Format A 6/5 [Fassung vom 27. 5. 2011] ).
 3 Es können Beiträge an die Publikation regionaler Kursprogramme im Internet ausgerichtet werden.
 
 Art. 81
@@ -1595,6 +1518,7 @@ spezifischen Kursangebotes), Koordination, Dokumentation sowie Erprobung neuer L
 
 4. Berufs-, Studien- und Laufbahnberatung
 Art. 82
+
 Grundangebot
 1 Zum Grundangebot der Berufs-, Studien- und Laufbahnberatung gemäss Artikel 111 Absatz 1 BerV
 
@@ -1669,7 +1593,6 @@ Beschaffungswesen (ÖBG [BSG 731.2]).
 angefochten werden.
 6. Übrige Finanzierungsbestimmungen
 6.1 Budget und Jahresrechnung von subventionierten Angeboten
-
 Art. 85
 Kontenplan, Bruttoprinzip
 1 Der Kontenplan der Finanzbuchhaltung richtet sich nach dem Harmonisierten Rechnungsmodell der
@@ -1678,11 +1601,12 @@ Kontenplan, Bruttoprinzip
 2 Es gilt das Bruttoprinzip. Alle Aufwände sind in einem Aufwandkonto und alle Erträge in einem
 
 Ertragskonto zu verbuchen. Aufwand- und Ertragsminderungen sind möglich, wenn die Korrekturen im
+
 selben Jahr erfolgen und denselben Gegenstand betreffen.
 Art. 86
 Mietverträge
-Die Mietkosten werden als Betriebskosten anerkannt, wenn sie vorgängig vom finanzkompetenten Organ
-des Kantons genehmigt worden sind. Folgende Angaben und Unterlagen sind einzureichen:
+Die Mietkosten werden als Betriebskosten anerkannt. Für die Anerkennung der Kosten sind folgende
+Unterlagen einzureichen: [Einleitungssatz Fassung vom 27. 5. 2011]
 a
 
 Mietvertragsentwurf,
@@ -1693,13 +1617,17 @@ Bedarfsnachweis und Belegung,
 
 c
 
-Situationsplan,
+Baujahr des Gebäudes,
 
 d
 
-Grundrisse sowie
+Situationsplan,
 
 e
+
+Grundrisse sowie
+
+f
 
 m2-Zahlen und Angabe der lichten Höhe je Raum.
 
@@ -1727,11 +1655,15 @@ Personalaufwand im Verhältnis zum Umsatz und
 
 c
 
-Umsatz pro angestellte Person und Tag.
+Aufwand Unternehmungsführung und Unternehmensgewinn im Verhältnis zum Umsatz.
+[Fassung vom 27. 5. 2011]
 
-2 Die Werte der Kennzahlen orientieren sich am Durchschnitt. Lokale Besonderheiten können
+2 Die Werte der Kennzahlen müssen in den branchenüblichen Bandbreiten liegen. Lokale Besonderheiten
 
-berücksichtigt werden.
+können berücksichtigt werden. [Fassung vom 27. 5. 2011]
+3 Die Berechnung des Kostendeckungsgrades ist gemäss einem vorgegebenen Kalkulationsschema
+
+einzureichen. [Eingefügt am 27. 5. 2011]
 6.3 Gebühren in der höheren Berufsbildung
 Art. 90
 1 Die Semestergebühr muss innerhalb des gesetzlichen Rahmens von 600 Franken bis 3000 Franken
@@ -1760,6 +1692,7 @@ Gebührenregelungen für vergleichbare Angebote anderer Kantone und privater Anb
 3 Die Semestergebühr setzt sich aus einer Pauschale (Fixkostenanteil) von 600 Franken und einem
 
 Lektionenbeitrag nach folgender Abstufung zusammen: [Absatz 3 eingefügt am 15. 1. 2008]
+
 a
 
 Wirtschaft II
@@ -1847,7 +1780,6 @@ nach der Entschädigung der Berner Fachhochschule richtet.
 Hauptexperten die kantonalen Bestimmungen über die Taggelder und Reiseentschädigungen der
 Mitglieder staatlicher Kommissionen.
 Art. 94
-
 4. Lehrkräfte
 1 Die Mitarbeit der Lehrkräfte als Examinatorinnen und Examinatoren oder als Expertinnen und Experten
 
@@ -1873,7 +1805,7 @@ Art. 96
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Direktionsverordnung vom 18. Oktober 2002 über die Förderung der Erwachsenenbildung
-(EFDV) (BSG 434.111.1)
+(EFDV) (BSG 434.112)
 2. Direktionsverordnung vom 15. Januar 2001 über die Berufsbildung und die Berufsberatung
 (BerDV) (BSG 435.111.1)
 Art. 97
@@ -1889,10 +1821,7 @@ August 2006.
 
 Bern, 6. April 2006
 Der Erziehungsdirektor: Annoni
-Anhang 1 [Fassung vom 15. 1. 2008]
-Zu Artikel 29
-Promotionsfächer, Prüfungsfächer und -dauer der HMS-Prüfungen
-
+Anhang 1 [Aufgehoben am 27. 5. 2011]
 Anhang 2 [Entspricht dem bisherigen Anhang 1]
 Zu Artikel 53
 Prüfungsfächer und -dauer der BM-Prüfungen
@@ -1901,9 +1830,23 @@ Anhang 3
 6.4.2006 DV
 BAG 06–45, in Kraft am 1. 1. 2006 bzw. 1. 6. 2006 und 1. 8. 2006
 Änderungen
+
 6.3.2007 DV
 BAG 07–38, in Kraft am 1. 4. 2007
 15.1.2008 DV
 BAG 08–13, in Kraft am 1. 3. 2008
 27.5.2008 V
 Mittelschuldirektionsverordnung, BAG 08–65 (Art. 149), in Kraft am 1. 8. 2008
+27.5.2011 DV
+BAG 11–87, in Kraft am 1. 8. 2011
+Übergangsbestimmungen
+1. Für Lernende an der HMS, die das Handelsdiplom nach bisherigem Recht erwerben, gelten die
+Artikel 29 und der dazu gehörende Anhang 1 sowie Artikel 32 in der bisherigen Fassung. Für
+Lernende mit BM-Qualifikation gelten weiterhin zusätzlich die Promotionsbestimmungen des
+eidgenössischen Rahmenlehrplans für die Berufsmaturität kaufmännischer Richtung vom 4.
+Februar 2003. Die Anzahl der Promotionsfächer von Artikel 50 Absatz 2 kommt nicht zur
+Anwendung.
+2. Lernende des letzten Ausbildungsgangs nach bisherigem Recht treten bei einer Repetition in die
+neurechtliche Ausbildung ein. Fehlende Ausbildungsteile müssen nachgeholt werden.
+3. Lernende des letzten Ausbildungsgangs nach bisherigem Recht, die die Diplomprüfung nicht
+bestehen, wiederholen die Diplomprüfung nach bisherigem Recht.
