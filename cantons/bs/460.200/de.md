@@ -3,194 +3,198 @@ jurisdiction: "BS"
 number: "460.200"
 title: "Verordnung über die Maturitätskurse für Berufstätige"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/16261/de"
+version: "2011-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/460.200/versions/3686/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3780"
-format: "pdf"
+format: "lexwork"
 ---
-
-Maturitätskurse für Berufstätige: V
 
 460.200
 
 Verordnung über die Maturitätskurse für Berufstätige
-Vom 11. Dezember 2007
-Der Regierungsrat des Kantons Basel-Stadt beschliesst, gestützt auf
-§ 54 Abs. 2 des Schulgesetzes vom 4. April 19291), auf Antrag des Erziehungsrates, folgende Verordnung:
-Ziel
-§ 1. Ziel der Maturitätskurse für Berufstätige (MfB) ist es, befähigten
-Erwachsenen ohne gymnasialen Maturitätsabschluss den Zugang zur
-Universität Basel zu öffnen.
-Lehrplan
-§ 2. Der Unterricht richtet sich nach dem Bildungsplan für die Gymnasien Basel-Stadt.
-Aufnahmebedingungen
-§ 3. Bedingungen für die Aufnahme in die Maturitätskurse für Berufstätige sind:
-– eine in Form eines Aufnahmegesprächs erfolgreich absolvierte Eignungsabklärung;
-– die Ausübung einer Berufstätigkeit während des Kurses mit einem
-Beschäftigungsgrad von mindestens 50%. Begründete Ausnahmen
-bleiben vorbehalten;
-– die Überschreitung des 18. Altersjahres zu Beginn des Vorkurses.
-2
-Über die Aufnahme entscheidet die Schulleitung.
-Beginn und Dauer
-§ 4. Die Kurse beginnen alle zwei Jahre im Januar, erstmals im Januar
-2008.
-2
-Ein Kurs dauert sieben Semester und ist gegliedert in einen Vorkurs
-(1 Semester) und einen Hauptkurs (6 Semester).
-3
-Die Kurse finden jeweils abends statt.
-4
-Die Schulleitung kann Kandidatinnen und Kandidaten mit besonders guten Vorkenntnissen, insbesondere Inhaberinnen und Inhabern
-eines Fachmaturitäts- oder Berufsmaturitätsabschlusses, einen Quereinstieg während der ersten drei Semester ermöglichen.
-Vorkurs
-§ 5. Der Vorkurs dient der Auffrischung des Schulstoffs der Sekundarstufe I, Niveau P (Progymnasium). Der Unterricht im Fach Englisch
-setzt auf der Stufe «Pre-Intermediate» ein.
 
-1)
+Vom 11. Dezember 2007 (Stand 1. August 2011)
 
-SG 410.100.
+Der Regierungsrat des Kantons Basel-Stadt
 
-1
-1. 1. 2008 78
+beschliesst, gestützt auf § 54 Abs. 2 des Schulgesetzes vom 4. April 1929[^1], auf Antrag des Erziehungsrates, folgende Verordnung:
 
-460.200
+###### § 1 \* Angebot
 
-Erwachsenenbildung
+<sup>1</sup> Am Gymnasium Kirschgarten (GKG) werden Maturitätskurse für Berufstätige (MfB) geführt.
 
-Hauptkurs
-§ 6. Der Hauptkurs wird in drei parallelen, nach Fachdisziplinen gegliederten Abteilungen geführt.
-2
-Die Fächer der sprachlich-historischen Abteilung mit Latein sind:
+<sup>2</sup> Ziel der MfB ist es, befähigten Erwachsenen ohne gymnasialen Maturitätsabschluss den Zugang zur Universität Basel zu öffnen.
+
+###### § 2 Lehrplan
+
+<sup>1</sup> Der Unterricht richtet sich nach dem Bildungsplan für die Gymnasien Basel-Stadt.
+
+###### § 3 \* Aufnahmebedingungen
+
+<sup>1</sup> In die MfB aufgenommen werden kann, wer bei Kurseintritt das 18. Altersjahr vollendet hat und
+
+- a) über ein Eidgenössisches Fähigkeitszeugnis mit einem Gesamtdurchschnitt von mindestens 5,3 oder
+- b) über ein Berufsmaturitätszeugnis mit einem Gesamtdurchschnitt von mindestens 4,8 oder
+- c) über einen Fachmittelschulausweis mit einem Gesamtdurchschnitt von mindestens 4,8 verfügt oder
+- d) keine der Bedingungen gem. lit. a–c erfüllt, jedoch eine mindestens zweijährige Arbeitspraxis mit gutem Arbeitszeugnis vorweisen kann und
+- e) eine Eignungsabklärung in Form eines Aufnahmegesprächs erfolgreich absolviert hat.
+
+<sup>2</sup> Über begründete Ausnahmen entscheidet die Schulleitung.
+
+<sup>3</sup> Während des Kurses ist die Ausübung einer Berufstätigkeit mit einem Beschäftigungsgrad von mindestens 50% verlangt. Begründete Ausnahmen bleiben vorbehalten.
+
+###### § 4 Beginn und Dauer
+
+<sup>1</sup> Die Kurse beginnen alle zwei Jahre im Januar, erstmals im Januar 2008.
+
+<sup>2</sup> Ein Kurs dauert sieben Semester und ist gegliedert in einen Vorkurs (1 Semester) und einen Hauptkurs (6 Semester).
+
+<sup>3</sup> Die Kurse finden jeweils abends statt.
+
+<sup>4</sup> Die Schulleitung kann Kandidatinnen und Kandidaten mit besonders guten Vorkenntnissen, insbesondere Inhaberinnen und Inhabern eines Fachmittelschulabschlusses oder Berufsmaturitätszeugnisses, einen Quereinstieg während der ersten drei Semester ermöglichen. \*
+
+###### § 5 Vorkurs
+
+<sup>1</sup> Der Vorkurs dient der Auffrischung des Schulstoffs der Sekundarstufe I, Niveau P (Progymnasium). Der Unterricht im Fach Englisch setzt auf der Stufe «Pre-Intermediate» ein.
+
+###### § 6 Hauptkurs
+
+<sup>1</sup> Der Hauptkurs wird in drei parallelen, nach Fachdisziplinen gegliederten Abteilungen geführt.
+
+<sup>2</sup> Die Fächer der sprachlich-historischen Abteilung mit Latein sind:
+
 – Deutsch;
+
 – Französisch;
+
 – Englisch;
+
 – Geschichte;
+
 – Latein.
-3
-Die Fächer der sprachlich-historischen Abteilung mit Mathematik
-sind:
+
+<sup>3</sup> Die Fächer der sprachlich-historischen Abteilung mit Mathematik sind:
+
 – Deutsch;
+
 – Französisch;
+
 – Englisch;
+
 – Geschichte;
+
 – Mathematik.
-4
-Die Fächer der mathematisch-naturwissenschaftlichen Abteilung
-sind:
+
+<sup>4</sup> Die Fächer der mathematisch-naturwissenschaftlichen Abteilung sind:
+
 – Deutsch;
+
 – Französisch-Englisch;
+
 – Mathematik;
+
 – Biologie;
+
 – Physik-Chemie.
-Fraktionierung
-§ 7. Es ist den Kursteilnehmenden erlaubt, die Maturitätskurse in
-zwei Teile fraktioniert abzuschliessen.
-Zeugnisse
-§ 8. Die Kursteilnehmenden erhalten am Ende jedes Semesters
-Zeugnisse, die Auskunft über ihre Leistungen erteilen. Die Leistungen
-werden in ganzen und halben Noten ausgedrückt, wobei 6 die besten,
-1 die geringsten Leistungen bezeichnet.
-Promotion
-§ 9. Die Kursteilnehmenden werden am Ende eines Semesters definitiv befördert, wenn der Durchschnitt der Zeugnisnoten aller Fächer
-mindestens 4,0 beträgt.
-2
-Über die Beförderung entscheidet die Konferenz der im entsprechenden Kurs unterrichtenden Lehrpersonen aufgrund der von den
-Fachlehrpersonen eingereichten Fachnoten.
 
-2
+###### § 7 Fraktionierung
 
-Maturitätskurse für Berufstätige: V
+<sup>1</sup> Es ist den Kursteilnehmenden erlaubt, die Maturitätskurse in zwei Teile fraktioniert abzuschliessen.
 
-460.200
+###### § 8 Zeugnisse
 
-Remotion
-§ 10. Kursteilnehmende, welche nicht definitiv in das nächste Semester befördert werden, müssen entweder
+<sup>1</sup> Die Kursteilnehmenden erhalten am Ende jedes Semesters Zeugnisse, die Auskunft über ihre Leistungen erteilen. Die Leistungen werden in ganzen und halben Noten ausgedrückt, wobei 6 die besten, 1 die geringsten Leistungen bezeichnet.
+
+###### § 9 Promotion
+
+<sup>1</sup> Die Kursteilnehmenden werden am Ende eines Semesters definitiv befördert, wenn der Durchschnitt der Zeugnisnoten aller Fächer mindestens 4,0 beträgt.
+
+<sup>2</sup> Über die Beförderung entscheidet die Konferenz der im entsprechenden Kurs unterrichtenden Lehrpersonen aufgrund der von den Fachlehrpersonen eingereichten Fachnoten.
+
+###### § 10 Remotion
+
+<sup>1</sup> Kursteilnehmende, welche nicht definitiv in das nächste Semester befördert werden, müssen entweder
+
 – ein Jahr aussetzen und die letzten beiden Semester bzw. bei Nichtbeförderung im 1. Semester das letzte Semester vor der Nichtbeförderung im Folgekurs wiederholen, oder
-– sie können schriftlich die provisorische Beförderung in das nächste
-Semester beantragen.
-2
-Kursteilnehmende, die die provisorische Beförderung beantragen,
-müssen für die definitive Beförderung in den Fächern mit einer Zeugnisnote unter 4,0 innerhalb der ersten sechs Wochen des neuen Semesters eine Nachprüfung absolvieren und in jeder Nachprüfung mindestens die Note 4,0 erreichen. Sind eine oder mehrere Nachprüfungen
-ungenügend, gilt Abs. 1 lemma 1.
-3
-Ein Kursjahr kann nur einmal wiederholt werden. Die provisorische
-Beförderung kann innerhalb von zwei aufeinander folgenden Kursjahren nur einmal beantragt werden.
-Ausnahmen
-§ 11. Auch wenn die Voraussetzungen für eine Remotion gemäss § 10
-erfüllt sind, kann die Konferenz der im entsprechenden Kurs unterrichtenden Lehrpersonen von einer solchen absehen, wenn die Leistungen
-der Kursteilnehmenden durch unregelmässige Vorbildung, längere
-Krankheit oder ungünstige häusliche Verhältnisse so beeinträchtigt
-worden sind, dass ihnen in einzelnen Fächern keine oder keine genügenden Noten erteilt werden können.
-2
-In diesen Fällen lautet die Eintragung im Zeugnis: Befördert gemäss
-§ 11 der Verordnung über die Maturitätskurse für Berufstätige.
-Abschlussprüfungen
-§ 12. Die Kursteilnehmenden haben am Ende des Hauptkurses eine
-Maturitätsprüfung in fünf Fächern abzulegen. Die Prüfungen werden
-gemäss der Verordnung über die Abschlussprüfungen der Maturitätskurse für Berufstätige durchgeführt.
-Kursgeld
-§ 13. Die Kursgebühren richten sich nach der Kursgeldverordnung
-für die Maturitätskurse für Berufstätige des Kantons Basel-Stadt. Die
-Kursteilnehmenden haben daneben für Lehrmittel und Schulmaterial
-aufzukommen.
 
-3
-1. 1. 2008 78
+– sie können schriftlich die provisorische Beförderung in das nächste Semester beantragen.
 
-460.200
+<sup>2</sup> Kursteilnehmende, die die provisorische Beförderung beantragen, müssen für die definitive Beförderung in den Fächern mit einer Zeugnisnote unter 4,0 innerhalb der ersten sechs Wochen des neuen Semesters eine Nachprüfung absolvieren und in jeder Nachprüfung mindestens die Note 4,0 erreichen. Sind eine oder mehrere Nachprüfungen ungenügend, gilt Abs. 1 Lemma 1.
 
-Erwachsenenbildung
+<sup>3</sup> Ein Kursjahr kann nur einmal wiederholt werden. Die provisorische Beförderung kann innerhalb von zwei aufeinander folgenden Kursjahren nur einmal beantragt werden.
 
-Ausschluss
-§ 14. Kursteilnehmende, die durch ihr Betragen, durch andauernde
-Widersetzlichkeit oder durch sonstiges ungebührliches Verhalten den
-Unterricht oder andere Kursteilnehmende gefährden, können von der
-Aufsichtskommission ausgeschlossen werden. Insbesondere können
-Kursteilnehmende auch bei andauerndem Verstoss gegen das von der
-Schulleitung zu erlassende Absenzenreglement ausgeschlossen werden.
-Aufsichtskommission
-§ 15. Die Vorsteherin oder der Vorsteher des Erziehungsdepartementes ernennt eine Kommission, die mit der Aufsicht über die MfB
-betraut ist und deren Aufgabe es ist, der Schulleiterin oder dem Schulleiter in allen Fragen beizustehen und die Verbindung zur Universität
-herzustellen.
-2
-Dieser Kommission müssen angehören:
-– eine Vertretung des Erziehungsdepartementes Basel-Stadt,
-– eine Vertretung der Bildungs-, Kultur- und Sportdirektion BaselLandschaft,
-– zwei Vertretungen der Universität Basel, welche verschiedenen Fakultäten angehören, und
-– eine Vertretung der Berufsmaturitätsschulen.
-3
-Die Vertreterin oder der Vertreter des Erziehungsdepartementes
-Basel-Stadt präsidiert die Aufsichtskommission. Die Schulleiterin bzw.
-der Schulleiter und eine Vertretung der Lehrerschaft der MfB nehmen
-an der Sitzung der Aufsichtskommission mit beratender Stimme teil.
-Schulleitung
-§ 16. Den MfB steht eine Schulleiterin oder ein Schulleiter vor. Sie
-oder er ist für die Leitung der MfB verantwortlich.
-2
-Anstellungsbehörde für die Schulleiterin oder den Schulleiter ist die
-vorgesetzte Stelle. Die Aufsichtskommission der MfB ist vor der Anstellung zu konsultieren.
-Rechtsmittel
-§ 17. Gegen Verfügungen der Aufsichtskommisson kann nach den
-allgemeinen Bestimmungen an den Erziehungsrat und an das Verwaltungsgericht rekurriert werden.
-2
-Gegen Verfügungen der Schulleitung und der Konferenz der Lehrpersonen kann nach den allgemeinen Bestimmungen an die zuständige
-Departementsvorsteherin oder den zuständigen Departementsvorsteher rekurriert werden.
+###### § 11 Ausnahmen
 
-4
+<sup>1</sup> Auch wenn die Voraussetzungen für eine Remotion gemäss § 10 erfüllt sind, kann die Konferenz der im entsprechenden Kurs unterrichtenden Lehrpersonen von einer solchen absehen, wenn die Leistungen der Kursteilnehmenden durch unregelmässige Vorbildung, längere Krankheit oder ungünstige häusliche Verhältnisse so beeinträchtigt worden sind, dass ihnen in einzelnen Fächern keine oder keine genügenden Noten erteilt werden können.
 
-Maturitätskurse für Berufstätige: V
+<sup>2</sup> In diesen Fällen lautet die Eintragung im Zeugnis: Befördert gemäss § 11 der Verordnung über die Maturitätskurse für Berufstätige.
 
-460.200
+###### § 12 Abschlussprüfungen
 
-Übergangsbestimmung
-§ 18. Für alle Kursteilnehmenden, welche den Kurs vor Wirksamwerden der neuen Verordnung über die Maturitätskurse für Berufstätige
-begonnen haben, gilt die Ordnung für die Maturitätskurse für Berufstätige vom 17. März 1971 weiterhin.
-Schlussbestimmung
-§ 19. Durch die vorliegende Verordnung wird die Ordnung für die
-Maturitätskurse für Berufstätige vom 17. März 1971 aufgehoben.
-2
-Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2008 wirksam.
+<sup>1</sup> Die Kursteilnehmenden haben am Ende des Hauptkurses eine Maturitätsprüfung in fünf Fächern abzulegen. Die Prüfungen werden gemäss der Verordnung über die Abschlussprüfungen der Maturitätskurse für Berufstätige durchgeführt.
 
-5
-1. 1. 2008 78
+###### § 13 Kursgeld
+
+<sup>1</sup> Die Kursgebühren richten sich nach der Verordnung über die Gebühren im Bereich Maturitätskurse für Berufstätige vom 1. Juni 2010. Die Kursteilnehmenden haben daneben für Lehrmittel und Schulmaterial aufzukommen. \*
+
+###### § 14 Ausschluss
+
+<sup>1</sup> Kursteilnehmende, die durch ihr Betragen, durch andauernde Widersetzlichkeit oder durch sonstiges ungebührliches Verhalten den Unterricht oder andere Kursteilnehmende gefährden, können von der Aufsichtskommission ausgeschlossen werden. Insbesondere können Kursteilnehmende auch bei andauerndem Verstoss gegen das von der Schulleitung zu erlassende Absenzenreglement ausgeschlossen werden.
+
+###### § 15 \* Aufsichtskommission
+
+<sup>1</sup> Die Schulkommission des GKG ist mit der Aufsicht über die MfB betraut.
+
+<sup>2</sup> Die Schulleiterin oder der Schulleiter und eine Vertretung der Lehrerschaft der MfB nehmen an der Sitzung der Schulkommission des GKG mit beratender Stimme teil, wenn Geschäfte der MfB behandelt werden.
+
+###### § 16 Schulleitung
+
+<sup>1</sup> Den MfB steht eine Schulleiterin oder ein Schulleiter vor. Sie oder er ist für die Leitung der MfB verantwortlich.
+
+<sup>2</sup> Anstellungsbehörde für die Schulleiterin oder den Schulleiter ist der Rektor oder die Rektorin des GKG. Die Schulkommission des GKG ist vor der Anstellung zu konsultieren. \*
+
+###### § 17 Rechtsmittel
+
+<sup>1</sup> Gegen Verfügungen der Schulkommisson kann nach den allgemeinen Bestimmungen an den Erziehungsrat und an das Verwaltungsgericht rekurriert werden. \*
+
+<sup>2</sup> Gegen Verfügungen der Schulleitung und der Konferenz der Lehrpersonen kann nach den allgemeinen Bestimmungen an die zuständige Departementsvorsteherin oder den zuständigen Departementsvorsteher rekurriert werden.
+
+###### § 18 Übergangsbestimmung
+
+<sup>1</sup> Für alle Kursteilnehmenden, welche den Kurs vor Wirksamwerden der neuen Verordnung über die Maturitätskurse für Berufstätige begonnen haben, gilt die Ordnung für die Maturitätskurse für Berufstätige vom 17. März 1971 weiterhin.
+
+###### § 19 Schlussbestimmung
+
+<sup>1</sup> Durch die vorliegende Verordnung wird die Ordnung für die Maturitätskurse für Berufstätige vom 17. März 1971 aufgehoben.
+
+<sup>2</sup> Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2008 wirksam.
+
+KB 15.12.2007
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 11.12.2007 | 01.01.2008 | Erlass | Erstfassung | KB 15.12.2007 |
+| 21.06.2011 | 01.08.2011 | § 1 | totalrevidiert | - |
+| 21.06.2011 | 01.08.2011 | § 3 | totalrevidiert | - |
+| 21.06.2011 | 01.08.2011 | § 4 Abs. 4 | geändert | - |
+| 21.06.2011 | 01.08.2011 | § 13 Abs. 1 | geändert | - |
+| 21.06.2011 | 01.08.2011 | § 15 | totalrevidiert | - |
+| 21.06.2011 | 01.08.2011 | § 16 Abs. 2 | geändert | - |
+| 21.06.2011 | 01.08.2011 | § 17 Abs. 1 | geändert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | KB 15.12.2007 |
+| § 1 | 21.06.2011 | 01.08.2011 | totalrevidiert | - |
+| § 3 | 21.06.2011 | 01.08.2011 | totalrevidiert | - |
+| § 4 Abs. 4 | 21.06.2011 | 01.08.2011 | geändert | - |
+| § 13 Abs. 1 | 21.06.2011 | 01.08.2011 | geändert | - |
+| § 15 | 21.06.2011 | 01.08.2011 | totalrevidiert | - |
+| § 16 Abs. 2 | 21.06.2011 | 01.08.2011 | geändert | - |
+| § 17 Abs. 1 | 21.06.2011 | 01.08.2011 | geändert | - |
+
+[^1]: SG 410.100.
