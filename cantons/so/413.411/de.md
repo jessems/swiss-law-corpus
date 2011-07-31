@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SO"
 number: "413.411"
-title: "Promotionsreglement für die Volksschule"
+title: "Übergangsreglement zur Promotion in der Volksschule"
 lang: "de"
-version: "2009-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/413.411/versions/3501/show_as_json"
+version: "2011-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/413.411/versions/3800/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15872"
 format: "lexwork"
 ---
 
 413.411
 
-Promotionsreglement für die Volksschule
+Übergangsreglement zur Promotion in der Volksschule\*
 
-Vom 13.11.2006 (Stand 01.08.2009)
+Vom 13.11.2006 (Stand 01.08.2011)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 
@@ -213,6 +213,21 @@ beschliesst:
 
 <sup>2</sup> Die §§ 13 und 14 treten am 1. August 2007 in Kraft.
 
+###### § 28\* Geltungsdauer und Ausserkrafttreten
+
+<sup>1</sup> Dieses Reglement gilt in den folgenden Schuljahren noch für die angegebenen Klassen:
+
+- a) Schuljahr 2011/2012: 3., 4., 5., 6. Klasse der Primarschule für diejenigen Schulen, welche die Spezielle Förderung nach § 36 des Volksschulgesetzes vom 14. September 1969[^3] noch nicht umgesetzt haben; 2., 3. Klasse der Sekundarschule;
+- b) Schuljahr 2012/2013: 3. Klasse der Sekundarschule.
+
+<sup>2</sup> Für die Schulen im Leimental gilt es in den folgenden Schuljahren noch für die angegebenen Klassen:
+
+- a) Schuljahr 2011/2012: 3., 4., 5. Klasse der Primarschule für diejenigen Schulen, welche die Spezielle Förderung nach § 36 des Volksschulgesetzes vom 14. September 1969[^4] noch nicht umgesetzt haben; 2., 3., 4. Klasse der Sekundarschule;
+- b) Schuljahr 2012/2013: 3., 4. Klasse der Sekundarschule;
+- c) Schuljahr 2013/2014: 4. Klasse der Sekundarschule.
+
+<sup>3</sup> Dieses Reglement tritt per 31. Juli 2014 ausser Kraft
+
 Publiziert im Amtsblatt vom 1. Dezember 2006.
 
 GS 101, 205
@@ -226,16 +241,22 @@ GS 101, 205
 | 11.01.2008 | 11.01.2008 | § 14 | totalrevidiert | - |
 | 07.05.2009 | 01.08.2009 | § 6 | totalrevidiert | - |
 | 07.05.2009 | 01.08.2009 | § 8 Abs. 2, c) | geändert | - |
+| 12.07.2010 | 01.08.2011 | Erlasstitel | geändert | GS 2010, 132 |
+| 12.07.2010 | 01.08.2011 | § 28 | eingefügt | GS 2010, 132 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.11.2006 | 01.01.2007 | Erstfassung | GS 101, 205 |
+| Erlasstitel | 12.07.2010 | 01.08.2011 | geändert | GS 2010, 132 |
 | § 6 | 07.05.2009 | 01.08.2009 | totalrevidiert | - |
 | § 8 Abs. 2, c) | 07.05.2009 | 01.08.2009 | geändert | - |
 | § 13 | 19.03.2007 | 01.08.2007 | totalrevidiert | - |
 | § 14 | 11.01.2008 | 11.01.2008 | totalrevidiert | - |
+| § 28 | 12.07.2010 | 01.08.2011 | eingefügt | GS 2010, 132 |
 
 [^1]: BGS 413.111.
 [^2]: GS 86, 524 (BGS 413.411).
+[^3]: BGS 413.111.
+[^4]: BGS 413.111.
