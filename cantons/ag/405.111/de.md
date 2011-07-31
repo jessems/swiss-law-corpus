@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.111"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/3674/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/3675/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1092"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Schuldienste 1)
-Vom 25. April 1988 (Stand 1. August 2010)
+Vom 25. April 1988 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 60a Abs. 2 und 3 sowie 61 Abs. 2 und 3 des Schulgesetzes vom
@@ -22,9 +22,9 @@ Schuldienste vom 29. April 1986 3) sowie § 2 Abs. 1 des Gesundheitsgesetzes
 (GesG) vom 20. Januar 2009 4), 5)
 beschliesst:
 
-1. Bildungsberatung 6)
-1.1. Allgemeine Bestimmungen 7)
-§ 1 8) Anmeldung
+1. Bildungsberatung 1)
+1.1. Allgemeine Bestimmungen 1)
+§ 1 1) Anmeldung
 1
 Gruppen bezogene schulpsychologische Anliegen bedürfen eines Auftrags der
 zuständigen Schulleitung.
@@ -36,12 +36,6 @@ zuständigen Schulleitung.
 4)
 5)
 
-6)
-
-7)
-
-8)
-
 Fassung gemäss Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
 S. 622).
 SAR 401.100
@@ -49,12 +43,6 @@ SAR 405.110
 SAR 301.100
 Fassung gemäss Ziff. II./9. der Verordnung zum Gesundheitsgesetz (GesV) vom
 11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 418).
-Fassung gemäss Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-Fassung gemäss Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-Fassung gemäss Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
 
 AGS Bd. 12 S. 587
 
@@ -69,7 +57,7 @@ Aufzeichnungen gemacht. Diese sind nach Abschluss der Beratungen während
 2
 Klientinnen und Klienten, bei Minderjährigen mit deren Einverständnis auch die
 Eltern, haben ein umfassendes Auskunfts- und Akteneinsichtsrecht.
-§ 3 2) Zugang
+§ 3 1) Zugang
 1
 Kinder und Jugendliche in der Volksschule werden aufgrund des kantonalen
 Regos-Plans den jeweiligen Beratungsstellen zugeteilt.
@@ -78,14 +66,33 @@ Die übrigen Personen können sich bei einem Regionalstandort ihrer Wahl
 anmelden. Dieser entscheidet aufgrund von Angebot und Nachfrage, wo die
 Dienstleistung erbracht wird.
 
-1.2. Schulpsychologischer Dienst 3)
-§ 4 4) Standorte
+1.2. Schulpsychologischer Dienst 2)
+§ 4 1) Standorte
 1
 Regionalstandorte des Schulpsychologischen Diensts sind Aarau, Baden,
 Rheinfelden, Wohlen, Zofingen und Zurzach.
 2
 Die Regionalstellen sorgen für Ambulatorien zur Sicherung eines gleichwertigen
 und schulnahen Angebots.
+§ 5 3)
+
+…
+
+§ 6 3)
+
+…
+
+§ 7 3)
+
+…
+
+§ 8 3)
+
+…
+
+§ 9 3)
+
+…
 
 1)
 
@@ -93,93 +100,29 @@ und schulnahen Angebots.
 
 3)
 
-4)
-
 2
 
 Fassung gemäss Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
 S. 622).
-Fassung gemäss Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
 Eingefügt durch Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
 S. 622).
-Fassung gemäss Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
+Aufgehoben durch Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
 S. 622).
 
 405.111
-§ 5 1)
 
-...
+§ 10 1) …
+§ 11 1) …
 
-§ 6 2)
-
-...
-
-§ 7 3)
-
-...
-
-§ 8 4)
-
-...
-
-§ 9 5)
-
-...
-
-§ 10 6) ...
-§ 11 7) ...
-
-1.3. Beratungsdienste für Ausbildung und Beruf 8)
-§ 12 9) Zuständigkeit
+1.3. Beratungsdienste für Ausbildung und Beruf 2)
+§ 12 2) Zuständigkeit
 1
 Das Departement Bildung, Kultur und Sport schliesst mit dem Leistungserbringer
 einen Rahmenvertrag und einen Leistungsvertrag ab, sorgt für die interkantonale
 Koordination der Angebote und ist als Controllingstelle zuständig für die
 Berichterstattung an den Regierungsrat. Der Rahmenvertrag enthält den
 Leistungsauftrag für die Beratungsdienste für Ausbildung und Beruf.
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-8)
-
-9)
-
-Aufgehoben durch Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-Aufgehoben durch Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-Aufgehoben durch Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-Aufgehoben durch Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-Aufgehoben durch Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-Aufgehoben durch Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-Aufgehoben durch Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-Fassung gemäss Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-Fassung gemäss Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-
-3
-
-405.111
-§ 13 1) Leistungsvereinbarungsperioden
+§ 13 2) Leistungsvereinbarungsperioden
 1
 Der Rahmenvertrag wird auf 4 Jahre abgeschlossen.
 2
@@ -193,17 +136,33 @@ Der Leistungserbringer erstattet dem Departement Bildung, Kultur und Sport
 mindestens einmal pro Jahr Bericht über die Einhaltung des Leistungsvertrags.
 1
 
-§ 15 3) Finanzierungsgrundsätze
+§ 15 2) Finanzierungsgrundsätze
 a) Kosten-/ Leistungsrechnung
 1
 Der Leistungserbringer führt eine Kosten-/Leistungsrechnung als Grundlage für
 die Berechnung, Überwachung und Abrechnung des Globalbeitrags im Rahmen des
 Leistungsvertrags sowie für die betriebswirtschaftliche Führung.
-§ 15a 4) b) Überschussverteilung
+§ 15a 3) b) Überschussverteilung
 1
 Weist der Saldo der laufenden Rechnung am Ende des Budgetjahrs einen
 Überschuss aus, ist dieser der nächsten Periode anzurechnen.
-§ 15b 5) c) Zusatzfinanzierung
+1)
+
+2)
+
+3)
+
+Aufgehoben durch Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
+S. 622).
+Fassung gemäss Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
+S. 622).
+Eingefügt durch Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
+S. 622).
+
+3
+
+405.111
+§ 15b 1) c) Zusatzfinanzierung
 1
 Reichen die für den Saldo der laufenden Rechnung bewilligten Mittel zur
 Erbringung der im Leistungsvertrag umschriebenen Leistungen nicht aus, ist dessen
@@ -214,107 +173,52 @@ kompensieren.
 3
 Beim Vorliegen veränderter Voraussetzungen kann vom Grundsatz der
 Kompensation abgewichen werden.
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-4
-
-Fassung gemäss Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-Fassung gemäss Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-Fassung gemäss Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-Eingefügt durch Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-Eingefügt durch Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-
-405.111
 § 15c 1) d) Zusatzleistungen
-1
 Zusatzleistungen von grossem öffentlichen Interesse dürfen zu nicht
 kostendeckenden Preisen angeboten werden.
 2
 Diese bedürfen eines besonderen Leistungsvertrags, worin der Deckungsbeitrag
 festgelegt wird.
-§ 15d 2) e) Finanzaufsicht
+1
+
+§ 15d 1) e) Finanzaufsicht
 1
 Der Leistungserbringer muss über eine externe Kontrollstelle verfügen.
+
+2. Ärztliche Schuldienste
+2.1. Kantonaler kinder- und jugendpsychiatrischer Dienst
+§ 16 2) …
+§ 17 2) …
+§ 18 2) …
+§ 19 2) …
 
 1)
 
 2)
 
-Eingefügt durch Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
-Eingefügt durch Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 622).
+4
 
-5
+Eingefügt durch Verordnung vom 29. Juni 2005, in Kraft seit 1. Januar 2006 (AGS 2005
+S. 622).
+Aufgehoben durch § 17 AbS. 2 des Dekretes über die psychiatrischen Dienste des Kantons
+Aargau vom 28. März 1995, in Kraft seit 28. März 1995 (AGS 1995 S. 51; Berichtigung:
+AGS 1995 S. 165).
 
 405.111
-2. Ärztliche Schuldienste
-2.1. Kantonaler kinder- und jugendpsychiatrischer Dienst
-§ 16 1) ...
-§ 17 2) ...
-§ 18 3) ...
-§ 19 4) ...
-
 2.2. Schularzt
 2.2.1. Allgemeines
-§ 20 5) Voraussetzungen
+§ 20 1) Voraussetzungen
 1
 Als Schulärztin oder Schularzt kann beauftragt werden, wer praktiziert und über
 eine aargauische Praxisbewilligung verfügt; über Ausnahmen befindet das
-Gesundheitsdepartement 6).
+Gesundheitsdepartement 2).
 § 21
 Aufgaben
 1
 Der Schularzt veranlasst die vorgeschriebenen und die durch die Umstände
 gebotenen Vorbeugungs- und Bekämpfungsmassnahmen gegen Krankheiten und
 Unfälle.
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-6
-
-Aufgehoben durch § 17 AbS. 2 des Dekretes über die psychiatrischen Dienste des Kantons
-Aargau vom 28. März 1995, in Kraft seit 28. März 1995 (AGS 1995 S. 51; Berichtigung:
-AGS 1995 S. 165).
-Aufgehoben durch § 17 AbS. 2 des Dekretes über die psychiatrischen Dienste des Kantons
-Aargau vom 28. März 1995, in Kraft seit 28. März 1995 (AGS 1995 S. 51; Berichtigung:
-AGS 1995 S. 165).
-Aufgehoben durch § 17 AbS. 2 des Dekretes über die psychiatrischen Dienste des Kantons
-Aargau vom 28. März 1995, in Kraft seit 28. März 1995 (AGS 1995 S. 51; Berichtigung:
-AGS 1995 S. 165).
-Aufgehoben durch § 17 AbS. 2 des Dekretes über die psychiatrischen Dienste des Kantons
-Aargau vom 28. März 1995, in Kraft seit 28. März 1995 (AGS 1995 S. 51; Berichtigung:
-AGS 1995 S. 165).
-Fassung gemäss Verordnung über die Anstellung und Löhne der Lehrpersonen (VALL)
-vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 260).
-Heute: Departement Gesundheit und Soziales
-
-405.111
 2
-
 Er berät die Schulbehörden, die Schulleitungen, die Lehrkräfte und die Eltern in
 Fragen der Gesundheitserziehung und -förderung.
 3
@@ -322,7 +226,7 @@ In seiner schulärztlichen Tätigkeit arbeitet er mit den Hausärzten, den zust�
 Beratungsstellen sowie den übrigen Schuldiensten zusammen.
 4
 Das Departement Gesundheit und Soziales legt im Einvernehmen mit dem
-Departement Bildung, Kultur und Sport das Pflichtenheft fest. 1)
+Departement Bildung, Kultur und Sport das Pflichtenheft fest. 3)
 
 2.2.2. Untersuchung der Schüler
 § 22
@@ -332,7 +236,7 @@ Die schulärztliche Untersuchung dient dazu, den Gesundheitszustand der Schüler
 festzustellen sowie Gesundheits- oder Entwicklungsstörungen rechtzeitig zu
 erkennen.
 2
-Die schulärztliche Untersuchung ist obligatorisch und umfasst eine 2)
+Die schulärztliche Untersuchung ist obligatorisch und umfasst eine 4)
 a)
 Einschulungsuntersuchung im Kindergarten oder in der 1. Klasse,
 b)
@@ -343,52 +247,48 @@ Untersuchungstermine rechtzeitig fest. 3)
 3
 Die Ergebnisse dieser Untersuchungen werden auf der jeweiligen ärztlichen
 Schülerkarte festgehalten.
+1)
+
+2)
+3)
+
+4)
+
+Fassung gemäss Verordnung über die Anstellung und Löhne der Lehrpersonen (VALL)
+vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 260).
+Heute: Departement Gesundheit und Soziales
+Eingefügt durch Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
+S. 83).
+Fassung gemäss Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
+S. 83).
+
+5
+
+405.111
 4
+
 Untersuchungen gemäss Absatz 2 können auf eigene Kosten auch bei einer
 privaten Ärztin oder bei einem privaten Arzt durchgeführt werden. Die Eltern sind
 von der Schulleitung über diese Möglichkeit mindestens zwei Monate vor dem
 schulärztlichen Untersuchungstermin schriftlich zuinformieren. Ist bis zu diesem
 Termin keine private Untersuchung erfolgt oder vereinbart, führt die Schulärztin
-oder der Schularzt die Untersuchung durch. 4)
+oder der Schularzt die Untersuchung durch. 1)
 5
 Die private Ärztin oder der private Arzt teilt der Schulärztin oder dem Schularzt
 jede Untersuchung gemäss Absatz 2 unverzüglich schriftlich mit und bestätigt, sie
 nach den Vorgaben des Departements Gesundheit und Soziales durchgeführt zu
-haben. 5)
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-Eingefügt durch Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 83).
-Fassung gemäss Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 83).
-Eingefügt durch Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 83).
-Eingefügt durch Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 83).
-Eingefügt durch Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 83).
-
-7
-
-405.111
-§ 23 1) Umfang und Dauer
+haben. 1)
+§ 23 2) Umfang und Dauer
 1
 Umfang und Dauer der Untersuchungen sowie allfällige Nachuntersuchungen sind
 im Pflichtenheft geregelt.
 § 24 2) Weitere Untersuchungen
-1
 Das Departement Gesundheit und Soziales kann im Einvernehmen mit dem
 Departement Bildung, Kultur und Sport weitere Untersuchungen an den Schulen
 anordnen, wenn dies im Interesse der öffentlichen Gesundheitspflege liegt.
+
+1
+
 § 25
 Einzeluntersuchung
 Der Schularzt untersucht auch einzelne Schüler, die ihm von der Schulbehörde
@@ -405,24 +305,30 @@ Klassenlehrer Meldung zu erstatten und die geeigneten Massnahmen zu empfehlen.
 2
 Für eine allfällige Behandlung besteht freie Arztwahl.
 
+2.2.3. … 3)
+
 1)
 
 2)
 
-8
+3)
 
-Fassung gemäss Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
+6
+
+Eingefügt durch Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
 S. 83).
 Fassung gemäss Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
 S. 83).
+Aufgehoben durch Verordnung vom 24. März 2010, in Kraft seit 1. August 2010
+(AGS 2010 S. 83).
 
 405.111
-2.2.3. ... 1)
-§ 27 2) ...
-§ 28 3) ...
+
+§ 27 1) …
+§ 28 1) …
 
 2.2.4. Vorbeugende Massnahmen
-§ 29 4) Gesundheitsförderung
+§ 29 2) Gesundheitsförderung
 1
 Wenn im Rahmen der lehrplanmässigen Gesundheitsförderung bestimmte
 Unterrichtsthemen es erfordern, können die Lehrkräfte im Einverständnis mit der
@@ -451,20 +357,12 @@ Gewalt erforderlich.
 
 2)
 
-3)
-
-4)
-
-Aufgehoben durch Verordnung vom 24. März 2010, in Kraft seit 1. August 2010
-(AGS 2010 S. 83).
-Aufgehoben durch Verordnung vom 24. März 2010, in Kraft seit 1. August 2010
-(AGS 2010 S. 83).
 Aufgehoben durch Verordnung vom 24. März 2010, in Kraft seit 1. August 2010
 (AGS 2010 S. 83).
 Fassung gemäss Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
 S. 83).
 
-9
+7
 
 405.111
 2.2.5. Übertragbare Krankheiten
@@ -511,7 +409,7 @@ Stellungnahme unterbreiten.
 2)
 3)
 
-10
+8
 
 Fassung gemäss Ziff. II./9. der Verordnung zum Gesundheitsgesetz (GesV) vom
 11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 418).
@@ -527,7 +425,7 @@ Bezüglich Berufsgeheimnis und Meldepflicht gelten die einschlägigen
 Bestimmungen der eidgenössischen und der kantonalen Gesetzgebung.
 
 2.2.7. Administration
-§ 36 1) ...
+§ 36 1) …
 § 37 2) Schülerkarten und Bestätigungen
 1
 Die Schulärztin oder der Schularzt führt über jede Schülerin und jeden Schüler eine
@@ -541,7 +439,7 @@ Schulärztin oder dem Schularzt der neuen Schule zu übergeben.
 Nach Abschluss der Volksschule beziehungsweise der Ausbildung an
 Mittelschulen werden die Schülerkarten und Bestätigungen den Eltern und bei
 Mündigkeit den Schülerinnen und Schülern ausgehändigt.
-§ 38 3) Tätigkeitsberichte
+§ 38 2) Tätigkeitsberichte
 1
 Jede Schulärztin und jeder Schularzt erstattet der Auftraggeberin oder dem
 Auftraggeber zuhanden des Departements Gesundheit und Soziales Bericht über die
@@ -551,7 +449,7 @@ Das Departement legt die Vorgaben für die Berichterstattung fest und wertet die
 schulärztliche Tätigkeit aus.
 
 2.2.8. Entschädigung
-§ 39 4) Ansätze
+§ 39 2) Ansätze
 1
 Die Schulärztin oder der Schularzt wird mit Fr. 185.– pro Stunde entschädigt.
 2
@@ -561,20 +459,12 @@ Zusätzliches eigenes Personal wird mit Fr. 49.– pro Stunde entschädigt.
 
 2)
 
-3)
-
-4)
-
 Aufgehoben durch Verordnung vom 24. März 2010, in Kraft seit 1. August 2010
 (AGS 2010 S. 83).
 Fassung gemäss Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
 S. 83).
-Fassung gemäss Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 83).
-Fassung gemäss Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 83).
 
-11
+9
 
 405.111
 2.3. Schulzahnpflege
@@ -586,21 +476,25 @@ Die Gemeinden sind berechtigt, generell oder im Bedarfsfall einen Zahnarzt
 beizuziehen, der über eine Berufsausübungsbewilligung gemäss der kantonalen
 Gesundheitsgesetzgebung verfügt.
 
-2.3.2. ... 2)
-§ 41 3) ...
-§ 42 4) ...
-§ 42a 5) Beratung und Überwachung
+2.3.2. … 2)
+§ 41 2) …
+§ 42 2) …
+§ 42a 3) Beratung und Überwachung
 1
 Der Kantonszahnarzt überwacht die Schulzahnpflege.
 2
 Er steht den Schulpflegen und den in der Schulzahnpflege tätigen Personen bei der
 Erfüllung ihrer Aufgaben soweit notwendig beratend zur Verfügung.
 
-2.3.3. Fachkräfte für Schulzahnprophylaxe 6)
-§ 43 7) Einsetzung
+2.3.3. Fachkräfte für Schulzahnprophylaxe 4)
+§ 43 4) Einsetzung
 1
 Der Gemeinderat setzt auf Antrag der Schulpflege eine oder mehrere Fachkräfte
 für Schulzahnprophylaxe ein.
+2
+Einsetzbar ist, wer die von der Zahnärztegesellschaft des Kantons Aargau
+empfohlenen Ausbildungskurse erfolgreich abgeschlossen hat.
+
 1)
 
 2)
@@ -609,19 +503,9 @@ für Schulzahnprophylaxe ein.
 
 4)
 
-5)
-
-6)
-
-7)
-
-12
+10
 
 Fassung gemäss Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 387).
-Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 387).
-Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
 (AGS 1997 S. 387).
 Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
 (AGS 1997 S. 387).
@@ -629,16 +513,10 @@ Eingefügt durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
 (AGS 1997 S. 387).
 Fassung gemäss Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
 S. 83).
-Fassung gemäss Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 83).
 
 405.111
-2
 
-Einsetzbar ist, wer die von der Zahnärztegesellschaft des Kantons Aargau
-empfohlenen Ausbildungskurse erfolgreich abgeschlossen hat.
-§ 44 1) ...
-
+§ 44 1) …
 § 45 2) Aufgaben 3)
 1
 Die Kantonszahnärztin oder der Kantonszahnarzt legt das Pflichtenheft fest. Die
@@ -646,11 +524,11 @@ Fachkräfte für Schulzahnprophylaxe führen die Schulzahnprophylaxe gemäss
 diesem Pflichtenheft durch, sprechen ihre Einsätze mit der Schulleitung ab und
 bilden sich regelmässig weiter.
 
-2.3.4. ... 4)
-§ 46 5) ...
+2.3.4. … 1)
+§ 46 1) …
 
-2.3.5. Schulzahnprophylaxe 6)
-§ 47 7) Gegenstand und Umfang
+2.3.5. Schulzahnprophylaxe 2)
+§ 47 2) Gegenstand und Umfang
 1
 Die Schulzahnprophylaxe umfasst Instruktion der Zahnpflege sowie Informationen
 über gesunde Ernährung und über weitere allgemein vorbeugende Massnahmen.
@@ -662,6 +540,7 @@ paradontal-prophylaktische Massnahmen informiert.
 In der Primarschule werden die Abteilungen in der Regel sechs Mal pro Schuljahr
 und in der Oberstufe mindestens zwei Mal pro Schuljahr von einer Fachkraft für
 Schulzahnprophylaxe besucht.
+§ 48 1) …
 
 1)
 
@@ -669,108 +548,58 @@ Schulzahnprophylaxe besucht.
 
 3)
 
-4)
-
-5)
-
-6)
-
-7)
-
 Aufgehoben durch Verordnung vom 24. März 2010, in Kraft seit 1. August 2010
 (AGS 2010 S. 83).
 Fassung gemäss Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
 S. 83).
 Fassung gemäss Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
 (AGS 1997 S. 387).
-Aufgehoben durch Verordnung vom 24. März 2010, in Kraft seit 1. August 2010
-(AGS 2010 S. 83).
-Aufgehoben durch Verordnung vom 24. März 2010, in Kraft seit 1. August 2010
-(AGS 2010 S. 83).
-Fassung gemäss Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 83).
-Fassung gemäss Verordnung vom 24. März 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 83).
 
-13
+11
 
 405.111
-§ 48 1) ...
-
 2.3.6. Untersuchung
-§ 49 2) Kontrolluntersuchung
+§ 49 1) Kontrolluntersuchung
 1
-Zu Beginn jedes Schuljahres geben die Schulen den Inhabern der elterlichen
-Gewalt pro volksschulpflichtiges Kind einen Gutschein für die zahnärztliche
-Kontrolluntersuchung ab.
+Beim Eintritt in die Volksschule erhalten die Eltern von der Schule für ihr Kind
+einen Zahnkontrollausweis mit den Gutscheinen für die zahnärztlichen
+Kontrolluntersuchungen. Für jedes Schuljahr gibt es einen Gutschein. 2)
 2
-Innert Monatsfrist nach Abschluss des Schuljahres reichen die Zahnärzte die
-eingelösten Gutscheine den zuständigen Gemeinden bzw. Gemeindeverbänden zur
-Abrechnung ein.
+Im Zahnkontrollausweis werden die Kontrolluntersuchungen eingetragen. Die
+Fachkräfte für Schulzahnprophylaxe kontrollieren die Einlösung der Gutscheine. 2)
+3
+Die Zahnärztinnen und Zahnärzte reichen die eingelösten Gutscheine den
+Gemeinden innert Monatsfrist nach Schuljahresende zur Abrechnung ein. 3)
+§ 50 4) …
+§ 51 4) …
+§ 52 4) …
+§ 53 4) …
+§ 54 4) …
+§ 55 4) …
+§ 56 4) …
+§ 57 4) …
+§ 58 4) …
+§ 59 4) …
+§ 60 4) …
 
 1)
 
 2)
+3)
+4)
 
-14
+12
 
-Aufgehoben durch Verordnung vom 24. März 2010, in Kraft seit 1. August 2010
-(AGS 2010 S. 83).
 Fassung gemäss Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
 (AGS 1997 S. 387).
+Fassung vom 24. März 2010, in Kraft seit 1. August 2011 (AGS 2010 S. 83)
+Eingefügt am 24. März 2010, in Kraft seit 1. August 2011 (AGS 2010 S. 83)
+Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
+(AGS 1997 S. 387).
 
 405.111
-§ 50 1) ...
-§ 51 2) ...
-§ 52 3) ...
-§ 53 4) ...
-§ 54 5) ...
-§ 55 6) ...
-§ 56 7) ...
-§ 57 8) ...
-§ 58 9) ...
-§ 59 10) ...
-
-1)
-
-Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 387).
-2)
-Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 387).
-3)
-Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 387).
-4)
-Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 387).
-5)
-Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 387).
-6)
-Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 387).
-7)
-Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 387).
-8)
-Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 387).
-9)
-Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 387).
-10)
-Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 387).
-
-15
-
-405.111
-
-§ 60 1) ...
-
 3. Schlussbestimmungen
-§ 60a 2) Funktions-, Berufs- und Personenbezeichnung
+§ 60a 1) Funktions-, Berufs- und Personenbezeichnung
 1
 Die in dieser Verordnung verwendeten Funktions-, Berufs- und Personenbezeichnungen beziehen sich auf beide Geschlechter.
 § 61
@@ -778,21 +607,21 @@ Inkrafttreten, Aufhebung bisherigen Rechts, Anpassungsfrist
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt zusammen
 mit dem Dekret über die psychologischen und ärztlichen Schuldienste vom 29. April
-1986 3) am 1. Juli 1988 in Kraft.
+1986 2) am 1. Juli 1988 in Kraft.
 2
 Mit dem Inkrafttreten dieser Verordnung sind aufgehoben:
 a)
 Verordnung über die Gesundheitspflege und die Gesundheitserziehung in der
-Volksschule vom 18. Juli 1968 4);
+Volksschule vom 18. Juli 1968 3);
 b)
-Verordnung über die Entschädigung der Schulärzte vom 3. November 1975 5);
+Verordnung über die Entschädigung der Schulärzte vom 3. November 1975 4);
 c)
 Verordnung über den schul- und sportärztlichen Dienst an den kantonalen
-Lehranstalten vom 10. Februar 1955 6);
+Lehranstalten vom 10. Februar 1955 5);
 d)
-Verordnung über die jugendpsychologischen Dienste vom 29. August 1977 7);
+Verordnung über die jugendpsychologischen Dienste vom 29. August 1977 6);
 e)
-Reglement über die Zahnpflege in der Volksschule vom 29. August 1968 8).
+Reglement über die Zahnpflege in der Volksschule vom 29. August 1968 7).
 3
 Die Gemeinden haben die erforderlichen Anpassungen an die Bestimmungen
 dieser Verordnung bis zum 1. Januar 1990 vorzunehmen.
@@ -808,18 +637,12 @@ SIEBER
 1)
 
 2)
-
 3)
 4)
 5)
 6)
 7)
-8)
 
-16
-
-Aufgehoben durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
-(AGS 1997 S. 387).
 Eingefügt durch Verordnung vom 19. November 1997, in Kraft seit 1. Januar 1998
 (AGS 1997 S. 387).
 SAR 405.110
@@ -828,3 +651,5 @@ AGS Bd. 9 S. 193
 AGS Bd. 4 S. 237
 AGS Bd. 9 S. 427; Bd. 10 S. 106
 Nicht in der AGS publiziert.
+
+13
