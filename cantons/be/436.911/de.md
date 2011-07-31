@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/113474/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/113478/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -52,7 +52,11 @@ die Rekurskommission,
 
 g
 
-die Planung und Finanzierung.
+die Planung und Finanzierung,
+
+h
+
+das Disziplinarrecht. [Eingefügt am 25. 5. 2011]
 
 Art. 2
 Lehrerbildungsinstitutionen mit privater Trägerschaft
@@ -86,8 +90,8 @@ Art. 4
 Vorbereitungskurs für Grundausbildungen
 Die Pädagogische Hochschule bietet einen Kurs zur Vorbereitung auf die Aufnahmeprüfung gemäss
 Artikel 38 an.
-3. Anstellung der Mitarbeiterinnen und Mitarbeiter
 
+3. Anstellung der Mitarbeiterinnen und Mitarbeiter
 3.1 Gemeinsame Bestimmungen
 Art. 4a [Eingefügt am 12. 3. 2008]
 Stellenbewirtschaftung
@@ -201,7 +205,7 @@ Art. 11
 Auftrag
 1 Dozentinnen und Dozenten sind in der Lehre und in der Regel in anwendungsorientierten Forschungs-
 
-und Entwicklungsprojekten tätig. Sie können Dienstleistungen erbringen.
+und Entwicklungsprojekten oder im Bereich Dienstleistung tätig. [Fassung vom 25. 5. 2011]
 2 Sie sind zur Zusammenarbeit und Mitwirkung in Organisation und Betrieb der Pädagogischen
 
 Hochschule verpflichtet.
@@ -223,13 +227,15 @@ abweichende Anzahl Wochenstunden für besondere Unterrichtsformen. Das Reglement
 Genehmigung der Erziehungsdirektion.
 4 Dozentinnen und Dozenten mit einem Beschäftigungsgrad von 100 Prozent werden von Teilen ihres
 
-Lehrauftrags entlastet, wenn sie in Forschungs- und Entwicklungsprojekten tätig sind. Die Entlastung
-entspricht dem Umfang der Projektstelle.
+Lehrauftrags entlastet, wenn sie in Forschungs- und Entwicklungsprojekten oder im Bereich Dienstleistung
+tätig sind. Die Entlastung entspricht dem Umfang der Projektstelle oder dem Beschäftigungsgrad im
+Bereich Dienstleistung. [Fassung vom 25. 5. 2011]
 5 Dozentinnen und Dozenten mit einem Beschäftigungsgrad von weniger als 100 Prozent können von
 
 Teilen ihres Lehrauftrags entlastet oder zusätzlich zu ihrem Lehrauftrag angestellt werden, wenn sie in
-Forschungs- und Entwicklungsprojekten tätig sind.
+Forschungs- und Entwicklungsprojekten oder im Bereich Dienstleistung [Fassung vom 25. 5. 2011] tätig
 
+sind.
 Art. 12a [Eingefügt am 28. 6. 2006]
 Beschäftigungsgrad von Dozentinnen und Dozenten mit Tätigkeit in besonderen Unterrichtsformen
 1 Dozentinnen und Dozenten, die in besonderen Unterrichtsformen tätig sind, können mit einem
@@ -271,8 +277,8 @@ Lehrauftrag beauftragt sind, können an Stelle einer Einreihung in eine Gehaltsk
 Pauschalbetrag oder pro Einzellektion entschädigt werden.
 3 Der Ansatz pro Einzellektion gemäss Absatz 2 beträgt je nach Erfüllung der fachlichen und methodisch-
 
-didaktischen Anforderungen zwischen 85 und 260 Franken pro Lektion. Sozialzulagen und 13.
-Monatsgehalt werden nicht ausgerichtet.
+didaktischen Anforderungen zwischen 85 und 260 Franken pro Lektion. Familien- und Betreuungszulagen
+[Fassung vom 25. 5. 2011] und 13. Monatsgehalt werden nicht ausgerichtet.
 Art. 15 [Fassung vom 12. 3. 2008]
 Gewährung von Funktionszulagen
 1 Dozentinnen und Dozenten, die als Leiterinnen oder Leiter in Lehre, Forschung und Entwicklung,
@@ -303,8 +309,12 @@ d
 
 die Abgeltung aus Drittmitteln finanziert werden kann.
 
+Art. 15b [Eingefügt am 25. 5. 2011]
+Befristung
+Für Dozentinnen und Dozenten, deren Anstellung durch Drittmittel oder befristete Mittel finanziert wird, gilt
+Artikel 16a Absatz 2 des Personalgesetzes vom 16. September 2004 (Personalgesetz, PG [BSG 153.01])
+nicht.
 Art. 16
-
 Beendigung des Dienstverhältnisses
 1 Die Dozentinnen und Dozenten sowie die Anstellungsbehörde [Fassung vom 15. 10. 2008] können das
 
@@ -379,7 +389,6 @@ die Erfüllung der Vorgabe in Artikel 18 Absatz 2.
 
 Lehrerbildung des Kantons Bern sowie an der Abteilung für das Höhere Lehramt der Universität Bern
 miteinzubeziehen. Forschungs- und Bildungsurlaube werden nicht als Dienstzeit angerechnet.
-
 3 Der letzte Forschungs- und Bildungsurlaub ist grundsätzlich spätestens drei Jahre vor Erreichen der
 
 Altersgrenze anzutreten.
@@ -406,8 +415,7 @@ Art. 24
 7. Rückzahlungsverpflichtung
 1 Tritt die Dozentin oder der Dozent während des Urlaubs oder innerhalb von zwei Jahren nach Bezug
 
-des Urlaubs aus dem Kantonsdienst aus, ist das während des Urlaubs bezogene Gehalt (ohne
-Sozialzulagen) wie folgt zurückzuzahlen:
+des Urlaubs aus dem Kantonsdienst aus, ist das während des Urlaubs bezogene Gehalt (ohne Familienund Betreuungszulagen) [Fassung vom 25. 5. 2011] wie folgt zurückzuzahlen:
 a
 
 bei Austritt während des Urlaubs: 100 Prozent,
@@ -456,7 +464,6 @@ Weiterbildung sowie Verwaltungsratsmandate, richten sich nach den Bestimmungen d
 Art. 26
 Kategorien
 Assistentinnen und Assistenten sind
-
 a
 
 die Oberassistentinnen und Oberassistenten,
@@ -472,10 +479,10 @@ die Hilfsassistentinnen und Hilfsassistenten.
 Art. 27
 Anforderungen
 1 Die Anstellung als Oberassistentin oder als Oberassistent setzt ein Doktorat voraus.
-2 Die Anstellung als wissenschaftliche Assistentin oder als wissenschaftlicher Assistent setzt ein Lizenziat,
+2 Die Anstellung als wissenschaftliche Assistentin oder als wissenschaftlicher Assistent setzt einen Master
 
-einen gleichwertigen Abschluss einer universitären Hochschule, ein gleichwertiges Staatsexamen oder
-einen andern Abschluss auf Hochschulstufe voraus.
+[Fassung vom 25. 5. 2011] , einen gleichwertigen Abschluss einer universitären Hochschule, ein
+gleichwertiges Staatsexamen oder einen andern Abschluss auf Hochschulstufe voraus.
 3 Die Anstellung als Hilfsassistentin oder als Hilfsassistent setzt die Immatrikulation als Studentin oder
 
 Student an einer Hochschule voraus.
@@ -507,10 +514,22 @@ Aufträge im Bereich Dienstleistung.
 oder Habilitation.
 3 Sie sind berechtigt, einen Drittel ihrer Arbeitszeit für eigene wissenschaftliche Arbeiten zu verwenden.
 
-Art. 29
+Art. 29 [Fassung vom 25. 5. 2011]
 2. Hilfsassistentinnen und Hilfsassistenten
 Hilfsassistentinnen und Hilfsassistenten werden gemäss ihren Fähigkeiten und ihrem Ausbildungsstand
-eingesetzt. Die jeweils zuständigen vorgesetzten Stellen bestimmen den Aufgabenbereich.
+eingesetzt und können insbesondere eingesetzt werden für
+a
+
+die Unterstützung bei der Vorbereitung, Durchführung und Auswertung von Lehrveranstaltungen,
+
+b
+
+die Mitarbeit in Forschungs- und Entwicklungsprojekten,
+
+c
+
+Aufträge im Bereich Dienstleistung.
+
 Art. 30
 Dauer der Anstellung
 1 Die Dauer der Anstellung als Oberassistentin oder Oberassistent sowie als wissenschaftliche Assistentin
@@ -521,8 +540,15 @@ oder wissenschaftlicher Assistent ist auf jeweils höchstens sechs Jahre befrist
 Assistentin oder wissenschaftlicher Assistent beträgt höchstens zehn Jahre. Aus wichtigen Gründen kann
 die Anstellungsbehörde [Fassung vom 15. 10. 2008] eine Verlängerung um höchstens zwei Jahre
 bewilligen.
-3 Die Dauer der Anstellung als Hilfsassistentin oder Hilfsassistent beträgt höchstens drei Jahre.
 
+3 Die Dauer der Anstellung als Hilfsassistentin oder Hilfsassistent beträgt höchstens fünf Jahre. [Fassung
+
+vom 25. 5. 2011]
+
+Art. 30a [Eingefügt am 25. 5. 2011]
+Befristung
+Für Assistentinnen und Assistenten, deren Anstellung durch Drittmittel oder befristete Mittel finanziert
+wird, gilt Artikel 16a Absatz 2 PG nicht.
 Art. 31
 Beendigung des Dienstverhältnisses
 Das Dienstverhältnis kann vor Ablauf der befristeten Anstellung beidseitig unter Einhaltung der folgenden
@@ -537,7 +563,6 @@ bei einer Anstellungsdauer von mehr als einem Jahr: zwei Monate.
 
 3.4 Praxislehrkräfte
 Art. 32
-
 Kategorien und Auftrag
 1 Praxislehrkräfte sind
 
@@ -595,11 +620,12 @@ Hochschulen (Passerellenreglement) [EDK, Sammlung der Rechtsgrundlagen, 4.3.1.3]
 
 c
 
-ein schweizerisch anerkanntes Lehrdiplom, das an einer Hochschule erworben wurde, oder
+ein schweizerisch anerkanntes Lehrdiplom, [Fassung vom 25. 5. 2011]
 
 d
 
-einen schweizerisch anerkannten Fachhochschulabschluss.
+einen schweizerisch anerkannten Fachhochschulabschluss (Bachelor oder Diplom). [Fassung
+vom 25. 5. 2011]
 
 2 Ausländische Vorbildungsausweise gemäss Absatz 1 werden durch die Rektorin oder den Rektor unter
 
@@ -613,7 +639,6 @@ Art. 36
 1 Zum Studium wird zugelassen, wer mindestens über einen universitären Zwischenabschluss in den auf
 
 die Ausbildung bezogenen Fächern oder, in Bereichen, in welchen kein universitäres Studium möglich ist,
-
 mindestens über einen Zwischenabschluss einer Fachhochschule verfügt.
 2 Vor der Diplomierung an der Pädagogischen Hochschule muss der Abschluss des Fachstudiums
 
@@ -654,7 +679,7 @@ Zulassung mit Aufnahmeprüfung
 zugelassen, wer eine Aufnahmeprüfung bestanden hat und über eine der folgenden Vorbildungen verfügt:
 a
 
-ein schweizerisch anerkanntes Lehrdiplom, das nicht an einer Hochschule erworben wurde,
+... [Aufgehoben am 25. 5. 2011]
 
 b
 
@@ -689,13 +714,24 @@ bisherigen Absätzen 2 bis 4.]
 Das Reglement bedarf der Genehmigung der Erziehungsdirektion. [Die Absätze 3 bis 5 entsprechen den
 bisherigen Absätzen 2 bis 4.]
 
+Art. 38a [Eingefügt am 25. 5. 2011]
+Zulassung nach endgültigem Ausschluss
+1 Nach Ablauf einer Karenzfrist von zwei Jahren seit dem endgültigen Ausschluss an einer anderen
+
+Hochschule kann zum gleichen Studiengang zugelassen werden, wer nachweisen kann, dass sie oder er
+die Mängel, die zum Ausschluss geführt haben, in der Zwischenzeit behoben hat.
+2 Eine sofortige Zulassung ist möglich, wenn der Ausschluss an der anderen Hochschule aufgrund eines
+
+nicht bestandenen Moduls oder Fachs erfolgte, das nicht Teil des entsprechenden Studiengangs der
+Pädagogischen Hochschule ist.
+3 Die Erfüllung der übrigen Zulassungsbedingungen bleibt vorbehalten.
+
 4.2 Zulassungsbeschränkungen
 Art. 39
 Grundsatz
 1 In Studiengängen, die von Zulassungsbeschränkungen bedroht sind, sind alle Möglichkeiten
 
 auszuschöpfen, die finanziell tragbar und für die Gewährleistung der Ausbildungsqualität verantwortbar
-
 sind, um den Studienanwärterinnen und Studienanwärtern den Zugang zum entsprechenden Studiengang
 zu ermöglichen.
 2 Der Regierungsrat kann auf Antrag des Schulrats unter den Voraussetzungen von Absatz 1 sowie
@@ -766,7 +802,6 @@ Beschlussfähigkeit und Beschlussfassung
 Art. 45
 Reglement
 Der Schulrat erlässt ein Reglement über die Rekurskommission, welches insbesondere deren
-
 Arbeitsweise regelt und von der Erziehungsdirektion genehmigt wird.
 8. Planung, Finanzierung
 8.1 Hochschulplanung
@@ -814,16 +849,19 @@ Grundausbildungen
 3 Führt die Anmeldung zur Immatrikulation, wird die Anmeldegebühr als Immatrikulationsgebühr
 
 angerechnet.
-Art. 50
+Art. 50 [Fassung vom 25. 5. 2011]
 2. Studiengebühr
-Die Studiengebühr beträgt 600 Franken pro Semester.
+1 Die Studiengebühr beträgt 600 Franken pro Semester.
+2 Bei ausserkantonalen Studierenden, deren Wohnsitzkanton keine Studiengebühren gemäss der
+
+Interkantonalen Fachhochschulvereinbarung ab 2005 vom 12. Juni 2003 (FHV) übernimmt, wird zusätzlich
+eine Studiengebühr von 350 Franken pro eingeschriebenen ECTS-Punkt pro Semester erhoben.
 Art. 51
 3. Prüfungsgebühren
 1 Die Prüfungsgebühren für einen Studiengang, der ohne Prüfungswiederholungen absolviert wird, dürfen
 
 den Gesamtbetrag von 500 Franken nicht übersteigen.
 2 Die Gebühren für die einzelnen Prüfungen werden in den Studienreglementen festgelegt.
-
 3 Zieht eine Kandidatin oder ein Kandidat die Anmeldung zu einer Prüfung rechtzeitig zurück, ist ihr oder
 
 ihm die bezahlte Prüfungsgebühr zurückzuerstatten. Die Frist zum rechtzeitigen Rückzug der Anmeldung
@@ -834,11 +872,16 @@ Art. 52 [Fassung vom 12. 3. 2008]
 Vorbereitungskurs für Grundausbildungen
 1 Die Gebühr für die Anmeldung zum Vorbereitungskurs beträgt 100 Franken.
 2 Die Gebühr für den Vorbereitungskurs für Grundausbildungen beträgt 600 Franken pro Semester.
+3 Für Personen mit ausserkantonalem oder ausländischem stipendienrechtlichen Wohnsitz beträgt die
+
+Gebühr für den Vorbereitungskurs für Grundausbildungen 3500 Franken pro Semester. [Eingefügt am 25.
+5. 2011]
 
 Art. 53
 Aufnahmeprüfung
 Die Gebühr für die Aufnahmeprüfung beträgt 200 Franken.
 Art. 54
+
 Eignungsabklärung
 Die Gebühr für die Eignungsabklärung beträgt 200 Franken.
 Art. 55
@@ -850,6 +893,10 @@ Art. 56
 Weiterbildung der Lehrkräfte
 Der Schulrat regelt die Gebühren für die Weiterbildung der Lehrkräfte. Das Reglement bedarf der
 Genehmigung der Erziehungsdirektion.
+Art. 56a [Eingefügt am 25. 5. 2011]
+Dienstleistungen und Weiterbildungsangebote für Dritte
+Der Schulrat regelt die Gebühren für die Dienstleistungen für Dritte und für die Weiterbildungsangebote für
+Dritte.
 Art. 57
 Dienstleistungen im Bereich Bildungsmedien
 Der Schulrat regelt die Gebühren für die Inanspruchnahme von Dienstleistungen im Bereich
@@ -859,8 +906,9 @@ Abgabe für soziale und kulturelle Einrichtungen
 1 Mit Ausnahme der als Studierende immatrikulierten Hilfsassistentinnen und Hilfsassistenten entrichten
 
 die Mitarbeiterinnen und Mitarbeiter der Pädagogischen Hochschule jährlich eine Abgabe von einem
-Promille ihres Jahresgehalts (13 Monatsgehälter, ohne Sozialzulagen) zur Unterstützung der im Statut
-bezeichneten sozialen, kulturellen und sportlichen Einrichtungen.
+Promille ihres Jahresgehalts (13 Monatsgehälter, ohne Familien- und Betreuungszulagen) [Fassung vom
+25. 5. 2011] zur Unterstützung der im Statut bezeichneten sozialen, kulturellen und sportlichen
+Einrichtungen.
 2 Die Studierenden entrichten pro Semester eine Abgabe von 24 Franken für die im Statut bezeichneten
 
 sozialen, kulturellen und sportlichen Einrichtungen.
@@ -875,12 +923,48 @@ Gebührenbefreiung
 Studierende, die an einer anderen Hochschule immatrikuliert sind und auf Grund einer Vereinbarung
 gleichzeitig an der Pädagogischen Hochschule studieren, sind von der Anmelde- und
 Immatrikulationsgebühr, der Studiengebühr sowie der Abgabe für soziale und kulturelle Einrichtungen
-
 befreit.
 8.3 Legate und unselbstständige Stiftungen [Eingefügt am 12. 3. 2008]
 Art. 59a [Eingefügt am 12. 3. 2008]
 Der Schulrat erlässt für jedes Legat und jede unselbstständige Stiftung gemäss Artikel 59 PHG ein
 Reglement, welches der Erziehungsdirektion jeweils zur Kenntnis zu bringen ist.
+8a. Disziplinarrecht [Eingefügt am 25. 5. 2011]
+Art. 59b [Eingefügt am 25. 5. 2011]
+
+1 Ein Verstoss gegen die Disziplinarordnung liegt vor, wenn Studierende gegen die Hausordnungen, die
+
+Studienreglemente oder während ihres Studiums gegen Verbote oder Gebote der Rechtsordnung sowie
+gegen Anordnungen der Rektorin oder des Rektors, der Schulleitung sowie der Institutsleiterinnen oder
+der Institutsleiter und der Dozentinnen oder Dozenten verstossen.
+2 Bei einem leichten Verstoss gegen die Disziplinarordnung oder gegen den Grundsatz der Lauterkeit der
+
+Wissenschaft kann die zuständige Institutsleiterin oder der zuständige Institutsleiter der fehlbaren Person
+einen Verweis erteilen.
+3 Bei einem schweren oder wiederholten Verstoss gegen die Disziplinarordnung oder gegen den
+
+Grundsatz der Lauterkeit der Wissenschaft kann die Rektorin oder der Rektor
+a
+
+einen Verweis erteilen,
+
+b
+
+den Ausschluss von einzelnen Lehrveranstaltungen sowie von der Benützung einzelner
+Einrichtungen der Pädagogischen Hochschule für die Dauer von einem oder mehreren
+Semestern verfügen, wobei diese Sanktionen miteinander verbunden werden können,
+
+c
+
+den vorübergehenden oder dauerhaften Ausschluss vom Studium an der Pädagogischen
+Hochschule verfügen.
+
+4 Wenn die Umstände es erfordern, kann die Rektorin oder der Rektor zusätzlich oder anstelle der in
+
+Absatz 3 vorgesehenen Sanktionen weitere, im Interesse der Aufrechterhaltung des regulären
+Hochschulbetriebs liegende Massnahmen treffen.
+5 Weitere rechtliche Massnahmen, namentlich die Einleitung einer Strafverfolgung oder der Entzug von
+
+Titeln, bleiben vorbehalten.
 9. Übergangs- und Schlussbestimmungen
 Art. 60
 Anforderungsprofil der Dozentinnen und Dozenten
@@ -912,6 +996,7 @@ V vom 28. 3. 2007 über die Anstellung der Lehrkräfte, BSG 430.251.0 ]):
 436.111.1]):
 3. Verordnung vom 5. Mai 2004 über die Berner Fachhochschule (Fachhochschulverordnung, FaV
 [BSG 436.811]):
+
 Art. 64
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
@@ -923,7 +1008,6 @@ Lehrerinnen- und Lehrfortbildung (BSG 430.210.42),
 deutschsprachigen Teil des Kantons Bern (BSG 430.210.511),
 4. Verordnung vom 26. Juni 2002 über die Ausbildung der Lehrkräfte für Schulische Heilpädagogik
 (BSG 430.210.71),
-
 5. Verordnung vom 22. November 1977 über die Ausbildung, Prüfung und Diplomierung von
 Kandidatinnen und Kandidaten des Höheren Lehramtes (VHL) (BSG 430.214.11),
 6. Verordnung vom 16. September 1992 über die Ausbildung, Prüfung und Diplomierung von
@@ -961,6 +1045,7 @@ Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Nuspliger
 Anhang
 13.4.2005 V
+
 BAG 05–34, in Kraft 1. 9. 2005
 Änderungen
 28.6.2006 V
@@ -971,10 +1056,15 @@ BAG 08–37, in Kraft am 1. 6. 2008
 1. Über Gesuche für die Ausübung einer bewilligungspflichtigen Nebenbeschäftigung von
 Dozentinnen und Dozenten, die vor dem 1. Juni 2008 eingereicht wurden, entscheidet das Amt
 für Hochschulen.
-
 2. Zeitguthaben, die vordem 1. Juni 2008 entstanden sind, können gemäss Artikel 15a finanziell
 abgegolten werden.
 15.10.2008 V
 Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
 17.12.2008 V
 über die Universität, BAG 09–12 (II.), in Kraft am 1. 1. 2009
+25.5.2011 V
+BAG 11–50, in Kraft am 1. 8. 2011
+Übergangsbestimmungen
+1. Artikel 38a findet erstmals für das Studienjahr 2011/2012 Anwendung.
+2. Die Gebühren werden erstmals für das Frühjahrssemester 2012 nach den Bestimmungen dieser
+Änderung erhoben.
