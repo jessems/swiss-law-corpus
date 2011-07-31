@@ -3,92 +3,86 @@ jurisdiction: "BE"
 number: "436.811.1"
 title: "Statut der Berner Fachhochschule"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/113854/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/113859/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20985"
 format: "pdf"
 ---
 
 436.811.1
-9. November 2005
+30. Juni 2011
 
-Statut
-der Berner Fachhochschule (Fachhochschulstatut, FaSt)
+Statut der Berner Fachhochschule
+(Fachhochschulstatut, FaSt)
 Der Schulrat der Berner Fachhochschule,
-gestützt auf Artikel 9 Absatz 1, Artikel 13 Absatz 2, Artikel 14 Absatz 3, Artikel 15 Absatz 3, Artikel 16
-Absatz 2, Artikel 30 Absatz 2, Artikel 33 Absatz 1 Buchstabe a, Artikel 35 Absatz 3, Artikel 36 Absatz 3,
-Artikel 37 Absatz 2, Artikel 39 Absatz 2, Artikel 40 Absatz 3, Artikel 42 Absatz 3, Artikel 53 Absatz 2,
-Artikel 57 Absatz 1 Buchstabe a des Gesetzes vom 19. Juni 2003 über die Berner Fachhochschule (FaG)
-[BSG 435.411],
+gestützt auf Artikel 33 Absatz 1 Buchstabe b des Gesetzes vom 19. Juni 2003 über die Berner
+Fachhochschule (FaG) [BSG 435.411],
 beschliesst:
 1. Allgemeine Bestimmungen
 Art. 1
 Zweck und Gegenstand
-1 Das Statut schafft im Rahmen des übergeordneten Rechts Grundlagen für eine führende und
+1 Das Statut schafft im Rahmen des übergeordneten Rechts Grundlagen für eine Hochschule mit
 
-wertschöpfende Ausbildungsstätte mit ganzheitlichen, hohen wissenschaftlichen und praxisbezogenen
-Ansprüchen.
-2 Es regelt die ihm durch Gesetz und Verordnung übertragenen Aufgaben, die Führung, die Mitwirkung
+ganzheitlichen, hohen wissenschaftlichen und praxisbezogenen Ansprüchen.
+2 Es regelt die ihm durch Gesetz und Verordnung übertragenen Aufgaben, die Führung, die Mitwirkung,
 
-und die Organisation der Berner Fachhochschule.
+die Organisation der Berner Fachhochschule sowie das Verfahren der Anmeldung, der Immatrikulation
+und der Exmatrikulation.
 Art. 2
 Öffentlichkeit der Sitzungen, Information
 1 Die Sitzungen der Organe der Berner Fachhochschule sind nicht öffentlich.
 2 Die Organe der Berner Fachhochschule informieren die Fachhochschulangehörigen und die
 
 Öffentlichkeit regelmässig und in geeigneter Form über die wesentlichen Belange der Berner
-Fachhochschule und stehen interessierten Bürgerinnen und Bürgern für Auskünfte zur Verfügung.
+Fachhochschule.
+
 2. Organisation
 2.1 Der Schulrat
 Art. 3
 Stellung und Aufgaben
-1 Der Schulrat erlässt die im FaG und in der Verordnung vom 5. Mai 2004 über die Berner
+1 Der Schulrat erfüllt die ihm in der Fachhochschulgesetzgebung übertragenen Aufgaben und erlässt die
 
-Fachhochschule (Fachhochschulverordnung, FaV) [BSG 436.811] bezeichneten Reglemente.
+dort bezeichneten Reglemente.
 2 Er ist zudem zuständig für
 
 a
 
-den Erlass des Organisationsreglements der Berner Fachhochschule und des
-Drittmittelreglements, [Fassung vom 26. 5. 2010]
+den Erlass des Reglements über die Drittmittel der Berner Fachhochschule (DMR),
 
 b
 
-die Genehmigung der Departementsreglemente, [Fassung vom 26. 5. 2010]
+den Erlass der weiteren Reglemente der Berner Fachhochschule über Angelegenheiten, die in
+seinen Zuständigkeitsbereich fallen,
 
 c
 
-die Genehmigung der Leistungsverträge mit den Departementen, [Fassung vom 26. 5. 2010]
+die Genehmigung der Departementsreglemente,
 
 d
 
-... [Aufgehoben am 26. 5. 2010]
+die Genehmigung der Leistungsverträge mit den Departementen,
 
 e
-
-... [Aufgehoben am 26. 5. 2010]
-
-f
 
 die Beschlussfassung über strategisch wichtige Beteiligungen an Organisationen und
 Unternehmen,
 
-g
+f
 
-die Aufsicht als vorgesetzte Behörde der Rektorin oder des Rektors sowie für die Oberaufsicht
-gegenüber allen anderen Organen der Berner Fachhochschule.
+die Aufsicht über die Rektorin oder den Rektor sowie die Oberaufsicht über alle anderen Organe
+der Berner Fachhochschule.
 
 Art. 4
-
 Arbeitsweise
-1 Der Schulrat tritt mindestens vier Mal jährlich zusammen.
-2 Vier Mitglieder können jederzeit eine Sitzung verlangen.
-3 Er beschliesst mit einfachem Mehr der Anwesenden. Die Präsidentin oder der Präsident hat den
+1 Der Schulrat tritt mindestens viermal jährlich zusammen.
 
-Stichentscheid.
+2 Vier Mitglieder können jederzeit eine Sitzung verlangen.
+3 Der Schulrat beschliesst mit einfachem Mehr der Anwesenden. Die Präsidentin oder der Präsident hat
+
+den Stichentscheid.
 4 Der Schulrat gibt sich ein Geschäftsreglement und regelt darin namentlich die Unterschriftsberechtigung.
 
-Art. 5 [Fassung vom 26. 5. 2010]
+Art. 5
 Schulratsausschuss
 1 Der Schulrat setzt einen Schulratsausschuss mit Organstellung ein. Der Schulrat kann Unterausschüsse
 
@@ -111,9 +105,9 @@ d
 
 die Rektorin oder der Rektor.
 
-3 Die Rektorin oder der Rektor kann die Vizerektorin oder den Vizerektor mit beratender Stimme
+3 Die Rektorin oder der Rektor kann die Vizerektorin oder den Vizerektor beiziehen. Sie oder er hat
 
-beiziehen.
+beratende Stimme.
 4 Dem Schulratsausschuss obliegen die Vorbereitung der Geschäfte des Schulrats sowie die
 
 Beschlussfassung über diejenigen Geschäfte, die ihm vom Schulrat im Einzelfall mit einstimmigem
@@ -121,15 +115,13 @@ Beschluss übertragen werden und nicht gemäss Gesetzgebung in dessen abschliess
 fallen.
 5 Der Schulratsausschuss informiert den Schulrat nachträglich über die von ihm gefassten Beschlüsse.
 
-2.2 Die Rektorin oder der Rektor
+2.2 Rektorin oder Rektor
 Art. 6
 Aufgaben
-1 Die Rektorin oder der Rektor
-
+Die Rektorin oder der Rektor
 a
 
-schliesst die Leistungsvereinbarungen mit den Departementsleiterinnen und Departementsleitern
-ab, [Fassung vom 26. 5. 2010]
+schliesst die Leistungsverträge mit den Departementsleiterinnen und Departementsleitern ab,
 
 b
 
@@ -141,8 +133,8 @@ ist für die interne und externe Kommunikation verantwortlich,
 
 d
 
-erarbeitet den Geschäftsbericht sowie den Bericht über die Umsetzung des Leistungsauftrags,
-[Fassung vom 26. 5. 2010]
+erarbeitet den Geschäftsbericht, den Tätigkeitsbericht sowie den Bericht über die Umsetzung des
+Leistungsauftrags,
 
 e
 
@@ -152,100 +144,125 @@ Fachhochschule,
 f
 
 führt das Verfahren zur Selbstdeklaration der Nebenbeschäftigungen von Mitarbeiterinnen und
-Mitarbeitern der Berner Fachhochschule durch.
+Mitarbeitern der Berner Fachhochschule durch,
 
-2 Sie oder er regelt zudem [Fassung vom 26. 5. 2010]
+g
 
-a
+schliesst Vereinbarungen und Verträge mit Dritten ab, welche die Berner Fachhochschule als
+Gesamtheit betreffen,
 
-die eigene Stellvertretung und die Unterschriftsberechtigung,
+h
 
-b
+ernennt die Vizerektorin oder den Vizerektor,
 
-... [Aufgehoben am 26. 5. 2010]
+i
 
-c
+kann Ressorts schaffen, deren Leiterin oder Leiter bestimmen und entsprechende
+Ressortregelungen erlassen.
 
-das strategische und operative Controlling.
-
-Art. 7 [Fassung vom 26. 5. 2010]
+Art. 7
 Rektorat
 1 Zur Erfüllung ihrer oder seiner Aufgaben steht der Rektorin oder dem Rektor das Rektorat mit
 
 namentlich folgenden Funktionen und Aufgabenbereichen zur Seite:
-
 a
 
-Human Resources,
+Stab,
 
 b
-
-Finanz- und Rechnungswesen,
-
-c
-
-Controlling,
-
-d
-
-Informatikdienste,
-
-e
-
-Raummanagement,
-
-f
-
-Stabsdienste,
-
-g
 
 Gleichstellung von Frauen und Männern,
 
-h
+c
 
 Juristischer Dienst,
 
-i
+d
 
 Kommunikation,
 
-k
+e
 
-Qualitätsentwicklung und Evaluation.
+Qualitätsentwicklung und Evaluation,
 
-2 Die Rektorin oder der Rektor sorgt für eine zweckmässige Organisation. Sie oder er kann bei Bedarf
+f
+
+Hochschuldidaktik und E-Learning,
+
+g
+
+International Relations Office.
+
+2 Die Aufgabenbereiche in Absatz 1 Buchstaben e bis g werden durch die zuständigen Leiterinnen und
+
+Leiter der Ressorts geführt.
+3 Die Rektorin oder der Rektor sorgt für eine zweckmässige Organisation. Sie oder er kann bei Bedarf
 
 weitere Funktionen und Aufgabenbereiche schaffen.
-3 Der Schulrat regelt das Nähere in einem Reglement.
-
-2.3 Die Fachhochschulleitung
 Art. 8
-Fachhochschulleitung
-1 Die Fachhochschulleitung setzt sich zusammen aus der Rektorin oder dem Rektor, den
+Alumni
+1 Die Berner Fachhochschule führt eine Fachstelle Alumni.
+2 Diese kann zur Erfüllung des Zwecks die relevanten Daten der Alumni in einer eigenen Datenbank
 
-Departementsleiterinnen und Departementsleitern sowie der Leiterin oder dem Leiter Finanzen und
-Services. Die Leiterin oder der Leiter Kommunikation und die Leiterin oder der Leiter Stab des Rektorats
-nehmen an den jeweiligen Sitzungen mit beratender Stimme teil. Sie verfügen über ein Antragsrecht.
-[Fassung vom 26. 5. 2010]
-2 Die Rektorin oder Rektor kann weitere Personen zu einzelnen Traktanden beratend beiziehen.
-3 Die Fachhochschulleitung erlässt ein Geschäftsreglement.
+verwalten und nutzen.
+3 In der Datenbank Alumni werden die Daten erfasst, die zu einer Kontaktaufnahme mit den Alumni
 
-Art. 9 [Fassung vom 26. 5. 2010]
-Aufgaben
-Die Fachhochschulleitung erfüllt die Aufgaben gemäss Artikel 36 Absatz 2 FaG sowie die nachfolgend
-aufgeführten Aufgaben. Sie
+benötigt werden.
+4 Sie enthält in der Regel folgende Personendaten: Name, Vorname, Adresse, E-Mail-Adresse,
+
+Geburtsdatum, Abschluss und Abschlussjahr.
+5 Die Daten werden gelöscht, wenn die betroffene Person es wünscht, nach deren Tod und jedenfalls 90
+
+Jahre nach Aufnahme der Daten.
+6 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter der Fachstelle Alumni. Diese kann den
+
+Zugriff durch weitere Personen vorsehen.
+2.3 Einheit Services
+Art. 9
+1 Die Einheit Services erbringt Dienstleistungen für die gesamte Berner Fachhochschule in den folgenden
+
+Bereichen
 a
 
-genehmigt die Mandate der ständigen Kommissionen und wählt deren Mitglieder,
+Finanzen und Controlling,
 
 b
 
-schliesst Vereinbarungen und Verträge, welche die Berner Fachhochschule als Gesamtheit
-betreffen, mit Dritten ab, soweit nicht die Rektorin oder der Rektor zuständig ist.
+Human Resources,
 
-2.4 Die Departemente
+c
+
+IT-Services,
+
+d
+
+Raummanagement,
+
+e
+
+Studierendenadministration.
+
+2 Die Leiterin oder der Leiter Services führt die Einheit Services. Das Nähere regelt der Schulrat in einem
+
+Organisationsreglement.
+2.4 Fachhochschulleitung
 Art. 10
+Fachhochschulleitung
+1 Die Fachhochschulleitung setzt sich zusammen aus der Rektorin oder dem Rektor, den
+
+Departementsleiterinnen und Departementsleitern sowie der Leiterin oder dem Leiter Services. Die Leiterin
+oder der Leiter Kommunikation und die Leiterin oder der Leiter Stab des Rektorats nehmen an den
+Sitzungen der Fachhochschulleitung mit beratender Stimme teil. Sie verfügen über ein Antragsrecht.
+2 Die Rektorin oder der Rektor kann weitere Personen zu einzelnen Traktanden beratend beiziehen.
+3 Die Fachhochschulleitung erlässt ein Geschäftsreglement.
+
+Art. 11
+Aufgaben
+Die Fachhochschulleitung erfüllt die Aufgaben gemäss Artikel 36 Absatz 2 FaG. Zudem genehmigt sie die
+Aufgaben der ständigen Kommissionen gemäss Artikel 22.
+
+2.5 Departemente
+Art. 12
 Departemente
 1 Die Berner Fachhochschule ist in folgende Departemente gegliedert:
 
@@ -255,11 +272,11 @@ Technik und Informatik,
 
 b
 
-Architektur, Bau und Holz,
+Architektur, Holz und Bau,
 
 c
 
-Wirtschaft und Verwaltung, Gesundheit, Soziale Arbeit,
+Wirtschaft, Gesundheit, Soziale Arbeit,
 
 d
 
@@ -267,18 +284,18 @@ Künste,
 
 e
 
-Landwirtschaft,
+Agrar-, Forst- und Lebensmittelwissenschaften,
 
 f
 
 Sport.
 
 2 Das Departement Künste kann sich im Rahmen des Auftritts gegen aussen als Hochschule bezeichnen.
+3 Die Departemente können für die Führung der Studiengänge und Forschungseinheiten Abteilungen
 
-[Fassung vom 26. 5. 2010]
-
-Art. 11
-
+bilden. Die Abteilungen weisen dieselben Strukturen auf wie die nachfolgend beschriebenen Fachbereiche
+und übernehmen deren Aufgaben. Das Nähere regeln die Departementsreglemente.
+Art. 13
 Departementsleiterin oder Departementsleiter
 1 Die Departementsleiterin oder der Departementsleiter führt das Departement.
 2 Die Departementsleiterin oder der Departementsleiter
@@ -303,29 +320,30 @@ Fachhochschule die Qualitätsentwicklung und die Evaluation,
 e
 
 schliesst mit der Rektorin oder dem Rektor den Leistungsvertrag ab und stellt die Umsetzung und
-das Reporting sicher, [Fassung vom 26. 5. 2010]
+das Reporting sicher,
 
 f
 
 kann Leistungsverträge mit den Fachbereichsleiterinnen und Fachbereichsleitern abschliessen,
-[Fassung vom 26. 5. 2010]
 
 g
 
-führt die Ernennungsverhandlungen für die Fachbereichsleiterinnen und Fachbereichsleiter, die
-Studiengangsleiterinnen und Studiengangsleiter sowie die Dozentinnen und Dozenten und
-schlägt der Rektorin oder dem Rektor die geeignete Kandidatin oder den geeigneten Kandidaten
-vor,
+führt das Anstellungsverfahren für die Fachbereichsleiterinnen und Fachbereichsleiter sowie für
+die Studiengangsleiterinnen und Studiengangsleiter,
 
 h
+
+führt das Anstellungsverfahren für die Dozentinnen und Dozenten,
+
+i
 
 ist auf Stufe Departement für alle Angelegenheiten zuständig, die keinem anderen Organ
 übertragen sind.
 
-3 Die Departementsleiterin oder der Departementsleiter kann zusätzlich zu ihrem oder seinem
+3 Die Departementsleiterin oder der Departementsleiter kann die Befugnis gemäss Absatz 2 Buchstabe h
 
-Leitungsauftrag eine Lehrverpflichtung übernehmen.
-Art. 12
+an die Fachbereichsleiterin oder den Fachbereichsleiter übertragen.
+Art. 14
 Departementsleitung
 1 Die Departementsleitung besteht aus
 
@@ -335,15 +353,11 @@ der Departementsleiterin oder dem Departementsleiter,
 
 b
 
-den Fachbereichsleiterinnen und Fachbereichsleitern bzw. den Studiengangsleiterinnen und
+Fachbereichsleiterinnen und Fachbereichsleitern bzw. den Studiengangsleiterinnen und
 Studiengangsleitern.
 
-2 Der Departementsleitung gehört zudem nach Massgabe des Departementsreglements mindestens eine
-
-Dozentin oder ein Dozent an.
-3 Die Departementsleiterin oder der Departementsleiter kann weitere Kaderpersonen beiziehen. [Fassung
-
-vom 26. 5. 2010]
+2 Der Departementsleitung gehört mindestens eine Vertreterin oder ein Vertreter der Dozierenden an.
+3 Das Departementsreglement kann weitere Mitglieder vorsehen.
 4 Die Departementsleitung
 
 a
@@ -362,53 +376,41 @@ Departements regelt,
 
 d
 
-beschliesst die Strategie des Departements im Rahmen der Strategie der Berner
-Fachhochschule,
+erlässt weitere Reglemente über Angelegenheiten, die in ihren Zuständigkeitsbereich fallen,
 
 e
 
-erarbeitet Reglemente, Strategien, Studienpläne sowie Budget und Finanzplan der
-Fachbereiche,
+beschliesst im Rahmen der Strategie der Berner Fachhochschule Strategien, die das ganze
+Departement betreffen,
 
 f
 
+genehmigt Reglemente und Strategien der Fachbereiche,
+
+g
+
+erlässt Studienpläne sowie Budget und Finanzplan,
+
+h
+
 wählt die Mitglieder der Beiräte des Departementes.
 
-Art. 13
-Departementskonferenz
-1 Die Departementskonferenz besteht aus allen Dozentinnen und Dozenten des Departements und je
-
-einer Vertretung der weiteren Mitarbeiterinnen und Mitarbeiter sowie der Studierenden. Das
-Departementsreglement bezeichnet die jeweilige Vertreterin oder den jeweiligen Vertreter.
-2 Die Departementskonferenz berät die Departementsleitung. [Fassung vom 26. 5. 2010]
-
-2.5 Die Fachbereiche
-Art. 14
-Fachbereiche
-1 In den Departementen, die lediglich einen Fachbereich umfassen, kann das Departementsreglement die
-
-Studiengänge als Fachbereiche bezeichnen.
-2 Die Fachbereiche bzw. die Studiengänge können eigene Reglemente, Strategien und Studienpläne für
-
-den Fachbereich bzw. den Studiengang erlassen.
-Art. 14a [Eingefügt am 26. 5. 2010]
-Präsenzpflicht und Regelstudienzeit
-1 Die Studien- und Prüfungsreglemente können für einzelne Veranstaltungen eine Präsenzpflicht für die
-
-Studierenden vorsehen, falls dies für das Erreichen der Studien- und Lernziele notwendig ist. Die Erteilung
-des Testats kann von der Einhaltung der Präsenzpflicht abhängig gemacht werden.
-2 Die Studien- und Prüfungsreglemente sehen in Bezug auf die einzelnen Studiengänge
-
-Regelstudienzeiten für Vollzeitstudierende vor.
-3 Aus wichtigen Gründen ist die Regelstudienzeit angemessen zu verlängern. Als wichtige Gründe gelten
-
-dabei namentlich Krankheit, Schwangerschaft, Kinderbetreuung, studienbezogene Praktika ausserhalb der
-Studiengänge, auswärtige Studienaufenthalte, Sprachkurse für Fremdsprachige, Militärdienst, Zivildienst
-und Erwerbstätigkeit. Beurlaubungen werden auf die Studienzeit nicht angerechnet.
-4 Die Studien- und Prüfungsreglemente können den Ausschluss vom betreffenden Studiengang vorsehen,
-
-wenn die Regelstudienzeit ohne wichtigen Grund überschritten wird.
 Art. 15
+Departementskonferenz
+1 Die Departementskonferenz besteht aus Dozentinnen und Dozenten des Departements und in der
+
+Regel aus weiteren Mitarbeiterinnen und Mitarbeitern sowie aus einer Vertretung der Studierenden.
+2 Die Departementskonferenz berät die Departementsleitung und kann dieser Anträge stellen.
+
+2.6 Fachbereiche
+Art. 16
+Fachbereiche
+1 Die Fachbereiche oder ihre Untereinheiten können eigene Reglemente erlassen und Strategien
+
+festlegen.
+2 Sie erarbeiten Studienpläne für den Fachbereich oder den Studiengang.
+
+Art. 17
 Fachbereichsleiterin oder Fachbereichsleiter
 1 Die Fachbereichsleiterin oder der Fachbereichsleiter führt den Fachbereich.
 2 Sie oder er
@@ -419,7 +421,8 @@ leitet die Fachbereichskonferenz,
 
 b
 
-verantwortet Budget (Kostenstellen, Kostenträger) und Finanzplan zuhanden des Departements,
+ist gegenüber dem Departement für Budget (Kostenstellen, Kostenträger) und Finanzplan
+verantwortlich,
 
 c
 
@@ -432,28 +435,35 @@ Berner Fachhochschule in ihrem oder seinem Verantwortungsbereich,
 
 e
 
-vertritt den Fachbereich nach innen und nach aussen.
+vertritt den Fachbereich nach innen und nach aussen,
+
+f
+
+führt das Anstellungsverfahren für die Dozentinnen und Dozenten, sofern dieses gemäss Artikel
+13 Absatz 3 an sie oder ihn delegiert worden ist.
 
 3 Die Fachbereichsleiterin oder der Fachbereichsleiter ist in der Regel Dozentin oder Dozent im
 
 entsprechenden Fachbereich.
-Art. 16
+Art. 18
 Fachbereichsleitung
-1 In grossen oder komplexen Fachbereichen kann eine Fachbereichsleitung eingesetzt werden.
-2 Besteht eine Fachbereichsleitung, erfüllt diese grundsätzlich die Aufgaben gemäss Artikel 17.
-3 Das Departementsreglement regelt, ob eine Fachbereichsleitung eingesetzt wird. Es regelt deren
+1 Das Departementsreglement kann für grosse oder komplexe Fachbereiche eine Fachbereichsleitung
 
-Zusammensetzung sowie das Nähere bezüglich deren Kompetenzen.
-Art. 17
+einsetzen. Es regelt deren Zusammensetzung sowie das Nähere bezüglich deren Aufgaben und
+Kompetenzen.
+2 Besteht eine Fachbereichsleitung, erfüllt diese grundsätzlich die Aufgaben gemäss Artikel 19.
+
+Art. 19
 Fachbereichskonferenz
-1 Die Fachbereichskonferenz besteht aus allen Dozentinnen und Dozenten des Fachbereichs und je einer
 
-Vertretung der weiteren Mitarbeiterinnen und Mitarbeiter sowie der Studierenden.
+1 Die Fachbereichskonferenz besteht aus Dozentinnen und Dozenten des Fachbereichs und in der Regel
+
+aus weiteren Mitarbeiterinnen und Mitarbeitern sowie aus einer Vertretung der Studierenden.
 2 Der Fachbereichskonferenz obliegt
 
 a
 
-der Erlass des Fachbereichsreglements, das von der Departementsleitung genehmigt wird,
+der Erlass des Fachbereichsreglements zuhanden der Departementsleitung,
 
 b
 
@@ -461,76 +471,70 @@ die Festlegung der Strategie des Fachbereichs im Rahmen der Strategie des Depart
 
 c
 
-die Verabschiedung der Studienpläne,
+die Verabschiedung der Studienpläne zuhanden der Departementsleitung,
 
 d
 
-die Umsetzung des Qualitätsentwicklungskonzepts auf Stufe Fachbereich,
-
-e
-
-die Wahl der Mitglieder des Beirats des Fachbereichs.
+die Umsetzung des Qualitätsentwicklungskonzepts auf Stufe Fachbereich.
 
 3 Grosse Fachbereichskonferenzen können einen Vorstand wählen. Die Zusammensetzung ist im
 
 Fachbereichsreglement festzulegen.
 4 In Fachbereichen mit Fachbereichsleitung berät die Fachbereichskonferenz die Fachbereichsleitung.
 
-Das Nähere regelt das Departementsreglement. [Fassung vom 26. 5. 2010]
-2.6 Die Kommissionen
-Art. 18
-Ständige Kommissionen
-Die Fachhochschulleitung wird durch folgende ständigen Kommissionen unterstützt: [Fassung vom 26. 5.
-2010]
+Das Nähere regelt das Departementsreglement.
+5 Die Departementsleitung kann im Departementsreglement die Kompetenzen und Aufgaben der
 
+Fachbereichskonferenz einer anderen Organisationseinheit des Departements übertragen.
+2.7 Kommissionen
+2.7.1 Ständige Kommissionen
+Art. 20
+Ständige Kommissionen
+Die Fachhochschulleitung wird durch folgende ständigen Kommissionen unterstützt:
 a
 
-die Kommission für Evaluation und Qualitätsentwicklung (KEQ),
+Kommission für Evaluation und Qualitätsentwicklung (KEQ),
 
 b
 
-die Kommission für anwendungsorientierte Forschung und Entwicklung, Wissens- und
+Kommission für anwendungsorientierte Forschung und Entwicklung, Wissens- und
 Technologietransfer sowie für die Dienstleistungen,
 
 c
 
-die Kommission für die Gleichstellung von Frauen und Männern,
+Kommission für die Gleichstellung von Frauen und Männern,
 
 d
 
-die Weiterbildungskommission,
+Weiterbildungskommission,
 
 e
 
-die Kommission Lehre, [Eingefügt am 25. 6. 2010]
+Kommission Lehre,
 
 f
 
-die Kommission Internationales. [Eingefügt am 25. 6. 2010]
+Kommission Internationales.
 
-Art. 19
+Art. 21
 Zusammensetzung und Konstituierung
 1 Die ständigen Kommissionen bestehen aus den von der Fachhochschulleitung gewählten Mitgliedern.
 
-Die Fachhochschulleitung bestimmt die oder den Vorsitzenden. [Fassung vom 26. 5. 2010]
-2 Sie sind den von der Rektorin oder dem Rektor bezeichneten Departementsleiterinnen oder
+Die Fachhochschulleitung bestimmt die oder den Vorsitzenden.
+2 Sie sind der oder dem von der Rektorin oder dem Rektor bezeichneten Ressortleiterin oder Ressortleiter
 
-Departementsleitern zugeordnet, welche selber nicht Mitglied der Kommissionen sein dürfen. Im Übrigen
-konstituieren sie sich selbst. [Fassung vom 26. 5. 2010]
-3 ... [Aufgehoben am 26. 5. 2010]
-
-Art. 20
+zugeordnet. Im Übrigen konstituieren sie sich selbst.
+Art. 22
 Aufgaben
 Die ständigen Kommissionen
 a
 
 bereiten die ihnen von der Fachhochschulleitung übertragenen Aufgaben vor und erstatten ihr
-regelmässig Bericht, [Fassung vom 26. 5. 2010]
+regelmässig Bericht,
 
 b
 
-erarbeiten selbstständig Vorschläge zur Lösung von Problemen innerhalb ihres
-Geschäftsbereiches,
+erarbeiten Vorschläge zur Weiterentwicklung ihres Geschäftsbereiches,
 
 c
 
@@ -538,21 +542,44 @@ nehmen die ihnen zugeordneten Koordinationsaufgaben wahr,
 
 d
 
-stellen der zuständigen Departementsleiterin oder dem zuständigen Departementsleiter Antrag
-zuhanden der Fachhochschulleitung. [Fassung vom 26. 5. 2010]
+stellen der zuständigen Ressortleiterin oder dem zuständigen Ressortleiter Antrag zuhanden der
+Fachhochschulleitung.
 
-Art. 21
-Nicht ständige Kommissionen
-1. Ernennungsvorbereitungskommissionen
-1 Zur Vorbereitung von den in der FaV [BSG 436.811] geregelten Ernennungen werden
+2.7.2 Spezialkommissionen
+Art. 23
+1 In Bereichen, für die keine ständigen Kommissionen bestehen, können der Schulrat, die
 
-Ernennungsvorbereitungskommissionen gebildet. Sie werden bei der Rektorin oder dem Rektor vom
-Schulrat und bei den übrigen Kommissionen von der oder dem Vorsitzenden eingesetzt und stellen mit
-Mehrheitsentscheid Antrag. In der Regel wird mindestens ein Zweiervorschlag unterbreitet. Die oder der
-Vorsitzende kann weitere Personen mit beratender Stimme beiziehen.
-2 Mitglieder der Ernennungsvorbereitungskommission für die Ernennung der Rektorin oder des Rektors
+Fachhochschulleitung und die Rektorin oder der Rektor Spezialkommissionen einsetzen.
+2 Der Einsatz von Spezialkommissionen ist zeitlich zu befristen. Im Übrigen gelten Artikel 21 und 22
 
-sind
+sinngemäss.
+2.7.3 Anstellungsvorbereitungskommissionen
+Art. 24
+Allgemeines
+1 Zur Vorbereitung von den in der Verordnung vom 5. Mai 2004 über die Berner Fachhochschule
+
+(Fachhochschulverordnung, FaV) [BSG 436.811] geregelten Anstellungen werden
+Anstellungsvorbereitungskommissionen gebildet.
+2 Sie werden bei der Rektorin oder dem Rektor vom Schulrat und bei den übrigen nachfolgenden
+
+Anstellungen von der oder dem Vorsitzenden eingesetzt. Die oder der Vorsitzende kann weitere Personen
+mit beratender Stimme beiziehen.
+3 Die Anstellungsvorbereitungskommissionen stellen der Anstellungsbehörde mit Mehrheitsentscheid
+
+Antrag. In der Regel wird mindestens ein Zweiervorschlag unterbreitet. Bei Dozentinnen und Dozenten ist
+ein Einervorschlag ausreichend.
+4 Bei den Anstellungsvorbereitungskommissionen gemäss den Artikeln 28 und 29 kann die
+
+Departementsleiterin oder der Departementsleiter unter Einbezug der Fachbereichsleiterin oder des
+Fachbereichsleiters ein vorberatendes Gremium einsetzen, welches für die
+Anstellungsvorbereitungskommission eine engere Kandidatenauswahl vorbereitet.
+5 Sofern die Anstellung eine Tätigkeit in Forschung oder Lehre umfasst, muss in der
+
+Anstellungsvorbereitungskommission mindestens eine Person einsitzen, welche die fachliche Qualifikation
+kompetent beurteilen kann.
+Art. 25
+Anstellung für die Rektorin oder den Rektor
+Mitglieder der Anstellungsvorbereitungskommission für die Anstellung der Rektorin oder des Rektors sind
 a
 
 die Schulratspräsidentin oder der Schulratspräsident (Vorsitz),
@@ -563,7 +590,7 @@ zwei Mitglieder des Schulrats,
 
 c
 
-zwei Departementsleiterinnen oder Departementsleiter,
+zwei Mitglieder der Fachhochschulleitung,
 
 d
 
@@ -571,11 +598,12 @@ eine Vertreterin oder ein Vertreter der Dozentinnen und Dozenten sowie
 
 e
 
-die Leiterin oder der Leiter Human Resources der Zentralen Dienste mit beratender Stimme.
+die Leiterin oder der Leiter Human Resources Services mit beratender Stimme.
 
-3 Mitglieder der Ernennungsvorbereitungskommission für die Departementsleiterinnen oder die
-
-Departementsleiter sind
+Art. 26
+Anstellung für die Departementsleiterin oder den Departementsleiter
+Mitglieder der Anstellungsvorbereitungskommission für die Anstellung der Departementsleiterinnen und
+der Departementsleiter sind
 a
 
 die Rektorin oder der Rektor (Vorsitz),
@@ -586,39 +614,46 @@ zwei Mitglieder des Schulrats,
 
 c
 
-zwei Fachbereichsleiterinnen oder Fachbereichsleiter des betreffenden Departementes,
+zwei Fachbereichsleiterinnen und Fachbereichsleiter des betreffenden Departementes,
 
 d
 
-eine Vertreterin oder ein Vertreter der Dozentinnen und Dozenten sowie
+eine Vertreterin oder ein Vertreter der Dozentinnen und Dozenten des betreffenden
+Departementes,
 
 e
 
-die Leiterin oder der Leiter Human Resources der Zentralen Dienste mit beratender Stimme.
+die Leiterin oder der Leiter Human Resources Services mit beratender Stimme sowie
 
-4 Mitglieder der Ernennungsvorbereitungskommission für die Fachbereichsleiterinnen oder die
+f
 
-Fachbereichsleiter sind
+eine Vertreterin oder ein Vertreter des Mittelbaus des betreffenden Departements.
+
+Art. 27
+Anstellung für die Fachbereichsleiterin oder den Fachbereichsleiter
+Mitglieder der Anstellungsvorbereitungskommission für die Anstellung der Fachbereichsleiterinnen und
+der Fachbereichsleiter sind
 a
 
 die Departementsleiterin oder der Departementsleiter (Vorsitz),
 
 b
 
-alle Studiengangsleiterinnen und Studiengangsleiter,
+alle Studiengangsleiterinnen und Studiengangsleiter des betreffenden Fachbereichs,
 
 c
 
-drei Vertreterinnen oder Vertreter der Dozentinnen und Dozenten aus dem betreffenden
-Fachbereich sowie
+drei Vertreterinnen oder Vertreter der Dozentinnen und Dozenten des betreffenden Fachbereichs
+sowie
 
 d
 
-eine Vertreterin oder ein Vertreter der Assistentinnen und Assistenten.
+eine Vertreterin oder ein Vertreter des Mittelbaus des betreffenden Fachbereichs.
 
-5 Mitglieder der Ernennungsvorbereitungskommission für die Studiengangsleiterinnen oder
-
-Studiengangsleiter sind
+Art. 28
+Anstellung für die Studiengangsleiterin oder den Studiengangsleiter
+Mitglieder der Anstellungsvorbereitungskommission für die Anstellung der Studiengangsleiterinnen und
+der Studiengangsleiter sind
 a
 
 die Departementsleiterin oder der Departementsleiter (Vorsitz),
@@ -629,67 +664,54 @@ die entsprechende Fachbereichsleiterin oder der entsprechende Fachbereichsleiter
 
 c
 
-zwei Vertreterinnen oder Vertreter der Dozentinnen und Dozenten aus dem betreffenden
-Studiengang,
+zwei Vertreterinnen oder Vertreter der Dozentinnen und Dozenten des betreffenden
+Studiengangs sowie
 
 d
 
-eine Vertreterin oder ein Vertreter der Assistentinnen oder Assistenten sowie
+eine Vertreterin oder ein Vertreter des Mittelbaus des betreffenden Studiengangs.
 
-e
-
-eine Vertreterin oder ein Vertreter der Studierenden.
-
-6 Mitglieder der Ernennungsvorbereitungskommission für die Dozentinnen und Dozenten sind namentlich
-
+Art. 29
+Anstellung für die Dozentin oder den Dozenten
+Mitglieder der Anstellungsvorbereitungskommission für die Anstellung der Dozentinnen und Dozenten
+(ausser Lehrbeauftragten sowie Gastdozentinnen und Gastdozenten) sind
 a
 
-eine Vertreterin oder ein Vertreter der Dozentinnen oder Dozenten,
+mindestens eine Vertreterin oder ein Vertreter der Dozentinnen oder Dozenten des betreffenden
+Studiengangs,
 
 b
 
-eine Vertreterin oder ein Vertreter der Assistientinnen oder Assistenten,
+eine Vertreterin oder ein Vertreter des Mittelbaus des betreffenden Studiengangs,
 
 c
 
-eine Vertreterin oder ein Vertreter der Studierenden sowie
+eine Vertreterin oder ein Vertreter der Studierenden des betreffenden Studiengangs sowie
 
 d
 
-weitere durch das Departementsreglement festzulegende Mitglieder.
+weitere Mitglieder, welche das Departementsreglement festlegt. Dieses bezeichnet auch den
+Vorsitz der Anstellungsvorbereitungskommission.
 
-Art. 22
-2. Spezialkommissionen
-1 In Bereichen, für die keine ständigen Kommissionen bestehen, können der Schulrat, die
+2.8 Beiräte
+Art. 30
+Einsetzung und Wahl der Mitglieder
+1 Die Departemente und Fachbereiche können zur Sicherstellung des Kontakts zu Bildung und
 
-Fachhochschulleitung und die Rektorin oder der Rektor Spezialkommissionen einsetzen.
-2 Der Einsatz von Spezialkommissionen ist zeitlich zu befristen. Im Übrigen gelten Artikel 19 und 20
+Wissenschaft, Wirtschaft, Verwaltung und Technik sowie Gesellschaft und Kultur Beiräte einsetzen.
+2 Die Beiräte werden durch die Departementsleitungen ernannt.
 
-sinngemäss. [Fassung vom 26. 5. 2010]
-3 ... [Aufgehoben am 26. 5. 2010]
-
-2.7 Die Beiräte
-Art. 23 [Fassung vom 26. 5. 2010]
-Einsetzung
-
-Die Departemente und die Fachbereiche können zur Sicherstellung des Kontakts zu Bildung und
-Wissenschaft, Wirtschaft und Technik sowie Gesellschaft und Kultur Beiräte einsetzen.
-Art. 24 [Fassung vom 26. 5. 2010]
-Wahl der Mitglieder
-Die Mitglieder der Beiräte werden durch die Departementsleitungen bzw. Fachbereichsleitungen oder, wo
-diese nicht vorhanden sind, durch die Fachbereichskonferenzen gewählt.
-Art. 25
+Art. 31
 Aufgaben
 Die Beiräte
 a
 
-vermitteln Beziehungen und Kontakte zu Bildung, Wissenschaft, Wirtschaft, Technik,
+vermitteln Beziehungen und Kontakte zu Bildung, Wissenschaft, Wirtschaft, Verwaltung, Technik,
 Gesellschaft und Kultur,
 
 b
 
-tragen dazu bei, dass die Studierenden optimal auf ihre berufliche Tätigkeit in Kaderpositionen
-vorbereitet werden,
+tragen dazu bei, dass die Studierenden optimal auf ihre berufliche Tätigkeit vorbereitet werden,
 
 c
 
@@ -698,63 +720,51 @@ Wissenstransfer,
 
 d
 
-nehmen Kenntnis von den Reportingberichten ihrer Bereiche,
+nehmen Kenntnis von der Berichterstattung ihrer Bereiche,
 
 e
 
 stehen den Führungsorganen bei Bedarf beratend zur Seite.
 
 3. Die Angehörigen der Berner Fachhochschule
-Art. 26
+3.1 Gemeinsame Bestimmungen
+Art. 32
 Mitwirkung
-1 Die Angehörigen der Berner Fachhochschule haben grundsätzlich das Recht auf Mitwirkung.
-2 Sie bestimmen namentlich in den Ernennungsvorbereitungskommissionen mit, soweit es das Statut und
+
+1 Die Angehörigen der Berner Fachhochschule haben das Recht auf Mitwirkung.
+2 Sie bestimmen namentlich in den Anstellungsvorbereitungskommissionen mit, soweit es das Statut und
 
 die Reglemente vorsehen.
-3 Sie oder ihre Vereinigungen werden in den sie betreffenden Angelegenheiten angehört.
+3 Sie oder ihre Vereinigungen werden in den sie betreffenden Angelegenheiten rechtzeitig informiert und
+
+angehört.
 4 Sie können Anträge an die Organe der Berner Fachhochschule stellen.
 5 Es finden regelmässige Aussprachen der Rektorin oder des Rektors mit den Vertretungen der
 
-Dozierendenvereinigung, der Mittelbauvereinigung und der Studierendenvereinigung der Berner
-Fachhochschule statt.
+Dozierendenvereinigung (Profhesbe), der Mittelbauvereinigung (VMAD) und der Studierendenvereinigung
+der Berner Fachhochschule (VSBFH) statt.
 6 Es finden regelmässige Aussprachen der Departementsleiterin oder des Departementsleiters mit der
 
 Vertretung der Dozierendenvereinigung, der Mittelbauvereinigung und der Studierendenvereinigung des
 Departements statt.
-Art. 27
+Art. 33
 Anhörung
 1 Bei wichtigen Geschäften, welche die Berner Fachhochschule als Ganzes betreffen, werden vor dem
 
 Entscheid durch die zuständigen Organe die Vereinigungen der Berner Fachhochschule angehört.
-2 ... [Aufgehoben am 25. 6. 2010]
-3 Die Durchführung der Anhörung ist Sache des Rektorats. [Fassung vom 26. 5. 2010]
-4 Die Departemente regeln die Anhörung entsprechend auf Stufe Departement.
+2 Die Durchführung der Anhörung ist Sache des Rektorats.
+3 Die Departemente regeln die Anhörung entsprechend auf Stufe Departement.
 
-Art. 28
-Zusammenarbeit
-1 Die Angehörigen der Berner Fachhochschule sind zur Zusammenarbeit verpflichtet.
-2 Besondere Beachtung ist der Gemeinschaft zwischen Lehrenden und Lernenden zu schenken.
-
-Art. 29
-Nachwuchsförderung
-
-1 Die Berner Fachhochschule fördert die Weiterbildung ihrer Mitarbeiterinnen und Mitarbeiter.
-2 Die Förderung ist auf eine zukünftige qualifizierte Berufstätigkeit oder eine Tätigkeit in Lehre sowie
-
-anwendungsorientierter Forschung und Entwicklung ausgerichtet.
-Art. 30
+Art. 34
 Gleichstellung von Frauen und Männern
-1 Die Berner Fachhochschule setzt sich in ihrem Bereich für die Verwirklichung der Gleichstellung und der
+1 Die Berner Fachhochschule setzt sich in ihrem Bereich für die Verwirklichung der Diversity, der
 
-Chancengleichheit von Frauen und Männern ein.
-2 Der Schulrat erlässt ein Reglement. [Fassung vom 26. 5. 2010]
+Gleichstellung und der Chancengleichheit von Frauen und Männern ein.
+2 Der Schulrat erlässt ein Reglement.
 3 Die Kommission für die Gleichstellung von Frauen und Männern erstattet der Fachhochschulleitung
 
-jährlich Bericht über ihre Aktivitäten. [Fassung vom 26. 5. 2010]
-4 Die oder der Gleichstellungsbeauftragte führt ein Controlling zur Integration von Gleichstellungszielen im
-
-Planungs- und Steuerungsprozess durch.
-5 Zur Verwirklichung der Chancengleichheit werden insbesondere Massnahmen ergriffen, die
+jährlich Bericht über ihre Aktivitäten.
+4 Zur Verwirklichung der Chancengleichheit werden insbesondere Massnahmen ergriffen, die
 
 a
 
@@ -769,60 +779,75 @@ c
 
 zur Vereinbarkeit von Familie und Beruf sowie von Familie und Studium führen.
 
-Art. 31
-Soziale und kulturelle sowie Sporteinrichtungen
-1 Die Berner Fachhochschule unterstützt Kinderbetreuungs-, Kultur- und Hochschulsportangebote.
+Art. 35
+Angebote in den Bereichen Soziales, Kulturelles und Sport
+1 Die Berner Fachhochschule unterstützt Massnahmen zur Vereinbarkeit von Familie und Beruf sowie
 
-[Fassung vom 26. 5. 2010]
-2 Die Einrichtungen unterstützen und fördern die Angehörigen der Berner Fachhochschule und leisten
+Angebote in Kultur und Sport.
+2 Der Schulrat regelt das Nähere in Reglementen.
 
-einen Beitrag zur Schaffung einer gemeinsamen Kultur.
-3 Der Schulrat regelt das Nähere in einem Reglement. [Fassung vom 26. 5. 2010]
+3.2 Mitarbeiterinnen und Mitarbeiter
+Art. 36
+1 Die Berner Fachhochschule fördert die Weiterbildung ihrer Mitarbeiterinnen und Mitarbeiter.
+2 Die Förderung ist auf eine zukünftige qualifizierte Berufstätigkeit oder eine Tätigkeit in Lehre oder
 
-Art. 32
-Zulassung zu Weiterbildungsangeboten
-1 Der Schulrat regelt die Zulassung zu den Weiterbildungsangeboten. [Fassung vom 26. 5. 2010]
-2 Vorausgesetzt wird in der Regel ein abgeschlossenes Studium auf Hochschulstufe oder ein
+anwendungsorientierter Forschung und Entwicklung ausgerichtet.
+3.3 Studierende
+Art. 37
+Anmeldung
+1 Wer an der Berner Fachhochschule studieren will, muss sich form- und fristgerecht anmelden.
 
-vergleichbarer Abschluss.
-Art. 33
-Disziplinarrecht:
-1. Allgemeines
-1 Die Disziplinarordnung der Berner Fachhochschule besteht aus den nachfolgenden Bestimmungen
+2 Wer sich gleichzeitig an mehreren Fachhochschulen anmeldet, hat dies auf dem Anmeldeformular zu
 
-sowie Hausordnungen [Fassung vom 26. 5. 2010] .
-2 Die Hausordnungen werden durch die Departementsleiterin oder den Departementsleiter erlassen und
+deklarieren.
+3 Die Anmeldepflicht besteht ebenso für immatrikulierte Studierende, die im Verlauf des Studiums den
 
-müssen jeder oder jedem Angehörigen der Berner Fachhochschule zugänglich sein. [Fassung vom 26. 5.
-2010]
+Studiengang wechseln wollen.
+4 Die Departementsleiterinnen und Departementsleiter legen einen An- und einen Abmeldeschluss für die
 
-Art. 34
-2. Studierende
-1 Die Studierenden haben bei Gelegenheit des Studiums die allgemeine Rechtsordnung und die
+Bachelor- und Masterstudiengänge fest.
+5 Ist für eine Zulassung zum Studium eine Eignungsabklärung nötig, richtet sich das Verfahren nach den
 
-Hausordnungen einzuhalten. Die Anordnungen der Mitarbeiterinnen und Mitarbeiter sind zu befolgen.
-[Fassung vom 26. 5. 2010]
-2 Die Studierenden haben dem Grundsatz der Lauterkeit der Wissenschaft nachzuleben. Ein Verstoss
+entsprechenden Eignungsabklärungs- oder Zulassungsreglementen.
+Art. 38
+Immatrikulation
+1 Die zentrale Studierendenadministration prüft die eingegangenen Anmeldeunterlagen und stellt der
 
-gegen den Grundsatz der Lauterkeit in der Wissenschaft liegt vor, wenn falsche Angaben gemacht
-werden, geistiges Eigentum anderer verletzt wird oder eine Forschungstätigkeit auf andere unlautere
-Weise beeinträchtigt wird.
-3 Die Rektorin oder der Rektor, die Fachhochschulleitung sowie die Departementsleiterinnen und
+Rektorin oder dem Rektor Antrag auf Zulassung oder Ablehnung. Vorbehalten bleibt Absatz 2.
+2 Aufnahmen sur Dossier werden von der zuständigen Studiengangsleiterin oder dem Studiengangsleiter
 
-Departementsleiter und die Dozentinnen und Dozenten sind ermächtigt, gegenüber fehlbaren
-Studierenden diejenigen Massnahmen zu ergreifen, die zur Aufrechterhaltung des geordneten
-Studienbetriebs nötig sind. Nötigenfalls erteilt die zuständige Departementsleiterin oder der zuständige
-Departementsleiter einen schriftlichen Verweis.
-4 Studierende, die schwer oder wiederholt gegen die Disziplinarordnung verstossen, können auf Antrag
+geprüft. Daraufhin stellt die Departementsleiterin oder der Departementsleiter der Rektorin oder dem
+Rektor Antrag auf Zulassung oder Ablehnung.
+Art. 39
+Abmeldung
+1 Wer sich innerhalb der Abmeldefrist abmeldet, schuldet nur die Anmeldegebühr nach Artikel 70 FaV.
+2 Wer sich nach der Immatrikulation abmeldet, schuldet neben der Immatrikulationsgebühr nach Artikel 70
 
-der zuständigen Departementsleiterin oder des zuständigen Departementsleiters von der Rektorin oder
-vom Rektor vom Studium an der Berner Fachhochschule ausgeschlossen werden. Die Strafverfolgung
-bleibt vorbehalten.
-5 Der Verweis gemäss Absatz 3 und der Ausschluss vom Studium gemäss Absatz 4 erfolgen in Form
+FaV auch die Studiengebühr nach Artikel 72 FaV.
+Art. 40
+Studierendenausweis
+Studierendenausweise werden den Studierenden abgegeben, wenn alle formalen Voraussetzungen erfüllt
+und alle fälligen Semestergebühren bezahlt sind.
+Art. 41
+Präsenzpflicht und Regelstudienzeit
+1 Die Studien- und Prüfungsreglemente können für einzelne Veranstaltungen eine Präsenzpflicht für die
 
-einer Verfügung.
-Art. 35 [Fassung vom 26. 5. 2010]
-Beurlaubung von Studierenden
+Studierenden vorsehen, falls dies für das Erreichen der Studien- und Lernziele notwendig ist. Die Erteilung
+des Transcript of Records kann von der Einhaltung der Präsenzpflicht abhängig gemacht werden.
+2 Die Studien- und Prüfungsreglemente können für Studiengänge Regelstudienzeiten für
+
+Vollzeitstudierende vorsehen.
+3 Die Studien- und Prüfungsreglemente können den Ausschluss vom betreffenden Studiengang vorsehen,
+
+wenn die Regelstudienzeit ohne wichtigen Grund überschritten wird.
+4 Aus wichtigen Gründen ist die Regelstudienzeit angemessen zu verlängern. Als wichtige Gründe gelten
+
+dabei namentlich Krankheit, Unfall, Schwangerschaft, Kinderbetreuung, studienbezogene Praktika
+ausserhalb der Studiengänge, auswärtige Studienaufenthalte, Sprachkurse für Fremdsprachige,
+Militärdienst, Zivildienst und Erwerbstätigkeit. Beurlaubungen werden auf die Studienzeit nicht
+angerechnet.
+Art. 42
+Beurlaubung
 1 Studierende, die aus wichtigen Gründen, namentlich wegen Krankheit, Unfall, Mutterschaft,
 
 studienbezogener Praktika ausserhalb der Studienpläne, Militärdienst oder Zivildienst, während längerer
@@ -834,48 +859,90 @@ der vierten Bewilligung kann eine Vertrauensärztin oder ein Vertrauensarzt beig
 3 Beurlaubte Studierende dürfen keine Lehrveranstaltungen besuchen, sind jedoch zum Erbringen von
 
 Leistungsnachweisen berechtigt, sofern sie sämtliche dafür notwendigen Voraussetzungen erfüllen.
-Art. 35a [Eingefügt am 26. 5. 2010]
-Exmatrikulation von Studierenden
-1 Die Exmatrikulation erfolgt auf eigenes Begehren oder von Amtes wegen.
-2 Von Amtes wegen wird exmatrikuliert,
+Art. 43
+
+Exmatrikulation
+1 Die Exmatrikulation erfolgt auf eigenes Begehren oder von Amtes wegen auf Semesterende.
+2 Bei einer Exmatrikulation auf eigenes Begehren muss die Abmeldung bis am letzten Tag des jeweiligen
+
+Semesters schriftlich bei der zentralen Studierendenadministration eintreffen. Studierende, die sich nach
+diesem Termin abmelden, entrichten für das folgende Semester in der Regel die volle Studiengebühr.
+Über Ausnahmen entscheidet die Departementsleiterin oder der Departementsleiter.
+3 Von Amtes wegen wird exmatrikuliert, wer
 
 a
 
-wer aufgrund eines Irrtums oder durch unrichtige Angaben zu Unrecht immatrikuliert worden ist,
+das Studium abgeschlossen hat,
 
 b
 
-wer die Studiengebühren nicht innerhalb der von der Rektorin oder dem Rektor festgesetzten
-Frist einbezahlt hat,
+ohne Grund während eines Semesters allen Kompetenznachweisen fernbleibt,
 
 c
 
-wer aus disziplinarischen Gründen mit einem unbefristeten Hausverbot belegt worden ist.
+die Bedingungen für das Weiterstudium nicht mehr erfüllen kann,
 
+d
+
+die Bedingungen für den Erhalt des Bachelor- oder Masterdiploms nicht mehr erfüllen kann,
+
+e
+
+aufgrund eines Irrtums oder durch unrichtige Angaben zu Unrecht immatrikuliert worden ist,
+
+f
+
+fällige Studiengebühren nach zwei Mahnungen nicht innerhalb der festgesetzten Frist bezahlt hat
+und auf die Exmatrikulation aufmerksam gemacht worden ist,
+
+g
+
+aus disziplinarischen Gründen dauerhaft vom Studium an der Berner Fachhochschule
+ausgeschlossen worden ist.
+
+Art. 44
+Korrespondenz
+1 Die Korrespondenz zwischen der Berner Fachhochschule und den Studierenden erfolgt auf
+
+elektronischem Weg oder per Post. Zu diesem Zweck erhalten alle Studierenden anlässlich der
+Immatrikulation ein E-Mail-Konto und die erforderlichen Zugangsrechte.
+2 Für Verwaltungsverfahren und Verwaltungsjustizverfahren bleiben hinsichtlich der Schriftform des
+
+Verfahrens die Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)
+[BSG 155.21] vorbehalten.
+3 Mitteilungen, welche besonders schützenswerte Personendaten enthalten oder besonderen
+
+Geheimhaltungspflichten unterliegen, dürfen nicht unverschlüsselt auf elektronischem Weg übermittelt
+werden.
+4 Unvollständig ausgefüllte Formulare, unvollständige Immatrikulationsbelege oder Anmeldeformulare, die
+
+mehrere Studienrichtungen enthalten, werden an die Gesuchstellerin oder den Gesuchsteller
+zurückgesandt und sind innert der angesetzten Frist korrekt ausgefüllt bzw. vervollständigt wieder
+einzureichen, ansonsten auf das mit dem Formular verbundene Begehren nicht eingetreten wird.
+5 Das Risiko der Nichtzustellbarkeit von Korrespondenz der Berner Fachhochschule tragen die
+
+Gesuchstellerinnen und Gesuchsteller bzw. die Studierenden.
 4. Übergangs- und Schlussbestimmungen
-Art. 36
-Aufhebung widersprechender Bestimmungen; Erlass und Anpassung von Reglementen
-1 Alle reglementarischen Bestimmungen, die zu diesem Statut im Widerspruch stehen, werden
+Art. 45
+Aufhebung von Erlassen und Anpassung von Reglementen
+1 Das Statut vom 9. November 2005 der Berner Fachhochschule sowie die Regelung des Rektors der
 
-aufgehoben.
+Berner Fachhochschule vom 22. Juli 2009 betreffend die Immatrikulation (BFH-Immatrikulationsregelung)
+werden aufgehoben.
 2 Die zuständigen Organe erlassen bis spätestens zwei Jahre nach Inkrafttreten die gestützt auf dieses
 
 Statut notwendigen Reglemente und Reglementsänderungen.
-Art. 37
+Art. 46
 Inkraftsetzung
-Das Statut der Berner Fachhochschule tritt rückwirkend am 1. September 2005 in Kraft.
-Bern, 25. Oktober 2005
-Im Namen des Schulrates
-Der Präsident: Bindschedler
-Vom Regierungsrat genehmigt:
-Bern, 9. November 2005
-Im Namen des Regierungsrates
-Der Präsident: Annoni
-Der Staatsschreiber: Nuspliger
-Anhang
-9.11.2005 V
+1 Das Statut der Berner Fachhochschule tritt am 1. August 2011 in Kraft.
+2 Es ist in Anwendung von Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 [BSG 103.1]
 
-BAG 05–135, in Kraft am 1. 9. 2005
-Änderungen
-26.5.2010 St
-BAG 10–45, in Kraft am 1. 8. 2010
+amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+Bern, 30. Juni 2011
+
+Im Namen des Schulrates
+Der Präsident: Dr. Georges Bindschedler
+
+Anhang
+30.6.2011 St
+BAG 11–88, in Kraft am 1. 8. 2011
