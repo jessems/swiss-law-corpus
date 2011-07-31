@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "451.111"
 title: "Vollzugsverordnung zum Wasserrechtsgesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/83616/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/83619/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16930"
 format: "pdf-layout"
 ---
@@ -91,20 +91,19 @@ Die in den Pflichtenkreis einzubeziehenden Objekte werden zur Belastung mit den 
 
 <sup>2</sup> Die Einschätzung von privaten und öffentlichen Werken und Anlagen erfolgt aufgrund des Realwertes. Dabei gelten folgende Ansätze:
 
-Fr. 100.-/m<sup>2</sup> Autobahnen (Gesamtfläche inklusive Nebenanlagen) Hauptstrassen und Verbindungsstrassen
-
-| (Gesamtfläche inklusive Nebenanlagen) | Fr. 70.-/m<sup>2</sup> |
+| Autobahnen (Gesamtfläche inklusive Nebenanlagen) | Fr. 125.--/m<sup>2</sup> |
 |---|---|
-| Nebenstrassen, Parkplätze, Abstellflächen und dergleichen | Fr. 50.-/m<sup>2</sup> |
-| Wald- und Erschliessungsstrassen | Fr. 20.-/m<sup>2</sup> |
-| Bahngeleiseanlagen inklusive Leitungen Nebenanlagen, ausser Bahnhofgebäude | Fr. 2000.-/m[^1] |
-| Bahnanlagen Einspur | Fr. 1200.-/m[^1] |
-| Hochspannungsanlagen über 380 kV inklusive Masten | Fr. 250.-/m[^1] |
-| Hochspannungsanlagen 130-380 kV inklusive Masten | Fr. 150.-/m[^1] |
-| El. Leitungen 50-130 kV und Koaxialkabel PTT | Fr. 100.-/m[^1] |
-| El. Leitungen, Telefon-, Wasser- und Gasleitungen | Fr. 50.-/m[^1] |
+| Hauptstrassen und Verbindungsstrassen (Gesamtfläche inklusive Nebenanlagen) | Fr. 85.--/m<sup>2</sup> |
+| Nebenstrassen, Parkplätze, Abstellflächen und dergleichen | Fr. 60.--/m<sup>2</sup> |
+| Wald- und Erschliessungsstrassen | Fr. 25.--/m<sup>2</sup> |
+| Bahngeleiseanlagen inklusive Leitungen Nebenanlagen, ausser Bahnhofgebäude | Fr. 2420.--/ml |
+| Bahnanlagen Einspur | Fr. 1450.--/ml |
+| Hochspannungsanlagen über 380 kV inklusive Masten | Fr. 305.--/ml |
+| Hochspannungsanlagen 130-380 kV inklusive Masten | Fr. 185.--/ml |
+| El. Leitungen 50-130 kV und Koaxialkabel PTT | Fr. 125.--/ml |
+| El. Leitungen, Telefon-, Wasser- und Gasleitungen | Fr. 65.--/ml |
 
-Militärische Bauten und Anlagen: Gemäss separater Vereinbarung mit dem EMD.
+Militärische Bauten und Anlagen: Gemäss separater Vereinbarung mit dem VBS.
 
 <sup>3</sup> Abwasserleitungen werden nicht belastet.
 
@@ -186,13 +185,13 @@ Für die Gewährung von Beiträgen haben die Hochwasserschutzprojekte die Mindes
 
 <sup>2</sup> Sie tritt mit der Veröffentlichung in Kraft.[^18]
 
-[^1]: GS 16-799 mit Änderungen vom 11. Februar 1980 (GS 17-217), 26. Januar 1993 (GS 18-323), vom 3. Juli 2001 (GschG-VV, GS 20-132), vom 7. Januar 2002 (mit VV über Aufgaben und Gliederung der Departemente, GS 20-197), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159b), vom 17. Juni 2008 (GS 22-22s) und vom 18. Juni 2008 (VVzPBG, GS 22-19f).
+[^1]: GS 16-799 mit Änderungen vom 11. Februar 1980 (GS 17-217), 26. Januar 1993 (GS 18-323), vom 3. Juli 2001 (GschG-VV, GS 20-132), vom 7. Januar 2002 (mit VV über Aufgaben und Gliederung der Departemente, GS 20-197), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159b), vom 17. Juni 2008 (GS 22-22s), vom 18. Juni 2008 (VVzPBG, GS 22-19f) und vom 5. Juli 2011 (GS 23-8).
 [^2]: SRSZ 451.100.
 [^3]: Fassung vom 17. Juni 2008.
 [^4]: Abs. 2 in der Fassung vom 7. Januar 2002 und Abs. 3 in der Fassung vom 11. Februar 1980.
 [^5]: Abs. 1 und 3 in der Fassung vom 26. Januar 1993; Abs. 2 in der Fassung vom 18. Juni 2008.
 [^6]: Abs. 2 in der Fassung vom 17. Juni 2008.
-[^7]: Abs. 2 in der Fassung vom 26. Januar 1993.
+[^7]: Abs. 2 in der Fassung vom 5. Juli 2011.
 [^8]: Abs. 1 bis 3 in der Fassung vom 11. Dezember 2007 und Abs. 4 in der Fassung vom 17. Juni 2008.
 [^9]: Fassung vom 17. Juni 2008.
 [^10]: SR 721.100.
@@ -203,4 +202,4 @@ Für die Gewährung von Beiträgen haben die Hochwasserschutzprojekte die Mindes
 [^15]: SR 721.100.1.
 [^16]: Überschrift in der Fassung vom 11. Dezember 2007 und Abs. 1 in der Fassung vom 17. Juni 2008.
 [^17]: Überschrift in der Fassung vom 11. Dezember 2007.
-[^18]: 24. September 1976; Änderungen vom 26. Januar 1993 sind am 1. Januar 1993, vom 3. Juli 2001 am 1. Juli 2001 (Abl 2001 1174), vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402) und vom 17. und 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323, 1339) in Kraft getreten.
+[^18]: 24. September 1976; Änderungen vom 26. Januar 1993 sind am 1. Januar 1993, vom 3. Juli 2001 am 1. Juli 2001 (Abl 2001 1174), vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402), vom 17. und 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323, 1339) und vom 5. Juli 2011 am 1. August 2011 (Abl 2011 1394) in Kraft getreten.
