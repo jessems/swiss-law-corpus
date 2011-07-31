@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20110701-it-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20110801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° luglio 2011)
+del 27 gennaio 2005 (Stato 1° agosto 2011)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -148,13 +148,13 @@ MMP
 VMP
 BUT
 
-115.90
-215.25
-546.80
+125.90
+242.30
+559.90
 
-111.65
-246.30
-613.35
+119.90
+271.95
+619.00
 
 d 
 
@@ -175,13 +175,13 @@ la Svizzera e gli altri
 Paesi + aiuto interno
 (fr./100 kg)
 
-115.90
-215.25
-546.80
+125.90
+242.30
+559.90
 
-111.65
-246.30
-613.35
+119.90
+271.95
+619.00
 
 0.00
 0.00
@@ -210,10 +210,10 @@ aVMP  b MMP  a MMP  b VMP
 
 =
 
-507.00
+583.70
 
-Aggiornato dai n. I delle O del DFF del 2 apr. 2011 (RU 2011 1289) e del 4 lug. 2011, in
-vigore dal 1° lug. 2011 (RU 2011 3371).
+Aggiornato dai n. I delle O del DFF del 2 apr. 2011 (RU 2011 1289), e del 28 lug. 2011,
+in vigore dal 1° ago. 2011 (RU 2011 3719).
 RS 632.10 all.
 
 Contributi all’esportazione dei prodotti agricoli di base
@@ -235,7 +235,7 @@ b VMP  a MMP  b MMP  a VMP
 
 Altre esportazioni6
 
-333.70
+362.20
 Aliquota
 (fr./100 kg)
 
@@ -263,11 +263,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-639.70
+715.90
 
 =
 
-319.90
+343.30
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
@@ -296,11 +296,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-664.80
+679.60
 
 =
 
-169.60
+262.40
 Aliquota
 (fr./100 kg)
 
@@ -328,11 +328,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-745.40
+751.10
 
 =
 
-210.00
+306.60
 
 5. Dalle aliquote dei contributi all’esportazione calcolate vengono dedotti gli aiuti
 interni e il risultato viene ridotto del 10 per cento.
