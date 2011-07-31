@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Verordnung vom 26. August 1998 über die Sanierung von belasteten Standorten (Altlasten-Verordnung, AltlV)"
 short: "AltlV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20090101-de-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20110801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.680
 
 (Altlasten-Verordnung, AltlV)
-vom 26. August 1998 (Stand am 1. Januar 2009)
+vom 26. August 1998 (Stand am 1. August 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32c Absatz 1 zweiter Satz und 39 Absatz 1 des Umweltschutzgesetzes vom 7. Oktober 19831 (USG),
@@ -176,10 +176,11 @@ b.
 Standorte, bei denen untersucht werden muss, ob sie überwachungs- oder
 sanierungsbedürftig sind.
 
-5 Für
+5 Für die Durchführung der Untersuchungen erstellt die Behörde eine Prioritätenord-
 
-die Durchführung der Untersuchungen erstellt die Behörde eine Prioritätenordnung. Dabei berücksichtigt sie nach den Angaben im Kataster die Art und
-Menge der an die belasteten Standorte gelangten Abfälle, die Möglichkeit zur Freisetzung von Stoffen sowie die Bedeutung der betroffenen Umweltbereiche.
+nung. Dabei berücksichtigt sie nach den Angaben im Kataster die Art und Menge
+der an die belasteten Standorte gelangten Abfälle, die Möglichkeit zur Freisetzung
+von Stoffen sowie die Bedeutung der betroffenen Umweltbereiche.
 Art. 6
 
 Führung des Katasters
@@ -271,9 +272,9 @@ Art. 9
 
 Schutz des Grundwassers
 
-1 Ein
+1 Ein belasteter Standort ist hinsichtlich des Schutzes des Grundwassers überwa-
 
-belasteter Standort ist hinsichtlich des Schutzes des Grundwassers überwachungsbedürftig, wenn:
+chungsbedürftig, wenn:
 a.
 
 im Eluat des Materials des Standortes ein Konzentrationswert nach Anhang
@@ -298,9 +299,9 @@ b.2 bei Grundwasser im Gewässerschutzbereich Au3: im Abstrombereich unmittelbar
 4
 
 Fassung gemäss Anhang 5 Ziff. 5 der Gewässerschutzverordnung vom 28. Okt. 1998,
-in Kraft seit 1. Jan. 1999 (SR 814.201).
-Nach Art. 29 Absatz 1 Bst. a der Gewässerschutzverordnung vom 28. Oktober 1998
-(SR 814.201)
+in Kraft seit 1. Jan. 1999 (AS 1998 2863).
+Nach Art. 29 Abs. 1 Bst. a der Gewässerschutzverordnung vom 28. Okt. 1998
+(SR 814.201).
 
 Altlasten-Verordnung
 
@@ -357,18 +358,18 @@ Art. 125
 
 Schutz vor Belastungen des Bodens
 
-1 Ein Boden, der ein belasteter Standort oder ein Teil davon ist, ist sanierungsbedürf-
+1 Ein Boden, der ein belasteter Standort oder ein Teil davon ist, ist sanierungsbe-
 
-tig, wenn ein in ihm enthaltener Stoff einen Konzentrationswert nach Anhang 3
+dürftig, wenn ein in ihm enthaltener Stoff einen Konzentrationswert nach Anhang 3
 überschreitet. Dies gilt auch für Böden, für die bereits eine Nutzungsbeschränkung
 verfügt wurde.
 4
 5
 
 Fassung gemäss Anhang 5 Ziff. 5 der Gewässerschutzverordnung vom 28. Okt. 1998,
-in Kraft seit 1. Jan. 1999 (SR 814.201).
+in Kraft seit 1. Jan. 1999 (AS 1998 2863).
 Fassung gemäss Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur
-Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (SR 814.681).
+Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
 
 5
 
@@ -435,24 +436,21 @@ geführt haben.
 2 Bei der Sanierung zum Schutz des Grundwassers wird vom Ziel abgewichen,
 
 wenn:
-
+a.
 6
 
 6
 
+dadurch die Umwelt gesamthaft weniger belastet wird;
 SR 814.12
 
 Altlasten-Verordnung
 
-a.
-
-dadurch die Umwelt gesamthaft weniger belastet wird;
-
 b.
 
-sonst unverhältnismässige Kosten anfallen würden; und
-
 814.680
+
+sonst unverhältnismässige Kosten anfallen würden; und
 
 c.7 die Nutzbarkeit von Grundwasser im Gewässerschutzbereich Au gewährleistet ist, oder wenn oberirdische Gewässer, die mit Grundwasser ausserhalb
 des Gewässerschutzbereichs Au in Verbindung stehen, die Anforderungen
@@ -510,8 +508,7 @@ Die Behörde verlangt, dass bei Altlasten entsprechend der Dringlichkeit der San
 
 a.
 
-die Sanierungsmassnahmen, einschliesslich der Massnahmen zur Überwachung und der Massnahmen zur Entsorgung von Abfällen, sowie die
-Wirksamkeit der Massnahmen, die Erfolgskontrolle und den Zeitbedarf;
+die Sanierungsmassnahmen, einschliesslich der Massnahmen zur Überwachung und der Massnahmen zur Entsorgung von Abfällen, sowie die Wirksamkeit der Massnahmen, die Erfolgskontrolle und den Zeitbedarf;
 
 b.
 
@@ -520,10 +517,11 @@ die Auswirkungen der vorgesehenen Massnahmen auf die Umwelt;
 c.
 
 die nach der Sanierung verbleibende Umweltgefährdung;
+
 Fassung gemäss Anhang 5 Ziff. 5 der Gewässerschutzverordnung vom 28. Okt. 1998,
-in Kraft seit 1. Jan. 1999 (SR 814.201).
+in Kraft seit 1. Jan. 1999 (AS 1998 2863).
 Fassung gemäss Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur
-Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (SR 814.681).
+Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
 
 7
 
@@ -603,7 +601,7 @@ besteht, dass diese die Belastung des Standorts durch ihr Verhalten verursacht h
 8
 
 Fassung gemäss Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur
-Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (SR 814.681).
+Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
 
 Altlasten-Verordnung
 
@@ -627,35 +625,39 @@ Angaben nach den Artikeln 5 Absatz 3 und 6 sowie die Angaben für die sanierten
 Standorte nach Artikel 17.11
 1bis Das BAFU wertet die Angaben aus und informiert die Öffentlichkeit regelmässig
 über den Stand der Altlastenbearbeitung.12
-2 Wenden
+2 Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinba-
 
-Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes und
+rungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes und
 der Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche Geheimhaltungspflichten bleiben vorbehalten. Verzichten die Bundesbehörden bei der Festlegung
 von Sanierungsmassnahmen auf den Erlass einer Verfügung (Art. 23 Abs. 3), so
-holen sie die Stellungnahme des Bundesamtes und der betroffenen Kantone zu den
-vorgesehenen Massnahmen ein.
-
+holen sie die Stellungnahme der betroffenen Kantone zu den vorgesehenen Massnahmen ein.13
 3 Die Bundesbehörden legen das Vorgehen bei der Einteilung der belasteten Stand-
 
 orte (Art. 5 Abs. 4), der Erstellung der Prioritätenordnung (Art. 5 Abs. 5) und der
-Löschung von Eintragungen im Kataster (Art. 6 Abs. 2) nach Anhörung des Bundesamtes fest.
+Löschung von Eintragungen im Kataster (Art. 6 Abs. 2) fest.14
 4 Sie informieren die betroffenen Kantone regelmässig über den Inhalt des Katasters
 (Art. 5 und 6). Diese nehmen einen Hinweis auf die entsprechenden belasteten
 Standorte in ihren Kataster auf.
 
-Art. 2213
+Art. 2215
 
 10
 11
 12
 13
+14
+15
 
 Fassung gemäss Ziff. II 16 der V vom 2. Febr. 2000 zum BG über die Koordination und
 Vereinfachung von Entscheidverfahren (AS 2000 703).
 Fassung gemäss Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur
-Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (SR 814.681).
+Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
 Eingefügt durch Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur
-Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (SR 814.681).
+Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
+Fassung gemäss Ziff. I 2 der V vom 29. Juni 2011 über Anpassungen von Verordnungen
+im Umweltbereich, in Kraft seit 1. Aug. 2011 (AS 2011 3379).
+Fassung gemäss Ziff. I 2 der V vom 29. Juni 2011 über Anpassungen von Verordnungen
+im Umweltbereich, in Kraft seit 1. Aug. 2011 (AS 2011 3379).
 Aufgehoben durch Ziff. II 16 der V vom 2. Febr. 2000 zum BG über die Koordination
 und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
@@ -670,7 +672,8 @@ Zusammenarbeit mit den Betroffenen
 
 1 Die Behörden arbeiten beim Vollzug dieser Verordnung mit den direkt Betroffenen
 
-zusammen. Dabei prüfen sie insbesondere, ob sich freiwillige in Branchenvereinbarungen der Wirtschaft vorgesehene Massnahmen für den Vollzug dieser Verordnung eignen.
+zusammen. Dabei prüfen sie insbesondere, ob sich freiwillige in Branchenvereinbarungen der Wirtschaft vorgesehene Massnahmen für den Vollzug dieser Verordnung
+eignen.
 2 Sie streben an, sich mit den direkt Betroffenen über die erforderlichen Beurteilun-
 
 gen und Massnahmen im Rahmen der Anforderungen dieser Verordnung ins Einvernehmen zu setzen. Zu diesem Zweck hören sie die direkt Betroffenen möglichst
@@ -710,36 +713,33 @@ Richtlinien
 Bei der Erarbeitung von Richtlinien zur Anwendung dieser Verordnung arbeitet das
 Bundesamt mit den Kantonen und den betroffenen Organisationen der Wirtschaft
 zusammen.
-Art. 25a14
+Art. 25a16
 
 Geoinformation
 
 Das Bundesamt gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200815 als Fachstelle des Bundes bezeichnet ist.
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200817 als Fachstelle des Bundes bezeichnet ist.
 Art. 26
 
 Änderung bisherigen Rechts
 
-Die Technische Verordnung vom 10. Dezember 199016 über Abfälle wird wie folgt
-geändert:
-14
-15
+…18
+16
+17
+18
 
 10
 
 Eingefügt durch Anhang 2 Ziff. 11 der V vom 21. Mai 2008 über Geoinformation,
-in Kraft seit 1. Juli 2008 (SR 510.620).
+in Kraft seit 1. Juli 2008 (AS 2008 2809).
 SR 510.620
+Die Änderung kann unter AS 1998 2261 konsultiert werden.
 
 Altlasten-Verordnung
 
-814.680
-
-Art. 23 Abs. 1 zweiter Satz, 2 Einleitungssatz und 3
-…
-3 Aufgehoben
-
 Art. 27
+
+814.680
 
 Übergangsbestimmung
 
@@ -750,17 +750,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1998 in Kraft.
 
-16
-
-SR 814.600. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
 11
 
 814.680
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 117
+Anhang 119
 (Art. 9 und 10)
 
 Konzentrationswerte für die Beurteilung der Einwirkungen
@@ -796,7 +792,7 @@ rechnen ist. Werden bloss Summenparameter analysiert, so gilt als Beurteilungskr
 
 standorte) Proben aus dem Sickerwasser entnommen werden, können diese als Eluat
 betrachtet werden.
-4 Zur Beurteilung der Einwirkungen leichtflüchtiger Stoffe18 wird das Sickerwasser
+4 Zur Beurteilung der Einwirkungen leichtflüchtiger Stoffe20 wird das Sickerwasser
 als Eluat betrachtet; können keine Sickerwasserproben entnommen werden, wird die
 Sickerwasserkonzentration auf Grund von Messungen der Porenluftkonzentrationen
 berechnet.
@@ -806,13 +802,12 @@ wenn die Unter- oder Überschreitung der Konzentrationswerte im Eluat des Materi
 Herkunft des Materials des Standortes, Summenparameter, ökotoxikologische
 Untersuchungen oder die rechnerische Herleitung aus Gesamtgehalten.
 
-17
-18
+19
+20
 
 12
 
-Bereinigt durch Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur
-Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (SR 814.681).
+Bereinigt durch Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
 In der Tabelle mit *) gekennzeichnet.
 
 814.680
@@ -893,7 +888,7 @@ Halogenierte Kohlenwasserstoffe
 – Trichlorethen (Tri)*
 – Trichlormethan (Chloroform)*
 
-0.05 μg/l1
+0.05 g/l1
 3 mg/l
 0.003 mg/l
 0.03 mg/l
@@ -923,7 +918,7 @@ Konzentrationswert
 
 *
 
-0.1 μg/l
+0.1 g/l
 0.7 mg/l
 
 Bestimmungsgrenze
@@ -939,7 +934,7 @@ Wird nach Absatz 4 beurteilt.
 3 mg/l
 0.01 mg/l
 0.4 mg/l
-0.1 μg/l
+0.1 g/l
 
 Monocyclische aromatische Kohlenwasserstoffe (BTEX)
 – Benzol*
@@ -959,7 +954,7 @@ Nitroverbindungen
 – 4-Nitrophenol
 
 0.05 mg/l
-0.5 μg/l
+0.5 g/l
 0.01 mg/l
 2 mg/l
 
@@ -995,15 +990,15 @@ Polycyclische aromatische Kohlenwasserstoffe (PAK)
 
 2 mg/l
 10 mg/l2
-0.5 μg/l
-0.5 μg/l
+0.5 g/l
+0.5 g/l
 0.005 mg/l
-0.05 μg/l
+0.05 g/l
 0.05 mg/l
-0.05 μg/l
+0.05 g/l
 1 mg/l2
 1 mg/l
-0.5 μg/l2
+0.5 g/l2
 
 14
 
@@ -1044,7 +1039,7 @@ belasteter Standorte
 1 Für die Beurteilung von Porenluft belasteter Standorte gelten die Konzentrations-
 
 werte der nachfolgenden Tabelle. Verursacht der Standort Emissionen, für die keine
-Konzentrationswerte bestehen, namentlich Gerüche oder Staub, so ist er sanierungsbedürftig, wenn die Emissionen zu übermässigen Immissionen im Sinne der Luftreinhalte-Verordnung vom 16. Dezember 198519 führen können.
+Konzentrationswerte bestehen, namentlich Gerüche oder Staub, so ist er sanierungsbedürftig, wenn die Emissionen zu übermässigen Immissionen im Sinne der Luftreinhalte-Verordnung vom 16. Dezember 198521 führen können.
 2 Für die Probenahmen und die Durchführung der Porenluftanalysen gelten folgende
 
 Anforderungen:
@@ -1068,7 +1063,18 @@ Zusammensetzung und Herkunft des Materials des Standortes.
 4 Das Bundesamt erlässt Richtlinien über die Probenahmen und die Durchführung
 
 der Porenluftanalysen.
+
+21
+
+16
+
+SR 814.318.142.1
+
+Altlasten-Verordnung
+
 Stoff
+
+814.680
 
 Konzentrationswert
 
@@ -1085,29 +1091,14 @@ Organika
 Benzin (aromatenfrei)
 Leichtbenzin (Aromatengehalt 0–10 Vol.-%)
 Methan
-Halogenierte Kohlenwasserstoffe
-– Chlorbenzol
-– 1,1-Dichlorethan
-19
-
-16
-
-SR 814.318.142.1
 
 500 ml/m3
 500 ml/m3
 10 000 ml/m3
-10 ml/m3
-100 ml/m3
 
-Altlasten-Verordnung
-
-Stoff
-
-814.680
-
-Konzentrationswert
-
+Halogenierte Kohlenwasserstoffe
+– Chlorbenzol
+– 1,1-Dichlorethan
 – 1,2-Dichlorethan (EDC)
 – 1,1-Dichlorethen
 – 1,2-Dichlorethene
@@ -1121,6 +1112,8 @@ Konzentrationswert
 – Trichlormethan
 – Vinylchlorid
 
+10 ml/m3
+100 ml/m3
 5 ml/m3
 2 ml/m3
 200 ml/m3
@@ -1158,7 +1151,7 @@ Polycyclische aromatische Kohlenwasserstoffe (PAK)
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 320
+Anhang 322
 (Art. 12 Abs. 1)
 
 Konzentrationswerte für die Beurteilung
@@ -1198,15 +1191,15 @@ Benzo(a)pyren
 
 *
 
-∑16 EPA-PAK: Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren,
+16 EPA-PAK: Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren,
 Anthracen, Fluoranthen, Pyren, Benz[a]anthracen, Chrysen, Benzo[a]pyren,
 Benzo[b]fluoranthen, Benzo[k]fluoranthen, Dibenz[a,h]anthracen, Benzo[g,h,i]perylen,
 Indeno[1,2,3-c,d]pyren
 
-20
+22
 
 Eingefügt durch Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur
-Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (SR 814.681).
+Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
 
 18
 
@@ -1266,19 +1259,18 @@ Benzo[a]pyren
 100 mg/kg
 10 mg/kg
 
-∑7 LCKW: Dichlormethan, Trichlormethan, Tetrachlormethan, cis-1,2-Dichlorethylen,
+7 LCKW: Dichlormethan, Trichlormethan, Tetrachlormethan, cis-1,2-Dichlorethylen,
 1,1,1-Trichlorethan, Trichlorethylen (Tri), Tetrachlorethylen (Per)
 **
-∑6 PCB-Kongenere × 4.3: Nr. 28, 52, 101, 138, 153, 180
+6 PCB-Kongenere × 4.3: Nr. 28, 52, 101, 138, 153, 180
 ***
-∑C5- bis C10-KW: Fläche FID-Chromatogramm zwischen n-Pentan und n-Decan,
-multipliziert mit dem Response Faktor von n-Hexan, minus ∑BTEX
-**** ∑6BTEX: Benzol, Toluol, Ethylbenzol, o-Xylol, m-Xylol, p-Xylol
-***** ∑16 EPA-PAK: Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren,
+C5- bis C10-KW: Fläche FID-Chromatogramm zwischen n-Pentan und n-Decan,
+multipliziert mit dem Response Faktor von n-Hexan, minus BTEX
+**** 6BTEX: Benzol, Toluol, Ethylbenzol, o-Xylol, m-Xylol, p-Xylol
+***** 16 EPA-PAK: Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren,
 Anthracen, Fluoranthen, Pyren, Benz[a]anthracen, Chrysen, Benzo[a]pyren,
 Benzo[b]fluoranthen, Benzo[k]fluoranthen, Dibenz[a,h]anthracen, Benzo[g,h,i]perylen,
 Indeno[1,2,3-c,d]pyren
-
 *
 
 19

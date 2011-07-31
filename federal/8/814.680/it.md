@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Ordinanza del 26 agosto 1998 sul risanamento dei siti inquinati (Ordinanza sui siti contaminati, OSiti)"
 short: "OSiti"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20090101-it-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20110801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul risanamento dei siti inquinati
 814.680
 
 (Ordinanza sui siti contaminati, OSiti)
-del 26 agosto 1998 (Stato 1° gennaio 2009)
+del 26 agosto 1998 (Stato 1° agosto 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 32c capoverso 1 secondo periodo e 39 capoverso 1
@@ -70,7 +70,7 @@ c.
 i siti di un incidente: siti inquinati a causa di un evento straordinario, ivi
 compreso un incidente tecnico.
 
-RS 1998 2261
+RU 1998 2261
 1
 RS 814.01
 2
@@ -310,11 +310,11 @@ ritenzione o degradazione delle sostanze provenienti dal sito, sussiste un
 pericolo concreto di inquinamento delle acque sotterranee.
 
 Nuovo testo giusta il n. 5 dell’all. 5 all’O del 28 ott. 1998 sulla protezione delle acque,
-in vigore dal 1° gen. 1999 (RS 814.201; RU 1999 2251).
-Ai sensi dell’articolo 29 cpv. 1 lett. a dell’ordinanza del 28 ott. 1998 sulla protezione delle
-acque (RS 814.201).
+in vigore dal 1° gen. 1999 (RU 1998 2863).
+Ai sensi dell’art. 29 cpv. 1 lett. a dell’O del 28 ott. 1998 sulla protezione delle acque
+(RS 814.201).
 Nuovo testo giusta il n. 5 dell’all. 5 all’O del 28 ott. 1998 sulla protezione delle acque,
-in vigore dal 1° gen. 1999 (RS 814.201; RU 1999 2251).
+in vigore dal 1° gen. 1999 (RU 1998 2863).
 
 O sui siti contaminati
 
@@ -385,7 +385,7 @@ vedimenti che permettano di accertare un pericolo concreto di effetti nocivi o m
 7
 
 Nuovo testo giusta il n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento
-dei siti contaminati, in vigore dal 1° gen. 2009 (RS 814.681).
+dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
 RS 814.12
 
 5
@@ -463,7 +463,7 @@ derogare all’obiettivo se:
 6
 
 Nuovo testo giusta il n. 5 dell’all. 5 all’O del 28 ott. 1998 sulla protezioen delle acque,
-in vigore dal 1° gen. 1999 (RS 814.201).
+in vigore dal 1° gen. 1999 (RU 1998 2863).
 
 O sui siti contaminati
 
@@ -551,7 +551,7 @@ b.
 la loro efficacia a lungo termine;
 
 Nuovo testo giusta il n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento
-dei siti contaminati, in vigore dal 1° gen. 2009 (RS 814.681).
+dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
 
 7
 
@@ -618,7 +618,7 @@ comportamento, hanno causato l’inquinamento del sito.
 8
 
 Nuovo testo giusta il n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento
-dei siti contaminati, in vigore dal 1° gen. 2009 (RS 814.681).
+dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
 
 O sui siti contaminati
 
@@ -640,18 +640,16 @@ sullo stato della gestione dei siti contaminati.13
 
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
 in tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio federale e
-dei Cantoni è retta dall’articolo 41 capoversi 2 e 4 della LPAmb; sono salve le
-disposizioni legali sull’obbligo di tutela del segreto. Allorché rinunciano a emettere
-decisioni concernenti provvedimenti di risanamento (art. 23 cpv. 3), le autorità federali consultano previamente l’Ufficio federale e i Cantoni interessati.
+dei Cantoni è retta dall’articolo 41 capoversi 2 e 4 LPAmb; sono salve le disposizioni legali sull’obbligo di tutela del segreto. Allorché rinunciano a emettere decisioni concernenti provvedimenti di risanamento (art. 23 cpv. 3), le autorità federali
+consultano previamente i Cantoni interessati.14
 3 Le autorità federali stabiliscono la procedura per quanto riguarda la suddivisione
 
 dei siti inquinati (art. 5 cpv. 4), la definizione dell’ordine di priorità (art. 5 cpv. 5) e
-lo stralcio di un’iscrizione nel catasto (art. 6 cpv. 2) dopo aver consultato l’Ufficio
-federale.
+lo stralcio di un’iscrizione nel catasto (art. 6 cpv. 2).15
 4 Esse informano regolarmente i Cantoni interessati sul contenuto del catasto (art. 5
 
 e 6). Questi includono nel loro catasto un rinvio ai siti inquinati corrispondenti.
-Art. 2214
+Art. 2216
 Art. 23
 
 Collaborazione con gli interessati
@@ -664,30 +662,37 @@ provvedimenti volontari previsti da accordi settoriali dell’economia.
 
 provvedimenti necessari, rispettando le esigenze della presente ordinanza. A tale
 scopo consultano il più presto possibile i diretti interessati.
-3 Possono rinunciare a emettere decisioni quando l’attuazione dei necessari provve-
-
-dimenti d’indagine, di sorveglianza e di risanamento è garantita in altra maniera.
 
 11
 12
 13
 14
+15
+16
 
 Nuovo testo giusta il n. II 16 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
 la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 Nuovo testo giusta il n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento
-dei siti contaminati, in vigore dal 1° gen. 2009 (RS 814.681).
+dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
 Introdotto dal n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento dei siti
-contaminati, in vigore dal 1° gen. 2009 (RS 814.681).
+contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
+Nuovo testo giusta il n. I 2 dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3379).
+Nuovo testo giusta il n. I 2 dell’O del 29 giu. 2011 concernente adeguamenti di ordinanze
+nel settore ambientale, in vigore dal 1° ago. 2011 (RU 2011 3379).
 Abrogato dal n. II 16 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 
 9
 
 814.680
-Art. 24
 
 Protezione dell’equilibrio ecologico
+
+3 Possono rinunciare a emettere decisioni quando l’attuazione dei necessari provve-
+
+dimenti d’indagine, di sorveglianza e di risanamento è garantita in altra maniera.
+Art. 24
 
 Deroga a prescrizioni procedurali
 
@@ -716,24 +721,19 @@ Direttive
 
 Nell’elaborazione di direttive per l’applicazione della presente ordinanza, l’Ufficio
 federale collabora con i Cantoni e con le organizzazioni dell’economia interessate.
-Art. 25a15
+Art. 25a17
 
 Geoinformazione
 
 L’Ufficio federale stabilisce i modelli di geodati e i modelli di rappresentazione
 minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato
 quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza
-del 21 maggio 200816 sulla geoinformazione.
+del 21 maggio 200818 sulla geoinformazione.
 Art. 26
 
 Modifica del diritto vigente
 
-L’ordinanza tecnica del 10 dicembre 199017 sui rifiuti è modificata come segue:
-Art. 23 cpv. 1 secondo periodo, cpv. 2 frase introduttiva e cpv. 3
-1…
-2…
-3 Abrogato
-
+...19
 Art. 27
 
 Disposizione transitoria
@@ -745,21 +745,21 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1998.
 
-15
-16
 17
+18
+19
 
 10
 
 Introdotto dal n. 11 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore
-dal 1° lug. 2008 (RS 510.620).
+dal 1° lug. 2008 (RU 2008 2809).
 RS 510.620
-RS 814.600. Le modifiche qui appresso sono inserite nel testo menzionato.
+Le mod. possono essere consultate alla RU 1998 2261.
 
 O sui siti contaminati
 
 814.680
-Allegato 118
+Allegato 120
 (art. 9 e 10)
 
 Valori di concentrazione ai fini della valutazione degli effetti
@@ -793,7 +793,7 @@ il valore di concentrazione più basso di ogni singola sostanza.
 
 è possibile prelevare campioni dell’acqua d’infiltrazione, detti campioni possono
 essere considerati come eluito.
-4 Per la valutazione degli effetti di sostanze facilmente volatili19, l’acqua d’infiltrazione vale come eluito; se il prelievo di campioni dell’acqua d’infiltrazione non è
+4 Per la valutazione degli effetti di sostanze facilmente volatili21, l’acqua d’infiltrazione vale come eluito; se il prelievo di campioni dell’acqua d’infiltrazione non è
 possibile, la concentrazione dell’acqua d’infiltrazione viene calcolata partendo da
 misurazioni delle concentrazioni dell’aria contenuta nei pori del suolo.
 5 Si può rinunciare all’esecuzione di una prova dell’eluito secondo il capoverso 2
@@ -803,11 +803,11 @@ deduzione calcolata sulla base del tenore totale.
 6 L’Ufficio federale emana direttive sul prelievo di campioni, sulla preparazione
 
 dell’eluito e sulla sua analisi nonché sulla valutazione degli effetti di sostanze facilmente volatili.
-18
-19
+20
+21
 
 Aggiornato dal n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento dei siti
-contaminati, in vigore dal 1° gen. 2009 (RS 814.681).
+contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
 Indicati nella tabella con *)
 
 11
@@ -1029,7 +1029,7 @@ nei pori del suolo dei siti inquinati
 di concentrazione riportati nella tabella seguente. Se provoca emissioni per le quali
 non sono stati definiti valori di concentrazione, segnatamente odori o polveri, un sito
 deve essere risanato se le emissioni possono portare a immissioni eccessive ai sensi
-dell’ordinanza del 16 dicembre 198520 contro l’inquinamento atmosferico.
+dell’ordinanza del 16 dicembre 198522 contro l’inquinamento atmosferico.
 2 Per il prelievo di campioni e per l’esecuzione delle analisi dell’aria contenuta nei
 pori del suolo valgono le seguenti esigenze:
 
@@ -1071,7 +1071,7 @@ Benzina (esente da composti aromatici)
 Benzina leggera (tenore di composti aromatici 0–10vol.%)
 Metano
 
-20
+22
 
 14
 
@@ -1144,7 +1144,7 @@ Idrocarburi policiclici aromatici (PAK)
 
 Protezione dell’equilibrio ecologico
 
-Allegato 321
+Allegato 323
 (art. 12 cpv. 1)
 
 Valori di concentrazione per valutare la necessità
@@ -1183,16 +1183,16 @@ Benzo(a)pirene
 100 mg/kg
 10 mg/kg
 
-* ∑16 PAH dell’EPA: naftalina, acenaftilene, acenaftene, fluorene, fenantrene, antracene,
+* 16 PAH dell’EPA: naftalina, acenaftilene, acenaftene, fluorene, fenantrene, antracene,
 fluorantene, pirene, benz[a]antracene, crisene, benzo[a]pirene, benzo[b]fluorantene,
 benzo[k]fluorantene, dibenz[a,h]antracene, benzo[g,h,i]perilene, indeno[1,2,3-c,d]pirene
 
-21
+23
 
 16
 
 Introdotto dal n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento dei siti
-contaminati, in vigore dal 1° gen. 2009 (RS 814.681).
+contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
 
 O sui siti contaminati
 
@@ -1249,15 +1249,15 @@ Benzo(a)pirene
 100 mg/kg
 10 mg/kg
 
-∑7 VCHC: Diclorometano, triclorometano, tetraclorometano, cis-1,2-dicloroetilene,
+7 VCHC: Diclorometano, triclorometano, tetraclorometano, cis-1,2-dicloroetilene,
 1,1,1-tricloroetano, tricloroetilene (Tri), tetracloroetilene (Per)
 **
-∑6 congeneri di PCB × 4.3: n. 28, 52, 101, 138, 153, 180
+6 congeneri di PCB × 4.3: n. 28, 52, 101, 138, 153, 180
 ***
-Idrocarburi da ∑C5 a C10: superficie cromatogramma FID tra n-pentano e n-decano,
-moltiplicata per il fattore di risposta dell’n-esano, meno ∑BTEX
-**** ∑6BTEX: benzene, toluolo, etilbenzene, o-xilolo, m-xilolo, p-xilolo
-***** ∑16 PAH dell’EPA: naftalina, acenaftilene, acenaftene, fluorene, fenantrene,
+Idrocarburi da C5 a C10: superficie cromatogramma FID tra n-pentano e n-decano,
+moltiplicata per il fattore di risposta dell’n-esano, meno BTEX
+**** 6BTEX: benzene, toluolo, etilbenzene, o-xilolo, m-xilolo, p-xilolo
+***** 16 PAH dell’EPA: naftalina, acenaftilene, acenaftene, fluorene, fenantrene,
 antracene, fluorantene, pirene, benzo[a]antracene, crisene, benzo[a]pirene, benzo[b]fluorantene, benzo[k]fluorantene, dibenz[a,h]antracene, benzo[g,h,i]perilene,
 indeno[1,2,3-c,d]pirene
 *
