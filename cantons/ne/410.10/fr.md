@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.10"
 title: "Loi sur l'organisation scolaire"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/56563/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/56564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10670"
 format: "pdf"
 ---
@@ -17,27 +17,26 @@ mars
 Loi
 sur l'organisation scolaire (LOS)
 
-Etat au
-er
-1 janvier 2010
+Etat en
+août 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 1)
 
 vu l'article 27 de la Constitution fédérale ;
-2)
-vu les articles 74 à 79 de la Constitution cantonale ;
+vu les articles 74 à 79 de la Constitution cantonale2);
 3)
 vu le concordat sur la coordination scolaire, du 29 octobre 1970 ;
 vu la loi sur les communes, du 21 décembre 19644);
-vu la loi sur les finances, du 21 octobre 19805);
+5)
+vu la loi sur les finances, du 21 octobre 1980 ;
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
 du 4 février 19816);
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
 décrète:
 
 CHAPITRE PREMIER
-Principes et organisation
+Champ d'application, définitions, organisation et principes7)
 Champ
 d'application
 
@@ -52,21 +51,22 @@ La présente loi s'applique à la scolarité obligatoire.
 Elle constitue la loi de référence de l'ensemble des lois cantonales sur
 l'instruction publique, à l'exception de la loi sur l'école enfantine et de celle sur
 l'Université.
-Art. 2 1La scolarité obligatoire comprend neuf années complètes d'études
-(degrés).
+Définitions
+
+Art. 1a8) 1Les écoles du cycle 1 comprennent les quatre premières années de
+la scolarité obligatoire.
 2
 
-En bénéficient tous les enfants dont les parents ou, à défaut, les
-représentants légaux sont domiciliés dans le canton.
+Les écoles du cycle 2 comprennent les années cinq à huit de la scolarité
+obligatoire.
+3
 
-Art. 3 1La scolarité obligatoire s'accomplit dans les écoles publiques, soit les
-écoles primaires et secondaires du degré inférieur.
-2
+Les écoles du cycle 3 comprennent les années neuf à onze de la scolarité
+obligatoire.
+4
 
-Elle peut avoir lieu dans les écoles privées ou à domicile.
-
-Art. 4 La scolarité obligatoire est gratuite pour les enfants qui fréquentent
-une école publique au sens des articles 25 et 26.
+Les cercles scolaires sont composés d'un ou de plusieurs centre-s scolaire-s
+régional-aux et comptent, en principe, plusieurs communes.
 
 RLN X 221
 1)
@@ -81,11 +81,57 @@ RSN 171.1
 RSN 601
 6)
 RSN 152.510; actuellement L du 28 juin 1995
+7)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+8)
+Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
 
 1
 
 410.10
-Art. 5
+5
+
+Le Centre scolaire régional constitue le noyau de base du cercle scolaire et
+regroupe l'ensemble des élèves des cycles de la scolarité obligatoire d'une ou
+de plusieurs commune-s.
+Organisation
+
+Art. 29)
+
+1
+
+La scolarité obligatoire comprend onze années complètes d'études.
+
+2
+
+En bénéficient tous les enfants dont les parents ou, à défaut, les
+représentants légaux sont domiciliés dans le canton.
+Principes
+
+10)
+
+1
+
+Art. 3
+La scolarité obligatoire s'accomplit dans les écoles publiques, soit
+les écoles des cycles 1, 2 et 3.
+2
+
+Elle peut avoir lieu dans les écoles privées ou à domicile.
+
+Gratuité de la
+scolarité
+obligatoire
+
+Art. 411) La scolarité obligatoire est gratuite pour les enfants qui fréquentent
+une école publique au sens des articles 25.
+
+Laïcité de
+l'enseignement
+
+Art. 512)
 
 1
 
@@ -104,14 +150,19 @@ les principes de la coordination scolaire intercantonale.
 Enseignement
 privé
 
-Art. 77) 1L'enseignement privé correspondant à la scolarité obligatoire doit
+Art. 7
+L'enseignement privé correspondant à la scolarité obligatoire doit
 être équivalent à celui des écoles publiques.
+
+13)
+
+1
+
 2
 
 Le Département de l'éducation, de la culture et des sports peut admettre des
 dérogations, notamment pour les élèves de langue maternelle étrangère dont
 le séjour dans le canton est temporaire.
-
 Enseignement
 religieux
 
@@ -127,18 +178,34 @@ Il a lieu dans des locaux que les écoles publiques mettent gratuitement à
 disposition à des heures favorables. La fréquentation de cet enseignement est
 facultative.
 
+9)
+
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+10)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+11)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+12)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+13)
+Teneur selon L du 30 janvier 1990 (RLN XV 15) et L du 25 janvier 2005 (FO 2005 N° 10)
+avec effet au 31 mai 2005
+
+2
+
+410.10
+14)
+
 CHAPITRE 2
-Ecoles primaires et secondaires du degré inférieur
-Définition
-
-Art. 9 Les écoles de la scolarité obligatoire sont:
-a) les écoles primaires dont le cycle comprend les cinq premières années;
-b) les écoles secondaires du degré inférieur dont le cycle comprend les quatre
-années ultérieures.
-
+Les écoles de la scolarité obligatoire
+Art. 915)
 Buts
 
-Art. 10 1Les écoles primaires et secondaires dispensent l'instruction en
+Art. 1016) 1Les écoles de la scolarité obligatoire dispensent l'instruction en
 favorisant notamment l'acquisition des connaissances nécessaires à
 l'intégration à la vie sociale et professionnelle.
 2
@@ -146,12 +213,10 @@ l'intégration à la vie sociale et professionnelle.
 Elles contribuent, en collaboration avec la famille, à l'éducation et à
 l'épanouissement de l'enfant par le développement de ses facultés, de ses
 goûts et de son sens des responsabilités.
-
 3
 
 Elles atteignent ces buts par un enseignement progressif, adapté aux
 capacités des élèves.
-
 Organisation des
 classes
 
@@ -163,63 +228,75 @@ En règle générale, les classes comprennent un seul degré.
 
 Normes d'effectifs
 
-Art. 128) Le Conseil d'Etat fixe les normes minimales et maximales des
+Art. 1217) Le Conseil d'Etat fixe les normes minimales et maximales des
 effectifs pris en considération pour l'organisation des classes, après avoir
-consulté les Conseils communaux.
+consulté les autorités communales ou intercommunales compétentes.
 
-7)
+Scolarité
+obligatoire
 
-8)
+Art. 13
+L'ensemble des écoles des cycles 1, 2 et 3 d'un centre scolaire
+régional sont regroupées et placées sous une direction unique, avec à sa tête
+un organe politique commun.
+
+18)
+
+1
 
 2
 
-Teneur selon L du 30 janvier 1990 (RLN XV 15) et L du 25 janvier 2005 (FO 2005 N° 10)
-avec effet au 31 mai 2005
-Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
-
-410.10
-Ecoles primaires
-
-Art. 139) 1Les écoles primaires reçoivent les élèves d'une ou de plusieurs
-communes.
-2
-
-Elles ont un statut communal, ou intercommunal au sens de la loi sur les
-communes (syndicat), ou relèvent d'une convention que le Conseil d'Etat peut
-rendre obligatoire.
-
+Les autorités chargées de la surveillance et de la gestion des écoles de la
+scolarité obligatoire sont déterminées, ainsi que leurs compétences, dans la loi
+concernant les autorités scolaires (LAS), du 18 octobre 198319).
 3
 
 Le Conseil d'Etat, après avoir consulté la ou les communes intéressées, se
 prononce sur la création, l'implantation, l'importance des écoles, ainsi que sur
 toute modification ultérieure.
-Art. 14 Les écoles primaires dispensent un enseignement commun à tous les
-élèves d'un même degré scolaire.
-Ecoles
-secondaires
+Enseignement
 
-1
+Art. 1420) Les écoles de la scolarité obligatoire dispensent un enseignement
+commun à tous les élèves d’un même degré scolaire, sous réserve des
+options d’essai, en huitième année, dite année d’orientation et, dès la
 
-Art. 15 Les
-déterminée.
+14)
 
-écoles
+Teneur selon L du 30 janvier 1990 (RLN XV 15), L du 25 janvier 2005 (FO 2005 N° 10) avec
+effet au 31 mai 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année
+scolaire 2011-2012
+15)
+Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+16)
+Teneur selon L du 30 janvier 1990 (RLN XV 15), L du 25 janvier 2005 (FO 2005 N° 10) avec
+effet au 31 mai 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année
+scolaire 2011-2012
+17)
+Teneur selon L du 25 juin 2008 (FO 2008 N° 33) et L du 25 janvier 2011 (FO 2011 N° 5)
+avec effet au début de l'année scolaire 2011-2012
+18)
+Teneur selon L du 7 décembre 2004 (FO 2004 N° 96) et L du 25 janvier 2011 (FO 2011 N°
+5) avec effet au début de l'année scolaire 2011-2012
+19)
+RSN 410.23
+20)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
 
-secondaires
+3
 
-reçoivent
+410.10
+neuvième année, un enseignement différencié dans les sections de maturités,
+moderne et préprofessionnelle.
+Statut des écoles
 
-les
-
-élèves
-
-d'une
-
-région
-
+Art. 1521) 1Les écoles de l'enseignement obligatoire sont rattachées à un
+centre scolaire régional et reçoivent les élèves d'une ou de plusieurs
+commune-s.
 2
 
-Elles ont, en principe, un statut intercommunal au sens de la loi sur les
+Elles ont un statut communal ou intercommunal au sens de la loi sur les
 communes (syndicat) ou relèvent d'une convention que le Conseil d'Etat peut
 rendre obligatoire.
 3
@@ -227,73 +304,63 @@ rendre obligatoire.
 Le Conseil d'Etat, après avoir consulté les communes intéressées, se
 prononce sur la création, l'implantation, l'importance des écoles, ainsi que sur
 toute modification ultérieure.
-Art. 1610) Les écoles secondaires dispensent un enseignement commun,
-sous réserve des options d'essai, en première année, dite année d'orientation
-et, dès la deuxième année, un enseignement différencié dans les sections
-maturités, moderne et préprofessionnelle.
-
+Art. 1622) Abrogé
 Admission
 
-Art. 1711) 1Les élèves promus de cinquième année primaire sont admis en
-première secondaire.
-2
-
-L'admission dans les différentes sections de deuxième année secondaire est
-déterminée par les résultats obtenus aux épreuves cantonales d'orientation, la
-moyenne annuelle des notes et l'avis des maîtres prenant en compte
-notamment le comportement des élèves dans les options d'essai.
+Art. 1723) L’admission dans les différentes sections du cycle 3 est déterminée
+à l’issue du cycle 2 par les résultats obtenus aux épreuves cantonales
+d’orientation, la moyenne annuelle des notes et l’avis des maîtres prenant en
+compte notamment le comportement des élèves dans les options d’essai.
 
 CHAPITRE 3
 Année scolaire
 Début et durée
 
-Art. 1812) 1L'année scolaire commence après les vacances d'été et prend fin
+Art. 1824) 1L'année scolaire commence après les vacances d'été et prend fin
 au terme de celles de l'année suivante.
 2
 
 Elle comprend 39 semaines d'enseignement et 13 semaines de vacances
 scolaires.
-
 Activité
 hebdomadaire
 
 Art. 19 L'activité scolaire hebdomadaire s'étend, en principe, sur neuf demijournées.
-9)
 
-Teneur selon L du 7 décembre 2004 (FO 2004 N° 96)
-o
-Teneur selon L du 11 février 1997 (FO 1997 N 15)
-11)
-L'entrée en vigueur a été fixée au début de l'année scolaire 1987-1988, selon A du 3
-septembre 1986 (RLN XII 43)
-12)
-Teneur selon L du 26 mars 1991 (RLN XV 454)
-10)
-
-3
-
-410.10
 Vacances des
 élèves
 
 Art. 20 Les vacances des élèves correspondent aux vacances scolaires.
 
+21)
+
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+22)
+Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+23)
+L'entrée en vigueur a été fixée au début de l'année scolaire 1987-1988, selon A du 3
+septembre 1986 (RLN XII 43); Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet
+au début de l'année scolaire 2011-2012
+24)
+Teneur selon L du 26 mars 1991 (RLN XV 454)
+
+4
+
+410.10
 CHAPITRE 4
 Elèves
 A. Organisation de la scolarité
 Scolarité - âge
 d'entrée à l'école
 
-1
-
-re
-
-Art. 21 Les enfants âgés de six ans révolus au 31 août entrent en 1 année
-primaire.
+Art. 2125) 1Les enfants âgés de quatre ans révolus au 31 juillet entrent en
+première année.
 2
 
-L'entrée à l'école peut être exceptionnellement avancée ou retardée dans des
-limites fixées par le Conseil d'Etat.
+L'entrée à l'école peut exceptionnellement être retardée dans les limites
+fixées par le Conseil d'Etat.
 Intégration en
 scolarité
 neuchâteloise
@@ -313,35 +380,34 @@ exceptionnel, d'un avancement scolaire d'un an.
 Prolongation de la
 scolarité
 
-Art. 24 Pour compléter leur formation, les élèves peuvent être autorisés à
-effectuer une dixième, voire exceptionnellement une onzième année, dans le
-cadre de la scolarité obligatoire.
+Art. 2426) Pour compléter leur formation, les élèves peuvent être autorisés à
+effectuer une douzième, voire exceptionnellement une treizième année, dans
+le cadre de la scolarité obligatoire.
 
-Ressort scolaire
-Enseignement
-primaire
+Fréquentation de
+l'école obligatoire
+
+Art. 25
+Les élèves fréquentent l’école du cercle scolaire de la commune
+qu'ils habitent.
+
+27)
 
 1
-Art. 25 Les élèves fréquentent l'école primaire de la commune qu'ils
-habitent.
+
 2
 
-Ils peuvent fréquenter l'école d'une autre commune lorsqu'elle est
-sensiblement plus proche de leur domicile ou lorsque l'organisation des
-classes le justifie.
+L'autorité intercommunale voire communale compétente ou le département
+peuvent déroger à l'alinéa 1 si des questions d'organisation ou de bonne
+marche de l'école l'exigent.
+28)
 
-Enseignement
-secondaire
-
-Art. 26 Les élèves fréquentent l'école secondaire de leur commune ou celle à
-laquelle leur commune est rattachée, sous réserve de l'article 15, alinéa 2, de
-la présente loi.
-
+Art. 26
 Fréquentation:
 responsabilité des
 parents
 
-Art. 2713) 1Les parents veillent à ce que leurs enfants fréquentent
+Art. 2729) 1Les parents veillent à ce que leurs enfants fréquentent
 régulièrement l'école.
 2
 
@@ -357,12 +423,23 @@ difficultés.
 
 Les élèves peuvent notamment bénéficier des mesures définies aux articles
 29 à 32.
+25)
 
-13)
-
-4
-
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+26)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+27)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+28)
+Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+29)
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
+5
 
 410.10
 Orientation
@@ -378,15 +455,12 @@ Ils peuvent bénéficier d'une orientation individuelle.
 Soutien
 pédagogique
 
-1
-
-Art. 30 Les élèves en difficulté peuvent recevoir des leçons de soutien
+Art. 30 1Les élèves en difficulté peuvent recevoir des leçons de soutien
 pédagogique.
 2
 
 Les titulaires de classe sont responsables du soutien pédagogique et
 l'assument, le cas échéant, avec la collaboration de personnel auxiliaire.
-
 Services
 parascolaires
 
@@ -426,7 +500,6 @@ par le droit communal.
 
 Dans le cas des écoles intercommunales, les règles en la matière sont
 édictées par l'autorité compétente.
-
 3
 
 Sont réservées les dispositions de la loi concernant le statut général du
@@ -436,7 +509,9 @@ B. Nomination et titres
 Nomination et
 engagement
 
-Art. 35 1Au début de leur carrière, les membres du personnel enseignant
+1
+
+Art. 35 Au début de leur carrière, les membres du personnel enseignant
 font, selon les circonstances, l'objet d'une nomination provisoire ou d'un
 engagement à titre d'auxiliaire.
 2
@@ -444,15 +519,18 @@ engagement à titre d'auxiliaire.
 Au surplus, la loi concernant le statut général du personnel relevant du
 budget de l'Etat est applicable.
 
-5
+6
 
 410.10
 Accès aux
 fonctions et titres
 légaux
 
-Art. 3614) Les titres requis pour la nomination à un poste de directeur ou de
-membre du personnel enseignant sont:
+30)
+
+Art. 36
+Le département détermine les titres requis pour la nomination à un
+poste de directeur ou de membre du personnel enseignant:
 a) pour l'enseignement primaire:
 – le diplôme délivré par la Haute école pédagogique des cantons de
 Berne, du Jura et de Neuchâtel (HEP-BEJUNE) (- 2 à + 6);
@@ -472,11 +550,11 @@ le diplôme d'instituteur ou d'institutrice délivré par le Conseil d'Etat;
 les brevets spéciaux délivrés par le Conseil d'Etat;
 les titres jugés équivalents.
 
-Art. 3715)
+Art. 3731)
 Exigences et
 équivalence
 
-Art. 38 Le Conseil d'Etat fixe:
+Art. 3832) Le département fixe:
 a) les sections et les degrés d'enseignement dans lesquels les titres légaux
 permettent d'enseigner;
 b) les conditions d'équivalence de titres d'enseignement.
@@ -484,14 +562,14 @@ b) les conditions d'équivalence de titres d'enseignement.
 Autorisation
 d'enseigner
 
-Art. 39 Le Conseil d'Etat peut exceptionnellement accorder l'autorisation
+Art. 3933) Le département peut exceptionnellement accorder l'autorisation
 d'enseigner à des personnes dont la compétence est reconnue.
 
 C. Devoirs du personnel enseignant
 Programme
 d'enseignement
 
-Art. 4016) 1Le personnel enseignant s'efforce d'atteindre les objectifs assignés
+Art. 4034) 1Le personnel enseignant s'efforce d'atteindre les objectifs assignés
 à l'école par la qualité de son enseignement, l'exemple et la discipline.
 2
 
@@ -501,23 +579,39 @@ Il applique le programme fixé par les lois et règlements scolaires.
 
 Il utilise les moyens d'enseignement ainsi que les moyens informatiques mis à
 sa disposition.
-
 Tâches éducatives Art. 41
 
 1
 
 Le personnel enseignant exerce ses fonctions dans le respect des
 institutions du pays.
-
 2
 
 Il observe la neutralité de l'enseignement aux points de vue politique et
 religieux en s'abstenant de toute attitude partisane.
-
 3
 
 Il développe le sens de la responsabilité et de la solidarité des élèves.
 
+30)
+
+Teneur selon L du 21 juin 2000 (FO 2000 N° 49) et L du 25 janvier 2011 (FO 2011 N° 5)
+avec effet au début de l'année scolaire 2011-2012
+31)
+Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
+32)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+33)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+34)
+er
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+
+7
+
+410.10
 Comportement à
 l'égard des élèves
 
@@ -531,32 +625,12 @@ Le personnel enseignant est tenu de traiter les élèves avec équité.
 
 Il tient compte de la personnalité de chacun d'eux.
 
-14)
-
-Teneur selon L du 21 juin 2000 (FO 2000 N° 49)
-Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
-16)
-er
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) ave c effet au 1 janvier 2005
-15)
-
-6
-
-410.10
-
 D. Formation et perfectionnement
-17)
-
-Art. 43
+Art. 4335)
 Perfectionnement
 professionnel
 
-18)
-
-1
-
-Art. 44
-Les membres de la direction et du personnel enseignant sont
+Art. 4436) 1Les membres de la direction et du personnel enseignant sont
 tenus au perfectionnement professionnel propre à assurer l'efficacité de leur
 travail.
 2
@@ -564,18 +638,12 @@ travail.
 La HEP-BEJUNE organise des cours, des stages et des conférences à cet
 effet.
 
-CHAPITRE 6
-Dispositions financières
+CHAPITRE 637)
+Dispositions financières et systèmes de gestion
 Principe
 
-19)
-
-1
-
-Art. 45
-L'Etat contribue aux dépenses des communes en accordant une
-subvention (indemnité) à leurs écoles primaires et secondaires du degré
-inférieur.
+Art. 4538) 1L'Etat contribue aux dépenses des communes en accordant une
+subvention (indemnité) à leurs écoles des cycles 1, 2 et 3.
 2
 
 L'Etat assume seul les dépenses relatives:
@@ -601,40 +669,43 @@ ou en
 établissement
 spécialisés
 
-Art. 45a20) La participation des communes aux frais de scolarisation de leurs
+Art. 45a39) La participation des communes aux frais de scolarisation de leurs
 ressortissants en école ou en établissement spécialisé est égale au coût
 moyen d'un élève en âge de scolarité obligatoire au sens de la présente loi et
 est déterminée, pour chaque degré d'enseignement, annuellement sur la base
+35)
+
+Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
+Teneur selon L du 21 juin 2000 (FO 2000 N° 49)
+37)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+38)
+Teneur selon L du 26 mars 1991 (RLN XV 454) et L du 31 août 2004 (FO 2004
+er
+N° 70) avec effet au 1 janvier 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au
+début de l'année scolaire 2011-2012
+39)
+Introduit par L du 3 novembre 2009 (FO 2009 N° 45)
+36)
+
+8
+
+410.10
 de la dernière version disponible des données publiées par l'Office fédéral de
 la statistique relativement aux dépenses publiques d'éducation.
-
 Responsabilité
 financière
 
 Art. 46 La responsabilité financière inhérente aux charges d'enseignement
 appartient aux communes qui bénéficient des subventions de l'Etat.
-17)
-
-Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
-Teneur selon L du 21 juin 2000 (FO 2000 N° 49)
-19)
-Teneur selon L du 26 mars 1991 (RLN XV 454) et L du 31 août 2004 (FO 2004
-er
-N° 70) avec effet au 1 janvier 2005
-20)
-Introduit par L du 3 novembre 2009 (FO 2009 N° 45)
-18)
-
-7
-
-410.10
-
 Art. 47 L'Etat ni les communes ne subventionnent l'enseignement privé.
+
 Subventionnement des
 traitements
 a) Règle
 
-Art. 4821)
+Art. 4840)
 
 1
 
@@ -654,7 +725,7 @@ de l'Etat pour les directeurs et les membres du personnel enseignant des
 Le présent article ne s'applique pas aux cotisations et autres contributions
 dues par l'employeur à la Caisse cantonale de remplacement du personnel
 des établissements d'enseignement public qui font l'objet d'autres lois.
-Art. 4922)
+Art. 4941)
 c) Réserve
 
 Art. 50 Aucune dépense nouvelle résultant de l'ouverture de classes ou de
@@ -668,12 +739,15 @@ civile,
 Jeunesse et
 sport
 
-Art. 5123) Les directeurs et les membres du corps enseignant accomplissant
+Art. 51
+Les directeurs et les membres du corps enseignant accomplissant
 du service dans l'armée suisse, exécutant un service civil ou de la protection
 civile suisse ainsi que ceux qui suivent un cours "Jeunesse et sport" sont
 remplacés aux frais des communes.
 
-Subventionnement Art. 5224)
+42)
+
+Subventionnement Art. 5243)
 des constructions
 scolaires,
 a) Règle
@@ -688,7 +762,6 @@ des dépenses reconnues nécessaires et subventionnables par l'Etat, après
 approbation des plans et devis établis par les autorités communales.
 a) Abrogé
 b) Abrogé
-
 2
 
 Les dépenses d'entretien ne sont pas subventionnées.
@@ -697,6 +770,20 @@ Les dépenses d'entretien ne sont pas subventionnées.
 
 Les locaux et terrains destinés à plusieurs usages sont admis à la subvention
 dans une mesure correspondant à l'importance des services scolaires.
+40)
+
+Teneur selon L du 17 août 1999 (FO 1999 N° 66)
+Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+42)
+er
+Teneur selon L du 1 février 1999 (FO 1999 N° 12)
+43)
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
+41)
+
+9
+
+410.10
 
 b) Location de
 locaux
@@ -705,31 +792,18 @@ Art. 53 Lorsqu'une commune est autorisée à loger temporairement des
 classes dans des locaux loués à des tiers, ou à utiliser de tels locaux à des
 fins scolaires, l'Etat participe au paiement du loyer.
 
-21)
-
-Teneur selon L du 17 août 1999 (FO 1999 N° 66)
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-23)
-er
-Teneur selon L du 1 février 1999 (FO 1999 N° 12)
-24)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-22)
-
-8
-
-410.10
-Subventionnement Art. 5425)
+Subventionnement Art. 5444)
 du matériel et du
 mobilier
-SubventionneArt. 55 Lorsque des dépenses de transports d'élèves primaires résultent de
+45)
+SubventionneArt. 55
+Lorsque des dépenses de transports d'élèves des sept premières
 ment des
-mesures
-d'organisation, l'Etat accorde aux communes une subvention de
+années de la scolarité obligatoire résultent de mesures d'organisation, l'Etat
 transports d'élèves
-50%.
-de l'enseignement
-primaire
+
+accorde aux communes une subvention de 50%.
+
 Limites et
 modalités
 
@@ -748,25 +822,76 @@ Plan comptable
 Art. 58 Les budgets et les comptes des écoles sont établis selon le plan
 comptable arrêté par l'Etat.
 
-Contributions
-communales et
-écolages
+Gestion des
+traitements du
+personnel
+enseignant
 
-Art. 59 La commune siège de l'école a le droit d'exiger des communes de
-domicile des élèves externes une contribution aux frais effectifs
-d'enseignement.
+Art. 58a46) 1Sur l'ensemble du canton, la gestion des traitements du
+personnel enseignant est réalisée à partir d'un système informatique unique et
+identique à celui utilisé par l'Etat.
 
 modalités
 
 de
 
+2
+
+Le département est le maître du fichier, au sens de la loi sur la protection des
+données (LCPD), du 30 septembre 200847), des données introduites par les
+centres régionaux.
+Gestion
+administrative des
+écoles
+
+48)
+
 1
 
+Art. 58b
+Sur l'ensemble du canton, la gestion administrative des écoles
+est réalisée à partir du système d'information mis à disposition par l'Etat.
+2
+
+Les développements et les processus d'utilisation du système d'information
+sont gérés par le bureau de l'informatique scolaire.
+3
+
+Le département est le maître du fichier, au sens de la loi sur la protection des
+données (LCPD), du 30 septembre 2008, des données introduites par les
+centres régionaux
+Contributions
+communales et
+écolages
+
+Art. 59 1La commune siège de l'école a le droit d'exiger des communes de
+domicile des élèves externes une contribution aux frais effectifs
+d'enseignement.
+
+44)
+
+er
+
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+46)
+Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+47)
+RSN 150.30
+48)
+Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+45)
+
+10
+
+410.10
 2
 
 Lorsqu'une école appartient à plusieurs communes, toutes les communes
 ayant part à l'établissement sont réputées sièges de l'école.
-
 3
 
 Le Conseil d'Etat fixe le montant des écolages à percevoir pour les élèves
@@ -777,7 +902,7 @@ Sont réservées les conventions avec d'autres cantons.
 
 Frais effectifs
 
-Art. 60 1Les frais effectifs sont ceux qui demeurent à la charge de la
+Art. 6049 1Les frais effectifs sont ceux qui demeurent à la charge de la
 commune siège de l'école après déduction de toutes recettes et subventions.
 2
 
@@ -790,12 +915,9 @@ Sont réservées les conventions entre communes.
 Participation des
 parents
 
-1
-
-Art. 61 La commune siège de l'école peut demander aux parents qui
-envoient leurs enfants dans une autre école du même genre le
-remboursement partiel de la contribution dont elle s'est acquittée en vertu de
-l'article 59.
+Art. 6150) 1La commune de domicile peut demander aux parents qui envoient
+leurs enfants dans une autre école du même genre le remboursement partiel
+de la contribution dont elle s'est acquittée en vertu de l'article 59.
 2
 
 Elle doit avertir les parents de cette disposition.
@@ -810,43 +932,52 @@ Entrée en vigueur
 
 Art. 62 1La présente loi entre en vigueur au 1er janvier 1985, sous réserve
 des articles 16 et 17.
-
-25)
-
-er
-
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec e ffet au 1 janvier 2005
-
-9
-
-410.10
 2
 
 Le Conseil d'Etat détermine la date d'entrée en vigueur des dispositions
 relatives à l'orientation (art. 16 et 17).
-Art. 6326)
-27)
-
-Art. 64
-
-28)
-
-Art. 65
-
-Art. 6629) Les maîtres porteurs de brevets d'enseignement ou du certificat
+Art. 6351)
+Art. 6452)
+Art. 6553)
+Art. 6654) Les maîtres porteurs de brevets d'enseignement ou du certificat
 pédagogique obtenus selon des dispositions légales abrogées restent au
 bénéfice des droits acquis.
 Abrogation
 
 Art. 67 Sont abrogées, à partir de la mise en vigueur de la présente loi,
 toutes dispositions contraires, notamment:
-a) la loi sur l'enseignement primaire, du 18 novembre 190830);
-b) la loi sur l'enseignement secondaire, du 22 avril 191931), à l'exception des
+a) la loi sur l'enseignement primaire, du 18 novembre 190855);
+49)
+
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+50)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+51)
+Abrogé par L du 26 mars 1991 (RLN XV 454)
+52)
+Abrogé par L du 26 mars 1991 (RLN XV 454)
+53)
+Abrogé par L du 26 mars 1991 (RLN XV 454)
+54)
+Teneur selon L du 26 mars 1991 (RLN XV 454)
+55)
+RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
+
+11
+
+410.10
+56)
+
+b) la loi sur l'enseignement secondaire, du 22 avril 1919 , à l'exception des
 articles 3, 3a, 4, alinéa 2, 19, 20, 21, 22, 23, 24, 25, 26, 27, 48, 49, 56a, 58,
 alinéa 2, et 60a, qui concernent les gymnases cantonaux et communaux;
 c) la loi instituant une neuvième année de scolarité obligatoire, du 11 octobre
-194332);
-d) la loi concernant l'orientation scolaire, du 21 décembre 198333).
+194357);
+58)
+
+d) la loi concernant l'orientation scolaire, du 21 décembre 1983 .
 Art. 68
 
 1
@@ -862,44 +993,32 @@ effet au 1er janvier 1985, sous réserve des articles 16 et 17. Le Conseil d'Eta
 déterminera la date d'entrée en vigueur des dispositions relatives à
 l'orientation (art. 16 et 17).
 
-Disposition finale à la modification du 26 mars 199134)
+Disposition finale à la modification du 26 mars 199159)
 Loi promulguée par le Conseil d'Etat le 21 mai 1991. L'entrée en vigueur est
 fixée avec effet au début de l'année scolaire 1991–1992, à l'exception de
 l'article 48 qui entrera en vigueur le 1er janvier 1992.
 
-26)
+Disposition finale à la modification du 21 juin 2000
 
-Abrogé par L du 26 mars 1991 (RLN XV 454)
-Abrogé par L du 26 mars 1991 (RLN XV 454)
-28)
-Abrogé par L du 26 mars 1991 (RLN XV 454)
-29)
-Teneur selon L du 26 mars 1991 (RLN XV 454)
-30)
-RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
-31)
-RLN I 123
-32)
-RLN I 825
-33)
-RLN X 174
-34)
-RLN XV 454
-27)
+60)
 
-10
-
-410.10
-Disposition finale à la modification du 21 juin 200035)
 L'entrée en vigueur est fixée au jour de la publication dans le Recueil officiel
 des lois fédérales du concordat intercantonal créant une Haute école
 pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEPBEJUNE).
 
-35)
+56)
 
+RLN I 123
+RLN I 825
+58)
+RLN X 174
+59)
+RLN XV 454
+60)
 FO 2000 N° 49
+57)
 
-11
+12
 
 410.10
 
@@ -922,13 +1041,14 @@ Enseignement religieux .........................................................
 8
 
 CHAPITRE 2
-Ecoles primaires et secondaires du degré inférieur
+Les écoles de la scolarité obligatoire
 Définition ........................................................................................
 Buts ...............................................................................................
 Organisation des classes ...............................................................
 Normes d'effectifs ..........................................................................
 Ecoles primaires ............................................................................
-Ecoles secondaires ........................................................................
+Statut des écoles ...........................................................................
+Abrogé ...........................................................................................
 Admission ......................................................................................
 
 9
@@ -936,7 +1056,8 @@ Admission ......................................................................
 11
 12
 13, 14
-15, 16
+15
+16
 17
 
 CHAPITRE 3
@@ -956,16 +1077,14 @@ Scolarité - âge d'entrée à l'école ........................................
 Intégration en scolarité neuchâteloise ............................................
 Avancement en cours de scolarité .................................................
 Prolongation de la scolarité ............................................................
-Ressort scolaire .............................................................................
-Enseignement primaire ..................................................................
-Enseignement secondaire ..............................................................
+Fréquentation .................................................................................
+Abrogé ...........................................................................................
 Fréquentation: responsabilité des parents .....................................
 
 21
 22
 23
 24
-25
 25
 26
 27
@@ -989,10 +1108,10 @@ A. Généralités
 Directeurs d'écoles et personnel enseignant ..................................
 Personnel administratif ..................................................................
 
-12
-
 33
 34
+
+13
 
 410.10
 B. Nomination et titres
@@ -1025,9 +1144,9 @@ Perfectionnement professionnel .................................................
 44
 
 CHAPITRE 6
-Dispositions financières
+Dispositions financières et systèmes de gestion
 Principe ..........................................................................................
-Elèves en école ou en établissement spécialisés............................
+Elèves en école ou en établissement spécialisés ............................
 Responsabilité financière ...............................................................
 Subventionnement des traitements ................................................
 a) Règle .........................................................................................
@@ -1043,6 +1162,7 @@ Subventionnement des transports d'élèves de l'enseignement primaire
 Limites et modalités .......................................................................
 Réduction de la subvention ............................................................
 Plan comptable ..............................................................................
+
 Contributions communales et écolages ..........................................
 Frais effectifs .................................................................................
 Participation des parents ................................................................
@@ -1062,7 +1182,9 @@ Participation des parents ......................................................
 55
 56
 57
-58
+58,
+58a et
+58b
 59
 60
 61
@@ -1073,8 +1195,8 @@ Entrée en vigueur .............................................................
 Abrogation .....................................................................................
 Promulgation ..................................................................................
 
+14
+
 62 et 66
 67
 68
-
-13
