@@ -3,103 +3,20 @@ jurisdiction: "LU"
 number: "409"
 title: "Verordnung über die Sonderschulung"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/180882/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/180884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32107"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-409
-
-Titel
-
-Verordnung über die Sonderschulung
-
-Abkürzung
-Datum
-
-11. Dezember 2007
-
-Inkrafttreten
-
-1. Januar 2008
-
-Fundstelle
-
-G 2007 506
-
-Änderungen
-
-Tabelle (79KB)
-
-Rechtstext
-
-HTML
-
-PDF (205KB)
-
-Tabelle der Änderungen der Verordnung über die Sonderschulung vom 11. Dezember 2007
-(G 2007 506)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-2.
-3.
-
-Änderung
-Änderung
-Änderung
-
-1. 7. 08
-27. 4. 10
-1. 2. 11
-
-—
-—
-—
-
-G 2008 322
-G 2010 81
-G 2011 72
-
-§§ 20, 23, 25, 29
-Ingress, § 31
-§§ 19–21, 23, 29
-§ 14a
-
-geändert
-geändert
-geändert
-eingefügt
-
-SRL Nr. 409
+Nr. 409
 Verordnung
 über die Sonderschulung
-vom 11. Dezember 2007*
+vom 11. Dezember 2007 * (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März
-19991,2
+1999 1, 2
 auf Antrag des Bildungs- und Kulturdepartementes,
 beschliesst:
 
@@ -107,6 +24,7 @@ I. Allgemeine Bestimmungen
 §1
 
 Sonderschulung
+
 Als Sonderschulung gelten
 a. heilpädagogische Früherziehung,
 b. Unterricht und pädagogisch-therapeutische Massnahmen in Sonderschulen,
@@ -116,9 +34,10 @@ d. sonderpädagogischer Einzelunterricht und psychotherapeutische Massnahmen.
 §2
 
 Sonderschulen
+
 Als Sonderschulen gelten
 a. Sonderkindergärten,
-b. Sonderschulen und Sonderschulheime von Kanton und Gemeinden,
+b. Sonderschulen und Sonderschulheime des Kantons, 3
 c. private Sonderschulen und Sonderschulheime.
 * G 2007 506
 1
@@ -126,6 +45,8 @@ SRL Nr. 400a
 2
 Fassung des Ingresses gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010
 (G 2010 81).
+3
+Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
 2
 
@@ -141,17 +62,16 @@ Die Lernenden der Sonderschulen haben die ihrer Behinderung am besten entspreche
 geschult werden können. Werden für eine Behinderung mehrere Schulen geführt, haben
 sie die entsprechende Einrichtung ihres Kreises zu besuchen.
 2
-
 Bei mehrfacher Behinderung werden die Lernenden in jene Einrichtung aufgenommen,
 die der dominanten Behinderung am besten entspricht.
 
 §4
 
 Ausserkantonale Platzierung
+Steht behinderten Lernenden im Kanton Luzern keine geeignete Sonderschule zur Verfügung, wird eine ausserkantonale Platzierung vorgenommen.
 
 1
 
-Steht behinderten Lernenden im Kanton Luzern keine geeignete Sonderschule zur Verfügung, wird eine ausserkantonale Platzierung vorgenommen.
 2
 
 Die Dienststelle Volksschulbildung entscheidet über die Platzierung.
@@ -167,15 +87,14 @@ Die Aufsicht über das gesamte Sonderschulwesen obliegt der Dienststelle Volkssc
 
 Für die Aufsicht über die einzelnen Sonderschulen sind zuständig
 a. bei kantonalen Sonderschulen die Dienststelle Volksschulbildung,
-b. bei kommunalen Sonderschulen die Schulpflegen,
+b. ... 4
 c. bei privaten Sonderschulen die Trägerorgane.
 
 §6
 
 Kommissionen für die kantonalen Sonderschulen
-Der Regierungsrat ernennt für die beiden kantonalen heilpädagogischen Zentren je eine
-Begleitkommission von fünf bis sieben Mitgliedern und bezeichnet die Präsidentin oder
-den Präsidenten.
+Der Regierungsrat ernennt für die kantonalen Sonderschulen je eine Begleitkommission von fünf bis sieben Mitgliedern und bezeichnet den Präsidenten oder die
+Präsidentin. 5
 1
 
 2
@@ -186,6 +105,12 @@ b. unterstützt die Dienststelle Volksschulbildung und die Leitung der Instituti
 Qualitätssicherung und -entwicklung,
 c. begleitet und unterstützt die Leitung der Institution in der Wahrnehmung ihrer Aufgaben,
 d. erstattet dem Bildungs- und Kulturdepartement periodisch Bericht.
+
+4
+5
+
+Aufgehoben durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
+Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
 Nr. 409
 
@@ -202,13 +127,12 @@ die Sonderschulung orientiert.
 
 §8
 
-Sonderschulung bei geistiger Behinderung
+Sonderschulung bei geistiger (kognitiver) Behinderung 6
 
 1
 
-Die Sonderschulung bei geistiger Behinderung ist für Lernende bestimmt, die in ihrer
-geistig-seelischen Gesamtentwicklung und in ihrer Lernfähigkeit so beeinträchtigt sind,
-dass sie den Anforderungen der Regel- oder Kleinklassen nicht gewachsen sind.
+Die Sonderschulung bei geistiger (kognitiver) Behinderung ist für Lernende bestimmt,
+die in ihrer geistig-seelischen Gesamtentwicklung und in ihrer Lernfähigkeit so beeinträchtigt sind, dass sie den Anforderungen der Regelklassen nicht gewachsen sind. 7
 2
 
 Es werden schulbildungsfähige, praktisch bildungsfähige und schwer mehrfachbehinderte Lernende aufgenommen.
@@ -216,12 +140,14 @@ Es werden schulbildungsfähige, praktisch bildungsfähige und schwer mehrfachbeh
 §9
 
 Sonderschulung bei körperlicher Behinderung
+
 Die Sonderschulung bei körperlicher Behinderung ist für Lernende bestimmt, die wegen
 ihrer körperlichen Behinderung den Unterricht in einer Regelklasse nicht besuchen können.
 
 § 10
 
 Sonderschulung bei Hörbehinderung
+
 Die Sonderschulung bei Hörbehinderung ist für Lernende bestimmt, die wegen ihrer
 Hörbehinderung den Unterricht in der Regelklasse nicht besuchen können.
 
@@ -232,24 +158,31 @@ Sonderschulung bei Sprachbehinderung
 Die Sonderschulung bei Sprachbehinderung ist für Lernende bestimmt, die vorübergehend oder dauernd in ihrer mündlichen oder schriftlichen Mitteilungs- und Ausdrucksfähigkeit oder in ihrem Sprachverständnis so beeinträchtigt sind, dass sie durch
 eine ambulante Therapie nicht genügend gefördert werden können.
 
-§ 12
+§ 12 8
 
 Sonderschulung bei Verhaltensbehinderung
 Die Sonderschulung bei Verhaltensbehinderung ist für Lernende bestimmt, die in der
-Lern- und Sozialentwicklung und im Verhalten vorübergehend oder dauernd so beeinträchtigt sind, dass sie den Unterricht in der Regel- oder Kleinklasse nicht besuchen
-können.
+Lern- und Sozialentwicklung und im Verhalten vorübergehend oder dauernd so beeinträchtigt sind, dass sie den Unterricht in der Regelklasse nicht besuchen können.
+
+6
+7
+8
+
+Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
+Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
+Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. August 2011 (G 2011 135).
 
 4
 
-Nr. 409
-
 § 13
 
+Nr. 409
 Sonderpädagogischer Einzelunterricht
 
 1
 
 Sonderpädagogischer Einzelunterricht wird auf Anordnung der Dienststelle Volksschulbildung jenen Lernenden erteilt, die wegen ihrer schweren Behinderung oder infolge längerer Krankheit die Sonderschule nicht besuchen können.
+
 2
 
 Der sonderpädagogische Einzelunterricht stellt in der Regel eine Auffang- oder Überbrückungsmassnahme dar.
@@ -257,18 +190,19 @@ Der sonderpädagogische Einzelunterricht stellt in der Regel eine Auffang- oder 
 § 14
 
 Integrative sonderpädagogische Massnahmen in Regelklassen
-Lernende, die trotz ihrer Behinderung in der Lage sind, mit Hilfe von integrativen sonderpädagogischen Massnahmen dem Unterricht innerhalb der Regelklasse zu folgen,
-werden in der Regel integriert geschult.
+
 1
 
+Lernende, die trotz ihrer Behinderung in der Lage sind, mit Hilfe von integrativen sonderpädagogischen Massnahmen dem Unterricht innerhalb der Regelklasse zu folgen,
+werden in der Regel integriert geschult.
 2
-
 Die Sonderschulen stellen dafür behinderungsspezifisch ausgebildetes Personal zur
 Verfügung.
 
-§ 14a3
+§ 14a 9
 
 Präventive Massnahmen
+
 Zur Vermeidung oder Aufschiebung einer Sonderschulung kann die Dienststelle Volksschulbildung präventive Massnahmen, wie zusätzliche Lektionen, Klassenhilfen oder
 Klassenassistenzen in Regelklassen, bewilligen.
 
@@ -276,11 +210,13 @@ Klassenassistenzen in Regelklassen, bewilligen.
 
 Heilpädagogische Früherziehung
 Heilpädagogische Früherziehung dient der Frühförderung von Kindern mit einer bestehenden oder drohenden Behinderung von Geburt bis zum vollendeten sechsten Lebensjahr. Zur Förderung und Unterstützung hör- und sehbehinderter Kinder bestehen spezialisierte Angebote.
+
 1
 
 2
 
 Die Dienststelle Volksschulbildung fördert und koordiniert die heilpädagogische Früherziehung innerhalb des Kantons, bearbeitet die auf kantonaler Ebene anfallenden Aufgaben und schliesst mit privaten Anbieterinnen Leistungsvereinbarungen ab.
+
 3
 
 Die heilpädagogischen Früherzieherinnen und -erzieher
@@ -291,7 +227,7 @@ c. leisten Präventionsarbeit,
 d. betreiben Öffentlichkeitsarbeit mit dem Ziel, eine bedarfsgerechte und chancengleiche heilpädagogische Förderung zu ermöglichen,
 e. arbeiten mit den Schuldiensten der Gemeinden, mit den Kinderärztinnen und
 -ärzten, den Lehrpersonen und weiteren Fachpersonen zusammen.
-3
+9
 
 Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
 
@@ -325,6 +261,7 @@ der Stiftung für sozialtherapeutische Arbeit Villa Erica, Nebikon.
 
 Weitere Sonderschulen für psychisch- und verhaltensbehinderte Lernende können bei
 Bedarf anerkannt werden.
+
 3
 
 Im Einzelfall können verhaltensbehinderte Lernende auch in Regelklassen von privaten
@@ -333,10 +270,11 @@ Schulen geschult werden.
 § 18
 
 Weitere Sonderschulen
-Für sprachbehinderte Lernende im Vorschulalter können Sprachheilkindergärten
-geführt werden.
+
 1
 
+Für sprachbehinderte Lernende im Vorschulalter können Sprachheilkindergärten
+geführt werden.
 2
 
 Lernende mit einer Sprachbehinderung im Primarschulalter werden in der Sprachheilschule Mariazell oder im Heilpädagogischen Zentrum Hohenrain geschult.
@@ -352,12 +290,13 @@ IV. Abklärung
 § 19
 
 Anmeldung
-Erziehungsberechtigte, Früherzieherinnen und -erzieher, Lehrpersonen, medizinische
-und soziale Stellen oder die Schulleitung melden Lernende für die Abklärung beim
-zuständigen schulpsychologischen Dienst oder beim Fachdienst der Dienststelle Volksschulbildung an.4
+
 1
 
-4
+Erziehungsberechtigte, Früherzieherinnen und -erzieher, Lehrpersonen, medizinische
+und soziale Stellen oder die Schulleitung melden Lernende für die Abklärung beim
+zuständigen schulpsychologischen Dienst oder beim Fachdienst der Dienststelle Volksschulbildung an. 10
+10
 
 Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
 
@@ -366,29 +305,26 @@ Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (
 Nr. 409
 
 2
-
 Die Schulleitung und die Dienststelle Volksschulbildung können die Abklärung nach
 Anhörung der Erziehungsberechtigten anordnen.
 
 § 20
 
 Durchführung der Abklärung
-
+Der schulpsychologische Dienst oder der Fachdienst der Dienststelle Volksschulbildung führt die Abklärung selbst oder in Zusammenarbeit mit anderen Fachstellen
+durch. Die Dienststelle Volksschulbildung legt die Zuständigkeiten im Abklärungsverfahren fest. 11
 1
 
-Der schulpsychologische Dienst oder der Fachdienst der Dienststelle Volksschulbildung führt die Abklärung selbst oder in Zusammenarbeit mit anderen Fachstellen
-durch. Die Dienststelle Volksschulbildung legt die Zuständigkeiten im Abklärungsverfahren fest.5
 2
-
 In der Abklärung wird geprüft, welche Sonderschulungsmassnahmen notwendig sind,
 und diese werden mit den Erziehungsberechtigten besprochen.
 3
 
 Nach Abschluss der Abklärung stellt der schulpsychologische Dienst oder der Fachdienst der Dienststelle Volksschulbildung, wenn möglich in Übereinstimmung mit den
-Erziehungsberechtigten, den Antrag für Sonderschulungsmassnahmen an die Dienststelle Volksschulbildung.6
+Erziehungsberechtigten, den Antrag für Sonderschulungsmassnahmen an die Dienststelle Volksschulbildung. 12
 4
 
-Im Vorschulbereich kann die Abklärung auch von heilpädagogischen Früherzieherinnen und -erziehern vorgenommen werden.7
+Im Vorschulbereich kann die Abklärung auch von heilpädagogischen Früherzieherinnen und -erziehern vorgenommen werden. 13
 
 § 21
 
@@ -398,7 +334,7 @@ Entscheid
 
 Die Dienststelle Volksschulbildung entscheidet über die Notwendigkeit der Sonderschulung, die Form dieser Schulung und die einzelnen Massnahmen gestützt auf den
 Abklärungsbericht des schulpsychologischen Dienstes oder des eigenen Fachdienstes.
-Sie teilt die Lernenden einer geeigneten Sonderschule zu.8
+Sie teilt die Lernenden einer geeigneten Sonderschule zu. 14
 2
 
 Die Erziehungsberechtigen sind vorgängig anzuhören.
@@ -417,15 +353,15 @@ c. geistiger Behinderung, bei gemischten Klassen von Praktischbildungsfähigen u
 4
 1
 
-5
+11
 
 Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
 Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
 Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 322).
-8
+14
 Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
-6
-7
+12
+13
 
 Nr. 409
 d.
@@ -433,13 +369,12 @@ e.
 f.
 g.
 
-7
-
 Körperbehinderung
 Hörbehinderung
 Sprachbehinderung
 Verhaltensbehinderung
 
+7
 5
 6
 10
@@ -456,10 +391,8 @@ durchschnittliche Klassengrösse innerhalb der Institution eingehalten wird.
 Liegen besondere Verhältnisse vor, kann die Dienststelle Volksschulbildung Ausnahmen bewilligen.
 
 § 23
-1
 
 Verfügbare Lektionen
-
 Für die Klassenbildung wird je Lernende oder Lernenden maximal folgende Lektionenzahl zur Verfügung gestellt:
 a. bei geistiger Behinderung, bei Schulbildungsfähigkeit
 – Vorstufe / Kindergarten
@@ -506,13 +439,13 @@ g. bei Verhaltensbehinderung
 6,7
 – Oberstufe / Werkstufe
 8
+1
 
 8
 
 Nr. 409
 
 2
-
 In den Lektionen gemäss Absatz 1 sind die Pensen der Fachlehrpersonen für zusätzliche unterrichtsbezogene, pädagogische und pädagogisch-therapeutische Massnahmen,
 die Pensen der Klassenassistenzen, der Praktikantinnen und Praktikanten sowie die
 Betreuung während des Mittagessens durch Lehrpersonen inbegriffen. Für die Lernenden, die während des Mittagessens nicht durch Lehrpersonen betreut werden, werden
@@ -520,7 +453,8 @@ pro Lernende und Lernenden 5 Prozent der maximal zur Verfügung stehenden Lektio
 3
 
 Die Klassenlehrpersonen und die Fachlehrpersonen werden zu 100 Prozent, die Klassenassistenzen zu 50 Prozent und die Praktikantinnen und Praktikanten zu 40 Prozent
-gerechnet.9
+gerechnet. 15
+
 4
 
 Die zuständige Schulleitung kann für die einzelnen Klassen die Pensen unter der
@@ -528,20 +462,22 @@ Bedingung reduzieren oder erhöhen, dass die Lehrpensen innerhalb der Institutio
 Durchschnitt eingehalten werden.
 5
 
-Die Dienststelle Volksschulbildung kann für betreuungsintensive Lernende im Einzelfall zusätzliche Pensen bewilligen.10
+Die Dienststelle Volksschulbildung kann für betreuungsintensive Lernende im Einzelfall zusätzliche Pensen bewilligen. 16
 
-VI. Rahmenbedingungen bei integrierter Sonderschulung
-§ 24
+VI. Rahmenbedingungen bei integrativer Sonderschulung 17
+§ 24 18
 
 Bestimmung der notwendigen Mittel
-Die Dienststelle Volksschulbildung legt die für die integrierte sonderpädagogische Förderung notwendigen Massnahmen fest und bestimmt im Rahmen von § 25 die notwendigen Mittel.
+
+Die Dienststelle Volksschulbildung legt die für die integrative sonderpädagogische Förderung notwendigen Massnahmen fest und bestimmt im Rahmen von § 25 die notwendigen Mittel.
 
 § 25
 
 Voraussetzungen bei den Regelklassen
-Regelklassen, in denen behinderte Lernende mit einer individuellen Verfügung integrativ geschult werden, dürfen nicht mehr als 18 Lernende umfassen.11
+
 1
 
+Regelklassen, in denen behinderte Lernende mit einer individuellen Verfügung integrativ geschult werden, dürfen nicht mehr als 18 Lernende umfassen. 19
 2
 
 Werden mehrere behinderte Lernende in einer Regelklasse geschult, so werden ihr pro
@@ -549,17 +485,21 @@ behindertes Kind zwei Lernende an den Gesamtklassenbestand angerechnet.
 3
 
 Kann der maximale Klassenbestand nicht eingehalten werden, wird die Lektionenzahl
-pro behindertes Kind um zwei Lektionen erhöht.12
+pro zusätzliches Kind um zwei Lektionen erhöht. 20
 
-9
+15
 
 Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
 Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
+Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
+18
+Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
+19
 Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 322).
-12
-Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 322).
-10
-11
+20
+Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
+16
+17
 
 Nr. 409
 
@@ -573,7 +513,7 @@ Kostenrahmen und Kostenrechnung
 1
 
 Die Trägerschaft hat für jede von ihr geführte anerkannte soziale Einrichtung eine Kostenrechnung zu führen, welche die Richtlinien des Vorstandes der Vereinbarungskonferenz gemäss der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom
-20. September 200213 einhält.
+20. September 2002 21 einhält.
 2
 
 Öffentlich-rechtliche Einrichtungen, die ihre Rechnung nach staatlichem Kontenplan
@@ -582,11 +522,12 @@ führen, können bei der Erstellung der Kostenrechnung von den IVSE-Richtlinien 
 § 27
 
 Aufsicht über das Finanz- und Rechnungswesen
+
+1
+
 Der Dienststelle Volksschulbildung sind jährlich bis Ende April die revidierte und vom
 Träger der sozialen Einrichtung genehmigte Jahresrechnung sowie der Revisorenbericht
 einzureichen. Sie kann Einblick in die Kostenrechnung verlangen.
-1
-
 2
 
 Die Dienststelle Volksschulbildung vergleicht die Jahresrechnung mit den Kennzahlen
@@ -596,48 +537,48 @@ an.
 § 28
 
 Anrechenbarer Betriebsaufwand
-Die Eckwerte für den anrechenbaren Betriebsaufwand richten sich nach den Bestimmungen der Verordnung zum Gesetz über die sozialen Einrichtungen vom 11. Dezember 200714.
+
+Die Eckwerte für den anrechenbaren Betriebsaufwand richten sich nach den Bestimmungen der Verordnung zum Gesetz über die sozialen Einrichtungen vom 11. Dezember 2007 22.
 
 VIII. Finanzierung
-§ 2915
+§ 29 23
 
 Grundsatz
-Die Kosten der Sonderschulung und der präventiven Massnahmen werden je zur Hälfte
-vom Kanton und zu je einem Viertel von der Wohnortsgemeinde des oder der Lernenden und von der Gesamtheit der Gemeinden gemäss ihren Einwohnerzahlen getragen.
-Berechnungsgrundlage ist die mittlere Wohnbevölkerung nach der kantonalen Bevölkerungsstatistik.
 
-13
-14
-15
+Die Kosten der Sonderschulung und der präventiven Massnahmen werden je zur Hälfte
+vom Kanton und von der Gesamtheit der Gemeinden gemäss ihren Einwohnerzahlen getragen. Berechnungsgrundlage ist die mittlere Wohnbevölkerung nach der kantonalen
+Bevölkerungsstatistik.
+
+21
+22
+23
 
 SRL Nr. 896
 G 2007 544 (SRL Nr. 894b)
-Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
+Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
 10
 
-§ 2916
-
-Nr. 409
-Grundsatz
-
-Die Kosten der Sonderschulung werden zur Hälfte vom Kanton und zu je einem Viertel
-von der Wohnortsgemeinde des oder der Lernenden und von der Gesamtheit der
-Gemeinden gemäss ihren Einwohnerzahlen getragen. Berechnungsgrundlage ist die
-mittlere Wohnbevölkerung nach der kantonalen Bevölkerungsstatistik.
-
 § 30
 
-Pauschale pro Schultag
+Nr. 409
+Pauschale pro Schultag bei separativer Sonderschulung 24
 
 1
 
-Kanton und Gemeinden entrichten je Schultag eine Pauschale, welche vom Regierungsrat in den jeweiligen Leistungsaufträgen in der Regel für vier Jahre für jede Behinderung separat festgelegt wird. Absatz 2 bleibt vorbehalten.
+Kanton und Gemeinden entrichten bei separativer Sonderschulung je Schultag eine
+Pauschale, welche vom Regierungsrat in den jeweiligen Leistungsaufträgen in der Regel
+für vier Jahre für jede Behinderung separat festgelegt wird. Absatz 2 bleibt vorbehalten. 25
 2
-
 Die Dienststelle Volksschulbildung passt diese Pauschale in den Leistungsvereinbarungen mit den Sonderschulinstitutionen im Rahmen der Vorgaben des Leistungsauftrags und unter Berücksichtigung der Betriebskostenrechnung jährlich an.
 
-§ 3117
+§ 30a 26
+
+Abgeltung bei integrativer Sonderschulung
+
+Kanton und Gemeinden bezahlen den Leistungserbringern für integrative Sonderschulungen die in den Verfügungen festgelegten Massnahmen.
+
+§ 31 27
 
 Abgeltung für die Sonderschulung in Privatschulen
 Für Lernende in Regelklassen von Privatschulen gemäss § 17 Absatz 3 zahlen Kanton
@@ -653,14 +594,19 @@ und Behandlungseinheit. Die Aufteilung des Gemeindebeitrags richtet sich nach §
 § 33
 
 Asylsuchende oder vorläufig aufgenommene Kinder und Jugendliche
+
 Die Kosten für die Sonderschulung von asylsuchenden oder vorläufig aufgenommenen
 Kindern und Jugendlichen werden vom Kanton getragen.
 
-16
-17
+24
 
-Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 322).
+Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
+Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
+Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
+27
 Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81).
+25
+26
 
 Nr. 409
 
@@ -673,7 +619,7 @@ Rechtsmittel
 
 1
 
-Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 199918 und des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 197219 schriftlich und begründet
+Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999 28 und des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 29 schriftlich und begründet
 Beschwerde geführt werden.
 2
 
@@ -684,8 +630,8 @@ Die Beschwerdefrist beträgt 20 Tage.
 Aufhebung von Erlassen
 
 Folgende Erlasse werden aufgehoben:
-a. Verordnung über die Sonderschulung vom 21. Dezember 199920,
-b. Beschluss über die Beiträge im Sonderschulwesen vom 16. Dezember 198621, wobei
+a. Verordnung über die Sonderschulung vom 21. Dezember 1999 30,
+b. Beschluss über die Beiträge im Sonderschulwesen vom 16. Dezember 1986 31, wobei
 § 4 erst per 1. August 2008 aufgehoben wird.
 
 § 36
@@ -698,12 +644,12 @@ Im Namen des Regierungsrates
 Schultheiss: Yvonne Schärli-Gerig
 Staatsschreiber: Viktor Baumeler
 
-18
+28
 
 SRL Nr. 400a
 SRL Nr. 40
 G 1999 398 (SRL Nr. 409)
-21
+31
 G 1986 269 (SRL Nr. 415)
-19
-20
+29
+30
