@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20110701-fr-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20110801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er juillet 2011)
+du 7 décembre 1998 (Etat le 1er août 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -138,7 +138,7 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 RS 632.10 annexe
 Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er oct. 2006
 (RO 2006 2507).
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2323).
 
 Importations agricoles
@@ -192,16 +192,16 @@ Les prix-seuils sont fixés dans l’annexe 2.
 18
 19
 
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2323).
 Nouvelle expression selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 5871). Il a été tenu compte de cette modification dans tout le
 présent texte.
 Introduit par le ch. I de l’O du 25 juin 2008, en vigueur du 1er oct. 2008 au 30 juin 2013
 (RO 2008 3559). L’al. 5 entre en vigueur le 1er juillet 2009.
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2323).
-Abrogé par le ch. I de l'O du 12 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2323).
+Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2323).
 
 3
 
@@ -1208,7 +1208,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1999.
 
 18
 
-Abrogé par le ch. I de l'O du 12 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2323).
+Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2323).
 Introduit par le ch. 6 de l’annexe à l’O du 26 fév. 2003 (RO 2003 529).
 Abrogé par le ch. I de l’O du 23 juin 2004, avec effet au 1er oct. 2004 (RO 2004 3055).
 
@@ -1288,8 +1288,9 @@ de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O du
 l’O du 14 nov. 2007 (RO 2007 6225), le ch. IV al. 1 de l’O du 25 juin 2008
 (RO 2008 3559), le ch. I de l’O du 6 mai 2009 (RO 2009 2585), le ch. I des O du DFE du
 23 nov. 2010 (RO 2010 5539), du 23 mars 2011 (RO 2011 1209), de l’O du 25 mai 2011
-(RO 2011 2395), de l’O du DFE du 21 juin 2011 (RO 2011 2923) et de l’O de l’OFAG du
-21 juin 2011, en vigueur depuis le 1er juillet 2011 (RO 2011 3159).
+(RO 2011 2395), de l’O du DFE du 21 juin 2011 (RO 2011 2923), de l’O de l’OFAG du
+21 juin 2011 (RO 2011 3159) et du 20 juillet 2011, en vigueur depuis le 1er août 2011
+(RO 2011 3567).
 
 19
 
@@ -2554,6 +2555,31 @@ aliments pour animaux et oléagineux
 Numéro
 du tarif
 
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
 0505.9011
 0511.9919
 0713.1011
@@ -2588,25 +2614,19 @@ du tarif
 1008.9014
 1008.9061
 
-30
-
-Droit de
-douane
-[1]
-
 6.00
 5.00
-4.00 *
+7.00
 4.85
-4.00 *
+7.00
 0.35
-0.30 *
-3.00 *
+0.60
+6.00
 4.85
-3.00 *
+6.00
 0.35
-0.30 *
-4.00 *
+0.60
+7.00
 4.85
 0.00
 0.00
@@ -2622,14 +2642,11 @@ douane
 45.90
 0.00
 0.00
-3.00
+4.00
 0.15
 0.95
 28.35
-7.00 *
-
-Numéro
-du tarif
+13.00
 
 0508.0091
 0708.9010
@@ -2665,46 +2682,39 @@ du tarif
 1008.9033
 1008.9071
 
-Droit de
-douane
-[1]
-
 6.00
-3.00 *
-0.40 *
-4.00 *
+6.00
+0.70
+7.00
 4.85
-3.00 *
+6.00
 1.25
-0.30 *
-3.00 *
+0.60
+6.00
 4.85
-3.00 *
+6.00
 0.35
-0.40 *
+0.70
 0.00
 0.00
 0.00
 0.00
 5.00
-7.00 *
-7.00 *
-8.00 *
-4.00
-8.00
+13.00
+13.00
+12.00
+6.00
+12.00
 0.00
 43.00
-1.00
+7.00
 0.95
 3.35
 0.10
 0.95
 8.00
-10.00 *
-0.20 *
-
-Numéro
-du tarif
+14.00
+0.40
 
 0511.9110
 0709.9091
@@ -2740,46 +2750,39 @@ du tarif
 1008.9034
 1101.0051
 
-Droit de
-douane
-[1]
-
 0.00
-1.00
+7.00
 1.25
-0.40 *
-3.00 *
+0.70
+6.00
 4.85
-3.00 *
+6.00
 1.25
-0.30 *
-3.00 *
+0.60
+6.00
 4.85
-3.00 *
+6.00
 0.35
 0.00
 2.00
 2.00
 5.00
 0.00
-0.70 *
-0.70 *
-0.80 *
-0.25
+1.30
+1.30
 1.20
+0.35
+1.80
 45.90
 0.85
-0.10
+0.70
 0.00
 0.00
 0.95
 0.00
 0.25
-1.00 *
-12.00 *
-
-Numéro
-du tarif
+1.40
+18.00
 
 0511.9911
 0712.9070
@@ -2815,23 +2818,19 @@ du tarif
 1008.9041
 1101.0059
 
-Droit de
-douane
-[1]
-
 5.00
-1.00
-4.00 *
+7.00
+7.00
 0.35
-0.30 *
-3.00 *
+0.60
+6.00
 4.85
-3.00 *
+6.00
 1.25
-0.30 *
-3.00 *
+0.60
+6.00
 4.85
-4.00 *
+7.00
 0.00
 0.00
 0.00
@@ -2840,10 +2839,10 @@ douane
 40.00
 55.00
 51.50
-1.85
+2.75
 42.00
 0.00
-0.25
+1.75
 0.95
 3.35
 0.95
@@ -2851,7 +2850,9 @@ douane
 0.00
 57.00
 0.95
-9.00 *
+15.00
+
+30
 
 916.01
 
@@ -2859,6 +2860,31 @@ Importations agricoles
 
 Numéro
 du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
 
 1102.1051
 1102.9052
@@ -2915,13 +2941,8 @@ du tarif
 1212.9911
 1213.0099
 1404.9010
-1501.0023
 
-Droit de
-douane
-[1]
-
-13.00 *
+17.00
 3.00
 38.00
 38.00
@@ -2934,7 +2955,7 @@ douane
 10.35
 10.35
 10.35
-7.00 *
+10.00
 3.00
 5.00
 0.00
@@ -2965,7 +2986,7 @@ douane
 57.15
 6.00
 0.10
-60.35 *
+60.35
 10.00
 0.10
 35.75
@@ -2976,10 +2997,6 @@ douane
 11.00
 1.00
 0.00
-12.00
-
-Numéro
-du tarif
 
 1102.1059
 1102.9062
@@ -3036,24 +3053,19 @@ du tarif
 1212.9922
 1214.1010
 1501.0012
-1502.0011
 
-Droit de
-douane
-[1]
-
-11.00 *
-12.00 *
-12.00 *
-14.00 *
+15.00
+18.00
+18.00
+18.00
 1.00
-12.00 *
-14.00 *
-12.00 *
-18.00 *
-6.00
+18.00
+20.00
+18.00
+24.00
+12.00
 2.00
-17.00 *
+23.00
 0.00
 1.00
 0.00
@@ -3086,7 +3098,7 @@ douane
 50.05
 0.10
 0.10
-53.20 *
+53.20
 0.10
 0.10
 28.65
@@ -3095,19 +3107,8 @@ douane
 8.00
 16.00
 0.00
-1.00
 0.00
-2.00
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
+0.00
 
 1102.2020
 1103.1111
@@ -3164,9 +3165,8 @@ du tarif
 1212.9991
 1214.9011
 1501.0013
-1502.0012
 
-3.00
+9.00
 4.85
 4.85
 10.35
@@ -3218,7 +3218,6 @@ du tarif
 0.00
 0.80
 4.00
-0.00
 0.00
 0.00
 0.00
@@ -3278,23 +3277,18 @@ du tarif
 1213.0091
 1214.9019
 1501.0022
-1502.0019
 
-Droit de
-douane
-[1]
-
-13.00 *
-12.00 *
-6.00
+17.00
+18.00
+12.00
 9.00
-14.00 *
-14.00 *
+20.00
+18.00
 12.00
-16.00
+20.00
 12.00
-11.00 *
-16.00
+17.00
+20.00
 4.00
 12.00
 0.00
@@ -3339,7 +3333,6 @@ douane
 0.00
 0.00
 0.00
-0.00
 
 31
 
@@ -3357,6 +3350,25 @@ douane
 Numéro
 du tarif
 
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+1501.0023
 1503.0010
 1505.0011
 1506.0019
@@ -3385,6 +3397,7 @@ du tarif
 3505.1010
 3823.1210
 
+12.00
 7.00
 0.00
 12.00
@@ -3400,19 +3413,20 @@ du tarif
 0.00
 0.00
 0.00
-0.00
+3.00
 0.00
 0.00
 4.00
 0.00
 2.00
-0.00
+1.00
 13.00
 10.00
 0.00
 0.00
 5.00
 
+1502.0011
 1504.1091
 1505.0091
 1507.1010
@@ -3441,10 +3455,7 @@ du tarif
 3505.2010
 3823.1910
 
-Droit de
-douane
-[1]
-
+2.00
 0.00
 12.00
 0.00
@@ -3462,24 +3473,18 @@ douane
 0.00
 0.00
 10.00
-0.00 *
+0.00
 0.00
 0.00
 1.00
+1.00
+2.00
 0.00
-2.00
-2.00
-162.05 *
+162.45
 13.00
 0.00
 
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
-
+1502.0012
 1504.2010
 1506.0011
 1507.9011
@@ -3509,6 +3514,7 @@ douane
 
 0.00
 0.00
+0.00
 35.00
 16.00
 0.00
@@ -3531,12 +3537,10 @@ douane
 0.00
 4.00
 0.00
-3.10 *
+7.25
 19.00
 
-Numéro
-du tarif
-
+1502.0019
 1504.3010
 1506.0012
 1507.9091
@@ -3564,10 +3568,7 @@ du tarif
 2309.9089
 3823.1110
 
-Droit de
-douane
-[1]
-
+0.00
 0.00
 0.00
 9.00
@@ -3586,16 +3587,14 @@ douane
 0.00
 19.00
 8.00
-9.00 *
+9.00
 0.00
 0.00
-2.00
+6.00
 0.00
-3.10 *
-3.10 *
+7.25
+7.25
 0.00
-
-[1] Les droits de douane modifiés sont signalés par un «*»
 
 13.2 Numéros du tarif douanier non soumis au régime du PGI
 0713.1012
@@ -3619,6 +3618,7 @@ douane
 1104.1991
 1104.2921
 1107.1011
+1108.1110
 
 32
 
@@ -3643,6 +3643,7 @@ douane
 1104.2210
 1104.2931
 1107.1091
+1108.1210
 
 0713.1092
 0713.3112
@@ -3665,6 +3666,7 @@ douane
 1104.2310
 1104.2991
 1107.2011
+1108.1310
 
 0713.2012
 0713.3113
@@ -3687,24 +3689,21 @@ douane
 1104.2911
 1104.3091
 1107.2091
+1108.1410
 
 916.01
 
 Importations agricoles
 
-1108.1110
 1108.1911
 1209.2912
 
-1108.1210
 1108.1991
 1209.9912
 
-1108.1310
 1108.2010
 1213.0091
 
-1108.1410
 1201.0091
 1214.9011
 
@@ -3766,6 +3765,7 @@ Texte complémentaire
 1093
 2012
 1107 2092
+2093
 
 1.00
 14.10
@@ -3812,6 +3812,7 @@ Texte complémentaire
 43.70
 43.70
 43.70
+43.70
 
 Pas de PGI exigé
 Pas de PGI exigé
@@ -3848,6 +3849,7 @@ Pas de PGI exigé
 Pas de PGI exigé
 Pas de PGI exigé
 Pas de PGI exigé
+Pas de PGI exigé
 
 33
 
@@ -3867,7 +3869,6 @@ Texte complémentaire
 
 (Fr.)
 
-2093
 2099
 1201. 0099
 1202. 1099
@@ -3908,7 +3909,6 @@ Texte complémentaire
 9919
 
 43.70
-43.70
 –.10
 –.10
 –.10
@@ -3916,7 +3916,6 @@ Texte complémentaire
 –.10
 –.10
 
-Pas de PGI exigé
 Pas de PGI exigé
 PGI exigé pour les semences
 pas de PGI exigé
@@ -6078,7 +6077,7 @@ le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. I de l’O du DFE
 du 17 oct. 2007 (RO 2007 4971), le ch. III 2 de l’O du 27 juin 2007 (RO 2007 3417),
 le ch. III al. 1 de l’O du 14 nov. 2007 (RO 2007 6225), le ch. IV al. 1 de l’O du
 25 juin 2008 (RO 2008 3559), le ch. II al. 1 de l’O du 18 nov. 2009 (RO 2009 5871),
-le ch. I de l'O du 18 août 2010 (RO 2010 3565) et le ch. I de l'O de l'OFAG du
+le ch. I de l’O du 18 août 2010 (RO 2010 3565) et le ch. I de l’O de l'OFAG du
 26 avril 2011, en vigueur depuis le 9 mai 2011 (RO 2011 1671).
 
 916.01
@@ -7015,8 +7014,8 @@ gras
 80
 81
 
-valable du 7 février 2011
-valable du 9 mai 2011
+Valable à partir du 7 février 2011
+Valable à partir du 9 mai 2011
 
 59
 
