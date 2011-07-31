@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "312.11"
 title: "Vollzugsverordnung zum Gesetz über die Volksschule"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/181181/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/181183/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32129"
 format: "pdf"
 ---
@@ -418,33 +418,41 @@ Sprachen:
 
 2
 
-– Deutsch
-– Englisch
-– Französisch
+–
+
+Deutsch
+
+–
+
+Englisch
+
+–
+
+Französisch
+
 4.
 
 Mathematik
 
-5
-
-5
-
-5
-
-5
-
-5
-
-5
-
 5.
 
 Gestalten / Musik / Bewegung
-}6
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
 
 }6
 
-2
+}6
 
 2
 
@@ -452,7 +460,15 @@ Gestalten / Musik / Bewegung
 
 2
 
-– Musik
+2
+
+–
+
+Bildnerisches Gestalten
+
+–
+
+Musik
 
 2
 
@@ -462,7 +478,9 @@ Gestalten / Musik / Bewegung
 
 1
 
-– Technisches Gestalten
+–
+
+Technisches Gestalten
 
 2
 
@@ -472,9 +490,9 @@ Gestalten / Musik / Bewegung
 
 3
 
-– Bildnerisches Gestalten
+–
 
-– Sport
+Sport
 
 3
 
@@ -620,7 +638,7 @@ Wahlfach
 Mensch und Umwelt
 –
 
-Lebenskunde, Beruf und 2
+Lebenskunde, Beruf und
 Wirtschaft,
 Klassenstunde
 
@@ -628,10 +646,14 @@ Klassenstunde
 
 2
 
+2
+
 –
 
-Geographie, Geschichte 6
+Geographie, Geschichte
 und Naturlehre
+
+6
 
 5
 
@@ -641,8 +663,6 @@ und Naturlehre
 
 Hauswirtschaft
 
-4
-
 –
 
 Tastaturschreiben
@@ -650,6 +670,8 @@ Tastaturschreiben
 –
 
 Informatik
+
+4
 
 2
 4
@@ -796,18 +818,19 @@ B: 9
 
 Wahlpflicht gemäss § 34 Abs. 1
 
-***
-
 **
 
 Wahlpflicht gemäss § 34 Abs. 2
 
-A / B:
-
-§ 33
+***
 
 Anrechnung zusätzlicher Sportangebote gemäss § 35a
+
+A / B:
+
 Unterricht in Stammklasse oder Niveaugruppe A beziehungsweise B
+
+§ 33
 
 Förder- und Stützangebote
 
@@ -874,7 +897,6 @@ Unterrichts an den Lehrplänen der Orientierungsschule (Niveau B).
 3. Dauer 24
 
 1 Die Werkschule dauert in der Regel drei Jahre.
-
 2 Wenn es die berufliche Eingliederung erfordert, kann der Schulrat des Schulortes nach Rücksprache mit dem
 Schulrat der Wohngemeinde ein viertes Werkschuljahr genehmigen.
 
@@ -1018,8 +1040,8 @@ Schulweg
 
 1 Die Schülerinnen und Schüler benutzen nach Möglichkeit öffentliche Verkehrsmittel.
 2 Die Schulleitung organisiert nach erfolgter Kostengutsprache aufgrund einer Einigung oder eines Entscheides
-gemäss Art. 68 Abs. 2 des Volksschulgesetzes 2 den Transport.
 
+gemäss Art. 68 Abs. 2 des Volksschulgesetzes 2 den Transport.
 III. 24
 A.
 
@@ -1084,9 +1106,10 @@ Erlernen von Deutsch als Zweitsprache;
 5.
 
 ausgeprägter Begabung.
-2 Inwieweit eine Schülerin oder ein Schüler mit einem besonderen pädagogischen Bedürfnis in der Regelklasse
 
+2 Inwieweit eine Schülerin oder ein Schüler mit einem besonderen pädagogischen Bedürfnis in der Regelklasse
 unterrichtet werden kann, ist nach den konkreten Umständen zu beurteilen.
+
 § 36c
 
 Verstärkte sonderpädagogische Massnahmen
@@ -1131,7 +1154,7 @@ höchst mögliche Angebot von Förderlektionen der integrativen Förderung um pa
 Lehrpensums.
 4 Für die Logopädie setzen die Gemeinden in der Kindergarten- und Primarstufe je 600–700 Schülerinnen oder
 Schüler eine Vollzeitstelle ein.
-5 Für die Psychomotorik setzen die Gemeinden in der Kindergarten- und Primarstufe je 1‘300–1‘500 Schülerinnen oder
+5 Für die Psychomotorik setzen die Gemeinden in der Kindergarten- und Primarstufe je 1'300–1'500 Schülerinnen oder
 Schüler eine Vollzeitstelle ein.
 6 Für die Heilpädagogische Früherziehung setzt der Kanton je 750–800 Kinder im Vorschulalter eine Vollzeitstelle ein.
 Als Berechnungsgrundlage gelten die kantonalen Geburtenzahlen der vier jüngsten vollständigen Kalenderjahre.
@@ -1449,8 +1472,8 @@ angewendet werden.
 3.
 
 Grundanforderungen: Die Lehrplanziele wurden knapp erreicht. Die Anforderungen des Lehrplans sind in weiten
-Teilen erfüllt. In der Anwendung bestehen noch Unsicherheiten, und häufig sind Hilfestellungen nötig.
 
+Teilen erfüllt. In der Anwendung bestehen noch Unsicherheiten, und häufig sind Hilfestellungen nötig.
 4.
 
 Grundanforderungen noch nicht erreicht: Die Lehrplanziele sind noch nicht erreicht; die Anforderungen des
@@ -1514,9 +1537,9 @@ jenen Fächern nach individuellen Massstäben beurteilt werden, in denen sie dem
 vermögen. Im Zeugnis werden diese Fächer mit folgendem Vermerk gekennzeichnet: "Die Beurteilung beruht auf
 persönlichen Lernzielen".
 3 Fremdsprachige Kinder können während der ersten zwei Jahre nach ihrem Zuzug in einzelnen Fächern aufgrund
-individueller Massstäbe beurteilt werden. Im Zeugnis diese Fächer mit folgendem Vermerk gekennzeichnet
+individueller Massstäbe beurteilt werden. Im Zeugnis werden diese Fächer mit folgendem Vermerk gekennzeichnet
 "Fremdsprachigkeit. Die Beurteilung beruht auf persönlichen Lernzielen".
-4 Schülerinnen und Schülern der Kleinklassen erhalten das Zeugnis der Primarschule mit dem Vermerk: "Kleinklasse".
+4 Schülerinnen und Schüler der Kleinklassen erhalten das Zeugnis der Primarschule mit dem Vermerk: "Kleinklasse".
 5 Schülerinnen und Schüler der Werkschule erhalten das Zeugnis der Orientierungsschule mit dem Vermerk:
 "Werkschule".
 6 Das Werkschulzeugnis wird einmal jährlich durch ein Beurteilungsgespräch mit den Eltern ergänzt.
@@ -1547,8 +1570,8 @@ Wille zur Verbesserung.
 
 befriedigend: Es müssen ab und zu Korrekturen vorgenommen werden, da sich das Verhalten hie und da
 ausserhalb der Norm bewegt; es müssen klare Leitplanken gesetzt werden; der Wille zur Verbesserung ist
-
 vorhanden, die Umsetzung bereitet aber Schwierigkeiten.
+
 4.
 
 unbefriedigend: Aufgrund des Verhaltens sind massive Interventionen nötig; die Schülerin oder der Schüler ist
@@ -1628,6 +1651,7 @@ Orientierungsschule
 
 In der Orientierungsschule gibt es die Promotionsbereiche Deutsch, Fremdsprachen, Mathematik sowie Mensch und
 Umwelt. Dabei umfasst:
+
 1.
 
 der Promotionsbereich Deutsch die mündlichen und schriftlichen Sprachkompetenzen;
@@ -1726,6 +1750,7 @@ Grundsatz
 
 1 Das Übertrittsverfahren soll eine möglichst eignungsgerechte Zuweisung der Schülerinnen und Schüler zu den
 Schultypen der Orientierungsschule gewährleisten.
+
 2 Der Zuweisungsentscheid ist in enger Zusammenarbeit zwischen den Eltern, den Lehrpersonen sowie den
 Schülerinnen und Schülern zu treffen.
 
@@ -1818,10 +1843,11 @@ Objektivierung der Leistungsbeurteilung
 Übertrittsgespräche
 
 1 In der 6. Klasse bespricht die Lehrperson mit den Eltern und der Schülerin oder dem Schüler, welcher Schultyp der
+
 Orientierungsschule den Fähigkeiten der Schülerin oder des Schülers entspricht.
 2 Die Eltern können zu diesen Gesprächen eine Person ihres Vertrauens beiziehen, wenn sie die Interessen des
-
 Kindes nur ungenügend vertreten können.
+
 § 74
 
 Übertritt in die Kooperative und die Integrierte Orientierungsschule 27
@@ -1990,6 +2016,7 @@ Schüler und Lehrperson ein Wechsel ins Niveau B erfolgen. Das Einverständnis d
 2 Nach einer nicht genügenden Note in einem Semesterzeugnis, folgt eine Bewährungsphase von zehn Schulwochen.
 Werden in dieser Zeit mindestens genügende Leistungen erbracht, verbleibt die Schülerin oder der Schüler im Niveau A.
 3 Ein Wechsel vom Niveau A ins Niveau B findet statt, wenn in der Bewährungsphase keine genügenden Leistungen
+
 erzielt wurden oder im nächsten Semesterzeugnis erneut keine genügende Note erreicht wurde.
 4 Der Wechsel von Niveau A ins Niveau B wird von der Schulleitung verfügt und den Eltern schriftlich mitgeteilt.
 
@@ -2204,7 +2231,6 @@ am Ende der Schulpflicht den austretenden Schülerinnen und Schülern das Schulz
 
 1 Die Eltern sind verantwortlich für die ärztliche Untersuchung ihres Kindes im Verlauf des ersten Schuljahres.
 2 Sie bestimmen die Ärztin oder den Arzt.
-
 3 Die Untersuchung hat bis zum 30. April des ersten Schuljahres zu erfolgen.
 
 § 122a
@@ -2283,7 +2309,6 @@ Lehrerinnen- und Lehrerweiterbildung
 Die Lehrerinnen und Lehrer werden im Rahmen der Weiterbildung über die wichtigsten Grundsätze sowie aktuelle
 Themen der Gesundheitsförderung und Prävention orientiert; dabei werden insbesondere die folgenden Themen
 behandelt:
-
 1.
 
 Missbrauch von Sucht- und Betäubungsmitteln sowie von Medikamenten;
@@ -2380,13 +2405,12 @@ D.
 
 Finanzielle Bestimmungen
 
-§ 136
-
 Untersuchungen und Impfungen 18
+
+§ 136
 
 1 Die durch den schulärztlichen und schulzahnärztlichen Dienst durchgeführten Untersuchungen sowie die
 schulärztlichen Impfungen sind für die Schülerinnen und Schüler unentgeltlich.
-
 2 Die Kosten für die Untersuchungen tragen die Schulgemeinden.
 3 Die Gesundheits- und Sozialdirektion vereinbart mit den Krankenkassen die Entschädigung für die Reihenimpfungen
 gemäss § 125.
@@ -2399,10 +2423,10 @@ Zahnbehandlung
 2 … 18
 3 … 18
 
+§ 138
+
 Tarife 18
 1. ärztliche und schulärztliche Aufgaben
-
-§ 138
 
 1 Die Vergütung einer halbstündigen ärztlichen Untersuchung im 1. Schuljahr über das Gutschein-System beträgt je
 Schülerin oder Schüler 89 Franken.
@@ -2420,40 +2444,37 @@ Doppellektion inklusive Vorbereitung und Absprache mit der zuständigen Lehrpers
 
 1.
 
-Reihenuntersuchung in der Schule
+Reihenuntersuchung in der Schule, je ¼ Std.:
 
-je ¼ Std.: 20 TP;
+20 TP;
 
 2.
 
-Reihenuntersuchung in der Praxis
+Reihenuntersuchung in der Praxis, je ¼ Std.:
 
-je ¼ Std.: 23 TP;
+23 TP;
 
 3.
 
-Reihenuntersuchung in der Praxis
+Reihenuntersuchung in der Praxis, je Schülerin bzw. Schüler:
 
-je Schülerin bzw. Schüler: 6 TP.
+6 TP.
 
 2 Bei mehr als 15 Schülerinnen oder Schülern je Stunde wird der Tarif nach Zeitaufwand verrechnet. 18
 3 Der Wert eines Taxpunktes beträgt Fr. 3.10. 18
 
 VII.
+§ 140
 
 STRAFBESTIMMUNG
 Anzeige 18
 
-§ 140
-
 Widerhandlungen gegen die Bestimmungen des Absenzenwesens, die Dispensation sowie die schulärztliche und die
 schulzahnärztliche Untersuchungspflicht zeigt die Schulbehörde beim Verhöramt an.
 VIII.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
 § 141
 
+ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
 Einführung der Blockzeit
 
 Die Gemeinden führen die Blockzeit gemäss § 163 bis spätestens auf den Beginn des Schuljahres 2005 / 2006 ein.
@@ -2469,15 +2490,16 @@ Paragraphen 53–62.
 
 Entscheide zum Übertritt in die Orientierungsschule mit Wirkung für das Schuljahr 2011/2012 richten sich nach den
 Bestimmungen der bisherigen Paragraphen 66, 76 und 83 1 .
+
 § 144
 
 Wechsel der Stammklasse und des Niveaus in der Orientierungsschule
 
 Entscheide über den Wechsel der Stammklasse und des Niveaus in der Orientierungsschule mit Wirkung für das
 Schuljahr 2004 / 2005 richten sich nach den Bestimmungen gemäss den Paragraphen 85–92.
-§ 144a
-
 Stundentafel 20
+
+§ 144a
 
 § 27 und § 83 in der Fassung vom 1. Juli 2003 gelten im Schuljahr 2007/08 für die 6. Klasse.
 Ärztliche Untersuchung im 1. Schuljahr 18
