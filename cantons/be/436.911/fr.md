@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/113474/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/113478/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -35,15 +35,15 @@ le statut des collaborateurs et des collaboratrices,
 
 c
 
-l’admission aux formations de base,
+l'admission aux formations de base,
 
 d
 
-l’indemnisation des membres du conseil de l’école,
+l'indemnisation des membres du conseil de l'école,
 
 e
 
-l’administration de la Haute école pédagogique,
+l'administration de la Haute école pédagogique,
 
 f
 
@@ -51,7 +51,11 @@ la commission de recours,
 
 g
 
-le plan de développement et le financement.
+le plan de développement et le financement,
+
+h
+
+le droit disciplinaire. [Introduite le 25. 5. 2011]
 
 Art. 2
 Institutions de formation du corps enseignant sous la responsabilité d’organismes privés
@@ -85,8 +89,8 @@ Art. 4
 Cours préparatoire aux formations de base
 La Haute école pédagogique propose un cours préparant à l’examen d’admission visé à l’article 38.
 3. Statut des collaborateurs et des collaboratrices
-3.1 Dispositions communes
 
+3.1 Dispositions communes
 Art. 4a [Introduit le 12. 3. 2008]
 Gestion des postes
 1 Le recteur ou la rectrice est responsable de la gestion des postes et du controlling du personnel.
@@ -165,7 +169,6 @@ des locaux sont occupés.
 
 longue durée, l’indemnité doit être fixée par contrat entre le recteur ou la rectrice et le collaborateur ou la
 collaboratrice.
-
 4 L’indemnité peut être calculée sur une base forfaitaire en fonction de valeurs de référence. Le recteur ou
 
 la rectrice fixe les valeurs de référence.
@@ -195,41 +198,44 @@ est financé par des fonds publics.
 3.2 Enseignants et enseignantes
 Art. 11
 Mandat
-1 Les enseignants et les enseignantes exercent une activité dans l’enseignement et en règle générale
+1 Les enseignants et les enseignantes exercent une activité dans l'enseignement et en règle générale
 
-dans des projets de recherche appliquée et de développement. Ils peuvent fournir des prestations de
-service.
-2 Ils sont tenus de collaborer et de participer à l’organisation et au fonctionnement de la Haute école
+dans des projets de recherche appliquée et de développement ou dans le domaine des prestations de
+service. [Teneur du 25. 5. 2011]
+2 Ils sont tenus de collaborer et de participer à l'organisation et au fonctionnement de la Haute école
 
 pédagogique.
-3 Ils sont tenus de se perfectionner en permanence dans leur domaine d’activité.
-4 Le volume de chaque domaine d’activité est fixé dans chaque description de poste. Celle-ci est revue
+3 Ils sont tenus de se perfectionner en permanence dans leur domaine d'activité.
+4 Le volume de chaque domaine d'activité est fixé dans chaque description de poste. Celle-ci est revue
 
 chaque année et adaptée selon les besoins.
 Art. 12
 Temps de travail
 1 Le temps de travail annuel des enseignants et des enseignantes correspond en principe à celui du
 
-personnel de l’administration cantonale bernoise.
-2 Un mandat d’enseignant ou d’enseignante de 16 heures hebdomadaires correspond en principe à un
+personnel de l'administration cantonale bernoise.
+2 Un mandat d'enseignant ou d'enseignante de 16 heures hebdomadaires correspond en principe à un
 
-degré d’occupation de 100 pour cent.
-3 Le conseil de l’école fixe les prestations contenues dans le mandat d’enseignant ou d’enseignante ainsi
+degré d'occupation de 100 pour cent.
+3 Le conseil de l'école fixe les prestations contenues dans le mandat d'enseignant ou d'enseignante ainsi
 
-que le nombre d’heures hebdomadaires dérogeant au principe énoncé à l’alinéa 2 et consacré à des
-formes d’enseignement particulières. Le règlement requiert l’approbation de la Direction de l’instruction
+que le nombre d'heures hebdomadaires dérogeant au principe énoncé à l'alinéa 2 et consacré à des
+formes d'enseignement particulières. Le règlement requiert l'approbation de la Direction de l'instruction
 publique.
-4 Les enseignants et les enseignantes ayant un degré d’occupation de 100 pour cent sont déchargés de
+4 Les enseignants et les enseignantes ayant un degré d'occupation de 100 pour cent sont déchargés de
 
-certaines parties de leur mandat d’enseignement s’ils travaillent à des projets de recherche et de
-développement. La décharge est proportionnelle au volume de leur activité dans ces projets.
-5 Les enseignants et les enseignantes dont le degré d’occupation est inférieur à 100 pour cent peuvent
+certaines parties de leur mandat d'enseignement s'ils travaillent à des projets de recherche et de
+développement ou dans le domaine des prestations de service. La décharge est proportionnelle au volume
+de leur activité dans ces projets ou au degré d'occupation dans le domaine des prestations de service.
+[Teneur du 25. 5. 2011]
+5 Les enseignants et les enseignantes dont le degré d'occupation est inférieur à 100 pour cent peuvent
 
-être déchargés de certaines parties de leur mandat d’enseignement ou être engagés en plus de leur
-mandat, s’ils travaillent à des projets de recherche ou de développement.
+être déchargés de certaines parties de leur mandat d'enseignement ou être engagés en plus de leur
+mandat, s'ils travaillent à des projets de recherche et de développement ou dans le domaine des
+
+prestations de service [Teneur du 25. 5. 2011] .
 Art. 12a [Introduit le 28. 6. 2006]
 Taux d’occupation des enseignants et des enseignantes pratiquant une forme d’enseignement particulière
-
 1 Les enseignants et les enseignantes pratiquant une forme d’enseignement particulière peuvent être
 
 engagés à un taux d’occupation fluctuant dans une fourchette de 20 pour cent.
@@ -264,13 +270,14 @@ Classement
 1 Le classement des enseignants et des enseignantes est fixé conformément aux dispositions de la
 
 législation sur le personnel.
-2 Les enseignants et les enseignantes auxquels un mandat d’enseignement à durée déterminée a été
+2 Les enseignants et les enseignantes auxquels un mandat d'enseignement à durée déterminée a été
 
 confié pour un semestre ou une année académique peuvent percevoir une rémunération forfaitaire ou être
 rétribués à la leçon.
-3 Le tarif par leçon visé à l’alinéa 2 est de 85 à 260 francs selon la satisfaction des exigences techniques,
+3 Le tarif par leçon visé à l'alinéa 2 est de 85 à 260 francs selon la satisfaction des exigences techniques,
 
-méthodologiques et didactiques. Ni allocation sociale ni 13e mois ne sont versés.
+méthodologiques et didactiques. Ni allocation familiale, ni allocation d'entretien [Teneur du 25. 5. 2011] ni
+13e mois ne sont versés.
 Art. 15 [Teneur du 12. 3. 2008]
 Octroi d’indemnités de fonction
 1 Les enseignants et les enseignantes qui assument une fonction de direction dans l’enseignement, la
@@ -301,6 +308,11 @@ d
 
 l’indemnisation peut être financée par des fonds de tiers.
 
+Art. 15b [Introduit le 25. 5. 2011]
+Engagement à durée déterminée
+L'article 16a, alinéa 2 de la loi du 16 septembre 2004 sur le personnel (LPers) [RSB 153.01] ne s'applique
+pas aux enseignants et aux enseignantes dont l'engagement est rétribué par des contributions de tiers ou
+des moyens octroyés pour une durée déterminée.
 Art. 16
 Fin de l’engagement
 1 Les enseignants et les enseignantes ainsi que l’autorité d'engagement [Teneur du 15. 10. 2008] peuvent
@@ -398,29 +410,29 @@ le prochain congé peut être réduite en conséquence.
 le prochain congé peut être prolongée en conséquence.
 Art. 24
 7. Obligation de rembourser
-1 Si l’enseignant ou l’enseignante quitte le service du canton pendant le congé ou dans les deux ans
+1 Si l'enseignant ou l'enseignante quitte le service du canton pendant le congé ou dans les deux ans
 
-suivant le congé, le traitement perçu pendant le congé (allocations sociales exclues) doit être remboursé
-dans les proportions suivantes:
+suivant le congé, le traitement perçu pendant le congé (allocations familiales et allocations d'entretien
+exclues) [Teneur du 25. 5. 2011] doit être remboursé dans les proportions suivantes:
 a
 
-100 pour cent s’il ou si elle quitte le service du canton pendant le congé;
+100 pour cent s'il ou si elle quitte le service du canton pendant le congé;
 
 b
 
-50 pour cent s’il ou si elle quitte le service du canton dans l’année qui suit le congé;
+50 pour cent s'il ou si elle quitte le service du canton dans l'année qui suit le congé;
 
 c
 
-25 pour cent s’il ou si elle quitte le service du canton au cours de la deuxième année qui suit le
+25 pour cent s'il ou si elle quitte le service du canton au cours de la deuxième année qui suit le
 congé.
 
-2 L’obligation de rembourser ne s’applique pas en cas de décès ou d’invalidité de l’enseignant ou de
+2 L'obligation de rembourser ne s'applique pas en cas de décès ou d'invalidité de l'enseignant ou de
 
-l’enseignante.
-3 Si l’obligation de rembourser constitue une situation de rigueur particulière pour l’enseignant ou
+l'enseignante.
+3 Si l'obligation de rembourser constitue une situation de rigueur particulière pour l'enseignant ou
 
-l’enseignante, le recteur ou la rectrice peut renoncer totalement ou partiellement au remboursement.
+l'enseignante, le recteur ou la rectrice peut renoncer totalement ou partiellement au remboursement.
 Art. 25
 Activités annexes
 1 Les activités annexes suivantes, exercées dans le domaine de spécialité d’un enseignant ou d’une
@@ -469,11 +481,12 @@ assistants et assistantes auxiliaires.
 
 Art. 27
 Exigences
-1 L’engagement comme maître assistant ou maître assistante requiert un doctorat.
-2 L’engagement comme assistant ou assistante scientifique requiert une licence, un diplôme universitaire
+1 L'engagement comme maître assistant ou maître assistante requiert un doctorat.
+2 L'engagement comme assistant ou assistante scientifique requiert un master [Teneur du 25. 5. 2011] , un
 
-équivalent, un examen d’Etat équivalent ou un autre titre de fin d’études au degré tertiaire.
-3 L’engagement comme assistant ou assistante auxiliaire requiert l’immatriculation en tant qu’étudiant ou
+diplôme universitaire équivalent, un examen d'Etat équivalent ou un autre titre de fin d'études au degré
+tertiaire.
+3 L'engagement comme assistant ou assistante auxiliaire requiert l'immatriculation en tant qu'étudiant ou
 
 étudiante dans une haute école.
 Art. 28
@@ -503,21 +516,40 @@ accomplir des mandats dans le domaine des prestations de service.
 thèse ou l’habilitation.
 3 Ils ont le droit de consacrer un tiers de leur temps de travail à leurs propres travaux scientifiques.
 
-Art. 29
+Art. 29 [Teneur du 25. 5. 2011]
 2. Assistants et assistantes auxiliaires
-Les assistants et les assistantes auxiliaires sont employés en fonction de leurs capacités et de leur niveau
-de formation. Leurs responsables hiérarchiques respectifs définissent leurs tâches.
+Les assistants et les assistantes auxiliaires sont employés en fonction de leurs compétences et de leur
+niveau de formation, en particulier pour
+a
+
+participer à la préparation, à la conduite et à l'évaluation de cours;
+
+b
+
+collaborer à des projets de recherche et de développement;
+
+c
+
+accomplir des mandats dans le domaine des prestations de service.
+
 Art. 30
-Durée de l’engagement
-1 La durée d’engagement des maîtres assistants et des maîtres assistantes ainsi que des assistants et
+Durée de l'engagement
+1 La durée d'engagement des maîtres assistants et des maîtres assistantes ainsi que des assistants et
 
 des assistantes scientifiques est limitée à six ans.
+
 2 La durée totale des engagements en tant que maître assistant ou maître assistante et assistant ou
 
-assistante scientifique est de dix ans au plus. L’autorité d'engagement [Teneur du 15. 10. 2008] peut, pour
-de justes motifs, prolonger la durée de l’engagement de deux ans au plus.
-3 La durée de l’engagement en tant qu’assistant ou assistante auxiliaire est de trois ans au plus.
+assistante scientifique est de dix ans au plus. L'autorité d'engagement [Teneur du 15. 10. 2008] peut, pour
+de justes motifs, prolonger la durée de l'engagement de deux ans au plus.
+3 La durée de l'engagement en tant qu'assistant ou assistante auxiliaire est de cinq ans au plus. [Teneur
 
+du 25. 5. 2011]
+
+Art. 30a [Introduit le 25. 5. 2011]
+Engagement à durée déterminée
+L'article 16a, alinéa 2 LPers ne s'applique pas aux assistants et aux assistantes dont l'engagement est
+rétribué par des contributions de tiers ou des moyens octroyés pour une durée déterminée.
 Art. 31
 Fin de l’engagement
 Chacune des parties peut, avant l’échéance de l’engagement à durée déterminée, résilier celui-ci pour la
@@ -567,50 +599,51 @@ francs par étudiant ou étudiante et par semaine de stage est versée.
 ainsi que les indemnités versées en cas d’encadrement à temps partiel. Le règlement édicté est porté à la
 connaissance de la Direction de l’instruction publique [Teneur du 12. 3. 2008] .
 4. Admission aux formations de base
-4.1 Conditions d’admission
+4.1 Conditions d'admission
 Art. 34
 Principe
 Quiconque désire étudier et passer des examens à la Haute école pédagogique doit satisfaire aux
 conditions d’admission et être immatriculé.
 Art. 35 [Teneur du 12. 3. 2008]
+
 Admission sans examen
 1. Cycle préscolaire, cycle primaire et cycle secondaire I
-1 Est admis aux études quiconque possède l’une des formations préalables suivantes:
+1 Est admis aux études quiconque possède l'une des formations préalables suivantes:
 
 a
 
-maturité fédérale ou maturité gymnasiale reconnue à l’échelon national,
+maturité fédérale ou maturité gymnasiale reconnue à l'échelon national,
 
 b
 
 maturité professionnelle avec certificat complémentaire selon le règlement de la Conférence
-suisse des directeurs cantonaux de l’instruction publique du 4 mars 2004 concernant la
-reconnaissance des certificats de maturité professionnelle pour l’admission dans les hautes
+suisse des directeurs cantonaux de l'instruction publique du 4 mars 2004 concernant la
+reconnaissance des certificats de maturité professionnelle pour l'admission dans les hautes
 écoles universitaires (règlement Passerelle) [CDIP, Recueil des bases légales 4.3.1.3] ,
 
 c
 
-diplôme d’enseignement reconnu en Suisse, obtenu dans une haute école ou
+diplôme d'enseignement reconnu en Suisse, ou [Teneur du 25. 5. 2011]
 
 d
 
-diplôme d’une haute école spécialisée reconnu en Suisse.
+diplôme d'une haute école spécialisée reconnu en Suisse (bachelor ou diplôme). [Teneur du 25.
+5. 2011]
 
 2 Le recteur ou la rectrice statue sur la reconnaissance intégrale ou partielle des formations préalables
 
-visées à l’alinéa 1, sanctionnées par un diplôme étranger, en tenant compte de leur équivalence avec les
-diplômes suisses indiqués à l’alinéa 1. Les accords internationaux directement applicables sont réservés.
-3 Si une formation préalable sanctionnée par un diplôme étranger n’est reconnue que partiellement, il
+visées à l'alinéa 1, sanctionnées par un diplôme étranger, en tenant compte de leur équivalence avec les
+diplômes suisses indiqués à l'alinéa 1. Les accords internationaux directement applicables sont réservés.
+3 Si une formation préalable sanctionnée par un diplôme étranger n'est reconnue que partiellement, il
 
-convient de passer un examen d’admission conformément à l’article 38, alinéa 3. Le recteur ou la rectrice
-détermine l’étendue de cet examen.
+convient de passer un examen d'admission conformément à l'article 38, alinéa 3. Le recteur ou la rectrice
+détermine l'étendue de cet examen.
 Art. 36
 2. Cycle secondaire II
 1 Est admis aux études quiconque a au moins obtenu un diplôme universitaire intermédiaire dans les
 
 disciplines ayant trait à la formation ou un diplôme intermédiaire d’une haute école spécialisée dans des
 domaines dans lesquels aucune formation universitaire n’est proposée.
-
 2 Avant l’obtention du diplôme de la Haute école pédagogique germanophone, il faut avoir achevé ses
 
 études dans les disciplines spécialisées au sens de l’alinéa 1 en ayant obtenu un master ou un diplôme
@@ -645,13 +678,13 @@ d’occupation annuel d’au moins 50% après avoir obtenu l’un des diplômes 
 
 à l’alinéa 1, lettre a, sanctionnées par un diplôme étranger.
 Art. 38
-Admission à l’examen d’admission
+Admission à l'examen d'admission
 1 Est admis aux formations de base pour le cycle préscolaire, le cycle primaire et le cycle secondaire I
 
-quiconque a réussi un examen d’admission et dispose de l’une des formations préalables suivantes:
+quiconque a réussi un examen d'admission et dispose de l'une des formations préalables suivantes:
 a
 
-un diplôme d’enseignement reconnu en Suisse, qui n’a pas été obtenu dans une haute école,
+... [Abrogée le 25. 5. 2011]
 
 b
 
@@ -660,34 +693,46 @@ une maturité professionnelle,
 c
 
 un diplôme ou une attestation délivrée par une école de maturité spécialisée, une école du degré
-diplôme ou une école supérieure de commerce reconnue, à l’issue d’une formation de trois ans,
+diplôme ou une école supérieure de commerce reconnue, à l'issue d'une formation de trois ans,
 [Teneur du 12. 3. 2008]
 
 d
 
-un diplôme sanctionnant une formation professionnelle reconnue d’au moins trois ans, assortie
-d’une expérience professionnelle d’au moins trois ans acquise à un degré d’occupation annuel
-d’au moins 50 pour cent.
+un diplôme sanctionnant une formation professionnelle reconnue d'au moins trois ans, assortie
+d'une expérience professionnelle d'au moins trois ans acquise à un degré d'occupation annuel
+d'au moins 50 pour cent.
 
 2 Le recteur ou la rectrice statue sur la reconnaissance intégrale ou partielle des formations préalables
 
-visées à l’alinéa 1, sanctionnées par un diplôme étranger, en tenant compte de leur équivalence avec les
-diplômes suisses indiqués à l’alinéa 1. Les accords internationaux directement applicables sont réservés.
+visées à l'alinéa 1, sanctionnées par un diplôme étranger, en tenant compte de leur équivalence avec les
+diplômes suisses indiqués à l'alinéa 1. Les accords internationaux directement applicables sont réservés.
 [Teneur du 12. 3. 2008]
 3 Est admis aux formations de base pour le cycle préscolaire, le cycle primaire et le cycle secondaire I
 
-quiconque dispose d’une formation préalable partiellement reconnue conformément à l’article 35 et a
-réussi un examen d’admission dans les domaines de la formation préalable qui n’ont pas été reconnus.
+quiconque dispose d'une formation préalable partiellement reconnue conformément à l'article 35 et a
+réussi un examen d'admission dans les domaines de la formation préalable qui n'ont pas été reconnus.
 [Anciens alinéas 2 à 4]
-4 L’examen d’admission sert à constater l’acquisition de la culture générale du niveau de la maturité
+4 L'examen d'admission sert à constater l'acquisition de la culture générale du niveau de la maturité
 
 gymnasiale. [Anciens alinéas 2 à 4]
-5 Le conseil de l’école fixe les modalités de détail de l’examen d’admission, en particulier des disciplines à
+5 Le conseil de l'école fixe les modalités de détail de l'examen d'admission, en particulier des disciplines à
 
-examiner. Le règlement requiert l’approbation de la Direction de l’instruction publique. [Anciens alinéas 2 à
+examiner. Le règlement requiert l'approbation de la Direction de l'instruction publique. [Anciens alinéas 2 à
 4]
 
-4.2 Restrictions d’admission
+Art. 38a [Introduit le 25. 5. 2011]
+Admission après exclusion définitive
+1 A l'expiration d'un délai de carence de deux ans après l'exclusion définitive d'une autre haute école, peut
+
+être admis à la même filière d'études quiconque peut prouver que les lacunes ayant conduit à l'exclusion
+ont été comblées depuis lors.
+2 Une admission immédiate est possible si l'exclusion a été prononcée par l'autre haute école en raison
+
+de l'échec à une discipline ou un module qui n'est pas proposé dans la filière correspondante de la Haute
+école pédagogique germanophone.
+3 Les autres conditions d'admission sont réservées.
+
+4.2 Restrictions d'admission
 Art. 39
 Principe
 1 Tous les moyens permettant aux candidats et aux candidates d’accéder à des filières d’études
@@ -704,7 +749,7 @@ Procédure permettant de déterminer les aptitudes
 Sur proposition de la Direction d’école, le conseil de l’école édicte un règlement qui fixe sur le plan du
 contenu et de l’organisation la procédure permettant de déterminer les aptitudes. Ce règlement requiert
 l’approbation de la Direction de l’instruction publique.
-5. Indemnisation des membres du conseil de l’école
+5. Indemnisation des membres du conseil de l'école
 Art. 41
 1 L’indemnité journalière des membres du conseil de l’école qui disposent du droit de vote et ne sont pas
 
@@ -761,7 +806,6 @@ Quorum et prise de décision
 Art. 45
 Règlement
 Le conseil de l’école édicte un règlement concernant la commission de recours, qui fixe en particulier son
-
 mode de travail et qui est approuvé par la Direction de l’instruction publique.
 8. Plan de développement, financement
 8.1 Plan de développement de la Haute école pédagogique
@@ -782,6 +826,7 @@ concrétise les objectifs et les directives du Conseil-exécutif.
 2 Elle contient en particulier les objectifs de prestations que la Haute école pédagogique doit atteindre
 
 dans les domaines des formations de base, de la formation continue, de la recherche et du
+
 développement, ainsi que des médias didactiques.
 3 Elle fixe par ailleurs les indicateurs et les valeurs cibles pour les objectifs de prestations visés à l’alinéa
 
@@ -811,15 +856,19 @@ Formations de base
 2 La taxe d’immatriculation s’élève à 100 francs.
 3 Si l’inscription aboutit à l’immatriculation, la taxe d’inscription tient lieu de taxe d’immatriculation.
 
-Art. 50
-2. Taxe d’études
-La taxe d’études s’élève à 600 francs par semestre.
+Art. 50 [Teneur du 25. 5. 2011]
+2. Taxe d'études
+1 La taxe d'études s'élève à 600 francs par semestre.
+2 Des taxes d'études supplémentaires s'élevant à 350 francs par point ECTS sont prélevées pour les
+
+étudiants et les étudiantes extracantonaux dont le canton de domicile ne prend pas en charge les taxes
+d'études conformément à l'accord intercantonal du 12 juin 2003 sur les hautes écoles spécialisées à partir
+de 2005 (AHES) [RSB 439.21].
 Art. 51
 3. Taxes d'examen
 1 Les taxes d’examen perçues pour une filière d’études achevée sans répétition d’examen ne doivent pas
 
 excéder un montant total de 500 francs.
-
 2 Les taxes perçues pour les différents examens sont fixées dans les règlements d’études.
 3 Si un candidat ou une candidate retire à temps son inscription à l’examen, la taxe d’examen lui est
 
@@ -828,10 +877,14 @@ remboursée. Le délai de retrait admis est fixé dans les règlements d’étud
 
 Art. 52 [Teneur du 12. 3. 2008]
 Cours préparatoire aux formations de base
-1 La taxe d’inscription au cours préparatoire s’élève à 100 francs.
-2 La taxe perçue pour le cours préparatoire aux formations de base s’élève à 600 francs par semestre.
+1 La taxe d'inscription au cours préparatoire s'élève à 100 francs.
+2 La taxe perçue pour le cours préparatoire aux formations de base s'élève à 600 francs par semestre.
+3 La taxe perçue pour le cours préparatoire aux formations de base s'élève à 3 500 francs par semestre
 
+pour les personnes dont le domicile légal en matière de subsides de formation se situe dans un autre
+canton ou un autre pays. [Introduit le 25. 5. 2011]
 Art. 53
+
 Examen d'admission
 La taxe perçue pour l’examen d’admission s’élève à 200 francs.
 Art. 54
@@ -840,27 +893,31 @@ La taxe perçue pour la procédure servant à déterminer les aptitudes s’él�
 Art. 55
 Auditeurs et auditrices
 Les auditeurs et les auditrices sont des personnes qui fréquentent certains cours des formations de base
-pour lesquels elles manifestent un intérêt. Ils s’acquittent de 50 francs par heure de cours hebdomadaire
+pour lesquels elles manifestent un intérêt. Ils s'acquittent de 50 francs par heure de cours hebdomadaire
 sur un semestre, mais de 600 francs par semestre au plus.
 Art. 56
 Formation continue du corps enseignant
 Le conseil de l’école fixe les taxes pour la formation continue du corps enseignant. Le règlement requiert
 l’approbation de la Direction de l’instruction publique.
+Art. 56a [Introduit le 25. 5. 2011]
+Prestations de service et cours de formation continue pour des tiers
+Le conseil de l'école fixe les taxes pour les prestations de service fournies à des tiers et les cours de
+formation continue dispensés à des tiers.
 Art. 57
 Prestations de services fournies dans le domaine des médias didactiques
 Le conseil de l’école fixe les taxes pour l’utilisation des prestations de services dans le domaine des
 médias didactiques. Le règlement requiert l’approbation de la Direction de l’instruction publique.
 Art. 58
 Redevance pour les institutions sociales et culturelles
-1 A l’exception des assistants et des assistantes auxiliaires immatriculés comme étudiants et étudiantes,
+1 A l'exception des assistants et des assistantes auxiliaires immatriculés comme étudiants et étudiantes,
 
 les collaborateurs et les collaboratrices de la Haute école pédagogique versent une redevance annuelle
-correspondant à un pour mille de leur traitement annuel (13e mois compris, mais allocation sociales
-exclue) pour contribuer au financement des institutions sociales, culturelles et sportives désignées dans
-les statuts de l’école.
+correspondant à un pour mille de leur traitement annuel (13e mois compris, mais allocations familiales et
+allocations d'entretien exclues) [Teneur du 25. 5. 2011] pour contribuer au financement des institutions
+sociales, culturelles et sportives désignées dans les statuts de l'école.
 2 Les étudiants et les étudiantes versent une redevance de 24 francs par semestre pour les institutions
 
-sociales, culturelles et sportives désignées dans les statuts de l’école.
+sociales, culturelles et sportives désignées dans les statuts de l'école.
 Art. 58a [Introduit le 12. 3. 2008]
 Taxe de mise en congé
 1 La taxe de mise en congé s’élève à 100 francs par semestre.
@@ -870,14 +927,49 @@ Taxe de mise en congé
 l’article 33, alinéa 3 LHEP [RSB 436.91].
 Art. 59
 Exemption de taxes
-
 Les étudiants et les étudiantes immatriculés dans une autre haute école et qui étudient en même temps à
 la Haute école pédagogique dans le cadre d’une convention sont exemptés des taxes d’inscription et
 d’immatriculation, de la taxe d’études et de la redevance pour les institutions sociales et culturelles.
 8.3 Legs et fondations non autonomes [Introduit le 12. 3. 2008]
 Art. 59a [Introduit le 12. 3. 2008]
 Le conseil de l’école édicte un règlement pour chaque legs et fondation non autonome au sens de l’article
+
 59 LHEP [RSB 436.91], en le portant à la connaissance de la Direction de l’instruction publique.
+8a. Droit disciplinaire [Introduit le 25. 5. 2011]
+Art. 59b [Introduit le 25. 5. 2011]
+1 Il y a infraction au règlement disciplinaire lorsque des étudiants ou des étudiantes contreviennent aux
+
+règlements internes ou aux règlements d'études ou enfreignent, pendant leurs études, les interdictions ou
+prescriptions légales ainsi que les consignes données par le recteur ou la rectrice, la direction de l'école,
+les responsables d'instituts ou les enseignants et les enseignantes.
+2 En cas d'infraction mineure au règlement disciplinaire ou au principe d'intégrité de la science, le ou la
+
+responsable d'institut compétents peut donner un avertissement à la personne fautive.
+3 En cas d'infractions graves ou répétées au règlement disciplinaire ou au principe d'intégrité de la
+
+science, le recteur ou la rectrice peut décider
+a
+
+de donner un avertissement à la personne fautive;
+
+b
+
+d'exclure de certains cours la personne fautive et lui interdire d'utiliser certaines installations de la
+Haute école pédagogique germanophone pour une durée d'un ou plusieurs semestres, ces deux
+sanctions pouvant être cumulées;
+
+c
+
+d'exclure temporairement ou définitivement la personne fautive de la Haute école pédagogique
+germanophone.
+
+4 Si les circonstances l'exigent, le recteur ou la rectrice peut décider, en complément ou en remplacement
+
+des sanctions prévues à l'alinéa 3, de prendre d'autres mesures propres à maintenir la bonne marche de
+la haute école.
+5 D'autres mesures juridiques comme l'engagement d'une poursuite pénale ou le retrait de titres sont
+
+réservées.
 9. Dispositions transitoires et dispositions finales
 Art. 60
 Profil requis des enseignants et des enseignantes
@@ -905,6 +997,7 @@ d’hiver 2005/2006.
 Art. 63
 Modification d’actes législatifs
 Les actes législatifs suivants sont modifiés:
+
 1. Ordonnance du 21 décembre 1994 sur le statut du personnel enseignant (OSE): [Abrogée par O
 du 28. 3. 2007 sur le statut du corps enseignant (OSE); RSB 430.251.0; ROB 07–57]
 
@@ -920,7 +1013,6 @@ corps enseignant et le Centre de formation continue du corps enseignant de langu
 (Zentralstelle für die Lehrerinnen- und Lehrfortbildung) (RSB 430.210.42),
 3. Ordonnance du 21 août 1985 concernant l’Ecole normale de pédagogie spécialisée pour la partie
 germanophone du canton de Berne (RSB 430.210.511),
-
 4. Verordnung vom 26. Juni 2002 über die Ausbildung der Lehrkräfte für Schulische Heilpädagogik
 (RSB 430.210.71, seulement en allemand),
 5. Ordonnance du 22 novembre 1977 sur la formation, les examens et le brevet de maître de
@@ -955,6 +1047,7 @@ Art. 66
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er septembre 2005.
 Berne, le 13 avril 2005
+
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Nuspliger
@@ -967,13 +1060,18 @@ ROB 06–77; en vigueur dès le 1. 9. 2006
 12.3.2008 O
 ROB 08–37; en vigueur dès le 1. 6. 2008
 Dispositions transitoires
-
-1. Les demandes d’exercer une activité annexe soumise à autorisation, déposées par des
-enseignants ou des enseignantes avant le 1er juin 2008, relèvent de la compétence de l’Office de
-l’enseignement supérieur.
-2. Les soldes horaires antérieurs au 1er juin 2008 peuvent faire l’objet d’une indemnisation
-financière selon l’article 15a.
+1. Les demandes d'exercer une activité annexe soumise à autorisation, déposées par des
+enseignants ou des enseignantes avant le 1er juin 2008, relèvent de la compétence de l'Office de
+l'enseignement supérieur.
+2. Les soldes horaires antérieurs au 1er juin 2008 peuvent faire l'objet d'une indemnisation
+financière selon l'article 15a.
 15.10.2008 O
 ROB 08–114 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2009
 17.12.2008 O
 ROB 09–12 (II.); O sur l'Université (OUni); en vigueur dès le 1. 1. 2009
+25.5.2011 O
+ROB 11–50; en vigueur dès le 1. 8. 2011
+Dispositions transitoires
+1. L'article 38a est applicable à partir de l'année d'études 2011/2012.
+2. Les taxes sont applicables à partir du semestre de printemps 2012 conformément aux
+dispositions de la présente modification.
