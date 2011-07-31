@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.105"
 title: "Finanzverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2008-08-16"
-source: "https://www.lexfind.ch/tolv/132046/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/132048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23511"
 format: "pdf"
 ---
@@ -20,27 +20,27 @@ Der Regierungsrat beschliesst:
 
 A. Allgemeine Bestimmungen
 § 1. Diese Verordnung regelt den Vollzug der Bestimmungen des Gegenstand und
-Volksschulgesetzes vom 7. Februar 2005 (VSG)2 über die Finanzen Geltungsbereich
-und von § 72 VSG2, mit Ausnahme der Bestimmungen über die Musikschulen und die Sonderschulung.
+Volksschulgesetzes vom 7. Februar 2005 (VSG)2 über die Finanzen und Geltungsbereich
+von § 72 VSG2, mit Ausnahme der Bestimmungen über die Musikschulen und die Sonderschulung.
 § 2. 1 Die gestützt auf das VSG2 ausgerichteten Leistungen des Leistungen an
 Kantons an die Gemeinden werden nach Beitragsklassen abgestuft. die Gemeinden
 Ausgenommen davon sind die Beiträge gemäss §§ 15 und 16.
-2 Die Einteilung der Schulgemeinden in Beitragsklassen richtet
-sich nach dem Finanzkraftindex der politischen Gemeinden, denen sie
-angehören. Gehört eine Schulgemeinde mehreren politischen Gemeinden an, werden die Finanzkraftindizes nach der Bevölkerungszahl
-gewichtet.
+2 Die Einteilung der Schulgemeinden in Beitragsklassen richtet sich
+nach dem Finanzkraftindex der politischen Gemeinden, denen sie angehören. Gehört eine Schulgemeinde mehreren politischen Gemeinden
+an, werden die Finanzkraftindizes nach der Bevölkerungszahl gewichtet.
 
 B. Löhne der Lehrpersonen
-§ 3. 1 Die Beitragssätze für die Löhne der dem Lehrpersonal- Beitragssätze
-gesetz4 unterstehenden Lehrpersonen werden von der Bildungsdirektion so festgelegt, dass der Anteil des Kantons gemäss §§ 61 und 78
-VSG2 insgesamt eingehalten wird.
+§ 3. 1 Die Beitragssätze für die Löhne der dem Lehrpersonalgesetz4 Beitragssätze
+unterstehenden Lehrpersonen werden von der Bildungsdirektion so
+festgelegt, dass der Anteil des Kantons gemäss §§ 61 und 78 VSG2 insgesamt eingehalten wird.
 2 Die einzelnen Beitragssätze gemäss Anhang 1 werden zu diesem
-Zweck in gleichem Ausmass erhöht oder vermindert. Sie betragen jedoch mindestens 20% und höchstens 56%.
+Zweck in gleichem Ausmass erhöht oder vermindert. Sie betragen jedoch
+mindestens 20% und höchstens 56%.
 § 4. Die Bildungsdirektion stellt den Gemeinden monatlich Rech- Rechnungnung für deren Anteil an den Löhnen und den übrigen in § 61 Abs. 1 stellung
 VSG2 genannten Kosten für die Schulleitungen und die Lehrpersonen
 einschliesslich der Vikarinnen und Vikare.
 
-1. 10. 08 - 62
+1. 7. 11 - 73
 
 1
 
@@ -50,11 +50,11 @@ Finanzverordnung zum Volksschulgesetz
 
 Lohnadministration
 
-§ 5. 1 Die Gemeinden leisten für die Kosten der Lohnadministration pauschal Fr. 192 pro Jahr für jede Lehrperson und jede Schulleiterin oder jeden Schulleiter. Ist eine Person in mehreren Funktionen
+§ 5. 1 Die Gemeinden leisten für die Kosten der Lohnadministration pauschal Fr. 204 pro Jahr für jede Lehrperson und jede Schulleiterin oder jeden Schulleiter. Ist eine Person in mehreren Funktionen
 oder in mehreren Gemeinden angestellt, ist die Pauschale für jede
-Tätigkeit separat zu leisten.
-2 Für Vikarinnen und Vikare ist die Pauschale nicht zu leisten,
-wenn sie eine Stellvertretung innehaben.
+Tätigkeit separat zu leisten.6
+2 Für Vikarinnen und Vikare ist die Pauschale nicht zu leisten, wenn
+sie eine Stellvertretung innehaben.
 3 Die Bildungsdirektion stellt den Gemeinden die Pauschale monatlich anteilmässig in Rechnung. Bei einem Ein- oder Austritt während
 des Monats ist der gesamte monatliche Anteil geschuldet.
 
@@ -63,9 +63,7 @@ für kommunal
 angestellte
 Lehrpersonen
 
-§ 6. 1 Kostenanteile an die Löhne von Lehrpersonen, die nach
-kommunalem Recht angestellt sind, leistet der Kanton nur, soweit
-diese Lehrpersonen Stellen gemäss Stellenplan besetzen.
+§ 6. 1 Kostenanteile an die Löhne von Lehrpersonen, die nach kommunalem Recht angestellt sind, leistet der Kanton nur, soweit diese Lehrpersonen Stellen gemäss Stellenplan besetzen.
 2 Anrechenbar sind die tatsächlichen Lohnkosten, jedoch höchstens bis zu demjenigen Lohn, der ausgerichtet würde, wenn die Lehrperson dem Lehrpersonalgesetz4 unterstehen würde. Die Beitragssätze richten sich nach § 3.
 
 C. Schulhausanlagen
@@ -109,8 +107,8 @@ f. Mehrgrössen gegenüber dem Mittelwert der Richtraumflächen sowie
 Kunst am Bau im Betrag von mehr als 1% der beitragsberechtigten
 Gebäudekosten,
 g. Ausstattung und Mobiliar.
-§ 10. Bei der Festsetzung der beitragsberechtigten Kosten wer- Abzüge
-den abgezogen:
+§ 10. Bei der Festsetzung der beitragsberechtigten Kosten werden Abzüge
+abgezogen:
 a. der Wert der alten Anlage, soweit sie nicht weiterhin Schulzwecken
 dient,
 b. Mehrkosten einer aufwendigen Ausführung,
@@ -121,16 +119,16 @@ genehmigten Überschreitungen des Kostenvoranschlages.
 § 11. Die Beitragssätze betragen mindestens 2% und höchstens Beitragssätze
 50% der beitragsberechtigten Kosten und sind im Anhang 2 zu dieser
 Verordnung aufgeführt.
-§ 12. 1 Die Bildungsdirektion und die Baudirektion erlassen Schulbaugemeinsame Richtlinien über Mindestanforderungen, Richtraumflächen richtlinien
-und weitere Erfordernisse an Schulhausanlagen, über das Verfahren
-und die Bemessung der Staatsbeiträge.
+§ 12. 1 Die Bildungsdirektion und die Baudirektion erlassen gemein- Schulbausame Richtlinien über Mindestanforderungen, Richtraumflächen und richtlinien
+weitere Erfordernisse an Schulhausanlagen, über das Verfahren und
+die Bemessung der Staatsbeiträge.
 2 Bei der Bemessung von Staatsbeiträgen an Privatschulen gelten
 die Schulbaurichtlinien sinngemäss.
 § 13. Die Berechnung der Staatsbeiträge richtet sich nach dem im Massgebliches
 Recht
 Zeitpunkt der Zusicherung geltenden Recht.
 
-1. 10. 08 - 62
+1. 7. 11 - 73
 
 3
 
@@ -185,8 +183,7 @@ Vorsorge und die Versicherung von Lehrpersonen, die von der Bildungsdirektion be
 Fr. 360 pro Schülerin oder Schüler.
 3 Besuchen Schülerinnen oder Schüler aus Durchgangszentren die
 Volksschule, leistet der Kanton jährlich pauschale Kostenanteile von
-Fr. 3300 auf der Kindergartenstufe und Fr. 5700 auf den übrigen
-Stufen.
+Fr. 3300 auf der Kindergartenstufe und Fr. 5700 auf den übrigen Stufen.
 4 Treten Schülerinnen oder Schüler während eines Schuljahres ein
 oder aus, leistet der Kanton die Kostenanteile anteilmässig.
 4
@@ -197,8 +194,7 @@ Finanzverordnung zum Volksschulgesetz
 
 § 17. 1 Der Regierungsrat legt im Einzelfall fest:
 Leistungen im
-a. die beitragsberechtigten Kosten für besondere Schulen (§ 14 Einzelfall
-VSG2),
+a. die beitragsberechtigten Kosten für besondere Schulen (§ 14 VSG2), Einzelfall
 b. die beitragsberechtigten Kosten für befristete Tätigkeiten (§ 62
 Abs. 1 lit. b Ziff. 3 VSG2),
 c. die Beiträge an besondere Schulungsangebote (§ 62 Abs. 3 Satz 2
@@ -219,18 +215,17 @@ gebunden sein. Weitere Bedingungen sind unzulässig. Dritte dürfen in
 der Schule nicht unangemessen für sich oder das von ihnen betriebene
 Geschäft werben.
 2 Zuwendungen von Dritten, deren Produkte mit den Zielen der
-Volksschule nicht vereinbar sind, oder deren Namen von der Allgemeinheit mit solchen Produkten in Verbindung gebracht werden,
-sind unzulässig.
-3 Zuwendungen im Betrag von mehr als 5% der Jahresausgaben
-einer Gemeinde oder von mehr als Fr. 100 000 sind der Bildungsdirektion zu melden. In Teilbeträgen ausgerichtete Zuwendungen sind
-zusammenzuzählen. Die Bildungsdirektion kann Auflagen machen
-oder die Annahme der Zuwendung untersagen.
+Volksschule nicht vereinbar sind, oder deren Namen von der Allgemeinheit mit solchen Produkten in Verbindung gebracht werden, sind
+unzulässig.
+3 Zuwendungen im Betrag von mehr als 5% der Jahresausgaben einer
+Gemeinde oder von mehr als Fr. 100 000 sind der Bildungsdirektion zu
+melden. In Teilbeträgen ausgerichtete Zuwendungen sind zusammenzuzählen. Die Bildungsdirektion kann Auflagen machen oder die Annahme der Zuwendung untersagen.
 
 F. Verfahren
 § 20. 1 Beitragsgesuche sind jeweils bis zum 31. Mai bei der Bil- Beitragsgesuche
 dungsdirektion einzureichen.
 
-1. 10. 08 - 62
+1. 7. 11 - 73
 
 5
 
@@ -238,9 +233,8 @@ dungsdirektion einzureichen.
 
 Finanzverordnung zum Volksschulgesetz
 
-2 Beitragsgesuche für Schulhausanlagen sind bis ein Jahr nach
-Abnahme der Bauabrechnung durch das zuständige Gemeindeorgan
-der Baudirektion einzureichen.
+2 Beitragsgesuche für Schulhausanlagen sind bis ein Jahr nach Abnahme der Bauabrechnung durch das zuständige Gemeindeorgan der
+Baudirektion einzureichen.
 3 Wird ein Beitragsgesuch nicht rechtzeitig eingereicht oder wird
 mit der Erstellung von Schulhausanlagen vor der Projektgenehmigung
 begonnen, verfällt der Anspruch auf den entsprechenden Staatsbeitrag.
@@ -269,6 +263,8 @@ LS 412.100.
 4 LS 412.31.
 5 Eingefügt durch RRB vom 13. August 2008 (OS 63, 478; ABl 2008, 1417). In
 Kraft seit 16. August 2008.
+6 Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 358; ABl 2011, 731). In
+Kraft seit 1. August 2011.
 2
 
 6
@@ -334,6 +330,6 @@ bis 103
 3
 2
 
-1. 10. 08 - 62
+1. 7. 11 - 73
 
 7
