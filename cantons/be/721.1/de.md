@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/108334/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/108358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -18,11 +18,10 @@ gestützt auf Artikel 144 des Baugesetzes vom 9. Juni 1985 (BauG [BSG 721.0],) A
 vom 22. März 1984 über das Baubewilligungsverfahren (Baubewilligungsdekret, BewD [BSG 725.1]),
 Artikel 5 des Gesetzes vom 6. Oktober 1940 betreffend die Einführung des Schweizerischen
 Strafgesetzbuches (EG StGB) [Aufgehoben durch G vom 9. 4. 2009 über das kantonale Strafrecht; BSG 311.1] ,
-Artikel 33 des Energiegesetzes vom 14. Mai 1981 (EnG [BSG 741.1]), Artikel 30 des Gesetzes vom 8.
-September 1999 über die Denkmalpflege (Denkmalpflegegesetz, DPG [BSG 426.41]) und Artikel 36 des
-Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG [SR 814.01]),
-[Ingress Fassung vom 24. 6. 2009]
-
+Artikel 33 des Energiegesetzes vom 14. Mai 1981 (EnG [Aufgehoben durch Kantonales Energiegesetz vom
+15. 5. 2011, BSG 741.1]), Artikel 30 des Gesetzes vom 8. September 1999 über die Denkmalpflege
+(Denkmalpflegegesetz, DPG [BSG 426.41]) und Artikel 36 des Bundesgesetzes vom 7. Oktober 1983 über
+den Umweltschutz (Umweltschutzgesetz, USG [SR 814.01]), [Ingress Fassung vom 24. 6. 2009]
 beschliesst:
 I. Allgemeines
 Art. 1 [Fassung vom 29. 10. 2008]
@@ -504,7 +503,7 @@ senkrecht zum Hang gemessen (projizierte Masse);
 
 b
 
-die zulässige Gesamthöhe der Terrassenüberbauung;
+die zulässige Höhe der gesamten Terrassenüberbauung; [Fassung vom 25. 5. 2011]
 
 c
 
@@ -531,12 +530,14 @@ Art. 24
 
 Geschäften bestehen und ein breites, mehreren Geschäftszweigen angehörendes Warensortiment
 anbieten.
-2 Die massgebende Verkaufsfläche ist gleich der Bruttogeschossfläche aller Verkaufsräume. Nicht
+2 Die massgebende Verkaufsfläche ist gleich der Hauptnutz-, Nebennutz- und Konstruktionsfläche
 
-angerechnet werden die Räume von Dienstleistungsbetrieben, die nicht hauptsächlich dem Verkauf
-dienen, sowie Gastgewerbebetriebe und Tankstellen. Nur zur Hälfte angerechnet werden Verkaufsräume
-mit einem im Verhältnis zur Fläche geringen Kundenstrom, wie Ausstellungs- und Verkaufsräume von
-Möbelgeschäften, Lager- und Verkaufsflächen für Pflanzen und Gartenbedarf.
+[Fassung vom 25. 5. 2011] aller Verkaufsräume. Nicht angerechnet werden die Räume von
+Dienstleistungsbetrieben, die nicht hauptsächlich dem Verkauf dienen, sowie Gastgewerbebetriebe und
+Tankstellen. Nur zur Hälfte angerechnet werden Verkaufsräume mit einem im Verhältnis zur Fläche
+geringen Kundenstrom, wie Ausstellungs- und Verkaufsräume von Möbelgeschäften, Lager- und
+Verkaufsflächen für Pflanzen und Gartenbedarf.
+
 Art. 25
 6.2 Grundsätze
 6.2.1 Schutz des Siedlungskonzepts
@@ -595,7 +596,6 @@ gewachsen wären, sofern signalisationstechnische oder verkehrspolizeiliche Mass
 genügen.
 
 Art. 28
-
 6.2.4 Erschliessungskosten
 1 Die Kosten der Erschliessung des Einkaufszentrums sind der Bauherrschaft zu überbinden, soweit sie
 
@@ -623,7 +623,8 @@ a
 Traglufthallen, wenn sie ausserhalb von reinen Industrie- oder Gewerbezonen dauernd, oder am
 gleichen Ort wiederkehrend, während mehr als drei Monaten im Kalenderjahr aufgestellt werden
 sollen und entweder eine Grundfläche von über 200 m2 bedecken oder eine Scheitelhöhe
-aufweisen, welche die in der betreffenden Zone zulässige Gebäudehöhe überschreitet;
+aufweisen, welche die in der betreffenden Zone zulässige Gesamt- oder Fassadenhöhe [Fassung
+vom 25. 5. 2011] überschreitet;
 
 b
 
@@ -669,7 +670,6 @@ Organismen sind verboten. [Fassung vom 24. 6. 2009]
 Erste
 Bezug von öffentlichen Wasserversorgungs- oder Wasserkraftanlagen;
 Priorität:
-
 Zweite Bezug aus bestehenden anderen Wasserfassungen;
 Priorität:
 Dritte
@@ -740,9 +740,9 @@ belästigt werden.
 2 Die öffentlichen Strassen dürfen nicht verschmutzt werden. Der Verschmutzung ist durch wirksame
 
 Einrichtungen (Pneuwaschanlage, Schmutzabwurfpiste und dgl.) vorzubeugen.
+
 Art. 33
 4. Wiederherstellung eines natürlichen Zustandes
-
 1 Ablagerungsstellen sind möglichst fortlaufend, spätestens aber innert einem Jahr seit Beendigung der
 
 Ablagerung, der natürlichen Umgebung anzugleichen.
@@ -808,9 +808,9 @@ die auf bewilligten Abstellflächen des Autogewerbes oder -handels zur Reparatur
 Verkauf stehen.
 
 Art. 37
+
 2. Ablieferungspflicht
 ... [Aufgehoben am 11. 2. 2004]
-
 Art. 38
 3. Vorschriften über Sammelplätze
 3.1 Allgemeines
@@ -875,10 +875,10 @@ Art. 42
 1 Für die Anlage von Aufenthaltsbereichen, Kinderspielplätzen, grösseren Spielflächen und Abstellräumen
 
 gelten Artikel 15 des Baugesetzes [BSG 721.0] und die nachstehenden Bestimmungen.
+
 2 Die Gemeinden können weitergehende Vorschriften erlassen, hinsichtlich der Abstellräume eine
 
 abweichende Regelung treffen.
-
 Art. 43
 2. Begriffe
 1 Als Aufenthaltsbereiche gelten wenigstens mit einfachen Mitteln zum Verweilen im Freien eingerichtete
@@ -910,13 +910,13 @@ Einstellhallen führen.
 Gemeinde- und Kirchendirektion gibt darüber Empfehlungen heraus.
 Art. 45
 3.2 Mindestfläche
-1 Die Fläche der Kinderspielplätze hat wenigstens 15 Prozent der Bruttogeschossfläche der
+1 Die Fläche der Kinderspielplätze hat wenigstens 15 Prozent der Hauptnutz- und Konstruktionsflächen
 
-Familienwohnungen zu entsprechen.
-2 Für Aufenthaltsbereiche sind 5 Prozent der Bruttogeschossfläche aller Wohnungen, pro
+[Fassung vom 25. 5. 2011] der Familienwohnungen zu entsprechen.
+2 Für Aufenthaltsbereiche sind 5 Prozent der Hauptnutz- und Konstruktionsflächen [Fassung vom 25. 5.
 
-Mehrfamilienhaus mindestens aber 20 m2, vorzusehen beziehungsweise zur Fläche gemäss Absatz 1
-hinzuzurechnen. [Fassung vom 24. 6. 2009]
+2011] aller Wohnungen, pro Mehrfamilienhaus mindestens aber 20 m2, vorzusehen beziehungsweise zur
+Fläche gemäss Absatz 1 hinzuzurechnen. [Fassung vom 24. 6. 2009]
 3 Die Baubewilligungsbehörde kann – sofern die zweckmässige Gestaltung der Aufenthaltsbereiche und
 
 Kinderspielplätze gewährleistet bleibt – die erforderliche Mindestfläche angemessen herabsetzen, wenn
@@ -939,11 +939,11 @@ m2 bei 40 und mehr Familienwohnungen aufweisen. Artikel 45 Absatz 3 ist anwendba
 
 Art. 47
 5. Abstellräume
+
 1 In Mehrfamilienhäusern sind den Bewohnern genügende Abstellräume (Reduits, abschliessbarer
 
 Estrich- oder Kellerteil) zur Verfügung zu stellen. Die Gesamtfläche soll für Ein- und
 Zweizimmerwohnungen wenigstens 5 m2, für grössere Wohnungen wenigstens 7 m2 betragen.
-
 2 In der Nähe des Hauseingangs sind ausserdem besondere wettergeschützte Abstellflächen für
 
 Kinderwagen, Fahrräder und dergleichen vorzusehen.
@@ -965,7 +965,9 @@ Art. 49 [Fassung vom 22. 12. 1999]
 1 Die Anzahl der Abstellplätze für Motorfahrzeuge und Fahrräder nach den Artikeln 16 und 17 des
 
 Baugesetzes [BSG 721.0] sind auf Grund der nachstehenden Bestimmungen zu ermitteln.
-2 Als Bruttogeschossfläche (BGF) gilt die anrechenbare Bruttogeschossfläche nach Artikel 93.
+2 Die Geschossfläche (GF) zur Berechnung der Anzahl Abstellplätze umfasst die Hauptnutz- und
+
+Konstruktionsflächen der jeweiligen Wohnungen. [Fassung vom 25. 5. 2011]
 3 Abstellplätze auf fremden Boden sind grundbuchlich sicherzustellen. Die Gemeinden können die
 
 Sicherstellung abweichend regeln.
@@ -993,11 +995,12 @@ Art. 51 [Fassung vom 22. 12. 1999]
 2.2 Wohnnutzung
 1 Für das Wohnen beträgt die Bandbreite bis fünf Wohnungen:
 
+bis 120 m² GF [Fassung vom 25. über 120 m² GF [Fassung vom
 Anzahl Wohnungen
 
-bis 120 m² BGF
+5. 2011]
 
-über 120 m² BGF
+25. 5. 2011]
 
 1
 
@@ -1031,18 +1034,20 @@ bis 120 m² BGF
 
 2 Ab sechs Wohnungen beträgt die Bandbreite:
 
-je Wohnung bis 120 m² BGF
+je Wohnung bis 120 m² GF [Fassung vom 25. 5.
 
 0,75 bis 1,25 Abstellplätze
 
-je Wohnung über 120 m² BGF
+2011]
+
+je Wohnung über 120 m² GF [Fassung vom 25. 5.
 
 1 bis 2 Abstellplätze
 
+2011]
 3 Die Abstellplätze für das Wohnen berechnen sich getrennt von denjenigen der übrigen Nutzungen nach
 
 den Artikeln 52 und 53.
-
 Art. 52 [Fassung vom 22. 12. 1999]
 2.3 Übrige Nutzungen
 1 Für die übrigen Nutzungen berechnet sich die Bandbreite nach den folgenden Formeln:
@@ -1052,16 +1057,18 @@ Städte und Agglomerationen
 Maximal
 Minimal
 
-(0.6 x BGF/n) + 5
-(0.45 x BGF/n) - 3
-
 Übriger Kanton
 
 Maximal
 Minimal
 
-(0.8 x BGF/n) + 5
-(0.6 x BGF/n) - 3
+(0.6 x GF/n) + 5
+(0.45 x GF/n) - 3 [Fassung vom
+25. 5. 2011]
+
+(0.8 x GF/n) + 5
+(0.6 x GF/n) - 3 [Fassung vom 25.
+5. 2011]
 
 Restaurant
 
@@ -1111,9 +1118,9 @@ Thun (ohne Goldiwil), Heimberg, Spiez (ohne Einigen und Faulensee) sowie Steffis
 
 a
 
-Umfasst ein Vorhaben verschiedene übrige Nutzungen, sind die BGF/n der verschiedenen
-Nutzungen zusammenzuzählen und von dieser Summe ist die Anzahl Abstellplätze zu
-berechnen.
+Umfasst ein Vorhaben verschiedene übrige Nutzungen, sind die GF/n [Fassung vom 25. 5. 2011]
+der verschiedenen Nutzungen zusammenzuzählen und von dieser Summe ist die Anzahl
+Abstellplätze zu berechnen.
 
 b
 
@@ -1123,31 +1130,31 @@ Nutzungen mindestens einen Abstellplatz zu erstellen.
 4 Ist eine Nutzung in Absatz 1 nicht geregelt, ist die Bandbreite nach der voraussichtlichen Anzahl der
 
 Arbeitsplätze, der erwarteten Besucher oder einer anderen, zweckmässigen Bemessungsgrundlage
-festzusetzen; die Normen der Schweizerischen Strassenfachleute können ergänzend beigezogen werden.
+festzusetzen; die Normen des Schweizerischen Verbandes der Strassen- und Verkehrsfachleute (VSS)
+[Fassung vom 25. 5. 2011] können ergänzend beigezogen werden.
 Art. 53 [Fassung vom 22. 12. 1999]
 2.4. Grosse Vorhaben
-1 Für grosse Vorhaben, bei denen die Summe von BGF/n der verschiedenen übrigen Nutzungen grösser
+1 Für grosse Vorhaben, bei denen die Summe von GF/n [Fassung vom 25. 5. 2011] der verschiedenen
 
-ist als 200, wird an Stelle einer Bandbreite der Grundbedarf festgelegt.
-2 Der Grundbedarf berechnet sich auf Grund der Formel (0.25 x BGF/n) + 50.
+übrigen Nutzungen grösser ist als 200, wird an Stelle einer Bandbreite der Grundbedarf festgelegt.
+2 Der Grundbedarf berechnet sich auf Grund der Formel (0.25 x GF/n [Fassung vom 25. 5. 2011] ) + 50.
 3 Zur Koordination zwischen der Bandbreite nach Artikel 52 und dem Grundbedarf gilt zudem:
 
 a
 
-auf jeden Fall darf das Maximum für BGF/n = 200 erstellt werden (Städte und Agglomerationen
-125, übriger Kanton 165 Abstellplätze).
+auf jeden Fall darf das Maximum für GF/n [Fassung vom 25. 5. 2011] = 200 erstellt werden (Städte
+und Agglomerationen 125, übriger Kanton 165 Abstellplätze).
 
 b
 
-ist das Minimum für BGF/n = 200 grösser als der Grundbedarf, ist mindestens dieses Minimum
-zu erstellen.
+ist das Minimum für GF/n [Fassung vom 25. 5. 2011] = 200 grösser als der Grundbedarf, ist
+mindestens dieses Minimum zu erstellen.
 
 4 Zusätzliche Abstellplätze zum Grundbedarf werden bewilligt, wenn auf Grund der zu erwartenden
 
 Fahrten dargestellt wird, dass die Vorschriften der Umweltschutzgesetzgebung eingehalten werden.
 Art. 54 [Fassung vom 22. 12. 1999]
 2.5 Besondere Verhältnisse
-
 Besondere Verhältnisse, die zum Abweichen von der Bandbreite oder vom Grundbedarf führen können,
 sind gegeben, wenn das Vorhaben deutlich über- oder unterdurchschnittlich ist, beispielsweise
 a
@@ -1156,8 +1163,8 @@ im Anteil des motorisierten Individualverkehrs bei Schichtbetrieb,
 
 b
 
-in der Anzahl Arbeitsplätze im Verhältnis zur Bruttogeschossfläche bei industriellen
-Produktionsbetrieben oder bei Lagerhallen oder
+in der Anzahl Arbeitsplätze im Verhältnis zur Geschossfläche (GF) [Fassung vom 25. 5. 2011] bei
+industriellen Produktionsbetrieben oder bei Lagerhallen oder
 
 c
 
@@ -1170,37 +1177,35 @@ Art. 54a [Eingefügt am 22. 12. 1999]
 Wohnen
 
 je Wohnung bis und mit 70 m²
-BGF
+GF [Fassung vom 25. 5. 2011]
 je Wohnung mit mehr als 70 m²
-BGF
+GF [Fassung vom 25. 5. 2011]
 
 2
 3
 
-Arbeiten, Gewerbe, Dienstleistungen, Hotel
+Arbeiten, Gewerbe,
+Dienstleistungen, Hotel
 
-je 100 m² BGF
-
-2
+je 100 m² GF [Fassung vom 25. 5. 2
 
 Einkaufen, Freizeit, Kultur und
 Restaurant
 
-je 100 m² BGF
-
-3
+je 100 m² GF [Fassung vom 25. 5. 3
 
 Spital, Heim
 
-je 100 m² BGF
+je 100 m² GF [Fassung vom 25. 5. 1
 
-1
+2011]
+2011]
+2011]
 
 Schulen
 
-je 100 m² BGF
-
-10
+je 100 m² GF [Fassung vom 25. 5. 10
+2011]
 
 2 Die Abstellplätze sind so anzulegen, dass sie auf kurzem und sicherem Weg erreicht werden können.
 
@@ -1227,6 +1232,7 @@ Bedingungen und Auflagen noch mit einer Projektänderung begegnet werden kann.
 
 wird, ist im Dispositiv des Bauentscheides festzuhalten. Sie bildet die Grundlage für den Bezug einer
 allfälligen Ersatzabgabe (Art. 56).
+
 Art. 56
 5. Ersatzabgabe; Zweckbindung [Randtitel Fassung vom 22. 12. 1999]
 1 Die Gemeinde bestimmt in ihrem Reglement, ob eine Ersatzabgabe erhoben wird und für welche
@@ -1246,7 +1252,6 @@ Aussenquartieren vom Privatverkehr bezwecken oder den öffentlichen Verkehr för
 3 Über die Verwendung der Ersatzabgabe im Einzelfall befindet das finanzkompetente Organ der
 
 Gemeinde.
-
 IX. Sicherheit
 Art. 57
 1. Sicherheit im allgemeinen
@@ -1296,6 +1301,7 @@ Art. 60
 Versorgungsnetz unabhängigen, bei Ausfall des Netzstroms sich automatisch einschaltenden
 Notstromanlage zur Beleuchtung der wichtigen Gänge, Treppenhäuser, Luftschutzräume, Ausgänge und
 zum Betrieb eventuell notwendiger Entlüftungsanlagen zu versehen. Die ständige Betriebsbereitschaft ist
+
 zu gewährleisten.
 Art. 61
 5. Bauten mit besonderen Betriebsgefahren
@@ -1309,7 +1315,6 @@ Ventilation und Toilettenanlagen.
 2 Im Baugesuch sind der verantwortliche Ingenieur und der Bauleiter anzugeben.
 
 X. Gesundheit
-
 Art. 62
 1. Grundsatz; massgebende Vorschriften
 1 Bauten und Anlagen dürfen bei sachgerechter Benützung die Gesundheit von Personen und Tieren
@@ -1361,6 +1366,7 @@ gegen Wärmeverluste genügend isoliert sein.
 2 Für Heizung und Isolation gelten die Vorschriften der Energiegesetzgebung, für die Heizung ausserdem
 
 jene der Umweltschutzgesetzgebung.
+
 Art. 66
 3.3 Schutz vor Feuchtigkeit
 1 Wohn- und Arbeitsräume sind zu unterkellern oder genügend gegen Feuchtigkeit zu isolieren.
@@ -1379,7 +1385,6 @@ die im Erdreich stehenden Mauern gegen eindringende und aufsteigende Feuchtigkei
 isoliert sind.
 
 Art. 67
-
 3.4 Minimale Grösse
 1 Wohn- und Arbeitsräume müssen wenigstens eine lichte Höhe von 2,3 m aufweisen.
 2 In abgeschrägten Räumen muss die Mindesthöhe wenigstens über zwei Dritteln, bei Einfamilienhäusern
@@ -1464,8 +1469,8 @@ Baustelle Aufenthaltsbaracken oder -räume zur Verfügung zu halten.
 nachstehenden Vorschriften genügen:
 a
 
-die mittlere Höhe des Aufenthaltsraums soll mindestens 2,2 m und die Bodenfläche je
-Arbeitnehmer mindestens 1,5 m2 betragen;
+die lichte Höhe [Fassung vom 25. 5. 2011] des Aufenthaltsraums soll mindestens 2,2 m und die
+Bodenfläche je Arbeitnehmer mindestens 1,5 m2 betragen;
 
 b
 
@@ -1534,7 +1539,6 @@ gleichzeitig eine Auswahl alkoholfreier Getränke nicht teurer anzubieten als da
 Getränk in gleicher Menge (Art. 28 des Gastgewerbegesetzes [Aufgehoben durch G vom 4. 11. 1992 über
 Handel und Gewerbe; BSG 930.1]).
 3 Für Bauplatzwirtschaften gelten die Bestimmungen über Aufenthaltsbaracken sinngemäss.
-
 4 Die Vorschriften der Gastgewerbegesetzgebung bleiben vorbehalten.
 
 Art. 75
@@ -1590,6 +1594,7 @@ Waschgelegenheit zu bieten.
 3 Es ist eine ausreichende Abortanlage mit Pissoir bereitzustellen. Die Anlage hat folgenden
 
 Bestimmungen zu entsprechen:
+
 a
 
 sie hat auf je 15 Arbeitnehmer einen Abort aufzuweisen;
@@ -1615,7 +1620,6 @@ Anwohner sind zu verhindern.
 ist deren Benützung zu gestatten. Sie sollen über höchstens fünf Stockwerke erreichbar sein.
 Art. 78
 5. Schutz der Arbeitnehmer bei Bauarbeiten
-
 5.1 Im allgemeinen
 1 Bei der Einrichtung der Baustellen, bei allen Bauvorgängen und bei den im Bau befindlichen Werken
 
@@ -1739,6 +1743,7 @@ Rollstuhlfahrer.
 2 In Gebäuden mit Lifteinbaupflicht müssen auf allen mit Lift erschlossenen Geschossen auch die
 
 Verbindungsgänge und Türen zu den Wohnungen beziehungsweise zu den hauptsächlichen
+
 Arbeitsräumen (Art. 63 Abs. 2) rollstuhlgängig sein; Türen müssen eine Mindestbreite von 80 cm
 aufweisen.
 Art. 87
@@ -1816,6 +1821,7 @@ Art. 90
 
 Gewerbe bewilligt werden, sofern sie sich baulich gut einordnen und weder durch ihren Betrieb
 (Einwirkungen durch Lärm, Rauch, Staub, Geruch, Abgase, Licht, Erschütterungen und dgl.) noch durch
+
 den verursachten Verkehr störend wirken können.
 2 Die Neueinrichtung oder die Erweiterung von Mast- und Zuchtbetrieben sowie die gewerbsmässige
 
@@ -1838,7 +1844,6 @@ Art. 91
 
 der Wohnzone nicht zu stärkeren Einwirkungen führen, als sie in einer gemischten Wohn-/Gewerbezone
 geduldet werden müssen.
-
 2 Die Gemeinden können den Grenzbereich festlegen (Übergangsbereich nach Art. 87 BauG [BSG 721.0] )
 
 und für diesen weitergehende Vorschriften erlassen.
@@ -1896,6 +1901,7 @@ sind.
 nach Artikel 91d ist ausgeschlossen.
 Art. 91d [Eingefügt am 24. 6. 2009]
 4. Standorte in den Agglomerationen Bern, Biel und Thun
+
 Die Nutzungsplanungs- bzw. Baubewilligungsbehörde teilt einen Fahrtenkredit zu, wenn
 a
 
@@ -1921,7 +1927,6 @@ Art. 91e [Eingefügt am 24. 6. 2009]
 
 Gemeinden und Raumordnung sowie des Amtes für die Berner Wirtschaft (beco) zusammen. Die Leitung
 obliegt einem der Vertreter des Amtes für Umweltkoordination und Energie.
-
 3 Das Fachgremium kann weitere Personen, welche über beratende Stimme und Antragsrecht verfügen,
 
 zu seinen Verhandlungen beiziehen.
@@ -1949,188 +1954,34 @@ Art. 92
 
 [Berichtigung vom 29. 4. 1986] fehlen, durch die für das Baugrundstück geltenden baupolizeilichen Masse
 (Bauabstände, Gebäudedimensionen) festgelegt. Vorbehalten bleiben dieser Nutzung allenfalls
-entgegenstehende Bestimmungen, insbesondere Artikel 9 Absatz 2 des Baugesetzes [BSG 721.0] und
-Artikel 12 hievor.
-2 Die Gemeinden können das Mass der zulässigen baulichen Nutzung mit besonderen Vorschriften
+entgegenstehende Bestimmungen, insbesondere Artikel 10b des Baugesetzes [BSG 721.0] [Fassung vom
+25. 5. 2011].
+2 Die Gemeinden können das Mass der zulässigen baulichen Nutzung bestimmen mit [Absatz 2 Fassung
 
-bestimmen, namentlich mit
+vom 25. 5. 2011]
+
 a
 
-der Ausnützungsziffer (Verhältnis der Bruttogeschossfläche zur Grundstückfläche gemäss Art.
-93);
+der Geschossflächenziffer,
 
 b
 
-der Überbauungsziffer (prozentualer Teil der oberirdisch überbaubaren Grundstückfläche
-gemäss Art. 96 [Fassung vom 24. 6. 2009] );
+der Baumassenziffer,
 
 c
 
-der Bauvolumenziffer (Verhältnis des umbauten Raumes zur Grundstückfläche). Deren nähere
-Umschreibung ist Sache der Gemeinden.
-
-Art. 93
-1.2 Ausnützungsziffer
-1.2.1 Begriff und Berechnung
-1 Die Ausnützungsziffer ist die Verhältniszahl zwischen der anrechenbaren Bruttogeschossfläche der
-
-Gebäude und der anrechenbaren Landfläche.
-2 Als anrechenbare Bruttogeschossfläche gilt die Summe aller dem Wohnen oder dem Gewerbe
-
-dienenden oder hierfür verwendbaren ober- und unterirdischen Geschossflächen einschliesslich der
-Mauer- und Wandquerschnitte. Nicht angerechnet werden:
-a
-
-zu Wohnungen gehörende Keller- und Dachräume, sofern sie nicht als Wohn- oder Arbeitsräume
-(Art. 63) verwendbar sind;
-
-b
-
-eine zu einem Wohnraum gehörende Galerie im Dachraum, sofern sie keine anrechenbaren
-Räume erschliesst;
-
-c
-
-Heiz-, Kohlen-, Tankräume, Räume für Energiespeicher und Waschküchen;
+der Überbauungsziffer,
 
 d
 
-Maschinenräume für Lift-, Ventilations- und Klimaanlagen;
+der Grünflächenziffer.
 
-e
-
-allen Bewohnern, Besuchern und Angestellten dienende Ein- oder Abstellräume für
-Motorfahrzeuge, Velos und Kinderwagen sowie in Mehrfamilienhäusern und Wohnsiedlungen die
-Gemeinschaftsräume;
-
-f
-
-Verkehrsflächen wie Korridore, Treppen und Lifte, die ausschliesslich nicht anrechenbare Räume
-erschliessen, ferner bei Hauseingängen im Untergeschoss die Hauseingangszone mit Treppe
-zum darüberliegenden Geschoss, sofern das Untergeschoss keine Wohn- und Arbeitsräume im
-Sinne von Artikel 63 enthält;
-
-g
-
-mindestens einseitig offene Dachterrassen oder Gartensitzplätze; [Fassung vom 24. 6. 2009]
-
-h
-
-offene ein- und vorspringende Balkone, sofern sie nicht als Laubengänge dienen;
-
-i
-
-unterirdische gewerbliche Lagerräume, die weder publikumsoffen noch mit Arbeitsplätzen belegt
-sind;
-
-k
-
-in Räumen mit Dachschräge die Fläche, über welcher die Raumhöhe weniger als 1,5 m beträgt.
-
-3 Die anrechenbare Landfläche ist gleich der Fläche der von der Baueingabe erfassten, baulich noch nicht
-
-ausgenützten Grundstücke oder Grundstückteile. Hinzugerechnet wird die anstossende Fläche von
-Detailerschliessungsstrassen, soweit sie vom Baugrundstück abparzelliert worden ist, wenn im Zeitpunkt
-der Baueingabe seit der Abparzellierung nicht mehr als zehn Jahre verflossen sind. Nicht angerechnet
-werden:
-a
-
-die Fläche von Basiserschliessungsstrassen, die in einem Überbauungs- oder Strassenplan
-festgelegt ist oder für die der entsprechende Plan öffentlich aufgelegt worden ist;
-
-b
-
-Wald und Gewässer;
-
-c
-
-einer anderen Nutzungsart zugewiesene Grundstückteile.
-
-4 Die Gemeinden können in ihren Vorschriften bestimmen, dass Grünflächen und Flächen für öffentliche
-
-Nutzungen, soweit diese der Freihaltung dienen, anzurechnen sind.
-Art. 94
-1.2.2 Nutzungsübertragung
-1 Die beteiligten Grundeigentümer können mit Dienstbarkeitsvertrag vereinbaren, dass die noch nicht
-
-beanspruchte Nutzung eines Grundstückes auf die Bauparzelle übertragen wird. Die Übertragung ist
-jedoch nur zulässig unter unmittelbar aneinander angrenzenden Grundstücken derselben Zone (gleiche
-Nutzungsart und gleiches Mass der Nutzung). [Fassung vom 24. 6. 2009]
-2 Die Nutzungsübertragung ist nicht zulässig, wenn eines oder beide Grundstücke im Bereich einer
-
-Überbauungsordnung liegen. [Fassung vom 24. 6. 2009]
-3 Der Dienstbarkeitsvertrag ist vor Baubeginn zur Eintragung im Grundbuch anzumelden. [Die Absätze 3
-
-bis 5 entsprechen den bisherigen Absätzen 2 bis 4]
-4 Die Gemeinde hat die Nutzungsübertragung im Ausnützungskataster (Art. 95) oder, wenn ein solcher
-
-nicht geführt wird, in einem besonderen Verzeichnis der Nutzungsübertragungen festzuhalten. [Die
-Absätze 3 bis 5 entsprechen den bisherigen Absätzen 2 bis 4]
-5 Die Nutzungsübertragung nach Absatz 1 erfordert keine Ausnahmebewilligung. [Die Absätze 3 bis 5
-
-entsprechen den bisherigen Absätzen 2 bis 4]
-
-Art. 95
-1.2.3 Ausnützungskataster
-1 Der Ausnützungskataster ist das Verzeichnis der beanspruchten Nutzungen und der
-
-Nutzungsübertragungen in der Bauzone.
-2 Er ist in Form von Grundstückblättern zu halten, aus denen die Belastung oder Begünstigung der
-
-einzelnen Grundstücke mit Nutzungsübertragungen ersichtlich ist. Er ist laufend nachzuführen und mit
-einem Übersichtsplan zu ergänzen.
-3 Der Ausnützungskataster ist öffentlich und allen Interessenten offenzuhalten.
-
-Art. 96
-1.3 Überbauungsziffer
-1 Die Überbauungsziffer gibt an, welcher Teil eines Grundstücks mit oberirdischen Gebäuden (An- und
-
-Nebenbauten eingeschlossen) belegt werden darf. Sie kann für Hauptgebäude und für Nebenbauten
-gesondert bestimmt werden.
-2 Die massgebende Grundstückfläche wird nach Artikel 93 Absatz 3 ermittelt.
-
-3 Grundstückteile mit unterirdischen Bauten gelten als nicht überbaut, sofern diese das umliegende
-
-Terrain nicht überragen und im wesentlichen nicht mehr als Zu- und Einfahrt sichtbar sind.
-Art. 97
-2. Bauhöhe; Messregeln
-1 Wo die Bauhöhe ab gewachsenem Boden zu messen ist, gilt als solcher das Terrain, wie es vor
-
-Baubeginn besteht. Die Absätze 2 und 3 bleiben vorbehalten.
-2 Ist die Oberfläche des Baugrundstücks sichtbar durch künstliche Terrainauffüllungen gehoben, so ist die
-
-Bauhöhe zu messen
-a
-
-vom ursprünglichen Terrain aus, wenn die Baubewilligung für die Auffüllung einen
-entsprechenden Vorbehalt enthält;
-
-b
-
-für Einfriedigungen, Stützmauern und dergleichen zwischen beidseitig aufgeschütteten
-Grundstücken vom tieferen fertigen Terrain aus;
-
-c
-
-im übrigen vom Niveau aus, das dem umgebenden natürlichen Geländeverlauf entspricht.
-
-3 Wird das Terrain abgegraben, so wird vom fertigen Terrain aus gemessen, wenn es tiefer liegt als das
-
-ursprüngliche Terrain.
-4 Bei nachträglicher Aussenisolation von Dächern bleibt für die Messung der Gebäudehöhe die bisherige
-
-Dachgestaltung massgebend.
-Art. 98
-3. Bauabstände; Messregeln
-1 Die Bauabstände von Gebäuden werden bis zur Aussenfläche des Rohmauerwerks gemessen, bei
-
-Aussenisolationen bis zur Aussenfläche des Isoliermaterials.
-2 Bei nachträglicher Aussenisolation bleibt für die Messung der Bauabstände das bisherige
-
-Rohmauerwerk massgebend.
+Art. 93 – 98
+... [Aufgehoben am 25. 5. 2011]
 Art. 99
 4. Zusätzlicher Wohnraum nach Artikel 81 Absatz 2 BauG
 ... [Aufgehoben am 26. 10. 1994]
+
 Art. 100
 5. Standortgebundene Bauvorhaben nach Artikel 86 Absatz 3 BauG; Begriff und Bedeutung
 1 Unter standortgebundenen Bauvorhaben im Sinne von Artikel 86 des Baugesetzes [BSG 721.0] sind
@@ -2161,7 +2012,6 @@ Art. 101
 1 Für die Bewilligung von Bauvorhaben in Gewässern, die keiner Gemeindehoheit unterliegen, ist das
 
 Regierungsstatthalteramt [Fassung vom 14. 10. 2009] zuständig. [Fassung vom 26. 10. 1994]
-
 2 Im Baupolizeiverfahren ist die Baupolizeibehörde der Gemeinde zuständig, der die betroffene
 
 Gewässerfläche vorgelagert ist. [Fassung vom 26. 10. 1994]
@@ -2203,6 +2053,7 @@ Regierungsstatthalter gemäss Artikel 49 des Dekretes über das Baubewilligungsv
 
 Art. 103 [Fassung vom 29. 10. 1997]
 4. Zuständigkeit des Amtes für Geoinformation [Fassung vom 26. 1. 2005]
+
 Das Amt für Geoinformation [Fassung vom 26. 1. 2005] :
 a
 
@@ -2239,7 +2090,6 @@ Art. 105
 1 Vom Nachweis besonderer Voraussetzungen abhängig im Sinne von Artikel 42 Absatz 1 des
 
 Baugesetzes [BSG 721.0] sind Baubewilligungen und Ausnahmebewilligungen, die betreffen
-
 a
 
 das Bauen in der Landwirtschaftszone und in der Bauernhofzone gemäss Artikel 80 und 85 des
@@ -2283,6 +2133,7 @@ benötigen, um die Einhaltung der Vorschriften dieser Verordnung zu prüfen.
 Bestimmungen dieser Verordnung zu überwachen und nötigenfalls durchzusetzen (Massnahmen gemäss
 Art. 45 ff. des Baugesetzes [BSG 721.0]).
 Art. 108
+
 9. Widerhandlungen, Strafen
 1 Widerhandlungen gegen die Bestimmungen dieser Verordnung werden mit Busse bis zu 10 000
 
@@ -2435,6 +2286,7 @@ vom 24. 10. 2007] kann abgewichen werden, wenn es veränderte Verhältnisse oder
 
 Einsprachen gegen die aufgrund der Richtpläne ausgearbeiteten Gemeindebauvorschriften oder kantonale
 oder regionale Überbauungsordnungen [Fassung vom 24. 10. 2007] erfordern.
+
 2 Die Richtpläne sind beschlossenen Abweichungen im Verfahren nach Artikel 112 beziehungsweise 113
 
 anzupassen.
@@ -2508,6 +2360,7 @@ Gelände auszustecken. Wo nötig, sind die Höhenkoten zu markieren.
 
 Aussteckung besondere Anordnungen oder Erleichterungen treffen, wenn wichtige Gründe dies erfordern.
 Die genügende Orientierung der Nachbarn und der Öffentlichkeit muss aber gewährleistet sein.
+
 Art. 120
 4.1.3 Pflichten der Gemeinde und des Regierungsstatthalteramts [Fassung vom 14. 10. 2009]
 1 Nach ihrer Annahme durch die Gemeinde sind Vorschriften und Pläne ohne Verzug in der im
@@ -2580,6 +2433,7 @@ Einsprache erhoben werden. Zur Einsprache befugt sind die in Artikel 35 Absatz 2
 [Fassung vom 24. 6. 2009] aufgeführten Körperschaften, Personen und Organisationen. Die
 Geschäftsleitung führt vor dem Beschluss der Regionalversammlung nach Absatz 4 die
 Einspracheverhandlungen durch.
+
 4 Die Regionalversammlung beschliesst unter dem Vorbehalt der fakultativen Volksabstimmung die
 
 regionalen Überbauungsordnungen. In ihrem Beschluss nimmt sie zu den unerledigten Einsprachen
@@ -2611,7 +2465,6 @@ Regionalversammlung abschliessend. Im Übrigen gelten die Absätze 1 bis 4 sinng
 6 Ist zweifelhaft, ob eine vorgesehene Änderung noch als geringfügig gelten kann, so ist für sie das
 
 öffentliche Einspracheverfahren nach Artikel 60 des Baugesetzes durchzuführen mit dem Hinweis, dass
-
 beabsichtigt ist, die Änderung im Verfahren der geringfügigen Änderung von Nutzungsplänen
 vorzunehmen. [Entspricht dem bisherigen Absatz 5]
 Art. 122a [Fassung vom 10. 6. 1998]
@@ -2649,6 +2502,7 @@ Art. 122b [Eingefügt am 26. 10. 1994]
 Soweit eine Überbauungsordnung nach Artikel 88 Absatz 6 [Fassung vom 24. 6. 2009] des Baugesetzes
 [BSG 721.0] als generelle oder ordentliche Baubewilligung gelten soll, sind im Verfahren zum Erlass der
 Überbauungsordnung neben Artikel 45 und 46 des Baubewilligungsdekretes [BSG 725.1] folgende
+
 Vorschriften zusätzlich zu beachten:
 a
 
@@ -2764,7 +2618,6 @@ Der Staatsschreiber: Josi
 Anhang
 6.3.1985 V
 GS 1985/106, in Kraft am 1. 1. 1986
-
 Änderungen
 11.2.1987 V
 GS 1987/81, in Kraft am 16. 4. 1987
@@ -2796,6 +2649,7 @@ BAG 97–96, in Kraft am 1. 1. 1998
 29.10.1997 V
 BAG 97–100, in Kraft am 1. 1. 1998
 10.6.1998 V
+
 BAG 98–41, in Kraft am 1. 9. 1998
 22.12.1999 V
 BAG 00–12, in Kraft am 1. 3. 2000
@@ -2819,7 +2673,6 @@ Inventare von Baudenkmälern, die vor dem 1. Januar 1995 erarbeitet worden sind,
 ihrer Vorprüfung durch das kantonale Fachamt von diesem durch Verfügung als solche gemäss
 Artikel 10d des Baugesetzes anerkannt werden. Für das Veröffentlichungs-, Erlass- und
 Beschwerdeverfahren gilt Artikel 13a dieser Verordnung.
-
 2. Baudenkmäler in Plänen und Vorschriften der Gemeinden
 Bestehende, vor dem 1. Januar 1995 erlassene Pläne und Vorschriften der Gemeinden, in denen
 Baudenkmäler, archäologische Objekte und Objekte des besonderen Landschaftsschutzes
@@ -2851,6 +2704,7 @@ Vereine müssen bestehende Vereinslokale für die Anerkennung als Ausnahme gemä
 Buchstabe g GGG bis zum 31. Dezember 2008 bei der Bewilligungsbehörde melden.
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+
 29.10.2008 V
 Strassenverordnung, BAG 08–124 (Art. 62), in Kraft am 1. 1. 2009
 29.10.2008 V
@@ -2865,3 +2719,5 @@ Spätestens zehn Jahre nach Inkrafttreten dieser Änderung hat jede Gemeinde ihr
 digitalisierter Form zur Genehmigung einzureichen.
 14.10.2009 V
 BAG 09–119, in Kraft am 1. 1. 2010
+25.5.2011 V
+über die Begriffe und Messweisen im Bauwesen, BAG 11–55 (Art. 35), in Kraft am 1. 8. 2011

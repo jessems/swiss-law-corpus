@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/108334/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/108358/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -18,9 +18,10 @@ Le Conseil-exécutif du canton de Berne,
 vu les articles 144 de la loi du 9 juin 1985 sur les constructions (LC) [RSB 721.0], 54 du décret du 22 mars
 1994 concernant la procédure d'octroi du permis de construire (DPC) [RSB 725.1], 5 de la loi du 6 octobre
 1940 sur l'introduction du Code pénal suisse (LiCPS) [Abrogée par L du 9. 4. 2009 sur le droit pénal cantonal
-(LDPén); RSB 311.1], 33 de la loi du 14 mai 1981 sur l'énergie (LEn) [RSB 741.1] , 30 de la loi du 8
-septembre 1999 sur la protection du patrimoine (LPat) [RSB 426.41] et 36 de la loi fédérale du 7 octobre
-1983 sur la protection de l'environnement (LPE) [RS 814.01], [Teneur du 24. 6. 2009]
+(LDPén); RSB 311.1], 33 de la loi du 14 mai 1981 sur l'énergie (LEn) [Abrogée par L cantonale du 15. 5. 2011
+sur l'énergie (LCEn); RSB 741.1], 30 de la loi du 8 septembre 1999 sur la protection du patrimoine (LPat)
+[RSB 426.41] et 36 de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (LPE) [RS
+814.01], [Teneur du 24. 6. 2009]
 arrête:
 I. Dispositions générales
 Art. 1 [Teneur du 29. 10. 2008]
@@ -47,7 +48,7 @@ LC) et être garanties en droit.
 lois citées ci-après et les textes d'application sont réservés:
 a
 
-pour l’accès: la loi sur les routes, [Teneur du 29. 10. 2008]
+pour l'accès: la loi sur les routes, [Teneur du 29. 10. 2008]
 
 b
 
@@ -57,7 +58,8 @@ eau pour la défense contre le feu; [Teneur du 25. 5. 2005]
 
 c
 
-la loi sur l'énergie [RSB 741.1] pour l'approvisionnement en énergie;
+la loi sur l'énergie [Abrogée par L cantonale du 15. 5. 2011 sur l'énergie (LCEn); RSB 741.1] pour
+l'approvisionnement en énergie;
 
 d
 
@@ -143,8 +145,8 @@ Art. 8
 Des voies de présélection, voies fléchées, etc. doivent être prévues uniquement si la difficulté particulière
 des conditions de circulation l'exige, notamment pour l'entrée et la sortie des bâtiments et installations qui
 provoquent un trafic inhabituellement important.
-Art. 9
 
+Art. 9
 2.4 Déclivité
 1 La déclivité des routes de desserte ne doit pas excéder 12 pour cent dans l'axe de la route. Le 2e alinéa
 
@@ -209,8 +211,8 @@ Art. 13 [Teneur du 25. 10. 2000]
 la protection particulière des paysages sont dressés par les services cantonaux spécialisés, en
 collaboration avec les communes. Avec l'accord des services spécialisés, les inventaires peuvent être
 dressés par les communes.
-2 Le recensement archéologique est effectué par le service spécialisé du canton.
 
+2 Le recensement archéologique est effectué par le service spécialisé du canton.
 3 Les inventaires désignent les objets pour lesquels l'inventaire a valeur d'inventaire cantonal (art. 22, 3e
 
 al. DPC [RSB 725.1]). Il s'agit notamment:
@@ -283,8 +285,8 @@ contiennent est mis à jour. Le cas échéant, il conviendra d’édicter une zo
 3 Si des plans et prescriptions communaux qui incluent le contenu d’inventaires au sens de l’article 10d,
 
 alinéa 1 LC sont abrogés, les derniers inventaires établis ou approuvés par l’office cantonal spécialisé
-compétent (art. 13a) sont valables jusqu’à l’entrée en vigueur d’inventaires mis à jour.
 
+compétent (art. 13a) sont valables jusqu’à l’entrée en vigueur d’inventaires mis à jour.
 Art. 13e [Introduit le 26. 10. 1994]
 3. Autres inventaires [Teneur du 25. 10. 2000]
 1 Les autres inventaires ou listes fédérales, cantonales et communales qui portent sur des objets relevant
@@ -356,10 +358,10 @@ installations qui servent à l'accomplissement d'importantes tâches publiques e
 peuvent être érigés que sur les lacs et rivières ou sur les zones riveraines protégées; ce sont par exemple
 les plages, les ports, les chemins de rives et les installations aménagées sur celles-ci, les digues, les
 installations destinées à l'utilisation de la force hydraulique, etc.
+
 2 Les eaux réservées aux projets de construction privés (art. 11, 2e al., lettre a, LC) sont assimilées à des
 
 zones au sens de l'article 18 de la loi sur l'aménagement du territoire [RS 700]. Les communes les
-
 désignent dans le plan de zones ou dans les plans de quartier; l'Office des affaires communales et de
 l'organisation du territoire les désigne lorsqu'il s'agit d'eaux échappant à la souveraineté communale; les
 services cantonaux intéressés doivent être consultés.
@@ -432,7 +434,6 @@ Art. 19
 
 des articles 19 et 20 de la loi sur les constructions [RSB 721.0] doivent être examinées sur la base du plan
 de quartier édicté à leur effet.
-
 2 Les dispositions du présent chapitre doivent être prises en considération dans les plans de quartier si
 
 possible, mais en tout cas lors de la procédure d'octroi du permis de construire.
@@ -511,9 +512,9 @@ topographie ou la présence d'autres bâtiments.
 4 Les principes à respecter pour le chauffage (mode, emplacement) doivent être fixés dans le règlement
 
 de quartier, conformément aux exigences de la législation sur l'énergie.
+
 Art. 23
 5. Maisons en terrasses
-
 1 Sont réputés maisons en terrasses les bâtiments contigus construits en gradins sur les pentes et
 
 comportant, vus depuis le bas de la pente, plus de deux bâtiments en gradins.
@@ -534,9 +535,9 @@ le nombre autorisé des gradins;
 
 d
 
-la hauteur autorisée de chaque bâtiment formant un gradin et le nombre de ses étages complets;
-pour le bâtiment formant le gradin le plus bas, une hauteur supplémentaire de 1 m côté aval est
-tolérée;
+la hauteur autorisée de chaque bâtiment formant un gradin et le nombre de ses étages entiers
+[Teneur du 25. 5. 2011] ; pour le bâtiment formant le gradin le plus bas, une hauteur
+supplémentaire de 1 m côté aval est tolérée;
 
 e
 
@@ -555,13 +556,14 @@ Art. 24
 
 magasins et qui offrent un large assortiment de marchandises appartenant à plusieurs branches
 commerciales.
-2 La surface de vente déterminante est égale à la surface brute au plancher de tous les locaux de vente.
+2 La surface de vente déterminante est égale à la surface utile principale, surface utile secondaire et
 
-En sont exclus les locaux des entreprises de service qui ne servent pas essentiellement à la vente, ainsi
-que les établissements de l'hôtellerie et de la restauration et les stations à essence. Sont compris pour
-moitié seulement les locaux de vente qui par rapport à leur surface attirent un nombre réduit de clients,
-comme les locaux d'exposition et de vente des magasins de meubles, et les locaux d'entreposage et de
-vente de plantes vertes et d'articles de jardinage.
+surface de construction [Teneur du 25. 5. 2011] de tous les locaux de vente. En sont exclus les locaux des
+entreprises de service qui ne servent pas essentiellement à la vente, ainsi que les établissements de
+l'hôtellerie et de la restauration et les stations à essence. Sont compris pour moitié seulement les locaux
+de vente qui par rapport à leur surface attirent un nombre réduit de clients, comme les locaux d'exposition
+et de vente des magasins de meubles, et les locaux d'entreposage et de vente de plantes vertes et
+d'articles de jardinage.
 Art. 25
 6.2 Principes
 6.2.1 Sauvegarde des principes applicables au milieu bâti
@@ -600,7 +602,6 @@ Art. 26
 intervalles brefs, est située à une distance n'excédant pas 300 m (longueur du chemin) et que les piétons
 peuvent y accéder sans danger, ou lorsque un service régulier de desserte est assuré en permanence
 entre le centre d'achat et la halte la plus proche.
-
 Art. 27
 6.2.3 Trafic des véhicules à moteur privés
 1 Le trafic des véhicules à moteur provoqué par le centre d'achat ne doit pas surcharger le réseau des
@@ -641,15 +642,15 @@ conformément aux dispositions applicables en la matière, sont réservées.
 
 Art. 29
 7. Autres bâtiments et installations de nature particulière
-Sont en outre réputés bâtiments et installations de nature particulière au sens de l'article 19, 1er alinéa de
-la loi sur les constructions [RSB 721.0]
+Sont en outre réputés bâtiments et installations de nature particulière au sens de l'article 19, alinéa 1 de la
+loi sur les constructions [RSB 721.0]
 a
 
 les tentes gonflables, lorsqu'elles doivent être montées pour une période durable hors des zones
 exclusivement industrielles ou artisanales, ou à plusieurs reprises au même endroit pour une
 période excédant trois mois au cours de l'année civile et lorsqu'elles recouvrent une surface
-supérieure à 200 m2 ou bien qu'elles ont une hauteur au sommet supérieure à la hauteur
-autorisée des bâtiments dans la zone concernée;
+supérieure à 200 m2 ou bien qu'elles ont une hauteur au sommet supérieure à la hauteur totale
+ou hauteur de la façade autorisée [Teneur du 25. 5. 2011] dans la zone concernée;
 
 b
 
@@ -675,10 +676,10 @@ pas.
 IVa. Enneigement technique [Introduit le 20. 9. 2000]
 Art. 29a [Introduit le 20. 9. 2000]
 1. Obligation d'édicter un plan
+
 1 L'enneigement technique d'une surface de plus de 5000 m2 ainsi que les modifications du terrain et les
 
 installations annexes nécessaires à l'enneigement requièrent une base dans un plan d'affectation.
-
 2 Les régions d’aménagement ou les conférences régionales [Teneur du 24. 10. 2007] indiquent dans des
 
 programmes, des plans sectoriels ou des plans directeurs de quelle manière les principes de
@@ -810,6 +811,7 @@ le territoire de la commune. La police cantonale signale à l'autorité communal
 illicites qu'elle a constatés et lui prête son concours pour rechercher l'auteur de l'infraction; la police
 cantonale doit en outre déposer plainte pénale lorsque se pose la question de l'illicéité d'un lieu de
 décharge.
+
 2 L'autorité communale invite l'auteur de l'infraction et le propriétaire foncier à faire disparaître
 
 immédiatement le lieu de décharge illicite, sous commination d'exécution par substitution.
@@ -881,11 +883,11 @@ Art. 40
 l'accès aux personnes non autorisées et qui dissimule, depuis l'extérieur, les vieux matériaux entreposés.
 La loi sur les routes [RSB 732.11] est réservée pour les clôtures se trouvant le long des routes publiques.
 [Teneur du 29. 10. 2008]
+
 2 Les emplacements où sont effectués des travaux pouvant polluer les eaux (vidange d'essence et d'huile,
 
 démontage de pièces de véhicules, compressage de carrosserie, etc.) doivent être situés sur un sol
 imperméable, équipé de séparateurs d'huile et d'essence, et placés sous toit.
-
 3 Si les impératifs de la protection des eaux le commandent, les parties du terrain destinées à
 
 l'entreposage temporaire des vieux matériaux doivent être recouvertes d'un revêtement imperméable et
@@ -947,14 +949,15 @@ L'accès ne doit pas passer par des halles de stationnement.
 destination. La Direction de la justice, des affaires communales et des affaires ecclésiastiques [Teneur du
 10. 11. 1993] publie des recommandations à cet égard.
 Art. 45
+
 3.2 Surface minimale
-1 La surface des places de jeux pour enfants doit correspondre à 15 pour cent au moins de la surface
+1 La surface des places de jeux pour enfants doit correspondre à 15 pour cent au moins de la surface utile
 
-brute au plancher des appartements familiaux.
-2 Pour la surface des aires de loisirs, il faut prévoir 5 pour cent de la surface brute au plancher de tous les
+principale et surface de construction [Teneur du 25. 5. 2011] des appartements familiaux.
+2 Pour la surface des aires de loisirs, il faut prévoir 5 pour cent de la surface utile principale et surface de
 
-appartements, mais au minimum 20m2 par maison locative [Teneur du 24. 6. 2009] , ou bien l'ajouter à la
-surface au sens du premier alinéa.
+construction [Teneur du 25. 5. 2011] de tous les appartements, mais au minimum 20m2 par maison locative
+[Teneur du 24. 6. 2009] , ou bien l'ajouter à la surface au sens du premier alinéa.
 3 L'autorité chargée de l'octroi du permis de construire peut – s'il reste établi que l'agencement des aires
 
 de loisirs et des places de jeux pour enfants sera adéquat – réduire équitablement la surface minimale
@@ -1004,14 +1007,17 @@ Art. 49 [Teneur du 22. 12. 1999]
 1 Le nombre de places de stationnement requises pour les véhicules à moteur et les cycles en vertu des
 
 articles 16 et 17 de la loi sur les constructions [RSB 721.0] se calcule sur la base des dispositions ci-après.
-2 Est réputée surface brute au plancher (SBP) celle qui est imputable conformément à l'article 93.
+2 La surface de plancher (SP) à partir de laquelle se calcule le nombre de places de stationnement
+
+comprend la surface utile principale et la surface de construction pour chaque logement. [Teneur du 25. 5.
+2011]
 3 Les places de stationnement aménagées sur du terrain ne faisant pas partie de l'immeuble doivent être
 
 garanties au moyen d'une opération au registre foncier. Les communes peuvent réglementer la garantie
 différemment.
+
 Art. 50 [Teneur du 22. 12. 1999]
 2. Véhicules à moteur
-
 2.1 Fourchette [Teneur du 22. 12. 1999]
 1 Le nombre de places de stationnement est limité par une fourchette à l'intérieur de laquelle il est
 
@@ -1038,9 +1044,11 @@ Art. 51 [Teneur du 22. 12. 1999]
 
 Nombre de logements
 
-SBP de 120 m² au plus
+SP [Teneur du 25. 5. 2011] de
+120 m² au plus
 
-SBP de plus de 120 m²
+SP [Teneur du 25. 5. 2011] de
+plus de 120 m²
 
 1
 
@@ -1074,14 +1082,10 @@ SBP de plus de 120 m²
 
 2 A partir de six logements, la fourchette est la suivante:
 
-par logement d'une SBP de 120 m² au plus
-
-0,75 à 1,25 place de stationnement
-
-par logement d'une SBP de plus de 120 m²
-
-1 à 2 places de stationnement
-
+par logement d'une SP [Teneur du 25. 5. 2011] de 0,75 à 1,25 place de stationnement
+120 m² au plus
+par logement d'une SP [Teneur du 25. 5. 2011] de 1 à 2 places de stationnement
+plus de 120 m²
 3 Les places de stationnement liées au logement se calculent séparément de celles qui sont destinées
 
 aux autres affectations au sens des articles 52 et 53.
@@ -1091,18 +1095,21 @@ Art. 52 [Teneur du 22. 12. 1999]
 
 Maximum
 Minimum
-
-(0,6 x SBP/n) + 5
-(0,45 x SBP/n) - 3
+Villes et agglomérations
+Autres zones
 
 Maximum
 Minimum
 
-(0,8 x SBP/n) + 5
-(0.6 x SBP/n) - 3
+(0,6 x SP [Teneur du 25. 5.
+2011]/n) + 5
+(0,45 x SP [Teneur du 25. 5.
+2011]/n) - 3
+(0,8 x SP [Teneur du 25. 5.
+2011]/n) + 5
+(0.6 x SP [Teneur du 25. 5.
+2011]/n) - 3
 
-Villes et agglomérations
-Autres zones
 Restaurants
 
 n = 15
@@ -1150,8 +1157,8 @@ Thoune (sans Goldiwil), Heimberg, Spiez (sans Einigen et Faulensee) ainsi que St
 
 a
 
-Lorsqu'un projet comprend plusieurs autres affectations, leurs SBP/n seront additionnées et le
-nombre de places de stationnement sera calculé à partir de cette somme.
+Lorsqu'un projet comprend plusieurs autres affectations, leurs SP [Teneur du 25. 5. 2011] /n seront
+additionnées et le nombre de places de stationnement sera calculé à partir de cette somme.
 
 b
 
@@ -1160,27 +1167,29 @@ néanmoins aménagé au moins une pour les autres affectations.
 
 4 Si une affectation n'est pas réglée par le 1er alinéa, la fourchette sera fixée selon le nombre probable de
 
-postes de travail ou de visiteurs ou à l'aide d'une autre base de calcul appropriée. Les normes de l'Union
-des professionnels suisses de la route peuvent être utilisées à titre de référence complémentaire.
+postes de travail ou de visiteurs ou à l'aide d'une autre base de calcul appropriée. Les normes de
+l'Association suisse des professionnels de la route et des transports (VSS) [Teneur du 25. 5. 2011] peuvent
+être utilisées à titre de référence complémentaire.
 Art. 53 [Teneur du 22. 12. 1999]
 2.4 Projets de grande envergure [Teneur du 22. 12. 1999]
 1 Le nombre de places de stationnement des projets de grande envergure dont les autres affectations
 
-donnent une somme de SBP/n supérieure à 200 est fixé en fonction des besoins de base et non pas à
-partir d'une fourchette.
-2 Les besoins de base se calculent à l'aide de la formule (0,25 X SBP/n) + 50.
+donnent une somme de SP [Teneur du 25. 5. 2011] /n supérieure à 200 est fixé en fonction des besoins de
+base et non pas à partir d'une fourchette.
+2 Les besoins de base se calculent à l'aide de la formule (0,25 X SP [Teneur du 25. 5. 2011] /n) + 50.
 3 Les règles suivantes assurent la coordination entre la fourchette au sens de l'article 52 et les besoins de
 
 base:
 a
 
 Il est en tout cas permis d'aménager un nombre de places équivalant au maximum résultant de
-SBP/n = 200 (125 dans les villes et agglomérations, 165 dans les autres zones).
+SP [Teneur du 25. 5. 2011] /n = 200 (125 dans les villes et agglomérations, 165 dans les autres
+zones).
 
 b
 
-Si le minimum résultant de SBP/n = 200 est supérieur aux besoins de base, il convient
-d'aménager au moins ce minimum de places de stationnement.
+Si le minimum résultant de SP [Teneur du 25. 5. 2011] /n = 200 est supérieur aux besoins de base,
+il convient d'aménager au moins ce minimum de places de stationnement.
 
 4 Des places supplémentaires aux besoins de base sont autorisées si le nombre prévisible de trajets
 
@@ -1197,8 +1206,8 @@ part du trafic motorisé individuel dû au travail par équipes,
 
 b
 
-nombre de postes de travail par rapport à la surface brute au plancher dans les entreprises
-industrielles de production ou dans les entrepôts,
+nombre de postes de travail par rapport à la surface de plancher [Teneur du 25. 5. 2011] dans les
+entreprises industrielles de production ou dans les entrepôts,
 
 c
 
@@ -1211,46 +1220,44 @@ Art. 54a [Introduit le 22. 12. 1999]
 cyclomoteurs:
 Logements
 
-par logement d'une SBP de 70
+par logement d'une SP [Teneur
+du 25. 5. 2011] de 70 m² au plus
+par logement d'une SP [Teneur
+du 25. 5. 2011] de plus de 70 m²
+
 2
-m² au plus
 3
-par logement d'une SBP de plus
-de 70 m²
 
 Industrie, artisanat, tertiaire,
 hôtels
 
-par 100 m² de SBP
-
-2
+par 100 m² de SP [Teneur du 25. 2
 
 Achats, loisirs, culture et
 restaurants
 
-par 100 m² de SBP
-
-3
+par 100 m² de SP [Teneur du 25. 3
 
 Hôpitaux, foyers
 
-par 100 m² de SBP
+par 100 m² de SP [Teneur du 25. 1
 
-1
+5. 2011]
+5. 2011]
+5. 2011]
 
 Ecoles
 
-par 100 m² de SBP
-
-10
+par 100 m² de SP [Teneur du 25. 10
+5. 2011]
 
 2 Les places de stationnement seront disposées de façon à pouvoir être atteintes par un chemin d'accès
 
 court et sûr. La moitié d'entre elles au moins seront couvertes.
-3 Il y a circonstances particulières justifiant une dérogation au nombre prévu par l’alinéa 1 lorsque,
+3 Il y a circonstances particulières justifiant une dérogation au nombre prévu par l'alinéa 1 lorsque,
 
 notamment, la part du trafic cycliste est nettement supérieure ou inférieure à la moyenne, par exemple en
-raison des affectations prévues ou de la topographie. Les normes de l’Association suisse des
+raison des affectations prévues ou de la topographie. Les normes de l'Association suisse des
 professionnels de la route et des transports (VSS) peuvent être appliquées à titre complémentaire. [Teneur
 du 24. 6. 2009]
 
@@ -1297,6 +1304,7 @@ Art. 57
 1 Les règles de l'art reconnues doivent être observées lors de la construction des bâtiments et
 
 installations. Ni les travaux de construction, ni la présence ou l'exploitation de bâtiments et d'installations
+
 ne doivent constituer un danger pour les personnes et les choses.
 2 Les dispositions de la présente ordonnance, les prescriptions de la législation spéciale ainsi que les
 
@@ -1360,6 +1368,7 @@ toilettes.
 permis de construire.
 X. Hygiène
 Art. 62
+
 1. Principe; prescriptions déterminantes
 1 Les bâtiments et installations, s'ils sont utilisés correctement, ne doivent pas nuire à la santé des
 
@@ -1439,7 +1448,6 @@ plancher imputable (3e al.) et sur la moitié au moins pour les maisons familial
 3 La surface au plancher des locaux d'habitation, pièces réservées aux travaux ménagers exceptées, doit
 
 être de 8 m2 au moins; les parties des pièces ayant une hauteur libre inférieure à 1,5 m ne sont pas
-
 imputables.
 Art. 68
 4. Cuisines
@@ -1492,6 +1500,7 @@ du 26. 2. 2003] sont réservées.
 Art. 71
 2. Logements d'ouvriers sur les chantiers
 2.1 Exigences générales
+
 1 Les logements d'ouvriers sur les chantiers (baraquements) doivent être suffisamment isolés contre
 
 l'humidité, le froid et le bruit; ils doivent pouvoir être aérés convenablement et être parfaitement éclairés et
@@ -1504,7 +1513,6 @@ exigences que les baraquements.
 3 Si des circonstances particulières le justifient (p. ex. travaux de génie civil avec chantier itinérant,
 
 construction d'ouvrages de protection contre les avalanches et les chutes de pierres, endiguement de
-
 torrents), l'autorité de police des constructions peut accorder des dérogations aux dispositions relatives
 aux logements d'ouvriers sur les chantiers.
 4 Les logements d'ouvriers sur les chantiers doivent être tenus constamment propres. Ils ne doivent pas
@@ -1521,8 +1529,8 @@ baraquements ou des locaux de séjour doivent être mis à la disposition des ou
 prescriptions ci-après:
 a
 
-la hauteur moyenne des locaux doit être au minimum de 2,2 m et la surface au plancher de 1,5
-m2 par ouvrier;
+le vide d'étage [Teneur du 25. 5. 2011] des locaux doit être au minimum de 2,2 m et la surface au
+plancher de 1,5 m2 par ouvrier;
 
 b
 
@@ -1596,7 +1604,6 @@ chantier.
 4 Les dispositions de la législation sur l'hôtellerie et la restauration sont réservées.
 
 Art. 75
-
 4. Equipement du chantier
 4.1 Généralités
 1 Les chantiers et les dépôts de matériaux ainsi que les lieux de décharge et d'extraction de matériaux
@@ -1678,7 +1685,6 @@ Art. 78
 
 faire l'objet de toutes les mesures requises pour la sécurité et l'hygiène des ouvriers. Les articles 57 et 62
 sont applicables par analogie. En outre, les dispositions ci-après doivent être respectées.
-
 2 Les personnes qui sont visiblement sous l'influence de l'alcool ou de narcotiques et qui de ce fait
 
 s'exposent ou exposent autrui à des dangers ne peuvent être employées sur les chantiers ou ne peuvent
@@ -1748,7 +1754,6 @@ secours sont disponibles en permanence. L'autorité de police des constructions 
 mesures plus sévères.
 Art. 83
 5.6 Travaux de démolition et d'excavation
-
 1 Les travaux de démolition et d'excavation ne peuvent être exécutés que sous la direction de
 
 spécialistes, une fois toutes les mesures de précaution respectées.
@@ -1810,6 +1815,7 @@ réservée.
 
 appartements ou sur les locaux de travail principaux (art. 63, 2e al.), et qui sont situés aux étages
 desservis par l'ascenseur, doivent aussi être accessibles en fauteuil roulant; les portes doivent avoir au
+
 minimum 80 cm de largeur.
 Art. 87
 3. Bâtiments et installations ouverts au public
@@ -1968,6 +1974,7 @@ il reste un nombre de trajets suffisant dans le crédit global pour les sites d�
 2 L’attribution d’un crédit de trajets au sens de l’alinéa1 est exclu pour des affectations liées aux achats ou
 
 aux loisirs dans les sites prévus à l’article 91d.
+
 Art. 91d [Introduit le 24. 6. 2009]
 4. Sites dans les agglomérations de Berne, Bienne et Thoune
 L’autorité d’édiction du plan d’affectation ou l’autorité d’octroi du permis de construire attribue un crédit de
@@ -2026,188 +2033,31 @@ Art. 92
 
 spéciales au sens du 2e alinéa, par les mesures de police des constructions (distances, dimensions des
 bâtiments) en vigueur pour le terrain à bâtir. Les dispositions s'opposant dans tous les cas à cette
-affectation, en particulier l'article 9, 2e alinéa de la loi sur les constructions [RSB 721.0] et l'article 12 de la
-présente ordonnance, sont réservées.
-2 Les communes peuvent définir le degré de l'affectation autorisée en matière de construction par des
+affectation, en particulier l'article 10b de la loi sur les constructions [RSB 721.0], [Teneur du 25. 5. 2011]
+sont réservées.
+2 Les communes peuvent définir le degré de l'affectation autorisée en matière de construction par [Alinéa
 
-prescriptions spéciales, notamment par
+2 selon teneur du 25. 5. 2011]
+
 a
 
-l'indice d'utilisation (surface brute au plancher par rapport à la surface du bien-fonds
-conformément à l'art. 93);
+l'indice brut d'utilisation du sol,
 
 b
 
-l'indice de surface bâtie (part en pour cent de la surface du bien-fonds pouvant être construite audessus du sol conformément à l'art. 96 [Teneur du 24. 6. 2009] );
+l'indice de masse,
 
 c
 
-l'indice du volume bâti (espace transformé par rapport à la surface du bien-fonds). Il est du
-ressort de la commune d'en décrire les modalités de détail.
-
-Art. 93
-1.2 Indice d'utilisation
-1.2.1 Définition et calcul
-1 L'indice d'utilisation est le rapport numérique entre la surface brute au plancher imputable et la surface
-
-de terrain imputable.
-2 La surface brute au plancher imputable est égale à la surface totale de tous les étages au-dessus et au-
-
-dessous du sol, murs et parois dans leur section horizontale compris, qui servent à l'habitation ou à
-
-l'artisanat, ou qui sont utilisables à cet effet. Ne sont pas comptés:
-a
-
-les caves et les greniers dépendant des logements, dans la mesure où ils ne sont pas utilisables
-comme locaux d'habitation ou de travail (art. 61);
-
-b
-
-les galeries sous toit qui appartiennent à un espace habitable, dans la mesure où elles ne
-desservent aucune pièce dont la surface est imputable;
-
-c
-
-les chaufferies, caves à charbon, locaux abritant des citernes, locaux pour accumulateurs
-d'énergie et buanderies;
+l'indice d'occupation du sol,
 
 d
 
-les salles des machines pour les ascenseurs, les installations de ventilation et de climatisation;
+l'indice de surface verte.
 
-e
+Art. 93 à 98
 
-les parkings couverts ou réduits pour véhicules à moteur, bicyclettes et voitures d'enfants servant
-à tous les habitants, visiteurs et employés, ainsi que les locaux communautaires des maisons
-locatives et des ensembles d'habitation;
-
-f
-
-les aires de circulation telles que couloirs, escaliers et ascenseurs qui desservent exclusivement
-des locaux dont la surface n'est pas imputable et, de plus, lorsque l'entrée est située au sous-sol,
-la zone d'entrée avec les escaliers conduisant à l'étage supérieur, dans la mesure où le sous-sol
-n'abrite aucun local d'habitation et de travail au sens de l'article 63;
-
-g
-
-les terrasses sur le toit ouvertes sur un côté au moins ou les coins-jardins offrant des places
-assises; [Teneur du 24. 6. 2009]
-
-h
-
-les balcons en saillie ou encastrés dans la façade qui sont communs à un étage, dans la mesure
-où ils ne servent pas de galeries extérieures d'accès (unique) aux différents appartements;
-
-i
-
-les entrepôts artisanaux souterrains qui ne sont ni ouverts au public, ni dotés de places de travail;
-
-k
-
-dans les pièces mansardées, la surface au-dessus de laquelle la hauteur est inférieure à 1,5 m.
-
-3 La surface de terrain imputable est égale à la surface des biens-fonds ou des parties de biens-fonds qui
-
-ont fait l'objet de la demande de permis de construire, mais qui n'ont pas encore été affectés à la
-construction. On y ajoute la surface des routes contiguës de l'équipement de détail, dans la mesure où
-elles ont été distraites du terrain à bâtir et si, au moment du dépôt de la demande de permis de construire,
-il ne s'est pas écoulé plus de dix ans depuis la distraction. Ne sont pas comptées:
-a
-
-la surface des routes de l'équipement de base qui est déterminée dans un plan de quartier ou
-dans un plan de routes ou pour laquelle le plan correspondant a fait l'objet d'un dépôt public;
-
-b
-
-la forêt et les eaux;
-
-c
-
-les parties de biens-fonds attribuées à un autre mode d'affectation.
-
-4 Dans leurs prescriptions, les communes peuvent prévoir que les espaces verts et les espaces d'utilité
-
-publique seront imputables, dans la mesure où ils servent à la détente.
-Art. 94
-1.2.2 Transfert de l'affectation
-1 Les propriétaires fonciers concernés peuvent convenir par contrat constitutif de servitude que
-
-l’affectation d’un bien-fonds qui n’a pas encore été mise à profit est transférée au terrain à bâtir. Le
-transfert n’est néanmoins autorisé qu’entre des biens-fonds directement contigus de la même zone (même
-type d’affectation et même degré d’affectation). [Teneur du 24. 6. 2009]
-2 Le transfert d’affectation n’est pas admissible lorsqu’un des biensfonds, ou les deux, sont inclus dans un
-
-plan de quartier. [Teneur du 24. 6. 2009]
-3 La réquisition d'inscription du contrat constitutif de servitude doit être déposée au registre foncier avant
-
-le début des travaux. [Anciens alinéas 2 à 4]
-4 La commune doit consigner le transfert de l'affectation au cadastre d'utilisation (art. 95) ou, à défaut,
-
-dans un registre particulier des transferts d'affectation. [Anciens alinéas 2 à 4]
-5 Le transfert de l'affectation au sens du premier alinéa ne nécessite l'octroi d'aucune dérogation. [Anciens
-
-alinéas 2 à 4]
-
-Art. 95
-1.2.3 Cadastre d'utilisation
-1 Le cadastre d'utilisation est la liste des affectations mises à profit et des transferts d'affectation dans la
-
-zone à bâtir.
-
-2 Il doit se présenter sous la forme de feuillets correspondant aux biens-fonds et faisant apparaître la
-
-charge ou le privilège de chaque bien-fonds qui fait l'objet d'un transfert de l'affectation. Il doit être mis à
-jour au fur et à mesure et complété par un plan de situation.
-3 Le cadastre d'utilisation est public et doit pouvoir être consulté par tous les intéressés.
-
-Art. 96
-1.3 Indice de surface bâtie
-1 L'indice de surface bâtie indique quelle partie d'un bien-fonds peut être construite au-dessus du sol (y
-
-compris les bâtiments attenants et annexes). Il peut être déterminé séparément pour les bâtiments
-principaux et pour les annexes.
-2 La surface déterminante du bien-fonds est calculée conformément à l'article 93, 3e alinéa.
-3 Les parties de biens-fonds comportant des bâtiments souterrains sont réputées non bâties dans la
-
-mesure où les bâtiments n'affleurent pas et où on ne remarque essentiellement que leur accès et leur
-entrée.
-Art. 97
-2. Hauteur des bâtiments; mesurage
-1 Lorsque la hauteur des bâtiments doit être mesurée à partir du sol naturel, est réputé tel le terrain ainsi
-
-qu'il se présentait avant le début des travaux. Les 2e et 3e alinéas sont réservés.
-2 Si la surface du terrain à bâtir a manifestement été surélevée par des remblais, la hauteur des bâtiments
-
-doit être mesurée
-a
-
-à partir du terrain initial, si le permis de construire prévoit une réserve de ce type pour le
-remblayage;
-
-b
-
-pour les clôtures, murs de soutènement et autres entre des biens-fonds remblayés des deux
-côtés, à partir du nouveau niveau le plus bas;
-
-c
-
-et au surplus, à partir du niveau correspondant au mouvement naturel du sol aux alentours.
-
-3 Si le terrain est creusé, les mesures sont effectuées à partir du nouveau niveau s'il est situé plus bas
-
-que le terrain initial.
-4 Si le toit est habillé après coup d'une isolation extérieure, la forme initiale du toit reste déterminante pour
-
-le mesurage de la hauteur des bâtiments.
-Art. 98
-3. Distances entre les bâtiments; mesurage
-1 Pour déterminer les distances entre les bâtiments, on mesure l'écart entre les surfaces extérieures des
-
-ouvrages de maçonnerie brute et, en cas d'isolation extérieure, l'écart entre les surfaces extérieures du
-matériau isolant.
-2 Si l'isolation extérieure est effectuée après coup, l'ouvrage de maçonnerie brute initial reste déterminant
-
-pour le mesurage de la distance entre les bâtiments.
+... [Abrogés le 25. 5. 2011]
 Art. 99
 ... [Abrogé le 26. 10. 1994]
 Art. 100
@@ -2268,6 +2118,7 @@ permis de construire (art. 37, lit. c LC [RSB 721.0]).
 3 Il est le service compétent de la Direction de la justice, des affaires communales et des affaires
 
 ecclésiastiques [Teneur du 25. 5. 2005]
+
 a
 
 pour dresser la liste des services spécialisés cantonaux selon l'article 22, 1er alinéa du décret
@@ -2354,6 +2205,7 @@ remplies pour les ayants cause également; au besoin, elle entend préalablement
 5 Les décisions rendues selon le 4e alinéa peuvent être attaquées au même titre que celles qui portent sur
 
 l'octroi du permis de construire. [Teneur du 26. 10. 1994]
+
 Art. 106
 ... [Abrogé le 26. 10. 1994]
 Art. 107
@@ -2368,7 +2220,6 @@ dispositions de la présente ordonnance, et le cas échéant, de les faire exéc
 46 ss de la loi sur les constructions [RSB 721.0]).
 Art. 108
 9. Infractions, peines [Ancien titre marginal 8]
-
 1 Les infractions aux dispositions de la présente ordonnance sont punies d'une amende de 10 000 francs
 
 au plus. Dans les cas graves, l'amende peut être portée à 40 000 francs au plus. Dans les cas de peu de
@@ -2421,6 +2272,7 @@ périmètre pris en compte.
 
 spécialisés qui sont concernés afin qu'ils lui communiquent leurs consignes dans un délai d'un mois; il
 coordonne ensuite les informations et les transmet à l'autorité chargée de l'aménagement.
+
 Art. 110
 1.3 Entrée en vigueur; droit à la consultation [Teneur du 10. 6. 1998]
 1 Les plans et prescriptions des communes et des régions d’aménagement ou des conférences
@@ -2505,6 +2357,7 @@ directeur et le rapport technique en six exemplaires chacun à l'Office des affa
 l'organisation du territoire [Teneur du 10. 11. 1993] pour approbation.
 Art. 113
 2.2 Plans directeurs régionaux
+
 1 Les projets de plan directeur de la région d’aménagement ou de la conférence régionale [Teneur du 24.
 
 10. 2007] doivent être adressés, accompagnés des rapports techniques ainsi que du rapport sur
@@ -2520,7 +2373,6 @@ Art. 114
 ... [Abrogé le 25. 5. 2005]
 Art. 115
 2.4 Modification des plans directeurs
-
 1 Les plans directeurs des communes et des régions d’aménagement ou des conférences régionales
 
 [Teneur du 24. 10. 2007] peuvent faire l'objet de modifications, si le changement des circonstances ou des
@@ -2569,6 +2421,7 @@ l'ombragement et l'utilisation.
 à certains documents ou en exiger d'autres (p. ex. maquettes ou montages-photo) et prescrire la pose de
 profils. Si la nécessité de procéder à l'examen préalable en temps utile l'exige, il peut également réclamer
 des exemplaires supplémentaires des documents à lui adresser.
+
 4 Il examine
 
 a
@@ -2593,7 +2446,6 @@ Art. 119
 
 de ces projets (longueur, largeur et hauteur) doivent être marquées sur le terrain par des gabarits au
 moment de la mise à l'enquête publique. L'article 122b est réservé. [Teneur du 26. 10. 1994]
-
 2 Les routes dont la construction est projetée doivent être piquetées sur le terrain lors du dépôt du plan de
 
 route ou du projet de construction. Les cotes de hauteur doivent au besoin être marquées.
@@ -2649,6 +2501,7 @@ procédure de participation conformément à l'article 58 de la loi sur les cons
 2 Il dépose publiquement, dans les communes de la région concernée, les projets de plans de quartier
 
 cantonaux mis au point à l'issue de la procédure de participation et mène les pourparlers sur les
+
 oppositions.
 3 La Direction de la justice, des affaires communales et des affaires ecclésiastiques statue en matière de
 
@@ -2735,7 +2588,6 @@ alinéas 1 à 6]
 Art. 122b [Introduit le 26. 10. 1994]
 6. Plan de quartier ayant valeur de permis de construire
 Pour qu'un plan de quartier ait valeur de permis de construire général ou ordinaire au sens de l'article 88,
-
 alinéa 6 [Teneur du 24. 6. 2009] de la loi sur les constructions [RSB 721.0], il convient de respecter, en plus
 des dispositions des articles 45 et 46 du décret concernant la procédure d'octroi du permis de construire
 [RSB 725.1] , les prescriptions suivantes dans le cadre de la procédure de son édiction: [Teneur du 25. 5.
@@ -2870,6 +2722,7 @@ BL 1993/268; en vigueur dès le 1. 1. 1993
 10.11.1993 O
 BL 1993/725; en vigueur dès le 1. 1. 1994
 29.6.1994 O
+
 ROB 94–66 (art. 12); O sur l'aménagement de places de stationnement dans les secteurs concernés par
 les plans de mesures de protection de l'air; en vigueur dès le 1. 1. 1994
 26.10.1994 O
@@ -2883,7 +2736,6 @@ spécialisé et après leur publication, qui mentionnera également la qualité 
 sens de l'article 13a, 2e alinéa de la présente ordonnance.
 Les 3e, 4e et 5e alinéas de l'article 13a de la présente ordonnance sont applicables à la
 procédure d'approbation et à la procédure de recours.
-
 2. Programmes d'équipement des zones à bâtir existantes
 Le programme d'équipement des zones à bâtir déjà créées le 1er janvier 1995 doit être établi
 dans un délai de trois ans. Il est soumis à l'approbation du corps électoral, qui doit être informé
@@ -2922,6 +2774,7 @@ monuments historiques, des objets archéologiques et des objets relevant de la p
 particulière des paysages (art. 64a LC) s'appliquent en principe aussi au-delà de 2004. Ils
 peuvent être complétés par de nouveaux inventaires qui seront intégrés aux plans et
 prescriptions lors de la prochaine révision de ces derniers.
+
 3. Clôture des inventaires
 Si les projets de recensement architectural sont publiés avant le 31 décembre 2004
 conformément à l'article 13a, 1er alinéa, les monuments historiques seront considérés comme
@@ -2937,7 +2790,6 @@ l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 4. 2005
 25.5.2005 O
 ROB 05–59; en vigueur dès le 1. 8. 2005
 26.10.2005 O
-
 ROB 05–129 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et
 de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
 24.10.2007 O
@@ -2962,3 +2814,6 @@ plan de zones sous forme numérique pour approbation.
 14.10.2009 O
 ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administration cantonale décentralisée;
 en vigueur dès le 1. 1. 2010
+25.5.2011 O
+ROB 11–55 (art. 35); O sur les notions et les méthodes de mesure dans le domaine de la construction
+(ONMC); en vigueur dès le 1. 8. 2011
