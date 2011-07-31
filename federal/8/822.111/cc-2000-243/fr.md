@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordonnance 1 du 10 mai 2000 relative à la loi sur le travail (OLT 1)"
 short: "OLT 1"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20100801-fr-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20110801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi sur le travail
 822.111
 
 (OLT 1)
-du 10 mai 2000 (Etat le 1er août 2010)
+du 10 mai 2000 (Etat le 1er août 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 40 de la loi du 13 mars 1964 sur le travail (loi, LTr)1,
@@ -230,8 +230,7 @@ conclu un accord de siège;
 
 d.
 
-le personnel de l’administration publique d’un Etat étranger et des entreprises étrangères concessionnaires de transports ferroviaires, maritimes et
-aériens, sous réserve des dérogations résultant d’accords internationaux.
+le personnel de l’administration publique d’un Etat étranger et des entreprises étrangères concessionnaires de transports ferroviaires, maritimes et aériens, sous réserve des dérogations résultant d’accords internationaux.
 
 2 Le Secrétariat d’Etat à l’économie (office fédéral) dresse, en accord avec la Direction du droit international public du Département fédéral des affaires étrangères, la
 liste des organisations qui remplissent les conditions fixées à l’al. 1, let. b et c.
@@ -648,8 +647,7 @@ l’entreprise, directement provoquées par un cas de force majeure;
 
 e.
 
-nécessité de parer ou de remédier à des perturbations dans l’approvisionnement en énergie ou en eau ainsi que dans la circulation des transports
-publics ou privés;
+nécessité de parer ou de remédier à des perturbations dans l’approvisionnement en énergie ou en eau ainsi que dans la circulation des transports publics ou privés;
 
 f.
 
@@ -724,8 +722,7 @@ Indispensabilité du travail de nuit et du dimanche
 peuvent être interrompus ou reportés, notamment en raison:
 a.
 
-des inconvénients majeurs et inacceptables que leur interruption ou leur
-report comporterait pour la production et le produit du travail ou les installations de l’entreprise;
+des inconvénients majeurs et inacceptables que leur interruption ou leur report comporterait pour la production et le produit du travail ou les installations de l’entreprise;
 
 b.
 
@@ -879,11 +876,11 @@ a.
 lorsqu’il s’agit d’un travail de nuit pour lequel il n’existe pas de travail de
 jour et du soir correspondant; ou
 
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3111).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3111).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3111).
 
 13
@@ -893,8 +890,7 @@ b.
 
 Protection des travailleurs
 
-lorsqu’il n’est pas possible de recruter sur le marché du travail habituel suffisamment de personnel qualifié pour constituer des équipes travaillant en
-alternance. 12
+lorsqu’il n’est pas possible de recruter sur le marché du travail habituel suffisamment de personnel qualifié pour constituer des équipes travaillant en alternance. 12
 
 3 Les travailleurs occupés de nuit selon l’al. 2:
 
@@ -943,8 +939,7 @@ supplémentaire
 1 Le temps de repos supplémentaire selon l’art. 17b, al. 3, let. a et b, de la loi n’est
 
 pas dû lorsque la durée maximale du travail hebdomadaire fixée par le système
-d’organisation du temps de travail propre à l’entreprise n’excède pas, pour un
-emploi à temps complet:
+d’organisation du temps de travail propre à l’entreprise n’excède pas, pour un emploi à temps complet:
 
 12
 
@@ -959,7 +954,7 @@ b.
 
 36 heures, pauses déduites, en cas de semaine de quatre jours.
 
-Introduit par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3111).
 
 O 1 relative à la loi sur le travail
@@ -1013,9 +1008,9 @@ Travail en équipes
 Travail en équipes et rotation des équipes
 (art. 25, 6, al. 2, et 26, LTr)
 
-1 Il y a travail en équipes lorsque deux ou plusieurs groupes de travailleurs se
+1 Il y a travail en équipes lorsque deux ou plusieurs groupes de travailleurs se re-
 
-relayent dans un ordre échelonné et alternant à un même poste de travail d’après un
+layent dans un ordre échelonné et alternant à un même poste de travail d’après un
 horaire déterminé.
 2 L’aménagement du travail en équipes prend en considération les connaissances
 
@@ -1044,8 +1039,7 @@ b. 14 la rotation des équipes s’effectue du matin vers le soir, et du soir ve
 (rotation vers l’avant); la rotation en sens inverse est admise à titre exceptionnel si la majorité des travailleurs concernés en font la demande par écrit;
 c.
 
-le travail supplémentaire au sens de l’art. 25 n’est admis que les jours ouvrables ordinairement chômés, pour autant qu’ils ne coïncident pas avec une
-période de repos ou de repos compensatoire légale.
+le travail supplémentaire au sens de l’art. 25 n’est admis que les jours ouvrables ordinairement chômés, pour autant qu’ils ne coïncident pas avec une période de repos ou de repos compensatoire légale.
 
 Art. 35
 
@@ -1099,9 +1093,9 @@ le dimanche à 23 h, le nombre de dimanches de repos peut être abaissé:
 
 16
 
-Nouvelle teneur selon le ch. I de l'O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 5181).
-Nouvelle teneur selon le ch. I de l'O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 5181).
 
 O 1 relative à la loi sur le travail
@@ -1273,8 +1267,7 @@ la confirmation du consentement du travailleur;
 
 f.
 
-le résultat de l’examen médical concernant l’aptitude du travailleur, pour
-autant qu’il soit prévu par la loi ou par l’ordonnance;
+le résultat de l’examen médical concernant l’aptitude du travailleur, pour autant qu’il soit prévu par la loi ou par l’ordonnance;
 
 g.
 
@@ -1930,8 +1923,7 @@ veiller à l’uniformité de l’application du droit;
 
 b.
 
-d’assurer la formation continue et le perfectionnement professionnel des
-autorités d’exécution;
+d’assurer la formation continue et le perfectionnement professionnel des autorités d’exécution;
 
 c.
 
@@ -2001,11 +1993,6 @@ O 1 relative à la loi sur le travail
 
 des, permis et approbations.
 Art. 7622
-
-Compétences territoriales des inspections fédérales
-
-Le Département fédéral de l’économie attribue aux inspections fédérales les régions
-qui relèvent de leurs compétences au sens de l’art. 42, al. 4, de la loi.
 Art. 77
 
 Décisions de l’office fédéral et mesures compensatoires
@@ -2025,7 +2012,7 @@ appliquer la loi et donner confirmation des mesures prises.
 
 tion du délai imparti, l’office fédéral ordonne l’exécution aux frais de l’employeur et
 sous réserve de sanctions pénales.
-4 ...23
+4 …23
 
 Art. 78
 
@@ -2048,31 +2035,30 @@ Attributions
 1 Pour autant que l’exécution de la loi et des ordonnances ne soit pas réservée à la
 
 Confédération, elle incombe aux autorités cantonales, qui sont notamment chargées:
-a
 
 22
 23
 
+a
+
 d’effectuer dans les entreprises les contrôles nécessaires pour s’assurer de
 l’observation des prescriptions de la loi et des ordonnances;
 
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1347).
+b.
+
+de conseiller, en matière d’application de la loi et des ordonnances, les employeurs, travailleurs, maîtres d’ouvrage, planificateurs et autres personnes
+chargées de tâches prévues par la loi;
+
+Abrogé par le ch. I de l’O du 6 juillet 2011, avec effet au 1er août 2011 (RO 2002 1347).
 Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 29
 
 822.111
+c.
 
 Protection des travailleurs
-
-b.
-
-de conseiller, en matière d’application de la loi et des ordonnances, les
-employeurs, travailleurs, maîtres d’ouvrage, planificateurs et autres personnes chargées de tâches prévues par la loi;
-
-c.
 
 d’informer les employeurs, les travailleurs, leurs organisations, ainsi que les
 autres organisations professionnelles ou services intéressés sur les questions
@@ -2114,8 +2100,7 @@ Communication et présentation de rapports
 
 a.
 
-la composition des autorités d’exécution et les autorités de recours qu’ils
-désignent, conformément à l’art. 41, al. 1, de la loi;
+la composition des autorités d’exécution et les autorités de recours qu’ils désignent, conformément à l’art. 41, al. 1, de la loi;
 
 b.
 
@@ -2128,53 +2113,54 @@ les ordonnances cantonales d’exécution ainsi que toutes leurs modifications;
 
 d.
 
-les décisions concernant les mesures d’ordre administratif, les décisions
-pénales et les ordonnances de non-lieu en version intégrale et motivée.
+les décisions concernant les mesures d’ordre administratif, les décisions pénales et les ordonnances de non-lieu en version intégrale et motivée.
 
-2 Les
+2 Les cantons communiquent annuellement à l’office fédéral les données que re-
 
-cantons communiquent annuellement à l’office fédéral les données que
-requiert l’établissement du rapport à l’intention de l’Organisation internationale du
+quiert l’établissement du rapport à l’intention de l’Organisation internationale du
 travail et celles qui sont nécessaires à l’exercice de la haute surveillance.
-
 3 Les données que requiert l’office fédéral sont communiquées dans les trois mois
 
 qui suivent l’année de référence.
-
-30
-
-O 1 relative à la loi sur le travail
-
-822.111
-
 4 L’autorité cantonale envoie à l’office fédéral un exemplaire des permis concernant
 
 la durée du travail qu’elle a délivrés et l’informe des décisions et mesures prises en
 vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.24
 
+24
+
+30
+
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1347).
+
+O 1 relative à la loi sur le travail
+
 Section 3
+
+822.111
 
 Commission fédérale du travail
 
 Art. 81
 (art. 43 LTr)
-1 La Commission fédérale du travail se compose de 24 membres dont:
+1 La Commission fédérale du travail se compose de 19 membres, dont:
 
 a.
 
-trois représentent les cantons;
+deux représentent les cantons;
 
 b.
 
-trois représentent la science;
+deux représentent la science;
 
 c.
 
-huit représentent les associations patronales, et huit les associations de travailleurs;
+sept représentent les associations patronales, et sept les associations de travailleurs;
 
 d.
 
-deux représentent les organisations féminines.
+un représente les organisations féminines.25
 
 2 Le directeur en charge de la Direction du travail du Secrétariat d’Etat à l’économie
 
@@ -2205,9 +2191,10 @@ de la Commission fédérale du travail ainsi qu’aux experts consultés et aux 
 2 Les experts ou inspecteurs spécialisés auxquels il est fait appel sont informés par
 
 écrit de leur obligation de garder le secret à l’égard de tiers.
-24
 
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+25
+
+Nouvelle teneur selon le ch. I de l’O du 6 juillet 2011, en vigueur depuis 1er août 2011
 (RO 2002 1347).
 
 31
@@ -2258,7 +2245,7 @@ Section 2
 
 Systèmes d’information et de documentation
 
-Art. 8525
+Art. 8526
 
 Système d’information et de documentation de la Confédération
 (art. 44b LTr, art. 96 LAA)
@@ -2267,7 +2254,7 @@ Système d’information et de documentation de la Confédération
 
 tion, un système d’information et de documentation automatisé pour:
 
-25
+26
 
 32
 
@@ -2279,7 +2266,7 @@ b.
 
 les procédures d’approbation des plans selon l’art. 7, al. 4, de la loi;
 
-Nouvelle teneur selon le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juin 2009
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 2399).
 
 O 1 relative à la loi sur le travail
@@ -2341,7 +2328,7 @@ d.
 des décisions, des analyses de risques, des expertises, des dénonciations et
 des sanctions pénales.
 
-Art. 8626
+Art. 8627
 
 Systèmes d’information et de documentation des cantons
 (art. 44b LTr)
@@ -2353,7 +2340,7 @@ d’exécution, un système d’information et de documentation sur les entrepri
 industrielles.
 2 Le système contient pour chaque entreprise industrielle:
 
-26
+27
 
 a.
 
@@ -2368,13 +2355,13 @@ c.
 
 les plans, les descriptifs de plans, les approbations des plans et les autorisations d’exploiter.
 
-Nouvelle teneur selon le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juin 2009
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 2399).
 
 33
 
 822.111
-Art. 8727
+Art. 8728
 
 Protection des travailleurs
 
@@ -2425,11 +2412,11 @@ Disposition pénale
 La poursuite pénale pour violation de la protection des données ou infraction à
 l’obligation de renseigner est régie par la loi fédérale du 19 juin 1992 sur la protection des données.
 
-27
+28
 
 34
 
-Nouvelle teneur selon le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juin 2009
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 2399).
 
 O 1 relative à la loi sur le travail
@@ -2443,7 +2430,7 @@ Dispositions finales
 Abrogation du droit en vigueur
 
 Art. 91
-L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail28 est abrogée.
+L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail29 est abrogée.
 
 Section 2
 
@@ -2456,7 +2443,7 @@ droit
 
 Les permis concernant la durée de travail délivrés sur la base de l’ancienne loi conserveront leur validité jusqu’à leur expiration, sans excéder toutefois la date du
 31 mars 2003.
-Art. 9329
+Art. 9330
 
 Section 3
 
@@ -2468,11 +2455,11 @@ Art. 94
 
 des données (art. 83 à 91) entrent en vigueur simultanément avec la loi fédérale du
 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement
-de données personnelles30.
+de données personnelles31.
 
-28
 29
 30
+31
 
 [RO 1966 85 1587 ch. II, 1969 81 ch. II let. E ch. 1 376, 1972 880, 1974 1817,
 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 al. 1 ch. 8]
@@ -2578,8 +2565,7 @@ Protection des travailleurs
 Travail de nuit et du dimanche pour le creusement et les tâches imposées par la
 sécurité.
 15. Industrie horlogère
-Travail une partie du dimanche pour le contrôle des mouvements d’horlogerie
-mécaniques ou automatiques, leur réglage ultérieur, ainsi que pour la vérification des
+Travail une partie du dimanche pour le contrôle des mouvements d’horlogerie mécaniques ou automatiques, leur réglage ultérieur, ainsi que pour la vérification des
 chronomètres.
 16. Industrie électronique
 Travail de nuit et du dimanche pour la production de circuits intégrés (microélectronique).
