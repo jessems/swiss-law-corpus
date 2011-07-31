@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "811.621"
 title: "Vollziehungsverordnung zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2009-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/811.621/versions/878/show_as_json"
+version: "2011-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/811.621/versions/1112/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/998"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung zur Bundesgesetzgebung über die in die Schweiz entsandte
 
 (VEA)
 
-Vom 15.10.2003 (Stand 01.09.2009)
+Vom 15.10.2003 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -43,7 +43,7 @@ beschliesst:
 <sup>3</sup> Der Kommission gehören von Amtes wegen als stimmberechtigte Mitglieder an
 
 - a) die Vorsteherin beziehungsweise der Vorsteher des Departements Volkswirtschaft und Inneres,
-- b) die Leiterin beziehungsweise der Leiter des Migrationsamtes (MKA),
+- b) \* die Leiterin beziehungsweise der Leiter des Amts für Migration und Integration Kanton Aargau (MIKA),
 - c) die Leiterin beziehungsweise der Leiter des Amts für Wirtschaft und Arbeit (AWA).
 
 <sup>4</sup> Die Mitglieder ohne Stimmrecht werden wie folgt bestimmt:
@@ -63,7 +63,7 @@ beschliesst:
 
 ###### § 4 \* 4. Geschäftsstelle und Administration
 
-<sup>1</sup> Das MKA führt die Geschäftsstelle der TPK.
+<sup>1</sup> Das MIKA führt die Geschäftsstelle der TPK. \*
 
 <sup>2</sup> Neben administrativen Aufgaben führt die Geschäftsstelle Kontrollen durch, für die gemäss Bundesgesetz die TPK zuständig ist.
 
@@ -71,7 +71,7 @@ beschliesst:
 
 ###### § 5 \* 5. Durchführung der Kontrollen
 
-<sup>1</sup> Um die ihnen übertragenen Aufgaben wahrnehmen zu können, haben die TPK, die Geschäftsstelle der TPK, von der TPK beauftragte unabhängige Expertinnen und Experten sowie die Inspektorinnen und Inspektoren des MKA in den Betrieben das Recht auf Auskunft und Einsichtnahme in alle Dokumente, die für die Durchführung von Prüfungen gemäss Art. 360a Abs. 1 OR und Art. 1a des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen [AVEG] vom 28. September 1956[^6] erforderlich sind (Art. 360b Abs. 5 OR und Art. 7 Bundesgesetz). Im Streitfall entscheidet der Regierungsrat.
+<sup>1</sup> Um die ihnen übertragenen Aufgaben wahrnehmen zu können, haben die TPK, die Geschäftsstelle der TPK, von der TPK beauftragte unabhängige Expertinnen und Experten sowie die Inspektorinnen und Inspektoren des MIKA in den Betrieben das Recht auf Auskunft und Einsichtnahme in alle Dokumente, die für die Durchführung von Prüfungen gemäss Art. 360a Abs. 1 OR und Art. 1a des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen [AVEG] vom 28. September 1956[^6] erforderlich sind (Art. 360b Abs. 5 OR und Art. 7 Bundesgesetz). Im Streitfall entscheidet der Regierungsrat. \*
 
 ###### § 6 \* …
 
@@ -81,32 +81,32 @@ beschliesst:
 
 ###### § 8 B. Sonstige zuständige Behörden und Organe 1. Meldestelle für entsandte Arbeitnehmerinnen und Arbeitnehmer
 
-<sup>1</sup> Die ausländischen Arbeitgeberinnen und Arbeitgeber melden dem kantonalen Migrationsamt (MKA) die Arbeitnehmerinnen und Arbeitnehmer, die sie zur Ausführung von Arbeiten in den Aargau entsenden wollen (Art. 6 Bundesgesetz und Art. 6 EntsV).
+<sup>1</sup> Die ausländischen Arbeitgeberinnen und Arbeitgeber melden dem MIKA die Arbeitnehmerinnen und Arbeitnehmer, die sie zur Ausführung von Arbeiten in den Aargau entsenden wollen (Art. 6 Bundesgesetz und Art. 6 EntsV). \*
 
-<sup>2</sup> Auf Verlangen der Arbeitgeberin oder des Arbeitgebers bestätigt das MKA den Eingang der Meldung. Die Gebühr für die Eingangsbestätigung beträgt Fr. 25.–.
+<sup>2</sup> Auf Verlangen der Arbeitgeberin oder des Arbeitgebers bestätigt das MIKA den Eingang der Meldung. Die Gebühr für die Eingangsbestätigung beträgt Fr. 25.–. \*
 
-<sup>3</sup> Das MKA prüft, ob die betreffenden Arbeitskräfte und ihre Arbeitgeberinnen und Arbeitgeber die Voraussetzungen für die vorgesehene Entsendung erfüllen. Sind die Voraussetzungen nicht erfüllt, informiert es die betreffende ausländische Arbeitgeberin oder den betreffenden ausländischen Arbeitgeber.
+<sup>3</sup> Das MIKA prüft, ob die betreffenden Arbeitskräfte und ihre Arbeitgeberinnen und Arbeitgeber die Voraussetzungen für die vorgesehene Entsendung erfüllen. Sind die Voraussetzungen nicht erfüllt, informiert es die betreffende ausländische Arbeitgeberin oder den betreffenden ausländischen Arbeitgeber. \*
 
-<sup>4</sup> Das MKA leitet eine Kopie der Meldung, auf der das Ergebnis der Prüfung gemäss Absatz 3 vermerkt ist, an die mit der Durchsetzung des allgemein verbindlich erklärten Gesamtarbeitsvertrags betrauten paritätischen Organe weiter, sofern die Tätigkeitsbereiche der entsandten Arbeitnehmerinnen und Arbeitnehmer in dessen Geltungsbereich fallen. Von fremdenpolizeilichen Bewilligungen des MKA für entsandte Arbeitnehmerinnen und Arbeitnehmer erhalten sie ebenfalls eine Kopie. \*
+<sup>4</sup> Das MIKA leitet eine Kopie der Meldung, auf der das Ergebnis der Prüfung gemäss Absatz 3 vermerkt ist, an die mit der Durchsetzung des allgemein verbindlich erklärten Gesamtarbeitsvertrags betrauten paritätischen Organe weiter, sofern die Tätigkeitsbereiche der entsandten Arbeitnehmerinnen und Arbeitnehmer in dessen Geltungsbereich fallen. Von fremdenpolizeilichen Bewilligungen des MIKA für entsandte Arbeitnehmerinnen und Arbeitnehmer erhalten sie ebenfalls eine Kopie. \*
 
-###### § 9 2. Paritätische Kommissionen und MKA \*
+###### § 9 2. Paritätische Kommissionen und MIKA \*
 
-<sup>1</sup> Die Kontrollorgane gemäss Art. 7 Abs. 1 Bundesgesetz und Art. 6 AVEG melden jeden Verstoss gegen die Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer dem MKA. \*
+<sup>1</sup> Die Kontrollorgane gemäss Art. 7 Abs. 1 Bundesgesetz und Art. 6 AVEG melden jeden Verstoss gegen die Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer dem MIKA. \*
 
-<sup>2</sup> Das MKA verfügt Sanktionen und auferlegt Kontrollkosten gemäss Art. 9 Abs. 2 Bundesgesetz. \*
+<sup>2</sup> Das MIKA verfügt Sanktionen und auferlegt Kontrollkosten gemäss Art. 9 Abs. 2 Bundesgesetz. \*
 
 <sup>3</sup> Das Rechtsmittelverfahren gegen Verfügungen gemäss Abs. 2 richtet sich nach den §§ 7 ff. des Einführungsgesetzes zum Ausländerrecht (EGAR) vom 14. Januar 1997[^9]. \*
 
 ###### § 9a \* 3. Kontrollkosten, Gebühren und Auslagen
 
-<sup>1</sup> Für Handlungen der TPK oder des MKA im Zusammenhang mit einer Betriebskontrolle werden unabhängig von einem allfälligen Strafverfahren folgende Gebühren und Auslagen beim kontrollierten Betrieb erhoben, sofern bei ihm ein Verstoss gegen die bundesrechtlichen Entsendebestimmungen festgestellt wird:
+<sup>1</sup> Für Handlungen der TPK oder des MIKA im Zusammenhang mit einer Betriebskontrolle werden unabhängig von einem allfälligen Strafverfahren folgende Gebühren und Auslagen beim kontrollierten Betrieb erhoben, sofern bei ihm ein Verstoss gegen die bundesrechtlichen Entsendebestimmungen festgestellt wird: \*
 
 - a) Pro Viertelstunde Zeitaufwand wird eine Gebühr von Fr. 30.– berechnet. Die Dauer des Fahrweges ist zum Zeitaufwand zu zählen und damit für die Gebühr massgebend.
 - b) Auslagen wie insbesondere Fahrtkosten, Post-, Fax- und Telefontaxen sowie Inkassokosten werden gemäss Aufwand belastet.
 
 <sup>2</sup> Als Handlung im Zusammenhang mit einer Betriebskontrolle gilt jede Verrichtung, die geeignet ist, einen Verstoss gegen die bundesrechtlichen Entsendebestimmungen festzustellen oder zu belegen.
 
-<sup>3</sup> Das MKA erhebt zusätzlich je nach Zeitaufwand eine Gebühr von bis zu Fr. 600.– für die Auferlegung eines Dienstleistungsverbots gemäss Art. 9 Abs. 2 lit. b Bundesgesetz.
+<sup>3</sup> Das MIKA erhebt zusätzlich je nach Zeitaufwand eine Gebühr von bis zu Fr. 600.– für die Auferlegung eines Dienstleistungsverbots gemäss Art. 9 Abs. 2 lit. b Bundesgesetz. \*
 
 ###### § 10 4. Besonderes Kontrollorgan \*
 
@@ -116,7 +116,7 @@ beschliesst:
 
 <sup>1</sup> Das Departement Volkswirtschaft und Inneres legt nach Anhörung der Vertragsparteien eines allgemein verbindlich erklärten Gesamtarbeitsvertrags die Höhe und die Modalitäten der Entschädigung der Mehrkosten fest, die den paritätischen Kommissionen durch den Vollzug des Bundesgesetzes im Vergleich zum üblichen Vollzug eines Gesamtarbeitsvertrags entstehen und gemäss Art. 9 EntsV durch den Kanton zu entschädigen sind. \*
 
-<sup>2</sup> Entschädigt werden nur Massnahmen, die in vorgängiger Absprache mit dem MKA ergriffen worden sind. \*
+<sup>2</sup> Entschädigt werden nur Massnahmen, die in vorgängiger Absprache mit dem MIKA ergriffen worden sind. \*
 
 ###### § 12 C. Schlussbestimmungen; Publikation und Inkrafttreten
 
@@ -163,6 +163,19 @@ Pfirter
 | 17.06.2009 | 01.09.2009 | § 5 | totalrevidiert | 2009 S. 172 |
 | 17.06.2009 | 01.09.2009 | § 6 | aufgehoben | 2009 S. 172 |
 | 17.06.2009 | 01.09.2009 | § 7 | totalrevidiert | 2009 S. 172 |
+| 11.05.2011 | 01.08.2011 | § 2 Abs. 3, lit. b) | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 4 Abs. 1 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 5 Abs. 1 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 8 Abs. 1 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 8 Abs. 2 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 8 Abs. 3 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 8 Abs. 4 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 9 | Titel geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 9 Abs. 1 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 9 Abs. 2 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 9a Abs. 1 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 9a Abs. 3 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 11 Abs. 2 | geändert | 2011/3-28 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -172,21 +185,34 @@ Pfirter
 | Ingress | 17.06.2009 | 01.09.2009 | geändert | 2009 S. 172 |
 | § 1 | 17.06.2009 | 01.09.2009 | totalrevidiert | 2009 S. 172 |
 | § 2 | 17.06.2009 | 01.09.2009 | totalrevidiert | 2009 S. 172 |
+| § 2 Abs. 3, lit. b) | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 3 | 17.06.2009 | 01.09.2009 | totalrevidiert | 2009 S. 172 |
 | § 4 | 17.06.2009 | 01.09.2009 | totalrevidiert | 2009 S. 172 |
+| § 4 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 5 | 17.06.2009 | 01.09.2009 | totalrevidiert | 2009 S. 172 |
+| § 5 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 6 | 17.06.2009 | 01.09.2009 | aufgehoben | 2009 S. 172 |
 | § 7 | 17.06.2009 | 01.09.2009 | totalrevidiert | 2009 S. 172 |
+| § 8 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 8 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 8 Abs. 3 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 8 Abs. 4 | 15.06.2005 | 01.08.2005 | geändert | 2005 S. 290 |
+| § 8 Abs. 4 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 9 | 15.06.2005 | 01.08.2005 | Titel geändert | 2005 S. 290 |
+| § 9 | 11.05.2011 | 01.08.2011 | Titel geändert | 2011/3-28 |
 | § 9 Abs. 1 | 15.06.2005 | 01.08.2005 | geändert | 2005 S. 290 |
+| § 9 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 9 Abs. 2 | 15.06.2005 | 01.08.2005 | geändert | 2005 S. 290 |
+| § 9 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 9 Abs. 3 | 15.06.2005 | 01.08.2005 | geändert | 2005 S. 290 |
 | § 9a | 15.06.2005 | 01.08.2005 | totalrevidiert | 2005 S. 290 |
+| § 9a Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 9a Abs. 3 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 10 | 15.06.2005 | 01.08.2005 | Titel geändert | 2005 S. 290 |
 | § 11 | 15.06.2005 | 01.08.2005 | Titel geändert | 2005 S. 290 |
 | § 11 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 444 |
 | § 11 Abs. 2 | 15.06.2005 | 01.08.2005 | geändert | 2005 S. 290 |
+| § 11 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 
 [^1]: SR 823.20
 [^2]: SR 220
