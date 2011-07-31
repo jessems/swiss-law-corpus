@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.11"
 title: "Gesetz über die Universität"
 lang: "fr"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/114414/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/114428/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21050"
 format: "pdf"
 ---
@@ -344,10 +344,10 @@ Congé de recherche ou de formation
 
 une activité de recherche ou de formation.
 2 Le congé doit faire l'objet d'un compte rendu.
+3 Le Conseil-exécutif règle par voie d'ordonnance les modalités d'application, notamment concernant
 
-Le Conseil-exécutif règle par voie d'ordonnance les modalités d'application, notamment concernant l'octroi
-d'un congé de recherche ou de formation ainsi que l'étendue de la réduction salariale et de l'obligation de
-rembourser. [Introduit le 3. 6. 2010]
+l'octroi d'un congé de recherche ou de formation ainsi que l'étendue de la réduction salariale et de
+l'obligation de rembourser. [Introduit le 3. 6. 2010]
 Art. 23
 Professeurs et professeures ordinaires et extraordinaires [Teneur du 3. 6. 2010]
 1 Les charges de professorat ordinaire ou extraordinaire [Teneur du 3. 6. 2010] ne sont pourvues que s'il
@@ -1509,8 +1509,8 @@ ROB 03–114 (art. 69); L sur la Haute école spécialisée bernoise (LHESB); en
 8.9.2004 L
 ROB 05–65 (art. 81); L sur la Haute école pédagogique germanophone (LHEP); en vigueur dès le 1. 9.
 2005
-
 14.12.2004 L
+
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 5.6.2005 L
 ROB 05–106 (art. 109); L sur les soins hospitaliers (LSH); en vigueur dès le 1. 1. 2006
@@ -1521,7 +1521,7 @@ ROB 08–108 (II.); L sur le personnel (LPers); en vigueur dès le 1. 1. 2009
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 3.6.2010 L
-ROB 11–11; en vigueur dès le 1. 2. 2011 [ACE no 1858 du 22. 12. 2010]
+ROB 11–11; en vigueur dès le 1. 2. 2011 et le 1. 8. 2011
 Dispositions transitoires
 1. Les compétences relatives aux procédures d'engagement en cours de professeurs et
 professeures ordinaires et extraordinaires de l'Université sont, à compter de l'entrée en vigueur
@@ -1542,5 +1542,42 @@ financement mentionné au chiffre 5 a lieu sont régis par l'ancien droit et exa
 conformément à l'ancien droit.
 7. Les compétences pour l'arrêt et l'approbation des statuts et des règlements qui s'appliqueront
 après l'entrée en vigueur de la présente modification sont régies par le nouveau droit.
-Le Conseil-exécutif arrêtera ultérieurement les décisions visées aux points 4. et 5. du chiffre IV.
+La loi est mise en vigueur comme suit (ACE no 1858 du 22.12.2010):
+1. La modification de la loi du 5 septembre 1996 sur l'Université (LUni; RSB 436.11) arrêtée par le
+Grand Conseil le 3 juin 2010 entre en vigueur le 1er février 2011 sous réserve du chiffre 2.
+2. Les modifications suivantes seront mises en vigueur ultérieurement par le Conseil-exécutif:
+chiffre article 29, alinéa 1, lettre f, article 52, articles 57 à 60a, articles 62 et 63, article 69 et
+I.:
+article 73, alinéa 2
+chiffre 1. Loi du 19 juin 2003 sur la Haute école spécialisée bernoise (LHESB; RSB
+II.:
+435.411)
+chiffre 2. Loi du 8 septembre 2004 sur la Haute école pédagogique germanophone (LEHP;
+II.:
+RSB 436.91): article 3, article 5, article 18, article 19, article 22, article 27a, article 29,
+article 30, article 31a, article 36, article 37, alinéa 1, lettres a à k et m à u, article 37,
+alinéa 2, article 39, articles 45 à 50c, articles 53 à 56, articles 58 à 60, article 61,
+alinéa 1, lettre d, article 61, alinéas 2 à 4, article 61a, article 62, article 66 et article
+71.
+3. Le Conseil-exécutif arrêtera ultérieurement les décisions visées aux points 4. et 5. du chiffre IV.
 (dispositions transitoires).
+
+ACE no. 901/2011 (ROB 11–52)
+La modification de la loi du 8 septembre 2004 sur la Haute école pédagogique germanophone (LHEP)
+arrêtée au chiffre II.2. de la modification du 3 juin 2010 de la loi sur l'Université entre en vigueur comme
+
+suit:
+1. Les dispositions suivantes entrent en vigueur le 1er août 2011:
+Articles 3, 5, 18, 19, 22, 27a, 29, 30, 31a, 36, 37, alinéa 1, lettre c, 39, alinéa 1, lettre k, 53, 54,
+55, 55a, 56, 60, 62, 66, 71.
+2. Les autres dispositions modifiées entreront en vigueur à une date ultérieure sur la base d'un
+arrêté séparé.
+
+ACE no 903/2011 (ROB 11–51)
+La modification de la loi du 19 juin 2003 sur la Haute école spécialisée bernoise (LHESB) arrêtée au
+chiffre II.1 de la modification du 3 juin 2010 de la loi sur l'Université entre en vigueur comme suit:
+1. Les dispositions suivantes entrent en vigueur le 1er août 2011:
+Articles 2, 3, 4, 5, 15, 18, 22, 25, 25a, 25b, 26, 26a, 32, 33, 35, 36, 52, 52a, 55, 56, 57 alinéa 1,
+lettre a et alinéa 3, 58, 61, 61a.
+2. Les autres dispositions modifiées entreront en vigueur à une date ultérieure sur la base d'un
+arrêté séparé.

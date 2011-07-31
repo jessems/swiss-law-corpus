@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.11"
 title: "Gesetz über die Universität"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/114414/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/114428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21050"
 format: "pdf"
 ---
@@ -345,10 +345,10 @@ Ordentliche und ausserordentliche Professorinnen und Professoren [Fassung vom 3.
 1 Die Besetzung einer ordentlichen oder ausserordentlichen [Fassung vom 3. 6. 2010] Professur setzt
 
 einen Bedarfsnachweis voraus.
-2 Die Fakultät schlägt geeignete Kandidatinnen oder Kandidaten vor. Bei nichtfakultären ordentlichen
+2 Die Fakultät schlägt geeignete Kandidatinnen oder Kandidaten vor. Bei nichtfakultären ordentlichen oder
 
-Professuren bestimmt das Universitätsstatut, welches Organ oder welche Kommission für die Vorbereitung
-zuständig ist.
+ausserordentlichen [Fassung vom 3. 6. 2010] Professuren bestimmt das Universitätsstatut, welches Organ
+oder welche Kommission für die Vorbereitung zuständig ist.
 3 ... [Aufgehoben am 3. 6. 2010]
 
 Art. 24 [Fassung vom 3. 6. 2010]
@@ -1057,6 +1057,15 @@ Vereinbarungen über Hochschulbeiträge
 2 Die Beiträge sind unter angemessener Berücksichtigung der Kosten der einzelnen Studiengänge und
 
 der Standortvorteile grundsätzlich kostendeckend festzulegen.
+Art. 64a [Eingefügt am 3. 6. 2010]
+Gebühren
+1. Für das Eignungsverfahren
+1 Bei Zulassungsbeschränkungen kann von den Studienanwärterinnen und Studienanwärtern für das
+
+fachbezogene Eignungsverfahren eine Gebühr von 100 bis 500 Franken erhoben werden.
+2 Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise
+
+der Erziehungsdirektion übertragen.
 Art. 65
 2. Studiengebühren [Fassung vom 3. 6. 2010]
 1 Die Universität erhebt für ihre Leistungen in der Ausbildung Gebühren.
@@ -1075,6 +1084,7 @@ internationaler Abkommen kostendeckende Gebühren erhoben werden. [Eingefügt am
 
 der Erziehungsdirektion übertragen. [Eingefügt am 3. 6. 2010]
 Art. 65a [Eingefügt am 3. 6. 2010]
+
 3. Doktorats- und Auskultantengebühren
 1 Die Doktoratsgebühren betragen 100 bis 500 Franken pro Semester.
 2 Die Gebühren für Auskultantinnen und Auskultanten betragen höchstens 150 Franken pro
@@ -1084,7 +1094,6 @@ Semesterwochenstunde und höchstens 1200 Franken pro Semester.
 
 der Erziehungsdirektion übertragen.
 Art. 65b [Eingefügt am 3. 6. 2010]
-
 4. Prüfungs-, Promotions- und Habilitationsgebühren
 1 Die Gebühren für das Ablegen sämtlicher Leistungskontrollen betragen für einen Studiengang
 
@@ -1154,7 +1163,6 @@ erbringt.
 
 Art. 68b [Eingefügt am 3. 6. 2010]
 3. Leistungsentgelte, Höhe
-
 1 Die Grundlage für die Berechnung der Leistungsentgelte ist die Kostenrechnung des Instituts, bezogen
 
 auf die Dienstleistung.
@@ -1217,6 +1225,7 @@ Zusammenlegung nach Absatz 3 nicht möglich ist.
 VI. Kantonale Behörden
 Art. 72 [Fassung vom 3. 6. 2010]
 Grosser Rat
+
 1 Der Grosse Rat übt die Oberaufsicht aus.
 2 Er nimmt Kenntnis vom Geschäftsbericht der Universität und erfüllt die weiteren Aufgaben, die ihm
 
@@ -1224,7 +1233,6 @@ durch dieses Gesetz übertragen sind.
 Art. 73
 Regierungsrat
 1 Der Regierungsrat übt die Aufsicht über die Universität aus.
-
 2 Der Regierungsrat [Fassung vom 8. 9. 2004]
 
 a
@@ -1259,7 +1267,9 @@ h
 
 stellt die ordentlichen Professorinnen und Professoren an. [Fassung vom 2. 4. 2008]
 
-3 Er erfüllt die weiteren Aufgaben, die ihm durch Gesetz und Dekret übertragen sind.
+3 Er erfüllt die weiteren Aufgaben, die ihm durch die Universitätsgesetzgebung übertragen sind. [Fassung
+
+vom 3. 6. 2010]
 
 Art. 74
 Erziehungsdirektion
@@ -1295,13 +1305,13 @@ Art. 77
 Öffentlichrechtliche Verträge
 Das Verwaltungsgericht beurteilt auf Klage hin als einzige Instanz Streitigkeiten aus öffentlichrechtlichen
 Verträgen der Universität.
+
 Art. 78
 Strafbestimmung
 Wer unbefugt eine Einrichtung als Universität bezeichnet oder einen Titel gemäss Artikel 4 führt, wird mit
 Busse [Fassung vom 14. 12. 2004] bestraft.
 Art. 78a [Fassung vom 3. 6. 2010]
 Disziplinarrecht
-
 1 Zur Gewährleistung eines geordneten Hochschulbetriebs regelt der Regierungsrat das Disziplinarrecht
 
 der Universität durch Verordnung.
@@ -1365,13 +1375,13 @@ Universität, BSG 436.11; BAG 11–11]:
 2. Gesetz vom 10. November 1987 über den Finanzhaushalt [Aufgehoben durch G vom 26. 3.
 2002 über die Steuerung von Finanzen und Leistungen, BSG 620.0](Finanzhaushaltgesetz, FHG):
 Art. 83
+
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Dekret vom 27. Juni 1991 über die Stellenschaffung in der Universitätsverwaltung,
 2. Dekret vom 10. Dezember 1991 über die Dienstleistungen und Drittmittel der Universität,
 3. Dekret vom 10. Dezember 1991 über die Besoldung und Versicherung der Dozentinnen und
 Dozenten der Universität.
-
 Art. 84
 Inkraftsetzung
 1 Der Regierungsrat setzt dieses Gesetz, nach Bedarf zeitlich gestaffelt, in Kraft.
@@ -1405,6 +1415,7 @@ Artikel 30 Absatz 2, Artikel 31 Absatz 1 Ziffer 6, Artikel 43a Absatz 3.
 c) Inkraftsetzung des neuen Titels und Aufhebung von Artikel 2 Absatz 3, Artikel 4 Absätze
 2 und 3, Artikel 31 Absatz 1 Ziffer 3, Artikel 33 Buchstabe e erfolgen mit separatem
 Beschluss.
+
 Übergangsbestimmungen:
 1. Der Senat beschliesst in seiner konstituierenden Sitzung den Antrag für die Wahl der Rektorin
 oder des Rektors und der Vizerektorinnen oder Vizerektoren gemäss Artikel 36 Absatz 1
@@ -1413,6 +1424,7 @@ Buchstabe h UniG zuhanden des Regierungsrates.
 Buchstabe e UniG wird bis zur Schaffung der Kantonalen Konferenz der Lehrerinnen- und
 Lehrerbildung gemäss Artikel 47 bis 49 des Gesetzes vom 9. Mai 1995 über die Lehrerinnenund Lehrerbildung durch die Konferenz der Lehrerbildungsinstitutionen gemäss Artikel 4 Absatz 2
 des Gesetzes vom 7. Februar 1954 über die Universität wahrgenommen.
+
 3. Die Überführung der vollamtlichen und nebenamtlichen ausserordentlichen Professorinnen und
 Professoren gemäss Artikel 16 Buchstaben b und c des Gesetzes vom 7. Februar 1954 über die
 Universität in die Professorenkategorien gemäss Artikel 21 UniG erfolgt mit separaten
@@ -1423,7 +1435,6 @@ Artikel 83 Ziffer 2 des Gesetzes vom 5. September 1996 über die Universität (A
 vom 10. Dezember 1991 über die Dienstleistungen und Drittmittel der Universität) wird auf den 1. Januar
 2002 in Kraft gesetzt.
 Anhang
-
 5.9.1996 G
 BAG 97–66, in Kraft am 1. 1. 1998
 Änderungen
@@ -1446,7 +1457,7 @@ Personalgesetz, BAG 08–108 (II.), in Kraft am 1. 1. 2009
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 3.6.2010 G
-BAG 11–11, in Kraft am 1. 2. 2011
+BAG 11–11, in Kraft am 1. 2. 2011 bzw. 1. 8. 2011
 Übergangsbestimmungen
 1. Die Zuständigkeiten für laufende Anstellungsverfahren für ordentliche und ausserordentliche
 Professorinnen und Professoren der Universität richten sich ab Inkrafttreten dieser Änderung
@@ -1462,9 +1473,9 @@ Hochschule den jeweiligen Zeitpunkt des Übergangs zu der Finanzierung gemäss d
 5. Er beschliesst auf den Zeitpunkt des Übergangs zur Finanzierung nach dieser Änderung die
 Eröffnungsbilanzen der jeweiligen Hochschule. Darin werden die Rücklagen gemäss Besonderer
 Rechnung ausgewiesen.
+
 6. Die im Jahr des Übergangs gemäss Ziffer 5 eingereichten Geschäftsberichte richten sich nach
 dem bisherigen Recht und werden gemäss dem bisherigen Recht geprüft und behandelt.
-
 7. Die Zuständigkeiten für den Beschluss und die Genehmigung des Statuts und der Reglemente,
 die nach dem Inkrafttreten dieser Änderung in Kraft treten, richten sich nach dem neuen Recht.
 Das Gesetz wird wie folgt in Kraft gesetzt (RRB Nr. 1858 vom 22.12.2010):
@@ -1487,3 +1498,23 @@ Artikel 58 bis 60, Artikel 61 Absatz 1 Buchstabe d, Artikel 61 Absatz 2 bis 4,
 Artikel 61a, Artikel 62, Artikel 66 und Artikel 71.
 3. Die Beschlüsse gemäss Ziffer IV., 4. und 5. (Übergangsbestimmungen) fasst der Regierungsrat
 zu einem späteren Zeitpunkt.
+
+RRB Nr. 901/2011 (BAG 11–52)
+Die mit Ziffer II. 2. der Änderung vom 3. Juni 2010 des Universitätsgesetzes beschlossene
+Änderung des Gesetzes vom 8. September 2004 über die deutschsprachige Pädagogische
+Hochschule (PHG) tritt wie folgt in Kraft
+1. Die folgenden Bestimmungen treten am 1. August 2011 in Kraft:
+Artikel 3, 5, 18, 19, 22, 27a, 29, 30, 31a, 36, 37 Absatz 1 Buchstabe c, 39 Absatz 1
+Buchstabe k, 53, 54, 55, 55a, 56, 60, 62, 66, 71.
+2. Die übrigen, nicht bereits in Kraft gesetzten geänderten Bestimmungen des PHG
+werden zu einem späteren Zeitpunkt mit separatem Beschluss in Kraft gesetzt.
+
+RRB Nr. 903/2011 (BAG 11–51)
+Die mit Ziffer II. 1. der Änderung vom 3. Juni 2010 des Universitätsgesetzes beschlossene
+Änderung des Gesetzes vom 19. Juni 2003 über die Berner Fachhochschule (FaG) tritt wie folgt
+in Kraft:
+1. Die folgenden Bestimmungen treten am 1. August 2011 in Kraft::
+Artikel 2, 3, 4, 5, 15, 18, 22, 25, 25a, 25b, 26, 26a, 32, 33, 35, 36, 52, 52a, 55, 56, 57
+Absatz 1 Buchstabe a und Absatz 3, 58, 61, 61a.
+2. Die übrigen geänderten Bestimmungen des FaG werden zu einem späteren Zeitpunkt
+mit separatem Beschluss in Kraft gesetzt.
