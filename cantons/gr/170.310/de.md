@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50836/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/50838/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ den Regierungsmitgliedern sowie der Kanzleidirektorin oder dem Kanzleidirektor z
 1) BR 110.100
 2) BR 170.300
 
-1.01.2011
+1.01.2012
 
 1
 
@@ -115,7 +115,7 @@ b) Departement für Justiz, Sicherheit und Gesundheit
 c) Erziehungs-, Kultur- und Umweltschutzdepartement
 d) Departement für Finanzen und Gemeinden
 e) Bau-, Verkehrs- und Forstdepartement
-1.01.2011
+1.01.2012
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 f)
@@ -136,6 +136,7 @@ partemente und
 der Regierung in Anhang 1 zu dieser Verordnung festgelegt. Die weitere Standeskanzlei
 Organisation bestimmt die Departementsvorsteherin oder der Departementsvorsteher beziehungsweise die Kanzleidirektorin oder der Kanzleidirektor.
 Art. 12
+1
 Die Departementsvorsteherinnen oder Departementsvorsteher sind für Unterschriftsberechtigung
 den Aufgabenbereich eines Departementes zeichnungsberechtigt.
 1. In den Departe2
@@ -144,8 +145,6 @@ gungen festlegen.
 3
 Verfügungen und Beschwerdeentscheide des Departementes unterzeichnet im Verhinderungsfalle der Vorsteherin oder des Vorstehers das stellvertretende Regierungsmitglied oder, wenn dieses ebenfalls verhindert ist,
 ein anderes Mitglied der Regierung.
-1
-
 Art. 13
 Die Leiterinnen und Leiter sind für den Aufgabenbereich eines Amtes 2. In den Ämtern
 oder einer gleichgestellten Organisationseinheit zeichnungsberechtigt.
@@ -170,7 +169,7 @@ händig zu unterzeichnen.
 In besonderen Fällen, namentlich bei zeitlicher Dringlichkeit oder wenn fügungen und
 Einzelverfügungen in grösserer Zahl erlassen werden, kann die Unter- Beschwerdeentscheide
 zeichnung mit Faksimile-Stempel oder elektronischer Vorlage erfolgen.
-1.01.2011
+1.01.2012
 
 3
 
@@ -214,7 +213,7 @@ Diese Verordnung tritt zusammen mit dem Regierungs- und Verwaltungsorganisations
 
 4
 
-1.01.2011
+1.01.2012
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
@@ -268,7 +267,7 @@ g) Raumentwicklung
 – Bauen ausserhalb der Bauzonen
 h) Wohnungsbau und Mietwesen
 
-1.01.2011
+1.01.2012
 
 5
 
@@ -328,7 +327,7 @@ a) Kantonspolizei
 
 6
 
-1.01.2011
+1.01.2012
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
@@ -396,7 +395,7 @@ h) Krankenversicherung
 1) Fassung gemäss Art. 49 Ziff. 1 VO zum Einführungsgesetz zur Ausländer- und
 
 Asylgesetzgebung; BR 618.110; am 1. August 2009 in Kraft getreten.
-1.01.2011
+1.01.2012
 
 7
 
@@ -466,7 +465,7 @@ Wasser und Abwasser
 Abfall und Kies
 Luft, Lärm, Strahlen
 
-1.01.2011
+1.01.2012
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
@@ -520,7 +519,7 @@ c) Hochbau
 1) Fassung gemäss Anhang Ziffer 1 RVzEGzZPO, KA 2010, S. 4824; am 1. Januar
 
 2011 in Kraft getreten.
-1.01.2011
+1.01.2012
 
 9
 
@@ -604,7 +603,7 @@ k) Protokolldienst für Anlässe der Regierung
 
 10
 
-1.01.2011
+1.01.2012
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
@@ -655,7 +654,7 @@ b) Gebäudeversicherungsanstalt
 1) Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
 2) Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
 
-1.01.2011
+1.01.2012
 
 11
 
@@ -712,14 +711,14 @@ c) Amt für Energie und Verkehr
 
 12
 
-1.01.2011
+1.01.2012
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
 170.310
 
 d) Tiefbauamt
-e) Amt für Wald
+e) 1)Amt für Wald und Naturgefahren
 f) Amt für Jagd und Fischerei
 Dem Bau-, Verkehrs- und Forstdepartement ist zugewiesen:
 – Bildungszentrum für Wald Maienfeld
@@ -731,13 +730,14 @@ STANDESKANZLEI
 Die Standeskanzlei gliedert sich wie folgt:
 a) Führungsunterstützung
 b) Allgemeine Dienste
-c) 1)Sekretariat Kanzleidirektion
+c) 2)Sekretariat Kanzleidirektion
 d) Ratssekretariat
 Der Standeskanzlei ist zugewiesen:
 – Datenschutzaufsichtsstelle
 
-1) Fassung gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+1) Fassung gemäss RB vom 14. Februar 2011; am 1. August 2011 in Kraft getreten.
+2) Fassung gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
 
-1.01.2011
+1.01.2012
 
 13

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50836/it"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/50838/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ del cancelliere.
 1) CSC 110.100
 2) CSC 170.300
 
-1.1.2011
+1.7.2011
 
 1
 
@@ -120,7 +120,7 @@ d) Dipartimento delle finanze e dei comuni
 e) Dipartimento costruzioni, trasporti e foreste
 f) Cancelleria dello Stato quale organo di coordinamento
 
-1.1.2011
+1.7.2011
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
 
@@ -183,7 +183,7 @@ In casi particolari, segnatamente in caso di urgenza o se decisioni singole deci
 vengono emanate in gran numero, la firma può essere apposta con timbro ricorso
 fac-simile o con modello elettronico.
 
-1.1.2011
+1.7.2011
 
 3
 
@@ -226,7 +226,7 @@ La presente ordinanza entra in vigore 4) insieme alla legge sull'organizzazione 
 
 4
 
-1.1.2011
+1.7.2011
 
 170.310
 Appendice 1
@@ -277,7 +277,7 @@ g) Sviluppo del territorio
 – costruire fuori dalle zone edificabili
 h) Costruzione di abitazioni e locazione
 
-1.1.2011
+1.7.2011
 
 5
 
@@ -333,11 +333,11 @@ a) Polizia cantonale
 
 1) Testo giusta numero 1 dell'appendice OLACPC, CSC 320.110; entrato in vigore
 
-il 1° gennaio 2011
+il 1° gennaio 2011.
 
 6
 
-1.1.2011
+1.7.2011
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
 
@@ -405,7 +405,7 @@ g) Medicamenti
 
 legislazione federale sugli stranieri e sull'asilo; CSC 618.110; entrato in vigore
 il 1° agosto 2009
-1.1.2011
+1.7.2011
 
 7
 
@@ -472,7 +472,7 @@ Acque e acque di scarico
 Rifiuti e ghiaia
 Aria, rumore, radiazioni
 
-1.1.2011
+1.7.2011
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
 
@@ -529,8 +529,8 @@ c) Edilizia
 
 1) Testo giusta numero 1 dell'appendice OLACPC, CSC 320.110; entrato in vigore
 
-il 1° gennaio 2011
-1.1.2011
+il 1° gennaio 2011.
+1.7.2011
 
 9
 
@@ -611,7 +611,7 @@ i) Protezione dei dati
 
 10
 
-1.1.2011
+1.7.2011
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
 
@@ -665,7 +665,7 @@ a) Servizi psichiatrici dei Grigioni
 1) Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
 2) Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
 
-1.1.2011
+1.7.2011
 
 11
 
@@ -718,7 +718,7 @@ Al Dipartimento delle finanze e dei comuni è attribuita:
 
 12
 
-1.1.2011
+1.7.2011
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
 
@@ -734,7 +734,7 @@ a) Segretariato del Dipartimento
 b) Ufficio edile
 c) Ufficio dell'energia e dei trasporti
 d) Ufficio tecnico
-e) Ufficio forestale
+e) 2)Ufficio foreste e pericoli naturali
 f) Ufficio per la caccia e la pesca
 Al Dipartimento costruzioni, trasporti e foreste è attribuito:
 – Centro di formazione forestale Maienfeld
@@ -746,14 +746,15 @@ CANCELLERIA DELLO STATO
 La Cancelleria dello Stato si articola come segue:
 a) Sostegno alla direzione
 b) Servizi generali
-c) 2)Segreteria Direzione della Cancelleria
+c) 3)Segreteria Direzione della Cancelleria
 d) Segreteria del Gran Consiglio
 Alla Cancelleria dello Stato è attribuito:
 – Servizio di vigilanza sulla protezione dei dati
 
-1) Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
-2) Testo giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+1) Ordine giusta DG del 27 maggio 2008; entrato in vigore il 1° giugno 2008
+2) Testo giusta DG del 14 febbraio 2011; entrato in vigore il 1° agosto.
+3) Testo giusta DG del 27 maggio 2008; entrato in vigore il 1° giugno 2008
 
-1.1.2011
+1.7.2011
 
 13
