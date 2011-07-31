@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.211"
 title: "Sozialhilfe- und Präventionsverordnung"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/261/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/262/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/49"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 851.211
 
 Sozialhilfe- und Präventionsverordnung (SPV)
-Vom 28. August 2002 (Stand 1. Juli 2011)
+Vom 28. August 2002 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 10, 11 Abs. 2, 17 Abs. 2, 18 Abs. 4, 19 Abs. 1 und 5, 20 Abs. 2,
@@ -62,7 +62,8 @@ AGS 2002 S. 276
 Werden die erforderlichen Unterlagen und Auskünfte nicht innert einer gesetzten
 Frist beigebracht, kann die zuständige Behörde unter Mitteilung an die pflichtige
 Person die für den Vollzug erforderlichen Auskünfte und Unterlagen direkt
-einholen. § 23 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1) bleibt vorbehalten. 2)
+einholen. § 23 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1) bleibt vorbehalten. 2)
 
 § 2
 Unrechtmässiger Bezug (§ 3 SPG)
@@ -190,8 +191,8 @@ zu stellen. Absatz 3 bleibt vorbehalten.
 3
 Bei ambulanter ärztlicher Behandlung oder bei Einweisung in ein Spital ist das
 Gesuch um Kostengutsprache, sofern eine vorgängige Gesuchstellung nicht möglich
-ist, spätestens innert 60 Tagen seit Behandlungsbeginn oder Eintritt einzureichen. §
-14 Abs. 2 SPG bleibt vorbehalten.
+ist, spätestens innert 60 Tagen seit Behandlungsbeginn oder Eintritt einzureichen.
+§ 14 Abs. 2 SPG bleibt vorbehalten.
 4
 Ohne Kostengutsprache oder bei verspäteter Gesuchstellung besteht keine Pflicht
 zur Kostenübernahme bereits erbrachter Leistungen.
@@ -447,13 +448,13 @@ Erwachsene, Jugendliche und Kinder ab vollendetem 6. Altersjahr erhalten darübe
 hinaus ein Taschengeld von Fr. 1.– pro tatsächlichem Anwesenheitstag. 2)
 2bis
 Notwendige Bekleidung wird als Sachleistung gewährt oder es wird ein
-Kleidergeld von Fr. 60.– pro Quartal und Person ausgerichtet. 3)
+Kleidergeld von Fr. 60.– pro Quartal und Person ausgerichtet. 2)
 3
 Verpflegungsgeld und Taschengeld werden für die Zukunft und in der Regel
 wöchentlich ausgerichtet. Rückwirkende Zahlungen sind ausgeschlossen.
 4
 Liegen Kürzungsgründe gemäss Art. 83 des Asylgesetzes (AsylG) vom 26. Juni
-1998 4) vor, darf Erwachsenen neben dem Entzug des Taschengeldes das
+1998 3) vor, darf Erwachsenen neben dem Entzug des Taschengeldes das
 Verpflegungsgeld soweit gekürzt werden, dass mindestens Fr. 7.50 ausbezahlt
 werden.
 
@@ -463,15 +464,11 @@ werden.
 
 3)
 
-4)
-
 8
 
 Fassung gemäss Ziff. 106 der Verordnung 1 über die Umsetzung der Regierungsreform
 vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 447).
 Fassung gemäss Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
-S. 137).
-Eingefügt durch Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008 (AGS 2008
 S. 137).
 SR 142.31
 
@@ -485,14 +482,13 @@ werden direkt abgerechnet. 2)
 Eigene Mittel, insbesondere Einkünfte aus Erwerbstätigkeit, sind gemäss den
 Bundesvorschriften anzurechnen.
 § 18a 3) Unterbringung; Verteilschlüssel und Entschädigung (§§ 18 und 19 SPG)
-Die Gemeinden haben pro Einwohnerin oder Einwohner 0,025 Plätze
-bereitzustellen.
+Die Gemeinden haben pro Einwohnerin oder Einwohner 0,025 Plätze bereitzustellen.
 2
 Für die von ihnen betreuten Personen erhalten die Gemeinden folgende Abgeltung
 pro Person und Tag:
 a)
-für die Verpflegung und das Taschengeld die Ansätze gemäss § 18 Abs. 1
-und 2,
+für die Verpflegung und das Taschengeld die Ansätze gemäss § 18 Abs. 1 und
+2,
 b)
 für die Kosten für den weiteren Lebensunterhalt
 Fr. 7.50
@@ -674,13 +670,13 @@ SR 142.31
 851.211
 § 19e 1) Zusammenarbeit, Datenerhebung
 1
-Der Kantonale Sozialdienst, das Migrationsamt und die Kantonspolizei arbeiten
-eng zusammen und informieren einander gegenseitig rechtzeitig über die für den
-Vollzug der Wegweisung und der Gewährung der Nothilfe notwendigen
-Sachverhalte.
+Der Kantonale Sozialdienst, das Amt für Migration und Integration Kanton Aargau
+(MIKA) und die Kantonspolizei arbeiten eng zusammen und informieren einander
+gegenseitig rechtzeitig über die für den Vollzug der Wegweisung und der
+Gewährung der Nothilfe notwendigen Sachverhalte. 2)
 2
-Der Kantonale Sozialdienst, das Migrationsamt und die Polizei sind befugt, die für
-die Erhebungen des Bundesamtes für Migration notwendigen Daten zu erheben und
+Der Kantonale Sozialdienst, das MIKA und die Polizei sind befugt, die für die
+Erhebungen des Bundesamtes für Migration notwendigen Daten zu erheben und
 dorthin weiterzuleiten. Sie können gestützt auf die Daten Auswertungen zum Zweck
 der Planung und Prüfung ihrer Tätigkeiten vornehmen. 2)
 
@@ -693,11 +689,12 @@ Voraussetzungen, Umfang und Ausnahmen
 Bessere wirtschaftliche Verhältnisse liegen vor, wenn Vermögen vorhanden ist,
 Vermögen gebildet wird oder Vermögen gebildet werden könnte.
 2
-Ein Vermögensfreibetrag von Fr. 5'000.– für eine Person, jedoch höchstens Fr.
-15'000.– für eine Unterstützungseinheit im Sinne von § 32 Abs. 1 dieser Verordnung
-ist zu gewähren. Bei Leistungen aus Genugtuung und Integritätsentschädigungen ist
-eine Rückerstattung nur soweit zulässig, als die in Art. 11 Abs. 1 lit. c ELG
-enthaltenen Vermögensfreigrenzen überschritten werden. 3)
+Ein Vermögensfreibetrag von Fr. 5'000.– für eine Person, jedoch höchstens
+Fr. 15'000.– für eine Unterstützungseinheit im Sinne von § 32 Abs. 1 dieser
+Verordnung ist zu gewähren. Bei Leistungen aus Genugtuung und
+Integritätsentschädigungen ist eine Rückerstattung nur soweit zulässig, als die in
+Art. 11 Abs. 1 lit. c ELG enthaltenen Vermögensfreigrenzen überschritten
+werden. 3)
 3
 Die Rückerstattung aus Einkommen erfolgt auf der Basis des sozialen
 Existenzminimums (Grundbedarf I gemäss § 10 Abs. 2, Grundbedarf II gemäss § 10
@@ -710,15 +707,13 @@ ausgerichteten Leistungen unterliegen nicht der Rückerstattungspflicht.
 1)
 
 2)
-
 3)
 
 12
 
 Eingefügt durch Verordnung vom 4. August 2004, in Kraft seit 1. September 2004
 (AGS 2004 S. 105).
-Fassung von Satz 1 gemäss Verordnung vom 7. Mai 2008, in Kraft seit 1. Juli 2008
-(AGS 2008 S. 137).
+Fassung vom 11. Mai 2011, in Kraft seit 1. August 2011 (AGS 2011/3-28)
 Fassung gemäss Verordnung vom 26. November 2008, in Kraft seit 1. Januar 2009
 (AGS 2008 S. 572).
 
@@ -816,7 +811,8 @@ Bezugsdauer;
 b)
 die letzte rechtskräftige Steuerveranlagung;
 c)
-Angaben zu den familiären und persönlichen Verhältnissen der Anspruchsberechtigten;
+Angaben zu den familiären und persönlichen Verhältnissen der
+Anspruchsberechtigten;
 d)
 Angaben über die Betreuungssituation des Kindes.
 
@@ -922,9 +918,15 @@ für jedes unterhaltsberechtigte Kind, Fr. 10'691.– für jedes Kind des
 Eheteils bzw. der Partnerin oder des Partners, wenn es unter dessen oder
 deren Obhut steht, oder bei geleisteten Unterhaltszahlungen
 c)
-Beim nicht unterhaltsbeitragspflichtigen, in Wohn- und Wirtschaftsgemeinschaft lebenden Elternteil:
+Beim
+nicht
+unterhaltsbeitragspflichtigen,
+in
+Wohnund
+Wirtschaftsgemeinschaft lebenden Elternteil:
 1.
-Reinvermögen: Fr. 51'844.– zuzüglich Fr. 10'369.– für jedes unterhaltsberechtigte Kind
+Reinvermögen: Fr. 51'844.– zuzüglich Fr. 10'369.– für jedes
+unterhaltsberechtigte Kind
 2.
 Voraussichtliche Jahreseinkünfte: Fr. 32'076.– zuzüglich Fr. 10'691.–
 für jedes unterhaltsberechtigte Kind
@@ -959,8 +961,8 @@ Aufgehoben durch Verordnung vom 22. November 2006, in Kraft seit 1. Januar 2007
 
 Die Grenzbeträge gemäss Absatz 1 beruhen auf einem Indexstand der
 Konsumentenpreise des Bundesamtes für Statistik von 104,0 Punkten (Stand
-September 2008; Basis Dezember 2005 = 100,0 Punkte). Sie verändern sich per 1.
-Januar des folgenden Jahres aufgrund der Veränderung des Landesindexes der
+September 2008; Basis Dezember 2005 = 100,0 Punkte). Sie verändern sich per
+1. Januar des folgenden Jahres aufgrund der Veränderung des Landesindexes der
 Konsumentenpreise des laufenden Jahres, sofern diese mindestens 1 % beträgt.
 Grundlage für die Berechnung bildet der September-Index des laufenden Jahres. Das
 Departement Gesundheit und Soziales teilt den Gemeinden jeweils die
@@ -1050,8 +1052,7 @@ erwünschtes soziales Verhalten unterstützt. Soweit möglich ist eine erneute
 berufliche Eingliederung anzustreben.
 2
 Von der Rückerstattungspflicht sind nebst den Programmkosten auch die
-Sozialversicherungsbeiträge und die während der Programmdauer als Lohn
-ausgerichtete Sozialhilfe ausgenommen.
+Sozialversicherungsbeiträge und die während der Programmdauer als Lohn ausgerichtete Sozialhilfe ausgenommen.
 § 30a 1) Einarbeitungszuschüsse; Dauer und Höhe, Modalitäten (§ 41b SPG)
 1
 Einarbeitungszuschüsse werden für längstens sechs Monate ausgerichtet, in
@@ -1063,8 +1064,7 @@ Bruttolohns.
 3
 Das Gesuch um Einarbeitungszuschüsse ist durch die Sozialhilfe beziehende
 Person zusammen mit einer Bestätigung des Arbeitgebers auf den vom Kantonalen
-Sozialdienst zur Verfügung gestellten Formularen vor Antritt des
-Arbeitsverhältnisses bei der Gemeinde einzureichen.
+Sozialdienst zur Verfügung gestellten Formularen vor Antritt des Arbeitsverhältnisses bei der Gemeinde einzureichen.
 
 1)
 
@@ -1090,9 +1090,8 @@ gewährt.
 Einarbeitungszuschüsse sind nicht rückerstattungspflichtig.
 7
 Der Kantonale Sozialdienst und die Gemeinden führen eine Statistik über die von
-ihnen ausgerichteten Einarbeitungszuschüsse. Die Gemeinden melden
-Einarbeitungszuschüsse, welche nicht in Zusammenarbeit mit dem Kanton gemäss
-Absatz 4 ausgerichtet wurden, dem Kantonalen Sozialdienst auf dem von ihm zur
+ihnen ausgerichteten Einarbeitungszuschüsse. Die Gemeinden melden Einarbeitungszuschüsse, welche nicht in Zusammenarbeit mit dem Kanton gemäss Absatz
+4 ausgerichtet wurden, dem Kantonalen Sozialdienst auf dem von ihm zur
 Verfügung gestellten Formular.
 
 5. Behörden
