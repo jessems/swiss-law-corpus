@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "451.111"
 title: "Vollzugsverordnung zum Wasserrechtsgesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/83616/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/83619/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16930"
 format: "pdf"
 ---
@@ -30,7 +30,6 @@ bezeichnete Departement ist das Umweltdepartement.
 
 2. Wassernutzung mit Wärmepumpen
 
-1
 Die Nutzung öffentlicher Gewässer durch Wärmepumpen bedarf einer Bewilligung oder Konzession nach Massgabe der §§ 9 ff. des Gesetzes.
 2
 Die Konzessions- oder Bewilligungsbehörde setzt die einmalige und die wiederkehrende Abgabe im Rahmen der Gebührenordnung für die Verwaltung und
@@ -40,6 +39,7 @@ führen würde.
 3
 Der Regierungsrat erlässt Richtlinien über die Nutzung öffentlicher Gewässer
 zu Wärmezwecken und das dabei zu beachtende Verfahren.
+1
 
 §3
 
@@ -62,12 +62,13 @@ Verfahren einzubeziehen.
 1
 
 §56
-1
 Sicherungsmassnahmen im Sinne von § 44 des Gesetzes ordnet, soweit nicht
 ein Verfahren nach den §§ 48 und 49 des Gesetzes durchzuführen ist, der Bezirksrat an. Er bestimmt die auszuführenden Arbeiten, setzt dafür Frist an und
 regelt die Verteilung der Kosten.
 
-SRSZ 1.2.2009
+1
+
+SRSZ 1.1.2015
 
 1
 
@@ -82,7 +83,6 @@ Entscheid Gelegenheit zu geben, sich schriftlich oder mündlich zur beabsichtigt
 
 5. Festlegung des Pflichtenkreises
 
-1
 Der Bezirksrat lässt das generelle Projekt gemäss § 49 Abs. 1 des Gesetzes
 erstellen.
 2
@@ -90,6 +90,7 @@ Wo eine Wuhrkorporation besteht, lässt diese das generelle Projekt erstellen
 und weist es dem Bezirksrat ein.
 3
 Die Kosten der generellen Projekte werden dem Perimeter belastet.
+1
 
 §7
 Vor der Festlegung des Pflichtenkreises legt der Bezirksrat oder die von ihm
@@ -138,41 +139,37 @@ im Pflichtenkreis liegenden Grundstücke Bedacht zu nehmen.
 2
 Die Einschätzung von privaten und öffentlichen Werken und Anlagen erfolgt
 aufgrund des Realwertes. Dabei gelten folgende Ansätze:
-Fr.
-100.-/m2
 Autobahnen (Gesamtfläche inklusive Nebenanlagen)
-1
-
+Fr. 125.--/m2
 Hauptstrassen und Verbindungsstrassen
 (Gesamtfläche inklusive Nebenanlagen)
 Fr.
-70.-/m2
+85.--/m2
 Nebenstrassen, Parkplätze, Abstellflächen und dergleichen
 Fr.
-50.-/m2
-Wald- und Erschliessungsstrassen
+60.--/m2
 Fr.
-20.-/m2
+25.--/m2
+Wald- und Erschliessungsstrassen
 Bahngeleiseanlagen inklusive Leitungen
 Nebenanlagen, ausser Bahnhofgebäude
-Fr. 2000.-/m1
+Fr. 2420.--/ml
 Bahnanlagen Einspur
-Fr. 1200.-/m1
+Fr. 1450.--/ml
 Hochspannungsanlagen über 380 kV inklusive Masten
-Fr.
-250.-/m1
+Fr. 305.--/ml
 Hochspannungsanlagen 130-380 kV inklusive Masten
-Fr.
-150.-/m1
+Fr. 185.--/ml
 El. Leitungen 50-130 kV und Koaxialkabel PTT
-Fr.
-100.-/m1
+Fr. 125.--/ml
 El. Leitungen, Telefon-, Wasser- und Gasleitungen
 Fr.
-50.-/m1
-Militärische Bauten und Anlagen: Gemäss separater Vereinbarung mit dem EMD.
+65.--/ml
+Militärische Bauten und Anlagen: Gemäss separater Vereinbarung mit dem VBS.
 3
 Abwasserleitungen werden nicht belastet.
+1
+
 § 12
 Für die bisherige Belastung eines Grundstückes mit Unterhalt und Sicherungsmassnahmen (Wuhrpflicht) wird ein nach der Länge des Uferstückes zu
 bemessender fester Betrag festgelegt. Der Zustand des Ufers und allfällige vom
@@ -192,7 +189,7 @@ In die erste Zone werden alle Objekte eingeteilt, die in ihrem Bestand oder
 ihrer Sicherheit vom Gewässer bedroht sind.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 3
 
@@ -260,7 +257,6 @@ Es führt die Verhandlungen mit dem Bund durch.
 
 d) Aufgaben der Beitragsempfänger
 
-1
 Die Wuhrkorporationen und die Bauherren sind verpflichtet, dem Amt für
 Wasserbau auf deren Aufforderung hin die erforderlichen und vollständigen
 Grundlagen für Einzelprojekte sowie für Projekte, welche in das Grundangebot
@@ -274,6 +270,7 @@ rechtskräftige Baubewilligung zu enthalten.
 Die Beitragsempfänger haben dem Amt für Wasserbau laufend über den Stand
 der Arbeiten zu informieren und die für den Controllingbericht des Kantons
 zuhanden des Bundes erforderlichen Angaben bereit zu stellen.
+1
 
 § 13e 13
 
@@ -285,23 +282,23 @@ Mindestanforderungen des Bundes zu erfüllen.
 
 8. Grundlagenbeschaffung
 
-1
 Das Amt für Wasserbau zusammen mit den Bezirken erhebt die Grundlagen für
 den Hochwasserschutz gemäss Art. 27 der Verordnung über den Wasserbau vom
 2. November 1994.15
 2
-Es beantragt den für die Richt- und Nutzungsplanung zuständigen Behörden
-die Berücksichtigung der Gefahrengebiete und des Raumbedarfs der Gewässer.
+Es beantragt den für die Richt- und Nutzungsplanung zuständigen Behörden die
+Berücksichtigung der Gefahrengebiete und des Raumbedarfs der Gewässer.
+1
 
 § 14 16
 
 9. Sanktionen
 
-1
 Wer Bestimmungen des Wasserrechtsgesetzes oder dieser Verordnung zuwiderhandelt, wird, soweit nicht andere Strafbestimmungen anwendbar sind, mit
 Busse bestraft.
 2
 Der Fehlbare kann verhalten werden, Schäden, die durch pflichtwidriges Handeln oder Unterlassen entstanden sind, auf seine Kosten zu beheben. Die zuständige Behörde ist nötigenfalls zur Ersatzvornahme berechtigt.
+1
 
 § 15 17
 
@@ -314,27 +311,28 @@ Sie tritt mit der Veröffentlichung in Kraft.18
 1
 
 1
+
 GS 16-799 mit Änderungen vom 11. Februar 1980 (GS 17-217), 26. Januar 1993 (GS 18323), vom 3. Juli 2001 (GschG-VV, GS 20-132), vom 7. Januar 2002 (mit VV über Aufgaben
 und Gliederung der Departemente, GS 20-197), vom 11. Dezember 2007 (Umsetzung NFA, GS
-21-159b), vom 17. Juni 2008 (GS 22-22s) und vom 18. Juni 2008 (VVzPBG, GS 22-19f).
-
-SRSZ 1.2.2009
+21-159b), vom 17. Juni 2008 (GS 22-22s), vom 18. Juni 2008 (VVzPBG, GS 22-19f) und vom
+5. Juli 2011 (GS 23-8).
+2
+SRSZ 451.100.
+SRSZ 1.1.2015
 
 5
 
 451.111
-2
+3
 
-SRSZ 451.100.
 Fassung vom 17. Juni 2008.
-4
 Abs. 2 in der Fassung vom 7. Januar 2002 und Abs. 3 in der Fassung vom 11. Februar 1980.
 5
 Abs. 1 und 3 in der Fassung vom 26. Januar 1993; Abs. 2 in der Fassung vom 18. Juni 2008.
 6
 Abs. 2 in der Fassung vom 17. Juni 2008.
 7
-Abs. 2 in der Fassung vom 26. Januar 1993.
+Abs. 2 in der Fassung vom 5. Juli 2011.
 8
 Abs. 1 bis 3 in der Fassung vom 11. Dezember 2007 und Abs. 4 in der Fassung vom 17. Juni
 2008.
@@ -360,8 +358,9 @@ SR 721.100.1.
 18
 24. September 1976; Änderungen vom 26. Januar 1993 sind am 1. Januar 1993, vom 3. Juli
 2001 am 1. Juli 2001 (Abl 2001 1174), vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002
-54), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402) und vom 17. und 18. Juni
-2008 am 1. Juli 2008 (Abl 2008 1323, 1339) in Kraft getreten.
-3
+54), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402), vom 17. und 18. Juni 2008
+am 1. Juli 2008 (Abl 2008 1323, 1339) und vom 5. Juli 2011 am 1. August 2011 (Abl 2011
+1394) in Kraft getreten.
+4
 
 6
