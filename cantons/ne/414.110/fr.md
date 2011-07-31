@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2011-03-23"
-source: "https://www.lexfind.ch/tolv/53621/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/53623/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10091"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 d’application de la loi sur la formation professionnelle
 
 Etat au
-23 mars 2011
+er
+1 août 2011
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -47,8 +48,8 @@ l'application des dispositions fédérales et cantonales en matière de formatio
 professionnelle et continue.
 2
 
-Le service des formations postobligatoires (ci-après: le service) exerce les
-pouvoirs dévolus à l'autorité cantonale.
+Le service des formations postobligatoires et de l'orientation (ci-après: le
+service) exerce les pouvoirs dévolus à l'autorité cantonale.
 3
 
 Au surplus, les compétences des organes de la formation professionnelle sont
@@ -71,7 +72,8 @@ RSN 414.10
 4)
 er
 Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
-2010
+er
+2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 
 1
 
@@ -1635,7 +1637,7 @@ autant de fois que nécessaire mais au moins trois fois l'an (art. 62 LFP).
 
 2. Composition
 
-Art. 84
+Art. 849)
 
 1
 
@@ -1649,8 +1651,8 @@ a) un conseiller ou une conseillère communal-e par ville siège d'une école
 professionnelle du canton en charge de l'éducation;
 b) trois représentants des organisations faîtières de l'économie;
 c) un-e représentant-e des institutions du domaine de la santé et du social;
-d) un-e représentant-e syndical-e;
-e) un-e représentant-e des enseignants;
+d) un-e représentant-e de l'office des hautes écoles et de la recherche;
+e) un-e représentant-e de l'office de l'orientation scolaire et professionnelle;
 f) un-e représentant-e du personnel technique et administratif.
 3
 
@@ -1659,9 +1661,8 @@ Participent au Conseil avec voix consultative:
 a) le ou la chef-fe du service;
 b) les directeurs d'établissements;
 c) un-e représentant-e de la HE-Arc;
-d) un-e représentant-e du service des hautes écoles et de la recherche;
-e) un-e représentant-e du service cantonal de l'orientation scolaire et
-professionnelle;
+d) un-e représentant-e de l'office des hautes écoles et de la recherche;
+e) un-e représentant-e de l'office de l'orientation scolaire et professionnelle;
 f) un-e représentant-e du service de l'enseignement obligatoire;
 g) un-e représentant-e du service de l'emploi;
 h) deux représentants des élèves.
@@ -1680,6 +1681,11 @@ e) préaviser l'offre globale en matière de formation professionnelle dans le
 canton;
 f) être informé et éventuellement se prononcer sur des éléments statistiques
 et financiers relatifs à la formation professionnelle;
+9)
+
+er
+
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 
 21
 
@@ -1954,12 +1960,12 @@ TITRE VIII
 Dispositions transitoires et finales
 Voies de droit
 
-Art. 1049) 1Les décisions prises en application du présent règlement peuvent
+Art. 10410) 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours au département, puis auprès du Tribunal cantonal.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197910), s'applique pour le surplus.
+197911), s'applique pour le surplus.
 Dispositions
 transitoires
 
@@ -1972,46 +1978,46 @@ Abrogation
 
 Art. 106 Sont abrogés:
 – le règlement d'application de la loi sur la formation professionnelle, du 14
-juin 198211);
+juin 198212);
 – le règlement organique temporaire d'application de la loi sur la formation
-professionnelle, du 21 septembre 200512).
+professionnelle, du 21 septembre 200513).
 
 Modifications
 
 Art. 107 1L'arrêté instituant l'obligation de fournir une attestation médicale
 avant l'entrée en apprentissage dans les professions de boulanger et de
-boulanger–pâtissier, du 11 avril 198413), est modifié comme suit:
-Art. 3, al. 214)
-Art. 415)
+boulanger–pâtissier, du 11 avril 198414), est modifié comme suit:
+Art. 3, al. 215)
+Art. 416)
 2
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans les professions de cuisinier, cuisinière ou de
-sommelier, sommelière, du 11 avril 198416), est modifié comme suit:
-Art. 3, al. 217)
-Art. 418)
-9)
+sommelier, sommelière, du 11 avril 198417), est modifié comme suit:
+Art. 3, al. 218)
+Art. 419)
+10)
 
 Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
 er
 N°45) avec effet au 1 janvier 2011
-10)
-RSN 152.130
 11)
-RLN VIII 299
+RSN 152.130
 12)
-FO 2005 N° 74
+RLN VIII 299
 13)
-RSN 414.301.1
+FO 2005 N° 74
 14)
-Texte inséré dans ledit A
+RSN 414.301.1
 15)
 Texte inséré dans ledit A
 16)
-RSN 414.301.2
-17)
 Texte inséré dans ledit A
+17)
+RSN 414.301.2
 18)
+Texte inséré dans ledit A
+19)
 Texte inséré dans ledit A
 
 25
@@ -2021,16 +2027,16 @@ Texte inséré dans ledit A
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans la profession de peintre en automobiles, du 28 août
-198419), est modifié comme suit:
-Art. 3, al. 220)
-Art. 421)
+198420), est modifié comme suit:
+Art. 3, al. 221)
+Art. 422)
 4
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans la profession de peintre en bâtiment, du 28 août
-198422), est modifié comme suit:
-Art. 3, al. 223)
-Art. 424)
+198423), est modifié comme suit:
+Art. 3, al. 224)
+Art. 425)
 Entrée en vigueur
 
 Art. 108 1Le présent règlement entre en vigueur le 21 août 2006.
@@ -2039,18 +2045,18 @@ Art. 108 1Le présent règlement entre en vigueur le 21 août 2006.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-19)
+20)
 
 RSN 414.301.3
 Texte inséré dans ledit A
-21)
-Texte inséré dans ledit A
 22)
-RSN 414.310.4
-23)
 Texte inséré dans ledit A
+23)
+RSN 414.310.4
 24)
 Texte inséré dans ledit A
-20)
+25)
+Texte inséré dans ledit A
+21)
 
 26
