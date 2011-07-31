@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordinanza del 28 giugno 2000 sull'organizzazione del Dipartimento federale dell'interno (OOrg-DFI)"
 short: "OOrg-DFI"
 lang: "it"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20100801-it-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20110801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Dipartimento federale dell’interno
 (OOrg-DFI)
-del 28 giugno 2000 (Stato 1° agosto 2010)
+del 28 giugno 2000 (Stato 1° agosto 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale del
@@ -159,8 +159,8 @@ c.4
 
 gestione del Servizio per la lotta al razzismo e della segreteria della Commissione federale contro il razzismo.
 
-Introdotto dal n. 2 dell’all. 2 all’O del 19 nov. 2003 sui disabili, in vigore dal 1° gen. 2004
-(RU 2003 4501).
+Introdotto dal n. 2 dell’all. 2 all’O del 19 nov. 2003 sui disabili, in vigore dal
+1° gen. 2004 (RU 2003 4501).
 Nuovo testo giusta l'art. 13 cpv. 2 dell'O del 14 ott. 2009 sui progetti in favore dei diritti
 umani e contro il razzismo, in vigore dal 1° gen. 2010 (RU 2009 5327).
 
@@ -224,8 +224,8 @@ a.
 partecipa all’elaborazione di atti normativi federali, nella misura in cui sono
 significativi per la parità;
 
-Introdotto dal n. 2 dell’all. 2 all’O del 19 nov. 2003 sui disabili, in vigore dal 1° gen. 2004
-(RU 2003 4501).
+Introdotto dal n. 2 dell’all. 2 all’O del 19 nov. 2003 sui disabili, in vigore dal
+1° gen. 2004 (RU 2003 4501).
 RS 151.3
 RS 151.31
 
@@ -880,6 +880,13 @@ Cancelleria federale e Dipartimenti federali
 
 nell’ordinanza del 28 settembre 200141 concernente l’organizzazione dell’Istituto
 svizzero per gli agenti terapeutici.
+Art. 16g42
+
+Commissione di alta vigilanza della previdenza professionale
+
+I compiti e l’organizzazione della Commissione di alta vigilanza della previdenza
+professionale sono disciplinati nella legge federale del 25 giugno 198243 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità e nel regolamento di
+organizzazione e di gestione emanato conformemente a tale legge.
 
 Capitolo 4: Disposizioni finali
 Art. 17
@@ -891,13 +898,13 @@ Art. 18
 
 Abrogazione del diritto vigente
 
-L’ordinanza istitutiva del 24 febbraio 198842 dell’Ufficio per l’uguaglianza fra
+L’ordinanza istitutiva del 24 febbraio 198844 dell’Ufficio per l’uguaglianza fra
 donna e uomo è abrogata.
 Art. 19
 
 Modifica del diritto vigente
 
-…43
+…45
 Art. 20
 
 Entrata in vigore
@@ -908,10 +915,14 @@ La presente ordinanza entra in vigore il 1° agosto 20
 41
 42
 43
+44
+45
 
 12
 
 RS 812.21
 RS 812.216
+Introdotto dal n. I dell'O del 10 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3321).
+RS 831.40
 [RU 1988 408]
-Le modifiche possono essere consultate alla RU 2000 1837.
+Le mod. possono essere consultate alla RU 2000 1837.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Organisationsverordnung vom 28. Juni 2000 für das Eidgenössische Departement des Innern (OV-EDI)"
 short: "OV-EDI"
 lang: "de"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20100801-de-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20110801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Departement des Innern
 172.212.1
 
 (OV-EDI)
-vom 28. Juni 2000 (Stand am 1. August 2010)
+vom 28. Juni 2000 (Stand am 1. August 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -511,7 +511,7 @@ d.18 Es informiert über den Gesundheits-, Konsumenten- und Versicherungsschutz.
 
 e.
 
-Es überprüft die Wirkung Rechtsetzender und anderer Massnahmen auf die
+Es überprüft die Wirkung rechtsetzender und anderer Massnahmen auf die
 Gesundheit.
 
 f.
@@ -858,19 +858,12 @@ Art. 16f39
 Swissmedic, Schweizerisches Heilmittelinstitut
 
 Aufgaben und Organisation von Swissmedic, dem Schweizerischen Heilmittelinstitut, sind im Heilmittelgesetz vom 15. Dezember 200040 und in der Organisationsverordnung vom 28. September 200141 für das Schweizerische Heilmittelinstitut geregelt.
+Art. 16g42
 
-4. Kapitel: Schlussbestimmungen
-Art. 17
+Oberaufsichtskommission Berufliche Vorsorge
 
-Geschäftsordnung
-
-Das Departement erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
-Art. 18
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 24. Februar 198842 über das Büro für die Gleichstellung von
-Frau und Mann wird aufgehoben.
+Aufgaben und Organisation der Oberaufsichtskommission Berufliche Vorsorge sind
+im Bundesgesetz vom 25. Juni 198243 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge und im gestützt darauf erlassenen Organisations- und Geschäftsreglement geregelt.
 
 34
 35
@@ -881,6 +874,7 @@ Frau und Mann wird aufgehoben.
 40
 41
 42
+43
 
 12
 
@@ -895,25 +889,41 @@ Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug.
 (AS 2010 3175).
 SR 812.21
 SR 812.216
-[AS 1988 408]
+Eingefügt durch Ziff. I der V vom 10. Juni 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3321).
+SR 831.40
 
 Organisationsverordnung für das EDI
 
-Art. 19
-
 172.212.1
+
+4. Kapitel: Schlussbestimmungen
+Art. 17
+
+Geschäftsordnung
+
+Das Departement erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
+Art. 18
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 24. Februar 198844 über das Büro für die Gleichstellung von
+Frau und Mann wird aufgehoben.
+Art. 19
 
 Änderung bisherigen Rechts
 
-…43
+…45
 Art. 20
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2000 in Kraft.
 
-43
+44
+45
 
+[AS 1988 408]
 Die Änderungen können unter AS 2000 1837 konsultiert werden.
 
 13
