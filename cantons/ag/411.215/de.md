@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.215"
 title: "Verordnung über die Weiterbildung der Lehrpersonen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/4347/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/4350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1238"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Weiterbildung der Lehrpersonen
 (Weiterbildungsverordnung Lehrpersonen)
-Vom 15. November 2006 (Stand 1. Januar 2007)
+Vom 15. November 2006 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 21 Abs. 1 des Gesetzes über die Anstellung von Lehrpersonen (GAL)
@@ -26,9 +26,8 @@ beschliesst:
 Begriff
 1
 Als Weiterbildung gilt die Aneignung von Wissen, Fähigkeiten und Fertigkeiten,
-welche dem Erhalt oder der Entwicklung der bereits vorhandenen beruflichen
-Qualifikationen dienen oder für die Übernahme neuer Funktionen notwendig sind
-sowie die Persönlichkeitsbildung.
+welche dem Erhalt oder der Entwicklung der bereits vorhandenen beruflichen Qualifikationen dienen oder für die Übernahme neuer Funktionen notwendig sind sowie
+die Persönlichkeitsbildung.
 § 2
 Weiterbildungsarten
 Als Weiterbildungen gelten insbesondere
@@ -44,15 +43,14 @@ Intensivweiterbildungen, Nachdiplomkurse und -studien.
 
 § 3
 Leistungsvereinbarungen
-Das Departement Bildung, Kultur und Sport schliesst mit Anbieterinnen und
-Anbietern von Weiterbildungen für Lehrpersonen Leistungsvereinbarungen ab.
-
+Das Departement Bildung, Kultur und Sport schliesst mit Anbieterinnen und Anbietern von Weiterbildungen für Lehrpersonen Leistungsvereinbarungen ab.
 1
 
 1)
 
 SAR 411.200
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2006 S. 259
 
 1
@@ -60,10 +58,8 @@ AGS 2006 S. 259
 411.215
 2
 
-Das Departement Bildung, Kultur und Sport berücksichtigt die Anliegen
-hinsichtlich der inhaltlichen Ausgestaltung der Weiterbildungen seitens der
-Personal- oder Berufsverbände im Sinne von § 40 Abs. 1 GAL beim Abschluss der
-Leistungsvereinbarungen angemessen.
+Das Departement Bildung, Kultur und Sport berücksichtigt die Anliegen hinsichtlich der inhaltlichen Ausgestaltung der Weiterbildungen seitens der Personal- oder
+Berufsverbände im Sinne von § 40 Abs. 1 GAL beim Abschluss der Leistungsvereinbarungen angemessen.
 § 4
 Weiterbildungskosten
 Die Weiterbildungskosten umfassen
@@ -79,11 +75,9 @@ Stellvertretungskosten.
 
 § 5
 Verpflichtungszeit
-Übersteigen die übernommenen Weiterbildungskosten Fr. 7'000.–, hat die
-Anstellungsbehörde mit der Lehrperson schriftlich eine Verpflichtungszeit für den
-Mehrbetrag und eine Rückerstattungspflicht zu Gunsten des Kantons zu vereinbaren.
-Die Verpflichtungszeit beginnt mit Abschluss der Weiterbildung und bemisst sich
-wie folgt
+Übersteigen die übernommenen Weiterbildungskosten Fr. 7'000.–, hat die Anstellungsbehörde mit der Lehrperson schriftlich eine Verpflichtungszeit für den Mehrbetrag und eine Rückerstattungspflicht zu Gunsten des Kantons zu vereinbaren. Die
+Verpflichtungszeit beginnt mit Abschluss der Weiterbildung und bemisst sich wie
+folgt
 a)
 bis Fr. 12'000.–
 1 Jahr
@@ -97,8 +91,7 @@ c)
 Für die Berechnung der Verpflichtungszeit sind die Stellvertretungskosten nicht
 massgebend.
 3
-Bei Weiterbildungen mit einer Dauer von mehr als 12 Monaten beginnt die
-Verpflichtungszeit, sobald die Hälfte der Weiterbildung absolviert ist.
+Bei Weiterbildungen mit einer Dauer von mehr als 12 Monaten beginnt die Verpflichtungszeit, sobald die Hälfte der Weiterbildung absolviert ist.
 4
 Kurse, die aus mehreren Modulen bestehen, gelten als eine Weiterbildung.
 1
@@ -106,8 +99,7 @@ Kurse, die aus mehreren Modulen bestehen, gelten als eine Weiterbildung.
 § 6
 Rückerstattungspflicht
 1
-Eine anteilsmässige Rückerstattung der Weiterbildungskosten an den Kanton
-haben Lehrpersonen zu leisten, die vor Ablauf der Verpflichtungszeit nicht mehr an
+Eine anteilsmässige Rückerstattung der Weiterbildungskosten an den Kanton haben Lehrpersonen zu leisten, die vor Ablauf der Verpflichtungszeit nicht mehr an
 einem öffentlichen Kindergarten oder einer öffentlichen Schule im Kanton Aargau
 unterrichten, sofern
 a)
@@ -115,44 +107,36 @@ sie selbst kündigen,
 b)
 das Arbeitsverhältnis gemäss den §§ 10 Abs. 1, 11 Abs. 1 lit. c oder 12 GAL
 durch die Anstellungsbehörde aufgelöst wird.
-3
-Keine Rückerstattung muss geleistet werden
-a)
-wenn es sich um angeordnete Weiterbildungen handelt,
 
 2
 
 411.215
-b)
+2
 
-bei Stellenwechsel innerhalb des Kantons Aargau von öffentlichen
-Kindergärten und Schulen an anerkannte Sonderschulen und Heime mit
-privatrechtlicher Trägerschaft oder an Privatschulen gemäss § 58 des
-Schulgesetzes vom 17. März 1981 1).
+Keine Rückerstattung muss geleistet werden
+a)
+wenn es sich um angeordnete Weiterbildungen handelt,
+b)
+bei Stellenwechsel innerhalb des Kantons Aargau von öffentlichen Kindergärten und Schulen an anerkannte Sonderschulen und Heime mit privatrechtlicher Trägerschaft oder an Privatschulen gemäss § 58 des Schulgesetzes vom
+17. März 1981 1).
 
 § 7
 Verzicht auf Rückerstattung
 1
 Bei Nichteinhaltung der Verpflichtungszeit kann das Departement Bildung, Kultur
-und Sport aus wichtigen Gründen auf die Rückerstattung ganz oder teilweise
-verzichten.
+und Sport aus wichtigen Gründen auf die Rückerstattung ganz oder teilweise verzichten.
 2
 Wichtige Gründe sind insbesondere Beendigung von Anstellungsverhältnissen in
-gegenseitigem Einvernehmen, infolge Invalidität oder Mutterschaft sowie
-Kündigungen im Sinne von § 11 Abs. 1 lit. a und b GAL.
+gegenseitigem Einvernehmen, infolge Invalidität oder Mutterschaft sowie Kündigungen im Sinne von § 11 Abs. 1 lit. a und b GAL.
 § 8
 Nichtbeenden einer Weiterbildung
-Bei Abbruch der Weiterbildung oder bei Nichtbestehen der Abschluss- oder
-Diplomprüfung entscheidet das Departement Bildung, Kultur und Sport über die
-Rückerstattung.
+Bei Abbruch der Weiterbildung oder bei Nichtbestehen der Abschluss- oder Diplomprüfung entscheidet das Departement Bildung, Kultur und Sport über die Rückerstattung.
 
 1
 
 § 9
 Kündigung vor Abschluss der Weiterbildung
-Bei Kündigungen durch Lehrpersonen oder bei fristlosen Kündigungen der
-Anstellungsbehörde vor Abschluss einer Weiterbildung entscheidet das Departement
-Bildung, Kultur und Sport über die Rückerstattung.
+Bei Kündigungen durch Lehrpersonen oder bei fristlosen Kündigungen der Anstellungsbehörde vor Abschluss einer Weiterbildung entscheidet das Departement Bildung, Kultur und Sport über die Rückerstattung.
 
 1
 
@@ -161,10 +145,16 @@ Bildung, Kultur und Sport über die Rückerstattung.
 Der Kanton kann bei Neuanstellungen die nachgewiesenen Rückerstattungskosten
 einer Lehrperson vollständig oder teilweise übernehmen.
 2
-Bei Übernahme von Rückzahlungsverpflichtungen ist § 5 Abs. 1 sinngemäss
-anwendbar.
+Bei Übernahme von Rückzahlungsverpflichtungen ist § 5 Abs. 1 sinngemäss anwendbar.
 1
 
+1)
+
+SAR 401.100
+
+3
+
+411.215
 2. Weiterbildung von Lehrpersonen an den Kindergärten und
 der Volksschule
 2.1. Allgemeines
@@ -173,84 +163,59 @@ Anordnung
 1
 Die Anstellungsbehörde kann gegenüber einer Lehrperson in begründeten Fällen
 die Absolvierung einer Weiterbildung anordnen.
-1)
-
-SAR 401.100
-
-3
-
-411.215
 2
-
-Das Departement Bildung, Kultur und Sport kann gegenüber den
-Anstellungsbehörden anordnen, ihre Lehrpersonen an vom Departement
-obligatorisch erklärten Weiterbildungen teilnehmen zu lassen.
-
+Das Departement Bildung, Kultur und Sport kann gegenüber den Anstellungsbehörden anordnen, ihre Lehrpersonen an vom Departement obligatorisch erklärten
+Weiterbildungen teilnehmen zu lassen.
 § 12
 Koordination
+1
 Die Lehrpersonen tragen zusammen mit der Schulleitung die Verantwortung für
 die berufliche und persönliche Entwicklung.
 2
-Weiterbildungen werden in der Regel zwischen den Lehrpersonen und der
-Schulleitung vereinbart.
+Weiterbildungen werden in der Regel zwischen den Lehrpersonen und der Schulleitung vereinbart.
 3
-Teilzeitbeschäftigte
-haben
-dieselbe
-Weiterbildungsverpflichtung
-wie
-Vollzeitbeschäftigte. Die Anrechnung einer Weiterbildung an die gemeinsame und
-individuelle Arbeitszeit erfolgt bei den Teilzeitbeschäftigten proportional zum
-vereinbarten Beschäftigungsgrad.
-1
-
+…*
 § 13
 Spesen
-1
 Spesen, die im Zusammenhang mit Weiterbildungen anfallen, werden vom Kanton
 nicht vergütet.
+
+1
 
 2.2. Individuelle Weiterbildung
 § 14
 Rahmenbedingungen
 1
-Individuelle Weiterbildungen sind in der Regel während der frei gestaltbaren
-Arbeitszeit zu absolvieren.
+Individuelle Weiterbildungen sind in der Regel während der frei gestaltbaren Arbeitszeit zu absolvieren.
 2
 Individuelle Weiterbildungen, die in die Unterrichtszeit fallen, müssen von der
-Schulleitung bewilligt werden, sofern die Weiterbildung nicht mehr als fünf
-Schultage dauert. Mehr als fünf Tage dauernde Weiterbildungen sind auf Antrag der
+Schulleitung bewilligt werden, sofern die Weiterbildung nicht mehr als fünf Schultage dauert. Mehr als fünf Tage dauernde Weiterbildungen sind auf Antrag der
 Schulleitung vom Departement Bildung, Kultur und Sport zu bewilligen.
+
+4
+
+411.215
+
 § 15
 
 Intensivweiterbildung
 a) Gewährung von bezahltem Urlaub
 1
-Das Departement Bildung, Kultur und Sport gewährt Lehrpersonen zwecks
-Intensivweiterbildung bezahlten Urlaub, wenn sie
+Das Departement Bildung, Kultur und Sport gewährt Lehrpersonen zwecks Intensivweiterbildung bezahlten Urlaub, wenn sie
 a)
 mindestens 8 Jahre lang Unterricht im Kanton Aargau erteilt haben, wobei die
 Zeit als Mitglied einer Schulleitung angerechnet wird,
 b)
 sich schriftlich bereit erklären, nach Abschluss der Intensivweiterbildung
-während einer gemäss § 5 berechneten Zeitdauer an einem öffentlichen
-Kindergarten beziehungsweise an einer Volksschule im Kanton Aargau zu
-unterrichten,
+während einer gemäss § 5 berechneten Zeitdauer an einem öffentlichen Kindergarten beziehungsweise an einer Volksschule im Kanton Aargau zu unterrichten,
 c)
 das schriftliche Einverständnis ihrer Anstellungsbehörde zur Stellung des
 Urlaubsgesuchs vorlegen können,
-
-4
-
-411.215
 d)
-
-die von der Anbieterin oder dem Anbieter der Intensivweiterbildung
-festgelegten Teilnahmevoraussetzungen erfüllen.
+die von der Anbieterin oder dem Anbieter der Intensivweiterbildung festgelegten Teilnahmevoraussetzungen erfüllen.
 2
 Eine erneute Gewährung eines bezahlten Urlaubs zwecks Intensivweiterbildung ist
-frühestens nach weiteren 12 Jahren im aargauischen Schuldienst und nach
-zurückgelegtem 45. Altersjahr möglich.
+frühestens nach weiteren 12 Jahren im aargauischen Schuldienst und nach zurückgelegtem 45. Altersjahr möglich.
 3
 Lehrpersonen, die das 62. Altersjahr zurückgelegt haben, wird in der Regel kein
 bezahlter Urlaub zwecks Intensivweiterbildung gewährt.
@@ -260,8 +225,7 @@ Die Anstellungsbehörden müssen von ihren Lehrpersonen verlangen, dass sich
 diese über die absolvierte Intensivweiterbildung mittels einer Bestätigung der
 Leistungsanbieterin oder des Leistungsanbieters ausweisen können.
 2
-Kann eine Lehrperson keine Bestätigung vorweisen, gilt bis zum Beweis des
-Gegenteils, dass sie die Intensivweiterbildung im Sinne von § 8 nicht beendet hat.
+Kann eine Lehrperson keine Bestätigung vorweisen, gilt bis zum Beweis des Gegenteils, dass sie die Intensivweiterbildung im Sinne von § 8 nicht beendet hat.
 1
 
 § 17
@@ -273,19 +237,21 @@ Der Kanton übernimmt die Kosten gemäss § 4 lit. a vollumfänglich oder teilwe
 sofern es sich um Weiterbildungen handelt, die das Departement Bildung, Kultur
 und Sport mit einer Leistungsanbieterin oder einem Leistungsanbieter vereinbart hat.
 2
-Die Höhe der Kostenbeteiligung des Kantons wird jährlich vom Departement
-Bildung, Kultur und Sport festgelegt und ergibt sich aus der Ausschreibung des
-jeweiligen Weiterbildungsangebots.
+Die Höhe der Kostenbeteiligung des Kantons wird jährlich vom Departement Bildung, Kultur und Sport festgelegt und ergibt sich aus der Ausschreibung des jeweiligen Weiterbildungsangebots.
+
 § 18
 b) ohne Leistungsvereinbarungen
-1
 Lehrpersonen können über die Schulleitung beim Departement Bildung, Kultur
 und Sport ein Gesuch um Übernahme der Kosten gemäss § 4 lit. a einreichen für
-Weiterbildungen, die nicht in einer vom Departement abgeschlossenen
-Leistungsvereinbarung vorgesehen sind.
+Weiterbildungen, die nicht in einer vom Departement abgeschlossenen Leistungsvereinbarung vorgesehen sind.
+1
+
+5
+
+411.215
 2
-Der Kanton übernimmt die Kosten vollständig oder teilweise, sofern die
-Weiterbildungen
+
+Der Kanton übernimmt die Kosten vollständig oder teilweise, sofern die Weiterbildungen
 a)
 von hohem Interesse für diesen sind,
 b)
@@ -300,60 +266,33 @@ die Kompetenzerweiterung für die Aufgabenerfüllung sehr wertvoll ist und
 vom Departement Bildung, Kultur und Sport nach erfolgter Absprache mit der
 Anstellungsbehörde verlangt wird,
 b)
-sie für die vorgesehenen Einsatzmöglichkeiten der Lehrpersonen
-(Zusatzqualifizierungen für die Übernahme neuer Aufgaben) notwendig sind.
+sie für die vorgesehenen Einsatzmöglichkeiten der Lehrpersonen (Zusatzqualifizierungen für die Übernahme neuer Aufgaben) notwendig sind.
 
-5
-
-411.215
 2.3. Gemeinsame Weiterbildung
 § 19
 Rahmenbedingungen
 1
-Die Anstellungsbehörde kann gemeinsame Weiterbildungen während der
-gemeinsamen Arbeitszeit und während der Unterrichtszeit im Rahmen ihrer
-Kompetenzhalbtage gemäss § 15 Abs. 3 und Abs. 3bis der Verordnung über die
-Volksschule vom 29. April 1985 1) anordnen.
+Die Anstellungsbehörde kann gemeinsame Weiterbildungen während der gemeinsamen Arbeitszeit und während der Unterrichtszeit im Rahmen ihrer Kompetenzhalbtage gemäss § 15 Abs. 3 und Abs. 3bis der Verordnung über die Volksschule
+vom 29. April 1985 1) anordnen.
 2
 Die Anstellungsbehörde darf jedoch für gemeinsame Weiterbildungen höchstens
-gleich viel Unterrichtszeit ausfallen lassen, wie sie für gemeinsame Arbeitszeit
-ansetzt. Pro Woche dürfen höchstens vier Halbtage in die Unterrichtszeit fallen.
+gleich viel Unterrichtszeit ausfallen lassen, wie sie für gemeinsame Arbeitszeit ansetzt. Pro Woche dürfen höchstens vier Halbtage in die Unterrichtszeit fallen.
 § 20
 Hospitationstage
 1
 Den Lehrpersonen stehen zusätzlich zur angeordneten gemeinsamen Weiterbildung
-während der Unterrichtszeit zwei Halbtage pro Schuljahr zur gegenseitigen
-Unterrichtsbeobachtung zur Verfügung. Die Genehmigung erteilt die Schulleitung.
+während der Unterrichtszeit zwei Halbtage pro Schuljahr zur gegenseitigen Unterrichtsbeobachtung zur Verfügung. Die Genehmigung erteilt die Schulleitung.
 
 3. Weiterbildung von Schulleiterinnen und Schulleitern der
 Volksschule
 § 21
 Weiterbildungsvorhaben
 1
-Die Anstellungsbehörde spricht mit den Mitgliedern der Schulleitung deren
-konkrete Weiterbildungsvorhaben nach Massgabe der institutionellen und
-individuellen Bedürfnisse ab und schliesst die entsprechenden Vereinbarungen ab.
+Die Anstellungsbehörde spricht mit den Mitgliedern der Schulleitung deren konkrete Weiterbildungsvorhaben nach Massgabe der institutionellen und individuellen
+Bedürfnisse ab und schliesst die entsprechenden Vereinbarungen ab.
 2
 Hinsichtlich der Gewährung von bezahltem Urlaub zwecks Intensivweiterbildung
 sind die §§ 15 und 16 analog anwendbar.
-3
-Das Departement Bildung, Kultur und Sport kann gegenüber den
-Anstellungsbehörden anordnen, ihre Schulleiterinnen beziehungsweise Schulleiter
-an vom Departement obligatorisch erklärten Weiterbildungen teilnehmen zu lassen.
-§ 22
-Kostenübernahme bei Weiterbildungen
-Hinsichtlich der Kostenübernahme bei Weiterbildungen sind die §§ 17 und 18
-analog anwendbar.
-
-1
-
-§ 23
-Spesen
-Spesen, die im Zusammenhang mit Weiterbildungen anfallen, werden vom Kanton
-nicht vergütet.
-
-1
-
 1)
 
 6
@@ -361,6 +300,21 @@ nicht vergütet.
 SAR 421.311
 
 411.215
+3
+
+Das Departement Bildung, Kultur und Sport kann gegenüber den Anstellungsbehörden anordnen, ihre Schulleiterinnen beziehungsweise Schulleiter an vom Departement obligatorisch erklärten Weiterbildungen teilnehmen zu lassen.
+§ 22
+Kostenübernahme bei Weiterbildungen
+1
+Hinsichtlich der Kostenübernahme bei Weiterbildungen sind die §§ 17 und 18
+analog anwendbar.
+§ 23
+Spesen
+Spesen, die im Zusammenhang mit Weiterbildungen anfallen, werden vom Kanton
+nicht vergütet.
+
+1
+
 4. Weiterbildung von Lehrpersonen an den kantonalen Schulen
 4.1. Allgemeines
 § 24
@@ -369,70 +323,57 @@ Weiterbildungsvorhaben
 Die Schulleitung spricht mit den Lehrpersonen deren konkrete Weiterbildungsvorhaben nach Massgabe der institutionellen und individuellen Bedürfnisse
 ab und schliesst die entsprechenden Vereinbarungen ab.
 2
-Teilzeitbeschäftigte
-haben
-dieselbe
-Weiterbildungsverpflichtung
-wie
-Vollzeitbeschäftigte. Die Anrechnung einer Weiterbildung an die gemeinsame und
-individuelle Arbeitszeit erfolgt bei den Teilzeitbeschäftigten proportional zum
-vereinbarten Beschäftigungsgrad.
+Teilzeitbeschäftigte haben dieselbe Weiterbildungsverpflichtung wie Vollzeitbeschäftigte. Die Anrechnung einer Weiterbildung an die gemeinsame und individuelle
+Arbeitszeit erfolgt bei den Teilzeitbeschäftigten proportional zum vereinbarten Beschäftigungsgrad.
 § 25
 Globalbudget; Kompetenzen der Schulleitung
-1
 Die Schulleitung verfügt im Rahmen ihres Globalbudgets über finanzielle Mittel
 für die individuellen und gemeinsamen Weiterbildungen ihrer Lehrpersonen.
 2
 Die Schulleitung entscheidet im Rahmen ihrer finanziellen Möglichkeiten und je
 nach Interessenslage des Kantons über
 a)
-die Ausrichtung von Beiträgen an die Kosten für individuelle
-Weiterbildungen,
+die Ausrichtung von Beiträgen an die Kosten für individuelle Weiterbildungen,
 b)
 die Durchführung von gemeinsamen Weiterbildungen.
 3
 Das Interesse bestimmt sich nach § 18 Abs. 3.
-
-4.2. Individuelle Weiterbildung
-§ 26
-Rahmenbedingungen
-1
-Die individuelle Weiterbildung ist in der Regel während der frei gestaltbaren
-Arbeitszeit zu absolvieren. Ausnahmen sind von der Schulleitung zu bewilligen.
-§ 27
-Intensivweiterbildung
-Die Schulleitung kann eine Intensivweiterbildung zusammenhängend, in Teilen
-oder in Form einer Stundenentlastung über längere Zeit gewähren.
-
-1
-
-§ 28
-Vereinbarung über eine Intensivweiterbildung
-Eine Vereinbarung über eine Intensivweiterbildung, die eine Verpflichtungszeit
-gemäss § 5 nach sich zieht, wird zwischen der Lehrperson und der Schulleitung
-abgeschlossen und hat insbesondere das Ziel der Weiterbildung, die
-Verpflichtungszeit, die Rückerstattungspflicht, den Auszahlungsmodus und die
-Pflicht zur Berichterstattung zu enthalten.
-
 1
 
 7
 
 411.215
+4.2. Individuelle Weiterbildung
+§ 26
+Rahmenbedingungen
+1
+Die individuelle Weiterbildung ist in der Regel während der frei gestaltbaren Arbeitszeit zu absolvieren. Ausnahmen sind von der Schulleitung zu bewilligen.
+§ 27
+Intensivweiterbildung
+1
+Die Schulleitung kann eine Intensivweiterbildung zusammenhängend, in Teilen
+oder in Form einer Stundenentlastung über längere Zeit gewähren.
+§ 28
+Vereinbarung über eine Intensivweiterbildung
+Eine Vereinbarung über eine Intensivweiterbildung, die eine Verpflichtungszeit
+gemäss § 5 nach sich zieht, wird zwischen der Lehrperson und der Schulleitung
+abgeschlossen und hat insbesondere das Ziel der Weiterbildung, die Verpflichtungszeit, die Rückerstattungspflicht, den Auszahlungsmodus und die Pflicht zur Berichterstattung zu enthalten.
+
+1
+
 § 29
 Berichterstattung
-1
 Lehrpersonen, die eine Intensivweiterbildung absolvieren, haben die Pflicht, der
-Schulleitung über ihre Tätigkeit während der vorerwähnten Weiterbildung in
-geeigneter Form Bericht zu erstatten.
+Schulleitung über ihre Tätigkeit während der vorerwähnten Weiterbildung in geeigneter Form Bericht zu erstatten.
 2
 Diese Pflicht besteht unabhängig von Dauer und Umfang der Intensivweiterbildung.
+1
+
 § 30
 Controlling
 1
 Die Schulleitungen haben im Rahmen ihrer jährlichen Berichterstattung an das
-Departement Bildung, Kultur und Sport auch über die Weiterbildungen ihrer
-Lehrpersonen Bericht zu erstatten.
+Departement Bildung, Kultur und Sport auch über die Weiterbildungen ihrer Lehrpersonen Bericht zu erstatten.
 
 4.3. Gemeinsame Weiterbildung
 § 31
@@ -442,13 +383,15 @@ Für die gemeinsame Weiterbildung der Lehrpersonen während der Unterrichtszeit
 dürfen die Schulleitungen höchstens fünf Halbtage pro Schuljahr einsetzen.
 2
 Die Schulleitungen dürfen jedoch für gemeinsame Weiterbildungen höchstens
-gleich viel Unterrichtszeit ausfallen lassen, wie sie für gemeinsame Arbeitszeit
-ansetzen. Pro Woche dürfen höchstens vier Halbtage in die Unterrichtszeit fallen.
+gleich viel Unterrichtszeit ausfallen lassen, wie sie für gemeinsame Arbeitszeit ansetzen. Pro Woche dürfen höchstens vier Halbtage in die Unterrichtszeit fallen.
+
+8
+
+411.215
 § 32
 Publikation und Inkrafttreten
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1.
-Januar 2007 in Kraft.
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2007 in Kraft.
 
 Aarau, 15. November 2006
 
@@ -458,4 +401,44 @@ WERNLI
 Staatsschreiber
 DR. GRÜNENFELDER
 
-8
+9
+
+411.215
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.05.2011
+
+10
+
+Inkrafttreten
+01.08.2011
+
+Element
+§ 12 Abs. 3
+
+Änderung
+aufgehoben
+
+AGS Fundstelle
+AGS 2011/3-30
+
+411.215
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 12 Abs. 3
+
+Beschluss
+11.05.2011
+
+Inkrafttreten
+01.08.2011
+
+Änderung
+aufgehoben
+
+AGS Fundstelle
+AGS 2011/3-30
+
+11
