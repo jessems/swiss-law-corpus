@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.251"
 title: "Verordnung über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.251/versions/310/show_as_json"
+version: "2011-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.251/versions/1123/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/609"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Beteiligung der Gemeinden am Personalaufwand der Volkssc
 
 (Gemeindebeteiligungsverordnung, GbV)
 
-Vom 16.11.2005 (Stand 01.01.2010)
+Vom 16.11.2005 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>1</sup> Die Funktion «Einschulungsklasse» gemäss Einreihungsplan des Dekrets über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen, LDLP) vom 24. August 2004[^2] wird der Kategorie «Primarschule» gemäss § 2 Abs. 1 des Gemeindebeteiligungsdekrets zugeordnet.
 
-<sup>2</sup> Die Funktion «Kleinklasse» gemäss Einreihungsplan des Lohndekrets Lehrpersonen wird der Kategorie «Sekundar- und Realschule» gemäss § 2 Abs. 1 des Gemeindebeteiligungsdekrets zugeordnet.
+<sup>2</sup> Die Funktion «Kleinklasse» gemäss Einreihungsplan des Lohndekrets Lehrpersonen wird der Kategorie «Sekundarstufe I» gemäss § 2 Abs. 1 des Gemeindebeteiligungsdekrets zugeordnet. \*
 
 ###### § 2 Ausschluss der Kostenbeteiligung der Gemeinden a) Funktionen
 
@@ -77,6 +77,7 @@ Dr. Grünenfelder
 | 16.12.2009 | 01.01.2010 | § 2 Abs. 1, lit. d) | aufgehoben | 2010 S. 28 |
 | 16.12.2009 | 01.01.2010 | § 2 Abs. 1, lit. g) | aufgehoben | 2010 S. 28 |
 | 16.12.2009 | 01.01.2010 | § 3 Abs. 1 | aufgehoben | 2010 S. 28 |
+| 11.05.2011 | 01.08.2011 | § 1 Abs. 2 | geändert | 2011/3-30 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -84,6 +85,7 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 16.11.2005 | 01.01.2006 | Erstfassung | 2005 S. 700 |
 | Erlasstitel | 16.12.2009 | 01.01.2010 | geändert | 2010 S.28 |
+| § 1 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-30 |
 | § 2 Abs. 1, lit. d) | 16.12.2009 | 01.01.2010 | aufgehoben | 2010 S. 28 |
 | § 2 Abs. 1, lit. g) | 16.12.2009 | 01.01.2010 | aufgehoben | 2010 S. 28 |
 | § 3 Abs. 1 | 16.12.2009 | 01.01.2010 | aufgehoben | 2010 S. 28 |
