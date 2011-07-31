@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.125"
 title: "Règlement général des études des lycées d'enseignement professionnel"
 lang: "fr"
-version: "2010-12-12"
-source: "https://www.lexfind.ch/tolv/61052/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/61054/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11551"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement général
 des études des lycées d'enseignement professionnel
 
 Etat au
-12 décembre 2010
+er
+1 août 2011
 
 Le Département de l'instruction publique et des affaires culturelles de la
 République et Canton de Neuchâtel,
@@ -110,7 +111,7 @@ Après la scolarité
 obligatoire
 
 Art. 66) 1Sont admis aux études de la maturité professionnelle les candidats
-promus du degré 9 de la section de maturités, de la section moderne, de la
+promus du degré 11 de la section de maturité, de la section moderne, de la
 section préprofessionnelle de l'école secondaire ou d'une classe de
 raccordement et qui remplissent les conditions particulières fixées pour
 chaque filière.
@@ -148,26 +149,31 @@ conditions sont fixées dans des directives.
 2
 
 En dérogation à l'article 6 du présent règlement, certains candidats sont tenus
-de passer une évaluation sur dossier.
-Capacité d'accueil
+de passer u ne évaluation sur dossier.
 
-Art. 9 Si le nombre de candidats dépasse la capacité d'accueil de la filière
-concernée, la direction peut introduire un concours d'entrée ou considérer
-l'examen d'admission comme un concours d'entrée.
 5)
 6)
+
 7)
 
 2
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 14 novembre 2007 (FO 2008 N° 28) et A du 12 décembre 2010 (FO 2010
-N° 51) avec effet au 12 décembre 2010
+Teneur selon A du 14 novembre 2007 (FO 2008 N° 28), A du 12 décembre 2010 (FO 2010
+N° 51) avec effet au 12 décembre 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet
+er
+rétroactif au 1 août 2011
 er
 Teneur selon A du 1 octobre 2001 (FO 2001 N° 75) et A du 12 décembre 2010 (FO 2010
 N° 51) avec effet au 12 décembre 2010
 
 411.125
+Capacité d'accueil
+
+Art. 9 Si le nombre de candidats dépasse la capacité d'accueil de la filière
+concernée, la direction peut introduire un concours d'entrée ou considérer
+l'examen d'admission comme un concours d'entrée.
+
 Cours facultatifs
 préparatoires
 
@@ -191,9 +197,7 @@ Obligation de
 fréquenter les
 cours
 
-1
-
-Art. 12 Les élèves ont l'obligation de suivre tous les cours prévus au plan
+Art. 12 1Les élèves ont l'obligation de suivre tous les cours prévus au plan
 d'études.
 2
 
@@ -206,9 +210,7 @@ certificat médical.
 Transfert en cours
 d'études
 
-1
-
-Art. 13 Une éventuelle réorientation dans une autre filière de formation en
+Art. 13 1Une éventuelle réorientation dans une autre filière de formation en
 cours d'études est possible.
 2
 
@@ -249,21 +251,19 @@ inutilisable ou non exécuté.
 
 En principe, les notes sont attribuées à la demie ou à l'entier. La première
 note suffisante est 4.0.
-Calcul des
-moyennes
-
-8)
-
-Art. 16 A l'exception de la moyenne générale, et sous réserve de l'article
-33, alinéa 3, du présent règlement, toutes les moyennes se calculent au
-centième de point et sont arrondies au demi-point supérieur à partir de vingtcinq centièmes ou à l'entier supérieur à partir de septante-cinq centièmes.
-8)
-
-Teneur selon A du 30 septembre 2002 (FO 2004 N° 50)
 
 3
 
 411.125
+8)
+
+Calcul des
+moyennes
+
+Art. 16 A l'exception de la moyenne générale, et sous réserve de l'article
+33, alinéa 3, du présent règlement, toutes les moyennes se calculent au
+centième de point et sont arrondies au demi-point supérieur à partir de vingtcinq centièmes ou à l'entier supérieur à partir de septante-cinq centièmes.
+
 Moyennes
 semestrielles
 
@@ -327,6 +327,17 @@ En dérogation à l'alinéa 1, lettre b, du présent article, une insuffisance
 supplémentaire, mais supérieure ou égale à 3.0 peut être admise dans les
 branches de la formation CFC ou diplôme pour les filières intégrées ou
 échelonnées à plein temps en école.
+8)
+
+Teneur selon A du 30 septembre 2002 (FO 2004 N° 50)
+Teneur selon A du 30 septembre 2002 (FO 2004 N° 50)
+10)
+Teneur selon A du 30 septembre 2002 (FO 2004 N° 50)
+9)
+
+4
+
+411.125
 Pouvoir de
 décision
 
@@ -334,19 +345,11 @@ Art. 23 La direction décide la promotion en se référant au présent règlemen
 
 Exceptions
 
-9)
-10)
-
-4
-
-Teneur selon A du 30 septembre 2002 (FO 2004 N° 50)
-Teneur selon A du 30 septembre 2002 (FO 2004 N° 50)
-
-411.125
 Art. 24 La direction peut accorder la promotion conditionnelle lorsque, pour
 cause de maladie ou de circonstances indépendantes de la volonté de l'élève,
 les résultats ne répondraient pas à l'une ou l'autre des conditions de promotion
 de l'article 22.
+
 Répétition
 
 Art. 25 1En cas de non-promotion, l'élève peut répéter l'année. La répétition
@@ -415,6 +418,9 @@ Art. 30 Le candidat qui a recours à des moyens frauduleux est renvoyé. Le
 renvoi est considéré comme un échec à la session en cours. Le candidat ne
 peut se prévaloir d'aucun acquis.
 
+5
+
+411.125
 Branches
 d'examens
 
@@ -430,9 +436,7 @@ Art. 32
 1
 
 Les examens écrits ont une durée minimum de 2 périodes.
-5
 
-411.125
 2
 
 Les examens oraux ont une durée minimum de 15 minutes d'interrogation. En
@@ -469,12 +473,7 @@ centième et arrondie au dixième supérieur à partir de cinq centièmes.
 Conditions de
 réussite
 
-12)
-
-1
-
-Art. 35
-Pour obtenir la maturité professionnelle, le candidat doit satisfaire
+Art. 3512) 1Pour obtenir la maturité professionnelle, le candidat doit satisfaire
 aux conditions cumulatives suivantes:
 a) une moyenne générale de 4.0 au moins;
 b) pas plus de deux moyennes finales de branches inférieures à 4.0;
@@ -496,15 +495,6 @@ CFC ou un diplôme, pour autant qu'il remplisse les conditions requises pour
 CFC ou le diplôme
 
 les obtenir.
-2
-
-Les candidats à la maturité professionnelle doivent réussir respectivement
-leur examen de CFC ou de diplôme et leur examen de maturité
-professionnelle.
-3
-
-Dans ces cas-là, les notes de branches de maturité professionnelle
-s'appliquent également au CFC et au diplôme.
 
 11)
 12)
@@ -515,6 +505,15 @@ Teneur selon A du 30 septembre 2002 (FO 2004 N° 50)
 Teneur selon arrêté du 23 mars 2000 et A du 4 septembre 2009 (FO 2009 N° 37)
 
 411.125
+2
+
+Les candidats à la maturité professionnelle doivent réussir respectivement
+leur examen de CFC ou de diplôme et leur examen de maturité
+professionnelle.
+3
+
+Dans ces cas-là, les notes de branches de maturité professionnelle
+s'appliquent également au CFC et au diplôme.
 4
 
 En cas d'échec au CFC ou au diplôme et de réussite des examens de la
@@ -529,12 +528,9 @@ ceux dont la moyenne générale est de 5.0 au moins.
 Répétition de
 l'examen
 
-Art. 38 L'examen final peut être répété une seule fois. Toutes les branches
+Art. 38 1L'examen final peut être répété une seule fois. Toutes les branches
 sont réexaminées à l'exception des branches pour lesquelles la note de
 maturité est de 4.0 au moins.
-
-1
-
 2
 
 Selon le modèle suivi, le candidat peut être contraint à refaire l'année.
@@ -549,14 +545,8 @@ cadre d'accords intercantonaux.
 
 Recours
 
-Art. 40
-Les décisions rendues en application du présent règlement
+Art. 4013) 1Les décisions rendues en application du présent règlement
 peuvent faire l'objet d'un recours auprès du:
-
-13)
-
-1
-
 Département de l'éducation, de la culture et des sports, Château, 2001
 Neuchâtel.
 2
@@ -566,9 +556,7 @@ communication de la décision.
 Dispositions
 transitoires
 
-1
-
-Art. 41 Les dispositions relatives à la promotion (art. 22 et suivants)
+Art. 41 1Les dispositions relatives à la promotion (art. 22 et suivants)
 s'appliquent dès l'année scolaire 1999-2000.
 2
 
@@ -588,13 +576,7 @@ b) les directives d'examens pour l'obtention de la maturité professionnelle
 commerciale – Voie A, du 20 décembre 1996;
 c) les directives relatives à l'acquisition des trois derniers crédits nécessaires à
 l'obtention de la maturité commerciale – Voie A, du 20 décembre 1996;
-d) les directives relatives au déroulement de l'activité professionnelle et à
-l'attribution des crédits concernant le travail personnel pour l'obtention de la
-maturité professionnelle commerciale – Voie B, du 20 décembre 1996;
-e) les directives relatives à l'obtention de la maturité professionnelle
-commerciale – Voie C post-CFC et post-diplôme, du 22 février 1999;
-f) le règlement général de la maturité professionnelle technique, du 12 mai
-1998;
+
 13)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
@@ -602,6 +584,13 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 7
 
 411.125
+d) les directives relatives au déroulement de l'activité professionnelle et à
+l'attribution des crédits concernant le travail personnel pour l'obtention de la
+maturité professionnelle commerciale – Voie B, du 20 décembre 1996;
+e) les directives relatives à l'obtention de la maturité professionnelle
+commerciale – Voie C post-CFC et post-diplôme, du 22 février 1999;
+f) le règlement général de la maturité professionnelle technique, du 12 mai
+1998;
 g) le règlement général de la maturité professionnelle artisanale – admission,
 promotion, examens, du 12 mai 1997;
 h) le règlement de l'Ecole professionnelle supérieure technico-agricole
@@ -612,22 +601,16 @@ professionnel – technique et artisanal, du 15 mars 1995.
 
 Les dispositions non conformes au présent règlement sont adaptées dans un
 délai d'un an dès son entrée en vigueur.
-
-8
-
-411.125
-
 Entrée en vigueur
 
 Art. 43
+2
 
 1
 
 Le présent règlement entre en vigueur le 16 août 1999.
 
-2
-
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-9
+8
