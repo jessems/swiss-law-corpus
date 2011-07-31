@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/102541/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/102547/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -499,10 +499,10 @@ Tagespflege der Anzahl effektiv erbrachter Betreuungsstunden.
 
 Art. 40
 4. Familienrabatt
-1 Übersteigt die Anzahl der Familienmitglieder zwei Personen, reduziert sich der Stundentarif um 1.07
+1 Übersteigt die Anzahl der Familienmitglieder zwei Personen, reduziert sich der Stundentarif um 1.10
 
-Franken [Fassung vom 6. 4. 2009] für jedes weitere Familienmitglied, wobei der Minimaltarif von 0.65
-Franken pro Betreuungsstunde nicht unterschritten werden darf. [Fassung vom 19. 6. 2008]
+Franken für jedes weitere Familienmitglied, wobei der Minimaltarif von 0.71 Franken pro Betreuungsstunde
+nicht unterschritten werden darf. [Fassung vom 23. 3. 2011]
 2 Massgebend ist die Anzahl der im gleichen Haushalt lebenden Familienmitglieder (Eltern oder
 
 Erziehungsberechtigte und Kinder, denen gegenüber sie unterstützungspflichtig sind).
@@ -513,15 +513,17 @@ Artikel 40 Absätze 3 und 4 des Steuergesetzes vom 21. Mai 2000 (StG [BSG 661.11
 
 Art. 41
 5. Minimal- und Maximaltarif
-1 Der Minimaltarif beträgt bis zu einem massgebenden Monatseinkommen von 3500 Franken 0.65
+1 Der Minimaltarif beträgt bis zu einem massgebenden Monatseinkommen von 3500 Franken 0.71
 
-Franken je Betreuungsstunde.
-2 Der Maximaltarif beträgt je verrechenbare Betreuungsstunde für [Absatz 2 Fassung vom 6. 4. 2009]
+Franken [Fassung vom 23. 3. 2011] je Betreuungsstunde.
+2 Der Maximaltarif beträgt je verrechenbare Betreuungsstunde für [Absatz 2 Fassung vom 23. 3. 2011]
 
 CHF
 a
 
-Kindertagesstätten
+Kindertagesstätten, für maximal
+neun Stunden pro Tag und 240
+Tage pro Jahr
 
 b-d
 
@@ -531,11 +533,13 @@ e
 
 die Betreuung bei Tageseltern
 
-11.10
+11.40
 
-8.55
+8.75
 
 3 Der Maximaltarif wird ab einem massgebenden Monatseinkommen von 13 000 Franken erhoben.
+
+[Fassung vom 23. 3. 2011]
 
 Art. 42
 Tarifberechnung
@@ -585,7 +589,6 @@ die Gesamtbetreuungsdauer inklusive Mittagessen weniger als 4,5 Stunden beträgt
 
 Art. 47
 ... [Aufgehoben am 28. 5. 2008]
-
 Art. 48
 4. Tagespflege
 In der Tagespflege bei Tageseltern wird die vereinbarte Betreuungszeit nach effektiv geleisteten oder
@@ -660,7 +663,6 @@ Pauschale von höchstens je 5000 Franken abgegolten werden. [Fassung vom 28. 5. 
 4 Für Angebote, die Beiträge aus der Anstossfinanzierung des Bundes erhalten, erfolgt keine zusätzliche
 
 Abgeltung gemäss Absatz 1 bis 3. [Eingefügt am 23. 4. 2008]
-
 Art. 54
 Anpassung der Abgeltungsansätze
 Die GEF kann die Abgeltungsansätze jeweils auf Jahresbeginn im Umfang der vom Regierungsrat für das
@@ -793,9 +795,9 @@ Art. 63
 
 leisten. Diese sind bei der Berechnung des lastenausgleichsberechtigten Betrags in Abzug zu bringen.
 Art. 64
+
 Abgeltung
 1 Die GEF gilt die Leistungen der Trägerschaft mit Beiträgen ab.
-
 2 Die GEF legt im Leistungsvertrag eine pauschale Kostenobergrenze fest. Diese berechnet sich auf
 
 Grund der maximal festgelegten Zahl verrechenbarer klientenbezogener Arbeitsstunden.
@@ -846,9 +848,9 @@ BAG 08–70, in Kraft am 1. 8. 2008
 17.9.2008 V
 über die Familienzulagen, BAG 08–107 (Art. 20), in Kraft am 1. 1. 2009
 6.4.2009 V
+
 BAG 09–45, in Kraft am 1. 1. 2009, bzw. 1. 8. 2009
 Übergangsbestimmungen
-
 1. Der Maximaltarif beträgt je verrechenbare Betreuungsstunde für folgende Betreuungsangebote,
 die während der Übergangszeit bis spätestens 31. Juli 2010 gemäss Artikel 19 der
 Tagesschulverordnung vom 28. Mai 2008 (TSV [BSG 432.211.2]) noch nach den Bestimmungen
@@ -903,4 +905,4 @@ Mittagstische
 4.40
 
 23.3.2011 V
-BAG 11–36, in Kraft am 1. 1. 2011
+BAG 11–36, in Kraft am 1. 1. 2011 bzw. 1. 8. 2011 (Art. 40 und 41)
