@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.250.6"
 title: "Règlement de la filière de formation ES en éducation de l'enfance"
 lang: "fr"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/56406/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/56407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10615"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ octobre
 Règlement
 de la filière de formation ES en éducation de l'enfance
 
-Etat en
-août 2010
+Etat au
+er
+1 août 2011
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -46,10 +47,10 @@ Admission
 Procédure
 d'admission
 
-Art. 2 1Pour pouvoir se présenter à la procédure d'admission de l'Ecole
+Art. 24) 1Pour pouvoir se présenter à la procédure d'admission de l'Ecole
 Pierre-Coullery (ci-après: l'école), les candidats doivent remplir les conditions
 cumulatives suivantes:
-a) avoir effectué 12 degrés de formation scolaire ou professionnelle à plein
+a) avoir effectué 14 degrés de formation scolaire ou professionnelle à plein
 temps, sanctionnés par un titre du degré secondaire 2, ou être âgés de
 minimum 22 ans lors de l'inscription à l'examen d'admission et justifier d'une
 procédure de validation des acquis;
@@ -58,8 +59,7 @@ réalisées dans le domaine de l'ES en éducation avant l'examen
 d'admission;
 c) produire une déclaration attestant l'absence de procédure judiciaire et/ou de
 condamnation pour faits incompatibles avec l'exercice de la profession;
-d) attester par un certificat médical d'un état de santé compatible avec la
-profession.
+
 o
 
 FO 2008 N 48
@@ -69,10 +69,15 @@ RS 412.10
 RSN 414.10
 3)
 RS 412.101.61
+4)
+er
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 
 1
 
 414.250.6
+d) attester par un certificat médical d'un état de santé compatible avec la
+profession.
 2
 
 Le-la candidat-e en 3e année du CFC d'assistant-e socio-éducatif-ve remplit
@@ -109,7 +114,7 @@ Art. 5 L'école fait passer l'examen d'admission et procède à son évaluation.
 Nombre
 d'étudiants
 
-Art. 64) 1Le nombre d'étudiants admis est limité en principe à 24 personnes
+Art. 65) 1Le nombre d'étudiants admis est limité en principe à 24 personnes
 sous réserve des possibilités de stage pour la formation en éducation de
 l'enfance avec parcours "stages" (ci-après: EDE ps).
 2
@@ -117,7 +122,7 @@ l'enfance avec parcours "stages" (ci-après: EDE ps).
 Pour la formation en éducation de l'enfance avec parcours "pratique
 professionnelle (emploi)" (ci-après: EDE pe), il est fixé chaque année,
 notamment en fonction des possibilités d'accueil de l'école et des directives du
-service des formations postobligatoires.
+service des formations postobligatoires et de l'orientation.
 3
 
 L'admission de candidats ayant réussi l'examen d'admission dans une autre
@@ -140,19 +145,21 @@ commencer l'école et à suivre la totalité de la formation pour la filière ED
 
 Une convention de formation tripartite (candidat-e – employeur-euse – école)
 est exigée pour que l'admission soit effective dans la filière EDE pe.
+5)
+
+2
+
+Teneur selon A du 15 juin 2010 (FO 2010 N° 26) et A du 26 octobre 2011 (FO 2011 N° 43)
+er
+avec effet rétroactif au 1 août 2011
+
+414.250.6
 Mode de réponse
 aux candidats
 refusés
 
 Art. 9 La direction de l'école donne une réponse aux candidats par écrit
 suivant sa décision concernant l'admission. Elle n'est pas tenue d'indiquer par
-4)
-
-2
-
-Teneur selon A du 15 juin 2010 (FO 2010 N° 26)
-
-414.250.6
 écrit les motifs d'un refus. Toutefois, les candidats qui le souhaitent sont reçus
 pour un entretien par la direction ou la personne responsable du programme
 de formation. La décision est alors motivée et communiquée par écrit. Elle
@@ -196,7 +203,7 @@ Art. 15 L'année scolaire se réfère au plan officiel des écoles neuchâtelois
 
 Durée des études
 
-Art. 165) 1L'enseignement comprend 3600 heures pour les porteurs du CFC
+Art. 166) 1L'enseignement comprend 3600 heures pour les porteurs du CFC
 d'assistant-e socio-éducatif-ve.
 2
 
@@ -218,14 +225,14 @@ Horaire journalier
 
 Art. 17 L'horaire hebdomadaire à l'école ne dépasse pas en principe huit
 périodes d'enseignement journalières.
-
-5)
+6)
 
 Teneur selon A du 15 juin 2010 (FO 2010 N° 26)
 
 3
 
 414.250.6
+
 Pratique
 professionnelle
 
@@ -238,7 +245,7 @@ La formation pratique des étudiants ES est encadrée par un-e formateur-trice
 Absences de
 longue durée
 
-Art. 196) En cas d'absence de plus de vingt jours par année scolaire (école et
+Art. 197) En cas d'absence de plus de vingt jours par année scolaire (école et
 pratique professionnelle), la direction de l'école décide s'il y a lieu de
 compenser tout ou partie des absences. L'avis d'un médecin peut en outre être
 requis.
@@ -266,7 +273,7 @@ pratique.
 Evaluation des
 modules
 
-Art. 217) 1Le travail des étudiants est évalué de manière continue, pour
+Art. 218) 1Le travail des étudiants est évalué de manière continue, pour
 chaque module figurant au plan d'études, par des épreuves écrites ou des
 interrogations orales, selon les modalités d'évaluation figurant dans le
 référentiel du module.
@@ -283,7 +290,7 @@ remplacement soit organisée.
 Réussite du
 module
 
-Art. 228) 1La note finale du module est calculée au terme de chaque année,
+Art. 229) 1La note finale du module est calculée au terme de chaque année,
 selon les modalités décrites dans le référentiel du module. Elle est arrondie au
 demi-point.
 2
@@ -293,10 +300,9 @@ Un module est réussi si les conditions cumulatives suivantes sont remplies:
 a) la note finale du module est égale ou supérieure à 4.0;
 b) le taux de présence de l'étudiant-e doit être égal ou supérieur à 80% du
 temps effectif.
-
-6)
 7)
 8)
+9)
 
 4
 
@@ -323,15 +329,15 @@ suivant celle de son échec.
 Le deuxième échec d'un module entraîne l'échec définitif et l'exclusion de
 l'étudiant-e de la formation.
 
-CHAPITRE PREMIER9)
+CHAPITRE PREMIER10)
 Evaluation de la pratique professionnelle
-Art. 23a10)
+Art. 23a11)
 Evaluation
 
 Les résultats obtenus dans la pratique professionnelle (stages/emploi) sont
 sanctionnés par des notes (1 à 6) selon les critères d'évaluation définis par
 l'école.
-Art. 23b11)
+Art. 23b12)
 
 Validation
 
@@ -355,7 +361,7 @@ La moyenne finale des résultats de l'année de pratique professionnelle doit
 En cas de non acquis de la pratique professionnelle, l'étudiant-e doit refaire
 cette partie de la pratique avant de poursuivre ses études à l'école.
 
-CHAPITRE 212)
+CHAPITRE 213)
 Travail de diplôme
 Travail de diplôme
 
@@ -380,16 +386,15 @@ Directives
 
 Art. 27 L'école adopte les directives relatives à l'élaboration du travail de
 diplôme.
-
-9)
+10)
 
 Introduit par A du 15 juin 2010 (FO 2010 N° 26)
-Introduit par A du 15 juin 2010 (FO 2010 N° 26)
-11)
 Introduit par A du 15 juin 2010 (FO 2010 N° 26)
 12)
 Introduit par A du 15 juin 2010 (FO 2010 N° 26)
-10)
+13)
+Introduit par A du 15 juin 2010 (FO 2010 N° 26)
+11)
 
 5
 
@@ -428,13 +433,13 @@ d'une année.
 
 Un deuxième échec entraîne l'exclusion de l'étudiant-e.
 
-CHAPITRE 313)
+CHAPITRE 314)
 Activité professionnelle
 Evaluation de
 l'activité
 professionnelle
 
-Art. 3214) 1L'évaluation de l'activité professionnelle en fin de 3e année fait
+Art. 3215) 1L'évaluation de l'activité professionnelle en fin de 3e année fait
 partie intégrante de l'obtention du diplôme; elle fait partie de l'examen final de
 la pratique professionnelle et comprend une évaluation de la pratique acquise
 et un rapport.
@@ -459,22 +464,20 @@ Insuffisance
 Art. 34 Une évaluation jugée insuffisante doit être refaite dans un délai d'une
 année.
 
-CHAPITRE 415)
+CHAPITRE 416)
 Entretien professionnel
 Entretien
 professionnel
 
-Art. 3516) En fin de formation, l'étudiant-e est soumis-e à un entretien
+Art. 3517) En fin de formation, l'étudiant-e est soumis-e à un entretien
 professionnel où sont examinées ses compétences professionnelles.
-13)
+14)
 
 Introduit par A du 15 juin 2010 (FO 2010 N° 26)
 Introduit par A du 15 juin 2010 (FO 2010 N° 26)
-15)
-Introduit par A du 15 juin 2010 (FO 2010 N° 26)
 16)
-Introduit par A du 15 juin 2010 (FO 2010 N°26)
-14)
+Introduit par A du 15 juin 2010 (FO 2010 N° 26)
+15)
 
 6
 
@@ -548,6 +551,10 @@ Art. 43 En cas d'arrêt définitif de la formation, soit par décision de l'étu
 ou par celle de l'école, l'étudiant-e ne peut pas demander à l'école le
 remboursement des frais mentionnés à l'article 42.
 
+17)
+
+Introduit par A du 15 juin 2010 (FO 2010 N°26)
+
 7
 
 414.250.6
@@ -591,7 +598,7 @@ conclusions et les moyens de preuve éventuels.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197917), s'applique pour le surplus.
+197918), s'applique pour le surplus.
 Abrogation
 
 Art. 49
@@ -601,9 +608,9 @@ Art. 49
 Le présent règlement abroge:
 
 – le règlement de la filière de formation ES en cours d'emploi d'éducateur et
-éducatrice de l'enfance, du 25 mai 200518);
+éducatrice de l'enfance, du 25 mai 200519);
 – le règlement de la filière de la formation ES à plein temps d'éducateur et
-éducatrice de l'enfance, du 25 mai 200519).
+éducatrice de l'enfance, du 25 mai 200520).
 Entrée en vigueur
 
 Art. 50 1Le présent règlement entre en vigueur dès la rentrée scolaire 20082009 et s'applique:
@@ -619,12 +626,12 @@ anciens règlements.
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
 
-17)
+18)
 
 RSN 152.130
 FO 2005 N° 40
-19)
+20)
 FO 2005 N° 40
-18)
+19)
 
 8
