@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.152"
 title: "Verordnung über die Promotion und die Maturität an den Mittelschulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/3424/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/3427/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1036"
 format: "pdf"
 ---
@@ -14,136 +14,101 @@ format: "pdf"
 Verordnung
 über die Promotion und die Maturität an den Mittelschulen
 (Maturitätsverordnung)
-Vom 23. Juni 1999 (Stand 1. August 2010)
+Vom 23. Juni 1999 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 12 und 50 des Dekrets über die Mittelschulen (Mittelschuldekret)
-vom 20. Oktober 2009 1), 2)
+vom 20. Oktober 2009 1), *
 beschliesst:
 
 1. Allgemeines
 § 1
 Geltungsbereich
 1
-Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, die
-Maturitätsprüfung und die Erlangung der Maturität an den aargauischen
-Mittelschulen.
+Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, die Maturitätsprüfung und die Erlangung der Maturität an den aargauischen Mittelschulen.
 § 2
 Beurteilung
 Die Beurteilung der Schülerinnen und Schüler erfolgt lehrplanbezogen und umfasst
-alle Leistungskomponenten. 3)
+alle Leistungskomponenten. *
 2
 Das Ergebnis der Beurteilung wird in jedem Fach mit einer ganzen oder halben
-Note ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für
-ungenügende Leistungen.
+Note ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 3
 Die Fachlehrpersonen nehmen die Beurteilungen vor.
 1
 
-1)
-2)
+§ 3*
+Probezeit
+Eine allfällige Probezeit dauert bis zum Ende des 1. Semesters.
 
-3)
+1
+
+1)
 
 SAR 423.120
-Fassung gemäss Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 152).
-Fassung gemäss Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 152).
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 1999 S. 141
 
 1
 
 423.152
-§ 3 1) Probezeit
-1
-Eine allfällige Probezeit dauert bis zum Ende des 1. Semesters.
-
 2. Promotionsentscheide und Zwischenbeurteilung
 § 4
 Promotionsentscheide
 1
-Promotionsentscheide dienen der Zuordnung der Schülerinnen und Schüler in
-diejenigen Klassen, die ihren Fähigkeiten entsprechen, sowie der Entlassung
-derjenigen Schülerinnen und Schüler, die den schulischen Anforderungen nicht zu
-genügen vermögen. 2)
+Promotionsentscheide dienen der Zuordnung der Schülerinnen und Schüler in diejenigen Klassen, die ihren Fähigkeiten entsprechen, sowie der Entlassung derjenigen
+Schülerinnen und Schüler, die den schulischen Anforderungen nicht zu genügen
+vermögen. *
 2
-Promotionsentscheide sind die definitive Aufnahme nach der Probezeit, die
-Beförderung, die Nichtbeförderung und die Entlassung aus der Schule. Sie basieren
-auf den Beurteilungen gemäss § 2.
+Promotionsentscheide sind die definitive Aufnahme nach der Probezeit, die Beförderung, die Nichtbeförderung und die Entlassung aus der Schule. Sie basieren auf
+den Beurteilungen gemäss § 2.
 3
 Promotionsentscheide werden am Ende der Probezeit und am Ende des 1., 2. und
 3. Schuljahrs sowie im Lehrgang für Spitzensportlerinnen oder Spitzensportler am
-Ende des 4. Schuljahrs getroffen. Beurteilungsperiode ist die Probezeit
-beziehungsweise das jeweils vorausgegangene Schuljahr. 3)
+Ende des 4. Schuljahrs getroffen. Beurteilungsperiode ist die Probezeit beziehungsweise das jeweils vorausgegangene Schuljahr. *
 § 5
 Promotionsfächer
 1
 Promotionsfächer bis Ende der 2. Klasse sind:
-a) 4) die Grundlagenfächer bzw. die Fachbereiche Deutsch, Französisch (oder in
+a) * die Grundlagenfächer bzw. die Fachbereiche Deutsch, Französisch (oder in
 der 2. Klasse das Freifach Italienisch), Englisch, Mathematik, Bildnerisches
-Gestalten oder Musik, Physik (nur in der 2. Klasse), Chemie, Biologie,
-Geschichte, Geografie sowie das obligatorische Fach Einführung in
-Wirtschaft und Recht (zählt nicht für den Promotionsentscheid am Ende der
-Probezeit) und
+Gestalten oder Musik, Physik (nur in der 2. Klasse), Chemie, Biologie, Geschichte, Geografie sowie das obligatorische Fach Einführung in Wirtschaft
+und Recht (zählt nicht für den Promotionsentscheid am Ende der Probezeit)
+und
 b)
 das Akzentfach.
 2
-Promotionsfächer in der 3. Klasse sind: 5)
+Promotionsfächer in der 3. Klasse sind: *
 a)
-die Grundlagenfächer bzw. die Fachbereiche Deutsch, Französisch oder
-Italienisch, Englisch oder Griechisch, Mathematik, Bildnerisches Gestalten
-oder Musik, Physik, Chemie, Biologie, Geschichte, Geografie,
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-2
-
-Fassung gemäss Ziff. II./3. der Verordnung über die Mittelschulen (Mittelschulverordnung)
-vom 13. Februar 2008, in Kraft seit 1. August 2008 (AGS 2008 S. 101).
-Fassung gemäss Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 152).
-Fassung gemäss Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 152).
-Fassung gemäss Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Fassung des Einleitungssatzes gemäss Verordnung vom 14. Mai 2008, in Kraft seit
-1. August 2008 (AGS 2008 S. 158).
-
-423.152
+die Grundlagenfächer bzw. die Fachbereiche Deutsch, Französisch oder Italienisch, Englisch oder Griechisch, Mathematik, Bildnerisches Gestalten oder
+Musik, Physik, Chemie, Biologie, Geschichte, Geografie,
 b)
 das Schwerpunktfach und
 c)
 der Projektunterricht.
 3
-Schülerinnen und Schüler ohne entsprechende Vorbildung im Französischen
-können an Stelle von Französisch Italienisch als Grundlagenfach ab der 1. Klasse
-zählen lassen. 1)
-§ 5a 2) Promotionsfächer im Lehrgang für Spitzensportlerinnen beziehungsweise
+Schülerinnen und Schüler ohne entsprechende Vorbildung im Französischen können an Stelle von Französisch Italienisch als Grundlagenfach ab der 1. Klasse zählen
+lassen. *
+§ 5a *
+
+Promotionsfächer im Lehrgang für Spitzensportlerinnen beziehungsweise
 Spitzensportler
 1
 Promotionsfächer bis Ende der 2. Klasse sind:
 a)
-die Grundlagenfächer Deutsch, Französisch, Englisch, Mathematik,
-Bildnerisches Gestalten, Chemie (nur in der 2. Klasse), Biologie, Geschichte
-(nur in der 2. Klasse), Geografie sowie das obligatorische Fach Einführung in
-Wirtschaft und Recht (nur in der 1. Klasse), und
+die Grundlagenfächer Deutsch, Französisch, Englisch, Mathematik, Bildnerisches Gestalten, Chemie (nur in der 2. Klasse), Biologie, Geschichte (nur in
+der 2. Klasse), Geografie sowie das obligatorische Fach Einführung in Wirtschaft und Recht (nur in der 1. Klasse), und
 b)
 das Akzentfach.
 2
+
+423.152
+2
+
 Promotionsfächer in der 3. Klasse sind:
 a)
-die Grundlagenfächer Deutsch, Französisch, Englisch, Mathematik,
-Bildnerisches Gestalten, Chemie, Biologie, Physik, Geschichte, und
+die Grundlagenfächer Deutsch, Französisch, Englisch, Mathematik, Bildnerisches Gestalten, Chemie, Biologie, Physik, Geschichte, und
 b)
 das Akzentfach.
 3
@@ -157,38 +122,18 @@ c)
 der Projektunterricht.
 § 6
 Definitive Aufnahme, Beförderung
-Schülerinnen und Schüler werden nach der Probezeit definitiv aufgenommen
-beziehungsweise am Ende des Schuljahrs in die nächsthöhere Klasse befördert,
-wenn in den Promotionsfächern 3)
+Schülerinnen und Schüler werden nach der Probezeit definitiv aufgenommen beziehungsweise am Ende des Schuljahrs in die nächsthöhere Klasse befördert, wenn
+in den Promotionsfächern *
 a)
 die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser
 ist als die Summe aller Notenabweichungen von 4 nach oben und
 b)
 nicht mehr als 4 Noten unter 4 erzielt wurden.
-1
-
-1)
-
-2)
-
-3)
-
-Fassung gemäss Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 152).
-Eingefügt durch Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 152).
-Fassung des Einleitungssatzes gemäss Verordnung vom 19. Mai 2010, in Kraft seit
-1. August 2010 (AGS 2010 S. 152).
-
-3
-
-423.152
 2
-
-Liegen wichtige Gründe vor, können Schülerinnen und Schüler, welche die
-Voraussetzungen von Absatz 1 nicht erfüllen, definitiv aufgenommen
-beziehungsweise befördert werden, wenn ihnen für das Erreichen der Lernziele der
-entsprechenden Klasse eine günstige Prognose gestellt werden kann. 1)
+Liegen wichtige Gründe vor, können Schülerinnen und Schüler, welche die Voraussetzungen von Absatz 1 nicht erfüllen, definitiv aufgenommen beziehungsweise
+befördert werden, wenn ihnen für das Erreichen der Lernziele der entsprechenden
+Klasse eine günstige Prognose gestellt werden kann. *
+1
 
 § 7
 Nichtbeförderung
@@ -207,55 +152,37 @@ entlassen.
 § 9
 Zeugnis
 1
-Zeugnisse werden an den Promotionsterminen und am Ende des 4. beziehungsweise des 5. Schuljahrs (Lehrgang für Spitzensportlerinnen beziehungsweise
-Spitzensportler) ausgestellt. 2)
+Zeugnisse werden an den Promotionsterminen und am Ende des 4. beziehungsweise des 5. Schuljahrs (Lehrgang für Spitzensportlerinnen beziehungsweise Spitzensportler) ausgestellt. *
 2
 Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotionsterminen den
 Promotionsentscheid und in den Fällen von § 6 Abs. 2 eine zusätzliche Begründung.
+
+3
+
+423.152
 § 10
 Zwischenbeurteilung
+1
 Die Zwischenbeurteilung ist eine Standortbestimmung. Sie wird jeweils am Ende
-des 1. Semesters vorgenommen. 3)
+des 1. Semesters vorgenommen. *
 2
 Die Promotionskonferenz nimmt die Zwischenbeurteilungen vor.
 3
 In den Promotions- beziehungsweise Maturitätsfächern werden den Schülerinnen
-und Schülern die Noten der Beurteilung mitgeteilt. 4)
+und Schülern die Noten der Beurteilung mitgeteilt. *
+§ 11 * Gespräch
+Ergibt die Zwischenbeurteilung eine für den weiteren Ausbildungsverlauf ungünstige Prognose, führt die zuständige Abteilungslehrperson mit der Schülerin oder dem
+Schüler ein Gespräch zur Klärung der Gründe und über die allenfalls zu treffenden
+Massnahmen.
+
 1
-
-1)
-
-2)
-
-3)
-
-4)
-
-4
-
-Fassung gemäss Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 152).
-Fassung gemäss Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 152).
-Fassung gemäss Ziff. II./3. der Verordnung über die Mittelschulen (Mittelschulverordnung)
-vom 13. Februar 2008, in Kraft seit 1. August 2008 (AGS 2008 S. 101).
-Fassung gemäss Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 152).
-
-423.152
-§ 11 1) Gespräch
-1
-Ergibt die Zwischenbeurteilung eine für den weiteren Ausbildungsverlauf
-ungünstige Prognose, führt die zuständige Abteilungslehrperson mit der Schülerin
-oder dem Schüler ein Gespräch zur Klärung der Gründe und über die allenfalls zu
-treffenden Massnahmen.
 
 3. Maturitätsprüfung
 3.1. Prüfung
 § 12
 Prüfungstermin, Zulassung
 1
-Die Maturitätsprüfung findet am Ende des Lehrgangs statt. 2)
+Die Maturitätsprüfung findet am Ende des Lehrgangs statt. *
 2
 Die Zulassung zur Prüfung setzt den Besuch des letzten Schuljahres in der Regel
 an derjenigen Lehranstalt voraus, an welcher die Prüfung abgelegt wird.
@@ -263,7 +190,7 @@ an derjenigen Lehranstalt voraus, an welcher die Prüfung abgelegt wird.
 Prüfungsziel, Inhalte und Anforderungen
 Die Schülerinnen und Schüler haben sich durch die Maturitätsprüfung über die von
 der Schule vermittelten Kenntnisse, über allgemeine Bildung und Hochschulreife
-auszuweisen. 3)
+auszuweisen. *
 2
 Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
 3
@@ -271,8 +198,7 @@ Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen den
 Lehrplanzielen.
 1
 
-§ 14 4) Prüfungsfächer
-1
+§ 14 * Prüfungsfächer
 Prüfungsfächer sind:
 a)
 das Grundlagenfach Deutsch,
@@ -287,106 +213,61 @@ das Schwerpunktfach und
 f)
 das Ergänzungsfach.
 
-1)
+1
 
-2)
-
-3)
-
-4)
-
-Fassung gemäss Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 152).
-Fassung gemäss Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 152).
-Fassung gemäss Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 152).
-Fassung gemäss Verordnung vom 22. Mai 2002, in Kraft seit 1. August 2002 (AGS 2002
-S. 173).
-
-5
+4
 
 423.152
-§ 15 1) Art und Dauer der Prüfungen
+§ 15 * Art und Dauer der Prüfungen
 1
 Die Prüfungsfächer werden schriftlich und mündlich geprüft. Die schriftlichen
-Prüfungen dauern 4 Stunden, die mündlichen 15 Minuten. Vorbehalten bleiben die
-Bestimmungen in den Absätzen 2–4.
+Prüfungen dauern 4 Stunden und sind innerhalb einer Schule einheitlich. Die mündlichen Prüfungen dauern 15 Minuten. Vorbehalten bleiben die Bestimmungen in den
+Absätzen 2–4. *
 2
-Das Grundlagenfach 3. Sprache wird mündlich geprüft. Die Prüfung dauert
-15 Minuten.
+Die Grundlagenfächer 2. und 3. Sprache werden schriftlich geprüft. Die jeweilige
+Schulleitung legt je Abteilung fest, ob das Grundlagenfach 2. oder 3. Sprache mündlich geprüft wird. *
 3
-Die Schwerpunktfächer Bildnerisches Gestalten und Musik werden schriftlich
-sowie mündlich oder praktisch geprüft. Die Maturitätsprüfungskommission legt Art
-und Dauer der einzelnen Prüfungen fest. 2)
+Das Schwerpunktfach Bildnerisches Gestalten wird sowohl schriftlich beziehungsweise praktisch als auch mündlich geprüft. Das Schwerpunktfach Musik wird
+sowohl schriftlich als auch mündlich beziehungsweise praktisch geprüft. Die Maturitätsprüfungskommission legt Art und Dauer der einzelnen Prüfungen fest. *
 4
-Das Ergänzungsfach wird schriftlich geprüft. Es kann zudem mündlich oder
-praktisch geprüft werden. Die Maturitätsprüfungskommission legt die Art und Dauer
-der einzelnen Prüfungen fest. 3)
+Das Ergänzungsfach wird mündlich oder praktisch geprüft. Die Maturitätsprüfungskommission legt Art und Dauer der einzelnen Prüfungen fest. *
 5
-Die schriftlichen Prüfungen sind innerhalb einer Schule einheitlich. 4)
+…*
 § 16
 Prüfungsnoten
-1
-Die Ergebnisse in den einzelnen schriftlichen, mündlichen und praktischen
-Prüfungen sind in ganzen und halben Noten auszudrücken. 6 ist die höchste, 1 die
-tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
+Die Ergebnisse in den einzelnen schriftlichen, mündlichen und praktischen Prüfungen sind in ganzen und halben Noten auszudrücken. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 2
 Werden schriftliche und mündliche bzw. praktische Noten gesetzt, entspricht die
-Prüfungsnote dem arithmetischen Mittel der beiden Noten. 5)
+Prüfungsnote dem arithmetischen Mittel der beiden Noten. *
+1
+
 § 17
 Verstösse gegen die Prüfungsordnung
 1
 Bei nachgewiesenen unredlichen Handlungen wird die ganze Maturitätsprüfung
-durch das Departement Bildung, Kultur und Sport für ungültig erklärt. Die
-Kandidatinnen und Kandidaten sind vor Beginn der Prüfung von der Schulleitung
-darauf aufmerksam zu machen. 6)
+durch das Departement Bildung, Kultur und Sport für ungültig erklärt. Die Kandidatinnen und Kandidaten sind vor Beginn der Prüfung von der Schulleitung darauf
+aufmerksam zu machen. *
 2
 Die Prüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich
 bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat.
 3
 Auf Gesuch kann das letzte Schuljahr wiederholt werden. In diesem Fall zählen die
 Zeugnisnoten des Wiederholungsjahres für die Maturität.
-1)
 
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-6
-
-Fassung gemäss Verordnung vom 22. Mai 2002, in Kraft seit 1. August 2002 (AGS 2002
-S. 173).
-Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007 (AGS 2007
-S. 67).
-Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007 (AGS 2007
-S. 67).
-Eingefügt durch Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007 (AGS 2007
-S. 67).
-Fassung gemäss Verordnung vom 22. Mai 2002, in Kraft seit 1. August 2002 (AGS 2002
-S. 173).
-Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007 (AGS 2007
-S. 67).
+5
 
 423.152
+
 3.2. Organisation
-§ 18 1) Maturitätsprüfungskommission
+§ 18 * Maturitätsprüfungskommission
 1
 Der Erziehungsrat ernennt auf die Dauer von vier Jahren eine Maturitätsprüfungskommission, bestehend aus
 a)
-zwei Mitgliedern des Erziehungsrats, welche das Präsidium und
-Vizepräsidium innehaben,
+zwei Mitgliedern des Erziehungsrats, welche das Präsidium und Vizepräsidium innehaben,
 b)
 12 bis 16 Mitgliedern als Ressortleiterinnen beziehungsweise Ressortleiter,
 c)
-je einer Vertreterin oder einem Vertreter der Rektorenkonferenz und des
-Departements Bildung, Kultur und Sport mit beratender Stimme.
+je einer Vertreterin oder einem Vertreter der Rektorenkonferenz und des Departements Bildung, Kultur und Sport mit beratender Stimme.
 2
 Die Maturitätsprüfungskommission ist insbesondere zuständig für
 a)
@@ -409,8 +290,7 @@ des Departements und der Schulen,
 d)
 Vertretung der Maturitätsprüfungskommission nach aussen.
 4
-Die Ressortleiterinnen und Ressortleiter sind in ihrem Ressort insbesondere
-zuständig für die
+Die Ressortleiterinnen und Ressortleiter sind in ihrem Ressort insbesondere zuständig für die
 a)
 Sicherstellung eines einheitlichen Prüfungsniveaus und Prüfungsverfahrens an
 sämtlichen Schulen,
@@ -420,41 +300,22 @@ Schulen,
 c)
 Berichterstattung über den Verlauf der Prüfungen an den einzelnen Schulen
 zuhanden der Maturitätsprüfungskommission.
-§ 19 2) Fachschaften der Schulen
+§ 19 * Fachschaften der Schulen
 Die Fachschaften der Schulen
 a)
 erarbeiten die Aufgaben für die schriftlichen Prüfungen,
 b)
-haben ein Vorschlagsrecht bei der Ernennung
-Fachschaftsverantwortlichen.
-
-1
-
-1)
-
-2)
-
-ihrer
-
-oder
-
-ihres
-
-Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007 (AGS 2007
-S. 67).
-Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007 (AGS 2007
-S. 67).
-
-7
-
-423.152
+haben ein Vorschlagsrecht bei der Ernennung ihrer oder ihres Fachschaftsverantwortlichen.
 2
-
 Die Fachschaftsverantwortlichen der Schulen unterstützen die Ressortleiterinnen
 und Ressortleiter bei der Sicherstellung eines einheitlichen Prüfungsniveaus und
 Prüfungsverfahrens.
+1
 
-§ 20 1) Schulleitungen
+6
+
+423.152
+§ 20 * Schulleitungen
 1
 Die Schulleitungen sind an ihrer Schule insbesondere zuständig für die
 a)
@@ -468,122 +329,67 @@ Ernennung und Abberufung der Fachschaftsverantwortlichen.
 
 4. Maturität
 § 21
-Maturaarbeit 2)
+Maturaarbeit *
 1
 Die Schülerinnen und Schüler müssen im letzten Ausbildungsjahr vorzugsweise in
 einer Gruppe oder alleine eine grössere eigenständige schriftliche oder schriftlich
-kommentierte Arbeit erstellen und mündlich präsentieren. 3)
+kommentierte Arbeit erstellen und mündlich präsentieren. *
 2
 Die erbrachten schriftlichen und mündlichen Leistungen werden mit einer Note
 bewertet.
 3
-... 4)
-§ 22 5) Maturitätsfächer
+…*
+§ 22 * Maturitätsfächer
+Maturitätsfächer sind die zehn Grundlagenfächer, das Schwerpunktfach, das Ergänzungsfach und die Maturaarbeit.
+
 1
-Maturitätsfächer sind die zehn Grundlagenfächer, das Schwerpunktfach, das
-Ergänzungsfach und die Maturaarbeit.
+
 § 23
 Maturitätsnoten
+In den Prüfungsfächern wird die Maturitätsnote aus dem Mittel von Vorschlagsund Prüfungsnote gebildet. Die Vorschlagsnote ist die Zeugnisnote der letzten Klasse, in der das betreffende Fach unterrichtet wird. *
+2
+In den prüfungsfreien Fächern entspricht die Maturitätsnote der Zeugnisnote in der
+letzten Klasse, in der das betreffende Fach unterrichtet wird. *
+3
+In den Grundlagenfächern Chemie und Geografie ist das Mittel der Noten der letzten zwei Klassen, in denen das betreffende Fach unterrichtet wird, massgebend. Bei
+Schülerinnen und Schülern, welche die 2. Klasse nicht an der Stammschule besucht
+haben, sind die Noten der 3. Klasse massgebend. Bei Schülerinnen und Schülern, die
+den Lehrgang für Spitzensportlerinnen beziehungsweise Spitzensportler absolvieren,
+entsprechen die Maturitätsnoten den Zeugnisnoten der letzten Klasse, in der das
+betreffende Fach unterrichtet wird. *
+4
+Die Bewertung der Maturaarbeit erfolgt aufgrund des Arbeitsprozesses, der schriftlichen oder schriftlich kommentierten Arbeit und ihrer Präsentation. *
+5
+Die Maturitätsnoten werden auf halbe oder ganze Zahlen gerundet. Bei einem exakten Viertelswert wird auf die nächste höhere halbe oder ganze Zahl gerundet. *
 1
-In den Prüfungsfächern wird die Maturitätsnote aus dem Mittel von Vorschlagsund Prüfungsnote gebildet. Die Vorschlagsnote ist die Zeugnisnote der letzten
-Klasse, in der das betreffende Fach unterrichtet wird. 6)
-1)
 
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-8
-
-Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007 (AGS 2007
-S. 67).
-Fassung gemäss Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Fassung gemäss Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 152).
-Aufgehoben durch Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Fassung gemäss Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Fassung gemäss Verordnung vom 22. Mai 2002, in Kraft seit 1. August 2002 (AGS 2002
-S. 173).
+7
 
 423.152
-2
-
-In den prüfungsfreien Fächern entspricht die Maturitätsnote der Zeugnisnote in der
-letzten Klasse, in der das betreffende Fach unterrichtet wird. 1)
-3
-In den Grundlagenfächern Chemie und Geografie ist das Mittel der Noten der
-letzten zwei Klassen, in denen das betreffende Fach unterrichtet wird, massgebend.
-Bei Schülerinnen und Schülern, welche die 2. Klasse nicht an der Stammschule
-besucht haben, sind die Noten der 3. Klasse massgebend. Bei Schülerinnen und
-Schülern, die den Lehrgang für Spitzensportlerinnen beziehungsweise
-Spitzensportler absolvieren, entsprechen die Maturitätsnoten den Zeugnisnoten der
-letzten Klasse, in der das betreffende Fach unterrichtet wird. 2)
-4
-Die Bewertung der Maturaarbeit erfolgt aufgrund des Arbeitsprozesses, der
-schriftlichen oder schriftlich kommentierten Arbeit und ihrer Präsentation. 3)
-5
-Die Maturitätsnoten werden auf halbe oder ganze Zahlen gerundet. Bei einem
-exakten Viertelswert wird auf die nächste höhere halbe oder ganze Zahl gerundet. 4)
-§ 24 5) Notengebung und Antrag
+§ 24 * Notengebung und Antrag
 1
 Die Maturitätskonferenz der Schule setzt die Maturitätsnoten fest und stellt dem
 Departement Bildung, Kultur und Sport Antrag auf Bestehen beziehungsweise
 Nichtbestehen der Maturität.
 2
-Die Maturitätskonferenz setzt sich jeweils aus drei Mitgliedern der
-Maturitätsprüfungskommission und zwei Mitgliedern der Schulleitung zusammen.
+Die Maturitätskonferenz setzt sich jeweils aus drei Mitgliedern der Maturitätsprüfungskommission und zwei Mitgliedern der Schulleitung zusammen.
 3
 An den Sitzungen der Maturitätskonferenz nehmen die Expertinnen und Experten
-sowie alle Lehrkräfte, die Prüfungen abgenommen oder den abschliessenden
-Unterricht in den nicht geprüften Fächern erteilt haben, nach Bedarf mit beratender
-Stimme teil.
+sowie alle Lehrkräfte, die Prüfungen abgenommen oder den abschliessenden Unterricht in den nicht geprüften Fächern erteilt haben, nach Bedarf mit beratender Stimme teil.
 4
 Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet mit dem
 Hinweis, dass sie die Möglichkeit einer Stellungnahme an das Departement haben.
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-Fassung gemäss Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Fassung gemäss Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 152).
-Fassung gemäss Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Eingefügt durch Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007 (AGS 2007
-S. 67).
-
-9
-
-423.152
-
-§ 25 1) Bestehensnormen
-1
+§ 25 * Bestehensnormen
 Die Maturität ist bestanden, wenn in den 13 Maturitätsfächern
 a)
 die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser
 ist als die Summe aller Notenabweichungen von 4 nach oben und
 b)
 nicht mehr als vier Noten unter 4 erzielt wurden.
-§ 26 2) Maturitätsentscheid
+
+1
+
+§ 26 * Maturitätsentscheid
 Das Departement Bildung, Kultur und Sport entscheidet über das Bestehen der
 Maturität und stellt den Maturitätsausweis aus.
 
@@ -595,58 +401,33 @@ Schülerinnen und Schüler, welche die Maturität im ersten Versuch nicht besteh
 müssen bei einem zweiten Versuch das letzte Schuljahr und die Maturitätsprüfung
 wiederholen. Schülerinnen und Schüler des Lehrgangs für Spitzensportlerinnen
 beziehungsweise Spitzensportler absolvieren das Repetitionsjahr in einer
-4. Regelklasse. 3)
+4. Regelklasse. *
 2
-Sie können sich vom Unterrichtsbesuch und der Prüfung in denjenigen
-Maturitätsfächern und Fachbereichen dispensieren lassen, in welchen sie beim ersten
-Versuch mindestens die Note 5 erzielt haben. Diese Noten zählen auch beim zweiten
-Versuch. 4)
+Sie können sich vom Unterrichtsbesuch und der Prüfung in denjenigen Maturitätsfächern und Fachbereichen dispensieren lassen, in welchen sie beim ersten Versuch
+mindestens die Note 5 erzielt haben. Diese Noten zählen auch beim zweiten Versuch. *
 2bis
 Die Studierenden müssen keine neue Maturaarbeit erstellen, wenn beim ersten
-Versuch die Arbeit mindestens mit der Note 5 bewertet worden ist. 5)
+Versuch die Arbeit mindestens mit der Note 5 bewertet worden ist. *
 3
 Eine dritte Maturitätsprüfung ist nicht gestattet.
 1
 
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-10
-
-Fassung gemäss Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007 (AGS 2007
-S. 67).
-Fassung gemäss Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 152).
-Fassung gemäss Verordnung vom 16. April 2003, in Kraft seit 1. Juli 2003 (AGS 2003
-S. 129).
-Fassung gemäss Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-
-423.152
-
 § 28
 Maturitätsausweis
+Der Maturitätsausweis wird vom Departement Bildung, Kultur und Sport ausgestellt, wenn die Maturität bestanden ist. *
 1
-Der Maturitätsausweis wird vom Departement Bildung, Kultur und Sport
-ausgestellt, wenn die Maturität bestanden ist. 1)
+
+8
+
+423.152
 2
+
 Der Maturitätsausweis enthält:
 a)
-die Überschrift «Schweizerische Eidgenossenschaft» und den Untertitel
-«Kanton Aargau»;
+die Überschrift «Schweizerische Eidgenossenschaft» und den Untertitel «Kanton Aargau»;
 b)
-den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des
-Bundesrates und der EDK über die Anerkennung von gymnasialen
-Maturitätsausweisen vom 16. Januar/15. Februar 1995»;
+den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen
+vom 16. Januar/15. Februar 1995»;
 c)
 den Namen der Schule, die ihn ausstellt;
 d)
@@ -654,62 +435,20 @@ den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer:
 Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder
 des Inhabers;
 e)
-die Angaben der Zeit, während der die Inhaberin bzw. der Inhaber die
-aargauische Mittelschule besucht hat;
-f) 2) die Maturitätsnoten der 13 Maturitätsfächer nach § 22;
-g) 3) das Thema der Maturaarbeit;
-h) 4) gegebenenfalls einen Hinweis auf die Zweisprachigkeit der Maturität mit
+die Angaben der Zeit, während der die Inhaberin bzw. der Inhaber die aargauische Mittelschule besucht hat;
+f) * die Maturitätsnoten der 13 Maturitätsfächer nach § 22;
+g) * das Thema der Maturaarbeit;
+h) * gegebenenfalls einen Hinweis auf die Zweisprachigkeit der Maturität mit
 Angabe der zweiten Sprache;
-i) 5) die Unterschrift der Vorsteherin beziehungsweise des Vorstehers des
-Departements und der Rektorin beziehungsweise des Rektors der Schule.
+i) * die Unterschrift der Vorsteherin beziehungsweise des Vorstehers des Departements und der Rektorin beziehungsweise des Rektors der Schule.
 3
-Zusätzlich werden im Maturitätsausweis folgende Noten aufgeführt: 6)
-a) 7) ...
-b) 8) die Note im obligatorischen Fach Sport (ausser bei Schülerinnen und
-Schülern, die den Lehrgang für Spitzensportlerinnen beziehungsweise
-Spitzensportler absolviert haben);
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-8)
-
-Fassung gemäss Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Fassung gemäss Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Fassung gemäss Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007 (AGS 2007
-S. 67).
-Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. August 2007 (AGS 2007
-S. 67).
-Eingefügt durch Verordnung vom 16. April 2003, in Kraft seit 1. Juli 2003 (AGS 2003
-S. 129).
-Aufgehoben durch Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Fassung gemäss Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 152).
-
-11
-
-423.152
+Zusätzlich werden im Maturitätsausweis folgende Noten aufgeführt: *
+a) * …
+b) * die Note im obligatorischen Fach Sport (ausser bei Schülerinnen und Schülern, die den Lehrgang für Spitzensportlerinnen beziehungsweise Spitzensportler absolviert haben);
 c)
-d)
-
 die Note im obligatorischen Fach Englisch, sofern dieses nicht Maturitätsfach
 ist;
+d)
 die Noten in den Freifächern Französisch, Italienisch und Griechisch, sofern
 sie bis zur Maturität besucht wurden.
 
@@ -720,75 +459,46 @@ Aufhebung bisherigen Rechts
 Die Verordnung über die Maturitätsprüfungen an den Aargauischen Mittelschulen
 vom 27. Oktober 1975 1) ist aufgehoben.
 2
-Die Verordnung über den Erwerb eines eidgenössisch anerkannten
-Maturitätszeugnisses am Pädagogisch-sozialen Gymnasium vom 15. Mai 1996 2)
-wird aufgehoben. 3)
+Die Verordnung über den Erwerb eines eidgenössisch anerkannten Maturitätszeugnisses am Pädagogisch-sozialen Gymnasium vom 15. Mai 1996 2) wird aufgehoben. *
+
+1)
+2)
+
+AGS Bd. 9 S. 185, 422, 593; Bd. 11 S. 429, 448; Bd. 13 S. 79; Bd. 14 S. 41; 1995 S. 1
+AGS 1996 S. 116
+
+9
+
+423.152
 § 30
 Änderung bisherigen Rechts
 1
-Die Verordnung über die Promotion an den Mittelschulen vom 18. März 1974 4)
+Die Verordnung über die Promotion an den Mittelschulen vom 18. März 1974 1)
 wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 31
 Übergangsbestimmungen
-... 5)
+…*
 2
-... 6)
+…*
 3
-... 7)
+…*
 4
-... 8)
+…*
 5
 Studierende, die die Maturität im Schuljahr 2007/2008 nicht bestehen, wiederholen
-die Maturitätsprüfung nach bisherigem Recht. 9)
-
-1
-
-1)
-2)
-3)
-
-4)
-5)
-
-6)
-
-7)
-
-8)
-
-9)
-
-12
-
-AGS Bd. 9 S. 185, 422, 593; Bd. 11 S. 429, 448; Bd. 13 S. 79; Bd. 14 S. 41; 1995 S. 1
-AGS 1996 S. 116
-Eingefügt durch Verordnung vom 16. April 2003, in Kraft seit 1. Juli 2003 (AGS 2003
-S. 129).
-AGS Bd. 8 S. 689; aufgehoben (AGS 2000 S. 101)
-Aufgehoben durch Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Aufgehoben durch Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Aufgehoben durch Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Aufgehoben durch Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Eingefügt durch Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-
-423.152
+die Maturitätsprüfung nach bisherigem Recht. *
 6
-
 Maturitätsfächer in der Maturitätsprüfung der Schuljahre 2008/2009, 2009/2010
 und 2010/2011 sind die sieben Grundlagenfächer des bisherigen Rechts, das
-Schwerpunktfach, das Ergänzungsfach und die Maturaarbeit. Es gilt die
-Bestehensnorm des bisherigen Rechts. 1)
+Schwerpunktfach, das Ergänzungsfach und die Maturaarbeit. Es gilt die Bestehensnorm des bisherigen Rechts. *
 7
 Studierende, die die Maturität im Schuljahr 2008/2009, 2009/2010 und 2010/2011
 nicht bestehen, wiederholen die Maturitätsprüfung nach der Bestehensnorm des
 bisherigen Rechts mit den sieben Grundlagenfächern, dem Schwerpunktfach, dem
-Ergänzungsfach und der Maturaarbeit. 2)
+Ergänzungsfach und der Maturaarbeit. *
+1
+
 § 32
 Publikation und Inkrafttreten
 1
@@ -805,11 +515,692 @@ PFIRTER
 
 1)
 
-2)
+10
 
-Eingefügt durch Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
-Eingefügt durch Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 158).
+AGS Bd. 8 S. 689; aufgehoben (AGS 2000 S. 101)
+
+423.152
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+22.05.2002
+22.05.2002
+22.05.2002
+22.05.2002
+16.04.2003
+16.04.2003
+16.04.2003
+02.05.2007
+02.05.2007
+02.05.2007
+02.05.2007
+02.05.2007
+02.05.2007
+02.05.2007
+02.05.2007
+02.05.2007
+02.05.2007
+02.05.2007
+13.02.2008
+13.02.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+20.10.2010
+20.10.2010
+20.10.2010
+20.10.2010
+
+Inkrafttreten
+01.08.2002
+01.08.2002
+01.08.2002
+01.08.2002
+01.07.2003
+01.07.2003
+01.07.2003
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+
+Element
+§ 14
+§ 15
+§ 16 Abs. 2
+§ 23 Abs. 1
+§ 27 Abs. 2
+§ 28 Abs. 3
+§ 29 Abs. 2
+§ 15 Abs. 3
+§ 15 Abs. 4
+§ 15 Abs. 5
+§ 17 Abs. 1
+§ 18
+§ 19
+§ 20
+§ 24
+§ 26
+§ 28 Abs. 2, lit. h)
+§ 28 Abs. 2, lit. i)
+§3
+§ 10 Abs. 1
+§ 5 Abs. 1, lit. a)
+§ 5 Abs. 2
+§ 21
+§ 21 Abs. 3
+§ 22
+§ 23 Abs. 2
+§ 23 Abs. 4
+§ 23 Abs. 5
+§ 25
+§ 27 Abs. 2bis
+§ 28 Abs. 1
+§ 28 Abs. 2, lit. f)
+§ 28 Abs. 2, lit. g)
+§ 28 Abs. 3, lit. a)
+§ 31 Abs. 1
+§ 31 Abs. 2
+§ 31 Abs. 3
+§ 31 Abs. 4
+§ 31 Abs. 5
+§ 31 Abs. 6
+§ 31 Abs. 7
+Ingress
+§ 2 Abs. 1
+§ 4 Abs. 1
+§ 4 Abs. 3
+§ 5 Abs. 3
+§ 5a
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 9 Abs. 1
+§ 10 Abs. 3
+§ 11
+§ 12 Abs. 1
+§ 13 Abs. 1
+§ 21 Abs. 1
+§ 23 Abs. 3
+§ 27 Abs. 1
+§ 28 Abs. 3, lit. b)
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 15 Abs. 3
+§ 15 Abs. 4
+
+Änderung
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2002 S. 173
+AGS 2002 S. 173
+AGS 2002 S. 173
+AGS 2002 S. 173
+AGS 2003 S. 129
+AGS 2003 S. 129
+AGS 2003 S. 129
+AGS 2007 S. 67
+AGS 2007 S. 67
+AGS 2007 S. 67
+AGS 2007 S. 67
+AGS 2007 S. 67
+AGS 2007 S. 67
+AGS 2007 S. 67
+AGS 2007 S. 67
+AGS 2007 S. 67
+AGS 2007 S. 67
+AGS 2007 S. 67
+AGS 2008 S. 101
+AGS 2008 S. 101
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2011/3-14
+AGS 2011/3-14
+AGS 2011/3-14
+AGS 2011/3-14
+
+11
+
+423.152
+Beschluss
+20.10.2010
+
+12
+
+Inkrafttreten
+01.08.2011
+
+Element
+§ 15 Abs. 5
+
+Änderung
+aufgehoben
+
+AGS Fundstelle
+AGS 2011/3-14
+
+423.152
+
+Änderungstabelle - Nach Paragraph
+Element
+Ingress
+§ 2 Abs. 1
+§3
+§ 4 Abs. 1
+§ 4 Abs. 3
+§ 5 Abs. 1, lit. a)
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5a
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 9 Abs. 1
+§ 10 Abs. 1
+§ 10 Abs. 3
+§ 11
+§ 12 Abs. 1
+§ 13 Abs. 1
+§ 14
+§ 15
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 15 Abs. 3
+§ 15 Abs. 3
+§ 15 Abs. 4
+§ 15 Abs. 4
+§ 15 Abs. 5
+§ 15 Abs. 5
+§ 16 Abs. 2
+§ 17 Abs. 1
+§ 18
+§ 19
+§ 20
+§ 21
+§ 21 Abs. 1
+§ 21 Abs. 3
+§ 22
+§ 23 Abs. 1
+§ 23 Abs. 2
+§ 23 Abs. 3
+§ 23 Abs. 4
+§ 23 Abs. 5
+§ 24
+§ 25
+§ 26
+§ 27 Abs. 1
+§ 27 Abs. 2
+§ 27 Abs. 2bis
+§ 28 Abs. 1
+§ 28 Abs. 2, lit. f)
+§ 28 Abs. 2, lit. g)
+§ 28 Abs. 2, lit. h)
+§ 28 Abs. 2, lit. i)
+§ 28 Abs. 3
+§ 28 Abs. 3, lit. a)
+§ 28 Abs. 3, lit. b)
+§ 29 Abs. 2
+§ 31 Abs. 1
+§ 31 Abs. 2
+§ 31 Abs. 3
+§ 31 Abs. 4
+§ 31 Abs. 5
+§ 31 Abs. 6
+
+Beschluss
+19.05.2010
+19.05.2010
+13.02.2008
+19.05.2010
+19.05.2010
+14.05.2008
+14.05.2008
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+13.02.2008
+19.05.2010
+19.05.2010
+19.05.2010
+19.05.2010
+22.05.2002
+22.05.2002
+20.10.2010
+20.10.2010
+02.05.2007
+20.10.2010
+02.05.2007
+20.10.2010
+02.05.2007
+20.10.2010
+22.05.2002
+02.05.2007
+02.05.2007
+02.05.2007
+02.05.2007
+14.05.2008
+19.05.2010
+14.05.2008
+14.05.2008
+22.05.2002
+14.05.2008
+19.05.2010
+14.05.2008
+14.05.2008
+02.05.2007
+14.05.2008
+02.05.2007
+19.05.2010
+16.04.2003
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+02.05.2007
+02.05.2007
+16.04.2003
+14.05.2008
+19.05.2010
+16.04.2003
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+14.05.2008
+
+Inkrafttreten
+01.08.2010
+01.08.2010
+01.08.2008
+01.08.2010
+01.08.2010
+01.08.2008
+01.08.2008
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2008
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2002
+01.08.2002
+01.08.2011
+01.08.2011
+01.08.2007
+01.08.2011
+01.08.2007
+01.08.2011
+01.08.2007
+01.08.2011
+01.08.2002
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2008
+01.08.2010
+01.08.2008
+01.08.2008
+01.08.2002
+01.08.2008
+01.08.2010
+01.08.2008
+01.08.2008
+01.08.2007
+01.08.2008
+01.08.2007
+01.08.2010
+01.07.2003
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2007
+01.08.2007
+01.07.2003
+01.08.2008
+01.08.2010
+01.07.2003
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+
+Änderung
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+Titel geändert
+geändert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+
+AGS Fundstelle
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2008 S. 101
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2008 S. 101
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2010 S. 152
+AGS 2002 S. 173
+AGS 2002 S. 173
+AGS 2011/3-14
+AGS 2011/3-14
+AGS 2007 S. 67
+AGS 2011/3-14
+AGS 2007 S. 67
+AGS 2011/3-14
+AGS 2007 S. 67
+AGS 2011/3-14
+AGS 2002 S. 173
+AGS 2007 S. 67
+AGS 2007 S. 67
+AGS 2007 S. 67
+AGS 2007 S. 67
+AGS 2008 S. 158
+AGS 2010 S. 152
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2002 S. 173
+AGS 2008 S. 158
+AGS 2010 S. 152
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2007 S. 67
+AGS 2008 S. 158
+AGS 2007 S. 67
+AGS 2010 S. 152
+AGS 2003 S. 129
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2007 S. 67
+AGS 2007 S. 67
+AGS 2003 S. 129
+AGS 2008 S. 158
+AGS 2010 S. 152
+AGS 2003 S. 129
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2008 S. 158
 
 13
+
+423.152
+Element
+§ 31 Abs. 7
+
+14
+
+Beschluss
+14.05.2008
+
+Inkrafttreten
+01.08.2008
+
+Änderung
+eingefügt
+
+AGS Fundstelle
+AGS 2008 S. 158
