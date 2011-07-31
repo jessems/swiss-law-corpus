@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.120"
 title: "Dekret über die Mittelschulen"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.120/versions/1081/show_as_json"
+version: "2011-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.120/versions/1084/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1489"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Mittelschulen
 
 (Mittelschuldekret)
 
-Vom 20.10.2009 (Stand 01.07.2011)
+Vom 20.10.2009 (Stand 01.08.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -126,7 +126,7 @@ beschliesst:
 
 ###### § 17 Übertritt ans Gymnasium
 
-<sup>1</sup> Der Regierungsrat regelt den Übertritt von der Handelsmittelschule und der Fachmittelschule ans Gymnasium.
+<sup>1</sup> Der Regierungsrat regelt den Übertritt von der Fachmittelschule ans Gymnasium. \*
 
 ### 2.2.3. Handelsmittelschule
 
@@ -331,6 +331,8 @@ beschliesst:
 
 <sup>2</sup> Nach Inkrafttreten dieses Dekrets kann die Anzahl der Mitglieder der Schulkommissionen während der laufenden Amtsperiode auf sieben respektive fünf Personen gesenkt werden.
 
+<sup>3</sup> Die Übertrittsmöglichkeit an das Gymnasium für Schülerinnen und Schüler der Handelsmittelschule bleibt bis Ende Schuljahr 2012/13 bestehen. Der Regierungsrat regelt die Übertrittsbedingungen. \*
+
 ###### § 52 Publikation und Inkrafttreten
 
 <sup>1</sup> Dieses Dekret ist in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
@@ -354,14 +356,18 @@ i.V. Ommerli
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 20.10.2009 | 01.08.2010 | Erlass | Erstfassung | 2010 S. 61 |
+| 01.03.2011 | 01.08.2011 | § 17 Abs. 1 | geändert | 2011/3-18 |
 | 01.03.2011 | 01.07.2011 | § 49 | aufgehoben | 2011/3-18 |
+| 01.03.2011 | 01.08.2011 | § 51 Abs. 3 | eingefügt | 2011/3-18 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.10.2009 | 01.08.2010 | Erstfassung | 2010 S. 61 |
+| § 17 Abs. 1 | 01.03.2011 | 01.08.2011 | geändert | 2011/3-18 |
 | § 49 | 01.03.2011 | 01.07.2011 | aufgehoben | 2011/3-18 |
+| § 51 Abs. 3 | 01.03.2011 | 01.08.2011 | eingefügt | 2011/3-18 |
 
 [^1]: SAR 401.100
 [^2]: Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV) vom 15. Februar 1995 (SR 413.11) und Verordnung des Bundesrats/Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen (MAR) vom 16. Januar / 15. Februar 1995 (SAR 400.710)
