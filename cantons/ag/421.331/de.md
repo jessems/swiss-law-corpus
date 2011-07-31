@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/942/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Förderung von Kindern und Jugendlichen mit
 besonderen schulischen Bedürfnissen
-Vom 28. Juni 2000 (Stand 1. August 2010)
+Vom 28. Juni 2000 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 15 Abs. 4 und 91 Abs. 1 des Schulgesetzes vom 17. März 1981 1)
@@ -110,9 +110,9 @@ Zuteilung von Ressourcen
 Das Departement Bildung, Kultur und Sport bewilligt Pensen für die Einführung
 einer heilpädagogischen Unterstützung von Regelklassen, wenn:
 a) 1) die Schule pädagogische Grundsätze zur Integration erarbeitet hat;
-b) 2) die Schule Zeitgefässe zur Förderplanung während der gemeinsamen
+b) 1) die Schule Zeitgefässe zur Förderplanung während der gemeinsamen
 unterrichtsfreien Arbeitszeit ihrer Lehrpersonen festgelegt hat;
-c) 3) in den betroffenen Regelklassen individualisierende Unterrichtsformen
+c) 1) in den betroffenen Regelklassen individualisierende Unterrichtsformen
 Eingang finden;
 d)
 mindestens auf Primarschulstufe ein fortlaufender Regelklassenzug mit
@@ -122,42 +122,17 @@ bei paralleler Führung von Regelklassen mit heilpädagogischer Unterstützung
 und Kleinklassen die vom Kanton zu leistenden Besoldungen nicht höher sind
 als bei Führung von Regelklassen mit heilpädagogischer Unterstützung allein.
 2
-... 4)
+… 2)
 3
 Die Pensenzuteilung basiert auf einem Richtwert von wöchentlich 0,15 Lektionen
 pro Schülerin oder Schüler der Primar-, Real- und Sekundarschule zur Förderung bei
-Lernbehinderungen. 5)
+Lernschwierigkeiten. 3)
 § 9
 Lehrplan
 1
 Für Regelklassen mit heilpädagogischer Unterstützung ist der Lehrplan der
 jeweiligen Regelklasse verbindlich, wobei Schülerinnen und Schüler mit
-Lernbehinderungen nicht an dasselbe Ziel geführt werden müssen.
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 137).
-Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 137).
-Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 137).
-Aufgehoben durch Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 137).
-Fassung gemäss Verordnung vom 25. November 2009, in Kraft seit 1. August 2010
-(AGS 2010 S. 73).
-
-3
-
-421.331
+Lernschwierigkeiten nicht an dasselbe Ziel geführt werden müssen. 3)
 § 10
 Begleitung und Berichterstattung
 1
@@ -167,6 +142,21 @@ Bedarf von einer durch das Departement Bildung, Kultur und Sport bezeichneten
 Stelle begleitet. Das Inspektorat kann jeweils am Ende jedes zweiten Schuljahrs
 einen Bericht verlangen. 1)
 
+1)
+
+2)
+
+3)
+
+Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
+S. 137).
+Aufgehoben durch Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
+S. 137).
+Fassung vom 27. April 2011, in Kraft seit 1. August 2011 (AGS 2011/3-22)
+
+3
+
+421.331
 3. Integration fremdsprachiger Kinder und Jugendlicher
 § 11
 Zweck
@@ -182,7 +172,7 @@ Vertretungen und privaten Institutionen ergänzt die entsprechenden Massnahmen
 und verfolgt das Ziel, dass fremdsprachige Schülerinnen und Schüler parallel zur
 Integration in ihrer Muttersprache und der Kultur ihres Heimatlandes verwurzelt
 bleiben.
-§ 12 2) Deutsch im Kindergarten
+§ 12 1) Deutsch im Kindergarten
 1
 Für Kindergartenschülerinnen und -schüler, deren Erstsprache nicht Deutsch ist,
 bewilligt das Departement Bildung, Kultur und Sport den Gemeinden ab 3 Kindern
@@ -196,7 +186,14 @@ Schülerinnen und Schüler, deren Erstsprache nicht Deutsch ist, haben in der 1.
 2. Klasse und in Ausnahmefällen in einer höheren Klasse Anspruch auf den Besuch
 eines Stützkurses von 2 Lektionen pro Woche. Werden nicht mindestens
 2 Schülerinnen oder Schüler gemeinsam unterrichtet, besteht nur ein Anspruch auf
-eine Lektion. 3)
+eine Lektion. 2)
+2
+Das Departement Bildung, Kultur und Sport bewilligt die Stützkurse. In der Regel
+werden in einem Kurs maximal 6 Schülerinnen und Schüler gemeinsam unterrichtet.
+Bei der Bildung grösserer Kurse können mehr als 2 Lektionen pro Woche bewilligt
+werden.
+3
+Die Lektionen sind gleichmässig über die Woche zu verteilen. 3)
 
 1)
 
@@ -208,20 +205,12 @@ eine Lektion. 3)
 
 Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
 S. 137).
-Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 137).
 Fassung gemäss Verordnung vom 11. März 2009, in Kraft seit 1. August 2010 (AGS 2010
 S. 41).
+Eingefügt durch Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
+S. 137).
 
 421.331
-2
-
-Das Departement Bildung, Kultur und Sport bewilligt die Stützkurse. In der Regel
-werden in einem Kurs maximal 6 Schülerinnen und Schüler gemeinsam unterrichtet.
-Bei der Bildung grösserer Kurse können mehr als 2 Lektionen pro Woche bewilligt
-werden.
-3
-Die Lektionen sind gleichmässig über die Woche zu verteilen. 1)
 § 14
 Intensivkurse
 1
@@ -239,7 +228,7 @@ unterrichtet. Bei der Bildung grösserer Kurse können mehr als 6 Lektionen pro
 Woche bewilligt werden. In Ausnahmefällen können auch Intensivkurse mit
 anderem Fächerinhalt bewilligt werden.
 3
-Die Lektionen sind gleichmässig über die Woche zu verteilen. 2)
+Die Lektionen sind gleichmässig über die Woche zu verteilen. 1)
 § 15
 Einschulungsbegleitung
 1
@@ -254,24 +243,7 @@ Schülerin bzw. Schüler eine Lektion während 12 Schulwochen bewilligen.
 Das Departement Bildung, Kultur und Sport kann Gemeinden mit mindestens
 6 neu zugezogenen fremdsprachigen Kindern und Jugendlichen als feste
 Einschulungsbegleitung gestützt auf die erhobenen Bedürfnisse Lektionen im
-Rahmen von Absatz 2 für die Dauer von einem oder zwei Semestern bewilligen. 3)
-
-1)
-
-2)
-
-3)
-
-Eingefügt durch Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 137).
-Eingefügt durch Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 137).
-Fassung gemäss Ziff. II der Verordnung der Volksschule vom 19. Juni 2002, in Kraft seit
-1. August 2002 (AGS 2002 S. 193).
-
-5
-
-421.331
+Rahmen von Absatz 2 für die Dauer von einem oder zwei Semestern bewilligen. 2)
 § 16
 Kommunale und regionale Integrationskurse
 1
@@ -280,14 +252,32 @@ Gemeinden einer Region mit mindestens 6 neu zugezogenen fremdsprachigen
 Kindern und Jugendlichen oder einem bereits vorhandenen hohen Anteil
 fremdsprachiger Schülerinnen und Schüler anstelle von Intensivkursen gemäss § 14
 und Einschulungsbegleitungen gemäss § 15 einen auf ein Jahr befristeten
-Integrationskurs bewilligen. 1)
+Integrationskurs bewilligen. 3)
 2
 In kommunalen Integrationskursen werden die Schülerinnen und Schüler
 individuell, schrittweise in eine Klasse integriert.
+1)
+
+2)
+
+3)
+
+Eingefügt durch Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
+S. 137).
+Fassung gemäss Ziff. II der Verordnung der Volksschule vom 19. Juni 2002, in Kraft seit
+1. August 2002 (AGS 2002 S. 193).
+Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
+S. 137).
+
+5
+
+421.331
 3
+
 In den regionalen Integrationskursen bleiben Schülerinnen und Schüler während
 3 Monaten bis zu einem Jahr und werden anschliessend in eine Klasse ihrer
-Wohngemeinde eingeschult. 2)
+Wohngemeinde eingeschult. 1)
+
 § 17
 Kurse in heimatlicher Sprache und Kultur
 1
@@ -299,44 +289,20 @@ können nach Bedarf bis zu 4 Unterrichtsstunden pro Woche umfassen. Die
 zuständigen Stellen und Behörden fördern durch eine angemessene
 Stundenplangestaltung, durch allfällige Dispensationen und durch unentgeltliche
 Überlassung von Schulraum und Verbrauchsmaterialien die Integration dieser Kurse
-in die bestehende Schulorganisation. 3)
+in die bestehende Schulorganisation. 2)
 3
-Der Besuch der Kurse wird im Zeugnis vermerkt. 4)
+Der Besuch der Kurse wird im Zeugnis vermerkt. 3)
 § 18
 Verfahren
 1
 Das Departement Bildung, Kultur und Sport klärt im Hinblick auf die gemäss den
 §§ 13–17 bereitzustellenden Angebote die jeweiligen Bedürfnisse von Schülerinnen
 und Schülern, die dem regulären Unterricht aus sprachlichen oder anderen Gründen
-nicht zu folgen vermögen, sowie der Schule vor Ort ab und koordiniert die entsprechenden Pensenmeldungen der Schulpflegen. 5)
+nicht zu folgen vermögen, sowie der Schule vor Ort ab und koordiniert die entsprechenden Pensenmeldungen der Schulpflegen. 1)
 2
 Die Schulpflege entscheidet über die Zuweisung der betroffenen Schülerinnen und
-Schüler in das jeweilige Angebot, nachdem die entsprechenden
-Pensenbewilligungen des Departement Bildung, Kultur und Sportes vorliegen.
-1)
+Schüler in das jeweilige Angebot, nachdem die entsprechenden Pensenbewilligungen des Departement Bildung, Kultur und Sportes vorliegen.
 
-2)
-
-3)
-
-4)
-
-5)
-
-6
-
-Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 137).
-Fassung gemäss Ziff. II der Verordnung der Volksschule vom 19. Juni 2002, in Kraft seit
-1. August 2002 (AGS 2002 S. 193).
-Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 137).
-Eingefügt durch Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 137).
-Fassung gemäss Ziff. II der Verordnung der Volksschule vom 19. Juni 2002, in Kraft seit
-1. August 2002 (AGS 2002 S. 193).
-
-421.331
 4. Fördermassnahmen für Schülerinnen und Schüler mit
 besonderen Begabungen
 § 19
@@ -346,6 +312,23 @@ Massnahmen zur Begabungsförderung sollen helfen, herausragende Fähigkeiten
 frühzeitig zu erkennen, überdurchschnittliche Leistungsbereitschaft zu unterstützen,
 Sach-, Sozial- und Selbstkompetenz zu stärken und Fehlentwicklungen zu
 vermeiden.
+
+1)
+
+2)
+
+3)
+
+6
+
+Fassung gemäss Ziff. II der Verordnung der Volksschule vom 19. Juni 2002, in Kraft seit
+1. August 2002 (AGS 2002 S. 193).
+Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
+S. 137).
+Eingefügt durch Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
+S. 137).
+
+421.331
 § 20
 Förderangebote; Grundsatz
 1
@@ -385,13 +368,7 @@ a)
 Bericht über die Vorgeschichte aus der Sicht der Eltern;
 b)
 Bericht des zuständigen psychologischen Schuldienstes.
-1
-
-7
-
-421.331
 3
-
 Soweit die Schulpflege das Gesuch unterstützt und die damit verbundenen
 Mehrkosten vom Kanton übernommen werden sollen, hat sie mit den am
 Förderprozess beteiligten Personen eine individuelle Lernvereinbarung
@@ -401,8 +378,14 @@ Einzelangebots an das Departement Bildung, Kultur und Sport weiterzuleiten.
 Mit der individuellen Lernvereinbarung sind die Zielsetzung, die vorgesehenen
 Massnahmen und die Verantwortlichkeiten aller am Förderprozess beteiligten
 Personen auszuweisen.
+1
+
+7
+
+421.331
 § 23
 Zuteilung von Ressourcen
+1
 Das Departement Bildung, Kultur und Sport teilt aus dem für Fördermassnahmen
 bereitgestellten Kredit den ein Gesuch stellenden Schulpflegen die entsprechenden
 Ressourcen zu.
@@ -419,8 +402,6 @@ und Schüler mit besonderen Begabungen aus anderen Gemeinden ohne
 Überbindung von Schulgeldern in ihr Förderprogramm aufzunehmen;
 c)
 die Schülerzahlen der bestehenden Abteilungen.
-1
-
 § 24
 Regionale Förderangebote
 1
@@ -434,9 +415,6 @@ Schulangebotes zusätzliche kostenwirksame Fördermassnahmen bewilligt wurden,
 haben dem Departement Bildung, Kultur und Sport jeweils am Ende eines
 Schuljahres oder nach Abschluss dieser Massnahmen Bericht zu erstatten.
 
-8
-
-421.331
 5. Unterstützende Massnahmen im Einzelfall
 § 26
 Bewilligung kostenwirksamer Massnahmen
@@ -453,110 +431,72 @@ Bericht über die Vorgeschichte aus der Sicht der Eltern oder der betroffenen
 Lehrperson;
 b)
 Bericht einer psychologischen oder medizinischen Fachstelle.
-c) 2) Individuelle Lernvereinbarung.
+
+1)
+
+8
+
+Fassung gemäss Ziffer III./3. der Verordnung über die Einrichtungen für Menschen mit
+besonderen Betreuungsbedürfnissen (Betreuungsverordnung) vom 8. November 2006, in
+Kraft seit 1. Januar 2007 (AGS 2006 S. 233).
+
+421.331
+c) 1) Individuelle Lernvereinbarung.
 3
 Für die Dauer eines Schulausschlusses gemäss § 38c lit. f und § 38d des
-Schulgesetzes vom 17. März 1981 3) kann das Departement Bildung, Kultur und
+Schulgesetzes vom 17. März 1981 2) kann das Departement Bildung, Kultur und
 Sport auf Antrag der Schulpflege und Empfehlung des Inspektorats unterstützende
-Massnahmen im Einzelfall bis maximal 6 Lektionen pro Woche bewilligen. 4)
-§ 26a 5) Berichterstattung
+Massnahmen im Einzelfall bis maximal 6 Lektionen pro Woche bewilligen. 3)
+§ 26a 3) Berichterstattung
 1
 Schulpflegen von Gemeinden oder Gemeindeverbänden, denen in Ergänzung ihres
 Schulangebots zusätzliche unterstützende Massnahmen im Einzelfall bewilligt
 wurden, haben dem Departement Bildung, Kultur und Sport jeweils am Ende eines
 Schuljahrs oder nach Abschluss dieser Massnahmen Bericht zu erstatten.
 
+6. … 4)
+6.1. … 4)
+§ 27 4) …
+§ 28 4) …
+§ 29 4) …
+
+6.2. …
+§ 30 4) …
+§ 31 4) …
+
 1)
 
 2)
-
 3)
+
 4)
 
-5)
-
-Fassung gemäss Ziffer III./3. der Verordnung über die Einrichtungen für Menschen mit
-besonderen Betreuungsbedürfnissen (Betreuungsverordnung) vom 8. November 2006, in
-Kraft seit 1. Januar 2007 (AGS 2006 S. 233).
 Eingefügt durch Ziffer III./3. der Verordnung über die Einrichtungen für Menschen mit
 besonderen Betreuungsbedürfnissen (Betreuungsverordnung) vom 8. November 2006, in
 Kraft seit 1. Januar 2007 (AGS 2006 S. 233).
 SAR 401.100
 Eingefügt durch Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
 S. 137).
-Eingefügt durch Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 137).
+Aufgehoben durch Ziff. II./2. der Verordnung über die Laufbahnentscheide an der
+Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
+(AGS 2010 S. 54).
 
 9
 
 421.331
-6. ... 1)
-6.1. ... 2)
-§ 27 3) ...
-§ 28 4) ...
-§ 29 5) ...
+6.3. … 1)
+§ 32 1) …
+§ 33 1) …
 
-6.2. ...
-§ 30 6) ...
-§ 31 7) ...
-
-6.3. ... 8)
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-8)
-
-10
-
-Aufgehoben durch Ziff. II./2. der Verordnung über die Laufbahnentscheide an der
-Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
-(AGS 2010 S. 54).
-Aufgehoben durch Ziff. II./2. der Verordnung über die Laufbahnentscheide an der
-Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
-(AGS 2010 S. 54).
-Aufgehoben durch Ziff. II./2. der Verordnung über die Laufbahnentscheide an der
-Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
-(AGS 2010 S. 54).
-Aufgehoben durch Ziff. II./2. der Verordnung über die Laufbahnentscheide an der
-Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
-(AGS 2010 S. 54).
-Aufgehoben durch Ziff. II./2. der Verordnung über die Laufbahnentscheide an der
-Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
-(AGS 2010 S. 54).
-Aufgehoben durch Ziff. II./2. der Verordnung über die Laufbahnentscheide an der
-Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
-(AGS 2010 S. 54).
-Aufgehoben durch Ziff. II./2. der Verordnung über die Laufbahnentscheide an der
-Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
-(AGS 2010 S. 54).
-Aufgehoben durch Ziff. II./2. der Verordnung über die Laufbahnentscheide an der
-Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
-(AGS 2010 S. 54).
-
-421.331
-§ 32 1) ...
-§ 33 2) ...
-
-6.4. ... 3)
-§ 34 4) ...
+6.4. … 1)
+§ 34 1) …
 
 7. Übergangs- und Schlussbestimmungen
 § 35
 Aufhebung bisherigen Rechts
 1
 Die Verordnung über die Kleinklassen (Kleinklassenverordnung) vom 15. März
-1995 5) wird aufgehoben.
+1995 2) wird aufgehoben.
 § 36
 Inkrafttreten
 1
@@ -575,24 +515,9 @@ PFIRTER
 
 2)
 
-3)
+10
 
-4)
-
-5)
-
-Aufgehoben durch Ziff. II./2. der Verordnung über die Laufbahnentscheide an der
-Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
-(AGS 2010 S. 54).
-Aufgehoben durch Ziff. II./2. der Verordnung über die Laufbahnentscheide an der
-Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
-(AGS 2010 S. 54).
-Aufgehoben durch Ziff. II./2. der Verordnung über die Laufbahnentscheide an der
-Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
-(AGS 2010 S. 54).
 Aufgehoben durch Ziff. II./2. der Verordnung über die Laufbahnentscheide an der
 Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
 (AGS 2010 S. 54).
 AGS 1995 S. 36
-
-11
