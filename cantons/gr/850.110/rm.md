@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Schätzungen"
 lang: "rm"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/41096/rm"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/41099/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ stimaziun sto vegnir communitgada separadamain.
 2) CS 211.412.11
 3) CS 211.412.110
 
-1-1-2011
+1-7-2011
 
 1
 
@@ -120,7 +120,7 @@ vischnancas da Tumein e da Favugn;
 
 2
 
-1-1-2011
+1-7-2011
 
 Ordinaziun davart las stimaziuns uffizialas (OSU)
 district da stimaziun 2:
@@ -182,7 +182,7 @@ ch'il stabiliment è situà.
 
 zas da la regenza als departaments ed als posts da servetsch, DG 170.340; entrà
 en vigur il 1. da schaner 2009
-1-1-2011
+1-7-2011
 
 3
 
@@ -225,11 +225,9 @@ Sche la proprietaria u sch'il proprietari tralascha da dumandar la
 stimaziun per ses edifizi entaifer 6 mais dapi che las lavurs da
 construcziun essenzialas èn finidas, sto il bain immobigliar vegnir stimà
 d'uffizi u sin dumonda da la vischnanca.
-3
-Sco essenzialas valan midadas da construcziuns e renovaziuns, sche
-l'import surpassa 15 pertschient da la valur da nov u 150 000 francs.
+3 2)Sco essenzialas valan midadas da construcziuns e renovaziuns, sche
+l'import surpassa 15 pertschient da la valur da nov u 300 000 francs.
 Art. 10
-1
 La stimaziun sto vegnir fatga per regla sin fundament d'ina inspecziun da
 l'object.
 2
@@ -246,12 +244,14 @@ zonas;
 b) midadas da proprietad exclusiva en cumproprietad u en proprietad en
 condomini;
 c) midadas d'utilisaziun.
+1
 
 1) ussa assicuranza d'edifizis dal Grischun
+2) versiun tenor CR dals 28 da zercladur 2011; entrà en vigur il 1. d'avust 2011
 
 4
 
-1-1-2011
+1-7-2011
 
 Ordinaziun davart las stimaziuns uffizialas (OSU)
 
@@ -313,7 +313,7 @@ La valur reala serva sco valur d'agid per stimar la valur commerziala.
 2
 Ella sa cumpona da:
 a) la valur actuala da l'edifizi;
-1-1-2011
+1-7-2011
 
 Noziun
 
@@ -390,7 +390,7 @@ chauda, nettegiament da las stgalas, illuminaziun, ascensur, maschina da
 lavar sco er bunificaziuns per il mobigliar n'appartegnan betg latiers.
 1
 
-1-1-2011
+1-7-2011
 
 Ordinaziun davart las stimaziuns uffizialas (OSU)
 
@@ -453,7 +453,7 @@ Art. 24
 1
 Il retgav net correspunda a la rendita da locaziun netta main ils custs 5. retgav net
 effectivs per l'administraziun.
-1-1-2011
+1-7-2011
 
 7
 
@@ -512,7 +512,7 @@ c)
 1 – 6 per l'hotellaria, per immobiglias da fatschenta, da
 mastergn e d'industria.
 
-1-1-2011
+1-7-2011
 
 Ordinaziun davart las stimaziuns uffizialas (OSU)
 
@@ -578,7 +578,7 @@ Art. 32
 La valur reala sa cumpona dals custs d'investiziun inclusiv il terren ed ils Valur reala
 edifizis necessaris per il manaschi sco indrizs d'ennavar, punts,
 
-1-1-2011
+1-7-2011
 
 9
 
@@ -647,7 +647,7 @@ Art. 36
 Tar la fixaziun da la valur da rendita d'objects che vegnan manads sezs
 vegni partì da la svieuta da la fatschenta.
 
-1-1-2011
+1-7-2011
 
 Ordinaziun davart las stimaziuns uffizialas (OSU)
 
@@ -708,18 +708,18 @@ Las parts dals custs che las vischnancas ston pajar vegnan taxadas da las Parts 
 cumissiuns da stimaziun en furma d'ina disposiziun e messas a quint
 periodicamain.
 
-1-1-2011
+1-7-2011
 
 11
 
 850.110
 
 Ordinaziun davart las stimaziuns uffizialas (OSU)
-Tar l'institut d'assicuranza d'edifizis e tar l'uffizi chantunal da taglia
-vegnan las parts dals custs messas a quint mintgamai la fin dal trimester,
-tar ils auters uffizis chantunals la fin da l'onn.
+2 1)Tar
 
-2
+l'assicuranza d'edifizis dal Grischun e tar l'uffizi chantunal da
+taglia vegnan las parts dals custs messas a quint per quartal, tar ils auters
+uffizis chantunals la fin da l'onn.
 
 Taxas per
 proceduras da
@@ -728,67 +728,59 @@ stimaziun
 Art. 41
 La proprietaria ed il proprietari u la petenta ed il petent ston pajar las
 suandantas taxas:
-a) 1)per l'emprima stimaziun da bains immobigliars sco er tar edifizis
-novs, inclusiv parts integralas ed accessoricas, 1,2 promils da la valur
+a) 2)per l'emprima stimaziun da bains immobigliars sco er tar edifizis
+novs, inclusiv parts integralas ed accessoricas, 1,0 promil da la valur
 commerziala;
-b) per l'emprima stimaziun da proprietad en condomini, da
-cumproprietad cun urden da giudida e d'administraziun, inclusiv parts
-integralas ed accessoricas, 1,2 promils da la valur commerziala, la
+b) 3)per l'emprima stimaziun da proprietad en condomini, da cumproprietad cun urden da giudida e d'administraziun, inclusiv parts
+integralas ed accessoricas, 1,0 promils da la valur commerziala, la
 quala vegn incassada a quint da las proprietarias e dals proprietaris
 tar l'administraziun da la cuminanza da proprietarias e da proprietaris
 en condomini respectivamain tar ils singuls cumproprietaris;
-c) per stimaziuns novas, sch'i n'è vegnì midà nagut vi dal bain
-immobigliar dapi l'ultima stimaziun, 0,7 promils da la valur
-commerziala;
-d) 2)per stimaziuns da revisiun e per stimaziuns novas, sch'igl è vegnì
-fatg midadas u renovaziuns vi dal bain immobigliar dapi l'ultima
-stimaziun, 1,2 promils da l'import impundì; latiers na dastga la taxa
-betg surpassar l'import d'ina emprima stimaziun;
+c) per stimaziuns novas, sch'i n'è vegnì midà nagut vi dal bain immobigliar dapi l'ultima stimaziun, 0,7 promils da la valur commerziala;
+d) 4)per stimaziuns da revisiun e per stimaziuns novas, sch'igl è vegnì
+fatg midadas u renovaziuns vi dal bain immobigliar dapi l'ultima stimaziun, 1,0 promil da l'import impundì; latiers na dastga la taxa betg
+surpassar l'import d'ina emprima stimaziun;
 e) per stimaziuns da revisiuns e per stimaziuns novas, sch'igl è vegnida
-fatga dapi l'ultima stimaziun ina transfurmaziun en proprietad en
-condomini u en cumproprietad cun urden da giudida e
-d'administraziun, 0,3 promils da la valur commerziala.
-2 3)
+fatga dapi l'ultima stimaziun ina transfurmaziun en proprietad en condomini u en cumproprietad cun urden da giudida e d'administraziun,
+0,3 promils da la valur commerziala.
+2 5)
 A partir d'ina taxa da 5 000 francs per mintga bain immobigliar sto
 vegnir reducida la tariffa pass per pass per maximalmain 20 pertschient.
-La basa per fixar la reducziun è la tabella en l'agiunta 4). Ils imports ch'èn
+La basa per fixar la reducziun è la tabella en l'agiunta 6). Ils imports ch'èn
 decisivs per la facturaziun dals singuls stgalims na dastgan betg sutpassar
 l'import maximal dal proxim stgalim pli bass.
 1
 
-VII.
-Aboliziun dal
-dretg vertent
-
-Disposiziuns finalas
-
-Art. 42
-Ils suandants relaschs vegnan abolids cun l'entrada en vigur da questa
-ordinaziun:
-1) versiun tenor CR dals 3 da december 2007; entrà en vigur il 1. da schaner 2008
-2) versiun tenor CR dals 3 da december 2007; entrà en vigur il 1. da schaner 2008
-3) versiun tenor CR dals 9 da zercladur 2009; entrà en vigur il 1. da fanadur 2009
-4) tenor l'art. 16 al. 1 LSU importa il rom da las taxas 100 francs fin 20 000 francs
+1) versiun tenor CR dals 28 da zercladur 2011; entrà en vigur il 1. d'avust 2011
+2) versiun tenor CR dals 28 da zercladur 2011; entrà en vigur il 1. d'avust 2011
+3) versiun tenor CR dals 28 da zercladur 2011; entrà en vigur il 1. d'avust 2011
+4) versiun tenor CR dals 28 da zercladur 2011; entrà en vigur il 1. d'avust 2011
+5) versiun tenor CR dals 9 da zercladur 2009; entrà en vigur il 1. da fanadur 2009
+6) tenor l'art. 16 al. 1 LSU importa il rom da las taxas 100 francs fin 20 000 francs
 
 per mintga bain immobigliar
 
 12
 
-1-1-2011
+1-7-2011
 
 Ordinaziun davart las stimaziuns uffizialas (OSU)
-1.
-2.
-3.
+
+VII.
 
 850.110
 
-las disposiziuns executivas tar l'ordinaziun davart las stimaziuns
-uffizialas dals 25 da settember 2001 1);
-il reglament da stimaziun dals 25 da settember 2001 2);
-la tariffa da custs e da taxas per las stimaziuns uffizialas dals 29
-da november 1999 3).
+Disposiziuns finalas
 
+Art. 42
+Ils suandants relaschs vegnan abolids cun l'entrada en vigur da questa Aboliziun dal
+dretg vertent
+ordinaziun:
+1. las disposiziuns executivas tar l'ordinaziun davart las stimaziuns
+uffizialas dals 25 da settember 2001 1);
+2. il reglament da stimaziun dals 25 da settember 2001 2);
+3. la tariffa da custs e da taxas per las stimaziuns uffizialas dals 29
+da november 1999 3).
 Art. 43
 Questa ordinaziun entra en vigur il medem mument sco la lescha davart Entrada en vigur
 las stimaziuns uffizialas 4).
@@ -800,7 +792,7 @@ FUC 2003 3842
 3) CUL 1999, 4559; CUL 2003, FUC 2003 3843 e CUL 2003, FUC 2003 3970
 4) 1. da schaner 2007
 
-1-1-2011
+1-7-2011
 
 13
 
@@ -885,4 +877,4 @@ en pertschient
 19.00
 20.00
 
-1-1-2011
+1-7-2011
