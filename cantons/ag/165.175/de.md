@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.175"
 title: "Verordnung über die Löhne besonderer Personalkategorien"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/417/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/87"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Löhne besonderer Personalkategorien
-Vom 19. September 2001 (Stand 1. September 2009)
+Vom 19. September 2001 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 25 Abs. 1 des Gesetzes über die Grundzüge des Personalrechts
@@ -31,14 +31,13 @@ a)
 Personen in Ausbildung;
 b)
 Praktikantinnen und Praktikanten;
-c)
-Jugendliche bis zum vollendeten 19. Altersjahr in einem befristeten
+c) 3) Jugendliche bis zum vollendeten 18. Altersjahr in einem befristeten
 Anstellungsverhältnis ohne Ausbildungszweck;
 d)
 Personen in einem Anstellungsverhältnis mit sozialem Zweck.
 2
 Soweit nichts anderes bestimmt ist, gelten die Vorschriften des Dekrets über die
-Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999 3) sowie die
+Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999 2) sowie die
 entsprechenden Ausführungsbestimmungen sinngemäss.
 
 1)
@@ -47,7 +46,7 @@ entsprechenden Ausführungsbestimmungen sinngemäss.
 
 SAR 165.100
 SAR 165.130
-SAR 165.130
+Fassung vom 23. Februar 2011, in Kraft seit 1. August 2011 (AGS 2011/3-16)
 
 AGS 2001 S. 221
 
@@ -83,9 +82,9 @@ Lehrjahren je Fr. 150.–.
 
 § 5 4)
 
-...
+…
 
-§ 6 5) Berufspraktika
+§ 6 3) Berufspraktika
 1
 Für Lehrabgängerinnen und Lehrabgänger der Kantonalen Verwaltung Aargau, die
 nach dem Abschluss der Lehre keine Arbeitsstelle finden, können vom Kanton
@@ -98,8 +97,6 @@ Berufspraktika angeboten werden.
 
 4)
 
-5)
-
 2
 
 Fassung gemäss Ziff. 12 der Verordnung 1 über die Umsetzung der Regierungsreform vom
@@ -107,10 +104,8 @@ Fassung gemäss Ziff. 12 der Verordnung 1 über die Umsetzung der Regierungsrefo
 SAR165.130
 Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007 (AGS 2006
 S. 169).
-Aufgehoben durch Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007
-(AGS 2006 S. 169).
-Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 169).
+Aufgehoben durch Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007 (AGS
+2006 S. 169).
 
 165.175
 2
@@ -139,10 +134,10 @@ Ausbildungszeit wie Fremdsprachenaufenthalte und Projekttage wird über alle
 Lehrjahre ein bezahlter Urlaub von maximal 20 Tagen gewährt. 3)
 3
 Zur Vorbereitung auf die Lehrabschlussprüfung kann die Anstellungsbehörde den
-Berufslernenden einen bezahlten Urlaub bis maximal 5 Arbeitstage gewähren. 4)
+Berufslernenden einen bezahlten Urlaub bis maximal 5 Arbeitstage gewähren. 3)
 
-3. Jugendliche bis zum vollendeten 19. Lebensjahr in einem
-befristeten Anstellungsverhältnis ohne Ausbildungszweck
+3. Jugendliche bis zum vollendeten 18. Lebensjahr in einem
+befristeten Anstellungsverhältnis ohne Ausbildungszweck 4)
 § 8
 Festlegung des Lohns
 1
@@ -162,8 +157,7 @@ SR 837.0
 SR 837.02
 Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007 (AGS 2006
 S. 169).
-Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 169).
+Fassung vom 23. Februar 2011, in Kraft seit 1. August 2011 (AGS 2011/3-16)
 
 3
 
@@ -272,13 +266,14 @@ Soziales Brugg und die Höhere Fachschule Gesundheit und Soziales Aarau vom 3. J
 
 5
 
+Anhang I
+
 165.175
 
 Anhang I
-
-Anhang I 1)
 Ziff. 1
 Lohnansätze für Berufslernende
+
 Lehrberufe
 
 Monatslohn
@@ -287,21 +282,31 @@ Fr.
 
 2. LJ
 
+Ateliernäher/in
+
+400.–
+
+500.–
+
+Automobil-Assistent/in EBA
+
+600.–
+
+750.–
+
+Automobil-Fachmann/frau EFZ
+
+600.–
+
+750.–
+
 3. LJ
 
 4. LJ
 
-Automobil-Techniker/in
+1'000.–
 
-625.–
-
-775.–
-
-1'050.–
-
-1'275.–
-
-Automobil-Assistent/in
+Automobil-Mechatroniker/in EFZ
 
 600.–
 
@@ -309,84 +314,28 @@ Automobil-Assistent/in
 
 1'000.–
 
-Bauzeichner/in
+1'200.–
 
-550.–
-
-700.–
-
-950.–
-
-Bekleidungsgestalter/in
-
-350.–
-
-450.–
-
-700.–
-
-Betriebspraktiker/in
+Bauzeichner/in EFZ
 
 600.–
 
-800.–
-
-1'150.–
-
-Büroassistent/in
-
-700.–
-
-900.–
-
-Biologielaborant/in
-
-700.–
-
-850.–
-
-1'150.–
-
-Chemielaborant/in
-
-700.–
-
-850.–
-
-1'150.–
-1'200.–
-
-Forstwart/in
-
 750.–
 
-900.–
+1'000.–
 
-Gärtner/in
+1'250.–
 
-475.–
+Bekleidungsgestalter/in EFZ
 
-700.–
+400.–
 
-925.–
+500.–
 
-Gebäudereiniger/in
+800.–
 
-700.–
-
-900.–
-
-1'200.–
-
-Informatiker/in
-
-625.–
-
-825.–
-
-1'100.–
-
-Kauffrau/Kaufmann*
+Fachmann/frau Betriebsunterhalt
+EFZ Hausdienst
 
 700.–
 
@@ -394,7 +343,17 @@ Kauffrau/Kaufmann*
 
 1'200.–
 
-Köchin/Koch
+Fachmann/frau Betriebsunterhalt
+EFZ Werkdienst
+
+700.–
+
+900.–
+
+1'200.–
+
+Fachmann/frau Hauswirtschaft
+EFZ
 
 1'000.–
 
@@ -402,17 +361,24 @@ Köchin/Koch
 
 1'400.–
 
+Fachmann/frau Information und
+Dokumentation EFZ
+
+700.–
+
+900.–
+
 1'200.–
 
-1'300.–
+Forstwart/in EFZ
 
-Landwirt/in
+800.–
 
-550.–
+1'100.–
 
-750.–
+1'400.–
 
-Mediamatiker/in
+Gärtner/in EFZ
 
 550.–
 
@@ -420,35 +386,69 @@ Mediamatiker/in
 
 1'000.–
 
-1'200.–
+Gebäudereiniger/in EFZ
 
-Polymechaniker/in
+700.–
 
-600.–
-
-775.–
-
-1'050.–
+900.–
 
 1'200.–
 
-Schreiner/in
+Hauswirtschaftspraktikant/in
+EBA
 
-475.–
+700.–
 
-625.–
+900.–
+
+Informatiker/in EFZ
+
+650.–
 
 850.–
 
+Kaufmann/frau Basisbildung
+EBA
+
+700.–
+
+900.–
+
 1'150.–
 
-*Berufslernende, die nach einer zweijährigen Handelsschule das obligatorische Praxisjahr
-absolvieren, werden wie Berufslernende im 3. Lehrjahr entlöhnt.
+Kaufmann/frau EFZ (B/E/M)*
 
-1)
+750.–
 
-Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 169).
+950.–
+
+1'350.–
+
+Koch/Köchin EFZ
+
+1'020.–
+
+1'300.–
+
+1'500.–
+
+Laborant/in EFZ Biologie
+
+700.–
+
+900.–
+
+1'200.–
+
+Laborant/in EFZ Chemie
+
+700.–
+
+900.–
+
+1'200.–
+
+1'350.–
 
 1
 
@@ -456,6 +456,46 @@ S. 169).
 
 Anhang I
 
+Lehrberufe
+
+Monatslohn
+Fr.
+
+Landwirt/in EFZ
+
+1'200.–
+
+1'400.–
+
+1'450.–
+
+Mediamatiker/in EFZ
+
+600.–
+
+800.–
+
+1'050.–
+
+1'250.–
+
+1'400.–
+
+1'700.–
+
+1'050.–
+
+1'350.–
+
+Praktikant/in IBZ
+Schreiner/in EFZ
+
+560.–
+
+850.–
+
+*Berufslernende, die nach einer zweijährigen Handelsschule das obligatorische
+Praxisjahr absolvieren, werden wie Berufslernende im 3. Lehrjahr entlöhnt.
 Ziff. 2
 Die Monatslöhne für Berufslernende in einer Zweitausbildung können maximal um
 50 % erhöht werden, sofern die Erstausbildung in einem inhaltlichen
@@ -463,6 +503,11 @@ Zusammenhang mit der Zweitausbildung steht.
 Ziff. 3
 Die Monatslöhne für Berufslernende mit einer Zusatzvereinbarung berechnen sich
 nach dem Durchschnittslohn des ordentlichen Lehrberufes.
+Ziff. 4
+Die Lohnansätze für Jugendliche, welche ein kombiniertes Brückenangebot bei der
+Kantonalen Schule für Berufsbildung absolvieren, betragen die Hälfte des
+betreffenden branchenüblichen Lohnes von Berufslernenden im 1. Lehrjahr (Basis
+Anhang I, Ziff. 1 der Verordnung über die Löhne besonderer Personalkategorien).
 
 2
 
@@ -470,29 +515,24 @@ nach dem Durchschnittslohn des ordentlichen Lehrberufes.
 
 Anhang II
 
-Anhang II 1)
-Ziff. 1 2)
-Lohnansätze für Absolventinnen
-Gesundheitsberufe und soziale Arbeit
+Anhang II
+
+Ziff. 1
+Lohnansätze für Absolventinnen und Absolventen der Schulen für Gesundheitsberufe,
+soziale und sozialpädagogische Arbeit
+
 Ausbildung
 
-Sozialpädagogin/
-Sozialpädagoge
-Sozialarbeiter/ in
-Dipl. Pflegefachfrau/
-fachmann HF
-Dipl. Fachfrau/ fachmann
+Sozialpädagogin/Sozialpädagoge
+berufsbegleitend
+Sozialarbeiterin/Sozialarbeiter
+berufsbegleitend
+Dipl. Pflegefachmann/Fachfrau
+HF
+Dipl. Fachmann/fachfrau
 Operationstechnik HF
-
-und
-
-Absolventen
-
-der
-
-Schulen
-
-für
+Assistent/in Gesundheit und
+Soziales EBA
 
 Monatslohn
 Fr.
@@ -506,19 +546,25 @@ Fr.
 
 3'200.–
 
-3'300.–
+3’300.–
 
-3'400.–
+3’400.–
 
-3'500.–
+3’500.–
 
-3'200.–
+3’200.–
 
-3'300.–
+3’300.–
 
-3'400.–
+3’400.–
 
-3'500.–
+3’500.–
+
+775.–
+
+930.–
+
+1'240.–
 
 775.–
 
@@ -526,39 +572,22 @@ Fr.
 
 1'240.–
 
-775.–
+600.–
 
-930.–
-
-1'240.–
+700.–
 
 Ziff. 2
-Die Monatslöhne für Sozialpädagoginnen und Sozialpädagogen in Ausbildung ab
-vollendetem 25. Altersjahr können maximal um 50 % erhöht werden.
-
-1)
-
-2)
-
-Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 169).
-Fassung gemäss Ziff. II. der Verordnung über die Berufsfachschule Gesundheit und
-Soziales Brugg und die Höhere Fachschule Gesundheit und Soziales Aarau vom 3. Juni
-2009, in Kraft seit 1. September 2009 (AGS 2009 S. 168).
+Die Monatslöhne für Sozialpädagoginnen und Sozialpädagogen sowie
+Sozialarbeiterinnen und Sozialarbeiter berufsbegleitend ab vollendetem
+25. Altersjahr können maximal um 50 % erhöht werden.
 
 1
 
 165.175
 
-2
-
-Anhang II
-
 Anhang III
 
-165.175
-
-Anhang III 1)
+Anhang III
 Lohnansätze für Praktikantinnen und Praktikanten (mit Ausnahme
 Berufspraktikantinnen und Berufspraktikanten gemäss § 6 Abs. 1)
 
@@ -582,6 +611,12 @@ Verantwortung. Längere Einsatzdauer
 
 1'000.– bis 1'600.–
 
+Ziff. 1a
+Verwaltungs-Praktikum für Maturandinnen und Maturanden
+Jahrespraktikum (100 %)
+
+Fr. 1'600.- pro Monat
+
 Ziff. 2
 Praktikum während des Studiums an einer höheren Fachschule respektive
 während des Bachelor-Studiums an einer Hochschule
@@ -601,11 +636,6 @@ Längere Einsatzdauer (ab 12 Wochen). Studierende kurz
 vor Abschluss des Bachelor-Diploms.
 
 1'300.– bis 1'800.–
-
-1)
-
-Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 169).
 
 1
 
@@ -717,54 +747,30 @@ Anhang IV
 
 165.175
 
-Anhang IV 1)
+Anhang IV
 Ausbildung
-Polizist(in)
-
-1)
+Polizist/in
 
 Monatslohn
 Fr.
-4'370.–
-
-Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. September 2007 (AGS
-2006 S. 169).
+4'370.– bis 4'700.–
 
 1
 
 165.175
 
-2
-
-Anhang IV
-
-165.175
-
 Anhang V
 
-Anhang V 1)
+Anhang V
 Lohnansätze für Jugendliche in einem befristeten Anstellungsverhältnis ohne
 Ausbildungszweck
 Stundenlohn Fr.
-Im Kalenderjahr in dem das 16. bzw. 17.
-Altersjahr vollendet wird
+Im Kalenderjahr in dem das 16. bzw.
+17. Altersjahr vollendet wird
 Im Kalenderjahr in dem das 18. Altersjahr
 vollendet wird (AHV-pflichtig)
-bis zum vollendeten 19. Altersjahr
-
-1)
 
 13.– bis 14.50
 15.– bis 16.50
-16.– bis 17.50
-
-Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 169).
 
 1
-
-165.175
-
-2
-
-Anhang V
