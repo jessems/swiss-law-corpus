@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1224"
 title: "REGLEMENT über die Anstellung und Weiterbildung der Lehrpersonen an den Volksschulen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/90484/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/90485/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18218"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Anstellung und Weiterbildung der Lehrpersonen
 an den Volksschulen (AWR)
-(vom 12. Februar 2008 1 ; Stand am 1. Januar 2008)
+(vom 12. Februar 2008 1 ; Stand am 1. August 2011)
 
 Der Regierungsrat und der Erziehungsrat des Kantons Uri,
 gestützt auf Artikel 45 und 48 Absatz 1 der Verordnung vom 22. April 1998
@@ -213,28 +213,33 @@ mehrklassigen Abteilung unterrichten.
 halbe Ansatz einer Lektion auszurichten. Wird durch die Aufsicht das zu
 leistende Pflichtpensum überschritten, richtet sich die Entschädigung nach
 den pauschalen Ansätzen gemäss Artikel 8 Absatz 3.
+3 Der Aufwand für Koordination und Absprachen bei der Betreuung von
+Schülerinnen und Schülern mit dem Status Integrative Sonderschulung (IS)
+wird bei der zuständigen Klassenlehrperson und der betreuenden Lehrperson in schulischer Heilpädagogik mit je einer halben Lektion pro IS Schülerin oder IS Schüler abgegolten. 8
 Artikel 10
 
 Dienstaltersgeschenke
 
 1 Massgebend für die Berechnung des Dienstaltersgeschenks nach Artikel
 
-49 PV 8 ist bei 20 Jahren der durchschnittliche Anstellungsgrad während
+49 PV 9 ist bei 20 Jahren der durchschnittliche Anstellungsgrad während
 diesen 20 Jahren. Bei den nachfolgenden Dienstaltersgeschenken ist jeweils der durchschnittliche Anstellungsgrad der letzten fünf Jahre zu berücksichtigen.
-2 Ein Dienstaltersgeschenk nach Artikel 49 PV 9 kann mit Einwilligung des
+2 Ein Dienstaltersgeschenk nach Artikel 49 PV 10 kann mit Einwilligung des
 Schulrates in Form von Entlastungslektionen über einen Zeitraum von maximal zwei Jahren bezogen werden. Als Berechnungsgrundlage dient die
 Anzahl der durchschnittlichen Wochenlektionen nach Absatz 1, multipliziert
-mit vier Wochen, wenn das Dienstaltersgeschenk einen Monatslohn beträgt,
-oder mit sechs Wochen, wenn das Dienstaltersgeschenk anderthalb Monatslöhne beträgt.
-
 ___________
 8
-9
 
+Eingefügt durch RRB und ERB vom 10. Mai 2011, in Kraft gesetzt auf den 1. August
+2011 (AB vom 20. Mai 2011).
+9
 RB 2.4211
+10
 RB 2.4211
 
 5
+mit vier Wochen, wenn das Dienstaltersgeschenk einen Monatslohn beträgt,
+oder mit sechs Wochen, wenn das Dienstaltersgeschenk anderthalb Monatslöhne beträgt.
 3. Kapitel:
 
 WEITERBILDUNG
@@ -254,7 +259,7 @@ ihrer Berufstätigkeit, um ihre Fach-, Sozial- und Selbstkompetenz im Hinblick a
 Schulleitung mit dem Schulrat, mit den Erziehungsberechtigten und mit weiteren Ausbildungspartnern zusammenzuarbeiten.
 Artikel 12
 
-Kurskosten 10
+Kurskosten 11
 
 1 Der Kanton trägt die Kosten:
 
@@ -271,29 +276,31 @@ ungekündigtes Anstellungsverhältnis voraus.
 Kursen ausserhalb des Kantons. Er wendet hierbei die Entschädigungsansätze für die kantonalen Angestellten an.
 Artikel 13
 
-Pauschale 11
+Pauschale 12
 
 1 Zur Begleichung der Kurskosten stellt der Kanton den Schulen eine Pau-
 
 schale pro hundert Stellenprozent des pädagogischen Personals zur Verfügung.
-2 Der Erziehungsrat bestimmt jährlich die Höhe der Pauschale im Rahmen
-der zur Verfügung stehenden Mittel.
-3 Ausserhalb der Pauschale werden finanziert:
-a) die Intensivfortbildung;
-b) die Zusatzausbildungen;
 ___________
-10
 11
+12
 
 Art. 6 VBV
 Art. 7 und 8 VBV
 
 10.1224
+2 Der Erziehungsrat bestimmt jährlich die Höhe der Pauschale im Rahmen
+
+der zur Verfügung stehenden Mittel.
+3 Ausserhalb der Pauschale werden finanziert:
+
+a) die Intensivfortbildung;
+b) die Zusatzausbildungen;
 c) Nachqualifikationen, die mehr als zwanzig Halbtage dauern.
 4 Der Erziehungsrat bestimmt, welche Zusatzausbildungen und Nachqualifikationen beitragsberechtigt sind. Der Regierungsrat legt die Kostenbeteiligung der Lehrpersonen fest.
 Artikel 14
 
-Stellvertretungskosten 12
+Stellvertretungskosten 13
 
 Für die Intensivfortbildung, für Zusatzausbildungen und für Nachqualifikationen, die mehr als zwanzig Halbtage dauern, trägt der Kanton die notwendigen Stellvertretungskosten im Rahmen der zur Verfügung stehenden Mittel.
 In Ausnahmefällen, insbesondere bei der Ausbildung von Schulleitungspersonen, können die Stellvertretungskosten auch bei kürzeren Kursen übernommen werden.
@@ -314,16 +321,15 @@ Individuelle Weiterbildung
 1 Die Art der individuellen Weiterbildung wird im Gespräch zwischen Lehr-
 
 person und Schulleitung, oder in Schulen ohne Schulleitung zwischen Lehrperson und Schulrat, festgelegt.
-2 Der Umfang der individuellen Weiterbildung richtet sich nach dem Amtsauftrag 13 .
+2 Der Umfang der individuellen Weiterbildung richtet sich nach dem Amtsauftrag 14 .
 3 Für die Intensivfortbildung, für Zusatzausbildungen und für Nachqualifikationen von mehr als zwanzig Halbtagen Dauer schliessen das Amt für
-Volksschulen, die Schule und die teilnehmende Lehrperson eine Vereinbarung mit Treuepflicht ab. Artikel 55 des Personalreglements 14 ist sinngemäss anzuwenden.
+Volksschulen, die Schule und die teilnehmende Lehrperson eine Vereinbarung mit Treuepflicht ab. Artikel 55 des Personalreglements 15 ist sinngemäss anzuwenden.
 4 Die Schulleitung, oder in Schulen ohne Schulleitung der Schulrat, überprüft, ob die Weiterbildungsverpflichtungen erfüllt werden. Sie oder er kann
 Weisungen erteilen.
-
 ___________
-12
 13
 14
+15
 
 Art. 6 und 7 VBV
 RB 10.1212
@@ -400,7 +406,7 @@ Artikel 22
 
 Rechtsschutz
 
-Der Rechtsschutz richtet sich nach dem Schulgesetz 15 .
+Der Rechtsschutz richtet sich nach dem Schulgesetz 16 .
 Artikel 23
 
 Aufhebung bisherigen Rechts
@@ -426,7 +432,7 @@ Anhang
 Einreihung von Lehrpersonen in die Besoldungsklassen
 
 ___________
-15
+16
 
 RB 10.1111
 
