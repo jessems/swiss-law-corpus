@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "413.111"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/80342/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/80349/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16242"
 format: "pdf"
 ---
 
 413.111
 Volksschulgesetz
-Vom 14. September 1969 (Stand 1. Januar 2011)
+Vom 14. September 1969 (Stand 1. August 2011)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 47 der Kantonsverfassung vom 23. Oktober 1887
@@ -49,8 +49,9 @@ die Sonderpädagogik.
 Die Regelschule umfasst:
 a)
 die Primarschule;
-b)
-die Sekundarschule.
+b)* die Sekundarschule;
+c)*
+die Spezielle Förderung.
 § 3ter* Sonderpädagogik
 1
 Die Sonderpädagogik umfasst:
@@ -126,7 +127,7 @@ Im Fachbereich Werken können die Eltern zu Beiträgen an besondere
 Kosten für frei gewählte Werkstoffe oder im Stoffplan nicht vorgesehene
 Arbeiten verpflichtet werden.*
 3
-Für die Sonderschulen und Schulheime gilt § 37quinquies Absatz 2.*
+Für die Sonderschulen und Schulheime gilt § 37 quinquies Absatz 2.*
 § 8
 Schuljahr
 1
@@ -149,7 +150,8 @@ Grundausbildung in den Fachbereichen Werken und Hauswirtschaft obligatorisch.*
 § 10* Stundenpläne
 1
 Die Verteilung der wöchentlichen Unterrichtsstunden (Stundenplan) erfolgt auf Grund der Bildungspläne durch den zuständigen Schulleiter in
-Verbindung mit der Lehrerschaft. Sie unterliegt der Genehmigung der kantonalen Aufsichtsbehörde.
+Verbindung mit der Lehrerschaft. Sie unterliegt der Genehmigung der
+kantonalen Aufsichtsbehörde.
 § 10bis* Blockzeiten
 1
 Alle Kinder im ersten Kindergartenjahr stehen an mindestens drei Vormittagen unter der Obhut des Kindergartens. Im zweiten Kindergartenjahr sowie in der Primarschule stehen alle Kinder an fünf Vormittagen während
@@ -178,7 +180,7 @@ Die Bildung neuer und die Aufhebung bestehender Schulen bedürfen der
 Bewilligung des Departements für Bildung und Kultur.*
 2
 Über die Bildung und die Aufhebung von Abteilungen für Werken und
-für Hauswirtschaft entscheidet das Departement für Bildung und Kultur1).*
+für Hauswirtschaft entscheidet das Departement für Bildung und Kultur 1).*
 § 13bis* Schule als pädagogisches Dienstleistungsunternehmen
 1
 Die Schule als pädagogisches Dienstleistungsunternehmen ist eine durch
@@ -205,7 +207,8 @@ Die Trägerschaften von Anlagen im sonderpädagogischen Bereich haben
 die Baupläne und Kostenvoranschläge für diese Anlagen dem Amt für
 Volksschule und Kindergarten zur Genehmigung zu unterbreiten.
 2
-Werden nicht genehmigte Anlagen zu sonderpädagogischen Zwecken benützt und schafft die zuständige Trägerschaft innert angemessener Frist
+Werden nicht genehmigte Anlagen zu sonderpädagogischen Zwecken
+benützt und schafft die zuständige Trägerschaft innert angemessener Frist
 nicht Abhilfe, sorgt der Regierungsrat auf ihre Kosten für geeignete Räumlichkeiten oder trifft andere angemessene aufsichtsrechtliche Vorkehren.*
 § 15
 Schulbibliotheken
@@ -267,16 +270,14 @@ Bei überdurchschnittlich begabten und entwickelten Kindern entscheidet
 die kommunale Aufsichtsbehörde auf Antrag des Einschulungsteams, gestützt auf das Gesuch der Eltern, ob der Eintritt in die Primarschule um ein
 Jahr vorverlegt wird.*
 4
-Bei Kindern, deren Schulreife fraglich ist, entscheidet die kommunale
-Aufsichtsbehörde auf Antrag des Einschulungsteams, ob der Eintritt in die
-Primarschule um ein Jahr hinausgeschoben wird oder eine Aufnahme in
-die Einführungsklasse erfolgt.*
+…*
 5
 Der Kantonsrat kann zur Koordination mit andern Kantonen die Bestimmungen über den Beginn der Schulpflicht abändern.
 § 20* b) Befreiung von der Schulpflicht
 1
 Für die Befreiung von der Schulpflicht ist das Departement für Bildung
 und Kultur zuständig.
+§ 20bis* …
 § 21
 c) Dauer
 1
@@ -390,7 +391,7 @@ Beschäftigung, mit dem Ziel der Wiedereingliederung und ordentlichen
 Beendigung der obligatorischen Schulzeit. Die Lehrperson plant rechtzeitig
 die Wiedereingliederung.
 2
-Bei einem Ausschluss von der Schule (§ 24ter Abs. 3 lit. e) trifft die Vormundschaftsbehörde die nötigen Abklärungen und ordnet die erforderlichen schulexternen Massnahmen an.
+Bei einem Ausschluss von der Schule (§ 24 ter Abs. 3 lit. e) trifft die Vormundschaftsbehörde die nötigen Abklärungen und ordnet die erforderlichen schulexternen Massnahmen an.
 3
 Die Kostentragung für die Betreuung und Beschäftigung der von der
 Schule ausgeschlossenen Schüler richtet sich nach den Bestimmungen des
@@ -430,83 +431,139 @@ Beförderung und den Übertritt in die einzelnen Schularten.
 § 28
 Zweck
 1
-Die Primarschule vermittelt die Grundausbildung und muss von allen normalbegabten Schülern besucht werden.
+Die Primarschule vermittelt den Schülern eine schulische Grundausbildung und bereitet sie auf den Besuch der Sekundarschule vor. Sie fördert
+ihre Persönlichkeitsentwicklung und Selbstständigkeit.*
+§ 28bis* …
+§ 28ter* …
+§ 28quater*
+
+…
+
+§ 28quinquies* …
 § 29* Dauer
 1
 Die Primarschule umfasst die ersten sechs Jahresstufen. Der Kantonsrat
 kann zur Koordination mit andern Kantonen die Dauer der Primarschule
 regional oder allgemein abändern.
-3.1.2. Oberschule, Sekundarschule und Bezirksschule
-§ 30
-Gliederung
-1
-Für die der Primarschule folgenden Schuljahre teilt sich die Volksschule in
-Oberschule, Sekundarschule und Bezirksschule.
 
 8
 
 413.111
+3.1.2. Sekundarschule*
+§ 30
+Angebot und Dauer*
+1
+Die Sekundarschule weist folgende Anforderungsniveaus auf:*
+a)*
+Die Sekundarschule P (Progymnasium) bereitet auf den Eintritt in die
+gymnasialen Maturitätsschulen vor.
+b)* Die Sekundarschule E bereitet auf eine berufliche Grundbildung für
+erweiterte Anforderungen mit oder ohne Berufsmaturität oder zur
+Fachmittelschule vor.
+c)*
+Die Sekundarschule B bereitet auf eine berufliche Grundbildung für
+Basis- bzw. Grundanforderungen vor.
+d)* …
+2
+Die Schüler erhalten am Ende der Sekundarschule ein Zertifikat, welches
+über die erreichten Leistungen in den einzelnen Anforderungsniveaus Auskunft gibt.*
+3
+Die Sekundarschulen E und B umfassen je drei und die Sekundarschule P
+zwei Jahresstufen.*
+4
+Der Kantonsrat kann zur Koordination mit andern Kantonen die Dauer
+der Sekundarschule abändern.*
 § 31
 Zweck
 1
-Die 3 Schularten führen den Unterricht entsprechend den Begabungen ihrer Schüler, festigen und vertiefen die elementare Bildung und schaffen
-günstige Bedingungen für den Eintritt ins Berufsleben und für eine sinnvolle Lebensgestaltung.
+Die Sekundarschule vermittelt den Schülern eine niveauspezifische Ausbildung, die ihnen den Eintritt in eine berufliche Grundbildung oder in eine
+weiterführende Schule ermöglicht. Sie fördert ihre Handlungsfähigkeit
+und ihr Verantwortungsbewusstsein.*
 § 32
 Besondere Aufgabe des neunten Schuljahres
 1
-Das neunte Schuljahr nimmt besondere Rücksicht auf die individuellen
-Begabungen und fördert die Berufswahlreife. Der Unterricht in Pflichtfächern, Wahlfächern und Begabungsgruppen wird im Bildungsplan geregelt.
+Das neunte Schuljahr nimmt besonders Rücksicht auf die individuellen Begabungen und fördert die Berufsreife. Der Unterricht in Pflichtfächern und
+Wahlpflichtfächern wird im Bildungsplan geregelt.*
 2
 Vom Bildungsplan abweichende Formen des neunten Schuljahres bedürfen der Genehmigung der kantonalen Aufsichtsbehörde.*
-§ 33
-Gemeinsam geführte Ober- und Sekundarschule
-1
-Die Schulgemeinden können mit Bewilligung des Departementes für Bildung und Kultur Ober- und Sekundarschule gemeinsam führen. In diesem
-Fall sollen die Schüler in bestimmten Fächern in Begabungsgruppen unterrichtet werden.
-§ 34
-Besondere Aufgabe der Bezirksschule
-1
-Die Bezirksschule bereitet neben der Zielsetzung nach § 31 auf den Eintritt in die Abteilungen der Kantonsschule oder in eine andere höhere
-Schule vor.
-2
-Dazu ist den geeigneten Schülern dort, wo es die Verhältnisse erlauben,
-in besonderen Klassen ein vorbereitender Unterricht zu erteilen. An den
-übrigen Bezirksschulen erhalten sie zusätzliche Unterrichtsstunden. Der Regierungsrat erlässt über die Durchführung des vorbereitenden Unterrichts
-die näheren Bestimmungen.
-3
-Bezirksschulen, die aus regionalen Gründen auf den Übertritt ins Gymnasium vorbereiten, können mit Schülern der sechsten beziehungsweise der
-fünften Primarschulklasse Vorkurse in Latein durchführen.
-4
-Der Regierungsrat kann Bezirksschulen die Führung progymnasialer Lehrgänge übertragen. Die Ausgestaltung des progymnasialen Unterrichts richtet sich nach der einschlägigen Gesetzgebung.*
+§ 33*
+
+…
+
+§ 34*
+
+…
+
 § 35
 Dispensation
 1
 Vom neunten Schuljahr wird dispensiert, wer einen weiterführenden, allgemeinbildenden und gleichwertigen Unterricht in einer andern öffentlichen oder privaten Schule besucht.
 2
 Zuständig für die Dispensation ist die kantonale Aufsichtsbehörde.*
-3.1.3. Kleinklassen1)
-§ 36
-Grundsatz
+3.1.3. Spezielle Förderung*
+§ 36* Spezielle Förderung
 1
-Schüler, die dem Unterricht der Primar- und Oberschule nicht zu folgen
-vermögen, sind in Kleinklassen auszubilden.
-
-1)
-
-Bezeichnung im ganzen Erlass gemäss Fassung vom 19. September 1983.
-
+Die Spezielle Förderung umfasst Massnahmen für Schüler mit*
+a)*
+einer besonderen Begabung;
 9
 
 413.111
+b)*
+einer Lernbeeinträchtigung oder einem Lernrückstand;
+c)*
+einer Verhaltensauffälligkeit.
+2
+Sie hilft, die Fähigkeiten der Schüler innerhalb der Regelschule mit Angeboten zu entwickeln, die namentlich*
+a)
+die besondere kognitive Leistungsfähigkeit fördern (Begabungsförderung);
+b)
+Schüler mit speziellem Förderbedarf unterstützen (schulische Heilpädagogik);
+c)
+die Sprachentwicklung, Kommunikation und Bewegung fördern (Logopädie und Psychomotorik);
+d)
+die Integration von fremdsprachigen Schülern unterstützen (Deutsch
+für Fremdsprachige);
+e)
+zugezogene Schüler im Bereich der Frühfremdsprachen unterstützen;
+f)
+regionale Kleinklassen für Schüler mit besonderen Bedürfnissen anbieten, die vorübergehend nicht im Rahmen der Regelschulklasse
+geschult werden können.
+3
+Die kommunale Aufsichtsbehörde kann die Spezielle Förderung gemäss
+Absatz 2 Buchstaben b-e auch im Kindergarten anbieten.*
+§ 36bis* Anordnung
+1
+Im Kindergarten und in der Primarschule ordnet der Schulleiter die Spezielle Förderung an. Sollen die Förderungsmassnahmen insgesamt länger als
+zwei Jahre dauern, holt er zuvor bei der durch die kantonale Aufsichtsbehörde bezeichneten Fachstelle einen Abklärungsbericht ein.
+2
+In der Sekundarschule ordnet eine von der kantonalen Aufsichtsbehörde
+bezeichnete Fachstelle die Spezielle Förderung an.
+3
+Die Förderungsmassnahmen sind mit den Inhabern der elterlichen Sorge
+abzusprechen, schriftlich festzuhalten und zu begründen.
+§ 36ter* Kosten
+1
+Der Kanton trägt die Kosten für die Massnahmen nach § 36 Absatz 2
+Buchstabe c.
+2
+Die Kosten der übrigen Förderungsmassnahmen tragen die Einwohnergemeinden.
+3
+Der Kanton subventioniert die Gemeindeleistungen nach der Klassifikation zur Berechnung der Staatsanteile an den Lehrerbesoldungen.
+
 3.2. Sonderpädagogik*
 3.2.1. Sonderschulen und Schulheime*
 § 37* Ziel
 1
 Die Sonderschulen und Schulheime fördern Kinder und Jugendliche mit
 einer Behinderung, welche dem Unterricht im Rahmen des Regelkindergartens oder der Regelschule nicht zu folgen vermögen.
-2
+10
+
+413.111
 Sie unterstützen deren Persönlichkeitsentwicklung und selbstständige Lebensführung, ermöglichen die gesellschaftliche Integration und vermitteln
 eine der Behinderung angepasste Schulbildung.
+2
+
 § 37bis* Angebot
 1
 Das Sonderschulangebot für Kinder mit einer Behinderung umfasst insbesondere:
@@ -541,9 +598,9 @@ Inhaber der elterlichen Sorge an.
 Die Verfügung erfolgt in der Regel zeitlich befristet und mit dem Auftrag, die verfügte Massnahme vor Ablauf dieser Frist zu überprüfen.
 § 37quater* Integration
 1
-Schüler, deren schulische Ausbildung wegen Behinderungen erschwert ist,
-haben Anrecht darauf, dass eine integrative Schulungsmöglichkeit in einer
-Regelkindergarten- oder in einer Regelschulklasse geprüft wird.
+Schüler, deren schulische Ausbildung wegen Behinderungen erschwert
+ist, haben Anrecht darauf, dass eine integrative Schulungsmöglichkeit in
+einer Regelkindergarten- oder in einer Regelschulklasse geprüft wird.
 2
 Die schulische Integration wird mit besonderen Massnahmen ermöglicht,
 namentlich mit:
@@ -555,13 +612,8 @@ c)
 Begleitung der Regelklasse;
 d)
 sonderpädagogischem oder therapeutischem Einzel- und Kleingruppenunterricht;
-10
-
-413.111
 e)
-
 individueller Förderplanung.
-
 § 37quinquies* Kosten
 1
 Der Kanton übernimmt die Kosten der Sonderschulen und Schulheime,
@@ -569,8 +621,13 @@ die Gemeinden beteiligen sich mit einem Schulgeld daran. Die Gemeinden
 organisieren unter sich einen Lastenausgleich im Verhältnis der Einwohnerzahl, um die Schulgelder ganz oder teilweise zu verteilen.
 2
 Die Inhaber der elterlichen Sorge leisten einen Beitrag an die Verpflegungskosten und an die ausserschulische Betreuung.
-3
+
+11
+
+413.111
 Der Regierungsrat legt die Höhe des Schulgeldes und der Verpflegungskostenbeiträge fest.
+3
+
 3.2.2. Pädagogisch-therapeutische Angebote*
 § 37sexies*
 Ziel
@@ -612,18 +669,20 @@ Der Kanton trägt die Kosten der pädagogisch-therapeutischen Angebote.
 § 40* Schulgemeinde
 1
 Jede Einwohnergemeinde bildet in der Regel eine Schulgemeinde.
-11
-
-413.111
 § 41* Bildung eines Schulkreises
 1
 Zwei oder mehrere Gemeinden können sich zur Führung aller oder bestimmter Schularten, Schulstufen oder Unterrichtszweige zu einem Schulkreis zusammenschliessen.
 2
 Der Zusammenschluss kann durch Vertrag oder durch Errichten eines öffentlich-rechtlichen Zweckverbandes erfolgen.
-3
+
+12
+
+413.111
 Das Departement genehmigt den Zusammenschluss durch Vertrag, der
 Regierungsrat denjenigen durch Errichten eines öffentlich-rechtlichen
 Zweckverbandes.
+3
+
 § 42* Kostentragung und Anforderungen
 1
 Die beteiligten Gemeinden eines Schulkreises haben an die Bau-, Unterhalts- und Betriebskosten der Schulen Beiträge zu leisten.
@@ -667,18 +726,19 @@ Aufsichtsbehörde namens des Departements für Bildung und Kultur den
 Schulort.*
 3
 Vorbehalten bleiben die Bestimmungen nach § 44.
-1)
-
-12
-
-GS 92, 325 (BGS 131.1).
-
-413.111
 § 46* b) Sonderregelung für einzelne Schüler
 1
 Die kantonale Aufsichtsbehörde kann namens des Departements aus
 schulorganisatorischen Gründen oder in besonderen Fällen für einzelne
 Schüler den Besuch der Schule in einer anderen Gemeinde oder eines anderen öffentlichen Schulträgers gestatten.
+
+1)
+
+GS 92, 325 (BGS 131.1).
+
+13
+
+413.111
 § 47* Schulgeld der Gemeinden
 1
 Für den Besuch einer Schule einer anderen Gemeinde oder eines anderen
@@ -720,10 +780,6 @@ a)
 befristet bis längstens vier Jahre;
 b)
 als Stellvertreter oder als Stellvertreterin.
-
-13
-
-413.111
 § 50bis* Unterrichtsberechtigung
 1
 Die Unterrichtsberechtigung ist eine Berufsausübungsbewilligung. Sie
@@ -731,7 +787,9 @@ wird vom Departement für Bildung und Kultur erteilt und entzogen.
 2
 Die Unterrichtsberechtigung wird erteilt, wenn eine Lehrperson die in §
 49 genannten Anstellungsvoraussetzungen erfüllt.
-3
+14
+
+413.111
 Die Unterrichtsberechtigung wird entzogen, wenn die persönliche oder
 fachliche Eignung der Lehrperson für eine genügende Berufsausübung
 nicht mehr gewährleistet ist, insbesondere, wenn:
@@ -746,6 +804,8 @@ d)
 sie sonst offensichtlich unfähig geworden ist, ihren Beruf auszuüben.
 4
 Der Regierungsrat regelt die Einzelheiten und das Verfahren.
+3
+
 § 51*
 
 …
@@ -778,13 +838,12 @@ Schuljahres ausgeschrieben werden.
 Die nach § 53 zuständige Anstellungsbehörde hat die Anstellungen der
 Lehrkräfte spätestens zwei Monate vor Beginn des neuen Schuljahres, das
 heisst bis 31. Mai, vorzunehmen.
-14
+
+15
 
 413.111
-
 5.3. Beendigung des Anstellungsverhältnisses von
 Lehrkräften*
-
 § 57* Kündigungsfristen und Termine*
 1
 Die Kündigung ist grundsätzlich nur auf Ende eines Schuljahres möglich.
@@ -797,7 +856,8 @@ gestatten.
 Die Kündigungsfrist des Anstellungsverhältnisses nach Ablauf der Probezeit beträgt beidseitig:
 a)
 zwei Monate vor Ende eines Schuljahres, wenn die Kündigung aufgrund eines Stellenwechsels innerhalb des Kantons erfolgt;
-b)* …
+b)*
+…
 c)
 vier Monate vor Ende des Schuljahres, wenn das Anstellungsverhältnis für mehr als ein Jahr eingegangen ist.
 § 58*
@@ -834,8 +894,7 @@ b) weitere Pflichten
 1
 Die Lehrer sind verpflichtet, den Unterricht zu den festgesetzten Zeiten
 zu halten und ohne wichtige Gründe keine Stunden ausfallen zu lassen.
-
-15
+16
 
 413.111
 Sie haben das ihnen anvertraute Schulmaterial und die Schulbibliothek zu
@@ -894,17 +953,18 @@ Der Regierungsrat regelt die Verteilung der Kosten der Weiterbildung
 der Lehrer und Kindergärtnerinnen zwischen Kanton, Gemeinden und Lehrern.
 3
 Der Regierungsrat kann Formen der Intensivweiterbildung einführen.
-
-16
-
-413.111
 § 68
 Lehrervereine
 1
 Die Lehrervereine und die Stufen- und Fachkonferenzen dienen dem Departement für Bildung und Kultur als Organe der Vernehmlassung und der
 Lehrerfortbildung.
+17
+
+413.111
 2
+
 …*
+
 § 69*
 
 …
@@ -946,18 +1006,18 @@ h)
 sie genehmigt das Leitbild und das Schulprogramm;
 i)
 sie stellt die Schulleitung an;
-17
+j)*
+…
+k)
+sie überprüft die Tätigkeit des Schulleiters und die Qualität der Aufgabenerfüllung;
+18
 
 413.111
-j)*
-k)
 l)
 m)*
 2
 …*
 
-…
-sie überprüft die Tätigkeit des Schulleiters und die Qualität der Aufgabenerfüllung;
 sie sorgt dafür, dass alle schulpflichtigen Kinder, die sich in der Gemeinde aufhalten, die Schule besuchen;
 …
 
@@ -1002,7 +1062,7 @@ Die Übertragung ist in der Schulordnung festzuhalten.
 1
 Der Schulleiter ist verantwortlich für das Erreichen der von der Gesetzgebung vorgegebenen und im Leistungsauftrag festgelegten Wirkungsziele.
 
-18
+19
 
 413.111
 § 78bis* Aufgaben
@@ -1049,7 +1109,7 @@ Der Regierungsrat ist befugt, bei wiederholtem Nichterreichen der Wirkungsziele 
 Der Regierungsrat ist befugt, für Schulversuche und in ausserordentlichen
 Fällen Abweichungen von diesem Gesetz zu gestatten.
 
-19
+20
 
 413.111
 6.2.2. Departement für Bildung und Kultur
@@ -1082,8 +1142,9 @@ weitere Bereiche, soweit sie nicht einer anderen kantonalen Behörde übertragen
 6.2.3. Amt für Volksschule und Kindergarten*
 § 80* Kantonale Aufsichtsbehörde
 1
-Die allgemeine Aufsicht über die gesamte Volksschule und die vom Kanton subventionierten Kindergärten obliegt dem Amt für Volksschule und
-Kindergarten.
+Die allgemeine Aufsicht über die gesamte Volksschule und die vom
+Kanton subventionierten Kindergärten obliegt dem Amt für Volksschule
+und Kindergarten.
 2
 Es ist zuständig für die Vollzugsmassnahmen, die durch Gesetz und Verordnung nicht anderen Organen übertragen sind.
 3
@@ -1105,7 +1166,7 @@ kantonalen Vorgaben.
 
 …
 
-20
+21
 
 413.111
 § 84*
@@ -1138,7 +1199,7 @@ werden.
 Entscheide der kommunalen Aufsichtsbehörde können innert 10 Tagen
 an das Departement weitergezogen werden.
 3
-Entscheide des Departements betreffend Genehmigungen nach §§ 14, 14bis
+Entscheide des Departements betreffend Genehmigungen nach §§ 14, 14 bis
 , 41 und 44 können innert 10 Tagen an den Regierungsrat weitergezogen
 werden. Entscheide des Departements in allen übrigen Fällen können innert 10 Tagen an das Verwaltungsgericht weitergezogen werden.
 § 87quater* Beschwerden in Leistungs- und Disziplinarsachen
@@ -1159,14 +1220,16 @@ nach § 53 des Gesetzes über das Staatspersonal3).
 2)
 3)
 
+22
+
 BGS 124.11.
 BGS 125.12.
 BGS 126.1.
 
-21
-
 413.111
+
 7. Übergangs- und Schlussbestimmungen
+
 § 88
 Einführung des neunten Schuljahres
 1
@@ -1213,14 +1276,14 @@ Beamte oder Beamtinnen werden am 1. August 2001 in Anstellungsverhältnisse übe
 Kantons geltenden Vorschriften, soweit dieses Gesetz keine Abweichungen
 vorsieht.
 
-22
+23
 
 413.111
 Das Dienstverhältnis der Lehrkräfte, welche gestützt auf die vor dem 1.
 August 2001 geltenden Gesetzesvorschriften als Beamte oder Beamtinnen
 für die Amtsdauer 2001-2005 provisorisch wiedergewählt worden sind,
 wird am 1. August 2001 in das Anstellungsverhältnis mit Probezeit überführt. Die Probezeit beginnt am 1. August 2001 und dauert mindestens
-sechs Monate. Die Anstellungsbehörde kann diese im Sinne von § 18bis Absatz 3 Gesetz über das Staatspersonal um höchstens sechs Monate verlängern. Die Kündigung des Anstellungsverhältnisses richtet sich nach §18bis
+sechs Monate. Die Anstellungsbehörde kann diese im Sinne von § 18 bis Absatz 3 Gesetz über das Staatspersonal um höchstens sechs Monate verlängern. Die Kündigung des Anstellungsverhältnisses richtet sich nach §18 bis
 des Gesetzes über das Staatspersonal. § 28 des Gesetzes über das Staatspersonal bleibt vorbehalten.
 2
 
@@ -1239,8 +1302,9 @@ April 2002 mit Wirkung per 1. August 2002 zu kündigen.
 Aufhebung von § 64
 1
 Lehrpersonen, die bereits vor dem 1. August 2000 die Wählbarkeit erworben haben, und Lehrpersonen, denen das Primarlehrer- und Primarlehrerinnenpatent (Wählbarkeit) aufgrund der Verordnung zur Überführung
-der Organisationsstrukturen vom Lehrer- und Lehrerinnenseminar zur Pädagogischen Fachhochschule des Kantons Solothurn (Überführungsverordnung PFH) vom 17. Juni 20021) erteilt worden ist, sowie Lehrpersonen, deren Lehrberechtigung gemäss § 3 der Verordnung über die Anerkennung
-von Lehrdiplomen vom 4. Juli 20002) als gleichwertig anerkannt wurde, gelten im Sinne von § 49 als unterrichtsberechtigt.
+der Organisationsstrukturen vom Lehrer- und Lehrerinnenseminar zur
+Pädagogischen Fachhochschule des Kantons Solothurn (Überführungsverordnung PFH) vom 17. Juni 20021) erteilt worden ist, sowie Lehrpersonen,
+deren Lehrberechtigung gemäss § 3 der Verordnung über die Anerkennung von Lehrdiplomen vom 4. Juli 2000 2) als gleichwertig anerkannt wurde, gelten im Sinne von § 49 als unterrichtsberechtigt.
 2
 Für den Entzug vor dem 1. August 2000 erteilter Lehrberechtigungen ist
 das Departement zuständig.
@@ -1254,21 +1318,21 @@ Mit dem Inkrafttreten dieses Gesetzes werden vorbehältlich von Absatz 2
 die geltenden Organisationsstrukturen der Volksschule aufgehoben, soweit sie den Bestimmungen dieses Gesetzes widersprechen.
 2
 Der Regierungsrat kann zur Überführung der geltenden in die neuen Organisationsstrukturen eine Frist von höchstens 5 Jahren festlegen.
-3
-Die Änderungen im Gesetz über die Besoldungen der Lehrkräfte an der
-Volksschule (Lehrerbesoldungsgesetz) vom 8. Dezember 19633) wurden
-nachgeführt.
+
 1)
 2)
-3)
+
+24
 
 GS 97, 140.
 BGS 411.256.
-GS 82, 461 (BGS 126.515.851.1).
-
-23
 
 413.111
+Die Änderungen im Gesetz über die Besoldungen der Lehrkräfte an der
+Volksschule (Lehrerbesoldungsgesetz) vom 8. Dezember 1963 1) wurden
+nachgeführt.
+3
+
 7.2. Übergangs- und Schlussbestimmungen der
 Teilrevision vom 26. November 2006*
 § 97* Reform der Sekundarstufe I
@@ -1284,7 +1348,7 @@ Teilrevision vom 16. Mai 2007*
 § 98* Aufhebung bisherigen Rechts
 1
 Das Gesetz über heilpädagogische Institutionen (HIG) vom 27. September
-19701) wird aufgehoben.
+19702) wird aufgehoben.
 § 99* Vollzug
 1
 Der Regierungsrat regelt für den Vollzug der Sonderpädagogik:
@@ -1310,14 +1374,25 @@ c)
 die Steuerung und Finanzierung der anerkannten Einrichtungen;
 d)
 die Organisation der Aufsicht.
+3
+Die Absätze 1 und 2 gelten sinngemäss auch für den Bereich der Speziel len Förderung.*
+1)
+2)
+
+GS 82, 461 (BGS 126.515.851.1).
+GS 85, 197 (BGS 837.11).
+
+25
+
+413.111
+Der Regierungsrat kann für den Bereich der Speziellen Förderung nach
+Anhören der Einwohnergemeinden einen Sozialindex einführen.*
+4
+
 Inkrafttreten am 15. April 1970.
 § 53 Absatz 2 am 16. September 1969.
 
-1)
-
-24
-
-GS 85, 197 (BGS 837.11).
+26
 
 413.111
 Änderungstabelle - Nach Beschluss
@@ -1532,7 +1607,7 @@ geändert
 GS Fundstelle
 -
 
-25
+27
 
 413.111
 Beschluss
@@ -1590,7 +1665,7 @@ Beschluss
 26.11.2006
 26.11.2006
 
-26
+28
 
 Inkrafttreten
 01.08.2006
@@ -1697,10 +1772,10 @@ Titel 5.1.
 § 50bis
 § 64
 § 95bis
+§3
 § 4bis
 §5
 § 19 Abs. 1
-§ 19 Abs. 2
 
 Änderung
 totalrevidiert
@@ -1752,12 +1827,13 @@ totalrevidiert
 eingefügt
 aufgehoben
 eingefügt
+totalrevidiert
 eingefügt
 totalrevidiert
 geändert
-aufgehoben
 
 GS Fundstelle
+GS 101, 227
 -
 
 413.111
@@ -1772,6 +1848,65 @@ Beschluss
 26.11.2006
 26.11.2006
 26.11.2006
+26.11.2006
+26.11.2006
+
+Inkrafttreten
+01.01.2008
+01.01.2008
+01.08.2011
+01.01.2008
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2008
+01.08.2011
+01.08.2011
+
+Element
+§ 19 Abs. 2
+§ 20
+§ 20bis
+§ 27
+§ 28 Abs. 1
+§ 28bis
+§ 28ter
+§ 28quater
+§ 28quinquies
+§ 29
+Titel 3.1.2.
+§ 30
+
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
 16.05.2007
 16.05.2007
 16.05.2007
@@ -1785,10 +1920,23 @@ Beschluss
 16.05.2007
 16.05.2007
 
-Inkrafttreten
-01.01.2008
-01.01.2008
-01.01.2008
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.04.2009
 01.04.2009
 01.01.2008
 01.01.2008
@@ -1798,85 +1946,38 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.08.2011
+01.08.2011
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
+01.08.2011
+01.08.2011
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
 
-16.05.2007
-16.05.2007
-16.05.2007
-16.05.2007
-16.05.2007
-16.05.2007
-16.05.2007
-16.05.2007
-16.05.2007
-16.05.2007
-16.05.2007
-16.05.2007
-16.05.2007
-16.05.2007
-16.05.2007
-16.05.2007
-16.05.2007
-28.08.2007
-28.08.2007
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-
-Element
-§ 20
-§ 27
-§ 29
+§ 30 Abs. 1
+§ 30 Abs. 1, a)
+§ 30 Abs. 1, b)
+§ 30 Abs. 1, c)
+§ 30 Abs. 1, d)
+§ 30 Abs. 2
+§ 30 Abs. 3
+§ 30 Abs. 4
+§ 31 Abs. 1
+§ 32 Abs. 1
+§ 33
+§ 34
+§ 36
+Titel 3.2.
+Titel 3.2.1.
+§ 37
+§ 44
 § 44bis
 § 46
 § 47
@@ -1886,19 +1987,244 @@ Titel 7.2.
 § 97
 §3
 § 3bis
+§ 3bis Abs. 1, b)
+§ 3bis Abs. 1, c)
 § 3ter
 § 5 Abs. 1
 § 7 Abs. 3
 § 14 Abs. 1
 § 14bis
+§ 19 Abs. 4
+§ 20bis
 § 24bis Abs. 1
 § 24bis Abs. 3
 § 24ter Abs. 1
 § 24ter Abs. 3
 § 24ter Abs. 3,
 e)
+
+Änderung
+aufgehoben
+totalrevidiert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+totalrevidiert
+totalrevidiert
+eingefügt
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+-
+
+29
+
+413.111
+Beschluss
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+28.08.2007
+28.08.2007
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+03.11.2010
+
+30
+
+Inkrafttreten
+01.01.2008
+01.01.2008
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.08.2011
+01.08.2011
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2011
+
+Element
 § 24quater
 Titel 3.1.
+§ 28bis
+§ 28ter
+§ 28quater
+§ 28quinquies
+§ 30 Abs. 1, d)
+§ 30 Abs. 3
+§ 30 Abs. 3
+Titel 3.1.3.
+§ 36
+§ 36 Abs. 1
+§ 36 Abs. 1, a)
+§ 36 Abs. 1, b)
+§ 36 Abs. 1, c)
+§ 36 Abs. 2
+§ 36 Abs. 3
+§ 36bis
+§ 36ter
 Titel 3.2.
 Titel 3.2.1.
 § 37
@@ -1914,6 +2240,8 @@ Titel 3.2.2.
 Titel 7.3.
 § 98
 § 99
+§ 99 Abs. 3
+§ 99 Abs. 4
 § 48 Abs. 1
 § 48 Abs. 2
 § 14 Abs. 2
@@ -1923,44 +2251,40 @@ Titel 7.3.
 § 41
 § 42
 § 43
-§ 44
 Titel 6.
 § 73
 Titel 6.3.
 § 87bis
+§ 87ter
+§ 87quater
+§ 87quinquies
+§ 5quater
 
 Änderung
 totalrevidiert
-aufgehoben
-totalrevidiert
-eingefügt
-totalrevidiert
-totalrevidiert
+geändert
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 totalrevidiert
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
--
-
-totalrevidiert
-geändert
-eingefügt
-geändert
-totalrevidiert
 eingefügt
 eingefügt
 eingefügt
@@ -1982,40 +2306,49 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
-totalrevidiert
 geändert
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
--
-
-27
+GS Fundstelle
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 105, 218
 
 413.111
 Beschluss
-29.10.2008
-29.10.2008
-29.10.2008
-03.11.2010
 03.11.2010
 03.11.2010
 03.11.2010
 
 Inkrafttreten
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
 
 Element
-§ 87ter
-§ 87quater
-§ 87quinquies
-§ 5quater
 Titel 6.1.1.
 § 70
 § 71
@@ -2034,26 +2367,23 @@ Titel 6.1.1.
 03.11.2010
 03.11.2010
 03.11.2010
+26.11.2011
 
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
+01.01.1011
+01.01.2008
 
 § 72 Abs. 1, j)
 § 72 Abs. 1, m)
 § 72 Abs. 2
 § 72bis
 § 79 Abs. 2
-
-28
+§ 25 Abs. 4
 
 Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
 totalrevidiert
 Sachüberschrift
@@ -2066,25 +2396,31 @@ aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
+geändert
 
 GS Fundstelle
-GS 105
-GS 105
-GS 105
-GS 105
-GS 105
-GS 105
-GS 105
-GS 105
-GS 105
-GS 105
-GS 105
+GS 105, 218
+GS 105, 218
+GS 105, 218
+GS 105, 218
+GS 105, 218
+GS 105, 218
+GS 105, 218
+GS 105, 218
+GS 105, 218
+GS 105, 218
+GS 101, 227
+
+31
 
 413.111
 Änderungstabelle - Nach Artikel
 Element
 §3
+§3
 § 3bis
+§ 3bis Abs. 1, b)
+§ 3bis Abs. 1, c)
 § 3ter
 § 4bis
 §5
@@ -2116,7 +2452,10 @@ Element
 § 19 Abs. 2
 § 19 Abs. 3
 § 19 Abs. 4
+§ 19 Abs. 4
 § 20
+§ 20bis
+§ 20bis
 § 22
 § 23
 § 24
@@ -2126,15 +2465,13 @@ Element
 § 24ter
 § 24ter Abs. 1
 § 24ter Abs. 3
-§ 24ter Abs. 3,
-e)
-§ 24quater
-§ 24quinquies
-§ 24sexies
-§ 25 Abs. 1
-§ 25 Abs. 4
+
+32
 
 Beschluss
+26.11.2006
+16.05.2007
+16.05.2007
 16.05.2007
 16.05.2007
 16.05.2007
@@ -2168,7 +2505,10 @@ Beschluss
 26.11.2006
 24.04.2005
 24.04.2005
+16.05.2007
 26.11.2006
+26.11.2006
+16.05.2007
 24.04.2005
 24.04.2005
 24.04.2005
@@ -2176,13 +2516,15 @@ Beschluss
 16.05.2007
 16.05.2007
 31.08.2004
-16.05.2007
 16.05.2007
 16.05.2007
 
 Inkrafttreten
 01.01.2008
 01.01.2008
+01.01.2008
+01.08.2011
+01.08.2011
 01.01.2008
 01.01.2008
 01.01.2008
@@ -2214,7 +2556,10 @@ Inkrafttreten
 01.01.2008
 01.08.2006
 01.08.2006
+01.08.2011
 01.01.2008
+01.08.2011
+01.08.2011
 01.08.2006
 01.08.2006
 01.08.2006
@@ -2222,12 +2567,14 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2005
-01.01.2008
 01.01.2008
 01.01.2008
 
 Änderung
 totalrevidiert
+totalrevidiert
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2260,7 +2607,10 @@ geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
 totalrevidiert
+eingefügt
+aufgehoben
 totalrevidiert
 totalrevidiert
 aufgehoben
@@ -2268,12 +2618,55 @@ eingefügt
 geändert
 geändert
 eingefügt
-geändert
 geändert
 geändert
 
 GS Fundstelle
-GS 105
+GS 101, 227
+GS 102, 124
+GS 102, 124
+GS 105, 218
+GS 102, 124
+GS 101, 227
+GS 102, 124
+-
+
+413.111
+Element
+§ 24ter Abs. 3,
+e)
+§ 24quater
+§ 24quinquies
+§ 24sexies
+§ 25 Abs. 1
+§ 25 Abs. 4
+§ 25 Abs. 4
+§ 26
+§ 27
+Titel 3.1.
+§ 28 Abs. 1
+§ 28bis
+§ 28bis
+§ 28ter
+§ 28ter
+§ 28quater
+§ 28quater
+§ 28quinquies
+§ 28quinquies
+§ 29
+Titel 3.1.2.
+§ 30
+
+Beschluss
+16.05.2007
+
+Inkrafttreten
+01.01.2008
+
+Änderung
+geändert
+
+GS Fundstelle
 -
 
 16.05.2007
@@ -2281,34 +2674,240 @@ GS 105
 31.08.2004
 24.04.2005
 29.10.2008
+26.11.2011
+29.11.1998
+26.11.2006
+16.05.2007
+26.11.2006
+26.11.2006
+16.05.2007
+26.11.2006
+16.05.2007
+26.11.2006
+16.05.2007
+26.11.2006
+16.05.2007
+26.11.2006
+26.11.2006
+26.11.2006
 
 01.01.2008
 01.01.2005
 01.01.2005
 01.08.2006
 01.01.2009
+01.01.2008
+01.08.1999
+01.01.2008
+01.01.2008
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2008
+01.08.2011
+01.08.2011
+
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 102, 124
+GS 101, 227
+GS 102, 124
+GS 101, 227
+GS 102, 124
+GS 101, 227
+GS 102, 124
+GS 101, 227
+GS 101, 227
+
+§ 30 Abs. 1
+§ 30 Abs. 1, a)
+§ 30 Abs. 1, b)
+§ 30 Abs. 1, c)
+§ 30 Abs. 1, d)
+§ 30 Abs. 1, d)
+§ 30 Abs. 2
+§ 30 Abs. 3
+§ 30 Abs. 3
+§ 30 Abs. 3
+§ 30 Abs. 4
+§ 31 Abs. 1
+§ 32 Abs. 1
+§ 32 Abs. 2
+§ 33
+§ 34
+§ 34 Abs. 4
+§ 35 Abs. 2
+Titel 3.1.3.
+§ 36
+§ 36
+§ 36 Abs. 1
+§ 36 Abs. 1, a)
+§ 36 Abs. 1, b)
+§ 36 Abs. 1, c)
+§ 36 Abs. 2
+§ 36 Abs. 3
+§ 36bis
+§ 36ter
+Titel 3.2.
+
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+16.05.2007
+26.11.2006
+26.11.2006
+16.05.2007
+16.05.2007
+26.11.2006
+26.11.2006
+26.11.2006
+24.04.2005
+26.11.2006
+26.11.2006
+29.06.2005
+24.04.2005
+16.05.2007
+26.11.2006
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+26.11.2006
+
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2006
+01.08.2011
+01.08.2011
+01.01.2007
+01.08.2006
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
 
 totalrevidiert
 eingefügt
 eingefügt
 geändert
 aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+totalrevidiert
+geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
--
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 102, 124
+GS 101, 227
+GS 101, 227
+GS 102, 124
+GS 102, 124
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 101, 227
+GS 102, 124
+GS 101, 227
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 102, 124
+GS 101, 227
 
-29
+33
 
 413.111
 Element
-§ 26
-§ 27
-Titel 3.1.
-§ 29
-§ 32 Abs. 2
-§ 34 Abs. 4
-§ 35 Abs. 2
 Titel 3.2.
 Titel 3.2.1.
+Titel 3.2.1.
+§ 37
 § 37
 § 37bis
 § 37ter
@@ -2352,15 +2951,10 @@ Titel 5.3.
 § 57
 
 Beschluss
-29.11.1998
-26.11.2006
 16.05.2007
 26.11.2006
-24.04.2005
-29.06.2005
-24.04.2005
 16.05.2007
-16.05.2007
+26.11.2006
 16.05.2007
 16.05.2007
 16.05.2007
@@ -2377,7 +2971,7 @@ Beschluss
 29.10.2008
 29.10.2008
 29.10.2008
-29.10.2008
+26.11.2006
 26.11.2006
 24.04.2005
 26.11.2006
@@ -2404,15 +2998,10 @@ Beschluss
 23.06.2004
 
 Inkrafttreten
-01.08.1999
 01.01.2008
+01.08.2011
 01.01.2008
-01.01.2008
-01.08.2006
-01.01.2007
-01.08.2006
-01.01.2008
-01.01.2008
+01.08.2011
 01.01.2008
 01.01.2008
 01.01.2008
@@ -2429,7 +3018,7 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2009
+01.04.2009
 01.04.2009
 01.08.2006
 01.01.2008
@@ -2457,25 +3046,35 @@ Inkrafttreten
 
 § 57 Abs. 3, b)
 § 58
+§ 59
+§ 59bis
+§ 61 Abs. 3
+§ 62 Abs. 2
+§ 63
 
 23.06.2004
 08.11.2000
+08.11.2000
+21.02.2001
+26.11.2006
+24.04.2005
+24.04.2005
 
 01.01.2005
 01.08.2001
+01.08.2001
+01.01.2005
+01.01.2008
+01.08.2006
+01.08.2006
 
-30
+34
 
 Änderung
-aufgehoben
-aufgehoben
+geändert
+geändert
 geändert
 totalrevidiert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
 totalrevidiert
 eingefügt
 eingefügt
@@ -2520,17 +3119,20 @@ Sachüberschrift
 geändert
 aufgehoben
 aufgehoben
+totalrevidiert
+totalrevidiert
+aufgehoben
+geändert
+totalrevidiert
 
 GS Fundstelle
+GS 101, 227
+GS 101, 227
+GS 101, 227
 -
 
 413.111
 Element
-§ 59
-§ 59bis
-§ 61 Abs. 3
-§ 62 Abs. 2
-§ 63
 § 64
 § 65
 § 66
@@ -2547,11 +3149,6 @@ Titel 6.1.1.
 § 71
 
 Beschluss
-08.11.2000
-21.02.2001
-26.11.2006
-24.04.2005
-24.04.2005
 27.06.2006
 08.11.2000
 24.04.2005
@@ -2568,11 +3165,6 @@ Beschluss
 03.11.2010
 
 Inkrafttreten
-01.08.2001
-01.01.2005
-01.01.2008
-01.08.2006
-01.08.2006
 01.08.2007
 01.08.2001
 01.08.2006
@@ -2630,6 +3222,11 @@ Titel 6.2.3.
 § 83
 § 84
 § 85
+§ 86
+§ 87
+Titel 6.3.
+§ 87bis
+§ 87ter
 
 03.11.2010
 03.11.2010
@@ -2661,6 +3258,11 @@ Titel 6.2.3.
 04.07.2000
 04.07.2000
 04.07.2000
+24.04.2005
+24.04.2005
+29.10.2008
+29.10.2008
+29.10.2008
 
 01.01.2011
 01.01.2011
@@ -2682,7 +3284,7 @@ Titel 6.2.3.
 01.08.2006
 01.08.2006
 01.08.2006
-01.01.2011
+01.01.1011
 01.08.2006
 01.08.2006
 01.08.2006
@@ -2692,13 +3294,13 @@ Titel 6.2.3.
 01.08.2001
 01.08.2001
 01.08.2001
+01.08.2006
+01.08.2006
+01.01.2009
+01.01.2009
+01.01.2009
 
 Änderung
-totalrevidiert
-totalrevidiert
-aufgehoben
-geändert
-totalrevidiert
 aufgehoben
 aufgehoben
 totalrevidiert
@@ -2748,29 +3350,29 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
-GS 105
-GS 105
-GS 105
-GS 105
-GS 105
-GS 105
-GS 105
-GS 105
-GS 105
-GS 105
+GS 105, 218
+GS 105, 218
+GS 105, 218
+GS 105, 218
+GS 105, 218
+GS 105, 218
+GS 105, 218
+GS 105, 218
+GS 105, 218
+GS 105, 218
 -
 
-31
+35
 
 413.111
 Element
-§ 86
-§ 87
-Titel 6.3.
-§ 87bis
-§ 87ter
 § 87quater
 § 87quinquies
 § 89
@@ -2782,15 +3384,12 @@ Titel 7.2.
 Titel 7.3.
 § 98
 § 99
+§ 99 Abs. 3
+§ 99 Abs. 4
 
-32
+36
 
 Beschluss
-24.04.2005
-24.04.2005
-29.10.2008
-29.10.2008
-29.10.2008
 29.10.2008
 29.10.2008
 01.12.1985
@@ -2802,13 +3401,10 @@ Beschluss
 16.05.2007
 16.05.2007
 16.05.2007
+16.05.2007
+16.05.2007
 
 Inkrafttreten
-01.08.2006
-01.08.2006
-01.01.2009
-01.01.2009
-01.01.2009
 01.01.2009
 01.01.2009
 16.04.1986
@@ -2820,16 +3416,15 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.08.2011
+01.08.2011
 
 Änderung
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2840,4 +3435,5 @@ eingefügt
 eingefügt
 
 GS Fundstelle
--
+GS 102, 124
+GS 102, 124
