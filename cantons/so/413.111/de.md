@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.111"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/413.111/versions/3777/show_as_json"
+version: "2011-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/413.111/versions/3857/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16242"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Volksschulgesetz
 
-Vom 14.09.1969 (Stand 01.01.2011)
+Vom 14.09.1969 (Stand 01.08.2011)
 
 Der Kantonsrat von Solothurn
 
@@ -47,7 +47,8 @@ beschliesst:
 <sup>1</sup> Die Regelschule umfasst:
 
 - a) die Primarschule;
-- b) die Sekundarschule.
+- b)\* die Sekundarschule;
+- c)\* die Spezielle Förderung.
 
 ###### § 3<sup>ter</sup>\* Sonderpädagogik
 
@@ -206,13 +207,15 @@ beschliesst:
 
 <sup>3</sup> Bei überdurchschnittlich begabten und entwickelten Kindern entscheidet die kommunale Aufsichtsbehörde auf Antrag des Einschulungsteams, gestützt auf das Gesuch der Eltern, ob der Eintritt in die Primarschule um ein Jahr vorverlegt wird.\*
 
-<sup>4</sup> Bei Kindern, deren Schulreife fraglich ist, entscheidet die kommunale Aufsichtsbehörde auf Antrag des Einschulungsteams, ob der Eintritt in die Primarschule um ein Jahr hinausgeschoben wird oder eine Aufnahme in die Einführungsklasse erfolgt.\*
+<sup>4</sup> …\*
 
 <sup>5</sup> Der Kantonsrat kann zur Koordination mit andern Kantonen die Bestimmungen über den Beginn der Schulpflicht abändern.
 
 ###### § 20\* b) Befreiung von der Schulpflicht
 
 <sup>1</sup> Für die Befreiung von der Schulpflicht ist das Departement für Bildung und Kultur zuständig.
+
+###### § 20<sup>bis</sup>\* …
 
 ###### § 21 c) Dauer
 
@@ -313,41 +316,50 @@ beschliesst:
 
 ###### § 28 Zweck
 
-<sup>1</sup> Die Primarschule vermittelt die Grundausbildung und muss von allen normalbegabten Schülern besucht werden.
+<sup>1</sup> Die Primarschule vermittelt den Schülern eine schulische Grundausbildung und bereitet sie auf den Besuch der Sekundarschule vor. Sie fördert ihre Persönlichkeitsentwicklung und Selbstständigkeit.\*
+
+###### § 28<sup>bis</sup>\* …
+
+###### § 28<sup>ter</sup>\* …
+
+###### § 28<sup>quater</sup>\* …
+
+###### § 28<sup>quinquies</sup>\* …
 
 ###### § 29\* Dauer
 
 <sup>1</sup> Die Primarschule umfasst die ersten sechs Jahresstufen. Der Kantonsrat kann zur Koordination mit andern Kantonen die Dauer der Primarschule regional oder allgemein abändern.
 
-### 3.1.2. Oberschule, Sekundarschule und Bezirksschule
+### 3.1.2. Sekundarschule\*
 
-###### § 30 Gliederung
+###### § 30 Angebot und Dauer\*
 
-<sup>1</sup> Für die der Primarschule folgenden Schuljahre teilt sich die Volksschule in Oberschule, Sekundarschule und Bezirksschule.
+<sup>1</sup> Die Sekundarschule weist folgende Anforderungsniveaus auf:\*
+
+- a)\* Die Sekundarschule P (Progymnasium) bereitet auf den Eintritt in die gymnasialen Maturitätsschulen vor.
+- b)\* Die Sekundarschule E bereitet auf eine berufliche Grundbildung für erweiterte Anforderungen mit oder ohne Berufsmaturität oder zur Fachmittelschule vor.
+- c)\* Die Sekundarschule B bereitet auf eine berufliche Grundbildung für Basis- bzw. Grundanforderungen vor.
+- d)\* …
+
+<sup>2</sup> Die Schüler erhalten am Ende der Sekundarschule ein Zertifikat, welches über die erreichten Leistungen in den einzelnen Anforderungsniveaus Auskunft gibt.\*
+
+<sup>3</sup> Die Sekundarschulen E und B umfassen je drei und die Sekundarschule P zwei Jahresstufen.\*
+
+<sup>4</sup> Der Kantonsrat kann zur Koordination mit andern Kantonen die Dauer der Sekundarschule abändern.\*
 
 ###### § 31 Zweck
 
-<sup>1</sup> Die 3 Schularten führen den Unterricht entsprechend den Begabungen ihrer Schüler, festigen und vertiefen die elementare Bildung und schaffen günstige Bedingungen für den Eintritt ins Berufsleben und für eine sinnvolle Lebensgestaltung.
+<sup>1</sup> Die Sekundarschule vermittelt den Schülern eine niveauspezifische Ausbildung, die ihnen den Eintritt in eine berufliche Grundbildung oder in eine weiterführende Schule ermöglicht. Sie fördert ihre Handlungsfähigkeit und ihr Verantwortungsbewusstsein.\*
 
 ###### § 32 Besondere Aufgabe des neunten Schuljahres
 
-<sup>1</sup> Das neunte Schuljahr nimmt besondere Rücksicht auf die individuellen Begabungen und fördert die Berufswahlreife. Der Unterricht in Pflichtfächern, Wahlfächern und Begabungsgruppen wird im Bildungsplan geregelt.
+<sup>1</sup> Das neunte Schuljahr nimmt besonders Rücksicht auf die individuellen Begabungen und fördert die Berufsreife. Der Unterricht in Pflichtfächern und Wahlpflichtfächern wird im Bildungsplan geregelt.\*
 
 <sup>2</sup> Vom Bildungsplan abweichende Formen des neunten Schuljahres bedürfen der Genehmigung der kantonalen Aufsichtsbehörde.\*
 
-###### § 33 Gemeinsam geführte Ober- und Sekundarschule
+###### § 33\* …
 
-<sup>1</sup> Die Schulgemeinden können mit Bewilligung des Departementes für Bildung und Kultur Ober- und Sekundarschule gemeinsam führen. In diesem Fall sollen die Schüler in bestimmten Fächern in Begabungsgruppen unterrichtet werden.
-
-###### § 34 Besondere Aufgabe der Bezirksschule
-
-<sup>1</sup> Die Bezirksschule bereitet neben der Zielsetzung nach § 31 auf den Eintritt in die Abteilungen der Kantonsschule oder in eine andere höhere Schule vor.
-
-<sup>2</sup> Dazu ist den geeigneten Schülern dort, wo es die Verhältnisse erlauben, in besonderen Klassen ein vorbereitender Unterricht zu erteilen. An den übrigen Bezirksschulen erhalten sie zusätzliche Unterrichtsstunden. Der Regierungsrat erlässt über die Durchführung des vorbereitenden Unterrichts die näheren Bestimmungen.
-
-<sup>3</sup> Bezirksschulen, die aus regionalen Gründen auf den Übertritt ins Gymnasium vorbereiten, können mit Schülern der sechsten beziehungsweise der fünften Primarschulklasse Vorkurse in Latein durchführen.
-
-<sup>4</sup> Der Regierungsrat kann Bezirksschulen die Führung progymnasialer Lehrgänge übertragen. Die Ausgestaltung des progymnasialen Unterrichts richtet sich nach der einschlägigen Gesetzgebung.\*
+###### § 34\* …
 
 ###### § 35 Dispensation
 
@@ -355,11 +367,42 @@ beschliesst:
 
 <sup>2</sup> Zuständig für die Dispensation ist die kantonale Aufsichtsbehörde.\*
 
-### 3.1.3. Kleinklassen[^2]
+### 3.1.3. Spezielle Förderung\*
 
-###### § 36 Grundsatz
+###### § 36\* Spezielle Förderung
 
-<sup>1</sup> Schüler, die dem Unterricht der Primar- und Oberschule nicht zu folgen vermögen, sind in Kleinklassen auszubilden.
+<sup>1</sup> Die Spezielle Förderung umfasst Massnahmen für Schüler mit\*
+
+- a)\* einer besonderen Begabung;
+- b)\* einer Lernbeeinträchtigung oder einem Lernrückstand;
+- c)\* einer Verhaltensauffälligkeit.
+
+<sup>2</sup> Sie hilft, die Fähigkeiten der Schüler innerhalb der Regelschule mit Angeboten zu entwickeln, die namentlich\*
+
+- a) die besondere kognitive Leistungsfähigkeit fördern (Begabungsförderung);
+- b) Schüler mit speziellem Förderbedarf unterstützen (schulische Heilpädagogik);
+- c) die Sprachentwicklung, Kommunikation und Bewegung fördern (Logopädie und Psychomotorik);
+- d) die Integration von fremdsprachigen Schülern unterstützen (Deutsch für Fremdsprachige);
+- e) zugezogene Schüler im Bereich der Frühfremdsprachen unterstützen;
+- f) regionale Kleinklassen für Schüler mit besonderen Bedürfnissen anbieten, die vorübergehend nicht im Rahmen der Regelschulklasse geschult werden können.
+
+<sup>3</sup> Die kommunale Aufsichtsbehörde kann die Spezielle Förderung gemäss Absatz 2 Buchstaben b-e auch im Kindergarten anbieten.\*
+
+###### § 36<sup>bis</sup>\* Anordnung
+
+<sup>1</sup> Im Kindergarten und in der Primarschule ordnet der Schulleiter die Spezielle Förderung an. Sollen die Förderungsmassnahmen insgesamt länger als zwei Jahre dauern, holt er zuvor bei der durch die kantonale Aufsichtsbehörde bezeichneten Fachstelle einen Abklärungsbericht ein.
+
+<sup>2</sup> In der Sekundarschule ordnet eine von der kantonalen Aufsichtsbehörde bezeichnete Fachstelle die Spezielle Förderung an.
+
+<sup>3</sup> Die Förderungsmassnahmen sind mit den Inhabern der elterlichen Sorge abzusprechen, schriftlich festzuhalten und zu begründen.
+
+###### § 36<sup>ter</sup>\* Kosten
+
+<sup>1</sup> Der Kanton trägt die Kosten für die Massnahmen nach § 36 Absatz 2 Buchstabe c.
+
+<sup>2</sup> Die Kosten der übrigen Förderungsmassnahmen tragen die Einwohnergemeinden.
+
+<sup>3</sup> Der Kanton subventioniert die Gemeindeleistungen nach der Klassifikation zur Berechnung der Staatsanteile an den Lehrerbesoldungen.
 
 ## 3.2. Sonderpädagogik\*
 
@@ -466,7 +509,7 @@ beschliesst:
 
 <sup>2</sup> Im Vertrag zur Schulkreisbildung sind der Schulort, die Pflichten der Schulortsgemeinde und der übrigen Gemeinden sowie die weitere Organisation der Schule festzulegen.
 
-<sup>3</sup> Für den Zweckverband gelten ergänzend die Bestimmungen des Gemeindegesetzes[^3].
+<sup>3</sup> Für den Zweckverband gelten ergänzend die Bestimmungen des Gemeindegesetzes[^2].
 
 ###### § 43\* Anordnung der Schulkreisbildung
 
@@ -820,7 +863,7 @@ beschliesst:
 
 ###### § 87<sup>bis</sup>\* Verfahren und Weiterzug von Verfügungen
 
-<sup>1</sup> Der Erlass von Verfügungen und deren Weiterzug richten sich grundsätzlich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen[^4] und dem Gesetz über die Gerichtsorganisation[^5].
+<sup>1</sup> Der Erlass von Verfügungen und deren Weiterzug richten sich grundsätzlich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen[^3] und dem Gesetz über die Gerichtsorganisation[^4].
 
 ###### § 87<sup>ter</sup>\* Beschwerden
 
@@ -838,7 +881,7 @@ beschliesst:
 
 ###### § 87<sup>quinquies</sup>\* Anstände aus dem Anstellungsvertrag
 
-<sup>1</sup> Rechtsschutz und Rechtspflege aus dem Anstellungsvertrag richten sich nach § 53 des Gesetzes über das Staatspersonal[^6].
+<sup>1</sup> Rechtsschutz und Rechtspflege aus dem Anstellungsvertrag richten sich nach § 53 des Gesetzes über das Staatspersonal[^5].
 
 # 7. Übergangs- und Schlussbestimmungen
 
@@ -883,7 +926,7 @@ beschliesst:
 
 ###### § 95<sup>bis</sup>\* Übergangsbestimmung zur Teilrevision vom 27. Juni 2006; Aufhebung von § 64
 
-<sup>1</sup> Lehrpersonen, die bereits vor dem 1. August 2000 die Wählbarkeit erworben haben, und Lehrpersonen, denen das Primarlehrer- und Primarlehrerinnenpatent (Wählbarkeit) aufgrund der Verordnung zur Überführung der Organisationsstrukturen vom Lehrer- und Lehrerinnenseminar zur Pädagogischen Fachhochschule des Kantons Solothurn (Überführungsverordnung PFH) vom 17. Juni 2002[^7] erteilt worden ist, sowie Lehrpersonen, deren Lehrberechtigung gemäss § 3 der Verordnung über die Anerkennung von Lehrdiplomen vom 4. Juli 2000[^8] als gleichwertig anerkannt wurde, gelten im Sinne von § 49 als unterrichtsberechtigt.
+<sup>1</sup> Lehrpersonen, die bereits vor dem 1. August 2000 die Wählbarkeit erworben haben, und Lehrpersonen, denen das Primarlehrer- und Primarlehrerinnenpatent (Wählbarkeit) aufgrund der Verordnung zur Überführung der Organisationsstrukturen vom Lehrer- und Lehrerinnenseminar zur Pädagogischen Fachhochschule des Kantons Solothurn (Überführungsverordnung PFH) vom 17. Juni 2002[^6] erteilt worden ist, sowie Lehrpersonen, deren Lehrberechtigung gemäss § 3 der Verordnung über die Anerkennung von Lehrdiplomen vom 4. Juli 2000[^7] als gleichwertig anerkannt wurde, gelten im Sinne von § 49 als unterrichtsberechtigt.
 
 <sup>2</sup> Für den Entzug vor dem 1. August 2000 erteilter Lehrberechtigungen ist das Departement zuständig.
 
@@ -895,7 +938,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann zur Überführung der geltenden in die neuen Organisationsstrukturen eine Frist von höchstens 5 Jahren festlegen.
 
-<sup>3</sup> Die Änderungen im Gesetz über die Besoldungen der Lehrkräfte an der Volksschule (Lehrerbesoldungsgesetz) vom 8. Dezember 1963[^9] wurden nachgeführt.
+<sup>3</sup> Die Änderungen im Gesetz über die Besoldungen der Lehrkräfte an der Volksschule (Lehrerbesoldungsgesetz) vom 8. Dezember 1963[^8] wurden nachgeführt.
 
 ## 7.2. Übergangs- und Schlussbestimmungen der Teilrevision vom 26. November 2006\*
 
@@ -909,7 +952,7 @@ beschliesst:
 
 ###### § 98\* Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über heilpädagogische Institutionen (HIG) vom 27. September 1970[^10] wird aufgehoben.
+<sup>1</sup> Das Gesetz über heilpädagogische Institutionen (HIG) vom 27. September 1970[^9] wird aufgehoben.
 
 ###### § 99\* Vollzug
 
@@ -927,6 +970,10 @@ beschliesst:
 - b) die ausserschulische Betreuung, die behinderungsbedingten Transporte und die Verpflegung;
 - c) die Steuerung und Finanzierung der anerkannten Einrichtungen;
 - d) die Organisation der Aufsicht.
+
+<sup>3</sup> Die Absätze 1 und 2 gelten sinngemäss auch für den Bereich der Speziellen Förderung.\*
+
+<sup>4</sup> Der Regierungsrat kann für den Bereich der Speziellen Förderung nach Anhören der Einwohnergemeinden einen Sozialindex einführen.\*
 
 Inkrafttreten am 15. April 1970.
 
@@ -1037,13 +1084,39 @@ GS 84, 361
 | 27.06.2006 | 01.08.2007 | § 50<sup>bis</sup> | eingefügt | - |
 | 27.06.2006 | 01.08.2007 | § 64 | aufgehoben | - |
 | 27.06.2006 | 01.08.2007 | § 95<sup>bis</sup> | eingefügt | - |
+| 26.11.2006 | 01.01.2008 | § 3 | totalrevidiert | GS 101, 227 |
 | 26.11.2006 | 01.01.2008 | § 4<sup>bis</sup> | eingefügt | - |
 | 26.11.2006 | 01.01.2008 | § 5 | totalrevidiert | - |
 | 26.11.2006 | 01.01.2008 | § 19 Abs. 1 | geändert | - |
 | 26.11.2006 | 01.01.2008 | § 19 Abs. 2 | aufgehoben | - |
 | 26.11.2006 | 01.01.2008 | § 20 | totalrevidiert | - |
+| 26.11.2006 | 01.08.2011 | § 20<sup>bis</sup> | eingefügt | GS 101, 227 |
 | 26.11.2006 | 01.01.2008 | § 27 | aufgehoben | - |
+| 26.11.2006 | 01.08.2011 | § 28 Abs. 1 | geändert | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 28<sup>bis</sup> | eingefügt | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 28<sup>ter</sup> | eingefügt | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 28<sup>quater</sup> | eingefügt | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 28<sup>quinquies</sup> | eingefügt | GS 101, 227 |
 | 26.11.2006 | 01.01.2008 | § 29 | totalrevidiert | - |
+| 26.11.2006 | 01.08.2011 | Titel 3.1.2. | geändert | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 30 | Sachüberschrift geändert | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 30 Abs. 1 | geändert | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 30 Abs. 1, a) | eingefügt | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 30 Abs. 1, b) | eingefügt | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 30 Abs. 1, c) | eingefügt | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 30 Abs. 1, d) | eingefügt | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 30 Abs. 2 | eingefügt | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 30 Abs. 3 | eingefügt | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 30 Abs. 4 | eingefügt | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 31 Abs. 1 | geändert | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 32 Abs. 1 | geändert | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 33 | aufgehoben | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 34 | aufgehoben | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 36 | aufgehoben | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | Titel 3.2. | eingefügt | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | Titel 3.2.1. | geändert | GS 101, 227 |
+| 26.11.2006 | 01.08.2011 | § 37 | totalrevidiert | GS 101, 227 |
+| 26.11.2006 | 01.04.2009 | § 44 | totalrevidiert | GS 101, 227 |
 | 26.11.2006 | 01.04.2009 | § 44<sup>bis</sup> | eingefügt | - |
 | 26.11.2006 | 01.01.2008 | § 46 | totalrevidiert | - |
 | 26.11.2006 | 01.01.2008 | § 47 | totalrevidiert | - |
@@ -1053,11 +1126,15 @@ GS 84, 361
 | 26.11.2006 | 01.01.2008 | § 97 | eingefügt | - |
 | 16.05.2007 | 01.01.2008 | § 3 | totalrevidiert | - |
 | 16.05.2007 | 01.01.2008 | § 3<sup>bis</sup> | eingefügt | - |
+| 16.05.2007 | 01.08.2011 | § 3<sup>bis</sup> Abs. 1, b) | geändert | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 3<sup>bis</sup> Abs. 1, c) | eingefügt | GS 102, 124 |
 | 16.05.2007 | 01.01.2008 | § 3<sup>ter</sup> | eingefügt | - |
 | 16.05.2007 | 01.01.2008 | § 5 Abs. 1 | geändert | - |
 | 16.05.2007 | 01.01.2008 | § 7 Abs. 3 | geändert | - |
 | 16.05.2007 | 01.01.2008 | § 14 Abs. 1 | geändert | - |
 | 16.05.2007 | 01.01.2008 | § 14<sup>bis</sup> | eingefügt | - |
+| 16.05.2007 | 01.08.2011 | § 19 Abs. 4 | aufgehoben | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 20<sup>bis</sup> | aufgehoben | GS 102, 124 |
 | 16.05.2007 | 01.01.2008 | § 24<sup>bis</sup> Abs. 1 | geändert | - |
 | 16.05.2007 | 01.01.2008 | § 24<sup>bis</sup> Abs. 3 | geändert | - |
 | 16.05.2007 | 01.01.2008 | § 24<sup>ter</sup> Abs. 1 | geändert | - |
@@ -1065,7 +1142,24 @@ GS 84, 361
 | 16.05.2007 | 01.01.2008 | § 24<sup>ter</sup> Abs. 3, e) | geändert | - |
 | 16.05.2007 | 01.01.2008 | § 24<sup>quater</sup> | totalrevidiert | - |
 | 16.05.2007 | 01.01.2008 | Titel 3.1. | geändert | - |
-| 16.05.2007 | 01.01.2008 | Titel 3.2. | eingefügt | - |
+| 16.05.2007 | 01.08.2011 | § 28<sup>bis</sup> | aufgehoben | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 28<sup>ter</sup> | aufgehoben | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 28<sup>quater</sup> | aufgehoben | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 28<sup>quinquies</sup> | aufgehoben | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 30 Abs. 1, d) | aufgehoben | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 30 Abs. 3 | geändert | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 30 Abs. 3 | geändert | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | Titel 3.1.3. | geändert | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 36 | eingefügt | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 36 Abs. 1 | eingefügt | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 36 Abs. 1, a) | eingefügt | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 36 Abs. 1, b) | eingefügt | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 36 Abs. 1, c) | eingefügt | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 36 Abs. 2 | eingefügt | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 36 Abs. 3 | eingefügt | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 36<sup>bis</sup> | eingefügt | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 36<sup>ter</sup> | eingefügt | GS 102, 124 |
+| 16.05.2007 | 01.01.2008 | Titel 3.2. | geändert | - |
 | 16.05.2007 | 01.01.2008 | Titel 3.2.1. | geändert | - |
 | 16.05.2007 | 01.01.2008 | § 37 | totalrevidiert | - |
 | 16.05.2007 | 01.01.2008 | § 37<sup>bis</sup> | eingefügt | - |
@@ -1080,6 +1174,8 @@ GS 84, 361
 | 16.05.2007 | 01.01.2008 | Titel 7.3. | eingefügt | - |
 | 16.05.2007 | 01.01.2008 | § 98 | eingefügt | - |
 | 16.05.2007 | 01.01.2008 | § 99 | eingefügt | - |
+| 16.05.2007 | 01.08.2011 | § 99 Abs. 3 | eingefügt | GS 102, 124 |
+| 16.05.2007 | 01.08.2011 | § 99 Abs. 4 | eingefügt | GS 102, 124 |
 | 28.08.2007 | 01.01.2009 | § 48 Abs. 1 | geändert | - |
 | 28.08.2007 | 01.01.2009 | § 48 Abs. 2 | geändert | - |
 | 29.10.2008 | 01.01.2009 | § 14 Abs. 2 | geändert | - |
@@ -1089,7 +1185,6 @@ GS 84, 361
 | 29.10.2008 | 01.01.2009 | § 41 | totalrevidiert | - |
 | 29.10.2008 | 01.01.2009 | § 42 | totalrevidiert | - |
 | 29.10.2008 | 01.01.2009 | § 43 | totalrevidiert | - |
-| 29.10.2008 | 01.01.2009 | § 44 | totalrevidiert | - |
 | 29.10.2008 | 01.01.2009 | Titel 6. | geändert | - |
 | 29.10.2008 | 01.01.2009 | § 73 | aufgehoben | - |
 | 29.10.2008 | 01.01.2009 | Titel 6.3. | eingefügt | - |
@@ -1097,32 +1192,36 @@ GS 84, 361
 | 29.10.2008 | 01.01.2009 | § 87<sup>ter</sup> | eingefügt | - |
 | 29.10.2008 | 01.01.2009 | § 87<sup>quater</sup> | eingefügt | - |
 | 29.10.2008 | 01.01.2009 | § 87<sup>quinquies</sup> | eingefügt | - |
-| 03.11.2010 | 01.01.2011 | § 5<sup>quater</sup> | eingefügt | GS 105 |
-| 03.11.2010 | 01.01.2011 | Titel 6.1.1. | geändert | GS 105 |
-| 03.11.2010 | 01.01.2011 | § 70 | totalrevidiert | GS 105 |
-| 03.11.2010 | 01.01.2011 | § 71 | Sachüberschrift geändert | GS 105 |
-| 03.11.2010 | 01.01.2011 | § 71 Abs. 2 | eingefügt | GS 105 |
-| 03.11.2010 | 01.01.2011 | § 72 | Sachüberschrift geändert | GS 105 |
-| 03.11.2010 | 01.01.2011 | § 72 Abs. 1, j) | aufgehoben | GS 105 |
-| 03.11.2010 | 01.01.2011 | § 72 Abs. 1, m) | aufgehoben | GS 105 |
-| 03.11.2010 | 01.01.2011 | § 72 Abs. 2 | aufgehoben | GS 105 |
-| 03.11.2010 | 01.01.2011 | § 72<sup>bis</sup> | eingefügt | GS 105 |
-| 03.11.2010 | 01.01.2011 | § 79 Abs. 2 | aufgehoben | GS 105 |
+| 03.11.2010 | 01.01.2011 | § 5<sup>quater</sup> | eingefügt | GS 105, 218 |
+| 03.11.2010 | 01.01.2011 | Titel 6.1.1. | geändert | GS 105, 218 |
+| 03.11.2010 | 01.01.2011 | § 70 | totalrevidiert | GS 105, 218 |
+| 03.11.2010 | 01.01.2011 | § 71 | Sachüberschrift geändert | GS 105, 218 |
+| 03.11.2010 | 01.01.2011 | § 71 Abs. 2 | eingefügt | GS 105, 218 |
+| 03.11.2010 | 01.01.2011 | § 72 | Sachüberschrift geändert | GS 105, 218 |
+| 03.11.2010 | 01.01.2011 | § 72 Abs. 1, j) | aufgehoben | GS 105, 218 |
+| 03.11.2010 | 01.01.2011 | § 72 Abs. 1, m) | aufgehoben | GS 105, 218 |
+| 03.11.2010 | 01.01.2011 | § 72 Abs. 2 | aufgehoben | GS 105, 218 |
+| 03.11.2010 | 01.01.2011 | § 72<sup>bis</sup> | eingefügt | GS 105, 218 |
+| 03.11.2010 | 01.01.1011 | § 79 Abs. 2 | aufgehoben | GS 105, 218 |
+| 26.11.2011 | 01.01.2008 | § 25 Abs. 4 | geändert | GS 101, 227 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.09.1969 | 15.04.1970 | Erstfassung | GS 84, 361 |
+| § 3 | 26.11.2006 | 01.01.2008 | totalrevidiert | GS 101, 227 |
 | § 3 | 16.05.2007 | 01.01.2008 | totalrevidiert | - |
 | § 3<sup>bis</sup> | 16.05.2007 | 01.01.2008 | eingefügt | - |
+| § 3<sup>bis</sup> Abs. 1, b) | 16.05.2007 | 01.08.2011 | geändert | GS 102, 124 |
+| § 3<sup>bis</sup> Abs. 1, c) | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
 | § 3<sup>ter</sup> | 16.05.2007 | 01.01.2008 | eingefügt | - |
 | § 4<sup>bis</sup> | 26.11.2006 | 01.01.2008 | eingefügt | - |
 | § 5 | 26.11.2006 | 01.01.2008 | totalrevidiert | - |
 | § 5 Abs. 1 | 16.05.2007 | 01.01.2008 | geändert | - |
 | § 5<sup>bis</sup> | 24.04.2005 | 01.08.2006 | eingefügt | - |
 | § 5<sup>ter</sup> | 24.04.2005 | 01.08.2006 | eingefügt | - |
-| § 5<sup>quater</sup> | 03.11.2010 | 01.01.2011 | eingefügt | GS 105 |
+| § 5<sup>quater</sup> | 03.11.2010 | 01.01.2011 | eingefügt | GS 105, 218 |
 | § 6 Abs. 1 | 24.04.2005 | 01.08.2006 | geändert | - |
 | § 7 Abs. 2 | 07.12.1986 | 16.04.1988 | geändert | - |
 | § 7 Abs. 3 | 16.05.2007 | 01.01.2008 | geändert | - |
@@ -1147,7 +1246,10 @@ GS 84, 361
 | § 19 Abs. 2 | 26.11.2006 | 01.01.2008 | aufgehoben | - |
 | § 19 Abs. 3 | 24.04.2005 | 01.08.2006 | geändert | - |
 | § 19 Abs. 4 | 24.04.2005 | 01.08.2006 | geändert | - |
+| § 19 Abs. 4 | 16.05.2007 | 01.08.2011 | aufgehoben | GS 102, 124 |
 | § 20 | 26.11.2006 | 01.01.2008 | totalrevidiert | - |
+| § 20<sup>bis</sup> | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
+| § 20<sup>bis</sup> | 16.05.2007 | 01.08.2011 | aufgehoben | GS 102, 124 |
 | § 22 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
 | § 23 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
 | § 24 | 24.04.2005 | 01.08.2006 | aufgehoben | - |
@@ -1163,15 +1265,56 @@ GS 84, 361
 | § 24<sup>sexies</sup> | 31.08.2004 | 01.01.2005 | eingefügt | - |
 | § 25 Abs. 1 | 24.04.2005 | 01.08.2006 | geändert | - |
 | § 25 Abs. 4 | 29.10.2008 | 01.01.2009 | aufgehoben | - |
+| § 25 Abs. 4 | 26.11.2011 | 01.01.2008 | geändert | GS 101, 227 |
 | § 26 | 29.11.1998 | 01.08.1999 | aufgehoben | - |
 | § 27 | 26.11.2006 | 01.01.2008 | aufgehoben | - |
 | Titel 3.1. | 16.05.2007 | 01.01.2008 | geändert | - |
+| § 28 Abs. 1 | 26.11.2006 | 01.08.2011 | geändert | GS 101, 227 |
+| § 28<sup>bis</sup> | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
+| § 28<sup>bis</sup> | 16.05.2007 | 01.08.2011 | aufgehoben | GS 102, 124 |
+| § 28<sup>ter</sup> | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
+| § 28<sup>ter</sup> | 16.05.2007 | 01.08.2011 | aufgehoben | GS 102, 124 |
+| § 28<sup>quater</sup> | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
+| § 28<sup>quater</sup> | 16.05.2007 | 01.08.2011 | aufgehoben | GS 102, 124 |
+| § 28<sup>quinquies</sup> | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
+| § 28<sup>quinquies</sup> | 16.05.2007 | 01.08.2011 | aufgehoben | GS 102, 124 |
 | § 29 | 26.11.2006 | 01.01.2008 | totalrevidiert | - |
+| Titel 3.1.2. | 26.11.2006 | 01.08.2011 | geändert | GS 101, 227 |
+| § 30 | 26.11.2006 | 01.08.2011 | Sachüberschrift geändert | GS 101, 227 |
+| § 30 Abs. 1 | 26.11.2006 | 01.08.2011 | geändert | GS 101, 227 |
+| § 30 Abs. 1, a) | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
+| § 30 Abs. 1, b) | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
+| § 30 Abs. 1, c) | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
+| § 30 Abs. 1, d) | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
+| § 30 Abs. 1, d) | 16.05.2007 | 01.08.2011 | aufgehoben | GS 102, 124 |
+| § 30 Abs. 2 | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
+| § 30 Abs. 3 | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
+| § 30 Abs. 3 | 16.05.2007 | 01.08.2011 | geändert | GS 102, 124 |
+| § 30 Abs. 3 | 16.05.2007 | 01.08.2011 | geändert | GS 102, 124 |
+| § 30 Abs. 4 | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
+| § 31 Abs. 1 | 26.11.2006 | 01.08.2011 | geändert | GS 101, 227 |
+| § 32 Abs. 1 | 26.11.2006 | 01.08.2011 | geändert | GS 101, 227 |
 | § 32 Abs. 2 | 24.04.2005 | 01.08.2006 | geändert | - |
+| § 33 | 26.11.2006 | 01.08.2011 | aufgehoben | GS 101, 227 |
+| § 34 | 26.11.2006 | 01.08.2011 | aufgehoben | GS 101, 227 |
 | § 34 Abs. 4 | 29.06.2005 | 01.01.2007 | eingefügt | - |
 | § 35 Abs. 2 | 24.04.2005 | 01.08.2006 | geändert | - |
-| Titel 3.2. | 16.05.2007 | 01.01.2008 | eingefügt | - |
+| Titel 3.1.3. | 16.05.2007 | 01.08.2011 | geändert | GS 102, 124 |
+| § 36 | 26.11.2006 | 01.08.2011 | aufgehoben | GS 101, 227 |
+| § 36 | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
+| § 36 Abs. 1 | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
+| § 36 Abs. 1, a) | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
+| § 36 Abs. 1, b) | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
+| § 36 Abs. 1, c) | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
+| § 36 Abs. 2 | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
+| § 36 Abs. 3 | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
+| § 36<sup>bis</sup> | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
+| § 36<sup>ter</sup> | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
+| Titel 3.2. | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
+| Titel 3.2. | 16.05.2007 | 01.01.2008 | geändert | - |
+| Titel 3.2.1. | 26.11.2006 | 01.08.2011 | geändert | GS 101, 227 |
 | Titel 3.2.1. | 16.05.2007 | 01.01.2008 | geändert | - |
+| § 37 | 26.11.2006 | 01.08.2011 | totalrevidiert | GS 101, 227 |
 | § 37 | 16.05.2007 | 01.01.2008 | totalrevidiert | - |
 | § 37<sup>bis</sup> | 16.05.2007 | 01.01.2008 | eingefügt | - |
 | § 37<sup>ter</sup> | 16.05.2007 | 01.01.2008 | eingefügt | - |
@@ -1188,7 +1331,7 @@ GS 84, 361
 | § 41 | 29.10.2008 | 01.01.2009 | totalrevidiert | - |
 | § 42 | 29.10.2008 | 01.01.2009 | totalrevidiert | - |
 | § 43 | 29.10.2008 | 01.01.2009 | totalrevidiert | - |
-| § 44 | 29.10.2008 | 01.01.2009 | totalrevidiert | - |
+| § 44 | 26.11.2006 | 01.04.2009 | totalrevidiert | GS 101, 227 |
 | § 44<sup>bis</sup> | 26.11.2006 | 01.04.2009 | eingefügt | - |
 | § 45 Abs. 2 | 24.04.2005 | 01.08.2006 | geändert | - |
 | § 46 | 26.11.2006 | 01.01.2008 | totalrevidiert | - |
@@ -1229,18 +1372,18 @@ GS 84, 361
 | Titel 6. | 29.10.2008 | 01.01.2009 | geändert | - |
 | Titel 6.1. | 24.04.2005 | 01.08.2006 | geändert | - |
 | Titel 6.1.1. | 24.04.2005 | 01.08.2006 | geändert | - |
-| Titel 6.1.1. | 03.11.2010 | 01.01.2011 | geändert | GS 105 |
+| Titel 6.1.1. | 03.11.2010 | 01.01.2011 | geändert | GS 105, 218 |
 | § 70 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
-| § 70 | 03.11.2010 | 01.01.2011 | totalrevidiert | GS 105 |
+| § 70 | 03.11.2010 | 01.01.2011 | totalrevidiert | GS 105, 218 |
 | § 71 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
-| § 71 | 03.11.2010 | 01.01.2011 | Sachüberschrift geändert | GS 105 |
-| § 71 Abs. 2 | 03.11.2010 | 01.01.2011 | eingefügt | GS 105 |
+| § 71 | 03.11.2010 | 01.01.2011 | Sachüberschrift geändert | GS 105, 218 |
+| § 71 Abs. 2 | 03.11.2010 | 01.01.2011 | eingefügt | GS 105, 218 |
 | § 72 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
-| § 72 | 03.11.2010 | 01.01.2011 | Sachüberschrift geändert | GS 105 |
-| § 72 Abs. 1, j) | 03.11.2010 | 01.01.2011 | aufgehoben | GS 105 |
-| § 72 Abs. 1, m) | 03.11.2010 | 01.01.2011 | aufgehoben | GS 105 |
-| § 72 Abs. 2 | 03.11.2010 | 01.01.2011 | aufgehoben | GS 105 |
-| § 72<sup>bis</sup> | 03.11.2010 | 01.01.2011 | eingefügt | GS 105 |
+| § 72 | 03.11.2010 | 01.01.2011 | Sachüberschrift geändert | GS 105, 218 |
+| § 72 Abs. 1, j) | 03.11.2010 | 01.01.2011 | aufgehoben | GS 105, 218 |
+| § 72 Abs. 1, m) | 03.11.2010 | 01.01.2011 | aufgehoben | GS 105, 218 |
+| § 72 Abs. 2 | 03.11.2010 | 01.01.2011 | aufgehoben | GS 105, 218 |
+| § 72<sup>bis</sup> | 03.11.2010 | 01.01.2011 | eingefügt | GS 105, 218 |
 | § 73 | 29.10.2008 | 01.01.2009 | aufgehoben | - |
 | Titel 6.1.2. | 24.04.2005 | 01.08.2006 | aufgehoben | - |
 | § 74 | 24.04.2005 | 01.08.2006 | aufgehoben | - |
@@ -1257,7 +1400,7 @@ GS 84, 361
 | Titel 6.2. | 24.04.2005 | 01.08.2006 | eingefügt | - |
 | Titel 6.2.1. | 24.04.2005 | 01.08.2006 | eingefügt | - |
 | § 79 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
-| § 79 Abs. 2 | 03.11.2010 | 01.01.2011 | aufgehoben | GS 105 |
+| § 79 Abs. 2 | 03.11.2010 | 01.01.1011 | aufgehoben | GS 105, 218 |
 | § 79<sup>bis</sup> | 24.04.2005 | 01.08.2006 | eingefügt | - |
 | § 79<sup>ter</sup> | 24.04.2005 | 01.08.2006 | eingefügt | - |
 | Titel 6.2.3. | 24.04.2005 | 01.08.2006 | geändert | - |
@@ -1283,14 +1426,15 @@ GS 84, 361
 | Titel 7.3. | 16.05.2007 | 01.01.2008 | eingefügt | - |
 | § 98 | 16.05.2007 | 01.01.2008 | eingefügt | - |
 | § 99 | 16.05.2007 | 01.01.2008 | eingefügt | - |
+| § 99 Abs. 3 | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
+| § 99 Abs. 4 | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
 
 [^1]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
-[^2]: Bezeichnung im ganzen Erlass gemäss Fassung vom 19. September 1983.
-[^3]: GS 92, 325 (BGS 131.1).
-[^4]: BGS 124.11.
-[^5]: BGS 125.12.
-[^6]: BGS 126.1.
-[^7]: GS 97, 140.
-[^8]: BGS 411.256.
-[^9]: GS 82, 461 (BGS 126.515.851.1).
-[^10]: GS 85, 197 (BGS 837.11).
+[^2]: GS 92, 325 (BGS 131.1).
+[^3]: BGS 124.11.
+[^4]: BGS 125.12.
+[^5]: BGS 126.1.
+[^6]: GS 97, 140.
+[^7]: BGS 411.256.
+[^8]: GS 82, 461 (BGS 126.515.851.1).
+[^9]: GS 85, 197 (BGS 837.11).
