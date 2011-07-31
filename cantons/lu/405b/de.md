@@ -3,48 +3,20 @@ jurisdiction: "LU"
 number: "405b"
 title: "Verordnung über die Übertrittsverfahren in der Volksschule"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/61572/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/61573/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11633"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-405b
-
-Titel
-
-Verordnung über die Übertrittsverfahren in der Volksschule
-
-Abkürzung
-Datum
-
-15. Mai 2007
-
-Inkrafttreten
-
-1. August 2007
-
-Fundstelle
-
-G 2007 69
-
-Änderungen
-Rechtstext
-
-HTML
-
-PDF (133KB)
-
-SRL Nr. 405b
+Nr. 405b
 Verordnung
 über die Übertrittsverfahren in der Volksschule
-vom 15. Mai 2007*
+vom 15. Mai 2007* (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 16 Absatz 3 des Gesetzes über die Volksschulbildung vom 22. März
-19991,
+1999 1,
 auf Antrag des Bildungs- und Kulturdepartementes,
 beschliesst:
 
@@ -52,12 +24,14 @@ I. Allgemeine Bestimmungen
 §1
 
 Grundsätze
+
+1
+
 Die Übertrittsverfahren bezwecken die eignungsgerechte Zuweisung der Lernenden
 von der Primarstufe in die Sekundarstufe I beziehungsweise von der Sekundarstufe I
 Niveau A der Volksschule in ein Kurzzeitgymnasium.
-1
-
 2
+
 Der Übertritt der Lernenden von der Primarstufe in die Sekundarstufe I erfolgt in der
 Regel nach der 6. Primarklasse, der Übertritt in ein Kurzzeitgymnasium nach der 2. oder
 3. Klasse der Sekundarstufe I Niveau A.
@@ -92,6 +66,7 @@ Orientierung
 1
 
 Die Klassenlehrpersonen der 5. Primarklassen und jene der 1. und der 2. Sekundarklassen orientieren die Lernenden und die Erziehungsberechtigten im Verlauf des 1. Semesters über die massgebenden Übertrittsverfahren.
+
 2
 
 Die Klassenlehrpersonen der 1. und der 2. Sekundarklassen geben den an einem Übertritt in ein Kurzzeitgymnasium interessierten Lernenden zuhanden der Erziehungsberechtigten das Anmeldeformular für das Übertrittsverfahren und die entsprechende Informationsschrift ab. Lernende, die am Übertrittsverfahren teilnehmen möchten, haben
@@ -173,7 +148,7 @@ Erziehungsberechtigten und die Lernenden gestützt auf die in § 23 genannten Ü
 3
 
 Der Übertrittsentscheid ist beim Übertritt in die Sekundarstufe I sowie beim Übertritt
-in ein Kurzzeitgymnasium bis Mitte März zu fällen. Die Dienststelle Volksschulbildung2 legt den genauen Zeitpunkt jährlich fest.
+in ein Kurzzeitgymnasium bis Mitte März zu fällen. Die Dienststelle Volksschulbildung 2 legt den genauen Zeitpunkt jährlich fest.
 
 §8
 
@@ -206,6 +181,7 @@ am Entscheid Beteiligten zurückweisen.
 Können sich die Klassenlehrperson und die Erziehungsberechtigten oder die Lernenden
 erneut einigen, kann die Schulleitung die Aufnahme in den gewählten Schultyp verweigern, wenn der Zuweisungsentscheid klar von den entsprechenden Kriterien des Übertrittsverfahrens abweicht. Können sich die Klassenlehrperson und die Erziehungsberechtigten oder die Lernenden nicht einigen, findet § 9 Anwendung.
 4
+
 Kommen Klassenlehrperson, Erziehungsberechtigte und Lernende im Fall eines Übertritts in ein Kurzzeitgymnasium zum Schluss, dass die Voraussetzungen für einen Übertritt nicht gegeben sind, leitet die Klassenlehrperson die Übertrittsakten gemäss Absatz 1
 an die Schulleitung der Sekundarstufe I zur Bestätigung weiter. Gegen diese Bestätigung
 kann nicht Beschwerde geführt werden.
@@ -236,6 +212,7 @@ Schulpsychologische Abklärungen
 Eignungsabklärungen im Zusammenhang mit dem Übertrittsverfahren von der Primarstufe in die Sekundarstufe I werden durch die schulpsychologischen Dienste grundsätzlich nur im Beschwerdeverfahren und im Auftrag der Beschwerdeinstanz durchgeführt.
 In Ausnahmefällen kann die Schulleitung, an die der Antrag um Aufnahme gestellt wird,
 eine Eignungsabklärung anordnen.
+
 2
 Eignungsabklärungen im Zusammenhang mit dem Übertrittsverfahren in ein Kurzzeitgymnasium können im Rahmen eines Entscheids gemäss § 9 Absatz 3 auch von der
 Schulleitung des Kurzzeitgymnasiums angeordnet werden.
@@ -252,6 +229,7 @@ Fremdsprachige Lernende
 Im Übertrittsverfahren in die Sekundarstufe I werden bei fremdsprachigen Lernenden
 die Zeugnisnoten im Fach Deutsch nur berücksichtigt, wenn sich die oder der Lernende
 länger als drei Jahre im deutschen Sprachgebiet aufgehalten hat.
+
 2
 
 Beim Übertritt in ein Kurzzeitgymnasium ist bei fremdsprachigen Lernenden, die sich
@@ -309,6 +287,9 @@ Nr. 405b
 c. die aus dem Beurteilungsbogen ersichtliche Entwicklung der fachlichen und fächerübergreifenden Leistungen, Verhaltensweisen und Einstellungen der oder des Lernenden sowie die künftige Entwicklung der oder des Lernenden, wie sie durch Erziehungsberechtigte und Klassenlehrperson begründet eingeschätzt wird, und
 d. die Zeugnisnoten der übrigen Fächer des 1. und 2. Semesters der 5. Klasse sowie des
 1. Semesters der 6. Klasse.
+3
+Bei Lernenden mit individuell reduzierten Lernzielen wird anstelle der Zeugnisnote der
+Lernbericht berücksichtigt. 3
 
 § 16
 
@@ -331,7 +312,9 @@ c. Bemerkungen zur Entwicklung und individuellen Lernbereitschaft der oder des L
 2
 
 Die Zeugnisnoten ergeben sich aus der Bewertung mehrerer verschiedenartiger Leistungen der Lernenden, welche den Zielen der Lehrpläne entsprechen.
+
 3
+
 Die Eintragungen über die Einschätzung der oder des Lernenden, welche gegen Ende
 der 5. Klasse und nach dem 1. Semester der 6. Klasse im Beurteilungsbogen vorzunehmen sind, gründen auf Beobachtungen der Klassenlehrperson und auf Feststellungen der
 Erziehungsberechtigten, die von Klassenlehrperson und Erziehungsberechtigten gemeinsam als richtig erachtet werden; nicht übereinstimmende Beurteilungen sind im Beurteilungsbogen festzuhalten.
@@ -344,16 +327,18 @@ Ausserordentliche Übertritte
 
 Bei Lernenden, die erst im Verlauf des 5. oder 6. Schuljahrs in den Kanton Luzern zugezogen sind, wird das Übertrittsverfahren sinngemäss angewendet. Die vorhandenen
 Zeugnisnoten der 5. und 6. Klasse werden in den Entscheid miteinbezogen.
-2
-Bei Lernenden, die ausserordentlicherweise nicht von der 6. Primarklasse oder aus einem anderen Klassentyp der Primarstufe in die Sekundarstufe I übertreten sollen, wird
-das Übertrittsverfahren sinngemäss angewendet. Bei Lernenden, die in die Sekundarstufe I Niveau D (Werkschule) übertreten, findet das Aufnahmeverfahren gemäss der Ver-
+
+3
+
+Eingefügt durch Änderung vom 12. April 2011, in Kraft seit dem 1. August 2011 (G 2011 135).
 
 Nr. 405b
 
 7
 
-ordnung über die Förderangebote der Volksschule vom 21. Dezember 19993 Anwendung. Zuständig für die Bestätigung beziehungsweise den Entscheid ist die Schulleitung
-jener Schule, welcher die oder der Lernende zugewiesen werden soll.
+2
+Bei Lernenden, die ausserordentlicherweise nicht von der 6. Primarklasse oder aus einem anderen Klassentyp der Primarstufe in die Sekundarstufe I übertreten sollen, wird
+das Übertrittsverfahren sinngemäss angewendet. 4
 
 § 19
 
@@ -368,7 +353,6 @@ grundsätzlich ein Anrecht auf den Besuch eines vollen Schuljahrs in diesem Schu
 Beim Übertritt in eine Privatschule ist auf dem Entscheidformular zu vermerken, welchem Schultyp der Sekundarstufe I der öffentlichen Schule die oder der Lernende zugeteilt würde.
 
 § 21
-
 Übertritt vom Langzeitgymnasium in die Sekundarstufe I der Volksschule
 Bei einem Übertritt aus dem Langzeitgymnasium in die Sekundarstufe I der Volksschule
 entscheidet die Schulleitung der Sekundarstufe I individuell über die Niveauzuteilung.
@@ -396,9 +380,9 @@ und Englisch), Mathematik sowie Mensch und Umwelt (Geografie, Geschichte, Naturl
 b. die Erreichung der Lernziele der 2. Klasse der Sekundarstufe I Niveau A gemäss der
 Selbstbeurteilung durch die Lernenden und der Fremdbeurteilung durch die Lehrpersonen mit Hilfe des Beurteilungsbogens,
 
-3
+4
 
-SRL Nr. 406
+Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. August 2011 (G 2011 135).
 
 8
 
@@ -445,7 +429,9 @@ Beurteilung der Lernenden
 Für den Übertritt nach der 2. Klasse der Sekundarstufe I werden am Ende des 1. Semesters der 2. Klasse die fachlichen Leistungen in den Zeugnisnoten und die Selbst- und
 die Fremdbeurteilung der Lernenden im Beurteilungsbogen festgehalten. Für den Übertritt nach der 3. Klasse werden die Leistungen und Beurteilungen am Ende des 1. Semesters der 3. Klasse erfasst.
 2
+
 Die Zeugnisnoten ergeben sich aus der Bewertung mehrerer verschiedenartiger Leistungen der Lernenden, welche den Grobzielen der Lehrpläne entsprechen.
+
 3
 
 Die Selbstbeurteilung gründet auf Lernprozessen und Lernergebnissen der Lernenden,
@@ -456,6 +442,7 @@ Nr. 405b
 9
 
 4
+
 Die Fremdbeurteilung der Lernenden durch die Lehrpersonen gründet auf den beobachteten Lernprozessen und den festgestellten Lernergebnissen, welche die Lehrpersonen mit den Lernenden besprochen haben.
 5
 Nach dem 1. Semester der 2. beziehungsweise der 3. Klasse halten die Lernenden ihre
@@ -535,8 +522,7 @@ Rechtsmittel
 
 1
 
-Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 19994 und des Gesetzes
-über die Verwaltungsrechtspflege vom 3. Juli 19725 schriftlich und begründet Beschwerde geführt werden.
+Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999 5 und des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 6 schriftlich und begründet Beschwerde geführt werden.
 2
 
 Die Beschwerdefrist beträgt 20 Tage.
@@ -545,7 +531,7 @@ Die Beschwerdefrist beträgt 20 Tage.
 
 Aufhebung eines Erlasses
 Die Verordnung über die Beurteilung der Lernenden in der Volksschule und über die
-Übertrittsverfahren vom 21. Dezember 19996 wird aufgehoben.
+Übertrittsverfahren vom 21. Dezember 1999 7 wird aufgehoben.
 
 § 33
 
@@ -553,9 +539,9 @@ Die Verordnung über die Beurteilung der Lernenden in der Volksschule und über 
 
 Lernende der Sekundarstufe I, die sich zu Beginn des Schuljahrs 2007/08 in einem
 Übertrittsverfahren befinden, beenden dieses nach den Bestimmungen der Verordnung
-4
 5
 6
+7
 
 SRL Nr. 400a
 SRL Nr. 40
@@ -566,10 +552,9 @@ Nr. 405b
 11
 
 über die Beurteilung der Lernenden in der Volksschule und über die Übertrittsverfahren
-vom 21. Dezember 19997.
+vom 21. Dezember 1999 8.
 
 § 34
-
 Inkrafttreten
 Die Verordnung tritt am 1. August 2007 in Kraft. Sie ist zu veröffentlichen.
 
@@ -578,6 +563,6 @@ Im Namen des Regierungsrates
 Schultheiss: Yvonne Schärli-Gerig
 Staatsschreiber: Viktor Baumeler
 
-7
+8
 
 G 1999 410 (SRL Nr. 412)
