@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.110"
 title: "Règlement des études des lycées cantonaux (admission, promotion et examens)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/59611/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/59613/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11286"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des études des lycées cantonaux
 
 Etat au
 er
-1 janvier 2011
+1 août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
@@ -53,7 +53,7 @@ e
 
 En général
 
-Art. 2 Les élèves régulièrement promus de 9 année section de maturités
+Art. 2 Les élèves régulièrement promus de 11 année section de maturités
 d'une école secondaire du canton sont admis en qualité d'élèves réguliers en
 classe de première année.
 
@@ -77,7 +77,8 @@ RSN 411.11
 RS 413.11
 3)
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
-2008-2009
+er
+2008-2009 et A du 26 octobre 2011 (FO 2011 N° 49) avec effet rétroactif au 1 août 2011
 4)
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
 2008-2009
