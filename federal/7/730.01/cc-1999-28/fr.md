@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/28"
 title: "Ordonnance du 7 décembre 1998 sur l'énergie (OEne)"
 short: "OEne"
 lang: "fr"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20110601-fr-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20110801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance sur l’énergie
 730.01
 
 (OEne)
-du 7 décembre 1998 (Etat le 1er juin 2011)
+du 7 décembre 1998 (Etat le 1er août 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 16, al. 1, de la loi du 26 juin 1998 sur l’énergie (loi, LEne)1,
@@ -243,7 +243,7 @@ si elle est retransmise électroniquement à l’étranger.
 
 6 Le Département de l’environnement, des transports, de l’énergie et de la communi-
 
-cation (département) peut fixer en détail les exigences auxquelles doit répondre
+cation (DETEC)10 peut fixer en détail les exigences auxquelles doit répondre
 l’attestation d’origine. Il peut définir des exigences supplémentaires aux fins
 d’harmonisation avec les normes internationales.
 7 Il
@@ -258,9 +258,9 @@ Procédure d’essai
 1 La procédure d’essai doit être transparente et fiable, de manière à éviter notamment
 
 que le même volume d’électricité soit saisi deux fois.
-2 Le département fixe la procédure d’essai.
+2 Le DETEC fixe la procédure d’essai.
 
-Art. 1f10
+Art. 1f11
 
 Obligation d’annoncer
 
@@ -268,11 +268,19 @@ Obligation d’annoncer
 
 producteur d’énergie visé à l’art. 7a de la loi au responsable du groupe-bilan pour les
 énergies renouvelables visé à l’art. 24, al. 1, de l’ordonnance du 14 mars 2008 sur
-l’approvisionnement en électricité (OApEl)11.
+l’approvisionnement en électricité (OApEl)12.
 2 Pour les installations des producteurs d’électricité visés à l’art. 7a de la loi qui ne
 
 doivent pas être munies d’un dispositif de mesure de la courbe de charge avec
 transmission automatique des données en vertu de l’art. 8, al. 5, OApEl, les gestionnaires de réseau sont dans l’obligation d’annoncer à l’émetteur:
+
+10
+
+11
+12
+
+4
+
 a.
 
 les données de l’installation au moment de sa mise en service;
@@ -281,30 +289,26 @@ b.
 
 chaque trimestre, la quantité d’électricité produite.
 
-Art. 1g12
-
-Compte-rendu
-
-L’émetteur est tenu de communiquer trimestriellement à l’office en particulier les
-volumes d’électricité relevés en vertu de l’art. 1d, al. 2, en les ventilant par technique de production, par catégorie et par classe de puissance.
-
-10
-11
-12
-
-4
-
+Nouvelle expression selon le ch. I de l’O du 10 juin 2011, en vigueur depuis le
+1er août 2011 (RO 2011 3477). Il a été tenu compte de cette mod. dans tout le
+présent texte.
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 RS 734.71
-Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 
 730.01
 
 Ordonnance
 
-Chapitre 213
+Art. 1g13
+
+Compte-rendu
+
+L’émetteur est tenu de communiquer trimestriellement à l’Office fédéral de l’énergie
+(OFEN)14 en particulier les volumes d’électricité relevés en vertu de l’art. 1d, al. 2,
+en les ventilant par technique de production, par catégorie et par classe de puissance.
+
+Chapitre 215
 Conditions de raccordement pour les énergies fossiles et les énergies
 renouvelables visées à l’art. 7 de la loi
 Art. 2
@@ -331,7 +335,7 @@ tenus de relier l’installation de production d’énergie du producteur visé 
 la loi avec le point d’injection le plus avantageux techniquement et économiquement, de manière à garantir l’injection et le prélèvement d’énergie. Les coûts de
 mise en place des lignes de desserte nécessaires jusqu’au point d’injection et les
 éventuels coûts de transformation requis sont à la charge du producteur. La compensation des coûts du renforcement nécessaire du réseau est régie par l’art. 22, al. 3,
-OApEl14.
+OApEl16.
 Art. 2a
 
 Electricité produite régulièrement et utilisation de la chaleur produite
@@ -340,6 +344,28 @@ Electricité produite régulièrement et utilisation de la chaleur produite
 
 produite régulièrement lorsque la quantité d’énergie, la période et la durée de
 l’injection
+
+13
+14
+
+15
+16
+
+Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
+Nouvelle expression selon le ch. I de l’O du 10 juin 2011, en vigueur depuis le
+1er août 2011 (RO 2011 3477). Il a été tenu compte de cette mod. dans tout le
+présent texte.
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
+en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
+RS 734.71
+
+5
+
+730.01
+
+Energie
+
 a.
 
 sont prévisibles dans une plage appropriée, ou
@@ -357,20 +383,6 @@ moins 80 %. Les usines d’incinération des ordures sont exemptées de cette ex
 
 alimentées par des énergies renouvelables sont régies par les dispositions figurant
 dans les appendices 1.4 et 1.5.
-
-13
-14
-
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
-en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
-RS 734.71
-
-5
-
-730.01
-
-Energie
-
 4 Les
 
 installations hybrides doivent satisfaire, en tant que système global, à
@@ -388,9 +400,9 @@ Centrales hydroélectriques
 
 La limite de puissance de 10 MW pour les centrales hydroélectriques visées à
 l’art. 7, al. 1, de la loi se rapporte à la puissance brute. L’art. 51 de la loi du
-22 décembre 1916 sur l’utilisation des forces hydrauliques15 s’applique à son calcul.
+22 décembre 1916 sur l’utilisation des forces hydrauliques17 s’applique à son calcul.
 
-Chapitre 2a16
+Chapitre 2a18
 Conditions de raccordement pour l’électricité provenant d’énergies
 renouvelables visée à l’art. 7a de la loi
 Section 1
@@ -407,11 +419,19 @@ Art. 3a
 Installations notablement agrandies ou rénovées
 
 Une installation est réputée notablement agrandie ou rénovée:
-
-15
-16
+17
+18
 
 6
+
+RS 721.80
+Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009, à l’exception des art. 3b, 3f à 3i, 3j al. 1 et
+2 et 5 al. 1 qui entrent en vigueur le 1er mai 2008. (RO 2008 1223).
+
+730.01
+
+Ordonnance
 
 a.
 
@@ -424,15 +444,6 @@ b.
 
 lorsque la production d’électricité répondant aux exigences définies dans les
 appendices 1.1 à 1.5 est accrue.
-
-RS 721.80
-Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009, à l’exception des art. 3b, 3f à 3i, 3j al. 1 et
-2 et 5 al. 1 qui entrent en vigueur le 1er mai 2008. (RO 2008 1223).
-
-730.01
-
-Ordonnance
 
 Section 2
 Rétribution, plus-value écologique, augmentations de capacité,
@@ -477,22 +488,6 @@ les appendices 1.1 à 1.5.
 2 La durée de rétribution se définit en fonction de la durée d’amortissement de
 
 l’installation de référence concernée, conformément aux appendices 1.1 à 1.5.
-Art. 3e17
-
-Adaptation de la rétribution
-
-1 Le département vérifie périodiquement le calcul des coûts de revient et de la rétri-
-
-bution selon les appendices 1.1 à 1.5 et les adapte en cas de modification substantielle des conditions.
-2 Il prend en compte notamment la rentabilité à long terme ainsi que l’évolution des
-
-technologies, du prix des sources d’énergie primaire, des redevances hydrauliques,
-des marchés financiers et, pour les installations à couplage chaleur-force, celle du
-prix de l’énergie de chauffage. La rentabilité à long terme est mesurée sur la base du
-17
-
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 6125).
 
 7
 
@@ -500,6 +495,19 @@ Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1
 
 Energie
 
+Art. 3e19
+
+Adaptation de la rétribution
+
+1 Le DETEC vérifie périodiquement le calcul des coûts de revient et de la rétribution
+
+selon les appendices 1.1 à 1.5 et les adapte en cas de modification substantielle des
+conditions.
+2 Il prend en compte notamment la rentabilité à long terme ainsi que l’évolution des
+
+technologies, du prix des sources d’énergie primaire, des redevances hydrauliques,
+des marchés financiers et, pour les installations à couplage chaleur-force, celle du
+prix de l’énergie de chauffage. La rentabilité à long terme est mesurée sur la base du
 potentiel commercial à long terme et peut être prise en compte au moyen d’une
 correction du montant de la rétribution ou de la réduction annuelle.
 Art. 3f
@@ -507,11 +515,12 @@ Art. 3f
 Augmentation périodique de capacité pour les installations
 photovoltaïques
 
-1 L’office fixe chaque année l’augmentation de capacité pour les installations photo-
+1 L’OFEN20 fixe chaque année l’augmentation de capacité pour les installations
 
-voltaïques en vue d’un accroissement continu. Il évalue l’évolution des coûts, les
-hausses supplémentaires de coûts liées aux augmentations de capacité et la différence par rapport au montant maximal du supplément visé à l’art. 7a, al. 4, let. b, de la
-loi.
+photovoltaïques en vue d’un accroissement continu. Il évalue l’évolution des coûts,
+les hausses supplémentaires de coûts liées aux augmentations de capacité et la
+différence par rapport au montant maximal du supplément visé à l’art. 7a, al. 4,
+let. b, de la loi.
 2 Les coûts non couverts au sens de l’art. 7a, al. 4, let. b, de la loi correspondent à la
 différence entre les coûts de revient des nouvelles installations et le prix du marché
 de l’électricité selon l’art. 3j, al. 2.
@@ -541,10 +550,26 @@ projet peut s’intégrer dans l’augmentation de capacité visée à l’art. 
 la loi, ou dans la somme maximale des suppléments visés à l’art. 7a, al. 4, de la loi.
 La société nationale du réseau de transport notifie le résultat de son examen au
 requérant au moyen d’une décision.
+
+19
+20
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6125).
+Nouvelle expression selon le ch. I de de l’O du 10 juin 2011, en vigueur depuis le
+1er août 2011 (RO 2011 3477). Il a été tenu compte de cette mod. dans tout le
+présent texte.
+
+730.01
+
+Ordonnance
+
 4 S’il
 
 apparaît que la somme des rémunérations va vraisemblablement atteindre
-l’augmentation de capacité ou le plafond des suppléments, l’office communique à la
+l’augmentation de capacité ou le plafond des suppléments, l’OFEN communique à la
 société nationale du réseau de transport qu’elle ne doit plus rendre de décisions.
 
 5 La date d’annonce d’un projet est déterminante pour sa prise en compte. Si tous les
@@ -555,17 +580,10 @@ importante.
 6 Les projets non pris en compte sont inscrits dans une liste d’attente, établie selon
 
 leur date d’annonce.
-7 Si l’office arrête une nouvelle augmentation de capacité ou si le prix du marché se
+7 Si l’OFEN arrête une nouvelle augmentation de capacité ou si le prix du marché se
 
 modifie, la société nationale du réseau de transport prend d’abord en compte les
 projets inscrits sur la liste d’attente, en fonction de leur date d’annonce.
-
-8
-
-730.01
-
-Ordonnance
-
 Art. 3h
 
 Notification obligatoire, mise en service
@@ -601,6 +619,12 @@ dans les 30 jours si les conditions techniques permettant d’injecter l’élec
 produite par la nouvelle installation sont remplies, ou dans quel délai elles le seront
 vraisemblablement.
 
+9
+
+730.01
+
+Energie
+
 Section 3
 
 Supplément pour la prise en charge d’électricité
@@ -609,7 +633,7 @@ Art. 3j
 
 Détermination du montant, prélèvement et versement du supplément
 
-1 L’office fixe chaque année, à l’avance:
+1 L’OFEN fixe chaque année, à l’avance:
 
 a.
 
@@ -624,15 +648,9 @@ la répartition des suppléments au sens de l’art. 15b, al. 4, de la loi entre
 coûts visés à l’art. 15b, al. 1, let. b et c de la loi, les coûts visés à l’art. 28a de
 la loi ainsi que les coûts d’exécution.
 
-9
-
-730.01
-
-Energie
-
 2 Le prix du marché est la moyenne, pondérée en fonction des volumes, des prix spot
 
-de l’électricité négociés quotidiennement en bourse pour le marché suisse. L’office
+de l’électricité négociés quotidiennement en bourse pour le marché suisse. L’OFEN
 le calcule et le publie tous les trois mois pour le trimestre en cours, sur la base des
 données du trimestre précédent.
 3 La société nationale d’exploitation du réseau prélève le supplément auprès des
@@ -672,15 +690,17 @@ Demande de restitution
 restitution de la part du supplément qui dépasse 3 % de ses coûts d’électricité.
 2 La demande doit comporter au moins les indications ci-après:
 
-18
-
 10
+
+730.01
+
+Ordonnance
 
 a.
 
 le montant de la valeur ajoutée brute d’après les comptes du dernier exercice
 plein; ces comptes doivent correspondre aux principes des recommandations
-Swiss GAAP RPC18 ou d’une norme de comptabilité internationale reconnue;
+Swiss GAAP RPC21 ou d’une norme de comptabilité internationale reconnue;
 
 b.
 
@@ -692,23 +712,16 @@ c.
 
 les coûts d’électricité figurant dans les comptes du dernier exercice plein;
 
-Version du 1er janvier 2007; Verlag SKV, Hans-Huber-Strasse 4, case postale 687,
-8027 Zurich; verlagskv@kvschweiz.ch
-
-730.01
-
-Ordonnance
-
 d.
 
 la quantité d’électricité soutirée pendant cette période et le montant du supplément payé en vertu de l’art. 15b, al. 3, de la loi.
 
 3 Les gros consommateurs qui ne répondent pas aux exigences de la révision ordi-
 
-naire selon l’art. 727, al. 1, ch. 1, du code des obligations19 peuvent calculer la
+naire selon l’art. 727, al. 1, ch. 1, du code des obligations22 peuvent calculer la
 valeur ajoutée brute d’après les déclarations de la taxe sur la valeur ajoutée relatives
 au dernier exercice plein. La confirmation d’un expert agréé n’est pas requise.
-4 La demande de restitution doit être présentée à l’office pour le 30 juin de l’année
+4 La demande de restitution doit être présentée à l’OFEN pour le 30 juin de l’année
 
 suivante.
 Art. 3m
@@ -737,6 +750,10 @@ Cas de rigueur
 
 Tout consommateur final dont les coûts d’électricité atteignent au moins 8 % de la
 valeur ajoutée brute est assimilé à un gros consommateur s’il établit:
+
+21
+22
+
 a.
 
 qu’il est soumis à la concurrence; et
@@ -745,21 +762,9 @@ b.
 
 que son lieu d’implantation le désavantage par rapport à ses concurrents
 directs en Suisse dont les suppléments sont limités, ou par rapport à la
-concurrence étrangère; dans ce dernier cas, le désavantage lié au lieu
-d’implantation devra ressortir des prix du courant équivalent indiqués à titre
-de référence.
 
-Art. 3o
-
-Décompte et intérêts
-
-Si l’office approuve la demande de restitution, la société nationale du réseau de
-transport établit le décompte des suppléments payés en trop. Ceux-ci sont porteurs
-d’intérêts au taux usuel du marché pour les placements sans risque dès la fin de
-l’exercice.
-
-19
-
+Version du 1er janvier 2007; Verlag SKV, Hans-Huber-Strasse 4, case postale 687,
+8027 Zurich; verlagskv@kvschweiz.ch
 RS 220
 
 11
@@ -767,6 +772,18 @@ RS 220
 730.01
 
 Energie
+
+concurrence étrangère; dans ce dernier cas, le désavantage lié au lieu
+d’implantation devra ressortir des prix du courant équivalent indiqués à titre
+de référence.
+Art. 3o
+
+Décompte et intérêts
+
+Si l’OFEN approuve la demande de restitution, la société nationale du réseau de
+transport établit le décompte des suppléments payés en trop. Ceux-ci sont porteurs
+d’intérêts au taux usuel du marché pour les placements sans risque dès la fin de
+l’exercice.
 
 Section 5
 
@@ -783,7 +800,8 @@ Art. 3q
 
 Rapport
 
-La société nationale du réseau de transport doit présenter un rapport à l’office trimestriellement au sujet des points suivants:
+La société nationale du réseau de transport doit présenter un rapport à l’OFEN
+trimestriellement au sujet des points suivants:
 a.
 
 l’administration du fonds selon l’art. 3k;
@@ -804,7 +822,7 @@ Appels d’offres
 
 1
 
-L’office lance chaque année des appels d’offres publics pour la mise en œuvre de
+L’OFEN lance chaque année des appels d’offres publics pour la mise en œuvre de
 mesures d’efficacité temporaires; les organismes privés ou publics qui proposent des
 programmes d’efficacité peuvent y participer.
 
@@ -812,14 +830,20 @@ programmes d’efficacité peuvent y participer.
 coût-utilité possible, en particulier la consommation d’électricité des bâtiments, des
 véhicules et des appareils ou celle des entreprises industrielles et de services, tout en
 contribuant au mieux à accélérer le délai de commercialisation des nouvelles technologies.
-3 L’office peut associer les cantons et des organisations privées à l’exécution.
+3 L’OFEN peut associer les cantons et des organisations privées à l’exécution.
+
+12
+
+730.01
+
+Ordonnance
 
 Art. 5
 
 Détermination du supplément destiné à financer les coûts visés à
 l’art. 15b, al. 1, let. b, de la loi
 
-1 L’office fixe à l’avance chaque année le supplément aux coûts de transport des
+1 L’OFEN fixe à l’avance chaque année le supplément aux coûts de transport des
 
 réseaux à haute tension destiné au financement des coûts visés à l’art. 15b, al. 1,
 let. b, de la loi. Il prend en compte les coûts prévisibles du subventionnement de
@@ -831,13 +855,7 @@ le supplément auprès des gestionnaires de réseau.
 
 déposés portent intérêts au taux usuel du marché pour les placements sans risque.
 
-12
-
-730.01
-
-Ordonnance
-
-Chapitre 2b20
+Chapitre 2b23
 Passage au modèle visé à l’art. 7a de la loi et abandon de ce modèle
 Art. 6
 1 Le groupe-bilan pour les énergies renouvelables est tenu de reprendre et de rétri-
@@ -861,23 +879,8 @@ l’année civile aux groupes-bilan concernés.
 
 s’appuie sur les coûts de revient au cours de l’année de construction.
 
-Chapitre 2c21
+23
 
-Commission
-
-Art. 6a
-1 Le département nomme une commission réunissant des représentants de la Confé-
-
-dération, des cantons, du secteur de l’énergie et des producteurs.
-2 La commission conseille l’office sur les questions relatives aux conditions de
-
-raccordement visées aux art. 7, 7a et 28a de la loi. Le département règle les modalités.
-
-20
-21
-
-Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 
@@ -886,6 +889,18 @@ Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisio
 730.01
 
 Energie
+
+Chapitre 2c24
+
+Commission
+
+Art. 6a
+1 Le DETEC nomme une commission réunissant des représentants de la Confédéra-
+
+tion, des cantons, du secteur de l’énergie et des producteurs.
+2 La commission conseille l’OFEN sur les questions relatives aux conditions de
+
+raccordement visées aux art. 7, 7a et 28a de la loi. Le DETEC règle les modalités.
 
 Chapitre 3
 
@@ -897,10 +912,10 @@ Procédure d’expertise énergétique
 
 1 Les installations, véhicules et appareils fabriqués en série figurant dans les appen-
 
-dices et dont la consommation d’énergie n’est pas négligeable sont soumis à la procédure d’expertise énergétique.22
-2 Le département peut, en se conformant aux normes internationales harmonisées, et,
+dices et dont la consommation d’énergie n’est pas négligeable sont soumis à la procédure d’expertise énergétique.25
+2 Le DETEC peut, en se conformant aux normes internationales harmonisées, et, le
 
-le cas échéant, aux normes nationales, et après consultation des organismes professionnels reconnus, fixer:23
+cas échéant, aux normes nationales, et après consultation des organismes professionnels reconnus, fixer:26
 a.
 
 les valeurs de consommation à déterminer pour chaque mode de fonctionnement;
@@ -929,8 +944,25 @@ les contrôles incombant aux autorités cantonales et fédérales.
 3 Pour chaque expertise, les services compétents rédigent un rapport (al. 2, let. e) à
 
 l’adresse du requérant.
-Art. 824
-Art. 925
+
+24
+25
+26
+
+14
+
+Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4709).
+
+730.01
+
+Ordonnance
+
+Art. 827
+Art. 928
 Art. 10
 
 Exigences applicables à la mise en circulation
@@ -938,35 +970,11 @@ Exigences applicables à la mise en circulation
 1 Les
 
 exigences relatives à l’efficacité énergétique et à la mise en circulation
-d’installations et d’appareils sont fixées dans les appendices 2.1 à 2.11.26
+d’installations et d’appareils sont fixées dans les appendices 2.1 à 2.11.29
 
 2 Quiconque
 
-met en circulation les installations et appareils visés aux appendices 2.1 à 2.11 doit:27
-
-22
-23
-24
-25
-26
-27
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4709).
-Abrogé par le ch. I de l’O du 10 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 4709).
-Abrogé par le ch. I de l’O du 24 juin 2009, avec effet au 1er janv. 2010 (RO 2009 3473).
-Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 3473).
-Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 3473).
-
-730.01
-
-Ordonnance
-
+met en circulation les installations et appareils visés aux appendices 2.1 à 2.11 doit:30
 a.
 
 pouvoir présenter une déclaration de conformité attestant que les exigences
@@ -974,7 +982,7 @@ fixées dans les appendices sont remplies;
 
 b.
 
-tenir à disposition la documentation technique permettant à l’office de vérifier si les exigences fixées dans les appendices sont remplies.
+tenir à disposition la documentation technique permettant à l’OFEN de vérifier si les exigences fixées dans les appendices sont remplies.
 
 3 La déclaration de conformité et la documentation technique doivent être formulées
 
@@ -985,7 +993,7 @@ donnés dans une langue officielle ou en anglais.
 présentées pendant une période de dix ans suivant la production de l’installation ou
 de l’appareil. En cas de fabrication en série, le délai commence à courir au moment
 de la production du dernier exemplaire.
-Art. 1128
+Art. 1131
 
 Indications sur la consommation de carburant, les émissions de CO2,
 l’information sur le filtre à particules et les propriétés des appareils
@@ -994,6 +1002,13 @@ l’information sur le filtre à particules et les propriétés des appareils
 
 reils soumis à la procédure d’expertise énergétique en vertu de l’art. 7, al. 1, doit en
 indiquer la consommation d’énergie. Doivent être indiqués en outre:
+
+27
+28
+29
+30
+31
+
 a.
 
 les émissions de CO2 pour les automobiles et la présence ou non d’un filtre à
@@ -1014,6 +1029,20 @@ d.
 pour les machines lavantes-séchantes domestiques combinées, l’efficacité de
 lavage.
 
+Abrogé par le ch. I de l’O du 10 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 4709).
+Abrogé par le ch. I de l’O du 24 juin 2009, avec effet au 1er janv. 2010 (RO 2009 3473).
+Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 3473).
+Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 3473).
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2411).
+
+15
+
+730.01
+
+Energie
+
 2 Les
 
 indications doivent renseigner de façon uniforme et comparable sur la
@@ -1024,17 +1053,7 @@ mode de fonctionnement. Les valeurs indiquées sont réputées comparables lorsq
 
 avec celles qui proviennent de Suisse (art. 21a, al. 2).
 
-28
-
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2411).
-
-15
-
-730.01
-
-Energie
-
-Chapitre 3a29
+Chapitre 3a32
 
 Bâtiment
 
@@ -1050,7 +1069,7 @@ mesure du possible, être harmonisées entre les cantons ou avec la Confédérat
 exigences de la directive du 2 juillet 2007 sur les mesures librement consenties en
 vue de réduire la consommation d’énergie et les émissions de CO2 ou qu’un gros
 consommateur s’engage envers la Confédération à réduire ses émissions de CO2
-conformément à la loi sur le CO2, l’office réalise les audits et le monitoring.
+conformément à la loi sur le CO2, l’OFEN réalise les audits et le monitoring.
 4 Sont en particulier réputées rénovations d’envergure au sens de l’art. 9, al. 3, let. d,
 
 de la loi:
@@ -1065,7 +1084,7 @@ le décompte est effectué par bâtiment et que l’enveloppe d’un ou de plusi
 
 Chapitre 4
 Promotion, couverture des risques et indemnisation de mesures
-d’assainissement dans le cas de centrales hydroélectriques30
+d’assainissement dans le cas de centrales hydroélectriques33
 Section 1
 Mesures
 Art. 12
@@ -1077,17 +1096,10 @@ Information et conseils
 lorsqu’ils organisent des manifestations et élaborent des publications dans un but
 d’information et de conseil. Ce soutien implique que les efforts s’inscrivent dans la
 ligne de la politique énergétique de la Confédération et des cantons.
-Conjointement avec les cantons et les organisations privées concernées, l’office
-élabore des instruments d’exécution de la loi et de la présente ordonnance, notamment des recommandations précisant:
-a.
-
-29
-30
+32
+33
 
 16
-
-comment calculer et fixer la rétribution due pour l’énergie injectée (art. 7,
-al. 1 et 2, 7a, al. 2, et 28a, al. 1, LEne);
 
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
@@ -1098,12 +1110,20 @@ Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 4 mai 2011, en vigueur 
 
 Ordonnance
 
+Conjointement avec les cantons et les organisations privées concernées, l’OFEN
+élabore des instruments d’exécution de la loi et de la présente ordonnance, notamment des recommandations précisant:
+a.
+
+comment calculer et fixer la rétribution due pour l’énergie injectée (art. 7,
+al. 1 et 2, 7a, al. 2, et 28a, al. 1, LEne);
+
 b.
+
+les conditions de raccordement des producteurs d’énergie visés aux art. 7, 7a
+et 28a de la loi.34
 
 Art. 13
 
-les conditions de raccordement des producteurs d’énergie visés aux art. 7, 7a
-et 28a de la loi.31
 Formation et perfectionnement
 
 1 La formation et le perfectionnement des personnes chargées de tâches liées à la loi
@@ -1117,9 +1137,9 @@ qui relèvent de la loi et de la présente ordonnance;
 b.
 
 au moyen d’activités (p. ex. cours, séminaires spécialisés) mises sur pied par
-l’office.
+l’OFEN.
 
-2 L’office soutien, conjointement avec les cantons, les associations et les instituts
+2 L’OFEN soutien, conjointement avec les cantons, les associations et les instituts
 
 spécialisés à tous les échelons, la formation et le perfectionnement des spécialistes
 de l’énergie, notamment par les moyens suivants:
@@ -1148,10 +1168,14 @@ Recherche, développement et démonstration
 
 1 L’encouragement de la recherche fondamentale, de la recherche appliquée et du
 
-développement initial de nouvelles technologies dans le cadre de programmes pluriannuels est régi par les art. 23 à 25 de la loi du 7 octobre 1983 sur la recherche32.
+développement initial de nouvelles technologies dans le cadre de programmes pluriannuels est régi par les art. 23 à 25 de la loi du 7 octobre 1983 sur la recherche35.
 2 Les installations pilotes et de démonstration ainsi que les projets pilotes et de
 
 démonstration dans le domaine de l’énergie bénéficient, après consultation du canton concerné, d’un soutien:
+
+34
+35
+
 a.
 
 lorsqu’ils favorisent l’utilisation économe et rationnelle de l’énergie ou le
@@ -1161,6 +1185,16 @@ b.
 
 lorsque le potentiel d’application et les probabilités de succès du projet sont
 suffisamment importants;
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
+en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
+RS 420.1
+
+17
+
+730.01
+
+Energie
 
 c.
 
@@ -1173,18 +1207,6 @@ lorsque les résultats obtenus sont accessibles au public et communiqués aux
 milieux intéressés.
 
 3 L’al. 2 est applicable par analogie au soutien d’analyses et d’essais sur le terrain.
-31
-32
-
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
-en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
-RS 420.1
-
-17
-
-730.01
-
-Energie
 
 Art. 15
 
@@ -1249,8 +1271,14 @@ Les aides financières liées à un objet sont accordées pour des mesures selon
 de la loi lorsqu’un projet répond aux exigences de l’art. 15 et:
 a.
 
+18
+
 que sa réalisation est d’intérêt national et d’une grande importance pour la
 politique énergétique de la Confédération, ou
+
+730.01
+
+Ordonnance
 
 b.
 
@@ -1264,12 +1292,6 @@ Contributions globales
 
 visant à soutenir les mesures conformes à l’art. 13 de la loi, lorsque le canton en
 question:
-18
-
-730.01
-
-Ordonnance
-
 a.
 
 possède une base légale pour le soutien d’au moins une mesure conforme à
@@ -1283,14 +1305,14 @@ c.
 
 ne soumet pas l’autorisation des mesures selon l’art. 13 de la loi à des conditions exagérément sévères.
 
-2 …33
+2 …36
 3 Des contributions globales sont également accordées aux cantons qui s’associent à
 
 d’autres dans l’exécution d’un programme commun.
-4 Les cantons adressent à l’office, pour le 31 mars de l’année suivante, un rapport
+4 Les cantons adressent à l’OFEN, pour le 31 mars de l’année suivante, un rapport
 
 relatif à l’exécution de leur programme, qui donne des renseignements appropriés
-sur:34
+sur:37
 a.
 
 les économies d’énergie attendues et réalisées grâce au programme ainsi que
@@ -1312,11 +1334,9 @@ d.
 
 les moyens financiers non utilisés ainsi que le solde éventuel de la contribution fédérale à reporter sur l’année suivante.
 
-5 Si l’office le demande, la documentation relative au rapport doit être mise à sa dis-
+5 Si l’OFEN le demande, la documentation relative au rapport doit être mise à sa disposition.
 
-position.
-
-Section 2a35 Couverture des risques
+Section 2a38 Couverture des risques
 Art. 17a
 
 Principe
@@ -1324,16 +1344,9 @@ Principe
 1 Une caution peut être accordée pour la couverture des risques d’une installation
 
 géothermique si celle-ci remplit les exigences fixées dans l’appendice 1.6.
-2 La société nationale du réseau de transport verse la caution si les forages et les
-
-essais visés à l’appendice 1.6 sont qualifiés d’échec total ou partiel.
-3 L’office est chargé de définir les exigences minimales spécifiques par voie de
-
-directives.
-
-33
-34
-35
+36
+37
+38
 
 Abrogé par le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
@@ -1344,16 +1357,23 @@ vigueur le 1er mai 2008 (RO 2008 1223).
 19
 
 730.01
-Art. 17b
 
 Energie
+
+2 La société nationale du réseau de transport verse la caution si les forages et les
+
+essais visés à l’appendice 1.6 sont qualifiés d’échec total ou partiel.
+3 L’OFEN est chargé de définir les exigences minimales spécifiques par voie de
+
+directives.
+Art. 17b
 
 Procédure, obligations d’annoncer
 
 1 Le requérant doit déposer sa demande de caution pour la couverture des risques
 
 auprès de la société nationale du réseau de transport.
-2 L’office institue un groupe d’experts pour examiner la demande adressée à la
+2 L’OFEN institue un groupe d’experts pour examiner la demande adressée à la
 
 société nationale du réseau de transport et pour accompagner le projet. Le groupe
 peut faire appel à d’autres experts pour l’exécution de ses tâches.
@@ -1364,13 +1384,13 @@ d’experts sont régies par l’appendice 1.6.
 
 4 La société nationale du réseau de transport est tenue d’annoncer immédiatement à
 
-l’office les demandes d’octroi d’une caution pour la couverture des risques, les
+l’OFEN les demandes d’octroi d’une caution pour la couverture des risques, les
 obligations et les pertes nées de tels cautionnements ainsi que les installations réalisées.
 Art. 17c
 
 Supplément pour pertes liées aux cautions
 
-1 L’office fixe chaque année à l’avance le supplément sur les coûts de transport des
+1 L’OFEN fixe chaque année à l’avance le supplément sur les coûts de transport des
 
 réseaux à haute tension perçu en vertu de l’art. 15b, al. 1, let. c, de la loi. Il prend en
 compte les installations prévues ou réalisées pour l’exploitation de la géothermie
@@ -1383,7 +1403,7 @@ tionnaires de réseau au moins une fois par trimestre.
 vent sont porteurs d’intérêts aux conditions usuelles du marché pour les placements
 sans risque.
 
-Section 2b36
+Section 2b39
 Indemnisation de mesures d’assainissement dans le cas de centrales
 hydroélectriques
 Art. 17d
@@ -1392,15 +1412,10 @@ Procédure
 
 1 Pour des mesures prises en vertu de l’art. 83a de la loi fédérale du 24 janvier 1991
 
-sur la protection des eaux (LEaux)37 ou selon l’art. 10 de la loi fédérale du 21 juin
-1991 sur la pêche (LFSP)38, le détenteur d’une centrale hydroélectrique peut adresser une demande de remboursement des coûts à l’autorité cantonale compétente.
-Cette demande doit être présentée avant le début des travaux de construction ou la
-préparation d’acquisitions d’une certaine importance (art. 26, al. 1, de la LF du
-5 oct. 1990 sur les aides financières et les indemnités, LSu39). Les conditions requises sont régies par l’appendice 1.7, ch. 1.
-36
-37
-38
-39
+sur la protection des eaux (LEaux)40 ou selon l’art. 10 de la loi fédérale du 21 juin
+1991 sur la pêche (LFSP)41, le détenteur d’une centrale hydroélectrique peut adres39
+40
+41
 
 20
 
@@ -1408,12 +1423,15 @@ Introduite par le ch. 2 de l’annexe à l’O du 4 mai 2011, en vigueur depuis 
 1er juin 2011 (RO 2011 1955).
 RS 814.20
 RS 923.0
-RS 616.1
 
 730.01
 
 Ordonnance
 
+ser une demande de remboursement des coûts à l’autorité cantonale compétente.
+Cette demande doit être présentée avant le début des travaux de construction ou la
+préparation d’acquisitions d’une certaine importance (art. 26, al. 1, de la LF du
+5 oct. 1990 sur les aides financières et les indemnités, LSu42). Les conditions requises sont régies par l’appendice 1.7, ch. 1.
 2 L’autorité cantonale transmet la demande, assortie de son avis, à l’Office fédéral
 
 de l’environnement (OFEV). L’OFEV établit, d’entente avec l’autorité cantonale,
@@ -1455,6 +1473,16 @@ trimestre auprès des exploitants du réseau.
 vent sont porteurs d’intérêts aux conditions usuelles du marché pour les placements
 sans risque.
 
+42
+
+RS 616.1
+
+21
+
+730.01
+
+Energie
+
 Section 3
 
 Procédure
@@ -1467,12 +1495,6 @@ Teneur des requêtes
 
 cations et les pièces nécessaires à la vérification des conditions légales, techniques et
 économiques ainsi que des conditions d’exploitation, en particulier:
-21
-
-730.01
-
-Energie
-
 a.
 
 le nom du requérant ou de son entreprise;
@@ -1501,7 +1523,7 @@ a.
 une description du programme promotionnel cantonal et l’indication des
 bases légales correspondantes;
 
-b.40 le montant du crédit cantonal accordé ou proposé et de la contribution globale attendue de la Confédération;
+b.43 le montant du crédit cantonal accordé ou proposé et de la contribution globale attendue de la Confédération;
 c.
 
 le cercle des bénéficiaires des aides financières et la part des aides financières réservées aux mesures privées;
@@ -1516,29 +1538,24 @@ Art. 19
 
 Dépôt des requêtes et avis des cantons
 
-1 Les requêtes financières liées à un objet doivent être présentées à l’office au moins
+1 Les requêtes financières liées à un objet doivent être présentées à l’OFEN au moins
 
 deux mois avant la mise en chantier ou l’exécution du projet.
-2 Les requêtes relatives aux contributions globales sont à adresser à l’office au plus
+2 Les requêtes relatives aux contributions globales sont à adresser à l’OFEN au plus
 
 tard pour le 31 octobre de l’année précédente.
 3 Lorsqu’une requête financière liée à un objet revêt une certaine signification politi-
 
-que ou technique pour les cantons, l’office la soumet au canton concerné pour avis.
+que ou technique pour les cantons, l’OFEN la soumet au canton concerné pour avis.
 Art. 20
 
 Décision
 
-1 L’office statue, généralement par une décision, sur les requêtes d’aides financières
+1 L’OFEN statue, généralement par une décision, sur les requêtes d’aides financières
 
 liées à un objet et sur les requêtes relatives aux contributions globales dans un délai
 de deux mois après réception des documents complets. Il n’existe aucun droit subjectif à une aide financière liée à un objet ni à une contribution globale.
-2 Pour l’examen des requêtes d’aides financières liées à un objet et des requêtes
-
-relatives aux contributions globales, l’office peut créer une commission consultative
-et faire appel à des experts.
-
-40
+43
 
 22
 
@@ -1548,15 +1565,19 @@ Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
 
 Ordonnance
 
+2 Pour l’examen des requêtes d’aides financières liées à un objet et des requêtes
+
+relatives aux contributions globales, l’OFEN peut créer une commission consultative
+et faire appel à des experts.
 3 La décision précise les particularités du programme promotionnel ou du projet à
 
 soutenir et fixe les conditions et les charges auxquelles elle est liée. Elle fixe la
 forme de l’aide financière, son taux, le montant maximal, les éventuels coûts imputables, le terme de paiement ainsi que les modalités éventuelles touchant les intérêts
 et le remboursement.
-4 L’office notifie la décision au requérant et en informe les cantons lorsqu’il s’agit
+4 L’OFEN notifie la décision au requérant et en informe les cantons lorsqu’il s’agit
 
 d’une requête relative à une aide financière liée à un objet.
-5 L’office établit une vue d’ensemble des contributions accordées et des versements
+5 L’OFEN établit une vue d’ensemble des contributions accordées et des versements
 
 effectués.
 
@@ -1568,18 +1589,18 @@ Art. 21
 
 Exécution
 
-1 Les cantons exécutent l’art. 11a avec l’assistance de l’office.41
+1 Les cantons exécutent l’art. 11a avec l’assistance de l’OFEN.44
 2
 
-L’office exécute les autres dispositions de la présente ordonnance. Dans la mesure
+L’OFEN exécute les autres dispositions de la présente ordonnance. Dans la mesure
 du possible, l’exécution des art. 7 à 11 est intégrée aux procédures d’expertise et aux
 mesures exigées pour la commercialisation des installations, des véhicules et des
 appareils. Ce sont en particulier les dispositions relatives aux gaz d’échappement des
 installations et des véhicules.
 
-3 Les cantons et l’office coordonnent l’exécution.
+3 Les cantons et l’OFEN coordonnent l’exécution.
 
-Art. 21a42
+Art. 21a45
 
 Laboratoires d’essai et d’évaluation de la conformité
 
@@ -1588,7 +1609,7 @@ Laboratoires d’essai et d’évaluation de la conformité
 ou des attestations doivent:
 a.
 
-être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation43;
+être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation46;
 
 b.
 
@@ -1601,18 +1622,10 @@ c.
 2 Quiconque se fonde sur des documents émanant d’un laboratoire autre que ceux
 
 visés à l’al. 1 doit rendre vraisemblable que les méthodes appliquées par ledit laboratoire et ses qualifications satisfont aux exigences suisses (art. 18, al. 2, LETC).
-Art. 22
 
-Contrôles subséquents et mesures
-
-1
-
-L’office contrôle si le marquage de l’électricité, le calcul, le remboursement et
-le report des coûts, de même que les installations et appareils mis en circulation,
-
-41
-42
-43
+44
+45
+46
 
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
 en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
@@ -1623,25 +1636,33 @@ RS 946.512
 23
 
 730.01
+Art. 22
 
 Energie
 
+Contrôles subséquents et mesures
+
+1
+
+L’OFEN contrôle si le marquage de l’électricité, le calcul, le remboursement et
+le report des coûts, de même que les installations et appareils mis en circulation,
 sont conformes à la présente ordonnance. A cet effet, il effectue des contrôles par
 échantillonnage et il examine la situation lorsqu’il y a des présomptions fondées
-d’irrégularités.44
-2 L’office est habilité en particulier à exiger les documents et informations nécessai-
+d’irrégularités.47
+
+2 L’OFEN est habilité en particulier à exiger les documents et informations nécessai-
 
 res ainsi qu’à prélever des échantillons et à organiser des contrôles en vue d’établir
 la preuve de la conformité, de contrôler les conditions de raccordement fixées pour
 les énergies fossiles et les énergies renouvelables ainsi que pour l’électricité issue
 d’agents renouvelables, et de vérifier les appels d’offres publics et la couverture des
-risques.45
+risques.48
 3 Au cas où la personne qui met en circulation les installations ou les appareils ne
 
 présenterait pas, ou ne présenterait pas dans leur intégralité, les documents exigés au
-terme du délai imparti par l’office, ce dernier peut ordonner une expertise énergétique. La personne qui a mis en circulation l’objet en cause supporte les coûts de
+terme du délai imparti par l’OFEN, ce dernier peut ordonner une expertise énergétique. La personne qui a mis en circulation l’objet en cause supporte les coûts de
 l’expertise.
-4 Lorsqu’il ressort des contrôles ou de l’expertise que les prescriptions de la présente ordonnance ont été violées, l’office décide des mesures appropriées. Il peut
+4 Lorsqu’il ressort des contrôles ou de l’expertise que les prescriptions de la présente ordonnance ont été violées, l’OFEN décide des mesures appropriées. Il peut
 interdire d’autres mises en circulation, ordonner le retrait, la mise sous séquestre ou
 la confiscation et publier les mesures ordonnées.
 
@@ -1649,28 +1670,21 @@ Art. 23
 
 Organisations privées
 
-Lorsque la présente ordonnance n’en dispose pas autrement, les organisations privées auxquelles il est fait appel en vertu de la loi et de la présente ordonnance doivent se financer elles-mêmes. Dans le cadre de ses compétences d’exécution, l’office
-peut assumer entièrement ou partiellement les coûts de certaines tâches convenues.
-Il applique les tarifs établis par la Confédération pour les experts et les mandataires.46
+Lorsque la présente ordonnance n’en dispose pas autrement, les organisations privées auxquelles il est fait appel en vertu de la loi et de la présente ordonnance doivent se financer elles-mêmes. Dans le cadre de ses compétences d’exécution,
+l’OFEN peut assumer entièrement ou partiellement les coûts de certaines tâches
+convenues. Il applique les tarifs établis par la Confédération pour les experts et les
+mandataires.49
 2 La collaboration avec des organisations privées doit apporter à la Confédération et
 
 aux cantons des avantages techniques et financiers de même qu’un gain de temps,
 par rapport à une exécution conventionnelle.
-3 L’office exerce la surveillance; il coordonne les activités des organisations privées
+3 L’OFEN exerce la surveillance; il coordonne les activités des organisations privées
 
 au bénéfice d’un mandat.
-Art. 24
 
-Contenu du mandat de prestations
-
-1 Par le mandat de prestations, le département attribue à une organisation selon
-
-l’art. 23, après consultation des cantons, des objectifs ou des programmes spécifiques, ou encore, des tâches particulières s’appliquant à un domaine précis.
-2 Le mandat de prestations doit en particulier définir:
-
-44
-45
-46
+47
+48
+49
 
 24
 
@@ -1684,6 +1698,16 @@ en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 730.01
 
 Ordonnance
+
+Art. 24
+
+Contenu du mandat de prestations
+
+1 Par le mandat de prestations, le DETEC attribue à une organisation selon l’art. 23,
+
+après consultation des cantons, des objectifs ou des programmes spécifiques, ou
+encore, des tâches particulières s’appliquant à un domaine précis.
+2 Le mandat de prestations doit en particulier définir:
 
 a.
 
@@ -1710,7 +1734,7 @@ ainsi que la méthode applicable;
 f.
 
 le contenu, l’étendue , la forme et le calendrier des rapports à adresser au
-département;
+DETEC;
 
 g.
 
@@ -1721,9 +1745,9 @@ Art. 25
 Expertise, modifications et sanctions en cas de non-accomplissement
 du mandat de prestations
 
-1 Le département examine tous les deux ans le degré de conformité aux objectifs et
+1 Le DETEC examine tous les deux ans le degré de conformité aux objectifs et les
 
-les prestations fournies.
+prestations fournies.
 2 Lorsqu’il examine le degré de conformité aux objectifs, il tient compte de la situa-
 
 tion conjoncturelle, de l’évolution des prix et de l’effet d’autres mesures.
@@ -1731,24 +1755,20 @@ tion conjoncturelle, de l’évolution des prix et de l’effet d’autres mesur
 
 tions, en particulier des objectifs et des délais fixés, en cas de modifications importantes, échappant à leur responsabilité, par rapport aux conditions générales selon
 l’al. 2.
-4 Si le département constate que, pour des motifs relevant de la responsabilité des
+4 Si le DETEC constate que, pour des motifs relevant de la responsabilité des orga-
 
-organisations privées mandatées, les objectifs du mandat de prestations ne peuvent
-pas être atteints dans les délais, il peut résilier avec effet immédiat le contrat de
-prestations après un avertissement écrit resté sans effet.
+nisations privées mandatées, les objectifs du mandat de prestations ne peuvent pas
+être atteints dans les délais, il peut résilier avec effet immédiat le contrat de prestations après un avertissement écrit resté sans effet.
 Art. 26
 
 Analyse des effets
 
-1 …47
-2 L’office peut attribuer des mandats à des tiers dans le cadre de l’analyse des effets
+1 …50
+2 L’OFEN peut attribuer des mandats à des tiers dans le cadre de l’analyse des effets
 
 des mesures prévues par la loi et ses dispositions d’exécution.
-3 Les cantons, les communes et les autres intéressés libèrent les données et les
 
-documents nécessaires à cette analyse.
-
-47
+50
 
 Abrogé par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité, avec effet au 1er janv. 2009 (RO 2008 1223).
@@ -1759,40 +1779,37 @@ Abrogé par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionn
 
 Energie
 
+3 Les cantons, les communes et les autres intéressés libèrent les données et les
+
+documents nécessaires à cette analyse.
+
 Chapitre 6
 
-Dispositions pénales48
+Dispositions pénales51
 
-Art. 2749
-Art. 2850
+Art. 2752
+Art. 2853
 
-…51
+…54
 
 Sera puni conformément à l’art. 28 de la loi quiconque aura, intentionnellement ou
-par négligence:52
+par négligence:55
 a.
 
 mis en circulation de façon illicite des installations et des appareils (art. 10);
 
-b.53
-
-négligé d’indiquer ou indiqué de façon illicite (art. 11):
+b.56 négligé d’indiquer ou indiqué de façon illicite (art. 11):
 1. pour les installations, les véhicules et les appareils, la consommation
 d’énergie,
 2. pour les automobiles, en sus du ch. 1, les émissions de CO2 et les données concernant le filtre à particules pour le carburant diesel,
 3. pour les appareils mentionnés à l’art. 11, al. 1, let. b à d, en sus du ch. 1,
 les effets qui y sont mentionnés;
-
-c.54 négligé de remplir l’obligation de marquage (art. 1a);
-d.55 négligé de remplir l’obligation d’information (art. 1b);
-e.56 violé les prescriptions relatives à l’attestation d’origine (art. 1d);
-f.57 fourni, lors de la procédure d’annonce ou de décision, des indications incorrectes ou incomplètes qui étaient essentielles pour l’évaluation du projet
+c.57 négligé de remplir l’obligation de marquage (art. 1a);
+d.58 négligé de remplir l’obligation d’information (art. 1b);
+e.59 violé les prescriptions relatives à l’attestation d’origine (art. 1d);
+f.60 fourni, lors de la procédure d’annonce ou de décision, des indications incorrectes ou incomplètes qui étaient essentielles pour l’évaluation du projet
 (art. 3g et 17b);
-g.58 violé une obligation d’annoncer (art. 1f, 3p et art. 17b, al. 4).
 
-48
-49
-50
 51
 52
 53
@@ -1801,6 +1818,8 @@ g.58 violé une obligation d’annoncer (art. 1f, 3p et art. 17b, al. 4).
 56
 57
 58
+59
+60
 
 26
 
@@ -1822,38 +1841,36 @@ Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisi
 électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
-Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 
 730.01
 
 Ordonnance
 
-Art. 28a59
+g.61 violé une obligation d’annoncer (art. 1f, 3p et art. 17b, al. 4).
+Art. 28a62
 
 Modification des appendices 1.1 à 1.6
 
-Le département peut adapter les appendices 1.1 à 1.6 à l’évolution technique et
-économique.
+Le DETEC peut adapter les appendices 1.1 à 1.6 à l’évolution technique et économique.
 
 Chapitre 7
 
 Dispositions finales
 
-Art. 2960
+Art. 2963
 
 Dispositions transitoires concernant la modification du 14 mars 2008
 
 1 Les art. 1, let. a à f et h, 2 à 5 et 5a, al. 1, de l’ordonnance sur l’énergie, dans sa
 
-version du 7 décembre 199861, ainsi que les art. 1d, al. 2, 6 et 7, 1g, 3b, al. 2, 3k
+version du 7 décembre 199864, ainsi que les art. 1d, al. 2, 6 et 7, 1g, 3b, al. 2, 3k
 et 3q de la présente ordonnance s’appliquent par analogie aux contrats existants
 visés à l’art. 28a, al. 1, de la loi.
 2 Pour les installations visées à l’art. 28a, al. 1, de la loi, la société nationale du
 
 réseau de transport rembourse chaque trimestre aux gestionnaires de réseau les
 surcoûts visés à l’art. 5a, al. 1, de l’ordonnance sur l’énergie, dans sa version du
-7 décembre 1998, conformément aux recommandations de l’office prévues à
+7 décembre 1998, conformément aux recommandations de l’OFEN prévues à
 l’art. 12, al. 2 de la présente ordonnance. Si les moyens financiers du fonds mentionné à l’art. 3k de la présente ordonnance ne suffisent pas pour rembourser les
 surcoûts, on procède à un versement partiel durant l’année en cours. La différence
 est versée l’année suivante.
@@ -1862,7 +1879,7 @@ est versée l’année suivante.
 s’appliquent aux installations au bénéfice de contrats existants au sens de l’art. 2,
 al. 1, de l’ordonnance sur l’énergie, dans sa version du 7 décembre 1998, qui ont été
 mises en service après le 31 décembre 2005.
-4 L’office fixera le 1er mai 2008, pour l’année 2008, les augmentations de capacité
+4 L’OFEN fixera le 1er mai 2008, pour l’année 2008, les augmentations de capacité
 
 ci-après pour les installations photovoltaïques:
 a.
@@ -1876,16 +1893,18 @@ b.
 un taux d’augmentation pour les installations pour lesquelles une décision
 positive pourra vraisemblablement être prise d’ici au 31 décembre 2008.
 
-5 L’office fixera pour la première fois au cours de la première quinzaine de septem-
+5 L’OFEN fixera pour la première fois au cours de la première quinzaine de septem-
 
 bre 2008 le supplément sur les coûts de transport des réseaux à haute tension visé à
 l’art. 3j, al. 1, l’art. 5, al. 1, et l’art. 17c, al. 1.
-
-59
-60
-
 61
+62
+63
 
+64
+
+Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
@@ -1901,12 +1920,12 @@ Energie
 
 6 La Commission de l’électricité prévue à l’art. 21 de la loi du 23 mars 2007 sur
 
-l’approvisionnement en électricité62 statue sur les litiges relatifs aux conditions de
+l’approvisionnement en électricité65 statue sur les litiges relatifs aux conditions de
 raccordement pour les installations de production d’énergie et aux suppléments sur
 les coûts de transport visés à l’art. 7 de la loi, dans sa version du 26 juin 1998, au
 sujet desquels aucune autorité cantonale de première instance n’aura encore statué
 au premier janvier 2009.
-Art. 29a63
+Art. 29a66
 
 Disposition transitoire concernant la modification du 4 mai 2011
 
@@ -1919,14 +1938,14 @@ Abrogation du droit en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance du 22 janvier 1992 sur l’énergie64;
+l’ordonnance du 22 janvier 1992 sur l’énergie67;
 
 b.
 
 l’ordonnance du 18 décembre 1995 sur la réduction de la consommation
-spécifique de carburant des automobiles65;
+spécifique de carburant des automobiles68;
 
-c.66 l’appendice 3.3, au 31 décembre 2008.
+c.69 l’appendice 3.3, au 31 décembre 2008.
 Art. 31
 
 Entrée en vigueur
@@ -1936,11 +1955,11 @@ Entrée en vigueur
 1999.
 2 L’art. 17 entre en vigueur le 1er janvier 2000.
 
-62
-63
-64
 65
 66
+67
+68
+69
 
 28
 
@@ -1956,7 +1975,7 @@ Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisi
 
 Ordonnance
 
-Appendice 1.167
+Appendice 1.170
 (art. 3, 3a, 3b, 3d, 3g, 3h et 22, al. 2)
 
 Conditions de raccordement pour les petites centrales
@@ -1988,20 +2007,20 @@ d’exploitation complètes ayant précédé la cessation de leur exploitation.
 
 1.2.2
 
-Les mesures prises en vertu de l’art. 83a LEaux68 ou de l’art. 10 LFSP69 ne
+Les mesures prises en vertu de l’art. 83a LEaux71 ou de l’art. 10 LFSP72 ne
 sont pas considérées comme de nouveaux investissements au sens de
 l’art. 3a, let. a.
 
 1.3
 
 Exigences minimales
-L’office peut définir des exigences écologiques et énergétiques minimales
+L’OFEN peut définir des exigences écologiques et énergétiques minimales
 par voie de directive.
 
-67
+70
 
-68
-69
+71
+72
 
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité (RO 2008 1223). Nouvelle teneur selon le ch. I de l’O du DETEC
@@ -2096,7 +2115,7 @@ Le bonus est calculé selon une pondération sur la base des tranches au sens
 
 Ordonnance
 
-du ch. 3.2. L’office précise dans une directive quelles mesures donnent droit
+du ch. 3.2. L’OFEN précise dans une directive quelles mesures donnent droit
 à un bonus d’aménagement des eaux. Les mesures selon l’art. 83a LEaux ou
 selon l’art. 10 LFSP ne sont pas imputables pour le bonus.
 Les centrales de dotation n’ont pas droit à ce bonus.
@@ -2246,7 +2265,7 @@ b. modifications éventuelles par rapport au ch. 5.1.
 
 Données d’exploitation
 
-L’exploitant de l’installation est tenu de donner à l’office, sur demande, la possibilité de consulter les données d’exploitation de l’installation.
+L’exploitant de l’installation est tenu de donner à l’OFEN, sur demande, la possibilité de consulter les données d’exploitation de l’installation.
 
 7
 
@@ -2263,7 +2282,7 @@ production nette visée au ch. 3.5 à partir du 1er janvier 2011 seulement.
 
 Energie
 
-Appendice 1.270
+Appendice 1.273
 (art. 3a, 3b, 3d, 3g, 3h, et 22, al. 2)
 
 Conditions de raccordement pour le photovoltaïque
@@ -2307,7 +2326,7 @@ Installations intégrées dans les constructions et qui remplissent une double
 fonction, par exemple modules photovoltaïques substitués à des tuiles ou des
 éléments de façade, modules intégrés dans les murs anti-bruit.
 
-70
+73
 
 34
 
@@ -2503,7 +2522,7 @@ c. modifications éventuelles par rapport au ch. 5.1.
 
 Données d’exploitation
 
-L’exploitant de l’installation doit fournir à l’office, sur demande, la possibilité de
+L’exploitant de l’installation doit fournir à l’OFEN, sur demande, la possibilité de
 consulter les données d’exploitation de l’installation.
 
 36
@@ -2527,7 +2546,7 @@ production nette conformément au ch. 3.4 seulement à partir du 1er janvier 201
 
 Energie
 
-Appendice 1.371
+Appendice 1.374
 (art. 3a, 3b, 3d, 3g, 3h, et 22, al. 2)
 
 Conditions de raccordement pour l’énergie éolienne
@@ -2582,7 +2601,7 @@ Au terme de ces cinq ans, la production d’électricité moyenne (rendement
 effectif) est comparée de la manière suivante au rendement de référence de
 ces installations tel que défini au ch. 3.4:
 
-71
+74
 
 38
 
@@ -2613,7 +2632,7 @@ compte tenu des caractéristiques de la Suisse comme site de référence. A cet
 2. profil d’altitude logarithmique;
 3. distribution de type Weibull avec k = 2,0;
 4. longueur de rugosité = 0,1 m.
-L’office est chargé de régler le calcul détaillé du rendement de référence par
+L’OFEN est chargé de régler le calcul détaillé du rendement de référence par
 voie de directive.
 
 3.5
@@ -2687,7 +2706,7 @@ f. modifications éventuelles par rapport au ch. 5.1.
 
 Données d’exploitation
 
-L’exploitant de l’installation est tenu de donner à l’office, sur demande, la possibilité de consulter les données d’exploitation de l’installation.
+L’exploitant de l’installation est tenu de donner à l’OFEN, sur demande, la possibilité de consulter les données d’exploitation de l’installation.
 
 7
 
@@ -2704,7 +2723,7 @@ production nette conformément au ch. 3.5 seulement à partir du 1er janvier 201
 
 Ordonnance
 
-Appendice 1.472
+Appendice 1.475
 (art. 3a, 3b, 3d, 3g, 3h, et 22, al. 2)
 
 Conditions de raccordement pour les installations géothermiques
@@ -2762,7 +2781,7 @@ forage
 Taux d’utilisation de l’électricité = électricité utilisée totale/énergie à la tête
 de forage
 
-72
+75
 
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité (RO 2008 1223). Nouvelle teneur selon le ch. I de l’O du DETEC
@@ -2879,7 +2898,7 @@ b. modifications éventuelles par rapport au ch. 4.1.
 
 Données d’exploitation
 
-L’exploitant de l’installation est tenu de donner à l’office, sur demande, la possibilité de consulter les données d’exploitation de l’installation.
+L’exploitant de l’installation est tenu de donner à l’OFEN, sur demande, la possibilité de consulter les données d’exploitation de l’installation.
 
 6
 
@@ -2895,7 +2914,7 @@ appendice ou une décision positive concernant l’installation doit enregistrer
 
 Energie
 
-Appendice 1.573
+Appendice 1.576
 (art. 3a, 3b, 3d, 3g, 3h, et 22, al. 2)
 
 Conditions de raccordement pour les installations de biomasse
@@ -2924,7 +2943,7 @@ Définition des installations
 Usines d’incinération des ordures ménagères (UIOM)
 Installations destinées à la valorisation thermique des déchets urbains issus
 des ménages, des arts et métiers et de l’industrie au sens de l’art. 3, al. 1, de
-l’ordonnance du 10 décembre 1990 sur le traitement des déchets74.
+l’ordonnance du 10 décembre 1990 sur le traitement des déchets77.
 
 2.2
 
@@ -2947,9 +2966,9 @@ l’énergie à partir de la biomasse opèrent selon des processus à plusieurs
 niveaux, qui comprennent notamment les stades suivants:
 a. réception et traitement préalable du combustible ou du substrat;
 
-73
+76
 
-74
+77
 
 44
 
@@ -3056,7 +3075,7 @@ quantités de vapeur et des paramètres de celle-ci.
 3.4
 
 Exigences écologiques minimales
-L’office peut définir des exigences écologiques minimales par voie de
+L’OFEN peut définir des exigences écologiques minimales par voie de
 directives.
 
 3.5
@@ -3137,7 +3156,7 @@ b. date de mise en service.
 3.8
 
 Données d’exploitation
-L’exploitant de l’installation est tenu de donner à l’office, sur demande, la
+L’exploitant de l’installation est tenu de donner à l’OFEN, sur demande, la
 possibilité de consulter les données d’exploitation de l’installation.
 
 4
@@ -3173,7 +3192,7 @@ Les exigences visées au ch. 3.3 s’appliquent.
 4.4
 
 Exigences écologiques minimales
-L’office peut définir des exigences écologiques minimales par voie de
+L’OFEN peut définir des exigences écologiques minimales par voie de
 directive.
 
 4.5
@@ -3278,10 +3297,10 @@ Puissance électrique CETE [kw]
 
 La valeur doit être atteinte selon les données du producteur pour le gaz
 d’épuration et dans le respect des exigences visées à l’annexe 2, ch. 82, de
-l’ordonnance du 16 décembre 1985 sur la protection de l’air75.
+l’ordonnance du 16 décembre 1985 sur la protection de l’air78.
 5.3
 
-S’agissant de l’exploitation énergétique de cosubstrats, l’office peut définir
+S’agissant de l’exploitation énergétique de cosubstrats, l’OFEN peut définir
 des exigences écologiques supplémentaires par voie de directive.
 
 5.4
@@ -3292,7 +3311,7 @@ quantité d’électricité enregistrée l’année précédente et selon la for
 Rétribution en ct./kWh = 55.431 x-0,2046 (x = puissance équivalente)
 La rétribution maximale est de 24 ct./kWh.
 
-75
+78
 
 RS 814.318.142.1
 
@@ -3383,7 +3402,7 @@ b. date de mise en service.
 5.10
 
 Données d’exploitation
-L’exploitant de l’installation est tenu de donner à l’office, sur demande, la
+L’exploitant de l’installation est tenu de donner à l’OFEN, sur demande, la
 possibilité de consulter les données d’exploitation de l’installation.
 
 6
@@ -3511,7 +3530,7 @@ doit être d’au moins 50 % par rapport à la production brute de
 chaleur.
 
 Exigences écologiques minimales
-L’office peut définir des exigences écologiques minimales par voie de
+L’OFEN peut définir des exigences écologiques minimales par voie de
 directive.
 
 6.5
@@ -3667,7 +3686,7 @@ b. date de mise en service.
 6.10
 
 Données d’exploitation
-L’exploitant de l’installation est tenu de donner à l’office, sur demande, la
+L’exploitant de l’installation est tenu de donner à l’OFEN, sur demande, la
 possibilité de consulter les données d’exploitation de l’installation.
 
 55
@@ -3701,7 +3720,7 @@ au plus tard une rétribution selon les dispositions spécifiques de son install
 
 Ordonnance
 
-Appendice 1.676
+Appendice 1.679
 (art. 17a et 17b)
 
 Couverture des risques pour les installations géothermiques
@@ -3749,7 +3768,7 @@ f. les tests de circulation;
 g. les analyses chimiques;
 h. l’accompagnement géologique.
 
-76
+79
 
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
@@ -3790,8 +3809,8 @@ le développement et pendant l’exploitation.
 
 Traitement de la demande
 a. La société nationale du réseau de transport annonce la réception de la
-demande à l’office.
-b. L’office désigne un groupe d’experts indépendant.
+demande à l’OFEN.
+b. L’OFEN désigne un groupe d’experts indépendant.
 c. Ce groupe d’experts examine et évalue la demande en particulier sous
 les angles suivants:
 1. taux de production, température et minéralisation du fluide pronostiqués;
@@ -3818,14 +3837,14 @@ f.
 Elle donne au requérant une décision de principe contraignante quant à
 l’octroi d’une caution en cas d’échec complet ou partiel et lui indique
 quel serait le montant de celle-ci selon le cas.
-Elle notifie cette décision à l’office.
+Elle notifie cette décision à l’OFEN.
 
 g.
 3.3
 
 Réalisation du projet et décision concernant la caution
-a. L’office désigne un spécialiste indépendant comme accompagnateur du
-projet.
+a. L’OFEN désigne un spécialiste indépendant comme accompagnateur
+du projet.
 b. Le responsable du projet réalise les forages et les tests prévus.
 L’accompagnateur du projet suit le projet durant la phase des forages et
 des tests. Il surveille les travaux de forage, de stimulation et les tests. Il
@@ -3849,7 +3868,7 @@ Le groupe d’experts est habilité à recourir à d’autres spécialistes.
 
 Energie
 
-Appendice 1.777
+Appendice 1.780
 (art. 17d)
 
 Indemnisation du détenteur d’une centrale hydroélectrique
@@ -3902,16 +3921,16 @@ Critères d’évaluation de la demande
 L’autorité cantonale compétente et l’OFEV évaluent la demande en fonction des
 critères suivants:
 
-77
-78
-79
+80
+81
+82
 
 60
 
 a.
 
-le respect des exigences selon les art. 39a et 43a LEaux78 et selon l’art. 10
-LFSP79;
+le respect des exigences selon les art. 39a et 43a LEaux81 et selon l’art. 10
+LFSP82;
 
 b.
 
@@ -3956,8 +3975,8 @@ f. les coûts de mesures pour lesquelles le détenteur d’une centrale hydroél
 
 3.3
 
-Le département règle les détails concernant le calcul des coûts imputables
-pour les mesures d’exploitation.
+Le DETEC règle les détails concernant le calcul des coûts imputables pour
+les mesures d’exploitation.
 
 61
 
@@ -3965,7 +3984,7 @@ pour les mesures d’exploitation.
 
 Energie
 
-Appendice 2.180
+Appendice 2.183
 (art. 7, al. 1, 10, al. 1 à 4, 11, al. 1 et 3, 21a, al. 1, let. c)
 
 Exigences applicables à la commercialisation des chauffe-eau,
@@ -3985,8 +4004,7 @@ d’usine ou préfabriquée, sont soumis à une procédure d’expertise énerg�
 Les chauffe-eau, réservoirs d’eau chaude et accumulateurs de chaleur spécialement conçus pour utiliser l’énergie solaire ou la chaleur ambiante ne sont
 soumis à aucune procédure d’expertise énergétique. Ils doivent toutefois
 satisfaire aux exigences applicables à la mise en circulation (ch. 2.1 et 2.2).
-Le respect de ces exigences doit être attesté. Le département règle les
-détails.
+Le respect de ces exigences doit être attesté. Le DETEC règle les détails.
 
 1.3
 
@@ -3999,7 +4017,7 @@ aucune procédure d’expertise énergétique.
 2.
 2.1
 
-80
+83
 
 62
 
@@ -4026,6 +4044,7 @@ admissible
 150
 200
 300
+400
 
 0,75
 0,90
@@ -4035,6 +4054,7 @@ admissible
 1,6
 2,1
 2,6
+3,1
 
 700
 800
@@ -4044,6 +4064,7 @@ admissible
 1200
 1300
 1500
+2000
 
 4,1
 4,3
@@ -4053,6 +4074,7 @@ admissible
 4,9
 5,0
 5,1
+5,2
 
 Anciennement appendice 1.1. Mis à jour selon le ch. II al. 1 de l’O du 9 juin 2006
 (RO 2006 2411) et le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
@@ -4068,25 +4090,19 @@ Déperdition maximale
 admissible
 (kWh/24 h)
 
+500
+600
+
+3,5
+3,8
+
+a
+
 Capacité nominalea)
 
 Déperdition maximale
 admissible
 (kWh/24 h)
-
-400
-500
-600
-
-3,1
-3,5
-3,8
-
-2000
-
-5,2
-
-a
 
 Pour les capacités intermédiaires, procéder à une interpolation linéaire.
 La contenance réelle ne doit pas être de plus de 5 % inférieure à la capacité
@@ -4127,21 +4143,19 @@ l’accumulateur de chaleur;
 b. projets, croquis et plans de production, en particulier de pièces, sousgroupes de montage et circuits de commutation;
 c. descriptions et explications nécessaires pour comprendre les croquis et
 plans ainsi que le fonctionnement du produit;
-
+d. liste des normes entièrement ou partiellement appliquées et description
+des solutions adoptées pour satisfaire aux exigences du ch. 2;
 63
 
 730.01
 
 Energie
 
-d.
 e.
 f.
 
 5.
 
-liste des normes entièrement ou partiellement appliquées et description
-des solutions adoptées pour satisfaire aux exigences du ch. 2;
 résultats des calculs et des vérifications faites;
 procès-verbaux d’expertise propres ou rédigés par des tiers.
 
@@ -4158,7 +4172,7 @@ d. déperditions de chaleur en kWh/24 h.
 6.
 
 Organisme d’essai
-L’office reconnaît un organisme d’essai (art. 21a, al. 1, let. c) lorsque
+L’OFEN reconnaît un organisme d’essai (art. 21a, al. 1, let. c) lorsque
 celui-ci:
 a. est franc de tout intérêt commercial, financier ou autre qui pourrait nuire aux résultats de l’expertise;
 b. emploie du personnel suffisamment formé et expérimenté;
@@ -4170,12 +4184,12 @@ e. fait en sorte que les données dignes de protection restent secrètes.
 
 Disposition transitoire
 Les installations et appareils commercialisés avant l’entrée en vigueur de la
-présente ordonnance doivent répondre aux exigences et procédures prescrites par l’ordonnance du 22 janvier 1992 sur l’énergie81.
+présente ordonnance doivent répondre aux exigences et procédures prescrites par l’ordonnance du 22 janvier 1992 sur l’énergie84.
 L’art. 10, al. 2, ne s’applique pas aux installations et appareils mentionnés au
 ch. 1.1 pour lesquels a été délivrée une admission conforme à l’ordonnance
 du 22 janvier 1992 sur l’énergie.
 
-81
+84
 
 64
 
@@ -4185,7 +4199,7 @@ du 22 janvier 1992 sur l’énergie.
 
 Ordonnance
 
-Appendice 2.282
+Appendice 2.285
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique des réfrigérateurs,
@@ -4215,7 +4229,7 @@ Exigences applicables à la mise en circulation
 Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils remplissent au moins les exigences de la directive 94/2/CE de la Commission, du
 21 janvier 1994, portant modalités d’application de la directive 92/75/CEE
 du Conseil en ce qui concerne l’indication de la consommation d’énergie des
-réfrigérateurs, des congélateurs et des appareils combinés électriques83.
+réfrigérateurs, des congélateurs et des appareils combinés électriques86.
 
 2.2
 
@@ -4227,13 +4241,13 @@ d’efficacité A+ à partir du 1er janvier 2011.
 Procédure d’expertise énergétique
 
 La consommation d’énergie et les autres caractéristiques des appareils visés au ch. 1
-sont mesurées selon la norme européenne EN 15384.
+sont mesurées selon la norme européenne EN 15387.
 
-82
+85
 
-83
+86
 
-84
+87
 
 Anciennement appendice 1.2. Introduit par le ch. II al. 1 de l’O du 7 déc. 2001
 (RO 2002 181). Nouvelle teneur selon le ch. II al. 2 de l’O du 24 juin 2009
@@ -4300,7 +4314,7 @@ le mode d’emploi;
 d.
 
 les résultats des tests de consommation d’énergie effectués selon la norme
-européenne EN 153 et la classification correspondante en vertu de la directive 94/2/CE85;
+européenne EN 153 et la classification correspondante en vertu de la directive 94/2/CE88;
 
 e.
 
@@ -4310,9 +4324,9 @@ les rapports d’expertise propres ou rédigés par des tiers.
 
 Organisme d’essai
 
-L’office reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
+L’OFEN reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
 
-85
+88
 
 66
 
@@ -4354,8 +4368,8 @@ marquage
 Les indications relatives à la consommation d’énergie et le marquage doivent être conformes:
 a. à la directive 92/75/CEE du Conseil du 22 septembre 1992 concernant
 l’indication de la consommation des appareils domestiques en énergie
-et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits86, et
-b. à la directive 94/2/CE87.
+et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits89, et
+b. à la directive 94/2/CE90.
 
 7.2
 
@@ -4370,11 +4384,11 @@ Disposition transitoire
 
 Les appareils se trouvant en stock en Suisse au 31 décembre 2009 peuvent être mis
 en circulation jusqu’au 31 décembre 2011 conformément aux exigences en vigueur
-au 31 décembre 2009 du présent appendice88.
+au 31 décembre 2009 du présent appendice91.
 
-86
-87
-88
+89
+90
+91
 
 JO L 297 du 13 oct. 1992, p. 16.
 JO L 45 du 17 fév. 1994, p. 1, modifiée pour la dernière fois par la directive 2006/80/CE
@@ -4387,7 +4401,7 @@ RO 2002 181, 2003 4747, 2004 4709, 2006 2411, 2008 1223
 
 Energie
 
-Appendice 2.389
+Appendice 2.392
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique
@@ -4425,11 +4439,11 @@ s’applique.
 
 Les exigences énoncées au ch. 2.4 ne s’appliquent pas aux lampes visées à
 l’art. 1, let. a à g, du règlement (CE) no 244/2009 de la Commission du
-18 mars 2009 mettant en œuvre la directive 2005/32/CE du Parlement européen et du Conseil en ce qui concerne les exigences relatives à l’écoconception des lampes à usage domestique non dirigées90.
+18 mars 2009 mettant en œuvre la directive 2005/32/CE du Parlement européen et du Conseil en ce qui concerne les exigences relatives à l’écoconception des lampes à usage domestique non dirigées93.
 
-89
+92
 
-90
+93
 
 68
 
@@ -4454,7 +4468,7 @@ Exigences applicables à la mise en circulation
 Les lampes visées au ch. 1.1 peuvent être mises en circulation si elles remplissent au moins les exigences de la classe d’efficacité E au sens de la
 directive 98/11/CE de la Commission du 27 janvier 1998 portant modalités
 d’application de la directive 92/75/CEE du Conseil en ce qui concerne
-l’indication de la consommation d’énergie des lampes domestiques91, ou les
+l’indication de la consommation d’énergie des lampes domestiques94, ou les
 exigences énoncées au ch. 2.4 du présent appendice. Cette disposition
 s’applique jusqu’au 31 août 2010.
 
@@ -4463,9 +4477,9 @@ s’applique jusqu’au 31 août 2010.
 Les exigences visées au ch. 2.1 ne s’appliquent pas:
 a. aux lampes faisant partie d’un appareil dont la fonction principale n’est
 pas de produire de la lumière;
-b. aux ampoules décoratives92 dont la consommation ne dépasse pas 60 W
+b. aux ampoules décoratives95 dont la consommation ne dépasse pas 60 W
 (nombre de pièces par modèle limité à 10 000 par an);
-c. aux lampes spéciales93 en nombre réduit;
+c. aux lampes spéciales96 en nombre réduit;
 d. aux lampes soffite aux fins de remplacement.
 
 2.3
@@ -4477,22 +4491,22 @@ de lampes soffite.
 
 2.4
 
-Les lampes visées au ch. 1.1 peuvent être mises en circulation si elles remplissent au moins les exigences du règlement (CE) no 244/200994. Cette disposition s’applique à partir du 1er septembre 2010.
+Les lampes visées au ch. 1.1 peuvent être mises en circulation si elles remplissent au moins les exigences du règlement (CE) no 244/200997. Cette disposition s’applique à partir du 1er septembre 2010.
 
 3
 
 Procédure d’expertise énergétique
 
 La consommation énergétique et les autres propriétés des lampes mentionnées au
-ch. 1.1 sont mesurées selon la norme européenne EN 5028595.
-
-91
-92
-
-93
+ch. 1.1 sont mesurées selon la norme européenne EN 5028598.
 
 94
 95
+
+96
+
+97
+98
 
 JO L 71 du 10 mars 1998, p. 1.
 On entend par ampoule décorative les ampoules dotées d’un filament incandescent visible
@@ -4567,7 +4581,7 @@ les rapports d’expertise propres ou rédigés par des tiers.
 
 Organisme d’essai
 
-L’office reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
+L’OFEN reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
 
 70
 
@@ -4603,8 +4617,8 @@ Indications et marquage
 7.1
 
 Les indications relatives à la consommation d’énergie et le marquage doivent être conformes:
-a. à la directive 92/75/CEE96, et
-b. à la directive 95/12/CE97.
+a. à la directive 92/75/CEE99, et
+b. à la directive 95/12/CE100.
 
 7.2
 
@@ -4618,11 +4632,11 @@ Disposition transitoire
 
 Les appareils se trouvant en stock en Suisse au 31 décembre 2009 peuvent être mis
 en circulation jusqu’au 31 décembre 2011 conformément aux exigences en vigueur
-au 31 décembre 2009 du présent appendice98.
+au 31 décembre 2009 du présent appendice101.
 
-96
-97
-98
+99
+100
+101
 
 JO L 297 du 13 oct. 1992, p. 16.
 JO L 71 du 10 mars 1998, p. 1.
@@ -4634,7 +4648,7 @@ RO 2008 1223
 
 Energie
 
-Appendice 2.499
+Appendice 2.4102
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique des machines
@@ -4664,26 +4678,26 @@ Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils remplis
 moins les exigences de la classe d’efficacité A au sens de la directive 95/12/CE de la
 Commission, du 23 mai 1995, portant modalités d’application de la directive
 92/75/CEE du Conseil en ce qui concerne l’indication de la consommation d’énergie
-des machines à laver le linge domestiques100.
+des machines à laver le linge domestiques103.
 
 3
 
 Procédure d’expertise énergétique
 
 La consommation d’énergie et d’autres caractéristiques des appareils visés au ch. 1
-sont mesurées selon la norme européenne EN 60456101.
+sont mesurées selon la norme européenne EN 60456104.
 
-99
+102
 
 Anciennement appendice 3.1. Introduit par le ch. II al. 1 de l’O du 7 déc. 2001
 (RO 2002 181). Nouvelle teneur selon le ch. II al. 2 de l’O du 24 juin 2009
 (RO 2009 3473). Mise à jour selon le ch. I de l’O du 4 déc. 2009 (RO 2009 6837) et le
 ch. II de l’O du 10 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6125).
-100 JO L 136 du 21 juin 1995, p. 1.
+103 JO L 136 du 21 juin 1995, p. 1.
 Le texte des directives s’obtient aux conditions fixées dans l’O du 23 nov. 2005 sur les
 émoluments des publications (RS 172.041.11) auprès de l’OFCL, Vente des publications
 fédérales, 3003 Berne, ou auprès de switec.
-101 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
+104 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
 
 72
 
@@ -4737,7 +4751,7 @@ d.
 
 les résultats des tests de consommation d’énergie effectués selon la norme
 européenne EN 60456 et la classification correspondante en vertu de la
-directive 95/12/CE102;
+directive 95/12/CE105;
 
 e.
 
@@ -4747,9 +4761,9 @@ les rapports d’expertise propres ou rédigés par des tiers.
 
 Organisme d’essai
 
-L’office reconnaît un organisme d’essai lorsque celui-ci (art. 21a, al. 1, let. c):
+L’OFEN reconnaît un organisme d’essai lorsque celui-ci (art. 21a, al. 1, let. c):
 
-102
+105
 
 a.
 
@@ -4788,8 +4802,8 @@ Indications et marquage
 
 Les indications relatives à la consommation d’énergie, à l’efficacité de
 lavage et à l’effet d’essorage ainsi que le marquage doivent être conformes:
-a. à la directive 92/75/CEE103, et
-b. à la directive 95/12/CE104.
+a. à la directive 92/75/CEE106, et
+b. à la directive 95/12/CE107.
 
 7.2
 
@@ -4810,8 +4824,8 @@ Les appareils se trouvant en stock en Suisse au 31 décembre 2009 et qui ne sont
 conformes aux exigences visées au ch. 2 du présent appendice peuvent être mis en
 circulation jusqu’au 31 décembre 2011.
 
-103
-104
+106
+107
 
 74
 
@@ -4822,7 +4836,7 @@ JO L 136 du 21 juin 1995, p. 1
 
 Ordonnance
 
-Appendice 2.5105
+Appendice 2.5108
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique
@@ -4849,25 +4863,25 @@ Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils remplis
 moins les exigences de la classe d’efficacité A au sens de la directive 95/13/CE de la
 Commission, du 23 mai 1995, portant modalités d’application de la directive
 92/75/CEE du Conseil en ce qui concerne l’indication de la consommation d’énergie
-des sèche-linge à tambour106.
+des sèche-linge à tambour109.
 
 3
 
 Procédure d’expertise énergétique
 
 La consommation d’énergie et d’autres caractéristiques des appareils visés au ch. 1
-sont mesurées selon la norme européenne EN 61121107.
+sont mesurées selon la norme européenne EN 61121110.
 
-105
+108
 
 Anciennement appendice 3.2. Introduit par le ch. II al. 1 de l’O du 7 déc. 2001
 (RO 2002 181). Nouvelle teneur selon le ch. II al. 2 de l’O du 24 juin 2009, en vigueur
 depuis le 1er janv. 2010 (RO 2009 3473).
-106 JO L 136 du 21 juin 1995, p. 28.
+109 JO L 136 du 21 juin 1995, p. 28.
 Le texte des directives s’obtient aux conditions fixées dans l’O du 23 nov. 2005 sur les
 émoluments des publications (RS 172.041.11) auprès de l’OFCL, Vente des publications
 fédérales, 3003 Berne, ou auprès de switec.
-107 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
+110 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
 
 75
 
@@ -4921,7 +4935,7 @@ d.
 
 les résultats des tests de consommation d’énergie effectués selon la norme
 européenne EN 61121 et la classification correspondante en vertu de la
-directive 95/13/CE108;
+directive 95/13/CE111;
 
 e.
 
@@ -4931,9 +4945,9 @@ les rapports d’expertise propres ou rédigés par des tiers.
 
 Organisme d’essai
 
-L’office reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
+L’OFEN reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
 
-108
+111
 
 76
 
@@ -4972,8 +4986,8 @@ marquage
 7.1
 
 Les indications relatives à la consommation d’énergie et le marquage doivent être conformes:
-a. à la directive 92/75/CEE109, et
-b. à la directive 95/13/CE110.
+a. à la directive 92/75/CEE112, et
+b. à la directive 95/13/CE113.
 
 7.2
 
@@ -4987,8 +5001,8 @@ Disposition transitoire
 Les appareils non conformes aux exigences visées au ch. 2 du présent appendice
 peuvent être mis en circulation jusqu’au 31 décembre 2011 au plus tard.
 
-109
-110
+112
+113
 
 JO L 297 du 13 oct. 1992, p. 16.
 JO L 136 du 21 juin 1995, p. 1
@@ -4999,7 +5013,7 @@ JO L 136 du 21 juin 1995, p. 1
 
 Energie
 
-Appendice 2.6111
+Appendice 2.6114
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique
@@ -5024,25 +5038,25 @@ Exigences applicables à la mise en circulation
 Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils remplissent au moins les exigences de la classe d’efficacité C au sens de la directive
 96/60/CE de la Commission du 19 septembre 1996 portant modalités
 d’application de la directive 92/75/CEE du Conseil en ce qui concerne
-l’indication de la consommation d’énergie des lavantes-séchantes domestiques combinées112.
+l’indication de la consommation d’énergie des lavantes-séchantes domestiques combinées115.
 
 3
 
 Procédure d’expertise énergétique
 La consommation d’énergie et d’autres caractéristiques des appareils visés
-au ch. 1 sont mesurées selon la norme européenne EN 50229113.
+au ch. 1 sont mesurées selon la norme européenne EN 50229116.
 
-111
+114
 
 Anciennement appendice 3.5. Introduit par le ch. II al. 1 de l’O du 7 déc. 2001
 (RO 2002 181). Nouvelle teneur selon le ch. II al. 2 de l’O du 24 juin 2009
 (RO 2009 3473). Mise à jour selon le ch. I de l’O du 4 déc. 2009 (RO 2009 6837)
 et le ch. II de l’O du 10 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6125).
-112 JO L 266 du 18 oct. 1996, p. 1.
+115 JO L 266 du 18 oct. 1996, p. 1.
 Le texte des directives s’obtient aux conditions fixées dans l’O du 23 nov. 2005 sur les
 émoluments des publications (RS 172.041.11) auprès de l’OFCL, Vente des publications
 fédérales, 3003 Berne, ou auprès de switec.
-113 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
+116 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
 
 78
 
@@ -5083,7 +5097,7 @@ d.
 
 les résultats des tests de consommation d’énergie effectués selon la norme
 européenne EN 50229 et la classification correspondante en vertu de la
-directive 96/60/CE114;
+directive 96/60/CE117;
 
 e.
 
@@ -5093,9 +5107,9 @@ les rapports d’expertise propres ou rédigés par des tiers.
 
 Organisme d’essai
 
-L’office reconnaît un organisme d’essai lorsque celui-ci (art. 21a, al. 1, let. c):
+L’OFEN reconnaît un organisme d’essai lorsque celui-ci (art. 21a, al. 1, let. c):
 
-114
+117
 
 a.
 
@@ -5134,8 +5148,8 @@ Indications et marquage
 
 Les indications relatives à la consommation d’énergie et à l’efficacité de
 lavage ainsi que le marquage doivent être conformes:
-a. à la directive 92/75/CEE115, et
-b à la directive 96/60/CE116.
+a. à la directive 92/75/CEE118, et
+b à la directive 96/60/CE119.
 
 7.2
 
@@ -5151,8 +5165,8 @@ Les appareils se trouvant en stock en Suisse au 31 décembre 2009 et qui ne sont
 conformes aux exigences visées au ch. 2 du présent appendice peuvent être mis en
 circulation jusqu’au 31 décembre 2011.
 
-115
-116
+118
+119
 
 80
 
@@ -5163,7 +5177,7 @@ JO L 266 du 18 oct. 1996, p. 1.
 
 Ordonnance
 
-Appendice 2.7117
+Appendice 2.7120
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique des fours
@@ -5191,26 +5205,26 @@ Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils remplis
 moins les exigences de la classe d’efficacité B au sens de la directive 2002/40/CE de
 la Commission du 8 mai 2002 portant modalités d’application de la directive
 92/75/CEE du Conseil en ce qui concerne l’indication de la consommation d’énergie
-des fours électriques à usage domestique118.
+des fours électriques à usage domestique121.
 
 3
 
 Procédure d’expertise énergétique
 
 La consommation d’énergie et d’autres caractéristiques des appareils visés au ch. 1
-sont mesurées selon la norme européenne EN 50304119.
+sont mesurées selon la norme européenne EN 50304122.
 
-117
+120
 
 Anciennement appendice 3.7. Introduit par le ch. I al. 2 de l’O du 19 nov. 2003
 (RO 2003 4747). Nouvelle teneur selon le ch. II al. 2 de l’O du 24 juin 2009
 (RO 2009 3473). Mise à jour selon le ch. I de l’O du 4 déc. 2009 (RO 2009 6837)
 et le ch. II de l’O du 10 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6125).
-118 JO L 128 du 15 mai 2002, p. 45.
+121 JO L 128 du 15 mai 2002, p. 45.
 Le texte des directives s’obtient aux conditions fixées dans l’O du 23 nov. 2005 sur les
 émoluments des publications (RS 172.041.11) auprès de l’OFCL, Vente des publications
 fédérales, 3003 Berne, ou auprès de switec.
-119 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
+122 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
 
 81
 
@@ -5264,7 +5278,7 @@ d.
 
 les résultats des tests de consommation d’énergie effectués selon la norme
 européenne EN 50304 et la classification correspondante en vertu de la
-directive 2002/40/CE120;
+directive 2002/40/CE123;
 
 e.
 
@@ -5274,9 +5288,9 @@ les rapports d’expertise propres ou rédigés par des tiers.
 
 Organisme d’essai
 
-L’office reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
+L’OFEN reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
 
-120
+123
 
 82
 
@@ -5315,8 +5329,8 @@ marquage
 7.1
 
 Les indications relatives à la consommation d’énergie et le marquage doivent être conformes:
-a. à la directive 92/75/CEE121, et
-b. à la directive 2002/40/CE122.
+a. à la directive 92/75/CEE124, et
+b. à la directive 2002/40/CE125.
 
 7.2
 
@@ -5333,8 +5347,8 @@ Les appareils se trouvant en stock en Suisse au 31 décembre 2009 et qui ne sont
 conformes aux exigences visées au ch. 2 du présent appendice peuvent être mis en
 circulation jusqu’au 31 décembre 2011.
 
-121
-122
+124
+125
 
 JO L 297 du 13 oct. 1992, p. 16.
 JO L 128 du 15 mai 2002, p. 45.
@@ -5345,7 +5359,7 @@ JO L 128 du 15 mai 2002, p. 45.
 
 Energie
 
-Appendice 2.8123
+Appendice 2.8126
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique en mode veille et
@@ -5360,7 +5374,7 @@ Le présent appendice s’applique, conformément au règlement (CE)
 no 1275/2008 de la Commission du 17 décembre 2008 portant application de
 la directive 2005/32/CE du Parlement européen et du Conseil en ce qui
 concerne les exigences d’écoconception relatives à la consommation d’électricité en mode veille et en mode arrêt des équipements ménagers et de
-bureau électriques et électroniques124, aux équipements ménagers et de
+bureau électriques et électroniques127, aux équipements ménagers et de
 bureau électriques et électroniques qui sont produits en série et qui doivent
 être alimentés par le secteur pour fonctionner normalement.
 
@@ -5368,7 +5382,7 @@ bureau électriques et électroniques qui sont produits en série et qui doivent
 
 Ne tombent pas dans le champ d’application:
 a. les équipements de traitement de l’information qui ne font pas partie de
-la classe B définie par la norme EN 55022:2006125;
+la classe B définie par la norme EN 55022:2006128;
 b. les équipements qui sont produits en très petite série et ne font pas
 l’objet d’une commercialisation à grande échelle.
 
@@ -5378,7 +5392,7 @@ Exigences applicables à la mise en circulation
 
 2.1
 
-Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils remplissent les exigences du règlement (CE) no 1275/2008126.
+Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils remplissent les exigences du règlement (CE) no 1275/2008129.
 
 2.2
 
@@ -5386,17 +5400,17 @@ Ces appareils doivent remplir les exigences figurant à l’annexe II, ch. 1, du
 règlement (CE) no 1275/2008 à partir du 1er janvier 2010 et les exigences
 énoncées au ch. 2 de la même annexe à partir du 1er janvier 2013.
 
-123
+126
 
 Introduit par le ch. II al. 3 de l’O du 24 juin 2009 (RO 2009 3473). Mise à jour selon le
 ch. I de l’O du 4 déc. 2009 (RO 2009 6837) et le ch. II de l’O du 10 déc. 2010, en vigueur
 depuis le 1er janv. 2011 (RO 2010 6125).
-124 JO L 339 du 18 déc. 2008, p. 45.
+127 JO L 339 du 18 déc. 2008, p. 45.
 Le texte des directives et règlements s’obtient aux conditions fixées dans l’O du
 23 nov. 2005 sur les émoluments des publications (RS 172.041.11) auprès de l’OFCL,
 Vente des publications fédérales, 3003 Berne, ou auprès de switec.
-125 Le texte des normes EN et IEC s’obtient auprès d’electrosuisse.
-126 JO L 339 du 18 déc. 2008, p. 45.
+128 Le texte des normes EN et IEC s’obtient auprès d’electrosuisse.
+129 JO L 339 du 18 déc. 2008, p. 45.
 
 84
 
@@ -5409,7 +5423,7 @@ Ordonnance
 Procédure d’expertise énergétique
 
 La puissance absorbée et d’autres caractéristiques des appareils visés au ch. 1 sont
-mesurées selon le ch. 5 de la norme IEC 62087127 de la Commission électrotechnique internationale.
+mesurées selon le ch. 5 de la norme IEC 62087130 de la Commission électrotechnique internationale.
 
 4
 
@@ -5466,9 +5480,9 @@ les rapports d’expertise propres ou rédigés par des tiers.
 
 Organisme d’essai
 
-L’office reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
+L’OFEN reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
 
-127
+130
 
 a.
 
@@ -5514,9 +5528,10 @@ a. les appareils audio d’un prix élevé (produits haut de gamme) non
 conformes aux exigences visées au ch. 2 peuvent être mis en circulation
 après le 31 décembre 2011 s’ils se trouvent en stock chez un détaillant
 en Suisse au 31 décembre 2009 et que le nombre de pièces est restreint;
-les détaillants ont jusqu’au 1er octobre 2011 pour annoncer à l’Office
-fédéral de l’énergie les stocks de ce genre d’appareils qu’ils prévoient
-de détenir au 31 décembre 2011; l’office tient une liste ad hoc; les ventes ultérieures doivent elles aussi être annoncées;
+les détaillants ont jusqu’au 1er octobre 2011 pour annoncer à l’OFEN
+les stocks de ce genre d’appareils qu’ils prévoient de détenir au
+31 décembre 2011; l’OFEN tient une liste ad hoc; les ventes ultérieures
+doivent elles aussi être annoncées;
 b. les équipements ménagers non conformes aux exigences visées au ch. 2
 peuvent être mis en circulation jusqu’au 31 décembre 2011 s’ils se
 trouvent en stock en Suisse au 31 décembre 2010.
@@ -5527,7 +5542,7 @@ trouvent en stock en Suisse au 31 décembre 2010.
 
 Ordonnance
 
-Appendice 2.9128
+Appendice 2.9131
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let c)
 
 Exigences relatives à l’efficacité énergétique des décodeurs
@@ -5561,7 +5576,7 @@ Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils satisfo
 aux critères ci-après.
 Puissance absorbée maximale
 
-128
+131
 
 Mode
 
@@ -5694,7 +5709,7 @@ Ordonnance
 Procédure d’expertise énergétique
 
 La puissance absorbée et d’autres caractéristiques des appareils visés au ch. 1 sont
-mesurées selon la norme IEC 62087129 de la Commission électrotechnique internationale.
+mesurées selon la norme IEC 62087132 de la Commission électrotechnique internationale.
 
 4
 
@@ -5750,9 +5765,9 @@ les rapports d’expertise propres ou rédigés par des tiers.
 
 Organisme d’essai
 
-L’office reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
+L’OFEN reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
 
-129
+132
 
 a.
 
@@ -5797,7 +5812,7 @@ circulation jusqu’au 31 décembre 2011.
 
 Ordonnance
 
-Appendice 2.10130
+Appendice 2.10133
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique
@@ -5818,7 +5833,7 @@ cage (moteur asynchrone), une tension nominale jusqu’à 1000 V, une puissance 
 Ne tombent pas dans le champ d’application:
 a. les moteurs utilisés dans les zones exposées aux explosions;
 b. les moteurs spéciaux pour fonctionnement avec variateur de fréquence
-selon la norme IEC 60034-25131 de la Commission électrotechnique
+selon la norme IEC 60034-25134 de la Commission électrotechnique
 internationale, et
 c. les moteurs complètement intégrés dans les machines (pompes, ventilateurs, compresseurs).
 
@@ -5844,12 +5859,12 @@ Procédure d’expertise énergétique
 Le rendement et d’autres caractéristiques des moteurs standard visés au ch. 1.1 sont
 mesurés selon la norme IEC 60034-30 de la Commission électrotechnique internationale.
 
-130
+133
 
 Introduit par le ch. II al. 3 de l’O du 24 juin 2009 (RO 2009 3473). Mise à jour selon le
 ch. I de l’O du 4 déc. 2009 (RO 2009 6837) et le ch. II de l’O du 10 déc. 2010, en vigueur
 depuis le 1er janv. 2011 (RO 2010 6125).
-131 Le texte des normes IEC s’obtient auprès d’electrosuisse.
+134 Le texte des normes IEC s’obtient auprès d’electrosuisse.
 
 91
 
@@ -5912,7 +5927,7 @@ les rapports d’expertise propres ou rédigés par des tiers.
 
 Organisme d’essai
 
-L’office reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
+L’OFEN reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
 
 92
 
@@ -5964,7 +5979,7 @@ circulation jusqu’au 31 décembre 2011.
 
 Energie
 
-Appendice 2.11132
+Appendice 2.11135
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique
@@ -6000,19 +6015,19 @@ Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils remplis
 6 avril 2009 portant application de la directive 2005/32/CE du Parlement
 européen et du Conseil en ce qui concerne les exigences d’écoconception
 relatives à la consommation d’électricité hors charge et au rendement moyen
-en mode actif des sources d’alimentation externes133.
+en mode actif des sources d’alimentation externes136.
 
 2.2
 
 Ces appareils doivent remplir les exigences figurant à l’annexe I, ch. 1,
 let. a, du règlement (CE) no 278/2009 à partir du 1er janvier 2010 et les exigences figurant au ch. 1, let. b, de la même annexe à partir du 1er mai 2011.
 
-132
+135
 
 Introduit par le ch. II al. 3 de l’O du 24 juin 2009 (RO 2009 3473). Mise à jour selon le
 ch. I de l’O du 4 déc. 2009 (RO 2009 6837) et le ch. II de l’O du 10 déc. 2010, en vigueur
 depuis le 1er janv. 2011 (RO 2010 6125).
-133 JO L 93 du 7 avril 2009, p. 3.
+136 JO L 93 du 7 avril 2009, p. 3.
 Le texte des directives et règlements s’obtient aux conditions fixées dans l’O du
 23 nov. 2005 sur les émoluments des publications (RS 172.041.11) auprès de l’OFCL,
 Vente des publications fédérales, 3003 Berne, ou auprès de switec.
@@ -6028,7 +6043,7 @@ Ordonnance
 Procédure d’expertise énergétique
 
 La puissance absorbée et d’autres caractéristiques des appareils visés au ch. 1.1 sont
-mesurées selon la norme IEC 62301134 de la Commission électrotechnique internationale.
+mesurées selon la norme IEC 62301137 de la Commission électrotechnique internationale.
 
 4
 
@@ -6059,9 +6074,6 @@ pour le producteur ou pour son représentant domicilié en Suisse.
 Documents techniques
 
 La documentation technique doit fournir les indications suivantes:
-
-134
-
 a.
 
 toutes les indications nécessaires pour identifier l’appareil sans équivoque;
@@ -6083,21 +6095,13 @@ e.
 
 les rapports d’expertise propres ou rédigés par des tiers.
 
-Le texte de cette norme IEC s’obtient auprès d’electrosuisse.
-
-95
-
-730.01
-
 6
-
-Energie
 
 Organisme d’essai
 
-L’office reconnaît un organisme d’essai lorsque celui-ci (art. 21a, al. 1, let. c):
+L’OFEN reconnaît un organisme d’essai lorsque celui-ci (art. 21a, al. 1, let. c):
 
-7
+137
 
 a.
 
@@ -6116,7 +6120,16 @@ d.
 
 entretient un système de documentation approprié;
 
+Le texte de cette norme IEC s’obtient auprès d’electrosuisse.
+
+95
+
+730.01
 e.
+
+7
+
+Energie
 
 fait en sorte que les données dignes de protection restent secrètes.
 
@@ -6131,9 +6144,9 @@ circulation jusqu’au 31 décembre 2011.
 Ordonnance
 
 730.01
-Appendices 3.1 et 3.2135
+Appendices 3.1 et 3.2138
 
-135
+138
 
 Actuellement appendices 2.4 et 2.5.
 
@@ -6143,9 +6156,9 @@ Actuellement appendices 2.4 et 2.5.
 
 Energie
 
-Appendice 3.3136
+Appendice 3.3139
 
-136
+139
 
 98
 
@@ -6156,7 +6169,7 @@ let. c, ci- devant.
 
 Ordonnance
 
-Appendice 3.4137
+Appendice 3.4140
 (art. 7, al. 1 et 2, 11, al. 1)
 
 Indications relatives à la consommation d’énergie et
@@ -6184,12 +6197,12 @@ Indications et marquage
 Les indications relatives à la consommation d’énergie et aux effets de nettoyage et de séchage ainsi que le marquage sont conformes à:
 a. la directive 92/75/CEE du Conseil du 22 septembre 1992 concernant
 l’indication de la consommation des appareils domestiques en énergie
-et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits138; et
+et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits141; et
 b. la directive 97/17/CE de la Commission, du 16 avril 1997, portant
 modalités d’application de la directive 92/75/CEE du Conseil en ce qui
 concerne l’indication de la consommation d’énergie des lave-vaisselle
-domestiques139, modifiée par la directive 1999/9/CE de la Commission
-du 26 février 1999140.
+domestiques142, modifiée par la directive 1999/9/CE de la Commission
+du 26 février 1999143.
 
 2.2
 
@@ -6197,14 +6210,14 @@ Quiconque met en circulation des lave-vaisselle domestiques doit veiller à ce
 que l’étiquette énergétique figure sur les modèles d’exposition desdits appareils, sur l’emballage et sur les documents de vente (prospectus, mode
 d’emploi, etc.).
 
-137
+140
 
 Introduit par le ch. II al. 1 de l’O du 7 déc. 2001 (RO 2002 181). Mis à jour selon
 le ch. I al. 1 de l’O du 19 nov. 2003 (RO 2003 4747) et le ch. II al. 1 de l’O du
 9 juin 2006 (RO 2006 2411).
-138 JO L 297 du 13/10/1992, p. 16
-139 JO L 118 du 07/05/1997, p. 1
-140 JO L 056 du 04/03/1999, p. 46
+141 JO L 297 du 13/10/1992, p. 16
+142 JO L 118 du 07/05/1997, p. 1
+143 JO L 056 du 04/03/1999, p. 46
 Le texte des directives s’obtient aux conditions fixées dans l’O du 23 nov. 2005
 sur les émoluments des publications (RS 172.041.11) auprès de l’OFCL, Vente des publications fédérales, 3003 Berne, ou auprès de switec.
 
@@ -6230,9 +6243,9 @@ marché le 31 décembre 2002 au plus tard.
 Ordonnance
 
 730.01
-Appendice 3.5141
+Appendice 3.5144
 
-141
+144
 
 Actuellement appendice 2.6.
 
@@ -6242,122 +6255,122 @@ Actuellement appendice 2.6.
 
 Energie
 
-Appendice 3.6142
+Appendice 3.6145
 (art. 7, al. 1 et 2, 11, al. 1 et 2)
 
-Indications relatives à consommation de carburant et
-aux émissions de CO2 des automobiles neuves
+Indication sur la consommation d’énergie et des émissions
+de CO2 des voitures de tourisme neuves
 1
 
 Champ d’application
-Le présent appendice vise les automobiles de série:
-a. d’un poids maximum admis ne dépassant pas 3500 kg et comptant neuf
-places assises au maximum, conducteur compris, et
-b. qui peuvent utiliser intégralement des carburants fossiles pour leur
-fonctionnement.
+
+Le présent appendice s’applique aux voitures de tourisme neuves produites en série
+au sens de l’art. 11, al. 2, let. a, de l’ordonnance du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers (OETV)146 qui n’ont pas
+encore été immatriculées et dont le kilométrage ne dépasse pas 2000 km.
 
 2
 2.1
 
-Contenu des indications
-Consommation de carburant et émissions de CO2
+Etiquette-énergie
+Obligation de marquage
 
 2.1.1
 
-Quiconque offre des automobiles neuves est tenu d’en indiquer la consommation de carburant et les émissions de CO2. Les indications relatives à la
-consommation de carburant et aux émissions de CO2 se basent sur à la
-réception par type. Pour les émissions de CO2, il faut encore en déclarer la
-valeur moyenne pour l’ensemble des modèles d’automobiles neuves.
+Quiconque propose à la vente une voiture de tourisme neuve est soumis à
+l’obligation de marquage au moyen de l’étiquette-énergie.
 
-2.1.1.1 La consommation de carburant des véhicules monovalents à essence ou à
-diesel doit être indiquée en litres aux 100 kilomètres, les émissions de CO2
-et leur valeur moyenne en grammes par kilomètre.
-2.1.1.2 S’agissant des véhicules à gaz monovalents ou bivalents, la déclaration de la
-consommation de gaz suffit. La consommation de carburant doit être indiquée en m3 de CNG aux 100 kilomètres, avec l’équivalent essence. L’équivalent essence se calcule comme suit: consommation de carburant en m3 ×
-0,654/m3 × 1,46. Les émissions de CO2 et leur valeur moyenne doivent être
-indiquées en grammes par kilomètre.
 2.1.2
 
-142
+Au moment de l’offre, l’étiquette-énergie doit être apposée de façon bien
+visible et lisible sur la voiture de tourisme ou à proximité immédiate de
+celle-ci. Elle doit être rédigée dans la ou les langues officielles du lieu où la
+voiture de tourisme est proposée à la vente.
 
-102
+2.2
+2.2.1
 
-Lorsque des mélanges de carburants (essence, diesel, gaz naturel) incorporant des biocarburants sont offerts sur tout le territoire, il est nécessaire
-d’indiquer pour les véhicules neufs qui peuvent être alimentés par ces
-mélanges les émissions de CO2 différenciées en fonction des parts effectives
-et de la part ayant une incidence sur le climat.
+145
+
+Contenu de l’étiquette-énergie
+L’étiquette-énergie doit comporter les indications suivantes:
+a. la marque et le type de la voiture de tourisme;
+b. le type d’agent énergétique utilisé;
+c. le type de boîte de vitesses, le nombre de vitesses ou de séquences et le
+mode de passage;
+d. le poids à vide selon l’art. 7, al. 1, OETV;
+e. la classification selon les niveaux d’émission Euro conformément à la
+directive 70/220/CEE147 du Conseil, du 20 mars 1970, concernant le
+rapprochement des législations des Etats membres relatives aux mesures à prendre contre la pollution de l’air par le gaz provenant des moteurs à allumage commandé équipant les véhicules à moteur et au rè-
 
 Introduit par le ch. II al. 2 de l’O du 4 sept. 2002 (RO 2002 3005). Nouvelle teneur selon
-le ch. II al. 2 de l’O du 9 juin 2006 (RO 2006 2411). Mise à jour selon par le ch. 2 de
-l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en électricité, en vigueur depuis
-le 1er janv. 2009 (RO 2008 1223).
+le ch. II de l’O du 10 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3477).
+146 RS 741.41
+147 JO L 76 du 6.4.1970, p. 1; modifiée en dernier lieu par la directive 2006/96/CE, JO L 363
+du 20.12.2006, p. 81.
+
+102
 
 730.01
 
 Ordonnance
 
-2.1.2.1 La part de biocarburant incorporée à ce moment-là dans le mélange doit être
-indiquée en pour-cent conformément aux figures 2 à 4 et 6 à 8. Les émissions de CO2 et leur valeur moyenne doivent être indiquées en grammes par
-kilomètre.
-2.1.2.2 Pour calculer les émissions de CO2 ayant une incidence sur le climat, il
-convient de soustraire la part de biocarburant des émissions de CO2 du
-modèle.
-2.1.3. Le département détermine la part de biocarburant ainsi que les émissions
-moyennes de CO2 de tous les véhicules proposés à la vente dès que les fournisseurs de carburant donnent la preuve que leur offre s’étend sur l’ensemble
-du territoire.
+f.
+g.
+h.
+i.
+j.
 
-2.2
-
-Catégorie d’efficacité énergétique
-
-2.2.1
-
-En outre, quiconque offre des automobiles neuves est tenu d’en indiquer la
-catégorie d’efficacité énergétique sur la base de l’efficacité énergétique du
-modèle.
+glement (CE) no 715/2007148 du Parlement européen et du Conseil du
+20 juin 2007 relatif à la réception des véhicules à moteur au regard des
+émissions des véhicules particuliers et utilitaires légers (Euro 5 et Euro
+6) et aux informations sur la réparation et l’entretien des véhicules;
+la consommation d’énergie selon le ch. 2.5;
+les émissions de CO2 selon le ch. 2.6;
+le classement de la voiture de tourisme dans les catégories d’efficacité
+énergétique A à G selon le ch. 2.9;
+la durée de validité de l’étiquette-énergie;
+le numéro de réception par type.
 
 2.2.2
 
-La catégorie d’efficacité énergétique d’un véhicule s’obtient à l’aide d’un
-indice; celui-ci est calculé de la manière suivante, et arrondi à la deuxième
-décimale:
-mv
-Indice = k * -----------------m0 + mF e
-où:
+Les indications figurant sur l’étiquette-énergie se fondent sur les données
+relevées dans le cadre de la réception par type. Ces données distinguent
+notamment les véhicules par type de boîte de vitesses, par nombre de vitesses ou de séquences et par mode de passage.
 
-e:
+2.2.3
 
-0,9
+En l’absence de réception par type ou si l’on ne dispose pas de données pour
+tous les carburants dans le cas des moteurs fonctionnant avec plusieurs types
+de carburants, il convient de se procurer les informations nécessaires pour
+les indications figurant sur l’étiquette-énergie auprès de l’organe d’expertise
+compétent conformément à l’annexe 2 de l’ordonnance du 19 juin 1995 sur
+la réception par type des véhicules routiers (ORT)149.
 
-k:
+2.2.4
 
-7267
+Si les indications visées aux let. b et d du ch. 2.2.1 apparaissent déjà ailleurs
+de manière bien visible, il est possible de renoncer à faire figurer les let. a à
+e dudit chiffre au sens d’une variante simplifiée de l’étiquette-énergie.
 
-mv:
+2.3
 
-consommation du véhicule en kg/100 km
+Mention des indications de l’étiquette-énergie
+dans la publicité et sur des listes
 
-m0:
+Les indications visées aux ch. 2.5 à 2.7 et 2.9 doivent aussi apparaître dans la publicité ainsi que sur les listes de prix et les listes comportant des informations techniques. Elles doivent être clairement séparées et bien lisibles.
 
-correctif de poids (600 kg)
+2.4
 
-mF:
+Méthode de mesure
 
-poids à vide du véhicule selon l’art. 7, al. 1, de
-l’ordonnance du 19 juin 1995 concernant les exigences
-techniques requises pour les véhicules routiers (OETV)143
-en kg
+La consommation d’énergie et les émissions de CO2 des voitures de tourisme doivent être mesurées conformément à l’art. 97, al. 5, OETV.
 
-La réception par type du modèle correspondant est déterminante pour les
-données relatives à la consommation et au poids à vide (mv et mF), t. Si pour
-la même réception par type, plusieurs versions/variantes de modèles sont
-mentionnées avec le poids à vide, l’indice est déterminé – selon le type de
-boîte à vitesses (manuel, automatique, séquentiel) – sur la base de la
-consommation et du poids à vide les plus élevés. Les indices ou les catégories d’efficacité énergétique déterminés valent ensuite pour l’ensemble des
-versions/variantes de modèles du même type de boîte à vitesses apparaissant
-143
+148
 
-RS 741.41
+JO L 171 du 29.6.2007, p. 1; modifiée en dernier lieu par le règlement (CE) no 595/2009,
+JO L 188 du 18.07.2009, p. 1.
+149 RS 741.511
 
 103
 
@@ -6365,175 +6378,175 @@ RS 741.41
 
 Energie
 
-sur le certificat de type. La densité utilisée pour convertir les litres (diesel,
-essence) ou m3 (gaz naturel CNG) en kilogrammes est de:
-– 745 kg/m3 pour l’essence144;
-– 829 kg/m3 pour le diesel145;
-– 0,654 kg/m3 pour le gaz naturel CNG146.
-2.2.3
+2.5
 
-Les véhicules sont répartis en fonction de leur indice dans l’une des sept
-catégories d’efficacité A, B, C, D, E, F ou G, conformément aux conditions
-suivantes:
-A:
+Consommation d’énergie
 
-Indices inférieurs à l’indice BWZA/B, de sorte qu’un septième de
-tous les modèles affichent une valeur égale ou inférieure
+2.5.1
 
-B:
+La consommation d’énergie des voitures de tourisme doit être indiquée dans
+l’unité usuelle (litres, mètres cubes ou kilowattheures) aux 100 km.
 
-Indices entre BWZA/B et BWZA/B + BB = BWZB/C
+2.5.2
 
-C:
+Si la voiture de tourisme ne roule pas à l’essence, la consommation
+d’énergie doit également être indiquée en litres d’équivalent essence aux
+100 km.
 
-Indices entre BWZB/C et BWZB/C + BB = BWZC/D
+2.6
 
-D:
+Emissions de CO2
 
-Indices entre BWZC/D et BWZC/D + BB = BWZD/E
+2.6.1
 
-E:
+Les émissions de CO2 doivent être indiquées en grammes par kilomètre. La
+moyenne des émissions de CO2 de toutes les voitures neuves immatriculées
+doit aussi figurer sur l’étiquette à titre de valeur comparative.
 
-Indices entre BWZD/E et BWZD/E + BB = BWZE/F
+2.6.2
 
-F:
+On entend par «voitures neuves immatriculées» les voitures de tourisme
+dont le type a été réceptionné, qui doivent afficher leur consommation
+d’énergie, qui ont été mises en circulation pour la première fois à partir du
+1er juin de l’année précédente et dont le kilométrage, à cette date, ne dépassait pas 2000 km.
 
-Indices entre BWZE/F et BWZE/F + BB = BWZF/G
+2.6.3
 
-G:
+Pour les voitures de tourisme dont la réception par type spécifie qu’elles
+peuvent utiliser des mélanges de carburants fossiles et de biocarburants disponibles sur tout le territoire suisse, il convient d’indiquer l’ensemble des
+émissions de CO2 ainsi que la part fossile, qui a une incidence sur le climat.
 
-Indices supérieurs à BWZF/G
+2.6.4
 
+Pour les voitures de tourisme à propulsion électrique dont les batteries
+peuvent être rechargées sur le secteur, les émissions de CO2 générées lors de
+la production de courant doivent être prises en considération en plus des
+données sur les émissions qui figurent dans la réception par type.
+
+2.7
+
+Efficacité énergétique
+
+2.7.1
+
+L’efficacité énergétique d’une voiture de tourisme doit être déterminée à
+l’aide d’un indice.
+
+2.7.2
+
+L’indice se calcule pour 70 % à partir de la consommation d’énergie absolue
+et pour 30 % à partir de l’efficacité énergétique relative. La consommation
+d’énergie absolue se réfère à l’énergie primaire et est indiquée en équivalents essence d’énergie primaire. L’efficacité énergétique relative est le quotient de la consommation d’énergie absolue par le poids à vide.
+
+2.7.3
+
+L’indice (BWZ) se calcule selon la formule suivante:
+
+BWZi  (1  r )  Ei 'r  EEi '  5 100
 où:
 
-Fourchette des
-catégories:
+r:
 
-BWZØ:
+facteur de relativisation de 0,30;
 
-BB 
-
-BWZ Ø - BWZ A/B
-2 ,5
-
-indice pour la consommation de carburant et le poids à vide
-moyens de tous les modèles offerts à la vente
-
-La date de référence du relevé de données pour la fourchette des catégories
-est le 30 novembre de l’année concernée. Le relevé de données se réfère aux
-réceptions par type des modèles de véhicules neufs offerts à la vente.
-Tous les chiffres sont arrondis à la deuxième décimale.
-Les modèles présentant un indice identique sont toujours attribués à la même
-catégorie d’efficacité énergétique.
-Le département délimite les catégories d’efficacité énergétique. Il les réexamine tous les deux ans et les redéfinit au besoin en fonction du relevé de
-données. Les nouvelles catégories d’efficacité énergétique sont communiquées par le département d’ici au 31 janvier de l’année suivante. Elles
-entrent en vigueur le 1er juillet.
-
-144
-
-Mesure effectuée en 1998 par le Laboratoire fédéral d’essai des matériaux et de
-recherches pour le compte de l’Office fédéral de l’énergie
-145 Mesure effectuée en 1998 par le Laboratoire fédéral d’essai des matériaux
-et de recherches pour le compte de l’Office fédéral de l’énergie
-146 Conformément à la directive 80/1268/CEE du Conseil du 16 déc. 1980 concernant le
-rapprochement des législations des Etats membres relatives à la consommation de
-carburant des véhicules à moteur; JO L375 du 31.12.1980, p. 36; modifiée par la directive
-1999/100/CE (JO L334 du 28.12.99, p. 36).
-
+E i ' : consommation d’énergie absolue normée du véhicule i en
 104
 
 730.01
 
 Ordonnance
 
-Représentation graphique des catégories
-consommation de carburant
-(kg/100 km)
+litres d’équivalent essence d’énergie primaire aux 100 km;
 
-G
-?
+EE i : efficacité énergétique relative normée du véhicule i.
 
-F
+Ei ' 
 
-Ø
+Ei  E
 
-E
+E
 
-?
+EEi ' 
 
-E/F
+EEi  E E
 
-?
+ EE
 
-D/E
+et  EE 
+2
 
-?
+où:
 
-C/D
+, où
 
-?
+E
 
-B/C
+1 n
+1 n
+2
+Ei et  E   ( Ei  E ) 2
+
+n i 1
+n i 1
 
-
+, où
 
-D
-C
-B
+EE i 
 
-F/G
+Ei
+mi
 
-
+, EE 
 
-A
+1 n
+ EEi
+n i 1
 
-A/B
+1 n
+ ( EEi  E E )2
+n i 1
 
-
+Ei:
 
-BWZ Ø
+consommation d’énergie absolue du véhicule i en litres d’équivalent essence d’énergie primaire aux 100 km;
+Ē:
+valeur moyenne de la consommation d’énergie absolue;
+σ:
+écart standard (indice de dispersion);
+n:
+nombre de types de véhicules proposés à la vente;
+EEi: efficacité énergétique relative du véhicule i;
+EE
+¯¯ : valeur moyenne de l’efficacité énergétique relative;
+mi: poids à vide du véhicule en kg selon l’art. 7, al. 1, OETV.
 
-
+2.7.4
 
-BWZ A/B
+L’indice est arrondi à la deuxième décimale.
 
-poids à vide (kg)
+2.7.5
 
-Ø
+Si plusieurs versions de modèles d’une voiture de tourisme sont mentionnées
+sous le même numéro de réception par type et le même type de boîte de
+vitesses, l’efficacité énergétique est déterminée sur la base du modèle présentant le poids à vide le plus élevé.
 
-3
+2.8
 
-Présentation et disposition des indications
+Voitures de tourisme fonctionnant avec plusieurs agents
+énergétiques
 
-3.1
+2.8.1
 
-Les indications prévues au ch. 2 du présent appendice doivent figurer de
-manière bien visible sur l’automobile ou à proximité. Elles sont présentées
-conformément aux modèles du ch. 6.1.
+Pour les voitures de tourisme fonctionnant avec plusieurs types de carburants dont la réception par type spécifie qu’elles peuvent rouler avec différents agents énergétiques disponibles sur tout le territoire suisse, l’indication
+des émissions de CO2 et le calcul de l’équivalent essence et de l’efficacité
+énergétique doivent se faire en fonction de l’agent énergétique qui présente
+l’équivalent essence d’énergie primaire le plus faible.
 
-3.2
+2.8.2
 
-Lorsque les données mentionnées au ch. 2 sont intégrées dans des documents existants (fiches techniques, listes de prix) ou affichées sur un écran,
-elles sont présentées conformément au ch. 6.2 (présentation simplifiée).
-
-3.3
-
-Les indications prévues aux ch. 2.1.1 et 2.2.1 du présent appendice doivent
-aussi apparaître clairement sur les listes de prix et informations techniques
-spécifiques d’un pays. Cela s’applique aussi bien aux imprimés qu’à l’Internet. Sont réservées les listes figurant dans des prospectus généraux, des
-magazines de marques et des brochures d’exposition sans indication des
-prix. La présentation doit être conforme aux indications du ch. 6.3.
-
-3.4
-
-Les données mentionnées aux ch. 2.1.1 et 2.2.1 doivent être inscrites dans la
-documentation promotionnelle lorsque celle-ci met en évidence la consommation ou la puissance du véhicule. On entend par:
-a. documentation promotionnelle: les textes publicitaires figurant dans des
-journaux, revues, catalogues de marques et brochures, sur des tracts,
-affiches et autres supports publicitaires, ainsi que sur Internet;
-b. puissance: les données chiffrées en CV ou en kW, concernant la vitesse
-maximale, la puissance d’accélération ainsi que la description de ces
-propriétés;
+Pour les voitures de tourisme dont la réception par type spécifie qu’elles sont
+à propulsion partiellement électrique et dont les batteries peuvent être
+rechargées sur le secteur, l’équivalent essence et l’efficacité énergétique sont
 
 105
 
@@ -6541,103 +6554,77 @@ propriétés;
 
 Energie
 
-c.
+calculés sur la base de la somme de la consommation de courant et de
+carburant.
 
-mise en évidence: la puissance et/ou la consommation:
-– figurent dans des titres et en-têtes de la documentation promotionnelle
-– ressortent graphiquement du texte (p. ex. couleur, taille des caractères, gras, encadré, arrière-plan)
-– sont les seules caractéristiques de performance du véhicule à figurer dans le texte
-– figurent isolément à l’écart du texte.
+2.9
 
-La présentation doit être conforme au ch. 6.3.
+Classement des voitures de tourisme
+dans les catégories d’efficacité énergétique
 
-4
+2.9.1
 
-Procédure d’expertise énergétique
+Les voitures de tourisme sont classées dans les catégories A à G d’efficacité
+énergétique en fonction de leur efficacité énergétique.
 
-La consommation de carburant et les émissions de CO2 des automobiles sont mesurées conformément à l’art. 97, al. 5 OETV147.
+2.9.2
 
-5
-5.1
+Pour délimiter les catégories d’efficacité énergétique A à G, l’ensemble des
+types de véhicules est classé par ordre d’indice croissant et réparti dans sept
+secteurs uniformes. Les limites supérieures des catégories d’efficacité énergétique A à F sont déterminées par l’indice du dernier type de véhicule du
+secteur correspondant.
 
-Information du public
-L’office informe les consommateurs au sujet des indications au prévues au
-ch. 2 du présent appendice. L’annexe II de la directive 1999/94/CE
-s’applique par analogie. L’office fournit les listes aux personnes offrant des
-automobiles neuves.
-L’office peut confier ces tâches à des tiers.
-Quiconque offre des automobiles neuves doit déposer ces listes sur
-l’emplacement de vente et les remettre gratuitement sur demande.
+2.9.3
 
-5.2
+On entend par «types de véhicules» les voitures de tourisme dont le type a
+été réceptionné et qui auraient pu être homologuées pour la première fois au
+cours des deux années précédent le 31 mai de l’année en cours. Les véhicules qui, en vertu de l’art. 97, al. 4, de l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers (OETV),
+ne sont pas tenus d’afficher leur consommation d’énergie ne sont pas considérés comme des «types de véhicules».
 
-L’office analyse chaque année la consommation spécifique de carburant de
-l’ensemble des voitures neuves et en informe le public. Il peut confier ces
-tâches à des tiers.
+3
+3.1
 
-5.3
+Exigences de présentation
+Variante de base (figures 1 à 6)
 
-Quiconque offre des automobiles neuves doit communiquer d’ici au 15 avril
-de chaque année, à l’office ou à l’organisation mandatée par l’office, les
-indications ci-après concernant les automobiles neuves admises à la circulation durant l’année civile précédente:
-a. nombre et catégorie, par marque, modèle (type) et exécution;
-b. type de carburant utilisé;
-c. poids à vide, cylindrée et puissance;
-d. consommation spécifique de carburant, en litres aux 100 km ou, pour
-les véhicules à gaz, en m3 de CNG aux 100 kilomètres, arrondie à la
-première décimale;
-e. émissions de CO2 en grammes par kilomètre;
-f. catégorie d’efficacité énergétique.
+3.1.1
 
-147
+L’étiquette-énergie doit être présentée au format DIN A4.
+
+3.1.2
+
+La police utilisée est Arial et les tailles minimales des caractères sont les
+suivantes:
+a. titre principal: taille 30;
+b. titre médian: taille 14;
+c. marque, type: taille 14;
+d. texte et autres indications: taille 12;
+e. remarques: taille 10.
+
+3.1.3
+
+Les indications figurant sur l’étiquette-énergie doivent être présentées selon
+le code couleur suivant:
+a. texte noir sur fond blanc ou dans des barres horizontales en blanc sur
+fond gris;
+b. catégories d’efficacité énergétique A à G: A vert foncé (code CMYK
+X0X0); B vert clair (code CMYK 70X0); C vert jaune (code CMYK
+30X0); D jaune (code CMYK 00X0); E jaune orangé (code CMYK
+03X0); F orange (code CMYK 07X0); G rouge (code CMYK 0XX0).
+
+3.1.4
+
+Les autres indications doivent être présentées selon les figures 1 à 6 en
+fonction du type de véhicule.
 
 106
 
-RS 741.41
-
-730.01
-
 Ordonnance
 
-5.4
+730.01
+Figure 1
 
-Chaque année, l’Office fédéral des routes communique d’ici au 15 février, à
-l’office ou à l’organisation désignée par l’office, le nombre d’automobiles
-neuves admises à la circulation l’année civile précédente, groupées par marque, modèle et type de carburant.
-
-5.5
-
-L’Office fédéral des routes met à la disposition de l’office ou de l’organisation mandatée par l’office, sous une forme appropriée, les données techniques de la réception par type nécessaires pour établir la déclaration de marchandises et pour compléter l’analyse.
-
-6
-6.1
-
-Présentation de la consommation d’énergie des véhicules
-Présentation détaillée sur l’étiquetteEnergie
-(figures 1 à 4)
-
-6.1 1
-
-Taille de l’étiquette originale: DIN A4
-
-6.1.2
-
-Taille minimale des caractères:
-– Titre principal et indication de la catégorie d’efficacité énergétique:
-taille 16;
-– «Consommation de carburant», «Emissions de CO2» et «Rendement
-énergétique»: taille 14;
-– «Marque», «Type»: taille 11;
-– Texte et autres indications: taille 10.
-
-6.1.3
-
-Couleurs:
-– Texte en noir sur fond blanc;
-– Flèches d’efficacité énergétique en couleur;
-– Flèche des émissions de CO2 en dégradé blanc-noir;
-– Barre des émissions de CO2 en rouge;
-– Barre de l’émission moyenne de CO2 en noir.
+Véhicules à essence
 
 107
 
@@ -6645,188 +6632,19 @@ Couleurs:
 
 Energie
 
-Figure 1
+Figure 2
 
-Véhicules monovalents à essence ou à diesel incorporant
-des mélanges de carburants sans biocarburants
-
-étiquetteEnergie
-Marque
-Type
-
-XXXXX
-XXXXX
-
-Carburant
-Transmission
-Poids à vide
-
-Essence ou diesel (avec ou
-sans filtre à particules)
-XXXXX
-XXXX kg
-
-Consommation de carburant
-
-X,X litres / 100 km
-
-Moyenne: mesurée conformément aux
-prescriptions de la directive 80/1268/CEE
-
-Emissions de CO2
-
-XXX grammes / km
-
-Le CO2 est le principal gaz à effet de serre
-responsable du réchauffement planétaire
-50
-
-100
-
-204
-
-300
-
-Moyenne de tous les
-nouveaux modèles
-
-Rendement énergétique
-Consommation de carburant rapportée à la
-moyenne de tous les types de véhicules de poids
-identique
-A
-
-[vert foncé]
-
-AB
-
-[vert clair]
-
-C
-
-[vert-jaune]
-
-D
-
-[jaune]
-
-E
-
-[jaune orangé]
-
-F
-
-[orange]
-
-[vert-jaune]
-
-C
-
-G [rouge]
-
-Des informations relatives à la consommation de carburant et aux émissions de
-CO2 incluant une liste exhaustive de l’offre de voitures neuves peuvent être
-obtenues gratuitement dans tous les points de vente ou consultées sur Internet
-à l’adresse www.etiquetteenergie.ch.
-La consommation de carburant et les émissions de CO2 d’un véhicule dépendent
-également du comportement au volant et d’autres facteurs non techniques.
+Véhicules diesel ou véhicules pouvant rouler avec du
+gaz de pétrole liquéfié (GPL)
 
 108
 
-730.01
-
 Ordonnance
 
-Figure 2
+730.01
+Figure 3
 
-Véhicules monovalents à essence ou à diesel incorporant
-des mélanges de carburants comprenant des biocarburants
-
-étiquetteEnergie
-Marque
-Type
-
-XXXXXXXXX
-XXXXXXXXX
-
-Carburant
-Transmission
-Poids à vide
-
-Essence ou diesel (avec ou
-sans filtre à particules)
-XXXX
-XXXX kg
-
-Consommation de carburant
-
-X,X litres / 100 km
-
-Moyenne: mesurée conformément aux
-prescriptions de la directive 80/1268/CEE
-
-Emissions de CO2
-
-XXX grammes / km
-
-Le CO2 est le principal gaz à effet de serre
-responsable du réchauffement planétaire
-50
-
-100
-
-204
-
-300
-
-Moyenne de tous les
-nouveaux modèles
-
-avec effet sur le climat
-(sans effet sur le climat: XX% biocarburant)
-
-XXX grammes / km
-
-Rendement énergétique
-Consommation de carburant rapportée à la
-moyenne de tous les types de véhicules de poids
-identique
-A
-
-[vert foncé]
-
-B
-
-[vert clair]
-
-C
-
-[vert-jaune]
-
-D
-
-[jaune]
-
-E
-
-[jaune orangé]
-
-F
-
-[orange]
-
-[vert-jaune]
-
-C
-
-G [rouge]
-
-Des informations relatives à la consommation de carburant et aux émissions de
-CO2 incluant une liste exhaustive de l’offre de voitures neuves peuvent être
-obtenues gratuitement dans tous les points de vente ou consultées sur Internet
-à l’adresse www.etiquetteenergie.ch.
-La consommation de carburant et les émissions de CO2 d’un véhicule dépendent
-également du comportement au volant et d’autres facteurs non techniques.
+Véhicules à gaz
 
 109
 
@@ -6834,308 +6652,20 @@ La consommation de carburant et les émissions de CO2 d’un véhicule dépenden
 
 Energie
 
-Figure 3
+Figure 4
 
-Véhicules monovalents à gaz incorporant des mélanges
-de carburants comprenant des biocarburants
-
-étiquetteEnergie
-Marque
-Type
-
-XXXXXXXXX
-XXXXXXXXX
-
-Carburant
-Transmission
-Poids à vide
-
-Gaz naturel CNG
-XXXX
-XXXX kg
-
-Consommation de carburant
-
-X,X m3 / 100 km
-
-Moyenne: mesurée conformément aux
-prescriptions de la directive 80/1268/CEE
-
-(X,X litres d'équivalent essence)
-
-Emissions de CO2
-
-XXX grammes / km
-
-Le CO2 est le principal gaz à effet de serre
-responsable du réchauffement planétaire
-50
-
-100
-
-204
-
-300
-
-Moyenne de tous les
-nouveaux modèles
-
-avec effet sur le climat
-(sans effet sur le climat: XX% biocarburant)
-
-XXX grammes / km
-
-Rendement énergétique
-Consommation de carburant rapportée à la
-moyenne de tous les types de véhicules de poids
-identique
-A
-
-[vert foncé]
-
-B
-
-[vert clair]
-
-C
-
-[vert-jaune]
-
-D
-
-[jaune]
-
-E
-
-[jaune orangé]
-
-F
-
-[orange]
-
-[vert-jaune]
-
-C
-
-G [rouge]
-
-Des informations relatives à la consommation de carburant et aux émissions de
-CO2 incluant une liste exhaustive de l’offre de voitures neuves peuvent être
-obtenues gratuitement dans tous les points de vente ou consultées sur Internet
-à l’adresse www.etiquetteenergie.ch.
-La consommation de carburant et les émissions de CO2 d’un véhicule dépendent
-également du comportement au volant et d’autres facteurs non techniques.
+Véhicules pouvant rouler avec du carburant E85
 
 110
 
-730.01
-
 Ordonnance
 
-Figure 4
-
-Véhicules bivalents à gaz pouvant incorporer des mélanges
-de carburants comprenant des biocarburants
-
-étiquetteEnergie
-Marque
-Type
-
-XXXXXXXXX
-XXXXXXXXX
-
-Carburant
-Transmission
-Poids à vide
-
-Gaz naturel CNG / essence
-XXXXX
-XXXX kg
-
-Consommation de carburant (gaz) X,X m3 / 100 km
-Moyenne: mesurée conformément aux
-prescriptions de la directive 80/1268/CEE
-
-(X,X litres d'équivalent essence)
-
-Emissions de CO2 (gaz)
-
-XXX grammes / km
-
-Le CO2 est le principal gaz à effet de serre
-responsable du réchauffement planétaire
-50
-
-100
-
-204
-
-300
-
-Moyenne de tous les
-nouveaux modèles
-
-avec effet sur le climat
-(sans effet sur le climat: XX% biocarburant)
-
-XXX grammes / km
-
-Rendement énergétique
-Consommation de carburant rapportée à la
-moyenne de tous les types de véhicules de poids
-identique
-A
-
-[vert foncé]
-
-B
-
-[vert clair]
-
-C
-
-[vert-jaune]
-
-D
-
-[jaune]
-
-E
-
-[jaune orangé]
-
-F
-
-[orange]
-
-[vert-jaune]
-
-C
-
-G [rouge]
-
-Des informations relatives à la consommation de carburant et aux émissions de
-CO2 incluant une liste exhaustive de l’offre de voitures neuves peuvent être
-obtenues gratuitement dans tous les points de vente ou consultées sur Internet
-à l’adresse www.etiquetteenergie.ch.
-La consommation de carburant et les émissions de CO2 d’un véhicule dépendent
-également du comportement au volant et d’autres facteurs non techniques.
-
-111
-
 730.01
-
-6.2
-
-Energie
-
-Présentation simplifiée (figures 5 à 8)
-
-6.2.1
-
-Partie où la forme est libre: informations générales, données techniques et
-prix. Le type de carburant (en cas de carburant diesel, l’information sur le
-filtre à particules) et le poids à vide doivent obligatoirement apparaître.
-
-6.2.2
-
-Partie imposée (voir illustrations): cette partie doit comporter une hauteur
-minimale de 120 mm et une largeur minimale de 160 mm. Aucun autre
-champ n’est admis. Les lignes de séparation horizontales sont obligatoires,
-les lignes verticales facultatives.
-
-6.2.3
-
-Taille minimale des caractères:
-– Indication de la catégorie d’efficacité énergétique: taille 16
-– «Consommation de carburant», «Emissions de CO2» et «Rendement
-énergétique du véhicule»: taille 14
-– Texte et autres indications: taille 10
-
-6.2.4
-
-Couleurs:
-– Texte en noir sur fond blanc;
-– Flèches d’efficacité énergétique en couleur;
-– Flèche des émissions de CO2 en dégradé blanc-noir;
-– Barre des émissions de CO2 en rouge;
-– Barre de l’émission moyenne de CO2 en noir.
-
-112
-
-730.01
-
-Ordonnance
-
 Figure 5
 
-Véhicules monovalents à essence ou à diesel incorporant
-des mélanges de carburants sans biocarburants
-Consommation de carburant
+Véhicules à propulsion exclusivement électrique
 
-X,X litres / 100 km
-
-Moyenne: mesurée conformément aux
-prescriptions de la directive 80/1268/CEE
-
-Emissions de CO2
-Le CO2 est le principal gaz à effet de serre
-responsable du réchauffement planétaire
-
-XXX grammes / km
-
-50
-
-100
-
-204
-
-300
-
-Moyenne de tous les
-nouveaux modèles
-
-Rendement énergétique du véhicule
-Consommation de carburant rapportée à la moyenne de tous les types de véhicules de poids identique
-A
-
-[vert foncé]
-
-B
-
-[vert clair]
-
-C
-
-[vert-jaune]
-
-D
-
-[jaune]
-
-E
-
-[jaune orangé]
-
-F
-
-[orange]
-
-G
-
-[rouge]
-
-[vert-jaune]
-
-C
-
-Des informations relatives à la consommation de carburant et aux émissions de CO2 incluant une liste exhaustive de l’offre de
-voitures neuves peuvent être obtenues gratuitement dans tous les points de vente ou consultées sur Internet à l’adresse
-www.etiquetteenergie.ch.
-La consommation de carburant et les émissions de CO2 d’un véhicule dépendent également du comportement au volant et d’autres
-facteurs non techniques.
-
-113
+111
 
 730.01
 
@@ -7143,156 +6673,46 @@ Energie
 
 Figure 6
 
-Véhicules monovalents à essence ou à diesel incorporant
-des mélanges de carburants comprenant des biocarburants
-Consommation de carburant
+Véhicules à propulsion partiellement électrique et
+dont les batteries peuvent être rechargées sur le secteur
 
-X,X litres / 100 km
-
-Emissions de CO2
-
-XXX grammes / km
-
-Moyenne: mesurée conformément aux
-prescriptions de la directive 80/1268/CEE
-
-Le CO2 est le principal gaz à effet de serre
-responsable du réchauffement planétaire
-
-50
-
-100
-
-204
-
-300
-
-Moyenne de tous les
-nouveaux modèles
-
-avec effet sur le climat (sans effet sur le climat: XX% biocarburant)
-
-XXX grammes / km
-
-Rendement énergétique du véhicule
-Consommation de carburant rapportée à la moyenne de tous les types de véhicules de poids identique
-A
-
-[vert foncé]
-
-B
-
-[vert clair]
-
-C
-
-[vert-jaune]
-
-D
-
-[jaune]
-
-E
-
-[jaune orangé]
-
-F
-
-[orange]
-
-G
-
-[rouge]
-
-[vert-jaune]
-
-C
-
-Des informations relatives à la consommation de carburant et aux émissions de CO2 incluant une liste exhaustive de l’offre de
-voitures neuves peuvent être obtenues gratuitement dans tous les points de vente ou consultées sur Internet à l’adresse
-www.etiquetteenergie.ch.
-La consommation de carburant et les émissions de CO2 d’un véhicule dépendent également du comportement au volant et d’autres
-facteurs non techniques.
-
-114
+112
 
 730.01
 
 Ordonnance
 
+3.2
+
+Variante simplifiée (figures 7 à 12)
+
+3.2.1
+
+L’étiquette-énergie doit être présentée au format 140 mm × 180 mm.
+
+3.2.2
+
+Pour le reste, la variante simplifiée se présente comme la variante de base.
+
+113
+
+730.01
+
+Energie
+
 Figure 7
 
-Véhicules monovalents à gaz incorporant des mélanges
-de carburants comprenant des biocarburants
-X,X m3 / 100 km
+Véhicules à essence
 
-Consommation de carburant
-Moyenne: mesurée conformément aux
-prescriptions de la directive 80/1268/CEE
+114
 
-(X,X litres d'équivalent essence)
+Ordonnance
 
-Emissions de CO2
+730.01
+Figure 8
 
-XXX grammes / km
-
-Le CO2 est le principal gaz à effet de serre
-responsable du réchauffement planétaire
-
-50
-
-100
-
-204
-
-300
-
-Moyenne de tous les
-nouveaux modèles
-
-avec effet sur le climat (sans effet sur le climat: XX% biocarburant)
-
-XXX grammes / km
-
-Rendement énergétique du véhicule
-Consommation de carburant rapportée à la moyenne de tous les types de véhicules de poids identique
-A
-
-[vert foncé]
-
-B
-
-[vert clair]
-
-C
-
-[vert-jaune]
-
-D
-
-[jaune]
-
-E
-
-[jaune orangé]
-
-F
-
-[orange]
-
-G
-
-[rouge]
-
-[vert-jaune]
-
-C
-
-Des informations relatives à la consommation de carburant et aux émissions de CO2 incluant une liste exhaustive de l’offre de
-voitures neuves peuvent être obtenues gratuitement dans tous les points de vente ou consultées sur Internet
-à l’adresse www.etiquetteenergie.ch.
-La consommation de carburant et les émissions de CO2 d’un véhicule dépendent également du comportement au volant et d’autres
-facteurs non techniques.
+Véhicules diesel ou pouvant rouler avec du gaz de
+pétrole liquéfié (GPL)
 
 115
 
@@ -7300,102 +6720,18 @@ facteurs non techniques.
 
 Energie
 
-Figure 8
+Figure 9
 
-Véhicules bivalents à gaz pouvant incorporer des mélanges
-de carburants comprenant des biocarburants
-X,X m3 / 100 km
-
-Consommation de carburant (gaz)
-Moyenne: mesurée conformément aux
-prescriptions de la directive 80/1268/CEE
-
-(X,X litres d'équivalent essence)
-
-Emissions de CO2 (gaz)
-
-XXX grammes / km
-
-Le CO2 est le principal gaz à effet de serre
-responsable du réchauffement planétaire
-
-50
-
-100
-
-204
-
-300
-
-Moyenne de tous les
-nouveaux modèles
-
-avec effet sur le climat (sans effet sur le climat: XX% biocarburant)
-
-XXX grammes / km
-
-Rendement énergétique du véhicule
-Consommation de carburant rapportée à la moyenne de tous les types de véhicules de poids identique
-A
-
-[vert foncé]
-
-B
-
-[vert clair]
-
-C
-
-[vert-jaune]
-
-D
-
-[jaune]
-
-E
-
-[jaune orangé]
-
-F
-
-[orange]
-
-[vert-jaune]
-
-C
-
-G [rouge]
-Des informations relatives à la consommation de carburant et aux émissions de CO2 incluant une liste exhaustive de l’offre de
-voitures neuves peuvent être obtenues gratuitement dans tous les points de vente ou consultées sur Internet à l’adresse
-www.etiquetteenergie.ch.
-La consommation de carburant et les émissions de CO2 d’un véhicule dépendent également du comportement au volant et d’autres
-facteurs non techniques.
-
-6.3
-
-Présentation dans des listes et dans la documentation
-promotionnelle
-
-6.3.1
-
-Taille minimale des caractères: les indications prévues au ch. 2 du présent
-appendice doivent figurer en caractères au moins égaux à ceux du texte.
-
-6.3.2
-
-Pour les émissions de CO2, le texte ci-après est exigé: «Emissions de CO2:
-x g/km (moyenne de tous les modèles neufs: y g/km)».
+Véhicules à gaz
 
 116
 
 Ordonnance
 
 730.01
-Appendice 3.7148
+Figure 10
 
-148
-
-Actuellement appendice 2.7.
+Véhicules pouvant rouler avec du carburant E85
 
 117
 
@@ -7403,7 +6739,200 @@ Actuellement appendice 2.7.
 
 Energie
 
-Appendice 3.8149
+Figure 11
+
+Véhicules à propulsion exclusivement électrique
+
+118
+
+Ordonnance
+
+730.01
+Figure 12
+
+Véhicules à propulsion partiellement électrique et
+dont les batteries peuvent être rechargées sur le secteur
+
+119
+
+730.01
+
+3.3
+
+Energie
+
+Présentation sous forme électronique
+
+Si l’étiquette-énergie – dans sa variante de base ou simplifiée – est présentée sous
+forme électronique lors de la vente d’une voiture de tourisme, il convient de respecter en outre les exigences suivantes:
+a.
+
+l’étiquette-énergie doit apparaître sur la page par défaut. Elle ne doit pas être
+masquée par un mode veille, par un économiseur d’écran ou de toute autre
+manière.
+
+b.
+
+Si d’autres informations concernant la voiture de tourisme sont présentées
+sous forme électronique, la page par défaut doit réapparaître toutes les
+20 secondes.
+
+3.4
+
+Présentation dans la publicité figurant sur des imprimés
+et des listes
+
+La présentation des indications visées aux ch. 2.5 à 2.7 et 2.9 dans la publicité figurant sur des imprimés et sur des listes doit respecter les règles suivantes:
+a.
+
+taille minimale des caractères: les indications visées au ch. 2.2.1, let. a et b,
+doivent apparaître au minimum dans la taille de la police du texte;
+
+b.
+
+la consommation d’énergie est indiquée comme suit: «x l/100 km» ou
+«x m3/100 km» ou «x kWh/100 km»;
+
+c.
+
+les émissions de CO2 sont indiquées comme suit: «x g CO2/km (moyenne de
+toutes les voitures neuves vendues y g/km)»;
+
+d.
+
+les catégories d’efficacité énergétique A à G sont indiquées comme suit:
+«catégorie d’efficacité énergétique X».
+
+3.5
+
+Présentation pour la publicité dans les médias
+électroniques visuels
+
+La publicité dans les médias électroniques visuels doit afficher au moins les indications sur la consommation d’énergie, sur les émissions de CO2 et sur la catégorie
+d’efficacité énergétique de la voiture de tourisme et ce, suffisamment longtemps
+pour qu’elles puissent être lues.
+
+4
+4.1
+4.1.1
+
+120
+
+Adaptation et information
+Adaptation
+Le DETEC adapte chaque année les catégories d’efficacité énergétique A à
+G de l’étiquette-énergie en fonction des types de véhicules sur le marché.
+
+730.01
+
+Ordonnance
+
+4.1.2
+
+Il adapte chaque année la valeur moyenne des émissions de CO2 en fonction
+des voitures neuves immatriculées et fixe la part des biocarburants.
+
+4.1.3
+
+Pour les voitures de tourisme à propulsion électrique dont les batteries
+peuvent être rechargées sur le secteur, il fixe les émissions de CO2 en fonction de la production d’électricité et les vérifie régulièrement.
+
+4.1.4
+
+Il vérifie chaque année les facteurs permettant de calculer les équivalents
+essence et les équivalents essence d’énergie primaire et les adapte au nouvel
+état des connaissances scientifiques et techniques ainsi qu’en fonction de
+l’évolution sur le plan international.
+
+4.1.5
+
+Il calcule chaque année les paramètres nécessaires pour calculer l’indice visé
+au ch. 2.7.3.
+
+4.1.6
+
+Les adaptations sont publiées au plus tard le 31 juillet de l’année en cours et
+elles entrent en vigueur le 1er janvier de l’année suivante.
+
+4.2
+
+Information du public
+
+4.2.1
+
+L’OFEN collecte chaque année les données relatives à la consommation
+d’énergie et aux émissions de CO2 de toutes les voitures neuves immatriculées au cours de l’année précédente, et en informe le public. Il peut confier
+ces tâches à des tiers.
+
+4.2.2
+
+Les vendeurs de voitures de tourisme et les autres personnes concernées
+fournissent les données et documents nécessaires à cette étude.
+
+4.3
+
+Etablissement et remise de listes
+
+4.3.1
+
+L’OFEN crée des bases de données et établit des listes comportant les indications visées au ch. 2.2.1, let. f à h, pour toutes les voitures de tourisme
+neuves mises sur le marché. Il établit notamment des classements en fonction du critère de la consommation d’énergie et des émissions de CO2. Les
+listes sont établies sur le modèle de l’annexe II de la directive 1999/94/CE
+du Parlement européen et du Conseil du 13 décembre 1999150 concernant la
+disponibilité d’informations sur la consommation de carburant et les émissions de CO2 à l’intention des consommateurs lors de la commercialisation
+des voitures particulières neuves.
+
+4.3.2
+
+L’OFEN livre aux vendeurs de voitures de tourisme neuves les listes visées
+au ch. 4.3.1. Celles-ci doivent être exposées sur le lieu de vente et remises
+gratuitement sur demande.
+
+4.3.3
+
+L’OFEN peut confier ces tâches à des tiers.
+
+150
+
+JO L 12 du 18.1.2000, p. 16.
+
+121
+
+730.01
+
+5
+
+Energie
+
+Disposition transitoire
+
+Les vendeurs de voitures de tourisme neuves devront marquer les voitures au moyen
+de l’étiquette-énergie conformément au présent appendice au plus tard à partir du
+1er janvier 2012. Jusqu’à cette date, l’étiquette-énergie peut être réalisée conformément aux dispositions du présent appendice ou à celles de l’appendice 3.6 dans la
+version de l’ordonnance du 9 juin 2006151.
+
+151
+
+122
+
+RO 2006 2411
+
+Ordonnance
+
+730.01
+Appendice 3.7152
+
+152
+
+Actuellement appendice 2.7.
+
+123
+
+730.01
+
+Energie
+
+Appendice 3.8153
 (art. 7, al. 1 et 2, 11, al. 1 et 2)
 
 Indication de la consommation d’énergie des climatiseurs
@@ -7432,9 +6961,9 @@ Indication de la consommation d’énergie et marquage
 La consommation d’énergie est indiquée conformément :
 a. à la directive 92/75/CEE du Conseil du 22 septembre 1992 concernant
 l’indication de la consommation des appareils domestiques en énergie
-et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits150, et
+et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits154, et
 b. à la directive 2002/31/CE de la Commission du 22 mars 2002 sur
-l’application de la directive 92/75/CEE du Conseil concernant l’étiquetage énergétique des appareils de climatisation151.
+l’application de la directive 92/75/CEE du Conseil concernant l’étiquetage énergétique des appareils de climatisation155.
 
 2.2
 
@@ -7449,11 +6978,11 @@ Procédure d’expertise énergétique
 La consommation d’énergie et les autres propriétés des appareils mentionnés au
 ch. 1 sont mesurées conformément à la norme européenne NE 14511.
 
-149
-150
-151
+153
+154
+155
 
-118
+124
 
 Introduit par le ch. II al. 3 de l’O du 9 juin 2006 (RO 2006 2411).
 JOCE L 297 du 13.10.1992, p. 16
@@ -7472,13 +7001,13 @@ Disposition transitoire
 Les appareils ne répondant pas aux exigences du présent appendice doivent être
 retirés du marché d’ici au 31 décembre 2006.
 
-119
+125
 
 730.01
 
 Energie
 
-Appendice 4152
+Appendice 4156
 (art. 1c)
 
 Exigences concernant la comptabilité électrique et le marquage
@@ -7525,9 +7054,9 @@ a
 b
 c
 
-152
+156
 
-120
+126
 
 Biomasse solide et liquide ainsi que biogaz
 Selon art. 7a de la loi
@@ -7570,7 +7099,7 @@ catégorie, sauf pour la catégorie principale «Agents énergétiques non véri
 1.9
 
 Si la part des «Agents énergétiques non vérifiables» est supérieure à 20 %,
-une explication doit être fournie. L’office règle les détails dans l’instrument
+une explication doit être fournie. L’OFEN règle les détails dans l’instrument
 d’exécution visé au ch. 1.11.
 
 1.10
@@ -7584,7 +7113,7 @@ revendeurs suisses ou étrangers ou encore à des consommateurs finaux
 
 1.11
 
-En collaboration avec les entreprises du secteur de l’électricité, l’office
+En collaboration avec les entreprises du secteur de l’électricité, l’OFEN
 élabore un instrument d’exécution de la comptabilité électrique.
 
 2
@@ -7608,7 +7137,7 @@ par une autre entreprise.
 
 Le marquage doit faire référence à partir du 1er juillet au plus tard aux données de l’année civile précédente.
 
-121
+127
 
 730.01
 
@@ -7795,7 +7324,7 @@ renouvelables
 Courant au bénéfice de mesures d'encouragement: 45% d'énergie hydraulique, 7% d'énergie solaire, 20% d'énergie éolienne, 25% de biomasse et
 de déchets issus de la biomasse, 3% de géothermie
 
-122
+128
 
 730.01
 
@@ -7892,10 +7421,10 @@ En Suisse
 Courant au bénéfice de mesures d'encouragement: 45% d'énergie hydraulique, 7% d'énergie solaire, 20% d'énergie éolienne, 25% de
 biomasse et de déchets issus de la biomasse, 3% de géothermie
 
-123
+129
 
 730.01
 
-124
+130
 
 Energie
