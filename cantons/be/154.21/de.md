@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/124762/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/124776/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -1281,10 +1281,17 @@ Angaben
 
 50 bis 150
 
-b Rückforderung von zu Unrecht
-bezogenen Beitragen
+b Gebühr für den Zusatzaufwand 200
+bei nicht eingehaltenen
+Nachfristen zur Datenbearbeitung
+[Fassung vom 29. 6. 2011]
+
+c Rückforderung von zu Unrecht
+bezogenen Beitragen [Entspricht
 
 100 bis 200
+
+dem bisherigen Buchstaben b]
 
 2.3
 
@@ -1422,6 +1429,8 @@ und Märkte
 3.5
 3.6
 
+3.7
+
 Kurse für Fleischkontrollorgane
 [Fassung vom 21. 10. 2009]
 
@@ -1437,8 +1446,6 @@ oder Teilnehmer [Fassung vom
 vom 21. 10. 2009]
 
 21. 10. 2009]
-
-3.7
 
 ... [Aufgehoben am 21. 10. 2009]
 
@@ -1547,8 +1554,6 @@ Fassung vom 21. 10. 1998]
 
 4.1
 
-4.2
-
 Pachtzinsgenehmigungen
 (je nach Höhe des Pachtzinses)
 bis Fr. 5 000.–
@@ -1574,6 +1579,8 @@ Fr. 20 000.–
 über Fr. 20 000.–
 
 250
+
+4.2
 
 Verfügungen betreffend die
 parzellenweise Verpachtung
@@ -1759,6 +1766,7 @@ erfolgen.
 Die Kosten für Kursmaterialien
 gehen zulasten der
 Teilnehmenden.
+
 9.1.2 [Eingefügt am 9. 11. 2005] Informationsveranstaltungen für
 gebührenfrei
 die Gesamtheit der Landwirtinnen
@@ -2179,7 +2187,6 @@ Flachmooren usw.)
 
 Artenschutz (Bewilligungen für
 Erwerbszwecke)
-
 a Pilze
 
 100
@@ -2440,8 +2447,6 @@ nach Aufwand
 Ausleihe und Abgabe von Flugbildern
 [Fassung vom 20. 10. 2004]
 
-3.7
-
 a Leihgebühr pro Bildpaar und Monat
 
 5 bis 20
@@ -2449,6 +2454,8 @@ a Leihgebühr pro Bildpaar und Monat
 b Bearbeitungskosten
 
 10 bis 200
+
+3.7
 
 Verschiedenes
 – Porto und Verpackung
@@ -2606,14 +2613,14 @@ Vereinbarungen
 
 gebührenfrei
 
+gebührenfrei
+
+gebührenfrei
+
 7.6
 
 Übertragung der Bewirtschaftung des
 Staatswaldes an Dritte
-
-gebührenfrei
-
-gebührenfrei
 
 gebührenfrei
 
@@ -2852,6 +2859,8 @@ Bewilligungssperre
 
 Gastgewerbe
 
+nach Zeitaufwand
+
 4.1
 
 Allgemeine Anerkennung von
@@ -2860,8 +2869,6 @@ Ausweisen, Ausbildungen und
 beruflichen Tätigkeiten sowie
 Anerkennung der Abschlüsse der
 bernischen Berufsverbände
-
-nach Zeitaufwand
 
 4.2
 
@@ -2982,6 +2989,10 @@ Person
 
 100
 
+80 bis 400
+
+400 bis 2000
+
 7.2.3
 
 Zusatzgebühr bei Wechsel von
@@ -2995,16 +3006,10 @@ Person
 
 Mass und Gewicht
 
-80 bis 400
-
-400 bis 2000
-
 8.1
 
 Ausstellen eines
 Waagmeisterausweises
-
-40
 
 8.2
 
@@ -3165,6 +3170,8 @@ von Daten, sofern der
 Zeitaufwand grösser ist als eine
 Stunde; je Auswertung
 
+40
+
 nach Zeitaufwand
 
 Anhang II F [Eingefügt am 22. 11. 2003]
@@ -3172,7 +3179,6 @@ Gebührentarif der kantonalen Sonderstützpunkte Strassenrettung
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
 ist Artikel 8 des allgemeinen Teils anzuwenden.
-
 Taxpunkte
 1.
 
@@ -3185,10 +3191,9 @@ Fahrzeugaufwand
 2.1
 
 Grundgebühren
+a
 
 75 bis 90
-
-a
 
 25
 
@@ -3274,6 +3279,7 @@ Sonderfahrzeuge mit Anschaffungswert ab CHF 600 001. –
 Anhang III [Fassung vom 24. 1. 2001]
 Gebührentarif der Gesundheits- und Fürsorgedirektion
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
+
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
 ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -3408,6 +3414,10 @@ Bewilligungen im Heilmittelbereich 300 bis 600
 
 ... [Aufgehoben am 19. 6. 2002]
 
+200 bis 600
+
+300 bis 600
+
 3.6 [Fassung vom 19. 6. 2002]
 
 Bewilligungen im
@@ -3417,16 +3427,12 @@ Betäubungsmittelbereich
 
 Inspektionen
 
-200 bis 600
-
-300 bis 600
-
-300 bis 600
-
 3.7.1
 
 Ordentliche Inspektionen
 a
+
+300 bis 600
 
 300 bis 600
 
@@ -3981,6 +3987,9 @@ Adoptionsvermittlung
 Gebühren des Amts für
 Sozialversicherung und
 Stiftungsaufsicht [Ziffer 4.
+
+300 bis 500
+
 Fassung vom 20. 10. 1999]
 
 4.1
@@ -3988,20 +3997,18 @@ Fassung vom 20. 10. 1999]
 Stiftungen und
 Vorsorgeeinrichtungen
 
-300 bis 500
-
 4.1.1
 
 Übernahme oder Abgabe der
 Aufsicht
-
-200 bis 500
 
 4.1.2
 
 Eintrag einer Vorsorgeeinrichtung 400
 ins Register für die berufliche
 Vorsorge
+
+200 bis 500
 
 4.1.3 [Fassung vom 21. 10. 2009] Genehmigen von Urkunden und
 Urkundenänderungen
@@ -4127,9 +4134,6 @@ Versicherungsprämien entrichten
 4.1.12 [Fassung vom 21. 10.
 2009]
 
-4.1.13 [Entspricht der bisherigen
-Ziffer 4.1.12]
-
 bis zu Fr. 100 000.-
 
 100
@@ -4217,6 +4221,9 @@ Vorsorgeeinrichtung
 
 200
 
+4.1.13 [Entspricht der bisherigen
+Ziffer 4.1.12]
+
 Streichen einer
 Vorsorgeeinrichtung aus dem
 Register für die berufliche
@@ -4226,8 +4233,6 @@ Schlussberichts)
 
 für die erste Stiftung oder
 Vorsorgeeinrichtung
-
-300
 
 –
 
@@ -4240,6 +4245,8 @@ Die Maximalgebühr beträgt
 2009]
 
 4.1.15 [Fassung vom 21. 10.
+
+300
 
 100
 
@@ -4330,26 +4337,25 @@ Reglementsänderungen
 
 Vorprüfen von Statuten und
 Reglementen
-
-4.3.6
-
 –
 
 Die erste Vorprüfung ist in
 der Gebühr betreffend die
 Genehmigung inbegriffen.
 
+200
+
+200 bis 1000
+
 –
+
+4.3.6
 
 Für jede weitere
 Vorprüfung wird eine
 Gebühr zum halben Satz
 von Ziffer 4.3.2 bzw. 4.3.3
 erhoben.
-
-200
-
-200 bis 1000
 
 Jährliche Grundgebühr für die
 Ausübung der Aufsicht über die
@@ -4449,6 +4455,7 @@ Gebührentarif der Kreisgrundbuchämter
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
 ist Artikel 8 des allgemeinen Teils anzuwenden.
+
 Taxpunkte
 1.
 
@@ -4682,6 +4689,7 @@ Die Gebühr für die Eintragung der 200
 Eigentümerin oder des
 Eigentümers beträgt für das erste
 Grundstück
+
 Wird das Grundstück
 20
 gemeinschaftlich erworben,
@@ -4696,7 +4704,6 @@ mit demselben Erwerbsakt
 mehrere Grundstücke, beträgt die
 Gebühr für jedes weitere
 Grundstück
-
 3.1.2
 
 Die Gebühr für die Umwandlung 100
@@ -4756,6 +4763,8 @@ für die Eröffnung oder
 Rechtsbeziehung
 (Kopfdaten) im Grundbuch
 
+100
+
 b
 
 für jedes belastete und
@@ -4766,6 +4775,8 @@ oder in den
 Beziehungsgruppen des
 Rechts
 
+10
+
 Für die Bestimmung der Anzahl
 Grundstücke und Personen der
 Beziehungsgruppe oder der
@@ -4775,11 +4786,6 @@ belasteten Grundstück neu.
 Identische Personen werden pro
 Rechtsbeziehung jedoch nur
 einmal gezählt.
-
-100
-
-10
-
 3.3
 
 Grundpfandrechte
@@ -8375,7 +8381,7 @@ Zugriff mit Informatikmitteln auf das
 Grundstückdateninformationssystem
 GRUDIS je Kalenderjahr
 Die Jahresgebühr wird zu Beginn des
-Kalenderjahrs fällig. Wird das
+Kalenderjahres fällig. Wird das
 Zugriffsrecht nicht auf Beginn des
 Kalenderjahres erteilt, ist die
 Jahresgebühr im ersten Jahr pro rata
@@ -8476,7 +8482,7 @@ f
 
 Versorgungs- und
 Entsorgungswerke [Fassung
-vom 14. 10. 2009]
+vom 4. 5. 2011]
 
 Bemessungsgrundlage bildet die
 Anzahl der durch das Werk
@@ -8494,6 +8500,9 @@ Die Gebühr beträgt höchstens
 5 000
 25 000
 
+Für Werke, deren Anzahl versorgter
+Personen nicht bestimmbar ist,
+beträgt die Gebühr
 g
 
 Bernische Pensionskasse und
@@ -8509,6 +8518,8 @@ i
 
 Organisationseinheiten der
 Bundesverwaltung [Eingefügt
+
+5 000
 
 5 000
 
@@ -8553,7 +8564,6 @@ Bezug der
 Ausschreibungsunterlagen
 
 500 bis 2 500
-
 bis 2 Prozent des
 Vergabepreises
 100 bis 500
@@ -8619,16 +8629,23 @@ Beanstandungen
 3.3
 
 Genehmigung von Linienführungen
-und Schutzzonenverfahren nach
-Wasserversorgungsgesetz (WVG)
-und Nutzung der Wasserkräfte und
-Gebrauchswasser nach
-Wassernutzungsgesetz (WNG)
+nach Wasserversorgungsgesetz
+(WVG) und Gewässerschutzgesetz
+(KGSchG), Schutzzonenverfahren
+nach WVG sowie Nutzung der
+Wasserkräfte und Gebrauchswasser
+nach Wassernutzungsgesetz (WNG)
+[Fassung vom 4. 5. 2011]
 
 3.3.1
 
 Genehmigung von Linienführungen
-nach WVG
+nach WVG und KGSchG [Fassung
+
+nach Zeitaufwand
+
+vom 4. 5. 2011]
+
 a
 
 für besonders hohen
@@ -8642,7 +8659,6 @@ b
 Behandlung mutwilliger
 Einsprachen
 
-gebührenfrei
 400 bis 4 000
 
 200 bis 2 000
@@ -8665,8 +8681,15 @@ Nutzungsbewilligungen nach WNG
 
 3.3.5
 
-Baubewilligungen nach Art. 19 WNG: 100 bis 20 000
+Baubewilligungen nach Art. 18a
+100 bis 20 000
+WNG:
 1 Promille der Baukosten, zusätzlich:
+
+300 bis 5 000
+
+[Fassung vom 4. 5. 2011]
+
 a
 
 Behandlung unerledigter,
@@ -8677,8 +8700,6 @@ b
 Behandlung von
 Ausnahmegesuchen, pro
 Gesuch
-
-300 bis 5 000
 
 nach Zeitaufwand
 
@@ -8694,6 +8715,9 @@ Gewässerschutzgesetzgebung
 
 Wasserbaubewilligungen,
 Wasserbaupolizeibewilligungen:
+
+3.3.8
+
 a
 
 Pauschal-/Grundgebühr
@@ -8702,11 +8726,8 @@ b
 
 Bearbeitungsgebühr
 
-3.3.8
-
 Spezialfälle im öffentlichen Interesse
-(z. B. Konzessionen für
-Wärmepumpen)
+[Fassung vom 4. 5. 2011]
 
 3.4
 
@@ -8718,6 +8739,11 @@ Schwemmholzentsorgung
 Benützung des Transportschiffes pro
 Stunde
 (ohne Bedienungspersonal):
+
+120
+100 bis 2 000
+gebührenfrei
+
 a
 
 ohne Benützung Ladekran
@@ -8731,17 +8757,12 @@ c
 mit Benützung Ladekran und
 Abstützrohren.
 
-Langzeiteinsätze können pauschal
-verrechnet werden.
-
-120
-100 bis 2 000
-gebührenfrei
-
 250
 310
 340
 
+Langzeiteinsätze können pauschal
+verrechnet werden.
 Je nach Einsatzart kann zusätzlich
 eine Bereitstellungspauschale
 erhoben werden
@@ -8829,6 +8850,9 @@ zu keinen Beanstandungen
 führen und die nachfolgend
 nicht speziell geregelt sind.
 
+100 bis 4 000
+gebührenfrei
+
 Für Leistungen, die im Rahmen der
 gesetzlichen Bestimmungen dauernd
 oder gelegentlich durch Private
@@ -8836,26 +8860,24 @@ erbracht werden, können von den
 nachstehenden Gebühren
 abweichende Tarife festgelegt
 werden.
-
-100 bis 4 000
-gebührenfrei
-
 3.8
+
+ARA-Beratung und ARA-Kontrolle:
+Gebührenfrei sind die periodischen
+Kontrollen bei Kläranlagen über 200
+EW und stichprobenweise
+vorgenommene Kontrollen bei
+Kleinkläranlagen unter 200 EW, die
+ohne vorherige Mahnung
+durchgeführt werden. In den übrigen
+Fällen kommen folgende Gebühren
+zur Anwendung: [Fassung vom 4. 5.
+2011]
 
 3.9
 
 3.10
 
-ARA-Beratung und ARA-Kontrolle:
-Gebührenfrei sind die periodischen
-Kontrollen bei Kläranlagen über 100
-EW und stichprobenweise
-vorgenommene Kontrollen bei
-Kleinkläranlagen unter 100 EW, die
-ohne vorherige Mahnung
-durchgeführt werden. In den übrigen
-Fällen kommen folgende Gebühren
-zur Anwendung:
 a
 
 Kleinkläranlagen
@@ -8899,6 +8921,12 @@ Bewilligungen für
 Gemeindesammelstellen
 
 Materialentnahmen (pro 100 m3)
+Die Gebühr beträgt mindestens 500,
+maximal 20 000 Taxpunkte
+
+3.11
+
+Tankanlagen
 
 200 bis 500
 200 bis 800
@@ -8917,11 +8945,6 @@ Materialentnahmen (pro 100 m3)
 
 1 bis 5
 
-Die Gebühr beträgt mindestens 500,
-maximal 20 000 Taxpunkte
-3.11
-
-Tankanlagen
 a
 
 Tankbewilligungen: der tiefere
@@ -8940,10 +8963,6 @@ b
 
 Anordnung der
 Ersatzvornahme
-
-113 bis 2 700
-
-250
 
 c
 
@@ -8984,6 +9003,10 @@ b
 Tarif pro Stunde oder Tag
 (ohne Personal)
 
+113 bis 2 700
+
+250
+
 300
 100
 
@@ -9011,6 +9034,13 @@ pro Stunde
 Tankkontrollfahrzeuge, pro
 Stunde
 
+300 bis 1 000
+
+150 bis 500
+
+150 bis 500
+50 bis 100
+
 –
 
 Saug- und
@@ -9025,20 +9055,6 @@ Stunde
 –
 
 Mobile Ölabscheider, pro Tag
-Wasserfahrzeuge
-Müssen bei Schadenfällen
-Wasserfahrzeuge des Amtes
-für Wasser und Abfall
-eingesetzt werden, kommen
-die Tarife gemäss Ziff. 3.4 zur
-Anwendung.
-
-300 bis 1 000
-
-150 bis 500
-
-150 bis 500
-50 bis 100
 
 100 bis 300
 
@@ -9046,6 +9062,13 @@ Anwendung.
 
 100 bis 200
 
+Wasserfahrzeuge
+Müssen bei Schadenfällen
+Wasserfahrzeuge des Amtes
+für Wasser und Abfall
+eingesetzt werden, kommen
+die Tarife gemäss Ziff. 3.4 zur
+Anwendung.
 c
 
 zusätzlich pro km
@@ -9087,6 +9110,9 @@ Ziffer 3.12.5.
 3.12..5
 
 Personalaufwand
+
+3.12.6
+
 a
 
 Öl- und
@@ -9097,12 +9123,20 @@ b
 
 pro Hauptmahlzeit
 
-3.12.6
-
 Brandfälle: Bei Brandfällen gilt dieser
 Tarif nur, soweit die Gesetzgebung
 über das Feuerwehrwesen keine
 Anwendung findet.
+
+2 bis 6
+
+5 bis 10
+
+50 bis 120
+
+30 bis 120
+
+25
 
 3.12.7
 
@@ -9127,16 +9161,6 @@ Gebührentarif für die amtlichen
 Laboratorien der
 Lebensmittelkontrolle der
 Schweiz.
-
-2 bis 6
-
-5 bis 10
-
-50 bis 120
-
-30 bis 120
-
-25
 
 b
 
@@ -9215,14 +9239,15 @@ Fachberichte [Fassung vom 29.
 
 Pauschal-/Grundgebühr
 
+–
+
+Bearbeitungsgebühr
+
 120
 
 100 bis 800
-–
 
 b
-
-Bearbeitungsgebühr
 
 Wasserbaupolizeibewilligungen
 120
@@ -9322,9 +9347,6 @@ k
 Kiesentnahmegebühr aus
 Gewässern für gewerbliche
 Zwecke pro m3
-
-5 bis 15
-
 Bei der Gebührenfestsetzung
 sind das öffentliche Interesse
 an der Materialentnahme und
@@ -9340,6 +9362,9 @@ bleiben vorbehalten. Sie
 bedürfen der Zustimmung der
 Finanzdirektion. Ausstellung
 der Verfügung
+
+5 bis 15
+
 120
 –
 
@@ -9742,6 +9767,8 @@ Bausachen
 ordentliche Baugesuche: 1
 Promille der Baukosten
 
+100 bis 20 000
+
 –
 
 generelle Baugesuche: 0,7
@@ -9754,8 +9781,6 @@ Baubewilligung
 nachfolgende Baugesuche
 (Ausführungsprojekt): 0,5
 Promille der Baukosten
-
-100 bis 20 000
 
 700 bis 14 000
 
@@ -9861,6 +9886,8 @@ inklusive Jetonsapparate
 
 ... [Aufgehoben am 14. 10. 2009]
 
+100–300
+
 9.
 
 Passation der Rechnungen von
@@ -9889,8 +9916,6 @@ gemischten Gemeinden
 Zwecken) bei einem reinen
 Vermögen [Fassung vom 5. 7.
 2000]
-
-100–300
 
 bis Fr. 50'000.–
 
@@ -9974,6 +9999,8 @@ Auskunfterteilung und
 Zurverfügungstellen der Akten an
 die Versicherungsgesellschaften
 
+40
+
 10.4
 
 ... [Aufgehoben am 14. 10. 2009]
@@ -9986,8 +10013,6 @@ die Versicherungsgesellschaften
 
 ... [Aufgehoben am 25. 10. 1995]
 
-40
-
 Anhang
 22.2.1995 V
 BAG 95–24, in Kraft am 1. 5. 1995
@@ -9999,7 +10024,6 @@ BAG 95–48 (Art. 15), in Kraft am 1. 10. 1995
 über die Fischerei, BAG 95–63 (Art. 16), in Kraft am 1. 1. 1996
 18.10.1995 V
 BAG 95–86, in Kraft am 1. 1. 1996
-
 II.
 Diese Änderung tritt am 1. Januar 1996 in Kraft. Die neuen Gebührensätze (Ziffer 2.4) gelten für alle
 Teilungspläne ab Steuerjahr 1995, die zu diesem Zeitpunkt nicht bereits eröffnet worden sind.
@@ -10034,6 +10058,7 @@ BAG 97–16, in Kraft am 1. 4. 1997
 26. 2.1997 V
 BAG 97–28, in Kraft am 1. 5. 1997
 17. 9.1997 V
+
 Personentransportverordnung, BAG 97–75 (Art. 13), in Kraft am 1. 1. 1998
 8.10.1997 V
 über die Berufslehre, BAG 97–76 (II.), in Kraft am 1. 1. 1998
@@ -10052,7 +10077,6 @@ BAG 98–45, in Kraft am 1. 10. 1998
 Übergangsbestimmungen:
 Die jährliche Gebühr nach Ziffer 2.1 Buchstabe cAnhang VIII der Verordnung vom 22. Februar 1995 über
 die Gebühren der Kantonsverwaltung gilt auch für Verträge betreffend den Datenbezug im Abonnement,
-
 die vor dem Inkrafttreten dieser Änderung abgeschlossen worden sind.
 14.10.1998 V
 Kantonale Rohrleitungsverordnung, BAG 98–74 (Art. 15), in Kraft am 28. 12. 1998
@@ -10087,6 +10111,7 @@ BAG 00–60, in Kraft am 1. 10. 2000
 BAG 00–84, in Kraft am 1. 1. 2001
 25.10.2000 V
 über die Berufsbildung und die Berufsberatung, BAG 00–112 (Art. 144), in Kraft am 1. 1. 2001
+
 20.10.2000 V
 BAG 00–114, in Kraft am 1. 1. 2001
 25.10.2000 V
@@ -10103,7 +10128,6 @@ II.
 des Wintersemesters 2001/2002 die bis zum 31. Dezember 2001 gültige Regelung.
 2. Die Fachschulen 1 und 2 des mlz sind für Teilnehmende des Wintersemesters 2001/2002
 gebührenfrei.
-
 Inkrafttreten
 Diese Änderung tritt mit Ausnahme der Ziffern 1.1.1, 1.1.5 und 1.2.2 des Anhanges II B am 1. Januar 2002
 in Kraft. Die Ziffern 1.1.5 und 1.2.2 des Anhanges II B treten rückwirkend auf den 1. August 2001 in Kraft.
@@ -10139,6 +10163,7 @@ BAG 03–19, in Kraft am 1. 4. 2003
 7.5.2003 V
 BAG 03–40, in Kraft am 1. 8. 2003
 23.6.2003 V
+
 über die Ausbildung und die Diplomierung in Erziehungsberatung-Schulpsychologie, BAG 03–68 (Art. 31),
 in Kraft am 1. 8. 2003
 23.6.2003 V
@@ -10156,7 +10181,6 @@ BAG 04–24, in Kraft am 1. 7. 2004
 23.6.2004 V
 über die Aufnahmen und Promotionen an den kantonalen Fachmittelschulen mit Fachmaturität, BAG 04–
 54 (Art. 27), in Kraft am 1. 8. 2004
-
 16.6.2004 V
 BAG 04–53, in Kraft am 1. 10. 2004
 20.10.2004 V
@@ -10192,6 +10216,7 @@ Kraft am 1. 1. 2006
 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 05–136 (Art. 151), in Kraft am 1.
 1. 2006
 1.3.2006 V
+
 über das Einbürgerungsverfahren, BAG 06–36 (Art. 20), in Kraft am 1. 6. 2006
 17.5.2006 V
 über das Vernehmlassungs- und Mitberichtsverfahren, BAG 06–63 (II.), in Kraft am 1. 8. 2006
@@ -10208,7 +10233,6 @@ BAG 06–114, in Kraft am 1. 11. 2006
 22.11.2006 V
 BAG 07–13, in Kraft am 1. 2. 2007
 23.5.2007 EV
-
 zur eidgenössischen Tierschutzgesetzgebung, BAG 07–68 (II.), in Kraft am 1. 8. 2007
 20.6.2007 V
 über das Grundstückdateninformationssystem, BAG 07–75 (II.), in Kraft am 1. 9. 2007
@@ -10245,6 +10269,7 @@ Kantonale Tierschutzverordnung, BAG 09–19 (Art. 41), in Kraft am 1. 4. 2009
 29.4.2009 V
 über den Einsatz von Videoüberwachungsgeräten bei Massenveranstaltungen und an öffentlichen Orten,
 BAG 09–49 (Art. 16), in Kraft am 1. 7. 2009
+
 27.5.2009 V
 BAG 09–57, in Kraft am 1. 8. 2009
 24.6.2009 V
@@ -10261,7 +10286,6 @@ BAG 09–91, in Kraft am 1. 11. 2009
 BAG 09–119, in Kraft am 1. 1. 2010
 21.10.2009 V
 Fleischkontrollverordnung, BAG 09–125 (II.), in Kraft am 1. 1. 2010
-
 21.10.2009 V
 über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BAG 09–127 (Art. 21), in Kraft am 1.
 1. 2010
@@ -10283,3 +10307,7 @@ BAG 10–108, in Kraft am 1. 1. 2011
 BAG 10–104, in Kraft am 1. 2. 2011
 15.12.2010 V
 Rebbauverordnung, BAG 11–5 (II.), in Kraft am 1. 3. 2011
+4.5.2011 V
+BAG 11–44, in Kraft am 1. 8. 2011
+29.6.2011 V
+über Produktion und Vermarktung in der Landwirtschaft, BAG 11–63 (II.), in Kraft am 1. 8. 2011
