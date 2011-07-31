@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.100"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/46091/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/46096/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8615"
 format: "pdf"
 ---
@@ -22,8 +22,8 @@ Allgemeine Bestimmungen
 
 Art. 1
 1
-Zuständiges Departement für den Natur- und Heimatschutz ist das Zuständigkeit
-Erziehungs-, Kultur- und Umweltschutzdepartement (Departement).
+Zuständiges Departement für den Natur- und Heimatschutz ist das Erzie- Zuständigkeit
+hungs-, Kultur- und Umweltschutzdepartement (Departement).
 2
 Zuständige Fachstellen sind:
 a) für die Bereiche Landschafts- und Naturschutz das Amt für Natur und
@@ -36,10 +36,9 @@ landwirtschaftlichen Beiträge für ökologische Ausgleichsflächen von besonder
 Art. 2
 1
 Die Präsidentin oder der Präsident und die Mitglieder der Natur- und Natur- und
-eimatschutzHeimatschutzkommission werden von der Regierung auf eine Amts- H
-kommission
-dauer von vier Jahren gewählt. Die Kommission setzt sich aus höchstens
-neun Mitgliedern zusammen.
+Heimatschutzkommission werden von der Regierung auf eine Amtsdauer Heimatschutzkommission
+von vier Jahren gewählt. Die Kommission setzt sich aus höchstens neun
+Mitgliedern zusammen.
 2
 Bei der Zusammensetzung der Kommission sind die verschiedenen Aufgabenbereiche gemäss Artikel 1 des Kantonalen Natur- und Heimatschutzgesetzes 2) zu berücksichtigen.
 3
@@ -51,7 +50,7 @@ Ansätze gemäss den Bestimmungen der Personalgesetzgebung für nebenamtliche Mi
 1) BR 110.100
 2) BR 496.000
 
-1.07.2011
+1.01.2012
 
 1
 
@@ -117,7 +116,7 @@ Fachstelle zu richten.
 3
 Die Fachstelle prüft eingehende Gesuche. Die Zuständigkeit für die Gewährung von Mitteln richtet sich nach Artikel 20.
 
-1.07.2011
+1.01.2012
 
 Kantonale Natur- und Heimatschutzverordnung
 
@@ -145,11 +144,9 @@ Die Ersatzabgabe wird einer eigenen Spezialfinanzierung gemäss den
 Bestimmungen der Finanzhaushaltgesetzgebung zugewiesen.
 Art. 8
 1
-Die Ersatzabgabe wird für Projekte zur Neuschaffung, Wiederherstel- Verwendung der
-lung und Aufwertung von schutzwürdigen Biotopen einschliesslich Pro- Ersatzabgabe
-jektierung und Landerwerb verwendet. Die Verwendung der Mittel erfolgt
-soweit möglich in derselben Region, wobei Fruchtfolgeflächen soweit
-möglich zu schonen sind.
+Die Ersatzabgabe wird für Projekte zur Neuschaffung, Wiederherstellung Verwendung der
+und Aufwertung von schutzwürdigen Biotopen einschliesslich Projektie- Ersatzabgabe
+rung und Landerwerb verwendet. Die Verwendung der Mittel erfolgt soweit möglich in derselben Region, wobei Fruchtfolgeflächen soweit möglich zu schonen sind.
 2
 Gesuche um Freigabe von Mitteln für Ersatzmassnahmen sind an die
 Fachstelle zu richten.
@@ -169,7 +166,7 @@ Die Pflege der Hecken und Feldgehölze erfolgt in Absprache und nach
 den Anweisungen des zuständigen Forstdienstes. Dieser kontrolliert die
 Heckenpflegeleistungen im Rahmen seiner hoheitlichen Aufgaben.
 
-1.07.2011
+1.01.2012
 
 3
 
@@ -190,11 +187,6 @@ Pilzsammeln
 
 Aufsicht
 
-Kantonales
-Bauinventar
-
-4
-
 Artenschutz
 
 Art. 10
@@ -204,19 +196,24 @@ Art. 11
 Die Gemeinden sorgen bei der Ausscheidung von Pflanzen- und Pilzschutzgebieten für eine angemessene Mitwirkung der Bevölkerung und
 der betroffenen Grundeigentümerinnen und Grundeigentümer.
 Art. 12
-1
-Das Sammeln von Pilzen ist vom 1. bis 10. Tag jedes Monats im ganzen
-Kanton verboten.
+1 1)
+In Pilzschutzgebieten ist das Sammeln von Pilzen verboten.
 2
-An den übrigen Tagen dürfen pro Tag und Person höchstens 2 kg Pilze
-gesammelt werden.
-3
-Das Sammeln von Pilzen in Gruppen von mehr als drei Personen ist verboten. Ausgenommen von diesem Verbot sind Familien sowie von der
-Fach stelle bewilligte Ausnahmen für Exkursionen.
+Das Sammeln von Pilzen ist vom 1. bis und mit dem 10. Tag jedes
+Monats verboten. An den übrigen Tagen dürfen pro Tag und Person
+höchstens 2 kg Pilze gesammelt werden.
+3 2)
+Das Sammeln von Pilzen in Gruppen von mehr als drei Personen ist
+verboten. Ausgenommen von diesem Verbot sind Familien
 4
 Der Gebrauch von Rechen, Hacken und anderen Geräten zum Sammeln
 von Pilzen sowie das mutwillige Zerstören von Pilzen sind nicht zulässig.
+5 3)
+Die Fachstelle kann in Einzelfällen zu wissenschaftlichen oder zu
+Lehrzwecken Ausnahmen von den Verboten und Beschränkungen nach
+den Absätzen 1 bis 3 bewilligen.
 Art. 13
+1
 Für die Überwachung und Einhaltung der Bestimmungen zum Schutz
 der Pflanzen und Pilze sorgen die Organe der Polizei, des Forstdienstes,
 der Jagd- und Fischereiaufsicht sowie die Hilfsaufseherinnen und Hilfsaufseher für den Pflanzen- und Pilzschutz.
@@ -224,7 +221,16 @@ der Jagd- und Fischereiaufsicht sowie die Hilfsaufseherinnen und Hilfsaufseher f
 Die Hilfsaufseherinnen und Hilfsaufseher für den Pflanzen- und Pilzschutz werden vom Departement für die Dauer von jeweils vier Jahren gewählt. Sie haben in der Ausübung ihrer Tätigkeit Dritten gegenüber die
 Stellung eines nebenamtlichen Mitarbeitenden des Kantons und erhalten
 vom Departement einen Ausweis.
-1
+
+1) Fassung gemäss RB vom 5. Juli 2011; am 1. August 2011 in Kraft getreten
+2) Fassung gemäss RB vom 5. Juli 2011; am 1. August 2011 in Kraft getreten
+3) Einfügung gemäss RB vom 5. Juli 2011; am 1. August 2011 in Kraft getreten
+
+4
+
+1.01.2012
+
+Kantonale Natur- und Heimatschutzverordnung
 
 III.
 
@@ -234,25 +240,22 @@ Heimatschutz
 
 DENKMALPFLEGE
 
-Art. 14
-1
-Bei der Erstellung des kantonalen Inventars der schutzwürdigen Bauten
-und Anlagen werden die Inventare und Sachpläne des Bundes, die Richtund Nutzungspläne des Kantons und der Gemeinden sowie weitere
-Grundlagen berücksichtigt.
-1.07.2011
-
-Kantonale Natur- und Heimatschutzverordnung
-
 496.100
 
+Art. 14
+1
+Bei der Erstellung des kantonalen Inventars der schutzwürdigen Bauten Kantonales
+und Anlagen werden die Inventare und Sachpläne des Bundes, die Richt- Bauinventar
+und Nutzungspläne des Kantons und der Gemeinden sowie weitere
+Grundlagen berücksichtigt.
 2
 Das Inventar kann bei der kantonalen Denkmalpflege eingesehen werden.
-
 Art. 15
 1
 Nach der Anordnung von vorsorglichen Schutzmassnahmen sind durch Definitive
-chutzmassdie zuständige Behörde innert drei Monaten definitive Schutzmassnah- Snahmen
-men im Sinne von Artikel 26 des Kantonalen Natur- und Heimatschutzgesetzes zu erlassen.
+die zuständige Behörde innert drei Monaten definitive Schutzmassnahmen Schutzmassnahmen
+im Sinne von Artikel 26 des Kantonalen Natur- und Heimatschutzgesetzes
+zu erlassen.
 2
 Die vorsorglichen Schutzmassnahmen werden hinfällig, wenn innert dieser Frist auf die Anordnung von definitiven Schutzmassnahmen verzichtet
 wird.
@@ -283,31 +286,35 @@ durch die zuständige Behörde begonnen werden.
 3
 In dringenden Fällen kann die für die Beitragsgewährung zuständige Behörde den vorzeitigen Beginn der Arbeiten bewilligen. Diese Bewilligung
 verleiht keinen Anspruch auf die Beitragsgewährung.
-Art. 18
-1
-Wesentliche Änderungen an Vorhaben, für welche Beiträge zugesichert Wesentliche
-wurden, sowie Änderungen, welche eine Anpassung der Beiträge zur Änderungen
-Folge haben können, sind der Fachstelle vor Inangriffnahme mitzuteilen.
-2
-Für eine Anpassung der Beitragszusicherung ist ein entsprechendes Gesuch einzureichen.
-Art. 19
-Die Beitragsgewährung entfällt, wenn Arbeiten oder Massnahmen vor Verwirkung
-der Beitragszusicherung begonnen wurden oder wesentliche Änderun-
 
-1.07.2011
+1.01.2012
 
 5
 
 496.100
 
-Kantonale Natur- und Heimatschutzverordnung
-gen am Vorhaben während der Realisierung nicht vorgängig von der für
-die Beitragsgewährung zuständigen Behörde bewilligt wurden.
+Wesentliche
+Änderungen
+
+Verwirkung
 
 Begutachtung
 
 Zuständigkeit
 
+Kantonale Natur- und Heimatschutzverordnung
+
+Art. 18
+1
+Wesentliche Änderungen an Vorhaben, für welche Beiträge zugesichert
+wurden, sowie Änderungen, welche eine Anpassung der Beiträge zur
+Folge haben können, sind der Fachstelle vor Inangriffnahme mitzuteilen.
+2
+Für eine Anpassung der Beitragszusicherung ist ein entsprechendes Gesuch einzureichen.
+Art. 19
+Die Beitragsgewährung entfällt, wenn Arbeiten oder Massnahmen vor der
+Beitragszusicherung begonnen wurden oder wesentliche Änderungen am
+Vorhaben während der Realisierung nicht vorgängig von der für die Beitragsgewährung zuständigen Behörde bewilligt wurden.
 Art. 20
 Die zuständigen Fachstellen unterbreiten Beitragsgesuche von über
 200 000 Franken der kantonalen Natur- und Heimatschutzkommission.
@@ -338,14 +345,6 @@ Landschaftsschutzes stehen.
 
 1
 
-3. Massnahmen
-des
-Heimatschutzes
-a) Kosten der
-Erhaltung
-
-1
-
 6
 
 Art. 23
@@ -356,34 +355,40 @@ Ein Kantonsbeitrag wird nur gewährt, wenn sich die Gemeinden, deren
 Gebiet in den Park einbezogen ist, angemessen an den Kosten beteiligen.
 3
 Die Höhe des Kantonsbeitrages sowie die Einzelheiten der Beitragsgewährung werden im Rahmen einer Leistungsvereinbarung mit der Parkträgerschaft geregelt.
-Art. 24
-Die Kantonsbeiträge an die anrechenbaren Kosten der Erhaltung, Instandstellung und Pflege von schutzwürdigen Baudenkmälern betragen:
-a) 15 Prozent bei öffentlichen Bauten;
-b) 20 Prozent bei privaten Bauten;
-c) bis 35 Prozent für besonders aufwändige Massnahmen einschliesslich
-Massnahmen des Ortsbildschutzes.
-2
-Die Beiträge sind auf 300 000 Franken pro Objekt begrenzt. Die Regierung kann in ausserordentlichen Fällen höhere Beiträge gewähren.
 
-1.07.2011
+1.01.2012
 
 Kantonale Natur- und Heimatschutzverordnung
 
 496.100
 
+Art. 24
+Die Kantonsbeiträge an die anrechenbaren Kosten der Erhaltung, In- 3. Massnahmen
+des
+standstellung und Pflege von schutzwürdigen Baudenkmälern betragen:
+Heimatschutzes
+a) Kosten der
+a) 15 Prozent bei öffentlichen Bauten;
+Erhaltung
+b) 20 Prozent bei privaten Bauten;
+c) bis 35 Prozent für besonders aufwändige Massnahmen einschliesslich
+Massnahmen des Ortsbildschutzes.
+2
+Die Beiträge sind auf 300 000 Franken pro Objekt begrenzt. Die Regierung kann in ausserordentlichen Fällen höhere Beiträge gewähren.
+3
 Als anrechenbar gelten diejenigen Aufwendungen, welche unmittelbar
 bei der Erhaltung, Instandstellung oder Pflege des schutzwürdigen Baudenkmals anfallen.
-3
+1
 
 Art. 25
-Der Kantonsbeitrag an den Erwerb von schutzwürdigen Bauten von na- b) Kosten des
-tionaler Bedeutung beläuft sich auf höchstens 20 Prozent des amtlich ge- Erwerbs
+Der Kantonsbeitrag an den Erwerb von schutzwürdigen Bauten von natio- b) Kosten des
+naler Bedeutung beläuft sich auf höchstens 20 Prozent des amtlich ge- Erwerbs
 schätzten Kaufpreises des Objektes.
 Art. 26
 1
-Der Kantonsbeitrag an die Kosten der Erhaltung und Instandstellung c) Archäologische
-von archäologischen Fundstellen beträgt höchstens 35 Prozent der anre- Fundstellen
-chenbaren Kosten.
+Der Kantonsbeitrag an die Kosten der Erhaltung und Instandstellung von c) Archäologische
+archäologischen Fundstellen beträgt höchstens 35 Prozent der anrechenba- Fundstellen
+ren Kosten.
 2
 Die Beiträge sind auf 300 000 Franken pro Objekt begrenzt. Die Regierung kann in ausserordentlichen Fällen höhere Beiträge gewähren.
 3
@@ -391,10 +396,10 @@ Der Kantonsbeitrag an den Erwerb von archäologischen Fundstellen beläuft sich 
 Grundstücks.
 Art. 27
 1
-An Forschungsvorhaben werden nur Kantonsbeiträge ausgerichtet, 4. Forschung,
-ffentlichkeitswenn deren Ergebnisse einen konkreten Nutzen für den Vollzug der kan- Ö
-arbeit
-tonalen Natur- und Heimatschutzgesetzgebung erwarten lassen. Anrechenbar sind die Kosten für die Feldarbeit und deren Auswertung.
+An Forschungsvorhaben werden nur Kantonsbeiträge ausgerichtet, wenn 4. Forschung,
+deren Ergebnisse einen konkreten Nutzen für den Vollzug der kantonalen Öffentlichkeitsarbeit
+Natur- und Heimatschutzgesetzgebung erwarten lassen. Anrechenbar sind
+die Kosten für die Feldarbeit und deren Auswertung.
 2
 Die Kantonsbeiträge an Forschungsvorhaben sowie an Massnahmen zur
 Sensibilisierung der Öffentlichkeit für die Belange des Natur- und Heimatschutzes belaufen sich auf höchstens 35 Prozent der anrechenbaren
@@ -402,28 +407,29 @@ Kosten.
 3
 Die Kantonsbeiträge an Forschungsvorhaben werden in der Regel aufgrund der finanziellen Möglichkeiten der Gesuchstellenden sowie aufgrund der Leistungen der Gemeinden, sowie anderer öffentlich-rechtlicher
 Körperschaften und Institutionen festgelegt.
-Art. 28
-Die Zusicherung eines Beitrages für ein Objekt wird in der Regel mit Bedingungen und
+
+1.01.2012
+
+7
+
+496.100
+
+Bedingungen und
 Auflagen
-folgenden Auflagen und Bedingungen verknüpft:
+
+Auszahlung
+
+Kantonale Natur- und Heimatschutzverordnung
+
+Art. 28
+Die Zusicherung eines Beitrages für ein Objekt wird in der Regel mit folgenden Auflagen und Bedingungen verknüpft:
 a) das Objekt ist in einem dem Beitragszweck entsprechenden Zustand
 zu erhalten;
 b) Änderungen des Zustandes des Objektes bedürfen der Zustimmung
 der zuständigen Fachstelle;
 c) die Weisungen der zuständigen Fachstelle sind zu befolgen;
 d) Objekte, an welche Beiträge von über 25 000 Franken geleistet werden, sind unter Schutz zu stellen. Die Unterschutzstellung ist im
-
-1.07.2011
-
-7
-
-496.100
-
-Kantonale Natur- und Heimatschutzverordnung
 Grundbuch als öffentlich-rechtliche Eigentumsbeschränkungen anzumerken.
-
-Auszahlung
-
 Art. 29
 1
 Der Kantonsbeitrag wird nach Prüfung der Arbeiten ausbezahlt.
@@ -443,8 +449,6 @@ Organe
 3. Ablehnung und
 Verzeigung
 
-4. Bezahlung
-
 Strafbestimmungen
 
 Art. 30
@@ -463,8 +467,19 @@ mitzuteilen, dass sie oder er das Ordnungsbussenverfahren ablehnen kann.
 2
 Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab, wird
 das Strafverfahren vor Verwaltungsbehörden durchgeführt.
+
+1) BR 350.100
+
+8
+
+1.01.2012
+
+Kantonale Natur- und Heimatschutzverordnung
+
+496.100
+
 Art. 33
-Die Täterin oder der Täter kann die Busse sofort oder innert 30 Tagen
+Die Täterin oder der Täter kann die Busse sofort oder innert 30 Tagen 4. Bezahlung
 bezahlen.
 2
 Bei sofortiger Bezahlung wird eine Quittung ausgestellt.
@@ -474,16 +489,6 @@ oder er ab Rechnungsstellung eine Bedenkfrist von 30 Tagen. Wird die
 Rechnung innert dieser Frist bezahlt, ist das ausgefüllte Bussenformular
 zu vernichten. Andernfalls ist das Strafverfahren vor Verwaltungsbehörden einzuleiten.
 1
-
-1) BR 350.100
-
-8
-
-1.07.2011
-
-Kantonale Natur- und Heimatschutzverordnung
-
-496.100
 
 Art. 34
 Die Formulare im Ordnungsbussenverfahren müssen mindestens die An- 5. Formulare
@@ -513,7 +518,7 @@ matschutzgesetz (KNHG) in Kraft 5).
 4) AGS 1991, 2747
 5) 1. Mai 2011
 
-1.07.2011
+1.01.2012
 
 9
 
@@ -545,7 +550,7 @@ tragenden Sträuchern muss mindestens 20 Prozent der Gehölze ausmachen.
 
 10
 
-1.07.2011
+1.01.2012
 
 Kantonale Natur- und Heimatschutzverordnung
 
@@ -625,56 +630,60 @@ Grosses Wiesenvögelchen
 Igel
 Weinbergschnecke
 
-1.07.2011
+1.01.2012
 
 11
 
 496.100
 
 Kantonale Natur- und Heimatschutzverordnung
-
-Anhang 3
+Anhang 3 1)
 (Art. 30 Abs. 2)
 
 Bussenliste bei Übertretungen der Pilzschutzbestimmungen
 1.
 2.
-
 3.
-4.
-5.
-
-12
 
 (Art. 12)
 Fr.
-200.–
-
-Pilzsammeln während der Schonzeit
-Nichteinhalten der Mengenbeschränkungen/zu viel gesammelte Pilze:
-1/2 kg
-50.–
-1 kg
-100.–
-2 kg
-200.–
-3 kg
-300.–
-4 kg
 400.–
-5 kg
-500.–
-Bei einer Überschreitung der Mengenbeschränkung um über 5 kg leiten die Ordnungsorgane das Strafverfahren vor Verwaltungsbehörden
-ein.
-Sammeln in Gruppen von mehr als 3 Personen
-je Person
-100.–
-Gebrauch von Rechen, Hacken und anderen Geräten
-200.–
-Mutwilliges Zerstören von Pilzen
 200.–
 
-1.07.2011
+Pilzsammeln in Pilzschutzgebieten
+Pilzsammeln während der Schonzeit
+Überschreitung der zulässigen Menge:
+bis 1/2 kg
+bis 1 kg
+bis 2 kg
+bis 3 kg
+bis 4 kg
+bis 5 kg
+Bei einer Überschreitung der Mengenbeschränkung um
+über 5 kg leiten die Ordnungsorgane das Strafverfahren vor
+Verwaltungsbehörden ein.
+4. Sammeln in Gruppen von mehr als 3 Personen
+je Person
+5. Gebrauch von Rechen, Hacken und anderen Geräten
+6. Mutwilliges Zerstören von Pilzen
+Bei Erfüllung mehrerer Tatbestände werden die Bussen kumuliert.
+
+50.–
+100.–
+200.–
+300.–
+400.–
+500.–
+
+100.–
+200.–
+200.–
+
+1) Fassung gemäss RB vom 5. Juli 2011; am 1. August 2011 in Kraft getreten
+
+12
+
+1.01.2012
 
 Kantonale Natur- und Heimatschutzverordnung
 
@@ -697,6 +706,6 @@ e) die Dauer der Bedenkfrist;
 f) das Datum der Abgabe des Bussenformulars;
 g) die Unterschrift des Aufsichtsorgans.
 
-1.07.2011
+1.01.2012
 
 13

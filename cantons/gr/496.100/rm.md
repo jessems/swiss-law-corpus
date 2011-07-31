@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.100"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "rm"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/46091/rm"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/46096/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8615"
 format: "pdf"
 ---
@@ -225,12 +225,6 @@ Rimnar bulieus
 
 Surveglianza
 
-Inventari
-chantunal
-dals edifizis
-
-4
-
 Protecziun da las spezias
 
 Art. 10
@@ -242,19 +236,23 @@ Zavrond territoris da protecziun da las plantas e dals bulieus procuran las
 vischnancas per ina cooperaziun adequata da la populaziun sco er da las
 proprietarias e dals proprietaris da bains immobigliars.
 Art. 12
-1
-Dal 1. fin al 10. di da mintga mais èsi scumandà da rimnar bulieus en tut
-il Grischun.
+1 1)
+En territoris per la protecziun dals bulieus èsi scumandà da rimnar
+bulieus.
 2
+Dal 1. fin e cun il 10. di da mintga mais èsi scumandà da rimnar bulieus.
 Ils ulteriurs dis dastgan vegnir rimnads maximalmain 2 kg bulieus per
 persuna e per di.
-3
+3 2)
 Igl è scumandà da rimnar bulieus en gruppas da passa 3 persunas.
-Exceptadas da quest scumond èn famiglias sco er excursiuns ch'èn
-vegnidas permessas dal post spezialisà.
+Exceptà da quest scumond èn famiglias.
 4
 I n'è betg admess da duvrar rastels, zappins ed auters guaffens per rimnar
 bulieus sco er da destruir aposta bulieus.
+5 3)
+Per intents scientifics u per intents da scolaziun po il post spezialisà
+permetter en cas singuls excepziuns dals scumonds e da las restricziuns
+tenor ils alineas 1 fin 3.
 Art. 13
 1
 Ils organs da la polizia, dal servetsch forestal, da la surveglianza da
@@ -270,6 +268,16 @@ ellas ed els la posiziun d'ina collavuratura chantunala u d'in collavuratur
 chantunal en uffizi accessoric e survegnan in document da legitimaziun
 dal departament.
 
+1) versiun tenor CR dals 5 da fanadur 2011; entrà en vigur il 1. d'avust 2011
+2) versiun tenor CR dals 5 da fanadur 2011; entrà en vigur il 1. d'avust 2011
+3) integraziun tenor CR dals 5 da fanadur 2011; entrà en vigur il 1. d'avust 2011
+
+4
+
+1-7-2011
+
+Ordinaziun chantunala davart la protecziun da la natira e da la patria
+
 III.
 
 Protecziun da la patria
@@ -278,16 +286,13 @@ Protecziun da la patria
 
 TGIRA DA MONUMENTS
 
-Art. 14
-1
-Cun far l'inventari chantunal dals edifizis e dals stabiliments degns da
-vegnir protegids vegnan resguardads ils inventaris ed ils plans secturials
-1-7-2011
-
-Ordinaziun chantunala davart la protecziun da la natira e da la patria
-
 496.100
 
+Art. 14
+1
+Cun far l'inventari chantunal dals edifizis e dals stabiliments degns da Inventari
+vegnir protegids vegnan resguardads ils inventaris ed ils plans secturials chantunal
+dals edifizis
 da la confederaziun, ils plans directivs ed ils plans d'utilisaziun dal
 chantun e da las vischnancas sco er ulteriuras basas.
 2
@@ -336,17 +341,18 @@ Art. 18
 1
 Midadas essenzialas da projects, per ils quals igl èn vegnidas garantidas Midadas
 contribuziuns, sco er midadas che pon avair per consequenza in'adattaziun essenzialas
-da las contribuziuns, ston vegnir annunziadas al post spezialisà avant che
-cumenzar cun las lavurs.
-2
-Per in'adattaziun da la garanzia da contribuziun sto vegnir inoltrada ina
-dumonda correspundenta.
-
 1-7-2011
 
 5
 
 496.100
+
+Ordinaziun chantunala davart la protecziun da la natira e da la patria
+da las contribuziuns, ston vegnir annunziadas al post spezialisà avant che
+cumenzar cun las lavurs.
+2
+Per in'adattaziun da la garanzia da contribuziun sto vegnir inoltrada ina
+dumonda correspundenta.
 
 Perdita dal dretg
 da survegnir ina
@@ -355,8 +361,6 @@ contribuziun
 Expertisa
 
 Cumpetenza
-
-Ordinaziun chantunala davart la protecziun da la natira e da la patria
 
 Art. 19
 La concessiun da contribuziuns croda, sche lavurs u mesiras vegnan
@@ -399,20 +403,6 @@ natira
 
 1
 
-3. mesiras da la
-protecziun da la
-patria
-a) custs dal
-mantegniment
-
-Art. 24
-1
-Las contribuziuns chantunalas als custs imputabels per il mantegniment,
-per la reparaziun e per la tgira da monuments architectonics degns da
-vegnir protegids importan:
-a) 15 pertschient per edifizis publics;
-b) 20 pertschient per edifizis privats;
-
 6
 
 Art. 23
@@ -433,9 +423,18 @@ Ordinaziun chantunala davart la protecziun da la natira e da la patria
 
 496.100
 
-c)
-
-fin 35 pertschient per mesiras cun custs spezialmain gronds inclusiv
+Art. 24
+1
+Las contribuziuns chantunalas als custs imputabels per il mantegniment, 3. mesiras da la
+da la
+per la reparaziun e per la tgira da monuments architectonics degns da protecziun
+patria
+vegnir protegids importan:
+a) custs dal
+mantegniment
+a) 15 pertschient per edifizis publics;
+b) 20 pertschient per edifizis privats;
+c) fin 35 pertschient per mesiras cun custs spezialmain gronds inclusiv
 las mesiras per la protecziun dal maletg dal vitg.
 2
 Las contribuziuns èn limitadas a 300 000 francs per object. En cas
@@ -478,26 +477,31 @@ dals petents sco er sin basa da prestaziuns da las vischnancas sco er
 d'autras corporaziuns da dretg public e d'instituziuns.
 1
 
-Art. 28
-La garanzia d'ina contribuziun per in object vegn per regla colliada cun las Cundiziuns e
-pretensiuns
-suandantas cundiziuns e pretensiuns:
-a) l'object sto vegnir mantegnì en in stadi che correspunda a l'intent da
-la contribuziun;
-b) midadas dal stadi da l'object basegnan l'approvaziun dal post
-spezialisà cumpetent;
 1-7-2011
 
 7
 
 496.100
 
-Ordinaziun chantunala davart la protecziun da la natira e da la patria
-c)
-d)
+Cundiziuns e
+pretensiuns
 
 Pajament
 
+Ordinaziun chantunala davart la protecziun da la natira e da la patria
+
+Art. 28
+La garanzia d'ina contribuziun per in object vegn per regla colliada cun las
+suandantas cundiziuns e pretensiuns:
+a) l'object sto vegnir mantegnì en in stadi che correspunda a l'intent da
+la contribuziun;
+b) midadas dal stadi da l'object basegnan l'approvaziun dal post
+spezialisà cumpetent;
+c) las directivas dal post spezialisà cumpetent ston vegnir observadas;
+d) objects, als quals vegnan pajadas contribuziuns da passa
+25 000 francs, ston vegnir mess sut protecziun. Sch'els vegnan mess
+sut protecziun, sto quai vegnir remartgà en il register funsil sco
+restricziun da la proprietad da dretg public.
 Art. 29
 1
 La contribuziun vegn pajada pir suenter la collaudaziun da las lavurs.
@@ -518,14 +522,6 @@ cumpetents
 
 3. refusa e
 denunzia
-
-4. pajament
-
-las directivas dal post spezialisà cumpetent ston vegnir observadas;
-objects, als quals vegnan pajadas contribuziuns da passa
-25 000 francs, ston vegnir mess sut protecziun. Sch'els vegnan mess
-sut protecziun, sto quai vegnir remartgà en il register funsil sco
-restricziun da la proprietad da dretg public.
 
 Disposiziuns penalas
 
@@ -550,16 +546,6 @@ delinquent ch'ella u el possia refusar la procedura da multas disciplinaras.
 Sche la delinquenta u il delinquent refusa la procedura da multas
 disciplinaras, vegn exequida la procedura penala davant autoritads
 administrativas.
-Art. 33
-La delinquenta u il delinquent po pajar la multa immediatamain u
-entaifer 30 dis.
-2
-Sche la multa vegn pajada immediatamain, vegn emessa ina quittanza.
-3
-Sche la delinquenta u il delinquent na paja betg immediatamain la multa,
-survegn ella u el in temp da ponderaziun da 30 dis a partir da la
-1
-
 1) DG 350.100
 
 8
@@ -570,6 +556,15 @@ Ordinaziun chantunala davart la protecziun da la natira e da la patria
 
 496.100
 
+Art. 33
+1
+La delinquenta u il delinquent po pajar la multa immediatamain u 4. pajament
+entaifer 30 dis.
+2
+Sche la multa vegn pajada immediatamain, vegn emessa ina quittanza.
+3
+Sche la delinquenta u il delinquent na paja betg immediatamain la multa,
+survegn ella u el in temp da ponderaziun da 30 dis a partir da la
 facturaziun. Sch'il quint vegn pajà entaifer quest termin, sto il formular da
 multas emplenì vegnir destruì. Cas cuntrari sto vegnir iniziada la
 procedura penala davant autoritads administrativas.
@@ -743,47 +738,48 @@ Ordinaziun chantunala davart la protecziun da la natira e da la patria
 
 496.100
 
-Agiunta 3
+Agiunta 3 1)
 (art. 30 al. 2)
 
 Glista da las multas per surpassaments da las
 disposiziuns da la protecziun dals bulieus
 1.
 2.
-
 3.
-4.
-5.
 
 (art. 12)
 fr.
+400.–
 200.–
 
+Rimnar bulieus en territoris da protecziun dals bulieus
 Rimnar bulieus durant il temp da schanetg
-Inobservanza da las restricziuns da la quantitad/bulieus
-rimnads da memia:
-1/2 kg
+Surpassar la quantitad admessa:
+fin 1/2 kg
 50.–
-1 kg
+fin 1 kg
 100.–
-2 kg
+fin 2 kg
 200.–
-3 kg
+fin 3 kg
 300.–
-4 kg
+fin 4 kg
 400.–
-5 kg
+fin 5 kg
 500.–
-Sche la restricziun da la quantitad vegn surpassada per passa 5 kg,
-inizieschan ils organs da surveglianza la procedura penala davant
-autoritads administrativas.
-Rimnar en gruppas da passa 3 persunas
+Sche la restricziun da la quantitad vegn surpassada per
+passa 5 kg, inizieschan ils organs da surveglianza la
+procedura penala davant autoritads administrativas.
+4. Rimnar en gruppas da passa 3 persunas
 per persuna
 100.–
-Duvrar rastels, zappins ed auters guaffens
+5. Duvrar rastels, zappins ed auters guaffens
 200.–
-Destruir aposta bulieus
+6. Destruir aposta bulieus
 200.–
+Sch'i vegnan ademplids plirs causals, vegnan las multas cumuladas.
+
+1) versiun tenor CR dals 5 da fanadur 2011; entrà en vigur il 1. d'avust 2011
 
 1-7-2011
 
