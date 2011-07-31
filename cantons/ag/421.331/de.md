@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2010-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/641/show_as_json"
+version: "2011-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/1095/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen
 
-Vom 28.06.2000 (Stand 01.08.2010)
+Vom 28.06.2000 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -79,11 +79,11 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Die Pensenzuteilung basiert auf einem Richtwert von wöchentlich 0,15 Lektionen pro Schülerin oder Schüler der Primar-, Real- und Sekundarschule zur Förderung bei Lernbehinderungen. \*
+<sup>3</sup> Die Pensenzuteilung basiert auf einem Richtwert von wöchentlich 0,15 Lektionen pro Schülerin oder Schüler der Primar-, Real- und Sekundarschule zur Förderung bei Lernschwierigkeiten. \*
 
 ###### § 9 Lehrplan
 
-<sup>1</sup> Für Regelklassen mit heilpädagogischer Unterstützung ist der Lehrplan der jeweiligen Regelklasse verbindlich, wobei Schülerinnen und Schüler mit Lernbehinderungen nicht an dasselbe Ziel geführt werden müssen.
+<sup>1</sup> Für Regelklassen mit heilpädagogischer Unterstützung ist der Lehrplan der jeweiligen Regelklasse verbindlich, wobei Schülerinnen und Schüler mit Lernschwierigkeiten nicht an dasselbe Ziel geführt werden müssen. \*
 
 ###### § 10 Begleitung und Berichterstattung
 
@@ -306,6 +306,8 @@ Pfirter
 | 19.08.2009 | 01.08.2010 | Titel 6.4. | aufgehoben | 2010 S. 54 |
 | 19.08.2009 | 01.08.2010 | § 34 | aufgehoben | 2010 S. 54 |
 | 25.11.2009 | 01.08.2010 | § 8 Abs. 3 | geändert | 2010 S. 73 |
+| 27.04.2011 | 01.08.2011 | § 8 Abs. 3 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 9 Abs. 1 | geändert | 2011/3-22 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -318,6 +320,8 @@ Pfirter
 | § 8 Abs. 1, lit. c) | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | § 8 Abs. 2 | 20.06.2006 | 01.01.2007 | aufgehoben | 2006 S. 137 |
 | § 8 Abs. 3 | 25.11.2009 | 01.08.2010 | geändert | 2010 S. 73 |
+| § 8 Abs. 3 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 9 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 10 Abs. 1 | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | § 12 | 20.06.2006 | 01.01.2007 | totalrevidiert | 2006 S. 137 |
 | § 13 Abs. 1 | 11.03.2009 | 01.08.2010 | geändert | 2010 S. 41 |
