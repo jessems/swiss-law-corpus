@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.614"
 title: "Verordnung über die Gemeindebeiträge an die Kosten der progymnasialen und gymnasialen Ausbildung während der obligatorischen Schulzeit"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/80849/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/80850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16368"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ Verordnung über die Gemeindebeiträge
 an die Kosten der progymnasialen und
 gymnasialen Ausbildung während der
 obligatorischen Schulzeit
-Vom 6. Juni 2006 (Stand 1. Januar 2007)
+Vom 6. Juni 2006 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf § 23 des Mittelschulgesetzes vom 29. Juni 20051) sowie auf
-§ 34 des Volksschulgesetzes vom 14. September 19692)
+gestützt auf § 23 des Mittelschulgesetzes vom 29. Juni 2005 1) sowie auf
+§ 34 des Volksschulgesetzes vom 14. September 1969 2)
 beschliesst:
 
 1. Vollzug der Kostenbeteiligung der
@@ -34,8 +34,8 @@ Geltungsbereich
 1
 Gemeindebeiträge sind an die Kosten für den progymnasialen und gymnasialen Unterricht während der obligatorischen Schulzeit an folgenden
 Schulen zu leisten:
-a)
-für das 6. bis 9. Schuljahr an den Kantonsschulen Olten und Solothurn;
+a)*
+für das 7. bis 9. Schuljahr an den Kantonsschulen Olten und Solothurn;
 b)
 für das 6. bis 9. Schuljahr an ausserkantonalen Mittelschulen.
 § 3
@@ -69,7 +69,7 @@ Staatsbeitrag
 1
 Vom Bruttobeitrag der Gemeinde ist der Staatsbeitrag in Abzug zu bringen. Die Berechnung des Anteils des Staates richtet sich ausgehend vom
 Bruttobeitrag der Gemeinde gemäss § 3 analog § 6 des Gesetzes über die
-Besoldungen der Lehrkräfte an der Volksschule vom 8. Dezember 19631) sowie dem Verteilschlüssel für die Klassifikation der Einwohnergemeinden
+Besoldungen der Lehrkräfte an der Volksschule vom 8. Dezember 1963 1) sowie dem Verteilschlüssel für die Klassifikation der Einwohnergemeinden
 zur Berechnung des staatlichen Anteils an den Lehrerbesoldungskosten
 vom 21. September 19882). Massgebend ist die zu Beginn des Kalenderjahres geltende Klassifikation.
 § 7
@@ -91,6 +91,8 @@ Diese Verordnung tritt am 1. Januar 2007 in Kraft. Vorbehalten bleibt das
 Einspruchsrecht des Kantonsrates.
 Die Einspruchsfrist ist am 17. August 2006 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 25. August 2006.
+Der gegen die Verordnungsänderung vom 31. August 2010 erhobene Einspruch wurde vom Kantonsrat am 15. Dezember 2010 abgelehnt.
+Publiziert im Amtsblatt vom 7. Januar 2011.
 
 1)
 2)
@@ -101,3 +103,41 @@ Publiziert im Amtsblatt vom 25. August 2006.
 BGS 126.515.851.1.
 BGS 126.515.855.11.
 BGS 126.515.851.1.
+
+413.614
+Änderungstabelle - Nach Beschluss
+Beschluss
+31.08.2010
+
+Inkrafttreten
+01.08.2011
+
+Element
+§ 2 Abs. 1, a)
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 105, 177
+
+3
+
+413.614
+Änderungstabelle - Nach Artikel
+Element
+§ 2 Abs. 1, a)
+
+4
+
+Beschluss
+31.08.2010
+
+Inkrafttreten
+01.08.2011
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 105, 177
