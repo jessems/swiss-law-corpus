@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.02"
 title: "CODE de droit privé judiciaire vaudois"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d20c816d-9c78-4335-b427-bbfd833ea541/html"
+version: "2011-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9e4b6367-fab9-4d6e-b95a-9121c8858cc5/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24246"
 format: "portal-html"
 ---
@@ -577,25 +577,13 @@ décrète
 
 ###### Art. 53 Fondations et institutions de prévoyance[^42]
 
-<sup>1</sup> Le Conseil d'Etat édicte les dispositions assurant la surveillance des fondations et institutions de prévoyance qui ne relèvent pas de l'autorité fédérale.
+<sup>1</sup> La surveillance des fondations et des institutions de prévoyance est régie par le Concordat sur la création et l'exploitation de l'Autorité de surveillance LPP et des fondations de Suisse occidentale.
 
 <sup>2</sup> Il n'y a pas de surveillance communale.
 
-###### Art. 54 Emolument[^43] – a) Principe
+###### Art. 54 …[^43]
 
-<sup>1</sup> L'autorité de surveillance des fondations perçoit des émoluments de 50 à 5'500 francs pour toute opération ou décision prise dans le cadre de ses attributions légales en relation avec les fondations ou institutions de prévoyance.
-
-<sup>2</sup> L'émolument est calculé en fonction de l'importance du travail accompli et de la fortune des fondations ou institutions de prévoyance.
-
-<sup>3</sup> Le Conseil d'Etat fixe le tarif des émoluments[^44] dus à l'autorité de surveillance des fondations.
-
-<sup>4</sup> Le montant des frais extraordinaires, tels que frais d'expertise, d'enquête ou de publication, est perçu en sus.
-
-###### Art. 55[^45] – b) Débiteur
-
-<sup>1</sup> En règle générale, les émoluments et les frais sont supportés par la fondation ou l'institution de prévoyance.
-
-<sup>2</sup> L'autorité de surveillance des fondations peut les mettre à la charge d'un tiers si les circonstances le justifient, notamment lorsque celui-ci a rendu nécessaire l'intervention de l'autorité de surveillance ou a adopté un comportement téméraire ou abusif.
+###### Art. 55 …[^44]
 
 ###### Art. 56 Collectes
 
@@ -625,7 +613,7 @@ décrète
 
 ###### Art. 61 Choses sans maîtres – a) Objets mobiliers
 
-<sup>1</sup> L'acquisition d'une propriété civile sur des animaux sauvages sans maître, vivants ou morts, est soumise à la législation sur la chasse et sur la pêche[^46] .
+<sup>1</sup> L'acquisition d'une propriété civile sur des animaux sauvages sans maître, vivants ou morts, est soumise à la législation sur la chasse et sur la pêche[^45] .
 
 ###### Art. 62 b) Immeubles
 
@@ -660,7 +648,7 @@ décrète
 - 4. les eaux de sources débordant ou traversant la frontière du canton ;
 - 5. les eaux souterraines dans les limites de la loi sur l'occupation et l'exploitation des eaux souterraines.
 
-<sup>2</sup> Toutefois, les eaux captées hors du canton et amenées par des ayants droit sur son territoire, de même que les eaux d'une source captée sur le fonds où elles jaillissent, et conduites hors de ce fonds par son propriétaire ou d'autres ayants droit, conformément au code rural et foncier[^47] , n'entrent dans le domaine que lorsqu'elles ont abandonné le lieu où les ayants droit ont cessé de les utiliser.
+<sup>2</sup> Toutefois, les eaux captées hors du canton et amenées par des ayants droit sur son territoire, de même que les eaux d'une source captée sur le fonds où elles jaillissent, et conduites hors de ce fonds par son propriétaire ou d'autres ayants droit, conformément au code rural et foncier[^46] , n'entrent dans le domaine que lorsqu'elles ont abandonné le lieu où les ayants droit ont cessé de les utiliser.
 
 ###### Art. 65 c) Utilisation
 
@@ -720,13 +708,13 @@ décrète
 
 ###### Art. 74 c) Fixation par remaniement parcellaire
 
-<sup>1</sup> Lorsque à l'intérieur d'un périmètre de terrain en mouvement permanent défini conformément aux dispositions qui précèdent, plusieurs propriétaires ne prêtent pas leur concours à la détermination des nouvelles limites de leurs parcelles, il y est procédé par la voie d'un remaniement parcellaire, conformément à la législation sur les améliorations foncières[^48] . Les procès civils en fixation de limites et en règlement des plus-values ou des moins-values sont suspendus dans la mesure où ils conservent leur objet.
+<sup>1</sup> Lorsque à l'intérieur d'un périmètre de terrain en mouvement permanent défini conformément aux dispositions qui précèdent, plusieurs propriétaires ne prêtent pas leur concours à la détermination des nouvelles limites de leurs parcelles, il y est procédé par la voie d'un remaniement parcellaire, conformément à la législation sur les améliorations foncières[^47] . Les procès civils en fixation de limites et en règlement des plus-values ou des moins-values sont suspendus dans la mesure où ils conservent leur objet.
 
 ###### Art. 75 Sources, droits d'eau
 
-<sup>1</sup> Les dispositions du code rural et foncier[^47] font règle en ce qui concerne les restrictions du droit de dériver des sources et l'utilisation par les riverains ou d'autres personnes de sources, fontaines et ruisseaux qui sont restés propriété privée.
+<sup>1</sup> Les dispositions du code rural et foncier[^46] font règle en ce qui concerne les restrictions du droit de dériver des sources et l'utilisation par les riverains ou d'autres personnes de sources, fontaines et ruisseaux qui sont restés propriété privée.
 
-<sup>2</sup> La loi sur l'expropriation[^49] est applicable aux cas des articles 711 et 712 CC .
+<sup>2</sup> La loi sur l'expropriation[^48] est applicable aux cas des articles 711 et 712 CC .
 
 ###### Art. 76 Choses trouvées – a) Avis
 
@@ -782,7 +770,7 @@ décrète
 
 ###### Art. 84 c) Autres passages
 
-<sup>1</sup> Les autres servitudes de passage au sens du Code civil suisse , liées à l'exploitation forestière ou agricole, ou à l'utilisation de l'eau, sont présumées avoir le contenu du droit légal correspondant à la teneur du code rural et foncier[^47] .
+<sup>1</sup> Les autres servitudes de passage au sens du Code civil suisse , liées à l'exploitation forestière ou agricole, ou à l'utilisation de l'eau, sont présumées avoir le contenu du droit légal correspondant à la teneur du code rural et foncier[^46] .
 
 <sup>2</sup> Cette présomption ne s'applique toutefois qu'à défaut d'usage local divergent.
 
@@ -796,7 +784,7 @@ décrète
 
 <sup>2</sup> L'offre de purge est communiquée aux créanciers par l'intermédiaire du conservateur du registre foncier de l'arrondissement dans lequel l'immeuble est situé pour sa plus grande partie.
 
-<sup>3</sup> Pour les immeubles relevant de la loi fédérale sur le droit foncier rural[^50] , ou pour les autres immeubles à la demande du propriétaire grevé, la vente aux enchères de l'article 829 CC est remplacée par une estimation officielle fixée par deux experts désignés par le juge de paix du for. Le juge est saisi par le conservateur, d'office pour les immeubles agricoles, ou sur demande du propriétaire dans les autres cas. La valeur arrêtée par les experts est communiquée par le juge de paix au conservateur, ainsi qu'au propriétaire et créanciers gagistes. Tout intéressé peut recourir contre l'estimation arrêtée par un recours limité au droit, l'article 109 de la présente loi étant applicable.
+<sup>3</sup> Pour les immeubles relevant de la loi fédérale sur le droit foncier rural[^49] , ou pour les autres immeubles à la demande du propriétaire grevé, la vente aux enchères de l'article 829 CC est remplacée par une estimation officielle fixée par deux experts désignés par le juge de paix du for. Le juge est saisi par le conservateur, d'office pour les immeubles agricoles, ou sur demande du propriétaire dans les autres cas. La valeur arrêtée par les experts est communiquée par le juge de paix au conservateur, ainsi qu'au propriétaire et créanciers gagistes. Tout intéressé peut recourir contre l'estimation arrêtée par un recours limité au droit, l'article 109 de la présente loi étant applicable.
 
 <sup>4</sup> S'il y a lieu à vente aux enchères, celle-ci n'intervient que si le propriétaire de l'immeuble confirme son offre de purge auprès du juge de paix du for. La vente n'intervient ensuite qu'à la demande d'un intéressé, qui en assume l'avance des frais. La vente est présidée par le juge de paix ou par une personne qu'il désigne, avec le concours d'un notaire qui en dresse le procès-verbal authentique.
 
@@ -854,7 +842,7 @@ décrète
 
 ###### Art. 93 Registre foncier – a) Propriété par étages
 
-<sup>1</sup> Le Conseil d'Etat fixe[^51] les dispositions complémentaires applicables aux écritures liées à la propriété par étages et à son droit transitoire.
+<sup>1</sup> Le Conseil d'Etat fixe[^50] les dispositions complémentaires applicables aux écritures liées à la propriété par étages et à son droit transitoire.
 
 ###### Art. 94 b) Epuration publique
 
@@ -1370,11 +1358,11 @@ décrète
 
 <sup>2</sup> Les défenses administratives relevant de la législation forestière sont réservées.
 
-<sup>3</sup> La mise à ban de portions du domaine public ou d'ouvrages concessionnés sur ce domaine relève exclusivement de la législation cantonale sur l'utilisation des lacs et cours d'eau dépendant du domaine public[^52] .
+<sup>3</sup> La mise à ban de portions du domaine public ou d'ouvrages concessionnés sur ce domaine relève exclusivement de la législation cantonale sur l'utilisation des lacs et cours d'eau dépendant du domaine public[^51] .
 
 ###### Art. 164 Consignation – a) Extrajudiciaire
 
-<sup>1</sup> Lorsque le droit fédéral autorise une consignation sans intervention de l'autorité, notamment pour des marchandises entreposées, cette opération intervient valablement, s'il s'agit de valeurs pécuniaires, dans un établissement soumis à la loi fédérale sur les banques et les caisses d'épargne[^53] ayant son siège ou une agence dans le canton.
+<sup>1</sup> Lorsque le droit fédéral autorise une consignation sans intervention de l'autorité, notamment pour des marchandises entreposées, cette opération intervient valablement, s'il s'agit de valeurs pécuniaires, dans un établissement soumis à la loi fédérale sur les banques et les caisses d'épargne[^52] ayant son siège ou une agence dans le canton.
 
 ###### Art. 165 b) Judiciaire
 
@@ -1402,11 +1390,11 @@ décrète
 
 <sup>1</sup> Le préposé au registre du commerce est chargé de la consultation des registres des régimes matrimoniaux.
 
-<sup>2</sup> En tant qu'elle ne relève pas de l'ancien droit fédéral, la procédure, la juridiction administrative et la surveillance relèvent de la loi sur le registre du commerce[^54] .
+<sup>2</sup> En tant qu'elle ne relève pas de l'ancien droit fédéral, la procédure, la juridiction administrative et la surveillance relèvent de la loi sur le registre du commerce[^53] .
 
 ###### Art. 169 Lettres de rentes
 
-<sup>1</sup> Jusqu'à l'entrée en vigueur de la loi fédérale du 11 décembre 2009 modifiant le Code civil suisse (Cédule hypothécaire de registre et autres modifications des droits réels)[^55] , l'estimation officielle applicable aux lettres de rentes est l'estimation fiscale des immeubles lorsque l'objet du gage ne relève pas du droit foncier rural.
+<sup>1</sup> Jusqu'à l'entrée en vigueur de la loi fédérale du 11 décembre 2009 modifiant le Code civil suisse (Cédule hypothécaire de registre et autres modifications des droits réels)[^54] , l'estimation officielle applicable aux lettres de rentes est l'estimation fiscale des immeubles lorsque l'objet du gage ne relève pas du droit foncier rural.
 
 <sup>2</sup> Avant comme après l'entrée en vigueur de la loi fédérale du 11 décembre 2009 modifiant le Code civil suisse (Cédule hypothécaire de registre et autres modifications des droits réels), le préfet est chargé de contrôler le tirage au sort des lettres de rentes émises en série (art. 882, al. 2 CC, teneur de 1907).
 
@@ -1422,7 +1410,7 @@ décrète
 
 ###### Art. 172 Arbitrage de droit public
 
-<sup>1</sup> Le Concordat intercantonal sur l'arbitrage[^56] approuvé par le Conseil fédéral le 27 août 1969 reste applicable en matière administrative si la convention des parties prévoit son application. Dans ce cas, le président de la Chambre des recours reste compétent pour l'application des articles 12, 16, 21, 23, 27, 38 et 43 du Concordat, et le greffe du Tribunal cantonal reçoit, notifie la sentence et y appose la mention de son caractère exécutoire (art. 35 et 44 du Concordat). L'interprétation et la révision relèvent du Code de procédure civile suisse[^9] .
+<sup>1</sup> Le Concordat intercantonal sur l'arbitrage[^55] approuvé par le Conseil fédéral le 27 août 1969 reste applicable en matière administrative si la convention des parties prévoit son application. Dans ce cas, le président de la Chambre des recours reste compétent pour l'application des articles 12, 16, 21, 23, 27, 38 et 43 du Concordat, et le greffe du Tribunal cantonal reçoit, notifie la sentence et y appose la mention de son caractère exécutoire (art. 35 et 44 du Concordat). L'interprétation et la révision relèvent du Code de procédure civile suisse[^9] .
 
 ## Chapitre II Abrogations et entrée en vigueur
 
@@ -1493,29 +1481,29 @@ décrète
 [^41]: Historique: Modif. 8 du 07.11.2023 (Modification Al. 1; entrée en vigueur au 01.02.2024)
 [^42]: Historique: Modif. 2 du 14.06.2011 (Modification Al. 1; entrée en vigueur au 01.08.2011)
 [^43]: Historique: Modif. 2 du 14.06.2011 (Abrogation Art. 54; entrée en vigueur au 01.08.2011)
-[^44]: Règlement du 08.01.2001 fixant les émoluments en matière administrative (BLV 172.55.1)
-[^45]: Historique: Modif. 2 du 14.06.2011 (Abrogation Art. 55; entrée en vigueur au 01.08.2011)
-[^46]: Voir la section RSV 922 et 923
-[^47]: Code rural et foncier du 08.12.1987 (BLV 211.41)
-[^48]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
-[^49]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
-[^50]: Loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11)
-[^51]: Voir arrêté du 18.06.1965 relatif à la propriété par étages (BLV 211.43.1)
-[^52]: Loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public (BLV 731.01)
-[^53]: Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
-[^54]: Loi du 15.06.1999 sur le registre du commerce (BLV 221.41)
-[^55]: Feuille fédérale n°51 du 22.12.2009 p. 7943 ss
-[^56]: Concordat du 27.08.1969 sur l'arbitrage (BLV 278.91)
-[^57]: Loi du 23.05.1972 sur le registre foncier, le cadastre et le système de l'information sur le territoire (BLV 216.61)
-[^58]: Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (BLV 280.05)
-[^59]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^60]: Loi du 12.05.1948 réglant l’occupation et l’exploitation des eaux souterraines dépendant du domaine public cantonal (BLV 721.03)
-[^61]: Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe, RS 211.231
-[^62]: Code des obligations du 30 mars 1911, RS 220
-[^63]: Loi du 09.10.2012 sur le registre foncier ( BLV 211.61)
-[^64]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^65]: Code pénal suisse du 21.12.1937, RS 311.0
-[^66]: Voir l'organigramme de l'Etat de Vaud
-[^67]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
-[^68]: Arrêté du 23.04.1957 sur les protêts d’effets de change (BLV 280.23.1)
-[^69]: Code civil suisse du 10 décembre 1907, RS 210
+[^44]: Historique: Modif. 2 du 14.06.2011 (Abrogation Art. 55; entrée en vigueur au 01.08.2011)
+[^45]: Voir la section RSV 922 et 923
+[^46]: Code rural et foncier du 08.12.1987 (BLV 211.41)
+[^47]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
+[^48]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+[^49]: Loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11)
+[^50]: Voir arrêté du 18.06.1965 relatif à la propriété par étages (BLV 211.43.1)
+[^51]: Loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public (BLV 731.01)
+[^52]: Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
+[^53]: Loi du 15.06.1999 sur le registre du commerce (BLV 221.41)
+[^54]: Feuille fédérale n°51 du 22.12.2009 p. 7943 ss
+[^55]: Concordat du 27.08.1969 sur l'arbitrage (BLV 278.91)
+[^56]: Loi du 23.05.1972 sur le registre foncier, le cadastre et le système de l'information sur le territoire (BLV 216.61)
+[^57]: Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (BLV 280.05)
+[^58]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^59]: Loi du 12.05.1948 réglant l’occupation et l’exploitation des eaux souterraines dépendant du domaine public cantonal (BLV 721.03)
+[^60]: Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe, RS 211.231
+[^61]: Code des obligations du 30 mars 1911, RS 220
+[^62]: Loi du 09.10.2012 sur le registre foncier ( BLV 211.61)
+[^63]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^64]: Code pénal suisse du 21.12.1937, RS 311.0
+[^65]: Voir l'organigramme de l'Etat de Vaud
+[^66]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
+[^67]: Arrêté du 23.04.1957 sur les protêts d’effets de change (BLV 280.23.1)
+[^68]: Code civil suisse du 10 décembre 1907, RS 210
+[^69]: Règlement du 08.01.2001 fixant les émoluments en matière administrative (BLV 172.55.1)
