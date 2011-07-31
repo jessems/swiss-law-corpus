@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)"
 short: "OIPPE"
 lang: "it"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20101101-it-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20110801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ fabbricati conformemente a prescrizioni tecniche estere e
 la loro sorveglianza sul mercato
 (Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere, OIPPE)
-del 19 maggio 2010 (Stato 1° novembre 2010)
+del 19 maggio 2010 (Stato 1° agosto 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16a capoverso 2 lettera e, nonché 31 capoverso 1 della
@@ -43,7 +43,6 @@ disciplina la sorveglianza di prodotti immessi in commercio conformemente
 a prescrizioni tecniche estere.
 
 2 Le deroghe secondo l’articolo 16a capoverso 2 lettera e LOTC al principio di cui
-
 all’articolo 16a capoverso 1 LOTC sono stabilite all’articolo 2.
 
 Sezione 2:
@@ -204,7 +203,7 @@ sulle ferrovie, 6a revisione
 ferrovie
 – disposizioni d’esecuzione degli atti normativi menzionati nel presente numero,
 i seguenti apparecchi, nella misura in cui non soddisfano le esigenze di
-cui all’allegato 4 dell’ordinanza del 16 dicembre 198521 contro l’inquinamento atmosferico:
+cui all’allegato 4 dell’ordinanza del 16 dicembre 198521 contro l’inquinamento atmosferico (OIAt):
 – bruciatori ad aria soffiata alimentati con olio da riscaldamento
 extra leggero o gas con una potenza termica pari o inferiore a
 350 kW
@@ -259,6 +258,8 @@ a prescrizioni tecniche estere
 6.24 legno e prodotti del legno soggetti all’ordinanza del 4 giugno 201025
 sulla dichiarazione concernente il legno e i prodotti del legno, che non
 soddisfano le prescrizioni in materia di dichiarazione di cui agli articoli 2–4 di detta ordinanza;
+7.26 macchine di cantiere secondo l’articolo 19a OIAt27 se non soddisfano i
+requisiti di cui all’allegato 4 numero 3 OIAt.
 Art. 3
 
 Controllo delle deroghe di cui all’articolo 2
@@ -307,6 +308,8 @@ il mercato interno.
 
 24
 25
+26
+27
 
 a.
 
@@ -317,6 +320,19 @@ b.
 un campione di imballaggio munito dell’etichetta originale o di una sua
 riproduzione in forma stampata o elettronica;
 
+Introdotto dall’art. 10 dell’O del 4 giu. 2010 sulla dichiarazione concernente il legno e
+i prodotti del legno, in vigore dal 1° ott. 2010 (RU 2010 2873).
+RS 944.021
+Introdotto dal n. I 4 dell’O del 29 giu. 2011 concernente adeguamenti di ordinanze
+nel settore ambientale, in vigore dal 1° ago. 2011 (RU 2011 3379).
+RS 814.318.142.1
+
+5
+
+946.513.8
+
+Commercio con l’estero
+
 c.
 
 indicazioni sulla composizione e sulle specificazioni essenziali della derrata
@@ -325,16 +341,6 @@ alimentare;
 d.
 
 indicazioni sulle disposizioni del diritto svizzero che non sono osservate;
-
-Introdotto dall’art. 10 dell’O del 4 giu. 2010 sulla dichiarazione concernente il legno e
-i prodotti del legno, in vigore dal 1° ott. 2010 (RU 2010 2873).
-RS 944.021
-
-5
-
-946.513.8
-
-Commercio con l’estero
 
 e.
 
@@ -349,13 +355,15 @@ documenti o considerazioni in cui si rende verosimile che la derrata alimentare 
 riferimento; i richiedenti di cui al capoverso 1 lettera d rendono verosimile
 che una derrata alimentare corrispondente è legalmente immessa in commercio nel Paese alle cui prescrizioni si fa riferimento.
 
-3 È considerata prova ai sensi del capoverso 2 lettera e una dichiarazione del richiedente secondo cui la derrata alimentare è conforme alle prescrizioni tecniche determinanti di cui all’articolo 16a capoverso 1 lettera a LOTC; gli atti normativi corrispondenti e la relativa fonte ufficiale sono indicati.
+3 È considerata prova ai sensi del capoverso 2 lettera e una dichiarazione del richie-
+
+dente secondo cui la derrata alimentare è conforme alle prescrizioni tecniche determinanti di cui all’articolo 16a capoverso 1 lettera a LOTC; gli atti normativi corrispondenti e la relativa fonte ufficiale sono indicati.
 4 La domanda è redatta in una lingua ufficiale della Confederazione. I dati e la
+
 documentazione possono essere redatti in inglese ed essere presentati su supporto
 elettronico invece che su supporto cartaceo. L’Ufficio federale della sanità pubblica
 (UFSP) può esigere che le prescrizioni tecniche determinanti siano tradotte in una
 lingua ufficiale della Confederazione o in inglese.
-
 Art. 5
 
 Verifica della completezza
@@ -377,35 +385,30 @@ Informazione sul prodotto
 1 L’UFSP verifica se il campione di imballaggio etichettato soddisfa le esigenze in
 
 materia di informazione sul prodotto di cui all’articolo 16e LOTC.
-
 2 Se l’informazione sul prodotto soddisfa le esigenze di cui al capoverso 1, l’UFSP
 
 può chiedere la modifica di tale informazione, compresa la denominazione specifica,
 soltanto se, senza tale modifica, la derrata alimentare pregiudicherebbe la sicurezza e
 la salute delle persone.
 
-3 Sono fatte salve:
-
-a.
-
-26
-
 6
-
-le disposizioni del diritto in materia di indicazioni di provenienza concernenti la valorizzazione della provenienza svizzera secondo la legge del
-28 agosto 199226 sulla protezione dei marchi;
-
-RS 232.11
 
 Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
 
-b.
-
 946.513.8
 
+3 Sono fatte salve:
+
+a.
+
+le disposizioni del diritto in materia di indicazioni di provenienza concernenti la valorizzazione della provenienza svizzera secondo la legge del
+28 agosto 199228 sulla protezione dei marchi;
+
+b.
+
 le disposizioni sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e dei prodotti agricoli trasformati
-secondo l’ordinanza DOP/IGP del 28 maggio 199727.
+secondo l’ordinanza DOP/IGP del 28 maggio 199729.
 
 Art. 7
 
@@ -420,10 +423,11 @@ pubblicate nel Foglio federale.
 Stato dell’economia (SECO) in merito alla pubblicazione di una decisione di portata
 generale e al suo passaggio in giudicato.
 4 La reiezione di una domanda avviene sotto forma di decisione individuale; la
+
 SECO viene informata in merito.
 5 Per il resto, la procedura di autorizzazione è disciplinata dalla legge federale del
 
-20 dicembre 196828 sulla procedura amministrativa.
+20 dicembre 196830 sulla procedura amministrativa.
 Art. 8
 
 Contenuto delle decisioni di portata generale
@@ -451,39 +455,38 @@ dei lavoratori e di protezione degli animali devono essere osservate se le
 derrate alimentari sono fabbricate in Svizzera.
 
 2 La descrizione che permette di identificare la derrata alimentare è quanto più
+
 generica possibile. Può differire dalla denominazione specifica utilizzata dal diritto
 svizzero per designare la derrata alimentare corrispondente.
 
-Art. 9
-
-Effetti della decisione di portata generale
-
-La decisione di portata generale è valida per le derrate alimentari dello stesso genere:
-a.
-
-27
 28
+29
+30
 
-provenienti da uno Stato membro dell’UE o dello SEE, se tali derrate:
-1. sono conformi alla descrizione che permette di identificare la derrata
-alimentare figurante nella decisione di portata generale,
+RS 232.11
 RS 910.12
 RS 172.021
 
 7
 
 946.513.8
+Art. 9
 
 Commercio con l’estero
 
-2.
+Effetti della decisione di portata generale
 
-sono conformi alle prescrizioni tecniche su cui si basa la decisione di
+La decisione di portata generale è valida per le derrate alimentari dello stesso genere:
+a.
+
+provenienti da uno Stato membro dell’UE o dello SEE, se tali derrate:
+1. sono conformi alla descrizione che permette di identificare la derrata
+alimentare figurante nella decisione di portata generale,
+2. sono conformi alle prescrizioni tecniche su cui si basa la decisione di
 portata generale, e
-sono legalmente immesse in commercio nello Stato membro dell’UE o
+3. sono legalmente immesse in commercio nello Stato membro dell’UE o
 dello SEE alle cui prescrizioni si fa riferimento;
 
-3.
 b.
 
 provenienti dalla Svizzera, se tali derrate:
@@ -501,7 +504,6 @@ Modifica delle prescrizioni tecniche
 1 Se le prescrizioni tecniche applicabili a una derrata alimentare sono modificate,
 
 tale derrata deve essere conforme alle nuove prescrizioni.
-
 2 Se le prescrizioni tecniche su cui si basa una decisione di portata generale concer-
 
 nente derrate alimentari sono modificate in modo tale da minacciare un interesse
@@ -526,22 +528,23 @@ Presentazione delle informazioni necessarie
 
 ne adeguato per presentare le prove, le informazioni e i campioni di cui all’articolo 19 capoverso 1 LOTC.
 2 È considerata prova ai sensi dell’articolo 20 capoverso 1 lettera a LOTC una
+
 dichiarazione di chi immette un prodotto in commercio secondo cui il prodotto è
 conforme alle prescrizioni tecniche determinanti di cui all’articolo 16a capoverso 1
 lettera a LOTC; gli atti normativi corrispondenti e la relativa fonte ufficiale sono
-indicati. Se tali prescrizioni prevedono una dichiarazione di conformità o un certificato di conformità, occorre presentare tale dichiarazione o certificato.
-3 L’organo di esecuzione può esigere che le prescrizioni tecniche determinanti siano
-
-tradotte in una lingua ufficiale della Confederazione o in inglese.
 
 8
 
 Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
 
-Art. 13
-
 946.513.8
+
+indicati. Se tali prescrizioni prevedono una dichiarazione di conformità o un certificato di conformità, occorre presentare tale dichiarazione o certificato.
+3 L’organo di esecuzione può esigere che le prescrizioni tecniche determinanti siano
+
+tradotte in una lingua ufficiale della Confederazione o in inglese.
+Art. 13
 
 Forma e svolgimento della sorveglianza del mercato
 
@@ -555,12 +558,11 @@ adottata sotto forma di decisione individuale.
 
 sorveglianza del mercato avviene conformemente a tale accordo e, a titolo sussidiario, conformemente alle disposizioni di diritto interno determinanti per il relativo
 prodotto.
-
 3 Se un prodotto è immesso in commercio in virtù di prescrizioni tecniche svizzere,
-
 la sorveglianza del mercato avviene conformemente a tali prescrizioni. Per le derrate
 alimentari la cui immissione in commercio non è stata autorizzata con una decisione
 di portata generale, la sorveglianza del mercato avviene conformemente alla legislazione sulle derrate alimentari.
+
 Art. 14
 
 Misure degli organi cantonali di esecuzione
@@ -570,15 +572,14 @@ Misure degli organi cantonali di esecuzione
 decisione di portata generale, l’organo cantonale di esecuzione consulta chi immette
 un prodotto in commercio.
 2 L’autorità della Confederazione si pronuncia entro due mesi sulle misure chieste
+
 dall’organo cantonale di esecuzione.
 3 Se esiste un sospetto fondato che vi sia un pericolo immediato e grave per un
 
 interesse pubblico ai sensi dell’articolo 4 capoverso 4 lettere a–e LOTC, gli organi
 cantonali di esecuzione dispongono misure cautelari. Queste ultime sono comunicate
 senza indugio all’autorità competente della Confederazione.
-
 4 Le misure cautelari di un organo cantonale di esecuzione rimangono in vigore fino
-
 alla decisione dell’autorità competente della Confederazione, ma al massimo per due
 mesi.
 5 Prima di una contestazione, l’organo cantonale di controllo per le derrate alimen-
@@ -593,24 +594,23 @@ b.
 domande riguardo all’omogeneità di una derrata alimentare conformemente
 all’articolo 9.
 
+9
+
+946.513.8
 Art. 15
+
+Commercio con l’estero
 
 Pubblicazione delle misure
 
 1 Se l’autorità competente della Confederazione adotta misure secondo l’articolo 20
 
 LOTC sotto forma di una decisione di portata generale conformemente all’articolo 19 capoverso 7 LOTC, la decisione è pubblicata nel Foglio federale.
-
-9
-
-946.513.8
-
-Commercio con l’estero
-
 2 L’autorità
 
 competente della Confederazione pubblica il passaggio in giudicato
 della decisione di portata generale nel Foglio federale
+
 3 L’autorità competente della Confederazione informa senza indugio l’organo canto-
 
 nale di esecuzione competente, la SECO e la Commissione della concorrenza in
@@ -645,8 +645,8 @@ ai prodotti soggetti a un divieto d’importazione.
 
 LOTC.
 3 L’UFSP tiene e aggiorna l’elenco di cui all’articolo 31 capoverso 2 lettera b
-LOTC.
 
+LOTC.
 Art. 17
 
 Aggiornamento dell’articolo 2
@@ -664,33 +664,30 @@ Disposizioni transitorie
 1 Le indicazioni sulla salute per le derrate alimentari immesse in commercio con-
 
 formemente all’articolo 16a capoverso 1 LOTC sono disciplinate fino al 31 dicembre 2010 secondo le esigenze della legislazione sulle derrate alimentari.
-1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.29
-
-2 Fino al 30 giugno 2011 le esigenze in materia di efficienza energetica dei motori
-
-elettrici normalizzati con raccordo alla rete con una potenza nominale tra 0.75 kW e
-
-29
 
 10
-
-Introdotto n. III dell’O del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4611).
 
 Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
 
 946.513.8
 
-375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199830 sull’energia.
+1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.31
+2 Fino al 30 giugno 2011 le esigenze in materia di efficienza energetica dei motori
+
+elettrici normalizzati con raccordo alla rete con una potenza nominale tra 0.75 kW e
+375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199832 sull’energia.
 Art. 20
 
 Entrata in vigore
 
-1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2010.
+1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° luglio 2010.
 2 L’articolo 2 lettera b numero 11 entra in vigore il 1° gennaio 2012.
 
-30
+31
+32
 
+Introdotto n. III dell’O del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4611).
 RS 730.01
 
 11
@@ -704,10 +701,10 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-… 31
+… 33
 
-31
+33
 
 12
 
-Le modifiche possono essere consultate alla RU 2010 2631.
+Le mod. possono essere consultate alla RU 2010 2631.
