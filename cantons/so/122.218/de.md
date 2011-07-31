@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/76964/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/76966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Delegation der
 Unterschriftsberechtigung in den
 Departementen
-Vom 25. Mai 2004 (Stand 1. Juli 2011)
+Vom 25. Mai 2004 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 81 Absatz 1 der Kantonsverfassung vom 8. Juni 1986 1)
@@ -111,19 +111,21 @@ Verfügungen nach § 30 Absatz 2 Buchstabe b des Submissionsgesetzes.
 122.218
 c)
 d)*
-e)
+e)*
 
 vom Leiter oder von der Leiterin des Kreisbauamtes:
 1.
 Bewilligungen gemäss 6. Abschnitt des Strassengesetzes (Benützung der Strassen), inkl. Verfügungen über Gebühren;
 …
-Vom Chef des Amtes für Denkmalpflege und Archäologie:
+vom Chef des Amtes für Denkmalpflege und Archäologie:
 1.
 Verwendung von Mitteln für Beiträge an Restaurierungen
 und der damit verbundenen Bauuntersuchungen und Dokumentationen historischer Kulturdenkmäler bis 20’000 Franken,
 sofern der festgelegte Betrag vom Empfänger oder von der
 Empfängerin nicht bestritten wird. Ist der Betrag bestritten, so
 entscheidet der Regierungsrat.
+2.*
+Verfügungen nach der Verordnung über den Bevölkerungsschutz und den Zivilschutz 1) im Bereich des Kulturgüterschutzes.
 
 2.2.2. Geschäftskreis des Departementes des Innern
 § 4
@@ -167,33 +169,37 @@ Entbindungen von der ärztlichen Schweigepflicht;
 6.*
 Bewilligungen zur Behandlung betäubungsmittelabhängiger
 Personen mit Betäubungsmitteln.
-d)
-vom Leiter oder von der Leiterin Rechtsdienst oder vom juristischen
-Sekretär oder von der juristischen Sekretärin:
-1.
-Entbindungen von der ärztlichen Schweigepflicht;
-e)*
-…
-f)*
-vom Chef oder der Chefin des Amtes für soziale Sicherheit
-1.
-die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
+
+1)
+
+BGS 531.2.
+
 3
 
 122.218
-2.*
-3.*
+d)
+e)*
+f)*
+
 g)*
 
 h)*
 
 i)*
 
-j)*
-
 4
 
+vom Leiter oder von der Leiterin Rechtsdienst oder vom juristischen
+Sekretär oder von der juristischen Sekretärin:
+1.
+Entbindungen von der ärztlichen Schweigepflicht;
+…
+vom Chef oder der Chefin des Amtes für soziale Sicherheit
+1.
+die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
+2.*
 der Abschluss von Leistungsvereinbarungen;
+3.*
 die den einzelnen Leitern oder Leiterinnen der Abteilungen
 des Amtes zugewiesenen Verrichtungen.
 vom Leiter oder von der Leiterin Sozialintegration und Prävention
@@ -250,6 +256,24 @@ Existenzsicherung Verfügungen und Anordnungen nach der Gesetzgebung über
 1.*
 die Sozialversicherungen und Ergänzungshilfen, soweit nicht
 an Oberämter oder Ausgleichskasse delegiert;
+
+122.218
+j)*
+
+k)*
+l)
+
+m)*
+n)
+o)
+
+p)*
+
+1)
+2)
+3)
+4)
+
 2.*
 die Krankenversicherung;
 3.*
@@ -261,34 +285,14 @@ vom Vorsteher oder von der Vorsteherin des Oberamtes Verfügungen und Anordnunge
 die Alimentenbevorschussung und das Alimenteninkasso;
 2.*
 Miete und Pacht;
-
-122.218
 3.*
-
-k)*
-l)
-
-m)*
-n)
-o)
-
-p)*
-
-q)*
-
-1)
-2)
-3)
-4)
-
 die Vormundschaft (neu Erwachsenenschutz), einschliesslich
 der fürsorgerischen Freiheitsentziehung (neu fürsorgerische
 Unterbringung);
-Vollstreckungen;
-die Hundehaltung.
-
 4.*
+Vollstreckungen;
 5.*
+die Hundehaltung.
 …
 vom Chef oder von der Chefin des Amtes für öffentliche Sicherheit:
 1.
@@ -329,12 +333,6 @@ die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zu
 2.
 Verfügungen in Anwendung von § 3 Buchstabe a Gesetz über
 den Vollzug von Freiheitsstrafen.
-3.*
-die den einzelnen Leitern oder Leiterinnen der Abteilungen
-des Amtes zugewiesenen Verrichtungen.
-vom Direktor oder von der Direktorin der Justizvollzugsanstalt Solothurn, vom Verwalter oder von der Verwalterin der Untersuchungsgefängnisse oder vom Abteilungleiter oder von der Abteilungsleiterin Bewährungshilfe
-1.
-Strafanträge wegen Sachbeschädigung
 
 BGS 736.12.
 BGS 511.11.
@@ -344,8 +342,16 @@ BGS 513.431.
 5
 
 122.218
+3.*
+q)*
+
 r)*
 
+die den einzelnen Leitern oder Leiterinnen der Abteilungen
+des Amtes zugewiesenen Verrichtungen.
+vom Direktor oder von der Direktorin der Justizvollzugsanstalt Solothurn, vom Verwalter oder von der Verwalterin der Untersuchungsgefängnisse oder vom Abteilungleiter oder von der Abteilungsleiterin Bewährungshilfe
+1.
+Strafanträge wegen Sachbeschädigung
 vom Kommandanten oder von der Kommandantin, vom Leiter oder
 von der Leiterin der Sicherheitsabteilung, vom Leiter oder von der
 Leiterin der Kriminalabteilung oder vom Leiter oder von der Leiterin
@@ -393,14 +399,15 @@ VSG);
 15.* Sonderschulmassnahmen (§ 37ter Abs. 2 VSG);
 16.* pädagogisch-therapeutische Massnahmen (§ 37octies Abs. 2
 VSG).
-c)*
-…
-d)*
-…
-
 6
 
 122.218
+c)*
+d)*
+
+…
+…
+
 2.2.4. Geschäftskreis des Finanzdepartementes
 § 6
 1
@@ -440,8 +447,9 @@ Verfügungen nach der Bundesgesetzgebung über die Energie;
 4.*
 …
 5.*
-Verfügungen nach der Gesetzgebung über das Militär und
-den Bevölkerungsschutz;
+Verfügungen nach der Gesetzgebung über das Militär
+und den Bevölkerungsschutz mit Ausnahme des Bereichs
+Kulturgüterschutz;
 b)* vom Departementssekretär oder von der Departementssekretärin
 oder vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei:
 1.*
@@ -452,22 +460,24 @@ oder vom Kantonsoberförster oder von der Kantonsoberförsterin
 oder vom Kreisförster oder von der Kreisförsterin:
 1.
 Verfügungen nach § 16 Absatz 3 der Verordnung über die Abfälle;
-d)* vom Departementssekretär oder von der Departementssekretärin,
-vom Amtsvorsteher oder von der Amtsvorsteherin:
-1.
-Verfügungen nach der Verordnung über das Bodenverbesserungswesen;
-2.
-Verfügungen nach der Landwirtschaftsgesetzgebung;
 
 7
 
 122.218
+d)*
+
 e)*
 
 f)
 
 g)
 
+vom Departementssekretär oder von der Departementssekretärin,
+vom Amtsvorsteher oder von der Amtsvorsteherin:
+1.
+Verfügungen nach der Verordnung über das Bodenverbesserungswesen;
+2.
+Verfügungen nach der Landwirtschaftsgesetzgebung;
 vom Kantonstierarzt oder von der Kantonstierärztin:
 1.
 Erteilung der Viehhandelspatente;
@@ -520,19 +530,18 @@ Verfügungen nach der Juristischen Prüfungsverordnung;
 Genehmigung der Berufshaftpflichtversicherung von Notaren;
 3.
 Bewilligungen nach § 10 Absatz 2 des Anwaltsgesetzes;
-4.
-Verfügungen über die Entbindung von Notaren von der
-Schweigepflicht.
-d)
-Verfügungen nach der Verordnung über die juristische Grundausbildung.
-
 8
 
 122.218
-e)
+4.
+d)
+e)*
 
-Verfügungen nach der Übergangsverordnung zum Verfahren
-bei medizinischer Staatshaftung.
+Verfügungen über die Entbindung von Notaren von der
+Schweigepflicht.
+Verfügungen nach der Verordnung über die juristische Grundausbildung.
+Verfügungen nach der Übergangsverordnung zum Verfahren bei
+medizinischer Staatshaftung.
 
 3. Schlussbestimmungen
 § 8
@@ -1150,15 +1159,21 @@ Inkrafttreten
 
 21.03.2011
 21.03.2011
+21.03.2011
 05.04.2011
 
 01.07.2011
 01.07.2011
+01.01.2011
 01.07.2011
 
 05.04.2011
+07.06.2011
+07.06.2011
 
 01.07.2011
+01.08.2011
+01.08.2011
 
 12
 
@@ -1209,9 +1224,13 @@ Element
 1.
 § 7 Abs. 1, d)
 § 7 Abs. 1, e)
+§ 7bis Abs. 1, e)
 § 3 Abs. 1, a),
 7.
 § 4 Abs. 1, l), 4.
+§ 3 Abs. 1, e)
+§ 3 Abs. 1, e),
+2.
 
 Änderung
 aufgehoben
@@ -1306,14 +1325,39 @@ GS 2011,6
 geändert
 geändert
 eingefügt
+eingefügt
 
 GS 2011,6
 GS 2011,6
+GS 2011,11
 GS 2011,12
 
 geändert
+geändert
+eingefügt
 
 GS 2011,12
+GS 2011, 25
+GS 2011, 25
+
+122.218
+Beschluss
+07.06.2011
+
+Inkrafttreten
+01.08.2011
+
+Element
+§ 7 Abs. 1, a),
+5.
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2011, 25
+
+13
 
 122.218
 Änderungstabelle - Nach Artikel
@@ -1324,6 +1368,9 @@ Element
 7.
 § 3 Abs. 1, b)
 § 3 Abs. 1, d)
+§ 3 Abs. 1, e)
+§ 3 Abs. 1, e),
+2.
 § 4 Abs. 1, a),
 1.
 § 4 Abs. 1, a),
@@ -1364,10 +1411,8 @@ Element
 1.
 § 4 Abs. 1, h),
 2.
-§ 4 Abs. 1, h),
-3.
-§ 4 Abs. 1, h),
-4.
+
+14
 
 Beschluss
 01.04.2008
@@ -1391,14 +1436,26 @@ GS 2011,12
 
 28.09.2010
 28.09.2010
-01.04.2008
+07.06.2011
+07.06.2011
 
 01.01.2011
 01.01.2011
-01.08.2008
+01.08.2011
+01.08.2011
 
 geändert
 aufgehoben
+geändert
+eingefügt
+
+GS 2011, 25
+GS 2011, 25
+
+01.04.2008
+
+01.08.2008
+
 geändert
 
 -
@@ -1550,26 +1607,12 @@ geändert
 
 GS 2011,6
 
-21.03.2011
-
-01.07.2011
-
-geändert
-
-GS 2011,6
-
-21.03.2011
-
-01.07.2011
-
-geändert
-
-GS 2011,6
-
-13
-
 122.218
 Element
+§ 4 Abs. 1, h),
+3.
+§ 4 Abs. 1, h),
+4.
 § 4 Abs. 1, h),
 5.
 § 4 Abs. 1, h),
@@ -1619,12 +1662,6 @@ Element
 1.
 § 5 Abs. 1, b),
 2.
-§ 5 Abs. 1, b),
-3.
-§ 5 Abs. 1, b),
-4.
-
-14
 
 Beschluss
 21.03.2011
@@ -1636,6 +1673,22 @@ Inkrafttreten
 geändert
 
 GS Fundstelle
+GS 2011,6
+
+21.03.2011
+
+01.07.2011
+
+geändert
+
+GS 2011,6
+
+21.03.2011
+
+01.07.2011
+
+geändert
+
 GS 2011,6
 
 21.03.2011
@@ -1816,24 +1869,14 @@ aufgehoben
 
 GS 2011,6
 
-21.03.2011
-
-01.07.2011
-
-aufgehoben
-
-GS 2011,6
-
-01.04.2008
-
-01.08.2008
-
-geändert
-
--
+15
 
 122.218
 Element
+§ 5 Abs. 1, b),
+3.
+§ 5 Abs. 1, b),
+4.
 § 5 Abs. 1, b),
 6.
 § 5 Abs. 1, b),
@@ -1869,6 +1912,8 @@ Element
 4.
 § 7 Abs. 1, a),
 5.
+§ 7 Abs. 1, a),
+5.
 § 7 Abs. 1, b)
 § 7 Abs. 1, b)
 § 7 Abs. 1, b),
@@ -1881,7 +1926,8 @@ Element
 § 7 Abs. 1, g),
 3.
 Titel 2.2.6.
-§ 7bis
+
+16
 
 Beschluss
 21.03.2011
@@ -1899,6 +1945,22 @@ GS 2011,6
 
 01.08.2008
 
+geändert
+
+-
+
+21.03.2011
+
+01.07.2011
+
+aufgehoben
+
+GS 2011,6
+
+01.04.2008
+
+01.08.2008
+
 eingefügt
 
 -
@@ -2022,6 +2084,14 @@ GS 2011,6
 eingefügt
 
 -
+
+07.06.2011
+
+01.08.2011
+
+geändert
+
+GS 2011, 25
 
 06.06.2006
 21.03.2011
@@ -2066,14 +2136,31 @@ eingefügt
 -
 
 28.09.2010
-28.09.2010
 
 01.01.2011
-01.01.2011
 
-eingefügt
 eingefügt
 
 -
 
-15
+122.218
+Element
+§ 7bis
+§ 7bis Abs. 1, e)
+
+Beschluss
+28.09.2010
+21.03.2011
+
+Inkrafttreten
+01.01.2011
+01.01.2011
+
+Änderung
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2011,11
+
+17
