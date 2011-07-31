@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/102541/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/102547/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -490,35 +490,34 @@ au nombre d’heures effectivement fournies pour les parents de jour.
 
 Art. 40
 4. Rabais de famille
-1 Si une famille compte plus de deux personnes, le tarif horaire est réduit de 1,07 franc [Teneur du 6. 4.
+1 Si une famille compte plus de deux personnes, le tarif horaire est réduit de 1,10 franc par membre
 
-2009] par membre supplémentaire, mais ne doit pas être inférieur au tarif minimal de 0,65 franc par heure
-de prise en charge. [Teneur du 19. 6. 2008]
+supplémentaire, mais ne doit pas être inférieur au tarif minimal de 0,71 franc par heure de prise en charge.
+[Teneur du 23. 3. 2011]
 2 Est déterminant le nombre de personnes vivant sous le même toit (parents ou répondants et enfants
 
-envers lesquels ils ont une obligation d’entretien).
+envers lesquels ils ont une obligation d'entretien).
 3 Les enfants ne vivant pas sous le même toit sont pris en compte pour autant que la déduction au sens
 
-de l’article 40, alinéas 3 et 4 de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11] leur soit applicable.
+de l'article 40, alinéas 3 et 4 de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11] leur soit applicable.
 [Teneur du 23. 4. 2008]
 
 Art. 41
 5. Tarifs minimal et maximal
-1 Le tarif minimal se monte à 0,65 franc par heure de prise en charge jusqu’à un revenu mensuel
+1 Le tarif minimal se monte à 0,71 franc [Teneur du 23. 3. 2011] par heure de prise en charge jusqu'à un
 
-déterminant de 3500 francs.
-2 Le tarif maximal par heure de prise en charge pouvant être facturé se monte à [Alinéa 2 selon teneur du
-
-6. 4. 2009]
+revenu mensuel déterminant de 3500 francs.
+2 Le tarif maximal par heure de prise en charge pouvant être facturé se monte à
 
 a
 
-11,10 francs dans les garderies,
+11,40 francs dans les garderies, pour un maximum de neuf heures par jour et de 240 jours par
+année, [Teneur du 23. 3. 2011]
 
 b à ... [Abrogées le 28. 5. 2008]
 d
-e 8,55 francs chez les parents de jour.
-3 Le tarif maximal est facturé à partir d’un revenu mensuel déterminant de 13 000 francs.
+e 8,75 francs chez les parents de jour. [Teneur du 23. 3. 2011]
+3 Le tarif maximal est facturé à partir d'un revenu mensuel déterminant de 13 000 francs.
 
 Art. 42
 Calcul du tarif
@@ -571,8 +570,8 @@ La prise en charge chez des parents de jour est facturée par heure effective ou
 selon le nombre d’heures convenu.
 Art. 49 [Teneur du 23. 4. 2008]
 Adaptation des tarifs
-La SAP peut adapter les tarifs avec effet au 1er août dans la même proportion que les rétributions au sens
 
+La SAP peut adapter les tarifs avec effet au 1er août dans la même proportion que les rétributions au sens
 de l’article 54.
 3.4 Coûts admis à la compensation des charges
 Art. 50
@@ -638,8 +637,8 @@ Adaptation du montant des rétributions
 La SAP peut adapter le montant des rétributions au renchérissement avec effet au début d’une année à
 hauteur de l’augmentation des traitements arrêtée par le Conseil-exécutif pour le personnel cantonal.
 Art. 55 [Teneur du 23. 4. 2008]
-Calcul
 
+Calcul
 1 Le montant admis à la compensation des charges est calculé sur la base des coûts normatifs pour les
 
 places ou les heures consignées dans l’autorisation d’admission à la compensation des charges et
@@ -711,8 +710,8 @@ l’enfance.
 
 prise en charge d’enfants autres que les parents ou les répondants.
 Art. 59
-Exigences posées aux fournisseurs de prestations 1. Priorité des activités centrales
 
+Exigences posées aux fournisseurs de prestations 1. Priorité des activités centrales
 1 Les activités centrales ont priorité sur les activités élargies.
 2 Dans le cadre des activités centrales, l’accent est mis sur les conseils aux parents ou aux répondants de
 
@@ -779,8 +778,8 @@ Prestations admises à la compensation des charges selon l’ancien droit
 1 Les prestations des structures d’accueil extrafamilial admises à la compensation des charges selon
 
 l’ancien droit doivent satisfaire aux exigences de la présente ordonnance dès le 1er janvier 2006. La SAP
-établit à l’intention des communes des autorisations d’admission valables à compter de cette date pour
 
+établit à l’intention des communes des autorisations d’admission valables à compter de cette date pour
 autant que les prestations remplissent les conditions requises par la présente ordonnance.
 2 Les contributions parentales doivent être perçues conformément aux consignes de la présente
 
@@ -826,13 +825,13 @@ aux dispositions de la législation sur l'aide sociale selon l'article 19 de l'o
 11,20 francs dans les écoles à journée continue et les écoles gardiennes,
 5,35 francs dans les unités d'accueil de l'après-midi,
 4,35 francs dans les cantines.
+
 2. Les coûts normatifs par heure et par enfant dans les structures d'accueil exploitées durant la
 période transitoire mais jusqu'au 31 juillet 2010 au plus tard conformément aux dispositions de la
 législation sur l'aide sociale selon l'article 19 OEC se monte à:
 11,20 francs dans les écoles à journée continue et les écoles gardiennes,
 5,35 francs dans les unités d'accueil de l'après-midi,
 4,35 francs dans les cantines.
-
 26.2.2010 O
 ROB 10–26; en vigueur dès le 1. 1. 2010
 Dispositions transitoires
@@ -844,4 +843,7 @@ l'aide sociale selon l'article 19 de l'ordonnance du 28 mai 2008 sur les écoles
 5,40 francs dans les unités d'accueil de l'après-midi,
 4,40 francs dans les cantines.
 23.3.2011 O
-ROB 11–36; en vigueur dès le 1. 1. 2011
+ROB 11–36; en vigueur dès le 1. 1. 2011 et le 1. 8. 2011
+Entrée en vigueur
+1. La modification des articles 40 et 41 entre en vigueur au 1er août 2011.
+2. La modification de l'article 51 entre en vigueur avec effet rétroactif au 1er janvier 2011.
