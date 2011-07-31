@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/113761/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/113765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -47,10 +47,48 @@ die Zuständigkeiten der kantonalen Behörden,
 
 f
 
-das Verfahren, die Rechtspflege und die Strafbestimmungen.
+das Verfahren, die Rechtspflege und die Disziplin [Fassung vom 25. 5. 2011] .
 
+Art. 1a [Eingefügt am 25. 5. 2011]
+Ausbildungsgänge der höheren Berufsbildung
+1 Soweit die Berner Fachhochschule im Auftrag des Kantons Ausbildungsgänge der höheren
+
+Berufsbildung anbietet, gelten die Bestimmungen der Gesetzgebung über die Berufsbildung, die
+Weiterbildung und die Berufsberatung für
+a
+
+die Ausbildung,
+
+b
+
+die Organisation und Befugnisse sowie
+
+c
+
+die Finanzierung des Leistungsangebots.
+
+2 Die Anstellungsverhältnisse der höheren Berufsbildung sind der Personalgesetzgebung des Kantons
+
+unterstellt, soweit nicht die besonderen Bestimmungen der Fachhochschulgesetzgebung des Kantons
+Anwendung finden.
+3 Für die Anstellungsverhältnisse der Dozentinnen und Dozenten der höheren Berufsbildung gelten die
+
+Artikel 15, 16 bis 19, 22b, 24 bis 38 und 43 bis 46.
+4 Anstellungsbehörde für die Dozentinnen und Dozenten der höheren Berufsbildung ist die
+
+Departementsleiterin oder der Departementsleiter.
+5 Für die Anstellungsverhältnisse der Assistentinnen und Assistenten der höheren Berufsbildung gelten
+
+die Artikel 13 Buchstabe c, Artikel 39, 40 und 43 bis 46.
+6 Für die Anstellungsverhältnisse der wissenschaftlichen Mitarbeiterinnen und Mitarbeiter der höheren
+
+Berufsbildung gelten die Artikel 13 Buchstabe c, Artikel 41 und 43 bis 46.
+7 Für die Anstellungsverhältnisse der übrigen Mitarbeiterinnen und Mitarbeiter der höheren Berufsbildung
+
+gelten die Artikel 13 Buchstabe c und Artikel 43 bis 46.
 Art. 2
 Statut, Leitbild
+
 1 Die Berner Fachhochschule gibt sich ein Statut und ein Leitbild.
 2 Das Statut setzt die Aufträge des Gesetzes und der Verordnung um.
 
@@ -78,7 +116,6 @@ der Rektorin oder dem Rektor zu genehmigen.
 
 der Ausgabenbefugnisse gemäss Artikel 10 der Verordnung vom 15. Oktober 2003 über die Besondere
 Rechnung der Berner Fachhochschule [BSG 621.13] von der Rektorin oder dem Rektor zu genehmigen.
-
 4 Sofern nichts anderes vereinbart ist, gehen die durch die Aufträge finanzierten materiellen und ideellen
 
 Güter in das Eigentum der Berner Fachhochschule über.
@@ -114,6 +151,7 @@ private Interessen entgegenstehen.
 Art. 7
 Evaluation und Qualitätsentwicklung
 Die Berner Fachhochschule wendet ein Qualitätsentwicklungssystem zur laufenden Überprüfung und
+
 Verbesserung ihrer Leistungen in Lehre, Forschung und Entwicklung, den Dienstleistungen sowie den
 strategischen und operativen Führungsprozessen an.
 3. Die Angehörigen der Berner Fachhochschule
@@ -136,7 +174,6 @@ Die Beratungsstelle der Berner Hochschulen erbringt Beratungs- und Informationsd
 Studiengestaltung, zu Laufbahnentscheiden, zum wirksamen Lernen und Lehren und zum Bewältigen von
 persönlichen Schwierigkeiten.
 3.2 Mitarbeiterinnen und Mitarbeiter
-
 3.2.1 Gemeinsame Bestimmungen
 Art. 11
 Kategorien
@@ -184,6 +221,7 @@ Rektorat fest. [Fassung vom 12. 3. 2008]
 Art. 13
 Zuständigkeiten
 1. Anstellung
+
 Anstellungsbehörde [Fassung vom 15. 10. 2008] sind
 a
 
@@ -208,17 +246,40 @@ und Departementsleiter im Rahmen der Personalgesetzgebung fest. [Fassung vom 28.
 2 Die Rektorin oder der Rektor legt das Anfangsgehalt der übrigen Mitarbeiterinnen und Mitarbeiter auf
 
 Antrag des zuständigen Departements im Rahmen der Personalgesetzgebung fest.
-Art. 15
-Bewilligung von Nebenbeschäftigungen
-1 Die Ermächtigung zur Ausübung einer bewilligungspflichtigen Nebenbeschäftigung von Dozentinnen und
+Art. 14a [Eingefügt am 25. 5. 2011]
+Befristung
+Soweit Lehrbeauftragte sowie Assistentinnen und Assistenten befristet angestellt werden, gilt Artikel 16a
+Absatz 2 des Personalgesetzes vom 16. September 2004 (Personalgesetz, PG) [BSG 153.01] nicht.
+Art. 15 [Fassung vom 25. 5. 2011]
+Nebenbeschäftigungen
+1 Die Nebenbeschäftigungen innerhalb des Fachgebiets von Dozentinnen und Dozenten richten sich nach
 
-Dozenten erteilt die Rektorin oder der Rektor [Fassung vom 12. 3. 2008] .
-2 Die Ermächtigung zur Ausübung von bewilligungspflichtigen Nebenbeschäftigungen der übrigen
+dieser Verordnung.
+2 Die Nebenbeschäftigungen ausserhalb des Fachgebiets von Dozentinnen und Dozenten sowie die
 
-Mitarbeiterinnen und Mitarbeiter erteilt die vorgesetzte Stelle.
+Nebenbeschäftigungen der übrigen Mitarbeiterinnen und Mitarbeiter richten sich nach der
+Personalgesetzgebung.
+Art. 15a [Eingefügt am 25. 5. 2011]
+Funktionsbezeichnung
+1 Das Recht, die Funktionsbezeichnung Professorin oder Professor zu führen, haben
+
+a
+
+die Rektorin oder der Rektor,
+
+b
+
+die Departementsleiterinnen und Departementsleiter sowie
+
+c
+
+die Dozentinnen und Dozenten mit einer unbefristeten Anstellung und einem Beschäftigungsgrad
+von mindestens 50 Prozent.
+
+2 Dieses Recht erlischt bei Aufgabe der Tätigkeit an der Berner Fachhochschule.
+
 3.2.2 Dozentinnen und Dozenten
 Art. 16
-
 Dienstort
 1 Bei der Anstellung wird der Dienstort der Dozentinnen und Dozenten festgelegt.
 2 Dozentinnen und Dozenten können verpflichtet werden, an anderen Dienstorten der Berner
@@ -232,6 +293,7 @@ Art. 17
 Auflösung des Anstellungsverhältnisses
 Die Anstellungsbehörde [Fassung vom 15. 10. 2008] sowie die Dozentinnen und Dozenten können das
 Anstellungsverhältnis unter Einhaltung einer Kündigungsfrist von drei Monaten auf das Ende eines
+
 Semesters auflösen. Im gegenseitigen Einvernehmen kann von Termin und Frist abgewichen werden.
 Art. 18
 Ferien
@@ -286,7 +348,6 @@ Arbeitszeit
 1 Die Jahresarbeitszeit der Dozentinnen und Dozenten entspricht grundsätzlich derjenigen des Personals
 
 der bernischen Kantonsverwaltung.
-
 2 Dozentinnen und Dozenten sind in der Regel zu 80 Prozent in der Lehre und zu 20 Prozent in der
 
 Forschung tätig. [Fassung vom 28. 6. 2006]
@@ -303,6 +364,7 @@ jeweils auf Beginn eines Semesters angepasst werden.
 3 Massgebend für die Bestimmungen über den Beschäftigungsgrad in der Personalgesetzgebung und in
 
 der Gesetzgebung über die Berner Fachhochschule ist grundsätzlich der durchschnittliche tatsächliche
+
 Beschäftigungsgrad der letzten fünf Jahre.
 4 Für die Berechnung des Ferienanspruchs, des Anspruchs auf arbeitsfreie Tage und auf Weiterbildung
 
@@ -330,13 +392,7 @@ d
 die Abgeltung aus Drittmitteln finanziert werden kann.
 
 Art. 23
-Funktionsbezeichnung
-1 Dozentinnen und Dozenten mit einem Beschäftigungsgrad von über 50 Prozent sind berechtigt, die
-
-Funktionsbezeichnung Professorin bzw. Professor zu tragen.
-2 Das Recht, die Funktionsbezeichnung zu verwenden, erlischt bei Aufgabe der Tätigkeit an der Berner
-
-Fachhochschule.
+... [Aufgehoben am 25. 5. 2011]
 Art. 24
 Gewährung von Funktionszulagen
 1 Dozentinnen und Dozenten, die als Leiterinnen oder Leiter in Lehre, Forschung und Entwicklung,
@@ -360,7 +416,6 @@ die Rektorin oder der Rektor.
 3 Einer Dozentin oder einem Dozenten können im Verlauf ihrer oder seiner Anstellung an der Berner
 
 Fachhochschule insgesamt maximal 18 Monate Urlaub gewährt werden.
-
 Art. 26
 2. Gesuch, Berichterstattung
 1 Die Dozentin oder der Dozent hat das Urlaubsgesuch mindestens sechs Monate vor Beginn des Urlaubs
@@ -407,10 +462,9 @@ Zeitdauer bis zum nächstfolgenden Forschungs- oder Bildungsurlaub entsprechend 
 Zeitdauer bis zum nächstfolgenden Forschungs- und Bildungsurlaub entsprechend verlängert.
 Art. 29
 5. Rückzahlungsverpflichtung
-1 Tritt die Dozentin oder der Dozent innerhalb von zwei Jahren nach Bezug des Urlaubs aus dem
+1 Tritt die Dozentin oder der Dozent während des Urlaubs oder innerhalb von zwei Jahren nach Bezug
 
-Kantonsdienst aus, ist das während des Urlaubs bezogene Gehalt (ohne Sozialzulagen) wie folgt
-zurückzuzahlen:
+des Urlaubs aus dem Kantonsdienst aus, ist das während des Urlaubs bezogene Gehalt (ohne Familienund Betreuungszulagen) wie folgt zurückzuzahlen: [Einleitungssatz Fassung vom 25. 5. 2011]
 a
 
 bei Austritt während des Urlaubs: 100 Prozent,
@@ -475,17 +529,14 @@ Fachhochschule.
 
 Art. 32
 3. Bewilligung
-1 Die übrigen Nebenbeschäftigungen, namentlich Dauermandate in der Beratung oder in der
+1 Die nicht in Artikel 31 aufgeführten Nebenbeschäftigungen bedürfen einer Bewilligung der Rektorin oder
 
-Weiterbildung sowie Verwaltungsrats- und Stiftungsratsmandate [Fassung vom 17. 12. 2008] bedürfen einer
-Bewilligung der Rektorin oder des Rektors [Fassung vom 12. 3. 2008] . Entsprechende Gesuche sind auf
-dem Dienstweg einzureichen.
+des Rektors, sofern der Beschäftigungsgrad mindestens 80 Prozent beträgt. Entsprechende Gesuche sind
+auf dem Dienstweg einzureichen. [Fassung vom 25. 5. 2011]
 2 Bei dauernder, erheblicher Belastung durch die Nebenbeschäftigungstätigkeit wird die Bewilligung an
 
 die Bedingung geknüpft, den Beschäftigungsgrad herabzusetzen.
-3 Teilzeitbeschäftigte unterstehen diesen Bestimmungen nicht, sofern die Tätigkeiten den Arbeitszeitanteil
-
-ausserhalb des Anstellungsverhältnisses betreffen.
+3 ... [Aufgehoben am 25. 5. 2011]
 4 Nebenbeschäftigungen dürfen nicht im Namen der Berner Fachhochschule ausgeübt werden. [Eingefügt
 
 am 17. 12. 2008]
@@ -538,15 +589,18 @@ oder dem Nebenbeschäftigten zu regeln.
 Departementsleiterin oder der Departementsleiter legt die Richtwerte fest.
 3.2.3 Lehrbeauftragte
 Art. 37 [Fassung vom 28. 6. 2006]
+
 1 Lehrbeauftragte sind Dozentinnen und Dozenten mit einem bestimmten Lehrauftrag, der in der Regel
 
 befristet für ein Semester oder ein Studienjahr erteilt wird.
 2 In begründeten Fällen kann ein unbefristeter Lehrauftrag erteilt werden.
 3 Lehrbeauftragte werden durch Einreihung in eine Gehaltsklasse, durch einen Pauschalbetrag oder pro
 
-Einzellektion entschädigt. Der Ansatz pro Einzellektion beträgt je nach Erfüllung der fachlichen und
-methodisch-didaktischen Anforderungen zwischen 85 bis 260 Franken pro Lektion. Sozialzulagen und 13.
-Monatsgehalt werden nicht ausgerichtet.
+Einzellektion entschädigt. Betreuungszulagen und 13. Monatsgehalt werden nicht ausgerichtet. Die
+Ausrichtung von Familienzulagen richtet sich nach dem Bundesrecht. [Fassung vom 25. 5. 2011]
+4 Der Ansatz pro Einzellektion beträgt je nach Erfüllung der fachlichen und methodisch-didaktischen
+
+Anforderungen zwischen 85 und 260 Franken pro Lektion. [Eingefügt am 25. 5. 2011]
 3.2.4 Gastdozentinnen und Gastdozenten
 Art. 38
 1 Gastdozentinnen und Gastdozenten sind Dozentinnen und Dozenten, die vorübergehend mit einem
@@ -570,10 +624,10 @@ dient.
 Art. 40
 Anforderungen, Anstellungsverhältnis
 1 Assistentinnen und Assistenten verfügen grundsätzlich über ein abgeschlossenes Hochschulstudium.
-2 Ihre Anstellung ist auf höchstens drei Jahre befristet. Aus wichtigen Gründen kann die
+2 Ihre Anstellung ist auf höchstens fünf Jahre [Fassung vom 25. 5. 2011] befristet. Aus wichtigen Gründen
 
-Anstellungsbehörde [Fassung vom 15. 10. 2008] eine Verlängerung der Anstellungsdauer um höchstens
-zwei Jahre bewilligen.
+kann die Anstellungsbehörde [Fassung vom 15. 10. 2008] eine Verlängerung der Anstellungsdauer um
+höchstens zwei Jahre bewilligen.
 3 Assistentinnen und Assistenten beziehen ihre Ferien in der Regel während der unterrichtsfreien Zeit.
 4 Das Anstellungsverhältnis kann beidseitig unter Einhaltung folgender Kündigungsfristen jeweils auf Ende
 
@@ -647,7 +701,6 @@ Krankentaggeldversicherung für durch Drittmittel finanzierte Mitarbeitende
 1 Die Berner Fachhochschule kann für durch Drittmittel finanzierte Mitarbeiterinnen und Mitarbeiter eine
 
 Krankentaggeldversicherung abschliessen.
-
 2 Wird eine Krankentaggeldversicherung abgeschlossen, sind die Kosten über das jeweilige
 
 Drittmittelkonto zu finanzieren.
@@ -686,16 +739,7 @@ Wer an der Berner Fachhochschule studieren und Prüfungen ablegen will, muss die
 Zulassungsvoraussetzungen erfüllen und immatrikuliert sein.
 3.3.2 Zulassung zum Bachelor- und Masterstudium [Fassung vom 28. 6. 2006]
 Art. 48
-Voranmeldung
-1 Wer sich an der Berner Fachhochschule immatrikulieren will, hat sich fristgerecht bei einem
-
-Departement voranzumelden.
-2 Wer sich gleichzeitig an mehreren Fachhochschulen voranmeldet, hat dies zu deklarieren.
-3 Die Voranmeldepflicht besteht ebenso für immatrikulierte Studierende, die im Verlauf des Studiums den
-
-Studiengang wechseln wollen.
-4 Verspätete Voranmeldungen werden bei Vorliegen wichtiger Gründe berücksichtigt.
-
+... [Aufgehoben am 25. 5. 2011]
 Art. 49 [Fassung vom 12. 3. 2008]
 Zulassung zur Bachelorstufe
 1 Die Zulassung zum Studium auf der Bachelorstufe richtet sich nach Bundesrecht. Absatz 2 und Artikel
@@ -711,7 +755,6 @@ Art. 53
 Aufnahmeprüfung [Fassung vom 12. 3. 2008]
 1 ... [Aufgehoben am 12. 3. 2008]
 2 ... [Aufgehoben am 12. 3. 2008]
-
 3 Die gemäss Bundesrecht für die Zulassung zum Studium auf der Bachelorstufe vorgesehenen
 
 Aufnahmeprüfungen werden durch die Berner Fachhochschule zusammen mit der kantonalen
@@ -733,6 +776,7 @@ Die Anerkennung von Studienleistungen, die an anderen Bildungsinstitutionen erbr
 in den Studien- und Prüfungsreglementen geregelt.
 Art. 56a [Fassung vom 12. 3. 2008]
 Zulassung zur Masterstufe
+
 1 Die Zulassung zum Studium auf der Masterstufe richtet sich nach Bundesrecht.
 2 Die Studien- und Prüfungsreglemente können weitere zusätzliche Zulassungsvoraussetzungen
 
@@ -743,9 +787,9 @@ Die Immatrikulation erfolgt durch die Rektorin oder den Rektor.
 Art. 58
 Zulassungsbeschränkung
 1. Definition
-1 Eine Zulassungsbeschränkung in einem Studiengang liegt vor, wenn die Anzahl Studienplätze festgelegt
+1 Eine Zulassungsbeschränkung in einem Departement, Fachbereich oder Studiengang liegt vor, wenn
 
-wird.
+die Anzahl Studienplätze festgelegt wird. [Fassung vom 25. 5. 2011]
 2 Die Anordnung einer Zulassungsbeschränkung setzt voraus, dass
 
 a
@@ -755,29 +799,32 @@ ergriffen hat,
 
 b
 
-die finanziellen Mittel des Kantons eine Verbesserung der Aufnahmefähigkeit nicht zulassen und
+die Ressourcen des Kantons und der Berner Fachhochschule eine Verbesserung der
+Aufnahmekapazität nicht zulassen und [Fassung vom 25. 5. 2011]
 
 c
 
 ein ordnungsgemässes Studium nicht mehr sichergestellt werden kann.
 
-3 Der Regierungsrat legt auf Antrag der Erziehungsdirektion die Anzahl Studienplätze für den
+3 Der Regierungsrat legt auf Antrag der Erziehungsdirektion die Anzahl Studienplätze für das betreffende
 
-betreffenden Studiengang fest.
+Departement, den betreffenden Fachbereich oder den betreffenden Studiengang fest. [Fassung vom 25. 5.
+2011]
 4 Die Erziehungsdirektion hört die Rektorin oder den Rektor und das Departement vorgängig an.
 5 Die Zulassungsbeschränkung ist für jedes Studienjahr neu anzuordnen.
 
 Art. 59
 2. Massnahmen
-In Studiengängen, die von Zulassungsbeschränkungen bedroht sind, sind alle Möglichkeiten
-auszuschöpfen, die finanziell tragbar und für die Gewährleistung der Ausbildungsqualität verantwortbar
-sind, um den Bewerberinnen und Bewerbern den Zugang zum Studium zu ermöglichen.
+In Departementen, Fachbereichen und Studiengängen [Fassung vom 25. 5. 2011] , die von
+Zulassungsbeschränkungen bedroht sind, sind alle Möglichkeiten auszuschöpfen, die finanziell tragbar
+und für die Gewährleistung der Ausbildungsqualität verantwortbar sind, um den Bewerberinnen und
+Bewerbern den Zugang zum Studium zu ermöglichen.
 Art. 60
-
 3. Immatrikulation bei Zulassungsbeschränkungen
-1 In Studiengängen, für welche Zulassungsbeschränkungen angeordnet worden sind, entscheidet die
+1 In Departementen, Fachbereichen und Studiengängen [Fassung vom 25. 5. 2011] , für welche
 
-Eignung der Studienanwärterinnen und Studienanwärter über die Vergebung der Studienplätze.
+Zulassungsbeschränkungen angeordnet worden sind, entscheidet die Eignung der Studienanwärterinnen
+und Studienanwärter über die Vergebung der Studienplätze.
 2 Die Eignungsabklärung erfolgt durch fachbezogene Eignungsprüfungen vor dem oder während des
 
 Studiums.
@@ -786,10 +833,14 @@ Studiums.
 durch die Fachhochschulleitung koordiniert. Auf deren Antrag erlässt der Schulrat ein Reglement, welches
 von der Erziehungsdirektion genehmigt wird.
 3.3.3 ... [Aufgehoben am 28. 6. 2006]
-Art. 61
-... [Aufgehoben am 28. 6. 2006]
+Art. 61 [Fassung vom 25. 5. 2011]
+Zulassung nach endgültigem Ausschluss
+Nach einem endgültigen Ausschluss an einer anderen Fachhochschule wird nach Ablauf von zwei Jahren
+zum gleichen Studiengang zugelassen, wer eine Berufstätigkeit von zwei Jahren auf dem Fachgebiet des
+Studiengangs nachweisen kann. Die Erfüllung der übrigen Zulassungsvoraussetzungen bleibt vorbehalten.
 3.3.4 Rahmenreglement für Kompetenznachweise [Fassung vom 28. 6. 2006]
 Art. 62
+
 Der Schulrat erlässt ein Rahmenreglement für Kompetenznachweise [Fassung vom 28. 6. 2006] sowie die
 Studienreglemente der Berner Fachhochschule, die von der Erziehungsdirektion zu genehmigen sind.
 4. Organisation
@@ -853,6 +904,7 @@ Fachhochschulplanungen der übrigen Kantone.
 2 Sie trägt zu einer koordinierten Hochschulpolitik des Kantons bei und bildet die Grundlage für den
 
 Beitrag des Kantons Bern zur Hochschulplanung des Bundes.
+
 Art. 68
 Leistungsvereinbarung
 1 Die Leistungsvereinbarung enthält insbesondere die Auftragserteilung in Lehre und Forschung, die
@@ -889,7 +941,6 @@ Art. 71a [Eingefügt am 28. 6. 2006]
 Gebühr für Eignungsabklärung
 Die Gebühr für die Eignungsabklärung vor Aufnahme des Studiums beträgt für die Studienanwärterinnen
 und Studienanwärter
-
 a
 
 am Departement der Künste 150 Franken,
@@ -913,6 +964,7 @@ entscheidet die Departementsleiterin oder der Departementsleiter. [Eingefügt am
 Art. 72a [Eingefügt am 12. 3. 2008]
 Beurlaubungsgebühr
 1 Die Beurlaubungsgebühr beträgt 100 Franken pro Semester.
+
 2 Beurlaubte Studierende, die der Vereinigung der Studierenden der Berner Fachhochschule angehören,
 
 bezahlen zudem die Gebühr gemäss Artikel 28 Absatz 3 FaG.
@@ -947,44 +999,48 @@ nicht direkt anfallenden Kosten zu berücksichtigen sind.
 3 Die oder der Verantwortliche der Weiterbildungsveranstaltung legt die Kursgebühren in Absprache mit
 
 der Departementsleiterin oder dem Departementsleiter fest.
-Art. 77
+Art. 77 [Fassung vom 25. 5. 2011]
 Fachhörerinnen und Fachhörer
 Fachhörerinnen und Fachhörer sind interessierte Personen, die einzelne Veranstaltungen besuchen. Sie
-entrichten 100 Franken pro Semesterwochenstunde.
-Art. 78
-
-Tarife für öffentlich-rechtliche Dienstleistungen
-Für die Genehmigung der Tarife für öffentlich-rechtliche Dienstleistungen ist die Erziehungsdirektion
-zuständig.
+entrichten 150 Franken pro Semesterwochenstunde, jedoch höchstens 1200 Franken pro Semester.
+Art. 78 [Fassung vom 25. 5. 2011]
+Gebühren für öffentlich-rechtliche Dienstleistungen
+Der Schulrat regelt die Gebühren für die öffentlich-rechtlichen Dienstleistungen.
 5.3 Lohnpromille
 Art. 79 [Fassung vom 13. 4. 2005]
 1 Mit Ausnahme der als Studierende immatrikulierten Hilfsassistentinnen und Hilfsassistenten entrichten
 
 die Mitarbeiterinnen und Mitarbeiter der Berner Fachhochschule jährlich eine Abgabe von einem Promille
-ihres Jahresgehaltes (13 Monatsgehälter, ohne Sozialzulagen) zur Unterstützung der im Statut
-bezeichneten sozialen und kulturellen sowie Sporteinrichtungen.
+ihres Jahresgehaltes (13 Monatsgehälter, ohne Familien- und Betreuungszulagen [Fassung vom 25. 5.
+2011]) zur Unterstützung der im Statut bezeichneten sozialen und kulturellen sowie Sporteinrichtungen.
 2 Die Studentinnen und Studenten entrichten pro Semester eine Abgabe von 24 Franken für die im Statut
 
 bezeichneten sozialen, kulturellen sowie Sporteinrichtungen.
 5.3a Legate und unselbstständige Stiftungen [Eingefügt am 12. 3. 2008]
 Art. 79a [Eingefügt am 12. 3. 2008]
 Der Schulrat erlässt für jedes Legat und jede unselbstständige Stiftung gemäss Artikel 55 FaG [BSG
+
 435.411] ein Reglement, welches der Erziehungsdirektion jeweils zur Kenntnis zu bringen ist.
 
-6. Verfahren, Rechtspflege und Strafbestimmungen
+6. Verfahren, Rechtspflege und Disziplinarbestimmungen [Fassung vom 25. 5. 2011]
 Art. 80
 Zusammensetzung, Wahl, Stellung
 1 Die Rekurskommission der Berner Fachhochschule besteht aus fünf stimmberechtigten Mitgliedern. Sie
 
 steht unter dem Vorsitz eines Mitglieds, das über eine juristische Ausbildung verfügt und nicht der Berner
 Fachhochschule angehört.
-2 Die weiteren Mitglieder setzen sich zusammen aus
+2 Die weiteren Mitglieder setzen sich zusammen aus [Absatz 2 Fassung vom 25. 5. 2011]
 
 a
 
-drei Dozentinnen und Dozenten und
+zwei Dozentinnen oder Dozenten,
 
 b
+
+einer Assistentin, einem Assistenten, einer wissenschaftlichen Mitarbeiterin oder einem
+wissenschaftlichen Mitarbeiter und
+
+c
 
 einer Studentin oder einem Studenten.
 
@@ -1009,6 +1065,38 @@ Reglement
 Der Schulrat erlässt ein Reglement über die Rekurskommission, das durch die Erziehungsdirektion zu
 genehmigen ist. Dieses regelt insbesondere die Arbeitsweise der Rekurskommission und die
 Entschädigung der Präsidentin oder des Präsidenten sowie der weiteren Mitglieder.
+Art. 82a [Eingefügt am 25. 5. 2011]
+Disziplinarrecht
+1 Ein Verstoss gegen die Disziplinarordnung liegt vor, wenn Studierende gegen die Hausordnungen, die
+
+Studienreglemente oder während ihres Studiums gegen Verbote oder Gebote der Rechtsordnung
+verstossen.
+2 Bei einem leichten Verstoss gegen die Disziplinarordnung oder gegen den Grundsatz der Lauterkeit der
+
+Wissenschaft kann die Leiterin oder der Leiter des zuständigen Departements der fehlbaren Person einen
+Verweis erteilen.
+3 Bei einem schweren oder wiederholten Verstoss gegen die Disziplinarordnung oder gegen den
+
+Grundsatz der Lauterkeit der Wissenschaft kann die Rektorin oder der Rektor
+a
+
+den Ausschluss von einzelnen Lehrveranstaltungen sowie von der Benützung einzelner
+Einrichtungen der Berner Fachhochschule für die Dauer von einem oder mehreren Semestern
+verfügen, wobei diese Sanktionen miteinander verbunden werden können,
+
+b
+
+den vorübergehenden oder dauerhaften Ausschluss vom Studium an der Berner Fachhochschule
+verfügen.
+
+4 Wenn die Umstände es erfordern, kann die Rektorin oder der Rektor zusätzlich oder anstelle der in
+
+Absatz 3 vorgesehenen Sanktionen weitere, im Interesse der Aufrechterhaltung des regulären
+Hochschulbetriebes liegende Massnahmen treffen.
+
+5 Weitere rechtliche Massnahmen, namentlich die Einleitung einer Strafverfolgung oder der Entzug von
+
+Titeln, bleiben vorbehalten.
 7. Übergangs- und Schlussbestimmungen
 Art. 83
 1 Die Überführung vom bisherigen in das neue Gehaltssystem gemäss Artikel 18 in Verbindung mit Artikel
@@ -1061,11 +1149,11 @@ Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 Anhang 1 und 2... [Aufgehoben am 12. 3. 2008]
+
 Anhang 3
 5.5.2004 V
 BAG 04–30, in Kraft am 1. 7. 2004 bzw. 1. 9. 2004 und 1. 12. 2004
 Änderungen
-
 13.4.2005 V
 über die deutschsprachige Pädagogische Hochschule, BAG 05-34 (Art. 63), in Kraft am 1. 9. 2005
 28.6.2006 V
@@ -1087,3 +1175,5 @@ Bestimmungen.
 Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
 17.12.2008 V
 über die Universität, BAG 09–12 (II.), in Kraft am 1. 1. 2009
+25.5.2011 V
+BAG 11–49, in Kraft am 1. 8. 2011
