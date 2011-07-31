@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "531.2"
 title: "Verordnung über den Bevölkerungsschutz und den Zivilschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/531.2/versions/3268/show_as_json"
+version: "2011-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/531.2/versions/3838/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15784"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Bevölkerungsschutz und den Zivilschutz
 
 (BZVSO)
 
-Vom 15.11.2005 (Stand 01.01.2008)
+Vom 15.11.2005 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -331,19 +331,19 @@ beschliesst:
 
 ###### § 38 Aufgaben des Kantons
 
-<sup>1</sup> Das Amt für Militär und Bevölkerungsschutz nimmt die Aufgaben einer kantonalen Fachstelle für Kulturgüterschutz wahr.
+<sup>1</sup> Das Amt für Denkmalpflege und Archäologie nimmt die Aufgaben einer kantonalen Fachstelle für Kulturgüterschutz wahr.\*
 
-<sup>2</sup> Das Amt für Militär und Bevölkerungsschutz hat folgende Aufgaben:
+<sup>2</sup> Das Amt für Denkmalpflege und Archäologie hat folgende Aufgaben:\*
 
 - a) es vollzieht die kantonalen Belange des Kulturgüterschutzes;
-- b) es stellt die Zusammenarbeit mit der kantonalen Denkmalpflege, dem Amt für Kultur, der zuständigen Stelle des Bundes und den zielverwandten Organisationen sicher;
+- b)\* es stellt die Zusammenarbeit mit dem Amt für Militär und Bevölkerungsschutz, dem Amt für Kultur und Sport, der zuständigen Stelle des Bundes und den zielverwandten Organisationen sicher;
 - c) es beaufsichtigt und koordiniert den kommunalen Vollzug der Kulturgüterschutzmassnahmen, insbesondere der Inventarisierung zum Schutz der Kulturgüter;
 - d) es leitet und koordiniert die Massnahmen für die Sicherstellungsdokumentationen, die Sicherheitskopien sowie die Bereitstellung von Kulturgüterschutzräumen;
 - e) es erstellt von den zu schützenden Kulturgütern von regionaler oder nationaler Bedeutung die Inventare, Verzeichnisse, Dokumentationen;
 - f) es erstellt die Mikroverfilmung von Archivbeständen;
 - g) es stellt fest, ob ein privates Kulturgut von öffentlichem Interesse ist;
-- h) es befindet über Schutzmassnahmen und die Unterbringung der zu schützenden Kulturgüter;
-- i) es bildet das Fachpersonal und die Spezialisten des Kulturgüterschutzes aus.
+- h)\* es befindet in Zusammenarbeit mit dem Amt für Militär und Bevölkerungsschutz über Schutzmassnahmen und die Unterbringung der zu schützenden Kulturgüter;
+- i)\* es lässt das Fachpersonal und die Spezialisten des Kulturgüterschutzes durch das Amt für Militär und Bevölkerungsschutz aus- und weiterbilden. Die Kosten für die Aus- und Weiterbildung trägt das Amt für Militär- und Bevölkerungsschutz. Das Aufgebot erfolgt durch das Amt für Militär und Bevölkerungsschutz.
 
 ###### § 39 Ernstfalleinsätze
 
@@ -361,21 +361,21 @@ beschliesst:
 
 <sup>2</sup> Jede Gemeinde sorgt für die Vorbereitung und die Durchführung der Schutzmassnahmen für Kulturgüter, die der Gemeinde anvertraut sind oder in ihrem Eigentum stehen.
 
-<sup>3</sup> Jede geplante kulturgüterschutztechnische Massnahme ist vor der Ausführung dem Amt für Militär und Bevölkerungsschutz zur Genehmigung zu unterbreiten.
+<sup>3</sup> Jede geplante kulturgüterschutztechnische Massnahme ist vor der Ausführung dem Amt für Denkmalpflege und Archäologie zur Genehmigung zu unterbreiten.\*
 
 ###### § 42 Kulturgüterschutzpersonal
 
 <sup>1</sup> Die regionalen Zivilschutzorganisationen bezeichnen das für den Kulturgüterschutz erforderliche Personal.
 
-<sup>2</sup> Dieses erfüllt die Aufgaben des Kulturgüterschutzes auf der Stufe der regionalen Zivilschutzorganisationen nach Weisungen des Amtes für Militär und Bevölkerungsschutz.
+<sup>2</sup> Dieses erfüllt die Aufgaben des Kulturgüterschutzes auf der Stufe der regionalen Zivilschutzorganisationen nach Weisungen des Amtes für Denkmalpflege und Archäologie.\*
 
-<sup>3</sup> Die nach der Bundesgesetzgebung vorgesehenen Schutzmassnahmen der Gemeinden und Privaten werden vom Amt für Militär und Bevölkerungsschutz angeordnet und kontrolliert.
+<sup>3</sup> Die nach der Bundesgesetzgebung vorgesehenen Schutzmassnahmen der Gemeinden und Privaten werden vom Amt für Denkmalpflege und Archäologie angeordnet und kontrolliert.\*
 
 ###### § 43 Inventar
 
-<sup>1</sup> Die Gemeinden unterbreiten dem Amt für Militär und Bevölkerungsschutz die Originale der Inventare, Dokumentationen und Einsatzplanungen zur Genehmigung.
+<sup>1</sup> Die Gemeinden unterbreiten dem Amt für Denkmalpflege und Archäologie die Originale der Inventare, Dokumentationen und Einsatzplanungen zur Genehmigung.\*
 
-<sup>2</sup> Das Amt für Militär und Bevölkerungsschutz kann eine Kopie erstellen.
+<sup>2</sup> Das Amt für Denkmalpflege und Archäologie kann eine Kopie erstellen.\*
 
 ###### § 44 Gebrauchsbeschränkung
 
@@ -383,7 +383,7 @@ beschliesst:
 
 <sup>2</sup> Sie werden für Zwecke des Kulturgüterschutzes und der Denkmalpflege verwendet.
 
-<sup>3</sup> Das Amt für Militär und Bevölkerungsschutz bewilligt Ausnahmen im Einvernehmen mit dem Inhaber oder der Inhaberin des Kulturschutzgutes.
+<sup>3</sup> Das Amt für Denkmalpflege und Archäologie bewilligt Ausnahmen im Einvernehmen mit dem Inhaber oder der Inhaberin des Kulturschutzgutes.\*
 
 # 8. Alarmierung
 
@@ -492,12 +492,34 @@ GS 100, 264
 | 15.11.2005 | 01.01.2006 | Erlass | Erstfassung | GS 100, 264 |
 | 11.09.2007 | 01.01.2008 | Titel 9<sup>bis</sup> | eingefügt | - |
 | 11.09.2007 | 01.01.2008 | § 51<sup>bis</sup> | eingefügt | - |
+| 07.06.2011 | 01.08.2011 | § 38 Abs. 1 | geändert | GS 2011, 25 |
+| 07.06.2011 | 01.08.2011 | § 38 Abs. 2 | geändert | GS 2011, 25 |
+| 07.06.2011 | 01.08.2011 | § 38 Abs. 2, b) | geändert | GS 2011, 25 |
+| 07.06.2011 | 01.08.2011 | § 38 Abs. 2, h) | geändert | GS 2011, 25 |
+| 07.06.2011 | 01.08.2011 | § 38 Abs. 2, i) | geändert | GS 2011, 25 |
+| 07.06.2011 | 01.08.2011 | § 41 Abs. 3 | geändert | GS 2011, 25 |
+| 07.06.2011 | 01.08.2011 | § 42 Abs. 2 | geändert | GS 2011, 25 |
+| 07.06.2011 | 01.08.2011 | § 42 Abs. 3 | geändert | GS 2011, 25 |
+| 07.06.2011 | 01.08.2011 | § 43 Abs. 1 | geändert | GS 2011, 25 |
+| 07.06.2011 | 01.08.2011 | § 43 Abs. 2 | geändert | GS 2011, 25 |
+| 07.06.2011 | 01.08.2011 | § 44 Abs. 3 | geändert | GS 2011, 25 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.11.2005 | 01.01.2006 | Erstfassung | GS 100, 264 |
+| § 38 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
+| § 38 Abs. 2 | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
+| § 38 Abs. 2, b) | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
+| § 38 Abs. 2, h) | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
+| § 38 Abs. 2, i) | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
+| § 41 Abs. 3 | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
+| § 42 Abs. 2 | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
+| § 42 Abs. 3 | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
+| § 43 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
+| § 43 Abs. 2 | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
+| § 44 Abs. 3 | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
 | Titel 9<sup>bis</sup> | 11.09.2007 | 01.01.2008 | eingefügt | - |
 | § 51<sup>bis</sup> | 11.09.2007 | 01.01.2008 | eingefügt | - |
 
