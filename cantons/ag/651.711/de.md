@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.711"
 title: "Verordnung über die Quellensteuer"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/180569/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/180570/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32076"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Quellensteuer (QStV)
-Vom 22. November 2000 (Stand 1. Januar 2011)
+Vom 22. November 2000 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 114 Abs. 1, 119 Abs. 2, 122 Abs. 4, 125 Abs. 3, 136 Abs. 1, 137
@@ -183,8 +183,7 @@ Tageseinkommen pro Kopf berechnet.
 Für den Abzug von Gewinnungskosten ist eine Pauschale von 20 % der
 Bruttoeinkünfte zulässig. Der Nachweis höherer Kosten bleibt vorbehalten.
 3
-Naturalleistungen werden nach den für die eidgenössische Alters- und
-Hinterlassenenversicherung geltenden Ansätzen bewertet.
+Naturalleistungen werden nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 § 14
 Vorsorgeleistungen
 Die Quellensteuer auf Vorsorgeleistungen an Personen mit Wohnsitz im Ausland
@@ -199,8 +198,9 @@ Quellensteuern
 Arbeitgebende haben die Anstellung von ausländischen Personen ohne
 Niederlassungsbewilligung innert 8 Tagen dem Kantonalen Steueramt zu melden.
 2
-Das Migrationsamt des Kantons erstattet dem Kantonalen Steueramt laufend
-Meldung über die erteilten Arbeits- und Niederlassungsbewilligungen.
+Das Amt für Migration und Integration Kanton Aargau (MIKA) erstattet dem
+Kantonalen Steueramt laufend Meldung über die erteilten Arbeits- und
+Niederlassungsbewilligungen. 2)
 3
 Die Einwohnerkontrolle erstattet dem Gemeindesteueramt laufend Meldung über
 geänderte Familienverhältnisse im Sinne der §§ 9 und 11 dieser Verordnung (Heirat,
@@ -213,22 +213,24 @@ von Amtes wegen zuviel abgezogene Quellensteuern direkt zurück.
 2
 Dem Gesuch ist eine Bescheinigung der Arbeitgeberin oder des Arbeitgebers über
 die Höhe des Bruttolohnes und der Steuerabzüge beizulegen.
-§ 17
-Gründe für eine Rückerstattung
-Eine Rückerstattung durch das Kantonale Steueramt erfolgt:
-a)
-bei falscher Tarifanwendung;
-
-1
 
 1)
+
+2)
 
 4
 
 Fassung gemäss Verordnung vom 16. Oktober 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 430).
+Fassung vom 11. Mai 2011, in Kraft seit 1. August 2011 (AGS 2011/3-28)
 
 651.711
+§ 17
+Gründe für eine Rückerstattung
+1
+Eine Rückerstattung durch das Kantonale Steueramt erfolgt:
+a)
+bei falscher Tarifanwendung;
 b) 1) …
 c)
 für zu Unrecht abgezogenen Feuerwehrpflichtersatz;
@@ -254,7 +256,7 @@ Einkäufe fehlender Beitragsjahre in die Pensionskassen (§ 40 lit. d des
 Gesetzes),
 7. 2) Krankheits-, Unfall- und behinderungsbedingte Kosten (§ 40 lit. i und
 lit. ibis StG),
-8. 3) Anpassung des Kinderabzugs für volljährige Kinder in Ausbildung, für
+8. 2) Anpassung des Kinderabzugs für volljährige Kinder in Ausbildung, für
 deren Unterhalt die steuerpflichtige Person zur Hauptsache aufkommt
 (§ 42 Abs. 1 lit. a StG);
 e)
@@ -277,36 +279,35 @@ Schlussabrechnung
 Das Kantonale Steueramt erstellt nach Ablauf jedes Kalenderjahres eine
 Schlussabrechnung und weist die sich ergebenden Anteile den entsprechenden
 Steuerhoheiten (Bund, Kanton, Einwohner- und Kirchgemeinden) zu.
-2
-Auf den Anteilen der Kirchgemeinden ist ein Abzug für Verwaltungskosten von
-5 % vorzunehmen.
+
 1
 
 1)
 
 2)
 
-3)
-
 Aufgehoben durch Verordnung vom 24. Oktober 2007, in Kraft seit 1. Januar 2008
 (AGS 2007 S. 383).
-Eingefügt durch Verordnung vom 8. November 2006, in Kraft seit 1. Januar 2007
-(AGS 2006 S. 373).
 Eingefügt durch Verordnung vom 8. November 2006, in Kraft seit 1. Januar 2007
 (AGS 2006 S. 373).
 
 5
 
 651.711
+2
+
+Auf den Anteilen der Kirchgemeinden ist ein Abzug für Verwaltungskosten von
+5 % vorzunehmen.
+
 3bis. Vereinfachtes Abrechnungsverfahren (§§ 119a und 128a
 StG) 1)
-§ 20a 2) Anwendbares Recht
+§ 20a 1) Anwendbares Recht
 1
 Soweit sich aus den §§ 119a beziehungsweise 128a des Gesetzes und aus den
 Bestimmungen dieses Abschnitts nichts anderes ergibt, gelten die entsprechenden
 Bestimmungen des Gesetzes betreffend Quellensteuern und die Bestimmungen
 dieser Verordnung sinngemäss.
-§ 20b 3) Besteuerungsgrundlage
+§ 20b 1) Besteuerungsgrundlage
 Die Steuer wird auf der Grundlage des vom Arbeitgebenden der AHVAusgleichskasse gemeldeten Bruttolohns erhoben.
 2
 Beträgt der jährliche Bruttolohn weniger als der Minimalbetrag für das AHVAbrechnungsverfahren, entfällt eine Quellenbesteuerung nach dem vereinfachten
@@ -316,9 +317,9 @@ Abrechnungsverfahren bei Lohnzahlungen von in Privathaushalten beschäftigten
 Personen sowie bei einer freiwilligen Unterstellung.
 1
 
-§ 20c 4) Ablieferung der Quellensteuer durch den Arbeitgebebenden
+§ 20c 1) Ablieferung der Quellensteuer durch den Arbeitgebebenden
 Für die Abrechnung und die Ablieferung der Quellensteuer an die zuständige
-AHV-Ausgleichskasse gelten die Bestimmungen der Verordnung über die Altersund Hinterlassenenversicherung (AHVV) vom 31. Oktober 1947 5) über das
+AHV-Ausgleichskasse gelten die Bestimmungen der Verordnung über die Altersund Hinterlassenenversicherung (AHVV) vom 31. Oktober 1947 2) über das
 vereinfachte Verfahren sinngemäss.
 2
 Wird die Steuer auf Mahnung der AHV-Ausgleichskasse hin nicht bezahlt, erstattet
@@ -333,22 +334,10 @@ durchführen kann.
 
 2)
 
-3)
-
-4)
-
-5)
-
 6
 
 Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. Januar 2008 (AGS 2007
 S. 363).
-Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. Januar 2008 (AGS 2007
-S. 363).
-Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. Januar 2008 (AGS 2007
-S. 364).
-Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. Januar 2008 (AGS 2007
-S. 364).
 SR 831.101
 
 651.711
@@ -369,7 +358,7 @@ des Arbeitgebenden abzurechnen.
 4
 Die Abrechnungen der Quellensteuern haben bis spätestens Ende Juni des nächsten
 Jahres zu erfolgen.
-§ 20e 2) Verteilung der Quellensteuer
+§ 20e 1) Verteilung der Quellensteuer
 1
 In der jährlichen Schlussabrechnung sind die mit dem vereinfachten
 Abrechnungsverfahren erhobenen Quellensteuern auf Bund sowie gestützt auf das
@@ -378,7 +367,7 @@ verteilen.
 2
 Auf den Anteilen der Kirchgemeinden ist ein Abzug für Verwaltungskosten von
 5 % vorzunehmen.
-§ 20f 3) Bezugsprovision
+§ 20f 1) Bezugsprovision
 Den AHV-Ausgleichskassen wird eine Bezugsprovision von 10 % der
 abgelieferten Quellensteuern gewährt.
 
@@ -391,37 +380,30 @@ Allgemeines
 Der Besteuerung nach den Vorschriften dieser Verordnung sind alle nach dem
 31. Dezember 2000 ausbezahlten, überwiesenen, gutgeschriebenen oder
 verrechneten Leistungen unterworfen.
+§ 22
+Vorbehalt der ordentlichen Veranlagung
+Steuerpflichtige Personen, die nach bisherigem Recht infolge Erreichens der
+Einkommenslimite ordentlich veranlagt wurden, bleiben weiterhin dem ordentlichen
+Veranlagungsverfahren unterstellt.
+
+1
 
 1)
 
-2)
-
-3)
-
-Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. Januar 2008 (AGS 2007
-S. 364).
-Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. Januar 2008 (AGS 2007
-S. 364).
 Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. Januar 2008 (AGS 2007
 S. 364).
 
 7
 
 651.711
-§ 22
-Vorbehalt der ordentlichen Veranlagung
-1
-Steuerpflichtige Personen, die nach bisherigem Recht infolge Erreichens der
-Einkommenslimite ordentlich veranlagt wurden, bleiben weiterhin dem ordentlichen
-Veranlagungsverfahren unterstellt.
 § 23
 Publikation und Inkrafttreten; Aufhebung bisherigen Rechts
+1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
 1. Januar 2001 in Kraft.
 2
 Mit dem Inkrafttreten dieser Verordnung ist die Verordnung über die
 Quellensteuer vom 2. November 1994 1) aufgehoben.
-1
 
 Aarau, 22. November 2000
 
