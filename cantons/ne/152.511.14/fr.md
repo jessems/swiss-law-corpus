@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.14"
 title: "Arrêté réglementant les places d'apprentissage offertes au sein de l'administration cantonale"
 lang: "fr"
-version: "2010-06-14"
-source: "https://www.lexfind.ch/tolv/64086/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/64088/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12254"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ juin
 Arrêté
 réglementant les places d'apprentissage offertes au sein
 de l'administration cantonale
+
+Etat au
+er
+1 août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -82,7 +86,7 @@ RSN 152.511
 Places
 d'apprentissage
 
-Art. 4 1Le SRHE fixe le nombre de places d'apprentissage qui doit être
+Art. 43) 1Le SRHE fixe le nombre de places d'apprentissage qui doit être
 proposé par chaque département lors de la rentrée scolaire de l'année
 suivante.
 2
@@ -90,8 +94,8 @@ suivante.
 La répartition interne des places d'apprentissage au sein de chaque
 département est définie par le secrétariat général et les services du
 département concerné, en collaboration avec le SRHE. Le service des
-formations postobligatoires (ci-après: SFPO) peut être associé à cette
-démarche, à la demande du SRHE.
+formations postobligatoires et de l'orientation (ci-après: SFPO) peut être
+associé à cette démarche, à la demande du SRHE.
 Autorisation de
 former
 
@@ -152,13 +156,19 @@ d'apprentissage
 
 Art. 9 1Le SRHE établit le contrat d'apprentissage pour toutes les professions
 et le soumet pour signature aux deux partenaires.
+3)
+
+2
+
+er
+
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+
+152.511.14
 2
 
 Conformément à la loi sur la formation professionnelle, le contrat est approuvé
 par le SFPO.
-2
-
-152.511.14
 Rémunération
 
 Art. 10 La rémunération des personnes en formation est prise en charge par
@@ -196,7 +206,7 @@ interentreprises
 Art. 14 La participation des entreprises aux frais des cours interentreprises
 exigés par les ordonnances de formation est à charge du SRHE dans la
 mesure définie par l'arrêté relatif au subventionnement des cours
-interentreprises dans le canton et hors du canton3).
+interentreprises dans le canton et hors du canton4).
 
 Entrée en vigueur
 
@@ -211,7 +221,7 @@ Le présent arrêté entre en vigueur le 14 juin 2010.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-3)
+4)
 
 RSN 414.110.02
 
