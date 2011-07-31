@@ -1,53 +1,54 @@
 ---
 jurisdiction: "NE"
 number: "410.512.1"
-title: "Arrêté concernant le doublement volontaire de la sixième année de la scolarité obligatoire"
+title: "Arrêté concernant le doublement volontaire de la 8e année de la scolarité obligatoire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/54101/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/54102/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10169"
 format: "pdf"
 ---
 
 410.512.1
-12
+23
 mai
-2010
+2011
 
 Arrêté
-concernant le doublement volontaire de la sixième année
+concernant le doublement volontaire de la 8e année
 de la scolarité obligatoire
 
-Etat au
-er
-1 janvier 2011
+Etat en
+août 2011
 
-Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi concernant les autorités scolaires, du 18 octobre 19831);
-vu la loi sur l'organisation scolaire, du 28 mars 19842);
-sur la proposition du conseiller d'Etat, chef du Département de l'éducation, de
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
+vu la loi sur l'organisation scolaire (LOS), du 28 mars 19842);
+sur la proposition du conseiller d'Etat, chef du département de l'éducation, de
 la culture et des sports,
 arrête:
+
 Mesure générale
 
-Article premier Tout élève régulièrement promu au terme de la sixième
-année de scolarité obligatoire, dite année d'orientation, entre l'année suivante,
-en 7e année Maturités, en 7e année Moderne ou en 7e année
-Préprofessionnelle, conformément aux dispositions prévues par le règlement
-concernant les conditions d'admission, d'orientation, de promotion et de
-passage dans l'enseignement secondaire3).
+Article premier Tout élève régulièrement promu au terme de la 8e année de
+scolarité obligatoire, dite année d'orientation, entre l'année suivante, en 9e
+année maturités, en 9e année moderne ou en 9e année préprofessionnelle,
+conformément aux dispositions prévues par le règlement concernant les
+conditions d'admission, d'orientation, de promotion et de passage dans
+l'enseignement secondaire (année d'orientation, sections de maturités,
+moderne et préprofessionnelle), du 9 février 20013).
 
 Mesure
 d'exception
 
 Art. 2 1La faculté de doubler cette année au terme de laquelle un élève a été
 régulièrement promu peut être accordée, à titre exceptionnel, par le service de
-l'enseignement obligatoire (ci-après le service), sur la base d'un dossier
+l'enseignement obligatoire (ci-après: le service), sur la base d'un dossier
 comprenant notamment un certificat médical.
 2
 
-Le doublement volontaire de la sixième année n’est pas une mesure destinée
-à modifier l’orientation d’un élève; les changements de section (passages) sont
+Le doublement volontaire de la 8e année n’est pas une mesure destinée à
+modifier l’orientation d’un élève; les changements de section (passages) sont
 régis par le règlement cité à l’article premier.
 Procédure
 
@@ -58,18 +59,14 @@ début de la nouvelle année scolaire.
 
 Recours
 
-Art. 44) Les décisions du service peuvent faire l'objet d'un recours au
-Département de l'éducation, de la culture et des sports, puis au Tribunal
-cantonal, conformément à la loi sur la procédure et la juridiction
-administratives5).
+Art. 4 Les décisions du service peuvent faire l'objet d'un recours au
+Département de l'éducation, de la culture et des sports, puis à la cour de droit
+public du Tribunal cantonal, conformément à la loi sur la procédure et la
+juridiction administratives (LPJA), du 27 juin 19794).
 
-Abrogation
-
-Art. 5 Le présent arrêté abroge l'arrêté du 5 novembre 19866), concernant le
-doublement volontaire de la sixième année de la scolarité obligatoire.
 o
 
-FO 2010 N 20
+FO 2011 N 21
 1)
 RSN 410.23
 2)
@@ -77,24 +74,25 @@ RSN 410.10
 3)
 RSN 410.515.1
 4)
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-5)
 RSN 152.130
-6)
-RLN XII 132
 
 1
 
 410.512.1
+Abrogation
 
-Entrée en vigueur
-
+Art. 5 Le présent arrêté abroge l'arrêté concernant le doublement volontaire
+de la sixième année de la scolarité obligatoire, du 12 mai 20105).
 Art. 6 1Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté qui entre en vigueur le 1er juin 2010.
+de l'application du présent arrêté qui entrera en vigueur à la rentrée scolaire
+2011-2012.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+5)
+
 2
+
+FO 2010 N° 20
