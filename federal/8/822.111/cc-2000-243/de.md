@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 1)"
 short: "ArGV 1"
 lang: "de"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20100801-de-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20110801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Arbeitsgesetz
 822.111
 
 (ArGV 1)
-vom 10. Mai 2000 (Stand am 1. August 2010)
+vom 10. Mai 2000 (Stand am 1. August 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 40 des Arbeitsgesetzes vom 13. März 1964 (Gesetz, ArG)1,
@@ -1935,26 +1935,7 @@ oder sachlicher Mittel seine Aufgaben nicht erfüllen kann.
 
 liche Formulare vorschreiben.
 Art. 7621
-
-Gebietszuständigkeit der Eidgenössischen Arbeitsinspektion
-
-Das Eidgenössische Volkswirtschaftsdepartement legt die Gebietszuständigkeit der
-Organe der Eidgenössischen Arbeitsinspektion im Sinn von Artikel 42 Absatz 4 des
-Gesetzes fest.
-
-20
-21
-
-SR 172.010
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-
-29
-
-822.111
 Art. 77
-
-Arbeitnehmerschutz
 
 Verfügungen des Bundesamtes und Ersatzmassnahmen
 (Art. 42, 50, 51 und 53 ArG)
@@ -1962,9 +1943,23 @@ Verfügungen des Bundesamtes und Ersatzmassnahmen
 1 Das
 
 Bundesamt kann in seinem Aufgabenbereich gegenüber dem Arbeitgeber
-Verfügungen erlassen und ihn auffordern, die notwendigen Massnahmen zur Herbeiführung des gesetzmässigen Zustandes zu treffen. Ist Gefahr im Verzug, können
-Verfügungen im Sinne vorsorglicher Massnahmen getroffen werden.
+Verfügungen erlassen und ihn auffordern, die notwendigen Massnahmen zur Her-
 
+20
+21
+
+SR 172.010
+Aufgehoben durch Ziff. I der V vom 6. Juli 2011, mit Wirkung seit 1. Aug. 2011
+(AS 2011 3381).
+
+29
+
+822.111
+
+Arbeitnehmerschutz
+
+beiführung des gesetzmässigen Zustandes zu treffen. Ist Gefahr im Verzug, können
+Verfügungen im Sinne vorsorglicher Massnahmen getroffen werden.
 2 Die in Absatz 1 genannten Verfügungen sind schriftlich zu eröffnen; vorsorgliche
 
 Massnahmen sind nachträglich zu bestätigen und zu begründen. Dem Arbeitgeber ist
@@ -2013,13 +2008,6 @@ Arbeitgeber, Arbeitnehmer, deren Organisationen sowie weitere Fachorganisationen
 
 30
 
-Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
-
 a.
 
 gut ausgebildete Aufsichtspersonen in einer für die Erfüllung der gesetzlichen Aufgaben genügenden Zahl eingesetzt werden;
@@ -2028,6 +2016,13 @@ b.
 
 weibliches Aufsichtspersonal für spezifische Frauenanliegen eingesetzt wird
 oder beigezogen werden kann;
+
+Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
 
 c.
 
@@ -2084,8 +2079,16 @@ kantonale Behörde hat dem Bundesamt eine Ausfertigung der erteilten
 Arbeitszeitbewilligungen zuzustellen und ihm Kenntnis zu geben von ihren Verfügungen und Massnahmen, die sie nach den Artikeln 51 Absätze 2 und 3 sowie 52
 und 53 des Gesetzes getroffen hat.23
 
+3. Abschnitt: Eidgenössische Arbeitskommission
+Art. 81
+(Art. 43 ArG)
+1 Die Eidgenössische Arbeitskommission besteht aus 19 Mitgliedern. In der Kom-
+
+mission sind vertreten:
+a.
 23
 
+die Kantone mit zwei Mitgliedern;
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1347).
 
@@ -2095,27 +2098,17 @@ Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 
 Arbeitnehmerschutz
 
-3. Abschnitt: Eidgenössische Arbeitskommission
-Art. 81
-(Art. 43 ArG)
-1 Die Eidgenössische Arbeitskommission besteht aus 24 Mitgliedern. In der Kom-
-
-mission sind vertreten:
-a
-
-die Kantone mit drei Mitgliedern;
-
 b.
 
-die Wissenschaft mit drei Mitgliedern;
+die Wissenschaft mit zwei Mitgliedern;
 
-c
+c.
 
-die Arbeitgeberverbände und die Arbeitnehmerverbände mit je acht Mitgliedern;
+die Arbeitgeberverbände und die Arbeitnehmerverbände mit je sieben Mitgliedern;
 
 d.
 
-die Frauenorganisationen mit zwei Mitgliedern.
+die Frauenorganisationen mit einem Mitglied.24
 
 2 Den Vorsitz führt der Direktor oder die Direktorin für Arbeit im Staatssekretariat
 
@@ -2156,19 +2149,24 @@ wurde oder ihr nicht aus den Umständen ersichtlich ist, muss die betroffene Per
 werden und es ist ihr Gelegenheit einzuräumen, sich dazu zu äussern.
 2 Auf die Einräumung des rechtlichen Gehörs vor der Datenbekanntgabe kann ver-
 
-zichtet werden, wenn die Gefahr besteht, dass Rechtsansprüche oder wichtige Inter-
+zichtet werden, wenn die Gefahr besteht, dass Rechtsansprüche oder wichtige Interessen Dritter beeinträchtigt oder die Erfüllung gesetzlicher Aufgaben vereitelt werden, oder wenn der Betroffene innert Frist nicht reagiert oder unauffindbar ist.
+3 Eine generelle Datenbekanntgabe besonders schützenswerter Personendaten erfolgt
+
+allein zu statistischen Zwecken des Bundesamtes für Statistik, sofern sich dieses für
+die nachgefragten Informationen auf eine gesetzliche Grundlage mit klar umschrie-
+
+24
 
 32
+
+Fassung gemäss Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3381).
 
 Verordnung 1 zum Arbeitsgesetz
 
 822.111
 
-essen Dritter beeinträchtigt oder die Erfüllung gesetzlicher Aufgaben vereitelt werden, oder wenn der Betroffene innert Frist nicht reagiert oder unauffindbar ist.
-3 Eine generelle Datenbekanntgabe besonders schützenswerter Personendaten erfolgt
-
-allein zu statistischen Zwecken des Bundesamtes für Statistik, sofern sich dieses für
-die nachgefragten Informationen auf eine gesetzliche Grundlage mit klar umschriebenem Aufgabenprofil berufen kann, und die Datenweitergabe an Dritte nicht oder
+benem Aufgabenprofil berufen kann, und die Datenweitergabe an Dritte nicht oder
 nur in anonymisierter Form möglich ist.
 4 Die Einwilligung der betroffenen Person nach Artikel 44a Absatz 2 des Gesetzes
 wird vorausgesetzt, wenn die Datenbekanntgabe von grosser Dringlichkeit für den
@@ -2188,7 +2186,7 @@ schützenswerte Personendaten bekannt gegeben werden, wenn ein öffentliches ode
 ein erhebliches privates Interesse geltend gemacht werden kann.
 
 2. Abschnitt: Informations- und Dokumentationssysteme
-Art. 8524
+Art. 8525
 
 Informations- und Dokumentationssystem des Bundes
 (Art. 44b ArG, Art. 96 UVG))
@@ -2224,16 +2222,8 @@ die Adressverwaltung.
 2 Das System enthält zu jedem Betrieb:
 
 a.
-24
 
 den Namen, die Adresse und die Identifikationsnummer;
-Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
-
-33
-
-822.111
-
-Arbeitnehmerschutz
 
 b.
 
@@ -2248,6 +2238,16 @@ d.
 das Datum der Aufnahme in das System sowie das Datum der Löschung.
 
 3 Das System kann außerdem enthalten:
+
+25
+
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
+
+33
+
+822.111
+
+Arbeitnehmerschutz
 
 a.
 
@@ -2266,7 +2266,7 @@ d.
 
 Verfügungen, Risikobeurteilungen, Gutachten, Anzeigen und Strafurteile.
 
-Art. 8625
+Art. 8626
 
 Informations- und Dokumentationssysteme der Kantone
 (Art. 44b ArG)
@@ -2289,7 +2289,7 @@ c.
 
 Pläne, Planbeschreibungen, Plangenehmigungen und Betriebsbewilligungen.
 
-Art. 8726
+Art. 8727
 
 Datenaustausch und -sicherheit
 Art. 44 Abs. 2, 44a und 44b ArG)
@@ -2318,8 +2318,13 @@ Eingabe, Mutation und Archivierung von Daten
 1 Die Daten werden für den Bund vom Bundesamt zentral verwaltet; für den Kanton
 
 erfolgt die Verwaltung durch die zuständige Behörde.
-25
+2 Daten, die Personen betreffen, sind fünf Jahre nach Ablauf ihrer Gültigkeit zu ver-
+
+nichten, sofern sie nicht dem Bundesarchiv übergeben werden müssen. Für anonymisierte Daten, die zu Zwecken der Planung, Forschung oder Statistik erarbeitet
+worden sind, gilt diese Frist nicht.
+
 26
+27
 
 34
 
@@ -2328,13 +2333,9 @@ Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 20
 
 Verordnung 1 zum Arbeitsgesetz
 
-822.111
-
-2 Daten, die Personen betreffen, sind fünf Jahre nach Ablauf ihrer Gültigkeit zu ver-
-
-nichten, sofern sie nicht dem Bundesarchiv übergeben werden müssen. Für anonymisierte Daten, die zu Zwecken der Planung, Forschung oder Statistik erarbeitet
-worden sind, gilt diese Frist nicht.
 Art. 89
+
+822.111
 
 Datenschutz
 (Art. 16 Abs. 2 DSG, Art. 44–46 ArG)
@@ -2353,7 +2354,7 @@ richtet sich nach dem Bundesgesetz vom 19. Juni 1992 über den Datenschutz.
 9. Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufhebung bisherigen Rechts
 Art. 91
-Die Verordnung 1 vom 14. Januar 196627 zum Arbeitsgesetz wird aufgehoben.
+Die Verordnung 1 vom 14. Januar 196628 zum Arbeitsgesetz wird aufgehoben.
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 92
@@ -2362,41 +2363,32 @@ Unter altem Recht erlassene Arbeitszeitbewilligungen
 
 Arbeitszeitbewilligungen, die gestützt auf das bisherige Gesetz erlassen worden
 sind, bleiben bis zu ihrem Ablauf in Kraft, jedoch längstens bis am 31. März 2003.
-Art. 9328
+Art. 9329
 
 3. Abschnitt: Inkrafttreten
 Art. 94
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. August 2000 in Kraft.
+2 Die Bestimmungen des 8. Kapitels über den Datenschutz und die Datenverwaltung
 
-27
+(Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 200030 über
+die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von
+Personendaten in Kraft.
+
 28
+29
+30
 
 [AS 1966 86, 1969 77 Ziff. II Bst. E Ziff. 1 368, 1972 868, 1974 1817, 1977 2367,
 1978 1707, 1979 643, 1989 2483, 2000 187 Art. 22 Abs. 1 Ziff. 8]
 Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+AS 2000 1891 1914. Dieses BG ist am 1. Sept. 2000 in Kraft getreten.
 
 35
 
 822.111
 
 Arbeitnehmerschutz
-
-2 Die Bestimmungen des 8. Kapitels über den Datenschutz und die Datenverwaltung
-
-(Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 200029 über
-die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von
-Personendaten in Kraft.
-
-29
-
-36
-
-AS 2000 1891 1914. Dieses BG ist am 1. Sept. 2000 in Kraft getreten.
-
-822.111
-
-Verordnung 1 zum Arbeitsgesetz
 
 Anhang
 (Art. 28 Abs. 4)
@@ -2428,11 +2420,11 @@ sie einen hohen Aktualitätsbezug aufweisen.
 Extrudieren, inkl. direkt damit verbundene Veredelungsverfahren
 Nacht- und Sonntagsarbeit für alle direkten Herstellverfahren.
 
-37
+36
+
+Verordnung 1 zum Arbeitsgesetz
 
 822.111
-
-Arbeitnehmerschutz
 
 9. Chemische, chemisch-physikalische und biologische Arbeitsverfahren
 Nacht- und Sonntagsarbeit für Verfahren, die aus technischen Gründen nicht unterbrochen werden können;
@@ -2471,21 +2463,15 @@ Nacht- und Sonntagsarbeit für Vortriebs- und Sicherungsarbeiten.
 15. Uhrenindustrie
 Teilweise Sonntagsarbeit für die Überprüfung von mechanischen und automatischen
 Uhrwerken, die anschliessende Reglage sowie für die Chronometer-Prüfung.
-38
-
-Verordnung 1 zum Arbeitsgesetz
+37
 
 822.111
+
+Arbeitnehmerschutz
 
 16. Elektronikindustrie
 Nacht- und Sonntagsarbeit für die Produktion integrierter Schaltkreise (Mikroelektronik).
 17. Glasindustrie
 Nacht- und Sonntagsarbeit zur Verarbeitung von Rohmaterial zu Glas.
 
-39
-
-822.111
-
-40
-
-Arbeitnehmerschutz
+38
