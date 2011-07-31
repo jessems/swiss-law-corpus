@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.041"
 title: "Règlement d'exécution de la loi sur l'intégration des étrangers"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/55333/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/55335/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10418"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur l'intégration des étrangers
 
 Etat au
 er
-1 janvier 2011
+1 août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'intégration des étrangers, du 26 août 19961);
@@ -129,9 +129,9 @@ de l'économie.
 
 Art. 5b7) 1Le groupe est composé, selon les besoins, de représentants du
 service des migrations, du service de l'action sociale, du service juridique, du
-service des formations postobligatoires et du service de l'emploi. Il peut inviter
-des personnes externes à l'administration, notamment des représentants des
-services sociaux.
+service des formations postobligatoires et de l'orientation et du service de
+l'emploi. Il peut inviter des personnes externes à l'administration, notamment
+des représentants des services sociaux.
 2
 
 Il est présidé par le délégué aux étrangers.
@@ -164,9 +164,10 @@ représentant des réfugiés;
 d) trois représentants des salariés proposés par les organisations syndicales;
 e) trois représentants des employeurs proposés par les organisations
 patronales;
-f) un représentant des autorités communales de Neuchâtel, de La Chaux-deFonds, du Locle et de Val-de-Travers;
+
 6)
 7)
+
 8)
 9)
 
@@ -180,12 +181,15 @@ o
 o
 Introduit par A du 22 décembre 2008 (FO 2008 N 58), modifié par A du 27 septembre 2010
 er
-(FO 2010 N° 39) avec effet rétroactif au 1 janvier 2010
+(FO 2010 N° 39) avec effet rétroactif au 1 janvier 2010 et par A du 26 octobre 2011 (FO
+er
+2011 N° 43) avec effet rétroactif au 1 août 2011
 o
 Introduit par A du 22 décembre 2008 (FO 2008 N 58)
 Teneur selon A du 28 septembre 2009 (FO 2009 N° 39)
 
 132.041
+f) un représentant des autorités communales de Neuchâtel, de La Chaux-deFonds, du Locle et de Val-de-Travers;
 g) un représentant de l'Association des communes neuchâteloises;
 h) trois représentants de l'administration cantonale;
 i) trois experts ou personnalités qualifiées en matière d'intégration des
@@ -249,8 +253,6 @@ bureau au chef du département.
 Art. 11 Les membres de la communauté ainsi que les personnes consultées
 en vertu de l'article 9 sont indemnisées pour leur présence et leurs
 déplacements conformément à l'arrêté concernant les indemnités de présence
-et de déplacement des membres des commissions administratives,
-consultatives, d'examens ou d'experts, du 26 décembre 197214).
 10)
 
 o
@@ -263,12 +265,12 @@ Teneur selon A du 28 septembre 2009 (FO 2009 N° 39)
 Teneur selon A du 28 septembre 2009 (FO 2009 N° 39)
 13)
 Teneur selon A du 28 septembre 2009 (FO 2009 N° 39)
-14)
-RSN 152.72
 
 3
 
 132.041
+et de déplacement des membres des commissions administratives,
+consultatives, d'examens ou d'experts, du 26 décembre 197214).
 Délégué aux
 étrangers
 1. Tâches
@@ -316,25 +318,29 @@ k) organisation, collaboration, gestion et coordination de l'attribution des
 forfaits fédéraux d'intégration versés en application de l'article 19 de
 l'ordonnance sur l'intégration des étrangers (OIE), du 24 octobre 200716);
 l) secrétariat de la communauté;
+
+14)
+
+RSN 152.72
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) et A du 28 septembre 2009 (FO
+2009 N° 39)
+16)
+RS 142.205
+15)
+
+4
+
+132.041
 m) toute autre activité découlant de la législation concernant l'intégration des
 étrangers ou de la prévention du racisme qui ne relève pas de la
 compétence d'une autre entité administrative.
 2. Contacts
 
-15)
-
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) et A du 28 septembre 2009 (FO
-2009 N° 39)
-16)
-RS 142.205
-
-4
-
-132.041
 Art. 13 Dans la mesure où il doit assurer des relations avec les autorités
 communales et cantonales, le délégué aux étrangers peut prendre librement
 les contacts nécessaires avec les services de l'administration cantonale et
 avec toute autre autorité ou personne intéressée.
+
 3. Relations avec
 la communauté
 
@@ -380,9 +386,6 @@ responsable et du budget doit être fournie;
 c) les auteurs d'un projet doivent justifier le besoin, rendre vraisemblable la
 faisabilité, recourir à des personnes compétentes et rechercher les
 complémentarités et collaborations possibles avec d'autres institutions;
-d) l'aide financière est versée après présentation d'un rapport et des comptes
-concernant chaque projet. Le versement d'un acompte est possible;
-e) l'aide financière allouée pour chaque projet s'élève au plus à 70% du coût.
 
 17)
 
@@ -399,16 +402,14 @@ Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
 5
 
 132.041
+d) l'aide financière est versée après présentation d'un rapport et des comptes
+concernant chaque projet. Le versement d'un acompte est possible;
+e) l'aide financière allouée pour chaque projet s'élève au plus à 70% du coût.
 3. Forme et
 examen des
 demandes
 
-21)
-
-1
-
-Art. 16a
-Les demandes d'aides financières pour des projets d'intégration
+Art. 16a21) 1Les demandes d'aides financières pour des projets d'intégration
 doivent être adressées en français au service mentionné à l'article 12, alinéa
 4. Des formulaires sont mis à disposition.
 2
@@ -425,10 +426,12 @@ b) vente de documents, de matériel et ressources provenant d'actions en
 faveur de l'intégration des étrangers;
 c) éventuelles subventions en faveur de l'intégration des étrangers;
 d) tous autres dons ou contributions.
+22)
 
 Voies de droit
 
-Art. 1822) Les décisions de la communauté et du délégué aux étrangers
+Art. 18
+Les décisions de la communauté et du délégué aux étrangers
 peuvent faire l'objet d'un recours auprès du département, puis au Tribunal
 cantonal, conformément à la loi sur la procédure et la juridiction
 23)
@@ -443,8 +446,7 @@ Abrogation
 
 Art. 20 Le présent règlement abroge l'arrêté instituant une Communauté
 neuchâteloise de travail pour l'intégration sociale des étrangers, du 17 avril
-25)
-1991 .
+199125).
 
 Entrée en vigueur
 
@@ -454,9 +456,7 @@ Art. 21
 
 1
 
-er
-
-Le présent règlement entre en vigueur avec effet au 1 janvier 1997.
+Le présent règlement entre en vigueur avec effet au 1er janvier 1997.
 
 2
 
