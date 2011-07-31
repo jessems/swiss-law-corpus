@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.111"
 title: "Verordnung über die Steuerungsbereiche des Regierungsrats"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.111/versions/971/show_as_json"
+version: "2011-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.111/versions/1347/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/443"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Steuerungsbereiche des Regierungsrats
 
 (VO Steuerungsbereiche)
 
-Vom 29.06.2005 (Stand 01.01.2011)
+Vom 29.06.2005 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -32,7 +32,7 @@ beschliesst:
 - b) \* das Departement Volkswirtschaft und Inneres (DVI) mit den Aufgabenbereichen:
   -  «Polizeiliche Sicherheit»,
   -  «Verkehrszulassung»,
-  -  «Migration»,
+  -  «Migration und Integration»,
   -  «Arbeitssicherheit und arbeitsmarktliche Integration»,
   -  «Registerführung und Rechtsaufsicht»,
   -  «Gemeindeaufsicht und Finanzausgleich»,
@@ -102,7 +102,7 @@ Dr. Grünenfelder
 
 # Anhänge
 
-- [Anhang 1: Anhang](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/1338)
+- [Anhang 1: Anhang](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/3627)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -121,6 +121,7 @@ Dr. Grünenfelder
 | 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. b), 8. | geändert | 2010/5-12 |
 | 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. b), 9. | eingefügt | 2010/5-12 |
 | 23.06.2010 | 01.01.2011 | Anhang 1 | Inhalt geändert | 2010/5-12 |
+| 11.05.2011 | 01.08.2011 | § 1 Abs. 1, lit. b), 3. | geändert | 2011/3-28 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -129,6 +130,7 @@ Dr. Grünenfelder
 | Erlass | 29.06.2005 | 01.09.2005 | Erstfassung | 2005 S. 322 |
 | § 1 Abs. 1, lit. b) | 26.09.2007 | 01.11.2007 | geändert | 2007 S. 252 |
 | § 1 Abs. 1, lit. b), 3. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 1, lit. b), 3. | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 1 Abs. 1, lit. b), 4. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 1, lit. b), 5. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 1, lit. b), 6. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
