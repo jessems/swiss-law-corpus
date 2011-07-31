@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "811.625"
 title: "Vollziehungsverordnung zur Bundesgesetzgebung gegen die Schwarzarbeit"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/811.625/versions/498/show_as_json"
+version: "2011-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/811.625/versions/1388/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1340"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung zur Bundesgesetzgebung gegen die Schwarzarbeit
 
 (VBGSA)
 
-Vom 04.07.2007 (Stand 01.01.2008)
+Vom 04.07.2007 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -31,13 +31,13 @@ beschliesst:
 
 ###### § 2 Kontrollorgan
 
-<sup>1</sup> Als Kontrollorgan gemäss Art. 4 Abs. 1 BGSA wird das Migrationsamt Kanton Aargau (MKA) eingesetzt.
+<sup>1</sup> Als Kontrollorgan gemäss Art. 4 Abs. 1 BGSA wird das Amt für Migration und Integration Kanton Aargau (MIKA) eingesetzt. \*
 
 ###### § 3 Delegation von Kontrolltätigkeiten
 
 <sup>1</sup> Der Regierungsrat kann die vom Bundesrecht zugewiesenen Kontrollaufgaben an Dritte delegieren.
 
-<sup>2</sup> Der Umfang der Delegation, die Dichte der Kontrolltätigkeiten und die Entschädigung sind in einer Leistungsvereinbarung zwischen den Dritten und dem MKA zu regeln.
+<sup>2</sup> Der Umfang der Delegation, die Dichte der Kontrolltätigkeiten und die Entschädigung sind in einer Leistungsvereinbarung zwischen den Dritten und dem MIKA zu regeln. \*
 
 ###### § 4 Zuständigkeiten und Zusammenarbeit
 
@@ -51,11 +51,11 @@ beschliesst:
 
 <sup>1</sup> Zur Erhebung von Gebühren gemäss Art. 16 Abs. 1 BGSA und Art. 7 VOSA im Betrag bis Fr. 5'000.– zuzüglich Auslagen ist das Kontrollorgan zuständig. Gegen diese Verfügung kann Beschwerde beim Departement Volkswirtschaft und Inneres und anschliessend beim Verwaltungsgericht erhoben werden.
 
-<sup>2</sup> Zur Erhebung von Gebühren über Fr. 5'000.– ist die Leitung des MKA zuständig. Gegen diese Verfügung kann Beschwerde beim Departement Volkswirtschaft und Inneres und anschliessend beim Verwaltungsgericht erhoben werden.
+<sup>2</sup> Zur Erhebung von Gebühren über Fr. 5'000.– ist die Leitung des MIKA zuständig. Gegen diese Verfügung kann Beschwerde beim Departement Volkswirtschaft und Inneres und anschliessend beim Verwaltungsgericht erhoben werden. \*
 
 ###### § 6 Sanktionen im Beschaffungswesen
 
-<sup>1</sup> Zuständig für die Verfügung von Sanktionen gemäss Art. 13 BGSA ist die Leitung des MKA. Gegen diese Verfügung kann Beschwerde beim Departement Volkswirtschaft und Inneres und anschliessend beim Verwaltungsgericht erhoben werden.
+<sup>1</sup> Zuständig für die Verfügung von Sanktionen gemäss Art. 13 BGSA ist die Leitung des MIKA. Gegen diese Verfügung kann Beschwerde beim Departement Volkswirtschaft und Inneres und anschliessend beim Verwaltungsgericht erhoben werden. \*
 
 <sup>2</sup> Das Kontrollorgan übermittelt dem SECO eine Kopie des rechtskräftigen Entscheids.
 
@@ -82,12 +82,20 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 04.07.2007 | 01.01.2008 | Erlass | Erstfassung | 2007 S. 366 |
+| 11.05.2011 | 01.08.2011 | § 2 Abs. 1 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 3 Abs. 2 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 5 Abs. 2 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 6 Abs. 1 | geändert | 2011/3-28 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.07.2007 | 01.01.2008 | Erstfassung | 2007 S. 366 |
+| § 2 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 3 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 5 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 6 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 
 [^1]: SR 822.41
 [^2]: SR 822.411
