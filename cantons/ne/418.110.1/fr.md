@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "418.110.1"
 title: "Arrêté concernant l'adoption des barèmes A, B, C et D, destinés au calcul des bourses d'études, d'apprentissage, de perfectionnement et de reconversion professionnels"
 lang: "fr"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/58166/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/58167/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11003"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ destinés au calcul des bourses d'études, d'apprentissage,
 de perfectionnement et de reconversion professionnels
 
 Etat en
-août 2010
+août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les bourses d'études et de formation, du 1er février 19941),
@@ -852,7 +852,7 @@ Maximum 40 points à Fr.
 Maximum 36 points à Fr.
 Frais de logement
 
-Art. 21
+Art. 218)
 
 90.–
 100.– selon le genre de formation
@@ -864,9 +864,9 @@ Les frais de logement sont calculés comme suit:
 
 a) logement chez les parents: 0 point
 b) logement à l'extérieur du domicile des parents:
+Maximum 67 points à Fr.
+Maximum 60 points à Fr.
 Maximum 55 points à Fr.
-Maximum 49 points à Fr.
-Maximum 45 points à Fr.
 
 90.–
 100.– selon le genre de formation
@@ -896,12 +896,14 @@ livres et matériel
 Art. 23 Les frais de taxes, livres et matériel sont calculés en fonction des
 informations fournies par l'école à l'office, à concurrence d'un nombre
 maximum de 32 points.
-
 7)
+8)
 
 8
 
 Teneur selon A du 28 juin 2010 (FO 2010 N° 26)
+Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
+2011-2012
 
 418.110.1
 Matériel spécial
@@ -911,7 +913,9 @@ Art. 24 Les dépenses occasionnées par l'achat de matériel spécial (machine
 dans le calcul.
 
 E. Circonstances spéciales
-Art. 25 1Lorsque des circonstances particulières l'exigent, l'office peut
+1
+
+Art. 25 Lorsque des circonstances particulières l'exigent, l'office peut
 attribuer des points supplémentaires au titre de "circonstances spéciales".
 2
 
@@ -1014,7 +1018,7 @@ Fr.
 
 9.300.– par an
 
-Art. 98) 1Lorsque le requérant doit prendre chambre et pension à l'extérieur
+Art. 99) 1Lorsque le requérant doit prendre chambre et pension à l'extérieur
 du domicile du couple, il est mis au bénéfice des indemnités supplémentaires
 suivantes qui sont ajoutées à celles mentionnées à l'article 8:
 a) repas de midi: ..................................
@@ -1026,8 +1030,8 @@ Fr.
 Fr.
 
 1.800.– au maximum par an
-3.950.– au maximum par an
-4.950.– au maximum par an
+4.500.– au maximum par an
+6.000.– au maximum par an
 
 2
 
@@ -1064,9 +1068,10 @@ l'enfant ne peut pas bénéficier d'une bourse.
 Les gains éventuels des enfants sont ajoutés aux revenus du couple (voir
 lettre B, art. 16 et 17).
 
-8)
+9)
 
-Teneur selon A du 28 juin 2010 (FO 2010 N°26)
+Teneur selon A du 28 juin 2010 (FO 2010 N° 26) et A du 15 juin 2011 (FO 2011 N° 24) avec
+effet au début de l'année scolaire 2011-2012
 
 11
 
@@ -1236,7 +1241,7 @@ Frais de pension
 et de logement à
 l'extérieur
 
-9)
+10)
 
 Fr.
 
@@ -1299,7 +1304,7 @@ Lorsque le requérant a la charge mais non la garde des enfants, le forfait de
 pensions réellement versées en faveur des enfants. Si le montant des
 pensions est supérieur au forfait ci-devant, il n'est pas tenu compte de la
 charge supplémentaire.
-9)
+10)
 
 Teneur selon A du 28 juin 2010 (FO 2010 N°26)
 
@@ -1421,7 +1426,7 @@ scolaire 2002–2003. Il abroge le barème C du 22 août 2001.
 
 418.110.1
 
-Barème D10)
+Barème D11)
 
 Barème destiné au calcul des bourses d'études, d'apprentissage, de
 perfectionnement et de reconversion professionnels, ainsi que des subsides
@@ -1469,7 +1474,7 @@ enfants majeurs et non déductibles sous le chiffre 6.10 de la
 déclaration d'impôts;
 d) le montant des frais médicaux déductibles sous chiffre 6.14 de la
 déclaration d'impôts;
-10)
+11)
 
 18
 
@@ -1537,7 +1542,7 @@ déterminant
 a) requérants
 mariés
 
-11)
+12)
 
 Art. 5
 
@@ -1559,7 +1564,7 @@ peut être ajouté au revenu.
 b) unité
 économique
 
-12)
+13)
 
 1
 
@@ -1573,8 +1578,8 @@ deux éléments, pris chacun pour moitié, constituent la participation de
 frais de loyer seront équivalents au revenu locatif mentionné sous chiffre 4 de
 la déclaration d'impôts. (Décision du Tribunal administratif, du 2 février 1989.).
 
-11)
 12)
+13)
 
 Teneur selon A du 29 mai 2006 (FO 2006 N° 40)
 Introduit par A du 29 mai 2006 (FO 2006 N° 40)
@@ -1700,9 +1705,9 @@ de l'Université, à concurrence de 1250 francs au maximum.
 Entrée en vigueur
 
 Art. 14 Le présent barème entre en vigueur avec effet au 1er janvier 2003. Il
-abroge le barème D du 17 juin 200213).
+abroge le barème D du 17 juin 200214).
 
-13)
+14)
 
 FO 2002 N° 45
 
