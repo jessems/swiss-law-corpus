@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.91"
 title: "Gesetz über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/113629/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/113637/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20969"
 format: "pdf"
 ---
@@ -55,10 +55,13 @@ formation. Ils contiennent des dispositions autorisant la prolongation des déla
 5 Les règlements peuvent prévoir l’exclusion de la filière suivie en cas de dépassement de délai sans juste
 
 motif.
-Art. 3
-Diplômes, certificats et attestations
-La Haute école pédagogique décerne des diplômes pour les formations de base et pour les études
-postgrades et délivre des certificats pour les cours postgrades ainsi que d’autres attestations.
+Art. 3 [Teneur du 3. 6. 2010]
+Attestations [Teneur du 3. 6. 2010]
+1 La Haute école pédagogique délivre les titres de bachelor et de master, des diplômes, des certificats et
+
+d'autres attestations.
+2 Elle retire les titres, diplômes, certificats ou attestations délivrés par erreur ou acquis frauduleusement.
+
 Art. 4
 Objectif d’effet
 Avec l’éventail d’études qu’elle propose ainsi que ses activités de recherche et ses prestations de
@@ -66,28 +69,30 @@ services, la Haute école pédagogique développe la qualité de la formation et
 dans le canton.
 2. Tâches de la Haute école pédagogique
 Art. 5
-Tâches fondamentales
 
-1 La Haute école pédagogique a pour tâche première d’assurer la formation de base et la formation
+Tâches fondamentales
+1 La Haute école pédagogique a pour tâche première d'assurer la formation de base et la formation
 
 continue du corps enseignant des degrés préscolaire et primaire, des cycles secondaires I et II ainsi que la
-formation à l’enseignement spécialisé.
-2 Elle inculque des compétences techniques, pédagogiques, didactiques ainsi qu’un savoir-faire en
+formation à l'enseignement spécialisé.
+2 Elle inculque des compétences techniques, pédagogiques, didactiques ainsi qu'un savoir-faire en
 
-matière de conseil et d’appréciation. Elle développe les connaissances interdisciplinaires, l’esprit critique,
-la capacité à travailler en équipe et la personnalité. Elle prépare à l’exercice d’activités professionnelles en
-proposant des filières d’études orientées vers la pratique.
+matière de conseil et d'appréciation. Elle développe les connaissances interdisciplinaires, l'esprit critique,
+la capacité à travailler en équipe et la personnalité. Elle prépare à l'exercice d'activités professionnelles en
+proposant des filières d'études orientées vers la pratique.
 3 Elle conduit des travaux de recherche appliquée et de développement. Elle assure ainsi le lien entre les
 
-milieux scientifiques et la pratique et intègre les résultats à l’enseignement.
+milieux scientifiques et la pratique et intègre les résultats à l'enseignement.
 4 Elle garantit aux professionnels les cours de préparation nécessaires aux formations de base,
 
-notamment les cours de préparation aux formations de base pour l’enseignement aux degrés préscolaire
+notamment les cours de préparation aux formations de base pour l'enseignement aux degrés préscolaire
 et primaire et au cycle secondaire I. Le Conseil-exécutif règle les modalités de détail par voie
-d’ordonnance.
+d'ordonnance.
 5 Elle fournit des prestations de services dans le domaine des médias didactiques.
 6 Elle fournit des prestations de services et propose des cours de formation continue à des tiers.
+7 Elle apporte une contribution efficace au développement durable grâce à ses tâches fondamentales
 
+dans les domaines de l'enseignement, de la recherche et des services. [Introduit le 3. 6. 2010]
 Art. 6
 Collaboration
 1 La Haute école pédagogique collabore avec des tiers, notamment avec
@@ -141,9 +146,9 @@ Rapports avec le public
 2 Elle informe régulièrement le public de ses activités.
 
 Art. 10
+
 Statuts, charte, règlements
 1 La Haute école pédagogique se dote de statuts et d’une charte.
-
 2 Elle édicte les règlements nécessaires à l’exécution de ses tâches.
 
 3. Membres de la Haute école pédagogique
@@ -222,6 +227,7 @@ ses membres.
 
 Art. 16
 Egalité des sexes
+
 1 A la Haute école pédagogique, les hommes et les femmes sont placés sur un pied d’égalité.
 2 La Haute école pédagogique favorise la mise en oeuvre de l’égalité de fait entre l’homme et la femme
 
@@ -233,23 +239,28 @@ Art. 17
 Liberté de la science
 La liberté de l’enseignement et de la recherche est garantie.
 Art. 18
-Langue d’enseignement
-1 En règle générale, l’enseignement est dispensé en allemand.
-2 Des cours peuvent également être donnés dans d’autres langues.
-3 Les statuts peuvent contenir d'autres dispositions concernant les langues d'enseignement.
+Langue d'enseignement
+1 En règle générale, l'enseignement est dispensé en allemand.
+2 Des cours peuvent également être donnés dans d'autres langues.
+3 Les règlements d'études peuvent contenir d'autres dispositions concernant les langues d'enseignement.
+
+[Teneur du 3. 6. 2010]
 
 3.2 Personnel
 3.2.1 Dispositions générales
 Art. 19
-Législation sur le personnel, traitement, engagement
+Législation sur le personnel, traitements, engagement [Teneur du 3. 6. 2010]
 1 Le statut du personnel de la Haute école pédagogique est régi par la législation sur le personnel sauf
 
-dispositions contraires de la présente loi ou de ses textes d’application.
-2 Le Conseil-exécutif règle par voie d’ordonnance les modalités de détail concernant les traitements et
+dispositions contraires de la présente loi ou de ses textes d'application.
+2 Le Conseil-exécutif règle par voie d'ordonnance les modalités de détail concernant les traitements et
 
-l’engagement ainsi que les compétences. Pour les membres du corps enseignant et pour les assistants et
-les assistantes, il peut prévoir des termes et des délais de résiliation dérogeant à la législation sur le
-personnel.
+l'engagement ainsi que les compétences. Pour les membres du corps enseignant et pour les assistants et
+les assistantes, il peut prévoir des réglementations dérogeant à la législation sur le personnel; cela vaut
+pour la durée des rapports de travail, le montant du traitement dans le cadre des plafonds légaux, les
+termes et les délais de résiliation des rapports de travail ainsi que les conséquences de cette résiliation.
+[Teneur du 3. 6. 2010]
+
 Art. 20
 Activités annexes
 1 Les activités annexes exercées par les collaborateurs et les collaboratrices ne doivent pas entraver
@@ -278,27 +289,27 @@ Qualifications
 dans la spécialité à enseigner et posséder les aptitudes didactiques et méthodologiques requises dans le
 domaine de la formation des adultes. L’enseignement dans les branches propres au métier d’enseignant
 ou d’enseignante requiert en outre, en règle générale, un diplôme d’enseignement et une expérience
+
 professionnelle de plusieurs années.
 2 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance, en particulier les exceptions aux
 
 qualifications requises à l’alinéa 1 pour les formations continues.
 Art. 22
-
 Congés de recherche ou de formation
 1 La Haute école pédagogique peut accorder des congés aux membres du corps enseignant qui
 
 souhaitent se consacrer à une activité de recherche ou de formation.
-2 Lorsqu’un congé de recherche ou de formation dure plus de trois mois, le traitement de l’enseignant ou
+2 Lorsqu'un congé de recherche ou de formation dure plus de trois mois, le traitement de l'enseignant ou
 
-de l’enseignante concernée est réduit de dix pour cent. Le montant de la réduction sert à financer les
+de l'enseignante concernée est réduit de dix pour cent. Le montant de la réduction sert à financer les
 remplacements.
-3 Si l’enseignant ou l’enseignante quitte le service du canton dans les deux années qui suivent le congé, il
+3 Si l'enseignant ou l'enseignante quitte le service du canton pendant le congé ou dans les deux années
 
-ou elle est tenue de rembourser la totalité ou une partie du traitement perçu pendant le congé. La date du
-départ détermine l’étendue du remboursement.
-4 Le Conseil-exécutif règle les modalités de détail, notamment concernant l’octroi des congés de
+qui suivent le congé, il ou elle doit rembourser la totalité ou une partie du traitement perçu pendant le
+congé; la date du départ détermine l'étendue du remboursement. [Teneur du 3. 6. 2010]
+4 Le Conseil-exécutif règle les modalités de détail, notamment concernant l'octroi des congés de
 
-recherche ou de formation et l’étendue du remboursement, par voie d’ordonnance.
+recherche ou de formation et l'étendue du remboursement, par voie d'ordonnance.
 3.2.3 Assistants et assistantes
 Art. 23
 1 Les assistants et les assistantes participent aux activités d’enseignement, de formation continue, de
@@ -338,28 +349,33 @@ sanctionnant des études propres aux disciplines enseignées et ayant trait à l
 2 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance.
 
 Art. 27
+
 Formation du corps enseignant spécialisé
 1 Est admis aux études quiconque possède un diplôme d’enseignement cantonal ou reconnu par le
 
 canton et dispose d’une expérience de l’enseignement.
 2 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance.
 
+Art. 27a [Introduit le 3. 6. 2010]
+Non-admission
+Toute personne exclue définitivement d'une formation visée aux articles 25, 26 et 27 dans une autre haute
+école suite à un échec à des contrôles de connaissances n'est pas admise à cette formation à la Haute
+école pédagogique. Le Conseil-exécutif peut prévoir des exceptions par voie d'ordonnance.
 Art. 28
-
 Formation continue
 La Haute école pédagogique règle dans les règlements d’études l’admission aux cours de formation
 continue qu’elle propose aux membres du corps enseignant et à des tiers.
-Art. 29
-Procédure d’admission
-Les statuts règlent la procédure d’admission, notamment l’inscription préalable, l’immatriculation et
-l’exmatriculation.
+Art. 29 [Teneur du 3. 6. 2010]
+Procédure [Teneur du 3. 6. 2010]
+Les statuts de la Haute école pédagogique régissent la procédure d'inscription et d'immatriculation ainsi
+que la procédure d'exmatriculation.
 3.3.2 Restrictions d'admission
 Art. 30
 Principe
-1 Sur proposition du conseil de l’école, le Conseil-exécutif peut fixer des restrictions d’admission pour
+1 Sur proposition du conseil de l'école, le Conseil-exécutif peut fixer des restrictions d'admission pour
 
-certaines filières d’études.
-2 La fixation de restrictions d’admission présuppose que
+certaines filières d'études.
+2 La fixation de restrictions d'admission présuppose que
 
 a
 
@@ -367,14 +383,15 @@ la Haute école pédagogique ait pris les dispositions propres à éviter les re
 
 b
 
-les moyens financiers du canton ne permettent pas d’améliorer la capacité d’accueil et que
+les ressources dont disposent le canton et la Haute école pédagogique ne permettent pas
+d'améliorer la capacité d'accueil et que [Teneur du 3. 6. 2010]
 
 c
 
 la formation ne puisse plus être assurée autrement dans des conditions satisfaisantes.
 
-3 Les restrictions d’admission sont fixées à chaque fois pour une année d’études.
-4 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance.
+3 Les restrictions d'admission sont fixées à chaque fois pour une année d'études.
+4 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance.
 
 Art. 31
 Aptitude
@@ -389,7 +406,16 @@ organisée avant le début de celles-ci.
 procédure d’aptitude organisée avant l’admission.
 4 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance.
 
+Art. 31a [Introduit le 3. 6. 2010]
+Candidats et candidates étrangers
+1 En cas de restrictions d'admission, des conditions d'admission particulières peuvent être fixées pour les
+
+candidats et les candidates étrangers non titulaires d'un permis d'établissement, notamment en ce qui
+concerne le domicile, le statut d'étranger et le titre de fin d'études requis.
+2 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance.
+
 3.3.3 Association des étudiants et des étudiantes
+
 Art. 32
 Principe
 1 Les étudiants et les étudiantes de la Haute école pédagogique immatriculés forment l’Association des
@@ -412,7 +438,6 @@ ainsi qu’à d’autres membres de la Haute école pédagogique.
 étudiantes une taxe de 30 francs au plus par semestre pour financer l’association.
 4. Organisation
 4.1 Dispositions générales
-
 Art. 34
 Structure
 La Haute école pédagogique se compose des unités administratives suivantes:
@@ -458,14 +483,14 @@ la commission de recours.
 4.2.1 Conseil de l'école
 Art. 36
 Statut, composition et désignation des membres
-1 Le conseil de l’école est l’organe de direction stratégique de la Haute école pédagogique. Il répond de la
+1 Le conseil de l'école est l'organe de direction stratégique de la Haute école pédagogique. [Teneur du 3.
 
-réalisation des objectifs et du respect des directives envers le canton.
+6. 2010]
 2 Il se compose
 
 a
 
-du président ou de la présidente, qui n’est pas membre de la Haute école pédagogique;
+du président ou de la présidente, qui n'est pas membre de la Haute école pédagogique;
 
 b
 
@@ -473,25 +498,25 @@ de six autres membres qui ne sont pas membres de la Haute école pédagogique;
 
 c
 
-du recteur ou de la rectrice, membre d’office;
+du recteur ou de la rectrice, membre d'office;
 
 d
 
-d’un représentant ou d’une représentante du corps enseignant et
+d'un représentant ou d'une représentante du corps enseignant et
 
 e
 
-d’un représentant ou d’une représentante des étudiants et des étudiantes.
+d'un représentant ou d'une représentante des étudiants et des étudiantes.
 
-3 Le Conseil-exécutif nomme le président ou la présidente ainsi que les membres du conseil de l’école
+3 Le Conseil-exécutif désigne [Teneur du 3. 6. 2010] le président ou la présidente ainsi que les membres
 
-pour une période de fonction de quatre ans. Les domaines dont relèvent les tâches et les mandats de la
-Haute école pédagogique doivent être représentés de manière appropriée par les personnalités choisies.
-Le mandat peut être renouvelé deux fois. Les membres du corps enseignant ainsi que les étudiants et les
-étudiantes délèguent leurs représentants respectifs de manière autonome.
-4 Le service compétent de la Direction de l’instruction publique délègue une personne qui participe aux
+du conseil de l'école pour une période de fonction de quatre ans. Les domaines dont relèvent les tâches et
+les mandats de la Haute école pédagogique doivent être représentés de manière appropriée par les
+personnalités choisies. Le mandat peut être renouvelé deux fois. Les membres du corps enseignant ainsi
+que les étudiants et les étudiantes délèguent leurs représentants respectifs de manière autonome.
+4 Le service compétent de la Direction de l'instruction publique délègue une personne qui participe aux
 
-séances du conseil de l’école avec voix consultative.
+séances du conseil de l'école avec voix consultative.
 Art. 37
 Compétences
 1 Le conseil de l'école
@@ -506,7 +531,7 @@ b
 
 c
 
-édicte les règlements d'études et d'examens;
+édicte les règlements d'études; [Teneur du 3. 6. 2010]
 
 d
 
@@ -586,6 +611,7 @@ Art. 38
 Statut
 1 Le recteur ou la rectrice s’occupe de la direction opérationnelle de la Haute école pédagogique.
 2 Il ou elle répond de la gestion de l’école envers le conseil de l’école.
+
 3 Le directeur administratif ou la directrice administrative de la Haute école pédagogique lui est
 
 subordonnée.
@@ -595,19 +621,19 @@ Compétences
 
 a
 
-représente la Haute école pédagogique à l’intérieur et à l’extérieur;
+représente la Haute école pédagogique à l'intérieur et à l'extérieur;
 
 b
 
-préside la direction de l’école;
+préside la direction de l'école;
 
 c
 
-met en oeuvre les décisions des autorités cantonales et du conseil de l’école;
+met en oeuvre les décisions des autorités cantonales et du conseil de l'école;
 
 d
 
-décide, sur proposition de la direction de l’école, de l’attribution des ressources que le canton met
+décide, sur proposition de la direction de l'école, de l'attribution des ressources que le canton met
 à disposition pour la recherche;
 
 e
@@ -616,32 +642,33 @@ gère les finances et la fortune de la Haute école pédagogique;
 
 f
 
-engage [Teneur du 2. 4. 2008] , à l’exception des responsables d’instituts, les collaborateurs et les
+engage [Teneur du 2. 4. 2008] , à l'exception des responsables d'instituts, les collaborateurs et les
 collaboratrices sur proposition de leurs responsables respectifs;
 
 g
 
-statue sur la création, la modification ou la suppression de postes, à l’exception des postes de
-responsable d’institut;
+statue sur la création, la modification ou la suppression de postes, à l'exception des postes de
+responsable d'institut;
 
 h
 
-approuve les programmes d’études;
+approuve les programmes d'études;
 
 i
 
-fait des propositions pour l'engagement [Teneur du 2. 4. 2008] des responsables d’instituts;
+fait des propositions pour l'engagement [Teneur du 2. 4. 2008] des responsables d'instituts;
 
 k
 
-délivre les diplômes, certificats et attestations;
+délivre et retire les titres de bachelor et de master, les diplômes, les certificats et les autres
+attestations; [Teneur du 3. 6. 2010]
 
 l
 
-est l’autorité compétente en matière d’admission;
+est l'autorité compétente en matière d'admission;
 
 m statue sur toutes les affaires concernant la Haute école pédagogique dans son ensemble, pour
-autant qu’elles ne soient du ressort d’aucun autre organe.
+autant qu'elles ne soient du ressort d'aucun autre organe.
 2 Les statuts règlent les modalités de détail.
 
 4.2.3 Direction de l'école
@@ -679,6 +706,7 @@ Position
 
 Art. 42
 Composition et désignation
+
 1 La commission de recours se compose de cinq personnes qui sont membres de la Haute école
 
 pédagogique.
@@ -701,7 +729,6 @@ affaires concernant l’institut qui ne sont déléguées à aucun autre organe.
 3 Les statuts règlent les modalités de détail.
 
 5. Plan de développement, financement, rapports
-
 Art. 45
 Plan de développement
 1 Le plan de développement de la Haute école pédagogique relève à la fois de la compétence du canton
@@ -742,6 +769,7 @@ Législation sur les finances
 Les finances de la Haute école pédagogique sont régies par la législation sur le pilotage des finances et
 des prestations, sauf dispositions particulières de la présente loi.
 Art. 49
+
 Compte spécial
 1 La Haute école pédagogique tient un compte spécial.
 2 Le Grand Conseil déclare le plan intégré «mission-financement» obligatoire pour une ou plusieurs
@@ -768,48 +796,69 @@ Art. 53
 Taxes pour la formation de base et les cours préparatoires aux formations de base
 1 La Haute école pédagogique prélève des taxes auprès des étudiants et des étudiantes pour la formation
 
-de base et les cours préparatoires aux formations de base qu’elle dispense.
-2 Le montant des taxes d’études pour les formations de base est de 500 à 1000 francs par semestre.
+de base et les cours préparatoires aux formations de base qu'elle dispense.
+2 Le montant des taxes d'études pour les formations de base est de 500 à 1000 francs par semestre.
 
 [Teneur du 27. 3. 2007]
-3 Les taxes d’études pour les cours de préparation couvrent au plus 50 pour cent des coûts totaux.
+3 Les taxes d'études pour les cours de préparation couvrent au plus 50 pour cent des coûts totaux.
 
 [Teneur du 27. 3. 2007]
-4 Le montant des taxes d’examens est de 150 à 500 francs. [Anciens alinéas 3 et 4]
-5 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance. [Anciens alinéas 3 et 4]
+4 Le montant des taxes d'examens est de 150 à 500 francs. [Anciens alinéas 3 et 4]
+5 Des taxes d'études plus élevées, ne dépassant toutefois pas la couverture des coûts, peuvent être
 
+prélevées pour les étudiants et étudiantes extracantonaux dont le canton de domicile ne prend pas en
+charge les taxes d'études conformément à l'accord intercantonal du 12 juin 2003 sur les hautes écoles
+spécialisées à partir de 2005 (AHES) [RSB 439.21]. [Teneur du 3. 6. 2010]
+6 Le Conseil-exécutif règle les taxes par voie d'ordonnance. Il peut déléguer partiellement ou totalement
+
+cette compétence à la Direction de l'instruction publique. [Introduit le 3. 6. 2010]
 Art. 54
 Taxes pour la formation continue du corps enseignant
 1 La Haute école pédagogique prélève auprès des participants et des participantes des taxes pour les
 
-cours de formation continue qu’elle organise.
-2 Les taxes d’études ou de cours ainsi que les taxes d’examens couvrent l’ensemble des coûts, déduction
+cours de formation continue qu'elle organise.
+2 Les taxes d'études ou de cours ainsi que les taxes d'examens couvrent l'ensemble des coûts, déduction
 
-faite d’éventuelles contributions du canton ou de tiers.
-3 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance.
+faite d'éventuelles contributions du canton ou de tiers.
+3 Le Conseil-exécutif règle les taxes par voie d'ordonnance. Il peut déléguer partiellement ou totalement
 
+cette compétence à la Direction de l'instruction publique ou au conseil de l'école. [Teneur du 3. 6. 2010]
 Art. 55
 Emoluments pour les prestations de services fournies à des tiers et les cours de formation continue
 dispensés à des tiers
 1 La Haute école pédagogique prélève des émoluments auprès des tiers à qui elle fournit des prestations
 
 de services ou dispense des cours de formation continue.
+
 2 Les émoluments pour les prestations de services fournies à des tiers et les cours de formation continue
 
-dispensés à des tiers couvrent l’ensemble des coûts.
-3 Les statuts règlent les modalités de détail.
+dispensés à des tiers couvrent l'ensemble des coûts.
+3 Le Conseil-exécutif règle les émoluments par voie d'ordonnance. Il peut déléguer partiellement ou
 
+totalement cette compétence à la Direction de l'instruction publique ou au conseil de l'école. [Teneur du 3.
+6. 2010]
+
+Art. 55a [Introduit le 3. 6. 2010]
+Taxes prélevées auprès des auditeurs et auditrices
+1 La Haute école pédagogique prélève des taxes auprès des auditeurs et auditrices. Ces taxes s'élèvent
+
+au maximum à 150 francs par heure de cours hebdomadaire sur un semestre et à 1200 francs au
+maximum par semestre.
+2 Le Conseil-exécutif règle les taxes par voie d'ordonnance. Il peut déléguer partiellement ou totalement
+
+cette compétence à la Direction de l'instruction publique.
 Art. 56
 Emoluments pour les prestations de services fournies dans le domaine des médias didactiques
 1 La Haute école pédagogique prélève des émoluments auprès des destinataires des prestations de
 
-services qu’elle fournit dans le domaine des médias didactiques.
-2 Les émoluments couvrent en règle générale l’ensemble des coûts, déduction faite d’éventuelles
+services qu'elle fournit dans le domaine des médias didactiques.
+2 Les émoluments couvrent en règle générale l'ensemble des coûts, déduction faite d'éventuelles
 
 contributions du canton ou de tiers.
-3 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance. Il peut exclure certaines
+3 Le Conseil-exécutif règle les émoluments par voie d'ordonnance. Il peut exempter certaines catégories
 
-catégories de destinataires du versement des émoluments.
+de destinataires du versement des émoluments. Il peut déléguer partiellement ou totalement cette
+compétence à la Direction de l'instruction publique ou au conseil de l'école. [Teneur du 3. 6. 2010]
 Art. 57
 Taxe pour les institutions sociales et culturelles
 1 La Haute école pédagogique peut prélever une taxe annuelle auprès de ses membres pour soutenir ses
@@ -853,21 +902,15 @@ son patrimoine.
 2 Il appartient au recteur ou à la rectrice d’accepter les legs et les fondations qui sont à l’avantage de la
 
 Haute école pédagogique.
+
 6. Autorités cantonales
-Art. 60
+Art. 60 [Teneur du 3. 6. 2010]
 Grand Conseil
-Le Grand Conseil
-a
+1 Le Grand Conseil exerce la haute surveillance.
+2 Il prend connaissance du rapport de gestion de la Haute école pédagogique et accomplit les autres
 
-approuve les traités intercantonaux conformément aux dispositions de la Constitution cantonale;
-
-b
-
-prend connaissance du rapport de gestion;
-
-c
-
-statue sur l’affiliation d’institutions de formation du corps enseignant régies par le droit privé.
+tâches qui lui sont assignées par la présente loi.
+3 Il statue sur l'affiliation d'institutions de formation du corps enseignant régies par le droit privé.
 
 Art. 61
 Conseil-exécutif
@@ -918,43 +961,40 @@ l'administration de la Haute école pédagogique.
 
 école pédagogique, les compétences visées à l'alinéa 2, lettres a, b, d et e et à l'alinéa 3.
 Art. 62
-Direction de l’instruction publique
-1 La Direction de l’instruction publique
+Direction de l'instruction publique
+1 La Direction de l'instruction publique exerce la surveillance directe sur la Haute école pédagogique. La
+
+Haute école pédagogique est tenue de renseigner la Direction de l'instruction publique, de lui donner
+accès aux dossiers ainsi qu'aux installations et de la soutenir dans tous les domaines pour autant que ces
+mesures soient nécessaires à l'exercice de la surveillance. [Teneur du 3. 6. 2010]
+2 La Direction de l'instruction publique [Teneur du 3. 6. 2010]
 
 a
 
-exerce une surveillance directe sur la Haute école pédagogique;
+approuve les règlements d'études;
 
 b
 
-approuve les règlements d’études et d’examens;
+exerce une surveillance directe sur les institutions affiliées de formation du corps enseignant,
+sous réserve des attributions de la Haute école pédagogique prévues dans le contrat de
+prestations conclu entre la haute école et lesdites institutions;
 
 c
 
-approuve les accords sur les prestations conclus entre la Haute école pédagogique et
-l’Université, et entre la Haute école pédagogique et la Haute école spécialisée bernoise;
+approuve les contrats de prestations conclus entre la Haute école pédagogique et les institutions
+affiliées de formation du corps enseignant;
 
 d
 
-exerce une surveillance directe sur les institutions affiliées de formation du corps enseignant,
-sous réserve des attributions de la Haute école pédagogique prévues dans l’accord sur les
-prestations conclu entre la haute école et lesdites institutions;
+accomplit les autres tâches qui lui sont assignées par la loi et par ses dispositions d'exécution.
 
-e
+3 Elle traite toutes les affaires qui ne sont du ressort ni de la Haute école pédagogique, ni d'une autre
 
-approuve les accords sur les prestations conclus entre la Haute école pédagogique et les
-institutions affiliées de formation du corps enseignant;
-
-f
-
-accomplit les autres tâches qui lui sont assignées par la loi et par ses dispositions d’exécution.
-
-2 Elle traite toutes les affaires qui ne sont du ressort ni de la Haute école pédagogique, ni d’une autre
-
-autorité cantonale ou fédérale.
+autorité cantonale ou fédérale. [Ancien alinéa 2]
 7. Procédure, voies de droit, disposition pénale et droit disciplinaire
 Art. 63
 Procédure
+
 La loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21] est applicable
 si la présente loi ne fixe pas de dispositions particulières.
 Art. 64
@@ -974,15 +1014,24 @@ Art. 65
 Disposition pénale
 Toute personne qui prétend être titulaire d’un diplôme, d’un certificat ou d’une attestation relevant de
 l’article 3 sans avoir réussi les examens requis sera punie de l’amende.
-Art. 66
+Art. 66 [Teneur du 3. 6. 2010]
 Droit disciplinaire
-1 Afin d’assurer le bon fonctionnement de la Haute école pédagogique, les statuts prévoient des règles
+1 Afin d'assurer le bon fonctionnement de la Haute école pédagogique, le Conseil-exécutif règle le droit
 
-disciplinaires.
-2 Les étudiants ou les étudiantes qui commettent des infractions graves ou répétées au règlement
+disciplinaire de la Haute école pédagogique par voie d'ordonnance.
+2 Le recteur ou la rectrice peut prendre les sanctions ci-après à l'encontre des étudiants et des étudiantes
 
-disciplinaire ou qui violent le principe de l’intégrité de la science peuvent être exclus de la Haute école
-pédagogique.
+qui commettent des infractions graves ou répétées au règlement disciplinaire ou qui violent le principe
+d'intégrité de la science:
+a
+
+exclusion de certains cours et interdiction d'utiliser certaines installations de la Haute école
+pédagogique pour une durée d'un ou plusieurs semestres,
+
+b
+
+exclusion temporaire ou définitive de la Haute école pédagogique.
+
 8. Institutions de formation du corps enseignant régies par le droit privé
 Art. 67
 Principe
@@ -992,7 +1041,6 @@ niveau fédéral.
 Art. 68
 Aides financières
 1 Le canton accorde des aides financières aux institutions affiliées de formation du corps enseignant.
-
 2 Les aides financières accordées par étudiant ou étudiante correspondent en principe aux contributions
 
 prévues aux articles 8 à 10 de l’accord intercantonal du 4 juin 1998 sur les hautes écoles spécialisées
@@ -1022,22 +1070,23 @@ d’un accord conclu pour une ou plusieurs années.
 de la Haute école pédagogique et de la Direction de l’instruction publique, et fait état périodiquement de la
 mise en oeuvre de l’accord sur les prestations et de son appréciation quant aux risques financiers pour le
 canton.
-Art. 71
+Art. 71 [Teneur du 3. 6. 2010]
 Dispositions applicables
-1 Les dispositions des articles 25 à 27, 30 et 31 sont applicables aux prestations convenues avec les
+1 Les dispositions des articles 25 à 27a et 30 à 31a sont applicables aux prestations convenues avec les
 
 institutions affiliées de formation du corps enseignant. Celles des articles 2 à 4, 6 à 9, 12 à 18, 32, 33, 63,
 64, alinéas 2 à 4 et 65 sont applicables par analogie.
-2 Les directives et actes suivants du conseil de l’école sont applicables aux prestations convenues des
+2 Les directives et actes suivants du conseil de l'école sont applicables aux prestations convenues des
 
 institutions affiliées du corps enseignant:
 a
 
-règlements qui concernent l’ensemble de la Haute école pédagogique,
+règlements concernant la Haute école pédagogique dans son ensemble, notamment dans les
+domaines des finances et de l'organisation,
 
 b
 
-règlements d’études et d’examens,
+règlements d'études,
 
 c
 
@@ -1045,7 +1094,8 @@ charte,
 
 d
 
-objectifs et directives à l’intention du Conseil-exécutif.
+mandat de prestations du Conseil-exécutif, à l'exception du mandat de prestations de la Direction
+de l'instruction publique apportant des précisions.
 
 Art. 72
 Rectrice ou recteur
@@ -1063,7 +1113,6 @@ Personnel
 1 Les exigences requises en matière de qualifications pour le personnel des institutions affiliées de
 
 formation du corps enseignant sont réglées dans les accords sur les prestations conclus entre les
-
 institutions et la Haute école pédagogique.
 2 Au surplus, le personnel des institutions affiliées de formation du corps enseignant n’est pas tenu aux
 
@@ -1075,6 +1124,7 @@ Transfert de droits et d’obligations
 Tous les droits dont jouissent le canton et l’Université de Berne et toutes les obligations qu’ils ont
 contractées pour leurs activités dans le domaine de la formation du corps enseignant jusqu’au 31 août
 2005 sont transférés à la Haute école pédagogique à partir du 1er septembre 2005.
+
 Art. 76
 Personnel
 1 Les rapports de service du personnel en exercice dans les institutions de formation du corps enseignant
@@ -1133,7 +1183,6 @@ jusqu’au 31 août 2006 au plus tard.
 2 La commission des examens du brevet d’enseignement secondaire est responsable de l’organisation et
 
 du déroulement des épreuves et des leçons probatoires.
-
 3 La période de fonction de la commission des examens du brevet d’enseignement secondaire se termine
 
 le 31 août 2006.
@@ -1183,7 +1232,6 @@ Au nom du Grand Conseil,
 le président: Dätwyler
 le chancelier: Nuspliger
 ACE no 1906 du 8 juin 2005:
-
 entrée en vigueur le 1er septembre 2005
 Appendice
 8. 9.2004 L
@@ -1192,8 +1240,19 @@ Modifications
 27.3.2007 L
 ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8. 2008
 2.4.2008 L
+
 ROB 08–108 (II.); L sur le personnel (LPers); en vigueur dès le 1. 1. 2009
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 3.6.2010 L
-ROB 11–11 (II.); L sur l'Université (LUni); en vigueur dès le 1. 2. 2011 [ACE no 1858 du 22. 12. 2010]
+ROB 11–11 (II.); L sur l'Université (LUni); en vigueur dès le 1. 2. 2011 [ACE no 1858 du 22. 12. 2010] et le
+1. 8. 2011
+ACE no 901/2011 (ROB 11–52)
+La modification de la loi du 8 septembre 2004 sur la Haute école pédagogique germanophone (LHEP)
+arrêtée au chiffre II.2. de la modification du 3 juin 2010 de la loi sur l'Université entre en vigueur comme
+suit:
+1. Les dispositions suivantes entrent en vigueur le 1er août 2011:
+Articles 3, 5, 18, 19, 22, 27a, 29, 30, 31a, 36, 37, alinéa 1, lettre c, 39, alinéa 1, lettre k, 53, 54,
+55, 55a, 56, 60, 62, 66, 71.
+2. Les autres dispositions modifiées entreront en vigueur à une date ultérieure sur la base d'un
+arrêté séparé.

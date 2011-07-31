@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.91"
 title: "Gesetz über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/113629/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/113637/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20969"
 format: "pdf"
 ---
@@ -53,21 +53,25 @@ beschränken. Sie sehen Fristverlängerungen aus wichtigen Gründen vor.
 5 Die Studienreglemente können den Ausschluss vom betreffenden Studiengang vorsehen, wenn eine
 
 Frist ohne wichtigen Grund überschritten wird.
-Art. 3
-Diplome, Zertifikate und Bescheinigungen
-Die Pädagogische Hochschule erteilt Diplome für Studien der Grundausbildungen und für
-Nachdiplomstudien. Sie stellt Zertifikate für Nachdiplomkurse sowie weitere Bescheinigungen aus.
+Art. 3 [Fassung vom 3. 6. 2010]
+Bescheinigungen
+1 Die Pädagogische Hochschule verleiht Bachelor- und Mastertitel, Diplome, Zertifikate sowie weitere
+
+Bescheinigungen.
+2 Sie entzieht einen Titel, ein Diplom, ein Zertifikat oder eine weitere Bescheinigung bei Erwerb durch
+
+Täuschung oder Irrtum.
 Art. 4
 Wirkungsziel
 Die Pädagogische Hochschule erhöht durch ihr Studienangebot sowie durch Forschung und
 Dienstleistungen die Qualität der schulischen Bildung und die Wertschöpfung im Kanton.
 2. Aufgaben der Pädagogischen Hochschule
 Art. 5
+
 Kernaufgaben
 1 Die Pädagogische Hochschule erfüllt ihre zentrale Aufgabe in der Grundausbildung und Weiterbildung
 
 der Lehrkräfte für die Vorschulstufe, die Primarstufe, die Sekundarstufen I und II sowie in der Ausbildung
-
 der Lehrkräfte für Schulische Heilpädagogik.
 2 Sie vermittelt fachliche, pädagogische, didaktische sowie Beratungs- und Beurteilungskompetenzen. Sie
 
@@ -82,7 +86,9 @@ für Grundausbildungen der Vorschulstufe, der Primarstufe sowie der Sekundarstuf
 sicher. Der Regierungsrat regelt das Nähere durch Verordnung.
 5 Sie erbringt Dienstleistungen im Bereich Bildungsmedien.
 6 Sie erbringt Dienstleistungen für Dritte und führt Weiterbildungsangebote für Dritte.
+7 Sie leistet mit ihren Kernaufgaben in Lehre, Forschung und Dienstleistungen einen wirkungsvollen
 
+Beitrag zur Nachhaltigen Entwicklung. [Eingefügt am 3. 6. 2010]
 Art. 6
 Zusammenarbeit
 1 Die Pädagogische Hochschule arbeitet mit Dritten zusammen, namentlich mit
@@ -136,11 +142,11 @@ Lehrerbildung.
 Art. 10
 Statut, Leitbild, Reglemente
 1 Die Pädagogische Hochschule gibt sich ein Statut und ein Leitbild.
+
 2 Sie erlässt die zur Erfüllung ihrer Aufgaben erforderlichen Reglemente.
 
 3. Angehörige der Pädagogischen Hochschule
 3.1 Gemeinsame Bestimmungen
-
 Art. 11
 Begriff
 1 Die Angehörigen der Pädagogischen Hochschule sind die Studierenden sowie die Mitarbeiterinnen und
@@ -223,28 +229,32 @@ allen Gremien.
 3 Das Statut regelt die Ausgestaltung der Gleichstellung.
 
 Art. 17
-
 Wissenschaftsfreiheit
 Die Freiheit von Lehre und Forschung ist gewährleistet.
 Art. 18
 Unterrichtssprache
 1 Unterrichtssprache ist in der Regel Deutsch.
 2 Es können auch Veranstaltungen in anderen Sprachen durchgeführt werden.
-3 Das Statut kann weitere Bestimmungen zu den Unterrichtssprachen enthalten.
+3 Die Studienreglemente können weitere Bestimmungen zu den Unterrichtssprachen enthalten. [Fassung
+
+vom 3. 6. 2010]
 
 3.2 Mitarbeiterinnen und Mitarbeiter
 3.2.1 Gemeinsame Bestimmungen
 Art. 19
-Dienstrecht, Gehalt, Anstellung
+Personalrecht, Gehalt, Anstellung [Fassung vom 3. 6. 2010]
 1 Soweit dieses Gesetz und seine Ausführungsbestimmungen keine besonderen Vorschriften über die
 
 Anstellung der Mitarbeiterinnen und Mitarbeiter der Pädagogischen Hochschule enthalten, gilt die
 Personalgesetzgebung.
 2 Der Regierungsrat regelt das Nähere zum Gehalt und zur Anstellung sowie die Zuständigkeiten durch
 
-Verordnung. Er kann für Dozentinnen und Dozenten sowie für Assistentinnen und Assistenten Fristen und
-Termine für die Beendigung des Angestelltenverhältnisses vorsehen, die von der Personalgesetzgebung
-abweichen.
+Verordnung. Er kann für Dozentinnen und Dozenten sowie für Assistentinnen und Assistenten Regelungen
+vorsehen, die von der Personalgesetzgebung abweichen; dies gilt für Befristungen des
+Angestelltenverhältnisses, die Bemessung des Gehalts innerhalb der gesetzlichen Höchstbeträge, Fristen
+und Termine für die Beendigung des Angestelltenverhältnisses sowie Folgen von dessen Beendigung.
+[Fassung vom 3. 6. 2010]
+
 Art. 20
 Nebenbeschäftigung
 1 Nebenbeschäftigungen von Mitarbeiterinnen und Mitarbeitern dürfen die dienstliche Tätigkeit und den
@@ -276,6 +286,7 @@ Lehrdiplom und mehrjährige Berufserfahrung voraus.
 2 Der Regierungsrat regelt das Nähere durch Verordnung. Er regelt insbesondere die Ausnahmen zu den
 
 in Absatz 1 genannten Anforderungen für den Bereich der Weiterbildung.
+
 Art. 22
 Forschungs- und Bildungsurlaube
 1 Die Pädagogische Hochschule kann den Dozentinnen und Dozenten Forschungs- oder Bildungsurlaube
@@ -284,12 +295,11 @@ gewähren.
 2 Das Gehalt der Dozentin oder des Dozenten wird während des Bezugs eines Forschungs- oder
 
 Bildungsurlaubs, der mehr als drei Monate dauert, um zehn Prozent gekürzt. Der Betrag aus der
-
 Gehaltskürzung dient der Finanzierung von Stellvertretungen.
-3 Wenn die Dozentin oder der Dozent innerhalb von zwei Jahren nach Bezug des Urlaubs aus dem
+3 Wenn die Dozentin oder der Dozent während des Urlaubs oder innerhalb von zwei Jahren nach Bezug
 
-Kantonsdienst austritt, hat sie oder er das während des Urlaubs bezogene Gehalt je nach Zeitpunkt des
-Austritts ganz oder teilweise zurückzuzahlen.
+des Urlaubs aus dem Kantonsdienst austritt, hat sie oder er das während des Urlaubs bezogene Gehalt je
+nach Zeitpunkt des Austritts ganz oder teilweise zurückzuzahlen. [Fassung vom 3. 6. 2010]
 4 Der Regierungsrat regelt das Nähere, insbesondere die Einzelheiten zur Gewährung von Forschungs-
 
 und Bildungsurlauben sowie den Umfang der Rückzahlungspflicht, durch Verordnung.
@@ -337,15 +347,19 @@ Ausbildung der Lehrkräfte für Schulische Heilpädagogik
 und über Unterrichtspraxis verfügt.
 2 Der Regierungsrat regelt das Nähere durch Verordnung.
 
+Art. 27a [Eingefügt am 3. 6. 2010]
+Nichtzulassung
+Ein endgültiger Ausschluss an einer anderen Hochschule in einem Studiengang gemäss Artikel 25, 26
+und 27 infolge Nichtbestehens von Leistungskontrollen schliesst eine Zulassung zum Studium im gleichen
+Studiengang aus. Der Regierungsrat kann Ausnahmen durch Verordnung vorsehen.
 Art. 28
 Weiterbildung
 Die Pädagogische Hochschule regelt die Zulassung zu den Weiterbildungsangeboten für die Lehrkräfte
 und für Dritte in den Studienreglementen.
-Art. 29
-
-Zulassungsverfahren
-Das Statut regelt das Verfahren der Zulassung, insbesondere die Voranmeldung, die Immatrikulation und
-die Exmatrikulation.
+Art. 29 [Fassung vom 3. 6. 2010]
+Verfahren
+Das Statut regelt das Verfahren der Anmeldung und der Immatrikulation sowie das Verfahren der
+Exmatrikulation.
 3.3.2 Zulassungsbeschränkungen
 Art. 30
 Grundsatz
@@ -361,7 +375,8 @@ ergriffen hat,
 
 b
 
-die finanziellen Mittel des Kantons eine Verbesserung der Aufnahmefähigkeit nicht zulassen und
+die Ressourcen des Kantons und der Pädagogischen Hochschule eine Verbesserung der
+Aufnahmekapazität nicht zulassen und [Fassung vom 3. 6. 2010]
 
 c
 
@@ -381,12 +396,21 @@ Studienanwärter für das Studium.
 Studienanwärtern eine Gebühr von 100 bis 500 Franken verlangt werden.
 4 Der Regierungsrat regelt das Nähere durch Verordnung.
 
+Art. 31a [Eingefügt am 3. 6. 2010]
+Ausländische Studienanwärterinnen und Studienanwärter
+1 Bei Zulassungsbeschränkungen können für ausländische Studienanwärterinnen und Studienanwärter
+
+ohne Niederlassungsbewilligung besondere Zulassungsbedingungen festgelegt werden, insbesondere
+betreffend Wohnsitz, Ausländerstatus und Vorbildungsausweis.
+2 Der Regierungsrat regelt das Nähere durch Verordnung.
+
 3.3.3 Vereinigung der Studierenden
 Art. 32
 Grundsatz
 1 Die immatrikulierten Studierenden der Pädagogischen Hochschule bilden die Vereinigung der
 
 Studierenden. Wer dieser nicht angehören will, teilt dies der Rektorin oder dem Rektor schriftlich mit.
+
 2 Die Vereinigung der Studierenden ist eine öffentlich-rechtliche Körperschaft mit eigener
 
 Rechtspersönlichkeit.
@@ -446,9 +470,9 @@ die Rekurskommission.
 4.2.1 Schulrat
 Art. 36
 Stellung, Zusammensetzung und Wahl
-1 Der Schulrat ist das strategische Führungsorgan der Pädagogischen Hochschule. Er ist dem Kanton
+1 Der Schulrat ist das strategische Führungsorgan der Pädagogischen Hochschule. [Fassung vom 3. 6.
 
-gegenüber für das Erreichen der Ziele und das Einhalten der Vorgaben verantwortlich.
+2010]
 2 Er setzt sich zusammen aus
 
 a
@@ -472,12 +496,13 @@ e
 
 einer Vertreterin oder einem Vertreter der Studierenden.
 
-3 Der Regierungsrat ernennt die Präsidentin oder den Präsidenten sowie die Mitglieder des Schulrates für
+3 Der Regierungsrat wählt [Fassung vom 3. 6. 2010] die Präsidentin oder den Präsidenten sowie die
 
-eine Amtsdauer von vier Jahren. Die ausgewählten Persönlichkeiten sollen die Aufgaben- und
-Auftragsbereiche der Pädagogischen Hochschule angemessen abdecken. Zweimalige Wiederwahl ist
-möglich. Die Dozentinnen und Dozenten und die Studierenden delegieren ihre Vertreterin oder ihren
-Vertreter je selbstständig.
+Mitglieder des Schulrates für eine Amtsdauer von vier Jahren. Die ausgewählten Persönlichkeiten sollen
+die Aufgaben- und Auftragsbereiche der Pädagogischen Hochschule angemessen abdecken. Zweimalige
+
+Wiederwahl ist möglich. Die Dozentinnen und Dozenten und die Studierenden delegieren ihre Vertreterin
+oder ihren Vertreter je selbstständig.
 4 Die zuständige Stelle der Erziehungsdirektion delegiert eine Vertreterin oder einen Vertreter, die oder
 
 der mit beratender Stimme an den Sitzungen des Schulrates teilnimmt.
@@ -495,7 +520,7 @@ erlässt die Reglemente, welche die Pädagogische Hochschule als Gesamtheit betr
 
 c
 
-erlässt die Studien- und Prüfungsreglemente,
+erlässt die Studienreglemente, [Fassung vom 3. 6. 2010]
 
 d
 
@@ -531,7 +556,7 @@ verabschiedet den Geschäftsbericht zuhanden der Erziehungsdirektion,
 l
 
 entscheidet über die Errichtung, Zusammenlegung und Aufhebung von Instituten, [Fassung vom
-22.12. 2010]
+3. 6. 2010]
 
 m ist der Erziehungsdirektion gegenüber für die Einhaltung des Budgets verantwortlich,
 n
@@ -582,6 +607,7 @@ Stellung
 vor.
 Art. 39
 Zuständigkeit
+
 1 Die Rektorin oder der Rektor
 
 a
@@ -624,7 +650,8 @@ stellt Antrag für die Anstellung [Fassung vom 2. 4. 2008] der Institutsleiterin
 
 k
 
-verleiht Diplome, Zertifikate und Bescheinigungen,
+verleiht und entzieht Bachelor- und Mastertitel, Diplome, Zertifikate und weitere
+Bescheinigungen, [Fassung vom 3. 6. 2010]
 
 l
 
@@ -675,6 +702,7 @@ Zusammensetzung und Wahl
 sind.
 2 Der Schulrat wählt die Mitglieder sowie die Präsidentin oder den Präsidenten der Rekurskommission.
 3 Die Amtsdauer beträgt zwei Jahre. Zweimalige Wiederwahl ist möglich.
+
 4 Der Regierungsrat regelt das Nähere durch Verordnung.
 
 4.3 Institute
@@ -693,7 +721,6 @@ allen Angelegenheiten, die das Institut betreffen und keinem andern Organ übert
 
 5. Planung, Finanzierung, Berichterstattung
 Art. 45
-
 Hochschulplanung
 1 Die Hochschulplanung ist eine gemeinsame Aufgabe von Kanton und Pädagogischer Hochschule.
 2 Sie bestimmt die mittel- und langfristigen Schwerpunkte, Aufbau- und Abbaugebiete.
@@ -750,7 +777,6 @@ Hochschulvereinbarungen
 Der Regierungsrat schliesst mit anderen Kantonen Vereinbarungen über Hochschulbeiträge ab.
 Art. 53
 Gebühren für die Grundausbildung und die Vorbereitungskurse für Grundausbildungen
-
 1 Die Pädagogische Hochschule erhebt für ihre Leistungen in der Grundausbildung und in den
 
 Vorbereitungskursen für Grundausbildungen Gebühren von den Studierenden.
@@ -763,10 +789,14 @@ Vorbereitungskursen für Grundausbildungen Gebühren von den Studierenden.
 4 Die Prüfungsgebühren betragen 150 bis 500 Franken. [Die Absätze 4 und 5 entsprechen den bisherigen
 
 Absätzen 3 und 4]
-5 Der Regierungsrat regelt das Nähere durch Verordnung. [Die Absätze 4 und 5 entsprechen den bisherigen
+5 Bei ausserkantonalen Studierenden, deren Wohnsitzkanton keine Studiengebühren gemäss der
 
-Absätzen 3 und 4]
+Interkantonalen Fachhochschulvereinbarung ab 2005 vom 12. Juni 2003 (FHV [BSG 439.21]) übernimmt,
+kann eine erhöhte, jedoch maximal kostendeckende Studiengebühr erhoben werden. [Fassung vom 3. 6.
+2010]
+6 Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise
 
+der Erziehungsdirektion übertragen. [Eingefügt am 3. 6. 2010]
 Art. 54
 Gebühren für die Weiterbildung der Lehrkräfte
 1 Die Pädagogische Hochschule erhebt für ihre Leistungen in der Weiterbildung für Lehrkräfte Gebühren
@@ -775,8 +805,9 @@ von den Teilnehmenden.
 2 Die Studien- oder Kursgebühren sowie die Prüfungsgebühren decken die gesamten Kosten nach Abzug
 
 allfälliger Beiträge des Kantons oder Dritter.
-3 Der Regierungsrat regelt das Nähere durch Verordnung.
+3 Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise
 
+der Erziehungsdirektion oder dem Schulrat übertragen. [Fassung vom 3. 6. 2010]
 Art. 55
 Gebühren für Dienstleistungen für Dritte und Weiterbildungsangebote für Dritte
 1 Die Pädagogische Hochschule erhebt für Dienstleistungen für Dritte und Weiterbildungsangebote für
@@ -785,8 +816,18 @@ Dritte Gebühren von den Nachfragenden.
 2 Die Gebühren für Dienstleistungen für Dritte und Weiterbildungsangebote für Dritte decken die
 
 gesamten Kosten.
-3 Das Statut regelt das Nähere.
+3 Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise
 
+der Erziehungsdirektion oder dem Schulrat übertragen. [Fassung vom 3. 6. 2010]
+Art. 55a [Eingefügt am 3. 6. 2010]
+Auskultantengebühren
+
+1 Die Pädagogische Hochschule erhebt für Auskultantinnen und Auskultanten Gebühren. Die Gebühren
+
+betragen höchstens 150 Franken pro Semesterwochenstunde und höchstens 1200 Franken pro Semester.
+2 Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise
+
+der Erziehungsdirektion übertragen.
 Art. 56
 Gebühren für Dienstleistungen im Bereich Bildungsmedien
 1 Die Pädagogische Hochschule erhebt für Dienstleistungen im Bereich Bildungsmedien Gebühren von
@@ -795,9 +836,10 @@ den Nachfragenden.
 2 Die Gebühren decken in der Regel die gesamten Kosten nach Abzug allfälliger Beiträge des Kantons
 
 oder Dritter.
-3 Der Regierungsrat regelt das Nähere durch Verordnung. Er kann einzelne Kategorien von
+3 Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann einzelne Kategorien von
 
-Nachfragenden von der Gebührenpflicht ausschliessen.
+Nachfragenden von der Gebührenpflicht ausschliessen. Er kann diese Befugnisse ganz oder teilweise der
+Erziehungsdirektion oder dem Schulrat übertragen. [Fassung vom 3. 6. 2010]
 Art. 57
 Abgabe für soziale und kulturelle Einrichtungen
 1 Die Pädagogische Hochschule kann für die sozialen, kulturellen und sportlichen Einrichtungen jährlich
@@ -840,28 +882,22 @@ gehören zu deren Vermögen.
 2 Zuständig für die Annahme von begünstigenden Legaten und Stiftungen ist die Rektorin oder der Rektor.
 
 6. Kantonale Behörden
-Art. 60
+Art. 60 [Fassung vom 3. 6. 2010]
 Grosser Rat
-Der Grosse Rat
-a
+1 Der Grosse Rat übt die Oberaufsicht aus.
+2 Er nimmt Kenntnis vom Geschäftsbericht der Pädagogischen Hochschule und erfüllt die weiteren
 
-genehmigt interkantonale Verträge nach den Bestimmungen der Kantonsverfassung,
-
-b
-
-nimmt den Geschäftsbericht zur Kenntnis,
-
-c
-
-entscheidet über die Angliederung von Lehrerbildungsinstitutionen mit privater Trägerschaft.
+Aufgaben, die ihm durch dieses Gesetz übertragen sind.
+3 Er entscheidet über die Angliederung von Lehrerbildungsinstitutionenmit privater Trägerschaft.
 
 Art. 61
+
 Regierungsrat
 1 Der Regierungsrat
 
 a
 
-... [Aufgehoben am 22. 12. 2010]
+... [Aufgehoben am 3. 6. 2010]
 
 b
 
@@ -870,7 +906,7 @@ Grundausbildungen sowie Vorbereitungskursen für Grundausbildungen,
 
 c
 
-... [Aufgehoben am 22. 12. 2010]
+... [Aufgehoben am 3. 6. 2010]
 
 d
 
@@ -907,40 +943,36 @@ die Verwaltung der Pädagogischen Hochschule.
 die Erziehungsdirektion oder den Schulrat der Pädagogischen Hochschule delegieren.
 Art. 62
 Erziehungsdirektion
-1 Die Erziehungsdirektion
+1 Die Erziehungsdirektion übt die direkte Aufsicht über die Pädagogische Hochschule aus. Die
+
+Pädagogische Hochschule ist verpflichtet, der Erziehungsdirektion Auskünfte zu erteilen, Einsicht in
+sämtliche Akten zu gewähren, Zutritt zu den Einrichtungen zu verschaffen und sie in allen Belangen zu
+unterstützen, soweit dies für die Wahrnehmung der Aufsicht erforderlich ist. [Fassung vom 3. 6. 2010]
+2 Die Erziehungsdirektion [Absatz 2 Fassung vom 3. 6. 2010]
 
 a
 
-übt die direkte Aufsicht über die Pädagogische Hochschule aus,
+genehmigt die Studienreglemente,
 
 b
-
-genehmigt die Studien- und Prüfungsreglemente,
-
-c
-
-genehmigt die Verträge über die Leistungen zwischen der Pädagogischen Hochschule und der
-Universität sowie zwischen der Pädagogischen Hochschule und der Berner Fachhochschule,
-
-d
 
 übt die direkte Aufsicht über die angegliederten Lehrerbildungsinstitutionen aus, unter Vorbehalt
 der Befugnisse der Pädagogischen Hochschule gemäss Vertrag über die Leistungen zwischen
 der Pädagogischen Hochschule und den angegliederten Lehrerbildungsinstitutionen,
 
-e
+c
 
 genehmigt die Verträge über die Leistungen zwischen der Pädagogischen Hochschule und den
 angegliederten Lehrerbildungsinstitutionen,
 
-f
+d
 
 erfüllt die weiteren Aufgaben, die ihr durch Gesetz und Ausführungsbestimmungen übertragen
 sind.
 
-2 Sie ist für alle Angelegenheiten zuständig, die nicht der Pädagogischen Hochschule oder einer anderen
+3 Sie ist für alle Angelegenheiten zuständig, die nicht der Pädagogischen Hochschule oder einer anderen
 
-kantonalen oder eidgenössischen Behörde übertragen sind.
+kantonalen oder eidgenössischen Behörde übertragen sind. [Entspricht dem bisherigen Absatz 2]
 7. Verfahren, Rechtspflege, Straf- und Disziplinarrecht
 Art. 63
 Verfahren
@@ -954,6 +986,7 @@ Beschwerde bei der Erziehungsdirektion erhoben werden.
 2 Gegen Verfügungen anderer Organe der Pädagogischen Hochschule, die in Anwendung dieses
 
 Gesetzes ergehen, kann Beschwerde bei der Rekurskommission der Pädagogischen Hochschule erhoben
+
 werden.
 3 Gegen Beschwerdeentscheide der Rekurskommission kann Beschwerde beim Verwaltungsgericht
 
@@ -964,15 +997,24 @@ Art. 65
 Strafbestimmung
 Wer behauptet, Inhaberin oder Inhaber eines Diploms, eines Zertifikats oder einer Bescheinigung nach
 Artikel 3 zu sein, ohne die erforderlichen Prüfungen bestanden zu haben, wird mit Busse bestraft.
-Art. 66
+Art. 66 [Fassung vom 3. 6. 2010]
 Disziplinarrecht
-1 Zur Gewährleistung eines geordneten Hochschulbetriebs regelt das Statut das Disziplinarrecht der
+1 Zur Gewährleistung eines geordneten Hochschulbetriebs regelt der Regierungsrat durch Verordnung
 
-Pädagogischen Hochschule.
-2 Studierende, die schwer oder wiederholt gegen die Disziplinarordnung oder gegen den Grundsatz der
+das Disziplinarrecht der Pädagogischen Hochschule.
+2 Die Rektorin oder der Rektor kann gegen Studierende, die schwer oder wiederholt gegen die
 
-Lauterkeit der Wissenschaft verstossen, können vom Studium an der Pädagogischen Hochschule
-ausgeschlossen werden.
+Disziplinarordnung oder gegen den Grundsatz der Lauterkeit der Wissenschaft verstossen, folgende
+Sanktionen ergreifen:
+a
+
+Ausschluss von einzelnen Lehrveranstaltungen sowie von der Benützung einzelner Einrichtungen
+der Pädagogischen Hochschule für die Dauer von einem oder mehreren Semestern,
+
+b
+
+vorübergehender oder dauerhafter Ausschluss vom Studium an der Pädagogischen Hochschule.
+
 8. Lehrerbildungsinstitutionen mit privater Trägerschaft
 Art. 67
 Grundsatz
@@ -982,7 +1024,6 @@ angliedern.
 Art. 68
 Finanzhilfen
 1 Der Kanton entrichtet Finanzhilfen an angegliederte Lehrerbildungsinstitutionen.
-
 2 Die Finanzhilfen pro Studierenden entsprechen grundsätzlich den Beiträgen, die gemäss den Artikeln 8
 
 bis 10 der Interkantonalen Fachhochschulvereinbarung vom 4. Juni 1998 (FHV [Nicht mehr gültig; jetzt GRB
@@ -1009,26 +1050,28 @@ mehrjährigen Vertrags geregelt.
 
 Pädagogischen Hochschule abgeschlossen.
 3 Er wird von der Erziehungsdirektion genehmigt.
+
 4 Die angegliederte Lehrerbildungsinstitution erstellt zuhanden der Pädagogischen Hochschule und der
 
 Erziehungsdirektion jährlich den Geschäftsbericht und periodisch den Bericht über die Umsetzung des
 Vertrags über die Leistungen sowie ihre Beurteilung des finanziellen Risikos für den Kanton.
-Art. 71
+Art. 71 [Fassung vom 3. 6. 2010]
 Anwendbare Bestimmungen
 1 Für die vereinbarten Leistungen der angegliederten Lehrerbildungsinstitutionen gelten die
 
-Bestimmungen der Artikel 25 bis 27, 30 und 31. Die Bestimmungen der Artikel 2 bis 4, 6 bis 9, 12 bis 18,
-32, 33, 63, 64 Absätze 2 bis 4 und 65 gelten sinngemäss.
+Bestimmungen der Artikel 25 bis 27a und 30 bis 31a. Die Bestimmungen der Artikel 2 bis 4, 6 bis 9, 12 bis
+18, 32, 33, 63, 64 Absätze 2 bis 4 und 65 gelten sinngemäss.
 2 Folgende Erlasse und Vorgaben des Schulrates gelten für die vereinbarten Leistungen der
 
 angegliederten Lehrerbildungsinstitutionen:
 a
 
-Reglemente, welche die Pädagogische Hochschule als Gesamtheit betreffen,
+Reglemente über Bereiche, welche die Pädagogische Hochschule als Gesamtheit betreffen,
+insbesondere über die Finanzen und die Organisation,
 
 b
 
-Studien- und Prüfungsreglemente,
+Studienreglemente,
 
 c
 
@@ -1036,7 +1079,8 @@ Leitbild,
 
 d
 
-Ziele und Vorgaben zuhanden des Regierungsrates.
+der Leistungsauftrag des Regierungsrates, mit Ausnahme des präzisierenden Leistungsauftrags
+der Erziehungsdirektion.
 
 Art. 72
 Rektorin oder Rektor
@@ -1054,7 +1098,6 @@ Mitarbeiterinnen und Mitarbeiter
 1 Die Qualifikationserfordernisse für die Mitarbeiterinnen und Mitarbeiter der angegliederten
 
 Lehrerbildungsinstitutionen sind im Vertrag über die Leistungen zwischen der Pädagogischen Hochschule
-
 und den angegliederten Lehrerbildungsinstitutionen zu regeln.
 2 Im Übrigen finden die für die Mitarbeiterinnen und Mitarbeiter geltenden Vorschriften dieses Gesetzes
 
@@ -1075,6 +1118,7 @@ Personal
 3 Die Pädagogische Hochschule strebt an, die in der Lehrerinnen- und Lehrerbildung bis 31. August 2005
 
 bestehenden Dienstverhältnisse zu übernehmen.
+
 Art. 77
 Regierungsrat
 1 Der Regierungsrat ernennt einen Gründungsschulrat sowie eine Gründungsrektorin oder einen
@@ -1139,8 +1183,10 @@ Universität, BSG 436.11; BAG 11–11]:
 5. Gesetz vom 23. November 2000 über den Beitritt des Kantons Bern zum interkantonalen
 Konkordat zur Schaffung einer gemeinsamen Pädagogischen Hochschule der Kantone Bern,
 Jura und Neuenburg (HEP-BEJUNE [BSG 439.28]):
+
 Art. 82
 Aufhebung von Erlassen
+
 Folgende Erlasse werden aufgehoben:
 1. Gesetz vom 9. Mai 1995 über die Lehrerinnen- und Lehrerbildung (LLBG) (BSG 430.210.1),
 2. Gesetz vom 17. April 1966 über die Ausbildung der Lehrer und Lehrerinnen (BSG 430.210.1),
@@ -1170,7 +1216,6 @@ Art. 83
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 Bern, 8. September 2004
-
 Im Namen des Grossen Rates
 Der Präsident: Dätwyler
 Der Staatsschreiber: Nuspliger
@@ -1187,4 +1232,15 @@ Personalgesetz, BAG 08–108 (II.), in Kraft am 1. 1. 2009
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 3.6.2010 G
-über die Universität, BAG 11–11 (II.), in Kraft am 1. 2. 2011
+über die Universität, BAG 11–11 (II.), in Kraft am 1. 2. 2011 bzw. 1. 8. 2011
+
+RRB Nr. 901/2011 (BAG 11–52)
+
+Die mit Ziffer II. 2. der Änderung vom 3. Juni 2010 des Universitätsgesetzes beschlossene Änderung des
+Gesetzes vom 8. September 2004 über die deutschsprachige Pädagogische Hochschule (PHG) tritt wie
+folgt in Kraft:
+1. Die folgenden Bestimmungen treten am 1. August 2011 in Kraft:
+Artikel 3, 5, 18, 19, 22, 27a, 29, 30, 31a, 36, 37 Absatz 1 Buchstabe c, 39 Absatz 1 Buchstabe k,
+53, 54, 55, 55a, 56, 60, 62, 66, 71.
+2. Die übrigen, nicht bereits in Kraft gesetzten geänderten Bestimmungen des PHG werden zu
+einem späteren Zeitpunkt mit separatem Beschluss in Kraft gesetzt.
