@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "817.0"
 title: "Loi portant introduction de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49028/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/49030/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9253"
 format: "pdf"
 ---
@@ -134,12 +134,13 @@ soumis à l'approbation fédérale, ceux des autres abattoirs à l'approbation d
 vétérinaire cantonal.
 3
 
-L'autorisation d'exploiter un abattoir est délivrée par le Département de
-l'Economie.
+L'autorisation d'exploiter un abattoir est délivrée par le département auquel
+est rattaché le vétérinaire cantonal.12)
 4
 
-Sous réserve du droit fédéral, le Département de l'Economie arrête les
-conditions d'exploitation liées à l'autorisation.
+Sous réserve du droit fédéral, le département auquel est rattaché le
+vétérinaire cantonal arrête les conditions d'exploitation liées à
+l'autorisation.12)
 Art. 810)
 g) Contrôle de
 l'eau potable9)
@@ -173,8 +174,8 @@ Art. 11 1 Le chimiste cantonal est placé sous la surveillance du Département
 de la Santé.
 2
 
-Le vétérinaire cantonal est placé sous la surveillance du Département de
-l’Economie.
+Le vétérinaire cantonal est placé sous la surveillance du département
+auquel est rattaché le vétérinaire cantonal.12)
 3
 
 Entraide
@@ -185,7 +186,6 @@ administrative
 Art. 12 Les autorités administratives cantonales et communales sont tenues
 de fournir tout renseignement utile requis par une autorité chargée du
 contrôle des denrées alimentaires.
-
 3
 
 817.0
@@ -417,6 +417,8 @@ Nouvelle teneur selon le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1
 Abrogé par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1er janvier 2011
 11)
 Introduit par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1er janvier 2011
+12)
+Nouvelle teneur selon le ch. I de la loi du 27 avril 2011, en vigueur depuis le 1er août 2011
 2)
 
 7
