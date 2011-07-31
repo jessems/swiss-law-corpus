@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.61"
 title: "Convention collective de travail du secteur des parcs et jardins, des pépinières et de l'arboriculture du canton de Genève"
 lang: "fr"
-version: "2010-10-01"
-source: "https://www.lexfind.ch/tolv/179175/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/179176/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31775"
 format: "pdf"
 ---
@@ -125,78 +125,131 @@ Chapitre 3
 
 Salaires et indemnités
 
-Les salaires réels de toutes les catégories professionnelles sont augmentés de 1% dès le 1 er juillet 2010.(5)
-Art. 8 (4) – Salaires (tarifs minima)
-Les salaires minimaux sont fixés comme suit dès le 1 er juillet 2010 :
+Les salaires réels et minimaux de toutes les catégories professionnelles, à l’exception des apprentis, sont augmentés de 1% dès le 1 er
+juillet 2011.(6)
+Art. 8 (6) – Salaires (tarifs minima)
+Les salaires minimaux sont fixés comme suit dès le 1 er juillet 2011 :
 
 a)
+
+b)
+
+c)
+
+d)
+
+e)
 
 Salaires horaires
 
 Salaires mensuels
 
-1re année de pratique
+1 re année de pratique
 
-28,08 F
+28,36 F
 
-5 171 F
+5 223 F
 
-2e année de pratique
+2 e année de pratique
 
-28,68 F
+28,97 F
 
-5 282 F
+5 335 F
 
-3e année de pratique
+3 e année de pratique
 
-29,04 F
+29,33 F
 
-5 353 F
+5 407 F
 
 Chef d’équipe :
 
-b) Jardinier avec CFC ou diplôme équivalent :
-1re année de pratique après l’apprentissage 24,75 F 4 555 F
-2e année de pratique après l’apprentissage 26,01 F 4 792 F
-3e année de pratique après l’apprentissage 27,02 F 4 979 F
-4e année de pratique après l’apprentissage 27,27 F 5 020 F
+Jardinier avec CFC ou diplôme équivalent :
+1 re année de pratique après l’apprentissage
 
-c) Aide-jardinier :
-1re année de pratique 23,63 F 4 353 F
-dès le 4 e mois
+25,00 F
 
-23,89 F 4 394 F
+4 601 F
 
-2e année de pratique 24,09 F 4 434 F
-3e année de pratique 24,34 F 4 484 F
-4e année de pratique 25,10 F 4 616 F
+2 e année de pratique après l’apprentissage
 
-d) Nouvelles catégories professionnelles pour autant qu’il s’agisse de l’activité prépondérante :
+26,27 F
+
+4 840 F
+
+3 e année de pratique après l’apprentissage
+
+27,29 F
+
+5 029 F
+
+4 e année de pratique après l’apprentissage
+
+27,54 F
+
+5 070 F
+
+1 re année de pratique
+
+23,87 F
+
+4 397 F
+
+Dès le 4 e mois
+
+24,13 F
+
+4 438 F
+
+2 e année de pratique
+
+24,33 F
+
+4 478 F
+
+3 e année de pratique
+
+24,58 F
+
+4 529 F
+
+4 e année de pratique
+
+25,35 F
+
+4 662 F
+
+Aide-jardinier :
+
+Nouvelles catégories professionnelles pour autant qu’il s’agisse de l’activité prépondérante :
 Chauffeur poids lourd
 
-29,29 F
+29,58 F
 
-5 393 F
+5 447 F
 
 Machiniste avec permis petites machines
 
-28,58 F
+28,87 F
 
-5 262 F
+5 315 F
 
 Paysagiste avec CFC de maçon
 
-30,40 F
+30,70 F
 
-5 595 F
+5 651 F
 
-e) Apprentis
-1re année 1 273 F
-2e année
+Apprentis :
+1 re année
+
+1 273 F
+
+2 e année
 
 1 601 F
 
-3e année
+3 e année
 
 1 949 F
 
@@ -223,8 +276,8 @@ Lorsque les rapports de travail n’ont pas duré pendant toute une année civil
 concernée.
 11.1 – Calcul
 Les prestations versées par la Caisse de compensation pour les vacances et absences justifiées ne sont pas comprises dans le calcul du salaire brut au sens de l’article 11.
-Art. 12 – Travaux spéciaux
 
+Art. 12 – Travaux spéciaux
 1. Un supplément de salaire horaire est versé pour les travaux suivants :
 – Indemnité pour les travaux exécutés dans l’eau avec des bottes
 
@@ -344,9 +397,10 @@ précédant immédiatement le cours. Une école de recrues ne peut être invoqu�
 L’article 324a CO est réservé pour les cas où le travailleur ne remplirait pas les conditions posées par cette disposition.
 Art. 18 – Allocations familiales
 Les travailleurs assujettis à la loi genevoise sur les allocations familiales ont droit aux prestations fixées par la loi et les statuts ou règlements de la caisse de compensation.
-Le versement des allocations est assuré par la caisse de compensation concernée à laquelle est obligatoirement affilié l’employeur.
 
 100%
+
+Le versement des allocations est assuré par la caisse de compensation concernée à laquelle est obligatoirement affilié l’employeur.
 
 Chapitre 5
 
@@ -427,6 +481,7 @@ professionnel, il est institué une contribution professionnelle dont le montant
 – pour l’employeur : 0,5% du salaire brut de l’ensemble des travailleurs, selon décompte AVS.
 Cette contribution est ensuite versée par l’employeur au fonds paritaire géré par la Commission paritaire professionnelle, conformément à un règlement ad hoc signé par les parties
 contractantes.
+
 Les caisses de compensation professionnelles garantissent la répartition trimestrielle des fonds recueillis, entre la Commission paritaire professionnelle et chaque syndicat reconnu,
 après déduction d’une participation aux frais d’administration.
 La Commission paritaire décide seule de l’utilisation des fonds et en assume la gestion, conformément au règlement d’application.
@@ -524,12 +579,14 @@ vigueur
 29.04.2009
 21.04.2010
 28.07.2010
+08.06.2011
 
 01.06.2008
 01.05.2009
 01.06.2009
 01.07.2010
 01.10.2010
+01.08.2011
 
 a. ad 1, 16 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -539,3 +596,4 @@ Modifications :
 3. n. : avenant au chap. 3
 4. n. : 21 bis; n.t. : 8, 27
 5. n. : chap. 3 phr. liminaire
+6. n.t. : chap. 3 phr. liminaire, 8
