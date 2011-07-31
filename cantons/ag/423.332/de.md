@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2011-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/1040/show_as_json"
+version: "2011-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/1106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Fachmittelschule
 
 (V FMS)
 
-Vom 19.05.2010 (Stand 01.05.2011)
+Vom 19.05.2010 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -210,7 +210,7 @@ beschliesst:
 
 ###### § 24 Übertritt ans Gymnasium
 
-<sup>1</sup> Schülerinnen und Schüler, welche in den Abschlussfächern einen Notendurchschnitt von mindestens 4,5 erreichen, können in die 3. Klasse des Gymnasiums übertreten.
+<sup>1</sup> Schülerinnen und Schüler, welche in den Abschlussfächern einen Notendurchschnitt von mindestens 5 erreichen, können in die 3. Klasse des Gymnasiums übertreten. \*
 
 ###### § 25 Wiederholung bei Nichtbestehen, Dispensation
 
@@ -445,12 +445,14 @@ Dr. Grünenfelder
 | 02.03.2011 | 01.05.2011 | § 41 Abs. 2 | geändert | 2011/2-03 |
 | 02.03.2011 | 01.05.2011 | § 43 Abs. 1, lit. b) | geändert | 2011/2-03 |
 | 02.03.2011 | 01.05.2011 | § 45 Abs. 2, lit. d) | geändert | 2011/2-03 |
+| 11.05.2011 | 01.08.2011 | § 24 Abs. 1 | geändert | 2011/3-33 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.05.2010 | 01.08.2010 | Erstfassung | 2010 S. 166 |
+| § 24 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-33 |
 | Titel 5.2. | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 | § 39 Abs. 1 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 | § 39 Abs. 2 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
