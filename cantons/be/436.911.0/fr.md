@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911.0"
 title: "Statut der deutschsprachigen Pädagogischen Hochschule"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/113378/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/113392/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20947"
 format: "pdf"
 ---
@@ -14,17 +14,17 @@ format: "pdf"
 
 Statuts de la Haute école pédagogique germanophone (StHEP)
 Le conseil de la Haute école pédagogique,
-vu les articles 10, alinéa 1, 13, alinéa 2, 15, alinéa 2, 16, alinéa 3, 18, alinéa 3, 29, 37, alinéa 1, lettrea, 39, alinéa 2, 40,
-alinéa 4, 44, alinéa 3, 55, alinéa 3 et 66, alinéa 1 de la loi du 8 septembre 2004 sur la Haute école pédagogique
-germanophone (LHEP) [RSB 436.91] et l’article 42, alinéa 2 de l’ordonnance du 13 avril 2005 sur la Haute école
-pédagogique germanophone (OHEP) [RSB 436.911],
+vu les articles 10, alinéa 1, 13, alinéa 2, 15, alinéa 2, 16, alinéa 3, 29, 37, alinéa 1, lettrea, 39, alinéa 2, 40, alinéa 4 et
+44, alinéa 3 de la loi du 8 septembre 2004 sur la Haute école pédagogique germanophone (LHEP) [RSB 436.91] et
+l'article 42, alinéa 2 de l'ordonnance du 13 avril 2005 sur la Haute école pédagogique germanophone (OHEP) [RSB
+436.911], [Teneur du 27. 5. 2011]
 arrête:
 1. Dispositions générales
 Art. 1
 Les présents statuts régissent, dans le cadre de la législation sur la Haute école pédagogique germanophone,
 a
 
-l’organisation de la Haute école pédagogique,
+l'organisation de la Haute école pédagogique,
 
 b
 
@@ -32,7 +32,7 @@ la participation et la codécision,
 
 c
 
-l’égalité entre l’homme et la femme,
+l'égalité entre l'homme et la femme,
 
 d
 
@@ -40,24 +40,14 @@ les institutions sociales et culturelles,
 
 e
 
-l’information sur les études,
+l'information sur les études,
 
 f
 
-la procédure d’admission,
+la procédure d'admission,
 
-g
-
-les règles disciplinaires,
-
-h
-
-les langues d’enseignement,
-
+g à ... [Abrogées le 27. 5. 2011]
 i
-
-les émoluments prélevés auprès de tiers pour des prestations de services ou des cours de formation continue.
-
 2. Organisation de la Haute école pédagogique
 2.1 Généralités
 Art. 2
@@ -99,6 +89,7 @@ f
 l’approbation de directives opérationnelles adoptées par les instituts ou par les autres unités administratives.
 
 Art. 4
+
 Etat-major du rectorat
 1 Le recteur ou la rectrice dispose d’un état-major.
 2 L’état-major du rectorat assume notamment des tâches dans les domaines suivants:
@@ -213,11 +204,11 @@ i
 
 dressant le programme complet des cours et des séminaires.
 
-2.3 Direction de l’école
-
+2.3 Direction de l'école
 Art. 7
 Règlement interne
 1 La direction de l’école se dote d’un règlement interne qui fixe notamment son mode de travail.
+
 2 Le recteur ou la rectrice peut décider d’inviter d’autres personnes à participer aux séances de la direction de l’école à
 
 titre consultatif dans des cas particuliers.
@@ -265,15 +256,15 @@ Généralités
 
 a
 
-Institut Vorschulstufe und Primarstufe (cycles préscolaire et primaire),
+Institut Vorschulstufe und Primarstufe (degrés [Teneur du 27. 5. 2011] préscolaire et primaire),
 
 b
 
-Institut Sekundarstufe I (cycle secondaire I),
+Institut Sekundarstufe I (degré [Teneur du 27. 5. 2011] secondaire I),
 
 c
 
-Institut Sekundarstufe II (cycle secondaire II),
+Institut Sekundarstufe II (degré [Teneur du 27. 5. 2011] secondaire II),
 
 d
 
@@ -394,23 +385,22 @@ Zentrum für Bildungsinformatik
 Le Zentrum für Bildungsinformatik assume notamment les tâches suivantes:
 a
 
-il conçoit, organise et coordonne le domaine des technologies de l’information et de la communication au sein
+il conçoit, organise et coordonne le domaine des technologies de l'information et de la communication au sein
 de la Haute école pédagogique;
 
 b
 
-il développe des offres de formation en ligne, des services serveurs et d’autres solutions techniques;
+il développe des offres de formation en ligne, des services serveurs et d'autres solutions techniques;
 
 c
 
-il œuvre à l’information, au conseil, à la formation et au soutien des membres de la Haute école pédagogique
-dans le domaine des technologies de l’information et de la communication.
+il œuvre à l'information, au conseil, à la formation et au soutien des membres de la Haute école pédagogique
+dans le domaine des technologies de l'information et de la communication.
 
 Art. 13
 Zentrum für Forschung und Entwicklung
 En collaboration avec la commission de la recherche et du développement, le Zentrum für Forschung und Entwicklung
 assume notamment les tâches suivantes:
-
 a
 
 il soutient les collaborateurs et les collaboratrices de la Haute école pédagogique dans la planification et
@@ -497,7 +487,6 @@ du membre de l’état-major chargé de l’égalité de l’homme et de la femm
 Art. 18
 2. Tâches
 La commission de l’égalité entre l’homme et la femme assume notamment les tâches suivantes:
-
 a
 
 elle conseille la direction de l’école sur les questions stratégiques et opérationnelles liées à la réalisation
@@ -576,10 +565,10 @@ Art. 24
 1 La commission de la recherche et du développement édicte un règlement, qui fixe en particulier la procédure de
 
 soumission des demandes ainsi que son mode de travail.
-
 2 Le règlement est approuvé par le conseil de l’école.
 
 Art. 25
+
 Commission de gestion de la qualité
 1. Composition [Teneur du 11. 11. 2009]
 1 La commission de gestion de la qualité est présidée par un membre de la direction de l’école. [Teneur du 11. 11. 2009]
@@ -661,6 +650,7 @@ ou la présidente et les autres membres. Il ou elle détermine les tâches de la
 3. Membres de la Haute école pédagogique
 3.1 Participation et codécision
 Art. 30
+
 Principe
 1 Les membres de la Haute école pédagogique participent aux décisions dans les domaines définis par la législation
 
@@ -680,7 +670,7 @@ Art. 32
 Droit d’être entendu
 Si une assemblée de la Haute école pédagogique délibère au sujet de la restructuration d’une unité administrative, les
 représentants et les représentantes de cette unité ont le droit d’être entendus.
-3.2 Egalité entre l’homme et la femme
+3.2 Egalité entre l'homme et la femme
 Art. 33
 Objectif
 1 La Haute école pédagogique s’emploie à établir dans son domaine l’égalité de fait et l’égalité des chances entre
@@ -761,41 +751,37 @@ Art. 37
 Service de conseil des hautes écoles bernoises
 Les offres du Service de conseil des hautes écoles bernoises sont mises à la disposition de tous les membres de la
 Haute école pédagogique, à l’exception des autres collaborateurs et collaboratrices.
-3.5 Procédure d’admission
+3.5 Procédures d'inscription, d'immatriculation et d'exmatriculation [Teneur du 27. 5. 2011]
 Art. 38
-Inscription préalable
-1 Quiconque souhaite étudier à la Haute école pédagogique ou changer de filière d’études doit s’inscrire au préalable
+Inscription [Teneur du 27. 5. 2011]
+1 Quiconque souhaite étudier à la Haute école pédagogique ou changer de filière d'études doit s'inscrire [Teneur du 27.
 
-dans les délais au moyen du formulaire imprimé ou électronique prévu à cet effet.
-2 Il n’est pas permis de s’inscrire au préalable pour plusieurs filières d’études.
+5. 2011] dans les délais au moyen du formulaire imprimé ou électronique prévu à cet effet.
+2 Il n'est pas permis de s'inscrire [Teneur du 27. 5. 2011] pour plusieurs filières d'études.
 
 Art. 39
-Non-admission
-Tout étudiant ou toute étudiante d’une autre haute école qui, de manière définitive, n’a pas été autorisé à poursuivre
-ses études dans une filière de formation pédagogique en raison d’un échec à un examen ou à un stage ou pour des
-motifs d’ordre disciplinaire ne peut pas être admis dans la filière correspondante de la Haute école pédagogique.
+... [Abrogé le 27. 5. 2011]
 Art. 40
 Immatriculation
-1 L’administration de la Haute école pédagogique invite les étudiants et les étudiantes préinscrits à produire les pièces
+1 L'administration de la Haute école pédagogique invite les étudiants et les étudiantes inscrits [Teneur du 27. 5. 2011] à
 
-requises pour l’immatriculation.
-2 L’administration de la Haute école pédagogique invite les étudiants et étudiantes déjà immatriculées à prolonger leur
+produire les pièces requises pour l'immatriculation.
+2 L'administration de la Haute école pédagogique invite les étudiants et étudiantes déjà immatriculées à prolonger leur
 
-immatriculation au moyen d’un formulaire de contrôle.
-3 L’immatriculation ou sa prolongation est effective après le paiement des taxes d’études.
+immatriculation au moyen d'un formulaire de contrôle.
+3 L'immatriculation ou sa prolongation est effective après le paiement des taxes d'études.
 
 Art. 41
-Octroi d’un congé
-1 Les étudiants et les étudiantes qui, pour de justes motifs, en particulier pour cause de maladie, d’accident, de
+Octroi d'un congé
+1 Les étudiants et les étudiantes qui, pour de justes motifs, en particulier pour cause de maladie, d'accident, de
 
-grossesse, de stage lié à la formation et ne s’inscrivant pas dans le programme d’études, de service militaire ou de
-service civil sont dans l’incapacité totale de suivre les cours pendant une longue période peuvent se voir octroyer un
-congé par le ou la responsable de l’institut concerné.
-2 Un congé est octroyé pour un semestre, au maximum deux fois d’affilée et au plus quatre fois.
-3 Les étudiants et les étudiantes bénéficiant d’un congé ne peuvent suivre aucune partie de l’enseignement mais sont
+grossesse, de stage lié à la formation et ne s'inscrivant pas dans le programme d'études, de service militaire ou de
+service civil sont dans l'incapacité totale de suivre les cours pendant une longue période peuvent se voir octroyer un
+congé par le ou la responsable de l'institut concerné.
+2 Un congé est octroyé pour un semestre, au maximum deux fois d'affilée et au plus quatre fois.
+3 Les étudiants et les étudiantes bénéficiant d'un congé ne peuvent suivre aucun cours, mais sont autorisés à faire
 
-autorisés à présenter des attestations s’ils remplissent toutes les autres conditions nécessaires.
-
+évaluer leurs prestations d'études s'ils remplissent toutes les conditions nécessaires pour le faire. [Teneur du 27. 5. 2011]
 Art. 42
 Exmatriculation
 1 L’exmatriculation intervient sur demande ou d’office.
@@ -819,35 +805,35 @@ a été exclu des études à la Haute école pédagogique pour des motifs discip
 
 Art. 43 [Teneur du 24. 10. 2007]
 Délais
-1 Selon la filière d’études, l’inscription préalable a lieu pour le semestre d’automne ou le semestre de printemps. Les
+1 Selon la filière d'études, l'inscription [Teneur du 27. 5. 2011] a lieu pour le semestre d'automne ou le semestre de
 
-modalités de détail sont réglées dans les règlements d’études et d’examens.
-2 L’immatriculation et la prolongation de l’immatriculation ont lieu pour un semestre.
+printemps. Les modalités de détail sont réglées dans les règlements d'études et d'examens.
+2 L'immatriculation et la prolongation de l'immatriculation ont lieu pour un semestre.
 3 Les délais à respecter sont les suivants:
 
 a
 
-au plus tard le 30 avril pour l’inscription préalable au semestre d’automne,
+au plus tard le 30 avril pour l'inscription [Teneur du 27. 5. 2011] au semestre d'automne,
 
 b
 
-au plus tard le 15 décembre pour l’inscription préalable au semestre de printemps,
+au plus tard le 15 décembre pour l'inscription [Teneur du 27. 5. 2011] au semestre de printemps,
 
 c
 
-immatriculation, prolongation de l’immatriculation, obtention d’un congé et exmatriculation pour la filière cycle
-secondaire II: au plus tard le 15 juin pour le semestre d’automne et le 15 janvier pour le semestre de
-printemps,
+immatriculation, prolongation de l'immatriculation, obtention d'un congé et exmatriculation pour la filière degré
+[Teneur du 27. 5. 2011] secondaire II: au plus tard le 15 juin pour le semestre d'automne et le 15 janvier pour le
+semestre de printemps,
 
 d
 
-immatriculation, prolongation de l’immatriculation, obtention d’un congé et exmatriculation pour les autres
-filières: au plus tard le 31 août pour le semestre d’automne et le 31 janvier pour le semestre de printemps.
+immatriculation, prolongation de l'immatriculation, obtention d'un congé et exmatriculation pour les autres
+filières: au plus tard le 31 août pour le semestre d'automne et le 31 janvier pour le semestre de printemps.
 
-4 Les demandes d’inscription préalable présentées après l’expiration du délai prévu mais avant celle du délai
+4 Les demandes d'inscription présentées après l'expiration du délai d'inscription prévu mais avant celle du délai
 
-d’immatriculation ne peuvent être acceptées que si un juste motif explique le retard.
-5 Toute autre demande qui, sans juste motif, ne respecte pas les délais indiqués à l’alinéa 3, n’est pas recevable.
+d'immatriculation ne peuvent être acceptées que si un juste motif explique le retard. [Teneur du 27. 5. 2011]
+5 Toute autre demande qui, sans juste motif, ne respecte pas les délais indiqués à l'alinéa 3, n'est pas recevable.
 
 Art. 44
 Correspondance
@@ -873,101 +859,16 @@ pédagogique ne puisse pas lui être acheminé.
 6 La direction de l’école arrête des directives concernant la présentation des dossiers d’immatriculation et des
 
 formulaires.
-3.6 Règles disciplinaires
-Art. 45
-Généralités
-1 Les règles disciplinaires de la Haute école pédagogique sont constituées des dispositions ci-dessous ainsi que d’un
-
-règlement intérieur.
-
-2 Le règlement intérieur est édicté par le recteur ou la rectrice et doit pouvoir être consulté par tout membre de la Haute
-
-école pédagogique.
-Art. 46
-Etudiants et étudiantes
-1 Dans le cadre de leurs études, les étudiants et les étudiantes sont tenus de respecter les interdictions et les
-
-prescriptions légales et le règlement intérieur et de se conformer aux consignes données par le recteur ou la rectrice,
-par la direction de l’école ou par les responsables d’instituts et les enseignants et les enseignantes.
-2 Les étudiants et les étudiantes sont tenus d’appliquer le principe de la déontologie scientifique. Il y a violation de ce
-
-principe lorsque des informations fausses sont données, que la propriété intellectuelle de tiers est lésée ou qu’une
-activité de recherche est influencée de toute autre manière contraire à la déontologie.
-3 Le recteur ou la rectrice, la direction de l’école, les responsables d’institut et les enseignants et les enseignantes sont
-
-autorisés à prendre à l’encontre des étudiants ou étudiantes fautifs les mesures nécessaires au maintien du bon
-déroulement des études. S’il le faut, le ou la responsable d’institut concerné adresse un avertissement écrit.
-4 A la demande du responsable ou de la responsable d’institut concerné, le recteur ou la rectrice peut décider d’exclure
-
-de la Haute école pédagogique les étudiants ou étudiantes qui, de manière grave ou répétée, enfreignent les règles
-disciplinaires. La poursuite judiciaire est réservée.
-5 L’exclusion prévue à l’alinéa 4 est prononcée par décision.
-
-Art. 47
-Personnel
-Les règles disciplinaires s’appliquant au personnel de la Haute école pédagogique suivent les prescriptions de la
-législation cantonale sur le personnel.
-3.7 Langues d’enseignement
+3.6 ... [Abrogé le 27. 5. 2011]
+Art. 45 à 47
+... [Abrogés le 27. 5. 2011]
+3.7 ... [Abrogé le 27. 5. 2011]
 Art. 48
-1 Pour les langues étrangères enseignées, les cours et les examens ont lieu en principe dans la langue étrangère
+... [Abrogé le 27. 5. 2011]
+4. ... [Abrogé le 27. 5. 2011]
+Art. 49 à 49b
 
-correspondante. Pour le reste, la langue d’enseignement et d’examen est l’allemand.
-2 Le ou la responsable d’institut peut autoriser une autre langue d’examen dans des cas particuliers.
-
-4. Emoluments prélevés auprès de tiers pour des prestations de services ou des cours de formation continue
-Art. 49 [Teneur du 24. 10. 2007]
-Principe [Teneur du 24. 10. 2007]
-Conformément à l’article 55 LHEP [RSB 436.91], la Haute école pédagogique prélève des émoluments couvrant la
-totalité des coûts auprès des tiers à qui elle dispense des cours de formation continue ou à qui elle fournit des
-prestations de services.
-Art. 49a [Introduit le 24. 10. 2007]
-Emoluments pour des cours de formation continue à des tiers
-Le montant des émoluments prélevés auprès de tiers pour des cours de formation continue est fixé à l’annexe 2 des
-présents statuts.
-Art. 49b [Introduit le 24. 10. 2007]
-Emoluments pour des prestations de services à des tiers
-1 Le montant des émoluments prélevés auprès de tiers pour des prestations de services est fixé à l’annexe 3 des
-
-présents statuts.
-2 Ces émoluments s’appliquent également aux prestations de services extraordinaires fournies à des membres de la
-
-Haute école pédagogique germanophone.
-3 L’émolument fixé en fonction du temps consenti est calculé comme suit d’après le temps qu’il faut au collaborateur ou
-
-à la collaboratrice de la Haute école pédagogique germanophone pour effectuer concrètement l’opération:
-a
-b
-
-classes de traitement 1 à 11
-classes de traitement 12 à 17
-
-70 francs par heure;
-90 francs par heure;
-
-c
-d
-
-classes de traitement 18 à 23
-classes de traitement 24 à 30
-
-120 francs par heure;
-170 francs par heure.
-
-4 Les émoluments fixés à l’annexe 3 comprennent les charges habituelles nécessaires à la prestation des services,
-
-telles que frais de personnel, de locaux, de matériel, des appareils et des machines ainsi que les frais postaux et
-téléphoniques. Les dépenses spéciales sont facturées en plus.
-5 Pour les opérations exigeant un nombre considérable d’heures de travail, un émolument d’un montant correspondant
-
-au plus au double du barème fixé peut être perçu.
-6 Lorsque, dans une même phase de travail, un grand nombre de prestations de services de même nature est fourni à
-
-une personne ou qu’une prestation de service est fournie à un grand nombre de personnes, l’émolument normalement
-dû pour cette prestation peut être réduit d’un quart au maximum.
-7 Si la personne assujettie à l’émolument prouve qu’elle se trouve dans l’indigence, les responsables des unités
-
-administratives peuvent, sur requête, rendre une décision prévoyant la remise partielle ou totale des émoluments visés
-à l’annexe 3.
+... [Abrogés le 27. 5. 2011]
 5. Dispositions transitoires et dispositions finales
 Art. 50
 Adoption de règlements
@@ -987,171 +888,7 @@ le chancelier: Nuspliger
 Annexe 1 [Teneur du 11. 11. 2009]
 Organigramme de la Haute école pédagogique
 
-Annexe 2 [Teneur du 11. 11. 2009]
-Emoluments prélevés auprès de tiers pour des cours de formation continue conformément à l’article 49a
-Prestation
-
-Durée ou nombre de
-crédits
-
-Taxe due, en francs
-Minimum
-
-Maximum
-
-Cours
-• Cours simple, cours
-d’approfondissement,
-exercices
-
-1 heure
-
-25.00
-
-40.00
-
-• Cours d'une journée
-
-6 heures
-
-140.00
-
-400.00
-
-• Cours d’une semaine,
-séminaire intensif
-
-30 heures
-
-600.00
-
-1000.00
-
-6 heures
-
-150.00
-
-600.00
-
-6 mois
-
-10 000.00
-
-15 000.00
-
-• Formation continue intensive 3 mois
-(modulaire)
-
-4 700.00
-
-7 500.00
-
-Colloques
-• Colloque, congrès
-Formations continues
-intensives
-• Cours d'un semestre
-
-Cursus de formation
-continue
-
-• Module appartenant à un
-cursus
-
-1 ECTS
-
-600.00
-
-900.00
-
-• Préparation d'un certificat
-
-10 ECTS
-
-5 300.00
-
-8 500.00
-
-• Préparation d'un certificat
-
-15 ECTS
-
-7 000.00
-
-10 500.00
-
-• Préparation d'un diplôme
-
-30 ECTS
-
-13 000.00
-
-19 500.00
-
-• Préparation d'un master
-
-60 ECTS
-
-24 000.00
-
-36 000.00
-
-Conseil
-• Conseil individuel
-
-45 minutes
-
-150.00
-
-• Conseil en groupe (max. 8
-participants), encadrement,
-initiation professionnelle
-
-45 minutes
-
-200.00
-(40.00 par personne pour 5
-participants)
-
-• Collège d’enseignants (9
-personnes et plus)
-
-45 minutes
-
-220.00
-(25.00 par personne)
-
-Cours de soutien
-• Cours de soutien
-
-1 leçon
-
-25.00
-
-35.00
-
-Annexe 3 [Introduite le 24. 10. 2007]
-Emoluments prélevés auprès de tiers pour des prestations de services conformément à l’article 49b
-Prestations de services
-
-Taxe due, en francs, plus TVA
-
-Renseignements fournis par écrit, expertises et autres
-démarches en dehors d’une procédure pendante
-
-Selon le temps consenti
-
-Etablissement de duplicatas
-
-100.00
-
-Attestation brevet d’enseignement
-
-50.00
-
-Autres prestations de services
-
-Selon le temps consenti
+Annexes 2 et 3 [Abrogées le 27. 5. 2011]
 
 Appendice
 19.10.2005 St
@@ -1161,3 +898,5 @@ Modifications
 ROB 07–126; en vigueur dès le 1. 1. 2008
 11.11.2009 St
 ROB 09–140; en vigueur dès le 1. 1. 2010
+27.5.2011 St
+ROB 11–61; en vigueur dès le 1. 8. 2011

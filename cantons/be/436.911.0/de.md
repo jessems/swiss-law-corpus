@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911.0"
 title: "Statut der deutschsprachigen Pädagogischen Hochschule"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/113378/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/113392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20947"
 format: "pdf"
 ---
@@ -14,11 +14,12 @@ format: "pdf"
 
 Statut der deutschsprachigen Pädagogischen Hochschule (PHSt)
 Der Schulrat der Pädagogischen Hochschule,
-gestützt auf Artikel 10 Absatz 1, 13 Absatz 2, 15 Absatz 2, 16 Absatz 3, 18 Absatz 3, 29, 37 Absatz 1
-Buchstabe a , 39 Absatz 2, 40 Absatz 4, 44 Absatz 3, 55 Absatz 3 und 66 Absatz 1 des Gesetzes vom 8.
-September 2004 über die deutschsprachige Pädagogische Hochschule (PHG) [BSG 436.91] sowie Artikel
-42 Absatz 2 der Verordnung vom 13. April 2005 über die deutschsprachige Pädagogische Hochschule
-(PHV [BSG 436.911]),
+gestützt auf Artikel 10 Absatz 1, 13 Absatz 2, 15 Absatz 2, 16 Absatz 3, 29, 37 Absatz 1 Buchstabe a, 39
+Absatz 2, 40 Absatz 4 und 44 Absatz 3 des Gesetzes vom 8. September 2004 über die deutschsprachige
+Pädagogische Hochschule (PHG) [ BSG 436.91] sowie Artikel 42 Absatz 2 der Verordnung vom 13. April
+2005 über die deutschsprachige Pädagogische Hochschule (PHV) [ BSG 436.911] , [Ingress Fassung vom
+27. 5. 2011]
+
 beschliesst:
 1. Allgemeine Bestimmungen
 Art. 1
@@ -45,20 +46,11 @@ die Studienberatung,
 
 f
 
-das Zulassungsverfahren,
+das Zulassungsverfahren.
 
-g
-
-das Disziplinarrecht,
-
-h
-
-die Unterrichtssprachen,
-
+g ... [Aufgehoben am 27. 5. 2011]
+bis
 i
-
-die Gebühren für Dienstleistungen für Dritte und Weiterbildungsangebote für Dritte.
-
 2. Organisation der Pädagogischen Hochschule
 2.1 Allgemeines
 Art. 2
@@ -217,6 +209,7 @@ i
 das Gesamtverzeichnis der Veranstaltungen erstellt.
 
 2.3 Schulleitung
+
 Art. 7
 Geschäftsordnung
 1 Die Schulleitung gibt sich eine Geschäftsordnung, welche insbesondere die Arbeitsweise regelt.
@@ -582,8 +575,8 @@ c
 Sie ist für das Controlling der Forschungs- und Entwicklungsprojekte zuständig.
 
 Art. 23
-
 3. Beschlussfähigkeit und Beschlussfassung
+
 1 Die Kommission für Forschung und Entwicklung ist beschlussfähig, wenn mindestens vier Mitglieder
 
 anwesend sind.
@@ -792,26 +785,25 @@ Art. 37
 Beratungsstelle der Berner Hochschulen
 Die Angebote der Beratungsstelle der Berner Hochschulen stehen sämtlichen Angehörigen der
 Pädagogischen Hochschule, mit Ausnahme der weiteren Mitarbeiterinnen und Mitarbeiter, zur Verfügung.
-3.5 Zulassungsverfahren
+3.5 Verfahren der Anmeldung, der Immatrikulation sowie der Exmatrikulation [Titel Fassung vom 27.
+5. 2011]
+
 Art. 38
-Voranmeldung
+Anmeldung [Fassung vom 27. 5. 2011]
 1 Wer an der Pädagogischen Hochschule studieren oder die Studienrichtung wechseln will, muss sich
 
-fristgerecht mit den dafür vorgesehenen elektronischen oder gedruckten Formularen voranmelden.
-2 Die gleichzeitige Voranmeldung für mehrere Studienrichtungen ist unzulässig.
+fristgerecht mit den dafür vorgesehenen elektronischen oder gedruckten Formularen anmelden [Fassung
+vom 27. 5. 2011].
+2 Die gleichzeitige Anmeldung [Fassung vom 27. 5. 2011] für mehrere Studienrichtungen ist unzulässig.
 
 Art. 39
-Nichtzulassung
-Wer an einer anderen Hochschule infolge Nichtbestehens von Prüfungen oder Praktika oder aus
-disziplinarischen Gründen endgültig vom Weiterstudium in einem Studiengang der Lehrerinnen- und
-Lehrerbildung ausgeschlossen worden ist, kann nicht mehr zum Studium des entsprechenden
-Studiengangs an der Pädagogischen Hochschule zugelassen werden.
+... [Aufgehoben am 27. 5. 2011]
 Art. 40
-
 Immatrikulation
-1 Die Vorangemeldeten werden durch die Verwaltung der Pädagogischen Hochschule zur Einreichung der
 
-Immatrikulationsbelege aufgefordert.
+1 Die Angemeldeten [Fassung vom 27. 5. 2011] werden durch die Verwaltung der Pädagogischen
+
+Hochschule zur Einreichung der Immatrikulationsbelege aufgefordert.
 2 Bisher immatrikulierte Studierende werden durch die Verwaltung der Pädagogischen Hochschule mittels
 
 eines Kontrollblatts zur Verlängerung der Immatrikulation aufgefordert.
@@ -855,19 +847,19 @@ worden ist.
 
 Art. 43 [Fassung vom 24. 10. 2007]
 Fristen
-1 Die Voranmeldung erfolgt je nach Studiengang für das Herbst- oder Frühjahrssemester. Die jeweiligen
+1 Die Anmeldung [Fassung vom 27. 5. 2011] erfolgt je nach Studiengang für das Herbst- oder
 
-Studien- und Prüfungsreglemente regeln das Nähere.
+Frühjahrssemester. Die jeweiligen Studien- und Prüfungsreglemente regeln das Nähere.
 2 Immatrikulation und Verlängerung der Immatrikulation erfolgen jeweils für ein Semester.
 3 Es gelten dabei folgende Fristen:
 
 a
 
-für die Voranmeldung für das Herbstsemester: 30. April;
+für die Anmeldung [Fassung vom 27. 5. 2011] für das Herbstsemester: 30. April;
 
 b
 
-für die Voranmeldung für das Frühjahrssemester: 15. Dezember;
+für die Anmeldung [Fassung vom 27. 5. 2011] für das Frühjahrssemester: 15. Dezember;
 
 c
 
@@ -881,10 +873,10 @@ für die Immatrikulation, Verlängerung der Immatrikulation, Beurlaubung und Exm
 die anderen Studiengänge: 31. August für das Herbstsemester und 31. Januar für das
 Frühjahrssemester.
 
-4 Nach Ablauf der Voranmeldefrist, jedoch vor Ablauf der Immatrikulationsfrist eingereichte
+4 Nach Ablauf der Anmeldefrist, jedoch vor Ablauf der Immatrikulationsfrist eingereichte
 
-Voranmeldungsgesuche können nur bewilligt werden, wenn für die Verspätung ein wichtiger Grund
-vorliegt.
+Anmeldungsgesuche können nur bewilligt werden, wenn für die Verspätung ein wichtiger Grund vorliegt.
+[Fassung vom 27. 5. 2011]
 5 Wird eine andere Frist gemäss Absatz 3 ohne wichtigen Grund nicht eingehalten, wird auf das
 
 entsprechende Gesuch nicht eingetreten.
@@ -914,100 +906,15 @@ Gesuchstellerinnen und Gesuchsteller bzw. die Studierenden.
 6 Die Schulleitung erlässt Richtlinien über die Gestaltung von Immatrikulationsbelegen und anderen
 
 Formularen.
-3.6 Disziplinarrecht
-Art. 45
-Allgemeines
-1 Die Disziplinarordnung der Pädagogischen Hochschule besteht aus den nachfolgenden Bestimmungen
-
-sowie einer Hausordnung.
-2 Die Hausordnung wird durch die Rektorin oder den Rektor erlassen und muss jeder oder jedem
-
-Angehörigen der Pädagogischen Hochschule zugänglich sein.
-Art. 46
-Studierende
-1 Die Studierenden haben bei Gelegenheit des Studiums die Gebote und Verbote der Rechtsordnung
-
-sowie die Hausordnung einzuhalten und die Anordnungen der Rektorin oder des Rektors, der Schulleitung
-sowie der Institutsleiterinnen oder der Institutsleiter und der Dozierenden zu befolgen.
-2 Die Studierenden haben den Grundsatz der Lauterkeit in der Wissenschaft anzuwenden. Ein Verstoss
-
-gegen den Grundsatz der Lauterkeit in der Wissenschaft liegt vor, wenn falsche Angaben gemacht
-werden, geistiges Eigentum anderer verletzt wird oder eine Forschungstätigkeit auf andere unlautere
-Weise beeinträchtigt wird.
-3 Die Rektorin oder der Rektor, die Schulleitung sowie die Institutsleiterinnen oder Institutsleiter und die
-
-Dozierenden sind ermächtigt, gegenüber fehlbaren Studierenden diejenigen Massnahmen zu ergreifen, die
-zur Aufrechterhaltung des geordneten Studienbetriebs nötig sind. Nötigenfalls erteilt die zuständige
-Institutsleiterin oder der zuständige Institutsleiter einen schriftlichen Verweis.
-4 Studierende, die schwer oder wiederholt gegen die Disziplinarordnung verstossen, können auf Antrag
-
-der zuständigen Institutsleiterin oder des zuständigen Institutsleiters von der Rektorin oder vom Rektor
-vom Studium an der Pädagogischen Hochschule ausgeschlossen werden. Die Strafverfolgung bleibt
-vorbehalten.
-5 Der Ausschluss vom Studium gemäss Absatz 4 erfolgt in Form einer Verfügung.
-
-Art. 47
-Mitarbeiterinnen und Mitarbeiter
-Das Disziplinarrecht der Mitarbeiterinnen und Mitarbeiter richtet sich nach den Vorschriften der kantonalen
-Personalgesetzgebung.
-3.7 Unterrichtssprachen
+3.6 ... [Aufgehoben am 27. 5. 2011]
+Art. 45 bis Art. 47
+... [Aufgehoben am 27. 5. 2011]
+3.7 ... [Aufgehoben am 27. 5. 2011]
 Art. 48
-1 Veranstaltungen und Prüfungen in Fremdsprachenfächern finden in der Regel in der jeweiligen
-
-Fremdsprache statt. Im Übrigen ist die Unterrichts- und Prüfungssprache Deutsch.
-
-2 Die zuständige Institutsleiterin oder der zuständige Institutsleiter kann im Einzelfall eine andere
-
-Prüfungssprache bewilligen.
-4. Gebühren für Dienstleistungen für Dritte und Weiterbildungsangebote für Dritte
-Art. 49 [Fassung vom 24. 10. 2007]
-Grundsatz
-Gemäss Artikel 55 PHG erhebt die Pädagogische Hochschule für Weiterbildungsangebote für Dritte sowie
-für Dienstleistungen für Dritte Kosten deckende Gebühren.
-Art. 49a [Eingefügt am 24. 10. 2007]
-Gebühren für Weiterbildungsangebote für Dritte
-Die einzelnen Gebühren für Weiterbildungsangebote für Dritte werden im Anhang 2 festgelegt.
-Art. 49b [Eingefügt am 24. 10. 2007]
-Gebühren für Dienstleistungen für Dritte
-1 Die einzelnen Gebühren für Angebote im Bereich Dienstleistungen für Dritte werden im Anhang 3
-
-festgelegt.
-2 Diese Gebühren gelten auch für ausserordentliche Leistungen für Angehörige der Pädagogischen
-
-Hochschule.
-3 Der Tarif nach Zeitaufwand beträgt nach dem für die konkrete Verrichtung gebotenen Aufwand für
-
-Arbeiten von Mitarbeiterinnen und Mitarbeitern der Pädagogischen Hochschule
-a
-b
-c
-d
-
-der Gehaltsklassen 1 bis 11
-der Gehaltsklassen 12 bis 17
-der Gehaltsklassen 18 bis 23
-der Gehaltsklassen 24 bis 30
-
-70 Franken pro Stunde,
-90 Franken pro Stunde,
-120 Franken pro Stunde,
-170 Franken pro Stunde.
-
-4 Die im Anhang 3 festgelegten Gebühren umfassen den für die Dienstleistungen normalerweise
-
-anfallenden Aufwand, bestehend aus Personal-, Raum-, Material-, Geräte- und Maschinenkosten sowie
-Post- und Telefongebühren. Besondere Auslagen werden zusätzlich verrechnet.
-5 Für besonders aufwändige Geschäfte kann eine Gebühr bis zum zweifachen Betrag des betreffenden
-
-Ansatzes erhoben werden.
-6 Wird für eine Person in einem Arbeitsgang eine Vielzahl gleichartiger Dienstleistungen erbracht oder
-
-wird für eine Vielzahl von Personen eine Dienstleistung in einem Arbeitsgang erbracht, so kann die für die
-einzelne Dienstleistung ordentlicherweise geschuldete Gebühr maximal um einen Viertel reduziert werden.
-7 Auf Gesuch hin können die Leiterinnen oder Leiter der Organisationseinheiten im Einzelfall mittels
-
-Verfügung von der Erhebung von Gebühren gemäss Anhang 3 ganz oder teilweise absehen, wenn die
-Gebührenpflichtigen nachweisen, dass sie bedürftig sind.
+... [Aufgehoben am 27. 5. 2011]
+4. ... [Aufgehoben am 27. 5. 2011]
+Art. 49 bis Art. 49b
+... [Aufgehoben am 27. 5. 2011]
 5. Übergangs- und Schlussbestimmungen
 Art. 50
 Erlass von Reglementen
@@ -1023,173 +930,12 @@ Vom Regierungsrat genehmigt:
 Bern, 19. Oktober 2005
 Namen des Regierungsrates
 Der Präsident: Annoni
-
 Der Staatsschreiber: Nuspliger
-Anhang 1
+Anhang 1 [Fassung vom 11. 11. 2009]
 Organigramm der Pädagogischen Hochschule
 
-Anhang 2 [Fassung vom 11. 11. 2009]
-Gebühren für Weiterbildungsangebote für Dritte gemäss Artikel 49a
-Angebote
-
-Dauer bzw.
-Umfang
-
-Gebühren in Franken
-Minimalgebühr
-
-Maximalgebühr
-
-Kursangebote
-• Kurzkurs, Vertiefungskurs,
-Training
-
-1 Stunde
-
-25.00
-
-40.00
-
-• Tageskurs
-
-6 Stunden
-
-140.00
-
-400.00
-
-• Wochenkurs/Kompaktseminar 30 Stunden
-
-600.00
-
-1 00.00
-
-6 Stunden
-
-150.00
-
-600.00
-
-• Semesterkurs
-
-6 Monate
-
-10 000.00
-
-15 000.00
-
-• Modulare
-Intensivweiterbildung
-
-3 Monate
-
-4 700.00
-
-7 500.00
-
-• Modul in Lehrgang
-
-1 ECTS
-
-600.00
-
-900.00
-
-• Zertifikatslehrgang
-
-10 ECTS
-
-5 300.00
-
-8 500.00
-
-• Zertifikatslehrgang
-
-15 ECTS
-
-7 000.00
-
-10 500.00
-
-• Diplomlehrgang
-
-30 ECTS
-
-13 000.00
-
-19 500.00
-
-• Masterlehrgang
-
-60 ECTS
-
-24 000.00
-
-36 000.00
-
-Tagungen
-• Tagung/Kongress
-Intensivweiterbildungen
-
-Weiterbildungslehrgänge
-
-Beratungen
-• Individuelle Beratung
-
-45 Minuten
-
-150.00
-
-• Beratung von Gruppen bis 8
-Teilnehmende,
-Praxisbegleitung
-Berufseinführung
-
-45 Minuten
-
-200.00
-(40.00 pro Person bei 5
-Teilnehmenden)
-
-• Kollegium (ab 9 Personen)
-
-45 Minuten
-
-220.00
-(25.00 pro Person)
-
-Unterstützungskurse
-• Unterstützungskurse
-
-1 Lektion
-
-25.00
-
-35.00
-
-Anhang 3 [Eingefügt am 24. 10. 2007]
-Gebühren für Dienstleistungen für Dritte gemäss Artikel 49b
-Leistungen
-
-Gebühren in Franken, zuzüglich Mehrwertsteuer
-
-Schriftliche Auskünfte, Gutachten und Ähnliches
-ausserhalb hängiger Verfahren
-
-nach Zeitaufwand
-
-Erstellen von Duplikaten
-
-100.00
-
-Bestätigung Lehrpatent
-
-50.00
-
-Alle weiteren Dienstleistungen
-
-nach Zeitaufwand
-
+Anhang 2 [Aufgehoben am 27. 5. 2011]
+Anhang 3 [Aufgehoben am 27. 5. 2011]
 Anhang 4
 19.10.2005 St
 BAG 05–121, in Kraft am 1. 9. 2005
@@ -1198,3 +944,5 @@ BAG 05–121, in Kraft am 1. 9. 2005
 BAG 07–126, in Kraft am 1. 1. 2008
 11.11.2009 St
 BAG 09–140, in Kraft am 1. 1. 2010
+27.5.2011 St
+BAG 11–61, in Kraft am 1. 8. 2011
