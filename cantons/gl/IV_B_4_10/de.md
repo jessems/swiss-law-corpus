@@ -3,234 +3,269 @@ jurisdiction: "GL"
 number: "IV B/4/10"
 title: "Promotionsreglement für die Unter-, Mittel- und Oberstufe des Gymnasiums der Kantonsschule"
 lang: "de"
-version: "2008-08-11"
-source: "https://www.lexfind.ch/tolv/34997/de"
+version: "2011-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/10/versions/1027/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7046"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Glarus
-2002
-
 IV B/4/10
 
-Promotionsreglement für die Unter-, Mittel- und
-Oberstufe des Gymnasiums der Kantonsschule
-(Vom 16. September 1996)
+Promotionsreglement für die Unter-, Mittel- und Oberstufe des Gymnasiums der Kantonsschule
+
+Vom 16.09.1996 (Stand 01.08.2011)
 
 Der Regierungsrat,
-gestützt auf die Schulordnung der Kantonsschule1),
+
+gestützt auf die Schulordnung der Kantonsschule[^1],
+
 erlässt folgendes Reglement:
 
-1. Allgemeines
-Art. 1
-Geltungsbereich
-Die folgenden Bestimmungen gelten für alle in die Kantonsschule aufgenommenen Lernenden der Unter-, Mittel- und Oberstufe des Gymnasiums.
-Art. 2 *
-Zeugnisse und Zwischenberichte
-1
+# 1. Allgemeines
 
-Die Lernenden der 1. bis 3. Klassen erhalten auf Ende des Semesters
-ein Zeugnis, welches über die Leistungen im abgelaufenen Semester
-Aufschluss gibt.
-2 Die Lernenden der 4. bis 6. Klassen erhalten auf Ende des ersten Semesters schriftliche Zwischenberichte (Noten) und auf Ende des Schuljahres ein
-Jahreszeugnis, welches über die Leistungen im abgelaufenen Schuljahr
-Aufschluss gibt.
-3 In besonderen Fällen, wie längere Abwesenheit infolge Krankheit oder
-Urlaub, kann von der Abgabe eines Zeugnisses oder Zwischenberichtes
-abgesehen werden. Hierüber entscheidet die Schulleitung.
-Art. 3 *
-Notengebung
-1
+###### Art. 1 Geltungsbereich
 
-Die Leistungen werden in ganzen oder halben Noten mit folgender Bedeutung bewertet: 6 = sehr gut, 5 = gut, 4 = genügend, 3 = ungenügend,
-2 = schwach, 1 = sehr schwach.
-2
-In den Fächern, die nicht für die Promotion zählen, kann an Stelle der Note
-im Zeugnis «besucht» eingetragen werden.
+<sup>1</sup> Die folgenden Bestimmungen gelten für alle in die Kantonsschule aufgenommenen Lernenden der Unter-, Mittel- und Oberstufe des Gymnasiums.
 
-1)
+###### Art. 2 Zeugnisse und Zwischenberichte
 
-GS IV B/4/2
+<sup>1</sup> Die Lernenden der 1. bis 3. Klassen erhalten auf Ende des Semesters ein Zeugnis, welches über die Leistungen im abgelaufenen Semester Aufschluss gibt. \*
 
-3. 7. 2008 – 33
+<sup>2</sup> Die Lernenden der 4. bis 6. Klassen erhalten auf Ende des ersten Semesters schriftliche Zwischenberichte (Noten) und auf Ende des Schuljahres ein Jahreszeugnis, welches über die Leistungen im abgelaufenen Schuljahr Aufschluss gibt. \*
 
-1
+<sup>3</sup> In besonderen Fällen, wie längere Abwesenheit infolge Krankheit oder Urlaub, kann von der Abgabe eines Zeugnisses oder Zwischenberichtes abgesehen werden. Hierüber entscheidet die Schulleitung. \*
 
-IV B/4/10
+###### Art. 3 Notengebung
 
-Gymnasium – Promotionsreglement
+<sup>1</sup> Die Leistungen werden in ganzen oder halben Noten mit folgender Bedeutung bewertet: 6 = sehr gut, 5 = gut, 4 = genügend, 3 = ungenügend, 2 = schwach, 1 = sehr schwach.
 
-2. Promotionsentscheide
-Art. 4 *
-Massgebende Fächer
-1
-Für die Promotionen sind die folgenden Fächer massgebend, soweit sie
-gemäss Stundentafel besucht werden mussten:
-Unterstufe
-1. Deutsch
-2. Französisch
-3. Englisch
-4. Mathematik
-5. Physik
-6. Biologie
-7. Geschichte
-8. Geografie
-9. Musik
-10. Bildnerisches Gestalten
-11. Kultur und Sprache der Antike
-12. Naturwissenschaftlicher Projektunterricht
-(eingeschlossen die Note der Informatik)
-3. bis 5. Klasse 1. Deutsch
-2. Französisch
-3. Englisch oder Griechisch
-4. Mathematik
-5. Physik
-6. Biologie
-7. Chemie
-8. Geschichte
-9. Geografie
-10. Musik
-11. Bildnerisches Gestalten
-12. Wirtschaft und Recht
-13. Schwerpunktfach
-14. Ergänzungsfach
-2 . . . . . .**
-Art. 5 *
-Promotionsbedingungen
-Für die Promotion der 1. bis 5. Klasse sind alle massgebenden Fächer wirksam, die in der entsprechenden Periode unterrichtet wurden, wobei
-a. die doppelte Summe aller Notenabweichungen von 4 nach unten nicht
-grösser sein darf als die Summe aller Notenabweichungen von 4 nach
-oben; und
-b. nicht mehr als vier Noten unter 4 erteilt werden.
-** Aufgehoben RR 3. Juli 2008 per 11. August 2008
+<sup>2</sup> In den Fächern, die nicht für die Promotion zählen, kann an Stelle der Note im Zeugnis «besucht» eingetragen werden. \*
 
-2
+# 2. Promotionsentscheide
 
-Gymnasium – Promotionsreglement
+###### Art. 4 Massgebende Fächer
 
-IV B/4/10
+<sup>1</sup> Für die Promotionen sind die folgenden Fächer massgebend, soweit sie gemäss Stundentafel besucht werden mussten: \*
 
-Art. 6 *
-Promotionsrhythmus
-1 Die Promotionen fallen für die 1. bis 3. Klassen auf die Zeugnistermine
+- a. \* Unterstufe
+  -  Deutsch
+  -  Französisch
+  -  Englisch
+  -  Mathematik
+  -  Physik
+  -  Biologie
+  -  Geschichte
+  -  Geografie
+  -  Musik
+  -  Bildnerisches Gestalten
+  -  Kultur und Sprache der Antike
+  -  Naturwissenschaftlicher Projektunterricht (eingeschlossen die Note der Informatik)
+- b. 3. bis 5. Klasse
+  -  Deutsch
+  -  Französisch
+  -  Englisch oder Latein
+  -  Mathematik
+  -  Physik
+  -  Biologie
+  -  Chemie
+  -  Geschichte und Staatskunde
+  -  Geografie
+  -  Musik
+  -  Bildnerisches Gestalten
+  -  Wirtschaft und Recht
+  -  Methodikunterricht
+  -  Schwerpunktfach
+  -  Ergänzungsfach
 
-(Semesterende); für die 4. und 5. Klassen auf das Ende des Schuljahres; für
-die 6. Klasse gibt es aufgrund der Zeugnisse keine Promotionsentscheide.
-2 Lernende der 1. bis 3. Klassen, die die Promotionsbedingungen nicht
-erfüllen, werden ins Provisorium versetzt.
-3 Erfüllen provisorisch promovierte Lernende am Ende der nächsten Zeugnisperiode die Promotionsbedingungen nicht, so werden sie nicht promoviert.
-4 Wenn die Promotionsbedingungen am Ende der 2. bis 5. Klassen nicht
-erfüllt sind, erfolgt direkte Nichtpromotion.
-5 . . . . . .**
-Art. 7 *
-Repetition
-1
+<sup>2</sup> … \*
 
-Nicht promovierte Lernende können die vorhergehende Klasse wiederholen und werden dort definitiv aufgenommen.
-2 Auf der Unterstufe bzw. von der 3. bis 6. Klasse darf höchstens je einmal
-repetiert werden. Das 9. Schuljahr kann nicht dreimal absolviert werden.
-3 Eine Wiederholung im Anschluss an eine nicht bestandene Maturitätsprüfung zählt nicht als Repetition im Sinne von Absatz 2.
-4 Wird bei der Repetition einer Klasse der Mittel- oder Oberstufe das
-bisherige Schwerpunkt- oder Ergänzungsfach nicht angeboten, so muss ein
-neues Schwerpunkt- oder Ergänzungsfach gewählt und nachgearbeitet
-werden.
-Art. 8
-Entscheidungsinstanz
-1
+###### Art. 5 \* Promotionsbedingungen
 
-Über die Promotionen entscheidet der Klassenkonvent.
+<sup>1</sup> Für die Promotion der 1. bis 5. Klasse sind alle massgebenden Fächer wirksam, die in der entsprechenden Periode unterrichtet wurden, wobei
 
-2 Bei Vorliegen besonderer Umstände kann der Klassenkonvent zugunsten
+- a. die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser sein darf als die Summe aller Notenabweichungen von 4 nach oben; und
+- b. nicht mehr als vier Noten unter 4 erteilt werden.
 
-der Lernenden von den Vorschriften der Artikel 5, 6 und 7 abweichen.
+###### Art. 6 Promotionsrhythmus
 
-3. Besonderes
-Art. 9
-Wahlfächerwechsel
-1 Während der dritten Klasse kann ein Wechsel des Schwerpunktfachs auf
+<sup>1</sup> Die Promotionen fallen für die 1. bis 3. Klassen auf die Zeugnistermine (Semesterende); für die 4. und 5. Klassen auf das Ende des Schuljahres; für die 6. Klasse gibt es aufgrund der Zeugnisse keine Promotionsentscheide. \*
 
-ein schriftliches, begründetes Gesuch hin durch die Schulleitung bewilligt
-werden.
-** Aufgehoben RR 3. Juli 2008 per 11. August 2008
+<sup>2</sup> Lernende der 1. bis 3. Klassen, die die Promotionsbedingungen nicht erfüllen, werden ins Provisorium versetzt. \*
 
-3. 7. 2008 – 33
+<sup>3</sup> Erfüllen provisorisch promovierte Lernende am Ende der nächsten Zeugnisperiode die Promotionsbedingungen nicht, so werden sie nicht promoviert.
 
-3
+<sup>4</sup> Wenn die Promotionsbedingungen am Ende der 2. bis 5. Klassen nicht erfüllt sind, erfolgt direkte Nichtpromotion. \*
 
-IV B/4/10
+<sup>5</sup> … \*
 
-Gymnasium – Promotionsreglement
+###### Art. 7 \* Repetition
 
-2 Nach der dritten Klasse ist ein Wechsel des Schwerpunktfachs unzulässig,
+<sup>1</sup> Nicht promovierte Lernende können die vorhergehende Klasse wiederholen und werden dort definitiv aufgenommen.
 
-es sei denn, er werde durch eine Repetition erzwungen.
-3 Ergänzungs- und weiteres Wahlfach können nur infolge einer Repetition
+<sup>2</sup> Auf der Unterstufe bzw. von der 3. bis 6. Klasse darf höchstens je einmal repetiert werden. Das 11. Schuljahr kann nicht dreimal absolviert werden. \*
 
-gewechselt werden.
-Art. 10
-Abwesenheit
-1 Lernende,
+<sup>3</sup> Eine Wiederholung im Anschluss an eine nicht bestandene Maturitätsprüfung zählt nicht als Repetition im Sinne von Absatz 2.
 
-die drei bis sechs Monate von der Schule abwesend sind,
-treten bei der Rückkehr mit bisherigem Promotionsstand wieder in die
-gleiche Klasse ein.
-2
-Lernende, die mehr als sechs Monate von der Schule abwesend sind,
-treten bei der Rückkehr definitiv in die nächstuntere Klasse ein.
-3 Die Rückkehr muss spätestens ein Jahr vor der Maturität erfolgen.
-4 Bei Vorliegen besonderer Umstände kann der Klassenkonvent der
-ursprünglichen Klasse von den Bestimmungen des Absatzes 2 abweichen.
-Art. 11
-Weitere Fälle
-In allen übrigen Fällen entscheidet die Schulleitung.
-Art. 12
-Berichterstattung
-Dem Kantonsschulrat ist schriftlich über die Promotionsentscheide, über
-Wechsel des Schwerpunktfachs oder über mehrmonatige Abwesenheit
-Bericht zu erstatten.
+<sup>4</sup> Wird bei der Repetition einer Klasse der Mittel- oder Oberstufe das bisherige Wahlangebot nicht durchgeführt, so muss ein neues Wahlfach gewählt und nachgearbeitet werden. \*
 
-4. Schlussbestimmungen
-Art. 13
-Rechtsschutz
-Der Rechtsschutz gegen Entscheide, die gestützt auf dieses Reglement
-gefällt wurden, richtet sich nach der Schulordnung der Kantonsschule.
-Art. 14
-Inkrafttreten; Aufhebung bisherigen Rechts
-Dieses Reglement tritt auf den 12. August 1996 in Kraft und ersetzt alle
-bisher gültigen Vorschriften, insbesondere das Promotionsreglement vom
-14. November 1989 für die Maturitätsabteilungen der Kantonsschule.
-4
+###### Art. 8 Entscheidungsinstanz
 
-Gymnasium – Promotionsreglement
+<sup>1</sup> Über die Promotionen entscheidet der Klassenkonvent.
 
-IV B/4/10
+<sup>2</sup> Bei Vorliegen besonderer Umstände kann der Klassenkonvent zugunsten der Lernenden von den Vorschriften der Artikel 5, 6 und 7 abweichen.
 
-Art. 15 *
-Übergangsbestimmung zur Änderung vom 3. Juli 2008
-1 Die Änderung von Artikel 4 gilt nicht für Lernende, welche im Schuljahr
-2008/2009 die Unterstufe oder im Schuljahr 2009/2010 die zweite Klasse
-besuchen.
-2 Die Änderung von Artikel 6 gilt nicht für Lernende, welche im Schuljahr
-2008/2009 die Oberstufe oder im Schuljahr 2009/2010 die sechste Klasse
-besuchen.
+# 3. Besonderes
 
-Änderungen des Reglementes:
-RR 15. Mai 2001 (SBE 8. Bd. Heft 2 S. 87)
-Art. 2 Abs. 1, (2) und 3 (n), (4 Abs. 1), (5 Abs. 1, 2 [+], Abs. 3 bisher zu
-Abs. 2), 6 Abs. 1, 2 und 4, 7, (15 [+]) in Kraft ab 14. August 2001
-RR 21. Mai 2002 (SBE 8. Bd. Heft 5 S. 273)
-Art. (4 Abs. 1 Unterstufe Ziff. 3 [n], Ziff. 3 –10 bisher zu Ziff. 4 –11) in
-Kraft ab 1. August 2002
-RR 6. Juli 2006
-(SBE 10. Bd. Heft 3 S. 128)
-Art. (2 Abs. 2), 4 Abs. 1 3. bis 5. Klasse Ziff. 12 (n), Ziff. 12 und 13
-bisher zu Ziff. 13 und 14 in Kraft ab 1. August 2006
-RR 3. Juli 2008
-(SBE 11. Bd. Heft 1 S. 1)
-Art. 2 Abs. 2, 3 Abs. 2, 4 Abs. 1 Unterstufe und Abs. 2 (+), 5, 6 Abs.
-5 (+), 15 in Kraft ab 11. August 2008
+###### Art. 9 Wahlfächerwechsel
 
-1. 7. 2009 – 34
+<sup>1</sup> Ein Wechsel des Grundlagenfachs Latein zu Englisch kann während der 3. und 4. Klasse auf ein schriftliches, begründetes Gesuch hin durch die Schulleitung jeweils auf Ende eines Semesters bewilligt werden.
 
-5
+<sup>2</sup> Am Ende des ersten Semesters der 4. Klasse kann ein Wechsel des Schwerpunktfaches auf ein schriftliches, begründetes Gesuch hin durch die Schulleitung bewilligt werden.
+
+<sup>3</sup> Nach der 4. Klasse ist ein Wechsel des Schwerpunktfachs unzulässig, es sei denn, er werde durch eine Repetition erzwungen.
+
+<sup>4</sup> Ergänzungs- und Integrationsfach können nur infolge einer Repetition gewechselt werden.
+
+###### Art. 10 Abwesenheit
+
+<sup>1</sup> Lernende, die drei bis sechs Monate von der Schule abwesend sind, treten bei der Rückkehr mit bisherigem Promotionsstand wieder in die gleiche Klasse ein.
+
+<sup>2</sup> Lernende, die mehr als sechs Monate von der Schule abwesend sind, treten bei der Rückkehr definitiv in die nächstuntere Klasse ein.
+
+<sup>3</sup> Die Rückkehr muss spätestens ein Jahr vor der Maturität erfolgen.
+
+<sup>4</sup> Bei Vorliegen besonderer Umstände kann der Klassenkonvent der ursprünglichen Klasse von den Bestimmungen des Absatzes 2 abweichen.
+
+###### Art. 11 Weitere Fälle
+
+<sup>1</sup> In allen übrigen Fällen entscheidet die Schulleitung.
+
+###### Art. 12 Berichterstattung
+
+<sup>1</sup> Dem Kantonsschulrat ist schriftlich über die Promotionsentscheide, über Wechsel des Schwerpunktfachs oder über mehrmonatige Abwesenheit Bericht zu erstatten.
+
+# 4. Schlussbestimmungen
+
+###### Art. 13 Rechtsschutz
+
+<sup>1</sup> Der Rechtsschutz gegen Entscheide, die gestützt auf dieses Reglement gefällt wurden, richtet sich nach der Schulordnung der Kantonsschule.
+
+###### Art. 14 Inkrafttreten; Aufhebung bisherigen Rechts
+
+<sup>1</sup> Dieses Reglement tritt auf den 12. August 1996 in Kraft und ersetzt alle bisher gültigen Vorschriften, insbesondere das Promotionsreglement vom 14. November 1989 für die Maturitätsabteilungen der Kantonsschule.
+
+###### Art. 15 \* Übergangsbestimmung zur Änderung vom 28. Juni 2011
+
+<sup>1</sup> Die Änderung von Artikel 4, 7 und 9 gilt nicht für Lernende, welche im Schuljahr 2011/12 die 4. oder 5. Klasse besuchen. Für Lernende, die in eine andere Klasse wechseln, gilt das für diese Stufe massgebende Reglement. Über die Modalitäten entscheidet die Schulleitung.
+
+SBE VI/4 303
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 16.09.1996 | 12.08.1996 | Erlass | Erstfassung | SBE VI/4 303 |
+| 15.05.2001 | 14.08.2001 | Art. 2 Abs. 1 | geändert | SBE VIII/2 87 |
+| 15.05.2001 | 14.08.2001 | Art. 2 Abs. 2 | geändert | SBE VIII/2 87 |
+| 15.05.2001 | 14.08.2001 | Art. 2 Abs. 3 | eingefügt | SBE VIII/2 87 |
+| 15.05.2001 | 14.08.2001 | Art. 4 Abs. 1 | geändert | SBE VIII/2 87 |
+| 15.05.2001 | 14.08.2001 | Art. 5 | totalrevidiert | SBE VIII/2 87 |
+| 15.05.2001 | 14.08.2001 | Art. 6 Abs. 1 | geändert | SBE VIII/2 87 |
+| 15.05.2001 | 14.08.2001 | Art. 6 Abs. 2 | geändert | SBE VIII/2 87 |
+| 15.05.2001 | 14.08.2001 | Art. 6 Abs. 4 | geändert | SBE VIII/2 87 |
+| 15.05.2001 | 14.08.2001 | Art. 7 | totalrevidiert | SBE VIII/2 87 |
+| 15.05.2001 | 14.08.2011 | Art. 15 | aufgehoben | SBE VIII/2 87 |
+| 21.05.2002 | 01.08.2002 | Art. 4 Abs. 1, a., 3. | geändert | SBE VIII/5 273 |
+| 21.05.2002 | 01.08.2002 | Art. 4 Abs. 1, a., 4. | geändert | SBE VIII/5 273 |
+| 21.05.2002 | 01.08.2002 | Art. 4 Abs. 1, a., 5. | geändert | SBE VIII/5 273 |
+| 21.05.2002 | 01.08.2002 | Art. 4 Abs. 1, a., 6. | geändert | SBE VIII/5 273 |
+| 21.05.2002 | 01.08.2002 | Art. 4 Abs. 1, a., 7. | geändert | SBE VIII/5 273 |
+| 21.05.2002 | 01.08.2002 | Art. 4 Abs. 1, a., 8. | geändert | SBE VIII/5 273 |
+| 21.05.2002 | 01.08.2002 | Art. 4 Abs. 1, a., 9. | geändert | SBE VIII/5 273 |
+| 21.05.2002 | 01.08.2002 | Art. 4 Abs. 1, a., 10. | geändert | SBE VIII/5 273 |
+| 21.05.2002 | 01.08.2002 | Art. 4 Abs. 1, a., 11. | eingefügt | SBE VIII/5 273 |
+| 21.05.2002 | 01.08.2002 | Art. 4 Abs. 1, a., 11. | geändert | SBE VIII/5 273 |
+| 06.07.2006 | 01.08.2006 | Art. 2 Abs. 2 | geändert | SBE X/3 128 |
+| 06.07.2006 | 01.08.2006 | Art. 4 Abs. 1, b., 12. | geändert | SBE X/3 128 |
+| 06.07.2006 | 01.08.2006 | Art. 4 Abs. 1, b., 13. | geändert | SBE X/3 128 |
+| 06.07.2006 | 01.08.2006 | Art. 4 Abs. 1, b., 14. | eingefügt | SBE X/3 128 |
+| 03.07.2008 | 11.08.2008 | Art. 2 Abs. 2 | geändert | SBE XI/1 1 |
+| 03.07.2008 | 11.08.2008 | Art. 3 Abs. 2 | geändert | SBE XI/1 1 |
+| 03.07.2008 | 11.08.2008 | Art. 4 Abs. 1, a. | geändert | SBE XI/1 1 |
+| 03.07.2008 | 11.08.2008 | Art. 4 Abs. 1, a., 4. | geändert | SBE XI/1 1 |
+| 03.07.2008 | 11.08.2008 | Art. 4 Abs. 1, a., 5. | geändert | SBE XI/1 1 |
+| 03.07.2008 | 11.08.2008 | Art. 4 Abs. 1, a., 6. | geändert | SBE XI/1 1 |
+| 03.07.2008 | 11.08.2008 | Art. 4 Abs. 1, a., 7. | geändert | SBE XI/1 1 |
+| 03.07.2008 | 11.08.2008 | Art. 4 Abs. 1, a., 8. | geändert | SBE XI/1 1 |
+| 03.07.2008 | 11.08.2008 | Art. 4 Abs. 1, a., 9. | geändert | SBE XI/1 1 |
+| 03.07.2008 | 11.08.2008 | Art. 4 Abs. 1, a., 10. | geändert | SBE XI/1 1 |
+| 03.07.2008 | 11.08.2008 | Art. 4 Abs. 1, a., 11. | geändert | SBE XI/1 1 |
+| 03.07.2008 | 11.08.2008 | Art. 4 Abs. 1, a., 12. | eingefügt | SBE XI/1 1 |
+| 03.07.2008 | 11.08.2008 | Art. 4 Abs. 2 | aufgehoben | SBE XI/1 1 |
+| 03.07.2008 | 11.08.2008 | Art. 5 | totalrevidiert | SBE XI/1 1 |
+| 03.07.2008 | 11.08.2008 | Art. 6 Abs. 5 | aufgehoben | SBE XI/1 1 |
+| 03.07.2008 | 11.08.2008 | Art. 15 | eingefügt | SBE XI/1 1 |
+| 28.06.2011 | 01.08.2011 | Art. 4 Abs. 1, b., 3. | geändert | SBE XII/2 146 |
+| 28.06.2011 | 01.08.2011 | Art. 4 Abs. 1, b., 8. | geändert | SBE XII/2 146 |
+| 28.06.2011 | 01.08.2011 | Art. 4 Abs. 1, b., 13. | geändert | SBE XII/2 146 |
+| 28.06.2011 | 01.08.2011 | Art. 4 Abs. 1, b., 14. | geändert | SBE XII/2 146 |
+| 28.06.2011 | 01.08.2011 | Art. 4 Abs. 1, b., 15. | eingefügt | SBE XII/2 146 |
+| 28.06.2011 | 01.08.2011 | Art. 7 Abs. 2 | geändert | SBE XII/2 146 |
+| 28.06.2011 | 01.08.2011 | Art. 7 Abs. 4 | geändert | SBE XII/2 146 |
+| 28.06.2011 | 01.08.2011 | Art. 15 | totalrevidiert | SBE XII/2 146 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.09.1996 | 12.08.1996 | Erstfassung | SBE VI/4 303 |
+| Art. 2 Abs. 1 | 15.05.2001 | 14.08.2001 | geändert | SBE VIII/2 87 |
+| Art. 2 Abs. 2 | 15.05.2001 | 14.08.2001 | geändert | SBE VIII/2 87 |
+| Art. 2 Abs. 2 | 06.07.2006 | 01.08.2006 | geändert | SBE X/3 128 |
+| Art. 2 Abs. 2 | 03.07.2008 | 11.08.2008 | geändert | SBE XI/1 1 |
+| Art. 2 Abs. 3 | 15.05.2001 | 14.08.2001 | eingefügt | SBE VIII/2 87 |
+| Art. 3 Abs. 2 | 03.07.2008 | 11.08.2008 | geändert | SBE XI/1 1 |
+| Art. 4 Abs. 1 | 15.05.2001 | 14.08.2001 | geändert | SBE VIII/2 87 |
+| Art. 4 Abs. 1, a. | 03.07.2008 | 11.08.2008 | geändert | SBE XI/1 1 |
+| Art. 4 Abs. 1, a., 3. | 21.05.2002 | 01.08.2002 | geändert | SBE VIII/5 273 |
+| Art. 4 Abs. 1, a., 4. | 21.05.2002 | 01.08.2002 | geändert | SBE VIII/5 273 |
+| Art. 4 Abs. 1, a., 4. | 03.07.2008 | 11.08.2008 | geändert | SBE XI/1 1 |
+| Art. 4 Abs. 1, a., 5. | 21.05.2002 | 01.08.2002 | geändert | SBE VIII/5 273 |
+| Art. 4 Abs. 1, a., 5. | 03.07.2008 | 11.08.2008 | geändert | SBE XI/1 1 |
+| Art. 4 Abs. 1, a., 6. | 21.05.2002 | 01.08.2002 | geändert | SBE VIII/5 273 |
+| Art. 4 Abs. 1, a., 6. | 03.07.2008 | 11.08.2008 | geändert | SBE XI/1 1 |
+| Art. 4 Abs. 1, a., 7. | 21.05.2002 | 01.08.2002 | geändert | SBE VIII/5 273 |
+| Art. 4 Abs. 1, a., 7. | 03.07.2008 | 11.08.2008 | geändert | SBE XI/1 1 |
+| Art. 4 Abs. 1, a., 8. | 21.05.2002 | 01.08.2002 | geändert | SBE VIII/5 273 |
+| Art. 4 Abs. 1, a., 8. | 03.07.2008 | 11.08.2008 | geändert | SBE XI/1 1 |
+| Art. 4 Abs. 1, a., 9. | 21.05.2002 | 01.08.2002 | geändert | SBE VIII/5 273 |
+| Art. 4 Abs. 1, a., 9. | 03.07.2008 | 11.08.2008 | geändert | SBE XI/1 1 |
+| Art. 4 Abs. 1, a., 10. | 21.05.2002 | 01.08.2002 | geändert | SBE VIII/5 273 |
+| Art. 4 Abs. 1, a., 10. | 03.07.2008 | 11.08.2008 | geändert | SBE XI/1 1 |
+| Art. 4 Abs. 1, a., 11. | 21.05.2002 | 01.08.2002 | eingefügt | SBE VIII/5 273 |
+| Art. 4 Abs. 1, a., 11. | 21.05.2002 | 01.08.2002 | geändert | SBE VIII/5 273 |
+| Art. 4 Abs. 1, a., 11. | 03.07.2008 | 11.08.2008 | geändert | SBE XI/1 1 |
+| Art. 4 Abs. 1, a., 12. | 03.07.2008 | 11.08.2008 | eingefügt | SBE XI/1 1 |
+| Art. 4 Abs. 1, b., 3. | 28.06.2011 | 01.08.2011 | geändert | SBE XII/2 146 |
+| Art. 4 Abs. 1, b., 8. | 28.06.2011 | 01.08.2011 | geändert | SBE XII/2 146 |
+| Art. 4 Abs. 1, b., 12. | 06.07.2006 | 01.08.2006 | geändert | SBE X/3 128 |
+| Art. 4 Abs. 1, b., 13. | 06.07.2006 | 01.08.2006 | geändert | SBE X/3 128 |
+| Art. 4 Abs. 1, b., 13. | 28.06.2011 | 01.08.2011 | geändert | SBE XII/2 146 |
+| Art. 4 Abs. 1, b., 14. | 06.07.2006 | 01.08.2006 | eingefügt | SBE X/3 128 |
+| Art. 4 Abs. 1, b., 14. | 28.06.2011 | 01.08.2011 | geändert | SBE XII/2 146 |
+| Art. 4 Abs. 1, b., 15. | 28.06.2011 | 01.08.2011 | eingefügt | SBE XII/2 146 |
+| Art. 4 Abs. 2 | 03.07.2008 | 11.08.2008 | aufgehoben | SBE XI/1 1 |
+| Art. 5 | 15.05.2001 | 14.08.2001 | totalrevidiert | SBE VIII/2 87 |
+| Art. 5 | 03.07.2008 | 11.08.2008 | totalrevidiert | SBE XI/1 1 |
+| Art. 6 Abs. 1 | 15.05.2001 | 14.08.2001 | geändert | SBE VIII/2 87 |
+| Art. 6 Abs. 2 | 15.05.2001 | 14.08.2001 | geändert | SBE VIII/2 87 |
+| Art. 6 Abs. 4 | 15.05.2001 | 14.08.2001 | geändert | SBE VIII/2 87 |
+| Art. 6 Abs. 5 | 03.07.2008 | 11.08.2008 | aufgehoben | SBE XI/1 1 |
+| Art. 7 | 15.05.2001 | 14.08.2001 | totalrevidiert | SBE VIII/2 87 |
+| Art. 7 Abs. 2 | 28.06.2011 | 01.08.2011 | geändert | SBE XII/2 146 |
+| Art. 7 Abs. 4 | 28.06.2011 | 01.08.2011 | geändert | SBE XII/2 146 |
+| Art. 15 | 15.05.2001 | 14.08.2011 | aufgehoben | SBE VIII/2 87 |
+| Art. 15 | 03.07.2008 | 11.08.2008 | eingefügt | SBE XI/1 1 |
+| Art. 15 | 28.06.2011 | 01.08.2011 | totalrevidiert | SBE XII/2 146 |
+
+[^1]: GS IV B/4/2
