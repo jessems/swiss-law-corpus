@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.105"
 title: "Finanzverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2008-08-16"
-source: "https://zh.odat.ch/cc/412.105-062.html"
+version: "2011-08-01"
+source: "https://zh.odat.ch/cc/412.105-073.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23511"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,7 +42,7 @@ Die Bildungsdirektion stellt den Gemeinden monatlich Rechnung für deren Anteil 
 
 ###### § 5 Lohnadministration
 
-<sup>1</sup> Die Gemeinden leisten für die Kosten der Lohnadministration pauschal Fr. 192 pro Jahr für jede Lehrperson und jede Schulleiterin oder jeden Schulleiter. Ist eine Person in mehreren Funktionen oder in mehreren Gemeinden angestellt, ist die Pauschale für jede Tätigkeit separat zu leisten.
+<sup>1</sup> Die Gemeinden leisten für die Kosten der Lohnadministration pauschal Fr. 204 pro Jahr für jede Lehrperson und jede Schulleiterin oder jeden Schulleiter. Ist eine Person in mehreren Funktionen oder in mehreren Gemeinden angestellt, ist die Pauschale für jede Tätigkeit separat zu leisten.[^4]
 
 <sup>2</sup> Für Vikarinnen und Vikare ist die Pauschale nicht zu leisten, wenn sie eine Stellvertretung innehaben.
 
@@ -119,7 +119,7 @@ Die Berechnung der Staatsbeiträge richtet sich nach dem im Zeitpunkt der Zusich
 
 <sup>2</sup> Die Beitragssätze richten sich nach § 3.
 
-###### § 14a[^4] Kostenanteil für das Fach Religion und Kultur
+###### § 14a[^5] Kostenanteil für das Fach Religion und Kultur
 
 <sup>1</sup> Der Kanton richtet den Kostenanteil für das Fach Religion und Kultur jeweils am Ende des Kalenderjahres aus.
 
@@ -132,7 +132,7 @@ Die Berechnung der Staatsbeiträge richtet sich nach dem im Zeitpunkt der Zusich
 - a. Fr. 10 000 für jede Schule mit einem Anteil Fremdsprachiger von mindestens 40% und
 - b. Fr. 1800 für jede Klasse in Schulen mit einem Anteil Fremdsprachiger von 40 bis 60% oder Fr. 2400 für jede Klasse in Schulen mit einem Anteil Fremdsprachiger von mehr als 60%.
 
-<sup>2</sup> Die Kostenanteile sind ausschliesslich für Angebote gemäss § 20 der Volksschulverordnung[^5] zu verwenden.
+<sup>2</sup> Die Kostenanteile sind ausschliesslich für Angebote gemäss § 20 der Volksschulverordnung[^6] zu verwenden.
 
 <sup>3</sup> Sind die Voraussetzungen für die Beitragsberechtigung erfüllt, werden die Kostenanteile für zwei Schuljahre ausgerichtet.
 
@@ -216,7 +216,7 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 # Anhang 2
 
-| Beitragssätze für Schulhausanlagen Finanzkraftindex | (§ 11) Staatsanteil % (Beitragssätze) |
+| Beitragssätze für Finanzkraftindex | Schulhausanlagen (§ 11) Staatsanteil % (Beitragssätze) |
 |---|---|
 | bis 103 | 50 |
 | 104–105 | 20 |
@@ -232,5 +232,6 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 [^1]: OS 62, 315; Begründung siehe ABl 2007, 1423.
 [^2]: LS 412.100.
 [^3]: LS 412.31.
-[^4]: Eingefügt durch RRB vom 13. August 2008 (OS 63, 478; ABl 2008, 1417). In Kraft seit 16. August 2008.
-[^5]: LS 412.101.
+[^4]: Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 358; ABl 2011, 731). In Kraft seit 1. August 2011.
+[^5]: Eingefügt durch RRB vom 13. August 2008 (OS 63, 478; ABl 2008, 1417). In Kraft seit 16. August 2008.
+[^6]: LS 412.101.
