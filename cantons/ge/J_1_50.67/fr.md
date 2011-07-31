@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.67"
 title: "Convention collective de travail pour les entreprises d'entretien des textiles conclue à Genève le 26 juin 2007"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/179338/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/179340/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31800"
 format: "pdf"
 ---
@@ -219,29 +219,21 @@ Ecole de recrues et cours d’avancement :
 
 % du salaire de base
 
-–
-
-employé marié ou célibataire avec charges légales
+– employé marié ou célibataire avec charges légales
 
 75%
 
-–
-
-employé célibataire sans charges légales
+– employé célibataire sans charges légales
 
 50%
 
 Et ce, à condition que l’employé s’engage à ne pas rompre son contrat de travail dans les 6 mois qui suivent la fin de la période pour laquelle a été versée la dernière prestation.
 Autres :
-–
-
-cours de répétition et autres services de courte durée
+– cours de répétition et autres services de courte durée
 
 100%
 
-–
-
-inspection et affaires militaires sur présentation de la convocation
+– inspection et affaires militaires sur présentation de la convocation
 
 100%
 
@@ -253,7 +245,6 @@ Prévention des accidents
 16.1 Les entreprises prennent les mesures nécessaires pour assurer la sécurité des employés. Les mesures de prévention ordonnées par les autorités compétentes sont appliquées.
 Les employés signalent à leur employeur et à ses représentants les défauts du matériel ou des installations qu’ils peuvent remarquer. L’employeur a l’obligation de tenir à
 disposition immédiate du matériel sanitaire en quantité suffisante et de fournir le matériel de sécurité nécessaire lors de travaux présentant un risque d’accident.
-
 16.2 Tout travail doit se faire dans le respect des normes de sécurité cantonales et fédérales.
 16.3 L’employé s’engage à respecter toutes les consignes de sécurité en vigueur dans l’entreprise ainsi qu’à utiliser le matériel mis à sa disposition dans le but de la prévention des
 accidents et maladies.
@@ -341,116 +332,56 @@ fournir tous les documents et les informations utiles à la Commission paritaire
 réparation des dommages éventuels. Ce montant peut être porté à 20 000 F en cas de récidive ou de violation grave des dispositions de la présente convention. La Commission
 paritaire peut déroger à ce montant si le préjudice subi est supérieur à ce dernier.
 Le montant des amendes est versé sur le compte du fonds paritaire.
-Art. 23
+Art.
+23
 
 Contribution professionnelle
 
-23.1
-
-Pour couvrir les frais résultant de l’établissement et de l’application de la présente convention collective, pour financer diverses actions d’intérêt général ainsi que le
+23.1 Pour couvrir les frais résultant de l’établissement et de l’application de la présente convention collective, pour financer diverses actions d’intérêt général ainsi que le
 perfectionnement professionnel et le contrôle des entreprises, il est constitué un fonds d’application et un fonds de la formation et du perfectionnement professionnels.
-
-23.2
-
-Le fonds d’application a pour but de couvrir les coûts d’application de la CCT, à savoir le contrôle des entreprises, les mesures relatives au harcèlement sexuel (art. 25), de
-soutenir les mesures de prévention des accidents et maladies professionnelles ainsi que l’accomplissement d’autres tâches à caractère social notamment . Tous les
-employés payent une contribution équivalente à 0,10% du salaire soumis CNA. Cette contribution professionnelle est retenue par l’employeur sur le salaire de l’employé et
-versé sur le compte du fonds paritaire.
-
-23.3
-
-Les employeurs doivent payer une contribution équivalente à 0,05% de la somme des salaires CNA des employés assujettis au fonds d’application.
-
-23.4
-
-Le fonds de la formation professionnelle a pour but d’assurer le recrutement et la relève professionnelle ainsi que d’encourager la formation et le perfectionnement
-professionnels. Tous les employés payent une contribution équivalente à 0,10% du salaire soumis CNA. Cette contribution professionnelle est retenue par l’employeur sur
-le salaire de l’employé et versé sur le compte du fonds paritaire.
-
-23.5
-
-Les employeurs doivent payer une contribution équivalente à 0,10% de la somme des salaires CNA des employés assujettis au fonds de la formation et du
-perfectionnement professionnels.Ces contributions sont versées sur le compte du fonds paritaire.
-
-23.6
-
-Les parties établissent un règlement d’utilisation de la contribution professionnelle.
-
-23.7
-
-Les parties pourront adapter les taux susmentionnés en fonction des besoins réels d’application et de la formation et du perfectionnement professionnels.
-
+23.2 Le fonds d’application a pour but de couvrir les coûts d’application de la CCT, à savoir le contrôle des entreprises, les mesures relatives au harcèlement sexuel (art. 25), de
+soutenir les mesures de prévention des accidents et maladies professionnelles ainsi que l’accomplissement d’autres tâches à caractère social notamment . Tous les employés
+payent une contribution équivalente à 0,10% du salaire soumis CNA. Cette contribution professionnelle est retenue par l’employeur sur le salaire de l’employé et versé sur le
+compte du fonds paritaire.
+23.3 Les employeurs doivent payer une contribution équivalente à 0,05% de la somme des salaires CNA des employés assujettis au fonds d’application.
+23.4 Le fonds de la formation professionnelle a pour but d’assurer le recrutement et la relève professionnelle ainsi que d’encourager la formation et le perfectionnement
+professionnels. Tous les employés payent une contribution équivalente à 0,10% du salaire soumis CNA. Cette contribution professionnelle est retenue par l’employeur sur le
+salaire de l’employé et versé sur le compte du fonds paritaire.
+23.5 Les employeurs doivent payer une contribution équivalente à 0,10% de la somme des salaires CNA des employés assujettis au fonds de la formation et du perfectionnement
+professionnels.Ces contributions sont versées sur le compte du fonds paritaire.
+23.6 Les parties établissent un règlement d’utilisation de la contribution professionnelle.
+23.7 Les parties pourront adapter les taux susmentionnés en fonction des besoins réels d’application et de la formation et du perfectionnement professionnels.
 Art. 24
 
 Protection de la personnalité
 
 L’entreprise et ses employés s’engagent à maintenir une ambiance de travail respectant l’intégrité et la personnalité de chacun. L’entreprise prendra toutes les dispositions
 nécessaires pour faire cesser tout comportement contraire à ce principe.
-
-Art. 25
-25.1
+Art.
+25
 
 Protection contre le harcèlement sexuel
-Définition
 
-1.
-
-Le harcèlement sexuel est un comportement discriminatoire à raison du sexe.
-
-2.
-
-Par comportement discriminatoire, on entend tout comportement importun de caractère sexuel ou tout autre comportement fondé sur l’appartenance sexuelle, qui porte
-atteinte à la dignité de la personne sur son lieu de travail, en particulier le fait de proférer des menaces, de promettre des avantages, d’imposer des contraintes ou d’exercer
-des pressions de toute nature sur une personne en vue d’obtenir d’elle des faveurs de nature sexuelle.
-
-3.
-
-L’employeur est tenu de prendre les mesures que l’expérience commande, qui sont appropriées aux circonstances et que l’on peut raisonnablement exiger de lui pour
-prévenir ces actes ou y mettre fin.
-
-25.2
-
-Procédure en cas de difficultés liées au harcèlement sexuel
-
-1.
-
-L’entreprise s’efforce de prévenir ou de mettre fin à l’interne à des comportements de harcèlement sexuel.
-
-2.
-
-A défaut, sur demande orale ou écrite exposant la situation de fait et les données du problème, les secrétaires patronaux et syndicaux examinent les plaintes individuelles. Ils
+25.1 Définition
+1. Le harcèlement sexuel est un comportement discriminatoire à raison du sexe.
+2. Par comportement discriminatoire, on entend tout comportement importun de caractère sexuel ou tout autre comportement fondé sur l’appartenance sexuelle, qui porte atteinte
+à la dignité de la personne sur son lieu de travail, en particulier le fait de proférer des menaces, de promettre des avantages, d’imposer des contraintes ou d’exercer des
+pressions de toute nature sur une personne en vue d’obtenir d’elle des faveurs de nature sexuelle.
+3. L’employeur est tenu de prendre les mesures que l’expérience commande, qui sont appropriées aux circonstances et que l’on peut raisonnablement exiger de lui pour prévenir
+ces actes ou y mettre fin.
+25.2 Procédure en cas de difficultés liées au harcèlement sexuel
+1. L’entreprise s’efforce de prévenir ou de mettre fin à l’interne à des comportements de harcèlement sexuel.
+2. A défaut, sur demande orale ou écrite exposant la situation de fait et les données du problème, les secrétaires patronaux et syndicaux examinent les plaintes individuelles. Ils
 peuvent faire appel à une conciliation par une personne compétente en matière de médiation dans des cas de harcèlement sexuel.
-
-3.
-
-S’ils ne parviennent pas à régler le litige avec les intéressés, ils peuvent transmettre le dossier à la Commission paritaire professionnelle.
-
-4.
-
-La Commission peut également solliciter une conciliation aux conditions de l’article 25.2, alinéa 2.
-
-5.
-
-La Commission paritaire dresse une liste de personnes compétentes au sens de l’article 25.2, alinéa 2; si la conciliation est décidée, elle est confiée à l’une des personnes
+3. S’ils ne parviennent pas à régler le litige avec les intéressés, ils peuvent transmettre le dossier à la Commission paritaire professionnelle.
+4. La Commission peut également solliciter une conciliation aux conditions de l’article 25.2, alinéa 2.
+5. La Commission paritaire dresse une liste de personnes compétentes au sens de l’article 25.2, alinéa 2; si la conciliation est décidée, elle est confiée à l’une des personnes
 figurant sur cette liste.
-
-6.
-
-Les frais de la conciliation sont à la charge du fonds paritaire.
-
-25.3
-
-Recours
-
-1.
-
-Les procédures découlant de l’article 25.2, alinéas 2 et 3, excluent, pour les syndicats de travailleurs concernés et les personnes concernées, le recours à un office de
+6. Les frais de la conciliation sont à la charge du fonds paritaire.
+25.3 Recours
+1. Les procédures découlant de l’article 25.2, alinéas 2 et 3, excluent, pour les syndicats de travailleurs concernés et les personnes concernées, le recours à un office de
 conciliation public.
-
-2.
-
-En cas d’échec ou d’absence de conciliation, les recours aux tribunaux demeurent réservés.
-
+2. En cas d’échec ou d’absence de conciliation, les recours aux tribunaux demeurent réservés.
 Art. 26
 
 Hygiène, sécurité et protection de l’environnement
@@ -477,169 +408,238 @@ Durée de la CCT
 29.3 En cas de dénonciation par l’une ou l’autre des parties ou les deux, elle restera en vigueur tant que des pourparlers dureront.
 Genève, le 26 juin 2007
 
-Grille des salaires
+Grilles des salaires(1)
 A l’engagement
 Catégories
 
 Fonctions
 
-Salaire horaire brut Salaire mensuel brut
+Salaire
+horaire
+brut
 
-Classe de salaire 1 Employés d’atelier
+Salaire
+mensuel
+brut
+(185 h par mois)
+
+Classe de salaire 1
+
+Employés d’atelier
 
 16,25 F
 
-3 000 F
+3 006 F
 
-Classe de salaire 2 Employés
+Classe de salaire 2
+
+Employés
 
 17,10 F
 
-3 150 F
+3 157 F
 
-Classe de salaire 3 Employés responsables
+Classe de salaire 3
 
-3 250 F
+Employés responsables
 
-Classe de salaire 4 Chefs de service
+3 257 F
 
-3 600 F
+Classe de salaire 4
 
-Classe de salaire 5 Chauffeurs poids légers
+Chefs de service
 
-3 750 F
+3 608 F
 
-Classe de salaire 6 Chauffeurs poids lourds
+Classe de salaire 5
 
-4 350 F
+Chauffeurs poids légers
 
-Classe de salaire 7 Autres fonctions
+3 758 F
 
-Individuel
+Classe de salaire 6
 
-Individuel
+Chauffeurs poids lourds
 
-Après 3 mois et au moins deux ans d’expérience professionnelle dans la branche
+4 359 F
+
+Classe de salaire 7
+
+Autres fonctions
+
+Après 3 mois et au moins 2 ans d’expérience professionnelle dans la branche
 Catégories
 
 Fonctions
 
-Salaire horaire brut Salaire mensuel brut
+Salaire
+horaire
+brut
 
-Classe de salaire 1 Employés d’atelier
+Salaire
+mensuel
+brut
+(185 h par mois)
 
-16,50 F
+Classe de salaire 1
 
-3 050 F
+Employés d’atelier
 
-Classe de salaire 2 Employés
+16,52 F
 
-17,30 F
+3 057 F
 
-3 200 F
+Classe de salaire 2
 
-Classe de salaire 3 Employés responsables
+Employés
 
-3 400 F
+17,33 F
 
-Classe de salaire 4 Chefs de service
+3 207 F
 
-3 600 F
+Classe de salaire 3
 
-Classe de salaire 5 Chauffeurs poids légers
+Employés responsables
 
-3 750 F
+3 407 F
 
-Classe de salaire 6 Chauffeurs poids lourds
+Classe de salaire 4
 
-4 350 F
+Chefs de service
 
-Classe de salaire 7 Autres fonctions
+3 608 F
 
-Individuel
+Classe de salaire 5
 
-Individuel
+Chauffeurs poids légers
+
+3 758 F
+
+Classe de salaire 6
+
+Chauffeurs poids lourds
+
+4 359 F
+
+Classe de salaire 7
+
+Autres fonctions
 
 Après 5 ans dans l’entreprise
 Catégories
 
 Fonctions
 
-Classe de salaire 1 Employés d’atelier
+Salaire
+horaire
+brut
 
-Salaire horaire brut Salaire mensuel brut
-16,75 F
+Salaire
+mensuel
+brut
+(185 h par mois)
 
-3 100 F
+Classe de salaire 1
 
-Classe de salaire 2 Employés
+Employés d’atelier
 
-17,55 F
+16,80 F
 
-3 250 F
+3 107 F
 
-Classe de salaire 3 Employés responsables
+Classe de salaire 2
 
-3 450 F
+Employés
 
-Classe de salaire 4 Chefs de service
+17,60 F
 
-3 700 F
+3 257 F
 
-Classe de salaire 5 Chauffeurs poids légers
+Classe de salaire 3
 
-3 800 F
+Employés responsables
 
-Classe de salaire 6 Chauffeurs poids lourds
+3 457 F
 
-4 400 F
+Classe de salaire 4
 
-Classe de salaire 7 Autres fonctions
+Chefs de service
 
-Individuel
+3 708 F
 
-Individuel
+Classe de salaire 5
+
+Chauffeurs poids légers
+
+3 808 F
+
+Classe de salaire 6
+
+Chauffeurs poids lourds
+
+4 409 F
+
+Classe de salaire 7
+
+Autres fonctions
 
 Après 10 ans dans l’entreprise
 Catégories
 
 Fonctions
 
-Salaire horaire brut Salaire mensuel brut
+Salaire
+horaire
+brut
 
-Classe de salaire 1 Employés d’atelier
+Salaire
+mensuel
+brut
+(185 h par mois)
 
-17,30 F
+Classe de salaire 1
 
-3 200 F
+Employés d’atelier
 
-Classe de salaire 2 Employés
+17,35 F
 
-18,10 F
+3 210 F
 
-3 350 F
+Classe de salaire 2
 
-Classe de salaire 3 Employés responsables
+Employés
 
-3 550 F
+18,15 F
 
-Classe de salaire 4 Chefs de service
+3 360 F
 
-3 800 F
+Classe de salaire 3
 
-Classe de salaire 5 Chauffeurs poids légers
+Employés responsables
 
-3 900 F
+3 560 F
 
-Classe de salaire 6 Chauffeurs poids lourds
+Classe de salaire 4
 
-4 500 F
+Chefs de service
 
-Classe de salaire 7 Autres fonctions
+3 810 F
 
-Individuel
+Classe de salaire 5
 
-Individuel
+Chauffeurs poids légers
+
+3 910 F
+
+Classe de salaire 6
+
+Chauffeurs poids lourds
+
+4 510 F
+
+Classe de salaire 7
+
+Autres fonctions
 
 RSG
 
@@ -648,16 +648,22 @@ Intitulé
 Date
 d'adoption
 
+Entrée en
+vigueur
+
 J 1 50.67
 
-Convention collective de travail pour les entreprises d’entretien des textiles conclue à Genève le26 juin 2007
+Convention collective de travail pour les entreprises d’entretien des textiles conclue à Genève le 26 juin 2007
 
 26.06.2007
 
+01.07.2007
+
+11.05.2011
+
+01.08.2011
+
 a. ad 2.04, 4.01d, 4.02 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
 fête légale et les jours fériés du 10.05.1844)
-Modification : néant
-
-Entrée en
-vigueur
-01.07.2007
+Modification :
+1. n.t. : avenant à la CCT
