@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Ordonnance du 2 décembre 1996 sur les bourses et le commerce des valeurs mobilières (Ordonnance sur les bourses, OBVM)"
 short: "OBVM"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20090101-fr-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20110801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les bourses et le commerce des valeurs mobilières
 954.11
 
 (Ordonnance sur les bourses, OBVM)
-du 2 décembre 1996 (Etat le 1er janvier 2009)
+du 2 décembre 1996 (Etat le 1er août 2011)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 24 mars 1995 sur les bourses et le commerce des valeurs
@@ -83,7 +83,7 @@ RO 1997 85
 1
 RS 954.1
 2
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 
 1
 
@@ -175,8 +175,7 @@ comptes servant à exécuter des transactions de valeurs mobilières, ou
 
 b.
 
-conservent chez eux ou auprès de tiers, en leur nom propre, des valeurs
-mobilières de ces clients.
+conservent chez eux ou auprès de tiers, en leur nom propre, des valeurs mobilières de ces clients.
 
 6 Ne sont pas considérés comme clients au sens de l’al. 5:
 
@@ -288,7 +287,7 @@ b.
 
 le chef de l’organe interne de surveillance.
 
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 
 Ordonnance sur les bourses
 
@@ -339,13 +338,13 @@ ne favorisent pas des accords entravant la concurrence.
 9
 
 Abrogé par selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.161).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 Nouvelle expression selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161). Il a été tenu compte
-de cette modification dans tout le présent texte.
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363). Il a été tenu
+compte de cette modification dans tout le présent texte.
 Nouvelle expression selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161). Il a été tenu compte
-de cette modification dans tout le présent texte.
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363). Il a été tenu
+compte de cette modification dans tout le présent texte.
 
 5
 
@@ -389,8 +388,7 @@ loi si:
 a.
 
 le négoce réalisé dans cette bourse est insignifiant par rapport au chiffre
-d’affaires total réalisé sur toutes les valeurs mobilières ou catégories de
-valeurs mobilières traitées dans les bourses suisses, et si
+d’affaires total réalisé sur toutes les valeurs mobilières ou catégories de valeurs mobilières traitées dans les bourses suisses, et si
 
 b.
 
@@ -464,10 +462,10 @@ ment ses statuts ou ses contrats de société et ses règlements.
 11
 12
 
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 Nouvelle expression selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 
 7
 
@@ -541,26 +539,29 @@ d’autres fonctions.
 
 sens de l’art. 2, al. 2, qui n’exercent pas leur activité principalement dans le domaine
 financier, le commerce des valeurs mobilières doit être juridiquement autonome.
-3 Afin de déterminer, limiter et contrôler les risques énumérés à l’art. 26, al. 1, le
+3 Afin de déterminer, limiter et contrôler les risques énumérés à l’art. 26, al. 1,13 le
 
 négociant fixe dans un règlement ou des directives internes:
+a.
+
+13
 
 8
 
-a.
-
 les principes de gestion des risques,
 
+Cet article a actuellement une nouvelle teneur.
+
+Ordonnance sur les bourses
+
 b.
+
+954.11
 
 les compétences et la procédure en matière d’octroi de l’autorisation
 d’effectuer des opérations à risques.
 
-Ordonnance sur les bourses
-
-Art. 2013
-
-954.11
+Art. 2014
 
 Système de contrôle interne
 (art. 10, al. 2, let. a, et 3 LBVM)
@@ -599,20 +600,20 @@ nature, la valeur des actifs apportés et le montant des passifs repris doivent 
 transformation d’une entreprise en négociant.
 2 Pour les personnes physiques et les sociétés de personnes, le capital comprend:
 
+14
+15
+
 a.
 
 les comptes de capital, et
 
-b.14 les avoirs des associés ayant une responsabilité illimitée, dans la mesure où
+b.15
+
+les avoirs des associés ayant une responsabilité illimitée, dans la mesure où
 il ressort d’une déclaration écrite qu’ils prennent irrévocablement rang après
 les créances de tous les autres créanciers en cas de liquidation, de faillite ou
-de procédure d’assainissement et ne peuvent être ni compensés avec des
-créances du négociant ni garantis par des actifs du négociant.
 
-13
-14
-
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 Nouvelle teneur selon le ch. I de l’O du 31 mars 2004, en vigueur depuis le
 1er juillet 2004 (RO 2004 2781).
 
@@ -622,6 +623,8 @@ Nouvelle teneur selon le ch. I de l’O du 31 mars 2004, en vigueur depuis le
 
 Bourses et commerce des valeurs mobilières
 
+de procédure d’assainissement et ne peuvent être ni compensés avec des
+créances du négociant ni garantis par des actifs du négociant.
 3 Les avoirs cités à l’al. 2 ne peuvent être pris en compte que si le négociant a pris
 
 l’engagement, par une déclaration écrite déposée auprès de la société d’audit, de ne
@@ -635,7 +638,7 @@ ou d’un versement en espèces sur un compte bancaire bloqué.
 5 Si les circonstances le justifient, la FINMA peut fixer un autre seuil de garantie.
 6 Les banques sont soumises aux prescriptions de l’ordonnance du 29 septembre
 
-2006 sur les fonds propres15.16
+2006 sur les fonds propres16.17
 Art. 23
 
 Informations sur les collaborateurs responsables et les personnes
@@ -647,17 +650,16 @@ détenant une participation prépondérante
 collaborateurs responsables et sur les personnes détenant une participation prépondérante. La demande doit notamment contenir:
 a.
 
-pour les personnes physiques: des informations sur la nationalité, sur le
-domicile, sur les participations prépondérantes détenues dans le capital
-d’autres sociétés et sur d’éventuelles procédures judiciaires et administratives pendantes, ainsi qu’un curriculum vitae signé, des références et un
-extrait du casier judiciaire;
+pour les personnes physiques: des informations sur la nationalité, sur le domicile, sur les participations prépondérantes détenues dans le capital d’autres
+sociétés et sur d’éventuelles procédures judiciaires et administratives pendantes, ainsi qu’un curriculum vitae signé, des références et un extrait du casier judiciaire;
 
 b.
 
 pour les sociétés: les statuts ou les contrats de société, un extrait du registre
 du commerce ou une attestation analogue, une description des activités, de la
 situation financière et, le cas échéant, de la structure du groupe ainsi que des
-informations sur d’éventuelles procédures judiciaires et administratives, pendantes ou terminées.
+informations sur d’éventuelles procédures judiciaires et administratives,
+pendantes ou terminées.
 
 2 La demande d’autorisation doit en outre contenir, en ce qui concerne les personnes
 
@@ -673,25 +675,26 @@ la déclaration prévue à l’art. 28, al. 2.
 3 Les collaborateurs responsables du négociant cités à l’art. 10, al. 2, let. d, de la loi
 
 sont:
-a.
 
-15
 16
+17
 
 10
+
+RS 952.03
+Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres,
+en vigueur depuis le 1er janv. 2007 (RO 2006 4307).
+
+Ordonnance sur les bourses
+
+954.11
+
+a.
 
 les membres de l’organe chargé de la haute direction, de la surveillance et du
 contrôle et ceux de la direction;
 
-RS 952.03
-Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres,
-en vigueur depuis le 1er janv. 2007 (RS 952.03).
-
-Ordonnance sur les bourses
-
 b.
-
-954.11
 
 le chef de l’organe interne de révision.
 
@@ -736,7 +739,8 @@ la cessation ou toute modification notable de l’activité de la filiale, de la
 d.
 
 le changement de société d’audit ou d’autorité de surveillance étrangère
-compétente concernant la filiale, la succursale ou la représentation à l’étranger.
+compétente concernant la filiale, la succursale ou la représentation à
+l’étranger.
 
 2 Un changement des collaborateurs responsables doit être communiqué uniquement
 
@@ -749,14 +753,14 @@ lesdites modifications n’aient été approuvées par la FINMA.
 11
 
 954.11
-Art. 2617
+Art. 2618
 
 Bourses et commerce des valeurs mobilières
 
 Contrats de nantissement
 (Art. 11a LBVM)
 
-L’art. 33 de l’ordonnance du 17 mai 1972 sur les banques18, relatif aux contrats de
+L’art. 3319 de l’ordonnance du 17 mai 1972 sur les banques20, relatif aux contrats de
 nantissement, est applicable.
 Art. 27
 
@@ -794,12 +798,15 @@ participations prépondérantes à la date de clôture ainsi que les éventuelle
 
 documents cités à l’al. 2 et à l’art. 23, al. 1, si celles-ci n’ont pas encore été communiquées à la FINMA.
 
-17
 18
+19
+20
 
 12
 
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+Cet article est abrogé. Voir actuellement: la LF du 3 oct. 2008 sur les titres intermédiés
+(RS 957.1).
 RS 952.02
 
 Ordonnance sur les bourses
@@ -809,13 +816,13 @@ Ordonnance sur les bourses
 Section 3
 Prescriptions applicables aux fonds propres, à la répartition des risques
 et à l’établissement des comptes
-Art. 2919
+Art. 2921
 
 Fonds propres, répartition des risques et établissement des comptes
 
-1 Les dispositions de l’ordonnance du 29 septembre 2006 sur les fonds propres20
+1 Les dispositions de l’ordonnance du 29 septembre 2006 sur les fonds propres22
 
-ainsi que les dispositions de l’ordonnance du 17 mai 1972 sur les banques21 sur les
+ainsi que les dispositions de l’ordonnance du 17 mai 1972 sur les banques23 sur les
 comptes annuels (art. 23 ss) s’appliquent également aux négociants en valeurs mobilières.
 2 Dans certains cas dûment motivés, la FINMA peut exceptionnellement:
 
@@ -832,7 +839,7 @@ plus courts.
 
 3 Les négociants en valeurs mobilières qui ne sont pas soumis à la loi du 8 novembre
 
-1934 sur les banques22 doivent disposer de fonds propres s’élevant à un quart au
+1934 sur les banques24 doivent disposer de fonds propres s’élevant à un quart au
 moins des coûts complets annuels, lorsque:
 a.
 
@@ -851,13 +858,13 @@ charges ordinaires), 2.2 (amortissements sur l’actif immobilisé) et 2.3 (corr
 valeurs, provisions et pertes) selon l’art. 25a, al. 1, de l’ordonnance du 17 mai 1972
 sur les banques.
 
-19
-20
 21
 22
+23
+24
 
 Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres,
-en vigueur depuis le 1er janv. 2007 (RS 952.03).
+en vigueur depuis le 1er janv. 2007 (RO 2006 4307).
 RS 952.03
 RS 952.02
 RS 952.0
@@ -868,21 +875,21 @@ RS 952.0
 
 Bourses et commerce des valeurs mobilières
 
-Art. 29a23
+Art. 29a25
 
 Garantie des dépôts
 (art. 17, 19 et 36a LBVM)
 
-1 L’art. 19 de l’ordonnance du 17 mai 1972 sur les banques24 est applicable aux
+1 L’art. 19 de l’ordonnance du 17 mai 1972 sur les banques26 est applicable aux
 
 négociants en valeurs mobilières qui doivent garantir des liquidités complémentaires
-selon l’art. 37h al. 3 de la loi sur les banques25.
+selon l’art. 37h al. 3 de la loi sur les banques27.
 2 La société d’audit examine, dans le cadre de son activité d’audit, si les liquidités
 
-complémentaires nécessaires sont disponibles et elle expose le résultat de cet examen dans son rapport d’audit. 26
+complémentaires nécessaires sont disponibles et elle expose le résultat de cet examen dans son rapport d’audit. 28
 
-...
-Art. 30 à 3727
+…
+Art. 30 à 3729
 
 Chapitre 4
 Section 1
@@ -918,11 +925,11 @@ exerce son activité exclusivement ou de manière prépondérante en Suisse ou d
 la Suisse, il doit être organisé selon le droit suisse et il est soumis aux dispositions
 légales applicables aux négociants suisses.
 
-23
-24
 25
 26
 27
+28
+29
 
 14
 
@@ -930,9 +937,9 @@ Introduit par le ch. III de l’O du 30 sept. 2005, en vigueur depuis le 1er jan
 (RO 2005 4849).
 RS 952.02
 RS 952.0
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 Abrogés par selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.161).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 
 Ordonnance sur les bourses
 
@@ -989,8 +996,7 @@ Conditions d’octroi de l’autorisation
 
 a.
 
-le négociant étranger dispose d’une organisation adéquate, de ressources
-financières suffisantes et du personnel qualifié nécessaire pour exploiter une
+le négociant étranger dispose d’une organisation adéquate, de ressources financières suffisantes et du personnel qualifié nécessaire pour exploiter une
 succursale en Suisse;
 
 b.
@@ -1000,8 +1006,7 @@ succursale;
 
 c.
 
-les autorités de surveillance étrangères compétentes ne formulent aucune
-objection à l’ouverture d’une succursale;
+les autorités de surveillance étrangères compétentes ne formulent aucune objection à l’ouverture d’une succursale;
 
 d.
 
@@ -1063,7 +1068,7 @@ désigner la succursale responsable des contacts avec la FINMA.
 
 2 Les succursales doivent respecter collectivement les prescriptions de la loi et de la
 
-présente ordonnance. Un seul rapport d’audit28 suffit.
+présente ordonnance. Un seul rapport d’audit30 suffit.
 Art. 44
 
 Sûretés
@@ -1072,12 +1077,12 @@ Sûretés
 La FINMA peut exiger d’une succursale qu’elle fournisse des sûretés lorsque la
 protection des investisseurs l’exige.
 
-28
+30
 
 16
 
 Nouvelle expression selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 
 Ordonnance sur les bourses
 
@@ -1102,8 +1107,7 @@ envers le négociant étranger;
 
 b.
 
-envers les entreprises actives dans le domaine financier ou les sociétés
-immobilières:
+envers les entreprises actives dans le domaine financier ou les sociétés immobilières:
 1. lorsque le négociant étranger forme avec elles une unité économique,
 ou
 2. lorsqu’il y a lieu de supposer qu’il est de droit ou de fait tenu d’apporter
@@ -1125,7 +1129,7 @@ de gestion du négociant étranger et en remet un exemplaire à la FINMA.
 2 Le rapport de gestion du négociant étranger doit être rédigé dans une langue offi-
 
 cielle suisse ou en anglais.
-Art. 4729
+Art. 4731
 Art. 48
 
 Dissolution d’une succursale
@@ -1134,10 +1138,10 @@ Dissolution d’une succursale
 Le négociant étranger qui souhaite dissoudre une succursale demande préalablement
 l’autorisation de la FINMA.
 
-29
+31
 
 Abrogé par selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.161).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 
 17
 
@@ -1162,8 +1166,7 @@ le négociant étranger est soumis dans son pays à une surveillance appropriée
 
 b.
 
-les autorités de surveillance étrangères compétentes ne formulent aucune
-objection à l’ouverture d’une représentation, et que
+les autorités de surveillance étrangères compétentes ne formulent aucune objection à l’ouverture d’une représentation, et que
 
 c.
 
@@ -1203,29 +1206,29 @@ Dissolution d’une représentation
 
 Le négociant étranger qui dissout une représentation le notifie à la FINMA.
 
+18
+
+Ordonnance sur les bourses
+
 Section 4
+Art. 53
+
+954.11
 
 Membres étrangers d’une bourse
-
-Art. 53
+Négociants étrangers32
 (art. 10, al. 4, et 37, LBVM)
+
 1 La FINMA autorise un négociant étranger à s’affilier à une bourse ayant son siège
 
 en Suisse lorsque:
 a.
 
-18
-
 le négociant étranger est soumis à une surveillance appropriée;
-
-Ordonnance sur les bourses
-
-954.11
 
 b.
 
-les autorités de surveillance étrangères compétentes ne formulent aucune
-objection aux activités du négociant étranger en Suisse, et que
+les autorités de surveillance étrangères compétentes ne formulent aucune objection aux activités du négociant étranger en Suisse, et que
 
 c.
 
@@ -1235,6 +1238,39 @@ les autorités de surveillance étrangères compétentes sont en mesure de fourn
 3 Les art. 12 à 14, 16 et 17 de la loi ne sont pas applicables aux membres étrangers
 
 d’une bourse.
+Art. 53a33
+
+Négociants étrangers pour compte propre non soumis
+à une surveillance
+(art. 10, al. 4, et 37, LBVM)
+
+1 La FINMA peut délivrer une autorisation d’affiliation à une bourse à un négociant
+
+étranger pour compte propre qui n’est soumis à aucune surveillance appropriée dans
+le pays où il a son siège, pour autant que ce négociant remplisse les conditions
+énoncées à l’art. 10, al. 2, de la loi.
+2 Elle peut refuser cette autorisation en vertu de l’art. 37 de la loi.
+3 Le négociant pour compte propre est tenu de fournir à la FINMA et à la bourse
+
+tous les renseignements et documents dont celles-ci ont besoin pour exercer leur
+activité de surveillance.
+4 La FINMA peut libérer le négociant pour compte propre de l’obligation de respec-
+
+ter les art. 12 à 14, 16 et 17 de la loi si l’objectif de protection visé par ces dispositions est atteint d’une autre manière.
+
+32
+33
+
+Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er août 2011
+(RO 2011 3461).
+Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er août 2011
+(RO 2011 3461).
+
+19
+
+954.11
+
+Bourses et commerce des valeurs mobilières
 
 Chapitre 5
 Offres publiques d’acquisition: annulation des titres restants
@@ -1274,12 +1310,6 @@ pendamment de la société défenderesse.
 
 merce et par d’autres voies qui paraissent adéquates au juge.
 
-19
-
-954.11
-
-Bourses et commerce des valeurs mobilières
-
 Chapitre 6
 
 Relations internationales
@@ -1308,6 +1338,12 @@ l’étranger ou qui, si elles ont leur siège en Suisse, sont dans les mains de
 3 Les bourses et les négociants qui passent en mains étrangères doivent solliciter
 
 l’autorisation de la FINMA. Il en va de même en cas de changement des personnes
+20
+
+Ordonnance sur les bourses
+
+954.11
+
 étrangères détenant une participation prépondérante dans le capital d’une bourse ou
 d’un négociant sous domination étrangère.
 4 Les membres de l’administration et de la direction de la bourse ou du négociant
@@ -1316,7 +1352,7 @@ communiquent à la FINMA tout fait permettant de conclure que le négociant ou l
 bourse sont sous domination étrangère ou qu’un changement des personnes étrangères détenant une participation prépondérante s’est produit.
 5 Les banques sous domination étrangère sont régies exclusivement par les prescrip-
 
-tions de la loi du 8 novembre 1934 sur les banques30.
+tions de la loi du 8 novembre 1934 sur les banques34.
 
 Chapitre 7
 
@@ -1326,58 +1362,23 @@ Art. 57
 
 Modification du droit en vigueur
 
-1. L’ordonnance du 17 mai 197231 sur les banques est modifiée comme suit:
-Art. 2a, let. c
-Abrogée
-Art. 7, al. 1
-...
-
-30
-31
-
-20
-
-RS 952.0
-RS 952.02. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Ordonnance sur les bourses
-
-954.11
-
-Art. 7, al. 2
-Abrogé
-Art. 9
-...
-Art. 40
-...
-Art. 40a
-...
-Art. 50a, al. 1
-...
-Art. 51a, al. 3
-...
-2. L’ordonnance du 19 octobre 199432 sur les fonds de placement est modifiée
-comme suit:
-Art. 23
-...
-Art. 56, al. 4
-...
-Art. 5833
+…35
+Art. 5836
 Art. 59
 
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 1er février 1997, sous réserve de l’al. 2.
-2 La date de l’entrée en vigueur des art. 54, 55 et 58, al. 8 à 11, sera fixée ultérieurement.34
+2 La date de l’entrée en vigueur des art. 54, 55 et 58, al. 8 à 11, sera fixée ultérieurement.37
 
-32
-33
 34
+35
+36
+37
 
-[RO 1994 2547, 1997 2779 ch. II 64, 2000 2713, 2004 2073 3535. RO 2006 5787
-annexe 3 ch. I]
-Abrogé par le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RS 956.161).
+RS 952.0
+Les modifications peuvent être consultées au RO 1997 85.
+Abrogé par le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 L’entrée en vigueur a été fixée au 1er janv. 1998 par l’art. 2 de l’O du 13 août 1997
 (RO 1997 2044).
 
