@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Schätzungen"
 lang: "it"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/41096/it"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/41099/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ globalmente. Il valore globale deve essere ripartito tra i singoli fondi in
 2) RS 211.412.11
 3) RS 211.412.110
 
-1.1.2011
+1.7.2011
 
 1
 
@@ -113,7 +113,7 @@ Tamins e Felsberg;
 
 2
 
-1.1.2011
+1.7.2011
 
 Ordinanza sulle stime ufficiali (OStim)
 
@@ -164,7 +164,7 @@ che esercita la funzione a titolo accessorio.
 1) Testo giusta art. 1 n. 20 dell'ordinanza sulla delega di competenze del Governo
 
 ai dipartimenti e ai servizi, CSC 170.340; entrato in vigore il 1° gennaio 2009
-1.1.2011
+1.7.2011
 
 3
 
@@ -194,9 +194,9 @@ nuova stima del fondo al competente circondario di stima.
 Se i proprietari omettono di richiedere per il loro fabbricato la stima
 entro sei mesi dall'ultimazione di lavori edilizi importanti, il fondo deve
 essere stimato d'ufficio o su proposta del comune.
-3
+3 2)
 Sono considerati importanti i lavori di trasformazione e di rinnovo se
-l'importo impiegato supera il 15 percento del valore a nuovo o 150 000
+l'importo impiegato supera il 15 percento del valore a nuovo o 300 000
 franchi.
 Art. 10
 La stima deve di regola essere eseguita sulla base di un'ispezione
@@ -222,10 +222,11 @@ locali.
 1
 
 1) Ora Assicurazione fabbricati dei Grigioni
+2) Testo giusta DG del 28 giugno 2011; entrato in vigore il 1° agosto 2011
 
 4
 
-1.1.2011
+1.7.2011
 
 Ordinanza sulle stime ufficiali (OStim)
 
@@ -287,7 +288,7 @@ d) del valore attuale delle condotte all'esterno del fabbricato, in
 particolare per acqua, elettricità, gas, canalizzazioni;
 e) delle tasse di allacciamento per acqua, elettricità, gas, canalizzazioni
 e simili;
-1.1.2011
+1.7.2011
 
 5
 
@@ -364,7 +365,7 @@ Art. 21
 Il tasso di capitalizzazione è l'aliquota percentuale con la quale si calcola
 il valore di reddito partendo dal reddito locativo netto.
 
-1.1.2011
+1.7.2011
 
 Ordinanza sulle stime ufficiali (OStim)
 
@@ -414,7 +415,7 @@ Qualora sussista la comprova dei costi di gestione effettivi, il valore di
 reddito risulta dalla capitalizzazione del reddito netto con il relativo tasso
 d'interesse sul capitale.
 
-1.1.2011
+1.7.2011
 
 7
 
@@ -486,7 +487,7 @@ In caso di oggetti artigianali e industriali gestiti in proprio, per il calcolo
 del reddito locativo netto si deve tenere conto in modo particolare
 dell'andamento degli affari, della rendita, del grado di occupazione, della
 riserva di terreno e delle prospettive future.
-1.1.2011
+1.7.2011
 
 Ordinanza sulle stime ufficiali (OStim)
 
@@ -543,8 +544,8 @@ a) più:
 – ammortamenti contabilizzati;
 – spese incrementanti il valore;
 – ammortamenti estranei all'esercizio;
-
-1.1.2011
+b) meno:
+1.7.2011
 
 Valore di reddito
 
@@ -552,6 +553,11 @@ Valore di reddito
 
 850.110
 
+Ordinanza sulle stime ufficiali (OStim)
+– ammortamenti calcolatori;
+– redditi rispettivamente ricavi estranei all'esercizio.
+
+4.
 Concetto
 
 Esercizi accessori
@@ -560,15 +566,6 @@ e fondi
 Valore di reddito
 
 10
-
-Ordinanza sulle stime ufficiali (OStim)
-b)
-
-meno:
-– ammortamenti calcolatori;
-– redditi rispettivamente ricavi estranei all'esercizio.
-
-4.
 
 ESERCIZI DEL SETTORE ALBERGHIERO
 
@@ -611,7 +608,7 @@ i) interesse medio sul capitale aziendale;
 j) ammortamenti sull'inventario degli acquisti.
 1
 
-1.1.2011
+1.7.2011
 
 Ordinanza sulle stime ufficiali (OStim)
 
@@ -656,32 +653,33 @@ Art. 40
 Le partecipazioni ai costi che devono essere prestate dai comuni ven- Partecipazioni ai
 gono tassate dalle commissioni di stima sotto forma di decisione e costi
 fatturate periodicamente.
-2
-Le partecipazioni ai costi dell'Assicurazione fabbricati e
-dell'Amministrazione cantonale delle imposte vengono fatturate a fine
+2 1)
+Le partecipazioni ai costi dell'Assicurazione fabbricati dei Grigioni e
+dell'Amministrazione cantonale delle imposte vengono fatturate ogni
 trimestre, quelle degli altri uffici cantonali a fine anno.
 Art. 41
+1
 Tasse per la
 I proprietari o i richiedenti devono versare le seguenti tasse:
 procedura di
-a) 1)per la prima stima di fondi, nonché per nuove costruzioni, incluse stima
-parti costitutive e accessori: 1,2 per mille del valore commerciale;
-b) per la prima stima di proprietà per piani, comproprietà con regolamento per l'uso e l'amministrazione, incluse parti costitutive e accessori: 1,2 per mille del valore commerciale che viene versato dai pro1
+a) 2)per la prima stima di fondi, nonché per nuove costruzioni, incluse stima
+parti costitutive e accessori: 1,0 per mille del valore commerciale;
+b) 3)per la prima stima di proprietà per piani, comproprietà con regolamento per l'uso e l'amministrazione, incluse parti costitutive e acces1) Testo giusta DG del 28 giugno 2011; entrato in vigore il 1° agosto 2011
+2) Testo giusta DG del 28 giugno 2011; entrato in vigore il 1° agosto 2011
+3) Testo giusta DG del 28 giugno 2011; entrato in vigore il 1° agosto 2011
 
-1) Testo giusta DG del 3 dic. 2007; entra in vigore il 1° gen. 2008
-
-1.1.2011
+1.7.2011
 
 11
 
 850.110
 
 Ordinanza sulle stime ufficiali (OStim)
-prietari tramite la comunione dei comproprietari di piani rispettivamente dai singoli comproprietari;
+sori: 1,0 per mille del valore commerciale che viene versato dai proprietari tramite la comunione dei comproprietari di piani rispettivamente dai singoli comproprietari;
 c) per le nuove stime se dall'ultima stima il fondo non ha subito alcuna
 modifica: 0,7 per mille del valore commerciale;
 d) 1)per le stime di revisione e le nuove stime se dall'ultima stima sono
-state eseguite trasformazioni o ristrutturazioni del fondo: 1,2 per
+state eseguite trasformazioni o ristrutturazioni del fondo: 1,0 per
 mille dell'importo impiegato; la tassa non può però superare l'importo
 per una prima stima;
 e) per le stime di revisione e le nuove stime se dall'ultima stima è avvenuta una conversione in proprietà per piani o comproprietà con un
@@ -713,7 +711,7 @@ atti normativi:
 Art. 43
 La presente ordinanza entra in vigore insieme alla legge sulle stime
 ufficiali 7).
-1) Testo giusta DG del 3 dic. 2007; entra in vigore il 1° gen. 2008
+1) Testo giusta DG del 28 giugno 2011; entrato in vigore il 1° agosto 2011
 2) Testo giusta DG del 9 giugno. 2009, entrato in vigore il 1° luglio 2009
 3) Conformemente all'art 16 cpv. 1 LStim le tasse variano dai 100 ai 20 000
 
@@ -727,7 +725,7 @@ FUC_2003_3842
 
 12
 
-1.1.2011
+1.7.2011
 
 850.110
 
@@ -737,76 +735,73 @@ Appendice
 (art. 41 cpv. 2 LStim)
 Tabella per la riduzione delle tasse conformemente all'articolo 41
 capoverso 2
-
 Tassa da franchi
-100
-5 001
-6 001
-7 001
-8 001
-9 001
-10 001
-11 001
-12 001
-13 001
-14 001
-15 001
-16 001
-17 001
-18 001
-19 001
-20 001
-21 001
-22 001
-23 001
-24 001
-
-1.1.2011
-
 fino a franchi
-5 000
-6 000
-7 000
-8 000
-9 000
-10 000
-11 000
-12 000
-13 000
-14 000
-15 000
-16 000
-17 000
-18 000
-19 000
-20 000
-21 000
-22 000
-23 000
-24 000
-25 000
-
 Riduzione percentuale
+100
+5 000
 0
+5 001
+6 000
 1.00
+6 001
+7 000
 2.00
+7 001
+8 000
 3.00
+8 001
+9 000
 4.00
+9 001
+10 000
 5.00
+10 001
+11 000
 6.00
+11 001
+12 000
 7.00
+12 001
+13 000
 8.00
+13 001
+14 000
 9.00
+14 001
+15 000
 10.00
+15 001
+16 000
 11.00
+16 001
+17 000
 12.00
+17 001
+18 000
 13.00
+18 001
+19 000
 14.00
+19 001
+20 000
 15.00
+20 001
+21 000
 16.00
+21 001
+22 000
 17.00
+22 001
+23 000
 18.00
+23 001
+24 000
 19.00
+24 001
+25 000
 20.00
+
+1.7.2011
 
 13
