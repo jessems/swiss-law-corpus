@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "de"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/101131/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/101148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
@@ -72,7 +72,9 @@ Grundsatz
 
 objekten, die in einem genehmigten Vernetzungsprojekt als beitragsberechtigtes Element dargestellt oder
 beschrieben sind, mit Beiträgen unterstützen, soweit diese eine Voraussetzung zur Auslösung von
-Bundesbeiträgen darstellen. [Fassung vom 18. 10. 2006]
+Bundesbeiträgen gemäss Artikel 7 der eidgenössischen Verordnung vom 4. April 2001 über die regionale
+Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft
+(Öko-Qualitätsverordnung, ÖQV [SR 910.14]) darstellen. [Fassung vom 29. 6. 2011]
 2 Die Beiträge werden nur an Bewirtschafterinnen und Bewirtschafter ausgerichtet, die Anspruch auf
 
 Direktzahlungen nach der eidgenössischen Verordnung vom 7. Dezember 1998 über Direktzahlungen an
@@ -112,12 +114,10 @@ Vernetzungsprojekt
 1. Begriff und Inhalt
 1 Ein Vernetzungsprojekt ist ein Vorhaben, das in einem abgegrenzten Gebiet die zielorientierte räumliche
 
-Verbindung und Bewirtschaftung von ökologischen Ausgleichsflächen gemäss der eidgenössischen
-Verordnung vom 4. April 2001 über die regionale Förderung der Qualität und der Vernetzung von
-ökologischen Ausgleichsflächen in der Landwirtschaft (Öko-Qualitätsverordnung, ÖQV [SR 910.14])
-festlegt. Es umfasst in der Regel mindestens das Gebiet einer Gemeinde, wobei gemeindeübergreifende
-Lösungen anzustreben sind.
-2 Im Vernetzungsprojekt sind nach den Mindestanforderungen von Anhang 2 zur ÖQV der
+Verbindung und Bewirtschaftung von ökologischen Ausgleichsflächen gemäss der ÖQV [Fassung vom 29.
+6. 2011] festlegt. Es umfasst in der Regel mindestens das Gebiet einer Gemeinde, wobei
+gemeindeübergreifende Lösungen anzustreben sind.
+2 Im Vernetzungsprojekt sind nach den Mindestanforderungen von Anhang 2 zur ÖQV [SR 910.14] der
 
 Ausgangszustand und der Sollzustand darzustellen sowie die Ziele und die Umsetzung zu beschreiben.
 [Fassung vom 12. 3. 2008]
@@ -146,66 +146,70 @@ betroffenen Bewirtschafterinnen und Bewirtschafter und der Öffentlichkeit.
 2 Das Vernetzungsprojekt ist inhaltlich auf vorhandene kantonale, regionale sowie kommunale Pläne und
 
 Konzepte abzustimmen.
-3 Die Fachstelle für ökologischen Ausgleich in der Landwirtschaft (FöA) kann formale Vorgaben machen
+3 Das LANAT [Fassung vom 29. 6. 2011] kann formale Vorgaben machen zur Art der Datenerfassung,
 
-zur Art der Datenerfassung, sofern dies für den effizienten Vollzug notwendig ist. [Fassung vom 18. 10.
-2006]
-
+sofern dies für den effizienten Vollzug notwendig ist. [Fassung vom 18. 10. 2006]
 Art. 16 [Fassung vom 3. 9. 2003]
 4. Genehmigung und Umsetzung
 1 Die Trägerschaft reicht das Vernetzungsprojekt dem AGR [Fassung vom 12. 3. 2008] sowohl in
 
-Papierform als auch elektronisch gemäss den Vorgaben der FöA bis spätestens Ende Dezember vor dem
-Kalenderjahr, für welches erstmals Vernetzungsbeiträge beantragt werden sollen, zur Genehmigung ein.
-[Fassung vom 18. 10. 2006]
+Papierform als auch elektronisch gemäss den Vorgaben des LANAT [Fassung vom 29. 6. 2011] bis
+spätestens Ende Dezember vor dem Kalenderjahr, für welches erstmals Vernetzungsbeiträge beantragt
+werden sollen, zur Genehmigung ein. [Fassung vom 18. 10. 2006]
 2 Das AGR genehmigt das Vernetzungsprojekt, sofern alle Voraussetzungen erfüllt sind. Es konsultiert
 
-vorgängig die vom Vollzug direkt betroffenen kantonalen Fachstellen.
+vorgängig das LANAT. [Fassung vom 29. 6. 2011]
 3 Die Trägerschaft begleitet die Umsetzung des Vernetzungsprojekts (Art. 17 und 20); die Übertragung
 
 der Rechte und Pflichten auf eine andere Trägerschaft ist jederzeit ohne Bewilligung möglich.
 Art. 17 [Fassung vom 3. 9. 2003]
 5. Projektdauer und Überprüfung
-1 Das Vernetzungsprojekt ist auf sechs Kalenderjahre anzulegen; vor Ablauf dieser Frist überprüft die FöA
+1 Das Vernetzungsprojekt ist auf sechs Kalenderjahre anzulegen; vor Ablauf dieser Frist überprüft die
 
-oder eine vom LANAT beigezogene und gemäss Artikel 17a anerkannte Fachorganisation [Fassung vom
-18. 10. 2006] gestützt auf einen Bericht der Trägerschaft den Stand der Umsetzung und nimmt zusammen
-mit der Trägerschaft und dem AGR eine Standortbestimmung vor.
-2 Zeigt sich, dass die Umsetzungsziele nicht im Rahmen der Vorgaben nach dem Anhang 2 Ziffer 2 zur
+Abteilung Naturförderung (ANF) oder eine von dieser gemäss Artikel 17a Absatz 1 beigezogene
+Fachorganisation oder Beratungsperson gestützt auf einen entsprechenden Bericht der Trägerschaft den
+Stand der Umsetzung und nimmt zusammen mit der Trägerschaft und dem AGR eine
+Standortbestimmung vor. [Fassung vom 29. 6. 2011]
+2 Zeigt sich aufgrund der Standortbestimmung nach Absatz 1, dass die gestützt auf Anhang 2 Ziffer 2
 
-ÖQV [SR 910.14] erreichbar sind [Fassung vom 12. 3. 2008] , so ändert die Trägerschaft unter Vorbehalt der
-Genehmigung durch das AGR das Vernetzungsprojekt auf Ende des sechsten Kalenderjahres ab oder
-hebt es auf. Das AGR kann ebenfalls die Aufhebung beschliessen, insbesondere dann, wenn keine
-Trägerschaft mehr vorhanden ist.
+ÖQV definierten Umsetzungsziele nicht zu 80 Prozent erreichbar sind, ändert die Trägerschaft unter
+Vorbehalt der Genehmigung durch das AGR das Vernetzungsprojekt auf Ende des sechsten
+Kalenderjahres ab oder hebt es auf. In begründeten Fällen kann gestützt auf Anhang 2 Ziffer 2 ÖQV davon
+abgewichen werden. Wenn keine Trägerschaft mehr vorhanden ist, kann auch das AGR die Aufhebung
+beschliessen. [Fassung vom 29. 6. 2011]
 3 Wird das Vernetzungsprojekt nicht aufgehoben, besteht es während weiteren sechs Kalenderjahren in
 
 seiner ursprünglichen oder abgeänderten Form weiter. Die Absätze 1 und 2 gelten sinngemäss.
 4 Geringfügige Änderungen des Vernetzungsprojekts kann das AGR jederzeit genehmigen; Artikel 19
 
 Absatz 4 bleibt vorbehalten.
-5 Die FöA, die vom LANAT beigezogene Fachorganisation oder das AGR kann der Trägerschaft
+5 Die ANF, eine von dieser beigezogene Fachorganisation oder Beratungsperson [Fassung vom 29. 6.
 
-empfehlen, geringfügige Änderungen des Vernetzungsprojekts während der sechsjährigen Projektdauer
-gemäss den Absätzen 1 und 3 vorzunehmen, wenn dadurch die Umsetzung besser gewährleistet ist.
-[Fassung vom 18. 10. 2006]
+2011] oder das AGR kann der Trägerschaft empfehlen, geringfügige Änderungen des Vernetzungsprojekts
 
-Art. 17a [Eingefügt am 18. 10. 2006]
-Anerkennung von Fachorganisationen
-1 Das LANAT kann geeignete Fachorganisationen anerkennen, die im Bereich der Öko-Qualität nach EN
+während der sechsjährigen Projektdauer gemäss den Absätzen 1 und 3 vorzunehmen, wenn dadurch die
+Umsetzung besser gewährleistet ist. [Fassung vom 18. 10. 2006]
+Art. 17a [Fassung vom 29. 6. 2011]
+Beizug von Fachorganisationen und Beratungspersonen
+1 Die ANF kann für die Bestätigung der Qualität, für die Überprüfung der definierten Umsetzungsziele vor
 
-45004 bzw. ISO/IEC 17020 akkreditiert sind oder vergleichbare Anforderungen erfüllen.
-2 Es beaufsichtigt die von ihm gemäss Artikel 17 Absätze 1 und 5 beigezogenen Fachorganisationen und
+Ablauf der sechsjährigen Projektdauer und für die einzelbetriebliche Vernetzungsberatung geeignete
+Fachorganisationen oder Beratungspersonen beiziehen, die über ein umfassendes Kompetenzprofil
+betreffend die Ziel- und Leitarten und deren Bedürfnisse sowie die agrarpolitischen Rahmenbedingungen
+verfügen.
+2 Sie beaufsichtigt die nach Absatz 1 Beigezogenen im Sinne von Artikel 13 Absatz 2 ÖQV; sie empfiehlt
 
-empfiehlt allfällige Weiterbildungsmassnahmen.
+allfällige Weiterbildungsmassnahmen und bietet zusammen mit der landwirtschaftlichen Beratung
+einschlägige Weiterbildungskurse und Fachexkursionen an.
 Art. 18 [Fassung vom 12. 3. 2008]
 Beitragshöhe
+
 1 Für die Vernetzung kann der Kanton höchstens die Beiträge nach Artikel 7 Absatz 2 ÖQV ausrichten;
 
 darin enthalten ist die Finanzhilfe des Bundes nach Artikel 7 Absatz 1 ÖQV.
 2 Die Beiträge werden aufgrund der Verhältnisse am Stichtag im Sinne von Artikel 9 ÖQV festgesetzt.
 
 Art. 19 [Fassung vom 3. 9. 2003]
-
 Verpflichtungsdauer und Bewirtschaftung
 1 Die Bewirtschafterinnen und Bewirtschafter sind verpflichtet, die Flächen oder Objekte während
 
@@ -226,11 +230,10 @@ Absatz 2 abgeändert, so können die Bewirtschafterinnen und Bewirtschafter die 
 oder auf die Vernetzungsbeiträge verzichten.
 Art. 20 [Fassung vom 3. 9. 2003]
 Gesuch
-1 Die Bewirtschafterinnen und Bewirtschafter haben der Trägerschaft bis zum 30. April [Fassung vom 18.
+1 Die Bewirtschafterinnen und Bewirtschafter haben der Trägerschaft bis zum Stichtag nach Artikel 67
 
-10. 2006] des Jahres, für welches der Vernetzungsbeitrag erstmals beantragt wird, ein Beitragsgesuch
-
-einzureichen.
+Absatz 2 DZV [Fassung vom 29. 6. 2011] des Jahres, für welches der Vernetzungsbeitrag erstmals
+beantragt wird, ein Beitragsgesuch einzureichen.
 2 Die Trägerschaft gibt den Bewirtschafterinnen und Bewirtschaftern rechtzeitig bekannt, unter welchen
 
 Voraussetzungen sie Vernetzungsbeiträge beziehen können, und stellt ihnen die Anmeldeformulare zur
@@ -257,19 +260,22 @@ d
 
 Absatz 3 Buchstabe b in der Agrardatenbank LANAT und bestätigt dem LANAT damit, welche Flächen
 und Objekte Bestandteil des Vernetzungsprojekts sind. [Fassung vom 18. 10. 2006]
-5 Die FöA genehmigt die eingereichten Gesuche. Die Genehmigung beinhaltet die Festlegung von
+5 Die ANF genehmigt die eingereichten Gesuche unter Berücksichtigung der Eingangsprüfung für neu
 
-Nutzungsvorschriften im Sinne von Artikel 45 Absatz 3 bis DZV [SR 910.13], sofern das Gesuch eine
-entsprechende, genügend bestimmte Bewirtschaftungsregel enthält.
+angemeldete Flächen nach Artikel 20l Absatz 5. Gegenstand der Genehmigung sind insbesondere auch
+die schriftlich vereinbarten Abweichungen von den Nutzungsvorschriften nach Artikel 45 Absatz 3bis DZV.
+[Fassung vom 29. 6. 2011]
+
 4.2 Qualitätsbeiträge für ökologische Ausgleichsflächen und -objekte [Titel eingefügt am 12. 9. 2001]
 Art. 20a [Fassung vom 18. 10. 2006]
 Grundsatz
 Der Kanton kann Bewirtschafterinnen und Bewirtschafter von ökologischen Ausgleichsflächen und objekten besonderer biologischer Qualität mit Beiträgen unterstützen, soweit diese eine Voraussetzung zur
-Auslösung von Bundesbeiträgen darstellen.
+Auslösung von Bundesbeiträgen gemäss Artikel 7 ÖQV [Fassung vom 29. 6. 2011] darstellen.
 Art. 20b [Eingefügt am 12. 9. 2001]
 Beitragsberechtigung
 Die Beiträge werden nur an Bewirtschafterinnen und Bewirtschafter ausgerichtet, die Anspruch auf
 Direktzahlungen nach der DZV haben.
+
 Art. 20c [Fassung vom 3. 9. 2003]
 Beitragsberechtigte Flächen und Objekte
 Beitragsberechtigt sind ökologische Ausgleichsflächen und -Objekte nach Artikel 40 DZV [SR 910.13] und
@@ -327,41 +333,33 @@ Art. 20h [Eingefügt am 12. 9. 2001]
 Qualitätsbescheinigung und Gesuch [Fassung vom 3. 9. 2003 ]
 1 Die Bewirtschafterin oder der Bewirtschafter hat die Qualitätsbeiträge jährlich durch Angabe der Flächen
 
-und Objekte auf der Erhebungskarte zu beantragen.
-2 Erstmalig ist bis zum 28. Februar des Kalenderjahres, für welches ein Beitrag beansprucht wird, ein
+und Objekteim elektronischen Erhebungsformular [Fassung vom 29. 6. 2011] zu beantragen.
+2 Erstmalig ist bis zum 31. März des Kalenderjahres, für welches ein Beitrag beansprucht wird, ein
 
 Beitragsgesuch bei einer gemäss Artikel 20l Absatz 2 akkreditierten Kontrollorganisation zuhanden des
-LANAT einzureichen. Es hat zu enthalten [Fassung vom 18. 10. 2006]
+LANAT einzureichen. Es hat zu enthalten [Einleitungssatz Fassung vom 29. 6. 2011]
 a
 
 ein von der Bewirtschafterin oder dem Bewirtschafter unterzeichnetes Anmeldeformular,
 
 b
 
-einen Übersichtsplan im Massstab 1:5000 oder das Kartenblatt der Raumdatenerhebung, auf
-dem die Flächen und Objekte von besonderer Qualität gemäss den Technischen
-Ausführungsbestimmungen des BLW vom 1. Mai 2001 zum Anhang 1 der ÖQV gekennzeichnet
-sind, [Fassung vom 18. 10. 2006]
+einen Übersichtsplan im Massstab 1:5000 [Fassung vom 29. 6. 2011] , auf dem die Flächen und
+Objekte von besonderer Qualität gemäss den Technischen Ausführungsbestimmungen des BLW
+vom 1. Mai 2001 zum Anhang 1 der ÖQV gekennzeichnet sind, [Fassung vom 18. 10. 2006]
 
 c
 
 eine Qualitätsbescheinigung.
 
-3 Die Qualitätsbescheinigung wird von einer akkreditierten Kontrollorganisation [Fassung vom 18. 10. 2006]
+3 Die Qualitätsbescheinigung wird von einer gemäss Artikel 20l Absatz 2 akkreditierten
 
-erteilt. Mit dieser Bescheinigung wird bestätigt, dass die Anforderungen an die biologische Qualität nach
-Artikel 20d erfüllt sind.
-4.3 Fachstelle, Kontrolle und Beitragszahlung [Titel eingefügt am 3. 9. 2003]
-Art. 20i [Fassung vom 3. 9. 2003]
+Kontrollorganisation [Fassung vom 29. 6. 2011] erteilt. Mit dieser Bescheinigung wird bestätigt, dass die
 
-Fachstelle für ökologischen Ausgleich in der Landwirtschaft (FöA)
-1 Die FöA nimmt die Aufgaben wahr, welche die ÖQV und die DZV der kantonalen Fachstelle für
-
-Naturschutz zuweisen. Für Vereinbarungen im Sinne von Artikel 41 Absatz 2 DZV [SR 910.13] ist das
-Naturschutzinspektorat (NSI) zuständig.
-2 Die FöA und das NSI stimmen den Vollzug im Bereich ökologischer Ausgleichsmassnahmen
-
-aufeinander ab.
+Anforderungen an die biologische Qualität nach Artikel 20d erfüllt sind.
+4.3 Kontrolle und Beitragszahlung [Titel Fassung vom 29. 6. 2011]
+Art. 20i
+... [Aufgehoben am 29. 6. 2011]
 Art. 20k
 ... [Aufgehoben am 18. 10. 2006]
 Art. 20l [Fassung vom 18. 10. 2006]
@@ -372,13 +370,17 @@ Kontrollen in den Betrieben
 2 Es zieht für die Kontrollen gemäss Absatz 1 Kontrollorganisationen bei, die im Bereich der biologischen
 
 Qualität nach EN 45004 bzw. ISO/IEC 17020 akkreditiert sind.
-3 Es sorgt für die Koordination der Kontrollen gemäss Absatz 1 mit anderen im Betrieb durchgeführten
+3 Es sorgt dafür, dass sich die Koordination der Kontrollen gemäss Absatz 1 sowie deren Häufigkeit nach
 
-öffentlich-rechtlichen Kontrollen. Es setzt wenn möglich Kontrollorganisationen ein, die für die
-Kontrolltätigkeit in Landwirtschaftsbetrieben bereits einen Leistungsvertrag haben.
-4 Erhält die Trägerschaft Kenntnis von der Nichteinhaltung von Bewirtschaftungsregeln, die für die
+der eidgenössischen Verordnung vom 14. November 2007 über die Koordination der Inspektionen auf
+Landwirtschaftsbetrieben (Inspektionskoordinationsverordnung, VKIL [SR 910.15]) richten. [Fassung vom
+29. 6. 2011]
+4 Erhält die Trägerschaft Kenntnis von der Nichteinhaltung kantonaler Bewirtschaftungsvorgaben, so
 
-Vernetzungsflächen und -objekte gelten, so meldet sie dies der FöA. [Entspricht dem bisherigen Absatz 3]
+meldet sie dies der ANF. [Fassung vom 29. 6. 2011]
+5 Für neu angemeldete Flächen wird von einer Fachorganisation nach Artikel 17a Absatz 1 zuerst eine
+
+Eingangsprüfung nach Artikel 9 ÖQV durchgeführt. [Eingefügt am 29. 6. 2011]
 Art. 20m [Fassung vom 3. 9. 2003]
 Auszahlung
 1 Das LANAT richtet die Beiträge im Rahmen des genehmigten Kredits aus. [Fassung vom 18. 10. 2006]
@@ -415,8 +417,8 @@ bestätigt hat (Art. 20 Abs. 4), kann das LANAT [Fassung vom 18. 10. 2006] die z
 von ihr zurückfordern.
 5. Landwirtschaftlicher Pflanzenschutz
 Art. 21
-Vollzugsorgane [Fassung vom 12. 3. 2008]
 
+Vollzugsorgane [Fassung vom 12. 3. 2008]
 1 Zum Schutz der landwirtschaftlichen Kulturpflanzen und der landwirtschaftlich genutzten Flächen vor
 
 Schadorganismen unterhält das LANAT eine Fachstelle für Pflanzenschutz, welche zweckmässige und
@@ -499,8 +501,8 @@ Eigentümern zu treffen.
 4 Gelten für die betroffenen Parzellen Bewirtschaftungsregeln nach der Landwirtschaftsgesetzgebung, so
 
 sind diese einzuhalten.
-Art. 23 [Fassung vom 12. 3. 2008]
 
+Art. 23 [Fassung vom 12. 3. 2008]
 3. Bekämpfung des Feuerbrands
 1 Die Bekämpfung des Feuerbrands hat in erster Linie Schutzobjekte mit ihrer Umgebung im Umkreis von
 
@@ -590,6 +592,7 @@ Art. 26
 
 einzureichen.
 2 ... [Aufgehoben am 18. 10. 2006]
+
 3 Das Gesuch um Abfindung nach Artikel 25 Absatz 3 ist sofort nach Feststellung des Schadens,
 
 spätestens aber innert Jahresfrist seit Durchführung der schädigenden Massnahme einzureichen und zu
@@ -662,8 +665,8 @@ Höhe der Bewirtschaftungsbeiträge [Fassung vom 18. 10. 2006]
 2 Das LANAT legt die Schwerpunktregionen (Art. 27 Abs. 1 Bst. a ) sowie die entsprechenden
 
 Beitragssätze pro Hektare und Jahr fest. Die Schwerpunktregionen bestimmen sich nach der
-Sozialverträglichkeit des Strukturwandels aufgrund regionalwirtschaftlicher, demografischer und
 
+Sozialverträglichkeit des Strukturwandels aufgrund regionalwirtschaftlicher, demografischer und
 landwirtschaftlicher Kriterien. [Fassung vom 18. 10. 2006]
 3 ... [Aufgehoben am 28. 6. 2000]
 4 Bei übermässiger oder falscher Nutzung, welche zu Erosion oder Artenverarmung führt, kann das
@@ -681,10 +684,10 @@ Sömmerungsweiden und angrenzenden Gemeinschaftsweiden.
 
 Mitarbeit beiziehen.
 3 Die öffentlich aufzulegenden Pläne sowie die Verzeichnisse sind nachzuführen.
-4 Nach Weisung des LANAT [Fassung vom 18. 10. 2006] melden ihm die Gemeinden jährlich Änderungen
+4 Die Bewirtschafterinnen und Bewirtschafter vermerken Änderungen in der Bewirtschaftungsart oder in
 
-in der Bewirtschaftung (Wechsel der Bewirtschafterin oder des Bewirtschafters bzw. der Eigentümerin oder
-des Eigentümers, Änderung der Nutzungsart von Acker-/Mähnutzung zu Weidenutzung).
+der Nutzungsberechtigung jährlich im elektronischen Erhebungsformular für die Ausrichtung der
+Direktzahlungen gemäss DZV. [Fassung vom 29. 6. 2011]
 Art. 31 [Fassung vom 18. 10. 2006]
 Auszahlung
 Das LANAT richtet die Beiträge im Rahmen des genehmigten Kredits aus.
@@ -710,31 +713,71 @@ Fonds.
 über die Beitragsgesuche aufgrund der von den Gemeinden innert drei Monaten nach Schadeneintritt oder
 Feststellung der Schäden eingereichten Schadenanzeigen.
 8. Datenzugriff und Rechtspflege
-Art. 34
+Art. 34 [Fassung vom 29. 6. 2011]
 Datenzugriff
-1 Das LANAT [Fassung vom 18. 10. 2006] ist berechtigt, zur Erhebung und Kontrolle der Daten, die für die
+1 Das LANAT ist berechtigt, zur Erhebung und Kontrolle der Daten, die für die Ausrichtung der Beiträge
 
-Ausrichtung der Beiträge nach dieser Verordnung erforderlich sind, mit einem Abrufverfahren auf folgende
-Datenbanken der Kantonalen Steuerverwaltung zurückzugreifen: [Fassung vom 27. 1. 1999]
+nach dieser Verordnung erforderlich sind, mit einem Abrufverfahren auf folgende Daten des Amtes für
+Geoinformation und der Kantonalen Steuerverwaltung zuzugreifen:
 a
 
-alle Flächendaten der amtlichen Bewertung und
+die Daten der amtlichen Vermessung und
 
 b
 
 das steuerbare Einkommen und das steuerbare Vermögen der einzelnen
 Beitragsempfängerinnen und Beitragsempfänger.
 
-2 Wirken andere kantonale Fachstellen, Gemeinden oder Kontrollorganisationen bei der Erhebung und
+2 Es stellt sicher, dass die Bewirtschafterinnen und Bewirtschafter mit den für die Geltendmachung der
 
-Kontrolle der Daten für die Ausrichtung der Beiträge nach dieser Verordnung mit, so kann ihnen das
-LANAT [Fassung vom 22. 10. 2003] seine mit der Beitragsausrichtung zusammenhängenden Datenbanken
+Direktzahlungen zugewiesenen Zugangsdaten Zugriff auf die von ihnen hinterlegten Betriebsdaten und die
 
-mit einem Abrufverfahren zugänglich machen, jedoch nur im Umfang der sich aus der Mitwirkung
-ergebenden Bearbeitungserfordernisse. Das LANAT [Fassung vom 22. 10. 2003] führt eine Liste mit den
-Namen jener Mitarbeitenden von Kontrollorganisationen ausserhalb der Verwaltungen von Kanton und
-Gemeinden, die Zugangsrechte besitzen. [Fassung vom 27. 1. 1999]
-3 Die Steuerverwaltung und das LANAT [Fassung vom 18. 10. 2006] beschränken den Zugriff im
+Daten der ihnen eröffneten Verfügungen haben.
+3 Es kann für die eigenen Abteilungen sowie für folgende Stellen ein Abrufverfahren einrichten, soweit für
+
+den Vollzug dieser Verordnung übertragene oder tierseuchenpolizeiliche, boden- und umweltrechtliche
+Aufgaben sowie die landwirtschaftliche Beratung den Zugriff auf die Daten der Bewirtschafterinnen und
+Bewirtschafter erfordern:
+a
+
+das Amt für Gemeinden und Raumordnung,
+
+b
+
+das Amt für Wasser und Abfall,
+
+c
+
+die Bienenkommissarinnen und -kommissare,
+
+d
+
+die Erhebungsstellen der Gemeinden,
+
+e
+
+die Fondation Rurale Interjurassienne,
+
+f
+
+die Trägerschaften von nach der ÖQV geförderten Projekten,
+
+g
+
+die Kontrollorganisationen,
+
+h
+
+die Regierungsstatthalterämter,
+
+i
+
+die Rechtsabteilung der Volkswirtschaftsdirektion.
+
+4 Es führt eine Liste mit den individuell festgelegten Zugriffsberechtigungen sämtlicher interner und
+
+externer Personen.
+5 Die Steuerverwaltung und das LANAT [Fassung vom 18. 10. 2006] beschränken den Zugriff im
 
 Abrufverfahren so, dass den abrufenden Stellen sachlich höchstens diejenigen Daten zur Verfügung
 stehen, die sie zu ihrer Aufgabenerfüllung benötigen.
@@ -767,6 +810,7 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Verordnung vom 13. April 1983 über die ordentlichen Beiträge aus dem Naturschadenfonds,
 2. Verordnung vom 13. Oktober 1982 über Bewirtschaftungsbeiträge,
+
 3. Verordnung vom 12. Juli 1972 über den Schutz der landwirtschaftlichen Kulturen vor
 gemeingefährlichen, schädigenden pflanzlichen und tierischen Lebewesen,
 4. Reglement vom 27. Dezember 1983 über die Spritzenführerprüfung.
@@ -781,7 +825,6 @@ Die Präsidentin: Zölch
 Der Staatsschreiber: Nuspliger
 Anhang 1 [Eingefügt am 12. 3. 2008]
 zu Artikel 23
-
 Besonders anfällige Wirtspflanzen des Feuerbrands (Erwinia amylovora)
 Chaenomeles Lindl. (Feuerbusch, Scheinquitte, Japanische Quitte)
 Cotoneaster Ehrh. (Stein-, Zwergmispel)
@@ -816,6 +859,7 @@ ausgerichtet werden. Die Artikel 20 und 20k LKV bleiben vorbehalten.
 3.9.2003 V
 BAG 03–84, in Kraft am 1. 10. 2003
 Übergangsbestimmungen
+
 1. Trägerschaften, die ökologische Ausgleichsmassnahmen nach der bis zum 30. September 2003
 geltenden Fassung der Artikel 12 ff. LKV mit Beiträgen unterstützten, werden während einer
 Übergangsperiode von drei Jahren vom LANA kostenlos beraten
@@ -840,7 +884,6 @@ infolge der Änderung der Artikel 12 ff. LKV aufgelöst werden, wird während dr
 Qualitätsbescheinigung gemäss Artikel 20h Absatz 3 LKV vom LANA kostenlos erteilt.
 22.10.2003 V
 BAG 03–97, in Kraft am 1. 1. 2004
-
 26.1.2005 V
 Organisationsverordnung BVE, BAG 05–11 (II.), in Kraft am 1. 4. 2005
 18.10.2006 V
@@ -864,3 +907,5 @@ Befristung
 Artikel 25 Absatz 4 tritt am 31. Dezember 2013 ohne Weiteres ausser Kraft.
 10.12.2008 V
 BAG 09–6, in Kraft am 1. 3. 2009
+29.6.2011 V
+BAG 11–64, in Kraft am 1. 8. 2011
