@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.155"
 title: "Verordnung über die Handelsmittelschule"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/5640/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/5642/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1490"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Handelsmittelschule (V HMS)
-Vom 19. Mai 2010 (Stand 1. August 2010)
+Vom 19. Mai 2010 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
@@ -85,12 +85,7 @@ Information/Kommunikation/Administration (IKA) und Sport.
 Promotionsfächer in der 2. Klasse sind:
 a)
 Deutsch, Französisch beziehungsweise Italienisch, Englisch, Geschichte und
-Staatslehre,
-Volkswirtschaft/Betriebswirtschaft/
-Recht, Mathematik, Finanz- und Rechnungswesen, Information/
-Kommunikation/Administration,
-Projektunterricht/Interdisziplinäre
-Projektarbeit (IDAP) und Sport, sowie
+Staatslehre, Volkswirtschaft/Betriebswirtschaft/Recht, Mathematik, Finanzund Rechnungswesen, Information/Kommunikation/Administration, Projektunterricht/Interdisziplinäre Projektarbeit (IDAP) und Sport, sowie
 b)
 entweder das Ergänzungsfach Wirtschaftsgeografie, Naturwissenschaften oder
 Italienisch beziehungsweise Spanisch. Wenn mehr als ein Ergänzungsfach
@@ -157,12 +152,11 @@ treffenden Massnahmen.
 
 1
 
-§ 11
-Übertritt ans Gymnasium
-Schülerinnen und Schüler, welche in den Fächern der schulischen Prüfung gemäss
-§ 15 einen Notendurchschnitt von mindestens 4,5 erreichen, können in die 3. Klasse
-des Gymnasiums übertreten.
-1
+§ 11 1) …
+
+1)
+
+Aufgehoben am 11. Mai 2011, in Kraft seit 1. August 2011 (AGS 2011/3-32)
 
 3
 
@@ -471,26 +465,33 @@ durch den Bund.
 
 1
 
+8
+
+423.155
 5. Übergangs- und Schlussbestimmungen
 § 30
 Übergangsbestimmung
 1
 Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2010/11
-begonnen haben, gelten die Bestimmungen des bisherigen Rechts.
-
-8
-
-423.155
+begonnen haben, gelten die Bestimmungen des bisherigen Rechts; sie müssen
+jedoch in den Diplomfächern einen Notendurchschnitt von mindestens 5 erreichen,
+um in die 3. Klasse des Gymnasiums übertreten zu können. 1)
 2
-
+Schülerinnen und Schüler, die ihre Ausbildung im Schuljahr 2010/11 begonnen
+haben, können Ende des Schuljahrs 2012/13 in die 3. Klasse des Gymnasiums
+übertreten, wenn sie in den Fächern der schulischen Prüfung gemäss § 15 einen
+Notendurchschnitt von mindestens 5 erreichen. Repetentinnen und Repetenten
+können Ende des Schuljahrs 2013/14 nicht mehr in die 3. Klasse des Gymnasiums
+übertreten. 1)
+3
 Die vom Erziehungsrat auf die Amtsdauer von vier Jahren ernannte
 Prüfungskommission Handelsmittelschule (Prüfungskommission HMS) gemäss
-bisherigem Recht ist bis Ende Schuljahr 2012/13 für die Schülerinnen und Schüler
+bisherigem Recht ist bis Ende Schuljahr 2012/13 für jene Schülerinnen und Schüler
 zuständig, die ihre Ausbildung vor dem Schuljahr 2010/11 begonnen haben. Für
 diejenigen Schülerinnen und Schüler, welche die Diplomprüfungen oder die
 berufspraktischen Prüfungen bis Ende Schuljahr 2012/13 nicht bestanden haben, ist
 die Prüfungsleitung der jeweiligen Schule und der Notenkonvent gemäss neuem
-Recht zuständig.
+Recht zuständig. 2)
 § 31
 Publikation und Inkrafttreten
 1
@@ -504,5 +505,11 @@ Landammann
 BEYELER
 Staatsschreiber
 DR. GRÜNENFELDER
+
+1)
+2)
+
+Fassung vom 11. Mai 2011, in Kraft seit 1. August 2011 (AGS 2011/3-32)
+Eingefügt am 11. Mai 2011, in Kraft seit 1. August 2011 (AGS 2011/3-32)
 
 9
