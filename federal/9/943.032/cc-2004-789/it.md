@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/789"
 title: "Ordinanza del 3 dicembre 2004 sui servizi di certificazione nel campo della firma elettronica (Ordinanza sulla firma elettronica, OFiEle)"
 short: "OFiEle"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/789/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-789-20050101-it-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/789/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-789-20110801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,22 +17,22 @@ elettronica
 943.032
 
 (Ordinanza sulla firma elettronica, OFiEle)
-del 3 dicembre 2004 (Stato 21 dicembre 2004)
+del 3 dicembre 2004 (Stato 1° agosto 2011)
 
 Il Consiglio federale svizzero,
-visti gli articoli 4, 6 capoverso 1, 7 capoverso 3, 8 capoverso 2, 9 capoverso 3, 11
-capoverso 4, 13 capoverso 2 e 20 della legge federale del 19 dicembre 20031
-sui servizi di certificazione nel campo della firma elettronica (FiEle),
+visti gli articoli 4, 6 capoverso 1, 7 capoverso 3, 8 capoverso 2, 9 capoverso 3,
+11 capoverso 4, 13 capoverso 2 e 20 della legge federale del 19 dicembre 20031 sui
+servizi di certificazione nel campo della firma elettronica (FiEle);
+visto l’articolo 59a capoverso 3 del Codice delle obbligazioni (CO)2,3
 ordina:
 Art. 1
 
 Organismi di riconoscimento
 
-1 Il Servizio di accreditamento svizzero (SAS) dell’Ufficio federale di metrologia e di
+1 Il Servizio di accreditamento svizzero (SAS)4 della Segreteria di Stato dell’eco-
 
-accreditamento accredita gli organismi che riconoscono i prestatori di servizi di
-certificazione conformemente alle disposizione dell’ordinanza del 17 giugno 19962
-sull’accreditamento e la designazione.
+nomia accredita gli organismi che riconoscono i prestatori di servizi di certificazione
+conformemente alle disposizione dell’ordinanza del 17 giugno 19965 sull’accreditamento e la designazione.
 2 Se non esiste alcun organismo di riconoscimento accreditato, l’Ufficio federale delle
 
 comunicazioni (Ufficio federale) riconosce i prestatori di servizi di certificazione.
@@ -58,11 +58,17 @@ tali da resistere agli attacchi crittografici durante la validità del certifica
 
 strative e stabilisce i requisiti applicabili ai dispositivi per la creazione delle firme.
 Può inoltre fissare i requisiti per il processo di verifica della firma.
-
 RU 2004 5101
 1
 RS 943.03
 2
+RS 220
+3
+Nuovo testo giusta il n. I dell'O del 6 giu. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3457).
+4
+Unità aministrativa originariamente aggregata al METAS.
+5
 RS 946.512
 
 1
@@ -84,8 +90,8 @@ Rilascio di certificati qualificati
 
 1 I prestatori di servizi di certificazione riconosciuti esigono dalle persone che chie-
 
-dono un certificato qualificato che esibiscano personalmente un documento di identità
-o un passaporto.
+dono un certificato qualificato che esibiscano personalmente un passaporto, una carta
+d’identità svizzera o una carta d'identità riconosciuta per l'entrata in Svizzera.6
 2
 
 Inoltre esigono dalle persone con qualità specifiche che producano la prova di tali
@@ -130,17 +136,22 @@ qualsiasi momento le domande di annullamento.
 certificati qualificati sino alla scadenza della validità. Le informazioni comprendono
 il numero di serie del certificato, la menzione relativa all’annullamento, nonché la
 data e l’ora dell’annullamento. Devono essere autenticate mediante la firma elettronica qualificata del prestatore riconosciuto.
+6
+
+2
+
+Nuovo testo giusta il n. I dell'O del 6 giu. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3457).
+
+Ordinanza sulla firma elettronica
+
+943.032
+
 3 I prestatori di servizi di certificazione riconosciuti devono essere in grado di dare
 
 informazioni relative ai certificati qualificati non più validi durante undici anni dalla
 scadenza.
-2
-
-Ordinanza sulla firma elettronica
-
 Art. 8
-
-943.032
 
 Servizi relativi alle liste dei certificati qualificati
 
@@ -195,18 +206,28 @@ Art. 11
 
 Misure di sicurezza
 
-1
+1 I titolari di certificati qualificati devono conservare l’accesso esclusivo alla propria
 
-I titolari di certificati qualificati non devono affidare a nessuna altra persona il
-dispositivo per la creazione della firma. Nella misura in cui sia ragionevolmente
-esigibile, lo portano con sé o lo conservano sotto chiave.
+chiave per la creazione della firma. Nella misura in cui sia ragionevolmente esigibile,
+portano con sé il dispositivo per la creazione della firma o lo conservano sotto chiave.7
+
+7
+
+Nuovo testo giusta il n. I dell'O del 6 giu. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3457).
+
+3
+
+943.032
+
+Commercio
 
 2
-
 In caso di perdita o di furto del dispositivo per la creazione della firma, il titolare del
 certificato qualificato ne deve chiedere senza indugio l’annullamento. Lo stesso vale
 se il titolare sa o ha il sospetto fondato che un terzo abbia potuto avere accesso alla
 chiave per la creazione della firma.
+
 3 I dati per l’attivazione del dispositivo per la creazione della firma (dati di attiva-
 
 zione) non devono riferirsi a dati personali del titolare del certificato qualificato.
@@ -214,12 +235,6 @@ zione) non devono riferirsi a dati personali del titolare del certificato qualif
 
 Le trascrizioni dei dati di attivazione devono essere conservate in un luogo sicuro e
 separatamente dal dispositivo per la creazione della firma.
-3
-
-943.032
-
-Commercio
-
 5 Il titolare di un certificato qualificato modifica i dati di attivazione se sa o se ha il
 
 sospetto fondato che un terzo ne sia venuto a conoscenza. Se non può modificare egli
@@ -233,7 +248,7 @@ Registro di commercio
 Per quanto concerne la conservazione dei documenti giustificativi da esibire per il
 rilascio di un certificato qualificato per persone iscritte nel registro di commercio e la
 cui qualità sia in relazione con tale iscrizione (art. 5 cpv. 2), è fatto salvo l’articolo 36
-dell’ordinanza del 7 giugno 19373 sul registro di commercio.
+dell’ordinanza del 7 giugno 19378 sul registro di commercio.
 
 2
 
@@ -250,7 +265,7 @@ Art. 14
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 12 aprile 20004 sui servizi di certificazione elettronica (OSCert) è
+L’ordinanza del 12 aprile 20009 sui servizi di certificazione elettronica (OSCert) è
 abrogata.
 Art. 15
 
@@ -258,10 +273,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 
-3
-4
+8
+
+9
 
 4
 
-RS 221.411
+[RU 53 593, 1970 733, 1971 1844, 1982 558, 1989 2380, 1992 1213, 1996 2243 n. I 36,
+1997 2230, 2004 433 all. n. 4 2669 4937 all. n. II 1, 2005 4557, 2006 4705 n. II 22 5787 all.
+3 n. II 1. RU 2007 5851 all. n. I]. Vedi ora gli art. 8 cpv. 5, 9 cpv. 4 e 166 dell’O del
+17 ott. 2007 (RS 221.411).
 [RU 2000 1257]

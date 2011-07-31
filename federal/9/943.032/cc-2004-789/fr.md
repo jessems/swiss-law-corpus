@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/789"
 title: "Ordonnance du 3 décembre 2004 sur les services de certification dans le domaine de la signature électronique (Ordonnance sur la signature électronique, OSCSE)"
 short: "OSCSE"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/789/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-789-20050101-fr-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/789/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-789-20110801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,21 +17,22 @@ dans le domaine de la signature électronique
 943.032
 
 (Ordonnance sur la signature électronique, OSCSE)
-du 3 décembre 2004 (Etat le 21 décembre 2004)
+du 3 décembre 2004 (Etat le 1er août 2011)
 
 Le Conseil fédéral suisse,
-vu les art. 4, 6, al. 1, 7, al. 3, 8, al. 2, 9, al. 3, 11, al. 4, 13, al. 2, et 20 de la loi
-fédérale du 19 décembre 2003 sur les services de certification dans le domaine
-de la signature électronique (SCSE)1,
+vu les art. 4, 6, al. 1, 7, al. 3, 8, al. 2, 9, al. 3, 11, al. 4, 13, al. 2, et 20
+de la loi fédérale du 19 décembre 2003 sur les services de certification
+dans le domaine de la signature électronique (SCSE)1,
+vu l’art. 59a, al. 3, du code des obligations (CO)2,3
 arrête:
 Art. 1
 
 Organismes de reconnaissance
 
-1 Le Service d’accréditation suisse de l’Office fédéral de métrologie et d’accrédita-
+1 Le Service d’accréditation suisse (SAS) du Secrétariat d'Etat à l'économie4 accrédi-
 
-tion (SAS) accrédite les organismes de reconnaissance des fournisseurs de services
-de certification selon les dispositions de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation2.
+te les organismes de reconnaissance des fournisseurs de services de certification
+selon les dispositions de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation5.
 2 S’il n’existe aucun organisme de reconnaissance accrédité, c’est l’Office fédéral de
 
 la communication (office) qui reconnaît les fournisseurs de services de certification.
@@ -53,23 +54,31 @@ Clés de signature et de vérification de signature
 
 cation de signature doivent avoir une longueur suffisante et mettre en œuvre un algorithme reconnu pour être à même de résister à des attaques cryptographiques durant
 la période de validité du certificat qualifié.
-2 L’office règle les détails dans les prescriptions techniques et administratives et fixe
-
-les exigences applicables aux dispositifs de création de signature. Il peut également
-fixer des exigences pour le processus de vérification de la signature.
 
 RO 2004 5101
 1
 RS 943.03
 2
+RS 220
+3
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2011, en vigueur depuis le 1er août 2011
+(RO 2011 3457).
+4
+Anciennement rattaché au METAS.
+5
 RS 946.512
 
 1
 
 943.032
-Art. 4
 
 Commerce
+
+2 L’office règle les détails dans les prescriptions techniques et administratives et fixe
+
+les exigences applicables aux dispositifs de création de signature. Il peut également
+fixer des exigences pour le processus de vérification de la signature.
+Art. 4
 
 Certificats qualifiés
 
@@ -83,8 +92,8 @@ Délivrance des certificats qualifiés
 
 1 Les fournisseurs de services de certification reconnus doivent exiger des personnes
 
-qui demandent un certificat qualifié qu’elles présentent personnellement une carte
-d’identité ou un passeport.
+qui demandent un certificat qualifié qu’elles présentent personnellement un passeport, une carte d’identité suisse ou une carte d’identité reconnue pour entrer en
+Suisse. 6
 2 Ils doivent en outre exiger des personnes qui disposent de qualités spécifiques
 
 qu’elles présentent les documents prouvant ces qualités, comme par exemple une
@@ -118,7 +127,19 @@ Interdiction de copier ou de conserver des doubles
 
 Les fournisseurs de services de certification reconnus ne peuvent ni établir ni
 conserver des doubles des clés de signature de leurs clients.
+
+6
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2011, en vigueur depuis le 1er août 2011
+(RO 2011 3457).
+
+Ordonnance sur la signature électronique
+
 Art. 7
+
+943.032
 
 Annulation des certificats qualifiés
 
@@ -132,13 +153,6 @@ tion d’un certificat qualifié jusqu’à l’expiration de la validité de ce
 informations comprennent le numéro de série du certificat, la mention qu’il est
 annulé, ainsi que la date et l’heure de l’annulation. Elles doivent être authentifiées
 par la signature électronique qualifiée du fournisseur reconnu.
-
-2
-
-Ordonnance sur la signature électronique
-
-943.032
-
 3 Les fournisseurs de services de certification reconnus doivent être en mesure de
 
 fournir les informations permettant la vérification des certificats qualifiés qui ne sont
@@ -190,6 +204,11 @@ c.
 
 il tient à jour et conserve le journal des activités et les pièces justificatives
 correspondantes.
+3
+
+943.032
+
+Commerce
 
 3 Il peut annuler de lui-même les certificats encore valables.
 
@@ -197,17 +216,10 @@ Art. 11
 
 Mesures de sécurité
 
-1 Le titulaire d’un certificat qualifié ne doit confier le dispositif de création de signa-
+1 Le titulaire d’un certificat qualifié doit conserver l’accès exclusif à sa clé de signa-
 
-ture à personne. Dans la mesure de ce qui peut être exigé, il doit garder ce dispositif
-en sa possession ou le mettre en lieu sûr.
-
-3
-
-943.032
-
-Commerce
-
+ture. Dans la mesure de ce qui peut être exigé, il doit garder le dispositif de création
+de signature en sa possession ou le mettre en lieu sûr. 7
 2 En cas de perte ou de vol du dispositif de création de signature, le titulaire d’un
 
 certificat qualifié doit demander l’annulation de ce dernier dans les meilleurs délais.
@@ -227,7 +239,7 @@ Art. 12
 
 Registre du commerce
 
-1 L’art. 36 de l’ordonnance du 7 juin 1937 sur le registre du commerce3 demeure
+1 L’art. 36 de l’ordonnance du 7 juin 1937 sur le registre du commerce8 demeure
 
 réservé en ce qui concerne la conservation des pièces justificatives relatives aux certificats qualifiés délivrés à des personnes disposant de qualités spécifiques inscrites
 au registre du commerce (art. 5, al. 2).
@@ -240,22 +252,43 @@ Exécution
 
 L’office édicte les prescriptions techniques et administratives nécessaires. Il tient
 compte du droit international pertinent et peut déclarer applicables des normes techniques internationales.
+
+7
+8
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2011, en vigueur depuis le 1er août 2011
+(RO 2011 3457).
+[RO 53 573, 1970 733, 1971 1844, 1982 558, 1989 2380, 1992 1213, 1996 2243 ch. I 36,
+1997 2230, 2004 433 annexe ch. 4 2669 4937 annexe ch. II 1, 2005 4557, 2006 4705 ch.
+II 22 5787 annexe 3 ch. II 1. RO 2007 5851 annexe ch. I]. Voir actuellement les art. 8 al.
+5, 9 al. 4 et 166 de l’O du 17 oct. 2007 (RS 221.411).
+
+Ordonnance sur la signature électronique
+
 Art. 14
+
+943.032
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 12 avril 2000 sur les services de certification électronique
-(OSCert)4 est abrogée.
+(OSCert)9 est abrogée.
 Art. 15
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2005.
 
-3
-4
+9
 
-4
-
-RS 221.411
 [RO 2000 1257]
+
+5
+
+943.032
+
+6
+
+Commerce
