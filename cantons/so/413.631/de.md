@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.631"
 title: "Reglement über die Richtzahlen für die Klassenbestände der einzelnen Schularten und Unterrichtszweige"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/81032/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/81033/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16397"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 Reglement über die Richtzahlen für die
 Klassenbestände der einzelnen
 Schularten und Unterrichtszweige
-Vom 28. Februar 2007 (Stand 1. August 2006)
+Vom 28. Februar 2007 (Stand 1. August 2011)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
-gestützt auf § 12 des Volksschulgesetzes vom 14. September 19691)
+gestützt auf § 12 des Volksschulgesetzes vom 14. September 1969 1)
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -42,18 +42,16 @@ Abteilungsgrössen
 1
 In einer Schulgemeinde sind durchschnittlich folgende Abteilungsgrössen
 pro geführte Schulart bzw. Kindergarten anzustreben:
-a)
+a)*
 Kindergarten
-22
-b)
-Kleinklassen
+20
+b)* Kleinklassen L
 10
-c)
+c)*
 Primarschulklassen
+20
+d)* Sek P
 22
-d)
-Oberschulklassen
-14
 1)
 
 BGS 413.111.
@@ -63,33 +61,39 @@ GS 102, 70
 1
 
 413.631
-e)
-Sekundarschulklassen
+e)*
+Sek E
 22
-f)
-Bezirksschulklassen
-22
+f)*
+Sek B
+16
+g)*
+Sek K
+11
 2
 Die Richtzahlen der Abteilungen sind an:
-a)
+a)*
 Kindergartenklassen
-16-26
-b)
-Kleinklassen
+16-24
+b)*
+Kleinklassen L
 8-12
-c)
+c)*
 Primarschulklassen
+16-24
+d)*
+Sek-P-Klassen
 16-26
-d)
-Oberschulklassen
-10-18
-e)
-Sekundarschulklassen
+e)*
+Sek-E-Klassen
 16-26
-f)
-Bezirksschulklassen
-16-26
-g)
+f)*
+Sek-B-Klassen
+12-20
+g)*
+Sek-K-Klassen
+6-12
+h)*
 Sonderschulklassen
 4-10
 3
@@ -99,7 +103,8 @@ Schülerbestand für mindestens 3 Jahre unter 12 sinkt. Die Abteilung kann
 auf Antrag der Schulgemeinde wieder errichtet werden, wenn für drei aufeinanderfolgende Schuljahre mit einer Zahl von wenigstens 16 Schüler
 bzw. Schülerinnen zu rechnen ist.
 4
-Liegt der durchschnittliche Schülerbestand einer Schulgemeinde pro Klasse innerhalb des Schulkreises unter der unteren Richtzahl, ordnet die kantonale Aufsichtsbehörde an, andere Lösungen vorzulegen.
+Liegt der durchschnittliche Schülerbestand einer Schulgemeinde pro Klasse innerhalb des Schulkreises unter der unteren Richtzahl, ordnet die
+kantonale Aufsichtsbehörde an, andere Lösungen vorzulegen.
 5
 Übersteigt die Zahl der Kinder, die in einer Gemeinde den Kindergarten
 besuchen, 15 nicht, so wird nur die Hälfte einer Kindergärtnerinnenbesoldung subventioniert, wenn keine schulischen Blockzeiten angeboten werden (Blockbetreuung durch Hort).
@@ -108,12 +113,12 @@ Liegt die Zahl der Kindergartenkinder unter 7, so trifft die kantonale Aufsichts
 § 5
 Unterricht in Lerngruppen
 1
-Lerngruppengrössen sind an:
-a)
-Primar-, Sekundar- und Bezirksschulklassen
+Lerngruppengrössen sind an der:*
+a)*
+Primar- und Sekundarstufe I
 mindestens 8
-b)
-Klein- und Oberschulklassen
+b)*
+Kleinklassen und Sek-K-Klassen
 mindestens 5
 2
 Für den Unterricht in Lerngruppen im Informatik-, Werk- und Hauswirtschaftsunterricht werden pro Abteilung höchstens 2 Lerngruppen gebildet.
@@ -130,3 +135,211 @@ Dieses Reglement tritt rückwirkend auf den 1. August 2006 in Kraft.
 Publiziert im Amtsblatt vom 23. März 2007.
 
 2
+
+413.631
+Änderungstabelle - Nach Beschluss
+Beschluss
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+
+Inkrafttreten
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+
+Element
+§ 4 Abs. 1, a)
+§ 4 Abs. 1, b)
+§ 4 Abs. 1, c)
+§ 4 Abs. 1, d)
+§ 4 Abs. 1, e)
+§ 4 Abs. 1, f)
+§ 4 Abs. 1, g)
+§ 4 Abs. 2, a)
+§ 4 Abs. 2, b)
+§ 4 Abs. 2, c)
+§ 4 Abs. 2, d)
+§ 4 Abs. 2, e)
+§ 4 Abs. 2, f)
+§ 4 Abs. 2, g)
+§ 4 Abs. 2, h)
+§ 5 Abs. 1
+§ 5 Abs. 1, a)
+§ 5 Abs. 1, b)
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+
+3
+
+413.631
+Änderungstabelle - Nach Artikel
+Element
+§ 4 Abs. 1, a)
+§ 4 Abs. 1, b)
+§ 4 Abs. 1, c)
+§ 4 Abs. 1, d)
+§ 4 Abs. 1, e)
+§ 4 Abs. 1, f)
+§ 4 Abs. 1, g)
+§ 4 Abs. 2, a)
+§ 4 Abs. 2, b)
+§ 4 Abs. 2, c)
+§ 4 Abs. 2, d)
+§ 4 Abs. 2, e)
+§ 4 Abs. 2, f)
+§ 4 Abs. 2, g)
+§ 4 Abs. 2, h)
+§ 5 Abs. 1
+§ 5 Abs. 1, a)
+§ 5 Abs. 1, b)
+
+4
+
+Beschluss
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+02.08.2010
+
+Inkrafttreten
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
+GS 105, 146
