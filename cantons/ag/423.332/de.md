@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/5675/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/5677/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Fachmittelschule (V FMS)
-Vom 19. Mai 2010 (Stand 1. Mai 2011)
+Vom 19. Mai 2010 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 12 und 17 des Dekrets über die Mittelschulen (Mittelschuldekret)
@@ -67,9 +67,7 @@ Promotionsfächer
 1
 Promotionsfächer in der 1. Klasse sind die Grundlagenfächer gemäss Stundentafel.
 2
-Promotionsfächer in der 2. Klasse sind die Grundlagenfächer und die
-berufsfeldbezogenen Fächer der einzelnen Ausbildungsbereiche gemäss
-Stundentafel.
+Promotionsfächer in der 2. Klasse sind die Grundlagenfächer und die berufsfeldbezogenen Fächer der einzelnen Ausbildungsbereiche gemäss Stundentafel.
 3
 Für die Promotion zählt in der 2. Klasse bei den Grundlagenfächern Biologie und
 Chemie das Mittel der beiden Noten, gebildet aus der Note Chemie des 1. Semesters
@@ -82,8 +80,8 @@ beiden Noten).
 5
 Ergibt das Mittel der Noten gemäss Absatz 3 und 4 einen Viertelswert, wird auf die
 nächsthöhere halbe oder ganze Note gerundet.
-Definitive Aufnahme, Beförderung
 § 5
+Definitive Aufnahme, Beförderung
 Schülerinnen und Schüler werden nach der allfälligen Probezeit, welche bis zum
 Ende des 1. Semesters dauert, definitiv aufgenommen beziehungsweise am Ende des
 Schuljahrs in die nächsthöhere Klasse befördert, wenn in den Promotionsfächern
@@ -99,16 +97,20 @@ beziehungsweise befördert werden, wenn ihnen für das Erreichen der Lernziele d
 entsprechenden Klasse eine günstige Prognose gestellt werden kann.
 1
 
+§ 6
+Nichtbeförderung
+Wer am Ende eines Schuljahrs die Voraussetzungen von § 5 erstmals nicht erfüllt,
+wird nicht befördert.
+
+1
+
 2
 
 423.332
-§ 6
-Nichtbeförderung
-1
-Wer am Ende eines Schuljahrs die Voraussetzungen von § 5 erstmals nicht erfüllt,
-wird nicht befördert.
 2
+
 Eine freiwillige Repetition gilt als Nichtbeförderung.
+
 § 7
 Entlassung
 Wer am Ende der Probezeit oder nach bereits einmal erfolgter Nichtbeförderung
@@ -153,21 +155,23 @@ Die Abschlussprüfung findet am Ende des Lehrgangs statt.
 2
 Die Zulassung zur Prüfung setzt den Besuch des letzten Schuljahrs in der Regel an
 derjenigen Mittelschule voraus, an welcher die Prüfung abgelegt wird.
-
-3
-
-423.332
 § 12
 Prüfungsziel, Inhalte und Anforderungen
 1
 Die Schülerinnen und Schüler haben sich durch die Abschlussprüfung über die von
 der Schule vermittelten Kenntnisse und von Höheren Fachschulen beziehungsweise
 Fachhochschulen geforderte allgemeine Bildung auszuweisen.
-2
-Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
 3
+
+423.332
+2
+
+Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
 Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen den
 Lehrplanzielen.
+
+3
+
 § 13
 Prüfungsfächer
 Prüfungsfächer sind
@@ -216,16 +220,16 @@ Prüfungsnoten
 Die Ergebnisse in den einzelnen Prüfungen sind in ganzen und halben Noten
 auszudrücken. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für
 ungenügende Leistungen.
-4
-
-423.332
 2
-
 In denjenigen Fächern, die schriftlich und mündlich geprüft werden, entspricht die
 Prüfungsnote dem ungerundeten Mittel der schriftlichen und mündlichen Note.
 
-Verstösse gegen die Prüfungsordnung
+4
+
+423.332
 § 16
+Verstösse gegen die Prüfungsordnung
+1
 Bei nachgewiesenen unredlichen Handlungen wird die ganze Abschlussprüfung
 auf Antrag der Prüfungskommission FMS durch das Departement Bildung, Kultur
 und Sport für ungültig erklärt. Die Kandidatinnen und Kandidaten sind vor Beginn
@@ -236,7 +240,6 @@ bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat.
 3
 Auf Gesuch kann das letzte Schuljahr wiederholt werden. In diesem Fall zählen die
 Zeugnisnoten des Wiederholungsjahrs für den Abschluss.
-1
 
 3.2. Organisation
 § 17
@@ -276,20 +279,17 @@ Selbstständige Arbeit
 Die Schülerinnen und Schüler müssen im letzten Ausbildungsjahr wahlweise in
 einer Gruppe oder alleine eine grössere eigenständige schriftliche oder schriftlich
 kommentierte Arbeit erstellen und mündlich präsentieren.
+2
+Die selbstständige Arbeit wird mit einer Note entsprechend § 15 bewertet.
+
 5
 
 423.332
-2
-
-Die selbstständige Arbeit wird mit einer Note entsprechend § 15 bewertet.
-
 § 19
 Abschlussfächer
+1
 Abschlussfächer sind die Grundlagenfächer, die berufsfeldbezogenen Fächer der
 3. Klasse und die selbstständige Arbeit.
-
-1
-
 § 20
 Abschlussnoten
 In den geprüften Fächern wird die Abschlussnote aus dem Mittel von Vorschlagsund Prüfungsnote gebildet. Die Vorschlagsnote ist die Zeugnisnote des letzten
@@ -333,13 +333,17 @@ Abschlusses und stellt den Fachmittelschulausweis aus.
 
 1
 
-Übertritt ans Gymnasium
 § 24
-Schülerinnen und Schüler, welche in den Abschlussfächern einen Notendurchschnitt von mindestens 4,5 erreichen, können in die 3. Klasse des Gymnasiums
-übertreten.
+Übertritt ans Gymnasium
+Schülerinnen und Schüler, welche in den Abschlussfächern einen Notendurchschnitt von mindestens 5 erreichen, können in die 3. Klasse des Gymnasiums
+übertreten. 1)
 1
 
+1)
+
 6
+
+Fassung vom 11. Mai 2011, in Kraft seit 1. August 2011 (AGS 2011/3-33)
 
 423.332
 § 25
@@ -475,8 +479,8 @@ mündlich geprüft. Die übrigen Prüfungsfächer werden mündlich geprüft.
 423.332
 3
 
-Die schriftlichen Prüfungen dauern drei Stunden. Die übrigen Prüfungen dauern 15
-Minuten
+Die schriftlichen Prüfungen dauern drei Stunden. Die übrigen Prüfungen dauern
+15 Minuten
 
 § 32
 Notengebung
@@ -485,8 +489,8 @@ mündlichen Prüfungen sind in ganzen und halben Noten auszudrücken. 6 ist die
 höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 1
 
-Verstösse gegen die Prüfungsordnung
 § 33
+Verstösse gegen die Prüfungsordnung
 1
 Bei nachgewiesenen unredlichen Handlungen wird die ganze Fachmaturitätsprüfung auf Antrag der Prüfungskommission FMS durch das Departement
 Bildung, Kultur und Sport für ungültig erklärt. Die Kandidatinnen und Kandidaten
@@ -589,8 +593,8 @@ Angewandte Linguistik) muss die Fachmaturitätsarbeit in einer Zweitsprache
 verfasst und präsentiert werden. Bei Absolvierung des Fachmaturitätslehrgangs
 Gestaltung muss die Fachmaturitätsarbeit alleine verfasst und präsentiert werden. 1)
 3
-Die mündliche Präsentation und das Fachgespräch dauern in der Regel 30
-inuten. 2)
+Die mündliche Präsentation und das Fachgespräch dauern in der Regel
+30 Minuten. 2)
 § 40
 Thema, unredliche Handlungen und Wiederholung
 1
@@ -612,8 +616,8 @@ ungültig und die Fachmaturität als nicht bestanden erklärt.
 3
 Die Fachmaturitätsarbeit kann im darauffolgenden Schuljahr einmal wiederholt
 werden.
-Notengebung, Nachbesserung und Wiederholung
 § 41
+Notengebung, Nachbesserung und Wiederholung
 Die Fachmaturitätsarbeit wird mit einer Note entsprechend § 15 bewertet.
 2
 Die Fachmaturitätsarbeit wird durch eine Lehrperson der Fachmittelschule und
