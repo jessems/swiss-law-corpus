@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.21"
 title: "Verordnung über den Strassenverkehr und die Strassensignalisation"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.21/versions/240/show_as_json"
+version: "2011-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.21/versions/803/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20910"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Strassenverkehr und die Strassensignalisation
 
-Vom 22. Februar 1977 (Stand 1. Januar 2011)
+Vom 22. Februar 1977 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -34,9 +34,9 @@ beschliesst:
 <sup>2</sup> Der Zuger Polizei obliegen insbesondere folgende Aufgaben: \*
 
 - 1. die Kontrolle der Ausweise (Art. 10 SVG);
-- 2. die Kontrolle der Fahrzeuge aller Art auf ihre vorschriftsgemässe Ausrüstung und Fahrtauglichkeit nach den Vorschriften der Verordnung über Bau und Ausrüstung der Strassenfahrzeuge (BAV)[^4],
-- 3. der vorläufige Entzug der Ausweise und die Sicherstellung der Fahrzeuge in den vom Gesetz vorgesehenen Fällen (Art. 54 SVG; Art. 38 VZV)[^5];
-- 4. die Kontrolle der Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer nach den Vorschriften der Chauffeurverordnung[^6];
+- 2. \* die Kontrolle der Fahrzeuge aller Art auf ihre vorschriftsgemässe Ausrüstung und Fahrtauglichkeit nach den Vorschriften der Verordnung über Bau und Ausrüstung der Strassenfahrzeuge (BAV)[^4],
+- 3. \* der vorläufige Entzug der Ausweise und die Sicherstellung der Fahrzeuge in den vom Gesetz vorgesehenen Fällen (Art. 54 SVG; Art. 38 VZV)[^5];
+- 4. \* die Kontrolle der Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer nach den Vorschriften der Chauffeurverordnung[^6];
 - 5. die Führung der Strafkontrolle;
 - 6. die Abgabe der Schilder und Ausweise für Fahrräder;
 - 7. die Kontrolle über die Strassensignalisation in Zusammenarbeit mit der Baudirektion;
@@ -55,6 +55,30 @@ beschliesst:
 - 3. die Ausstellung der Lernfahr-, Führer- und Fahrzeugausweise sowie der Spezialbewilligungen wie Ausnahmen vom Sonntags- und Nachtfahrverbot, soweit keine andere Amtsstelle zuständig ist (§§ 10 bis 14);
 - 4. die Abgabe der Schilder und Kennzeichen;
 - 5. die Meldung der Motorfahrzeuge an die militärischen Stellen.
+- 6. \* die Ernennung der Vertrauensärzte gemäss Art. 11a und 27 Abs. 1 Bst. a und c VZV[^7] sowie der zu Untersuchungen gemäss Art. 27 Abs. 1 Bst. b berechtigten behandelnden Ärzte im Einvernehmen mit dem Kantonsarzt.
+
+###### § 4a \* Vertrauensärzte, behandelnde Ärzte sowie Spezialuntersuchungsstellen
+
+<sup>1</sup> Als zuständig für die verkehrsmedizinischen Untersuchungen werden ernannt:
+
+- 1. Für die ärztlichen Untersuchungen gemäss Art. 27 Abs. 1 Bst. b VZV die behandelnden Ärzte.
+- 2. Für die übrigen ärztlichen Untersuchungen gemäss Art. 11a und Art. 27 Abs. 1 Bst. a und c VZV die Vertrauensärzte.
+
+<sup>2</sup> Das Strassenverkehrsamt kann weitere Spezialstellen mit Untersuchungen betrauen.
+
+<sup>3</sup> Die Ärzte gemäss Abs. 1 müssen über eine gültige Berufsausübungsbewilligung des Kantons Zug als Arzt verfügen sowie die vom Strassenverkehrsamt angebotene Weiterbildung absolviert haben.
+
+###### § 4b \* Ernennungsverfahren
+
+<sup>1</sup> Ernennungsgesuche sind schriftlich mit Nachweis der gültigen Berufsausübungsbewilligung des Kantons Zug als Arzt unter Beilage einer Unbedenklichkeitserklärung (Certificate of Good Standing) der Aufsichtsbehörde sowie der absolvierten Weiterbildung an das Strassenverkehrsamt zu richten.
+
+<sup>2</sup> Die Ernennung ist auf fünf Jahre befristet.
+
+<sup>3</sup> Die Ernennung kann aus wichtigen Gründen widerrufen werden. Sie wird sofort hinfällig bei Wegfall der Ernennungsvoraussetzungen.
+
+<sup>4</sup> Der Rücktritt der unter § 4a genannten Personen kann jederzeit schriftlich, unter Wahrung einer Rücktrittsfrist von drei Monaten, eingereicht werden.
+
+<sup>5</sup> Das Strassenverkehrsamt führt eine Liste der behandelnden Ärzte sowie der Vertrauensärzte und publiziert diese.
 
 # 2. Verkehrsbeschränkungen
 
@@ -157,7 +181,7 @@ beschliesst:
 
 <sup>1</sup> Signale im Sinne dieser Verordnung sind:
 
-- 1. sämtliche in der Verordnung über die Strassensignalisation[^7] und den dazugehörenden Vorschriften des Bundes bezeichneten Strassensignale, einschliesslich Ortschaftstafeln, Wegweiser und Lichtsignale;
+- 1. sämtliche in der Verordnung über die Strassensignalisation[^8] und den dazugehörenden Vorschriften des Bundes bezeichneten Strassensignale, einschliesslich Ortschaftstafeln, Wegweiser und Lichtsignale;
 - 2. die auf den Strassen angebrachten Bodenmarkierungen gemäss der Verordnung über die Strassensignalisation.
 
 ###### § 19 Zuständigkeit
@@ -182,7 +206,7 @@ beschliesst:
 
 ###### § 21 \* Signale auf Privatboden
 
-<sup>1</sup> Zur Signalisation auf öffentlichen Strassen privater Eigentümer gemäss Art. 113 SSV[^8] sind die Gemeinderäte zuständig.
+<sup>1</sup> Zur Signalisation auf öffentlichen Strassen privater Eigentümer gemäss Art. 113 SSV[^9] sind die Gemeinderäte zuständig.
 
 <sup>2</sup> Zur Signalisation privater Strassen privater Eigentümer sowie von Privatwegen und anderem Privatareal ist der Zivilweg zu beschreiten. \*
 
@@ -194,7 +218,7 @@ beschliesst:
 
 ###### § 22 \* Rechtspflege
 
-<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^9].
+<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^10].
 
 ###### § 23 \* …
 
@@ -208,7 +232,7 @@ beschliesst:
 
 ###### § 25
 
-<sup>1</sup> Wer die auf Grund dieser Verordnung erlassenen Vorschriften oder Verfügungen übertritt, wer insbesondere das Verbot betreffend die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege missachtet, wird, falls auf die Tat nicht eine bundesrechtliche Strafbestimmung anwendbar ist, gemäss § 8 des Polizeistrafgesetzes[^10] bestraft.
+<sup>1</sup> Wer die auf Grund dieser Verordnung erlassenen Vorschriften oder Verfügungen übertritt, wer insbesondere das Verbot betreffend die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege missachtet, wird, falls auf die Tat nicht eine bundesrechtliche Strafbestimmung anwendbar ist, gemäss § 8 des Polizeistrafgesetzes[^11] bestraft.
 
 # 9. Schlussbestimmungen
 
@@ -216,7 +240,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung tritt sofort in Kraft.
 
-<sup>2</sup> Mit dem Inkrafttreten dieser Verordnung werden die Verordnungen über den Motorfahrzeug- und Fahrradverkehr und die Strassensignalisation vom 20. August 1954[^11] sowie der Regierungsratsbeschluss betreffend Verkehr mit Lastwagen, Anhängern und Traktoren an Sonn- und allgemeinen Feiertagen vom 24. Dezember 1936[^12] aufgehoben.
+<sup>2</sup> Mit dem Inkrafttreten dieser Verordnung werden die Verordnungen über den Motorfahrzeug- und Fahrradverkehr und die Strassensignalisation vom 20. August 1954[^12] sowie der Regierungsratsbeschluss betreffend Verkehr mit Lastwagen, Anhängern und Traktoren an Sonn- und allgemeinen Feiertagen vom 24. Dezember 1936[^13] aufgehoben.
 
 <sup>3</sup> Die Verordnung ist in die Gesetzessammlung aufzunehmen und im Amtsblatt zu publizieren.
 
@@ -260,6 +284,12 @@ GS 21, 13
 | 03.06.2008 | 01.01.2009 | § 22 | totalrevidiert | GS 29, 947 |
 | 03.06.2008 | 01.01.2009 | § 23 | aufgehoben | GS 29, 947 |
 | 14.12.2010 | 01.01.2011 | § 21 Abs. 2 | geändert | GS 30, 801 |
+| 12.07.2011 | 01.08.2011 | § 2 Abs. 2, 2. | geändert | GS 31, 199 |
+| 12.07.2011 | 01.08.2011 | § 2 Abs. 2, 3. | geändert | GS 31, 199 |
+| 12.07.2011 | 01.08.2011 | § 2 Abs. 2, 4. | geändert | GS 31, 199 |
+| 12.07.2011 | 01.08.2011 | § 4 Abs. 2, 6. | eingefügt | GS 31, 199 |
+| 12.07.2011 | 01.08.2011 | § 4a | eingefügt | GS 31, 199 |
+| 12.07.2011 | 01.08.2011 | § 4b | eingefügt | GS 31, 199 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -270,11 +300,17 @@ GS 21, 13
 | § 2 | 18.12.2001 | 01.01.2002 | Titel geändert | GS 27, 297 |
 | § 2 Abs. 1 | 18.12.2001 | 01.01.2002 | geändert | GS 27, 297 |
 | § 2 Abs. 2 | 18.12.2001 | 01.01.2002 | geändert | GS 27, 297 |
+| § 2 Abs. 2, 2. | 12.07.2011 | 01.08.2011 | geändert | GS 31, 199 |
+| § 2 Abs. 2, 3. | 12.07.2011 | 01.08.2011 | geändert | GS 31, 199 |
+| § 2 Abs. 2, 4. | 12.07.2011 | 01.08.2011 | geändert | GS 31, 199 |
 | § 2 Abs. 2, 8. | 18.12.2001 | 01.01.2002 | eingefügt | GS 27, 297 |
 | § 3 | 18.12.2001 | 01.01.2002 | aufgehoben | GS 27, 297 |
 | § 4 | 09.12.1998 | 01.01.1999 | Titel geändert | GS 26, 251 |
 | § 4 Abs. 1 | 09.12.1998 | 01.01.1999 | geändert | GS 26, 251 |
 | § 4 Abs. 2 | 09.12.1998 | 01.01.1999 | geändert | GS 26, 251 |
+| § 4 Abs. 2, 6. | 12.07.2011 | 01.08.2011 | eingefügt | GS 31, 199 |
+| § 4a | 12.07.2011 | 01.08.2011 | eingefügt | GS 31, 199 |
+| § 4b | 12.07.2011 | 01.08.2011 | eingefügt | GS 31, 199 |
 | § 5 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 5 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 6 Abs. 1 | 18.12.2001 | 01.01.2002 | geändert | GS 27, 297 |
@@ -306,9 +342,10 @@ GS 21, 13
 [^4]: V vom 27. Aug. 1969 über Bau und Ausrüstung der Strassenfahrzeuge (BAV) – SR 741.41.
 [^5]: V vom 27. Okt. 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (VZV) – SR 741.51.
 [^6]: V vom 6. Mai 1981 über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer (Chauffeurverordnung) – SR 822.22.
-[^7]: V vom 5. Sept. 1979 über die Strassensignalisation (Signalisationsverordnung) – SSV – (SR 741.21).
-[^8]: SR 741.21
-[^9]: BGS 162.1
-[^10]: BGS 311.1
-[^11]: GS 17, 139
-[^12]: GS 13, 451
+[^7]: V vom 27. Okt. 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (VZV) – SR 741.51.
+[^8]: V vom 5. Sept. 1979 über die Strassensignalisation (Signalisationsverordnung) – SSV – (SR 741.21).
+[^9]: SR 741.21
+[^10]: BGS 162.1
+[^11]: BGS 311.1
+[^12]: GS 17, 139
+[^13]: GS 13, 451
