@@ -3,20 +3,23 @@ jurisdiction: "NE"
 number: "410.316"
 title: "Arrêté modifiant le plan d'études de l'enseignement secondaire inférieur"
 lang: "fr"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/56777/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/56778/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10754"
 format: "pdf"
 ---
 
 410.316
-17
-mars
-2010
+6
+avril
+2011
 
 Arrêté
 modifiant le plan d'études de l'enseignement secondaire
 inférieur
+
+Etat en
+août 2011
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
@@ -31,14 +34,14 @@ arrête:
 
 Article premier La grille horaire (charge horaire des élèves et répartition des
 disciplines dans l'enseignement du secondaire inférieur) de l'arrêté modifiant le
-plan d'études de l'enseignement secondaire inférieur, du 22 avril 20095), est
+plan d'études de l'enseignement secondaire inférieur, du 17 mars 2010, est
 modifiée selon le tableau figurant en annexe du présent arrêté.
 Art. 2
 
-La grille horaire entrera en vigueur dès la rentrée scolaire 2010-2011.
+La grille horaire entrera en vigueur dès la rentrée scolaire 2011-2012.
 
 Art. 3 1Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté, qui abroge celui du 22 avril 2009.
+de l'application du présent arrêté, qui abroge celui du 17 mars 20105).
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -46,7 +49,7 @@ neuchâteloise.
 
 o
 
-FO 2010 N 11
+FO 2011 N 14
 1)
 RSN 410.23
 2)
@@ -56,410 +59,256 @@ RS 413.11
 4)
 RSN 410.131.0
 5)
-FO 2009 N° 16
+FO 2010 N° 11
 
 1
 
 410.316
-GRILLE HORAIRE 2010-2011
-Charge horaire des élèves et répartition des disciplines dans l'enseignement
-secondaire 1.
-La grille horaire est définie par arrêté du Conseil d'Etat du 17 mars 2010 et entrera en
-vigueur dès l'année scolaire 2010-2011.
-6
+GRILLE HORAIRE 2011-2012
+Charge horaire des élèves et répartition des disciplines dans l'enseignement secondaire 1
+La grille horaire est définie par arrêté du Conseil d'Etat du 6 avril 2011et entrera en vigueur dès l'année scolaire 2011-2012
 Disciplines
-
-7
-1)
-
-e
-
-8
-
-e
-
-9
-
-e
-
-OR
-
-TR
-
-MA
-
-MO
-
-PP
-
-MA
-
-MO
-
-PP
-
-MA
-
-MO
-
-PP
-
 Français
+Allemand
+Anglais 2)
+Mathématiques
+Mathématiques niveau 2 3)
+Sciences de la nature
+Histoire
+Géographie
+Langues et cultures de l'Antiquité
+Monde contemporain et citoyenneté
+Informatique 4)
+Education visuelle et artistique
+Activités créatrices manuelles
+Education musicale
+Economie familiale
+Education physique et sportive
+Formation générale (Education aux choix)
+Options tronc commun
+Répétitoire
+Langues anciennes
+Langues modernes 6)
+Sciences exp (math niveau 2)
+Sciences humaines
 
 FRA
-
-6
-
-7
-
-5
-
-6
-
-6
-
-5
-
-6
-
-6
-
-5
-
-6
-
-6
-
-Allemand
-
 ALL
-
-3
-
-3
-
-3
-
-4
-
-4
-
-4
-
-4
-
-3
-
-4
-
-4
-
-3
-
-2)
-
 ANG
-
-2
-
-2
-
-2
-
-3
-
-3
-
-3
-
-3
-
-3
-
-Mathématiques
-Mathématiques
-niveau 2
-Sciences de la
-nature
-
 MAT
-
-5
-
-5
-
-6
-
-5
-
-5
-
-6
-
-4
-
-5
-
-6
-
 MAT+
 SCN
-
-2
-
-2
-
-2
-
-2
-
-2
-
-2
-
-2
-
-2
-
-3
-
-3
-
-3
-
-Histoire
-
 HIS
-
-2
-
-2
-
-2
-
-2
-
-2
-
-2
-
-1
-
-1
-
-Géographie
-Langues et
-cultures de
-l'Antiquité
-Monde
-contemporain et
-citoyenneté
-
 GEO
-
-2
-
-2
-
-2
-
-1
-
-1
-
-2
-
-2
-
-2
-
-3
-
-3
-
-3
-
-1
-
-2
-
-2
-
-Anglais
-
-Langues
-anciennes
-Langues
-5)
-modernes
-Sciences exp
-(math niveau 2)
-Sciences
-humaines
-
-1
-
-3
-
-2
-
-1
-
-2
-
-2
-
-2
-
-2
-
-2
-
-2
-
-2
-
-1
-
-1
-
-1
-
-2
-
-2
-
-3
-
-3
-
-3
-
-3)
-
-2
-
-2
-
-3
-
-3
-
-1
-
-1
-
-1
-
-2
-
-2
-
-2
-
-2
-
-2
-
-3
-1
-
-3
-
-3
-
-3
-
-0,5
-
-0,5
-
-0,5
-
-2
-
-2
-
-2
-
-2
-
-2
-
-2
-
-2
-
+LCA
+MCC
+INF
+EVA
+ACM
+EMU
+EFA
+EPS
+FGE
+OTC
 REP
-CHOI
-X
-4)
-OS
-
-1
-
-1
-
+CHOIX OS 5)
 OLA
-
-4
-
 OLM
-
-4
-
 OSE
-
-3
-
 OSH
 
-4
-30
-
-Activités compl.
-facultatives
-
+OR
 6
+3
 
-MCC
-
-Economie familiale EFA
-Education
-physique et
-sportive
-EPS
-Formation
-générale
-(Education aux
-choix)
-FGE
-Options tronc
-commun
-OTC
-Répétitoire
+8e
+TR 1)
+7
+3
 
 5
 
-LCA
+6
 
-Informatique
-INF
-Education visuelle
-et artistique
-EVA
-Activités créatrices
-manuelles
-ACM
-Education
-musicale
-EMU
+2
+2
+2
+
+2
+2
+2
+
+1)
+
+ACF
+
+2
+2
+2
+3
+
+9e
+MO
+6
+4
+2
+5
+
+PP
+6
+4
+2
+6
+
+MA
+5
+4
+3
+5
+
+2
+2
+1
+
+2
+2
+1
+
+2
+2
+1
+
+2
+2
+1
+
+1
+2
+1
+
+2
+2
+2
+
+2
+2
+2
+
+3
+
+3
+
+3
+
+3
+
+3
+
+10e
+MO
+6
+4
+3
+5
+
+PP
+6
+3
+3
+6
+
+2
+2
+2
+2
+
+2
+1
+2
+
+2
+1
+2
+
+1
+2
+
+1
+2
+2
+
+1
+2
+2
+
+3
+0.5
+
+3
+0.5
+
+3
+0.5
+
+11e
+MO
+6
+4
+3
+5
+
+PP
+6
+3
+3
+6
+
+3
+
+3
+
+3
+
+3
+
+3
+
+1
 
 2
 
-e
+2
+2
 
-ACF
+1
+2
+2
+
+2
+2
+
+2
+2
+
+MA
+5
+4
+3
+4
+13)
+3
+
+2
+1
+
+30
+Activités complémentaires facultatives
+
+MA
+5
+3
+2
+5
 
 30
 
@@ -473,35 +322,30 @@ ACF
 
 31.5
 
-32.5 32/33
+32.5
 
-30
+1
+4
+4
+3
+4
+32/33 30
 
-31
+33
 
-Quota de périodes sur la base des effectifs des degrés 7 à 9
+Quota de périodes calculé sur la base des effectifs des degrés 9 à 11
 
-410.316
-
-1)
-
-Le programme de référence des classes de transition (TR) correspond à celui des classes
-d'orientation (OR) à l'exception des OTC et des 2 périodes de renforcement en français et en
-mathématiques.
+Le programme de référence des classes de transition (TR) correspond à celui des classes d'orientation (OR) à l'exception des
+OTC et des 2 périodes de répétitoire en français et en mathématiques.
+L'italien est en option pour les élèves de 11MO.
+3)
+Le niveau 2 de mathématiques (MAT+) est obligatoire lors du choix de l'OSE. Il est offert, en plus, avec les options OLA, OLM et OSH.
+4)
+Concernant l'informatique, en principe une classe entière et une période maître ou 2 classes équivalent à 3 groupes d'élèves.
+5)
+Concernant les options spécifiques (OS), ne considérer qu'une ligne de la zone grisée pour le total.
+6)
+OLM: italien ou espagnol.
 2)
 
-L'italien est en option pour les élèves de 9MO.
-
-3)
-
-Le niveau 2 de mathématiques (MAT+) est obligatoire lors du choix de l'OSE. Il est offert, en
-plus, avec les options OLA, OLM et OSH.
-4)
-
-Concernant les options spécifiques (OS), ne considérer qu'une ligne de la zone grisée pour le
-total.
-5)
-
-OLM: italien ou espagnol.
-
-3
+2
