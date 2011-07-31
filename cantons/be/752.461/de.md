@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "752.461"
 title: "Dekret über die Wassernutzungsabgaben"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/106763/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/106766/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20274"
 format: "pdf"
 ---
@@ -38,7 +38,8 @@ Ausnahmen von der Abgabepflicht
 Keine Abgaben sind geschuldet für Konzessionen
 a
 
-zur Wasserkraftnutzung mit einer mittleren Bruttoleistung bis 300 Kilowatt,
+zur Wasserkraftnutzung mit einer mittleren Bruttoleistung bis ein Megawatt [Fassung vom 25. 1.
+2011],
 
 b
 
@@ -46,7 +47,11 @@ für Fischzuchtanlagen im öffentlichen Interesse,
 
 c
 
-für die Feuerwehr und den Zivilschutz.
+für die Feuerwehr und den Zivilschutz,
+
+d
+
+für Wärmepumpen. [Eingefügt am 25. 1. 2011]
 
 Art. 4
 Abgabepflichtige
@@ -65,9 +70,9 @@ Staatssteuer entspricht.
 3 Die Bestreitung der Abgabepflicht oder ein anderes Beschwerdeverfahren schieben die Fälligkeit nicht
 
 auf.
+
 Art. 6
 Grundpfandrecht des Kantons
-
 Dem Kanton Bern steht für seine Wasserrechtsabgaben für die zwei letzten Jahre an den Anlagen und
 Bauten des Wasserwerkes und dem dazugehörigen Grund und Boden ein gesetzliches Grundpfandrecht
 gemäss Artikel 109 Absatz 2 Ziffer 4 des Gesetzes vom 28. Mai 1911 betreffend die Einführung des
@@ -109,27 +114,31 @@ Gebrauchswasser
 Die einmalige Abgabe für die Gebrauchswassernutzung beträgt
 a
 
-das Sechsfache des jährlichen Wasserrechtszinses für Trinkwasser, für industrielles und
-gewerbliches Brauchwasser, für Kühlwasser oder für Wärmepumpen,
+das Sechsfache des jährlichen verbrauchsunabhängigen Wasserzinses für Trinkwasser, für
+industrielles und gewerbliches Brauchwasser oder für Kühlwasser, [Fassung vom 25. 1. 2011]
 
 b
 
 das Doppelte des jährlichen Wasserzinses für landwirtschaftliche Bewässerungen,
 Fischzuchtanlagen und alle anderen Nutzungen.
 
-Art. 12
+Art. 12 [Fassung vom 25. 1. 2011]
 Änderung und Erneuerung einer Konzession
-1 Bei der Änderung einer Konzession, die eine Erweiterung des Nutzungsrechtes zur Folge hat, ist eine
+1 Bei der Erneuerung einer Konzession gelten die Ansätze für die erstmalige Erteilung des Rechts.
+2 Dasselbe gilt für die wesentliche Änderung einer Konzession. Davon ist die Abgabe, welche für die
 
-einmalige Abgabe für die Erweiterung geschuldet. Die Ansätze richten sich nach den Artikeln 9 bis 11.
-2 Bei der Erneuerung einer Konzession gelten die Ansätze für die erstmalige Erteilung des Rechts.
+Erteilung der Konzession bezahlt worden ist, anteilsmässig in Abzug zu bringen. Der Abzug erfolgt
+gemäss Artikel 9 Absatz 2.
+3 Bei der unwesentlichen Änderung einer Konzession, die eine Erweiterung des Nutzungsrechtes zur
+
+Folge hat, ist eine einmalige Abgabe für die Erweiterung geschuldet. Die Ansätze richten sich nach den
+Artikeln 9 bis 11.
 
 Art. 13
 Zahlungserleichterungen
 In begründeten Fällen kann die zuständige Stelle der BVE bis zur Inbetriebnahme der
 Wassernutzungsanlagen die einmalige Abgabe stunden oder Zahlungserleichterungen gewähren.
 III. Jährliche Abgaben (Wasserzins)
-
 Art. 14
 Beginn der Wasserzinspflicht
 1 Die Wasserzinspflicht für Wasserkraftnutzungen und die Nutzung des Wassers zur Pumpspeicherung
@@ -152,35 +161,35 @@ Gebrauchswasser
 
 a
 
-Trinkwasser und Wasser für öffentliche Betriebe sieben Franken je konzedierten Minutenliter und
-vier Rappen je bezogenen Kubikmeter Wasser,
+Trinkwasser und Wasser für öffentliche Betriebe sieben Franken je konzedierten Liter pro Minute
+und vier Rappen je bezogenen Kubikmeter Wasser beziehungsweise 20 Prozent des
+verbrauchsunabhängigen Wasserzinses für Notwasserversorgungen, [Fassung vom 25. 1. 2011]
 
 b
 
-industrielles und gewerbliches Brauchwasser zehn Franken je konzedierten Minutenliter und fünf
-Rappen je bezogenen Kubikmeter Wasser,
+industrielles und gewerbliches Brauchwasser zehn Franken je konzedierten Liter pro Minute
+[Fassung vom 25. 1. 2011] und fünf Rappen je bezogenen Kubikmeter Wasser,
 
 c
 
-Kühlwasser sieben Franken je konzediertes Kilowatt und 0,15 Rappen je Kilowattstunde
-eingetragene Wärmeenergie,
+Kühlwasser drei Franken je konzedierten Liter pro Minute [Fassung vom 25. 1. 2011] und 0,15
+Rappen je Kilowattstunde eingetragene Wärmeenergie,
 
 d
 
-Wärmepumpen einen Franken je konzedierten Minutenliter und einen halben Rappen je
-bezogenen Kubikmeter Wasser,
+... [Aufgehoben am 25. 1. 2011]
 
 e
 
-landwirtschaftliche Bewässerungen 80 Franken je bewässerte Hektare,
+landwirtschaftliche Bewässerungen 20 Franken [Fassung vom 25. 1. 2011] je bewässerte Hektare,
 
 f
 
-Fischzuchtanlagen drei Franken je konzedierten Minutenliter,
+Fischzuchtanlagen einen Franken je konzedierten Liter pro Minute, [Fassung vom 25. 1. 2011]
 
 g
 
-andere Nutzungen sechs Franken je konzedierten Minutenliter.
+andere Nutzungen sechs Franken je konzedierten Liter pro Minute [Fassung vom 25. 1. 2011] .
 
 2 Für Gebrauchswassernutzungen aus Oberflächengewässern beträgt der Wasserzins einen Viertel
 
@@ -202,12 +211,13 @@ erhoben.
 
 Art. 18
 Herabsetzung des Wasserzinses
+
 1 In Sonderfällen kann die zuständige Stelle der BVE den jährlichen Wasserzins herabsetzen.
 2 Ein Sonderfall liegt insbesondere vor, wenn
 
 a
 
-die Konzession vor Ablauf ihrer Dauer endet,
+... [Aufgehoben am 25. 1. 2011]
 
 b
 
@@ -215,7 +225,7 @@ ein längerer ausserordentlicher Betriebsunterbruch (Stillhaltung) eintritt,
 
 c
 
-der privatrechtliche Anteil einer konzedierten Nutzung nicht in den Wasserzins einzubeziehen ist,
+... [Aufgehoben am 25. 1. 2011]
 
 d
 
@@ -244,3 +254,11 @@ Inkraftsetzung auf den 1. Januar 1998
 Anhang
 11.11.1996 D
 BAG 97–140, in Kraft am 1. 1. 1998
+Änderungen
+25.1.2011 D
+BAG 11–48, in Kraft am 1. 8. 2011
+Übergangsbestimmungen
+Der Wasserzins für die vor dem Inkrafttreten dieser Änderung konzedierte Nutzung des Wassers zum
+Wärmeeintrag (Gebrauchswassernutzung für Kühlwasser) beträgt bis zum Ersatz der bestehenden
+Kühlanlage oder längstens bis zur Konzessionserneuerung sieben Franken je konzediertes Kilowatt und
+0,15 Rappen je Kilowattstunde eingetragene Wärmeenergie.
