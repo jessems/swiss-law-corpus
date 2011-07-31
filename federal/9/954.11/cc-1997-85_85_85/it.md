@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Ordinanza del 2 dicembre 1996 sulle borse e il commercio di valori mobiliari (Ordinanza sulle borse, OBVM)"
 short: "OBVM"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20090101-it-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20110801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,10 @@ sulle borse e il commercio di valori mobiliari
 954.11
 
 (Ordinanza sulle borse, OBVM)
-del 2 dicembre 1996 (Stato 1° gennaio 2009)
+del 2 dicembre 1996 (Stato 1° agosto 2011)
 
 Il Consiglio federale svizzero,
-vista la legge federale del 24 marzo 19951 sulle borse e il commercio di valori
-mobiliari (LBVM, detta qui di seguito legge),
+vista la legge federale del 24 marzo 19951 sulle borse e il commercio di valori mobiliari (LBVM, detta qui di seguito legge),
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -52,8 +51,7 @@ disposizioni relative all’esclusione di borse dall’assoggettamento e all’a
 f.2
 
 condizioni di autorizzazione per i commercianti svizzeri di valori mobiliari,
-comprese le disposizioni sulle direzioni, i fondi propri, la ripartizione dei
-rischi e il rendiconto (art. 17–29);
+comprese le disposizioni sulle direzioni, i fondi propri, la ripartizione dei rischi e il rendiconto (art. 17–29);
 
 g.
 
@@ -76,7 +74,7 @@ RU 1997 85
 RS 954.1
 2
 Nuovo testo giusta il n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 
 1
 
@@ -152,8 +150,7 @@ RU 2006 5379 all. n . I]. Vedi ora la LF del 23 giu. 2006 sugli investimenti col
 capitale (RS 951.31).
 [RU 1978 1837, 1988 414, 1992 288 all. n. 66 733 disp. fin. art. 7 n. 3 2363 all. n. 2,
 1993 3204, 1995 1328 all. n. 2 3517 I 12 5679, 2000 2355 all n. 28, 2003 232, 2004 1677
-all. n. 4 2617 all. n. 12. RU 2005 5269 all. n. I 3]. Vedi ora la LF del del 17 dic. 2004
-sulla sorveglianza degli assicuratori (RS 961.01).
+all. n. 4 2617 all. n. 12. RU 2005 5269 all. n. I 3]. Vedi ora la LF del del 17 dic. 2004 sulla sorveglianza degli assicuratori (RS 961.01).
 RS 831.40
 
 Borse e commercio di valori mobiliari. O
@@ -282,15 +279,15 @@ FINMA8 può ordinare alla borsa, a una società di audit9 o ad altre persone com
 4
 
 Nuovo testo giusta il n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 Abrogato dal n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.161).
+con effetto dal 1° gen. 2009 (RU 2008 5363).
 Nuova espr. giusta il n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161). Di detta modifica é stato tenuto conto in tutto il
-presente testo.
+in vigore dal 1° gen. 2009 (RU 2008 5363). Di detta modifica é stato tenuto conto in tutto
+il presente testo.
 Nuova espr. giusta il n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161). Di detta modifica é stato tenuto conto in tutto il
-presente testo.
+in vigore dal 1° gen. 2009 (RU 2008 5363). Di detta modifica é stato tenuto conto in tutto
+il presente testo.
 
 Borse e commercio di valori mobiliari. O
 
@@ -341,8 +338,7 @@ b.
 le autorità di sorveglianza estere competenti:
 1. non formulano obiezioni all’attività transfrontaliera delle borse estere,
 2. garantiscono di comunicare alla FINMA le infrazioni alle prescrizioni
-legali e altre irregolarità da parte di commercianti svizzeri di valori
-mobiliari, e
+legali e altre irregolarità da parte di commercianti svizzeri di valori mobiliari, e
 3. sono in grado di prestare assistenza amministrativa alla FINMA.
 
 3 Essa può negare l’autorizzazione in virtù dell’articolo 37 della legge.
@@ -416,7 +412,7 @@ i collaboratori responsabili e le persone che possiedono una partecipazione
 determinante (art. 23);
 
 Nuovo testo giusta il n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 
 Borse e commercio di valori mobiliari. O
 
@@ -501,7 +497,7 @@ devono rendere giuridicamente autonomo il commercio di valori mobiliari.
 11
 
 Nuova espr. giusta il n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 
 7
 
@@ -511,7 +507,7 @@ Borse e commercio di valori mobiliari
 
 3 Per l’accertamento, la limitazione e la sorveglianza dei rischi ai sensi dell’articolo
 
-26 capoverso 1, il commerciante stabilisce in un regolamento o in direttive interne:
+26 capoverso 1,12 il commerciante stabilisce in un regolamento o in direttive interne:
 a.
 
 i principi della gestione dei rischi;
@@ -520,7 +516,7 @@ b.
 
 la competenza e la procedura di autorizzazione per gli affari a rischio.
 
-Art. 2012
+Art. 2013
 
 Sistema di controllo interno
 (art. 10 cpv. 2 lett. a e cpv. 3 LBVM)
@@ -562,6 +558,7 @@ trasformazione di un’impresa esistente in un commerciante.
 
 12
 13
+14
 
 8
 
@@ -569,13 +566,14 @@ a.
 
 dei conti di capitale; e
 
-b.13
+b.14
 
 degli averi dei soci illimitatamente responsabili, se da una dichiarazione
 scritta risulta irrevocabilmente che, in caso di liquidazione, fallimento o procedura di risanamento, sono di grado posteriore ai crediti di tutti gli altri cre-
 
+Questo articolo ha ora un nuovo testo.
 Nuovo testo giusta il n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 Nuovo testo giusta il n. I dell’O del 31 mar. 2004, in vigore dal 1° lug. 2004
 (RU 2004 2781).
 
@@ -596,9 +594,9 @@ una garanzia minima di 1,5 milioni di franchi al posto del capitale minimo ai se
 dei capoversi 2 e 3, per esempio sotto forma di garanzia bancaria o di versamento in
 contanti su un conto bancario bloccato.
 5 In singoli casi fondati la FINMA può autorizzare un’altra soglia di garanzia.
-6 Per le banche valgono le disposizioni dell’ordinanza del 29 settembre 200614 sui
+6 Per le banche valgono le disposizioni dell’ordinanza del 29 settembre 200615 sui
 
-fondi propri.15
+fondi propri.16
 Art. 23
 
 Indicazioni sui collaboratori responsabili e sulle persone
@@ -611,9 +609,7 @@ collaboratori responsabili e sulle persone che possiedono partecipazioni determi
 a.
 
 nel caso delle persone fisiche: indicazioni sulla nazionalità, il domicilio, le
-partecipazioni determinanti ad altre società e le procedure giudiziarie e
-amministrative in corso, nonché un curriculum vitae firmato, referenze e un
-estratto del casellario giudiziario;
+partecipazioni determinanti ad altre società e le procedure giudiziarie e amministrative in corso, nonché un curriculum vitae firmato, referenze e un estratto del casellario giudiziario;
 
 b.
 
@@ -625,6 +621,10 @@ concluse o in corso.
 2 Per le persone che possiedono partecipazioni determinanti la richiesta di autoriz-
 
 zazione contiene inoltre:
+
+15
+16
+
 a.
 
 le quote di partecipazione;
@@ -633,29 +633,26 @@ b.
 
 la dichiarazione di cui all’articolo 28 capoverso 2.
 
-3 Sono collaboratori responsabili del commerciante ai sensi dell’articolo 10 capo-
-
-verso 2 lettera d della legge:
-
-14
-15
-
 RS 952.03
 Nuovo testo giusta il n. 2 dell’all. 7 all’O del 29 set. 2006 sui fondi propri e la ripartizione
 dei rischi delle banche e dei commercianti di valori mobiliari, in vigore dal 1° gen. 2007
-(RS 952.03).
+(RU 2006 4307).
 
 9
 
 954.11
-a.
 
 Borse e commercio di valori mobiliari
+
+3 Sono collaboratori responsabili del commerciante ai sensi dell’articolo 10 capo-
+
+verso 2 lettera d della legge:
+a.
 
 i membri dell’organo supremo di direzione, di sorveglianza e di controllo,
 nonché della direzione;
 
-b.16 capo dell’organo di revisione interno.
+b.17 capo dell’organo di revisione interno.
 4 Sono persone che possiedono partecipazioni determinanti (qualificate) ai sensi del-
 
 l’articolo 10 capoverso 2 lettera d della legge le persone fisiche e giuridiche che possiedono direttamente o indirettamente almeno il 10 per cento del capitale o dei diritti
@@ -704,24 +701,24 @@ alla società di audit.
 registro di commercio e mettere in vigore le modificazioni dei regolamenti soltanto
 quand’esse sono state approvate dalla FINMA.
 
-16
+17
 
 10
 
 Nuovo testo giusta il n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 
 Borse e commercio di valori mobiliari. O
 
-Art. 2617
+Art. 2618
 
 954.11
 
 Contratti di pegno
 (art. 11a LBVM)
 
-Per i contratti di pegno si applica l’articolo 33 dell’ordinanza del 17 maggio 197218
-sulle banche.
+Per i contratti di pegno si applica l’articolo 3319 dell’ordinanza del 17 maggio
+197220 sulle banche.
 Art. 27
 
 Appartenenza ad una borsa
@@ -759,11 +756,14 @@ possiedono una partecipazione determinante il giorno della chiusura, nonché eve
 tazione ai sensi del capoverso 2 e dell’articolo 23 capoverso 1, sempre che la
 FINMA non ne disponga già in virtù di una precedente notifica.
 
-17
 18
+19
+20
 
 Nuovo testo giusta il n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
+Questo articolo è abrogato. Vedi oggi: la LF del 3 ott. 2008 sui titoli contabili
+(SR 957.1).
 RS 952.02
 
 11
@@ -774,13 +774,13 @@ Borse e commercio di valori mobiliari
 
 Sezione 3:
 Disposizioni sui fondi propri, la ripartizione dei rischi e il rendiconto
-Art. 2919
+Art. 2921
 
 Fondi propri, ripartizione dei rischi e rendiconto
 
-1 Le disposizioni dell’ordinanza 29 settembre 200620 sui fondi propri e le disposizio-
+1 Le disposizioni dell’ordinanza 29 settembre 200622 sui fondi propri e le disposizio-
 
-ni dell’ordinanza del 17 maggio 197221 sulle banche relative ai conti annuali (art. 23
+ni dell’ordinanza del 17 maggio 197223 sulle banche relative ai conti annuali (art. 23
 segg.) si applicano anche ai commercianti di valori mobiliari.
 2 In singoli casi fondati la FINMA può eccezionalmente:
 
@@ -790,13 +790,12 @@ autorizzare facilitazioni;
 
 b.
 
-ordinare inasprimenti in merito ai fondi propri e alle disposizioni sulla ripartizione dei rischi; in particolare essa può esigere che il commerciante di
-valori mobiliari documenti i fondi propri a brevi intervalli di tempo conformemente all’articolo 13 dell’ordinanza del 29 settembre 2006 sui fondi propri.
+ordinare inasprimenti in merito ai fondi propri e alle disposizioni sulla ripartizione dei rischi; in particolare essa può esigere che il commerciante di valori mobiliari documenti i fondi propri a brevi intervalli di tempo conformemente all’articolo 13 dell’ordinanza del 29 settembre 2006 sui fondi propri.
 
 3I
 
 fondi propri dei commercianti di valori mobiliari non soggetti alla legge
-dell’8 novembre 193422 sulle banche devono ammontare almeno a un quarto dei
+dell’8 novembre 193424 sulle banche devono ammontare almeno a un quarto dei
 costi complessivi annuali, qualora:
 a.
 
@@ -813,30 +812,30 @@ i fondi propri di base secondo l’articolo 18 dell’ordinanza del 29 settembre
 esercizio, nelle posizioni 1.5.1 (spese per il personale), 1.5.2 (spese per il materiale),
 2.2 (ammortamenti sugli immobilizzi) e 2.3 (rettifiche di valore, accantonamenti e
 perdite) di cui all’articolo 25a capoverso 1 dell’ordinanza sulle banche del 17 maggio 1972.
-Art. 29a23
+Art. 29a25
 
 Garanzia dei depositi
 (art. 17, 19 e 36a LBVM)
 
-1 L’articolo 19 dell’ordinanza del 17 maggio 197224 sulle banche è applicabile ai
+1 L’articolo 19 dell’ordinanza del 17 maggio 197226 sulle banche è applicabile ai
 
 commercianti di valori mobiliari che devono garantire delle liquidità supplementari
-secondo l’articolo 37h capoverso 3 della legge dell’8 novembre 193425 sulle banche.
+secondo l’articolo 37h capoverso 3 della legge dell’8 novembre 193427 sulle banche.
 
-19
-
-20
 21
+
 22
 23
 24
 25
+26
+27
 
 12
 
 Nuovo testo giusta il n. 2 dell’all. 7 all’O del 29 set. 2006 sui fondi propri e la ripartizione
 dei rischi delle banche e dei commercianti di valori mobiliari, in vigore dal 1° gen. 2007
-(RS 952.03).
+(RU 2006 4307).
 RS 952.03
 RS 952.02
 RS 952.0
@@ -849,10 +848,10 @@ Borse e commercio di valori mobiliari. O
 954.11
 
 2 Nell’ambito della sua attività di verifica, la società di audit esamina se sono presenti le liquidità supplementari necessarie e indica il risultato di tale esame nel suo
-rapporto di audit.26
+rapporto di audit.28
 
 …
-Art. 30 a 3727
+Art. 30 a 3729
 
 Capitolo 4: Commercianti esteri
 Sezione 1: Disposizioni generali
@@ -891,19 +890,18 @@ Obbligo di autorizzazione
 
 a.
 
-26
-27
+28
+29
 
 occupa in Svizzera persone che, a titolo professionale e permanente, in Svizzera e dalla Svizzera:
-1. negoziano per lui valori mobiliari, tengono conti della clientela o lo
-impegnano giuridicamente (succursale),
+1. negoziano per lui valori mobiliari, tengono conti della clientela o lo impegnano giuridicamente (succursale),
 2. sono attive per lui diversamente dal numero 1, in particolare gli trasmettono ordini della clientela e lo rappresentano a scopo pubblicitario
 o ad altri scopi (rappresentanza);
 
 Nuovo testo giusta il n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 Abrogati dal n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.161).
+con effetto dal 1° gen. 2009 (RU 2008 5363).
 
 13
 
@@ -961,8 +959,7 @@ all’apertura della succursale;
 d.
 
 le competenti autorità estere di sorveglianza si impegnano a comunicare
-immediatamente alla FINMA l’insorgere di avvenimenti che potrebbero
-seriamente pregiudicare gli averi della clientela presso la succursale;
+immediatamente alla FINMA l’insorgere di avvenimenti che potrebbero seriamente pregiudicare gli averi della clientela presso la succursale;
 
 e.
 
@@ -970,9 +967,7 @@ le competenti autorità estere di sorveglianza sono in grado di prestare assiste
 
 f.
 
-la succursale è organizzata in funzione della sua attività e dispone di un
-regolamento che ne descrive esattamente il campo di attività e prevede
-un’organizzazione amministrativa corrispondente a questa attività;
+la succursale è organizzata in funzione della sua attività e dispone di un regolamento che ne descrive esattamente il campo di attività e prevede un’organizzazione amministrativa corrispondente a questa attività;
 
 g.
 
@@ -1021,7 +1016,7 @@ FINMA.
 
 2 Le succursali devono adempiere in comune le condizioni della legge e della pre-
 
-sente ordinanza. Un solo rapporto di audit28 è sufficiente.
+sente ordinanza. Un solo rapporto di audit30 è sufficiente.
 Art. 44
 
 Garanzie
@@ -1041,7 +1036,7 @@ do le prescrizioni applicabili al commerciante estero, sempre che soddisfino gli
 standard internazionali in materia di rendiconto.
 2 Devono essere allibrati separatamente i crediti e gli impegni:
 
-28
+30
 
 a.
 
@@ -1053,7 +1048,7 @@ nei confronti di imprese o società immobiliari attive nel settore finanziario,
 se:
 
 Nuova espr. giusta il n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 
 15
 
@@ -1065,8 +1060,7 @@ Borse e commercio di valori mobiliari
 2.
 
 il commerciante estero forma con esse un’entità economica; oppure
-si deve supporre che il commerciante estero è legalmente o di fatto
-tenuto a sostenere simili imprese.
+si deve supporre che il commerciante estero è legalmente o di fatto tenuto a sostenere simili imprese.
 
 3 Il capoverso 2 si applica anche alle operazioni fuori bilancio.
 4 La succursale trasmette tre esemplari dei suoi conti annuali e delle chiusure inter-
@@ -1082,7 +1076,7 @@ disposizione della stampa o di qualsiasi interessato il rapporto di gestione del
 2 Il rapporto di gestione del commerciante estero deve essere redatto in una lingua
 
 ufficiale svizzera o in inglese.
-Art. 4729
+Art. 4731
 Art. 48
 
 Dissoluzione di una succursale
@@ -1118,12 +1112,12 @@ i dirigenti che ne sono responsabili offrono la garanzia di un’attività di ra
 
 commercianti esteri.
 
-29
+31
 
 16
 
 Abrogato dal n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.161).
+con effetto dal 1° gen. 2009 (RU 2008 5363).
 
 Borse e commercio di valori mobiliari. O
 
@@ -1160,7 +1154,10 @@ Il commerciante estero notifica alla FINMA la dissoluzione della rappresentanza.
 
 Sezione 4: Membri esteri di una borsa
 Art. 53
+
+Commercianti esteri32
 (art. 10 cpv. 4, nonché art. 37 LBVM)
+
 1 La FINMA concede l’autorizzazione al commerciante estero che intende affiliarsi
 
 ad una borsa con sede in Svizzera, se:
@@ -1181,12 +1178,35 @@ le competenti autorità estere di sorveglianza sono in grado di fornire assisten
 3 Gli articoli 12 a 14, 16 e 17 della legge non sono applicabili ai membri esteri delle
 
 borse.
+Art. 53a33
+
+Commercianti per conto proprio esteri non sottoposti a sorveglianza
+(art. 10 cpv. 4 e 37 LBVM)
+
+1 La FINMA può concedere l’autorizzazione di membro estero di una borsa al com-
+
+merciante per conto proprio estero che nello Stato di sede non sottostà ad
+un’adeguata sorveglianza, se egli adempie le condizioni di cui all’articolo 10 capoverso 2 della legge.
+32
+33
+
+Introdotto dal n. I dell'O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3461).
+Introdotto dal n. I dell'O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3461).
 
 17
 
 954.11
 
 Borse e commercio di valori mobiliari
+
+2 Essa può negare l’autorizzazione in virtù dell’articolo 37 della legge.
+3 Il commerciante per conto proprio deve fornire alla FINMA e alla borsa tutte le
+
+informazioni e i documenti necessari per l’adempimento della loro attività di vigilanza.
+4 La FINMA può esonerare il commerciante per conto proprio dall’osservanza degli
+
+articoli 12–14, 16 e 17 della legge, se è tenuto conto in altro modo dell’obiettivo di
+protezione di tali disposizioni.
 
 Capitolo 5:
 Offerte pubbliche di acquisto: annullamento dei titoli restanti
@@ -1238,11 +1258,15 @@ Dominazione estera
 1 Le borse e i commercianti organizzati secondo il diritto svizzero sono ritenuti
 
 dominati dall’estero se persone straniere che possiedono partecipazioni determinanti
+18
+
+Borse e commercio di valori mobiliari. O
+
+954.11
+
 vi partecipano direttamente o indirettamente con oltre la metà dei diritti di voto o vi
 esercitano altrimenti un influsso determinante.
 2 Si considerano persone straniere:
-
-18
 
 a.
 
@@ -1254,10 +1278,6 @@ b.
 le persone giuridiche e le società di persone che hanno la loro sede all’estero
 oppure quelle con sede in Svizzera e dominate da persone ai sensi della lettera a.
 
-Borse e commercio di valori mobiliari. O
-
-954.11
-
 3 Le borse e i commercianti che passano sotto dominazione straniera devono chiede-
 
 re l’autorizzazione della FINMA. Lo stesso dicasi delle borse e dei commercianti
@@ -1268,48 +1288,15 @@ comunicano alla FINMA tutti i fatti che lasciano presupporre una dominazione
 estera della borsa o del commerciante o un cambiamento delle persone straniere che
 possiedono partecipazioni determinanti.
 5 Alle banche sotto dominazione estera si applicano esclusivamente le prescrizioni
-della legge federale dell’8 novembre 193430 su le banche e le casse di risparmio.
+della legge federale dell’8 novembre 193434 su le banche e le casse di risparmio.
 
 Capitolo 7: Disposizioni finali
 Art. 57
 
 Modificazione del diritto vigente
 
-1. L’ordinanza del 17 maggio 197231 sulle banche è modificata come segue:
-Art. 2a lett. c
-Abrogata
-Art. 7 cpv. 1 e 2
-…
-Art. 9
-…
-Art. 40
-…
-Art. 40a
-…
-Art. 50a cpv. 1
-…
-Art. 51a cpv. 3
-…
-
-30
-31
-
-RS 952.0
-RS 952.02. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-19
-
-954.11
-
-Borse e commercio di valori mobiliari
-
-2. L’ordinanza del 19 ottobre 199432 sui fondi di investimento è modificata come
-segue:
-Art. 23
-…
-Art. 56 cpv. 4
-…
-Art. 5833
+…35
+Art. 5836
 Art. 59
 
 Entrata in vigore
@@ -1319,17 +1306,24 @@ Entrata in vigore
 so 2.
 2 L’entrata in vigore degli articoli 54 e 55, nonché dell’articolo 58 capoversi 8 a 11
 
-sarà stabilita ulteriormente.34
+sarà stabilita ulteriormente.37
 
-32
-33
 34
+35
+36
+37
+
+RS 952.0
+Le mod. possono essere consultate alla RU 1997 85.
+Abrogato dal n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5363).
+L’entrata in vigore è stata fissata al 1° gen. 1998 dall’art. 2 dell’O del 13 ago. 1997
+(RU 1997 2044).
+
+19
+
+954.11
 
 20
 
-[RU 1994 2547, 1997 2774 n. II 64, 2000 2713, 2004 2073 3535. RU 2006 5787
-allegato 3 n. I]
-Abrogato dal n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.161).
-L’entrata in vigore è stata fissata al 1° gen. 1998 dall’art. 2 dell’O del 13 ago. 1997
-(RU 1997 2044).
+Borse e commercio di valori mobiliari

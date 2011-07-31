@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Verordnung vom 2. Dezember 1996 über die Börsen und den Effektenhandel (Börsenverordnung, BEHV)"
 short: "BEHV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20090101-de-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20110801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 954.11
 
 (Börsenverordnung, BEHV)
-vom 2. Dezember 1996 (Stand am 1. Januar 2009)
+vom 2. Dezember 1996 (Stand am 1. August 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 24. März 19951 über die Börsen
@@ -76,7 +76,7 @@ AS 1997 85
 SR 954.1
 2
 Fassung gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 
 1
 
@@ -171,8 +171,7 @@ Börsenverordnung
 
 a.
 
-in- und ausländische Banken und Effektenhändler oder andere staatlich
-beaufsichtigte Unternehmen;
+in- und ausländische Banken und Effektenhändler oder andere staatlich beaufsichtigte Unternehmen;
 
 b.
 
@@ -293,14 +292,14 @@ Mitglieder zulässt oder im Ausland eine Tochtergesellschaft, eine Zweigniederla
 4
 
 Fassung gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 Aufgehoben durch Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (SR 956.161).
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
 Ausdruck gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161). Die Anpassung wurde im ganzen Text
+in Kraft seit 1. Jan. 2009 (AS 2008 5363). Die Anpassung wurde im ganzen Text
 vorgenommen.
 Ausdruck gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161). Die Anpassung wurde im ganzen Text
+in Kraft seit 1. Jan. 2009 (AS 2008 5363). Die Anpassung wurde im ganzen Text
 vorgenommen.
 
 Börsenverordnung
@@ -432,7 +431,7 @@ bei, namentlich seine Statuten oder Gesellschaftsverträge und die Reglemente.
 6
 
 Fassung gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 
 Börsenverordnung
 
@@ -507,7 +506,10 @@ hauptsächlich im Finanzbereich tätig sind, müssen das Effektenhandelsgeschäf
 rechtlich verselbständigen.
 3 Der Effektenhändler legt zur Erfassung, Begrenzung und Überwachung der Risi-
 
-ken nach Artikel 26 Absatz 1 in einem Reglement oder in internen Richtlinien fest:
+ken nach Artikel 26 Absatz 111 in einem Reglement oder in internen Richtlinien fest:
+
+11
+
 a.
 
 die Grundzüge des Risikomanagements;
@@ -516,13 +518,15 @@ b.
 
 die Zuständigkeit und das Verfahren für die Bewilligung von risikobehafteten Geschäften.
 
+Dieser Art. hat heute eine neue Fassung.
+
 7
 
 954.11
 
 Kredit
 
-Art. 2011
+Art. 2012
 
 Internes Kontrollsystem
 (Art. 10 Abs. 2 Bst. a und Abs. 3 BEHG)
@@ -563,23 +567,24 @@ a.
 
 die Kapitalkonten; und
 
-b.12
+b.13
 
 die Guthaben der unbeschränkt haftenden Gesellschafter, sofern aus einer
-schriftlichen Erklärung hervorgeht, dass sie unwiderruflich im Falle der
-Liquidation, des Konkurses oder Sanierungsverfahrens den Forderungen aller übrigen Gläubiger im Rang nachgehen und dass sie weder mit Forderungen des Effektenhändlers verrechnet noch aus Vermögenswerten des Effektenhändlers sichergestellt werden.
+schriftlichen Erklärung hervorgeht, dass sie unwiderruflich im Falle der Liquidation, des Konkurses oder Sanierungsverfahrens den Forderungen aller
+übrigen Gläubiger im Rang nachgehen und dass sie weder mit Forderungen
+des Effektenhändlers verrechnet noch aus Vermögenswerten des Effektenhändlers sichergestellt werden.
 
 3 Die Guthaben nach Absatz 2 können nur angerechnet werden, wenn aus einer bei
 
 der Prüfgesellschaft hinterlegten schriftlichen Erklärung die Verpflichtung des
 Effektenhändlers hervorgeht, keinen der zwei Kapitalbestandteile ohne vorgängige
-11
 12
+13
 
 8
 
 Fassung gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 Fassung gemäss Ziff. I der V vom 31. März 2004, in Kraft seit 1. Juli 2004
 (AS 2004 2781).
 
@@ -598,7 +603,7 @@ anstelle eines Mindestkapitals nach den Absätzen 2 und 3 eine Sicherheit von mi
 legen.
 6 Für Banken gelten die Bestimmungen der Eigenmittelverordnung vom 29. Sep-
 
-tember 200613.14
+tember 200614.15
 Art. 23
 
 Angaben über die verantwortlichen Mitarbeiterinnen und Mitarbeiter
@@ -618,9 +623,8 @@ und einen Strafregisterauszug;
 b.
 
 bei Gesellschaften: die Statuten oder Gesellschaftsverträge, einen Auszug
-aus dem Handelsregister oder eine entsprechende Bestätigung, einen
-Beschrieb der Geschäftstätigkeiten, der finanziellen Situation und, gegebenenfalls, der Gruppenstruktur sowie Angaben über abgeschlossene oder
-hängige Gerichts- und Verwaltungsverfahren.
+aus dem Handelsregister oder eine entsprechende Bestätigung, einen Beschrieb der Geschäftstätigkeiten, der finanziellen Situation und, gegebenenfalls, der Gruppenstruktur sowie Angaben über abgeschlossene oder hängige
+Gerichts- und Verwaltungsverfahren.
 
 2 Das Bewilligungsgesuch enthält für die massgebend Beteiligten zusätzlich:
 
@@ -640,17 +644,17 @@ a.
 die Mitglieder des Organs für Oberleitung, Aufsicht und Kontrolle sowie der
 Geschäftsführung;
 
-b.15 die Leiterin oder der Leiter der internen Revisionsstelle.
+b.16 die Leiterin oder der Leiter der internen Revisionsstelle.
 
-13
 14
 15
+16
 
 SR 952.03
 Fassung gemäss Anhang 7 Ziff. 2 der Eigenmittelverordnung vom 29. Sept. 2006,
-in Kraft seit 1. Jan. 2007 (SR 952.03).
+in Kraft seit 1. Jan. 2007 (AS 2006 4307).
 Fassung gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 
 9
 
@@ -686,8 +690,7 @@ jede Änderung der Statuten oder Gesellschaftsverträge und Reglemente;
 b.
 
 die Absicht, im Ausland eine Tochtergesellschaft, eine Zweigniederlassung
-oder eine Vertretung zu errichten, mit den Angaben nach Artikel 18
-Absatz 5;
+oder eine Vertretung zu errichten, mit den Angaben nach Artikel 18 Absatz 5;
 
 c.
 
@@ -706,21 +709,23 @@ Prüfgesellschaft gemeldet werden.
 
 ter anmelden und Reglementsänderungen in Kraft setzen, wenn die FINMA die
 entsprechenden Änderungen genehmigt hat.
-Art. 2616
+Art. 2617
 
 Verpfändungsverträge
 (Art. 11a BEHG)
 
-Für Verpfändungsverträge ist Artikel 33 der Bankenverordnung vom 17. Mai 197217
+Für Verpfändungsverträge ist Artikel 3318 der Bankenverordnung vom 17. Mai 197219
 anwendbar.
-
-16
 17
+18
+19
 
 10
 
 Fassung gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
+Dieser Artikel ist aufgehoben. Siehe heute: das Bucheffektengesetz vom 3. Okt. 2008
+(SR 957.1).
 SR 952.02
 
 Börsenverordnung
@@ -752,33 +757,30 @@ eingeräumt haben.
 3 Der Effektenhändler meldet der FINMA die Personen, welche die Voraussetzun-
 
 gen nach Absatz 1 erfüllen, sobald er davon Kenntnis erhält.
-4 Der
+4 Der Effektenhändler reicht der FINMA innert 60 Tagen nach Abschluss des Ge-
 
-Effektenhändler reicht der FINMA innert 60 Tagen nach Abschluss des
-Geschäftsjahres eine Aufstellung der an ihm massgebend Beteiligten ein. Die Aufstellung enthält Angaben über die Identität und die Beteiligungsquote aller am
-Abschlusstag massgebend Beteiligten sowie allfällige Veränderungen gegenüber
-dem Vorjahr.
-
+schäftsjahres eine Aufstellung der an ihm massgebend Beteiligten ein. Die Aufstellung enthält Angaben über die Identität und die Beteiligungsquote aller am Abschlusstag massgebend Beteiligten sowie allfällige Veränderungen gegenüber dem
+Vorjahr.
 5 Die Meldungen nach den Absätzen 3 und 4 enthalten zusätzlich die Angaben und
 Unterlagen nach Absatz 2 und Artikel 23 Absatz 1, soweit die FINMA darüber nicht
 bereits aufgrund einer früheren Meldung verfügt.
 
 3. Abschnitt:
 Eigenmittel-, Risikoverteilungs- und Rechnungslegungsvorschriften
-Art. 2918
+Art. 2920
 
 Eigenmittel, Risikoverteilung und Rechnungslegung
 
-1 Die Bestimmungen der Eigenmittelverordnung vom 29. September 200619 sowie
+1 Die Bestimmungen der Eigenmittelverordnung vom 29. September 200621 sowie
 
-die Bestimmungen der Bankenverordnung vom 17. Mai 197220 über die Jahresrechnung (Art. 23 ff.) gelten auch für Effektenhändler.
+die Bestimmungen der Bankenverordnung vom 17. Mai 197222 über die Jahresrechnung (Art. 23 ff.) gelten auch für Effektenhändler.
 
-18
-19
 20
+21
+22
 
 Fassung gemäss Anhang 7 Ziff. 2 der Eigenmittelverordnung vom 29. Sept. 2006,
-in Kraft seit 1. Jan. 2007 (SR 952.03).
+in Kraft seit 1. Jan. 2007 (AS 2006 4307).
 SR 952.03
 SR 952.02
 
@@ -799,7 +801,7 @@ b.
 Verschärfungen in Bezug auf die Eigenmittel und die Risikoverteilungsvorschriften anordnen, insbesondere kann sie verlangen, dass der Effektenhändler Eigenmittelausweise nach Artikel 13 der Eigenmittelverordnung vom
 29. September 2006 in kürzeren zeitlichen Abständen erstellt.
 
-3 Bei nicht dem Bankengesetz vom 8. November 193421 unterstellten Effektenhänd-
+3 Bei nicht dem Bankengesetz vom 8. November 193423 unterstellten Effektenhänd-
 
 lern müssen die Eigenmittel mindestens einen Viertel der jährlichen Vollkosten
 betragen, wenn:
@@ -814,28 +816,27 @@ das Kernkapital nach Artikel 18 der Eigenmittelverordnung vom 29. September 2006
 4 Als Vollkosten gelten die Aufwendungen, die in der Erfolgsrechnung des letzten
 
 Jahresabschlusses unter den Positionen 1.5.1 (Personalaufwand), 1.5.2 (Sachaufwand), 2.2 (Abschreibungen auf dem Anlagevermögen) und 2.3 (Wertberichtigungen, Rückstellungen und Verluste) nach Artikel 25a Absatz 1 der Bankenverordnung vom 17. Mai 1972 ausgewiesen sind.
-Art. 29a22
+Art. 29a24
 
 Einlagensicherung
 (Art. 17, Art. 19 und 36a BEHG)
 
 1 Für Effektenhändler, die Zusatzliquidität nach Artikel 37h Absatz 3 des Banken-
 
-gesetzes vom 8. November 193423 sicherzustellen haben, gilt Artikel 19 der Bankenverordnung vom 17. Mai 197224.
-2 Die
+gesetzes vom 8. November 193425 sicherzustellen haben, gilt Artikel 19 der Bankenverordnung vom 17. Mai 197226.
+2 Die Prüfgesellschaft prüft im Rahmen ihrer Prüftätigkeit, ob die notwendige Zu-
 
-Prüfgesellschaft prüft im Rahmen ihrer Prüftätigkeit, ob die notwendige
-Zusatzliquidität vorhanden ist, und hält das Prüfergebnis in ihrem Prüfbericht fest.25
+satzliquidität vorhanden ist, und hält das Prüfergebnis in ihrem Prüfbericht fest.27
 
 …
-Art. 30–3726
+Art. 30–3728
 
-21
-22
 23
 24
 25
 26
+27
+28
 
 12
 
@@ -845,9 +846,9 @@ Eingefügt durch Ziff. III der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
 SR 952.0
 SR 952.02
 Fassung gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 Aufgehoben durch Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (SR 956.161).
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
 
 Börsenverordnung
 
@@ -873,8 +874,7 @@ in der Firma, in der Bezeichnung des Geschäftszweckes oder in Geschäftsunterla
 
 c.
 
-den Effektenhandel im Sinne von Artikel 2 Buchstabe d des Gesetzes
-betreibt.
+den Effektenhandel im Sinne von Artikel 2 Buchstabe d des Gesetzes betreibt.
 
 2 Wird der ausländische Effektenhändler tatsächlich in der Schweiz geleitet oder
 
@@ -996,8 +996,7 @@ Eintragung ins Handelsregister
 (Art. 10 Abs. 3 und 4 BEHG)
 
 Der ausländische Effektenhändler darf die Zweigniederlassung erst zur Eintragung
-ins Handelsregister anmelden, wenn ihm die FINMA die Bewilligung zu ihrer
-Errichtung erteilt hat.
+ins Handelsregister anmelden, wenn ihm die FINMA die Bewilligung zu ihrer Errichtung erteilt hat.
 Art. 43
 
 Mehrere Zweigniederlassungen
@@ -1016,7 +1015,7 @@ unter ihnen eine bezeichnen, die für die Beziehungen zur FINMA verantwortlich i
 
 2 Diese Zweigniederlassungen müssen die Voraussetzungen des Gesetzes und dieser
 
-Verordnung gemeinsam erfüllen. Es genügt ein Prüfbericht27.
+Verordnung gemeinsam erfüllen. Es genügt ein Prüfbericht29.
 Art. 44
 
 Sicherheiten
@@ -1037,6 +1036,8 @@ nach den Vorschriften erstellen, die auf den ausländischen Effektenhändler Anw
 
 2 Separat auszuweisen sind die Forderungen und Verpflichtungen:
 
+29
+
 a.
 
 gegenüber dem ausländischen Effektenhändler;
@@ -1048,12 +1049,8 @@ gegenüber den im Finanzbereich tätigen Unternehmungen oder Immobiliengesellsch
 bildet, oder
 2. anzunehmen ist, dass der ausländische Effektenhändler rechtlich verpflichtet oder faktisch gezwungen ist, einem solchen Unternehmen beizustehen.
 
-3 Absatz 2 gilt auch für die Ausserbilanzgeschäfte.
-
-27
-
 Ausdruck gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161). Die Anpassung wurde im ganzen Text
+in Kraft seit 1. Jan. 2009 (AS 2008 5363). Die Anpassung wurde im ganzen Text
 vorgenommen.
 
 15
@@ -1062,6 +1059,7 @@ vorgenommen.
 
 Kredit
 
+3 Absatz 2 gilt auch für die Ausserbilanzgeschäfte.
 4 Die Zweigniederlassung übergibt ihre Jahresrechnungen und Zwischenabschlüsse
 
 der FINMA in drei Exemplaren. Eine Veröffentlichung ist nicht erforderlich.
@@ -1078,7 +1076,7 @@ allen, die es verlangen, zur Verfügung und sendet der FINMA ein Exemplar.
 2 Der Geschäftsbericht des ausländischen Effektenhändlers muss in einer schweizeri-
 
 schen Amtssprache oder in Englisch verfasst sein.
-Art. 4728
+Art. 4730
 Art. 48
 
 Aufhebung einer Zweigniederlassung
@@ -1113,24 +1111,25 @@ die mit ihrer Leitung betrauten Personen Gewähr für eine einwandfreie Vertretu
 3 Die Artikel 12–14, 16 und 17 des Gesetzes sind auf Vertretungen ausländischer
 
 Effektenhändler nicht anwendbar.
+
+30
+
+16
+
+Aufgehoben durch Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+
+Börsenverordnung
+
 Art. 50
+
+954.11
 
 Mehrere Vertretungen
 (Art. 10 Abs. 4 BEHG)
 
 Errichtet ein ausländischer Effektenhändler mehrere Vertretungen in der Schweiz, so
 muss er:
-28
-
-16
-
-Aufgehoben durch Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (SR 956.161).
-
-Börsenverordnung
-
-954.11
-
 a.
 
 für jede eine Bewilligung einholen;
@@ -1155,6 +1154,9 @@ mit.
 
 4. Abschnitt: Ausländische Börsenmitglieder
 Art. 53
+
+Ausländische Effektenhändler31
+
 (Art. 10 Abs. 4 und Art. 37 BEHG)
 1 Die FINMA erteilt dem ausländischen Effektenhändler, der Mitglied einer Börse
 
@@ -1178,6 +1180,35 @@ FINMA Amtshilfe zu leisten.
 
 nicht anwendbar.
 
+31
+
+Eingefügt durch Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3461).
+
+17
+
+954.11
+
+Kredit
+
+Art. 53a32
+
+Nichtbeaufsichtigte ausländische Eigenhändler
+(Art. 10 Abs. 4 und 37 BEHG)
+
+1 Die FINMA kann dem ausländischen Eigenhändler, der im Sitzstaat keiner ange-
+
+messenen Aufsicht untersteht, eine Bewilligung als ausländisches Börsenmitglied
+erteilen, wenn er die Voraussetzungen von Artikel 10 Absatz 2 des Gesetzes erfüllt.
+2 Sie kann nach Artikel 37 des Gesetzes die Bewilligung verweigern.
+3 Der Eigenhändler ist verpflichtet, der FINMA und der Börse sämtliche Auskünfte
+
+zu erteilen und Unterlagen herauszugeben, die sie zur Erfüllung ihrer Aufsichtstätigkeit benötigen.
+4 Die FINMA kann den Eigenhändler von der Einhaltung der Artikel 12–14, 16 und
+
+17 des Gesetzes befreien, wenn dem Schutzzweck dieser Bestimmungen auf andere
+Weise Rechnung getragen wird.
+
 5. Kapitel:
 Öffentliche Kaufangebote: Kraftloserklärung der restlichen
 Beteiligungspapiere
@@ -1189,13 +1220,6 @@ Berechnung der Stimmrechte
 Zur Feststellung, ob der Grenzwert von 98 Prozent nach Artikel 33 Absatz 1 des
 Gesetzes überschritten ist oder nicht, werden neben den direkt gehaltenen Aktien
 auch die Aktien berücksichtigt:
-
-17
-
-954.11
-
-Kredit
-
 a.
 
 deren Stimmrechte ruhen;
@@ -1218,13 +1242,24 @@ beitreten können. Die Richterin oder der Richter setzt dafür eine Frist von mi
 
 blatt zu veröffentlichen. In besonderen Fällen kann die Richterin oder der Richter
 noch in anderer Weise für angemessene Veröffentlichung sorgen.
+
+32
+
+18
+
+Eingefügt durch Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. August 2011
+(AS 2011 3461).
+
+Börsenverordnung
+
+954.11
+
 3 Treten Aktionäre dem Verfahren bei, so sind sie in ihren Prozesshandlungen von
 
 der beklagten Gesellschaft unabhängig.
-4 Die
+4 Die Kraftloserklärung ist sofort im Schweizerischen Handelsamtsblatt, nach Er-
 
-Kraftloserklärung ist sofort im Schweizerischen Handelsamtsblatt, nach
-Ermessen der Richterin oder des Richters auch anderweitig, zu veröffentlichen.
+messen der Richterin oder des Richters auch anderweitig, zu veröffentlichen.
 
 6. Kapitel: Verhältnis zum Ausland
 Art. 56
@@ -1259,53 +1294,22 @@ Effektenhändlers melden der FINMA alle Tatsachen, die auf eine ausländische
 Beherrschung der Börse oder des Effektenhändlers oder auf einen Wechsel von
 ausländischen Personen mit massgebenden Beteiligungen schliessen lassen.
 
-18
-
-Börsenverordnung
-
-954.11
-
 5 Für ausländisch beherrschte Banken gelten ausschliesslich die Vorschriften des
 
-Bankengesetzes vom 8. November 193429.
+Bankengesetzes vom 8. November 193433.
 
 7. Kapitel: Schlussbestimmungen
 Art. 57
 
 Änderung bisherigen Rechts
 
-1. Die Bankenverordnung vom 17. Mai 197230 wird wie folgt geändert:
-Art. 2a Bst. c
-Aufgehoben
-Art. 7 Abs. 1
-…
-Art. 7 Abs. 2
-Aufgehoben
-Art. 9
-…
-Art. 40
-…
-Art. 40a
-…
-Art. 50a Abs. 1
-…
-Art. 51a Abs. 3
-…
-2. Die Verordnung vom 19. Oktober 199431 über die Anlagefonds wird wie folgt
-geändert:
-Art. 23
-…
-Art. 56 Abs. 4
-…
+…34
 
-29
-30
-31
+33
+34
 
 SR 952.0
-SR 952.02. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-[AS 1994 2547, 1997 2255 2779 Ziff. II 64, 2000 2713, 2004 2073 3535 3855.
-AS 2006 5787 Anhang 3 Ziff. I]
+Die Änderungen können unter AS 1997 85 konsultiert werden.
 
 19
 
@@ -1313,20 +1317,20 @@ AS 2006 5787 Anhang 3 Ziff. I]
 
 Kredit
 
-Art. 5832
+Art. 5835
 Art. 59
 
 Inkrafttreten
 
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Februar 1997 in Kraft.
-2 Das Inkrafttreten der Artikel 54, 55 und 58 Absätze 8–11 wird später festgelegt.33
+2 Das Inkrafttreten der Artikel 54, 55 und 58 Absätze 8–11 wird später festgelegt.36
 
-32
-33
+35
+36
 
 20
 
 Aufgehoben durch Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (SR 956.161).
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
 Diese Bestimmungen wurden durch Art. 2 der V vom 13. Aug. 1997 (AS 1997 2044) auf
 den 1. Jan. 1998 in Kraft gesetzt.
