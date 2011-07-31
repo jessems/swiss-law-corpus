@@ -3,274 +3,124 @@ jurisdiction: "ZG"
 number: "414.153"
 title: "Promotionsordnung für die Wirtschaftsmittelschule Zug"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/115013/de"
+version: "2011-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.153/versions/690/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21108"
-format: "pdf"
+format: "lexwork"
 ---
 
 414.153
 
 Promotionsordnung für die Wirtschaftsmittelschule Zug
-vom 14. Dezember 20061)
-Die Schulkommission der Kantonsschule Zug und
-des Kantonalen Gymnasiums Menzingen,
-gestützt auf § 5 Abs. 3 des Gesetzes über die kantonalen Schulen vom
-27. September 19902),
+
+Vom 27. Juni 2011 (Stand 1. August 2011)
+
+Die Schulkommission der Kantonsschule Zug und des Kantonalen Gymnasiums Menzingen,
+
+gestützt auf § 4 Abs. 4 Bst. c des Gesetzes über die kantonalen Schulen vom 27. September 1990[^1],
+
 beschliesst:
-1. Abschnitt
 
-Allgemeine Bestimmungen
-§1
-Zweck
-Dieses Reglement regelt die Promotion an der Wirtschaftsmittelschule der
-Kantonsschule Zug für die Abteilungen Handel und Berufsmaturität.
-§2
-Zeugnis
-1
-Schülerinnen und Schülern der Wirtschaftsmittelschule erhalten jeweils
-Ende des Semesters ein Zeugnis.
-2
-Die Zeugnisse enthalten Promotionsentscheide und Angaben über die
-Leistungen in den einzelnen Fächern für das abgelaufene Semester und bestätigen den Besuch des Unterrichts in weiteren Fächern.
-3
-In der Rubrik Bemerkungen werden längere Absenzen begründet sowie
-Ein- und Austritte während des Semesters eingetragen. Bemerkungen allgemeiner Art wie Charaktereigenschaften, Arbeitshaltungen usw. sind im Zeugnis zu unterlassen oder, wenn nötig, in einem Begleitschreiben zu erwähnen.
-1)
-2)
+###### § 1 Zweck
 
-GS 29, 97
-BGS 114.11
+<sup>1</sup> Dieses Reglement regelt die Promotion an der Wirtschaftsmittelschule Zug.
 
-1
-2. A. – 1. 1. 2009 – 6
+###### § 2 Zeugnis
 
-414.153
-4
-Für die Leistungen werden folgende ganze und dazwischen liegende halbe Noten erteilt:
-6 = sehr gut
-3 = ungenügend
-5 = gut
-2 = schwach
-4 = genügend
-1 = sehr schwach
+<sup>1</sup> Schülerinnen und Schüler der Wirtschaftsmittelschule erhalten am Ende jeden Semesters ein Zeugnis.
 
-§3
-Zwischenberichte
-1
-In der Mitte des Semesters beurteilt die Klassenlehrperson in Zusammenarbeit mit den Fachlehrpersonen den Stand der Leistungen ihrer Klasse. In einem Zwischenbericht orientiert sie die provisorisch promovierten oder
-gefährdeten Schülerinnen und Schüler, bei unmündigen auch deren Eltern.
-2
-Die Termine für den Zwischenbericht werden zu Beginn des Schuljahres
-von der Schulleitung festgelegt.
-§4
-Promotionskonferenz
-1
-Unter dem Vorsitz der Klassenlehrperson besteht eine Promotionskonferenz. Ihr gehören die Rektorin bzw. der Rektor, die Klassenlehrperson und
-alle Lehrpersonen, die die betroffene Schülerin oder den betroffenen Schüler
-unterrichten an. Alle Mitglieder der Promotionskonferenz sind stimmberechtigt. Für Entscheide gilt das einfache Mehr der Anwesenden. Bei Stimmengleichheit liegt der Stichentscheid bei der Klassenlehrperson.
-2
-Die Promotionskonferenz entscheidet über die definitive oder provisorische Promotion, über die Rückversetzung und über die Wegweisung von der
-Schule aufgrund der Bestimmungen dieses Reglementes.
-3
-In ausserordentlichen Fällen kann die Promotionskonferenz Entscheide
-fällen, die von den Bestimmungen dieser Promotionsordnung abweichen.
-2. Abschnitt
+<sup>2</sup> Jedes Zeugnis enthält einen Promotionsentscheid und Angaben über die Leistungen in den einzelnen Promotionsfächern sowie im Fach Sport für das abgelaufene Semester und bestätigt den Besuch des Unterrichts in weiteren Fächern.
 
-Abteilung Handel
-§5
-Promotionsfächer
-Promotionsfächer sind:
-4. Klasse:
-Deutsch, Französisch, Englisch, Wirtschaft und Recht, Rechnungswesen,
-IKA (Information, Kommunikation, Administration), Geschichte, Geografie,
-Mathematik, Naturwissenschaften, Kunst und Kultur.
-2
+<sup>3</sup> In der Rubrik Bemerkungen werden längere Absenzen begründet sowie Ein- und Austritte während des Semesters eingetragen. Bemerkungen allgemeiner Art wie Charaktereigenschaften, Arbeitshaltungen usw. sind im Zeugnis zu unterlassen oder, wenn nötig, in einem Begleitschreiben zu erwähnen.
 
-414.153
-5. Klasse:
-Deutsch, Französisch, Englisch, Wirtschaft und Recht, Rechnungswesen,
-IKA (Information, Kommunikation, Administration), Geografie, Mathematik, Naturwissenschaften, Kunst und Kultur.
-6. Klasse:
-Deutsch, Französisch, Englisch, Wirtschaft und Recht, Rechnungswesen,
-IKA (Information, Kommunikation, Administration), Geschichte, Naturwissenschaften, Kunst und Kultur, Projektarbeiten.
-§6
-Wechsel in die Abteilung Berufsmaturität
-Schülerinnen und Schüler können in die Abteilung Berufsmaturität wechseln,
-wenn sie im ersten oder zweiten Semesterzeugnis der 4. Klasse einen Notendurchschnitt von mindestens 5,00 erreicht haben.
-§7
-Provisorische Promotion
-Schülerinnen und Schüler werden nur provisorisch promoviert,
-a) wenn der Durchschnitt aus den Promotionsfächern unter 4,00 liegt;
-b) wenn mehr als drei Promotionsfächer ungenügend sind;
-c) wenn die Summe der Differenz der ungenügenden Promotionsnoten zur
-Note 4,0 den Wert von 3 übersteigt;
-d) wenn sie aufgrund einer Nichtpromotion an der Abteilung Berufsmaturität in die Abteilung Handel wechseln.
-§8
-Rückversetzung
-1
-Schülerinnen und Schüler werden zurückversetzt, sobald die Bedingungen für eine provisorische Promotion innerhalb dreier aufeinanderfolgender
-Semester zweimal erfüllt sind. Die Aufnahme in die nächsttiefere Klasse erfolgt provisorisch.
-2
-Bei einer freiwilligen Repetition erfolgt die Aufnahme in die nächsttiefere Klasse definitiv und die Zählung der provisorischen Promotion beginnt
-neu. Dies gilt nur, wenn der Antrag auf freiwillige Repetition im Anschluss an
-eine gültige Promotion vor Unterrichtsaufnahme im neuen Semester gestellt
-wird. Bei Antrag auf freiwillige Repetition während des Semesters entscheidet der zuständige Rektor bzw. die zuständige Rektorin über die Art der
-Aufnahme in die neue Klasse.
-3
-Im Semester, in welchem die Handelsdiplomprüfung abgelegt wird, darf
-eine Schülerin bzw. ein Schüler nicht zurückversetzt werden.
-3
-2. A. – 1. 1. 2009 – 6
+<sup>4</sup> Für die Leistungen werden folgende ganze und dazwischen liegende halbe Noten erteilt:
 
-414.153
-§9
-Wegweisung von der Schule
-1
-Schülerinnen und Schüler müssen die Schule verlassen,
-a) wenn die Bedingungen für eine Rückversetzung ein zweites Mal erfüllt sind.
-b) wenn sie am Ende der 4. Klasse zurückversetzt werden müssten.
-2
-Wenn eine Schülerin oder ein Schüler die Schule verlassen müsste oder
-sich definitiv entscheidet, die Schule zu verlassen, kann die Rektorin oder der
-Rektor ein Hospizium von höchstens einem Semester Dauer gewähren. Die
-Hospitantin oder der Hospitant muss von der Rektorin bzw. vom Rektor mindestens in einem Promotionsfach dispensiert werden.
-3
-Bei Nichtbestehen der Handelsdiplomprüfung kann die 6. Klasse einmal
-wiederholt werden, auch wenn früher bereits einmal eine Rückversetzung erfolgte.
-3. Abschnitt
+- a) 6 = sehr gut
+- b) 5 = gut
+- c) 4 = genügend
+- d) 3 = ungenügend
+- e) 2 = schwach
+- f) 1 = sehr schwach
 
-Abteilung Berufsmaturität
-§ 10
-Promotionsfächer
-Promotionsfächer sind:
-4. Klasse:
-Deutsch, Französisch, Englisch, Wirtschaft und Recht, Rechnungswesen,
-IKA (Information, Kommunikation, Administration), Geschichte, Geografie,
-Mathematik, Naturwissenschaften, Kunst und Kultur.
-5. Klasse:
-Deutsch, Französisch, Englisch, Wirtschaft und Recht, Rechnungswesen,
-IKA (Information, Kommunikation, Administration), Geografie, Mathematik, Naturwissenschaften, Kunst und Kultur.
-6. Klasse:
-Deutsch, Französisch, Englisch, Wirtschaft und Recht, Rechnungswesen,
-IKA (Information, Kommunikation, Administration), Geschichte, Naturwissenschaften, Kunst und Kultur, Projektarbeiten.
-§ 11
-Provisorische Promotion
-Schülerinnen und Schüler werden nur provisorisch promoviert,
-a) wenn der Durchschnitt aus den Promotionsfächern unter 4,00 liegt;
-b) wenn mehr als drei Promotionsfächer ungenügend sind;
-4
+###### § 3 Zwischenberichte
 
-414.153
-c) wenn die Summe der Differenz der ungenügenden Promotionsnoten zur
-Note 4,0 den Wert von 3 übersteigt.
-§ 121)
-Rückversetzung
-1
-Schülerinnen und Schüler werden zurückversetzt, sobald die Bedingungen für eine provisorische Promotion innerhalb dreier aufeinander folgender
-Semester zweimal erfüllt sind. Die Aufnahme in die nächsttiefere Klasse erfolgt provisorisch.
-2
-Bei einer freiwilligen Repetition erfolgt die Aufnahme in die nächsttiefere Klasse definitiv und die Zählung der provisorischen Promotion
-beginnt neu. Dies gilt nur, wenn der Antrag auf freiwillige Repetition im
-Anschluss an eine gültige Promotion vor Unterrichtsaufnahme im neuen
-Semester gestellt wird. Bei Antrag auf freiwillige Repetition während des
-Semesters entscheidet der zuständige Rektor bzw. die zuständige Rektorin
-über die Art der Aufnahme in die neue Klasse.
-3
-Eine Rückversetzung am Ende der 4. Klasse ist nicht möglich.
-4
-Im Semester, in welchem die Handelsdiplomprüfung abgelegt wird, darf
-eine Schülerin bzw. ein Schüler nicht zurückversetzt werden.
-5
-Bei Nichtbestehen der Handelsdiplomprüfung kann die 6. Klasse einmal
-wiederholt werden, auch wenn bereits früher einmal eine Rückversetzung
-erfolgte.
-§ 131
-Wechsel in die Abteilung Handel
-1
-Schülerinnen und Schüler der Abteilung Berufsmatura können anstelle
-einer Rückversetzung in die Abteilung Handel wechseln. Die Aufnahme in
-die Abteilung Handel erfolgt provisorisch.
-2
-Bei einem Durchschnitt aus den Promotionsfächern von weniger als
-4,00 entscheidet der Rektor oder die Rektorin aufgrund einer Empfehlung der
-Promotionskonferenz.
-3
-Bei einer definitiven Promotion ist ein Wechsel auf Beginn eines neuen
-Semesters jederzeit möglich.
-§ 141
-Wegweisung von der Schule
-1
-Schülerinnen und Schüler müssen die Schule verlassen, wenn die
-Bedingungen für eine Rückversetzung ein zweites Mal erfüllt sind und wenn
-ein Wechsel in die Abteilung Handel verweigert wird.
-1)
+<sup>1</sup> In der Mitte des Semesters beurteilt die Klassenlehrperson in Zusammenarbeit mit den Fachlehrpersonen den Stand der Leistungen ihrer Klasse. In einem Zwischenbericht orientiert sie die provisorisch promovierten oder gefährdeten Schülerinnen und Schüler, bei unmündigen auch deren Eltern.
 
-Fassung gemäss Änderung vom 24. Sept. 2007 (GS 29, 853); in Kraft am 1. Aug. 2008.
+<sup>2</sup> Die Termine für den Zwischenbericht werden zu Beginn des Schuljahres von der Schulleitung festgelegt.
 
-5
-2. A. – 1. 1. 2009 – 6
+###### § 4 Promotionskonferenz
 
-414.153
-2
-Wenn eine Schülerin oder ein Schüler die Schule verlassen müsste oder
-sich definitiv entscheidet, die Schule zu verlassen, kann die Rektorin oder der
-Rektor ein Hospizium von höchstens einem Semester Dauer gewähren. Die
-Hospitantin oder der Hospitant muss von der Rektorin bzw. vom Rektor
-mindestens in einem Promotionsfach dispensiert werden.
+<sup>1</sup> Unter dem Vorsitz der Klassenlehrperson besteht eine Promotionskonferenz. Ihr gehören die Rektorin bzw. der Rektor, die Klassenlehrperson und alle Lehrpersonen an, welche die betroffene Klasse unterrichten. Alle Mitglieder der Promotionskonferenz, welche die betroffene Schülerin oder den betroffenen Schüler unterrichten, sind stimmberechtigt. Für Entscheide gilt das einfache Mehr der Stimmenden. Bei Stimmengleichheit liegt der Stichentscheid bei der Klassenlehrperson.
 
-§ 15
-Interdisziplinäre Projektarbeit (IDPA)
-1
-Schülerinnen und Schüler müssen allein oder in einer Gruppe in der
-5. Klasse eine interdisziplinäre Projektarbeit erstellen und in geeigneter Form
-mündlich präsentieren.
-2
-Die Zulassung zur Abschlussprüfung bedingt eine mindestens genügend
-bewertete IDPA.
-3
-Eine ungenügend bewertete IDPA kann vor der Abschlussprüfung nachgebessert werden. Durch eine Nachbesserung kann höchstens die Note 4,0
-erreicht werden.
-4
-Ein schulinternes Reglement regelt weitere Einzelheiten.
+<sup>2</sup> Die Promotionskonferenz entscheidet über die definitive oder provisorische Promotion, über die Rückversetzung und über die Wegweisung von der Schule aufgrund der Bestimmungen dieses Reglements.
 
-4. Abschnitt
+<sup>3</sup> In ausserordentlichen Fällen kann die Promotionskonferenz Entscheide fällen, die von den Bestimmungen dieser Promotionsordnung abweichen.
 
-Schlussbestimmungen
-§ 16 …1)
-§ 17
-Übergangsbestimmungen
-1
-Für Schülerinnen und Schüler, die sich im Schuljahr 2006/07 in den 5.
-und 6. Klassen befinden, gilt weiterhin die Promotionsordnung für die Kantonsschule vom 1. Februar 19992).
-2
-Wechselt eine Schülerin oder ein Schüler aufgrund einer Repetition oder
-eines Austauschjahres in eine Klasse, für die bereits diese Promotionsordnung gilt, so werden grundsätzlich die neuen Bestimmungen angewendet. Ergeben sich daraus im Einzelfall Unklarheiten, so sind diese vom zuständigen
-Rektorat zusammen mit der Direktion für Bildung und Kultur zu lösen.
+###### § 5 Promotionsfächer
 
-1)
-2)
+<sup>1</sup> Promotionsfächer sind:
 
-6
+- a) 4. Klasse: Deutsch, Französisch, Englisch, Geschichte, Mathematik, VBR (Volkswirtschaft, Betriebswirtschaft, Recht), FRW (Finanz- und Rechnungswesen), 1. Ergänzungsfach Geografie, 2. Ergänzungsfach (Naturwissenschaften oder Bildnerisches Gestalten oder Musik), IKA (Information, Kommunikation, Administration).
+- b) 5. Klasse: Deutsch, Französisch, Englisch, Geschichte, Mathematik, VBR (Volkswirtschaft, Betriebswirtschaft, Recht), FRW (Finanz- und Rechnungswesen), 1. Ergänzungsfach Geografie, 2. Ergänzungsfach (Naturwissenschaften oder Bildnerisches Gestalten oder Musik), IKA (Information, Kommunikation, Administration).
+- c) 6. Klasse: Deutsch, Französisch, Englisch, Geschichte, Mathematik, VBR (Volkswirtschaft, Betriebswirtschaft, Recht), FRW (Finanz- und Rechnungswesen), 2. Ergänzungsfach (Naturwissenschaften oder Bildnerisches Gestalten oder Musik), IPT (Integrierte Praxisteile), Blickpunktangebote.
 
-Aufgehoben durch Änderung vom 22. Dez. 2008 (GS 29, 1063); in Kraft am 1. Jan. 2009.
-BGS 414.13
+###### § 6 Provisorische Promotion
 
-414.153
-§ 18
-Änderung bisherigen Rechts
-Die Promotionsordnung für die Kantonsschule Zug vom 1. Februar 19991)
-wird per 1. August 2008 wie folgt geändert:2)
-§ 19
-Inkrafttreten
-Diese Promotionsordnung gilt erstmals für die Schülerinnen und Schüler,
-die im Schuljahr 2006/07 die 4. Klasse besuchen.
+<sup>1</sup> Schülerinnen und Schüler werden nur provisorisch promoviert,
 
-1)
-2)
+- a) wenn der Durchschnitt der Noten aus den Promotionsfächern unter 4,0 liegt;
+- b) wenn mehr als drei Noten aus den Promotionsfächern ungenügend sind, also unter 4,0 liegen;
+- c) wenn die Summe der Differenzen der ungenügenden Promotionsnoten zur Note 4,0 den Wert von 3 übersteigt.
 
-GS 26, 359 (BGS 414.13)
-Die Änderungen sind in der Promotionsordnung der Kantonsschule publiziert.
+###### § 7 Rückversetzung
 
-7
-2. A. – 1. 1. 2009 – 6
+<sup>1</sup> Schülerinnen und Schüler werden zurückversetzt, sobald die Bedingungen für eine provisorische Promotion innerhalb dreier aufeinanderfolgender Semester zum zweiten Mal erfüllt sind. Die Aufnahme in die nächsttiefere Klasse erfolgt provisorisch.
+
+<sup>2</sup> Besteht aufgrund der für das Eidgenössische Fähigkeitszeugnis zählenden Semesternoten am Ende der 5. Klasse keine Möglichkeit, dieses zu bestehen, wird die Schülerin oder der Schüler zurückversetzt.
+
+<sup>3</sup> Bei einer freiwilligen Repetition, im Anschluss an eine gültige definitive Promotion, erfolgt die Aufnahme in die nächsttiefere Klasse definitiv und die Zählung der provisorischen Promotion beginnt neu. Dies gilt nur, wenn der Antrag auf freiwillige Repetition vor Unterrichtsaufnahme im neuen Semester gestellt wird. Bei einem Antrag auf freiwillige Repetition während des Semesters entscheidet der zuständige Rektor bzw. die zuständige Rektorin über die Art der Aufnahme in die neue Klasse.
+
+<sup>4</sup> Die 6. Klasse kann einmal wiederholt werden, falls das Eidgenössische Fähigkeitszeugnis nicht erlangt werden oder die Berufsmaturität nicht bestanden werden kann. Dies gilt auch wenn früher bereits einmal eine Rückversetzung erfolgte.
+
+<sup>5</sup> Nach erfolgter Rückversetzung besteht kein Anspruch auf Durchführung des gewählten 2. Ergänzungsfaches.
+
+###### § 8 Wegweisung von der Schule
+
+<sup>1</sup> Schülerinnen und Schüler müssen die Schule verlassen,
+
+- a) wenn die Bedingungen für eine Rückversetzung ein zweites Mal erfüllt sind;
+- b) wenn sie am Ende der 4. Klasse zurückversetzt werden müssten.
+
+<sup>2</sup> Wenn eine Schülerin oder ein Schüler die Schule verlassen müsste oder sich definitiv entscheidet, die Schule zu verlassen, kann die Rektorin oder der Rektor ein Hospitium von höchstens einem Semester Dauer gewähren. Die Hospitantin oder der Hospitant muss von der Rektorin bzw. vom Rektor mindestens in einem Promotionsfach dispensiert werden.
+
+###### § 9 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Promotionsordnung für die Wirtschaftsmittelschule vom 14. Dezember 2006[^2] wird wie folgt aufgehoben:
+
+- a) §§ 1 bis 4 am 1. August 2011.
+- b) §§ 5 bis 19 am 1. August 2014.
+
+###### § 10 Inkrafttreten
+
+<sup>1</sup> Diese Promotionsordnung tritt am 1. August 2011 in Kraft.
+
+<sup>2</sup> Sie gilt erstmals für die Schülerinnen und Schüler, die im Schuljahr 2011/12 in die 4. Klasse eintreten.
+
+<sup>3</sup> Wechselt eine Schülerin oder ein Schüler aufgrund einer Repetition oder eines Austauschjahres in eine Klasse, für die bereits diese Promotionsordnung gilt, so werden grundsätzlich die neuen Bestimmungen angewendet. Ergeben sich daraus im Einzelfall Unklarheiten, so sind diese von der zuständigen Rektorin oder dem zuständigen Rektor zusammen mit der Leiterin oder dem Leiter des Amtes für Mittelschulen zu lösen.
+
+GS 31, 191
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 27.06.2011 | 01.08.2011 | Erlass | Erstfassung | GS 31, 191 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.06.2011 | 01.08.2011 | Erstfassung | GS 31, 191 |
+
+[^1]: BGS 114.11
+[^2]: GS 29, 97
