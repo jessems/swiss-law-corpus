@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.250"
 title: "Dekret über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/59/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/60/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Dekret
 über die Beteiligung der Gemeinden am Personalaufwand
 der Volksschulen und Kindergärten 1)
 (Gemeindebeteiligungsdekret, GbD)
-Vom 22. Februar 2005 (Stand 1. Januar 2011)
+Vom 22. Februar 2005 (Stand 1. August 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 66 Abs. 2 und 3 des Schulgesetzes vom 17. März 1981 2),
@@ -57,25 +57,22 @@ AGS 2005 S. 584
 § 2
 Berechnung
 1
-Das Departement Bildung, Kultur und Sport errechnet jährlich den für die
-Kostenverteilung massgebenden pauschalen Personalaufwand pro Vollzeitstelle in
-Bezug auf die folgenden Kategorien: 1)
+Das zuständige Departement errechnet jährlich den für die Kostenverteilung
+massgebenden pauschalen Personalaufwand pro Vollzeitstelle in Bezug auf folgende
+Kategorien: 1 )
 a)
 Kindergarten;
 b)
 Primarschule;
-c)
-Bezirksschule;
-d)
-Sekundar- und Realschule;
-e)
-Werken/Hauswirtschaft/Textiles Werken;
-f) 1) schulische Heilpädagogik;
-g) 2) Schulleitung.
+c) 1) Sekundarstufe I;
+d) 2) …
+e) 2) …
+f) 1) schulische Heilpädagogik Primarstufe/Einschulungsklasse;
+g) 3) Schulleitung.
 2
 Der Regierungsrat bestimmt, wie die übrigen Funktionen im Volksschulbereich
 gemäss Einreihungsplan des Dekrets über die Löhne der Lehrpersonen (Lohndekret
-Lehrpersonen, LDLP) vom 24. August 2004 3) den in Absatz 1 genannten
+Lehrpersonen, LDLP) vom 24. August 2004 4) den in Absatz 1 genannten
 Kategorien zuzuordnen sind. Er kann einzelne Funktionen oder den
 Personalaufwand für spezielle Massnahmen ganz aus den Berechnungen
 herausnehmen, wenn dies im Gesamtinteresse der Volksschule liegt.
@@ -89,7 +86,8 @@ zur Anzahl beanspruchter Vollzeitstellen auf die Gemeinden und Gemeindeverbände
 verteilt.
 § 3
 Ressourcen für die Schulleitungen
-... 4)
+5)
+…
 2
 Der Regierungsrat legt nach Massgabe der Anzahl Schülerinnen und Schüler die
 Verteilung der Ressourcen auf die Gemeinden fest. Der weitergehende
@@ -99,16 +97,16 @@ Rechnung gestellt.
 1
 
 1)
-
 2)
-
 3)
+
 4)
+5)
 
 2
 
-Fassung gemäss Dekret vom 12. Januar 2010, in Kraft seit 1. Januar 2010 (AGS 2010
-S. 26).
+Fassung vom 3. Mai 2011, in Kraft seit 1. August 2011 (AGS 2011/3-24)
+Aufgehoben am 3. Mai 2011, in Kraft seit 1. August 2011 (AGS 2011/3-24)
 Eingefügt durch Dekret vom 12. Januar 2010, in Kraft seit 1. Januar 2010 (AGS 2010
 S. 26).
 SAR 411.210
@@ -141,7 +139,7 @@ Text im betreffenden Erlass eingefügt.
 
 § 7 4)
 
-...
+…
 
 Aarau, 22. Februar 2005
 
