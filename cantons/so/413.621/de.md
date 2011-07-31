@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.621"
 title: "Reglement über die Lektionspläne für die Volksschule"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/80903/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/80904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16382"
 format: "pdf"
 ---
@@ -12,14 +12,14 @@ format: "pdf"
 413.621
 Reglement über die Lektionspläne für
 die Volksschule
-Vom 13. März 2009 (Stand 1. Juni 2009)
+Vom 9. Mai 2011 (Stand 1. August 2011)
 
 Das Amt für Volksschule und Kindergarten
 gestützt auf die §§ 10 und 80 des Volksschulgesetzes vom 14. September
 19691)
 beschliesst:
 
-1. Allgemeine Bestimmungen
+I. Allgemeine Bestimmungen
 § 1
 Geltungsbereich
 1
@@ -27,7 +27,7 @@ Die Verfügung regelt gestützt auf die bewilligten Unterrichtspensen der
 Lehrpersonen die Gestaltung und die Genehmigung der Lektionspläne für
 Lehrpersonen und Schüler und Schülerinnen.
 
-2. Gestaltung und Genehmigung der
+II. Gestaltung und Genehmigung der
 Lektionspläne
 § 2
 Lektionspläne generell
@@ -54,7 +54,7 @@ Schülerinnen gerecht werden.
 
 BGS 413.111.
 
-GS 104 77
+GS 2011,17
 
 1
 
@@ -72,21 +72,19 @@ um 7.30 Uhr und endet spätestens um 18.00 Uhr.
 c)
 Ausnahmsweise kann von den in Buchstabe b) genannten Zeiten zur
 Abstimmung auf die Fahrpläne des öffentlichen Verkehrs um bis zu
-20 Minuten abgewichen werden. Die vorgeschriebene Unterrichtszeit muss insgesamt aber erteilt werden.
+20 Minuten abgewichen werden. Die vorge-schriebene Unterrichtszeit muss insgesamt aber erteilt werden.
 d)
 Den Schülern und Schülerinnen ist mindestens ein schulfreier Nachmittag zu gewähren.
 e)
-Eine Lektion dauert 45 Minuten (§ 352 GAV1)). An Schulhalbtagen
+Eine Lektion dauert 45 Minuten (§ 352 GAV 1)). An Schulhalbtagen
 mit zwei Lektionen müssen gesamthaft Pausen von mindestens 5 Minuten, bei drei Lektionen von mindestens 20 Minuten, bei vier Lektionen von mindestens 25 und bei fünf Lektionen von mindestens 30
 Minuten eingehalten werden.
+f)
+Schulen mit einer Blockzeitenregelung mit vier Lektionen pro Halbtag können pro Woche einmal schulweise am gleichen Tag ab der
+dritten Klasse eine vorausgehende fünfte Lektion einsetzen.
 2
-Die tägliche Unterrichtsdauer einschliesslich Freifächer darf für die einzelnen Schüler und Schülerinnen nicht mehr betragen als:
-a)
-Primarstufe: 7 Lektionen;
-b)
-Sekundarstufe I: 9 Lektionen.
-c)
-Die Schulleitung entscheidet über Ausnahmen.
+Die tägliche Unterrichtsdauer legt der Schulleiter bzw. die Schulleiterin
+fest.
 3
 Für den konfessionellen Religionsunterricht ist eine Lektion innerhalb der
 ordentlichen Schulzeit einzuräumen. Eine allfällige zweite Lektion wird
@@ -108,11 +106,8 @@ anzuhören.
 4
 Mit der Unterzeichnung bestätigt der Schulleiter bzw. die Schulleiterin
 die Richtigkeit der Lektionspläne bezüglich Unterrichtszeiten, Pflichtpensum, Verteilung der Lektionen und Zusatzstunden. Er bzw. sie stellt den
-Gesamtlektionsplan bis spätestens 30. Juni der kantonalen Aufsichtsbehörde zur Genehmigung zu.
-§ 5
-Einhaltung der Lektionspläne
-1
-Für die Einhaltung der Lektionspläne ist der Schulleiter bzw. die Schulleiterin zuständig.
+Gesamtlektionsplan bis spätestens 30. Juni der kantonalen Aufsichtsbehörde zu. Die kantonale Genehmigung erfolgt anlässlich der jährlichen Controllinggespräche durch die Abteilung Schulaufsicht.
+
 1)
 
 2
@@ -120,6 +115,10 @@ Für die Einhaltung der Lektionspläne ist der Schulleiter bzw. die Schulleiteri
 BGS 126.3.
 
 413.621
+§ 5
+Einhaltung der Lektionspläne
+1
+Für die Einhaltung der Lektionspläne ist der Schulleiter bzw. die Schulleiterin zuständig.
 § 6
 Ausserordentliche Umstände
 1
@@ -127,20 +126,7 @@ Sofern sich bei der Aufstellung des Lektionsplans zeigt, dass einzelne Bestimmun
 2
 Änderungen des genehmigten Lektionsplans sind mit dem Schulleiter
 bzw. der Schulleiterin zu bereinigen.
-
-3. Übergangs- und Schlussbestimmungen
-§ 7
-Aufhebung bisherigen Rechts
-1
-Das Reglement über die Lektionspläne für die Volksschule vom 28. Februar 20071) wird aufgehoben.
-§ 8
-Inkrafttreten
-1
-Dieses Reglement tritt auf den 1. Juni 2009 in Kraft.
-Publiziert im Amtsblatt vom 20. März 2009.
-
-1)
-
-GS 102, 67 (BGS 413.621).
+Dieses Reglement tritt am 1. August 2011 in Kraft.
+Publiziert im Amtsblatt vom 22. Juli 2011.
 
 3
