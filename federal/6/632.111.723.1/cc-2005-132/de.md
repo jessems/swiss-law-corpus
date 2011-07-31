@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20110701-de-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20110801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 1. Juli 2011)
+vom 27. Januar 2005 (Stand am 1. August 2011)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -163,21 +163,21 @@ MMP
 VMP
 BUT
 
-115.90
-215.25
-546.80
+125.90
+242.30
+559.90
 
-111.65
-246.30
-613.35
+119.90
+271.95
+619.00
 
-115.90
-215.25
-546.80
+125.90
+242.30
+559.90
 
-111.65
-246.30
-613.35
+119.90
+271.95
+619.00
 
 EU
 
@@ -193,7 +193,7 @@ EU
 2
 
 Bereinigt gemäss Ziff. I der V des EFD vom 2. April 2011 (AS 2011 1289) und vom
-4. Juli 2011, in Kraft seit 1. Juli 2011 (AS 2011 3371).
+28. Juli 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3719).
 SR 632.10 Anhang
 
 632.111.723.1
@@ -231,11 +231,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-507.00
+583.70
 
 =
 
-333.70
+362.20
 
 Andere Ausfuhren6
 
@@ -265,11 +265,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-639.70
+715.90
 
 =
 
-319.90
+343.30
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -302,11 +302,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-664.80
+679.60
 
 =
 
-169.60
+262.40
 
 ?
 
@@ -347,11 +347,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-745.40
+751.10
 
 =
 
-210.00
+306.60
 
 5. Die berechneten Ausfuhrbeitragsansätze werden um die Inlandbeihilfen reduziert,
 und das Resultat wird um 10 Prozent gekürzt.
@@ -395,10 +395,6 @@ ex
 1103. 1199
 ex
 1919
-ex 1104. 1919
-2913
-ex
-2918
 ex
 
 Ansatz in Fr. je 100 kg
@@ -412,27 +408,21 @@ nach anderen Ländern
 74.65a
 141.05a
 38.90a
-36.50
-36.50c
-36.50c
-36.50c
-36.50c
-36.50c
-36.50c
-36.50c
+40.10c
+40.10c
+40.10c
+40.10c
+40.10c
 
 193.65a
 74.65a, b
 141.05a
 38.90a
-36.50d
-36.50d
-36.50d
-36.50d
-36.50d
-36.50d
-36.50d
-36.50d
+39.30d
+39.30d
+39.30d
+39.30d
+39.30d
 
 ?
 
@@ -448,77 +438,11 @@ Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe
 
 Zolltarifnummer
 
-Ansatz in Fr. je 100 kg
-Für Ausfuhren
-nach EU-Mitgliedstaaten
-
-Für Ausfuhren
-nach anderen Ländern
-
-25.90e
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-25.90e
-0.00
-0.00
-14.65f, g
-18.89f
-0.00
-0.00f
-61.61f
-0.00f
-0.00f
-5.50f
-61.61f
-53.55f
-0.00f
-18.89f
-53.55f
-0.00
-0.00
-0.00
-0.00f
-18.89f
-53.55f
-0.00
-0.00
-11.00f
-11.00f
-53.55f
-10.50f
-53.55f
-10.50f
-
+ex 1104. 1919
+2913
 ex
-
+2918
+ex
 3089
 1701. 1200
 9999
@@ -550,28 +474,83 @@ ex
 9010
 9099
 
-a
+Ansatz in Fr. je 100 kg
+Für Ausfuhren
+nach EU-Mitgliedstaaten
 
-Der Ausfuhrbeitragsansatz basiert auf dem Zollansatz für
-Verarbeitungseier. Er ist um 10 % gekürzt.
-Zur Herstellung von Produkten der Tarifnummer 2103.9000
-1.05
-Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz Schweiz – EU für Weichweizenmehl gemäss Prot.
-Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche
-Verarbeitungserzeugnisse (SR 0.632.401.2). Er ist um 10 %
-gekürzt.
-Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz Schweiz – Weltmarkt für Weichweizenmehl. Er ist
-um 10 % gekürzt.
-Der Ausfuhrbeitragsansatz entspricht dem Zollansatz für
-Weizenkeime zur Teilentfettung für die menschliche Ernährung. Er ist um 10 % gekürzt.
-Für Waren, die zu einem reduzierten Zollansatz eingeführt
-worden sind, entspricht der Ausfuhrbeitragsansatz dem
-reduzierten Zollansatz.
-In Sirupform
-15.95
+Für Ausfuhren
+nach anderen Ländern
 
+40.10c
+40.10c
+40.10c
+25.90e
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+39.30d
+39.30d
+39.30d
+25.90e
+0.00
+0.00
+14.65f, g
+18.89f
+0.00
+0.00f
+61.61f
+0.00f
+0.00f
+5.50f
+61.61f
+53.55f
+0.00f
+18.89f
+53.55f
+0.00
+0.00
+0.00
+0.00f
+18.89f
+53.55f
+0.00
+0.00
+11.00f
+11.00f
+53.55f
+10.50f
+53.55f
+10.50f
 Ansatz
 
+a
 b
 c
 
@@ -582,6 +561,24 @@ e
 f
 
 g
+
+Der Ausfuhrbeitragsansatz basiert auf dem Zollansatz für
+Verarbeitungseier. Er ist um 10 % gekürzt.
+Zur Herstellung von Produkten der Tarifnummer 2103.9000
+1.05
+Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz Schweiz – EU für Weichweizenmehl gemäss Prot.
+Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche
+Verarbeitungserzeugnisse (SR 0.632.401.2). Er ist um 10 %
+gekürzt.
+Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz Schweiz – Weltmarkt für Weichweizenmehl.
+Er ist um 10 % gekürzt.
+Der Ausfuhrbeitragsansatz entspricht dem Zollansatz für
+Weizenkeime zur Teilentfettung für die menschliche Ernährung. Er ist um 10 % gekürzt.
+Für Waren, die zu einem reduzierten Zollansatz eingeführt
+worden sind, entspricht der Ausfuhrbeitragsansatz dem
+reduzierten Zollansatz.
+In Sirupform
+15.95
 
 5
 
