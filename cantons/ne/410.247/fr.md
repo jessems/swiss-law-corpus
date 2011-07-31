@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.247"
 title: "Arrêté réglant l'organisation et le fonctionnement des structures \"Sports-Arts-Etudes\" dans les écoles secondaires 1"
 lang: "fr"
-version: "2007-08-27"
-source: "https://www.lexfind.ch/tolv/59577/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/59580/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11278"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ réglant l'organisation et le fonctionnement des structures
 "Sports-Arts-Etudes" dans les écoles secondaires 1
 
 Etat au
-27 août 2007
+er
+1 août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -62,7 +63,9 @@ Art. 4 Le GP SAE coordonne et évalue les activités proposées dans les
 structures "Sports-Arts-Etudes" (ci-après: SAE) locales et propose des
 adaptations nécessaires le cas échéant.
 
-FO 2004 No 23
+o
+
+FO 2004 N 23
 1)
 RSN 410.10
 2)
@@ -87,7 +90,8 @@ c) de deux représentant-e-s d’une direction secondaire 1;
 d) d'un-e représentant-e du Conservatoire de musique neuchâtelois;
 e) d’un médecin scolaire;
 f) d’un-e délégué-e cantonal-e à l’éducation physique et sportive;
-g) d'un-e représentant-e du service des hautes écoles et de la recherche;
+g) d'un-e représentant-e du service des formations postobligatoires et de
+l'orientation;
 h) d'un-e délégué-e de chaque commission technique en activité.
 2
 
@@ -151,6 +155,8 @@ Des expert-e-s peuvent être convoqué-e-s par la commission technique.
 2
 
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
+er
+et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 
 410.247
 IV. Elèves
@@ -218,12 +224,11 @@ par les associations;
 
 Une contribution forfaitaire de 200 francs est à la charge des parents ou à
 défaut des représentants légaux et sera perçue par l’école.
+Ecolage
 
 3
 
 410.247
-Ecolage
-
 Art. 16 1Dans le cas de regroupements d’élèves pratiquant une même
 discipline sportive dans une seule école, les problèmes d’écolage sont soumis
 aux dispositions cantonales particulières.
