@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.121"
 title: "Verordnung über die Mittelschulen"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/5527/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/5529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1470"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Mittelschulen (Mittelschulverordnung)
-Vom 19. Mai 2010 (Stand 1. Mai 2011)
+Vom 19. Mai 2010 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
@@ -67,8 +67,8 @@ c)
 die Fachmittelschule an der Neuen Kantonsschule Aarau und der
 Kantonsschule Wettingen.
 
-Anhänge und Ressourcenzuteilung
 § 2
+Anhänge und Ressourcenzuteilung
 1
 In den Anhängen festgelegt sind
 a)
@@ -163,8 +163,8 @@ Die Schülerorganisation kann der Schulleitung in allen mit der Schule
 zusammenhängenden Fragen Anträge zur Prüfung unterbreiten.
 1
 
-Individuelle Anliegen und Anliegen von Abteilungen
 § 11
+Individuelle Anliegen und Anliegen von Abteilungen
 Bei schulischen Problemen können sich die Schülerinnen und Schüler jederzeit an
 die zuständigen Fach- und Abteilungslehrpersonen sowie an die Mitglieder der
 Schulleitung wenden.
@@ -358,8 +358,8 @@ Vorschlagsrecht, für jene der Sekundarschullehrpersonen der Vorstand des Verein
 Sekundarlehrpersonen Aargau.
 1
 
-Aufgaben und Befugnisse der Aufnahmeprüfungskommission
 § 23
+Aufgaben und Befugnisse der Aufnahmeprüfungskommission
 Die Aufnahmeprüfungskommission ist für die Gestaltung und Durchführung der
 Aufnahmeprüfung zuständig. Sie hat insbesondere folgende Aufgaben und
 Befugnisse:
@@ -374,7 +374,12 @@ c)
 sie legt in Zusammenarbeit mit den Schulleitungen der Schulen, an denen die
 Prüfungen stattfinden, die Prüfungsorganisation fest und bestimmt die
 Examinatorinnen beziehungsweise Examinatoren (Fachlehrpersonen an
-Mittelschulen), die Expertinnen beziehungsweise Experten (Sekundarlehrpersonen) und die Aufsichtspersonen,
+Mittelschulen),
+die
+Expertinnen
+beziehungsweise
+Experten
+(Sekundarlehrpersonen) und die Aufsichtspersonen,
 d)
 sie stellt das Prüfungsprogramm auf und regelt das Verfahren für die
 schriftlichen und die mündlichen Prüfungen,
@@ -408,8 +413,8 @@ nächsthöhere halbe oder ganze Note gerundet.
 Können sich Examinatorinnen beziehungsweise Examinatoren und Expertinnen
 beziehungsweise Experten in der Notengebung nicht einigen, setzt die
 Aufnahmeprüfungskommission die Noten fest.
-Verstösse gegen die Prüfungsordnung
 § 25
+Verstösse gegen die Prüfungsordnung
 Bei nachgewiesenen unredlichen Handlungen wird die ganze Aufnahmeprüfung
 von der Aufnahmeprüfungskommission für ungültig erklärt. Die Kandidatinnen
 beziehungsweise Kandidaten sind vor Beginn der Prüfung von der Schulleitung
@@ -429,8 +434,8 @@ Gestaltung oder wer den Fachmittelschulausweis in einem anderen Berufsfeld
 erworben hat und während zwei Jahren Psychologie/Pädagogik als
 berufsfeldbezogenes Fach oder Freifach und mindestens ein Jahr
 Instrumentalunterricht als Freifach besucht hat.
-Aufnahme in den Fachmaturitätslehrgang Gesundheit
 § 27
+Aufnahme in den Fachmaturitätslehrgang Gesundheit
 In den Fachmaturitätslehrgang Gesundheit wird aufgenommen, wer den
 Fachmittelschulausweis im Berufsfeld Gesundheit oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während zwei Jahren
 Psychologie/Pädagogik als berufsfeldbezogenes Fach oder Freifach besucht und die
@@ -467,8 +472,8 @@ Zulassungsverfahren zum vorerwähnten Bildungsgang erfolgreich durchlaufen
 haben, um in den Fachmaturitätslehrgang aufgenommen zu werden.
 1
 
-Aufnahme in den Fachmaturitätslehrgang Kommunikation
 § 29
+Aufnahme in den Fachmaturitätslehrgang Kommunikation
 In den Fachmaturitätslehrgang Kommunikation wird aufgenommen, wer den
 Fachmittelschulausweis im Berufsfeld Kommunikation oder wer den
 Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während
@@ -653,8 +658,8 @@ anwesend ist. Bei Stimmengleichheit hat die Präsidentin beziehungsweise der
 Präsident den Stichentscheid.
 4
 Beschlüsse dürfen auch auf dem Zirkulationsweg gefasst werden.
-Aufgaben und Kompetenzen
 § 43
+Aufgaben und Kompetenzen
 Die Schulkommission ist insbesondere zuständig für die
 a)
 Beratung der Schulleitung bei grundsätzlichen Geschäften und im
@@ -722,8 +727,8 @@ Organisation
 Die Kantonale Mittelschulkommission wird von ihrer Präsidentin oder ihrem
 Präsidenten zu einer Sitzung einberufen, wenn es die Geschäfte erfordern oder auf
 Begehren aus dem Kreis ihrer Mitglieder.
-Aufgaben und Befugnisse
 § 47
+Aufgaben und Befugnisse
 Neben den der Kantonalen Mittelschulkommission in § 47 des Mittelschuldekrets
 übertragenen Aufgaben und Befugnissen ist sie als beratende Kommission des
 Departements Bildung, Kultur und Sport zuständig für
@@ -750,15 +755,15 @@ zugewiesenen Geschäfte.
 1
 Für Schülerinnen und Schüler, die ihre Maturitätsprüfung vor 2012 ablegen, gilt
 die Stundentafel gemäss Anhang 1.
-2
-Für Schülerinnen und Schüler, die ihre Maturitätsprüfung nach 2012 ablegen, gilt
-die Stundentafel gemäss Anhang 2.
 
 14
 
 423.121
-3
+2
 
+Für Schülerinnen und Schüler, die ihre Maturitätsprüfung ab 2012 ablegen, gilt die
+Stundentafel gemäss Anhang 2. 1)
+3
 Für Schülerinnen und Schüler, die den Lehrgang an der Handelsmittelschule vor
 dem Schuljahr 2010/11 begonnen haben, gilt die Stundentafel gemäss Anhang 5.
 4
@@ -778,6 +783,10 @@ Landammann
 BEYELER
 Staatsschreiber
 DR. GRÜNENFELDER
+
+1)
+
+Fassung vom 11. Mai 2011, in Kraft seit 1. August 2011 (AGS 2011/3-31)
 
 15
 
@@ -1331,6 +1340,7 @@ Klasse
 3
 3
 3
+3
 2
 2
 2
@@ -1359,7 +1369,7 @@ Klasse
 -
 
 2
-2
+3
 2
 2
 6
@@ -1411,7 +1421,8 @@ Als musisches Grundlagenfach wird nur Bildnerisches Gestalten angeboten.
 2.2. Schwerpunktfach
 Ausschreibung:
 Spanisch, Physik und Anwendungen der Mathematik, Biologie und Chemie,
-Wirtschaft und Recht sowie Bildnerisches Gestalten werden ausgeschrieben.
+Wirtschaft und Recht, Philosophie/Pädagogik/Psychologie sowie Bildnerisches
+Gestalten werden ausgeschrieben.
 Durchführung:
 Welche der ausgeschriebenen Schwerpunktfachkurse durchgeführt werden,
 entscheidet die Rektorin beziehungsweise der Rektor gemäss den Vorgaben des
@@ -1450,20 +1461,14 @@ Freifächer angeboten werden.
 
 3. Wahlvoraussetzungen der Schülerinnen und Schüler
 3.1. Schwerpunktfach
-Spanisch als Schwerpunktfach setzt den Besuch des Freifachs Spanisch in der 2.
-Klasse voraus.
+Spanisch als Schwerpunktfach setzt den Besuch des Freifachs Spanisch in der
+2. Klasse voraus.
 3.2. Unvereinbarkeiten
 Die gleichzeitige Wahl eines Fachs als Schwerpunkt- und Ergänzungsfach ist
 ausgeschlossen. Die Wahl von Bildnerischem Gestalten als Schwerpunktfach
 schliesst die Wahl von Sport als Ergänzungsfach aus.
 
 3
-
-423.121
-
-4
-
-Anhang 3
 
 Anhang 4
 
