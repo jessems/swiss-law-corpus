@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2010-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/415/show_as_json"
+version: "2011-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/1094/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die integrative Schulung von Kindern und Jugendlichen mit Be
 
 (V Sonderschulung)
 
-Vom 08.11.2006 (Stand 01.08.2010)
+Vom 08.11.2006 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -38,81 +38,84 @@ beschliesst:
 - a) für Sonderschulen, Ambulatorien und Durchführungsstellen von besonderen Förder- und Stützmassnahmen mit öffentlicher Trägerschaft sowie
 - b) für die vom Kanton anerkannten Sonderschulen, Ambulatorien und Durchführungsstellen mit privater Trägerschaft.
 
+###### § 2a \* Behinderung
+
+<sup>1</sup> Die Behinderung bei Kindern und Jugendlichen besteht in einer stark eingeschränkten Funktionsfähigkeit ihrer Aktivitäten und Partizipation gemäss der InternationaI Classification of Function, Disability and Health (ICF, Version 2001), die ausgelöst wird durch
+
+- a) hemmende Umweltfaktoren gemäss ICF und
+- b) ausgeprägte Beeinträchtigungen und Störungen von Körperfunktionen gemäss der International Classification of Diseases (ICD-10, Version 2007) wie namentlich eine
+  -  gesundheitliche oder körperliche Beeinträchtigung in Form von umschriebenen Entwicklungsstörungen der motorischen Funktionen und weiteren bleibenden Störungen von Organen,
+  -  sensorische Beeinträchtigung des Sehens, des Hörens und der Selbstwahrnehmung in Raum und Zeit,
+  -  tiefgreifende Entwicklungsstörung,
+  -  Intelligenzminderung mit einem Intelligenzquotienten (IQ) tiefer 70,
+  -  schwere Störung des Sprechens und der Sprache,
+  -  soziale Beeinträchtigung, die die eigene Entwicklung oder diejenige von Mitmenschen gefährdet.
+
 # 2. Integrative Schulung
 
 ###### § 3 Voraussetzungen
 
-<sup>1</sup> Die Schulung eines Kinds oder Jugendlichen mit einer Behinderung oder einer erheblichen sozialen Beeinträchtigung im Sinne von § 15 Abs. 2 erfolgt integrativ im Regelkindergarten, in der Regel-, Einschulungs- oder Kleinklasse, sofern
+<sup>1</sup> Die Schulung eines Kinds oder Jugendlichen mit einer Behinderung gemäss § 2a erfolgt integrativ im Regelkindergarten, in der Regel-, Einschulungs- oder Kleinklasse, sofern \*
 
 - a) die Inhaber der elterlichen Sorge einverstanden sind,
-- b) das Kind oder der Jugendliche auf Grund seiner kognitiven und sozialen Fähigkeiten voraussichtlich in der Lage sein wird, aus dem Unterricht in der vorgesehenen Klasse einen sinnvollen Nutzen für seine weitere Entwicklung zu ziehen sowie am gemeinschaftlichen Leben der Abteilung teilzuhaben,
+- b) \* das Kind oder der Jugendliche auf Grund seiner Fähigkeiten voraussichtlich in der Lage sein wird, aus dem Unterricht in der vorgesehenen Klasse einen sinnvollen Nutzen für seine weitere Entwicklung zu ziehen sowie am gemeinschaftlichen Leben der Abteilung teilzuhaben,
 - c) die Rahmenbedingungen an der Schule geeignet sind,
-- d) mit den zusätzlichen Massnahmen gemäss den §§ 5–8 eine geeignete, den Bedürfnissen des Kinds oder Jugendlichen angemessene Unterstützung gewährleistet ist,
-- e) \* die Schulleitung des Schulorts und die zuständige Fachstelle gemäss § 4 die integrative Schulung insgesamt positiv beurteilen.
+- d) \* mit den verstärkten Massnahmen gemäss den §§ 5–7 eine angemessene Unterstützung gewährleistet ist,
+- e) \* die Schulleitung des Schulorts und der Schulpsychologische Dienst die integrative Schulung insgesamt positiv beurteilen.
 
 ###### § 4 Zuständigkeit und Verfahren
 
 <sup>1</sup> Die Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen entscheidet über die integrative Schulung beziehungsweise deren Weiterführung.
 
-<sup>2</sup> Die Schulpflege ordnet mit dem Einverständnis der Inhaber der elterlichen Sorge die vorzunehmenden Abklärungen an und bestimmt die Fachstelle. Diese erstellt einen Fachbericht und gibt eine Empfehlung ab hinsichtlich der künftigen Schulung des Kinds oder Jugendlichen. \*
+<sup>2</sup> Der Schulpsychologische Dienst führt mit Einverständnis der Inhaber der elterlichen Sorge die notwendigen Abklärungen durch, ermittelt den Bildungs- und Förderbedarf des Kinds oder Jugendlichen mittels standardisiertem Abklärungsverfahren, erstellt einen Fachbericht und gibt eine Empfehlung zur künftigen Schulung ab. Abklärungen anderer Fachstellen und Fachpersonen können mitberücksichtigt werden. \*
 
-<sup>3</sup> Als Fachstellen gelten der Kantonale Schulpsychologische Dienst, der Kinder- und Jugendpsychiatrische Dienst des Kantons sowie die zur selbständigen Berufsausübung im Kanton Aargau zugelassenen Fachärztinnen und Fachärzte für Kinder- und Jugendpsychiatrie und -psychotherapie, wobei sich diese auf Abklärungen anderer Fachstellen und Fachpersonen abstützen können. \*
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Schulpflege überprüft jeweils rechtzeitig vor Ende des Schuljahres, ob die Voraussetzungen für die integrative Schulung auch für das folgende Schuljahr erfüllt sind. Sie kann diese Aufgabe der Schulleitung übertragen.
 
-###### § 5 Förderunterricht bei kognitiver Behinderung
+###### § 5 Förderunterricht \*
 
-<sup>1</sup> Für Kinder und Jugendliche mit kognitiver Behinderung werden bis zu sechs Wochenlektionen Förderunterricht bewilligt.
+<sup>1</sup> Für Kinder und Jugendliche mit einer Intelligenzminderung oder einer sozialen Beeinträchtigung werden bis zu sechs Wochenlektionen Förderunterricht bewilligt. \*
 
-<sup>2</sup> Bei Pflegebedürftigkeit wird zusätzlich notwendige Betreuung bewilligt.
+<sup>2</sup> Anstelle einer Wochenlektion Förderunterricht können drei Wochenstunden Assistenz bewilligt werden. Die Gemeinden erhalten vom Kanton pro erteilte Assistenzstunde Fr. 35.–. \*
 
 <sup>3</sup> Zuständig für die Bewilligung ist das Departement Bildung, Kultur und Sport auf Antrag der Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen.
 
-<sup>4</sup> Die Schulpflege hat ihrem Antrag den Abklärungsbericht der zuständigen Fachstelle beizulegen. \*
+<sup>4</sup> … \*
 
-<sup>5</sup> Die Schulleitung plant den Förderunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen und unter Einbezug des Inspektorats für den Kindergarten und die Volksschule sowie der zuständigen Fachstelle. \*
+<sup>5</sup> Die Schulleitung plant den Förderunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen. Bei Bedarf kann das Inspektorat für den Kindergarten und die Volksschule beigezogen werden. \*
 
 <sup>6</sup> Der Förderunterricht wird von Fachpersonen erteilt, die über eine entsprechende Ausbildung verfügen. \*
 
 ###### § 6 Sprachheilunterricht
 
-<sup>1</sup> Für Kinder und Jugendliche mit einer schweren Behinderung der Sprache oder des Sprechens werden bis zu sechs Wochenlektionen Sprachheilunterricht gemäss § 26 bewilligt.
+<sup>1</sup> Für Kinder und Jugendliche mit einer schweren Störung des Sprechens und der Sprache werden bis zu sechs Wochenlektionen Sprachheilunterricht gemäss § 26 bewilligt. \*
 
 <sup>2</sup> Zuständig für die Bewilligung ist das Departement Bildung, Kultur und Sport auf Antrag der Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen.
 
-<sup>3</sup> Die Schulpflege hat ihrem Antrag den Abklärungsbericht des Schulpsychologischen Diensts beizulegen. \*
+<sup>3</sup> … \*
 
-<sup>3<sup>bis</sup></sup> Die Schulleitung plant den Sprachheilunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen und unter Einbezug des Inspektorats für den Kindergarten und die Volksschule sowie des Schulpsychologischen Diensts. \*
+<sup>3<sup>bis</sup></sup> Die Schulleitung plant den Sprachheilunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen. Bei Bedarf kann das Inspektorat für den Kindergarten und die Volksschule beigezogen werden. \*
 
 <sup>4</sup> Bezüglich Durchführung des Sprachheilunterrichts und Transportkosten sind die §§ 31 und 36 anwendbar.
 
 ###### § 7 Behinderungsspezifische Beratung und Begleitung
 
-<sup>1</sup> Für Kinder und Jugendliche mit einer Sehbehinderung, einer Hörbehinderung, einer schweren Körperbehinderung oder einer schweren Form von Autismus erfolgt die Unterstützung durch behinderungsspezifische Beratung und Begleitung gemäss den §§ 27 und 35.
+<sup>1</sup> Für Kinder und Jugendliche mit einer gesundheitlichen oder körperlichen Beeinträchtigung, einer sensorischen Beeinträchtigung oder einer tiefgreifenden Entwicklungsstörung erfolgt die Unterstützung durch behinderungsspezifische Beratung und Begleitung gemäss den §§ 27 und 35. \*
 
-<sup>2</sup> Für Kinder und Jugendliche mit einer schweren Form von Autismus werden zusätzlich bis zu sechs Wochenlektionen Förderunterricht bewilligt. Dabei gilt § 8 Abs. 2–4.
+<sup>2</sup> Für Kinder und Jugendliche mit einer tiefgreifenden Entwicklungsstörung werden zusätzlich bis zu sechs Wochenlektionen Förderunterricht gemäss § 5 bewilligt. \*
 
-###### § 8 Förderunterricht bei sozialer Beeinträchtigung
-
-<sup>1</sup> Für Kinder und Jugendliche mit erheblicher sozialer Beeinträchtigung werden bis zu sechs Wochenlektionen Förderunterricht bewilligt.
-
-<sup>2</sup> Zuständig für die Bewilligung ist das Departement Bildung, Kultur und Sport auf Antrag der Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen.
-
-<sup>3</sup> Die Schulpflege hat ihrem Antrag den Abklärungsbericht der zuständigen Fachstelle, die Empfehlung des Inspektorats für den Kindergarten und die Volksschule sowie eine individuelle Lernvereinbarung beizulegen. \*
-
-<sup>4</sup> Die Schulleitung plant den Förderunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen und unter Einbezug des Inspektorats für den Kindergarten und die Volksschule sowie der zuständigen Fachstelle. \*
+###### § 8 \* …
 
 ###### § 9 \* Bildungsziele und Beurteilung
 
-<sup>1</sup> Grundsätzlich gelten für die integrativ geschulten Kinder und Jugendlichen mit Behinderungen oder erheblicher sozialer Beeinträchtigung die Bildungsziele des Regelkindergartens beziehungsweise der Regelschule. Je nach Behinderung wird in einzelnen Fächern oder generell davon abgewichen und es werden von der Schule Bildungsziele festgelegt, die den individuellen Möglichkeiten und Perspektiven der Kinder und Jugendlichen angepasst sind. Gestützt darauf erfolgt an den ordentlichen Promotionsterminen eine individuelle Beurteilung gemäss den Regelungen der Verordnung über die Laufbahnentscheide an der Volksschule (Promotionsverordnung) vom 19. August 2009[^3].
+<sup>1</sup> Grundsätzlich gelten für die integrativ geschulten Kinder und Jugendlichen mit Behinderungen die Bildungsziele des Regelkindergartens beziehungsweise der Regelschule. Je nach Behinderung wird in einzelnen Fächern oder generell davon abgewichen und es werden von der Schule Bildungsziele festgelegt, die den individuellen Möglichkeiten und Perspektiven der Kinder und Jugendlichen angepasst sind. Gestützt darauf erfolgt an den ordentlichen Promotionsterminen eine individuelle Beurteilung gemäss den Regelungen der Verordnung über die Laufbahnentscheide an der Volksschule (Promotionsverordnung) vom 19. August 2009[^3]. \*
 
 # 3. Sonderschulung
 
 ## 3.1. Allgemeines
 
-###### § 10 Zweck
-
-<sup>1</sup> Die Sonderschulung bezweckt, Kindern und Jugendlichen mit einer Behinderung oder erheblichen sozialen Beeinträchtigung im Sinne von § 15 Abs. 2, deren Bildung nur mittels spezifischer Schulung, Therapie, Betreuung oder Pflege in einer Sonderschule gewährleistet werden kann, einen ihren besonderen Bedürfnissen angepassten Grundschulunterricht zu vermitteln.
+###### § 10 \* …
 
 ###### § 11 Sonderschulunterricht
 
@@ -163,24 +166,12 @@ beschliesst:
 <sup>1</sup> Die Zuweisung in einen Sonderkindergarten oder in eine Sonderschule setzt voraus, dass
 
 - a) die Voraussetzungen für integrative Schulung gemäss § 3 geprüft und als nicht erfüllt beurteilt wurden,
-- b) beim Kind oder Jugendlichen eines der Kriterien von Absatz 2 erfüllt ist,
-- c) eine Abklärung gemäss § 17 vorgenommen wurde,
+- b) \* beim Kind oder Jugendlichen ein Bedarf nach Sonderschulung ausgewiesen ist,
+- c) \* …
 - d) es sich beim vorgesehenen Sonderkindergarten beziehungsweise der vorgesehenen Sonderschule um eine kantonale oder eine vom Kanton anerkannte Einrichtung handelt,
 - e) im Falle einer ausserkantonalen Platzierung die Bewilligung des Departements Bildung, Kultur und Sport gemäss Betreuungsgesetzgebung vorliegt.
 
-<sup>2</sup> Kriterien für eine Sonderschulung sind
-
-- a) kognitive Behinderung mit einem Intelligenzquotienten (Verhältnis zwischen Intelligenz- und Lebensalter) von nicht mehr als 75,
-- b) Sehbehinderung mit einer korrigierten Sehschärfe von weniger als 0,3 bei beidäugigem Sehen,
-- c) Hörbehinderung mit einem mittleren Hörverlust des besseren Ohres im Reintonaudiogramm von mindestens 30 Dezibel oder einem diesem äquivalenten Hörverlust im Sprachaudiogramm,
-- d) schwere Körperbehinderung,
-- e) schwere Behinderung der Sprache oder des Sprechens,
-- f) schwere Form von Autismus,
-- g) erhebliche soziale Beeinträchtigung, wobei mindestens eine der folgenden Voraussetzungen erfüllt sein muss
-  -  schwere Störung des Verhaltens,
-  -  schwere Störung des psychischen Erlebens,
-  -  schwere Störung der Wahrnehmung und/oder der Aufmerksamkeit,
-  -  schwere Störung der persönlichen Entwicklung und/oder der gesellschaftlichen Integration.
+<sup>2</sup> … \*
 
 ###### § 16 Zuständigkeit
 
@@ -194,9 +185,9 @@ beschliesst:
 
 ###### § 17 \* Abklärungen
 
-<sup>1</sup> Die Schulpflege ordnet mit dem Einverständnis der Inhaber der elterlichen Sorge die vorzunehmenden Abklärungen an und bestimmt die Fachstelle. Diese erstellt einen Fachbericht und gibt eine Empfehlung ab hinsichtlich der künftigen Schulung des Kinds oder Jugendlichen.
+<sup>1</sup> Der Schulpsychologische Dienst führt mit Einverständnis der Inhaber der elterlichen Sorge die notwendigen Abklärungen durch, ermittelt den Bildungs- und Förderbedarf des Kinds oder Jugendlichen mittels standardisiertem Abklärungsverfahren, erstellt einen Fachbericht und gibt eine Empfehlung zur künftigen Schulung ab. Abklärungen anderer Fachstellen und Fachpersonen können mitberücksichtigt werden. \*
 
-<sup>2</sup> Als Fachstellen gelten der Kantonale Schulpsychologische Dienst, der Kinder- und Jugendpsychiatrische Dienst des Kantons sowie die zur selbständigen Berufsausübung im Kanton Aargau zugelassenen Fachärztinnen und Fachärzte für Kinder- und Jugendpsychiatrie und -psychotherapie, wobei sich diese auf Abklärungen anderer Fachstellen und Fachpersonen abstützen können.
+<sup>2</sup> … \*
 
 ###### § 18 Therapeutische Angebote
 
@@ -208,7 +199,7 @@ beschliesst:
 
 ###### § 19 Bildungsziele und Beurteilung
 
-<sup>1</sup> Grundsätzlich gelten für die Schülerinnen und Schüler des Sonderkindergartens und der Sonderschule die Bildungsziele des Regelkindergartens beziehungsweise der Regelschule. Je nach Behinderung wird in einzelnen Fächern oder generell davon abgewichen und es werden von der Schule Bildungsziele festgelegt, die den individuellen Möglichkeiten und Perspektiven der Schülerinnen und Schüler angepasst sind. Gestützt darauf erfolgt an den ordentlichen Promotionsterminen eine individuelle Beurteilung gemäss den Regelungen Promotionsverordnung. \*
+<sup>1</sup> Grundsätzlich gelten für die Schülerinnen und Schüler des Sonderkindergartens und der Sonderschule die Bildungsziele des Regelkindergartens beziehungsweise der Regelschule. Je nach Behinderung wird in einzelnen Fächern oder generell davon abgewichen und es werden von der Schule Bildungsziele festgelegt, die den individuellen Möglichkeiten und Perspektiven der Schülerinnen und Schüler angepasst sind. Gestützt darauf erfolgt an den ordentlichen Promotionsterminen eine individuelle Beurteilung gemäss den Regelungen der Promotionsverordnung. \*
 
 <sup>2</sup> … \*
 
@@ -272,7 +263,7 @@ beschliesst:
 
 ###### § 26 Sprachheilunterricht
 
-<sup>1</sup> Sprachheilunterricht für Kinder und Jugendliche mit einer erheblichen Störung oder einer schweren Behinderung der Sprache oder des Sprechens umfasst
+<sup>1</sup> Sprachheilunterricht für Kinder und Jugendliche mit einer Störung des Sprechens und der Sprache umfasst \*
 
 - a) Abklärungen und Kontrollen,
 - b) Logopädie und Legasthenietherapie,
@@ -282,7 +273,7 @@ beschliesst:
 
 ###### § 27 Behinderungsspezifische Beratung und Begleitung
 
-<sup>1</sup> Behinderungsspezifische Beratung und Begleitung für Kinder und Jugendliche mit einer Sehbehinderung, einer Hörbehinderung, einer Körperbehinderung oder einer schweren Form von Autismus umfasst
+<sup>1</sup> Behinderungsspezifische Beratung und Begleitung für Kinder und Jugendliche mit einer gesundheitlichen oder körperlichen Beeinträchtigung, einer sensorischen Beeinträchtigung oder einer tiefgreifenden Entwicklungsstörung gemäss § 2a lit. b Ziff. 1–3 umfasst \*
 
 - a) Abklärungen und Kontrollen,
 - b) fachliche Beratung und Begleitung der Kinder und Jugendlichen,
@@ -295,7 +286,7 @@ beschliesst:
 
 <sup>1</sup> Die Leitung der Durchführungsstelle von Logopädie für Säuglinge und Kleinkinder beziehungsweise die Leitung des heilpädagogischen Früherziehungsdiensts entscheidet mit dem Einverständnis der Inhaber der elterlichen Sorge über die Aufnahme der Säuglinge und Kleinkinder zur Erfassung, Abklärung, Förderung und Therapie.
 
-<sup>2</sup> Logopädische Therapie und heilpädagogische Förderung setzen eine fachärztliche Untersuchung voraus.
+<sup>2</sup> Logopädische Therapie bei schweren Ess- und Trinkstörungen und heilpädagogische Förderung setzen eine fachärztliche Untersuchung voraus. \*
 
 <sup>3</sup> Die Leitung entscheidet nach fachlichen Kriterien über den wirkungsvollsten Einsatz der vorhandenen Ressourcen.
 
@@ -317,9 +308,9 @@ beschliesst:
 
 <sup>2</sup> Die Zuweisung zur Logopädie setzt eine Abklärung durch eine Logopädin oder einen Logopäden voraus.
 
-<sup>3</sup> Die Zuweisung zur Legasthenietherapie setzt eine Abklärung durch den Kantonalen Schulpsychologischen Dienst voraus. \*
+<sup>3</sup> Die Zuweisung zur Legasthenietherapie setzt eine Abklärung durch eine Sprachheilfachperson voraus. \*
 
-<sup>4</sup> Bei allgemeinen Lernstörungen und bei schwerer Behinderung der Sprache oder des Sprechens erfolgen die Abklärungen durch den Kantonalen Schulpsychologischen Dienst.
+<sup>4</sup> Bei allgemeinen Lernstörungen und bei schwerer Störung des Sprechens und der Sprache erfolgen die Abklärungen durch den Schulpsychologischen Dienst. \*
 
 <sup>5</sup> Für Abklärungen, die nicht von einer zuständigen Sprachheilfachperson der Gemeinde beziehungsweise vom Schulpsychologischen Dienst durchgeführt wurden, entfällt jede Leistungspflicht von Kanton und Gemeinden. Das Gleiche gilt für Sprachtherapien, die nicht von der zuständigen Schulpflege angeordnet wurden.
 
@@ -335,7 +326,7 @@ beschliesst:
 
 ###### § 33 Pensenpool für den Sprachheilunterricht
 
-<sup>1</sup> Den Gemeinden beziehungsweise den Sprachheilverbänden der Gemeinden steht für den Sprachheilunterricht von Kindern und Jugendlichen mit einer erheblichen Störung der Sprache oder des Sprechens ein Pensenpool zur Verfügung.
+<sup>1</sup> Den Gemeinden beziehungsweise den Sprachheilverbänden der Gemeinden steht für den Sprachheilunterricht ein Pensenpool zur Verfügung. \*
 
 <sup>2</sup> Auf jeweils 100 Kinder, die den Regelkindergarten, die Primarschule oder ein entsprechendes Angebot einer Privatschule in der Gemeinde besuchen, werden der Gemeinde oder dem Sprachheilverband pro Schuljahr 8 Wochenlektionen zugesprochen. Basis für die Berechnung bilden die Schülerzahlen des Vorjahrs. \*
 
@@ -365,13 +356,13 @@ beschliesst:
 
 ###### § 37 Nachweis des genügenden Unterrichts
 
-<sup>1</sup> Bei privater Schulung schulpflichtiger Kinder und Jugendlicher mit Behinderungen oder erheblichen sozialen Beeinträchtigungen im Sinne von § 15 Abs. 2 wird der Nachweis des genügenden Unterrichts gemäss § 58 Abs. 3 des Schulgesetzes von den Eltern gegenüber der zuständigen Schulpflege erbracht, wenn
+<sup>1</sup> Bei privater Schulung schulpflichtiger Kinder und Jugendlicher mit Behinderungen im Sinne von § 2a wird der Nachweis des genügenden Unterrichts gemäss § 58 Abs. 3 des Schulgesetzes von den Eltern gegenüber der zuständigen Schulpflege erbracht, wenn \*
 
 - a) die Bildungsziele behinderungsspezifisch jenen der Sonderschulen entsprechen,
 - b) die unterrichtende Person im selben Semester nicht mehr als drei Kinder unterrichtet, ausser diese stammen aus derselben Familie,
 - c) auf der Primarstufe ein Kind oder eine Gruppe von zwei Kindern mindestens zwei Stunden und eine Gruppe von drei Kindern mindestens drei Stunden täglich fünf Mal pro Woche strukturierten Unterricht erhalten,
 - d) auf der Oberstufe ein Kind oder eine Gruppe von zwei Kindern mindestens drei Stunden und eine Gruppe von drei Kindern mindestens vier Stunden täglich fünf Mal pro Woche strukturierten Unterricht erhalten,
-- e) die unterrichtende Person sich über ausreichende heilpädagogische oder sozialpädagogische Fähigkeiten entsprechend der Art der Behinderung oder Beeinträchtigung der von ihr unterrichteten Kinder ausweisen kann.
+- e) \* die unterrichtende Person sich über ausreichende heilpädagogische oder sozialpädagogische Fähigkeiten entsprechend der Art der Behinderung der von ihr unterrichteten Kinder ausweisen kann.
 
 <sup>2</sup> Planung, Umsetzung und Zielerreichung des Unterrichts werden vom Inspektorat mindestens einmal jährlich überprüft. Erweist sich der Unterricht als ungenügend, beantragt die zuständige Inspektorin oder der zuständige Inspektor der Schulpflege die Zuweisung des Kinds oder Jugendlichen in die öffentliche Schule.
 
@@ -385,11 +376,11 @@ beschliesst:
 
 - a) die Sonderschulung,
 - b) die Angebote der besonderen Förder- und Stützmassnahmen,
-- c) die private Schulung von Kindern und Jugendlichen mit Behinderungen oder erheblicher sozialer Beeinträchtigung.
+- c) \* die private Schulung von Kindern und Jugendlichen mit Behinderungen.
 
 <sup>3</sup> Das Departement Bildung, Kultur und Sport teilt den einzelnen Sonderkindergärten, Sonderschulen, Ambulatorien und Durchführungsstellen sowie beim Sprachheilunterricht den Sprachheilfachpersonen und bei privater Schulung den Eltern oder Lehrpersonen die für sie zuständigen Inspektorinnen und Inspektoren zu.
 
-<sup>4</sup> Die pädagogische und fachliche Aufsicht über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen oder erheblicher sozialer Beeinträchtigung wird vom Inspektorat für den Kindergarten und die Volksschule ausgeübt.
+<sup>4</sup> Die pädagogische und fachliche Aufsicht über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen wird vom Inspektorat für den Kindergarten und die Volksschule ausgeübt. \*
 
 ###### § 39 Rechte der Inspektorinnen und Inspektoren
 
@@ -432,11 +423,7 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung über die Sonderschulung vom 2. Mai 1988[^5] ist aufgehoben.
 
-###### § 45 Übergangsrecht
-
-<sup>1</sup> Bis zum Inkrafttreten der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) endet die heilpädagogische Früherziehung in der Regel mit dem Schuleintritt des Kinds.
-
-<sup>2</sup> Bezüglich Pensenpool für den Sprachheilunterricht gelten bis am Ende des Schuljahres 2006/2007 die Bestimmungen des bisherigen Rechts.
+###### § 45 \* …
 
 ###### § 47 Publikation und Inkrafttreten
 
@@ -483,34 +470,108 @@ Dr. Grünenfelder
 | 19.08.2009 | 01.08.2010 | § 9 | totalrevidiert | 2010 S. 55 |
 | 19.08.2009 | 01.08.2010 | § 19 Abs. 1 | geändert | 2010 S. 55 |
 | 19.08.2009 | 01.08.2010 | § 19 Abs. 2 | aufgehoben | 2010 S. 55 |
+| 27.04.2011 | 01.08.2011 | § 2a | eingefügt | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 3 Abs. 1 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 3 Abs. 1, lit. b) | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 3 Abs. 1, lit. d) | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 3 Abs. 1, lit. e) | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 4 Abs. 2 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 4 Abs. 3 | aufgehoben | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 5 | Titel geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 5 Abs. 1 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 5 Abs. 2 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 5 Abs. 4 | aufgehoben | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 5 Abs. 5 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 6 Abs. 1 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 6 Abs. 3 | aufgehoben | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 6 Abs. 3<sup>bis</sup> | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 7 Abs. 1 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 7 Abs. 2 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 8 | aufgehoben | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 9 Abs. 1 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 10 | aufgehoben | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 15 Abs. 1, lit. b) | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 15 Abs. 1, lit. c) | aufgehoben | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 15 Abs. 2 | aufgehoben | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 17 Abs. 1 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 17 Abs. 2 | aufgehoben | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 19 Abs. 1 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 26 Abs. 1 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 27 Abs. 1 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 28 Abs. 2 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 30 Abs. 3 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 30 Abs. 4 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 33 Abs. 1 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 37 Abs. 1 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 37 Abs. 1, lit. e) | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 38 Abs. 2, lit. c) | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 38 Abs. 4 | geändert | 2011/3-22 |
+| 27.04.2011 | 01.08.2011 | § 45 | aufgehoben | 2011/3-22 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.11.2006 | 01.01.2007 | Erstfassung | 2006 S. 217 |
+| § 2a | 27.04.2011 | 01.08.2011 | eingefügt | 2011/3-22 |
+| § 3 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 3 Abs. 1, lit. b) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 3 Abs. 1, lit. d) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 3 Abs. 1, lit. e) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
+| § 3 Abs. 1, lit. e) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 4 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
+| § 4 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 4 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
+| § 4 Abs. 3 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
+| § 5 | 27.04.2011 | 01.08.2011 | Titel geändert | 2011/3-22 |
+| § 5 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 5 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 5 Abs. 4 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
+| § 5 Abs. 4 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 | § 5 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
+| § 5 Abs. 5 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 5 Abs. 6 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
+| § 6 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 6 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
+| § 6 Abs. 3 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 | § 6 Abs. 3<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
+| § 6 Abs. 3<sup>bis</sup> | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 7 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 7 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 8 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 | § 8 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 8 Abs. 4 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 9 | 19.08.2009 | 01.08.2010 | totalrevidiert | 2010 S. 55 |
+| § 9 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 10 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 | § 13 Abs. 3 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
 | § 13 Abs. 4 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
+| § 15 Abs. 1, lit. b) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 15 Abs. 1, lit. c) | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
+| § 15 Abs. 2 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 | § 16 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 17 | 07.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 475 |
+| § 17 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 17 Abs. 2 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 | § 19 Abs. 1 | 19.08.2009 | 01.08.2010 | geändert | 2010 S. 55 |
+| § 19 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 19 Abs. 2 | 19.08.2009 | 01.08.2010 | aufgehoben | 2010 S. 55 |
 | § 23 Abs. 1 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 23 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
+| § 26 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 27 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 28 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 30 Abs. 3 | 14.03.2007 | 01.05.2007 | geändert | 2007 S. 29 |
+| § 30 Abs. 3 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 30 Abs. 4 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 33 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 33 Abs. 2 | 14.03.2007 | 01.05.2007 | geändert | 2007 S. 29 |
 | § 36 Abs. 1<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
+| § 37 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 37 Abs. 1, lit. e) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 38 Abs. 2, lit. c) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 38 Abs. 4 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 45 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 
 [^1]: SAR 401.100
 [^2]: SAR 428.500
