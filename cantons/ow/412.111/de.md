@@ -3,682 +3,411 @@ jurisdiction: "OW"
 number: "412.111"
 title: "Ausführungsbestimmungen über das Beurteilen, die Promotion und das Übertrittsverfahren in der Volksschule"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/67906/de"
+version: "2011-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/412.111/versions/154/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13237"
-format: "pdf"
+format: "lexwork"
 ---
 
 412.111
-Ausführungsbestimmungen
-über das Beurteilen, die Promotion und das
-Übertrittsverfahren in der Volksschule
-vom 11. Januar 20051
+
+Ausführungsbestimmungen<br>über das Beurteilen, die Promotion und das Übertrittsverfahren in der Volksschule
+
+vom 11.01.2005 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 72 Absatz 1 Buchstabe h des Schulgesetzes vom
-28. Mai 19782,
+
+gestützt auf Artikel 8 Absatz 2 der Volksschulverordnung vom 16. März 2006[^1], \*
+
 beschliesst:
 
-l. Allgemeine Bestimmungen
-Art. 1
-1
+# 1. Allgemeine Bestimmungen
 
-Beurteilen und Fördern
+###### Art. 1 Beurteilen und Fördern
 
-In der Volksschule wird lernziel- und förderorientiert beurteilt.
+<sup>1</sup> In der Volksschule wird lernziel- und förderorientiert beurteilt.
 
-2
+<sup>2</sup> Die Beurteilung der Lernenden vom Kindergarten bis zum Ende der obligatorischen Schulzeit stützt sich auf:
 
-Die Beurteilung der Lernenden vom Kindergarten bis zum Ende der
-obligatorischen Schulzeit stützt sich auf:
-a. die Fremd- und Selbstbeurteilung,
-b. den obligatorischen Einbezug der Orientierungsarbeiten,
-c. Beurteilungsgespräche mit den Lernenden und Erziehungsberechtigten.
-3
+- a. die Fremd- und Selbstbeurteilung;
+- b. den obligatorischen Einbezug der Orientierungsarbeiten;
+- c. Beurteilungsgespräche mit den Lernenden und Erziehungsberechtigten.
 
-Die Beurteilung erfolgt ganzheitlich und umfasst auf jeder Stufe die drei
-Kompetenzbereiche:
-a. Sachkompetenz: Leistungen in den einzelnen Fächern,
-b. Selbstkompetenz: Arbeits- und Lernverhalten,
-c. Sozialkompetenz: Sozialverhalten.
-Art. 2
+<sup>3</sup> Die Beurteilung erfolgt ganzheitlich und umfasst auf jeder Stufe die drei Kompetenzbereiche:
 
-Schulzeugnis und Lernzielerreichung
+- a. Sachkompetenz: Leistungen in den einzelnen Fächern;
+- b. Selbstkompetenz: Arbeits- und Lernverhalten;
+- c. Sozialkompetenz: Sozialverhalten.
 
-1
+###### Art. 2 Schulzeugnis und Lernzielerreichung
 
-Das Schulzeugnis gibt in Worten Auskunft über den Erreichungsgrad der
-Lernziele. Ab der 4. Klasse enthält das Schulzeugnis zusätzlich Noten im
-Bereich der Sachkompetenz.
-2
+<sup>1</sup> Das Schulzeugnis gibt Auskunft über die Erreichung der Lernziele. Ab der 4. Klasse wird die Sachkompetenz im Schulzeugnis mit Noten beurteilt. \*
 
-Werden die Lernziele wiederholt und in erheblichem Ausmass nicht
-erreicht, können bei ungenügenden Leistungen individuelle Lernziele
-festgelegt werden.
-3
+<sup>2</sup> Werden die Lernziele wiederholt und in erheblichem Ausmass nicht erreicht, können bei ungenügenden Leistungen individuelle Lernziele festgelegt werden.
 
-Schülerinnen und Schüler mit individuellen Lernzielen erhalten integrative
-Förderung oder werden einer Kleinklasse zugeteilt.
-Art. 3
-
-Promotion und Klassenwiederholung
-a. allgemeine Bestimmungen
+<sup>3</sup> Schülerinnen und Schüler mit individuellen Lernzielen erhalten integrative Förderung oder werden einer Kleinklasse zugeteilt.
 
-1
-Die Promotion in die nächsthöhere Klasse erfolgt, wenn auf Grund der
-ganzheitlichen Beurteilung die Lernziele in der Sach-, Selbst- und
-Sozialkompetenz erreicht sind.
-2
+###### Art. 3 \* Promotion und Klassenwiederholung a. Allgemeine Bestimmungen
 
-Ab der 4. Klasse sind zusätzlich die Schulzeugnisnoten für den
-Promotionsentscheid zu berücksichtigen. Als ungenügend gelten Noten
-unter 4.0.
-3
+<sup>1</sup> Die Promotion in die nächsthöhere Klasse erfolgt, wenn auf Grund der ganzheitlichen Beurteilung die Lernziele in der Sach-, Selbst- und Sozialkompetenz mehrheitlich oder vollständig erreicht sind.
 
-Schülerinnen und Schüler mit individuellen Lernzielen steigen grundsätzlich
-in die nächsthöhere Klasse.
-4
+<sup>2</sup> Ab der 4. Klasse sind zusätzlich die Schulzeugnisnoten für den Promotionsentscheid zu berücksichtigen. Als ungenügend gelten Noten unter 4.0.
 
-Eine Klassenwiederholung erfolgt nur dann, wenn diese unter dem Aspekt
-der bestmöglichen Förderung sinnvoll ist.
+<sup>3</sup> Schülerinnen und Schüler mit individuellen Lernzielen steigen grundsätzlich in die nächsthöhere Klasse.
 
-AB über das Beurteilen, die Promotion und das Übertrittsverfahren
-in der Volksschule
+<sup>4</sup> Eine Klassenwiederholung erfolgt nur dann, wenn diese unter dem Aspekt der bestmöglichen Förderung sinnvoll ist.
 
-412.111
+<sup>5</sup> Anstelle einer Klassenwiederholung ist bis und mit 2. Primarklasse eine Verteilung des Schulstoffes von zwei auf drei Jahre möglich.
 
-5
+<sup>6</sup> Die Wiederholung der 6. Primarklasse ist nur in begründeten Ausnahmefällen erlaubt und darf nicht zur Umgehung des Übertrittsentscheids missbraucht werden. Über Ausnahmen entscheidet auf Antrag der Erziehungsberechtigten der Schulrat.
 
-Die Wiederholung der 6. Primarklasse ist nur in begründeten Ausnahmefällen erlaubt und darf nicht zur Umgehung des Übertrittsentscheids
-missbraucht werden. Über Ausnahmen entscheidet auf Antrag der
-Erziehungsberechtigten der Schulrat.
-6
+<sup>7</sup> Klassenwiederholungen bzw. die Verteilung des Schulstoffes gemäss Absatz 5 sind grundsätzlich höchstens einmal in der Primarschule und einmal in der Orientierungsschule zulässig.
 
-Klassenwiederholungen sind höchstens einmal in der Primarschule und
-einmal in der Orientierungsschule zulässig.
-Art. 4
+###### Art. 4 b. Zuständigkeit und Verfahren
 
-b. Zuständigkeit und Verfahren
+<sup>1</sup> Über die Promotion in die nächste Klasse entscheiden die Lehrperson, die Erziehungsberechtigten und die Schülerin oder der Schüler gemeinsam. Ist keine Einigung möglich, so entscheidet der Schulrat.
 
-1
+<sup>2</sup> Über eine Promotionsgefährdung sind die Erziehungsberechtigten durch die Klassenlehrperson frühzeitig mündlich und spätestens bis 30. April schriftlich zu informieren. Eine Klassenwiederholung ist von der Klassenlehrperson nach Anhörung der Erziehungsberechtigten dem Schulrat zu beantragen. Ein negativer Promotionsentscheid ist mit einer Rechtsmittelbelehrung versehen den Erziehungsberechtigten spätestens eine Woche vor Schulschluss schriftlich zuzustellen.
 
-Über die Promotion in die nächste Klasse entscheiden die Lehrperson, die
-Erziehungsberechtigten und die Schülerin oder der Schüler gemeinsam. Ist
-keine Einigung möglich, so entscheidet der Schulrat.
-2
+# 2. Beurteilungsgespräche
 
-Über eine Promotionsgefährdung sind die Erziehungsberechtigten durch
-die Klassenlehrperson frühzeitig mündlich und spätestens bis 30. April
-schriftlich zu informieren. Eine Klassenwiederholung ist von der
-Klassenlehrperson nach Anhörung der Erziehungsberechtigten dem
-Schulrat zu beantragen. Ein negativer Promotionsentscheid ist mit einer
-Rechtsmittelbelehrung versehen den Erziehungsberechtigten spätestens
-eine Woche vor Schulschluss schriftlich zuzustellen.
-
-ll. Beurteilungsgespräche
-Art. 5
-
-Zweck
-
-Das Beurteilungsgespräch dient der Förderung und Beurteilung der
-Lernenden sowie dem Einbezug der Erziehungsberechtigten in den
-Lernprozess. Es unterstützt die Zusammenarbeit der Beteiligten und dient
-der Planung der weiteren Schullaufbahn.
-Art. 6
-
-Inhalt
-
-1
-
-Im Beurteilungsgespräch wird der aktuelle Stand des Lernprozesses
-anhand der Lernziele der Selbst- und Sozialkompetenz sowie der
-Sachkompetenz in allen Fächern festgestellt.
-2
-
-Die Lernziele werden nach den Inhalten in den Lehrplänen bzw. nach
-alters- und entwicklungsspezifischen Anforderungen formuliert.
-3
-
-Die Leistungen werden in Bezug auf die Lernzielerreichung beurteilt mit:
-a. übertroffen:
-erreicht Grundanforderungen mühelos und löst teilweise
-Aufgaben mit erhöhtem Schwierigkeitsgrad;
-b. erreicht:
-erreicht die Grundanforderungen;
-c. nicht erreicht: löst Aufgaben im Bereich Grundanforderungen auch mit
-Unterstützung unzureichend.
-4
-
-Für die weitere schulische Förderung werden im Beurteilungsgespräch
-Perspektiven aufgezeigt und entsprechende Lernvereinbarungen getroffen.
-Art. 7
-
-Durchführung
-
-Die Klassenlehrperson führt das Beurteilungsgespräch mit den Lernenden
-und den Erziehungsberechtigten. Sie organisiert einmal jährlich ein
-Gespräch. Bei Bedarf sind weitere Gespräche einzuberufen.
-Art. 8
-1
-
-Dokumentation
-
-Die Lehrperson protokolliert das Beurteilungsgespräch auf dem kantonal
-vorgegebenen Formular. Dieses enthält Angaben zum Erreichungsgrad der
-
-AB über das Beurteilen, die Promotion und das Übertrittsverfahren
-in der Volksschule
-
-412.111
-
-Lernziele in der Selbst- und Sozialkompetenz sowie der Sachkompetenz in
-allen Fächern und über die getroffenen Lernvereinbarungen.
-2
-
-Das Original wird von den Gesprächsteilnehmenden im Sinne einer
-Kenntnisnahme unterschrieben und den Erziehungsberechtigten abgegeben.
-3
-
-Die Klassenlehrperson behält eine Kopie des unterschriebenen Formulars.
-Bei der Klassenübergabe ist jeweils die aktuellste Formularkopie an die
-nächste Klassenlehrperson weiterzuleiten.
-
-lll. Inhalt und Gestaltung des Schulzeugnisses
-Art. 9
-
-Allgemeines
-
-1
-
-Das Schulzeugnis der Volksschule ist als Schulzeugnismappe gestaltet
-und enthält obligatorisch:
-a. die Personalien des Schülers oder der Schülerin sowie der Eltern,
-b. die Bestätigung des jährlichen Schulbesuchs mit Angaben zu Absenzen,
-c. die Bestätigung der Durchführung der Beurteilungsgespräche,
-d. den jährlich zu fällenden Laufbahnentscheid.
-2
-
-Ab der 4. Klasse enthält das Schulzeugnis zusätzlich pro Semester
-folgende Informationen:
-a. die Benotung der Sachkompetenz in allen Fächern, ausser den unter
-Buchstabe b aufgeführten,
-b. den Vermerk „besucht“ anstelle von Noten in den Fächern „Ethik und
-Religion“, „Konfessioneller Religionsunterricht“ und „Lebenskunde“,
-c. die Bewertung der Selbst- und Sozialkompetenz mit einer dreistufigen
-Skala.
-3
-
-In der 5. und 6. Klasse enthält das Schulzeugnis zusätzlich den
-Notendurchschnitt, welcher sich auf eine Stelle nach dem Komma gerundet
-aus folgenden Schulzeugnisnoten zusammensetzt: Deutsch, Mathematik,
-Mensch und Umwelt, Durchschnitt der beiden Fremdsprachen Französisch
-und Englisch, ausgenommen bei der Beurteilung mit individuellen
-Lernzielen.
-4
-
-Die Klassenlehrperson erstellt das Schulzeugnis jeweils auf Ende
-Schuljahr, ab der 4. Klasse zusätzlich am Ende des ersten Semesters.
-5
-
-Das Schulzeugnis ist von den Erziehungsberechtigten einzusehen, zu
-unterschreiben und der Klassenlehrperson zurückzugeben. Mit der
-Unterschrift bestätigen die Erziehungsberechtigten die Kenntnisnahme.
-6
-
-Wird die Unterschrift verweigert, so ist dies von der Klassenlehrperson mit
-„Unterschrift verweigert“ im Schulzeugnis zu vermerken.
-Art. 10
-
-Eintragung der Leistungen
-a. im Allgemeinen
-
-Die Bewertung der Leistungen ab der 4. Primarklasse wird wie folgt
-vorgenommen und ins Notenblatt eingetragen:
-a. die zu benotenden Fächer mit den Ziffern 1 bis 6, halbe Noten werden
-mit 5.5, 4.5 usw. dargestellt;
-b. dabei bedeuten:
-6 = sehr gut
-3 = ungenügend
-5 = gut
-2 = schwach
-4 = genügend
-1 = sehr schwach
-
-AB über das Beurteilen, die Promotion und das Übertrittsverfahren
-in der Volksschule
-
-412.111
-
-c. die Bewertung der Lernziele der Selbst- und Sozialkompetenz erfolgt mit
-den Begriffen:
-– übertroffen,
-– erreicht,
-– nicht erreicht.
-Art. 11
-
-b. bei besonderen pädagogischen Bedürfnissen
-
-1
-
-Lernende, bei denen in einzelnen Fächern heilpädagogische Förderung
-vereinbart wird, erhalten in den betroffenen Fächern für die Dauer dieser
-Förderung anstelle von Noten den Vermerk „individuelle Lernziele“.
-2
-
-Lernende, bei denen auf Grund der Empfehlung oder Abklärung einer
-anerkannten Fachstelle in allen oder den meisten Fächern heilpädagogische
-Förderung (Besuch einer Kleinklasse oder analoge Förderung in integrativen
-Schulungsformen ISF) vereinbart wird, erhalten keine Noten. Dem
-Schulzeugnis ist obligatorisch das Beiblatt „Individuelle Lernziele“
-beizulegen.
-3
-
-Werden Lernende in einzelnen Fächern mit durchwegs erhöhten Lernzielen
-gefördert, so kann dies zusätzlich in der Rubrik Bemerkungen mit
-„Erweiterte Lernziele im Fach / in den Fächern... “ eingetragen werden.
-4
-
-Bei Fremdsprachigkeit kann für die Dauer des Unterrichts „Deutsch als
-Zweitsprache“ in einzelnen Fächern der Vermerk „besucht“ verwendet
-werden, dies jedoch längstens für zwei Jahre. Im Schulzeugnis ist die
-Fremdsprachigkeit mit der Bezeichnung für die Erstsprache unter der Rubrik
-Bemerkungen einzutragen.
-5
-
-Während einer Legasthenie- bzw. Dyskalkulietherapie kann auf Noten in
-dem von der Therapie am stärksten betroffenen Fach verzichtet werden,
-wenn unter der Rubrik Bemerkungen „in Legasthenietherapie“ bzw. „in
-Dyskalkulietherapie“ eingetragen wird. Die Erziehungsberechtigten
-entscheiden, welche Variante sie bevorzugen.
-6
-
-Für den Promotionsentscheid bzw. das Übertrittsverfahren ist das
-Vorliegen von Fremdsprachigkeit oder Legasthenie- bzw. Dyskalkulietherapie angemessen zu berücksichtigen.
-Art. 12
-1
-
-Bemerkungen und Absenzen
-
-In der Rubrik Bemerkungen
-Eintragungen zulässig.
-
-sind
-
-ausschliesslich
-
-administrative
-
-2
-
-Diese umfassen beispielsweise den Ein- und Austritt während des
-Schuljahres, die Begründung längerer Absenzen oder die Vermerke
-„Fremdsprachigkeit“, „Erweiterte Lernziele im Fach / in den Fächern...“,
-„Klassenwiederholung“, „Klasse übersprungen“.
-
-3
-In der Orientierungsschule werden in dieser Rubrik entschuldigte Absenzen
-in Anzahl Halbtagen eingetragen, unentschuldigte Absenzen in Anzahl
-Lektionen, sofern diese vier Lektionen pro Semester übersteigen.
-4
-
-Disziplinarische Bemerkungen sind unzulässig.
-
-Art. 13
-
-Abschlussarbeiten am Ende der Orientierungsschule
-
-1
-Werden im dritten Schuljahr der Orientierungsschule Schulabschlussarbeiten erstellt oder Abschlussprojekte durchgeführt, so sind diese durch
-die zuständige Lehrperson zu beurteilen.
-2
-
-Im Schulzeugnis erfolgt eine Eintragung mit Noten.
-
-AB über das Beurteilen, die Promotion und das Übertrittsverfahren
-in der Volksschule
-
-412.111
-
-lV. Übertritt in die Sekundarstufe l
-Art. 14
-1
-
-Grundsatz
-
-Der Übertritt in die Sekundarstufe l erfolgt nach der 6. Primarklasse.
-
-2
-
-Das Übertrittsverfahren soll für Schülerinnen und Schüler der
-6. Primarklasse eine eignungsgerechte Aufnahme in die Sekundarstufe l
-gewährleisten.
-3
-Das Übertrittsverfahren in die Sekundarstufe l beginnt mit dem Eintritt in die
-5. Klasse und endet im zweiten Semester der 6. Klasse mit dem
-Aufnahmeentscheid, der auf einem Zuweisungsantrag basiert.
-4
-
-Die Lehrperson füllt in enger Zusammenarbeit mit den Erziehungsberechtigten und der Schülerin oder dem Schüler ein Übertrittsformular aus,
-das die Grundlagen für den Zuweisungsantrag zusammenfasst.
-5
-
-Für den Aufnahmeentscheid ist an der Orientierungsschule der Schulrat,
-an der Kantonsschule die vom Bildungs- und Kulturdepartement ernannte
-Aufnahmekommission zuständig.
-Art. 15
-
-Grundlagen für den Zuweisungsantrag
-
-1
-
-Für den Zuweisungsantrag ist eine ganzheitliche Beurteilung der Schülerin
-oder des Schülers massgebend.
-2
-
-Als Grundlagen für den Zuweisungsantrag gelten:
-a. die Gesamtbeurteilung der Leistungsentwicklung und der Lernzielerreichung in der 5. und 6. Primarklasse,
-b. der Notendurchschnitt des zweiten Semesters der 5. Klasse und des
-ersten Semesters der 6. Klasse gemäss Artikel 9 Absatz 3 dieser
-Ausführungsbestimmungen,
-c. die Beurteilung der Selbstkompetenz,
-d. die Beurteilung der Sozialkompetenz,
-e. die Beurteilung der Entwicklungsperspektiven in Bezug auf das
-Anforderungsprofil des gewählten Schultyps.
-3
-
-Weitere Grundlagen für den Zuweisungsantrag (wie z.B. schulpsychologische Eignungsabklärungen) sind erstinstanzlich nicht zulässig.
-Art. 16
-
-Aufnahmebedingungen
-
-1
-
-Aus der Gesamtbeurteilung soll hervorgehen, dass die Anforderungen in
-der Sach-, Selbst- und Sozialkompetenz für den angestrebten Schultyp der
-Sekundarstufe I erfüllt sind.
-2
-
-Im Rahmen der Gesamtbeurteilung des Schülers oder der Schülerin sind
-folgende Richtwerte für den Notendurchschnitt gemäss Artikel 9 Absatz 3
-dieser Ausführungsbestimmungen zu berücksichtigen:
-a. für die Aufnahme in die Stammklasse A (oder Sekundarklasse) ein
-Notendurchschnitt von 4.5.
-b. für die Aufnahme in die Kantonsschule ein Notendurchschnitt von 5.0.
-3
-
-Für die Zuteilung in die Niveaugruppen der Orientierungsschule ist die
-Lernzielerreichung des entsprechenden Faches massgebend. Die Einteilung
-erfolgt in die Niveaugruppen A (erhöhte Ansprüche, ab einem Durchschnitt
-von 4.5) oder B (Grundansprüche).
+###### Art. 5 Zweck
 
-AB über das Beurteilen, die Promotion und das Übertrittsverfahren
-in der Volksschule
-Art. 17
+<sup>1</sup> Das Beurteilungsgespräch dient der Förderung und Beurteilung der Lernenden sowie dem Einbezug der Erziehungsberechtigten in den Lernprozess. Es unterstützt die Zusammenarbeit der Beteiligten und dient der Planung der weiteren Schullaufbahn.
 
-412.111
+###### Art. 6 Inhalt
 
-Verfahren
-a. Orientierung der Erziehungsberechtigten und Lernenden
+<sup>1</sup> Im Beurteilungsgespräch wird der aktuelle Stand des Lernprozesses anhand der Lernziele der Selbst- und Sozialkompetenz sowie der Sachkompetenz in allen Fächern festgestellt.
 
-1
-Im ersten Semester der 5. Klasse stellt die Klassenlehrperson den
-Lernenden und den Erziehungsberechtigten das Übertrittsverfahren, die
-Laufbahnmöglichkeiten und Anforderungsprofile der verschiedenen
-Schultypen der Sekundarstufe l sowie die Aufnahmebedingungen vor. Dabei
-arbeiten Lehrpersonen der Primar- und Orientierungsschule und die
-Schulleitungen der Gymnasien zusammen. Bei Bedarf werden weitere
-Fachpersonen beigezogen.
-2
+<sup>2</sup> Die Lernziele werden nach den Inhalten in den Lehrplänen bzw. nach alters- und entwicklungsspezifischen Anforderungen formuliert.
 
-Am Ende des zweiten Semesters der 5. Klasse wird im Beurteilungsformular eine erste unverbindliche Prognose für den Laufbahnentscheid
-nach der 6. Klasse abgegeben. Dabei werden die Zuweisungsvorstellungen
-der Beteiligten festgehalten.
-3
-Die Lehrperson hat den Erziehungsberechtigten in angemessener Form bis
-Ende November einen Zwischenstand mitzuteilen.
+<sup>3</sup> Die Leistungen werden in Bezug auf die Lernzielerreichung beurteilt mit: \*
 
-Art. 18
+- a. erreicht;
+- b. teilweise erreicht;
+- c. nicht erreicht.
 
-b. Zuweisungsantrag
+<sup>4</sup> Für die weitere schulische Förderung werden im Beurteilungsgespräch Perspektiven aufgezeigt und entsprechende Lernvereinbarungen getroffen.
 
-1
+###### Art. 7 Durchführung
 
-Zu Beginn des zweiten Semesters der 6. Primarklasse wird anlässlich des
-Beurteilungsgesprächs das Übertrittsformular mit der Zusammenfassung der
-Beurteilungsgrundlagen erstellt, der Zuweisungsantrag formuliert und von
-allen Beteiligten unterschrieben.
-2
+<sup>1</sup> Die Klassenlehrperson führt das Beurteilungsgespräch mit den Lernenden und den Erziehungsberechtigten. Sie organisiert einmal jährlich ein Gespräch. Bei Bedarf sind weitere Gespräche einzuberufen.
 
-Bei Uneinigkeit können die Beteiligten bis spätestens 10. April ein zweites
-Gespräch durchführen, zu dem eine sachkundige Drittperson (z.B. eine
-Lehrperson der Orientierungsschule) beratend beigezogen werden kann.
-3
+###### Art. 8 Dokumentation
 
-Bleibt die Uneinigkeit bestehen, so gilt der Zuweisungsantrag der
-Lehrperson. Die Uneinigkeit wird im Zuweisungsantrag schriftlich festgehalten und von den Beteiligten unterschrieben.
-4
-Die Klassenlehrperson leitet das von allen Beteiligten unterschriebene
-Übertrittsformular mit dem Zuweisungsantrag und den Zuweisungsgrundlagen an die Aufnahmeinstanz weiter.
-5
+<sup>1</sup> Die Lehrperson trägt die wichtigsten Informationen aus dem Beurteilungsgespräch in den kantonalen Beurteilungsbogen ein. Dieser enthält Angaben zum Erreichungsgrad der Lernziele in der Selbst- und Sozialkompetenz sowie der Sachkompetenz in allen Fächern und über die getroffenen Lernvereinbarungen. \*
 
-Der Zuweisungsantrag ist der Aufnahmeinstanz spätestens bis 15. April
-vorzulegen.
-Art. 19
+<sup>2</sup> Das Original wird von den Gesprächsteilnehmenden im Sinne einer Kenntnisnahme unterschrieben und den Erziehungsberechtigten abgegeben.
 
-c. Aufnahmeentscheid
+<sup>3</sup> Wird die Unterschrift verweigert, so ist dies von der Klassenlehrperson mit „Unterschrift verweigert“ im Beurteilungsbogen zu vermerken. \*
 
-1
+<sup>4</sup> Die Klassenlehrperson behält eine Kopie des unterschriebenen Formulars. Bei der Klassenübergabe ist jeweils die aktuellste Formularkopie an die nächste Klassenlehrperson weiterzuleiten. \*
 
-Besteht zwischen Erziehungsberechtigten und Lehrperson Einigkeit, so
-bestätigt der Schulrat in der Regel den Zuweisungsantrag für die
-Orientierungsschule mit einem formalen Aufnahmeentscheid.
-2
+# 3. Inhalt und Gestaltung des Schulzeugnisses
 
-Bei Uneinigkeit entscheidet der Schulrat nach Sichtung
-Zuweisungsgrundlagen im eigenen Ermessen über die Aufnahme.
-
-der
+###### Art. 9 Allgemeines
 
-3
-
-Für die Aufnahme in die Kantonsschule wird der Aufnahmeentscheid
-gemäss Absatz 1 und 2 von der Aufnahmekommission gefällt.
-4
+<sup>1</sup> Das Schulzeugnis der Volksschule ist als Schulzeugnismappe gestaltet und enthält obligatorisch:
 
-Die Erziehungsberechtigten erhalten bis spätestens 15. Mai
-schriftlichen Aufnahmeentscheid mit einer Rechtsmittelbelehrung.
-Art. 20
+- a. die Personalien des Schülers oder der Schülerin sowie der Eltern,
+- b. die Bestätigung des jährlichen Schulbesuchs mit Angaben zu Absenzen,
+- c. die Bestätigung der Durchführung der Beurteilungsgespräche,
+- d. den jährlich zu fällenden Laufbahnentscheid.
 
-den
+<sup>2</sup> Ab der 4. Klasse enthält das Schulzeugnis zusätzlich pro Semester folgende Informationen:
 
-Beschwerde
-
-1
+- a. die Benotung der Sachkompetenz in allen Fächern, ausser den unter Buchstabe b aufgeführten,
+- b. den Vermerk „besucht“ anstelle von Noten in den Fächern „Ethik und Religion“, „Konfessioneller Religionsunterricht“ und „Lebenskunde“,
+- c. die Bewertung der Selbst- und Sozialkompetenz mit einer dreistufigen Skala.
 
-Gegen den Aufnahmeentscheid kann innert 20 Tagen seit Zustellung des
-Entscheids schriftlich und begründet beim Erziehungsrat (gegen Entscheide
-des Schulrats) bzw. beim Bildungs- und Kulturdepartement (gegen
-Entscheide der Aufnahmekommission) Beschwerde eingereicht werden.
-2
-
-Die Beschwerdeinstanz kann weitere Entscheidungsgrundlagen, z.B. eine
-schulpsychologische Eignungsabklärung, erstellen lassen.
+<sup>3</sup> In der 5. und 6. Klasse enthält das Schulzeugnis zusätzlich den Notendurchschnitt, welcher sich auf eine Stelle nach dem Komma gerundet aus folgenden Schulzeugnisnoten zusammensetzt: Deutsch, Mathematik, Mensch und Umwelt, Durchschnitt der beiden Fremdsprachen Französisch und Englisch, ausgenommen bei der Beurteilung mit individuellen Lernzielen.
 
-AB über das Beurteilen, die Promotion und das Übertrittsverfahren
-in der Volksschule
-Art. 21
-
-412.111
-
-Gültigkeit des Entscheids
-
-Grundsätzlich gilt der Aufnahmeentscheid für das ganze erste Schuljahr in
-der Sekundarstufe I. In begründeten Ausnahmefällen kann die Klassenlehrperson im Einverständnis mit den Erziehungsberechtigten eine
-Umteilung innerhalb des ersten Schuljahres beantragen.
-
-V. Übertritt aus der Orientierungsschule in die Kantonsschule
-Art. 22
-
-Zeitpunkt und Verfahren
-
-1
-
-Der Übertritt aus der Orientierungsschule in die Kantonsschule ist nach der
-2. oder 3. Orientierungsschule möglich, sofern die Stammklasse A besucht
-und in allen Niveaufächern das Niveau A belegt worden ist.
-2
-
-Für den Übertritt gilt sinngemäss das Übertrittsverfahren gemäss Artikel 14
-bis 21 dieser Ausführungsbestimmungen.
-
-VI. Stammklassen- und Niveauwechsel in der Orientierungsschule
-Art. 23
-
-Grundsatz
-
-1
-
-Als Niveaufächer werden in der kooperativen Orientierungsschule
-Mathematik, Französisch und/oder Englisch geführt. In der integrativen
-Orientierungsschule wird zusätzlich das Fach Deutsch als Niveaufach
-geführt.
-2
-
-Stammklassen- und Niveauwechsel sind in der Regel auf Beginn eines
-neuen Semesters vorzunehmen.
-Art. 24
-
-Wechsel der Stammklasse
-in kooperativen Orientierungsschulen
-
-1
-
-Umstufungen müssen auf einer ganzheitlichen Beurteilung basieren, die
-neben der Beurteilung der Sachkompetenz auch jene der Selbst- und
-Sozialkompetenz mit einbezieht.
-2
-
-Eine Umstufung von der Stammklasse B zur Stammklasse A kann
-vorgenommen werden, wenn alle Lernziele gut erreicht sind und ein
-anhaltend guter bis sehr guter Notendurchschnitt in den Stammklassenfächern Deutsch, Mensch und Umwelt (Geografie, Geschichte, Naturlehre)
-und der allfälligen in der Stammklasse unterrichteten Fremdsprache vorliegt.
-3
-
-Die Bereitschaft der Schülerin oder des Schülers, allfällige fachliche
-Lücken in der Stammklasse A mit entsprechenden Förderangeboten
-aufzuarbeiten, wird vorausgesetzt.
-4
-Eine Umstufung von der Stammklasse A zur Stammklasse B erfolgt, wenn
-die Lernziele in der Stammklasse A nicht erreicht werden und der
-Notendurchschnitt in den Stammklassenfächern Deutsch, Mensch und
-Umwelt (Geografie, Geschichte, Naturlehre) und der allfälligen in der
-Stammklasse unterrichteten Fremdsprache über mindestens ein Semester
-ungenügend ist.
-5
-Bei Uneinigkeit entscheidet der Schulrat über den Wechsel der
-Stammklasse im Sinne von Artikel 19 Absatz 2 dieser Ausführungsbestimmungen.
-
-AB über das Beurteilen, die Promotion und das Übertrittsverfahren
-in der Volksschule
-Art. 25
-
-412.111
-
-Promotion und Wechsel der Stammklasse in separativen
-Orientierungsschulen (Sekundar- und Realklassen)
-
-1
-In separativen Orientierungsschulen gelten für die Promotion und den
-Wechsel der Stammklasse sinngemäss die Bestimmungen von Artikel 24
-dieser Ausführungsbestimmungen.
-2
-
-Im Rahmen der Gesamtbeurteilung des Schülers oder der Schülerin ist der
-Notendurchschnitt in den Fächern Deutsch, Mathematik, Mensch und
-Umwelt (Geografie, Geschichte, Naturlehre) sowie der Durchschnitt der
-Fremdsprachen Englisch und Französisch zu berücksichtigen.
-Art. 26
-
-Wechsel des Niveaufaches
-a. Wechsel in einem Fach von Niveau A ins Niveau B
-
-1
-Ist eine Schülerin oder ein Schüler im Niveau A überfordert, so kann in
-Absprache zwischen Erziehungsberechtigten, Lernenden und Klassenlehrperson ein sofortiger Wechsel ins Niveau B erfolgen. Das Einverständnis der
-Erziehungsberechtigten wird von der Lehrperson schriftlich festgehalten und
-von den Erziehungsberechtigten unterschrieben.
-2
-
-Erreicht eine Schülerin oder ein Schüler die vorgegebenen Lernziele des
-Faches im Niveau A während eines Semesters nicht, so folgt eine
-Bewährungsphase von höchstens einem Semester. Die Erziehungsberechtigten sind durch die Klassenlehrperson frühzeitig zu informieren.
-3
-
-Werden während der Bewährungsphase die Lernziele nicht erreicht, so
-verfügt die Schulleitung eine Umteilung ins Niveau B. Dieser Entscheid ist
-den Erziehungsberechtigten schriftlich mitzuteilen.
-Art. 27
-
-b. Wechsel in einem Fach von Niveau B ins Niveau A
-
-1
-
-Voraussetzungen für einen Wechsel ins Niveau A sind anhaltend gute bis
-sehr gute Fachleistungen und die Bereitschaft der Schülerin oder des
-Schülers, allfällige fachliche Lücken im Niveau A mit entsprechenden
-Förderangeboten aufzuarbeiten.
-2
-Die Klassenlehrperson beantragt der Schulleitung nach Absprache mit der
-entsprechenden Fachlehrperson sowie in Zusammenarbeit mit den
-Erziehungsberechtigten und den Lernenden eine Zuteilung ins Niveau A. Es
-kann eine Probezeit vereinbart werden.
-3
-
-Die Schulleitung verfügt eine Umteilung ins Niveau A. Dieser Entscheid ist
-den Erziehungsberechtigten schriftlich mitzuteilen.
-
-VII. Übergangs- und Schlussbestimmungen
-Art. 28
-
-Übergangsbestimmung
-
-Für die Schülerinnen und Schüler, die im Schuljahr 2005/2006 die 6., 8. und
-9. Klasse besuchen, gelten bis 31. Juli 2006 die bisherigen Bestimmungen.
-Art. 29
-
-Aufhebung bisherigen Rechts
-
-Es werden aufgehoben:
-a. die Ausführungsbestimmungen über das Übertrittsverfahren in die
-Oberstufe der Volksschule vom 5. Juni 19903,
-b. die Ausführungsbestimmungen über die Aufnahme in die Kantonsschule
-vom 20. Mai 19974,
-c. die Vollzugs- und Promotionsbestimmungen des Erziehungsdepartements zum Primarschulzeugnis vom Mai 19965,
-
-AB über das Beurteilen, die Promotion und das Übertrittsverfahren
-in der Volksschule
-
-412.111
-
-d. die Vollzugsvorschriften des Erziehungsrats für das Zeugnis der
-Orientierungsstufe vom 24. Juni 19986.
-Art. 30
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten am 1. August 2005 in Kraft.
-
-1
-2
-3
-4
-5
-6
-
-ABl 2005, 55
-GDB 410.1
-LB XXI, 76
-LB XXIV, 309
-Nicht veröffentlicht
-Nicht veröffentlicht
+<sup>4</sup> Die Klassenlehrperson erstellt das Schulzeugnis jeweils auf Ende Schuljahr, ab der 4. Klasse zusätzlich am Ende des ersten Semesters.
+
+<sup>5</sup> Das Schulzeugnis ist von den Erziehungsberechtigten einzusehen, zu unterschreiben und der Klassenlehrperson zurückzugeben. Mit der Unterschrift bestätigen die Erziehungsberechtigten die Kenntnisnahme.
+
+<sup>6</sup> Wird die Unterschrift verweigert, so ist dies von der Klassenlehrperson mit „Unterschrift verweigert“ im Schulzeugnis zu vermerken.
+
+###### Art. 10 Eintragung der Leistungen a. im Allgemeinen
+
+<sup>1</sup> Die Bewertung der Leistungen ab der 4. Primarklasse wird wie folgt vorgenommen und ins Notenblatt eingetragen:
+
+- a. die zu benotenden Fächer mit den Ziffern 1 bis 6, halbe Noten werden mit 5.5, 4.5 usw. dargestellt;
+- b. dabei bedeuten:
+  -  6 = sehr gut,
+  -  5 = gut,
+  -  4 = genügend,
+  -  3 = ungenügend,
+  -  2 = schwach,
+  -  1 = sehr schwach;
+- c. \* die Bewertung der Lernziele der Selbst- und Sozialkompetenz erfolgt mit den Begriffen:
+  -  erreicht,
+  -  teilweise erreicht,
+  -  nicht erreicht.
+
+###### Art. 11 \* b. bei besonderen pädagogischen Bedürfnissen
+
+<sup>1</sup> Für Lernende mit besonderen pädagogischen Bedürfnissen können in einem oder in mehreren Fächern individuelle Lernziele (ILZ) vereinbart werden. Anstelle von Noten wird im Zeugnis der Vermerk „ILZ“ eingesetzt und unter Bemerkungen eine der folgenden Begründungen eingetragen:
+
+- a. ILZ infolge Mehrsprachigkeit;
+- b. ILZ infolge Lese- und Rechtschreibstörung;
+- c. ILZ aufgrund Integrativer Förderung;
+- d. ILZ aufgrund Integrativer Sonderschulung.
+
+<sup>2</sup> Bei Lernenden mit individuellen Lernzielen ist dem Schulzeugnis das Beiblatt „Beurteilungsformular ILZ“ beizulegen.
+
+<sup>3</sup> Für Lernende, welche in einzelnen Fächern mit erweiterten Lernzielen gefördert werden, kann dies zusätzlich in der Rubrik Bemerkungen mit „Erweiterte Lernziele im Fach / in den Fächern... “ eingetragen werden.
+
+<sup>4</sup> Für den Promotionsentscheid bzw. das Übertrittsverfahren ist das Vorliegen von Mehrsprachigkeit oder einer Lese- und Rechtschreibstörung angemessen zu berücksichtigen.
+
+###### Art. 12 \* Bemerkungen und Absenzen
+
+<sup>1</sup> In der Rubrik Bemerkungen sind ausschliesslich administrative Eintragungen zulässig.
+
+<sup>2</sup> Diese umfassen beispielsweise den Ein- und Austritt während des Schuljahres, die Begründung längerer Absenzen oder die Vermerke „Erstsprache: ...“, „Erweiterte Lernziele im Fach / in den Fächern...“, „Begabtenförderung im Bereich...“, „Klassenwiederholung“ sowie „Klasse übersprungen“.
+
+<sup>3</sup> Entschuldigte Absenzen werden ab der 1. Klasse in Anzahl Halbtagen eingetragen, unentschuldigte Absenzen in Anzahl Lektionen, sofern diese vier Lektionen pro Semester übersteigen.
+
+<sup>4</sup> Bemerkungen sind bezüglich folgender disziplinarischer Massnahmen gemäss Bildungsverordnung (BiV) gestattet, sofern sie rechtsgültig sind:
+
+- a. Ausschluss vom Unterricht für längstens vier Wochen (Art. 21 Abs. 2 Bst. c BiV);
+- b. Versetzung in eine andere Schule (Art. 21 Abs. 3 BiV);
+- c. vorzeitige Entlassung aus der Schule (Art. 21 Abs. 3 Bst. a BiV);
+- d. Ausschluss aus der Schule (Art. 21 Abs. 4 BiV).
+
+<sup>5</sup> Das Erwähnen weiterer disziplinarischer Massnahmen oder abwertende Bemerkungen sind unzulässig.
+
+###### Art. 13 \* Abschlussarbeiten am Ende der Orientierungsschule
+
+<sup>1</sup> Die Abschlussarbeiten im 3. Schuljahr der Orientierungsschule werden mit Titel und Note im Schulzeugnis eingetragen.
+
+# 4. Übertritt in die Sekundarstufe l
+
+###### Art. 14 Grundsatz
+
+<sup>1</sup> Der Übertritt in die Sekundarstufe l erfolgt nach der 6. Primarklasse.
+
+<sup>2</sup> Das Übertrittsverfahren soll für Schülerinnen und Schüler der 6. Primarklasse eine eignungsgerechte Aufnahme in die Sekundarstufe l gewährleisten.
+
+<sup>3</sup> Das Übertrittsverfahren in die Sekundarstufe l beginnt mit dem Eintritt in die 5. Klasse und endet im zweiten Semester der 6. Klasse mit dem Aufnahmeentscheid, der auf einem Zuweisungsantrag basiert.
+
+<sup>4</sup> Gestützt auf die Leistungen in allen drei Kompetenzen und die Beurteilungsgespräche im Verlauf der 5. und 6. Klasse füllt die Lehrperson in enger Zusammenarbeit mit den Erziehungsberechtigten und der Schülerin oder dem Schüler den Zuweisungsantrag aus. \*
+
+<sup>5</sup> Für den Aufnahmeentscheid ist an der Orientierungsschule der Schulrat, an der Kantonsschule die vom Bildungs- und Kulturdepartement ernannte Aufnahmekommission zuständig.
+
+###### Art. 15 Grundlagen für den Zuweisungsantrag
+
+<sup>1</sup> Für den Zuweisungsantrag ist eine ganzheitliche Beurteilung der Schülerin oder des Schülers gemäss Art. 1 Abs. 3 dieser Ausführungsbestimmungen massgebend. \*
+
+<sup>2</sup> Als Grundlagen für den Zuweisungsantrag gelten:
+
+- a. die Gesamtbeurteilung der Leistungsentwicklung und der Lernzielerreichung in der 5. und 6. Primarklasse;
+- b. der Notendurchschnitt des zweiten Semesters der 5. Klasse und des ersten Semesters der 6. Klasse gemäss Artikel 9 Absatz 3 dieser Ausführungsbestimmungen;
+- c.–d. \* …
+- e. die Beurteilung der Entwicklungsperspektiven in Bezug auf das Anforderungsprofil des gewählten Schultyps.
+
+<sup>3</sup> Weitere Grundlagen für den Zuweisungsantrag (wie z.B. schul-psychologische Eignungsabklärungen) sind erstinstanzlich nicht zulässig.
+
+###### Art. 16 Aufnahmebedingungen
+
+<sup>1</sup> Aus der Gesamtbeurteilung soll hervorgehen, dass die Anforderungen in der Sach-, Selbst- und Sozialkompetenz für den angestrebten Schultyp der Sekundarstufe I erfüllt sind.
+
+<sup>2</sup> Im Rahmen der Gesamtbeurteilung des Schülers oder der Schülerin sind folgende Richtwerte für den Notendurchschnitt gemäss Art. 9 Abs. 3 dieser Ausführungsbestimmungen zu berücksichtigen: \*
+
+- a. für die Aufnahme in die Stammklasse A ein Notendurchschnitt von 4.5;
+- b. für die Aufnahme in die Kantonsschule ein Notendurchschnitt von 5.2.
+
+<sup>3</sup> Für die Zuteilung in die Niveaugruppen A bzw. B der Orientierungsschule ist die Lernzielerreichung des entsprechenden Faches massgebend. Die Einteilung in die Niveaugruppe A erfolgt ab einem Durchschnitt von 4.5. \*
+
+###### Art. 17 Verfahren a. Orientierung der Erziehungsberechtigten und Lernenden
+
+<sup>1</sup> Im ersten Semester der 5. Klasse stellt die Klassenlehrperson den Lernenden und den Erziehungsberechtigten das Übertrittsverfahren, die Laufbahnmöglichkeiten und Anforderungsprofile der verschiedenen Schultypen der Sekundarstufe l sowie die Aufnahmebedingungen vor. Dabei arbeiten Lehrpersonen der Primar- und Orientierungsschule und die Schulleitungen der Gymnasien zusammen. Bei Bedarf werden weitere Fachpersonen beigezogen.
+
+<sup>2</sup> Am Ende des zweiten Semesters der 5. Klasse wird im Beurteilungs-formular eine erste unverbindliche Prognose für den Laufbahnentscheid nach der 6. Klasse abgegeben. Dabei werden die Zuweisungsvorstellungen der Beteiligten festgehalten.
+
+<sup>3</sup> Die Lehrperson hat den Erziehungsberechtigten in angemessener Form bis Ende November einen Zwischenstand mitzuteilen.
+
+###### Art. 18 b. Zuweisungsantrag
+
+<sup>1</sup> Zu Beginn des zweiten Semesters der 6. Primarklasse wird anlässlich des Beurteilungsgesprächs der Zuweisungsantrag ausgefüllt und von allen Beteiligten unterschrieben. \*
+
+<sup>2</sup> Bei Uneinigkeit können die Beteiligten bis spätestens 10. April ein zweites Gespräch durchführen, zu dem eine sachkundige Drittperson (z.B. eine Lehrperson der Orientierungsschule) beratend beigezogen werden kann.
+
+<sup>3</sup> Bleibt die Uneinigkeit bestehen, so gilt der Zuweisungsantrag der Lehrperson. Die Uneinigkeit wird im Zuweisungsantrag schriftlich festgehalten und von den Beteiligten unterschrieben.
+
+<sup>4</sup> Die Klassenlehrperson leitet den von allen Beteiligten unterschriebenen Zuweisungsantrag an die Aufnahmeinstanz weiter. \*
+
+<sup>5</sup> Wird die Unterschrift verweigert, so ist dies von der Lehrperson mit „Unterschrift verweigert“ im Zuweisungsantrag zu vermerken. \*
+
+<sup>6</sup> Der Zuweisungsantrag ist der Aufnahmeinstanz spätestens bis 15. April vorzulegen. \*
+
+###### Art. 19 c. Aufnahmeentscheid
+
+<sup>1</sup> Besteht zwischen Erziehungsberechtigten und Lehrperson Einigkeit, so bestätigt der Schulrat in der Regel den Zuweisungsantrag für die Orientierungsschule mit einem formalen Aufnahmeentscheid.
+
+<sup>2</sup> Bei Uneinigkeit entscheidet der Schulrat nach Sichtung der Zuweisungsgrundlagen im eigenen Ermessen über die Aufnahme.
+
+<sup>3</sup> Für die Aufnahme in die Kantonsschule wird der Aufnahmeentscheid gemäss Absatz 1 und 2 von der Aufnahmekommission gefällt.
+
+<sup>4</sup> Die Erziehungsberechtigten erhalten bis spätestens 15. Mai den schriftlichen Aufnahmeentscheid mit einer Rechtsmittelbelehrung.
+
+###### Art. 20 \* …
+
+###### Art. 21 Gültigkeit des Entscheid
+
+<sup>1</sup> Grundsätzlich gilt der Aufnahmeentscheid für das ganze erste Schuljahr in der Sekundarstufe I. In begründeten Ausnahmefällen kann die Klassenlehrperson im Einverständnis mit den Erziehungsberechtigten eine Umteilung innerhalb des ersten Schuljahres beantragen.
+
+# 5. Übertritt aus der Orientierungsschule in die Kantonsschule
+
+###### Art. 22 Zeitpunkt und Verfahren
+
+<sup>1</sup> Der Übertritt aus der Orientierungsschule in die Kantonsschule ist nach der 2. oder 3. Orientierungsschule möglich, sofern die Stammklasse A besucht und in allen Niveaufächern das Niveau A belegt worden ist.
+
+<sup>2</sup> Für den Übertritt gilt sinngemäss das Übertrittsverfahren gemäss Artikel 14 bis 21 dieser Ausführungsbestimmungen.
+
+# 6. Stammklassen- und Niveauwechsel in der Orientierungsschule
+
+###### Art. 23 Grundsatz
+
+<sup>1</sup> Als Niveaufächer werden in der kooperativen Orientierungsschule Mathematik, Französisch und/oder Englisch geführt. In der integrativen Orientierungsschule wird zusätzlich das Fach Deutsch als Niveaufach geführt.
+
+<sup>2</sup> Stammklassen- und Niveauwechsel sind in der Regel auf Beginn eines neuen Semesters vorzunehmen.
+
+###### Art. 24 Wechsel der Stammklasse in kooperativen Orientierungsschulen
+
+<sup>1</sup> Umstufungen müssen auf einer ganzheitlichen Beurteilung basieren, die neben der Beurteilung der Sachkompetenz auch jene der Selbst- und Sozialkompetenz mit einbezieht.
+
+<sup>2</sup> Eine Umstufung von der Stammklasse B zur Stammklasse A kann vorgenommen werden, wenn alle Lernziele gut erreicht sind und ein anhaltend guter bis sehr guter Notendurchschnitt in den Stammklassenfächern Deutsch, Geografie, Geschichte, Naturlehre und der allfälligen in der Stammklasse unterrichteten Fremdsprache vorliegt. \*
+
+<sup>3</sup> Die Bereitschaft der Schülerin oder des Schülers, allfällige fachliche Lücken in der Stammklasse A mit entsprechenden Förderangeboten aufzuarbeiten, wird vorausgesetzt.
+
+<sup>4</sup> Eine Umstufung von der Stammklasse A zur Stammklasse B erfolgt, wenn die Lernziele in der Stammklasse A nicht erreicht werden und der Notendurchschnitt in den Stammklassenfächern Deutsch, Geografie, Geschichte, Naturlehre und der allfälligen in der Stammklasse unterrichteten Fremdsprache über mindestens ein Semester ungenügend ist. \*
+
+<sup>5</sup> Bei Uneinigkeit entscheidet der Schulrat über den Wechsel der Stammklasse im Sinne von Artikel 19 Absatz 2 dieser Ausführungsbestimmungen.
+
+###### Art. 25 \* …
+
+###### Art. 26 Wechsel des Niveaufaches a. Wechsel in einem Fach von Niveau A ins Niveau B
+
+<sup>1</sup> Ist eine Schülerin oder ein Schüler im Niveau A überfordert, so kann in Absprache zwischen Erziehungsberechtigten, Lernenden und Klassenlehrperson ein sofortiger Wechsel ins Niveau B erfolgen. Das Einverständnis der Erziehungsberechtigten wird von der Lehrperson schriftlich festgehalten und von den Erziehungsberechtigten unterschrieben.
+
+<sup>2</sup> Erreicht eine Schülerin oder ein Schüler die vorgegebenen Lernziele des Faches im Niveau A während eines Semesters nicht, so folgt eine Bewährungsphase von höchstens einem Semester. Die Erziehungsberechtigten sind durch die Klassenlehrperson frühzeitig zu informieren.
+
+<sup>3</sup> Werden während der Bewährungsphase die Lernziele nicht erreicht, so verfügt die Schulleitung eine Umteilung ins Niveau B. Dieser Entscheid ist den Erziehungsberechtigten schriftlich mitzuteilen.
+
+###### Art. 27 b. Wechsel in einem Fach von Niveau B ins Niveau A
+
+<sup>1</sup> Voraussetzungen für einen Wechsel ins Niveau A sind anhaltend gute bis sehr gute Fachleistungen und die Bereitschaft der Schülerin oder des Schülers, allfällige fachliche Lücken im Niveau A mit entsprechenden Förderangeboten aufzuarbeiten.
+
+<sup>2</sup> Die Klassenlehrperson beantragt der Schulleitung nach Absprache mit der entsprechenden Fachlehrperson sowie in Zusammenarbeit mit den Erziehungsberechtigten und den Lernenden eine Zuteilung ins Niveau A. Es kann eine Probezeit vereinbart werden.
+
+<sup>3</sup> Die Schulleitung verfügt eine Umteilung ins Niveau A. Dieser Entscheid ist den Erziehungsberechtigten schriftlich mitzuteilen.
+
+# 7. Übergangs- und Schlussbestimmungen
+
+###### Art. 27a \* Rechtsschutz
+
+<sup>1</sup> Gegen Beurteilungen oder Bemerkungen im Zeugnis kann innert 20 Tagen seit der Übergabe schriftlich und begründet bei der Schulleitung Beschwerde eingereicht werden.
+
+<sup>2</sup> Gegen den Aufnahmeentscheid im Übertrittsverfahren von der Primarstufe in die Sekundarstufe I kann innert 20 Tagen seit der Zustellung schriftlich und begründet beim Bildungs- und Kulturdepartement Beschwerde eingereicht werden. Die Beschwerdeinstanz kann weitere Entscheidungsgrundlagen, z.B. eine schulpsychologische Eignungsabklärung, erstellen lassen.
+
+###### Art. 28 \* Übergangsbestimmung
+
+<sup>1</sup> Für die Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 6., 8. oder 9. Klasse besuchen, gelten bis 31. Juli 2012 die bisherigen Bestimmungen.
+
+<sup>2</sup> Für die Schülerinnen und Schüler der separativen Orientierungsschule der Gemeinde Engelberg gelten bis zur Einführung der integrierten Orientierungsschule die bisherigen Bestimmungen von Art. 25 dieser Ausführungsbestimmungen.
+
+###### Art. 29 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Es werden aufgehoben:
+
+- a. die Ausführungsbestimmungen über das Übertrittsverfahren in die Oberstufe der Volksschule vom 5. Juni 1990[^2];
+- b. die Ausführungsbestimmungen über die Aufnahme in die Kantonsschule vom 20. Mai 1997[^3];
+- c. die Vollzugs- und Promotionsbestimmungen des Erziehungsdepartements zum Primarschulzeugnis vom Mai 1996[^4];
+- d. die Vollzugsvorschriften des Erziehungsrats für das Zeugnis der Orientierungsstufe vom 24. Juni 1998[^5].
+
+###### Art. 30 Inkrafttreten
+
+<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. August 2005 in Kraft.
+
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2005, 4
+
+geändert durch
+
+- Nachtrag vom 28. Juni 2011, in Kraft seit 1. August 2011 (OGS 2011, 42 und 45)
+
+OGS 2005, 4
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 11.01.2005 | 01.08.2005 | Erlass | Erstfassung | OGS 2005, 4 |
+| 28.06.2011 | 01.08.2011 | Ingress | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 2 Abs. 1 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 3 | totalrevidiert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 6 Abs. 3 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 8 Abs. 1 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 8 Abs. 3 | eingefügt | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 8 Abs. 4 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 10 Abs. 1, c. | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 11 | totalrevidiert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 12 | totalrevidiert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 13 | totalrevidiert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 14 Abs. 4 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 15 Abs. 1 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 15 Abs. 2, c. | aufgehoben | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 15 Abs. 2, d. | aufgehoben | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 16 Abs. 2 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 16 Abs. 3 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 18 Abs. 1 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 18 Abs. 4 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 18 Abs. 5 | eingefügt | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 18 Abs. 6 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 20 | aufgehoben | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 24 Abs. 2 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 24 Abs. 4 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 25 | aufgehoben | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 28 | totalrevidiert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 27a | eingefügt | OGS 2011, 42 und 45 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.01.2005 | 01.08.2005 | Erstfassung | OGS 2005, 4 |
+| Ingress | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 2 Abs. 1 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 3 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
+| Art. 6 Abs. 3 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 8 Abs. 1 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 8 Abs. 3 | 28.06.2011 | 01.08.2011 | eingefügt | OGS 2011, 42 |
+| Art. 8 Abs. 4 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 10 Abs. 1, c. | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 11 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
+| Art. 12 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
+| Art. 13 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
+| Art. 14 Abs. 4 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 15 Abs. 1 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 15 Abs. 2, c. | 28.06.2011 | 01.08.2011 | aufgehoben | OGS 2011, 42 |
+| Art. 15 Abs. 2, d. | 28.06.2011 | 01.08.2011 | aufgehoben | OGS 2011, 42 |
+| Art. 16 Abs. 2 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 16 Abs. 3 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 18 Abs. 1 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 18 Abs. 4 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 18 Abs. 5 | 28.06.2011 | 01.08.2011 | eingefügt | OGS 2011, 42 |
+| Art. 18 Abs. 6 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 20 | 28.06.2011 | 01.08.2011 | aufgehoben | OGS 2011, 42 |
+| Art. 24 Abs. 2 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 24 Abs. 4 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 25 | 28.06.2011 | 01.08.2011 | aufgehoben | OGS 2011, 42 |
+| Art. 27a | 28.06.2011 | 01.08.2011 | eingefügt | OGS 2011, 42 und 45 |
+| Art. 28 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
+
+[^1]: GDB 412.11
+[^2]: OGS 1991, 21
+[^3]: OGS 1997, 80
+[^4]: Nicht veröffentlicht
+[^5]: Nicht veröffentlicht
