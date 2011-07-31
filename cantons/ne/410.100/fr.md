@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.100"
 title: "Règlement concernant les fonds spéciaux existant dans les lycées et les établissements de la formation professionnelle"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/63701/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/63703/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12158"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ et les établissements de la formation professionnelle
 
 Etat au
 er
-1 janvier 2010
+1 août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les finances, du 21 octobre 19801);
@@ -174,8 +174,8 @@ finances, du 21 octobre 19804), aux directives du service financier de l'Etat,
 aux présentes directives ainsi qu'aux usages commerciaux.
 Surveillance
 
-Art. 115) 1Le service des formations postobligatoires est chargé de contrôler
-l'application conforme des présentes directives.
+Art. 115) 1Le service des formations postobligatoires et de l'orientation est
+chargé de contrôler l'application conforme des présentes directives.
 2
 
 A cette fin, les états financiers relatifs aux fonds lui sont transmis à la fin de
@@ -202,8 +202,8 @@ Le présent règlement entrera en vigueur au 1er janvier 2009.
 Les directions des lycées et des établissements de la formation
 professionnelle ont jusqu'au 30 avril 2009 pour établir les directives selon les
 dispositions de l'article 10. Les directions en transmettent copie au service des
-formations postobligatoires, au service financier de l'Etat, ainsi qu'au contrôle
-des finances.
+formations postobligatoires et de l'orientation, au service financier de l'Etat,
+ainsi qu'au contrôle des finances.
 3
 
 Les directions des lycées et des établissements de la formation
@@ -222,9 +222,11 @@ sera intégré au Recueil systématique de la législation neuchâteloise.
 RSN 601
 er
 Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
-2010
+er
+2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 er
 Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
-2010
+er
+2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 
 3
