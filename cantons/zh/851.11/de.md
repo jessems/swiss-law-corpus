@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/119662/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/119667/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "pdf"
 ---
@@ -37,15 +37,14 @@ II. Bezirksrat
 die Fürsorgesich nach dem Gemeindegesetz2.
 behörden
 2 Die vom Bezirksrat nach dem Gesetz betreffend die Organisation
-der Bezirksbehörden3 bestellten Referenten überprüfen mindestens
-alle zwei Jahre die Hilfstätigkeit der Fürsorgebehörden. Sie sind
-berechtigt, Hilfeempfänger zu besuchen.
+der Bezirksbehörden3 bestellten Referenten überprüfen mindestens alle
+zwei Jahre die Hilfstätigkeit der Fürsorgebehörden. Sie sind berechtigt, Hilfeempfänger zu besuchen.
 § 5. 1 Die der Aufsicht im Sinne von § 8 Abs. 3 des Sozialhilfe- Heimaufsicht
 gesetzes5 unterstellten Heime sind von den Referenten jährlich mindestens einmal zu besuchen.
 2 Die Sicherheitsdirektion11 meldet dem Bezirksrat die Heime, die
 seiner Aufsicht unterstehen.
 
-1. 7. 10 - 69
+1. 10. 11 - 74
 
 1
 
@@ -67,31 +66,30 @@ Bericht über seine Aufsichtstätigkeit und stellt ihr die Jahresberichte
 der Fürsorgebehörden sowie die Berichte der Referenten zu.
 2 Die Sicherheitsdirektion11 erlässt Weisungen für die Berichterstattung.
 
-III. Kantonales Sozialamt17
+III. Kantonales Sozialamt16
 Allgemeiner
 Vollzug
 
-§ 7 a.16 Soweit der Vollzug des Sozialhilfegesetzes dem Kanton
+§ 7 a.15 Soweit der Vollzug des Sozialhilfegesetzes dem Kanton
 obliegt, wird er vom Kantonalen Sozialamt wahrgenommen. Abweichende Regelungen bleiben vorbehalten.
 
 Verkehr
 mit ausserkantonalen
 Amtsstellen
 
-§ 8. Das Kantonale Sozialamt17 ist zuständig für den Verkehr mit
+§ 8. Das Kantonale Sozialamt16 ist zuständig für den Verkehr mit
 den andern Kantonen, dem Bund und dem Ausland. Es erteilt den Fürsorgebehörden die nötigen Weisungen und stellt ihnen die Anzeigeund Abrechnungsformulare zur Verfügung.
 
 Betriebsbewilligungen
 für private
 Heime
 
-§ 9. 1 Das Kantonale Sozialamt17 erteilt Bewilligungen für den
+§ 9. 1 Das Kantonale Sozialamt16 erteilt Bewilligungen für den
 Betrieb privater Heime im Sinne von § 9 lit. c des Sozialhilfegesetzes5,
 wenn
 a. Leitung und Personal zur Führung des Heimes geeignet sind,
-b. Unterbringung und Betreuung der Benützer dem Heimzweck
-entsprechen.
-2 Das Kantonale Sozialamt17 bestimmt, welche Unterlagen dem
+b. Unterbringung und Betreuung der Benützer dem Heimzweck entsprechen.
+2 Das Kantonale Sozialamt16 bestimmt, welche Unterlagen dem
 Bewilligungsgesuch beizulegen sind.
 3 Die Bewilligung kann mit Auflagen und Bedingungen verbunden
 werden.
@@ -112,8 +110,8 @@ B. Persönliche Hilfe
 einer persönlichen Notlage Beratung und Betreuung brauchen.
 2 Eine persönliche Notlage liegt vor, wenn sich jemand im praktischen Leben oder im seelisch-geistigen Bereich nicht zurechtfindet.
 § 11. Zur persönlichen Hilfe gehören insbesondere die Beratung, Arten der Hilfe
-die Vermittlung von spezialisierten Institutionen, von ärztlicher,
-pflegerischer und psychologischer Behandlung, von Heim- und Klinikplätzen, von Erholungs- und Kuraufenthalten, von Lehr- und Arbeitsstellen, die Durchführung von Lohnverwaltungen, Haushaltanleitungen oder die Vermittlung wirtschaftlicher Hilfe.
+die Vermittlung von spezialisierten Institutionen, von ärztlicher, pflegerischer und psychologischer Behandlung, von Heim- und Klinikplätzen, von Erholungs- und Kuraufenthalten, von Lehr- und Arbeitsstellen, die Durchführung von Lohnverwaltungen, Haushaltanleitungen
+oder die Vermittlung wirtschaftlicher Hilfe.
 § 12. 1 Gegen den Willen des Hilfesuchenden dürfen keine Mass- Freiwilligkeit
 nahmen getroffen werden.
 2 Ausnahmen sind zulässig, wenn eine unmittelbare Gefahr droht,
@@ -134,7 +132,7 @@ ist.
 aufgrund ihrer Ausbildung oder der bisherigen Tätigkeit dafür geeig- Anforderungen
 net sein.
 
-1. 7. 10 - 69
+1. 10. 11 - 74
 
 3
 
@@ -147,8 +145,7 @@ I. Art und Umfang
 Eigene Mittel
 des Hilfesuchenden
 
-§ 16.12 1 Wirtschaftliche Hilfe wird gewährt, wenn die eigenen
-Mittel des Hilfesuchenden für seinen Lebensunterhalt und den seiner
+§ 16.12 1 Wirtschaftliche Hilfe wird gewährt, wenn die eigenen Mittel des Hilfesuchenden für seinen Lebensunterhalt und den seiner
 Familienangehörigen nicht ausreichen.
 2 Zu den eigenen Mitteln gehören alle Einkünfte und das Vermögen
 a. der hilfesuchenden Person,
@@ -164,21 +161,16 @@ nicht unterstützten unmündigen Kindern wird nur deren Erwerbseinkommen berück
 Soziales
 Existenzminimum
 
-§ 17. 1 Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien
-der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) in
-der Fassung der 4. überarbeiteten Ausgabe April 2005 mit den Ergänzungen 12/05, 12/07 und 12/08*. Vorbehalten bleiben begründete Abweichungen im Einzelfall.15
-2 Nicht zur Anwendung gelangt die in den SKOS-Richtlinien vorgesehene Teuerungsanpassung. Über diese entscheidet jeweils der
-Regierungsrat.
-3 Die Sicherheitsdirektion11 erlässt Weisungen über die Anwendung der SKOS-Richtlinien.
-
-Besondere
-Formen der
-Hilfe
-1. Zahlungsarten
-
-§ 18. Bietet ein Hilfesuchender keine Gewähr für die zweckentsprechende Verwendung von Bargeld, können Zahlungen direkt an
-Dritte geleistet oder Gutscheine und Naturalien abgegeben werden.
-Eine Diskriminierung des Hilfesuchenden ist möglichst zu vermeiden.
+§ 17.17 1 Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien
+der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) in der
+Fassung der 4. überarbeiteten Ausgabe April 2005 mit den Ergänzungen
+12/05, 12/07, 12/08 und 12/10 (einschliesslich der in den Ergänzungen
+12/10* vorgesehenen Teuerungsanpassung für den Grundbedarf für den
+Lebensunterhalt auf den 1. Januar 2011). Vorbehalten bleiben begründete Abweichungen im Einzelfall.
+2 Soweit in Abs. 1 nichts anderes geregelt wird, gelangt die in den
+SKOS-Richtlinien vorgesehene Teuerungsanpassung nicht zur Anwendung.
+3 Die Sicherheitsdirektion11 erlässt Weisungen über die Anwendung
+der SKOS-Richtlinien.
 
 * Bezugsquelle: Schweizerische Konferenz für Sozialhilfe, Monbijoustrasse 22,
 Postfach, 3000 Bern 14. Einsicht in die Richtlinien unter www.skos.ch.
@@ -189,9 +181,14 @@ Verordnung zum Sozialhilfegesetz (SHV)
 
 851.11
 
-§ 19. 1 Mit der Gutsprache verpflichtet sich die zuständige Behörde, 2. Gutsprache
-die Kosten notwendiger Leistungen zu übernehmen, soweit dafür keine a. Zweck
-Kostendeckung besteht.
+§ 18. Bietet ein Hilfesuchender keine Gewähr für die zweck- Besondere
+entsprechende Verwendung von Bargeld, können Zahlungen direkt an Formen der
+Dritte geleistet oder Gutscheine und Naturalien abgegeben werden. Hilfe
+ZahlungsEine Diskriminierung des Hilfesuchenden ist möglichst zu vermeiden. 1.
+arten
+§ 19. 1 Mit der Gutsprache verpflichtet sich die zuständige Be- 2. Gutsprache
+hörde, die Kosten notwendiger Leistungen zu übernehmen, soweit a. Zweck
+dafür keine Kostendeckung besteht.
 2 Subsidiäre Gutsprache wird erteilt, wenn zu erwarten ist, dass die
 Kosten anderweitig gedeckt werden können. Der Gesuchsteller ist in
 diesem Fall weiterhin verpflichtet, sich um eine Kostendeckung zu
@@ -209,42 +206,39 @@ Notwendigkeit, Art, Umfang und Dauer der Leistungen.
 Krankheitslungskosten sind innert folgender Fristen zu stellen:
 kosten
 a. bei Personen, die keinen oder keinen feststehenden Wohnsitz im
-Kanton haben: so bald als möglich, spätestens jedoch innert dreissig
-Tagen nach Beginn der ambulanten Behandlung oder nach Eintritt
-in das Spital,
+Kanton haben: so bald als möglich, spätestens jedoch innert dreissig Tagen nach Beginn der ambulanten Behandlung oder nach Eintritt in das Spital,
 b. bei Personen mit Wohnsitz im Kanton: innert dreier Monate nach
 Beginn der ambulanten Behandlung oder nach Eintritt in das Spital.
-2 Gesuche gemäss Abs. 1 lit. a sind an das Kantonale Sozialamt17,
+2 Gesuche gemäss Abs. 1 lit. a sind an das Kantonale Sozialamt16,
 solche gemäss Abs. 1 lit. b an die Fürsorgebehörde der Wohn- oder
 Aufenthaltsgemeinde zu richten. Im Gesuch ist der Anlass für die
 Behandlung näher darzulegen.
 § 22. Die Fürsorgebehörde übernimmt ausnahmsweise Schulden, 3. Übernahme
 wenn damit einer bestehenden oder drohenden Notlage zweckmässig von Schulden
 begegnet werden kann.
-§ 23. Mit der wirtschaftlichen Hilfe können insbesondere fol- Auflagen und
+§ 23. Mit der wirtschaftlichen Hilfe können insbesondere folgende Auflagen und
 Weisungen
-gende Auflagen und Weisungen verbunden werden:
+Auflagen und Weisungen verbunden werden:
 a. Beratung und Betreuung durch eine geeignete Person oder Stelle
 im Sinne der persönlichen Hilfe,
-b. ärztliche oder therapeutische Untersuchung oder Behandlung,
-c. Verwaltung der Einkünfte durch eine geeignete Person oder Stelle,
-d. Bestimmungen über die Verwendung der wirtschaftlichen Hilfe,
-die Aufnahme einer zumutbaren Arbeit oder ähnliche Verhaltensmassregeln, die nach den Umständen angebracht erscheinen.
-
-1. 7. 10 - 69
+1. 10. 11 - 74
 
 5
 
 851.11
-Kürzung von
-Leistungen
 
 Verordnung zum Sozialhilfegesetz (SHV)
 
+b. ärztliche oder therapeutische Untersuchung oder Behandlung,
+c. Verwaltung der Einkünfte durch eine geeignete Person oder Stelle,
+d. Bestimmungen über die Verwendung der wirtschaftlichen Hilfe,
+die Aufnahme einer zumutbaren Arbeit oder ähnliche Verhaltensmassregeln, die nach den Umständen angebracht erscheinen.
+Kürzung von
+Leistungen
+
 § 24.10 Werden Anordnungen nicht befolgt und wurde vorgängig
 oder wird in der Folge schriftlich auf die Möglichkeit einer Leistungskürzung hingewiesen, können die Leistungen so weit gekürzt werden,
-als dadurch der Lebensunterhalt des Hilfeempfängers und seiner
-Angehörigen nicht gefährdet wird.
+als dadurch der Lebensunterhalt des Hilfeempfängers und seiner Angehörigen nicht gefährdet wird.
 
 II. Verfahren
 Einleitung
@@ -267,9 +261,8 @@ die den Hilfesuchenden betreut.
 Abklärung der
 Verhältnisse
 
-§ 27. 1 Die Abklärung der Verhältnisse erfolgt in erster Linie
-durch Befragung des Hilfesuchenden und Prüfung seiner Unterlagen.
-Weitere Personen sind mit Zurückhaltung beizuziehen.
+§ 27. 1 Die Abklärung der Verhältnisse erfolgt in erster Linie durch
+Befragung des Hilfesuchenden und Prüfung seiner Unterlagen. Weitere Personen sind mit Zurückhaltung beizuziehen.
 2 Die Fürsorgebehörde kann sich auf Erhebungen anderer Stellen
 stützen.
 3 Die Fürsorgebehörden sind verpflichtet, einander über Beginn,
@@ -282,14 +275,15 @@ des Hilfesuchenden
 Pflicht aufmerksam, wahrheitsgemäss Auskunft zu geben, Einsicht in
 die Unterlagen zu gewähren und Änderungen in seinen Verhältnissen
 zu melden.
-2 Der Hilfesuchende muss seine Angaben schriftlich bestätigen. Er
-wird auf die Folgen falscher Auskunft hingewiesen.
 
 6
 
 Verordnung zum Sozialhilfegesetz (SHV)
 
 851.11
+
+2 Der Hilfesuchende muss seine Angaben schriftlich bestätigen. Er
+wird auf die Folgen falscher Auskunft hingewiesen.
 
 § 29. 1 Besteht gegenüber dem Hilfesuchenden oder seinen Fami- Zusammenlienangehörigen eine vormundschaftliche Massnahme, setzt sich die arbeit mit
 Fürsorgebehörde mit dem zuständigen vormundschaftlichen Organ in andern Stellen
@@ -319,8 +313,7 @@ zuständige Behörde geltend gemacht.
 die Wohngemeinde innert 30 Tagen seit der Beschlussfassung über die
 Hilfeleistung an. In begründeten Fällen und soweit dies die Bestimmungen über den interkantonalen Kostenersatz zulassen, läuft die
 Frist längstens ein Jahr. Für später gemeldete Unterstützungsfälle besteht kein Anspruch auf Kostenersatz.9
-
-1. 7. 10 - 69
+1. 10. 11 - 74
 
 7
 
@@ -331,31 +324,30 @@ Verordnung zum Sozialhilfegesetz (SHV)
 3 Nimmt die Wohngemeinde ihre Hilfeleistung nach einem Unterbruch von weniger als einem Jahr wieder auf, ist keine neue Anzeige
 erforderlich.
 4 Vom Kanton zu übernehmende Kosten sind dem Kantonalen
-Sozialamt17 halbjährlich in Rechnung zu stellen. Das Kantonale Sozialamt17 kann dafür ein vereinfachtes Verfahren vorsehen. Für andere
+Sozialamt16 halbjährlich in Rechnung zu stellen. Das Kantonale Sozialamt16 kann dafür ein vereinfachtes Verfahren vorsehen. Für andere
 Kostenträger sind quartalsweise Rechnungen erforderlich. Innert 30
 Tagen nach Ablauf der jeweiligen Rechnungsperiode ist der zuständigen Behörde Rechnung zu stellen.9
 
 b. Einsprache
 nach Bundesrecht
 
-§ 35. 1 Erachtet eine Gemeinde die Voraussetzungen zur Einsprache im Sinne von Art. 33 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger6 für gegeben, teilt sie dies dem
-Kantonalen Sozialamt17 innert zehn Tagen seit Empfang der Anzeige,
-der Abrechnung oder des Begehrens auf Richtigstellung unter Angabe
-der Gründe schriftlich mit.
-2 Das gleiche gilt sinngemäss für Abweisungsbeschluss und
-Beschwerde nach Art. 34 des Bundesgesetzes6.
+§ 35. 1 Erachtet eine Gemeinde die Voraussetzungen zur Einsprache im Sinne von Art. 33 des Bundesgesetzes über die Zuständigkeit
+für die Unterstützung Bedürftiger6 für gegeben, teilt sie dies dem Kantonalen Sozialamt16 innert zehn Tagen seit Empfang der Anzeige, der
+Abrechnung oder des Begehrens auf Richtigstellung unter Angabe der
+Gründe schriftlich mit.
+2 Das gleiche gilt sinngemäss für Abweisungsbeschluss und Beschwerde nach Art. 34 des Bundesgesetzes6.
 
 c. Ersatzpflicht
 des Staates
 
-§ 36. 1 Das Kantonale Sozialamt17 entscheidet über die Anerkennung der staatlichen Kostenersatzpflicht.
+§ 36. 1 Das Kantonale Sozialamt16 entscheidet über die Anerkennung der staatlichen Kostenersatzpflicht.
 2 Es kann die Kosten von Hilfeleistungen direkt vergüten, wenn die
 Wohngemeinde des Hilfesuchenden nicht feststeht oder er über keinen Wohnsitz verfügt und die Hilfe ohne Mitwirkung der Aufenthaltsgemeinde geleistet worden ist.9
 
 Staatsbeiträge
 a. Zuständigkeit
 
-§ 37.8 Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden werden durch das Kantonale Sozialamt17 festgesetzt und ausgerichtet.
+§ 37.8 Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden werden durch das Kantonale Sozialamt16 festgesetzt und ausgerichtet.
 
 b. Anrechenbare Kosten
 
@@ -375,8 +367,8 @@ Verordnung zum Sozialhilfegesetz (SHV)
 
 851.11
 
-§ 39.8 Die Kostenanteile werden aufgrund des Finanzkraftindexes c. Bemessung
-bemessen, welcher für das dem Rechnungsjahr folgende Jahr gilt:
+§ 39.8 Die Kostenanteile werden aufgrund des Finanzkraftinde- c. Bemessung
+xes bemessen, welcher für das dem Rechnungsjahr folgende Jahr gilt:
 Finanzkraftindex
 
 Kostenanteil %
@@ -388,9 +380,9 @@ bis 103
 107 und mehr
 5
 Staatsbeiträge unter Fr. 1000 werden nicht ausgerichtet.
-§ 40. Beitragsgesuche sind dem Kantonalen Sozialamt17 innert d. Beitragssechs Monaten nach Ablauf des Rechnungsjahres einzureichen. Sie gesuch
+§ 40. Beitragsgesuche sind dem Kantonalen Sozialamt16 innert d. Beitragssechs Monaten nach Ablauf des Rechnungsjahres einzureichen. Sie gesuch
 müssen die erforderlichen Angaben und Unterlagen enthalten, deren
-Umfang das Kantonale Sozialamt17 bestimmt. Es kann Einblick in die
+Umfang das Kantonale Sozialamt16 bestimmt. Es kann Einblick in die
 Rechnungsführung der gesuchstellenden Fürsorgebehörde nehmen.
 
 E. Schlussbestimmungen
@@ -400,21 +392,21 @@ krafttreten dieser Verordnung bei der Sicherheitsdirektion11 um eine für
 Heime;
 Bewilligung nachzusuchen.
 Übergangsfrist
-§ 42. Bestreitet eine Gemeinde, dass die Hilfepflicht oder Kos- Vorläufige
-tentragung für wirtschaftliche Hilfe nach neuem Recht auf sie über- Hilfepflicht
-Streitiggeht, bleibt die bisher unterstützungspflichtige Gemeinde bis zum bei
+§ 42. Bestreitet eine Gemeinde, dass die Hilfepflicht oder Kosten- Vorläufige
+tragung für wirtschaftliche Hilfe nach neuem Recht auf sie übergeht, Hilfepflicht
+Streitigbleibt die bisher unterstützungspflichtige Gemeinde bis zum Entscheid bei
 keiten
 11
 5
-Entscheid der Sicherheitsdirektion gemäss § 9 lit. e des Gesetzes
-vorläufig hilfepflichtig.
+der Sicherheitsdirektion gemäss § 9 lit. e des Gesetzes vorläufig hilfepflichtig.
 § 43. 1 Die Rückerstattung von Unterstützungen, die aufgrund des Bisherige
 Gesetzes über die Armenfürsorge7 ausgerichtet worden sind, erfolgt Unternach neuem Recht, sofern das bisherige Recht für den Betroffenen stützungen;
 anwendbares
 nicht günstiger ist.
 Recht
-2 Dasselbe gilt im Rekursverfahren für die Beurteilung von Art
-und Mass der Unterstützungen, die noch nach bisherigem Recht festgelegt worden sind.
+2 Dasselbe gilt im Rekursverfahren für die Beurteilung von Art und
+Mass der Unterstützungen, die noch nach bisherigem Recht festgelegt
+worden sind.
 § 44. Die nachstehenden Verordnungen werden aufgehoben:
 Aufhebung
 a. die Verordnung zum Gesetz über die Armenfürsorge vom 7. April bisherigen
@@ -422,8 +414,9 @@ Rechts
 1927 / 2. Februar 1928,
 b. die Verordnung über die Armenfürsorge für Kantonsfremde und
 für auswärtige Kantonsbürger vom 1. November 1928,
+c. die Verordnung über Unterstützung armer Kranker und Wöchnerinnen vom 10. November 1928,
 
-1. 7. 10 - 69
+1. 10. 11 - 74
 
 9
 
@@ -431,7 +424,6 @@ für auswärtige Kantonsbürger vom 1. November 1928,
 
 Verordnung zum Sozialhilfegesetz (SHV)
 
-c. die Verordnung über Unterstützung armer Kranker und Wöchnerinnen vom 10. November 1928,
 d. die Verordnung zur Einführung des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 29. November
 1978.
 § 45. Diese Verordnung tritt am 1. Januar 1982 in Kraft.
@@ -443,6 +435,11 @@ Inkrafttreten
 vom Dezember 2004 spätestens ab dem 1. Oktober 2005 an.
 2 Sie teilen den Empfängerinnen und Empfängern von wirtschaftlicher Hilfe mit, welche Fassung der SKOS-Richtlinien für sie von
 Anfang April bis Ende September 2005 gilt.
+
+Übergangsbestimmung zur Änderung vom 25. Mai 2011 (OS 66, 495)
+Die Gemeinden wenden die neuen Beträge gemäss Kapitel B.2.2
+der SKOS-Richtlinien spätestens nach vier Monaten ab Inkraftsetzung
+der Verordnungsänderung an.
 
 1
 
@@ -460,8 +457,6 @@ LS 131.1.
 2005.
 11 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
-12 Fassung gemäss RRB vom 29. November 2006 (OS 61, 499; ABl 2006, 1696).
-In Kraft seit 1. Januar 2007.
 2
 
 10
@@ -470,18 +465,20 @@ Verordnung zum Sozialhilfegesetz (SHV)
 
 851.11
 
-13
+12
 
-Eingefügt durch RRB vom 16. Juli 2008 (OS 63, 423; ABl 2008, 1339). In Kraft
+Fassung gemäss RRB vom 29. November 2006 (OS 61, 499; ABl 2006, 1696).
+In Kraft seit 1. Januar 2007.
+13 Eingefügt durch RRB vom 16. Juli 2008 (OS 63, 423; ABl 2008, 1339). In Kraft
 seit 1. September 2008.
 14 Fassung gemäss RRB vom 16. Juli 2008 (OS 63, 423; ABl 2008, 1339). In Kraft
 seit 1. September 2008.
-15 Fassung gemäss RRB vom 18. März 2009 (OS 64, 123; ABl 2009, 509). In Kraft
-seit 1. Mai 2009.
-16 Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 387; ABl 2010, 1242). In Kraft
+15 Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 387; ABl 2010, 1242). In Kraft
 seit 1. Juli 2010.
-17 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 387; ABl 2010, 1242). In Kraft
+16 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 387; ABl 2010, 1242). In Kraft
 seit 1. Juli 2010.
-1. 7. 10 - 69
+17 Fassung gemäss RRB vom 25. Mai 2011 (OS 66, 495; ABl 2011, 1728). In Kraft
+seit 1. August 2011.
+1. 10. 11 - 74
 
 11
