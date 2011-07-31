@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.17"
 title: "Grossratsbeschluss über den Beitritt des Kantons Bern zur Interkantonalen Fachschulvereinbarung (FSV) vom 27. August 1998"
 lang: "fr"
-version: "2009-10-28"
-source: "https://www.lexfind.ch/tolv/112874/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/112882/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20896"
 format: "pdf"
 ---
@@ -304,3 +304,11 @@ Sulgeneckstrasse 70
 3005 Berne
 Elle est également disponible sur Internet à l'adresse:
 www.cdip.ch
+6.7.2011 ACE
+ROB 11–65; en vigueur dès le 1. 8. 2011
+La modification du 31 mai 2011 de l'annexe de l'AESS est publiée uniquement sous la forme d'un renvoi.
+Elle peut être obtenue à l'adresse suivante:
+Direction de l'instruction publique du canton de Berne
+Sulgeneckstrasse 70
+3005 Berne
+Elle est également disponible sur Internet: www.cdip.ch
