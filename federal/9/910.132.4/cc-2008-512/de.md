@@ -4,8 +4,8 @@ sr: "910.132.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/512"
 title: "Verordnung des WBF vom 25. Juni 2008 über Ethoprogramme (Ethoprogrammverordnung)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/512/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-512-20100101-de-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/512/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-512-20110801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ Verordnung des EVD
 910.132.4
 
 (Ethoprogrammverordnung)
-vom 25. Juni 2008 (Stand am 1. Januar 2010)
+vom 25. Juni 2008 (Stand am 1. August 2011)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
+Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf die Artikel 59 Absatz 4, 60 Absätze 2 und 3 sowie 61 Absätze 3–6
 der Direktzahlungsverordnung vom 7. Dezember 19981 (DZV),
 verordnet:
@@ -45,11 +45,11 @@ Tierkategorien der Rindergattung und Wasserbüffel:
 1. Milchkühe,
 2. andere Kühe,
 3. weibliche Tiere, über 365 Tage alt, bis zur ersten Abkalbung,
-4. weibliche Tiere, über 120−365 Tage alt,
+4. weibliche Tiere, über 120365 Tage alt,
 5. weibliche Tiere, bis 120 Tage alt,
 6. männliche Tiere, über 730 Tage alt,
-7. männliche Tiere, über 365−730 Tage alt,
-8. männliche Tiere, über 120−365 Tage alt,
+7. männliche Tiere, über 365730 Tage alt,
+8. männliche Tiere, über 120365 Tage alt,
 9. männliche Tiere, bis 120 Tage alt;
 
 b.
@@ -85,9 +85,13 @@ Tierkategorien der Schweinegattung:
 4. abgesetzte Ferkel,
 5. Remonten, bis halbjährig, und Mastschweine;
 
-f.
+f.4
 
-Kaninchen;
+Kaninchen:
+1. produzierende Zibben (Zibben mit mind. 4 Würfen pro Jahr), ab
+1. Wurf, inkl. Jungtiere bis zum Beginn der Mast oder der Aufzucht
+(Alter: ca. 35 Tage),
+2. Jungtiere (Mast bzw. Aufzucht), Alter: ca. 35 bis 100 Tage;
 
 g.
 
@@ -112,12 +116,9 @@ erforderlich, wenn sie dauernd auf einer Weide gehalten werden. Bei extremen
 Witterungsverhältnissen müssen sie Zugang zu einer Unterkunft haben. Ist der Weg
 zu einer BTS-konformen Unterkunft nicht zumutbar, können die Tiere während
 einiger Tage in einer nicht BTS-konformen Unterkunft untergebracht werden.
-3 Ställe, in denen sich die Tiere überwiegend aufhalten, müssen über Tageslicht von
-
-mindestens 15 Lux Stärke verfügen. In Ruhe- und Rückzugsbereichen, einschliesslich Nestern, ist eine geringere Beleuchtung zulässig.
-
 2
 3
+4
 
 2
 
@@ -125,11 +126,16 @@ Fassung gemäss Ziff. I der V des EVD vom 18. Nov. 2009, in Kraft seit 1. Jan. 2
 (AS 2009 6293).
 Fassung gemäss Ziff. I der V des EVD vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6293).
+Fassung gemäss Ziff. I der V des EVD vom 25. Mai 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 2363).
 
 Ethoprogrammverordnung
 
 910.132.4
 
+3 Ställe, in denen sich die Tiere überwiegend aufhalten, müssen über Tageslicht von
+
+mindestens 15 Lux Stärke verfügen. In Ruhe- und Rückzugsbereichen, einschliesslich Nestern, ist eine geringere Beleuchtung zulässig.
 4 Als Einstreue dürfen nur zweckmässige Materialien verwendet werden, die weder
 
 für die Tiere gesundheitlich problematisch noch ökologisch bedenklich sind. Die
@@ -167,43 +173,83 @@ tion und die Kontrolle sind in Anhang 5 festgelegt.
 
 für die Tiere gesundheitlich problematisch noch ökologisch bedenklich sind. Die
 Einstreue ist so in Stand zu halten, dass sie ihren Zweck erfüllt.
+Art. 4a5
+
+Kantonale Sonderzulassungen
+
+1 Die Kantone erteilen einzelbetriebliche Sonderzulassungen nach den Anhängen 2
+
+Ziffer 1.3, 4 Ziffer 1.1 Buchstabe b und 5 Ziffer 1.5 schriftlich.
+2 Die einzelbetrieblichen Sonderzulassungen werden für höchstens fünf Jahre erteilt.
+3 Sie beinhalten:
+5
+
+Eingefügt durch Ziff. I der V des EVD vom 25. Mai 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 2363).
+
+3
+
+910.132.4
+
+Landwirtschaft
+
+a.
+
+eine präzise Umschreibung der zugelassenen Abweichung von der betreffenden Verordnungsbestimmung;
+
+b.
+
+die Begründung für die Abweichung; und
+
+c.
+
+die Geltungsdauer.
+
+4 Der Kanton kann die Kompetenz für die Erteilung von Sonderzulassungen nicht an
+
+Dritte delegieren.
+5 Er führt eine Liste der von ihm erteilten Sonderzulassungen.
+
 Art. 5
 
 Aufhebung bisherigen Rechts
 
 Die folgenden Verordnungen werden aufgehoben:
-
-4
-5
-
 1.
 
-Verordnung des EVD vom 7. Dezember 19984 über besonders tierfreundliche Stallhaltungssysteme;
+Verordnung des EVD vom 7. Dezember 19986 über besonders tierfreundliche Stallhaltungssysteme;
 
 2.
 
-Verordnung des EVD vom 7. Dezember 19985 über den regelmässigen Auslauf von Nutztieren im Freien.
+Verordnung des EVD vom 7. Dezember 19987 über den regelmässigen Auslauf von Nutztieren im Freien.
 
-[AS 1999 266, 2001 237, 2004 5445, 2005 5523]
-[AS 1999 273, 2001 242, 2004 5457]
+Art. 5a8
 
-3
+Übergangsbestimmung zur Änderung vom 25. Mai 2011
 
-910.132.4
+Die Geltungsdauer der am 1. August 2011 bestehenden Sonderzulassungen endet
+spätestens am 31. Dezember 2012.
 Art. 6
-
-Landwirtschaft
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2008 in Kraft.
 
+6
+7
+8
+
 4
+
+[AS 1999 266, 2001 237, 2004 5445, 2005 5523]
+[AS 1999 273, 2001 242, 2004 5457]
+Eingefügt durch Ziff. I der V des EVD vom 25. Mai 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 2363).
 
 Ethoprogrammverordnung
 
 910.132.4
-Anhang 16
+Anhang 19
 (Art. 3 Abs. 5)
 
 Spezifische Anforderungen des BTS-Programms betreffend
@@ -247,29 +293,33 @@ werden; dort können sie bis maximal zehn Tage nach der Geburt mit ihrem Nachwuc
 werden;
 f. bei kranken oder verletzten Tieren; nur diejenigen Abweichungen sind
 zulässig, die im Zusammenhang mit der Krankheit oder der Verletzung
-zwingend erforderlich sind; kranke oder verletzte Tiere sind nötigenfalls separat unterzubringen; Einflächen-Buchten sind zulässig, wenn
-sie ausreichend eingestreut sind;
+zwingend erforderlich sind; kranke oder verletzte Tiere sind nötigen-
 
-6
+9
 
-Fassung gemäss Ziff. II der V des EVD vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6293).
+Fassung gemäss Ziff. II der V des EVD vom 18. Nov. 2009 (AS 2009 6293).
+Bereinigt gemäss Ziff. II der V des EVD vom 25. Mai 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 2363).
 
 5
 
 910.132.4
 
-Landwirtschaft
-
 g.
 
+h.
+i.
+
+Landwirtschaft
+
+falls separat unterzubringen; Einflächen-Buchten sind zulässig, wenn
+sie ausreichend eingestreut sind;
 während maximal zwei Tagen vor einem Transport, vorausgesetzt, die
 TVD-Nummern der betreffenden Tiere und das Transportdatum sind
 vor dem Beginn der Abweichung von den Bestimmungen nach Ziffer 1.1 in einem Journal festgehalten worden;
 bei hochträchtigen Rindern, die nach dem Kalben in einem Anbindestall gehalten werden; diese dürfen frühestens zehn Tage vor dem
-voraussichtlichen Geburtstermin dorthin umgestallt werden.
-
-h.
+voraussichtlichen Geburtstermin dorthin umgestallt werden;
+bei brünstigen Tieren; sie können separat untergebracht werden; Einflächen-Buchten sind zulässig, wenn sie ausreichend eingestreut sind.
 
 2
 
@@ -333,12 +383,17 @@ c. Hinter den Fressständen muss den Tieren ein Zirkulationsgang mit einer Breit
 
 2.6
 
+6
+
 Die Deckenhöhe entspricht mindestens folgenden Werten:
+
+910.132.4
+
+Ethoprogrammverordnung
+
 Widerristhöhe des grössten Tieres in der Gruppe
 
 Minimale Deckenhöhe, m
-
-6
 
 < 120 120–134 134–148 148–162 162–175
 cm
@@ -362,11 +417,7 @@ cm
 
 2,5
 
-Ethoprogrammverordnung
-
 2.7
-
-910.132.4
 
 Abweichungen von den Bestimmungen nach Ziffer 2.1 sind in den folgenden Situationen zulässig:
 a. während der Fütterung;
@@ -410,6 +461,11 @@ müssen nicht eingestreut werden.
 Nicht eingestreuter, gedeckter Bereich:
 je Tier mindestens 0,8 m2; der gedeckte Bereich eines dauernd zugänglichen
 Laufhofes ist vollumfänglich anrechenbar.
+7
+
+910.132.4
+
+Landwirtschaft
 
 3.4
 
@@ -421,26 +477,14 @@ Abweichungen von den Bestimmungen nach Ziffer 3.1 sind in den folgenden Situatio
 a. während der Fütterung;
 b. während des Weidens;
 c. während des Melkens;
-7
-
-910.132.4
-
-Landwirtschaft
-
-d.
-
-im Zusammenhang mit einem Eingriff am Tier, beispielsweise Klauenpflege;
-bei hochträchtigen Tieren, die maximal zehn Tage vor dem voraussichtlichen Geburtstermin in eine eingestreute Einflächen-Bucht gebracht
+d. im Zusammenhang mit einem Eingriff am Tier, beispielsweise Klauenpflege;
+e. bei hochträchtigen Tieren, die maximal zehn Tage vor dem voraussichtlichen Geburtstermin in eine eingestreute Einflächen-Bucht gebracht
 werden; dort können sie bis maximal zehn Tage nach der Geburt mit ihrem Nachwuchs zusammen verbleiben; die Tiere dürfen nicht fixiert
 werden;
-bei kranken oder verletzten Tieren; nur diejenigen Abweichungen sind
+f. bei kranken oder verletzten Tieren; nur diejenigen Abweichungen sind
 zulässig, die im Zusammenhang mit der Krankheit oder der Verletzung
 zwingend erforderlich sind; kranke oder verletzte Tiere sind nötigenfalls separat unterzubringen; Einflächen-Buchten sind zulässig, wenn
 sie ausreichend eingestreut sind.
-
-e.
-
-f.
 
 4
 
@@ -471,15 +515,9 @@ nachts während einer ununterbrochen Zeitspanne von mindestens
 
 In Kompost-Systemen muss den Tieren ausserhalb des Kompostbereiches
 eine Liegefläche nach Anhang 1 der Tierschutzverordnung vom 23. April
-20087 zur Verfügung stehen. Diese Anforderung muss nicht erfüllt werden
-bei Buchten, in denen abgesetzte Ferkel gehalten werden, wenn die Buchtenfläche im Stallinnern mindestens 0,6 m2 je Tier beträgt.
+200810 zur Verfügung stehen. Diese Anforderung muss nicht erfüllt werden
 
-4.4
-
-Tränke- und Fressbereich ausserhalb des Liegebereichs: befestigter Boden,
-mit oder ohne Perforierung;
-
-7
+10
 
 8
 
@@ -487,9 +525,15 @@ SR 455.1
 
 Ethoprogrammverordnung
 
-4.5
-
 910.132.4
+
+bei Buchten, in denen abgesetzte Ferkel gehalten werden, wenn die Buchtenfläche im Stallinnern mindestens 0,6 m2 je Tier beträgt.
+4.4
+
+Tränke- und Fressbereich ausserhalb des Liegebereichs: befestigter Boden,
+mit oder ohne Perforierung;
+
+4.5
 
 Abweichungen von den Bestimmungen nach Ziffer 4.1 sind in den folgenden Situationen zulässig:
 a. während der Fütterung in Fressständen;
@@ -534,6 +578,7 @@ Jede Bucht für Jungtiere muss mindestens 2 m2 umfassen.
 9
 
 910.132.4
+
 5.5
 
 Landwirtschaft
@@ -587,13 +632,12 @@ ab dem
 
 0,06
 
-1,501
-minimale Gesamtfläche je Tier (m2),
+minimale Gesamt1,501
+fläche je Tier (m2),
 wovon
-0,50
-– minimale eingestreute Fläche je
-2
-Tier (m )
+– minimale einge0,50
+streute Fläche je
+Tier (m2)
 – minimale erhöhte 0,40
 Fläche je Tier (m2)
 1
@@ -710,7 +754,7 @@ b. Mastpoulets und Truten: ob die auf der Skizze vermerkte Anzahl Sitzgelegenhei
 
 Landwirtschaft
 
-Anhang 28
+Anhang 211
 (Art. 3 Abs. 5 und 4 Abs. 2)
 
 Anforderungen des BTS- und des RAUS-Programms
@@ -782,10 +826,10 @@ Truten
 – Mindestens 20 Prozent – Insgesamt mindestens 2 m pro 100 m2
 der Bodenfläche im
 der Bodenfläche im Stallinnern;
-– jede Öffnung mindestens 0,7 m.
 Stallinnern
+– jede Öffnung mindestens 0,7 m.
 
-8
+11
 
 12
 
@@ -893,7 +937,7 @@ Gleichwertigkeit zu Strohmatratzen
 1.1
 
 Für weibliche Tiere als gleichwertig zu Strohmatratzen gilt ein Liegemattenfabrikat, für das eine Prüfstelle, die für die entsprechenden Prüfungen nach
-DIN EN ISO/IEC 170259 akkreditiert ist, durch einen Prüfbericht belegt,
+DIN EN ISO/IEC 1702512 akkreditiert ist, durch einen Prüfbericht belegt,
 dass:
 a. sie insgesamt mindestens 100 weibliche Tiere, die auf mindestens drei
 Betrieben gehalten wurden, unter Einhaltung der Bestimmungen nach
@@ -920,7 +964,7 @@ d. die Anforderungen nach Ziffer 1.9 erfüllt sind.
 Nur in einem bestimmten Stall als gleichwertig zu Strohmatratzen gilt ein
 Liegemattenfabrikat, für das eine Prüfstelle, die für die entsprechenden Prüfungen nach DIN EN ISO/IEC 17025 akkreditiert ist, durch einen Prüfbericht belegt, dass:
 
-9
+12
 
 Bezugsquelle:
 Schweizerische Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur oder
@@ -1004,7 +1048,7 @@ der Mattenlieferfirma vorweisen können, auf dem der Name und die BVETBewilligun
 
 Landwirtschaft
 
-Anhang 410
+Anhang 413
 (Art. 4 Abs. 2 und 4)
 
 Spezifische Anforderungen des RAUS-Programms betreffend
@@ -1031,41 +1075,45 @@ Zeitspanne eine entsprechende Eintragung im Auslaufjournal gemacht werden.
 b. Abweichungen von den Bestimmungen nach Buchstabe a sind in den
 folgenden Situationen zulässig:
 – während zehn Tagen vor dem voraussichtlichen Geburtstermin
-und zehn Tagen nach einer Geburt.
+und zehn Tagen nach einer Geburt;
 – im Zusammenhang mit einem Eingriff am Tier;
 – bei Tieren der Rindergattung und Wasserbüffeln während maximal
 zwei Tagen vor einem Transport, vorausgesetzt, die TVD-Nummern der betreffenden Tiere und das Transportdatum sind vor dem
 Beginn der Abweichung von den Auslaufbestimmungen nach
 Buchstabe a in einem Journal festgehalten worden;
 – zwischen dem 1. Mai und dem 31. Oktober:
-– Bei schlechter Witterung und wenn das Gras im Mai noch
-nicht weidereif ist, darf der Weidegang durch Auslauf in einem Laufhof ersetzt werden.
-– In den folgenden beiden Fällen kann der Kanton festlegen, an
-maximal wie vielen zusätzlichen Tagen der Weidegang durch
-Auslauf in einem Laufhof ersetzt werden darf:
+– In den folgenden Situationen kann der Weidegang durch Auslauf in einem Laufhof ersetzt werden:
+– während oder nach starkem Niederschlag;
+– im Frühjahr, solange die Vegetation standortbedingt
+noch keinen Weidegang erlaubt; steht auf einem Betrieb
+im Berggebiet keine geeignete Auslauffläche zur Verfügung, so kann der Kanton für diese Zeitspanne eine
+besondere Auslaufregelung vorschreiben, die der Infra-
 
-10
+13
 
 18
 
-Fassung gemäss Ziff. II der V des EVD vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6293).
+Fassung gemäss Ziff. II der V des EVD vom 18. Nov. 2009 (AS 2009 6293).
+Bereinigt gemäss Ziff. II der V des EVD vom 25. Mai 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 2363).
 
 Ethoprogrammverordnung
 
 910.132.4
 
-–
-
-–
-
-Der Betrieb verfügt in zumutbarer Entfernung über zu
+struktur des Betriebes Rechnung trägt;
+während der ersten zehn Tage der Galtzeit (Futterreduktion zur Trockenstellung).
+In den folgenden Situationen kann der Kanton vorschreiben,
+an maximal wie vielen zusätzlichen Tagen der Weidegang
+durch Auslauf in einem Laufhof ersetzt werden darf:
+– Der Betrieb verfügt in zumutbarer Entfernung über zu
 wenig Land, das fachgerecht beweidet werden kann.
 – Die Tiere können nicht an 26 Tagen geweidet werden,
 weil der Weg zu einem Teil der Parzellen nicht zumutbar
 ist (z.B. stark befahrene Strasse).
-Im Zusammenhang mit der Futterreduktion zur Trockenstellung von Kühen kann der Weidegang während der ersten
-zehn Tage der Galtzeit durch Auslauf in einem Laufhof ersetzt werden.
+–
+
+–
 
 1.2
 
@@ -1107,8 +1155,6 @@ Während jeder Säugeperiode muss den säugenden Zuchtsauen an mindestens 20 Tag
 Auslauf für die übrigen Schweinekategorien
 Den Tieren ist jeden Tag ein mehrstündiger Auslauf zu gewähren.
 Abweichungen sind in den folgenden Situationen zulässig:
-– an den maximal fünf Tagen vor dem voraussichtlichen Geburtstermin,
-während deren die Sauen in einer Abferkelbucht gehalten werden;
 19
 
 910.132.4
@@ -1117,8 +1163,12 @@ Landwirtschaft
 
 –
 
+an den maximal fünf Tagen vor dem voraussichtlichen Geburtstermin,
+während deren die Sauen in einer Abferkelbucht gehalten werden;
 an den maximal zehn Tagen während der Deckzeit, wenn die Sauen
 einzeln gehalten werden; für jede Tiergruppe ist am ersten und am letzten Tag der Einzelhaltung ohne Auslauf das Datum und die Anzahl Tiere in einem Journal festzuhalten.
+
+–
 
 2.3
 
@@ -1126,11 +1176,9 @@ Liegebereich im Stall
 Der Liegebereich darf keine Perforierung aufweisen.
 
 3
-
-Kaninchen (Art. 2 Bst. f)
-
 3.1
 
+Kaninchen (Art. 2 Bst. f)
 Auslauf
 Zibben und Jungtieren ist jeden Tag ein mehrstündiger Auslauf zu gewähren.
 
@@ -1237,7 +1285,7 @@ Die ganze Bodenfläche im Stall ist ausreichend einzustreuen.
 
 Landwirtschaft
 
-Anhang 511
+Anhang 514
 (Art. 4 Abs. 5)
 
 Anforderungen des RAUS-Programms betreffend den Laufhof
@@ -1253,7 +1301,8 @@ Der Laufhof muss sich im Freien befinden.
 
 1.2
 
-Sonnenexponierte Laufhofflächen dürfen vom 1. März bis zum 30. September mit einem Netz beschattet werden.
+Sonnenexponierte Laufhofflächen dürfen vom 1. März bis zum 31. Oktober
+mit einem Netz beschattet werden.
 
 1.3
 
@@ -1299,23 +1348,24 @@ Skizze nach den Ziffern 2.1–2.3 zu verifizieren. Sind die entsprechenden
 Vorschriften erfüllt, hat die Kontrollperson dies mit Datum und Unterschrift
 auf der Skizze zu bestätigen.
 
+14
+
+22
+
+Fassung gemäss Ziff. II der V des EVD vom 18. Nov. 2009 (AS 2009 6293).
+Bereinigt gemäss Ziff. II der V des EVD vom 25. Mai 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 2363).
+
+910.132.4
+
+Ethoprogrammverordnung
+
 2.5
 
 Bei den nachfolgenden Kontrollen hat die Kontrollperson zu verifizieren, ob
 die Skizze noch aktuell ist. Zudem hat sie zu überprüfen, ob die aktuelle
 Tierzahl die auf der Skizze vermerkte maximal zulässige Tierzahl nicht
 überschreitet; bei Laufhöfen für die Tiere der Schaf- und Ziegengattung sowie für Kaninchen muss die Tierzahl nicht überprüft werden.
-
-11
-
-22
-
-Fassung gemäss Ziff. II der V des EVD vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6293).
-
-910.132.4
-
-Ethoprogrammverordnung
 
 3
 
@@ -1325,13 +1375,13 @@ Laufhof für die Tiere der Rindergattung und für Wasserbüffel
 3.1
 
 Den Tieren dauernd zugänglicher Laufhof
-Davon minimale
+Tiere
+
 Minimale
+Davon minimale
 Gesamtfläche1 ungedeckte
 m2/Tier
 Fläche, m2/Tier
-
-Tiere
 
 Kühe, hochträchtige Erstkalbende2 und Zuchtstiere 10
 Jungtiere über 400 kg
@@ -1396,10 +1446,19 @@ sein.
 
 Laufhof zu einem Anbindestall
 a. Mindestflächen
+
+23
+
+910.132.4
+
+Landwirtschaft
+
 Tiere
 
 Minimale Laufhoffläche, m2/Tier
 behornt
+
+nicht behornt
 
 Kühe, hochträchtige Erstkalbende1 und Zuchtstiere 12
 Jungtiere über 400 kg
@@ -1408,30 +1467,23 @@ Jungtiere 300–400 kg
 8
 Jungtiere über 120 Tage alt, bis 300 kg
 6
-1
 
-nicht behornt
+4
 
 8
 7
 6
 5
 
+1
+
 in den letzten beiden Monaten vor dem voraussichtlichen Abkalbetermin
-
-23
-
-910.132.4
-
-Landwirtschaft
 
 b.
 
 Ungedeckter Flächenanteil
 Mindestens 50 Prozent der minimalen Laufhoffläche müssen ungedeckt
 sein.
-
-4
 
 Laufhof für die Tiere der Pferdegattung (Art. 2 Bst. b)
 a. Mindestflächen
@@ -1493,9 +1545,13 @@ Ungedeckter Flächenanteil
 Laufhöfe für Ziegen müssen zu mindestens 25 Prozent ungedeckt sein.
 Laufhöfe für Schafe und Kaninchen müssen zu mindestens 50 Prozent ungedeckt sein.
 
-6
-
 24
+
+910.132.4
+
+Ethoprogrammverordnung
+
+6
 
 Laufhof für die Tiere der Schweinegattung (Art. 2 Bst. e)
 a. Mindestflächen
@@ -1518,11 +1574,7 @@ Remonten und Mastschweine, unter 60 kg
 0,65
 0,45
 
-Ethoprogrammverordnung
-
 b.
-
-910.132.4
 
 Ungedeckter Flächenanteil
 Mindestens 50 Prozent der minimalen Laufhoffläche müssen ungedeckt

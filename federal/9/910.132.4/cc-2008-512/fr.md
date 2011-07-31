@@ -4,8 +4,8 @@ sr: "910.132.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/512"
 title: "Ordonnance du DEFR du 25 juin 2008 sur les programmes éthologiques (Ordonnance sur les éthoprogrammes)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/512/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-512-20100101-fr-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/512/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-512-20110801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ sur les programmes éthologiques
 910.132.4
 
 (Ordonnance sur les éthoprogrammes)
-du 25 juin 2008 (Etat le 1er janvier 2010)
+du 25 juin 2008 (Etat le 1er août 2011)
 
-Le Département fédéral de l’économie,
+Le Département fédéral de l’économie (DFE),
 vu les art. 59, al. 4, 60, al. 2 et 3, et 61, al. 3 à 6, de l’ordonnance du
 7 décembre 1998 sur les paiements directs (OPD)1,
 arrête:
@@ -86,9 +86,14 @@ catégories concernant les porcins:
 4. porcelets sevrés,
 5. porcs de renouvellement, jusqu’à 6 mois, et porcs à l’engrais,
 
-f.
+f.4
 
-lapins;
+lapins:
+1.5 lapines reproductrices (lapines avec 4 mises bas par an, au moins) dès
+la première mise bas, y compris les jeunes lapins jusqu’au début de
+l’engraissement ou jusqu’au moment où ils sont utilisés pour le renouvellement (âge: 35 jours, environ),
+2. jeunes animaux (engraissement ou renouvellement), âge: 35 à 100
+jours, environ;
 
 g.
 
@@ -111,6 +116,25 @@ des al. 3 à 6.
 
 n’est pas impérativement obligatoire concernant les animaux visés à l’art. 2, let. a à
 c, lorsqu’ils sont gardés en permanence sur un pâturage. Lorsque les conditions
+2
+3
+4
+5
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6293).
+Nouvelle teneur selon le ch. I de l'O du DFE du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6293).
+Nouvelle teneur selon le ch. I de l'O du DFE du 25 mai 2011, en vigueur depuis le
+1er août 2011 (RO 2011 2363).
+RO 2011 3857
+
+Ordonnance sur les éthoprogrammes
+
+910.132.4
+
 météorologiques sont extrêmes, ils doivent avoir accès à un logement. Si le chemin à
 parcourir jusqu’au logement conforme SST n’est pas raisonnablement envisageable,
 les animaux peuvent être gardés pour quelques jours dans un logement non conforme SST.
@@ -119,21 +143,6 @@ les animaux peuvent être gardés pour quelques jours dans un logement non confo
 écuries, porcheries et poulaillers) doivent être éclairés à la lumière du jour d’une
 intensité de 15 lux au moins. Dans les aires de repos ou de refuge, nids compris, un
 éclairage plus faible est admis.
-
-2
-3
-
-2
-
-Nouvelle teneur selon le ch. I de l'O du DFE du 18 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6293).
-Nouvelle teneur selon le ch. I de l'O du DFE du 18 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6293).
-
-Ordonnance sur les éthoprogrammes
-
-910.132.4
-
 4 Ne peuvent être utilisés comme litière que les matériaux qui se prêtent à cette fin,
 
 qui ne nuisent pas à la santé des animaux ni ne portent atteinte à l’environnement.
@@ -176,45 +185,86 @@ pâturage ainsi que la documentation et les contrôles sont fixées à l’annex
 
 qui ne nuisent pas à la santé des animaux ni ne portent atteinte à l’environnement.
 La litière doit être maintenue dans l’état qui lui permet de remplir sa fonction.
+
+3
+
+910.132.4
+Art. 4a6
+
+Agriculture
+
+Dérogations cantonales
+
+1 Les cantons accordent les dérogations relatives à une exploitation individuelle au
+
+sens des annexes 2, ch. 1.3, 4, ch. 1.1, let. b, et 5, ch. 1.5, par écrit.
+2 Les dérogations relatives à une exploitation individuelle sont accordées pour cinq
+
+ans au maximum.
+3 Elles contiennent:
+
+a.
+
+un descriptif précis de la dérogation admise par rapport à la disposition correspondante de l’ordonnance;
+
+b.
+
+la justification pour la dérogation, et
+
+c.
+
+la durée de validité.
+
+4 Le canton ne peut pas déléguer à des tiers la compétence d’accorder une déroga-
+
+tion.
+5 Il tient une liste des dérogations octroyées.
+
 Art. 5
 
 Abrogation du droit en vigueur
 
 Les ordonnances suivantes sont abrogées:
-
-4
-5
-
 1.
 
 ordonnance du DFE du 7 décembre 1998 sur les systèmes de stabulation
-particulièrement respectueux des animaux4;
+particulièrement respectueux des animaux7;
 
 2.
 
 ordonnance du DFE du 7 décembre 1998 sur les sorties régulières en plein
-air d’animaux de rente5.
+air d’animaux de rente8.
 
-[RO 1999 266, 2001 237, 2004 5445, 2005 5523]
-[RO 1999 273, 2001 242, 2004 5457]
+Art. 5a9
 
-3
+Disposition transitoire de la modification du 25 mai 2011
 
-910.132.4
+La durée de validité des dérogations en vigueur le 1er août 2011 prend fin au plus
+tard le 31 décembre 2012.
 Art. 6
-
-Agriculture
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2008.
 
+6
+7
+8
+9
+
 4
+
+Introduit par le ch. I de l'O du DFE du 25 mai 2011, en vigueur depuis le 1er août 2011
+(RO 2011 2363).
+[RO 1999 266, 2001 237, 2004 5445, 2005 5523]
+[RO 1999 273, 2001 242, 2004 5457]
+Introduit par le ch. I de l'O du DFE du 25 mai 2011, en vigueur depuis le 1er août 2011
+(RO 2011 2363).
 
 Ordonnance sur les éthoprogrammes
 
 910.132.4
-Annexe 16
+Annexe 110
 (art. 3, al. 5)
 
 Exigences SST spécifiques aux différentes catégories
@@ -264,10 +314,11 @@ exceptions qui ont un lien direct avec la maladie ou la blessure de
 l’animal; au besoin, ils doivent être isolés; les box à aire unique sont
 admis s’ils sont équipés de litière en quantité suffisante;
 
-6
+10
 
-Nouvelle teneur selon le ch. II de l'O du DFE du 18 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6293).
+Nouvelle teneur selon le ch. II de l'O du DFE du 18 nov. 2009 (RO 2009 6293). Mise
+à jour selon le ch. II de l'O du DFE du 25 mai 2011, en vigueur depuis le 1er août 2011
+(RO 2011 2363)
 
 5
 
@@ -283,9 +334,12 @@ dans un journal avant le début de la dérogation aux dispositions visées
 au ch. 1.1;
 dans le cas des génisses en gestation avancée, qui sont gardées dans une
 stabulation entravée après le vêlage, elles peuvent y être déplacées au
-plus tôt dix jours avant la date probable du vêlage.
+plus tôt dix jours avant la date probable du vêlage;
+dans le cas des femelles en chaleur, elles peuvent être gardées séparément; les box à aire unique sont admis s’ils sont munis de litière en
+quantité suffisante.
 
 h.
+i.
 
 2
 
@@ -485,9 +539,9 @@ animaux n’aient pas accès à la nourriture pendant une période ininterrompue
 4.3
 
 Dans les systèmes à compost, les animaux doivent disposer d’une aire de
-repos au sens de l’annexe 1 de l’ordonnance du 23 avril 2008 sur la protection des animaux7, située en dehors de l’aire à compost. Cette exigence ne
+repos au sens de l’annexe 1 de l’ordonnance du 23 avril 2008 sur la protection des animaux11, située en dehors de l’aire à compost. Cette exigence ne
 
-7
+11
 
 8
 
@@ -608,8 +662,8 @@ Surface totale
 1,501
 minimale, par
 animal (m2), dont
-0,50
-– surface recouverte de litière,
+– surface recou0,50
+verte de litière,
 par animal (m2)
 – surface minima- 0,40
 le surélevée,
@@ -752,7 +806,7 @@ de perchoirs inscrit sur le croquis.
 Ordonnance sur les éthoprogrammes
 
 910.132.4
-Annexe 28
+Annexe 212
 (art. 3, al. 5, et 4, al. 2)
 
 Exigences auxquelles doivent satisfaire l’aire à climat extérieur
@@ -808,7 +862,7 @@ par 1000 animaux,
 
 Poulets de chair
 
-8
+12
 
 – Au moins 20 % de – Au total, 2 m au moins par 100 m2 de
 la surface du sol
@@ -945,7 +999,7 @@ Equivalence par rapport aux matelas de paille
 Pour les animaux femelles, est considérée comme équivalant à un matelas de
 paille, la marque de couche pour laquelle un institut de recherche accrédité
 pour le domaine d’application correspondant selon la norme DIN EN
-ISO/IEC 170259 prouve, au moyen d’un rapport d’essai:
+ISO/IEC 1702513 prouve, au moyen d’un rapport d’essai:
 a. qu’il a examiné 100 vaches au moins, gardées dans trois exploitations
 au moins, en respectant les dispositions visées aux ch. 1.4 à 1.6;
 b. que les exigences visées au ch. 1.7 sont remplies compte tenu de tous
@@ -977,7 +1031,7 @@ question, en respectant les dispositions visées aux ch. 1.4 à 1.6;
 b. que les exigences visées au ch. 1.7 sont remplies compte tenu de tous
 les résultats d’essai.
 
-9
+13
 
 16
 
@@ -1052,7 +1106,7 @@ ainsi que la date de l’installation.
 
 Agriculture
 
-Annexe 410
+Annexe 414
 (art. 4, al. 2 et 4)
 
 Exigences SRPA spécifiques aux différentes catégories animales
@@ -1076,30 +1130,31 @@ laps de temps déterminé, le journal des sorties ne doit mentionner
 que le premier et le dernier jour de ce laps de temps.
 b. Une dérogation aux dispositions visées à la let. a est admise dans les
 situations suivantes:
-– pendant dix jours avant la date probable de mise bas et pendant
-dix jours suivants la mise bas;
+– pendant dix jours avant la date probable de mise bas et pendant dix
+jours suivants la mise bas;
 – en cas d’intervention pratiquée sur l’animal;
 – pour les bovins et les buffles d’Asie durant deux jours au plus
 avant un transport, pour autant que le numéro BDTA des animaux
-concernés et la date du transport aient été notées dans un journal
+concernés et la date du transport aient été notés dans un journal
 avant le début de la dérogation aux dispositions relatives aux sorties visées à la let. a;
 – entre le 1er mai et le 31 octobre:
-– en cas de mauvais temps et lorsqu’en mai, l’herbe du pâturage
-n’a pas encore atteint le stade nécessaire pour être broutée, les
-sorties au pâturage peuvent être remplacées par des sorties
-dans l’aire d’exercice,
-– le canton peut, dans les deux cas suivants, fixer le nombre
-maximal de sorties au pâturage pouvant, à titre supplémentaire, être remplacées par des sorties dans l’aire d’exercice:
-– l’exploitation ne dispose pas, à distance raisonnable,
-de suffisamment de terres pouvant être convenablement
-pâturées
+– dans les situations suivantes, les sorties au pâturage peuvent
+être remplacées par des sorties dans l’aire d’exercice:
+– pendant ou après de fortes précipitations,
+– au printemps aussi longtemps que la végétation, compte
+tenu des conditions locales, ne permet pas encore de sorties au pâturage. Si une exploitation située dans la région
+de montagne ne dispose pas d’une surface appropriée où
+sortir les animaux, le canton peut prescrire pour cette
+période une réglementation spéciale pour les sorties,
+tenant compte de l’infrastructure de l’exploitation,
 
-10
+14
 
 18
 
-Nouvelle teneur selon le ch. II de l'O du DFE du 18 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6293).
+Nouvelle teneur selon le ch. II de l'O du DFE du 18 nov. 2009 (RO 2009 6293). Mise
+à jour selon le ch. II de l'O du DFE du 25 mai 2011, en vigueur depuis le 1er août 2011
+(RO 2011 2363).
 
 Ordonnance sur les éthoprogrammes
 
@@ -1109,13 +1164,14 @@ Ordonnance sur les éthoprogrammes
 
 –
 
-les 26 sorties réglementaires ne sont pas possibles en
+pendant les dix premiers jours de la période de tarissement (réduction de l’affouragement en vue du tarissement des vaches),
+dans les situations suivantes, le canton peut prescrire le nombre maximal de sorties au pâturage pouvant, à titre supplémentaire, être remplacées par des sorties dans l’aire d’exercice:
+– l’exploitation ne dispose pas, à distance raisonnable, de
+suffisamment de terres pouvant être convenablement
+pâturées,
+– les 26 sorties réglementaires ne sont pas possibles en
 raison d’un trajet trop risqué jusqu’à certaines parcelles
 (route très fréquentée, p. ex.);
-en relation avec la réduction de l’affouragement en vue du
-tarissement des vaches, les sorties au pâturage peuvent être
-remplacées par des sorties dans l’aire d’exercice, pendant les
-dix premiers jours de la période de tarissement.
 
 1.2
 
@@ -1157,9 +1213,6 @@ moins.
 
 Sorties pour les autres catégories de porcins
 Les animaux doivent bénéficier chaque jour d’une sortie de plusieurs heures.
-Une dérogation est admise dans les situations suivantes:
-– durant les cinq jours précédant la date probable de mise bas, alors que
-les truies sont gardées dans un box de mise bas;
 
 19
 
@@ -1167,23 +1220,25 @@ les truies sont gardées dans un box de mise bas;
 
 Agriculture
 
-–
-
-pendant dix jours au maximum durant la période de saillie, quand les
+Une dérogation est admise dans les situations suivantes:
+– durant les cinq jours précédant la date probable de mise bas, alors que
+les truies sont gardées dans un box de mise bas;
+– pendant dix jours au maximum durant la période de saillie, quand les
 truies d’élevage sont gardées dans des box individuels; pour chaque
 groupe d’animaux, il y a lieu d’inscrire dans un journal le premier et le
 dernier jour de la garde individuelle sans sortie ainsi que le nombre
 d’animaux ainsi gardés.
-
 2.3
 
 Aire de repos dans la porcherie
 L’aire de repos ne doit pas présenter de perforations.
 
 3
-3.1
 
 Lapins (art. 2, let. f)
+
+3.1
+
 Sorties
 Les lapines et les jeunes animaux doivent bénéficier chaque jour d’une sortie
 de plusieurs heures.
@@ -1225,15 +1280,16 @@ animaux;
 d. entre l’installation au poulailler et la fin de la 23e semaine, l’accès au
 pâturage des poules, des coqs d’élevage et des poules pondeuses peut
 être restreint;
-e. en relation avec la réduction de l’alimentation en vue de la mue, l’accès
-des animaux au pâturage peut être empêché durant 21 jours, au plus;
 
 Ordonnance sur les éthoprogrammes
 
+e.
 f.
 
 910.132.4
 
+en relation avec la réduction de l’alimentation en vue de la mue, l’accès
+des animaux au pâturage peut être empêché durant 21 jours, au plus;
 si, en application des let. a à e, l’accès au pâturage a été restreint, il y a
 lieu d’en noter la raison dans le journal des sorties (p. ex. précipitations
 avec indication de la quantité, température extérieure à midi, «vent
@@ -1290,15 +1346,16 @@ b. l’accès au pâturage est facultatif durant les 42 premiers jours de vie de
 animaux;
 c. si, en application des let. a ou b, l’accès au pâturage a été restreint, il y a
 lieu d’en noter la raison dans le journal des sorties (p. ex. précipitations
-avec indication de la quantité, température extérieure à midi, «vent
-fort», «neige», «âge»).
 
 21
 
 910.132.4
-4.9
 
 Agriculture
+
+avec indication de la quantité, température extérieure à midi, «vent
+fort», «neige», «âge»).
+4.9
 
 La surface du sol dans le poulailler
 La surface totale du sol dans le poulailler doit être recouverte de litière en
@@ -1309,7 +1366,7 @@ quantité suffisante.
 Ordonnance sur les éthoprogrammes
 
 910.132.4
-Annexe 511
+Annexe 515
 (art. 4, al. 5)
 
 Exigences SRPA auxquelles doivent satisfaire l’aire d’exercice
@@ -1325,8 +1382,8 @@ L’aire d’exercice doit être située en plein air.
 
 1.2
 
-Du 1er mars au 30 septembre, les parties de l’aire d’exercice exposées au
-soleil peuvent être ombragées avec un filet.
+Du 1er mars au 31 octobre, les parties de l’aire d’exercice exposées au soleil
+peuvent être ombragées avec un filet.
 
 1.3
 
@@ -1373,10 +1430,11 @@ d’exercice, mais aussi le bâtiment abritant les animaux.
 Lors du premier contrôle effectué après le 1er janvier 2005, les indications
 figurant sur le croquis selon les ch. 2.1 à 2.3 doivent être vérifiées. La personne qui effectue le contrôle confirme le respect des prescriptions en apposant sa signature sur le croquis, ainsi que la date du contrôle.
 
-11
+15
 
-Nouvelle teneur selon le ch. II de l'O du DFE du 18 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6293).
+Nouvelle teneur selon le ch. II de l'O du DFE du 18 nov. 2009 (RO 2009 6293). Mise
+à jour selon le ch. II de l'O du DFE du 25 mai 2011, en vigueur depuis le 1er août 2011
+(RO 2011 2363).
 
 23
 

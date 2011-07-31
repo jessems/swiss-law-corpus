@@ -4,8 +4,8 @@ sr: "910.132.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/512"
 title: "Ordinanza del DEFR del 25 giugno 2008 concernente i programmi etologici (Ordinanza sui programmi etologici)"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/512/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-512-20100101-it-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/512/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-512-20110801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ concernente i programmi etologici
 910.132.4
 
 (Ordinanza sui programmi etologici)
-del 25 giugno 2008 (Stato 1° gennaio 2010)
+del 25 giugno 2008 (Stato 1° agosto 2011)
 
-Il Dipartimento federale dell’economia,
+Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 59 capoverso 4, 60 capoversi 2 e 3 e 61 capoversi 3–6 dell’ordinanza
 del 7 dicembre 19981 sui pagamenti diretti (OPD),
 ordina:
@@ -87,9 +87,12 @@ animali della specie suina:
 4. suinetti svezzati,
 5. suini da rimonta fino a 6 mesi e suini da ingrasso;
 
-f.
+f.4
 
-conigli;
+conigli:
+1. coniglie da riproduzione (madri con almeno 4 figliate all’anno), a partire dalla prima figliata, inclusi gli animali giovani fino all’inizio
+dell’ingrasso o dell’allevamento (età: ca. 35 giorni),
+2. animali giovani (ingrasso e/o allevamento), età: dai 35 ai 100 giorni ca.
 
 g.
 
@@ -112,14 +115,10 @@ scrizioni SSRA giusta i capoversi 3–6.
 
 prescrizioni SSRA per gli animali di cui all’articolo 2 lettere a–c non è imperativamente indispensabile se essi sono tenuti permanentemente al pascolo. In caso di
 condizioni atmosferiche estreme gli animali devono disporre di un ricovero accessibile. Se il percorso per raggiungere un ricovero conforme alle prescrizioni SSRA è
-troppo rischioso, gli animali possono essere detenuti per alcuni giorni in un ricovero
-non conforme alle prescrizioni SSRA.
-3 Le stalle in cui gli animali sono tenuti per la maggior parte del tempo devono avere
-durante il giorno un’intensità luminosa di almeno 15 lux. Nelle aree di riposo e di
-ritiro, inclusi i nidi, è consentita un’illuminazione minore.
 
 2
 3
+4
 
 2
 
@@ -127,11 +126,18 @@ Nuovo testo giusta il n. I dell’O del DFE del 18 nov. 2009, in vigore dal 1° 
 (RU 2009 6293).
 Nuovo testo giusta il n. I dell’O del DFE del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6293).
+Nuovo testo giusta il n. I dell'O del DFE del 25 mag. 2011, in vigore dal 1° ago. 2011
+(RU 2011 2363).
 
 Ordinanza sui programmi etologici
 
 910.132.4
 
+troppo rischioso, gli animali possono essere detenuti per alcuni giorni in un ricovero
+non conforme alle prescrizioni SSRA.
+3 Le stalle in cui gli animali sono tenuti per la maggior parte del tempo devono avere
+durante il giorno un’intensità luminosa di almeno 15 lux. Nelle aree di riposo e di
+ritiro, inclusi i nidi, è consentita un’illuminazione minore.
 4 Possono essere utilizzati come lettiera soltanto materiali adeguati che non nuoccia-
 
 no alla salute degli animali né all’ambiente. La lettiera deve essere mantenuta in uno
@@ -169,44 +175,84 @@ controllo sono stabilite nell’allegato 5.
 
 no alla salute degli animali né all’ambiente. La lettiera deve essere mantenuta in uno
 stato idoneo ad adempiere il suo scopo.
+
+3
+
+910.132.4
+Art. 4a5
+
+Agricoltura
+
+Autorizzazioni cantonali speciali
+
+1 I Cantoni rilasciano per iscritto autorizzazioni speciali per le singole aziende ai
+
+sensi degli allegati 2 numero 1.3, 4 numero 1.1 lettera b e 5 numero 1.5.
+2 Le autorizzazioni speciali per le singole aziende sono rilasciate per al massimo
+
+cinque anni.
+3 Esse contengono:
+
+a.
+
+una descrizione dettagliata della deroga concessa alle disposizioni dell’ordinanza;
+
+b.
+
+i motivi alla base della deroga, e
+
+c.
+
+la durata di validità.
+
+4 Il Cantone non può delegare a terzi la competenza per il rilascio di autorizzazioni
+
+speciali.
+5 Il Cantone redige una lista delle autorizzazioni speciali rilasciate.
+
 Art. 5
 
 Diritto previgente: abrogazione
 
 Sono abrogate le ordinanze seguenti:
-
-4
-5
-
 1.
 
-ordinanza del DFE del 7 dicembre 19984 concernente i sistemi di stabulazione particolarmente rispettosi degli animali;
+ordinanza del DFE del 7 dicembre 19986 concernente i sistemi di stabulazione particolarmente rispettosi degli animali;
 
 2.
 
-ordinanza del DFE del 7 dicembre 19985 concernente l’uscita regolare
+ordinanza del DFE del 7 dicembre 19987 concernente l’uscita regolare
 all’aperto degli animali da reddito.
 
-[RU 1999 266, 2001 237, 2004 5445, 2005 5523]
-[RU 1999 273, 2001 242, 2004 5457]
+Art. 5a8
 
-3
+Disposizione transitoria della modifica del 25 maggio 2011
 
-910.132.4
+La durata di validità delle autorizzazioni speciali esistenti il 1° agosto 2011 è limitata al 31 dicembre 2012.
 Art. 6
-
-Agricoltura
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2008.
 
+5
+6
+7
+8
+
 4
+
+Introdotto dal n. I dell'O del DFE del 25 mag. 2011, in vigore dal 1° ago. 2011
+(RU 2011 2363).
+[RU 1999 266, 2001 237, 2004 5445, 2005 5523]
+[RU 1999 273, 2001 242, 2004 5457]
+Introdotto dal n. I dell'O del DFE del 25 mag. 2011, in vigore dal 1° ago. 2011
+(RU 2011 2363).
 
 Ordinanza sui programmi etologici
 
 910.132.4
-Allegato 16
+Allegato 19
 (art. 3 cpv. 5)
 
 Esigenze specifiche del programma SSRA concernenti
@@ -257,10 +303,10 @@ unica con lettiera; essi possono restarvi assieme ai loro piccoli fino a
 dieci giorni al massimo dopo il parto; gli animali non possono essere
 fissati;
 
-6
+9
 
-Nuovo testo giusta il n. II dell’O del DFE del 18 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6293).
+Nuovo testo giusta il n. II dell’O del DFE del 18 nov. 2009 (RU 2009 6293). Aggiornato
+dal n. II dell'O del DFE del 25 mag. 2011, in vigore dal 1° ago. 2011 (RU 2011 2363).
 
 5
 
@@ -279,11 +325,13 @@ numero BDTA degli animali in questione e la data del trasporto siano
 stati annotati in un registro prima dell’inizio della deroga alle disposizioni di cui al numero 1.1;
 nel caso delle manze in gestazione avanzata, che dopo il parto sono
 tenute in una stalla a stabulazione fissa; esse possono esservi trasferite
-al più presto dieci giorni prima della data probabile del parto.
+al più presto dieci giorni prima della data probabile del parto;
+nel caso di animali in calore, essi possono essere ricoverati separatamente; i box ad area unica sono ammessi se provvisti di una lettiera sufficiente.
 
 g.
 
 h.
+i.
 
 2
 
@@ -345,8 +393,6 @@ disposizioni seguenti:
 a. ogni animale del gruppo dispone di uno stand di foraggiamento separato;
 b. la lunghezza dello stand di foraggiamento corrisponde almeno a 1,5
 volte l’altezza media al garrese;
-c. gli animali devono disporre, nella parte posteriore dello stand di foraggiamento, di un corridoio di circolazione di larghezza almeno uguale a
-1,5 volte l’altezza media al garrese.
 
 6
 
@@ -354,9 +400,10 @@ c. gli animali devono disporre, nella parte posteriore dello stand di foraggiame
 
 Ordinanza sui programmi etologici
 
-2.6
+c.
 
-L’altezza del soffitto corrisponde al minimo alle cifre seguenti:
+gli animali devono disporre, nella parte posteriore dello stand di foraggiamento, di un corridoio di circolazione di larghezza almeno uguale a
+1,5 volte l’altezza media al garrese.
 Altezza al garrese dell’animale più grande del gruppo
 
 Altezza minima del soffitto, m
@@ -496,8 +543,7 @@ Ordinanza sui programmi etologici
 4.3
 
 Nei sistemi di composta gli animali devono disporre di una superficie di
-riposo conformemente all’allegato 1 dell’ordinanza del 23 aprile 20087 sulla
-protezione degli animali, situata al di fuori dell’area di composta. Tale esigenza non deve essere soddisfatta se, nelle poste in cui sono tenuti suinetti
+riposo conformemente all’allegato 1 dell’ordinanza del 23 aprile 200810 sulla protezione degli animali, situata al di fuori dell’area di composta. Tale esigenza non deve essere soddisfatta se, nelle poste in cui sono tenuti suinetti
 svezzati, la superficie della posta all’interno della stalla è di almeno 0,6 m2
 per animale.
 
@@ -553,7 +599,7 @@ Gli animali giovani devono essere tenuti in gruppi.
 Ogni box che ospita un gruppo di animali giovani deve avere una superficie
 di almeno 2 m2.
 
-7
+10
 
 RS 455.1
 
@@ -756,7 +802,7 @@ numero di posatoi indicato sullo schizzo.
 Ordinanza sui programmi etologici
 
 910.132.4
-Allegato 28
+Allegato 211
 (art. 3 cpv. 5 e 4 cpv. 2)
 
 Esigenze concernenti l’area con clima esterno per il pollame
@@ -824,7 +870,7 @@ la distanza più lunga da percorrere
 fino alla prossima apertura non superi
 20 m.
 
-8
+11
 
 Nuovo testo giusta il n. II dell’O del DFE del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6293).
@@ -846,8 +892,8 @@ Tacchini
 – Almeno il 20 per cento – Complessivamente almeno 2 m per
 della superficie del
 100 m2 della superficie del suolo
-all’interno del pollaio;
 suolo all’interno del
+all’interno del pollaio;
 pollaio
 – ogni apertura deve essere larga
 almeno 0,7 m.
@@ -966,7 +1012,7 @@ Equivalenza rispetto ai pagliericci
 
 Per gli animali di sesso femminile è considerato equivalente a un pagliericcio un modello di stuoia per il quale un organismo di controllo accreditato
 per il settore di applicazione corrispondente secondo la norma DIN EN
-ISO/IEC 170259 dimostra mediante un rapporto di controllo:
+ISO/IEC 1702512 dimostra mediante un rapporto di controllo:
 a. di avere esaminato complessivamente almeno 100 animali di sesso
 femminile, detenuti in almeno tre aziende, rispettando le disposizioni di
 cui ai numeri 1.4–1.6;
@@ -1002,7 +1048,7 @@ rispettando le disposizioni di cui ai numeri 1.4–1.6;
 b. che le esigenze di cui al numero 1.7 sono soddisfatte, tenuto conto di
 tutti i risultati dei controlli.
 
-9
+12
 
 16
 
@@ -1075,7 +1121,7 @@ ditta che fornisce le stuoie in cui è indicato il nome e il numero di autorizza
 
 Agricoltura
 
-Allegato 410
+Allegato 413
 (art. 4 cpv. 2 e 4)
 
 Esigenze specifiche del programma URA concernenti le singole
@@ -1108,33 +1154,37 @@ massimo prima di un trasporto, a condizione che il numero BDTA
 degli animali in questione e la data del trasporto siano stati annotati in un registro prima dell’inizio della deroga alle disposizioni in
 materia di uscite di cui alla lettera a;
 – tra il 1° maggio e il 31 ottobre:
-– in caso di cattive condizioni atmosferiche o se l’erba in maggio non è ancora matura, l’uscita al pascolo può essere sostituita dall’uscita in una corte.
-– Nei due casi seguenti il Cantone può stabilire il numero massimo di uscite al pascolo che può essere sostituito, in via suppletiva, dall’uscita in una corte:
+– nelle situazioni seguenti il pascolo può essere sostituito
+dall’uscita in una corte:
+– durante o dopo forti precipitazioni,
+– in primavera, fino a quando la vegetazione locale non
+consente il pascolo; se un’azienda di montagna non
+dispone di aree d’uscita adeguate, il Cantone può stabilire per il periodo in questione uno speciale regolamento
+d’uscita che tenga conto della struttura dell’azienda,
+– durante i primi dieci giorni del periodo dell’asciutta
+(riduzione del foraggio per la messa all’asciutta);
 
-10
+13
 
 18
 
-Nuovo testo giusta il n. II dell’O del DFE del 18 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6293).
+Nuovo testo giusta il n. II dell’O del DFE del 18 nov. 2009 (RU 2009 6293). Aggiornato
+dal n. II dell'O del DFE del 25 mag. 2011, in vigore dal 1° ago. 2011 (RU 2011 2363).
 
 Ordinanza sui programmi etologici
 
+–
+
 910.132.4
 
-–
-
-–
-
-l’azienda non dispone, a una distanza ragionevole, di
+nei casi seguenti il Cantone può stabilire il numero massimo
+di uscite al pascolo che può essere sostituito, in via suppletiva, dall’uscita in una corte:
+– l’azienda non dispone, a una distanza ragionevole, di
 terreno a sufficienza da adibire convenientemente a
-pascolo;
+pascolo,
 – le 26 uscite al pascolo regolari non sono possibili in
 quanto il percorso che conduce a determinate particelle è
 troppo rischioso (p. es. strada molto trafficata).
-In relazione alla riduzione del foraggio per la messa in asciutta delle vacche, l’uscita al pascolo durante i primi dieci giorni
-del periodo dell’asciutta può essere sostituita dall’uscita in
-una corte.
 
 1.2
 
@@ -1322,7 +1372,7 @@ sufficiente.
 Ordinanza sui programmi etologici
 
 910.132.4
-Allegato 511
+Allegato 514
 (art. 4 cpv. 5)
 
 Esigenze concernenti la corte e il pascolo nel programma URA
@@ -1337,8 +1387,8 @@ La corte deve essere ubicata all’aperto.
 
 1.2
 
-Dal 1° marzo al 30 settembre le parti della corte esposte al sole possono
-essere ombreggiate da una rete.
+Dal 1° marzo al 31 ottobre le parti della corte esposte al sole possono essere
+ombreggiate da una rete.
 
 1.3
 
@@ -1393,10 +1443,10 @@ animali consentito secondo lo schizzo; nel caso delle corti destinate agli
 animali delle specie ovina e caprina nonché ai conigli, il numero di animali
 non deve essere verificato.
 
-11
+14
 
-Nuovo testo giusta il n. I dell’O del DFE del 18 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6293).
+Nuovo testo giusta il n. I dell’O del DFE del 18 nov. 2009 (RU 2009 6293). Aggiornato
+dal n. II dell'O del DFE del 25 mag. 2011, in vigore dal 1° ago. 2011 (RU 2011 2363).
 
 23
 
