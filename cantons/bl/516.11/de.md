@@ -3,295 +3,212 @@ jurisdiction: "BL"
 number: "516.11"
 title: "Verordnung über die Tierzucht und den Viehabsatz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/8293/de"
+version: "2011-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/516.11/versions/3273/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2283"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 516.11
 
-Verordnung
-über die Tierzucht und den Viehabsatz
+Verordnung<br>über die Tierzucht und den Viehabsatz
 
-2
-
-516.11
-
-Kanton Basel-Landschaft haben. Organisationen, die neu gegründet werden oder
-den Sitz in den Kanton verlegen, erhalten den Grundbeitrag nur, wenn die Mehrheit der Tiere im Kanton gehalten wird. Die tierbezogenen Beiträge werden nur
-für Tiere ausgezahlt, deren Besitzerinnen oder Besitzer im Kanton Basel-Landschaft wohnhaft sind.
-
-Vom 28. November 2006
-B.
-GS 35.1025
-
-Tierzucht
-
-§4
-Ziele
-Der Kanton fördert die Zucht wirtschaftlicher, funktioneller und gesunder Nutztiere, deren Produkte den Anforderungen des Marktes entsprechen.
-2
-Die kantonale Unterstützung soll die Landwirtinnen und Landwirte zur Herdebuchzucht und zur Teilnahme an einheimischen Zuchtprogrammen motivieren.
-
-1
+Vom 28.11.2006 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
-A.
 
-Allgemeines
+# 1 Allgemeines
 
-§ 11
-Geltungsbereich
-Diese Verordnung regelt den Vollzug der Massnahmen betreffend die Zucht und
-den Absatz landwirtschaftlicher Nutztiere.
-§2
-Zuständigkeit
-Das Landwirtschaftliche Zentrum Ebenrain (LZE) vollzieht die Verordnung. Es
-legt die Höhe und Anforderungen an die Beiträge fest, soweit sie nicht durch
-diese Verordnung bestimmt sind.
+###### § 1 \* Geltungsbereich
 
-§5
-Tiergattungen
-Es werden Nutztiere der Gattungen Rindvieh (Milch- und Fleischrinder),
-Schweine, Schafe, Ziegen und Pferde gefördert.
-2
-Die Zuchtförderung gilt nur für Tiere, die dem Herdebuch einer vom Bund
-anerkannten Zuchtorganisation angeschlossen sind.
-3
-Das Landwirtschaftliche Zentrum Ebenrain kann in Projekten auch andere
-Tiergattungen fördern.
+<sup>1</sup> Diese Verordnung regelt den Vollzug der Massnahmen betreffend die Zucht und den Absatz landwirtschaftlicher Nutztiere.
 
-1
+###### § 2 Zuständigkeit
 
-§ 61
-§3
+<sup>1</sup> Das Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung («Der Ebenrain») vollzieht die Verordnung. Er legt die Höhe und Anforderungen an die Beiträge fest, soweit sie nicht durch diese Verordnung bestimmt sind.
 
-Beiträge an kantonale Zucht- und viehwirtschaftliche
-Organisationen
-1
-Der Kanton unterstützt die Aktivitäten der kantonalen Zucht- und viehwirtschaftlichen Organisationen mit Beiträgen gemäss § 7 Absatz 1, § 9 Absatz 3, §
-10 Absatz 4 und 6, § 11 sowie § 15 Absatz 1 und 2. Die Beiträge werden verwendet für:
-a. W eiterbildung und Beratung der Mitglieder
-b. Organisation von Regional- und Eliteschauen
-c. Auszeichnung guter Zuchttiere
-d. Vermarktungsanlässe und -aktivitäten.
+###### § 3 Beiträge an kantonale Zucht- und viehwirtschaftliche Organisationen
 
-§7
-Rindviehzucht
-Der Kanton unterstützt die Aktivitäten der kantonalen Rindviehzuchtverbände
-wie folgt:
-a. Verbände für Fleckvieh, Holstein, Braunvieh: Je 5'400 Franken als Grundbeitrag und 2.50 Franken je weibliches Zuchttier.
-b. Mutterkuhhalter BL: 500 Franken und 2.50 Franken je weibliches Zuchttier.
+<sup>1</sup> Der Kanton unterstützt die Aktivitäten der kantonalen Zucht- und viehwirtschaftlichen Organisationen mit Beiträgen gemäss § 7 Abs. 1, § 9 Abs. 3, § 10 Abs. 1, § 10a, § 11 sowie § 15 Abs. 1 und 2. Die Beiträge werden verwendet für: \*
 
-1
+- a. Weiterbildung und Beratung der Mitglieder;
+- b. Organisation von Regional- und Eliteschauen;
+- c. Auszeichnung guter Zuchttiere;
+- d. Vermarktungsanlässe und -aktivitäten.
 
-Die Organisationen müssen angemessene Eigenleistungen erbringen und
-ausweisen. Sie reichen dazu einen Voranschlag und die Abrechnung ein. Das
-LZE kann bei regelmässig wiederkehrenden Veranstaltungen auf den Voranschlag verzichten.
-3
-Die Organisationen erhalten die Grundbeiträge nur, wenn sie ihren Sitz im
+<sup>2</sup> Die Organisationen müssen angemessene Eigenleistungen erbringen und ausweisen. Sie reichen dazu einen Voranschlag und die Abrechnung ein. Der Ebenrain kann bei regelmässig wiederkehrenden Veranstaltungen auf den Voranschlag verzichten.
 
-...2
-3
-Das LZE unterstützt Regionalschauen und Schauen von Genossenschaften
-bzw. Viehzuchtvereinen mit einem Auffuhrbeitrag von 25 Franken pro Tier (Kühe,
-Rinder, Stiere). Für die Beitragsgewährung müssen mindestens 30 Tiere pro
-Schauplatz aufgeführt werden.
-4
-Der Kanton entrichtet zugunsten von linear beschriebenen/eingestuften Kühen
-der Milchvieh- und Fleischrassen, sowie Stiere der Fleischrassen einen Beitrag
-von 50 Franken, sofern diese in der Gesamtnote mindestens VG 85 erreicht
+<sup>3</sup> Die Organisationen erhalten die Grundbeiträge nur, wenn sie ihren Sitz im Kanton Basel-Landschaft haben. Organisationen, die neu gegründet werden oder den Sitz in den Kanton verlegen, erhalten den Grundbeitrag nur, wenn die Mehrheit der Tiere im Kanton gehalten wird. Die tierbezogenen Beiträge werden nur für Tiere ausgezahlt, deren Besitzerinnen oder Besitzer im Kanton Basel-Landschaft wohnhaft sind.
 
-1
+# 2 Tierzucht
 
-1
-2
+###### § 4 Ziele
 
-2
+<sup>1</sup> Der Kanton fördert die Zucht wirtschaftlicher, funktioneller und gesunder Nutztiere, deren Produkte den Anforderungen des Markts entsprechen.
 
-Fassung vom 11. Dezember 2007 (GS 36.430), in Kraft seit 1. Januar 2008.
+<sup>2</sup> Die kantonale Unterstützung soll die Landwirtinnen und Landwirte zur Herdebuchzucht und zur Teilnahme an einheimischen Zuchtprogrammen motivieren.
 
-80 - 1.1.2008
+###### § 5 Tiergattungen
 
-2
+<sup>1</sup> Es werden Nutztiere der Gattungen Rindvieh (Milch- und Fleischrinder), Schweine, Schafe, Ziegen, Pferde, Bienen sowie Wildbienen und Hummeln gefördert. \*
 
-Aufgehoben am 11. Dezember 2007 (GS 36.430), mit Wirkung ab 1. Januar 2008.
-Aufgehoben am 11. Dezember 2007 (GS 36.430), mit Wirkung ab 1. Januar 2008.
+<sup>2</sup> Die Zuchtförderung gilt nur für Tiere, die dem Herdebuch einer vom Bund anerkannten Zuchtorganisation angeschlossen sind.
 
-80 - 1.1.2008
+<sup>3</sup> Der Ebenrain kann in Projekten auch andere Tiergattungen fördern.
 
-3
+###### § 6 \* …
 
-516.11
+###### § 7 Rindviehzucht
 
-haben.
-§8
-Schweinezucht
-1
-...1
-2
-Der Kanton unterstützt die örtlichen Schweinezuchtbestände, sofern sie den
-Status "Kernzucht" oder "Zuchtvermehrung" haben, mit einem Beitrag von 25
-Franken je Zuchtsau.
-3
-Der Kanton entrichtet einen Ankaufsbeitrag von 250 Franken an den Kauf
-hochwertiger Zuchteber mit mindestens 90 Indexpunkten (entweder Gesamtzuchtwert Vaterlinie für die Mastferkelproduktion oder Gesamtzuchtwert Mutterlinie für die Erzeugung von Remonten). Dem Beitragsgesuch ist ein PedigreeAuszug und eine Kopie der Rechnung beizulegen.
-§9
-Schaf- und Ziegenzucht
-Soweit die zuständigen schweizerischen Zuchtorganisationen die Exterieurbeurteilung/Herdebuchaufnahmen der Tiere nicht selber durchführen, kann das
-LZE diese Aufgabe übernehmen. Es schliesst hierzu eine Leistungsvereinbarung
-mit der zuständigen Schweizerischen Organisation ab. Einrichtung und Organisation der Schauplätze ist in jedem Fall Sache der lokalen Zuchtgenossenschaften.
-2
-...2
-3
-Der Kanton unterstützt die Aktivitäten der Schafzuchtgenossenschaften mit
-einem Grundbeitrag von je 600 Franken und 2 Franken je Herdebuchtier, die
-Ziegenzuchtgenossenschaft mit einem Grundbeitrag von 500 Franken und 2
-Franken je Herdebuchtier.
-4
-Die Interessengemeinschaft Schafzucht BL (IG-Schafzucht) erhält zu Gunsten
-ihrer jährlichen W eiterbildungsanlässe einen Beitrag von 300 Franken.
-5
-Der Kanton leistet Auffuhrbeiträge an zentralen Schauen für:
-a. Männliche Herdebuchtiere: 40 Franken
-b. W eibliche Herdebuchtiere: 12 Franken je Aue, 20 Franken je Ziege
+<sup>1</sup> Der Kanton unterstützt die Aktivitäten der kantonalen Rindviehzuchtverbände wie folgt:
 
-4
+- a. Verbände für Fleckvieh, Holstein, Braunvieh: Je CHF 5'400.– als Grundbeitrag und CHF 2.50 je weibliches Zuchttier.
+- b. Mutterkuhhalter BL: CHF 500.– und CHF 2.50 je weibliches Zuchttier.
 
-516.11
+<sup>2</sup> ... \*
 
-ken je Freibergerstute und 150 Franken je Haflingerstute, die mit Fohlen bei Fuss
-an der Schau vorgeführt wird.1
-5
-Der Kanton leistet einen Beitrag an die Ausbildung von Jungpferden, die den
-Feldtest Reiten / Freispringen bzw. Reiten / Fahren erfolgreich bestehen. Der
-Beitrag beträgt 300 Franken je Tier.
-6
-Der Kanton unterstützt die Arbeit der Interessengemeinschaft Baselbieter
-Pferdezuchtgenossenschaften mit einem Beitrag von 3'000 Franken.
-§ 11
-Weitere Aufgaben und Massnahmen im Bereich der Tierzucht
-Der Kanton unterstützt periodisch stattfindende Tierausstellungen mit einem
-finanziellen Beitrag und auch personell.
-2
-Das LZE kann auf Gesuch hin Projekte von Organisationen oder Privatpersonen zur Förderung der Tierzucht und Tierhaltung unterstützen. Es knüpft Bedingungen an die Unterstützung.
+<sup>3</sup> Der Ebenrain unterstützt Regionalschauen und Schauen von Genossenschaften bzw. Viehzuchtvereinen mit einem Auffuhrbeitrag von CHF 25.– pro Tier (Kühe, Rinder, Stiere). Für die Beitragsgewährung müssen mindestens 30 Tiere pro Schauplatz aufgeführt werden.
 
-1
+<sup>4</sup> Der Kanton entrichtet zugunsten von linear beschriebenen/eingestuften Kühen der Milchvieh- und Fleischrassen sowie Stieren der Fleischrassen einen Beitrag von CHF 50.–, sofern diese in der Gesamtnote mindestens VG 85 erreicht haben.
 
-1
+###### § 8 Schweinezucht
 
-§ 10
-Pferdezucht
-1
-...3
-2
-Der Kanton unterstützt die Arbeit der Pferdezuchtgenossenschaften mit einem
-Pauschalbeitrag von je 600 Franken und mit 60 Franken je beurteiltem Fohlen.
-3
-Der Kanton unterstützt Pferdezuchtgenossenschaften, die eine Hengststation
-betreiben, mit einem Beitrag von 1'000 Franken, sofern mindestens 12 Stuten
-belegt werden.
-4
-Der Kanton leistet einen Beitrag von 250 Franken je W armblutstute, 200 Fran1
-2
-3
+<sup>1</sup> ... \*
 
-Aufgehoben am 11. Dezember 2007 (GS 36.430), mit Wirkung ab 1. Januar 2008.
-Aufgehoben am 11. Dezember 2007 (GS 36.430), mit Wirkung ab 1. Januar 2008.
-Aufgehoben am 11. Dezember 2007 (GS 36.430), mit Wirkung ab 1. Januar 2008.
+<sup>2</sup> Der Kanton unterstützt die örtlichen Schweinezuchtbestände, sofern sie den Status «Kernzucht» oder «Zuchtvermehrung» haben, mit einem Beitrag von CHF 25.– je Zuchtsau.
 
-80 - 1.1.2008
+<sup>3</sup> Der Kanton entrichtet einen Ankaufsbeitrag von CHF 250.– an den Kauf hochwertiger Zuchteber mit mindestens 90 Indexpunkten (entweder Gesamtzuchtwert Vaterlinie für die Mastferkelproduktion oder Gesamtzuchtwert Mutterlinie für die Erzeugung von Remonten). Dem Beitragsgesuch ist ein Pedigree-Auszug und eine Kopie der Rechnung beizulegen.
 
-C.
+###### § 9 Schaf- und Ziegenzucht
 
-Absatzförderung
+<sup>1</sup> Soweit die zuständigen schweizerischen Zuchtorganisationen die Exterieurbeurteilung/Herdebuchaufnahmen der Tiere nicht selber durchführen, kann der Ebenrain diese Aufgabe übernehmen. Er schliesst hierzu eine Leistungsvereinbarung mit der zuständigen schweizerischen Organisation ab. Einrichtung und Organisation der Schauplätze ist in jedem Fall Sache der lokalen Zuchtgenossenschaften.
 
-§ 12
-Schlachtviehmärkte
-1
-Das LZE organisiert Märkte für Tiere der Rindergattung, die mindestens 5
-Monate alt sind und wenigstens einen Monat im Betrieb des betreffenden Landwirtes standen.
-2
-Die Märkte sind durch die Proviande überwacht und werden öffentlich ausgeschrieben.
-3
-Der Kanton entrichtet für jedes Tier, das an einem überwachten Markt versteigert und mit Protokoll abgerechnet wird, einen Markt-Transportbeitrag von 80
-Franken.
-4
-Der Kanton sorgt für die notwendige Infrastruktur auf dem Vermarktungsareal.
-5
-Die Haftpflicht ist Sache der Tiereigentümer.
-6
-Das LZE verweigert als Marktorganisator den Markt-Transportbeitrag für Tiere
-aus schlechten Haltebedingungen.
-§ 13
-Schlachtschafmärkte
-Das LZE führt in Zusammenarbeit mit der IG-Schafzucht BL Schlachtschafmärkte
-durch, die via Proviande betreut werden.
-§ 14
+<sup>2</sup> ... \*
 
-Beiträge an die Remontierung von Kühen und Rindern der
-Milchviehrassen
-1
-Der Kanton entrichtet einen Beitrag von 250 Franken pro Tier zu Gunsten des
-1
+<sup>3</sup> Der Kanton unterstützt die Aktivitäten der Schafzuchtgenossenschaften mit einem Grundbeitrag von je CHF 600.– und CHF 2.– je Herdebuchtier, die Ziegenzuchtgenossenschaft mit einem Grundbeitrag von CHF 500.– und CHF 2.– je Herdebuchtier.
 
-Fassung vom 11. Dezember 2007 (GS 36.430), in Kraft seit 1. Januar 2008.
+<sup>4</sup> Die Interessengemeinschaft Schafzucht BL (IG-Schafzucht) erhält zugunsten ihrer jährlichen Weiterbildungsanlässe einen Beitrag von CHF 300.–.
 
-80 - 1.1.2008
+<sup>5</sup> Der Kanton leistet Auffuhrbeiträge an zentralen Schauen für:
 
-5
+- a. männliche Herdebuchtiere: CHF 40.–;
+- b. weibliche Herdebuchtiere: CHF 12.– je Aue, CHF 20.– je Ziege.
 
-516.11
+###### § 10 \* Pferdezucht
 
-Käufers aus dem Talgebiet und der Hügelzone des Kantons Baselland für:
-a. Kühe und trächtige Rinder aus dem Berggebiet und der Hügelzone des
-Kantons Baselland. Tiere aus der Hügelzone, die innerhalb der Hügelzone
-verkauft werden, sind nicht beitragsberechtigt.
-b. Kühe und trächtige Rinder aus dem Berggebiet anderer Kantone, sofern sie
-im Aufzuchtsvertragsverhältnis mit Baselbieter Tierhhalterinnen und Tierhaltern stehen.
-c. Kühe und trächtige Rinder der Kantone Solothurn und Baselland, die an der
-Auktion Langenbruck zugekauft werden.
-2
+<sup>1</sup> Der Kanton unterstützt die Arbeit der Pferdezuchtorganisationen mit einem Pauschalbetrag von CHF 7'000.– und mit CHF 60.– je beurteiltem Fohlen.
 
-Anforderung an die zugekauften Tiere:
-a. Herdebuchberechtigt mit Abstammungs-/Leistungsausweis
-b. beim Eintreffen auf dem Betrieb des Käufers höchstens 5jährig
-c. mindestens 18 Monate im Aufzuchtgebiet
-d. Tiergeschichte lückenlos nachgewiesen
-e. das Tier muss mindestens 4 Monate im Betrieb des Käufers verbleiben
-f. mindestens 4 Monate trächtig oder nicht länger als 2 Monate abgekalbt
-§ 15
-Marktveranstaltungen
-1
-Das LZE kann Vermarktungsanlässe von Organisationen auf Gesuch hin
-beratend und finanziell unterstützen.
-2
-Die Zuchtviehauktion Langenbruck wird mit einem Pauschalbeitrag von 3'000
-Franken gefördert.
+<sup>2</sup> Der Kanton leistet einen Beitrag von CHF 250.– je Warmblutstute und je CHF 200.– je Freibergerstute und CHF 150.– je Haflingerstute, die mit Fohlen bei Fuss an der Schau vorgeführt wird.
 
-D.
+<sup>3</sup> Der Kanton leistet einen Beitrag an die Ausbildung von Jungpferden, die den Feldtest Reiten/Freispringen oder Reiten/Fahren erfolgreich bestehen. Der Beitrag beträgt CHF 300.– je Tier.
 
-Schlussbestimmungen
+<sup>4</sup> Der Pferdezuchtverein Baselland und Umgebung erhebt als Dachorganisation jährlich die Daten und fordert die Beiträge beim Ebenrain ein.
 
-§ 16
-Rechtschutz
-Der Rechtsschutz richtet sich nach dem Verwaltungsverfahrensgesetz vom
-13. Juni 1988 1 .
-§ 17
-Aufhebung bisherigen Rechts
-Die Verordnung vom 20. Januar 2004 2 über die Tierzucht und den Viehabsatz
-wird aufgehoben.
-§ 18
-Inkrafttreten
-Diese Verordnung tritt am 01. Januar 2007 in Kraft.
+<sup>5</sup> Der Pferdezuchtverein Baselland und Umgebung regelt die Aufteilung des Pauschalbetrags unter den Pferdezuchtorganisationen und leitet die Beiträge gemäss Abs. 2 und 3 an die Züchterinnen und Züchter weiter.
 
-1
-2
+###### § 10a \* Imkerei
 
-GS 29.677, SGS 175
-GS 35.26, SGS 516.11
+<sup>1</sup> Der Kanton unterstützt den Bienenzüchterverband beider Basel mit einem jährlichen Beitrag von CHF 2'000.–.
 
-80 - 1.1.2008
+###### § 11 Weitere Aufgaben und Massnahmen im Bereich der Tierzucht
+
+<sup>1</sup> Der Kanton unterstützt periodisch stattfindende Tierausstellungen mit einem finanziellen Beitrag und auch personell.
+
+<sup>2</sup> Der Ebenrain kann auf Gesuch hin Projekte von Organisationen oder Privatpersonen zur Förderung der Tierzucht und Tierhaltung unterstützen. Er knüpft Bedingungen an die Unterstützung.
+
+# 3 Absatzförderung
+
+###### § 12 Schlachtviehmärkte
+
+<sup>1</sup> Der Ebenrain organisiert Märkte für Tiere der Rindergattung, die mindestens 5 Monate alt sind und wenigstens 1 Monat im Betrieb des betreffenden Landwirts standen.
+
+<sup>2</sup> Die Märkte sind durch die Proviande überwacht und werden öffentlich ausgeschrieben.
+
+<sup>3</sup> Der Kanton entrichtet für jedes Tier, das an einem überwachten Markt versteigert und mit Protokoll abgerechnet wird, einen Markt-Transportbeitrag von CHF 80.–.
+
+<sup>4</sup> Der Kanton sorgt für die notwendige Infrastruktur auf dem Vermarktungsareal.
+
+<sup>5</sup> Die Haftpflicht ist Sache der Tiereigentümer.
+
+<sup>6</sup> Der Ebenrain verweigert als Marktorganisator den Markt-Transportbeitrag für Tiere aus schlechten Haltebedingungen.
+
+###### § 13 Schlachtschafmärkte
+
+<sup>1</sup> Der Ebenrain führt in Zusammenarbeit mit der IG-Schafzucht BL Schlachtschafmärkte durch, die via Proviande betreut werden.
+
+###### § 14 Beiträge an die Remontierung von Kühen und Rindern der Milchviehrassen
+
+<sup>1</sup> Der Kanton entrichtet einen Beitrag von CHF 250.– pro Tier zugunsten des Käufers aus dem Talgebiet und der Hügelzone des Kantons Baselland für:
+
+- a. Kühe und trächtige Rinder aus dem Berggebiet und der Hügelzone des Kantons Baselland. Tiere aus der Hügelzone, die innerhalb der Hügelzone verkauft werden, sind nicht beitragsberechtigt.
+- b. Kühe und trächtige Rinder aus dem Berggebiet anderer Kantone, sofern sie im Aufzuchtsvertragsverhältnis mit Baselbieter Tierhhalterinnen und Tierhaltern stehen.
+- c. Kühe und trächtige Rinder der Kantone Solothurn und Baselland, die an der Auktion Langenbruck zugekauft werden.
+
+<sup>2</sup> Anforderung an die zugekauften Tiere:
+
+- a. Herdebuchberechtigt mit Abstammungs-/Leistungsausweis;
+- b. beim Eintreffen auf dem Betrieb des Käufers höchstens 5-jährig;
+- c. mindestens 18 Monate im Aufzuchtgebiet;
+- d. Tiergeschichte lückenlos nachgewiesen;
+- e. das Tier muss mindestens 4 Monate im Betrieb des Käufers verbleiben;
+- f. mindestens 4 Monate trächtig oder nicht länger als 2 Monate abgekalbt.
+
+###### § 15 Marktveranstaltungen
+
+<sup>1</sup> Der Ebenrain kann im Rahmen des Jahresvoranschlags beratend und finanziell unterstützen: \*
+
+- a. Projekte zur Förderung der Qualität;
+- b. Vermarktungs- und Informationsanlässe von Organisationen.
+
+<sup>2</sup> Die Zuchtviehauktion Langenbruck wird mit einem Pauschalbeitrag von CHF 3'000.– gefördert.
+
+# 4 Schlussbestimmungen
+
+###### § 16 Rechtschutz
+
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsverfahrensgesetz vom 13. Juni 1988[^1].
+
+###### § 17 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 20. Januar 2004[^2] über die Tierzucht und den Viehabsatz wird aufgehoben.
+
+###### § 18 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2007 in Kraft.
+
+GS 35.1025
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 28.11.2006 | 01.01.2007 | Erlass | Erstfassung | GS 35.1025 |
+| 11.12.2007 | 01.01.2008 | § 1 | totalrevidiert | GS 36.430 |
+| 11.12.2007 | 01.01.2008 | § 6 | aufgehoben | GS 36.430 |
+| 11.12.2007 | 01.01.2008 | § 7 Abs. 2 | aufgehoben | GS 36.430 |
+| 11.12.2007 | 01.01.2008 | § 8 Abs. 1 | aufgehoben | GS 36.430 |
+| 11.12.2007 | 01.01.2008 | § 9 Abs. 2 | aufgehoben | GS 36.430 |
+| 05.07.2011 | 01.08.2011 | § 3 Abs. 1 | geändert | GS 37.602 |
+| 05.07.2011 | 01.08.2011 | § 5 Abs. 1 | geändert | GS 37.602 |
+| 05.07.2011 | 01.08.2011 | § 10 | totalrevidiert | GS 37.602 |
+| 05.07.2011 | 01.08.2011 | § 10a | eingefügt | GS 37.602 |
+| 05.07.2011 | 01.08.2011 | § 15 Abs. 1 | geändert | GS 37.602 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 28.11.2006 | 01.01.2007 | Erstfassung | GS 35.1025 |
+| § 1 | 11.12.2007 | 01.01.2008 | totalrevidiert | GS 36.430 |
+| § 3 Abs. 1 | 05.07.2011 | 01.08.2011 | geändert | GS 37.602 |
+| § 5 Abs. 1 | 05.07.2011 | 01.08.2011 | geändert | GS 37.602 |
+| § 6 | 11.12.2007 | 01.01.2008 | aufgehoben | GS 36.430 |
+| § 7 Abs. 2 | 11.12.2007 | 01.01.2008 | aufgehoben | GS 36.430 |
+| § 8 Abs. 1 | 11.12.2007 | 01.01.2008 | aufgehoben | GS 36.430 |
+| § 9 Abs. 2 | 11.12.2007 | 01.01.2008 | aufgehoben | GS 36.430 |
+| § 10 | 05.07.2011 | 01.08.2011 | totalrevidiert | GS 37.602 |
+| § 10a | 05.07.2011 | 01.08.2011 | eingefügt | GS 37.602 |
+| § 15 Abs. 1 | 05.07.2011 | 01.08.2011 | geändert | GS 37.602 |
+
+[^1]: SGS 175
+[^2]: GS 35.26
