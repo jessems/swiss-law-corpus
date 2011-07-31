@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.511.1"
 title: "Ordonnance concernant les unités de soins psychiatriques"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49234/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/49236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9293"
 format: "pdf"
 ---
@@ -157,12 +157,7 @@ médico-sociaux ainsi que les services pédagogiques.
 
 Le cas échéant, elles prendront contact avec des établissements
 spécialisés hors Canton.
-Commission
-consultative
-
-Art. 11 Le Gouvernement nomme une commission consultative de
-gestion et de surveillance des établissements psychiatriques cantonaux
-dont il définit le mandat.
+Art. 1114)
 
 3
 
@@ -390,7 +385,10 @@ Nouvelle teneur selon le ch. l de l'ordonnance du 15 décembre 2009, en vigueur
 depuis le 1er janvier 2010
 13)
 Nouvelle teneur selon l'article 95 de l'ordonnance du 14 décembre 2010 sur
-l'organisation gérontologique (RSJU 810.411), en vigueur depuis le 1er janvier 2011
+l'organisation gérontologique, en vigueur depuis le 1er janvier 2011 (RSJU 810.411)
+14)
+Abrogé par le ch. l de l'ordonnance du 16 août 2011, en vigueur depuis le 1er août
+2011
 2)
 
 7
