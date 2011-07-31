@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/123517/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/123523/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -33,16 +33,16 @@ a. Inhalt
 c. die Massnahmen zu ihrer Umsetzung.
 2 Die langfristigen Ziele des Kantons ergeben sich insbesondere
 aus Verfassung und Gesetz.
-§ 2. 1 Ein Jahr vor Ablauf der Amtsdauer bestimmt der Regie- b. Vorgehensrungsrat das Vorgehen zur Lagebeurteilung, zur Berichterstattung planung
-über die Legislaturziele der laufenden Amtsdauer und zur Festlegung
-der Richtlinien der Regierungspolitik der neuen Amtsdauer.
+§ 2. 1 Ein Jahr vor Ablauf der Amtsdauer bestimmt der Regie- b. Vorgehensrungsrat das Vorgehen zur Lagebeurteilung, zur Berichterstattung über planung
+die Legislaturziele der laufenden Amtsdauer und zur Festlegung der
+Richtlinien der Regierungspolitik der neuen Amtsdauer.
 2 Er kann besonders zu untersuchende Politikbereiche bezeichnen.
 3 Er bestimmt insbesondere die Verfahrensschritte, die Organisation, die Erhebungsmethode und den Terminplan. Die Staatskanzlei
 leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 1
 
@@ -59,11 +59,11 @@ c. das Erreichen der Legislaturziele der Direktionen.
 d. Lagebeurteilung
 
 § 4. 1 Grundlage der Lagebeurteilung durch den Regierungsrat
-ist der Legislaturbericht gemäss § 3 und eine Untersuchung der gesellschaftlichen, rechtlichen und wirtschaftlichen Entwicklungen, der
-Stärken und Schwächen sowie der Chancen und Risiken.
+ist der Legislaturbericht gemäss § 3 und eine Untersuchung der gesellschaftlichen, rechtlichen und wirtschaftlichen Entwicklungen, der Stärken und Schwächen sowie der Chancen und Risiken.
 2 Die Staatskanzlei bereitet die Untersuchungen der Direktionen
-mit Unterstützung des Statistischen Amtes durch die Auswertung vorhandener interner und externer Berichte vor, fasst die Untersuchungen der Direktionen zusammen, zeigt die wichtigsten Zusammenhänge auf und stellt Querbezüge her. Sie kann bei den Direktionen
-weitere Abklärungen anregen.
+mit Unterstützung des Statistischen Amtes durch die Auswertung vorhandener interner und externer Berichte vor, fasst die Untersuchungen der Direktionen zusammen, zeigt die wichtigsten Zusammenhänge
+auf und stellt Querbezüge her. Sie kann bei den Direktionen weitere
+Abklärungen anregen.
 
 e. Neue Richtlinien der
 Regierungspolitik
@@ -79,10 +79,8 @@ f. Abklärungen
 während laufender Amtsdauer
 
 § 6. 1 Die Direktionen beobachten in ihrem Zuständigkeitsbereich
-die gesellschaftliche, rechtliche und wirtschaftliche Entwicklung im
-Hinblick auf eine allfällig notwendige Überprüfung oder Anpassung
-der Richtlinien der Regierungspolitik und der Legislaturziele der
-Direktionen. Sie berichten dem Regierungsrat über ihre Abklärungen.
+die gesellschaftliche, rechtliche und wirtschaftliche Entwicklung im Hinblick auf eine allfällig notwendige Überprüfung oder Anpassung der
+Richtlinien der Regierungspolitik und der Legislaturziele der Direktionen. Sie berichten dem Regierungsrat über ihre Abklärungen.
 2 Die Staatskanzlei kann bei den Direktionen solche Abklärungen
 anregen.
 3 Sind vertiefte Abklärungen erforderlich, erteilt der Regierungsrat einen entsprechenden Auftrag und überprüft gestützt darauf seine
@@ -110,9 +108,9 @@ VOG RR
 Staatskanzlei werden mit den entsprechenden Massnahmen im Konsolidierten Entwicklungs- und Finanzplan (KEF) dargestellt.
 4 Die Umsetzung der Ziele des Regierungsrates hat Vorrang.
 
-§ 8. 1 Die Staatskanzlei prüft die von den Direktionen gewählten b. WirkungsWirkungsindikatoren gemäss § 12 Abs. 1 lit. b des Gesetzes über prüfung
-Controlling und Rechnungslegung vom 9. Januar 2006 (CRG) und
-berät diese bei deren Weiterentwicklung.
+§ 8. 1 Die Staatskanzlei prüft die von den Direktionen gewählten b. WirkungsWirkungsindikatoren gemäss § 12 Abs. 1 lit. b des Gesetzes über Cont- prüfung
+rolling und Rechnungslegung vom 9. Januar 2006 (CRG) und berät
+diese bei deren Weiterentwicklung.
 2 Bestehen Anzeichen dafür, dass mit den erbrachten Leistungen
 die angestrebten Wirkungen nicht erzielt oder die Legislaturziele der
 Direktionen nicht erreicht werden, nehmen die Direktionen eine vertiefte Überprüfung vor. Sie erstatten dem Regierungsrat Bericht über
@@ -133,14 +131,14 @@ tung der Direktionen den Geschäftsbericht nach § 27 CRG und den Regierungsrate
 Controllingbericht. Die Finanzverwaltung erstellt den Finanzbericht
 mit konsolidierter Rechnung und Jahresrechnung samt Anhängen und
 Beilagen als Teil des Geschäftsberichtes.
-2 Mit dem Controllingbericht beschliesst der Regierungsrat die
-zum Erreichen seiner Legislaturziele sowie zur Einhaltung des Budgets
-des laufenden Jahres erforderlichen Korrekturmassnahmen.
+2 Mit dem Controllingbericht beschliesst der Regierungsrat die zum
+Erreichen seiner Legislaturziele sowie zur Einhaltung des Budgets des
+laufenden Jahres erforderlichen Korrekturmassnahmen.
 3 Die Staatskanzlei stellt Antrag. Sie stützt sich hierfür auf die jährliche Berichterstattung der Direktionen und stellt Querbezüge her.
 4 Die Staatskanzlei stellt die Berichtsentwürfe der Finanzdirektion
 zur Besonderen Stellungnahme zu.
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 3
 
@@ -159,13 +157,12 @@ b. Ausrichtung
 und
 Koordination
 
-§ 12. 1 Planungen, die den Legislaturzielen nachgeordnet sind,
-werden auf diese inhaltlich ausgerichtet. Andere Planungen werden
-mit den Legislaturzielen koordiniert.
+§ 12. 1 Planungen, die den Legislaturzielen nachgeordnet sind, werden auf diese inhaltlich ausgerichtet. Andere Planungen werden mit
+den Legislaturzielen koordiniert.
 2 Aufgaben- und Finanzplanung werden aufeinander abgestimmt.
-3 Die Staatskanzlei überprüft die Ausrichtung und Koordination
-der vom Regierungsrat zu beschliessenden Planungen. Die Direktionen stellen ihr die Planungsentwürfe vor der Antragstellung zur
-Besonderen Stellungnahme zu.
+3 Die Staatskanzlei überprüft die Ausrichtung und Koordination der
+vom Regierungsrat zu beschliessenden Planungen. Die Direktionen
+stellen ihr die Planungsentwürfe vor der Antragstellung zur Besonderen Stellungnahme zu.
 
 Weitere
 Controllingbereiche
@@ -237,7 +234,7 @@ c. Beziehungspflege mit Regierungen des In- und Auslands,
 d. Mitwirkung bei aussenpolitischen Entscheiden des Bundes im
 Rahmen des Bundesrechts.
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 5
 
@@ -298,9 +295,8 @@ dem Koordinationsgremium für Aussenbeziehungen (KAB) gemäss
 § 74 übertragen.
 § 23. 1 Die zuständige Direktion lässt sich vom Regierungsrat ein Mandate
 Verhandlungsmandat erteilen:
-a. vor der Aufnahme von Verhandlungen für den Abschluss von
-interkantonalen oder internationalen Verträgen, die rechtsetzende
-oder anderweitige Inhalte von besonderer Tragweite umfassen,
+a. vor der Aufnahme von Verhandlungen für den Abschluss von interkantonalen oder internationalen Verträgen, die rechtsetzende oder
+anderweitige Inhalte von besonderer Tragweite umfassen,
 b. für die Mitwirkung in Konferenzen und Gremien, die zu Entscheiden von besonderer Tragweite führen.
 2 Das Mandat enthält insbesondere:
 a. Vorgehens- und Terminplanung,
@@ -328,7 +324,7 @@ des Regierungsrates die Öffentlichkeit.
 Regierungsrates teil.
 3 Sie oder er leitet die Kommunikationsabteilung des Regierungsrates und ist der Staatsschreiberin oder dem Staatsschreiber unterstellt.
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 7
 
@@ -401,9 +397,9 @@ Geschäfte
 eine andere Geschäftsart fallen.
 2 Der Regierungsrat beschliesst über sie ohne Einzelberatung
 gesamthaft durch Aufruf der entsprechenden Traktandenliste.
-3 Verlangt ein Mitglied des Regierungsrates oder die Staatsschreiberin oder der Staatsschreiber zu einem Geschäft eine Diskussion,
-wird es zurückgestellt und für die nächste Sitzung als Besonderes
-Geschäft traktandiert.
+3 Verlangt ein Mitglied des Regierungsrates oder die Staatsschreiberin oder der Staatsschreiber zu einem Geschäft eine Diskussion, wird
+es zurückgestellt und für die nächste Sitzung als Besonderes Geschäft
+traktandiert.
 § 32. 1 Als Besondere Geschäfte behandelt der Regierungsrat c. Besondere
 Gegenstände von wesentlicher Bedeutung oder grosser politischer Geschäfte
 Tragweite, nämlich:
@@ -415,7 +411,7 @@ d. Erlass, Änderung und Aufhebung von Verordnungen,
 e. Vernehmlassungen an die Bundesversammlung sowie den Bundesrat und seine Departemente,
 f. Geschäfte im Bereich der Aussenbeziehungen gemäss § 20,
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 9
 
@@ -460,8 +456,7 @@ c. Petitionen
 § 36. 1 An den Regierungsrat gerichtete Petitionen werden von
 der Staatskanzlei entgegengenommen und der zuständigen Direktion
 zur Antragstellung an den Regierungsrat oder zur direkten Erledigung
-überwiesen. Bei direkter Erledigung teilt die Direktion oder die
-Staatskanzlei die Stellungnahme dem Regierungsrat mit.
+überwiesen. Bei direkter Erledigung teilt die Direktion oder die Staatskanzlei die Stellungnahme dem Regierungsrat mit.
 2 An andere Behörden oder Verwaltungsstellen gerichtete Petitionen werden von diesen behandelt.
 3 Die zuständige Behörde oder Verwaltungsstelle prüft die Petition
 und nimmt dazu innert sechs Monaten Stellung. Betrifft die Petition
@@ -497,14 +492,13 @@ Vorlage ab, kann auf die Antragsbereinigung verzichtet werden.
 3 Bei Geschäften mit finanztechnischen Gesichtspunkten und bei
 Personalgeschäften, die gemäss Personalrecht das Einvernehmen mit
 dem Personalamt oder dessen Begutachtung erfordern, ist die Finanzdirektion immer zur Antragsbereinigung einzuladen.
-§ 41. 1 Die Antragsbereinigung erfolgt schriftlich. Die Frist be- b. Verfahren
-trägt grundsätzlich eine Woche. Hat eine Direktion deren Erledigung
-einer Verwaltungseinheit delegiert, gilt deren Eingabe als solche der
-Direktion.
+§ 41. 1 Die Antragsbereinigung erfolgt schriftlich. Die Frist beträgt b. Verfahren
+grundsätzlich eine Woche. Hat eine Direktion deren Erledigung einer
+Verwaltungseinheit delegiert, gilt deren Eingabe als solche der Direktion.
 2 Die Eingaben werden den Akten beigelegt.
 3 Die Konferenz der Generalsekretärinnen und -sekretäre regelt
 die Einzelheiten.
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 11
 
@@ -587,8 +581,8 @@ Protokoll und sorgt für die Ausfertigung der Beschlüsse.
 2 Das Protokoll enthält die Beschlüsse, Minderheitsanträge und
 Präsidialverfügungen mit den entsprechenden Erwägungen.
 3 Bei der Behandlung von Schwerpunktthemen werden im Protokoll das Thema und die wesentlichen Ergebnisse dargestellt.
-4 Das Stimmenverhältnis bei Abstimmungen und Wahlen wird
-nicht angegeben.
+4 Das Stimmenverhältnis bei Abstimmungen und Wahlen wird nicht
+angegeben.
 § 50. 1 Vom Regierungsrat beschlossene Schreiben werden von Unterzeichnung
 der Regierungspräsidentin oder dem Regierungspräsidenten und von
 der Staatsschreiberin oder dem Staatsschreiber unterzeichnet.
@@ -599,7 +593,7 @@ oder des Staatsschreibers und werden unterzeichnet, soweit sie verwaltungsextern
 4 Für die Unterzeichnung von Verträgen kann der Regierungsrat
 besondere Vollmachten erteilen.
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 13
 
@@ -634,8 +628,7 @@ b. Förderung und Koordination der Nutzung von elektronischen
 Mitteln zur Kommunikation und für den Geschäftsverkehr mit
 der Öffentlichkeit (e-Government),
 c.5 Koordination der Umsetzung des Gesetzes über die Information
-und den Datenschutz vom 12. Februar 2007 (IDG)2 durch die
-kantonale Verwaltung,
+und den Datenschutz vom 12. Februar 2007 (IDG)2 durch die kantonale Verwaltung,
 d. Unterstützung des Regierungsrates bei dessen Repräsentationsaufgaben, insbesondere Organisation von Anlässen,
 e. Postdienst und Weibeldienst,
 f.
@@ -700,7 +693,7 @@ Einheiten aus.
 4 Sie gewährleisten die Aufgabenerfüllung der in ihrem Zuständigkeitsbereich liegenden Anstalten und die zweckmässige Verwendung
 der Mittel von Fonds.
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 15
 
@@ -710,8 +703,7 @@ VOG RR
 
 Gliederung
 
-§ 59. 1 Die Direktionen sind in Generalsekretariate und die
-weiteren, in Anhang 2 dieser Verordnung bezeichneten Verwaltungseinheiten gegliedert.
+§ 59. 1 Die Direktionen sind in Generalsekretariate und die weiteren, in Anhang 2 dieser Verordnung bezeichneten Verwaltungseinheiten gegliedert.
 2 Änderungen der Gliederung einer Direktion, welche die Verwaltungseinheiten mit Amtsstruktur betreffen, beschliesst der Regierungsrat.
 3 Über andere Gliederungsänderungen entscheidet die Direktion.
 Wirken sich solche Änderungen auf die Zuständigkeitsbereiche anderer Direktionen aus, sind sie vom Regierungsrat zu genehmigen. Die
@@ -775,8 +767,9 @@ die Direktionsgeschäfte.
 § 65. 1 Verwaltungseinheiten umfassen auf der nächsttieferen VerwaltungsEbene in der Regel fünf bis zehn untergeordnete Verwaltungseinhei- einheiten
 a. Gliederung
 ten.
-und Bezeich2 Die Verwaltungseinheiten jeder Ebene können mit einem Stab
-nung
+und
+2 Die Verwaltungseinheiten jeder Ebene können mit einem Stab
+Bezeichnung
 ergänzt werden.
 3 Untergeordnete Einheiten von Verwaltungseinheiten mit Amtsstruktur werden in der Regel als Abteilungen oder als Hauptabteilungen und Abteilungen bezeichnet.
 § 66. 1 Die Verwaltungseinheiten der Direktionen entscheiden b. Kompetenzdelegation
@@ -786,7 +779,7 @@ b. in den Aufgabenbereichen gemäss Anhang 3 dieser Verordnung.
 2 Die Direktionsvorsteherin oder der Direktionsvorsteher kann Verwaltungseinheiten und Mitarbeitende ermächtigen, in bestimmten
 Aufgabenbereichen namens der Direktion zu entscheiden.
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 17
 
@@ -827,9 +820,9 @@ b. Koordination
 und Zusammenarbeit
 
 § 69. 1 Erfordert die Erfüllung einer Aufgabe ein koordiniertes
-Vorgehen der Direktionen, erarbeitet die GSK vereinheitlichende
-Massnahmen und setzt diese um. Bei Bedarf entscheidet der Regierungsrat auf Antrag der Staatsschreiberin oder des Staatsschreibers
-über solche Massnahmen.
+Vorgehen der Direktionen, erarbeitet die GSK vereinheitlichende Massnahmen und setzt diese um. Bei Bedarf entscheidet der Regierungsrat
+auf Antrag der Staatsschreiberin oder des Staatsschreibers über solche
+Massnahmen.
 2 Die GSK tauscht Informationen über Geschäfte von wesentlicher
 politischer oder finanzieller Bedeutung sowie mit direktionsübergreifendem Charakter aus, koordiniert soweit erforderlich die Geschäftsund Terminplanung und berät Anliegen und Geschäfte, die ihre Mitglieder einbringen.
 
@@ -872,7 +865,7 @@ Regierungsrates und der Staatskanzlei.
 2 Die Mitglieder bezeichnen ihre Stellvertretung.
 3 Vertretungen der obersten kantonalen Gerichte und der Finanzkontrolle werden zu den Sitzungen des Forums eingeladen.
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 19
 
@@ -948,9 +941,19 @@ Kraft seit 1. Januar 2010.
 seit 1. Juli 2010.
 9 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft
 seit 1. Juli 2010.
+10 Fassung gemäss RRB vom 13. Juli 2011 (OS 66, 576; ABl 2011, 2065). In Kraft
+seit 1. Juli 2011.
+11 Eingefügt durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft
+seit 1. August 2011.
+12 Fassung gemäss RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft
+seit 1. August 2011.
+13 Aufgehoben durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In
+Kraft seit 1. August 2011.
+14 Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft
+seit 1. August 2011.
 2
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 21
 
@@ -960,7 +963,7 @@ VOG RR
 
 Anhang 1: Zuständigkeitsbereiche der Direktionen
 (§ 58)
-A. Direktion der Justiz und des Innern
+A. Direktion der Justiz und des Innern12, 14
 1.
 2.
 3.
@@ -982,12 +985,10 @@ A. Direktion der Justiz und des Innern
 19.
 20.
 21.
+
 22.
 23.
-
 24.
-25.
-26.
 
 22
 
@@ -1007,11 +1008,9 @@ Kulturförderung
 Gleichstellung von Frau und Mann
 Integrationsfragen
 Kirchenwesen und Religionsfragen
-Feuerwehrwesen, Feuerpolizei und Gebäudeversicherung
 Datenschutz
 Aufsicht über die Vermittlung von Wohn- und Geschäftsräumen
 Intervention gegen häusliche Gewalt
-Schlichtung gemäss Gleichstellungsgesetz
 Staatsrechtliche Massnahmen im Bereich der nationalen und internationalen Aussenbeziehungen
 Verfassungsrecht, Gerichtsorganisation, Zivil- und Strafrecht, Zivil-, Strafund Verwaltungsverfahrensrecht, Schuldbetreibungsrecht und Konkursrecht,
 je unter Vorbehalt der Zuständigkeit anderer Direktionen
@@ -1023,7 +1022,7 @@ VOG RR
 
 172.11
 
-B. Sicherheitsdirektion
+B. Sicherheitsdirektion12, 14
 1.
 2.
 3.
@@ -1037,6 +1036,8 @@ B. Sicherheitsdirektion
 11.
 12.
 13.
+14.
+15.
 
 Polizei (Kriminal-, Sicherheits-, Verkehrs-, Regional-, Flughafenpolizei)
 Sozialwesen
@@ -1051,6 +1052,8 @@ Messwesen
 Ausserschulischer Sport einschliesslich Jugend+Sport
 Sportfonds
 Fonds zur Bekämpfung des Alkoholismus
+Fonds zur Bekämpfung der Lotteriespielsucht
+Feuerwehrwesen, Feuerpolizei und Gebäudeversicherung
 
 C. Finanzdirektion
 1.
@@ -1079,18 +1082,17 @@ Personalvorsorge
 Zentrale Beschaffung von Drucksachen und Material
 Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
 
-D. Volkswirtschaftsdirektion9
-1.
-2.
-
-Politische und strategische Steuerung Verkehr, einschliesslich Bewirtschaftung Verkehrsfonds und Strassenfonds (ohne Liegenschaften)
-Öffentlicher Verkehr
-
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 23
 
 172.11
+
+VOG RR
+
+D. Volkswirtschaftsdirektion9
+1.
+2.
 3.
 
 4.
@@ -1110,8 +1112,8 @@ Politische und strategische Steuerung Verkehr, einschliesslich Bewirtschaftung V
 18.
 19.
 
-VOG RR
-
+Politische und strategische Steuerung Verkehr, einschliesslich Bewirtschaftung Verkehrsfonds und Strassenfonds (ohne Liegenschaften)
+Öffentlicher Verkehr
 Strassenverkehr (Strategisch-politische Verantwortung, insbesondere: Verkehrsrecht einschliesslich Grundlagen der Verkehrsfinanzierung: Strategische Planung und Vorstudien in den Bereichen Hochleistungsstrassen,
 Hauptverkehrsstrassen, Rad- und Fusswege, Verkehrsmanagement und
 Lärmschutz; Erteilung des Projektauftrags; Strassenfonds; Budgetierung
@@ -1140,29 +1142,29 @@ Gastgewerbe, Ruhetage und Ladenöffnung
 E. Gesundheitsdirektion
 1.
 2.
-3.
-4.
-5.
-6.
 
 24
 
 Gesundheitswesen einschliesslich Prävention und Gesundheitsförderung,
 Aufsicht und Bewilligungen
 Somatische und Psychiatrische Versorgung
-Spitalwesen und -finanzierung
-Medizinisches und pharmazeutisches Berufswesen
-Kranken- und Unfallversicherungswesen
-Kantonsapotheke und kantonales Laboratorium
 
 VOG RR
 
+3.
+4.
+5.
+6.
 7.
 8.
 9.
 
 172.11
 
+Spitalwesen und -finanzierung
+Medizinisches und pharmazeutisches Berufswesen
+Kranken- und Unfallversicherungswesen
+Kantonsapotheke und kantonales Laboratorium
 Gift-, Heil-, Betäubungsmittelwesen
 Lebensmittelkontrolle
 Veterinärwesen, Viehhandel, Tierseuchen und Tierschutz
@@ -1194,57 +1196,44 @@ Aufsicht über die Lehrbetriebe
 G. Baudirektion
 1.9 Strasseninfrastruktur (Projektierung und Realisierung; Werterhaltung; Betrieb
 und Unterhalt)
-2. Öffentlicher Grund einschliesslich Bewilligungen (im Bereich Strassen beschränkt auf Vorhaben ohne strategische Bedeutung wie Leitungen Reklamen/Plakataushang, Ablagerungen, Sicht- und Schallschutzwände, Sendeanlagen)
+2.12 Öffentlicher Grund einschliesslich Bewilligungen und Konzessionen, ausgenommen strategische Vorentscheide im Bereich der Strassen
 3. Planung, Bau und Unterhalt von Hochbauten und technischen Anlagen, Planung und Steuerung des Bestandes und der Nutzung der Betriebsliegenschaften des Kantons sowie der Spezialfonds
 4. Bewirtschaftung der Betriebsliegenschaften des Kantons
-5. Liegenschaftengeschäfte des Finanzvermögens
+5.12 Liegenschaftengeschäfte
 6. Formelle und materielle Enteignungsrechte (einschliesslich Prozessvertretung bei Fluglärmentschädigungsforderungen) und Landerwerbsgeschäfte
 7. Öffentliches Baurecht
-8. Begutachtungen (zu baulichen Aspekten im Bereich Staats- und weiterer
-Beiträge)
-9. Kantonale Kunstsammlung
-10. Ortsbild- und Landschaftsschutz, Denkmalpflege, Archäologie
-11. Raumplanung
-1. 7. 10 - 69
+
+1. 1. 12 - 75
 
 25
 
 172.11
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-21.
-22.
-23.
-24.
-25.
-26.
-
-26
-
-Vermessungswesen und Kantonsgrenzen
-Geographisches Informationssystem (GIS)
-Datenlogistik Gebäudedaten
-Energie und Lufthygiene
-Wasserbau, Gewässernutzung, Gewässerschutz
-Abfallwirtschaft
-Störfallvorsorge und biologische Sicherheit
-Schutz vor Naturgefahren
-Naturschutz
-Bodenschutz
-Landwirtschaft einschliesslich Meliorationswesen
-Landwirtschaftliche Berufsbildung
-Forstwesen
-Fischerei und Jagd
-Lärmschutz
+8.
 
 VOG RR
+
+Begutachtungen (zu baulichen Aspekten im Bereich Staats- und weiterer
+Beiträge)
+9. Kantonale Kunstsammlung
+10. Ortsbild- und Landschaftsschutz, Denkmalpflege, Archäologie
+11. Raumplanung
+12. Vermessungswesen und Kantonsgrenzen
+13. Geographisches Informationssystem (GIS)
+14.12 Datenlogistik
+15. Energie und Lufthygiene
+16. Wasserbau, Gewässernutzung, Gewässerschutz
+17. Abfallwirtschaft
+18. Störfallvorsorge und biologische Sicherheit
+19. Schutz vor Naturgefahren
+20. Naturschutz
+21. Bodenschutz
+22. Landwirtschaft einschliesslich Meliorationswesen
+23. Landwirtschaftliche Berufsbildung
+24. Forstwesen
+25. Fischerei und Jagd
+26. Lärmschutz
+
+26
 
 VOG RR
 
@@ -1256,7 +1245,7 @@ Anhang 2: Gliederung der Direktionen
 1.1 Verwaltungseinheiten mit Amtsstruktur
 a. Amt für Justizvollzug
 b.9 Oberstaatsanwaltschaft und Staatsanwaltschaften (Strafverfolgung Erwachsene)
-c.9 Jugendstaatsanwaltschaft und Jugendanwaltschaften (Jugendstrafrechtspflege)
+c.12 Oberjugendanwaltschaft und Jugendanwaltschaften (Jugendstrafrechtspflege)
 d. Gemeindeamt
 e. Handelsregisteramt
 f. Amt für berufliche Vorsorge und Stiftungen
@@ -1267,12 +1256,8 @@ a.9 Fachstelle für Gleichstellung von Frau und Mann
 b. Fachstelle für Integrationsfragen
 c. Fachstelle Kultur
 d. Kantonale Opferhilfestelle
-1.3 Administrativ angegliederte Einheiten9
-a. Baurekurskommissionen
-b. Steuerrekurskommissionen
-c. Bezirksratskanzleien
-d. Schlichtungsstelle für Streitigkeiten über Diskriminierungen
-im Erwerbsleben
+1.3 Administrativ angegliederte Einheiten12
+a. Bezirksratskanzleien
 2. Sicherheitsdirektion
 2.1 Verwaltungseinheiten mit Amtsstruktur
 a. Kantonspolizei
@@ -1281,7 +1266,7 @@ c. Migrationsamt
 d. Amt für Militär und Zivilschutz
 e. Sozialamt
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 27
 
@@ -1291,6 +1276,7 @@ a. Passbüro
 b. Fachstelle Sport
 c.9 Eichämter
 d. Gewerbebewilligungen und Beglaubigungen
+e.11 Rekursabteilung
 2.3 Administrativ angegliederte Einheiten
 a. Statthalterämter
 3. Finanzdirektion
@@ -1320,16 +1306,15 @@ VOG RR
 
 172.11
 
-5. Gesundheitsdirektion9
+5. Gesundheitsdirektion9, 10
 5.1 Verwaltungseinheiten mit Amtsstruktur
 a. Psychiatrische Universitätsklinik Zürich
-b. Psychiatriezentrum Rheinau
-c. Integrierte Psychiatrie Winterthur
-d. Kinder- und Jugendpsychiatrischer Dienst
-e. Kantonsapotheke
-f. Kantonale Heilmittelkontrolle
-g. Kantonales Laboratorium
-h. Veterinäramt
+b. Integrierte Psychiatrie Winterthur
+c. Kinder- und Jugendpsychiatrischer Dienst
+d. Kantonsapotheke
+e. Kantonale Heilmittelkontrolle
+f. Kantonales Laboratorium
+g. Veterinäramt
 5.2 Weitere Verwaltungseinheiten8
 a. Kantonsärztlicher Dienst
 b. Kantonszahnärztlicher Dienst
@@ -1345,13 +1330,13 @@ e. Lehrmittelverlag
 a. Hochbauamt
 b. Tiefbauamt
 c. Immobilienamt
-d. Amt für Raumordnung und Vermessung
+d.12 Amt für Raumentwicklung
 e. Amt für Abfall, Wasser, Energie und Luft
 f. Amt für Landschaft und Natur
 7.2 Weitere Verwaltungseinheiten
 a. Bauverfahren und Koordination Umweltschutz
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 29
 
@@ -1421,7 +1406,7 @@ Verwaltungseinheit
 Sachbereiche mit Entscheidungskompetenz
 im eigenen Namen
 
-5. Gesundheitsdirektion6
+5. Gesundheitsdirektion6, 10
 5.19
 5.2
 5.3
@@ -1429,9 +1414,8 @@ im eigenen Namen
 5.5
 5.6
 5.7
-5.8
-5.99
-5.108
+5.89
+5.98
 
 Veterinäramt
 Kantonales Laboratorium
@@ -1439,14 +1423,12 @@ Kantonsapotheke
 Heilmittelkontrolle
 Psychiatrische Universitätsklinik
 Zürich
-Psychiatriezentrum Rheinau
 Integrierte Psychiatrie Winterthur
 Kinder- und Jugendpsychiatrischer
 Dienst
 Kantonsärztlicher Dienst
 Kantonszahnärztlicher Dienst
 
-Gesamter Aufgabenbereich.
 Gesamter Aufgabenbereich.
 Gesamter Aufgabenbereich.
 Gesamter Aufgabenbereich.
@@ -1463,11 +1445,13 @@ Gesamter Aufgabenbereich.
 
 6.3 Volksschulamt
 
-1. 7. 10 - 69
+6.4 Amt für Jugend und Berufsberatung
+
+1. 1. 12 - 75
 
 Anordnungen im Vollzug des Fachhochschulgesetzes.
-Anordnungen betreffend Lohneinstufung,
-Urlaub, Entlastung, Stundenreduktion, Dienstaltersgeschenke und die damit zusammenhängenden Besoldungsregelungen.
+Gesamter Aufgabenbereich der Mittelschulen
+und der Berufsbildung, soweit das Verordnungsrecht nichts anderes regelt.12
 a. Anordnungen beim Vollzug des Lehrpersonalgesetzes vom 10. Mai 1999, ausgenommen Anordnungen gemäss §§ 3 Abs. 1,
 10, 14 Abs. 2 und 20,
 b. Anordnungen beim Vollzug von § 12
@@ -1481,30 +1465,20 @@ Sprache und Kultur gestützt auf § 15 VSG,
 f. Bewilligung von Lehrerstellen an Durchgangszentren für Asylsuchende gestützt
 auf § 62 Abs. 3 VSG,
 g. Ausrichtung von Staatsbeiträgen an Sonderschulen gestützt auf § 65 Abs. 1 VSG.
-
-31
-
-172.11
-
-VOG RR
-
-Verwaltungseinheit
-
-Sachbereiche mit Entscheidungskompetenz
-im eigenen Namen
-
-6.4 Amt für Jugend und Berufsberatung
-
 a. Ausrichtung und Rückforderung von
 Ausbildungsbeiträgen,
 b. Aufsicht über die Adoptionsvermittlung.
 
+31
+
+172.11
+Verwaltungseinheit
+
 7. Baudirektion
-7.1 Amt für Landschaft und Natur
+7.113
 
 32
 
-Gesamter Aufgabenbereich, ausgenommen
-Erlasse von Schutzanordnungen im Bereich
-Naturschutz, Entscheide über Einsprachen im
-landwirtschaftlichen Pachtrecht sowie Festsetzung von Waldentwicklungsplänen.
+VOG RR
+Sachbereiche mit Entscheidungskompetenz
+im eigenen Namen
