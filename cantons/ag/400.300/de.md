@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.300"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/2212/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/2214/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/779"
 format: "pdf"
 ---
@@ -131,7 +131,8 @@ die Infrastrukturkosten (inkl. Zins- und Kapitalkosten), abzüglich allfälliger
 III. Auszubildende
 Art. 8
 1
-Auszubildende sowie Anwärterinnen und Anwärter aus Nichtabkom- Nicht beitragsmenskantonen oder aus Kantonen, welche ein Angebot gemäss Liste der berechtigte
+Auszubildende sowie Anwärterinnen und Anwärter aus Nichtabkom- Nicht beitragsrechtigte
+menskantonen oder aus Kantonen, welche ein Angebot gemäss Liste der be
 Auszubildende
 beitragsberechtigten Schulen belegen, das vom Wohnsitzkanton nicht als
 beitragsberechtigt anerkannt worden ist, haben keinen Anspruch auf
@@ -200,8 +201,8 @@ RSA 2009
 
 Art. 12
 1
-Die Konferenz der Abkommenskantone setzt sich aus je einer Vertretung Konferenz der
-Abkommensder Kantone zusammen, die dem Abkommen beigetreten sind.
+Die Konferenz der Abkommenskantone setzt sich aus je einer Konferenz der
+bkommensVertretung der Kantone zusammen, die dem Abkommen beigetreten sind. A
 kantone
 2
 Ihr obliegen die folgenden Aufgaben:
@@ -455,7 +456,7 @@ Volksschule
 Primarstufe
 Regelklassen
 Angebote für besondere Klassen
-(Zuschlag 50 % zum Regeltarif 1)
+(Zuschlag 50 % zum Regeltarif 1)
 Angebote für besonders Begabte
 (Zuschlag 10 % zum Regeltarif) 2)
 Sekundarstufe I
@@ -568,8 +569,8 @@ Anhang II 1)
 Dieser Anhang wird durch Verweisung publiziert. Er kann bei der Staatskanzlei und beim Departement Bildung, Kultur und Sport eingesehen und
 bezogen werden.
 
-1) Fassung gemäss Änderung vom 30. Juni 2010, in Kraft seit 1. August 2010
+1) Fassung gemäss Änderung vom 10. August 2011, in Kraft seit 1. August 2011
 
-(AGS 2010 S. 212).
+(AGS 2011/5-6).
 
 12
